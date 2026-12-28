@@ -23,7 +23,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 1 -->
 
 # PROJET DE LOI DE FINANCES
 
@@ -37,7 +36,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 3 -->
 
 ### Table des matières
 
@@ -54,13 +52,11 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 5 -->
 
 # Evaluation des recettes du budget général
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 6 -->
 
 ### Méthode générale d'évaluation des recettes de 2008
 
@@ -77,14 +73,14 @@ Cette révision est fondée sur les éléments d’information actuellement disp
 - des données macro-économiques les plus récentes pour l’année 2006 (compte provisoire) et pour l’année 2007 (hypothèses révisées) ;
 
 <!-- tableau id=p006-t444 pages=6 -->
-♦ de l’incidence sur les recettes de 2007 des textes législatifs et réglementaires adoptés depuis le vote des lois de finances initiale et rectificative pour 2006.
+- **Titre** : ♦ de l’incidence sur les recettes de 2007 des textes législatifs et réglementaires adoptés depuis le vote des lois de finances initiale et rectificative pour 2006.
 
 |  | PIB en valeur | PIB en volume | Moyenne annuelle des prix hors tabac (ne correspond pas au déflateur du PIB) |
 | --- | --- | --- | --- |
 | 2007 | 3,8 % | 2,0 % à 2,5 %* | 1,3 % |
 | 2008 | 4,1 % | 2,0 % à 2,5 % | 1,6 % |
 
-* La croissance en 2007 devrait être proche de la borne basse de la fourchette
+- **Note** : * La croissance en 2007 devrait être proche de la borne basse de la fourchette
 <!-- /tableau -->
 
 ###### Prévisions pour l’année 2008
@@ -105,7 +101,6 @@ Il s’agit des mesures législatives figurant, sauf exception dûment signalée
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 7 -->
 
 ### Les mesures de périmètre et transferts en recettes
 
@@ -125,7 +120,6 @@ Avant d'être affectée aux organismes de sécurité sociale, la contribution su
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 9 -->
 
 <!-- tableau id=p009-t075 pages=9 -->
 | Mesures de périmètre en recettes et transferts de recettes | Non fiscal | Fiscal |
@@ -162,12 +156,10 @@ Avant d'être affectée aux organismes de sécurité sociale, la contribution su
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 10 -->
 
-### Evolution des recettes du budget général
-
-<!-- tableau id=p010-t114 pages=10 unite="(en millions d'euros)" -->
-Evolution des recettes du budget général
+<!-- tableau id=p010-t114 pages=10 -->
+- **Titre** : Evolution des recettes du budget général
+- **Unité** : (en millions d'euros)
 
 | Désignation des recettes | Évaluations › initiales pour 2007 | Évaluations › révisées pour 2007 | Écarts entre les évaluations proposées pour 2008 › Effet de * l'évolution spontanée | Écarts entre les évaluations proposées pour 2008 › Autres facteurs de variation | pour 2007 et proposées pour 2008 › Aménagement des droits | Évaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -199,12 +191,10 @@ Evolution des recettes du budget général
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 11 -->
 
-### Tableau récapitulatif des aménagements de droits
-
-<!-- tableau id=p011-t124 pages=11-14 unite="(en milliers d'euros)" -->
-Tableau récapitulatif des aménagements de droits
+<!-- tableau id=p011-t124 pages=11-14 -->
+- **Titre** : Tableau récapitulatif des aménagements de droits
+- **Unité** : (en milliers d'euros)
 
 | Identifiant | Aménagement des droits 2008 |  |
 | --- | --- | --- |
@@ -291,11 +281,9 @@ Tableau récapitulatif des aménagements de droits
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 14 -->
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 15 -->
 
 <!-- tableau id=p015-t080 pages=15 -->
 | Identifiant | Aménagement des droits 2008 › 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie restituée. Création de l’article 200 quaterdecies du CGI. (art 5 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | (en milliers d'euros) |
@@ -325,24 +313,20 @@ Tableau récapitulatif des aménagements de droits
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 17 -->
 
 # Développement et analyse des évaluations de recettes
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 19 -->
 
 ## I. Recettes fiscales
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 20 -->
 
-### 1. Impôt sur le revenu
-
-<!-- tableau id=p020-t122 pages=20 unite="(en milliers d'euros)" -->
-\1. Impôt sur le revenu
+<!-- tableau id=p020-t122 pages=20 -->
+- **Titre** : 1. Impôt sur le revenu
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -351,7 +335,6 @@ Tableau récapitulatif des aménagements de droits
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 21 -->
 
 ### Impôt sur le revenu (ligne 1101)
 
@@ -387,7 +370,6 @@ Le calcul des recouvrements pour 2008 tient compte :
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 22 -->
 
 ###### Les tendances récentes
 
@@ -403,7 +385,6 @@ Hors CRL, les recouvrements d’impôt sur le revenu prévus pour 2008 à légis
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 23 -->
 
 Au total, et hors indexation des barèmes de l’IR et de la PPE (-0,9 Md€), les mesures de baisse de l’IR incluses dans le PLF 2008, y compris les mesures prises antérieurement, représentent – 0,46 Md€. Pour mémoire, l’article 76 de la loi de finances pour 2006 a supprimé la contribution sur les revenus locatifs (CRL) à compter de 2007. Aussi, le montant attendu à ce titre en 2008 est réduit à 0,01 Md€ (reliquat des impositions dues sur les années antérieures). Y compris la CRL, les recettes brutes d’impôt sur le revenu pour 2008 s’établissent à 60,5 Md€, soit une progression des recettes courantes de + 3,7 Md€ (+6,6%) par rapport au niveau révisé pour 2007. Après prise en compte des montants de restitutions d’IR (- 3,6 Md€) et de PPE (- 3,1 Md€), le montant net de l’impôt sur le revenu pour 2008 s’établit à 53,8 Md€, en progression de + 5,8 % par rapport au montant révisé pour 2007.
 
@@ -461,7 +442,6 @@ Aménagement des droits -979 000
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 24 -->
 
 <!-- tableau id=p024-t159 pages=24-28 -->
 | Effet de l'incidence en 2008 des mesures prises antérieurement |  |
@@ -583,16 +563,13 @@ Aménagement des droits -979 000
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 28 -->
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 30 -->
 
-### 2. Autres impôts directs perçus par voie d’émission de rôles
-
-<!-- tableau id=p030-t122 pages=30 unite="(en milliers d'euros)" -->
-\2. Autres impôts directs perçus par voie d’émission de rôles
+<!-- tableau id=p030-t122 pages=30 -->
+- **Titre** : 2. Autres impôts directs perçus par voie d’émission de rôles
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -601,14 +578,13 @@ Aménagement des droits -979 000
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 31 -->
 
 ### Autres impôts directs perçus par voie d’émission de rôles (ligne 1201)
 
 ###### Les émissions de rôles
 
 <!-- tableau id=p031-t155 pages=31 -->
-(milliers d’euros)
+- **Titre** : (milliers d’euros)
 
 | Émissions de rôles | LFI 2007 | Évaluations révisées pour 2007 | PLF 2008 |
 | --- | --- | --- | --- |
@@ -642,12 +618,10 @@ En 2008, il est fait l’hypothèse d’une baisse des recouvrements d’impôts
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 32 -->
 
-### 3. Impôt sur les sociétés et contribution sociale sur les bénéfices des sociétés
-
-<!-- tableau id=p032-t122 pages=32 unite="(en milliers d'euros)" -->
-\3. Impôt sur les sociétés et contribution sociale sur les bénéfices des sociétés
+<!-- tableau id=p032-t122 pages=32 -->
+- **Titre** : 3. Impôt sur les sociétés et contribution sociale sur les bénéfices des sociétés
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -658,7 +632,6 @@ En 2008, il est fait l’hypothèse d’une baisse des recouvrements d’impôts
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 33 -->
 
 ### Impôt sur les sociétés (ligne 1301)
 
@@ -674,7 +647,6 @@ Pour la perception de l’impôt sur les sociétés, les sociétés versent quat
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 34 -->
 
 ###### Les tendances récentes
 
@@ -686,7 +658,6 @@ Hors contribution sur les revenus locatifs, la loi de finances initiale pour 200
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 35 -->
 
 ###### L’évaluation proposée pour 2008
 
@@ -746,7 +717,6 @@ Mesures de la loi de finances pour 2007
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 36 -->
 
 <!-- tableau id=p036-t080 pages=36 -->
 |  | au prix de revient des titres et amortissement sur une période de cinq ans. Création du VII de l’article 209 du CGI. (article 21) |  |
@@ -771,7 +741,6 @@ Mesures de la loi de finances pour 2007
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 37 -->
 
 <!-- tableau id=p037-t086 pages=37 -->
 | Mesures de la loi de Financement de la Sécurité Sociale pour 2007 |  |
@@ -804,7 +773,6 @@ Mesures de la loi de finances pour 2007
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 38 -->
 
 <!-- tableau id=p038-t080 pages=38-39 -->
 |  | méthyliques d’huile animale. Incidence IS. (article 19-II) › Mesures de la loi de Financement de la Sécurité Sociale pour 2006 |  |
@@ -854,7 +822,6 @@ Mesures de la loi de finances pour 2007
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 39 -->
 
 ### Contribution sociale sur les bénéfices des sociétés (ligne 1302)
 
@@ -879,12 +846,10 @@ Aménagement des droits -450 000
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 40 -->
 
-### 4. Autres impôts directs et taxes assimilées
-
-<!-- tableau id=p040-t122 pages=40 unite="(en milliers d'euros)" -->
-\4. Autres impôts directs et taxes assimilées
+<!-- tableau id=p040-t122 pages=40 -->
+- **Titre** : 4. Autres impôts directs et taxes assimilées
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -908,7 +873,6 @@ Aménagement des droits -450 000
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 41 -->
 
 ### Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes (ligne 1402)
 
@@ -946,10 +910,9 @@ Pour 2008, la recette prévue s’élève à 4,2 Md€, soit une diminution de -
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 42 -->
 
 <!-- tableau id=p042-t096 pages=42 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |
 | --- | --- |
@@ -977,12 +940,10 @@ La totalité des recettes de Taxe sur les salaires étant affectée aux organism
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 44 -->
 
-### 5. Taxe intérieure sur les produits pétroliers
-
-<!-- tableau id=p044-t122 pages=44 unite="(en milliers d'euros)" -->
-\5. Taxe intérieure sur les produits pétroliers
+<!-- tableau id=p044-t122 pages=44 -->
+- **Titre** : 5. Taxe intérieure sur les produits pétroliers
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -991,7 +952,6 @@ La totalité des recettes de Taxe sur les salaires étant affectée aux organism
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 45 -->
 
 ### Taxe intérieure sur les produits pétroliers (ligne 1501)
 
@@ -1026,7 +986,6 @@ Hors changement de périmètre (transfert complémentaire de recettes aux régio
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 46 -->
 
 En milliers d'euros
 
@@ -1054,12 +1013,10 @@ Mesures de la loi de finances pour 2000
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 48 -->
 
-### 6. Taxe sur la valeur ajoutée
-
-<!-- tableau id=p048-t122 pages=48 unite="(en milliers d'euros)" -->
-\6. Taxe sur la valeur ajoutée
+<!-- tableau id=p048-t122 pages=48 -->
+- **Titre** : 6. Taxe sur la valeur ajoutée
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,7 +1026,6 @@ Mesures de la loi de finances pour 2000
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 49 -->
 
 ### Taxe sur la valeur ajoutée (ligne 1601)
 
@@ -1087,7 +1043,6 @@ La loi de finances initiale pour 2007 estimait la progression économique de la 
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 50 -->
 
 ###### L’évaluation proposée pour 2008
 
@@ -1119,12 +1074,10 @@ Mesures de la loi portant engagement national pour le logement
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 52 -->
 
-### 7. Enregistrement, timbre, autres contributions et taxes indirectes
-
-<!-- tableau id=p052-t104 pages=52-53 unite="(en milliers d'euros)" -->
-\7. Enregistrement, timbre, autres contributions et taxes indirectes
+<!-- tableau id=p052-t104 pages=52-53 -->
+- **Titre** : 7. Enregistrement, timbre, autres contributions et taxes indirectes
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1174,11 +1127,9 @@ Mesures de la loi portant engagement national pour le logement
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 53 -->
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 54 -->
 
 ### Mutations à titre onéreux d’immeubles et droits immobiliers (ligne 1704)
 
@@ -1234,7 +1185,6 @@ Aménagement des droits -244 000
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 55 -->
 
 ### Mutations à titre gratuit par décès (ligne 1706)
 
@@ -1286,7 +1236,6 @@ Hors mesure de périmètre, l’évaluation initiale pour 2007 du montant total 
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 56 -->
 
 Le montant révisé pour 2007 dans ce présent PLF est de 3,6 Md€, soit - 0,25 Md€ par rapport à la LFI, prenant en compte les résultats des encaissements.
 
@@ -1339,7 +1288,6 @@ Avant toute mesure, la prévision de Taxe sur les véhicules de sociétés pour 
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 57 -->
 
 En milliers d'euros
 
@@ -1421,7 +1369,6 @@ Aménagement des droits -300 000
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 58 -->
 
 ### Taxe et droits de consommation sur les tabacs (ligne 1761)
 
@@ -1455,18 +1402,15 @@ Aménagement des droits 10 000
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 59 -->
 
 ## II. Remboursements et dégrèvements
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 60 -->
 
-### Remboursements et dégrèvements
-
-<!-- tableau id=p060-t100 pages=60-61 unite="(en milliers d'euros)" -->
-Remboursements et dégrèvements
+<!-- tableau id=p060-t100 pages=60-61 -->
+- **Titre** : Remboursements et dégrèvements
+- **Unité** : (en milliers d'euros)
 
 | Groupe › Ligne Ss-ligne | Intitulé | Evaluations › initiales pour 2007 | Evaluations › révisées pour 2007 | Ecarts entre les et proposées pour 2008 › Effet de l'évolution spontanée | évaluations révisées pour 2007 et proposées pour 2008 › Autres facteurs de variation | évaluations révisées pour 2007 et proposées pour 2008 › Aménagements des droits | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1520,11 +1464,9 @@ Remboursements et dégrèvements
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 61 -->
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 62 -->
 
 Programme « Remboursements et dégrèvements d’impôts d’État » Des crédits inscrits au programme « Remboursements et dégrèvements d’impôts d’État » : Les remboursements et dégrèvements ont la particularité de venir en atténuation des recettes du budget général. Ils correspondent à des crédits évaluatifs du programme « Remboursements et dégrèvements d’impôts d’État » au sein de la mission « Remboursements et dégrèvements ». Ils sont en partie constitués des remboursements d’impôt sur les sociétés et de TVA dont l’examen détaillé figure dans les commentaires relatifs aux impôts auxquels ils se rapportent (cf. pages 32 et 48). Les remboursements et dégrèvements autres que ceux concernant la TVA et l’impôt sur les sociétés sont pour l’essentiel composés :
 
@@ -1562,7 +1504,6 @@ En tendanciel, la loi de finances initiale pour 2007 supposait une augmentation 
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 63 -->
 
 Les aménagements de droits contenus dans la loi de finances initiale pour 2007 induisaient des restitutions supplémentaires de 0,37 Md€ (amélioration du caractère incitatif de la prime pour l’emploi pour 0,35 Md€, restitutions supplémentaires d’IR pour 0,02 Md€ du fait de la création d'un crédit d'impôt égal à 50 % des dépenses engagées par des exploitants agricoles pour assurer leur remplacement entre le 01/01/2006 et le 31/12/2009) et les mesures votées antérieurement augmentaient le montant des remboursements et dégrèvements d’impôts d’État de 1,3 Md€ (avec notamment : 0,4 Md€ de restitutions au titre du bouclier fiscal institué par l’article 74 de la loi de finances pour 2006, 0,3 Md€ de remboursements et dégrèvements de TIPP au titre de la mesure sur les biocarburants, 0,4 Md€ de versement supplémentaire de prime pour l’emploi provenant de l’amélioration de son caractère incitatif votée en loi de finances pour 2006). Le montant révisé pour 2007 dans le cadre du présent PLF revoit l’évaluation à la hausse de 3,2 Md€ : le montant total de remboursements et dégrèvements d’impôts d’État est évalué à 65,6 Md€ dont 11,9 Md€ de restitutions d’IS (en augmentation de 2,6 Md€ par rapport à la LFI pour 2007 du fait d’importantes restitutions constatées en gestion au profit de grandes entreprises ou groupes), 42,0 Md€ de remboursements de crédits de TVA (en augmentation de 0,7 Md€ par rapport à la LFI du fait de l’impact négatif en matière de comptabilité budgétaire d’un afflux massif de demandes de remboursements de crédits de TVA en début d’année, et rattachées à 2006 en droits constatés) et 11,7 Md€ pour les autres remboursements et dégrèvements. Ces réestimations reposent essentiellement sur les niveaux de remboursements et dégrèvements constatés à ce jour.
 
@@ -1586,7 +1527,6 @@ La présentation du programme, des actions, des objectifs et des indicateurs cor
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 64 -->
 
 ##### Les tendances récentes des remboursements et dégrèvements d’impôts locaux
 
@@ -1640,7 +1580,6 @@ Aménagement des droits 248 000
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 65 -->
 
 <!-- tableau id=p065-t072 pages=65 -->
 | l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie restituée. Création de l’article 200 quaterdecies du CGI. (art 5 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) |  |
@@ -1665,7 +1604,6 @@ Aménagement des droits 248 000
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 66 -->
 
 Mesures de la loi de finances pour 2005
 
@@ -1731,7 +1669,6 @@ Mesures de la loi pour le développement de la participation et de l’actionnar
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 67 -->
 
 <!-- tableau id=p067-t078 pages=67 -->
 |  | Mesures de la loi portant engagement national pour le logement |  |
@@ -1802,7 +1739,6 @@ Mesures de la loi de finances pour 2005
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 68 -->
 
 <!-- tableau id=p068-t072 pages=68 -->
 |  | (article 95) |  |
@@ -1814,18 +1750,15 @@ Mesures de la loi de finances pour 2005
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 69 -->
 
 ## III. Recettes non fiscales
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 70 -->
 
-### Récapitulation des recettes non fiscales
-
-<!-- tableau id=p070-t100 pages=70 unite="(en milliers d'euros)" -->
-Récapitulation des recettes non fiscales
+<!-- tableau id=p070-t100 pages=70 -->
+- **Titre** : Récapitulation des recettes non fiscales
+- **Unité** : (en milliers d'euros)
 
 |  | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1842,7 +1775,6 @@ Récapitulation des recettes non fiscales
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 71 -->
 
 ###### Évaluations pour 2007
 
@@ -1854,7 +1786,6 @@ Après prise en compte des changements de périmètre proposés dans le cadre du
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 72 -->
 
 <!-- tableau id=p072-t071 pages=72 -->
 | Recettes non fiscales | en M€ |
@@ -1884,12 +1815,10 @@ Après prise en compte des changements de périmètre proposés dans le cadre du
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 74 -->
 
-### 1. Exploitations industrielles et commerciales et établissements publics à caractère financier
-
-<!-- tableau id=p074-t136 pages=74 unite="(en milliers d'euros)" -->
-\1. Exploitations industrielles et commerciales et établissements publics à caractère financier
+<!-- tableau id=p074-t136 pages=74 -->
+- **Titre** : 1. Exploitations industrielles et commerciales et établissements publics à caractère financier
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1906,7 +1835,6 @@ Après prise en compte des changements de périmètre proposés dans le cadre du
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 75 -->
 
 ### Produits des participations de l’État dans des entreprises financières (ligne 2110)
 
@@ -1952,12 +1880,10 @@ L’ensemble des révisions apportées aux prévisions de dividendes pour les en
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 76 -->
 
-### 2. Produits et revenus du domaine de l’État
-
-<!-- tableau id=p076-t107 pages=76 unite="(en milliers d'euros)" -->
-\2. Produits et revenus du domaine de l’État
+<!-- tableau id=p076-t107 pages=76 -->
+- **Titre** : 2. Produits et revenus du domaine de l’État
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1974,7 +1900,6 @@ L’ensemble des révisions apportées aux prévisions de dividendes pour les en
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 77 -->
 
 ### Produits et revenus du domaine public et privé non militaire (ligne 2206)
 
@@ -2011,7 +1936,6 @@ Il a été créé en LFI pour 2006 une ligne de recette non fiscale afin d’ide
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 78 -->
 
 ### Produit de la cession d’éléments du patrimoine immobilier de l’État (ligne 2211)
 
@@ -2025,12 +1949,10 @@ Cette ligne retrace la part du produit de la vente d’éléments du patrimoine 
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 80 -->
 
-### 3. Taxes, redevances et recettes assimilées
-
-<!-- tableau id=p080-t122 pages=80-81 unite="(en milliers d'euros)" -->
-\3. Taxes, redevances et recettes assimilées
+<!-- tableau id=p080-t122 pages=80-81 -->
+- **Titre** : 3. Taxes, redevances et recettes assimilées
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2067,11 +1989,9 @@ Cette ligne retrace la part du produit de la vente d’éléments du patrimoine 
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 81 -->
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 82 -->
 
 ### Frais d’assiette et de recouvrement des impôts et taxes établis ou perçus au profit des collectivités locales et de divers organismes (ligne 2309)
 
@@ -2098,7 +2018,7 @@ Effet des mesures du présent projet de loi de finances pour 2008 130 000
 ### Produit des autres amendes et condamnations pécuniaires (ligne 2313)
 
 <!-- tableau id=p082-t637 pages=82 -->
-Le dynamisme des recouvrements observés au cours de l’année 2006 conduisent à relever l’estimation de cette ligne de recette pour 2007 à 860 M€ et à 950 M€ pour 2008.
+- **Titre** : Le dynamisme des recouvrements observés au cours de l’année 2006 conduisent à relever l’estimation de cette ligne de recette pour 2007 à 860 M€ et à 950 M€ pour 2008.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2113,7 +2033,6 @@ Une légère accélération des recettes est prévue sur les derniers mois de l�
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 83 -->
 
 <!-- tableau id=p083-t101 pages=83 -->
 |  | En milliers d'euros |
@@ -2155,7 +2074,6 @@ Cette ligne enregistre les frais d’assiette et de recouvrement de la redevance
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 84 -->
 
 Il est proposé de reconduire ce montant pour 2008.
 
@@ -2195,7 +2113,6 @@ La budgétisation du compte d’affectation spéciale n°902-00 (“ Fonds natio
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 85 -->
 
 <!-- tableau id=p085-t79 pages=85 -->
 |  | En milliers d'euros |
@@ -2239,12 +2156,10 @@ Cette ligne de recette retrace le produit de la taxe sur certaines dépenses pub
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 86 -->
 
-### 4. Intérêts des avances, des prêts et dotations en capital
-
-<!-- tableau id=p086-t122 pages=86 unite="(en milliers d'euros)" -->
-\4. Intérêts des avances, des prêts et dotations en capital
+<!-- tableau id=p086-t122 pages=86 -->
+- **Titre** : 4. Intérêts des avances, des prêts et dotations en capital
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2262,7 +2177,6 @@ Cette ligne de recette retrace le produit de la taxe sur certaines dépenses pub
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 87 -->
 
 ### Intérêts des prêts du Trésor (ligne 2409)
 
@@ -2276,12 +2190,10 @@ Les recettes de cette ligne correspondent aux intérêts des prêts retracés pa
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 88 -->
 
-### 5. Retenues et cotisations sociales au profit de l’État
-
-<!-- tableau id=p088-t122 pages=88 unite="(en milliers d'euros)" -->
-\5. Retenues et cotisations sociales au profit de l’État
+<!-- tableau id=p088-t122 pages=88 -->
+- **Titre** : 5. Retenues et cotisations sociales au profit de l’État
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2294,7 +2206,6 @@ Les recettes de cette ligne correspondent aux intérêts des prêts retracés pa
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 89 -->
 
 ### Prélèvement effectué sur les salaires des conservateurs des hypothèques (ligne 2505)
 
@@ -2302,12 +2213,10 @@ Les évolutions des marchés immobiliers (niveaux et volume des transactions) d�
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 90 -->
 
-### 6. Recettes provenant de l’extérieur
-
-<!-- tableau id=p090-t122 pages=90 unite="(en milliers d'euros)" -->
-\6. Recettes provenant de l’extérieur
+<!-- tableau id=p090-t122 pages=90 -->
+- **Titre** : 6. Recettes provenant de l’extérieur
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2320,7 +2229,6 @@ Les évolutions des marchés immobiliers (niveaux et volume des transactions) d�
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 91 -->
 
 ### Produits des chancelleries diplomatiques et consulaires (ligne 2601)
 
@@ -2348,12 +2256,10 @@ Le produit retracé sur cette ligne résulte de l’adoption par le Conseil de l
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 92 -->
 
-### 7. Opérations entre administrations et services publics
-
-<!-- tableau id=p092-t122 pages=92 unite="(en milliers d'euros)" -->
-\7. Opérations entre administrations et services publics
+<!-- tableau id=p092-t122 pages=92 -->
+- **Titre** : 7. Opérations entre administrations et services publics
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2366,7 +2272,6 @@ Le produit retracé sur cette ligne résulte de l’adoption par le Conseil de l
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 93 -->
 
 ### Reversements de fonds sur les dépenses des ministères ne donnant pas lieu à rétablissement de crédits (ligne 2708)
 
@@ -2374,12 +2279,10 @@ Les reversements de fonds sont affectés à des dépenses au profit d'un ordonna
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 94 -->
 
-### 8. Divers
-
-<!-- tableau id=p094-t114 pages=94 unite="(en milliers d'euros)" -->
-\8. Divers
+<!-- tableau id=p094-t114 pages=94 -->
+- **Titre** : 8. Divers
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2402,7 +2305,6 @@ Les reversements de fonds sont affectés à des dépenses au profit d'un ordonna
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 95 -->
 
 ##### Prélèvements sur les fonds d’épargne gérés par la Caisse des Dépôts et Consignations (lignes 813, 814 et 815)
 
@@ -2438,7 +2340,6 @@ Les recettes en atténuation de trésorerie en provenance du Fonds de stabilisat
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 96 -->
 
 ### Recettes diverses (ligne 2899)
 
@@ -2447,7 +2348,7 @@ En 2007, les recettes de cette ligne s’élèveraient à 490 M€, en baisse se
 Cette ligne enregistre également le remboursement des avances à l’aviation civile pour un montant stable de l’ordre de 200 M€ par an.
 
 <!-- tableau id=p096-t326 pages=96 -->
-En 2008, les recettes de cette ligne s’établiraient à un montant identique à celui retenu pour 2007 majoré d’une mesure de périmètre de 20 M€.
+- **Titre** : En 2008, les recettes de cette ligne s’établiraient à un montant identique à celui retenu pour 2007 majoré d’une mesure de périmètre de 20 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2457,18 +2358,15 @@ En 2008, les recettes de cette ligne s’établiraient à un montant identique �
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 97 -->
 
 ## IV. Prélèvements sur les recettes de l'État
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 98 -->
 
-### 1. Prélèvements sur les recettes de l’État au profit des collectivités territoriales
-
-<!-- tableau id=p098-t107 pages=98 unite="(en milliers d'euros)" -->
-\1. Prélèvements sur les recettes de l’État au profit des collectivités territoriales
+<!-- tableau id=p098-t107 pages=98 -->
+- **Titre** : 1. Prélèvements sur les recettes de l’État au profit des collectivités territoriales
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2492,7 +2390,6 @@ En 2008, les recettes de cette ligne s’établiraient à un montant identique �
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 99 -->
 
 ### Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement (ligne 3101)
 
@@ -2529,7 +2426,6 @@ Le montant de cette dotation, dissociée de la DGF depuis 1986, est indexé comm
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 100 -->
 
 En milliers d'euros
 
@@ -2569,7 +2465,6 @@ Le fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) progresse d
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 101 -->
 
 <!-- tableau id=p101-t79 pages=101 -->
 |  | En milliers d'euros |
@@ -2611,7 +2506,6 @@ La loi du 27 décembre 1994 portant statut fiscal de la Corse a institué un pr�
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 102 -->
 
 <!-- tableau id=p102-t79 pages=102 -->
 |  | En milliers d'euros |
@@ -2643,7 +2537,6 @@ En matière d’investissement, le transfert de compétences des collèges est c
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 103 -->
 
 En milliers d'euros
 
@@ -2677,7 +2570,6 @@ La réforme du taux d’évolution de l’enveloppe normée qui, à compter du 1
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 104 -->
 
 En milliers d'euros
 
@@ -2709,12 +2601,10 @@ Autres facteurs de variation ayant une incidence en 2008 481 650
 
 <!-- p. 106 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 106 -->
 
-### 2. Prélèvements sur les recettes de l’État au profit des Communautés européennes
-
-<!-- tableau id=p106-t115 pages=106 unite="(en milliers d'euros)" -->
-\2. Prélèvements sur les recettes de l’État au profit des Communautés européennes
+<!-- tableau id=p106-t115 pages=106 -->
+- **Titre** : 2. Prélèvements sur les recettes de l’État au profit des Communautés européennes
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2723,7 +2613,6 @@ Autres facteurs de variation ayant une incidence en 2008 481 650
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 107 -->
 
 ### Prélèvement sur les recettes de l’État au profit du budget des Communautés européennes (ligne 3201)
 
@@ -2733,10 +2622,9 @@ Le financement du budget des Communautés européennes est assuré par des resso
 
 Pour 2007, la prévision d’exécution s’établit à ce stade de l’année à 16,838 milliards d’euros. Ce montant représente une baisse de 1 859 millions d’euros par rapport à la LFI dont le détail est présenté dans l’annexe au projet de loi de finances « relations financières avec l’Union européenne » (partie 2.1.). Les deux principaux facteurs contribuant à la baisse de la contribution française sont, pour 1 174 millions d’euros, la prise en compte tardive d’un budget rectificatif 2006 traduisant une sous-exécution massive du budget communautaire, comptabilisée en 2006, et, pour 447 millions d’euros, la révision des bases PNB des Etats membres. Le solde est expliqué par divers mouvements de sens contraire explicités dans l’annexe évoquée supra.
 
-###### Ventilation du prélèvement pour 2007
-
-<!-- tableau id=p107-t311 pages=107 unite="(en M €)" -->
-Ventilation du prélèvement pour 2007
+<!-- tableau id=p107-t311 pages=107 -->
+- **Titre** : Ventilation du prélèvement pour 2007
+- **Unité** : (en M €)
 
 |  |  |
 | --- | --- |
@@ -2753,10 +2641,9 @@ Ventilation du prélèvement pour 2007
 
 Le prélèvement sur recettes au profit de l’Union européenne est évalué à 18,4 milliards d’euros en 2008. Cette estimation repose sur l’avant-projet de budget présenté par la Commission le 2 mai 2007, modifié afin de tenir compte d’une variation prévisible en exécution. Un report de solde excédentaire de l’exercice 2007 de 6,2 milliards d’euros est par ailleurs anticipé sur la base d’une analyse de l’exécution du budget communautaire au 31 juillet 2007. Ce solde viendrait réduire la ressource PNB due par la France en 2008 d’environ 881 millions d’euros. Au total, le montant proposé est en hausse de + 9,3 % par rapport à la prévision d’exécution du prélèvement sur recettes pour 2007. Cette évolution traduit la montée en puissance des différents dispositifs relevant des perspectives financières 2007-2013.
 
-###### Ventilation du prélèvement pour 2008
-
-<!-- tableau id=p107-t597 pages=107 unite="(en M €)" -->
-Ventilation du prélèvement pour 2008
+<!-- tableau id=p107-t597 pages=107 -->
+- **Titre** : Ventilation du prélèvement pour 2008
+- **Unité** : (en M €)
 
 |  |  |
 | --- | --- |
@@ -2777,18 +2664,15 @@ Ventilation du prélèvement pour 2008
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 109 -->
 
 ## V. Fonds de concours
 
 <!-- p. 110 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 110 -->
 
-### Fonds de concours et recettes assimilées
-
-<!-- tableau id=p110-t121 pages=110-114 unite="(en euros)" -->
-Fonds de concours et recettes assimilées
+<!-- tableau id=p110-t121 pages=110-114 -->
+- **Titre** : Fonds de concours et recettes assimilées
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement › LFI 2007 | Autorisations d’engagement › PLF 2008 | Crédits de LFI 2007 | paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
@@ -2962,17 +2846,14 @@ Fonds de concours et recettes assimilées
 
 <!-- p. 114 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 114 -->
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 115 -->
 
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 116 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 116 -->
 
 L’article 51-1° de la loi organique relative aux lois de finances du 1er août 2001 impose de faire figurer en annexe au projet de loi de finances de l’année la liste et l’évaluation par bénéficiaire ou catégorie de bénéficiaires des impositions de toute nature affectées à des personnes morales autres que l’État. Les tableaux qui suivent répondent à cette obligation. Ceux-ci distinguent ainsi les impositions de toute nature affectées :
 
@@ -3010,12 +2891,9 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 117 -->
-
-### Secteur social
 
 <!-- tableau id=p117-t119 pages=117-121 -->
-Secteur social
+- **Titre** : Secteur social
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
@@ -3186,7 +3064,6 @@ Secteur social
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 121 -->
 
 - Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires
 
@@ -3196,7 +3073,6 @@ Secteur social
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 122 -->
 
 <!-- tableau id=p122-t084 pages=122-123 -->
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
@@ -3244,7 +3120,6 @@ Secteur social
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 123 -->
 
 - Fonds de financement des prestations sociales des non-salariés agricoles (FFIPSA)
 
@@ -3254,7 +3129,6 @@ Secteur social
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 124 -->
 
 <!-- tableau id=p124-t091 pages=124 -->
 | Formation professionnelle › Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
@@ -3293,7 +3167,6 @@ Secteur social
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 125 -->
 
 <!-- tableau id=p125-t084 pages=125 -->
 | Description |  | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
@@ -3336,7 +3209,6 @@ Secteur social
 
 <!-- p. 126 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 126 -->
 
 <!-- tableau id=p126-t084 pages=126 -->
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
@@ -3355,7 +3227,7 @@ Taxe destinée à financer le développement des actions de formation profession
 ###### Textes législatifs :
 
 <!-- tableau id=p126-t288 pages=126 -->
-♦ Art. 1635 bis M du Code général des impôts
+- **Titre** : ♦ Art. 1635 bis M du Code général des impôts
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -3373,12 +3245,9 @@ Taxe destinée à financer le développement des actions de formation profession
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 127 -->
-
-### Organismes consulaires
 
 <!-- tableau id=p127-t119 pages=127 -->
-Organismes consulaires
+- **Titre** : Organismes consulaires
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
@@ -3410,12 +3279,9 @@ Organismes consulaires
 
 <!-- p. 128 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 128 -->
-
-### Secteur de l’équipement, du logement, des transports et de l’urbanisme
 
 <!-- tableau id=p128-t119 pages=128-132 -->
-Secteur de l’équipement, du logement, des transports et de l’urbanisme
+- **Titre** : Secteur de l’équipement, du logement, des transports et de l’urbanisme
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
@@ -3592,16 +3458,12 @@ Secteur de l’équipement, du logement, des transports et de l’urbanisme
 
 <!-- p. 132 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 132 -->
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 133 -->
-
-### Secteur agricole
 
 <!-- tableau id=p133-t119 pages=133-143 -->
-Secteur agricole
+- **Titre** : Secteur agricole
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
@@ -3972,13 +3834,11 @@ Secteur agricole
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 143 -->
 
 - Communes
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 144 -->
 
 <!-- tableau id=p144-t084 pages=144-145 -->
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
@@ -4048,18 +3908,14 @@ Secteur agricole
 
 <!-- p. 145 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 145 -->
 
 - Art. 1379, 1379 bis et 1447 à 1479 du Code général des impôts
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 146 -->
-
-### Secteur culturel
 
 <!-- tableau id=p146-t119 pages=146 -->
-Secteur culturel
+- **Titre** : Secteur culturel
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
@@ -4104,7 +3960,6 @@ Secteur culturel
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 147 -->
 
 <!-- tableau id=p147-t084 pages=147 -->
 |  | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
@@ -4124,12 +3979,9 @@ Taxe additionnelle aux droits d’enregistrement et à la taxe de publicité fon
 
 <!-- p. 148 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 148 -->
-
-### Environnement
 
 <!-- tableau id=p148-t119 pages=148-150 -->
-Environnement
+- **Titre** : Environnement
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
@@ -4221,16 +4073,12 @@ Environnement
 
 <!-- p. 150 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 150 -->
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 151 -->
-
-### Divers
 
 <!-- tableau id=p151-t119 pages=151-152 -->
-Divers
+- **Titre** : Divers
 
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
@@ -4307,13 +4155,11 @@ Divers
 
 <!-- p. 152 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 152 -->
 
 - Institut national de prévention et d’éducation pour la santé
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
-<!-- pied-page: 153 -->
 
 <!-- tableau id=p153-t084 pages=153 -->
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |

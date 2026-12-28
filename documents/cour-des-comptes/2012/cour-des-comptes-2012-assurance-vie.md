@@ -28,7 +28,6 @@ errata: []
 ## Janvier 2012
 
 <!-- p. 2 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Sommaire
 
@@ -59,7 +58,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ###### III - Une efficacité et une efficience de l’incitation fiscale difficiles à
 
@@ -81,7 +79,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 #### Les rapports publics de la Cour des comptes consacrés à une évaluation de politique publique
 
@@ -103,7 +100,6 @@ L’indépendance institutionnelle des juridictions financières et statutaire d
 
 <!-- p. 5 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 La contradiction implique que toutes les constatations et appréciations
 
@@ -124,7 +120,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 Les rapports publics de la Cour des comptes, et ses autres travaux publiés, sont accessibles en ligne sur le site Internet de la Cour des comptes : www.ccomptes.fr. Ils sont diffusés par La documentation française.
 
 <!-- p. 6 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Délibéré
 
@@ -138,7 +133,6 @@ Ont participé au délibéré : M. Didier Migaud, Premier président, MM. Christ
 
 <!-- p. 7 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Pierrick Blairon, Philippe Marland, Dominique Schmitt, conseillers maîtres en service extraordinaire.
 
@@ -153,7 +147,6 @@ M. Gérard Terrien, secrétaire général, assurait le secrétariat de la chambr
 Fait à la Cour, le 17 janvier 2012.
 
 <!-- p. 8 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 DELIBERE 9
 
@@ -162,7 +155,6 @@ Le projet de rapport soumis à la chambre du conseil a été préparé, puis dé
 Il a été examiné et approuvé, le 17 novembre 2011, par le comité du rapport public et des programmes de la Cour des comptes, composé de MM. Migaud, premier président, Bénard, procureur général, Picq, Babusiaux, Descheemaeker, Bayle, Bertrand, rapporteur général du comité, Mme Froment-Meurice, MM. Durrleman et Levy, présidents de chambre.
 
 <!-- p. 9 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Introduction
 
@@ -184,7 +176,6 @@ Le souci des pouvoirs publics de développer l’épargne en assurance-vie est a
 
 <!-- p. 10 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Le Vème plan quinquennal de novembre 1965 a jeté les bases d’une politique en faveur de l’assurance-vie qui s’insère aujourd’hui dans l’ensemble des nombreuses interventions publiques en faveur de l’épargne financière ou non financière.
 
@@ -205,7 +196,6 @@ Au surplus, l’assurance-vie est confrontée pour l’avenir à un changement d
 Le contexte macro économique, qui a été très favorable depuis une trentaine d’années, est moins porteur et risque de le rester. Par ailleurs, les nouvelles réglementations comptable (IFRS) et prudentielle (directive européenne de Solvabilité 2) impactent négativement le modèle des entreprises d’assurance et leur capacité à investir dans des actifs risqués et volatils comme les actions. Enfin, une concurrence se profile avec le secteur bancaire dans la collecte de dépôts : ce secteur, concerné lui-même par de nouvelles réglementations prudentielles issues de la
 
 <!-- p. 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 INTRODUCTION 13
 
@@ -227,7 +217,6 @@ Enfin, la Cour a procédé, dans le cadre de sa procédure habituelle de contrad
 
 <!-- p. 12 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Des simulations de l’impact de la fiscalité de l’assurance-vie pour différents cas-types de ménages et une analyse comparative des prélèvements obligatoires sur différents produits d’épargne ont été réalisées par la Cour et soumises à la validation de l’administration fiscale.
 
@@ -254,7 +243,6 @@ La Cour n’a pas jugé indispensable de réaliser par elle-même des sondages a
 L’évaluation a été établie dans la limite des données et statistiques disponibles issues de la Banque de France, de l’INSEE, des fédérations professionnelles de l’assurance, de la direction générale du Trésor et de la direction de la législation fiscale et, pour les comparaisons internationales, de l’OCDE et de certains services économiques à l’étranger.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 INTRODUCTION 15
 
@@ -291,7 +279,6 @@ Dans ces deux derniers chapitres, la Cour livre ses propres conclusions après a
 Par la place qu’elle occupe aujourd’hui dans le patrimoine des ménages et, en conséquence, le rôle qu’elle joue dans le fonctionnement de l’économie, l’assurance-vie constitue un enjeu majeur de politique publique. L’instabilité du contexte économique et financier ainsi que les évolutions des cadres réglementaire et prudentiel qui placent l’assurance-vie dans une situation inédite, en renforcent encore l’importance. Ce contexte nouveau a conduit la Cour à analyser la politique en faveur de l’épargne en assurance-vie et en tirer des enseignements utiles pour l’avenir en cohérence avec l’objectif plus général de rétablissement des comptes publics.
 
 <!-- p. 15 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Chapitre I
 
@@ -315,7 +302,6 @@ L’histoire institutionnelle de l’assurance remonte à Louis XIV lorsqu’il 
 
 <!-- p. 16 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Au lendemain de la seconde guerre mondiale, l’assurance-vie est un produit très réglementé : les frais, les modalités de distribution ou de souscription sont fixés par voie réglementaire. Le 13 mars 1947, la signature de la convention collective des cadres oblige les grandes entreprises à souscrire des contrats de protection collectifs : cette évolution introduit la possibilité de négocier les tarifs d’un contrat d’assurance alors que les contrats individuels demeurent très réglementés.
 
@@ -334,7 +320,6 @@ Historiquement, l’assurance-vie relève d’une conception civile apparue trè
 Les contrats d’assurance-vie reposent sur un aléa auquel leur validité est subordonnée et qui est un élément de la cause des obligations du souscripteur et de l’assureur. Cet aléa porte sur la durée de la vie humaine. Il s’agit donc d’un risque viager.
 
 <!-- p. 17 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 19
 
@@ -356,7 +341,6 @@ La formation d’un capital, qui dans les contrats les plus courants est à vers
 
 <!-- p. 18 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 versent appartiennent à l’assureur et qu’ils ont en contrepartie de ce « dessaisissement » de patrimoine, un droit à une prestation consistant à recevoir un capital ou une rente. Ainsi, si les contrats d’assurance en cas de décès gardent un lien conditionnel avec le risque qu’ils couvrent et relèvent bien de la philosophie de l’assurance, il n’en est plus tout à fait de même pour certaines formes d’assurance en cas de vie assorties désormais systématiquement d’une contre-assurance en cas de décès ou d’assurance-vie dite « mixte ».
 
@@ -373,7 +357,6 @@ Assurance-vie en cas de décès. L’objet d’un tel contrat est de garantir à
 [^7]: 7 Les bons de capitalisation sont de purs produits d’épargne et présentent la particularité de pouvoir être souscrits sous forme nominative ou anonyme. Dans cette seconde hypothèse, le souscripteur ou le détenteur du bon refuse que son identité et son domicile soient révélés à l’administration fiscale par l’établissement payeur. Les bons anonymes souscrits depuis le 1er janvier 1998 supportent une fiscalité dissuasive (prélèvement forfaitaire libératoire de 60 %).
 
 <!-- p. 19 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 21
 
@@ -397,7 +380,6 @@ Assurance-vie mixte. Les contrats d’assurance-vie mixtes tendent à la fois à
 
 <!-- p. 20 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Distinction entre les contrats d’assurance-vie mixte et les contrats d’assurance en cas de vie assortis d’une contre-assurance
 
@@ -418,7 +400,6 @@ C’est surtout la notion de contrat « rachetable »8 qui fonde l’opinion que
 [^8]: 8 De nombreux contrats n’ont pas de valeur de rachat : assurance temporaire en cas de décès, rente viagère immédiate ou en cours de service, assurance de capitaux de survie ou rente de survie, assurance en cas de vie sans contre-assurance et rente viagère sans contre-assurance.
 
 <!-- p. 21 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 23
 
@@ -426,10 +407,8 @@ Le tableau ci-dessous montre une hausse des rachats effectués avant le terme du
 
 ###### Tableau 1 : Prestations payées au titre de contrats
 
-###### d’assurance-vie
-
 <!-- tableau id=p021-t330 pages=21 -->
-d’assurance-vie
+- **Titre** : d’assurance-vie
 
 |  | Sinistres décès | Capitaux échus | Versements de rentes | Rachats | Total des prestations payées |
 | --- | --- | --- | --- | --- | --- |
@@ -437,9 +416,9 @@ d’assurance-vie
 | En % des prestations totales | 25,5 % | 23,6 % | 6,7 % | 44,2 % | 100 % |
 | 2010 (Md€) | 23,8 | 6,6 | 4,1 | 58,2 | 92,7 |
 | En % des prestations totales | 25,7 % | 7,1 % | 4,4 % | 62,8 % | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données Fédération française des sociétés d’assurances)
+- **Source** : Cour des comptes (données Fédération française des sociétés d’assurances)
+<!-- /tableau -->
 
 L’assurance-vie offre également aux épargnants de nombreuses possibilités pour « préparer leur retraite », que ce soit dans le cadre de l’entreprise ou à titre privé, sous la forme de produits dédiés ou non :
 
@@ -455,7 +434,6 @@ dans le cadre de l’entreprise (contrats dénommés article 39, article 82 ou a
 
 <!-- p. 22 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ##### 3 - Les différents supports d’investissement des contrats d’assurance-vie
 
@@ -478,7 +456,6 @@ Ces quatre types de support peuvent chacun recouvrir des réalités diverses. Un
 [^9]: 9 Loi n°2005-842 du 26 juillet 2005 et décret n°2006-921 du 26 juillet 2006.
 
 <!-- p. 23 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 25
 
@@ -498,7 +475,6 @@ Enfin, pour répondre à la demande des épargnants qui utilisent de moins en mo
 
 <!-- p. 24 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 b) Une préférence pour la sécurité et la liquidité
 
@@ -513,7 +489,6 @@ Un facteur très important du succès de l’assurance-vie provient de la sécur
 Un inconvénient de l’assurance-vie peut résider finalement dans les perspectives de rendement lorsque le contrat est maintenu en euros. Toutefois, cet inconvénient est largement compensé par la sécurité sur le capital, alors que des placements plus rentables sont plus risqués : les épargnants gardent en mémoire le krach immobilier de 1990-1991 et les crises boursières se sont succédé depuis les années 2000.
 
 <!-- p. 25 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 27
 
@@ -549,7 +524,6 @@ Cette croissance s’est réalisée au détriment, d’une part, des dépôts no
 
 <!-- p. 26 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 L’assurance-vie a également bénéficié, par un phénomène de report, de la diminution de l’épargne sur les supports monétaires dont le rendement a été pénalisé par les faibles taux d’intérêt pratiqués au cours de la dernière décennie, et du recul de l’épargne en actions après chaque crise boursière. Si la proportion des actions dans le patrimoine financier des ménages est supérieure en 2010 à celle de 1997 (respectivement 19 % et 16 %), elle avait atteint 22 % en 2000 et 200710.
 
@@ -562,7 +536,6 @@ A ce jour, plus de 20 millions de contrats ont été souscris par 17 millions de
 Les provisions mathématiques12 des entreprises d’assurance-vie, qui représentent les engagements vis-à-vis des assurés, sont passées de 189,6 Md€ en 1992 à 1 317,5 Md€ fin 2010 (source Fédération française des sociétés d’assurances)13. Elles ont été multipliées par sept, soit bien 10 Le compte financier des ménages dont les données sont utilisées ici, est établi en valeur de marché, ce qui explique en partie les évolutions de la part représentée par les valeurs mobilières. 11 Source : comptes financiers des ménages de l’Eurosystème (décembre 2010). Ces comptes ne permettent pas toutefois de distinguer précisément entre part investie en assurance-vie et part investie en fonds de pension. 12 Les provisions mathématiques représentent les provisions que les assureurs doivent constituer pour faire face, à tout moment, à leurs engagements vis-à-vis des assurés. La notion d’encours utilisée par la Fédération française des sociétés d’assurances comprend en outre la provision pour participation aux bénéfices qui revient également aux assurés. 13 Le compte financier des ménages de la Banque de France indique en décembre 2010 1 360 Md€, soit un écart d’environ 40 Md€, qui s’explique par un périmètre
 
 <!-- p. 27 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 29
 
@@ -616,7 +589,6 @@ différent (comptabilisation des institutions de retraite professionnelle (IRP) 
 
 <!-- p. 28 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ###### Graphique 3 : Provisions mathématiques par type de support
 
@@ -701,7 +673,6 @@ Cette diminution des encours est la conséquence de la baisse des primes versée
 La crise financière de 2008 a certes accentué la décrue des souscriptions de supports en unités de compte, mais ce phénomène remonte en fait au début des années 2000. Il s’explique essentiellement par l’aversion au risque des ménages : la part des unités de compte était maximale avant chaque crise boursière. La chute des rendements et les pertes occasionnées pour les épargnants conduisent à une désaffection pour ce support. Si la crise financière n’a pas modifié l’aversion au risque des ménages, elle en a renforcé la perception.
 
 <!-- p. 29 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 31
 
@@ -725,14 +696,11 @@ Le taux de détention élevé s’observe pour toutes les catégories d’éparg
 
 <!-- p. 30 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 De même, l’analyse par niveau de patrimoine montre qu’entre 2004 et 2010, la détention d’assurance-vie a progressé pour toutes les catégories.
 
-###### Tableau 2 : Taux de détention par tranche de patrimoine (%)
-
 <!-- tableau id=p030-t276 pages=30 -->
-Tableau 2 : Taux de détention par tranche de patrimoine (%)
+- **Titre** : Tableau 2 : Taux de détention par tranche de patrimoine (%)
 
 | Montant de patrimoine global déclaré | 2004 | 2010 |
 | --- | --- | --- |
@@ -747,9 +715,9 @@ Tableau 2 : Taux de détention par tranche de patrimoine (%)
 | › De 225 000 € à moins de 300 000 € | 47,1 % | 47,9 % |
 | › De 300 000 € à moins de 450 000 € | 49,8 % | 56,2 % |
 | › 450 000 € ou plus | 62,8 % | 69,1 % |
-<!-- /tableau -->
 
-Source : INSEE, enquêtes Patrimoine 2004 et 2010
+- **Source** : INSEE, enquêtes Patrimoine 2004 et 2010
+<!-- /tableau -->
 
 Le succès de l’assurance-vie, qui a concerné toutes les catégories d’épargnants, ne doit cependant pas masquer que, comme le patrimoine des ménages, les encours des contrats d’assurance-vie sont très concentrés dans les tranches hautes de la distribution. Ils le sont même plus que les patrimoines.
 
@@ -760,16 +728,13 @@ Selon l’enquête Patrimoine de l’INSEE et dans les limites soulignées par l
 [^16]: 16 L’INSEE souligne des défauts de couverture de son enquête liés à des phénomènes de sous-estimation volontaire ou involontaire de la part des ménages interrogés. De fait, les encours d’assurance-vie constatés dans l’enquête couvrent moins de la moitié des encours calculés en comptabilité nationale. 17 L’INSEE estime le nombre de ménages à 27 millions.
 
 <!-- p. 31 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 33
 
 ###### Tableau 3 : Répartition des encours d’assurance-vie par
 
-###### ménage classé par décile de patrimoine (%)
-
 <!-- tableau id=p031-t203 pages=31 -->
-ménage classé par décile de patrimoine (%)
+- **Titre** : ménage classé par décile de patrimoine (%)
 
 | Décile de patrimoine | Patrimoine brut de l’ensemble des ménages | Encours d’assurance-vie |
 | --- | --- | --- |
@@ -784,9 +749,9 @@ ménage classé par décile de patrimoine (%)
 | › 9ème décile | 17,0 % | 12,9 % |
 | › 10ème décile | 48,0 % | 64,8 % |
 | Total | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : données INSEE, enquête Patrimoine 2010
+- **Source** : données INSEE, enquête Patrimoine 2010
+<!-- /tableau -->
 
 La concentration des encours des contrats d’assurance-vie est plus marquée que celle du patrimoine des ménages. Les contrats les plus importants sont en réalité concentrés sur une petite fraction du dernier décile.
 
@@ -800,7 +765,6 @@ Selon l’enquête Patrimoine 2010 de l’INSEE, l’encours moyen détenu en as
 
 <!-- p. 32 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 c) Une place particulière dans l’allocation du patrimoine
 
@@ -847,7 +811,6 @@ Pour les deux premiers déciles, l’essentiel du patrimoine financier est const
 Cette concentration peut s’expliquer par la répartition du patrimoine entre générations : le patrimoine étant concentré par les plus âgés, ces derniers privilégient la détention d’une assurance-vie, dans une logique de transmission de leur patrimoine. Elle s’explique aussi par les comportements d’épargne des ménages : dès lors que l’on arrive dans le troisième décile de patrimoine (patrimoines supérieurs à 12 000 €), la part des livrets et autres supports diminue au profit de l’assurance-vie car leurs encours sont plafonnés.
 
 <!-- p. 33 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 35
 
@@ -869,7 +832,6 @@ Ainsi, dans l’enquête Patrimoine de l’INSEE, la motivation de financer un c
 
 <!-- p. 34 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ###### Les principaux résultats des enquêtes par sondage
 
@@ -888,7 +850,6 @@ La motivation « retraite » n’est certes pas exclusive d’autres motivations
 [^19]: 19 Cette méthodologie a été examinée au cours de l’évaluation avec les producteurs des sondages.
 
 <!-- p. 35 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 37
 
@@ -924,7 +885,6 @@ Cette constatation invite à s’interroger sur les incitations mises en place p
 
 <!-- p. 36 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 b) Des profils d’assurés très différents
 
@@ -945,7 +905,6 @@ environ 25 % des encours. Les montants épargnés sont inférieurs à 200 000 �
 quart des encours, parmi lesquels seule la moitié possède des contrats d’un montant élevé. Les contrats sont en général négociés entre l’assuré et l’établissement financier, et peuvent donner lieu à une gestion sous mandat très personnalisée. La part des unités de compte est moins importante que pour la précédente catégorie : ces épargnants disposent d’autres actifs financiers (PEA, valeurs mobilières) et paraissent rechercher dans l’assurance-vie la sécurisation du capital dans l’optique de préparer la transmission de leur patrimoine. Ces trois catégories ne seraient pas sensibles aux mêmes incitations. La première, qui utilise en fait l’assurance-vie comme un livret non plafonné, est très sensible aux avantages liés à la liquidité du produit et probablement moins aux incitations fiscales. La deuxième dont l’objectif dominant semble être plutôt la recherche de rendement pourrait être plus sensible au rendement réel du produit et donc aux conditions d’imposition du revenu généré par le contrat. La dernière catégorie
 
 <!-- p. 37 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 39
 
@@ -1001,7 +960,6 @@ Les caractéristiques de la distribution ne sont pas complètement une spécific
 
 <!-- p. 38 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 distribution dominant dans la plupart des pays européens, avec une part de marché de 81 % au Portugal, de 72 % en Espagne, de 62 % en Italie et de 44 % en Belgique. D’autres pays se caractérisent par des répartitions différentes entre les modes de distribution. Ainsi, en Allemagne, où la part de marché de la bancassurance est inférieure à 20 %, le mode de distribution principal est celui des agents (55 % de parts de marché), tout comme aux Pays-Bas. Au Royaume-Uni, les courtiers assurent plus de 60 % de la distribution, comme en Irlande où ils représentent 45 %21.
 
@@ -1014,7 +972,6 @@ D’autres modes de distribution existent, comme la vente par courrier, par la g
 Plusieurs facteurs expliquent l’essor de la bancassurance intervenu depuis le milieu des années 1980, concomitamment au développement du marché de l’assurance-vie. D’une part, l’environnement réglementaire français le permettait, contrairement à la situation prévalant dans certains pays (interdiction pour les banques de vendre des produits d’assurance aux Etats-Unis jusqu’en 1999, interdiction faite aux banques et aux 21 Comité européen des assurances, European Insurance in Figures, novembre 2010.
 
 <!-- p. 39 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 41
 
@@ -1034,7 +991,6 @@ De même, la distribution du plan d’épargne retraite populaire (PERP) n’a p
 
 <!-- p. 40 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Par ailleurs, l’incitation à la souscription d’unités de compte dans les contrats d’assurance-vie a été certes soutenue par le contexte boursier haussier des années 2000 et le vote de l’amendement Fourgous22. Elle doit aussi beaucoup à la rentabilité retirée par les réseaux : la marge réalisée sur la vente d’unités de compte atteint plus du double de celle réalisée sur les contrats en euros et le risque est, en outre, porté par l’assuré. Dans ce contexte, les réseaux de distribution ont tous mis en place des dispositifs visant à vendre des contrats en unités de compte.
 
@@ -1055,7 +1011,6 @@ Depuis près de cinquante ans, l’Etat a affiché deux objectifs distincts mais
 [^22]: 22 L’amendement Fourgous, voté en 2005, permet de convertir un contrat en euros en un contrat multi-supports sans perte de l’avantage fiscal acquis, à la condition d’investir au moins 20 % des capitaux sur des unités de compte.
 
 <!-- p. 41 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 43
 
@@ -1077,7 +1032,6 @@ La dépense fiscale liée à l’exonération ou à l’imposition réduite des 
 
 <!-- p. 42 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 En revanche, les avantages fiscaux consentis en matière successorale, qui ne sont pas classés en dépenses fiscales ni même considérés comme une modalité particulière du calcul de l’impôt (cf. infra), n’y sont pas mentionnés.
 
@@ -1096,7 +1050,6 @@ Toutes les personnalités consultées ont confirmé le lien existant entre le mo
 [^24]: 24 Ratio de l’encours des contrats d’assurance-vie rapporté à l’encours total des placements financiers des ménages avec une cible pour 2011 de 40 %. 25 Rapport des placements finançant les entreprises sur le total des placements des compagnies d’assurance dans le cadre des contrats d’assurance-vie avec une cible de 50 %.
 
 <!-- p. 43 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 45
 
@@ -1120,7 +1073,6 @@ Enfin, les pouvoirs publics ont visé dans le passé explicitement le financemen
 
 <!-- p. 44 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 L’autre modalité de financement de l’économie que constitue la participation des assureurs au financement de la dette de l’Etat a évolué avec le temps. Elle n’était pas encore d’actualité dans le contexte d’excédents budgétaires des années soixante et du début des années soixante-dix.
 
@@ -1135,7 +1087,6 @@ Toutefois, les assureurs continuent de détenir une part significative, bien que
 [^27]: 27 L’article R. 332-3 du code des assurances prévoyait en effet que les actifs non obligataires ne pouvaient représenter plus de 66 % de l’ensemble des actifs détenus par une entreprise d’assurance. Les assureurs français y trouvaient néanmoins un avantage financier dans la mesure où les rendements sur les obligations du Trésor intégraient une prime de risque élevée. 28 Une base diversifiée (notamment en termes de catégorie d’investisseurs ou d’origine géographique) permet d’absorber plus facilement un choc qui affecterait une catégorie spécifique d’acheteurs. Par ailleurs, la concurrence entre les acheteurs permet d’optimiser les conditions de financement de la dette. Enfin, l’appel à des créanciers étrangers contribue à limiter l’effet d’éviction au niveau national au détriment de l’investissement privé domestique.
 
 <!-- p. 45 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 47
 
@@ -1161,7 +1112,6 @@ Avec la mondialisation du marché des capitaux et l’intégration croissante de
 
 <!-- p. 46 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Dans ce contexte, l’évaluation a fait ressortir qu’il n’est plus aussi pertinent que par le passé de chercher à orienter l’épargne nationale vers le financement des entreprises résidentes.
 
@@ -1182,7 +1132,6 @@ Comme l’a rappelé la Fédération française des sociétés d’assurances, l
 [^30]: 30 Le taux de détention par les non-résidents de l’ensemble des valeurs cotées françaises a connu une évolution parallèle au cours de cette période.
 
 <!-- p. 47 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 49
 
@@ -1202,7 +1151,6 @@ Le régime fiscal de l’assurance-vie est d’une grande complexité. Il compor
 
 <!-- p. 48 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ##### 1 - La fiscalité des revenus comme incitation à la détention longue
 
@@ -1231,7 +1179,6 @@ capital reçu par le bénéficiaire du contrat d’assurance-vie en cas de déc�
 [^32]: 32 L’article 68 de la loi de finances pour 1980 a instauré le premier encadrement fiscal des transmissions de capitaux grâce à l’assurance-vie, en soumettant aux droits de mutation à titre gratuit, sous un abattement de 100 000 FF, les capitaux issus de contrats jugés trop proches d’une donation. Tel était le cas des contrats dont les trois quarts du capital avaient été versés en quatre annuités au plus et dont le souscripteur avait plus de 66 ans à la date de conclusion.
 
 <!-- p. 49 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 51
 
@@ -1251,7 +1198,6 @@ Les produits des contrats d’assurance-vie sont imposés comme des revenus tir�
 
 <!-- p. 50 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 b) … à une fiscalité structurée pour servir une politique publique
 
@@ -1276,7 +1222,6 @@ contrats de plus de huit ans sont abattus, avant imposition, de 4 600 € pour u
 [^34]: 34 Le titulaire d’un contrat de ce type ayant choisi de conserver l’anonymat voit ses produits taxés forfaitairement au taux de 60 %. 35 Les produits détenus par des non-résidents sont taxés obligatoirement à un prélèvement forfaitaire libératoire.
 
 <!-- p. 51 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 53
 
@@ -1296,7 +1241,6 @@ La méthode retenue par l’administration fiscale pour procéder au chiffrage a
 
 <!-- p. 52 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ###### Graphique 7 : Coût estimé de la dépense fiscale n° 140119 (M€)
 
@@ -1311,7 +1255,6 @@ De surcroît, les changements méthodologiques opérés ne permettent ni au Parl
 [^37]: 37 La révision de la méthode par l’inspection générale des finances a été publiée par le comité d’évaluation des dépenses fiscales et des niches sociales dans son rapport de juin 2011 (annexe 1 de l’annexe B, pp. 20 à 24).
 
 <!-- p. 53 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 55
 
@@ -1335,7 +1278,6 @@ des générations les plus anciennes de contrats. Les produits taxables aujourd�
 
 <!-- p. 54 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ##### 3 - L’ambiguïté du statut de l’assurance-vie au regard de l’impôt de solidarité sur la fortune et des droits de succession
 
@@ -1354,7 +1296,6 @@ patrimoine latent
 Cette solution apportée par la doctrine fiscale affaiblit la conception civile de l’assurance-vie. En effet, la justification apportée à l’intégration dans l’assiette de l’impôt de solidarité sur la fortune (ISF) s’agissant des contrats rachetables (« ils représentaient, du fait même de 40 Source : direction de la législation fiscale.
 
 <!-- p. 55 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 57
 
@@ -1380,16 +1321,13 @@ L’exception : les primes versées après l’âge de 70 ans ne sont pas inclus
 
 <!-- p. 56 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Il était apparu, en même temps que croissait l’encours en assurance-vie, que l’exclusion de la succession permettait trop aisément un contournement des règles fiscales par une conversion du patrimoine sous forme d’assurance-vie en vue de la transmission44. Un garde-fou est donc prévu par l’article 757 B du code général des impôts, qui prévoit que la fraction du capital versé au bénéficiaire correspondant aux primes versées par le défunt après l’âge de 70 ans est assujettie aux droits de mutation à titre gratuit sous le bénéfice d’un abattement de 30 500 €.
 
 Le tableau suivant présente l’architecture de la fiscalité sur les transmissions.
 
-###### Tableau 4 : Fiscalité des transmissions d’assurance-vie
-
 <!-- tableau id=p056-t354 pages=56 -->
-Tableau 4 : Fiscalité des transmissions d’assurance-vie
+- **Titre** : Tableau 4 : Fiscalité des transmissions d’assurance-vie
 
 | Date de souscription du contrat | Primes versées | Primes versées |
 | --- | --- | --- |
@@ -1407,7 +1345,6 @@ Les professionnels du secteur considèrent que l’activité d’assurance, à l
 [^43]: 43 Cet abattement unique est appliqué sur le volume total des primes versées par l’assuré après 70 ans, y compris lorsqu’il y a plusieurs contrats d’assurance-vie sur sa seule tête. 44 La documentation fiscale du ministère du budget, des comptes publics et de la fonction publique (DB 7 G 2132) précise en effet que « pour limiter de telles pratiques, l'article 68 de la loi n° 80-30 du 18 janvier 1980 prévoyait l'assujettissement aux droits de mutation par décès des sommes versées par un assureur à raison du décès de l'assuré, sous certaines conditions et au-delà d'un certain seuil. Le dispositif issu de la loi du 18 janvier1980 précitée donnant lieu à des difficultés d'application, l'article 26-1 de la loi de finances rectificative pour 1991 a modifié les critères d'imposition. ».
 
 <!-- p. 57 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 59
 
@@ -1429,7 +1366,6 @@ L’assurance-vie s’est développée dans un contexte particulièrement favora
 
 <!-- p. 58 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Elle est confrontée aujourd’hui à un changement de contexte majeur. L’attractivité des rendements est menacée en raison, de manière au moins conjoncturelle, du tassement des marchés actions et, à plus long terme, de la hausse des taux d’intérêt. L’application des nouvelles règles comptables (IFRS) et prudentielles (Solvabilité 2) va impacter négativement le modèle des entreprises d’assurance et limiter leur capacité à investir dans les actifs risqués comme les actions, ce qui contribuera à peser sur les rendements servis. Enfin, une concurrence s’installe avec le secteur bancaire pour la collecte des dépôts. Ce secteur qui va être soumis aux nouvelles règles prudentielles de Bâle 3, est le premier distributeur de contrats d’assurance-vie dans le cadre de la bancassurance avec une part de marché de 61 %.
 
@@ -1446,7 +1382,6 @@ Ainsi, la forte croissance des encours, leur répartition très concentrée au s
 L’assurance-vie, dont le poids dans l’épargne financière des ménages a augmenté de 50 % depuis 1997, en est devenue le premier support grâce à une combinaison unique d’avantages alliant sécurité, souplesse, liquidité et rendement, ce qui correspond aux attentes des épargnants.
 
 <!-- p. 59 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ENJEUX DE LA POLITIQUE PUBLIQUE 61
 
@@ -1463,7 +1398,6 @@ Toutefois, les travaux conduits au cours de l’évaluation ont aussi fait resso
 - le régime fiscal de l’assurance-vie se caractérise par sa grande complexité. L’alourdissement des prélèvements sociaux et fiscaux sur l’assurance-vie au cours des trente dernières années n’a pas fait obstacle à son développement rapide. La taxation au titre des revenus de l’assurance-vie qui vise à inciter à allonger la durée de détention de l’épargne, constitue une dépense fiscale dont le coût, estimé à 1 Md€ pour 2012, va très vraisemblablement augmenter à moyen terme d’après les analyses menées en collaboration avec la direction de la législation fiscale. Le régime fiscal des transmissions demeure largement rattaché à la conception civile du contrat. Son coût n’est pas considéré comme une dépense fiscale. Aucune donnée n’a pu être fournie par l’administration à la Cour sur son impact budgétaire.
 
 <!-- p. 61 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Chapitre II
 
@@ -1481,7 +1415,6 @@ Pour les pouvoirs publics, l’objectif assigné à la fiscalité de l’assuran
 
 <!-- p. 62 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ### A - La gestion financière des assureurs
 
@@ -1498,7 +1431,6 @@ Par ailleurs, les nouvelles normes comptables et prudentielles vont favoriser la
 [^45]: 45 Projet annuel de performances pour 2012 de la mission « Engagements financiers de l’Etat ».
 
 <!-- p. 63 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 65
 
@@ -1520,7 +1452,6 @@ C’est pour développer les placements en actions qu’a été introduite dans 
 
 <!-- p. 64 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ### B - La structure des placements
 
@@ -1530,10 +1461,8 @@ D’après les statistiques de la Fédération française des sociétés d’ass
 
 Le secteur de l’assurance-vie détient 825 Md€ d’actifs d’entreprise sur 940 Md€ (dont 225 Md€ en actions sur 291 Md€).
 
-###### Tableau 5 : Placements des entreprises d’assurance (fin 2010)
-
 <!-- tableau id=p064-t478 pages=64 -->
-Tableau 5 : Placements des entreprises d’assurance (fin 2010)
+- **Titre** : Tableau 5 : Placements des entreprises d’assurance (fin 2010)
 
 | Catégorie d’actif | Répartition (%) | Md€ |
 | --- | --- | --- |
@@ -1548,14 +1477,13 @@ Tableau 5 : Placements des entreprises d’assurance (fin 2010)
 | Actifs monétaires | 6 % | 104 |
 | Autres actifs | 5 % | 85 |
 | Total | 100 % | 1 684 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : Fédération française des sociétés d’assurances, placements en valeur de réalisation)
+- **Source** : Cour des comptes (données : Fédération française des sociétés d’assurances, placements en valeur de réalisation)
+<!-- /tableau -->
 
 [^49]: 49 Sous réserve qu’un minimum de 20 % de l'épargne transférée soit investi en unités de compte. 50 Les actifs gérés sont supérieurs aux encours représentant les engagements envers les assurés.
 
 <!-- p. 65 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 67
 
@@ -1575,7 +1503,6 @@ En outre, il est contestable par principe que le secteur professionnel qui met e
 
 <!-- p. 66 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ##### 2 - La contribution décroissante des assureurs au financement de la dette de l’Etat
 
@@ -1598,7 +1525,6 @@ S’agissant des placements des assureurs, plusieurs facteurs expliquent une ori
 [^52]: 52 Et 15,7 % de l’ensemble de la dette négociable. 53 Expression utilisée par tous les acteurs.
 
 <!-- p. 67 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 69
 
@@ -1608,10 +1534,8 @@ Compte tenu du principe de congruence monétaire, les investissements des entrep
 
 ###### Tableau 6 : Nature et origine géographique des actifs détenus
 
-###### par les entreprises d’assurance (2010)
-
 <!-- tableau id=p067-t384 pages=67 -->
-par les entreprises d’assurance (2010)
+- **Titre** : par les entreprises d’assurance (2010)
 
 |  | Ensemble du portefeuille | Répartition résident / non résident |
 | --- | --- | --- |
@@ -1633,15 +1557,14 @@ par les entreprises d’assurance (2010)
 | › Entreprises résidentes |  | 49,0 % |
 | ›› Entreprises non-résidentes |  | 51,0 % |
 | Total placements | 100 % | - |
-<!-- /tableau -->
 
-Source : Cour des comptes (données Fédération française des sociétés d’assurances, placements en valeur de réalisation)
+- **Source** : Cour des comptes (données Fédération française des sociétés d’assurances, placements en valeur de réalisation)
+<!-- /tableau -->
 
 [^54]: 54 Bulletin de la Banque de France n° 185, 3ème trimestre 2011.
 
 <!-- p. 68 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Dans la répartition des placements des assureurs, la part des entreprises résidentes est de 68,1 % pour les actions55 et de 39,7 % pour les obligations d’entreprise.
 
@@ -1649,10 +1572,8 @@ Toutefois, si la part des placements des assureurs investis en actions et obliga
 
 ###### Tableau 7 : Placements des assureurs en actifs d’entreprise
 
-###### (actions et obligations)
-
 <!-- tableau id=p068-t372 pages=68 -->
-(actions et obligations)
+- **Titre** : (actions et obligations)
 
 |  | Entreprises résidentes › Md€ | Entreprises résidentes › % | Entreprises non-résidentes › Md€ | Entreprises non-résidentes › % | Ensemble › Md€ | Ensemble › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,14 +1587,13 @@ Toutefois, si la part des placements des assureurs investis en actions et obliga
 | › Actions | 235 | 68,8 | 107 | 31,2 | 342 | 100 |
 | Total | 407 | 56,0 | 320 | 44,0 | 726 | 100 |
 | Part dans le total des placements | - | 29,2% | - | 22,9 % | - | 52,1 % |
-<!-- /tableau -->
 
-Source : Fédération française des sociétés d’assurances, calculs Cour des comptes (le total des placements des entreprises d’assurance est estimé par la Fédération française des sociétés d’assurances à 1 251 Md€ fin 2007 et à 1 684 Md€ fin 2010)
+- **Source** : Fédération française des sociétés d’assurances, calculs Cour des comptes (le total des placements des entreprises d’assurance est estimé par la Fédération française des sociétés d’assurances à 1 251 Md€ fin 2007 et à 1 684 Md€ fin 2010)
+<!-- /tableau -->
 
 [^55]: 55 Alors que le poids du marché boursier français dans la capitalisation mondiale n’est que de 5 % environ.
 
 <!-- p. 69 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 71
 
@@ -1695,7 +1615,6 @@ La part des portefeuilles investie en actions a également sensiblement baissé 
 
 <!-- p. 70 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Europe58, la part des actions dans le bilan des assureurs européens est passée, au cours de la décennie 2000, de 25 % à 5 % en moyenne, ce qui correspondrait à un désinvestissement d’environ 400 Md€.
 
@@ -1714,7 +1633,6 @@ La législation européenne interdit aux Etats membres d’imposer des règles d
 [^58]: 58 Business Europe, anciennement Union des industries de la communauté européenne (UNICE), est une organisation patronale européenne créée par les organisations patronales nationales dont le MEDEF.
 
 <!-- p. 71 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 73
 
@@ -1734,7 +1652,6 @@ Tout d’abord, la décennie qui s’achève, pénalisée par les crises boursi�
 
 <!-- p. 72 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Compte tenu de l’échec de leur commercialisation, il pourrait être mis fin désormais à l’ouverture des contrats NSK.
 
@@ -1745,7 +1662,6 @@ Sous l’impulsion des pouvoirs publics, la profession s’était engagée en se
 [^62]: 62 Les investissements en titres non cotés ne sont pas pleinement compatibles avec la contrainte de devoir faire face à tout moment à des rachats. 63 L’observatoire du financement des entreprises a estimé le montant des dépenses fiscales en faveur de l’investissement des particuliers dans le capital des PME ou des entreprises de taille intermédiaire (dispositif « Madelin », fonds fiscaux, dispositif ISF PME) à près de 1,1 Md€ en 2009, ce qui représente environ 50 % des montants investis (2,2 Md€). 64 Lettres des présidents de la Fédération française des sociétés d’assurances (FFSA) et du Groupement des entreprises mutuelles d’assurances (GEMA) adressées le 7 septembre 2004 au Ministre de l’économie, des finances et de l’industrie. 65 Fin 2003, le total des placements s’élevait à 935 Md€. La base de départ avait été surestimée de 0,5 point par rapport à la réalité de 0,94 %. Il devait en résulter, selon ces calculs, une croissance des investissements à hauteur d’environ 0,6 % de l’ensemble des actifs, soit 6 Md€.
 
 <!-- p. 73 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 75
 
@@ -1763,7 +1679,6 @@ La difficulté à trouver des dossiers de petites et moyennes entreprises (PME) 
 
 <!-- p. 74 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 En définitive, la profession de l’assurance exprime le souhait de ne plus s’engager dans des schémas d’investissements rigides, peu diversifiés et qui correspondent peu à leur stratégie de gestion. Du côté des entreprises, la CGPME considère qu’un objectif quantitatif d’investissement dans les sociétés non cotées n’est plus adapté à la réalité des besoins. En revanche, l’augmentation de la contribution des assureurs au financement des petites et moyennes entreprises (PME) lui paraît primordial afin notamment de compenser la désintermédiation bancaire. La CGPME souhaiterait qu’une orientation globale de l’investissement en faveur des PME soit définie.
 
@@ -1776,7 +1691,6 @@ Un consensus a émergé pendant l’évaluation pour écarter le principe de mes
 [^66]: 66 Commission de l’ordre de 1 à 2 %.
 
 <!-- p. 75 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 77
 
@@ -1806,7 +1720,6 @@ Sur les fonds en euros, le capital placé est garanti : seule l’inflation est 
 
 <!-- p. 76 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Des dispositions préservent également le rendement du capital. Depuis la loi du 17 décembre 1966, qui a créé la participation aux excédents, la compagnie d’assurance-vie est tenue de reverser à ses assurés un minimum de 90 % des bénéfices techniques et 85 % des bénéfices financiers. Pour 2011, les entreprises avaient annoncé un taux annuel garanti67, net des frais de gestion mais pas des prélèvements obligatoires, entre 2,5 % et 3 %, soit significativement en deçà des taux servis en 2010 (autour de 3,5-4 %). Dans le but de limiter la ponction sur les rendements consentis aux anciens contrats qui pourrait servir à mieux rémunérer les contrats nouvellement souscrits, il a été fait obligation à l’assureur, depuis 201068, d’augmenter l’enveloppe minimale réglementaire de la participation aux bénéfices lorsqu’il octroie des revalorisations à un taux garanti supérieur à la revalorisation moyenne offerte à la communauté des assurés. Ainsi, l’assureur doit financer sur ses ressources propres les revalorisations garanties qui excèdent la revalorisation moyenne.
 
@@ -1819,7 +1732,6 @@ Le dispositif AGIRA avait, au 1er mai 2010, permis le versement de 555 M€71 su
 [^67]: 67 Ce taux est encadré réglementairement. 68 Arrêté du 7 juin 2010 modifiant l’article A. 331-5 du code des assurances. 69 Loi n° 2005-1564 portant diverses dispositions d'adaptation au droit communautaire dans le domaine de l'assurance. 70 Loi n° 2007-1775 du 17 décembre 2007 permettant la recherche du bénéficiaire des contrats d’assurance sur la vie et garantissant les droits des assurés. 71 Source : rapport du Gouvernement au Parlement, août 2010.
 
 <!-- p. 77 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 79
 
@@ -1837,7 +1749,6 @@ Face à un évènement de dimension systémique, la meilleure protection contre 
 
 <!-- p. 78 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ### B - Le contrôle des pratiques commerciales et la
 
@@ -1864,7 +1775,6 @@ effectués ;
 [^72]: 72 Article L. 612-33 du code monétaire et financier. Dans des situations extrêmes, l’Autorité de contrôle prudentiel dispose de la faculté d’interdire les rachats afin de prévenir des mouvements d’ampleur susceptibles de mettre en risque la solvabilité d’une ou plusieurs compagnies. Sur les conditions d’exercice des pouvoirs de l’ACP, cf. le rapport de la Cour des comptes au Parlement : Les modalités de mise en place de l’Autorité de contrôle prudentiel, novembre 2011. 73 Ratifiée par la loi de la régulation bancaire et financière du 22 octobre 2010.
 
 <!-- p. 79 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 81
 
@@ -1882,7 +1792,6 @@ Depuis 1993, avec l’élaboration de la charte de la médiation, tout souscript
 
 <!-- p. 80 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Les avis rendus par les médiateurs n’ont pas de force contraignante, mais ils sont suivis dans la très grande majorité des cas. Par exemple, le médiateur de la Fédération française des sociétés d’assurances a indiqué que la médiation de l’assurance traite environ 5 000 dossiers par an, dont la moitié concerne des contrats d’assurance-vie. Ses avis sont suivis dans 98 % des cas.
 
@@ -1903,7 +1812,6 @@ Les frais sur versement s’élèvent en général dans une fourchette entre 3 %
 Les frais de gestion rémunèrent la gestion administrative et financière du contrat et sont acquittés annuellement. Pour un contrat en euros, la moyenne du marché se situe entre 0,6 % et 0,8 % de l’encours. Pour les contrats contenant des unités de compte, qui induisent une gestion active des encours, les frais constatés sur le marché sont compris entre 0,8 % et 1,2 %. Les contrats souscrits par Internet proposent des frais dans le bas de ces fourchettes. Les contrats en euros diversifiés et les contrats à annuités variables facturent des frais de gestion deux à trois fois plus élevés.
 
 <!-- p. 81 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 83
 
@@ -1929,7 +1837,6 @@ Il arrive que les frais soient différenciés entre deux épargnants, alors que 
 
 <!-- p. 82 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ### D - Une obligation d’information formaliste
 
@@ -1944,7 +1851,6 @@ L’information précontractuelle consiste, avant la souscription d’un contrat
 [^75]: 75 Les principaux textes sont les suivants : loi du 16 juillet 1992, loi du 25 juin 1999, loi de sécurité financière du 1er août 2003 et son arrêté d’application du 21 juin 2004, loi portant diverses dispositions d’adaptation au droit communautaire dans le domaine de l’assurance du 15 décembre 2005, suivie de 5 arrêtés et de 2 décrets d’application, ordonnance du 30 janvier 2009.
 
 <!-- p. 83 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 85
 
@@ -1958,7 +1864,6 @@ Les dispositions réglementaires foisonnantes, dont il n’est donné ici qu’u
 
 <!-- p. 84 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ###### Exemples de cas ayant conduit le juge à constater un défaut d’information et à proroger la faculté de renonciation de l’assuré
 
@@ -1977,7 +1882,6 @@ Si la création de « l’encadré »76 par la loi du 15 décembre 2005 a consti
 [^76]: 76 Il s’agit d’un encadré d’une page, placé en tête du contrat d’assurance-vie, résumant de manière synthétique les informations essentielles au souscripteur.
 
 <!-- p. 85 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 87
 
@@ -1999,7 +1903,6 @@ La Cour a tenu compte des prélèvements sociaux et de la hausse de leur taux da
 
 <!-- p. 86 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ### A - Un régime fiscal qui comporte de nombreuses
 
@@ -2020,7 +1923,6 @@ Le groupe de travail a relativisé les conséquences de ce changement de référ
 [^78]: 78 La stratégie optimale pour l’épargnant consisterait en effet à souscrire des contrats d’assurance-vie successifs pour « prendre date » et disposer ainsi de possibilités de placement à différents horizons tout en bénéficiant du régime fiscal favorable après huit ans sur chacun des contrats.
 
 <!-- p. 87 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 89
 
@@ -2044,7 +1946,6 @@ Par rapport au versement d’un capital, le dénouement sous forme de rente offr
 
 <!-- p. 88 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Ces rentes sont réintégrées pour la détermination du revenu imposable. Toutefois, les produits acquis jusqu’à la conversion en rente sont exonérés d’impôt sur le revenu en totalité quels que soient la durée de vie du contrat et le montant des produits (article 125-0 A du code général des impôts).
 
@@ -2063,7 +1964,6 @@ Ce barème fiscal n’a jamais été modifié depuis 196381, malgré une évolut
 [^80]: 80 6 de l’article 158 du code général des impôts. 81 Il a été déterminé par l’article 75 de la loi de finances pour 1963, n° 63-156 du 23 février 1963.
 
 <!-- p. 89 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 91
 
@@ -2109,7 +2009,6 @@ La fiscalité des rentes viagères n’incite donc pas à opter pour un dénouem
 
 <!-- p. 90 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 c) Une incitation imperceptible pour les épargnants modestes
 
@@ -2126,14 +2025,11 @@ dégressivité du prélèvement forfaitaire libératoire dans le temps à déten
 sinon neutre, pour l’essentiel des assurés-vie. Ils ne sont en réalité avantagés que par le mécanisme final d’abattement à partir de la huitième année (encore celui-ci ne leur fait-il économiser que leur taux marginal au barème de l’impôt sur le revenu, souvent faible). Compte tenu de leur taux marginal d’imposition au barème et de la forfaitisation des prélèvements sociaux, ces épargnants ne bénéficient que d’une faible incitation à détenir plus de huit ans. Or, la très grande majorité des épargnants percevant des revenus de l’assurance-vie sont des ménages imposés dans les trois premières tranches du barème de l’impôt sur le revenu. Le tableau suivant, qui est une photographie des produits de plus de huit ans imposés au titre de 2009, le montre.
 
 <!-- p. 91 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 93
 
-###### Tableau 8 : Répartition des revenus d’assurance-vie par tranche d’imposition à l’impôt sur le revenu (exercice 2009)
-
 <!-- tableau id=p091-t204 pages=91 -->
-Tableau 8 : Répartition des revenus d’assurance-vie par tranche d’imposition à l’impôt sur le revenu (exercice 2009)
+- **Titre** : Tableau 8 : Répartition des revenus d’assurance-vie par tranche d’imposition à l’impôt sur le revenu (exercice 2009)
 
 | Taux marginal | Nombre de foyers déclarants | en % | Total des produits déclarés (PFL ou barème) | en % |
 | --- | --- | --- | --- | --- |
@@ -2143,9 +2039,9 @@ Tableau 8 : Répartition des revenus d’assurance-vie par tranche d’impositio
 | 30 % | 147 196 | 13 % | 424 326 412 | 23 % |
 | 40 % | 16 402 | 1 % | 144 026 560 | 8 % |
 | Total | 1 099 959 | 100 % | 1 840 569 415 | 100 % |
-<!-- /tableau -->
 
-Source : direction de la législation fiscale
+- **Source** : direction de la législation fiscale
+<!-- /tableau -->
 
 Ainsi, la très grande majorité des ménages (86 % en 2009) percevant des produits d’assurance-vie ne retire qu’un faible intérêt des dispositions fiscales censées les inciter à détenir leur épargne plus longtemps.
 
@@ -2165,7 +2061,6 @@ applicable aux transmissions d’assurance-vie, qui leur permet de minorer la fi
 
 <!-- p. 92 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Dès lors, le cumul des avantages permis par la fiscalité ne paraît pas pleinement justifié. Ces ménages s’étant déjà inscrits dans une stratégie de conservation longue de leur patrimoine, la nécessité de les y inciter davantage par la fiscalité des revenus ne va pas de soi.
 
@@ -2182,14 +2077,11 @@ On compte environ 500 000 successions par an en France, dont 338 000 ont été d
 [^82]: 82 Les successions ne sont soumises à une obligation déclarative que si l’actif net successoral dépasse un certain seuil qui était fixé, en 2006, à 50 000 € pour une succession au bénéfice du conjoint survivant ou en ligne directe et à 3 000 € dans les autres cas. L’année 2006 est la dernière année pour lesquelles les statistiques sont connues. 83 La répartition des prélèvements obligatoires entre générations et la question de l’équité intergénérationnelle, rapport particulier Les transferts intergénérationnels, novembre 2008. 84 Loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat.
 
 <!-- p. 93 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 95
 
-###### Tableau 9 : Successions déclarées en 2006
-
 <!-- tableau id=p093-t191 pages=93 -->
-Tableau 9 : Successions déclarées en 2006
+- **Titre** : Tableau 9 : Successions déclarées en 2006
 
 | Héritiers | Nombre d'héritiers | Actif transmis (M€) | Taux moyen de taxation avant la loi TEPA | Taux moyen de taxation en environnement Loi TEPA |
 | --- | --- | --- | --- | --- |
@@ -2197,9 +2089,9 @@ Tableau 9 : Successions déclarées en 2006
 | Ligne directe | 737 000 | 39 410 | 7,10 % | 4,70 % |
 | Collatéraux | 183 000 | 8 560 | 45,90 % | 42,60 % |
 | Total | 1 082 000 | 58 850 | 12,50 % | 9,50 % |
-<!-- /tableau -->
 
-Source : Conseil des prélèvements obligatoires
+- **Source** : Conseil des prélèvements obligatoires
+<!-- /tableau -->
 
 Cependant, les chiffres moyens ne rendent pas compte de la forte concentration des transmissions de patrimoine. En 2006, 1 % des successions concentraient 20 % de l’actif et le décile le plus élevé des successions concentrait 43 % de l’actif total (26,88 Md€), soit un actif moyen de 524 000 €. Ceci implique a contrario que 90 % des successions de 2006 portaient sur un actif moyen inférieur à 78 000 €. Or, le barème des droits de mutation à titre gratuit croît rapidement avec le patrimoine transmis et à mesure que le lien de parenté s’éloigne.
 
@@ -2215,7 +2107,6 @@ Ces arguments sont aujourd’hui renouvelés en raison des difficultés rencontr
 
 <!-- p. 94 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Les arguments de ces professionnels en faveur d’une nécessaire dérogation trouvent également un écho dans la comparaison internationale des fiscalités successorales qui fait apparaître une taxation de droit commun plus lourde en France que dans la plupart des autres pays européens. Ainsi, la comparaison entre la France et l’Allemagne montre que la différenciation de la fiscalité successorale s’opère principalement pour les transmissions en ligne indirecte ou pour des montants de patrimoine importants.
 
@@ -2252,7 +2143,6 @@ Allemagne
 [^100]: 100 000 1 000 000 10 000 000 100 000 000
 
 <!-- p. 95 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 97
 
@@ -2300,16 +2190,13 @@ Toutefois, la Cour considère que, dans le contexte des trois dernières décenn
 
 <!-- p. 96 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 La méconnaissance du coût fiscal du régime propre aux transmissions d’assurance-vie s’accompagne de la perspective d’une croissance de ce coût. En effet, les capitaux versés en cas de décès de l’assuré-vie (« sinistres ») augmentent à un rythme de plus de 11 % par an depuis 2003. L’écart de rendement entre le régime fiscal applicable à ces capitaux et le droit commun des mutations en cas de décès devrait donc s’accentuer.
 
 ###### Tableau 10 : Montant des prestations hors rente versées sur les
 
-###### contrats (M€)
-
 <!-- tableau id=p096-t324 pages=96 -->
-contrats (M€)
+- **Titre** : contrats (M€)
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Evolution annuelle moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2317,9 +2204,9 @@ contrats (M€)
 | Echéances | 8 329 | 7 503 | 7 389 | 7 237 | 6 948 | 6 680 | 6 105 | -4,45% |
 | Rachats | 32 265 | 35 750 | 40 440 | 46 760 | 53 311 | 61 810 | 54 029 | 11,24% |
 | Total | 54 838 | 59 361 | 65 231 | 71 985 | 79 755 | 90 350 | 83 913 | 8,84% |
-<!-- /tableau -->
 
-Source : Fédération française des sociétés d’assurances
+- **Source** : Fédération française des sociétés d’assurances
+<!-- /tableau -->
 
 ##### 3 - Des données insuffisantes pour permettre un pilotage rigoureux
 
@@ -2338,7 +2225,6 @@ personne seule et 9 200 € pour un couple) entre les contribuables ayant choisi
 [^85]: 85 Rapport de juin 2011, annexe B (p. 24 et annexe 1).
 
 <!-- p. 97 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 99
 
@@ -2358,7 +2244,6 @@ Quant aux droits de mutation à titre gratuit relatifs aux primes versées aprè
 
 <!-- p. 98 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Au total, les données statistiques actuellement disponibles ne permettent pas un audit rigoureux de la fiscalité de l’assurance-vie. Les contribuables ne sont pas bien identifiés, en particulier ceux qui acquittent un prélèvement forfaitaire libératoire sur des produits de moins de 8 ans ainsi que ceux acquittant le prélèvement spécial de 20 %. L’assiette des prélèvements n’est pas parfaitement connue que ce soient les produits exonérés en raison de leur antériorité, ceux de moins de 8 ans déclarés pour être imposés au barème ou les primes versées après 70 ans et soumises aux droits de mutation à titre gratuit (article 757 B du code général des impôts).
 
@@ -2377,7 +2262,6 @@ La constatation d’une fiscalité allégée et structurée autour de la détent
 [^90]: 90 Cf. notamment Influence de la fiscalité sur les comportements d’épargne, Diagnostics, prévisions et analyses économiques n° 92, Direction générale du Trésor et de la politique économique, décembre 2005.
 
 <!-- p. 99 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 101
 
@@ -2451,7 +2335,6 @@ Si la fiscalité s’est constamment alourdie sur les produits d’assurance-vie
 
 <!-- p. 100 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 b) Un allongement de la durée de détention cohérent avec la fiscalité
 
@@ -2464,16 +2347,13 @@ Les débats parlementaires ayant conduit à l’adoption de ce nouveau régime f
 [^91]: 91 Les contribuables modestes bénéficiaient jusqu’en 1998 d’une exonération intégrale de droit lorsque leur contrat avait plus de 8 ans. Depuis lors, ils bénéficient d’une exonération de fait, par application de l’abattement sur les produits de plus de 8 ans, qui efface dans la plupart des cas d’épargnants modestes l’intégralité des produits.
 
 <!-- p. 101 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 103
 
 ###### Tableau 11 : Imposition des produits selon la séquence des
 
-###### rachats (€)
-
 <!-- tableau id=p101-t203 pages=101 -->
-rachats (€)
+- **Titre** : rachats (€)
 
 | Avant 1998 | Impôt dû la première année | Impôt dû la seconde année | Total |
 | --- | --- | --- | --- |
@@ -2484,9 +2364,9 @@ rachats (€)
 | Rachat total à 7 ans | 1 400 | 0 | 1 400 |
 | Rachat total à 8 ans | 405 | 0 | 405 |
 | Rachat en 2 ans après 8 ans | 30 | 30 | 60 |
-<!-- /tableau -->
 
-Source : Calculs Cour des comptes
+- **Source** : Calculs Cour des comptes
+<!-- /tableau -->
 
 Ainsi, le contribuable ayant déjà épargné pendant 8 années arbitrait, avant 1998, entre son besoin de liquidités et son attrait pour une ou plusieurs années supplémentaires de rémunération de son épargne. Depuis 1998, celui-ci peut arbitrer entre un besoin immédiat de liquidités qui lui est coûteux au plan fiscal, et un étalement des rachats qui lui procurent non seulement une rémunération supplémentaire mais également un moindre prélèvement fiscal.
 
@@ -2506,7 +2386,6 @@ Pourtant, les caractéristiques de concentration de l’avantage fiscal, détail
 
 <!-- p. 102 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 L’analyse des données concernant l’imposition des produits d’assurance-vie perçus en 2009 montre ainsi que :
 
@@ -2521,7 +2400,6 @@ produits de plus de 8 ans en 2009, et dont le taux marginal au barème est au mo
 [^92]: 92 45 100 sur 161 992 foyers imposés à la première tranche du barème (0 %), soit une proportion de 27,8 %. 93 Pour ces foyers ayant touché en 2009 des revenus d’assurance-vie de plus de huit ans taxés au prélèvement forfaitaire libératoire, le coût de l’abattement sur les produits taxés au prélèvement forfaitaire libératoire simulé à 3 M€ correspondrait à une assiette de 40 M€ de produits environ (3 M€/7,5 %). Il en résulte que 47 M€ (87 M€ - 40 M€) de produits de plus de huit ans perçus par des foyers non imposables et excédant l’abattement auraient été taxés à 7,5 %, soit un produit fiscal de 3,5 M€. 94 L’imposition au taux marginal de chaque tranche des produits ainsi déclarés se décomposerait ainsi : 16,8 M€ (tranche 14 %) + 58,1 M€ (tranche 30 %) + 60,7 (tranche 40 %) = 135,6 M€. Or, sur ces trois tranches, le coût total de l’abattement n’est que de 106 M€, soit 78 % de l’imposition théorique due. 95 Initialement fixé à 18 %, le prélèvement forfaitaire a été porté à 19 % pour les dividendes perçus à compter du 1er janvier 2011.
 
 <!-- p. 103 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 105
 
@@ -2543,7 +2421,6 @@ Le caractère avantageux de la fiscalité de l’assurance-vie par comparaison �
 
 <!-- p. 104 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Les deux graphiques suivants illustrent deux cas de la simulation de la Cour.
 
@@ -2592,7 +2469,6 @@ Source : simulation Cour des comptes, présentée annexe 5 ; cas n° 7, couple a
 Ainsi au terme de son investissement de cinq ans, le ménage type n° 7 conservait en 1993 après impôt 85 % des produits de son contrat d’assurance-vie et 51 % s’il s’agissait d’une plus-value immobilière. Cet écart s’est réduit continûment de 1993 à 2011. En 2011 (revenus de 2010), le gain net après impôt de ce ménage type était de 72 900 € en assurance-vie ou de 71 900 € s’il s’agissait d’une plus-value.
 
 <!-- p. 105 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 107
 
@@ -2646,7 +2522,6 @@ Ces constats révélés par les simulations effectuées par la Cour doivent êtr
 
 <!-- p. 106 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 c) La question de la substituabilité des produits d’épargne
 
@@ -2661,7 +2536,6 @@ L’assurance-vie a donc séduit une clientèle d’épargnants relativement cap
 Ainsi que plusieurs experts entendus par la Cour l’ont indiqué, il n’existe pas de placement aussi compétitif que l’assurance-vie en France aujourd’hui, quelle que soit la catégorie d’épargnant considérée. Dans une certaine mesure, cette force d’attraction de l’assurance-vie est indépendante du régime fiscal applicable à ses produits, dès lors que celui-ci n’est pas notoirement plus sévère que sur les autres formes de placement. C’est notamment le cas pour les patrimoines les plus importants. Ainsi que l’ont précisé à la Cour les notaires, avocats et gestionnaires de fortunes dont la clientèle est titulaire de très gros contrats d’assurance-vie, cette clientèle ne dispose pas aujourd’hui de placement concurrent lui offrant un tel combiné rendement/sécurité/facilité à transmettre, qui constitue l’objectif de cette catégorie d’épargnants.
 
 <!-- p. 107 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES RESULTATS DE LA POLITIQUE PUBLIQUE 109
 
@@ -2678,7 +2552,6 @@ L’efficacité de la fiscalité de l’assurance-vie, qui constitue le moyen pr
 Sous l’angle de l’efficience, les travaux d’évaluation n’ont pas permis d’affirmer que la fiscalité a une incidence effective sur le comportement des épargnants. Or l’orientation des comportements par la fiscalité constitue le postulat fondateur de la politique en matière d’assurance-vie. Les épargnants n’appréhendent pas bien son régime fiscal, ce qui les conduit parfois à choisir l’option la moins favorable pour eux. Au demeurant, l’absence de corrélation dans le passé entre la fiscalité et le développement des encours est un constat unanimement partagé au cours des travaux.
 
 <!-- p. 109 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Chapitre III
 
@@ -2698,7 +2571,6 @@ Les produits d’épargne longue, dont les contrats d’assurance-vie représent
 
 <!-- p. 110 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ##### 1 - Les besoins nouveaux des ménages
 
@@ -2713,7 +2585,6 @@ L’inquiétude des Français vis-à-vis du niveau futur de leurs pensions de re
 Un grand nombre de ménages songe à l’assurance-vie pour se constituer une réserve de liquidités pour faire face à aux aléas de la vie et transmettre le capital si l’aléa ne se réalise pas. En matière de dépendance, la direction générale du Trésor estime le capital moyen nécessaire autour de 20 000 €, ce qui correspondrait à une rente de 1 000 € par mois sur une durée de un à deux ans. Ce chiffre moyen masque des situations très hétérogènes selon la gravité et la durée de
 
 <!-- p. 111 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 113
 
@@ -2731,7 +2602,6 @@ L’investissement long étant impératif pour la croissance et l’innovation f
 
 <!-- p. 112 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Le groupe de travail considère en particulier que le secteur des assurances pourrait intervenir en tant qu’investisseurs de long terme sur trois segments spécifiques qui ont ou vont avoir des besoins : les PME, les projets d’infrastructure et les collectivités territoriales.
 
@@ -2750,7 +2620,6 @@ Le financement de projets d’infrastructure est un domaine dans lequel les beso
 [^101]: 101 Enquête réalisée en juillet 2011 auprès de 520 PME. 102 Les raisons mis en lumière par l’enquête sont multiples : les petites entreprises ne constituent pas une cible privilégiée des investisseurs ; leurs dirigeants sont parfois réticents à l’entrée de nouveaux investisseurs dans leur capital ; ces opérations leur apparaissent souvent complexes.
 
 <!-- p. 113 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 115
 
@@ -2766,7 +2635,6 @@ Le président de la Fédération bancaire française ainsi que le directeur gén
 
 <!-- p. 114 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 locales en raison notamment de la révision des normes prudentielles par Bâle 3.
 
@@ -2787,7 +2655,6 @@ Sur le plan économique, dans la mesure où les capitaux longs constituent des r
 [^104]: 104 La Cour a déjà examiné ce sujet dans son rapport public thématique sur la gestion de la dette des collectivités locales de juin 2011.
 
 <!-- p. 115 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 117
 
@@ -2807,7 +2674,6 @@ Or, le nouveau contexte auquel les banques sont soumises de leur côté, intensi
 
 <!-- p. 116 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Les bancassureurs doivent à la fois renforcer les fonds propres de leurs filiales d’assurance captives pour satisfaire aux exigences de Solvabilité 2 et améliorer leurs propres ratios dans le cadre de Bâle 3. Dès lors, le désengagement dans la distribution d’assurance-vie pourrait à terme se concrétiser.
 
@@ -2822,7 +2688,6 @@ Globalement, la profession adhère aux objectifs poursuivis par la réforme Solv
 [^108]: 108 Selon la dernière enquête de l’Autorité de contrôle prudentiel réalisée en janvier 2011, le taux de revalorisation moyen des contrats, net de chargement de gestion, a baissé de 3,65 % en 2009 à 3,4 % en 2010 (4,1 % en 2007 et 3,9 % en 2008). La baisse des taux de revalorisation a concerné 88 % des provisions mathématiques, seulement 7 % de ces provisions ayant été revalorisés selon un taux supérieur à celui de 2009. 109 Rachats, capitaux échus, versements périodiques de rente et prestations liées au décès de l’assuré.
 
 <!-- p. 117 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 119
 
@@ -2836,7 +2701,6 @@ Concrètement, le régime de Solvabilité 2 conduira à privilégier les produit
 
 <!-- p. 118 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 La réglementation prudentielle cherche à garantir la solvabilité des entreprises d’assurance afin de protéger les assurés et, le cas échéant, les contribuables qui pourraient être appelés à assumer les pertes subies. En encadrant de manière très stricte les risques portés par l’assureur, Solvabilité 2 réduit leur capacité à investir sur le long terme et pénalise les rendements servis.
 
@@ -2859,7 +2723,6 @@ Une telle orientation serait également favorable au dynamisme de l’économie 
 « collatéral »). Ces revenus sécurisent le remboursement et le paiement des intérêts de l’obligation.
 
 <!-- p. 119 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 121
 
@@ -2879,14 +2742,11 @@ Les livrets de l’épargne réglementée défiscalisés drainent l’épargne l
 
 <!-- p. 120 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ###### Tableau 12 : Fiscalité de différents produits d’épargne
 
-###### financière (à compter du 1er janvier 2012)
-
 <!-- tableau id=p120-t203 pages=120 -->
-financière (à compter du 1er janvier 2012)
+- **Titre** : financière (à compter du 1er janvier 2012)
 
 |  | Prélèvements sociaux | Prélèvements fiscaux | Total | Remarques |
 | --- | --- | --- | --- | --- |
@@ -2904,12 +2764,11 @@ financière (à compter du 1er janvier 2012)
 | ›› Plus-values | 13,5 % | 19 % | 32,5 % |  |
 | ›› Actions Dividendes Plus-values | 13,5 % 13,5 % | 21 % 19 % | 34,5 % 32,5 % | Prélèvement libératoire optionnel sans application de l’abattement de 40 % non plafonné dans le régime de droit commun. |
 | › PEA (>5 ans) | 13,5 % | 0 % | 13,5 % | Plafond : 132 000 € |
+
+- **Source** : code général des impôts
 <!-- /tableau -->
 
-Source : code général des impôts
-
 <!-- p. 121 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 123
 
@@ -2921,10 +2780,8 @@ L’analyse des multiples régimes fiscaux dérogatoires permet de relever, pour
 
 ###### Tableau 13 : Dépenses fiscales en matière d’épargne financière
 
-###### (prévisions, M€)
-
 <!-- tableau id=p121-t373 pages=121 -->
-(prévisions, M€)
+- **Titre** : (prévisions, M€)
 
 | Objectif | 2011 | 2012 |
 | --- | --- | --- |
@@ -2942,15 +2799,14 @@ L’analyse des multiples régimes fiscaux dérogatoires permet de relever, pour
 | Orienter l’épargne vers le capital des entreprises | 100 |  |
 | + | 115 |  |
 | Orienter l’épargne des salariés vers le capital de leur entreprise | 180 | non chiffrable |
-<!-- /tableau -->
 
-Source : Annexe Voies et moyens au projet de loi de finances 2012
+- **Source** : Annexe Voies et moyens au projet de loi de finances 2012
+<!-- /tableau -->
 
 Il apparaît nécessaire d’établir un cadre plus cohérent pour l’ensemble de la politique fiscale de l’épargne. Les dépenses fiscales poursuivent de multiples objectifs qui sont divergents, sinon concurrents. Leur efficience n’en est que plus limitée. Dans un contexte de rationalisation de la dépense fiscale, les pouvoirs publics devraient prioritairement limiter et hiérarchiser les objectifs dans le domaine de l’épargne. Les acteurs qui ont participé à l’évaluation ont partagé ce constat de dispersion.
 
 <!-- p. 122 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ### B - Les réaménagements souhaitables de la politique
 
@@ -2979,7 +2835,6 @@ de satisfaire l’attrait des épargnants pour la liquidité de court terme et m
 plan de l’équité entre un ménage qui place temporairement des disponibilités sur un contrat d’assurance-vie ancien et un autre ménage qui capitalise les mêmes produits en différant sa consommation immédiate durant huit années afin de constituer progressivement son épargne. Pour favoriser une épargne plus précoce et plus régulière, il serait préférable de tenir à nouveau compte de la chronique des versements pour apprécier la durée fiscale, comme c’était le cas jusqu’en 1990. La prise en compte de la durée moyenne de détention de l’épargne comporte un
 
 <!-- p. 123 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 125
 
@@ -3029,7 +2884,6 @@ Source : calculs Cour des comptes (hypothèse de point de départ : PFL de 19 % 
 
 <!-- p. 124 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 c) Promouvoir une rémunération des contrats différenciée selon la
 
@@ -3052,7 +2906,6 @@ a) Le développement insuffisant des contrats d’épargne retraite
 L’épargne retraite reste pour l’instant faiblement développée115. Les contrats d’assurance-vie spécifiquement dédiés à la retraite représentent une part réduite des encours d’assurance-vie : 133,6 Md€ fin 2010 sur total de 1 338,5 Md€ (10 %). Les cotisations, qui s’élevaient la même année à 10 Md€, ne constituaient que 8,1 % de l’ensemble des primes versées sur un contrat d’assurance en cas de vie. En termes de 115 Cf. rapport de la Cour des comptes sur l’application des lois de financement de la sécurité sociale de septembre 2011 (Chapitre XII – Les aides publiques à l’épargne retraite).
 
 <!-- p. 125 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 127
 
@@ -3070,7 +2923,6 @@ Sur le plan fiscal, le plan d'épargne retraite populaire (PERP) applique un mod
 
 <!-- p. 126 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Enfin, en dehors de sa période de lancement, le plan d'épargne retraite populaire (PERP) n’a pas fait l’objet d’une promotion très active de la part des réseaux commerciaux, ceux-ci étant davantage incités à distribuer d’autres produits d’assurance-vie.
 
@@ -3087,7 +2939,6 @@ L’effort d’épargne pour la préparation à la retraite pourrait être encou
 [^118]: 118 Le fait qu’une part significative des souscripteurs fasse partie de ménages non imposables (23,9 % d’après une enquête TNS SOFRES de 2007) illustre cette difficulté. 119 Les possibilités de sortie en capital sont toutefois très limitées.
 
 <!-- p. 127 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 129
 
@@ -3103,7 +2954,6 @@ En Allemagne, l’attractivité de l’assurance-vie a été sensiblement rédui
 
 <!-- p. 128 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 dispositions ont induit une réorientation de l’épargne des produits d’assurance-vie classiques vers ce nouveau contrat.
 
@@ -3126,7 +2976,6 @@ Si les frais payés par les assurés sont globalement identifiés, les relations
 Cette question fait l’objet de débats au niveau européen dans le cadre de la révision de la directive sur l’intermédiation en assurance. Dans sa contribution au débat, l’Autorité de contrôle prudentiel a indiqué qu’une information préalable, à la demande du client, sur la rémunération
 
 <!-- p. 129 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 LES ORIENTATIONS POUR L’AVENIR 131
 
@@ -3146,7 +2995,6 @@ Toutefois, selon l’Autorité de contrôle prudentiel, l’encadré mis en plac
 
 <!-- p. 130 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ###### ______________________ CONCLUSION _____________________
 
@@ -3159,7 +3007,6 @@ Les épargnants devraient être incités à une détention plus longue de leur �
 L’épargne retraite des ménages doit être encouragée de manière plus affirmée. A cette fin, la Cour propose de privilégier financièrement la sortie en rente des contrats destinés à la retraite par rapport à la sortie en capital, tout en laissant le choix entre les deux modes de sortie.
 
 <!-- p. 131 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Conclusion générale
 
@@ -3181,7 +3028,6 @@ publique devrait être axée prioritairement sur l’intérêt des ménages à l
 
 <!-- p. 132 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 l’assurance-vie comporte de nombreuses faiblesses qui affectent la cohérence de la dépense fiscale au regard de l’objectif de développement de l’épargne longue. En outre, et de manière plus globale, les règles fiscales applicables aux nombreux produits d’épargne financière n’ont pas fait l’objet d’un examen d’ensemble et leur foisonnement nuit à l’optimisation de la dépense fiscale ;
 
@@ -3192,7 +3038,6 @@ l’assurance-vie comporte de nombreuses faiblesses qui affectent la cohérence 
 protection des épargnants fonctionnent de façon globalement satisfaisante. Des améliorations, notamment dans l’information des assurés et l’exercice du devoir de conseil, sont néanmoins souhaitables pour préserver leur confiance dans la relation qui les lie aux intermédiaires financiers. L’orientation prioritaire vers l’épargne longue des ménages devrait servir de cadre aux réflexions, inévitables quelle qu’en soit la difficulté, sur les évolutions globales de cette politique publique. Pour l’immédiat, la Cour émet des recommandations (récapitulées ci-après) susceptibles d’être mises en œuvre dans un délai suffisamment rapproché.
 
 <!-- p. 133 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Récapitulatif des recommandations
 
@@ -3204,19 +3049,16 @@ protection des épargnants fonctionnent de façon globalement satisfaisante. Des
 
 <!-- p. 134 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 \12. privilégier financièrement la sortie en rente des produits d’épargne destinés à la retraite par rapport à la sortie en capital tout en laissant le choix entre les deux modes de sortie. Poursuivre les améliorations de la protection des épargnants
 
 \13. inciter à des travaux de place sur la simplification et l’harmonisation des formulaires d’information financière délivrés aux épargnants ; 14. renforcer l’information des épargnants sur les commissions et rémunérations accordées aux intermédiaires ; 15. rechercher des solutions pour rendre effectif le devoir de conseil dans le cas de la vente de contrats par Internet.
 
 <!-- p. 135 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Annexes
 
 <!-- p. 136 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 139
 
@@ -3268,7 +3110,6 @@ d’assurances
 
 <!-- p. 137 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 − Hubert Marck, directeur juridique assurance-vie AXA,
 
@@ -3301,7 +3142,6 @@ direction de la législation fiscale
 sociétés d’assurances − Patrick Thourot, professeur à l’Ecole nationale d’assurances
 
 <!-- p. 138 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 141
 
@@ -3369,7 +3209,6 @@ Université Paris Dauphine
 
 <!-- p. 139 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 − Claude Fath, Président de l’AGIPI
 
@@ -3428,7 +3267,6 @@ la concurrence, Fédération française des sociétés d’assurances
 − François Soulmagnon, directeur de l’AFEP
 
 <!-- p. 140 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 143
 
@@ -3452,7 +3290,6 @@ IPSOS Public Affairs
 
 <!-- p. 141 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ## Annexe 3 Le régime fiscal et social de l’assurance-vie
 
@@ -3479,7 +3316,6 @@ par la hausse de la CSG de 3,4 % à 7,5 % s’est pleinement appliquée aux prod
 sociale 1998 a créé un prélèvement social de 2 % sur les revenus de placement auquel les produits de l’assurance-vie sont également soumis.
 
 <!-- p. 142 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 145
 
@@ -3505,7 +3341,6 @@ capitalisation sont soumis aux prélèvements sociaux lors de leur dénouement o
 
 <!-- p. 143 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ##### 2 - L’intégration de l’assurance-vie à l’assiette de l’ISF
 
@@ -3524,7 +3359,6 @@ Ceux-ci doivent être compris dans le patrimoine des redevables pour leur valeur
 [^1]: 1 Le prélèvement est acquitté en une seule fois à l’échéance du contrat, au moment du paiement des intérêts. Le taux de 2 % est multiplié par le nombre d’années civiles commencées durant le contrat.
 
 <!-- p. 144 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 147
 
@@ -3542,64 +3376,56 @@ Afin d’illustrer cette inégale sensibilité, trois cas-type d’assuré-vie o
 
 Dans un premier temps, il est considéré que les trois assurés-vie ont strictement les mêmes produits imposables dans leurs contrats, c'est-à-dire 100. Le tableau ci-après récapitule leur imposition optimisée selon la durée de détention, hors jeu de l’abattement, afin d’isoler le rôle spécifique du taux du prélèvement forfaitaire libératoire :
 
-###### Sortie avant quatre ans
-
 <!-- tableau id=p144-t463 pages=144 -->
-Sortie avant quatre ans
+- **Titre** : Sortie avant quatre ans
 
 | Cas type | Barème + prélèvements sociaux - CSG déductible | PFL + prélèvements sociaux |
 | --- | --- | --- |
 | Mme X | 50,92 % | 47,3 % |
 | › M. Y | 25,49 % | 47,3 % |
 | › Mme Z | 17,48 % | 47,3 % |
-<!-- /tableau -->
 
-Source : Calculs Cour des comptes
+- **Source** : Calculs Cour des comptes
+<!-- /tableau -->
 
 Le taux du prélèvement forfaitaire libératoire applicable aux impositions avant quatre ans de détention est indifférent pour les deux contribuables les plus modestes3. La somme des prélèvements sociaux nets (après déductibilité) et du taux marginal d’imposition leur rend le barème plus attractif que la somme du prélèvement forfaitaire libératoire et des prélèvements sociaux. Dans le cas d’une détention courte, le 2 Cette simulation repose sur les règles fiscales et sociales applicables aux revenus de 2010. 3 Il ne s’agit ici que de cas type optimaux. En pratique, un volume substantiel de produits sont taxés chaque année au prélèvement forfaitaire libératoire à 35 % (+ prélèvements sociaux), sans qu’aucune explication rationnelle de ce comportement puisse être apportée, notamment par l’administration fiscale.
 
 <!-- p. 145 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 prélèvement forfaitaire libératoire n’est donc avantageux que pour la contribuable la plus imposée et de façon très modeste (1,2 points).
 
-###### Sortie entre quatre et huit ans
-
 <!-- tableau id=p145-t221 pages=145 -->
-Sortie entre quatre et huit ans
+- **Titre** : Sortie entre quatre et huit ans
 
 | Cas type | Barème + prélèvements sociaux - CSG déductible | PFL + prélèvements sociaux |
 | --- | --- | --- |
 | Mme X | 49,98 % | 27,3% |
 | › M. Y | 25,49 % | 27,3 % |
 | › Mme Z | 17,48 % | 27,3 % |
-<!-- /tableau -->
 
-Source : Calculs Cour des comptes
+- **Source** : Calculs Cour des comptes
+<!-- /tableau -->
 
 A compter de la quatrième année, le régime fiscal de l’assurance-vie offre un avantage significatif à la contribuable la plus imposée à l’impôt sur le revenu. Son taux d’imposition global est réduit de 20 points par l’application du prélèvement forfaitaire libératoire : celle-ci est donc incitée fiscalement à détenir son contrat au moins 4 années. En revanche, les deux autres contribuables ne bénéficient d’aucune réduction de leur taux effectif d’imposition entre la quatrième et la huitième année.
 
-###### Sortie après huit ans
-
 <!-- tableau id=p145-t415 pages=145 -->
-Sortie après huit ans
+- **Titre** : Sortie après huit ans
 
 | Cas type | Barème + prélèvements sociaux -CSG déductible | PFL + prélèvements sociaux |
 | --- | --- | --- |
 | Mme X | 49,98 % | 19,8 % |
 | › M. Y | 25,49 % | 19,8 % |
 | › Mme Z | 17,48 % | 19,8 % |
-<!-- /tableau -->
 
-Source : Calculs Cour des comptes
+- **Source** : Calculs Cour des comptes
+<!-- /tableau -->
 
 Au passage de la huitième année de détention, la contribuable la plus imposée à l’impôt sur le revenu va choisir le prélèvement forfaitaire libératoire qui entraîne une taxation inférieure de 30 points par rapport au barème. Son taux d’imposition effectif global est réduit de 8 points par rapport à une sortie entre quatre et huit ans et de 28 points par rapport à une sortie avant quatre ans.
 
 L’assuré-vie moyen (M. Y) bénéficie également d’une réduction de son taux global d’imposition en passant le seuil des huit années de détention et en optant pour le prélèvement forfaitaire libératoire. Cette réduction est cependant limitée à 6,2 points. Quant à l’épargnante la plus modeste (Mme Z), le passage de la huitième année ne se traduit par aucun avantage fiscal en termes de taux d’imposition, l’option du barème étant toujours la plus favorable.
 
 <!-- p. 146 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 149
 
@@ -3617,10 +3443,8 @@ euros de produits ;
 
 ###### Prélèvements obligatoires selon l’ancienneté du contrat dans
 
-###### plusieurs cas types
-
 <!-- tableau id=p146-t348 pages=146 -->
-plusieurs cas types
+- **Titre** : plusieurs cas types
 
 | Avant 4 ans | Barème + prélèvements sociaux – CSG déductible | PFL + prélèvements sociaux | Taux effectif de prélèvements dans la solution la plus favorable |
 | --- | --- | --- | --- |
@@ -3635,15 +3459,14 @@ plusieurs cas types
 | › Mme X | 8 156 | 3 615 | 18,1 % |
 | › M. Y | 1 140 | 1 041 | 14,71 % |
 | › Mme Z | 246 | 246 | 12,3 % |
-<!-- /tableau -->
 
-Note : la situation la plus favorable est inscrite en caractères gras ; les rachats sont supposés être effectués en une seule fois. Source : Calculs Cour des comptes
+- **Note** : la situation la plus favorable est inscrite en caractères gras ; les rachats sont supposés être effectués en une seule fois. Source : Calculs Cour des comptes
+<!-- /tableau -->
 
 Le résultat des simulations montre que l’incitation fiscale la plus forte se situe à la quatrième année pour l’assurée la plus aisée et, dans une moindre mesure, au seuil de la huitième année. Les deux autres contribuables n’ont aucun avantage fiscal particulier avant la huitième année.
 
 <!-- p. 147 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Le mécanisme de l’abattement à partir la huitième année a plusieurs incidences :
 
@@ -3660,7 +3483,6 @@ année se traduit par un avantage fiscal : son taux de prélèvements passe de 2
 réduire un peu les prélèvements après la huitième année à 18,10 %. Elle sera également davantage incitée à racheter son contrat en plusieurs années afin de tirer le parti maximum de l’abattement. 85 % des contribuables ayant perçu des produits longs d’assurance-vie sont taxés dans les trois premières tranches du barème (0 %, 5,5 % ou 14 %), c'est-à-dire sont dans la situation de M. Y ou de Mme Z dans les exemples ci-dessus. Ces contribuables ont ainsi déclaré 69 % des produits versés en 2009. Le cas de Mme X ne concerne que 1 % des épargnants déclarant des revenus d’assurance-vie.
 
 <!-- p. 148 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 151
 
@@ -3682,7 +3504,6 @@ L’objectif de la méthode retenue consiste à mesurer ex-post l’impact des p
 
 <!-- p. 149 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 b) La construction des calculs présentés
 
@@ -3699,7 +3520,6 @@ d’épargne (impôt sur le revenu seul) ;
 [^4]: 4 1 € = 6,55957 FF
 
 <!-- p. 150 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 153
 
@@ -3733,7 +3553,6 @@ Pour les besoins de la simulation, six foyers fiscaux ont été construits. Chac
 
 <!-- p. 151 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 C’est pourquoi les revenus nets globaux imposables retenus sont les suivants : 35 000 € ; 50 000 € ; 200 000 € et 250 000 €. Ces deux derniers cas ont été subdivisés en deux sous hypothèses en fonction de l’effort d’épargne du ménage : effort modeste (revenus modestes), effort puissant (revenus très importants). Cette subdivision permet de rendre compte, quoique de façon nécessairement imparfaite, de l’impact des règles fiscalo-sociales en fonction du patrimoine et non pas seulement en fonction du revenu d’activité.
 
@@ -3746,7 +3565,6 @@ Le choix d’une durée de 10 ans peut être discuté dans la mesure où cette d
 [^5]: 5 En effet, il n’est soutenu par aucun expert entendu par la Cour que le régime fiscal de l’assurance-vie aurait pour ambition d’allonger la durée de détention jusqu’à 15 ans.
 
 <!-- p. 152 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 155
 
@@ -3764,7 +3582,6 @@ La distinction de chacune des hypothèses conduit donc à présenter 144 cas dis
 
 <!-- p. 153 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 <!-- tableau id=p153-t191 pages=153 -->
 | Référence dans les graphiques et tables de restitution | Revenu net global imposable (RNGI) | Durée de détention | revenus de l’épargne (€) |
@@ -3784,7 +3601,6 @@ La distinction de chacune des hypothèses conduit donc à présenter 144 cas dis
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 157
 
@@ -3830,7 +3646,6 @@ Source : simulation Cour des comptes
 
 <!-- p. 155 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ###### Graphique 2 : Evolution des prélèvements obligatoires dans les
 
@@ -3857,14 +3672,11 @@ Législation 93 - Produit 92 Législation 98 - Produit 97 Législation 2005 - Pr
 Source : simulation Cour des comptes
 
 <!-- p. 156 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 159
 
-###### Restitution des résultats des calculs pour les cas de l’assurance-vie (€)
-
 <!-- tableau id=p156-t178 pages=156 -->
-Restitution des résultats des calculs pour les cas de l’assurance-vie (€)
+- **Titre** : Restitution des résultats des calculs pour les cas de l’assurance-vie (€)
 
 | type | Assurance-vie | RNGI | Montant Plus Value | Durée détention | Impôt total 1993 | Impôt total 1998 | Impôt total 2005 | Impôt total 2011 | Impact impôt 1993 | Impact impôt 1998 | Impact impôt 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3883,14 +3695,11 @@ Restitution des résultats des calculs pour les cas de l’assurance-vie (€)
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 160 COUR DES COMPTES
 
-###### Restitution des résultats des calculs pour les cas des plus-values immobilières (€)
-
 <!-- tableau id=p157-t184 pages=157 -->
-Restitution des résultats des calculs pour les cas des plus-values immobilières (€)
+- **Titre** : Restitution des résultats des calculs pour les cas des plus-values immobilières (€)
 
 |  | PV immo | RNGI | Montant Plus Value | Durée détention | Impôt total 1993 | Impôt total 1998 | Impôt total 2005 | Impôt total 2011 | Impact impôt 1993 | Impact impôt 1998 | Impact impôt 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3909,14 +3718,11 @@ Restitution des résultats des calculs pour les cas des plus-values immobilière
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 ANNEXES 161
 
-###### Restitution des résultats des calculs pour les cas des plus-values mobilières
-
 <!-- tableau id=p158-t184 pages=158 -->
-Restitution des résultats des calculs pour les cas des plus-values mobilières
+- **Titre** : Restitution des résultats des calculs pour les cas des plus-values mobilières
 
 |  | Valeurs Mobilières | RNGI | Montant Plus Value | Durée détention | Impôt total 1993 | Impôt total 1998 | Impôt total 2005 | Impôt total 2011 | Impact impôt 1993 | Impact impôt 1998 | Impact impôt 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3935,14 +3741,12 @@ Restitution des résultats des calculs pour les cas des plus-values mobilières
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # Réponses des administrations et
 
 # organismes concernés
 
 <!-- p. 160 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 # SOMMAIRE
 
@@ -3960,7 +3764,6 @@ Restitution des résultats des calculs pour les cas des plus-values mobilières
 Ministre du budget, des comptes publics et de la réforme de l’Etat, porte-parole du Gouvernement 178
 
 <!-- p. 161 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 REPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNES 167
 
@@ -3984,7 +3787,6 @@ La Cour propose que le financement de l'économie devienne un objectif secondair
 
 <!-- p. 162 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Le soutien à l'épargne longue est certes un objectif majeur de politique publique. Pour autant, deux écueils restent à éviter.
 
@@ -4005,7 +3807,6 @@ Par ailleurs, il convient de relativiser l'incidence financière de l'option pou
 La Cour relève à raison que le régime d'imposition des produits de l'assurance-vie versés en cas de vie est structuré pour la durée de détention de l'épargne. Le résultat obtenu me paraît difficilement contestable, plus de
 
 <!-- p. 163 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 REPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNES 169
 
@@ -4024,7 +3825,6 @@ L'importance des encours en assurance-vie oblige à une certaine prudence dans l
 S'agissant, enfin, des effets potentiellement négatifs attendus de l'entrée en vigueur de la directive Solvabilité 2 sur le marché de l'assurance-vie, je ne partage pas entièrement la forte inquiétude de la Cour. Certes, le dispositif prudentiel Solvabilité 2 est fondé sur une mesure des charges en capital à l’horizon d'un an et la France peut déplorer que ce dispositif n'ait pas pour but de conserver une épargne de long terme. Néanmoins, la négociation a permis d'intégrer des éléments limitant les biais pro-cycliques.
 
 <!-- p. 165 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 REPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNES 171
 
@@ -4034,7 +3834,6 @@ Le rapport Evaluation d’une politique publique – La politique en faveur de l
 
 <!-- p. 166 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 REPONSE DU PRESIDENT DE L’AUTORITE DES MARCHES
 
@@ -4055,7 +3854,6 @@ En effet, dans le cadre d'un contrat d'assurance vie en unités de compte, le ca
 Or le souscripteur peut demander à un tiers - un mandataire - de faire le choix des unités de compte au moment de la souscription ou en cours de vie du contrat dans le cadre d'un arbitrage. C'est alors le mandataire qui va prendre les décisions d'investissement au nom et pour le compte du
 
 <!-- p. 167 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 REPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNES 173
 
@@ -4069,7 +3867,6 @@ C'est la raison pour laquelle l'Autorité des marchés financiers a évoqué ce 
 
 <!-- p. 168 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 REPONSE DU PRESIDENT DE L’AUTORITE DE
 
@@ -4078,7 +3875,6 @@ CONTROLE PRUDENTIEL
 J’ai l’honneur de vous informer que ce document n’appelle aucune remarque.
 
 <!-- p. 169 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 REPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNES 175
 
@@ -4090,7 +3886,6 @@ Le rapport de la Cour « Evaluation d’une politique publique - La politique en
 
 <!-- p. 170 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 REPONSE DU PRESIDENT DE LA CONFEDERATION GENERALE DES
 
@@ -4111,7 +3906,6 @@ D’autre part, lors de la collecte même, il ne devrait pas être autorisé de 
 De même, la transformation en contrat multi-supports aux effets significatifs en termes de dépréciation potentielle devrait être totalement exclue.
 
 <!-- p. 171 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 REPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNES 177
 
@@ -4127,6 +3921,5 @@ Proposition : Il est proposé de développer le crédit aux entreprises par la c
 
 <!-- p. 172 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes La politique en faveur de l’assurance-vie – janvier 2012 -->
 
 Egalement destinataire du projet de rapport de la Cour, la ministre du budget, des comptes publics et de la réforme de l’Etat ne lui a pas adressé de réponse.

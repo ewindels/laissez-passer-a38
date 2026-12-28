@@ -44,7 +44,6 @@ Rapporteur Ruben Fotso
 ### OCTOBRE 2023
 
 <!-- p. 5 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 3 OCTOBRE 2023 -->
 
 ## COMPOSITION DU COMITÉ
 
@@ -88,7 +87,6 @@ Insee – Pauline Givord, cheffe du département des études économiques
 
 <!-- p. 6 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 4 OCTOBRE 2023 -->
 
 ###### Rapporteur
 
@@ -113,7 +111,6 @@ Guillaume Note, direction générale des Finances publiques
 ###### François Guinouard, Banque de France
 
 <!-- p. 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 5 OCTOBRE 2023 -->
 
 ## SOMMAIRE
 
@@ -142,7 +139,6 @@ Guillaume Note, direction générale des Finances publiques
 
 <!-- p. 8 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 6 OCTOBRE 2023 -->
 
 <!-- sommaire -->
 - Chapitre 2 – Ce que l’on a appris sur les caractéristiques de l’ISF — p. 111
@@ -171,7 +167,6 @@ Guillaume Note, direction générale des Finances publiques
 
 <!-- p. 9 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 7 OCTOBRE 2023 -->
 
 ###### Évolution des revenus et patrimoines imposables jusqu’en 2021
 
@@ -203,7 +198,6 @@ Guillaume Note, direction générale des Finances publiques
 
 <!-- p. 10 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 8 OCTOBRE 2023 -->
 
 <!-- sommaire -->
 - Annexe 5 – Part de foyers fiscaux à hauts revenus financiers ou assujettis à l’ISF/IFI, par département — p. 273
@@ -217,7 +211,6 @@ Guillaume Note, direction générale des Finances publiques
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 9 OCTOBRE 2023 -->
 
 ## AVIS DU COMITÉ
 
@@ -229,7 +222,6 @@ Ce quatrième et dernier rapport actualise les éléments chiffrés fournis dans
 
 <!-- p. 12 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 10 OCTOBRE 2023 -->
 
 De l’ensemble de ces travaux, accumulés sur près de cinq ans, le comité retient les enseignements suivants.
 
@@ -251,7 +243,6 @@ Les plafonnés avaient davantage de liquidités et d’assurance-vie que les non
 
 <!-- p. 13 -->
 <!-- entete-page: Avis du comité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 11 OCTOBRE 2023 -->
 
 La réduction d’impôt induite par le plafonnement était fortement croissante avec le niveau de patrimoine : anecdotique jusqu’au dernier décile, la réduction du taux d’imposition montait à 0,3 % du patrimoine au seuil d’entrée du top 1 % et à près de 1 point pour le top 0,1 %.
 
@@ -273,7 +264,6 @@ Parmi les foyers s’acquittant de l’ISF en 2017, environ les deux tiers n’�
 
 <!-- p. 14 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 12 OCTOBRE 2023 -->
 
 La baisse du taux d’imposition du patrimoine taxable au sens de l’ISF est maximale pour les contribuables ISF aux alentours du 99e centile : pour ces derniers, l’écart entre l’IFI 2018 et l’ISF 2017 représente environ 0,5 % du patrimoine taxable de 2017, contre 0,1 % pour les moins fortunés des contribuables ISF et 0,35 % pour le millième le plus fortuné.
 
@@ -295,7 +285,6 @@ Quelles auraient été les recettes d’ISF en l’absence de réforme ? Il est 
 
 <!-- p. 15 -->
 <!-- entete-page: Avis du comité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 13 OCTOBRE 2023 -->
 
 –, les recettes d’ISF en 2022 auraient été égales à 6,3 milliards d’euros, et la perte de recettes liées à son remplacement par l’IFI se serait donc élevée à 4,5 milliards d’euros.
 
@@ -315,7 +304,6 @@ France Stratégie a contracté avec deux équipes de recherche pour évaluer que
 
 <!-- p. 16 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 14 OCTOBRE 2023 -->
 
 Malgré ces évaluations peu conclusives, le comité a considéré dans son rapport de 2021 que la majorité de cette augmentation a bien été causée par l’instauration du PFU. Plusieurs éléments plaident en ce sens :
 
@@ -339,7 +327,6 @@ France Stratégie a contracté avec deux équipes de recherche pour tenter d’�
 
 <!-- p. 17 -->
 <!-- entete-page: Avis du comité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 15 OCTOBRE 2023 -->
 
 Malgré ces difficultés d’identification, les équipes de recherche sont à même d’établir l’existence d’un effet causal de l’instauration du PFU sur le versement de dividendes aux ménages. Mais l’ampleur de cet effet est inférieure à celle mesurée dans les estimations de l’impact de la barémisation, sans que l’on puisse savoir si cette moindre ampleur renvoie à un phénomène réel ou aux difficultés d’identification rencontrées. L’effet mesuré reste de forte ampleur seulement sur un échantillon très réduit : celui des dirigeants d’entreprise assujettis à l’ISF.
 
@@ -359,7 +346,6 @@ Les dividendes déclarés au PFU par les ménages ont connu une nouvelle hausse 
 
 <!-- p. 18 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 16 OCTOBRE 2023 -->
 
 La forte hausse depuis 2018 des dividendes et plus-values mobilières déclarés a été très concentrée
 
@@ -379,7 +365,6 @@ La littérature suggère que certaines personnes, lorsqu’elles peuvent choisir
 
 <!-- p. 19 -->
 <!-- entete-page: Avis du comité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 17 OCTOBRE 2023 -->
 
 Quel taux d’imposition pour les plus aisés ?
 
@@ -397,7 +382,6 @@ Une comparaison internationale des prélèvements sur les ménages au titre du c
 
 <!-- p. 20 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 18 OCTOBRE 2023 -->
 
 L’OCDE avait bien voulu pour le rapport 2020, à la demande du comité, mettre à jour les résultats d’une étude déjà publiée sur les taux marginaux d’imposition, en intégrant les effets des réformes de 2018 en France. Ces travaux reposent sur des hypothèses conventionnelles fortes, et en outre portent sur l’année 2016 pour les autres pays. Toutefois, ils montrent que les réformes de 2018 ont conduit à ramener les taux d’imposition marginaux de la France sur les actifs mobiliers à des niveaux proches de la moyenne observée dans les principaux pays développés, ce mouvement étant mécaniquement plus notable pour les contribuables les plus aisés. S’agissant des capitaux mobiliers, avec la mise en place du PFU et la suppression de l’ISF la France rejoint de fait la situation majoritaire des pays où les revenus peuvent être imposés à un taux unique (flat tax) et où il n’existe pas d’imposition annuelle sur le patrimoine financier.
 
@@ -415,7 +399,6 @@ Ensuite, les deux premières sont des mesures sur les ménages, dont on attend u
 
 <!-- p. 21 -->
 <!-- entete-page: Avis du comité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 19 OCTOBRE 2023 -->
 
 Enfin, ce sont des dispositifs dont on attend des mesures à terme, de manière diffuse dans l’économie, ce qui accroît la complexité de l’évaluation.
 
@@ -431,7 +414,6 @@ Pour autant, l’identification des entreprises dont les actionnaires sont parti
 
 <!-- p. 22 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 20 OCTOBRE 2023 -->
 
 De nouveaux travaux de recherche identifient un effet des réformes de 2018 sur les créations d’entreprises dans les secteurs les plus exposés à ces réformes
 
@@ -449,7 +431,6 @@ Les chercheurs de l’IPP ont raisonné à une échelle « mésoéconomique2 »,
 
 <!-- p. 23 -->
 <!-- entete-page: Avis du comité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 21 OCTOBRE 2023 -->
 
 Les créations d’entreprises ont été globalement très dynamiques sur la période, avant et après 2018, mais l’étude montre qu’elles ont progressé plus vite dans les secteurs d’activité ayant le plus bénéficié des réformes de la fiscalité du capital. Il est difficile de séparer l’effet respectif du remplacement de l’ISF par l’IFI de la création du PFU et de la baisse de l’IS, car l’impact de ces trois réformes est corrélé positivement entre les secteurs. Il semble toutefois que cet impact sur les créations d’entreprises soit davantage dû au PFU et à l’IS qu’au remplacement de l’ISF par l’IFI. Le calcul d’un effet net sur l’emploi nécessiterait de prendre en compte les effets de substitution.
 
@@ -462,7 +443,6 @@ Au terme de ces cinq années de travaux, il nous semble que nos rapports success
 En tout état de cause, le comité tient à remercier l’ensemble des personnes et des organisations qui ont contribué à ses travaux, et en particulier la DGFiP, dont la mise à disposition des données individuelles anonymisées a été déterminante dans les connaissances acquises au cours de ces cinq années. Même si le comité ne prolonge pas ses travaux, il importe que ces données et les appariements réalisés restent exploitables par les chercheurs, et que des financements leur soient accordés. Il importe également, dans les prochaines années, que le champ des données mises à disposition continue de s’élargir.
 
 <!-- p. 25 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 23 OCTOBRE 2023 -->
 
 ## INTRODUCTION
 
@@ -474,7 +454,6 @@ Ce quatrième et dernier rapport actualise les éléments chiffrés fournis dans
 
 <!-- p. 26 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 24 OCTOBRE 2023 -->
 
 Plus précisément, ce rapport est structuré de la manière suivante :
 
@@ -487,7 +466,6 @@ Plus précisément, ce rapport est structuré de la manière suivante :
 - le quatrième chapitre présente l’ensemble des résultats obtenus s’agissant de l’impact des réformes de 2018 sur l’activité économique. Après avoir rappelé les principales conclusions des travaux antérieurs sur l’impact des réformes de 2018 à la « marge intensive » (c’est-à-dire dans les entreprises où étaient présents les foyers fiscaux les plus bénéficiaires), il décrit les résultats inédits obtenus cette année sur l’impact « à la marge extensive », d’une part sur les comportements de réinvestissement, et d’autre part sur les créations d’entreprises, les départs à l’étranger et les retours.
 
 <!-- p. 27 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 25 OCTOBRE 2023 -->
 
 # CHAPITRE 1
 
@@ -511,7 +489,6 @@ S’agissant des revenus du capital, ils sont d’abord soumis aux prélèvement
 
 <!-- p. 28 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 26 OCTOBRE 2023 -->
 
 La transmission du patrimoine des ménages fait l’objet principalement de trois impôts distincts. Les successions et les donations sont soumises à une imposition au barème (droits de mutation à titre gratuit – DMTG) qui varie selon les liens de parenté. Par ailleurs, la vente de biens immobiliers et mobiliers (fonds de commerce, parts sociales) fait l’objet de droits de mutations à titre onéreux (DMTO) et, pour les biens mobiliers, d’une imposition sur les plus-values mobilières (PVM).
 
@@ -523,12 +500,11 @@ Le tableau 1 page suivante rappelle les montants des prélèvements obligatoires
 
 <!-- p. 29 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 27 OCTOBRE 2023 -->
 
 Tableau 1 – Le montant des prélèvements obligatoires portant sur le capital en France
 
 <!-- tableau id=p029-t145 pages=29 -->
-en 2017, selon les différents motifs d’imposition
+- **Titre** : en 2017, selon les différents motifs d’imposition
 
 |  | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -549,9 +525,9 @@ en 2017, selon les différents motifs d’imposition
 | Total de taxes sur le capital | 252,6 | 253,2 | 266,4 |
 | Poids dans le PIB | 11,0 % | 10,7 % | 11,0 % |
 | Poids dans le total des PO | 23,7 % | 23,2 % | 24,1 % |
-<!-- /tableau -->
 
-Source : données Commission européenne, traitement direction générale du Trésor
+- **Source** : données Commission européenne, traitement direction générale du Trésor
+<!-- /tableau -->
 
 ##### L’imposition du capital des entreprises
 
@@ -565,7 +541,6 @@ Les entreprises sont soumises à d’autres impôts sur la production qui sont a
 
 <!-- p. 30 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 28 OCTOBRE 2023 -->
 
 #### L’imposition sur la fortune des ménages avant 2018
 
@@ -595,7 +570,6 @@ Figuraient dans l’assiette de l’ISF, pour les résidents de France, leurs bi
 
 <!-- p. 31 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 29 OCTOBRE 2023 -->
 
 Le patrimoine était, sauf exception, évalué à sa valeur vénale au 1er janvier de l’année d’imposition – suivant en cela, à peu d’exceptions près, les règles applicables en matière de droits de mutation à titre gratuit (DMTG).
 
@@ -609,7 +583,6 @@ Outre l’exonération précitée des biens professionnels, certains types de bi
 
 <!-- p. 32 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 30 OCTOBRE 2023 -->
 
 L’ISF était complété par un mécanisme de plafonnement afin d’éviter tout effet potentiellement confiscatoire de l’impôt. Sans plafonnement, la somme des prélèvements sociaux de l’année N-1, de l’impôt sur le revenu de l’année N-1 et de l’ISF à l’année N aurait pu être supérieure à la somme des revenus perçus à l’année N-1, obligeant ainsi le redevable à vendre une partie de ses actifs pour s’acquitter de l’ISF.
 
@@ -643,7 +616,6 @@ Il est important de rappeler que les revenus pris en compte pour le calcul du pl
 
 <!-- p. 33 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 31 OCTOBRE 2023 -->
 
 En ce qui concerne les impôts pris en compte dans le calcul du plafonnement, il s’agit des impôts acquittés par l’un des membres du foyer fiscal ISF tant en France qu’à l’étranger au titre des revenu perçus l’année précédente : impôt sur le revenu, prélèvements forfaitaires libératoires, prélèvements sociaux prélevés à la source ou par voie de rôle, impôt de plus-value sur biens meubles et immeubles, taxe sur les cession d’objet d’art ou de métaux précieux, et impôt de solidarité sur la fortune.
 
@@ -656,7 +628,7 @@ Plusieurs dispositifs incitatifs d’allégement de l’ISF étaient applicables
 L’ISF était un impôt progressif dont le barème était le suivant au moment de sa suppression (Tableau 2).
 
 <!-- tableau id=p033-t415 pages=33 -->
-Tableau 2 – Barème de l’ISF en 2017
+- **Titre** : Tableau 2 – Barème de l’ISF en 2017
 
 | Fraction de la valeur nette taxable du patrimoine | Tarif applicable |
 | --- | --- |
@@ -666,15 +638,14 @@ Tableau 2 – Barème de l’ISF en 2017
 | ›› Supérieure à 2 570 000 € et inférieure ou égale à 5 000 000 € | 1 % |
 | ›› Supérieure à 5 000 000 € et inférieure ou égale à 10 000 000 € | 1,25 % |
 | › Supérieure à 10 000 000 € | 1,50 % |
-<!-- /tableau -->
 
-Source : France Stratégie
+- **Source** : France Stratégie
+<!-- /tableau -->
 
 [^1]: 1 Prenons par exemple le cas d’un contribuable imposé à 40 % au taux marginal de l’IR, et à 1 % au taux marginal de l’ISF. Le revenu d’une épargne supplémentaire, à supposer qu’elle génère un rendement avant impôt de 4 %, serait alors taxé à 82 % (17 % de prélèvements sociaux + 40 % d’IR + 25 % d’ISF). Dans cet exemple, la taxation dépasserait même 100 % en cas de rendement inférieur à 2 %.
 
 <!-- p. 34 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 32 OCTOBRE 2023 -->
 
 Un dispositif de décote permettait d’atténuer les effets de seuil de l’entrée dans l’impôt : pour les patrimoines dont la valeur nette s’établissait entre 1,3 et 1,4 million d’euros, soit juste au-dessus du seuil d’assujettissement1, le montant de l’impôt était réduit d’une somme égale à 17 500 € - 1,25 % * valeur nette taxable du patrimoine.
 
@@ -694,7 +665,6 @@ Le premier rapport3 du comité d’évaluation des réformes de fiscalité du ca
 
 <!-- p. 35 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 33 OCTOBRE 2023 -->
 
 Réforme de l’ISF en 2011 et instauration d’une contribution exceptionnelle en 2012
 
@@ -720,7 +690,6 @@ La contribution exceptionnelle n’a concerné que les contribuables qui disposa
 
 <!-- p. 36 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 34 OCTOBRE 2023 -->
 
 L’ISF à partir de 2013
 
@@ -742,7 +711,6 @@ S’agissant du mécanisme de plafonnement, il peut être relevé que le Conseil
 
 <!-- p. 37 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 35 OCTOBRE 2023 -->
 
 #### L’imposition des revenus du capital des ménages avant les réformes de 2018
 
@@ -768,7 +736,6 @@ Depuis le 1er janvier 2013, l’imposition des gains de cession ou de rachat de 
 
 <!-- p. 38 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 36 OCTOBRE 2023 -->
 
 Lors de la cession, la plus-value taxable était réduite, pour une durée de détention supérieure à deux ans, de l’abattement pour durée de détention de droit commun, dont le taux augmentait en fonction de la durée de détention des actions ou parts sociales cédées : 50 % pour une durée de détention de deux ans à moins de huit ans ; 65 % à partir de huit ans.
 
@@ -794,7 +761,6 @@ Ce PFO était assis sur le montant brut du revenu versé et prélevé par l’é
 
 <!-- p. 39 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 37 OCTOBRE 2023 -->
 
 Le PFO n’était pas libératoire de l’impôt sur le revenu : il s’imputait sur le montant de l’impôt sur le revenu dû sur l’ensemble des revenus imposés par voie de rôle pour être restitué le cas échéant. Ce revenu brut était ensuite retraité des dépenses liées à l’acquisition et à la conservation des revenus, déductibles de ce revenu, de l’imputation des pertes de cession de titres de créances sur les gains de même nature et de l’imputation de pertes subies en cas de non-remboursement de prêts participatifs sur les intérêts de même nature.
 
@@ -820,7 +786,6 @@ Certains RCM étaient exonérés d’impôt sur le revenu. Les principaux cas de
 
 <!-- p. 40 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 38 OCTOBRE 2023 -->
 
 Une option pour le PFL était possible pour les produits d’assurance-vie
 
@@ -829,7 +794,7 @@ Lors du dénouement ou du rachat du contrat, les produits, bons et contrats de c
 L’option pour le PFL était exercée de manière expresse et irrévocable au plus tard lors du paiement des produits. L’assiette du PFL était constituée par le montant brut des revenus encaissés. Le taux du PFL était dégressif en fonction de la durée du contrat, suivant des règles différentes selon que celui-ci avait été souscrit entre 1983 et 1989 ou à compter du 1er janvier 1990 (Tableau 3). En effet, pour les premiers, la durée du contrat correspondait dans la plupart des cas1 à la durée moyenne pondérée, tandis que la durée s’appréciait, pour les seconds, depuis l’ouverture du contrat.
 
 <!-- tableau id=p040-t460 pages=40 -->
-Tableau 3 – Taux du PFL selon la durée du contrat
+- **Titre** : Tableau 3 – Taux du PFL selon la durée du contrat
 
 | Durée du contrat | Taux du PFL › Contrats souscrits entre le 1er janvier 1983 et le 31 décembre 1989 | Taux du PFL › Contrats souscrits à compter du 1er janvier 1990 |
 | --- | --- | --- |
@@ -840,15 +805,14 @@ Tableau 3 – Taux du PFL selon la durée du contrat
 |  |  | 15 % |
 | › 6 à 8 ans | 7,5 % |  |
 | › Supérieure à 8 ans |  | 7,5 % |
-<!-- /tableau -->
 
-Source : France Stratégie
+- **Source** : France Stratégie
+<!-- /tableau -->
 
 [^1]: 1 Hormis pour les contrats à prime unique et les contrats comportant le versement de primes périodiques régulièrement échelonnées.
 
 <!-- p. 41 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 39 OCTOBRE 2023 -->
 
 Seuls les produits des contrats dont la durée était égale ou supérieure à huit ans (ou supérieure à six ans pour les contrats souscrits du 1er janvier 1983 au 31 décembre 1989) étaient éligibles à un abattement fixe annuel de 4 600 euros pour les contribuables célibataires, veufs ou divorcés et de 9 200 euros pour les contribuables soumis à imposition commune (couples mariés ou partenaires liés par un pacte civil de solidarité - Pacs).
 
@@ -874,7 +838,6 @@ Du fait des réformes successives ne s’appliquant que pour l’avenir et des d
 
 <!-- p. 42 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 40 OCTOBRE 2023 -->
 
 L’épargne logement bénéficiait d’un régime fiscal favorable
 
@@ -898,10 +861,9 @@ Cependant, le gain d’acquisition suivait des règles d’imposition spéciales
 
 <!-- p. 43 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 41 OCTOBRE 2023 -->
 
 <!-- tableau id=p043-t127 pages=43 -->
-Tableau 4 – Règles d’imposition pour les gains d’acquisition
+- **Titre** : Tableau 4 – Règles d’imposition pour les gains d’acquisition
 
 | Date d’attribution de l’action ou de la décision d’attribution | Imposition du gain d’acquisition (IR) | Prélèvements sociaux (PS) |
 | --- | --- | --- |
@@ -910,16 +872,12 @@ Tableau 4 – Règles d’imposition pour les gains d’acquisition
 | ›› AGA dont l’attribution a été autorisée par une décision de l’AGE prise entre le 8 août 2015 et le 30 décembre 2016*** | Barème de l’IR après application d’abattement | PS sur les revenus du capital avec déductibilité partielle de la CSG |
 | ›› AGA dont l’attribution a été autorisée par une décision de l’AGE prise à compter du 31 décembre 2016**** | Barème de l’IR après application d’abattement dans la limite annuelle de 300 000 € Au-delà, barème IR selon les règles de droit commun des TS | PS sur les revenus du capital avec déductibilité de la CSG dans la limite annuelle de 300 000 € avec déductibilité partielle de la CSG (6,8 points) Au-delà, PS sur les revenus d’activité avec déductibilité partielle de la CSG |
 
-* Le dispositif est régi par l’article 83 de la loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005 dont les dispositions ont été modifiées par l’article 41 de la loi n° 2005-842 du 26 juillet 2005 pour la confiance et la modernisation de l’économie et par l’article 39 de la loi n° 2006-1770 du 30 décembre 2006 pour le développement de la participation et de l’actionnariat salarié et portant diverses dispositions d’ordre économique et social.
-
-** Le dispositif est régi par l’article 11 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013.
-
-*** Le dispositif est régi par l’article 135 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques.
-
-**** Le dispositif est régi par l’article 61 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
+- **Note** : * Le dispositif est régi par l’article 83 de la loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005 dont les dispositions ont été modifiées par l’article 41 de la loi n° 2005-842 du 26 juillet 2005 pour la confiance et la modernisation de l’économie et par l’article 39 de la loi n° 2006-1770 du 30 décembre 2006 pour le développement de la participation et de l’actionnariat salarié et portant diverses dispositions d’ordre économique et social.
+- **Note** : ** Le dispositif est régi par l’article 11 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013.
+- **Note** : *** Le dispositif est régi par l’article 135 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques.
+- **Note** : **** Le dispositif est régi par l’article 61 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
+- **Source** : France Stratégie
 <!-- /tableau -->
-
-Source : France Stratégie
 
 Les bons de souscription de parts de créateur d’entreprise (BSPCE) confèrent à leurs bénéficiaires le droit de souscrire des titres représentatifs du capital de leur entreprise à un prix définitivement fixé au jour de leur attribution. La décision d’attribution peut fixer un délai pour l’exercice du bon. Seules certaines sociétés créées depuis moins de quinze ans, sous réserve du respect d’un seuil de capitalisation boursière1, et certains salariés peuvent en bénéficier1. Lorsque ces règles ne sont pas respectées, les gains nets sont imposables en tant que compléments de salaire (à l’impôt sur le revenu, aux cotisations et contributions sociales ainsi qu’aux taxes et participations assises sur les salaires).
 
@@ -927,7 +885,6 @@ Les bons de souscription de parts de créateur d’entreprise (BSPCE) confèrent
 
 <!-- p. 44 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 42 OCTOBRE 2023 -->
 
 Le gain net au moment de la cession du titre, fait générateur de l’imposition, est imposable dans les mêmes conditions que le régime des plus-values mobilières. Cependant, il n’ouvre pas droit au bénéfice de l’abattement pour durée de détention.
 
@@ -945,12 +902,11 @@ Au cours de la période 2010-2017, l’évolution de la fiscalité des revenus d
 
 <!-- p. 45 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 43 OCTOBRE 2023 -->
 
 Concernant le niveau d’imposition des dividendes, il a été progressivement relevé entre 2011 et 2013, essentiellement pour des motifs budgétaires. Le tableau 5 ci-dessous présente les évolutions de taux pour les dividendes et intérêts soumis au PFL (traités infra).
 
 <!-- tableau id=p045-t193 pages=45 -->
-Tableau 5 – Taux de prélèvement forfaitaire libératoire applicables
+- **Titre** : Tableau 5 – Taux de prélèvement forfaitaire libératoire applicables
 
 | Période d’imposition | + | Revenus 2008 à 2010 | Revenus 2011 | À compter des revenus 2012 |
 | --- | --- | --- | --- | --- |
@@ -959,12 +915,10 @@ Tableau 5 – Taux de prélèvement forfaitaire libératoire applicables
 | ›› Produits de | Taux du PFL | 18 % | 19 % | 24 % |
 | ››› placement à revenu fixe | Prélèvements sociaux | 12,1 % puis 12,3 % pour les revenus 2010 | 13,5 % | 15,5 % |
 
-* Article 6 de la loi de finances pour 2011.
-
-** Article 20 de la quatrième loi de finances rectificative pour 2011.
+- **Note** : * Article 6 de la loi de finances pour 2011.
+- **Note** : ** Article 20 de la quatrième loi de finances rectificative pour 2011.
+- **Source** : France Stratégie
 <!-- /tableau -->
-
-Source : France Stratégie
 
 Le crédit d’impôt de 50 % (plafonné à 115 euros ou 230 euros selon la situation familiale) accordé au titre des revenus qui sont distribués par des sociétés françaises ou étrangères, institué lors de la suppression de l’avoir fiscal et maintenu lors de la création du PFL pour les contribuables imposés au barème progressif, a été supprimé par l’article 7 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011. Cette suppression visait à contribuer au financement de la réforme des retraites. Le gouvernement précisait alors, dans ses motifs, que « ce crédit d’impôt n’a pas été conçu pour atténuer la double imposition économique des dividendes mais était en réalité destiné à compenser la diminution de revenu distribué liée à la suppression de l’avoir fiscal, y compris pour les détenteurs de PEA pourtant exonérés d’impôt sur le revenu à hauteur des distributions de titres placés dans le plan » et que « la dépense fiscale qui en découle, qui est estimée à 645 millions d’euros pour l’année 2011, se caractérise en pratique par un effet de “saupoudrage”, tout en étant concentrée sur les ménages relativement plus aisés ».
 
@@ -972,7 +926,6 @@ Le crédit d’impôt de 50 % (plafonné à 115 euros ou 230 euros selon la situ
 
 <!-- p. 46 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 44 OCTOBRE 2023 -->
 
 À l’initiative du rapporteur général de la Commission des finances, un taux plus faible de 21 % a été retenu pour les seuls dividendes au motif que, en raison de l’abattement proportionnel de 40 %, le taux d’imposition effectif au barème des dividendes pour un contribuable situé dans la tranche de taux marginal maximal atteignait 22,2 % après déduction de la contribution sociale généralisée (CSG), soit un taux plus avantageux que celui envisagé initialement par le gouvernement pour le PFL (24 % initialement, comme pour les intérêts). L’abaissement du taux à 21 % pour les dividendes s’expliquait donc par la volonté du législateur de ne pas créer d’incitation au retour au barème pour les hauts patrimoines puisque, en cas de report massif vers l’option au barème, le coût de trésorerie en résultant aurait été supporté par les finances publiques2.
 
@@ -990,7 +943,6 @@ Ce faisant, l’abattement fixe annuel applicable aux dividendes (de 1 525 euros
 
 <!-- p. 47 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 45 OCTOBRE 2023 -->
 
 Enfin, il convient de noter que le Conseil constitutionnel a censuré l’application rétroactive de cette réforme envisagée par le législateur1. Le A du paragraphe IV de la loi de finances pour 2013 prévoyait qu’« à compter du 1er janvier 2012, les prélèvements prévus au I des articles 117 quater et 125 A du Code général des impôts (CGI) ne libèrent plus les revenus auxquels ils s’appliquent de l’impôt sur le revenu ». Appliquées, ces dispositions auraient eu pour effet de mettre en cause de manière rétroactive le caractère libératoire des prélèvements forfaitaires prévus au paragraphe I des articles 117 quater et 125 A du CGI et de majorer l’imposition à acquitter au titre des revenus de capitaux mobiliers perçus en 2012 par certains contribuables, alors même que ces contribuables se seraient déjà acquittés d’un impôt qui les aurait libérés de leurs obligations fiscales au titre de ces revenus.
 
@@ -1008,7 +960,6 @@ Concernant les règles spécifiques applicables aux revenus de l’actionnariat 
 
 <!-- p. 48 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 46 OCTOBRE 2023 -->
 
 Le PFU n’a pas connu de modifications en 2012 et 2013 lors de la barémisation des plus-values de cession de valeurs mobilières. Ce dispositif est demeuré globalement inchangé jusqu’à l’entrée en vigueur du PFU, bien que les conditions de recours aux BSPCE aient été assouplies1.
 
@@ -1026,12 +977,11 @@ Concernant les règles d’imposition des gains de cession des valeurs mobilièr
 
 <!-- p. 49 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 47 OCTOBRE 2023 -->
 
 Les principales évolutions depuis 2010 des règles de ce régime fiscal concernent le taux d’imposition qui a progressivement été relevé jusqu’en 2012 (Tableau 6), de même que le seuil d’assujettissement, qui atteignait 25 830 euros en 2010. Les cessions intervenues dans les DOM bénéficiaient, depuis la loi de finances pour 2000, d’une réfaction de taux de 30 % (majorée à 40 % en Guyane).
 
 <!-- tableau id=p049-t224 pages=49 -->
-Tableau 6 – Taux d’imposition des plus-values mobilières
+- **Titre** : Tableau 6 – Taux d’imposition des plus-values mobilières
 
 | Année d’imposition | Taux du prélèvement à l’IR (en %) | Prélèvements sociaux (en %) |
 | --- | --- | --- |
@@ -1041,9 +991,9 @@ Tableau 6 – Taux d’imposition des plus-values mobilières
 | 2010 | 18 | 12,3 |
 | 2011 | 19 | 13,5 |
 | 2012 | 24 (19 pour les créateurs d’entreprise) | 15,5 |
-<!-- /tableau -->
 
-Source : gouvernement, cité dans France Stratégie (2019), Comité d’évaluation des réformes de la fiscalité du capital. Premier rapport, octobre, p. 70
+- **Source** : gouvernement, cité dans France Stratégie (2019), Comité d’évaluation des réformes de la fiscalité du capital. Premier rapport, octobre, p. 70
+<!-- /tableau -->
 
 Les cessions intervenues à compter du 1er janvier 2011 ont été imposées au premier euro, l’article 8 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 supprimant tout seuil d’assujettissement. L’exposé des motifs de l’article du projet de loi indiquait que cette mesure permettait d’aligner les conditions d’imposition à l’impôt sur le revenu sur celles applicables aux prélèvements sociaux depuis le 1er janvier 2010. L’effet de la suppression du seuil sur les contribuables les moins aisés devait être atténué par l’exonération résultant de l’abattement pour durée de détention introduit en 2005, qui devait produire tous ses effets à compter de 2014.
 
@@ -1055,7 +1005,6 @@ Le mécanisme d’abattement pour durée de détention introduit en 2005 a final
 
 <!-- p. 50 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 48 OCTOBRE 2023 -->
 
 Enfin, un nouveau dispositif de report d’imposition revêtant une finalité anti-abus a été introduit en 20121. Cette réforme visait à supprimer le sursis d’imposition, jusque-là applicable en cas d’apport de titres à une société soumise à l’impôt sur les sociétés, lorsque le contribuable contrôle la société à laquelle il apporte ses titres et à lui substituer un dispositif de report d’imposition. Ces schémas dits « d’apport-cession » avaient en effet donné lieu à optimisation fiscale. Le nouveau report d’imposition expire, notamment, en cas de transmission, de rachat, de remboursement ou d’annulation des titres apportés mais le report peut alors être maintenu sous condition de réinvestissement du produit de la cession, dans un délai de cinq ans après l’apport, et à hauteur de 50 % du montant de la plus-value2.
 
@@ -1073,7 +1022,6 @@ Si cette réforme s’inscrivait dans un objectif d’alignement de la fiscalit�
 
 <!-- p. 51 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 49 OCTOBRE 2023 -->
 
 La réforme s’est traduite par la création d’un nouveau revenu net catégoriel à l’impôt sur le revenu incluant l’ensemble des plus-values mobilières des particuliers, soumises au barème, indépendamment des exonérations applicables à certaines plus-values à l’issue d’une durée de détention donnée (PEA, capital-risque). Le taux forfaitaire de 19 % (et les réfactions de taux outre-mer) a été supprimé et maintenu uniquement :
 
@@ -1099,7 +1047,6 @@ Concernant la réforme du régime des abattements pour durée de détention, ce 
 
 <!-- p. 52 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 50 OCTOBRE 2023 -->
 
 - d’une part, par un abattement renforcé en raison de la durée de détention d’actions ou parts sociales de PME créées depuis moins de dix ans, sous conditions : 50 % pour une durée de détention de un an à moins de quatre ans, 65 % pour une durée de détention de quatre ans à moins de huit ans, puis 85 % à partir de huit ans ;
 
@@ -1121,7 +1068,6 @@ Conformément à l’engagement pris pendant la campagne présidentielle par Emm
 
 <!-- p. 53 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 51 OCTOBRE 2023 -->
 
 Il a été conçu, comme l’ISF avant lui, comme un impôt de rendement destiné à assurer la participation des contribuables les plus fortunés aux dépenses publiques.
 
@@ -1137,7 +1083,6 @@ Les redevables sont définis de façon identique à ceux de l’ISF : sont soumi
 
 <!-- p. 54 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 52 OCTOBRE 2023 -->
 
 La prise en compte de la valeur totale des biens s’effectue au niveau du foyer. En effet, compte tenu de l’imbrication des patrimoines au sein des familles, sont imposés conjointement les époux (sauf séparation de biens en instance de séparation de corps ou de divorce, et s’ils ne vivent pas sous le même toit), partenaires de Pacs ou concubins notoires et leurs enfants mineurs lorsqu’ils ont l’administration légale des biens de ceux-ci.
 
@@ -1161,7 +1106,6 @@ Les dépenses d’acquisition, de réparation, d’entretien, d’amélioration,
 
 <!-- p. 55 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 53 OCTOBRE 2023 -->
 
 Certaines dettes sont cependant neutralisées ou ne sont pas admises en déduction. Au-delà d’un seuil de 5 millions d’euros de patrimoine taxable, lorsque la dette représente plus de 60 % de sa valeur, la fraction des dettes dépassant cette limite ne sera déductible qu’à hauteur de 50 % de sa valeur.
 
@@ -1187,7 +1131,6 @@ Au contraire de l’ISF, l’intégralité du recouvrement de l’IFI s’effect
 
 <!-- p. 56 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 54 OCTOBRE 2023 -->
 
 La création du prélèvement forfaitaire unique
 
@@ -1205,10 +1148,9 @@ En effet, la « barémisation » des revenus du capital telle qu’elle résulta
 
 <!-- p. 57 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 55 OCTOBRE 2023 -->
 
 <!-- tableau id=p057-t233 pages=57 -->
-Tableau 7 – Les taux marginaux sur les revenus financiers de 2013 à 2017
+- **Titre** : Tableau 7 – Les taux marginaux sur les revenus financiers de 2013 à 2017
 
 | TMI | Dividendes et revenus assimilés | Produits de placement à revenu fixe |
 | --- | --- | --- |
@@ -1220,14 +1162,11 @@ Tableau 7 – Les taux marginaux sur les revenus financiers de 2013 à 2017
 | 48 %* | 41,9 % | 61,1 % |
 | 49 %** | 42,4 % | 62 % |
 
-* Le taux à 48 % correspond au taux marginal d’imposition d’un contribuable imposé à la tranche à 45 % et soumis à la CEHR à 3 %.
-
-** Le taux à 49 % correspond au taux marginal d’imposition d’un contribuable imposé à la tranche à 45 % et soumis à la CEHR à 4 %.
+- **Note** : * Le taux à 48 % correspond au taux marginal d’imposition d’un contribuable imposé à la tranche à 45 % et soumis à la CEHR à 3 %.
+- **Note** : ** Le taux à 49 % correspond au taux marginal d’imposition d’un contribuable imposé à la tranche à 45 % et soumis à la CEHR à 4 %.
+- **Note** : taux marginal de prélèvement (y compris social) selon le taux marginal d’imposition (TMI) du barème de 2013 à 2017. Ces taux d’imposition intègrent un abattement de 40 % sur les dividendes, des taux de prélèvement sociaux de 15,5 %, dont un taux de 5,1 % de CSG déductible.
+- **Source** : Lefèbvre M.-N., Lehmann E., Sicsic M. et Zanoutene E. (2020), Évaluation de la mise en place du prélèvement forfaitaire unique, rapport, TEPP, juin, p. 4
 <!-- /tableau -->
-
-Note : taux marginal de prélèvement (y compris social) selon le taux marginal d’imposition (TMI) du barème de 2013 à 2017. Ces taux d’imposition intègrent un abattement de 40 % sur les dividendes, des taux de prélèvement sociaux de 15,5 %, dont un taux de 5,1 % de CSG déductible.
-
-Source : Lefèbvre M.-N., Lehmann E., Sicsic M. et Zanoutene E. (2020), Évaluation de la mise en place du prélèvement forfaitaire unique, rapport, TEPP, juin, p. 4
 
 La réforme s’est aussi inspirée de la tendance observée dans l’Union européenne à l’évolution vers une imposition proportionnelle des revenus du capital. Un système proportionnel était en effet appliqué pour les besoins de l’imposition des intérêts et des dividendes dans 80 % des États membres de l’Union européenne, et dans 60 % des États membres pour l’imposition des plus-values mobilières.
 
@@ -1235,7 +1174,6 @@ Le taux forfaitaire d’impôt sur le revenu du PFU (12,8 %) est sensiblement in
 
 <!-- p. 58 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 56 OCTOBRE 2023 -->
 
 Contrairement au PFL, le PFU est désormais l’option par défaut pour l’imposition des revenus du capital. L’abattement de 40 % applicable à l’assiette des dividendes et la déductibilité d’une partie de la CSG ont par ailleurs été maintenus en cas d’option pour la soumission de ces revenus au barème progressif de l’impôt sur le revenu (cette option devant être choisie pour l’ensemble des revenus du capital, il n’est pas possible d’avoir un choix différencié par exemple sur les dividendes et plus-values mobilières).
 
@@ -1263,7 +1201,6 @@ La réforme prévoyait l’application de plein droit d’un taux forfaitaire d�
 
 <!-- p. 59 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 57 OCTOBRE 2023 -->
 
 - l’ensemble des gains de cession de valeurs mobilières et droits sociaux et autres revenus et gains assimilés (distributions de plus-values perçues de certaines structures d’investissement à risque ; profits sur les instruments financiers à termes ; gains de cession de titres souscrits en exercice de BSPCE) ;
 
@@ -1289,7 +1226,6 @@ La réforme n’a modifié ni le calendrier ni les modalités de recouvrement de
 
 <!-- p. 60 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 58 OCTOBRE 2023 -->
 
 Ainsi, le mécanisme actuel du prélèvement forfaitaire obligatoire (PFO) non libératoire de l’impôt sur le revenu applicable aux intérêts et distributions l’année de leur perception a été maintenu, en intégrant dans son champ les produits d’assurance-vie. Le mécanisme de dispense de PFO sous condition de seuils de revenu fiscal de référence a également été maintenu. En revanche, le taux de ce PFO a été aligné sur celui du taux de la nouvelle flat tax (à 12,8 %).
 
@@ -1313,7 +1249,6 @@ Avant les réformes de 2018, les titulaires d’un contrat d’assurance avaient
 
 <!-- p. 61 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 59 OCTOBRE 2023 -->
 
 − si le contrat d’assurance-vie a plus de huit ans, le taux PFL est de 7,5 % pour les contrats, en plus d’un abattement effectué (4 600 euros pour un célibataire et 9 200 euros pour un couple) avant le prélèvement.
 
@@ -1337,12 +1272,11 @@ Les réformes de 2018 ont modifié quelques règles en durcissant un peu le rég
 
 <!-- p. 62 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 60 OCTOBRE 2023 -->
 
 Il convient de préciser que les produits des bons ou contrats de capitalisation ou d’assurance-vie afférents à des versements réalisés antérieurement à la réforme (avant le 27 septembre 2017) sont imposés selon le même régime que celui appliqué avant la réforme1. Le résumé de cette réforme se trouve dans le tableau 8.
 
 <!-- tableau id=p062-t390 pages=62 -->
-Tableau 8 – Fiscalité des gains lors de retraits de l’assurance-vie
+- **Titre** : Tableau 8 – Fiscalité des gains lors de retraits de l’assurance-vie
 
 | Ancienneté du contrat | Primes versées avant le 27/09/2017 (et à partir du 01/01/1998) |  | Primes versées à partir du 27/09/2017 | Primes versées à partir du 27/09/2017 |
 | --- | --- | --- | --- | --- |
@@ -1352,16 +1286,14 @@ Tableau 8 – Fiscalité des gains lors de retraits de l’assurance-vie
 | ›› Après 8 ans | 24,7 % = 7,5 % (PFL) + 17,2 % (PS*) ou IR | Total des primes < 150 000 euros 24,7 % = 7,5 % (PFU) + 17,2 % (PS*) ou IR |  | Total des primes > 150 000 euros 30 % = 12,8 % (PFU) + 17,2 % (PS*) ou IR |
 | › | Abattement annuel de 4 600 € pour une personne célibataire ou de 9 200 € pour un couple marié ou pacsé. |  |  |  |
 
-* PS = prélèvements sociaux.
+- **Note** : * PS = prélèvements sociaux.
+- **Source** : France Stratégie, d’après la page « L’assurance-vie et le PEA » du site impots.gouv.fr
 <!-- /tableau -->
-
-Source : France Stratégie, d’après la page « L’assurance-vie et le PEA » du site impots.gouv.fr
 
 [^1]: 1 Ainsi, ces produits sont soumis au barème progressif de l’impôt sur le revenu mais peuvent, sur option du bénéficiaire exercée au plus tard lors de l’encaissement des revenus, être soumis à un PFL à un taux dégressif de 35 %, 15 % ou 7,5 % selon que la durée du contrat est inférieure à quatre ans, comprise entre quatre et huit ans ou d’au moins huit ans.
 
 <!-- p. 63 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 61 OCTOBRE 2023 -->
 
 En résumé, on peut retenir trois durcissements du régime de l’assurance-vie bien qu’il est reste avantageux par rapport au régime du droit commun :
 
@@ -1389,10 +1321,9 @@ C’est dans ce contexte international que la France a décidé à son tour en 2
 
 <!-- p. 64 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 62 OCTOBRE 2023 -->
 
 <!-- tableau id=p064-t230 pages=64 -->
-Tableau 9 – Révisions des trajectoires de baisse des taux d’IS
+- **Titre** : Tableau 9 – Révisions des trajectoires de baisse des taux d’IS
 
 |  |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1403,11 +1334,10 @@ Tableau 9 – Révisions des trajectoires de baisse des taux d’IS
 | LFI 2020 | Taux normal (CA < 250 M€) | 33 ⅓ | 33 ⅓ | 31 | 28 | 26,5 | 25 | 25 |
 | LFI 2020 | Taux grandes entreprises (CA > 250 M€) | 33 ⅓ | 33 ⅓ | 33 ⅓ | 31 | 27,5 | 25 | 25 |
 | Effet sur les recettes fiscales (Md€) |  | - 0,3 | - 1,5 | - 2,3 | - 4,7 | - 8,4 | - 11,3 | - 11,7 |
+
+- **Lecture** : (i) le tableau indique le taux maximal en vigueur. De 2017 à 2019, certaines entreprises ont bénéficié d’un taux réduit à 28 % ; (ii) L’effet sur les recettes fiscales s’entend « à bénéfice imposable inchangé ». Le chiffrage est différent de celui de la somme des évaluations préalables des articles des projets de loi successifs du fait d’une réactualisation sur des bases ultérieures.
+- **Source** : contribution de la Direction générale du Trésor au Troisième rapport du comité (2021)
 <!-- /tableau -->
-
-Lecture : (i) le tableau indique le taux maximal en vigueur. De 2017 à 2019, certaines entreprises ont bénéficié d’un taux réduit à 28 % ; (ii) L’effet sur les recettes fiscales s’entend « à bénéfice imposable inchangé ». Le chiffrage est différent de celui de la somme des évaluations préalables des articles des projets de loi successifs du fait d’une réactualisation sur des bases ultérieures.
-
-Source : contribution de la Direction générale du Trésor au Troisième rapport du comité (2021)
 
 #### Les effets directs des réformes 2018
 
@@ -1417,7 +1347,6 @@ Après avoir présenté le portrait-robot des « gagnants » des réformes 2018,
 
 <!-- p. 65 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 63 OCTOBRE 2023 -->
 
 Portrait-robot des contribuables « gagnants » des réformes du PFU et de l’IFI
 
@@ -1435,10 +1364,9 @@ Les foyers gagnants au PFU et à l’IFI ne se recoupent qu’en partie. Parmi l
 
 <!-- p. 66 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 64 OCTOBRE 2023 -->
 
 <!-- tableau id=p066-t191 pages=66 -->
-Tableau 10 – Caractéristiques des foyers à hauts revenus mobiliers en 2018
+- **Titre** : Tableau 10 – Caractéristiques des foyers à hauts revenus mobiliers en 2018
 
 | Caractéristiques observées en 2018 | + |  | Foyers à hauts revenus financiers › Revenus des capitaux mobiliers | Foyers à hauts revenus financiers | Foyers à hauts revenus financiers › Revenus des capitaux mobiliers | Ensemble des contribuables de 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1457,11 +1385,10 @@ Tableau 10 – Caractéristiques des foyers à hauts revenus mobiliers en 2018
 | › Tranche d’IR ≥ 41 % |  |  | 18 % |  | 45 % | 1,2 % |
 | › Part des contribuables ISF (2017) |  |  | 22 % |  | 38 % | 0,91 % |
 | Part des contribuables IFI |  |  | 9 % |  | 21 % | 0,34 % |
+
+- **Note** : les revenus de capitaux mobiliers sont définis ici comme la somme des intérêts, dividendes, plus-values mobilières et rachats d’assurance-vie. Les revenus fonciers contiennent les revenus du régime micro-foncier et du régime réel.
+- **Source** : calculs France Stratégie, à partir du fichier POTE et du panel ISF-IFI (DGFiP)
 <!-- /tableau -->
-
-Note : les revenus de capitaux mobiliers sont définis ici comme la somme des intérêts, dividendes, plus-values mobilières et rachats d’assurance-vie. Les revenus fonciers contiennent les revenus du régime micro-foncier et du régime réel.
-
-Source : calculs France Stratégie, à partir du fichier POTE et du panel ISF-IFI (DGFiP)
 
 En moyenne, les foyers à hauts revenus mobiliers (plus de 10 000 euros de RCM) ont un revenu fiscal de référence de 185 000 euros, constitué pour moitié de RCM. Parmi les foyers à très hauts revenus mobiliers (plus de 100 000 euros de RCM), ces revenus constituent même les trois quarts du revenu total. Ces derniers déclarent en moyenne 540 000 euros de RCM et moins de 200 000 euros d’autres revenus. Par conséquent, une proportion non négligeable des foyers à haut ou très haut revenus mobiliers n’atteignent pas la tranche d’impôt sur le revenu à 30 % en 2018, et moins de la moitié atteint la tranche à 41 %1. Enfin, on note que les revenus fonciers ne représentent qu’une part marginale des revenus des foyers à hauts revenus mobiliers. L’essentiel de leurs revenus provient des revenus mobiliers ou d’activité.
 
@@ -1469,7 +1396,6 @@ En moyenne, les foyers à hauts revenus mobiliers (plus de 10 000 euros de RCM) 
 
 <!-- p. 67 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 65 OCTOBRE 2023 -->
 
 Si le contribuable « moyen » ayant déclaré plus de 100 000 euros de revenus mobiliers avait été taxé totalement au barème de l’IR, sans PFU, on peut calculer grossièrement (en négligeant les non-linéarités) qu’il aurait payé 85 000 euros d’impôt en plus, soit 12 % du RFR de ce contribuable moyen1. Sur le même principe, pour le contribuable « moyen » au-dessus de 10 000 euros de RCM, on obtient un gain fiscal de l’ordre de 11 000 euros, soit 6 % de RFR.
 
@@ -1483,12 +1409,11 @@ Sur l’ensemble des contribuables anciennement à l’ISF, le montant d’impô
 
 <!-- p. 68 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 66 OCTOBRE 2023 -->
 
 Tableau 11 – Caractéristiques des foyers contribuables à l’ISF en 2017,
 
 <!-- tableau id=p068-t141 pages=68 -->
-contribuables ou non à l’IFI en 2018
+- **Titre** : contribuables ou non à l’IFI en 2018
 
 | Caractéristiques observées en 2018 | + | Total | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers assujettis à l’IFI en 2018 | Foyers contribuables à l’ISF en 2017 | Foyers contribuables à l’ISF en 2017 › Dont foyers non assujettis à l’IFI en 2018 |  | Ensemble des contribuables de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,11 +1430,10 @@ contribuables ou non à l’IFI en 2018
 | › Tranche d’IR ≥ 41 % |  |  | 25 % |  | 38 % |  | 18 % |  | 1,2 % |
 | › RCM > 10 000 € |  |  | 31 % |  | 37 % |  | 28 % |  | 1,2 % |
 | RCM > 100 000 € |  |  | 7 % |  | 12 % |  | 4 % |  | 0,2 % |
+
+- **Note** : les revenus de capitaux mobiliers sont définis ici comme la somme des intérêts, dividendes, plus-values mobilières et rachats d’assurance-vie. Les revenus fonciers contiennent les revenus du régime micro-foncier et du régime réel.
+- **Source** : calculs France Stratégie, à partir du fichier POTE et du panel ISF-IFI (DGFiP)
 <!-- /tableau -->
-
-Note : les revenus de capitaux mobiliers sont définis ici comme la somme des intérêts, dividendes, plus-values mobilières et rachats d’assurance-vie. Les revenus fonciers contiennent les revenus du régime micro-foncier et du régime réel.
-
-Source : calculs France Stratégie, à partir du fichier POTE et du panel ISF-IFI (DGFiP)
 
 Même si gagnants du PFU et de l’IFI ne se recoupent pas totalement, une partie des contribuables ISF a également bénéficié des deux réformes : environ 20 000 personnes – 7 % des contribuables ISF –, ont ainsi déclaré plus de 100 000 euros de revenus mobiliers.
 
@@ -1519,7 +1443,6 @@ En revanche, les individus des deux catégories sont localisés dans les mêmes 
 
 <!-- p. 69 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 67 OCTOBRE 2023 -->
 
 Graphique 1 – Proportion de foyers ISF, IFI et de foyers à très hauts revenus mobiliers
 
@@ -1611,12 +1534,11 @@ Source : calculs France Stratégie, à partir du fichier POTE et du panel ISF-IF
 
 <!-- p. 70 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 68 OCTOBRE 2023 -->
 
 On retrouve peu ou prou les mêmes communes parmi celles à forte proportion de contribuables IFI et à très hauts revenus mobiliers (Tableaux 12 et 13), quasiment toutes situées en Île-de-France.
 
 <!-- tableau id=p070-t212 pages=70 -->
-Tableau 12 – Communes de plus de 20 000 habitants dont les contribuables sont le plus souvent taxés à l’IFI en 2018
+- **Titre** : Tableau 12 – Communes de plus de 20 000 habitants dont les contribuables sont le plus souvent taxés à l’IFI en 2018
 
 | Classement | Commune | % foyers IFI |
 | --- | --- | --- |
@@ -1640,20 +1562,17 @@ Tableau 12 – Communes de plus de 20 000 habitants dont les contribuables sont 
 | 18 | Sèvres (92) | 2,7 % |
 | 19 | Paris 2e | 2,5 % |
 | 20 | Paris 15e | 2,5 % |
+
+- **Note** : les données ne distinguent pas les différents arrondissements de Lyon et Marseille, on ne sait donc pas si certains arrondissements de ces villes figureraient dans ce classement.
+- **Lecture** : 14,2 % des foyers fiscaux résidant dans le 7e arrondissement de Paris sont contribuables à l’IFI en 2018.
+- **Source** : calculs France Stratégie, à partir du fichier POTE et du nombre de contribuables IFI par commune de plus de 20 000 habitants publiés sur data.gouv.fr
 <!-- /tableau -->
-
-Note : les données ne distinguent pas les différents arrondissements de Lyon et Marseille, on ne sait donc pas si certains arrondissements de ces villes figureraient dans ce classement.
-
-Lecture : 14,2 % des foyers fiscaux résidant dans le 7e arrondissement de Paris sont contribuables à l’IFI en 2018.
-
-Source : calculs France Stratégie, à partir du fichier POTE et du nombre de contribuables IFI par commune de plus de 20 000 habitants publiés sur data.gouv.fr
 
 <!-- p. 71 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 69 OCTOBRE 2023 -->
 
 <!-- tableau id=p071-t144 pages=71 -->
-Tableau 13 – Communes de plus de 20 000 habitants où la part des contribuables au-dessus de 100 000 euros de revenus de capitaux mobiliers est la plus élevée en 2018
+- **Titre** : Tableau 13 – Communes de plus de 20 000 habitants où la part des contribuables au-dessus de 100 000 euros de revenus de capitaux mobiliers est la plus élevée en 2018
 
 | Classement | Commune | % ménages > 100 000 € de RCM |
 | --- | --- | --- |
@@ -1677,19 +1596,16 @@ Tableau 13 – Communes de plus de 20 000 habitants où la part des contribuable
 | 18 | Levallois-Perret (92) | 0,4 % |
 | 19 | Charenton-le-Pont (94) | 0,4 % |
 | 20 | Saint-Maur-des-Fossés (94) | 0,4 % |
+
+- **Note** : dans les données FILOSOFI, l’échelle d’observation est le ménage (individus vivant dans le même logement) et non pas le foyer fiscal. Les données de la DGFiP ne sont pas localisables au niveau communal. Les différents arrondissements de Lyon et Marseille n’ont pas été distingués.
+- **Lecture** : 3,1 % des ménages résidant dans le 7e arrondissement de Paris ont déclaré plus de 100 000 euros de revenus de capitaux mobiliers (intérêts, dividendes, rachats d’assurance-vie, plus-values mobilières) en 2018.
+- **Source** : calculs France Stratégie, à partir des fichiers FILOSOFI (Insee)
 <!-- /tableau -->
-
-Note : dans les données FILOSOFI, l’échelle d’observation est le ménage (individus vivant dans le même logement) et non pas le foyer fiscal. Les données de la DGFiP ne sont pas localisables au niveau communal. Les différents arrondissements de Lyon et Marseille n’ont pas été distingués.
-
-Lecture : 3,1 % des ménages résidant dans le 7e arrondissement de Paris ont déclaré plus de 100 000 euros de revenus de capitaux mobiliers (intérêts, dividendes, rachats d’assurance-vie, plus-values mobilières) en 2018.
-
-Source : calculs France Stratégie, à partir des fichiers FILOSOFI (Insee)
 
 On note que l’Île-de-France, qui concentre 18 % des contribuables à l’échelle nationale et un tiers des 10 % des foyers les plus aisés, rassemble un tiers des foyers à hauts revenus mobiliers (plus de 100 000 euros de RCM), 38 % des foyers ISF en 2017 et 47 % des foyers IFI en 2018.
 
 <!-- p. 72 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 70 OCTOBRE 2023 -->
 
 Les effets directs du remplacement de l’ISF par l’IFI
 
@@ -1731,7 +1647,6 @@ Source : calculs France Stratégie, à partir des données DGFiP
 
 <!-- p. 73 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 71 OCTOBRE 2023 -->
 
 La baisse du taux d’imposition du patrimoine taxable au sens de l’ISF est maximale pour les contribuables ISF aux alentours du 99e centile : pour ces derniers, l’écart entre l’IFI 2018 et l’ISF 2017 représente environ 0,5 % du patrimoine net de 2017, contre 0,1 % pour les moins fortunés des contribuables ISF et 0,35 % pour le millile le plus fortuné (Graphique 3).
 
@@ -1789,7 +1704,6 @@ Source : calculs France Stratégie, à partir des données DGFiP
 
 <!-- p. 74 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 72 OCTOBRE 2023 -->
 
 Les données disponibles sur les contribuables IFI permettent également de mesurer le taux d’imposition du patrimoine taxable à l’IFI en 2018 (Graphique 4) et de constater que l’IFI est un impôt progressif sur le patrimoine immobilier. Comme pour l’ISF, on classe ici les 130 000 foyers IFI selon leur niveau de patrimoine taxable. Le neuvième décile de patrimoine au sens de l’IFI s’établit à 3,6 millions d’euros, le dernier centile à 9,4 millions et le dernier millile à 26,4 millions d’euros.
 
@@ -1835,7 +1749,6 @@ Source : calculs France Stratégie, à partir des données DGFiP
 
 <!-- p. 75 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 73 OCTOBRE 2023 -->
 
 Graphique 5 – Proportion de foyers fiscaux bénéficiant du plafonnement de l’IFI en 2018,
 
@@ -1875,7 +1788,6 @@ Le taux d’imposition moyen des revenus au titre de l’impôt sur le revenu es
 
 <!-- p. 76 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 74 OCTOBRE 2023 -->
 
 Graphique 6 – Taux d’imposition des revenus en 2011, 2017 et 2019
 
@@ -1917,7 +1829,6 @@ On note que le taux d’imposition des ménages les plus aisés en 2019 est sup�
 
 <!-- p. 77 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 75 OCTOBRE 2023 -->
 
 ### Rappel des enseignements de la littérature
 
@@ -1947,7 +1858,6 @@ La littérature empirique sur la fiscalité du capital s’est quant à elle int
 
 <!-- p. 78 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 76 OCTOBRE 2023 -->
 
 - Les études sur données microéconomiques suggèrent que les effets de la fiscalité transitant via le coût du capital dépendent largement du type d’imposition (taxation des entreprises via IS versus taxation des ménages via imposition des dividendes et des plus-values), et des caractéristiques de l’entreprise considérée (forme de financement auquel elle a accès, structure managériale). Au-delà des nuances, la plupart des travaux empiriques convergent pour conclure à l’existence d’un effet négatif significatif sur l’investissement du niveau de l’impôt sur les sociétés, mais à l’absence d’un effet tangible du niveau d’imposition qui s’exerce sur les revenus des actionnaires (dividendes en particulier). Cette différence pourrait être expliquée par la théorie selon laquelle, pour les entreprises qui autofinancent leurs investissements, la fiscalité des dividendes pèse de façon symétrique sur le coût marginal des investissements, en terme de dividendes non distribués, et le gain marginal, en terme de dividendes espérés supplémentaires dans le futur, alors que l’imposition du bénéfice des sociétés ne pèse que sur le gain marginal de l’investissement. Une partie de la littérature empirique a par ailleurs mis en évidence l’existence d’effets « de second tour », conduisant à ce que le poids de l’imposition sur les sociétés soit porté in fine pour partie par le facteur travail (niveau de l’emploi salarié, niveau des salaires).
 
@@ -1961,7 +1871,6 @@ La littérature empirique sur la fiscalité du capital s’est quant à elle int
 
 <!-- p. 79 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 77 OCTOBRE 2023 -->
 
 En ce qui concerne la littérature empirique française sur les effets de la fiscalité du capital, elle s’est intéressée non seulement à évaluer les effets des réformes antérieures à celles de 2018, en particulier la barémisation des dividendes ; mais aussi les effets des réformes de 2018 à l’instar du prélèvement forfaitaire unique (PFU) et de l’impôt sur la fortune immobilière (IFI). Les principaux enseignements tirés de cette littérature sont les suivants.
 
@@ -1981,7 +1890,6 @@ En ce qui concerne la littérature empirique française sur les effets de la fis
 
 <!-- p. 80 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 78 OCTOBRE 2023 -->
 
 Encadré 1 – L’article de Matray et Boissel
 
@@ -2003,7 +1911,6 @@ L’actualisation intégrant l’année 2021 des graphiques présentés les ann�
 
 <!-- p. 81 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 79 OCTOBRE 2023 -->
 
 La France se caractérise, au moins depuis le milieu des années 2000 et même après la mise en place des réformes de la fiscalité du capital, par une part des prélèvements sur le capital des ménages et des entreprises dans le PIB plus élevée que la moyenne européenne (Graphique 7). Cette part avait en outre augmenté tendanciellement entre 2010 et 2017. La part des prélèvements sur le capital des ménages et des entreprises françaises dans le PIB reste deux points au-dessus de la moyenne européenne en 2021, à 10,5 % contre 8,5 % au sein de l’UE.
 
@@ -2051,7 +1958,6 @@ Source : France Stratégie, à partir de Commission européenne (2022), Taxation
 
 <!-- p. 82 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 80 OCTOBRE 2023 -->
 
 sur la décennie écoulée
 
@@ -2109,7 +2015,6 @@ UE-27 France Allemagne Espagne Italie Royaume-Uni* c/ Part des prélèvements su
 
 <!-- p. 83 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 81 OCTOBRE 2023 -->
 
 sur la décennie écoulée
 
@@ -2179,7 +2084,6 @@ In fine, la France était en 2021 le troisième pays avec la part la plus élev�
 
 <!-- p. 84 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 82 OCTOBRE 2023 -->
 
 Graphique 8 – Part des prélèvements sur le capital (ménages et entreprises) dans le PIB
 
@@ -2233,13 +2137,11 @@ Source : France Stratégie, à partir de Commission européenne (2022), Taxation
 
 <!-- p. 85 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 83 OCTOBRE 2023 -->
 
 Il faut souligner qu’en raison de la crise sanitaire liée à la pandémie de Covid-19, la plupart des États ont vu leurs finances publiques se détériorer à partir de 2020. Dans ce contexte, des inflexions sensibles concernant la taxation du capital ont été annoncées dans plusieurs pays. Le gouvernement britannique a relevé l’imposition du capital, en particulier l’impôt sur les sociétés qui est passé de 19 % en 2022 à 25 % pour l’année fiscale 2023-2024. Aux États-Unis, au lendemain de son élection en janvier 2021, le président américain Joe Biden a présenté le 31 mars 2021 son ambitieux programme fiscal, qui reprend pour l’essentiel les propositions faites lors de la campagne électorale de 2020, notamment l’augmentation du taux fédéral américain d’impôt sur les sociétés de 21 % à 28 %, l’instauration d’un taux minimum d’imposition à 15 % sur les bénéfices des grandes entreprises et une relance des négociations internationales sur la taxation des multinationales sur des bases plus ambitieuses, le doublement de l’impôt sur les plus-values (de 20 % à 39,6 %) pour les investisseurs gagnant plus d’un million de dollars, etc. À ce jour, toutes les propositions fiscales n’ont pas été adoptées, principalement en raison de la faible majorité des démocrates au Sénat et du contrôle des républicains à la Chambre des représentants. Dans le cadre de la loi « Inflation Reduction Act of 2022 » adoptée le 16 août 2022 pour lutter contre l’inflation et les changements climatiques, un certain nombre de propositions fiscales ont été adoptées, notamment l’instauration d’un impôt minimum de remplacement de 15 % sur les bénéfices comptables de certains groupes d’entreprises affichant un résultat comptable d’au moins 1 milliard de dollars, l’instauration d’une nouvelle accise de 1 % sur les sociétés qui rachètent leurs actions elles-mêmes ou par l’intermédiaire d’une société affiliée déterminée. Les autres propositions fiscales de l’administration Biden font toujours l’objet de discussions et de négociations avec l’opposition au sein du Congrès américain. Le président américain continue de faire pression pour que les autres propositions fiscales soient acceptées. Par exemple, le 9 mars 2023, l’administration Biden a envoyé au Congrès un budget pour l’année fiscale 2024 qui propose d’augmenter les impôts sur les sociétés et les particuliers ayant des revenus supérieurs à 400 000 dollars dans le cadre d’un plan visant à réduire les déficits budgétaires fédéraux. Parmi les principales propositions figurent de nouveau l’augmentation du taux d’IS de 21 % à 28 % ; l’augmentation du taux d’imposition sur les revenus étrangers des sociétés multinationales américaines de 10,5 % à 21 % et l’adoption d’une règle relative aux bénéfices sous-imposés ; et l’augmentation de 1 % à 4 % de l’accise sur le rachat d’actions des sociétés.
 
 <!-- p. 86 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 84 OCTOBRE 2023 -->
 
 #### Imposition des bénéfices des sociétés
 
@@ -2275,7 +2177,6 @@ Source : France Stratégie, à partir de Commission européenne (2022), Taxation
 
 <!-- p. 87 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 85 OCTOBRE 2023 -->
 
 Pour finir, il convient de signaler que, en comparaison internationale, la France se distingue par un poids élevé des impôts sur la production1, alors qu’à l’inverse le taux de TVA est relativement modéré en France2. À cet égard, dans le cadre du Plan de relance, les impôts de production ont été abaissés de 10 milliards d’euros à partir de 2021. Cette baisse repose sur la combinaison de trois mesures :
 
@@ -2299,7 +2200,6 @@ Les entreprises françaises font-elles de leurs profits un usage différent de c
 
 <!-- p. 88 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 86 OCTOBRE 2023 -->
 
 Graphique 11 – Décomposition de l’excédent net d’exploitation des sociétés non financières
 
@@ -2381,7 +2281,6 @@ Source : calculs France Stratégie, d’après Eurostat, système européen des 
 
 <!-- p. 89 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 87 OCTOBRE 2023 -->
 
 Les courbes relatives à l’Union européenne sont évidemment plus lisses que celles qui concernent la France, par simple effet de moyennisation des trajectoires des différents pays (Graphique 11). De cette comparaison, on peut retenir les points suivants.
 
@@ -2401,7 +2300,6 @@ Néanmoins, malgré les efforts d’harmonisation des concepts comptables, les c
 
 <!-- p. 90 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 88 OCTOBRE 2023 -->
 
 Encadré 2 – SNF en France, Italie et Allemagne : différences de champ et impact sur les agrégats comptables
 
@@ -2411,7 +2309,6 @@ De même, ce que se versent les partenaires de ces entreprises individuelles, as
 
 <!-- p. 91 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 89 OCTOBRE 2023 -->
 
 Graphique 12 – Revenus distribués des sociétés versés nets sur valeur ajoutée par les sociétés non financières en France, Allemagne et Italie, de 2001- à 2021
 
@@ -2451,7 +2348,6 @@ Une telle comparaison internationale doit passer par une analyse microéconomiqu
 
 <!-- p. 92 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 90 OCTOBRE 2023 -->
 
 Household Savings1 publié en 2018, qui fournit une comparaison détaillée de la taxation de l’épargne des ménages en place en 2016 dans 35 pays de l’OCDE et cinq pays partenaires (Afrique du Sud, Argentine, Bulgarie, Colombie et Lituanie).
 
@@ -2469,7 +2365,6 @@ Cet indicateur est cependant construit au prix d’hypothèses conventionnelles 
 
 <!-- p. 93 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 91 OCTOBRE 2023 -->
 
 D’après les valeurs de TMIE, la France affichait en 2016 un poids de la fiscalité supérieur à la moyenne OCDE pour la totalité des véhicules d’épargne considérés – avec des différences parfois très importantes, notamment sur les actifs financiers (voir infra, Graphique 13). Cet écart pouvait être accentué lorsque le contribuable était en sus assujetti à l’ISF. Les réformes mises en place en 2018 ont conduit ces TMIE à se rapprocher nettement de ceux des autres pays de l’OCDE pour les contribuables à moyens et hauts revenus. Pour les contribuables les moins aisés, les TMIE étaient plus proches de la moyenne OCDE mais ils restaient supérieurs. Ils se sont encore un peu écartés sur la période du fait de l’augmentation de la CSG.
 
@@ -2485,7 +2380,6 @@ Après les réformes, les TMIE français se rapprochent des TMIE allemands et de
 
 <!-- p. 94 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 92 OCTOBRE 2023 -->
 
 Sur l’ensemble du panel des pays pris en compte dans l’étude de l’OCDE, les TMIE sur l’épargne des ménages en France avant les réformes apparaissaient non seulement au-dessus de la moyenne OCDE mais, pour certains actifs, ils apparaissaient même comme les plus élevés de tous les pays de l’OCDE. C’était le cas sur les obligations privées ou les fonds d’investissement pour les contribuables les plus aisés. Pour les contribuables intermédiaires, les TMIE français sur ces actifs étaient aussi très élevés dans le classement.
 
@@ -2497,7 +2391,6 @@ Pour les autres catégories de contribuables (à revenus « faibles » et « moy
 
 <!-- p. 95 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 93 OCTOBRE 2023 -->
 
 D’une façon plus générale, d’après les données OCDE, les placements financiers (obligations, actions, etc.) seraient visiblement largement défiscalisés en Allemagne, au Royaume-Uni et aux États-Unis pour les catégories les moins fortunées, si bien qu’ils s’affichent comme des actifs à rendements après impôts significativement plus élevés qu’en France. Même s’ils restent en pratique peu accessibles aux contribuables les plus modestes, ils peuvent néanmoins constituer une part non négligeable de l’épargne des individus à revenus moyens. Sur ces actifs et pour cette catégorie de contribuables, la France affiche des rendements légèrement inférieurs à ceux de la moyenne des pays de l’OCDE. Les actifs immobiliers, qu’il s’agisse de la résidence principale ou de biens locatifs, affichent quant à eux des rendements après impôts relativement comparables entre les pays.
 
@@ -2537,7 +2430,6 @@ France 2016 France 2019 OCDE 2016 c/ Contribuables à hauts revenus d/ Contribua
 
 <!-- p. 96 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 94 OCTOBRE 2023 -->
 
 à l’ISF en 2016 et à l’IFI en 2019
 
@@ -2607,7 +2499,6 @@ France 2016 France 2019 OCDE 2016 d/ Contribuables à hauts revenus assujettis
 
 <!-- p. 97 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 95 OCTOBRE 2023 -->
 
 à l’ISF en 2016 et à l’IFI en 2019 c/ Contribuables à hauts revenus
 
@@ -2657,7 +2548,6 @@ Au total, cette analyse de comparaison internationale nous conduit à retenir le
 
 <!-- p. 98 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 96 OCTOBRE 2023 -->
 
 S’il est vrai que cette approche est pertinente pour analyser les arbitrages d’investissement entre actifs et pour illustrer la concurrence fiscale internationale, elle ne l’est pas pour analyser les effets redistributifs de la fiscalité. Pour cela, il est nécessaire de procéder à une comparaison des taux d’imposition moyens1 et non des taux marginaux. C’est l’objet de la sous-section suivante.
 
@@ -2679,7 +2569,6 @@ L’analyse repose sur la modélisation et l’usage d’un indicateur synthéti
 
 <!-- p. 99 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 97 OCTOBRE 2023 -->
 
 En incorporant les taux d’imposition et d’autres dispositions fiscales dans un indicateur unique, les TEIs constituent une source d’information plus riche sur le traitement fiscal que les seuls taux légaux ou autres dispositions. L’approche simplifiée des niveaux et de la composition des revenus garantit que les TEIs sont comparables entre les pays dont les contribuables ont des profils de revenus différents et illustre clairement l’impact des dispositions fiscales sur les différents flux de revenus. Un autre avantage de ces indicateurs est qu’ils sont utilisés pour des raisons d’exhaustivité, étant donné que des données administratives suffisamment désagrégées ne sont pas disponibles pour calculer les TEIs rétrospectifs pour un certain nombre de pays. Par ailleurs, ils permettent non seulement de comprendre comment l’imposition des différents types et niveaux de revenus se compare à l’intérieur d’un même pays et d’un pays à l’autre, mais aussi d’identifier les caractéristiques des systèmes fiscaux qui sont à l’origine des différences entre les niveaux de taux d’imposition effectifs. La modélisation de cet indicateur unique est d’autant plus important qu’il existe une diversité de systèmes fiscaux (Tableau 14) dans différents pays qui rend très compliquées à la fois la comparaison dans un pays donné de l’imposition des revenus du capital et du travail par sources de revenus et par compositions de revenus, et la comparaison globale entre pays : toute comparaison faciale des taux d’imposition de référence des barèmes « officiels » serait non pertinente.
 
@@ -2691,10 +2580,9 @@ Dans cet exercice, deux types de TEIs sont présentés : d’une part, les TEIs 
 
 <!-- p. 100 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 98 OCTOBRE 2023 -->
 
 <!-- tableau id=p100-t141 pages=100 -->
-Tableau 14 – Approches de l’imposition du revenu au niveau personnel dans l’OCDE : classification des systèmes fiscaux des revenus personnels dans 38 pays de l’OCDE, 2022
+- **Titre** : Tableau 14 – Approches de l’imposition du revenu au niveau personnel dans l’OCDE : classification des systèmes fiscaux des revenus personnels dans 38 pays de l’OCDE, 2022
 
 | Type de systèmes | Système global d’impôt sur le revenu | Système d’impôt sur le revenu dual | Système d’impôt sur le revenu semi-dual | Autre |
 | --- | --- | --- | --- | --- |
@@ -2706,12 +2594,11 @@ Tableau 14 – Approches de l’imposition du revenu au niveau personnel dans l�
 
 <!-- p. 101 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 99 OCTOBRE 2023 -->
 
 Tableau 15 – Différentes approches de prélèvement des cotisations de sécurité sociale
 
 <!-- tableau id=p101-t141 pages=101 -->
-au niveau du salarié et de l’entreprise au 1er janvier 2021
+- **Titre** : au niveau du salarié et de l’entreprise au 1er janvier 2021
 
 | Approches | Cotisations de sécurité sociale au niveau du salarié | Cotisations de sécurité sociale au niveau de l’entreprise |
 | --- | --- | --- |
@@ -2730,7 +2617,6 @@ Source : Hourani D. et al. (2023), « The taxation of labour vs. capital income:
 
 <!-- p. 102 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 100 OCTOBRE 2023 -->
 
 Pour estimer les TEIs intégrés sur les revenus salariaux, le modèle prend en compte l’impôt sur le revenu, les CSS du salarié, les CSS de l’entreprise et les taxes sur le travail appliqué au niveau de l’entreprise. En ce qui concerne la mesure des TEIs intégrés sur les revenus du capital, le modèle prend en compte l’impôt sur le revenu de l’individu, l’impôt sur les sociétés et les prélèvements sociaux. L’OCDE indique que lorsque les particuliers avaient la possibilité de choisir entre deux options d’imposition, comme pour le cas de la France entre le PFU et le barème, le modèle suppose que les particuliers choisissaient l’option qui minimisait leur charge fiscale. Les TEIs intégrés présentent l’avantage de tenir compte de l’importance de l’hétérogénéité1 entre les pays en ce qui concerne la répartition de l'impôt sur le revenu entre les particuliers et les entreprises.
 
@@ -2740,7 +2626,6 @@ Le modèle du TEI dépend d’un certain nombre d’hypothèses, pour certaines 
 
 <!-- p. 103 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 101 OCTOBRE 2023 -->
 
 La formule du TEI non intégré est décrite comme suit :
 
@@ -2788,7 +2673,6 @@ D’après les valeurs du TEI personnel, dans presque tous les pays de l’OCDE 
 
 <!-- p. 104 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 102 OCTOBRE 2023 -->
 
 Ce résultat s’explique par diverses dispositions fiscales, selon les pays. L’impôt forfaitaire sur les revenus du capital peut être plus faible que l’impôt sur le revenu salarial (par exemple en Belgique, en Grèce et en Italie) ; le barème progressif sur les revenus du capital peut être plus favorable que celui sur les revenus salariaux (en Lituanie, en Espagne, au Royaume-Uni et aux États-Unis) ; les contribuables peuvent avoir le choix entre un taux d’imposition forfaitaire sur les revenus du capital (généralement plus favorable pour les salariés à revenus élevés) et une imposition selon un barème progressif d’impôt sur le revenu (par exemple en Autriche, en Allemagne, en France, au Japon et au Portugal) ; les taux des CSS relativement élevés sont payables sur les revenus du travail mais pas sur les revenus du capital (par exemple en Grèce, au Portugal et en Slovénie), bien que les CSS puissent conférer un droit direct à des prestations sociales5. À cela s'ajoutent d’autres dispositions telles que les exonérations fiscales ou crédits d’impôt qui varient en fonction des pays.
 
@@ -2806,7 +2690,6 @@ Dans quelle mesure l’imposition des revenus du capital est-elle plus favorable
 
 <!-- p. 105 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 103 OCTOBRE 2023 -->
 
 La comparaison pays par pays pour des revenus équivalents à cinq fois le salaire moyen montre que la France affiche des écarts des TEIs entre revenus salariaux et revenus du capital en dessous de la moyenne des pays de l’OCDE. Les différences les plus importantes entre le TEI des salaires et celui des dividendes sont observées dans les pays tels que la Grèce et la Lettonie, les dividendes étant taxés 38 et 31 points de moins que les salaires, respectivement (Graphique 15). Avec un écart de 14 points de pourcentage – 44 %1 pour les salaires et 30 % pour les dividendes –, la France est en dessous de la moyenne OCDE (17,5 pp) et occupe la 27e place sur 38 pays. L’Allemagne est dans la moyenne avec un écart de 18 pp et occupe la 20e place tandis que le Royaume-Uni est en dessous de la moyenne et de la France avec 12 points de pourcentage, le classant à la 30e place. Quant aux États-Unis, ils sont légèrement en dessous de la moyenne avec un écart de 16 pp et occupent la 23e place devant la France et le Royaume-Uni et derrière l’Allemagne. Certains pays tels que l’Espagne et la Colombie affichent des écarts négatifs mais faibles, ce qui signifie que les dividendes sont plus taxés que les dividendes.
 
@@ -2822,7 +2705,6 @@ Il est à noter2 que dans certains pays, l’étalement des plus-values sur plus
 
 <!-- p. 106 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 104 OCTOBRE 2023 -->
 
 Graphique 15 – Différence de TEIs entre salaire et dividendes en 2021, dans les pays de l’OCDE,
 
@@ -2862,7 +2744,6 @@ Source : calculs France Stratégie, à partir des données OCDE
 
 <!-- p. 107 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 105 OCTOBRE 2023 -->
 
 Graphique 16 – Différence de TEI entre salaires et plus-values à long terme, dans les pays de l’OCDE, pour des montants versés représentant cinq fois le salaire moyen brut (en pp),
 
@@ -2956,7 +2837,6 @@ Lorsque l’on considère les TEIs intégrés (incluant les impôts prélevés a
 
 <!-- p. 108 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 106 OCTOBRE 2023 -->
 
 La comparaison pays par pays des écarts entre les TEIs intégrés sur les revenus salariaux et sur les dividendes dans les pays de l’OCDE révèle une grande hétérogénéité (Graphique 17). Globalement, on peut classer les pays de l’OCDE en deux catégories : la première catégorie est constituée majoritairement des pays dont ces écarts sont positifs pour des niveaux de revenus élevés2. Les écarts les plus importants sont observés en Grèce (27 pp) et en Lettonie (24 pp), ce qui reflète principalement les différences de TEIs au niveau personnel. En France, cet écart est d’environ 9 pp. Il correspond à la différence entre le TEI intégré sur les salaires (58 %) et celui sur les dividendes (49 %), classant la France au 17e rang, en-dessous de la moyenne (11,5 pp) dans cette catégorie, devant le Royaume-Uni qui se positionne à la 19e place. La deuxième catégorie est constituée d'une minorité de pays dont les écarts sont plutôt négatifs, reflétant ainsi le fait que les salaires sont plus favorablement imposés que les dividendes. C’est les cas plus marquants sont la Colombie (- 31 pp), l’Espagne (- 11 pp) et la Suisse (- 8 pp). Dans cette catégorie, on retrouve l’Allemagne qui a un faible écart égal en valeur absolue à environ à 1 pp. Dans ces pays, l’écart entre les TEIs est relativement faible au niveau personnel, tandis que l’impôt sur les sociétés est prélevé à des taux plus élevés que les cotisations sociales des employeurs.
 
@@ -2970,7 +2850,6 @@ Par ailleurs, en regardant uniquement le classement des pays selon des taux d’
 
 <!-- p. 109 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 107 OCTOBRE 2023 -->
 
 Graphique 17 – Différence de TEIs intégrés entre salaires et dividendes, pour des montants versés représentant cinq fois le salaire moyen brut (en pp), en 2021
 
@@ -3007,7 +2886,6 @@ France Stratégie, les valeurs de l’impôt sur le revenu, des prélèvements s
 
 <!-- p. 110 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 108 OCTOBRE 2023 -->
 
 exemple en Autriche, en Allemagne, en Pologne et en Espagne) ou qui augmente avec le revenu mais plus lentement qu’en l’absence d’impôts au niveau de l’employeur (par exemple au Canada, au Japon et aux États-Unis).
 
@@ -3073,7 +2951,6 @@ Source : calculs France Stratégie, à partir des données OCDE
 
 <!-- p. 111 -->
 <!-- entete-page: Les réformes de 2018 sur la fiscalité du capital Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 109 OCTOBRE 2023 -->
 
 L’approche développée par l’OCDE fondée sur la simulation d’un taux d’imposition effectif stylisé vise à mettre en lumière certaines disparités de la fiscalité des revenus du capital et du travail à l’international. Cela est permis par la capacité de l’indicateur TEIs à synthétiser de façon cohérente des systèmes fiscaux complexes et très différents les uns des autres.
 
@@ -3093,7 +2970,6 @@ La troisième limite vient du fait que les TEIs ne tiennent pas compte des impô
 
 <!-- p. 112 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 110 OCTOBRE 2023 -->
 
 Une autre limite soulignée par le comité est que la modélisation des taux d’imposition effectifs n’a pas examiné les avantages pour les particuliers de conserver les bénéfices non distribués.
 
@@ -3110,7 +2986,6 @@ Ces résultats ont des implications significatives à la fois pour l’efficacit
 Les résultats du modèle de l’OCDE peuvent laisser penser que l’écart entre l’imposition des dividendes et celle des salaires suggère implicitement qu’un écart nul serait une référence. Le comité souligne que l’application des mêmes taux d’imposition au capital et aux salaires, par exemple pour lutter contre le phénomène de redénomination des rémunérations, n’est pas nécessairement la meilleure solution, car elle peut être source de distorsions supplémentaires.
 
 <!-- p. 113 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 111 OCTOBRE 2023 -->
 
 # CHAPITRE 2
 
@@ -3132,7 +3007,6 @@ La progressivité du système fiscal en général est régulièrement au cœur d
 
 <!-- p. 114 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 112 OCTOBRE 2023 -->
 
 #### Le mécanisme d’exonération des biens professionnels limitait la progressivité de l’ISF
 
@@ -3148,7 +3022,6 @@ En définitive, les analyses précédentes nous apprennent que plus le patrimoin
 
 <!-- p. 115 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 113 OCTOBRE 2023 -->
 
 Graphique 20 – Montants et part des biens professionnels dans le patrimoine total
 
@@ -3198,7 +3071,6 @@ Selon les calculs des auteurs, le montant moyen de biens professionnels croît a
 
 <!-- p. 116 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 114 OCTOBRE 2023 -->
 
 Graphique 21 – Patrimoine moyen total selon le quantile de revenu
 
@@ -3240,7 +3112,6 @@ Source : Bach et al. (2021)
 
 <!-- p. 117 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 115 OCTOBRE 2023 -->
 
 #### Le mécanisme de plafonnement limitait la progressivité de l’ISF
 
@@ -3336,7 +3207,6 @@ Source : calculs France Stratégie, à partir des données DGFiP, cité dans le 
 
 <!-- p. 118 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 116 OCTOBRE 2023 -->
 
 Les données de Bach et al. (2021) portant sur l’ensemble du patrimoine (incluant donc le patrimoine professionnel) permettent de distinguer l’effet du plafonnement et l’effet de l’exonération des biens professionnels (Graphique 23). Le graphique 23 présente la distribution des taux potentiels (avant et après le plafonnement, avec inclusion des biens professionnels) et des taux effectifs (avant et après le plafonnement, avec exclusion des biens professionnels) d’imposition à l’ISF pour les 3 % les plus fortunés des 37 millions de foyers fiscaux selon leur niveau de patrimoine total.
 
@@ -3352,7 +3222,6 @@ Concernant l’effet du plafonnement, la courbe orange du graphique 23 représen
 
 <!-- p. 119 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 117 OCTOBRE 2023 -->
 
 Concernant l’effet de l’exonération des biens professionnels, la courbe verte représente le même taux d’imposition que la courbe orange, à la seule différence que les biens professionnels ne sont pas inclus dans le patrimoine taxable (exonération du patrimoine professionnel). Cela signifie que l’écart entre la courbe orange et la courbe verte est uniquement l’effet de l’exonération des biens professionnels puisque le mécanisme de plafonnement n’est pas pris en compte. La courbe verte nous indique l’ISF que les ménages les plus riches auraient payé, si seule l’exonération du patrimoine professionnel était appliquée, sans le plafonnement. Cet impôt serait resté progressif jusqu’au top 0,01 % du patrimoine (maximum atteint à environ 0,8 % du patrimoine taxable), avant de devenir légèrement régressif jusqu’au top 0,001 %, pour lequel il chutait fortement jusqu’à ne représenter plus que 0,2 % du patrimoine parmi les 370 ménages les plus aisés (soit au top 0,001 %).
 
@@ -3364,7 +3233,6 @@ D’autres études sont allées au-delà de la mesure de la progressivité de l�
 
 <!-- p. 120 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 118 OCTOBRE 2023 -->
 
 #### Malgré l’ISF, le système fiscal français n’était pas progressif pour les milliardaires, si l’on tient compte de leur revenu « non distribué »
 
@@ -3386,7 +3254,6 @@ Construction de la base de données. Le travail a consisté à construire une ta
 
 <!-- p. 121 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 119 OCTOBRE 2023 -->
 
 Une procédure stricte de protection des données personnelles. L’appariement a été réalisé après une analyse d’impact relative à la protection des données (CNIL), l’accord du comité du secret statistique pour l’accès aux données et en conformité avec les procédures RGPD. Afin de garantir la protection des données individuelles utilisées, l’appariement a été réalisé par un tiers de confiance (le CASD) ne disposant que des variables identifiantes et remettant à la DGFiP une clé de passage non identifiante des fichiers de source ménage avec les fichiers d’entreprise. Les données finales mises à la disposition des chercheurs sont anonymisées (suppression des identifiants personnels) et sont accessibles uniquement via le CASD afin de garantir le respect du secret statistique. Le fichier apparié est dénommé « Base des actionnaires et dirigeants de sociétés doublement appariée » (BADS2A).
 
@@ -3402,7 +3269,6 @@ Pour estimer la progressivité du système fiscal, il s’agit de déterminer d�
 
 <!-- p. 122 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 120 OCTOBRE 2023 -->
 
 Encadré 5 – Mesure des impôts inclus dans le taux d’imposition global
 
@@ -3420,7 +3286,6 @@ Impôt sur les sociétés (IS). Pour chaque société, les auteurs mesurent dire
 
 <!-- p. 123 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 121 OCTOBRE 2023 -->
 
 Une fois la mesure d’impôt sur les sociétés, établie au niveau de la société, les auteurs distribuent ces impôts aux ménages détenteurs à concurrence de leur part du capital détenue, de la même manière qu’ils distribuent les profits.
 
@@ -3436,7 +3301,6 @@ Ce « revenu économique » est construit en ajoutant au revenu fiscal de r�
 
 <!-- p. 124 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 122 OCTOBRE 2023 -->
 
 Encadré 6 – Structure de l’actionnariat et revenu des ménages
 
@@ -3450,7 +3314,6 @@ Le groupe coté. Le groupe DEFG est constitué d’une société cotée à la bo
 
 <!-- p. 125 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 123 OCTOBRE 2023 -->
 
 Source : Bach et al. (2023a)
 
@@ -3464,10 +3327,9 @@ Chaque ligne du tableau correspond à une fraction des foyers fiscaux : pour fai
 
 <!-- p. 126 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 124 OCTOBRE 2023 -->
 
 <!-- tableau id=p126-t127 pages=126 -->
-Tableau 16 – Distribution de revenu en 2016
+- **Titre** : Tableau 16 – Distribution de revenu en 2016
 
 | Fractile | Nombre de foyers au-delà | Revenu fiscal (en euros) › Seuil | Revenu fiscal (en euros) › Moy. au-delà | Revenu économique (en euros) › Seuil | Revenu économique (en euros) › Moy. au-delà |
 | --- | --- | --- | --- | --- | --- |
@@ -3480,11 +3342,10 @@ Tableau 16 – Distribution de revenu en 2016
 | P99,99 | 3 780 | 1 418 000 | 3 401 000 | 3 274 000 | 23 530 000 |
 | P99,999 | 378 | 5 882 000 | 12 320 000 | 26 208 000 | 171 822 000 |
 | P99,9998 | 75 | 14 998 000 | 26 827 000 | 150 040 000 | 634 504 000 |
+
+- **Note** : le tableau présente plusieurs quantiles de revenus des foyers fiscaux classés suivant un concept de revenu fiscal ou économique, ainsi que la moyenne pour l’ensemble des foyers au-delà de ces quantiles (seuils). P0 représente le minimum atteint dans l’ensemble de la population. Afin d’appartenir au 1 % des ménages ayant le revenu fiscal le plus élevé, un ménage doit disposer d’un revenu fiscal de 135 000 euros. Les ménages au-delà de ce seuil disposent d’un revenu fiscal moyen de 265 000 euros.
+- **Source** : Bach et al. (2023a), p. 3
 <!-- /tableau -->
-
-Note : le tableau présente plusieurs quantiles de revenus des foyers fiscaux classés suivant un concept de revenu fiscal ou économique, ainsi que la moyenne pour l’ensemble des foyers au-delà de ces quantiles (seuils). P0 représente le minimum atteint dans l’ensemble de la population. Afin d’appartenir au 1 % des ménages ayant le revenu fiscal le plus élevé, un ménage doit disposer d’un revenu fiscal de 135 000 euros. Les ménages au-delà de ce seuil disposent d’un revenu fiscal moyen de 265 000 euros.
-
-Source : Bach et al. (2023a), p. 3
 
 ##### Calculée par rapport au revenu économique, l’imposition est progressive pour 99,9 % des ménages, et devient ensuite régressive même si la régressivité est atténuée par l’impôt sur les sociétés
 
@@ -3494,7 +3355,6 @@ Pour estimer la progressivité des foyers fiscaux, les auteurs estiment d’abor
 
 <!-- p. 127 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 125 OCTOBRE 2023 -->
 
 Les graphiques 24a et 24b représentent l’évolution de ces deux taux d’imposition à mesure que l’on considère un rang de plus élevé dans la distribution du revenu selon que l’on considère, le revenu fiscal ou revenu économique. Les deux graphiques se concentrent sur les 10 % des foyers les plus riches, et effectuent progressivement un zoom de plus en plus fin sur le haut de la distribution, d’abord sur le dernier centième, puis sur le dernier millième, etc. Le point le plus haut de la distribution correspond aux 0,0002 % des foyers les plus riches.
 
@@ -3514,7 +3374,6 @@ du graphique 24b nous révèle que cette forte régressivité des impôts person
 
 <!-- p. 128 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 126 OCTOBRE 2023 -->
 
 Graphique 24 – Taux d’imposition totaux rapportés au revenu fiscal et au revenu économique
 
@@ -3528,7 +3387,6 @@ Source : Bach et al. (2023a), p. 6
 
 <!-- p. 129 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 127 OCTOBRE 2023 -->
 
 − Il est important de noter que cette régressivité apparaît tout en haut de la distribution
 
@@ -3552,7 +3410,6 @@ L’utilisation par l’IPP du concept de « revenu économique » pour mesu
 
 <!-- p. 130 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 128 OCTOBRE 2023 -->
 
 Pour autant, cette étude apporte des informations inédites sur la distribution des impôts payés chez les plus fortunés, et met en évidence le rôle important joué par l’impôt sur les sociétés pour réduire la régressivité du système fiscal. Afin de mieux comprendre les effets de l’exonération des biens professionnels et du mécanisme de plafonnement de l’ISF sur la progressivité du système fiscal, il serait utile de déterminer comment la courbe d’imposition en fonction du revenu économique évoluerait si l’ISF n’était pas plafonné et incluait les biens professionnels.
 
@@ -3570,7 +3427,6 @@ Rappelons que ce calcul est purement fictif, puisque le principe du plafonnement
 
 <!-- p. 131 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 129 OCTOBRE 2023 -->
 
 Le graphique 25 met en évidence une baisse tendancielle après 2000 du taux d’imposition effectif des patrimoines déclarés à l’ISF de plus de 10 millions d’euros (courbe orange). Après avoir atteint un maximum en 1998 aux alentours de 1 %, ce taux a baissé ensuite pour s’établir à 0,43 % juste avant la réforme de l’IFI.
 
@@ -3606,7 +3462,6 @@ Source : Bach et al. (2020a), p. 22, à partir du panel ISF long de la DGFiP
 
 <!-- p. 132 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 130 OCTOBRE 2023 -->
 
 La courbe bleu clair du graphique 25, représente le taux avant plafonnements et réductions sur le patrimoine après abattements, c’est-à-dire le ratio entre l’impôt ISF à payer (avant plafonnement et réductions) et le patrimoine déclaré à l’ISF (après abattements). Il est important de noter que le patrimoine retenu n’inclut pas le patrimoine professionnel puisque celui-ci n’a pas à être déclaré. Ici, on constate que d’une part, le numérateur est élevé car les plafonnements et réductions ne sont pas encore appliqués et d’autre part, le dénominateur est faible du fait de l’application des abattements, ce qui explique que ce taux d’imposition soit plus élevé que les trois autres. Le courbe bleu foncé représente le même taux que la courbe bleu clair à la seule différence que le dénominateur est le patrimoine déclaré à l’ISF avant abattements. Cela implique un dénominateur plus élevé et donc un taux d’imposition plus faible (d’où la courbe bleu foncé en dessous de la bleu clair). En d’autres termes, la différence entre ces deux courbes est l’effet des abattements1 sur le patrimoine déclaré à l’ISF. Quant à la courbe grise, elle représente le taux après réductions sur le patrimoine avant abattements, c’est-à-dire le ratio entre l’impôt ISF à payer après que seules les réductions soient appliquées et le patrimoine déclaré à l’ISF avant application des abattements. Ceci implique l’écart entre la courbe grise et la courbe bleu foncé est le résultat du plafonnement. Enfin, la courbe orange représente le taux d’imposition effectif de l’ISF, c’est-à-dire le ratio entre l’impôt effectivement payé (application des réductions et plafonnement) et le patrimoine déclaré à l’ISF avant abattements.
 
@@ -3622,7 +3477,6 @@ L’analyse du graphique 25 montre qu’en début de période, toutes les courbe
 
 <!-- p. 133 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 131 OCTOBRE 2023 -->
 
 L’introduction de la contribution exceptionnelle de la fortune (CEF) en 2012, non plafonnée, conduit à une forte hausse du taux effectif d’imposition (courbe orange) sans modification des taux statutaires ou des réductions3. En 2013, l’ensemble des courbes baissent sous l’effet de la baisse des taux du barème (de 1,8 % en 2011 à 1,5 % en 2013) et de la réintroduction du plafonnement qui avait été supprimé en 2012. Le plafonnement a pour but d’éviter que les contribuables soient obligés d’aliéner leur patrimoine pour payer leur impôt, sans quoi l’ISF serait anticonstitutionnel. Au fil du temps, le niveau du plafonnement est devenu plus favorable pour les contribuables. L’ISF, l’IR et les prélèvements sociaux ne peuvent pas dépasser 75 % aujourd’hui, alors qu’ils pouvaient monter jusqu’à 85 % en 2000. D’autre part, on peut penser que la proportion de foyers plafonnés a sans doute augmenté au cours du temps, du fait du contexte macroéconomique. En effet, la baisse des taux d’intérêt a pu entraîner une hausse moins rapide des revenus par rapport aux patrimoines. En 2017, le plafonnement entraînait une réduction du taux d’imposition des très hauts patrimoines d’un peu plus de 0,4 point de pourcentage, contre un peu plus de 0,2 point au début des années 2000. La suppression du plafonnement à titre exceptionnel4 en 2012 avait conduit à une hausse de 0,3 point du taux effectif d’imposition, alors que le barème d’imposition n’avait pas changé fondamentalement.
 
@@ -3636,7 +3490,6 @@ L’introduction de la contribution exceptionnelle de la fortune (CEF) en 2012, 
 
 <!-- p. 134 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 132 OCTOBRE 2023 -->
 
 Graphique 26 – Taux effectifs d’imposition des patrimoines de plus de 10 millions d’euros
 
@@ -3688,7 +3541,6 @@ Depuis 1988, différents dispositifs de plafonnement ont été mis en place par 
 
 <!-- p. 135 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 133 OCTOBRE 2023 -->
 
 « plafonnement du plafonnement ». Après sa suppression en 20121, le plafonnement a été réintroduit à partir de 2013 et porté à 75 % des revenus, sans plafonnement du plafonnement. Ce régime est toujours en vigueur aujourd’hui : le montant d’IFI, d’IR et de prélèvements sociaux ne peut dépasser les trois quarts des revenus des contribuables.
 
@@ -3744,7 +3596,6 @@ Source : calculs France Stratégie, à partir du panel ISF/IFI de la DGFiP
 
 <!-- p. 136 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 134 OCTOBRE 2023 -->
 
 Néanmoins les différents dispositifs de plafonnement mis en place ont fait l’objet de nombreux débats, au regard de leurs effets redistributifs (voir la sous-section 1.1 de ce chapitre), de leur coût pour les finances publiques (1,3 milliard d’euros en 2017, près d’un tiers de l’ISF après plafonnement1) et de leurs effets distorsifs sur le comportement des agents économiques. Le plafonnement, calculé à partir du revenu déclaré par le foyer fiscal, est également considéré comme permettant une trop grande liberté aux plus fortunés pour réduire leur charge fiscale2.
 
@@ -3762,7 +3613,6 @@ Les premiers rapports du comité ont mis en évidence deux effets du plafonnemen
 
 <!-- p. 137 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 135 OCTOBRE 2023 -->
 
 La sous-section suivante présente des résultats nouveaux sur les caractéristiques des plafonnés et la composition de leur patrimoine. La sous-section 2.2 porte sur l’effet de la suppression du plafonnement en 2012. La dernière sous-section présente des éléments inédits sur le phénomène de « minoration des revenus » causé par le plafonnement et son coût en termes de finances publiques.
 
@@ -3780,12 +3630,11 @@ Deuxième enseignement : en matière de revenus, le constat est inverse : les fo
 
 <!-- p. 138 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 136 OCTOBRE 2023 -->
 
 60 000. On observe ainsi des taux de rendement apparents du patrimoine particulièrement faibles : par exemple, les 70 foyers déclarant un patrimoine taxable compris entre 100 et 200 millions d’euros déclarent un RFR médian de 277 000 euros, ce qui correspond à un taux de rendement apparent du patrimoine de l’ordre de 0,2 %1.
 
 <!-- tableau id=p138-t209 pages=138 -->
-Tableau 17 – Répartition des foyers plafonnés par tranche de patrimoine
+- **Titre** : Tableau 17 – Répartition des foyers plafonnés par tranche de patrimoine
 
 | Tranche de patrimoine taxable à l’ISF (en millions d’euros) | Nombre de foyers plafonnés |  | Proportion de foyers plafonnés parmi les contribuables |  | Part de chaque tranche dans le total du | Patrimoine moyen en année de RFR** | 1er quartile | Distribution du RFR** | Distribution du RFR** › Médiane | Distribution du RFR** › 3e quartile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3801,20 +3650,16 @@ Tableau 17 – Répartition des foyers plafonnés par tranche de patrimoine
 | > 200 | 34* | NR |  | < 1 % |  | NR | NR |  | NR | NR |
 | Total | 11 312* |  | 3,2 % |  | 100 % | 106 |  | 10 800 € | 45 300 € | 114 400 € |
 
-* Estimation sur la base d’un taux de plafonné, au-dessus de 200 millions d’euros de patrimoine, égal à 84 %, soit le taux observé pour les patrimoines de 100 à 200 millions d’euros.
-
-** Il s’agit des revenus perçus en 2016.
+- **Note** : * Estimation sur la base d’un taux de plafonné, au-dessus de 200 millions d’euros de patrimoine, égal à 84 %, soit le taux observé pour les patrimoines de 100 à 200 millions d’euros.
+- **Note** : ** Il s’agit des revenus perçus en 2016.
+- **Lecture** : 84 % des foyers assujettis à l’ISF en 2017 déclarant un patrimoine taxable entre 100 et 200 M€ bénéficient du plafonnement.
+- **Source** : calculs France Stratégie, à partir du panel ISF/IFI de la DGFiP
 <!-- /tableau -->
-
-Lecture : 84 % des foyers assujettis à l’ISF en 2017 déclarant un patrimoine taxable entre 100 et 200 M€ bénéficient du plafonnement.
-
-Source : calculs France Stratégie, à partir du panel ISF/IFI de la DGFiP
 
 [^1]: 1 Une partie des plafonnés ont d’ailleurs des revenus fiscaux très faibles : un foyer plafonné sur dix déclarait moins de 400 euros de RFR annuel, un sur quatre moins de 11 000 euros. Rappelons qu’on peut déclarer des RFR très faibles, en imputant des déficits (fonciers, BIC/BNC).
 
 <!-- p. 139 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 137 OCTOBRE 2023 -->
 
 Troisième enseignement : les plafonnés n’étaient que minoritairement des dirigeants d’entreprise. C’est ce que révèle l’étude de Bach et al. (2023b)1 à partir de l’appariement entre données d’entreprise et données sur les contribuables2. Même dans le haut de la distribution des patrimoines ISF, on compte au plus 30 % de dirigeant ou d’actionnaire de référence (c’est-à-dire possédant plus de 10 % du capital social d’une entreprise) parmi les plafonnés. Les contribuables plafonnés étaient âgés de 67,6 ans en moyenne, soit à peine moins que les foyers non plafonnés, âges de 69,2 ans (Bach et al., 2023b). Les plafonnés sont beaucoup plus âgés que les contribuables à haut revenu de capitaux mobiliers (57 ans pour ceux percevant 100 000 euros de RCM ou plus, voir le point « Portrait-robot des contribuables “gagnants” des réformes du PFU et de l’IFI » de la sous-section 2.2 du Chapitre 1). On note enfin que les plafonnés à l’ISF sont un peu moins souvent entrepreneurs ou actionnaires de référence que les non plafonnés de même niveau de patrimoine (Graphique 28).
 
@@ -3832,7 +3677,6 @@ Source : Bach et al. (2023b), p. 27, à partir du fichier POTE et du panel ISF-I
 
 <!-- p. 140 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 138 OCTOBRE 2023 -->
 
 Quatrième enseignement : une majorité de plafonnés l’était de manière systématique d’une année sur l’autre. Parmi les foyers plafonnés sur une année n, environ 7 sur 10 l’étaient l’année suivante selon les chercheurs de l’IPP (Graphique 29). Au bout de quatre ans, environ 60 % des plafonnés de 2013 l’étaient toujours. Le plafonné médian est un contribuable ayant des revenus déclarés faibles au regard de son patrimoine, non pas exceptionnellement sur une année, mais durablement.
 
@@ -3850,14 +3694,13 @@ L’examen de la composition du patrimoine des plafonnés montre qu’ils possé
 
 <!-- p. 141 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 139 OCTOBRE 2023 -->
 
 La part d’actif mobilier est beaucoup plus élevée chez les plafonnés (52 %) que chez les non plafonnés (41 %) qui possèdent de l’immobilier hors résidence principale en plus grande proportion (25 % pour les non plafonnés, contre 12 % pour les plafonnés).
 
 Tableau 18 – Valeur moyenne des différentes catégories d’actifs
 
 <!-- tableau id=p141-t248 pages=141 -->
-des foyers ISF plafonnés et non plafonnés
+- **Titre** : des foyers ISF plafonnés et non plafonnés
 
 | Type d’actif | Foyers ISF plafonnés › Moyenne | Foyers ISF plafonnés › En % du patrimoine brut | Foyers ISF non plafonnés › Moyenne | Foyers ISF non plafonnés › En % du patrimoine brut |
 | --- | --- | --- | --- | --- |
@@ -3869,13 +3712,11 @@ des foyers ISF plafonnés et non plafonnés
 | ›› Dettes | 858 500 € | 6 % | 374 000 € | 8 % |
 | ›› Patrimoine ISF brut | 14 140 300 € | 100 % | 4 847 000 € | 100 % |
 | › Patrimoine ISF net | 13 281 800 € | 94 % | 4 473 100 € | 92 % |
+
+- **Note** : en 2017, seuls les foyers dont le patrimoine taxable à l’ISF dépassait 2,57 millions avaient l’obligation de déclarer la composition de leur patrimoine. Le montant et la composition des patrimoines dépassant 200 millions d’euros ne sont pas inclus dans les données disponibles dans le CASD.
+- **Champ** : 98 461 foyers dont le patrimoine taxable à l’ISF est compris entre 2,57 et 200 millions d’euros en 2017.
+- **Source** : calculs France Stratégie, d’après Bach et al. (2023b), à partir du fichier POTE et du panel ISF (DGFiP)
 <!-- /tableau -->
-
-Note : en 2017, seuls les foyers dont le patrimoine taxable à l’ISF dépassait 2,57 millions avaient l’obligation de déclarer la composition de leur patrimoine. Le montant et la composition des patrimoines dépassant 200 millions d’euros ne sont pas inclus dans les données disponibles dans le CASD.
-
-Champ : 98 461 foyers dont le patrimoine taxable à l’ISF est compris entre 2,57 et 200 millions d’euros en 2017.
-
-Source : calculs France Stratégie, d’après Bach et al. (2023b), à partir du fichier POTE et du panel ISF (DGFiP)
 
 Ces différences de composition de patrimoine sont liées, en partie, au fait que les plafonnés sont beaucoup plus fortunés au sens de l’ISF que les non plafonnés. Lorsqu’on raisonne à niveau de patrimoine comparable (Graphique 30), la composition du patrimoine varie moins entre les deux catégories.
 
@@ -3883,7 +3724,6 @@ Deux éléments sont à noter. D’une part, les plafonnés ont plus de liquidit
 
 <!-- p. 142 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 140 OCTOBRE 2023 -->
 
 Graphique 30 – Composition du patrimoine des plafonnés et non plafonnés,
 
@@ -3953,7 +3793,6 @@ b/ 20-50 millions d’euros de patrimoine ISF
 
 <!-- p. 143 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 141 OCTOBRE 2023 -->
 
 140,0
 
@@ -4022,7 +3861,6 @@ Source : Bach et al. (2023b), p. 29, à partir du fichier POTE et du panel ISF-I
 
 <!-- p. 144 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 142 OCTOBRE 2023 -->
 
 Toutes ces données dessinent une esquisse des foyers plafonnés avant la réforme de 2018. Il s’agissait de personnes âgées, au même titre que le contribuable ISF moyen, qui pour une majorité d’entre eux étaient plafonnés tous les ans. Par rapport aux assujettis à l’ISF non plafonnés, ils avaient à la fois un patrimoine taxable plus élevé, et des revenus fiscaux de référence plus faibles. Une part importante de leur patrimoine était constituée de liquidités et en particulier d’assurance-vie, un type d’actif générant des revenus capitalisés et donc non déclarés à l’impôt sur le revenu. Les propriétaires à patrimoine « modéré » et à très faibles revenus – dont un des archétypes serait le retraité de l’Île de Ré – ne constituaient qu’une minorité des plafonnés. Les entrepreneurs en constituaient une proportion significative mais non majoritaire.
 
@@ -4036,7 +3874,6 @@ En 2012, le système du bouclier fiscal a été supprimé. Deux impôts sur la f
 
 <!-- p. 145 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 143 OCTOBRE 2023 -->
 
 La mise en place de la CEF a été rétroactive : votée à la suite des élections présidentielles et législatives de 2012, elle s’est appliquée sur les patrimoines déclarés au 1er janvier 2012. Parce qu’elle n’a pas été anticipable, cette réforme permet en principe de mesurer l’effet causal d’un déplafonnement sur les comportements des contribuables.
 
@@ -4054,7 +3891,6 @@ Le graphique 31 montre que le groupe de traitement a bien subi une hausse consé
 
 <!-- p. 146 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 144 OCTOBRE 2023 -->
 
 Graphique 31 – Taux d’imposition pour les groupes de traitement et de contrôle
 
@@ -4074,7 +3910,6 @@ Les chercheurs de l’IPP se sont ensuite interrogés sur l’évolution du reve
 
 <!-- p. 147 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 145 OCTOBRE 2023 -->
 
 Graphique 32 – Coefficient de différences de différences obtenu pour le ratio revenu sur patrimoine, pour le groupe de traitement
 
@@ -4088,7 +3923,6 @@ Selon les chercheurs de l’IPP, les liquidités détenues par les contribuables
 
 <!-- p. 148 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 146 OCTOBRE 2023 -->
 
 Graphique 33 – Liquidités détenues en moyenne, en années de montant d’ISF
 
@@ -4108,7 +3942,6 @@ Comme nous l’avons vu dans la sous-section 2.2 portant sur les entreprises, le
 
 <!-- p. 149 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 147 OCTOBRE 2023 -->
 
 Les réformes de 2018 constituent une expérience naturelle permettant d’identifier l’existence ou non de cet effet de minoration des revenus. En effet, pour les foyers plafonnés à l’ISF, le taux d’imposition des revenus supplémentaires est passé en 2018 de 75 % à 45 %, et même de 75 % à 30 % pour les revenus soumis au PFU. Une partie des foyers ISF est certes restée plafonnée après 2018 au titre de l’IFI (20 % environ, voir Graphique 27 supra).
 
@@ -4126,7 +3959,6 @@ taux marginal d’imposition de 75 %. En revanche, les revenus perçus au-delà 
 
 <!-- p. 150 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 148 OCTOBRE 2023 -->
 
 Graphique 34 – Évolution des dividendes autour de la réforme de l’ISF comparant les entreprises plafonnées aux entreprises non plafonnées – Coefficients de régressions
 
@@ -4144,7 +3976,6 @@ Le phénomène de retour à la moyenne, évoqué dans la section précédente, i
 
 <!-- p. 151 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 149 OCTOBRE 2023 -->
 
 Le groupe de traitement est constitué des foyers dont le ratio ISF sur revenu est supérieur à 50 % en moyenne entre 2012 et 20161, qui ont une probabilité très importante d’être plafonnés. Le groupe de contrôle rassemble les contribuables dont le ratio ISF sur revenu est compris entre 20 et 50 % sur cette période, il contient ainsi des contribuables situés à proximité du seuil de plafonnement ISF. L’échantillon porte sur les contribuables observés sur l’ensemble des années 2011 à 2020. Afin d’éviter le parasitage des résultats par les valeurs extrêmes (ratios ISF sur RFR, ratios de revenus, etc.), ces dernières sont remplacées par une valeur plancher pour les valeurs basses (1er centile de la distribution) ou plafond pour les valeurs hautes (99e centile), selon la méthode dite de « winsorisation ». Les contribuables ayant plus de 200 millions d’euros de patrimoine au moins une année sont également exclus, faute de données sur leur montant d’ISF.
 
@@ -4158,7 +3989,6 @@ Le groupe de traitement, qui a été le plus exposé à la réforme de 2018, voi
 
 <!-- p. 152 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 150 OCTOBRE 2023 -->
 
 Graphique 35 – Probabilité d’être plafonné et niveau d’ISF/IFI avant plafonnement
 
@@ -4176,7 +4006,6 @@ Source : Bach et al. (2023b), p. 61, à partir du fichier POTE et du panel ISF-I
 
 <!-- p. 153 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 151 OCTOBRE 2023 -->
 
 Ces résultats confirment donc l’hypothèse d’une minoration importante des revenus chez les plafonnés, en tout cas pour ceux qui l’étaient de manière récurrente.
 
@@ -4194,19 +4023,16 @@ a/ RFR b/ Dividendes
 
 <!-- p. 154 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 152 OCTOBRE 2023 -->
 
 c/ Rachats d’assurances-vie d/ Salaires et pensions
 
 <!-- p. 155 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 153 OCTOBRE 2023 -->
 
 e/ Plus-values immobilières f/ Revenus fonciers
 
 <!-- p. 156 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 154 OCTOBRE 2023 -->
 
 Lecture : entre 2017 et 2018, le montant moyen de dividendes déclarés par le groupe de traitement est passé de 12,5 % à 23 % du RFR moyen du groupe traitement observé de 2013 à 2016.
 
@@ -4224,7 +4050,6 @@ Pour mesurer le poids de l’ISF sur les entreprises, les auteurs de l’étude 
 
 <!-- p. 157 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 155 OCTOBRE 2023 -->
 
 Afin de mieux appréhender comment l’ISF a pu amplifier les contraintes de liquidités et de crédit des entreprises, les auteurs présentent comment le taux d’imposition effectif varie entre entreprises selon qu’elles présentent des caractéristiques qui prédisent un accès plus difficile au financement externe, à l’instar de la taille de l’entreprise. Pour définir les catégories d’entreprises en fonction de leur taille, les auteurs exploitent la valeur ajoutée totale de l’ensemble des entreprises pour créer des quintiles pondérés par la valeur ajoutée. Pour ce faire, les entreprises sont triées par ordre croissant de valeur ajoutée, et classées dans des groupes tels que chaque groupe représente un cinquième de la valeur ajoutée totale des entreprises. Ils appliquent ensuite aux données consolidées les critères de la LME (loi de modernisation de l’économie) afin de recréer les catégories de taille à partir des données consolidées. Chaque quintile représente donc ici 20 % de la valeur ajoutée totale.
 
@@ -4232,10 +4057,9 @@ La composition des catégories d’entreprise définies par les quintiles pondé
 
 <!-- p. 158 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 156 OCTOBRE 2023 -->
 
 <!-- tableau id=p158-t124 pages=158 -->
-Tableau 19 – Statistiques descriptives par quintile pondéré de valeur ajoutée
+- **Titre** : Tableau 19 – Statistiques descriptives par quintile pondéré de valeur ajoutée
 
 | Qtile VA | N | TE moyen | Moyen RFR | VA moyenne (en millions d’euros) | TPE (%) | PME (%) | ETI (%) | GE (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4244,11 +4068,10 @@ Tableau 19 – Statistiques descriptives par quintile pondéré de valeur ajout�
 | 3 | 28 308 | 0,010 | 0,029 | 3,7 | 4,2 | 94,5 | 1,3 | 0,0 |
 | 4 | 4 429 | 0,012 | 0,065 | 23,9 | 1,5 | 35,1 | 63,3 | 0,1 |
 | 5 | 244 | 0,006 | 0,122 | 434,0 | 1,6 | 1,2 | 70,1 | 27,0 |
+
+- **Note** : ce tableau présente des statistiques descriptives concernant les entreprises classées par quintile de valeur ajoutée pondéré. Afin de construire ces quintiles pondérés, les entreprises sont triées par ordre croissant de leur valeur ajoutée croissante, et classées dans des groupes telle que chaque groupe représente un cinquième de la valeur ajoutée totale des entreprises.
+- **Source** : Bach et al. (2021), p. 63, à partir de BADS2A (DGFiP-ORBIS-INPI-IPP-CASD)
 <!-- /tableau -->
-
-Note : ce tableau présente des statistiques descriptives concernant les entreprises classées par quintile de valeur ajoutée pondéré. Afin de construire ces quintiles pondérés, les entreprises sont triées par ordre croissant de leur valeur ajoutée croissante, et classées dans des groupes telle que chaque groupe représente un cinquième de la valeur ajoutée totale des entreprises.
-
-Source : Bach et al. (2021), p. 63, à partir de BADS2A (DGFiP-ORBIS-INPI-IPP-CASD)
 
 Une fois les catégories d’entreprises bien définies, les auteurs produisent un graphique (Graphique 37) illustrant l’évolution du taux d’imposition effectif de l’ISF en fonction du quintile pondéré de valeur ajoutée auquel appartient l’entreprise (en d’autres termes, en fonction des différentes catégories d’entreprises : TPE, PME, ETI et GE). Trois indicateurs sont considérés ici : la moyenne et le neuvième décile (axe de gauche) et le 99e centile supérieur (axe de droite).
 
@@ -4258,7 +4081,6 @@ Il est important de noter que les taux d’imposition effectifs ont été calcul
 
 <!-- p. 159 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 157 OCTOBRE 2023 -->
 
 Graphique 37 – Taux d’imposition à l’ISF (en fonction du revenu économique)
 
@@ -4272,7 +4094,6 @@ Source : Bach et al. (2021), p. 61, à partir de BADS2A (DGFiP-ORBIS-INPI-IPP-CA
 
 <!-- p. 160 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 158 OCTOBRE 2023 -->
 
 Graphique 38 – Taux d’imposition à l’ISF (en fonction du RFR) selon la valeur ajoutée
 
@@ -4288,7 +4109,6 @@ Les statistiques descriptives présentées à la section précédente ont révé
 
 <!-- p. 161 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 159 OCTOBRE 2023 -->
 
 Cette sous-section vise à présenter les résultats de l’évaluation des effets des réformes de l’ISF (remplacement de l’ISF par l’IFI) non seulement sur les montants des dividendes versés par les ETI mais aussi sur la dynamique de cette catégorie d’entreprise.
 
@@ -4312,7 +4132,6 @@ L’identification des parts d’entreprises et les bases de données mobilisée
 
 <!-- p. 162 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 160 OCTOBRE 2023 -->
 
 Encadré 8 – Identification des parts de détention d’entreprises
 
@@ -4332,7 +4151,6 @@ Une grande majorité des actionnaires des sociétés françaises sont identifié
 
 <!-- p. 163 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 161 OCTOBRE 2023 -->
 
 Les données permettant l’identification des actionnaires (nom, prénom, date de naissance, département de résidence, département de naissance) sont collectées dans les liasses fiscales, la base Orbis et la base de l’Institut national de la propriété intellectuelle sur les dirigeants d’entreprise. Ces données nominatives permettent l’identification des déclarations fiscales des actionnaires physiques à partir d’un algorithme d’appariement2.
 
@@ -4352,7 +4170,6 @@ L’IPP a constitué trois groupes d’entreprises selon leur degré d’exposit
 
 <!-- p. 164 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 162 OCTOBRE 2023 -->
 
 Prise en compte des réformes concomitantes
 
@@ -4370,7 +4187,6 @@ Ces résultats ne sont d’ailleurs pas différents de ceux obtenus avec l’ens
 
 <!-- p. 165 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 163 OCTOBRE 2023 -->
 
 Graphique 39 – Évolution des dividendes autour de la réforme de l’ISF en fonction de l’exposition des entreprises – moyennes brutes – Entreprises de taille intermédiaire
 
@@ -4384,7 +4200,6 @@ Source : Bach et al. (2021), p. 87, à partir de BADS-2A (DGFiP-ORBIS-INPI-IPP-C
 
 <!-- p. 166 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 164 OCTOBRE 2023 -->
 
 Graphique 40 – Évolution des dividendes autour de la réforme de l’ISF en fonction de l’exposition des entreprises – Coefficients de régression, Entreprises de taille intermédiaire
 
@@ -4400,7 +4215,6 @@ Source : Bach et al. (2021), p. 88, à partir de BADS2A (DGFiP-ORBIS-INPI-IPP-CA
 
 <!-- p. 167 -->
 <!-- entete-page: Ce que l’on a appris sur les caractéristiques de l’ISF Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 165 OCTOBRE 2023 -->
 
 Concernant l’impact sur la dynamique d’investissement des ETI, les résultats d’estimation de l’impact du remplacement de l’ISF par l’IFI sur le taux d’investissement des entreprises de taille intermédiaire sont présentés dans les graphiques 41a (exposition à l’ISF définie en fonction du revenu économique) et 41b (exposition à l’ISF définie en fonction du revenu fiscal de référence). De même que l’impact sur les dividendes, les résultats indiquent un impact nul, précisément estimé, de la réforme 2018 de l’ISF sur l’investissement des entreprises. Cet effet nul est robuste à la mesure du revenu utilisée pour construire l’exposition. Cependant, il est important de rappeler que la suppression de l’ISF peut avoir des effets diffus sur l’économie, et non pas seulement sur les entreprises dont les actionnaires en sont le plus bénéficiaires. Cette question sera approfondie dans le Chapitre 4 de ce rapport.
 
@@ -4412,7 +4226,6 @@ a/ Exposition définie en fonction du revenu économique b/ Exposition définie 
 
 <!-- p. 168 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 166 OCTOBRE 2023 -->
 
 Note : ce graphique présente les coefficients issus de la méthode des doubles différences. L’exposition est définie comme la somme pondérée par la détention dans l’entreprise de la variation d’imposition issue de la réforme ISF-IFI rapportée au revenu économique (panneau a) ou au revenu fiscal de référence (panneau b). On distingue un groupe très exposé (ayant une variation supérieure à 5 points de pourcentage), un groupe peu exposé (ayant une variation comprise entre 1 et 5 points de pourcentage), et un groupe de contrôle dont l’exposition est nulle ou extrêmement faible (inférieure à 1 pp). Les intervalles de confiance à 95 % sont construits sur la base d’écart-types groupés au niveau entreprise. Les régressions incluent des effets fixes secteur A17 * année, quintile de taille * année, quintile d’âge * année, mois de clôture * année, des déciles de revenu économique des actionnaires, et exposition au PFU * année.
 
@@ -4421,7 +4234,6 @@ Lecture : par rapport au groupe de contrôle, les groupes de traitement (ETI for
 Source : Bach et al. (2021), p. 89, à partir de BADS2A (DGFiP-ORBIS-INPI-IPP-CASD)
 
 <!-- p. 169 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 167 OCTOBRE 2023 -->
 
 # CHAPITRE 3
 
@@ -4439,7 +4251,6 @@ Les données de comptabilité nationale, qui retracent l’évolution et la comp
 
 <!-- p. 170 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 168 OCTOBRE 2023 -->
 
 #### En 2022, les flux de placements financiers des ménages restent nettement supérieurs à celui d’avant la crise sanitaire
 
@@ -4461,7 +4272,6 @@ La hausse marquée des rendements de placements sans risque comme le livret A es
 
 <!-- p. 171 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 169 OCTOBRE 2023 -->
 
 #### La part des flux de placements vers les actions reste supérieure à sa moyenne de long terme
 
@@ -4477,10 +4287,9 @@ Selon les premières données disponibles pour le premier semestre 2023 (encore 
 
 <!-- p. 172 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 170 OCTOBRE 2023 -->
 
 <!-- tableau id=p172-t127 pages=172 -->
-Tableau 20 – Placements financiers des ménages (flux en milliards d’euros)
+- **Titre** : Tableau 20 – Placements financiers des ménages (flux en milliards d’euros)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4494,10 +4303,10 @@ Tableau 20 – Placements financiers des ménages (flux en milliards d’euros)
 | Assurance-vie | 40,4 | 31,5 | 35,5 | 36,6 | 4,8 | 29,0 | 36,4 |
 | dont assurance-vie en unités de compte | 13,0 | 24,8 | 17,6 | 2,7 | 21,1 | 27,8 | 35,5 |
 
+- **Source** : contribution de la Banque de France pour le présent rapport
+
 *Placements financiers hors placements divers nets (provisions techniques d’assurance de dommages, autres comptes à recevoir ou à payer).
 <!-- /tableau -->
-
-Source : contribution de la Banque de France pour le présent rapport
 
 Graphique 42 – Flux de placements financiers des ménages de 2001 à 2022
 
@@ -4561,7 +4370,6 @@ a/ Total, en milliards d’euros…
 
 <!-- p. 173 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 171 OCTOBRE 2023 -->
 
 ##### p ,
 
@@ -4602,7 +4410,6 @@ Source : contribution de la Banque de France pour le présent rapport
 
 <!-- p. 174 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 172 OCTOBRE 2023 -->
 
 #### Le flux d’emprunts bancaires connaît un rebond en 2022 après avoir ralenti en 2021
 
@@ -4611,7 +4418,7 @@ En ce qui concerne le financement des SNF, les emprunts bancaires ont été part
 En 2022, la dette brute des SNF a augmenté de + 92 milliards d’euros sur l’année. Parallèlement les flux nets de trésorerie des SNF ont connu une hausse modérée (+ 20 milliards d’euros). In fine, les flux de dette nette des SNF ont plus augmenté en 2022 qu’en 2021 (+ 72 milliards versus + 36 milliards) ; ce constat macroéconomique masque toutefois une large diversité de trajectoires individuelles.
 
 <!-- tableau id=p174-t549 pages=174-175 -->
-Tableau 21 – Financement des sociétés non financières, flux au passif (sauf mention contraire) en milliards d’euros et part dans les flux de financement en %
+- **Titre** : Tableau 21 – Financement des sociétés non financières, flux au passif (sauf mention contraire) en milliards d’euros et part dans les flux de financement en %
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Moyenne 2001-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4633,7 +4440,6 @@ Tableau 21 – Financement des sociétés non financières, flux au passif (sauf
 
 <!-- p. 175 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 173 OCTOBRE 2023 -->
 
 Source : contribution de la Banque de France pour le présent
 
@@ -4673,7 +4479,6 @@ Source : contribution de la Banque de France pour le présent rapport
 
 <!-- p. 176 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 174 OCTOBRE 2023 -->
 
 Les données des trois dernières années doivent être analysées avec précaution car elles sont susceptibles d’être révisées, les données de comptabilité nationale n’étant définitives que trois années après leur publication. Les révisions qui interviennent d’une année sur l’autre peuvent être d’une ampleur non négligeable.
 
@@ -4691,7 +4496,6 @@ Pour éclairer le lien entre ces phénomènes, il est apparu nécessaire de rapp
 
 <!-- p. 177 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 175 OCTOBRE 2023 -->
 
 Graphique 45 – Dividendes, excédent net d’exploitation et recettes nettes de l’impôt (en milliards d’euros), de 2012 à 2021
 
@@ -4759,7 +4563,6 @@ Pour répondre à ces questions, on se propose de mobiliser les données de la c
 
 <!-- p. 178 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 176 OCTOBRE 2023 -->
 
 ##### Décomposition comptable de l’excédent net d’exploitation des sociétés non financières
 
@@ -4768,16 +4571,16 @@ En 2021, les SNF ont, en France, été à l’origine d’une valeur ajoutée es
 Tableau 22 – Décomposition comptable de l’excédent brut d’exploitation des SNF,
 
 <!-- tableau id=p178-t386 pages=178 -->
-année 2021 (en milliards d’euros)
+- **Titre** : année 2021 (en milliards d’euros)
 
 | Ressources | Ressources | Emploi | Emploi |
 | --- | --- | --- | --- |
 | Excédent brut d’exploitation | 437 | Consommation de capital fixe | 280 |
 |  |  | Solde : excédent net d’exploitation | 157 |
 | Total | 437 | Total | 437 |
-<!-- /tableau -->
 
-Source : Insee (2022), Comptes nationaux annuels 2021, mai, tableau 7.101
+- **Source** : Insee (2022), Comptes nationaux annuels 2021, mai, tableau 7.101
+<!-- /tableau -->
 
 Sur leurs résultats nets, les SNF se sont acquittées d’un impôt sur de 52 milliards d’euros (impôt sur le revenu des sociétés). Elles ont versé 41 milliards d’euros de revenus distribués, nets de ceux qu’elles ont reçus d’autres SNF et d’autres secteurs institutionnels (il s’agit pour l’essentiel de dividendes). Et elles ont payé sensiblement autant d’intérêts qu’elles en ont reçu. De leur excédent brut d’exploitation évalué à 437 milliards d’euros, il restait aux SNF françaises environ 42 milliards d’euros d’épargne nette pour accroître leur stock de capital productif ou faire des réserves (Tableau 23).
 
@@ -4787,14 +4590,13 @@ Le graphique 46 donne une idée de l’évolution de l’excédent net d’explo
 
 <!-- p. 179 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 177 OCTOBRE 2023 -->
 
 et une remontée depuis (26 % en 2021). L’épargne nette s’est beaucoup redressée sur la dernière décennie, après son point bas de 2012, même si elle a été négative en 2020. Pour 2022, elle s’établirait à seulement 5 milliards d’euros et 3 % de l’ENE.
 
 Tableau 23 – Décomposition comptable de l’excédent net d’exploitation des SNF,
 
 <!-- tableau id=p179-t207 pages=179 -->
-année 2021 (en milliards d’euros)
+- **Titre** : année 2021 (en milliards d’euros)
 
 | Ressources | Ressources | Emploi | Emploi |
 | --- | --- | --- | --- |
@@ -4843,7 +4645,6 @@ Autre Impôt sur les sociétés Intérêts versés nets Revenus distribués vers
 
 <!-- p. 180 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 178 OCTOBRE 2023 -->
 
 50%
 
@@ -4879,10 +4680,10 @@ Une autre façon de présenter les choses est de ne pas mobiliser la notion de c
 
 <!-- p. 181 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 179 OCTOBRE 2023 -->
 
-<!-- tableau id=p181-t141 pages=181 unite="(en milliards d’euros)" -->
-Tableau 24 – Décomposition de l’excédent brut d’exploitation en cinq emplois, année 2021
+<!-- tableau id=p181-t141 pages=181 -->
+- **Titre** : Tableau 24 – Décomposition de l’excédent brut d’exploitation en cinq emplois, année 2021
+- **Unité** : (en milliards d’euros)
 
 |  | Ressources |  | « Emplois » |
 | --- | --- | --- | --- |
@@ -4910,7 +4711,6 @@ Si l’on rapporte les cinq « emplois » énumérés ci-dessus à l’excédent
 
 <!-- p. 182 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 180 OCTOBRE 2023 -->
 
 Graphique 47 – Évolution des cinq emplois de l’excédent brut d’exploitation
 
@@ -4944,7 +4744,6 @@ Le graphique 48 permet de retracer l’évolution de l’excédent net d’explo
 
 <!-- p. 183 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 181 OCTOBRE 2023 -->
 
 Graphique 48 – Profitabilité nette et investissement net des SNF – évolution 2001-2021
 
@@ -4990,7 +4789,6 @@ On ne dispose pas de données nous permettant de répondre précisément à la q
 
 <!-- p. 184 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 182 OCTOBRE 2023 -->
 
 Graphique 49 – Revenus distribués par les SNF (net de ceux reçus) et revenus distribués
 
@@ -5024,7 +4822,6 @@ D’une façon générale, sur la période 2001-2021, les SNF et le reste du mon
 
 <!-- p. 185 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 183 OCTOBRE 2023 -->
 
 Graphique 50 – Pourvoyeurs nets et bénéficiaires nets de revenus
 
@@ -5088,7 +4885,6 @@ Source : calculs France Stratégie, d’après Insee (2022), Comptes nationaux a
 
 <!-- p. 186 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 184 OCTOBRE 2023 -->
 
 Parmi les sociétés financières, il est possible que certaines d’entre elles soient des holdings créées justement pour stocker ces dividendes. Selon le manuel du système européen des comptes : « Une société holding qui détient les actifs de sociétés filiales sans toutefois exercer d’activités de gestion est considérée comme une institution financière captive (S.127) et classée parmi les sociétés financières. » Pour la France, il existe bien un compte des auxiliaires financiers, institutions financières captives et prêteurs non institutionnels, mais on ne peut en isoler les holdings. En 2021, selon les comptes de la nation 20211, ce secteur institutionnel affichait une rémunération des salariés de 11,9 milliards d’euros pour des dividendes reçus de 11,9 milliards d’euros également, ce qui ne semble pas compatible avec l’idée d’une holding n’exerçant aucune activité de gestion. En règle générale, pour une holding, la rémunération des salariés est faible devant les montants de dividendes reçus.
 
@@ -5106,12 +4902,11 @@ Notons, inversement, que d’autres revenus des capitaux mobiliers que les seuls
 
 <!-- p. 187 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 185 OCTOBRE 2023 -->
 
 Tableau 25 – Dividendes et revenus mobiliers : données de comptabilité nationale
 
 <!-- tableau id=p187-t146 pages=187 -->
-et données fiscales (en milliards d’euros)
+- **Titre** : et données fiscales (en milliards d’euros)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5125,10 +4920,9 @@ et données fiscales (en milliards d’euros)
 | › Plus-values mobilières de droit commun soumises à l’IR ou au PFU | 7,8 | 8,4 | 13,4 | 12,3 | 11,4 | 19,3 |
 | › Plus-values mobilières avec abattement renforcé soumises à l’IR ou au PFU | 4,4 | 6,8 | 3,8 | 4,6 | 3,7 | 5,7 |
 
-* Données annuelles, édition 2022.
+- **Note** : * Données annuelles, édition 2022.
+- **Source** : Insee (2022), Comptes nationaux annuels 2021, mai ; DGFiP
 <!-- /tableau -->
-
-Sources : Insee (2022), Comptes nationaux annuels 2021, mai ; DGFiP
 
 Pour résumer, le graphique 51 donne une idée de la façon dont une partie des bénéfices nets des SNF (excédent net d’exploitation) finit par être versée sous formes de dividendes aux ménages français puis à être taxée à l’impôt sur le revenu ou au PFU.
 
@@ -5174,7 +4968,6 @@ Sources : Insee (2022), Comptes nationaux annuels 2021, mai ; DGFiP
 
 <!-- p. 188 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 186 OCTOBRE 2023 -->
 
 Il est normal que les dividendes reçus par les ménages français ne soient pas égaux aux dividendes versés nets par les SNF : d’une part, une partie des dividendes reçus par les ménages français proviennent de sociétés financières ou du reste du monde ; d’autre part, une partie des dividendes versés nets par les SNF ont pour destinataires les sociétés financières, les administrations publiques et le reste du monde. Globalement, les dividendes reçus par les ménages français sont plus élevés que les dividendes versés (nets des reçus) par les SNF.
 
@@ -5196,7 +4989,6 @@ En 2021, par rapport à 2020, on constate une forte poussée des revenus mobilie
 
 <!-- p. 189 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 187 OCTOBRE 2023 -->
 
 Graphique 52 – Masses totales de revenus mobiliers déclarées à l’IR
 
@@ -5236,7 +5028,6 @@ Sur la période 2018-2020, suite aux réformes de la fiscalité du capital, les 
 
 <!-- p. 190 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 188 OCTOBRE 2023 -->
 
 En 2022, la dynamique des dividendes ne s’essouffle pas. Les dividendes déclarés au Prélèvement forfaitaire obligatoire (PFO) ont progressé de 10,6 % entre 2021 et 2022 (source DGFiP) pour un total estimé de 37 milliards d’euros en 2022.
 
@@ -5268,7 +5059,6 @@ a/ Dividendes
 
 <!-- p. 191 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 189 OCTOBRE 2023 -->
 
 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
 
@@ -5288,10 +5078,9 @@ Les plus-values mobilières de droit commun supérieures à un million d’euros
 
 <!-- p. 192 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 190 OCTOBRE 2023 -->
 
 <!-- tableau id=p192-t127 pages=192 -->
-Tableau 26 – Distribution des revenus soumis au PFU, par montants déclarés
+- **Titre** : Tableau 26 – Distribution des revenus soumis au PFU, par montants déclarés
 
 |  |  | En % des foyers concernés › 2017 | En % des foyers concernés › Moy. 2018-2020 | En % des foyers concernés › 2021 | En millions d’euros › 2017 | En millions d’euros › Moy. 2018-2020 | En millions d’euros › 2021 | En % du total national › 2017 | En % du total national › Moy. 2018-2020 | En % du total national › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5323,15 +5112,13 @@ Tableau 26 – Distribution des revenus soumis au PFU, par montants déclarés
 |  | 100 000 € à 1 000 000 € | 0,02 % | 0,01 % | 0,01 % | 2 275 | 1 550 | 2 045 | 34 % | 39 % | 36 % |
 |  | > 1 000 000 € | 0,004 % | 0,001 % | 0,003 % | 4 271 | 2 312 | 3 476 | 63 % | 57 % | 61 % |
 |  | Total | 100 % | 100 % | 100 % | 6 765 | 4 036 | 5 729 | 100 % | 100 % | 100 % |
+
+- **Note** : pour le détail des années 2018, 2019 et 2020, se reporter à Dherbécourt C. (2022), « Les gros dividendes se sont maintenus en 2020, les plus-values mobilières sont en repli », Point de vue, France Stratégie, octobre.
+- **Source** : calculs France Stratégie à partir du fichier POTE (DGFiP)
 <!-- /tableau -->
-
-Note : pour le détail des années 2018, 2019 et 2020, se reporter à Dherbécourt C. (2022), « Les gros dividendes se sont maintenus en 2020, les plus-values mobilières sont en repli », Point de vue, France Stratégie, octobre.
-
-Sources : calculs France Stratégie à partir du fichier POTE (DGFiP)
 
 <!-- p. 193 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 191 OCTOBRE 2023 -->
 
 ##### La progression des hauts revenus a été tirée par la hausse des revenus mobiliers
 
@@ -5345,7 +5132,6 @@ Cette première approche peut poser problème parce que les individus/foyers cha
 
 <!-- p. 194 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 192 OCTOBRE 2023 -->
 
 Graphique 54 – Décomposition de la hausse des revenus entre 2021 et 2020
 
@@ -5397,7 +5183,6 @@ Source : calculs France Stratégie, à partir du fichier POTE (DGFiP)
 
 <!-- p. 195 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 193 OCTOBRE 2023 -->
 
 Du fait de la hausse des hauts revenus constatée en 2021, la dispersion des revenus déclarés à l’impôt sur le revenu a fortement augmenté. En 2021, le seuil des 0,1 % des revenus les plus élevés, rapporté au revenu médian de l’ensemble des contribuables, n’a jamais été aussi haut depuis 2012. Ce seuil correspond à dix-sept années de revenu médian, soit le niveau constaté en moyenne entre 2008 et 2012 (Graphique 55).
 
@@ -5433,7 +5218,6 @@ La littérature suggère que certaines personnes, lorsqu’elles peuvent choisir
 
 <!-- p. 196 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 194 OCTOBRE 2023 -->
 
 Les données fiscales ne mettent pas en évidence de phénomène massif de redénomination des revenus depuis les réformes de 2018. Les foyers fiscaux dont les dividendes ont fortement augmenté entre 2020 et 2021 ou entre 2017 et 2020 n’ont pas baissé, au niveau agrégé, leurs autres revenus (Graphique 56).
 
@@ -5479,7 +5263,6 @@ dont les dividendes ont augmenté de plus de 100 000 euros
 
 <!-- p. 197 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 195 OCTOBRE 2023 -->
 
 … entre 2017 et 2021
 
@@ -5523,7 +5306,6 @@ Du fait du passage de l’ISF à l’IFI, les sources fiscales ne permettent plu
 
 <!-- p. 198 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 196 OCTOBRE 2023 -->
 
 Encadré 9 – Constitution du panel de gros propriétaires immobiliers 2014-2021
 
@@ -5537,7 +5319,6 @@ Nous comptabilisons pour toutes les années entre 2014 et 2021 les montants d’
 
 <!-- p. 199 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 197 OCTOBRE 2023 -->
 
 Le graphique 57 présente l’évolution des patrimoines médians et moyens des gros propriétaires immobiliers de 2014, soit les contribuables dont l’actif immobilier était supérieur à 3 millions d’euros cette année-là. Le patrimoine immobilier moyen du panel était en baisse en 2015, 2016 et 2017, et il a baissé à nouveau en 2018 au moment du passage à l’IFI. Après cette date, le patrimoine immobilier moyen augmente, si bien qu’en 2021 il a quasiment retrouvé son niveau de 2014. On observe la même remontée post-2018 pour le patrimoine médian du panel, dont le niveau de 2021 est même supérieur à celui de 2014. On constate par ailleurs une stabilité des revenus fonciers moyens du panel de gros propriétaires entre 2014 et 2021.
 
@@ -5573,7 +5354,6 @@ Les gros propriétaires immobiliers ne semblent donc pas s’être débarrassés
 
 <!-- p. 200 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 198 OCTOBRE 2023 -->
 
 Graphique 58 – Proportion de forte variation annuelle de la valeur des actifs immobiliers,
 
@@ -5615,7 +5395,6 @@ En 2021, la DGFiP a revu sa méthodologie pour identifier les départs et retour
 
 <!-- p. 201 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 199 OCTOBRE 2023 -->
 
 Graphique 59 – Évolution des départs et des retours des contribuables à l’ISF
 
@@ -5653,7 +5432,6 @@ Au titre de l’année 2022, le montant moyen de l’actif net imposable à l’
 
 <!-- p. 202 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 200 OCTOBRE 2023 -->
 
 Enfin, la Suisse figure en tête des pays de destination, avec 19 % des départs. Viennent ensuite Israël, les États-Unis, l’Italie et la Belgique.
 
@@ -5681,7 +5459,6 @@ L’ensemble des départs et retours de contribuables à l’ISF/IFI est donc un
 
 <!-- p. 203 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 201 OCTOBRE 2023 -->
 
 ### Analyse des plus hauts patrimoines à partir des données
 
@@ -5707,7 +5484,6 @@ L’analyse des plus hauts patrimoines de l’enquête HVP de l’Insee, exprim�
 
 <!-- p. 204 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 202 OCTOBRE 2023 -->
 
 Graphique 60 – Évolution en photographie des patrimoines du top 1 % (2014-2020)
 
@@ -5741,7 +5517,6 @@ Source : Insee, enquête Histoire de vie et Patrimoine
 
 <!-- p. 205 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 203 OCTOBRE 2023 -->
 
 Graphique 61 – Évolution en photographie des patrimoines du top 0,5 % (2014-2020)
 
@@ -5777,7 +5552,6 @@ Une analyse en coupe des ménages faisant partie des 1 % des foyers les plus ric
 
 <!-- p. 206 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 204 OCTOBRE 2023 -->
 
 Graphique 62 – Montants de différents types de patrimoine
 
@@ -5816,24 +5590,21 @@ Par ailleurs il ressort du tableau 27 une proportion nettement supérieure de ve
 Tableau 27 – Caractéristiques des ménages appartenant au 1 % des ménages
 
 <!-- tableau id=p206-t573 pages=206 -->
-les plus fortunés en patrimoine brut hors reste en 2020
+- **Titre** : les plus fortunés en patrimoine brut hors reste en 2020
 
 |  | Ménages avec un homme seul | Ménages avec une femme seule | Ménages en couple |
 | --- | --- | --- | --- |
 | Part des ménages concernés au sein du top 1 % | 7,9 % | 8,3 % | 83,8 % |
 | Âge moyen | 64 | 63 | 59 |
 | Part de veufs | 21 % | 43 % | - |
+
+- **Champ** : ménages résidant en France hors Mayotte.
+- **Lecture** : en 2020, parmi les ménages appartenant au top 1 % des ménages les plus fortunés en patrimoine brut hors reste, 8,3 % étaient composés d’une femme seule.
+- **Source** : Insee, enquête Histoire de vie et Patrimoine
 <!-- /tableau -->
-
-Champ : ménages résidant en France hors Mayotte.
-
-Lecture : en 2020, parmi les ménages appartenant au top 1 % des ménages les plus fortunés en patrimoine brut hors reste, 8,3 % étaient composés d’une femme seule.
-
-Source : Insee, enquête Histoire de vie et Patrimoine
 
 <!-- p. 207 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 205 OCTOBRE 2023 -->
 
 ##### Évolution en panel des hauts patrimoines et de leur composition entre 2014 et 2020
 
@@ -5889,7 +5660,6 @@ Par ailleurs, l’analyse en panel offre des résultats différents de l’analy
 
 <!-- p. 208 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 206 OCTOBRE 2023 -->
 
 Graphique 64 – Évolution en panel des patrimoines du top 1 % (2014-2020)
 
@@ -5927,7 +5697,6 @@ Une analyse similaire centrée sur les ménages appartenant au top 0,5 % permet 
 
 <!-- p. 209 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 207 OCTOBRE 2023 -->
 
 Graphique 65 – Évolution en panel de la composition du patrimoine du top 0,5 % (2014-2020)
 
@@ -5992,14 +5761,13 @@ Source : Insee, enquête Histoire de vie et Patrimoine
 
 <!-- p. 210 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 208 OCTOBRE 2023 -->
 
 La dynamique d’accumulation du capital par période en panel
 
 Par ailleurs, France Stratégie a comparé la vitesse d’accumulation du capital sur la période 2014-2017 et sur la période 2017-2020, en régressant le patrimoine d’arrivée sur le patrimoine de départ, l’âge de départ et une indicatrice de cohorte (2014-2017 ou 2017-2020). Les variables de patrimoines de départ et d’arrivée sont exprimées, comme dans la première partie de l’étude, en multiples de patrimoine moyen. L’analyse est restreinte aux individus ayant un patrimoine net de départ d’au moins 500 000 euros. Les résultats sont présentés dans le Tableau 28. Ils témoignent d’une accumulation plus rapide de patrimoine sur la période 2017-2020, illustrée par le coefficient positif de l’indicatrice de cohorte, pour les individus ayant au moins 500 000 euros de patrimoine net de départ en 2014. Il est toutefois à noter que deux des trois spécifications testées (régression quantile et régression linéaire) donnent un coefficient faiblement significatif (au seuil de 5 %).
 
 <!-- tableau id=p210-t356 pages=210 -->
-Tableau 28 – Écart de patrimoine d’arrivée, à patrimoine de départ et âge de départ comparables, entre la cohorte 2014-2017 et la cohorte 2017-2020
+- **Titre** : Tableau 28 – Écart de patrimoine d’arrivée, à patrimoine de départ et âge de départ comparables, entre la cohorte 2014-2017 et la cohorte 2017-2020
 
 |  | Régression linéaire | Régression winsorisée | Régression quantile |
 | --- | --- | --- | --- |
@@ -6022,7 +5790,6 @@ La mesure de l’exposition à la réforme de l’ISF nécessite dans un premier
 
 <!-- p. 211 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 209 OCTOBRE 2023 -->
 
 Encadré 11 – Simuler les montants d’ISF et d’IFI à partir des données de l’enquête Histoire de vie et Patrimoine
 
@@ -6038,7 +5805,6 @@ Par ailleurs, l’enquête HVP souffre de sous-déclaration (les ménages sous-e
 
 <!-- p. 212 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 210 OCTOBRE 2023 -->
 
 Robustesse de l’enquête Histoire de vie et Patrimoine : comparaison avec les données fiscales
 
@@ -6077,7 +5843,6 @@ Source : Insee, enquête Histoire de vie et Patrimoine b/ Pourcentage de contrib
 
 <!-- p. 213 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 211 OCTOBRE 2023 -->
 
 100
 
@@ -6122,10 +5887,9 @@ Par ailleurs, les seuils des déciles de patrimoine net taxable à l’ISF en 20
 
 <!-- p. 214 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 212 OCTOBRE 2023 -->
 
 <!-- tableau id=p214-t141 pages=214 -->
-Tableau 29 – Comparatif des seuils de déciles de patrimoine net taxable à l’ISF en 2017 à partir des données fiscales et des données de l’enquête Histoire de vie et Patrimoine
+- **Titre** : Tableau 29 – Comparatif des seuils de déciles de patrimoine net taxable à l’ISF en 2017 à partir des données fiscales et des données de l’enquête Histoire de vie et Patrimoine
 
 | Seuils de déciles de patrimoine net taxable à l’ISF en 2017 | Données fiscales | Données de l’enquête Histoire de vie et Patrimoine |
 | --- | --- | --- |
@@ -6138,13 +5902,11 @@ Tableau 29 – Comparatif des seuils de déciles de patrimoine net taxable à l�
 | D7 | 2,46 | 2,55 |
 | D8 | 2,81 | 3,18 |
 | D9 | 3,16 | 4,96 |
+
+- **Champ** : ménages résidant en France hors Mayotte.
+- **Lecture** : en 2017, le seuil du premier décile de patrimoine net taxable à l’ISF est de 1,33 million d’euros dans les données fiscales, contre 1,3 million d’euros dans les données de l’enquête Histoire de vie et Patrimoine.
+- **Source** : Insee, enquête Histoire de vie et Patrimoine et DGFiP
 <!-- /tableau -->
-
-Champ : ménages résidant en France hors Mayotte.
-
-Lecture : en 2017, le seuil du premier décile de patrimoine net taxable à l’ISF est de 1,33 million d’euros dans les données fiscales, contre 1,3 million d’euros dans les données de l’enquête Histoire de vie et Patrimoine.
-
-Source : Insee, enquête Histoire de vie et Patrimoine et DGFiP
 
 Méthode d’évaluation
 
@@ -6162,7 +5924,6 @@ France Stratégie a tenté d’estimer l’effet de la réforme sur la dynamique
 
 <!-- p. 215 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 213 OCTOBRE 2023 -->
 
 La méthodologie employée, des « doubles différences », requiert l’hypothèse des « tendances parallèles », c’est-à-dire nécessite de supposer qu’en l’absence de réforme, le groupe traité et le groupe de contrôle auraient connu une évolution similaire de la part de patrimoine financier, de patrimoine immobilier et d’accumulation de capital brut. Malgré de nombreuses tentatives de spécifications, France Stratégie n’est pas parvenue à établir de tendances parallèles sur la période précédant la réforme entre le groupe de contrôle et le groupe de traitement établis dans le cadre de cette étude. Les résultats obtenus par différences de différences font état d’un léger effet positif sur l’accumulation de capital, d’un effet significatif positif sur la part de patrimoine financier détenue, et d’un effet non significatif sur la part de patrimoine immobilier. Ils demeurent toutefois ininterprétables et non robustes compte tenu de l’absence de validité de cette hypothèse de tendances parallèles.
 
@@ -6182,7 +5943,6 @@ Quelles auraient été les recettes de l’ISF en l’absence de la réforme ? I
 
 <!-- p. 216 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 214 OCTOBRE 2023 -->
 
 Supposer que le patrimoine mobilier (assujetti à l’ISF et non à l’IFI) a crû au même rythme que le patrimoine immobilier entre 2017 et 2022 paraît cohérent avec ce qu’on a observé au niveau macroéconomique sur les évolutions du marché immobilier (+ 25,4 % du premier trimestre 2017 au premier trimestre 2022 pour l’indice du prix des logements de l’Insee) et du CAC 40 (+ 25,1 % entre le premier trimestre 2017 et le premier trimestre 2022).
 
@@ -6257,10 +6017,9 @@ Source : Déclaration 2022 sur la fortune immobilière au 1er janvier 2022, DGFi
 
 <!-- p. 217 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 215 OCTOBRE 2023 -->
 
 <!-- tableau id=p217-t132 pages=217 -->
-Tableau 30 – Recettes de l’IFI
+- **Titre** : Tableau 30 – Recettes de l’IFI
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -6268,11 +6027,10 @@ Tableau 30 – Recettes de l’IFI
 | Contrôle fiscal | 408 | 398 | 352 | 381 | 353 |
 | STDR | 202 | 217 | 104 | 52 | 170 |
 | IFI – Total | 1 900 | 2 105 | 2016 | 2 103 | 2 353 |
+
+- **Note** : le STDR est obtenu en effectuant la différence entre l’IFI total et la somme de l’IFI « pur » et du contrôle fiscal.
+- **Source** : DGFiP (2021), Rapport d’activité 2020, août ; DGFiP (2023) Rapport d’activité 2022, juin ; et « L’impôt sur la fortune immobilière en 2022 », DGFiP Statistiques, n° 15, avril 2023. Les données utilisées sont des données fiscales, issues des déclarations 2022 d’impôt sur les revenus 2021 et des déclarations 2022 d’impôt sur la fortune immobilière au 1er janvier 2022
 <!-- /tableau -->
-
-N.B. : le STDR est obtenu en effectuant la différence entre l’IFI total et la somme de l’IFI « pur » et du contrôle fiscal.
-
-Source : DGFiP (2021), Rapport d’activité 2020, août ; DGFiP (2023) Rapport d’activité 2022, juin ; et « L’impôt sur la fortune immobilière en 2022 », DGFiP Statistiques, n° 15, avril 2023. Les données utilisées sont des données fiscales, issues des déclarations 2022 d’impôt sur les revenus 2021 et des déclarations 2022 d’impôt sur la fortune immobilière au 1er janvier 2022
 
 Pour évaluer le coût « dynamique » du remplacement de l’ISF par l’IFI, il faudrait également tenir compte de l’impact de cette réforme à court terme sur les comportements des agents économiques, eux-mêmes pouvant avoir un impact sur les finances publiques. Les études financées par le comité n’ayant pas réussi à identifier d’impact mesurable sur l’activité économique, nous ne sommes pas en mesure de produire une estimation du coût « dynamique » différente du coût « statique ». À notre connaissance, une seule étude, de Sicsic et Paquier (2021), a cherché à estimer ce coût dynamique à partir d’un modèle de microsimulation. Les auteurs obtiennent pour 2018 un coût quasiment équivalent (3,3 milliards d’euros en dynamique, 3,4 milliards d’euros en statique), supérieur à l’estimation du comité pour 2018.
 
@@ -6284,7 +6042,6 @@ Les travaux d’évaluation des effets du prélèvement forfaitaire unique (PFU)
 
 <!-- p. 218 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 216 OCTOBRE 2023 -->
 
 Une manière d’appréhender l’impact budgétaire du PFU est d’estimer l’augmentation causale des dividendes qui permettrait de l’autofinancer1. Nous partons des estimations de Sicsic et Paquier (2021)2 et de Bach et al. (2019b)3 du coût statique de la réforme, c’est-à-dire du coup de la réforme si les ménages avaient adopté en 2018 les mêmes comportements de dividendes qu’en 20174.
 
@@ -6308,7 +6065,6 @@ Notons que les conséquences budgétaires du PFU seraient encore plus favorables
 
 <!-- p. 219 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 217 OCTOBRE 2023 -->
 
 ### Éléments qualitatifs sur les réformes de 2018
 
@@ -6324,7 +6080,6 @@ Pour son quatrième et dernier rapport (2023), le comité a reconduit l’enquê
 
 <!-- p. 220 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 218 OCTOBRE 2023 -->
 
 Nous nous contentons de mettre en exergue les principaux messages des trois enquêtes qualitatives inhérentes aux trois premiers rapports (2019, 2020 et 2021). Mais avant cela, il est important de rappeler que le questionnaire de ces enquêtes porte principalement sur six grands thèmes, à savoir : les changements des choix d’investissement, l’utilisation des dividendes, l’investissement dans les PME, la mobilité géographique des clients fortunés, l’arrivée de clients fortunés suite à une cession d’entreprise, et la perception des réformes.
 
@@ -6336,7 +6091,6 @@ Concernant l’utilisation des dividendes, les trois enquêtes qualitatives indi
 
 <!-- p. 221 -->
 <!-- entete-page: Éléments de cadrage post-réformes de 2018 Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 219 OCTOBRE 2023 -->
 
 Concernant les emplois des dividendes, la plupart des répondants indiquent que les dividendes versés dans la plupart des cas étaient au moins en partie réinvestis (essentiellement dans l’assurance-vie, les actions et, dans une moindre mesure, dans l’immobilier).
 
@@ -6351,7 +6105,6 @@ Au sujet la perception des réformes, les gestionnaires interrogés restent glob
 Les répondants estiment toujours que les réformes ont été positives. « Lisibilité », « flexibilité », « simplification », « réduction du poids de l’immobilier », « diversification du patrimoine », « augmentation du poids des produits financiers », et « moins de départs à l’étranger » sont les termes mentionnés dans les commentaires, dans les trois enquêtes qualitatives.
 
 <!-- p. 223 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 221 OCTOBRE 2023 -->
 
 # CHAPITRE 4
 
@@ -6371,7 +6124,6 @@ L’instauration du prélèvement forfaitaire unique a-t-elle impacté significa
 
 <!-- p. 224 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 222 OCTOBRE 2023 -->
 
 ##### Sur les revenus des ménages
 
@@ -6389,7 +6141,6 @@ Malgré les évaluations peu conclusives des équipes de recherche, le comité a
 
 <!-- p. 225 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 223 OCTOBRE 2023 -->
 
 − au niveau macroéconomique, les dividendes ont chuté en 2013 simultanément à la mise
 
@@ -6417,7 +6168,6 @@ Au-delà de l’effet du PFU sur les dividendes reçus par les ménages, les éq
 
 <!-- p. 226 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 224 OCTOBRE 2023 -->
 
 ##### Sur l’activité réelle des entreprises
 
@@ -6435,7 +6185,6 @@ Des comportements symétriques ont été observés pour la réforme de 2013. En 
 
 <!-- p. 227 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 225 OCTOBRE 2023 -->
 
 L’absence d’effet identifié du PFU sur l’investissement des entreprises possédées davantage par des personnes physiques est en décalage avec les théories économiques dites « classiques », selon lesquelles l’investissement dépend de la capacité à lever des fonds sur les marchés – donc de la rentabilité nette, c’est-à-dire après impôt, pour l’actionnaire. Pour autant, il reste compatible avec d’autres corpus théoriques, comme celui dit de la « new view »1, qui considère que, pour les entreprises procédant par autofinancement, la taxation du revenu du capital des ménages affecte de manière équivalente le coût d’opportunité de l’investissement et le rendement après impôt de l’investissement.
 
@@ -6445,7 +6194,6 @@ Ce résultat s’inscrit en fait dans la lignée de nombreuses études académiq
 
 <!-- p. 228 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 226 OCTOBRE 2023 -->
 
 Pour autant, l’identification des entreprises dont les actionnaires sont particulièrement concernés par le PFU demeure imprécise dans les travaux des chercheurs, ce qui fragilise la robustesse de leurs estimations. Il reste en outre possible qu’un surcroît d’investissement mette du temps à se matérialiser, le temps que le PFU soit considéré comme suffisamment pérenne pour être incorporé dans les anticipations de rentabilité du capital (comme, symétriquement, il pourrait en aller de même d’une transformation en investissement de l’augmentation des fonds propres consécutive à la barémisation).
 
@@ -6457,7 +6205,6 @@ Un des arguments fréquemment avancés à l’encontre de l’ISF est qu’il en
 
 <!-- p. 229 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 227 OCTOBRE 2023 -->
 
 ##### Impact sur la gouvernance de l’entreprise (actionnariat des entreprises, direction des entreprises)
 
@@ -6477,7 +6224,6 @@ Le comité a souhaité poursuivre les travaux de l’effet des réformes sur le 
 
 <!-- p. 230 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 228 OCTOBRE 2023 -->
 
 France Stratégie a commandé une nouvelle étude à l’Institut des politiques publiques, dont les résultats sont rassemblés dans le rapport n° 47 de l’IPP, ci-après nommé Bach et al. (2023c)1. La sous-section 2.1 analyse les comportements de réinvestissement des sommes perçues par dividendes ou ventes de parts de sociétés. La sous-section 2.2 présente une estimation des effets joints des réformes de la fiscalité du capital sur les créations d’entreprises et les départs/retours des entrepreneurs. La sous-section 2.3 présente l’effet de l’expatriation d’un actionnaire de référence sur l’activité des sociétés.
 
@@ -6495,7 +6241,6 @@ Les chercheurs ont distingué les plus-values réalisées dans le cadre du dispo
 
 <!-- p. 231 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 229 OCTOBRE 2023 -->
 
 Encadré 12 – Constitution des données appariées entreprises/contribuables-actionnaires sur la période 2015-2021
 
@@ -6509,7 +6254,6 @@ L’appariement mobilise les données suivantes : fichiers exhaustifs de l’imp
 
 <!-- p. 232 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 230 OCTOBRE 2023 -->
 
 L’appariement entre ces différentes sources de données est réalisé au moyen d’algorithmes utilisant cinq informations : le nom, le prénom, la date de naissance, le lieu de naissance et le lieu de résidence.
 
@@ -6527,12 +6271,11 @@ En moyenne, les contribuables traités voient leur revenu fiscal de référence 
 
 <!-- p. 233 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 231 OCTOBRE 2023 -->
 
 (50 000 euros de moins), probablement du fait du passage à la retraite de certains actionnaires. La hausse de revenu liée à la vente des actions est donc d’ampleur (elle représente trois fois le revenu de l’année précédente) et ponctuelle dans le temps, deux propriétés qui simplifient l’identification d’un effet causal, le cas échéant.
 
 <!-- tableau id=p233-t222 pages=233 -->
-Tableau 31 – Statistiques descriptives sur les individus traités – qui ont déclaré une plus-value supérieure à 100 000 euros entre 2016 et 2021 – et le groupe de contrôle
+- **Titre** : Tableau 31 – Statistiques descriptives sur les individus traités – qui ont déclaré une plus-value supérieure à 100 000 euros entre 2016 et 2021 – et le groupe de contrôle
 
 |  | Traités › Moyenne | Traités › p50 | Traités › p25 | Traités › p75 | Traités › p90 | Contrôles › Moyenne | Contrôles › p50 | Contrôles › p25 | Contrôles › p75 | Contrôles › p90 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6555,15 +6298,13 @@ Tableau 31 – Statistiques descriptives sur les individus traités – qui ont 
 | Partic. dans plus d’une entreprise (indic.) | 0,268 | 0 | 0 | 1 | 1 | 0,134 | 0 | 0 | 0 | 1 |
 | Partic. dans plus de cinq entreprises (indic.) | 0,00674 | 0 | 0 | 0 | 0 | 0,00269 | 0 | 0 | 0 | 0 |
 | Observations |  |  |  |  |  |  |  |  |  |  |
+
+- **Lecture** : dans le groupe de traitement, la probabilité d’être actionnaire de référence (i. e. à plus de 10 %) est de 77 %, contre 59 % pour le groupe de contrôle.
+- **Source** : Bach et al. (2023c), p. 101
 <!-- /tableau -->
-
-Lecture : dans le groupe de traitement, la probabilité d’être actionnaire de référence (i. e. à plus de 10 %) est de 77 %, contre 59 % pour le groupe de contrôle.
-
-Source : Bach et al. (2023c), p. 101
 
 <!-- p. 234 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 232 OCTOBRE 2023 -->
 
 Graphique 69 – Évolution du revenu fiscal de référence liée à la perception
 
@@ -6581,7 +6322,6 @@ Les chercheurs de l’IPP analysent ensuite l’évolution de la probabilité d�
 
 <!-- p. 235 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 233 OCTOBRE 2023 -->
 
 Graphique 70 – Effet de la réception d’une plus-value de plus de 100 000 euros
 
@@ -6603,7 +6343,6 @@ En revanche, les contribuables optant pour le dispositif fiscal de l’« appo
 
 <!-- p. 236 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 234 OCTOBRE 2023 -->
 
 L’année de la réalisation d’une plus-value en apport-cession, ainsi que l’année suivante, la probabilité de détenir au moins 10 % d’une société baisse par rapport au groupe de contrôle (Graphique 71). Elle augmente fortement deux ans après l’apport-cession. Bach et al. (2023c) mettent en évidence un effet causal de la plus-value en apport-cession sur le réinvestissement dans les jeunes entreprises : la probabilité d’investir dans une entreprise de moins de cinq ans augmente de 15 points après la plus-value (pour une probabilité de départ de 6 %). Après un apport cession, l’investissement dans les entreprises déjà détenues baisse, conformément à l’objectif du dispositif de faciliter le réinvestissement entre sociétés.
 
@@ -6619,7 +6358,6 @@ Source : Bach et al. (2023c), p. 120, à partir de ISF-IFI (DGFiP), BIC-IS (DGFi
 
 <!-- p. 237 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 235 OCTOBRE 2023 -->
 
 Les chercheurs de l’IPP se sont ensuite concentrés sur les actionnaires de référence détenant des parts dans plusieurs entreprises de manière stable dans le temps. L’année de réalisation d’une plus-value mobilière supérieure à 100 000 euros, ainsi que la suivante, le taux d’investissement des sociétés contrôlées par ces actionnaires augmente par rapport au groupe de contrôle, mais ensuite la hausse s’affaiblit et devient à peine significative (Graphique 72). Il est difficile d’interpréter cette hausse de manière causale, du fait de l’existence de pré-tendances différentes dans les groupes de traitement et de contrôle.
 
@@ -6635,7 +6373,6 @@ Bach et al. (2023c) ne trouvent pas de différence significative dans les compor
 
 <!-- p. 238 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 236 OCTOBRE 2023 -->
 
 Graphique 73 – Effet de la réalisation d’une grosse plus-value mobilière (t = 0) sur la probabilité d’être actionnaire de référence d’une société, avant et après 2018
 
@@ -6647,7 +6384,6 @@ Enfin, les chercheurs de l’IPP analysent l’effet de la réception de dividen
 
 <!-- p. 239 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 237 OCTOBRE 2023 -->
 
 #### Impact des réformes sur les créations d’entreprises et les départs et retours des entrepreneurs
 
@@ -6667,7 +6403,6 @@ L’analyse est réalisée à partir de l’appariement entre données fiscales 
 
 <!-- p. 240 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 238 OCTOBRE 2023 -->
 
 Les entreprises sont d’abord rassemblées par secteur détaillé de la nomenclature d’activités françaises (NAF5) entre 2012 et 2022. Après suppression des secteurs comptant moins de 10 entreprises par an, l’échantillon compte 643 secteurs détaillés.
 
@@ -6687,7 +6422,6 @@ S’appuyant sur la littérature économique sur les décisions d’investisseme
 
 <!-- p. 241 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 239 OCTOBRE 2023 -->
 
 Le tableau 32 résume les taux d’imposition anticipés par l’entrepreneur en devenir avant et après les réformes de la fiscalité du capital. Le taux d’exposition de chaque secteur correspond à l’écart moyen entre la situation après et avant réforme.
 
@@ -6703,7 +6437,6 @@ Le graphique 74 présente l’exposition aux trois réformes, au niveau d’une 
 
 <!-- p. 242 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 240 OCTOBRE 2023 -->
 
 Les taux d’exposition sont calculés à partir de taux théoriques maximaux d’imposition des entrepreneurs (voir Encadré 13 supra). Pour le PFU et l’IFI, l’évolution des taux effectifs avant/après réformes est beaucoup plus faible que celle des taux maximaux.
 
@@ -6747,7 +6480,6 @@ Source : Bach et al. (2023c), p. 39, à partir du fichier POTE et du panel ISF-I
 
 <!-- p. 243 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 241 OCTOBRE 2023 -->
 
 Le taux d’exposition des secteurs à l’IS, à l’ISF/IFI et à l’IR est fortement croissant avec le niveau de revenu économique et de patrimoine des actionnaires (Graphique 75). Le lien entre taux d’IR et d’ISF/IFI est peu surprenant du fait du caractère progressif de ces impôts. Pour l’IS, la corrélation entre revenu/patrimoine des actionnaires et taux d’imposition des bénéfices peut s’expliquer par la forte profitabilité (après investissement) des secteurs où les actionnaires ont les revenus et patrimoines les plus élevés, ainsi que par l’existence d’un taux minoré d’IS à 28 % pour les PME, jusqu’en 2017.
 
@@ -6769,12 +6501,11 @@ L’hypothèse d’identification économétrique retenue par les chercheurs est
 
 <!-- p. 244 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 242 OCTOBRE 2023 -->
 
 Tableau 33 – Statistiques descriptives des secteurs fortement et faiblement exposés aux trois réformes
 
 <!-- tableau id=p244-t256 pages=244 -->
-a) Exposition à la réforme du PLU
+- **Titre** : a) Exposition à la réforme du PLU
 
 |  | Fortement exposés › Moyenne | Fortement exposés › Médiane | Fortement exposés › 1er décile | Fortement exposés › 9e décile | Faiblement exposés › Moyenne | Faiblement exposés › Médiane | Faiblement exposés › 1er décile | Faiblement exposés › 9e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6795,10 +6526,9 @@ a) Exposition à la réforme du PLU
 
 <!-- p. 245 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 243 OCTOBRE 2023 -->
 
 <!-- tableau id=p245-t121 pages=245 -->
-b) Exposition à la réforme de l’IS
+- **Titre** : b) Exposition à la réforme de l’IS
 
 |  | Fortement exposés › Moyenne | Fortement exposés › Médiane | Fortement exposés › 1er décile | Fortement exposés › 9e décile | Faiblement exposés › Moyenne | Faiblement exposés › Médiane | Faiblement exposés › 1er décile | Faiblement exposés › 9e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6818,7 +6548,7 @@ b) Exposition à la réforme de l’IS
 <!-- /tableau -->
 
 <!-- tableau id=p245-t512 pages=245-246 -->
-c) Exposition à la réforme du PLU
+- **Titre** : c) Exposition à la réforme du PLU
 
 |  | Fortement exposés › Moyenne | Fortement exposés › Médiane | Fortement exposés › 1er décile | Fortement exposés › 9e décile | Faiblement exposés › Moyenne | Faiblement exposés › Médiane | Faiblement exposés › 1er décile | Faiblement exposés › 9e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6839,7 +6569,6 @@ c) Exposition à la réforme du PLU
 
 <!-- p. 246 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 244 OCTOBRE 2023 -->
 
 Note : pour chaque impôt, les secteurs détaillés sont rassemblés dans ce tableau en deux groupes exposés fortement ou faiblement, selon la méthode suivante. Les secteurs détaillés au plus fort taux d’exposition et rassemblant la moitié des entreprises privées constituent le secteur fortement exposé. Les secteurs détaillés restants sont affectés au secteur faiblement exposé.
 
@@ -6849,7 +6578,6 @@ Le graphique 76 présente le taux de création d’entreprises au sein de la moi
 
 <!-- p. 247 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 245 OCTOBRE 2023 -->
 
 Graphique 76 – Évolution du taux de création d’entreprises entre secteurs rassemblés selon leur exposition aux trois réformes
 
@@ -6859,7 +6587,6 @@ b/ Exposition à l’instauration du PFU c/ Exposition à la baisse de l’IS
 
 <!-- p. 248 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 246 OCTOBRE 2023 -->
 
 Note : pour chaque impôt, les secteurs détaillés sont rassemblés en deux groupes exposés fortement ou faiblement, selon la méthode suivante. Les secteurs détaillés au plus fort taux d’exposition et rassemblant la moitié des entreprises privées constituent le secteur fortement exposé. Les secteurs détaillés restants sont affectés au secteur faiblement exposé.
 
@@ -6873,7 +6600,6 @@ Le graphique 78 représente l’effet des réformes lorsqu’on pondère par le 
 
 <!-- p. 249 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 247 OCTOBRE 2023 -->
 
 Graphique 77 – Hausse du taux de création d’entreprises associé à un point de taux
 
@@ -6937,7 +6663,6 @@ Si on cherche à mettre en relation les résultats trouvés sur les créations d
 
 <!-- p. 250 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 248 OCTOBRE 2023 -->
 
 2 millions, et que l’emploi privé sur la période est de l’ordre de 20 millions. Ainsi, le coefficient sur les créations d’emploi est égal à 1/8 de celui sur les créations d’entreprises, alors qu’il s’applique à une base 10 fois plus grande. Toutes choses égales par ailleurs, l’intensité en emploi à 2 ans des entreprises créées serait donc, en moyenne, légèrement supérieure à 1. Ce calcul « de coin de table » ne doit pas être surinterprété, mais donne un ordre de grandeur utile.
 
@@ -6987,7 +6712,6 @@ Source : Bach et al. (2023c), p. 62
 
 <!-- p. 251 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 249 OCTOBRE 2023 -->
 
 Le graphique 79 montre que l’effet combiné IS - PFU sur le taux de création d’entreprises et le taux de création d’emploi est croissant au cours du temps.
 
@@ -7005,7 +6729,6 @@ Source : Bach et al. (2023c), p. 57, à partir de fichier REE-SIRENE, BADS, lias
 
 <!-- p. 252 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 250 OCTOBRE 2023 -->
 
 Contrairement aux autres travaux commandités par le comité, cette étude n’est pas basée sur des données individuelles. S’il apparaît clair que les secteurs les plus profitables ont vu les créations d’entreprises accélérer davantage que les autres secteurs, on ne peut démontrer strictement que c’est dû au PFU et/ou à la baisse de l’IS.
 
@@ -7025,7 +6748,6 @@ Les graphiques 80 et 81 présentent l’évolution du taux de départ associé �
 
 <!-- p. 253 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 251 OCTOBRE 2023 -->
 
 Graphique 80 – Évolution du taux de départ des entrepreneurs associé à un point
 
@@ -7063,7 +6785,6 @@ a/ Réformes estimées isolément
 
 <!-- p. 254 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 252 OCTOBRE 2023 -->
 
 0,02
 
@@ -7091,7 +6812,6 @@ En ce qui concerne les retours, aucun effet significatif des réformes n’est m
 
 <!-- p. 255 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 253 OCTOBRE 2023 -->
 
 Graphique 82 – Effet sur les retours d’entrepreneurs (en points de pourcentage)
 
@@ -7123,7 +6843,6 @@ a/ Réformes estimées isolément
 
 <!-- p. 256 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 254 OCTOBRE 2023 -->
 
 0,02
 
@@ -7155,14 +6874,13 @@ L’expatriation des entrepreneurs est souvent considérée comme une source pot
 
 <!-- p. 257 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 255 OCTOBRE 2023 -->
 
 Au total, les entreprises dont l’actionnaire part à l’étranger représentent une fraction très réduite (inférieure à 1 sur 10 000) de l’ensemble des entreprises, qu’on raisonne en valeur ajoutée, en masse salariale ou en montant d’impôt sur les sociétés (Tableau 34).
 
 Tableau 34 – Poids des entreprises dont un actionnaire de référence
 
 <!-- tableau id=p257-t248 pages=257 -->
-s’est expatrié dans le total des entreprises
+- **Titre** : s’est expatrié dans le total des entreprises
 
 | Année | Valeur ajoutée | Masse salariale | Montant IS déclaré |
 | --- | --- | --- | --- |
@@ -7171,13 +6889,11 @@ s’est expatrié dans le total des entreprises
 | 2016 | 0,045 % | 0,057 % | 0,038 % |
 | 2017 | 0,033 % | 0,055 % | 0,030 % |
 | 2018 | 0,043 % | 0,021 % | 0,032 % |
+
+- **Note** : on appelle « actionnaire de référence » une personne physique possédant plus de 10 % des parts de la société.
+- **Lecture** : les entreprises dont un actionnaire s’est expatrié en 2014 représentent 0,041 % de la valeur ajoutée totale des entreprises.
+- **Source** : Bach et al. (2023c), p. 78, à partir du fichier POTE et du panel ISF-IFI (DGFiP) et de BADS2A (IPP-DGFiPCASD)
 <!-- /tableau -->
-
-Note : on appelle « actionnaire de référence » une personne physique possédant plus de 10 % des parts de la société.
-
-Lecture : les entreprises dont un actionnaire s’est expatrié en 2014 représentent 0,041 % de la valeur ajoutée totale des entreprises.
-
-Source : Bach et al. (2023c), p. 78, à partir du fichier POTE et du panel ISF-IFI (DGFiP) et de BADS2A (IPP-DGFiPCASD)
 
 La méthode mise en œuvre est celle de la différence de différences empilée (inspirée de Cengiz et al. [2019], voir plus haut). Le groupe de traitement contient les entreprises dont un actionnaire de référence est parti à l’étranger entre 2016 et 2020. Le groupe de contrôle est constitué par cohorte : les entreprises dont l’actionnaire est parti l’année n sont comparées avec les entreprises dont aucun actionnaire n’est parti entre 2016 et n. Les entreprises du groupe de contrôle sont ensuite sélectionnées sur un support commun, c’est-à-dire qu’elles doivent partager les mêmes caractéristiques (âge, catégorie de taille et secteur) avec au moins une entreprise du groupe de traitement de la même cohorte.
 
@@ -7185,10 +6901,9 @@ Les entreprises traitées ont, l’année précédant le départ leur actionnair
 
 <!-- p. 258 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 256 OCTOBRE 2023 -->
 
 <!-- tableau id=p258-t127 pages=258 -->
-Tableau 35 – Données descriptives sur les entreprises traitées et de contrôle
+- **Titre** : Tableau 35 – Données descriptives sur les entreprises traitées et de contrôle
 
 |  | Entreprises traitées › Moyenne | Entreprises traitées › p50 | Entreprises traitées › p25 | Entreprises traitées › p75 | Entreprises traitées › p90 | Entreprises contrôles › Moyenne | Entreprises contrôles › p50 | Entreprises contrôles › p25 | Entreprises contrôles › p75 | Entreprises contrôles › p90 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7208,17 +6923,15 @@ Tableau 35 – Données descriptives sur les entreprises traitées et de contrô
 | Masse salariale | 89759,0 | 0 | 0 | 53514 | 182564 | 15438,7 | 0 | 0 | 0 | 6211 |
 | Chiffre d’affaires | 452663,1 | 63000 | 8389,5 | 220987 | 737710 | 125802,6 | 25131 | 3950 | 65046 | 153905 |
 | Observations | 12268 |  |  |  |  | 1618795 |  |  |  |  |
+
+- **Lecture** : la moitié des entreprises du groupe de traitement (c’est-à-dire dont l’actionnaire de référence quitte la France) a un chiffre d’affaire inférieur à 63 000 euros, et la moitié des entreprises dans le groupe de contrôle a un chiffre d’affaires inférieur à 25 000 euros.
+- **Source** : Bach et al. (2023c), p. 79, à partir du fichier POTE et du panel ISF-IFI (DGFiP) et de BADS2A (IPP-DGFiP-CASD)
 <!-- /tableau -->
-
-Lecture : la moitié des entreprises du groupe de traitement (c’est-à-dire dont l’actionnaire de référence quitte la France) a un chiffre d’affaire inférieur à 63 000 euros, et la moitié des entreprises dans le groupe de contrôle a un chiffre d’affaires inférieur à 25 000 euros.
-
-Source : Bach et al. (2023c), p. 79, à partir du fichier POTE et du panel ISF-IFI (DGFiP) et de BADS2A (IPP-DGFiP-CASD)
 
 Le graphique 84 présente les résultats de l’estimation par différence de différences de la composition de l’actionnariat de sociétés. Au moment du départ de l’actionnaire de référence, les chercheurs de l’IPP constatent une baisse de la probabilité d’avoir un actionnaire physique, une augmentation de la probabilité d’avoir une personne morale au capital, et une baisse de la part du capital détenu par des personnes physiques baisse. Ces évolutions sont nettes, mais de faible ampleur par rapport à ce à quoi on aurait pu s’attendre, vu le poids moyen de l’actionnaire quittant le pays dans notre échantillon (voir supra, il possède 70 % des parts de l’entreprise en moyenne, dans un cas sur deux, c’est le seul actionnaire) : il s’avère que souvent, il reste actionnaire de l’entreprise même après avoir quitté le pays.
 
 <!-- p. 259 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 257 OCTOBRE 2023 -->
 
 Graphique 84 – Effet de l’expatriation de l’actionnaire de référence (en t = 0)
 
@@ -7230,7 +6943,6 @@ b/ P(Personne morale au capital)
 
 <!-- p. 260 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 258 OCTOBRE 2023 -->
 
 c/ Part du capital détenu par des personnes physiques
 
@@ -7246,7 +6958,6 @@ a/ Total du bilan b/ Chiffre d’affaires
 
 <!-- p. 261 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 259 OCTOBRE 2023 -->
 
 Note : ces estimations par différences de différences sont réalisées sur les entreprises dont les liasses fiscales sont présentes sur toute la période ; les entreprises dont les liasses fiscales ne sont plus disponibles après le départ de l’actionnaire sont exclues.
 
@@ -7262,7 +6973,6 @@ Afin d’intégrer ces entreprises disparues dans un panel cylindré1, les cherc
 
 <!-- p. 262 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 260 OCTOBRE 2023 -->
 
 Enfin, on note que l’effet du départ semble surtout concentré sur les plus petites entreprises. L’effet sur le chiffre d’affaires, sur la masse salariale1, et la valeur ajoutée est plus faible pour les entreprises de plus de cinq salariés, et plus significatif au bout de cinq ans.
 
@@ -7278,7 +6988,6 @@ b/ Masse salariale c/ Valeur ajoutée
 
 <!-- p. 263 -->
 <!-- entete-page: Évaluation des effets des réformes de 2018 sur le tissu productif Chapitre 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 261 OCTOBRE 2023 -->
 
 Lecture : les coefficients reflètent la différence entre groupe traité (départ d’actionnaire) et contrôle par rapport à l’année précédant le départ de l’actionnaire. Les variables sont ici normalisées par le bilan de l’année de référence. L’échantillon est composé des entreprises non financières. Afin de corriger pour l’attrition, les variables sont fixées à 0 les années où l’entreprise n’a pas déposé de liasse fiscale.
 
@@ -7292,7 +7001,6 @@ a/ Chiffre d’affaires b/ Masse salariale
 
 <!-- p. 264 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 262 OCTOBRE 2023 -->
 
 c/ Valeur ajoutée
 
@@ -7301,19 +7009,16 @@ Lecture : les coefficients reflètent la différence entre groupe traité (dépa
 Source : Bach et al. (2023c), p. 90, à partir de BIC-IS (DGFiP), POTE (DGFiP), BADS2A (IPP-DGFiP-CASD)
 
 <!-- p. 265 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 263 OCTOBRE 2023 -->
 
 # ANNEXES
 
 <!-- p. 267 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 265 OCTOBRE 2023 -->
 
 # ANNEXE 1
 
 ## LETTRE DE MISSION
 
 <!-- p. 269 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 267 OCTOBRE 2023 -->
 
 # ANNEXE 2
 
@@ -7330,7 +7035,6 @@ En deuxième lieu, une réduction d’impôt au taux de 50 % dite « ISF-PME »,
 Enfin, pour inciter à la pérennisation des exploitations via la stabilité de l’actionnariat, il était prévu une exonération de 75 % de la valeur des parts ou actions détenues par les salariés ou mandataires sociaux, conditionnée à la prise d’engagements de conservation de ces parts et actions (Dutreil-ISF).
 
 <!-- p. 271 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 269 OCTOBRE 2023 -->
 
 # ANNEXE 3
 
@@ -7350,14 +7054,12 @@ L’article 61 de loi de finances pour 2017 a toutefois plafonné l’applicatio
 
 <!-- p. 272 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 270 OCTOBRE 2023 -->
 
 S’agissant des bons de souscription de parts de créateur d’entreprise (BSPCE), ceux-ci bénéficient depuis 19971 d’un régime fiscal spécifique. Ce régime fiscal spécifique consiste en l’imposition du gain net réalisé lors de la cession des titres souscrits en exercice de ces bons, applicable aux titres de certaines sociétés sous certaines conditions tenant à leur ancienneté ou leur taille. Pour les bons attribués jusqu’au 31 décembre 2017, ce gain, égal à la différence entre le prix net de cession des titres et leur prix d’acquisition, est imposé au taux de droit commun de 19 %. Un taux majoré fixé à 30 % s’applique lorsque, au moment de la cession des titres, le bénéficiaire exerce son activité depuis moins de trois ans dans la société ou l’une de ses filiales.
 
 [^1]: 1 Article 76 de la loi n° 97-1269 de finances pour 1998 du 30 décembre 1997, codifié à l’article 163 bis G du CGI.
 
 <!-- p. 273 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 271 OCTOBRE 2023 -->
 
 # ANNEXE 4
 
@@ -7379,7 +7081,6 @@ Enfin, l’article 103 de la loi relative à la croissance et la transformation 
 
 <!-- p. 274 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 272 OCTOBRE 2023 -->
 
 S’agissant du régime fiscal des attributions gratuites d’actions (AGA), la réforme du PFU a conduit à modifier la règle d’imposition du gain d’acquisition de l’action pour les AGA attribuées après la réforme. Pour ces dernières, le gain d’acquisition est imposé au barème progressif de l’impôt après application d’un abattement systématique de 50 %, dans une limite annuelle de 300 000 euros2. Ce gain est également soumis aux prélèvements sociaux sur les revenus du patrimoine au taux de 17,2 %. Au-delà de la limite annuelle de 300 000 euros, le gain d’acquisition est fiscalisé selon les mêmes règles mais les abattements précités ne lui sont pas appliqués. Il est alors soumis aux contributions sociales applicables aux revenus d’activité au taux de 9,7 % auxquelles s’ajoute la contribution salariale spécifique de 10 %.
 
@@ -7394,7 +7095,6 @@ Enfin, le gain de cession est imposé selon le régime de droit commun des plus-
 [^3]: 3 Ces gains d’acquisition bénéficient ainsi des abattements pour durée de détention ou de l’abattement fixe (applicables aux plus-values mobilières). Ces abattements ne peuvent toutefois plus se cumuler.
 
 <!-- p. 275 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 273 OCTOBRE 2023 -->
 
 # ANNEXE 5
 
@@ -7508,17 +7208,15 @@ Enfin, le gain de cession est imposé selon le régime de droit commun des plus-
 | ››› 973 | Guyane | 0,04 % | 0,14 % | 0,08 % |
 | ›› 974 | La Réunion | 0,07 % | 0,32 % | 0,18 % |
 
-* intérêts, dividendes, rachats d’assurance-vie, plus-values mobilières.
+- **Note** : * intérêts, dividendes, rachats d’assurance-vie, plus-values mobilières.
 <!-- /tableau -->
 
 <!-- p. 278 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 276 OCTOBRE 2023 -->
 
 Source : calculs France Stratégie, à partir du fichier POTE et du panel ISF-IFI (DGFiP)
 
 <!-- p. 279 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 277 OCTOBRE 2023 -->
 
 # ANNEXE 6
 
@@ -7536,7 +7234,6 @@ On a présenté dans le graphique 11 une décomposition de l’excédent net d�
 
 <!-- p. 280 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 278 OCTOBRE 2023 -->
 
 Graphique A1 – Rémunération des actionnaires et des créanciers, impôt sur le revenu
 
@@ -7637,7 +7334,6 @@ Lecture : en 2021, les revenus distribués versés par les SNF françaises nets 
 Source : Eurostat, système européen des comptes. Calculs France Stratégie.
 
 <!-- p. 281 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 279 OCTOBRE 2023 -->
 
 # ANNEXE 7
 
@@ -7653,7 +7349,6 @@ Note : les trois situations hypothétiques représentées dans la figure sont ce
 
 <!-- p. 282 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 280 OCTOBRE 2023 -->
 
 Graphique A3 – TEIs pour les individus gagnant différentes combinaisons de salaire et de plus-values à long terme, pour différents niveaux du revenu total dans une sélection
 
@@ -7665,7 +7360,6 @@ Source : OCDE
 
 <!-- p. 283 -->
 <!-- entete-page: Taux d’imposition effectifs intégrés et non intégrés Annexe 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 281 OCTOBRE 2023 -->
 
 Graphique A4 – TEI au niveau personnel pour les particuliers réalisant des plus-values
 
@@ -7679,7 +7373,6 @@ Source : OCDE
 
 <!-- p. 284 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 282 OCTOBRE 2023 -->
 
 Graphique A5 – TEIs intégrés selon que les revenus sont constitués intégralement de salaires ou de dividendes pour différents niveaux du revenu total dans une sélection de
 
@@ -7695,7 +7388,6 @@ Groupe B – Le TEIs intégrés pour les dividendes sont plus élevés que pour 
 
 <!-- p. 285 -->
 <!-- entete-page: Taux d’imposition effectifs intégrés et non intégrés Annexe 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 283 OCTOBRE 2023 -->
 
 Groupe C – Les TEIs intégrés pour les dividendes sont plus élevés que pour les salaires
 
@@ -7706,7 +7398,6 @@ Note : le niveau de revenu est calculé comme un multiple du salaire moyen natio
 Source : OCDE
 
 <!-- p. 287 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 285 OCTOBRE 2023 -->
 
 # ANNEXE 8
 
@@ -7717,7 +7408,7 @@ Source : OCDE
 ## ET NON INTÉGRÉS POUR LA FRANCE
 
 <!-- tableau id=p287-t378 pages=287 -->
-Tableau A1 – Détails de calcul des TEIs non-intégrés pour les contribuables ne percevant qu'un revenu salarial
+- **Titre** : Tableau A1 – Détails de calcul des TEIs non-intégrés pour les contribuables ne percevant qu'un revenu salarial
 
 |  | Niveau de revenu | Composition du TEI | Données | Calcul du TEI |
 | --- | --- | --- | --- | --- |
@@ -7745,10 +7436,9 @@ Source : calculs de France Stratégie 2023. Les cotisations de sécurité social
 
 <!-- p. 288 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 286 OCTOBRE 2023 -->
 
 <!-- tableau id=p288-t141 pages=288 -->
-Tableau A2 – Détails de calcul des TEIs non-intégrés pour les contribuables ne percevant que les dividendes
+- **Titre** : Tableau A2 – Détails de calcul des TEIs non-intégrés pour les contribuables ne percevant que les dividendes
 
 | Niveau de revenu | Composition du TEI | Données | Calcul du TEI (dividendes uniquement |
 | --- | --- | --- | --- |
@@ -7779,10 +7469,9 @@ Source : calculs de France Stratégie 2023. Les cotisations de sécurité social
 
 <!-- p. 289 -->
 <!-- entete-page: Détails de calcul des taux d’imposition effectifs intégrés et non intégrés pour la France Annexe 8 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 287 OCTOBRE 2023 -->
 
 <!-- tableau id=p289-t141 pages=289 -->
-Tableau A3 – Détails de calcul des TEIs non-intégrés pour les contribuables ne percevant que les plus-values à long terme
+- **Titre** : Tableau A3 – Détails de calcul des TEIs non-intégrés pour les contribuables ne percevant que les plus-values à long terme
 
 | Niveau de revenu | Composition du TEI | Données | Calcul du TEI (Plus-value à LT) |
 | --- | --- | --- | --- |
@@ -7813,10 +7502,9 @@ Source : calculs de France Stratégie 2023. Les cotisations de sécurité social
 
 <!-- p. 290 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 288 OCTOBRE 2023 -->
 
 <!-- tableau id=p290-t141 pages=290 -->
-Tableau A4 – Détails de calcul des TEIs non-intégrés pour les contribuables réalisant les plus-values progressivement en quatre ans
+- **Titre** : Tableau A4 – Détails de calcul des TEIs non-intégrés pour les contribuables réalisant les plus-values progressivement en quatre ans
 
 | Niveau de revenu | Composition du TEI | Données | Calcul du TEI (PV à LT progressive) |
 | --- | --- | --- | --- |
@@ -7847,12 +7535,11 @@ Source : calculs de France Stratégie 2023. Les cotisations de sécurité social
 
 <!-- p. 291 -->
 <!-- entete-page: Détails de calcul des taux d’imposition effectifs intégrés et non intégrés pour la France Annexe 8 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 289 OCTOBRE 2023 -->
 
 Tableau A5 – Détails de calcul des TEIs non-intégrés pour les contribuables percevant
 
 <!-- tableau id=p291-t141 pages=291 -->
-des revenus composés de 50 % de salaires et 50 % de dividendes
+- **Titre** : des revenus composés de 50 % de salaires et 50 % de dividendes
 
 | Niveau de revenu | Composition du TEI | Données | Calcul du TEI (50 % salaire + 50 % dividende) |
 | --- | --- | --- | --- |
@@ -7887,12 +7574,11 @@ Source : calculs de France Stratégie 2023. Les cotisations de sécurité social
 
 <!-- p. 292 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 290 OCTOBRE 2023 -->
 
 Tableau A6 – Détails de calcul des TEIs non-intégrés pour les contribuables percevant
 
 <!-- tableau id=p292-t141 pages=292 -->
-des revenus composés de 50 % de salaires et 50 % de plus-values à long terme
+- **Titre** : des revenus composés de 50 % de salaires et 50 % de plus-values à long terme
 
 | Niveau de revenu | Composition du TEI | Données | Calcul du TEI (50 % salaire + 50 % PV-LT) |
 | --- | --- | --- | --- |
@@ -7927,10 +7613,9 @@ Source : calculs de France Stratégie 2023. Les cotisations de sécurité social
 
 <!-- p. 293 -->
 <!-- entete-page: Détails de calcul des taux d’imposition effectifs intégrés et non intégrés pour la France Annexe 8 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 291 OCTOBRE 2023 -->
 
 <!-- tableau id=p293-t141 pages=293 -->
-Tableau A7 – Détails de calcul des TEIs intégrés pour les contribuables ne percevant que les dividendes
+- **Titre** : Tableau A7 – Détails de calcul des TEIs intégrés pour les contribuables ne percevant que les dividendes
 
 | Niveau de revenu | Composition du TEI intégré | Données | Calcul du TEI (dividendes, avec IS) |
 | --- | --- | --- | --- |
@@ -7972,10 +7657,9 @@ Source : calculs de France Stratégie 2023. Les cotisations de sécurité social
 
 <!-- p. 294 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 292 OCTOBRE 2023 -->
 
 <!-- tableau id=p294-t141 pages=294 -->
-Tableau A8 – Détails de calcul des TEIs intégrés pour les contribuables ne percevant qu'un revenu salarial
+- **Titre** : Tableau A8 – Détails de calcul des TEIs intégrés pour les contribuables ne percevant qu'un revenu salarial
 
 | Niveau de revenu | Composition du TEI intégré | Données | Calcul du TEI (salaire avec ccs employeur) |
 | --- | --- | --- | --- |
@@ -8012,7 +7696,6 @@ Lecture : pour un ménage percevant comme seul revenu un salaire de 119 913 euro
 Source : calculs de France Stratégie 2023. Les cotisations de sécurité sociale du salarié et de l’employeur ainsi que le coût total du travail sont simulées sur le site de l’Urssaf. L’impôt sur le revenu peut être simulé sur le site de l’Urssaf ou sur le site des impôts. Les résultats de France Stratégie sont plus ou moins différents de ceux trouvés par l’OCDE pour les trois premiers niveaux de revenus
 
 <!-- p. 295 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 293 OCTOBRE 2023 -->
 
 # ANNEXE 9
 
@@ -8042,7 +7725,6 @@ Les départs et retours IR de l’année N sont identifiés sur la base de l’a
 
 <!-- p. 296 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 294 OCTOBRE 2023 -->
 
 Compte tenu de ces modalités de recensement, les données figurant dans le présent rapport sont susceptibles d’être révisées à la marge d’une année sur l’autre, certaines annonces de départ en années N n’étant pas concrétisées par un départ effectif (changement de résidence fiscal au sens de l’article 4 B du CGI).
 
@@ -8062,7 +7744,6 @@ Après une forte progression entre 2011 et 2013 du nombre de départs enregistr�
 
 <!-- p. 297 -->
 <!-- entete-page: Note sur les départs à l’étranger produite par la DGFiP Annexe 9 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 295 OCTOBRE 2023 -->
 
 Le tableau A9 présente une chronique depuis 2011 du nombre de redevables de l’ISF/IFI en fonction de leur année de départ. Après une baisse sensible des départs entre 2014 et 2017 (de 1 150 à 760), leur nombre est divisé par trois lors du passage à l’IFI. Cette diminution est cohérente avec l’évolution du nombre total d’assujettis en France, qui est passé de 360 000 en 2017 à 130 000 en 2018 à l’occasion du remplacement de l’ISF par l’IFI.
 
@@ -8082,7 +7763,6 @@ Concernant les données relatives aux retours des redevables de l’ISF et des r
 
 <!-- p. 298 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 296 OCTOBRE 2023 -->
 
 La population des redevables de l’IFI de retour de l’étranger se répartit inégalement selon le RFR par rapport à la population nationale assujettie à l’IFI. Elle se concentre à 36 % sur le premier quintile de RFR de la population nationale redevable de l’IFI et à 23 % sur le dernier (Tableau A17).
 
@@ -8102,18 +7782,17 @@ Ainsi, le nombre de départs intervenus au cours d’une année N correspond au 
 
 <!-- p. 299 -->
 <!-- entete-page: Note sur les départs à l’étranger produite par la DGFiP Annexe 9 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 297 OCTOBRE 2023 -->
 
 Tableau A9 – Nombre de redevables de l’ISF/IFI partis pour l’étranger
 
 <!-- tableau id=p299-t141 pages=299 -->
-en fonction de leur année de départ
+- **Titre** : en fonction de leur année de départ
 
 | Année de départ › Nature de l’impôt › Année d’imposition | 2011 › ISF › 2011 | 2012 › ISF › 2012 | 2013 › ISF › 2013 | 2014 › ISF › 2014 | 2015 › ISF › 2015 | 2016 › ISF › 2016 | 2017 › ISF › 2017 | 2018 › IFI › 2018 | 2019 › IFI › 2019 | 2020 › IFI › 2020 | 2021 › IFI › 2021* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Redevables de l’ISF/IFI (en milliers) | 0,53 | 0,85 | 1,14 | 1,15 | 0,98 | 1,02 | 0,76 | 0,27 | 0,29 | 0,22 | 0,27 |
 
-* Le nombre de départs IFI 2021 est une estimation réalisée sur la base des données disponibles en juillet 2023.
+- **Note** : * Le nombre de départs IFI 2021 est une estimation réalisée sur la base des données disponibles en juillet 2023.
 <!-- /tableau -->
 
 Le nombre définitif sera présenté dans le rapport 2024.
@@ -8123,7 +7802,7 @@ Source : DGFiP
 Tableau A10 – Ventilation des redevables de l’ISF/IFI partis pour l’étranger par quintile de revenu fiscal de référence (RFR) de la population nationale redevable
 
 <!-- tableau id=p299-t400 pages=299 -->
-de l’IFI au titre des revenus 2020
+- **Titre** : de l’IFI au titre des revenus 2020
 
 | Numéro du quintile | Borne inférieure du quintile (en k€) | Borne supérieure du quintile (en k€) | Nombre de foyers ** (en milliers) | Part du nombre sur le total |
 | --- | --- | --- | --- | --- |
@@ -8141,10 +7820,9 @@ Source : DGFiP
 
 <!-- p. 300 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 298 OCTOBRE 2023 -->
 
 <!-- tableau id=p300-t141 pages=300 -->
-Tableau A11 – Pays de destination des redevables de l’ISF/IFI partis pour l’étranger par pays de destination en fonction de leur année de départ
+- **Titre** : Tableau A11 – Pays de destination des redevables de l’ISF/IFI partis pour l’étranger par pays de destination en fonction de leur année de départ
 
 | Année de départ › Nature de l’impôt › Année d’imposition | 2011 › ISF › 2011 | 2012 › ISF › 2012 | 2013 › ISF › 2013 | 2014 › ISF › 2014 | 2015 › ISF › 2015 | 2016 › ISF › 2016 | 2017 › ISF › 2017 | 2018 › IFI (**) › 2018 | 2019 › IFI (**) › 2019 | 2020 › IFI (**) › 2020 | 2021 › IFI (**) › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8164,7 +7842,7 @@ Tableau A11 – Pays de destination des redevables de l’ISF/IFI partis pour l�
 Source : DGFiP
 
 <!-- tableau id=p300-t503 pages=300 -->
-Tableau A12 – Ventilation par revenus dominants 2020
+- **Titre** : Tableau A12 – Ventilation par revenus dominants 2020
 
 | Catégorie de revenus | Répartition de l'ensemble des foyers fiscaux français | Répartition de l'ensemble des redevables de l’IFI 2021 | Répartition des départs 2021 redevables de l’IFI 2021 |
 | --- | --- | --- | --- |
@@ -8182,10 +7860,9 @@ Source : DGFiP
 
 <!-- p. 301 -->
 <!-- entete-page: Note sur les départs à l’étranger produite par la DGFiP Annexe 9 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 299 OCTOBRE 2023 -->
 
 <!-- tableau id=p301-t127 pages=301 -->
-Tableau A13 – Actif net imposable cumulé et moyen en fonction de l’année de départ
+- **Titre** : Tableau A13 – Actif net imposable cumulé et moyen en fonction de l’année de départ
 
 | Année de départ (N) | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8195,12 +7872,12 @@ Tableau A13 – Actif net imposable cumulé et moyen en fonction de l’année d
 | Ensemble des redevables ISF/IFI |  |  |  |  |  |  |  |  |  |  |  |
 | Base nette totale imposable en N (Md€) | 761 | 774 | 837 | 904 | 948 | 985 | 1 017 | 310 | 332 | 347 | 373 |
 | Base nette moyenne imposable en N (M€) | 2,6 | 2,7 | 2,7 | 2,7 | 2,8 | 2,8 | 2,9 | 2,3 | 2,4 | 2,4 | 2,4 |
+
+- **Source** : DGFiP
 <!-- /tableau -->
 
-Source : DGFiP
-
 <!-- tableau id=p301-t357 pages=301 -->
-Tableau A14 – Ventilation des redevables de l’ISF/IFI partis pour l’étranger par quintile d’actif net imposable de la population totale redevable de l’IFI 2021
+- **Titre** : Tableau A14 – Ventilation des redevables de l’ISF/IFI partis pour l’étranger par quintile d’actif net imposable de la population totale redevable de l’IFI 2021
 
 | Numéro du quintile | Borne inférieure du quintile (en M€) | Borne supérieure du quintile (en M€) | Nombre de foyers (en milliers) | Part du nombre sur le total |
 | --- | --- | --- | --- | --- |
@@ -8210,14 +7887,14 @@ Tableau A14 – Ventilation des redevables de l’ISF/IFI partis pour l’étran
 | 4 | 2,1 | 2,8 | 0,07 | 24 % |
 | 5 | 2,8 |  | 0,07 | 27 % |
 | Total |  |  | 0,27 | 100 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Tableau A15 – Montant de l’ISF/IFI total et de l'ISF/IFI moyen acquittés
 
 <!-- tableau id=p301-t592 pages=301 -->
-en fonction de l’année de départ
+- **Titre** : en fonction de l’année de départ
 
 | Année de départ (N) | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8227,13 +7904,12 @@ en fonction de l’année de départ
 | Ensemble des redevables ISF/IFI |  |  |  |  |  |  |  |  |  |  |  |
 | Montant total de l’ISF/IFI en N (Md€) | 3,81 | 2,25 | 3,62 | 3,80 | 3,89 | 4,04 | 4,17 | 1,29 | 1,49 | 1,56 | 1,67 |
 | ISF/IFI moyen en N (k€) | 13,3 | 7,8 | 11,6 | 11,5 | 11,3 | 11,5 | 11,7 | 9,7 | 10,7 | 10,9 | 10,9 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 302 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 300 OCTOBRE 2023 -->
 
 ##### Données relatives aux redevables de l’ISF ou de l’IFI revenus de l’étranger
 
@@ -8242,17 +7918,17 @@ Les données suivantes sont actualisées au 15 juillet 2023. Les caractéristiqu
 Tableau A16 – Nombre de foyers redevables de l'ISF/IFI de retour en France
 
 <!-- tableau id=p302-t233 pages=302 -->
-en fonction de leur année de retour
+- **Titre** : en fonction de leur année de retour
 
 | Année de retour › Nature de l’impôt › Année d’imposition | 2011 › ISF › 2012 | 2012 › ISF › 2013 | 2013 › ISF › 2014 | 2014 › ISF › 2015 | 2015 › ISF › 2016 | 2016 › ISF › 2017 | 2017 › IFI › 2018 | 2018 › IFI › 2019 | 2019 › IFI › 2020 | 2020 › IFI › 2021 | 2021 › IFI › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Redevables de l’ISF/IFI (en milliers) | 0,33 | 0,32 | 0,33 | 0,38 | 0,39 | 0,47 | 0,25 | 0,38 | 0,34 | 0,38 | 0,41 |
+
+- **Source** : DGFiP
 <!-- /tableau -->
 
-Source : DGFiP
-
 <!-- tableau id=p302-t386 pages=302 -->
-Tableau A17 – Ventilation des redevables de l’IFI de retour en France en 2021, par quintile de revenu fiscal de référence (RFR) 2022 de l’ensemble des redevables de l’IFI
+- **Titre** : Tableau A17 – Ventilation des redevables de l’IFI de retour en France en 2021, par quintile de revenu fiscal de référence (RFR) 2022 de l’ensemble des redevables de l’IFI
 
 | Numéro du décile | Borne inférieure du décile (en k€) | Borne supérieure du décile (en k€) | Nombre de foyers (en milliers) | Part du nombre sur le total |
 | --- | --- | --- | --- | --- |
@@ -8262,12 +7938,12 @@ Tableau A17 – Ventilation des redevables de l’IFI de retour en France en 202
 | 4 | 146 | 257 | 0,06 | 14 % |
 | 5 | 257 |  | 0,10 | 23 % |
 | Total |  |  | 0,41 | 100 |
+
+- **Source** : DGFiP
 <!-- /tableau -->
 
-Source : DGFiP
-
 <!-- tableau id=p302-t579 pages=302 -->
-Tableau A18 – Ventilation des redevables de l’IFI par revenu dominant 2022
+- **Titre** : Tableau A18 – Ventilation des redevables de l’IFI par revenu dominant 2022
 
 | Catégorie de revenus | Répartition de l’ensemble des foyers fiscaux français | Répartition de l’ensemble des redevables de l’IFI 2023 | Répartition des retours 2021 redevables de l’IFI 2023 |
 | --- | --- | --- | --- |
@@ -8277,13 +7953,12 @@ Tableau A18 – Ventilation des redevables de l’IFI par revenu dominant 2022
 | › Revenus des capitaux mobiliers | 1 % | 9 % | 11 % |
 | › Autre revenu dominant | 3 % | 8 % | 9 % |
 | › Absence de revenu dominant | 6 % | 4 % | 8 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 303 -->
 <!-- entete-page: Note sur les départs à l’étranger produite par la DGFiP Annexe 9 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 301 OCTOBRE 2023 -->
 
 Tableau A19 – Actif net imposable cumulé et moyen
 
@@ -8292,7 +7967,7 @@ en fonction de l’année de retour
 Année de retour (N) 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021
 
 <!-- tableau id=p303-t187 pages=303 -->
-Retours uniquement
+- **Titre** : Retours uniquement
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8301,14 +7976,14 @@ Retours uniquement
 | Ensemble des redevables ISF/IFI |  |  |  |  |  |  |  |  |  |  |  |  |
 | Base nette totale imposable en N+1 (Md€) | 761 | 774 | 837 | 904 | 948 | 985 | 1 017 | 310 | 332 | 347 | 373 | 405 |
 | Base nette moyenne imposable en N+1 (M€) | 2,6 | 2,7 | 2,7 | 2,7 | 2,8 | 2,8 | 2,9 | 2,3 | 2,4 | 2,4 | 2,4 | 2,5 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Tableau A20 – Montant de l’ISF/IFI total et de l’ISF/IFI moyen acquittés
 
 <!-- tableau id=p303-t454 pages=303 -->
-en fonction de l'année de retour
+- **Titre** : en fonction de l'année de retour
 
 | Année de retour (N) | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8319,12 +7994,11 @@ en fonction de l'année de retour
 | Montant total de l’ISF/IFI en N+1 | 3,81 | 2,25 | 3,62 | 3,80 | 3,89 | 4,04 | 4,17 | 1,29 | 1,49 | 1,56 | 1,67 | 1,83 |
 | (Md€) |  |  |  |  |  |  |  |  |  |  |  |  |
 | ISF/IFI moyen en N+1 (k€) | 13,3 | 7,8 | 11,6 | 11,5 | 11,3 | 11,5 | 11,7 | 9,7 | 10,7 | 10,9 | 10,9 | 11,1 |
+
+- **Source** : DGFiP
 <!-- /tableau -->
 
-Source : DGFiP
-
 <!-- p. 305 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 303 OCTOBRE 2023 -->
 
 # ANNEXE 10
 
@@ -8337,7 +8011,7 @@ En 2021, le rendement brut de l’IFI, avant réductions d’impôt et plafonnem
 En particulier, 31 000 foyers redevables à l’IFI ont déclaré en 2022 des dons réalisés au profit d’organismes d’intérêt général établis en France pour un montant total de 191 millions d’euros. Le montant cumulé de la réduction d’impôt finalement imputée à ce titre sur le montant de l’IFI à payer s’élève à 135 millions d’euros. Par ailleurs, 400 foyers ont déclaré en 2022 des dons réalisés au profit d’organismes d’intérêt général établis dans un État européen pour un montant total de 2,5 million d’euros. Le montant cumulé de la réduction d’impôt finalement imputée à ce titre sur le montant de l’IFI à payer s’élève à 1,2 million d’euros.
 
 <!-- tableau id=p305-t552 pages=305 -->
-Tableau A21 – De l’IFI brut à l’IFI net 2021 (en millions d’euros)
+- **Titre** : Tableau A21 – De l’IFI brut à l’IFI net 2021 (en millions d’euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -8348,18 +8022,17 @@ Tableau A21 – De l’IFI brut à l’IFI net 2021 (en millions d’euros)
 | Plafonnement |  | 131 |
 | Impôts similaires payés à l’étranger imputés |  | 4 |
 |  | Montant de l’IFI net | 1 834 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 163 9000 foyers fiscaux sont redevables de l’IFI en 2022. Ils déclarent en 2022 un patrimoine net imposable moyen de 2,5 millions d’euros et ont une cotisation moyenne d’IFI de 11 200 euros. L’IFI moyen à payer s’établit à 2 200 euros pour les 10 % des foyers ayant déclaré le patrimoine le plus faible, et à 49 700 euros pour les 10 % ayant le patrimoine le plus élevé.
 
 <!-- p. 306 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 304 OCTOBRE 2023 -->
 
 <!-- tableau id=p306-t176 pages=306 -->
-Tableau A22 – IFI 2021 par décile de patrimoine net imposable
+- **Titre** : Tableau A22 – IFI 2021 par décile de patrimoine net imposable
 
 | Décile de patrimoine net imposable | Borne inférieure du décile (en M€) | Borne supérieure du décile (en M€) | Nombre de redevables (en milliers) | IFI 2020 net moyen (en k€) |
 | --- | --- | --- | --- | --- |
@@ -8374,16 +8047,16 @@ Tableau A22 – IFI 2021 par décile de patrimoine net imposable
 | 9 | 2,83 | 3,8 | 16,4 | 16,5 |
 | 10 | 3,8 |  | 16,4 | 49,7 |
 | Total |  |  | 163,9 | 11,2 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Sur les 160 200 foyers redevables à l’IFI également connus à l’impôt sur le revenu, 120 800 ont un patrimoine correspondant à la tranche de 0,70 %. Ils ont, en moyenne, un revenu fiscal de 208 000 d’euros. À l’inverse, 1 500 foyers se situe dans la tranche à 1,50 % ; ces foyers ont un revenu fiscal de référence de plus de 2,5 millions d’euros.
 
 Tableau A23 – Ventilation de l’IFI par tranche de taux avec mention
 
 <!-- tableau id=p306-t514 pages=306 -->
-du revenu fiscal de référence moyen
+- **Titre** : du revenu fiscal de référence moyen
 
 | Tranche | Nombre de redevables de l’IFI 2022 (en milliers) | Patrimoine net imposable total (en Md€) | IFI 2022 avant plafonnemen t total (en M€) | IFI 2022 net total (en M€) | Revenu fiscal de référence moyen (en k€) | Patrimoine net imposable moyen (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8393,14 +8066,13 @@ du revenu fiscal de référence moyen
 | 1,50 % | 1,5 | 27 | 321 | 217 | 2 539 | 18,1 |
 | Total des foyers IFI connus à l’IR | 160,2 | 389 | 1 850 | 1 715 | 296 | 2,4 |
 | Total des foyers IFI | 163,9 | 405 | 1 969 | 1 834 |  | 2,5 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Le patrimoine taxé à l’IFI s’élève au total à 405 milliards d’euros.
 
 <!-- p. 307 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 305 OCTOBRE 2023 -->
 
 # ANNEXE 11
 
@@ -8413,7 +8085,7 @@ Le tableau A25 présente l’évolution des montants globaux de plus-values mobi
 Tableau A25 – Données sur les plus-values apport-cession
 
 <!-- tableau id=p307-t446 pages=307 -->
-déclarées à l’impôt sur le revenu
+- **Titre** : déclarées à l’impôt sur le revenu
 
 | Année | Masses totales (milliards d’euros courants) | Nombre de foyers déclarant une plus-value d’apport-cession | Montant moyen par foyer (millions d’euros courants) |
 | --- | --- | --- | --- |
@@ -8424,12 +8096,11 @@ déclarées à l’impôt sur le revenu
 | 2019 | 10,66 | 4 840 | 2,2 |
 | 2020 | 10,84 | 4 896 | 2,2 |
 | 2021 | 16,35 | 7 074 | 2,3 |
+
+- **Source** : calculs France Stratégie, à partir du fichier POTE (DGFiP)
 <!-- /tableau -->
 
-Source : calculs France Stratégie, à partir du fichier POTE (DGFiP)
-
 <!-- p. 309 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 307 OCTOBRE 2023 -->
 
 ## BIBLIOGRAPHIE
 
@@ -8477,7 +8148,6 @@ leçons tirer des réformes de la fiscalité des revenus du capital ? », Notes 
 
 <!-- p. 310 -->
 <!-- entete-page: Comité d’évaluation des réformes de la fiscalité du capital – Rapport final -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 308 OCTOBRE 2023 -->
 
 Bach L., Bozio A., Fabre B., Guillouzouic A., Leroy C. et Malgouyres C. (2019a), Évaluation
 
@@ -8539,7 +8209,6 @@ redistribution, coll. « Insee Méthodes », n° 138, février.
 
 <!-- p. 311 -->
 <!-- entete-page: Bibliographie -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 309 OCTOBRE 2023 -->
 
 Hourani D., Millar-Powell B., Perret S. et Ramm A. (2023), « The taxation of labour vs.
 

@@ -39,7 +39,6 @@ Cette Note propose une réforme en profondeur de la taxa­ tion de l’héritage
 
 <!-- p. 2 -->
 <!-- entete-page: 2 Repenser l’héritage -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 69 -->
 
 # Le retour du patrimoine hérité, et son importance dans la dynamique des inégalités
 
@@ -87,7 +86,6 @@ Les auteurs remercient les membres du CAE pour leurs conseils, Kevin Parra Ramir
 
 <!-- p. 3 -->
 <!-- entete-page: Décembre 2021 3 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ### Héritage et inégalités des chances
 
@@ -109,7 +107,6 @@ Lorsqu’il s’agit de promouvoir l’équité, les économistes, fidèles au d
 
 <!-- p. 4 -->
 <!-- entete-page: 4 Repenser l’héritage -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 69 -->
 
 monde est bien différent de celui supposé par les théorèmes de l’économie du bien-être et l’impôt optimal sur les succes­ sions peut se penser comme un arbitrage entre considéra­ tions d’équité et d’efficience, à l’instar d’autres impôts (Piketty et Saez, 2013 ; Saez et Stantcheva, 2018)11. Du point de vue de l’équité, la taxation des droits de succession est avant tout une politique d’égalité des chances, qui permet de réduire les différences de niveaux de vie et de patrimoine liées à la nais­ sance. Du côté de l’efficience, il faut tenir compte du fait que les droits de succession peuvent entraîner des changements de comportements susceptibles de réduire la base taxable et d’engendrer une perte sèche. Parmi ces réponses compor­ tementales, deux grands types méritent notre attention. Les premières sont les réponses migratoires. Dans un environ­ nement international « non coopératif », où chaque pays peut essayer de concurrencer fiscalement son voisin, imposer des droits de succession élevés sur les héritages peut inciter les plus fortunés à changer de résidence fiscale. Dans quelle mesure les comportements migratoires des plus hauts patri­ moines imposent-ils une limite sur la progressivité des droits de succession ? Le consensus, issu d’une large littérature sur l’impact de la fiscalité sur la mobilité (Kleven et al., 2020)12, est que la contrainte imposée par ces réponses migratoires est faible13. Cette contrainte migratoire peut, en outre, être contrôlée par des mesures spécifiques, comme un système fondé sur la citoyenneté, ou la résidence de long terme, avec de longs délais pour bénéficier d’une taxation des succes­ sions dans un autre pays.
 
@@ -125,7 +122,6 @@ Si la pertinence des droits de succession fait peu débat parmi les économistes
 
 <!-- p. 5 -->
 <!-- entete-page: Décembre 2021 5 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 procure un nouvel éclairage sur ces perceptions négatives (Stantcheva, 2021)19. D’abord, elles confirment que la taxa­ tion des successions est impopulaire parmi les Français (et en particulier qu’elle est plus impopulaire que l’ISF qui taxait également le patrimoine). Ensuite, cette impopularité est accompagnée d’une très mauvaise compréhension et d’un déficit majeur d’information tant sur le fonctionnement que sur l’incidence de cet impôt : une majorité de la population pense, de manière erronée, que les droits de succession ont un taux unique et ne sont pas progressifs, que le seuil d’exemption est significativement plus bas que son niveau réel, et surestime fortement les taux effectifs payés sur les successions. Ces biais de perception vont systématiquement dans le même sens, tendant à surestimer largement le poids des droits de succession pesant sur les classes moyennes (voir Biernat et al., 2021, op. cit.). Enfin, ces enquêtes révèlent aussi le dilemme moral auquel font face les répon­ dants selon qu’ils se placent du point de vue des enfants ou du point de vue des parents : très peu de personnes sou­ haitent que les enfants soient exposés à des opportunités et fortunes différentes du fait de leur naissance, mais dans le même temps, la majorité des parents ne souhaite pas non que leurs transmissions soient taxées. Cette tension norma­ tive, ajoutée aux biais de perception, fait que les préférences redistributives sur les successions sont en fait extrêmement malléables. En effet, donner (aléatoirement) de l’information sur le fonctionnement et l’incidence des droits de succession augmente significativement le soutien pour ce type de poli­ tiques redistributives20. On aurait donc tort de penser que les perceptions négatives des droits de succession capturent une dimension structurelle et intangible des préférences. Elles sont le fruit d’un manque d’information et de transpa­ rence auquel cette Note entend en partie répondre.
 
@@ -145,7 +141,6 @@ En dépit de la faible qualité des données fiscales existantes, il est possibl
 
 <!-- p. 6 -->
 <!-- entete-page: 6 Repenser l’héritage -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 69 -->
 
 sions patrimoniales (Piketty, 2011)23. La raison tient à la pré­ sence de nombreux dispositifs fiscaux avantageux et autres exemptions qui favorisent des pratiques d’optimisation des transmissions patrimoniales et mitent considérablement la base fiscale des DMTG, atténuant au passage considéra-blement la progressivité de la fiscalité des successions.
 
@@ -261,7 +256,6 @@ Lecture : Le taux effectif correspond aux droits totaux payés sur les transmiss
 
 <!-- p. 7 -->
 <!-- entete-page: Décembre 2021 7 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ## Les quatre principaux dispositifs d'exemption ou d'exonération de la fiscalité des successions
 
@@ -289,7 +283,6 @@ b Cette complexité s’explique par la crainte exprimée par le gouvernement de
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Repenser l’héritage -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 69 -->
 
 # Les contours d’une nouvelle politique de l’héritage et de l’égalité des chances
 
@@ -319,7 +312,6 @@ Les nombreux avantages d’une assiette fondée sur le flux successoral total ex
 
 <!-- p. 9 -->
 <!-- entete-page: Décembre 2021 9 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ### Repenser l’assiette des droits de succession
 
@@ -345,7 +337,6 @@ Il serait également souhaitable de revoir la règle de l’effa­cement total d
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Repenser l’héritage -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 69 -->
 
 en compte les possibles réactions comportementales occa­ sionnées par leur suppression et leur impact sur l’assiette des droits de succession. Il convient cependant de séparer, au sein de ces réponses comportementales, celles qui proviennent de la réallocation du patrimoine entre diverses formes d’actifs du fait de différences dans le traitement de ces actifs au sens des droits de succession, et celles qui proviennent d’un change­ ment des comportements d’épargne et d’accumulation. Dans un système où les distorsions dans le traitement fiscal entre types d’actifs auront été éliminées, les premières deviennent nulles par définition, et seules comptent les secondes qui déter­ minent l’évolution de la base taxable. Or, comme évoqué plus haut, le peu d’évidence empirique dont nous disposons suggère que les réponses en termes d’épargne totale sont limitées33.
 
@@ -373,7 +364,6 @@ Mis à part l’instauration d’un système d’information efficace, qui cons
 
 <!-- p. 11 -->
 <!-- entete-page: Décembre 2021 11 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ainsi que dans le Focus associé à cette Note, un ensemble de simulations qui donnent des ordres de grandeur des effets des différentes mesures sur les recettes fiscales, et sur les inégalités de patrimoine net hérité. Nos simulations se fondent tout d’abord sur deux hypothèses différentes de réforme d’assiette. La première hypothèse (assiette 1) est celle d’une réforme de base intégrant la réduction des exemptions Dutreil de 75 à 50 %, l’élimination du dispo­sitif de réduction additionnelle des droits de 50 % en cas de donation avant 70 ans, l’intégration de l’ensemble des assurances-vie au barème et la taxation de l’usufruit lors de la réunification avec la nue-propriété. La seconde hypothèse (assiette 2) est celle d’une réforme plus ambitieuse visant à intégrer l’en­ semble des transmissions patrimoniales reçues au cours de la vie dans l’assiette, à leur valeur économique.
 

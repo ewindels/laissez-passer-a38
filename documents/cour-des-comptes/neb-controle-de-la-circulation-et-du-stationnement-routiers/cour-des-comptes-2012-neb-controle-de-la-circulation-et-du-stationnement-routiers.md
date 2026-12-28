@@ -303,7 +303,7 @@ Le compte d’affectation spéciale représente près de 2 % du volume des compt
 <!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 15 -->
 
 <!-- tableau id=p015-t224 pages=15 -->
-LFI 2012 – crédits et structure (€ et %)
+- **Titre** : LFI 2012 – crédits et structure (€ et %)
 
 |  | AE | CP | Structure |
 | --- | --- | --- | --- |
@@ -316,9 +316,9 @@ LFI 2012 – crédits et structure (€ et %)
 | 754 Collectivités territoriales | 661 922 239 | 661 922 239 | 47,4 % |
 | 755 État | 506 698 966 | 506 698 966 | 36,3 % |
 | Total | 1 397 672 833 | 1 397 672 833 | 100 % |
-<!-- /tableau -->
 
-Source : LFI 2012
+- **Source** : LFI 2012
+<!-- /tableau -->
 
 #### 1. Les recettes
 
@@ -327,7 +327,7 @@ a) Le produit des amendes
 La LFI ne donne pas de prévision de recettes pour l’ensemble du produit des amendes, car les affectations directes de produit ne sont pas décrites au budget de l’Etat, ni en recettes, ni en dépenses. Les montants des produits des amendes affectés à l’ACSé et à l’ASP ont été fixés par des lois de finances ; en revanche, celui versé à l’AFITF, qui est un solde, n’est pas précisé dans les documents budgétaires. Dans le tableau suivant, la prévision du montant de cette affectation pour 2012 est celle figurant à l’annexe budgétaire au PLF 2013 concernant les opérateurs.
 
 <!-- tableau id=p015-t600 pages=15-16 -->
-Produit des amendes – prévision et exécution (M€)
+- **Titre** : Produit des amendes – prévision et exécution (M€)
 
 |  | LFI | 3ème LFR | LFI + LFR | Exé-cution | En % |
 | --- | --- | --- | --- | --- | --- |
@@ -368,7 +368,7 @@ En LFI, la prévision de recettes affectées au CAS s’établissait à 1 398 M�
 <!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 17 -->
 
 <!-- tableau id=p017-t208 pages=17 -->
-Produit des amendes affecté au CAS– prévision et exécution (M€)
+- **Titre** : Produit des amendes affecté au CAS– prévision et exécution (M€)
 
 |  | AF radar › LFI | AF radar › Exécu -tion | AF + AFM › LFI | AF + AFM › LFR | AF + AFM › Exé-cution | Ensemble › LFI + LFR | Ensemble › Exé-cution | Ensemble › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -380,9 +380,9 @@ Produit des amendes affecté au CAS– prévision et exécution (M€)
 | 754 -Collectivités territoriales | 160 | 160 | 502 | - 25 | 434 | 637 | 594 |  |
 | n°755 –Etat |  |  | 507 |  | 469 | 507 | 469 |  |
 | Totaux | 352 | 352 | 1 046 | - 25 | 940 | 1 398 | 1 292 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses aux questionnaires CBCM, DB, DMAT, DEPAFI, DGCL, DSCR
+- **Source** : Cour des comptes à partir des réponses aux questionnaires CBCM, DB, DMAT, DEPAFI, DGCL, DSCR
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -512,7 +512,7 @@ En dépenses, le programme a reversé 458,6 M€ sur la ligne n°2501 « recette
 <!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t205 pages=24 -->
-Autorisations d’engagement (M€)
+- **Titre** : Autorisations d’engagement (M€)
 
 |  | LFI | Crédits disponibles | Crédits disponibles après recettes* | Crédits consom-més | Crédits disponibles en fin d’exercice |
 | --- | --- | --- | --- | --- | --- |
@@ -523,11 +523,11 @@ Autorisations d’engagement (M€)
 | 755 -Etat | 506,70 | 577,09 | 539,40 | 458,63 | 80,77 |
 | Total | 1 397,67 | 2 078,98 | 1 998,78 | 1 373,01 | 625,77 |
 
-* Crédits disponibles au vu des recettes réellement encaissées Source: DEPAFI, direction du budget
+- **Note** : * Crédits disponibles au vu des recettes réellement encaissées Source: DEPAFI, direction du budget
 <!-- /tableau -->
 
 <!-- tableau id=p024-t453 pages=24 -->
-Crédits de paiement (en M€)
+- **Titre** : Crédits de paiement (en M€)
 
 |  | LFI | Crédits disponibles | Crédits disponibles après recettes* | Crédits consommés | Crédits disponibles en fin d’exercice |
 | --- | --- | --- | --- | --- | --- |
@@ -538,7 +538,7 @@ Crédits de paiement (en M€)
 | 755 État | 506,70 | 577,09 | 539,40 | 458,63 | 80,77 |
 | Total | 1 397,67 | 2 154,85 | 2074,66 | 1 375,38 | 699,28 |
 
-* Crédits disponibles au vu des recettes réellement encaissées Source: DEPAFI, direction du budget
+- **Note** : * Crédits disponibles au vu des recettes réellement encaissées Source: DEPAFI, direction du budget
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -551,7 +551,7 @@ Le solde en trésorerie du compte d’affectation spéciale (différence entre l
 En 2012, le montant des recettes a été inférieur à celui des paiements : le solde de l’exercice en trésorerie est donc négatif ; il l’est à hauteur de 83 M€.
 
 <!-- tableau id=p025-t412 pages=25 -->
-Trésorerie du CAS (en M€)
+- **Titre** : Trésorerie du CAS (en M€)
 
 |  | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -709,7 +709,7 @@ Ces crédits financent la mise en œuvre du PVe et l’équipement des forces de
 ### B. Les dépenses par titres
 
 <!-- tableau id=p031-t289 pages=31 -->
-Exécution 2012 - CP par titre et action (M€)
+- **Titre** : Exécution 2012 - CP par titre et action (M€)
 
 |  | Titre 3 | Titre 5 | Titre 6 | Titre 7 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -722,9 +722,9 @@ Exécution 2012 - CP par titre et action (M€)
 | 754 Collectivités territoriales |  |  | 646,50 |  | 646,50 |
 | 755 État | 458,63 |  |  |  | 458,63 |
 | Total mission | 632,91 | 38,64 | 689,87 | 13,96 | 1 375,38 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La subvention à l’ANTAI imputée sur le programme 751-Radars a été ventilée comme susdit entre les titres 3 (subvention pour charge de service public) et 7 (dotation en fonds propres) pour la partie de la subvention destinée au financement de la tierce maintenance applicative et du développement d’applications informatiques.
 
@@ -753,7 +753,7 @@ Le poids total de l’opérateur (108,08 M€) dans les dépenses de la mission 
 <!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 33 -->
 
 <!-- tableau id=p033-t190 pages=33 -->
-Subventions versées à l’ANTAI en 2011 et 2012 (M€)
+- **Titre** : Subventions versées à l’ANTAI en 2011 et 2012 (M€)
 
 |  | 2011 | 2012 |
 | --- | --- | --- |
@@ -761,10 +761,10 @@ Subventions versées à l’ANTAI en 2011 et 2012 (M€)
 | Imputée sur le programme 751-Radars | 92,37* | 64,71 |
 | Total | 113,59* | 108,08 |
 
+- **Source** : DEPAFI, retraité Cour des comptes
+
 *Dont 28,55 M€ au titre d’une subvention exceptionnelle pour transferts de marchés qui n’a pas été reconduite en 2012.
 <!-- /tableau -->
-
-Source : DEPAFI, retraité Cour des comptes
 
 ## IV. Performance et soutenabilité
 

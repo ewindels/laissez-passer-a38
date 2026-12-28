@@ -138,10 +138,8 @@ Récapitulation des crédits 8
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p012-t260 pages=12 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 |  | Titre 2 Dépenses de personnel | FDC et ADP attendus |
 | --- | --- | --- |
@@ -149,10 +147,8 @@ Récapitulation des crédits 8
 | Total | 290 533 189 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p012-t388 pages=12 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 |  | Titre 2 Dépenses de personnel | FDC et ADP attendus |
 | --- | --- | --- |
@@ -165,10 +161,8 @@ Récapitulation des crédits 8
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p013-t259 pages=13 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 |  | Titre 2 Dépenses de personnel | FDC et ADP prévus |
 | --- | --- | --- |
@@ -176,10 +170,8 @@ Récapitulation des crédits 8
 | Total | 0 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p013-t387 pages=13 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 |  | Titre 2 Dépenses de personnel | FDC et ADP prévus |
 | --- | --- | --- |
@@ -190,10 +182,8 @@ Récapitulation des crédits 8
 <!-- p. 14 -->
 <!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p014-t237 pages=14 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -207,10 +197,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p015-t224 pages=15 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -229,10 +217,8 @@ Le projet de loi de finances pour 2018 prévoit, néanmoins, une première étap
 <!-- p. 16 -->
 <!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p016-t138 pages=16 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2017 | PLF 2018 |
 | --- | --- | --- |
@@ -276,10 +262,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t260 pages=18 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 |  | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus |
 | --- | --- | --- |
@@ -287,10 +271,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | Total | 424 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t379 pages=18 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 |  | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus |
 | --- | --- | --- |
@@ -303,10 +285,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t259 pages=19 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 |  | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -314,10 +294,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | Total | 324 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t379 pages=19 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 |  | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -328,10 +306,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 <!-- p. 20 -->
 <!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -345,10 +321,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p021-t224 pages=21 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |

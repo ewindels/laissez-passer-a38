@@ -28,7 +28,7 @@ Synthèse : Répartition des PTZ (2025 et 2024) par zone géographique (effectif
 # Synthèse : Répartition des PTZ (2025 et 2024) par zone géographique (effectifs et montants)
 
 <!-- tableau id=p002-t103 pages=2 -->
-(déclarations arrêtées au 31/03/2026)
+- **Titre** : (déclarations arrêtées au 31/03/2026)
 
 | 2025 | Zone A Zone B1 Zone B2 Zone C |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Synthèse : Répartition des PTZ (2025 et 2024) par zone géographique (effectif
 <!-- /tableau -->
 
 <!-- tableau id=p002-t186 pages=2 -->
-Ensemble 72 906 211 587 € 57 834 € 29.1%
+- **Titre** : Ensemble 72 906 211 587 € 57 834 € 29.1%
 
 | 2024 | Zone A Zone B1 Zone B2 Zone C |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,6 @@ Ensemble 44 466 199 135 € 64 012 € 33.2% (déclarations arrêtées au 31/03/
 
 <!-- p. 3 -->
 <!-- entete-page: Annexe 1 : Répartition en 2025 des émissions PTZ par type d'opération et zone géographique (effectifs) -->
-<!-- pied-page: 3 -->
 
 <!-- tableau id=p003-t070 pages=3 -->
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
@@ -127,7 +126,6 @@ Ensemble 18 991 100.0% 26.0% 14 704 100.0% 20.2% 9 789 100.0% 13.4% 29 422 100.0
 
 <!-- p. 4 -->
 <!-- entete-page: Annexe 1 : Répartition des émissions à compter d'avril 2025 des PTZ par type d'opération et zone géographique (effectifs) -->
-<!-- pied-page: 3 -->
 
 <!-- tableau id=p004-t070 pages=4 -->
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
@@ -201,7 +199,6 @@ Ensemble 16 642 100.0% 25.3% 13 406 100.0% 20.4% 8 913 100.0% 13.6% 26 793 100.0
 
 <!-- p. 5 -->
 <!-- entete-page: Annexe 2 : Répartition en 2025 des émissions PTZ par type d'opération et zone géographique (caractéristiques moyennes) -->
-<!-- pied-page: 4 -->
 
 <!-- tableau id=p005-t069 pages=5 -->
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
@@ -215,7 +212,7 @@ Ensemble 16 642 100.0% 25.3% 13 406 100.0% 20.4% 8 913 100.0% 13.6% 26 793 100.0
 <!-- /tableau -->
 
 <!-- tableau id=p005-t078 pages=5 -->
-Ensemble
+- **Titre** : Ensemble
 
 | Montant Durée Quotité du Montant moyen moyenne PTZ moyen PTZ d'opération (en mois) |
 | --- |
@@ -229,7 +226,7 @@ Ensemble
 <!-- /tableau -->
 
 <!-- tableau id=p005-t324 pages=5 -->
-Ensemble 264 459 € 31% 77 612 € 221 836 € 29% 60 290 € 190 545 € 31% 53 770 € 180 954 € 28% 45 193 €
+- **Titre** : Ensemble 264 459 € 31% 77 612 € 221 836 € 29% 60 290 € 190 545 € 31% 53 770 € 180 954 € 28% 45 193 €
 
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
 | --- | --- | --- | --- | --- |
@@ -268,7 +265,6 @@ Ensemble 264 459 € 31% 77 612 € 221 836 € 29% 60 290 € 190 545 € 31% 5
 
 <!-- p. 6 -->
 <!-- entete-page: Annexe 2 : Répartition des émissions à compter d'avril 2025 des PTZ par type d'opération et zone géographique (caractéristiques moyennes) -->
-<!-- pied-page: 4 -->
 
 <!-- tableau id=p006-t069 pages=6 -->
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
@@ -282,7 +278,7 @@ Ensemble 264 459 € 31% 77 612 € 221 836 € 29% 60 290 € 190 545 € 31% 5
 <!-- /tableau -->
 
 <!-- tableau id=p006-t078 pages=6 -->
-Ensemble
+- **Titre** : Ensemble
 
 | Montant Durée Quotité du Montant moyen moyenne PTZ moyen PTZ d'opération (en mois) |
 | --- |
@@ -296,7 +292,7 @@ Ensemble
 <!-- /tableau -->
 
 <!-- tableau id=p006-t324 pages=6 -->
-Ensemble 265 694 € 31% 77 498 € 224 846 € 28% 60 177 € 193 906 € 30% 53 524 € 183 690 € 27% 44 560 €
+- **Titre** : Ensemble 265 694 € 31% 77 498 € 224 846 € 28% 60 177 € 193 906 € 30% 53 524 € 183 690 € 27% 44 560 €
 
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
 | --- | --- | --- | --- | --- |
@@ -334,14 +330,13 @@ Ensemble 265 694 € 31% 77 498 € 224 846 € 28% 60 177 € 193 906 € 30% 5
 [^159]: 159 919 € 33.6% 51 886 € 238
 
 <!-- p. 7 -->
-<!-- pied-page: 11 -->
 
 Annexe 3 : Répartition des émissions selon les caractéristiques socio-démographiques des emprunteurs (déclarations arrêtées au 31 mars de l'année N+1)
 
 Age de l'emprunteur
 
 <!-- tableau id=p007-t127 pages=7 -->
-2024 2025
+- **Titre** : 2024 2025
 
 | âge <=25 25< âge <=35 35< âge <=45 45< âge <=65 65> âge | 9 659 21.7% 20 662 46.5% 9 346 21.0% 4 744 10.7% 55 0.1% | 15 672 21.5% 33 844 46.4% 15 542 21.3% 7 685 10.5% 163 0.2% |
 | --- | --- | --- |
@@ -349,7 +344,7 @@ Age de l'emprunteur
 <!-- /tableau -->
 
 <!-- tableau id=p007-t232 pages=7 -->
-Statut matrimonial de l'emprunteur
+- **Titre** : Statut matrimonial de l'emprunteur
 
 | Marié Vivant maritalement Veuf Divorcé ou séparé Célibataire | 2024 › 6 996 15.7% 13 735 30.9% 95 0.2% 2 571 5.8% 21 069 47.4% | 2025 › 11 231 15.4% 25 032 34.3% 175 0.2% 4 080 5.6% 32 388 44.4% |
 | --- | --- | --- |
@@ -359,7 +354,7 @@ Statut matrimonial de l'emprunteur
 Ancien statut d'occupation de l'emprunteur
 
 <!-- tableau id=p007-t384 pages=7 -->
-2024 2025
+- **Titre** : 2024 2025
 
 | Locataire HLM Autre locataire Vivait chez ses parents / Hébergé à titre gratuit Autres statuts | 2 081 4.7% 30 196 67.9% 11 132 25.0% 1 057 2.4% | 2 659 3.6% 50 767 69.6% 17 551 24.1% 1 929 2.6% |
 | --- | --- | --- |
@@ -367,7 +362,7 @@ Ancien statut d'occupation de l'emprunteur
 <!-- /tableau -->
 
 <!-- tableau id=p007-t477 pages=7 -->
-CSP de l'emprunteur
+- **Titre** : CSP de l'emprunteur
 
 | Agriculteurs Artisans, commerçants Cadres Prof. Intermédiaires Employés Ouvriers Retraités Inactifs | 2024 › 273 0.6% 1 409 3.2% 9 919 22.3% 9 001 20.2% 14 993 33.7% 8 330 18.7% 183 0.4% 358 0.8% | 2025 › 514 0.7% 2 571 3.5% 14 116 19.4% 15 902 21.8% 25 040 34.3% 13 899 19.1% 299 0.4% 565 0.8% |
 | --- | --- | --- |
@@ -375,7 +370,6 @@ CSP de l'emprunteur
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- pied-page: 14 -->
 
 Annexe 4 : Revenu mensuel moyen de l'année N selon la tranche de revenu de l'année de référence (déclarations arrêtées au 31 mars de l'année N+1)
 
@@ -398,7 +392,7 @@ Tranche 1 2 908 45.2% 2 003 Tranche 2 3 216 26.3% 2 545 Tranche 3 3 525 15.6% 3 
 Ensemble 3258 25.9% 2588
 
 <!-- tableau id=p008-t272 pages=8 -->
-Evolution du revenu mensuel moyen entre l'année de référence et l'année N par tranche du barème PTZ
+- **Titre** : Evolution du revenu mensuel moyen entre l'année de référence et l'année N par tranche du barème PTZ
 
 |  | 2024 | 2025 |
 | --- | --- | --- |
@@ -417,7 +411,6 @@ Evolution du revenu mensuel moyen entre l'année de référence et l'année N pa
 On exclut les 1 % des revenus les plus faibles et les 1 % des revenus les plus élevés.
 
 <!-- p. 9 -->
-<!-- pied-page: 15 -->
 
 # Annexe 5 : Revenus mensuels de l'année N des ménages bénéficiaires d'un PTZ (déclarations arrêtées au 31 mars de l'année N+1)
 
@@ -434,12 +427,9 @@ Revenu mensuel <1 SMIC 5 0.0% 8 0.0% 1 SMIC <= revenu mensuel <1.5 SMIC 9 581 23
 On exclut les 1 % des revenus les plus faibles et les 1 % des revenus les plus élevés.
 
 <!-- p. 10 -->
-<!-- pied-page: 16 -->
-
-# Annexe 6 : Revenu mensuel de l'année N des ménages bénéficiaires d'un PTZ en 2025
 
 <!-- tableau id=p010-t060 pages=10 -->
-Annexe 6 : Revenu mensuel de l'année N des ménages bénéficiaires d'un PTZ en 2025
+- **Titre** : Annexe 6 : Revenu mensuel de l'année N des ménages bénéficiaires d'un PTZ en 2025
 
 | (déclarations arrêtées au 31/03/2026) (SMIC en 2025 : 1426.30 € nets) | Neuf |  | Ancien avec travaux | HLM |  | Ensemble |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -471,7 +461,7 @@ Nombre moyen de personnes 0.8% 1.2 20.8% 1.2 20.3% 1.6 18.7% 2.3 18.0% 2.7 10.3%
 % colonne
 
 <!-- tableau id=p010-t414 pages=10 -->
-Effectif exploité 100% 2.1 100% 2.2 100% 2.2 100% 2.1
+- **Titre** : Effectif exploité 100% 2.1 100% 2.2 100% 2.2 100% 2.1
 
 | Montant moyen d'opération (en €) / Quotité moyenne du PTZ | Montant moyen d'opération (en €) / Quotité moyenne du PTZ › Neuf | Ancien avec travaux | HLM |  | Ensemble |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -493,14 +483,11 @@ Effectif exploité 100% 2.1 100% 2.2 100% 2.2 100% 2.1
 On exclut les 1 % des revenus les plus faibles et les 1 % des revenus les plus élevés.
 
 <!-- p. 11 -->
-<!-- pied-page: 12 -->
 
 Annexe 7 : Répartition des émissions par catégorie de ménage et type d'opération (déclarations arrêtées au 31 mars de l'année N+1)
 
-## Petit ménage Famille (1 ou 2 personnes) (au moins 3 personnes)
-
 <!-- tableau id=p011-t117 pages=11 -->
-Petit ménage Famille (1 ou 2 personnes) (au moins 3 personnes)
+- **Titre** : Petit ménage Famille (1 ou 2 personnes) (au moins 3 personnes)
 
 | Revenus modestes | moins de 1.5 SMIC (1) | moins de 2 SMIC |
 | --- | --- | --- |
@@ -548,10 +535,9 @@ Petit ménage / revenus modestes 15.0% 29.9% 45.5% 9.5% 100.0% Famille  / revenu
 On exclut les 1 % des revenus les plus faibles et les 1 % des revenus les plus élevés.
 
 <!-- p. 12 -->
-<!-- pied-page: 13 -->
 
 <!-- tableau id=p012-t082 pages=12 -->
-Annexe 8 : Répartition des émissions de PTZ par tranches du barème et type d'opération (déclarations arrêtées au 31/03/2026)
+- **Titre** : Annexe 8 : Répartition des émissions de PTZ par tranches du barème et type d'opération (déclarations arrêtées au 31/03/2026)
 
 | (Tranches du barème PTZ ) › Tranche 1 › Tranche 2 › Tranche 3 › Tranche 4 | Individuel Neuf › 5 625 27.2% › 5 754 27.8% › 5 797 28.0% › 3 536 17.1% | Collectif Neuf › 10 745 43.4% › 6 911 27.9% › 4 522 18.3% › 2 583 10.4% | Individuel Ancien › 9 121 38.7% › 7 081 30.0% › 5 235 22.2% › 2 146 9.1% | Collectif Ancien › 2 291 59.5% › 822 21.4% › 525 13.6% › 212 5.5% | Ensemble › 27 782 38.1% › 20 568 28.2% › 16 079 22.1% › 8 477 11.6% |
 | --- | --- | --- | --- | --- | --- |
@@ -567,10 +553,9 @@ Annexe 8 : Répartition des émissions de PTZ par tranches du barème et type d'
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- pied-page: 18 -->
 
 <!-- tableau id=p013-t075 pages=13 -->
-Annexe 9 : Répartition des émissions par taux d'apport personnel* des ménages et type d'opération (déclarations arrêtées au 31 mars de l'année N+1)
+- **Titre** : Annexe 9 : Répartition des émissions par taux d'apport personnel* des ménages et type d'opération (déclarations arrêtées au 31 mars de l'année N+1)
 
 | 2025 | Neuf | Ancien avec travaux | HLM |
 | --- | --- | --- | --- |
@@ -586,7 +571,7 @@ Effectif %
 41 084 56.4% 15 018 20.6% 7 400 10.2% 7 453 10.2% 1 951 2.7%
 
 <!-- tableau id=p013-t194 pages=13 -->
-72 906 100.0%
+- **Titre** : 72 906 100.0%
 
 | 2024 | Neuf | Ancien avec travaux | HLM |
 | --- | --- | --- | --- |
@@ -604,10 +589,9 @@ Effectif %
 44 466 100.0% *L'apport personnel est calculé en déduisant du montant d'opération la somme des montants de tous les prêts de l'opération
 
 <!-- p. 14 -->
-<!-- pied-page: 19 -->
 
 <!-- tableau id=p014-t097 pages=14 -->
-Annexe 10 : Caractéristiques des prêts principaux (déclarations arrêtées au 31 mars de l'année N+1)
+- **Titre** : Annexe 10 : Caractéristiques des prêts principaux (déclarations arrêtées au 31 mars de l'année N+1)
 
 |  | ANCIEN | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -633,14 +617,13 @@ Annexe 10 : Caractéristiques des prêts principaux (déclarations arrêtées au
 |  | Montant moyen du prêt principal | 113 600 | 128 900 |
 |  | Quotité moyenne du prêt principal dans le montant de l'opération (en %) | 44.4% | 50.4% |
 
-* Taux moyens des prêts de 20 ans ; les autres caractéristiques sont calculées sur l'ensemble des prêts.
+- **Note** : * Taux moyens des prêts de 20 ans ; les autres caractéristiques sont calculées sur l'ensemble des prêts.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- pied-page: 20 -->
 
 <!-- tableau id=p015-t077 pages=15 -->
-Annexe 11 -1: Composition des plans de financement accompagnant un PTZ en 2025 (déclarations arrêtées au 31/03/2026)
+- **Titre** : Annexe 11 -1: Composition des plans de financement accompagnant un PTZ en 2025 (déclarations arrêtées au 31/03/2026)
 
 | Effectifs 2025 › Prêt Principal … | PAS | Prêt Libre | PEL | Autre prêt social | Prêt 1% | Prêt 1% | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -663,7 +646,7 @@ Répartition des plans de financement selon l'opération en 2025 (**) (déclarat
 Prêt Principal … PAS Prêt Libre PEL Autre prêt
 
 <!-- tableau id=p015-t296 pages=15 -->
-social Prêt 1%
+- **Titre** : social Prêt 1%
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -698,7 +681,7 @@ Ensemble Neuf 14.1% 79.6% 0.2% 1.9% 4.3% Ancien avec travaux 6.6% 91.3% 0.1% 1.9
 <!-- p. 16 -->
 
 <!-- tableau id=p016-t080 pages=16 -->
-Annexe 11 -1: Composition des plans de financement accompagnant un PTZ en 2024 (déclarations arrêtées au 31/03/2025)
+- **Titre** : Annexe 11 -1: Composition des plans de financement accompagnant un PTZ en 2024 (déclarations arrêtées au 31/03/2025)
 
 | Effectifs 2024 › Prêt Principal … | PAS | PC | Prêt Libre | PEL Autre prêt socia Prêt 1% | PEL Autre prêt socia Prêt 1% | PEL Autre prêt socia Prêt 1% | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,7 +701,7 @@ Annexe 11 -1: Composition des plans de financement accompagnant un PTZ en 2024 (
 Répartition des plans de financement selon l'opération en 2024 (**) (déclarations arrêtées au 31/03/2025)
 
 <!-- tableau id=p016-t228 pages=16 -->
-Prêt Principal … PAS PC Prêt Libre PEL Autre prêt socia Prêt 1%
+- **Titre** : Prêt Principal … PAS PC Prêt Libre PEL Autre prêt socia Prêt 1%
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -753,10 +736,9 @@ Ensemble Neuf 19.3% 0.005% 73.3% 0.4% 3.2% 3.9% Ancien avec travaux 8.6% 0.02% 8
 (**) Les pourcentages sont issus du rapport du nombre de plans dans l'ensemble plans par opération (la somme des poids par opération est égale à 100%)
 
 <!-- p. 17 -->
-<!-- pied-page: 22 -->
 
 <!-- tableau id=p017-t076 pages=17 -->
-Annexe 12-1 : Répartition géographique des PTZ émis en 2025 par type d'opération (début) (déclarations arrêtées au 31/03/2026)
+- **Titre** : Annexe 12-1 : Répartition géographique des PTZ émis en 2025 par type d'opération (début) (déclarations arrêtées au 31/03/2026)
 
 | dont % effectif Montant prêté % dans % dans dont % effectif dont % effectif Région Département Effectifs Ancien avec (M€) l'ensemble l'ensemble Neuf HLM travaux |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -802,7 +784,6 @@ Annexe 12-1 : Répartition géographique des PTZ émis en 2025 par type d'opéra
 Ensemble des prêts 4 176.8 100% 72 906 100% 62.4% 31.1% 6.5%
 
 <!-- p. 18 -->
-<!-- pied-page: 23 -->
 
 Annexe 12-2 : Répartition géographique des PTZ émis en 2025 par type d'opération (suite) (déclarations arrêtées au 31/03/2026)
 
@@ -825,7 +806,7 @@ Neuf
 HLM
 
 <!-- tableau id=p018-t111 pages=18 -->
-travaux
+- **Titre** : travaux
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -870,10 +851,9 @@ travaux
 Total des prêts 4 176.8 100% 72 156 100% 63.0% 31.4% 6.6%
 
 <!-- p. 19 -->
-<!-- pied-page: 24 -->
 
 <!-- tableau id=p019-t075 pages=19 -->
-Annexe 12-3 : Répartition géographique des PTZ émis en 2025 par type d'opération (fin) (déclarations arrêtées au 31/03/2026)
+- **Titre** : Annexe 12-3 : Répartition géographique des PTZ émis en 2025 par type d'opération (fin) (déclarations arrêtées au 31/03/2026)
 
 | dont % effectif Montant prêté % dans % dans dont % effectif dont % effectif Région Département Effectifs Ancien avec (M€) l'ensemble l'ensemble Neuf HLM travaux |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,7 +906,7 @@ Total des prêts 4 176.8 100% 72 906 100% 62.4% 31.1% 6.5%
 <!-- p. 20 -->
 
 <!-- tableau id=p020-t084 pages=20 -->
-Annexe 13 : PTZ émis en 2025, finançant un logement (déclarations arrêtées au 31/03/2026)
+- **Titre** : Annexe 13 : PTZ émis en 2025, finançant un logement (déclarations arrêtées au 31/03/2026)
 
 | Analyse par tranches du barême PTZ | Montant Montant Quotité Effectifs % moyen moyen PTZ moyenne d'opération | Montant Montant Quotité Effectifs % moyen moyen PTZ moyenne d'opération | Montant Montant Quotité Effectifs % moyen moyen PTZ moyenne d'opération | Montant Montant Quotité Effectifs % moyen moyen PTZ moyenne d'opération |
 | --- | --- | --- | --- | --- |
@@ -945,7 +925,7 @@ Quotité moyenne
 moyen d'opération
 
 <!-- tableau id=p020-t252 pages=20 -->
-prêt à 0%
+- **Titre** : prêt à 0%
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -982,14 +962,11 @@ prêt à 0%
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- pied-page: 27 -->
 
 Annexe 14 (DROM) : Principales caractéristiques des PTZ émis dans les DROM (déclarations arrêtées au 31 mars de l'année N+1)
 
-# Répartition des émissions de PTZ DROM par département
-
 <!-- tableau id=p021-t119 pages=21 -->
-Répartition des émissions de PTZ DROM par département
+- **Titre** : Répartition des émissions de PTZ DROM par département
 
 |  | Effectifs | 2024 | Part du neuf | Part de l'ancien | Effectifs | 2025 | Part du neuf | Part de l'ancien |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,10 +978,8 @@ Répartition des émissions de PTZ DROM par département
 | Ensemble DROM | 281 | 100% | 84% | 16% | 750 | 100% | 93% | 7% |
 <!-- /tableau -->
 
-# Coût moyen d'opération et montant moyen du PTZ DROM par type d'opération
-
 <!-- tableau id=p021-t308 pages=21 -->
-Coût moyen d'opération et montant moyen du PTZ DROM par type d'opération
+- **Titre** : Coût moyen d'opération et montant moyen du PTZ DROM par type d'opération
 
 | ( en euros) | Opération | 2024 › Quotité du PTZ | PTZ | Opération | 2025 › Quotité du PTZ | PTZ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1018,7 +993,7 @@ Coût moyen d'opération et montant moyen du PTZ DROM par type d'opération
 # Surface moyenne et nombre de pièces moyen par type d'opération
 
 <!-- tableau id=p021-t505 pages=21 -->
-2024 2025
+- **Titre** : 2024 2025
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1033,7 +1008,7 @@ Individuel Neuf Collectif Neuf Individuel Ancien Collectif Ancien
 # Répartition des ménages bénéficiaires de PTZ DROM par tranche du barème PTZ
 
 <!-- tableau id=p021-t656 pages=21 -->
-2024 2025
+- **Titre** : 2024 2025
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1047,7 +1022,6 @@ Tranche 1 Tranche 2 Tranche 3 Tranche 4
 
 <!-- p. 22 -->
 <!-- entete-page: Annexe 15 (DROM) : Répartition des ménages bénéficiaires de PTZ DROM selon l'âge de l'emprunteur -->
-<!-- pied-page: 28 -->
 
 <!-- tableau id=p022-t073 pages=22 -->
 | âge <=25 25< âge <=35 35< âge <=45 45< âge <=65 65< âge | 2024 › 4 1.4% 93 33.1% 118 42.0% 64 22.8% 2 0.7% | 2025 › 36 4.8% 326 43.5% 275 36.7% 109 14.5% 4 0.5% |
@@ -1056,7 +1030,7 @@ Tranche 1 Tranche 2 Tranche 3 Tranche 4
 <!-- /tableau -->
 
 <!-- tableau id=p022-t186 pages=22 -->
-Répartition des bénéficiaires de PTZ DROM selon le nombre de personnes dans le ménage
+- **Titre** : Répartition des bénéficiaires de PTZ DROM selon le nombre de personnes dans le ménage
 
 | 1 ou 2 personnes 3 personnes et plus | 2024 › 142 50.5% 139 49.5% | 2025 › 367 48.9% 383 51.1% |
 | --- | --- | --- |
@@ -1064,7 +1038,7 @@ Répartition des bénéficiaires de PTZ DROM selon le nombre de personnes dans l
 <!-- /tableau -->
 
 <!-- tableau id=p022-t269 pages=22 -->
-Répartition des ménages bénéficiaires de PTZ DROM selon la CSP de l'emprunteur
+- **Titre** : Répartition des ménages bénéficiaires de PTZ DROM selon la CSP de l'emprunteur
 
 | Agriculteurs Artisans, commerçants Cadres Prof. Intermédiaires Employés Ouvriers Retraités Inactifs | 2024 › 2 0.7% 8 2.8% 43 15.3% 66 23.5% 133 47.3% 21 7.5% 5 1.8% 3 1.1% | 2025 › 7 0.9% 27 3.6% 108 14.4% 199 26.5% 359 47.9% 41 5.5% 7 0.9% 2 0.3% |
 | --- | --- | --- |
@@ -1072,7 +1046,7 @@ Répartition des ménages bénéficiaires de PTZ DROM selon la CSP de l'emprunte
 <!-- /tableau -->
 
 <!-- tableau id=p022-t413 pages=22 -->
-Répartition des ménages bénéficiaires de PTZ DROM selon la situation matrimoniale de l'emprunteur
+- **Titre** : Répartition des ménages bénéficiaires de PTZ DROM selon la situation matrimoniale de l'emprunteur
 
 | Marié Veuf Divorcé ou séparé ou veuf Célibataire Vivant maritalement | 2024 › 57 20.3% 0 0.0% 25 8.9% 148 52.7% 51 18.1% | 2025 › 168 22.4% 3 0.4% 42 5.6% 336 44.8% 201 26.8% |
 | --- | --- | --- |
@@ -1080,7 +1054,7 @@ Répartition des ménages bénéficiaires de PTZ DROM selon la situation matrimo
 <!-- /tableau -->
 
 <!-- tableau id=p022-t527 pages=22 -->
-Répartition des ménages bénéficiaires de PTZ DROM selon le précédent statut d'occupation
+- **Titre** : Répartition des ménages bénéficiaires de PTZ DROM selon le précédent statut d'occupation
 
 | Locataire HLM Autre locataire Vit chez ses parents Autres statuts | 2024 › 46 16.4% 154 54.8% 81 28.8% 0 0.0% | 2025 › 65 8.7% 390 52.0% 290 38.7% 5 0.7% |
 | --- | --- | --- |

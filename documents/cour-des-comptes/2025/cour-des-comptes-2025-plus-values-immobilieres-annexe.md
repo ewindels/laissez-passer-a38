@@ -48,7 +48,6 @@ errata: []
 ## Novembre 2025
 
 <!-- p. 4 -->
-<!-- pied-page: L'imposition des plus-values immobilières des particuliers - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -57,7 +56,6 @@ PROCÉDURES ET MÉTHODES .......................................................
 ANALYSE DES DONNÉES DU CONSEIL SUPÉRIEUR DES NOTAIRES (CSN) SUR LES MUTATIONS IMMOBILIÈRES ......................................................................................................................... 7
 
 <!-- p. 6 -->
-<!-- pied-page: L'imposition des plus-values immobilières des particuliers - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédures et méthodes
 
@@ -79,7 +77,6 @@ La Cour des comptes a été saisie par la commission des finances de l’Assembl
 
 <!-- p. 7 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: L'imposition des plus-values immobilières des particuliers - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le lancement des travaux de la Cour a été notifié aux administrations et organismes publics
 
@@ -100,7 +97,6 @@ Le comité du rapport public et des programmes de la Cour des comptes, composé 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 8 -->
-<!-- pied-page: L'imposition des plus-values immobilières des particuliers - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Analyse des données du Conseil supérieur des notaires (CSN) sur les mutations immobilières
 

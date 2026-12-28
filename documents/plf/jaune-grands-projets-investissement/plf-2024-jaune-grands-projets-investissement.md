@@ -31,7 +31,6 @@ errata: []
 # 2024
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Table des matières
 
@@ -74,12 +73,10 @@ a. Horizon de réalisation b. Mode de financement c. La mise en œuvre d’éval
 ### Annexe - Fiche projet d’investissement
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 # INTRODUCTION GÉNÉRALE
 
 <!-- p. 5 -->
-<!-- pied-page: 2 Insee, 2023, Comptes des administrations publiques 5 -->
 
 #### Contexte
 
@@ -106,7 +103,6 @@ Ministre destiné à assurer la cohérence et le suivi de la politique d’inves
 [^1]: 1 L’investissement public efficace entre niveaux de gouvernement : principes pour l’action, OCDE, 2014
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Cet inventaire, réalisé annuellement, offre à l’Etat et au Parlement une cartographie des projets d’investissement public à l’étude. Associée aux évaluations qui sont engagées, cette synthèse permet aux ministères de renforcer le pilotage des investissements relevant de leur domaine. Cet état des lieux, renforcé par la diffusion progressive de pratiques homogènes d’évaluation ex ante dont certaines progressent à l’occasion des contre-expertises, constitue un outil pertinent pour assurer la cohérence de la politique d’investissement de l’État et des établissements. A travers la réunion de ces trois instruments dans une même structure, le Secrétariat Général pour l’Investissement incarne l’existence d’un modèle de régulation de l’investissement public « intégré ».
 
@@ -129,14 +125,12 @@ Cette annexe comprend trois parties :
 [^3]: 3 L’article 17 de la loi n°2012-1558 du 31 décembre 2012 de la programmation des finances publiques pour les années 2012 à 2017 dispose : « Les projets d’investissements civils financés par l’Etat, ses établissements publics, les établissements publics de santé ou les structures de coopération sanitaire font l’objet d’une évaluation socioéconomique préalable. Lorsque le montant total du projet et la part de financement apportée par ces personnes excédent des seuils fixés par décret, cette évaluation est soumise à une contre-expertise indépendante préalable. Le Gouvernement transmet au Parlement les évaluations et les contre-expertises mentionnées au premier alinéa. Les conditions d’application du présent article sont prévues par décret. ».
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 # PREMIERE PARTIE :
 
 # Les investissements financés par l’Etat, ses établissements publics, les établissements publics de santé, et les structures de coopération sanitaires
 
 <!-- p. 9 -->
-<!-- pied-page: 5 Eurostat, 2023 9 -->
 
 ### I-Un niveau d’investissement public stable
 
@@ -181,7 +175,6 @@ L’investissement public s’est maintenu en France, y compris après la crise 
 [^4]: 4 INSEE, Comptes des administrations publiques 2022
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 ##### Figure 2 - Evolution de la part d'investissement public dans le PIB depuis 2010
 
@@ -236,7 +229,6 @@ INSEE - part de la dépense publique
 Fonctionnement Défense et sécurité Investissement Prestations sociales Education
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 L’ensemble de ces chiffres est issu des données de la comptabilité nationale et n’inclut donc que les investissements des administrations publiques (APU) au sens strict. Les investissements des entreprises du secteur public, tels que ceux d’EDF, ne sont pas inclus.
 
@@ -271,7 +263,6 @@ Les collectivités locales françaises investissent essentiellement dans le doma
 Les dépenses d’investissement se singularisent également par leur cofinancement fréquemment partagé dans une logique partenariale avec d’autres acteurs. Comme l’inventaire en partie 2 de ce rapport le met en évidence, rares sont les grands projets publics financés intégralement par l’État, un opérateur ou une collectivité territoriale.
 
 <!-- p. 12 -->
-<!-- pied-page: 2022 12 -->
 
 De nombreux projets d’investissement public bénéficient, en outre, de financements européens (financements de l’Union européenne ou de la Banque européenne d’investissement, notamment).
 
@@ -298,7 +289,6 @@ Selon le cadre décrit par la Commission européenne, le processus d’un invest
 [^6]: 6 New Evidence on the Quality of Public Investment Management in the EU, Cristiana Belu Manescu, décembre
 
 <!-- p. 13 -->
-<!-- pied-page: 8 Décret n° 2012-1246 du 7 novembre 2012 13 -->
 
 intérêt pour garantir la cohérence entre les approches sectorielles, et assurer la liaison fluide entre la planification stratégique et la planification opérationnelle des investissements.
 
@@ -323,7 +313,6 @@ Un suivi approfondi de la mise en œuvre des projets permet de détecter d’év
 7Article 34 de la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019, repris dans l’ordonnance n°2015-899 du 23 juillet 2015 relative aux marchés publics de suivi dès lors que les projets sortent du périmètre de l’inventaire une fois les travaux lancés. L’inventaire actuel offre donc plutôt une cartographie annuelle des flux des projets en préparation par ministère.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 6) Evaluation ex post et registre : Une fois le projet terminé, il est de bonne pratique de rédiger un rapport sur la conduite opérationnelle du projet (durée, respect du budget, gouvernance adaptée). La Commission européenne préconise la généralisation d’une évaluation ex post à l’ensemble des projets terminés. Cette évaluation doit rendre compte de la performance stratégique réelle observée du projet par rapport aux hypothèses initiales. En France Les évaluations ex post ne sont obligatoires que pour les investissements dans les transports supérieurs à 80 millions d’euros, et s’appliquent également pour tous les investissements des programmes d’investissement d’avenir (PIA). La Commission européenne encourage enfin la pratique tenue d’un registre global, qui agrégerait l’intégralité des actifs publics. Ces actifs seraient inscrits dans ce registre une fois les projets terminés. Cet outil permet de fournir une vision plus complète des actifs existants. L’Allemagne, l’Italie ou encore le Danemark ont mis en place de tels registres pour quelques secteurs clés (énergies, transports) et sont utilisés comme supports de décisions stratégiques.
 
@@ -344,19 +333,16 @@ Enfin, les investissements d’avenir sont pilotés dans le cadre d’une gouver
 Ces opérateurs procèdent par appels à projets, sur la base de conventions signées avec l’État, et les décisions sont proposées par des jurys d’experts, souvent internationaux.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Il s’agit d’une professionnalisation de la décision d’investissement, prise de façon pleinement indépendante sur la base d’un cahier des charges précis. La pertinence des investissements est également sous-tendue par l’obligation d’un co-financement systématique avec des partenaires, privés ou publics.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 # DEUXIEME PARTIE :
 
 # Inventaire des projets d’investissement public à l’étude
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ### Les principaux éléments de l’inventaire 2023
 
@@ -423,7 +409,6 @@ L’inventaire 2023 contient 544 projets à l’étude pour un coût global atte
 Le coût moyen des projets recensés s’élève cette année à 336 millions d’euros, en hausse par rapport à 2022 (291 millions d’euros). Ce chiffre est affecté par quelques projets atypiques qui augmentent la moyenne, comme Arcelor Mittal (29 milliards d’euros) ou les projets de nouvelles lignes à grandes vitesses (10 milliards d’euros en moyenne).
 
 <!-- p. 18 -->
-<!-- pied-page: dépenses finales 18 -->
 
 #### Figure 5b – Montant des projets recensés dans l’inventaire depuis 20149
 
@@ -480,12 +465,11 @@ Notons néanmoins que de plus en plus de ministères prennent part à l’exerci
 [^9]: 9 S’agissant des projets à l’étude, les montants envisagés sont parfois très préliminaires et ne correspondent pas toujours aux
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 #### Tableau 1 – Nombre de projets d’investissement par ministère depuis 2018
 
 <!-- tableau id=p019-t118 pages=19 -->
-Inventaire 2023 du SGPI
+- **Titre** : Inventaire 2023 du SGPI
 
 | Ministère pilote | Nombre de fiches de l’inventaire › 2018 | Nombre de fiches de l’inventaire › 2019 | Nombre de fiches de l’inventaire › 2020 | Nombre de fiches de l’inventaire › 2021 | Nombre de fiches de l’inventaire › 2022 | Nombre de fiches de l’inventaire › 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -508,7 +492,6 @@ Inventaire 2023 du SGPI
 La répartition des projets, en stock et en montant, est également inégale. Certaines régions captent beaucoup plus de financement que d’autre, c’est le cas de l’Île-de-France, d’Auvergne-Rhône-Alpes et des Hauts de France (figure 6). Ces régions sont néanmoins les plus dynamiques du territoire français et sont porteuses de projets de grande envergure. Ce propos doit être nuancé par les 40 milliards d’euros qui sont alloués à des projets portant sur l’ensemble du territoire métropolitain.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 #### Figure 6 – Répartition des montants des projets par région (en millions d’euros)
 
@@ -523,7 +506,6 @@ Les projets d’investissements en Outre-Mer présentent une légère progressio
 2023 contre 3,8 Mds€ en 2022).
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 ### Figure 7 – Répartition du nombre de projet par région Inventaire 2023 du SGPI
 
@@ -548,7 +530,6 @@ Pour rappel, la France s’est fixée des objectifs ambitieux en matière de tra
 55 % des émissions de gaz à effet de serre d’ici 2030. La France a mis en place dès 2000 des politiques climatiques pour réduire ses émissions avec le Plan national de lutte contre le changement climatique puis à travers les Plans climat successifs.
 
 <!-- p. 22 -->
-<!-- pied-page: 11 Les incidences économiques de l’action pour le climat, J. Ferry et S. Mahfouz, mai 2023 22 -->
 
 Suite au débat national sur la transition énergétique mené en 2013 et à l’adoption de la loi de transition énergétique pour la croissance verte en 2015, une première Stratégie Nationale Bas Carbone a été publiée. Cette dernière visait la division par 4 des émissions de gaz à effet de serre de la France en 2050 par rapport à 1990. Elle constituait la première feuille de route pour la réduction des émissions de GES et fixait les premiers budgets carbones jusqu’en 2028 pour atteindre ses objectifs.
 
@@ -587,7 +568,6 @@ Soutenu dans le cadre de France 2030, le projet d’Arcelor Mittal vise une réd
 [^10]: 10 Rapport « Stratégie Nationale Bas Carbone : la transition écologique et solidaire vers la neutralité carbone », mars 2020
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Au-delà des problématiques industrielles, l’ADEME soutient des projets de transition énergétique par le biais de son Fonds Chaleur. Ce fonds s’inscrit dans la politique de massification des énergies renouvelables et de modernisation des réseaux de chaleurs urbains. L’État a confié à l’ADEME, depuis
 
@@ -620,7 +600,6 @@ En septembre 2021, le gouvernement a publié le décret tertiaire, également co
 #### La mise en œuvre du décret est particulièrement visible dans les projets portés par le ministère de l’Economie, des Finances, de la Souveraineté Industrielle et Numérique à travers le programme de rénovation thermique et énergétique de nombreux établissements sous tutelle du ministère de la DIE (Direction de l’Immobilier de l’Etat), comme par exemple le tribunal judiciaire de Nanterre pour un montant de 29 millions d’euros.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Les projets d’investissements dans l’inventaire du Ministère de la Culture : Le Ministère de la Culture présente un inventaire 2023 à l’image de l’exception culturelle française. Avec 14 projets représentant plus de deux milliards d’euros, le Ministère de la Culture assume son ambition de soutien, d’entretien et d’innovation dans la culture. La stratégie actuelle du Ministère s’articule autour de trois axes : rénovation, conservation et construction. Ces trois doctrines sont toutes complétées par une volonté d’action dans la transition écologique et énergétique. L’inventaire 2023 est tout d’abord marqué par la nécessité de rénovation de certains lieux culturels. C’est le cas de nombreux sites parisiens construits dans les années 1970, qui font face aujourd’hui à une vétusté certaine. Le projet de rénovation du Centre Pompidou, dont les travaux devraient commencer en 2025, est un projet colossal scindé en trois projets qui avoisinent les 500 millions d’euros. Ces projets de rénovation, qui concernent également des lieux emblématiques tels la Bibliothèque François Mitterrand ou la Cité des sciences, sont aujourd’hui inévitables pour assurer la sécurité des visiteurs et la pérennité des collections. Ces projets sont construits sous formes de programme, par schéma directeur. La conservation de monuments historiques participe également grandement à l’inventaire annuel. Les châteaux de Versailles et de Fontainebleau sont sujets à des projets de conservation constante. Le schéma directeur de Versailles a été lancé en 2005, et ressemble aujourd’hui à une multitude de projets. Ces monuments historiques, classés au patrimoine mondial, sont un atout pour l’attractivité de notre territoire, et le Ministère de la Culture a à cœur de diriger leur conservation. Cette conservation doit être constante, d’où des projets d’investissements largement étalés sur la durée. Enfin, la construction de nouveaux espaces culturels répond aux besoins des entités sous la tutelle du Ministère de la Culture. Par exemple, le projet de construction d’une extension de l’Opéra de Bastille pour relocaliser leurs réserves et transformer les ateliers Berthier en Cité du théâtre. De plus, le Ministère de la Culture apporte une attention particulière aux besoins d’espace de formation, notamment dans l’ensemble de ses ENSA, mais également au conservatoire de Lyon.
 
@@ -635,7 +614,6 @@ Le plan d’investissement « France 2030 » (voir encadré ci-dessous) ambition
 Lancé le 12 octobre 2021 et placé sous le pilotage du SGPI, le Plan France 2030 est inédit par son ampleur : 34 milliards d’euros lui sont consacrés, auxquels s’ajoutent 20 milliards d’euros des crédits du quatrième programme d’investissement d’avenir lancé début 2021, soit une enveloppe totale de crédits de 54 Mds€.  Ce plan ambitionne de transformer durablement les secteurs clés de l’économie française par la recherche, l’innovation et l’investissement industriel. Il vise aussi à positionner la France en leader de l’économie de demain, tout en faisant le pari d’investir sur des projets sans impact négatif sur l’environnement.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Pour ce faire, 10 objectifs sociétaux sont fixés. Ils s’articulent autour de trois enjeux majeurs :
 
@@ -666,7 +644,6 @@ Vingt mois après le lancement du plan France 2030, en juin 2023, le Comité de 
 L’ensemble de ces gains aura une incidence très favorable sur les finances publiques et permettra, par la génération de croissance et d’emploi, un autofinancement du plan à moyen terme. D’après le rapport, les 54 Md€ de dépenses seraient entièrement compensées par des gains en recettes publiques d’ici 2027 ou 2028. Deux ans après son lancement, une profonde transformation de filières traditionnelles est engagée (automobile, hydrogène, électronique) et des acteurs nationaux se développent dans des écosystèmes émergents (quantique, spatial, biothérapie et bioproduction par exemple). Le rapport conclut également à l’effet bénéfique de la gouvernance administrative spécifique des programmes d’investissement d’avenir, éprouvée par 10 ans d’expérience, sur la mise en œuvre du plan France 2030 : le Premier ministre est responsable des décisions d’investissement et un service placé auprès de lui est chargé de coordonner les ministères concernés et de piloter les organismes chargés de la gestion quotidienne des investissements. Une telle organisation permet de porter des actions transverses aux politiques publiques sectorielles de la recherche en amont à l’industrialisation en aval sur les objectifs stratégiques et les leviers identifiés. Les membres du comité de surveillance ont souligné que la sanctuarisation des crédits et la souplesse de leur engagement conditionnent la capacité à mener les investissements et à financer les projets les plus efficaces et plaident pour qu’une telle capacité à agir soit préservée, qu’il convient de maintenir dans la durée l’engagement politique et le pilotage interministériel pour maintenir l’élan et le cap donnés en 2021. Le plan France 2030 se démarque enfin par sa démarche territoriale, qui combine l’exigence des investissements et l’attention aux équilibres géographiques.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 #### Le programme NextGen illustre un projet phare de l’ambition de reconquête de la souveraineté électronique de la France grâce à l’innovation soutenue par le plan France 2030. Le projet n’est plus éligible à l’inventaire cette année car il a démarré. Ce projet symbolise la place de la recherche portée par le CEA dans la dynamique d’investissement de l’Etat. Le programme « Next Gen », porté par le CEA Leti, a pour but d’identifier et de mettre au point d’ici la fin de l’année 2026 les modules critiques d’une filière silicium sur isolant totalement déserté (FD-SOI) de génération 10 à 7 nm, permettant de prendre la suite du procédé de fabrication FD-SOI 18 nm développé par STMicroelectronics sur son site de
 
@@ -695,7 +672,6 @@ Ces investissements d’infrastructures numériques posent les fondations du dé
 informatique de dépôt de plainte (SCRIBE) et le ministère des Armées transforme son système d’information RH pour améliorer la cohérence entre tous les corps.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 #### iv) Les investissements publics en faveur de la santé
 
@@ -726,7 +702,6 @@ L’inventaire 2023 permet de faire un point d’avancement sur le plan 15 000 p
 Les infrastructures publiques des trois ministères sus cités sont également concernés par des projets d’investissement, de modernisation et de réhabilitation. C’est par exemple le cas de l’école Polytechnique, sous la tutelle du ministère des armées, ou bien des cités judiciaires pour le ministère de la Justice.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 #### c) Autres caractéristiques des projets d’investissement
 
@@ -755,7 +730,6 @@ ii) Mode de réalisation
 les phases de conception, de réalisation et d’entretien-maintenance de l’infrastructure et définit des objectifs chiffrés de performance, en matières d’incidences financières, sociales ou environnementales.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 Il n’est finalement que très rarement recouru au marché de partenariat, du fait notamment de la nécessité d’une vocation marchande du projet mais aussi d’une procédure administrative particulièrement contraignante.
 
@@ -776,7 +750,7 @@ L’inventaire permet de mettre en lumière la pratique des évaluations par les
 #### Tableau 2 – Nombre de projets à l’étude bénéficiant d’une évaluation socio-économique
 
 <!-- tableau id=p029-t517 pages=29 -->
-Inventaire 2023 du SGPI
+- **Titre** : Inventaire 2023 du SGPI
 
 | Domaine | Nombre d'évaluation socio-économique |
 | --- | --- |
@@ -796,14 +770,12 @@ Ainsi, 54% des projets ont déjà réalisé une évaluation socio-économique (h
 Santé, non applicables aux ESE traditionnelles). 17 évaluations sont également en cours. Rappelons que l’évaluation socio-économique est obligatoire pour l’ensemble des projets d’investissement supérieur à 20 millions d’euros de financement par l’Etat, selon le décret n°2013-1211.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 # TROISIÈME PARTIE
 
 # Les contre-expertises des évaluations socio-économiques des projets
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 #### 1. La mise en œuvre effective de la procédure de contre-expertise depuis 2013
 
@@ -860,7 +832,6 @@ Le secteur hospitalier a généré en 2023 deux contre expertises, dans le prolo
 Le processus de modernisation et de rénovation de l’immobilier de l’Etat est particulièrement présent en 2023 avec quatre projets contre expertisés. Ces éléments concernent des projets de rénovation urbaine important (Ministère sociaux à Malakoff, Campus Lesseps à Versailles ou encore l’Hôtel des Polices de Nice). Ces contre expertises ont permis d’aborder des sujets de transverses important dans la conduite de ces projets : la réhabilitation versus la construction neuve, les enjeux de développements durables et ses réglementations, les nouvelles formes d’organisation du travail, la digitalisation des processus.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 Deux grands projets d’aménagement ont également alimenté les travaux de contre-expertises en 2023 : l’ORCOD-IN de Grigny et le projet de rénovation des écoles de Marseille. Ces deux projets, bien qu’évoluant dans des contextes très différents, ont soulignés les réelles difficultés des porteurs de projet à mener des études socio-économiques prenant en compte l’ensemble des dimensions de ces projets portant des ambitions élevées en en matière de politique publique. Les contre expertises ont certes permis d’établir de nombreuses recommandations visant à améliorer la valeur de ces projets mais un travail méthodologique important reste à conduire.
 
@@ -869,7 +840,7 @@ Le plan « 15 000 places de prison » maintient son effort de déploiement en aj
 #### Tableau 6 - Répartition par domaine des contre-expertises réalisées entre 2013 et 2022
 
 <!-- tableau id=p032-t331 pages=32 -->
-Registre SGPI de suivi des contre-expertises – en milliards d’euros
+- **Titre** : Registre SGPI de suivi des contre-expertises – en milliards d’euros
 
 | Projets Contre- expertisés | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2013-2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -890,7 +861,6 @@ Registre SGPI de suivi des contre-expertises – en milliards d’euros
 .
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 ###### 1.2. Les dossiers de contre-expertise devraient se multiplier dans les années qui viennent
 
@@ -919,7 +889,6 @@ Inventaire 2023 du SGPI
 Les avis rendus par le SGPI, même lorsqu’ils sont favorables, sont le plus souvent assortis de recommandations issues de la contre-expertise. Les rares avis défavorables depuis l’existence de la contre-expertise ont conduit à une refonte des projets et à une nouvelle soumission aux contre-experts. L’ensemble de ce dispositif (obligation d’évaluation préalable, contre-expertise, groupes d’experts) aide le porteur de projet à objectiver ses motivations en l’accompagnant dans un travail d’analyse des coûts et bénéfices, non seulement propres mais intégrant les impacts pour l’ensemble de la collectivité nationale. Dans les faits, les porteurs de projet trouvent par ailleurs dans l’évaluation socio-économique (renforcée le cas échéant par la contre-expertise) des éléments de communication le plus souvent valorisants pour leur investissement. Le travail accompli par le SGPI se situe pour une bonne part en amont, pour aider les différents ministères à clarifier leurs pratiques d’évaluation. Parfois les questions qui se posent sont complexes et nécessitent un véritable travail d’experts. Ce fut le cas les années récentes pour l’immobilier universitaire par exemple, sujet sur lequel une Commission d’experts a été mandatée et a produit un guide permettant aux porteurs de projet dans ce secteur de disposer d’un cadre plus robuste pour conduire leurs évaluations. Les années 2021 et 2022 ont vu la mise en place de groupes de travail consacrés à l’ajustement des taux d’actualisation, aux scénarios ou options de référence, aux effets de santé ou au domaine de l’enseignement supérieur et de la recherche. Plus récemment, un groupe de travail relatif à la valeur du temps a été lancé.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 Un groupe d’experts présidé par M. Roger Guesnerie, professeur au Collège de France, a été installé en 2017 auprès de France Stratégie. Il vise à articuler ensemble les éléments de doctrine issus des travaux en Commission ou réalisés lors de contre-expertises, et en assurer la diffusion au travers d’outils mis à disposition sur le site de France stratégie. Une mission d’audit actuellement menée par l’Inspection Générale des Finances proposera d’ici la fin de l’année 2023, un bilan de ces différentes procédures ainsi que des recommandations à intégrer pour les prochains exercices.
 
@@ -930,12 +899,9 @@ Un groupe d’experts présidé par M. Roger Guesnerie, professeur au Collège d
 ##### Consulter : https://www.gouvernement.fr/l-evaluation-socio-economique-ese
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
-
-##### Tableau 7 - Les contre-expertises organisées par le SGPI 2022 et 2023
 
 <!-- tableau id=p035-t094 pages=35 -->
-Tableau 7 - Les contre-expertises organisées par le SGPI 2022 et 2023
+- **Titre** : Tableau 7 - Les contre-expertises organisées par le SGPI 2022 et 2023
 
 | Date du dossier | Domaine | Dossier adressé au SGPI par: | Région | Coût total (M€) | Financement Etat (M€) | Date avis | Avis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -983,10 +949,8 @@ limites de l’inventaire est le fait de sortir tout projet qui débute. Ainsi, 
 
 <!-- p. 38 -->
 
-## Liste des figures et des tableaux
-
 <!-- tableau id=p038-t083 pages=38 -->
-Liste des figures et des tableaux
+- **Titre** : Liste des figures et des tableaux
 
 |  |
 | --- |
@@ -1011,7 +975,7 @@ Liste des figures et des tableaux
 Revue des projets d'investissements publics à l'étude
 
 <!-- tableau id=p039-t120 pages=39 -->
-Campagne 2023 (fiche disponible sur inventaire.sgpi@pm.gouv.fr)
+- **Titre** : Campagne 2023 (fiche disponible sur inventaire.sgpi@pm.gouv.fr)
 
 |  |
 | --- |

@@ -30,7 +30,6 @@ errata: []
 ##### Mai 2025
 
 <!-- p. 3 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -70,7 +69,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - CHAPITRE III DES IMPACTS LIMITÉS SUR LA RÉUSSITE DES ÉLÈVES — p. 65
@@ -89,7 +87,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -113,7 +110,6 @@ Les ministères de l’éducation nationale, de l’économie et des finances et
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Analyse qualitative dans trois départements
 
@@ -146,7 +142,6 @@ Il a été examiné le 4 mars 2025 par le comité du rapport public et des progr
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 7 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -162,7 +157,6 @@ La présente enquête vise à analyser les effets de la dernière relance de l�
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Réalisé à la demande de la commission des finances du Sénat, ce rapport s’inscrit dans le prolongement de l’évaluation de l’éducation prioritaire conduite par la Cour des comptes en 20186. Cette évaluation, couvrant la période 2006-2016, montrait la faiblesse des résultats de l’éducation prioritaire jusqu’à la refondation. Elle soulignait l’usage mal ciblé des leviers d’action, la difficulté de stabiliser les équipes en REP et REP+ ainsi que le manque d’outils d’évaluation. La Cour recommandait alors de concentrer les moyens sur les premières années de l’enseignement primaire et sur les REP+, d’adapter la gestion des enseignants et de fortifier l’autonomie, la responsabilité et l’évaluation des réseaux.
 
@@ -177,7 +171,6 @@ La dynamique de la refondation de 2015, qui associait l’attribution de nouveau
 [^6]: 6 https://www.ccomptes.fr/fr/publications/leducation-prioritaire
 
 <!-- p. 9 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -199,7 +192,6 @@ Réviser la carte de l’éducation prioritaire est devenu d’autant plus déli
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En effet, la prise en compte des seules caractéristiques du collège pour la labellisation des écoles du même secteur a conduit à laisser de côté environ 500 écoles au public plus fragile que leur collège de secteur, ou au contraire à intégrer à l’éducation prioritaire des écoles qui ne le nécessitaient pas. La carte des REP+, assez stable, recoupe à 93 % celle des quartiers prioritaires de la politique de la ville ou de leur immédiate proximité7, mais celle des REP, plus mouvante et prenant mal en compte la dispersion sociale, apparaît aujourd’hui en décalage avec les réalités territoriales : des écoles et collèges aux indicateurs désormais dégradés figurent en dehors de la carte quand d’autres, situés dans des quartiers gentrifiés, bénéficient de moyens superflus.
 
@@ -216,7 +208,6 @@ L’éducation prioritaire doit aujourd’hui etre inclue dans une logique d’a
 [^7]: 7 En 2024, en métropole, 63 % des collèges REP+ sont dans un QPV, 93 % des collèges REP+ sont en QPV ou à moins de 300 mètres d’un QPV 2024 et 99 % des collèges REP+ sont en QPV ou à moins de 1 000 mètres.
 
 <!-- p. 11 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -238,7 +229,6 @@ Pourtant, la France mène sans discontinuité depuis 1981, sous l’impulsion pr
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’éducation prioritaire vise à « corriger l’inégalité par le renforcement sélectif de l’action éducative dans les zones et les milieux sociaux où le taux d’échec scolaire est le plus élevé » et à « subordonner l’augmentation des moyens à leur rendement escompté en termes de démocratisation de la formation scolaire »10. Pour compenser les difficultés sociales et scolaires sur-représentées dans certaines zones et améliorer les résultats des élèves concernés, le « sur-encadrement » administratif et pédagogique des élèves a été privilégié jusqu’à ce jour. L’ambition initiale était que les établissements de l’éducation prioritaire deviennent un laboratoire d’innovation pédagogique et s’ouvrent sur la cité en renforçant leur collaboration avec les familles, les associations et les collectivités territoriales.
 
@@ -253,7 +243,6 @@ Réalisé à la demande de la commission des finances du Sénat, le présent rap
 [^10]: 10 Circulaire n°81-238 du 1er juillet 1981. 11 Circulaire n°81-536 du 28 décembre 1981. 12 Circulaire n°99-007 du 20 janvier 1999. 13 À la suite notamment du rapport du Secrétariat général pour la modernisation de l’action publique (SGMAP) et du ministère de l’éducation nationale : La refondation de l’éducation prioritaire, mai 2014.
 
 <!-- p. 13 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -268,7 +257,6 @@ Le rapport examine au plan national, la refondation de la politique d’éducati
 [^14]: 14 L'éducation prioritaire ; Le système éducatif dans les académies ultramarines ; La scolarisation des élèves allophones ; L'inclusion scolaire des élèves en situation de handicap.
 
 <!-- p. 15 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -288,7 +276,6 @@ Dans la période récente, l’éducation prioritaire a fait l’objet de plusie
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Les limites déjà constatées d’une politique, ayant conduit à sa refondation
 
@@ -303,7 +290,6 @@ Six orientations étaient alors retenues par la Cour en 2018 : d’abord, fortif
 [^17]: 17 Référé La politique d'éducation prioritaire : suites (ccomptes.fr), décembre 2004. 18 Le rapport public annuel 2006 | Cour des comptes (ccomptes.fr). 19 CNESCO, Rapport Inégalités sociales et migratoires. Comment l’école amplifie-t-elle les inégalités ? septembre 2016 : Inégalités sociales et migratoires à l'école - Cnesco. 20 L'éducation prioritaire | Cour des comptes (ccomptes.fr)
 
 <!-- p. 17 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -327,7 +313,6 @@ Depuis 2017, le programme budgétaire de la mission interministérielle Enseigne
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - Une amélioration de la rémunération et des conditions d’exercice en REP+
 
@@ -342,7 +327,6 @@ D’autres mesures favorables sont désormais associées à l’exercice profess
 [^24]: 24 Suite à la décision du Conseil d’État du 12 avril 2022 : Décision n° 452547 - Conseil d’État (conseil-etat.fr). 25 L’article 8 du décret n° 2014-940 précise les dispositions des obligations réglementaires de service (ORS) des enseignants du second degré exerçant dans les établissements les plus difficiles relevant de l'éducation prioritaire (REP+). L’heure de cours est affectée d’un coefficient de pondération de 1,1. Sur un service de 18 heures hebdomadaires, l’enseignant effectue 16,36 heures face à élèves, soit 16 heures et 22 minutes, ce qui représente 1 heure 38 de moins face aux élèves. 26 Bonifications pour les mutations interdépartementales (ou permutations) dans le premier degré : 90 points après 5 années dans des écoles ou établissements classés exclusivement REP+ ou politique de la ville ; 45 points après 5 années dans des écoles ou établissement classés REP ou REP+. Bonifications de barème pour les mutations interacadémiques dans le second degré : 400 points après 5 années d’exercice en REP+ ou politique de la ville ; 200 points après 5 années d’exercice en REP.
 
 <!-- p. 19 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -364,7 +348,6 @@ En complément de ces mesures, les dix dernières années ont été marquées pa
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’élargissement des « cordées de la réussite » et des « internats d’excellence »
 
@@ -381,7 +364,6 @@ L’histoire de l’éducation prioritaire témoigne d’un portage politique à
 L’éducation prioritaire mobilise des outils spécifiques qui génèrent une augmentation significative des coûts depuis la refondation de 2015. La Cour des comptes estimait en 2018, sur la base des données de 2016, le coût spécifique de l’éducation prioritaire à 1,4 Md€, dont
 
 <!-- p. 21 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -409,7 +391,6 @@ En 2015-2016, les indemnités spécifiques versées aux réseaux de l’éducati
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette progression s’explique par l’extension et la revalorisation de l’indemnité REP+. Le nombre de bénéficiaires a été multiplié par 2,7 entre 2015 et 2023. Les revalorisations des taux intervenues en septembre 2018, 2019 et 2021 et la création de parts modulables en juillet 2021 expliquent une augmentation de la dépense plus dynamique que l’évolution des effectifs éligibles. En 2023, le montant total des primes versées aux personnels affectés ou exerçant dans les réseaux d’éducation prioritaire renforcés s’élève à 291 M€ pour 49 000 ETP concernés, dont 45 000 enseignants.
 
@@ -430,7 +411,6 @@ Le fait que l’offre éducative spécialisée soit davantage représentée en �
 [^27]: 27 Notes d’exécution budgétaire de la mission interministérielle enseignement scolaire, 2017-2023
 
 <!-- p. 23 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -456,7 +436,6 @@ Aux dépenses de l’État s’ajoutent celles des collectivités territoriales,
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La refondation de 2015 s’était caractérisée par une démarche participative, par un cadrage national fort et par l’implication de tous les niveaux hiérarchiques. En 2024 le pilotage national se concentre essentiellement sur l’allocation et la gestion des moyens (financiers, ressources humaines, formation), puis sur l’animation de réseaux. Les dimensions stratégique, pédagogique et évaluative, visant à mesurer l’efficacité, l’efficience de la politique d’éducation prioritaire et son articulation avec le reste du système éducatif, sont réduites.
 
@@ -475,7 +454,6 @@ La refonte de la carte de l’éducation prioritaire s’est avérée délicate.
 [^29]: 29 Bernard Lejeune, « La refondation de l’éducation prioritaire : orientations et révision de la carte, Administration & Éducation n°164, avril 2019.
 
 <!-- p. 25 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -493,7 +471,6 @@ Les effectifs de l’éducation prioritaire sont répartis sur le territoire mé
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 1 : part de collégiens et nombre de collèges du secteur public en REP+, en 2022
 
@@ -506,7 +483,6 @@ Champ : France, public Source : DEPP, Système d'information scolarité, L’ét
 De l’avis-même de ses concepteurs et de ses refondateurs, la politique d’éducation prioritaire ne peut être efficace dans la durée que si sa carte est régulièrement revue pour qu’elle reflète la réalité de la difficulté sociale et scolaire. En 2015, il était prévu d’actualiser la carte tous les quatre ans, ce qui n’a pas été le cas. Pourtant, le contexte est celui d’un accroissement des inégalités socio-économique et territoriales et de la ségrégation spatiale.
 
 <!-- p. 27 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -526,7 +502,6 @@ Par ailleurs, entre 2004 et 2019, la ségrégation spatiale, c’est-à-dire la 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 2 : degré de ségrégation spatiale des 53 plus grandes villes françaises
 
@@ -539,7 +514,6 @@ Au vu de ces évolutions, appliquer des critères équivalents à ceux de 2014 c
 [^38]: 38 Mixité sociale des collèges : Angers à l’heure de l’évitement généralisé (lemonde.fr) 39 Voir : DEPP, Marine Guillerm, Olivier Monso, « Évolution de la mixité sociale des collèges », Note d'Information n° 2226, 2022. Voir aussi les travaux de l’économiste Nina Guyon : lorsque l’écart d’IPS moyen entre les collèges publics et privés sous contrat est de 10 points nationalement (101 versus 111), il est de 28 points à Marseille et de 30 points en Île-de-France.
 
 <!-- p. 29 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -563,7 +537,6 @@ La mixité sociale est mentionnée une seconde fois dans le code de l’éducati
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le programme mixité dans le département de la Haute-Garonne
 
@@ -578,7 +551,6 @@ Ces exemples témoignent du levier que constituent les aménagements de « carte
 [^43]: 43 Voir le bilan de l’expérimentation réalisé en 2021 par l’Institut des politiques publiques, Julien Grenet et Youssef Souid. 44 63 % des élèves de la première promotion du collège Badiou de Toulouse à avoir bénéficié du dispositif de mixité sociale ont obtenu le DNB (contre 50 % auparavant) et un tiers a eu plus de 12 (contre 4,6 % des précédentes promotions de collégiens de Badiou), selon un bilan du dispositif mixité sociale présenté en 2021 par le département. En 2022, 54 % des élèves du programme mixité ont intégré une seconde générale. La mixité sociale dans les collèges | Haute-Garonne 45 Françoise Cartron, rapport d’information n° 617, Réguler la carte scolaire : pour une politique ambitieuse de mixité sociale - Sénat (senat.fr), commission culture, éducation et communication, juin 2012.
 
 <!-- p. 31 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -600,7 +572,6 @@ Malgré ces initiatives intéressantes, la politique de mixité scolaire conduit
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Les contrats locaux d’accompagnement : vers une allocation progressive des moyens
 
@@ -619,7 +590,6 @@ L’idée d’une action spécifique éclot dans les années 2010. À la suite d
 [^48]: 48 https://www.vie-publique.fr/rapport/284400-mise-en-place-des-contrats-locaux-d-accompagnement-cla-note-d-etape 49 https://www.education.gouv.fr/rapport-sur-la-mise-en-oeuvre-des-conventions-ruralite-8954
 
 <!-- p. 33 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -639,7 +609,6 @@ La démarche partenariale, incluant la coordination de l’ensemble des acteurs 
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La création des cités éducatives en 2018, issue du rapport sur le vivre-ensemble remis au Premier ministre par Jean-Louis Borloo en 201853, réactive le principe du partenariat et l’institutionnalise.
 
@@ -654,7 +623,6 @@ Les cités éducatives sont un exemple intéressant d’approche interministéri
 [^53]: 53 https://www.vie-publique.fr/rapport/37321-vivre-ensemble-vivre-en-grand-pour-une-reconciliation-nationale 54 L’évaluation de l’attractivité des quartiers prioritaires de la politique de la ville publiée en 2020 par la Cour des comptes relevait « la faible coordination entre l’Éducation nationale et les autres parties prenantes – collectivités, associations, familles – (qui) ne valorise pas le rôle central de l’éducation dans l’évolution « par le haut » des quartiers ». 55 Voir en particulier : Injep, Tana Stromboni et Sonia Louhab, Rapport d’Évaluation nationale des cités éducatives. Appropriation du programme en matière de continuité éducative, d’orientation-insertion et de place des familles, mars 2024.
 
 <!-- p. 35 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES NATIONALES AYANT CONTRIBUÉ À RIGIDIFIER LA POLITIQUE D’ÉDUCATION PRIORITAIRE
 
@@ -666,7 +634,6 @@ En conclusion, si ces trois nouvelles modalités de pilotage (cités éducatives
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -675,7 +642,6 @@ En conclusion, si ces trois nouvelles modalités de pilotage (cités éducatives
 Néanmoins, la Cour observe que la logique de moyens a été privilégiée, sans que le pilotage national et l’évaluation n’apparaissent à la hauteur des investissements consentis et sans qu’une véritable politique de mixité n’y soit réellement associée. En outre, les mesures successives ont eu pour effet de rigidifier la gestion de l’éducation prioritaire et de rendre délicat tout aménagement de sa carte, alors même qu’une révision de celle-ci est nécessaire, au vu des mutations économiques, sociales et territoriales intervenues en France depuis dix ans.
 
 <!-- p. 37 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -699,7 +665,6 @@ En complément des mesures avantageuses mises en place à l’échelle nationale
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Un pilotage local davantage structuré mais toujours limité dans sa dimension stratégique
 
@@ -718,7 +683,6 @@ Le pilotage stratégique apparait, quant à lui, plus hétérogène. Certaines a
 [^57]: 57 Circulaire n° 2014-077 du 4-6-2014 : refondation de l'éducation prioritaire. 58 Circulaire n° 2017-090 du 3-5-2017 : pilotage de l’éducation prioritaire. 59 Cour des comptes, L’éducation prioritaire, rapport d’évaluation d’une politique publique, octobre 2018.
 
 <!-- p. 39 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -744,7 +708,6 @@ Dans le cadre du mouvement intra-académique, des systèmes de bonification édu
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans l’académie d’Amiens, depuis 2015, seules les affectations dans les établissements situés en éducation prioritaire ou relevant de la politique de la ville sont valorisées. Les candidats intéressés par des postes en REP+ doivent formuler des vœux précis d’établissements et déposer un dossier comprenant notamment un curriculum vitae et une lettre de motivation portant sur le poste sollicité et le projet de l’établissement. Les pièces déposées par le candidat sont transmises ensuite au chef d’établissement concerné ainsi qu’à l’inspecteur pédagogique référent pour avis. Le nombre de points obtenu dépend de la nature de l’avis (très favorable, favorable ou défavorable). Le système de bonification existe également à la sortie, c’est-à-dire lorsque l’enseignant demande à être muté dans un autre établissement.
 
@@ -757,7 +720,6 @@ Dans le premier degré, le nombre de postes à profil fléchés vers l’éducat
 [^61]: 61 Un mouvement spécifique national est également ouvert pour des spécialités du second degré, listées de façon restrictive par un arrêté du ministre (enseignement en sections internationales, artistiques, en classes préparatoires aux grandes écoles, dans certains BTS) : les enseignants sont affectés par la DGRH du ministère après examen par l’inspection générale des dossiers de candidature.
 
 <!-- p. 41 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -777,7 +739,6 @@ Si le poste à profil apparait comme un levier davantage mobilisé par les acad�
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les postes à profil constituent une expérimentation intéressante en tant qu’alternative au mouvement fondé sur le barème de points, système plus rigide et impersonnel. Les spécificités de l’éducation prioritaire (besoins des élèves, priorité donnée à l’innovation pédagogique et au travail collectif) constituent un contexte particulièrement favorable à l’élargissement de ces modalités d’affectation. Comme déjà évoqué lors de précédents rapports de la Cour66, cette liste pourrait être étendue à d’autres postes spécifiques de façon à favoriser le volontariat et à laisser davantage d’autonomie aux académies, en lien avec les chefs d’établissement, pour attirer des profils intéressés par des projets particuliers mis en place localement.
 
@@ -792,7 +753,6 @@ Cependant, ces chiffres sont ceux de l’éducation prioritaire au global, le mi
 [^65]: 65 74 % des collèges REP+ et 71 % des collèges REP ont une ULIS, contre 63 % des collèges hors éducation prioritaire. DEPP, Note sur l’éducation prioritaire, 6 juillet 2022 (mise à jour en avril 2024). 66 Voir les recommandations des rapports de la Cour des comptes : Gérer les enseignants autrement, rapport public thématique, octobre 2017 ; L’éducation prioritaire, rapport d’évaluation d’une politique publique, octobre 2018. 67 DEPP, Alexia Stefanou, Synthèse n°6, juillet 2022, mise à jour avril 2024 : L'éducation prioritaire | Ministère de l'Education Nationale et de la Jeunesse.
 
 <!-- p. 43 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -814,7 +774,6 @@ Source : Cour des comptes, à partir des données fournies par la DSDEN 93
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 4 : évolution de l’ancienneté moyenne des enseignants du premier degré, Seine-Saint-Denis, 2017-2023 (en année)
 
@@ -827,7 +786,6 @@ Au final, il apparaît donc que les équipes enseignantes du premier degré exer
 Au collège, la part des enseignants avec une ancienneté d'affectation dans l’établissement inférieure à deux ans recule également. C'est en REP+ qu'elle est la moins importante (30 % environ) et qu'elle a le plus reculé entre 2017 et 2023 (- 15 points contre - 8 points en REP ou - 2 points hors éducation prioritaire) (cf. graphique n° 5).
 
 <!-- p. 45 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -849,7 +807,6 @@ Au global, le profil des équipes enseignantes en éducation prioritaire dans l�
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 6 : évolution de la part des établissements du second degré classés en éducation prioritaire et placés en premier vœu, Académie de Montpellier, 2015 – 2019 (en %)
 
@@ -862,7 +819,6 @@ Des effets sont également constatés sur les personnels non-enseignants, comme 
 [^69]: 69 Insee Analyses n° 87, L’impact du doublement de l’indemnité REP+ sur les vœux de mobilité des enseignants, août 2023. 70 Décret n° 2022-1534 du 8 décembre 2022 modifiant le décret n° 2015-1087 du 28 août 2015 portant régime indemnitaire spécifique en faveur des personnels exerçant dans les écoles ou établissements relevant des programmes « Réseau d'éducation prioritaire renforcé » et « Réseau d'éducation prioritaire ».
 
 <!-- p. 47 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -886,7 +842,6 @@ Des systèmes de bonification pour zone difficile sont mis en place72, et peuven
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Compte tenu des difficultés répertoriées à l’échelon local, une stratégie nationale s’avère nécessaire afin, notamment, de disposer d’une vision consolidée de cette problématique et renforcer l’identification précise des postes ou établissements non attractifs.
 
@@ -907,7 +862,6 @@ Conçu au départ comme un document « vivant et évolutif », le référentiel 
 [^73]: 73 education.gouv.fr/l-education-prioritaire 74 Référentiel de l’éducation prioritaire
 
 <!-- p. 49 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -935,7 +889,6 @@ Afin de permettre la tenue de ces formations, des brigades départementales de r
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Un effet mobilisateur à géométrie variable
 
@@ -954,7 +907,6 @@ L’éducation prioritaire apparait également comme un terrain facilitateur pou
 [^75]: 75 Talis (Teaching and learning international survey) est une enquête internationale permettant de comparer dans le temps et dans l’espace les systèmes éducatifs des pays participants en donnant la parole aux enseignants, chefs d'établissement et directeurs d’école. Lancée en 2008 par l’OCDE, elle est mise en œuvre en France depuis 2013 par la Direction de l’évaluation, de la prospective et de la performance (DEPP).
 
 <!-- p. 51 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -992,7 +944,6 @@ Les thématiques de ces projets portent essentiellement sur :
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le maximum est atteint en 2016-2017 avec 1 268 modules mis en œuvre. Le nombre de stagiaires formés marque également une courbe similaire, avec une nette augmentation des effectifs sur la période 2015-2019 puis un ralentissement ensuite, notamment dans le premier degré (cf. graphique n° 8).
 
@@ -1007,7 +958,6 @@ Cet essoufflement de la dynamique de formation est également ressorti des entre
 Si un programme de formation soutenu est nécessaire pour les nouveaux arrivants, le temps consacré apparait parfois trop important aux enseignants expérimentés travaillant depuis plusieurs années en éducation prioritaire. En outre, aux dires de nombreux cadres, une attention constante doit être portée aux équipes afin d’encourager l’innovation pédagogique et les pratiques collaboratives. Quand les mesures d’accompagnement diminuent, le mouvement ralentit.
 
 <!-- p. 53 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -1035,7 +985,6 @@ Dans le second degré, de nombreux chefs d’établissement expriment leurs diff
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans certains cas, cette mesure d’aménagement du service peut être perçue comme une compensation des conditions particulières d’exercice, au même titre que l’indemnité versée aux personnels exerçant en éducation prioritaire.
 
@@ -1058,7 +1007,6 @@ Tout d’abord, le rôle de l’équipe de pilotage du réseau apparait détermi
 De plus, les écarts de fonctionnement et de culture professionnelle du premier degré et du second degré complexifient le pilotage des projets tant au niveau du montage que de la mise en
 
 <!-- p. 55 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -1082,7 +1030,6 @@ Depuis 2019, une typologie des communes a été établie par la DEPP77 pour déc
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des disparités territoriales existent également en matière de performances scolaires et d’orientation des élèves. Un article publié en juin 2021 dans la revue Éducation et Formation79 met ainsi à jour que les différences de performances scolaires entre types de communes sont peu marquées, sans être négligeables.
 
@@ -1097,7 +1044,6 @@ Source : DEPP
 [^79]: 79 Fabrice Murat, « Les performances scolaires et l’orientation en fin de troisième selon le type de commune », Education et Formations n°102, juin 2021.
 
 <!-- p. 57 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -1119,7 +1065,6 @@ Cette modalité de labellisation a entrainé des situations d’écoles dites «
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 A l’inverse, ce système de rattachement a également pu créer des situations d’écoles « embarquées », c’est-à-dire classées en éducation prioritaire alors que les élèves scolarisés sont issus d’un milieu socio-économique davantage favorisé, comme le montre une note de France stratégie publiée en avril 201980.
 
@@ -1128,7 +1073,6 @@ En s’appuyant sur un travail mené à partir des données de la statistique pu
 [^80]: 80 France stratégie, Ecoles primaires : mieux adapter les moyens aux territoires, note d’analyse n°76, avril 2019. 81 Il est précisé que « bien qu’imparfaite, les IRIS ne coïncident pas totalement avec le zonage de la carte scolaire, cette mesure constitue l’approximation la plus fiable et la plus universelle de la situation sociale des élèves d’un territoire donné. Il ne saurait toutefois être question d’en faire la variable unique devant guider les politiques scolaires au primaire ».
 
 <!-- p. 59 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -1148,7 +1092,6 @@ Il apparait alors nécessaire de repenser les modes de récolte des informations
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’indice de position sociale (IPS)
 
@@ -1171,7 +1114,6 @@ Cet indicateur devra répondre à un objectif de meilleure lisibilité pour l’
 [^83]: 83 Source : data.gouv
 
 <!-- p. 61 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -1201,7 +1143,6 @@ Le département de la Somme avait mis en place un système de classement des col
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 In fine, c’est bien aux académies que revient cette tâche de répartition des moyens, sans qu’aucune obligation de mise en œuvre n’existe. Ce modèle n’est pas systématiquement déployé localement et reste optionnel. Le contexte territorial, l’enchainement rapide de reformes, et les fluctuations de moyens disponibles à l’échelle académique, peuvent ainsi constituer des freins.
 
@@ -1218,7 +1159,6 @@ En complément des dispositifs nationaux, des stratégies locales ont également
 Au regard des constats et carences pointés, il apparait nécessaire de refondre la logique d’action de la politique d’éducation prioritaire, et ce à plusieurs niveaux. Comme déjà recommandé par la Cour en 2018, cette réforme nécessiterait de réviser les mécanismes d’allocation des ressources.
 
 <!-- p. 63 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE MISE EN ŒUVRE LOCALE QUI PEINE À RÉPONDRE À LA DIVERSITÉ DES BESOINS
 
@@ -1244,7 +1184,6 @@ Ce système renouvelé pourrait reposer sur un principe de répartition des éta
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -1259,7 +1198,6 @@ Une refonte en profondeur de la logique d’action s’impose, au service de l�
 Rigide par nature, créatrice d’effets de seuil et d’évitement, la labellisation pourrait se limiter aux établissements les plus en difficulté, les REP+, les besoins des autres établissements pouvant être couverts par un système de répartition plus souple et graduel. Comme déjà recommandé par la Cour en 2018, le principe d’une allocation progressive permettrait d’introduire un continuum dans la répartition des moyens et de réduire les effets de seuil des mécanismes actuels.
 
 <!-- p. 65 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1279,7 +1217,6 @@ Il existe une hétérogénéité de situations au sein des réseaux d’éducati
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Un renfort pertinent de la vie scolaire mais un manque pénalisant de personnels médicaux, paramédicaux et d’accompagnement
 
@@ -1296,7 +1233,6 @@ Parallèlement, les abords du collège constituent, également, une zone sensibl
 L’insuffisance des effectifs de personnels médicaux, paramédicaux et d’assistants sociaux ne permet pas de répondre à l’ensemble des besoins spécifiques des élèves de l’éducation prioritaire et d’assurer un suivi fin. La prise en charge des situations les plus complexes est assurée en priorité. Le rôle de ces personnels est pourtant central pour accompagner les élèves et les familles dans leurs démarches, comme les demandes d’aides, l’identification de besoins particuliers et l’adresse à des spécialistes. Les difficultés d’accès à certains professionnels de santé dans le milieu libéral rendent ce rôle d’autant plus essentiel.
 
 <!-- p. 67 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES IMPACTS LIMITÉS SUR LA RÉUSSITE DES ÉLÈVES
 
@@ -1312,10 +1248,8 @@ Le climat scolaire peut être appréhendé par différents moyens, notamment via
 
 À titre d’exemple, en Seine-Saint-Denis, le suivi des « faits établissements » (cf. tableau n° 1) montre l’augmentation croissante de ceux-ci entre 2015 et 2023, avec une proportion plus importante en éducation prioritaire, mais une croissance moindre.
 
-###### Tableau n° 1 : évolution du nombre de faits établissement (Taux pour 1 000 élèves scolarisés)
-
 <!-- tableau id=p067-t530 pages=67 -->
-Tableau n° 1 : évolution du nombre de faits établissement (Taux pour 1 000 élèves scolarisés)
+- **Titre** : Tableau n° 1 : évolution du nombre de faits établissement (Taux pour 1 000 élèves scolarisés)
 
 | EP/HEP | 2015/2016 | 2016/2017 | 2017/2018 | 2018/2019 | 2019/2020 | 2020/2021 | 2021/2022 | 2022/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1323,15 +1257,14 @@ Tableau n° 1 : évolution du nombre de faits établissement (Taux pour 1 000 é
 | REP | 6,12 | 4,74 | 6,92 | 7,33 | 10,76 | 11,55 | 12,12 | 16,73 |
 | REP+ | 6,31 | 3,68 | 3,91 | 6,34 | 10,28 | 9,25 | 12,62 | 15,63 |
 | Total général | 5,01 | 4,19 | 5,99 | 7,56 | 10,26 | 10,57 | 11,87 | 14,67 |
-<!-- /tableau -->
 
-Source : MVS-DSDEN 93
+- **Source** : MVS-DSDEN 93
+<!-- /tableau -->
 
 [^89]: 89 Ce sont des faits qui portent atteinte : – aux valeurs de la République (laïcité, racisme, etc.) ; – aux personnes, enfants comme adultes telles que les violences verbales ou physiques, les violences à caractère sexuel, le harcèlement ou le cyber-harcèlement ; – à la sérénéité, à la sécurité, et au climat scolaire (intrusion, port et/ou usage d’arme, drogue, perturbations, etc.) ; – aux biens (incendie, destructions ou détériorations graves, dégradations, vols, etc.).
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Il est néanmoins apparu au cours de l’instruction que l’étude des « faits établissement » ne parait pas pertinente pour l’analyse de cette problématique. En effet, les établissements, selon les positions et pratiques du chef d’établissement et de la communauté éducative, ne font pas remonter aux niveaux académique et central les mêmes informations sur les évènements survenus au sein de l’établissement. Face à ce qui constitue un de leurs critères d’évaluation, il peut exister, de façon variable selon les chefs d’établissement des stratégies hétérogènes face aux évènements survenus.
 
@@ -1346,7 +1279,6 @@ Néanmoins, selon l’enquête périodique sur l'enseignement, les enseignants e
 Dans le premier degré, les constats sont différents. En éducation prioritaire, les professeurs des écoles sont plus nombreux que leurs collègues du secteur public hors éducation prioritaire à travailler avec les familles en accueillant les parents hors temps de classe. Cependant, à l’instar du second degré, les enseignants exerçant dans des écoles en éducation prioritaire sont également surreprésentés parmi les enseignants décrivant les classes les moins favorables aux apprentissages. D’après les enseignants, la réduction de la taille des classes de CP et CE1 en éducation prioritaire peut également avoir des effets bénéfiques sur le climat en classe qui devient plus propice à l’enseignement et aux apprentissages.
 
 <!-- p. 69 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES IMPACTS LIMITÉS SUR LA RÉUSSITE DES ÉLÈVES
 
@@ -1370,7 +1302,6 @@ De manière similaire entre les différentes populations, il existe un rapproche
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En effet, il existe certes une différence de demande d’orientation initiale entre voies générale et technologique et professionnelle à hauteur de de 5,6 points au second trimestre et de 9,4 points entre les avis des conseils de classe de ces deux populations entre les deux populations. Mais les équipes des établissements REP et REP+ donnent cependant moins souvent un avis favorable pour l’orientation en seconde générale et technologique (-14,9 points par rapport aux intentions des familles) que les collèges hors REP (-11,1 points).
 
@@ -1383,7 +1314,6 @@ Source : Siècle Orientation 2024 Champ : 3ème générale y compris 3ème prép
 En revanche, l’orientation vers la voie professionnelle est plus proposée par les conseils de classe pour les élèves scolarisés en éducation prioritaire. Les avis des conseils de classe ont une influence forte sur les choix définitifs d’orientation des familles, en particulier pour les élèves issus de milieu défavorisé. Alors que les élèves scolarisés en éducation prioritaire demandent davantage la voie professionnelle que les autres, les conseils de classe donnent
 
 <!-- p. 71 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES IMPACTS LIMITÉS SUR LA RÉUSSITE DES ÉLÈVES
 
@@ -1415,32 +1345,28 @@ Rapporté à la différence de taille de classe, correspondant à 7 élèves ent
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En outre, l’impact positif de la réduction de la taille des classes en éducation prioritaire renforcée est surtout visible en CP. En CE1, il ne semble pas y avoir d’effet supplémentaire. La progression complémentaire entre REP+ et proche REP+ est faible et non signifiant, tant en français qu’en mathématiques.
 
 ###### Tableau n° 2 : taux de réussite aux évaluations nationales de « fluence 91»
 
-###### à l’entrée au CE1
-
 <!-- tableau id=p072-t274 pages=72 -->
-à l’entrée au CE1
+- **Titre** : à l’entrée au CE1
 
 |  |  | REP | Hors éducation prioritaire |  | Écart « HEP - REP » |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rentrée 2018 | Classes de CP en REP non dédoublés en 2017-2018 | 59,2 % |  | 70,4 % |  | 11,2 % |
 | Rentrée 2019 | Classes de CP en REP dédoublés en 2018-2019 | 64,7 % |  | 71,9 % |  | 7,2 % |
 | Écart entre 2018 et 2019 | \+ 5,5 | \+ 1,5 |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DEPP Note de lecture : les pourcentages correspondent aux taux de réussite sur le champ « Lire à voix haute un texte » des évaluations nationales de début de CE1, correspondant à la lecture d’au moins 30 mots par minute du même texte proposé en 2018 et 2019. Les écarts sont donnés en points de pourcentage.
+- **Source** : DEPP Note de lecture : les pourcentages correspondent aux taux de réussite sur le champ « Lire à voix haute un texte » des évaluations nationales de début de CE1, correspondant à la lecture d’au moins 30 mots par minute du même texte proposé en 2018 et 2019. Les écarts sont donnés en points de pourcentage.
+<!-- /tableau -->
 
 La comparaison de la cohorte de CE1 en 2018-2019, première année de dédoublement et celle de CE1 en 2017-2018, avant dédoublement, confirme l’impact positif de la réduction de la taille des classes dans les réseaux d’éducation prioritaire sur les résultats aux évaluations. Ainsi en fluence, il existe une progression de 5,5 % en éducation prioritaire alors que la progression n’est que de 1,5 % hors éducation prioritaire (cf. tableau n° 2). Leur positionnement relatif par rapport aux élèves des écoles comparables s’améliore pour cette cohorte en fin de CE1 : de 7 % d’écart-type en français et de 12 % en mathématiques. Là encore, c’est surtout en CP que l’écart semble se faire ; en début de CE1, l’amélioration pour les REP+ entre les deux années scolaires est déjà de 9 % d’écart-type en français, comme en mathématiques. Il n’y a cependant pas d’accroissement de l’effet au cours du CE1.
 
 [^91]: 91 La fluence caractérise la capacité à lire à haute voix de manière précise un texte en une minute. Une lecture de 50 mots est attendue en CP.
 
 <!-- p. 73 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES IMPACTS LIMITÉS SUR LA RÉUSSITE DES ÉLÈVES
 
@@ -1462,7 +1388,6 @@ Source : Cour des comptes d’après données DEPP. Note de lecture : La ligne c
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - Des performances inférieures en fin de collège
 
@@ -1475,7 +1400,6 @@ Si l’on n’examine que les notes obtenues à l’examen écrit du brevet (cf.
 [^93]: 93 DEPP, Alexia Stefanou, Synthèse n° 6, juillet 2022, mise à jour avril 2024.
 
 <!-- p. 75 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES IMPACTS LIMITÉS SUR LA RÉUSSITE DES ÉLÈVES
 
@@ -1493,7 +1417,6 @@ Lorsque l’on s’intéresse aux 500 meilleurs collèges selon la valeur ajout�
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### D - Des freins à l’efficacité des mesures mises en œuvre
 
@@ -1503,19 +1426,17 @@ L’impact de la politique d’éducation prioritaire est difficile à mesurer p
 
 Faute de données exhaustives sur le parcours scolaire des élèves en primaire, la Cour s’est concentrée sur les effets de transfert des écoles élémentaires labellisées REP et REP+ vers d’autres secteurs publics ou privés sous contrat à l’entrée au collège (cf. tableau n° 3).
 
-###### Tableau n° 3 : taux de transfert vers le secteur privé sous contrat en sixième des enfants scolarisés en REP+ en CM2 l’année précédente
-
 <!-- tableau id=p076-t348 pages=76 -->
-Tableau n° 3 : taux de transfert vers le secteur privé sous contrat en sixième des enfants scolarisés en REP+ en CM2 l’année précédente
+- **Titre** : Tableau n° 3 : taux de transfert vers le secteur privé sous contrat en sixième des enfants scolarisés en REP+ en CM2 l’année précédente
 
 | Niveau scolaire / CSP | Ensemble | Favorisés | Classe moyenne | Défavorisée |
 | --- | --- | --- | --- | --- |
 | Niveau scolaire faible | 3 % | 17 % | 5 % | 4 % |
 | › Niveau scolaire très bon | 18 % | 35 % | 21 % | 1 % |
 | › Ensemble | 8 % | 27 % | 11 % | 2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SYSCA, DEPP-MENJ. Champ : élèves inscrits en sixième en 2018-2019 et scolarisés en CM2
+- **Source** : Cour des comptes d’après SYSCA, DEPP-MENJ. Champ : élèves inscrits en sixième en 2018-2019 et scolarisés en CM2
+<!-- /tableau -->
 
 Le départ d’élèves issus des catégories socio-professionnelles supérieures et de élèves ayant les résultats les meilleurs vers d’autres secteurs (demande de dérogation pour un autre collège du secteur public ou inscription dans le secteur privé sous contrat), peut être constaté ce qui peut augmenter la ségrégation des profils. La Cour a analysé les résultats des élèves en sixième ayant été scolarisé en REP+ en CM2 (cf. annexe n° 5) et montre que les meilleurs élèves se dirigent de manière significative vers le secteur privé sous contrat (18 %).
 
@@ -1526,7 +1447,6 @@ Le phénomène d’évitement de collèges de l’éducation prioritaire, de la 
 [^96]: 96 Garrouste et Davezies, More harm than good? Sorting effects in a compensatory education program, Journal of Human Resources, 2020, vol. 55, n°1, p. 240-277 et Garrouste et Lafourcade, « Place-based policies : opportunity for deprived schools or zone-and-shame effect ? », Discussion Paper 17750, Center for Economic Policy Research, décembre 2022, mis à jour juin 2023.
 
 <!-- p. 77 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES IMPACTS LIMITÉS SUR LA RÉUSSITE DES ÉLÈVES
 
@@ -1546,7 +1466,6 @@ La pertinence du dédoublement pour certaines disciplines (sport …) a égaleme
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -1559,7 +1478,6 @@ Pour l’avenir, il serait important dans les évaluations de bien différencier
 Cette condition est devenue indispensable pour permettre d’identifier l’impact de chacune des mesures mises en place et, ainsi, faire évoluer les dispositifs en fonction des résultats de manière régulière et agile.
 
 <!-- p. 79 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Orientations
 
@@ -1572,14 +1490,12 @@ L’éducation prioritaire doit aujourd’hui etre inclue dans une logique d’a
 - Orientation n°2 : Simplifier les mécanismes d’allocation des moyens pour permettre une meilleure lisibilité et davantage de progressivité dans la mise en œuvre de cette politique tout en veillant à faire évoluer les pratiques professionnelles au bénéfice de la réussite des élèves.
 
 <!-- p. 81 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations
 
 AED .............. Assistant d’éducation AESH ............ Accompagnant des élèves en situation de handicap ANCT ............ Agence nationale de la cohésion des territoires CAF ............... Caisse d’allocation familiale CAREP .......... Centre académique de ressources pour l’éducation prioritaire CLA ............... Contrat local d’accompagnement CE .................. Cours élémentaire CLA ............... Contrat local d’accompagnement CM ................ Cours moyen CNR .............. Conseil national de la refondation CP .................. Cours préparatoire CPE ............... Conseiller d’éducation prioritaire DEPP ............. Direction de l’évaluation, de la prospective et de la performance DHG .............. Dotation horaire globale DNB .............. Diplôme national du brevet DSDEN ......... Direction des services départementaux de l’éducation nationale EPLE ............. Etablissements publics locaux d’enseignement (EPLE) ETP ................ Equivalent temps plein HSA ............... Heure supplémentaire année IA-IPR ........... Inspecteur académique régional IEN ................ Inspecteur de l’éducation nationale IGESR ........... Inspection générale de l’éducation, du sport et de la recherche INE ................ Identifiant national étudiant Insee .............. Institut national de la statistique et des études économiques IPS ................. Indice de position sociale NEFLE .......... Notre école faisons-là ensemble OCDE ............ Organisation de coopération et de développement économiques Pop ................ Poste à profil PRE ............... Programme de réussite éducative QPV ............... Quartier prioritaire de la ville RASED .......... Réseaux d'aides spécialisées aux élèves en difficulté REP ............... Réseau d’éducation prioritaire REP+ ............. Réseau d’éducation prioritaire renforcé SEGPA .......... Sections d'enseignement général et professionnel adapté TER ............... Territoire éducatif rural ULIS .............. Unités localisées pour l'inclusion scolaire UPE2A .......... Unité pédagogique pour élèves allophones arrivants ZEP ................ Zone d’éducation prioritaire
 
 <!-- p. 83 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -1589,12 +1505,10 @@ fréquentés en CM2 et sixième ................................................
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : lettre de réponse du Premier président
 
 <!-- p. 85 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1602,7 +1516,6 @@ ANNEXES
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 2 : frise chronologique de l’éducation prioritaire
 
@@ -1611,7 +1524,6 @@ ANNEXES
 Champ : France (Mayotte à partir de 2011), Public. Source : DEPP, Système d’information Scolarité et base centrale des établissements (BCE)
 
 <!-- p. 87 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1637,7 +1549,6 @@ En 2015, cette loi est remplacée par l’Every Student Succeeds Act. Si cette n
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 attentif de l’État, la loi de 2015 veut laisser l’initiative de la solution non plus à l’État mais à « la salle de classe ».
 
@@ -1652,7 +1563,6 @@ En France, la relance de 2006 a initié ce passage d’une logique de « zone »
 [^97]: 97 Marc Demeuse, Jean-Yves Rochex et al., Les politiques d’éducation prioritaire en Europe. Tomes I et II, ENS Éditions, 2008 et 2011. 98 Circulaire n°2006-058 du 30 mars 2006.
 
 <!-- p. 89 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1674,7 +1584,6 @@ En complément de la DHG, les établissements peuvent également recevoir des mo
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 5 : analyse des résultats des évaluations de sixième en fonction des établissements fréquentés en CM2 et sixième
 
@@ -1683,7 +1592,6 @@ En complément de la DHG, les établissements peuvent également recevoir des mo
 Source : Cour des comptes d’après données DEPP. Note de lecture : la ligne centrale correspond à la médiane, le point à la moyenne. Le carré regroupe 50 % des observations (de 25 % à 75 % des observations) et les autres points correspondent aux autres observations.
 
 <!-- p. 91 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1695,14 +1603,12 @@ Source : Cour des comptes d’après données DEPP. Note de lecture : la ligne c
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 16 : distribution des notes obtenues aux évaluations de sixième des élèves issus des établissements hors éducation prioritaire au primaire en fonction du type d’établissements en sixième en 2023
 
 Source : Cour des comptes d’après données DEPP. Note de lecture : la ligne centrale correspond à la médiane, le point à la moyenne. Le carré regroupe 50 % des observations (de 25 % à 75 % des observations) et les autres points correspondent aux autres observations.
 
 <!-- p. 93 -->
-<!-- pied-page: L’éducation prioritaire, une politique publique à repenser - mai 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 #### SEPTEMBRE 2024 N° 07
 
@@ -104,7 +103,6 @@ art, elle ne corrige pas un possible biais de détection. Sur dix ans, ce montan
 
 <!-- p. 2 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 2 -->
 
 L
 
@@ -178,15 +176,14 @@ ellent en priorité à la TVA.
 |  |  |  |
 | --- | --- | --- |
 | France Australie Canada (Insee) (2021) (2021) (2012) | Italie Royaume-Suède (2021) Uni (2005) (2022) | UE27 (2021) |
-<!-- /tableau -->
 
-Sources : publications des administrations fiscales ou des instituts statistiques nationaux sur des années différentes (indiquées entre parenthèses)
+- **Source** : publications des administrations fiscales ou des instituts statistiques nationaux sur des années différentes (indiquées entre parenthèses)
+<!-- /tableau -->
 
 [^1]: 1 Enquête ISORA sur les administrations fiscales, 2018
 
 <!-- p. 3 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 3 -->
 
 Plusieurs pays (Australie, Canada, Italie, Royaume-Uni,
 
@@ -280,12 +277,9 @@ pénalités et sanctions. Autrement, le dossier de
 
 <!-- p. 4 -->
 <!-- entete-page: DGFiP Analyses La fraude à la TVA en France N°07 JUIN 2024 -->
-<!-- pied-page: 4 -->
-
-## Tableau 1 : Répartition des contrôles en fonct
 
 <!-- tableau id=p004-t077 pages=4 -->
-Tableau 1 : Répartition des contrôles en fonct
+- **Titre** : Tableau 1 : Répartition des contrôles en fonct
 
 | Exercices contrôlés | Année de clôture du dossier › 2012 | Année de clôture du dossier › 2013 | Année de clôture du dossier › 2014 | Année de clôture du dossier › 2015 | Année de clôture du dossier › 2016 | Année de clôture du dossier › 2017 | Année de clôture du dossier › 2018 | Année de clôture du dossier › 2019 | Année de clôture du dossier › 2020 | Année de clôture du dossier › 2021 | Année de clôture du dossier › 2022 | Année de clôture du dossier › 2023 | Nombre de contrôles, en milliers |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -367,12 +361,9 @@ e suivant celle au cours de laquelle la taxe est devenue exigible conformément 
 
 <!-- p. 5 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 5 -->
-
-## Tableau 2 : Montants des droits nets de TVA redressés par année de clôture
 
 <!-- tableau id=p005-t088 pages=5 -->
-Tableau 2 : Montants des droits nets de TVA redressés par année de clôture
+- **Titre** : Tableau 2 : Montants des droits nets de TVA redressés par année de clôture
 
 | Année de clôture | Droits nets de TVA redressés |
 | --- | --- |
@@ -428,9 +419,9 @@ Note : Le premier centile laisse apparaître des redressements négatifs : en ef
 | 2018* | 0,9 | 0,8 | 0,1 | plus fraudog |
 | 2019* | 0,6 | 0,5 | 0,1 |  |
 | 2020* | 0,6 | 0,5 | 0,1 |  |
-<!-- /tableau -->
 
-Notes : Seules les entreprises redressées ayant déclaré de la TVA durant s considérée sont comptabilisées. * chiffres provisoires. Source : DGFiP
+- **Note** : Seules les entreprises redressées ayant déclaré de la TVA durant s considérée sont comptabilisées. * chiffres provisoires. Source : DGFiP
+<!-- /tableau -->
 
 ## 2.3. Une distribution des montants rectifiés concentrée sur de petits montants
 
@@ -448,12 +439,9 @@ une entreprise en la confrontant à certaines données de fait ou matérielles a
 
 <!-- p. 6 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 6 -->
-
-## Tableau 4 : Entreprises contrôlées et redressées par secteur au titre de 2019
 
 <!-- tableau id=p006-t081 pages=6 -->
-Tableau 4 : Entreprises contrôlées et redressées par secteur au titre de 2019
+- **Titre** : Tableau 4 : Entreprises contrôlées et redressées par secteur au titre de 2019
 
 | Secteurs d'activité | Entreprises contrôlées › Part dans le total | Entreprises contrôlées › Nombre d'entreprises | Entreprises redressées › Part dans le total | Entreprises redressées › Nombre d'entreprises |
 | --- | --- | --- | --- | --- |
@@ -470,9 +458,9 @@ Tableau 4 : Entreprises contrôlées et redressées par secteur au titre de 2019
 | Autres activités de service | 3% | 3 817 | 3% | 560 |
 | Enseignement, santé humaine et action sociale | 2% | 2 883 | 2% | 456 |
 | Total | 100% | 147 599 | 100% | 20 624 |
-<!-- /tableau -->
 
-Champ : Ensemble des entreprises redevables de la TVA en 2019 Source : DGFiP
+- **Champ** : Ensemble des entreprises redevables de la TVA en 2019 Source : DGFiP
+<!-- /tableau -->
 
 ## Tableau 5 : Redressements par motif pour
 
@@ -495,11 +483,10 @@ Champ : Ensemble des entreprises redevables de la TVA en 2019 Source : DGFiP
 | Opérations exonérées à tort au titre d'exportations | 17,1 | 7,5 | sanctions . |
 | Fraude carrousel | 40,1 | 5,4 |  |
 | Autres | 23,5 | 0,3 | TVA. En revanche, les contrôles relatifs aux demandes |
+
+- **Note** : Les motifs de redressement prévus par le code général des impôts sont regr ont été exclus.
+- **Source** : Données du contrôle fiscal, DGFiP.
 <!-- /tableau -->
-
-Note : Les motifs de redressement prévus par le code général des impôts sont regr ont été exclus.
-
-Source : Données du contrôle fiscal, DGFiP.
 
 Les données du contrôle fiscal permettent également
 
@@ -513,7 +500,6 @@ cédure automatique qui ne relève pas des mêmes mécanismes ciblés de détect
 
 <!-- p. 7 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 7 -->
 
 ## Graphique 5 :
 
@@ -619,7 +605,6 @@ faibles. Une solution est de rééquilibrer
 
 <!-- p. 8 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 8 -->
 
 Cette technique (le Synthetic Minority Over-sampling Technique)
 
@@ -708,7 +693,6 @@ prédites par service de vérification, le modèle est bien moins discriminant p
 
 <!-- p. 9 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 9 -->
 
 Graphique 6 : Densité des probabilités prédites
 
@@ -814,12 +798,9 @@ e indique le redressement moyen naïf (qui donne un montant moyen de 5
 
 <!-- p. 10 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 10 -->
-
-## Tableau 6 : Ventilation du manque à gagner par secteur (2019)
 
 <!-- tableau id=p010-t078 pages=10 -->
-Tableau 6 : Ventilation du manque à gagner par secteur (2019)
+- **Titre** : Tableau 6 : Ventilation du manque à gagner par secteur (2019)
 
 | Secteurs d'activité | Part dans le manque à gagner (en %) | Montant (en Md€) | Part dans la TVA économique du secteur (en %) |
 | --- | --- | --- | --- |
@@ -836,9 +817,9 @@ Tableau 6 : Ventilation du manque à gagner par secteur (2019)
 | Information et communication | 2,6 | 0,2 | 2,0 |
 | Activités financières et d'assurance | 1,7 | 0,1 | 3,0 |
 | Total | 100,0 | 8,0 | 5,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 ## 4.2.
 
@@ -898,7 +879,6 @@ a TVA. 4 Les irrégularités relatives à la territorialité correspondent à de
 
 <!-- p. 11 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 11 -->
 
 # 5. Validation des estimations par des contrôles aléatoires
 
@@ -962,23 +942,20 @@ avec la méthode (CSP+CFE) de redressement du biais de sélection des contrôles
 
 contre 6 à 18
 
-## Tableau 8 : Redressements à la TVA pour les contrôles aléatoires et ciblés
-
 <!-- tableau id=p011-t620 pages=11 -->
-Tableau 8 : Redressements à la TVA pour les contrôles aléatoires et ciblés
+- **Titre** : Tableau 8 : Redressements à la TVA pour les contrôles aléatoires et ciblés
 
 | Secteur d'activité | Contrôles aléatoires › Nombre de contrôles | Contrôles aléatoires › Montant moyen rectifié (en k€) | Contrôles aléatoires › Taux de redressement | Contrôles programmés clôturés en 2022 › Nombre de contrôles | Contrôles programmés clôturés en 2022 › Montant moyen rectifié (en k€) | Contrôles programmés clôturés en 2022 › Taux de redressement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Instruments médico-dentaires | 329 | 17,3 | 19,8% | 289 | 212,2 | 28,0% |
 | Réparation | 281 | 15,6 | 25,3% | 268 | 70,1 | 39,6% |
 | Total des deux secteurs | 610 | 16,4 | 22,3% | 557 | 131,7 | 33,6% |
-<!-- /tableau -->
 
-Champ : Contrôles CSP et CFE Source : DGFiP
+- **Champ** : Contrôles CSP et CFE Source : DGFiP
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: DGFiP Analyses Le manque à gagner de TVA en France N°07 SEPTEMBRE 2024 -->
-<!-- pied-page: 12 -->
 
 # 6. Discussion des résultats
 
@@ -1126,7 +1103,7 @@ comme : 𝑉̂(𝑌ℎ̃) = 𝑋ℎ𝜎̂(𝑅ℎ̂). On en déduit un estimateu
 ℎ ∈ 𝐻
 
 <!-- tableau id=p013-t769 pages=13 -->
-ℎ ∈ 𝐻
+- **Titre** : ℎ ∈ 𝐻
 
 | Directrice de la publication | DGFIP Département des études et des statistiques fiscales Pôle Statistique Publique | Pour toute information www.impots.gouv.fr/portail/statistiques Contact presse cabinet.communication@dgfip.finances.gouv.fr | ISSN 2823-5924 |
 | --- | --- | --- | --- |

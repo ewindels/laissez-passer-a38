@@ -206,19 +206,17 @@ La programmation finalement retenue a été de 4 038 730 778 €, soit un écart
 <!-- p. 15 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 15 -->
 
-###### Tableau n° 1 : Révision du taux d’inflation en 2015 et 2016
-
 <!-- tableau id=p015-t244 pages=15 -->
-Tableau n° 1 :  Révision du taux d’inflation en 2015 et 2016
+- **Titre** : Tableau n° 1 :  Révision du taux d’inflation en 2015 et 2016
 
 |  | 2015 | 2016 |
 | --- | --- | --- |
 | Hypothèse initiale retenue pour la programmation par le responsable de programme | 1,40% | 0,7% |
 | › Hypothèse révisée par la DB lors de la programmation | 1% | 1% |
 | › Taux d’inflation constaté au 1er octobre de l’année N | 0,1% | 0% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 1.1.2 Des hypothèses de prévision incertaines et un environnement réglementaire évolutif
 
@@ -235,17 +233,15 @@ La programmation est par ailleurs rendue complexe par le fait que les responsabl
 
 S’agissant du CFA, si la programmation 2016, tout comme en 2015, n’a pas fait resurgir de problèmes de sous-budgétisation, le responsable de programme a rappelé la difficulté de la DGTIM à obtenir des données fiables et actualisées de la part du gestionnaire des deux fonds, le groupe de protection sociale KLESIA. Par ailleurs, il est particulièrement difficile d’anticiper avec précision le nombre de professionnels souhaitant intégrer le dispositif de retraite anticipée. L’hypothèse de bénéficiaires du CFA en 2016 a été de 1844, contre 1135 en 2015, sans que cet écart ne puisse être justifié par une quelconque évolution réglementaire ou un élément de conjoncture particulier.
 
-###### Tableau n° 2 : Nombre de bénéficiaires du CFA depuis 2011
-
 <!-- tableau id=p016-t544 pages=16 -->
-Tableau n° 2 :  Nombre de bénéficiaires du CFA depuis 2011
+- **Titre** : Tableau n° 2 :  Nombre de bénéficiaires du CFA depuis 2011
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016(p) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de nouveaux entrants | 1790 | 1118 | 2025 | 1816 | 1135 | 1844 |
-<!-- /tableau -->
 
-Source : DGTIM
+- **Source** : DGTIM
+<!-- /tableau -->
 
 Enfin, tant les dépenses que les recettes de ces régimes se voient fortement affectées par les réformes successives des retraites mises en œuvre depuis 2008 (cf. annexe n°2 et partie 2.1.2.). La réforme du 20 janvier 2014 est entrée en vigueur avec un effet immédiat pour la RATP et la SNCF, alors que la réforme de 2010 ainsi que le décret du 2 juillet 2012 dit « carrière longue », qui ne concernera toutefois ni la SNCF, ni l’ENIM, prennent effet le 1er janvier 2017.
 
@@ -256,10 +252,8 @@ Enfin, tant les dépenses que les recettes de ces régimes se voient fortement a
 
 Le tableau ci-dessous présente les autorisations de crédits en loi de finances initiale, les mouvements liés à la régulation budgétaire et l’exécution des crédits sur le périmètre de la mission pour les trois programmes.
 
-###### Tableau n° 3 : Synthèse des crédits programmés, disponibles et exécutés en 2016 (en M€)
-
 <!-- tableau id=p017-t359 pages=17 -->
-Tableau n° 3 :  Synthèse des crédits programmés, disponibles et exécutés en 2016 (en M€)
+- **Titre** : Tableau n° 3 :  Synthèse des crédits programmés, disponibles et exécutés en 2016 (en M€)
 
 |  | P195 › AE | P195 › CP | P197 › AE | P197 › CP | P198 › AE | P198 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,9 +264,9 @@ Tableau n° 3 :  Synthèse des crédits programmés, disponibles et exécutés e
 | Total des crédits disponibles4 | 1 340,2 | 1 340,2 | 759,4 | 759,4 | 3 743 | 3 743 | 5 931,8 | 5931,8 |
 | Total des crédits consommés | 1 429,4 | 1 429,4 | 824,8 | 824,8 | 4 066,1 | 4 066,1 | 6 320,3 | 6320,3 |
 | LFI 2017 | 1 375,4 | 1 375,4 | 828,2 | 828,2 | 4 049,1 | 4 049,1 | 6 253,0 | 6 253,0 |
-<!-- /tableau -->
 
-Source : DGTIM, DB, DAM
+- **Source** : DGTIM, DB, DAM
+<!-- /tableau -->
 
 ##### 1.2.1 Une baisse de la consommation des crédits en 2016
 
@@ -306,10 +300,8 @@ Ainsi, l’inflexion des dépenses démarrée en 2011 se poursuit en 2016. D’a
 
 L’exécution générale de la mission en 2016, en termes de volume de crédits, est conforme à la LFI 2016. En 2015, les crédits consommés avaient été supérieurs de 0,6% par rapport à la LFI. Ceci est un progrès à souligner qui témoigne de la meilleure qualité de la programmation budgétaire.
 
-###### Tableau n° 4 : Crédits autorisé, disponibles et exécutés par action (AE=CP, en M€)
-
 <!-- tableau id=p019-t432 pages=19 -->
-Tableau n° 4 :  Crédits autorisé, disponibles et exécutés par action (AE=CP, en M€)
+- **Titre** : Tableau n° 4 :  Crédits autorisé, disponibles et exécutés par action (AE=CP, en M€)
 
 |  | LFI 2016 | Exécution 2016 | Exe finale-LFI |
 | --- | --- | --- | --- |
@@ -330,9 +322,9 @@ Tableau n° 4 :  Crédits autorisé, disponibles et exécutés par action (AE=CP
 | total | 6 320,3 | 6 320,3 | 0,0 |
 | titre 3 - dépenses de fonctionnement | 9,8 | 9,8 |  |
 | titre 6 - dépenses d'intervention | 6 310,5 | 6 310,5 |  |
-<!-- /tableau -->
 
-Source : DAM, DB, DGTIM
+- **Source** : DAM, DB, DGTIM
+<!-- /tableau -->
 
 [^6]: 6 Disposition issue de la LFSS pour 2016, qui prévoyait cette mensualisation à compter du 1er janvier 2016.
 
@@ -358,10 +350,8 @@ Par ailleurs, l’année 2016 a été marquée par un plus faible nombre de dema
 
 Comme en 2015, environ 8% du montant des crédits disponibles ont été gelés pour chacun des programmes, afin de constituer une réserve de précaution. Comme en 2015, l’ensemble de la réserve des trois programmes de la mission a été dégelée.
 
-###### Tableau n° 5 : Mise en réserve et levée de réserve par programme, en €
-
 <!-- tableau id=p021-t318 pages=21 -->
-Tableau n° 5 :  Mise en réserve et levée de réserve par programme, en €
+- **Titre** : Tableau n° 5 :  Mise en réserve et levée de réserve par programme, en €
 
 |  | Taux de mise en réserve | Montant gelé |  | Levée de la réserve | Réserve résiduelle |
 | --- | --- | --- | --- | --- | --- |
@@ -370,9 +360,9 @@ Tableau n° 5 :  Mise en réserve et levée de réserve par programme, en €
 | › |  | 17 132 097 |  |  |  |
 | P197 | 7,93% | 65 431 136 | 28/11/16 |  | 0 |
 | P198 | 8% | 323 098 462 | 28/11/16 |  | 0 |
-<!-- /tableau -->
 
-Source : CBCM ministère des finances, CBCM MEDDE
+- **Source** : CBCM ministère des finances, CBCM MEDDE
+<!-- /tableau -->
 
 S’agissant des programmes 197 et 198, la réserve a été levée suffisamment tôt (au mois de novembre 2016), pour assurer la continuité des opérations de versement aux organismes bénéficiaires. S’agissant du programme 195, elle a été levée en deux temps, d’abord pour un montant de 99 410 774 € en septembre 2016, puis pour un montant de 17 132 097 € le 25 novembre 2016.
 
@@ -425,19 +415,17 @@ Il importe que l’Etat puisse établir un plan d’apurement de celle-ci, surto
 
 ##### 1.4.1 Une sous-exécution par rapport aux prévisions
 
-###### Tableau n° 6 : Crédits autorisés dans le cadre de la loi de programmation des finances publiques 2014-2019 et du budget triennal 2015-2017 (en Md€)
-
 <!-- tableau id=p024-t547 pages=24 -->
-Tableau n° 6 :  Crédits autorisés dans le cadre de la loi de programmation des finances publiques 2014-2019 et du budget triennal 2015-2017 (en Md€)
+- **Titre** : Tableau n° 6 :  Crédits autorisés dans le cadre de la loi de programmation des finances publiques 2014-2019 et du budget triennal 2015-2017 (en Md€)
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | LPFP 2014-2019 | 6,41 | 6,40 | 6,40 |
 | LFI | 6,41 | 6,32 | 6,25 |
 | Exécution | 6,45 | 6,32 | - |
-<!-- /tableau -->
 
-Source : loi de programmation des finances publiques 2014-2019
+- **Source** : loi de programmation des finances publiques 2014-2019
+<!-- /tableau -->
 
 [^10]: 10 Cet accord visait à adapter la réforme des retraites du 9 novembre 2010 pour les salariés de la branche et a ainsi modifié les conditions d’accès au CFA.
 
@@ -446,19 +434,17 @@ Source : loi de programmation des finances publiques 2014-2019
 
 À un an de la fin d’exécution du budget triennal, la mission Régimes sociaux et de retraite apparaît en sous-exécution générale. Ceci tient principalement aux hypothèses d’inflation initialement retenues, et revues à la baisse, voire devenues nulles et ayant de ce fait entraîné un gel des pensions. En effet, le budget triennal a été fondé sur des hypothèses de 0,9% pour 2015, de 1,4% pour 2016 et de 1,75% pour 2017. Or, en 2015, l’inflation a été de 0,1% et de 0% en 2016. Toutefois, la facilité offerte en exécution cette année encore par une inflation basse n’a pas vocation à perdurer dans un scénario de reprise progressive d’activité, comme l’a rappelé récemment la Cour11.
 
-###### Tableau n° 7 : Hypothèses d’inflation retenues et réalisées pour la constitution du budget triennal
-
 <!-- tableau id=p025-t340 pages=25 -->
-Tableau n° 7 :  Hypothèses d’inflation retenues et réalisées pour la constitution du budget triennal
+- **Titre** : Tableau n° 7 :  Hypothèses d’inflation retenues et réalisées pour la constitution du budget triennal
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Hypothèse d’inflation retenue pour la construction du budget triennal 2015-2017 au 1er octobre de l’année | 0,9% | 1,4% | 1,75% |
 | › Hypothèse d’inflation retenue pour la constitution du PLF | 1% | 1% | 0,7% |
 | › Inflation effectivement constatée | 0,1% | 0,6% | - |
-<!-- /tableau -->
 
-Source : loi de programmation des finances publiques 2015-2019 du 29 décembre 2014.
+- **Source** : loi de programmation des finances publiques 2015-2019 du 29 décembre 2014.
+<!-- /tableau -->
 
 Le deuxième facteur d’évolution expliquant le décalage avec le budget triennal est le décalage de la date de revalorisation des pensions (prévu par la loi du 20 janvier 2014), qui continue de générer des économies et de tirer à la baisse les dépenses de la mission. À ce titre, la CRP RATP a fait des prévisions selon lesquelles cette disposition permet de diminuer le besoin de financement de la caisse entre 5 et 11M€ par entre 2015 et 2020.
 
@@ -475,10 +461,8 @@ Ceci résulte de plusieurs dynamiques distinctes :
 
 -Dans les années à venir, la masse des pensions servies par certains régimes subventionnés est amenée à décroître du fait de la baisse du nombre d’allocataires et de la faible revalorisation des prix (SNCF, CANSSM). En revanche, la masse des pensions de la RATP ne diminuera qu’à horizon 2050, le nombre d’allocataires étant actuellement à la hausse et les pensions versées par l’ENIM progresseront d’environ 0,5% par an jusqu’en 2020 ; - Le montant des cotisations versées va légèrement croître, principalement du fait de l’effet du glissement vieillesse technicité (GVT), des revalorisations salariales décidées par les entreprises SNCF et RATP et des hausses de cotisations introduites à la suite de la loi du 20 janvier 2014. Cette hausse est toutefois modérée par la baisse de l’effectif cotisants. - En revanche, l’ENIM verra sa base de cotisants se réduire peu à peu, et celle de la CANSSM va s’éteindre prochainement.
 
-###### Tableau n° 8 : Évolution de la masse des pensions à horizon 2030 en M€
-
 <!-- tableau id=p026-t465 pages=26 -->
-Tableau n° 8 :  Évolution de la masse des pensions à horizon 2030 en M€
+- **Titre** : Tableau n° 8 :  Évolution de la masse des pensions à horizon 2030 en M€
 
 |  | 2014 | 2015 | 2016 | 2017 | 2020 | 2024 | 2028 | 2030 | 2032 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -486,9 +470,9 @@ Tableau n° 8 :  Évolution de la masse des pensions à horizon 2030 en M€
 | CPRPSNCF | 5 312,93 | 5 288,7 | 5 265 | 5 253,98 | 5 058 | 4 757 | 4 432 | 4 347 | 4 215 |
 | CRPRATP | 1 043,11 | 1 058,90 | 1 099 | 1 135,20 | 1 189 | 1 197,10 | 1 211,20 | 1 226,70 | 1 241,50 |
 | ENIM | 1 083,27 | 1 069,65 | 1 059.35 | 1 040,16 | 991,92 | NC | NC | 848,3 | NC |
-<!-- /tableau -->
 
-Source : données DAM, DGTIM et DB.  Évolution des dépenses de pensions pour la CPRP SNCF et la CRPRATP à horizon 2032
+- **Source** : données DAM, DGTIM et DB. Évolution des dépenses de pensions pour la CPRP SNCF et la CRPRATP à horizon 2032
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 27 -->
@@ -553,10 +537,8 @@ La Commission des comptes de la sécurité sociale de septembre 2016 prévoit, c
 
 De manière générale, la subvention apportée par l’Etat contribue à financer la majeure partie des charges de ces régimes. En 2015, comme en 2016, la subvention de l’Etat a permis d’en financer 66%. Comme l’indique le tableau suivant, la situation est particulièrement dégradée pour les régimes en voie d’extinction, comme celui de la CANSSM, pour lequel l’Etat couvre 83% des dépenses, alors que les cotisations représentent 0,77% des recettes totales.
 
-###### Tableau n° 9 : Part de la subvention de l’Etat par rapport aux charges des principaux régimes de la mission, en M€.
-
 <!-- tableau id=p029-t536 pages=29 -->
-Tableau n° 9 :  Part de la subvention de l’Etat par rapport aux charges des principaux régimes de la mission, en M€.
+- **Titre** : Tableau n° 9 :  Part de la subvention de l’Etat par rapport aux charges des principaux régimes de la mission, en M€.
 
 |  | Charges de la branche vieillesse de ces régimes | Montant de la subvention de l'Etat | Montant des cotisations | Part des cotisations ramenée aux charges en % | Part de la subvention de l'Etat ramenée aux charges en % |
 | --- | --- | --- | --- | --- | --- |
@@ -565,9 +547,9 @@ Tableau n° 9 :  Part de la subvention de l’Etat par rapport aux charges des p
 | CRP RATP | 1127,0 | 652,6 | 473,0 | 42% | 58% |
 | ENIM | 1091,8 | 824,8 | 154,5 | 14% | 76% |
 | Total | 9036,20 | 5986,5 | 2719,6 | 30% | 66% |
-<!-- /tableau -->
 
-Sources : données du projet annuel de performance 2017, calcul Cour des comptes
+- **Source** : données du projet annuel de performance 2017, calcul Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 30 -->
@@ -621,10 +603,8 @@ Bien que relevant du titre 6, les subventions accordées par cette mission couvr
 <!-- p. 33 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 33 -->
 
-###### Tableau n° 10 : Évolution des coûts de gestion des caisses sous COG depuis 2014, en M€
-
 <!-- tableau id=p033-t217 pages=33 -->
-Tableau n° 10 :  Évolution des coûts de gestion des caisses sous COG depuis 2014, en M€
+- **Titre** : Tableau n° 10 :  Évolution des coûts de gestion des caisses sous COG depuis 2014, en M€
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -635,9 +615,9 @@ Tableau n° 10 :  Évolution des coûts de gestion des caisses sous COG depuis 2
 | › | Ratio de gestion22 | 0,42 |  | 0,43 |  | 0,46 |  | 0,43 |  |
 | › CRP RATP | Frais de gestion | 5,5 |  | 5,8 |  | 6,4 |  | 6,4 |  |
 | › | Ratio de gestion23 | 0,53 |  | 0,55 |  | 0,56 |  | 0,56 |  |
-<!-- /tableau -->
 
-Source : DB, DGTIM, DAM et PAP PLF2017
+- **Source** : DB, DGTIM, DAM et PAP PLF2017
+<!-- /tableau -->
 
 Bien que les montants en question soient très inférieurs aux charges de pension, les frais de gestion constituent un des déterminants de la dépense auquel l’Etat doit veiller de près, ce déterminant était le seul qui soit véritablement maîtrisable. Les caisses de la RATP et de la SNCF affichent toutes deux des coûts de gestion en hausse à compter de 2014, qui diminuent toutefois à horizon 2017. S’agissant de la RATP, cette hausse correspond à des investissements réalisés (informatique, plateforme téléphonique).
 
@@ -669,10 +649,8 @@ L’année 2016 a par ailleurs été marquée par deux réformes importantes pou
 
 Pour l’ENIM, les crédits versés au titre du programme 197 s’élèvent à 824,83 M€ contre 852,95 M€ en 2015, soit une baisse de 28,1 M€ essentiellement portée par la baisse des crédits du titre 6. La subvention accordée dans le cadre du titre 3, baisse quant à elle à hauteur de 40 000 € : elle était de 10,3 M€ en 2015, elle est de 9,85 M€ en 2016 (en LFI et en exécution). Si elle est prévue à la hausse dans la LFI2017 (10,9 M€), cela tient essentiellement aux dotations aux amortissements nécessaires à la suite des investissements passés.
 
-###### Tableau n° 11 : Évolution de la subvention depuis 2010 en M€ (AE=CP)
-
 <!-- tableau id=p035-t532 pages=35 -->
-Tableau n° 11 :  Évolution de la subvention depuis 2010 en M€ (AE=CP)
+- **Titre** : Tableau n° 11 :  Évolution de la subvention depuis 2010 en M€ (AE=CP)
 
 | Année | Total subvention | Titre 3 |
 | --- | --- | --- |
@@ -684,9 +662,9 @@ Tableau n° 11 :  Évolution de la subvention depuis 2010 en M€ (AE=CP)
 | 2015 | 852,1 | 10,255 |
 | 2016 | 824,8 | 9,85 |
 | 2017 | 828,2 | 10,90 (PLF 2017) |
-<!-- /tableau -->
 
-Source : DAM
+- **Source** : DAM
+<!-- /tableau -->
 
 [^24]: 24 Cf. article L225-1-4 du code de la sécurité sociale.
 
@@ -702,10 +680,8 @@ S’agissant des dépenses de fonctionnement, après une hausse des dépenses in
 <!-- p. 37 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 37 -->
 
-###### Tableau n° 12 : Dépenses de fonctionnement de l’ENIM depuis 2013, en M€
-
 <!-- tableau id=p037-t217 pages=37 -->
-Tableau n° 12 :  Dépenses de fonctionnement de l’ENIM depuis 2013, en M€
+- **Titre** : Tableau n° 12 :  Dépenses de fonctionnement de l’ENIM depuis 2013, en M€
 
 |  | 2013 | 2014 | 2015 | 2015/2014 | 2015 : Exe / COG | Cible 2016 LFI | 2016 | LFI 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -729,9 +705,9 @@ Tableau n° 12 :  Dépenses de fonctionnement de l’ENIM depuis 2013, en M€
 | Total dépenses de fonctionnement |  |  |  |  |  |  |  |  |
 | Objectif de la COG | 34,09 | 32,21 | 30,41 | -5,6% |  | 28,91 | NC |  |
 | Exécution | 29,87 | 27,95 | 28,08 | 0,3% | -7,8% |  | 27,05 | 28,16 |
-<!-- /tableau -->
 
-Source : direction des affaires maritimes, ENIM.
+- **Source** : direction des affaires maritimes, ENIM.
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 38 -->
@@ -747,10 +723,8 @@ L’ENIM se doit toutefois de contrôler au plus près ses dépenses de fonction
 <!-- p. 39 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 39 -->
 
-###### Tableau n° 13 : Évolution des ETPT depuis 2014
-
 <!-- tableau id=p039-t205 pages=39 -->
-Tableau n° 13 :  Évolution des ETPT depuis 2014
+- **Titre** : Tableau n° 13 :  Évolution des ETPT depuis 2014
 
 | En ETPT | 2014 | 2015 | 2016 | 2017 | Évolution 2016/2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -758,9 +732,9 @@ Tableau n° 13 :  Évolution des ETPT depuis 2014
 | Exécution du |  |  |  | - |  |
 | plafond d'emplois opérateurs | 374 ETP | 352 | 344 |  | -8 |
 | Écart | -16 | 0 | 0 | - | 0 |
-<!-- /tableau -->
 
-Source : DAM
+- **Source** : DAM
+<!-- /tableau -->
 
 Des cessions immobilières sont également prévues pour 2017, dont le produit est estimé à 7,7 M€.
 
@@ -840,10 +814,8 @@ Les principales recommandations au titre de la gestion 2016 sont celles de 2015 
 <!-- p. 45 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 45 -->
 
-##### Annexe n° 1 : Synthèse de l’exécution budgétaire, en €
-
 <!-- tableau id=p045-t213 pages=45 -->
-Annexe n° 1 :  Synthèse de l’exécution budgétaire, en €
+- **Titre** : Annexe n° 1 :  Synthèse de l’exécution budgétaire, en €
 
 | RSR - Tableau de synthèse 2016 | 2015 › LFI | 2015 › EXE finale | 2016 › LFI | 2016 › Exe finale | 2016 › Exe-LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -902,10 +874,8 @@ MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE
 
 47
 
-###### Annexe n° 3 : Bilan de la participation financière de l’Etat aux principaux régimes spéciaux de retraite, en €.
-
 <!-- tableau id=p047-t218 pages=47 -->
-Annexe n° 3 :  Bilan de la participation financière de l’Etat aux principaux régimes spéciaux de retraite, en €.
+- **Titre** : Annexe n° 3 :  Bilan de la participation financière de l’Etat aux principaux régimes spéciaux de retraite, en €.
 
 | en € | Régime de la FPE (montant de la cotisation employeur « d’équilibre » versée par le BG de l’Etat, hors cotisation des autres employeurs ODAC) | CNRACL (le régime est financé par les cotisations salariales et des employeurs FPT-FPH et ne reçoit pas de financement Etat) | ENIM (subvention versée par le P197) | CANSSM (subvention versée par le P195) (hors ANGDM) | CPRP-SNCF (subvention versée par le P198) | CRP-RATP (subvention versée par le P198) | CNIEG (Régime des IEG) (Montant de la CTA affectée à la CNIEG) | Régime de la Banque de France26 | Caisse de retraite de l’Opéra de Paris (subvention versée par le P131) | Caisse de retraite de la Comédie-Française (subvention versée par le P131) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

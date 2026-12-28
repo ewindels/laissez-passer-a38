@@ -203,10 +203,8 @@ Toutefois, la non intégration du CESE dans Chorus et de ses agents dans le disp
 
 #### B - La programmation des dépenses et des ressources de la mission
 
-###### Tableau n° 1 : décomposition des hypothèses de programmation de la mission (en M€)
-
 <!-- tableau id=p012-t572 pages=12-13 -->
-Tableau n° 1 :  décomposition des hypothèses de programmation de la mission (en M€)
+- **Titre** : Tableau n° 1 :  décomposition des hypothèses de programmation de la mission (en M€)
 
 | LFI 2023 | 817,6 |
 | --- | --- |
@@ -241,10 +239,8 @@ Source : Cour des comptes
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 2 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
-
 <!-- tableau id=p014-t118 pages=14 -->
-Tableau n° 2 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
+- **Titre** : Tableau n° 2 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
 
 | En M€ | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Évolution 2023 - 2024 › AE | Évolution 2023 - 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -260,9 +256,9 @@ Tableau n° 2 : crédits ouverts en LFI pour 2024 par programme à périmètre c
 | Mission | 904,5 | 817,6 | 818,5 | 883,6 | -9,5% | 8,1% |
 | Titre 2 | 661,9 | 661,9 | 700,4 | 700,4 | 5,8% | 5,8% |
 | Hors titre 2 | 242,6 | 155,7 | 118,1 | 183,1 | -51,3% | 17,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 1 - Programme 126 - CESE
 
@@ -369,27 +365,23 @@ Les crédits exécutés de la mission s’établissent à 816,8 M€ en AE et à
 
 Le taux d’exécution des crédits en 2024 (99, 8 % des AE et 97,4 % des CP) est en hausse par rapport à l’année précédente (90 % des AE et 96,5% des CP) et demeure supérieur aux taux d’exécution constatés en 2022 (95% et 96,7 %).
 
-###### Tableau n° 1 : LFI et exécution (AE et CP, en Md€)
-
 <!-- tableau id=p019-t186 pages=19 -->
-Tableau n° 1 :  LFI et exécution (AE et CP, en Md€)
+- **Titre** : Tableau n° 1 :  LFI et exécution (AE et CP, en Md€)
 
 | 2017 › AE | 2017 › CP | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0,7 | 0,7 | 0,7 | 0,7 | 0,8 | 0,7 | 0,9 | 0,7 | 0,7 | 0,7 | 0,7 | 0,8 | 0,9 | 0,8 | 0,8 | 0,9 |
 | 0,7 | 0,6 | 0,7 | 0,7 | 0,7 | 0,7 | 0,8 | 0,7 | 0,7 | 0,7 | 0,8 | 0,8 | 0,8 | 0,8 | 0,8 | 0,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Graphique n° 4 : de la LFI à l’exécution (CP, en Md€)
 
 Source : Cour des comptes
 
-###### Tableau n° 2 : de la LFI à l’exécution (CP, en M€)
-
 <!-- tableau id=p019-t666 pages=19 -->
-Tableau n° 2 :  de la LFI à l’exécution (CP, en M€)
+- **Titre** : Tableau n° 2 :  de la LFI à l’exécution (CP, en M€)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,10 +580,8 @@ Plafond d’emplois de la mission (LFI) Emplois de la mission exécutés
 
 Source : Cour des comptes
 
-###### Tableau n° 3 : schéma d’emploi 2024 de la mission CCE (périmètre courant, en ETP)
-
 <!-- tableau id=p024-t531 pages=24 -->
-Tableau n° 3 : schéma d’emploi 2024 de la mission CCE (périmètre courant, en ETP)
+- **Titre** : Tableau n° 3 : schéma d’emploi 2024 de la mission CCE (périmètre courant, en ETP)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -602,9 +592,9 @@ Tableau n° 3 : schéma d’emploi 2024 de la mission CCE (périmètre courant, 
 | dont sorties pour retraite | 1 | 1 | 55 | 60 | 92 | 100 | 148 | 161 |
 | Entrées | 3 | 11 | 230 | 287 | 671 | 973 | 904 | 1 271 |
 | Variation des ETP (entrées moins sorties totales) | 1 | 3 | 0 | 10 | 41 | 45 | 42 | 58 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
@@ -619,10 +609,8 @@ Le plafond d’emplois du programme 126 – CESE a été augmenté d’1 ETPT en
 
 En loi de finances initiale pour 2024, les crédits de fonctionnement programmés pour l’ensemble de la mission étaient en baisse de 44 % pour les autorisations d’engagement (104,9 M€) et en hausse de 3,25 % pour les crédits de paiement (122,3 M€). Cette évolution dans la programmation s’explique notamment par des engagements importants en 2023 relatifs à des renouvellements de baux du Conseil d’État et les paiements prévus en 2024 des dépenses de travaux immobiliers.
 
-###### Tableau n° 4 : évolution des dépenses de fonctionnement de la mission
-
 <!-- tableau id=p025-t613 pages=25-26 -->
-Tableau n° 4 :  évolution des dépenses de fonctionnement de la mission
+- **Titre** : Tableau n° 4 :  évolution des dépenses de fonctionnement de la mission
 
 | En CP et en M€ | P 126 | P164 | P 165 | Mission |
 | --- | --- | --- | --- | --- |
@@ -667,10 +655,8 @@ Les mesures mises en place ces dernières années au titre de l’exemplarité e
 
 Enfin, les dépenses relatives à la restauration, également en hausse en 2023, sont en baisse en 2024 (- 0,3 M€), en raison d’activités de participation citoyenne moins soutenues.
 
-###### Tableau n° 5 : évolution de certaines dépenses de fonctionnement (en M€)
-
 <!-- tableau id=p027-t578 pages=27-28 -->
-Tableau n° 5 :  évolution de certaines dépenses de fonctionnement (en M€)
+- **Titre** : Tableau n° 5 :  évolution de certaines dépenses de fonctionnement (en M€)
 
 |  |  | 2023 | 2024 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
@@ -704,10 +690,8 @@ Après deux années marquées par l’inflation, la trajectoire des dépenses im
 
 En revanche, tant pour le programme 164 que pour le programme 165, les dépenses immobilières restent importantes du fait du poids des loyers. Ceux-ci représentent, en 2024, 62 % des coûts de fonctionnement immobilier pour le programme 164 (contre 57 % en 2023) et 68 % pour le programme 165 (égal à 2023). Les responsables de programmes devraient poursuivre leurs efforts lors de la renégociation des baux afin de limiter ce poids. Outre un effet d’éviction potentiel sur d’autres dépenses, il provoque en effet un fort impact sur la trajectoire budgétaire du fait des restes à payer importants.
 
-###### Tableau n° 6 : évolution des dépenses de fonctionnement immobilières (en €)
-
 <!-- tableau id=p028-t509 pages=28 -->
-Tableau n° 6 :  évolution des dépenses de fonctionnement immobilières (en €)
+- **Titre** : Tableau n° 6 :  évolution des dépenses de fonctionnement immobilières (en €)
 
 | Nature des dépenses | + | Exécution 2023 › AE | Exécution 2023 › CP | Exécution 2024 › AE | Exécution 2024 › CP | Écart 2023/2024 › AE | Écart 2023/2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -746,18 +730,16 @@ Tableau n° 6 :  évolution des dépenses de fonctionnement immobilières (en �
 |  | Eau | 17 443 | 17 572* | 1 % |
 | › P. 126 | Électricité | 367 183 | 331 112* | -10 % |
 |  | Total | 544 384 | 493 454 | -18 % |
-<!-- /tableau -->
 
-Source : responsables de programme *La consommation du mois de décembre fait l’objet d’une estimation basée sur la consommation de décembre 2023.
+- **Source** : responsables de programme *La consommation du mois de décembre fait l’objet d’une estimation basée sur la consommation de décembre 2023.
+<!-- /tableau -->
 
 #### D - Une forte croissance des dépenses d’investissement
 
 En loi de finances initiales pour 2024, les crédits d’investissement programmés pour l’ensemble de la mission étaient en baisse de 75 % pour les autorisations d’engagement (13,1 M€) et en hausse de 63,6 % pour les crédits de paiement (60,8 M€). Cette évolution est essentiellement due au paiement de travaux immobiliers pour lesquels des engagements significatifs étaient intervenus en 2023.
 
-###### Tableau n° 7 : évolution des dépenses d’investissement de la mission
-
 <!-- tableau id=p029-t502 pages=29 -->
-Tableau n° 7 :  évolution des dépenses d’investissement de la mission
+- **Titre** : Tableau n° 7 :  évolution des dépenses d’investissement de la mission
 
 | En M€ | Exécution 2023 › AE | Exécution 2023 › CP | LFI 2024 › AE | LFI 2024 › CP | Exécution 202413 › AE | Exécution 202413 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -765,9 +747,9 @@ Tableau n° 7 :  évolution des dépenses d’investissement de la mission
 | P 164 | 0,4 | 1,4 | 0,4 | 0,4 | 0,1 | 0,4 |
 | P 165 | 11,6 | 27,3 | 12,7 | 60,4 | 30,0 | 55,3 |
 | Mission | 16,5 | 30,6 | 13,1 | 60,8 | 32,9 | 60,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les responsables de programme et Chorus
+- **Source** : Cour des comptes d’après les responsables de programme et Chorus
+<!-- /tableau -->
 
 [^13]: 13 Les montants sont sensiblement différents des montants globaux retracés dans Chorus et utilisés pour l’analyse générale de l’exécution des crédits du fait des dépenses d’investissement du CESE qui n'y sont pas retranscrites.
 
@@ -797,10 +779,8 @@ Selon les données communiquées par les responsables de programme, le montant d
 
 Pour l’ensemble des programmes, les charges à payer concernent des factures émises tardivement par les prestataires.
 
-###### Tableau n° 8 : charges à payer par programme (en M€)
-
 <!-- tableau id=p031-t652 pages=31 -->
-Tableau n° 8 :  charges à payer par programme (en M€)
+- **Titre** : Tableau n° 8 :  charges à payer par programme (en M€)
 
 | Programme | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -808,9 +788,9 @@ Tableau n° 8 :  charges à payer par programme (en M€)
 | 164 | 0,8 | 1,1 | 1,5 |
 | 165 | 2,9 | 3,4 | 3,1 |
 | Total de la mission | 3,7 | 4,5 | 6,2 |
-<!-- /tableau -->
 
-Source : responsables de programme. * Données non communiquées en 2022 et 2023
+- **Source** : responsables de programme. * Données non communiquées en 2022 et 2023
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -819,10 +799,8 @@ Les restes à payer sont, pour leur part, en nette régression pour l’ensemble
 
 Cette évolution s’explique essentiellement par les renouvellements de baux immobiliers ainsi que par des dépenses d’opérations de travaux et des services aux bâtiments. Ainsi, pour le programme 164 – Cour des comptes et autres juridictions financières, la seule brique immobilière comprend 72,5 % des restes à payer. Pour sa part, le responsable du programme 165 – Conseil d’État et autres juridictions administratives indique que l’échéancier de décaissement de crédits de paiements pour couvrir les restes à payer constatés s’élève à 177,9 M€ jusqu’en 2028 (et années suivantes), ce qui est donc conforme aux modalités de consommation des AE et des CP. Enfin, le programme 126 - CESE précise que 0,9 M€ concernent des dépenses d’investissement engagées et non payées.
 
-###### Tableau n° 9 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p032-t291 pages=32 -->
-Tableau n° 9 :  restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 9 :  restes à payer en fin d’exercice (en M€)
 
 | Programme | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -830,9 +808,9 @@ Tableau n° 9 :  restes à payer en fin d’exercice (en M€)
 | 164 | 25,5 | 23,2 | 20,515 |
 | 165 | 201,7 | 219,4 | 178,5 |
 | Total de la mission | 230,6 | 245,3 | 201,5- |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Le montant des autorisations d’engagement dont le report est demandé sur 2025 par le programme 164 s’élève à 2 M€. Ces  reports ont vocation à financer le schéma immobilier des juridictions financières, notamment en ce qui concerne une provision non utilisée pour des baux dans le cadre de déménagements liés à la rationalisation du coût des sièges des CRTC (renouvellement de baux qui seront réalisés en 2025)16.
 

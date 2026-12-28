@@ -28,12 +28,10 @@ errata: []
 # Décembre 2015
 
 <!-- p. 3 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Le Conseil des prélèvements obligatoires est chargé d'apprécier l'évolution et l'impact économique, social et budgétaire de l'ensemble des prélèvements obligatoires, ainsi que de formuler des recommandations sur toute question relative aux prélèvements obligatoires (loi n°2005-358 du 20 avril 2005).
 
 <!-- p. 4 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 #### Les rapports du Conseil des prélèvements obligatoires
 
@@ -64,14 +62,12 @@ Mars 2008 Les prélèvements obligatoires des indépendants
 Mars 2007 La fraude aux prélèvements obligatoires et son contrôle
 
 <!-- p. 5 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Le Conseil des prélèvements obligatoires est présidé par M. Didier Migaud, Premier président de la Cour des comptes.
 
 Il comprend : M. Alain Pichon, président de chambre honoraire à la Cour des comptes, suppléant le Premier président de la Cour des comptes, En sont membres : M. Stéphane Austry, avocat associé en droit fiscal - Bureau Francis Lefebvre, M. François Auvigne, inspecteur général des finances, M. Jean-Pierre Balligand, co-président de l’Institut de la décentralisation, M. Frédéric Bonnevay, associé, Ricol Lasteyrie, Mme Danielle Bousquet, présidente du Haut Conseil à l'égalité entre les femmes et les hommes, M. Michel Braunstein, conseiller maître honoraire à la Cour des comptes, Mme Anne-Marie Brocas, présidente du Haut conseil pour l'avenir de l'assurance maladie, M. Matthieu Conan, professeur agrégé de droit public à l’université Paris-Ouest Nanterre La Défense, M. Guillaume Goulard, conseiller d'État, M. Jean-Marie Guerra, directeur de la réglementation, du recouvrement et du service de l'Agence centrale des organismes de sécurité sociale, M. Jean-Louis Idiart, ancien député, M. Pierre Joly, inspecteur général de l'Institut national de la statistique et des études économiques, M. Étienne Lehmann, professeur agrégé de sciences économiques à l’université Panthéon-Assas Paris II, Mme Claude Nocquet, conseiller doyen à la Cour de cassation, M. Philippe Renard, directeur de l'URSSAF Île-de-France, M. Henri Sterdyniak, directeur du département « économie de la mondialisation » à l’Observatoire français des conjonctures économiques.
 
 <!-- p. 6 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 6 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES
 
@@ -86,7 +82,6 @@ Ont également été entendus par les rapporteurs généraux les représentants 
 Les études préliminaires sont des documents de travail n'engageant pas en tant que tels le Conseil des prélèvements obligatoires. Ces études sont consultables sur le site internet www.ccomptes.fr/CPO .
 
 <!-- p. 7 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 <!-- sommaire -->
     - SOMMAIRE Introduction — p. 9
@@ -124,7 +119,6 @@ Les études préliminaires sont des documents de travail n'engageant pas en tant
 
 <!-- p. 8 -->
 <!-- entete-page: 8 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 <!-- sommaire -->
 - CHAPITRE III LE NÉCESSAIRE RECENTRAGE DE LA TVA SUR SA FINALITÉ BUDGÉTAIRE I. La sécurisation de la recette légalement due................................................................... — p. 226
@@ -142,7 +136,6 @@ Les études préliminaires sont des documents de travail n'engageant pas en tant
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 # Introduction
 
@@ -164,7 +157,6 @@ Compte tenu de ces enjeux, le Conseil des prélèvements obligatoires (CPO) a d�
 
 <!-- p. 10 -->
 <!-- entete-page: 10 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Les travaux du Conseil, qui ont donné lieu à six rapports particuliers thématiques, se sont articulés autour de la problématique suivante : soixante ans après sa création et dans un contexte de crise économique et de fortes tensions budgétaires, quelle peut être la place de la TVA dans le système des prélèvements obligatoires français ?
 
@@ -176,14 +168,12 @@ Le deuxième chapitre examine la pertinence de la TVA en tant qu’instrument d�
 
 <!-- p. 11 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 11 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Le troisième chapitre étudie les voies et moyens pour recentrer la TVA sur sa finalité budgétaire. En tenant compte du cadre juridique européen, il explore les pistes permettant de renforcer l’efficacité de cet impôt. Il montre en quoi des marges de progrès existent en matière de lutte contre la fraude et de prélèvement de l’impôt dû sur le commerce électronique. Il détaille enfin pourquoi la finalité budgétaire de la TVA doit être réaffirmée ainsi que les pistes envisageables si une augmentation de son rendement devait être recherchée.
 
 Dans chaque chapitre, le CPO identifie les pistes d’évolution permettant de simplifier et de sécuriser le cadre juridique, de renforcer la neutralité de l’impôt et d’améliorer son rendement budgétaire. Il précise le cas échéant à quelle échelle – nationale ou européenne – les réformes peuvent être conduites.
 
 <!-- p. 13 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 # Chapitre I
 
@@ -207,7 +197,6 @@ L’idée d’une taxe générale sur la consommation a été conçue en France 
 
 <!-- p. 14 -->
 <!-- entete-page: 14 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Après deux tentatives avortées3, la TVA fut finalement adoptée par l’article 1er de la loi n° 54-404 du 10 avril 1954 dans le cadre d’une réforme fiscale plus générale. Le texte retient cependant une conception minimaliste de l’assiette de l’impôt qui ne s’applique qu’aux assujettis de l’ancienne taxe sur la production, excluant ainsi les grossistes, les détaillants et les coopératives agricoles. Le taux ordinaire est fixé à 16,85 % (contre 20 % dans les précédents projets) et le taux réduit à 7,5 % (contre 9 % initialement). Le taux réduit s’applique aux produits qui étaient soumis à la taxe sur la production au taux de 5,5 % au 1er janvier 1954 et est étendu à d’autres produits4. La principale innovation mise en avant à l’époque est la possibilité pour les assujettis de déduire totalement l’impôt payé non seulement sur les matières premières mais aussi sur les investissements et sur les frais de production. Cette caractéristique est alors supposée assurer la neutralité de la TVA pour les assujettis.
 
@@ -217,7 +206,6 @@ C’est la loi n°66-10 du 6 janvier 1966 qui va supprimer 13 autres taxes indir
 
 <!-- p. 15 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 15 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Cette nouvelle réforme est destinée à préparer les entreprises françaises à l’entrée dans le marché commun, comme le souligne Louis Vallon, rapporteur général de la commission des finances de l’Assemblée nationale : « Notre prochaine et définitive entrée dans le Marché commun nous impose de disposer désormais d’une fiscalité indirecte qui ne gêne pas le développement de la productivité et permette à nos prix d’être concurrentiels. La taxe sur la valeur ajoutée, étendue au stade du commerce de détail, concilie la neutralité des droits de consommation et le rendement élevé des taxes sur le chiffre d’affaires. Elle est, en somme, une taxe générale sur les chiffres d’affaires, perçue à un taux qui peut d’ailleurs être assez élevé, une seule fois sur chaque produit, par paiements fractionnés effectués aux stades successifs de la production et du commerce»6.
 
@@ -231,7 +219,6 @@ Maurice Lauré était cependant conscient que l’assiette de la TVA ne correspo
 
 <!-- p. 16 -->
 <!-- entete-page: 16 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Une harmonisation progressive à l’échelle européenne
 
@@ -249,7 +236,6 @@ Pour l’ensemble de ces raisons, l’article 99 du traité CEE stipulait que «
 
 <!-- p. 17 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 17 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 En application de ces stipulations, le Conseil de la CEE a adopté deux directives 67/227/CEE10 et 67/228/CEE11 qui ont posé les bases du système commun de TVA. Le système a été perfectionné par l’adoption de la directive du 17 mai 197712 dite « sixième directive ».
 
@@ -263,7 +249,6 @@ La taxation des opérations intracommunautaires dans l’État membre de destina
 
 <!-- p. 18 -->
 <!-- entete-page: 18 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’actuel système commun de TVA, qui a été codifié dans une nouvelle directive TVA du 28 novembre 200615, demeure régi par ces grands principes.
 
@@ -285,7 +270,6 @@ Le taux de la taxe n’est pas harmonisé à l’échelle fédérale mais est d�
 
 <!-- p. 19 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 19 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### B - Un impôt encadré au niveau européen
 
@@ -305,7 +289,6 @@ La circonstance que les opérations en cause soient réalisées par un individu 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Toutefois, une personne effectuant des activités économiques n’est assujettie à la TVA que si elle effectue ces activités de façon indépendante, c’est-à-dire si elle les effectue sous sa propre responsabilité et jouit d’une certaine liberté dans son organisation. Les personnes liées à une société par un contrat de travail ou tout autre rapport juridique créant un lien de subordination, tels que des salariés, n’agissent pas de façon indépendante20. De même, une succursale, qui n’est pas une entité juridique distincte de la société dont elle relève et à laquelle la société rend des services, ne doit pas être considérée comme un assujetti en raison des coûts qui lui sont imputés par la société au titre des services qui lui sont ainsi rendus21. En revanche, les personnes qui ne sont pas dans un rapport de subordination avec la personne qui les rémunère sont regardées comme agissant de manière indépendante, même si elles agissent dans un cadre très contraint22.
 
@@ -317,7 +300,6 @@ Enfin, des opérations ne sont soumises à la TVA que si elles sont « effectué
 
 <!-- p. 21 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 21 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La notion de lien direct, qui est essentielle pour délimiter le champ d’application de la TVA, a été dégagée par la Cour de justice de l’Union européenne, notamment dans un arrêt du 8 mars 198824 et réaffirmée dans un arrêt du 3 mars 199425, par lequel elle a jugé qu’une prestation de services n’est effectuée à titre onéreux « que s’il existe entre le prestataire et le bénéficiaire un rapport juridique au cours duquel des prestations réciproques sont échangées, la rétribution perçue par le prestataire constituant la contre-valeur effective du service fourni au bénéficiaire ». L’existence d’un lien direct suppose donc la réunion de deux conditions : d’une part, l’opération doit bénéficier à un acquéreur ou preneur ou à des acquéreurs ou preneurs individualisés ; d’autre part, une relation nécessaire doit exister entre le niveau des avantages retirés par l’acquéreur ou preneur et la contre-valeur reçue par le fournisseur ou prestataire26.
 
@@ -329,7 +311,6 @@ Sont exonérées des opérations qui, par nature, entrent dans le champ d’appl
 
 <!-- p. 22 -->
 <!-- entete-page: 22 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Les principales catégories d’opérations exonérées28
 
@@ -353,7 +334,6 @@ Sont exonérées des opérations qui, par nature, entrent dans le champ d’appl
 
 <!-- p. 23 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 23 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Ainsi, les principales opérations exonérées concernent des prestations de services et de livraisons de biens qui n’étaient historiquement pas rendues à des preneurs établis dans des États autres que celui du prestataire ou ne donnaient pas lieu à des livraisons intracommunautaires, soit parce qu’il s’agissait d’opérations localisées (cas des livraisons ou locations d’immeubles), soit pour des raisons réglementaires ou de cloisonnement des marchés (prestations médicales et hospitalières, prestations d’enseignement, prestations financières). Par suite, les risques de distorsions de concurrence entre États membres tenant à l’existence d’exonérations étaient limités. L’approfondissement du marché intérieur – notamment dans le secteur financier – conduit aujourd’hui à nuancer cette affirmation.
 
@@ -371,7 +351,6 @@ La règle selon laquelle la base d’imposition est constituée par les sommes, 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Un « corridor » de taux en partie contraignant
 
@@ -389,7 +368,6 @@ Les principales catégories de biens et de services éligibles à un taux rédui
 
 <!-- p. 25 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 25 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Depuis la fin des années 1990, la France a été à l’origine de deux modifications de la législation européenne visant à étendre le périmètre du taux réduit de TVA à de nouveaux secteurs :
 
@@ -411,7 +389,6 @@ assujetti. Il est logique que la TVA ne puisse être déduite par l’utilisateu
 
 <!-- p. 26 -->
 <!-- entete-page: 26 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − l’utilisateur du bien ou le preneur du service doit lui-même être un assujetti agissant en tant que tel. À défaut, le bien livré ou le service fourni sort – au moins provisoirement – du circuit économique, et la taxe acquittée auprès du Trésor public n’est pas récupérable ; − ce bien ou ce service doit être utilisé par l’utilisateur du bien ou le
 
@@ -433,7 +410,6 @@ Les règles de territorialité de la TVA renvoient au lieu d’imposition des tr
 
 <!-- p. 27 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 27 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Le lieu d’imposition des transactions a donné lieu, depuis 198741, à de vifs débats entre la Commission européenne et les États membres, la première étant favorable au principe dit du « pays d’origine », les seconds étant partisans du principe dit du « pays de destination ». Un « régime transitoire », privilégiant le principe du pays de destination, avait été retenu. Dans son rapport de 2001, le Conseil des impôts s’était prononcé en faveur du maintien de ce régime dans la mesure où il permettait de maintenir une réelle autonomie des États membres dans le choix de TVA, d’assurer la sécurité de leurs recettes budgétaires et d’inciter les administrations nationales à un recouvrement efficace de l’impôt.
 
@@ -447,7 +423,6 @@ L’exonération de TVA vaut pour les exportations vers des personnes assujettie
 
 <!-- p. 28 -->
 <!-- entete-page: 28 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Jusqu’en 1993, les livraisons de biens entre États membres de la CEE suivaient un régime d’imposition à la TVA identique à celui des livraisons de biens à destination ou en provenance d’un pays tiers. La question du maintien de ce régime s’est posée à la suite de l’abolition des frontières fiscales au sein de la CEE, le 1er janvier 1993. L’abolition des frontières fiscales aurait dû conduire à appliquer aux opérations intracommunautaires des règles inspirées de celles applicables aux opérations internes. Compte tenu du fait que la TVA est normalement due par le fournisseur du bien, une option logique aurait consisté à imposer la livraison de biens dans l’État d’établissement du fournisseur, c’est-à-dire dans l’État de départ des biens, puis, en cas de livraison à un acquéreur assujetti, à autoriser ce dernier à déduire la TVA grevant ce bien dans l’État de destination.
 
@@ -463,7 +438,6 @@ Elle requérait donc, non seulement une harmonisation beaucoup plus poussée des
 
 <!-- p. 29 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 29 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Le régime transitoire de TVA applicable aux livraisons de biens
 
@@ -489,7 +463,6 @@ Face à la forte opposition des États membres, la Commission européenne, suivi
 
 <!-- p. 30 -->
 <!-- entete-page: 30 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 b) L’imposition des prestations de services : des règles récemment modifiées
 
@@ -511,7 +484,6 @@ publicité, activités de conseil, opérations bancaires, financières et d’as
 
 <!-- p. 31 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 31 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’abolition des frontières fiscales en 1993 n’a conduit à aucune modification des règles de territorialité des prestations de services issues de la sixième directive TVA. Toutefois, plusieurs facteurs ont conduit l’Union européenne à réexaminer les règles de territorialité.
 
@@ -529,7 +501,6 @@ En deuxième lieu, des distorsions de concurrence résultant des règles de terr
 
 <!-- p. 32 -->
 <!-- entete-page: 32 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 En troisième lieu, il est apparu que la règle de droit commun d’imposition dans l’État membre du prestataire reflétait de moins en moins la réalité et présentait en outre des risques en cas d’apparition de nouvelles catégories de prestations. Ce constat a conduit à une modification du lieu des prestations de services dans le sens d’une réduction des principales causes de distorsions.
 
@@ -541,7 +512,6 @@ Cette modification a connu deux étapes principales :
 
 <!-- p. 33 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 33 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 - par la directive du 12 février 200852, dont l’adoption a nécessité plusieurs années de négociation, du fait notamment de la résistance du Luxembourg, la règle de droit commun a été revue et des distorsions de concurrence au sein de l’Union européenne ont été corrigées.
 
@@ -561,7 +531,6 @@ rendus, non par voie hertzienne ou par réseau câblé, mais par voie électroni
 
 <!-- p. 34 -->
 <!-- entete-page: 34 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### C - Une harmonisation incomplète
 
@@ -579,7 +548,6 @@ Les États membres ne peuvent pas étendre le champ des dispositions couvertes p
 
 <!-- p. 35 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 35 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 1 - Les marges de manœuvre sur les taux
 
@@ -597,7 +565,6 @@ Certaines des catégories de biens et de services énumérés à l’annexe III 
 
 <!-- p. 36 -->
 <!-- entete-page: 36 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Au sein d’une catégorie de biens ou de services déterminée, les États membres peuvent choisir de n’appliquer un taux réduit qu’à certaines opérations, sans que le principe de neutralité de la taxe ne constitue des contraintes juridiques fortes. Cette possibilité introduit potentiellement une appréciation subjective là où la TVA est supposée être objective et frapper les productions équivalentes à un taux identique.
 
@@ -609,7 +576,6 @@ Faisant application de cette grille d’analyse, la Cour a par exemple jugé que
 
 <!-- p. 37 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 37 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### La jurisprudence du Conseil constitutionnel sur les taux réduits
 
@@ -623,7 +589,6 @@ La question se pose également de savoir s’il est possible d’appliquer à un
 
 <!-- p. 38 -->
 <!-- entete-page: 38 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Enfin, les règles relatives aux taux ne sont pas respectueuses du principe selon lequel des biens ou services substituables devraient se voir appliquer des taux de TVA identiques et sont, par conséquent, source de distorsions de concurrence.
 
@@ -637,7 +602,6 @@ En dépit des dispositions de la directive, le législateur national a autorisé
 
 <!-- p. 39 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 39 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Les marges de manœuvre sur le champ d’application de la taxe
 
@@ -659,7 +623,6 @@ En ce qui concerne les assujettis qui effectuent à la fois des opérations ouvr
 
 <!-- p. 40 -->
 <!-- entete-page: 40 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − soit les obliger à recourir à la règle de l’affectation, qui consiste à déterminer, au cas par cas, la proportion du bien ou du service acheté qui est utilisé pour la réalisation d’opérations imposées à la TVA, ou à celle du prorata de déduction, qui consiste à considérer que tous les biens et les services achetés sont utilisés dans la même proportion pour la réalisation d’opérations imposées à la TVA, de manière globale ou différenciée par secteur d’activité ; − soit les autoriser à recourir à la règle de leur choix.
 
@@ -675,7 +638,6 @@ Alors même que les dispositions de la directive relatives au droit à déductio
 
 <!-- p. 41 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 41 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Si cette interprétation de la directive est notamment justifiée par le fait que les États membres disposent d’une marge de manœuvre importante dans la fixation des règles du droit à déduction, il demeure qu’elle heurte le principe de neutralité de la TVA et conduit à traiter différemment des sociétés selon que ses succursales sont établies dans le même État membre ou dans d’autres États membres.
 
@@ -691,7 +653,6 @@ Des marges de manœuvre sont laissées aux États membres pour alléger les obli
 
 <!-- p. 42 -->
 <!-- entete-page: 42 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 En outre, les États membres peuvent prendre des mesures additionnelles pour éviter la fraude, à condition qu’elles n’aboutissent pas à traiter défavorablement les opérations entre États membres et ne donnent pas lieu à des formalités liées au passage d’une frontière.
 
@@ -709,7 +670,6 @@ A l’occasion de la conférence intergouvernementale portant sur un traité con
 
 <!-- p. 43 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 43 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Plusieurs facteurs renforcent le caractère contraignant de cette règle de vote : le caractère stratégique, lié à la souveraineté, des questions fiscales ; l’élargissement de l’Union européenne, qui est passée de quinze à vingt-huit États membres au cours des dix dernières années ; enfin, les divergences de vues parfois importantes entre les États membres, y compris en matière de TVA.
 
@@ -725,7 +685,6 @@ La Cour estime que le bon fonctionnement de ce système implique que les disposi
 
 <!-- p. 44 -->
 <!-- entete-page: 44 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La jurisprudence de la Cour, abondante et particulièrement complexe, est régulièrement critiquée par les praticiens de la TVA85. En dépit de la relative stabilité du cadre juridique de la TVA, la Cour rend en effet fréquemment des arrêts en cette matière, parfois sans conclusion de l’avocat général. Selon la Commission européenne, elle aurait rendu, depuis 1977, environ 750 arrêts dans lesquels elle interprète la directive et 70 pour la seule année 2014.
 
@@ -737,7 +696,6 @@ Si la Commission estime qu’un État membre a manqué à l’obligation de tran
 
 <!-- p. 45 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 45 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 3 - Les questions encore en suspens
 
@@ -757,7 +715,6 @@ Une première proposition de directive visait, conformément à l’article 176 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Une deuxième proposition de directive visait à réformer le régime de TVA des opérations bancaires et financières. Alors que son ambition était limitée, puisqu’elle consistait, d’une part, à préciser les catégories de prestations taxables de plein droit et, d’autre part, à obliger les États membres à offrir aux établissements financiers la possibilité d’opter pour l’assujettissement à la TVA de leurs opérations, la proposition de directive s’est heurtée à l’opposition de nombreux États membres, peu désireux de voir se réduire les recettes liées aux rémanences de taxe. Si la proposition de directive n’a pas formellement été retirée, elle n’est plus discutée au niveau du Conseil de l’Union européenne.
 
@@ -775,7 +732,6 @@ Or ces prestations sont rendues, non pas seulement à des clients non assujettis
 
 <!-- p. 47 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 47 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Il en va de même des opérations d’assurance et de réassurance et des opérations effectuées par les courtiers et intermédiaires en assurance, qui, en vertu de l’article 135, paragraphe 1, point a, de la directive TVA, transposé au 2° de l’article 261 C du code général des impôts, sont exonérées de TVA sans possibilité d’option, y compris lorsqu’elles sont rendues à des assurés assujettis à la TVA.
 
@@ -791,7 +747,6 @@ Si plusieurs mesures opérationnelles ont été mises en œuvre sous l’impulsi
 
 <!-- p. 48 -->
 <!-- entete-page: 48 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ## II - Une ressource dynamique mais fragile
 
@@ -809,7 +764,6 @@ La TVA est ainsi la première source de financement de l’État, représentant 
 
 <!-- p. 49 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 49 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 1 : Produits des principaux impôts estimés en 2016 (en Md€)
 
@@ -823,7 +777,6 @@ Depuis 2006, la TVA est mobilisée pour assurer le financement des relations Ét
 
 <!-- p. 50 -->
 <!-- entete-page: 50 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### L’affectation d’une fraction de TVA à la sécurité sociale
 
@@ -845,7 +798,6 @@ La loi de finances pour 2015 a modifié à la baisse la fraction de TVA affecté
 
 <!-- p. 51 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 51 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Ainsi, la TVA constitue désormais un véhicule budgétaire « ordinaire » des relations financières entre l’État et la sécurité sociale. Cela ne tient pas tant à l’absence de « transférabilité » des autres grands impôts d’État qu’à la facilité de l’utilisation de la TVA pour ces transferts. Le caractère peu volatile de l’assiette de la TVA (cf. infra) permet de ne pas exposer la sécurité sociale à un risque de recette. Le fort rendement de la taxe, de même que la régularité de son recouvrement tout au long de l’année, permettent d’absorber l’affectation d’un montant important à la sécurité sociale sans affecter trop fortement la part de l’impôt revenant à l’État. Le transfert de 12,69 Md€ en 2014 aurait ainsi représenté plus de 18 % du produit de l’impôt sur le revenu et 36 % de celui de l’impôt des sociétés.
 
@@ -857,7 +809,6 @@ Après une période de baisse progressive jusqu’en 2001 due notamment aux bais
 
 <!-- p. 52 -->
 <!-- entete-page: 52 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 2 : Part de la TVA dans les recettes fiscales du budget général de l’État
 
@@ -875,7 +826,6 @@ La part de la TVA dans les recettes fiscales du budget de l’État s’en trouv
 
 <!-- p. 53 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 53 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Depuis 2009, le poids de la TVA dans les recettes fiscales de l’État semble se stabiliser autour de 50 %. La réaction de l’impôt sur les sociétés à la crise de 2009 a contribué à fortement accroître la part de la TVA dans les recettes fiscales, malgré la très nette baisse de la recette de TVA en 2009 (-9,63 % de recette brute et -5,95 % de recette nette94).
 
@@ -891,7 +841,6 @@ Source : CPO (données : lois de règlement, Insee (inflation et PIB base 2010).
 
 <!-- p. 54 -->
 <!-- entete-page: 54 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Dans la période récente, malgré la reprise de la progression de la recette de la TVA à partir de 2011 après la chute conjoncturelle de 2009, le produit de la TVA budgétaire96 n’a toujours pas retrouvé son niveau d’avant la crise de 2008-2009 en euros constants (193,75 Md€ de recette brute et 146,50 Md€ de recette nette en 2007).
 
@@ -907,7 +856,6 @@ La réalisation d’analyses ex post (appelées post-mortem) pour les principaux
 
 <!-- p. 55 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 55 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Les prévisions de TVA
 
@@ -923,7 +871,6 @@ La comparaison de la prévision initiale de loi de finances avec la réalisation
 
 <!-- p. 56 -->
 <!-- entete-page: 56 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 5 : Écarts de la prévision de recette brute de TVA par rapport à la réalisation constatée en loi de règlement
 
@@ -937,7 +884,6 @@ En 1992 et 1993, l’écart de la prévision a été particulièrement net, puis
 
 <!-- p. 57 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 57 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 De même, les recettes de TVA ont fortement réagi à la dégradation de la conjoncture en 2009 (croissance négative du PIB en volume de -2,9 %). La recette de TVA a en effet reculé de 11,4 Md€ par rapport à 2008 pour s’établir à 118,45 Md€. Ce recul avait été anticipé par les lois de finances rectificatives successives (-2,5 Md€ en LFR 1 ; -3,5 Md€ en LFR 2 ; -9,7 Md€ en LFR 3), qui avaient même légèrement surestimé la moins-value. Deux mesures nouvelles ont eu une incidence notable sur les recettes de TVA. D’une part, l’entrée en vigueur du taux réduit de TVA dans la restauration au 1er juillet 2009 a entraîné de moindres recettes de TVA, estimées à 1,3 Md€ en 2009 et à 3 Md€ en année pleine (cf. infra). D’autre part, les mesures fiscales du plan de relance de l’économie ont entraîné une perte de recettes de l’ordre de 6,5 Md€ de TVA98.
 
@@ -947,7 +893,6 @@ Ainsi, l’observation comparée des erreurs de prévision de la loi de finances
 
 <!-- p. 58 -->
 <!-- entete-page: 58 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 6 : Comparaison des erreurs de prévision du PIB, de la recette nette de TVA et des autres recettes fiscales entre la loi de finances initiale et la loi de règlement
 
@@ -959,7 +904,6 @@ Pour autant, s’agissant de la TVA, l’évolution de la structure des emplois 
 
 <!-- p. 59 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 59 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Selon Lafféter et Pak99, l’élasticité observée de l’évolution spontanée de la recette de TVA au PIB paraît quasiment unitaire sur longue période : 1,10 à court terme et 1,06 à long terme100 (cf. infra). En construction budgétaire, la prévision d’évolution spontanée de TVA est réputée avoir un coefficient d’élasticité unitaire à l’évolution des emplois taxables. L’analyse des informations publiées dans les documents budgétaires montre en réalité que l’élasticité retenue est proche de l’unité sans être strictement unitaire. En 2009 et 2010, elle était respectivement de 1,8 et 1,6 pour tenir compte d’une sur-réaction des emplois taxables à la dégradation de la conjoncture, avant de revenir à l’unité en 2011, 2013 et 2014. La composante de la croissance spontanée qui s’écarte de la croissance des emplois taxables, comme en 2012, n’est pas explicitée dans les documents budgétaires. Cette élasticité est moins forte que pour d’autres impôts, l’impôt sur les sociétés en particulier.
 
@@ -975,7 +919,6 @@ La DGFiP, qui collecte 90 % de la recette, est compétente en matière de « TVA
 
 <!-- p. 60 -->
 <!-- entete-page: 60 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 En dépit de cette dualité administrative, le coût de collecte de la TVA est inférieur à celui des autres grands impôts en raison de l’externalisation partielle de ses coûts de recouvrement à ses assujettis.
 
@@ -1008,7 +951,6 @@ L’efficience de la gestion est mesurée par le taux d’intervention qui rappo
 
 <!-- p. 61 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 61 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La généralisation des téléprocédures permet de réduire significativement les coûts de gestion de la TVA. Depuis le 1er octobre 2014103, toutes les entreprises sont en effet tenues de télédéclarer et télépayer la taxe. Ces procédures présentent au moins deux avantages. D’une part, elles permettent une meilleure sécurisation des paiements, en termes de fiabilité et de lutte contre les impayés. D’autre part, leurs coûts de traitement sont moindres pour les services.
 
@@ -1022,7 +964,6 @@ Source : CPO (données DGFiP).
 
 <!-- p. 62 -->
 <!-- entete-page: 62 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Si le taux d’intervention est inférieur pour la TVA à celui d’autres impôts, il n’en reste pas moins que des surcoûts sont attachés à l’existence de deux réseaux de recouvrement. Comme l’a déjà souligné la Cour des comptes, cette dualité constitue une survivance historique et ne se justifie pas en termes d’efficience. Une rationalisation du recouvrement devrait être engagée qui consisterait à confier le recouvrement de la totalité de l’impôt à la DGFiP.
 
@@ -1044,16 +985,13 @@ La TVA nette des remboursements et dégrèvements atteint 6,9 % du PIB en 2014 e
 
 <!-- p. 63 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 63 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 148,1 Md€ en 2014 en comptabilité nationale et une recette nette pour l’État de 138,35 Md€ en 2014, la TVA constitue toujours la première recette fiscale en valeur et le deuxième prélèvement obligatoire après les cotisations sociales.
 
 Malgré cela, la TVA n’a pas contribué à la croissance du taux de prélèvements obligatoires en France au PIB, puisque sa part dans le PIB a chuté de près de deux points, passant de 8,6 % du PIB en 1970 à 6,9 % en 2014.
 
-##### Tableau n° 2 : Décomposition du taux de prélèvements obligatoires
-
 <!-- tableau id=p063-t305 pages=63 -->
-Tableau n° 2 : Décomposition du taux de prélèvements obligatoires
+- **Titre** : Tableau n° 2 : Décomposition du taux de prélèvements obligatoires
 
 | en % du PIB | en % du PIB | en % du PIB | 1970 | 1975 | 1980 | 1985 | 1990 | 1995 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1066,15 +1004,14 @@ Tableau n° 2 : Décomposition du taux de prélèvements obligatoires
 |  | 15,5 | 15,8 | 16,1 | 16,2 | 16,5 | 16,8 | 17,0 |  |
 |  | 20,4 | 19,8 | 18,7 | 19,9 | 20,7 | 21,4 | 21,0 |  |
 |  | 43,1 | 42,8 | 41,3 | 42,6 | 43,8 | 44,7 | 44,9 |  |
-<!-- /tableau -->
 
-Source : CPO (données : OCDE, Insee (base 2010).
+- **Source** : CPO (données : OCDE, Insee (base 2010).
+<!-- /tableau -->
 
 La part de la TVA dans les prélèvements obligatoires n’a cependant cessé de décroître depuis son point haut en 1969 (26,8 %) pour atteindre 15,3 % en 2014, alors que le taux de prélèvements obligatoires en France progressait dans le même temps pour atteindre 44,9 % cette même année. Au cours de la période considérée, la contribution de la TVA au financement des administrations publiques a ainsi diminué de 10 points, traduisant la faible mobilisation de cet outil pour assurer les besoins de financement nouveaux des administrations publiques ou à des fins de consolidation budgétaire. La progression des dépenses publiques au cours de la période ayant majoritairement concerné les administrations de sécurité sociale, l’augmentation des prélèvements obligatoires a principalement porté sur les prélèvements sociaux.
 
 <!-- p. 64 -->
 <!-- entete-page: 64 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 8 : Part de la TVA dans les prélèvements obligatoires (1965-2013)
 
@@ -1088,7 +1025,6 @@ Sur le seul périmètre de l’OCDE, la généralisation quasi-complète de la T
 
 <!-- p. 65 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 65 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 9 : Part de la TVA dans le PIB
 
@@ -1102,7 +1038,6 @@ Au sein de l’OCDE comme des États européens, la part de la TVA demeure syst�
 
 <!-- p. 66 -->
 <!-- entete-page: 66 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 10 : Part de la TVA dans les prélèvements obligatoires
 
@@ -1116,7 +1051,6 @@ Ce constat ne signifie pas pour autant que les « anciens », soit les États eu
 
 <!-- p. 67 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 67 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 11 : Évolution comparée du poids de la TVA dans les prélèvements obligatoires et du taux de prélèvements obligatoires
 
@@ -1134,7 +1068,6 @@ Cependant, une augmentation importante des taux dans la période avant-crise peu
 
 <!-- p. 68 -->
 <!-- entete-page: 68 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La TVA a été utilisée de manière massive comme un instrument de consolidation budgétaire en situation de crise et pour faire face à la contraction des bases fiscales plus sensibles à la conjoncture. Ainsi, entre 2008 et 2015, les taux normaux de TVA ont augmenté en moyenne de 2,3 points au sein de l’Union européenne à 28. L’augmentation est moindre pour les pays de la zone Euro (+ 1,9 point) et de l’OCDE (+ 1,2 point).
 
@@ -1150,7 +1083,6 @@ Le Royaume-Uni a mobilisé la TVA à la fois comme un instrument de relance et c
 
 <!-- p. 69 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 69 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 15 %) de manière à soutenir la consommation, avant de le relever à 20 % en 2011. L’Irlande a relevé son taux normal de deux points en 2012 pour le porter à 23 %. Il en est de même pour les Pays-Bas au 1er octobre 2012 où il a été  porté à 21 %.
 
@@ -1170,7 +1102,6 @@ taux normal ou intermédiaire, les taux réduits) ;
 
 <!-- p. 70 -->
 <!-- entete-page: 70 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − le taux moyen pondéré correspond au rapport entre les recettes de
 
@@ -1194,14 +1125,11 @@ Le taux nominal normal de TVA en France (20 %) se situe, en 2015, en deçà de l
 
 <!-- p. 71 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 71 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La France a ainsi le cinquième taux normal de TVA le plus faible au sein de l’Union européenne derrière le Luxembourg (17 % depuis le 1er janvier 2015109), Malte (18 %), Chypre (19 %) et l’Allemagne (19 %). Quatre autres États ont un taux normal de TVA de 20 % : l’Autriche, la Bulgarie, l’Estonie, la Slovaquie et le Royaume-Uni.
 
-##### Tableau n° 3 : Taux de TVA appliqués dans l’Union européenne en 2015
-
 <!-- tableau id=p071-t260 pages=71 -->
-Tableau n° 3 : Taux de TVA appliqués dans l’Union européenne en 2015
+- **Titre** : Tableau n° 3 : Taux de TVA appliqués dans l’Union européenne en 2015
 
 |  | Taux super réduit | Taux réduit | Taux normal | Taux parking* |
 | --- | --- | --- | --- | --- |
@@ -1233,15 +1161,14 @@ Tableau n° 3 : Taux de TVA appliqués dans l’Union européenne en 2015
 | Slovaquie |  | 10 | 20 |  |
 | Slovénie |  | 9,5 | 22 |  |
 | Suède |  | 6 / 12 | 25 |  |
-<!-- /tableau -->
 
-Source : Commission européenne. *Nota : les taux dits « parking » s’appliquent à des biens et des services non repris à l’annexe H de la sixième directive TVA, pour lesquels certains États membres appliquaient au 1er janvier 1991 des taux réduits. Ces États membres ont été autorisés à maintenir l’application de ces taux réduits à titre transitoire.
+- **Source** : Commission européenne. *Nota : les taux dits « parking » s’appliquent à des biens et des services non repris à l’annexe H de la sixième directive TVA, pour lesquels certains États membres appliquaient au 1er janvier 1991 des taux réduits. Ces États membres ont été autorisés à maintenir l’application de ces taux réduits à titre transitoire.
+<!-- /tableau -->
 
 [^109]: 109 Jusqu’en 2015, le taux normal de TVA était fixé à 15 % au Luxembourg, soit le minimum autorisé.
 
 <!-- p. 72 -->
 <!-- entete-page: 72 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Alors que la France présentait historiquement un niveau élevé de taux nominaux de TVA, le différentiel de taux avec les autres pays européens s’est progressivement réduit dans les années 1990, pour converger vers le niveau français dans les années 2000. Hormis la hausse de deux points en 1995, la France a très faiblement mobilisé la TVA pour financer ses déficits publics, à l’inverse de la plupart des autres pays.
 
@@ -1257,7 +1184,6 @@ Le XIXe rapport du Conseil des impôts sur la TVA estimait en 2001 qu’une harm
 
 <!-- p. 73 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 73 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Ainsi, de hauts niveaux de TVA semblent caractériser les pays européens, y compris ceux non membres de l’Union européenne. Le taux normal en vigueur en Islande est désormais de 24 %, après avoir été abaissé de 1,5 point au 1er janvier 2015, tandis que celui en vigueur en Norvège (25 %) est aligné avec ses principaux voisins (Suède, Danemark). La Hongrie a un taux normal de 27 %, dépassant le taux plafond de 25 %111. Après avoir abaissé son taux normal de TVA de 5 points en 2006 (de 25 % à 20 %), la Hongrie l’a relevé de sept points en deux étapes : 5 points en 2009 et deux points en 2011.
 
@@ -1269,7 +1195,6 @@ Source : CPO (données : OCDE, Eurostat).
 
 <!-- p. 74 -->
 <!-- entete-page: 74 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 b) Un taux moyen pondéré parmi les plus faibles de l’Union européenne
 
@@ -1285,7 +1210,6 @@ L’écart de TVA entre le taux moyen pondéré de 15,4 % en 2014 et le taux nom
 
 <!-- p. 75 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 75 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Le Danemark présente un écart nul entre le taux moyen pondéré et le taux nominal normal (25 %) en raison de l’absence d’application de taux réduits. Le Danemark applique cependant un taux zéro sur une liste limitée de produits et de services, qui n’est pas inclus dans le calcul du taux moyen pondéré global.
 
@@ -1297,7 +1221,6 @@ La France présente également un taux réduit moyen pondéré faible (5,7 % en 
 
 <!-- p. 76 -->
 <!-- entete-page: 76 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 17 : Taux réduit moyen pondéré dans l’UE en 2013
 
@@ -1321,7 +1244,6 @@ L’écart de TVA entre le taux effectif et le taux nominal normal atteint sept 
 
 <!-- p. 77 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 77 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’augmentation de deux points du taux normal de TVA entre 1995 et 2000 a contribué à réduire cet écart, avant qu’il ne progresse à nouveau au cours des années 2000 et 2010 au gré des baisses sectorielles ciblées de taux de TVA (cf. infra).
 
@@ -1343,7 +1265,6 @@ Ces mesures doivent être interprétées avec une grande prudence. L’absence d
 
 <!-- p. 78 -->
 <!-- entete-page: 78 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Tableau n° 4 : Évaluation du rendement potentiel total de la TVA
 
@@ -1369,7 +1290,6 @@ L’évaluation du cabinet CASE, réalisée en 2014, considère que le VAT gap s
 
 <!-- p. 79 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 79 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 (12,6 Md€) dans son évaluation macroéconomique de l’économie non observée. Dans une étude plus récente et pour tenir compte des observations méthodologiques formulées par la DG Trésor114, le cabinet CASE a revu à la baisse ses estimations d’écart de TVA pour la France : 14,8 Md€ en 2012 et 14,1 Md€ en 2013.
 
@@ -1385,7 +1305,6 @@ Selon le calcul réalisé par l’OCDE115, la France affiche un indicateur de re
 
 <!-- p. 80 -->
 <!-- entete-page: 80 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 18 : Évolution de l’indicateur de rendement de la France
 
@@ -1399,7 +1318,6 @@ Selon les données de l’OCDE, le Royaume-Uni a un coefficient de VRR (0,40) pl
 
 <!-- p. 81 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 81 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 19 : L’indicateur de rendement dans l’OCDE (2012)
 
@@ -1417,7 +1335,6 @@ La GST présente les principales caractéristiques de la TVA avec l’applicatio
 
 <!-- p. 82 -->
 <!-- entete-page: 82 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Le Luxembourg a quant à lui un positionnement très atypique en termes de niveau de VRR. Ce pays affiche un VRR supérieur à l’unité, en raison du poids des services financiers dans son économie, situés hors du champ d’application ou exonérés de la TVA et n’ouvrant pas droit à déduction, ainsi que de son positionnement dans les services électroniques du fait d’un taux de TVA particulièrement faible (15 % jusqu’au 31 décembre 2014). Aussi une partie de la TVA collectée au Luxembourg ne provient-elle pas d’une consommation domestique mais résulte de transactions transfrontalières taxées à la TVA au Luxembourg. La modification du régime juridique de taxation des services électroniques au 1er janvier 2015 devrait conduire à la baisse du VRR luxembourgeois.
 
@@ -1429,7 +1346,6 @@ Selon les évaluations du cabinet CASE pour la Commission européenne, la France
 
 <!-- p. 83 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 83 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 20 : Policy gap et VAT gap dans l’UE (moyenne 2009-2012)
 
@@ -1447,12 +1363,9 @@ Dix taux de TVA sont applicables sur le territoire français. Outre les quatre t
 
 <!-- p. 84 -->
 <!-- entete-page: 84 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 5 : Taux de TVA applicables en France en 2015
 
 <!-- tableau id=p084-t248 pages=84 -->
-Tableau n° 5 : Taux de TVA applicables en France en 2015
+- **Titre** : Tableau n° 5 : Taux de TVA applicables en France en 2015
 
 |  | Taux normal | Taux normal | Taux intermédiaire | Taux intermédiaire | Taux réduit | Taux réduit | Taux super réduit | Taux super réduit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1465,9 +1378,9 @@ Tableau n° 5 : Taux de TVA applicables en France en 2015
 | ›› Réunion |  |  |  |  |  | 1,75 % |  |  |
 | › Guyane, Mayotte |  | TVA non |  | TVA non |  | TVA non |  | TVA non |
 | › |  | appliquée |  | appliquée |  | appliquée |  | appliquée |
-<!-- /tableau -->
 
-Note : les cases bleutées correspondent aux taux réduits. Source : Code général des impôts.
+- **Note** : les cases bleutées correspondent aux taux réduits. Source : Code général des impôts.
+<!-- /tableau -->
 
 Le taux normal, qui représente environ 65 % de l’assiette taxable de TVA120, apporte 84 % de la recette nette de TVA selon les retraitements issus de la comptabilité nationale. La contribution du taux normal à la recette nette est plus faible pour les ménages (82 %, pour une assiette de TVA à taux normal de 61 %) en raison de l’application plus nombreuse de taux réduits qui leur sont destinés que pour les autres secteurs. Le secteur des administrations publiques est le principal contributeur au taux super-réduit de 2,1 % principalement en raison de l’application de ce taux aux médicaments remboursables.
 
@@ -1475,12 +1388,9 @@ Le taux normal, qui représente environ 65 % de l’assiette taxable de TVA120, 
 
 <!-- p. 85 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 85 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 6 : Décomposition de la recette budgétaire de TVA nette par taux en métropole en 2014
 
 <!-- tableau id=p085-t206 pages=85 -->
-Tableau n° 6 : Décomposition de la recette budgétaire de TVA nette par taux en métropole en 2014
+- **Titre** : Tableau n° 6 : Décomposition de la recette budgétaire de TVA nette par taux en métropole en 2014
 
 | Ensemble | Montant (en Md€) | % |
 | --- | --- | --- |
@@ -1489,9 +1399,9 @@ Tableau n° 6 : Décomposition de la recette budgétaire de TVA nette par taux e
 | Taux intermédiaire (10 %) | 10,97 | 8 % |
 | Taux réduit (5,5 %) | 9,63 | 7 % |
 | Taux super-réduit (2,1 %) | 0,81 | 1 % |
-<!-- /tableau -->
 
-Source : CPO, à partir du modèle TVA de la DG Trésor et de la comptabilité nationale 2012 (base 2010) à législation 2014.
+- **Source** : CPO, à partir du modèle TVA de la DG Trésor et de la comptabilité nationale 2012 (base 2010) à législation 2014.
+<!-- /tableau -->
 
 ##### 2 - L’importance des mesures dérogatoires
 
@@ -1507,7 +1417,6 @@ Les taux réduits et intermédiaires de TVA font l’objet d’une présentation
 
 <!-- p. 86 -->
 <!-- entete-page: 86 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Concernant plus spécifiquement la TVA, le critère de distinction entre les taux réduits considérés comme des dépenses fiscales et ceux qui ne le sont pas est défini de manière relativement flou. En effet, le critère posé est le suivant :
 
@@ -1525,14 +1434,11 @@ comme “des dispositions législatives ou réglementaires dont la mise en œuvr
 
 <!-- p. 87 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 87 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 fiscales s’élèverait à 24,7 Md€, portant ainsi le coût pour le budget de l’État de l’ensemble des mesures dérogatoires en matière de TVA à 47,6 Md€.
 
-##### Tableau n° 7 : Synthèse des mesures dérogatoires relatives à la TVA
-
 <!-- tableau id=p087-t236 pages=87 -->
-Tableau n° 7 : Synthèse des mesures dérogatoires relatives à la TVA
+- **Titre** : Tableau n° 7 : Synthèse des mesures dérogatoires relatives à la TVA
 
 | Nature des mesures dérogatoires | Nombre | Montant V&M (M€) | Montant CPO (M€) |
 | --- | --- | --- | --- |
@@ -1553,9 +1459,9 @@ Tableau n° 7 : Synthèse des mesures dérogatoires relatives à la TVA
 | Autres | 2 | n/a | 21 |
 | Sous-total autres mesures dérogatoires | 104 | n/a | 24 701 |
 | Total général | 145 | n/a | 47 583 |
-<!-- /tableau -->
 
-Note : L’évaluation du CPO est fondée sur le coût de la mesure en comparaison de l’application du taux normal de TVA. Source : CPO, d’après le tome II du rapport relatif à l’évaluation des voies et moyens (V&M dans le tableau) annexé au PLF pour 2016, direction de la législation fiscale, Rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (2011).
+- **Note** : L’évaluation du CPO est fondée sur le coût de la mesure en comparaison de l’application du taux normal de TVA. Source : CPO, d’après le tome II du rapport relatif à l’évaluation des voies et moyens (V&M dans le tableau) annexé au PLF pour 2016, direction de la législation fiscale, Rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (2011).
+<!-- /tableau -->
 
 Les dépenses fiscales en matière de TVA représentent 21,76 % de la totalité des dépenses fiscales (81,93 Md€). La dépense fiscale de TVA rapportée à la recette nette (12,5 % en 2015) paraît faible en comparaison avec le poids des dépenses fiscales dans les autres impôts (IR seul 49,2 % ; IR+IS : 36,1 %124 ; TICPE : 26,1 %). Cependant cette faiblesse relative doit plus à l’absence d’exhaustivité des dépenses fiscales prises en compte et à leur sous-évaluation qu’à une moindre utilisation des mesures dérogatoires de TVA.
 
@@ -1563,7 +1469,6 @@ Les dépenses fiscales en matière de TVA représentent 21,76 % de la totalité 
 
 <!-- p. 88 -->
 <!-- entete-page: 88 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 21 : Utilisation des dépenses fiscales par principaux impôts en 2015
 
@@ -1577,14 +1482,11 @@ agricoles. L’évaluation du crédit d’impôt recherche et du crédit d’imp
 
 <!-- p. 89 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 89 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 de la période, dont l’application du taux réduit (puis du taux intermédiaire) sur la restauration en 2009.
 
-##### Tableau n° 8 : Évolution du nombre et du montant des dépenses fiscales relatives à la TVA (2001-2015)
-
 <!-- tableau id=p089-t236 pages=89 -->
-Tableau n° 8 : Évolution du nombre et du montant des dépenses fiscales relatives à la TVA (2001-2015)
+- **Titre** : Tableau n° 8 : Évolution du nombre et du montant des dépenses fiscales relatives à la TVA (2001-2015)
 
 |  | Nombre de dépenses fiscales | Montant des dépenses fiscales (en Md€) |
 | --- | --- | --- |
@@ -1604,15 +1506,14 @@ Tableau n° 8 : Évolution du nombre et du montant des dépenses fiscales relati
 | 2014 | 41 | 17,98 |
 | 2015 | 41 | 17,83 |
 | 2016 | 41 | 17,57 |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale, évaluation des PLF successifs, calcul selon la méthodologie retenue par le tome II du rapport relatif à l’évaluation des voies et moyens.
+- **Source** : Direction de la législation fiscale, évaluation des PLF successifs, calcul selon la méthodologie retenue par le tome II du rapport relatif à l’évaluation des voies et moyens.
+<!-- /tableau -->
 
 Sur les 41 dépenses fiscales recensées par le tome II du rapport relatif à l’évaluation des voies et moyens en matière de TVA, 19 concernent des taux réduits et représentent 70 % du montant total des dépenses fiscales concernées. Si l’on y ajoute les dépenses fiscales liées à l’application du taux particulier à 2,1 % (3,0 Md€ selon le Gouvernement et 7,3 Md€ selon le CPO en utilisant systématiquement comme référence de calcul le taux normal de 20 %), les taux réduits représentent 85 % des dépenses fiscales recensées.
 
 <!-- p. 90 -->
 <!-- entete-page: 90 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 22 : Incidence des mesures de TVA en année pleine sur le budget de l’État par type de mesures (en M€ courants)
 
@@ -1632,7 +1533,6 @@ Au sens strict, la fraude fiscale correspond au délit défini à l’article 17
 
 <!-- p. 91 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 91 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − d’omission volontaire d’accomplissement d’un acte déclaratif dans les délais prescrits ; − de dissimulation volontaire d’une part des sommes sujettes à l’impôt ;
 
@@ -1656,7 +1556,6 @@ Ces deux notions ne doivent pas être confondues avec l’optimisation, qui conc
 
 <!-- p. 92 -->
 <!-- entete-page: 92 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’optimisation consiste donc à tirer parti des possibilités offertes par la législation, en utilisant éventuellement ses failles ou son imprécision et y compris en l’interprétant dans un sens que le législateur n’avait pas nécessairement prévu, pour réduire les prélèvements dus, tout en restant dans la légalité. L’optimisation consiste donc, pour le contribuable, à faire le meilleur usage possible des règles existantes en matière de prélèvements obligatoires et à profiter de certains effets d’aubaine générés par la combinaison de plusieurs dispositions.
 
@@ -1670,7 +1569,6 @@ Source : CPO, La fraude aux prélèvements obligatoires et son contrôle, 2007.
 
 <!-- p. 93 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 93 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 b) Des fraudes multiples de plus en plus complexes
 
@@ -1700,7 +1598,6 @@ Les carrousels de TVA fournissent un exemple symptomatique d’une fraude à la 
 
 <!-- p. 94 -->
 <!-- entete-page: 94 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Les fraudes « carrousels »
 
@@ -1720,7 +1617,6 @@ Source : CPO.
 
 <!-- p. 95 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 95 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’impact budgétaire pour l’État intervient au moment de la déduction par l’acheteur final de la TVA facturée mais non reversée par la société taxi. Outre cette perte nette pour l’État, le gain réalisé par l’acheteur final lui permet de retirer un avantage concurrentiel indu.
 
@@ -1738,7 +1634,6 @@ Les contrôles fiscaux conduits sur les officines pharmaceutiques en 2011-2012 o
 
 <!-- p. 96 -->
 <!-- entete-page: 96 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Enfin, le développement de l’économie numérique131 a ouvert de nouvelles possibilités de fraude à la TVA. Il facilite la mise en relation de clients avec des revendeurs ou des prestataires, parfois domiciliés à l’étranger et peut générer plusieurs types de fraude comme des activités occultes d’achat-revente en ligne, notamment de particuliers qui exercent en réalité une activité non déclarée de commerçants ou la non-déclaration, par des opérateurs situés en dehors de l’Union européenne, des opérations réalisées sur le territoire de celle-ci.
 
@@ -1762,14 +1657,11 @@ Utilisée par l’Insee et la Commission européenne, cette méthode consiste à
 
 <!-- p. 97 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 97 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 En 2007, le CPO soulignait déjà le caractère balbutiant et imprécis des travaux d’estimation de la fraude en France. Les données publiques les plus récentes proviennent de la Commission européenne qui estime l’écart TVA (cf. supra) dont la méthodologie est fortement critiquée par les administrations nationales. Pour autant, elles ne rendent publiques aucune estimation concurrente sur une base aussi régulière que la Commission européenne.
 
-##### Tableau n° 9 : Comparaison des estimations de la fraude à la TVA et de l’écart TVA
-
 <!-- tableau id=p097-t297 pages=97 -->
-Tableau n° 9 :  Comparaison des estimations de la fraude à la TVA et de l’écart TVA
+- **Titre** : Tableau n° 9 :  Comparaison des estimations de la fraude à la TVA et de l’écart TVA
 
 |  | Antérieure à 2010 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1777,9 +1669,9 @@ Tableau n° 9 :  Comparaison des estimations de la fraude à la TVA et de l’é
 | › CPO | Entre 7,3 et 12,4 Md€ (2007) | - | - | - | - |
 | ›› Insee (écart TVA) | 13,9 Md€ (2009) | 11,1 Md€ | 10,0 Md€ | 12,6 Md€ | 10,7 Md€ |
 | ››› Commission européenne (écart TVA) | 19,52 Md€ (2009) | 12,57 Md€ | 10,57 Md€ | 14,8 Md€ | 14,1 Md€ |
-<!-- /tableau -->
 
-Source : DGFiP, Insee, DNLF et communication de la Commission européenne : 2012 Update report to the study to quantify and analyse the VAT Gap in the EU-27 Member States (septembre 2015).
+- **Source** : DGFiP, Insee, DNLF et communication de la Commission européenne : 2012 Update report to the study to quantify and analyse the VAT Gap in the EU-27 Member States (septembre 2015).
+<!-- /tableau -->
 
 Les derniers travaux publiés par la DGFiP en 2008, qui reposent sur l’approche microéconomique, estimaient la fraude entre 7,7 Md€ et 9,7 Md€. Aucune actualisation de ce chiffrage n’a été rendue publique. Pourtant, la DGFiP et la DNLF ont conduit des travaux en vue d’une nouvelle estimation qui n’ont pas été communiqués au CPO. Ces travaux s’appuient sur l’exploitation de données statistiques selon une méthode issue de la recherche en économie132.
 
@@ -1791,7 +1683,6 @@ En tout état de cause, il est regrettable que l’administration ne publie pas,
 
 <!-- p. 98 -->
 <!-- entete-page: 98 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Des marges de progrès en matière de lutte contre la fraude
 
@@ -1819,7 +1710,6 @@ Les résultats obtenus en matière de TVA indiquent une sous-représentation de 
 
 <!-- p. 99 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 99 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Ce constat est corroboré par le faible pourcentage de droits rappelés en TVA par rapport aux recettes nettes totales qui oscille entre 2,1 et 2,6 % au cours de la période 2011-2013 alors que le ratio de droits rappelés en matière d’impôt sur les sociétés est systématiquement supérieur à 6,0 % sur la même période.
 
@@ -1833,7 +1723,6 @@ Source : CPO (données : DGFiP).
 
 <!-- p. 100 -->
 <!-- entete-page: 100 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Malgré la mise en place d’une direction dédiée à l’assistance internationale pour le recouvrement des créances fiscales, la direction des créances spéciales du Trésor, le nombre de demandes d’assistance émises par la France en matière de TVA a diminué au cours de la période 2010-2014. Les montant recouvrés demeurent très faibles en comparaison des montants pris en charge et se situent autour de 1 %. Cette situation contraste avec l’augmentation, sur la même période, de plus de 50 % du nombre de demandes d’assistance reçues par la France.
 
@@ -1845,12 +1734,9 @@ Enfin, les plaintes déposées par l’administration, sous le contrôle de la c
 
 <!-- p. 101 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 101 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 11 : Les plaintes pour fraude fiscale, escroquerie et blanchiment de fraude fiscale
 
 <!-- tableau id=p101-t206 pages=101 -->
-Tableau n° 11 : Les plaintes pour fraude fiscale, escroquerie et blanchiment de fraude fiscale
+- **Titre** : Tableau n° 11 : Les plaintes pour fraude fiscale, escroquerie et blanchiment de fraude fiscale
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -1858,9 +1744,9 @@ Tableau n° 11 : Les plaintes pour fraude fiscale, escroquerie et blanchiment de
 | Dont plaintes pour fraude à la TVA | 840 | 751 | 721 | 696 |
 | Nombre de plaintes pour escroquerie | 73 | 94 | 100 | 114 |
 | Dont plaintes pour escroquerie à la TVA | 69 | 91 | 92 | 107 |
-<!-- /tableau -->
 
-Source : DGFiP, parquet national financier.
+- **Source** : DGFiP, parquet national financier.
+<!-- /tableau -->
 
 La diminution des plaintes pour fraude à la TVA s’explique, selon la DGFiP, par la baisse des plaintes déposées à l’encontre des entreprises du secteur du bâtiment qui représentaient une part significative du nombre total de plaintes. Or, pour faire suite à une recommandation de la Cour des comptes, la DGFiP a demandé aux services de contrôle de réduire ce type de plaintes au profit d’une diversification. Il serait souhaitable que cet objectif de diversification n’entraîne pas de baisse durable du nombre de plaintes en augmentant les efforts sur d’autres secteurs à risques.
 
@@ -1876,7 +1762,6 @@ Les vérifications préalables à un remboursement de crédit de TVA, dont la s�
 
 <!-- p. 102 -->
 <!-- entete-page: 102 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Les diligences effectuées par les services du contrôle fiscal ne sont pas nécessairement proportionnelles aux risques de fraude. Le nombre d’opérations est déséquilibré en fonction des différents régimes d’imposition de TVA. En effet, la part des contrôles opérés sur les entreprises relevant du régime réel normal représente environ 65 % des contrôles alors qu’elles ne représentent que 26 % du total des entreprises. En pratique, les sociétés soumises au régime simplifié s’avèrent être des vecteurs non négligeables de la fraude et il est donc dommageable pour le Trésor que le pourcentage de sociétés vérifiées dans cette catégorie soit trois fois plus faible que pour les sociétés soumises au régime normal.
 
@@ -1892,7 +1777,6 @@ Si elle est simple dans son principe, la TVA est devenue plus complexe dans son 
 
 <!-- p. 103 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 103 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### A - Une complexité source d’insécurité juridique et de subjectivité
 
@@ -1912,7 +1796,6 @@ C’est notamment le cas des taux applicables dans le secteur agro-alimentaire. 
 
 <!-- p. 104 -->
 <!-- entete-page: 104 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### La difficulté de l’application des taux : deux illustrations
 
@@ -1932,7 +1815,6 @@ Du point de vue du redevable, l’application d’une multitude de taux à des o
 
 <!-- p. 105 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 105 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Dans un souci de simplification et d’objectivation de l’impôt, une revue générale des taux réduits pourrait être effectuée pour limiter les situations dans lesquelles un produit peut être admis à plusieurs taux différents. Ces modifications relèvent du législateur national.
 
@@ -1954,7 +1836,6 @@ Cela emporte des conséquences potentiellement importantes, notamment sur la loc
 
 <!-- p. 106 -->
 <!-- entete-page: 106 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’arrêt Skandia America Corp a été rendu à propos d’une société dont le siège est établi dans un pays tiers, et non dans un État membre autre que l’État membre de la succursale. Il n’est pas acquis que la CJUE retiendrait une solution identique dans le cas d’opérations concernant deux États membres.
 
@@ -1978,7 +1859,6 @@ Cette compensation est dorénavant possible en optant pour le régime dit de con
 
 <!-- p. 107 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 107 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Une extension du régime de groupe mériterait d’être mise à l’étude, sachant que 16 États membres143 l’ont déjà mis en œuvre.
 
@@ -1996,7 +1876,6 @@ Ainsi, depuis 1993, la détermination du rapport d’assujettissement à la taxe
 
 <!-- p. 108 -->
 <!-- entete-page: 108 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − au numérateur, l’ensemble des recettes qui n’ont pas été assujetties à la TVA (opérations situées hors du champ de la TVA ou situées dans le champ mais exonérées sans droit à déduction et subventions imposables) ; − au dénominateur, l’ensemble des recettes totales des opérations situées
 
@@ -2016,7 +1895,6 @@ Ce régime donne ainsi lieu à des doubles impositions. Des mesures de simplific
 
 <!-- p. 109 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 109 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 c) La détermination de l’assiette taxable : la question des subventions
 
@@ -2036,7 +1914,6 @@ Toutefois, l’application de ces critères n’est pas toujours aisée, ni dép
 
 <!-- p. 110 -->
 <!-- entete-page: 110 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Il a en revanche été jugé que constituaient des subventions taxables des subventions versées par une commune à une société exploitant une patinoire au motif qu’avait été conclue entre la commune et la société une convention fixant les conditions d’exploitation de la patinoire, notamment les tarifs d’entrée et les conditions de fréquentation, et prévoyant que serait versée chaque année une subvention correspondant au déficit d’exploitation154 ou, de façon plus discutable, à l’abandon de créance consenti ex post par la société mère d’un groupe à l’une de ses filiales chargée de rendre des services aux différentes sociétés du groupe et qui, bien que rémunérée, en vertu d’une convention de groupe, par une fraction de la redevance due à raison de ces prestations, s’est avérée déficitaire au cours de plusieurs exercices successifs155.
 
@@ -2054,7 +1931,6 @@ manière indépendante, il convient de déterminer si une opération constituée
 
 <!-- p. 111 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 111 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 en compte l’ensemble des circonstances dans lesquelles elle se déroule, afin d’en déterminer les éléments caractéristiques : selon que la livraison du bien est centrale pour le client ou qu’elle n’est qu’une composante d’un faisceau d’actes dans lesquels les services prédominent et selon que les services ont nécessité un temps et des dépenses importantes, l’opération sera qualifiée soit de livraison d’un bien, soit de prestation de services157.
 
@@ -2064,7 +1940,6 @@ Tel est également le cas pour les opérations utilisant les nouvelles technolog
 
 <!-- p. 112 -->
 <!-- entete-page: 112 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 e) Les difficultés liées à l’application des règles de territorialité
 
@@ -2082,7 +1957,6 @@ Il a néanmoins été jugé qu’un État membre ne pouvait remettre en cause l�
 
 <!-- p. 113 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 113 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 f) La complexité des règles de déduction : l’exemple des produits
 
@@ -2102,7 +1976,6 @@ Dans un premier temps, la CJUE a retenu un critère d’ordre qualitatif et jug�
 
 <!-- p. 114 -->
 <!-- entete-page: 114 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Dans un deuxième temps, elle s’est également référée à un critère d’ordre quantitatif et a jugé qu’une activité ne pouvait être qualifiée d’accessoire que si elle « n’implique qu’une utilisation très limitée de biens et de services pour lesquels la TVA est due »168, sans qu’il soit précisé si ce critère remplaçait ou s’ajoutait au critère précédent.
 
@@ -2116,7 +1989,6 @@ Si la qualification de prolongement de l’activité principale paraît peu dout
 
 <!-- p. 115 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 115 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 3 - Une voie pour réduire l’insécurité juridique : le développement du rescrit
 
@@ -2132,7 +2004,6 @@ Selon l’administration fiscale, les rescrits sont enregistrés en fonction des
 
 <!-- p. 116 -->
 <!-- entete-page: 116 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Compte tenu de l’impératif de sécurité juridique tout particulier qui s’applique à la TVA, il importerait d’assurer un suivi spécifique des rescrits concernant cet impôt (taux et délai de réponse) et de généraliser leur publication au BOFiP en les anonymisant lorsqu’ils peuvent présenter un intérêt pour plusieurs opérateurs économiques.
 
@@ -2154,7 +2025,6 @@ Les obligations sont enfin d’ordre déclaratif, les redevables devant remettre
 
 <!-- p. 117 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 117 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La France a fait le choix, en conformité avec les dispositions de l’article 281 de la directive, d’adopter des régimes simplifiés d’imposition à la TVA. La mise en place de ces régimes particuliers répond au double souci d’alléger les démarches des petites et très petites entreprises et de réduire les coûts de gestion de l’administration. Il existe à ce jour quatre principaux régimes d’imposition dont trois sont dérogatoires et concernent près des trois-quarts des entreprises : le régime réel normal (1,3 million d’entreprises) ; le régime réel simplifié (RSI) (1,7 million d’entreprises) ; le régime simplifié agricole (433 000 entreprises) ; le régime de la franchise en base (1,6 million d’entreprises).
 
@@ -2170,7 +2040,6 @@ Dans le cadre du régime de la « franchise en base », les personnes physiques 
 
 <!-- p. 118 -->
 <!-- entete-page: 118 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Des formalités déclaratives lourdes pour les entreprises
 
@@ -2182,7 +2051,6 @@ Les entreprises peuvent également être confrontées à de nombreuses difficult
 
 <!-- p. 119 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 119 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Les remboursements de crédits de TVA aux entreprises
 
@@ -2198,7 +2066,6 @@ Une tentative récente de simplification des formalités déclaratives a échou�
 
 <!-- p. 120 -->
 <!-- entete-page: 120 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 3 - Des règles de facturation inutilement complexes
 
@@ -2214,7 +2081,6 @@ L’administration fiscale française exige également des assujettis qu’ils m
 
 <!-- p. 121 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 121 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### C - Des mesures de simplification récemment mises en œuvre
 
@@ -2234,7 +2100,6 @@ Plusieurs procédures ont été mises en place pour offrir des facilités douani
 
 <!-- p. 122 -->
 <!-- entete-page: 122 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Il s’agit en particulier de la procédure de domiciliation unique (PDU), mise en place en 2010182, accordée aux sociétés qui réalisent des opérations de dédouanement en leur nom et pour leur propre compte ou en qualité de représentant en douane auprès de deux bureaux de douane au moins. Cette procédure permet la centralisation auprès d’un seul bureau de douane des formalités de dédouanement et la réalisation des opérations d’importation et d’exportation auprès ou à partir des différents sites.
 
@@ -2250,7 +2115,6 @@ Au premier trimestre 2015, 52 opérateurs titulaires d’une PDU ont sollicité 
 
 <!-- p. 123 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 123 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ## IV - Un impôt visant à préserver l’efficacité productive
 
@@ -2268,7 +2132,6 @@ In fine, la TVA est due par les consommateurs, c’est-à-dire les acheteurs des
 
 <!-- p. 124 -->
 <!-- entete-page: 124 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Les entreprises assujetties doivent ainsi collecter de la TVA sur l’ensemble de leurs ventes : à chaque fois qu’une entreprise vend un bien, elle collecte de la TVA, dont le taux peut dépendre de la nature du bien vendu. En contrepartie, ces mêmes entreprises ont le droit de déduire la TVA qu’elles ont acquittée sur leurs achats185. Une entreprise devra donc, à intervalles réguliers, reverser au Trésor public la TVA collectée sur ses ventes, nette de la TVA acquittée sur ses achats. Si le taux de TVA est identique sur ses achats et ses ventes, et que les achats ne sont que des consommations intermédiaires, le montant de TVA reversé à l’État est donc proportionnel à la valeur ajoutée de l’entreprise.
 
@@ -2282,7 +2145,6 @@ droit à déduction.
 
 <!-- p. 125 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 125 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’assiette économique réelle de la TVA se compose donc de la consommation des ménages, des dépenses publiques et d’un reliquat d’achats des entreprises. En d’autres termes, il s’agit de la valeur ajoutée, minorée des exportations et des dépenses d’investissement déductibles, mais majorée des consommations intermédiaires n’ouvrant pas droit à déduction et des importations. En définitive, en économie fermée, l’assiette de la TVA s’approche de la valeur ajoutée diminuée de l’investissement : elle taxe donc le facteur travail.
 
@@ -2296,7 +2158,6 @@ A fortiori, ce mécanisme de déductibilité éloigne encore davantage la TVA d�
 
 <!-- p. 126 -->
 <!-- entete-page: 126 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Des recettes de TVA théoriques acquittées à hauteur de 70 % par les ménages
 
@@ -2318,7 +2179,6 @@ Cette décomposition comptable fait apparaître que les entreprises peuvent, du 
 
 <!-- p. 127 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 127 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Sur la base de cette méthode, le montant théorique des recettes de TVA correspond à 163 Md€ pour l’année 2014189 et diffère de la TVA réellement collectée (138 Md€)190. 70 % du total des recettes théoriques de TVA sont issues des ménages donc de la consommation191. La demande des ménages est estimée à 1 136 Md€ en 2012, soit de l’ordre de 50 % du PIB. Les autres recettes de TVA théorique proviennent pour moitié des consommations des administrations publiques (15 % des recettes totales, soit 49 % des rémanences hors ménages) et pour moitié des entreprises (cf. graphique infra). Si cette décomposition comptable confirme que la TVA est principalement assise sur la consommation, elle fait également apparaître qu’environ 10 % des recettes de TVA théorique proviennent de l’investissement des administrations publiques (11,3 Md€) et des entreprises (5,7 Md€).
 
@@ -2334,7 +2194,6 @@ L’incidence économique de la TVA, qui désigne quels agents supportent réell
 
 <!-- p. 128 -->
 <!-- entete-page: 128 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Les études économiques théoriques montrent que l’incidence réelle d’une taxe sur la consommation n’est pas forcément supportée à court terme par le consommateur, mais peut se partager entre les producteurs et les consommateurs, en fonction des caractéristiques du marché. Les évaluations empiriques disponibles montrent ainsi que les modifications des taux de TVA ne sont en général pas répercutées intégralement sur les consommateurs à court terme. Cet effet est par ailleurs asymétrique entre les hausses et les baisses, les hausses tendant à être répercutées plus fortement et plus rapidement sur les consommateurs . Par exemple, dans les secteurs intensifs en main-d’œuvre, la hausse du taux normal de TVA en 1995 s’est répercutée selon Carbonnier (2008)192 à 86 % dans les prix, contre 16 % seulement lors de la baisse de TVA de 2000).
 
@@ -2380,7 +2239,6 @@ Notes : VE = vecteur d'exclusion (produits exclus du droit à déduction, cf. an
 
 <!-- p. 129 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 129 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### B - Un impôt relativement neutre du point de vue de l’efficacité productive
 
@@ -2416,7 +2274,6 @@ Les ventes d’une entreprise correspondent aux consommations intermédiaires (C
 
 <!-- p. 130 -->
 <!-- entete-page: 130 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 De plus, en notant TVAi la TVA reversée par l’entreprise i, c’est-à-dire la différence entre la TVA qu’elle a collectée sur ses ventes et la TVA qu’elle a versée sur ses achats, et ti les différents taux de TVA, la TVA collectée par chacune des entreprises peut être déterminée :
 
@@ -2438,7 +2295,6 @@ Comme le rappelle Stiglitz (1988)194, cette modification peut être considérée
 
 <!-- p. 131 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 131 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Cette réduction du surplus total est, en première approximation, proportionnelle au carré du taux d’imposition (ou au carré de la taxe dans le cas d’une accise) pour l’introduction d’une « petite taxe ». Par conséquent, plus le taux est faible, moins l’effet des distorsions liées à la fiscalité se matérialise (faible écart de prix et de quantités échangées).
 
@@ -2456,7 +2312,6 @@ En pratique, la TVA a cependant une incidence différente d’une taxe sur les s
 
 <!-- p. 132 -->
 <!-- entete-page: 132 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Tout d’abord, en économie ouverte, la TVA pèse sur les importations mais non sur les exportations alors que les cotisations sociales ou la CVAE concernent de la même manière l’ensemble des biens et des services produits en France. Cela résulte du fait que la TVA répond du principe de destination, tandis que les cotisations sociales ou la CVAE taxent la production réalisée en France.
 
@@ -2472,7 +2327,6 @@ La cotisation sur la valeur ajoutée (CVAE) taxe quant à elle la valeur ajouté
 
 <!-- p. 133 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 133 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La TVA ne distord pas l’arbitrage entre consommation et épargne car elle taxe de la même façon la consommation présente et la consommation future198. De fait, bien que les revenus ne soient pas forcément consommés au moment où ils sont perçus, la TVA taxe l’intégralité des revenus consommés. Le fait qu’une partie des revenus puisse n’être jamais consommée et transmise à la génération suivante explique une nouvelle source de divergence entre l’imposition de la consommation et celle des revenus. Ce résultat n’est cependant pas vrai en cas de variation de taux de TVA.
 
@@ -2488,7 +2342,6 @@ La neutralité de la TVA en termes d’efficacité productive, au sens où elle 
 
 <!-- p. 134 -->
 <!-- entete-page: 134 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### C - Une neutralité imparfaite pour les producteurs
 
@@ -2506,7 +2359,6 @@ La circonstance que certaines opérations économiques soient situées hors du c
 
 <!-- p. 135 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 135 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Pour mémoire, le fait qu’une opération ne soit pas imposée a pour corollaire l’exclusion du droit à déduction de la TVA ayant grevé les biens et les services utilisés pour les besoins de cette opération.
 
@@ -2520,7 +2372,6 @@ En revanche, la non-imposition d’une opération intermédiaire, dès lors qu�
 
 <!-- p. 136 -->
 <!-- entete-page: 136 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Effet d’une exonération située en milieu de chaîne de production
 
@@ -2550,7 +2401,6 @@ L’exemple numérique présenté ci-dessous considère deux chaînes de product
 
 <!-- p. 137 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 137 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p137-t177 pages=137 -->
 | Entreprise 1 › CI TVA (rémanente) sur CI Salaires et rémunération du capital Ventes HT TVA sur ventes Ventes TTC | Aucune Entreprise 2 entreprise exonérée éxonérée › 0 0 0 0 100 100 100 100 20 20 120 120 | Écarts › 0 0 0 0 0 0 | Double taxation de la VA de l'entreprise 1 |
@@ -2574,7 +2424,6 @@ Si la non-imposition à la TVA de certaines opérations économiques produit tou
 
 <!-- p. 138 -->
 <!-- entete-page: 138 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − lorsqu’elle concerne des opérations entre assujettis, à un stade
 
@@ -2602,14 +2451,11 @@ En 2014, la TVA théorique non récupérable par l’ensemble des entreprises203
 
 <!-- p. 139 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 139 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La majorité des rémanences supportées par les entreprises concernent le secteur financier (31 %) et le secteur immobilier (26 %).
 
-##### Tableau n° 12 : Décomposition par branche des dépenses de TVA non récupérable des entreprises (branches marchandes) et part de la production exonérée dans les produits correspondants en 2014
-
 <!-- tableau id=p139-t308 pages=139 -->
-Tableau n° 12 :  Décomposition par branche des dépenses de TVA non récupérable des entreprises (branches marchandes) et part de la production exonérée dans les produits correspondants en 2014
+- **Titre** : Tableau n° 12 :  Décomposition par branche des dépenses de TVA non récupérable des entreprises (branches marchandes) et part de la production exonérée dans les produits correspondants en 2014
 
 | TVA TVA Part de la TVA rémanente de rémanente de rémanente dans Prod. exo. la branche la branche la production de du produit (%) (Md €) la branche | TVA TVA Part de la TVA rémanente de rémanente de rémanente dans Prod. exo. la branche la branche la production de du produit (%) (Md €) la branche |
 | --- | --- |
@@ -2624,9 +2470,9 @@ Tableau n° 12 :  Décomposition par branche des dépenses de TVA non récupéra
 | ›› Activités spécialisées, scientifiques et techniques et activités de services admin. et de soutien | 3,5% 0,8 0,2% 0,0% |
 | › Administration publique, enseignement, santé humaine et action sociale | 13,7% 3,1 0,9% 90,5% |
 | › Autres activités de services | 4,0% 0,9 1,0% 54,2% |
-<!-- /tableau -->
 
-Note : les montants de TVA indiqués correspondent à de la TVA « théorique » selon les concepts des comptes nationaux. Source : CPO, à partir de l’Insee et du modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014).
+- **Note** : les montants de TVA indiqués correspondent à de la TVA « théorique » selon les concepts des comptes nationaux. Source : CPO, à partir de l’Insee et du modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014).
+<!-- /tableau -->
 
 En France, les activités du secteur financier sont très largement exonérées de TVA205. En conséquence, des rémanences de TVA sont à la charge du secteur financier, pour un montant estimé à 7 Md€ environ.
 
@@ -2636,7 +2482,6 @@ Le rapport de janvier 2013 du Conseil de prélèvements obligatoires sur Les pr�
 
 <!-- p. 140 -->
 <!-- entete-page: 140 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 En cas d’assujettissement total du secteur financier à la TVA, la suppression de la taxe sur les salaires et des rémanences de TVA supportées par ce même secteur représenterait environ 10,1 Md€ (3,1 Md€ de taxe sur les salaires et 7 Md€ de rémanences de TVA, cf. infra). L’effet net pour les finances publiques dépendrait des recettes de TVA supplémentaires liées à l’assujettissement à la TVA du secteur financier. Elles dépendraient notamment de l’option retenue pour assujettir le secteur financier à la TVA206.
 
@@ -2652,7 +2497,6 @@ L’hypothèse retenue est que les flux intra-financiers sont exonérés de TVA,
 
 <!-- p. 141 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 141 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Malgré de nombreuses limites, l’estimation des rémanences de TVA portées par le secteur financier dans son ensemble (banques, assurances et auxiliaires financiers) serait de l’ordre de 7 Md€. Les services financiers au sens strict (dont les banques) représenteraient de 3,5 Md€, le secteur des assurances 2,2 Md€, le reste provenant des auxiliaires des services financiers. L’écart entre cette estimation et le montant estimé dans le rapport du CPO de 2013 sur Les prélèvements obligatoires et les entreprises du secteur financier (8,9 Md€) tient notamment à des différences dans les méthodes d’estimation. En outre, ce chiffre peut difficilement être mis en perspective avec des évaluations comparables relatives à d’autres pays, faute d’études disponibles207.
 
@@ -2666,7 +2510,6 @@ L’effet de la non-imposition à la TVA doit tenir compte de l’existence de l
 
 <!-- p. 142 -->
 <!-- entete-page: 142 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### L’assujettissement à la taxe sur les salaires
 
@@ -2686,7 +2529,6 @@ Si elle réduit l’incitation, résultant des rémanences de TVA, à recourir �
 
 <!-- p. 143 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 143 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Les entreprises peuvent en partie répercuter dans les prix au consommateur les rémanences de TVA qui pèsent comptablement sur elles.
 
@@ -2700,7 +2542,6 @@ Si en revanche l’entreprise exonérée vend à une autre entreprise assujettie
 
 <!-- p. 144 -->
 <!-- entete-page: 144 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 3 - L’impact des rémanences de TVA supportées par les administrations publiques sur leurs choix d’organisation
 
@@ -2716,7 +2557,6 @@ En 2012, le total des consommations intermédiaires des administrations publique
 
 <!-- p. 145 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 145 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La TVA non récupérable versée par les administrations publiques s’élève ainsi en 2014 à 22,6 Md€, le taux normal de TVA contribuant pour 95 % à ces recettes.
 
@@ -2740,7 +2580,6 @@ les communes membres d’EPCI qui appliquent la mise en commun de la dotation gl
 
 <!-- p. 146 -->
 <!-- entete-page: 146 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Les administrations publiques sont, d’une façon générale, non assujetties ou exonérées de TVA, pour plusieurs raisons distinctes :
 
@@ -2760,7 +2599,6 @@ La directive TVA laisse une marge d’appréciation aux États membres pour éva
 
 <!-- p. 147 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 147 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Si, comptablement, la TVA payée par les APU est neutre sur le déficit public, le non-assujettissement ou l’exonération des administrations publiques n’est pas neutre d’un point de vue économique du fait des distorsions de plusieurs natures qu’ils peuvent créer.
 
@@ -2778,7 +2616,6 @@ D’autre part, l’exonération des administrations publiques peut les inciter 
 
 <!-- p. 148 -->
 <!-- entete-page: 148 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Par exemple, une administration publique devrait acquitter la TVA sur l’ensemble du prix d’une prestation de nettoyage réalisée par le secteur privé (incluant donc la valeur ajoutée, les consommations intermédiaires et l’investissement de ce service) alors qu’elle ne la paierait que sur ses propres consommations intermédiaires et son investissement en internalisant l’activité de nettoyage : elle est donc incitée à produire en interne ce service car le prix vu par le gestionnaire ne correspond pas au coût total pour les finances publiques.
 
@@ -2794,7 +2631,6 @@ Malgré certaines avancées récentes, concernant en particulier le lieu d’imp
 
 <!-- p. 149 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 149 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Cette situation de blocage favorise l’autonomie et la créativité de la jurisprudence de la CJUE. Elle contribue à entretenir une forme d’insécurité juridique pour les redevables dans un contexte où, par ailleurs, l’hétérogénéité des systèmes de TVA s’est accrue au sein de l’Union.
 
@@ -2810,14 +2646,12 @@ Ainsi, la France se trouve aujourd’hui dans une situation atypique par rapport
 
 <!-- p. 150 -->
 <!-- entete-page: 150 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Sur le plan économique, l’assiette de la TVA, contrairement à ce que la dénomination de cet impôt laisse penser, est plus proche de la consommation que de la valeur ajoutée. En effet, 70 % des recettes de TVA théoriques sont acquittés par les ménages. À long terme, la TVA pèse ainsi peu sur le capital productif et pas sur les exportations qui sont exonérées à la différence des importations.
 
 Son caractère relativement peu distorsif pour l’économie s’explique en partie par son objectif de neutralité en termes d’efficacité productive : la TVA est théoriquement neutre pour les producteurs qui ont la possibilité de déduire la TVA acquittée sur leurs intrants. Cette neutralité est en réalité imparfaite en raison des « rémanences » de TVA. Les entreprises, comme les administrations publiques, font en effet face à des dépenses de TVA non récupérables, qui présentent des effets distorsifs et peuvent, selon les conditions de marché, être répercutées dans les prix de consommation.
 
 <!-- p. 151 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 # Chapitre II
 
@@ -2839,7 +2673,6 @@ politiques, notamment monétaire et budgétaire, ayant pour objectif de lisser l
 
 <!-- p. 152 -->
 <!-- entete-page: 152 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − l’allocation des ressources : dans le but d’atteindre certains objectifs
 
@@ -2861,7 +2694,6 @@ L’effet de lissage du cycle conjoncturel exercé par la TVA en tant que stabil
 
 <!-- p. 153 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 153 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Pak (2015)224 documentent au cours de la période 1979-2013 la réaction au cycle économique des trois principaux impôts d’État en fonction de leurs spécificités : l’impôt sur le revenu (IR), la TVA et l’impôt sur les sociétés (IS). L’élasticité apparente des recettes de TVA à l’activité (mesurée comme la variation de la valeur ajoutée) paraît quasiment unitaire à court terme (1,10) comme à long terme (1,06)225. Celle des recettes de l’impôt sur le revenu (mesurée par rapport au PIB) est identique pour le court terme (1,10) et légèrement supérieure à long terme (1,23). La réaction contemporaine des recettes de TVA et d’IR à un choc d’activité, quasi-unitaire en valeur, est cependant plus forte en cas de choc sur les volumes.
 
@@ -2873,7 +2705,6 @@ Ces résultats corroborent l’analyse de Le Bayon et al. (2010)226 qui mettent 
 
 <!-- p. 154 -->
 <!-- entete-page: 154 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### B - Un outil de régulation active du cycle économique faiblement utilisé
 
@@ -2893,7 +2724,6 @@ Le modèle conclut que si, à court terme, les effets des différentes variantes
 
 <!-- p. 155 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 155 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 À long terme, la baisse des prélèvements obligatoires étant désinflationniste ou moins inflationniste que la hausse de la dépense publique, l’effet multiplicateur est supérieur à sa valeur de court terme (et supérieur à 1) et des différences marquées apparaissent entre les différents instruments budgétaires. La variante TVA permettrait d’atteindre un effet multiplicateur relativement plus élevé que l’ensemble des autres variantes testées229. Une baisse du taux de TVA en bas de cycle serait donc un instrument de régulation du cycle économique théoriquement intéressant, dont la transmission serait rapide et les effets plus durablement positifs sur l’économie. Les auteurs ne relèvent pas le risque déflationniste lié à une utilisation expansionniste de la TVA en bas de cycle.
 
@@ -2909,7 +2739,6 @@ Les simulations sont effectuées dans le cadre d’une économie ouverte postula
 
 <!-- p. 156 -->
 <!-- entete-page: 156 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’impact relativement plus fort à moyen terme de la variante TVA s’explique ainsi notamment par le fait que, dans le cadre d’un choc isolé, cette variante dégrade moins que les autres, à l’exception des cotisations sociales employeurs230, le solde commercial. La baisse de TVA, lorsqu’elle est partagée entre hausse des marges et baisse des prix HT, permet aux entreprises d’accroître leurs exportations ce qui contribue à compenser les importations supplémentaires générées par la hausse de la consommation des ménages. Les taux de change retenus dans le modèle de l’OFCE sont exogènes et fixes en variante. S’ils étaient endogénéisés, la baisse des coûts de production, et l’amélioration du solde commercial résultant d’une baisse de la TVA ou des cotisations sociales employeurs conduiraient à une appréciation du taux de change diminuant les effets du multiplicateur à moyen et long terme.
 
@@ -2919,7 +2748,6 @@ Les simulations font également l’hypothèse que la politique monétaire ne va
 
 <!-- p. 157 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 157 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Tableau n° 13 : Impact sur le PIB de sept variantes d’intervention budgétaire en fonction de la position dans le cycle
 
@@ -2931,7 +2759,6 @@ Dans le panel de pays étudiés par Le Bayon et al. (2010) (Espagne, Allemagne, 
 
 <!-- p. 158 -->
 <!-- entete-page: 158 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 À l’inverse, la hausse des taux de TVA a été plus communément utilisée comme instrument de consolidation budgétaire (cf. infra) : l’Espagne232, le Royaume-Uni233 ont ainsi engagé des mesures de consolidation budgétaire reposant notamment sur l’ajustement à la hausse des taux de TVA. Le taux normal de TVA a ainsi augmenté de deux points en moyenne entre 2008 et 2014 pour l’ensemble des pays de l’UE234 (pour s’établir à 21,4 % en 2014).
 
@@ -2945,7 +2772,6 @@ Les taux réduits de TVA sont utilisés comme un instrument de politique économ
 
 <!-- p. 159 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 159 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### A - Des taux réduits peu justifiés, largement utilisés et insuffisamment évalués
 
@@ -2961,7 +2787,6 @@ Cette analyse révèle que ni les arguments d’efficacité, développés par ex
 
 <!-- p. 160 -->
 <!-- entete-page: 160 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − d’une part, les taux réduits de TVA ne peuvent pas être ciblés
 
@@ -2981,7 +2806,6 @@ Pigou (1920)237 a montré également que la fiscalité pouvait se voir attribuer
 
 <!-- p. 161 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 161 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 De ce fait, les accises, qui peuvent dépendre du volume et non du seul prix, et surtout ne sont pas déductibles par les entreprises, pourraient être davantage adaptées que la TVA pour introduire un signal-prix afin de corriger les externalités.
 
@@ -2995,7 +2819,6 @@ En conclusion, la TVA remplit essentiellement un rôle de rendement budgétaire 
 
 <!-- p. 162 -->
 <!-- entete-page: 162 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Un déficit d’évaluation ex ante et ex post de l’efficacité économique des taux réduits sectoriels
 
@@ -3007,7 +2830,6 @@ Les taux réduits de TVA sur les biens et les services culturels illustrent des 
 
 <!-- p. 163 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 163 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Le taux super réduit de 2,1 % applicable aux 140 premières représentations de certains spectacles
 
@@ -3023,7 +2845,6 @@ Deuxièmement, au sein des taux réduits de TVA assimilés à des dépenses fisc
 
 <!-- p. 164 -->
 <!-- entete-page: 164 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Chaque taux réduit ou intermédiaire de TVA, considéré ou non comme une dépense fiscale, devrait faire l’objet d’un chiffrage annuel de son coût pour les finances publiques et d’une évaluation de ses principaux effets économiques, en rapportant à tout le moins la dépense fiscale au chiffre d’affaires et au nombre d’emplois du secteur concerné.
 
@@ -3041,7 +2862,6 @@ De même, la loi de finance initiale pour 2015242 a baissé de 10 % à 5,5 % le 
 
 <!-- p. 165 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 165 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Ces éléments concourent à ce que l’assiette imposée au taux normal ne représente que 65 % de l’assiette taxée en France pour l’année 2013, contre 75 % pour l’UE à 27 en moyenne non pondérée et 81 % pour l’Allemagne. Le champ d’application plus large des différents taux réduits en France explique ainsi près de 42 % de l’écart entre le taux moyen de TVA en France (14,8 %) par rapport à la moyenne de l’UE (17,9 %) en 2013243.
 
@@ -3065,7 +2885,6 @@ La liste des catégories de services pour lesquelles les États membres ont ét�
 
 <!-- p. 166 -->
 <!-- entete-page: 166 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 - services de soins à domicile (par exemple, aide à domicile et soins destinés aux enfants, aux personnes âgées, aux malades ou aux personnes handicapées) ;
 
@@ -3075,23 +2894,20 @@ Après prolongation de ces mesures adoptées initialement à titre provisoire, l
 
 La pertinence du vecteur des taux réduits  pour soutenir l’emploi dans ces secteurs peut être remise en cause : ces baisses ciblées de TVA ne permettent pas d’exploiter un canal de transmission à l’emploi plus efficace que ceux empruntés par les baisses de cotisations sociales. Les baisses ciblées de TVA ne constituent pas l’instrument de soutien à l’emploi le plus efficace à coût budgétaire donné.
 
-##### Tableau n° 14 : Coût par emploi créé en termes de dépense fiscale correspondant aux baisses ciblées dans la restauration et les travaux de rénovation et d’entretien des logements
-
 <!-- tableau id=p166-t470 pages=166 -->
-Tableau n° 14 : Coût par emploi créé en termes de dépense fiscale correspondant aux baisses ciblées dans la restauration et les travaux de rénovation et d’entretien des logements
+- **Titre** : Tableau n° 14 : Coût par emploi créé en termes de dépense fiscale correspondant aux baisses ciblées dans la restauration et les travaux de rénovation et d’entretien des logements
 
 |  | Taux réduit sur la restauration | Taux réduit sur les travaux d’aménagement et de rénovation des logements | Dispositif général d’exonération de cotisations sociales |
 | --- | --- | --- | --- |
 | Coût par emploi créé (en €) | 175 000 à 262 000244 (évaluation ex post) | 160 000245 (évaluation ex post) | 34 000 à 42 000246 (évaluation ex ante) |
-<!-- /tableau -->
 
-Source : cf. notes de bas de page.
+- **Source** : cf. notes de bas de page.
+<!-- /tableau -->
 
 [^244]: 244 CPO, sur la base de la répercussion sur les prix calculée par Lafféter et Sillard (2014), de la revalorisation salariale retenue par le rapport Thévenoud (2012) et d’une hypothèse de création de 6 000 à 9 000 emplois supplémentaires par an (Thévenoud (2012), Marc et Rioux (2014), Quantin, Robin et Accardo (2015)). 245 Source : Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011, annexe J – fiche n°309 (calculs : DG Trésor). 246 Source : Bunel, Mathieu, Emond, Céline, L’Horty, Yannick, 2012, « Évaluer les réformes des exonérations générales de cotisations sociales », Revue de l’OFCE, n°126, 2012.
 
 <!-- p. 167 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 167 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 1 - L’exemple du secteur de la restauration
 
@@ -3113,7 +2929,6 @@ Le coût brut de la dépense fiscale a été de 3,3 Md€ en 2010 et 2011 et de 
 
 <!-- p. 168 -->
 <!-- entete-page: 168 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 b) Une répercussion à hauteur d’environ 20 % sur les prix
 
@@ -3125,7 +2940,6 @@ Cet ordre de grandeur est conforme aux résultats de plusieurs autres travaux d�
 
 <!-- p. 169 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 169 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### La baisse de TVA dans la restauration en Finlande
 
@@ -3139,7 +2953,6 @@ de TVA. La consommation des produits alcoolisés n’étant pas parfaitement ind
 
 <!-- p. 170 -->
 <!-- entete-page: 170 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 c) Un coût par emploi créé élevé
 
@@ -3155,7 +2968,6 @@ Le croisement de plusieurs études disponibles permet d’approcher une estimati
 
 <!-- p. 171 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 171 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Les résultats des évaluations sur les créations d’emplois liées à la baisse de la TVA dans la restauration
 
@@ -3171,7 +2983,6 @@ Les résultats de ces évaluations doivent être relativisés compte tenu des li
 
 <!-- p. 172 -->
 <!-- entete-page: 172 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Sur la base de la dépense fiscale associée en 2012 (3,11 Md€), à laquelle est retirée la part répercutée en baisse de prix259 (20 %, soit 622 M€) ainsi que la part ayant servi à financer des mesures de revalorisation salariale (pour 917 M€), le coût de la mesure peut être estimé entre 175 000 € et 262 000 € par emploi créé. En prenant comme hypothèse un coût de la mesure, après déduction des mesures de revalorisation salariale et de 25 % répercutée en baisse de prix, de 1 Md€, le rapport Thévenoud estime le coût à 153 000 € par emploi créé.
 
@@ -3185,7 +2996,6 @@ Compte tenu de la structure des rémunérations qui le caractérise, le secteur 
 
 <!-- p. 173 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 173 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 En outre, l’application d’un taux réduit de TVA au secteur de la restauration s’est substituée à un dispositif de soutien direct à l’emploi (prime forfaitaire à l’emploi dans le secteur de l’hôtellerie café restauration, en vigueur entre 2004 et 2009263) qui aurait conduit à la création de 7 000 emplois supplémentaires par an, pour un coût total de la mesure de 522 M€ par an, soit un niveau de subvention publique par emploi crée (86 000 €) près de deux fois inférieur à celui estimé à la suite de la mise en œuvre du taux réduit de TVA264.
 
@@ -3197,7 +3007,6 @@ l’élasticité de la demande de travail à son coût à partir de données d�
 
 <!-- p. 174 -->
 <!-- entete-page: 174 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### L’effet de la baisse de la TVA sur la nature des emplois créés
 
@@ -3215,7 +3024,6 @@ Moins efficace que d’autres dispositifs d’intervention au soutien direct à 
 
 <!-- p. 175 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 175 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 À partir du coût de la dépense fiscale (3,11 Md€ en 2012), la part de l’ajustement consacrée à l’amélioration des marges des entreprises peut être estimée à 1,425 Md€, après déduction cumulativement de la part consacrée aux revalorisations salariales (917 M€, Thévenoud 2012), de la part répercutée dans les prix (622 M€ pour un taux de répercussion de 20 %) et de la part liée aux créations d’emplois supplémentaires (146 M€ pour 9 000 emplois supplémentaires créés et un salaire annuel moyen net de 11 546 €266).
 
@@ -3231,7 +3039,6 @@ Cette mesure s’est traduite pour l’État par une dépense fiscale de l’ord
 
 <!-- p. 176 -->
 <!-- entete-page: 176 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 5,5 % a été conservé et réservé à compter de 2014 aux travaux d’amélioration de la qualité énergétique des logements (1,8 Md€ en 2015). En cumulant les deux mesures, l’effort financier consenti par l’État reste relativement constant autour de 5 Md€ par an268.
 
@@ -3251,7 +3058,6 @@ Le secteur du bâtiment était plus particulièrement visé car considéré comm
 
 <!-- p. 177 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 177 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### L’évaluation par la France des effets de la mesure a été critiquée
 
@@ -3269,7 +3075,6 @@ L’analyse menée dans le cadre d’un rapport particulier pour le CPO en 2010 
 
 <!-- p. 178 -->
 <!-- entete-page: 178 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Une étude économétrique réalisée dans le cadre du rapport du comité d’évaluation des dépenses fiscales et des niches sociales (2011)273, intégrant dans les variables une répercussion de la baisse de TVA dans les prix à hauteur de 75 % et une élasticité-prix de la demande à 0,5, conclut à la création ou à la sauvegarde de 32 000 emplois, dont 14 000 dans le bâtiment, du seul fait de la mesure, soit un quart de moins environ que les 40 000 à 46 000 emplois indiqués dans le rapport de la France à la Commission de 2002. Selon cette étude, le coût brut pour les finances publiques par emploi créé ou maintenu s’élèverait à 160 000 €, soit nettement plus que pour une baisse de cotisations sociales.
 
@@ -3285,12 +3090,9 @@ La part des ménages bénéficiant du dispositif est d’autant plus élevée qu
 
 <!-- p. 179 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 179 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 15 : Répartition du gain par ménage bénéficiant du taux de TVA réduit (5,5 %) dans les travaux d’aménagement, d’entretien et de rénovation de logements
 
 <!-- tableau id=p179-t218 pages=179 -->
-Tableau n° 15 : Répartition du gain par ménage bénéficiant du taux de TVA réduit (5,5 %) dans les travaux d’aménagement, d’entretien et de rénovation de logements
+- **Titre** : Tableau n° 15 : Répartition du gain par ménage bénéficiant du taux de TVA réduit (5,5 %) dans les travaux d’aménagement, d’entretien et de rénovation de logements
 
 | Décile de revenu par unité de consommation | Part des ménages touchés | Gain par ménage touché (en €) | Part dans le revenu des ménages touchés | Part dans le gain de la mesure |
 | --- | --- | --- | --- | --- |
@@ -3298,9 +3100,9 @@ Tableau n° 15 : Répartition du gain par ménage bénéficiant du taux de TVA r
 | › 5 | 25 % | 468 € | 1,7 % | 5,6 % |
 | › 10 | 40 % | 1367 € | 1,8 % | 27,9 % |
 | › Tous ménages | 27 % | 769 € | 2,0% | 100 % |
-<!-- /tableau -->
 
-Source : Annexe J – fiche n°309 – DF 730213 du Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011, pp.19-20 (sur la base des données individuelles de l’enquête Budget de famille de 2006 – calculs : DG Trésor)275
+- **Source** : Annexe J – fiche n°309 – DF 730213 du Rapport du Comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011, pp.19-20 (sur la base des données individuelles de l’enquête Budget de famille de 2006 – calculs : DG Trésor)275
+<!-- /tableau -->
 
 En conclusion, dans les limites des évaluations disponibles, le bilan économique des effets économiques de la mesure paraît faible : une augmentation certes positive du nombre d’emplois (32 000 emplois, dont 14 000 dans le bâtiment), mais pour un coût élevé (5 Md€ par an en moyenne) et une concentration du bénéfice du dispositif sur les ménages les plus aisés.
 
@@ -3312,7 +3114,6 @@ La redistribution des ressources n’apparaît pas de façon explicite comme l�
 
 <!-- p. 180 -->
 <!-- entete-page: 180 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Les effets distributifs de la TVA, c’est-à-dire la mesure dans laquelle l’imposition à la TVA modifie la répartition des revenus des ménages, méritent ainsi d’être analysés. La question de la « distributivité » de la TVA est équivalente à celle du poids pour les différents contribuables d’une variation de la TVA, si le reste de la législation socio-fiscale demeurait inchangé.
 
@@ -3322,7 +3123,6 @@ Le constat sur le caractère régressif ou progressif de la TVA dépend en parti
 
 <!-- p. 181 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 181 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Définitions et concepts
 
@@ -3338,7 +3138,6 @@ La consommation considérée ici n’intègre pas l’autoconsommation. Elle est
 
 <!-- p. 182 -->
 <!-- entete-page: 182 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 1 - Une régressivité par rapport au revenu et une légère progressivité par rapport à la consommation
 
@@ -3354,7 +3153,6 @@ Cette évaluation du CPO confirme les résultats des études sur données franç
 
 <!-- p. 183 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 183 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La régressivité de la TVA par rapport au revenu est en majeure partie expliquée par la très forte augmentation du taux d’épargne selon le décile de niveau de vie. Comme indiqué plus haut, celui-ci est négatif pour les premiers déciles et positif pour les derniers déciles de niveau de vie. Il peut être utile d’avoir une approche complémentaire consistant à rapporter le montant de TVA payée par les ménages à leur consommation plutôt qu’à leur revenu.
 
@@ -3368,7 +3166,6 @@ Lecture : le montant de TVA payé par le premier décile de niveau de vie repré
 
 <!-- p. 184 -->
 <!-- entete-page: 184 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Cette analyse ne prend cependant pas en compte les dépenses de loyer qui représentent une part importante des dépenses de consommation des ménages et la majeure partie des dépenses exonérées de TVA. En incluant les loyers effectifs des locataires dans la consommation finale des ménages, le taux de taxation apparent croît avec le revenu. Le niveau de vie des locataires étant en moyenne plus faible que celui des propriétaires279, l’exonération de TVA pour les loyers favorise le bas de la distribution.
 
@@ -3378,7 +3175,6 @@ Cependant, les propriétaires, bien qu’ils n’effectuent pas de dépenses de 
 
 <!-- p. 185 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 185 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 28 : Taux de taxation apparents pour la TVA, selon l’inclusion ou non des loyers effectifs des locataires et des loyers imputés des propriétaires
 
@@ -3388,12 +3184,9 @@ L’évaluation du CPO est cohérente avec les résultats des études existantes
 
 <!-- p. 186 -->
 <!-- entete-page: 186 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 16 : Résultats des principales études récentes portant sur les effets distributifs de la TVA en France
 
 <!-- tableau id=p186-t206 pages=186 -->
-Tableau n° 16 : Résultats des principales études récentes portant sur les effets distributifs de la TVA en France
+- **Titre** : Tableau n° 16 : Résultats des principales études récentes portant sur les effets distributifs de la TVA en France
 
 | Etude | Taux d'effort en fonction du décile de niveau de vie (TVA/revenu) | Taux de taxation apparent en fonction du décile de niveau de vie (TVA/consommation) |
 | --- | --- | --- |
@@ -3435,6 +3228,8 @@ Tableau n° 16 : Résultats des principales études récentes portant sur les ef
 | ›› modèle Ines) |  |  |
 | ›› |  | compris tous loyers) |
 
+- **Source** : CPO, sur la base des données transmises par la DGFiP.
+
 (2011)
 
 (2003)
@@ -3442,30 +3237,25 @@ Tableau n° 16 : Résultats des principales études récentes portant sur les ef
 (2014)
 <!-- /tableau -->
 
-Source : CPO, sur la base des données transmises par la DGFiP.
-
 La TVA se distingue d’impôts progressifs dont le poids croît avec le revenu, comme c’est le cas de l’impôt sur le revenu notamment, et contribue par conséquent à une moindre progressivité du système fiscal considéré dans son ensemble.
 
 Par ailleurs, les effets distributifs de la TVA peuvent être resitués dans l’effet de l’ensemble de la fiscalité indirecte. Quelle que soit la mesure utilisée (le revenu ou la consommation), la fiscalité indirecte présente un profil régressif, comme l’a déjà noté le Conseil des prélèvements obligatoires dans son rapport de 2011, car les accises sur les tabacs, les alcools et les produits énergétiques notamment, représentent une part plus élevée de la consommation des ménages modestes.
 
 <!-- p. 187 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 187 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Le rapport du CPO de 2011 fait ainsi apparaître une diminution des inégalités de niveaux de vie lors de la prise en compte des cotisations non contributives, des impôts directs et des prestations, alors que les inégalités tendent à augmenter légèrement lorsqu’il est tenu compte de la fiscalité indirecte.
 
-##### Tableau n° 17 : Indicateurs d’inégalités aux différentes étapes de la redistribution
-
 <!-- tableau id=p187-t272 pages=187 -->
-Tableau n° 17 : Indicateurs d’inégalités aux différentes étapes de la redistribution
+- **Titre** : Tableau n° 17 : Indicateurs d’inégalités aux différentes étapes de la redistribution
 
 |  | Niveau de vie initial | Niveau de vie disponible (après prise en compte des cotisations non contributives, impôts directs et prestations) | Niveau de vie final (après prise en compte de la fiscalité indirecte281) |
 | --- | --- | --- | --- |
 | Rapport inter-décile | 5,6 | 3,3 | 4,0 |
 | Indice de Gini | 0,36 | 0,29 | 0,31 |
-<!-- /tableau -->
 
-Source : Rapport du CPO (2011), modèle de micro-simulation Saphir, législation 2009, DG Trésor.
+- **Source** : Rapport du CPO (2011), modèle de micro-simulation Saphir, législation 2009, DG Trésor.
+<!-- /tableau -->
 
 ##### 2 - Une atténuation du caractère régressif sur l’ensemble du cycle de vie
 
@@ -3475,7 +3265,6 @@ Les effets distributifs de la TVA peuvent être appréhendés en tenant compte d
 
 <!-- p. 188 -->
 <!-- entete-page: 188 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Éclairer le constat distributif porté sur la TVA : originalité et limites de la perspective du cycle de vie
 
@@ -3493,7 +3282,6 @@ Une étude sur données françaises concernant les effets distributifs de la TVA
 
 <!-- p. 189 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 189 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 À méthodologie donnée, c’est-à-dire sur données simulées, la distribution des revenus est moins inégalitaire sur le cycle de vie qu’en coupe : les 20 % de ménages les plus modestes détiennent par exemple 14,3 % du revenu permanent, contre 8,9 % en coupe (dans une situation parfaitement égalitaire, ces ménages détiendraient 20 % du revenu).
 
@@ -3507,7 +3295,6 @@ Note : pour chaque quintile de revenu, le tableau présente les parts cumulés d
 
 <!-- p. 190 -->
 <!-- entete-page: 190 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Cette moindre régressivité de la TVA sur le cycle de vie doit être interprétée en gardant à l’esprit que l’impact redistributif des autres impôts et transferts serait également atténué dans une perspective de cycle de vie.
 
@@ -3523,7 +3310,6 @@ Comme le soulignaient déjà Lamotte et Saint-Aubin (1999)285, une variation des
 
 <!-- p. 191 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 191 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 29 : Décomposition des revenus entre revenus d’activité, revenus du patrimoine, prestations sociales et revenus de remplacement, par décile de niveau de vie286
 
@@ -3563,7 +3349,6 @@ L’indexation sur les prix du SMIC et de nombreux revenus sociaux (y compris de
 
 <!-- p. 192 -->
 <!-- entete-page: 192 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 S’agissant des revenus salariaux, une étude entreprise par l’Insee287 explore à l’aide de modèles macro-économétriques les réactions différenciées des salaires et de l’emploi à une hausse de TVA, selon la catégorie socioprofessionnelle des salariés (cadres, professions intermédiaires, employés et ouvriers)288. À l’aide d’une estimation au cours de la période 1985-2012, les auteurs évaluent les déterminants de l’évolution des salaires (et notamment les prix à la consommation) selon la catégorie socioprofessionnelle. Ils simulent un choc de TVA d’un montant supplémentaire de 1 % du PIB à l’aide d’un scénario moyen entre les chiffrages tirés du modèle Mésange et du modèle d’équilibre général dynamique stochastique (DSGE).
 
@@ -3575,7 +3360,6 @@ Deux ans après l’augmentation de TVA, le revenu salarial réel pour l’ensem
 
 <!-- p. 193 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 193 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 30 : Réponses du pouvoir d’achat du revenu salarial réel selon la catégorie socioprofessionnelle à la suite d’une hausse de la TVA d’un point de PIB (en écart relatif au compte central)
 
@@ -3603,12 +3387,9 @@ Parallèlement aux revenus salariaux, une majeure partie des revenus sociaux est
 
 <!-- p. 194 -->
 <!-- entete-page: 194 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 19 : Prestations sociales indexées mécaniquement sur les prix
 
 <!-- tableau id=p194-t194 pages=194 -->
-Tableau n° 19 : Prestations sociales indexées mécaniquement sur les prix
+- **Titre** : Tableau n° 19 : Prestations sociales indexées mécaniquement sur les prix
 
 | Prestation | Modalités de revalorisation |
 | --- | --- |
@@ -3617,9 +3398,9 @@ Tableau n° 19 : Prestations sociales indexées mécaniquement sur les prix
 | › Minimum vieillesse | Hypothèse d’inflation de l’année en cours |
 | › Allocation adulte handicapé (AAH) | Revalorisation au moins égale à l’hypothèse d’inflation de l’année en cours |
 | › Pensions de retraites de base et complémentaires (hors Agirc-Arrco) | Hypothèse d’inflation de l’année en cours |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 ##### Modalités d’indexation des prestations sociales
 
@@ -3633,7 +3414,6 @@ Certains revenus sociaux ne sont toutefois pas indexés de façon mécanique sur
 
 <!-- p. 195 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 195 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Concernant l’ARE, il est prévu290 que le conseil d’administration de l’Unédic procède une fois par an à la revalorisation de toutes les allocations, ou parties d’allocations d’un montant fixe. Le 27 juin 2014, le conseil d’administration de l’Unedic a décidé une revalorisation de 0,7 % de l’allocation minimale et de la partie fixe de l’allocation d’aide au retour à l’emploi. Le 27 juin 2013, une revalorisation de 0,6 % avait été décidée. Concernant les régimes complémentaires AGIRC-ARRCO291, il est prévu que la valeur de service du point de retraite soit fixée par le conseil d’administration de l’AGIRC et de l’ARRCO ou, à défaut de décision de ceux-ci, par les commissions paritaires des régimes292. Le dernier accord date du 13 mars 2013. Il a notamment prévu pour 2014 et 2015 une sous-indexation de 1 point par rapport à l’évolution moyenne annuelle des prix hors tabac, avec effet de rattrapage ; une « clause de sauvegarde » empêche que ce mécanisme ne conduise à une diminution des pensions. Cette clause a joué en 2014, la revalorisation décidée pour 2014 étant in fine nulle.
 
@@ -3645,7 +3425,6 @@ La formule de calcul de l’AL dépend notamment de façon unitaire du loyer ré
 
 <!-- p. 196 -->
 <!-- entete-page: 196 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Enfin, si les revenus fonciers sont protégés de l’inflation au travers de l’indexation des loyers sur l’indice de référence des loyers (IRL)293, les revenus de capitaux, seraient globalement peu protégés de l’inflation selon Lamotte et Saint-Aubin (1999), bien que les auteurs soulignent que « le degré d’indexation des revenus de capitaux est extrêmement variable ».
 
@@ -3663,7 +3442,6 @@ prix, tandis que les revenus financiers ne le seraient globalement pas. Ces reve
 
 <!-- p. 197 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 197 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Globalement, et sans qu’il soit possible ici de quantifier ces différents effets, une hausse de prix résultant d’une hausse de la TVA induirait une revalorisation plus forte des revenus pour les ménages des premiers déciles de niveaux de vie que pour les déciles du haut de la distribution s’il est fait abstraction des effets sur l’emploi. Ainsi, il semblerait que, parmi les ménages modestes, ceux qui conserveraient leur emploi puissent être relativement mieux protégés par la revalorisation des revenus en cas de hausse uniforme des taux de TVA.
 
@@ -3681,7 +3459,6 @@ Tous les taux réduits ne sont pas conçus pour répondre à un objectif de redi
 
 <!-- p. 198 -->
 <!-- entete-page: 198 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Une analyse menée à partir de l’enquête « Budget de famille » de 2011 fait apparaître que l’impact redistributif des exonérations et taux réduits est faible, comme suggéré par le profil du taux de TVA rapportée à la consommation, car l’impact plutôt régressif du taux intermédiaire tend à compenser partiellement le faible effet progressif du taux réduit à 5,5 %.
 
@@ -3693,7 +3470,6 @@ Le taux réduit à 5,5 % contribue à réduire le taux effectif d’imposition d
 
 <!-- p. 199 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 199 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Une analyse détaillant  par poste de dépenses l’assiette des biens et des services imposée à 5,5 % confirme ce constat295. L’application du taux réduit à 5,5 % aux produits de première nécessité (produits alimentaires et boissons) a un effet redistributif296. Cet effet redistributif est cependant limité car les écarts de consommation relative entre déciles sont peu marqués297. A l’inverse, l’application du taux réduit à 5,5 % pour les places de cinéma et de spectacle ou pour les livres, bénéficie relativement plus aux derniers déciles, et plus particulièrement au 10ème décile298.
 
@@ -3705,7 +3481,6 @@ En particulier, le taux intermédiaire de 10 % appliqué aux services de restaur
 
 <!-- p. 200 -->
 <!-- entete-page: 200 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Le taux super-réduit à 2,1 % sur la presse, ainsi que les exonérations de TVA (hors loyers) ne présentent pas d’impact distributif univoque.
 
@@ -3721,7 +3496,6 @@ Ce scénario théorique300 conduit bien à un surcroît de progressivité, les t
 
 <!-- p. 201 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 201 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La faible différenciation des structures de consommation entre les ménages explique en partie cette limite dans la portée redistributive des taux réduits et des exonérations.
 
@@ -3733,14 +3507,12 @@ Lecture : par rapport à une imposition au taux normal, le taux réduit à 5,5 %
 
 <!-- p. 202 -->
 <!-- entete-page: 202 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Le rapport de l’OCDE détaille par type de biens et de services l’avantage absolu moyen procuré aux ménages de chaque décile de revenu par les taux réduits et intermédiaire (cf. graphiques infra). L’avantage absolu moyen procuré par chaque taux réduit est toujours supérieur pour le 10ème décile par rapport au premier décile. Les écarts entre le 1er et le 10ème décile sont particulièrement importants pour les postes restauration et hôtellerie où ils sont de l’ordre de 1 à 10. Même dans le cas des produits alimentaires où le taux réduit est redistributif, l’avantage absolu procuré aux ménages croît avec le revenu : de 340 € par ménage en moyenne pour le 1er décile de revenu, à 719 € pour le dernier décile, soit plus du double (cf. graphique 34). Au total, sur l’ensemble des biens et des services consommés, l’avantage moyen absolu est de 720 € pour un ménage du 1er décile et de 2 015 € pour un ménage du dernier décile.
 
 Cet écart sur l’avantage absolu est encore plus marqué lorsque l’effet du taux en termes relatif est lui-même anti-redistributif. Ainsi pour le taux intermédiaire à 10 % sur les services d’hôtellerie, l’avantage absolu passe de 8 € par ménage en moyenne pour le premier décile de revenus, à 100 € pour le dernier. L’avantage relatif procuré par le taux à 10 % sur les services de restauration varie de 0,07 % de la consommation pour le 1er décile de revenus à 0,26 % pour le décile le plus élevé ; tandis que l’avantage absolu croît de 11 € en moyenne par ménage pour le premier décile de revenus, jusqu’à 121 € pour le dernier décile.
 
 <!-- p. 203 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 33 : Avantage absolu moyen procuré aux ménages de chaque décile de revenu par les taux réduits sur certains biens et services (et poids dans leur consommation) :
 
@@ -3759,7 +3531,6 @@ LA TAXE SUR LA VALEUR AJOUTÉE 203
 Source : OCDE, The distributional effects of consumption taxes in OECD countries – Update report (2014).
 
 <!-- p. 204 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 204 CONSEIL DES PRELEVEMENTS OBLIGATOIRES
 
@@ -3769,7 +3540,6 @@ Source : OCDE, The distributional effects of consumption taxes in OECD countries
 
 <!-- p. 205 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 205 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Ces éléments invitent à préférer la fiscalité directe à la TVA comme instrument de redistribution. Une simulation comptable sur données françaises301 suggère que la suppression des taux réduits et des exonérations (hors exonérations de loyers, services d’assurance et  les jeux de hasard) pourrait permettre la compensation des cinq premiers déciles de niveau de vie à hauteur de deux fois environ la perte moyenne subie par chacun de ces déciles, redistribuant donc des ressources vers le bas de la distribution des niveaux de vie. Les transferts constitueraient ainsi un instrument de redistribution plus pertinent à destination des ménages modestes302.
 
@@ -3783,7 +3553,6 @@ L’utilisation de la TVA comme un instrument de politique économique peut s’
 
 <!-- p. 206 -->
 <!-- entete-page: 206 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### A - Un instrument de dévaluation fiscale utilisé dans de nombreux pays de l’Union européenne
 
@@ -3793,7 +3562,6 @@ Les mesures de dévaluation fiscale ayant recours à la TVA ont pour objectif un
 
 <!-- p. 207 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 207 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Dévaluation fiscale et « TVA sociale » : définitions des concepts et aperçu historique des débats
 
@@ -3807,7 +3575,6 @@ L’une des premières expériences de dévaluation fiscale s’appuyant sur la 
 
 <!-- p. 208 -->
 <!-- entete-page: 208 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Plus récemment, l’Allemagne a mise en œuvre une dévaluation fiscale s’appuyant sur la TVA en augmentant en 2007 de 3 points son taux normal de TVA, portant celui-ci de 16 à 19 %. Un point de hausse de TVA était destiné à compenser une baisse des cotisations chômage payées à parité par les employeurs et les employés. Ainsi, alors que les charges sociales s’élevaient en 2003 à 24 % du coût total du travail, celles-ci ont été réduites à 21,6 % en 2010. Les deux autres points de hausse avaient pour but de participer à la consolidation budgétaire de l’État fédéral, la réforme ayant été élaborée à une époque où l’Allemagne faisait l’objet d’une procédure pour déficit excessif307.
 
@@ -3819,7 +3586,6 @@ En France, une telle mesure de dévaluation fiscale a été recommandée par le 
 
 <!-- p. 209 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 209 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Les débats sur le financement de la protection sociale ont donné lieu à de nombreux travaux, en particulier en 1997-1998312. En mai 2006, un groupe de travail a examiné diverses pistes de réforme permettant d'élargir l'assiette du financement de la protection sociale à la valeur ajoutée313. Objet de débat durant les campagnes présidentielle et législative de 2007, la « TVA sociale » a donné lieu, au début de la XIIIème législature à la rédaction de deux rapports par des membres du Gouvernement : le rapport Lagarde314 et le rapport Besson315.
 
@@ -3829,7 +3595,6 @@ L’effet d’une dévaluation fiscale via la TVA dépend largement de l’inten
 
 <!-- p. 210 -->
 <!-- entete-page: 210 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Dévaluation fiscale via la TVA, effets sur les prix, les salaires et l’emploi
 
@@ -3843,7 +3608,6 @@ La hausse de la TVA se traduit pour certains salariés par une hausse du salaire
 
 <!-- p. 211 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 211 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 À long terme, un basculement du financement de la protection sociale sur la TVA aura des effets d’autant plus importants que :
 
@@ -3855,7 +3619,6 @@ non par une hausse du pouvoir d’achat des travailleurs. Pour réaliser cet obj
 
 <!-- p. 212 -->
 <!-- entete-page: 212 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’impact d’une dévaluation fiscale via la TVA dépend également de l’effet sur le commerce extérieur et de la réaction des partenaires économiques.Une hausse de la TVA complétée par une réduction de la fiscalité sur  les facteurs de production, notamment sur le travail peut renforcer, au moins temporairement, la compétitivité des entreprises vis-à-vis de leurs partenaires internationaux. Cette conclusion n’est valable qu’à court terme, c’est-à-dire avant l’ajustement des salaires nominaux à la hausse des prix.
 
@@ -3871,7 +3634,6 @@ Les estimations réalisées à partir du modèle TVA de la DG Trésor concluent 
 
 <!-- p. 213 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 213 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 En économie ouverte, la TVA sociale pourrait avoir des effets bénéfiques sur l’emploi si elle permet de réduire les prix à la production domestiques relativement au prix à la production importée. C’est notamment le cas pour les produits où la substituabilité entre production domestique et production importée est forte324. En revanche, il existe des contextes dans lesquels une telle condition sera difficilement remplie. S’agissant par exemple des produits pétroliers dont les prix sont déterminés sur des marchés internationaux, une hausse de la TVA en France ne modifiera pas le prix d’achat de ces produits hors taxes et la hausse du prix TTC ne modifiera pas rapidement le développement d’énergies nationales.
 
@@ -3883,7 +3645,6 @@ Ainsi, Andrade et al. (2014)325 estiment qu’en moyenne au cours de la période
 
 <!-- p. 214 -->
 <!-- entete-page: 214 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’effet d’une dévaluation fiscale peut être atténué si d’autres pays y recourent en même temps. Le gain obtenu en termes de compétitivité-prix à l’exportation se fait en dégradant la compétitivité-prix des partenaires extérieurs : l’augmentation de TVA a pour effet de renchérir le coût des importations, et donc de diminuer leur volume (baisse du chiffre d’affaires) et/ou de réduire le bénéfice des producteurs étrangers si ces derniers répercutent une partie de la hausse de TVA sur leur marge (baisse de la rentabilité), ce qui génère un effet négatif sur l’activité des pays partenaires.
 
@@ -3897,7 +3658,6 @@ La dévaluation fiscale semble faire figure d’alternative à la dévaluation m
 
 <!-- p. 215 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 215 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 35 : Évolution du taux légal maximal d’IS et du taux normal de TVA de 2000 à 2017 en France et en Europe
 
@@ -3911,7 +3671,6 @@ Depuis 2006, quinze États membres de l’UE ont mis en œuvre une politique de 
 
 <!-- p. 216 -->
 <!-- entete-page: 216 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Du fait de son caractère non coopératif, la dévaluation fiscale est porteuse d’un effet de contagion : les pays qui connaissent une baisse de leur volume d’exportation en raison de la dévaluation fiscale pratiquée par d’autres pays, sont incités à adopter cette mesure à leur tour pour rétablir leur compétitivité-prix. Ce « jeu de domino » (Passet, 2013) peut donc aboutir à une annulation de l’amélioration de la compétitivité-prix obtenu dans un premier temps (les gains obtenus durant cet intervalle demeurent néanmoins acquis). Une analyse de la Commission européenne329 semble confirmer cet effet : l’impact d’une dévaluation fiscale unilatérale (correspondant à une baisse de cotisations sociales employeur à hauteur d’un point de PIB compensée par une augmentation à due concurrence de la TVA) est d’autant plus favorable qu’aucun autre pays ne mettrait en œuvre une mesure similaire. La politique de dévaluation fiscale devrait se faire en accord entre partenaires européens.
 
@@ -3923,7 +3682,6 @@ Lecture : la courbe en violet correspond à une dévaluation menée unilatérale
 
 <!-- p. 217 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 217 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Dans le contexte de dévaluation fiscale multilatérale qui caractérise l’UE au cours des dernières années, une politique de dévaluation fiscale en France aurait pu se justifier dans une logique de rattrapage et de compensation de la perte de compétitivité liée aux politiques de dévaluation fiscale opérées ces dernières années par ses partenaires européens. Le crédit d’impôt compétitivité-emploi (CICE) et les mesures décidées dans le cadre du Pacte de responsabilité et de solidarité ont réduit l’acuité du débat s’agissant de la dévaluation fiscale en France.
 
@@ -3937,7 +3695,6 @@ Les simulations macroéconomiques des effets d’une dévaluation fiscale concer
 
 <!-- p. 218 -->
 <!-- entete-page: 218 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’étude de Gauthier (2009) repose sur une maquette analytique calibrée sur les données des comptes nationaux 2006. Elle modélise une petite économie ouverte à deux types de travailleurs (qualifiés ou non) : l’offre de travail des employés qualifiés est supposée constante et insensible aux conditions de marché, tandis que celles des employés non-qualifiés est excédentaire (il n’y a donc du chômage classique structurel que ces derniers). Dans le cas des travailleurs peu qualifiés, il est supposé que les salaires nominaux sont indexés sur les prix à la consommation afin de tenir compte du mécanisme d’indexation du SMIC, fortement corrélé à l’inflation. Enfin, le capital est supposé parfaitement mobile et le taux d’intérêt réel étranger exogène. L’étude montre qu’une politique de TVA sociale, consistant à substituer l’équivalent d’un point de PIB marchand de recettes de TVA (soit 13 Md€) à un montant équivalent de cotisations sociales employeurs aurait des effets, certes modestes, mais positifs et persistants. Ainsi, l’effet sur l’emploi serait positif (50 000 emplois à horizon de 10 ans), d’autant plus dans le cas d’une baisse de cotisations ciblée sur les bas salaires (250 000 emplois au même horizon). L’essentiel de l’effet sur l’emploi proviendrait donc du reprofilage des cotisations sociales employeurs.
 
@@ -3955,7 +3712,6 @@ réduction du PIB de 0,1% tandis qu’elle atteint 1,1% à la suite d’une haus
 
 <!-- p. 219 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 219 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 À court comme à long terme, ce modèle semble prédire des effets récessifs de la TVA, moindres cependant que ceux qui découleraient d’autres hausses d’impôts. Dans tous les cas, les effets à escompter des basculements étudiés sont très limités.
 
@@ -3965,7 +3721,6 @@ Empiriquement, il semblerait que les effets d’une dévaluation fiscale soient 
 
 <!-- p. 220 -->
 <!-- entete-page: 220 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Les simulations de basculement d’assiette du travail vers d’autres impositions réalisées par le Haut conseil pour le financement de la protection sociale
 
@@ -3989,7 +3744,6 @@ soit par une hausse de TVA. Les résultats des différents modèles dépendent n
 
 <!-- p. 221 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 221 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Indépendamment de la comparaison des effets des différents scénarios selon leur mode de financement (hausse de la CSG, de la TVA ou prélèvement générique)335, ces simulations permettent d’apprécier les effets estimés d’une TVA sociale.
 
@@ -4007,7 +3761,6 @@ Par ailleurs, l’effet de ces politiques sur l’emploi est sensible au ciblage
 
 <!-- p. 222 -->
 <!-- entete-page: 222 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Comme pour toute mesure de dévaluation, une mesure de type « TVA sociale » ne serait pas non plus équivalente pour les différents secteurs économiques, et ce pour plusieurs raisons :
 
@@ -4025,7 +3778,6 @@ Les effets peuvent également dépendre du ou des taux de TVA qui sont augmenté
 
 <!-- p. 223 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 223 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### ______________________ CONCLUSION _____________________
 
@@ -4043,7 +3795,6 @@ La TVA n’apparaît pas comme un outil de redistribution pertinent. Ses effets 
 
 <!-- p. 224 -->
 <!-- entete-page: 224 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Les exonérations et les taux réduits présentent aujourd’hui un faible impact redistributif car l’effet plutôt régressif du taux intermédiaire tend à compenser partiellement le faible effet progressif du taux réduit à 5,5 %. Pour autant, même avec un meilleur ciblage des exonérations et des taux réduits, la TVA ne constituerait pas un puissant instrument de redistribution, notamment en raison de la faible différenciation des structures de consommation. De plus, l’avantage absolu moyen procuré par chaque taux réduit est toujours supérieur pour le 10ème décile par rapport au 1er décile, même pour les biens et les services pour lesquels le taux réduit est redistributif. Sur l’ensemble des biens et des services imposés à taux réduits, l’avantage absolu total s’élève en moyenne à 720 € pour un ménage du 1er décile contre 2 015 € pour un ménage du 10ème décile. Ces éléments doivent conduire à préférer la fiscalité directe plutôt que la TVA comme instrument de redistribution.
 
@@ -4052,7 +3803,6 @@ Enfin, la TVA est fréquemment présentée comme pouvant être le support d’un
 Pour l’ensemble de ces raisons et dans un contexte marqué par de fortes tensions sur les finances publiques, il semble plus judicieux d’assigner à la TVA une finalité principalement budgétaire.
 
 <!-- p. 225 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 # Chapitre III
 
@@ -4076,7 +3826,6 @@ Le CPO présente les différents scénarios possibles. Il ne lui revient pas de 
 
 <!-- p. 226 -->
 <!-- entete-page: 226 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ## I - La sécurisation de la recette légalement due
 
@@ -4104,7 +3853,6 @@ L’analyse de l’évolution du nombre d’opérations réalisées pour chacun 
 
 <!-- p. 227 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 227 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Selon la Cour des comptes343, la faible utilisation de ces dispositifs a une double origine. D’une part, les procédures sont perçues comme présentant un caractère exceptionnel, ce qui induit une retenue dans leur application. D’autre part, le cadre juridique de leur mise en œuvre paraît complexe.
 
@@ -4126,7 +3874,6 @@ Dans la période récente, l’autoliquidation a ainsi été étendue à de nomb
 
 <!-- p. 228 -->
 <!-- entete-page: 228 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − le transfert de quotas d’émission de gaz à effet de serre344; − la fourniture de gaz, d’électricité et de services de communications
 
@@ -4146,7 +3893,6 @@ Dans ce contexte, le « mécanisme de réaction rapide » issu de la directive e
 
 <!-- p. 229 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 229 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Comme le Conseil a déjà eu l’occasion de le souligner352, la généralisation du principe d’autoliquidation ne constitue pas une solution pérenne pour lutter contre la fraude :
 
@@ -4172,7 +3918,6 @@ Cela concerne dorénavant les acquéreurs de véhicules d’occasion « qui sava
 
 <!-- p. 230 -->
 <!-- entete-page: 230 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Le renforcement des moyens de lutte contre la fraude sur les ventes de véhicules d’occasion
 
@@ -4190,7 +3935,6 @@ L'application du régime réel normal de TVA est donc désormais obligatoire pen
 
 <!-- p. 231 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 231 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Les modifications intervenues à compter du 1er janvier 2015 sur les régimes d’imposition
 
@@ -4208,7 +3952,6 @@ Depuis 2013359, l’administration a la possibilité d’exercer un droit de com
 
 <!-- p. 232 -->
 <!-- entete-page: 232 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Ce nouveau droit de communication facilite également le travail de détection, par l’administration fiscale, de, la fraude consistant à minorer les recettes déclarées, notamment de TVA, en effaçant une partie des recettes encaissées au moyen d'un logiciel de caisse frauduleux.
 
@@ -4226,7 +3969,6 @@ Malgré ces avancées, les services fiscaux demeurent en retrait en matière de 
 
 <!-- p. 233 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 233 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La mise en place d’un dispositif similaire en France mériterait d’être étudiée par l’administration.
 
@@ -4244,7 +3986,6 @@ Sur le modèle d’administrations fiscales étrangères362, la DGFiP et la DGDD
 
 <!-- p. 234 -->
 <!-- entete-page: 234 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 b) L’option d’une déclaration électronique d’achats
 
@@ -4264,7 +4005,6 @@ La direction de la législation fiscale fait également observer que la proposit
 
 <!-- p. 235 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 235 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Une expérimentation du même type est pourtant actuellement en cours en Espagne. Dans le schéma retenu dans ce pays, la transmission d’informations ne s’effectue pas en temps réel mais de façon périodique, ce qui pourrait être compatible avec les contraintes comptables des entreprises.
 
@@ -4282,7 +4022,6 @@ La montée en puissance des échanges entre la DGFiP et la DGDDI s’est traduit
 
 <!-- p. 236 -->
 <!-- entete-page: 236 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Afin de donner un cadre institutionnel à ces échanges, une « Task Force TVA » a été créée en mars 2014 sous l’égide de la DGFiP. Elle associe l’ensemble des services de l'État impliqués dans la lutte contre les fraudes à la TVA, à savoir les services de police judiciaire (BNEE, BNRDF365), la DGCCRF366, TRACFIN367, la DGDDI, le service national de la douane judiciaire (SNDJ), la gendarmerie nationale et la chancellerie. Elle offre un cadre privilégié d’échanges inter-administrations, analyse les affaires menées à terme pour en tirer les leçons et élabore une stratégie commune pour les affaires naissantes.
 
@@ -4296,7 +4035,6 @@ Les poursuites pénales pour fraude fiscale, y compris en matière de TVA, sont 
 
 <!-- p. 237 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 237 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Dans un référé de juillet 2013, la Cour des comptes avait proposé d’ouvrir aux parquets les poursuites pour certaines fraudes fiscales internationales complexes. Le Gouvernement et le législateur ont adopté une solution alternative369, visant à préserver le monopole de l’administration fiscale en matière de dépôt de plainte pour fraude fiscale en contrepartie d’un fonctionnement plus transparent de la CIF et d’une pénalisation accrue des dossiers de fraude fiscale les plus complexes et les plus graves. Il conviendra de tirer les enseignements de cette réforme pour déterminer si elle a permis d’atteindre les objectifs recherchés ou si une réforme plus profonde de l’engagement des poursuites doit être envisagée.
 
@@ -4310,7 +4048,6 @@ La loi n° 2010-768 du 9 juillet 2010 a facilité la saisie et la confiscation e
 
 <!-- p. 238 -->
 <!-- entete-page: 238 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Enfin, des coopérations existent avec les services judiciaires des autres États membres avec, notamment, les relations directes entre magistrats et le mandat d’arrêt européen.
 
@@ -4328,7 +4065,6 @@ Pour autant, la DGDDI souligne qu’en 2014, la France a reçu 700 signalements 
 
 <!-- p. 239 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 239 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La France participe également, toujours dans le cadre d’Eurofisc, aux « Early Warnings ». Il s’agit d’un dispositif d'alerte lancé par les États membres lorsqu’ils constatent des schémas de fraude émergents ou des secteurs particulièrement touchés sur leur territoire. Ces schémas peuvent rapidement s’étendre à d’autres pays ou se décliner dans d’autres secteurs d’activité372. Avec dix alertes lancées sur les 45 recensées depuis le démarrage d’Eurofisc, la France est le premier contributeur de ce dispositif373.
 
@@ -4344,7 +4080,6 @@ En revanche, la France a nettement progressé dans ses délais de réponse aux d
 
 <!-- p. 240 -->
 <!-- entete-page: 240 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### B - Le prélèvement effectif de toute la TVA applicable aux activités de commerce en ligne
 
@@ -4364,7 +4099,6 @@ Les livraisons de biens à des personnes non assujetties – ou à des personnes
 
 <!-- p. 241 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 241 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Tant que le chiffre d’affaires réalisé au cours de l’année précédente ou de l’année en cours par un vendeur établi dans un État membre avec des acquéreurs non assujettis établis dans un autre État membre n’excède pas un seuil, fixé à 100 000 €, le lieu des livraisons de biens est réputé se situer dans l’État membre de départ des biens : la taxe est perçue par l’État membre de départ, au taux applicable dans cet État.
 
@@ -4382,7 +4116,6 @@ Si l’abaissement du seuil est voté par le Parlement, toutes les entreprises s
 
 <!-- p. 242 -->
 <!-- entete-page: 242 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Ce seuil, dont il impossible de s’assurer du respect, pourrait être purement et simplement supprimé car il constitue un facteur de complexité peu propice au développement du marché intérieur et au civisme fiscal.
 
@@ -4396,7 +4129,6 @@ Depuis le 1er janvier 2015, les prestations de services fournies par voie élect
 
 <!-- p. 243 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 243 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 (application du principe de destination). Cette modification permet de réduire les distorsions de concurrence liées aux différences de taux et de contrer les mécanismes d’optimisation fiscale développés par les opérateurs de prestations de services en ligne, en particulier, comme l’indique la commission des finances du Sénat, les « GAFA »385 mais aussi Airbnb ou Uber386.
 
@@ -4412,7 +4144,6 @@ Si cette nouvelle solution permet de mettre fin au phénomène de concurrence fi
 
 <!-- p. 244 -->
 <!-- entete-page: 244 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Compte tenu des difficultés qui s’attachent à contrôler l’ensemble des flux engendrés par le développement du commerce en ligne, la commission des finances du Sénat propose d’instaurer un prélèvement à la source de la TVA sur les achats de biens ou de services en ligne avec un mécanisme de paiement scindé. À l’occasion de chaque transaction, la banque du client prélèverait par défaut 20 % du montant payé387, correspondant au taux normal de TVA, et le reverserait automatiquement sur un compte du Trésor. La taxe serait alors considérée comme collectée par l’entreprise qui pourrait exercer son droit à déduction dans les conditions de droit commun.
 
@@ -4430,7 +4161,6 @@ transfrontalières réalisées par des fournisseurs établis hors de France pour
 
 <!-- p. 245 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 245 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − d’ordre pratique : les établissements financiers ne seraient pas en
 
@@ -4458,7 +4188,6 @@ Si les enjeux financiers ne semblent pas élevés pris individuellement, l’abs
 
 <!-- p. 246 -->
 <!-- entete-page: 246 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Au-delà des mesures de contrôle, l’OCDE a lancé des travaux sur les « petits envois » dans le but d’accroître l’efficacité de la taxation de ces derniers. Un « paquet complet » a été adopté au G 20 des 15 et 16 novembre 2015 dans le cadre de l’action 1 « défis de l’économie numérique » du projet Base Erosion and Profit Shifting (BEPS). L’OCDE est chargée d’élaborer un « cadre inclusif ». Sa mise en œuvre en France devra faire l’objet d’un suivi attentif.
 
@@ -4478,7 +4207,6 @@ solution s’appuierait sur le développement d’un suivi électronique des pet
 
 <!-- p. 247 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 247 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ## II - L’élargissement de l’assiette
 
@@ -4500,7 +4228,6 @@ Or l’ensemble des exonérations devrait faire l’objet d’un chiffrage afin 
 
 <!-- p. 248 -->
 <!-- entete-page: 248 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 De même, les mesures d’exonération font rarement l’objet d’une évaluation. Trois d’entre elles, qui sont recensées dans les documents annexés au projet de loi de finances et représentent un montant total de 422 M€, ont été jugées peu efficaces ou inefficaces par le comité d’évaluation :
 
@@ -4526,7 +4253,6 @@ La question de l’assujettissement à la TVA d’une partie au moins des activi
 
 <!-- p. 249 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 249 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Les opérations effectuées par les personnes de droit public
 
@@ -4548,7 +4274,6 @@ La CJUE a retenu une conception plus exigeante des deux conditions énoncées à
 
 <!-- p. 250 -->
 <!-- entete-page: 250 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 En vertu de l’article 260 A du code général des impôts, les collectivités territoriales, leurs groupements ou leurs établissements publics peuvent néanmoins opter pour l’assujettissement à la TVA au titre de certaines de leurs opérations, notamment la fourniture d’eau dans des communes de moins de 3 000 habitants, l’assainissement et l’enlèvement et le traitement des ordures ménagères.
 
@@ -4568,7 +4293,6 @@ des choix du consommateur est renforcée puisque le prix de consommation n’inc
 
 <!-- p. 251 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 251 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’étude présente par ailleurs des simulations macroéconomiques de basculements de régimes de TVA mais les résultats chiffrés sont sujets à caution. Ils font état notamment d’un impact important sur le PIB et l’emploi en cas d’assujettissement « complet », mais ce résultat repose sur l’hypothèse que le secteur privé est par nature plus efficace que le secteur public. Pourtant, cette hypothèse n’est ni testée ni justifiée, alors que la littérature économique reste partagée sur ce point.
 
@@ -4588,7 +4312,6 @@ Les articles 293 B et suivants du code général des impôts prévoient plusieur
 
 <!-- p. 252 -->
 <!-- entete-page: 252 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 − la seconde concerne le chiffre d’affaires concernant les prestations de
 
@@ -4602,12 +4325,9 @@ Le niveau du plafond de la franchise en base générale en France est le second 
 
 <!-- p. 253 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 253 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 20 : Plafond de la franchise en base dans l’Union européenne en 2015
 
 <!-- tableau id=p253-t203 pages=253 -->
-Tableau n° 20 : Plafond de la franchise en base dans l’Union européenne en 2015
+- **Titre** : Tableau n° 20 : Plafond de la franchise en base dans l’Union européenne en 2015
 
 | État membre | Plafond de la franchise en base (en €) |
 | --- | --- |
@@ -4640,15 +4360,14 @@ Tableau n° 20 : Plafond de la franchise en base dans l’Union européenne en 2
 | Pays-Bas | 0 |
 | Suède | 0 |
 | Moyenne non pondérée | 32 065 |
-<!-- /tableau -->
 
-Source : Commission européenne (pour les États non membres de la zone euro, conversion de la valeur du plafond à la date du 15 avril 2015).
+- **Source** : Commission européenne (pour les États non membres de la zone euro, conversion de la valeur du plafond à la date du 15 avril 2015).
+<!-- /tableau -->
 
 La pertinence de ce type de mesure peut faire l’objet d’un débat. Elle vise à alléger et à simplifier les règles de gestion et le poids de l’impôt pour les microentreprises et est donc de nature à favoriser leur développement. Cependant, elle empêche ces entreprises de déduire la TVA sur leurs achats, ce qui peut porter préjudice aux petites entreprises en croissance ou dont l’activité fait appel à beaucoup d’intrants. Il est à noter que les entreprises ont toujours la possibilité de revenir au régime normal.
 
 <!-- p. 254 -->
 <!-- entete-page: 254 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Si l’incidence budgétaire de l’existence des franchises en base est imparfaitement connue396, elle peut être estimée à environ 550 M€, ce montant n’incluant pas le coût d’application (nettement supérieur) du régime général de franchise en base.
 
@@ -4656,10 +4375,8 @@ Sur la base de l’évaluation du coût de ces revalorisations mentionnée dans 
 
 Sur la base des mêmes hypothèses, et sous réserve d’une évaluation beaucoup plus fine, un abaissement du plafond à 40 000 € (soit un niveau encore supérieur à celui de la moyenne européenne) permettrait de dégager une recette supplémentaire de 2,2 à 2,4 Md€. Un peu plus de 22 000 entreprises sortiraient du dispositif. Si le plafond était porté à 32 000 €, soit la moyenne non pondérée au sein de l’Union européenne, 20 000 entreprises supplémentaires seraient concernées sur un total de 807 095 entreprises bénéficiaires.
 
-##### Tableau n° 21 : Répartition du nombre de déclarants bénéficiant de la franchise en base en fonction de leur chiffre d’affaires
-
 <!-- tableau id=p254-t442 pages=254 -->
-Tableau n° 21 :  Répartition du nombre de déclarants bénéficiant de la franchise en base en fonction de leur chiffre d’affaires
+- **Titre** : Tableau n° 21 :  Répartition du nombre de déclarants bénéficiant de la franchise en base en fonction de leur chiffre d’affaires
 
 |  | CA<32 000 | 32 000<CA<40 000 | 40 000>CA<82 200 |
 | --- | --- | --- | --- |
@@ -4668,9 +4385,9 @@ Tableau n° 21 :  Répartition du nombre de déclarants bénéficiant de la fran
 | Autres | 214 038 | 6 314 | 4 110 |
 | Total | 764 311 | 20 721 | 22 063 |
 | En % du total | 94 % | 3 % | 3 % |
-<!-- /tableau -->
 
-Source : DGFiP (revenus 2013).
+- **Source** : DGFiP (revenus 2013).
+<!-- /tableau -->
 
 La diminution du plafond de la franchise en base relève de la compétence du législateur national.
 
@@ -4678,7 +4395,6 @@ La diminution du plafond de la franchise en base relève de la compétence du l�
 
 <!-- p. 255 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 255 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ## III - La suppression des taux réduits inefficaces
 
@@ -4689,21 +4405,20 @@ Le CPO présente néanmoins les différentes options que sont les scénarios d�
 Pour l’année 2015, la valeur du point de TVA « total » peut être estimée à partir du « modèle TVA » de la DG Trésor à 10 Md€. Une augmentation d’un point de tous les taux de TVA (taux normal à 21 %, taux intermédiaire à 11 %, taux réduit à 6,5 % et taux super-réduit à 3,1 %) représente une recette supplémentaire théorique de 10 Md€397.
 
 <!-- tableau id=p255-t459 pages=255 -->
-Estimation du point TVA pour 2015 (en Md€)
+- **Titre** : Estimation du point TVA pour 2015 (en Md€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 2,1% | 5,5% | 10,0% | 20,0% | Total |
 | Point TVA total | 0,5 | 2 | 1,25 | 6,25 | 10 |
-<!-- /tableau -->
 
-Lecture : une augmentation d’un point du taux normal (20 %) rapporte une recette supplémentaire de 6,25 Md€. Note : Il s’agit de l’estimation sous-jacente à la trajectoire de finances publiques associée au programme de stabilité pour les années 2015 à 2018. Source : DG Trésor.
+- **Lecture** : une augmentation d’un point du taux normal (20 %) rapporte une recette supplémentaire de 6,25 Md€. Note : Il s’agit de l’estimation sous-jacente à la trajectoire de finances publiques associée au programme de stabilité pour les années 2015 à 2018. Source : DG Trésor.
+<!-- /tableau -->
 
 [^397]: 397 Ce point TVA est une estimation statique qui ne tient pas compte d’éventuels effets sur la consommation ou sur les comportements de marges des entreprises liés à un changement de la TVA.
 
 <!-- p. 256 -->
 <!-- entete-page: 256 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ### A - Des scénarios d’augmentation des taux
 
@@ -4739,7 +4454,6 @@ L’alignement du taux normal de TVA sur la moyenne européenne en 2015 (21,9 %)
 
 <!-- p. 257 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 257 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 c) L’alignement du taux moyen pondéré sur la moyenne européenne
 
@@ -4757,14 +4471,12 @@ Au sein de l’OCDE, les exemples de taux unique sont plus nombreux. Il s’agit
 
 <!-- p. 258 -->
 <!-- entete-page: 258 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Toutes choses égales par ailleurs399, la suppression des taux réduits conduirait à une recette supplémentaire annuelle de 50 Md€ ce qui aboutirait à une augmentation de 33 % pour un total de 204 Md€. Cette suppression aurait pour effet d’augmenter le taux de prélèvements obligatoires de 2,4 points, le portant à 47,3 %. L’impact positif sur le solde des administrations publiques serait inférieur d’environ 7,5 Md€ (soit 43 Md€) puisqu’une partie de la TVA supplémentaire serait payée par les administrations publiques.
 
-##### Tableau n° 23 : Évaluation du rendement supplémentaire de TVA lié à une suppression de l’ensemble des taux réduits
-
-<!-- tableau id=p258-t325 pages=258 unite="(En Md€)" -->
-Tableau n° 23 : Évaluation du rendement supplémentaire de TVA lié à une suppression de l’ensemble des taux réduits
+<!-- tableau id=p258-t325 pages=258 -->
+- **Titre** : Tableau n° 23 : Évaluation du rendement supplémentaire de TVA lié à une suppression de l’ensemble des taux réduits
+- **Unité** : (En Md€)
 
 |  | Recette actuelle (prév. 2015) | Recette avec suppression des taux réduits | Rendement supplémentaire |
 | --- | --- | --- | --- |
@@ -4774,9 +4486,9 @@ Tableau n° 23 : Évaluation du rendement supplémentaire de TVA lié à une sup
 | Taux super-réduit (2,1%) | 0,9 | 0 | -0,9 |
 | Total | 153,7 | 204,2 | \+50,4 |
 | En % du PIB | 7,2 % | 9,6 % | \+2,4 % |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 Du point de vue macroéconomique, cette mesure correspondrait à une hausse de 5 points du taux moyen pondéré de TVA et entraînerait des effets récessifs. Les effets de la hausse globale d’un point de PIB de TVA avaient été évalués en 2010 par le modèle Mésange partagé entre l’Insee et la direction générale du Trésor400. Les projections indiquent que, dès la première année, l’augmentation des prix à la consommation s’accompagne d’une réduction du salaire réel net et d’un renchérissement du coût réel du travail. La mesure présente également un effet récessif qui s’accentue à long terme : le PIB diminue de 0,3 point la première année et de 1 point au bout de cinq ans. À long terme, le choc de TVA induit une réduction du revenu disponible des ménages (-1,5 point), du PIB (- 0,8 point) et de l’emploi (-124 000 emplois). Ces conclusions ont été confirmées par une étude réalisée en 2013 pour le compte de la Commission européenne par l’Institute for advanced studies et CPB Netherlands401.
 
@@ -4784,7 +4496,6 @@ Du point de vue macroéconomique, cette mesure correspondrait à une hausse de 5
 
 <!-- p. 259 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 259 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 3 - La suppression de l’ensemble des taux réduits à rendement constant
 
@@ -4802,14 +4513,11 @@ Compte tenu des enjeux qui s’attachent à chacune des mesures dérogatoires, l
 
 <!-- p. 260 -->
 <!-- entete-page: 260 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Une première approche consiste à comparer la France avec les autres pays s’agissant du taux appliqué à un bien considéré.
 
-##### Tableau n° 24 : Principaux taux applicables par secteur d’activité dans les principaux États membres de l’UE (2014)
-
 <!-- tableau id=p260-t265 pages=260 -->
-Tableau n° 24 : Principaux taux applicables par secteur d’activité dans les principaux États membres de l’UE (2014)
+- **Titre** : Tableau n° 24 : Principaux taux applicables par secteur d’activité dans les principaux États membres de l’UE (2014)
 
 | Secteur | BE | DK | DE | ES | FR | IT | NL | AT | UK |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4829,9 +4537,9 @@ Tableau n° 24 : Principaux taux applicables par secteur d’activité dans les 
 | Services de restauration | 12 | 25 | 19 | 10 | 10 | 10 | 6 | 10 | 20 |
 | Services de soins à domicile | 21 | 25 | 19 | 21 | 5,5 | exo | 21 | 20 | 20 |
 | + |  |  |  |  | 10 |  |  |  |  |
-<!-- /tableau -->
 
-Source : Eurostat.
+- **Source** : Eurostat.
+<!-- /tableau -->
 
 Ainsi, la France se singularise souvent par rapport à ses partenaires européens (hors Espagne et Italie) avec un taux réduit faible sur les livres, la presse, les logements sociaux et les services de soin à domicile.
 
@@ -4845,12 +4553,10 @@ Plusieurs taux réduits ne semblent répondre à aucun de ces critères de faço
 
 <!-- p. 261 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 261 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
-##### Tableau n° 25 : Les dix principales dépenses fiscales de TVA (taux réduits) en PLF pour 2016
-
-<!-- tableau id=p261-t265 pages=261 unite="(En M€)" -->
-Tableau n° 25 : Les dix principales dépenses fiscales de TVA (taux réduits) en PLF pour 2016
+<!-- tableau id=p261-t265 pages=261 -->
+- **Titre** : Tableau n° 25 : Les dix principales dépenses fiscales de TVA (taux réduits) en PLF pour 2016
+- **Unité** : (En M€)
 
 | Dépense fiscale | Montant |
 | --- | --- |
@@ -4864,15 +4570,14 @@ Tableau n° 25 : Les dix principales dépenses fiscales de TVA (taux réduits) e
 | Taux de 5,5 % pour les ventes portant sur certains appareillages, ascenseurs et équipements spéciaux pour les handicapés | 800 |
 | Taux de 5,5 % pour la fourniture de logement et de nourriture dans les établissements d’accueil des personnes âgées et handicapées | 710 |
 | Taux de 10 % pour la fourniture de logements dans les hôtels | 670 |
-<!-- /tableau -->
 
-Source : CPO. Projet de loi de finances pour 2016, tome II du rapport relatif à l’évaluation des voies et moyens.
+- **Source** : CPO. Projet de loi de finances pour 2016, tome II du rapport relatif à l’évaluation des voies et moyens.
+<!-- /tableau -->
 
 Le taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien des logements est le plus coûteux pour les finances publiques (3,28 Md€). Son efficacité économique n’est pas démontré et il présente clairement un profil anti-redistributif. Le taux applicable à ces travaux est supérieur dans quatre des huit pays étudiés.
 
 <!-- p. 262 -->
 <!-- entete-page: 262 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 De même, les taux de 10 % pour les ventes à consommer sur place et pour la fourniture de logements dans les hôtels représentent un coût très élevé (3,02 Md€402) alors que l’impact de la diminution du taux est faible sur l’emploi dans le secteur et les prix de ces biens et services. Cette mesure présente de la même façon un profil clairement anti-redistributif.
 
@@ -4890,7 +4595,6 @@ Le renforcement de l’efficacité de la TVA passe tout d’abord par une sécur
 
 <!-- p. 263 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 263 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Une réflexion plus approfondie doit également être conduite à l’échelle européenne mais aussi nationale sur les conditions dans lesquelles la TVA due doit être prélevée sur les activités de commerce en ligne qui bouleversent le cadre traditionnel de calcul et de collecte de l’impôt. Le cadre juridique applicable aux ventes à distance, aux petits envois et aux prestations de services fournies par la voie électronique est à cet égard très insuffisant. La proposition formulée par la commission des finances Sénat d’un « prélèvement à la source », même si elle présente a priori des difficultés, notamment d’ordre technique, mériterait d’être étudiée plus avant.
 
@@ -4901,7 +4605,6 @@ Enfin, les mesures dérogatoires portant sur les taux de TVA applicables à cert
 La plupart des pistes d’amélioration du rendement de la TVA suggérées par le Conseil relève de la compétence du législateur national et non de l’Union européenne.
 
 <!-- p. 265 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 # Conclusion
 
@@ -4919,7 +4622,6 @@ Or les procédures de décision de l’Union européenne ne semblent pas suffisa
 
 <!-- p. 266 -->
 <!-- entete-page: 266 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 L’exigence de sécurité juridique est pourtant d’autant plus importante pour la TVA qu’il s’agit d’un impôt dont les redevables sont également les collecteurs pour le compte de l’État : abstraction faite des rémanences de TVA, les entreprises ne doivent pas supporter la réalité de la charge fiscale. La simplicité de gestion de l’impôt pour les assujettis est donc une nécessité, tout particulièrement pour celles – exportatrices ou importatrices – qui interagissent avec les deux réseaux chargés du recouvrement de la TVA que sont l’administration fiscale et celle des douanes.
 
@@ -4933,14 +4635,12 @@ Plutôt qu’une augmentation générale des taux qui risquerait de pénaliser l
 
 <!-- p. 267 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 267 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La nécessaire amélioration du rendement de la TVA appelle également un réexamen de la pertinence des dispositifs dérogatoires à la fois en termes d’assiette et de taux réduits. Le CPO a exploré les différentes modalités de limitation du champ de certaines exonérations non justifiées et de la franchise en base. Il a également examiné les possibilités de réduction du champ auquel s’appliquent des taux réduits en analysant leur coût budgétaire, leurs effets distributifs et leur efficacité économique. Certains d’entre eux qui ne bénéficient qu’à certaines catégories d’opérateurs économiques sans avoir démontré leur efficacité et ne poursuivent aucun objectif tutélaire légitime poursuivi par les pouvoirs publics devraient être remis en cause. Il s’agit en particulier des taux réduits bénéficiant aux hôtels-cafés-restaurants et à la rénovation des logements privés.
 
 La suppression des taux réduits inefficaces doit constituer une priorité d’autant plus  nécessaire que la France y a davantage recours que ses principaux partenaires européens .et que la TVA constitue une ressource indispensable dans un contexte de finances publiques contraint.
 
 <!-- p. 269 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 # Annexes
 
@@ -4972,7 +4672,6 @@ Ces différentes raisons rendent nécessaire une analyse supplémentaire pour «
 
 <!-- p. 270 -->
 <!-- entete-page: 270 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### 2. Détails sur le fonctionnement du modèle TVA
 
@@ -5006,7 +4705,6 @@ Quelques limites fragilisent les estimations présentées à partir de cette mé
 
 <!-- p. 271 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 271 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 De même, le régime du remboursement forfaitaire agricole n’est pas pris en compte. Il permet pourtant aux agriculteurs dont l’exploitation n’excède pas une taille critique de ne pas facturer de TVA. Ceux-ci sont en outre dédommagés de la TVA sur leurs intrants, via un remboursement forfaitaire dépendant du montant de leurs ventes (les taux de remboursement sont également revus annuellement).
 
@@ -5026,7 +4724,6 @@ La méthode développée par Heitz et Rini (2006)403 a été appliquée au modè
 
 <!-- p. 272 -->
 <!-- entete-page: 272 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 selon laquelle le contenu en imports  d’un produit donné est le même quel que soit son emploi (consommation finale par les ménages, consommations intermédiaires des entreprises, exportations). Le calcul est affiné avec l’utilisation, pour chaque produit, d’un contenu en imports spécifique à chaque emploi.
 
@@ -5042,7 +4739,6 @@ qui implique d’utiliser des données de plusieurs « millésimes » des compte
 
 <!-- p. 273 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 273 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 #### Annexe n° 2 : Précisions méthodologiques sur la mesure des effets distributifs de la TVA en coupe et dans une perspective de cycle de vie
 
@@ -5056,7 +4752,6 @@ Le niveau de vie correspond au revenu disponible rapporté au nombre d’unité 
 
 <!-- p. 274 -->
 <!-- entete-page: 274 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Le modèle « Ines » et son module de taxation indirecte
 
@@ -5074,7 +4769,6 @@ Source : DREES
 
 <!-- p. 275 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 275 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Méthodologie de la mesure des effets distributifs de la TVA dans une perspective de cycle de vie
 
@@ -5092,7 +4786,6 @@ Ces trajectoires moyennes en fonction de l’âge sont elles-mêmes informatives
 
 <!-- p. 276 -->
 <!-- entete-page: 276 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 La dynamique de la composante inobservée propre à chaque ménage – c’est-à-dire l’écart entre trajectoire individuelle et trajectoire moyenne – est alors modélisée406. Il n’est pas possible d’observer directement cette dynamique au niveau du ménage, puisque l’on ne dispose pas de données de panel et qu’on ne suit donc pas les ménages au cours du temps. Il est toutefois possible d’estimer de façon globale, c’est-à-dire sur l’ensemble des ménages, certains paramètres relatifs à la dynamique des trajectoires individuelles. Une fois ces paramètres globaux connus, il est possible de revenir au niveau individuel en simulant conjointement une trajectoire de revenu et de TVA payée pour chaque ménage407.
 
@@ -5104,7 +4797,6 @@ Les trajectoires issues de la seconde étape permettent d’évaluer la redistri
 
 <!-- p. 277 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 277 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 #### Annexe n° 3 : Effets redistributifs des taux réduits
 
@@ -5114,13 +4806,11 @@ Les trajectoires issues de la seconde étape permettent d’évaluer la redistri
 
 <!-- p. 278 -->
 <!-- entete-page: 278 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 * L’ensemble de l’assiette pour cette catégorie n’est pas concernée par le taux réduit à 5,5 %. Source : CPO, à partir du module « taxes indirectes » du modèle Ines (INSEE-DREES), enquête Budget de famille 2011. Note : Une case grisée indique que le décile consacre au bien ou service considéré une part de dépenses de consommation supérieure à la moyenne. Lecture : La consommation de services de restauration constitue 31,3 % de l’assiette imposée au taux intermédiaire à 10 %. Le poids de la consommation de services de restauration dans la consommation du dernier décile est 1,34 fois plus élevé que le poids de la consommation de services de restauration dans la consommation de l’ensemble des ménages tous déciles confondus.
 
 <!-- p. 279 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 279 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 #### Annexe n° 4 : Les dévaluations fiscales menées dans l’Union européenne
 
@@ -5132,14 +4822,12 @@ Source : O. Passet, « Concurrence fiscale en Europe : la relance des hostilité
 
 <!-- p. 280 -->
 <!-- entete-page: 280 CONSEIL DES PRELEVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 ##### Tableau n° 27 : Principaux ajustements fiscaux assimilables à une dévaluation fiscale réalisés dans l’UE
 
 Source : Passet (2013).
 
 <!-- p. 281 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 #### Annexe n° 5: Résultats des simulations de basculement d’assiette réalisées
 
@@ -5148,28 +4836,22 @@ LA TAXE SUR LA VALEUR AJOUTÉE 281
 #### dans le cadre du Haut conseil pour le financement de la protection sociale
 
 <!-- p. 282 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 282 CONSEIL DES PRELEVEMENTS OBLIGATOIRES
 
 <!-- p. 283 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 LA TAXE SUR LA VALEUR AJOUTÉE 283
 
 <!-- p. 284 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 284 CONSEIL DES PRELEVEMENTS OBLIGATOIRES
 
 <!-- p. 285 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 285 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
-
-#### Annexe n° 6 : Liste des principales mesures sectorielles d’exonérations de TVA non classées en dépenses fiscales
 
 <!-- tableau id=p285-t200 pages=285-287 -->
-Annexe n° 6 : Liste des principales mesures sectorielles d’exonérations de TVA non classées en dépenses fiscales
+- **Titre** : Annexe n° 6 : Liste des principales mesures sectorielles d’exonérations de TVA non classées en dépenses fiscales
 
 |  | Description |
 | --- | --- |
@@ -5242,6 +4924,5 @@ Annexe n° 6 : Liste des principales mesures sectorielles d’exonérations de T
 
 <!-- p. 287 -->
 <!-- entete-page: LA TAXE SUR LA VALEUR AJOUTÉE 287 -->
-<!-- pied-page: https://www.ccomptes.fr/Institutions-associees/Conseil-des-prelevements-obligatoires-CPO3 La taxe sur la valeur ajoutée - décembre 2015 Conseil des prélèvements obligatoires -->
 
 Source : code général des impôts ; Rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (2011).

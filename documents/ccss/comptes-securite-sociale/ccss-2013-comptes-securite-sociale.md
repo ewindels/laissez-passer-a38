@@ -31,7 +31,7 @@ errata: []
 <!-- p. 3 -->
 
 <!-- tableau id=p003-t145 pages=3 -->
-Depuis 2002, les comptes présentés dans ce rapport sont établis à partir des tableaux de centralisation des données comptables transmis par les régimes à la Mission comptable permanente.
+- **Titre** : Depuis 2002, les comptes présentés dans ce rapport sont établis à partir des tableaux de centralisation des données comptables transmis par les régimes à la Mission comptable permanente.
 
 | Rédaction pour la direction de la Sécurité sociale | Rédaction pour la direction de la Sécurité sociale |
 | --- | --- |
@@ -215,7 +215,7 @@ Le tableau ci-dessous est celui qui est présenté dans le projet de loi de fina
 ##### Soldes par branches des régimes de base et du régime général
 
 <!-- tableau id=p013-t610 pages=13 -->
-en Md€
+- **Titre** : en Md€
 
 | CNAM CNAM-AT CNAV CNAF | 2012 › -5,9 -0,2 -4,8 -2,5 | 2013 › CCSS PLFSS › -7,7 0,3 -3,3 -2,8 | 2013 › CCSS PLFSS › -7,7 0,3 -3,3 -2,8 | 2013 › Mesures › 0,0 0,0 0,0 0,0 | 2014 › CCSS PLFSS › -10,9 -6,2 0,1 0,1 -3,7 -1,2 -3,3 -2,3 | 2014 › Mesures › 4,7 -0,1 2,5 1,0 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -224,7 +224,7 @@ en Md€
 | Régimes de base | -15,1 | -14,5 | -14,3 | 0,2 | -18,4 -10,0 | 8,4 |
 | Régimes de base et FSV | -19,2 | -17,3 | -17,1 | 0,2 | -22,1 -13,2 | 8,9 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -258,7 +258,7 @@ La réduction du déficit du régime général amorcée en 2011 et 2012 connaît
 ##### Soldes par branche du régime général
 
 <!-- tableau id=p014-t615 pages=14 -->
-En milliards d'euros
+- **Titre** : En milliards d'euros
 
 |  | 2010 | 2011 | 2012 | 2013 (p) | 2014 (t) |
 | --- | --- | --- | --- | --- | --- |
@@ -270,9 +270,9 @@ En milliards d'euros
 | FSV | -4,1 | -3,4 | -4,1 | -2,7 | -3,7 |
 | Vieillesse y compris FSV | -13,0 | -9,5 | -8,9 | -6,0 | -7,4 |
 | Régime général + FSV | -28,0 | -20,9 | -17,5 | -16,2 | -21,5 |
-<!-- /tableau -->
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: 84BSYNTHESE 15 -->
@@ -290,7 +290,7 @@ Le déficit des régimes autres que le régime général diminuerait de 800 M€
 ##### Principaux régimes de base autres que le régime général
 
 <!-- tableau id=p015-t428 pages=15 -->
-En milliards d'euros
+- **Titre** : En milliards d'euros
 
 |  | 2011 | 2012 | 2013 (p) | 2014 (t) |
 | --- | --- | --- | --- | --- |
@@ -298,9 +298,9 @@ En milliards d'euros
 | CNRACL-FATIACL | -0,3 | -0,4 | -0,4 | -0,2 |
 | Autres régimes | -0,1 | -0,3 | 0,1 | -0,1 |
 | Régimes de base hors RG | -1,7 | -1,8 | -1,0 | -0,6 |
-<!-- /tableau -->
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
+<!-- /tableau -->
 
 Cette amélioration porte notamment sur le régime des exploitants agricoles qui bénéficie en 2013 d’une augmentation d’impôts et taxes alors que ses charges diminuent. La CNRACL stabiliserait puis réduirait son déficit grâce aux augmentations de cotisations de 2013 et 2014. La plupart des autres régimes de base sont équilibrés par des mécanismes divers : intégration financière au régime général, subvention de l’État, attribution de C3S.
 
@@ -316,7 +316,7 @@ La prévision du déficit de 2013 est améliorée de 0,8 Md€ pour le régime g
 5 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 (p)
 
 <!-- tableau id=p016-t136 pages=16 -->
-2014 (t)
+- **Titre** : 2014 (t)
 
 |  |  |  |
 | --- | --- | --- |
@@ -596,16 +596,14 @@ L’analyse montre que les écarts constatés entre les prévisions et les réal
 <!-- p. 23 -->
 <!-- entete-page: 84BSYNTHESE 23 -->
 
-##### Sensibilité des résultats du régime général aux hypothèses de prévision (valeur 2012)
-
 <!-- tableau id=p023-t114 pages=23 -->
-Sensibilité des résultats du régime général aux hypothèses de prévision (valeur 2012)
+- **Titre** : Sensibilité des résultats du régime général aux hypothèses de prévision (valeur 2012)
 
 | En millions d’euros CNAM CNAM Régime CNAF CNAV maladie AT-MP général | En millions d’euros CNAM CNAM Régime CNAF CNAV maladie AT-MP général |
 | --- | --- |
 | Masse salariale du secteur privé : impact d’une hausse de 1 % du taux de croissance Dépenses maladie : impact d’une hausse de 1 % dans le champ de l’ONDAM Inflation : impact d’une hausse de 1 % de la revalorisation des prestations retraite et famille | 910 100 300 680 1 990 1 340 40 1 380 270 910 1 180 |
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
 <!-- /tableau -->
 
 Ainsi une variation d’un point de la masse salariale modifie le solde du régime général d’environ 2 Md€. Un point de dépenses d’assurance maladie du champ de l’ONDAM, en plus ou en moins, représente 1,7 Md€ pour l’ensemble des régimes d’assurance maladie et environ 1,4 Md€ pour le régime général.
@@ -640,7 +638,7 @@ Ainsi une variation d’un point de la masse salariale modifie le solde du régi
 ##### Charges et produits nets des régimes de base
 
 <!-- tableau id=p024-t111 pages=24 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | 2012 | 2013 (p) | 2014 (t) |
 | --- | --- | --- | --- | --- |
@@ -675,7 +673,7 @@ En millions d'euros
 | › | 3,2% | 2,9% | 2,7% | 3,1% |
 | › Solde | -19 117 | -15 099 | -14 531 | -18 394 |
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -725,7 +723,7 @@ Source : DSS/SD6/6A
 |  | 26,4% | 7,7% | 4,3% | 2,6% |
 | Solde | -3 450 | -4 138 | -2 741 | -3 720 |
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -737,7 +735,7 @@ Source : DSS/SD6/6A
 La zone euro a connu en 2012 et 2013 deux années de croissance négative. La récession a été particulièrement forte en Italie (-4,3% en deux ans) et en Espagne (-3%). Dans la plupart des pays, des signes d’amélioration sont apparus dans la première moitié de 2013 et le PIB a augmenté au 2ème trimestre. Une reprise modérée s’est engagée dans la zone qui devrait conduire à une augmentation moyenne du PIB de l’ordre de 1% en 2014.
 
 <!-- tableau id=p026-t255 pages=26 -->
-Evolution du PIB en volume : France / Allemagne / Zone euro
+- **Titre** : Evolution du PIB en volume : France / Allemagne / Zone euro
 
 |  | 2010 | 2011 | 2012 | 2013 (p) |
 | --- | --- | --- | --- | --- |
@@ -758,7 +756,7 @@ Source
 Le PIB en volume avait légèrement diminué entre le 1er trimestre 2012 et le 1er trimestre 2013. Il s’est redressé au 2ème trimestre 2013 grâce à une augmentation de la consommation, un rebond des exportations et une contribution positive des variations de stocks. La baisse de l’investissement des entreprises s’est par ailleurs ralentie. L’acquis de croissance à mi-année, c’est-à-dire la croissance annuelle qui serait constatée en 2013 si le PIB restait stable dans la seconde moitié de l’année à son niveau du 2ème trimestre, est de 0,1%.
 
 <!-- tableau id=p026-t541 pages=26 -->
-Variation trimestrielle du PIB en volume (aux prix de l’année précédente chaînés)
+- **Titre** : Variation trimestrielle du PIB en volume (aux prix de l’année précédente chaînés)
 
 | 2012 › 1er trim | 2012 › 2ème trim | 2012 › 3ème trim | 2012 › 4ème trim | 2013 › 1er trim | 2013 › 2ème trim | Glissement 4 derniers trimestres |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1336,33 +1334,28 @@ Lecture : 81% de la croissance des produits des CHU entre 2008 et 2011 est port�
 
 ##### Tableau 1 – Evolution des charges et des produits du compte de résultat principal
 
-##### entre 2011 et 2012
-
 <!-- tableau id=p037-t431 pages=37 -->
-entre 2011 et 2012
+- **Titre** : entre 2011 et 2012
 
 | CHU CH CH ex-HL CH ex-CHS EBNL CLCC | Charges (M€) › 2011 › 25 882,1 25 925,8 30 345,1 31 297,7 1 202,6 1 246,1 5 027,5 5 092,5 7 363,9 7 479,5 1 896,1 1 957,7 | Charges (M€) › 2012 › 25 882,1 25 925,8 30 345,1 31 297,7 1 202,6 1 246,1 5 027,5 5 092,5 7 363,9 7 479,5 1 896,1 1 957,7 | Charges (M€) › Evolution (%) › 0,17% 3,14% 3,62% 1,29% 1,57% 3,25% | Produits (M€) › 2011 › 25 566,2 30 120,8 1 213,4 5 059,5 7 352,3 1 891,1 | Produits (M€) › 2012 Evolution (%) › 25 812,8 0,96% 31 290,0 3,88% 1 257,1 3,61% 5 104,7 0,89% 7 476,8 1,69% 1 947,7 3,00% | Résultat (M€) › 2011 › -315,9 -224,3 +10,7 +32,0 -11,6 -5,0 |  | Résultat (M€) › 2012 › -113,0 +202,8 -7,7 +216,6 +11,0 +0,29 +12,2 -19,8 -2,7 +8,9 -9,9 -4,9 | Résultat (M€) › Evolution › -113,0 +202,8 -7,7 +216,6 +11,0 +0,29 +12,2 -19,8 -2,7 +8,9 -9,9 -4,9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | 71 757,0 | 73 034,5 | 1,78% | 71 243,2 | 72 924,4 2,36% |  | -513,8 | -110,1 | \+403,7 |
+
+- **Source** : ATIH, Comptes financier 2011 et Projections au 31/12/2012 des RIA3 (champ constant). Charges et produits exceptionnels inclus.
 <!-- /tableau -->
 
-Source : ATIH, Comptes financier 2011 et Projections au 31/12/2012 des RIA3 (champ constant). Charges et produits exceptionnels inclus.
-
-##### Tableau 2 – Evolution des charges et des produits par titre entre 2011 et 2012
-
 <!-- tableau id=p037-t575 pages=37 -->
-Tableau 2 – Evolution des charges et des produits par titre entre 2011 et 2012
+- **Titre** : Tableau 2 – Evolution des charges et des produits par titre entre 2011 et 2012
 
 |  | Charges Titre 1 Titre 2 Titre 3 Titre 4 | Produits |
 | --- | --- | --- |
 |  |  | Titre 1 Titre 2 Titre 3 |
 | › CHU CH CH ex-HL CH ex-CHS EBNL CLCC | \+2,0% +5,3% +2,5% -17,5% +2,9% +5,1% +6,4% -1,7% +2,6% +3,2% +6,3% +4,3% +1,9% -1,3% +3,1% -6,5% +1,1% +3,2% +3,5% -0,1% +4,9% +2,3% +5,7% -4,4% | \+1,4% +3,1% -2,7% +2,0% +3,9% +14,6% +2,4% +3,4% +5,3% +1,1% +2,8% -2,6% +1,2% +1,1% +5,5% +1,6% +5,0% +10,8% |
 | › Ensemble | \+2,3% +4,8% +4,6% -8,7% | \+1,6% +3,3% +5,9% |
+
+- **Source** : ATIH, Comptes financier 2011 et Projections au 31/12/2012 des RIA3 (champ constant).Charges et produits exceptionnels inclus.
+- **Note** : La mise en place du Fonds d’intervention régional (FIR) en 2012 a minoré l’évolution des produits de titre 1 et majoré les produits de titre 3.
 <!-- /tableau -->
-
-Source : ATIH, Comptes financier 2011 et Projections au 31/12/2012 des RIA3 (champ constant).Charges et produits exceptionnels inclus.
-
-NB : La mise en place du Fonds d’intervention régional (FIR) en 2012 a minoré l’évolution des produits de titre 1 et majoré les produits de titre 3.
 
 <!-- p. 38 -->
 
@@ -1388,7 +1381,7 @@ Les établissements et services pour adultes et enfants handicapés sont très m
 <!-- entete-page: 85BECLAIRAGES 39 -->
 
 <!-- tableau id=p039-t113 pages=39 -->
-Tableau 1 – Etablissements et services médico-sociaux pour personnes âgées
+- **Titre** : Tableau 1 – Etablissements et services médico-sociaux pour personnes âgées
 
 | Prestation | Structures | Nombre de structures | % | Capacité (places) | % | Statut › Privé à but Public non lucratif Privé | Financement | Mode de financement Assurance maladie | Montants dédiés 2012 (en M€) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1397,12 +1390,12 @@ Tableau 1 – Etablissements et services médico-sociaux pour personnes âgées
 | Hébergement | EHPAD | 7 665 | 41% | 588 203 | 72% | 44% 32% 24% | Assurance maladie | Dotation globale | 6 926 | 79% |
 |  | EHPA | 2 353 | 13% | 114 924 | 14% | 70% 25% 5% | Assurance maladie | Dotation globale | 319 | 4% |
 | Total |  | 18 593 | 100% | 820 165 | 100% |  |  |  | 8 712 | 100% |
+
+- **Source** : FINESS, traitements DSS, données 2012.
 <!-- /tableau -->
 
-Source : FINESS, traitements DSS, données 2012.
-
 <!-- tableau id=p039-t232 pages=39 -->
-Tableau 2 – Etablissements et services médico-sociaux pour adultes handicapés
+- **Titre** : Tableau 2 – Etablissements et services médico-sociaux pour adultes handicapés
 
 | Prestation | Structures | Nombre de structures | % | Capacité (places) | % | Statut › Privé à but Public non lucratif Privé | Financement | Mode de financement assurance maladie › Dotation Prix de globale journée CPOM | Montant alloués en 2012 (en M€) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1418,12 +1411,12 @@ Tableau 2 – Etablissements et services médico-sociaux pour adultes handicapé
 | › | FH | 1 291 | 8% | 39 482 | 9% | 4,5% 95% 0,5% | Conseil Général |  |  |  |
 | › | FV | 1 615 | 10% | 47 200 | 11% | 10% 90% 0% | Conseil Général |  |  |  |
 | Total |  | 15 834 | 100% | 424 862 | 100% |  |  |  | 2 553 | 100% |
+
+- **Source** : FINESS et CNAMTS (SNIIRAM, RBDG) et comptes des régimes d’assurance maladie, calculs DSS, données en dates de remboursements 2012.
 <!-- /tableau -->
 
-Source : FINESS et CNAMTS (SNIIRAM, RBDG) et comptes des régimes d’assurance maladie, calculs DSS, données en dates de remboursements 2012.
-
 <!-- tableau id=p039-t486 pages=39 -->
-Tableau 3 – Etablissements et services médico-sociaux pour enfants handicapés
+- **Titre** : Tableau 3 – Etablissements et services médico-sociaux pour enfants handicapés
 
 | Prestation | Structures | Nombre de structures | % | Capacité (places) | % | Statut › Privé à but Public non Privé lucratif | Financement | Mode de financement › Dotation Prix de CPOM globale journée | Montant alloués en 2012 (en M€) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1438,9 +1431,9 @@ Tableau 3 – Etablissements et services médico-sociaux pour enfants handicapé
 | › | SESSAD | 1 580 | 34% | 216 126 | 61% | 8% 92% 0% | Assurance Maladie | x | 812 | 14% |
 | › Prise en charge institutionnelle | CAFS | 78 | 2% | 1 032 | 0% | 100% | Assurance Maladie | x x | 55 | 1% |
 | Total |  | 4 660 | 100% | 352 665 | 100% |  |  |  | 5 992 | 100% |
-<!-- /tableau -->
 
-Source : FINESS et CNAMTS (SNIIRAM, RBDG) et comptes des régimes d’assurance maladie, calculs DSS, données en dates de remboursements 2012.
+- **Source** : FINESS et CNAMTS (SNIIRAM, RBDG) et comptes des régimes d’assurance maladie, calculs DSS, données en dates de remboursements 2012.
+<!-- /tableau -->
 
 *services de soins infirmiers à domicile (SSIAD), services d’aide à domicile (SAAD), établissements pour personnes âgées dépendantes (EHPAD), établissements pour personnes âgées (EHPA), établissements et services d’aide par le travail (ESAT), centres de rééducation professionnelle (CRP), unités d’évaluation, réentraînement et d’orientation sociale et socioprofessionnelle (UEROS), services d’accompagnement médico-social pour adultes handicapés (SAMSAH), services d’accompagnement à la vie sociale (SAVS), établissements d’éducation pour déficients sensoriels et enfin les services d’éducation spéciale et de soins à domicile (SESSAD).
 
@@ -1504,10 +1497,8 @@ Source : DSS, 2013. Réalisations 2003 – 2012, indice base =100 en 2003
 
 Les évolutions observées sur l’ONDAM PA ne sont pas corrigées des opérations de périmètre, elles intègrent notamment le transfert des dépenses des USLD ainsi que la réintégration des dispositifs médicaux dans le forfait de soins des EHPAD en 2009.
 
-##### Tableau 4 - La consommation de l’OGD par secteur de 2007 à 2012
-
 <!-- tableau id=p041-t367 pages=41 -->
-Tableau 4 - La consommation de l’OGD par secteur de 2007 à 2012
+- **Titre** : Tableau 4 - La consommation de l’OGD par secteur de 2007 à 2012
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1520,9 +1511,9 @@ Tableau 4 - La consommation de l’OGD par secteur de 2007 à 2012
 | Ecart constaté OGD total | -480 | -484 | -433 | -25 | -264 | -173 |
 | dont PA | -537 | -514 | -342 | -222 | -239 | -189 |
 | dont PH | 58 | 30 | -91 | 197 | -25 | 16 |
-<!-- /tableau -->
 
-Source : DSS – 6B
+- **Source** : DSS – 6B
+<!-- /tableau -->
 
 Encadré – Le financement des EHPAD
 
@@ -1553,19 +1544,17 @@ montre d’ailleurs que les ouvriers sont plus souvent absents pour des raisons 
 <!-- p. 43 -->
 <!-- entete-page: 85BECLAIRAGES 43 -->
 
-##### Tableau 1 – Evolution et montants des dépenses d’IJ du régime général de 2000 à 2012
-
 <!-- tableau id=p043-t114 pages=43 -->
-Tableau 1 – Evolution et montants des dépenses d’IJ du régime général de 2000 à 2012
+- **Titre** : Tableau 1 – Evolution et montants des dépenses d’IJ du régime général de 2000 à 2012
 
 |  | 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 |
 | --- | --- |
 | Montant Total (M€) | 5 741 6 268 6 962 7 419 7 343 7 277 7 256 7 522 7 927 8 353 8 703 8 868 8 763 |
 | › Evolution | 9,2% 9,2% 11,1% 6,6% -1,0% -0,9% -0,3% 3,7% 5,4% 5,4% 4,2% 1,9% -1,2% |
 | › dont IJ AT-MP IJ maladie de moins de 3 mois IJ maladie de plus de 3 mois | 12,4% 11,9% 13,2% 7,1% 0,4% 0,0% 3,4% 6,2% 5,9% 5,7% 5,2% 2,7% -1,4% 9,9% 8,9% 5,3% 3,3% -3,5% 1,1% -0,1% 4,7% 6,0% 4,2% 3,8% 2,5% -1,6% 5,5% 7,3% 18,4% 10,7% 1,1% -4,1% -3,7% -0,1% 4,1% 6,8% 3,8% 0,2% -0,4% |
-<!-- /tableau -->
 
-Source : Données en date de soins, CNAM.
+- **Source** : Données en date de soins, CNAM.
+<!-- /tableau -->
 
 Encadré réglementaire – Caractéristiques des indemnités journalières
 
@@ -1680,10 +1669,8 @@ Parmi les 1 300 points totaux de l’ensemble des indicateurs, 400 sont consacr�
 <!-- p. 47 -->
 <!-- entete-page: 85BECLAIRAGES 47 -->
 
-##### Tableau : Détail des indicateurs, objectifs associés et valorisation
-
 <!-- tableau id=p047-t123 pages=47 -->
-Tableau : Détail des indicateurs, objectifs associés et valorisation
+- **Titre** : Tableau : Détail des indicateurs, objectifs associés et valorisation
 
 | Suivi des pathologies chroniques | Indicateurs | Nombre de points maximal |
 | --- | --- | --- |
@@ -1961,9 +1948,9 @@ Les pays membres de l’OCDE ont tout d’abord cherché à agir sur la demande 
 |  | Dépenses totales /PIB en 2011 (en%) | Dépenses par habitant en $ en PPA h (2011) (F | Dépenses par abitant en $ en PPA rance = 100 en 2011) |
 | --- | --- | --- | --- |
 | utriche elgique anemark inlande rance llemagne talie apon ays-Bas orvège ortugal spagne uède uisse oyaume-Uni tats-Unis | 10,8 10,5 10,9 9,0 11,6 11,3 9,2 9,6* 11,9 9,3 10,2 9,3 9,5 11,0 9,4 17,7 | 4 546 4 061 4 448 3 374 4 118 4 495 3 012 3 213 5 099 5 669 2 619 3 072 3 925 5 643 3 405 8 508 | 110,4 98,6 108,0 81,9 100,0 109,2 73,1 78,0 123,8 137,7 63,6 74,6 95,3 137,0 82,7 206,6 |
-<!-- /tableau -->
 
-Source :  DSS/SD6/6B d’après OCDE, données de santé 2013. * 2010 Graphique 4 – Croissance moyenne des dépenses de santé publiques par fonction,
+- **Source** : DSS/SD6/6B d’après OCDE, données de santé 2013. * 2010 Graphique 4 – Croissance moyenne des dépenses de santé publiques par fonction,
+<!-- /tableau -->
 
 ##### dans les pays de l’OCDE entre 2008 et 2011
 
@@ -2451,10 +2438,8 @@ Les recettes de CSG ont augmenté de 3,9% en 2012 (cf. tableau 4). Ce dynamisme 
 <!-- p. 65 -->
 <!-- entete-page: 86BLES RECETTES DES REGIMES DE BASE ET DES FONDS 65 -->
 
-##### Tableau 1 : Ressources nettes des régimes de base en 2012, par catégorie de recettes
-
 <!-- tableau id=p065-t114 pages=65 -->
-Tableau 1 : Ressources nettes des régimes de base en 2012, par catégorie de recettes
+- **Titre** : Tableau 1 : Ressources nettes des régimes de base en 2012, par catégorie de recettes
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2462,7 +2447,7 @@ Tableau 1 : Ressources nettes des régimes de base en 2012, par catégorie de re
 | Cotisations effectives Cotisations fictives d'employeur Cotisations prises en charge par l'Etat Contributions sociales, impôts et taxes CSG* Autres contributions sociales Impôts et taxes Transferts Autres produits** | 229 428 36 183 3 270 119 556 69 739 4 617 45 200 26 752 4 241 | 236 517 3,1 37 704 4,2 3 285 0,4 125 982 5,4 72 401 3,8 6 896 49,4 46 685 3,3 28 032 4,8 4 765 12,4 | 245 710 3,9 38 287 1,5 3 449 5,0 128 172 1,7 73 384 1,4 9 272 34,4 45 516 -2,5 29 208 4,2 4 365 -8,4 | 251 975 2,5 39 195 2,4 3 498 1,4 130 818 2,1 74 854 2,0 9 230 -0,4 46 733 2,7 29 977 2,6 4 202 -3,7 |
 | Total des produits nets | 419 429 | 436 284 4,0 | 449 192 3,0 | 459 665 2,3 |
 
-Source: Direction de la sécurité sociale/SDEPF/6A * Ce tableau présente les recettes nettes des régimes de base. Le montant indiqué ici ne couvre donc que les produits de CSG attribués à la CNAM, aux autres régimes de base maladie et à la CNAF. Il diffère du montant du tableau consacré aux recettes de CSG par assiette de revenus (infra ) qui indique le montant total de CSG pour l'ensemble des attributaires, y compris le FSV, la CNSA et la CADES. **Les autres produits comprennent principalement les produits financiers et les montants recouvrés au moyen des procédures de recours contre tiers.
+- **Source** : Direction de la sécurité sociale/SDEPF/6A * Ce tableau présente les recettes nettes des régimes de base. Le montant indiqué ici ne couvre donc que les produits de CSG attribués à la CNAM, aux autres régimes de base maladie et à la CNAF. Il diffère du montant du tableau consacré aux recettes de CSG par assiette de revenus (infra ) qui indique le montant total de CSG pour l'ensemble des attributaires, y compris le FSV, la CNSA et la CADES. **Les autres produits comprennent principalement les produits financiers et les montants recouvrés au moyen des procédures de recours contre tiers.
 <!-- /tableau -->
 
 ##### Graphique 1 : Répartition, par catégorie
@@ -2541,10 +2526,8 @@ Source: DSS/SDEPF/6A
 
 9%
 
-##### Tableau 2 : Cotisations par assiette de revenus
-
 <!-- tableau id=p065-t518 pages=65 -->
-Tableau 2 : Cotisations par assiette de revenus
+- **Titre** : Tableau 2 : Cotisations par assiette de revenus
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2555,9 +2538,8 @@ Tableau 2 : Cotisations par assiette de revenus
 | Total net | 229 428 | 236 517 3,1 | 245 710 3,9 | 251 975 2,5 |
 | Les cotisations reversées par le régime des industries électriques et gazières à la CNAV sont considérées dans ce rapport comme des transferts et ne figurent donc pas dans ce tableau. De même, les cotisations sur les préretraites des travailleurs de l'amiante n'apparaissent plus dans ce tableau, car, étant prises en charge par le FCAATA, elles sont désormais traitées comme des transferts de la branche AT-MP. *cf. fiche 12.4 |  |  |  |  |
 
-Source: Direction de la sécurité sociale/SDEPF/6A
-
-Notes: ce tableau présente des montants de cotisations, après impact des exonérations
+- **Source** : Direction de la sécurité sociale/SDEPF/6A
+- **Note** : ce tableau présente des montants de cotisations, après impact des exonérations
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -2576,10 +2558,8 @@ En complément des cotisations et de la CSG, les régimes de sécurité sociale 
 <!-- p. 67 -->
 <!-- entete-page: 86BLES RECETTES DES REGIMES DE BASE ET DES FONDS 67 -->
 
-##### Tableau 4: CSG par assiette de revenus (ensemble des attributaires)
-
 <!-- tableau id=p067-t114 pages=67 -->
-Tableau 4: CSG par assiette de revenus (ensemble des attributaires)
+- **Titre** : Tableau 4: CSG par assiette de revenus (ensemble des attributaires)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2589,20 +2569,18 @@ Tableau 4: CSG par assiette de revenus (ensemble des attributaires)
 | Sur les revenus de remplacement Sur majorations et pénalités Sur les revenus du capital Sur revenus patrimoine Sur revenus placement Sur les jeux Reprises nettes des provisions et ANV Consolidation de la CSG prise en charge dans le cadre de la PAJE** | 15 552 181 9 822 3 940 5 882 349 -283 -293 | 16 142 3,8 238 31,3 10 420 6,1 4 324 9,8 6 096 3,6 351 0,5 -667 -302 | 16 836 4,3 245 3,0 10 174 -2,4 4 353 0,7 5 821 -4,5 348 -1,0 -717 -313 | 17 387 3,3 252 3,0 10 323 1,5 4 531 4,1 5 792 -0,5 353 1,5 -751 -321 |
 | CSG nette | 86 102 | 89 444 3,9 | 90 664 1,4 | 92 493 2,0 |
 
-Source : Direction de la Sécurité sociale (SDEPF / 6A) *Ce tableau présente les recettes de l'ensemble des attributaires de la CSG, y compris le FSV, la CNSA et la CADES qui ne sont pas des régimes de base. Les montants de CSG par attributaires sont détaillés dans la fiche 4.2. ** cf. fiche 12.4
+- **Source** : Direction de la Sécurité sociale (SDEPF / 6A) *Ce tableau présente les recettes de l'ensemble des attributaires de la CSG, y compris le FSV, la CNSA et la CADES qui ne sont pas des régimes de base. Les montants de CSG par attributaires sont détaillés dans la fiche 4.2. ** cf. fiche 12.4
 <!-- /tableau -->
 
-##### Tableau 5 : Valeur du point de CSG, selon la catégorie de revenus
-
 <!-- tableau id=p067-t300 pages=67 -->
-Tableau 5 : Valeur du point de CSG, selon la catégorie de revenus
+- **Titre** : Tableau 5 : Valeur du point de CSG, selon la catégorie de revenus
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | CSG (tous régimes) | 2011 M€ | 2012 M€ % | 2013 (p) M€ % | 2014 (p) M€ % |
 | › Contribution Sociale généralisée Sur les revenus d'activité Sur les revenus de remplacement Sur majorations et pénalités Sur les revenus du capital Sur revenus patrimoine Sur revenus placement Sur les jeux | 11 721 8 102 2 361 24 1 197 480 717 37 | 12 223 4,3 8 434 4,1 2 450 3,8 32 33,3 1 270 6,1 527 9,8 743 3,6 37 0,0 | 12 411 1,5 8 545 1,3 2 555 4,3 33 3,1 1 241 -2,3 531 0,8 710 -4,4 37 0,0 | 12 669 2,1 8 700 1,8 2 639 3,3 34 3,0 1 259 1,5 553 4,1 706 -0,6 37 0,0 |
 
-Source : Direction de la Sécurité sociale (SDEPF / 6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF / 6A)
 <!-- /tableau -->
 
 ##### Tableau 6 : Taux de CSG,
@@ -2611,10 +2589,8 @@ Source : Direction de la Sécurité sociale (SDEPF / 6A)
 
 ##### par type de revenus
 
-##### CSG selon l’assiette de revenus (en %)
-
 <!-- tableau id=p067-t453 pages=67 -->
-CSG selon l’assiette de revenus (en %)
+- **Titre** : CSG selon l’assiette de revenus (en %)
 
 | Assiette | Taux |  | Activité | Remplacement | Patrimoine | Placement | Jeux | Jeux |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2624,30 +2600,26 @@ CSG selon l’assiette de revenus (en %)
 | Revenus du capital | 8,2 |  |  |  |  |  |  |  |  |
 | Revenus des jeux | 9,5 | 2011 |  | 70,3 |  | 18,0 | 4,6 | 6 ,8 | 0,4 |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### Tableau 7 : Contributions sociales (hors CSG), affectés aux régimes de base, au FSV, à
 
-##### la CNSA et à la CADES, par assiette de revenus
-
 <!-- tableau id=p067-t566 pages=67 -->
-la CNSA et à la CADES, par assiette de revenus
+- **Titre** : la CNSA et à la CADES, par assiette de revenus
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Contributions sociales affectées aux régimes de base, au FSV, à la CNSA et à la CADES) | 2011 M€ | 2012 M€ % | 2013 (p) M€ % | 2014 (p) M€ % |
 | › Sur les revenus d'activité Sur les revenus de remplacement Sur les revenus du capital Sur les revenus des jeux Total des contributions sociales hors CSG | 4 061,5 345,0 4 585,6 212,8 9 204,9 | 4 953,0 21,9 486,1 40,9 6 584,4 43,6 222,4 4,5 12 245,8 33,0 | 7 313,1 47,6 923,1 89,9 7 476,4 13,5 229,4 3,2 15 942,0 30,2 | 7 549,1 3,2 1 098,9 19,1 7 347,8 -1,7 231,4 0,9 16 227,2 1,8 |
 
-Source: Direction de la sécurité sociale/SDEPF/6A
+- **Source** : Direction de la sécurité sociale/SDEPF/6A
 <!-- /tableau -->
 
 ##### Tableau 8 : Impôts et taxes affectés aux régimes de base, au FSV, à la CNSA et à la
 
-##### CADES, par assiette de revenus
-
 <!-- tableau id=p067-t672 pages=67 -->
-CADES, par assiette de revenus
+- **Titre** : CADES, par assiette de revenus
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2657,7 +2629,7 @@ CADES, par assiette de revenus
 | › Sur la consommation | 25 848,0 | 26 132,6 | 1,1 | 24 948,4 | -4,5 | 25 537,2 | 2,4 |
 | › Total des impôts et taxes affectés à la sécurité sociale | 49 236,5 | 50 064,5 | 1,7 | 49 683,0 | -0,8 | 50 583,7 | 1,8 |
 
-Source: Direction de la sécurité sociale/SDEPF/6A
+- **Source** : Direction de la sécurité sociale/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -2785,17 +2757,15 @@ En 2013 comme en 2012, l’évolution des exonérations est le principal déterm
 
 ##### Tableau 1 – Prélèvements sur l’ensemble des revenus d’activité et sur les salaires du
 
-##### secteur privé (régime général)
-
 <!-- tableau id=p071-t134 pages=71 -->
-secteur privé (régime général)
+- **Titre** : secteur privé (régime général)
 
 |  | 2011 M€ | 2012 Part du M€ Evolution secteur privé | 2013 (p) Part du M€ Evolution secteur privé | 2014 (p) Part du M€ Evolution secteur privé |
 | --- | --- | --- | --- | --- |
 | Cotisations brutes sur rev. activité Secteur privé CSG sur les revenus d'activité Secteur privé | 179 182 144 705 60 762 37 600 | 184 854 3,2 81% 148 925 2,9 63 253 4,1 61% 38 777 3,1 | 190 797 3,2 81% 153 893 3,3 64 095 1,3 61% 39 303 1,4 | 195 372 2,4 81% 157 844 2,6 65 261 1,8 62% 40 173 2,2 |
-<!-- /tableau -->
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
+<!-- /tableau -->
 
 ##### Graphique 1 - Evolution de l’emploi et de la masse salariale du secteur privé
 
@@ -2909,10 +2879,8 @@ Les cotisations « retraite » du régime général, assises pour l’essentiel 
 
 ##### Tableau 3 – Estimation du montant supplémentaire de CSG sur les revenus d’activité
 
-##### résultant de l’élargissement de son assiette en 2012
-
 <!-- tableau id=p073-t363 pages=73 -->
-résultant de l’élargissement de son assiette en 2012
+- **Titre** : résultant de l’élargissement de son assiette en 2012
 
 | en M€ | Secteur privé | Toutes assiettes confondues |
 | --- | --- | --- |
@@ -2938,7 +2906,7 @@ Source DSS/SDEPF/6A
 | Ecart expliqué | 1,00 | 0,03 | 0,01 |
 | Croissance de la CSG sur revenus d'activité du secteur privé | 3,13 | 1,33 | 2,21 |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2969,30 +2937,26 @@ La procédure de fixation du plafond de la sécurité sociale est définie par l
 | › Evolution du plafond 2013 (A+B) 1,80 | Evolution du plafond 2014 (A+B) 1,40 |
 <!-- /tableau -->
 
-##### Tableau 5 : Evolution des cotisations du secteur privé, par branche du régime général
-
 <!-- tableau id=p075-t430 pages=75 -->
-Tableau 5 : Evolution des cotisations du secteur privé, par branche du régime général
+- **Titre** : Tableau 5 : Evolution des cotisations du secteur privé, par branche du régime général
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | 2011 M€ | 2012 M€ % | 2013 (p) M€ % | 2014 (p) M€ % |
 | › CNAM-M CNAM-AT CNAV CNAF Régime général | 54 793 10 364 57 814 21 734 144 705 | 56 028 2,25 10 631 2,57 60 059 3,88 22 207 2,18 148 925 2,92 | 57 176 2,05 10 966 3,16 63 164 5,17 22 587 1,71 153 893 3,34 | 58 603 2,50 11 216 2,28 64 870 2,70 23 155 2,52 157 844 2,57 |
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
 <!-- /tableau -->
 
-##### Tableau 6 : Evolution du rendement de la CSG du secteur privé, par attributaire
-
 <!-- tableau id=p075-t559 pages=75 -->
-Tableau 6 : Evolution du rendement de la CSG du secteur privé, par attributaire
+- **Titre** : Tableau 6 : Evolution du rendement de la CSG du secteur privé, par attributaire
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | 2011 M€ | 2012 M€ % | 2013 (p) M€ % | 2014 (p) M€ % |
 | › Régimes maladie CNAF FSV CNSA CADES Tous attributaires | 26 510 4 015 4 165 501 2 408 37 600 | 27 356 3,2% 4 140 3,1% 4 291 3,0% 512 2,2% 2 478 2,9% 38 777 3,1% | 27 721 1,3% 4 194 1,3% 4 534 5,7% 344 -32,9% 2 510 1,3% 39 303 1,4% | 28 331 2,2% 4 286 2,2% 4 442 -2,0% 549 59,7% 2 566 2,2% 40 173 2,2% |
 
-Source : Direction de la Sécurité sociale (SDEPF / 6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF / 6A)
 <!-- /tableau -->
 
 <!-- p. 76 -->
@@ -3027,7 +2991,7 @@ Sur le champ des grandes entreprises nationales (SNCF, RATP, EDF et GDF, qui rep
 | Cotisations brutes sur rev. activité | 179 182 | 184 854 3,2 | 190 797 3,2 | 195 443 2,4 |
 | Secteur privé Secteur public EPM Grandes entreprises nationales Travailleurs indépendants Autres actifs | 144 705 24 432 3 239 2 157 3 858 791 | 148 925 2,9 25 044 2,5 3 263 0,8 2 329 8,0 4 432 14,9 860 8,8 | 153 893 3,3 25 605 2,2 3 576 9,6 2 348 0,8 4 482 1,1 892 3,7 | 157 909 2,6 25 870 1,0 3 646 2,0 2 369 0,9 4 491 0,2 1 158 29,9 |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### Tableau 2 - Rendement de la CSG sur les revenus d’activité par secteur d’activité
@@ -3039,7 +3003,7 @@ Source: DSS/SDEPF/6A
 | CSG sur les revenus d'activité | 60 762 | 63 253 4,1 | 64 086 1,3 | 65 252 1,8 |
 | Secteur privé Secteur public EPM Grandes entreprises nationales Travailleurs indépendants Autres actifs | 37 600 12 191 805 1 043 6 833 2 289 | 38 777 3,1 12 528 2,8 820 1,8 980 - 6,0 7 735 13,2 2 414 5,4 | 39 294 1,3 12 678 1,2 843 2,9 1 080 10,2 7 788 0,7 2 402 - 0,5 | 40 163 2,2 12 837 1,3 859 1,9 1 090 0,9 7 791 0,0 2 511 4,5 |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### Tableau 3 : Contribution des différents secteurs à la croissance des cotisations
@@ -3055,7 +3019,7 @@ Source: DSS/SDEPF/6A
 | --- | --- |
 | Croissance des cotisations brutes sur les revenus d'activité Secteur privé Secteur public EPM Grandes entreprises nationales Travailleurs indépendants Autres actifs | 3,2 3,2 2,4 2,4 2,7 2,1 0,3 0,3 0,1 0,0 0,2 0,0 0,1 0,0 0,0 0,3 0,0 0,0 0,0 0,0 0,1 |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- tableau id=p077-t438-x326 pages=77 -->
@@ -3063,7 +3027,7 @@ Source: DSS/SDEPF/6A
 | --- | --- |
 | Croissance de la CSG sur les revenus d'activité Secteur privé Secteur public EPM Grandes entreprises nationales Travailleurs indépendants Autres actifs | 4,1 1,3 1,8 1,9 0,8 1,4 0,6 0,2 0,2 0,0 0,0 0,0 - 0,1 0,2 0,0 1,5 0,1 0,0 0,2 - 0,0 0,2 |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### Graphique 1 : Part de chaque secteur dans les recettes de cotisation sur les
@@ -3134,10 +3098,8 @@ Les cotisations et contributions des particuliers employeurs (EPM), qui représe
 <!-- p. 79 -->
 <!-- entete-page: 86BLES RECETTES DES REGIMES DE BASE ET DES FONDS 79 -->
 
-##### Tableau 5 – Décomposition de la croissance des cotisations des EPM
-
 <!-- tableau id=p079-t114 pages=79 -->
-Tableau 5 – Décomposition de la croissance des cotisations des EPM
+- **Titre** : Tableau 5 – Décomposition de la croissance des cotisations des EPM
 
 | 2012 | 2012 | 2013 | En % 2014 |
 | --- | --- | --- | --- |
@@ -3147,7 +3109,7 @@ Tableau 5 – Décomposition de la croissance des cotisations des EPM
 | Effet exonérations dont exonérations compensées par dotations budgétaires dont exonérations non compensées Effet plafond Suppression assiette forfaitaire Augmentation du taux de cotisation retraite Changement de méthode pour la détermination des PAR Effet des erreurs de PAR Ecart expliqué | 1,1 0,9 0,2 1,2 0,1 -1,8 -2,0 -1,4 | -4,5 -5,0 0,5 0,0 10,4 0,5 2,1 8,6 | -0,1 -0,8 0,7 -0,2 0,3 0,0 0,0 |
 | Croissance des cotisations EPM | 0,8 | 9,6 | 1,9 |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### Encadré 1 : L’impact des modifications de la méthodologie appliquée à la
@@ -3160,7 +3122,7 @@ Lors de la clôture des comptes relatifs à l’année N, la part des produits �
 - En 2012, le calcul des PAR du secteur des EPM a été modifié : alors qu’auparavant la totalité des cotisations collectées aux mois de janvier et février N+1 étaient rattachées à l’année N, une décote de 20% est désormais appliquée au mois de février : le PAR est désormais estimé compte tenu des cotisations du mois de janvier et de 80% des cotisations du mois de février. Le montant des PAR 2012, et donc des produits 2012 sur le champ des EPM, est donc inférieur de 73 M€ à ce qu’il aurait été à méthodologie inchangée (-56 M€ sur les cotisations et -17 M€ sur la CSG).
 
 <!-- tableau id=p079-t562 pages=79 -->
-Estimation de l’impact sur les prélèvements du changement de méthode de calcul des PAR
+- **Titre** : Estimation de l’impact sur les prélèvements du changement de méthode de calcul des PAR
 
 |  | PAR 2011 (secteur public) | PAR 2012 (EPM) |
 | --- | --- | --- |
@@ -3200,20 +3162,17 @@ Les exonérations accordées dans le cadre des dispositifs destinés à favorise
 
 ##### Tableau 1 : Montant des principales mesures d’exonération entre 2011 et 2014
 
-##### (M€ courants)
-
 <!-- tableau id=p081-t125 pages=81 -->
-(M€ courants)
+- **Titre** : (M€ courants)
 
 |  | 2011 2012 % 2013(p) % 2014(p) % |
 | --- | --- |
 | Mesures générales d'exonération allègement unique (Loi Fillon) autres Exonération des heures sup. et des rachats RTT heures supplémentaires rachats de RTT 2007 | 19 356 19 707 1,8 19 554 - 0,8 19 613 0,3 19 356 19 708 1,8 19 554 - 0,8 19 613 0,3 0 -1 --0 ---3 191 2 367 - 25,8 521 --481 - 7,7 3 191 2 366 - 25,8 521 --481 - 7,7 0 0 --0 --- |
 | Total des exonérations à vocation générale Total des exonérations ciblées Total des mesures d'exonération | 22 547 22 074 -2,1 20 076 -9,1 20 094 0,1 5 378 5 440 1,1 5 837 7,3 6 224 6,6 27 925 27 514 25 913 26 318 -1,5 -5,8 1,6 |
+
+- **Source** : données ACOSS et MSA, retraitements DSS/6A.
+- **Champ** : régime général.
 <!-- /tableau -->
-
-Source : données ACOSS et MSA, retraitements DSS/6A.
-
-Champ : régime général.
 
 ##### Graphique 1 : Evolution des exonérations non compensées
 
@@ -3293,10 +3252,8 @@ En 2014, le montant des exonérations ciblées progresserait de 6,6%. Cette prog
 
 ##### Tableau 2 : Montant des principales mesures d’exonérations ciblées entre 2011 et 2014
 
-##### (M€ courants, champ : régime général)
-
 <!-- tableau id=p083-t137 pages=83 -->
-(M€ courants, champ : régime général)
+- **Titre** : (M€ courants, champ : régime général)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -3310,11 +3267,10 @@ En 2014, le montant des exonérations ciblées progresserait de 6,6%. Cette prog
 | Autres exonérations | 336 | 303 -9,9 | 311 2,7 | 314 1,0 |
 | Mesures compensées Détenus et rapatriés Jeunes entreprises innovantes Jeunes entreprises universitaires Droit à l'image des sportifs Micro-entreprises / auto entrepreneurs Indemnités versées dans le cadre d'un accord de GPEC Autres allègements Mesures non compensées exonérations pour les arbitres et les juges sportifs exonération de cotisations pour l'attribution gratuite d'actions ACCRE | 225 80 112 0 5 6 6 16 111 35 44 32 | 205 -9,2 80 0,4 108 -3,9 1 0 --6 -5,9 0 --10 -36,5 98 -11,3 36 2,0 46 5,0 17 -47,8 | 207 1,2 80 0,0 111 3,0 3 ++ 0 --4 -29,2 0 9 -13,1 104 5,8 36 2,0 48 5,0 20 15,7 | 205 -1,2 80 0,0 108 -3,0 4 16,0 0 4 5,0 0 9 2,9 109 5,2 37 2,0 50 5,0 22 11,5 |
 | Total des exonérations ciblées Total des mesures compensées Total des mesures non compensées | 5 378 2 571 2 808 | 5 440 1,1 2 588 0,7 2 852 1,6 | 5 837 7,3 2 794 8,0 3 044 6,7 | 6 224 6,6 2 847 1,9 3 377 10,9 |
+
+- **Source** : données ACOSS et MSA, retraitements DSS/6A.
+- **Champ** : régime général.
 <!-- /tableau -->
-
-Source : données ACOSS et MSA, retraitements DSS/6A.
-
-Champ : régime général.
 
 <!-- p. 84 -->
 
@@ -3343,10 +3299,8 @@ En 2013, le rendement des prélèvements sociaux sur les revenus du capital s’
 <!-- p. 85 -->
 <!-- entete-page: 86BLES RECETTES DES REGIMES DE BASE ET DES FONDS 85 -->
 
-##### Tableau 1 – Les prélèvements sociaux sur les revenus du capital depuis 2010
-
 <!-- tableau id=p085-t115 pages=85 -->
-Tableau 1 – Les prélèvements sociaux sur les revenus du capital depuis 2010
+- **Titre** : Tableau 1 – Les prélèvements sociaux sur les revenus du capital depuis 2010
 
 |  | Rendement (en Md€) › 2011 | Rendement (en Md€) › 2012 2013P | 2014P | Variation › 2011 2012 | 2013P | 2014P |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3354,16 +3308,14 @@ Tableau 1 – Les prélèvements sociaux sur les revenus du capital depuis 2010
 | Rendement total | 16,4 | 19,4 20,8 | 20,9 | 25,8% 18,5% | 7,4% | 0,3% |
 | dont patrimoine | 5,9 | 7,1 8,2 | 8,6 | 6,7% 19,9% | 16,6% | 4,1% |
 | dont placement | 10,5 | 12,3 12,6 | 12,3 | 39,8% 17,8% | 2,1% | -2,2% |
-<!-- /tableau -->
 
-Source: comptes CCSS+CNSA+FNSA+FNAL+FS
+- **Source** : comptes CCSS+CNSA+FNSA+FNAL+FS
+<!-- /tableau -->
 
 (*) par commodité le taux affiché pour 2011 ne tient pas compte de la hausse de taux de 1,2 point du prélèvement social applicable à compter du 1er octobre 2011 pour les seuls revenus de placement et le taux affiché pour 2012 ne tient pas compte de la hausse de taux de 2 points du prélèvement social applicable à compter du 1er juillet 2012 pour les seuls revenus de placement
 
-##### Tableau 2 – Structure par attributaire des prélèvements sur les revenus du capital
-
 <!-- tableau id=p085-t249 pages=85 -->
-Tableau 2 – Structure par attributaire des prélèvements sur les revenus du capital
+- **Titre** : Tableau 2 – Structure par attributaire des prélèvements sur les revenus du capital
 
 | Affectataires | Prélèvement (*) | Montant (M€) › 2011 2012 2013P 2014P |  | Montant (M€) › 2011 2012 2013P 2014P | Montant (M€) › 2011 2012 2013P 2014P | Structure › 2011 2012 2013P 2014P |  | Structure › 2011 2012 2013P 2014P | Structure › 2011 2012 2013P 2014P |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3386,15 +3338,13 @@ Tableau 2 – Structure par attributaire des prélèvements sur les revenus du c
 | FS | 0,1 point du prélèvement de solidarité à compter de 2013 |  |  | 134 | 135 |  |  | 0,6% | 0,6% |
 | Total général |  | 16 358 | 19 393 | 20 825 | 20 898 | 100,0% | 100,0% | 100,0% | 100,0% |
 
-Source : comptes CCSS + CNSA (*) net du préciput sauf mention contraire (**) il existe un mécanisme spécifique de répartition de la CSG entre la CNAM et les autres régimes maladie (***) la CNAF bénéficie au titre de ce dispositif d'un montant fixé par la loi en amont de la répartition entre attributaires.
+- **Source** : comptes CCSS + CNSA (*) net du préciput sauf mention contraire (**) il existe un mécanisme spécifique de répartition de la CSG entre la CNAM et les autres régimes maladie (***) la CNAF bénéficie au titre de ce dispositif d'un montant fixé par la loi en amont de la répartition entre attributaires.
 <!-- /tableau -->
 
 ##### Tableau 3 – Estimation de l’évolution à législation constante et de l’évolution due aux
 
-##### mesures nouvelles relatives aux prélèvements sociaux sur le capital
-
 <!-- tableau id=p085-t541 pages=85 -->
-mesures nouvelles relatives aux prélèvements sociaux sur le capital
+- **Titre** : mesures nouvelles relatives aux prélèvements sociaux sur le capital
 
 |  | 2011 | 2012 | 2013P | 2014P |
 | --- | --- | --- | --- | --- |
@@ -3416,10 +3366,8 @@ Lecture
 <!-- p. 86 -->
 <!-- entete-page: 86 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
 
-##### Tableau 4 – Clefs de répartition du produit des prélèvements sociaux hors préciput*
-
 <!-- tableau id=p086-t114 pages=86 -->
-Tableau 4 – Clefs de répartition du produit des prélèvements sociaux hors préciput*
+- **Titre** : Tableau 4 – Clefs de répartition du produit des prélèvements sociaux hors préciput*
 
 | répartition entre attributaires au 1er janvier | 2013 | 2014 |
 | --- | --- | --- |
@@ -3493,10 +3441,8 @@ Le relèvement de 0,2 point des taux de cotisation retraite intervenu le 1er nov
 <!-- p. 91 -->
 <!-- entete-page: 87BLES COTISATIONS, PRELEVEMENTS SOCIAUX, IMPOTS ET TAXES 91 -->
 
-##### Tableau 1 : Cotisations nettes, par branche et catégorie de régime
-
 <!-- tableau id=p091-t114 pages=91 -->
-Tableau 1 : Cotisations nettes, par branche et catégorie de régime
+- **Titre** : Tableau 1 : Cotisations nettes, par branche et catégorie de régime
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3514,7 +3460,7 @@ Tableau 1 : Cotisations nettes, par branche et catégorie de régime
 |  | Consolidation des cotisations prises en charge dans le cadre de la PAJE* | -1803 | -1860 | -1950 | -2001 |
 |  | Total net 229 428 236 517 3,1 |  |  | 245 710 3,9 | 251 975 2,5 |
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
 <!-- /tableau -->
 
 ##### Graphique 1 : Répartition des recettes de cotisation par branche (tous régimes de base)
@@ -3538,7 +3484,7 @@ AT-MP
 ##### branches de sécurité sociale (%)
 
 <!-- tableau id=p091-t662 pages=91 -->
-Maladie AT-MP Famille Vieillesse
+- **Titre** : Maladie AT-MP Famille Vieillesse
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -3546,19 +3492,17 @@ Maladie AT-MP Famille Vieillesse
 | Régime des indépendants | 4,7 | - | - | 5,1 |
 | Régimes agricoles | 3,3 | 4,8 | 0,7 | 3,0 |
 | Régime général | 89,6 | 92,6 | 99,3 | 59,8 |
-<!-- /tableau -->
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
 
 L’impact de la hausse supplémentaire, programmée en 2014, de 0,1 point des taux de cotisations vieillesse, devrait s’établir à 0,6 Md€. Les produits de cotisations des branches vieillesse des régimes de base connaîtraient encore une croissance supérieure à celle de la masse salariale et des autres branches (+3,1%). Le relèvement de 0,05% des taux de cotisations AT-MP devrait en outre se traduire par un surcroît de recettes de près de 200 M€ et soutenir la croissance de la branche, qui s’établirait à 3,4% en 2013. Cette progression rejoindrait celle de la masse salariale en 2014 (+2,2%). Le transfert de gestion de la branche famille de la MSA vers la CNAF en 2014 se traduirait par une baisse des recettes inscrites dans les comptes du régime agricole de l’ordre de 260 M€. Ce transfert explique la baisse de 0,2% des cotisations du régime agricole prévue en 2014 (cf. tableau 2) et l’écart entre la hausse des recettes de cotisations de la CNAF (+2,5%) et l’évolution attendue pour la masse salariale (cf. tableau 1).
 
-##### Tableau 2 : Cotisations par type d’assiette et par catégorie de régime
-
 <!-- tableau id=p092-t290 pages=92 -->
-Tableau 2 : Cotisations par type d’assiette et par catégorie de régime
+- **Titre** : Tableau 2 : Cotisations par type d’assiette et par catégorie de régime
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3580,7 +3524,7 @@ Tableau 2 : Cotisations par type d’assiette et par catégorie de régime
 |  | Reprises nettes des provisions et ANV | -6 | -19 ++ | -26 37,0 | -26 - 0,1 |
 |  | Total net | 36 532 | 37 778 3,4 | 39 827 5,4 | 41 361 3,9 |
 
-Source: DSS / SDEPF / 6A Notes: ce tableau présente des montants de cotisations, après impact des exonérations Les cotisations reversées par le régime des industries électriques et gazières à la CNAV sont considérées dans ce rapport comme des transferts et ne figurent donc pas dans ce tableau. De même, les cotisations sur les préretraites des travailleurs de l'amiante n'apparaissent plus dans ce tableau, car, étant prises en charge par le FCAATA, elles sont désormais traitées comme des transferts de la branche AT-MP.
+- **Source** : DSS / SDEPF / 6A Notes: ce tableau présente des montants de cotisations, après impact des exonérations Les cotisations reversées par le régime des industries électriques et gazières à la CNAV sont considérées dans ce rapport comme des transferts et ne figurent donc pas dans ce tableau. De même, les cotisations sur les préretraites des travailleurs de l'amiante n'apparaissent plus dans ce tableau, car, étant prises en charge par le FCAATA, elles sont désormais traitées comme des transferts de la branche AT-MP.
 <!-- /tableau -->
 
 <!-- p. 93 -->
@@ -3595,18 +3539,18 @@ Le rendement d’un point de cotisations déplafonnées sur le secteur salarié 
 Les valeurs de points de cotisation maladie et famille sont par construction plus élevées car le champ des assurés relevant de ces branches est plus large que celui des assurés des branches AT et vieillesse. En effet, il intègre pour la branche maladie la plupart des salariés ne relevant pas du secteur privé (notamment les fonctionnaires civils). La branche famille étant une branche universelle, la valeur du point famille intègre les assiettes de cotisations de l’ensemble des cotisants des régimes de sécurité sociale (notamment les travailleurs indépendants et le secteur agricole, salariés et exploitants). Ainsi, le rendement du point de cotisation déplafonnée atteint 6,5 Md€ pour la branche maladie et 7,4 Md€ pour la branche famille.
 
 <!-- tableau id=p093-t272 pages=93 -->
-Tableau 3 : Valeurs de point de cotisations du régime général
+- **Titre** : Tableau 3 : Valeurs de point de cotisations du régime général
 
 |  | 2011 | 2012 | 2013 (p) | 2013 (p) | 2014 (p) |
 | --- | --- | --- | --- | --- | --- |
 | Valeur du point par branche (en M€) | M€ | M€ % | M€ | % | M€ % |
 | › AT et vieillesse déplafonnée (1) Vieillesse plafonnée (1) Maladie (2) Famille (3) | 5 160 4 330 6 400 7 190 | 5 270 2,1 4 430 2,3 6 540 2,2 7 440 3,5 | 5 350 1,5 4 500 1,6 6 630 1,4 7 550 1,5 |  | 5 460 2,1 4 580 1,8 6 760 2,0 7 720 2,3 |
 
-Champ : (1) : salariés du secteur privé + non titulaires de la fonction publique + employés et personnel de maison. (2) : (1) + fonctionnaires civils + industries électriques et gazières + praticiens et auxiliaires médicaux. (3) : (2) + autres régimes spéciaux + salariés et exploitants agricoles + travailleurs indépendants. Note : ces valeurs indiquent les variations de recettes du régime général induites par la variation d'un point du taux de cotisation. Elles intègrent une compensation intégrale des exonérations compensées (y compris des allègements généraux sur les bas salaires). Source: DSS/SDEPF/6A
+- **Champ** : (1) : salariés du secteur privé + non titulaires de la fonction publique + employés et personnel de maison. (2) : (1) + fonctionnaires civils + industries électriques et gazières + praticiens et auxiliaires médicaux. (3) : (2) + autres régimes spéciaux + salariés et exploitants agricoles + travailleurs indépendants. Note : ces valeurs indiquent les variations de recettes du régime général induites par la variation d'un point du taux de cotisation. Elles intègrent une compensation intégrale des exonérations compensées (y compris des allègements généraux sur les bas salaires). Source: DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- tableau id=p093-t445 pages=93 -->
-Tableau 4 : Valeurs de point de cotisation des principaux régimes de base
+- **Titre** : Tableau 4 : Valeurs de point de cotisation des principaux régimes de base
 
 |  | Risque › Vieillesse | Risque › Maladie | Risque › Famille |
 | --- | --- | --- | --- |
@@ -3631,9 +3575,8 @@ Tableau 4 : Valeurs de point de cotisation des principaux régimes de base
 | Banque de France | 5 |  |  |
 | Autres régimes (estimé) | 364 | 70 |  |
 
-Source: DSS/SDEPF/6A
-
-Note: ce tableau indique les valeurs de point des principaux régimes, lorsqu'il est possible de les déterminer. Ces valeurs de point sont calculées comme le rapport entre le montant des cotisations et le taux de cotisation propre à chacun de ces régimes (certains régimes, comme la SNCF ou le régime des fonctionnaires sont équilibrés par des cotisations fictives de l'employeur, dans ce cas, la valeur de point indiquée a été calculée uniquement sur les cotisations salariales). Il convient de considérer ces valeurs comme des données approximatives, compte tenu de la diversité des règles spécifiques à chaque régime. (1) Cf. détail tableau ci-dessus (2) Les cotisations des assurés de la CNBF comprennent une cotisation forfaitaire qui varie selon l'ancienneté, et une cotisation proportionnelle aux revenus (cf. fiche 13.19). La valeur de point de la branche retraite de ce régime ne peut donc pas être calculée. Il est couvert par le régime des indépendants pour le risque maladie, de même que les professions libérales, les artisans et les commerçants. Ce tableau présente la valeur de point totale de ces populations.
+- **Source** : DSS/SDEPF/6A
+- **Note** : ce tableau indique les valeurs de point des principaux régimes, lorsqu'il est possible de les déterminer. Ces valeurs de point sont calculées comme le rapport entre le montant des cotisations et le taux de cotisation propre à chacun de ces régimes (certains régimes, comme la SNCF ou le régime des fonctionnaires sont équilibrés par des cotisations fictives de l'employeur, dans ce cas, la valeur de point indiquée a été calculée uniquement sur les cotisations salariales). Il convient de considérer ces valeurs comme des données approximatives, compte tenu de la diversité des règles spécifiques à chaque régime. (1) Cf. détail tableau ci-dessus (2) Les cotisations des assurés de la CNBF comprennent une cotisation forfaitaire qui varie selon l'ancienneté, et une cotisation proportionnelle aux revenus (cf. fiche 13.19). La valeur de point de la branche retraite de ce régime ne peut donc pas être calculée. Il est couvert par le régime des indépendants pour le risque maladie, de même que les professions libérales, les artisans et les commerçants. Ce tableau présente la valeur de point totale de ces populations.
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -3651,10 +3594,8 @@ La CSG attribuée au régime général a progressé de 4,1% en 2012. Cette évol
 <!-- p. 95 -->
 <!-- entete-page: 87BLES COTISATIONS, PRELEVEMENTS SOCIAUX, IMPOTS ET TAXES 95 -->
 
-##### Tableau 1 : CSG par attributaire
-
 <!-- tableau id=p095-t121 pages=95 -->
-Tableau 1 : CSG par attributaire
+- **Titre** : Tableau 1 : CSG par attributaire
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3678,7 +3619,7 @@ Tableau 1 : CSG par attributaire
 | Consolidation de la CSG prise en charge dans le cadre de la PAJE** | -254,2 | -255,3 |  | -267,8 |  | -274,2 |  |
 | Tous régimes net | 86 102,0 | 89 444,5 | 3,9 | 90 663,9 | 1,4 | 92 492,7 | 2,0 |
 
-* L'évolution de 2,6% des rendements de CSG attribués aux régimes maladie autres que la CNAM en 2013 est liée à l'intégration de la CCIP au régime général. Le montant attribué à chacun de ces régimes évoluera bien de 2,7% en 2013 (cf. infra ). ** cf. fiche 12.4 Source : Direction de la Sécurité sociale (SDEPF / 6A)
+- **Note** : * L'évolution de 2,6% des rendements de CSG attribués aux régimes maladie autres que la CNAM en 2013 est liée à l'intégration de la CCIP au régime général. Le montant attribué à chacun de ces régimes évoluera bien de 2,7% en 2013 (cf. infra ). ** cf. fiche 12.4 Source : Direction de la Sécurité sociale (SDEPF / 6A)
 <!-- /tableau -->
 
 ##### Graphique 1 : Répartition de la CSG, par attributaire
@@ -3805,10 +3746,8 @@ Tableau 4 – Répartition du montant total de CSG maladie
 *La chambre de commerce et d'industrie de Paris (CCIP) est intégrée au régime général à compter de 2013 Source : Direction de la Sécurité sociale (SDEPF / 6A)
 <!-- /tableau -->
 
-##### Tableau 5 : Taux de la CSG entre ses attributaires selon l’assiette de prélèvement
-
 <!-- tableau id=p097-t468 pages=97 -->
-Tableau 5 : Taux de la CSG entre ses attributaires selon l’assiette de prélèvement
+- **Titre** : Tableau 5 : Taux de la CSG entre ses attributaires selon l’assiette de prélèvement
 
 |  | Taux 2010 | Taux 2010 | Taux 2010 | Taux 2011 | Taux 2011 | Taux 2011 | Taux 2011 | Taux 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3870,7 +3809,7 @@ Quatrièmement, la hausse du taux des prélèvements sur les stock-options déci
 | ›› Contributions sociales (hors CSG) - autres affectataires | 5 434 49,5 | 5 873 8,1 | 7 199 22,6 | 7 478 3,9 |
 | › Contributions sociales (hors CSG) - tous affectataires | 10 664 65,6 | 14 012 31,4 | 18 577 32,6 | 18 890 1,7 |
 
-Source: DSS/SDEPF/6A * La taxe prévoyance est intégrée depuis 2012 au forfait social, même si le taux de 8% demeure alors que le taux du forfait social est passé à 20% au 1er août 2012. Le rendement de cette taxe sur l'exercice 2011 a été additionné à celui du forfait social dans le tableau ci-dessus. ** Cette ligne ne concerne que la section 1 du FSV, et ne prend pas en compte à ce titre les produits enregistrés par la section 2 (créée en 2011 pour mettre en réserve les sommes nécessaires au financement de mesures dérogatoires de départs anticipés à la retraite). *** La section 2 du FSV a bénéficié en 2011 et 2012 d'une fraction (0,2 point) du prélèvement sur les revenus du capital, mais n'en bénéficie plus à compter de 2013. Les sommes prélevées sur le FSV au titre du préciput continuent toutefois à être réparties entre les deux sections, ce qui se traduit par l'imputation d'un produit négatif de 21 M€ en 2013 et de 18 M€ en 2014 pour la section 2 du FSV, qui sera prélevé sur ses réserves. Elle continue également de percevoir une fraction du forfait social (0,5 point).
+- **Source** : DSS/SDEPF/6A * La taxe prévoyance est intégrée depuis 2012 au forfait social, même si le taux de 8% demeure alors que le taux du forfait social est passé à 20% au 1er août 2012. Le rendement de cette taxe sur l'exercice 2011 a été additionné à celui du forfait social dans le tableau ci-dessus. ** Cette ligne ne concerne que la section 1 du FSV, et ne prend pas en compte à ce titre les produits enregistrés par la section 2 (créée en 2011 pour mettre en réserve les sommes nécessaires au financement de mesures dérogatoires de départs anticipés à la retraite). *** La section 2 du FSV a bénéficié en 2011 et 2012 d'une fraction (0,2 point) du prélèvement sur les revenus du capital, mais n'en bénéficie plus à compter de 2013. Les sommes prélevées sur le FSV au titre du préciput continuent toutefois à être réparties entre les deux sections, ce qui se traduit par l'imputation d'un produit négatif de 21 M€ en 2013 et de 18 M€ en 2014 pour la section 2 du FSV, qui sera prélevé sur ses réserves. Elle continue également de percevoir une fraction du forfait social (0,5 point).
 <!-- /tableau -->
 
 Le préciput assurance-vie
@@ -4005,7 +3944,7 @@ FSV CNSA
 | Total CNAM AT | -2 -- | 0 | 0 | 0 |
 | Total régime général | 4 551 74,0 | 6 839 50,3 | 9 203 34,6 9 156 -0,5 |  |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 102 -->
@@ -4072,7 +4011,7 @@ ont été rétrocédées à l’État, qui affecte désormais à la sécurité s
 | › Recettes fiscales des fonds | 196 1,5 | 145 -26,0 | 346 ++ | 347 0,4 |
 | Ensembles des recettes fiscales des régimes de base et du FSV | 45 659 20,6 | 47 685 4,4 | 49 500 3,8 | 50 445 1,9 |
 
-Source: DSS/SDEPF/6A * Le FSV reçoit le solde de CSSS : son montant dépend à la fois de la dynamique de l'assiette et de l'évolution de la CSSS attribuée au RSI. Par ailleurs, le recouvrement de la CSSS est passé, depuis l'exercice 2011, d'une comptabilité de caisse à une comptabilité en droits constaté, ce qui s'est notamment traduit par l'inscription d'écritures comptables sur les provisions et les ANV (cf. fiche 11,1) ; le montant figurant dans le tableau correspond au montant net. ** Le FCAATA est intégré à la branche AT-MP du régime général, les recettes de ce fonds sont donc depuis 2012 enregistré dans les comptes de la branche AT.
+- **Source** : DSS/SDEPF/6A * Le FSV reçoit le solde de CSSS : son montant dépend à la fois de la dynamique de l'assiette et de l'évolution de la CSSS attribuée au RSI. Par ailleurs, le recouvrement de la CSSS est passé, depuis l'exercice 2011, d'une comptabilité de caisse à une comptabilité en droits constaté, ce qui s'est notamment traduit par l'inscription d'écritures comptables sur les provisions et les ANV (cf. fiche 11,1) ; le montant figurant dans le tableau correspond au montant net. ** Le FCAATA est intégré à la branche AT-MP du régime général, les recettes de ce fonds sont donc depuis 2012 enregistré dans les comptes de la branche AT.
 <!-- /tableau -->
 
 ##### Graphique 1 - Répartition des recettes fiscales par affectataires
@@ -4201,7 +4140,7 @@ Le produit de la taxe sur les salaires a augmenté de 3,6% en 2012. L’évoluti
 | ›› Taxe spéciale sur les contrats d'assurance maladie (TSCA) | 890 | \++ | 1 023 | 15,0 | 1 045 | 2,1 | 1 076 | 3,0 |
 | › RECETTES FISCALES TOTALES DU REGIME GENERAL | 29 423 | 12,2 | 31 809 | 8,1 | 32 755 | 3,0 | 33 467 | 2,2 |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 Les recettes fiscales du FSV dépendent fortement du produit de CSSS qui lui revient
@@ -4223,10 +4162,8 @@ Les boissons sont soumises à des droits indirects (accises), encadrés par le d
 <!-- p. 107 -->
 <!-- entete-page: 87BLES COTISATIONS, PRELEVEMENTS SOCIAUX, IMPOTS ET TAXES 107 -->
 
-##### Tableau 1 – Évolution des volumes de vente de produits du tabac entre 2009 et 2013
-
 <!-- tableau id=p107-t134 pages=107 -->
-Tableau 1 – Évolution des volumes de vente de produits du tabac entre 2009 et 2013
+- **Titre** : Tableau 1 – Évolution des volumes de vente de produits du tabac entre 2009 et 2013
 
 | évolution des volumes › its 2010 | évolution des volumes › 2011 | 2012 2013 P |
 | --- | --- | --- |
@@ -4243,10 +4180,8 @@ produits cigarettes blondes brunes Scaferlatis Cigares TAP/TAM TOTAL
 
 Source DGDDI/DSS SD5D
 
-##### Tableau 2 – Rendement total et répartition des droits de consommation sur les tabacs, en droits constatés
-
 <!-- tableau id=p107-t315 pages=107 -->
-Tableau 2 – Rendement total et répartition des droits de consommation sur les tabacs, en droits constatés
+- **Titre** : Tableau 2 – Rendement total et répartition des droits de consommation sur les tabacs, en droits constatés
 
 |  | en droits constatés 2011 2012 2013 P | en droits constatés 2011 2012 2013 P › 2012 2013 P |
 | --- | --- | --- |
@@ -4304,10 +4239,8 @@ Le schéma d’affectation du produit des droits d’accises et de la cotisation
 <!-- p. 109 -->
 <!-- entete-page: 87BLES COTISATIONS, PRELEVEMENTS SOCIAUX, IMPOTS ET TAXES 109 -->
 
-##### Tableau 3 – Rendement total des prélèvements sociaux sur les boissons (droits constatés)
-
 <!-- tableau id=p109-t128 pages=109 -->
-Tableau 3 – Rendement total des prélèvements sociaux sur les boissons (droits constatés)
+- **Titre** : Tableau 3 – Rendement total des prélèvements sociaux sur les boissons (droits constatés)
 
 |  | 2010 2011 2012 | 2010 2011 2012 | 2013 P | 2014 P |
 | --- | --- | --- | --- | --- |
@@ -4318,9 +4251,9 @@ Tableau 3 – Rendement total des prélèvements sociaux sur les boissons (droit
 | Évolution | 1,4% 11,6% -10,1% |  | 21,9% | 2,0% |
 | taxes sur les boissons non alcoolisées contenant des sucres ajoutés ou édulcorées |  | 351 | 360 | 373 |
 | Total Évolution | 3 204 3 575 3 565 1,4% 11,6% -0,3% |  | 4 279 20,0% | 4 370 2,1% |
-<!-- /tableau -->
 
-Source : DSS/SD5D
+- **Source** : DSS/SD5D
+<!-- /tableau -->
 
 ##### Tableau 4 – Répartition des droits de consommation sur les boissons et sur les tabacs
 
@@ -4344,14 +4277,12 @@ Source : DSS/SD5D
 | ›› | Fond de solidarité | 1,25% | 1,25% | 1,25% |  |  |
 | › | Apurement des dettes de l'État | 13,80% |  |  |  |  |
 | TOTAL |  | 100% | 100% | 100% | 100% | 100,00% |
+
+- **Source** : DSS/SD5D
 <!-- /tableau -->
 
-Source : DSS/SD5D
-
-##### Tableau 4 – Affectation des droits alcools et des droits tabacs
-
 <!-- tableau id=p109-t538 pages=109 -->
-Tableau 4 – Affectation des droits alcools et des droits tabacs
+- **Titre** : Tableau 4 – Affectation des droits alcools et des droits tabacs
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4397,7 +4328,7 @@ Les pertes de recettes pour la sécurité sociale liées aux allégements et exo
 ##### heures supplémentaires (régimes de base)
 
 <!-- tableau id=p111-t622 pages=111 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013(p) | % | 2013(p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4409,9 +4340,9 @@ En millions d'euros
 | Rendement total du 2ème panier fiscal | 3 440 | 7,5 | 2 535 | -26,3 | 552 | -78,2 | 513 | -7,0 |
 | › Exonérations heures supplémentaires et rachat RTT | 3 440 | 7,5 | 2 545 | -26,0 | 553 | -78,3 | 513 | -7,2 |
 | Solde | 0 |  | -11 |  | -1 |  | 0 |  |
-<!-- /tableau -->
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -4425,10 +4356,8 @@ Après avoir très fortement reculé en 2011 (-18,7%), les cotisations prises en
 
 ##### Tableau 2 - Évolution du panier de recettes affectées à la compensation des heures
 
-##### supplémentaires
-
 <!-- tableau id=p113-t137 pages=113 -->
-supplémentaires
+- **Titre** : supplémentaires
 
 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -4438,10 +4367,8 @@ supplémentaires
 |  |  |  |  |  | TVA nette (0,33%) |
 <!-- /tableau -->
 
-##### Tableau 3 – Cotisations prises en charge par l’Etat
-
 <!-- tableau id=p113-t254 pages=113 -->
-Tableau 3 – Cotisations prises en charge par l’Etat
+- **Titre** : Tableau 3 – Cotisations prises en charge par l’Etat
 
 |  | 2011 M€ % | 2011 M€ % | 2012 M€ % | 2012 M€ % | 2013 (p) M€ % | 2013 (p) M€ % | 2014 (p) M€ % | 2014 (p) M€ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4479,7 +4406,7 @@ Tableau 3 – Cotisations prises en charge par l’Etat
 | › Autres allégements | 64,5 | \++ | 45,9 | -28,9 | 43,6 | -4,9 | 43,5 | -0,2 |
 | Total des exonérations ciblées prises en charge par l'Etat | 3270,1 | -18,7 | 3284,7 | 0,4 | 3448,9 | 5,0 | 3497,8 | 1,4 |
 
-Source: DSS/SDEPF/6A *Les baisses des allégements au titre de l'apprentissage observées en 2011 et 2012 ne sont pas significatives sur le plan économique: elles sont liées à une modification, intervenue en 2010, de la méthode de comptabilisation, qui a conduit à réviser à la baisse (d'environ 75M€) les montants inscrits chaque année au titre des allégements Loi 1979. La compensation par l'Etat avait toutefois été réalisée sur le montant estimé avec l'ancienne méthode. Les écarts ont été provisionnés sur les exercices 2011 et 2012, et les chiffres qui figurent dans ce tableaux correspondent aux compensations nettes de provision. A ce titre, les montants indiqués dans ce tableau ne sont pas directement comparables aux montants économiques de la fiche 3.4. Les montants négatifs qui apparaissent dans ce tableau correspondent à des régularisations comptables au titre des années antérieures.
+- **Source** : DSS/SDEPF/6A *Les baisses des allégements au titre de l'apprentissage observées en 2011 et 2012 ne sont pas significatives sur le plan économique: elles sont liées à une modification, intervenue en 2010, de la méthode de comptabilisation, qui a conduit à réviser à la baisse (d'environ 75M€) les montants inscrits chaque année au titre des allégements Loi 1979. La compensation par l'Etat avait toutefois été réalisée sur le montant estimé avec l'ancienne méthode. Les écarts ont été provisionnés sur les exercices 2011 et 2012, et les chiffres qui figurent dans ce tableaux correspondent aux compensations nettes de provision. A ce titre, les montants indiqués dans ce tableau ne sont pas directement comparables aux montants économiques de la fiche 3.4. Les montants négatifs qui apparaissent dans ce tableau correspondent à des régularisations comptables au titre des années antérieures.
 <!-- /tableau -->
 
 ##### Graphique – Evolution de la répartition des exonérations ciblées entre 2010 et 2014
@@ -4707,9 +4634,9 @@ En millions d'euros Source : Direction de la sécurité sociale (SDEPF/6A)
 | Dotation au FNAL | 4 070 | 4,3 | 4 220 | 3,7 | 4 430 | 5,0 | 4 594 | 3,7 |
 | Autres | 280 | -12,7 | 295 | 5,5 | 334 | 13,0 | 324 | -3,0 |
 | Ensemble | 51 426 | -1,9 | 52 010 | 1,1 | 53 975 | 3,8 | 55 310 | 2,5 |
-<!-- /tableau -->
 
-Remarque : certains transferts internes aux régimes de base font apparaître des montants différents selon que l’on se place du point de vue des organismes payeurs (comptabilisation en charge de ces transferts) ou des organismes receveurs (comptabilisation en produits). Ces différences proviennent d’écarts de comptabilisation et de prévisions entre les différents régimes. Les écarts de comptabilisation portent notamment sur des reversements de cotisations entre la CNAV et les régimes spéciaux de retraite.
+- **Note** : certains transferts internes aux régimes de base font apparaître des montants différents selon que l’on se place du point de vue des organismes payeurs (comptabilisation en charge de ces transferts) ou des organismes receveurs (comptabilisation en produits). Ces différences proviennent d’écarts de comptabilisation et de prévisions entre les différents régimes. Les écarts de comptabilisation portent notamment sur des reversements de cotisations entre la CNAV et les régimes spéciaux de retraite.
+<!-- /tableau -->
 
 ##### Tableau 4 – Les transferts du FSV aux régimes de base
 
@@ -4731,9 +4658,9 @@ En millions d'euros Source : Direction de la sécurité sociale (SDEPF/6A)
 | Régimes des non non | 366 | 40,3 | 369 | 0,9 | 374 | 1,3 | 380 | 1,6 |
 | Autres régimes de base | 574 | 5,7 | 593 | 3,2 | 603 | 1,7 | 604 | 0,1 |
 | total des transferts du FSV | 21 465 | 27,1 | 22 942 | 6,9 | 23 922 | 4,3 | 24 492 | 2,4 |
-<!-- /tableau -->
 
-Remarque : les prises en charge de prestations présentées dans ce tableau intègrent les majorations de pension pour enfant bien qu’elles sont prises en charge par la CNAF, en partie jusqu’en 2010 puis intégralement en 2011. En effet, ces majorations de pension sont versées par le FSV aux divers régimes vieillesse de base.
+- **Note** : les prises en charge de prestations présentées dans ce tableau intègrent les majorations de pension pour enfant bien qu’elles sont prises en charge par la CNAF, en partie jusqu’en 2010 puis intégralement en 2011. En effet, ces majorations de pension sont versées par le FSV aux divers régimes vieillesse de base.
+<!-- /tableau -->
 
 <!-- p. 120 -->
 
@@ -4760,10 +4687,8 @@ Le cas particulier de la branche famille
 
 Contrairement aux autres branches de la protection sociale qui sont éclatées entre de multiples régimes, les comptes de la branche famille sont consolidés dans les comptes de la CNAF, bien que cette caisse partage la gestion de la branche avec d’autres régimes. Ainsi, les caisses de MSA des régimes agricoles gèrent les prestations familiales de leurs assurés et le recouvrement des cotisations famille mais ces régimes ne font apparaître dans leurs comptes que les opérations de gestion. Les charges et produits techniques sont intégrés aux comptes de la CNAF. A compter de 2014, les charges de prestations extralégales et de gestion administrative, ainsi que les cotisations qui les financent sont intégrées au compte de la CNAF, achevant d’intégrer la branche famille de la MSA. Par ailleurs, la SNCF, les IEG et la RATP disposent d'une délégation de gestion leur permettant d'assurer directement une partie du service des prestations familiales à leur personnel, tout en étant intégrés par un jeu de compensation au système financier de la CNAF (la délégation de ce type dont bénéficiaient les administrations de l'État a été supprimée en 2005). Remarque : dans ce rapport figurent les comptes de la branche famille de certains régimes spéciaux. Il s’agit d’avantages spécifiques, de prestations extralégales et des coûts de gestion associés, qui sont équilibrés par des cotisations fictives d’employeur.
 
-##### L’équilibrage financier des régimes par branche
-
 <!-- tableau id=p121-t322 pages=121 -->
-L’équilibrage financier des régimes par branche
+- **Titre** : L’équilibrage financier des régimes par branche
 
 |  | Branche Maladie | Branche AT | Branche Vieillesse |
 | --- | --- | --- | --- |
@@ -4836,7 +4761,7 @@ Les montants de compensation au titre des différentes années, qui figurent dan
 ##### Tableau 1 – Masse des transferts de compensation
 
 <!-- tableau id=p123-t610 pages=123 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 | Compensation | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4844,9 +4769,9 @@ En millions d'euros
 | DEMO VIEIL | 7 547,2 | -4,6 | 7 707,1 | 2,1 | 7 834,9 | 1,7 | 7 922,0 | 1,1 |
 | SPÉCIF | 391,6 | -49,6 |  |  |  |  |  |  |
 | Total | 9 531,5 | -9,2 | 9 260,8 | -2,8 | 9 362,2 | 1,1 | 9 428,8 | 0,7 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -4927,7 +4852,7 @@ Source : Direction de la sécurité sociale (SDEPF/6A) Tableau 2 - Les transfert
 ##### confondues (hors généralisée maladie)
 
 <!-- tableau id=p125-t468 pages=125 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5062,10 +4987,9 @@ En millions d'euros
 | Autres régimes* | 54,1 | 57% | 18,7 | 31% | - | 18,7 | 96% | 0,0% | 18,7 | 96% | 0,0% |
 | Total | 7 209 | 45,2% | 7 519 | 46,3% | 4,3% | 7 690 | 47,0% | 2,3% | 7 904 | 47,9% | 2,8% |
 
-* Les autres régimes concernés sont : le Fonds spécial d'assurance vieillesse des chemins de fer secondaires (FSAVCF), la branche invalidité du Régime d'Indeminisation des Sapeurs Pompiers Volontaires (RISP), la Caisse des retraites des régies ferroviaires d’outre-mere (CRRFOM), le régime d'accidents du travail des agents de la Mairie de Paris et de l'Assistance-Publique de Paris, le régime de retraite de la Préfecture du Haut-Rhin, la Caisse de retraite du chemin de fer franco-éthiopien, le régime de retraite de l'Imprimerie Nationale
+- **Note** : * Les autres régimes concernés sont : le Fonds spécial d'assurance vieillesse des chemins de fer secondaires (FSAVCF), la branche invalidité du Régime d'Indeminisation des Sapeurs Pompiers Volontaires (RISP), la Caisse des retraites des régies ferroviaires d’outre-mere (CRRFOM), le régime d'accidents du travail des agents de la Mairie de Paris et de l'Assistance-Publique de Paris, le régime de retraite de la Préfecture du Haut-Rhin, la Caisse de retraite du chemin de fer franco-éthiopien, le régime de retraite de l'Imprimerie Nationale
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A). Note de lecture : la subvention d’équilibre reçue par la SNCF de l’Etat s’élevait à 3,3 Md€ en 2012, elle représentait 44% de ses produits et elle a augmenté de 3% par rapport à 2011.
 <!-- /tableau -->
-
-Source : Direction de la Sécurité sociale (SDEPF/6A). Note de lecture : la subvention d’équilibre reçue par la SNCF de l’Etat s’élevait à 3,3 Md€ en 2012, elle représentait 44% de ses produits et elle a augmenté de 3% par rapport à 2011.
 
 ##### Graphique 1. Répartition des subventions d’équilibre entre les régimes en 2011
 
@@ -5123,7 +5047,7 @@ Les charges et produits nets sont calculés à partir des charges et des produit
 ##### Tableau 1. Répartition des charges nettes des régimes de base, par branche
 
 <!-- tableau id=p133-t279 pages=133 -->
-en Md€
+- **Titre** : en Md€
 
 |  | 2011 | % | 2012 | % | 2013 (p) | % | 2014 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5133,9 +5057,9 @@ en Md€
 | Vieillesse | 202,5 | 4,3 | 209,5 | 3,5 | 216,2 | 3,2 | 222,0 | 2,7 |
 | Transferts entre branches des régimes de base | -12,0 | 10,1 | -13,0 | - | -12,8 | 0,0 | -13,0 | 0,0 |
 | Ensemble des régimes de base consolidés | 438,5 | 3,2 | 451,4 | 2,9 | 463,7 | 2,7 | 478,1 | 3,1 |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A).
+- **Source** : DSS (SDEPF/6A).
+<!-- /tableau -->
 
 ##### Graphique 1. Répartition des dépenses des régimes de base par risque en 2012
 
@@ -5204,7 +5128,7 @@ L’évolution des prestations dépend également d’un effet volume qui est tr
 ##### Tableau 2. Répartition des dépenses des régimes de base par type de dépenses
 
 <!-- tableau id=p135-t121 pages=135 -->
-en Md€
+- **Titre** : en Md€
 
 |  | 2011 | % | 2012 | % | 2013 (p) | % | 2014 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5220,9 +5144,9 @@ en Md€
 | Charges de gestion courante | 13,2 | 0,1 | 13,3 | 0,9 | 13,5 | 1,4 | 13,7 | 1,1 |
 | Autres charges | 0,7 | 22,6 | 0,8 | 11,7 | 0,6 | -21,7 | 0,6 | -3,5 |
 | Charges nettes totales | 438,5 | 3,2 | 451,4 | 2,9 | 463,7 | 2,7 | 478,0 | 3,1 |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A).
+- **Source** : DSS (SDEPF/6A).
+<!-- /tableau -->
 
 ##### Tableau 3 - Répartition des prestations légales nettes des régimes de base par type de
 
@@ -5254,9 +5178,9 @@ en Md€
 | Prestations légales nettes invalidité - décès | 4,5 |  | 4,7 |  | 4,8 |  | 4,9 |  |
 | Provisions et pertes sur créances nettes | 0,0 | - | 0,0 | - | 0,0 | - | 0,0 | - |
 | Ensemble des régimes de base Prestations légales nettes | 409,7 | 3,3 | 422,1 | 3,0 | 434,0 | 2,8 | 447,3 | 3,0 |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A).
+- **Source** : DSS (SDEPF/6A).
+<!-- /tableau -->
 
 <!-- p. 136 -->
 
@@ -5285,10 +5209,8 @@ La CNAF a conclu avec l’Etat en juillet 2013 une nouvelle COG pour la période
 
 ##### Tableau 1- Synthèse des prévisions d’exécution des dépenses brutes et nettes hors
 
-##### investissement de gestion administrative du RG 2013
-
 <!-- tableau id=p137-t297 pages=137 -->
-investissement de gestion administrative du RG 2013
+- **Titre** : investissement de gestion administrative du RG 2013
 
 | dépenses de personnel autres dépenses de fonctionnement › SOUS TOTAL dépenses limitatives de fonctionnement | CNAM évol. prev 2013 13/12 › 4 312,3 2,5% › 1 142,7 1,2% › 5 455,0 2,2% | CNAF évol. prev 2013 13/12 › 1 459,3 2,0% › 332,1 14,7% › 1 791,4 4,2% | CNAV évol. prev 2013 13/12 › 804,0 1,3% › 190,4 2,8% › 994,4 1,5% | ACOSS évol. prev 2013 13/12 › 938,1 1,7% › 265,6 1,4% › 1 203,7 1,6% | REGIME GENERAL évol. prev 2013 13/12 › 7 513,7 2,1% › 1 930,8 3,5% › 9 444,5 2,4% |
 | --- | --- | --- | --- | --- | --- |
@@ -5376,10 +5298,8 @@ L’assurance maladie contribue à la mise en œuvre de la politique nationale d
 <!-- p. 141 -->
 <!-- entete-page: 89BLES DEPENSES DES REGIMES DE BASE ET DES FONDS 141 -->
 
-##### Tableau 1 – Evolution des dépenses brutes d’intervention hors investissements
-
 <!-- tableau id=p141-t128 pages=141 -->
-Tableau 1 – Evolution des dépenses brutes d’intervention hors investissements
+- **Titre** : Tableau 1 – Evolution des dépenses brutes d’intervention hors investissements
 
 |  | 2007 › Dépenses exécutées Total des dépenses brutes hors investissements | 2008 › Dépenses exécutées Total des dépenses brutes hors investissements | 2009 › Dépenses exécutées Total des dépenses brutes hors investissements | 2010 › Dépenses exécutées Total des dépenses brutes hors investissements | Evol | 2011 › Dépenses exécutées Total des dépenses brutes hors investissements | Evol | 2012 › Dépenses exécutées Total des dépenses brutes | Evol | 2013 › Prévision d'exécution Total des dépenses brutes hors investissements | Evol |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5391,9 +5311,9 @@ Tableau 1 – Evolution des dépenses brutes d’intervention hors investissemen
 | dont FNPEIS | 394 | 431 | 467 | 452 | -3,3% | 438 | -3,2% | 437 | 0,0% | 475 | 8,5% |
 | Régime général avec FNPEIS | 4 714 | 4 759 | 4 877 | 4 906 | 0,6% | 5 213 | 6,3% | 5 488 | 5,3% | 5 905 | 7,6% |
 | Régime général hors FNPEIS | 4 321 | 4 329 | 4 410 | 4 454 | 3,0% | 4 775 | 7,2% | 5 051 | 5,8% | 5 430 | 7,5% |
-<!-- /tableau -->
 
-Source : chiffres transmis par les organismes
+- **Source** : chiffres transmis par les organismes
+<!-- /tableau -->
 
 ##### Graphique 1 – Evolution des dépenses brutes d’intervention hors investissement,
 
@@ -5458,10 +5378,8 @@ Les dépenses des établissements de santé se sont établies à 74,5 Md€ en 2
 <!-- p. 145 -->
 <!-- entete-page: 90BLES PRESTATIONS MALADIE ET AT 145 -->
 
-##### Tableau 1 – Réalisations dans le champ de l’ONDAM
-
 <!-- tableau id=p145-t114 pages=145 -->
-Tableau 1 – Réalisations dans le champ de l’ONDAM
+- **Titre** : Tableau 1 – Réalisations dans le champ de l’ONDAM
 
 | Bilan provisoire 2012, en milliards d'euros | Base 2012 réactualisée * | Constat 2012 | Taux d'évolution | Objectifs 2012 arrêtés | Ecart à l'objectif arrêté |
 | --- | --- | --- | --- | --- | --- |
@@ -5473,7 +5391,7 @@ Tableau 1 – Réalisations dans le champ de l’ONDAM
 | Autres prises en charge | 1,2 | 1,2 | 0,8% | 1,2 | 0,0 |
 | ONDAM TOTAL | 166,2 | 170,1 | 2,4% | 171,1 | -1,0 |
 
-* Les taux d'évolution sont calculés à périmètre constant. Les réalisations de 2011 (166,3 Md€) sont ramenées au champ de celles de 2012 en tenant compte des modifications de périmètre intervenues entre 2011et 2012 (0,1 Md€).
+- **Note** : * Les taux d'évolution sont calculés à périmètre constant. Les réalisations de 2011 (166,3 Md€) sont ramenées au champ de celles de 2012 en tenant compte des modifications de périmètre intervenues entre 2011et 2012 (0,1 Md€).
 <!-- /tableau -->
 
 ##### Encadré 1 – Quelques précisions sur la révision des réalisations
@@ -5505,10 +5423,8 @@ Les dépenses de soins de ville devraient s’établir cette année à 80,0 Md�
 <!-- p. 147 -->
 <!-- entete-page: 90BLES PRESTATIONS MALADIE ET AT 147 -->
 
-##### Tableau 1 – Réalisations prévisionnelles dans le champ de l’ONDAM
-
 <!-- tableau id=p147-t116 pages=147 -->
-Tableau 1 – Réalisations prévisionnelles dans le champ de l’ONDAM
+- **Titre** : Tableau 1 – Réalisations prévisionnelles dans le champ de l’ONDAM
 
 | Prévision 2013, en milliards d'euros |  |  | Constat 2012 provisoire révisé | Constat 2012 provisoire révisé | Constat 2012 provisoire révisé | Base 2013 réactualisée (1) | Base 2013 réactualisée (1) | Objectifs 2013 arrêtés | Objectifs 2013 arrêtés | Prévision 2013 (2) | Prévision 2013 (2) | Taux d'évolution (2/1) | Taux d'évolution (2/1) | Taux d'évolution (2/1) | Taux d'évolution (2/1) | Ecart à l'objectif arrêté | Ecart à l'objectif arrêté |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5584,10 +5500,8 @@ Le champ des dépenses de l’ONDAM ne correspond pas exactement à celui des pr
 <!-- p. 151 -->
 <!-- entete-page: LES PRESTATIONS MALADIE ET AT 151 -->
 
-##### Tableau 1. Les dépenses du régime général dans le champs de l’ONDAM
-
 <!-- tableau id=p151-t114 pages=151 -->
-Tableau 1.  Les dépenses du régime général dans le champs de l’ONDAM
+- **Titre** : Tableau 1.  Les dépenses du régime général dans le champs de l’ONDAM
 
 |  | 2012 (périmètre de l'ONDAM 2014) › Evol Evol Eco. compt. Ecart Eco compt. | 2013 (périmètre de l'ONDAM 2014) › Evol Evol Eco. compt. Ecart Eco compt. | 2014 (périmètre de l'ONDAM 2014) › Evol Evol Eco. Compt. Ecart Eco. compt. | 2014 (périmètre de l'ONDAM 2014) › Evol Evol Eco. Compt. Ecart Eco. compt. | 2014 (périmètre de l'ONDAM 2014) › Evol Evol Eco. Compt. Ecart Eco. compt. | 2014 (périmètre de l'ONDAM 2014) › Evol Evol Eco. Compt. Ecart Eco. compt. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5620,7 +5534,7 @@ Tableau 1.  Les dépenses du régime général dans le champs de l’ONDAM
 ##### Tableau 2. Evolution comptable des prestations « hors ONDAM »
 
 <!-- tableau id=p151-t464 pages=151 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 | Ensemble des prestations sociales du régime général | 2011 | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5632,14 +5546,14 @@ En millions d'euros
 | dont maladie | 6 845 | 7 204 | 5,2% | 7 469 | 3,7% | 7 884 | 5,6% |
 | dont maternité | 2 998 | 3 001 | 0,1% | 3 019 | 0,6% | 3 067 | 1,6% |
 | dont AT-MP | 4 406 | 5 067 | 15,0% | 5 106 | 0,8% | 5 176 | 1,4% |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### Tableau 3. Evolution comptable des prestations ONDAM et hors ONDAM, par risque
 
 <!-- tableau id=p151-t581 pages=151 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5657,9 +5571,8 @@ En millions d'euros
 | › Autres prestations | 51 | 45 | -11,3% | 45 | -0,7% | 45 | 0,1% |
 | › Provisions et pertes sur prestations** | 229 | 180 | -21,7% | 131 | -27,0% | 137 | 4,3% |
 
-* Les soins des étrangers en France, qui font l'objet d'un remboursement par les régimes étrangers, ne font plus partie des dépenses du champ de l'ONDAM
-
-** Une provision sur le risque de non recouvrement des franchises et participation forfaitaire a été constituée en 2011 pour 109 M€, suivie d'une dotation supplémentaire de 43 M€ en 2012.
+- **Note** : * Les soins des étrangers en France, qui font l'objet d'un remboursement par les régimes étrangers, ne font plus partie des dépenses du champ de l'ONDAM
+- **Note** : ** Une provision sur le risque de non recouvrement des franchises et participation forfaitaire a été constituée en 2011 pour 109 M€, suivie d'une dotation supplémentaire de 43 M€ en 2012.
 <!-- /tableau -->
 
 <!-- p. 152 -->
@@ -5683,10 +5596,8 @@ Les années 2012 et 2013 ont connu des situations épidémiologiques atypiques. 
 <!-- p. 153 -->
 <!-- entete-page: 90BLES PRESTATIONS MALADIE ET AT 153 -->
 
-##### Tableau 1 – Évolution des dépenses de soins de ville y compris ROSP
-
 <!-- tableau id=p153-t156 pages=153 -->
-Tableau 1 – Évolution des dépenses de soins de ville y compris ROSP
+- **Titre** : Tableau 1 – Évolution des dépenses de soins de ville y compris ROSP
 
 | RÉGIME GÉNÉRAL, en millions d'euros 2011 | 2012 | Évolution Prévision Contrib. à la 2012/2011 2012/2013 croissance |
 | --- | --- | --- |
@@ -5936,9 +5847,9 @@ En millions d'euros
 | dont effet volume | -0,8% | 0,5% | 2,1% | 2,0% | 0,9% | 0,9% |
 | dont réforme retraite |  |  | 1,2% | 4,0% | 2,4% | 3,2% |
 | dont ASI |  | -5,1% |  |  |  |  |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### Tableau 2 - Les prestations d’incapacité permanente en accidents du travail et en
 
@@ -5953,9 +5864,9 @@ En millions d'euros
 | Progression en valeur | 1,1% | 1,5% | 2,4% | 2,1% | 2,0% | 2,2% |
 | dont revalorisation | 1,3% | 0,9% | 1,8% | 2,1% | 1,5% | 1,0% |
 | dont effet volume | -0,2% | 0,6% | 0,6% | 0,0% | 0,5% | 1,2% |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### Tableau 3 : les indemnités journalières, maternité et paternité et accueil de l’enfant
 
@@ -5994,9 +5905,9 @@ En millions d'euros
 | › contribution aux frais de gestion reçue du FCAATA | 12 | 0 | 0 | - | 0 | - | 0 | - |
 | › reprise de provision sur la créance sur le FCAATA | 75 | 0 | 0 | - | 0 | - | 0 | - |
 | IMPACT SUR LE RESULTAT NET DE LA CNAMTS AT-MP | 1 155 | 1 179 | 1 141 | -3,3 | 903 | -20,8 | 1 079 | 19,5 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -6055,9 +5966,9 @@ En millions d'euros
 | › Contribution employeurs | -4,4 | -- | -0,6 | -85,8 | -0,8 | 32,3 | 0,0 | -- | 0,0 | - |
 | RESULTAT NET | 8,7 |  | 50,5 |  | 64,5 |  | 102,3 |  | 57,9 |  |
 | Résultat cumulé depuis 2000 | -275 |  | -225 |  | -160 |  | -58 |  | 0 |  |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 Encadré 1 - Le fonds de cessation anticipée d'activité des travailleurs de l'amiante (FCAATA)
 
@@ -6081,10 +5992,8 @@ Encadré 2 - Le fonds d'indemnisation des victimes de l'amiante (FIVA)
 
 Le fonds d’indemnisation des victimes de l’amiante (FIVA) a été mis en place par la LFSS 2001 et le décret d'application du 23 octobre 2001 pour prendre en charge l'indemnisation (en réparation intégrale de leurs préjudices) des personnes atteintes de maladies liées à l’amiante (contractées ou non dans un cadre professionnel). Le fonds prend en charge les maladies d'origine professionnelle occasionnées par l'amiante reconnues par la sécurité sociale, les maladies spécifiques figurant dans l'arrêté du 5 mai 2002 (pour lesquelles le constat vaut justification de l'exposition à l'amiante) et enfin toute maladie pour laquelle le lien avec une exposition à l'amiante est reconnu par le FIVA après examen par la commission d'examen des circonstances de l'exposition à l'amiante. Les personnes atteintes de maladies professionnelles ou de maladies spécifiques peuvent demander à recevoir du fonds des provisions (entendues comme des acomptes avant la fixation de l’indemnisation). Le fonds est un établissement public qui a commencé à opérer à partir du 1er juillet 2002. Il instruit les dossiers et verse les indemnisations selon un barème qui se décompose en deux parties, d’une part l’indemnisation de l’incapacité fonctionnelle de la victime (préjudice patrimonial ou économique) et d’autre part l’indemnisation des préjudices extrapatrimoniaux ou personnels. Par décision du Conseil d’administration du FIVA le 22 avril 2008, la partie extrapatrimoniale du barème du fonds a été revalorisée de 8,7% pour les dossiers parvenant au FIVA après le 1er juin 2008. La loi de financement de la sécurité sociale pour 2011 a fixé à 10 ans le délai de prescription pour déposer un dossier devant le FIVA au lieu de 4 ans par le passé. Cette mesure s’est traduite par une contribution de la branche AT-MP au financement du FIVA majorée de 25 M€ au titre de 2011, afin d’anticiper une éventuelle hausse du nombre de demandes d’indemnisation en raison de l’allongement du délai de prescription.
 
-##### Tableau 6 - Comptes du FIVA de 2010 à 2014
-
 <!-- tableau id=p163-t381 pages=163 -->
-Tableau 6 - Comptes du FIVA de 2010 à 2014
+- **Titre** : Tableau 6 - Comptes du FIVA de 2010 à 2014
 
 | 2010 | % 2011 % 2012 % 2013 (p) % | 2014 (p) | % |
 | --- | --- | --- | --- |
@@ -6283,7 +6192,7 @@ Encadré 1 - Des flux de départ heurtés, conséquence du relèvement de l’â
 Suite au relèvement de l’âge légal de départ en retraite de 4 mois par génération à partir du 1er juillet 2011 (porté à 5 mois par la LFSS 2012), le flux des départs en retraite au régime général connaîtrait des évolutions heurtées d’une année sur l’autre par rapport à une situation hors réforme (cf. graphique). En 2012, pour les personnes qui auraient pu partir à 60 ans, seulement 1/6 de la génération 1952 a pu finalement partir en retraite en 2012 du fait du relèvement de l’âge légal de 9 mois pour cette génération. En effet, seuls les assurés nés en janvier et février 1952 ont pu partir en 2012 (en novembre et décembre, cf. tableau ci-dessous), les autres partant entre janvier et octobre 2013. Au total, ont pu partir en 2012 : les assurés nés à partir d’août 1951 (soit 5/12 e de la génération 1951) et les assurés nés les deux premiers mois de 1952 (soit 1/6 de la génération 1952), correspondant donc à 7/12 e d’un flux. Les départs en retraite en 2013 concerneront les assurés nés entre mars et décembre 1952, soit 10/12e d’un flux, d’où le rebond des départs en retraite (hors retraite anticipée) prévus cette année. De la même manière, on peut calculer que les départs en 2014 concerneront les personnes nées entre janvier et septembre 1953, soit 9/12e d’une génération glissante, occasionnant des départs moins importants qu’en 2013. En 2017, année de fin de montée en charge du recul par palier de l’âge légal de départ, les départs représenteraient 11/12 d’une génération glissante, engendrant des départs massifs à cette date.  A partir de 2018, les départs en retraite correspondront à nouveau à des générations entières.
 
 <!-- tableau id=p167-t571 pages=167 -->
-Tableau 1 – Décalage progressif de l’âge légal de départ en retraite
+- **Titre** : Tableau 1 – Décalage progressif de l’âge légal de départ en retraite
 
 |  | génération 1951 | génération 1952 | génération 1953 | génération 1954 | génération 1955 | génération 1956 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6306,7 +6215,7 @@ Encadré 2 - L’évolution du dispositif de retraite anticipée pour longues ca
 La réforme des retraites de 2003 (loi 2003-775 du 21 août 2003) a introduit, depuis le 1er janvier 2004, la possibilité, pour les assurés ayant commencé à travailler jeunes, de liquider leur retraite entre 56 et 59 ans sous réserve de remplir des conditions minimales de durée cotisée et validée tous régimes confondus (cf. tableau 2). La durée cotisée correspond à la durée d’assurance ayant donné lieu à cotisation à la charge des assurés. Les périodes de service national sont considérées comme durée cotisée dans la limite de quatre trimestres, ainsi que les périodes de maladie (ou de maternité ou d’accident du travail), dans la limite de quatre trimestres également.
 
 <!-- tableau id=p168-t246 pages=168 -->
-Tableau 2 - Conditions pour un départ anticipé entre le 1er janvier 2004 et le 31 décembre 2008
+- **Titre** : Tableau 2 - Conditions pour un départ anticipé entre le 1er janvier 2004 et le 31 décembre 2008
 
 | Année de naissance | Départ à partir de | Durée taux plein | Durée d'assurance totale (en trimestre) | Durée cotisée (en trimestres) | Début d'activité* |
 | --- | --- | --- | --- | --- | --- |
@@ -6319,12 +6228,12 @@ Tableau 2 - Conditions pour un départ anticipé entre le 1er janvier 2004 et le
 |  | 56 ans ou 57 ans | 160 | 168 | 168 | Avant 16 ans Avant 16 ans Avant 17 ans |
 | › 1947 à 1952 | 58 ans | 160 | 168 | 164 |  |
 |  | 59 ans | 160 | 168 | 160 |  |
+
+- **Source** : DSS (SDEPF/6A) * La condition d’âge de début d’activité est d’avoir cotisé cinq trimestres avant la fin de l’année civile suivant le début d’activité (pour les assurés nés au dernier trimestre, elle est de quatre trimestres). Ces conditions de départ ont évolué à compter de 2009 suite à l’application aux retraités anticipés de l’augmentation de la durée d’assurance prévue par la loi de 2003 en fonction de la génération de l’assuré et de son âge au moment du départ en retraite. La durée requise pour un départ en retraite avant 60 ans a ainsi été augmentée d’un à quatre trimestres à partir du 1er janvier 2009 pour les générations 1949 et suivantes liquidant leurs pensions à partir de cette date (cf. tableau 3).
 <!-- /tableau -->
 
-Source : DSS (SDEPF/6A) * La condition d’âge de début d’activité est d’avoir cotisé cinq trimestres avant la fin de l’année civile suivant le début d’activité (pour les assurés nés au dernier trimestre, elle est de quatre trimestres). Ces conditions de départ ont évolué à compter de 2009 suite à l’application aux retraités anticipés de l’augmentation de la durée d’assurance prévue par la loi de 2003 en fonction de la génération de l’assuré et de son âge au moment du départ en retraite. La durée requise pour un départ en retraite avant 60 ans a ainsi été augmentée d’un à quatre trimestres à partir du 1er janvier 2009 pour les générations 1949 et suivantes liquidant leurs pensions à partir de cette date (cf. tableau 3).
-
 <!-- tableau id=p168-t457 pages=168 -->
-Tableau 3 - Conditions pour un départ anticipé entre le 1er janvier 2009 et le 1er juillet 2011
+- **Titre** : Tableau 3 - Conditions pour un départ anticipé entre le 1er janvier 2009 et le 1er juillet 2011
 
 | Année de naissance | Départ à partir de | Durée taux plein | Durée d'assurance totale (en trimestres) | Durée cotisée (en trimestres) | Début d'activité* |
 | --- | --- | --- | --- | --- | --- |
@@ -6343,9 +6252,9 @@ Tableau 3 - Conditions pour un départ anticipé entre le 1er janvier 2009 et le
 |  | 56 ou 57 ans | 166 | 174 | 174 | Avant 16 ans |
 | › 1955 | 58 ans | 166 | 174 | 170 |  |
 |  | 59 ans | 166 | 174 | 166 | Avant 17 ans |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A)
+- **Source** : DSS (SDEPF/6A)
+<!-- /tableau -->
 
 La réforme des retraites de 2010 a ensuite élargi le périmètre du dispositif de retraite anticipée : parallèlement au relèvement de l’âge légal de départ en retraite de 60 à 62 ans inscrit dans la réforme de 2010, les bornes d’âge pour bénéficier d’une retraite anticipée sont translatées de 56-59 ans à 58-60 ans et lissées. En outre, les conditions de départ avant l’âge légal ont été assouplies en permettant un départ aux assurés ayant débuté leur activité 18 ans.
 
@@ -6353,7 +6262,7 @@ La réforme des retraites de 2010 a ensuite élargi le périmètre du dispositif
 <!-- entete-page: 91BLES PRESTATIONS VIEILLESSE 169 -->
 
 <!-- tableau id=p169-t128 pages=169 -->
-Tableau 4 - Conditions pour un départ anticipé entre le 1er juillet 2011 et le 1er novembre 2012
+- **Titre** : Tableau 4 - Conditions pour un départ anticipé entre le 1er juillet 2011 et le 1er novembre 2012
 
 | Année de naissance | Départ à partir de | Durée taux plein | Durée totale d'assurance | Durée cotisée (en trimestres) | Début d'activité* |
 | --- | --- | --- | --- | --- | --- |
@@ -6377,12 +6286,12 @@ Tableau 4 - Conditions pour un départ anticipé entre le 1er juillet 2011 et le
 | › 1956 | 56 ans et 8 mois | 166 | D+8 | D+8 D+4 D | Avant 16 ans |
 |  | 59 ans et 4 mois |  | D+4 |  | Avant 16 ans |
 |  | 60 ans |  | D |  | Avant 18 ans |
+
+- **Source** : DSS (SDEPF/6A) Enfin, le décret de juillet 2012 assouplit doublement les conditions d’accès à la retraite anticipée à partir du 1er novembre 2012. D’une part, l’âge de début d’activité est relevé à 20 ans sous réserve de remplir les conditions de durée d’activité cotisée (cf. tableau 5) : les assurés qui justifient d’une carrière complète cotisée peuvent donc partir à 60 ans, sans devoir justifier d’une durée d’assurance supérieure à celle requise pour leur génération (le nouveau dispositif annule la condition de durée validée majorée de 8 trimestres pour un départ à 60 ans). D’autre part, le décret élargit le critère des trimestres cotisés en portant le nombre de périodes réputées cotisées à un maximum de dix trimestres contre huit auparavant retenues chacune dans la limite de quatre trimestres. En effet, sont ajoutés aux trimestres déjà réputés cotisés, deux trimestres de chômage indemnisé et deux trimestres spécifiquement liés à la maternité (période assimilée au titre de l’accouchement).
 <!-- /tableau -->
 
-Source : DSS (SDEPF/6A) Enfin, le décret de juillet 2012 assouplit doublement les conditions d’accès à la retraite anticipée à partir du 1er novembre 2012. D’une part, l’âge de début d’activité est relevé à 20 ans sous réserve de remplir les conditions de durée d’activité cotisée (cf. tableau 5) : les assurés qui justifient d’une carrière complète cotisée peuvent donc partir à 60 ans, sans devoir justifier d’une durée d’assurance supérieure à celle requise pour leur génération (le nouveau dispositif annule la condition de durée validée majorée de 8 trimestres pour un départ à 60 ans). D’autre part, le décret élargit le critère des trimestres cotisés en portant le nombre de périodes réputées cotisées à un maximum de dix trimestres contre huit auparavant retenues chacune dans la limite de quatre trimestres. En effet, sont ajoutés aux trimestres déjà réputés cotisés, deux trimestres de chômage indemnisé et deux trimestres spécifiquement liés à la maternité (période assimilée au titre de l’accouchement).
-
 <!-- tableau id=p169-t461 pages=169 -->
-Tableau 5 - Conditions pour un départ anticipé à partir du 1er novembre 2012
+- **Titre** : Tableau 5 - Conditions pour un départ anticipé à partir du 1er novembre 2012
 
 | Année de naissance | Départ à partir de | Durée taux plein | Durée totale d'assurance | Durée cotisée (en trimestres) | Début d'activité* |
 | --- | --- | --- | --- | --- | --- |
@@ -6403,9 +6312,9 @@ Tableau 5 - Conditions pour un départ anticipé à partir du 1er novembre 2012
 | 1956 | 56 ans et 8 mois |  | D+8 | D+8 | Avant 16 ans |
 |  | 59 ans et 4 mois 60 ans | 166 | D+4 D | D+4 D | Avant 16 ans Avant 20 ans |
 | 1957 | 57 ans 59 ans et 8 mois 60 ans | durée fixée par décret lors du 56 ème anniversaire (D) | D+8 D D | D+8 D D | Avant 16 ans Avant 16 ans Avant 20 ans |
-<!-- /tableau -->
 
-Source : DSS (DSEPF/6A)
+- **Source** : DSS (DSEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 170 -->
 
@@ -6453,9 +6362,9 @@ En M€
 | Autres régimes de base | 556 | 4,4 | 586 | 5,4 | 605 | 3,3 | 617 | 1,9 | 617 | 0,1 |
 | Ensemble des régimes de base (hors RG) | 96 131 | 2,8 | 100 059 | 4,1 | 103 420 | 3,4 | 106 073 | 2,6 | 108 558 | 2,3 |
 | Ensemble des régimes de base | 189 564 | 3,5 | 197 922 | 4,4 | 204 989 | 3,6 | 211 738 | 3,3 | 217 442 | 2,7 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### Tableau 2 - Contribution des régimes à l’évolution de l’ensemble des régimes de base
 
@@ -6535,7 +6444,7 @@ En 2013, les prestations nettes progresseraient au même rythme qu’en 2012 (+4
 ##### Tableau 4 – Prestations légales nettes du régime général
 
 <!-- tableau id=p173-t123 pages=173 -->
-En M€
+- **Titre** : En M€
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6570,15 +6479,15 @@ En M€
 | Dotations nettes aux provisions et pertes sur créances irrécouvrables | -55,1 | -- | 8,9 | -- | 25,5 | \++ | 23,9 | -6,4 |
 | Prestations légales « veuvage » | 46,9 | 5,6 | 46,4 | -0,9 | 65,3 | 40,7 | 63,8 | -2,3 |
 
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+
 *Le poste divers comporte à partir de 2013 les prestations du FSAVCF qui est intégré à la CNAV depuis cette année.
 <!-- /tableau -->
-
-Source : Direction de la sécurité sociale (SDEPF/6A)
 
 ##### Tableau 5 – Décomposition des différents facteurs d’évolutions des droits propres
 
 <!-- tableau id=p173-t492 pages=173 -->
-En points
+- **Titre** : En points
 
 |  | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -6587,9 +6496,9 @@ En points
 | Effet stock (nombre de retraités hors retraite anticipée) | 3,0 | 1,5 | 1,8 | 1,3 |
 | Effet pension moyenne | 0,6 | 0,4 | 0,3 | 0,2 |
 | Evolution des droits propres | 4,8 | 3,8 | 4,1 | 3,2 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité (SDEPF/6A)
+- **Source** : Direction de la sécurité (SDEPF/6A)
+<!-- /tableau -->
 
 ##### Tableau 6 – Décomposition des différents facteurs d’évolutions des droits dérivés
 
@@ -6602,9 +6511,9 @@ En points
 | Effet stock (nombre de retraités) | 0,9 | 0,7 | 0,5 | 0,7 |
 | Effet pension moyenne | 0,9 | 0,5 | 0,5 | 0,3 |
 | Evolution des droits dérivés | 3,6 | 3,3 | 2,4 | 2,0 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité (SDEPF/6A)
+- **Source** : Direction de la sécurité (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -6633,9 +6542,9 @@ Depuis 2009, la revalorisation de l’ensemble des pensions intervient au 1er av
 | Revalorisation effective au 1er avril (1)+(4) | 2,1 | 2,1 | 1,3 | 0,9 |
 | Augmentation en moyenne annuelle | 1,8 | 2,1 | 1,5 | 1,0 |
 | Inflation mesurée par l'INSEE : prix hors tabac de l'année N (publiée en janvier N+1) | 2,1 | 1,9 |  |  |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 En moyenne annuelle, la revalorisation des pensions serait de 1,0% en 2014 (après 1,5% en 2013) et contribuerait pour 1,1 Md€ à l’augmentation des prestations légales de la CNAV.
 
@@ -6698,9 +6607,9 @@ En millions d'€
 | › Allocation de présence parentale | 57 | 10,6% | 61 | 6,7% | 64 | 4,9% | 0% | 67 | 4,8% |
 | › Frais de tutelle | 341 | 3,2% | 348 | 2,1% | 351 | 0,9% | 1% | 353 | 0,6% |
 | › Autres | 104 | 12,8% | 109 | 4,8% | 108 | -0,3% | 0% | 109 | 0,8% |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A) – CNAF. Champ : tous régimes, France entière.
+- **Source** : DSS (SDEPF/6A) – CNAF. Champ : tous régimes, France entière.
+<!-- /tableau -->
 
 Méthodologie de la décomposition de l’évolution des prestations familiales
 
@@ -6786,10 +6695,8 @@ Evolution globale
 
 Source : DSS (SDEPF/6A) – CNAF. Champ : tous régimes, France entière.
 
-##### Tableau 2. Calcul du taux de revalorisation appliqué à la BMAF
-
 <!-- tableau id=p181-t342 pages=181 -->
-Tableau 2. Calcul du taux de revalorisation appliqué à la BMAF
+- **Titre** : Tableau 2. Calcul du taux de revalorisation appliqué à la BMAF
 
 | Estimation de l'inflation hors tabac retenue pour | 2011 | 2012 | 2013 | 2014 | Note : |
 | --- | --- | --- | --- | --- | --- |
@@ -6801,10 +6708,9 @@ Tableau 2. Calcul du taux de revalorisation appliqué à la BMAF
 | Coût en Millions d'euros | 400 | 210 | 320 | 280 |  |
 | Inflation constatée | 2,1% | 1,90% | - | - |  |
 
-* Ecart entre la prévision d'évolution des prix hors tabac et la réalisation.
+- **Note** : * Ecart entre la prévision d'évolution des prix hors tabac et la réalisation.
+- **Source** : DSS (SDEPF/6A) – CNAF. Champ : tous régimes, France entière.
 <!-- /tableau -->
-
-Source : DSS (SDEPF/6A) – CNAF. Champ : tous régimes, France entière.
 
 ##### Graphique 2. Décomposition de l’évolution de certaines prestations en 2012 et 2013
 
@@ -7016,10 +6922,8 @@ L’article 17 de la loi organique du 2 août 2005 relative aux lois de financem
 
 ##### Tableau 1 - Situation arrêtée au 30 juin 2013 au titre des exercices 2012 et antérieurs,
 
-##### par caisse ou régime (en M€)
-
 <!-- tableau id=p187-t128 pages=187 -->
-par caisse ou régime (en M€)
+- **Titre** : par caisse ou régime (en M€)
 
 | NOM DU REGIME | Situation nette au 31 décembre 2012 (a) | Versements effectués entre le 1er janvier et le 30 juin 2013 et se rattachant aux exercices 2012 et antérieurs (b) | Situation au 31 décembre 2012 actualisée au au 30 juin 2013 (c)=(a-b) |
 | --- | --- | --- | --- |
@@ -7048,10 +6952,8 @@ Note de lecture
 
 : L'état semestriel présente une situation en trésorerie. Les sommes dont l’Etat est redevable au 31 décembre correspondent aux prestations qui ont effectivement été payées à leurs bénéficiaires à cette date et, s’agissant des dispositifs d’exonérations de cotisations sociales, qui ont effectivement engendré de moindres recettes à cette date. Par convention, un montant négatif correspond à une créance de l’Etat sur la sécurité sociale. Dans le cas contraire, il s’agit d’une dette. Ne figurent dans le présent tableau que les régimes titulaires d’une créance ou d’une dette à l’égard de l’Etat au 31 décembre 2012.
 
-##### Graphique : montants restant dus par l’Etat au 31 décembre depuis 2005
-
 <!-- tableau id=p187-t557 pages=187 -->
-Graphique : montants restant dus par l’Etat au 31 décembre depuis 2005
+- **Titre** : Graphique : montants restant dus par l’Etat au 31 décembre depuis 2005
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7106,10 +7008,8 @@ Les dispositifs présentant des insuffisances au 31 décembre 2012 sont principa
 
 ##### Tableau 2 - Situation arrêtée au 30 juin 2013 au titre des exercices 2012 et antérieurs,
 
-##### par nature de dispositif (en M€)
-
 <!-- tableau id=p189-t125 pages=189 -->
-par nature de dispositif (en M€)
+- **Titre** : par nature de dispositif (en M€)
 
 | DISPOSITIFS | Situation nette au 31 décembre 2012 (a) | Versements effectués entre le 1er janvier et le 30 juin 2013 et se rattachant aux exercices 2012 et antérieurs (b) | Situation au 31 décembre 2012 actualisée au au 30 juin 2013 (c)=(a-b) |
 | --- | --- | --- | --- |
@@ -7243,15 +7143,15 @@ En plus de l’achat de billets de trésorerie, certains acteurs de la sphère s
 <!-- entete-page: 93BLA TRESORERIE DU REGIME GENERAL 193 -->
 
 <!-- tableau id=p193-t116 pages=193 -->
-Tableau 1- Principales données de trésorerie de l’ACOSS depuis 2009
+- **Titre** : Tableau 1- Principales données de trésorerie de l’ACOSS depuis 2009
 
 | Point haut annuel de trésorerie › Point bas annuel de trésorerie | 2009 › 4,0 Md€ le 6 mars › -24,1 Md€ le 13 novembre | 2010 › -14,6 Md€ le 8 février › -52,0 Md€ le 31 décembre | 2011 › 2,3 Md€ le 6 décembre › -49,5 Md€ le 1er janvier | 2012 › 4,1 Md€ le 7 février › -18,4 Md€ le 14 décembre | 2013 (p) › -6,1Md€ le 6 février › -27,2 Md€ en net le 15 avril -29,3 Md€ en brut* le 15 avril |
 | --- | --- | --- | --- | --- | --- |
 | Solde moyen de trésorerie | -12,1 Md€ | -33,3 Md€ | -14,4 Md€ | -8,1 Md€ | -19,3 Md€ |
 | › Résultat net de trésorerie | -96 M€ | - 324 M€ | -142 M€ | -15 M€ | -20 M€ |
-<!-- /tableau -->
 
-Source : DSS/ACOSS
+- **Source** : DSS/ACOSS
+<!-- /tableau -->
 
 * Le point bas en « brut » comprend tous les financements mobilisés, y compris l’immobilisation de sommes sur des comptes de secours (CDC pour 500 M€ et Banque de France pour 200 M€) pour pallier d’éventuels incidents, ainsi que les sommes liées aux « surémissions », notamment en amont de l’échéance des pensions.
 
@@ -7386,10 +7286,9 @@ Md€
 
 Note : le résultat du régime général est en droits constatés depuis 1999, en encaissements/décaissements avant (les chiffres établis par cette méthode sont par nature plus proches de la trésorerie que les droits constatés). Sont exclues les opérations de reprises de dettes de la CADES (1994, 1996, 1998, 2004 à 2009 puis 2011, 2012 et 2013) et les transferts des excédents de la CNAV au FRR entre 1999 et 2005.
 
-##### Le passage entre résultat en droits constatés et variation de trésorerie de 2009 à 2013
-
-<!-- tableau id=p197-t532 pages=197 unite="(en Md€)" -->
-Le passage entre résultat en droits constatés et variation de trésorerie de 2009 à 2013
+<!-- tableau id=p197-t532 pages=197 -->
+- **Titre** : Le passage entre résultat en droits constatés et variation de trésorerie de 2009 à 2013
+- **Unité** : (en Md€)
 
 |  |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7470,7 +7369,7 @@ Les recettes du fonds rebondiraient fortement en 2013 avant de se réduire en 20
 ##### Tableau 1 – Les comptes du FSV
 
 <!-- tableau id=p203-t121 pages=203 -->
-En M€
+- **Titre** : En M€
 
 |  | 2 011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7535,16 +7434,16 @@ En M€
 | › Sur opérations de gestion technique | 1,86 | 8,2 | 2,40 | 29,0 | 0,00 | -- | 0,00 | - |
 | › Sur autres opérations | 0,01 | - | 0,00 | -- | 0,00 | -- | 0,00 | - |
 | Résultat net | -3 449,5 | \+ | -4 137,7 | - | -2 741,1 | \+ | -3 720,0 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### Tableau 2 – Contribution des principaux facteurs à l’évolution des charges et des
 
 ##### produits nets du FSV
 
 <!-- tableau id=p203-t604 pages=203 -->
-En points
+- **Titre** : En points
 
 |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -7567,9 +7466,9 @@ En points
 | dont contribution addionnelle sur la CSSS nette | 0,3 | 0,1 | 0,1 |
 | dont taxe sur les salaires | 0,4 | 0,6 | 0,1 |
 | › Autres produits nets | 0,0 | -0,1 | 0,0 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 204 -->
 
@@ -7590,10 +7489,8 @@ Ces éléments expliquent une performance négative de la poche de couverture de
 <!-- p. 205 -->
 <!-- entete-page: 94BLES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES 205 -->
 
-##### Tableau 1 – Valeur de marché de l’actif du FRR depuis 2011 et performance annuelle
-
 <!-- tableau id=p205-t114 pages=205 -->
-Tableau 1 – Valeur de marché de l’actif du FRR depuis 2011 et performance annuelle
+- **Titre** : Tableau 1 – Valeur de marché de l’actif du FRR depuis 2011 et performance annuelle
 
 |  | 2011 | 2012 | 2013* |
 | --- | --- | --- | --- |
@@ -7625,11 +7522,10 @@ Tableau 1 – Valeur de marché de l’actif du FRR depuis 2011 et performance a
 | Frais de fonctionnement | -59 | -52 | -78 |
 | dont commissions de gestion | -29 | -26 | -51 |
 | Résultat exceptionnel |  | 4 |  |
+
+- **Source** : DSS/FRR
+- **Note** : le résultat présenté ci-dessus ne prend en compte que les gains et les pertes effectivement réalisés sur les cessions de titre. Il n’intègre pas les plus ou moins values latentes.
 <!-- /tableau -->
-
-Source : DSS/FRR
-
-NB : le résultat présenté ci-dessus ne prend en compte que les gains et les pertes effectivement réalisés sur les cessions de titre. Il n’intègre pas les plus ou moins values latentes.
 
 ##### Graphique 1- Evolution de l’actif net du Fonds depuis 2009
 
@@ -7688,10 +7584,8 @@ Les charges nettes progresseraient de 2,4%, au sein de celles-ci, les concours a
 <!-- p. 209 -->
 <!-- entete-page: 94BLES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES 209 -->
 
-##### Graphiques : Répartition des produits et charges nets de la CNSA en 2012
-
 <!-- tableau id=p209-t120 pages=209 -->
-Graphiques : Répartition des produits et charges nets de la CNSA en 2012
+- **Titre** : Graphiques : Répartition des produits et charges nets de la CNSA en 2012
 
 |  | Contribution des | Autres |  | Subvention de |  |
 | --- | --- | --- | --- | --- | --- |
@@ -7759,7 +7653,7 @@ Tableau : Charges et produits nets de la CNSA
 | Résultat cumulé | 470,6 |  | 448,8 |  | 355,7 |  | 915,8 |  |
 | Les montants présentés sont nets des reprises sur provisions. Ainsi, la dépense apparaît l'année où la provision est constituée. En revanche, les dépenses versées dans l'année, mais déjà provisionnées, sont consolidées. |  |  |  |  |  |  |  |  |
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 210 -->
@@ -7791,10 +7685,8 @@ A fin 2013, la dette amortie par la CADES depuis sa création atteindrait ainsi 
 <!-- p. 211 -->
 <!-- entete-page: 94BLES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES 211 -->
 
-##### Tableau 1 – Reprises de dette par la CADES depuis l’origine
-
 <!-- tableau id=p211-t125 pages=211 -->
-Tableau 1 – Reprises de dette par la CADES depuis l’origine
+- **Titre** : Tableau 1 – Reprises de dette par la CADES depuis l’origine
 
 |  | Référence | Régime général | Etat | CANAM | Champ FOREC | Exploitants agricoles | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7811,9 +7703,9 @@ Tableau 1 – Reprises de dette par la CADES depuis l’origine
 | 2012 | Loi n° 2010-1594 du 20 décembre 2010 | 6,6 |  |  |  |  | 6,6 |
 | 2013 | Loi n° 2010-1594 du 20 décembre 2010 | 7,7 |  |  |  |  | 7,7 |
 | au 31/12/2013 |  | 188,0 | 23,4 | 0,5 | 2,4 | 2,5 | 216,7 |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 ##### Encadré 1 - Ressources de la CADES
 
@@ -7849,10 +7741,8 @@ Un nouveau transfert est programmé en 2014 en application de la LFSS pour 2011,
 <!-- p. 213 -->
 <!-- entete-page: 94BLES ORGANISMES CONCOURANT AU FINANCEMENT DES REGIMES 213 -->
 
-##### Tableau 2 – Amortissement de la dette sociale (en M€)
-
 <!-- tableau id=p213-t117 pages=213 -->
-Tableau 2 – Amortissement de la dette sociale (en M€)
+- **Titre** : Tableau 2 – Amortissement de la dette sociale (en M€)
 
 | Année de reprise de dette | Dette reprise cumulée | Amortissement annuel | Amortissement cumulé | Situation nette de l'année |
 | --- | --- | --- | --- | --- |
@@ -7875,9 +7765,9 @@ Tableau 2 – Amortissement de la dette sociale (en M€)
 | 2012 | 209 026 | 12 102 | 71 716 | -137 310 |
 | 2013 (prévisionnel) | 217 079 | 12 429 | 84 145 | -132 934 |
 | 2014 (prévisionnel) | 226 745 | 12 767 | 96 910 | -129 835 |
-<!-- /tableau -->
 
-Source : CADES
+- **Source** : CADES
+<!-- /tableau -->
 
 ##### Graphique - Evolution du taux de refinancement de la CADES
 
@@ -8030,10 +7920,8 @@ En 2012, les prestations de la branche maladie dans le champ de l’ONDAM ont pr
 <!-- p. 217 -->
 <!-- entete-page: 95BLES COMPTES DU REGIME GENERAL 217 -->
 
-##### Tableau 1. Evolution des charges et produits nets de la CNAM
-
 <!-- tableau id=p217-t114 pages=217 -->
-Tableau 1.  Evolution des charges et produits nets de la CNAM
+- **Titre** : Tableau 1.  Evolution des charges et produits nets de la CNAM
 
 | CNAM-Maladie | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8133,7 +8021,7 @@ Tableau 1.  Evolution des charges et produits nets de la CNAM
 | Produits exceptionnels | 58 | -27,7 | 86 | 48,2 | 58 | -32,7 | 58 | 0,0 |
 | Résultat net | -8 597 |  | -5 852 |  | -7 714 |  | -10 880 |  |
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 218 -->
@@ -8387,9 +8275,9 @@ En points
 | › Impôts et taxes affectés à la sécurité sociale | 1,6 | 0,1 | -1,3 | 0,0 |
 | › RCT | -1,0 | 0,3 | -0,1 | 0,2 |
 | › Autres recettes nettes (dont reprise/ créance FCAATA) | 0,7 | -0,7 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 224 -->
 
@@ -8409,7 +8297,7 @@ En 2012, les charges nettes ont progressé moins rapidement qu’en 2011 (+3,5% 
 ##### Tableau 1- Evolution des charges et produits nets de la CNAV
 
 <!-- tableau id=p225-t132 pages=225 -->
-En M€
+- **Titre** : En M€
 
 |  | 2 011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8496,9 +8384,9 @@ En M€
 | B - PRODUITS DE GESTION COURANTE | 68,8 | -10,9 | 66,3 | -3,6 | 67,2 | 1,3 | 68,1 | 1,3 |
 | C- PRODUITS EXCEPTIONNELS | 142,7 | \++ | 101,3 | -29,0 | 57,3 | -43,4 | 57,3 | 0,0 |
 | Résultat net | -6 017,1 | \+ | -4 786,7 | \+ | -3 288,5 | \+ | -3 710,9 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -8512,10 +8400,8 @@ La progression de l’agrégat composé des cotisations nettes, des cotisations 
 
 ##### Tableau 2 - Contribution des principaux facteurs à l’évolution des charges et produits
 
-##### nets
-
 <!-- tableau id=p227-t140 pages=227 -->
-nets
+- **Titre** : nets
 
 | En points | 2012 | 2013 | En points › 2014 |
 | --- | --- | --- | --- |
@@ -8548,9 +8434,9 @@ nets
 | › Transferts divers entre régimes de base | 0,1 | 0,0 | 0,0 |
 | › Produits exceptionnels | 0,0 | 0,0 | 0,0 |
 | › Autres produits nets | 0,1 | -0,1 | -0,1 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 Note de lecture sur la présentation des comptes
 
@@ -8639,9 +8525,9 @@ La croissance de la taxe sur les salaires est en 2013 le principal facteur de cr
 | TRANSFERTS NETS | 305 | -7,9 | 336 | 10,4 | 343 | 1,9 | 355 | 3,7 |
 | AUTRES PRODUITS NETS | 534 | -12,5 | 533 | -0,3 | 495 | -7,1 | 518 | 4,6 |
 | RESULTAT NET | -2 591 |  | -2 503 |  | -2 774 |  | -3 313 |  |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A).
+- **Source** : DSS (SDEPF/6A).
+<!-- /tableau -->
 
 Encadré 1 – Evolution des recettes fiscales affectées à la CNAF pour compenser le transfert
 
@@ -8689,9 +8575,9 @@ La croissance des recettes (+1,9%) serait insuffisante pour stabiliser le défic
 | ›› Autres taxes et contributions sociales | 2,9 | 0,7 | -0,2 | 0,09 |
 | › Transferts nets | -0,1 | 0,1 | 0,0 | 0,0 |
 | › Autres produits nets | -0,2 | 0,0 | -0,1 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A).
+- **Source** : DSS (SDEPF/6A).
+<!-- /tableau -->
 
 Encadré 2. Intégration des charges des régimes agricoles à la CNAF en 2014
 
@@ -8737,10 +8623,8 @@ Enfin, par rapport à la présentation habituelle des bilans calquée sur la nom
 <!-- p. 234 -->
 <!-- entete-page: 234 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
 
-### Tableau 1 : tableau patrimonial exercice 2012
-
 <!-- tableau id=p234-t125 pages=234 -->
-Tableau 1 : tableau patrimonial exercice 2012
+- **Titre** : Tableau 1 : tableau patrimonial exercice 2012
 
 | ACTIF (en M€ ) | 2012 › Brut | 2012 › Amort. Dépréc. | 2012 › Net | 2011 | variation valeur | variation % | PASSIF (en M€) | 2012 | 2011 | variation valeur | variation % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8963,7 +8847,7 @@ Pour l’essentiel, ce sont les résultats annuels – négatifs ou positifs –
 | variation des dotations des autres régimes | 0,2 |
 | Capitaux propres au 31 décembre 2012 | -107,2 |
 
-* ce versement, qui réduit les capitaux propres du FRR, est enregistré en produits dans les comptes de la CADES et est donc compris dans le résultat 2012 de la caisse.
+- **Note** : * ce versement, qui réduit les capitaux propres du FRR, est enregistré en produits dans les comptes de la CADES et est donc compris dans le résultat 2012 de la caisse.
 <!-- /tableau -->
 
 ##### Les provisions pour risques et charges
@@ -9027,10 +8911,8 @@ Certains régimes procèdent à l’écriture d’une charge ou d’un produit q
 <!-- p. 245 -->
 <!-- entete-page: 95BLES COMPTES DU REGIME GENERAL 245 -->
 
-##### Tableau 1. Présentation des consolidations
-
 <!-- tableau id=p245-t114 pages=245 -->
-Tableau 1. Présentation des consolidations
+- **Titre** : Tableau 1. Présentation des consolidations
 
 |  |  | Position dans les comptes | Consolidation | Consolidation | Ligne de de la présentation économique affectée |
 | --- | --- | --- | --- | --- | --- |
@@ -9303,7 +9185,7 @@ Source : DSS (SDEPF/6A).
 ##### branche en 2012
 
 <!-- tableau id=p251-t422 pages=251 -->
-Md€
+- **Titre** : Md€
 
 |  | Maladie | Vieillesse | Famille | AT-MP | Ensemble des branches |
 | --- | --- | --- | --- | --- | --- |
@@ -9325,9 +9207,9 @@ Md€
 | Soldes ROBSS | -5,9 | -6,1 | -2,5 | -0,6 | -15,1 |
 | Solde RG | -5,9 | -6,1 | -2,5 | -0,6 | -15,1 |
 | Solde autres ROBSS | 0,0 | -1,3 | 0,0 | -0,4 | -1,8 |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A).
+- **Source** : DSS (SDEPF/6A).
+<!-- /tableau -->
 
 <!-- p. 252 -->
 
@@ -10240,14 +10122,14 @@ Le régime maladie des professions artisanales, industrielles et commerciales et
 ##### RSI branche maladie – Données générales
 
 <!-- tableau id=p268-t472 pages=268 -->
-Effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : Effectifs en moyenne annuelle et montants en millions d'euros
 
 |  | 2011 % | 2012 % | 2013 % | 2014 % |
 | --- | --- | --- | --- | --- |
 | Bénéficiaires Maladie et AT Assurés cotisants - maladie et AT Des actifs Des retraités Ayants droit - maladie et AT Produits dont cotisations Poids des cotisations dans l'ensemble des produits Charges dont prestations Poids des prestations dans l'ensemble des charges Résultat net | 3 917 224 7,1 2 775 878 7,7 2 127 531 10,6 648 347 -0,6 1 141 346 5,5 9 100 -10,3 3 706,4 -1,4 40,7% 9 102 -10,4 7 118,8 4,7 78,2% -1,6 | 4 065 028 3,8 2 874 087 3,5 2 221 807 4,4 652 280 0,6 1 190 941 4,3 9 623 5,7 4 013,3 8,3 41,7% 9 618 5,7 7 473,7 5,0 77,7% 5,6 | 4 107 188 1,0 2 885 885 0,4 2 229 023 0,3 656 862 0,7 1 221 303 2,5 10 217 6,2 4 496,6 12,0 44,0% 10 211 6,2 7 866,5 5,3 77,0% 6,0 | 4 221 636 2,8 2 985 618 3,5 2 327 454 4,4 658 164 0,2 1 236 018 1,2 10 599 3,7 4 577,5 1,8 43,2% 10 596 3,8 8 189,1 4,1 77,3% 2,5 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 Evolution de la répartition des produits nets entre 2010 et 2014
 
@@ -10289,7 +10171,7 @@ Produits fin., except. et gest. courante Source: DSS/SDEPF/6A
 | Résultat net -1,6 5,6 6,0 2,5 |  |  |  |  |  |
 | Résultat des IJ Produits nets hors CSSS Charges nettes hors compensation Besoin de financement (résultat net hors CSSS et hors compensation) | -1,6 7159,9 5,3 7881,4 4,5 -721,5 -3,5 | 5,6 7313,2 2,1 8118,7 3,0 -805,5 11,6 | 6,0 7813,5 6,8 8636,0 6,4 -822,6 2,1 | 2,5 8003,2 2,4 8989,4 4,1 -986,2 19,9 |  |
 
-Source: Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 270 -->
@@ -10302,10 +10184,8 @@ La situation de la branche maladie du régime social des indépendants (RSI) s�
 <!-- p. 271 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 271 -->
 
-##### Tableau 2 : Contributions des facteurs à l'augmentation des charges et des produits
-
 <!-- tableau id=p271-t114 pages=271 -->
-Tableau 2 : Contributions des facteurs à l'augmentation des charges et des produits
+- **Titre** : Tableau 2 : Contributions des facteurs à l'augmentation des charges et des produits
 
 | en points 2012 2013 2014 | en points 2012 2013 2014 | en points 2012 2013 2014 | en points 2012 2013 2014 |
 | --- | --- | --- | --- |
@@ -10337,7 +10217,7 @@ Tableau 2 : Contributions des facteurs à l'augmentation des charges et des prod
 | Produits de gestion courante | -0,3 | 0,0 | 0,0 |
 | Produits exceptionnels | -0,3 | 0,0 | 0,0 |
 
-Source: Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 Encadré 2 : Présentation des auto-entrepreneurs
@@ -10389,10 +10269,8 @@ Depuis le 1er juillet 2006, le régime social des indépendants (RSI) a repris l
 
 Le financement des régimes de base est assuré pour un peu plus de la moitié par les cotisations des assurés. La compensation démographique a représenté 16% des recettes nettes en 2012, (cf. graphique 2). La contribution sociale de solidarité des sociétés (CSSS) assure l’équilibre financier du régime en droits constatés à compter de 2009. Elle représente le quart des produits de la branche vieillesse de base du RSI en 2012. L'assiette des cotisations des deux régimes est le revenu professionnel, déclaré au titre de l'année considérée, avec comme assiette maximale le plafond de la sécurité sociale, et comme assiette minimale annuelle, deux cents fois le SMIC horaire au 1er janvier. Le taux de cotisation est aligné sur celui du régime général. Le régime d’appel des cotisations a été modifié le 1er janvier 2008 avec la mise en œuvre de l’interlocuteur social unique (ISU). Les dates d’échéance des cotisations ont été, à compter de cette date, harmonisées pour les artisans et commerçants. Les cotisations sont dès lors dues, au choix, chaque mois ou chaque trimestre. Dans le cas d’un paiement mensuel, l’artisan s’acquitte pour une année N chaque mois (de janvier à octobre) de ses cotisations provisionnelles correspondant au dixième de sa cotisation annuelle. La régularisation des cotisations de N-1 due l’année N au titre de N-1 est appelée sur les deux derniers mois (en novembre et en décembre). Le statut d’auto-entrepreneur a été créé par l'article 1er de la loi de modernisation de l'économie du 4 août 2008. Il s’applique depuis le 1er janvier 2009 aux personnes physiques qui créent ou possèdent déjà une entreprise individuelle pour exercer une activité commerciale, artisanale ou libérale à titre principal ou complémentaire. Ce statut offre des formalités de création d’entreprises allégées et permet d'exercer une petite activité professionnelle indépendante en bénéficiant des régimes fiscal et social des micro-entreprises. L’auto-entrepreneur bénéficie en outre d’une exonération de TVA et sur option, d’un régime micro fiscal simplifié (versement libératoire de l’impôt sur le revenu).
 
-##### RSI –vieillesse ● données générales
-
 <!-- tableau id=p274-t571 pages=274 -->
-RSI –vieillesse ● données générales
+- **Titre** : RSI –vieillesse ● données générales
 
 | RSI AVA+AVIC (RVB) | 2011 effectifs / % montants | 2012 effectifs / % montants | 2013 (p) effectifs / % montants | 2014 (p) effectifs / % montants |
 | --- | --- | --- | --- | --- |
@@ -10408,7 +10286,7 @@ RSI –vieillesse ● données générales
 | ›› dont prestations nettes Poids des prestations dans l'ensemble des charges | 6959,8 2,4 94,8% -0,1 | 7164,0 2,9 95,4% 0,6 | 7318,9 2,2 95,5% 0,1 | 7528,9 2,9 95,5% 0,0 |
 | › Résultat net hors CSSS | -1 671 -9,7 | -1 904 13,9 | -1 311 -31,2 | -1 564 19,3 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 275 -->
@@ -10421,13 +10299,11 @@ Source : Direction de la Sécurité sociale (SDEPF/6A)
 | --- | --- | --- | --- | --- |
 | Résultat net | 0,0 | 0,0 | 0,0 | 0,0 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
-##### Tableau 2 : Contribution des facteurs à l’augmentation des charges et des produits
-
 <!-- tableau id=p275-t350 pages=275 -->
-Tableau 2 : Contribution des facteurs à l’augmentation des charges et des produits
+- **Titre** : Tableau 2 : Contribution des facteurs à l’augmentation des charges et des produits
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10453,9 +10329,9 @@ Tableau 2 : Contribution des facteurs à l’augmentation des charges et des pro
 | Prise en charge du FSV | 2,3 | 0,1 | 0,1 | 0,1 |
 | › Divers produits techniques | -0,1 | -1,0 | 0,0 | 0,0 |
 | › Autres produits | -0,6 | -0,3 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source: Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### Graphique 1 : Répartition des charges
 
@@ -10541,10 +10417,8 @@ La dynamique des charges nettes ralentirait en 2013 pour s’établir à 2%. Ell
 <!-- p. 277 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 277 -->
 
-##### RSI-AVA ● Régime de base
-
 <!-- tableau id=p277-t114 pages=277 -->
-RSI-AVA ● Régime de base
+- **Titre** : RSI-AVA ● Régime de base
 
 | AVA-RVB | 2011 › M€ | 2011 › % | 2012 › M€ | 2012 › % | 2013 › M€ | 2013 › % | 2014 › M€ | 2014 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10608,9 +10482,9 @@ RSI-AVA ● Régime de base
 | Résultat net | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  |
 | Produits nets hors CSSS | 2 501,6 | 5,8 | 2 520,7 | 0,8 | 2 846,8 | 12,9 | 2 835,8 | -0,4 |
 | Résultat net hors CSSS | -881,5 |  | -945,6 |  | -712,6 |  | -845,0 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -10620,10 +10494,8 @@ Ces dynamiques opposées conduiraient ainsi une forte réduction du besoin de fi
 <!-- p. 279 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 279 -->
 
-##### RSI-AVIC ● Régime de base
-
 <!-- tableau id=p279-t128 pages=279 -->
-RSI-AVIC ● Régime de base
+- **Titre** : RSI-AVIC ● Régime de base
 
 | AVIC-RVB | 2011 › M€ | 2011 › % | 2012 › M€ | 2012 › % | 2013 › M€ | 2013 › % | 2014 › M€ | 2014 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10697,7 +10569,7 @@ Présentation générale Le régime spécial de retraite des fonctionnaires civi
 ##### Fonctionnaires de l’Etat – Données générales
 
 <!-- tableau id=p280-t624 pages=280 -->
-Effectifs en moyenne annelle pour les pensionnés et pour les cotisants et montants en millions d'euros
+- **Titre** : Effectifs en moyenne annelle pour les pensionnés et pour les cotisants et montants en millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10715,9 +10587,9 @@ Effectifs en moyenne annelle pour les pensionnés et pour les cotisants et monta
 | dont prestations | 48 728 | 8,4 | 48 864 | 0,3 | 50 230 | 2,8 | 51 383 | 2,3 |
 | Poids des prestations dans l'ensemble des charges | 97,6% | 1,1 | 97,6% | 0,0 | 97,7% | 0,1 | 97,9% | 0,2 |
 | Résultat net | 0 | - | 0 | - | 0 | - | 0 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 281 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 281 -->
@@ -10767,9 +10639,9 @@ En M€
 | Contributions publiques | 243,0 | -- | 0,0 | -- | 0,0 | - | 0,0 | - |
 | III - DIVERS PRODUITS TECHNIQUES | 15,9 | -24,1 | 11,0 | -31,0 | 9,9 | -9,7 | 10,0 | 1,3 |
 | Résultat net | 0,0 | - | 0,0 | - | 0,0 | - | 0,0 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 La distinction entre les deux branches vieillesse et invalidité de la FPE  étant conventionnelle, la présentation ci-après des résultats et des estimations est faite toutes branches confondues.
 
@@ -10800,9 +10672,9 @@ En points
 | Transfert de décentralisation | 0,7 | 0,0 | 0,1 |
 | Contributions publiques | -1,9 | 0,0 | 0,0 |
 | Autres produits nets | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A) Fonctionnaires civiles et militaires – Maladie
+- **Source** : Direction de la sécurité sociale (SDEPF/6A) Fonctionnaires civiles et militaires – Maladie
+<!-- /tableau -->
 
 En M€
 
@@ -10818,9 +10690,9 @@ En M€
 | I - COTISATIONS, IMPÔTS ET PRODUITS AFFECTES | 374,1 | 362,2 | -3,2 | 347,2 | -4,2 | 327,9 | -5,6 |
 | II - PRODUITS TECHNIQUES | 0,0 | 0,0 | - | 0,0 | - | 0,0 | - |
 | Résultat net | 0,0 | 0,0 | - | 0,0 | - | 0,0 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -10878,9 +10750,9 @@ En M€
 | I - COTISATIONS, IMPÔTS ET PRODUITS AFFECTES | 222,8 | 225,5 | 1,2 | 227,3 | 0,8 | 229,3 | 0,9 |
 | › Cotisations fictives d'employeur | 222,8 | 225,5 | 1,2 | 227,3 | 0,8 | 229,3 | 0,9 |
 | Résultat net | 0,0 | 0,0 | - | 0,0 | - | 0,0 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 Convention de présentation du compte des fonctionnaires civils et militaires
 
@@ -10905,7 +10777,7 @@ Le régime spécial maladie-maternité des militaires et la Caisse nationale mil
 ##### Tableau 1. Données générales de la CNMSS
 
 <!-- tableau id=p284-t490 pages=284 -->
-Effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : Effectifs en moyenne annuelle et montants en millions d'euros
 
 | CNMSS | 2011 | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10923,9 +10795,9 @@ Effectifs en moyenne annuelle et montants en millions d'euros
 | dont prestations | 1 526,8 | 1 518,6 | -0,5 | 1 938,5 | 1,9 | 1 563,5 | 1,7 |
 | Poids des prestations dans l'ensemble des charges | 77,7% | 76,2% |  | 96,1% |  | 76,1% |  |
 | Résultat net | -1,2 | -12,8 |  | 0,0 |  | 0,0 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 285 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 285 -->
@@ -10995,7 +10867,7 @@ Tableau 2. Evolution des charges et produits nets de la CNMSS
 | Transfert d'équilibrage net | -85,6 |  | -103,2 |  | -72,5 |  | -73,2 |  |
 | résultat net avant transfert CNAM | 84,4 |  | 90,4 |  | 72,5 |  | 73,2 |  |
 
-Source: Direction de la sécurité sociale (SD6/6A)
+- **Source** : Direction de la sécurité sociale (SD6/6A)
 <!-- /tableau -->
 
 <!-- p. 286 -->
@@ -11036,10 +10908,8 @@ Les cotisations sociales repartiraient à la baisse en 2013 et en 2014, en lien 
 
 Compte tenu de ces éléments, l’excédent du régime avant reversement à la CNAM baisserait de 18 M€ en 2013 pour s’établir à 72,5 M€, niveau qui serait maintenu en 2014.
 
-##### Tableau 3. Contribution des facteurs à l’évolution des charges et des produits
-
 <!-- tableau id=p287-t370 pages=287 -->
-Tableau 3. Contribution des facteurs à l’évolution des charges et des produits
+- **Titre** : Tableau 3. Contribution des facteurs à l’évolution des charges et des produits
 
 | En points | En points | En points |
 | --- | --- | --- |
@@ -11049,7 +10919,7 @@ Tableau 3. Contribution des facteurs à l’évolution des charges et des produi
 | › PRODUITS NETS | 0,0 1,0 1,0 1,7 |  |
 | Cotisations sociales CSG Autres produits techniques nets Produits financiers Produits de gestion courante Produits exceptionnels | -0,4 0,2 -0,3 -0,1 0,8 1,0 1,5 1,7 -0,2 -0,1 -0,3 0,0 0,0 0,0 0,0 0,0 0,1 0,0 0,0 0,1 -0,2 0,0 0,0 0,0 |  |
 
-Source: Direction de la sécurité sociale (SD6/6A)
+- **Source** : Direction de la sécurité sociale (SD6/6A)
 <!-- /tableau -->
 
 <!-- p. 288 -->
@@ -11069,7 +10939,7 @@ Présentation générale La CNRACL est constituée en établissement public admi
 | ›› dont effet LFSS pour 2013 |  |  | 1,35% | 1,35% |  |
 | › dont swap de taux ATIACL |  |  | 0,10% |  |  |
 
-* à compter du 1er novembre 2012
+- **Note** : * à compter du 1er novembre 2012
 <!-- /tableau -->
 
 Les droits des ressortissants du régime sont définis, par le décret du 26 décembre 2003 dans des termes comparables à ceux du régime de retraite des fonctionnaires de l'État. Les mesures adoptées dans le cadre de la réforme des retraites de 2010 pour la fonction publique d’Etat sont applicables aux agents relevant de la CNRACL, en particulier le relèvement progressif de deux ans des bornes d’âge à partir de juillet 2011, la mise en extinction du départ anticipé des parents de trois enfants et le rapprochement des règles du minimum garanti sur celles applicables au minimum contributif. Les fonctionnaires affiliés à la CNRACL pour la vieillesse relèvent du régime général ou de leur régime statutaire pour la couverture des autres risques. La CNRACL exerce également une activité de prestataire de services en procédant au recouvrement des cotisations pour le compte du fonds de compensation des cessations progressives d'activité des agents des collectivités locales (FCCPA) depuis le 1er avril 1982, pour le compte du fonds pour l'emploi hospitalier (FEH) depuis le 25 juillet 1994 et, enfin, pour le compte du fonds d'allocation temporaire d'invalidité aux agents des collectivités locales (FATIACL). Ce dernier gère une partie du risque accident du travail des agents des collectivités locales en servant une allocation temporaire d’invalidité aux agents titulaires affiliés à la CNRACL. L’allocation est versée mensuellement aux agents qui, à la suite d’un accident de service ayant entraîné une incapacité d’au moins 10%, d’un accident de trajet ou d’une maladie professionnelle, présentent des infirmités permanentes leur permettant néanmoins de poursuivre leurs fonctions. Il ne faut ainsi pas confondre l’ATIACL avec la pension d’invalidité versée par la CNRACL aux fonctionnaires radiés des cadres pour invalidité permanente (dont les prestations versées aux assurés de moins de 60 ans constituent la branche maladie du régime), ni avec l’allocation d’invalidité temporaire servie par le régime général de sécurité sociale à tout agent local au titre d’une invalidité non imputable au service. Le fonds est financé par une cotisation à la charge des collectivités employeurs (0,5% en 2012).
@@ -11077,7 +10947,7 @@ Les droits des ressortissants du régime sont définis, par le décret du 26 dé
 ##### CNRACL et FATIACL – Données générales
 
 <!-- tableau id=p288-t613 pages=288 -->
-Effectifs au 1er juillet et montants en millions d'euros
+- **Titre** : Effectifs au 1er juillet et montants en millions d'euros
 
 |  | 2010 | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11155,9 +11025,9 @@ En M€
 | B - PRODUITS DE GESTION COURANTE | 0,0 | - | 0,0 | - | 0,0 | - | 4,4 | - |
 | C- PRODUITS EXCEPTIONNELS | 0,0 | - | 690,0 | - | 0,0 | -- | 0,0 | - |
 | Résultat net | -295,4 | \+ | -388,8 | - | -394,6 | - | -183,1 | \+ |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 En points
 
@@ -11189,9 +11059,9 @@ En points
 | › au titre de la compensation | -0,1 | 0,0 | 0,0 |
 | › Produits exceptionnels | 4,0 | -3,8 | 0,0 |
 | › Autres produits nets | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 Le FATIACL couvrant une partie du risque AT-MP des assurés des collectivités locales, la présentation tous risque du compte intègre les dépenses et recettes du fonds.
 
@@ -11282,14 +11152,14 @@ En M€
 | B - PRODUITS DE GESTION COURANTE | 0,0 | - | 0,0 | - | 0,0 | - | 4,4 | - |
 | C- PRODUITS EXCEPTIONNELS | 0,0 | - | 690,0 | - | 0,0 | -- | 0,0 | - |
 | Résultat net | -375,1 | \+ | -14,4 | \+ | -419,9 | - | -205,2 | \+ |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### CNRACL – Branche maladie
 
 <!-- tableau id=p291-t624 pages=291 -->
-En M€
+- **Titre** : En M€
 
 |  | 2011 | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11307,9 +11177,9 @@ En M€
 | Cotisations sociales | 391,3 | 391,7 | 0,1 | 407,7 | 4,1 | 422,4 | 3,6 |
 | III - DIVERS PRODUITS TECHNIQUES | 0,1 | 0,1 | -6,5 | 0,0 | -- | 0,0 | - |
 | Résultat net | 0,0 | 0,0 | - | 0,0 | - | 0,0 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDPEF/6A)
+- **Source** : Direction de la sécurité sociale (SDPEF/6A)
+<!-- /tableau -->
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -11334,7 +11204,7 @@ Encadré 2 – Le transfert de décentralisation
 Instauré par l’article 59 de la loi de finances pour 2010, le transfert de décentralisation vise à neutraliser financièrement le coût lié au transfert du personnel de l’Etat vers la fonction publique territoriale. A ce titre, la CNRACL reverse à l’Etat les cotisations perçues pour les agents transférés dans les services des collectivités locales. En contrepartie, l’Etat rembourse à la CNRACL les pensions versées aux personnels décentralisés partis à la retraite ainsi que les charges de compensation démographique supplémentaires engendrées par l’intégration de ces agents. Le dispositif de neutralisation financière de la décentralisation pèse à court terme sur le régime de la CNRACL, les reversements de cotisations par la CNRACL étant supérieurs aux remboursements des pensions par l’Etat. A long terme, ce transfert deviendra un produit net pour la CNRACL à mesure que les agents décentralisés atteindront l’âge de la retraite.
 
 <!-- tableau id=p293-t257 pages=293 -->
-En M€
+- **Titre** : En M€
 
 |  | 2 011 | 2 012 | 2 013 | 2 014 |
 | --- | --- | --- | --- | --- |
@@ -11388,9 +11258,9 @@ En M€
 | Reprises nettes sur les provisions sur autres produits et ANV | 0,0 | - | -0,4 | - | -0,4 | 0,0 | -0,4 | 0,0 |
 | V - PRODUITS FINANCIERS | 4,1 | \++ | 2,3 | -42,7 | 0,1 | -- | 0,1 | 0,0 |
 | Résultat net | 79,7 | \+ | -374,4 | - | 25,2 | \+ | 22,1 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 294 -->
 
@@ -11439,7 +11309,7 @@ La distinction entre les deux branches vieillesse et invalidité du FSPOEIE éta
 ##### FSPOEIE – Tous risques
 
 <!-- tableau id=p295-t120 pages=295 -->
-En M€
+- **Titre** : En M€
 
 |  | 2011 | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11487,9 +11357,9 @@ En M€
 | V - PRODUITS FINANCIERS | 4,1 | 1,9 | -- | 1,9 | 0,0 | 1,9 | 0,0 |
 | Résultat net | -14,4 | 13,1 | -- | 45,8 | \++ | 0,0 | -- |
 | Résultat net (avant subvention d'équilibre) | -1 164,6 | -1 250,2 | - | -1 281,6 | - | -1 328,2 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A) FSPOEIE – Contribution des principaux facteurs à l’évolution des charges et produits
+- **Source** : Direction de la sécurité sociale (SDEPF/6A) FSPOEIE – Contribution des principaux facteurs à l’évolution des charges et produits
+<!-- /tableau -->
 
 ##### nets
 
@@ -11509,9 +11379,9 @@ En points
 | › Remboursement de prestations | 0,0 | 0,0 | 0,0 |
 | › Produits financiers | -0,4 | 0,0 | 0,0 |
 | › Autres produits nets | 0,1 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 Par construction les cotisations affectées à la branche maladie-invalidité équilibrent le compte de résultat, le FSPOEIE ne prélevant pas de cotisations spécifiques au titre de l’invalidité des moins de 60 ans. Le solde des cotisations est affecté à la branche vieillesse.
 
@@ -11581,14 +11451,12 @@ En M€
 | › Reprises nettes sur autres produits et ANV | 2,7 | 0,0 | -- | 0,0 | -- | 0,0 | - |
 | V - PRODUITS FINANCIERS | 4,1 | 1,9 | -- | 1,9 | 0,0 | 1,9 | 0,0 |
 | Résultat net | -14,4 | 13,1 | \+ | 45,8 | \+ | 0,0 | - |
+
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
-
-##### FSPOEIE - Branche invalidité
-
 <!-- tableau id=p297-t534 pages=297 -->
-FSPOEIE - Branche invalidité
+- **Titre** : FSPOEIE - Branche invalidité
 
 |  | 2011 | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11608,9 +11476,9 @@ FSPOEIE - Branche invalidité
 | Cotisations patronales | 12,0 | 11,3 | -5,6 | 10,5 | -7,2 | 10,2 | -2,6 |
 | Cotisations salariales | 2,9 | 2,9 | -2,4 | 2,8 | -3,9 | 2,8 | 0,1 |
 | Résultat net | 0,0 | 0,0 | - | 0,0 | - | 0,0 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A) Par construction, les cotisations affectées à la branche maladie-invalidité équilibrent le compte de résultat, le FSPOEIE ne prélevant pas de cotisations spécifiques au titre de l’invalidité des moins de 60 ans. Le solde des cotisations est affecté à la branche vieillesse.
+- **Source** : Direction de la sécurité sociale (SDEPF/6A) Par construction, les cotisations affectées à la branche maladie-invalidité équilibrent le compte de résultat, le FSPOEIE ne prélevant pas de cotisations spécifiques au titre de l’invalidité des moins de 60 ans. Le solde des cotisations est affecté à la branche vieillesse.
+<!-- /tableau -->
 
 <!-- p. 298 -->
 
@@ -11677,7 +11545,7 @@ Tableau 1 : SNCF – Données générales
 | Poids des prestations dans l'ensemble des charges | 97,1% | 95,0% |  | 94,9% |  | 94,5% |  | 94,5% |  |
 | Résultat net | 173,3 | -17,5 |  | 0,0 |  | 0,0 |  | 0,0 |  |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 ##### Tableau 2 : SNCF – Ensemble des risques
@@ -11731,7 +11599,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A)
 | C- PRODUITS EXCEPTIONNELS | 0,1 | 0,0 | 0,1 | \++ | 0,1 | -7,0 | 0,1 | 1,3 |
 | Résultat net | -17,5 | -- | 0,0 | -- | 0,0 | -- | 0,0 | - |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 300 -->
@@ -11760,10 +11628,8 @@ Les cotisations fictives de l’employeur (+5,6%), équilibrent principalement l
 <!-- p. 301 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 301 -->
 
-##### Tableau 3a : SNCF – Branche maladie – maternité – invalidité – décès
-
 <!-- tableau id=p301-t114 pages=301 -->
-Tableau 3a : SNCF – Branche maladie – maternité – invalidité – décès
+- **Titre** : Tableau 3a : SNCF – Branche maladie – maternité – invalidité – décès
 
 | En millions d'euros | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11815,7 +11681,7 @@ Tableau 3a : SNCF – Branche maladie – maternité – invalidité – décès
 | C- PRODUITS EXCEPTIONNELS | 0,0 | -3,4 | 0,1 | \++ | 0,1 | 17,1 | 0,1 | 2,0 |
 | Résultat net | -17,6 | -- | 0,0 | -- | 0,0 | -- | 0,0 | - |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 ##### Tableau 3b : Contribution des principaux facteurs à l’évolution des charges
@@ -11878,10 +11744,8 @@ La différence entre les prestations servies et les produits reçus est comblée
 <!-- p. 303 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 303 -->
 
-##### Tableau 4 : SNCF – Vieillesse
-
 <!-- tableau id=p303-t114 pages=303 -->
-Tableau 4 : SNCF – Vieillesse
+- **Titre** : Tableau 4 : SNCF – Vieillesse
 
 | En millions d'euros | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11927,13 +11791,11 @@ Tableau 4 : SNCF – Vieillesse
 | B - PRODUITS DE GESTION COURANTE | 23,9 | \++ | 24,6 | 3,1 | 25,6 | 4,0 | 24,6 | -3,9 |
 | Résultat net | 0,0 | - | 0,0 | -- | 0,0 | - | 0,0 | - |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
-##### Tableau 5 : SNCF - Accidents du travail et maladies professionnelles
-
 <!-- tableau id=p303-t474 pages=303 -->
-Tableau 5 : SNCF - Accidents du travail et maladies professionnelles
+- **Titre** : Tableau 5 : SNCF - Accidents du travail et maladies professionnelles
 
 | En millions d'euros | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11960,7 +11822,7 @@ Tableau 5 : SNCF - Accidents du travail et maladies professionnelles
 | Recours contre tiers | 2,8 | \++ | 1,3 | -- | 1,3 | 0,0 | 1,3 | 0,0 |
 | Résultat net | 0,0 | - | 0,0 | - | 0,0 | - | 0,0 | - |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 304 -->
@@ -12071,7 +11933,7 @@ Effectifs au 1er juillet et montant en millions d'euros Source : Direction de la
 | B - PRODUITS DE GESTION COURANTE | 6,2 | 0,4 | 6,0 | -3,0 | 6,1 | 1,2 | 6,2 | 1,7 |
 | Résultat net | -0,7 | -- | 0,5 | -- | 0,0 | -- | 0,0 | - |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 306 -->
@@ -12096,10 +11958,8 @@ L’essentiel des charges de la branche AT-MP se compose des rentes d’incapaci
 <!-- p. 307 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 307 -->
 
-##### Tableau 3a : RATP – Branche maladie – maternité – décès
-
 <!-- tableau id=p307-t114 pages=307 -->
-Tableau 3a : RATP – Branche maladie – maternité – décès
+- **Titre** : Tableau 3a : RATP – Branche maladie – maternité – décès
 
 | En millions d'euros | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12138,7 +11998,7 @@ Tableau 3a : RATP – Branche maladie – maternité – décès
 | Prises en charge de prestations | 1,4 | - | 1,2 | -10,0 | 1,3 | 3,0 | 1,3 | 2,7 |
 | Résultat net | 0,0 | - | 0,0 | -- | 0,0 | - | 0,0 | - |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 ##### Tableau 3b : Contribution des principaux facteurs à l’évolution des charges
@@ -12194,7 +12054,7 @@ En points Source : Direction de la sécurité sociale (SDEPF/6A)
 | Recours contre tiers | 3,0 | \++ | 0,6 | -- | 1,4 | \++ | 1,4 | 0,0 |
 | Résultat net | 0,0 | -- | 0,0 | -- | 0,0 | - | 0,0 | - |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 308 -->
@@ -12261,7 +12121,7 @@ Par construction, cette branche est équilibrée par une contribution de l’Ét
 | Produits nets avant transferts d'équilibrage | 440,7 | 1,1 | 446,4 | 1,3 | 453,2 | 1,5 | 458,1 | 1,1 |
 | Résultat net avant transferts d'équilibrage | -532,2 | 5,1 | -574,8 | 8,0 | -623,8 | 8,5 | -644,7 | 3,4 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 ##### Tableau 5b : Contribution des principaux facteurs à l’évolution des charges
@@ -12297,7 +12157,7 @@ Encadré 1. Présentation générale Depuis la loi du 8 avril 1946 de nationalis
 ##### Données générales
 
 <!-- tableau id=p311-t123 pages=311 -->
-Effectifs au 1er juillet et montants en millions d'euros
+- **Titre** : Effectifs au 1er juillet et montants en millions d'euros
 
 |  | 2010 | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12315,14 +12175,14 @@ Effectifs au 1er juillet et montants en millions d'euros
 | dont prestations | 3 903,1 | 4 064,9 | 4,1 | 4 237,8 | 4,3 | 4 422,9 | 4,4 | 4 631,0 | 4,7 |
 | Poids des prestations dans l'ensemble des charges | 61,2% | 62,1% | 1,4 | 62,4% | 0,5 | 63,6% | 1,9 | 64,0% | 0,7 |
 | Résultat net | 131,9 | -46,1 | - | -91,0 | - | 48,2 | \+ | -0,6 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### CNIEG – Ensemble des risques
 
 <!-- tableau id=p311-t305 pages=311 -->
-En M€
+- **Titre** : En M€
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12382,9 +12242,9 @@ En M€
 | B - PRODUITS DE GESTION COURANTE | 2,8 | \++ | 2,4 | -14,0 | 0,7 | -- | 0,6 | -14,3 |
 | C- PRODUITS EXCEPTIONNELS | 0,0 | -- | 0,0 | \++ | 0,0 | -- | 0,0 | - |
 | Résultat net | -46,1 | -- | -91,0 | - | 48,2 | \+ | -0,6 | \+ |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -12430,9 +12290,9 @@ En M€
 | Produits financiers | 0,0 | -- | 0,0 | 0,7 | 0,0 | -- | 0,0 | - |
 | PRODUITS DE GESTION COURANTE | 0,0 | \++ | 1,2 | \++ | 0,0 | -- | 0,0 | - |
 | Résultat net | 0,0 | - | 0,0 | - | 0,0 | - | 0,0 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### CNIEG – Branche AT-MP
 
@@ -12460,14 +12320,13 @@ En M€
 | › Divers produits techniques | 1,0 | -41,5 | 1,4 | 39,5 | 0,0 | -- | 0,0 | - |
 | PRODUITS DE GESTION COURANTE | 0,1 | \++ | 0,0 | -- | 0,1 | \++ | 0,1 | 0,0 |
 | Résultat net | 0,0 | - | 0,0 | - | 0,0 | - | 0,0 | - |
+
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
-
-##### Schéma 1 – Décomposition des prestations vieillesse selon leur mode de financement
-
-<!-- tableau id=p313-t559 pages=313 unite="(en millions d’euros)" -->
-Schéma 1 – Décomposition des prestations vieillesse selon leur mode de financement
+<!-- tableau id=p313-t559 pages=313 -->
+- **Titre** : Schéma 1 – Décomposition des prestations vieillesse selon leur mode de financement
+- **Unité** : (en millions d’euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -12480,9 +12339,9 @@ Schéma 1 – Décomposition des prestations vieillesse selon leur mode de finan
 | financement par la CTA financement par les employeurs |  |  |
 | - "droits spécifiques futurs " (relatifs aux droits acquis après l'adossement) : financement par les employeurs |  | 28 |
 | Prestations légales retraite totales versées par la CNIEG |  | 4 123 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 314 -->
 <!-- entete-page: 314 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -12663,10 +12522,8 @@ Effectifs en moyenne annuelle et montants en millions d'euros Source : Direction
 | Résultat net | -155 |  | 0 |  | -110 |  | -62 |  |
 <!-- /tableau -->
 
-##### Tableau 2 - Ensemble des risques
-
 <!-- tableau id=p317-t343 pages=317 -->
-Tableau 2 - Ensemble des risques
+- **Titre** : Tableau 2 - Ensemble des risques
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12713,9 +12570,9 @@ Tableau 2 - Ensemble des risques
 | PRODUITS DE GESTION COURANTE | 14,8 | -30,2 | 10,9 | -26,3 | 4,8 | -- | 1,9 | -- |
 | PRODUITS EXCEPTIONNELS | 1,1 | -- | 138,2 | \++ | 111,3 | -19,5 | 1,3 | -- |
 | RESULTAT NET | -155 |  | -0,2 |  | -109,7 |  | -62,0 |  |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 318 -->
 <!-- entete-page: 318 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -12747,10 +12604,8 @@ Les charges du régime sont composées pour plus de 90% de rentes d’incapacit�
 <!-- p. 319 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 319 -->
 
-##### Tableau 3 – Branche maladie
-
 <!-- tableau id=p319-t114 pages=319 -->
-Tableau 3 – Branche maladie
+- **Titre** : Tableau 3 – Branche maladie
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12802,10 +12657,8 @@ Tableau 3 – Branche maladie
 
 SOLDE DE GESTION COURANTE -64,6 -64,0 -62,7 -61,3 Source : Direction de la sécurité sociale (SDEPF/6A)
 
-##### Tableau 4 – Branche AT-MP
-
 <!-- tableau id=p319-t514 pages=319 -->
-Tableau 4 – Branche AT-MP
+- **Titre** : Tableau 4 – Branche AT-MP
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12835,9 +12688,9 @@ Tableau 4 – Branche AT-MP
 | B - PRODUITS DE GESTION COURANTE | 1,4 | -41,3 | 0,5 | -- | 0,4 | -29,1 | 0,4 | -1,1 |
 | C- PRODUITS EXCEPTIONNELS | 0,2 | -43,7 | 0,4 | \++ | 0,9 | \++ | 0,3 | -- |
 | RESULTAT NET | -1,5 |  | -1,1 |  | -0,5 |  | -0,7 |  |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 320 -->
 <!-- entete-page: 320 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -12859,10 +12712,8 @@ Les produits de plus-values immobilières, quasiment nuls en 2011, se sont élev
 <!-- p. 321 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 321 -->
 
-##### Tableau 5 - Branche vieillesse
-
 <!-- tableau id=p321-t114 pages=321 -->
-Tableau 5 - Branche vieillesse
+- **Titre** : Tableau 5 - Branche vieillesse
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12908,9 +12759,9 @@ Tableau 5 - Branche vieillesse
 | PRODUITS DE GESTION COURANTE | 8,9 | -4,4 | 7,2 | -19,0 | 2,6 | -- | 0,1 | -- |
 | PRODUITS EXCEPTIONNELS | 0,2 | -- | 136,7 | \++ | 108,0 | -21,0 | 0,0 | -- |
 | RESULTAT NET | -88,9 |  | 33,2 |  | -14,8 |  | 0,0 |  |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### Graphique 1 – Evolution de la structure des produits de la branche vieillesse de la
 
@@ -12992,7 +12843,7 @@ Effectifs en fin d'année et montants en millions d'euros
 ##### ENIM – Ensemble des risques
 
 <!-- tableau id=p323-t340 pages=323 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13053,7 +12904,7 @@ Après avoir enregistré un déficit de 23 M€ en 2012, la branche vieillesse d
 ##### ENIM – Branche maladie
 
 <!-- tableau id=p325-t135 pages=325 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13098,7 +12949,7 @@ En millions d'euros
 ##### ENIM – Branche AT-MP
 
 <!-- tableau id=p325-t534 pages=325 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13140,7 +12991,7 @@ En 2013, les cotisations, impôts et produits affectés nets diminueraient encor
 ##### ENIM – Branche vieillesse
 
 <!-- tableau id=p327-t121 pages=327 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13285,7 +13136,7 @@ Effectifs au 1er juillet et montants en millions d'euros Source : Direction de l
 | RESULTAT NET | 22 | \++ | 33 | \++ | -36 | -- | -23 | \++ |
 | Solde, hors solde financier | 27 | \++ | 24 | - | -41 | -- | -28 | - |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 330 -->
@@ -13312,10 +13163,8 @@ La clé de répartition des cotisations entre les branches maladie et vieillesse
 <!-- p. 331 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 331 -->
 
-##### Tableau 3 : CRPCEN – branche maladie
-
 <!-- tableau id=p331-t166 pages=331 -->
-Tableau 3 : CRPCEN – branche maladie
+- **Titre** : Tableau 3 : CRPCEN – branche maladie
 
 |  | 2011 % | 2012 % | 2013 % | 2014 % |
 | --- | --- | --- | --- | --- |
@@ -13341,7 +13190,7 @@ Tableau 3 : CRPCEN – branche maladie
 | ›› RESULTAT NET 70 + |  | -7 - | -3 + | 11 + |
 | › Solde, hors solde financier | 70 + | -7 - | -4 + | 11 + |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 332 -->
@@ -13374,10 +13223,8 @@ de la CRPCEN est au contraire bénéficiaire des transferts de compensation. La 
 <!-- p. 333 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 333 -->
 
-##### Tableau 4 – CRPCEN – branche vieillesse
-
 <!-- tableau id=p333-t114 pages=333 -->
-Tableau 4 – CRPCEN – branche vieillesse
+- **Titre** : Tableau 4 – CRPCEN – branche vieillesse
 
 | En millions d'euros |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13397,7 +13244,7 @@ Tableau 4 – CRPCEN – branche vieillesse
 | ››› RESULTAT NET | -49 + | 40 - | -33 - | -34 - |
 | ›› Solde, hors solde financier | -43 + | 31 - | -38 - | -39 - |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 ##### Tableau 5 - Contribution des principaux facteurs à l'évolution des charges et produits
@@ -13429,7 +13276,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A)
 | PRODUITS FINANCIERS | -0,6 | 0,2 | -0,6 | 0,0 |
 | PRODUITS DE GESTION COURANTE | 0,1 | 0,1 | 0,1 | 0,0 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 334 -->
@@ -13470,9 +13317,9 @@ Tableau 1. Données générales de la CAVIMAC
 | dont prestations | 399,6 | 401,7 | 0,5 | 401,3 | -0,1 | 401,3 | 0,0 |
 | Poids des prestations dans l'ensemble des charges | 84,2% | 84,0% |  | 83,3% |  | 83,1% |  |
 | Résultat net | 4,3 | 1,4 |  | 0,2 |  | 0,1 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 335 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 335 -->
@@ -13522,13 +13369,11 @@ Tableau 2. Evolution des charges et produits nets de la CAVIMAC – Tous risques
 | Produits exceptionnels | 0,0 | -- | 0,0 | -- | 0,0 | 0,0 | 0,0 | 0,0 |
 | Résultat net | 4,3 |  | 1,4 |  | 0,2 |  | 0,1 |  |
 
-Source: Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
-##### Tableau 3. Contribution des facteurs à l’évolution des charges et des produits Tous risques
-
 <!-- tableau id=p335-t417 pages=335 -->
-Tableau 3. Contribution des facteurs à l’évolution des charges et des produits Tous risques
+- **Titre** : Tableau 3. Contribution des facteurs à l’évolution des charges et des produits Tous risques
 
 | En points | En points |
 | --- | --- |
@@ -13536,7 +13381,7 @@ Tableau 3. Contribution des facteurs à l’évolution des charges et des produi
 | › CHARGES NETTES Prestations sociales nettes Prestations légales nettes Prestations légales « maladie-maternité » nettes Prestations légales « maladie » Prestations légales «maternité » Prestations légales « vieillesse » nettes Prestations légales « invalidité » nettes Prestations extralégales Autres prestations Autres charges nettes | -3,9 1,5 0,5 0,1 -4,1 1,2 -0,1 0,1 -3,8 0,9 0,1 -0,1 -3,0 1,9 0,7 0,6 -3,0 1,9 0,7 0,6 0,0 0,0 0,0 0,0 -0,8 -1,0 -0,6 -0,7 0,0 0,0 0,0 0,0 -0,2 0,0 0,0 0,1 -0,1 0,3 -0,2 0,0 0,1 0,3 0,7 0,0 |
 | › PRODUITS NETS Cotisations sociales nettes CSG Produits techniques Transferts nets entre organismes Transferts d'équilibrage Versé par la CNAM Versé par la CNAV Prestations prises en charge par le FSV Contribution nette de la CNSA Autres contributions Autres produits nets | -2,3 0,8 0,2 0,1 0,3 1,2 0,5 0,3 0,1 0,2 0,2 0,3 -2,8 -0,5 -0,5 -0,5 -2,8 -0,5 -0,5 -0,5 -2,6 -0,4 -0,6 -0,5 -1,5 0,6 0,7 0,3 -1,2 -1,1 -1,3 -0,8 0,0 0,0 0,0 0,0 -0,2 0,0 0,1 0,0 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 |
 
-Source: Direction de la sécurité sociale (SD6/6A)
+- **Source** : Direction de la sécurité sociale (SD6/6A)
 <!-- /tableau -->
 
 <!-- p. 336 -->
@@ -13611,7 +13456,7 @@ Tableau 4. Evolution des charges et produits nets de la CAVIMAC – Maladie
 | Produits exceptionnels | 0,0 | -- | 0,0 | -- | 0,0 | - | 0,0 | - |
 | Résultat net | 4,9 |  | 0,2 |  | 0,1 |  | 0,0 |  |
 
-Source: Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 ##### Tableau 5. Evolution des charges et produits nets de la CAVIMAC – Vieillesse
@@ -13649,7 +13494,7 @@ Tableau 5. Evolution des charges et produits nets de la CAVIMAC – Vieillesse
 | Produits exceptionnels | 0,0 | -- | 0,0 | -- | 0,0 | 0,0 | 0,0 | 0,0 |
 | Résultat net | -0,6 |  | 1,2 |  | 0,1 |  | 0,1 |  |
 
-Source: Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 338 -->
@@ -13688,14 +13533,14 @@ Effectifs en moyenne annuelle et montants en millions d'euros
 | dont prestations | 427,9 | 3,2 | 440,6 | 3,0 | 452,3 | 2,7 | 467,3 | 3,3 |
 | Poids des prestations dans l'ensemble des charges | 69,4% |  | 73,9% |  | 74,2% |  | 74,9% |  |
 | Résultat net | -0,7 |  | -0,9 |  | -0,9 |  | -0,6 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et Banque de France.
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et Banque de France.
+<!-- /tableau -->
 
 ##### Banque de France – Tous risques
 
 <!-- tableau id=p339-t299 pages=339 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13718,14 +13563,14 @@ En millions d'euros
 | › Divers produits techniques (recours contre tiers,…) | 0,2 | -33,3 | 0,2 |  | 0,2 |  | 0,5 |  |
 | › Produits financiers nets | 86,2 | -6,1 | 98,1 | 13,8 | 83,0 | -15,4 | 69,0 | -16,9 |
 | Résultat net | -0,7 |  | -0,9 |  | -0,9 |  | -0,6 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et Banque de France.
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et Banque de France.
+<!-- /tableau -->
 
 ##### Banque de France – AT-MP
 
 <!-- tableau id=p339-t520 pages=339 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13743,9 +13588,9 @@ En millions d'euros
 | › Cotisations patronales non plafonnées | 3,1 | 1,6 | 3,1 | 0,8 | 3,1 | 0,0 | 3,1 | 0,0 |
 | › Divers produits techniques (recours contre tiers,…) | 0,2 | -33,3 | 0,2 | -17,5 | 0,2 | 0,0 | 0,5 | - |
 | › Résultat net | -0,7 |  | -0,9 |  | -0,9 |  | -0,6 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et Banque de France.
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et Banque de France.
+<!-- /tableau -->
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -13776,7 +13621,7 @@ Les charges de cette branche se sont élevés à 4,2 M€ en 2012 ; elles sont c
 ##### Banque de France – Vieillesse
 
 <!-- tableau id=p341-t120 pages=341 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13815,9 +13660,9 @@ En millions d'euros
 | Cotisations fictives d'employeur | 344,0 | 7,2 | 343,9 | 0,0 | 371,4 | 8,0 | 399,2 | 7,5 |
 | Produits financiers nets | 86,2 | -6,1 | 98,1 | 13,8 | 83,0 | -15,4 | 69,0 | -16,9 |
 | Résultat net | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et Banque de France. Note
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et Banque de France. Note
+<!-- /tableau -->
 
 : Les plus-values et les moins-values de cession ainsi que les moins-values latentes sont supportées par la Caisse de réserve. Elles font l’objet d’une écriture dans le compte de résultat (en produits ou charges compensées par une écriture symétrique, respectivement en charges ou en produits qui a pour contrepartie le crédit ou le débit du compte de capital). Ces écritures, neutres sur le résultat du régime ont été consolidées dans la présentation du compte (cf. fiche 16-01).
 
@@ -13826,7 +13671,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A) et Banque de France. Note
 ##### produits nets
 
 <!-- tableau id=p341-t558 pages=341 -->
-En points
+- **Titre** : En points
 
 |  | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -13840,9 +13685,9 @@ En points
 | › Cotisations salariales | 0,1 | -0,3 | 0,2 | 0,1 |
 | › Cotisations fictives d'employeur | 5,1 | 0,0 | 5,7 | 5,6 |
 | › Produits financiers | -1,2 | 2,5 | -3,1 | -2,8 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A).
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A).
+<!-- /tableau -->
 
 <!-- p. 342 -->
 
@@ -13861,9 +13706,9 @@ Effectifs au 1er juillet et montants en millions d'euros
 | --- | --- | --- | --- | --- |
 | dont prestations nettes Poids des prestations dans l'ensemble des charges | 1 044 9,0 60,7% 2,1 | 1 134 8,6 62,2% 2,5 | 1 242 9,6 64,4% 3,4 | 1 353 8,9 64,0% -0,6 |
 | Résultat net | -73,6 | -103,0 | 70,9 | -17,7 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 343 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 343 -->
@@ -13894,7 +13739,7 @@ L’impact sur les produits nets de la hausse des taux de cotisation en 2014 dev
 Graphique : Evolution du ratio cotisants/bénéficiaires sur la période 2010-2014
 
 <!-- tableau id=p344-t562 pages=344 -->
-des charges et des produits
+- **Titre** : des charges et des produits
 
 |  | 2011 | 2012 | 2013 | 2014 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13907,19 +13752,17 @@ des charges et des produits
 |  |  |  |  |  |  |  |  |  |  | 0,5 |
 |  |  |  |  |  |  |  |  |  |  | 0 |
 | Autres produits | 0,0 | 0,0 | -0,1 | 0,0 |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 [^1]: 1 Le niveau et le sens des transferts de compensation dépend notamment de l’évolution relative des ratios démographiques (bénéficiaires/ cotisants) des régimes (cf. fiche 5.3).
 
 <!-- p. 345 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 345 -->
 
-##### CNAVPL – régime de base
-
 <!-- tableau id=p345-t134 pages=345 -->
-CNAVPL – régime de base
+- **Titre** : CNAVPL – régime de base
 
 | CHARGES NETTES › CHARGES DE GESTION TECHNIQUE NETTES › Prestations sociales nettes Prestations légales « vieillesse » Prestations de base Droits propres Avantages principaux hors majorations Pension normale Retraite anticipée 60 ans et plus Pension de conjoint collaborateur Minimum vieillesse Majorations Droits dérivés Pensions de réversion sans condition de ressources Pensions de réversion avec conditions de ressources Minimum vieillesse Majorations Prestations extralégales Pertes sur créances irrécouvrables sur prestations Dotations nettes pour prestations sociales › Charges techniques Transferts entre organismes Compensation généralisée nette Participation au financement de la CNSA Autres transferts Autres charges techniques | 2011 M€ % › 1 719,0 6,8 › 1 677,6 6,8 › 1 044,0 9,0 1 043,7 9,1 1 043,7 9,1 933,4 9,9 931,8 9,9 929,4 9,9 0,3 -44,1 929,1 9,9 2,5 19,3 1,6 7,4 0,1 -10,0 110,3 2,4 52,5 -10,3 57,1 17,7 0,2 -7,1 0,5 14,4 0,2 6,1 0,0 -52,7 0,1 -17,6 › 616,1 0,5 609,3 0,3 609,3 0,3 0,1 1,5 0,0 6,7 37,7 | 2012 M€ % › 1 821,4 6,0 › 1 779,2 6,1 › 1 133,7 8,6 1 133,4 8,6 1 133,4 8,6 1 020,2 9,3 1 018,6 9,3 1 015,6 9,3 0,2 -5,8 1 015,4 9,3 3,0 20,6 1,5 -2,3 0,1 -5,6 113,3 2,7 50,5 -3,8 62,0 8,6 0,1 -3,7 0,6 21,3 0,2 -15,2 0,0 ++ 0,1 -21,2 › 641,9 4,2 634,5 4,1 634,5 4,1 0,1 1,7 0,1 7,3 9,4 | 2013 M€ % › 1 929,6 5,9 › 1 886,8 6,0 › 1 242,1 9,6 1 241,9 9,6 1 241,9 9,6 1 125,9 10,4 1 124,4 10,4 1 121,1 10,4 0,3 10,4 1 120,8 10,4 3,3 12,3 1,5 -2,4 0,1 -3,8 116,0 2,4 51,8 2,4 63,5 2,4 0,1 -1,9 0,6 2,4 0,2 2,0 0,0 --0,0 --644,7 0,4 636,8 0,4 636,8 0,4 0,1 1,8 0,1 0,0 7,7 5,2 | 2014 M€ % › 2 113,6 9,5 › 2 069,9 9,7 › 1 353,0 8,9 1 352,8 8,9 1 352,8 8,9 1 234,6 9,6 1 233,0 9,7 1 229,3 9,7 0,3 9,7 1 229,1 9,7 3,7 11,5 1,5 -2,3 0,1 0,3 118,2 1,9 52,8 1,9 64,7 1,9 0,1 -1,9 0,6 1,9 0,2 2,0 0,0 0,0 › 716,9 11,2 709,0 11,3 709,0 11,3 0,1 0,0 0,1 0,0 7,9 2,0 |
 | --- | --- | --- | --- | --- |
@@ -14033,10 +13876,8 @@ Au total, le différentiel de dynamique entre les cotisations et droits de plaid
 <!-- p. 349 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 349 -->
 
-##### Tableau 3 : CNBF – comptes nets du régime de base
-
 <!-- tableau id=p349-t114 pages=349 -->
-Tableau 3 : CNBF – comptes nets du régime de base
+- **Titre** : Tableau 3 : CNBF – comptes nets du régime de base
 
 | En millions d'euros | 2011 | % | 2012 | % | 2013 | % | 2014 | d'euros › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14080,9 +13921,9 @@ Tableau 3 : CNBF – comptes nets du régime de base
 | PRODUITS DE GESTION COURANTE | 6,6 | -0,5 | 6,8 | 2,9 | 6,9 | 1,6 | 7,0 | 1,8 |
 | PRODUITS EXCEPTIONNELS | 0,0 | -81,5 | 0,2 | \++ | 0,2 | 0,0 | 0,2 | 0,0 |
 | Résultat net | -23,0 |  | 16,7 |  | 30,4 |  | 26,0 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
+<!-- /tableau -->
 
 ##### Tableau 4 : financement du régime
 
@@ -14099,9 +13940,9 @@ En millions d'euros
 | Taux de couverture des droits de plaidoirie et contributions équivalentes |  |  |  |  |  |  |  |  |
 | sur les charges nettes | 23,4% |  | 26,3% |  | 31,1% |  | 32,0% |  |
 | sur les charges nettes non financières ou de gestion | 29,3% |  | 29,1% |  | 34,2% |  | 33,6% |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
+<!-- /tableau -->
 
 <!-- p. 350 -->
 
@@ -14126,9 +13967,9 @@ Effectifs en moyenne annuelle et montants en millions d'euros
 | dont prestations | 25,3 | -10,5 | 22,1 | -12,7 | 19,1 | -13,2 | 16,6 | -13,3 |
 | Poids des prestations dans l'ensemble des charges | 96,5% |  | 96,0% |  | 95,8% |  | 95,3% |  |
 | Résultat net | 0 |  | 0 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 351 -->
 <!-- entete-page: 96BLES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL 351 -->
@@ -14314,9 +14155,9 @@ En millions d'euros
 | III - DIVERS PRODUITS TECHNIQUES | 24,8 | -7,0 | 26,5 | 6,8 | 27,3 | 3,2 | 27,1 | -0,6 |
 | V - PRODUITS FINANCIERS | 0,2 | \++ | 0,0 | -- | 0,0 | -- | 0,0 | - |
 | Résultat net | 0,0 | -- | 0,0 | - | 0,0 | - | 0,0 | - |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ##### Tableau 2b : Contribution des principaux facteurs à l’évolution des charges
 
@@ -14344,10 +14185,8 @@ En points Source : Direction de la sécurité sociale (SDEPF/6A)
 
 ## 13.23. Les Autres régimes
 
-##### Le regroupement « AUTRES REGIMES »
-
 <!-- tableau id=p358-t152 pages=358 -->
-Le regroupement « AUTRES REGIMES »
+- **Titre** : Le regroupement « AUTRES REGIMES »
 
 | Les effectifs 2012 | Titulaires vieillesse, invalidité | Actifs cotisants vieillesse | Bénéficiaires maladie, AT |
 | --- | --- | --- | --- |
@@ -14367,9 +14206,9 @@ Le regroupement « AUTRES REGIMES »
 | Département de Paris | 6 |  |  |
 | Imprimerie Nationale | 2 |  |  |
 | Chemins de fer de l'Hérault | 1 |  |  |
-<!-- /tableau -->
 
-source : Direction de la Sécurité (SDEPF/6A)
+- **Source** : Direction de la Sécurité (SDEPF/6A)
+<!-- /tableau -->
 
 SEITA : Société d'exploitation industrielle des tabacs et allumettes
 
@@ -14380,7 +14219,7 @@ CCIP : Chambre de commerce et d'industrie de Paris
 ##### Autres régimes – Données générales
 
 <!-- tableau id=p358-t484 pages=358 -->
-Effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : Effectifs en moyenne annuelle et montants en millions d'euros
 
 |  | 2010 | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14406,7 +14245,7 @@ Effectifs en moyenne annuelle et montants en millions d'euros
 | Poids des prestations dans l'ensemble des charges | 94,1% | 98,5% |  | 87,6% |  | 99,0% |  | 99,0% |  |
 | Résultat net | -54 | 3 |  | -176 |  | 0 |  | 2 |  |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 Les régimes spéciaux Chambre de commerce et d'industrie de Paris et Chemins de fer secondaires sont intégrés au régime général en 2013.
@@ -14519,10 +14358,8 @@ Le rôle de l'association des régimes de retraite complémentaire (ARRCO) est d
 
 - s’agissant des taux de cotisations, le pourcentage d’appel des cotisations est maintenu à 125% pour les exercices 2011 à 2015 inclus (accord de 2011). En revanche, en ce qui concerne l’ARRCO, l’accord de 2013 porte les taux contractuels de cotisation à 6,1% pour la tranche 1 (partie du salaire inférieure au plafond de sécurité sociale) et 16,10% pour la tranche 2 (salaire compris entre 1 et 3 plafonds) dès le 1er janvier 2014. Pour l’AGIRC le taux contractuel est porté à 16,34%. Une seconde hausse interviendra au 1er janvier 2015, ces taux étant portés respectivement à 6,2%, 16,2% et 16,44%.
 
-##### Tableau 1. Données générales
-
 <!-- tableau id=p362-t592 pages=362 -->
-Tableau 1. Données générales
+- **Titre** : Tableau 1. Données générales
 
 |  | 2010 | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14537,9 +14374,9 @@ Tableau 1. Données générales
 | dont prestations | 43 480,8 | 45 204,9 | 4,0 | 46 921,5 | 3,8 | 48 625,4 | 3,6 | 49 947,9 | 2,7 |
 | Poids des prestations dans l'ensemble des charges | 89,0% | 89,4% |  | 89,7% |  | 90,5% |  | 90,5% |  |
 | Résultat net | 485 | -1 586 |  | -965 |  | -2 230 |  | -1 682 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et ARRCO.
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et ARRCO.
+<!-- /tableau -->
 
 <!-- p. 363 -->
 <!-- entete-page: REGIMES DE RETRAITE COMPLEMENTAIRE 363 -->
@@ -14618,16 +14455,16 @@ en millions d'euros
 | Solde financier | 403 | 1 451 | 1 112 | 1 484 |
 | Solde exceptionnel | 23 | 36 | 0 | 0 |
 | Résultat net | -1 586 | -965 | -2 230 | -1 682 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité
+- **Source** : Direction de la Sécurité
+<!-- /tableau -->
 
 sociale (SDEPF/6A) et ARRCO.
 
 Source : DSS (SDEPF/6A) et ARRCO. Tableau 4 – Les comptes de l’ARRCO
 
 <!-- tableau id=p365-t365 pages=365 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2010 | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14668,9 +14505,9 @@ En millions d'euros
 | Produits de gestion courante | 265 | 297 | 12,3 | 316 | 6,5 | 305 | -3,7 | 278 | -8,7 |
 | Produits exceptionnels | 343 | 279 | -18,6 | 107 | - | 0 | - | 0 | - |
 | RÉSULTAT NET | 485 | -1 586 |  | -965 |  | -2 230 |  | -1 682 |  |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A) et ARRCO.
+- **Source** : DSS (SDEPF/6A) et ARRCO.
+<!-- /tableau -->
 
 <!-- p. 366 -->
 
@@ -14708,9 +14545,9 @@ Effectifs et montants (en M€)
 | dont prestations | 22 449 | 23 025 | 2,6 | 23 803 | 3,4 | 23 302 | -2,1 | 24 816 | 6,5 |
 | Poids des prestations dans l'ensemble des charges | 94,6% | 95,2% |  | 95,2% |  | 95,7% |  | 95,9% |  |
 | Résultat net | -639 | -1 704 |  | -1 529 |  | -1 249 |  | -1 938 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC.
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC.
+<!-- /tableau -->
 
 <!-- p. 367 -->
 <!-- entete-page: REGIMES DE RETRAITE COMPLEMENTAIRE 367 -->
@@ -14796,9 +14633,9 @@ en points
 | › Solidarité AGIRC-ARRCO | 0,0 | 0,4 | 0,1 | 0,5 |
 | › Excédents de l'AGFF | - | 1,8 | 1,2 | 0,9 |
 | › Produits de gestion courante | 0,1 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité
+- **Source** : Direction de la Sécurité
+<!-- /tableau -->
 
 sociale (SDEPF/6A) et AGIRC.
 
@@ -14807,7 +14644,7 @@ Source : DSS (SDEPF/6A) et AGIRC.
 ##### Tableau 4 – Les comptes de l’AGIRC
 
 <!-- tableau id=p369-t392 pages=369 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2010 | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14845,9 +14682,9 @@ En millions d'euros
 | Produits de gestion courante | 243 | 275 | 13,3 | 283 | 2,9 | 281 | -0,7 | 275 | -2,1 |
 | Produits exceptionnels | 85 | 67 | -21,2 | 103 | - | 0 | - | 0 | - |
 | RÉSULTAT NET | -639 | -1 704 |  | -1 529 |  | -1 249 |  | -1 938 |  |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A) et AGIRC.
+- **Source** : DSS (SDEPF/6A) et AGIRC.
+<!-- /tableau -->
 
 <!-- p. 370 -->
 
@@ -14864,7 +14701,7 @@ L'IRCANTEC, régime de retraite complémentaire au régime général de la sécu
 ##### Tableau 1. Données générales de l’IRCANTEC
 
 <!-- tableau id=p370-t588 pages=370 -->
-Effectifs et montants en millions d'euros
+- **Titre** : Effectifs et montants en millions d'euros
 
 |  | 2010 | 2011 | % | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14879,9 +14716,9 @@ Effectifs et montants en millions d'euros
 | dont prestations | 2 040,2 | 2 180,8 | 6,9 | 2 310,3 | 5,9 | 2 452,9 | 6,2 | 2 606,1 | 6,2 |
 | Poids des prestations dans l'ensemble des charges | 86,0% | 87,3% | 1,5 | 85,8% | -1,7 | 91,9% | 7,1 | 92,8% | 1,0 |
 | Résultat net (en M€) | 296 | 213 |  | 379 |  | 307 |  | 283 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 371 -->
 <!-- entete-page: REGIMES DE RETRAITE COMPLEMENTAIRE 371 -->
@@ -14971,13 +14808,11 @@ Tableau 2.  Evolution des charges et produits nets de l’IRCANTEC
 | Résultat net, hors solde financier | 205,4 |  | 227,9 |  | 291,0 |  | 267,1 |  |
 | Source: DSS/SD |  |  |  |  |  |  |  | EPF/6A |
 
-* Les transferts entre organismes regroupent les prises en charge des cotisations des chômeurs par l'UNEDIC et la compensation financière versée par l'ARRCO et l'AGIRC suite au changement de statut de l'employeur La Poste, qui entraîne l'affiliation des nouveaux salariés de la Poste aux régimes ARRCO et AGIRC (les salariés embauchés avant ce changement de statut restant affiliés à l'IRCANTEC).
+- **Note** : * Les transferts entre organismes regroupent les prises en charge des cotisations des chômeurs par l'UNEDIC et la compensation financière versée par l'ARRCO et l'AGIRC suite au changement de statut de l'employeur La Poste, qui entraîne l'affiliation des nouveaux salariés de la Poste aux régimes ARRCO et AGIRC (les salariés embauchés avant ce changement de statut restant affiliés à l'IRCANTEC).
 <!-- /tableau -->
 
-##### Tableau 3. Evolution des taux de cotisations théoriques sur la période 2010-2017
-
 <!-- tableau id=p373-t551 pages=373 -->
-Tableau 3. Evolution des taux de cotisations théoriques sur la période 2010-2017
+- **Titre** : Tableau 3. Evolution des taux de cotisations théoriques sur la période 2010-2017
 
 |  | tranche A Agent | tranche A Employeur | tranche B Agent | tranche B Employeur |
 | --- | --- | --- | --- | --- |
@@ -14989,9 +14824,9 @@ Tableau 3. Evolution des taux de cotisations théoriques sur la période 2010-20
 | › 2015 | 2,112 % | 3,168 % | 5,26 % | 9,74 % |
 | 2016 | 2,176 % | 3,264 % | 5,40 % | 9,88 % |
 | 2017 | 2,24 % | 3,36 % | 5,56 % | 10,04 % |
-<!-- /tableau -->
 
-Source : IRCANTEC
+- **Source** : IRCANTEC
+<!-- /tableau -->
 
 <!-- p. 374 -->
 
@@ -15018,7 +14853,7 @@ En 1928 (loi du 30 mars 1928), les pouvoirs publics instituaient le fonds de pr�
 ##### CRPNAC – Données générales
 
 <!-- tableau id=p374-t618 pages=374 -->
-Effectifs au 1er juillet et montants en millions d'euros
+- **Titre** : Effectifs au 1er juillet et montants en millions d'euros
 
 |  | 2011 | 2012 | % | 2013 | % | 2014 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15033,9 +14868,9 @@ Effectifs au 1er juillet et montants en millions d'euros
 | dont prestations | 501,3 | 521,4 | 4,0 | 542,6 | 4,1 | 565,5 | 4,2 |
 | Poids des prestations dans l'ensemble des charges | 87,0% | 96,0% | 10,4 | 95,4% | -0,6 | 96,8% | 1,5 |
 | Résultat net | -18 | 103 | \++ | 0 | -- | -7 | - |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 375 -->
 <!-- entete-page: REGIMES DE RETRAITE COMPLEMENTAIRE 375 -->
@@ -15097,10 +14932,8 @@ Le régime invalidité-décès des commerçants, créé en 1975, ne bénéficie 
 <!-- p. 377 -->
 <!-- entete-page: REGIMES DE RETRAITE COMPLEMENTAIRE 377 -->
 
-##### RSI-RCI ● régime complémentaire des indépendants
-
 <!-- tableau id=p377-t114 pages=377 -->
-RSI-RCI ● régime complémentaire des indépendants
+- **Titre** : RSI-RCI ● régime complémentaire des indépendants
 
 | Effectifs en moyenne annuelle et montants en millions d'euros |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -15113,13 +14946,11 @@ RSI-RCI ● régime complémentaire des indépendants
 | › dont prestations Poids des prestations dans l'ensemble des charges | 1 487,2 69,3% | 1 549,4 4,2 76,0% | 1 655,6 6,9 76,4% | 1 747,7 5,6 77,2% |
 | › Résultat net | 408 | 775 | 748 | 655 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
-##### RSI-RID ● régimes invalidité-décès des commerçants (AVIC) et des artisans (AVA)
-
 <!-- tableau id=p377-t275 pages=377 -->
-RSI-RID ● régimes invalidité-décès des commerçants (AVIC) et des artisans (AVA)
+- **Titre** : RSI-RID ● régimes invalidité-décès des commerçants (AVIC) et des artisans (AVA)
 
 | Effectifs en moyenne annuelle et montants en millions d'euros |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -15130,7 +14961,7 @@ RSI-RID ● régimes invalidité-décès des commerçants (AVIC) et des artisans
 | dont prestations Poids des prestations dans l'ensemble des charges | 78,6 62,4% | 86,0 9,4 71,2% | 92,2 7, 73,6% | 2 99,4 7,9 74,7% |
 | Résultat net | 39 | 50 | 23 | 17 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- tableau id=p377-t395 pages=377 -->
@@ -15143,15 +14974,13 @@ Source : Direction de la Sécurité sociale (SDEPF/6A)
 | dont prestations Poids des prestations dans l'ensemble des charges | 150,0 76,3% | 151,4 0,9 54,1% |  | 149,1 -1,5 80,0% | 160,0 7,3 80,8% |
 | Résultat net | 44 | -14 |  | 44 | 36 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 ##### RSI- RCEBTP ● régime complémentaire des entrepreneurs
 
-##### du bâtiment et des travaux publics
-
 <!-- tableau id=p377-t563 pages=377 -->
-du bâtiment et des travaux publics
+- **Titre** : du bâtiment et des travaux publics
 
 | Effectifs en moyenne annuelle et montants en millions d'euros |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -15164,7 +14993,7 @@ du bâtiment et des travaux publics
 | dont prestations Poids des prestations dans l'ensemble des charges | 33,9 95,9% | 32,6 -3,8 96,0% | 31,3 -3,9 95,7% | 29,8 -4,9 95,4% |
 | Résultat net | 0 | 0 | 0 | 0 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 378 -->
@@ -15177,10 +15006,8 @@ Les régimes complémentaires des artisans et des commerçants ont fusionné en 
 <!-- p. 379 -->
 <!-- entete-page: REGIMES DE RETRAITE COMPLEMENTAIRE 379 -->
 
-##### RCI ● Régime complémentaire des indépendants*
-
 <!-- tableau id=p379-t114 pages=379 -->
-RCI ● Régime complémentaire des indépendants*
+- **Titre** : RCI ● Régime complémentaire des indépendants*
 
 |  | 2011 M€ % | 2011 M€ % | 2012 M€ % | 2012 M€ % | 2013 M€ % | 2013 M€ % | 2014 M€ % | 2014 M€ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15192,7 +15019,7 @@ RCI ● Régime complémentaire des indépendants*
 | Solde financier | -10,3 |  | 198,2 |  | 159,1 |  | 143,8 |  |
 | Résultat hors solde financier | 418,6 |  | 576,3 |  | 588,9 |  | 511,4 |  |
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
 
 *(Comptes RCO AVA et AVIC agrégés pour 2011 et 2012, compte du RCI pour 2013 et 2014)
 <!-- /tableau -->
@@ -15218,7 +15045,7 @@ Source: DSS / SDEPF / 6A
 | › Produits de gestion courante | 0,2 | 0,1 | 0,1 | 0,1 |
 | › Produits exceptionnels | 0,0 | -1,8 | -0,3 | 0,0 |
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
 <!-- /tableau -->
 
 <!-- p. 380 -->
@@ -15232,25 +15059,21 @@ Les régimes invalidité-décès sont structurellement excédentaires, leurs cot
 
 Les dépenses de ce régime, qui est fermé depuis le 1er janvier 1998, sont en diminution tendancielle sur la période, d’environ -4% par an. Les ressources sont presque exclusivement composées de la CSSS, qui l’équilibre parfaitement depuis 2010.
 
-##### RSI-AVIC ● RCEBTP
-
 <!-- tableau id=p380-t555 pages=380 -->
-RSI-AVIC ● RCEBTP
+- **Titre** : RSI-AVIC ● RCEBTP
 
 | CHARGES NETTES › CHARGES DE GESTION TECHNIQUE NETTES Prestations sociales nettes Prestations légales « vieillesse » Prestations complémentaires des non salariés Droits propres Droits dérivés CHARGES DE GESTION COURANTE CHARGES EXCEPTIONNELLES › PRODUITS NETS › PRODUITS DE GESTION TECHNIQUE NETS Cotisations, impôts et produits affectés nets Cotisations sociales C.S.S.S. Produits financiers PRODUITS DE GESTION COURANTE PRODUITS EXCEPTIONNELS | 2011 M€ % › 35,3 -4,6 › 33,9 -4,6 33,9 -4,5 33,9 -4,5 33,9 -4,5 21,0 -5,2 12,9 -3,5 1,3 -3,3 0,1 -36,2 › 35,3 -4,6 › 35,2 -4,4 32,2 -12,5 0,0 32,2 -12,5 2,1 ++ 0,1 -4,5 0,1 -- | 2012 M€ % › 33,9 -3,8 › 32,6 -3,8 32,6 -3,8 32,6 -3,8 32,6 -3,8 20,0 -4,7 12,6 -2,3 1,3 0,8 0,0 --33,9 -3,8 › 33,9 -3,7 33,8 5,1 0,0 --33,8 5,1 0,1 --0,0 -28,5 0,0 -- | 2013 M€ % › 32,7 -3,7 › 31,3 -3,9 31,3 -3,9 31,3 -3,9 31,3 -3,9 19,2 -3,9 12,1 -3,9 1,4 2,7 0,0 0,0 › 32,7 -3,7 › 32,7 -3,6 32,7 -3,4 0,0 32,7 -3,4 0,0 --0,0 0,0 0,0 -- | 2014 M€ % › 31,2 -4,5 › 29,8 -4,9 29,8 -4,9 29,8 -4,9 29,8 -4,9 18,3 -4,9 11,5 -4,9 1,4 3,0 0,0 0,0 › 31,2 -4,5 › 31,2 -4,5 31,2 -4,5 0,0 31,2 -4,5 0,0 0,0 0,0 0,0 |
 | --- | --- | --- | --- | --- |
 | Résultat net | 0,0 | 0,0 | 0,0 | 0,0 |
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
 <!-- /tableau -->
 
 <!-- p. 381 -->
 <!-- entete-page: REGIMES DE RETRAITE COMPLEMENTAIRE 381 -->
 
-##### RSI-AVIC ● Régime invalidité-décès
-
 <!-- tableau id=p381-t114 pages=381 -->
-RSI-AVIC ● Régime invalidité-décès
+- **Titre** : RSI-AVIC ● Régime invalidité-décès
 
 |  | 2011 M€ % | 2011 M€ % | 2012 M€ % | 2012 M€ % | 2013 M€ % | 2013 M€ % | 2014 M€ % | 2014 M€ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15291,13 +15114,11 @@ RSI-AVIC ● Régime invalidité-décès
 | Solde financier | -1,0 |  | 4,6 |  | 4,1 |  | 4,2 |  |
 | Résultat hors solde financier | 39,6 |  | 45,2 |  | 19,1 |  | 12,3 |  |
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
 <!-- /tableau -->
 
-##### Contribution des facteurs à l’augmentation des charges et des produits du RSI-AVIC ● RID
-
 <!-- tableau id=p381-t553 pages=381 -->
-Contribution des facteurs à l’augmentation des charges et des produits du RSI-AVIC ● RID
+- **Titre** : Contribution des facteurs à l’augmentation des charges et des produits du RSI-AVIC ● RID
 
 |  | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -15317,16 +15138,14 @@ Contribution des facteurs à l’augmentation des charges et des produits du RSI
 | PRODUITS DE GESTION COURANTE | 0,0 | 0,0 | 0,0 | 0,0 |
 | PRODUITS EXCEPTIONNELS | -0,2 | -0,2 | -0,1 | 0,0 |
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
 <!-- /tableau -->
 
 <!-- p. 382 -->
 <!-- entete-page: 382 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
 
-##### RSI-AVA ● Régime invalidité-décès
-
 <!-- tableau id=p382-t114 pages=382 -->
-RSI-AVA ● Régime invalidité-décès
+- **Titre** : RSI-AVA ● Régime invalidité-décès
 
 |  | 2011 M€ % | 2011 M€ % | 2012 M€ % | 2012 M€ % | 2013 M€ % | 2013 M€ % | 2014 M€ % | 2014 M€ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15365,13 +15184,11 @@ RSI-AVA ● Régime invalidité-décès
 | Solde financier | -0,9 |  | 7,9 |  | 3,7 |  | 3,8 |  |
 | Résultat hors solde financier | 45,1 |  | -21,7 |  | 40,6 |  | 32,2 |  |
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
 <!-- /tableau -->
 
-##### Contribution des facteurs à l’augmentation des charges et des produits du RSI-AVA ● RID
-
 <!-- tableau id=p382-t544 pages=382 -->
-Contribution des facteurs à l’augmentation des charges et des produits du RSI-AVA ● RID
+- **Titre** : Contribution des facteurs à l’augmentation des charges et des produits du RSI-AVA ● RID
 
 |  | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -15391,7 +15208,7 @@ Contribution des facteurs à l’augmentation des charges et des produits du RSI
 | PRODUITS DE GESTION COURANTE | 0,0 | 0,0 | 0,0 | 0,0 |
 | PRODUITS EXCEPTIONNELS | -0,2 | -0,1 | -0,1 | 0,0 |
 
-Source: DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
 <!-- /tableau -->
 
 <!-- p. 384 -->
@@ -15410,10 +15227,8 @@ Trois types de régimes viennent compléter la pension de retraite de base servi
 
 ##### Données générales des régimes complémentaires des professions libérales
 
-##### CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
-
 <!-- tableau id=p384-t380 pages=384 -->
-CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
+- **Titre** : CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 
 | Effectifs en moyenne annuelle et montants en millions d'euros CNAVPL (RC) - Données générales |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -15426,13 +15241,11 @@ CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 | dont prestations Poids des prestations dans l'ensemble des charges | 2 073,1 77,8% | 2 220,8 7,1 63,9% | 2 379,8 7,2 72,6% | 2 555,4 7,4 82,3% | 2 724,3 6,6 83,0% |
 | Résultat net | 1 358 | 238 | 1 609 | 688 | 597 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
-##### CNAVPL ● Régimes d’assurance invalidité-décès
-
 <!-- tableau id=p384-t521 pages=384 -->
-CNAVPL ● Régimes d’assurance invalidité-décès
+- **Titre** : CNAVPL ● Régimes d’assurance invalidité-décès
 
 | Effectifs en moyenne annuelle et montants en millions d'euros | Effectifs en moyenne annuelle et montants en millions d'euros | Effectifs en moyenne annuelle et montants en millions d'euros | Effectifs en moyenne annuelle et montants en millions d'euros | Effectifs en moyenne annuelle et montants en millions d'euros | Effectifs en moyenne annuelle et montants en millions d'euros |
 | --- | --- | --- | --- | --- | --- |
@@ -15443,13 +15256,11 @@ CNAVPL ● Régimes d’assurance invalidité-décès
 | dont prestations Poids des prestations dans l'ensemble des charges | 229,8 72,4% | 233,5 1,6 68,7% | 238,8 2,3 74,4% | 243,2 1,8 83,6% | 246,8 1,5 83,6% |
 | Résultat net | 109 | 25 | 139 | 72 | 75 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
-##### CNAVPL ● Régimes d’avantages sociaux vieillesse
-
 <!-- tableau id=p384-t648 pages=384 -->
-CNAVPL ● Régimes d’avantages sociaux vieillesse
+- **Titre** : CNAVPL ● Régimes d’avantages sociaux vieillesse
 
 | Effectifs en moyenne annuelle et montants en millions d'euros CNAVPL (ASV) - Données générales |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -15462,16 +15273,14 @@ CNAVPL ● Régimes d’avantages sociaux vieillesse
 | dont prestations Poids des prestations dans l'ensemble des charges | 745,4 90,7% | 802,3 7,6 90,7% | 852,6 6,3 95,8% | 882,7 3,5 98,2% | 913,9 3,5 98,2% |
 | Résultat net | 33 | -34 | 13 | 42 | 107 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 385 -->
 <!-- entete-page: REGIMES DE RETRAITE COMPLEMENTAIRE 385 -->
 
-##### CNAVPL ● Régimes d’assurance invalidité-décès
-
 <!-- tableau id=p385-t114 pages=385 -->
-CNAVPL ● Régimes d’assurance invalidité-décès
+- **Titre** : CNAVPL ● Régimes d’assurance invalidité-décès
 
 | CHARGES NETTES › CHARGES DE GESTION TECHNIQUE NETTES Prestations sociales nettes Prestations légales « invalidité » Avantage principal Majorations Prestations légales « décès » Prestations extralégales | 2011 › M€ % › 334,2 8,4 › 295,6 16,4 236,3 2,4 212,9 1,4 62,7 1,2 14,5 -0,3 20,1 4,5 0,5 -2,1 | 2012 › M€ % › 310,1 -7,2 › 268,7 -9,1 240,4 1,7 219,5 3,1 66,2 5,6 15,4 6,5 18,8 -6,7 0,4 -8,5 | 2013 › M€ % › 278,6 -10,2 › 264,0 -1,8 242,5 0,9 223,1 1,6 66,4 0,3 15,4 0,3 19,6 4,5 0,5 2,0 | 2014 › M€ % › 283,0 1,6 › 268,1 1,6 246,1 1,5 225,8 1,2 66,2 -0,2 15,4 -0,2 20,5 4,5 0,5 2,0 |
 | --- | --- | --- | --- | --- |
@@ -15485,7 +15294,7 @@ CNAVPL ● Régimes d’assurance invalidité-décès
 | Solde financier | -33,6 | 51,4 | 23,4 | 24,9 |
 | Résultat hors solde financier | 58,3 | 88,0 | 48,2 | 49,9 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 ##### Contribution des facteurs à l’augmentation des charges et des produits
@@ -15509,9 +15318,9 @@ en points
 | › Produits techniques | 0,4 | -0,1 | 0,0 |
 | › Produits financiers et exceptionnels | 28,3 | -24,4 | 0,4 |
 | › Produits de gestion courante | -0,2 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 386 -->
 <!-- entete-page: 386 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -15531,10 +15340,8 @@ En prévision, on retient un solde financier égal au rendement des produits fin
 <!-- p. 387 -->
 <!-- entete-page: REGIMES DE RETRAITE COMPLEMENTAIRE 387 -->
 
-##### CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
-
 <!-- tableau id=p387-t114 pages=387 -->
-CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
+- **Titre** : CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 
 |  | 2011 › M€ % | 2011 › M€ % | 2012 › M€ % | 2012 › M€ % | 2013 › M€ % | 2013 › M€ % | 2014 › M€ % | 2014 › M€ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15581,9 +15388,9 @@ en points
 | › Divers produits techniques | 0,6 | 0,0 | 0,0 |
 | › Produits financiers et exceptionnels | 27,1 | -21,8 | 0,4 |
 | › Produits de gestion courante | 0,2 | -2,5 | 0,0 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 388 -->
 <!-- entete-page: 388 COMMISSION DES COMPTES DE LA SECURITE SOCIALE - SEPTEMBRE 2013 -->
@@ -15609,10 +15416,8 @@ Les caisses en charge des régimes de retraite des professions de santé gèrent
 
 - la valeur de service du point peut être différenciée suivant l’année d’acquisition et l’année de liquidation des points. L’ensemble des régimes ont en outre été réformés entre 2007 et 2011 afin d’assurer leur pérennité financière.
 
-##### CNAVPL ● régimes avantages sociaux vieillesse
-
 <!-- tableau id=p389-t324 pages=389 -->
-CNAVPL ● régimes avantages sociaux vieillesse
+- **Titre** : CNAVPL ● régimes avantages sociaux vieillesse
 
 | CHARGES NETTES › CHARGES DE GESTION TECHNIQUE NETTES Prestations sociales nettes Prestations légales « vieillesse » Prestations complémentaires des non salariés ASV - droits propres ASV - droits dérivés Prestations extralégales Pertes sur créances irrécouvrables sur prestations Dotations nettes pour prestations sociales Charges techniques Transferts de compensations internes Autres charges techniques Dotations aux provisions pour charges techniques Charges financières Dotations sur provisions Autres charges financières CHARGES DE GESTION COURANTE CHARGES EXCEPTIONNELLES Sur autres opérations › PRODUITS NETS › PRODUITS DE GESTION TECHNIQUE NETS Cotisations, impôts et produits affectés nets Cotisations sociales nettes Cotisations sociales non-salariés Majorations et pénalités Provisions nettes et pertes sur créances irrécouvrables Cotisations prises en charge par la Sécu. Produits techniques Transferts de compensations internes Divers produits techniques Reprises sur provisions pour charges techniques Produits financiers Reprises sur provisions et transferts de charges Autres produits financiers PRODUITS DE GESTION COURANTE PRODUITS EXCEPTIONNELS Sur autres opérations | 2011 M€ % › 881,7 7,5 › 821,9 9,9 802,3 7,6 801,6 7,6 801,6 7,6 701,2 8,1 100,4 3,8 0,7 ++ 0,0 ++ 0,0 ++ 0,3 7,2 0,3 7,2 19,3 ++ 17,1 ++ 2,1 ++ 13,7 8,5 46,1 -22,9 46,1 -22,9 › 847,9 -0,6 › 797,3 1,7 784,6 4,0 342,8 1,8 344,0 1,9 0,2 37,6 -1,5 19,6 441,8 5,7 0,1 6,3 0,1 6,3 12,6 --0,6 --12,0 -25,3 1,8 4,7 48,8 -27,1 48,6 -27,2 | 2012 M€ % › 887,9 0,7 › 853,7 3,9 852,6 6,3 852,4 6,3 852,4 6,3 746,2 6,4 106,1 5,7 0,2 --0,0 -2,2 0,0 --0,3 -13,9 0,3 -13,9 0,8 --0,2 --0,6 --14,4 4,7 19,8 --19,8 --900,8 6,2 › 876,8 10,0 836,2 6,6 369,2 7,7 370,3 7,6 0,4 ++ -1,5 -3,5 467,0 5,7 0,2 ++ 0,2 ++ 40,4 ++ 23,3 ++ 17,1 42,1 1,8 3,6 22,1 --21,9 -- | 2013 M€ % › 897,7 1,1 › 883,0 3,4 882,7 3,5 882,5 3,5 882,5 3,5 774,6 3,8 107,9 1,7 0,2 2,0 0,0 --0,0 --0,3 2,0 0,3 2,0 0,0 --0,0 --0,0 --14,7 2,0 0,0 --0,0 --940,1 4,4 › 940,1 7,2 923,1 10,4 413,3 11,9 414,5 11,9 0,4 11,9 -1,6 12,6 509,8 9,2 0,0 --0,0 --17,1 --0,0 --17,1 0,1 0,0 --0,0 --0,0 -- | 2014 M€ % › 929,2 3,5 › 914,2 3,5 913,9 3,5 913,7 3,5 913,7 3,5 803,9 3,8 109,8 1,7 0,2 2,0 0,0 0,0 0,3 2,0 0,3 2,0 0,0 0,0 0,0 14,9 2,0 0,0 0,0 › 1036,4 10,2 › 1036,4 10,2 1019,3 10,4 462,8 12,0 464,0 11,9 0,5 11,9 -1,6 0,0 556,5 9,2 0,0 0,0 17,1 0,0 0,0 17,1 0,0 0,0 0,0 0,0 |
 | --- | --- | --- | --- | --- |
@@ -15620,7 +15425,7 @@ CNAVPL ● régimes avantages sociaux vieillesse
 | Solde financier | -4,2 | 41,7 | 17,1 | 17,1 |
 | Résultat hors solde financier | -29,7 | -28,8 | 25,4 | 90,1 |
 
-Source : Direction de la Sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 390 -->
@@ -15656,10 +15461,8 @@ Effectifs en moyenne annuelle et montants en millions d'euros Source : Direction
 | Résultat net | 1,7 |  | 2,8 |  | 1,6 |  | 3,3 |  |
 <!-- /tableau -->
 
-##### CNBF – régime de prévoyance
-
 <!-- tableau id=p391-t241 pages=391 -->
-CNBF – régime de prévoyance
+- **Titre** : CNBF – régime de prévoyance
 
 | En millions d'euros | 2011 | % | 2012 | % | 2013 | % | 2014 | d'euros › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15687,14 +15490,14 @@ CNBF – régime de prévoyance
 | Produits financiers | 1,8 | -72,3 | 1,5 | -16,0 | 2,8 | - | 2,9 | 1,8 |
 | PRODUITS EXCEPTIONNELS | 0,0 | -61,6 | 0,1 | - | 0,0 | - | 0,0 | 0,0 |
 | Résultat net | 1,7 |  | 2,8 |  | 1,6 |  | 3,3 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
+<!-- /tableau -->
 
 ##### Décomposition du solde du régime de prévoyance
 
 <!-- tableau id=p391-t528 pages=391 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -15702,7 +15505,7 @@ En millions d'euros
 | Solde technique* | 0,3 | 1,6 | 0,6 | 0,4 |
 | Résultat net du régime de prévoyance | 1,7 | 2,8 | 1,6 | 3,3 |
 
-* Le solde technique correspond à la différence entre d’une part les cotisations nettes et les produits affectés et d’autre part les prestations légales, les charges de gestion courante et les charges exceptionnelles.
+- **Note** : * Le solde technique correspond à la différence entre d’une part les cotisations nettes et les produits affectés et d’autre part les prestations légales, les charges de gestion courante et les charges exceptionnelles.
 <!-- /tableau -->
 
 <!-- p. 392 -->
@@ -15739,14 +15542,12 @@ En 2013, le régime bénéficierait d’une nouvelle reprise des provisions pour
 | dont prestations | 180,4 | 38,1 | 159,5 | -11,6 | 171,8 | 7,7 | 184,5 | 7,4 |
 | Poids des prestations dans l'ensemble des charges | 65,6% |  | 85,0% |  | 77,7% |  | 90,4% |  |
 | Résultat net | -29,1 |  | 52,3 |  | 57,4 |  | 23,6 |  |
+
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
 <!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
-
-##### CNBF – régime complémentaire de retraites
-
 <!-- tableau id=p393-t242 pages=393 -->
-CNBF – régime complémentaire de retraites
+- **Titre** : CNBF – régime complémentaire de retraites
 
 | En millions d'euros | 2011 | % | 2012 | % | 2013 | % | 2014 | 'euros › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15791,14 +15592,12 @@ CNBF – régime complémentaire de retraites
 | PRODUITS DE GESTION COURANTE | 9,3 | 22,5 | 7,5 | -19,8 | 7,6 | 1,6 | 7,7 | 1,8 |
 | PRODUITS EXCEPTIONNELS | 0,0 | -63,1 | 0,2 | - | 0,2 | 0,0 | 0,2 | 0,0 |
 | Résultat net | -29,1 |  | 52,3 |  | 57,4 |  | 23,6 |  |
+
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
 <!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et CNBF
-
-##### Les principaux soldes du régime complémentaire de la CNBF
-
 <!-- tableau id=p393-t616 pages=393 -->
-Les principaux soldes du régime complémentaire de la CNBF
+- **Titre** : Les principaux soldes du régime complémentaire de la CNBF
 
 |  | 2011 | 2012 | 2013 | En millions d'euros 2014 |
 | --- | --- | --- | --- | --- |
@@ -15808,7 +15607,7 @@ Les principaux soldes du régime complémentaire de la CNBF
 | Eléments exceptionnels | -0,5 | 0,2 | 0,2 | 0,2 |
 | Résultat net | -29,1 | 52,3 | 57,4 | 23,6 |
 
-* Le solde technique correspond aux cotisations nettes diminuées des prestations nettes, des provisions pour autres charges techniques nettes des reprises et de divers autres produits techniques
+- **Note** : * Le solde technique correspond aux cotisations nettes diminuées des prestations nettes, des provisions pour autres charges techniques nettes des reprises et de divers autres produits techniques
 <!-- /tableau -->
 
 <!-- p. 394 -->
@@ -15957,9 +15756,9 @@ En M€
 | V - PRODUITS FINANCIERS | 419 | 13,5 | 1 017 | \++ | 518 | -49,1 | 432 | -16,5 |
 | Résultat net | 0 | - | 0 | - | 0 | - | 0 | - |
 | Résultat financier | -149,6 |  | 698,7 |  | 465,6 |  | 432,4 |  |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 <!-- p. 399 -->
 
@@ -16012,10 +15811,8 @@ Pour le régime des mines, les progrès apparaissent encore trop limités en 201
 
 Outre le régime général, qui couvre l’ensemble des salariés du secteur privé et, selon les risques, d’autres populations, le présent rapport décrit 39 régimes de base, dont 16 « petits régimes », présentés au sein d’une fiche unique (cf. fiche 13.22). Cette multiplicité des régimes reflète l’histoire de la sécurité sociale française. Le panorama est ainsi très différent selon les risques couverts. La branche famille est la plus intégrée : la CNAF couvre l’ensemble des prestations légales servies aux assurés (même si certains régimes bénéficient d’une délégation de gestion des prestations familiales, les dépenses sont intégrées dans le compte de la CNAF). Il subsiste, jusqu’en 2014 où elle sera intégrée à la CNAF, une branche famille pour les régimes agricoles qui sert des prestations d’action sociale. Il existe, en plus du régime général, 14 régimes servant des prestations maladie (parmi lesquels les deux régimes parlementaires du Sénat et de l’Assemblée nationale, qui ne sont pas présentés dans ce rapport). La branche vieillesse est la plus éclatée : 31 régimes subsistent, dont certains, en extinction, ne comptent que quelques milliers, voire moins d’une dizaine de bénéficiaires. Certains régimes gèrent plusieurs branches à la fois, d’autres ne couvrent qu’un seul risque ; une même population peut ainsi relever de plusieurs régimes. Enfin, certaines populations ne relèvent pas d’un régime de sécurité sociale pour certains risques (AT-MP ou indemnités journalières en maladie). Le plus souvent, elles bénéficient alors d’une couverture directe de l’employeur. Le tableau 1 est consacré au seul régime général, caractérisé par sa taille, la diversité de la population qu’il couvre, et son organisation en caisses autonomes, gestionnaires des branches. La branche famille, du fait de son caractère universel n’y figure pas.
 
-##### Tableau 1 – Population couverte par le régime général
-
 <!-- tableau id=p402-t460 pages=402 -->
-Tableau 1 – Population couverte par le régime général
+- **Titre** : Tableau 1 – Population couverte par le régime général
 
 | Population couverte | CNAM-maladie | CNAM AT-MP | CNAV |
 | --- | --- | --- | --- |
@@ -16039,9 +15836,9 @@ Tableau 1 – Population couverte par le régime général
 | › Agents des chemins de fer secondaires, de l'Hérault, d'Ethiopie et d'Outre mer | ● |  |  |
 | › Retraités bénéficiant d'anciens statuts Personnel du conseil général, de la mairie et de l'assistance publique de Paris spécifiques | ● |  |  |
 | › Personnel de l'imprimerie nationale | ● |  |  |
-<!-- /tableau -->
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 *art. 26 du livre VII du code de la sécurité sociale
 
@@ -16052,10 +15849,8 @@ Les risques couverts correspondent dans les tableaux à une case grise notée du
 <!-- p. 403 -->
 <!-- entete-page: 98BAPPROCHE INSTITUTIONNELLE 403 -->
 
-##### Tableau 2 - Régimes autres que le régime général
-
 <!-- tableau id=p403-t122 pages=403 -->
-Tableau 2 - Régimes autres que le régime général
+- **Titre** : Tableau 2 - Régimes autres que le régime général
 
 | Régime › Régime des salariés agricoles › Régime des exploitants agricoles › Fonds communs des accidents du travail agricole (FCATA) | Population couverte › Salariés des exploitations agricoles et activités connexes › Exploitants agricoles › Salariés et exploitants agricoles | Maladie/ invalidité* › ● | AT/MP* › ● | Vieillesse › ● |
 | --- | --- | --- | --- | --- |
@@ -16101,7 +15896,7 @@ Tableau 2 - Régimes autres que le régime général
 | Sous total autres régimes spéciaux | 16 régimes | 2 | 4 ○ | 10 |
 | Total régimes de base** | 39 régimes | - 12<br>- / 4 ○ | - 11<br>- / 5 ○ | 27 |
 
-Source: DSS/SDEPF/6A * Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations inclusent dans les comptes de la branche, la case est notée du symbole "○". ** les régimes parlementaires (Sénat et Assemblée nationale) sont des régimes obligatoires, mais ne sont pas traités dans les rapports de la CCSS.
+- **Source** : DSS/SDEPF/6A * Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations inclusent dans les comptes de la branche, la case est notée du symbole "○". ** les régimes parlementaires (Sénat et Assemblée nationale) sont des régimes obligatoires, mais ne sont pas traités dans les rapports de la CCSS.
 <!-- /tableau -->
 
 <!-- p. 405 -->
@@ -16205,10 +16000,8 @@ M. Philippe LE CLÉZIO Secrétaire confédéral de la Confédération française
 <!-- p. 417 -->
 <!-- entete-page: 99BANNEXES 417 -->
 
-### V - ORGANISMES DE SÉCURITÉ SOCIALE
-
 <!-- tableau id=p417-t127 pages=417 -->
-V - ORGANISMES DE SÉCURITÉ SOCIALE
+- **Titre** : V - ORGANISMES DE SÉCURITÉ SOCIALE
 
 |  |  |
 | --- | --- |

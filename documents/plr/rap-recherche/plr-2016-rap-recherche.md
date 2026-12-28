@@ -237,7 +237,7 @@ L’action ministérielle a également été marquée par la préparation et le 
 ### Indicateur MRA.1.1 : Pourcentage d'insertion professionnelle des jeunes diplômés (enquête Génération
 
 <!-- tableau id=p012-t204 pages=12 -->
-triennale) (du point de vue de l'usager)
+- **Titre** : triennale) (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -260,7 +260,7 @@ Mode de calcul : les enquêtes génération réalisées par le centre d’étude
 ### Indicateur P150.1.1 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en
 
 <!-- tableau id=p012-t654 pages=12 -->
-formation initiale (du point de vue du citoyen)
+- **Titre** : formation initiale (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -273,7 +273,7 @@ formation initiale (du point de vue du citoyen)
 ### OBJECTIF MRA.2 : Accroître la production scientifique des opérateurs de recherche et leur dynamisme autour de la stratégie nationale de recherche (SNR)
 
 <!-- tableau id=p013-t176 pages=13 -->
-Indicateur MRA.2.1 : Production scientifique des opérateurs de la mission (du point de vue du citoyen)
+- **Titre** : Indicateur MRA.2.1 : Production scientifique des opérateurs de la mission (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -292,7 +292,7 @@ Sources des données : Clarivate Analytics, Web of Science, indicateurs OST du H
 ### Indicateur MRA.2.2 : Performances bibliométriques des périmètres scientifiques portant les défis de la stratégie
 
 <!-- tableau id=p013-t526 pages=13 -->
-nationale de recherche (SNR) (du point de vue du citoyen)
+- **Titre** : nationale de recherche (SNR) (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -359,7 +359,7 @@ L’observation de l’évolution de la position de la France par défi n’est 
 | Une ambition spatiale pour l’Europe | % | * | * | * | * | * | * | * | * |
 | Liberté et sécurité de l’Europe, de ses citoyens et de ses résidents | % | 18,9 | 21,0 | 21,6 | 21,8 | 21,1 | 21,3 | 21,0 | 20,9 |
 
-*  Défi « Une ambition spatiale pour l’Europe » : en l’absence d’indicateurs comparables, se référer au programme 193
+- **Note** : * Défi « Une ambition spatiale pour l’Europe » : en l’absence d’indicateurs comparables, se référer au programme 193
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -379,7 +379,7 @@ La part française de la production scientifique liée au défi « sociétés in
 ### Indicateur MRA.3.1 : Taux de présence des opérateurs de la mission dans les projets financés par le PCRD de
 
 <!-- tableau id=p016-t350 pages=16 -->
-l'Union européenne (du point de vue du citoyen)
+- **Titre** : l'Union européenne (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -415,7 +415,7 @@ Si la France a obtenu gain de cause assez souvent dans les phases préparatoires
 ### Indicateur MRA.4.1 : Evolution de la part des dépenses intérieures de R&D des entreprises (DIRDE) dans la
 
 <!-- tableau id=p017-t446 pages=17 -->
-dépense intérieure de R&D (DIRD) (du point de vue du citoyen)
+- **Titre** : dépense intérieure de R&D (DIRD) (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -835,10 +835,9 @@ Le programme 186 bénéficie également de déversements extérieurs du programm
 
 Au RAP 2016, les dépenses complètes du programme sont inférieures de 4 % aux crédits complets de la LFI, soit 41 M€. Cette variation est liée à une moindre consommation de crédits par rapport aux crédits prévisionnels de la LFI.
 
-### DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
-
-<!-- tableau id=p030-t431 pages=30-31 unite="(en milliers d’euros)" -->
-DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+<!-- tableau id=p030-t431 pages=30-31 -->
+- **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -901,7 +900,7 @@ DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 | 231_04 - Pilotage et animation du programme | 80 624 | -80 624 |  | 0 | -100 | 0 | 0 |
 | Total de la Mission | 26 076 655 | 0 | \+1 950 289 | 28 026 944 | \+7,5 | 29 488 524 | -5 |
 
-* (y.c. FDC et ADP)
+- **Note** : * (y.c. FDC et ADP)
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -910,7 +909,9 @@ DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 <!-- p. 32 -->
 <!-- entete-page: 32 Recherche et enseignement supérieur Mission ANALYSE DES COÛTS PLR 2016 -->
 
-<!-- tableau id=p032-t123 pages=32 unite="(en milliers d’euros)" -->
+<!-- tableau id=p032-t123 pages=32 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des dépenses indirectes vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -1 950 289 |
@@ -1180,10 +1181,8 @@ Suite à la signature d’un protocole social en février 2014 identifiant les p
 <!-- p. 42 -->
 <!-- entete-page: 42 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p042-t154 pages=42 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -1220,7 +1219,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 mission Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
 <!-- tableau id=p043-t320 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1253,7 +1252,7 @@ La répartition par âge des DUT, BTS et licence est connue mais la répartition
 <!-- entete-page: 44 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p044-t130 pages=44 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 | Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur | Unité | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1267,7 +1266,7 @@ La hausse de 0,7 point entre 2014 et 2015 marque la poursuite de la tendance ant
 ### INDICATEUR 1.2 Insertion professionnelle des diplômés en formation initiale
 
 <!-- tableau id=p044-t308 pages=44 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1323,9 +1322,9 @@ Limites et biais connus :
 | Diplômés DUT | 87 % | 87 % | 88 % | 89 % | 89 % |
 | › Diplômés Licence professionnelle | 31 % | 26 % | 34 % | 32 % | 29 % |
 | › Diplômés Master | 38 % | 38 % | 40 % | 40 % | 38 % |
-<!-- /tableau -->
 
-Source : enquête sur l’insertion professionnelle des diplômés de l’université.
+- **Source** : enquête sur l’insertion professionnelle des diplômés de l’université.
+<!-- /tableau -->
 
 -L’indicateur du taux d’insertion apporte une mesure à un instant t de la situation vis-à-vis du marché du travail. Il n’apporte d’éléments ni sur le processus d’insertion (temps de recherche d’emploi) ni sur le type d'emploi occupé (type de contrat, statut, niveau de l’emploi).
 
@@ -1334,7 +1333,7 @@ Commentaires :
 Tous ces sous-indicateurs sont sensibles à la conjoncture économique. Les jeunes diplômés de l’enseignement supérieur sont certes moins exposés que les autres aux aléas de la conjoncture, mais l’état du marché du travail reste cependant un facteur déterminant de l’insertion professionnelle.
 
 <!-- tableau id=p045-t422 pages=45 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 | Enquêtes d’insertion dans la vie active des jeunes sortants de lycée (IVA) et d’insertion professionnelle des apprentis (IPA) (DEPP) | Enquêtes d’insertion dans la vie active des jeunes sortants de lycée (IVA) et d’insertion professionnelle des apprentis (IPA) (DEPP) › unité de mesure | Enquêtes d’insertion dans la vie active des jeunes sortants de lycée (IVA) et d’insertion professionnelle des apprentis (IPA) (DEPP) › insertion des jeunes diplômés titulaires de BTS | Enquête d’insertion professionnelle des diplômés de l'université (SD-SIES) › insertion des jeunes diplômés titulaires de DUT | Enquête d’insertion professionnelle des diplômés de l'université (SD-SIES) › dont occupant un emploi durable | Enquête d’insertion professionnelle des diplômés de l'université (SD-SIES) › insertion des jeunes diplômés titulaires de Licence Professionnelle | Enquête d’insertion professionnelle des diplômés de l'université (SD-SIES) › dont occupant un emploi durable | Enquête d’insertion professionnelle des diplômés de l'université (SD-SIES) › insertion des jeunes diplômés titulaires de Master | Enquête d’insertion professionnelle des diplômés de l'université (SD-SIES) › dont occupant un emploi durable | Enquête Génération (CEREQ) › insertion des jeunes diplômés titulaires de Doctorat | Enquête Génération (CEREQ) › dont occupant un emploi permanent |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1359,7 +1358,7 @@ Abréviations :
 ### INDICATEUR 1.3 Formation continue
 
 <!-- tableau id=p046-t158 pages=46 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1383,7 +1382,7 @@ Le premier sous-indicateur décrit toute l’activité de formation continue, qu
 Les valeurs des trois sous-indicateurs pour l’année n sont disponibles au RAP de l’année n+1. Les valeurs de réalisation 2016 seront renseignées au RAP 2017.
 
 <!-- tableau id=p046-t505 pages=46 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 | FTLV | Réalisation 2007 | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1438,7 +1437,7 @@ Le nombre total de validation des acquis de l’expérience (VAE, sous-indicateu
 ### INDICATEUR 2.1 Jeunes sortant de l’enseignement supérieur sans diplôme post-bac
 
 <!-- tableau id=p048-t562 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1477,7 +1476,7 @@ L’échantillon de sortants ayant interrompu leurs études dans l’enseignemen
 ### INDICATEUR 2.2 Mesures de la réussite étudiante
 
 <!-- tableau id=p049-t364 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1523,7 +1522,7 @@ Limites et biais connus :
 - Concernant le sous-indicateur relatif au taux de réussite en doctorat, la mesure propose une vision partielle de la réussite en doctorat puisqu’elle ne porte que sur les thèses soutenues et donc sur les doctorants ayant abouti sur le parcours en doctorat. Le sous-indicateur ne permet pas de statuer sur la réussite globale de l’ensemble des inscrits en doctorat puisque ne sont pas comptabilisés les doctorants n’ayant pas soutenu pour diverses raisons, qui ne sont d’ailleurs pas toujours significatives d’un échec dans le parcours de formation et peuvent relever par exemple d’une insertion professionnelle anticipée.
 
 <!-- tableau id=p050-t379 pages=50 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | Unité | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1574,7 +1573,7 @@ Le calcul de l’indicateur a été automatisé afin d’assurer une homogénéi
 La réussite en Master en 2 ans a progressé régulièrement entre les années 2010 et 2013 mais enregistre une baisse en 2014 et 2015. Hommes et femmes ont des taux de réussite très proches en Master. La réussite dans les disciplines relevant des Lettres, Langues, Arts et des Sciences humaines et sociales est nettement inférieure à celle des autres disciplines et notamment des sciences (43 % contre 61 %). La réussite reste fortement corrélée au parcours scolaire antérieur mais les différences liées au type de baccalauréat obtenu sont nettement moindres que pour la Licence : la réussite des bacheliers professionnels, qui représentent moins de 1 % des inscrits en Master, est de 44 % et celle des bacheliers technologiques (9 % des effectifs) de 49 % contre 55 % pour les bacheliers généraux.
 
 <!-- tableau id=p051-t477 pages=51 -->
-Durées des thèses soutenues
+- **Titre** : Durées des thèses soutenues
 
 | ANNÉE | moins de 40 mois › Nb de docteurs | moins de 40 mois › Pourcentage | de 40 mois à moins de 52 mois › Nb de docteurs | de 40 mois à moins de 52 mois › Pourcentage | de 52 mois à moins de 72 mois › Nb de docteurs | de 52 mois à moins de 72 mois › Pourcentage | plus de 6 ans › Nb de docteurs | plus de 6 ans › Pourcentage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1618,7 +1617,7 @@ S’agissant, enfin, de la réussite en doctorat (sous-indicateur 2.2.5) l’obj
 ### INDICATEUR 3.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p053-t232 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1658,7 +1657,7 @@ Commentaires :
 Pour interpréter les résultats, il convient de souligner la spécificité française : alors que dans les autres pays de l’Union Européenne et du monde, la recherche est très souvent conduite essentiellement dans les universités, en France,  les organismes de recherche sont des acteurs majeurs du système de recherche français.
 
 <!-- tableau id=p054-t218 pages=54 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | Résultats 2004 | Résultats 2005 | Résultats 2006 | Résultats 2007 | Résultats 2008 | Résultats 2009 | Résultats 2010 | Résultats 2011 | Résultats 2012 | Résultats 2013 | Résultats 2014 | Résultats 2015 | Résultats 2016 provi-soires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1670,7 +1669,7 @@ Historique des valeurs de l'indicateur :
 Le double trait du tableau exprime que l'on ne peut faire d'évolution entre deux années appartenant à deux volets différents (nouveau périmètre et nouvelle méthode de repérage). Les résultats provisoires 2016 indiquent que les publications des opérateurs du programme ont représenté 18,7 % de la production de l’ensemble France/Allemagne/Royaume-Uni, 8,3 % de la production scientifique européenne et 2,4 % de la production scientifique mondiale. L’indicateur de la part des publications dans l’ensemble resserré sur la production France/Allemagne/Royaume-Uni permet de comparer des pays caractérisés par la maturité de leur recherche. Les opérateurs du programme sont positionnés dans un ensemble de maturité scientifique comparable. Les cibles ont été réactualisées, avec l’hypothèse d'une évolution de la production française en phase avec celle des pays comparables, soit un maintien dans l’ensemble France/Allemagne/Royaume-Uni et réduction tendancielle lente pour les parts de l’UE et du monde du fait de la forte croissance de pays en rattrapage.
 
 <!-- tableau id=p054-t558 pages=54 -->
-Historique des valeurs de l'indicateur d'impact relatif à deux ans :
+- **Titre** : Historique des valeurs de l'indicateur d'impact relatif à deux ans :
 
 |  | Résultats 2007 | Résultats 2008 | Résultats 2009 | Résultats 2010 | Résultats 2011 | Résultats 2012 | Résultats 2013 | Résultats 2014 | Résultats 2015 | Résultats 2016 provisoires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1705,7 +1704,7 @@ Les éléments suivants peuvent être ajoutés pour mieux comprendre l’évolut
 ### INDICATEUR 4.1 Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p055-t535 pages=55 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1734,7 +1733,7 @@ Limites et biais connus :
 En raison du changement de la méthodologie d'enquête pour le secteur public en 2010, les fichiers de diffusion des données sont légèrement modifiés par rapport aux versions antérieures. Les valeurs 2010 et 2011 de l’indicateur fournies au moment du PAP 2014 n’étaient pas dans le véritable périmètre du programme 150, mais dans un périmètre un peu plus large. Aussi, à partir de la publication suivante, les valeurs 2010 et 2011 ont été recalculées afin de fournir un historique désormais cohérent avec le champ de l’indicateur. De même, la valeur 2012 a été révisée à la baisse par rapport au PAP 2015 suite à un nouveau partage du périmètre de structures de recherche. Pour certains organismes, les redevances sur brevets et logiciels ne sont pas affectées aux ressources recherche.
 
 <!-- tableau id=p056-t204 pages=56 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | unité de mesure | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,7 +1744,7 @@ Historique des valeurs de l'indicateur :
 ### INDICATEUR 4.2 Montant des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p056-t364 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1771,7 +1770,7 @@ Limites et biais connus :
 En raison du changement de la méthodologie d'enquête pour le secteur public en 2010, les fichiers de diffusion des données sont légèrement modifiés par rapport aux versions antérieures. Les valeurs 2010 et 2011 de l’indicateur fournies au moment du PAP 2014 n’étaient pas dans le véritable périmètre du programme 150, mais dans un périmètre un peu plus large. Aussi, à partir de la publication suivante, les valeurs 2010 et 2011 ont été recalculées afin de fournir un historique cohérent avec le champ de l’indicateur. De même, la valeur 2012 a été révisée à la baisse par rapport au PAP 2015 suite à un nouveau partage du périmètre de structures de recherche.
 
 <!-- tableau id=p056-t720 pages=56 -->
-Historique des valeurs de l’indicateur (en k€) :
+- **Titre** : Historique des valeurs de l’indicateur (en k€) :
 
 |  | Réalisé 2006 | Réalisé 2007 | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1796,7 +1795,7 @@ Il est vraisemblable que les actions liées aux investissements d’avenir (IA) 
 ### INDICATEUR 5.1 Part des étudiants étrangers inscrits en Master et en Doctorat sur l'ensemble des étudiants de ces mêmes formations
 
 <!-- tableau id=p057-t394 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1821,7 +1820,7 @@ Limites et biais connus :
 Pour approcher la population des étudiants étrangers venus en France spécifiquement pour faire des études, on se limite aux seuls étudiants étrangers non titulaires d'un baccalauréat français.
 
 <!-- tableau id=p057-t690 pages=57 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | Unité | Périodicité | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1835,7 +1834,7 @@ Historique des valeurs de l'indicateur :
 ### INDICATEUR 5.2 Proportion d'étrangers dans les recrutements d'enseignants-chercheurs
 
 <!-- tableau id=p058-t171 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1857,7 +1856,7 @@ Le périmètre de la population des professeurs d’université inclut la popula
 Historique des valeurs de l'indicateur :
 
 <!-- tableau id=p058-t473 pages=58 -->
-1- Part d'enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
+- **Titre** : 1- Part d'enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1875,7 +1874,7 @@ Historique des valeurs de l'indicateur :
 ### INDICATEUR 5.3 Coopération internationale
 
 <!-- tableau id=p059-t171 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1909,7 +1908,7 @@ L’arrêté ministériel du 6 janvier 2005 a permis d’assouplir sensiblement 
 <!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p060-t138 pages=60 -->
-Historique des valeurs de l'indicateur : Nombre d’inscriptions annuelles de doctorants en cotutelle internationale de thèse :
+- **Titre** : Historique des valeurs de l'indicateur : Nombre d’inscriptions annuelles de doctorants en cotutelle internationale de thèse :
 
 |  | réalisé 2006 | réalisé 2007 | réalisé 2008 | réalisé 2009 | réalisé 2010 | réalisé 2011 | réalisé 2012 | réalisé 2013 | réalisé 2014 | réalisé 2015 | réalisé 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1923,7 +1922,7 @@ Au cours de l’année universitaire 2015/2016, 1 119 inscriptions en 1ère ann�
 ### INDICATEUR 5.4 Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l'Union Européenne
 
 <!-- tableau id=p060-t322 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1951,7 +1950,7 @@ Les équipes de recherche des pays de l'Union et des pays associés se coordonne
 <!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 61 -->
 
 <!-- tableau id=p061-t130 pages=61 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 | Participations | 7e PCRD (2007-2013) › actualisation 2009 | 7e PCRD (2007-2013) › actualisation 2010 | 7e PCRD (2007-2013) › actualisation 2011 | 7e PCRD (2007-2013) › actualisation 2012 | 7e PCRD (2007-2013) › actualisation 2013 | 7e PCRD (2007-2013) › actualisation 2014 * | Progression › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1967,7 +1966,7 @@ Historique des valeurs de l'indicateur :
 | Nombre de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 24 | 40 | 61 | 55 | 63 | 75 | 213 |
 | Nombre de projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 1 184 | 1 708 | 2 586 | 2 387 | 2 644 | 3 306 | 179 |
 
-* Dernières valeurs au titre du 7e PCRD.
+- **Note** : * Dernières valeurs au titre du 7e PCRD.
 <!-- /tableau -->
 
 ### ANALYSE DES RÉSULTATS
@@ -1996,7 +1995,7 @@ Enfin, les opérateurs du programme 150 n’ont pas su maintenir au cours de cet
 ### INDICATEUR 6.1 Part des mentions à faibles effectifs (L et M)
 
 <!-- tableau id=p062-t590 pages=62 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2022,7 +2021,7 @@ En 2015-16, 33,9 % des couples domaine-mention de licence comptaient moins de 50
 Limites et biais : L’indicateur est très sensible aux effets de seuil, ce qui, en période de baisse tendancielle de la démographie étudiante, entraîne mécaniquement une évolution défavorable de la valeur de l’indicateur. La mention est complémentaire au domaine puisqu'elle précise celui-ci dans l'intitulé des diplômes qui figurent sur les arrêtés d'habilitation. L'observation porte donc sur l'agrégat domaine/mention. Il est à noter qu'à l’intérieur d'une mention l'enseignement des spécialités est très souvent mutualisé ce qui permet une réduction des coûts.
 
 <!-- tableau id=p063-t235 pages=63 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | Mentions à faibles effectifs Licence inférieur à 50 › Part en % | Mentions à faibles effectifs Licence inférieur à 50 › Nombre | Pour info: Étudiants inscrits dans les mentions à faibles effectifs Licence : inférieur à 50 › Part en % | Pour info: Étudiants inscrits dans les mentions à faibles effectifs Licence : inférieur à 50 › Effectifs | Part des mentions à faibles effectifs Master : inférieur à 30 › Part en % | Part des mentions à faibles effectifs Master : inférieur à 30 › Nombre | Part des étudiants inscrits dans les mentions à faibles effectifs Master : inférieur à 30 › Part en % | Part des étudiants inscrits dans les mentions à faibles effectifs Master : inférieur à 30 › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2042,7 +2041,7 @@ Historique des valeurs de l'indicateur :
 ### INDICATEUR 6.2 Accès aux services et ressources documentaires de l'ESR
 
 <!-- tableau id=p063-t528 pages=63 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2072,7 +2071,7 @@ Par rapport à l’indicateur utilisé jusqu’au PAP 2015 (« mesure de la disp
 Historique des valeurs de l'indicateur :
 
 <!-- tableau id=p064-t178 pages=64 -->
-Sous-indicateur 1 : Fréquentation physique des bibliothèques :
+- **Titre** : Sous-indicateur 1 : Fréquentation physique des bibliothèques :
 
 | Réalisations › Années | 2011 | 2012 | 2013 | 2014 | 2015 | Prévisions › 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2082,7 +2081,7 @@ Sous-indicateur 1 : Fréquentation physique des bibliothèques :
 <!-- /tableau -->
 
 <!-- tableau id=p064-t302 pages=64 -->
-Sous-indicateur 2 : Consultation des ressources numériques :
+- **Titre** : Sous-indicateur 2 : Consultation des ressources numériques :
 
 | Réalisations › Années | 2011 | 2012 | 2013 | 2014 | 2015 | Prévisions › 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2095,7 +2094,7 @@ Sous-indicateur 2 : Consultation des ressources numériques :
 ### INDICATEUR 6.3 Qualité de la gestion immobilière
 
 <!-- tableau id=p064-t495 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,10 +2183,8 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p068-t255 pages=68 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2219,10 +2216,8 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- p. 69 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 69 -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p069-t256 pages=69 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2256,10 +2251,8 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p070-t255 pages=70 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2288,10 +2281,8 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- p. 71 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 71 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p071-t256 pages=71 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2320,10 +2311,8 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- p. 72 -->
 <!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p072-t237 pages=72 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2356,10 +2345,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- p. 73 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 73 -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p073-t237 pages=73 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2015 | Autorisations d’engagement › Prévues en LFI pour 2016 | Autorisations d’engagement › Ouvertes en 2016 | Crédits de paiement › Ouverts en 2015 | Crédits de paiement › Prévus en LFI pour 2016 | Crédits de paiement › Ouverts en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2373,10 +2360,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p074-t274 pages=74 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2386,20 +2371,16 @@ DÉCRETS DE TRANSFERT
 | Total | 60 000 | 1 113 909 | 60 000 | 1 113 909 | 902 181 |  | 902 181 |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p074-t417 pages=74 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 16/11/2016 |  |  |  |  |  | 19 000 000 |  | 11 200 000 |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p074-t526 pages=74 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2408,10 +2389,8 @@ DÉCRETS D'AVANCE
 | Total | 1 662 139 |  | 1 662 139 |  |  | 86 908 746 |  | 74 704 103 |
 <!-- /tableau -->
 
-### DÉCRETS D'ANNULATION
-
 <!-- tableau id=p074-t657 pages=74 -->
-DÉCRETS D'ANNULATION
+- **Titre** : DÉCRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2423,20 +2402,16 @@ DÉCRETS D'ANNULATION
 <!-- p. 75 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 75 -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p075-t138 pages=75 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25/03/2016 |  | 1 340 800 |  | 5 276 399 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p075-t246 pages=75 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2445,10 +2420,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 109 953 837 |  | 21 237 813 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p075-t377 pages=75 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2465,10 +2438,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 1 452 536 | 0 | 19 361 573 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p075-t604 pages=75 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2478,10 +2449,8 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 | Total | 0 | 17 627 | 0 | 17 627 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p075-t748 pages=75 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2491,10 +2460,8 @@ LOIS DE FINANCES RECTIFICATIVES
 <!-- p. 76 -->
 <!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p076-t164 pages=76 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2510,10 +2477,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2016.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p077-t352 pages=77 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p077-t352 pages=77 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -2533,10 +2499,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p078-t224 pages=78 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2567,10 +2531,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p078-t618 pages=78 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2651,10 +2613,8 @@ Par ailleurs, les attributions de produits pour un montant (fonds 2-2-00062 : de
 
 Les crédits de fonds de concours 2016 non consommés, pour un montant de 210 000 € en AE et 5 282 623 € en CP ont fait l’objet d’un report sur l'année 2017.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p080-t674 pages=80 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2696,10 +2656,9 @@ Sur les crédits de la réserve ainsi actualisée (59 289 276 € en AE et 50 82
 
 Le reliquat des crédits de réserve, correspondant à des opérations Campus, a été intégré à la demande de reports de crédits sur l'année 2017.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p081-t700 pages=81-82 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p081-t700 pages=81-82 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2015 1 | Réalisation 2015 2 | LFI + LFR 2016 3 | Transferts de gestion 2016 4 | Réalisation 2016 5 | Écart à LFI + LFR 2016 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2717,7 +2676,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 <!-- p. 82 -->
 <!-- entete-page: 82 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-<!-- tableau id=p082-t285 pages=82 unite="(en ETPT)" -->
+<!-- tableau id=p082-t285 pages=82 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2016 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2015 sur 2016 (9) | dont impact du schéma d’emplois 2016 sur 2016 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 0 | 0 | -1 | 0 | 0 | 0 |
@@ -2733,10 +2694,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 
 Les corrections techniques viennent principalement corriger le plafond d’emploi 2016 au titre de mesures ayant eu une incidence sur l’exécution 2016. Ainsi, l’effet des passages aux RCE au 1 er janvier 2016 minore l’exécution constatée, et n’est consolidé qu’au titre de l’exercice suivant (-189 ETPT). Par ailleurs, les emplois créés au bénéfice d’opérateurs relevant du titre 2 sont, là encore, consolidés en N+1 (+184 ETPT). Enfin, la réintégration des personnels de l’IAE de Paris sur le titre 2 vient majorer la consommation (+35 ETPT).
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p082-t609 pages=82 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p082-t609 pages=82 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2757,10 +2717,8 @@ Le schéma d’emplois réalisé présente un solde positif à +56 ETPT, compte-
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p083-t214 pages=83 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2016 |
 | --- | --- | --- | --- |
@@ -2777,10 +2735,8 @@ La rubrique « Autres » regroupe des structures rattachées à l’administrati
 
 Il convient de rappeler, à fin de comparaison avec l’exercice précédent, que la réalisation 2016 est impactée par des effets de périmètre, consolidés en LFI 2017 ; transferts d’emplois liés aux accessions aux RCE, et créations d’emplois sur le titre 2 notamment.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p083-t452 pages=83 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -2799,10 +2755,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 84 -->
 <!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p084-t138 pages=84 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2015 | Prévision LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- |
@@ -2823,10 +2777,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 1,66 M€ ont été versés au titre de l’ARE pour 114 bénéficiaires en moyenne.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p084-t398 pages=84 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p084-t398 pages=84 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -2861,10 +2814,8 @@ L’exécution des dépenses est marquée notamment par les transferts de dépen
 <!-- p. 85 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 85 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p085-t162 pages=85 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2875,10 +2826,8 @@ COÛTS ENTRÉE-SORTIE
 | Personnels des bibliothèques et des musées | 32 672 | 35 388 | 36 798 | 27 147 | 29 863 | 31 273 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p085-t324 pages=85 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2016 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2927,7 +2876,7 @@ Un ajustement en AE à la baisse a été effectué en 2014 suite à un moindre c
 En 2016, les crédits nécessaires à la couverture les loyers d’investissement se sont élevés à 2,2 M€ en CP ; les frais financiers et de fonctionnement ont été financés à hauteur de 3,2 M€ en AE et CP.
 
 <!-- tableau id=p086-t449 pages=86 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2956,7 +2905,7 @@ En 2016, les crédits nécessaires à la couverture les loyers d’investissemen
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 87 -->
 
 <!-- tableau id=p087-t130 pages=87 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2982,7 +2931,7 @@ La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement de
 En 2016, les crédits nécessaires à la couverture les loyers d’investissement se sont élevés à 1 M€ en CP ; les frais financiers et de fonctionnement ont été financés à hauteur de 1,9 M€ en AE et CP.
 
 <!-- tableau id=p087-t477 pages=87 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3009,7 +2958,7 @@ Après une période de travaux démarrée en septembre 2011, le parc zoologique 
 <!-- entete-page: 88 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p088-t130 pages=88 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3035,7 +2984,7 @@ Des crédits d’ingénierie (travaux d’assistance) et de procédure (indemnit
 Plusieurs phases de travaux ont été prévues avec des mises en service allant de mars 2015 à fin 2016. La mise à disposition de locaux intervenue en mars 2015 a induit le paiement de redevances à partir de cette date.
 
 <!-- tableau id=p088-t534 pages=88 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3066,7 +3015,7 @@ La mise à disposition de locaux, intervenue entre mai et juin 2015, a induit le
 En 2016, les crédits nécessaires à la couverture les loyers d’investissement se sont élevés à 0,6 M€ en CP ; des frais financiers ont été financés à hauteur de 0,8 M€ en AE et CP.
 
 <!-- tableau id=p089-t264 pages=89 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3092,7 +3041,7 @@ Le montant global de l’investissement s’élève à 16 M€ HT dont 13 M€ p
 Le paiement des redevances a débuté en 2016, les locaux ayant été mis à disposition au 1 er trimestre 2016. Les crédits nécessaires à la couverture les loyers d’investissement se sont élevés à 0,3 M€ en CP ; les frais financiers et de fonctionnement ont été financés à hauteur de 1 M€ en AE et CP.
 
 <!-- tableau id=p089-t608 pages=89 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3123,7 +3072,7 @@ Le premier versement de redevances est intervenu fin 2015 à la mise à disposit
 En 2016, les crédits nécessaires à la couverture les loyers d’investissement se sont élevés à 1 M€ en CP ; les frais financiers et de fonctionnement ont été financés à hauteur de 1,8 M€ en AE et CP.
 
 <!-- tableau id=p090-t380 pages=90 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3154,7 +3103,7 @@ La mise à disposition des locaux, prévue de façon échelonnée à partir de m
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 91 -->
 
 <!-- tableau id=p091-t130 pages=91 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3180,7 +3129,7 @@ Le coût global de l’investissement s’élève à 32,55 M€ HT dont 31,41 M�
 La mise en service est prévue en septembre 2017.
 
 <!-- tableau id=p091-t450 pages=91 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3209,7 +3158,7 @@ La mise à disposition des locaux, prévue en mai 2018, impliquera le versement 
 <!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p092-t130 pages=92 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3227,7 +3176,7 @@ Exécution 2008-2016 (en millions d’euros)
 Le contrat de partenariat relatif à la réhabilitation et rénovation thermique du bâtiment Copernic a été signé par l’université Paris-Est-Marne-la-Vallée (UPEMV) le 25 juillet 2016 avec la société Univallée (groupement Demathieu et Bard immobilier / FIDEPPP2 / Demathieu et Bard groupe / IDEX énergie) pour une durée de 28 ans (36 mois de travaux et 25 ans d'exploitation). Ce projet a pour objet la rénovation thermique du bâtiment Copernic de 25 000 m²  sur le site de la cité Descartes (mise à niveau des installations techniques, isolation des façades) et à moindre mesure à des aménagements fonctionnels. Le coût global de l’investissement s’élève à 43,3 M€ HT financé par l’État. Ce montant augmenté du dédit a été couvert par une AE de 55,42 M€ sur le programme 150 en 2016. Une dotation de 0,05 M€ a été versée en 2015 à l’établissement au titre de l’ingénierie. La mise à disposition des locaux, après des travaux réalisés en trois phases, est prévue en 2019, année où seront versées les premières redevances.
 
 <!-- tableau id=p092-t455 pages=92 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3256,7 +3205,7 @@ Le coût global de l’investissement augmenté du dédit a été couvert en 201
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 93 -->
 
 <!-- tableau id=p093-t130 pages=93 -->
-Exécution 2008-2016 (en millions d’euros)
+- **Titre** : Exécution 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3291,7 +3240,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p093-t532 pages=93 -->
-Consommation 2016
+- **Titre** : Consommation 2016
 
 | Autorisations d’engagement | Crédits de paiement |
 | --- | --- |
@@ -3392,10 +3341,8 @@ MODAL 2016 est un modèle de répartition théorique des crédits et des emplois
 <!-- p. 97 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 97 -->
 
-### Décomposition des crédits par enveloppe (en valeurs relatives et absolues)
-
 <!-- tableau id=p097-t155 pages=97 -->
-Décomposition des crédits par enveloppe (en valeurs relatives et absolues)
+- **Titre** : Décomposition des crédits par enveloppe (en valeurs relatives et absolues)
 
 | Crédits du modèle (783 M€) dont 298 271 507 € à l’activité et à l’incitation › Enseignement |  | Recherche |  |
 | --- | --- | --- | --- |
@@ -3434,10 +3381,8 @@ Le dispositif de compensation de l’exonération des droits d’inscription des
 
 Cette moindre ressource liée à l’accueil d’étudiants boursiers a contribué, avec l’évolution dynamique du nombre de ces étudiants, à faire pression sur les moyens de fonctionnement des opérateurs. C’est pourquoi, le gouvernement a engagé une réforme sur 4 ans (2014-2017) qui conduit à compenser les exonérations de droits en fonction de la réalité du nombre d’étudiants concernés, et non plus dans le cadre d’une compensation théorique comme c’était le cas dans le modèle SYMPA. Ainsi, le ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche tient compte des moindres ressources des universités,  liées à l’accueil d’étudiants boursiers dans les établissements, en compensant aux universités l’exonération des droits d’inscription des étudiants boursiers sur critères sociaux et en tenant compte de l’évolution dynamique du nombre de ces étudiants et de l’augmentation des droits d’inscription dans les établissements.
 
-#### Evolution du nombre de boursiers inscrits en Licence, Master et Ingénieurs dans les universités et écoles d’ingénieurs
-
 <!-- tableau id=p098-t286 pages=98 -->
-Evolution du nombre de boursiers inscrits en Licence, Master et Ingénieurs dans les universités et écoles d’ingénieurs
+- **Titre** : Evolution du nombre de boursiers inscrits en Licence, Master et Ingénieurs dans les universités et écoles d’ingénieurs
 
 | Année de gestion | Rentrée | Nb boursiers (L,M, Ingénieurs) | Evolution |
 | --- | --- | --- | --- |
@@ -3452,10 +3397,9 @@ La réforme de la formation initiale des enseignants dans le cadre des Écoles s
 
 Les crédits sont habituellement versés de la façon suivante : 1/3 année n et 2/3 année n+1. Pour 2016, les compensations au titre de la rentrée 2016-2017 n’ont pas été versées sur l’année. En effet, les remontées quant au nombre de fonctionnaires stagiaires inscrits ont été tardives et n’ont donc pas permis d’effectuer de versement de SCSP en 2016. Ainsi, les crédits seront versés dans leur intégralité en 2017.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p098-t646 pages=98-99 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p098-t646 pages=98-99 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3511,10 +3455,8 @@ Le montant de la prévision LFI pour la subvention pour charges de service publi
 <!-- p. 100 -->
 <!-- entete-page: 100 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p100-t161 pages=100 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -3525,7 +3467,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p100-t403 pages=100 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3574,10 +3516,8 @@ Le reliquat du solde des restes à payer est imputable à des engagements sur cr
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Formation initiale et continue du baccalauréat à la licence
-
 <!-- tableau id=p102-t220 pages=102 -->
-ACTION N° 01 Formation initiale et continue du baccalauréat à la licence
+- **Titre** : ACTION N° 01 Formation initiale et continue du baccalauréat à la licence
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3587,10 +3527,8 @@ ACTION N° 01 Formation initiale et continue du baccalauréat à la licence
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p102-t375 pages=102 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3616,10 +3554,8 @@ Les crédits prévus au titre des subventions pour charges de service public pou
 
 - 0,1 M€ ont été consacrés au financement de l’ouverture de nouveaux départements d’IUT.
 
-### ACTION N° 02 Formation initiale et continue de niveau master
-
 <!-- tableau id=p102-t741 pages=102 -->
-ACTION N° 02 Formation initiale et continue de niveau master
+- **Titre** : ACTION N° 02 Formation initiale et continue de niveau master
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3632,10 +3568,8 @@ ACTION N° 02 Formation initiale et continue de niveau master
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p103-t195 pages=103 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3682,10 +3616,8 @@ Les 1,9 M€ restants permettent de contribuer au financement du fonctionnement 
 <!-- p. 104 -->
 <!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p104-t167 pages=104 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3696,10 +3628,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 
 La dépense de 0,8 M€ en AE et CP correspond aux crédits alloués au Groupement d'Intérêt Public pour la Coordination Nationale de la Formation en Micro et nanoélectronique (GIP CNFM).
 
-### ACTION N° 03 Formation initiale et continue de niveau doctorat
-
 <!-- tableau id=p104-t358 pages=104 -->
-ACTION N° 03 Formation initiale et continue de niveau doctorat
+- **Titre** : ACTION N° 03 Formation initiale et continue de niveau doctorat
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3709,10 +3639,8 @@ ACTION N° 03 Formation initiale et continue de niveau doctorat
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p104-t514 pages=104 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3746,10 +3674,8 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 
 - 0,2 M€ en AE et CP destinés au remboursement des charges salariales sur les heures complémentaires, en application de la loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p105-t302 pages=105 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3760,10 +3686,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 
 5,3 M€ en AE et CP  ont été versés au titre de la participation française au fonctionnement de l’Institut universitaire européen de Florence (IUEF).
 
-### ACTION N° 04 Établissements d'enseignement privés
-
 <!-- tableau id=p105-t482 pages=105 -->
-ACTION N° 04 Établissements d'enseignement privés
+- **Titre** : ACTION N° 04 Établissements d'enseignement privés
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3773,20 +3697,16 @@ ACTION N° 04 Établissements d'enseignement privés
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p105-t637 pages=105 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  | 410 |  | 410 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p105-t746 pages=105 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3825,10 +3745,8 @@ Pour information, sur les  64,1 M€ en AE et en CP de crédits distribués en 2
 <!-- p. 107 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 107 -->
 
-### ACTION N° 05 Bibliothèques et documentation
-
 <!-- tableau id=p107-t162 pages=107 -->
-ACTION N° 05 Bibliothèques et documentation
+- **Titre** : ACTION N° 05 Bibliothèques et documentation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3838,10 +3756,8 @@ ACTION N° 05 Bibliothèques et documentation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p107-t318 pages=107 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3897,10 +3813,8 @@ Face aux enjeux, le choix est fait de consolider les réseaux thématiques et de
 
 - 0,8 M€ au titre du Plan bibliothèques ouvertes + : Le plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé en 2016 afin d’augmenter les plages d’ouverture des bibliothèques universitaires et d’améliorer la qualité des services à destination des étudiants. Un effort particulier a été effectué pour développer l’ouverture en semaine de 19 à 22 heures, le samedi et le dimanche après-midi, ainsi que l’accès pendant les périodes de révision pour les examens, en incitant à la recherche de synergie entre établissements.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p109-t279 pages=109 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3919,10 +3833,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 
 - 0,1 M€ de transferts divers, parmi lesquels les crédits de soutien aux associations professionnelles : ABF (Association des bibliothèques françaises), correspondant à une aide à l’organisation du congrès annuel des bibliothécaires de France, ADBU (Association des directeurs de BU) pour le développement d'un site web collaboratif s'appuyant sur un référentiel de compétences, CFIBD (Comité français international bibliothèques et documentation - IFLA), AFNOR, Institut protestant de Théologie.
 
-### ACTION N° 13 Diffusion des savoirs et musées
-
 <!-- tableau id=p109-t580 pages=109 -->
-ACTION N° 13 Diffusion des savoirs et musées
+- **Titre** : ACTION N° 13 Diffusion des savoirs et musées
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3932,10 +3844,8 @@ ACTION N° 13 Diffusion des savoirs et musées
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p109-t736 pages=109 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3969,10 +3879,8 @@ Ces crédits ont permis de financer :
 
 - le dispositif « Sciences à l’École » à l’Observatoire de Paris pour 0,1 M€.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p110-t660 pages=110 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3991,10 +3899,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 Une dotation de 0,02 M€ en AE et CP a été versée aux sociétés savantes. Par ailleurs, 0,03 M€ ont permis de soutenir l’informatisation des collections du muséum d'histoire naturelle de la métropole de Nancy.
 
-### ACTION N° 14 Immobilier
-
 <!-- tableau id=p111-t246 pages=111 -->
-ACTION N° 14 Immobilier
+- **Titre** : ACTION N° 14 Immobilier
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4002,10 +3908,8 @@ ACTION N° 14 Immobilier
 | Crédits de paiement | 41 349 335 | 1 181 124 210 | 1 222 473 545 | 31 873 957 | 1 099 654 787 | 1 131 528 744 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p111-t357 pages=111 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4013,10 +3917,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public | 892 845 946 | 902 447 618 | 892 845 946 | 900 371 681 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p111-t479 pages=111 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4025,10 +3927,8 @@ DÉPENSES D’INVESTISSEMENT
 | FDC et ADP prévus | 15 000 000 |  | 39 200 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p111-t612 pages=111 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4036,10 +3936,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités |  | 1 325 739 |  | 575 739 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p111-t734 pages=111 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4052,7 +3950,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p112-t189 pages=112 -->
-VENTILATION DE LA DÉPENSE IMMOBILIÈRE
+- **Titre** : VENTILATION DE LA DÉPENSE IMMOBILIÈRE
 
 |  | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Dépenses d’intervention › AE | Dépenses d’intervention › CP | Opérations financières › AE | Opérations financières › CP | TOTAL exécution 2016 › AE | TOTAL exécution 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4237,10 +4135,8 @@ Trois universités (Clermont I, Poitiers et Toulouse I) ont signé au cours de l
 
 - 5 M€ pour Toulouse I.
 
-### ACTION N° 15 Pilotage et support du programme
-
 <!-- tableau id=p116-t513 pages=116 -->
-ACTION N° 15 Pilotage et support du programme
+- **Titre** : ACTION N° 15 Pilotage et support du programme
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4250,10 +4146,8 @@ ACTION N° 15 Pilotage et support du programme
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p116-t669 pages=116 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4360,10 +4254,8 @@ Une dotation de 2,8 M€ a financé des actions spécifiques concourant au rayon
 <!-- p. 119 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 119 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p119-t150 pages=119 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4374,10 +4266,8 @@ DEPENSES POUR IMMOBILISATIONS INCORPORELLES DE L'ETAT
 
 Les crédits consommés correspondent à des prestations informatiques immobilisées (support et maintenance d'application) effectuées dans le cadre des activités du Conseil national des universités (CNU).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p119-t324 pages=119 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4422,10 +4312,8 @@ Ces transferts à hauteur de 17,08 M€ en AE et 17 M€ en CP ont permis de fin
 
 Par ailleurs, un montant de 0,08 M€ en AE correspond à des études conduites par la Fondation nationale des sciences politiques (FNSP) et par l'Université de Lorraine sur demande du service des études statistiques de la DGESIP.
 
-### ACTION N° 17 Recherche
-
 <!-- tableau id=p120-t293 pages=120 -->
-ACTION N° 17 Recherche
+- **Titre** : ACTION N° 17 Recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4435,10 +4323,8 @@ ACTION N° 17 Recherche
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p120-t449 pages=120 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4477,10 +4363,8 @@ Les crédits prévus au PLF 2016 au titre des subventions pour charges de servic
 
 - 1,3 M€ en AE et CP ont été attribués au titre du laboratoire d’analyse médicale de Strasbourg (CHU Strasbourg).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p121-t314 pages=121 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4501,10 +4385,9 @@ TANSFERT AUX AUTRES COLLECTIVITES
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p122-t233 pages=122 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p122-t233 pages=122 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4536,7 +4419,7 @@ Compte-tenu de ces éléments, seuls les tableaux relatifs aux comptes de résul
 En particulier, les montants des subventions, des transferts et dotations en fonds propres sont issus de données internes au MENESR délivrées par le département de l'allocation des moyens de la DGESIP, tandis que le montant des subventions de l’État qui est reporté au compte de résultat est tiré de l'enquête déclarative susmentionnée et portant sur l'exécution budgétaire n-1.  Ces données déclaratives doivent peuvent également recouvrir des recettes issues d'autres ministères que le MENESR.
 
 <!-- tableau id=p123-t226 pages=123 -->
-Le montant total des crédits versés par le programme 150 de la DGESIP aux opérateurs de l’État s'établit à 12 milliards d'euros répartis comme suit :
+- **Titre** : Le montant total des crédits versés par le programme 150 de la DGESIP aux opérateurs de l’État s'établit à 12 milliards d'euros répartis comme suit :
 
 | en milliers d'euros | + | AE | CP |
 | --- | --- | --- | --- |
@@ -4551,10 +4434,9 @@ Le montant total des crédits versés par le programme 150 de la DGESIP aux opé
 |  | Total | 12 302 788 | 12 137 811 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p123-t446 pages=123 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p123-t446 pages=123 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -4569,10 +4451,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p124-t198 pages=124 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2016 (3) › ETPT rémunérés par ce programme (2) | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2016 › ETPT rémunérés par ce programme (2) | Réalisation 2016 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4587,10 +4467,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p124-t486 pages=124 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -4691,7 +4569,7 @@ Les dépenses d'investissement s'établissent à près de 746 M€. Le taux d'ex
 La catégorie affiche une prévision d'exécution globalement satisfaisante des recettes et des dépenses pour 2016 (96 % en recettes et 95 % en dépenses).
 
 <!-- tableau id=p127-t656 pages=127-129 -->
-Éléments budgétaires concernant les universités (établissements RCE uniquement)
+- **Titre** : Éléments budgétaires concernant les universités (établissements RCE uniquement)
 
 | Année de passage aux RCE ou de création | Établissements | Subventions notifiées en AE en 2016 au titre des programmes 150 et 231 (en euros) | Subventions notifiées en CP en 2016 au titre des programmes 150 et 231 (en euros) | ETPT notifiés en 2016 | Nombre total d'étudiants à la rentrée 2015-2016 (Source : SIES) |
 | --- | --- | --- | --- | --- | --- |
@@ -4791,10 +4669,9 @@ Il s’agit du total des plafonds d’emplois État notifiés aux établissement
 
 Les données sur les inscrits 2015 proviennent des systèmes d'informations du MENESR. 1) Système d’information SISE : enquêtes menées par le SIES auprès des universités, des écoles d'ingénieurs, des établissements d'enseignement supérieur non rattachés aux universités ; 2) Données sur les STS et CPGE collectées par la DEPP du MENESR (scolarité) ; 3) Enquêtes spécifiques aux ministères en charge de l’agriculture, de la santé, des affaires sociales et de la culture.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p129-t635 pages=129 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p129-t635 pages=129 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4814,7 +4691,7 @@ Le tableau relatif au financement de l’État est renseigné à partir des donn
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p130-t242 pages=130 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4832,7 +4709,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p130-t455 pages=130 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4856,8 +4733,9 @@ Au moment de la rédaction de ce volet, les données financières pour l'année 
 
 Avertissement
 
-<!-- tableau id=p131-t198 pages=131 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p131-t198 pages=131 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4906,10 +4784,9 @@ Suite aux difficultés rencontrées par les établissements dans la présentatio
 <!-- p. 132 -->
 <!-- entete-page: 132 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p132-t147 pages=132 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p132-t147 pages=132 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -4925,7 +4802,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 2 772 763 | 2 772 763 | 2 697 603 | 2 697 603 |
 <!-- /tableau -->
 
-<!-- tableau id=p132-t322 pages=132 unite="(en milliers d’euros)" -->
+<!-- tableau id=p132-t322 pages=132 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 12 800 118 | 12 004 128 |
@@ -4956,10 +4835,9 @@ Les montants présentés au titre de l'enveloppe recherche ne concernent que tro
 <!-- p. 133 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 133 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p133-t150 pages=133 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p133-t150 pages=133 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -4974,7 +4852,9 @@ Les montants présentés au titre de l'enveloppe recherche ne concernent que tro
 | Total des besoins | 602 953 | 551 805 |
 <!-- /tableau -->
 
-<!-- tableau id=p133-t332 pages=133 unite="(en milliers d’euros)" -->
+<!-- tableau id=p133-t332 pages=133 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 18 188 |
@@ -4990,10 +4870,9 @@ Les montants présentés au titre de l'enveloppe recherche ne concernent que tro
 
 Au regard du nombre d'établissements constituant la catégorie étudiée, la ventilation de l'abondement de trésorerie ne peut être présentée en détail. Le choix d'une ventilation uniquement sur la partie « Trésorerie non fléchée » n'est donc pas représentatif de ce qui est présenté au niveau de chaque établissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p133-t599 pages=133 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p133-t599 pages=133 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -5017,7 +4896,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 Cette catégorie d'opérateurs regroupe les écoles d'ingénieurs publiques sous tutelle du ministre chargé de l'enseignement supérieur, bénéficiant de la personnalité morale et de l'autonomie financière.
 
 <!-- tableau id=p134-t214 pages=134 -->
-Éléments budgétaires concernant les écoles d'ingénieurs et assimilés (établissements RCE)
+- **Titre** : Éléments budgétaires concernant les écoles d'ingénieurs et assimilés (établissements RCE)
 
 | Année de passage aux RCE ou de création | Établissements | Subventions notifiées en AE en 2016 au titre des programmes 150 et 231 | Subventions notifiées en CP en 2016 au titre des programmes 150 et 231 | ETPT notifiés en 2016 | Nombre total d'étudiants à la rentrée 2015-2016 (Source : SIES) |
 | --- | --- | --- | --- | --- | --- |
@@ -5075,7 +4954,7 @@ Le tableau relatif au financement de l’État est renseigné à partir des donn
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p135-t254 pages=135 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -5093,7 +4972,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p135-t468 pages=135 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5131,8 +5010,9 @@ Au moment de la rédaction de ce volet, les données financières pour l'année 
 
 Avertissement
 
-<!-- tableau id=p136-t448 pages=136-137 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p136-t448 pages=136-137 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5181,10 +5061,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 Suite aux difficultés rencontrées par les établissements dans la présentation des comptes financiers sous format GBCP telles que mentionnées en introduction de ce volet, le choix a été fait de présenter la totalité des dépenses de personnel, de fonctionnement et d'investissement selon une clé de répartition, calculée au regard de la ventilation des dépenses prévues aux budgets initiaux 2016 des établissements.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p137-t409 pages=137 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p137-t409 pages=137 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -5200,7 +5079,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 134 271 | 134 271 | 127 124 | 127 124 |
 <!-- /tableau -->
 
-<!-- tableau id=p137-t584 pages=137 unite="(en milliers d’euros)" -->
+<!-- tableau id=p137-t584 pages=137 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 964 109 | 889 184 |
@@ -5227,10 +5108,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 75 227 48 594
 
 Les montants présentés au titre de l'enveloppe recherche ne concernent que deux établissements de la catégorie, ce qui explique les faibles montants de cette enveloppe, au regard des données présentées par ailleurs.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p138-t202 pages=138 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p138-t202 pages=138 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -5245,7 +5125,9 @@ Les montants présentés au titre de l'enveloppe recherche ne concernent que deu
 | Total des besoins | 135 531 | 130 060 |
 <!-- /tableau -->
 
-<!-- tableau id=p138-t383 pages=138 unite="(en milliers d’euros)" -->
+<!-- tableau id=p138-t383 pages=138 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -5261,10 +5143,9 @@ Les montants présentés au titre de l'enveloppe recherche ne concernent que deu
 
 Au regard du nombre d'établissement constituant la catégorie étudiée, la ventilation de l'abondement de trésorerie ne peut être présentée en détail. Le choix d'une ventilation uniquement sur la partie « Trésorerie non fléchée » n'est donc pas représentatif de ce qui est présenté au niveau de chaque établissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p138-t637 pages=138 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p138-t637 pages=138 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -5304,7 +5185,7 @@ Le total des dépenses d'investissement(total des emplois) s'établit à près d
 La catégorie affiche une prévision d'exécution satisfaisante des charges et des produits pour 2016 (94 % en charges et 97 % en produits). Le prélèvement sur fonds de roulement présenté est toutefois moindre que le prélèvement initialement prévu (il représente seulement 36 % de ce dernier).
 
 <!-- tableau id=p139-t569 pages=139 -->
-Éléments budgétaires des Autres Opérateurs de l'Enseignement Supérieur et de la Recherche (établissements RCE)
+- **Titre** : Éléments budgétaires des Autres Opérateurs de l'Enseignement Supérieur et de la Recherche (établissements RCE)
 
 | Année de passage aux RCE ou de création | Établissements | Subventions notifiées en AE en 2016 au titre des programmes 150 et 231 (en euros) | Subventions notifiées en CP en 2016 au titre des programmes 150 et 231 (en euros) | ETPT notifiés en 2016 | Nombre total d'étudiants à la rentrée 2015-2016 (Source : SIES) |
 | --- | --- | --- | --- | --- | --- |
@@ -5325,10 +5206,9 @@ Précisions méthodologiques sur le tableau ci-dessus : cf. partie « Universit�
 <!-- p. 140 -->
 <!-- entete-page: 140 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p140-t157 pages=140 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p140-t157 pages=140 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5368,7 +5248,7 @@ Le tableau relatif au financement de l’État est renseigné à partir des donn
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p141-t154 pages=141 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -5386,7 +5266,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p141-t368 pages=141 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5407,8 +5287,9 @@ Au moment de la rédaction de ce volet, les données financières pour l'année 
 
 Avertissement
 
-<!-- tableau id=p141-t660 pages=141-142 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p141-t660 pages=141-142 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5457,10 +5338,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 Suite aux difficultés rencontrées par les établissements dans la présentation des comptes financiers sous format GBCP telles que mentionnées en introduction de ce volet, le choix a été fait de présenter la totalité des dépenses de personnel, de fonctionnement et d'investissement selon une clé de répartition, calculée au regard de la ventilation des dépenses prévues aux budgets initiaux 2016 des établissements.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p142-t637 pages=142 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p142-t637 pages=142 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -5479,7 +5359,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 143 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 143 -->
 
-<!-- tableau id=p143-t123 pages=143 unite="(en milliers d’euros)" -->
+<!-- tableau id=p143-t123 pages=143 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 1 033 662 | 1 012 836 |
@@ -5503,10 +5385,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 26 660 85 641
 
 Les montants présentés au titre de l'enveloppe recherche ne concernent qu'un seul établissement de la catégorie, ce qui explique les faibles montants de cette enveloppe, au regard des données présentées par ailleurs.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p143-t430 pages=143 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p143-t430 pages=143 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -5521,7 +5402,9 @@ Les montants présentés au titre de l'enveloppe recherche ne concernent qu'un s
 | Total des besoins | 54 962 | 126 823 |
 <!-- /tableau -->
 
-<!-- tableau id=p143-t611 pages=143 unite="(en milliers d’euros)" -->
+<!-- tableau id=p143-t611 pages=143 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -5540,10 +5423,9 @@ Les montants présentés au titre de l'enveloppe recherche ne concernent qu'un s
 
 Au regard du nombre d'établissement constituant la catégorie étudiée, la ventilation de l'abondement de trésorerie ne peut être présentée en détail. Le choix d'une ventilation uniquement sur la partie « Trésorerie non fléchée » n'est donc pas représentatif de ce qui est présenté au niveau de chaque établissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p144-t204 pages=144 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p144-t204 pages=144 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -5582,10 +5464,9 @@ Bien que la catégorie présente un prélèvement sur fonds de roulement, ce der
 
 Certains taux pourraient toutefois être améliorés, tels que l'exécution des dépenses d'investissement.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p145-t183 pages=145 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p145-t183 pages=145 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5600,7 +5481,7 @@ Le tableau relatif au financement de l’État est renseigné à partir des donn
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p145-t418 pages=145 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -5618,7 +5499,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p145-t631 pages=145 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5642,8 +5523,9 @@ Au moment de la rédaction de ce volet, les données financières pour l'année 
 
 Avertissement
 
-<!-- tableau id=p146-t246 pages=146 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p146-t246 pages=146 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5677,10 +5559,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 Suite aux difficultés rencontrées par les établissements dans la présentation des comptes financiers sous format GBCP telles que mentionnées en introduction de ce volet, le choix a été fait de présenter la totalité des dépenses de personnel, de fonctionnement et d'investissement selon une clé de répartition, calculée au regard de la ventilation des dépenses prévues aux budgets initiaux 2016 des établissements.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p146-t691 pages=146 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p146-t691 pages=146 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -5695,7 +5576,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 147 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 147 -->
 
-<!-- tableau id=p147-t125 pages=147 unite="(en milliers d’euros)" -->
+<!-- tableau id=p147-t125 pages=147 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 116 834 | 105 995 |
@@ -5717,10 +5600,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 30 279
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p147-t395 pages=147 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p147-t395 pages=147 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -5735,7 +5617,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 30 279
 | Total des besoins | 40 060 | 40 534 |
 <!-- /tableau -->
 
-<!-- tableau id=p147-t576 pages=147 unite="(en milliers d’euros)" -->
+<!-- tableau id=p147-t576 pages=147 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 28 937 |
@@ -5754,10 +5638,9 @@ Au regard du nombre d'établissement constituant la catégorie étudiée, la ven
 <!-- p. 148 -->
 <!-- entete-page: 148 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p148-t148 pages=148 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p148-t148 pages=148 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -5792,10 +5675,9 @@ La catégorie affiche une prévision d'exécution satisfaisante des charges et d
 <!-- p. 149 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 149 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p149-t157 pages=149 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p149-t157 pages=149 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5810,7 +5692,7 @@ Le tableau relatif au financement de l’État est renseigné à partir des donn
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p149-t392 pages=149 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -5828,7 +5710,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p149-t605 pages=149 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5850,8 +5732,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p150-t184 pages=150 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p150-t184 pages=150 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5863,10 +5746,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p150-t353 pages=150 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p150-t353 pages=150 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -5878,7 +5760,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 750 | 750 | 640 | 640 |
 <!-- /tableau -->
 
-<!-- tableau id=p150-t480 pages=150 unite="(en milliers d’euros)" -->
+<!-- tableau id=p150-t480 pages=150 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 7 720 | 7 461 |
@@ -5903,10 +5787,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 125
 <!-- p. 151 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 151 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p151-t150 pages=151 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p151-t150 pages=151 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -5921,7 +5804,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 125
 | Total des besoins | 119 572 | 74 125 |
 <!-- /tableau -->
 
-<!-- tableau id=p151-t332 pages=151 unite="(en milliers d’euros)" -->
+<!-- tableau id=p151-t332 pages=151 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 41 |
@@ -5937,10 +5822,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 125
 
 Au regard du compte financier de l'EPAURIF, le prélèvement sur trésorerie non fléchée n'est pas de –0,128 M€, mais correspond à un abondement de trésorerie non fléchée de 0,128 M€ qui n'a pu être intégré du fait de contrainte technique.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p151-t599 pages=151 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p151-t599 pages=151 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -5961,10 +5845,9 @@ La nouvelle carte de l'enseignement supérieur s'organise autour de 25 regroupem
 
 L'installation des instances des COMUE s'est déroulée pendant les années 2015 et 2016 : 2016 a donc été la première année de présentation des budgets des COMUE. Compte tenu de cette nouveauté, peu d'établissements ont pu être en mesure de communiquer leurs données lors de l'enquête conduite par la direction générale de l'enseignement supérieur et de l'insertion professionnelle (DGESIP) au moment de la rédaction du rapport annuel de performance.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p152-t293 pages=152 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p152-t293 pages=152 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5995,7 +5878,7 @@ L'augmentation du financement constatée à la réalisation 2016 provient :
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p153-t154 pages=153 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6013,7 +5896,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p153-t368 pages=153 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -6032,8 +5915,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p153-t610 pages=153-154 unite="(en milliers d’euros)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p153-t610 pages=153-154 -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6062,10 +5946,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p154-t524 pages=154 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p154-t524 pages=154 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -6081,7 +5964,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 155 -->
 <!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 155 -->
 
-<!-- tableau id=p155-t123 pages=155 unite="(en milliers d’euros)" -->
+<!-- tableau id=p155-t123 pages=155 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 143 737 |  |
@@ -6103,10 +5988,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 19 731
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p155-t405 pages=155 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p155-t405 pages=155 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -6121,7 +6005,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 19 731
 | Total des besoins | 100 058 | 0 |
 <!-- /tableau -->
 
-<!-- tableau id=p155-t586 pages=155 unite="(en milliers d’euros)" -->
+<!-- tableau id=p155-t586 pages=155 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -6138,10 +6024,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 19 731
 <!-- p. 156 -->
 <!-- entete-page: 156 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p156-t148 pages=156 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p156-t148 pages=156 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -6257,10 +6142,8 @@ Parallèlement, le réseau des œuvres universitaires développe ses partenariat
 <!-- p. 162 -->
 <!-- entete-page: 162 Vie étudiante Programme n° 231 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p162-t154 pages=162 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -6287,7 +6170,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p163-t320 pages=163 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6303,7 +6186,7 @@ Données tirées d’une enquête trimestrielle auprès des ménages, l’enquê
 ### INDICATEUR 1.2 Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p163-t558 pages=163 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6322,7 +6205,7 @@ Source des données :sous-direction des systèmes d’information et des études
 ### INDICATEUR 1.3 Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
 <!-- tableau id=p164-t171 pages=164 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6336,7 +6219,7 @@ Source des données : sous-direction des systèmes d’information et des étude
 ### INDICATEUR 1.4 Pourcentage d'étudiants boursiers en Classes Préparatoires aux Grandes Ecoles
 
 <!-- tableau id=p164-t435 pages=164 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6392,7 +6275,7 @@ Par ailleurs, la politique conduite par le ministère vise à renforcer la pours
 ### INDICATEUR 2.1 Couverture des besoins en logements pour les étudiants boursiers
 
 <!-- tableau id=p166-t512 pages=166 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6406,7 +6289,7 @@ Source des données : CNOUS/CROUS - sous-direction des systèmes d’information
 ### INDICATEUR 2.2 Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p166-t714 pages=166 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6424,7 +6307,7 @@ Mode de calcul : l’enquête mesure la satisfaction des étudiants sur 10 crit�
 ### INDICATEUR 2.3 Taux de couverture des dépenses d'hébergement et de restauration par des ressources propres
 
 <!-- tableau id=p167-t222 pages=167 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6534,7 +6417,7 @@ L’évolution des grands postes de charges est la suivante :
 ### INDICATEUR 3.1 Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel
 
 <!-- tableau id=p169-t716 pages=169 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6585,10 +6468,8 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p171-t255 pages=171 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6607,10 +6488,8 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 | Total des AE consommées |  | 304 299 015 | 6 452 196 | 2 166 217 001 | 100 007 526 | 2 576 975 738 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p171-t520 pages=171 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6634,10 +6513,8 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p172-t255 pages=172 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6653,10 +6530,8 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 | Total des AE consommées |  | 326 022 705 | 17 096 487 | 2 122 357 650 | 82 848 647 |  | 2 548 325 489 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p172-t474 pages=172 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6675,10 +6550,8 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 <!-- p. 173 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 173 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p173-t237 pages=173 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6701,10 +6574,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p173-t614 pages=173 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2015 | Autorisations d’engagement › Prévues en LFI pour 2016 | Autorisations d’engagement › Ouvertes en 2016 | Crédits de paiement › Ouverts en 2015 | Crédits de paiement › Prévus en LFI pour 2016 | Crédits de paiement › Ouverts en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6718,20 +6589,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p174-t274 pages=174 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25/05/2016 |  | 254 802 |  | 254 802 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p174-t382 pages=174 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6740,20 +6607,16 @@ DÉCRETS D'AVANCE
 | Total |  | 28 943 921 |  | 49 568 744 |  | 10 000 000 |  | 10 000 000 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p174-t514 pages=174 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25/03/2016 |  |  |  | 1 050 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p174-t622 pages=174 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6765,10 +6628,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 <!-- p. 175 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 175 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p175-t138 pages=175 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6784,10 +6645,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 6 672 000 | 0 | 6 125 351 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p175-t352 pages=175 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6805,10 +6664,8 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 | Total | 0 | 3 863 342 | 0 | 3 863 342 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p175-t592 pages=175 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6824,10 +6681,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2016.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p176-t352 pages=176 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p176-t352 pages=176 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -6844,10 +6700,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- p. 177 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 177 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p177-t147 pages=177 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p177-t147 pages=177 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -6862,10 +6717,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p178-t224 pages=178 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6886,10 +6739,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p178-t502 pages=178 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6939,10 +6790,8 @@ La prévision inscrite en LFI 2016 au titre des fonds de concours et attribution
 
 Compte tenu des rattachements tardifs de certains fonds de concours, un montant de 3 422 000 € en CP pour les CPER (dont 922 000 € de reports tardifs et 2 500 000 € non mis en place) a fait l’objet d’un report sur 2017 ; en termes d’attribution de produits (remboursements de prêts d'honneur), 316 048 € ont fait l’objet d’une demande de report sur 2017 en AE et en CP.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p179-t638 pages=179 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6972,7 +6821,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p180-t354 pages=180 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | PAP 2016 › Rappel du montant initial | Prévision 2016 › Autorisations d’engagement | Prévision 2016 › Crédits de paiement | Consommation 2016 › Autorisations d’engagement | Consommation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -6981,7 +6830,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p180-t464 pages=180 -->
-Consommation 2016
+- **Titre** : Consommation 2016
 
 | Autorisations d’engagement | Crédits de paiement |
 | --- | --- |
@@ -7027,10 +6876,9 @@ De 2015 à 2016, ce sont, hors fonds de concours, 275,80 M€ en autorisations d
 
 Sur l’exercice 2016, les dépenses exécutées (décrites au sein de l’action 02) ont été de 22,91 M€ en AE et de 17,88 M€ en CP.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p181-t298 pages=181 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p181-t298 pages=181 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7055,10 +6903,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 182 -->
 <!-- entete-page: 182 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p182-t161 pages=182 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -7069,7 +6915,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p182-t403 pages=182 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7106,10 +6952,8 @@ En LFI 2016, la dotation d’investissement du réseau des œuvres universitaire
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Aides directes
-
 <!-- tableau id=p184-t220 pages=184 -->
-ACTION N° 01 Aides directes
+- **Titre** : ACTION N° 01 Aides directes
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7123,10 +6967,8 @@ Un montant de 2 500 000 € est intégré à la prévision LFI, il correspond à
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p184-t431 pages=184 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7142,10 +6984,8 @@ Les crédits consommés indiqués en AE et en CP pour les « dépenses de foncti
 
 Les crédits de « subventions pour charges de service public » sont les crédits destinés au réseau des œuvres universitaires pour la couverture de la rémunération des personnels administratifs chargés de la gestion des aides directes dans les CROUS. L’écart constaté (-151 972 €) correspond à la réserve de précaution.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p184-t691 pages=184 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7238,10 +7078,8 @@ Les crédits inscrits en consommation (31 746 €) correspondent à des cordées
 <!-- p. 188 -->
 <!-- entete-page: 188 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ACTION N° 02 Aides indirectes
-
 <!-- tableau id=p188-t162 pages=188 -->
-ACTION N° 02 Aides indirectes
+- **Titre** : ACTION N° 02 Aides indirectes
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7253,10 +7091,8 @@ L’écart entre les crédits de prévision LFI et la réalisation est de – 6 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p188-t344 pages=188 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7274,10 +7110,8 @@ L’écart de 2 687 162 € en AE et en CP entre prévision et consommation corr
 
 Les subventions pour charges de service public correspondent, sur cette action, aux crédits versés par l’État au réseau des œuvres universitaires, pour 158,6 M€ en AE et en CP. Ces crédits couvrent les dépenses de fonctionnement du réseau, notamment dans le domaine du logement étudiant, de la restauration, de l’informatique du réseau ainsi que celles de la formation des personnels. Ils couvrent également la rémunération des personnels administratifs et pour partie celle des personnels ouvriers des CROUS.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p188-t681 pages=188 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7302,10 +7136,8 @@ Les dépenses totales effectuées au titre du CPER (fonds de concours compris), 
 
 - « Transferts aux autres collectivités » : 1,16 M€ en CP –« Dotations en fonds propres » : 16,03 M€ en AE et 6,52 M€ en CP soit un total de 22,91 M€ en AE et 17,88 M€ en CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p189-t444 pages=189 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7328,10 +7160,8 @@ De même en CP, l’écart de 1,37 M€ correspond, au-delà de la réserve de p
 <!-- p. 190 -->
 <!-- entete-page: 190 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p190-t150 pages=190 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7362,10 +7192,8 @@ La prévision LFI concerne les crédits destinés à l’investissement du rése
 
 - à des opérations CPER, à hauteur de 6,52 M€ qui ont été exécutées sur cette action et ce titre.
 
-### ACTION N° 03 Santé des étudiants et activités associatives, culturelles et sportives
-
 <!-- tableau id=p190-t512 pages=190 -->
-ACTION N° 03 Santé des étudiants et activités associatives, culturelles et sportives
+- **Titre** : ACTION N° 03 Santé des étudiants et activités associatives, culturelles et sportives
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7377,10 +7205,8 @@ L'écart entre les crédits de prévision LFI et la réalisation est de 13 103 1
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p190-t694 pages=190 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7423,10 +7249,8 @@ La consommation des crédits en AE et en CP regroupent les crédits alloués aux
 
 Les crédits réservés au réseau des œuvres universitaires dans le cadre des travaux immobiliers d’accessibilité (3,7 M€) et des activités culturelles (3,07 M€) y sont également intégrés. Un montant de 0,07 M€ correspondant à des crédits d’associations pour des établissements et 0,14 M€ à des erreurs d’imputation (cordées de la réussite) complètent cette consommation.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p191-t614 pages=191 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7468,10 +7292,8 @@ Un montant de 4,718 M€ est attribué à la Fédération française du sport un
 
 Enfin, des crédits destinés aux cordées de la réussite (0,988 M€), et des erreurs d’imputation sur les rentes (0,972 M€), viennent compléter la consommation de cette catégorie de crédits à hauteur de 1,960 M€.
 
-### ACTION N° 04 Pilotage et animation du programme
-
 <!-- tableau id=p192-t544 pages=192 -->
-ACTION N° 04 Pilotage et animation du programme
+- **Titre** : ACTION N° 04 Pilotage et animation du programme
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7483,10 +7305,8 @@ L’écart constaté entre la prévision et la réalisation s’élève à 7 693
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p192-t726 pages=192 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7502,10 +7322,8 @@ Les crédits inscrits dans cette catégorie sont destinés au Centre National de
 
 L’écart de -8,27 M€ en AE et en CP correspond à la réserve de précaution appliquée à la subvention versée à l’opérateur (-1,718 M€), à un mouvement de - 7 M€ de l’action 04 vers l’action 02, ainsi qu’à un décret de transfert de crédits pour 0,255 M€ pour couvrir une partie des rémunérations des apprentis recrutés dans le réseau des œuvres universitaires, un mouvement de gestion pour couvrir la gratification d’un stagiaire (1 588 €) et enfin, un complément de 191 160 € versé au titre du Parcours Professionnel, Carrières et Rémunérations (PPCR).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p193-t302 pages=193 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7514,10 +7332,8 @@ DÉPENSES D’INTERVENTION
 
 Ces crédits prévus en AE et en CP à hauteur de 3 000 € proviennent de la réserve parlementaire. Ces crédits ont été consommés sur l'action 03 où sont regroupés les crédits pour les associations.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p193-t450 pages=193 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7533,10 +7349,9 @@ Les crédits inscrits sont destinés à l’investissement du CNOUS en titre 7. 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p194-t233 pages=194 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p194-t233 pages=194 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7548,10 +7363,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p194-t460 pages=194 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2016 (3) › ETPT rémunérés par ce programme (2) | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2016 › ETPT rémunérés par ce programme (2) | Réalisation 2016 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7561,10 +7374,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p194-t635 pages=194 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -7603,10 +7414,9 @@ Le nombre d’emplois hors plafond se décompose en 161 ETPT emplois aidés et 7
 
 Le réseau des œuvres universitaires et scolaires, principal opérateur du programme « Vie étudiante », est composé de 29 établissements publics à caractère administratif dotés chacun de la personnalité juridique et d’une autonomie financière. Le décret n°2016-1042 du 29 juillet 2016 modifiant le décret n° 87-155 du 5 mars 1987 a permis de renouveler, préciser et élargir les missions des CROUS et du CNOUS ainsi que les conditions d’exercice de ces dernières. Le centre national des œuvres universitaires et scolaires (CNOUS) joue, dans ce cadre, un rôle de pilotage, d’animation et de contrôle du réseau. Il coordonne l’activité des 28 centres régionaux des œuvres universitaires et scolaires (CROUS) et intervient directement dans la répartition des moyens issus du programme 231 (subventions pour charges de service public et dotations en fonds propres). Les CROUS ont pour mission d’améliorer et de faciliter les conditions de vie et de travail des étudiants, notamment à travers l’hébergement, la restauration, l’animation de la vie de campus, l’action culturelle, le soutien aux initiatives étudiantes, l’action sociale, et l’instruction des demandes de bourses et d’aides financières des étudiants de l’enseignement supérieur et de ceux relevant d’autres ministères (ministère de la culture et de la communication et ministère chargé de l’agriculture). Sur l’hébergement, le chiffre d’affaires 2016 du réseau est en hausse de 3,1 % par rapport à 2015, à 481,8 M€. Cette hausse traduit l’action engagée par le gouvernement en faveur du logement étudiant (réhabilitation des résidences traditionnelles les plus vétustes et programme ambitieux de constructions nouvelles). Sur la restauration, le chiffre d’affaires principal est en baisse, à 186,5 M€ (-0,4 % par rapport à 2015). L’année 2016 a notamment été consacrée à la poursuite de la mutualisation des achats alimentaires qui, permet au réseau de réaliser des économies tout en accroissant sensiblement la qualité des produits et de l’offre proposés. Le réseau est également engagé, depuis plusieurs années déjà, dans une politique de renouvellement de son offre de restauration (développement des alternatives à la restauration universitaire traditionnelle : food trucks, cafétérias, offre de type « brasserie », sandwicheries…). Enfin, le réseau des œuvres est également chargé de la gestion d’aides directes aux étudiants. Il instruit ainsi les demandes de bourses sur critères sociaux et, plus largement, prend en charge toute la phase amont de la mise en paiement des bourses. Au 31 décembre 2016, le nombre de demandes de  bourse/logement déposées via le dossier social étudiant (DSE) et traitées par les CROUS a augmenté de 1,8 % (1 128 346 demandes saisies contre 1 108 727 au 31 décembre 2015).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p196-t644 pages=196 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p196-t644 pages=196 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7662,7 +7472,7 @@ En complément de ces subventions, le réseau a bénéficié des crédits non bu
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p198-t154 pages=198 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7680,7 +7490,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p198-t368 pages=198 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7886,8 +7696,9 @@ Par rapport à l’exécution 2015 (apport au fonds de roulement de 20,6 M€), 
 
 Avertissement
 
-<!-- tableau id=p203-t264 pages=203 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p203-t264 pages=203 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7994,10 +7805,9 @@ L’écart entre la prévision (BI 2016 : 29,9 M€) et la réalisation s’él�
 <!-- p. 206 -->
 <!-- entete-page: 206 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2016 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p206-t162 pages=206 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p206-t162 pages=206 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -8009,7 +7819,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 44 331 | 44 331 | 43 953 | 43 953 |
 <!-- /tableau -->
 
-<!-- tableau id=p206-t289 pages=206 unite="(en milliers d’euros)" -->
+<!-- tableau id=p206-t289 pages=206 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 988 154 | 979 298 |
@@ -8033,10 +7845,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 50 574
 
 Si les comptes 2016 devaient pouvoir être produits en mode GBCP, le réseau des œuvres fait partie de la vague 2 de la bascule au mode GBCP : l’outil de gestion comptable des CROUS a fonctionné en mode RGCP en 2016. Aussi, les tableaux de l’annexe GBCP comporte des approximations qui rendent l’analyse de leur consolidation difficile, notamment pour l’évolution des autorisations d’engagement.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p206-t608 pages=206 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p206-t608 pages=206 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -8054,7 +7865,9 @@ Si les comptes 2016 devaient pouvoir être produits en mode GBCP, le réseau des
 <!-- p. 207 -->
 <!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 231 Vie étudiante 207 -->
 
-<!-- tableau id=p207-t126 pages=207 unite="(en milliers d’euros)" -->
+<!-- tableau id=p207-t126 pages=207 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 6 833 |
@@ -8068,10 +7881,9 @@ Si les comptes 2016 devaient pouvoir être produits en mode GBCP, le réseau des
 | Total des financements | 217 845 | 250 784 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p207-t343 pages=207 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p207-t343 pages=207 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -8173,7 +7985,7 @@ Les objectifs de ce programme sont particulièrement ambitieux et ont été éno
 ### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p213-t308 pages=213 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8226,7 +8038,7 @@ La présence de la science française au meilleur niveau international se manife
 La construction de l’Espace européen de la recherche et son articulation avec la collaboration budgétaire en matière de recherche (programme-cadre « Horizon 2020 ») ont permis un rattrapage scientifique important de certains de ses États membres, favorisant la construction d’infrastructures et la co-signature de publications de travaux de recherche menés conjointement. Ces évolutions, provenant notamment de pays dont les productions scientifiques sont quantitativement nettement moindres que celles de la France, induisent une image de moindre dynamique de la production française, contredite par la progression du nombre absolu de publications françaises. Toutefois, l’implication forte de la recherche française dans les projets collaboratifs avec des partenaires européens, permet de contenir cette tendance.
 
 <!-- tableau id=p215-t250 pages=215 -->
-Part européenne de certains pays et évolution :
+- **Titre** : Part européenne de certains pays et évolution :
 
 | Part européenne ( %) de publications (y compris lettres et sciences humaines) | 2010 | 2012 | évolution 2012/2010 ( %) | 2013 | Évolution 2013/2010 ( %) | 2014 | Évolution 2014/2010 ( %) | 2015 | Evolution 2015/2010 ( %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8249,7 +8061,7 @@ Enfin, si on examine l'évolution de la position de la France dans l'espace euro
 ### INDICATEUR 2.1 Part des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p215-t691 pages=215 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8267,7 +8079,7 @@ Mode de calcul : pour le 2e sous indicateur, le pourcentage est obtenu en divisa
 ### INDICATEUR 2.2 Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p216-t344 pages=216 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8282,7 +8094,7 @@ Mode de calcul : le pourcentage est obtenu en divisant la recette nette réalis�
 ### INDICATEUR 2.3 Mesures de l'impact du crédit d'impôt recherche (CIR)
 
 <!-- tableau id=p216-t705 pages=216 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Dépenses de R&D privée supplémentaires par euro de crédit d'impôt recherche | Unité ratio | 2014 Réalisation › >=1 | 2015 Réalisation › >=1 | 2016 Prévision PAP 2016 › >=1 | 2016 Prévision actualisée PAP 2017 › >=1 | 2016 Réalisation › >=1 | 2017 Cible PAP 2016 › >=1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8332,7 +8144,7 @@ Les entreprises de leur côté sont symétriquement incitées à accroître leur
 ### INDICATEUR 3.1 Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne
 
 <!-- tableau id=p218-t604 pages=218 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8360,7 +8172,7 @@ Sous indicateur « Taux de sélection des projets des équipes françaises » : 
 ### INDICATEUR 3.2 Part du PCRD attribuée à des équipes françaises
 
 <!-- tableau id=p219-t466 pages=219 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8377,7 +8189,7 @@ La réalisation 2014 prend en compte la totalité des projets du 7 e PCRD, qui e
 ### INDICATEUR 3.3 Part des articles co-publiés avec un pays membre de l'Union européenne (UE 28) dans les articles des opérateurs du programme
 
 <!-- tableau id=p220-t183 pages=220 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8414,7 +8226,7 @@ Dans ce cadre, et alors que nous n’en sommes encore qu’au début d’Horizon
 ### INDICATEUR 4.1 Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires
 
 <!-- tableau id=p221-t548 pages=221 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8440,7 +8252,7 @@ Nombre de chercheurs de pays tiers accueillis temporairement : le critère du vi
 ### INDICATEUR 4.2 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- tableau id=p222-t307 pages=222 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8475,10 +8287,8 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p224-t255 pages=224 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8514,10 +8324,8 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- p. 225 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 225 -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p225-t256 pages=225 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8555,10 +8363,8 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p226-t255 pages=226 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8591,10 +8397,8 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- p. 227 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 227 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p227-t256 pages=227 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8627,10 +8431,8 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- p. 228 -->
 <!-- entete-page: 228 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p228-t237 pages=228 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8651,10 +8453,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p228-t578 pages=228 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2015 | Autorisations d’engagement › Prévues en LFI pour 2016 | Autorisations d’engagement › Ouvertes en 2016 | Crédits de paiement › Ouverts en 2015 | Crédits de paiement › Prévus en LFI pour 2016 | Crédits de paiement › Ouverts en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8668,50 +8468,40 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p229-t274 pages=229 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25/05/2016 |  | 673 579 |  | 673 579 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p229-t382 pages=229 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/12/2016 |  | 35 238 435 |  | 2 111 403 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'ANNULATION
-
 <!-- tableau id=p229-t491 pages=229 -->
-DÉCRETS D'ANNULATION
+- **Titre** : DÉCRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 23/12/2016 |  |  |  |  |  | 60 520 |  | 60 520 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p229-t600 pages=229 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25/03/2016 |  | 109 849 |  | 82 242 924 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p229-t708 pages=229-230 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8730,20 +8520,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 230 -->
 <!-- entete-page: 230 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p230-t281 pages=230 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2016 |  |  |  |  |  | 6 502 914 |  | 6 502 914 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p230-t389 pages=230 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8759,10 +8545,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2016.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p231-t352 pages=231 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p231-t352 pages=231 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -8780,10 +8565,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p232-t224 pages=232 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8818,10 +8601,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p232-t697 pages=232 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8876,10 +8657,8 @@ Par arrêté du 23 décembre 2016 a été annulé un trop perçu de fond de conc
 <!-- p. 234 -->
 <!-- entete-page: 234 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p234-t138 pages=234 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8914,7 +8693,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p234-t627 pages=234 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | PAP 2016 › Rappel du montant initial | Prévision 2016 › Autorisations d’engagement | Prévision 2016 › Crédits de paiement | Consommation 2016 › Autorisations d’engagement | Consommation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -8923,7 +8702,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p234-t737 pages=234 -->
-Consommation 2016
+- **Titre** : Consommation 2016
 
 | Autorisations d’engagement | Crédits de paiement |
 | --- | --- |
@@ -8939,10 +8718,9 @@ Le tableau ci-dessus présente les crédits CPER portés par l’action 1 (y com
 
 Les investissements réalisés par l’État, les régions, les autres collectivités territoriales et l’Union européenne dans les domaines de l’enseignement supérieur, de la recherche et de l’innovation (ESRI) doivent œuvrer à un rapprochement des trois piliers formation, recherche et innovation et participer ainsi, au sein d’une société de la connaissance, au renforcement de la compétitivité et de l’attractivité des territoires. Les engagements directement inscrits au sein de l’action 1 du programme 172, qui s’établissent à 207,813 M€ sur 2015-2020, se répartissent comme suit : 32,650 M€ pour le financement des structures labellisées de transfert et de diffusion technologique (sous-action 6), 173,163 M€ pour le financement de programmes de recherche et de développement technologique (sous-action 3). S’y ajoutent 2 M€ pour les collectivités d’outre-mer. En 2016, sur l’action 1, 40,82 M€ d’AE ont été engagées et 38,98 M€ de CP payés. Les organismes de recherche se sont engagés à contribuer au CPER 2015-2020 à hauteur de 170,068 M€ ce qui constitue une part importante de leurs investissements. Les plus importants contributeurs sont le CNRS (50,358 M€), le CEA (47,908 M€), l’INRA (27,929 M€), l’INSERM (19,003 M€) et l’INRIA (10,725 M€). En 2016, les opérateurs du programme 172 ont engagé 27,419 M€ et payé 26,127 M€.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p235-t600 pages=235-236 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p235-t600 pages=235-236 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8998,10 +8776,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 237 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 237 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p237-t161 pages=237 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -9012,7 +8788,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p237-t403 pages=237 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9049,10 +8825,8 @@ Concernant l’évaluation des CP à ouvrir en 2017 et au-delà pour la couvertu
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Pilotage et animation
-
 <!-- tableau id=p239-t220 pages=239 -->
-ACTION N° 01 Pilotage et animation
+- **Titre** : ACTION N° 01 Pilotage et animation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9060,10 +8834,8 @@ ACTION N° 01 Pilotage et animation
 | Crédits de paiement |  | 151 814 581 | 151 814 581 |  | 175 300 915 | 175 300 915 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p239-t331 pages=239 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9071,10 +8843,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public | 14 006 769 | 39 469 102 | 14 006 769 | 39 091 464 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p239-t452 pages=239 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9084,10 +8854,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 9 479 899 | 28 835 682 | 9 479 899 | 30 767 645 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p239-t586 pages=239 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9255,10 +9023,8 @@ Le ministère a soutenu plusieurs opérations :
 <!-- p. 246 -->
 <!-- entete-page: 246 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ACTION N° 02 Agence nationale de la recherche
-
 <!-- tableau id=p246-t162 pages=246 -->
-ACTION N° 02 Agence nationale de la recherche
+- **Titre** : ACTION N° 02 Agence nationale de la recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9270,10 +9036,8 @@ L’action 02 du programme 172 porte les crédits de fonctionnement (titre 3) et
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p246-t397 pages=246 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9283,10 +9047,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits finalement versés à l’ANR en 2016 au titre des dépenses de fonctionnement s’élèvent à 28,781 M€ (AE=CP). L’écart constaté correspond à l’application sur les crédits de titre 3 d’une réserve de précaution d’un montant de 1,207 M€. Le montant de 3 843 € en AE et CP figurant en dépenses de fonctionnement autres que celles de personnel (catégorie 31) correspondent à des frais de fonctionnement des DRRT imputés par erreur sur l’action 02 (ils auraient dû l’être sur l’action 01).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p246-t619 pages=246 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9304,10 +9066,8 @@ Les crédits finalement versés à l’ANR en 2016 au titre des dépenses d’in
 <!-- p. 247 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 247 -->
 
-### ACTION N° 11 Recherches interdisciplinaires et transversales
-
 <!-- tableau id=p247-t175 pages=247 -->
-ACTION N° 11 Recherches interdisciplinaires et transversales
+- **Titre** : ACTION N° 11 Recherches interdisciplinaires et transversales
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9319,10 +9079,8 @@ Le montant des crédits votés en LFI 2016 sur l’action 11 du programme 172 é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p247-t369 pages=247 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9351,10 +9109,8 @@ et à 57,926 M€ en CP :
 
 - au débasage de 0,148 M€ sur la dotation du CEA au titre du financement du GIP RENATER
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p247-t705 pages=247 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9366,10 +9122,8 @@ Des amendements majorants de 2 000 € les crédits de titre 6 de l’action 11 
 <!-- p. 248 -->
 <!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ACTION N° 12 Diffusion, valorisation et transfert des connaissances et des technologies
-
 <!-- tableau id=p248-t162 pages=248 -->
-ACTION N° 12 Diffusion, valorisation et transfert des connaissances et des technologies
+- **Titre** : ACTION N° 12 Diffusion, valorisation et transfert des connaissances et des technologies
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9381,10 +9135,8 @@ Le montant des crédits votés en LFI 2016 sur l’action 12 du programme 172 é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p248-t356 pages=248 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9430,10 +9182,8 @@ L’écart constaté pour le CNRS s’explique par :
 
 - l’annulation de 4,440 M€ en AE de la dotation du CNRS.
 
-### ACTION N° 13 Grandes infrastructures de recherche
-
 <!-- tableau id=p249-t289 pages=249 -->
-ACTION N° 13 Grandes infrastructures de recherche
+- **Titre** : ACTION N° 13 Grandes infrastructures de recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9445,10 +9195,8 @@ Le montant des crédits votés en LFI 2016 sur l’action 13 du programme 172 é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p249-t483 pages=249 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9477,10 +9225,8 @@ Le détail des dépenses exécutées par les opérateurs, par TGIR et par nature
 <!-- p. 251 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 251 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p251-t149 pages=251 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9489,10 +9235,8 @@ DÉPENSES D’INTERVENTION
 
 Le montant des crédits votés en LFI 2016 à destination de la société civile GENCI était de 14,700 M€ (AE=CP). Les crédits finalement versés à la société civile GENCI en 2016 s’élèvent à 14,700 M€ en AE et CP.
 
-### ACTION N° 14 Moyens généraux et d'appui à la recherche
-
 <!-- tableau id=p251-t326 pages=251 -->
-ACTION N° 14 Moyens généraux et d'appui à la recherche
+- **Titre** : ACTION N° 14 Moyens généraux et d'appui à la recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9504,10 +9248,8 @@ Le montant des crédits votés en LFI 2016 sur l’action 14 du programme 172 é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p251-t536 pages=251 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9541,10 +9283,8 @@ Les écarts observés par rapport à la LFI correspondent :
 
 - au redéploiement de la subvention du CIRAD destinés à couvrir des dépenses d’investissement de l’opérateur (dotations en fonds propres, titre 7) pour un montant de 2,600 M€.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p252-t671 pages=252 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9556,10 +9296,8 @@ Le montant de 2,600 M€ en AE et en CP provient d’un redéploiement de la sub
 <!-- p. 253 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 253 -->
 
-### ACTION N° 15 Recherches scientifiques et technologiques en sciences de la vie et de la santé
-
 <!-- tableau id=p253-t162 pages=253 -->
-ACTION N° 15 Recherches scientifiques et technologiques en sciences de la vie et de la santé
+- **Titre** : ACTION N° 15 Recherches scientifiques et technologiques en sciences de la vie et de la santé
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9571,10 +9309,8 @@ Le montant des crédits votés en LFI 2016 sur l’action 15 du programme 172 é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p253-t372 pages=253 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9596,10 +9332,8 @@ L’écart observé sur la dotation à GENOPOLE correspond à l’application de
 <!-- p. 254 -->
 <!-- entete-page: 254 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p254-t138 pages=254 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9616,10 +9350,8 @@ Le montant des crédits votés en LFI 2016 à destination des fondations de rech
 
 - à des appels à contribution des organisations internationales supérieurs de 4,380 M€ aux montants votés en LFI et donc couverts par un dégel de la réserve de précaution constituée au programme ;
 
-### ACTION N° 16 Recherches scientifiques et technologiques en sciences et techniques de l'information
-
 <!-- tableau id=p254-t662 pages=254 -->
-ACTION N° 16 Recherches scientifiques et technologiques en sciences et techniques de l'information
+- **Titre** : ACTION N° 16 Recherches scientifiques et technologiques en sciences et techniques de l'information
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9634,10 +9366,8 @@ Le montant des crédits votés en LFI 2016 sur l’action 16 du programme 172 é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p255-t182 pages=255 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9654,10 +9384,8 @@ Les crédits finalement versés aux opérateurs en 2016 au titre des dépenses d
 
 - CNRS : 660,350 M€, – CEA : 213,303 M€, – INRIA : 93,626 M€. L’écart constaté sur le CNRS s’explique par le décalage sur 2016 du versement de CP 2015. Un report sur 2017 de CP 2016 est également intervenu sur la dotation du CNRS.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p255-t537 pages=255 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9688,10 +9416,8 @@ Les écarts constatés s’expliquent par :
 <!-- p. 256 -->
 <!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ACTION N° 17 Recherches scientifiques et technologiques dans le domaine de l'énergie
-
 <!-- tableau id=p256-t175 pages=256 -->
-ACTION N° 17 Recherches scientifiques et technologiques dans le domaine de l'énergie
+- **Titre** : ACTION N° 17 Recherches scientifiques et technologiques dans le domaine de l'énergie
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9703,10 +9429,8 @@ Le montant des crédits votés en LFI 2016 sur l’action 17 du programme 172 é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p256-t380 pages=256 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9729,10 +9453,8 @@ Le montant des crédits votés en LFI 2016 à destination des opérateurs était
 
 Le montant de 447 € (AE=CP) en dépense de fonctionnement autres que celles de personnel (catégorie 31) correspond à des frais de fonctionnement des DRRT imputés par erreur sur l’action 17 (ils auraient dû l’être sur l’action 01).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p257-t282 pages=257 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9758,10 +9480,8 @@ Le montant des crédits votés à destination des organisations internationales 
 <!-- p. 258 -->
 <!-- entete-page: 258 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ACTION N° 18 Recherches scientifiques et technologiques dans le domaine de l'environnement
-
 <!-- tableau id=p258-t162 pages=258 -->
-ACTION N° 18 Recherches scientifiques et technologiques dans le domaine de l'environnement
+- **Titre** : ACTION N° 18 Recherches scientifiques et technologiques dans le domaine de l'environnement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9773,10 +9493,8 @@ Le montant des crédits votés en LFI 2016 sur l’action 18 du programme 172 é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p258-t369 pages=258 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9802,10 +9520,8 @@ Les crédits finalement versés aux opérateurs en 2016 au titre des dépenses d
 
 - l’application d’une réserve de précaution de 0,996 M€ sur la dotation de l’IPEV (AE=CP).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p259-t292 pages=259 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9822,10 +9538,8 @@ Le montant des crédits votés à destination des opérateurs s’élevait à 26
 
 - à des appels à contribution des organisations internationales supérieurs de 13,465 M€ aux montants votés en LFI et donc couverts par un dégel de la réserve de précaution constituée au programme.
 
-### ACTION N° 19 Recherches scientifiques et technologiques en sciences humaines et sciences sociales
-
 <!-- tableau id=p259-t618 pages=259 -->
-ACTION N° 19 Recherches scientifiques et technologiques en sciences humaines et sciences sociales
+- **Titre** : ACTION N° 19 Recherches scientifiques et technologiques en sciences humaines et sciences sociales
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9840,10 +9554,8 @@ Le montant des crédits voté en LFI 2016 sur l’action 19 du programme 172 ét
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p260-t182 pages=260 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9860,10 +9572,8 @@ et à 388,507 M€ en CP :
 
 - CIRAD : 8,604 M€, – CNRS : 304,080 M€, – IFREMER : 5,564 M€, – INRA : 33,774 M€, – IRD : 18,172 M€, – IRSTEA : 9,437 M€, – INED : 8,884 M€. L’écart constaté sur le CNRS s’explique par le décalage sur 2016 du versement de CP 2015. Un report sur 2017 du versement de CP 2016 est également intervenu sur la dotation du CNRS.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p260-t685 pages=260 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9877,10 +9587,9 @@ Le montant des crédits votés en LFI 2016 à destination du CEPREMAP était de 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p261-t233 pages=261 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p261-t233 pages=261 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9895,10 +9604,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p262-t198 pages=262 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2016 (3) › ETPT rémunérés par ce programme (2) | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2016 › ETPT rémunérés par ce programme (2) | Réalisation 2016 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9926,10 +9633,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 263 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 263 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p263-t138 pages=263 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -10012,10 +9717,9 @@ Compte tenu de la capacité d’autofinancement de l’établissement de 257 260
 
 Le fonds de roulement au 31 décembre 2016 s’établit à 1 168 238,48 €.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p265-t611 pages=265 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p265-t611 pages=265 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10030,7 +9734,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p266-t154 pages=266 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10048,7 +9752,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p266-t368 pages=266 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -10067,8 +9771,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p266-t610 pages=266 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p266-t610 pages=266 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10090,10 +9795,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 267 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 267 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p267-t175 pages=267 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p267-t175 pages=267 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -10105,7 +9809,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- tableau id=p267-t302 pages=267 unite="(en milliers d’euros)" -->
+<!-- tableau id=p267-t302 pages=267 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 1 555 | 1 556 |
@@ -10124,10 +9830,9 @@ Solde budgétaire (déficit)       (D2 = B - C)
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p267-t572 pages=267 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p267-t572 pages=267 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -10145,7 +9850,9 @@ Solde budgétaire (déficit)       (D2 = B - C)
 <!-- p. 268 -->
 <!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
-<!-- tableau id=p268-t126 pages=268 unite="(en milliers d’euros)" -->
+<!-- tableau id=p268-t126 pages=268 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 193 |
@@ -10159,10 +9866,9 @@ Solde budgétaire (déficit)       (D2 = B - C)
 | Total des financements | 0 | 193 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p268-t343 pages=268 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p268-t343 pages=268 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -10203,10 +9909,9 @@ La composante 3 « Construction de l’EER et Attractivité » représente 15,7 
 
 La composante 4 « Impact Économique de la Recherche » représente 30,1 % des financements alloués aux 4 composantes avec 155,1 M€ d’autorisations d’engagement.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p269-t337 pages=269 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p269-t337 pages=269 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10219,7 +9924,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p269-t506 pages=269 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10240,7 +9945,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p270-t130 pages=270 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -10261,8 +9966,9 @@ L’ANR constate sur l’exercice 2016 un résultat négatif de 146,3 M€ contr
 
 Avertissement
 
-<!-- tableau id=p270-t445 pages=270 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p270-t445 pages=270 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10287,10 +9993,9 @@ Le compte financier (le comptable) intègre des écritures d’inventaires telle
 <!-- p. 271 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 271 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p271-t149 pages=271 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p271-t149 pages=271 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -10302,7 +10007,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 555 | 555 | 594 | 594 |
 <!-- /tableau -->
 
-<!-- tableau id=p271-t276 pages=271 unite="(en milliers d’euros)" -->
+<!-- tableau id=p271-t276 pages=271 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 550 264 | 551 720 |
@@ -10359,10 +10066,9 @@ L’enveloppe de fonctionnement (hors amortissements) s’élève à 16 M€, en
 
 L’enveloppe d’investissement représente 1.3 M€ en autorisations d’engagement pour un BI proposé à 1,9 M€. Cette sous exécution provient du décalage d’une partie des projets liés aux systèmes d’information sur 2017 (Chorus pro, déploiement du module recettes dans SAP, …). En 2016, les engagements ont concerné, pour l’essentiel, l’évolution des logiciels de gestion et plus particulièrement 0,3 M€ de spécifications fonctionnelles du SIM et 0,27 M€ de maintenance évolutive et réglementaire sur le SIBC.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p272-t594 pages=272 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p272-t594 pages=272 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -10380,7 +10086,9 @@ L’enveloppe d’investissement représente 1.3 M€ en autorisations d’engag
 <!-- p. 273 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 273 -->
 
-<!-- tableau id=p273-t126 pages=273 unite="(en milliers d’euros)" -->
+<!-- tableau id=p273-t126 pages=273 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -10394,10 +10102,9 @@ L’enveloppe d’investissement représente 1.3 M€ en autorisations d’engag
 | Total des financements | 11 108 | 54 863 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p273-t343 pages=273 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p273-t343 pages=273 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -10416,7 +10123,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p273-t573 pages=273 -->
-En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10428,7 +10135,7 @@ En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 Dans le cadre du premier Programme d’investissements d’Avenir (PIA1), l’ANR est le principal opérateur intermédiaire chargé de la gestion des crédits : sur les 35 Md€ ouverts par la Loi de finances rectificative du 9 mars 2010, 22,8 Md€ transitent par l’ANR dont 18,7 Md€ de dotations non consommables et 3,8 Md€ de dotations consommables.
 
 <!-- tableau id=p273-t719 pages=273 -->
-En tant qu'opérateur intermédiaire PIA 2 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 2 (en milliers d’euros)
 
 | Crédits reçus en 2015 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10481,10 +10188,9 @@ Enfin, le BRGM a cherché à inscrire l’ensemble de ses démarches d’ouvertu
 <!-- p. 275 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 275 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p275-t157 pages=275 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p275-t157 pages=275 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10516,7 +10222,7 @@ Le montant de la subvention pour charges de service public est stable par rappor
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p275-t580 pages=275 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10537,7 +10243,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 276 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p276-t130 pages=276 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -10558,8 +10264,9 @@ La baisse des ressources d’exploitation constatée (sur les contrats et conven
 
 Avertissement
 
-<!-- tableau id=p276-t554 pages=276 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p276-t554 pages=276 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10582,10 +10289,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 277 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 277 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p277-t148 pages=277 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p277-t148 pages=277 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -10604,7 +10310,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p277-t406 pages=277 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -10614,7 +10320,7 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- tableau id=p277-t504 pages=277 -->
-En tant qu'opérateur intermédiaire PIA 2 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 2 (en milliers d’euros)
 
 | Crédits reçus en 2015 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10624,7 +10330,7 @@ En tant qu'opérateur intermédiaire PIA 2 (en milliers d’euros)
 (1) Sur la base des conventions d’attribution signées du CGI. (2) Reprise des données figurant au PAP 2017. (3) Consommation de l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- tableau id=p277-t628 pages=277 -->
-En tant que bénéficiaire final PIA 2 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -10645,10 +10351,9 @@ Le CEA a développé pour la technologie FDSOI (Fully depleted silicon on insula
 <!-- p. 279 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 279 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p279-t144 pages=279 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p279-t144 pages=279 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10681,7 +10386,7 @@ Concernant le programme 172 :
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p280-t154 pages=280 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10699,7 +10404,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p280-t368 pages=280 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -10763,8 +10468,9 @@ Les dépenses décaissables du budget civil de 2016 s’établissent à 2 628,2 
 
 Avertissement
 
-<!-- tableau id=p281-t688 pages=281-282 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p281-t688 pages=281-282 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10823,10 +10529,9 @@ Par destination, les dépenses se répartissent entre :
 
 - 1,0 M€ sur le projet CENALT (centre d’alerte aux tsunamis).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p282-t659 pages=282 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p282-t659 pages=282 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -10844,7 +10549,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p283-t178 pages=283 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -10854,7 +10559,7 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- tableau id=p283-t291 pages=283 -->
-En tant que bénéficiaire final PIA 2 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -10884,10 +10589,9 @@ Le ministère ivoirien de l’Enseignement supérieur et de la Recherche scienti
 
 En début 2016, le Cirad a été évalué. Le rapport du HCERES conforte la place originale du Cirad qui gagnerait à être plus visible à l’international, relève son engagement au Sud, son dynamisme, la solidité de ses partenariats ainsi que sa production scientifique et sa participation à la formation par la recherche. Il conclut sur des recommandations, en particulier la consolidation de son modèle économique, l’explicitation de la stratégie de certains de nos dispositifs, une plus grande intégration aux débats internationaux et une réflexion sur la déontologie et la parité. En 2016, l’évaluation des dispositifs de recherche et de formation en partenariat, dont le Cirad est membre, a débuté, avec 11 dispositifs en partenariat  évalués. Le conseil des ministres a renouvelé Michel Eddi dans sa fonction de président du conseil d'administration du Cirad, pour un mandat de cinq ans. Dans le même temps, la Direction Générale Déléguée à la Recherche et à la Stratégie a été confiée à Jean-Luc Khalfaoui et le Conseil Scientifique du Cirad est renouvelé : Mme Christine Cherbut (Inra) en assure la présidence pour trois ans.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p284-t639 pages=284 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p284-t639 pages=284 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10922,7 +10626,7 @@ Par ailleurs, un complément de subvention de 14 000 € a été accordé au CIR
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p285-t374 pages=285 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10940,7 +10644,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p285-t587 pages=285 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11046,8 +10750,9 @@ Les investissements réalisés s’élèvent à 10,7 M€ contre 8,6 M€ au BI.
 
 Avertissement
 
-<!-- tableau id=p288-t184 pages=288 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p288-t184 pages=288 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11067,10 +10772,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p288-t443 pages=288 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p288-t443 pages=288 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -11094,7 +10798,7 @@ L’écart entre le plafond d’emplois voté au BI et la réalisation (-4ETPT) 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p289-t150 pages=289 -->
-En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11104,7 +10808,7 @@ En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 (1) Sur la base des conventions d’attribution signées du CGI.
 
 <!-- tableau id=p289-t250 pages=289 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -11114,7 +10818,7 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- tableau id=p289-t365 pages=289 -->
-CIRAD- PIA en K€
+- **Titre** : CIRAD- PIA en K€
 
 | Programme ANR | Acronyme | Coordination du projet | BI 2016 | Réalisation 2016 | Ecart |
 | --- | --- | --- | --- | --- | --- |
@@ -11185,10 +10889,9 @@ Cette année encore, des personnels CNRS sont lauréats des plus hautes distinct
 
 Les mathématiques ont été à l’honneur, avec Claire Voisin, directrice de recherche CNRS et titulaire de la chaire Géométrie algébrique au Collège de France qui a reçu la médaille d’or 2016 du CNRS, mais aussi Vincent Calvez, chercheur CNRS (Unité de mathématiques pures et appliquées CNRS-ENS Lyon) et Hugo Duminil-Copin (laboratoire Alexander Grothendieck CNRS-IHES) distingués avec huit autres lauréats  par le Prix de la Société européenne de mathématiques.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p291-t291 pages=291 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p291-t291 pages=291 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11207,7 +10910,7 @@ La subvention pour charges de service public (SCSP) relevant du programme 172 (s
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p291-t551 pages=291 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11228,7 +10931,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 292 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p292-t130 pages=292 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11243,10 +10946,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 (1) soumis à l'approbation du conseil d'administration
 
-### COMPTE FINANCIER 2016 DE L’EPST
-
 <!-- tableau id=p292-t338 pages=292 -->
-COMPTE FINANCIER 2016 DE L’EPST
+- **Titre** : COMPTE FINANCIER 2016 DE L’EPST
 
 | Dépenses 2016 (en milliers d’euros) | Budget initial › AE | Budget initial › CP | Compte financier (1) › AE | Compte financier (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -11269,7 +10970,7 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- /tableau -->
 
 <!-- tableau id=p292-t587 pages=292 -->
-(1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
+- **Titre** : (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 | Recettes (en milliers d’euros) | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- |
@@ -11367,10 +11068,9 @@ Signées ». Le chantier démarré fin 2015 s’est déroulé pendant toute l’
 
 - Institut des Sciences Cognitives (ISC) – (0,328 M€) – 235 m² : ce projet consiste en une extension du Centre de Neurosciences Cognitives (CNC) installé à Bron. Le champ d’études du laboratoire traite des mécanismes cérébraux de la cognition et de ses dysfonctionnements. Les travaux se sont déroulés en 2016 pour s’achever en décembre.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p295-t351 pages=295 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p295-t351 pages=295 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -11385,7 +11085,9 @@ Signées ». Le chantier démarré fin 2015 s’est déroulé pendant toute l’
 | Total des besoins | 312 646 | 229 750 |
 <!-- /tableau -->
 
-<!-- tableau id=p295-t532 pages=295 unite="(en milliers d’euros)" -->
+<!-- tableau id=p295-t532 pages=295 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 11 714 |
@@ -11402,10 +11104,9 @@ Signées ». Le chantier démarré fin 2015 s’est déroulé pendant toute l’
 <!-- p. 296 -->
 <!-- entete-page: 296 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p296-t148 pages=296 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p296-t148 pages=296 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -11422,7 +11123,7 @@ Les dépenses de personnels (AE=CP) : 2 362,258 M€ de masse salariale (73,7 % 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p296-t394 pages=296 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -11527,10 +11228,9 @@ L'année 2016 a été marquée par :
 
 - Création et diffusion internationale d'une Newsletter (en anglais) publiée mensuellement.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p298-t653 pages=298 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p298-t653 pages=298 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11549,7 +11249,7 @@ La SCSP relevant du programme 172, affectée en totalité au compte de résultat
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p299-t168 pages=299 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11567,7 +11267,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p299-t381 pages=299 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11599,8 +11299,9 @@ L’écart s’explique par deux opérations pris en compte au niveau du tableau
 
 Avertissement
 
-<!-- tableau id=p300-t184 pages=300 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p300-t184 pages=300 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11634,10 +11335,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p300-t601 pages=300 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p300-t601 pages=300 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -11659,7 +11359,7 @@ Il y a eu en 2016, 0,25 ETPT mis à disposition à titre gratuit auprès du GIP 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p301-t202 pages=301 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -11699,10 +11399,9 @@ L’Ifremer a lancé une démarche en matière d’éthique. En effet, il se sai
 
 Enfin, l’Ifremer a, en 2016, été dans une situation particulière en raison du transfert du siège vers le campus de Plouzané, programmé pour 2019. L’année 2016 a été marquée par la conclusion d’un accord avec les organisations syndicales pour gérer les mobilités des personnels.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p302-t285 pages=302 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p302-t285 pages=302 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11725,7 +11424,7 @@ Les données relatives à la SCSP allouée au titre du programme 172 traduisent 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p302-t604 pages=302 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11746,7 +11445,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 303 -->
 
 <!-- tableau id=p303-t130 pages=303 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11802,8 +11501,9 @@ Outre les crédits mis en réserve au titre de la délocalisation du siège, l�
 
 Avertissement
 
-<!-- tableau id=p304-t605 pages=304 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p304-t605 pages=304 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11824,10 +11524,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 305 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 305 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p305-t149 pages=305 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p305-t149 pages=305 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -11839,7 +11538,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 986 | 986 | 986 | 986 |
 <!-- /tableau -->
 
-<!-- tableau id=p305-t276 pages=305 unite="(en milliers d’euros)" -->
+<!-- tableau id=p305-t276 pages=305 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 203 357 | 203 845 |
@@ -11861,10 +11562,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 198
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p305-t546 pages=305 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p305-t546 pages=305 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -11882,7 +11582,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 198
 <!-- p. 306 -->
 <!-- entete-page: 306 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
-<!-- tableau id=p306-t126 pages=306 unite="(en milliers d’euros)" -->
+<!-- tableau id=p306-t126 pages=306 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 2 656 |
@@ -11896,10 +11598,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 198
 | Total des financements | 6 088 | 39 094 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p306-t343 pages=306 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p306-t343 pages=306 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -11914,7 +11615,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p306-t538 pages=306 -->
-En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11924,7 +11625,7 @@ En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 (1) Sur la base des conventions d’attribution signées du CGI.
 
 <!-- tableau id=p306-t637 pages=306 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -12008,10 +11709,9 @@ Les dépenses de fonctionnement s’élèvent à 1 143 381 € soit 56,17 % des 
 
 Le fonds de roulement correspond à 75 jours de dépenses de l’IHEST soit 2,6 mois de fonctionnement, charges de personnel comprises (contre 78 jours en 2015).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p309-t195 pages=309 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p309-t195 pages=309 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12023,7 +11723,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p309-t352 pages=309 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12041,7 +11741,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p309-t565 pages=309 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -12063,8 +11763,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p310-t184 pages=310 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p310-t184 pages=310 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12078,10 +11779,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p310-t376 pages=310 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p310-t376 pages=310 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -12093,7 +11793,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 120 | 120 | 121 | 121 |
 <!-- /tableau -->
 
-<!-- tableau id=p310-t502 pages=310 unite="(en milliers d’euros)" -->
+<!-- tableau id=p310-t502 pages=310 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 2 046 | 1 972 |
@@ -12118,10 +11820,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 90 54
 <!-- p. 311 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 311 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p311-t150 pages=311 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p311-t150 pages=311 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -12136,7 +11837,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 90 54
 | Total des besoins | 90 | 62 |
 <!-- /tableau -->
 
-<!-- tableau id=p311-t332 pages=311 unite="(en milliers d’euros)" -->
+<!-- tableau id=p311-t332 pages=311 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -12150,10 +11853,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 90 54
 | Total des financements | 90 | 62 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p311-t549 pages=311 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p311-t549 pages=311 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -12191,10 +11893,9 @@ La dimension internationale de l’institut se manifeste sur plusieurs plans : 7
 <!-- p. 313 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 313 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p313-t157 pages=313 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p313-t157 pages=313 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12208,7 +11909,7 @@ Pour 2016, la dotation de l’État est en légère diminution (par rapport à 2
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p313-t376 pages=313 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12226,7 +11927,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p313-t589 pages=313 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -12252,10 +11953,8 @@ Pour les dépenses de personnel, l’écart de 0,982 M€ entre le budget initia
 
 Les réalisations relatives aux contrats et soutiens finalisés à l’activité de recherche ont été supérieures aux prévisions, en raison de la signature en fin d’année, de conventions, notamment par le projet Virage Dom (Violence et rapports de genres). L’écart entre la réalisation et la prévision sur la ligne « produits valorisés de l’activité de recherche » résulte de l’augmentation des recettes liées aux redevances (dues à une régularisation du versement des recettes 2014 et 2015 sur 2016). En conséquence de cette augmentation des recettes, le résultat budgétaire est finalement excédentaire de 577 K€, alors que le budget initial prévoyait un déficit de 2 041 K€.
 
-### COMPTE FINANCIER 2016 DE L’EPST
-
 <!-- tableau id=p314-t568 pages=314 -->
-COMPTE FINANCIER 2016 DE L’EPST
+- **Titre** : COMPTE FINANCIER 2016 DE L’EPST
 
 | Dépenses 2016 (en milliers d’euros) | Budget initial › AE | Budget initial › CP | Compte financier (1) › AE | Compte financier (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -12281,7 +11980,7 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 315 -->
 
 <!-- tableau id=p315-t134 pages=315 -->
-(1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
+- **Titre** : (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 | Recettes (en milliers d’euros) | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- |
@@ -12294,10 +11993,9 @@ COMPTE FINANCIER 2016 DE L’EPST
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p315-t322 pages=315 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p315-t322 pages=315 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -12312,7 +12010,9 @@ COMPTE FINANCIER 2016 DE L’EPST
 | Total des besoins | 2 058 | 1 800 |
 <!-- /tableau -->
 
-<!-- tableau id=p315-t503 pages=315 unite="(en milliers d’euros)" -->
+<!-- tableau id=p315-t503 pages=315 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 577 |
@@ -12329,10 +12029,9 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- p. 316 -->
 <!-- entete-page: 316 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p316-t148 pages=316 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p316-t148 pages=316 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -12357,7 +12056,7 @@ Les autres emplois en fonction concernent essentiellement des personnels enseign
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p316-t548 pages=316 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -12397,10 +12096,9 @@ Par ailleurs, l’INRA s’est engagé dans le développement et la mise en œuv
 
 - Concernant les appels d’offres européens, environ 30 % des chercheurs de l’Institut sont impliqués dans des projets européens, avec une participation en croissance continue (220 propositions en 2016). Les très bons résultats obtenus en 2016 concernent principalement les projets collaboratifs, (plus de 50 % de nos projets acceptés sur le défi 2 « bio-économie agriculture) avec notamment un fort taux de succès en coordination, soit 6/10 déposés, ce qui positionne l’Inra comme premier coordinateur de projets sur ce défi H2020.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p317-t628 pages=317 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p317-t628 pages=317 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12433,7 +12131,7 @@ S’agissant de la subvention du ministère chargé de l’agriculture, celle-ci
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p318-t368 pages=318 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12451,7 +12149,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p318-t581 pages=318 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -12475,10 +12173,8 @@ La baisse des subventions d’investissement est liée à la diminution des aide
 
 Les évolutions entre le budget initial et l’exécution 2016 relatifs aux charges de personnel et aux autres charges sont dus à un changement de méthodologie communiqué par la mission GBCP en décembre 2016. Dans le compte financier 2016, les comptes 63 sont désormais classés dans la section des charges de fonctionnement, et non plus dans la section des charges de personnel.
 
-### COMPTE FINANCIER 2016 DE L’EPST
-
 <!-- tableau id=p319-t256 pages=319 -->
-COMPTE FINANCIER 2016 DE L’EPST
+- **Titre** : COMPTE FINANCIER 2016 DE L’EPST
 
 | Dépenses 2016 (en milliers d’euros) | Budget initial › AE | Budget initial › CP | Compte financier (1) › AE | Compte financier (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -12501,7 +12197,7 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- /tableau -->
 
 <!-- tableau id=p319-t505 pages=319 -->
-(1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
+- **Titre** : (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 | Recettes (en milliers d’euros) | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- |
@@ -12517,10 +12213,9 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- p. 320 -->
 <!-- entete-page: 320 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p320-t150 pages=320 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p320-t150 pages=320 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -12535,7 +12230,9 @@ COMPTE FINANCIER 2016 DE L’EPST
 | Total des besoins | 94 319 | 79 060 |
 <!-- /tableau -->
 
-<!-- tableau id=p320-t332 pages=320 unite="(en milliers d’euros)" -->
+<!-- tableau id=p320-t332 pages=320 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 3 223 |
@@ -12555,10 +12252,9 @@ Dans le tableau détaillant les opérations pour compte de tiers fourni à l’a
 
 - La collecte et le reversement des taxes sur le chiffre d’affaires (32 154 en décaissements et 28 923 en encaissements).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p320-t637 pages=320 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p320-t637 pages=320 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -12582,7 +12278,7 @@ Le plafond des emplois a été globalement respecté par rapport à la prévisio
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p321-t230 pages=321 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -12663,10 +12359,9 @@ L’effectif des personnels « sous plafond » a atteint 1 591 ETPT en 2016 pour
 
 Le solde d’exécution budgétaire est négatif : -5,173 M€. Ce solde négatif est moins important que celui prévisionnellement voté au BI 2016 à savoir -8,037 M€ ceci s’expliquant par un moindre niveau d’exécution des dépenses (masse salariale limitative et non limitative ainsi que sur les OIP) par rapport au niveau des recettes encaissées sur la période de 2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p323-t224 pages=323 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p323-t224 pages=323 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12680,7 +12375,7 @@ La subvention pour charges de service public a connu une variation de -0,3 % par
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p323-t405 pages=323 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12698,7 +12393,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p323-t619 pages=323 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -12722,10 +12417,8 @@ La variation des produits est de 4,54 % entre le budget initial et le compte fin
 
 Par conséquent, la perte est moindre que celle prévue au budget initial 2016.
 
-### COMPTE FINANCIER 2016 DE L’EPST
-
 <!-- tableau id=p324-t278 pages=324 -->
-COMPTE FINANCIER 2016 DE L’EPST
+- **Titre** : COMPTE FINANCIER 2016 DE L’EPST
 
 | Dépenses 2016 (en milliers d’euros) | Budget initial › AE | Budget initial › CP | Compte financier (1) › AE | Compte financier (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -12748,7 +12441,7 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- /tableau -->
 
 <!-- tableau id=p324-t527 pages=324 -->
-(1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
+- **Titre** : (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 | Recettes (en milliers d’euros) | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- |
@@ -12766,10 +12459,9 @@ L’écart entre l’exécuté et le budget initial est relativement peu importa
 <!-- p. 325 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 325 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p325-t150 pages=325 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p325-t150 pages=325 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -12784,7 +12476,9 @@ L’écart entre l’exécuté et le budget initial est relativement peu importa
 | Total des besoins | 17 986 | 13 063 |
 <!-- /tableau -->
 
-<!-- tableau id=p325-t332 pages=325 unite="(en milliers d’euros)" -->
+<!-- tableau id=p325-t332 pages=325 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -12798,10 +12492,9 @@ L’écart entre l’exécuté et le budget initial est relativement peu importa
 | Total des financements | 17 986 | 13 063 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p325-t549 pages=325 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p325-t549 pages=325 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -12827,7 +12520,7 @@ Autres emplois (ETPT) en fonction dans l’opérateur : Les emplois mis à dispo
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p326-t219 pages=326 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -12866,7 +12559,7 @@ La dotation arbitrée en LFI 2016 s’élevait à 618,5 M€. Elle a été abond
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p327-t609 pages=327 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12887,7 +12580,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 328 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p328-t130 pages=328 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -12939,10 +12632,8 @@ Les recettes contractuelles recouvrent principalement :
 
 - les partenaires industriels, pour 18,7 M€. Le tableau des autorisations budgétaires affiche un solde budgétaire déficitaire en 2016 (-11,8 M€) inférieur à celui qui était prévu. Pour 2016, le tableau d’équilibre financier retrace les moyens financiers de couverture du solde budgétaire déficitaire exprimé ci-dessus. Sont présentés dans ce tableau les opérations de trésorerie réalisées par l’Inserm à savoir les contrats gérés pour compte de tiers (contrats coordonnés par l’Inserm dont notamment contrats européens, PIA…) et les encaissements et décaissements de TVA. La couverture du solde budgétaire déficitaire donne lieu à un prélèvement sur la trésorerie fléchée à hauteur de 8,5 M€ et un abondement de 11,7 M€ de la trésorerie globalisée, soit un impact global positif de 3,2 M€. L’analyse détaillée du compte de résultat et de la situation patrimoniale globale conduisent, pour 2016, à constater une variation positive du fonds de roulement et de la trésorerie entre l’exécution 2015 et 2016. Cette situation tient essentiellement aux décalages dans le temps entre les encaissements et les décaissements sur l’activité des contrats de recherche ainsi que la clôture précoce de la gestion 2016 dans la cadre de la montée de version du système d’information financier pour l’adapter aux nouvelles règles de la GBCP.
 
-### COMPTE FINANCIER 2016 DE L’EPST
-
 <!-- tableau id=p329-t490 pages=329 -->
-COMPTE FINANCIER 2016 DE L’EPST
+- **Titre** : COMPTE FINANCIER 2016 DE L’EPST
 
 | Dépenses 2016 (en milliers d’euros) | Budget initial › AE | Budget initial › CP | Compte financier (1) › AE | Compte financier (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -12983,10 +12674,9 @@ COMPTE FINANCIER 2016 DE L’EPST
 
 Le montant initial de la SCSP était de 608,4 M€ ; mais 8 M€ ont été versés en janvier 2017.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p330-t302 pages=330 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p330-t302 pages=330 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -13001,7 +12691,9 @@ Le montant initial de la SCSP était de 608,4 M€ ; mais 8 M€ ont été vers�
 | Total des besoins | 115 494 | 112 212 |
 <!-- /tableau -->
 
-<!-- tableau id=p330-t482 pages=330 unite="(en milliers d’euros)" -->
+<!-- tableau id=p330-t482 pages=330 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -13015,10 +12707,9 @@ Le montant initial de la SCSP était de 608,4 M€ ; mais 8 M€ ont été vers�
 | Total des financements | 115 494 | 112 212 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p330-t687 pages=330 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p330-t687 pages=330 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -13046,7 +12737,7 @@ La masse salariale globale se répartit entre :
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p331-t354 pages=331 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -13091,7 +12782,7 @@ Le montant de la SCSP s’élève à 20,630 M€ en 2016, en baisse de 3,8 % par
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p332-t414 pages=332 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13109,7 +12800,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p332-t628 pages=332 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -13135,8 +12826,9 @@ Concernant le tableau de financement abrégé La CAF dégagée en 2016 est bien 
 
 Avertissement
 
-<!-- tableau id=p333-t336 pages=333 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p333-t336 pages=333 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13157,10 +12849,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p333-t618 pages=333 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p333-t618 pages=333 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -13175,7 +12866,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 334 -->
 <!-- entete-page: 334 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
-<!-- tableau id=p334-t125 pages=334 unite="(en milliers d’euros)" -->
+<!-- tableau id=p334-t125 pages=334 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 22 133 | 24 967 |
@@ -13197,10 +12890,9 @@ Solde budgétaire (déficit)       (D2 = B - C)
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p334-t395 pages=334 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p334-t395 pages=334 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -13215,7 +12907,9 @@ Solde budgétaire (déficit)       (D2 = B - C)
 | Total des besoins | 0 | 2 910 |
 <!-- /tableau -->
 
-<!-- tableau id=p334-t576 pages=334 unite="(en milliers d’euros)" -->
+<!-- tableau id=p334-t576 pages=334 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 2 910 |
@@ -13232,10 +12926,9 @@ Solde budgétaire (déficit)       (D2 = B - C)
 <!-- p. 335 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 335 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p335-t148 pages=335 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p335-t148 pages=335 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -13256,7 +12949,7 @@ La réalisation en ETPT correspond à 96 % de la prévision. Les embauches sont 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p335-t468 pages=335 -->
-En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13266,7 +12959,7 @@ En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 (1) Sur la base des conventions d’attribution signées du CGI.
 
 <!-- tableau id=p335-t568 pages=335 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -13292,10 +12985,9 @@ Un autre projet majeur conduit en 2016 est la mise en place du nouveau système 
 
 Dans les domaines de la valorisation et d’innovation, 118 conventions de financement ont été signées avec le secteur privé pour un montant global cumulé de 5,6 M€. Une politique de rationalisation du portefeuille de brevets a été conduite avec l’abandon de brevets n’offrant aucune perspective commerciale. Plus d’une centaine de créateurs d’entreprises ont été accompagnés dans le cadre des dispositifs d’appui mis en place à l’IRD.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p336-t663 pages=336 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p336-t663 pages=336 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13314,7 +13006,7 @@ La sous-réalisation constatée pour la SCSP à hauteur de 42 K€ correspond à
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p337-t246 pages=337 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13332,7 +13024,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p337-t460 pages=337 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -13358,10 +13050,8 @@ S’agissant des charges de fonctionnement, la moindre réalisation de 3,35 M€
 <!-- p. 338 -->
 <!-- entete-page: 338 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
-### COMPTE FINANCIER 2016 DE L’EPST
-
 <!-- tableau id=p338-t138 pages=338 -->
-COMPTE FINANCIER 2016 DE L’EPST
+- **Titre** : COMPTE FINANCIER 2016 DE L’EPST
 
 | Dépenses 2016 (en milliers d’euros) | Budget initial › AE | Budget initial › CP | Compte financier (1) › AE | Compte financier (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -13384,7 +13074,7 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- /tableau -->
 
 <!-- tableau id=p338-t387 pages=338 -->
-(1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
+- **Titre** : (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 | Recettes (en milliers d’euros) | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- |
@@ -13397,10 +13087,9 @@ COMPTE FINANCIER 2016 DE L’EPST
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p338-t562 pages=338 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p338-t562 pages=338 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -13418,7 +13107,9 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- p. 339 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 339 -->
 
-<!-- tableau id=p339-t126 pages=339 unite="(en milliers d’euros)" -->
+<!-- tableau id=p339-t126 pages=339 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 379 | 3 221 |
@@ -13434,10 +13125,9 @@ COMPTE FINANCIER 2016 DE L’EPST
 
 L’absence d’outil de gestion adapté aux nouvelles normes de comptabilisation budgétaires pour la première année de mise en œuvre de la GBCP et le changement d’approche induite par la réforme en elle-même ont rendu incertaine la programmation des encaissements attendus sur ressources contractuelles, ce qui explique largement les écarts entre budget initial et exécution 2016.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p339-t405 pages=339 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p339-t405 pages=339 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -13460,7 +13150,7 @@ Ces emplois ne sont pas comptabilisés dans les effectifs affichés ci-dessus. P
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p339-t718 pages=339 -->
-En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13473,7 +13163,7 @@ En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 <!-- entete-page: 340 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p340-t128 pages=340 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -13503,10 +13193,9 @@ Au niveau des unités de recherche, il faut noter :
 <!-- p. 341 -->
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 341 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p341-t157 pages=341 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p341-t157 pages=341 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13527,7 +13216,7 @@ La subvention pour charges de service public du programme 172 évolue en raison 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p341-t440 pages=341 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13545,7 +13234,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p341-t654 pages=341 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -13583,10 +13272,8 @@ Les recettes nettes sur l’exercice 2016 sont d’un montant de 108,2 M€ tand
 
 Les SCSP de l’État s’élèvent à 80,53 M€ (contre 80,87 M€ en 2015). La diminution totale de 0,34 M€ est expliquée notamment par une correction de base relative à la contribution de l’IRSTEA au réseau informatique déployé par le GIP RENATER (-0,03 M€ sur la subvention allouée au titre du programme 172). S’agissant des autres recettes, les contrats et soutiens sont comptabilisés à hauteur de 23,42 M€ (contre 24,76 M€ en 2015), les produits de recherche et prestations de services sont cependant en hausse, à 2,81 M€ (contre 2,73 M€ en 2015). Les autres subventions et produits à hauteur de 1,42 M€ sont également en hausse (contre 1,11 M€ en 2015).
 
-### COMPTE FINANCIER 2016 DE L’EPST
-
 <!-- tableau id=p342-t627 pages=342-343 -->
-COMPTE FINANCIER 2016 DE L’EPST
+- **Titre** : COMPTE FINANCIER 2016 DE L’EPST
 
 | Dépenses 2016 (en milliers d’euros) | Budget initial › AE | Budget initial › CP | Compte financier (1) › AE | Compte financier (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -13612,7 +13299,7 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 343 -->
 
 <!-- tableau id=p343-t230 pages=343 -->
-(1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
+- **Titre** : (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 | Recettes (en milliers d’euros) | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- |
@@ -13641,10 +13328,9 @@ Elles se composent des :
 
 - Produits exceptionnels (62 645€, -428 658€ par rapport à 2015)
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p343-t572 pages=343 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p343-t572 pages=343 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -13662,7 +13348,9 @@ Elles se composent des :
 <!-- p. 344 -->
 <!-- entete-page: 344 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
-<!-- tableau id=p344-t126 pages=344 unite="(en milliers d’euros)" -->
+<!-- tableau id=p344-t126 pages=344 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -13676,10 +13364,9 @@ Elles se composent des :
 | Total des financements | 10 317 | 130 834 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p344-t343 pages=344 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p344-t343 pages=344 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -13696,7 +13383,7 @@ La consommation du plafond d’ETPT est arrêtée à 922,5 contre 935,4 ETPT en 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p344-t578 pages=344 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -13769,10 +13456,8 @@ Le CNES a par ailleurs été le promoteur de rencontres au niveau des chefs d’
 
 L’ensemble de ces activités a conduit la demande de financement d’Eumetsat à plus que doubler son niveau entre 2014 et 2019. Sur une proposition d’Eutelsat fortement soutenue par la France, le Conseil d’Eumetsat a finalement voté fin 2016 la mise en place d’un mécanisme de lissage budgétaire qui permettra de limiter la contribution française dans les trois prochaines années à un plafond proche de 70 M€ (au lieu de 90 M€).
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p348-t304 pages=348 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -13800,7 +13485,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p349-t308 pages=349 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13820,7 +13505,7 @@ Mode de calcul : Sous-indicateurs « Part française des publications… » La p
 ### INDICATEUR 1.2 Chiffre d'affaires à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années
 
 <!-- tableau id=p350-t193 pages=350 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13845,7 +13530,7 @@ Indicateur 1.1 (Production scientifique) La production scientifique française (
 ### INDICATEUR 2.1 Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
 <!-- tableau id=p351-t232 pages=351 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13859,7 +13544,7 @@ Sources des données : Arianespace Mode de calcul :le marché « ouvert » est c
 ### INDICATEUR 2.2 Coût moyen du lancement de satellites par le lanceur Ariane 5
 
 <!-- tableau id=p351-t465 pages=351 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13886,7 +13571,7 @@ Par ailleurs Arianespace a également bénéficié de l’appréciation du dolla
 ### INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p352-t386 pages=352 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13942,7 +13627,7 @@ Les revues d’exploitation de ces missions ont une nouvelle fois démontré la 
 ### INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p354-t256 pages=354 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13970,7 +13655,7 @@ S’agissant des satellites d’observation, le nombre de satellites ou d’inst
 ### INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p355-t232 pages=355 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13998,10 +13683,8 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p356-t255 pages=356 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14029,10 +13712,8 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 <!-- p. 357 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 357 -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p357-t256 pages=357 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14062,10 +13743,8 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p358-t255 pages=358 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -14087,10 +13766,8 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 | Total des AE consommées |  | 551 730 090 | 792 771 408 |  | 1 344 501 498 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p358-t533 pages=358 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -14115,10 +13792,8 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 <!-- p. 359 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 359 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p359-t237 pages=359 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14139,10 +13814,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p360-t274 pages=360 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14151,10 +13824,8 @@ DÉCRETS D'AVANCE
 | Total |  |  |  |  |  | 8 702 987 |  | 8 702 987 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p360-t405 pages=360 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14166,10 +13837,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p361-t224 pages=361 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14196,10 +13865,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p361-t591 pages=361 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14223,10 +13890,8 @@ Le décret n° 2016-732 du 2 juin 2016 portant ouverture et annulation de crédi
 
 Le décret n° 2016-1652 du 2 décembre 2016 portant ouverture et annulation de crédits à titre d'avance a annulé 3 702 987 € en AE et CP sur la réserve au programme.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p362-t260 pages=362 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14272,10 +13937,8 @@ Enfin, les besoins de l’ESA ont été couverts en totalité par un dégel de l
 <!-- p. 363 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 363 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p363-t161 pages=363 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -14286,7 +13949,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p363-t403 pages=363 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14312,10 +13975,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Développement de la technologie spatiale au service de la science
-
 <!-- tableau id=p364-t220 pages=364 -->
-ACTION N° 01 Développement de la technologie spatiale au service de la science
+- **Titre** : ACTION N° 01 Développement de la technologie spatiale au service de la science
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14325,10 +13986,8 @@ ACTION N° 01 Développement de la technologie spatiale au service de la science
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p364-t375 pages=364 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14337,10 +13996,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI était de 71,876 M€ en AE et CP sur l’action N° 01, à destination exclusive du CNES ; le montant versé est identique à celui de la programmation initiale.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p364-t509 pages=364 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14358,10 +14015,8 @@ Cet écart résulte du dégel en fin de gestion de 8,853 M€ allouée à l’ac
 <!-- p. 365 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 365 -->
 
-### ACTION N° 02 Développement de la technologie spatiale au service de l'observation de la terre
-
 <!-- tableau id=p365-t162 pages=365 -->
-ACTION N° 02 Développement de la technologie spatiale au service de l'observation de la terre
+- **Titre** : ACTION N° 02 Développement de la technologie spatiale au service de l'observation de la terre
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14371,10 +14026,8 @@ ACTION N° 02 Développement de la technologie spatiale au service de l'observat
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p365-t318 pages=365 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14383,10 +14036,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI était de 166,752 M€ en AE et CP sur l’action N° 02, à destination exclusive du CNES ; le montant versé est identique à celui de la programmation initiale.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p365-t465 pages=365 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14399,10 +14050,8 @@ DÉPENSES D’INTERVENTION
 
 La contribution française a été budgétée à hauteur de 754,143 M€ en LFI 2016. Sur l’action N° 02, le montant des crédits versés en 2016 au CNES (représentant la France au Conseil exécutif de l’Agence, et qui porte la contribution auprès de celle-ci) à ce titre s’élève à 111,482 M€ en AE et CP, pour une part de la contribution totale budgétée à 102,563 M€ en LFI. Cet écart résulte du dégel en fin de gestion de 8,919 M€ allouée à l’action N° 02 (sur un total de 60,331 M€ correspondant au dégel total de la réserve de précaution de l’ESA).
 
-### ACTION N° 03 Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
-
 <!-- tableau id=p365-t726 pages=365 -->
-ACTION N° 03 Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
+- **Titre** : ACTION N° 03 Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14415,10 +14064,8 @@ ACTION N° 03 Développement de la technologie spatiale au service de la recherc
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p366-t195 pages=366 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14427,10 +14074,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI était de 29,325 M€ en AE et CP sur l’action N° 03, à destination exclusive du CNES ; le montant versé est identique à celui de la programmation initiale.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p366-t342 pages=366 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14443,10 +14088,8 @@ DÉPENSES D’INTERVENTION
 
 La contribution française a été budgétée à hauteur de 754,143 M€ en LFI 2016. Sur l’action N° 03, le montant des crédits versés en 2016 au CNES (représentant la France au Conseil exécutif de l’Agence, et qui porte la contribution auprès de celle-ci) à ce titre s’élève à 88,530 M€ en AE et CP, pour une part de la contribution totale budgétée à 81,447 M€ en LFI. Cet écart résulte du dégel en fin de gestion de 7,082 M€ allouée à l’action N° 03 (sur un total de 60,331 M€ correspondant au dégel total de la réserve de précaution de l’ESA).
 
-### ACTION N° 04 Maîtrise de l'accès à l'espace
-
 <!-- tableau id=p366-t591 pages=366 -->
-ACTION N° 04 Maîtrise de l'accès à l'espace
+- **Titre** : ACTION N° 04 Maîtrise de l'accès à l'espace
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14456,10 +14099,8 @@ ACTION N° 04 Maîtrise de l'accès à l'espace
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p366-t746 pages=366 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14471,10 +14112,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI était de 134,552 M€ en AE et CP sur l’action N° 04, à destination exclusive du CNES ; le montant versé est identique à celui de la programmation initiale.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p367-t202 pages=367 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14491,10 +14130,8 @@ La contribution française a été budgétée à hauteur de 754,143 M€ en LFI 
 
 - du dégel en fin de gestion de 24,854 M€ allouée à l’action N° 04 (sur un total de 60,331 M€ correspondant au dégel total de la réserve de précaution de l’ESA).
 
-### ACTION N° 05 Maîtrise des technologies orbitales et de l'innovation technologique
-
 <!-- tableau id=p367-t488 pages=367 -->
-ACTION N° 05 Maîtrise des technologies orbitales et de l'innovation technologique
+- **Titre** : ACTION N° 05 Maîtrise des technologies orbitales et de l'innovation technologique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14504,10 +14141,8 @@ ACTION N° 05 Maîtrise des technologies orbitales et de l'innovation technologi
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p367-t644 pages=367 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14519,10 +14154,8 @@ Le montant des crédits votés en LFI était de 115,002 M€ en AE et CP sur l�
 <!-- p. 368 -->
 <!-- entete-page: 368 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p368-t150 pages=368 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14535,10 +14168,8 @@ DÉPENSES D’INTERVENTION
 
 La contribution française a été budgétée à hauteur de 754,143 M€ en LFI 2016. Sur l’action N° 05, le montant des crédits versés en 2016 au CNES (représentant la France au Conseil exécutif de l’Agence, et qui porte la contribution auprès de celle-ci) à ce titre s’élève à 106,564 M€ en AE et CP, pour une part de la contribution totale budgétée à 98,039 M€ en LFI. Cet écart résulte du dégel en fin de gestion de 8,525 M€ allouée à l’action N° 05 (sur un total de 60,331 M€ correspondant au dégel total de la réserve de précaution de l’ESA).
 
-### ACTION N° 06 Moyens généraux et d'appui à la recherche
-
 <!-- tableau id=p368-t399 pages=368 -->
-ACTION N° 06 Moyens généraux et d'appui à la recherche
+- **Titre** : ACTION N° 06 Moyens généraux et d'appui à la recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14548,10 +14179,8 @@ ACTION N° 06 Moyens généraux et d'appui à la recherche
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p368-t555 pages=368 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14560,10 +14189,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI était de 57,501 M€ en AE et CP sur l’action N° 06, à destination exclusive du CNES. Les crédits finalement versés s’élèvent à 34,635 M€. Cet écart s’explique par l’imputation sur l’action N° 06 de la réserve de précaution (-22,503 M€) et par le débasage de l’opérateur à hauteur de -0,363 M€ équivalent à sa contribution au GIP RENATER.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p368-t740 pages=368 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14579,10 +14206,8 @@ DÉPENSES D’INTERVENTION
 
 La contribution française a été budgétée à hauteur de 754,143 M€ en LFI 2016. Sur l’action N° 06, le montant des crédits versés en 2016 au CNES (représentant la France au Conseil exécutif de l’Agence, et qui porte la contribution auprès de celle-ci) à ce titre s’élève à 26,231 M€ en AE et CP, pour une part de la contribution totale budgétée à 24,133 M€ en LFI. Cet écart résulte du dégel en fin de gestion de 2,098 M€ allouée à l’action N° 06 (sur un total de 60,331 M€ correspondant au dégel total de la réserve de précaution de l’ESA).
 
-### ACTION N° 07 Développement des satellites de météorologie
-
 <!-- tableau id=p369-t303 pages=369 -->
-ACTION N° 07 Développement des satellites de météorologie
+- **Titre** : ACTION N° 07 Développement des satellites de météorologie
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14592,10 +14217,8 @@ ACTION N° 07 Développement des satellites de météorologie
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p369-t459 pages=369 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14617,10 +14240,9 @@ La contribution appelée a été couverte par un transfert du programme 193 (act
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p370-t233 pages=370 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p370-t233 pages=370 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14636,10 +14258,8 @@ Concernant les transferts, il s’agit des contributions françaises à l’agen
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p370-t562 pages=370 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2016 (3) › ETPT rémunérés par ce programme (2) | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2016 › ETPT rémunérés par ce programme (2) | Réalisation 2016 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14652,10 +14272,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 371 -->
 <!-- entete-page: PLR 2016 OPÉRATEURS Recherche spatiale Programme n° 193 371 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p371-t138 pages=371 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -14681,10 +14299,9 @@ Schéma d’emplois 2016 en ETP -35
 
 ### CNES - Centre national d'études spatiales
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p372-t276 pages=372 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p372-t276 pages=372 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14701,7 +14318,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p372-t488 pages=372 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -14722,7 +14339,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2016 OPÉRATEURS Recherche spatiale Programme n° 193 373 -->
 
 <!-- tableau id=p373-t130 pages=373 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -14801,8 +14418,9 @@ Le CNES, gestionnaire du PIA, n’inscrit en subventions que la part des finance
 
 Avertissement
 
-<!-- tableau id=p375-t184 pages=375 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p375-t184 pages=375 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14828,10 +14446,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p375-t512 pages=375 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p375-t512 pages=375 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -14846,7 +14463,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 376 -->
 <!-- entete-page: 376 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2016 -->
 
-<!-- tableau id=p376-t125 pages=376 unite="(en milliers d’euros)" -->
+<!-- tableau id=p376-t125 pages=376 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 1 308 526 | 1 307 480 |
@@ -14865,10 +14484,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 75 094 63 020
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p376-t395 pages=376 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p376-t395 pages=376 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -14883,7 +14501,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 75 094 63 020
 | Total des besoins | 838 094 | 880 960 |
 <!-- /tableau -->
 
-<!-- tableau id=p376-t576 pages=376 unite="(en milliers d’euros)" -->
+<!-- tableau id=p376-t576 pages=376 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -14902,10 +14522,9 @@ Au compte financier, le tableau d’équilibre fait apparaître un prélèvement
 <!-- p. 377 -->
 <!-- entete-page: PLR 2016 OPÉRATEURS Recherche spatiale Programme n° 193 377 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p377-t162 pages=377 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p377-t162 pages=377 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -14922,7 +14541,7 @@ La différence entre le prévisionnel et le réalisé des ETPT 2016 s’explique
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p377-t393 pages=377 -->
-En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14932,7 +14551,7 @@ En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 (1) Sur la base des conventions d’attribution signées du CGI.
 
 <!-- tableau id=p377-t493 pages=377 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -14942,7 +14561,7 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- tableau id=p377-t591 pages=377 -->
-En tant qu'opérateur intermédiaire PIA 2 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 2 (en milliers d’euros)
 
 | Crédits reçus en 2015 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14952,7 +14571,7 @@ En tant qu'opérateur intermédiaire PIA 2 (en milliers d’euros)
 (1) Sur la base des conventions d’attribution signées du CGI. (2) Reprise des données figurant au PAP 2017. (3) Consommation de l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- tableau id=p377-t714 pages=377 -->
-En tant que bénéficiaire final PIA 2 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -15038,10 +14657,8 @@ Dans le domaine de l’aéronautique civile, le programme soutient des recherche
 <!-- p. 383 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la RAPPORT ANNUEL DE PERFORMANCES mobilité durables Programme n° 190 383 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p383-t194 pages=383 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -15070,7 +14687,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Production scientifique des instituts de recherche du programme
 
 <!-- tableau id=p384-t320 pages=384 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15090,7 +14707,7 @@ Scientific Information (ISI) ;
 ### INDICATEUR 1.2 Reconnaissance scientifique des instituts de recherche du programme
 
 <!-- tableau id=p384-t561 pages=384 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15123,7 +14740,7 @@ Disponibilité : Il convient de noter que la mesure de cet indicateur impose un 
 ### INDICATEUR 1.3 Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p385-t429 pages=385 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15131,7 +14748,7 @@ Disponibilité : Il convient de noter que la mesure de cet indicateur impose un 
 <!-- /tableau -->
 
 <!-- tableau id=p385-t525 pages=385 -->
-Commentaires techniques
+- **Titre** : Commentaires techniques
 
 | Source des données | : |
 | --- | --- |
@@ -15143,7 +14760,7 @@ Mode de calcul : Numérateur : le chiffre d’affaires réalisé par IFPEN au ti
 ### INDICATEUR 1.4 Part des financements européens dans les ressources totales de recherche des instituts de recherche
 
 <!-- tableau id=p385-t661 pages=385 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15205,7 +14822,7 @@ En 2016, cet indicateur est stable par rapport à 2015, mais il s’établit en 
 ### INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p387-t464 pages=387 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15268,7 +14885,7 @@ Sous-indicateur 2.1.8 (financement des recherches sur les nouvelles technologies
 ### INDICATEUR 3.1 Maîtrise du déroulement de certains grands projets du CEA
 
 <!-- tableau id=p389-t698 pages=389 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15294,7 +14911,7 @@ Sous-indicateur 3.1.1 (taux d’atteinte des jalons) Les jalons retenus entre le
 ### INDICATEUR 4.1 Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP EN
 
 <!-- tableau id=p390-t519 pages=390 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15353,7 +14970,7 @@ Les ressources propres tirées de la valorisation de la recherche dans le domain
 ### INDICATEUR 5.1 Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté)
 
 <!-- tableau id=p392-t256 pages=392 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15375,10 +14992,8 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p393-t255 pages=393-394 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15441,10 +15056,8 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- p. 395 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 395 -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p395-t256 pages=395-396 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15517,10 +15130,8 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p397-t255 pages=397-398 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15578,10 +15189,8 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- p. 399 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 399 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p399-t256 pages=399-400 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15647,10 +15256,8 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- p. 401 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 401 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p401-t237 pages=401 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15671,10 +15278,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p401-t578 pages=401 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2015 | Autorisations d’engagement › Prévues en LFI pour 2016 | Autorisations d’engagement › Ouvertes en 2016 | Crédits de paiement › Ouverts en 2015 | Crédits de paiement › Prévus en LFI pour 2016 | Crédits de paiement › Ouverts en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15688,10 +15293,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p402-t274 pages=402 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15701,30 +15304,24 @@ DÉCRETS D'AVANCE
 | Total |  |  |  |  |  | 58 291 666 |  | 58 753 953 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p402-t417 pages=402 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2016 |  | 26 125 |  | 2 817 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p402-t526 pages=402 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2016 |  | 19 540 |  | 1 827 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p402-t634 pages=402 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15735,10 +15332,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 403 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 403 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p403-t138 pages=403 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15750,10 +15345,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p404-t224 pages=404-405 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15832,10 +15425,8 @@ Action 13 : consommation corrigée en AE 2015 = 1 498 251 € ;
 
 P190 : consommation totale corrigée en AE = 1 689 810 962 €.
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p405-t557 pages=405 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15871,10 +15462,8 @@ Le programme 190 a été impacté en 2016 par :
 
 Le programme 190 a connu en 2016 le rattachement d’un fonds de concours de 270 M€ en AE pour la participation au financement du soutien au développement de l’A350. Cependant, le disponible (et consommé) pour cette opération a été de 30 M€ d’AE (cf. supra).
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p406-t498 pages=406 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15896,10 +15485,9 @@ Les crédits mis en réserve (réserve initiale et surgel) ont fait l’objet de
 <!-- p. 407 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 407 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p407-t165 pages=407 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p407-t165 pages=407 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -15930,10 +15518,8 @@ Pour l'exécution 2016, les écarts en AE et CP s'expliquent par des REJB qui fa
 <!-- p. 408 -->
 <!-- entete-page: 408 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p408-t161 pages=408 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -15944,7 +15530,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p408-t403 pages=408 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15983,10 +15569,8 @@ Les CP 2017 destinés à couvrir des engagements antérieurs à 2017 sont estim�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 10 Recherche dans le domaine de l'énergie
-
 <!-- tableau id=p410-t220 pages=410 -->
-ACTION N° 10 Recherche dans le domaine de l'énergie
+- **Titre** : ACTION N° 10 Recherche dans le domaine de l'énergie
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16000,10 +15584,8 @@ Cette action a pour principal objectif de financer les activités de recherche d
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p410-t489 pages=410 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16218,10 +15800,8 @@ En 2016, IFPEN a poursuivi ses travaux en identifiant et qualifiant les opportun
 
 La démarche de structuration de la recherche fondamentale transverse en 9 verrous scientifiques s’est poursuivie avec l’élaboration de feuilles de route pluriannuelles, détaillant les stratégies de recherche et planifiant les actions et livrables-clés.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p416-t529 pages=416 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16238,10 +15818,8 @@ L'État a souhaité mettre en place un dispositif visant à assurer la reprise, 
 <!-- p. 417 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 417 -->
 
-### ACTION N° 11 Recherche dans le domaine des risques
-
 <!-- tableau id=p417-t162 pages=417 -->
-ACTION N° 11 Recherche dans le domaine des risques
+- **Titre** : ACTION N° 11 Recherche dans le domaine des risques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16253,10 +15831,8 @@ Cette action a pour but de développer la connaissance des risques industriels t
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p417-t392 pages=417 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16398,10 +15974,8 @@ L’institut a également organisé et participé à un exercice de sécurité n
 
 S’agissant des contrôles internationaux de non-prolifération, dans le cadre de son concours technique auprès du HFDS du ministère chargé de l’industrie, l’IRSN a réalisé la totalité des accompagnements d’inspections diligentées en France par l’Organisation pour l’interdiction des armes chimiques. Dans le cadre de son concours technique auprès du Comité Technique Euratom pour ce qui relève du contrôle international de sécurité sur les matières nucléaires, l’IRSN a accompagné l’ensemble des inspections internationales menées par Euratom et l’AIEA sur le territoire français qui étaient inscrites au programme annuel. Par ailleurs, l’Institut poursuit ses actions d’optimisation des outils visant à simplifier les démarches de déclaration des industriels concernés. Ainsi, l’IRSN a ouvert fin 2015 le portail de télé-déclaration PASTEL destiné à simplifier la saisie et l’envoi des déclarations d’activité en lien avec un programme nucléaire. PASTEL facilite aussi, pour l’IRSN, la collecte, la centralisation et l’analyse des données transmises au titre du Protocole additionnel français à l’accord de Garanties sur les matières nucléaires et les installations, signé avec l’AIEA.
 
-### ACTION N° 12 Recherche dans le domaine des transports, de la construction et de l'aménagement
-
 <!-- tableau id=p422-t437 pages=422 -->
-ACTION N° 12 Recherche dans le domaine des transports, de la construction et de l'aménagement
+- **Titre** : ACTION N° 12 Recherche dans le domaine des transports, de la construction et de l'aménagement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16417,10 +15991,8 @@ Cette action correspond au soutien financier de l’État aux activités de rech
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p422-t694 pages=422 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16455,10 +16027,8 @@ Dans le cadre du Grand Paris, l’institut accompagne la Société du Grand Pari
 
 Un nouvel enjeu pour les gestionnaires d’infrastructures va bientôt être l’émergence des véhicules autonomes et connectés. Pour contrer les idées reçues de la responsabilité des femmes dans les accidents de la route, les études menées par l’Ifsttar sur le thème « femme et automobile » ont fait l’objet d’une synthèse remise en 2016 à la délégation aux droits des femmes au Sénat.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p423-t667 pages=423 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16468,10 +16038,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 424 -->
 <!-- entete-page: 424 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p424-t150 pages=424 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16488,10 +16056,8 @@ Les thématiques de recherche du CSTB concernent notamment la performance énerg
 
 Interlocuteur privilégié des pouvoirs publics, le CSTB mobilise également ses recherches au service des priorités natio-nales. En 2015, l’État a initié trois nouveaux plans concernant le numérique, la qualité de la construction et l’amiante, dans lesquels le CSTB joue un rôle clé. Cette année, le CSTB a poursuivi son implication dans des projets R&D multi-partenariaux qui associent acteurs publics et privés. Ainsi participe-t-il à l’Institut Efficacity, dédié à la transition éner - gétique des villes, qui réunit vingt-huit partenaires, industriels et chercheurs. Il est également engagé dans le dévelop - pement des réseaux intelligents au travers de démonstrateurs Smart Grids en France et en Europe (projets H2020). L’activité à l’international représente en 2015 un tiers de la recherche contractuelle de l’Institut. Ce volume, en crois - sance, est notamment lié aux missions réalisées dans le secteur des grands ouvrages. Le CSTB exporte son savoir-faire en aérodynamique au service d’infrastructures élancées (ponts, tours).
 
-### ACTION N° 13 Recherche partenariale dans le développement et l'aménagement durable
-
 <!-- tableau id=p424-t601 pages=424 -->
-ACTION N° 13 Recherche partenariale dans le développement et l'aménagement durable
+- **Titre** : ACTION N° 13 Recherche partenariale dans le développement et l'aménagement durable
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16510,10 +16076,8 @@ Cette action continue de financer en 2016 l’Agence nationale de sécurité san
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p425-t257 pages=425 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16546,10 +16110,8 @@ En 2016, les crédits des programmes de recherche incitative ont servi à financ
 <!-- p. 426 -->
 <!-- entete-page: 426 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p426-t150 pages=426 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16564,10 +16126,8 @@ La consommation en CP de 5,69 M€ correspond à des engagements pris antérieur
 
 Ils correspondent principalement aux paiements des projets de recherche suivants : perturbateurs endocriniens (PNRPE), risques liés à la dissémination des OGM (RiskOGM), risques et territoires (RDT), gestion des impacts et adaptation au changement climatique (GICC et ERA-Net CIRCLE), soutien à des recherches favorisant le développement d’applications françaises à Copernicus (Copernicus-MDD), efficacité des continuités écologiques dans le cadre de la Trame Verte et Bleue (DIVA), gestion durable des sols (Réseau européen Snowman), paysage et développement durable (PDD), consommation et modes de vie durables (MOVIDA) et transports dans le cadre du Predit 4 et génie civil et construction dans le cadre des Projets nationaux.
 
-### ACTION N° 14 Recherche et développement dans le domaine de l'aéronautique civile
-
 <!-- tableau id=p426-t453 pages=426 -->
-ACTION N° 14 Recherche et développement dans le domaine de l'aéronautique civile
+- **Titre** : ACTION N° 14 Recherche et développement dans le domaine de l'aéronautique civile
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16588,10 +16148,8 @@ Cette opération a été permise par l’arrêté du 21 décembre 2016 portant o
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p427-t182 pages=427 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16627,10 +16185,8 @@ Le programme de recherche 2016 a pris en compte les travaux précédemment lanc�
 
 1 M€ ont été payés à Bpifrance dans le cadre du dispositif de soutien aux PME sous-traitantes de l’industrie aéronautique, prévu par la circulaire interministérielle du 28 janvier 2007 visant à soutenir les entreprises aéronautiques suite au plan d’économies annoncé par Airbus.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p427-t599 pages=427 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16645,10 +16201,8 @@ Les dépenses d’opérations financières de l’action ont exclusivement pris 
 <!-- p. 428 -->
 <!-- entete-page: 428 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ACTION N° 15 Charges nucléaires de long terme des installations du CEA
-
 <!-- tableau id=p428-t175 pages=428 -->
-ACTION N° 15 Charges nucléaires de long terme des installations du CEA
+- **Titre** : ACTION N° 15 Charges nucléaires de long terme des installations du CEA
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16658,10 +16212,8 @@ ACTION N° 15 Charges nucléaires de long terme des installations du CEA
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p428-t325 pages=428 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16691,10 +16243,9 @@ Concernant la gestion des colis de déchets et stockages, le CEA contribue au fi
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p429-t233 pages=429 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p429-t233 pages=429 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16704,10 +16255,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Total | 1 225 992 | 1 225 992 | 1 629 780 | 1 629 780 | 1 582 476 | 1 582 476 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p429-t422 pages=429 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p429-t422 pages=429 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -16717,10 +16267,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p429-t592 pages=429 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2016 (3) › ETPT rémunérés par ce programme (2) | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2016 › ETPT rémunérés par ce programme (2) | Réalisation 2016 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16735,10 +16283,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 430 -->
 <!-- entete-page: 430 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p430-t138 pages=430 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -16764,10 +16310,9 @@ Schéma d’emplois 2016 en ETP -67 -67
 
 ### ADEME - Agence de l'environnement et de la maîtrise de l'énergie
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p431-t268 pages=431 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p431-t268 pages=431 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -16789,10 +16334,9 @@ Au titre du programme 190, l'ANSES a perçu en 2016 une subvention pour charge d
 <!-- p. 432 -->
 <!-- entete-page: 432 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p432-t148 pages=432 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p432-t148 pages=432 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -16811,10 +16355,9 @@ Le CEA est rattaché à titre principal au programme 172 : « Recherches scienti
 
 Le programme 190 assure également le financement (740 M€) des installations en exploitation ou à l’arrêt au 31 décembre 2009, ainsi que le financement des opérations de démantèlement et assainissement en cours. Une présentation détaillée des actions menées en 2016 par le CEA est développée dans la partie « Justification au premier euro » de ce RAP.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p432-t618 pages=432 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p432-t618 pages=432 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -16832,10 +16375,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### IFPEN - Institut français du pétrole et des énergies nouvelles
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p433-t224 pages=433 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p433-t224 pages=433 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16849,7 +16391,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p433-t404 pages=433 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -16867,7 +16409,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p433-t618 pages=433 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -16903,8 +16445,9 @@ Ressources propres et autres : redevances (50,4 M€), prestations et recherches
 
 Avertissement
 
-<!-- tableau id=p434-t458 pages=434 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p434-t458 pages=434 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16935,10 +16478,9 @@ Le total général de dépenses est présenté hors amortissements et provisions
 <!-- p. 435 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 435 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p435-t148 pages=435 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p435-t148 pages=435 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -16959,7 +16501,7 @@ La réalisation globale 2016 est supérieure de 9 ETPT par rapport aux prévisio
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p435-t443 pages=435 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -16973,7 +16515,7 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 Les crédits reçus en 2016 concernent principalement des projets soutenus par l’ADEME tels que BioButterFly (procédé de fabrication de caoutchoucs synthétiques issus de la biomasse), Hydivu (réduction de 25 % de la consommation et des émissions d’un véhicule utilitaire via l’hybridation), Essencyele (développement d’un moteur à essence optimisé associé à une chaîne de traction hybride à un coût abordable) ou Hybrelec (développement d'une filière française d'optimisation de la chaîne de traction électrique), ou encore sélectionnés dans le cadre de l’appel à projet « Carnot PME » tel que CAPME’UP (accompagnement des TPE, PME et ETI du secteur manufacturier dans le développement de leurs innovations).
 
 <!-- tableau id=p435-t674 pages=435 -->
-En tant que bénéficiaire final PIA 2 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -16987,10 +16529,9 @@ En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 ### IFSTTAR - Institut français des sciences et technologies des transports, de l’aménagement et des réseaux
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p436-t205 pages=436 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p436-t205 pages=436 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17006,7 +16547,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p436-t412 pages=436 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -17024,7 +16565,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p436-t626 pages=436 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -17042,10 +16583,8 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- p. 437 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 437 -->
 
-### COMPTE FINANCIER 2016 DE L’EPST
-
 <!-- tableau id=p437-t138 pages=437 -->
-COMPTE FINANCIER 2016 DE L’EPST
+- **Titre** : COMPTE FINANCIER 2016 DE L’EPST
 
 | Dépenses 2016 (en milliers d’euros) | Budget initial › AE | Budget initial › CP | Compte financier (1) › AE | Compte financier (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -17068,7 +16607,7 @@ COMPTE FINANCIER 2016 DE L’EPST
 <!-- /tableau -->
 
 <!-- tableau id=p437-t387 pages=437 -->
-(1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
+- **Titre** : (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 | Recettes (en milliers d’euros) | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- |
@@ -17110,10 +16649,9 @@ Le portefeuille 2016 apparaît plutôt équilibré entre la part des contrats eu
 
 Le portefeuille 2015 comportait 295 contrats pour un montant de 16,9 M€ contre 294 contrats en 2016 pour un montant de 13,7 M€.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p438-t432 pages=438 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p438-t432 pages=438 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -17128,7 +16666,9 @@ Le portefeuille 2015 comportait 295 contrats pour un montant de 16,9 M€ contre
 | Total des besoins | 4 000 | 22 591 |
 <!-- /tableau -->
 
-<!-- tableau id=p438-t614 pages=438 unite="(en milliers d’euros)" -->
+<!-- tableau id=p438-t614 pages=438 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -17147,10 +16687,9 @@ Le prélèvement sur trésorerie correspond à la somme du prélèvement sur tr�
 <!-- p. 439 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 439 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p439-t162 pages=439 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p439-t162 pages=439 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -17167,7 +16706,7 @@ Le plafond voté en LFI 2016 est de 1 163 ETPT pour une exécution de 1 049. Le 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p439-t433 pages=439 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -17189,10 +16728,9 @@ En 2016, l’INERIS a reçu une subvention pour charges de service public du pro
 <!-- p. 440 -->
 <!-- entete-page: 440 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p440-t148 pages=440 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p440-t148 pages=440 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -17207,10 +16745,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### IRSN - Institut de radioprotection et de sûreté nucléaire
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p440-t452 pages=440 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p440-t452 pages=440 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17237,7 +16774,7 @@ Le transfert en provenance du P217, destiné à contribuer au remboursement des 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p441-t154 pages=441 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -17255,7 +16792,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p441-t368 pages=441 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -17330,8 +16867,9 @@ L’ensemble fait varier le fonds de roulement de -9,3 M€, contre la prévisio
 
 Avertissement
 
-<!-- tableau id=p443-t184 pages=443 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p443-t184 pages=443 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17365,10 +16903,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p443-t602 pages=443 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p443-t602 pages=443 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -17383,7 +16920,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 444 -->
 <!-- entete-page: 444 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
-<!-- tableau id=p444-t125 pages=444 unite="(en milliers d’euros)" -->
+<!-- tableau id=p444-t125 pages=444 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 273 601 | 279 354 |
@@ -17405,10 +16944,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 11 526 38 073
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p444-t395 pages=444 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p444-t395 pages=444 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -17423,7 +16961,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 11 526 38 073
 | Total des besoins | 12 025 | 47 319 |
 <!-- /tableau -->
 
-<!-- tableau id=p444-t576 pages=444 unite="(en milliers d’euros)" -->
+<!-- tableau id=p444-t576 pages=444 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -17442,10 +16982,9 @@ Le prélèvement sur trésorerie correspond à la somme du prélèvement sur tr�
 <!-- p. 445 -->
 <!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 445 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p445-t148 pages=445 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p445-t148 pages=445 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -17462,7 +17001,7 @@ En 2015 et 2016, l’IRSN a légèrement dépassé le nombre d’emplois qu’il
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p445-t406 pages=445 -->
-En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Consommation réalisée en 2016 (3) › Crédits engagés | Consommation réalisée en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17472,7 +17011,7 @@ En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 (1) Sur la base des conventions d’attribution signées du CGI.
 
 <!-- tableau id=p445-t506 pages=445 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -17663,7 +17202,7 @@ Les quatre objectifs de performance retenus dans le cadre du programme assurent 
 ### INDICATEUR 1.1 Impact de la politique des pôles de compétitivité sur les entreprises et les territoires
 
 <!-- tableau id=p453-t320 pages=453 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17687,7 +17226,7 @@ Deux populations d’entreprises sont comparées :
 L’indicateur calculé est la différence entre le taux de croissance de la valeur ajoutée sur la période 2009 – année n pour les entreprises du groupe d’intérêt et le taux de croissance de la valeur ajoutée sur la même période pour les entreprises du groupe de contrôle.
 
 <!-- tableau id=p453-t603 pages=453 -->
-Le tableau ci-après reprend les données calculées à partir de la nouvelle méthode de calcul. Il se substitue à celui situé ci-dessus.
+- **Titre** : Le tableau ci-après reprend les données calculées à partir de la nouvelle méthode de calcul. Il se substitue à celui situé ci-dessus.
 
 |  | unité | 2014 réalisation | 2015 réalisation | 2016 prévision PAP 2016 | 2016 prévision actualisée | 2016 réalisation | 2017 cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17710,7 +17249,7 @@ Les pôles de compétitivité et le financement apporté par le Fonds unique int
 ### INDICATEUR 2.1 Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche
 
 <!-- tableau id=p454-t396 pages=454 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17728,7 +17267,7 @@ Les ressources propres en recherche comprennent les ressources sur financement p
 ### INDICATEUR 2.2 Bibliométrie des écoles
 
 <!-- tableau id=p454-t737 pages=454 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17753,7 +17292,7 @@ Le volume des ressources propres en recherche a légèrement  diminué en 2016, 
 ### INDICATEUR 3.1 Écart entre la croissance des entreprises aidées par Bpifrance Financement et celle des entreprises comparables
 
 <!-- tableau id=p455-t432 pages=455 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17772,7 +17311,7 @@ Source des données : le calcul est effectué par Bpifrance financement sur la b
 ### INDICATEUR 3.2 Taux de pérennité à trois ans des entreprises technologiques aidées par les écoles
 
 <!-- tableau id=p456-t171 pages=456 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17796,7 +17335,7 @@ L’indicateur 3.2 permet de mesurer l’efficacité des incubateurs et disposit
 ### INDICATEUR 4.1 Coût unitaire de formation par étudiant
 
 <!-- tableau id=p456-t598 pages=456 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17815,7 +17354,7 @@ Commentaire : cet indicateur est très sensible au mode de calcul des ressources
 ### INDICATEUR 4.2 Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
 <!-- tableau id=p457-t171 pages=457 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17831,7 +17370,7 @@ Source des données : enquêtes « premier emploi » réalisées par les écoles
 ### INDICATEUR 4.3 Ratio ressources propres sur ressources totales des écoles
 
 <!-- tableau id=p457-t438 pages=457 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17866,10 +17405,8 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p459-t255 pages=459 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17886,10 +17423,8 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 | Total des AE consommées |  | 102 538 737 | 217 279 305 | 522 553 368 | 6 421 800 | 848 793 210 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p459-t495 pages=459 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17911,10 +17446,8 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p460-t255 pages=460 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17928,10 +17461,8 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 | Total des AE consommées |  | 102 141 133 | 217 143 227 | 579 428 680 |  | 898 713 040 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p460-t444 pages=460 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17948,10 +17479,8 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 <!-- p. 461 -->
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 461 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p461-t237 pages=461 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17975,10 +17504,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p461-t618 pages=461 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2015 | Autorisations d’engagement › Prévues en LFI pour 2016 | Autorisations d’engagement › Ouvertes en 2016 | Crédits de paiement › Ouverts en 2015 | Crédits de paiement › Prévus en LFI pour 2016 | Crédits de paiement › Ouverts en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17992,10 +17519,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p462-t274 pages=462 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18006,20 +17531,16 @@ DÉCRETS DE TRANSFERT
 | Total |  | 64 042 573 |  | 52 042 573 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p462-t429 pages=462 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/12/2016 | 0 | 939 603 | 0 | 2 117 090 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p462-t538 pages=462 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18028,10 +17549,8 @@ DÉCRETS D'AVANCE
 | Total |  |  |  |  |  | 31 050 000 |  | 51 050 000 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p462-t669 pages=462 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18041,20 +17560,16 @@ ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 463 -->
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 463 -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p463-t138 pages=463 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2016 |  | 0 |  | 16 396 154 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p463-t246 pages=463 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18062,20 +17577,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 98 210 000 | 0 | 98 210 000 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p463-t365 pages=463 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2016 |  |  |  |  |  | 5 000 000 |  | 5 000 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p463-t474 pages=463 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18091,10 +17602,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2016.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
-
-<!-- tableau id=p464-t352 pages=464-465 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
+<!-- tableau id=p464-t352 pages=464-465 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -18128,10 +17638,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p466-t224 pages=466 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18150,10 +17658,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p466-t479 pages=466 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18232,10 +17738,8 @@ Depuis le 1er janvier 2015, le financement du soutien accordé par l’État au 
 
 Les crédits du fonds de concours ont été consommés à hauteur de 92 604 956 € en AE et 73 393 694 € en CP.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p468-t427 pages=468 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18273,10 +17777,9 @@ Le montant de la réserve de précaution appliquée au programme a été :
 
 Aucun mouvement de fongibilité asymétrique n’a été réalisé en 2016.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p469-t270 pages=469 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p469-t270 pages=469 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2015 1 | Réalisation 2015 2 | LFI + LFR 2016 3 | Transferts de gestion 2016 4 | Réalisation 2016 5 | Écart à LFI + LFR 2016 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18287,7 +17790,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 | Total |  | 1 194 | 1 238 |  | 1 181 | -57 |
 <!-- /tableau -->
 
-<!-- tableau id=p469-t407 pages=469 unite="(en ETPT)" -->
+<!-- tableau id=p469-t407 pages=469 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2016 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2015 sur 2016 (9) | dont impact du schéma d’emplois 2016 sur 2016 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  |  | 0 | 0 | \+3 | -3 |
@@ -18320,10 +17825,9 @@ Entre 2015 et 2016, l'évolution de la consommation d'emplois à périmètre con
 
 - les corrections techniques (- 2 ETPT), liées à une redistribution des effectifs entre catégories dans le Groupe Mines Télécom, les promotions inter-catégorielles n'étant pas identifiées dans le tableau de variation des effectifs.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p470-t244 pages=470 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p470-t244 pages=470 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18339,7 +17843,7 @@ La structure des emplois du programme se caractérise par une prédominance des 
 La part importante des agents de catégorie A+  s'explique notamment par le nombre des enseignants-chercheurs, dont les activités constituent le cœur de métier des écoles.
 
 <!-- tableau id=p470-t472 pages=470 -->
-Pour l'année 2016, l'évolution des effectifs est retracée dans les tableaux ci-après :
+- **Titre** : Pour l'année 2016, l'évolution des effectifs est retracée dans les tableaux ci-après :
 
 | en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18366,10 +17870,8 @@ Les recrutements comprennent les concours externes ou internes (dès lors que le
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p471-t176 pages=471 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2016 |
 | --- | --- | --- | --- |
@@ -18382,10 +17884,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 1 238 | 1 181 | 1 203 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p471-t339 pages=471 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -18395,10 +17895,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le programme comprend 1 181 ETPT, tous situés dans l'action 1 ("organismes de formation supérieure et de recherche"). Les écarts avec la prévision en LFI s'expliquent principalement par l'impact du schéma d'emplois 2016 et par des reports de recrutements liés aux restructurations importantes en cours : préparation de l'installation à Saclay pour le GENES et le Groupe Mines Télécom, fusion d'écoles pour ce dernier.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p471-t527 pages=471 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emploi) |
 | --- | --- | --- |
@@ -18451,10 +17949,8 @@ En revanche ne sont pas comptabilisés :
 
 La même équipe RH s’occupe de l’ensemble de la gestion des agents rémunérés par l’opérateur et des agents de l’État. La répartition des quotités de travail entre ces deux missions est pour partie forfaitaire.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p472-t566 pages=472 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2015 | Prévision LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- |
@@ -18484,10 +17980,9 @@ La consommation des crédits de titre 2 est stable par rapport à l'exécution 2
 
 Le montant des prestations relatives aux allocations de retour à l’emploi (ARE) a été de 0,248 M€ et a concerné 35 agents.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p473-t338 pages=473 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p473-t338 pages=473 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -18555,10 +18050,8 @@ La ligne « Autres » de la rubrique « Débasage des dépenses au profil atypiq
 
 Le programme n’a pas financé de mesure bas salaire en 2016.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p474-t512 pages=474 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18577,10 +18070,8 @@ Les coûts afférents aux rémunérations d’activité s’entendent hors charg
 <!-- p. 475 -->
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 475 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p475-t135 pages=475 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2016 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18595,10 +18086,8 @@ Les mesures catégorielles de 2016 s'élèvent à 49 434 €, hors CAS Pensions 
 
 Cette enveloppe a permis de financer, au titre des mesures statutaires, la mise en œuvre pour les fonctionnaires de la catégorie B du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations et à l'avenir de la fonction publique (protocole "PPCR"), ainsi que la mesure spécifique pour les agents de catégorie C de l'INSEE et la titularisation d'un agent contractuel des écoles des mines dans le cadre du dispositif Sauvadet.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p475-t391 pages=475 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -18626,7 +18115,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p475-t755 pages=475 -->
-Consommation 2016
+- **Titre** : Consommation 2016
 
 | Autorisations d’engagement | Crédits de paiement |
 | --- | --- |
@@ -18638,10 +18127,9 @@ Consommation 2016
 
 Dans le cadre des CPER 2015-2020, les écoles des mines ainsi que l'Institut Mines-Télécom se sont engagés sur leurs fonds propres et pour le compte de l’État dans la réalisation de projets scientifiques et d'investissement immobiliers. L'avancement des projets reste toutefois impacté par la réforme de l'organisation des régions.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p476-t215 pages=476 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p476-t215 pages=476 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -18672,10 +18160,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 477 -->
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 477 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p477-t161 pages=477 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -18686,7 +18172,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p477-t403 pages=477 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18733,10 +18219,8 @@ La consommation effective en CP (hors redéploiement PIA de 5 M€) s’élève 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Organismes de formation supérieure et de recherche
-
 <!-- tableau id=p479-t220 pages=479 -->
-ACTION N° 01 Organismes de formation supérieure et de recherche
+- **Titre** : ACTION N° 01 Organismes de formation supérieure et de recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18760,10 +18244,8 @@ L’action n°1 comporte 1 181 ETPT, qui correspondent à la totalité des ETPT 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p479-t669 pages=479 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -18789,7 +18271,7 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Les subventions pour charges de service public  versées aux opérateurs s’élèvent à 194 014 803 € en 2016.
 
 <!-- tableau id=p480-t240 pages=480 -->
-Elles sont réparties comme suit :
+- **Titre** : Elles sont réparties comme suit :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -18826,10 +18308,8 @@ L’École nationale supérieure de création industrielle est un opérateur rat
 <!-- p. 481 -->
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 481 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p481-t138 pages=481 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -18851,10 +18331,8 @@ Le GIP coordonne et fédère ainsi au niveau national un réseau de formations, 
 
 Ses crédits d’intervention sont constitués de 5 M€ financés par le Fonds d’expérimentation pour la Jeunesse (FEJ) dans le cadre du Programme d’Investissements d’Avenir (PIA), à la disposition du ministère de la Ville, et de bourses du MENESR.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p481-t681 pages=481 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -18866,10 +18344,8 @@ Les dépenses d’opérations financières de la catégorie 72 (dotations en fon
 <!-- p. 482 -->
 <!-- entete-page: 482 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ACTION N° 02 Soutien et diffusion de l'innovation technologique
-
 <!-- tableau id=p482-t175 pages=482 -->
-ACTION N° 02 Soutien et diffusion de l'innovation technologique
+- **Titre** : ACTION N° 02 Soutien et diffusion de l'innovation technologique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18914,10 +18390,8 @@ Le coût de la mesure est évalué à 300 M€ pour 2016 (dépense fiscale n°32
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p483-t261 pages=483 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -18930,10 +18404,8 @@ L’écart entre la LFI 2016 (23 884 996 €) et l’exécution (23 182 547 €)
 
 Ces crédits n’ayant pas été consommés en 2016, ils ont été reportés sur 2017.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p483-t493 pages=483 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -18986,10 +18458,8 @@ L’élargissement de l’action de CAP’TRONIC au logiciel embarqué se tradui
 
 - par une forte augmentation du montant des contrats d’appui technique, passé de 1,62 M€ en 2012 à 3,72 M€ en 2016 (données provisoires pour 2016).
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p484-t442 pages=484 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -18998,10 +18468,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 Les dépenses d’opérations financières de la catégorie 72 (dotations en fonds propres) correspondent au rétablissement de crédits de 5 000 000 € en AE=CP, opéré dans le cadre du redéploiement entre actions du PIA (décision du Premier Ministre n°2016-FISO-01 du 22 novembre 2016). Ces crédits ont été annulés en LFR n°2016-1918 du 29/12/2016 pour être ouverts sur le programme 134 « Développement des entreprises et du tourisme ».
 
-### ACTION N° 03 Soutien de la recherche industrielle stratégique
-
 <!-- tableau id=p484-t643 pages=484 -->
-ACTION N° 03 Soutien de la recherche industrielle stratégique
+- **Titre** : ACTION N° 03 Soutien de la recherche industrielle stratégique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19014,10 +18482,8 @@ ACTION N° 03 Soutien de la recherche industrielle stratégique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p485-t182 pages=485 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -19159,7 +18625,7 @@ Les paiements effectués, d’un montant total de 277 599 280 €, se répartiss
 - Réserve parlementaire au profit de l’association « Halte à l’obsolescence programmée » : 5 k€.
 
 <!-- tableau id=p487-t636 pages=487 -->
-Les paiements 2016 en titre 6 ont permis de couvrir les engagements de l’État contractés depuis 2006 et se sont répartis comme suit en € :
+- **Titre** : Les paiements 2016 en titre 6 ont permis de couvrir les engagements de l’État contractés depuis 2006 et se sont répartis comme suit en € :
 
 | ANNEES D'ENGAGEMENTS | Antérieurs à 2014 | 2014 | 2015 | 2016 | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -19176,10 +18642,9 @@ Les paiements 2016 en titre 6 ont permis de couvrir les engagements de l’État
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p488-t233 pages=488 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p488-t233 pages=488 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19216,10 +18681,9 @@ L’écart constaté entre la LFI 2016 (240 914 259€ en AE et 229 099 259 € 
 <!-- p. 489 -->
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 489 -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p489-t172 pages=489 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p489-t172 pages=489 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -19229,10 +18693,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p489-t343 pages=489 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2016 (3) › ETPT rémunérés par ce programme (2) | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2016 › ETPT rémunérés par ce programme (2) | Réalisation 2016 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19245,10 +18707,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p489-t561 pages=489 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -19283,10 +18743,9 @@ L’affichage du solde des transferts internes diffère de la prévision du simp
 
 ### Ecoles des mines
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p491-t250 pages=491 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p491-t250 pages=491 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19302,7 +18761,7 @@ La différence entre les montants de la LFI et la réalisation 2016 de la SCSP s
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p491-t518 pages=491 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -19323,7 +18782,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 492 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p492-t130 pages=492 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -19348,8 +18807,9 @@ L’évolution du fonds de roulement constaté entre le prévisionnel et le réa
 
 Avertissement
 
-<!-- tableau id=p492-t578 pages=492 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p492-t578 pages=492 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19364,10 +18824,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 493 -->
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 493 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p493-t149 pages=493 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p493-t149 pages=493 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -19379,7 +18838,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 544 | 544 | 592 | 592 |
 <!-- /tableau -->
 
-<!-- tableau id=p493-t276 pages=493 unite="(en milliers d’euros)" -->
+<!-- tableau id=p493-t276 pages=493 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 104 935 | 107 747 |
@@ -19401,10 +18862,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 8 375
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p493-t546 pages=493 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p493-t546 pages=493 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -19422,7 +18882,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 8 375
 <!-- p. 494 -->
 <!-- entete-page: 494 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
-<!-- tableau id=p494-t126 pages=494 unite="(en milliers d’euros)" -->
+<!-- tableau id=p494-t126 pages=494 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 7 143 |
@@ -19436,10 +18898,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 8 375
 | Total des financements | 9 186 | 9 823 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p494-t343 pages=494 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p494-t343 pages=494 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -19460,7 +18921,7 @@ S'agissant des emplois sous plafond, la consommation s'est avérée inférieure 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p494-t638 pages=494 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -19483,7 +18944,7 @@ Les six écoles des mines participent a de nombreux projets dans le cadre des in
 Parmi ces projets, certains sont terminés, tels les projets FEM, PLASTELEC et Itération PCB menés dans le cadre du laboratoire d'excellence LaSIPS, laboratoire de recherche et de formation en sciences de l'ingénierie et des systèmes, orienté plus particulièrement vers le développement durable, l'énergie et la santé.Le projet SECLOUD relatif à la recherche d'alimentation de centres de données par des énergies renouvelables (laboratoire d'excellence COMINLABS) a abouti en 2016. Le projet MAGE portant sur la conception de microcontrôleurs à très haute performance énergétique a également été terminé avec succès, ainsi que l'un des projets IFMAS sur la mise au point de nouvelles technologies pour créer des matériaux innovants à partir de ressources végétales locales. Le projet CREAPP (construction d’un bâtiment dédié au centre de formation des apprentis (CFA) et d’un hub créativité) a démarré avec un peu de retard du fait de la réception partielle de l’APD et ensuite des intempéries. Le permis de construire du hub créativité (tranche 2) est en cours d'instruction.
 
 <!-- tableau id=p495-t288 pages=495 -->
-En tant que bénéficiaire final PIA 2 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -19509,10 +18970,9 @@ De son côté, ENSAE – ENSAI Formation continue (ex Centre d’Études des Pro
 
 Quant au Centre d’accès sécurisé aux données (CASD), lauréat en 2011 d’un équipement d’excellence, en partenariat avec l’ENS Cachan, l’école Polytechnique, le Centre Quételet et HEC, il permet désormais à plus de 1 500 chercheurs européens de travailler sur des données confidentielles de l’administration et poursuit son fort développement, notamment sur les données de santé. À ce titre, il a été étroitement associé aux travaux préparatoires aux projets de loi sur la Santé et sur le Numérique.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p496-t318 pages=496 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p496-t318 pages=496 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19532,7 +18992,7 @@ L’écart entre le montant de la dotation LFI 2016 et le montant des crédits v
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p496-t575 pages=496 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -19553,7 +19013,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 497 -->
 
 <!-- tableau id=p497-t180 pages=497 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -19611,8 +19071,9 @@ En raison de ces reports, le fonds de roulement et la trésorerie diminuent fort
 
 Avertissement
 
-<!-- tableau id=p498-t320 pages=498 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p498-t320 pages=498 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19634,10 +19095,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p498-t601 pages=498 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p498-t601 pages=498 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -19653,7 +19113,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 499 -->
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 499 -->
 
-<!-- tableau id=p499-t123 pages=499 unite="(en milliers d’euros)" -->
+<!-- tableau id=p499-t123 pages=499 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 12 270 | 13 492 |
@@ -19677,10 +19139,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 5 953 1 932
 
 Il n’existe pas de décalages importants entre les autorisations d’engagement et les crédits de paiement que ce soit sur le BI ou le CF 2016, à l’exception de l’enveloppe d’investissement. En effet, les marchés de travaux relatifs à la construction du bâtiment de Saclay ont été majoritairement notifiés aux entreprises et engagés juridiquement sur l’exercice 2014. Cette tendance demeure sur l’exercice 2017 mais dans une moindre mesure, car le chantier se termine.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p499-t471 pages=499 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p499-t471 pages=499 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -19695,7 +19156,9 @@ Il n’existe pas de décalages importants entre les autorisations d’engagemen
 | Total des besoins | 6 355 | 4 511 |
 <!-- /tableau -->
 
-<!-- tableau id=p499-t652 pages=499 unite="(en milliers d’euros)" -->
+<!-- tableau id=p499-t652 pages=499 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -19712,10 +19175,9 @@ Il n’existe pas de décalages importants entre les autorisations d’engagemen
 <!-- p. 500 -->
 <!-- entete-page: 500 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p500-t174 pages=500 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p500-t174 pages=500 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -19738,7 +19200,7 @@ Sur le titre 2 de l’État, la consommation en ETPT est de 237, soit – 4 ETPT
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p500-t499 pages=500 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -19759,7 +19221,7 @@ Le GENES est impliqué dans trois programmes d’investissements d’avenir de l
 <!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 501 -->
 
 <!-- tableau id=p501-t128 pages=501 -->
-En tant que bénéficiaire final PIA 2 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -19796,7 +19258,7 @@ Les écarts entre la LFI et la réalisation sur le HT2 sont pour l’essentiel l
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p502-t154 pages=502 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -19814,7 +19276,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p502-t368 pages=502 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -19846,8 +19308,9 @@ Les comptes de l’Institut sont certifiés par un commissaire aux comptes.
 
 Avertissement
 
-<!-- tableau id=p503-t184 pages=503 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p503-t184 pages=503 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19865,10 +19328,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p503-t406 pages=503 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p503-t406 pages=503 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -19881,7 +19343,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 5 450 | 5 450 | 5 085 | 5 085 |
 <!-- /tableau -->
 
-<!-- tableau id=p503-t581 pages=503 unite="(en milliers d’euros)" -->
+<!-- tableau id=p503-t581 pages=503 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 172 264 | 164 756 |
@@ -19908,10 +19372,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 501
 
 Suite à la réforme statutaire entrée en vigueur au 1 er janvier 2017, les écoles des mines de Saint-Étienne, Alès, Douai, Nantes, et Albi-Carmaux ont intégré l’Institut Mines-Télécom (IMT), grand établissement public à caractère scientifique, culturel et professionnel (EPSCP). Parallèlement l'école nationale supérieure des mines de Paris, tout en conservant son statut d'établissement public administratif (EPA), est rattachée par décret à l'IMT. Cet ensemble forme le "Groupe Mines Télécom".
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p504-t238 pages=504 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p504-t238 pages=504 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -19926,7 +19389,9 @@ Suite à la réforme statutaire entrée en vigueur au 1 er janvier 2017, les éc
 | Total des besoins | 3 830 | 7 467 |
 <!-- /tableau -->
 
-<!-- tableau id=p504-t419 pages=504 unite="(en milliers d’euros)" -->
+<!-- tableau id=p504-t419 pages=504 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 7 467 |
@@ -19940,10 +19405,9 @@ Suite à la réforme statutaire entrée en vigueur au 1 er janvier 2017, les éc
 | Total des financements | 3 830 | 7 467 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p504-t623 pages=504 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p504-t623 pages=504 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -19965,7 +19429,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p505-t178 pages=505 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -19977,7 +19441,7 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 Les deux grands projets de l'Institut Mines-Télécom financés par les investissements d'avenir continuent. Il s'agit du « campus Plateau de Saclay » et du programme d'études Big Data avec la plateforme TeraLab (en collaboration avec le GENES et l'Institut national de recherche en informatique et en automatique – INRIA. De nombreux autres projets sont menés, en particulier dans le cadre de COMINLABS (laboratoire d'excellence) sur des sujets liés à des thématiques numériques (Cloud, sécurité des systèmes d'information, métadonnées, technologies de numérisation et valorisation des contenus numérisés au plan culturel,…).
 
 <!-- tableau id=p505-t374 pages=505 -->
-En tant que bénéficiaire final PIA 2 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -20003,10 +19467,9 @@ L’actualisation du schéma pluriannuel de stratégie immobilière (SPSI) du LN
 <!-- p. 506 -->
 <!-- entete-page: 506 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p506-t157 pages=506 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p506-t157 pages=506 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20020,7 +19483,7 @@ L’écart entre la LFI 2016 (23 884 996 €) et l’exécution (23 182 547 €)
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p506-t352 pages=506 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -20038,7 +19501,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p506-t565 pages=506 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -20076,8 +19539,9 @@ Le « financement de l’actif par des tiers autres que l’État » est constit
 
 Avertissement
 
-<!-- tableau id=p507-t472 pages=507 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p507-t472 pages=507 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20094,10 +19558,9 @@ Le compte de tiers (4 277 k€) se décompose en 2 891 k€ de fonctionnement po
 <!-- p. 508 -->
 <!-- entete-page: 508 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p508-t148 pages=508 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p508-t148 pages=508 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -20176,7 +19639,7 @@ Par ailleurs, compte tenu de la parution tardive du décret de transfert de cré
 ### INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p512-t332 pages=512 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20212,10 +19675,8 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p513-t255 pages=513 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -20234,10 +19695,8 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 | Total des AE consommées |  | 65 965 480 | 106 309 265 | 172 274 745 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p513-t518 pages=513 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -20261,10 +19720,8 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p514-t255 pages=514 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -20280,10 +19737,8 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 | Total des AE consommées |  | 32 884 107 | 150 850 997 |  | 183 735 104 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p514-t480 pages=514 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -20302,10 +19757,8 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 <!-- p. 515 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche duale (civile et militaire) Programme n° 191 515 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p515-t237 pages=515 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20326,30 +19779,24 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p516-t274 pages=516 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/12/2016 |  | 300 000 |  | 300 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p516-t382 pages=516 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/12/2016 |  |  |  |  |  | 7 800 000 |  | 7 800 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p516-t491 pages=516 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20361,10 +19808,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p517-t224 pages=517 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20385,10 +19830,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
-
 <!-- tableau id=p517-t513 pages=517 -->
-AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
+- **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectatio n sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommati on / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20396,10 +19839,8 @@ AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 | Total |  | 180 074 745 | 0 | 0 | 172 274 745 | -7 800 000 | 180 074 745 | 0 | 166 665 873 | -13 408 872 |
 <!-- /tableau -->
 
-### ECHEANCIERS DES PAIEMENTS (EN M€)
-
 <!-- tableau id=p517-t657 pages=517 -->
-ECHEANCIERS DES PAIEMENTS (EN M€)
+- **Titre** : ECHEANCIERS DES PAIEMENTS (EN M€)
 
 | Niveau | Description | PLF/PLR | Eng restant à payer à fin 2015 | Eng 2016 | Paiements › 2016 | 2017 | 2018 | > 2018 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20411,10 +19852,8 @@ ECHEANCIERS DES PAIEMENTS (EN M€)
 <!-- p. 518 -->
 <!-- entete-page: 518 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p518-t138 pages=518 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20429,10 +19868,8 @@ Décret de virement Le programme a reçu 0,3 M€ en provenance du programme 146
 
 Décret d’avance Le décret portant ouverture et annulation de crédits à titre d’avance n° 2016-1652 du 2 décembre 2016 a annulé des crédits du programme 191 d’un montant de 7,8 M€ en AE et CP.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p518-t390 pages=518 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20469,10 +19906,8 @@ Le dégel d’une partie de la réserve (5,6 M€ en AE et CP) a été effectué
 <!-- p. 519 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 519 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p519-t161 pages=519 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -20483,7 +19918,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p519-t403 pages=519 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20509,10 +19944,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Recherche duale en sciences du vivant
-
 <!-- tableau id=p520-t220 pages=520 -->
-ACTION N° 01 Recherche duale en sciences du vivant
+- **Titre** : ACTION N° 01 Recherche duale en sciences du vivant
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20546,10 +19979,8 @@ Pour le volet NRBC-E, l’effort de recherche a porté sur le développement de 
 <!-- p. 521 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 521 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p521-t150 pages=521 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -20558,10 +19989,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### COÛTS SYNTHÉTIQUES
 
-### AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
-
 <!-- tableau id=p521-t298 pages=521 -->
-AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consomma tion (3) | CP › Ecart Consomma tion / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20569,10 +19998,8 @@ AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 | Total |  | 7 630 000 | 0 | 0 | 7 630 000 | 0 | 7 630 000 | 0 | 7 363 909 | -266 091 |
 <!-- /tableau -->
 
-### ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
-
 <!-- tableau id=p521-t439 pages=521 -->
-ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
+- **Titre** : ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 
 | Niveau | Description | PLF/PLR | Eng restant à payer à fin 2015 | Eng 2016 | Paiements › 2016 | 2017 | 2018 | > 2018 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20581,10 +20008,8 @@ ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 | Ecarts (PLR-PLF) |  |  | 0,0 | 0,0 | -0,3 | 0,3 | 0,0 | 0,0 | 0,0 |
 <!-- /tableau -->
 
-### ACTION N° 02 Recherche duale en sciences et techniques de l'information et de la communication
-
 <!-- tableau id=p521-t623 pages=521 -->
-ACTION N° 02 Recherche duale en sciences et techniques de l'information et de la communication
+- **Titre** : ACTION N° 02 Recherche duale en sciences et techniques de l'information et de la communication
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20616,10 +20041,8 @@ Photonique Les recherches technologiques de base menées en amont des développe
 
 Cyber-sécurité En 2016, des travaux menés ont porté sur le développement de technologies de surveillance de systèmes industriels (sondes, sas…) en vue de l’amélioration de la protection périmétrique. Des travaux de validation de codes informatiques ont été effectués avec recherche et suppression des défauts intrinsèques (bibliothèques, protocoles ou composants critiques).
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p522-t530 pages=522 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -20628,10 +20051,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### COÛTS SYNTHÉTIQUES
 
-### AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
-
 <!-- tableau id=p522-t678 pages=522 -->
-AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20642,10 +20063,8 @@ AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNEE 2016 (EN €)
 <!-- p. 523 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 523 -->
 
-### ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
-
 <!-- tableau id=p523-t136 pages=523 -->
-ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
+- **Titre** : ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 
 | Niveau | Description | PLF/PLR | Eng restant à payer à fin 2015 | Eng 2016 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › > 2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20655,10 +20074,8 @@ ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 | ›› Ecarts (PLR-PLF) |  |  | 0,0 | 0,0 | -0,5 | 0,5 | 0,0 | 0,0 | 0,0 |
 <!-- /tableau -->
 
-### ACTION N° 03 Recherche duale dans le domaine aérospatial
-
 <!-- tableau id=p523-t302 pages=523 -->
-ACTION N° 03 Recherche duale dans le domaine aérospatial
+- **Titre** : ACTION N° 03 Recherche duale dans le domaine aérospatial
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20669,7 +20086,7 @@ ACTION N° 03 Recherche duale dans le domaine aérospatial
 ### OPERATION STRATEGIQUE : RECHERCHE DUALE
 
 <!-- tableau id=p523-t438 pages=523 -->
-Cette action concerne les études menées par le Centre national d’études spatiales (CNES) dans le domaine spatial.
+- **Titre** : Cette action concerne les études menées par le Centre national d’études spatiales (CNES) dans le domaine spatial.
 
 | Niveau | Description | AE › LFI | AE › Utilisation | AE › Écart Utilisation / LFI | CP › LFI | CP › Utilisation | CP › Ecart Utilisation / LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20702,20 +20119,16 @@ THR NG :l’étude de faisabilité (phase A) THR NG pour un satellite d’observ
 
 Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans le domaine des systèmes orbitaux visant la recherche prospective et notamment les technologies de rupture, la préparation des projets futurs et le développement de la capacité d’expertise nationale. Ces études sont menées avec divers organismes de recherche institutionnels et l’industrie. En particulier, des études ont été réalisées en 2016 dans les domaines des transmissions spatiales, des architectures spatiales ou encore de l’observation de la terre.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p524-t588 pages=524 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  | 38 647 449 |  | 38 647 449 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p524-t698 pages=524 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -20727,10 +20140,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### COÛTS SYNTHÉTIQUES
 
-### AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2016 (EN €)
-
 <!-- tableau id=p525-t176 pages=525 -->
-AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2016 (EN €)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2016 (EN €)
 
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20738,10 +20149,8 @@ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2016 (EN €)
 | Total |  | 152 756 714 | 0 | 0 | 144 956 714 | -7 800 000 | 152 756 714 | 0 | 140 536 177 | -12 220 537 |
 <!-- /tableau -->
 
-### ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
-
 <!-- tableau id=p525-t341 pages=525 -->
-ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
+- **Titre** : ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 
 | Niveau | Description | PLF/PLR | Eng restant à payer à fin 2015 | Eng 2016 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › > 2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20751,10 +20160,8 @@ ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 | ›› Ecarts (PLR-PLF) |  |  | 0,0 | -7,8 | -12,2 | 3,9 | 0,0 | 0,5 | -7,8 |
 <!-- /tableau -->
 
-### ACTION N° 04 Autres recherches et développements technologiques duaux
-
 <!-- tableau id=p525-t535 pages=525 -->
-ACTION N° 04 Autres recherches et développements technologiques duaux
+- **Titre** : ACTION N° 04 Autres recherches et développements technologiques duaux
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20792,10 +20199,8 @@ En simulation numérique, un code permettant de simuler le comportement mécaniq
 
 Pour le volet NRBC-E, les priorités de recherche ont concerné la poursuite du développement de technologies de détection et aussi de contrôle de contamination mettant en jeu des capteurs embarqués pouvant être intégrés dans les équipements de protection individuelle. Les études de faisabilité, engagées à la demande de la défense, concernant le développement de média filtrants, y compris imprégnants, de nouvelle génération se sont poursuivies. Des premiers éléments d’études concernant les matériaux de filtration dans le domaine de la « protection NRBC » ont été obtenus. En parallèle, les actions de recherche concernant la détection chimique (utilisation de molécules chromogéniques interagissant avec les agents chimiques de guerre), la détection d’explosifs à distance et la décontamination (développement de matériaux auto-décontaminants) ont été maintenues. En particulier, des mousses décontaminantes permettant de traiter des grands volumes ont été mises au point.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p526-t575 pages=526 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -20807,10 +20212,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### COÛTS SYNTHÉTIQUES
 
-### AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNÉE 2016 (EN €)
-
 <!-- tableau id=p527-t176 pages=527 -->
-AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNÉE 2016 (EN €)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNÉE 2016 (EN €)
 
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consom-mation (3) | CP › Ecart Consom-mation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20818,10 +20221,8 @@ AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT ANNÉE 2016 (EN €)
 | Total |  | 13 389 031 | 0 | 0 | 13 389 031 | 0 | 13 389 031 | 0 | 12 955 448 | -433 583 |
 <!-- /tableau -->
 
-### ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
-
 <!-- tableau id=p527-t309 pages=527 -->
-ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
+- **Titre** : ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 
 | Niveau | Description | PLF/PLR | Eng restant à payer à fin 2015 | Eng 2016 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › > 2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20836,10 +20237,9 @@ ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p528-t233 pages=528 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p528-t233 pages=528 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20876,10 +20276,9 @@ Le programme 191 finance des actions duales menées par le CEA dans les domaines
 
 - la mise au point de mousses décontaminantes permettant de traiter des grands volumes.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p529-t568 pages=529 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p529-t568 pages=529 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -20905,10 +20304,9 @@ Le CNES est rattaché à titre principal au programme 193 : « Recherche spatial
 
 - la réalisation de l’étude de faisabilité (phase A) THR NG (très haute résolution nouvelle génération) sur l’observation optique très haute résolution.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p530-t389 pages=530 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p530-t389 pages=530 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -21002,7 +20400,7 @@ OBJECTIF 2 Renforcer l'autonomie financière des établissements publics diffusa
 ### INDICATEUR 1.1 Évolution du nombre annuel de visiteurs physiques et virtuels d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p534-t332 pages=534 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21021,7 +20419,7 @@ Source des données : Universcience, direction du développement des publics et 
 ### INDICATEUR 1.2 Taux de satisfaction des visiteurs d'Universcience
 
 <!-- tableau id=p534-t583 pages=534 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21081,7 +20479,7 @@ Enfin, concernant Explora, on relève un fort taux de satisfaction, très supér
 ### INDICATEUR 2.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p536-t244 pages=536 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21107,10 +20505,8 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p537-t255 pages=537 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21125,10 +20521,8 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 | Total des AE consommées |  | 98 645 271 | 1 378 470 | 3 586 218 | 14 093 202 | 117 703 161 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p537-t470 pages=537 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21148,10 +20542,8 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p538-t255 pages=538 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21163,10 +20555,8 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 | Total des AE consommées |  | 98 993 818 | 705 731 | 3 451 796 | 8 884 768 |  | 112 036 113 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p538-t428 pages=538 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21181,10 +20571,8 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 <!-- p. 539 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 539 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p539-t237 pages=539 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21207,10 +20595,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p539-t622 pages=539 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2015 | Autorisations d’engagement › Prévues en LFI pour 2016 | Autorisations d’engagement › Ouvertes en 2016 | Crédits de paiement › Ouverts en 2015 | Crédits de paiement › Prévus en LFI pour 2016 | Crédits de paiement › Ouverts en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21224,10 +20610,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p540-t274 pages=540 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21237,20 +20621,16 @@ DÉCRETS D'AVANCE
 | Total |  |  |  |  |  | 7 538 624 |  | 7 340 138 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p540-t417 pages=540 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2016 |  | 1 275 000 |  | 1 604 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p540-t526 pages=540 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21259,10 +20639,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 1 708 765 |  | 1 294 585 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p540-t657 pages=540 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21274,10 +20652,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 541 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 541 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p541-t138 pages=541 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21289,10 +20665,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p542-t224 pages=542 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21309,10 +20683,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p542-t456 pages=542 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21330,7 +20702,7 @@ Dans le cadre du projet de loi de finances pour 2016, le programme « Recherche 
 Il convient de préciser par ailleurs que 0,66 M€ ont été prévus au titre des ouvertures par voie de fonds de concours.
 
 <!-- tableau id=p542-t727 pages=542 -->
-Le tableau ci-dessous détaille par action le passage du PLF à la LFI :
+- **Titre** : Le tableau ci-dessous détaille par action le passage du PLF à la LFI :
 
 | En € | PLF 2016 › AE | PLF 2016 › CP | Amdt AN n°248 (réserve parlementaire Sénat) › AE | Amdt AN n°248 (réserve parlementaire Sénat) › CP | Amdt AN n°II-26 (Rabot) › AE | Amdt AN n°II-26 (Rabot) › CP | LFI 2016 › AE | LFI 2016 › CP | Prévisions FdC › AE | Prévisions FdC › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21364,10 +20736,8 @@ Les mouvements réglementaires se décomposent comme suit :
 
 L’ouverture de crédits par voie de fonds de concours s’est élevée en 2016 à 0,92 M€ en AE=CP au titre de participations diverses à la diffusion de la culture scientifique et technique auprès du public et au soutien de la recherche culturelle (convention entre EDF et le DRASSM pour la réalisation d’éoliennes off-shore).
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p543-t488 pages=543 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21391,10 +20761,9 @@ Enfin, dans le cadre du schéma de fin de gestion, la réserve résiduelle, d’
 <!-- p. 544 -->
 <!-- entete-page: 544 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p544-t165 pages=544 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p544-t165 pages=544 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -21463,10 +20832,8 @@ Par ailleurs, concernant les données LFI des dotations en fonds propres, l’é
 <!-- p. 546 -->
 <!-- entete-page: 546 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p546-t161 pages=546 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -21477,7 +20844,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p546-t403 pages=546 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21514,10 +20881,8 @@ Les engagements non couverts au 31 décembre 2016 (R6) s’élèvent à 2,84 M�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Recherche culturelle
-
 <!-- tableau id=p548-t220 pages=548 -->
-ACTION N° 01 Recherche culturelle
+- **Titre** : ACTION N° 01 Recherche culturelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21527,10 +20892,8 @@ ACTION N° 01 Recherche culturelle
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p548-t375 pages=548 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -21589,7 +20952,7 @@ Ainsi 0,83 M€ en AE=CP versés au titre de la recherche patrimoniale ont permi
 L’Institut national d’histoire de l’art (INHA) a été financé pour un montant de 0,26 M€ en AE=CP en 2016 dans le cadre de la réalisation des programmes concernant l’histoire de l’art, les archives de l’archéologie, l’histoire du goût, l’histoire de l’architecture, la mise en place d’outils de recherche et de valorisation des travaux (publications, expositions, outils numériques, etc.). 0,05 M€ en AE et 0,02 M€ en CP versés au titre de la recherche dans les domaines de l’art et de la création ont permis de soutenir la recherche culturelle au sein des écoles nationales d’art. Par ailleurs, certaines dépenses de fonctionnement (catégorie 31) du LRMH (17 680 € en AE et 14 700 € en CP) ont été exécutées par erreur en subvention pour charges de service public, de même que des dépenses d’investissement (18 239 € en CP) et d’intervention (62 211 € en CP). Ces crédits sont justifiés dans les catégories correspondant à la nature réelle de leurs dépenses.
 
 <!-- tableau id=p550-t302 pages=550 -->
-L’exécution des crédits de subvention pour charges de service public se répartit donc comme suit :
+- **Titre** : L’exécution des crédits de subvention pour charges de service public se répartit donc comme suit :
 
 | Objet | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -21604,10 +20967,8 @@ L’exécution des crédits de subvention pour charges de service public se rép
 | TOTAL exécutées en cat. 32 | 488 542 € | 488 542 € | 1 571 959 € | 1 612 029 € |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p550-t465 pages=550 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -21616,7 +20977,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p550-t587 pages=550 -->
-Les dépenses d’investissement concernent l’équipement lourd et l’équipement courant des trois SCN soutenus par le programme. Elles se répartissent comme suit :
+- **Titre** : Les dépenses d’investissement concernent l’équipement lourd et l’équipement courant des trois SCN soutenus par le programme. Elles se répartissent comme suit :
 
 | Objet | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -21640,10 +21001,8 @@ L’exécution des crédits d’investissement du DRASSM est supérieure à la L
 
 En 2016, les dépenses d’investissement du LRMH s’élèvent à 0,35 M€ en AE et 0,07 M€ en CP. En AE, la consommation supérieure à la LFI s’explique principalement par la mise à disposition de crédits en gestion destinés à l’achat d'un appareil de mesure de surface (0,2 M€ en AE et 0,01 M€ en CP). La sous consommation en CP s’explique par la réception tardive de certaines factures qui n’ont, de fait, pas pu être payées en 2016.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p551-t278 pages=551 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -21657,7 +21016,7 @@ La consommation globale des crédits d’intervention s’élève à 3,59 M€ e
 À ces crédits s’ajoutent, 62 211 € en CP correspondant à des dépenses d’intervention et exécutées par erreur d’imputation comptable en catégorie 32 (projets menés en lien avec le CNRS ou l’agence nationale de recherche, projets de recherche dans les écoles territoriales d’art, etc.).
 
 <!-- tableau id=p551-t465 pages=551 -->
-Les crédits d’intervention se répartissent donc de la manière suivante :
+- **Titre** : Les crédits d’intervention se répartissent donc de la manière suivante :
 
 | Objet | Catégorie | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21725,10 +21084,8 @@ Au titre des recherches transversales, on peut citer :
 
 Par ailleurs, la totalité de la réserve parlementaire votée en LFI 2016 a été exécutée sur l’action n°01 (soit 3 000 € en AE=CP).
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p553-t238 pages=553 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -21737,10 +21094,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 Les crédits d’équipement courant programmés en dépenses d’opérations financières (catégorie 72) ont été exécutés en dépenses de subvention pour charges de service public (catégorie 32) et ont été justifiés comme telles (cf. supra).
 
-### ACTION N° 03 Culture scientifique et technique
-
 <!-- tableau id=p553-t415 pages=553 -->
-ACTION N° 03 Culture scientifique et technique
+- **Titre** : ACTION N° 03 Culture scientifique et technique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21750,10 +21105,8 @@ ACTION N° 03 Culture scientifique et technique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p553-t571 pages=553 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -21767,10 +21120,8 @@ Le détail de l’activité de cet établissement public est présenté dans le 
 <!-- p. 554 -->
 <!-- entete-page: 554 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p554-t150 pages=554 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -21779,10 +21130,8 @@ DÉPENSES D’INTERVENTION
 
 Ces crédits correspondent à la réserve parlementaire votée en LFI 2016 sur l’action n°03 du programme 186 et exécutée en action n°01.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p554-t285 pages=554 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -21806,10 +21155,9 @@ L’écart entre l’exécution et les crédits inscrits en LFI 2016 s’élève
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p555-t233 pages=555 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p555-t233 pages=555 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21846,10 +21194,8 @@ Enfin, l’écart entre la prévision LFI et l’exécution 2016 relatif aux cr�
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p556-t198 pages=556 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2016 (3) › ETPT rémunérés par ce programme (2) | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2016 › ETPT rémunérés par ce programme (2) | Réalisation 2016 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21859,10 +21205,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p556-t364 pages=556 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -21929,10 +21273,9 @@ Sur le volet de la politique des achats, l’établissement a réalisé une perf
 
 Enfin, l’établissement a œuvré depuis 2015 pour un passage effectif au 1er janvier 2017 à la gestion budgétaire et comptable publique (GBCP) conformément aux attendus du décret n° 2012-1246 du 7 novembre 2012 relatif à la GBCP.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p558-t421 pages=558 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p558-t421 pages=558 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21967,7 +21310,7 @@ Par ailleurs, il convient de noter qu’Universcience a bénéficié d’une sub
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p559-t154 pages=559 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -21985,7 +21328,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p559-t368 pages=559 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -22004,8 +21347,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p559-t597 pages=559 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p559-t597 pages=559 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22032,10 +21376,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 Compte-tenu des difficultés rencontrées par l’opérateur au niveau de son système d’information financier lors de la bascule au format GBCP, ce dernier n’a pas été en mesure de fiabiliser totalement, s’agissant des dépenses de fonctionnement, sa consommation d’AE en 2016. Le montant ici inscrit (AE=CP) demeure ainsi indicatif et susceptible d’être ajusté en fonction des travaux de suivi qui seront menés au cours de l’exercice 2017.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p560-t237 pages=560 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p560-t237 pages=560 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -22047,7 +21390,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 2 460 | 2 460 | 2 005 | 2 005 |
 <!-- /tableau -->
 
-<!-- tableau id=p560-t364 pages=560 unite="(en milliers d’euros)" -->
+<!-- tableau id=p560-t364 pages=560 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 136 545 | 136 502 |
@@ -22098,10 +21443,9 @@ Les dépenses de fonctionnement ont, pour leur part, baissé de 2,9 M€ par rap
 
 Enfin, les dépenses d’investissement se sont élevées à 15 657 k€ contre 17 740 k€ prévues en BI 2016. L’écart à la baisse de 2 M€ s’explique principalement par le décalage de certaines opérations.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p561-t314 pages=561 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p561-t314 pages=561 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -22116,7 +21460,9 @@ Enfin, les dépenses d’investissement se sont élevées à 15 657 k€ contre 
 | Total des besoins | 239 | 4 562 |
 <!-- /tableau -->
 
-<!-- tableau id=p561-t496 pages=561 unite="(en milliers d’euros)" -->
+<!-- tableau id=p561-t496 pages=561 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 239 | 4 562 |
@@ -22133,10 +21479,9 @@ Enfin, les dépenses d’investissement se sont élevées à 15 657 k€ contre 
 <!-- p. 562 -->
 <!-- entete-page: 562 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p562-t148 pages=562 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p562-t148 pages=562 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -22155,7 +21500,7 @@ Les emplois hors plafond correspondent à des contrats d’apprentissage.
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p562-t424 pages=562 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -22254,7 +21599,7 @@ OBJECTIF 1 Former des ingénieurs, des vétérinaires et des paysagistes répond
 ### INDICATEUR 1.1 Taux d’insertion des diplômés
 
 <!-- tableau id=p567-t320 pages=567 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22277,7 +21622,7 @@ Commentaires techniques
 ### INDICATEUR 2.1 Coût unitaire de formation par étudiant pour l'Etat (cursus de référence)
 
 <!-- tableau id=p567-t734 pages=567 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22302,7 +21647,7 @@ Les éléments pour 2016 seront transmis ultérieurement par la DGER, et seront 
 ### INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques
 
 <!-- tableau id=p568-t394 pages=568 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22326,10 +21671,8 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p569-t255 pages=569 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22344,10 +21687,8 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 | Total des AE consommées |  | 205 018 867 | 62 050 871 | 42 459 193 | 15 213 763 | 324 742 694 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p569-t470 pages=569 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22367,10 +21708,8 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p570-t255 pages=570 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22382,10 +21721,8 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 | Total des AE consommées |  | 198 761 421 | 62 570 467 | 44 265 736 | 18 299 329 |  | 323 896 953 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p570-t428 pages=570 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22400,10 +21737,8 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 <!-- p. 571 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 571 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p571-t237 pages=571 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22434,10 +21769,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
-
 <!-- tableau id=p572-t274 pages=572 -->
-ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
+- **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22446,10 +21779,8 @@ ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
 | Total | 20 500 |  | 20 500 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p572-t405 pages=572 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22458,20 +21789,16 @@ DÉCRETS DE TRANSFERT
 | Total | 612 369 | 13 333 | 612 369 | 13 333 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p572-t537 pages=572 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 05/12/2016 | 400 000 |  | 400 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p572-t645 pages=572 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22484,20 +21811,16 @@ DÉCRETS D'AVANCE
 <!-- p. 573 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 573 -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p573-t138 pages=573 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2016 |  | 88 560 000 |  | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p573-t246 pages=573 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22513,10 +21836,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2016.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p574-t352 pages=574 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p574-t352 pages=574 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -22524,10 +21846,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Coût total des dépenses fiscales11 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p574-t530 pages=574 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p574-t530 pages=574 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -22544,10 +21865,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p575-t224 pages=575 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22564,10 +21883,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p575-t456 pages=575 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22609,10 +21926,8 @@ L'écart entre le PLF et la LFI s'explique par :
 
 - virement de crédits de +400 000 € en AE et en CP à partir du programme 143 « Enseignement technique agricole » par le décret n° 2016-1668 du 5 décembre 2016 portant virement de crédits afin d’assurer un rééquilibrage des ressources en fin de gestion.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p576-t350 pages=576 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22627,10 +21942,9 @@ La mise en réserve initiale opérée sur les crédits ouverts en LFI en hors ti
 
 Les crédits de titre 2 n’ont pas fait l’objet d’opérations de surgel ou de dégel avant la mise en place du schéma de fin de gestion. Un surgel de 128 164 € (en AE et en CP) a été opéré le 6 décembre 2016.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p576-t653 pages=576 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p576-t653 pages=576 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2015 1 | Réalisation 2015 2 | LFI + LFR 2016 3 | Transferts de gestion 2016 4 | Réalisation 2016 5 | Écart à LFI + LFR 2016 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22645,7 +21959,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 <!-- p. 577 -->
 <!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 577 -->
 
-<!-- tableau id=p577-t126 pages=577 unite="(en ETPT)" -->
+<!-- tableau id=p577-t126 pages=577 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2016 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2015 sur 2016 (9) | dont impact du schéma d’emplois 2016 sur 2016 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | A administratifs |  | \+3 | \+1 | \+9 | \+7 | \+2 |
@@ -22666,10 +21982,9 @@ Deux transferts en LFI en provenance du MENESR ont augmenté le plafond d'emploi
 
 - +29 ETPT correspondant aux personnels non-enseignants affectés au sein de l'école AgroSup Dijon qui étaient auparavant rémunérés par le MENESR.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p577-t534 pages=577 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p577-t534 pages=577 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22700,10 +22015,8 @@ Les sorties réalisées s’établissent à 189 pour 183 prévues en loi de fina
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p578-t320 pages=578 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2016 |
 | --- | --- | --- | --- |
@@ -22720,10 +22033,8 @@ Les 2 696 ETPT inscrits dans la catégorie « Opérateurs » correspondent aux p
 
 Les 44 ETPT imputés dans la catégorie « Autres » correspondent également à des personnels affectés dans ces établissements mais qui ne sont pas imputés dans leurs dotations. Il s'agit notamment des emplois de chef de projet ou de doctorant (30 ETP au 31/12/2016) ainsi que des apprentis (7 ETPT en 2016 et 16 ETP au 31/12/2016). Par ailleurs, cette catégorie comprend également les 8 agents de l'Institut agronomique, vétérinaire et forestier de France (IAVFF).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p578-t571 pages=578 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -22738,10 +22049,8 @@ Les 29 ETPT affectés sur l'action 02 – « Recherche, développement et transf
 <!-- p. 579 -->
 <!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 579 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p579-t138 pages=579 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2015 | Prévision LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- |
@@ -22762,10 +22071,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Des allocations d'aide au retour à l'emploi ont été versées à hauteur de 0,248 M€ et ont concerné 41 bénéficiaires pour 28 prévus dans le projet annuel de performance pour 2016. La consommation de crédits est toutefois conforme aux prévisions en raison du fait que le montant moyen des aides versées a été plus faible que prévu.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p579-t414 pages=579 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p579-t414 pages=579 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -22811,10 +22119,8 @@ La ligne « Autres » de la catégorie « Autres variations des dépenses de per
 
 L’impact estimé du glissement vieillesse technicité (GVT) positif sur les dépenses de masse salariale (hors CAS Pensions) est de +3,1 M€ soit +2,33 %. L’économie générée par l’écart entre le coût des départs et le coût des arrivées (GVT négatif) est évaluée à -1,7 M€ soit -1,28 %.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p580-t276 pages=580 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22827,10 +22133,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les écarts constatés entre la prévision et la réalisation s'expliquent notamment par la faiblesse des flux d'entrée et de sortie et donc par l'impact des corps d'appartenance des agents concernés.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p580-t446 pages=580 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2016 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22880,7 +22184,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p581-t567 pages=581 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | PAP 2016 › Rappel du montant initial | Prévision 2016 › Autorisations d’engagement | Prévision 2016 › Crédits de paiement | Consommation 2016 › Autorisations d’engagement | Consommation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -22890,7 +22194,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p581-t698 pages=581 -->
-Consommation 2016
+- **Titre** : Consommation 2016
 
 | Autorisations d’engagement | Crédits de paiement |
 | --- | --- |
@@ -22904,10 +22208,9 @@ CPER 2015-2020
 
 Dans le cadre des contrats de plan État-Région 2015-2020, l’ENVA a bénéficié de 5,3 M€ en AE et de 5,7 M€ en CP destinés à la rénovation de son campus. AgroCampus Ouest a bénéficié de 1,04 M€ pour la poursuite du pôle sciences animales à Rennes et la rénovation des bâtiments historiques ; VetAgroSup de 0,5 M€ pour la poursuite de la rénovation de ses installations et l'ENVT de 0,24 M€ finançant notamment la construction d’une unité clinique. Le solde a été réparti entre les autres établissements.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p582-t258 pages=582 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p582-t258 pages=582 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -22931,10 +22234,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 583 -->
 <!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 583 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p583-t161 pages=583 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -22945,7 +22246,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p583-t403 pages=583 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22990,10 +22291,8 @@ L'estimation de 10,2 M€ d'AE non couverts par des paiements au 31 décembre 20
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Enseignement supérieur
-
 <!-- tableau id=p585-t220 pages=585 -->
-ACTION N° 01 Enseignement supérieur
+- **Titre** : ACTION N° 01 Enseignement supérieur
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23003,10 +22302,8 @@ ACTION N° 01 Enseignement supérieur
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p585-t375 pages=585 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -23015,7 +22312,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p585-t498 pages=585 -->
-À la suite d’erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
+- **Titre** : À la suite d’erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
 
 | Libellé | AE | CP |
 | --- | --- | --- |
@@ -23054,10 +22351,8 @@ Les établissements supportant des charges particulières dues au recrutement d�
 
 En 2016, sept établissements disposaient d'emplois « gagés ». Le ministère chargé de l’agriculture leur a versé une subvention visant à compenser partiellement la part employeur de la contribution aux pensions civiles.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p586-t456 pages=586 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -23066,7 +22361,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p586-t575 pages=586 -->
-À la suite d’erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
+- **Titre** : À la suite d’erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
 
 | Libellé | AE | CP |
 | --- | --- | --- |
@@ -23103,10 +22398,8 @@ En application des articles R. 813-63 à R. 813-66 du code rural et de la pêche
 
 Par traité international, la France s’est engagée à doter annuellement le secrétariat général du CIHEAM pour participer à son fonctionnement et doit contribuer au financement de l’Institut agronomique méditerranéen de Montpellier (IAMM).
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p587-t630 pages=587 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -23130,10 +22423,8 @@ AE = 8 350 000 €         CP = 8 372 781 € Dans le cadre des contrats de plan
 
 Par ailleurs, 88,56 M€ d’AE ont été reportés de 2015 sur 2016 pour le projet d’installation de l’Institut des sciences et industries du vivant et de l’environnement (AgroParisTech) dans le cadre de l’opération de Saclay. Ces AE ont été demandées au report sur la gestion 2017 et restent réservés.
 
-### ACTION N° 02 Recherche, développement et transfert de technologie
-
 <!-- tableau id=p588-t377 pages=588 -->
-ACTION N° 02 Recherche, développement et transfert de technologie
+- **Titre** : ACTION N° 02 Recherche, développement et transfert de technologie
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23143,10 +22434,8 @@ ACTION N° 02 Recherche, développement et transfert de technologie
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p588-t533 pages=588 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -23188,10 +22477,8 @@ L’Association de coordination technique agricole (ACTA) et l’Association de 
 
 Dans le cadre de la nouvelle contractualisation entre l'Etat et les régions pour la période 2015-2020, 21 bourses de thèses ont été financées.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p589-t494 pages=589 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -23213,10 +22500,9 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p590-t233 pages=590 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p590-t233 pages=590 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23230,10 +22516,8 @@ L’écart entre la LFI 2016 et la réalisation 2016 s’explique par la mise en
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p590-t498 pages=590 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2016 (3) › ETPT rémunérés par ce programme (2) | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2016 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2016 › ETPT rémunérés par ce programme (2) | Réalisation 2016 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23247,10 +22531,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 591 -->
 <!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 591 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p591-t138 pages=591 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -23287,7 +22569,7 @@ Par ailleurs, le programme 142, au titre du transfert aux autres collectivités,
 Le financement 2016 de l’ACTA par le programme 776 s’élève à 5,96 M€ en CP.
 
 <!-- tableau id=p592-t449 pages=592 -->
-La dépense se ventile ainsi :
+- **Titre** : La dépense se ventile ainsi :
 
 | ACTA 2016 | AE | CP |
 | --- | --- | --- |
@@ -23336,7 +22618,7 @@ L’écart entre le compte financier et le tableau de financement de l’État s
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p593-t306 pages=593 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -23354,7 +22636,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p593-t532 pages=593 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -23376,8 +22658,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p594-t184 pages=594 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p594-t184 pages=594 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23389,10 +22672,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p594-t339 pages=594 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p594-t339 pages=594 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -23408,10 +22690,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 L'IRSTEA est rattaché à titre principal au programme 172 – Recherches scientifiques et technologiques pluridisciplinaires ». Les effectifs de l’Institut sont portés par ce programme et sa présentation complète est renvoyée au RAP du programme afférent. Au titre du programme 142, les crédits servent au soutien d’activités de recherche et de programmes d’appui à la décision publique ainsi qu’au transfert et à la diffusion des connaissances vers les milieux professionnels et les établissements d’enseignement technique et supérieur agricole
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p594-t628 pages=594 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p594-t628 pages=594 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -23432,7 +22713,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 La mise en œuvre de la loi n°2014-1170 du 13 octobre 2014 d’avenir pour l’agriculture, l’agroalimentaire et la forêt (LAAF) s’est traduite par la mise en œuvre opérationnelle de l’institut agronomique, vétérinaire et forestier de France (IAVFF). Malgré le contexte difficile du marché de l’emploi, les taux d’insertion professionnelle des diplômés de l’enseignement supérieur agronomique, vétérinaire et de paysage se sont maintenus à un niveau élevé. Sur le plan des politiques immobilières, outre l’avancement du projet d’implantation d’AgroParisTech sur le plateau de Saclay, le schéma directeur immobilier de l'ENVA est en cours de mise en œuvre et, pour de nombreux opérateurs de l’enseignement supérieur du MAAF, les travaux financés dans le cadre du CPER 2015/2020 ont débuté. L’accompagnement des écoles dans la mise en œuvre de la réforme du dispositif budgétaire et comptable public a permis à l’ensemble de ces opérateurs de présenter leur compte financier en mode GBCP. Une comptabilité analytique des coûts normée (CACn) de niveau 2 à partir des comptes financiers 2015 est mise en place. Cet outil de pilotage et de dialogue permet aux écoles de revoir leur tarification et leurs conventions financières avec leurs grands partenaires.
 
 <!-- tableau id=p595-t334 pages=595 -->
-L'évolution des effectifs formés en cursus de référence par les opérateurs est retracée dans le tableau ci-dessous :
+- **Titre** : L'évolution des effectifs formés en cursus de référence par les opérateurs est retracée dans le tableau ci-dessous :
 
 | Type de cursus | Effectifs 2012 | Effectifs 2013 | Effectifs 2014 | Effectifs 2015 | Effectifs 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -23442,10 +22723,9 @@ L'évolution des effectifs formés en cursus de référence par les opérateurs 
 | Total | 7 480 | 7 560 | 7 673 | 7 694 | 7 708 |
 <!-- /tableau -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p595-t463 pages=595 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p595-t463 pages=595 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 (RAP) › Autorisations d’engagement | Réalisation 2015 (RAP) › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23471,7 +22751,7 @@ Les écarts constatés entre la LFI 2016 et son exécution s’expliquent essent
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p596-t168 pages=596 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2016 | Compte financier (1) 2016 | Produits | Budget initial 2016 | Compte financier (1) 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -23489,7 +22769,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p596-t381 pages=596 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -23539,8 +22819,9 @@ Cette avance de trésorerie sera mobilisée dès 2017 pour la réalisation des p
 
 Avertissement
 
-<!-- tableau id=p597-t490 pages=597 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p597-t490 pages=597 lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23577,10 +22858,9 @@ En fonctionnement, l’écart entre prévision et exécution s'explique par la m
 
 En investissement, l’écart de 33 M€ en autorisation d’engagement sur la destination « immobilier » est dû principalement à l’inscription budgétaire en cours d’exercice des travaux prévus dans le cadre du CPER 2015-2020 de l’École nationale vétérinaire d’Alfort, initialement inscrits en compte de tiers.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p598-t334 pages=598 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p598-t334 pages=598 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 (1) › AE | Compte financier 2016 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -23593,7 +22873,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 557 | 557 | 493 | 493 |
 <!-- /tableau -->
 
-<!-- tableau id=p598-t509 pages=598 unite="(en milliers d’euros)" -->
+<!-- tableau id=p598-t509 pages=598 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2016 | Compte financier 2016 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 134 170 | 143 835 |
@@ -23618,8 +22900,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 6 194
 <!-- p. 599 -->
 <!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 599 -->
 
-<!-- tableau id=p599-t164 pages=599 unite="(en euros)" -->
-Le tableau plus haut reproduit devrait apparaître de la façon suivante. Les informations n'ont pas pu y être intégrées en raison d'un problème technique.
+<!-- tableau id=p599-t164 pages=599 -->
+- **Titre** : Le tableau plus haut reproduit devrait apparaître de la façon suivante. Les informations n'ont pas pu y être intégrées en raison d'un problème technique.
+- **Unité** : (en euros)
 
 | Dépenses | Budget initial 2016 › AE | Budget initial 2016 › CP | Compte financier 2016 › AE | Compte financier 2016 › CP |
 | --- | --- | --- | --- | --- |
@@ -23636,10 +22919,9 @@ Le tableau plus haut reproduit devrait apparaître de la façon suivante. Les in
 
 Le solde budgétaire, fortement excédentaire, constate pour partie l’opération CPER de l’EnvA évoquée précédemment. La signature des différentes conventions et la mise en place des travaux par la maîtrise d’ouvrage déléguée ont occasionné un glissement des dépenses sur 2017 mais l’encaissement de la subvention du Ministère est intervenu en 2016.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p599-t464 pages=599 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p599-t464 pages=599 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
@@ -23654,7 +22936,9 @@ Le solde budgétaire, fortement excédentaire, constate pour partie l’opérati
 | Total des besoins | 29 331 | 37 465 |
 <!-- /tableau -->
 
-<!-- tableau id=p599-t645 pages=599 unite="(en milliers d’euros)" -->
+<!-- tableau id=p599-t645 pages=599 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2016 | Compte financier 2016 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 11 758 |
@@ -23671,10 +22955,9 @@ Le solde budgétaire, fortement excédentaire, constate pour partie l’opérati
 <!-- p. 600 -->
 <!-- entete-page: 600 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p600-t174 pages=600 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p600-t174 pages=600 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |
@@ -23693,7 +22976,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p600-t419 pages=600 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -23703,7 +22986,7 @@ En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- tableau id=p600-t532 pages=600 -->
-En tant que bénéficiaire final PIA 2 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 2 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Crédits reçus au 31/12/2016 (3) | Consommation réalisée au 31/12/2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -23721,10 +23004,9 @@ L’INRA est rattaché à titre principal au programme 172 – Recherches scient
 
 Au titre du programme 142, l'INRA reçoit une dotation spécifique pour financer des missions dites « complémentaires » dans trois domaines : la génétique animale, la sélection végétale ainsi que la cartographie des sols. Pour assurer ces missions, le ministère charge l'INRA de conduire des actions d'intérêt public qui, sans être des missions de recherche stricto sensu, s'inscrivent dans leur prolongement et constituent un appui à la politique publique de développement agricole.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p601-t313 pages=601 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p601-t313 pages=601 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | Prévision 2016 (2) | Réalisation 2016 |
 | --- | --- | --- | --- |

@@ -352,8 +352,9 @@ Les crédits de la mission « Recherche et enseignement supérieur » (MIRES) au
 <!-- p. 18 -->
 <!-- entete-page: - 18 - -->
 
-<!-- tableau id=p018-t131 pages=18 unite="(en millions d’euros)" -->
-Évolution des crédits initiaux de la mission à périmètre courant
+<!-- tableau id=p018-t131 pages=18 -->
+- **Titre** : Évolution des crédits initiaux de la mission à périmètre courant
+- **Unité** : (en millions d’euros)
 
 |  | AE › LFI 2025 | AE › PLF 2026 | AE › Variation 2026/ 2025 en % | CP › LFI 2025 | CP › PLF 2026 | CP › Variation 2026/ 2025 en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -398,8 +399,9 @@ Deux facteurs ont tiré la hausse de la croissance de la mission au cours des de
 
 En revanche, une fois tenu compte de l’inflation, les crédits de la mission auront diminué d’1,2 milliard d’euros depuis 2019. Ce calcul est toutefois présenté à titre d’information, dans la mesure où les dépenses de personnel, qui constituent l’essentiel du programme 150, n’évoluent pas au même titre que l’inflation.
 
-<!-- tableau id=p020-t324 pages=20 unite="(en millions d’euros et en %)" -->
-Évolution des crédits de paiement de la mission hors inflation
+<!-- tableau id=p020-t324 pages=20 -->
+- **Titre** : Évolution des crédits de paiement de la mission hors inflation
+- **Unité** : (en millions d’euros et en %)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -408,9 +410,9 @@ En revanche, une fois tenu compte de l’inflation, les crédits de la mission a
 | Taux d’évolution en volume (càd hors inflation en %) |  | 0,0 % | - 2,9 % | - 1,4 % | 1,8 % | 1,7 % | - 2,9 % |
 | Montant exprimé en euros 2025 | 32 930,69 | 32 938,74 | 31 972,41 | 31 534,17 | 32 103,85 | 32 642,35 | 31 703,59 |
 | Montant en volume (base 100 en 2025) | 103,87 | 103,90 | 100,85 | 99,47 | 101,26 | 102,96 | 100,00 |
-<!-- /tableau -->
 
-Source : commission des finances, à partir des documents budgétaires
+- **Source** : commission des finances, à partir des documents budgétaires
+<!-- /tableau -->
 
 [^1]: 1 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
@@ -425,8 +427,9 @@ Les crédits des deux programmes cumulés augmentent de façon conséquente par 
 
 Le programme 150, qui finance les établissements d’enseignement supérieur, regroupe la totalité des moyens supplémentaires. Il devrait augmenter d’1,71 % en AE et 1,02 % en CP par rapport à la LFI 2025. En revanche, le programme 231, qui porte les crédits des bourses sur critères sociaux et du réseau des œuvres scolaires et universitaires, devrait diminuer d’1,27 % en AE et 0,79 % en CP. Cette évolution contrastée découle en partie d’une mesure de périmètre, les crédits immobiliers ayant été transférés du programme 231 au programme 150 entre 2025 et 2026.
 
-<!-- tableau id=p021-t455 pages=21 unite="(en millions d’euros)" -->
-Évolution des crédits des programmes « Enseignement supérieur »
+<!-- tableau id=p021-t455 pages=21 -->
+- **Titre** : Évolution des crédits des programmes « Enseignement supérieur »
+- **Unité** : (en millions d’euros)
 
 |  |  | Exécution 2023 | Exécution 2024 | LFI 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -438,9 +441,9 @@ Le programme 150, qui finance les établissements d’enseignement supérieur, r
 |  | CP | 18 101 | 18 362 | 18 678 | 18 809,1 |
 | › Évolution | AE | 4,8 % | 3,6 % | - 0,4 % | 1,2 % |
 | › N - 1 / N | CP | 4,7 % | 1,4 % | 1,7 % | 0,7 % |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Au cours des cinq dernières années, les crédits dédiés à l’enseignement supérieur auront augmenté d’1,92 milliard d’euros. Par rapport à 2021, les crédits des deux programmes ont augmenté en euros courants de 11 %.
 
@@ -488,8 +491,9 @@ Le programme 150 est composé en quasi-totalité de dépenses d’intervention v
 <!-- p. 25 -->
 <!-- entete-page: - 25 - -->
 
-<!-- tableau id=p025-t118 pages=25 unite="(en millions d’euros)" -->
-Évolution des crédits par action du programme 150
+<!-- tableau id=p025-t118 pages=25 -->
+- **Titre** : Évolution des crédits par action du programme 150
+- **Unité** : (en millions d’euros)
 
 |  |  | 2022 | 2023 | 2024 | LFI 2025 | PLF 2026 | Évolution PLF 2026/ LFI 2025 (volume) | Évolution PLF 2026/ LFI 2025 ( %) | Évolution PLF 2026 / LFI 2022 ( %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -513,9 +517,9 @@ Le programme 150 est composé en quasi-totalité de dépenses d’intervention v
 | Recherche | CP | 4 054,66 | 4 223,27 | 4 316,63 | 4 325,42 | 4 370,57 | 45,15 | 1,04 % | 7,79 % |
 | Total | AE | 14 157,72 | 15 205, 81 | 15 277,06 | 15 365,47 | 15 628,18 | 262,71 | 1,71 % | 10,39 % |
 | programme 150 | CP | 14 210,33 | 14 907,80 | 15 180,79 | 15 428,14 | 15 585,14 | 157,00 | 1,02 % | 9,67 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: - 26 - -->
@@ -753,8 +757,9 @@ En outre, l’impact de l’apprentissage sur l’insertion sur le marché de l�
 
 Part des jeunes en emploi à temps plein directement
 
-<!-- tableau id=p037-t378 pages=37 unite="(en %)" -->
-après la sortie d’études
+<!-- tableau id=p037-t378 pages=37 -->
+- **Titre** : après la sortie d’études
+- **Unité** : (en %)
 
 |  | Apprentis | Non-apprentis | Ecart |
 | --- | --- | --- | --- |
@@ -764,9 +769,9 @@ après la sortie d’études
 | › Master | 90 % | 77 % | 12 % |
 | › Ecoles de commerce et d’ingénieur | 94 % | 92 % | 3 % |
 | Total | 89 % | 72 % | 17 % |
-<!-- /tableau -->
 
-Source : Céreq, Enquête Génération 2017 (menée en 2020-2021)
+- **Source** : Céreq, Enquête Génération 2017 (menée en 2020-2021)
+<!-- /tableau -->
 
 c) Des conséquences multiples pour l’enseignement supérieur
 
@@ -857,8 +862,9 @@ Une fois neutralisé l’effet du transfert des crédits immobiliers des CPER du
 
 L’intégralité de la diminution est supportée par l’action 1 – Aides directes (correspondant pour l’essentiel aux bourses sur critères sociaux). À périmètre constant, celle-ci diminue de 34,6 millions d’euros du fait d’une diminution du nombre d’étudiants boursiers. En revanche, l’action 02 – Aides indirectes, qui finance le réseau des œuvres scolaires et universitaires, augmente quant à elle de 8 millions d’euros à périmètre constant.
 
-<!-- tableau id=p042-t465 pages=42 unite="(en millions d’euros)" -->
-Évolution des crédits par action du programme 231
+<!-- tableau id=p042-t465 pages=42 -->
+- **Titre** : Évolution des crédits par action du programme 231
+- **Unité** : (en millions d’euros)
 
 |  |  | LFI 2023 | LFI 2024 | LFI 2025 | PLF 2026 | Évolution 2026 / 2025 (volume) | Évolution 2026 / 2025 ( %) | Évolution 2026/2023 ( %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,9 +878,9 @@ L’intégralité de la diminution est supportée par l’action 1 – Aides dir
 | › | CP | 107,13 | 112,36 | 117,16 | 119,15 | 1,99 | 1,70 % | 11,22 % |
 | Total programme 231 | AE | 3 136,41 | 3 357,41 | 3 280,41 | 3 238,83 | - 41,58 | - 1,27 % | 3,27 % |
 |  | CP | 3 130,19 | 3 326,64 | 3 249,64 | 3 223,99 | - 25,65 | - 0,79 % | 3,00 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires b) Un rendement dynamique de la CVEC
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires b) Un rendement dynamique de la CVEC
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: - 43 - -->
@@ -946,8 +952,9 @@ L’ensemble des autres aides directes est stable depuis plusieurs années : aid
 <!-- p. 46 -->
 <!-- entete-page: - 46 - -->
 
-<!-- tableau id=p046-t120 pages=46 unite="(en millions d’euros)" -->
-Évolution des dépenses d’intervention de l’action 01 – Aides directes
+<!-- tableau id=p046-t120 pages=46 -->
+- **Titre** : Évolution des dépenses d’intervention de l’action 01 – Aides directes
+- **Unité** : (en millions d’euros)
 
 |  | Mesures | LFI 2022 | LFI 2023 | LFI 2024 | PLF 2025 | PLF 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -959,9 +966,9 @@ L’ensemble des autres aides directes est stable depuis plusieurs années : aid
 | Aide à la mobilité master |  | 7,2 | 7,2 | 7,2 | 7,2 | 7,2 |
 | Grande École du Numérique |  | 3,3 | 2,4 | 2,4 | 2,4 | 2,4 |
 |  | Total | 2 504,3 | 2 506,6 | 2 615,70 | 2 495,5 | 2 460,30 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 a) Une diminution progressive du nombre de boursiers sur critères sociaux
 
@@ -1020,8 +1027,9 @@ Cependant, les effets positifs de la réforme se dissipent du fait de l’absenc
 <!-- p. 49 -->
 <!-- entete-page: - 49 - -->
 
-<!-- tableau id=p049-t122 pages=49 unite="(en euros, en % et en nombre d’étudiants)" -->
-Montants annuels des bourses et nombre de boursiers par échelon
+<!-- tableau id=p049-t122 pages=49 -->
+- **Titre** : Montants annuels des bourses et nombre de boursiers par échelon
+- **Unité** : (en euros, en % et en nombre d’étudiants)
 
 | Échelon | Montant | Nombre d’étudiants 2023-2024 | Nombre d’étudiants 2024-2025 | Évolution du nombre d’étudiants entre 2023-2024 et 2024-2025 |
 | --- | --- | --- | --- | --- |
@@ -1033,9 +1041,9 @@ Montants annuels des bourses et nombre de boursiers par échelon
 | 5 | 5 212 | 90 412 | 86 525 | - 4,30 % |
 | 6 | 5 506 | 79 820 | 77 736 | - 2,61 % |
 | 7 | 6 335 | 55 914 | 54 275 | - 2,93 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après les documents budgétaires
+- **Source** : commission des finances d’après les documents budgétaires
+<!-- /tableau -->
 
 De même, si les crédits consommés au titre des bourses sur critères sociaux avaient augmenté de 87 millions d’euros (+ 4 %) entre 2022 et 2023 dans un contexte de forte inflation qui avait considérablement érodé le pouvoir d’achat des étudiants1, le montant prévu est en diminution au cours des deux dernières années (- 59 millions d’euros entre 2024 et 2025 et - 35 millions d’euros entre 2025 et 2026).
 
@@ -1106,8 +1114,9 @@ Source : commission des finances du Sénat, d’après les documents budgétaire
 
 Le réseau bénéficie pourtant d’un très fort taux de recettes propres : elles représentent, en 2025, 60,4 % des recettes globalisées, soit 848,1 millions d’euros. Ces recettes sont dynamiques car corrélées à la demande en restauration d’une part. Par ailleurs, leur niveau en 2025 découle de la reprise de l’évolution des loyers d’hébergement à la rentrée 2024.
 
-<!-- tableau id=p052-t215 pages=52 unite="(en millions d’euros)" -->
-Recettes du CNOUS
+<!-- tableau id=p052-t215 pages=52 -->
+- **Titre** : Recettes du CNOUS
+- **Unité** : (en millions d’euros)
 
 |  | Compte financier 2024 | Budget initial 2025 |
 | --- | --- | --- |
@@ -1122,9 +1131,9 @@ Recettes du CNOUS
 | Ressources propres - Autres | 9,55 | 9,99 |
 | Recettes fléchées | 160,24 | 229,42 |
 | Total | 1 554,64 | 1 632,76 |
-<!-- /tableau -->
 
-Source : commission des finances d’après le ministère de l’enseignement supérieur
+- **Source** : commission des finances d’après le ministère de l’enseignement supérieur
+<!-- /tableau -->
 
 Pour autant, les dépenses du réseau évoluent dans des proportions sans commune mesure : elles croissent de 16,3 % entre 2024 et 2025, de qui représente une augmentation de 254,442 millions d’euros. Les dépenses budgétaires du réseau s’élèvent à 1,814 milliard d’euros en prévision 2025 par rapport à 2024. Les achats de denrées alimentaires représentent à elles seules 9 % des dépenses, soit 158 millions d’euros.
 
@@ -1162,8 +1171,9 @@ S’agissant du premier aspect, le Crous met en avant une « hyperpression » de
 
 Sur l’année civile 2024, le nombre de repas à tarifs sociaux, servis dans les structures des Crous s’élevait à 43,52 millions. Sur la même année, le nombre d’étudiants uniques bénéficiaires du repas à 1 euro s’établit à 669 670, soit une hausse de 5,3 % (+ 33 851 bénéficiaires) par rapport à 2023.
 
-<!-- tableau id=p054-t539 pages=54 unite="(en millions)" -->
-Nombre de repas à tarifs sociaux servis dans le réseau des Crous
+<!-- tableau id=p054-t539 pages=54 -->
+- **Titre** : Nombre de repas à tarifs sociaux servis dans le réseau des Crous
+- **Unité** : (en millions)
 
 |  |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -1172,9 +1182,9 @@ Nombre de repas à tarifs sociaux servis dans le réseau des Crous
 |  | Total | 21,97 | 23,59 | 11,64 |
 | Repas à 3,30 euros |  | 16,35 | 18,31 | 19,93 |
 | Nombre de repas sociaux |  | 35,05 | 40,28 | 43,52 |
-<!-- /tableau -->
 
-Source : commission des finances d’après les réponses au questionnaire budgétaire
+- **Source** : commission des finances d’après les réponses au questionnaire budgétaire
+<!-- /tableau -->
 
 Afin de faire face à cette croissance continue, le réseau a bénéficié en fin d’année dernière de deux mesures de soutien ponctuel : d’une part, une compensation supplémentaire en fin de gestion de 19 millions d’euros pour tenir compte de la hausse du nombre de repas servis ; d’autre part, l’attribution au titre du fonds vert notamment dédié au passage en label rouge ou en bio de produits commandés par les Crous, pour un montant de 5,7 millions d’euros.
 
@@ -1517,8 +1527,9 @@ Source : commission des finances, d’après la documentation budgétaire
 
 Enfin, les différentes actions du programme 172 servent de support budgétaire aux subventions budgétaires versées à plusieurs organismes nationaux de recherche (ONR) dont notamment le Commissariat à l’énergie atomique et aux énergies alternatives (CEA), le Centre national de la recherche scientifique (CNRS), l’Institut national pour la recherche en agriculture, alimentation et environnement (Inrae), et l’Institut national de la santé et de la recherche médicale (Inserm) dont chacune des dotations annuelles versées par le programme excède 500 millions d’euros en crédits de paiement (CP). L’évolution des subventions aux opérateurs du programme 172 témoigne d’une stabilisation des crédits du programme qui ne font pas l’objet de mesures d’économies significatives, avec une augmentation de 25 millions d’euros soit 0,3 % du montant total des subventions versées aux opérateurs par le programme en 2026 qui atteint 7 410 millions d’euros en CP en 2026.
 
-<!-- tableau id=p073-t623 pages=73 unite="(en millions d’euros et en CP)" -->
-Subventions budgétaires aux principaux opérateurs du programme 172
+<!-- tableau id=p073-t623 pages=73 -->
+- **Titre** : Subventions budgétaires aux principaux opérateurs du programme 172
+- **Unité** : (en millions d’euros et en CP)
 
 | Opérateur | LFI 2025 | PLF 2026 | Variation annuelle |
 | --- | --- | --- | --- |
@@ -1526,9 +1537,9 @@ Subventions budgétaires aux principaux opérateurs du programme 172
 | CNRS | 3 058 | 3 058 | 0 |
 | Inrae | 868 | 872 | \+ 4 |
 | Inserm | 735 | 739 | \+ 4 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après la documentation budgétaire
+- **Source** : commission des finances, d’après la documentation budgétaire
+<!-- /tableau -->
 
 <!-- p. 74 -->
 <!-- entete-page: - 74 - -->

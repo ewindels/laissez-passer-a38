@@ -140,10 +140,8 @@ La diminution des crédits de paiement inscrits en LFI pour le programme Presse 
 
 L’augmentation de 28,7 M€ des crédits du programme Livre et industries culturelles en 2019 est presque intégralement due à la budgétisation du financement du Centre national du livre (CNL) (voir infra.). Au contraire, en 2015, le rattachement du Centre national du cinéma et de l'image animée (CNC) et de la Cinémathèque française à la mission n’avait pas eu d’impact budgétaire sur celle-ci, ces opérateurs étant financés par des taxes affectées.
 
-###### Tableau n° 1 : Evolution entre la LFI 2018 et la LFI 2019 (M€)
-
 <!-- tableau id=p008-t545 pages=8 -->
-Tableau n° 1 : Evolution entre la LFI 2018 et la LFI 2019 (M€)
+- **Titre** : Tableau n° 1 : Evolution entre la LFI 2018 et la LFI 2019 (M€)
 
 | CP en € | LFI 2018 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -153,9 +151,9 @@ Tableau n° 1 : Evolution entre la LFI 2018 et la LFI 2019 (M€)
 | dt prog. 180 | 284,0 | 0,0 | -0,05 | -3,9 | 280,0 |
 | dt prog. 334 | 270,7 | 27,8 | -2,25 | 3,1 | 299,4 |
 | Total mission hors CAS | 554,6 | 27,8 | 2,3 | -0,7 | 579,4 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 <!-- p. 9 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 9 -->
@@ -202,10 +200,8 @@ Dans la mesure où ces crédits de l’aide au transport postal correspondent à
 
 #### Recommandation n° 1 : Rapatrier les crédits dédiés au soutien du transport postal de la presse dans la mission Médias, livre et industries culturelles.
 
-###### Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
-
 <!-- tableau id=p011-t255 pages=11 -->
-Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
+- **Titre** : Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
 
 | AE / CP en M€ | LFI 2019 | Consomma tion CP 2019 | LFI 2020 |
 | --- | --- | --- | --- |
@@ -219,9 +215,9 @@ Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
 | Dispositifs fiscaux | 216,00 | 190,0 | 216,00 |
 | Dispositifs sociaux | 114,00 | NC | 114,00 |
 | TOTAL | 853,85 | 540,8 | 842,30 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Pour les seules dépenses rattachées au programme 180 - Aides à la presse, les évolutions s’inscrivent dans la continuité de programmes de soutien engagés en 2018, concernant l’AFP, les aides au portage et à Presstalis.
 
@@ -242,10 +238,8 @@ Une partie significative des crédits d’intervention de l’État en faveur de
 
 Le tableau récapitulatif de l’ensemble des crédits de l’État mobilisés pour la politique du livre et de la lecture mentionné supra a été élaboré, conformément à la recommandation formulée par la Cour en 2018. Le ministère de la culture indique qu’il sera inséré au rapport annuel de performances du programme 2019 (annexe n° 5).
 
-###### Tableau n° 3 : Récapitulatif politique du livre et de la lecture (toutes missions)
-
 <!-- tableau id=p012-t460 pages=12 -->
-Tableau n° 3 : Récapitulatif politique du livre et de la lecture (toutes missions)
+- **Titre** : Tableau n° 3 : Récapitulatif politique du livre et de la lecture (toutes missions)
 
 | Réalisé 2019 (M€) | AE 2019 | CP 2019 |
 | --- | --- | --- |
@@ -255,9 +249,9 @@ Tableau n° 3 : Récapitulatif politique du livre et de la lecture (toutes missi
 | dont interventions en DRAC | 11,72 | 12,05 |
 | P119 - DGD Concours particulier pour les bibliothèques | 88,42 | 88,42 |
 | TOTAL | 362,31 | 382,01 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 [^4]: 4 Ce protocole définissait un plan de redressement de l’exploitation de la société, à échéance de dix-huit mois, articulé autour de quatre axes: 1) réduction des effectifs, 2) réorganisation du fonctionnement logistique de la société (avec notamment désengagement de certaines plateformes régionales n’ayant pas atteint une rentabilité suffisante), 3) diminution des coûts de fonctionnement et 4) ajustement des barèmes payés par les éditeurs (compensation de l’effet de ciseau).
 
@@ -404,10 +398,8 @@ En 2019, 99 % des crédits de paiement disponibles ont été consommés (98,4 % 
 
 L’exécution 2019 est inférieure de 8 M€ à la norme de dépense prévue par la loi de programmation des finances publiques pour la mission (544 M€). Elle est donc globalement conforme.
 
-###### Tableau n° 4 : Respect de la norme de dépense
-
 <!-- tableau id=p019-t286 pages=19 -->
-Tableau n° 4 : Respect de la norme de dépense
+- **Titre** : Tableau n° 4 : Respect de la norme de dépense
 
 | En CP (M€) | P 180 | P 334 | MLIC |
 | --- | --- | --- | --- |
@@ -419,9 +411,9 @@ Tableau n° 4 : Respect de la norme de dépense
 | Contribution de la mission au CAS pensions € |  |  | 0,00 |
 | Exécution 2019 hors fonds de concours et pensions (II=c-d-e) | 281,58 | 295,04 | 576,62 |
 | Ecart LPFP - Exécution (III=I-II) | 2,33 | 5,72 | 8,05 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 ###### Graphique n° 6 : Exécution 2015-2019 (Mds €)
 
@@ -488,10 +480,8 @@ La loi de finances pour 2020 relève significativement le plafond d’emplois de
 
 Les dépenses d’intervention représentent 290 M€ en 2019. L’évolution, légèrement supérieure aux prévisions de la loi de finances (288 M€), est due à l’évolution des dépenses discrétionnaires.
 
-###### Tableau n° 5 : Dépenses d’intervention (M€)
-
 <!-- tableau id=p023-t315 pages=23 -->
-Tableau n° 5 : Dépenses d’intervention (M€)
+- **Titre** : Tableau n° 5 : Dépenses d’intervention (M€)
 
 | En M€ | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -504,9 +494,9 @@ Tableau n° 5 : Dépenses d’intervention (M€)
 | Total des dépenses d'interventi on | 301,41 | 294,90 | 292,00 | 285,49 | 288,10 | 290,17 |
 | dont P180 | 262,17 | 257,93 | 262,17 | 257,93 | 258,27 | 259,92 |
 | dont P334 | 39,24 | 36,97 | 29,83 | 27,56 | 29,83 | 30,25 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 90 % des crédits d’intervention sont rattachés au programme 180 – Presse et Médias, dont 48 % pour la dotation de l’AFP au titre de ses missions d’intérêt général (124,6 M€).
 
@@ -559,10 +549,8 @@ En novembre 2017, l’avenant 10 avait notamment ajouté une annuité permettant
 
 L’échéancier actualisé de l’opération, concernant les crédits du programme 334 est actuellement le suivant :
 
-###### Tableau n° 6 : Echéancier de l’opération Richelieu (mandat OPPIC)
-
 <!-- tableau id=p026-t436 pages=26 -->
-Tableau n° 6 : Echéancier de l’opération Richelieu (mandat OPPIC)
+- **Titre** : Tableau n° 6 : Echéancier de l’opération Richelieu (mandat OPPIC)
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -570,9 +558,9 @@ Tableau n° 6 : Echéancier de l’opération Richelieu (mandat OPPIC)
 | 2019 (y compris fonds de concours BnF) | 0 | 17 |
 | Après 2019 (y compris fonds de concours BnF) | 6,9 | 26,4 |
 | Total | 163 | 163 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 L’apport au titre du programme 334 – Livre et industries culturelles est aujourd’hui fixé à 163 M€ et celui du programme 175 – Patrimoines à 39,3 M€, tandis que le ministère de l’enseignement supérieur et de la recherche contribue à hauteur de 42,7 M€.
 
@@ -597,10 +585,8 @@ Sur la période 2016-2018, 5,24 M€ de crédits de paiement ont été versés �
 
 La mission comprend deux types d’opérateurs selon leur mode de financement : crédits budgétaires (BnF et BPI ou taxes affectées (CNC et Cinémathèque française). Le CNL a été rebudgétisé en 2019, afin de sécuriser son financement dans un contexte de baisse tendancielle des taxes qui lui étaient affectées. Tous ces opérateurs sont rattachés au programme 334 – Livre et industries culturelles.
 
-###### Tableau n° 7 : Crédits budgétaires des opérateurs (M€)
-
 <!-- tableau id=p027-t556 pages=27 -->
-Tableau n° 7 : Crédits budgétaires des opérateurs (M€)
+- **Titre** : Tableau n° 7 : Crédits budgétaires des opérateurs (M€)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2018 /2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,9 +594,9 @@ Tableau n° 7 : Crédits budgétaires des opérateurs (M€)
 | Bpi | 8,4 | 7,1 | 6,8 | 7,1 | 7,3 | 8,2 | 9,1 | 10,9 | 9,4 | -13,4 % |
 | Cnl |  |  |  |  |  |  |  |  | 23,8 |  |
 | Total | 209,9 | 204,7 | 204,7 | 202 | 207,4 | 206,8 | 214,7 | 213,4 | 237,0 | 111,07% |
-<!-- /tableau -->
 
-Source : rapports annuels de performance et DGMIC
+- **Source** : rapports annuels de performance et DGMIC
+<!-- /tableau -->
 
 Hors effet de périmètre (budgétisation du CNL), les ressources affectées aux opérateurs sont en légère baisse depuis 2017 (213,2 M€ en 2019, soit 0,2 M€ de moins qu’en 2018).
 
@@ -625,16 +611,14 @@ Les restes à payer présentés dans le graphique suivant ne prennent pas en com
 
 Ils sont en légère augmentation depuis 2018 (44,7 M€ en 2019, contre 39,8 M€ en 2018).
 
-###### Graphique n° 11 : Reste à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p028-t364 pages=28 -->
-Graphique n° 11 : Reste à payer en fin d’exercice (en M€)
+- **Titre** : Graphique n° 11 : Reste à payer en fin d’exercice (en M€)
 
 |  |  |
 | --- | --- |
 | 100 3,2 3,3 50 2,7 60,7 38,4 36,8 36,6 0 2015 2016 2017 2018 Programme 180 Programme 334 | 1,7 43,0 2019 |
 
-Source : Cour des comptes à partir de données DGMIC
+- **Source** : Cour des comptes à partir de données DGMIC
 <!-- /tableau -->
 
 Pour le programme 180 – Presse et médias, qui concentre l’essentiel des restes à payer de la mission, l’estimation au 31 décembre 2019 s’élève à 42,96 M€, en augmentation par rapport à la situation au 31 décembre 2018 (36,66 M€). Ils sont pour l’essentiel dus au rythme de décaissement du fonds stratégique pour le développement de la presse (38,62 M€) et du fonds de soutien à l’émergence et à l’innovation dans la presse (2,88 M€).
@@ -803,10 +787,8 @@ pour 2017, cette mesure ne concerne que les diffuseurs PME qui ne relèvent pas 
 
 -l’application d’une assiette réduite pour le calcul de la taxe sur la publicité diffusée par les chaînes de télévision, pour les éditeurs de services de télévision dont l’audience quotidienne réalisée en dehors de la France métropolitaine est supérieure à 90 % de leur audience totale. Cette dépense, estimée à 0,5 M€ depuis 2015 a été supprimée par le PLF 2019.
 
-###### Tableau n° 8 : Dépenses fiscales du programme 180 (en M€)
-
 <!-- tableau id=p037-t455 pages=37 -->
-Tableau n° 8 : Dépenses fiscales du programme 180 (en M€)
+- **Titre** : Tableau n° 8 : Dépenses fiscales du programme 180 (en M€)
 
 | Intitulé (n° de dépense fiscale) | 2016 | 2017 | 2018 | 2019 | 2020 (prév.) |
 | --- | --- | --- | --- | --- | --- |
@@ -818,9 +800,9 @@ Tableau n° 8 : Dépenses fiscales du programme 180 (en M€)
 | Assiette réduite taxe publicité (920201) | ε | ε | ε | ε | ε |
 | Réduction impôt souscription au capital (110263) | ε | ε | ε | ε | ε |
 | Total | 166 | 233 | 196 | 181 | 181 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après VEM
+- **Source** : Cour des comptes d’après VEM
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
@@ -878,10 +860,8 @@ S’y ajoute l’avantage fiscal à l’impôt sur le revenu relatif aux sociét
 
 Le tableau ci-après retrace les dépenses fiscales du programme et présente les différences entre le chiffrage des Voies et Moyens26 et celui du CNC, transmis par le ministère de la culture.
 
-###### Tableau n° 9 : Dépenses fiscales du programme 334 (M€)
-
 <!-- tableau id=p041-t334 pages=41 -->
-Tableau n° 9 : Dépenses fiscales du programme 334 (M€)
+- **Titre** : Tableau n° 9 : Dépenses fiscales du programme 334 (M€)
 
 | Intitulé (n° DF) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -929,10 +909,8 @@ Le financement du CNC (qui subventionne la Cinémathèque) est assuré par les c
 
 -La taxe sur la diffusion en vidéo physique et en ligne de contenus audiovisuels (TSV) est quant à elle recouvrée et contrôlée par la DGFiP.
 
-###### Tableau n° 10 : Recettes fiscales du CNC
-
 <!-- tableau id=p043-t405 pages=43 -->
-Tableau n° 10 : Recettes fiscales du CNC
+- **Titre** : Tableau n° 10 : Recettes fiscales du CNC
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -944,9 +922,9 @@ Tableau n° 10 : Recettes fiscales du CNC
 | Taxe sur les ventes (taxe vidéo et VOD) | 19 | 18 | 16 | 26 | 29 | 66 |
 | Recettes diverses | 1 | 0 | 0 | 3 | 0 | 0 |
 | Total | 673 | 688 | 685 | 683 | 684 | 685 |
-<!-- /tableau -->
 
-Source : DGMIC et VEM
+- **Source** : DGMIC et VEM
+<!-- /tableau -->
 
 Cette fiscalité spécifique est intégralement affectée au financement des acteurs du secteur via le fonds de soutien géré par le CNC (soutiens automatiques visant la consolidation industrielle de la filière de création et soutiens sélectifs destinés à renouveler les talents et à aider la diversité culturelle). Elle constitue le cœur du dispositif de soutien public à la production cinématographique.
 
@@ -1042,10 +1020,8 @@ En 2019, aucun des travaux publiés par la Cour ne portait sur le périmètre de
 
 50 COUR DES COMPTES
 
-##### Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p050-t203 pages=50 -->
-Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1065,10 +1041,8 @@ numérique ou la reprise d’entreprises en difficulté, sous la forme de financ
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-##### Programmation et exécution des crédits en 2019
-
 <!-- tableau id=p052-t216 pages=52 -->
-Programmation et exécution des crédits en 2019
+- **Titre** : Programmation et exécution des crédits en 2019
 
 | En M€ | Programme 180 › AE | Programme 180 › CP | Programme 334 › AE | Programme 334 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1093,9 +1067,9 @@ Programmation et exécution des crédits en 2019
 | Crédits disponibles | 283,90 | 286,03 | 277,90 | 296,41 | 561,80 | 582,44 |
 | Crédits consommés | 277,64 | 281,58 | 275,86 | 295,04 | 553,50 | 576,62 |
 | Taux d'exécution | 97,8% | 98,4% | 99,3% | 99,5% | 98,5% | 99,0% |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 <!-- p. 53 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 53 -->
@@ -1107,10 +1081,8 @@ Source : DGMIC
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-##### Récapitulatif des crédits de l’État pour la politique du livre et de la lecture
-
 <!-- tableau id=p054-t212 pages=54 -->
-Récapitulatif des crédits de l’État pour la politique du livre et de la lecture
+- **Titre** : Récapitulatif des crédits de l’État pour la politique du livre et de la lecture
 
 | en M€ › Brique de budgétisation | Consommation › AE | Consommation › CP |
 | --- | --- | --- |
@@ -1127,7 +1099,7 @@ Récapitulatif des crédits de l’État pour la politique du livre et de la lec
 <!-- /tableau -->
 
 <!-- tableau id=p054-t370 pages=54 -->
-P224 "EAC Livre et lecture"
+- **Titre** : P224 "EAC Livre et lecture"
 
 | en M€ Interventions financées sur crédits centraux | Consommation › AE | Consommation › CP |
 | --- | --- | --- |
@@ -1147,12 +1119,12 @@ P224 "EAC Livre et lecture"
 <!-- /tableau -->
 
 <!-- tableau id=p054-t604 pages=54 -->
-P119 DGD "Concours particulier pour les bibliothèques"
+- **Titre** : P119 DGD "Concours particulier pour les bibliothèques"
 
 |  |  |  |
 | --- | --- | --- |
 | PLF 2019 | 88,42 | 88,42 |
 | Total | 362,31 | 382,01 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->

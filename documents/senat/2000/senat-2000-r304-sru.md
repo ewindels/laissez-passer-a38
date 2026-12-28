@@ -815,7 +815,7 @@ S’agissant des objectifs de construction de logements sociaux, les objectifs q
 <!-- entete-page: - 27 - -->
 
 <!-- tableau id=p027-t136 pages=27 -->
-Au total, 28.340 logements sociaux ont été réalisés qui se répartissent ainsi :
+- **Titre** : Au total, 28.340 logements sociaux ont été réalisés qui se répartissent ainsi :
 
 |  | PLA | Dt PLATS | PLI | Autres | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4232,8 +4232,9 @@ Les plafonds de ressources retenus suffisent à démontrer le caractère social 
 
 En revanche, votre commission ne vous propose pas de prendre en compte les opérations d’accession financées par les prêts à taux zéro. Ce prêt, créé par le décret n° 95-1064 du 29 septembre1995, qui constitue une aide de l’Etat sous forme d’avance remboursable sans intérêt est également versée sous condition de ressources. Mais comme le montre le tableau ci-dessous, les niveaux de ressources sont beaucoup plus élevés, ce qui ne permet pas de considérer que seul le segment social de l’accession à la propriété est concerné par le prêt à taux zéro.
 
-<!-- tableau id=p182-t629 pages=182 unite="(en francs)" -->
-PLAFOND DE RESSOURCES ANNUELLES (R.317-3 DU CODE DE LA CONSTRUCTION ET DE L’HABITATION DU PRÊT À 0 %)
+<!-- tableau id=p182-t629 pages=182 -->
+- **Titre** : PLAFOND DE RESSOURCES ANNUELLES (R.317-3 DU CODE DE LA CONSTRUCTION ET DE L’HABITATION DU PRÊT À 0 %)
+- **Unité** : (en francs)
 
 |  | Nombre de personnes du ménage | Nombre de personnes du ménage | Nombre de personnes du ménage | Nombre de personnes du ménage | Nombre de personnes du ménage |
 | --- | --- | --- | --- | --- | --- |
@@ -5941,7 +5942,9 @@ Le tableau ci-dessous retrace les évolutions entre 1989 et 2000
 <!-- p. 268 -->
 <!-- entete-page: — 4 — -->
 
-<!-- tableau id=p268-t126 pages=268 unite="(en millions de francs)" -->
+<!-- tableau id=p268-t126 pages=268 -->
+- **Unité** : (en millions de francs)
+
 |  | 1989 | 1989 › % total | 2000 | 2000 › % total |
 | --- | --- | --- | --- | --- |
 | Dépenses aides à la pierre | 18 207 | 15,09 | 13 483 | 6,99 |
@@ -5991,7 +5994,7 @@ Il s’agit, en définitive, de l’ensemble des prêts que l’Etat consent aux
 Le tableau ci-dessous récapitule les différents types de prêts aidés par l’Etat pour le logement social.
 
 <!-- tableau id=p270-t308 pages=270 -->
-NEUF
+- **Titre** : NEUF
 
 | ANCIEN DISPOSITIF | ANCIEN › TAUX | NOUVEAU › TAUX | NOUVEAU DISPOSITIF |
 | --- | --- | --- | --- |
@@ -6009,7 +6012,7 @@ NEUF
 <!-- entete-page: — 7 — -->
 
 <!-- tableau id=p271-t171 pages=271 -->
-ACQUISITION-AMÉLIORATION
+- **Titre** : ACQUISITION-AMÉLIORATION
 
 | ANCIEN DISPOSITIF | ANCIEN › TAUX | NOUVEAU › TAUX | NOUVEAU DISPOSITIF |
 | --- | --- | --- | --- |
@@ -7220,8 +7223,9 @@ Avec cette réforme de la TADB, l’ANAH étend son champ d’application à tou
 
 Le tableau ci-dessous montre que les écarts constatés n’ont cessé de croître au fil des années.
 
-<!-- tableau id=p329-t344 pages=329 unite="(en millions de francs)" -->
-RENDEMENT DE LA TADB ET SUBVENTION D’INVESTISSEMENT DE L’ANAH DEPUIS 1988
+<!-- tableau id=p329-t344 pages=329 -->
+- **Titre** : RENDEMENT DE LA TADB ET SUBVENTION D’INVESTISSEMENT DE L’ANAH DEPUIS 1988
+- **Unité** : (en millions de francs)
 
 |  | Recettes TADB (1) | Subvention d’investissement de l’ANAH (2) | Ecart constaté |
 | --- | --- | --- | --- |
@@ -7237,9 +7241,9 @@ RENDEMENT DE LA TADB ET SUBVENTION D’INVESTISSEMENT DE L’ANAH DEPUIS 1988
 | ›› 1997 | 3.436 | 2.215,05 | - 1 220,95 |
 | ›› 1998 | 3.537 | 2.200 | - 1 337 |
 | ›› prévision 1999 | ND | 2.200 | - |
-<!-- /tableau -->
 
-Source : DGI : recettes nettes connues année n + 1 Subvention en AP notifiée à l’ANAH
+- **Source** : DGI : recettes nettes connues année n + 1 Subvention en AP notifiée à l’ANAH
+<!-- /tableau -->
 
 <!-- p. 330 -->
 <!-- entete-page: — 66 — -->
@@ -7848,7 +7852,7 @@ Article 87 -
 ### Abrogations diverses dans le code de l’urbanisme
 
 <!-- tableau id=p361-t365 pages=361-362 -->
-Cet article détermine la liste des abrogations qu’implique, en matière d’urbanisme, le présent projet de loi, celle-ci est explicitée dans le tableau ci-après :
+- **Titre** : Cet article détermine la liste des abrogations qu’implique, en matière d’urbanisme, le présent projet de loi, celle-ci est explicitée dans le tableau ci-après :
 
 | Dispositions abrogées | Portée de l’abrogation |
 | --- | --- |
@@ -7925,7 +7929,7 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 ### I. TABLEAU COMPARATIF
 
 <!-- tableau id=p366-t182 pages=366 -->
-___
+- **Titre** : ___
 
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
 | --- | --- | --- | --- |
@@ -12173,7 +12177,6 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 
 <!-- p. 558 -->
 <!-- entete-page: — 294 — -->
-<!-- pied-page: existent ; -->
 
 2° La communauté de villes doit par ailleurs exercer dans les mêmes conditions les compétences relevant d'au moins un des quatre groupes suivants :
 
@@ -12801,7 +12804,6 @@ Supprimé
 
 <!-- p. 591 -->
 <!-- entete-page: — 327 — -->
-<!-- pied-page: population. -->
 
 (1) TEXTE
 
@@ -13409,7 +13411,7 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 | › dispositions du 9°, cette exonération n'est pas applicable aux immeubles qui appartiennent à des établissements publics autres que ((les établissements publics de coopération intercommunale, les syndicats mixtes, les ententes interdépartementales,)) (M) |  | du 12° » ; |  |  |
 | Les immeubles qui sont incorporés gratuitement au domaine de l'Etat, des collectivités locales ou des établissements publics, en vertu d'une convention, sont imposables jusqu'à l'expiration de celle-ci. |  |  |  |  |
 
-(1) les établissements scientifiques, d'enseignement et d'assistance, ni aux organismes de l'Etat, des départements ou des communes ayant un caractère industriel ou commercial.
+- **Note** : (1) les établissements scientifiques, d'enseignement et d'assistance, ni aux organismes de l'Etat, des départements ou des communes ayant un caractère industriel ou commercial.
 <!-- /tableau -->
 
 <!-- p. 616 -->
@@ -13649,7 +13651,6 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 
 <!-- p. 628 -->
 <!-- entete-page: — 364 — -->
-<!-- pied-page: cet effet par l'autorité -->
 
 (1) TEXTE
 
@@ -20675,10 +20676,8 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 
 ### ANNEXE 2 -
 
-### TABLE DES SIGLES
-
 <!-- tableau id=p956-t160 pages=956 -->
-TABLE DES SIGLES
+- **Titre** : TABLE DES SIGLES
 
 |  |  |
 | --- | --- |

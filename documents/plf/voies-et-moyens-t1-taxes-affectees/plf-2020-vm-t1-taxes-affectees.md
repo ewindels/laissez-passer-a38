@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# taxes affectées
-
 <!-- tableau id=p001-t001 feuille="taxes affectées" plage=A1:U310 -->
-taxes affectées
+- **Titre** : taxes affectées
 
 | Nature juridique du bénéficiaire › Secteur | Nature juridique du bénéficiaire › Catégorie d'opérateur ou répartition nature juridique | Nature juridique du bénéficiaire › Catégorie d'opérateur ou nature juridique | Nature juridique du bénéficiaire › Numéro SIREN | Rattachement d'un operateur › Mission | Rattachement d'un operateur › Programme | Bénéficiaire de la taxe › Code | Bénéficiaire de la taxe › Libellé | Taxe affectée › Code | Taxe affectée › Libellé | Exécution 2018 | Plafond 2018 | Reversement BG 2018 | Exécution 2019 | Plafond 2019 | Reversement BG 2019 | Exécution 2020 | Plafond 2020 | Reversement BG 2020 | Référence juridique › Début du plafonnement | Référence juridique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

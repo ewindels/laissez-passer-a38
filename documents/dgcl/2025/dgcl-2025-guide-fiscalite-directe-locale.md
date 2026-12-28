@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 # Guide statistique
 
@@ -29,7 +28,6 @@ errata: []
 ### 39ème édition / Décembre 2025
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 ### Le «Guide statistique de la fiscalité directe locale 2025» a été élaboré au Département des études et des statistiques locales de la Direction générale des collectivités locales par Maxime VAYNE
 
@@ -38,7 +36,6 @@ errata: []
 ### Décembre 2025
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 <!-- tableau id=p003-t056 pages=3-4 -->
 | Sommaire | Pages |
@@ -78,10 +75,8 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 ## GUIDE STATISTIQUE DE LA FISCALITÉ DIRECTE LOCALE 2024
 
@@ -102,7 +97,6 @@ L’annexe 1 donne les indicateurs de référence pour les communes, et l’anne
 Les résultats statistiques de ce guide sont des données définitives, issues des fichiers du Recensement des éléments d'impositions (REI) de la Direction générale des finances publiques (DGFiP). Le Département des études et des statistiques locales (DESL) de la Direction générale des collectivités locales (DGCL) la remercie pour cette contribution.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 #### 1 - Évolution des composantes de la fiscalité directe locale
 
@@ -121,7 +115,6 @@ En 2024, le produit des taxes « ménages » augmente de + 4,8 %, après + 11,5 
 En revanche, pour les groupements à fiscalité propre (GFP), le produit des taxes « ménages » ne représente que 17,7 % des recettes de fiscalité directe locale (3,9 Md€ sur un total de 22 Md€, hors fractions de TVA) ; cette proportion atteint 10,8 % si les transferts de TVA sont inclus dans le total, qui serait alors de 35,9 Md€ cette année. Pour les GFP, la taxe sur le foncier bâti (TFPB) constitue toujours les deux tiers des taxes « ménages » : 2,6 Md€ en 2024, contre 2,4 Md€ en 2023, en hausse de +7,1 %.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Tableau 1 - Fiscalité directe locale et transferts de TVA en 2024 : montants et évolutions, hors fractions de TVA
 
@@ -134,7 +127,6 @@ Tableau 1 - Fiscalité directe locale et transferts de TVA en 2024 : montants et
 
 <!-- p. 8 -->
 <!-- entete-page: Graphique 1 - Produits de la fiscalité directe locale et montants des transferts de TVA, selon le niveau de -->
-<!-- pied-page: 8 -->
 
 collectivité bénéficiaire, en 2023 et 2024
 
@@ -154,7 +146,6 @@ Source : DGCL. Données DGFiP, REI ; Banatic.
 
 <!-- p. 9 -->
 <!-- entete-page: Depuis 2023, et la finalisation de la réforme portant sur 0,8 %). En 2024, la structure de la TFPB intercommunale -->
-<!-- pied-page: 9 -->
 
 la taxe d’habitation sur les résidences principales, les collectivités conservent le bénéfice du produit de la taxe d’habitation sur les résidences secondaires (THRS), avec d’éventuelles majorations, ainsi que la TH sur les logements vacants (THLV1). Par ailleurs, les départements et les régions ne perçoivent plus de taxes « ménages » depuis 2021.
 
@@ -171,7 +162,6 @@ La TFPB dévolue aux communes augmente de + 5,2 %, contre + 7,3 % pour la part i
 La taxe foncière sur les propriétés non-bâties (TFNB), affectée elle aussi, au secteur communal, continue sa progression et dépasse désormais très légèrement 1,3 Md€ en incluant la taxe additionnelle (elle augmente de + 4,4 % % en 2024, après + 7,7 % en 2023). Sa part dans les recettes fiscales du bloc communal reste faible, à hauteur de 2 % du total. Son taux moyen progresse relativement peu : + 0,26 point, mais à rapporter à un taux moyen toujours plus élevé que celui des autres taxes « ménages » (graphique 7), puisqu’il s’établit cette année à plus de 55% sur l’ensemble du secteur communal.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 Graphique 4 - Produits de la fiscalité directe locale, selon le niveau de collectivité, de 2018 à 2024
 
@@ -193,7 +183,6 @@ Enfin, la taxe sur les surfaces commerciales (TASCOM) à destination du secteur 
 
 <!-- p. 11 -->
 <!-- entete-page: Graphique 5 - Produits de la fiscalité directe locale, selon le type de taxes, en 2023 et 2024 -->
-<!-- pied-page: 11 -->
 
 Source : DGCL. Données DGFiP, REI ; Banatic.
 
@@ -213,7 +202,6 @@ Source : DGCL. Données DGFiP, REI (données 2024) ; Banatic.
 
 <!-- p. 12 -->
 <!-- entete-page: Graphique 7 - Évolution des produits, des bases et des taux moyens des différentes taxes directes locales, de 2014 à 2024 -->
-<!-- pied-page: 12 -->
 
 Taxe d’habitation (TH)
 
@@ -232,7 +220,6 @@ Pour chaque taxe, le champ retenu est l’ensemble des collectivités bénéfici
 12
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Tableau 2 - Bases nettes et taux moyens d’imposition en 2024
 
@@ -241,7 +228,6 @@ Tableau 2 - Bases nettes et taux moyens d’imposition en 2024
 13
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Tableau 3 - Décomposition de l’évolution des produits de la fiscalité directe locale en 224 (en %) : effet base et
 
@@ -252,7 +238,6 @@ effet taux
 14
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 #### Encadré – Les fractions de TVA
 
@@ -283,14 +268,12 @@ La compensation octroyée aux collectivités concernées par ces réformes ayant
 15
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 # ANNEXES
 
 16
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ### Glossaire
 
@@ -325,7 +308,6 @@ Effet base / effet taux : l’effet base correspond à l’évolution que les pr
 - les syndicats de communes, sans fiscalité propre, financés par les contributions des communes qui en sont membres, dont les syndicats intercommunaux à vocation unique (SIVU) et les syndicats intercommunaux à vocation multiple (SIVOM), regroupés sous la dénomination de syndicats de communes. Les 11 établissements publics territoriaux (EPT) de la métropole du Grand Paris sont une forme particulière de syndicat intercommunal.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 Forment la catégorie des groupements de collectivités territoriales, les EPCI et les syndicats mixtes fermés et certains syndicats mixtes ouverts (ceux visés à l’article L. 5721-8 du CGCT), les pôles métropolitains, les pôles d’équilibre territorial et rural (PETR), les agences départementales, les institutions ou organismes interdépartementaux et les ententes interrégionales.
 
@@ -364,7 +346,6 @@ Part des recettes fiscales prises en charge par l’État : pour une taxe donné
 18
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 Taxe additionnelle spéciale annuelle (TASA) : instaurée en 2015, au profit de la région Île-de-France, elle permet de financer les dépenses d’investissements en faveur des transports en commun de la région. Cette taxe prend la forme de deux taxes additionnelles : une due à la taxe foncière sur les propriétés bâties et une à la cotisation foncière des entreprises. Elle est ainsi due par toutes les personnes assujetties à la taxe sur le foncier bâti et à la CFE.
 

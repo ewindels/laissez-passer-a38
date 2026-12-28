@@ -273,10 +273,8 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -288,10 +286,8 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 | Total des AE consommées |  |  | 200 000 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t439 pages=17 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -308,10 +304,8 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -323,10 +317,8 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 | Total des AE consommées |  | 200 000 000 | 200 000 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t395 pages=18 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -341,10 +333,8 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 <!-- p. 19 -->
 <!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 Péréquation entre régions des ressources de la taxe d’apprentissage 19 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -363,10 +353,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p020-t221 pages=20 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,10 +372,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- p. 21 -->
 <!-- entete-page: PLR 2012 Péréquation entre régions des ressources de la taxe d’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 787 21 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p021-t170 pages=21 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -398,7 +384,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p021-t409 pages=21 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -425,7 +411,7 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 ### JUSTIFICATION PAR ACTION
 
 <!-- tableau id=p022-t173 pages=22 -->
-ACTION n° 01 : Péréquation des disparités de la taxe d’apprentissage
+- **Titre** : ACTION n° 01 : Péréquation des disparités de la taxe d’apprentissage
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -435,10 +421,8 @@ ACTION n° 01 : Péréquation des disparités de la taxe d’apprentissage
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p022-t353 pages=22 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -544,7 +528,7 @@ l'agriculture
 | --- | --- | --- |
 | Total France entière 436 027 640 693 341 1 469,39 480 426,59 436 027 120 000 000 | 80 000 000 | 200 000 000 |
 
-(1) En application de l'article D. 6522-3 du code du travail, le résultat de la Corse est affecté à la Guadeloupe, la Guyane, la Martinique et la Réunion.
+- **Note** : (1) En application de l'article D. 6522-3 du code du travail, le résultat de la Corse est affecté à la Guadeloupe, la Guyane, la Martinique et la Réunion.
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -596,7 +580,7 @@ Le développement de l’apprentissage est cofinancé par l’État et les régi
 ### INDICATEUR 1.1 : Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- tableau id=p025-t256 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2015 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -614,7 +598,7 @@ Commentaire : Ce nombre d’apprentis prévu est cohérent avec celui prévu dan
 ### INDICATEUR 1.2 : Cofinancement effectif du conseil régional dans le cadre des COM apprentissage
 
 <!-- tableau id=p025-t487 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2015 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -642,10 +626,8 @@ Le cofinancement du conseil régional doit intervenir à parité avec le finance
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t254 pages=26 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -660,10 +642,8 @@ Le cofinancement du conseil régional doit intervenir à parité avec le finance
 | Total des AE consommées |  |  | 348 196 879 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t474 pages=26 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -683,10 +663,8 @@ Le cofinancement du conseil régional doit intervenir à parité avec le finance
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p027-t255 pages=27 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -698,10 +676,8 @@ Le cofinancement du conseil régional doit intervenir à parité avec le finance
 | Total des AE consommées |  | 272 683 000 | 272 683 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t401 pages=27 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -716,10 +692,8 @@ Le cofinancement du conseil régional doit intervenir à parité avec le finance
 <!-- p. 28 -->
 <!-- entete-page: 28 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p028-t236 pages=28 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -739,20 +713,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p029-t274 pages=29 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 13/02/2012 |  | 113 317 000 |  | 120 817 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p029-t382 pages=29 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -764,10 +734,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p030-t221 pages=30 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -795,10 +763,8 @@ Les crédits ouverts en LFI ont été majorés à hauteur de 113,3 M€ en autor
 <!-- p. 31 -->
 <!-- entete-page: PLR 2012 Contractualisation pour le développement et la modernisation de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 788 31 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p031-t170 pages=31 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -809,7 +775,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p031-t409 pages=31 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -835,10 +801,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage
-
 <!-- tableau id=p032-t216 pages=32 -->
-ACTION n° 01 : Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage
+- **Titre** : ACTION n° 01 : Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -848,10 +812,8 @@ ACTION n° 01 : Contrats d’objectifs et de moyens pour le développement et la
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p032-t365 pages=32 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -929,10 +891,8 @@ AE CP Total gestion 2012 345 311 178 351 811 178
 <!-- p. 34 -->
 <!-- entete-page: 34 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-### ACTION n° 02 : Modernisation de l’apprentissage dans les CFA à recrutement national
-
 <!-- tableau id=p034-t186 pages=34 -->
-ACTION n° 02 : Modernisation de l’apprentissage dans les CFA à recrutement national
+- **Titre** : ACTION n° 02 : Modernisation de l’apprentissage dans les CFA à recrutement national
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -942,10 +902,8 @@ ACTION n° 02 : Modernisation de l’apprentissage dans les CFA à recrutement n
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p034-t336 pages=34 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1017,7 +975,7 @@ En 2012, les actions nationales de communication et de promotion de l’apprenti
 ### INDICATEUR 1.1 : Taux moyen d’alternants dans les entreprises de 250 salariés et plus
 
 <!-- tableau id=p037-t268 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1050,7 +1008,7 @@ La valeur cible relative au taux moyen d’alternants dans les entreprises de 25
 ### INDICATEUR 2.1 : Part des entreprises de plus de 250 salariés employant plus de 4 % d’alternants
 
 <!-- tableau id=p038-t228 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1072,10 +1030,8 @@ Dénominateur : le nombre total d’entreprises de plus de 250 salariés (ce nom
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t254 pages=39 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,10 +1046,8 @@ Dénominateur : le nombre total d’entreprises de plus de 250 salariés (ce nom
 | Total des AE consommées |  |  | 1 016 446 | 8 775 000 | 9 791 446 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t467 pages=39 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1113,10 +1067,8 @@ Dénominateur : le nombre total d’entreprises de plus de 250 salariés (ce nom
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1130,10 +1082,8 @@ Dénominateur : le nombre total d’entreprises de plus de 250 salariés (ce nom
 | Total des AE consommées |  | 1 213 588 | 85 000 |  | 1 298 588 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t429 pages=40 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1150,10 +1100,8 @@ Dénominateur : le nombre total d’entreprises de plus de 250 salariés (ce nom
 <!-- p. 41 -->
 <!-- entete-page: PLR 2012 Incitations financières en direction des entreprises respectant les quotas en alternance PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 789 41 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p041-t236 pages=41 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1175,20 +1123,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p042-t274 pages=42 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 13/02/2012 |  | 13 701 411 |  | 13 840 527 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p042-t382 pages=42 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,10 +1144,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p043-t221 pages=43 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1354,10 +1296,8 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 %
-
 <!-- tableau id=p045-t207 pages=45 -->
-ACTION n° 01 : Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 %
+- **Titre** : ACTION n° 01 : Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 %
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -1367,10 +1307,8 @@ ACTION n° 01 : Aide de l’État aux entreprises ayant un stock d’alternants 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p045-t353 pages=45 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1381,10 +1319,8 @@ La dépense s’est élevée à 3,3 M€ en autorisations d’engagement et en c
 
 Elle correspond au paiement de l’avance et des frais informatiques prévus par la convention de gestion avec Pôle emploi, en charge du dispositif.
 
-### ACTION n° 02 : Actions nationales de communication et de promotion de l’apprentissage
-
 <!-- tableau id=p045-t525 pages=45 -->
-ACTION n° 02 : Actions nationales de communication et de promotion de l’apprentissage
+- **Titre** : ACTION n° 02 : Actions nationales de communication et de promotion de l’apprentissage
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1394,10 +1330,8 @@ ACTION n° 02 : Actions nationales de communication et de promotion de l’appre
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t675 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1409,10 +1343,8 @@ Le niveau de dépenses de fonctionnement est 1 M€ en autorisations d’engagem
 <!-- p. 46 -->
 <!-- entete-page: 46 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t168 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

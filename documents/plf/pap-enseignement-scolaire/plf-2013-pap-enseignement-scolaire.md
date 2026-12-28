@@ -124,10 +124,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### MISSION
 
-#### ENSEIGNEMENT SCOLAIRE
-
 <!-- tableau id=p007-t331 pages=7 -->
-ENSEIGNEMENT SCOLAIRE
+- **Titre** : ENSEIGNEMENT SCOLAIRE
 
 |  |  |
 | --- | --- |
@@ -223,10 +221,8 @@ Le pacte renouvelé pour l’enseignement agricole permet d’améliorer la gouv
 <!-- p. 11 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Enseignement scolaire 11 -->
 
-#### ÉVOLUTION DES CRÉDITS POUR 2013-2015
-
 <!-- tableau id=p011-t137 pages=11 -->
-ÉVOLUTION DES CRÉDITS POUR 2013-2015
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2013-2015
 
 |  | LFI 2012 au format 2013 (1) CP | PLF 2013 CP | 2014 CP | 2015 CP |
 | --- | --- | --- | --- | --- |
@@ -244,10 +240,8 @@ Le pacte renouvelé pour l’enseignement agricole permet d’améliorer la gouv
 
 #### OBJECTIF : Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire
 
-#### Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
-
 <!-- tableau id=p012-t211 pages=12 -->
-Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
+- **Titre** : Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 140) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -260,10 +254,8 @@ Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les comp�
 | compétence 7 : "autonomie et initiative" | % | 91,5 |
 <!-- /tableau -->
 
-#### Indicateur 139-1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2)
-
 <!-- tableau id=p012-t401 pages=12 -->
-Indicateur 139-1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2)
+- **Titre** : Indicateur 139-1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 139) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -280,10 +272,8 @@ Indicateur 139-1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les com
 
 Indicateur 141-1.1 Indicateur 139-2.6 :
 
-#### Taux d’accès au baccalauréat (champs public et privé)
-
 <!-- tableau id=p012-t622 pages=12 -->
-Taux d’accès au baccalauréat (champs public et privé)
+- **Titre** : Taux d’accès au baccalauréat (champs public et privé)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 141) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -300,10 +290,8 @@ Taux d’accès au baccalauréat (champs public et privé)
 
 Indicateur 141-1.2 Indicateur 139-2.5 :
 
-#### Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs public et privé)
-
 <!-- tableau id=p013-t161 pages=13 -->
-Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation  (champs public et privé)
+- **Titre** : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation  (champs public et privé)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 141) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -321,10 +309,8 @@ Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni dip
 
 Indicateur 141-1.3 Indicateur 139-2.3 :
 
-#### Taux d’accès au brevet (champs public et privé)
-
 <!-- tableau id=p013-t372 pages=13 -->
-Taux d’accès au brevet (champs public et privé)
+- **Titre** : Taux d’accès au brevet (champs public et privé)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 141) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -333,10 +319,8 @@ Taux d’accès au brevet (champs public et privé)
 
 #### OBJECTIF : Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
 
-#### Indicateur 143-1.2 : Taux d’insertion professionnelle
-
 <!-- tableau id=p013-t524 pages=13 -->
-Indicateur 143-1.2 : Taux d’insertion professionnelle
+- **Titre** : Indicateur 143-1.2 : Taux d’insertion professionnelle
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 143) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -554,10 +538,8 @@ Le livret personnel de compétences qui permet aux enseignants d’enregistrer p
 <!-- p. 23 -->
 <!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 140 Enseignement scolaire public du premier degré 23 -->
 
-#### Éléments de contexte Le premier degré public en 2011-2012 (Public, France métropolitaine + DOM) :
-
 <!-- tableau id=p023-t156 pages=23 -->
-Éléments de contexte Le premier degré public en 2011-2012 (Public, France métropolitaine + DOM) :
+- **Titre** : Éléments de contexte Le premier degré public en 2011-2012 (Public, France métropolitaine + DOM) :
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -570,7 +552,7 @@ Le livret personnel de compétences qui permet aux enseignants d’enregistrer p
 |  | % | de 4 à 7 classes | 42,1 |
 |  | % | de 8 classes et plus | 19,9 |
 
-* Personnels enseignants du programme 1er degré : source fichiers de paye Source : MEN-DEPP En préélémentaire, la baisse de la natalité de 2001 à 2003 s’est traduite par une diminution continue du nombre d’élèves depuis 2005. En 2011-2012, les effectifs dans le premier degré public ont :
+- **Note** : * Personnels enseignants du programme 1er degré : source fichiers de paye Source : MEN-DEPP En préélémentaire, la baisse de la natalité de 2001 à 2003 s’est traduite par une diminution continue du nombre d’élèves depuis 2005. En 2011-2012, les effectifs dans le premier degré public ont :
 <!-- /tableau -->
 
 - diminué de 10 757 élèves par rapport à 2010-2011;
@@ -578,7 +560,7 @@ Le livret personnel de compétences qui permet aux enseignants d’enregistrer p
 - augmenté de 8 517 élèves par rapport à 2009-2010. Le nombre d’enseignants diminue de 7 927 personnes en 2011-2012. L’école primaire est un élément du service public très présent sur le territoire puisque l’on compte 47 944 écoles publiques et que 2 communes sur 3 disposent au moins d’une école. En 2011-2012 le nombre d’écoles a baissé de 1,2 % par rapport à 2010-2011, soit 578 écoles après une diminution de 453 écoles l’année précédente. Évolution des effectifs en préélémentaire, élémentaire et en ASH* (en milliers, Public, France métropolitaine + DOM).
 
 <!-- tableau id=p023-t505 pages=23 -->
-Constats Prévisions
+- **Titre** : Constats Prévisions
 
 | Année | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -586,7 +568,7 @@ Constats Prévisions
 | Élémentaire + ASH* | 3 511,6 | 3 526,8 | 3 532,9 | 3 544,8 | 3 529,2 | 3 537,9 | 3 551,8 |
 | Total | 5 743,6 | 5 746,1 | 5 751,7 | 5 770,9 | 5 760,2 | 5 758 | 5 778,6 |
 
-* Enseignement relevant de l’adaptation scolaire et de la scolarisation des enfants handicapés Source MEN - DEPP Environnement (partenaires / co-financeurs) Les communes, propriétaires des locaux, assurent la construction, les réparations, l’équipement et le fonctionnement des écoles. Le conseil municipal décide de la création et de l’implantation des écoles après avis du préfet de département. Les conseils généraux, responsables des transports scolaires, sont partenaires de l’école pour tout ce qui a trait à l’aide sociale à l’enfance, à la protection maternelle et infantile, à la politique en faveur des handicapés. Par leurs responsabilités en matière d’équipements, ils contribuent à la politique scolaire de la lecture, en particulier en milieu rural, ainsi qu’au développement de l’éducation artistique et culturelle, de l’éducation physique et sportive et des technologies de l’information et de la communication pour l’éducation.
+- **Note** : * Enseignement relevant de l’adaptation scolaire et de la scolarisation des enfants handicapés Source MEN - DEPP Environnement (partenaires / co-financeurs) Les communes, propriétaires des locaux, assurent la construction, les réparations, l’équipement et le fonctionnement des écoles. Le conseil municipal décide de la création et de l’implantation des écoles après avis du préfet de département. Les conseils généraux, responsables des transports scolaires, sont partenaires de l’école pour tout ce qui a trait à l’aide sociale à l’enfance, à la protection maternelle et infantile, à la politique en faveur des handicapés. Par leurs responsabilités en matière d’équipements, ils contribuent à la politique scolaire de la lecture, en particulier en milieu rural, ainsi qu’au développement de l’éducation artistique et culturelle, de l’éducation physique et sportive et des technologies de l’information et de la communication pour l’éducation.
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -630,7 +612,7 @@ Le socle commun de connaissances et de compétences, inscrit dans la loi n° 200
 #### INDICATEUR 1.1 : Proportion d’élèves maîtrisant en fin de CE1 les compétences du palier 1 du socle commun
 
 <!-- tableau id=p025-t649 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -681,7 +663,7 @@ Source : MEN - DEPP Champ : enseignement public + privé jusqu’en 2010, public
 #### INDICATEUR 1.3 : Proportion d’élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p027-t148 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,7 +685,7 @@ La prévision 2013 a été réactualisée pour tenir compte de la diminution moi
 #### INDICATEUR 1.4 : Taux de redoublement
 
 <!-- tableau id=p027-t637 pages=27 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -734,7 +716,7 @@ Les indicateurs retenus mesurent l’impact des actions mises en œuvre pour per
 #### INDICATEUR 2.1 : Écarts des pourcentages d’élèves maîtrisant, en fin de CE1, les compétences 1 et 3 du palier 1 du socle commun, entre ECLAIR et hors Éducation prioritaire, et entre Réseaux réussite scolaire et hors Éducation prioritaire
 
 <!-- tableau id=p028-t660 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -767,7 +749,7 @@ Explication des valeurs cibles : les cibles 2013 tiennent compte des valeurs de 
 #### INDICATEUR 2.2 : Écarts des pourcentages d’élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 2) entre ECLAIR et hors EP, et entre RRS et hors EP
 
 <!-- tableau id=p029-t556 pages=29-30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,7 +785,7 @@ Explication des valeurs cibles : les cibles 2013 tiennent compte des valeurs de 
 #### INDICATEUR 2.3 : Écarts des pourcentages d’élèves entrant en 6ème avec au moins un an de retard, en ECLAIR / hors EP, et en RRS / hors EP
 
 <!-- tableau id=p030-t477 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -831,7 +813,7 @@ Le programme ECLAIR a remplacé à la rentrée scolaire 2011 les réseaux « amb
 #### INDICATEUR 2.4 : Écarts des taux d’encadrement (nombre d’élèves par classe) entre ECLAIR, RRS, et hors EP
 
 <!-- tableau id=p031-t394 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -854,7 +836,7 @@ Mode de calcul : E/C : nombre d’élèves par classe. Cet indicateur vise à re
 #### INDICATEUR 2.5 : Évolution de la scolarisation des élèves handicapés du premier degré
 
 <!-- tableau id=p032-t148 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,7 +865,7 @@ L’indicateur 3.2 mesure à la fois, la capacité du système éducatif à assu
 #### INDICATEUR 3.1 : Pourcentage de postes spécialisés en CLIS occupés par des enseignants spécialisés ou en cours de spécialisation
 
 <!-- tableau id=p033-t160 pages=33 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -901,7 +883,7 @@ Les valeurs cibles ont été déterminées en fonction de la forte progression d
 #### INDICATEUR 3.2 : Efficacité et efficience du remplacement des personnels enseignants en congés pour maladie ou maternité
 
 <!-- tableau id=p033-t449 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -937,7 +919,7 @@ Enfin, l’indicateur 4.2 mesure l’effort d’optimisation du potentiel enseig
 #### INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p034-t485 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -962,7 +944,7 @@ Est ensuite calculé pour chaque académie, l'écart (en pourcentage) entre son 
 #### INDICATEUR 4.2 : Part du potentiel enseignant en responsabilité d’une classe
 
 <!-- tableau id=p035-t148 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -982,10 +964,8 @@ Il permet de connaître la présence directe des maîtres dans des classes. C’
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t254 pages=36 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -999,10 +979,8 @@ Il permet de connaître la présence directe des maîtres dans des classes. C’
 | Total |  | 18 826 335 378 | 28 766 116 | 7 756 436 | 18 862 857 930 | 500 000 |
 <!-- /tableau -->
 
-#### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t463 pages=36 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,10 +999,8 @@ Il permet de connaître la présence directe des maîtres dans des classes. C’
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t255 pages=37 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1038,10 +1014,8 @@ Il permet de connaître la présence directe des maîtres dans des classes. C’
 | Total |  | 18 100 175 220 | 36 547 623 | 4 044 496 | 18 140 767 339 | 57 600 |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t463 pages=37 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1058,10 +1032,8 @@ Il permet de connaître la présence directe des maîtres dans des classes. C’
 <!-- p. 38 -->
 <!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p038-t237 pages=38 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1083,10 +1055,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p039-t221 pages=39 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1070,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 18 826 335 378 | 36 522 552 | 18 862 857 930 | 18 826 335 378 | 36 522 552 | 18 862 857 930 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p039-t450 pages=39 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1141,10 +1109,9 @@ Par ailleurs, les dépenses relatives aux prestations sociales, aux indemnités 
 | Prestations sociales et allocations diverses | 30 600 000 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p040-t341 pages=40 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p040-t341 pages=40 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1202,10 +1169,8 @@ Le nombre des ETPT résultant des extensions en année pleine sur 2013 des mesur
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p042-t162 pages=42 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -1220,10 +1185,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Par convention, la rubrique « Services régionaux » a été complétée avec les effectifs des « services déconcentrés ». Les enseignants du premier degré affectés en services déconcentrés sont, in fine, affectés dans des établissements scolaires qui ne font pas partie des opérateurs de l'État. Dans la rubrique "Autres" figurent les enseignants en réadaptation au Centre national d'enseignement à distance (CNED) payés par les rectorats.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p042-t406 pages=42 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1237,10 +1200,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 318 510 |
 <!-- /tableau -->
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p042-t577 pages=42 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1267,10 +1228,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 La ligne "Débasage/rebasage dépense non reconductibles" correspond à la dépense prévue en 2012 au titre de la GIPA (-7,9 M€) ainsi qu'aux retenues pour grèves (43,10 M€) et aux rétablissements de crédits, comme par exemple le remboursement des personnels mis à disposition, (16,80 M€ hors CAS pensions) réalisés en 2012. Cette ligne tient également compte de l'abrogation du dispositif de d’exonération des cotisations sociales au titre des heures supplémentaires initialement prévu par loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat (-5,2 M€). La ligne « Autres » correspond à divers ajustements de dépenses (retenues pour faits de grèves, rétablissements de crédits…).
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p043-t273 pages=43 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1320,10 +1279,8 @@ La décomposition des crédits de rémunération en 2013 s’établit de la faç
 
 #### . Heures supplémentaires d’enseignement : 34,4 M€.
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p044-t543 pages=44 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,10 +1306,8 @@ Compte tenu du processus décisionnel concernant l’utilisation de l’envelopp
 
 L’hypothèse retenue dans le cadre de l’élaboration du PLF 2013 est celle d’un GVT solde s’élevant à 62,7 M€ (CAS pensions compris), ce qui correspond à 0,33 % ; le GVT positif étant compensé pour partie par le différentiel de rémunération entre les sortants et les entrants. Cette évolution s’explique notamment par une prévision de diminution des départs à la retraite.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p045-t234 pages=45 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -1380,10 +1335,8 @@ Cotisations sociales (part employeur) : 8 574 M€ se répartissant ainsi :
 
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 29,1 M€.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p045-t564 pages=45 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -1418,7 +1371,7 @@ DEPENSES DE FONCTIONNEMENT Crédits pédagogiques : 1,4 M€ Ces crédits sont d
 - l’enseignement à l’extérieur de l’école qui concerne notamment les enfants suivant une scolarité à domicile ou les enfants du voyage. Ces crédits, qui s’élèvent à 1 399 705 €, sont répartis comme suit :
 
 <!-- tableau id=p046-t647 pages=46 -->
-Répartition par action de la prévision de dépense 2013
+- **Titre** : Répartition par action de la prévision de dépense 2013
 
 |  |  |
 | --- | --- |
@@ -1451,10 +1404,8 @@ Ces dépenses de fonctionnement correspondent au remboursement des frais de dép
 <!-- p. 48 -->
 <!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p048-t170 pages=48 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -1513,10 +1464,8 @@ AE nouvelles en 2013
 
 Totaux 36 522 552 526 379
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p048-t500 pages=48 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1533,7 +1482,7 @@ L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanm
 #### ACTION n° 01 Enseignement pré-élémentaire
 
 <!-- tableau id=p049-t213 pages=49 -->
-25,8 %
+- **Titre** : 25,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1552,14 +1501,12 @@ La scolarisation préélémentaire concerne les enfants de trois à six ans. Con
 | › | 5 ans et plus | 730 442 |
 | › | Total | 2 230 960 |
 | Nombre d’écoles maternelles |  | 16 056 |
+
+- **Source** : MEN-DEPP Champ : Public, France métropolitaine + DOM ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 <!-- /tableau -->
 
-Source : MEN-DEPP Champ : Public, France métropolitaine + DOM ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p049-t703 pages=49 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1580,7 +1527,7 @@ Cf. coûts synthétiques transversaux. Le montant des crédits prévus s’élè
 Cf. coûts synthétiques transversaux. Le montant des crédits prévus s’élève à 159 246 €. ACTION n° 02 Enseignement élémentaire
 
 <!-- tableau id=p050-t274 pages=50 -->
-49,3 %
+- **Titre** : 49,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1607,10 +1554,8 @@ La création de 1 000 emplois à la rentrée 2012 au titre du « plan d’urgenc
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p051-t197 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1623,10 +1568,8 @@ Les crédits de fonctionnement de l’action « Enseignement élémentaire » co
 
 Cf. coûts synthétiques transversaux. Le montant des crédits pour 2013 est de 865 518 €. Les frais de déplacement : 1,81 M€ (personnels enseignants) Cf. coûts synthétiques transversaux. Le montant des crédits pour 2013 est de 1 813 804 €.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p051-t426 pages=51 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1655,7 +1598,7 @@ L’utilisation des œuvres de l’esprit à des fins d’illustration des activ
 Ces crédits sont destinés à subventionner des associations ou d’autres organismes qui soutiennent les politiques éducatives développées dans l’enseignement élémentaire. (Il s’agit par exemple de l’Académie des sciences pour l’opération « La main à la pâte » en faveur du développement de l’enseignement des sciences). Ces subventions financent également des partenariats avec les écoles dans le cadre de voyages scolaires ou de classes culturelles transplantées permettant la fréquentation de lieux culturels (musées, sites et monuments historiques,…). Enfin, des subventions sont également versées à des associations qui prennent en charge la rémunération d’intervenants dans les domaines artistique et culturel. La dotation réservée à ces subventions en 2013 s’élève à 830 000 €. ACTION n° 03 Besoins éducatifs particuliers
 
 <!-- tableau id=p052-t459 pages=52 -->
-9,1 %
+- **Titre** : 9,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1705,10 +1648,8 @@ A la rentrée 2011, 5 124 emplois d’enseignants du 1er degré ont été réser
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p054-t193 pages=54 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1722,7 +1663,7 @@ Les crédits de fonctionnement de cette action couvrent les dépenses pédagogiq
 Cf. coûts synthétiques transversaux. Le montant des crédits prévus s’élève à 281 420 €. Les frais de déplacement : 3,16 M€ (personnels participant aux RASED, enseignants- référents) Cf. coûts synthétiques transversaux. Le montant des crédits  prévus s’élève à 3 160 125 €. ACTION n° 04 Formation des personnels enseignants
 
 <!-- tableau id=p054-t430 pages=54 -->
-1,7 %
+- **Titre** : 1,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1745,10 +1686,8 @@ Les volets départementaux des plans académiques de formation continue ayant vo
 
 Les moyens de la formation continue sont également utilisés pour la spécialisation de certains enseignants dans le domaine de l’adaptation scolaire et de la scolarisation des élèves handicapés. La mise en place du droit individuel à la formation (DIF) permet aux enseignants de disposer de 20 heures de formation par an cumulables sur six ans, soit 120 heures au total pour développer de nouvelles compétences. A l’avenir, les écoles supérieures du professorat et de l’éducation pourraient jouer un rôle clé en matière de formation continue. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t282 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1777,7 +1716,7 @@ Les crédits de cette action recouvrent les dépenses afférentes :
 L’indemnisation des frais de stage et de transport des enseignants stagiaires est évaluée en 2013 à 3 060 000 €. ACTION n° 05 Remplacement
 
 <!-- tableau id=p056-t222 pages=56 -->
-8,4 %
+- **Titre** : 8,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1788,7 +1727,7 @@ L’indemnisation des frais de stage et de transport des enseignants stagiaires 
 Les absences des enseignants résultent de congés de maladie et de maternité, de stages longs de spécialisation ou de formation continue. Les personnels affectés au remplacement sont principalement des enseignants titulaires qui bénéficient d’une indemnité de sujétion spéciale de remplacement (ISSR) pendant la durée du remplacement. Proportion des emplois affectés au remplacement :
 
 <!-- tableau id=p056-t373 pages=56 -->
-2007-2008 2008-2009 2009-2010 2010-2011 2011-2012
+- **Titre** : 2007-2008 2008-2009 2009-2010 2010-2011 2011-2012
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1796,16 +1735,16 @@ Les absences des enseignants résultent de congés de maladie et de maternité, 
 | › | minimum | 7,46 % | 7,62 % | 7,02 % | 7,01 % | 7,00 % |
 | Disparités académiques |  |  |  |  |  |  |
 | › | maximum | 10,27 % | 9.73 % | 11.65 % | 11,32 % | 11,34% |
-<!-- /tableau -->
 
-Source : MEN  - DGESCO Champ : Enseignement public. France métropolitaine + DOM Il est prévu d'optimiser les moyens de remplacement :
+- **Source** : MEN - DGESCO Champ : Enseignement public. France métropolitaine + DOM Il est prévu d'optimiser les moyens de remplacement :
+<!-- /tableau -->
 
 - en organisant tout ou partie des sessions de formation continue en dehors des pics d'absence (automne et printemps) et en dehors du temps scolaire, ce qui limite le recours au personnel affecté à ces remplacements ;
 
 - en recrutant des contractuels ou des étudiants pendant ces pics d’absence, ce qui limite le recours à des personnels titulaires affectés de manière permanente au remplacement. ACTION n° 06 Pilotage et encadrement pédagogique
 
 <!-- tableau id=p056-t584 pages=56 -->
-5,4 %
+- **Titre** : 5,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1821,7 +1760,7 @@ Les directeurs d’écoles sont des enseignants nommés dans cette fonction par 
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 57 -->
 
 <!-- tableau id=p057-t131 pages=57 -->
-Décharges des directeurs d’écoles :
+- **Titre** : Décharges des directeurs d’écoles :
 
 |  |  | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1829,9 +1768,9 @@ Décharges des directeurs d’écoles :
 | › | Quarts de décharge | 83 % | 82 % | 82 % | 82 % | 81 % |
 | ›› % des différents taux de décharge | Demi-décharges | 13 % | 14 % | 14 % | 14 % | 14 % |
 | › | Décharges complètes | 4 % | 4 % | 4 % | 4 % | 5 % |
-<!-- /tableau -->
 
-Source : MEN -DGESCO Champ : Enseignement public. France métropolitaine + DOM
+- **Source** : MEN -DGESCO Champ : Enseignement public. France métropolitaine + DOM
+<!-- /tableau -->
 
 Une décharge de rentrée scolaire de deux jours fractionnables, dans les quinze jours qui suivent la date de rentrée des élèves est également attribuée aux directeurs non déchargés.
 
@@ -1846,7 +1785,7 @@ Chaque recteur est assisté d’un IEN qui coordonne l’action des enseignants 
 Rapporté au nombre d’enseignants du 1er degré public, le potentiel de pilotage (ratio inspecteurs + conseillers pédagogiques / enseignants) était en 2011-2012 de l’ordre de 1,5 %.
 
 <!-- tableau id=p057-t482 pages=57 -->
-Les personnels d’inspection :
+- **Titre** : Les personnels d’inspection :
 
 |  | 2005-2006 | 2006-2007 | 2007-2008* | 2008-2009* | 2009-2010* | 2010-2011 | 2011-2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1855,13 +1794,11 @@ Les personnels d’inspection :
 | % inspecteurs | 0,43 % | 0,43 % | 0,43 % | 0,43 % | 0,46 % | 0,43 % | 0,44 % |
 | % encadrement total | 1,50 % | 1,49 % | 1,53 % | 1,55 % | 1,58 % | 1,52 % | 1,52 % |
 
-* A compter de 2007-2008, les données intègrent tous les emplois, y compris ceux de faisant fonction. Source : MEN  - DGESCO Champ : Enseignement public. France métropolitaine + DOM ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Note** : * A compter de 2007-2008, les données intègrent tous les emplois, y compris ceux de faisant fonction. Source : MEN - DGESCO Champ : Enseignement public. France métropolitaine + DOM ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 <!-- /tableau -->
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t671 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1878,7 +1815,7 @@ Cf. coûts synthétiques transversaux.
 #### ACTION n° 07 Personnels en situations diverses
 
 <!-- tableau id=p058-t159 pages=58 -->
-0,4 %
+- **Titre** : 0,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2014,10 +1951,8 @@ universitaire
 <!-- p. 60 -->
 <!-- entete-page: 60 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLF 2013 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p060-t184 pages=60 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2127,9 +2062,9 @@ La capacité de l’État à promouvoir un aménagement équilibré du territoir
 | 2010 | 65,5 |
 | 2011 | 71,6 |
 | 2012 | 77,5 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : Public + privé. France métropolitaine jusqu’en 1990, France métropolitaine + DOM hors Mayotte à partir de 2000. Données démographiques INSEE : Base recensement de 1999 pour les années 2000 à 2007, recensement de 2006 pour 2008 et 2009 Textes législatifs et réglementaires - Code de l’éducation modifié par la loi n° 2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école, - Articles L. 313-7 et L. 313-8 du code de l’éducation ;
+- **Source** : MEN-DEPP Champ : Public + privé. France métropolitaine jusqu’en 1990, France métropolitaine + DOM hors Mayotte à partir de 2000. Données démographiques INSEE : Base recensement de 1999 pour les années 2000 à 2007, recensement de 2006 pour 2008 et 2009 Textes législatifs et réglementaires - Code de l’éducation modifié par la loi n° 2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école, - Articles L. 313-7 et L. 313-8 du code de l’éducation ;
+<!-- /tableau -->
 
 - Décret n° 2006-830 du 11 juillet 2006 relatif au socle commun de connaissances et de compétences et modifiant le code de l’éducation (articles D.122-1 à D.122-3), - Arrêté du 9 juillet 2009 modifiant l’arrêté du 18 août 1999 relatif aux modalités d’attribution du diplôme national du
 
@@ -2164,7 +2099,7 @@ Ce programme est placé sous la responsabilité du directeur général de l’en
 <!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 141 Enseignement scolaire public du second degré 67 -->
 
 <!-- tableau id=p067-t131 pages=67 -->
-Nombre d’EPLE :
+- **Titre** : Nombre d’EPLE :
 
 | Années | 2002-2003 | 2003-2004 | 2004-2005 | 2005-2006 | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2173,14 +2108,14 @@ Nombre d’EPLE :
 | LEGT | 1 531 | 1 538 | 1 545 | 1 553 | 1 554 | 1563 | 1 567 | 1 571 | 1 576 | 1 578 |
 | LP | 1 083 | 1 072 | 1 061 | 1 050 | 1 043 | 1027 | 1 012 | 990 | 973 | 957 |
 | Total | 7 862 | 7 873 | 7 886 | 7 903 | 7 915 | 7 917 | 7 919 | 7 902 | 7 882 | 7 866 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : public. France métropolitaine + DOM hors Mayotte
+- **Source** : MEN-DEPP Champ : public. France métropolitaine + DOM hors Mayotte
+<!-- /tableau -->
 
 #### ÉLÉMENTS DE CONTEXTE
 
 <!-- tableau id=p067-t284 pages=67 -->
-Évolution des effectifs du second degré dans les EPLE (en milliers) :
+- **Titre** : Évolution des effectifs du second degré dans les EPLE (en milliers) :
 
 |  | Constats › 1995 | Constats › 2005 | Constats › 2006 | Constats › 2007 | Constats › 2008 | Constats › 2009 | Constats › 2010 | Constats › 2011 | Prévisions › Estimation rentrée 2012 | Prévisions › Estimation rentrée 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2190,12 +2125,12 @@ Source : MEN-DEPP Champ : public. France métropolitaine + DOM hors Mayotte
 | Ens. adapté (y.c. EREA) | 121,6 | 110,5 | 107,6 | 105,0 | 102,6 | 100,2 | 98,1 | 96,9 | 96,0 | 95,6 |
 | Total | 4 606,2 | 4 358,4 | 4 295,5 | 4 242,2 | 4 211,7 | 4 201,0 | 4 213,9 | 4 234,4 | 4 221,1 | 4 235,8 |
 | Évolution générale en % |  | - 1,2 | - 1,4 | - 1,2 | - 0,7 | - 0,3 | \+ 0,3 | \+0,5 | -0,3 | \+0,3 |
+
+- **Source** : MEN-DEPP Champ : public. France métropolitaine + DOM hors Mayotte
 <!-- /tableau -->
 
-Source : MEN-DEPP Champ : public. France métropolitaine + DOM hors Mayotte
-
 <!-- tableau id=p067-t454 pages=67 -->
-Les enseignants* dans le programme du second degré public en janvier 2012 :
+- **Titre** : Les enseignants* dans le programme du second degré public en janvier 2012 :
 
 | France métropolitaine et DOM | Collèges | LEGT & post-bac | LP & apprentissage | Besoins éducatifs particuliers | Remplacement | Divers second degré | Total second degré |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2386,7 +2321,7 @@ Source : MEN – DEPP Champ : enseignements public + privé, France métropolita
 #### INDICATEUR 1.4 : Proportion d’élèves maîtrisant en fin de troisième les compétences du socle commun
 
 <!-- tableau id=p074-t508 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2433,7 +2368,7 @@ Les données de l’année N correspondent aux résultats de l’année scolaire
 #### INDICATEUR 1.5 : Proportion des jeunes de 15 ans "ayant d’importantes difficultés de lecture" (dont le niveau 1 de lecture est inférieur ou égal à 1 aux tests de PISA)
 
 <!-- tableau id=p075-t498 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2461,7 +2396,7 @@ L’enquête PISA ayant lieu tous les 3 ans, par convention, les résultats de l
 #### INDICATEUR 1.6 : Taux d’accès à un bac général ou technologique des élèves de 2nde générale et technologique (GT)
 
 <!-- tableau id=p076-t265 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2477,7 +2412,7 @@ France métro + DOM hors Mayotte
 #### INDICATEUR 1.7 : Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves et apprentis de 1ère année des cycles de formation correspondants
 
 <!-- tableau id=p076-t699 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2516,7 +2451,7 @@ Source : MEN – DEPP Champ : enseignements public + privé, France métropolita
 #### INDICATEUR 1.8 : Proportions d’élèves en classes terminales des filières scientifiques et techniques
 
 <!-- tableau id=p077-t709 pages=77-78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2537,7 +2472,7 @@ Source : MEN  – DEPP Champ : enseignement public, France métropolitaine + DOM
 #### INDICATEUR 1.9 : Taux de redoublement
 
 <!-- tableau id=p078-t459 pages=78 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2562,7 +2497,7 @@ France métro + DOM hors Mayotte
 #### INDICATEUR 1.10 : Proportion d’élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p079-t346 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2587,7 +2522,7 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 #### INDICATEUR 2.1 : Réussite des élèves issus de familles appartenant aux PCS défavorisées
 
 <!-- tableau id=p080-t613 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2610,7 +2545,7 @@ Mode de calcul Cet indicateur est destiné à vérifier, dans une optique de dé
 #### INDICATEUR 2.2 : Écarts des pourcentages d’élèves maîtrisant, en fin de troisième, les compétences 1 et 3 du socle commun (palier 3) entre ECLAIR et hors Éducation prioritaire et entre Réseaux de réussite scolaire et hors Éducation prioritaire
 
 <!-- tableau id=p081-t535 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2642,7 +2577,7 @@ Source : MEN – DEPP Champ : enseignement public, France métropolitaine + DOM 
 #### INDICATEUR 2.3 : Écart des taux de réussite au brevet, en ECLAIR - hors EP et en RRS - hors EP
 
 <!-- tableau id=p082-t419 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2661,7 +2596,7 @@ L’indicateur est fondé sur les deux écarts a - c et  b - c, avec : a : (Nomb
 #### INDICATEUR 2.4 : Écart des taux d’encadrement en collège (Élèves par division) en ECLAIR - hors EP et en RRS - hors EP
 
 <!-- tableau id=p082-t718 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2679,7 +2614,7 @@ Source : MEN – DEPP Champ : enseignement public, France métropolitaine + DOM 
 #### INDICATEUR 2.5 : Évolution de la scolarisation des élèves handicapés du second degré
 
 <!-- tableau id=p083-t258 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2710,7 +2645,7 @@ L’obtention d’un diplôme professionnel de niveau V ou IV atteste l’acquis
 #### INDICATEUR 3.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur
 
 <!-- tableau id=p084-t529 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2731,7 +2666,7 @@ Source : MEN – DEPP, MESR – SIES Champ : bacheliers des établissements publ
 #### INDICATEUR 3.2 : Taux de poursuite des bacheliers technologiques vers un BTS ou vers un DUT
 
 <!-- tableau id=p085-t196 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2746,7 +2681,7 @@ Source : MEN – DEPP, MESR – SIES Champ : enseignements public + privé, Fran
 #### INDICATEUR 3.3 : Taux de poursuite des bacheliers professionnels vers un BTS
 
 <!-- tableau id=p085-t473 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2760,7 +2695,7 @@ Source: MEN – DEPP, MESR – SIES Champ : enseignements public + privé, Franc
 #### INDICATEUR 3.4 : Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d’emploi
 
 <!-- tableau id=p085-t704 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2783,7 +2718,7 @@ L’éducation et la formation « tout au long de la vie » sont à la fois une 
 #### INDICATEUR 4.1 : Taux de certification des bénéficiaires du dispositif validation des acquis de l’expérience (VAE)
 
 <!-- tableau id=p086-t575 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2824,7 +2759,7 @@ La nature même de l’acte éducatif donne aux enseignants une importance primo
 #### INDICATEUR 5.1 : Efficacité et efficience du remplacement des personnels enseignants en congés pour maladie ou maternité
 
 <!-- tableau id=p088-t160 pages=88 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2839,7 +2774,7 @@ Source : MEN – DGRH Champ : 2nd degré public, France métropolitaine + DOM Mo
 #### INDICATEUR 5.2 : Pourcentage de postes spécialisés (coordonnateurs ULIS) occupés par des enseignants spécialisés ASH ou en cours de spécialisation
 
 <!-- tableau id=p088-t578 pages=88 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2858,7 +2793,7 @@ Mode de calcul Par parallélisme avec le programme 140, un nouvel indicateur a �
 #### INDICATEUR 5.3 : Proportion des personnels qui enseignent au collège au moins deux matières
 
 <!-- tableau id=p089-t148 pages=89 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2880,7 +2815,7 @@ L’État se doit d’assurer aux élèves des conditions d’enseignement compa
 #### INDICATEUR 6.1 : Nombre d’académies bénéficiant d’une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p089-t558 pages=89 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2901,7 +2836,7 @@ Au moment où il est effectué (soit avec une anticipation de presque une année
 #### INDICATEUR 6.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
 
 <!-- tableau id=p090-t345 pages=90 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2925,7 +2860,7 @@ Dénominateur = potentiel total des moyens exprimé en heures : ce potentiel en 
 #### INDICATEUR 6.3 : Pourcentage d’heures d’enseignement non assurées (pour indisponibilité des locaux, absence d’enseignants non remplacés)
 
 <!-- tableau id=p090-t601 pages=90 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2949,7 +2884,7 @@ Les causes des heures d'enseignement non assurées sont liées à :
 #### INDICATEUR 6.4 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p091-t326 pages=91 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2973,10 +2908,8 @@ Source : MEN – DEPP Champ : enseignement public, France métropolitaine + DOM 
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p092-t254 pages=92 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2999,10 +2932,8 @@ Source : MEN – DEPP Champ : enseignement public, France métropolitaine + DOM 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 141 Enseignement scolaire public du second degré 93 -->
 
-#### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p093-t254 pages=93 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3027,10 +2958,8 @@ Source : MEN – DEPP Champ : enseignement public, France métropolitaine + DOM 
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p094-t255 pages=94 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3053,10 +2982,8 @@ Source : MEN – DEPP Champ : enseignement public, France métropolitaine + DOM 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 141 Enseignement scolaire public du second degré 95 -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p095-t254 pages=95 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3079,10 +3006,8 @@ Source : MEN – DEPP Champ : enseignement public, France métropolitaine + DOM 
 <!-- p. 96 -->
 <!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p096-t237 pages=96 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -3111,10 +3036,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p097-t310 pages=97 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p097-t310 pages=97 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -3126,10 +3050,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | Coût total des dépenses fiscales2 |  | 35 | 35 | 35 |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p097-t482 pages=97 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p097-t482 pages=97 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -3153,10 +3076,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p098-t221 pages=98 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3176,10 +3097,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 | Total |  | 30 266 513 567 | 135 685 452 | 30 402 199 019 | 30 266 513 567 | 135 685 452 | 30 402 199 019 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p098-t574 pages=98 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3209,10 +3128,9 @@ La lecture du plafond d’emploi nécessite plusieurs précisions méthodologiqu
 | Prestations sociales et allocations diverses | 106 330 000 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p099-t484 pages=99 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p099-t484 pages=99 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3273,10 +3191,8 @@ Le nombre des ETPT résultant des extensions en année pleine sur 2013 des mesur
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p101-t457 pages=101 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -3291,10 +3207,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Par convention, la rubrique « Services régionaux » a été complétée avec les effectifs des « services déconcentrés ». Les enseignants du second degré, personnels de direction et non enseignants affectés en services déconcentrés sont, in fine, affectés dans des établissements scolaires qui ne font pas partie des opérateurs de l'État. Dans la rubrique "Autres" figurent les enseignants en réadaptation au Centre national d'enseignement à distance (CNED) payés par les rectorats.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p101-t701 pages=101-102 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3317,10 +3231,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 102 -->
 <!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p102-t292 pages=102 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -3347,10 +3259,8 @@ La ligne « Changements de périmètre du programme 2013/2012 » correspond aux 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 103 -->
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p103-t135 pages=103 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -3400,10 +3310,8 @@ La décomposition des crédits de rémunération en 2013 s’établit de la faç
 
 - indemnité de suivi et d’orientation des élèves : 641,6 M€, - prime de fonctions et de résultats, Indemnité d’administration et de technicité, indemnité forfaitaire pour travaux supplémentaires : 138,3 M€, - indemnité d’éloignement COM : 80 M€, - indemnités allouées aux chefs d’établissement : 70,9 M€, - indemnité de sujétions spéciales « Zone d’éducation prioritaire » : 29,2 M€, - indemnité de congé formation : 31 M€, - indemnité pour l’accueil et l’accompagnement des étudiants se destinant aux métiers de l’enseignement créée à la rentrée 2010 : 30 M€, - indemnité de garantie individuelle du pouvoir d’achat : 26,7 M€ (hors cotisations sociales), - prime spéciale pour les enseignants assurant au moins trois HSA : 25,2 M€, - indemnité attribuée dans les collèges et lycées relevant du dispositif ECLAIR : 26,84 M€, - indemnité de sujétions spéciales de remplacement : 22 M€, - indemnité de charges administratives aux vice-recteurs et aux personnels d'inspection : 16,5 M€, - prime d’entrée dans le métier : 11,4 M€, - indemnité pour fonctions d’intérêt collectif : 11,2 M€, - indemnité de caisse et de responsabilité allouées aux comptables d’EPLE : 10,6 M€, - indemnisation du contrôle en cours de formation pour le baccalauréat professionnel : 9,8 M€. . Heures supplémentaires d’enseignement et crédits de vacations et de suppléances : 1 010,7 M€.
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p104-t485 pages=104 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3426,10 +3334,8 @@ Une enveloppe de 38,30 M€ est prévue pour les mesures catégorielles du progr
 
 L’hypothèse retenue dans le cadre de l’élaboration du PLF 2013 est celle d’un GVT solde s’élevant à 61,6 M€ (CAS Pensions compris), ce qui correspond à 0,37 % ; le GVT positif étant compensé pour partie par le différentiel de rémunération entre les sortants et les entrants.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p105-t222 pages=105 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -3463,10 +3369,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 44,4 M€.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p105-t551 pages=105 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -3536,7 +3440,7 @@ Par ailleurs, un nouveau protocole d’accord couvrant la période 2012-2013 a �
 Subventions pédagogiques à la Polynésie française : 5,76 M€ - Transfert aux collectivités locales : La dotation globale de fonctionnement (DGF) versée au territoire de Polynésie française contribue aux dépenses d’éducation et de fonctionnement des établissements d’enseignement publics du second degré (lycées, collèges et centres d’éducation aux technologies appropriées au développement du territoire - CETAD). Elle donne lieu à la signature d’un avenant chaque année qui en fixe le montant en application de la convention n°HC/56-07 du 4 avril 2007 conclue entre l’État et la Polynésie Française.
 
 <!-- tableau id=p107-t430 pages=107 -->
-Il est prévu pour 2013 une subvention de 5 766 762 € qui se répartit ainsi qu’il suit :
+- **Titre** : Il est prévu pour 2013 une subvention de 5 766 762 € qui se répartit ainsi qu’il suit :
 
 | Actions | Montant programmé en 2013 |
 | --- | --- |
@@ -3567,10 +3471,8 @@ Ces dépenses de fonctionnement concernent les personnels enseignants en service
 <!-- p. 108 -->
 <!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p108-t170 pages=108 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -3629,10 +3531,8 @@ AE nouvelles en 2013
 
 Totaux 135 685 452 1 057 598
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p108-t500 pages=108 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3649,7 +3549,7 @@ L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanm
 #### ACTION n° 01 Enseignement en collège
 
 <!-- tableau id=p109-t213 pages=109 -->
-36 %
+- **Titre** : 36 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -3681,7 +3581,7 @@ L’enseignement de découverte professionnelle en 3e et l’obligation pour tou
 <!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p110-t147 pages=110 -->
-Le collège en 2011-2012 :
+- **Titre** : Le collège en 2011-2012 :
 
 |  |  |  |
 | --- | --- | --- |
@@ -3699,24 +3599,20 @@ Le collège en 2011-2012 :
 | › | entre 200 et 600 élèves | 68,4 |
 | › | >= 600 élèves | 25,9 |
 | Nombre d'enseignants devant élèves (titulaires et non titulaires en collèges) |  | 167 604 |
+
+- **Source** : MEN-DEPP : Bases relais pour les enseignants Champ : Enseignement public, France métropolitaine + DOM hors Mayotte ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 <!-- /tableau -->
 
-Source : MEN-DEPP : Bases relais pour les enseignants Champ : Enseignement public, France métropolitaine + DOM hors Mayotte ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p110-t452 pages=110 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel 3 095 104 Frais de déplacement : 3,09 M€ (personnels enseignants) Cf. coûts synthétiques transversaux. |  | 3 095 104 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p110-t565 pages=110 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3741,7 +3637,7 @@ Cf. coûts synthétiques transversaux.
 #### ACTION n° 02 Enseignement général et technologique en lycée
 
 <!-- tableau id=p111-t170 pages=111 -->
-22,6 %
+- **Titre** : 22,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -3755,9 +3651,9 @@ L’enseignement en lycée comprend deux voies de formation, générale et techn
 | Année scolaire | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 |
 | --- | --- | --- | --- | --- | --- |
 | nombre d’élèves | 1 160 203 | 1 137 112 | 1 121 789 | 1 115 827 | 1 118 856 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte L’enseignement est organisé en deux cycles :
+- **Source** : MEN-DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte L’enseignement est organisé en deux cycles :
+<!-- /tableau -->
 
 - le cycle de détermination correspondant à la classe de seconde commune aux deux voies de formation ;
 
@@ -3804,14 +3700,12 @@ B2 du « cadre européen commun de référence pour les langues » pour la langu
 | › | entre 200 et 600 élèves | 20,9 |
 | › | > 600 élèves | 78,0 |
 | Nombre d'enseignants devant élèves (titulaires et non titulaires en lycée général et technologique) |  | 132 067 |
+
+- **Source** : MEN-DEPP. Bases relais pour les enseignants Champ : Enseignement public, France métropolitaine + DOM hors Mayotte. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 <!-- /tableau -->
 
-Source : MEN-DEPP. Bases relais pour les enseignants Champ : Enseignement public, France métropolitaine + DOM hors Mayotte. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p112-t527 pages=112 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3829,10 +3723,8 @@ Dans le cadre de la politique européenne de diversification linguistique qui pr
 <!-- p. 113 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 113 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p113-t154 pages=113 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3854,7 +3746,7 @@ Cf. coûts synthétiques transversaux.
 Cf. coûts synthétiques transversaux. ACTION n° 03 Enseignement professionnel sous statut scolaire
 
 <!-- tableau id=p113-t432 pages=113 -->
-13,8 %
+- **Titre** : 13,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -3878,7 +3770,7 @@ En 2011, 426 763 élèves se répartissaient entre les classes de seconde, premi
 #### Formations complémentaires
 
 <!-- tableau id=p114-t304 pages=114 -->
-Des mentions complémentaires attestent une spécialisation obtenue après un premier diplôme. Le second cycle professionnel en 2011-2012 :
+- **Titre** : Des mentions complémentaires attestent une spécialisation obtenue après un premier diplôme. Le second cycle professionnel en 2011-2012 :
 
 |  |  |  |
 | --- | --- | --- |
@@ -3903,14 +3795,12 @@ Des mentions complémentaires attestent une spécialisation obtenue après un pr
 | › | entre 300 et 700 élèves | 75,7 |
 | › | > 700 élèves | 15,4 |
 | Nombre d'enseignants devant élèves (titulaires et non titulaires en lycée professionnel) |  | 45 389 |
+
+- **Source** : MEN-DEPP, Bases relais pour les enseignants Champ : Enseignement public, France métropolitaine + DOM hors Mayotte ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 <!-- /tableau -->
 
-Sources: MEN-DEPP, Bases relais pour les enseignants Champ : Enseignement public, France métropolitaine + DOM hors Mayotte ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p114-t587 pages=114 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3928,10 +3818,8 @@ Ces crédits financent les études réalisées dans le domaine de la formation p
 <!-- p. 115 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 115 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p115-t154 pages=115 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3953,7 +3841,7 @@ Cf. coûts synthétiques transversaux.
 Cf. coûts synthétiques transversaux ACTION n° 04 Apprentissage
 
 <!-- tableau id=p115-t416 pages=115 -->
-0 %
+- **Titre** : 0 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -3967,7 +3855,7 @@ L’apprentissage vise à procurer à des jeunes de 16 à 25 ans une qualificati
 <!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p116-t151 pages=116 -->
-Répartition des apprentis en apprentissage public sous tutelle de l’éducation nationale par type de formations suivies (en % - hors UFA) :
+- **Titre** : Répartition des apprentis en apprentissage public sous tutelle de l’éducation nationale par type de formations suivies (en % - hors UFA) :
 
 |  | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 |
 | --- | --- | --- | --- | --- |
@@ -3981,14 +3869,12 @@ Répartition des apprentis en apprentissage public sous tutelle de l’éducatio
 | BTS | 13,95 | 15,72 | 17,22 | 18.86 |
 | DUT et autres diplômes de niveau III | 0,21 | 0,51 | 0,91 | 0.76 |
 | Total niveau III | 14,16 | 16,23 | 18,13 | 19,63 |
+
+- **Source** : MEN-DEPP-A1 enquête 51/SIFA au 31/12 de l’année Champ : Enseignement public, France métropolitaine + DOM ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 <!-- /tableau -->
 
-Source : MEN-DEPP-A1 enquête 51/SIFA au 31/12 de l’année Champ : Enseignement public, France métropolitaine + DOM ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p116-t426 pages=116 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4012,7 +3898,7 @@ Pour 2013, 2 CFA seront financés par le ministère. Les crédits prévus s’é
 #### ACTION n° 05 Enseignement post-baccalauréat en lycée
 
 <!-- tableau id=p117-t159 pages=117 -->
-6,6 %
+- **Titre** : 6,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4041,10 +3927,8 @@ Les classes préparatoires aux grandes écoles (CPGE) ont pour fonction d’accr
 
 (1) Sections préparant aux BTS en 1 an, BTS en 2 ans, BTS et DTS en 3 ans et DCESF, DMA et classes de mise à niveau. (2) DPECF et DECF (DCG à partir de la rentrée 2007), DNTS, DSAA, DESCF (DSCG à partir de la rentrée 2007), préparations diverses post bac, formations complémentaires diplômantes post-niveaux III et IV. Source : MESR – DGESIP DGRI - SIES C1 Champ : Enseignement public, France métropolitaine + DOM hors Mayotte ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p117-t688 pages=117 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4054,10 +3938,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 118 -->
 <!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p118-t154 pages=118 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4077,7 +3959,7 @@ Cf. coûts synthétiques transversaux.
 Cf. coûts synthétiques transversaux. ACTION n° 06 Besoins éducatifs particuliers
 
 <!-- tableau id=p118-t430 pages=118 -->
-3,8 %
+- **Titre** : 3,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4133,14 +4015,12 @@ La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des cha
 | Classe ordinaire | 17 546 | 26 303 | 32 028 | 36 488 | 41 854 | 46 765 | \+ 29 219 | \+ 166,5 % |
 | ULIS | 7 798 | 10 517 | 13 116 | 15 440 | 18 093 | 20 742 | \+ 12 944 | \+ 166,0 % |
 | Total | 25 344 | 36 820 | 45 144 | 51 928 | 59 947 | 67 507 | \+ 42 163 | \+ 166,4 % |
+
+- **Source** : MEN-DEPP Champ : Enseignement public, France métropolitaine + DOM Enseignement à l’extérieur de l’EPLE La continuité du cursus scolaire d’élèves éloignés de l’école doit être assurée en leur dispensant un enseignement, soit à domicile, soit dans un établissement sanitaire ou médico-éducatif. L’élève peut bénéficier de l’intervention d’un enseignant rémunéré en heures supplémentaires dans le cadre du service d’assistance pédagogique à domicile (SAPAD). Des enseignants du second degré, spécialisés ou pas, peuvent y intervenir ou assurer des vacations tout en restant rattachés à un EPLE d’affectation. En 2011, 83 400 jeunes malades ou en situation de handicap sont accueillis et scolarisés dans les établissements hospitaliers et médico-sociaux. Les modes de scolarisation y sont fonction du type de séjour (hospitalisation de courte durée, accueil pour la durée l’année scolaire,…). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 <!-- /tableau -->
 
-Source : MEN-DEPP Champ : Enseignement public, France métropolitaine + DOM Enseignement à l’extérieur de l’EPLE La continuité du cursus scolaire d’élèves éloignés de l’école doit être assurée en leur dispensant un enseignement, soit à domicile, soit dans un établissement sanitaire ou médico-éducatif. L’élève peut bénéficier de l’intervention d’un enseignant rémunéré en heures supplémentaires dans le cadre du service d’assistance pédagogique à domicile (SAPAD). Des enseignants du second degré, spécialisés ou pas, peuvent y intervenir ou assurer des vacations tout en restant rattachés à un EPLE d’affectation. En 2011, 83 400 jeunes malades ou en situation de handicap sont accueillis et scolarisés dans les établissements hospitaliers et médico-sociaux. Les modes  de scolarisation y sont fonction du type de séjour (hospitalisation de courte durée,  accueil pour la durée l’année scolaire,…). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p120-t714 pages=120 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4157,7 +4037,7 @@ DÉPENSES D’INTERVENTION
 Les crédits prévus pour 2013 s’élèvent à 5 939 691 €. Ce montant, qui recouvre les crédits alloués aux dispositifs relais, ne reflète pas la totalité des financements liés aux besoins éducatifs particuliers. En effet, les crédits concernant l’achat de matériels pédagogiques destinés aux élèves handicapés sont regroupés sur l’action 03 « Accompagnement des élèves handicapés » du programme « Vie de l’élève » et ceux consacrés aux SEGPA et EREA, à l’intégration des primo-arrivants, à la scolarisation des élèves malades ou handicapés et à l’enseignement à l’extérieur de l’EPLE sont répartis entre les actions 01, 02, 03 et 05. ACTION n° 07 Aide à l’insertion professionnelle
 
 <!-- tableau id=p121-t293 pages=121 -->
-0,2 %
+- **Titre** : 0,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4192,10 +4072,8 @@ La MGI offre une expertise au service de la prévention du décrochage, elle par
 
 En 2010-2011, 35 713 élèves ont été accueillis dans les actions relevant de la MGI contre 34 973 en 2009-2010. Parmi ces 35 713 élèves, 15 412 en situation de décrochage scolaire ont été pris en charge dans des actions à temps partiel et 15 341 en rupture scolaire ont été pris en charge dans des actions à temps plein. A l’issue, 66 % des élèves s’orientent vers une formation, sous statut scolaire ou hors statut scolaire, et 6 % vers l’emploi. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p122-t258 pages=122 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4222,7 +4100,7 @@ Parallèlement au dispositif « ingénieurs pour l’école », une convention p
 #### ACTION n° 08 Information et orientation
 
 <!-- tableau id=p123-t159 pages=123 -->
-1 %
+- **Titre** : 1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4241,10 +4119,8 @@ L’orientation est une des grandes priorités de l’action éducative. La loi 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p124-t193 pages=124 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4269,10 +4145,8 @@ Les activités du ministère de l’éducation nationale en direction des public
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p125-t197 pages=125 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4290,7 +4164,7 @@ Les dispositifs académiques de validation des acquis (DAVA), généralement en 
 Les établissements participant à la formation tout au long de la vie, fédèrent leurs ressources humaines et matérielles pour organiser des actions de formation continue en direction des adultes. En 2010, ces établissements répartis sur l’ensemble des académies ont accueilli 507 073 stagiaires. Il est précisé que, pour l’essentiel, ils génèrent leurs propres ressources par la vente de prestations de formation. En outre, il est prévu de financer les trois centres nationaux de ressources, chargés de collecter et de diffuser des données qualitatives et quantitatives sur la formation des adultes. ACTION n° 10 Formation des personnels enseignants et d’orientation
 
 <!-- tableau id=p125-t562 pages=125 -->
-0,5 %
+- **Titre** : 0,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4311,10 +4185,8 @@ Le processus de recrutement des enseignants, désormais au niveau du master, dis
 
 La formation continue des enseignants du second degré et des conseillers d’orientation-psychologues a vocation à accompagner la mise en œuvre des évolutions pédagogiques et des orientations ministérielles. Elle a pour objectif le développement des compétences professionnelles des professeurs et touche chaque année près de 60 % du public potentiel. La mise en place du DIF (droit individuel à la formation) permet aux enseignants de disposer de 20 heures de formation par an cumulables sur six ans, soit 120 heures au total pour développer de nouvelles compétences. Enfin, la formation à distance et en ligne est davantage mobilisée en s’appuyant notamment sur les ressources offertes par le CNDP et le CNED. A l’avenir, les écoles supérieures du professorat et de l’éducation pourraient jouer un rôle clé en matière de formation continue. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p126-t407 pages=126 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4349,7 +4221,7 @@ Il est prévu un volume de 1 051 180 journées-stagiaires environ, avec un coût
 #### ACTION n° 11 Remplacement
 
 <!-- tableau id=p127-t159 pages=127 -->
-4,6 %
+- **Titre** : 4,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4376,7 +4248,7 @@ Différents leviers d’action peuvent être mobilisés, notamment pour le rempl
 - la constitution d’un vivier supplémentaire de personnels contractuels remplaçants dans les académies en recourant à de jeunes diplômés ou à des personnes qualifiées et en mobilisant les étudiants en Master 2 dans le cadre de leur stage en responsabilité. ACTION n° 12 Pilotage, administration et encadrement pédagogique
 
 <!-- tableau id=p127-t624 pages=127 -->
-10,4 %
+- **Titre** : 10,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4412,14 +4284,12 @@ La direction de l’établissement est assurée par un chef d’établissement q
 | IEN (ET et EG) | 542 | 547 | 535 | 532 |
 | IEN IO | 104 | 99 | 100 | 105 |
 | TOTAL | 1 805 | 1 813 | 1835 | 1 820 |
+
+- **Source** : MEN-DEPP : annuaires EPP Champ : Enseignement public. France métropolitaine + DOM hors Mayotte ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 <!-- /tableau -->
 
-Source : MEN-DEPP : annuaires EPP Champ : Enseignement public. France métropolitaine + DOM hors Mayotte ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p128-t676 pages=128 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4434,7 +4304,7 @@ Frais de déplacement : 5,42 M€ (personnels d’inspection) Cf. coûts synthé
 #### ACTION n° 13 Personnels en situations diverses
 
 <!-- tableau id=p129-t159 pages=129 -->
-0,2 %
+- **Titre** : 0,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4610,10 +4480,8 @@ recherche universitaire
 <!-- p. 131 -->
 <!-- entete-page: PLF 2013 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 131 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p131-t147 pages=131 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4771,7 +4639,7 @@ L’école doit accomplir sa mission dans un climat de sérénité, favorable au
 #### INDICATEUR 1.1 : Taux d’absentéisme des élèves
 
 <!-- tableau id=p138-t519 pages=138 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4792,7 +4660,7 @@ Explication des valeurs cibles : Les prévisions pour 2012 ont été actualisée
 #### INDICATEUR 1.2 : Proportion d’actes de violence grave signalés
 
 <!-- tableau id=p139-t242 pages=139 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4813,7 +4681,7 @@ Champ : enseignement public, France métropolitaine + DOM L’enquête SIVIS est
 #### INDICATEUR 1.3 : Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL)
 
 <!-- tableau id=p139-t627 pages=139 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4846,7 +4714,7 @@ Dans ce domaine, l’école n’est pas seule à agir mais elle est la seule ins
 #### INDICATEUR 2.1 : Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année
 
 <!-- tableau id=p140-t480 pages=140 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4888,7 +4756,7 @@ Les sous-indicateurs permettent de mesurer les taux de couverture des notificati
 #### INDICATEUR 3.1 : Qualité de vie perçue des élèves de troisième
 
 <!-- tableau id=p141-t476 pages=141 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4934,7 +4802,7 @@ Les réalisations 2011 correspondent aux valeurs de l’enquête 2010 (2009-2010
 #### INDICATEUR 3.2 : Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves handicapés
 
 <!-- tableau id=p142-t299 pages=142 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4975,10 +4843,8 @@ Les prévisions 2012 et 2013 du sous-indicateur relatif à la mise à dispositio
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p143-t254 pages=143 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4991,10 +4857,8 @@ Les prévisions 2012 et 2013 du sous-indicateur relatif à la mise à dispositio
 | Total |  | 1 876 880 097 | 46 885 500 | 2 246 898 824 | 4 170 664 421 | 3 000 000 |
 <!-- /tableau -->
 
-#### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p143-t475 pages=143 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5012,10 +4876,8 @@ Les prévisions 2012 et 2013 du sous-indicateur relatif à la mise à dispositio
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p144-t255 pages=144 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5028,10 +4890,8 @@ Les prévisions 2012 et 2013 du sous-indicateur relatif à la mise à dispositio
 | Total |  | 1 777 141 264 | 47 762 310 | 2 074 876 259 | 3 899 779 833 | 2 000 000 |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p144-t475 pages=144 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5047,10 +4907,8 @@ Les prévisions 2012 et 2013 du sous-indicateur relatif à la mise à dispositio
 <!-- p. 145 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l’élève 145 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p145-t237 pages=145 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -5078,10 +4936,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p146-t342 pages=146 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p146-t342 pages=146 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -5094,10 +4951,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | Coût total des dépenses fiscales4 |  | 220 | 235 | 235 |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p146-t506 pages=146 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p146-t506 pages=146 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -5117,10 +4973,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p147-t221 pages=147 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5133,10 +4987,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 | Total |  | 1 876 880 097 | 2 293 784 324 | 4 170 664 421 | 1 876 880 097 | 2 311 094 324 | 4 187 974 421 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p147-t462 pages=147 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5164,10 +5016,9 @@ La lecture du plafond d’emploi nécessite plusieurs précisions méthodologiqu
 | Prestations sociales et allocations diverses | 29 900 000 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p148-t236 pages=148 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p148-t236 pages=148 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5228,10 +5079,8 @@ Le nombre des ETPT résultant des extensions en année pleine sur 2013 des mesur
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p150-t162 pages=150 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -5246,10 +5095,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Par convention, la rubrique « Services régionaux » a été complétée avec les effectifs des « services déconcentrés ». Les personnels de ce programme affectés en services déconcentrés sont, in fine, affectés dans des établissements scolaires, qui ne font pas partie des opérateurs de l'État.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p150-t381 pages=150 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -5261,10 +5108,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 35 795 |
 <!-- /tableau -->
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p150-t527 pages=150 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -5291,10 +5136,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 La ligne « Débasage/rebasage dépenses non reconductibles » correspond à la dépense prévue en 2012 au titre de la GIPA (-1,7 M€), aux rétablissements de crédits (1,9 M€) ainsi qu’aux retenues pour grève (1,5 M€), réalisés au titre de 2012. La ligne « Autres » correspond à divers ajustements de dépenses 2013 (retenues pour faits de grève, rétablissements de crédits…).
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p151-t237 pages=151 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -5359,10 +5202,8 @@ La décomposition des crédits de rémunération en 2013 s’établit de la faç
 
 - prime d’entrée dans le métier : 0,4 M€. . Vacations et heures supplémentaires (hors cotisations) : 96,2 M€ (dont 90,7 M€ au titre de l’accompagnement éducatif).
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p152-t529 pages=152 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5388,10 +5229,8 @@ Une enveloppe de 7,65 M€ est prévue pour les mesures catégorielles du progra
 
 L’hypothèse retenue dans le cadre de l’élaboration du PLF 2013 est celle d’un GVT solde s’élevant à 5,0 M€ (CAS pensions compris), ce qui correspond à 0,59 % ; le GVT positif étant compensé pour partie par le différentiel de rémunération entre les sortants et les entrants.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p153-t323 pages=153 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -5419,10 +5258,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 - autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) : 31,6 M€.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p153-t605 pages=153 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -5459,10 +5296,8 @@ DEPENSES DE FONCTIONNEMENT Frais de déplacement : 5,4 M€ Une dotation de 5,4 
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p155-t196 pages=155 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5521,10 +5356,8 @@ AE nouvelles en 2013
 
 Totaux 2 311 094 324 2 816 782
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p155-t500 pages=155 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5541,7 +5374,7 @@ Le montant des AE non couvertes au 31/12/2012 correspond à la tranche 2013 de l
 #### ACTION n° 01 Vie scolaire et éducation à la responsabilité
 
 <!-- tableau id=p156-t213 pages=156 -->
-55 %
+- **Titre** : 55 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -5558,19 +5391,17 @@ Au sein des établissements du second degré, les conseillers principaux d’éd
 | Assistants d'éducation (hors AVS) | 61 393 | 67 538 | 68 949 | 68 321 | 68 821 |
 | Maîtres d'internat - surveillants d'externat | 4 835 | 1 943 | 375 | 51 | 41 |
 | TOTAL | 78 293 | 81 300 | 80 874 | 79 753 | 80 092 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte A ces personnels, il convient d’ajouter ceux recrutés sur contrats aidés qui contribuent aux missions de vie scolaire. Par ailleurs, des équipes mobiles de sécurité académiques qui regroupent 477 emplois équivalents temps plein (financés sur le programme 141) sont placées sous la responsabilité directe des recteurs qui disposent à leurs côtés d’un conseiller technique « sécurité », le plus souvent issu de la police ou de la gendarmerie, exerçant en binôme avec un professionnel de l’éducation nationale. Ces équipes sont mises au service des établissements afin d’accompagner les équipes éducatives sur le plan de la prévention et de la sécurité. Des référents police et gendarmerie mis en place dans 53 établissements scolaires peuvent y tenir des permanences d’écoute et de conseil et participer à des actions de prévention. Ils renforcent l’action des policiers et gendarmes correspondants sécurité-école désignés dans tous les établissements scolaires. A la rentrée 2012, 100 emplois de conseiller principal d’éducation ont été créés et 2 000 assistants d’éducation supplémentaires ont été recrutés, destinés à des fonctions de surveillance. 500 assistants de prévention et de sécurité ont également été recrutés et affectés dans les établissements les plus exposés aux incivilités et aux violences, en complément du travail des équipes de vie scolaire et des équipes mobiles de sécurité. L’ensemble des acteurs de l’École associe prévention, éducation et sanction afin de prévenir, détecter et traiter les faits de harcèlement et les petites agressions. Par ailleurs l’éducation nationale participe à des dispositifs et actions de soutien à la parentalité, dont des actions visent à rapprocher l’école et les familles, surtout les plus éloignées du système éducatif, afin de favoriser leur implication active dans la scolarité de leur enfant.
+- **Source** : MEN-DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte A ces personnels, il convient d’ajouter ceux recrutés sur contrats aidés qui contribuent aux missions de vie scolaire. Par ailleurs, des équipes mobiles de sécurité académiques qui regroupent 477 emplois équivalents temps plein (financés sur le programme 141) sont placées sous la responsabilité directe des recteurs qui disposent à leurs côtés d’un conseiller technique « sécurité », le plus souvent issu de la police ou de la gendarmerie, exerçant en binôme avec un professionnel de l’éducation nationale. Ces équipes sont mises au service des établissements afin d’accompagner les équipes éducatives sur le plan de la prévention et de la sécurité. Des référents police et gendarmerie mis en place dans 53 établissements scolaires peuvent y tenir des permanences d’écoute et de conseil et participer à des actions de prévention. Ils renforcent l’action des policiers et gendarmes correspondants sécurité-école désignés dans tous les établissements scolaires. A la rentrée 2012, 100 emplois de conseiller principal d’éducation ont été créés et 2 000 assistants d’éducation supplémentaires ont été recrutés, destinés à des fonctions de surveillance. 500 assistants de prévention et de sécurité ont également été recrutés et affectés dans les établissements les plus exposés aux incivilités et aux violences, en complément du travail des équipes de vie scolaire et des équipes mobiles de sécurité. L’ensemble des acteurs de l’École associe prévention, éducation et sanction afin de prévenir, détecter et traiter les faits de harcèlement et les petites agressions. Par ailleurs l’éducation nationale participe à des dispositifs et actions de soutien à la parentalité, dont des actions visent à rapprocher l’école et les familles, surtout les plus éloignées du système éducatif, afin de favoriser leur implication active dans la scolarité de leur enfant.
+<!-- /tableau -->
 
 <!-- p. 157 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 157 -->
 
 Enfin, à compter de la rentrée 2013, un dispositif « Emplois d'avenir professeurs » sera mis en place afin d’accompagner des étudiants qui se destinent à passer les concours enseignants. Les moyens correspondants sont inscrits sur cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p157-t271 pages=157 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5605,10 +5436,8 @@ Cf. coûts synthétiques transversaux.
 <!-- p. 158 -->
 <!-- entete-page: 158 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p158-t154 pages=158 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5637,7 +5466,7 @@ L’entrée dans le dispositif est réservée aux étudiants (inscrits en deuxi�
 - Fonds de vie lycéenne : 0,52 M€ Institué dans chaque lycée, le fonds de vie lycéenne (FVL) permet de soutenir les initiatives des élèves dans l’animation de leur établissement. Les crédits consacrés aux CESC et aux FVL permettent notamment de financer des actions d’information, la diffusion de brochures, de supports pédagogiques et des frais de fonctionnement. ACTION n° 02 Santé scolaire
 
 <!-- tableau id=p159-t571 pages=159 -->
-10,9 %
+- **Titre** : 10,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -5651,24 +5480,22 @@ L’École a deux responsabilités essentielles et complémentaires en matière 
 <!-- entete-page: 160 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p160-t137 pages=160 -->
-Les personnels de santé :
+- **Titre** : Les personnels de santé :
 
 |  | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 |
 | --- | --- | --- | --- | --- | --- |
 | Médecins | 1 292 | 1 267 | 1 242 | 1 201 | 1 133 |
 | Personnels infirmiers | 6 622 | 6 874 | 7 148 | 7 396 | 7 335 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : Enseignement public. France métropolitaine + DOM hors Mayotte La sensibilisation des élèves à un certain nombre de problématiques de santé implique l’ensemble des équipes éducatives (enseignants, conseillers principaux d’éducation, personnels sociaux et de santé). Dans chaque établissement, le comité d’éducation à la santé et à la citoyenneté (CESC) définit la programmation de ces actions et organise le partenariat éventuel pour sa mise en œuvre. Afin de donner des repères indispensables aux élèves comme aux adultes, le ministère de l’éducation nationale diffuse largement des outils informatifs ou méthodologiques élaborés, le cas échéant, en partenariat avec d'autres instances publiques :
+- **Source** : MEN-DEPP Champ : Enseignement public. France métropolitaine + DOM hors Mayotte La sensibilisation des élèves à un certain nombre de problématiques de santé implique l’ensemble des équipes éducatives (enseignants, conseillers principaux d’éducation, personnels sociaux et de santé). Dans chaque établissement, le comité d’éducation à la santé et à la citoyenneté (CESC) définit la programmation de ces actions et organise le partenariat éventuel pour sa mise en œuvre. Afin de donner des repères indispensables aux élèves comme aux adultes, le ministère de l’éducation nationale diffuse largement des outils informatifs ou méthodologiques élaborés, le cas échéant, en partenariat avec d'autres instances publiques :
+<!-- /tableau -->
 
 - plaquette relative à l’éducation à la responsabilité face aux risques, - outils thématiques relatifs à l'éducation nutritionnelle à destination des équipes éducatives, - guide méthodologique relatif à l'éducation à la sexualité, pour les équipes éducatives des collèges et des lycées ;
 
 élaboration en cours d’un guide à destination des écoles primaires, - brochure de sensibilisation à la prévention des comportements à caractère sexiste et des violences à caractère sexuel, - documents relatifs à la prévention des conduites addictives. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p160-t504 pages=160 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5677,10 +5504,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 2,5 M€ (personnels itinérants de santé scolaire : médecins, infirmières) Cf. coûts synthétiques transversaux.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p160-t634 pages=160 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5698,7 +5523,7 @@ Le code de l’éducation (article L.541-1) fait obligation à l’institution s
 En 2013, il est prévu de verser une subvention aux collectivités locales dites à « régime autonome » ou « semi-autonome » qui continuent de prendre en charge les prestations de santé scolaire, pour un montant total de 2,8 M€ (Amiens, Bordeaux, Grenoble, Lille, Lyon, Nantes, Nice, Paris et Strasbourg). ACTION n° 03 Inclusion scolaire des élèves handicapés
 
 <!-- tableau id=p161-t220 pages=161 -->
-13,9 %
+- **Titre** : 13,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -5731,10 +5556,8 @@ Un stock de matériels pédagogiques adaptés est mis à la disposition des él�
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p162-t197 pages=162 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5760,10 +5583,8 @@ Cf. coûts synthétiques transversaux.
 <!-- p. 163 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 163 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p163-t154 pages=163 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5786,7 +5607,7 @@ Dès la rentrée 2011, 2 000 AVS-m ont été mis en place afin de répondre aux 
 Le MEN cofinance, avec le ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social, les contrats aidés principalement chargés, au sein des écoles et des établissements du second degré, de fonctions d’accompagnement d’élèves handicapés. A ce titre, une subvention est versée à l’Agence de services et de paiement (ASP) par le ministère du travail pour la part État et par le MEN laissée à la charge des employeurs. Les contrats aidés AVS-i sont recrutés, depuis le 1er janvier 2010, sur des contrats uniques d’insertion (CUI). La part du coût du contrat laissée à la charge de l’employeur est fixée à 30 % depuis le 1er janvier 2011. Il est prévu en 2013 un effectif moyen annuel de 31 900 contrats aidés qui seront principalement affectés à la mission d’accompagnement d’élèves handicapés. En tenant compte d’un coût moyen annuel de 4 309 € par contrat aidé, la dépense prévisionnelle s’élève à 137,6 M€ à laquelle il convient d’ajouter une somme de 1,3 M€ correspondant aux frais de gestion, soit une enveloppe globale de 138,8 M€. ACTION n° 04 Action sociale
 
 <!-- tableau id=p163-t719 pages=163 -->
-17,5 %
+- **Titre** : 17,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -5799,10 +5620,8 @@ Le MEN cofinance, avec le ministère du travail, de l’emploi, de la formation 
 
 Assurer l’égalité des chances de réussite scolaire nécessite un accompagnement spécifique des élèves qui rencontrent des difficultés, notamment d’ordre social. Les assistants et conseillers techniques de service social, au nombre de 2 594 en janvier 2012, ont à repérer et à suivre ces élèves afin de leur apporter l’aide répondant aux difficultés détectées. Ils participent à la mise en œuvre de l’ensemble de la politique sociale (bourses, fonds sociaux et autres aides matérielles…) et interviennent en relation avec différents partenaires extérieurs, en particulier pour des actions de soutien à la parentalité. Ils contribuent aux actions menées par l’institution scolaire pour prévenir et traiter les situations des élèves absentéistes ou en risque de décrochage scolaire, au sein des établissements scolaires pour les assistants de service social, auprès du directeur académique des services de l’éducation nationale pour le conseiller technique de service social. Dans le cadre de la protection de l’enfance et des mineurs en danger ou susceptibles de l’être, le service social de l’éducation nationale est fortement impliqué dans l’évaluation des situations des enfants à protéger ou à signaler. Deux grands dispositifs d’aides que sont l’attribution de bourses et de fonds sociaux, permettent aux familles les plus défavorisées d’assurer les frais liés à la scolarité de leurs enfants et de faire face aux situations difficiles que peuvent connaître certains élèves. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p164-t406 pages=164 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5811,10 +5630,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 1,55 M€ (assistants de service social) Cf. coûts synthétiques transversaux.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p164-t529 pages=164 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5871,7 +5688,7 @@ Parallèlement aux aides attribuées sur critères définis nationalement, des e
 - fonds sociaux collégiens et lycéens : organisés par la circulaire n° 98-044 du 11 mars 1998, les fonds sociaux sont destinés à faire face aux situations difficiles que peuvent connaître certains élèves ou leurs familles pour assurer les dépenses de scolarité ou de vie scolaire. Ces aides exceptionnelles sont soit financières, soit en nature (financement des dépenses relatives aux transports et sorties scolaires, aux soins bucco-dentaires, aux matériels professionnels ou de sport, aux manuels et fournitures scolaires…). ACTION n° 05 Internats d’excellence et établissements à la charge de l’Etat
 
 <!-- tableau id=p166-t400 pages=166 -->
-1,3 %
+- **Titre** : 1,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -5886,10 +5703,8 @@ Les conditions d’accueil et de vie à l’école, au collège ou au lycée con
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p167-t197 pages=167 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5908,7 +5723,7 @@ Subventions au titre des frais de fonctionnement des établissements restés à 
 Cette dotation permet de financer les frais de fonctionnement des internats d’excellence de Cachan, Sourdun, Montpellier et Jean Zay (ex foyer des lycéennes) soit 4 établissements publics nationaux (EPN) à la charge de l’État. Elle apporte également un soutien aux 22 autres internats d’excellence ouverts aux rentrées 2010 et 2011 et aux 18 nouveaux dont l’ouverture est programmée à la rentrée 2012. Ces 44 internats d'excellence offriront environ 4 200 places dont 1 388 pour les EPN. On décompte par ailleurs 7 300 places labellisées à la rentrée 2012. ACTION n° 06 Actions éducatives complémentaires aux enseignements
 
 <!-- tableau id=p167-t527 pages=167 -->
-1,5 %
+- **Titre** : 1,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -5925,10 +5740,8 @@ Le sport scolaire joue un rôle fondamental dans l’accès des jeunes aux sport
 
 Les associations sportives sont fédérées et organisées par l’Union sportive de l’enseignement du premier degré (USEP) et l’Union nationale du sport scolaire (UNSS) du second degré, qui reçoivent des subventions annuelles du ministère de l’éducation nationale et du ministère chargé des sports. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p168-t313 pages=168 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5969,10 +5782,8 @@ Transfert de crédits du titre 2 du programme 141 vers le hors titre 2 du progra
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p170-t221 pages=170 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6047,10 +5858,8 @@ l’Education nationale
 
 06- Actions éducatives complémentaires aux enseignements
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p171-t636 pages=171 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -6150,7 +5959,7 @@ concernés que pour ceux de l’école publique, y compris en faveur des populat
 <!-- entete-page: 176 Enseignement privé du premier et du second degrés Programme n° 139 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 <!-- tableau id=p176-t133 pages=176 -->
-Taux de bacheliers dans une génération :
+- **Titre** : Taux de bacheliers dans une génération :
 
 | Années 50 | Années › Années 50 | ≈ 10 | Taux (en %) › ≈ 10 |
 | --- | --- | --- | --- |
@@ -6170,9 +5979,9 @@ Taux de bacheliers dans une génération :
 | 2010 |  |  | 65,5 |
 | 2011 |  |  | 71,6 |
 | 2012 |  |  | 77,5 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : public + privé. France métropolitaine jusqu’en 1990, France métropolitaine + DOM hors Mayotte à partir de 2000. Données démographiques INSEE : Base recensement de 1999 pour les années 2000 à 2007, recensement de 2006 pour 2008, 2009 et 2010 Repères Environ 16,6 % des élèves sont scolarisés dans l’enseignement privé sous contrat, soit un peu moins de 2 millions d’élèves (13,2 % des élèves du 1er degré et 20,9 % des élèves du 2nd degré), au sein de 7 887 établissements sous contrat. L’enseignement privé sous contrat regroupe essentiellement des établissements gérés par des associations régies par la loi de 1901 ; environ 95 % de ces établissements sont catholiques. Les autres sont soit confessionnels (juifs, protestants ou musulmans), soit laïques, soit des établissements d’enseignement des langues régionales ou des établissements d’enseignement adapté.
+- **Source** : MEN-DEPP Champ : public + privé. France métropolitaine jusqu’en 1990, France métropolitaine + DOM hors Mayotte à partir de 2000. Données démographiques INSEE : Base recensement de 1999 pour les années 2000 à 2007, recensement de 2006 pour 2008, 2009 et 2010 Repères Environ 16,6 % des élèves sont scolarisés dans l’enseignement privé sous contrat, soit un peu moins de 2 millions d’élèves (13,2 % des élèves du 1er degré et 20,9 % des élèves du 2nd degré), au sein de 7 887 établissements sous contrat. L’enseignement privé sous contrat regroupe essentiellement des établissements gérés par des associations régies par la loi de 1901 ; environ 95 % de ces établissements sont catholiques. Les autres sont soit confessionnels (juifs, protestants ou musulmans), soit laïques, soit des établissements d’enseignement des langues régionales ou des établissements d’enseignement adapté.
+<!-- /tableau -->
 
 #### Les moyens mobilisés
 
@@ -6189,10 +5998,8 @@ sociales et fiscales de l’employeur ;
 <!-- p. 177 -->
 <!-- entete-page: PLF 2013 Enseignement privé du premier et du second degrés PROJET ANNUEL DE PERFORMANCES Programme n° 139 177 -->
 
-#### Évolutions des effectifs d’élèves dans les établissements privés sous contrat, par niveau d’enseignement
-
 <!-- tableau id=p177-t139 pages=177 -->
-Évolutions des effectifs d’élèves dans les établissements privés sous contrat, par niveau d’enseignement
+- **Titre** : Évolutions des effectifs d’élèves dans les établissements privés sous contrat, par niveau d’enseignement
 
 | Années | 2004-2005 | 2005-2006 | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6202,9 +6009,9 @@ sociales et fiscales de l’employeur ;
 | LP | 104 210 | 103 347 | 99 436 | 98 775 | 97 077 | 96 252 | 97 535 | 94 444 |
 | Total 2nd degré | 1 151 856 | 1 147 376 | 1 143 287 | 1 150 478 | 1 150 814 | 1 157 338 | 1 165 757 | 1 177 438 |
 | Total | 2 033 256 | 2 030 376 | 2 024 187 | 2 032 278 | 2 026 014 | 2 030 238 | 2 036 357 | 2 049 238 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : Privé sous contrat, France métropolitaine + DOM hors Mayotte Environnement (partenaires / co-financeurs) Les collectivités locales : participation au fonctionnement (personnels de service et matériel) des classes sous contrat. Les familles : versement éventuel d’une contribution pour le fonctionnement et l’équipement des bâtiments scolaires et administratifs affectés aux classes sous contrat. Les associations : en tant que propriétaires des locaux, elles en assurent la construction, les réparations et l’équipement.
+- **Source** : MEN-DEPP Champ : Privé sous contrat, France métropolitaine + DOM hors Mayotte Environnement (partenaires / co-financeurs) Les collectivités locales : participation au fonctionnement (personnels de service et matériel) des classes sous contrat. Les familles : versement éventuel d’une contribution pour le fonctionnement et l’équipement des bâtiments scolaires et administratifs affectés aux classes sous contrat. Les associations : en tant que propriétaires des locaux, elles en assurent la construction, les réparations et l’équipement.
+<!-- /tableau -->
 
 #### Acteurs et pilotage du programme
 
@@ -6273,7 +6080,7 @@ Le socle commun de connaissances et de compétences, inscrit dans la loi n° 200
 #### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les compétences du palier 1 du socle commun
 
 <!-- tableau id=p180-t638 pages=180 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6332,7 +6139,7 @@ Source : MEN - DEPP Champ : enseignement public + privé jusqu’en 2010, privé
 #### INDICATEUR 1.3 : Proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p182-t148 pages=182 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6352,7 +6159,7 @@ Source : MEN - DEPP Champ : Enseignement privé sous contrat, France métropolit
 #### INDICATEUR 1.4 : Taux de redoublement
 
 <!-- tableau id=p182-t424 pages=182 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6392,7 +6199,7 @@ Sur le premier point, l’augmentation du pourcentage de lycéens dans les séri
 #### INDICATEUR 2.1 : Proportion d’élèves maîtrisant en fin de 3ème les compétences du socle commun
 
 <!-- tableau id=p184-t442 pages=184 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6427,7 +6234,7 @@ Valeurs 2011 : Comme décidé en 2010, la DEPP a entrepris une démarche de fiab
 #### INDICATEUR 2.2 : Proportion des jeunes de 15 ans "ayant d’importantes difficultés de lecture" (dont le niveau 1 de lecture est inférieur ou égal à 1 aux tests de PISA)
 
 <!-- tableau id=p185-t375 pages=185 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6473,7 +6280,7 @@ Source : MEN - DEPP Champ : enseignements public + privé sous contrat, France m
 #### INDICATEUR 2.4 : Proportion d’élèves en classes terminales des filières scientifiques et techniques
 
 <!-- tableau id=p186-t508 pages=186 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6565,7 +6372,7 @@ Tous les sous-indicateurs sont calculés selon le même procédé. Explication d
 #### INDICATEUR 2.7 : Taux d’accès à un baccalauréat général ou technologique des élèves de 2nde générale ou technologique
 
 <!-- tableau id=p188-t301 pages=188 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6581,7 +6388,7 @@ Champ : enseignements public + privé, France métropolitaine + DOM Cet indicate
 #### INDICATEUR 2.8 : Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves et apprentis de 1ère année des cycles de formation correspondants
 
 <!-- tableau id=p188-t524 pages=188 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6622,7 +6429,7 @@ Pour l’apprentissage, le ciblage du sous-indicateur a été effectué en tabla
 #### INDICATEUR 2.9 : Taux de redoublement
 
 <!-- tableau id=p189-t469 pages=189 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6640,7 +6447,7 @@ Source : MEN – DEPP Champ : enseignement privé, hors SEGPA (section d’ensei
 #### INDICATEUR 2.10 : Proportion d’élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p189-t718 pages=189 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6663,7 +6470,7 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 #### INDICATEUR 3.1 : Réussite des élèves issus de familles appartenant aux PCS défavorisées
 
 <!-- tableau id=p190-t593 pages=190 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6688,7 +6495,7 @@ Mode de calcul : Cet indicateur est destiné à vérifier, dans une optique de d
 #### INDICATEUR 3.2 : Evolution de la scolarisation des élèves handicapés dans l’enseignement primaire et secondaire
 
 <!-- tableau id=p191-t531 pages=191 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6719,7 +6526,7 @@ Les quatre indicateurs qui suivent portent sur l’évaluation de la réalité d
 #### INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur
 
 <!-- tableau id=p193-t198 pages=193 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6739,7 +6546,7 @@ Source : MEN – DEPP, MESR – SIES Champ : Bacheliers des établissements publ
 #### INDICATEUR 4.2 : Taux de poursuite des bacheliers technologiques vers un BTS ou vers un DUT
 
 <!-- tableau id=p193-t545 pages=193 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6757,7 +6564,7 @@ Source : MEN – DEPP, MESR – SIES Champ : Enseignements public + privé, Fran
 #### INDICATEUR 4.3 : Taux de poursuite des bacheliers professionnels vers un BTS
 
 <!-- tableau id=p194-t158 pages=194 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6771,7 +6578,7 @@ Source: MEN – DEPP, MESR – SIES Champ : Enseignements public + privé, Franc
 #### INDICATEUR 4.4 : Ecarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et les 25-49 ans en situation d’emploi
 
 <!-- tableau id=p194-t380 pages=194 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6800,7 +6607,7 @@ L’appréciation de la capacité du système éducatif à atteindre cet objecti
 #### INDICATEUR 5.1 : Taux de remplacement (des congés maladie ou maternité)
 
 <!-- tableau id=p195-t260 pages=195 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6814,7 +6621,7 @@ Source : MEN – DAF Champ : enseignement privé sous contrat, France métropoli
 #### INDICATEUR 5.2 : Nombre d’académies bénéficiant d’une dotation en personnels équilibrée
 
 <!-- tableau id=p195-t441 pages=195 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6834,10 +6641,8 @@ Source : MEN - DAF Champ : Enseignement privé sous contrat, France métropolita
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p196-t254 pages=196 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6859,10 +6664,8 @@ Source : MEN - DAF Champ : Enseignement privé sous contrat, France métropolita
 <!-- p. 197 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 139 Enseignement privé du premier et du second degrés 197 -->
 
-#### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p197-t254 pages=197 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6886,10 +6689,8 @@ Source : MEN - DAF Champ : Enseignement privé sous contrat, France métropolita
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p198-t255 pages=198 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6911,10 +6712,8 @@ Source : MEN - DAF Champ : Enseignement privé sous contrat, France métropolita
 <!-- p. 199 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 139 Enseignement privé du premier et du second degrés 199 -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p199-t254 pages=199 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6936,10 +6735,8 @@ Source : MEN - DAF Champ : Enseignement privé sous contrat, France métropolita
 <!-- p. 200 -->
 <!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p200-t237 pages=200 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -6961,10 +6758,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p201-t221 pages=201 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6983,10 +6778,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 6 325 302 722 | 756 175 773 | 7 081 478 495 | 6 325 302 722 | 756 175 773 | 7 081 478 495 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p201-t545 pages=201 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7016,10 +6809,9 @@ Le plafond autorisé pour 2012 correspond ici à la seule LFI 2012. Les mesures 
 | Prestations sociales et allocations diverses | 38 100 000 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p202-t373 pages=202 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p202-t373 pages=202 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7071,10 +6863,8 @@ Le nombre des ETPT résultant des extensions en année pleine sur 2013 des mesur
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p204-t162 pages=204 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -7089,10 +6879,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Par convention, la rubrique « Services régionaux » a été complétée avec les effectifs des « services déconcentrés ». Les enseignants affectés en services déconcentrés sont, in fine, affectés dans des établissements scolaires privés, qui ne font pas partie des opérateurs de l’État.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p204-t381 pages=204 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -7108,10 +6896,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 130 779 |
 <!-- /tableau -->
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p204-t577 pages=204 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -7138,10 +6924,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 La ligne « débasage/rebasage-dépenses non reconductibles » correspond à la dépense prévue en 2012 au titre de la GIPA (-6,7 M€), aux retenues pour grève (2,6 M€), aux rétablissements de crédits (2,5 M€), à une régularisation de cotisation effectuée en 2012 (-4,2 M€) ainsi qu'à la prise en compte de l’abrogation du dispositif d’exonération des cotisations sociales au titre des heures supplémentaires soit -1,4 M€. La ligne « Autres » correspond à divers ajustements de dépenses en 2013 (retenues pour faits de grève, rétablissements de crédits, RETREP…).
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p205-t236 pages=205 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -7208,10 +6992,8 @@ La décomposition des crédits de rémunération en 2013 s’établit de la faç
 
 - Indemnité du contrôle en cours de formation pour le baccalauréat professionnel: 1,8 M€. . Heures supplémentaires d’enseignement (hors cotisations) : 218,3 M€ (dont 12,2 M€ au titre des heures destinées à l’accompagnement éducatif).
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p206-t493 pages=206 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7232,10 +7014,8 @@ L’hypothèse retenue dans le cadre de l’élaboration du PLF 2013 est celle d
 <!-- p. 207 -->
 <!-- entete-page: PLF 2013 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 207 -->
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p207-t163 pages=207 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -7263,10 +7043,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 - autres cotisations (contribution solidarité autonomie, cotisations aux Assedic…) : 14,8 M€.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p207-t432 pages=207 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -7288,20 +7066,16 @@ Les crédits d’action sociale sont regroupés dans le programme 214.
 <!-- p. 208 -->
 <!-- entete-page: 208 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p208-t170 pages=208 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
 | 588 234 |  | 753 307 961 | 753 938 514 | 0 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p208-t304 pages=208 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2012 | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
@@ -7325,7 +7099,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 #### ACTION n° 01 Enseignement pré-élémentaire
 
 <!-- tableau id=p209-t213 pages=209 -->
-6,2 %
+- **Titre** : 6,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7340,7 +7114,7 @@ La scolarisation préélémentaire concerne les enfants de trois à six ans. Con
 Les moyens mobilisés par l’État pour cette action sont des moyens d’enseignement (9 897 personnes physiques enseignant majoritairement à des élèves de classe préélémentaire). Les classes maternelles sont confiées à des enseignants : dans les classes sous contrat simple à des maîtres agréés et dans les classes sous contrat d’association à des maîtres contractuels. ACTION n° 02 Enseignement élémentaire
 
 <!-- tableau id=p209-t570 pages=209 -->
-16,5 %
+- **Titre** : 16,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7374,7 +7148,7 @@ En 2012, les résultats des évaluations de CE1 et de CM2 ne sont pas remontés 
 Les moyens mobilisés pour cette action, par l’État, sont des moyens d’enseignement (28 429 personnes physiques enseignant majoritairement à des élèves d’élémentaire). Les classes sont confiées à des enseignants, maîtres agréés ou contractuels selon la nature du contrat de la classe. Ces enseignants peuvent exercer la fonction de directeur d’école, fonction relevant d’un statut de droit privé. A ce titre, pour le nombre d’écoles élémentaires recensées pour l’année scolaire 2010-2011, 1 296 maîtres de l’enseignement privé sous contrat bénéficient du même régime de décharges de service que les directeurs des écoles publiques. Ainsi, selon la taille de l’école élémentaire concernée, ces directeurs bénéficient d’un quart de décharge (une journée par semaine), d’une demi-décharge ou d’une décharge complète. ACTION n° 03 Enseignement en collège
 
 <!-- tableau id=p210-t492 pages=210 -->
-26,4 %
+- **Titre** : 26,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7406,19 +7180,18 @@ L’enseignement de découverte professionnelle en 3e et l’obligation pour tou
 Les moyens mobilisés pour cette action, par l’État, sont constitués des moyens d’enseignement (43 439 personnes physiques). Les subventions versées aux collèges au titre du forfait d’externat sont comptabilisées à l’action 9 « Fonctionnement des établissements ».
 
 <!-- tableau id=p211-t446 pages=211 -->
-Évolution des effectifs (en milliers)
+- **Titre** : Évolution des effectifs (en milliers)
 
 | Constat › 2009 | Constat › 2010 | Constat › 2011 | Prévisions rentrée scolaire › 2012 |
 | --- | --- | --- | --- |
 | 662,1 | 667,7 | 679,7 | 687,6 |
+
+- **Source** : MEN – DEPP
+- **Champ** : Effectifs d’élèves des collèges d’enseignement privés sous contrat (avec enseignement spécialisé), France métropolitaine+DOM hors Mayotte, en milliers
 <!-- /tableau -->
 
-Source : MEN – DEPP
-
-Champ : Effectifs d’élèves des collèges d’enseignement privés sous contrat (avec enseignement spécialisé), France métropolitaine+DOM hors Mayotte, en milliers
-
 <!-- tableau id=p211-t548 pages=211 -->
-Le premier cycle privé sous contrat en 2011-2012
+- **Titre** : Le premier cycle privé sous contrat en 2011-2012
 
 |  |  |  |
 | --- | --- | --- |
@@ -7435,9 +7208,9 @@ Le premier cycle privé sous contrat en 2011-2012
 | dont nombre de |  |  |
 | collèges ayant des effectifs | entre 200 et 600 élèves | 941 |
 |  | > 600 élèves | 330 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : Effectifs d’élèves des divisions sous contrat des établissements privés, France métropolitaine + DOM hors Mayotte
+- **Source** : MEN-DEPP Champ : Effectifs d’élèves des divisions sous contrat des établissements privés, France métropolitaine + DOM hors Mayotte
+<!-- /tableau -->
 
 <!-- p. 212 -->
 <!-- entete-page: 212 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
@@ -7445,7 +7218,7 @@ Source : MEN-DEPP Champ : Effectifs d’élèves des divisions sous contrat des 
 #### ACTION n° 04 Enseignement général et technologique en lycée
 
 <!-- tableau id=p212-t159 pages=212 -->
-16,9 %
+- **Titre** : 16,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7477,17 +7250,16 @@ Les moyens mobilisés pour cette action, par l’État, sont constitués des moy
 | Constat › 2009 | Constat › 2010 | Constat › 2011 | Prévisions rentrée scolaire › 2012 |
 | --- | --- | --- | --- |
 | 300,9 | 301,3 | 305,6 | 309,2 |
+
+- **Source** : MEN – DEPP
+- **Champ** : Effectifs d’élèves des lycées d’enseignement général et technologique privés sous contrat (France métropolitaine+DOM hors Mayotte), en milliers
 <!-- /tableau -->
-
-Source : MEN – DEPP
-
-Champ : Effectifs d’élèves des lycées d’enseignement général et technologique privés sous contrat (France métropolitaine+DOM hors Mayotte), en milliers
 
 <!-- p. 213 -->
 <!-- entete-page: PLF 2013 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 213 -->
 
 <!-- tableau id=p213-t128 pages=213 -->
-Le second cycle général et technologique en 2011-2012
+- **Titre** : Le second cycle général et technologique en 2011-2012
 
 |  |  |  |
 | --- | --- | --- |
@@ -7508,7 +7280,7 @@ Le second cycle général et technologique en 2011-2012
 (1) Y compris 1ère BT et 1ère d’adaptation (2) Y compris Terminale BT Source MEN-DEPP Champ : Effectifs des divisions sous contrat des établissements privés (France métropolitaine+DOM hors Mayotte) ACTION n° 05 Enseignement professionnel sous statut scolaire
 
 <!-- tableau id=p213-t392 pages=213 -->
-10,7 %
+- **Titre** : 10,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7532,7 +7304,7 @@ Des mentions complémentaires attestent une spécialisation obtenue après un pr
 Les moyens mobilisés pour cette action, par l’État, sont constitués des moyens d’enseignement (13 969 personnes physiques). Les subventions versées aux établissements dispensant un enseignement professionnel au titre du forfait d’externat sont comptabilisées à l’action 9 « Fonctionnement des établissements ».
 
 <!-- tableau id=p214-t377 pages=214 -->
-Le second cycle professionnel en 2011-2012
+- **Titre** : Le second cycle professionnel en 2011-2012
 
 |  |  |  |
 | --- | --- | --- |
@@ -7556,12 +7328,12 @@ Le second cycle professionnel en 2011-2012
 | › dont nombre de LP ayant des effectifs | < 200 élèves | 184 |
 | › | entre 200 et 600 élèves | 210 |
 | › | > 600 élèves | 6 |
+
+- **Source** : MEN – DEPP Champ : Effectifs des divisions sous contrat des établissements privés, France métropolitaine+DOM hors Mayotte. ACTION n° 06 Enseignement post-baccalauréat en lycée
 <!-- /tableau -->
 
-Source : MEN – DEPP Champ : Effectifs des divisions sous contrat des établissements privés, France métropolitaine+DOM hors Mayotte. ACTION n° 06 Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p214-t731 pages=214 -->
-3,7 %
+- **Titre** : 3,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7587,7 +7359,7 @@ Les moyens mobilisés pour cette action, par l’État, sont constitués des moy
 Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
 
 <!-- tableau id=p215-t411 pages=215 -->
-Années scolaires 2008-2009 2009-2010 2010-2011 2011-2012
+- **Titre** : Années scolaires 2008-2009 2009-2010 2010-2011 2011-2012
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -7609,7 +7381,7 @@ Source : MESR-DGESIP DGRI-SIES C1
 Champ : France métropolitaine+DOM hors Mayotte ACTION n° 07 Dispositifs spécifiques de scolarisation
 
 <!-- tableau id=p215-t603 pages=215 -->
-2,1 %
+- **Titre** : 2,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7655,10 +7427,8 @@ La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des cha
 
 Les moyens mobilisés pour cette action, par l’État, sont des moyens d’enseignement (3 605 personnes physiques).
 
-#### Élèves handicapés scolarisés dans les établissements privés sous contrat
-
 <!-- tableau id=p217-t249 pages=217 -->
-Élèves handicapés scolarisés dans les établissements privés sous contrat
+- **Titre** : Élèves handicapés scolarisés dans les établissements privés sous contrat
 
 | Modalité de scolarité | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 |
 | --- | --- | --- | --- | --- |
@@ -7668,12 +7438,12 @@ Les moyens mobilisés pour cette action, par l’État, sont des moyens d’ense
 | Classes ordinaires 2nd degré | 6 733 | 7 682 | 8 732 | 9 954 |
 | ULIS | 1 356 | 1 728 | 2 093 | 2 417 |
 | Total 2nd degré | 8 089 | 9 410 | 10 825 | 12 371 |
+
+- **Source** : MEN-MESR DEPP enquêtes n°3 et n°12 relatives aux élèves porteurs de maladies invalidantes ou de handicaps scolarisés dans le premier degré et dans le second degré ACTION n° 08 Actions sociales en faveur des élèves
 <!-- /tableau -->
 
-Sources : MEN-MESR DEPP enquêtes n°3 et n°12 relatives aux élèves porteurs de maladies invalidantes ou de handicaps scolarisés dans le premier degré et dans le second degré ACTION n° 08 Actions sociales en faveur des élèves
-
 <!-- tableau id=p217-t436 pages=217 -->
-0,9 %
+- **Titre** : 0,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7690,10 +7460,8 @@ Enfin, les « cordées de la réussite » visent à favoriser l’ambition scola
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p218-t206 pages=218 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7706,7 +7474,7 @@ Les crédits prévus pour 2013 au titre des bourses s’élèvent à 63,56 M€ 
 #### Bourses : 63,56 M€
 
 <!-- tableau id=p218-t356 pages=218 -->
-Les crédits prévus au titre des bourses en 2013 sont d’un montant de 63 560 000 € et se répartissent entre les dispositifs suivants :
+- **Titre** : Les crédits prévus au titre des bourses en 2013 sont d’un montant de 63 560 000 € et se répartissent entre les dispositifs suivants :
 
 | Dispositif de bourses | Effectifs prévisionnels | Montant des bourses à la rentrée 2012 | Coût prévisionnel pour l’année 2013 |
 | --- | --- | --- | --- |
@@ -7734,7 +7502,7 @@ Au titre de 2013, il est prévu de maintenir la dotation au même niveau que cel
 #### ACTION n° 09 Fonctionnement des établissements
 
 <!-- tableau id=p219-t159 pages=219 -->
-9,1 %
+- **Titre** : 9,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7744,10 +7512,8 @@ Au titre de 2013, il est prévu de maintenir la dotation au même niveau que cel
 
 Cette action concerne les moyens financiers consacrés par l’État à l’organisation et aux actions scolaires des établissements privés sous contrat. Elle regroupe les crédits destinés au fonctionnement des établissements privés sous contrat (forfait d’externat, crédits pédagogiques et d’actions culturelles, fonctionnement des écoles de Wallis-et-Futuna et des établissements de la Polynésie française) et à la mise en œuvre de dispositifs conventionnés (prise en charge de la rémunération des emplois de vie scolaire (EVS) restant à la charge de l’employeur, des redevances au titre des droits de reprographie et des droits d’auteurs, soutien pour la réalisation et la promotion d’activités physiques et sportives). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p219-t418 pages=219 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7846,7 +7612,7 @@ Le champ de ces conventions couvre l’ensemble de l’enseignement scolaire : l
 Dans ce cadre, il est prévu de verser, en 2013, aux diverses entités représentant les auteurs, des subventions pour un montant total identique à celui prévu pour 2012, soit 175 100 €. ACTION n° 10 Formation initiale et continue des enseignants
 
 <!-- tableau id=p222-t434 pages=222 -->
-0,9 %
+- **Titre** : 0,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7867,10 +7633,8 @@ Les enseignants des établissements privés sont formés dans les mêmes conditi
 
 La formation continue des enseignants a vocation à accompagner les évolutions pédagogiques et les orientations ministérielles et à permettre aux personnels de développer leurs compétences professionnelles, d’affiner leurs pratiques en fonctions des évolutions qui affectent l’exercice de leur métier La formation continue des enseignants exerçant dans les établissements d’enseignement privés sous contrat est dispensée par des organismes de formation privés qui perçoivent en contrepartie une subvention calculée en application du principe de parité avec l’enseignement public. Les moyens de la formation continue sont également utilisés pour la spécialisation de certains enseignants dans le domaine de l’adaptation scolaire et de la scolarisation des élèves handicapés. La mise en place du DIF (droit individuel à la formation) va permettre aux enseignants de disposer de 20 heures de formation par an cumulables sur six ans, soit 120 heures au total pour développer de nouvelles compétences. A l’avenir, les écoles supérieures du professorat et de l’éducation pourraient jouer un rôle clé en matière de formation continue. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p223-t385 pages=223 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7903,7 +7667,7 @@ Le montant des crédits consacrés à la formation continue dans l’enseignemen
 #### ACTION n° 11 Remplacement
 
 <!-- tableau id=p224-t170 pages=224 -->
-2,4 %
+- **Titre** : 2,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7922,7 +7686,7 @@ Par cette action, l’État tente de concilier deux impératifs :
 Contrairement à l’enseignement public, il n’existe pas dans l’enseignement privé de maîtres titulaires sur zone de remplacement. Le remplacement est donc assuré soit par des maîtres délégués, soit par des maîtres contractuels ou agréés complétant leur obligation réglementaire de service ou effectuant des heures supplémentaires. Les moyens mobilisés pour cette action, par l’État, sont des moyens d’enseignement (5 353 personnes physiques). ACTION n° 12 Soutien
 
 <!-- tableau id=p224-t495 pages=224 -->
-4,1 %
+- **Titre** : 4,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -7963,10 +7727,8 @@ Cette rubrique recouvre les crédits correspondant à l’indemnisation chômage
 
 Par ailleurs, l’État cotise à l’assurance chômage pour les maîtres agréés et délégués exerçant dans les établissements sous contrat simple. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p225-t516 pages=225 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7990,10 +7752,8 @@ En 2013, il est prévu de verser à l’Association de prévoyance collective (A
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p226-t221 pages=226 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8145,10 +7905,8 @@ recherche universitaire
 <!-- p. 228 -->
 <!-- entete-page: 228 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLF 2013 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p228-t147 pages=228 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -8350,7 +8108,7 @@ Par ailleurs, dans un souci de plus grande efficience, un objectif de maîtrise 
 #### INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
 <!-- tableau id=p236-t429 pages=236 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8373,7 +8131,7 @@ Il est à préciser qu’aux aléas de rentrée liés aux défections d’enseig
 #### INDICATEUR 1.2 : Coût des examens des élèves et des concours de personnels par candidat présent
 
 <!-- tableau id=p237-t214 pages=237 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8451,7 +8209,7 @@ Source : SG-DEPP / SG-DGRH (MIPH) Champ : Enseignants et non enseignants (y comp
 #### INDICATEUR 2.2 : Taux de stabilité des enseignants en établissement du réseau de l’éducation prioritaire
 
 <!-- tableau id=p240-t148 pages=240 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8466,9 +8224,9 @@ Source : SG-DGRH (Annuaire EPP) Champ : France métropolitaine + DOM (enseigneme
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Stabilité des enseignants en établissement du réseau de l’éducation prioritaire | % | 60,1 | 62,3 | > 64 | > 65 | > 67 |
-<!-- /tableau -->
 
-Source : SG-DGRH (Annuaire EPP) Champ : France métropolitaine +DOM (enseignement public) Explication des valeurs cibles : Les cibles relatives au taux de stabilité des enseignants en éducation prioritaire fixées pour le triennal résultent des estimations effectuées avec le nouveau calcul de l’indicateur. Pour l’ensemble des établissements relevant du REP, les prévisions sont supérieures à 65 % pour 2013 et à 67 % en 2015. Cette prévision comprend une perspective de stabilité de 60 % en 2013 et de 62 % en 2015 des équipes enseignantes en établissement relevant du programme des écoles, collèges et lycées pour l’ambition, l’innovation et la réussite (Éclair). Pour mémoire, le programme « Éclair » concerne les établissements concentrant le plus de difficultés en matière de climat scolaire et de violence. Ce dispositif se caractérise par des innovations dans le champ de la pédagogie, de la vie scolaire et dans celui des ressources humaines. Un an après son déploiement, le programme concernera 339 établissements (dont 303 collèges), ainsi que les écoles de leurs secteurs de recrutement à la rentrée 2012, soit 6 % des écoliers et 5,5 % des collégiens. Parmi les différents leviers mis en œuvre, les mesures incitatives suivantes devraient permettre de renforcer la stabilité des équipes :
+- **Source** : SG-DGRH (Annuaire EPP) Champ : France métropolitaine +DOM (enseignement public) Explication des valeurs cibles : Les cibles relatives au taux de stabilité des enseignants en éducation prioritaire fixées pour le triennal résultent des estimations effectuées avec le nouveau calcul de l’indicateur. Pour l’ensemble des établissements relevant du REP, les prévisions sont supérieures à 65 % pour 2013 et à 67 % en 2015. Cette prévision comprend une perspective de stabilité de 60 % en 2013 et de 62 % en 2015 des équipes enseignantes en établissement relevant du programme des écoles, collèges et lycées pour l’ambition, l’innovation et la réussite (Éclair). Pour mémoire, le programme « Éclair » concerne les établissements concentrant le plus de difficultés en matière de climat scolaire et de violence. Ce dispositif se caractérise par des innovations dans le champ de la pédagogie, de la vie scolaire et dans celui des ressources humaines. Un an après son déploiement, le programme concernera 339 établissements (dont 303 collèges), ainsi que les écoles de leurs secteurs de recrutement à la rentrée 2012, soit 6 % des écoliers et 5,5 % des collégiens. Parmi les différents leviers mis en œuvre, les mesures incitatives suivantes devraient permettre de renforcer la stabilité des équipes :
+<!-- /tableau -->
 
 - le recrutement des personnels est effectué par le recteur sur proposition des chefs d’établissement, après publication de postes à profil, - une indemnité spécifique en faveur de l’ensemble des personnels (personnels enseignants et d’éducation, personnels de direction, personnels administratifs, sociaux et de santé) a été introduite par le décret n° 2011-1101 du 12 septembre 2011. Cette indemnité comporte une part fixe, d’un montant de 1 156 € (2 600 € pour les personnels de direction) à laquelle peut s’ajouter une part modulable (dans la limite d’un taux plafond annuel de 2 400 €) pour les personnels enseignants et d’éducation qui se verront confier, à titre accessoire, des activités, des missions et des responsabilités particulières.
 
@@ -8508,7 +8266,7 @@ Explication des valeurs cibles : Le ratio (0,7) correspond à 7 agents gérants 
 #### INDICATEUR 2.4 : Part des surnombres disciplinaires
 
 <!-- tableau id=p241-t335 pages=241 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8542,7 +8300,7 @@ L’objectif est documenté par deux types d’indicateurs - ministériels et in
 #### INDICATEUR 3.1 : Dépense de fonctionnement par agent
 
 <!-- tableau id=p242-t347 pages=242 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8629,7 +8387,7 @@ Source : SG-SAAM Champ : France métropolitaine + DOM Mode de calcul : Cet indic
 #### INDICATEUR 3.4 : Respect des coûts et délais des grands projets
 
 <!-- tableau id=p245-t148 pages=245 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8717,10 +8475,8 @@ Explication des valeurs cibles : Les mesures d’économie en termes de gains re
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p248-t254 pages=248 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8737,10 +8493,8 @@ Explication des valeurs cibles : Les mesures d’économie en termes de gains re
 | Total |  | 1 414 138 313 | 737 833 984 | 57 100 000 | 29 448 807 | 2 238 521 104 | 5 170 000 |
 <!-- /tableau -->
 
-#### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p248-t509 pages=248 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8762,10 +8516,8 @@ Explication des valeurs cibles : Les mesures d’économie en termes de gains re
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p249-t255 pages=249 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8782,10 +8534,8 @@ Explication des valeurs cibles : Les mesures d’économie en termes de gains re
 | Total |  | 1 367 074 424 | 646 199 038 | 92 630 241 | 39 325 587 | 2 145 229 290 | 6 110 000 |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p249-t509 pages=249 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8805,10 +8555,8 @@ Explication des valeurs cibles : Les mesures d’économie en termes de gains re
 <!-- p. 250 -->
 <!-- entete-page: 250 Soutien de la politique de l’éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p250-t237 pages=250 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -8836,10 +8584,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p251-t221 pages=251 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8856,10 +8602,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 1 414 138 313 | 824 382 791 | 2 238 521 104 | 1 414 138 313 | 736 163 227 | 2 150 301 540 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p251-t496 pages=251 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8890,10 +8634,9 @@ Les dépenses relatives aux prestations sociales, aux indemnités de jury et de 
 | Prestations sociales et allocations diverses | 29 880 000 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p252-t236 pages=252 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p252-t236 pages=252 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8930,10 +8673,8 @@ Le nombre des ETPT résultant des extensions en année pleine sur 2013 des mesur
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p253-t359 pages=253 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -8948,10 +8689,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Par convention, la rubrique « Services régionaux » a été complétée avec les effectifs des « services déconcentrés ». Toutes les suppressions d’emplois sont forfaitairement décomptées de cette ligne. Dans la rubrique "Autres" figurent les emplois de l'école supérieure de l'éducation nationale (ESEN), établissement à compétence nationale, payés par l'administration centrale.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p253-t591 pages=253 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -8969,10 +8708,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 254 -->
 <!-- entete-page: 254 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p254-t137 pages=254 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -8996,10 +8733,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 La ligne « Débasage/rebasage dépenses non reconductibles » correspond à la dépense prévue au titre de la GIPA 2012 (-1,2 M€), aux retenues pour grèves (0,4 M€) et aux rétablissements de crédits (1,6 M€ hors CAS Pensions). La ligne « Autres » correspond à divers ajustements de la dépense en 2013 (rétablissements de crédits…).
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p254-t466 pages=254 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -9072,10 +8807,8 @@ La décomposition des crédits de rémunération en 2013 s’établit de la faç
 <!-- p. 256 -->
 <!-- entete-page: 256 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p256-t135 pages=256 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9100,10 +8833,8 @@ Une enveloppe de 3,48 M€ est prévue pour les mesures catégorielles du progra
 
 L’hypothèse retenue dans le cadre de l’élaboration du PLF 2013 est celle d’un GVT solde s’élevant à 5,2 M€ (CAS Pensions compris), soit 0,47 % ; le GVT positif étant compensé pour partie par le différentiel de rémunération entre les sortants et les entrants. Cette évolution s’explique notamment par une prévision de diminution des départs à la retraite.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p256-t664 pages=256 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -9134,10 +8865,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 - autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) : 11,6 M€.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p257-t290 pages=257 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -9156,10 +8885,8 @@ Le chiffre mentionné sur la ligne allocations pour perte d'emploi recouvre éga
 
 - aux dépenses au titre des prestations familiales versées dans les départements et collectivités d’outre-mer.
 
-#### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p257-t600 pages=257 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -9177,10 +8904,8 @@ ACTION SOCIALE – HORS TITRE 2
 
 #### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-#### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p258-t180 pages=258 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9197,11 +8922,9 @@ INDICATEURS IMMOBILIERS
 | + | 11 | Ratio entretien lourd ** / SUB (parc domanial et quasi-propriété) | € / m2 | AE 99 CP 110 | AE 17 CP 18 | AE 25 CP 27 |
 | + | 12 | Coût des travaux structurants*** | € | AE 0 CP 0 | AE 31 546 924 CP 28 073 478 | AE 31 546 924 CP 28 073 478 |
 
-* Hors dépenses supportées sur le programme 333 au titre des cités administratives.
-
-** Y compris les crédits d'entretien lourd financés sur le programme 309 (BOP MEN central uniquement).
-
-*** Y compris les travaux structurants financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" Les surfaces du parc immobilier de l'administration centrale du MEN couvrent 8 sites centraux : 6 en propriétés d'État à Paris et 2 sites en location (Paris et Guérande). S’y ajoute le site « Descartes » pour le MESR. Note : l’effectif en ETPT correspond à celui du programme 214. Il ne représente pas l'intégralité des effectifs occupant les bâtiments concernés. Le ratio SUN / Poste de travail tient compte de l’ensemble des postes de travail accueillis au sein du parc immobilier.
+- **Note** : * Hors dépenses supportées sur le programme 333 au titre des cités administratives.
+- **Note** : ** Y compris les crédits d'entretien lourd financés sur le programme 309 (BOP MEN central uniquement).
+- **Note** : *** Y compris les travaux structurants financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" Les surfaces du parc immobilier de l'administration centrale du MEN couvrent 8 sites centraux : 6 en propriétés d'État à Paris et 2 sites en location (Paris et Guérande). S’y ajoute le site « Descartes » pour le MESR. Note : l’effectif en ETPT correspond à celui du programme 214. Il ne représente pas l'intégralité des effectifs occupant les bâtiments concernés. Le ratio SUN / Poste de travail tient compte de l’ensemble des postes de travail accueillis au sein du parc immobilier.
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -9209,10 +8932,8 @@ INDICATEURS IMMOBILIERS
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p259-t196 pages=259 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9271,10 +8992,8 @@ AE nouvelles en 2013
 
 Totaux 736 163 227 111 465 398 74 600 000 207 516 852
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p259-t500 pages=259 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9291,7 +9010,7 @@ Les engagements non couverts par des CP au 31/12/2012 correspondent essentiellem
 #### ACTION n° 01 Pilotage et mise en oeuvre des politiques éducatives
 
 <!-- tableau id=p260-t213 pages=260 -->
-16,6 %
+- **Titre** : 16,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -9308,7 +9027,7 @@ L’action « Pilotage et mise en œuvre des politiques éducatives » rassemble
 - du pilotage budgétaire et financier et celui de l’ensemble des procédures de gestion administrative du ministère. Elle regroupe donc principalement les crédits de rémunération des personnels de l’administration centrale et des services déconcentrés concourant à cette action. Participent à cette action la direction générale de l’enseignement scolaire, les directions et services rattachés au secrétariat général ainsi que le bureau du cabinet. ACTION n° 02 Évaluation et contrôle
 
 <!-- tableau id=p260-t472 pages=260 -->
-3,4 %
+- **Titre** : 3,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -9323,10 +9042,8 @@ L’action «Evaluation et contrôle » rassemble les crédits de rémunération
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p261-t197 pages=261 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9359,7 +9076,7 @@ Une dotation de 1 100 000 € est prévue pour les frais de déplacement des 255
 #### ACTION n° 03 Communication
 
 <!-- tableau id=p262-t159 pages=262 -->
-0,6 %
+- **Titre** : 0,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -9373,10 +9090,8 @@ Cette action rassemble :
 
 - les crédits de fonctionnement de la délégation à la communication qui pilote ces activités et coordonne les réseaux des chargés de communication. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p262-t444 pages=262 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9400,7 +9115,7 @@ Les crédits dédiés à la communication du ministère s’élèvent à 5 149 6
 - les dépenses de communication réalisées en académie : 0,34 M€. ACTION n° 04 Expertise juridique
 
 <!-- tableau id=p262-t715 pages=262 -->
-0,7 %
+- **Titre** : 0,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -9425,10 +9140,8 @@ Cette action regroupe :
 
 - le conseil et l’assistance en cas de contentieux. Le réseau du médiateur de l’éducation nationale reçoit les réclamations individuelles concernant le fonctionnement du service public de l’éducation nationale dans ses relations avec les usagers et ses agents. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p263-t439 pages=263 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9450,7 +9163,7 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 6 128 658 € en
 - à l’indemnisation des victimes de l’amiante, par le biais de versements au fonds d’indemnisation des victimes de l’amiante (FIVA). Il convient de préciser que ces dépenses sont par nature aléatoires. ACTION n° 05 Action internationale
 
 <!-- tableau id=p263-t732 pages=263 -->
-0,7 %
+- **Titre** : 0,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -9474,10 +9187,8 @@ Les finalités de cette action sont :
 
 - le développement d’une politique d'ouverture internationale des établissements scolaires et universitaires consistant à promouvoir la mobilité et l'enseignement international. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p264-t508 pages=264 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9501,10 +9212,8 @@ D’autre part, un déploiement de 28 000 € a été opéré depuis l’action 
 <!-- p. 265 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 265 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p265-t154 pages=265 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9528,7 +9237,7 @@ DÉPENSES D’INTERVENTION
 - des actions exceptionnelles dans le cadre de manifestations ponctuelles (« Marseille-Provence 2013, capitale européenne de la culture », année croisée France-Vietnam…) ou pour répondre à des situations d’urgence (le MEN participe à l’aide déployée en Haïti suite au tremblement de terre en 2010). ACTION n° 06 Politique des ressources humaines
 
 <!-- tableau id=p265-t565 pages=265 -->
-28,5 %
+- **Titre** : 28,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -9559,10 +9268,8 @@ La direction générale des ressources humaines et les services du secrétariat 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p266-t411 pages=266 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9586,10 +9293,8 @@ Les crédits de fonctionnement de cette action s’élèvent à 92 576 198 € e
 <!-- p. 267 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 267 -->
 
-#### Prévision de dépenses pour 2013
-
 <!-- tableau id=p267-t131 pages=267 -->
-Prévision de dépenses pour 2013
+- **Titre** : Prévision de dépenses pour 2013
 
 |  | Nombre de dossiers prévisionnels | Coût moyen d'un dossier constaté en 2011 (€) | Coût total (€) |
 | --- | --- | --- | --- |
@@ -9616,7 +9321,7 @@ Les crédits prévus au titre de l’organisation des concours de recrutement s�
 | Concours 2nd degré * | 17 570 505 | 127 235 | 138 |
 | Total tous concours | 28 163 578 | 278 391 | 101 |
 
-* dont recrutement des personnels d’encadrement (corps d’inspection, personnels de direction…).
+- **Note** : * dont recrutement des personnels d’encadrement (corps d’inspection, personnels de direction…).
 <!-- /tableau -->
 
 #### 3/ La formation : 8,14 M€ en AE et CP
@@ -9634,10 +9339,8 @@ La prévision de dépense à ce titre s’élève à 5 598 800 € et peut être
 <!-- p. 268 -->
 <!-- entete-page: 268 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### Répartition des coûts de formation (hors ESEN) prévus en 2013 :
-
 <!-- tableau id=p268-t131 pages=268 -->
-Répartition des coûts de formation (hors ESEN) prévus en 2013 :
+- **Titre** : Répartition des coûts de formation (hors ESEN) prévus en 2013 :
 
 | 2013 | Journées-stagiaires | Coût journée formation HT2 | Coût total (en €) |
 | --- | --- | --- | --- |
@@ -9702,10 +9405,8 @@ MGEN signent chaque année une convention dite « actions concertées ». Ces de
 <!-- p. 270 -->
 <!-- entete-page: 270 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p270-t150 pages=270 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9723,7 +9424,7 @@ Dans le cadre du nouveau dispositif d’emplois d’avenir professeur (cf. JPE d
 - une rémunération d’emplois d’avenir professeurs sur la base de 402 € mensuels, financée sur le programme 230, - une bourse sur critères sociaux : 281 € en moyenne mensuelle, prise en charge sur le programme 231 du MESR, - un complément sous forme de bourse de service public : 217 € mensuels, financé sur le programme 214. Sur la base d’une moyenne annuelle de 6 000 emplois d’avenir professeur prévus en 2013, le montant des crédits inscrits au titre des bourses de service public s’élève à 15 624 000 €. ACTION n° 07 Établissements d’appui de la politique éducative
 
 <!-- tableau id=p270-t548 pages=270 -->
-9,1 %
+- **Titre** : 9,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -9748,10 +9449,8 @@ Cette action regroupe l’ensemble des subventions pour charges de service publi
 
 Une description détaillée des missions et des budgets est présentée dans la partie « Opérateurs » du projet annuel de performances. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p271-t342 pages=271 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9774,7 +9473,7 @@ Une dotation de 202 957 119 € en AE et en CP est destinée à couvrir une part
 - réduction des effectifs ne contribuant pas aux missions prioritaires identifiées par le gouvernement, - économies sur les dépenses de fonctionnement courant, - revalorisation du taux de CAS pensions, - rationalisation de la gestion immobilière. ACTION n° 08 Logistique, système d’information, immobilier
 
 <!-- tableau id=p271-t709 pages=271 -->
-31,6 %
+- **Titre** : 31,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -9801,10 +9500,8 @@ L’action 8 a pour finalités la définition, la mise en œuvre et le pilotage 
 
 - les crédits consacrés à la rémunération des personnels de l’administration centrale et des services déconcentrés chargés de ces missions et les crédits de fonctionnement des directions d’administration centrale non imputés sur d’autres actions. Le pilotage de cette action est assuré par le service de l’action administrative et de la modernisation (SAAM) pour la part consacrée au fonctionnement général et à l’immobilier et par le service des technologies et des systèmes d’information (STSI) pour la part consacrée aux systèmes informatiques. Les services centraux et déconcentrés, en charge de l’organisation et de la logistique de l’administration du système éducatif exécutent des dépenses de déplacement, de fonctionnement courant et immobilier, informatique et bureautique, d’investissement immobilier et informatique. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p272-t534 pages=272 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9819,7 +9516,7 @@ Les crédits dédiés aux frais de déplacement sur l’action 8 s’élèvent �
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 273 -->
 
 <!-- tableau id=p273-t127 pages=273 -->
-Coûts prévisionnels 2013 des frais de déplacement
+- **Titre** : Coûts prévisionnels 2013 des frais de déplacement
 
 | Prévisions 2013 | Nombre de missions prévues | Coût moyen prévisionnel / mission (en €) | Coût total (en €) |
 | --- | --- | --- | --- |
@@ -9827,9 +9524,9 @@ Coûts prévisionnels 2013 des frais de déplacement
 | Convocations des personnels des services académiques à l’initiative de l’administration centrale | 9 370 | 231 | 2 165 142 |
 | Déplacements des personnels de l’administration centrale (hors Inspections générales) | 2 280 | 330 | 752 000 |
 | Total | 51 000 |  | 7 167 142 |
-<!-- /tableau -->
 
-NB : les moyens destinés à couvrir les frais de déplacement des membres des inspections générales s’élèvent à 1,10 M€ et sont inscrits sur l’action 2.
+- **Note** : les moyens destinés à couvrir les frais de déplacement des membres des inspections générales s’élèvent à 1,10 M€ et sont inscrits sur l’action 2.
+<!-- /tableau -->
 
 #### 2/ Fonctionnement courant de l’administration centrale, des services déconcentrés (dont ESEN et SIEC) et des COM : 51, 59 M€ en AE et CP
 
@@ -9859,10 +9556,8 @@ En revanche, ils ne comprennent pas les dépenses de fonctionnement du service d
 
 #### 3/ Dépenses d’immobilier : 243,45 M€ en AE et 135,34 M€ en CP
 
-#### Loyers : 148 814 166 € en AE et 40 700 000 € en CP
-
 <!-- tableau id=p273-t695 pages=273 -->
-Loyers : 148 814 166 € en AE et 40 700 000 € en CP
+- **Titre** : Loyers : 148 814 166 € en AE et 40 700 000 € en CP
 
 | Prévision 2013 | Surfaces en m² | Dépenses en € (AE) | Dépenses en € (CP) | Coût en € (CP) / m² |
 | --- | --- | --- | --- | --- |
@@ -9954,10 +9649,8 @@ SI de gestion financière et comptable dans une nouvelle architecture.
 <!-- p. 276 -->
 <!-- entete-page: 276 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### Les activités récurrentes d’infrastructures et d’exploitation
-
 <!-- tableau id=p276-t140 pages=276 -->
-Les activités récurrentes d’infrastructures et d’exploitation
+- **Titre** : Les activités récurrentes d’infrastructures et d’exploitation
 
 | Prévisions | 2013 | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP | 2015 | 2015 › AE | 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9992,10 +9685,8 @@ au titre de la contribution ministérielle au financement du plan d’action de 
 
 - Mesure de transfert de 695 398 € en CP vers le programme 162 « Interventions territoriales de l’État » au titre du plan exceptionnel d’investissement en Corse.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p276-t697 pages=276 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10015,10 +9706,8 @@ La dotation prévue à ce titre s’élève à 57,10 M€ en AE et 64,20 M€ en
 
 Ces crédits permettent de financer des travaux d’entretien des établissements restés à la charge de l’État (le lycée d’État Jean Zay, le lycée autogéré de Paris, le lycée Comte de Foix d’Andorre, le lycée de Saint-Pierre-et-Miquelon, les internats d’excellence à la charge de l’État). Une dotation exceptionnelle de 3 M€ en AE et CP est réservée à la réalisation de travaux de sécurité au lycée Comte de Foix d’Andorre. 3/ Les opérations de construction, rénovation et modernisation des bâtiments administratifs des services déconcentrés et de l’administration centrale : AE = 18,80 M€ ; CP = 27,40 M€ Parmi les opérations les plus importantes figurent la construction d’un bâtiment pour le rectorat de Toulouse et la direction des services départementaux de l’éducation nationale (DSDEN) de Haute-Garonne, les travaux de restructuration du rectorat de la Martinique et les travaux de rénovation et de mise aux normes des bâtiments de l’administration centrale. En outre, des crédits sont réservés aux opérations d’entretien lourd de l’ensemble des bâtiments administratifs des DSDEN et des rectorats.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p277-t541 pages=277 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10028,10 +9717,8 @@ DÉPENSES D’INTERVENTION
 
 Sur ce titre, où sont financées les opérations d’investissement sous maîtrise d’ouvrage des collectivités territoriales, sont imputées les subventions relatives aux constructions scolaires en Guyane et Polynésie française. L’aide complémentaire de l’État pour la construction et le premier équipement des lycées de Guyane, pour la période 2007-2013, a été arrêtée à 31,2 M€ en 2009. Le ministère doit en outre couvrir en CP des AE antérieures à 2009 pour les écoles et collèges. Pour l’ensemble de ces opérations, 6 M€ en AE et 8,1 M€ en CP sont budgétés. Concernant la Polynésie française, une dotation de 5,5 M€ en CP permettra de solder les AE engagées au cours des années précédentes.
 
-#### Synthèse des contrats en cours avec les collectivités d’Outre-mer
-
 <!-- tableau id=p277-t737 pages=277 -->
-Synthèse des contrats en cours avec les collectivités d’Outre-mer
+- **Titre** : Synthèse des contrats en cours avec les collectivités d’Outre-mer
 
 |  | Nature du contrat | Montant total des contrats | Taux d’exécution en AE au 31/12/12 | Taux d’exécution en CP au 31/12/12 |
 | --- | --- | --- | --- | --- |
@@ -10046,7 +9733,7 @@ Synthèse des contrats en cours avec les collectivités d’Outre-mer
 #### ACTION n° 09 Certification
 
 <!-- tableau id=p278-t183 pages=278 -->
-8,6 %
+- **Titre** : 8,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -10056,10 +9743,8 @@ Synthèse des contrats en cours avec les collectivités d’Outre-mer
 
 Cette action regroupe les crédits d’organisation des examens de l’enseignement général et technologique (brevet, baccalauréats général et technologique, brevet de technicien supérieur…) et de l’enseignement professionnel (CAP, BEP, baccalauréat professionnel…) ainsi que les indemnités de jury liées au déroulement de ces épreuves. Les principaux acteurs sont la direction générale de l’enseignement scolaire, la direction générale de l’enseignement supérieur et de l’insertion professionnelle, l’Inspection générale de l’éducation nationale, le service de l’action administrative et de la modernisation, ainsi que les autorités déconcentrées chargées d’organiser les examens, notamment le service inter-académique des examens et concours (SIEC) pour les trois académies d’Île-de-France. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p278-t438 pages=278 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10078,7 +9763,7 @@ Les crédits (hors rémunérations des personnels affectés dans les services d�
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 279 -->
 
 <!-- tableau id=p279-t144 pages=279 -->
-Synthèse du coût des examens et coût par candidat inscrit – SICEC 2011 (hors dépenses de rémunération des personnels chargés de l’organisation des examens)
+- **Titre** : Synthèse du coût des examens et coût par candidat inscrit – SICEC 2011 (hors dépenses de rémunération des personnels chargés de l’organisation des examens)
 
 | Examens | Frais de jury (titre 2) (1) | Frais d’organisation et de déplacement (hors titre 2) (2) | Coût global d’un examen (3) = (1) + (2) | Nombre de candidats inscrits (4) | Coût par candidat inscrit (5)= (3) / (4) |
 | --- | --- | --- | --- | --- | --- |
@@ -10095,7 +9780,7 @@ Synthèse du coût des examens et coût par candidat inscrit – SICEC 2011 (hor
 #### ACTION n° 10 Transports scolaires
 
 <!-- tableau id=p279-t379 pages=279 -->
-0,2 %
+- **Titre** : 0,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -10105,10 +9790,8 @@ Synthèse du coût des examens et coût par candidat inscrit – SICEC 2011 (hor
 
 Les crédits imputés sur cette action représentent la participation de l’État au financement des dépenses de transport scolaire (terrestre, aérien ou maritime) en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p279-t560 pages=279 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10128,10 +9811,8 @@ Les modalités de la participation financière de l’État aux dépenses de tra
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p280-t203 pages=280 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10143,10 +9824,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 #### CONSOLIDATION DES EMPLOIS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p280-t405 pages=280 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10162,16 +9841,14 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2011 reprend la présentation du RAP 2011. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-#### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p280-t668 pages=280 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 | LFI 2012* › Emplois sous plafond en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous plafond en ETP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 4 479 |  |  |  |  | -34 | 4 445 |
 
-* Plafond voté en LFI 2012 ou le cas échéant en LFR
+- **Note** : * Plafond voté en LFI 2012 ou le cas échéant en LFR
 <!-- /tableau -->
 
 <!-- p. 281 -->
@@ -10222,10 +9899,9 @@ La subvention pour charges de service public versée par le MEN, augmente global
 
 - la revalorisation de la contribution au CAS pension (+0,17 M€). Le plafond d’emplois de l’établissement est diminué d’un ETP.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p282-t702 pages=282-283 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p282-t702 pages=282-283 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10251,7 +9927,7 @@ Ministère de l’éducation nationale : 5 984 200 € HT (7 157 103 € TTC) ; 
 #### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p283-t476 pages=283 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10268,7 +9944,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p283-t666 pages=283 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10287,8 +9963,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p284-t208 pages=284 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p284-t208 pages=284 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10299,10 +9976,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | Total | 6 976 | 2 397 |  | 100 | 9 473 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p284-t349 pages=284 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -10368,10 +10043,9 @@ La subvention pour charges de service public évolue globalement entre LFI  2012
 <!-- p. 287 -->
 <!-- entete-page: PLF 2013 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 287 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p287-t144 pages=287 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p287-t144 pages=287 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10385,7 +10059,7 @@ L’écart entre le montant des crédits prévus en LFI 2012 et ceux inscrits au
 #### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p287-t334 pages=287 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10402,7 +10076,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p287-t524 pages=287 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10418,8 +10092,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p287-t741 pages=287 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p287-t741 pages=287 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10429,10 +10104,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 <!-- p. 288 -->
 <!-- entete-page: 288 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLF 2013 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p288-t150 pages=288 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -10479,10 +10152,9 @@ La subvention pour charges de service public évolue globalement entre LFI 2012 
 
 - la revalorisation de la contribution au CAS pensions (+2,23 M€). Au PLF 2013, le plafond d’emplois de l’opérateur est diminué de 14 ETP.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p290-t304 pages=290 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p290-t304 pages=290 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10496,7 +10168,7 @@ L’écart entre le montant des crédits prévus en LFI 2012 et ceux prévus au 
 #### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p290-t515 pages=290 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10516,7 +10188,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2013 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 291 -->
 
 <!-- tableau id=p291-t131 pages=291 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10532,8 +10204,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p291-t347 pages=291 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p291-t347 pages=291 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10545,10 +10218,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | Total | 102 255 | 28 488 |  | 10 510 | 141 253 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p291-t492 pages=291 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -10611,10 +10282,9 @@ La subvention pour charges de service public est quasiment stable entre la LFI 2
 
 - la revalorisation de la contribution au CAS pensions (+0,55 M€). Au PLF 2013, le plafond d’emplois de l’opérateur diminue de 4 ETP.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p293-t317 pages=293 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p293-t317 pages=293 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10626,7 +10296,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p293-t478 pages=293 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10643,7 +10313,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p293-t668 pages=293 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10662,8 +10332,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p294-t208 pages=294 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p294-t208 pages=294 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10675,10 +10346,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | Total | 27 317 | 11 166 |  | 1 302 | 39 785 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p294-t361 pages=294 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -10741,10 +10410,9 @@ La subvention pour charges de service public augmente globalement entre LFI 2012
 
 Au PLF 2013, le plafond d’emplois de l’opérateur diminue de 16 ETP, dont 3 suppressions au titre d’un ajustement de plafond entre opérateurs rattachés au programme (CIEP).
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p296-t353 pages=296 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p296-t353 pages=296 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10758,7 +10426,7 @@ L’écart entre le montant des crédits prévus en LFI 2012 et ceux prévus au 
 #### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p296-t564 pages=296 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10778,7 +10446,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2013 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 297 -->
 
 <!-- tableau id=p297-t131 pages=297 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10794,8 +10462,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p297-t347 pages=297 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p297-t347 pages=297 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10805,10 +10474,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | Total | 95 713 | 39 335 |  | 3 955 | 139 003 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p297-t467 pages=297 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -10932,10 +10599,8 @@ P333 Moyens mutualisés des administrations déconcentrées P231 Vie étudiante
 <!-- p. 299 -->
 <!-- entete-page: PLF 2013 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 299 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p299-t168 pages=299 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -11088,7 +10753,7 @@ Malgré les mesures mises en place en faveur de l’insertion, les prévisions t
 #### INDICATEUR 1.1 : Taux de réussite aux examens
 
 <!-- tableau id=p304-t696 pages=304 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11145,7 +10810,7 @@ Parmi les missions confiées par le législateur à l’enseignement agricole, c
 #### INDICATEUR 2.1 : Conventionnement pour l’animation des territoires et le développement agricole
 
 <!-- tableau id=p306-t643 pages=306 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11162,7 +10827,7 @@ Sources des données : enquête d’activité expérimentée en 2006, réalisée
 #### INDICATEUR 2.2 : Taux de satisfaction des usagers et des stagiaires de l’enseignement agricole
 
 <!-- tableau id=p307-t267 pages=307 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11188,7 +10853,7 @@ Le niveau d’atteinte de cet objectif est mesuré par deux indicateurs d’effi
 #### INDICATEUR 3.1 : Coût unitaire de formation par élève
 
 <!-- tableau id=p308-t296 pages=308 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11202,7 +10867,7 @@ Sources des données : crédits des BOP centraux et déconcentrés, systèmes d�
 #### INDICATEUR 3.2 : Pourcentage de structures pédagogiques comportant 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
 <!-- tableau id=p308-t618 pages=308 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11228,10 +10893,8 @@ Explications des prévisions : pour les prévisions et cibles, l’indicateur ex
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p310-t254 pages=310 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11244,10 +10907,8 @@ Explications des prévisions : pour les prévisions et cibles, l’indicateur ex
 | Total |  | 844 768 743 | 5 591 425 | 474 408 575 | 1 324 768 743 |  |
 <!-- /tableau -->
 
-#### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p310-t470 pages=310 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11265,10 +10926,8 @@ Explications des prévisions : pour les prévisions et cibles, l’indicateur ex
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p311-t255 pages=311 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11281,10 +10940,8 @@ Explications des prévisions : pour les prévisions et cibles, l’indicateur ex
 | Total |  | 830 993 637 | 5 350 926 | 479 498 036 | 1 315 842 599 | 0 |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p311-t470 pages=311 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11300,10 +10957,8 @@ Explications des prévisions : pour les prévisions et cibles, l’indicateur ex
 <!-- p. 312 -->
 <!-- entete-page: 312 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p312-t237 pages=312 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -11331,10 +10986,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p313-t342 pages=313 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p313-t342 pages=313 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -11354,10 +11008,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p314-t221 pages=314 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11369,10 +11021,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 | Total |  | 844 768 743 | 480 000 000 | 1 324 768 743 | 844 768 743 | 480 000 000 | 1 324 768 743 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p314-t466 pages=314 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11398,10 +11048,9 @@ DÉPENSES DE PERSONNEL
 <!-- p. 315 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 315 -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p315-t149 pages=315 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p315-t149 pages=315 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11436,10 +11085,8 @@ Les dates moyennes d'entrée estimées sont les suivantes :
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p316-t162 pages=316 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -11454,10 +11101,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Le plafond d'emplois du programme 143, soit 14 597 ETPT, est réparti uniquement dans la catégorie « autres » qui correspond aux personnels administratifs et enseignants des établissements d’enseignement technique agricoles publics et privés.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p316-t380 pages=316 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -11466,10 +11111,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 14 597 |
 <!-- /tableau -->
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p316-t488 pages=316 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -11500,10 +11143,8 @@ Les facteurs d’évolution de la masse salariale sont :
 
 - l’impact du schéma d’emploi, hors effet des mesures de rentrée 2012, estimé à –2,7 M€ (dont –3,3 M€ au titre de l’année précédente et +0,6 M€ au titre de l’année en cours, du fait de la création des 200 postes d’enseignants), - la catégorie « autres » avec : + 0,39 M€ de paiement de jours CET, + 1,79 M€ d’effet de l’extension en année pleine de la création de 50 postes d’enseignants à la rentrée scolaire 2012, -1,47 M€ de débasage au titre de la fin de l’exonération de cotisations salariales sur les heures supplémentaires et + 25,0 M€ de fongibilité asymétrique (montant débassé/rebassé chaque année) nécessaire au financement des postes d’enseignants et de documentation des établissements privés.
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p317-t253 pages=317 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -11515,7 +11156,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p317-t385 pages=317 -->
-(1) y compris charges sociales hors CAS Pensions. Les coûts moyens des agents du programme sont de :
+- **Titre** : (1) y compris charges sociales hors CAS Pensions. Les coûts moyens des agents du programme sont de :
 
 |  |  |
 | --- | --- |
@@ -11535,10 +11176,8 @@ Le coût de la mise en œuvre du dispositif de garantie individuelle du pouvoir 
 <!-- p. 318 -->
 <!-- entete-page: 318 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p318-t135 pages=318 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11570,10 +11209,8 @@ Le glissement vieillesse-technicité (GVT) solde est estimé à +0,01 % en 2013 
 <!-- p. 319 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 319 -->
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p319-t150 pages=319 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -11587,10 +11224,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Pour 2013, le taux de la contribution d'équilibre au CAS pensions prévu est de 74,6 % (dont 0,32 % d'ATI : allocation temporaire d'invalidité) pour le personnel civil.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p319-t316 pages=319 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -11640,10 +11275,8 @@ Prestations versées sans condition de ressources :
 <!-- p. 320 -->
 <!-- entete-page: 320 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p320-t170 pages=320 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -11701,7 +11334,7 @@ AE nouvelles en 2013
 480 000 000 480 000 000 0 0 0
 
 <!-- tableau id=p320-t481 pages=320 -->
-Totaux 480 000 000 0 0 0
+- **Titre** : Totaux 480 000 000 0 0 0
 
 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2013 demandés sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2014 sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2015 sur AE nouvelles en 2013 / AE 2013 | CP au delà de 2015 sur AE nouvelles en 2013/AE 2013 |
 | --- | --- | --- | --- | --- |
@@ -11718,7 +11351,7 @@ A la différence des précédents exercices où étaient comptabilisés les deux
 #### ACTION n° 01 Mise en oeuvre de l’enseignement dans les établissements publics
 
 <!-- tableau id=p321-t213 pages=321 -->
-50,9 %
+- **Titre** : 50,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -11736,10 +11369,8 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 
 - Réparation des accidents du travail des élèves et des étudiants (2 581 000 € en hors titre 2). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p321-t698 pages=321 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11796,7 +11427,7 @@ Le ministère chargé de l’agriculture rembourse aux caisses de la Mutualité 
 #### ACTION n° 02 Mise en oeuvre des enseignements dans les établissements privés
 
 <!-- tableau id=p324-t159 pages=324 -->
-42,1 %
+- **Titre** : 42,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -11816,10 +11447,8 @@ Cette action regroupe :
 
 - Enseignement agricole privé du rythme approprié Il faut distinguer deux types d'enseignement du rythme approprié, le rythme alternant sous statut scolaire (maisons familiales rurales, MFR) et le rythme dit « autre » (établissements rattachés à l’Union nationale rurale d’éducation et de promotion, UNREP, à dominante médico-sociale). Ce dernier bénéficie de taux d'encadrement différents, sensiblement plus élevés, pour prendre en compte la spécificité des publics accueillis, présentant parfois des difficultés particulières (physiques, médicales, sociales ou familiales). La subvention aux établissements du rythme approprié est calculée sur la base du nombre de postes de formateurs et du coût du poste de formateur. Le nombre de postes nécessaires est calculé en tenant compte de l'effectif constaté à la rentrée. Les élèves sont répartis par niveau de formation et en groupes de 18 élèves. Pour chaque niveau de formation est arrêté un taux d’encadrement. Le produit du nombre de groupes de 18 élèves par chacun des taux donne le nombre de postes. Le coût d’un poste est déterminé, pour chaque filière de formation, par référence au coût moyen des formateurs selon des paramètres fixés par décret. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p324-t685 pages=324 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11851,7 +11480,7 @@ L’article L.813-4 du code rural et de la pêche maritime prévoit qu’une sub
 Les articles L.813-10-2 et R.813-56 à 59 du code rural et de la pêche maritime prévoient qu’une subvention de fonctionnement est versée aux organismes de formation (Institut de formation pédagogique de l’enseignement agricole privé -IFEAP, Union nationale rurale d’éducation et de promotion –UNREP- et Association nationale pour la formation et la recherche par alternance -ANFRA) qui offrent une formation pédagogique, de qualification et de perfectionnement aux enseignants et aux chefs d’établissement. Un contrat est conclu pour 5 ans avec ces organismes et un arrêté interministériel annuel prévoit le montant maximum alloué par organisme de formation. Le mode de calcul de la subvention intègre tout d’abord une part forfaitaire, liée aux effectifs scolarisés et au nombre maximum de stagiaires en formation, ensuite une part variable liée aux déplacements. ACTION n° 03 Aide sociale aux élèves (enseignement public et privé)
 
 <!-- tableau id=p326-t310 pages=326 -->
-6,3 %
+- **Titre** : 6,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -11861,10 +11490,8 @@ Les articles L.813-10-2 et R.813-56 à 59 du code rural et de la pêche maritime
 
 Cette action regroupe les bourses d’études sur critères sociaux et le fonds social lycéen. Les bourses d’études et les aides financières diverses sont destinées à contribuer à l’entretien des élèves aptes à entreprendre ou à poursuivre des études et dont les ressources familiales ont été reconnues durablement ou temporairement insuffisantes. Selon le code de l’éducation (articles L.531-4 et L.531-5), des bourses nationales bénéficient aux élèves inscrits dans les établissements d’enseignement visés au titre VIII du code rural et de la pêche maritime. Elles sont attribuées en fonction des ressources et des charges des parents, appréciées selon un barème national fixé chaque année par arrêté ministériel et publié au bulletin officiel de l’éducation nationale. Ce barème est appliqué aux élèves relevant du ministère chargé de l’agriculture afin de leur assurer un traitement égal à celui pratiqué par le ministère chargé de l’éducation nationale. Pendant l’année scolaire 2011-2012, 61 480 élèves (35,5 %) de l’enseignement technique agricole ont bénéficié de bourses sur critères sociaux. Outre ces dernières, sont attribuées les remises de principe d’internat et différentes primes. Cette action permet également la prise en charge des dépenses liées à la scolarisation en milieu ordinaire pour les trois mille élèves en situation de handicap qui bénéficient d’aides humaines, techniques, ou organisationnelles, notamment pour l’aménagement des examens, y compris en contrôle continu. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p326-t711 pages=326 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11923,10 +11550,8 @@ complémentaire spécial permet de répondre à des situations particulièrement
 <!-- p. 328 -->
 <!-- entete-page: 328 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-#### Montants des aides versées aux élèves de l’enseignement secondaire technique (public/privé) :
-
 <!-- tableau id=p328-t140 pages=328 -->
-Montants des aides versées aux élèves de l’enseignement secondaire technique (public/privé) :
+- **Titre** : Montants des aides versées aux élèves de l’enseignement secondaire technique (public/privé) :
 
 | Enseignement secondaire technique | Années scolaires 2012-2013 (2e et 3e trimestre) et 2013-2014 (1e trimestre) › Taux unitaire (T2 et T3 2012-2013) | Années scolaires 2012-2013 (2e et 3e trimestre) et 2013-2014 (1e trimestre) › Taux unitaire (T1 2013-2014) (prévision) | Années scolaires 2012-2013 (2e et 3e trimestre) et 2013-2014 (1e trimestre) › Nombre de parts moyen | Années scolaires 2012-2013 (2e et 3e trimestre) et 2013-2014 (1e trimestre) › Nombre de bénéficiaires : enseignement public | Années scolaires 2012-2013 (2e et 3e trimestre) et 2013-2014 (1e trimestre) › Nombre de bénéficiaires : enseignement privé | Années scolaires 2012-2013 (2e et 3e trimestre) et 2013-2014 (1e trimestre) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11950,7 +11575,7 @@ Montants des aides versées aux élèves de l’enseignement secondaire techniqu
 Bourses sur critères sociaux  - (Années scolaires 2012-2013 (T2 et T3) et 2013-2014 (T1)
 
 <!-- tableau id=p328-t478 pages=328 -->
-enseignement public enseignement privé
+- **Titre** : enseignement public enseignement privé
 
 | Taux moyen | Nombre de bénéficiaires | Taux moyen | Nombre de bénéficiaires | Total |
 | --- | --- | --- | --- | --- |
@@ -11969,7 +11594,7 @@ Les prévisions pour 2013, réalisées sur la base des effectifs de l’année s
 La dotation totale du fonds est ainsi de 4,3 M€ en 2013. Cette dotation est en progression très significative (+ 35,2 %) après un effort sensible en 2012 (+ 18 %) démontrant ainsi l’importance de ce dispositif dans l’enseignement agricole, concrétisée par le recrutement d’assistants vie scolaire individuels (AVSi) supplémentaires :  40 postes à la rentrée scolaire 2012 et 30 postes à la rentrée scolaire 2013. ACTION n° 04 Évolution des compétences et dynamique territoriale
 
 <!-- tableau id=p329-t229 pages=329 -->
-0,3 %
+- **Titre** : 0,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -12003,10 +11628,8 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 
 - le développement des formations ouvertes et à distance. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p329-t641 pages=329 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12050,7 +11673,7 @@ Le dispositif des actions de coopération internationale s'appuie sur un réseau
 Les crédits au titre des séjours linguistiques sont accordés forfaitairement (200 € par participant) à une classe (ou groupe d’élèves) de certificat d’aptitude professionnelle agricole ou de baccalauréat afin de réaliser des projets d’échanges linguistiques avec réciprocité. Cette aide est attribuée à l’établissement d’enseignement agricole pour un montant maximum moyen de 5 000 € par séjour. Il est prévu de financer 16 séjours linguistiques en 2013. ACTION n° 05 Moyens communs à l’enseignement technique agricole, public et privé
 
 <!-- tableau id=p331-t271 pages=331 -->
-0,4 %
+- **Titre** : 0,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -12079,10 +11702,8 @@ Cette action regroupe les moyens humains et financiers affectés à la création
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p332-t193 pages=332 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12114,10 +11735,8 @@ L’ONEA doit disposer, dans le cadre de ses activités, de moyens logistiques a
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p333-t221 pages=333 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -12171,10 +11790,8 @@ agricoles
 <!-- p. 335 -->
 <!-- entete-page: PLF 2013 ANALYSE DES COÛTS Programme n° 143 Enseignement technique agricole 335 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p335-t184 pages=335 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

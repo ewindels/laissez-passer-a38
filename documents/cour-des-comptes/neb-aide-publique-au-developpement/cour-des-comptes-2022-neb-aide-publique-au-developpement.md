@@ -264,10 +264,8 @@ S’agissant du programme 209, la hausse des crédits résulte principalement de
 
 La forte croissance de l’aide humanitaire bilatérale et multilatérale s’inscrit dans le cadre de la décision du CICID de 2018, de porter les crédits humanitaires à 500 M€ d’ici 20228.
 
-###### crédits ouverts par programme en LFI pour 2022
-
 <!-- tableau id=p016-t262 pages=16 -->
-crédits ouverts par programme en LFI pour 2022
+- **Titre** : crédits ouverts par programme en LFI pour 2022
 
 | En M€ | AE | Évolution 2021/2022 | CP | Évolution 2021/2022 |
 | --- | --- | --- | --- | --- |
@@ -277,9 +275,9 @@ crédits ouverts par programme en LFI pour 2022
 | Programme 370 | 0 | N/A | 0 | N/A |
 | Mission | 6 622 | \+18 % | 4 915 | -5 % |
 | Mission (hors P365 et P370) | 6 432 | \+55 % | 3 941 | \+25 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données lois de finances
+- **Source** : Cour des comptes, d’après données lois de finances
+<!-- /tableau -->
 
 #### B - Les hypothèses de budgétisation
 
@@ -454,10 +452,8 @@ Sur le programme 110, les crédits non consommés au 31 décembre 202223 s’él
 <!-- p. 23 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
-###### détail des crédits non consommés sur le programme 110
-
 <!-- tableau id=p023-t199 pages=23 -->
-détail des crédits non consommés sur le programme 110
+- **Titre** : détail des crédits non consommés sur le programme 110
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -557,10 +553,8 @@ Après neutralisation de ces deux années exceptionnelles, l’exercice 2022 est
 
 #### A - Une trajectoire pluriannuelle rehaussée en 2020, respectée
 
-###### évolution des dépenses exécutées depuis 2015
-
 <!-- tableau id=p028-t174 pages=28 -->
-évolution des dépenses exécutées depuis 2015
+- **Titre** : évolution des dépenses exécutées depuis 2015
 
 | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 365 › AE | Programme 365 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -572,9 +566,9 @@ Après neutralisation de ces deux années exceptionnelles, l’exercice 2022 est
 | 2020 | 3 816,4 | 1 180,2 | 2 759,3 | 2 200 | - | - | 6 575,7 | 3 380,2 |
 | 2021 | 1 217,5 | 1 453,2 | 2 982,6 | 2 694,6 | 1 420 | 1 420 | 5 620,1 | 5 567,8 |
 | 2022 | 2 811,6 | 1 801,7 | 3 070,0 | 3 088, 5 | 190 | 190 | 6 071,6 | 5 080,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus Note : Aucune dépense n’a été programmée ni exécutée sur le programme 370, créé en 2022.
+- **Source** : Cour des comptes, d’après données Chorus Note : Aucune dépense n’a été programmée ni exécutée sur le programme 370, créé en 2022.
+<!-- /tableau -->
 
 L’augmentation continue des crédits de la mission a permis d’atteindre en 2022 l’objectif de 0,55 % du RNB consacré à l’APD, réaffirmé dans la loi de programmation du 4 août 2021.
 
@@ -606,10 +600,8 @@ Source : Cour des comptes, d’après données Chorus
 
 Seul le programme 209 comporte une dépense en titre 2. Avec une masse salariale cible en constante diminution depuis 2014, les dépenses de titre 2 augmentent sensiblement en 2022 pour s’élever à 150,3 M€. Elles représentent 4,9 % des dépenses du programme (3 % des dépenses de la mission). En 2021, les crédits ouverts en LFI ont été consommés à hauteur de 95,3 %.
 
-###### dépenses de titre 2 entre 2014 et 2022 (CP)
-
 <!-- tableau id=p030-t524 pages=30 -->
-dépenses de titre 2 entre 2014 et 2022 (CP)
+- **Titre** : dépenses de titre 2 entre 2014 et 2022 (CP)
 
 | En M€ | Programme 209 › LFI | Programme 209 › Exécution | Programme 209 › Écart |
 | --- | --- | --- | --- |
@@ -622,9 +614,9 @@ dépenses de titre 2 entre 2014 et 2022 (CP)
 | 2020 | 161,4 | 152,5 | -5,51 % |
 | 2021 | 162,3 | 147,3 | -9,24 % |
 | 2022 | 157,7 | 150,3 | -4,71 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données MEAE et Chorus
+- **Source** : Cour des comptes, d’après données MEAE et Chorus
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
@@ -652,10 +644,8 @@ Le schéma d’emplois, qui était nul en 2021, n’a donc eu aucun impact sur c
 
 #### D - Des dépenses de fonctionnement qui n’en sont pas vraiment
 
-###### dépenses de titre 3 entre 2014 et 2022 (CP)
-
 <!-- tableau id=p032-t234 pages=32 -->
-dépenses de titre 3 entre 2014 et 2022 (CP)
+- **Titre** : dépenses de titre 3 entre 2014 et 2022 (CP)
 
 | En M€ | Programme 110 › LFI | Programme 110 › Exécution | Programme 209 › LFI | Programme 209 › Exécution | Programme 365 › LFI | Programme 365 › Exécution | Total mission › LFI | Total mission › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -668,9 +658,9 @@ dépenses de titre 3 entre 2014 et 2022 (CP)
 | 2020 | 11 | 7 | 7 | 14 | 0 | 0 | 19 | 21 |
 | 2021 | 14 | 6 | 6 | 23 | 1 453 | 1 420 | 1 473 | 1 449 |
 | 2022 | 14 | 6 | 3 | 22 | 190 | 190 | 208 | 218 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données MEAE, DGT, données Chorus
+- **Source** : Cour des comptes, d’après données MEAE, DGT, données Chorus
+<!-- /tableau -->
 
 Pour le programme 110, comme en 2021, on constate en 2022 un écart important entre les crédits ouverts en LFI et les dépenses exécutées (- 57 %). Cette sous-consommation, constatée également en AE, résulte de la consommation plus faible des crédits au titre des évaluations préalables28 et des missions d’appui aux projets financés par des prêts du Trésor, de la moindre rémunération de l’AFD en raison d’une activité inférieure aux objectifs assignés, et au transfert de 1,2 M€ en AE et en CP au titre de la commission d’évaluation. La DGT indique qu’aucune économie n’a été nécessaire.
 
@@ -689,19 +679,17 @@ Bien que la DGT indique qu’il s’agit d’une « erreur interne », il semble
 
 #### E - Les dépenses d’intervention soutenues par l’envolée des dépenses obligatoires
 
-###### dépenses de titre 6 en LFI et en exécution
-
 <!-- tableau id=p033-t366 pages=33 -->
-dépenses de titre 6 en LFI et en exécution
+- **Titre** : dépenses de titre 6 en LFI et en exécution
 
 | En M€ | 2021 › LFI › AE | 2021 › LFI › CP | 2021 › Exécution › AE | 2021 › Exécution › CP | 2022 › LFI › AE | 2022 › LFI › CP | 2022 › Exécution › AE | 2022 › Exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P110 | 1 287,4 | 730,6 | 1 126,2 | 728,4 | 1 528,9 | 1 088,7 | 1 272,0 | 1 033,7 |
 | P209 | 4 588,4 | 2 308 | 2 816,9 | 2 524,6 | 3 059,5 | 2 888,9 | 2 903,7 | 2 916,2 |
 | Total | 0,0 | 730,6 | 0,0 | 728,4 | 4 588,4 | 3 977,6 | 4 175,7 | 3 949,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données MEAE, DGT, PAP APD 2023 et données Chorus.
+- **Source** : Cour des comptes, d’après données MEAE, DGT, PAP APD 2023 et données Chorus.
+<!-- /tableau -->
 
 En 2022, les dépenses d’intervention représentent 68,8 % de la mission en AE et 82,2 % en CP. Leur classification évolue selon qu’elles soient portées par l’un ou l’autre des deux programmes principaux.
 
@@ -710,10 +698,8 @@ En 2022, les dépenses d’intervention représentent 68,8 % de la mission en AE
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### répartition des dépenses d’intervention (en CP)
-
 <!-- tableau id=p034-t138 pages=34 -->
-répartition des dépenses d’intervention (en CP)
+- **Titre** : répartition des dépenses d’intervention (en CP)
 
 | En M€ | Programme 110 › LFI 2021 | Programme 110 › Exéc. 2021 | Programme 110 › LFI 2022 | Programme 110 › Exéc. 2022 | LFI 2021 | Programme 209 › Exéc. 2021 | Programme 209 › LFI 2022 | Programme 209 › Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -721,9 +707,9 @@ répartition des dépenses d’intervention (en CP)
 | Dépenses discrétionnaires | 125,3 | 99,1 | 187,7 | 150,3 | 1 594,3 | 1 865,0 | 2 401,6 | 2 427,9 |
 | Dépenses obligatoires et inéluctables | 605,3 | 629,3 | 901,0 | 886,4 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Total des dépenses d'intervention | 730,6 | 728,4 | 1 088,7 | 1 036,7 | 2 308,0 | 2 524,5 | 2 888,9 | 2 916,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données MEAE, DGT, PAP APD 2023 et données Chorus.
+- **Source** : Cour des comptes, d’après données MEAE, DGT, PAP APD 2023 et données Chorus.
+<!-- /tableau -->
 
 Sur le programme 209, les dépenses d’intervention ont augmenté de 3 % en AE et de 16 % en CP entre 2021 et 2022. Elles correspondent pour l’essentiel à la contribution française versée au FED (488,3 M€), à l’aide-projet mise en œuvre par l’AFD (898,7 M€ en AE et 943 M€ en CP) et aux contributions multilatérales (990 M€ en AE et 962,3 M€ en CP). Les dépenses d’aide humanitaire (activités « gestion et sortie de crise » et « contributions volontaires aux Nations Unies ») ont poursuivi en 2022 la forte hausse amorcée en 2021, en raison des engagements pris en cours d’année à la suite de l’invasion russe en Ukraine. Au total, 663 M€ en CP ont été consommés sur l’aide humanitaire, contre 419,9 M€ en 2021.
 
@@ -746,10 +732,8 @@ Le programme 110 a vu ses dépenses d’intervention plus que doubler en AE et a
 
 Les dépenses d’opérations financières portées par la mission relèvent du seul programme 11031, à hauteur de 1 526,4 M€ en AE et 758,5 M€ en CP. Elles sont du même ordre de grandeur que les dépenses prévues en LFI. Leur poids est loin d’être négligeable, puisqu’elles représentent en AE plus de la moitié du programme 110 et le quart de la mission. Par rapport à 2021, leur montant a sensiblement augmenté en CP (+6 %) et il a doublé en AE.
 
-###### dépenses d’opérations financières
-
 <!-- tableau id=p035-t255 pages=35 -->
-dépenses d’opérations financières
+- **Titre** : dépenses d’opérations financières
 
 | En M€ | Programme 110 – Exécution › AE | Programme 110 – Exécution › CP |
 | --- | --- | --- |
@@ -759,9 +743,9 @@ dépenses d’opérations financières
 | 2020 | 2 132,55 | 595,33 |
 | 2021 | 85,60 | 718,60 |
 | 2022 | 1 526,36 | 758,48 |
-<!-- /tableau -->
 
-Source : données NEB APD 2021 et DGT
+- **Source** : données NEB APD 2021 et DGT
+<!-- /tableau -->
 
 L’évolution à la hausse en AE s’explique par la reconstitution triennale de l’AID et la reconstitution liée à la compensation des annulations de dette envers l’AID au titre de l’initiative d’allègement de la dette multilatérale (IADM) en 2022.
 
@@ -828,19 +812,17 @@ Dans un contexte économique international dégradé et inflationniste, l’obje
 
 À moyen terme, la croissance significative des crédits de la mission est amenée à se poursuivre : plus de 3,1 Md€ de CP supplémentaires, par rapport à 2022, devraient être budgétés d’ici à 2027 (hors programme 365).
 
-###### cible d’APD totale (% du RNB) et trajectoire budgétaire (CP, en M€)
-
 <!-- tableau id=p038-t272 pages=38 -->
-cible d’APD totale (% du RNB) et trajectoire budgétaire (CP, en M€)
+- **Titre** : cible d’APD totale (% du RNB) et trajectoire budgétaire (CP, en M€)
 
 |  | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
 | Cible initiale (loi de programmation du 4 août 2021) | 0,61 | 0,66 | 0,7 |  |  |
 | Programmation révisée par le Gouvernement en octobre 2022 | 0,55 | 0,55 | 0,56 | 0,57 | 0,6 |
 | Volume supplémentaire d’APD totale, écart à la LFI 2022 | 829 | 1 470 | 2 345 | 3 228 | 4 822 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Sénat36
+- **Source** : Cour des comptes, d’après données Sénat36
+<!-- /tableau -->
 
 Face à la multiplication des engagements politiques, que la budgétisation ne peut que constater, la réserve de précaution est le principal mécanisme utilisé pour répondre aux besoins imprévus sans solliciter davantage de crédits en cours de gestion. La provision pour crises majeures (22,6 M€), instituée en 2022, vise à pallier les insuffisances constatées de la gestion infra-annuelle sur le programme 209. Elle a notamment permis de couvrir une partie de l’effort humanitaire déployé en Ukraine et a été portée à 270 M€ en LFI 2023. Ce mécanisme vertueux est de nature à responsabiliser le gestionnaire tout en améliorant la capacité du programme à faire face aux imprévus, sans renoncer à des dépenses discrétionnaires. Il doit s’inscrire dans une réflexion plus large des deux ministères, visant à dégager davantage de marges de pilotage grâce aux nouveaux moyens budgétaires.
 
@@ -893,10 +875,8 @@ En programmation, les dépenses favorables à l’environnement de la mission on
 <!-- p. 41 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
-###### évolution annuelle par typologie de dépenses vertes
-
 <!-- tableau id=p041-t138 pages=41 -->
-évolution annuelle par typologie de dépenses vertes
+- **Titre** : évolution annuelle par typologie de dépenses vertes
 
 | En M€ | PLF 2021 | PLF 2022 | PLF 2023 |
 | --- | --- | --- | --- |
@@ -907,9 +887,9 @@ En programmation, les dépenses favorables à l’environnement de la mission on
 | Dont crédits budgétaires | 881,3 | 1 038 | 1 109,4 |
 | Dont taxes affectées | 0,0 | 0,0 | 0,0 |
 | Total général | 1 748,2 | 2 234,7 | 2 215,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Jaune « budget vert » 2022 et réponse direction générale du Trésor
+- **Source** : Cour des comptes, d’après Jaune « budget vert » 2022 et réponse direction générale du Trésor
+<!-- /tableau -->
 
 Sur le programme 110, les progressions les plus importantes en PLF 2022 portent sur le Fonds international de développement agricole42 (FIDA) (+138%) et Environnement Climat (+118 %), tandis que l’aide de l’AFD outre-mer diminue de 19%. Sur le programme 209, la contribution de la coopération bilatérale augmente de 23%, au détriment de la coopération communautaire, dont le poids en faveur de l’environnement diminue de 32%.
 
@@ -1065,17 +1045,15 @@ de défaillance d’un emprunteur souverain, (ii) servir les intérêts normaux 
 
 En premier ressort, ce compte est alimenté par les crédits de bonification portés sur le programme 11049, à hauteur de 1 % de l’encours de prêts souverains bonifiés de l’AFD. Le compte de réserve est également approvisionné par la rémunération des fonds qui y sont placés et par l’instauration d’une marge pour risque sur les prêts souverains aux « très grands émergents »50. En pratique, l’AFD débite le compte de réserve pour constituer des provisions individuelles, dont le taux augmente avec le niveau de risque associé au prêt souverain51.  Doté de 547 M€ à sa création en juin 2015, le compte de réserve a doublé de taille en moins de huit ans (1,1 Md€ fin 2022).
 
-###### encours du compte de réserve de l’AFD depuis 2015
-
 <!-- tableau id=p049-t315 pages=49 -->
-encours du compte de réserve de l’AFD depuis 2015
+- **Titre** : encours du compte de réserve de l’AFD depuis 2015
 
 | En M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant du compte de réserve (au 31/12) | 565 | 622 | 681 | 741 | 805 | 910 | 985 | 1 106 |
-<!-- /tableau -->
 
-Source : DGT
+- **Source** : DGT
+<!-- /tableau -->
 
 En 2022, pour la première fois depuis sa création, l’approvisionnement du compte par les trois canaux susmentionnés s’est révélé insuffisant. Plusieurs facteurs expliquent ce besoin d’abondement exceptionnel du compte de réserve de l’AFD, à hauteur de 50 M€, non budgétés initialement52 :
 
@@ -1271,10 +1249,8 @@ Priorité présidentielle depuis 2017, la politique d’aide publique au dévelo
 
 L’analyse de la dépense totale en faveur de l’aide publique au développement sur la décennie passée confirme cette évolution notable sous le dernier quinquennat : si l’APD française totale n’a cessé de croître depuis 2013, 85% de l’augmentation est concentrée sur la période 2017-2022.
 
-###### évolution de la dépense totale depuis 2013
-
 <!-- tableau id=p059-t411 pages=59 -->
-évolution de la dépense totale depuis 2013
+- **Titre** : évolution de la dépense totale depuis 2013
 
 |  | 2013-2017 | 2017-2022 | 2013-2022 |
 | --- | --- | --- | --- |
@@ -1282,9 +1258,9 @@ L’analyse de la dépense totale en faveur de l’aide publique au développeme
 | › Dépense extra-budgétaire | \+311 % | -25 % | \+209 % |
 | ›› Dépense budgétaire DPT | 0 % | \+65 % | \+65 % |
 | › Montant total d’APD | \+11 % | \+58 % | \+75 % |
-<!-- /tableau -->
 
-Sources : Cour des comptes, d’après données Chorus, MEAE, DGT Note : Nouvelle méthode utilisée à partir des chiffres 2017, conduisant à réduire le volume de prêts comptabilisés.
+- **Source** : Cour des comptes, d’après données Chorus, MEAE, DGT Note : Nouvelle méthode utilisée à partir des chiffres 2017, conduisant à réduire le volume de prêts comptabilisés.
+<!-- /tableau -->
 
 La hausse de la dépense totale est principalement portée par les crédits budgétaires, qu’ils relèvent de la mission APD au sens strict ou, plus largement, des programmes inclus dans le document de politique transversale (DPT) Politique française en faveur du développement. En forte augmentation entre 2013 et 2017 (+311 %), la dépense extra-budgétaire a été réduite en 2018 et s’est stabilisée en tendanciel depuis76, sans que de nouvelles rebudgétisations aient été entreprises. Enfin, les dépenses fiscales restent faibles, bien qu’en hausse récente (0,68 M€ en 2017, 0,17 M€ entre 2019 et 2021, 2 M€ en 2022).
 
@@ -1341,10 +1317,8 @@ ANNEXES
 
 ##### Annexe n° 2. exécution 2022 de la mission
 
-###### exécution générale de la mission
-
 <!-- tableau id=p065-t182 pages=65 -->
-exécution générale de la mission
+- **Titre** : exécution générale de la mission
 
 | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 365 › AE | Programme 365 › CP | Programme 370 › AE | Programme 370 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1367,17 +1341,15 @@ exécution générale de la mission
 | Exécution (crédits consommés) | 2 811,62 | 1 801,72 | 3 069,97 | 3 088,48 | 190,00 | 190,00 | 0,00 | 0,00 | 6 071,59 | 5 080,20 |
 | dont rétablissements de crédits | 0,00 | 0,00 | -1,82 | -1,82 | 0,00 | 0,00 | 0,00 | 0,00 | -1,82 | -1,82 |
 | Taux de consommation | 88,4% | 97,4% | 93,7% | 99,5% | 100,0% | 100,0% |  |  | 91,4% | 98,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### exécution par titre
-
 <!-- tableau id=p066-t138 pages=66 -->
-exécution par titre
+- **Titre** : exécution par titre
 
 | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 365 › AE | Programme 365 › CP | Programme 370 › AE | Programme 370 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1386,14 +1358,14 @@ exécution par titre
 | Titre 6 | 1 272,0 | 1 033,7 | 2 903,7 | 2 916,1 | - | - | - | - | 4 175,7 | 3 949,8 |
 | Titre 7 | 1 526,4 | 758,5 | - | - | - | - | - | - | 1 526,4 | 758,5 |
 | Total | 2 811,6 | 1 801,7 | 3 070,0 | 3 088,5 | 190,0 | 190,0 | 0,0 | 0,0 | 6 071,6 | 5 080,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 ###### exécution par action
 
 <!-- tableau id=p066-t347 pages=66 -->
-Programme 110 :
+- **Titre** : Programme 110 :
 
 | Action | Consommation AE | Consommation CP |
 | --- | --- | --- |
@@ -1401,12 +1373,12 @@ Programme 110 :
 | 02 – Aide économique et financière bilatérale | 1 204,4 | 448,4 |
 | 03 – Traitement de la dette des pays pauvres | 80,8 | 109,4 |
 | Total général | 3 100,6* | 1 801,7 |
+
+- **Source** : DGT Note : Les données de la DGT incluent les REJB, qui s’élèvent à 289 M€ en AE.
 <!-- /tableau -->
 
-Source : DGT Note : Les données de la DGT incluent les REJB, qui s’élèvent à 289 M€ en AE.
-
 <!-- tableau id=p066-t526 pages=66 -->
-Programme 209 (en M€)
+- **Titre** : Programme 209 (en M€)
 
 | Action | Consommation AE | Consommation CP |
 | --- | --- | --- |
@@ -1415,9 +1387,9 @@ Programme 209 (en M€)
 | 07 – Coopération communautaire | 488,3 | 488,3 |
 | 08 – Dépenses de personnel | 150,3 | 150,3 |
 | Total général | 3 070,1 | 3 088,5 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 <!-- p. 67 -->
 
@@ -1425,10 +1397,8 @@ ANNEXES
 
 67
 
-###### taux d’exécution des crédits disponibles
-
 <!-- tableau id=p067-t150 pages=67 -->
-taux d’exécution des crédits disponibles
+- **Titre** : taux d’exécution des crédits disponibles
 
 | En M€ | + | Gestion 2021 › Crédits disponibles | Gestion 2021 › Crédits consommés | Gestion 2021 › Taux de conso. | Gestion 2022 › Crédits disponibles | Gestion 2022 › Crédits consommés | Gestion 2022 › Taux de conso. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1442,9 +1412,9 @@ taux d’exécution des crédits disponibles
 | › P370 | CP | - | - | - | - | - | - |
 | Total mission | AE | 5 748,2 | 5 620,1 | 97,8% | 6 646,5 | 6 071,6 | 91,3% |
 |  | CP | 5 601,4 | 5 567,8 | 99,4% | 5 143,5 | 5 080,2 | 98,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
@@ -1463,10 +1433,8 @@ Le programme 110 a connu les mouvements suivants en gestion :
 
 - annulation de crédits en LFR2 (82,6 M€ en AE et 24,6 M€ en CP).
 
-###### les mouvements sur le programme 110
-
 <!-- tableau id=p068-t398 pages=68 -->
-les mouvements sur le programme 110
+- **Titre** : les mouvements sur le programme 110
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -1479,9 +1447,9 @@ les mouvements sur le programme 110
 | Dégel partiel de la réserve | 46 700 000 | 49 800 000 |
 | Annulation de crédits LFR2 | -82 648 689 | -24 637 717 |
 | Solde de crédits disponibles | 3 098 523 954 | 1 825 812 504 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus, textes règlementaires et DGT
+- **Source** : Cour des comptes, d’après données Chorus, textes règlementaires et DGT
+<!-- /tableau -->
 
 Le programme 209 a connu des mouvements suivants en gestion :
 
@@ -1507,10 +1475,8 @@ ANNEXES
 
 - ouverture de crédits en LFR2 : 31,5 M€ en AE et 22,7 M€ en CP.
 
-###### les mouvements sur le programme 209
-
 <!-- tableau id=p069-t386 pages=69 -->
-les mouvements sur le programme 209
+- **Titre** : les mouvements sur le programme 209
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -1529,19 +1495,17 @@ les mouvements sur le programme 209
 | Dégel de la totalité de la réserve | 122 400 000 | 115 800 000 |
 | Ouverture de crédits supp. LFR2 | 31 485 455 | 22 719 919 |
 | Solde de crédits disponibles | 3 275 153 606 | 3 102 079 464 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus, textes règlementaires et MEAE
+- **Source** : Cour des comptes, d’après données Chorus, textes règlementaires et MEAE
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
 ##### Annexe n° 4. les dépenses d’intervention
 
-###### évolution des dépenses d’intervention du programme 110
-
 <!-- tableau id=p070-t173 pages=70 -->
-évolution des dépenses d’intervention du programme 110
+- **Titre** : évolution des dépenses d’intervention du programme 110
 
 | En M€ (CP) | Exéc. 2015 | Exéc. 2016 | Exéc. 2017 | Exéc. 2018 | Exéc. 2019 | Exéc. 2020 | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,23 +1513,21 @@ Source : Cour des comptes, d’après données Chorus, textes règlementaires et
 | Dépenses discrétionnaires | 55,3 | 28,1 | 17,5 | 13,1 | 81,5 | 108,8 | 125,3 | 99,1 | 187,7 | 150,3 |
 | Dépenses obligatoires et inéluctables | 356,6 | 286,9 | 347,1 | 344,2 | 339,8 | 468,9 | 605,3 | 629,3 | 901,0 | 886,4 |
 | Total des dépenses d'intervention | 411,8 | 315,0 | 364,6 | 357,3 | 421,2 | 577,7 | 730,6 | 728,4 | 1 088,7 | 1 036,7 |
+
+- **Source** : NEB 2021, données Chorus et PAP NEB 2023
 <!-- /tableau -->
 
-Source : NEB 2021, données Chorus et PAP NEB 2023
-
-###### évolution des dépenses d’intervention du programme 209
-
 <!-- tableau id=p070-t431 pages=70 -->
-évolution des dépenses d’intervention du programme 209
+- **Titre** : évolution des dépenses d’intervention du programme 209
 
 | En CP, en M€ – hors réserve | Exéc. 2015 | Exéc. 2016 | Exéc. 2017 | Exéc. 2018 | Exéc. 2019 | Exéc. 2020 | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 598,1 | 703,8 | 742,4 | 796,4 | 842,4 | 842,4 | 713,7 | 659,5 | 487,3 | 488,3 |
 | Dépenses discrétionnaires | 828,4 | 644,2 | 607,7 | 728,9 | 988,1 | 1 191,6 | 1 594,3 | 1 865,0 | 2 401,6 | 2 427,9 |
 | Total des dépenses d'intervention | 1 426,4 | 1 348,0 | 1 350,1 | 1 525,3 | 1 831,0 | 2 033,9 | 2 308,0 | 2 524,5 | 2 888,9 | 2 916,2 |
-<!-- /tableau -->
 
-Source : NEB 2021, données Chorus et PAP NEB 2023
+- **Source** : NEB 2021, données Chorus et PAP NEB 2023
+<!-- /tableau -->
 
 <!-- p. 71 -->
 
@@ -1632,10 +1594,8 @@ ANNEXES
 
 ##### Annexe n° 6. les crédits à destination des opérateurs
 
-###### crédits versés aux opérateurs par la mission
-
 <!-- tableau id=p073-t172 pages=73 -->
-crédits versés aux opérateurs par la mission
+- **Titre** : crédits versés aux opérateurs par la mission
 
 | En M€, CP | Objet | Subventions autres que SCSP et rémunérations (fonctionnement) | Transferts (intervention) | Dotations en fonds propres (opérations financières) | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -1759,13 +1719,13 @@ Les crédits alloués par le programme 110 à l’AFD sont destinés à mettre e
 <!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t149 pages=78 -->
-Annexe n° 7. recettes et dépenses du Fonds de solidarité pour le développement
+- **Titre** : Annexe n° 7. recettes et dépenses du Fonds de solidarité pour le développement
 
 | Recettes et Dépenses FSD - en M€ Recettes 2018 2019 2020 2021 2022 TSBA affecté au FSD 210,0 210,0 91,8 150,4 232,0 TTF affectée au FSD 528,0 528,0 528,0 528,0 528,0 Total Recettes 738,0 738,0 619,8 678,4 760,0 Dépenses 2018 2019 2020 2021 2022 Facilité internationale d’achats de médicaments UnitAid 90,0 85,0 85,0 85,0 85,0 Fonds mondial de lutte contre le SIDA, la tuberculose et le pa-ludisme (FMSTP) 385,0 390,0 305,3 233,8 335,2 Fonds vert pour le climat 160,0 153,7 191,5 234,1 Facilité internationale de finan-cement pour la vaccination (IFFIm) 71,6 76,2 81,0 87,2 92,1 Partenariat Mondial pour l’Education (PME) 14,0 24,4 61,8 45,3 Alliance mondiale pour les vaccins et l’immunisation (GAVI) 20,6 Fonds pour les pays les moins avancés (Least Developed Countries Fund) 0,8 BIRD dans le cadre de l’Initiative CREWS (Climat Risk Warning System) 5,0 Autres ( dont aide-projet AFD) 10,5 7,6 85,5 10,3 Rémunération AFD 0,1 0,1 0,1 0,1 0,1 Total Dépenses 737,0 736,9 618,6 663,3 756,9 |
 | --- |
-<!-- /tableau -->
 
-Source : DGT
+- **Source** : DGT
+<!-- /tableau -->
 
 <!-- p. 79 -->
 
@@ -1774,7 +1734,7 @@ ANNEXES
 79
 
 <!-- tableau id=p079-t158 pages=79 -->
-Annexe n° 8. suivi des recommandations 2021
+- **Titre** : Annexe n° 8. suivi des recommandations 2021
 
 | Cham bre | NEB | N° de reco. | Libellé de la recommandation | Libellé de la recommandation | Observation de l’administration | Observation de l’administration | Observation de la Cour |  | Appréciatio n du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

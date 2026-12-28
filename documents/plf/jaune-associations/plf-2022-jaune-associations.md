@@ -164,10 +164,8 @@ Il convient enfin de noter que les critères de classement des subventions suive
 <!-- p. 9 -->
 <!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 9 -->
 
-### RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
-
 <!-- tableau id=p009-t156 pages=9 -->
-RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
+- **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
 
 | Type de flux financier | Nombre de versements | Répartition en % | Montant en M€ | Montant en % du total | Montant moyen en € |
 | --- | --- | --- | --- | --- | --- |
@@ -179,10 +177,8 @@ RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LE
 
 Près de 70 % des versements aux associations au niveau des programmes sont des subventions et leur montant représente 81,2 % de l’ensemble des montants versés, soit 7,3 milliards d’euros. Les prestations de services s’élèvent à 383 millions d’euros, soit 4,3 % du total des montants versés mais correspondent à 24,5 % du nombre de versements. Le montant moyen des prestations de service par association est d’environ de 16 300 euros, mais la moitié des prestations de service sont inférieures à 1 400 euros et 10 % sont supérieures à 18 900 euros.
 
-### RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
-
 <!-- tableau id=p009-t388 pages=9 -->
-RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
+- **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
 
 |  | Nombre de versements | Nombre de versements | Répartition en % | En % cumulé | Montant en M€ | Montant en M€ | Montant en % du total | Montant moyen en K€ | Montant moyen en K€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -207,10 +203,8 @@ Presque les trois quarts (72,8 %) de l’ensemble des versements aux association
 <!-- p. 10 -->
 <!-- entete-page: 10 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2022 -->
 
-### RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
-
 <!-- tableau id=p010-t626 pages=10-11 -->
-RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
+- **Titre** : RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
 
 | Missions du budget général | Montant des versements en M€ › Ensemble | Montant des versements en M€ › Subventions | En % du montant total › Ensemble | Nombre de versements › Ensemble | Nombre de versements › Subventions | en % du nombre total › Ensemble | Montant moyen en K€ › Ensemble | Montant moyen en K€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -315,8 +309,9 @@ Compte tenu de la disponibilité des totaux mais pas des données par secteur po
 
 Les dépenses fiscales relatives aux associations sont celles qui peuvent concerner une association soit comme bénéficiaire de la mesure, soit comme tierce partie pour laquelle le bénéficiaire de la mesure peut bénéficier de la dépense fiscale quand il lui verse des fonds. Les associations ne sont pas forcément exclusivement concernées par les dépenses fiscales de cette liste.
 
-<!-- tableau id=p016-t270 pages=16-18 unite="(en millions d'euros)" -->
-Les informations sont extraites de l’annexe « Évaluation des voies et moyens» (tome 2).
+<!-- tableau id=p016-t270 pages=16-18 -->
+- **Titre** : Les informations sont extraites de l’annexe « Évaluation des voies et moyens» (tome 2).
+- **Unité** : (en millions d'euros)
 
 | Dépense fiscale | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- |
@@ -737,7 +732,7 @@ Les établissements situés dans les collectivités des outre-mer et à l’étr
 ### DESCRIPTION DES INFORMATIONS
 
 <!-- tableau id=p034-t162 pages=34 -->
-Interprétation des colonnes dans leur ordre d’apparition de gauche à droite.
+- **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite.
 
 | Nom de la colonne | Description du contenu |
 | --- | --- |

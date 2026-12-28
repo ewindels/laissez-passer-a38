@@ -1182,7 +1182,6 @@ Sébastien MIOSSEC TITULAIRE Président de Quimperlé Communauté Vice Présiden
 
 <!-- p. 71 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2024 71 -->
-<!-- pied-page: Cadre de vie (CLCV) -->
 
 COLLÈGE DES PERSONNALITÉS QUALIFIÉES
 
@@ -1346,7 +1345,7 @@ Les dispositifs de l’Anah en faveur des copropriétés ont poursuivi leur augm
 portée par la rénovation énergétique qui permet d’accompagner les syndicats de copropriété peu importe leur statut (copropriétés en difficulté, fragiles et saines) : on passe de 30 167 logements aidés pour des travaux de rénovation énergétique à 37 971.
 
 <!-- tableau id=p077-t423 pages=77 -->
-Aides aux travaux en copropriété par typologie de copropriétés aidées
+- **Titre** : Aides aux travaux en copropriété par typologie de copropriétés aidées
 
 |  |  | Copropriétés en difficulté * | Copropriétés fragiles ** | Copropriétés de droit commun ** | Copropriétés de droit commun pour l’accessibilité |
 | --- | --- | --- | --- | --- | --- |
@@ -1357,9 +1356,8 @@ Aides aux travaux en copropriété par typologie de copropriétés aidées
 | Aide moyenne par logement | 2024 | 10 626 | 12 047 | 7 311 | 244 |
 | + | 2023 | 8 017 | 7 696 | 4 373 | 72 |
 
-* Concernent des travaux uniquement liés à la rénovation énergétique
-
-** Concernent des travaux liés au redressement de la copropriété qui peuvent inclure des travaux de rénovation énergétique et d’accessibilité.
+- **Note** : * Concernent des travaux uniquement liés à la rénovation énergétique
+- **Note** : ** Concernent des travaux liés au redressement de la copropriété qui peuvent inclure des travaux de rénovation énergétique et d’accessibilité.
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -1469,7 +1467,7 @@ MaPrimeRénov’ montant des aides engagées pour la rénovation énergétique. 
 <!-- entete-page: 03 Les priorités d’action pour l’amélioration du parc privé 82 -->
 
 <!-- tableau id=p082-t104 pages=82 -->
-Les rénovations globales
+- **Titre** : Les rénovations globales
 
 | Profil des propriétaires |  | Nombre de logements aidés | Montant des aides en M€ | Aide moyenne par logement en € |
 | --- | --- | --- | --- | --- |
@@ -1486,7 +1484,7 @@ Les rénovations globales
 <!-- /tableau -->
 
 <!-- tableau id=p082-t332 pages=82 -->
-Nombre de logements aidés par MaPrimeRénov’ par région
+- **Titre** : Nombre de logements aidés par MaPrimeRénov’ par région
 
 | Régions |  | Nombre de logements aidés | Régions |  | Nombre de logements aidés |
 | --- | --- | --- | --- | --- | --- |
@@ -1573,7 +1571,7 @@ La dynamique observée en 2023 se poursuit en 2024, à savoir une diminution de 
 milieu urbain. Ce sont maintenant 27% des logements qui sont aidés en milieu essentiellement urbain, soit autant qu’en bassin de vie intermédiaire. Les territoires ruraux concentrent 33% de la population mais consomment 46% des aides, notamment en raison d’une forte mobilisation du dispositif MPR sur l’habitat individuel, largement sur-représenté en milieu rural.
 
 <!-- tableau id=p086-t268 pages=86 -->
-La répartition des aides en milieux rural et urbain
+- **Titre** : La répartition des aides en milieux rural et urbain
 
 | Type de bassin de vie * |  | Nombre de logements aidés | Répartition en % | Montant des aides en M€ | Montant moyen des aides par logement en € |
 | --- | --- | --- | --- | --- | --- |
@@ -1584,14 +1582,14 @@ La répartition des aides en milieux rural et urbain
 | + | 2024 | 105 783 | 26,91 | 1 041,9 | 9 850 |
 | Essentiellement urbain | 2023 | 149 074 | 24,16 | 845,9 | 5 674 |
 
-* Grille de densité INSEE à 7 niveaux actualisée en 2022
+- **Note** : * Grille de densité INSEE à 7 niveaux actualisée en 2022
 <!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2024 87 -->
 
 <!-- tableau id=p087-t104 pages=87 -->
-Les résultats régionaux
+- **Titre** : Les résultats régionaux
 
 | Régions |  | TOTAL des aides en M€ (ingénierie comprise) | Montant des aides aux travaux de l’Anah * en M€ | Nombre de logements aidés | dont logements propriétaires › occupants | dont logements propriétaires › bailleurs |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1627,7 +1625,7 @@ Les résultats régionaux
 | TOTAL |  |  |  |  |  |  |
 |  | 2023 | 1 170,7 | 1 021,1 | 118 664 | 62 408 | 4 598 |
 
-* Hors aides MaPrimeRénov’
+- **Note** : * Hors aides MaPrimeRénov’
 <!-- /tableau -->
 
 <!-- p. 88 -->
@@ -1636,7 +1634,7 @@ Les résultats régionaux
 ## Bilan de l’activité en secteurs programmé et diffus
 
 <!-- tableau id=p088-t206 pages=88 -->
-Les aides versées dans le cadre des aides à la pierre par région entre secteurs programmé et diffus en 2024
+- **Titre** : Les aides versées dans le cadre des aides à la pierre par région entre secteurs programmé et diffus en 2024
 
 | Régions | Montant des aides en M€ › Secteur diffus | Secteur programmé |
 | --- | --- | --- |
@@ -1661,7 +1659,7 @@ Les aides versées dans le cadre des aides à la pierre par région entre secteu
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2024 89 -->
 
 <!-- tableau id=p089-t223 pages=89 -->
-Nombre de propriétaires occupants éligibles et nombre de programmes par région en 2024
+- **Titre** : Nombre de propriétaires occupants éligibles et nombre de programmes par région en 2024
 
 | Régions | Nombre de PO éligibles * (Filocom 2022) | Nombre de programmes ** |
 | --- | --- | --- |
@@ -1681,9 +1679,8 @@ Nombre de propriétaires occupants éligibles et nombre de programmes par régio
 | PROVENCE-ALPES-CÔTE-D’AZUR | 363 098 | 63 |
 | TOTAL | 5 338 079 | 1 164 |
 
-* MTE d’après DGFiP, Filocom 2012. Ménages propriétaires occupants sous plafonds de ressources Anah.
-
-** Programmes vivants en 2023 enregistrés au 06/01/2024 – hors aides MaPrimeRénov’
+- **Note** : * MTE d’après DGFiP, Filocom 2012. Ménages propriétaires occupants sous plafonds de ressources Anah.
+- **Note** : ** Programmes vivants en 2023 enregistrés au 06/01/2024 – hors aides MaPrimeRénov’
 <!-- /tableau -->
 
 <!-- p. 90 -->
@@ -1694,7 +1691,7 @@ Les résultats en logements aidés
 En 2024, 50,5% des logements financés par les aides à la pierre sont situés en secteur programmé, soit une diminution de 7,5 points par rapport à 2023. La mise
 
 <!-- tableau id=p090-t178 pages=90 -->
-Nombre de logements aidés en place des Pactes Territoriaux explique cette baisse car ne sont pas considérés comme secteur programmé les secteurs couverts par des nouveaux contrats.
+- **Titre** : Nombre de logements aidés en place des Pactes Territoriaux explique cette baisse car ne sont pas considérés comme secteur programmé les secteurs couverts par des nouveaux contrats.
 
 | Profil des propriétaires |  | Secteur diffus * | Secteur programmé * | TOTAL ** | Part des logements en secteur diffus | Part des logements en secteur programmé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1711,7 +1708,7 @@ Nombre de logements aidés en place des Pactes Territoriaux explique cette baiss
 <!-- /tableau -->
 
 <!-- tableau id=p090-t400 pages=90 -->
-Les aides accordées par public en secteurs programmé et diffus
+- **Titre** : Les aides accordées par public en secteurs programmé et diffus
 
 | Profil des bénéficiaires |  | Secteur diffus en M€ | Secteur programmé en M€ | TOTAL en M€ | Part des aides accordées › en secteur diffus | Part des aides accordées › en secteur programmé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1731,7 +1728,7 @@ Les aides accordées par public en secteurs programmé et diffus
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2024 91 -->
 
 <!-- tableau id=p091-t104 pages=91 -->
-Nombre et montant des aides par type de programme
+- **Titre** : Nombre et montant des aides par type de programme
 
 | Programmes |  | Nombre de programmes *** | Nombre de logements aidés | Montant des aides en M€ |
 | --- | --- | --- | --- | --- |
@@ -1818,7 +1815,7 @@ La rénovation de l’habitat privé a continué d’atteindre des niveaux élev
 <!-- entete-page: 06 Budget 2024 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 94 -->
 
 <!-- tableau id=p094-t109 pages=94 -->
-Autorisations d’engagement consommées
+- **Titre** : Autorisations d’engagement consommées
 
 |  | Compte financier 2024 › AE | Compte financier 2023 › AE | Évolution 2024-2023 |
 | --- | --- | --- | --- |
@@ -1875,7 +1872,7 @@ La consommation des crédits de paiement de l’enveloppe d’intervention a dim
 décaissement consécutif aux contrôles avancés instaurés dans le cadre de la lutte contre la fraude. À l’inverse, les paiements liés aux aides à la pierre ont progressé par rapport à l’exercice précédent. Cette augmentation est la conséquence de l’augmentation croissante ces dernières années des engagements de ces aides. Elle résulte également dans une moindre mesure de la régularisation, début 2024, de paiements liquidés en décembre 2023, ainsi que d’une augmentation sensible du recours aux avances par les demandeurs.
 
 <!-- tableau id=p097-t282 pages=97 -->
-Tableau des crédits de paiement de l’enveloppe intervention
+- **Titre** : Tableau des crédits de paiement de l’enveloppe intervention
 
 | Destination |  | Compte financier 2024 › CP | Compte financier 2023 › CP | Évolution 2024-2023 |
 | --- | --- | --- | --- | --- |
@@ -1920,7 +1917,7 @@ L’Agence a perçu des recettes propres liées à la valorisation des certifica
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2024 99 -->
 
 <!-- tableau id=p099-t086 pages=99 -->
-Tableau des recettes encaissées par l’Anah
+- **Titre** : Tableau des recettes encaissées par l’Anah
 
 | Recettes | Compte financier 2024 Compte financier 2023 1 451 608 180 € -17 % | Évolution |
 | --- | --- | --- |

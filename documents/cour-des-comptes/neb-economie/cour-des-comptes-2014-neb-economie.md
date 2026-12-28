@@ -45,10 +45,8 @@ errata: []
 
 ## Programme 406 - Innovation
 
-## Programme 407 - Économie numérique
-
 <!-- tableau id=p002-t418 pages=2 -->
-Programme 407 - Économie numérique
+- **Titre** : Programme 407 - Économie numérique
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -281,10 +279,8 @@ Enfin, trois programmes du PIA 2 ont été ouverts sur la mission Economie, tous
 
 ### A - L’exécution des crédits de la mission en 2014
 
-##### Tableau n°1 : Exécution des crédits en 2014
-
 <!-- tableau id=p015-t269 pages=15 -->
-Tableau n°1 : Exécution des crédits en 2014
+- **Titre** : Tableau n°1 : Exécution des crédits en 2014
 
 | Autorisations | Programme | Programme | Programme | Mission (hors | Programmes |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -311,9 +307,9 @@ Tableau n°1 : Exécution des crédits en 2014
 | Fonds de concours et att. Produits | 11,8 | 19,4 | 1,6 | 32,8 |  | 32,8 |
 | Total des crédits disponibles | 1 175,8 | 470,0 | 474,6 | 2 120,4 | 1 837 | 3 957,4 |
 | Crédits consommés | 1 031,9 | 459,3 | 470,0 | 1 961,2 | 1 837 | 3 798,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après tableaux CBCM, compris redéploiements PIA
+- **Source** : Cour des comptes d’après tableaux CBCM, compris redéploiements PIA
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -322,10 +318,8 @@ Contrairement aux années précédentes, les redéploiements du PIA1 ont moins p
 
 Hors programmes du PIA2, l’année 2014 se caractérise pour la mission par une exécution inférieure à la LFI aussi bien en AE (-8%) qu’en CP (-1% malgré les reports de crédits importants liés aux opérations du PIA1, - 7% si l’on retraite les CP consommés de ces opérations PIA1). Cette maîtrise de la dépense est en grande partie portée par le programme 134, compte tenu du gel en fin de période d’un tiers des crédits prévus pour le transport de presse (50 M€ en AE et CP) reportés en 2015 et des crédits destinés aux emprunts toxiques des collectivités locales (61,5 M€10 en AE et CP reportés sur 2015). Ces deux reports expliquent à eux seuls près de 70%11 de la différence entre crédits consommés et crédits ouverts en LFI de la mission.
 
-##### Tableau n°2 : Evolution de la programmation et de l’exécution des crédits entre 2013 et 2014 à périmètre constant et hors PIA
-
 <!-- tableau id=p016-t433 pages=16 -->
-Tableau n°2 : Evolution de la programmation et de l’exécution des crédits entre 2013 et 2014 à périmètre constant et hors PIA
+- **Titre** : Tableau n°2 : Evolution de la programmation et de l’exécution des crédits entre 2013 et 2014 à périmètre constant et hors PIA
 
 | Autorisations d'engagement (en M€) | LFI | Evolution par rapport à 2013 (%) | Crédits consommés | Evolution par rapport à 2013 (%) |
 | --- | --- | --- | --- | --- |
@@ -338,9 +332,9 @@ Tableau n°2 : Evolution de la programmation et de l’exécution des crédits e
 | Programme 220 | 456,9 | 0% | 459,3 | 0% |
 | Programme 305 | 491,6 | -3% | 470,0 | -4% |
 | Mission | 1 821,7 | 1% | 1 728,2 | -1% |
-<!-- /tableau -->
 
-Source : Cour des comptes et CBCM : comparaison hors transport de presse et en neutralisant l’impact des PIA pour le programme 13412, mais en conservant les crédits relatifs aux emprunts structurés.
+- **Source** : Cour des comptes et CBCM : comparaison hors transport de presse et en neutralisant l’impact des PIA pour le programme 13412, mais en conservant les crédits relatifs aux emprunts structurés.
+<!-- /tableau -->
 
 [^10]: 10 50 M€ prévus en LFI + 11,5 M€ de fonds de concours 11 Près de 80% si l’on s’intéresse à l’exécution du programme 134. 12 Programme 134 ramené au périmètre 2013 (hors transport de presse). Pour 2014 : retrait des crédits relatifs à l’aide au transport de presse (-150 M€ en AE et CP en LFI
 
@@ -465,10 +459,8 @@ Comme rappelé supra et hors PIA, l’année 2014 se caractérise pour la missio
 <!-- p. 23 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ECONOMIE 23 -->
 
-##### Tableau n°3 : Consommation des CP : comparaison 2013/2014 par titre à périmètre constant
-
 <!-- tableau id=p023-t205 pages=23 -->
-Tableau n°3 :    Consommation des CP : comparaison 2013/2014 par titre à périmètre constant
+- **Titre** : Tableau n°3 :    Consommation des CP : comparaison 2013/2014 par titre à périmètre constant
 
 | Mission Economie retraitée | Exé 2013 | LFI 2014 | Exé 2014 |  | Variation › 2013 - 2014 (%) |  | Variation Exé › 2014 / LFI 2014 ( %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,9 +469,9 @@ Tableau n°3 :    Consommation des CP : comparaison 2013/2014 par titre à péri
 | Titre 5 | 3,5 | 3,4 | 5,06 | 44,6% |  | 48,8% |  |
 | Titre 6 | 219,94 | 211,3 | 219,79 | -0,1% |  | 4,0% |  |
 | TOTAL | 1737,06 | 1771,68 | 1728,28 | -0,5% |  | -2,4% |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données Chorus
+- **Source** : Cour des comptes à partir des données Chorus
+<!-- /tableau -->
 
 ##### Tableau n°4 : Structure de la mission par titre (consommation CP)
 
@@ -550,17 +542,15 @@ Le schéma d’emplois initial de la mission (-140 ETP) a été réalisé27. Cep
 
 a) En LFI, le plafond d’emplois du programme 134 pour 2014 (5 339 ETPT) est supérieur au plafond d’emplois prévu pour 2013 (5 256 ETPT) compte-tenu d’une nouvelle méthode de construction du plafond d’emplois pour 2014. Ainsi la suppression de 22 ETP prévue par le schéma d’emplois se traduit en fait par une hausse de 94 ETPT compte-tenu du profil particulier d’entrées et sorties de la DGCCRF, alors qu’à méthode de construction constante, le schéma d’emplois aurait un impact à la baisse de 11 ETPT sur le plafond d’emplois. Les autres mesures qui impactent le plafond d’emplois sont l’extension en année pleine de suppressions intervenues en 2013 (-20 ETPT) et des transferts affectant principalement la DGE (+ 9 ETPT dont le transfert des agents de l’ANSP à la DGE).
 
-##### Tableau n°5 : Evolution du schéma d’emplois du programme 134
-
 <!-- tableau id=p026-t469 pages=26 -->
-Tableau n°5 : Evolution du schéma d’emplois du programme 134
+- **Titre** : Tableau n°5 : Evolution du schéma d’emplois du programme 134
 
 | ETP | LFI 2012 | Exé. 2012 | LFI 2013 | Exé. 2013 | LFI 2014 | Exé. 2014 | LFI 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Schéma d’emplois | - 141 | - 129 | - 40 | - 74 | - 22 | - 33 | - 52 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires et réponses questionnaire
+- **Source** : Cour des comptes d’après documents budgétaires et réponses questionnaire
+<!-- /tableau -->
 
 On constate une diminution des efforts demandés au programme dans le cadre du schéma d’emplois, efforts qui devraient cependant repartir à la hausse en 201529, aucune explication satisfaisante et globale n’ayant pu cependant été apportée à la Cour en cours d’instruction ni pendant la contradiction30.
 
@@ -571,10 +561,8 @@ On constate une diminution des efforts demandés au programme dans le cadre du s
 
 Par ailleurs, les efforts ne sont pas répartis de manière équilibrée entre les directions du programme. Ainsi le schéma d’emplois prévoit une augmentation de 15 ETP pour la DGCCRF, afin de permettre à la direction de remplir les nouvelles missions qui lui sont confiées. Cette augmentation s’accompagne d’une modification assez significative du profil des agents qui se traduit par une évolution à la hausse du poids des catégories A+ et A ; tendance qui devrait s’accentuer en 2015 avec la mise en œuvre de la loi sur la consommation du 17 mars 2014, justifiée selon la DGCCRF par la complexité croissante des pouvoirs qui lui sont confiés. Il conviendra d’être vigilant et de s’assurer que le nouvel équilibre entre catégories d’agents est justifié, correctement dimensionné et viable sur le long terme.
 
-##### Tableau n°6 : Répartition du schéma d’emplois du programme 134 par catégorie de personnels (ETP)
-
 <!-- tableau id=p027-t356 pages=27 -->
-Tableau n°6 : Répartition du schéma d’emplois du programme 134 par catégorie de personnels (ETP)
+- **Titre** : Tableau n°6 : Répartition du schéma d’emplois du programme 134 par catégorie de personnels (ETP)
 
 | Catégorie d’emplois | LFI 2014 | LFI 2015 |
 | --- | --- | --- |
@@ -583,9 +571,9 @@ Tableau n°6 : Répartition du schéma d’emplois du programme 134 par catégor
 | B | - 15 | - 54 |
 | C | - 29 | - 55 |
 | Total | - 22 | - 52 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP
+- **Source** : Cour des comptes d’après PAP
+<!-- /tableau -->
 
 Selon les données déclarées par les directions, le schéma d’emplois est surexécuté (- 32,75 ETP, soit quasiment 50% de mieux que prévu) et l’exécution du plafond d’emplois se situe également en baisse par rapport à la LFI (5 094 ETPT ; -4,6%) et par rapport à l’exécution 2013 (5 116 ETPT). Cette surexécution du plafond et du schéma d’emplois s’expliquerait en grande partie par des difficultés de recrutement à la DGCCRF. Le CBCM a par ailleurs émis quelques doutes sur la réalité de la surexécution du schéma d’emplois, compte tenu de récentes vérifications effectuées sur les données déclaratives des différentes directions (notamment de la DGE et de la DGCCRF).
 
@@ -594,19 +582,17 @@ b) S’agissant du programme 305, l’exécution du plafond d’emplois fait app
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-##### Tableau n°7 : Evolution du plafond d’emplois du programme 305 depuis 2012
-
 <!-- tableau id=p028-t203 pages=28 -->
-Tableau n°7 : Evolution du plafond d’emplois du programme 305 depuis 2012
+- **Titre** : Tableau n°7 : Evolution du plafond d’emplois du programme 305 depuis 2012
 
 | en ETPT | 2012 | 2013 | 2014 | Evolution 2014/2013 |
 | --- | --- | --- | --- | --- |
 | Plafond d'emplois après correction technique | 1 788 | 1 760 | 1 730 |  |
 | Exécution du plafond d'emplois | 1 722 | 1 682 | 1 633 | -49 |
 | Ecart entre plafond et exécution | -66 | -78 | -97 |  |
-<!-- /tableau -->
 
-Source : réponse questionnaire de la Cour
+- **Source** : réponse questionnaire de la Cour
+<!-- /tableau -->
 
 Le schéma d’emplois prévu pour 2014 a été réalisé en supprimant 10 ETP en administration centrale de la DGT sur l’action 1 et 18 ETP dans le réseau régional et international de la DGT sur l’action 2.
 
@@ -646,10 +632,8 @@ Pour la deuxième année consécutive, les dépenses de personnel de la mission 
 
 L’écart entre l’exécution 2014 et la LFI 2014 (31,7 M€) est dû pour 42% à un effet socle31, le reste résultant de différents facteurs dont notamment : les difficultés de recrutement à l’INSEE et à la DGCCRF, un effet change-prix favorable pour le programme 305 et un léger report dans la mise en œuvre des mesures catégorielles. L’exécution 2014 est très légèrement supérieure à l’exécution 2013 (+0,5%).
 
-##### Tableau n°10 : Evolution des crédits de T2 entre 2013 et 2014
-
 <!-- tableau id=p030-t271 pages=30 -->
-Tableau n°10 :  Evolution des crédits de T2 entre 2013 et 2014
+- **Titre** : Tableau n°10 :  Evolution des crédits de T2 entre 2013 et 2014
 
 | LFI | LFI › programme | 2014 › T2 hors CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2014 › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2014 › Total › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2013 › T2 hors CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2013 › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | 2013 › Total › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › T2 hors › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › CAS › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% | Evolution 2013/2014 › Total › 300,99 113,16 414,15 295,67 112,31 407,98 1,8% 0,8% 1,5% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -668,9 +652,9 @@ Tableau n°10 :  Evolution des crédits de T2 entre 2013 et 2014
 |  | programme | 119,57 | 26,6 | 146,17 | 120,85 | 25,39 | 146,24 | -1,1% |  | 4,8% | 0,0% |
 |  | 305 |  |  |  |  |  |  |  |  |  |  |
 | Total |  | 680,66 236,69 917,35 682,81 230,11 912,92 -0,3% 2,9% 0,5% |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 a) La revalorisation en LFI des crédits hors CAS du programme 134 a été relativement limitée (+1,9 %), due essentiellement à des mesures catégorielles et à la prise en charge de la rémunération des personnels de l’ANSP (1,2 M€). S’agissant des mesures catégorielles, le principal fait marquant correspond à la mise en œuvre de la première tranche du plan de revalorisation sur 4 ans de l’allocation complémentaire de fonction des agents de la DGCCRF (1,2 M€ en exécution).
 
@@ -861,10 +845,8 @@ Par ailleurs la MISAP a poursuivi le travail interministériel, réactivé l’a
 
 a) Les effectifs
 
-##### Tableau n°14 : Effectifs des opérateurs de la mission Economie
-
 <!-- tableau id=p041-t258 pages=41 -->
-Tableau n°14 :  Effectifs des opérateurs de la mission Economie
+- **Titre** : Tableau n°14 :  Effectifs des opérateurs de la mission Economie
 
 | P134 | Effectif (plafond d'emploi) en ETP › 2013 | Effectif (plafond d'emploi) en ETP › Exé 2013 | Effectif (plafond d'emploi) en ETP › 2014 | Effectif (plafond d'emploi) en ETP › Exé 2014 | Effectif (plafond d'emploi) en ETP › LFI 2014/LFI 2013 | Effectif (plafond d'emploi) en ETP › Exé 2014 / LFI 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -877,9 +859,9 @@ Tableau n°14 :  Effectifs des opérateurs de la mission Economie
 | AFII (EPIC) | 152 | 145 | 150 | 148 | -1,3% | -1,3% |
 | Atout France | 319 | 310 | 316 | 305 | -0,9% | -3,5% |
 | Total | 3306 | 3240 | 3271 | 3210 | -1,1% | -1,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le plafond d’emplois sous plafond des opérateurs a encore été réduit cette année, mais moins que l’année dernière (diminution de 1,1 % en 2014 contre 2 % en 2013) et s’établit cette année à 3271 ETP. C’est l’INPI, qui n’a pas revêtu de caractère prioritaire au sein du programme, qui porte principalement l’effort de rationalisation au titre de la LFI (-2,2%).
 
@@ -892,10 +874,8 @@ Comme en 2013, ce plafond d’emplois n’est pas saturé en exécution (3 210 E
 
 b) Les subventions de charges de services publics
 
-##### Tableau n°15 : SCSP des opérateurs de la mission Economie
-
 <!-- tableau id=p042-t222 pages=42 -->
-Tableau n°15 :  SCSP des opérateurs de la mission Economie
+- **Titre** : Tableau n°15 :  SCSP des opérateurs de la mission Economie
 
 | Mission Economie | Budget (SCSP et transferts) › LFI 2013 | Budget (SCSP et transferts) › Exé 2013 | Budget (SCSP et transferts) › LFI 2014 | Budget (SCSP et transferts) › Exé 2014 | Budget (SCSP et transferts) › LFI 2014/LFI 2013 | Budget (SCSP et transferts) › Exé 2014 / LFI 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -908,9 +888,9 @@ Tableau n°15 :  SCSP des opérateurs de la mission Economie
 | AFII | 14,15 | 13,6 | 13,88 | 12,6 | -1,9% | -9,2% |
 | Atout France | 31,7 | 30,3 | 31 | 29,08 | -2,2% | -6,2% |
 | Total opérateurs | 202,47 | 192,31 | 192,77 | 181,61 | -4,8% | -5,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le montant total des subventions pour charges de services publics57 (SCSP) est globalement en baisse de 4,8 % en LFI (192,7 M€ en 2014, contre 202,47 M€ en 2013). La baisse est générale mais la plus importante concerne Ubifrance (- 6,4 %), qui poursuit sa rationalisation (nouveau schéma de stratégie immobilière, schéma informatique notamment). A moyen terme, l’effort devrait être poursuivi, notamment sur le nouvel EPIC (baisse de la SCSP de 2% au titre du PLF 2015).
 
@@ -984,10 +964,8 @@ Pour obtenir le montant de la créance théorique totale est ensuite appliqué �
 
 Les prévisions de créances théoriques 2013 ont été revues de la manière suivante pour 2013.
 
-##### Tableau n°16 : Evolution des estimations de la créance théorique totale pour l’année 2013
-
 <!-- tableau id=p046-t440 pages=46 -->
-Tableau n°16 : Evolution des estimations de la créance théorique totale pour l’année 2013
+- **Titre** : Tableau n°16 : Evolution des estimations de la créance théorique totale pour l’année 2013
 
 | Md€ | Md€ |  | Montant de la créance théorique CICE | Données |
 | --- | --- | --- | --- | --- |
@@ -997,9 +975,9 @@ Tableau n°16 : Evolution des estimations de la créance théorique totale pour 
 | › | (2014) |  |  |  |
 | ›› | Déclarations sociales des | 12,2 |  | Données déclaratives semi-définitives et |
 | ›› | entreprises (ACOSS) |  |  | estimations pour le champ MSA |
-<!-- /tableau -->
 
-Source : rapport de suivi du CICE, septembre 2014 b) Une différence entre créance théorique et créance fiscale déclarée
+- **Source** : rapport de suivi du CICE, septembre 2014 b) Une différence entre créance théorique et créance fiscale déclarée
+<!-- /tableau -->
 
 Les premières données fiscales disponibles pour 2014 ont fait par ailleurs apparaître une différence entre la nouvelle créance théorique estimée et la créance fiscale déclarée, cette différence pouvant s’expliquer par la conjugaison de deux facteurs :
 
@@ -1010,10 +988,8 @@ Les premières données fiscales disponibles pour 2014 ont fait par ailleurs app
 <!-- p. 47 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ECONOMIE 47 -->
 
-##### Tableau n°17 : Différence entre créance théorique totale et créance fiscale déclarée
-
 <!-- tableau id=p047-t440 pages=47 -->
-Tableau n°17 : Différence entre créance théorique totale et créance fiscale déclarée
+- **Titre** : Tableau n°17 : Différence entre créance théorique totale et créance fiscale déclarée
 
 |  |  | 2013 |  | 2014 |  | 2015 |  | 2016 |  | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,9 +1000,9 @@ Tableau n°17 : Différence entre créance théorique totale et créance fiscale
 | Créance fiscale cible (PLF 2015) | 10,8 16,6 18,0 19,8 20,6 |  |  |  |  |  |  |  |  |  |
 | comptabilisée en année N+1 en |  |  |  |  |  |  |  |  |  |  |
 | Md€ |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : rapport de suivi du CICE, septembre 2014
+- **Source** : rapport de suivi du CICE, septembre 2014
+<!-- /tableau -->
 
 c) Changement d’hypothèses dans la consommation de leur créance
 
@@ -1073,18 +1049,16 @@ Par ailleurs un rétablissement de crédits du PIA1 de 30 M€ a été effectué
 
 Conformément aux principes du PIA, l’intégralité des fonds ouverts en loi de finances et en loi de finances rectificative sur les programmes 405 à 407 ont été transférés aux différents opérateurs sur des comptes dédiés au Trésor avant le 31 décembre 2014. Deux opérateurs sont concernés pour les programmes de la mission Economie : la CDC et la BPI. Initialement la BPI devait récupérer l’intégralité des crédits des programmes 405 et 406 et une partie (350 M€) des crédits du programme 407. Compte-tenu des redéploiements évoqués ci-dessus la répartition entre opérateurs a été modifiée (la CDC gérant notamment les crédits de la nouvelle action Nano2017 et le fonds national d’innovation devant être initialement géré par BPI, ayant été découpé en trois sous-actions, dont deux gérées par la CDC).
 
-##### Tableau n°19 : Répartition des crédits par opérateur
-
 <!-- tableau id=p050-t428 pages=50 -->
-Tableau n°19 : Répartition des crédits par opérateur
+- **Titre** : Tableau n°19 : Répartition des crédits par opérateur
 
 | M€ | Montants prévus en PLF | Montant réellement transférés aux opérateurs |
 | --- | --- | --- |
 | CDC | 215 | 609 |
 | BPI | 1 460 | 1 228 |
-<!-- /tableau -->
 
-Source : Cour des comptes  partir des conventions Etat/opérateurs Hors rétablissements de crédits entre PIA1 et PIA2 de 30 M€
+- **Source** : Cour des comptes partir des conventions Etat/opérateurs Hors rétablissements de crédits entre PIA1 et PIA2 de 30 M€
+<!-- /tableau -->
 
 Les transferts ont été assez tardifs compte-tenu de délais dans la préparation des conventions entre les opérateurs et l’Etat, pour caler au mieux les dispositifs et les modalités d’intervention, les discussions ayant buté notamment sur la question de la prise en charge des frais de gestion des crédits par l’opérateur.
 
@@ -1124,18 +1098,16 @@ o Par ailleurs, la convention signée entre la CDC et le CGI a acté le fait que
 
 -Par ailleurs les crédits fléchés sur l’action « projets structurants des pôles de compétitivités, d’un montant initial de 300 M€ dont 145 M€ de subventions et 155 M€ de subventions ont finalement été consommés à hauteur de 248 M€69, dont 138 M€ de subventions et 110 M€ d’avances remboursables, la plupart des mouvements ayant été évoqués dans les deux lois de finances rectificatives.
 
-##### Tableau n°20 : Répartition des crédits entre les différentes formes de financement
-
 <!-- tableau id=p052-t543 pages=52 -->
-Tableau n°20 : Répartition des crédits entre les différentes formes de financement
+- **Titre** : Tableau n°20 : Répartition des crédits entre les différentes formes de financement
 
 | M€ | Subventions | Avances remboursables | Prises de participation |
 | --- | --- | --- | --- |
 | Prévisions initiales | 450 | 400 | 825 |
 | « Consommation » | 742 | 270 | 825 |
-<!-- /tableau -->
 
-Source : Cour des comptes (hors rétablissements de crédits du PIA1)
+- **Source** : Cour des comptes (hors rétablissements de crédits du PIA1)
+<!-- /tableau -->
 
 L’intégralité des crédits identifiés comme devant être utilisés dans des prises de participations ont bien transité par le CAS PFE.
 
@@ -1163,10 +1135,8 @@ Le fonctionnement de la mission n’appelle pas d’observations en matière de 
 
 ### B - Une démarche de performance qui doit être mieux orientée sur les enjeux stratégiques de la mission
 
-##### Tableau n°21 : Objectifs et indicateurs de la mission Economie
-
 <!-- tableau id=p054-t234 pages=54 -->
-Tableau n°21 :  Objectifs et indicateurs de la mission Economie
+- **Titre** : Tableau n°21 :  Objectifs et indicateurs de la mission Economie
 
 |  |  | 2013 | LFI 2014 | Exé 2014 PLF 2015 | Evolution 2013-15 |
 | --- | --- | --- | --- | --- | --- |
@@ -1178,9 +1148,9 @@ Tableau n°21 :  Objectifs et indicateurs de la mission Economie
 |  | P220 | 5 | 5 | 4 | -20% |
 |  | P305 | 8 | 8 | 8 | 0% |
 | Total |  | 26 | 24 | 18 | -31% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les nombres d’objectifs et d’indicateurs de la mission continuent à diminuer ces dernières années, même si cette évolution est inégale selon les programmes et plutôt concentrée sur le programme 134 qui reste, paradoxalement, le plus important sur le plan financier. Il n’y a donc pas de logique d’indexation des indicateurs au poids financier des programmes, ce qui est regrettable.
 
@@ -1393,7 +1363,7 @@ P 407 :
 <!-- p. 67 -->
 
 <!-- tableau id=p067-t190 pages=67 -->
-MISSION INTERMINISTERIELLE ECONOMIE 67 ANNEXE 2 : Montants par actions PIA2
+- **Titre** : MISSION INTERMINISTERIELLE ECONOMIE 67 ANNEXE 2 : Montants par actions PIA2
 
 | M€ | Action "LFI" | Action "convention" | Action "convention" | Opérateur | Opérateur |  | Montant › "consommé" |  | Montant › "LFI" |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1411,20 +1381,20 @@ MISSION INTERMINISTERIELLE ECONOMIE 67 ANNEXE 2 : Montants par actions PIA2
 <!-- p. 68 -->
 
 <!-- tableau id=p068-t147 pages=68 -->
-68 COUR DES COMPTES
+- **Titre** : 68 COUR DES COMPTES
 
 | M€ › Economie numérique | Action "LFI" › Quartiers numériques Quartiers numériques : French Tech CDC 215 215 | Action "convention" › Quartiers numériques Quartiers numériques : French Tech CDC 215 215 | Opérateur › Quartiers numériques Quartiers numériques : French Tech CDC 215 215 | Quartiers numériques Quartiers numériques : French Tech CDC 215 215 | Montant › "consommé" › Quartiers numériques Quartiers numériques : French Tech CDC 215 215 | Quartiers numériques Quartiers numériques : French Tech CDC 215 215 | Montant › "LFI" › Quartiers numériques Quartiers numériques : French Tech CDC 215 215 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Usages et technologies du numérique | Usages et technologies du numérique | BPI | 350 |  | 350 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, y compris rétablissement de crédits PIA1 sur l’action projet structurant des pôles de compétitivité.
+- **Source** : Cour des comptes, y compris rétablissement de crédits PIA1 sur l’action projet structurant des pôles de compétitivité.
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ECONOMIE 69 -->
 
 <!-- tableau id=p069-t176 pages=69 -->
-ANNEXE 3 : Principaux agrégats financiers de la mission (Consommation de CP, M€) après retraitement
+- **Titre** : ANNEXE 3 : Principaux agrégats financiers de la mission (Consommation de CP, M€) après retraitement
 
 | Exé 2013 | 134 | 220 | 305 | Mission | Exé 2014 | 134 | 220 | 305 | Mission | Variation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -178,7 +178,7 @@ Sources : DSAF, DAF
 <!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t194 pages=6 -->
-Présentation budgétaire de la mission en 2015
+- **Titre** : Présentation budgétaire de la mission en 2015
 
 | M€ › N° | Mission Anciens combattants, mémoire et liens avec la nation › Intitulé du programme | Mission Anciens combattants, mémoire et liens avec la nation › AE | Mission Anciens combattants, mémoire et liens avec la nation › CP |
 | --- | --- | --- | --- |
@@ -455,10 +455,8 @@ L’exécution des programmes 167 et 169 montre que les crédits ouverts et les 
 
 ###### 1.1.2.1 Le programme 158 Tableau n°2 : Comparaison entre les consommations de crédits
 
-###### 2014-2015 (P158)
-
 <!-- tableau id=p021-t312 pages=21 -->
-2014-2015 (P158)
+- **Titre** : 2014-2015 (P158)
 
 | P158 | 2014 › AE | 2014 › CP | 2015 › AE | 2015 › CP | Évolution › AE | Évolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -468,9 +466,9 @@ L’exécution des programmes 167 et 169 montre que les crédits ouverts et les 
 | Titre 6 | 94 | 94 | 152,28 | 152,28 | 62 % | 62 % |
 | Titre 7 |  |  |  |  |  |  |
 | Total | 96,33 | 96,48 | 153,28 | 153,27 | 60,8 % | 60,5 % |
-<!-- /tableau -->
 
-Sources : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les crédits consommés en 2015 augmentent de 60 % en AE et en CP par rapport à 2014. Cette évolution s’explique par les éléments suivants :
 
@@ -866,19 +864,17 @@ L’intitulé de l’objectif a été revu en PAP 2015 sous le libellé suivant 
 
 ###### 2.5.2 L’INI
 
-###### Tableau n°3 : Effectifs et masse salariale de l’INI (ETPE/k€)
-
 <!-- tableau id=p041-t225 pages=41 -->
-Tableau n°3 :  Effectifs et masse salariale de l’INI (ETPE/k€)
+- **Titre** : Tableau n°3 :  Effectifs et masse salariale de l’INI (ETPE/k€)
 
 |  | LFI 2012 | Exécution 2012 | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution 2014 | LFI 2015 | Exécution 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emplois sous plafond | 458 | 445 | 453 | 438 | 441 | 436 | 436 | 431 |
 | Emploi hors plafond | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 |
 | Crédits de fonctionnement | 12 634 | 12 665 | 12 362 | 12 154 | 12 090 | 11 839 | 12 089 | 12 089 |
-<!-- /tableau -->
 
-Source : DAF
+- **Source** : DAF
+<!-- /tableau -->
 
 2.5.2.1 Les effectifs et les crédits de fonctionnement masse salariale S’agissant de l’INI, la SCSP de l’établissement, ainsi que son plafond d’emplois ont été maintenus à leur niveau global de 2014 dans l’attente des arbitrages attendus sur son nouveau projet d’établissement.
 

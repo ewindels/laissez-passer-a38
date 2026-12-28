@@ -366,10 +366,8 @@ Pour les dépenses de titre 2, le taux de réserve prévu de 0,5 % a été appli
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 1 : utilisation de la réserve de la mission Économie
-
 <!-- tableau id=p020-t213 pages=20 -->
-Tableau n° 1 : utilisation de la réserve de la mission Économie
+- **Titre** : Tableau n° 1 : utilisation de la réserve de la mission Économie
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -404,19 +402,17 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 Par ailleurs, deux dispositifs de subventions ont été créés à destination des entreprises énergo-intensives dans le cadre du Plan de résilience annoncé le 16 mars 2022 à la suite de la guerre en Ukraine. La budgétisation de ces aides a été manifestement excessive, puisque seuls 76,9 M€ ont été versés en 2022 pour 3,1 Md€ de crédits ouverts (cf. point d’attention 2.1.2).
 
-###### Tableau n° 2 : exécution aides du Plan de résilience prévues sur le programme 134 (CP, en M€)
-
 <!-- tableau id=p021-t240 pages=21 -->
-Tableau n° 2 : exécution aides du Plan de résilience prévues sur le programme 134 (CP, en M€)
+- **Titre** : Tableau n° 2 : exécution aides du Plan de résilience prévues sur le programme 134 (CP, en M€)
 
 | Exercice 2022 | Crédits ouverts | Exécution | Taux d'exécution |
 | --- | --- | --- | --- |
 | Aide aux PME du secteur des travaux publics | 80 | 16 | 19,7 % |
 | Aide aux entreprises électro ou gazo-intensives | 2 912 | 61 | 2,1 % |
 | Total | 2 992 | 77 | 2,6 % |
-<!-- /tableau -->
 
-Source : données du RFFiM
+- **Source** : données du RFFiM
+<!-- /tableau -->
 
 Déduction faite de ces montants, les dépenses d’intervention s’établissent à 1,6 Md€, soit une augmentation aussi rapide en 2022 (+ 51 %) qu’en 2021.
 
@@ -497,10 +493,8 @@ Ces dépenses sont stables pour les programmes 220 et 305 (+ 4,1 M€ pour le pr
 
 Les subventions de fonctionnement aux opérateurs de la mission Économie sont en diminution de 16,6 M€ (- 4,1 %) par rapport à 2021.
 
-###### Tableau n° 3 : évolution des subventions pour charges de service public et des rémunérations versées aux opérateurs de la mission Économie de 2019 à 2022 (CP, M€)
-
 <!-- tableau id=p023-t416 pages=23 -->
-Tableau n° 3 : évolution des subventions pour charges de service public et des rémunérations versées aux opérateurs de la mission Économie de 2019 à 2022 (CP, M€)
+- **Titre** : Tableau n° 3 : évolution des subventions pour charges de service public et des rémunérations versées aux opérateurs de la mission Économie de 2019 à 2022 (CP, M€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2021-2022 | 2021-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -509,9 +503,9 @@ Tableau n° 3 : évolution des subventions pour charges de service public et des
 | Rémunération Bpifrance AE | 45,6 | 45,9 | 46,4 | 44,9 | - 1,6 | - 3,3 % |
 | Rémunération Banque de France | 240,7 | 229,6 | 222 | 217,6 | - 4,4 | - 2,0 % |
 | Total | 426,2 | 411,5 | 402,8 | 386,2 | - 16,6 | - 4,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après donnés du RRFiM. SCSP : Subvention pout charges de service public
+- **Source** : Cour des comptes d’après donnés du RRFiM. SCSP : Subvention pout charges de service public
+<!-- /tableau -->
 
 #### C - Des dépenses de masse salariale en hausse de 12,8 M€ après une diminution continue depuis 2014
 
@@ -635,10 +629,8 @@ Les reports de crédits pourraient donc être supérieurs à 3 Md€ de CP en 20
 
 Par ailleurs, les restes à payer augmentent de 144 % (311 M€ en 2022 contre une moyenne de 137 M€ de 2017 à 2021, hors programme 343 dont le niveau de restes à payer est justifié par la chaîne de dépenses liées au Plan France très haut débit).
 
-###### Tableau n° 4 : évolution des restes à payer de la mission Économie depuis 2017 (CM, en M€)
-
 <!-- tableau id=p027-t541 pages=27 -->
-Tableau n° 4 : évolution des restes à payer de la mission Économie depuis 2017 (CM, en M€)
+- **Titre** : Tableau n° 4 : évolution des restes à payer de la mission Économie depuis 2017 (CM, en M€)
 
 | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Évolution 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -648,9 +640,9 @@ Tableau n° 4 : évolution des restes à payer de la mission Économie depuis 20
 | Programme 134 | 61 | 108 | 79 | 100 | 58 | 231 | 302 % |
 | Programme 220 | 36 | 43 | 44 | 44 | 49 | 48 | - 2 % |
 | Programme 305 | 7 | 10 | 15 | 12 | 21 | 31 | 50% |
-<!-- /tableau -->
 
-Source : RFFiM.
+- **Source** : RFFiM.
+<!-- /tableau -->
 
 [^25]: 25 Hors dépenses exceptionnelles liées au CAS PFE en 2022.
 
@@ -801,24 +793,20 @@ Le rapport de la Cour notait que le contrat d’objectif et de moyens était res
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 5 : la trajectoire budgétaire prévue par le COM et la consommation par l’Insee (en M€)52
-
 <!-- tableau id=p036-t152 pages=36 -->
-Tableau n° 5 : la trajectoire budgétaire prévue par le COM et la consommation par l’Insee (en M€)52
+- **Titre** : Tableau n° 5 : la trajectoire budgétaire prévue par le COM et la consommation par l’Insee (en M€)52
 
 |  | 2018 › Prévision | 2018 › Réalisé | 2019 › Prévision | 2019 › Réalisé | 2020 › Prévision | 2020 › Réalisé | 2021 › Prévision | 2021 › Réalisé | 2022 › Prévision | 2022 › Réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE HT 2 | 88,9 | 74,6 | 71,5 | 64,9 | 61,8 | 59,9 | 70,5 | 47,4 | 63,9 | 60 |
 | CP HT2 | 79,5 | 67,2 | 69,9 | 64,9 | 64,3 | 59,5 | 65,9 | 42,5 | 66,8 | 67,1 |
 | CP T2 HCAS | 271,6 | 270,1 | 269,5 | 269 | 268,5 | 266,7 | 269,4 | 267,8 | 268,1 | 271 |
+
+- **Source** : Cour des comptes, INSEE
 <!-- /tableau -->
 
-Source : Cour des comptes, INSEE
-
-###### Tableau n° 6 : détail des ressources propres perçues par l’Insee sur la période allant de 2016 à 2021 (en milliers d’euros)
-
 <!-- tableau id=p036-t377 pages=36 -->
-Tableau n° 6 : détail des ressources propres perçues par l’Insee sur la période allant de 2016 à 2021 (en milliers d’euros)
+- **Titre** : Tableau n° 6 : détail des ressources propres perçues par l’Insee sur la période allant de 2016 à 2021 (en milliers d’euros)
 
 |  |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -833,9 +821,9 @@ Tableau n° 6 : détail des ressources propres perçues par l’Insee sur la pé
 | Total |  | 16 098,0 | 8 892,0 | 11 106,4 | 9 971,1 | 9 046,7 | 7 965,5 | 7 033,5 |
 |  |  |  | Moyenne 2016/2018 retenue |  |  |  |  |  |
 |  | Prévisions COM |  | (hors effets de la loi pour une république numérique) = 9 000 |  | 9 450 | 9 900 | 10 350 | 10 800 |
-<!-- /tableau -->
 
-Sources : Cour des comptes, INSEE
+- **Source** : Cour des comptes, INSEE
+<!-- /tableau -->
 
 [^52]: 52 À l’instar des prévisions établis par le COM, les autorisations de produits et fonds de concours ont été déduites des réalisations.
 
@@ -969,10 +957,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 43
 
-###### Tableau n° 7 : consommation des crédits au titre du Plan France très haut débit
-
 <!-- tableau id=p043-t138 pages=43 -->
-Tableau n° 7 : consommation des crédits au titre du Plan France très haut débit
+- **Titre** : Tableau n° 7 : consommation des crédits au titre du Plan France très haut débit
 
 |  | (en M€) | Consommation au 31/12/2021 (en cumul) › AE | Consommation au 31/12/2021 (en cumul) › CP | Consommation au 31/12/2022 (en cumul) › AE | Consommation au 31/12/2022 (en cumul) › CP | Prévisionnel 2023 (en cumul) › AE | Prévisionnel 2023 (en cumul) › CP | Enveloppe cible (en cumul) › AE | Enveloppe cible (en cumul) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -985,9 +971,9 @@ Tableau n° 7 : consommation des crédits au titre du Plan France très haut dé
 | › P 364 | dont guichet RIP | 240 | 0 | 240,00 | 50,00 | 240,00 | 120,00 | 240,0 | 240,0 |
 |  | PFTHD | 3 465,0 | 1 489,3 | 3 571,14 | 1 956,82 | 3 641,55 | 2 442,66 | 3 651,7 | 3 651,7 |
 | Total | dont guichet RIP | 3 382,7 | 1 437,9 | 3 471,33 | 1 887,90 | 3 533,86 | 2 370,68 | 3 533,9 | 3 533,4 |
-<!-- /tableau -->
 
-Source : RFFIM Un pilotage budgétaire en cours de simplification
+- **Source** : RFFIM Un pilotage budgétaire en cours de simplification
+<!-- /tableau -->
 
 Le plan France très haut débit bénéficie de crédits du programme 364, conformément au cahier des charges de l’appel à projets RIP publié le 8 janvier 2021. Ces dépenses sont éligibles à un remboursement par les crédits européens de l’instrument financier européen de relance, la « Facilité pour la reprise et la résilience » (FRR), dont les financements ne peuvent cependant se cumuler avec les autres financements européens comme les fonds structurels. Dès lors, ne sont imputés sur les crédits du programme 364 que les projets pour lesquels aucun autre cofinancement européen n’est prévu (exclusion du fonds européen de développement régional en particulier).
 
@@ -1172,10 +1158,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SOUTIEN AUX ENTREPRISES ET À
 
 53
 
-###### Tableau n° 8 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation
-
 <!-- tableau id=p053-t152 pages=53 -->
-Tableau n° 8 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation
+- **Titre** : Tableau n° 8 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation
 
 | (en M€) | + | LFI | 2021 › LFI | 2021 › Exéc. | LFI | 2022 › LFI | 2022 › Exéc. | LFI › 2022/ › 2021 | Exécution 2022/ 2021 | Taux d’exécution › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1227,18 +1211,16 @@ Les SCSP sont portées par le programme 134 (85,1 M€ en exécution 2022, dont 
 
 L’opérateur connait également une diminution de son plafond d’emploi (cf. supra).
 
-###### Tableau n° 9 : subvention versée à Business France depuis le programme 134 (en M€)
-
 <!-- tableau id=p055-t446 pages=55 -->
-Tableau n° 9 : subvention versée à Business France depuis le programme 134 (en M€)
+- **Titre** : Tableau n° 9 : subvention versée à Business France depuis le programme 134 (en M€)
 
 | Subvention P. 134 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2022/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 108,8 | 101,4 | 97,8 | 95,1 | 92,8 | 90,1 | 87,6 | 85,2 | -21,8% |
 | Exécution | 105,4 | 96,2 | 92,1 | 93,8 | 92,3 | 89,7 | 87,2 | 84,7 | -19,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes. Pour 2020, montant hors plan de relance
+- **Source** : Cour des comptes. Pour 2020, montant hors plan de relance
+<!-- /tableau -->
 
 La gestion de l’opérateur en 2022 a été à nouveau marqué par la crise sanitaire et les conséquences de la guerre en Ukraine. Il a mis en œuvre le volet export du plan de relance, prolongé dans le cadre du plan de résilience, jusqu’à expiration complète des crédits intégralement versés en 2021 à partir du programme 363 – Compétitivité.
 
@@ -1259,10 +1241,8 @@ Pour la mission, leurs principaux affectataires sont l’INPI, les chambres du c
 
 Les CTI et organismes assimilés rattachés à la mission sont financés essentiellement par des taxes affectées, parfois par dotation budgétaire et, pour l’un d’entre eux par voie de contribution volontaire obligatoire (CVO)113. Les taxes affectées, qui ont été déplafonnées en 2021, pourraient avoir eu un rendement de 196,3 M€ (contre 166,1 M€ en 2021 et 131,7 M€ en 2020). Ce niveau, supérieur à ceux constatés au cours des cinq années précédentes (la moyenne annuelle sur la période 2017-2020 est de 140 M€), traduit à la fois la reprise économique et le déplafonnement du montant des taxes affectées. En 2022, l’Institut français du textile habillement et le Centre technique de la teinturerie et du nettoyage (CTTN)114 continuent toujours à percevoir des dotations budgétaires (6,9 M€ versés en 2022)115.
 
-###### Tableau n° 10 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
-
 <!-- tableau id=p056-t465 pages=56 -->
-Tableau n° 10 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
+- **Titre** : Tableau n° 10 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
 
 | Montant (en M€) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1341,10 +1321,8 @@ La Cour recommande de poursuivre en 2023 l’évaluation des dépenses fiscales 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p062-t170 pages=62 -->
-Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée dans la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour de degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- |
@@ -1369,10 +1347,8 @@ ANNEXES
 
 ##### Annexe n° 2. évolution de la rémunération de la Banque de France au regard des prestations effectuées
 
-###### Tableau n° 11 : coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
-
 <!-- tableau id=p064-t201 pages=64 -->
-Tableau n° 11 : coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
+- **Titre** : Tableau n° 11 : coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
 
 | Prestations (M€) | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1398,10 +1374,8 @@ ANNEXES
 
 65
 
-##### Annexe n° 3. estimation des dépenses fiscales de la Mission Économie en 2022
-
 <!-- tableau id=p065-t160 pages=65 -->
-Annexe n° 3. estimation des dépenses fiscales de la Mission Économie en 2022
+- **Titre** : Annexe n° 3. estimation des dépenses fiscales de la Mission Économie en 2022
 
 | Mesures | 2022 (M€) |  |
 | --- | --- | --- |
@@ -1421,10 +1395,8 @@ Annexe n° 3. estimation des dépenses fiscales de la Mission Économie en 2022
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-##### Annexe n° 4. dépenses fiscales non chiffrées entre 2020 et 2022
-
 <!-- tableau id=p066-t156 pages=66 -->
-Annexe n° 4. dépenses fiscales non chiffrées entre 2020 et 2022
+- **Titre** : Annexe n° 4. dépenses fiscales non chiffrées entre 2020 et 2022
 
 | N° | Intitulé |  |
 | --- | --- | --- |

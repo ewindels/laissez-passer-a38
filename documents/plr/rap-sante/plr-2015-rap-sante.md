@@ -158,7 +158,7 @@ Concernant le programme 183, le nouveau mode de facturation des séjours hospita
 ### OBJECTIF MSA.1 (P204.1) : Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
 <!-- tableau id=p010-t204 pages=10 -->
-Indicateur P204.1.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA (du point de vue du citoyen)
+- **Titre** : Indicateur P204.1.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,7 +169,7 @@ Indicateur P204.1.1 : Proportion de découvertes de séropositivité diagnostiqu
 ### Indicateur P204.1.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74
 
 <!-- tableau id=p010-t368 pages=10 -->
-ans (du point de vue du citoyen)
+- **Titre** : ans (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -178,7 +178,7 @@ ans (du point de vue du citoyen)
 <!-- /tableau -->
 
 <!-- tableau id=p010-t500 pages=10 -->
-Indicateur P204.1.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans (du point de vue du citoyen)
+- **Titre** : Indicateur P204.1.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -344,10 +344,9 @@ Enfin, comme pour la CAC du PLF 2015 et de la LFI 2015, il convient de rappeler 
 <!-- p. 17 -->
 <!-- entete-page: PLR 2015 ANALYSE DES COÛTS Mission Santé 17 -->
 
-### DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
-
-<!-- tableau id=p017-t211 pages=17 unite="(en milliers d’euros)" -->
-DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+<!-- tableau id=p017-t211 pages=17 -->
+- **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -366,10 +365,12 @@ DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 | › 183_03 - Fonds d'indemnisation des victimes de l'amiante | 9 200 |  |  | 9 200 | 0 | 10 000 | -8 |
 | Total de la Mission | 1 251 526 |  | \+81 784 | 1 333 310 | \+6,5 | 1 283 128 | \+3,9 |
 
-* (y.c. FDC et ADP)
+- **Note** : * (y.c. FDC et ADP)
 <!-- /tableau -->
 
-<!-- tableau id=p017-t517 pages=17 unite="(en milliers d’euros)" -->
+<!-- tableau id=p017-t517 pages=17 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des dépenses indirectes vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -81 784 |
@@ -390,7 +391,9 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 
 Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2016 (les programmes hors CAC sont exclus de cette présentation).
 
-<!-- tableau id=p018-t321 pages=18 unite="(en milliers d’euros)" -->
+<!-- tableau id=p018-t321 pages=18 -->
+- **Unité** : (en milliers d’euros)
+
 | Programme | 2015 › Coûts directs (a) | 2015 › Dépenses directes (b) | 2015 › Écart (a) – (b) | 2014 › Coûts directs (c) | 2014 › Dépenses directes (d) | 2014 › Écart (c) – (d) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 204 – Prévention, sécurité sanitaire et offre de soins | 489 302 | 477 617 | \+11 685 | 629 029 | 629 973 | -945 |
@@ -589,10 +592,8 @@ Par ailleurs, la prise en charge des prestations administratives et logistiques 
 <!-- p. 26 -->
 <!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p026-t156 pages=26 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -619,7 +620,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 mission Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
 <!-- tableau id=p027-t308 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -634,7 +635,7 @@ Source des données : Institut national de veille sanitaire. Mode de calcul : la
 ### INDICATEUR 1.2 mission Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
 
 <!-- tableau id=p027-t565 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -660,7 +661,7 @@ Il convient de noter les limites de ces indicateurs qui n’incluent pas, par d�
 ### INDICATEUR 1.3 mission Consommation annuelle d’alcool par habitant de plus de 15 ans
 
 <!-- tableau id=p028-t182 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -678,7 +679,7 @@ Commentaire technique : il s’agit de la consommation moyenne par personne de q
 ### INDICATEUR 1.4 Taux de prévalence du tabagisme quotidien chez les jeunes
 
 <!-- tableau id=p028-t404 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -694,7 +695,7 @@ Source(s) de données : enquêtes ESCAPAD, Observatoire français des drogues et
 ### INDICATEUR 1.5 Nombre annuel de donneurs d'organes décédés et prélevés / nombre annuel de donneurs décédés à l'hôpital et recensés dans Cristal action
 
 <!-- tableau id=p028-t664 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -713,7 +714,7 @@ Commentaire technique : les données relatives au recensement des donneurs poten
 ### INDICATEUR 1.6 Pourcentage des étudiants en médecine s'orientant vers la médecine générale de premier recours
 
 <!-- tableau id=p029-t209 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,7 +764,7 @@ La poursuite du développement des stages financés depuis 2015 sur des crédits
 ### INDICATEUR 2.1 Pourcentage d'unités de distribution d'eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité
 
 <!-- tableau id=p031-t244 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -783,7 +784,7 @@ L’indicateur 2.1 portait sur le pourcentage d’unités de distribution alimen
 ### INDICATEUR 2.2 Nombre de signalement traités en 1h / Nombre total de signaux
 
 <!-- tableau id=p031-t603 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -802,7 +803,7 @@ Source(s) de données : il s’agit de l’ensemble des signalements transmis pa
 ### INDICATEUR 2.3 Délai de traitement des autorisations de mise sur le marché (AMM)
 
 <!-- tableau id=p032-t158 pages=32 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,10 +861,8 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -895,10 +894,8 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- p. 35 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 35 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t256 pages=35 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -932,10 +929,8 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -964,10 +959,8 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- p. 37 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 37 -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t256 pages=37 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -996,10 +989,8 @@ Aujourd’hui, l’ANSM est dans une phase de montée en puissance de sa nouvell
 <!-- p. 38 -->
 <!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p038-t237 pages=38 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2014 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Consommées en 2015 (*) | Crédits de paiement › Consommés en 2014 (*) | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Consommés en 2015 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,10 +1010,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p038-t574 pages=38 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2014 | Autorisations d’engagement › Prévues en LFI pour 2015 | Autorisations d’engagement › Ouvertes en 2015 | Crédits de paiement › Ouverts en 2014 | Crédits de paiement › Prévus en LFI pour 2015 | Crédits de paiement › Ouverts en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1036,10 +1025,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p039-t274 pages=39 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1047,10 +1034,8 @@ DÉCRETS DE TRANSFERT
 | Total |  | 726 284 |  | 726 284 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p039-t393 pages=39 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1060,20 +1045,16 @@ DÉCRETS D'AVANCE
 | Total |  |  |  |  |  | 11 729 974 |  | 38 429 973 |
 <!-- /tableau -->
 
-### DÉCRETS D'ANNULATION
-
 <!-- tableau id=p039-t537 pages=39 -->
-DÉCRETS D'ANNULATION
+- **Titre** : DÉCRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/06/2015 |  |  |  |  |  | 10 129 000 |  | 10 129 000 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p039-t645 pages=39 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1083,10 +1064,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 <!-- p. 40 -->
 <!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p040-t138 pages=40 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,20 +1073,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 9 653 500 | 0 | 9 653 500 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p040-t257 pages=40 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2015 |  | 30 000 |  | 30 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p040-t404 pages=40 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1123,10 +1098,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2015 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2015.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
-
-<!-- tableau id=p041-t352 pages=41-42 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
+<!-- tableau id=p041-t352 pages=41-42 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2014 | Chiffrage initial pour 2015 | Chiffrage actualisé pour 2015 |
 | --- | --- | --- | --- |
@@ -1158,10 +1132,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p043-t224 pages=43 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1192,10 +1164,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p043-t642 pages=43 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1213,10 +1183,8 @@ Les crédits inscrits en PLF ont été impactés à la baisse à hauteur d’1,9
 <!-- p. 44 -->
 <!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p044-t188 pages=44 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1229,10 +1197,9 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 La réserve de précaution a fait l’objet d’un surgel à hauteur de 750 K€ en AE et en CP en avril en prévision de l’annulation sur réserve intervenue en juin à hauteur de 5,129 M€ en AE et en CP.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p044-t398 pages=44-45 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p044-t398 pages=44-45 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1271,10 +1238,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 46 -->
 <!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p046-t161 pages=46 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1285,7 +1250,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p046-t403 pages=46 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1326,10 +1291,8 @@ Les engagements non couverts par des paiements au 31/12/15 s’élèvent, après
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 11 Pilotage de la politique de santé publique
-
 <!-- tableau id=p048-t220 pages=48 -->
-ACTION N° 11 Pilotage de la politique de santé publique
+- **Titre** : ACTION N° 11 Pilotage de la politique de santé publique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1339,10 +1302,8 @@ ACTION N° 11 Pilotage de la politique de santé publique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p048-t371 pages=48 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1406,10 +1367,8 @@ Ces dotations sont destinées à couvrir les charges de service public de ces op
 <!-- p. 50 -->
 <!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p050-t138 pages=50 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1458,10 +1417,8 @@ En 2015, ces crédits ont permis de financer :
 
 Pour 2015, la loi de finances a prévu des subventions à hauteur de 1 237 740 € en AE et en CP dites « Réserves parlementaires » et servant à financer, sur justificatifs et dossier complets, différents projets d’investissements dans les collectivités territoriales ou à accompagner des associations dans la réalisation des projets précis. Pour l’année 2015, ces crédits ont permis le subventionnement de 268 dossiers pour un montant de 1,02 M€ en AE et 0,97 M€ en CP.
 
-### ACTION N° 12 Accès à la santé et éducation à la santé
-
 <!-- tableau id=p051-t313 pages=51 -->
-ACTION N° 12 Accès à la santé et éducation à la santé
+- **Titre** : ACTION N° 12 Accès à la santé et éducation à la santé
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1471,10 +1428,8 @@ ACTION N° 12 Accès à la santé et éducation à la santé
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p051-t464 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1485,10 +1440,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant indiqué en exécution est la subvention nette versée à l’INPES pour un montant de  22,31 M€ en AE et en CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p051-t632 pages=51 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1531,10 +1484,8 @@ Dans le cadre des actions menées par l’UO Saint-Pierre et Miquelon, des créd
 <!-- p. 53 -->
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 53 -->
 
-### ACTION N° 13 Prévention des risques infectieux et des risques liés aux soins
-
 <!-- tableau id=p053-t162 pages=53 -->
-ACTION N° 13 Prévention des risques infectieux et des risques liés aux soins
+- **Titre** : ACTION N° 13 Prévention des risques infectieux et des risques liés aux soins
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1544,10 +1495,8 @@ ACTION N° 13 Prévention des risques infectieux et des risques liés aux soins
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t313 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1575,10 +1524,8 @@ Les crédits dédiés à cette action concernent le fonctionnement du Comité na
 <!-- p. 54 -->
 <!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p054-t150 pages=54 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1612,10 +1559,8 @@ Il est important de signaler les liens étroits qu’il peut y avoir entre certa
 <!-- p. 55 -->
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 55 -->
 
-### ACTION N° 14 Prévention des maladies chroniques et qualité de vie des malades
-
 <!-- tableau id=p055-t162 pages=55 -->
-ACTION N° 14 Prévention des maladies chroniques et qualité de vie des malades
+- **Titre** : ACTION N° 14 Prévention des maladies chroniques et qualité de vie des malades
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1625,10 +1570,8 @@ ACTION N° 14 Prévention des maladies chroniques et qualité de vie des malades
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t313 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1669,10 +1612,8 @@ Le PAP 2015 prévoyait des crédits à hauteur de 0,3 M€ en AE et en CP. Sur c
 
 Ces dépenses correspondent à la subvention pour charge de service public versée à l’Institut national du cancer (INCa). L’écart entre les crédits versés et la programmation s’explique par la diminution des besoins dans un contexte de constitution de fonds de roulement.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p056-t283 pages=56 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1720,10 +1661,8 @@ Cet écart à la programmation s’explique de la manière suivante :
 
 - dans le cadre de la prévention des maladies chroniques, la priorité a été donnée au financement des actions permettant d’accompagner les personnes et leurs proches dans le parcours de soins.
 
-### ACTION N° 15 Prévention des risques liés à l'environnement, au travail et à l'alimentation
-
 <!-- tableau id=p057-t440 pages=57 -->
-ACTION N° 15 Prévention des risques liés à l'environnement, au travail et à l'alimentation
+- **Titre** : ACTION N° 15 Prévention des risques liés à l'environnement, au travail et à l'alimentation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1733,10 +1672,8 @@ ACTION N° 15 Prévention des risques liés à l'environnement, au travail et à
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t591 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1773,10 +1710,8 @@ La consommation des CP supérieurs aux AE (+0,22 M€) résulte du paiement en 2
 
 Ces crédits correspondent à la subvention pour charges de service public octroyée à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses) pour un montant programmé de 13,2 M€. Cette subvention a été augmentée en cours d’année afin de financer des projets spécifiques dont la mise en œuvre est confiée à l’agence, d’un montant global de 1,03 M€ (fonctionnement de l’observatoire de la qualité de l’alimentation, fonctionnement des activités de référence dans le domaine sanitaire des eaux et au titre de l’animation du réseau des laboratoires Biotox-Piratox, soutien de l’agence aux activités européennes – actions conjointes).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t651 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1801,10 +1736,8 @@ La consommation (CP) au titre de cette catégorie de dépenses a été très sup
 
 - l’engagement et le paiement de 0,4 M€ à l’ASIP pour la rénovation du système d’information de la toxicovigilance qui n’avaient pas été prévus lors de la programmation initiale.
 
-### ACTION N° 16 Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires
-
 <!-- tableau id=p059-t417 pages=59 -->
-ACTION N° 16 Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires
+- **Titre** : ACTION N° 16 Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1814,10 +1747,8 @@ ACTION N° 16 Réponse aux alertes et gestion des urgences, des situations excep
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t568 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1852,10 +1783,8 @@ Cette année a été caractérisée par la consommation de crédits de paiement 
 
 L’écart sur la subvention pour charges de service public à l’EPRUS s’explique par le décalage dans le temps des marchés liés aux vaccins pandémiques.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p060-t467 pages=60 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1871,10 +1800,8 @@ Pour 2015, deux subventions de chacune 100 000 € ont été versées à l’OMS
 <!-- p. 61 -->
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 61 -->
 
-### ACTION N° 17 Qualité, sécurité et gestion des produits de santé et du corps humain
-
 <!-- tableau id=p061-t162 pages=61 -->
-ACTION N° 17 Qualité, sécurité et gestion des produits de santé et du corps humain
+- **Titre** : ACTION N° 17 Qualité, sécurité et gestion des produits de santé et du corps humain
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1884,10 +1811,8 @@ ACTION N° 17 Qualité, sécurité et gestion des produits de santé et du corps
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p061-t313 pages=61 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1911,10 +1836,8 @@ Une subvention pour charge de service public de 12 731 000 € a été versée �
 
 Ces montants tiennent compte, d’une part, de la réserve de précaution initiale et d’autre part du décret d’annulation du 9 juin 2015. Par ailleurs, 600 000 euros ont été versés à l’ANSM pour la mise en œuvre du système d'information financier des agences, lié à la mise en place de la gestion budgétaire et comptable publique.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t692 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1948,10 +1871,8 @@ L’action 17 a essentiellement mis en œuvre les subventions suivantes :
 
 - enfin, 20 000 € en AE et en CP ont été alloués pour le soutien aux travaux de l’AFNOR sur les normes relatives aux produits de tatouage et aux pratiques de soins, de bien-être ou d’esthétique.
 
-### ACTION N° 18 Projets régionaux de santé
-
 <!-- tableau id=p062-t474 pages=62 -->
-ACTION N° 18 Projets régionaux de santé
+- **Titre** : ACTION N° 18 Projets régionaux de santé
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1961,10 +1882,8 @@ ACTION N° 18 Projets régionaux de santé
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p062-t625 pages=62 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2002,10 +1921,8 @@ Ainsi, après retraitement des dépenses suivies dans le système d’informatio
 
 - Action 16 (Réponse aux alertes et gestion des urgences) : 0,25 M€.
 
-### ACTION N° 19 Modernisation de l'offre de soins
-
 <!-- tableau id=p063-t561 pages=63 -->
-ACTION N° 19 Modernisation de l'offre de soins
+- **Titre** : ACTION N° 19 Modernisation de l'offre de soins
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2015,10 +1932,8 @@ ACTION N° 19 Modernisation de l'offre de soins
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t712 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2035,10 +1950,8 @@ En 2015, les crédits consacrés aux dépenses de fonctionnement autres que cell
 
 Enfin, une partie de ces crédits a également été consacrée à la passation de conventions ou l’achat de prestations diverses (annonces DILA, prestations INPI -dépôt, vérification de marque, …). La faible consommation en AE par rapport aux crédits ouverts s’explique par des transferts vers des dépenses d’intervention par fongibilité interne au sein de l’action pour couvrir en AE une partie du prêt AFD au bénéfice de l’agence de santé de Wallis et Futuna.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t349 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2087,10 +2000,9 @@ Au titre de la réserve parlementaire, les engagements s’élèvent à 209 000 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p066-t233 pages=66 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p066-t233 pages=66 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2100,10 +2012,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Total | 274 678 | 274 678 | 304 944 | 304 944 | 276 379 | 276 379 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p066-t423 pages=66 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p066-t423 pages=66 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -2113,10 +2024,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p066-t594 pages=66-67 lignes=ETP|ETPT -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2149,10 +2058,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p067-t426 pages=67 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2014 (1) | Prévision 2015 (3) | Réalisation 2015 |
 | --- | --- | --- | --- |
@@ -2162,10 +2069,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p067-t582 pages=67 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -2294,10 +2199,9 @@ En ce qui concerne les systèmes d’information, des négociations ont été me
 
 Enfin, l’agence s’est investie dans les groupes de travail mis en place par le Service des Achats de l’État d’une part, et par les agences sanitaires d’autre part, portant notamment sur la performance des achats et l’archivage électronique.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p070-t323 pages=70 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p070-t323 pages=70 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2315,7 +2219,7 @@ La différence entre la réalisation et le LFI, soit 2 163 K€ s’explique de 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p070-t521 pages=70 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2336,7 +2240,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 71 -->
 
 <!-- tableau id=p071-t130 pages=71 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2434,8 +2338,9 @@ La prévision initiale 2015 faisait ressortir un apport sur fonds de roulement p
 
 Avertissement
 
-<!-- tableau id=p072-t590 pages=72 unite="(en milliers d’euros)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p072-t590 pages=72 -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2450,10 +2355,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 73 -->
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 73 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p073-t138 pages=73 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2505,7 +2408,7 @@ Le groupement d’intérêt public « Addictions Drogues Alcool Info Service » 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p074-t238 pages=74 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2523,7 +2426,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à certification du commissaire aux comptes
 
 <!-- tableau id=p074-t441 pages=74 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2555,8 +2458,9 @@ Le compte financier 2015 fait apparaître un excédent de 109 K€ mais égaleme
 
 Avertissement
 
-<!-- tableau id=p075-t182 pages=75 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p075-t182 pages=75 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2566,10 +2470,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 2 545 | 673 |  | 3 | 3 221 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p075-t321 pages=75 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2638,7 +2540,7 @@ Au cours de l’exercice, elle a fait l’objet d’un ajustement portant ainsi 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p077-t154 pages=77 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2656,7 +2558,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p077-t357 pages=77 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2679,8 +2581,9 @@ S’agissant de l’écart constaté de la consommation supérieure de 2,5 M€ 
 
 Avertissement
 
-<!-- tableau id=p077-t721 pages=77 unite="(en milliers d’euros)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p077-t721 pages=77 -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2693,10 +2596,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 78 -->
 <!-- entete-page: 78 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p078-t150 pages=78 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2737,10 +2638,8 @@ Au sein des recettes de l’ANSèS, les subventions pour charges de service publ
 
 L’exécution 2015 se caractérise par un résultat de fonctionnement positif de 12,7 M€. L’appréciation de ce niveau, en nette hausse par rapport à la prévision, doit être relativisée, car il repose en grande par sur des effets de changement de comptabilisation des recettes dans la perspective de la mise en œuvre du GBCP. Il est par ailleurs corrélé à une baisse équivalente du niveau de trésorerie. Ces changements de comptabilisation impactent également à la hausse le fonds de roulement, qui atteint 28,6 M€ à la fin 2015, soit un niveau cohérent par rapport aux engagements non soldés de l’agence et à ses besoins en matière d’investissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p079-t346 pages=79 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2765,10 +2664,9 @@ La saturation des 1281 ETPT sous plafond en 2015, a permis d’ajuster les effec
 
 La loi de finances pour 2015 a transféré intégralement le financement de l’ATIH et du CNG à l’Assurance Maladie, à l’instar de la Haute autorité de santé.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p080-t228 pages=80 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p080-t228 pages=80 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2780,7 +2678,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p080-t377 pages=80 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2798,7 +2696,7 @@ Compte de résultat (en milliers d’euros)
 (1)
 
 <!-- tableau id=p080-t580 pages=80 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2816,10 +2714,8 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- p. 81 -->
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 81 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p081-t138 pages=81 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2854,7 +2750,7 @@ La loi de finances pour 2015 a transféré intégralement le financement de l’
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p081-t635 pages=81 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2875,7 +2771,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 82 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p082-t144 pages=82 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2890,10 +2786,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 (1)
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p082-t345 pages=82 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2953,10 +2847,9 @@ Un schéma directeur immobilier pluriannuel 2015 – 2019 a été élaboré en 2
 <!-- p. 84 -->
 <!-- entete-page: 84 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p084-t157 pages=84 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p084-t157 pages=84 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2985,7 +2878,7 @@ Concernant les SCSP, les données en LFI sont les données brutes et non les SCS
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p084-t615 pages=84 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3006,7 +2899,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 85 -->
 
 <!-- tableau id=p085-t130 pages=85 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3043,8 +2936,9 @@ Concernant les dépenses de fonctionnement, l’écart s’explique parla non r�
 
 Avertissement
 
-<!-- tableau id=p085-t676 pages=85 unite="(en milliers d’euros)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p085-t676 pages=85 -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3057,10 +2951,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 86 -->
 <!-- entete-page: 86 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p086-t138 pages=86 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3091,10 +2983,9 @@ Par ailleurs, l’établissement s’est particulièrement investi dans la réin
 <!-- p. 87 -->
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 87 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p087-t144 pages=87 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p087-t144 pages=87 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3108,7 +2999,7 @@ L’évolution constatée entre la loi de finances initiale de 2015 et la réali
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p087-t343 pages=87 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3126,7 +3017,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p087-t546 pages=87 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3150,8 +3041,9 @@ Les écarts constatés entre le budget initial et le compte financier sont liés
 
 Avertissement
 
-<!-- tableau id=p088-t182 pages=88 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p088-t182 pages=88 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3171,10 +3063,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 3 827 | 20 050 |  | 998 | 24 875 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p088-t424 pages=88 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3201,10 +3091,9 @@ Conformément à la politique immobilière de l’État et au schéma pluriannue
 
 Concernant les SI, l’outil GIPSI a été mis en production en 2015 sur la partie gestion des DPI. Par ailleurs, l'INCa avec quatre autres opérateurs (ANSM, EPRUS, INPES et INVS) a développé pour le pilotage de la DGS, un système d’information commun (SIFAS) permettant la mise en conformité des présentations comptables et budgétaires avec le décret dit GBCP.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p089-t249 pages=89 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p089-t249 pages=89 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3223,7 +3112,7 @@ Cette diminution de la SCSP est le principal écart à la prévision. Par ailleu
 (en milliers d’euros)
 
 <!-- tableau id=p089-t533 pages=89 -->
-Compte de résultat
+- **Titre** : Compte de résultat
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3244,7 +3133,7 @@ Compte de résultat
 <!-- entete-page: 90 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p090-t130 pages=90 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3269,8 +3158,9 @@ L’écart d’1,9 M€ concernant les dépenses de fonctionnement entre la prog
 
 Avertissement
 
-<!-- tableau id=p090-t477 pages=90 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p090-t477 pages=90 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3301,10 +3191,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 91 -->
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 91 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p091-t164 pages=91 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3344,7 +3232,7 @@ Selon la LFI 2015, la subvention pour charge de service public était égale à 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p092-t154 pages=92 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3362,7 +3250,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p092-t357 pages=92 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3383,8 +3271,9 @@ Les dépenses à la clôture de l’exercice 2015 sont inférieures aux prévisi
 
 Avertissement
 
-<!-- tableau id=p092-t666 pages=92 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p092-t666 pages=92 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3397,10 +3286,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 93 -->
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 93 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p093-t138 pages=93 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3466,10 +3353,9 @@ S’agissant de l’activité des fonctions support en 2015, les faits marquants
 <!-- p. 95 -->
 <!-- entete-page: PLR 2015 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 95 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p095-t157 pages=95 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p095-t157 pages=95 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3499,7 +3385,7 @@ La réalisation 2015 relative à la SCSP est inférieure de 2 183 K€ aux créd
 (en milliers d’euros)
 
 <!-- tableau id=p095-t573 pages=95 -->
-Compte de résultat
+- **Titre** : Compte de résultat
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3520,7 +3406,7 @@ Compte de résultat
 <!-- entete-page: 96 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p096-t130 pages=96 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3605,8 +3491,9 @@ L’exercice enregistre un faible apport (92 K€) au fonds de roulement. Le fon
 
 Avertissement
 
-<!-- tableau id=p098-t182 pages=98 unite="(en milliers d’euros)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p098-t182 pages=98 -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3616,10 +3503,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés | 32 373 | 3 636 | 17 396 | 2 989 | 56 394 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p098-t327 pages=98 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3691,7 +3576,7 @@ Les deux actions qui composent le programme « Protection maladie » visent à a
 ### INDICATEUR 1.1 Délai moyen d'attribution de l'AME
 
 <!-- tableau id=p102-t320 pages=102 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3705,7 +3590,7 @@ Source des données : Caisse nationale de l’assurance maladie des travailleurs
 ### INDICATEUR 1.2 Contrôle des ressources déclarées des bénéficiaires de l'AME
 
 <!-- tableau id=p102-t578 pages=102 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3745,7 +3630,7 @@ Cela démontre que la procédure de contrôle mise en place depuis 2008 est bien
 ### INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p103-t618 pages=103 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3762,7 +3647,7 @@ Source des données : Fonds d’indemnisation des victimes de l’amiante (FIVA)
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p104-t158 pages=104 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3803,10 +3688,8 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p105-t255 pages=105 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -3821,10 +3704,8 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 | Total des AE consommées |  | 407 589 | 773 501 838 | 773 909 427 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p105-t459 pages=105 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -3844,10 +3725,8 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p106-t255 pages=106 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -3858,10 +3737,8 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 | Total des AE consommées |  | 299 851 | 759 603 088 |  | 759 902 939 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p106-t421 pages=106 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -3875,10 +3752,8 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 <!-- p. 107 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 107 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p107-t237 pages=107 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2014 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Consommées en 2015 (*) | Crédits de paiement › Consommés en 2014 (*) | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Consommés en 2015 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3902,20 +3777,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p108-t300 pages=108 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2015 |  | 87 577 505 |  | 87 577 505 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p108-t408 pages=108 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3931,10 +3802,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2015 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2015.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p109-t340 pages=109 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p109-t340 pages=109 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2014 | Chiffrage initial pour 2015 | Chiffrage actualisé pour 2015 |
 | --- | --- | --- | --- |
@@ -3954,10 +3824,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p110-t224 pages=110 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3974,10 +3842,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p110-t456 pages=110 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3995,10 +3861,8 @@ Dans le cadre de la loi n°2015-1786 du 29 décembre 2015 de finances rectificat
 <!-- p. 111 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 111 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p111-t150 pages=111 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4014,10 +3878,8 @@ Le montant des crédits mis en réserve en début d’exercice à hauteur de 54,
 <!-- p. 112 -->
 <!-- entete-page: 112 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p112-t161 pages=112 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -4028,7 +3890,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p112-t403 pages=112 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4054,10 +3916,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 02 Aide médicale de l'Etat
-
 <!-- tableau id=p113-t220 pages=113 -->
-ACTION N° 02 Aide médicale de l'Etat
+- **Titre** : ACTION N° 02 Aide médicale de l'Etat
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4067,10 +3927,8 @@ ACTION N° 02 Aide médicale de l'Etat
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t371 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4079,10 +3937,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits de l’action « Aide médicale de l’État » (AME) recouvrent exclusivement des dépenses de « transferts indirects aux ménages » (titre 6). Les 407 589 € en AE et en CP ayant été consommés en titre 3 correspondent en réalité à des dépenses d’intervention d’AME du titre 6, qui ont fait l’objet d’une imputation budgétaire et comptable erronée.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p113-t552 pages=113 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4098,7 +3954,7 @@ Après correction des erreurs d’imputation sur les dépenses de fonctionnement
 <!-- entete-page: 114 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p114-t140 pages=114 -->
-Au total les crédits consommés sur l’action AME se répartissent par dispositif de la façon suivante :
+- **Titre** : Au total les crédits consommés sur l’action AME se répartissent par dispositif de la façon suivante :
 
 | En € | LFI | LFR | Consommation |
 | --- | --- | --- | --- |
@@ -4149,10 +4005,8 @@ Les crédits consommés correspondent au remboursement direct et ponctuel de pri
 
 La sous-consommation des crédits de ce poste a permis de redéployer 0,9 M€ au bénéfice de l’AME de droit commun (cf. supra).
 
-### ACTION N° 03 Fonds d'indemnisation des victimes de l'amiante
-
 <!-- tableau id=p115-t559 pages=115 -->
-ACTION N° 03 Fonds d'indemnisation des victimes de l'amiante
+- **Titre** : ACTION N° 03 Fonds d'indemnisation des victimes de l'amiante
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4162,10 +4016,8 @@ ACTION N° 03 Fonds d'indemnisation des victimes de l'amiante
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p115-t710 pages=115 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4177,10 +4029,8 @@ La dotation de l’État au FIVA s’élevait à 10 M€ en LFI. La réserve de 
 <!-- p. 116 -->
 <!-- entete-page: 116 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### Comptes du fonds
-
 <!-- tableau id=p116-t152 pages=116 -->
-Comptes du fonds
+- **Titre** : Comptes du fonds
 
 | En millions d’euros | 2012 | 2013 | 2014 | 2015 (PAP) | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4222,7 +4072,7 @@ Le résultat au titre de l’exercice 2015 s’élève ainsi à –16 M€ et le
 En 2015, le nombre de demandes d’indemnisation s’est élevé à 20 329 (contre 19 110 en 2014) dont 4 378 demandes formulées par de nouvelles victimes :
 
 <!-- tableau id=p117-t200 pages=117 -->
-Nouvelles demandes d’indemnisation reçues par le FIVA :
+- **Titre** : Nouvelles demandes d’indemnisation reçues par le FIVA :
 
 |  | Nouvelles demandes d’indemnisation de victimes | Demandes de victimes supplémentaires | Demandes des ayants droits | Total des demandes |
 | --- | --- | --- | --- | --- |

@@ -177,10 +177,8 @@ Lecture : En 2024, les 20 % de personnes les plus aisées perçoivent une part 
 
 # 3. Indicateurs de pauvreté au seuil de 60 % du niveau de vie médian
 
-# de 2017 à 2024
-
 <!-- tableau id=p002-t642 pages=2 -->
-de 2017 à 2024
+- **Titre** : de 2017 à 2024
 
 | Indicateur | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -216,10 +214,8 @@ C’est ce qui explique qu’en 2024 le taux de pauvreté reste stable à 15,4 
 
 # 4. Niveau de vie et taux de pauvreté selon le statut d'activité, en 2023
 
-# et 2024
-
 <!-- tableau id=p003-t277 pages=3 -->
-et 2024
+- **Titre** : et 2024
 
 | Caractéristiques | 2023 › Répartition de la population (en %) | 2023 › Niveau de vie médian (en euros constants de 2024) | 2023 › Personnes pauvres (en milliers) | 2023 › Taux de pauvreté (en %) | 2024 › Répartition de la population (en %) | 2024 › Niveau de vie médian (en euros constants de 2024) | 2024 › Personnes pauvres (en milliers) | 2024 › Taux de pauvreté (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -37,7 +37,6 @@ errata: []
 # GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -276,7 +275,7 @@ Un programme pluriannuel de cessions de biens de l’État pour les années 2010
 <!-- /tableau -->
 
 <!-- tableau id=p013-t346 pages=13 -->
-Les 16 cessions les plus significatives de l’année 2011 (dont le prix de vente était supérieur à 5 M€) sont les suivantes :
+- **Titre** : Les 16 cessions les plus significatives de l’année 2011 (dont le prix de vente était supérieur à 5 M€) sont les suivantes :
 
 | BOP | Date de signature de l'acte | Prix de vente mentionné dans l'acte | Encaissement comptabilisé en 2011 | Adresse | Commune |
 | --- | --- | --- | --- | --- | --- |
@@ -428,10 +427,8 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -444,10 +441,8 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 | Total des AE consommées |  |  | 56 483 098 |  |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t439 pages=21 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -465,10 +460,8 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -478,10 +471,8 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 | Total des AE consommées |  |  | 44 852 822 | 44 852 822 |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t395 pages=22 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -494,10 +485,8 @@ En cours d’exécution 2011, la prévision de recettes supérieures à l’esti
 <!-- p. 23 -->
 <!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 23 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t236 pages=23 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2010 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Consommées en 2011 (*) | Crédits de paiement › Consommés en 2010 (*) | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Consommés en 2011 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -515,30 +504,24 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p024-t274 pages=24 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2011 |  | 15 447 360 |  | 15 447 360 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p024-t382 pages=24 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/12/2011 |  | 8 239 479 |  | 8 239 479 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p024-t491 pages=24 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -550,10 +533,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -591,10 +572,8 @@ ACTION n° 01 : Contribution au désendettement de l’État
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t221 pages=27 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -742,10 +721,8 @@ Comme détaillé dans la justification par action, le montant total des crédits
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Contribution au désendettement de l’État
-
 <!-- tableau id=p030-t204 pages=30 -->
-ACTION n° 01 : Contribution au désendettement de l’État
+- **Titre** : ACTION n° 01 : Contribution au désendettement de l’État
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -755,10 +732,8 @@ ACTION n° 01 : Contribution au désendettement de l’État
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p030-t353 pages=30 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -858,10 +833,8 @@ La part mutualisée des produits de cessions constituée, sauf exception, de 20 
 
 En 2011, la part des projets immobiliers « déconcentrés » a poursuivi l’augmentation constatée en 2010 avec la mise en œuvre du volet immobilier de la RéATE. Les crédits correspondants (produits de cessions d’immeubles anciennement occupés par les administrations entrant dans le champ de la RéATE) ont été mutualisés pour en assurer le financement. Le préfet, en tant que représentant de l’État propriétaire, organise et décide de la meilleure répartition des actions immobilières à mener sur son territoire. Les préfets de région, responsables de Budget opérationnel de programme (BOP), reçoivent à ce titre les crédits et les répartissent entre leurs Unités opérationnelles (UO) - les préfectures de départements - sur lesquelles sont exécutées les dépenses immobilières.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p034-t665 pages=34 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -878,10 +851,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -894,10 +865,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total des AE consommées |  |  | 61 160 006 | 208 473 798 | 28 149 302 | 14 815 260 | 312 598 366 |  |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t439 pages=35 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,10 +884,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,10 +897,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Consommations sur le titre 1 : -829
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t412 pages=36 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -946,10 +911,8 @@ Consommations sur le titre 1 : -829
 <!-- p. 37 -->
 <!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 723 Contribution aux dépenses immobilières 37 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p037-t236 pages=37 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2010 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Consommées en 2011 (*) | Crédits de paiement › Consommés en 2010 (*) | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Consommés en 2011 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -975,10 +938,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p037-t662 pages=37 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2010 | Autorisations d’engagement › Prévues en LFI pour 2011 | Crédits de paiement › Ouvertes en 2011 | Crédits de paiement › Ouverts en 2010 | Crédits de paiement › Prévus en LFI pour 2011 | Crédits de paiement › Ouverts en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -992,10 +953,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p038-t274 pages=38 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,10 +963,8 @@ ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 450 379 958 |  | 607 541 211 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p038-t403 pages=38 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,10 +988,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Total | 0 | 4 561 268 | 0 | 4 561 268 |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p038-t711 pages=38 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1044,10 +999,8 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- p. 39 -->
 <!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 723 Contribution aux dépenses immobilières 39 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p039-t189 pages=39 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,10 +1012,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p040-t236 pages=40 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1103,7 +1054,7 @@ ACTION n° 01 : Dépenses immobilières
 ### INDICATEUR 1.1 : Pourcentage du nombre d’immeubles vendus par rapport au nombre d’immeubles recensés sur le programme national des cessions de l’année
 
 <!-- tableau id=p042-t268 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2012 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1146,7 +1097,7 @@ Cet indicateur sera remplacé à compter de 2012 par un nouvel indicateur relati
 ### INDICATEUR 2.1 : Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros
 
 <!-- tableau id=p043-t215 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2012 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1192,10 +1143,8 @@ S’agissant enfin de la vente de biens à l’étranger, une autre cause d’é
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1213,10 +1162,8 @@ S’agissant enfin de la vente de biens à l’étranger, une autre cause d’é
 <!-- p. 45 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 45 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p045-t170 pages=45 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1227,7 +1174,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p045-t409 pages=45 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1260,10 +1207,8 @@ Les CP consommés en 2011 sur les engagements 2011 sont estimés à 30 % de la c
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Dépenses immobilières
-
 <!-- tableau id=p047-t207 pages=47 -->
-ACTION n° 01 : Dépenses immobilières
+- **Titre** : ACTION n° 01 : Dépenses immobilières
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -1273,10 +1218,8 @@ ACTION n° 01 : Dépenses immobilières
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p047-t353 pages=47 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1284,10 +1227,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | 6 585 798 |  | 7 712 623 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p047-t462 pages=47 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1295,10 +1236,8 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations incorporelles de l’État |  | -203 463 |  | 15 634 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p047-t571 pages=47 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1308,10 +1247,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités |  | 21 506 514 |  | 15 511 739 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p047-t703 pages=47 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1327,7 +1264,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 ### 1. Répartition de la dépense par ministère
 
 <!-- tableau id=p048-t211 pages=48 -->
-La répartition par ministère ou BOP des dépenses du programme s’établit comme suit :
+- **Titre** : La répartition par ministère ou BOP des dépenses du programme s’établit comme suit :
 
 | BOP ou ministères | Dépenses en AE au 31/12/2011 (en €) | Dépenses en CP au 31/12/2011 (en €) |
 | --- | --- | --- |
@@ -1377,7 +1314,7 @@ En 2011, les ministères à l’origine des plus grandes opérations ont été l
 ### 3. Répartition de la dépense par nature
 
 <!-- tableau id=p049-t257 pages=49 -->
-La ventilation par nature de dépenses s’établit comme suit.
+- **Titre** : La ventilation par nature de dépenses s’établit comme suit.
 
 |  | Titre 3 (fonctionnement) | Titre 5 (investissement) | Titre 6 (charges d’intervention) | Titre 7 (opérations financières) | Total |
 | --- | --- | --- | --- | --- | --- |

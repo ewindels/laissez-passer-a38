@@ -29,7 +29,6 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 2 -->
 
 # Notice explicative
 
@@ -47,7 +46,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 
 <!-- p. 3 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 3 -->
 
 # Table des matières
 
@@ -87,7 +85,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 5 -->
 
 ## I. ORGANISATION D’ACTION LOGEMENT
 
@@ -131,7 +128,6 @@ Constituée depuis le 7 janvier 2002 par les partenaires sociaux en application 
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 6 -->
 
 #### d. Contrôle du groupe Action Logement par l’Agence nationale de contrôle du logement social (ANCOLS)
 
@@ -167,7 +163,6 @@ Enfin, la gouvernance a été uniformisée : les CIL ont aligné la composition 
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 7 -->
 
 Réduction des coûts de fonctionnement du réseau
 
@@ -211,7 +206,6 @@ L’ordonnance n° 2016-1408 du 20 octobre 2016 relative à la réorganisation d
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 8 -->
 
 - d’un « pôle immobilier » dit « Action Logement Immobilier » (ALI), qui détient l’ensemble des participations dans des sociétés immobilières (notamment ESH). Cette entité est chargée de veiller à la mise en œuvre par ses filiales immobilières de la politique immobilière définie par ALG, tout en respectant l’ancrage local et l’autonomie de gestion de celles-ci ;
 
@@ -261,7 +255,6 @@ L’article 102 de la loi ELAN, qui a ratifié les deux ordonnances Action Logem
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 9 -->
 
 ## II. RESSOURCES ET EMPLOIS D’ACTION LOGEMENT
 
@@ -289,14 +282,11 @@ La réduction significative et durable des frais de fonctionnement du réseau é
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 10 -->
 
 La convention du 16 janvier 2018 précise les enveloppes minimales et maximales pour chaque catégorie d’emploi :
 
-#### a. Aides aux personnes morales
-
 <!-- tableau id=p010-t118 pages=10 -->
-a. Aides aux personnes morales
+- **Titre** : a. Aides aux personnes morales
 
 | Emploi | Dénomination | Enveloppes minimales › 2018 | Enveloppes minimales › 2019 | Enveloppes minimales › 2020 | Enveloppes minimales › 2021 | Enveloppes minimales › 2022 | Enveloppes maximales › 2018 | Enveloppes maximales › 2019 | Enveloppes maximales › 2020 | Enveloppes maximales › 2021 | Enveloppes maximales › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,13 +303,11 @@ a. Aides aux personnes morales
 | › Fracture territoriales | Prêts Subventions* | 126 | 150 | 250 | 486 | 488 |  |  |  |  |  |
 | › Contreparties des programmes RU (dont AFL) | Prêts Subventions |  |  |  |  |  |  | 50 | 40 | 109 | 75 |
 
-* Nota : pour la fracture territoriale et la vente HLM, la répartition entre années est une évaluation indicative à date
+- **Note** : * Nota : pour la fracture territoriale et la vente HLM, la répartition entre années est une évaluation indicative à date
 <!-- /tableau -->
 
-#### b. Aides aux personnes physiques
-
 <!-- tableau id=p010-t405 pages=10 -->
-b. Aides aux personnes physiques
+- **Titre** : b. Aides aux personnes physiques
 
 | Emploi | Dénomination | Enveloppes minimales › 2018 | Enveloppes minimales › 2019 | Enveloppes minimales › 2020 | Enveloppes minimales › 2021 | Enveloppes minimales › 2022 | Enveloppes maximales › 2018 | Enveloppes maximales › 2019 | Enveloppes maximales › 2020 | Enveloppes maximales › 2021 | Enveloppes maximales › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -328,20 +316,18 @@ b. Aides aux personnes physiques
 | Rénovation énergétique du parc privé | Subventions* | 30 | 70 | 100 | 150 | 150 |  |  |  |  |  |
 | Autres emplois personnes physiques |  |  |  |  |  |  | 243 | 223 | 213 | 208 | 203 |
 
-* une utilisation sous forme de prêts serait le cas échéant comptabilisée en équivalent-subvention
+- **Note** : * une utilisation sous forme de prêts serait le cas échéant comptabilisée en équivalent-subvention
 <!-- /tableau -->
 
-#### c. Politiques publiques nationales
-
 <!-- tableau id=p010-t544 pages=10 -->
-c. Politiques publiques nationales
+- **Titre** : c. Politiques publiques nationales
 
 | Emploi | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Programme de rénovation urbaine (prêts et subventions) * | 692 | 692 | 692 | 692 | 692 |
 | ANIL/ADIL | 9 | 9 | 9 | 9 | 9 |
 
-* Nota : La facilité de trésorerie pour l’ANRU de 180 M€ non versée en 2017 sera décaissable à tout moment.
+- **Note** : * Nota : La facilité de trésorerie pour l’ANRU de 180 M€ non versée en 2017 sera décaissable à tout moment.
 <!-- /tableau -->
 
 ### 2. Le plan d’investissement volontaire 2019-2022 du 25 avril 2019
@@ -356,7 +342,6 @@ Afin de renforcer l’effort en faveur de l’accès au logement, à l’emploi 
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 11 -->
 
 - création d’une foncière pour transformer des bâtiments de bureaux et locaux vacants en logements sociaux et intermédiaires, en zone tendue (1,2 Md€) ;
 
@@ -368,10 +353,8 @@ Afin de renforcer l’effort en faveur de l’accès au logement, à l’emploi 
 
 Une contribution exceptionnelle au Fonds national des aides à la pierre (FNAP), à hauteur de 300 M€ annuels (soit 900 M€ au total), vise également à conforter l’équilibre d’exploitation des organismes de logement social sur les exercices 2020, 2021 et 2022. Elle est versée dans son intégralité avant le 30 juin de chaque année.
 
-##### Tableau emploi-ressources du PIV
-
 <!-- tableau id=p011-t258 pages=11 -->
-Tableau emploi-ressources du PIV
+- **Titre** : Tableau emploi-ressources du PIV
 
 | AXES PLAN D'INVESTISSEMENT Après contribution impact RLS | + | Dispositif › Nombre estimé Lgts/familles | Dispositif › Nombre estimé Lgts/familles | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › subventions | Investissement Montant (M€) › subventions | Investissement Montant (M€) › TOTAL en M€ | Investissement Montant (M€) › TOTAL en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -408,7 +391,6 @@ Tableau emploi-ressources du PIV
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 12 -->
 
 Le financement du Plan d’investissement volontaire (PIV) est réalisé sur la période 2019-2022 par Action Logement Services, à partir de trois instruments :
 
@@ -422,10 +404,8 @@ Enfin, la distribution de nouvelles aides dans le cadre du PIV induisant des co�
 
 Ce financement a nécessité une actualisation du tableau emploi – ressources de la convention quinquennale 2018-2022 :
 
-##### Tableau emplois – ressources nouvelle (NCQ révisée)
-
 <!-- tableau id=p012-t264 pages=12-13 -->
-Tableau emplois – ressources nouvelle (NCQ révisée)
+- **Titre** : Tableau emplois – ressources nouvelle (NCQ révisée)
 
 | PEEC, PEEC Garantie et Fonctionnement (en M€ constants) Avenant PIV avec Impact compensation RLS 350 M€ en EQS | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -496,7 +476,6 @@ Tableau emplois – ressources nouvelle (NCQ révisée)
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 13 -->
 
 ### 3. Exécution 2018 et 2019 de la convention quinquennale 2018-2022
 
@@ -516,9 +495,9 @@ Pour l’année 2019, les ressources s’élèvent à 2 871 M€, en augmentatio
 | › Retours prêts PP |  | 693 |  | 638 |  |  | -55 | -7,9 % |
 | Emprunts CDC |  | -145 |  | -73 |  |  | \+73 | -50,0 % |
 |  | Total Ressources PEEC |  | 2820 |  | 287 | 1 | \+51 | 1,8 % |
-<!-- /tableau -->
 
-Source : Action Logement, rapport d’exécution de la convention quinquennale
+- **Source** : Action Logement, rapport d’exécution de la convention quinquennale
+<!-- /tableau -->
 
 S’agissant des emplois, le total des emplois s’élève à 2,11 Md€ en 2019 :
 
@@ -542,13 +521,12 @@ S’agissant des emplois, le total des emplois s’élève à 2,11 Md€ en 2019
 | Vente HLM |  | 333,0 | 333,0 | 0,0 | 0 % | -100% |
 | PHBB (bonification) |  | 0,0 | 0,0 | 0,0 | 0 % | 0 % |
 |  | Total | 1267,2 | 1323,0 | 1011,7 | 76,5 % | -20 % |
-<!-- /tableau -->
 
-Source : Action Logement (bilan 2019) et données déclarées à l’ANCOLS
+- **Source** : Action Logement (bilan 2019) et données déclarées à l’ANCOLS
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 14 -->
 
 * Les valeurs du tableau sont en décaissement sauf la ligne « fracture territoriale » qui est en engagement pour 2019. D’après les données de l’ANCOLS, les décaissements comptabilisés sur la ligne « fracture territoriale » en 2019 ont été de 4,3 M€.
 
@@ -613,7 +591,6 @@ Afin de financer le plan d’investissement volontaire, le groupe Action Logemen
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 15 -->
 
 À la fin de l’exercice 2019, seule la prime mobilité (axe 2 du PIV) versée à des ménages déménageant afin de se rapprocher de leur lieu de travail était entrée en production : fin décembre, 8 317 primes avaient été versées pour un montant de 8,3 M€.
 
@@ -639,7 +616,7 @@ Action Logement Services a été créé au 1er janvier 2017. Il comporte 5 fonds
 | Fonds de fonctionnement |  | 0 | 0 | \+1 |
 | Résultat net consolidé d’ALI (part du groupe) |  | 762 | 650 | 730 |
 
-* S’agissant de l’exercice 2016, il s’agit le résultat net combiné des collecteurs et de l’UESL.
+- **Note** : * S’agissant de l’exercice 2016, il s’agit le résultat net combiné des collecteurs et de l’UESL.
 <!-- /tableau -->
 
 #### b. Niveau de trésorerie et liquidité du réseau
@@ -647,7 +624,7 @@ Action Logement Services a été créé au 1er janvier 2017. Il comporte 5 fonds
 L’équilibre global des ressources et des emplois de la PEEC a un impact sur la trésorerie globale cumulée du groupe Action Logement. Le cadre d’emplois est conçu avec le souci d’assurer à Action Logement un niveau de trésorerie adapté à ses besoins et, pour ce qui concerne Action Logement Services, conforme aux exigences prudentielles (coefficient de liquidité), et de maintenir la capacité d’intervention de la PEEC à long terme. L’article 4 de la convention quinquennale 2018-2022 du 16 janvier 2018 affirme ainsi le principe de « soutenabilité » du modèle économique de la PEEC.
 
 <!-- tableau id=p015-t584 pages=15 -->
-Depuis la réforme d’Action Logement et la création d’Action Logement Services, la trésorerie consolidée de cette société est en augmentation constante, de même que celle du groupe dans son ensemble :
+- **Titre** : Depuis la réforme d’Action Logement et la création d’Action Logement Services, la trésorerie consolidée de cette société est en augmentation constante, de même que celle du groupe dans son ensemble :
 
 | Trésorerie nette consolidée au 31/12 (Md€) | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -670,7 +647,6 @@ Fin 2019, la trésorerie consolidée de l’ensemble des fonds s’élevait à 6
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 16 -->
 
 ## III. CONTRIBUTION DE LA PEEC AU FINANCEMENT DES POLITIQUES NATIONALES
 
@@ -693,7 +669,7 @@ L’agence est sous la tutelle du ministre chargé de la ville.
 Depuis 2009, en application de la loi du 25 mars 2009 de mobilisation pour le logement et de lutte contre l’exclusion, l’origine des moyens d’intervention de l’ANRU est largement modifiée par rapport aux exercices antérieurs. L’essentiel de ses ressources est désormais constitué d’une partie de la PEEC.
 
 <!-- tableau id=p016-t647 pages=16 -->
-A partir de 2009, le montant des contributions financières d’Action Logement à l’ANRU s’est accru sensiblement par rapport à la période pré-réforme :
+- **Titre** : A partir de 2009, le montant des contributions financières d’Action Logement à l’ANRU s’est accru sensiblement par rapport à la période pré-réforme :
 
 | Année | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -706,7 +682,6 @@ La loi du 21 février 2014 de programmation pour la ville et la rénovation urba
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 17 -->
 
 Conformément aux engagements présidentiels, l’enveloppe du nouveau programme de renouvellement urbain (NPNRU) a depuis été doublée pour atteindre 10 Md€, afin d’améliorer les conditions de vie des habitants des quartiers qui présentent les dysfonctionnements urbains les plus importants. Ce doublement de l’enveloppe de renouvellement urbain s’accompagne du retour de l’État au financement de l’Agence nationale pour la rénovation urbaine (ANRU), avec une contribution d’un milliard d’euros sur la durée du programme, aux côtés d’Action Logement et des bailleurs sociaux.
 
@@ -734,7 +709,6 @@ L’ensemble de ces mesures ont permis de concilier l’objectif d’achèvement
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 18 -->
 
 L’AFL établit annuellement une liste de  logements cessibles validée par le ministre en charge du logement. Les premières ventes à l’occupant ont eu lieu courant 2017 et 2018 pour un total de 100 logements (50 logements vendus en 2017 et 2018). Le volume prévisionnel du programme de vente a été augmenté pour tenir compte des modifications de la loi de finance pour 2018 (hausse du taux de TVA) qui a impacté l’équilibre financier des programmes de l’association. Ainsi en 2018 et 2019, le nombre de logements mis en vente a été augmenté : 2 000 logements (pour un objectif de vente de 500 logements sur les 5 années à venir) afin de dégager 15 M€ supplémentaires. En 2019, l’association a cédé 81 logements et prévoit la cession de 100 logements en 2020, objectif qui sera difficilement atteint eu égard à la crise sanitaire.
 

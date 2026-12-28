@@ -121,7 +121,6 @@ La tension sur les dépenses de personnel et de fonctionnement conduit à arbitr
 
 <!-- p. 7 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 7 -->
-<!-- pied-page: 7 -->
 
 Certains chantiers structurants, comme la refonte des systèmes d’information RH, ont été décalés, même si des modernisations ciblées (visioconférence, connectivité, archivage numérique) ont été poursuivies. Les retards observés dans ces chantiers informatiques et immobiliers témoignent de cette tension entre impératif de court terme et transformation de long terme.
 
@@ -176,10 +175,8 @@ La mission Action extérieure de l’État (AEE) représente 0,6 % du budget de 
 
 Le budget de la mission connaît une baisse à périmètre courant de -1,6 % en AE et - 1,4% en CP (+8,96 % en 2024). Cette évolution intègre une hausse notable du programme 105 en CP (+ 17,06%), liée à un changement de périmètre, du fait du regroupement en son sein des dépenses de personnel des autres programmes de la mission ainsi que des crédits de personnel du programme 209 inclus dans la mission Aide publique au développement. Du fait de cette modification de périmètre, la baisse des crédits apparaît très significative pour le programme 151 (- 64,45%) et notable pour le programme 185 (- 19,14%).
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2025 à périmètre courant, en AE et CP en M€
-
 <!-- tableau id=p011-t626 pages=11 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2025 à périmètre courant, en AE et CP en M€
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2025 à périmètre courant, en AE et CP en M€
 
 | En M€ | AE | Évolution LFI 2025/LFI 2024 | CP | Évolution LFI 2025/LFI 2024 |
 | --- | --- | --- | --- | --- |
@@ -187,9 +184,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2025 à périmètre courant, en AE 
 | Programme 151 | 154,91 | -64,57 % | 155,31 | -64,45 % |
 | Programme 185 | 651,74 | -19,14 % | 651,74 | -19,14 % |
 | Mission AEE 2025 | 3 452,02 | -1,62 % | 3 456,99 | -1,42 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CDBE au 16/02/2026
+- **Source** : Cour des comptes, d’après données CDBE au 16/02/2026
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -234,7 +231,6 @@ Source : Cour des comptes, d’après données LFEXE au 9/2/2026
 Pour l’ensemble des dépenses de la mission, les dépenses de personnel (titre 2) sont majoritaires, suivies par les dépenses d’interventions (titre 6) où figurent notamment les contributions aux organisations internationales.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 INTRODUCTION
 
@@ -274,10 +270,8 @@ La LFI 2025 marque un point d’arrêt de cette évolution : les crédits de la 
 
 Cette évolution globale masque des tendances contrastées entre programmes et par nature de dépenses.
 
-###### Tableau n° 2 : comparaison LFI 2024 et 2025– Détail T2/HT2 en CP en M€
-
 <!-- tableau id=p015-t553 pages=15 -->
-Tableau n° 2 :  comparaison LFI 2024 et 2025– Détail T2/HT2 en CP en M€
+- **Titre** : Tableau n° 2 :  comparaison LFI 2024 et 2025– Détail T2/HT2 en CP en M€
 
 | M€ |  | LFI 2024 | LFI 2025 |
 | --- | --- | --- | --- |
@@ -287,9 +281,9 @@ Tableau n° 2 :  comparaison LFI 2024 et 2025– Détail T2/HT2 en CP en M€
 | Hors T2 | P 151 | 165,2 | 155,3 |
 |  | P 185 | 721,2 | 651,7 |
 | Total Mission |  | 3 676,1 | 3 457,0 |
-<!-- /tableau -->
 
-Source : données MEAE – En T2, tous programmes y c P 209
+- **Source** : données MEAE – En T2, tous programmes y c P 209
+<!-- /tableau -->
 
 En 2025, le programme 105, regroupant les moyens de l’action diplomatique française et une grande partie des contributions internationales, représente 2 649,9 M€ en CP. Il augmente nominalement du fait du rattachement de la masse salariale de l’ensemble des personnels du ministère. En revanche, les crédits hors charges de personnel (HT2) diminuent de 1 474,5 M€ en 2024 à 1 310,5 M€ en CP (soit - 11,1 %). Dans cette enveloppe, les crédits destinés aux contributions internationales et aux opérations de maintien de la paix ont atteint 819,6 M€, en diminution marquée de 124,3 M€ (- 13,2 %) par rapport à la LFI 2024.
 
@@ -300,10 +294,8 @@ Les ajustements à la baisse des crédits hors personnel touchent également les
 
 L’analyse par nature de dépenses montre que les crédits de personnel (T2), dans leur globalité, ont, quant à eux, été renforcés.
 
-###### Tableau n° 3 : construction de la LFI 2025 – Détail des mesures nouvelles en M€
-
 <!-- tableau id=p016-t284 pages=16 -->
-Tableau n° 3 :  construction de la LFI 2025 – Détail des mesures nouvelles en M€
+- **Titre** : Tableau n° 3 :  construction de la LFI 2025 – Détail des mesures nouvelles en M€
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -316,9 +308,9 @@ Tableau n° 3 :  construction de la LFI 2025 – Détail des mesures nouvelles e
 | Économies structurelles2 |  | -149,9 | -19,8 | -69,4 | -239,2 |
 | Économies non reconductibles |  | -30,0 | 0,0 | 0,0 | -30,0 |
 | LFI 2025 | 1 339,4 | 1 310,5 | 155,3 | 651,7 | 3 457,1 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Le tableau ci-dessus conforte le constat d’une LFI 2025 qui préserve les crédits de personnel. Ils ne font l’objet d’aucune économie mais enregistrent au contraire des dépenses supplémentaires, intégrant les mesures catégorielles et l’impact du schéma d’emploi.
 
@@ -328,7 +320,6 @@ Le tableau ci-dessus conforte le constat d’une LFI 2025 qui préserve les cré
 
 <!-- p. 17 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
-<!-- pied-page: 17 -->
 
 En revanche, les autres crédits font l’objet d’une programmation à la baisse, avec des économies tendancielles attendues.
 
@@ -349,10 +340,8 @@ Le tableau ci-après fait état de l’écart entre exécution 2024 et LFI 2025,
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 4 : écart entre exécution 2024 et LFI 2025 hors charges de personnel en M€
-
 <!-- tableau id=p018-t136 pages=18 -->
-Tableau n° 4 :  écart entre exécution 2024 et LFI 2025 hors charges de personnel en M€
+- **Titre** : Tableau n° 4 :  écart entre exécution 2024 et LFI 2025 hors charges de personnel en M€
 
 |  | AE › Exécution 2024 | AE › LFI 2025 | AE › LFI 25 / Exé 24 | CP › Exécution 2024 | CP › LFI 2025 | CP › LFI 25 /Exé 24 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -360,9 +349,9 @@ Tableau n° 4 :  écart entre exécution 2024 et LFI 2025 hors charges de person
 | P 151 | 153,6 | 154,9 | 0,9 % | 152,3 | 155,3 | 2,0 % |
 | P 185 | 682,2 | 651,7 | -4,5 % | 684,9 | 651,7 | -4,8 % |
 | Total | 2 187,0 | 2 112,6 | -3,4 % | 2 173, | 2 117,5 | -2,6 % |
-<!-- /tableau -->
 
-Source : AEBE au 4/2/2025, CDBE au 19/2/2026 et Cour des comptes
+- **Source** : AEBE au 4/2/2025, CDBE au 19/2/2026 et Cour des comptes
+<!-- /tableau -->
 
 ### II - Les hypothèses de budgétisation
 
@@ -382,7 +371,6 @@ Les charges de la mission présentent une forte rigidité, au-delà des seules d
 
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
-<!-- pied-page: 19 -->
 
 S’agissant de relations extérieures de la France, un grand nombre de dépenses sont assez peu pilotables car elles relèvent de décisions ou d’évolutions du contexte géopolitique qui s’imposent au ministère. C’est le cas, par exemple, des dépenses liées à la sécurité des ressortissants français ou des postes à l’étranger. Par ailleurs, une proportion importante des dépenses de la mission correspond à des engagements internationaux qui rendent les dépenses obligatoires et contraignent les marges de manœuvre des responsables de programmes.
 
@@ -415,7 +403,6 @@ Le montant total des crédits ouverts sur la mission en 2025 s’est élevé à 
 
 <!-- p. 21 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
-<!-- pied-page: 21 -->
 
 Graphique n° 3 :  de la LFI 2025 à l’exécution, en CP, en Md€
 
@@ -474,18 +461,16 @@ Comme l’année précédente, en 2025, le MEAE n’utilise pas la fonctionnalit
 
 Les dépenses de personnel ont été affectées par une réserve constituée selon le taux légal de 0,5% des crédits LFI 2025, comme indiqué ci-après :
 
-###### Tableau n° 5 : taux de réserve en T2
-
 <!-- tableau id=p022-t503 pages=22 -->
-Tableau n° 5 :  taux de réserve en T2
+- **Titre** : Tableau n° 5 :  taux de réserve en T2
 
 | En € | T2 hors CAS pensions | T2 CAS pensions | Total T2 |
 | --- | --- | --- | --- |
 | Crédits ouverts en LFI 2025 | 1 146 585 423 | 192 853 767 | 1 339 439 190 |
 | Réserve de précaution | 5 732 927 | 964 269 | 6 697 196 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Hors dépenses de personnel, la réserve de précaution de 5,5% a été appliquée de manière homothétique à l’ensemble du programme 105, à l’exception de la direction des immeubles et de la logistique et de la direction du numérique qui ont été affectées de taux de mise en réserve différenciés. Il en a été de même pour les programmes 151 et 185, à l’exception des subventions pour charges de service public (SCSP) des opérateurs (AEFE, Campus France, Institut Français), pour laquelle la réserve a été appliquée à 0,5% sur la part de SCSP relevant de dépenses de personnel. Celle-ci s’est ainsi élevée pour les opérateurs à 1,4 % pour l’AEFE, 2,3 % pour Campus France et à 3,6 % pour l’Institut Français.  La réserve initiale représente ainsi 71,8 M€ en AE et 72,1 M€ en CP sur le programme 105, 8,5 M€ sur le programme 151, et 18,03 M€ sur le programme 185.
 
@@ -493,7 +478,6 @@ Sur le programme 105, la réserve de précaution sur les dépenses de personnel 
 
 <!-- p. 23 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
-<!-- pied-page: 23 -->
 
 Hors dépenses de personnel, l’ensemble des programmes de la mission a été impacté par le surgel intervenu le 5 septembre 2025 et les annulations de crédits, par décret du 25 avril 2025 et la loi de finances de fin de gestion pour 2025.
 
@@ -532,7 +516,6 @@ Les avis du CBCM, associés à l’analyse de l’exécution des crédits, témo
 
 <!-- p. 25 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
-<!-- pied-page: 25 -->
 
 ### IV - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -583,10 +566,8 @@ Ainsi qu’il a été vu supra, les missions budgétaires Action extérieure de 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 6 : provenance par action des ETPT rattachés en 2025 au programme 105
-
 <!-- tableau id=p026-t136 pages=26 -->
-Tableau n° 6 :  provenance par action des ETPT rattachés en 2025 au programme 105
+- **Titre** : Tableau n° 6 :  provenance par action des ETPT rattachés en 2025 au programme 105
 
 |  | PAP 2025 | Prévision de consommation |
 | --- | --- | --- |
@@ -595,16 +576,14 @@ Tableau n° 6 :  provenance par action des ETPT rattachés en 2025 au programme 
 | 09 - Personnel concourant à l'action « Offre d'un service public de qualité aux français de l'étranger » | 2 441 | 2 423 |
 | 10 - Personnel concourant à l'action « Instruction des demandes de visas » | 857 | 851 |
 | Mission AEE | 5 606 | 5 565 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Les dépenses de personnel, regroupées au sein du programme 105, se distinguent désormais selon leur action de rattachement. Les dépenses de personnel du programme 209 sont désormais rattachées à l’action n°8 du programme 105.
 
-###### Tableau n° 7 : répartition des emplois par programme (ETPT)
-
 <!-- tableau id=p026-t465 pages=26 -->
-Tableau n° 7 :  répartition des emplois par programme (ETPT)
+- **Titre** : Tableau n° 7 :  répartition des emplois par programme (ETPT)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | PLF 2024 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,15 +592,14 @@ Tableau n° 7 :  répartition des emplois par programme (ETPT)
 | Programme 185 | 762 | 745 | 747 | 791 | 764 | 800 | So |
 | Mission AEE | 12 115 | 12 018 | 12 080 | 12 108 | 12 114 | 12 289 | 12 402 |
 | Programme 209 | 1 513 | 1 446 | 1 458 | 1 458 | 1 460 | 1 472 | 1490 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Le programme 105 intègre donc désormais les effectifs autrefois rattachés au programme 209 (1490 ETPT supplémentaires). La forte hausse des emplois sur le programme est également due à l’augmentation du plafond d’emplois de la mission par rapport à 2024, soit un passage du plafond de 12 289 à 12 402 ETPT.
 
 <!-- p. 27 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
-<!-- pied-page: 27 -->
 
 ###### 1 - Des dépenses de personnel en hausse
 
@@ -631,10 +609,8 @@ Les crédits de personnel votés en loi de finances initiale pour 2025 pour la m
 
 La mission AEE a bénéficié en LFI 2025 d’une enveloppe catégorielle de 2,9 M€. En exécution, le montant s’établit à 2 M€. Cet écart important s’explique par la mise en œuvre effective du plan de convergence de la rémunération du réseau diplomatique et consulaire, qui vise le rapprochement des conditions de travail entre fonctionnaires et contractuels, au 1er décembre 2025, et non au 1er janvier 2025 comme envisagé lors de la budgétisation, conduisant à une exécution à 60 255 € contre 720 000 € au sein de l’enveloppe initiale. Cet ajustement n’est valable que sur l’exercice courant et un effet « année pleine » sera constaté en 2026.
 
-###### Tableau n° 8 : mesures catégorielles prévues et exécutées en 2025 pour le ministère
-
 <!-- tableau id=p027-t407 pages=27 -->
-Tableau n° 8 :  mesures catégorielles prévues et exécutées en 2025 pour le ministère
+- **Titre** : Tableau n° 8 :  mesures catégorielles prévues et exécutées en 2025 pour le ministère
 
 | Mission AEE 2025 Mesures nouvelles | Enveloppe catégorielle | Exécution 2025 |
 | --- | --- | --- |
@@ -646,9 +622,9 @@ Tableau n° 8 :  mesures catégorielles prévues et exécutées en 2025 pour le 
 | Majorations familiales | 800 000 | 600 000 |
 | Cartographie des primes | 200 000 | 200 000 |
 | Total mesures catégorielles nouvelles en 2025 | 2 900 000 € | 2 040 255 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Les principaux mouvements qui ont modifié les crédits de titre 2 ouverts en cours d’exercice 2025 sont un rattachement de crédits d’un montant de 1,95 M€ correspondant aux recettes additionnelles de droits de visas, un transfert entrant de +80 K€ en provenance du programme 212 du ministère des armées au titre des dépenses de personnel en poste à l’étranger, un transfert entrant de +12 K€ en provenance du programme 232 du ministère de l’intérieur au titre de l’organisation de l’élection législative partielle dans la 5ème circonscription des
 
@@ -659,10 +635,8 @@ Français de l’étranger, et un mouvement réglementaire de 534 K€ en proven
 
 En 2025, le programme 105 n’a connu ni mouvements de crédits entre CAS Pensions et hors CAS Pensions ni mouvements de fongibilité asymétrique vers d’autres titres.
 
-###### Tableau n° 9 : facteurs d’évolution de la masse salariale au sein de la mission
-
 <!-- tableau id=p028-t223 pages=28 -->
-Tableau n° 9 :  facteurs d’évolution de la masse salariale au sein de la mission
+- **Titre** : Tableau n° 9 :  facteurs d’évolution de la masse salariale au sein de la mission
 
 |  | Facteurs d'évolution de la masse salariale hors CAS Pensions de 2024 à 2025 | en M€ |
 | --- | --- | --- |
@@ -678,9 +652,9 @@ Tableau n° 9 :  facteurs d’évolution de la masse salariale au sein de la mis
 | Rebasages de dépenses au profil atypique7 |  | 3,7 |
 | Autres variations de dépenses |  | 18,34 |
 | Dépenses de personnel 2025 |  | 1 137,8 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Le socle d’exécution 2024 hors compte d’affectation spéciale (CAS) « Pensions » du MEAE s’élevait à 1 094,1M€.  Le glissement vieillesse-technicité (GVT) solde est évalué à 3,4 M€. Il se décompose entre le GVT positif (effet de carrière) évalué à 8,77M€ et le GVT négatif (effet de noria) valorisé à hauteur de 5,4 M€.
 
@@ -692,25 +666,22 @@ Parmi les déterminants importants des dépenses de personnel de la mission en 2
 
 <!-- p. 29 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
-<!-- pied-page: 29 -->
 
 ###### 2 - Un plafond d’emplois non exécuté, un schéma d’emploi respecté
 
 L’année 2025 s’inscrit dans le prolongement de la hausse du plafond d’emplois de la mission depuis 2022. Il a été exécuté à hauteur de 12 311 ETPT, soit 99,2% du prévisionnel. Le schéma d’emploi a, quant à lui, été respecté, avec une variation positive de 75 ETP (3 545 entrées contre 3 529 en LFI 2025, 3 470 sorties contre 3 604 en LFI 2025).
 
-###### Tableau n° 10 : plafond d’emplois et exécution (en ETPT pour la mission)
-
 <!-- tableau id=p029-t275 pages=29 -->
-Tableau n° 10 :  plafond d’emplois et exécution (en ETPT pour la mission)
+- **Titre** : Tableau n° 10 :  plafond d’emplois et exécution (en ETPT pour la mission)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d’emplois de la mission | 12 115 | 12 088 | 12 108 | 12 108 | 12 173 | 12 289 | 12 402 | \+113 |
 | Emplois de la mission exécutés | 12 076 | 12 018 | 12 111 | 12 097 | 12 114 | 12 211 | 12 311 | \+100 |
 | Écart plafond d’emploi – emplois exécutés | -39 | -70 | \+3 | -11 | -59 | -78 | -91 | - |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Après une baisse marquée en 2020, plus accentuée en exécution qu’en prévision, le plafond d’emplois est inscrit à la hausse mais un écart se creuse à nouveau entre prévisions et réalisations.
 
@@ -757,12 +728,9 @@ Les crédits inscrits en LFI 2025 au titre des dépenses de fonctionnement – h
 
 <!-- p. 31 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
-<!-- pied-page: 31 -->
-
-###### Tableau n° 11 : exécution des crédits du titre 3
 
 <!-- tableau id=p031-t136 pages=31 -->
-Tableau n° 11 :  exécution des crédits du titre 3
+- **Titre** : Tableau n° 11 :  exécution des crédits du titre 3
 
 |  | En M€ |  |  | AE |  | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -777,9 +745,9 @@ Tableau n° 11 :  exécution des crédits du titre 3
 |  |  | Variation | -7,6 % |  | -8 % |  |
 | Total mission 2024 Total mission 2025 |  |  | 953,6 |  | 948,9 |  |
 |  |  |  | 930 ,4 |  | 948,4 |  |
-<!-- /tableau -->
 
-Source : données AEBE, CDBE
+- **Source** : données AEBE, CDBE
+<!-- /tableau -->
 
 ###### 1 - Une exécution des crédits du programme 105 significativement supérieure à la prévision initiale
 
@@ -814,7 +782,6 @@ En LFI 2025, le titre 6 de la mission représente 1 127,2 M€ en AE=CP, soit un
 
 <!-- p. 33 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
-<!-- pied-page: 33 -->
 
 ###### 1 - Au sein du programme 105, des contributions aux organisations internationales en baisse
 
@@ -847,7 +814,6 @@ S’agissant des aides sociales directes, ces dépenses sont bien discrétionnai
 
 <!-- p. 35 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
-<!-- pied-page: 35 -->
 
 2023, l’enveloppe budgétaire 2025 est en baisse de 1 M€. Sur les 15,2 M€ inscrits en LFI pour 2025, 14,36 M€ ont été délégués aux postes consulaires pour le versement d’aides au bénéfice de 4 205 allocataires (en légère baisse par rapport à 2024, avec 4 246 bénéficiaires). L’enveloppe de crédits 2025 destinée au soutien aux organismes locaux d’entraide et de solidarité (OLES) a été ajustée à 1,2 M€ en 2025, en baisse de 0,2 M€ par rapport à 2024, afin d’être en ligne avec l’exécution 2024, qui s’était élevée à 1,18 M€. En 2025, ces crédits ont permis d’octroyer des subventions à 86 associations pour un total de 1,1 M€.
 
@@ -874,18 +840,16 @@ Les dépenses d’investissements sont en recul et les projets numériques conna
 
 À l’étranger, de nombreuses opérations immobilières sont reportées pour préserver l’équilibre budgétaire. Les programmes numériques progressent plus lentement que prévu en raison d’incertitudes budgétaires et de difficultés de recrutement. Certains chantiers structurants, comme la refonte des systèmes d’information RH, ont été décalés, même si des modernisations ciblées (visioconférence, connectivité, archivage numérique) ont été poursuivies.
 
-###### Tableau n° 12 : dépenses d’investissement de la mission AEE
-
 <!-- tableau id=p036-t367 pages=36 -->
-Tableau n° 12 :  dépenses d’investissement de la mission AEE
+- **Titre** : Tableau n° 12 :  dépenses d’investissement de la mission AEE
 
 | En M€ | LFI 2024 | Exéc. 2024 | Taux | LFI 2025 | Exéc. 2025 | Taux |
 | --- | --- | --- | --- | --- | --- | --- |
 | Investissements (AE) | 124,1 | 96,4 | 77,7 % | 79,9 | 72,7 | 91,0 % |
 | Investissements (CP) | 113,7 | 87,7 | 77,1 % | 78,4 | 82,2 | 104,8 % |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 ###### 1 - Des dépenses immobilières marquées par des mesures de régulation en gestion
 
@@ -901,7 +865,6 @@ L’entretien lourd à l’étranger représente un montant en LFI de 44,5 M€ 
 
 <!-- p. 37 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
-<!-- pied-page: 37 -->
 
 Les arbitrages rendus pour la mise en œuvre des annulations de crédits et des surgels ont conduit à une diminution de crédits de la direction de l’immobilier et de la logistique (DIL) à hauteur de 12,3 M€ en AE et 13 M€ en CP,  qui ont pesé essentiellement sur l'entretien lourd à l'étranger, pour lequel les mesures de régulation intervenues en cours de gestion ont conduit au retardement d’environ 80 opérations annuelles de réparation (pour environ 2,5 M€) et de 83 opérations structurantes, pour un montant d’environ 8,4 M€ de crédits de paiement.
 
@@ -930,7 +893,6 @@ En termes de services rendus aux Français de l’étranger, le vote par interne
 
 <!-- p. 39 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
-<!-- pied-page: 39 -->
 
 ###### 3 - Une sous-exécution des dépenses de sécurité, liée à la période des services votés et à des vacances de postes
 
@@ -971,10 +933,8 @@ Les principales dépenses de la mission ont donc un caractère rigide pour le ge
 
 Les engagements non couverts par des paiements (engagements hors bilan, charges à payer à comptabiliser, charges à payer) correspondent en majorité à des engagements locatifs et aux opérations immobilières d’entretien lourd du réseau. Ils s’élèvent à 158,5 M€, en baisse de 14,6 % par rapport à l’an dernier (185,8 M€ de restes à payer au 31 décembre 2024).
 
-###### Tableau n° 13 : restes à payer au 31 décembre 2025
-
 <!-- tableau id=p040-t574 pages=40-41 -->
-Tableau n° 13 :  restes à payer au 31 décembre 2025
+- **Titre** : Tableau n° 13 :  restes à payer au 31 décembre 2025
 
 |  | Engagements non couverts par des paiements au 31/12/2025 | CP 2026 sur engagements antérieurs à 2026 | CP 2027 sur engagements antérieurs à 2026 | CP 2028 et au-delà sur engagements antérieurs à 2026 |
 | --- | --- | --- | --- | --- |
@@ -986,7 +946,6 @@ Tableau n° 13 :  restes à payer au 31 décembre 2025
 
 <!-- p. 41 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
-<!-- pied-page: 41 -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -995,23 +954,20 @@ Tableau n° 13 :  restes à payer au 31 décembre 2025
 
 <!-- p. 41 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
-<!-- pied-page: 41 -->
 
 Source : MEAE
 
 Sur les 158,5 M€ d’engagements non couverts, 114,5 M€, soit 72 %, s’établissent sur le périmètre de la direction de l’immobilier et de la logistique (DIL).
 
-###### Tableau n° 14 : échéancier de paiement prévisionnel – Périmètre de la DIL
-
 <!-- tableau id=p041-t290 pages=41 -->
-Tableau n° 14 :  échéancier de paiement prévisionnel – Périmètre de la DIL
+- **Titre** : Tableau n° 14 :  échéancier de paiement prévisionnel – Périmètre de la DIL
 
 | Total des RAP au 31/12/2025 (en M€) | 2026 | 2027 | 2028 | > 2028 |
 | --- | --- | --- | --- | --- |
 | 114,5 | 44,1 | 16,5 | 13,9 | 40,3 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 La moitié de ces restes à payer (56 M€) est constituée par l’engagement juridique relatif au loyer du site de la Courneuve, liquidé chaque année à hauteur de 5,2 M€ environ, qui représente l’essentiel des restes à payer au-delà de 2028. Les autres restes à payer perdurant en 2027 et 2028, hors loyer La Courneuve (respectivement environ 11 M€ et 9 M€), correspondent aux opérations d’entretien lourd, et notamment les opérations de travaux pour la relocation des services à Vienne, la rénovation technique de la Marsa à Tunis et la restauration des façades intérieures et du remplacement des menuiseries du Palais Dos Santos de Lisbonne.
 
@@ -1026,10 +982,8 @@ Le ministère de l’Europe et des affaires étrangères indique que le montant 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 15 : charges à payer en 2024 et 2025
-
 <!-- tableau id=p042-t136 pages=42 -->
-Tableau n° 15 :  charges à payer en 2024 et 2025
+- **Titre** : Tableau n° 15 :  charges à payer en 2024 et 2025
 
 | Programme | 2024 | 2025 |
 | --- | --- | --- |
@@ -1037,9 +991,9 @@ Tableau n° 15 :  charges à payer en 2024 et 2025
 | › 151 | 673 410 € | 457 309 € |
 | ›› 185 | 249 705 € | 16 511 € |
 | Total | 16 623 450 € | 8 589 730 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 #### D - Évolution tendancielle des dépenses
 
@@ -1047,32 +1001,28 @@ Pour la période 2024-2025, l’évolution tendancielle des dépenses de la miss
 
 A périmètre constant, l’évolution tendancielle est de -1,48 % en AE et -1,26 % en CP. L’évolution de l’enveloppe consacrée au HT2 de la mission diminue quant à elle de 10,38 % en AE et 10,09 % en CP, cette contraction traduisant une remise en cause de la priorité accordée à la mission Action extérieure de l’Etat et au « réarmement » de la diplomatie suite aux États généraux qui lui avaient été consacrés.
 
-###### Tableau n° 16 : évolution tendancielle des dépenses de la mission à périmètre courant
-
 <!-- tableau id=p042-t453 pages=42 -->
-Tableau n° 16 :  évolution tendancielle des dépenses de la mission à périmètre courant
+- **Titre** : Tableau n° 16 :  évolution tendancielle des dépenses de la mission à périmètre courant
 
 | Périmètre courant | LFI 2024 › AE | LFI 2024 › CP | Courant LFI 2025 › AE | Évolution › CP | Évolution › AE | Évolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission AEE. | 3 508 M€ | 3 506 M€ | 3 452 M€* | 3 457 M€ | -1,61 % | -1,41 % |
 | › Mission AEE |  | 2 361 M€ | 2 112 M€ | 2 118 M€ |  |  |
 | ›› HT2 | 2 363 M€ |  |  |  | -10,60% | -10,29% |
+
+- **Source** : MEAE
 <!-- /tableau -->
 
-Source : MEAE
-
-###### Tableau n° 17 : évolution tendancielle des dépenses de la mission à périmètre constant
-
 <!-- tableau id=p042-t572 pages=42 -->
-Tableau n° 17 :  évolution tendancielle des dépenses de la mission à périmètre constant
+- **Titre** : Tableau n° 17 :  évolution tendancielle des dépenses de la mission à périmètre constant
 
 | Périmètre constant | LFI 2024 › AE | LFI 2024 › CP | Constant LFI 2025 › AE | Constant LFI 2025 › CP | Évolution › AE | Évolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission AEE | 3 505 M€ | 3 521 M€ | 3 453 M€ | 3 458 M€ | -1,48% | -1,26% |
 | › Mission AEE HT2 | 2 359 M€ | 2 357 M€ | 2 114 M€ | 2 119 M€ | -10,38% | -10,09% |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 ### VI - Incidence des dépenses budgétaires sur l’environnement
 
@@ -1080,7 +1030,6 @@ Au sein du rapport sur l’impact environnemental des dépenses de l’État d�
 
 <!-- p. 43 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
-<!-- pied-page: 43 -->
 
 A l’image de l’exercice précédent, l’essentiel des crédits, soit 3,3 Md€ sur 3,3 Md€, sont classés dans la catégorie « sans impact » et 21,5 M€ en « crédits favorables ». Seuls les crédits finançant des actions de politique étrangère en matière de développement durable et de lutte contre le changement climatique, ainsi que les contributions internationales liées à des objectifs environnementaux, sont cotés comme favorables sur tous les axes environnementaux : 20,3 M€ en PLF 2025, dont 18,5 M€ pour le programme 105, en baisse par rapport à 2024 (19,1 M€) et 1,8 M€ pour le programme 185 (également en baisse par rapport aux 2,4 M€ du PLF 2024).
 
@@ -1103,7 +1052,6 @@ Pour autant, le MEAE met d’ores et déjà en œuvre plusieurs actions à impac
 
 <!-- p. 45 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
-<!-- pied-page: 45 -->
 
 <!-- tableau id=p045-t069 pages=45 -->
 |  |
@@ -1149,7 +1097,6 @@ Le programme, qui représente 4% des crédits de la mission, recouvre les dépen
 [^13]: 13 Cour des comptes, octobre 2024 Les services consulaires rendus aux Français à l’étranger précité.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 LES POLITIQUES PUBLIQUES
 
@@ -1195,7 +1142,6 @@ Les outils de performance se renforcent, avec de nouveaux indicateurs relatifs �
 L’exercice 2025 confirme l’entrée de la mission Action extérieure de l’État dans une phase durable de contrainte budgétaire, marquée par une réduction globale des moyens, hormis sur les dépenses de personnel, avec une poursuite de l’augmentation du schéma d’emploi de
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 LES POLITIQUES PUBLIQUES
 
@@ -1255,10 +1201,8 @@ Le calcul des subventions pour charges de service public (SCSP) des opérateurs 
 
 Les opérateurs connaissent une pression à la responsabilisation financière et sont amenés à augmenter leurs ressources propres. Si cette évolution peut favoriser l’efficience, elle comporte un risque d’affaiblissement capacitaire à moyen terme.
 
-###### Tableau n° 18 : le financement des opérateurs (en M€)
-
 <!-- tableau id=p054-t607 pages=54 -->
-Tableau n° 18 :   le financement des opérateurs (en M€)
+- **Titre** : Tableau n° 18 :   le financement des opérateurs (en M€)
 
 | En CP, en M€ | LFI 2023* | Exécution 2023 | LFI 2024* | Exécution 2024** | LFI 2025* | Exécution 2025** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1268,7 +1212,6 @@ Tableau n° 18 :   le financement des opérateurs (en M€)
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION
 
@@ -1283,9 +1226,9 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION
 | Dépenses | 1 244,67 | 1 192,59 | 1 275,00 | 1 228,61 | 1300 | 1253 |
 | dont personnels (titre 2) | 867,63 | 849,52 | 895,01 | 889,93 | 921,3 | 907 |
 | dont autres (hors titre 2) | 377,04 | 343,12 | 379,95 | 338,67 | 378,7 | 346 |
-<!-- /tableau -->
 
-Source : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données issues du compte financier
+- **Source** : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données issues du compte financier
+<!-- /tableau -->
 
 #### A - L’AEFE
 
@@ -1293,10 +1236,8 @@ La situation est particulièrement sensible pour l’Agence pour l’enseignemen
 
 L’année 2025 et la baisse de la SCSP de l’Agence a toutefois révélé un modèle, notamment économique, fragilisé dans le contexte international et de montée des réseaux concurrents, nécessitant de mener une réforme en profondeur. Les premières mesures engagées (nouvelles contributions des établissements, remontées de créances) ont pour objectif de pallier le manque à gagner identifié et ainsi garantir la soutenabilité budgétaire de l’opérateur à court terme, de surcroît dans un contexte de réduction de SCSP de -56,2 M€ entre 2024 et 2026. Après l’adoption de ces mesures d’urgence, une réforme globale sera adoptée cette année, sur la base des recommandations de la mission confiée par le Premier ministre à la sénatrice Samantha Cazebonne.
 
-###### Tableau n° 19 : le financement de l’AEFE (en M€)
-
 <!-- tableau id=p055-t629 pages=55-56 -->
-Tableau n° 19 :   le financement de l’AEFE (en M€)
+- **Titre** : Tableau n° 19 :   le financement de l’AEFE (en M€)
 
 | En CP, en M€ | LFI 2024* | Exécution 2024 | LFI 2025* | Exécution 2025** |
 | --- | --- | --- | --- | --- |
@@ -1333,7 +1274,6 @@ En budget rectificatif n°2 (BR2) 2025, l’exécution en ETPT pour l’AEFE est
 Au 31 décembre 2024, la trésorerie de l’agence s’élevait à 333,4 M€ en compte financier 2024. Fin 2025, ce niveau d’élevait à 327,7 M€. Cette baisse doit cependant être tempérée par l’inscription de restes à charges de crédits non consommés, du fait de difficultés techniques liés à la gestion des aides à la scolarité.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION
 
@@ -1370,10 +1310,8 @@ En 2025, l’opérateur a engagé une réflexion sur la refonte de son modèle �
 
 Au cours de l’exercice, plusieurs réformes structurelles ont été conduites afin de moderniser le fonctionnement de Campus France et d’améliorer la qualité du service rendu aux usagers. Sur le plan numérique, l’établissement a engagé une rénovation de son système d’information financier et de gestion, tout en renforçant ses dispositifs de cybersécurité afin de fiabiliser les données et de mieux protéger les infrastructures. Parallèlement, le déploiement du plan d’action en faveur de l’égalité entre les femmes et les hommes a permis de consolider les pratiques internes, ce qui s’est traduit par le maintien d’un score de 94/100 à l’index de l’égalité professionnelle. Concernant l’accompagnement pédagogique et l’expérience des bénéficiaires de bourses, le baromètre de satisfaction doit désormais être réalisé tous les deux ans afin de laisser le temps aux mesures correctives de produire des effets mesurables. Les enseignements du baromètre 2024 ont toutefois été exploités dès 2025 pour simplifier les procédures et réduire les difficultés rencontrées par les étudiants. Dans cette logique, la généralisation progressive du dispositif « Études en France » à l’ensemble des étudiants internationaux soumis à visa et la création d’une passerelle avec la plateforme France-Visas visent à améliorer l’interopérabilité des outils et à fluidifier les démarches. L’ensemble de ces actions traduit une volonté cohérente de modernisation, d’efficacité administrative et d’amélioration concrète du parcours des usagers.
 
-###### Tableau n° 20 : le financement de Campus France
-
 <!-- tableau id=p058-t706 pages=58 -->
-Tableau n° 20 :   le financement de Campus France
+- **Titre** : Tableau n° 20 :   le financement de Campus France
 
 | En CP, en M€ | LFI 2024* | Exécution 2024 | LFI 2025* | Exécution 2025** |
 | --- | --- | --- | --- | --- |
@@ -1381,7 +1319,6 @@ Tableau n° 20 :   le financement de Campus France
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION
 
@@ -1398,9 +1335,9 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION
 | Dépenses | 27,44 | 25,89 | 31,57 | 30,5 |
 | dont personnels (titre 2) | 16,7 | 15,6 | 16,3 | 15, |
 | dont autres (hors titre 2) | 10,7 | 10,3 | 15,3 | 15,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données issues du compte financier
+- **Source** : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données issues du compte financier
+<!-- /tableau -->
 
 ###### 1 - SCSP
 
@@ -1434,7 +1371,6 @@ Le travail de mise en cohérence du contrat d’objectifs et de performance 2023
 Début 2026, le nouveau COP 2026-2028 demeure en cours de rédaction : un groupe de travail associant l’opérateur et ses tutelles s’est réuni à trois reprises depuis janvier 2026, avec l’objectif de présenter une première version du COP et de ses indicateurs, pour information aux administrateurs lors du conseil d’administration de mars, avant d’être soumis à l’avis du parlement.
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION
 
@@ -1444,10 +1380,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION
 
 En 2025, l’Institut français voit ses subventions publiques légèrement diminuer (SCSP à 25,6 M€) et doit prioriser ses actions, tandis que ses dépenses restent dynamiques, notamment en personnel et en interventions, ce qui conduit à un déficit budgétaire et à une baisse de trésorerie. L’établissement poursuit toutefois le renforcement de son réseau culturel (convergence salariale, montée en charge des moyens humains) et déploie son nouveau contrat d’objectifs 2025-2027 pour recentrer ses activités sur ses missions stratégiques d’influence et d’appui à l’action culturelle française à l’étranger.
 
-###### Tableau n° 21 : le financement de l’Institut français
-
 <!-- tableau id=p061-t273 pages=61 -->
-Tableau n° 21 :  le financement de l’Institut français
+- **Titre** : Tableau n° 21 :  le financement de l’Institut français
 
 | En CP, en M€ | LFI 2024* | Exécution 2024 | LFI 2025* | Exécution 2025** |
 | --- | --- | --- | --- | --- |
@@ -1460,9 +1394,9 @@ Tableau n° 21 :  le financement de l’Institut français
 | Dépenses | 36,99 | 44,75 | 36,22 | 45,5 |
 | dont personnels (titre 2) | 13,84 | 13,93 | 14,29 | 14,34 |
 | dont autres (hors titre 2) | 23,15 | 30,82 | 21,93 | 30,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données issues du compte financier
+- **Source** : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données issues du compte financier
+<!-- /tableau -->
 
 ###### 1 - SCSP
 
@@ -1494,7 +1428,6 @@ L’Institut français accompagne la mise en œuvre des priorités définies par
 Quatre objectifs stratégiques ont été retenus :
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION
 
@@ -1544,10 +1477,8 @@ Annexe n° 1 : exécution 2025 de la mission Action extérieure de l’État ...
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-##### Annexe n° 1 : exécution 2025 de la mission Action extérieure de l’État
-
 <!-- tableau id=p066-t145 pages=66 -->
-Annexe n° 1 : exécution 2025 de la mission Action extérieure de l’État
+- **Titre** : Annexe n° 1 : exécution 2025 de la mission Action extérieure de l’État
 
 | En M€ | N° de programme ou de dotation : | N° de programme ou de dotation : | N° de programme ou de dotation : | N° de programme ou de dotation : | N° de programme ou de dotation : | N° de programme ou de dotation : | Total des programmes et dotations | Total des programmes et dotations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1578,12 +1509,11 @@ Annexe n° 1 : exécution 2025 de la mission Action extérieure de l’État
 | dont rétablissements de crédits | -24,45 | -24,45 | -2,11 | -2,11 | -0,09 | -0,09 | -26,65 | -26,65 |
 | (*) hors reports vers 2026 |  |  |  |  |  |  |  |  |
 | Taux de consommation | 91,1 % | 89,7 % | 97,4 % | 93,6 % | 99,6 % | 99,1 % | 92,9 % | 91,6 % |
+
+- **Source** : LFEXE, 9 février 2026
 <!-- /tableau -->
 
-Source : LFEXE, 9 février 2026
-
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 ANNEXES
 
@@ -1591,10 +1521,8 @@ ANNEXES
 
 ##### Annexe n° 2 : répartition des crédits bloqués et disponibles en services votés
 
-###### Tableau n° 22 : crédits bloqués en service votés 2025
-
 <!-- tableau id=p067-t183 pages=67 -->
-Tableau n° 22 :  crédits bloqués en service votés 2025
+- **Titre** : Tableau n° 22 :  crédits bloqués en service votés 2025
 
 |  | LFI 2024 HT2 (crédits bloqués) | LFI 2024 HT2 (crédits bloqués) |
 | --- | --- | --- |
@@ -1602,14 +1530,12 @@ Tableau n° 22 :  crédits bloqués en service votés 2025
 | 151 | 124 220 060 | 123 920 060 |
 | 185 | 540 883 334 | 540 883 334 |
 | Total | 1 772 368 616 | 1 770 714 276 |
+
+- **Source** : MEAE
 <!-- /tableau -->
 
-Source : MEAE
-
-###### Tableau n° 23 : crédits disponibles en service votés 2025
-
 <!-- tableau id=p067-t312 pages=67 -->
-Tableau n° 23 :  crédits disponibles en service votés 2025
+- **Titre** : Tableau n° 23 :  crédits disponibles en service votés 2025
 
 |  | LFI 2024 HT2 (crédits disponibles) | LFI 2024 HT2 (crédits disponibles) |
 | --- | --- | --- |
@@ -1617,17 +1543,15 @@ Tableau n° 23 :  crédits disponibles en service votés 2025
 | 151 | 41 406 687 | 41 306 687 |
 | 185 | 180 294 445 | 180 294 445 |
 | Total | 590 789 539 | 590 238 092 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-##### Annexe n° 3 : suivi des recommandations formulées en 2024
-
 <!-- tableau id=p068-t145 pages=68 -->
-Annexe n° 3 : suivi des recommandations formulées en 2024
+- **Titre** : Annexe n° 3 : suivi des recommandations formulées en 2024
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1635,7 +1559,6 @@ Annexe n° 3 : suivi des recommandations formulées en 2024
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 ANNEXES
 
@@ -1664,7 +1587,6 @@ Ils peuvent être au contraire trop faibles ou instables : l’AEFE a mis en pla
 Ces efforts doivent donc être poursuivis afin de stabiliser sur le moyen terme des niveaux de trésorerie solides sans être excessifs, permettant d’assurer la soutenabilité financière des opérateurs de la mission.
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 ANNEXES
 

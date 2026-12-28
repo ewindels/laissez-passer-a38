@@ -405,7 +405,7 @@ L’objectif de sensibilisation de chaque classe d’âge à l’esprit de défe
 #### 1.1 – Taux de satisfaction des jeunes au regard de la JDC
 
 <!-- tableau id=p020-t434 pages=20 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -445,7 +445,7 @@ Les leviers d’action mis en œuvre concernent essentiellement l’indicateur d
 #### 1.2 – Coût moyen par participant
 
 <!-- tableau id=p021-t294 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -484,7 +484,7 @@ La cible 2027 et 2028 est équivalente à celle de 2026, pour prendre en compte 
 #### 1.3 – Intérêt des jeunes pour les métiers de la défense
 
 <!-- tableau id=p022-t178 pages=22 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,7 +523,7 @@ Pour y parvenir, le service des pensions et des risques professionnels (SPRP) s�
 #### 2.1 – Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité
 
 <!-- tableau id=p023-t191 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -566,7 +566,7 @@ Deux indicateurs sont associés à ces enjeux : d’une part, le taux d’insert
 #### 3.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- tableau id=p024-t322 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -601,7 +601,7 @@ Cette approche équilibrée est reconduite malgré les incertitudes économiques
 #### 3.2 – Taux de volontaires stagiaires ayant achevé leur parcours SMV
 
 <!-- tableau id=p025-t178 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,7 +644,7 @@ L’objectif de performance de la CNMSS est de maîtriser les coûts de l’ense
 #### 4.1 – Coût moyen de gestion d'un dossier de soins
 
 <!-- tableau id=p026-t254 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -687,7 +687,7 @@ L’objectif de performance financière de l’Office national des combattants e
 #### 5.1 – Nombre de titres/cartes anciens combattants traités
 
 <!-- tableau id=p027-t320 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -721,7 +721,7 @@ Pour le sous-indicateur 5.1.2, il s’agit d’une modification du libellé et d
 #### 5.2 – Délai moyen de traitement des dossiers
 
 <!-- tableau id=p028-t178 pages=28 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,7 +755,7 @@ L’évolution de cet indicateur a pour origine, d’une part, la variation du n
 #### 6.1 – Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p028-t668 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,10 +794,8 @@ En parallèle, le centre des pensionnaires rentrera dans une phase de travaux d�
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p030-t267 pages=30 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -846,10 +844,8 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- p. 31 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p031-t136 pages=31 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -898,10 +894,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 32 -->
 <!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p032-t236 pages=32 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -923,10 +917,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 1 346 976 529 | 23 790 000 | 1 346 976 529 | 23 790 000 |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p032-t587 pages=32-33 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -976,10 +968,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2027, le montant pris en compte dans le total 2027 correspond au dernier chiffrage connu (montant 2026 ou 2025); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
-
-<!-- tableau id=p034-t427 pages=34 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+<!-- tableau id=p034-t427 pages=34 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -998,10 +989,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p036-t254 pages=36 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,7 +1020,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t367 pages=37 -->
-SYNTHÈSE - RÉPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHÈSE - RÉPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
 
 | TBF1t | Répartition des crédits par OS - AE 2027 › AE Titre 3 | Répartition des crédits par OS - AE 2027 › AE Titre | Répartition des crédits par OS - AE 2027 › AE Titre | Répartition des crédits par OS - AE 2027 › AE Titre | Répartition des crédits par OS - AE 2027 | Répartition des crédits par OS - CP 2027 › CP | Répartition des crédits par OS - CP 2027 › CP | Répartition des crédits par OS - CP 2027 › CP Titre | Répartition des crédits par OS - CP 2027 › CP Titre | Répartition des crédits par OS - CP 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,7 +1034,7 @@ SYNTHÈSE - RÉPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
 <!-- /tableau -->
 
 <!-- tableau id=p037-t530 pages=37-38 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1071,7 +1060,7 @@ SYNTHÈSE - RÉPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
 <!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t169 pages=38 -->
-TABLEAU DES FdC-AdP (EN €)
+- **Titre** : TABLEAU DES FdC-AdP (EN €)
 
 | TBF1n OS | Prévisions crédits 2027 (AE=CP) |
 | --- | --- |
@@ -1084,10 +1073,8 @@ TABLEAU DES FdC-AdP (EN €)
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p038-t407 pages=38 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1103,20 +1090,16 @@ TRANSFERTS EN CRÉDITS
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p039-t296 pages=39 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 24 428 779 | 0 | 1 679 805 222 | 1 691 474 107 | 20 828 277 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p039-t413 pages=39 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -1137,10 +1120,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 #### ACTION (44,3 %)
 
-#### 02 – PMI, droits et soutien aux invalides
-
 <!-- tableau id=p040-t213 pages=40 -->
-02 – PMI, droits et soutien aux invalides
+- **Titre** : 02 – PMI, droits et soutien aux invalides
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1183,7 +1164,7 @@ La valeur du point de PMI au 1er janvier 2027 est estimée à 16,07 €. Cette v
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p041-t319 pages=41 -->
-Aspects financiers : Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Aspects financiers : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Description | AE | Dont AE - T3 | Dont AE - T6 | CP | Dont CP - T3 | Dont CP - T6 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1267,7 +1248,7 @@ La dotation de 2 M€ AE/CP au PLF 2027 est identique à la LFI 2026.
 ##### Fonds de concours et attribution de produits
 
 <!-- tableau id=p043-t193 pages=43 -->
-À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante :
+- **Titre** : À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante :
 
 | Niveau | Description | AE | CP |
 | --- | --- | --- | --- |
@@ -1287,10 +1268,8 @@ Cette sous-action concerne la prise en charge par l’État des réductions sur 
 
 Aucune mesure nouvelle n’est prévue cette année.
 
-##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
-
 <!-- tableau id=p043-t507 pages=43 -->
-OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
+- **Titre** : OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 | Description | AE - T6 | CP - T6 | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1312,7 +1291,7 @@ La sous-action 23 a vocation à financer la section « Invalides de guerre » du
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p044-t163 pages=44 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Description | AE - T6 | CP - T6 | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1351,7 +1330,7 @@ La dotation au PLF 2027 s’établit à 588,5 M€ AE/CP, soit une diminution de
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p044-t723 pages=44 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | AE - T6 | CP - T6 | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1365,7 +1344,7 @@ Autorisations d’engagement et crédits de paiement (en €) :
 Les effectifs prévisionnels à fin 2026 et fin 2027 sont établis par rapport à l’évolution constatée les années précédentes (de 2021 à 2025), soit une diminution de -5,5 % par an.
 
 <!-- tableau id=p045-t195 pages=45 -->
-Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
+- **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés* | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre** | Évolution effectifs (en %) | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1392,10 +1371,8 @@ Cette sous-action finance les subventions et dotations allouées à l’Institut
 
 Pour 2027, la subvention pour charges de service public (SCSP) de l’INI est maintenue à 14,4 M€ en AE et en CP.
 
-##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
-
 <!-- tableau id=p045-t602 pages=45 -->
-OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
+- **Titre** : OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 | Niveau | Description | AE | CP |
 | --- | --- | --- | --- |
@@ -1407,10 +1384,8 @@ OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 <!-- p. 46 -->
 <!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
-##### SYNTHÈSE ACTION 02
-
 <!-- tableau id=p046-t149 pages=46 -->
-SYNTHÈSE ACTION 02
+- **Titre** : SYNTHÈSE ACTION 02
 
 | TBF1t Opérations stratégiques | AE M(€) › AE Titre 3 | AE M(€) › AE Titre 5 | AE M(€) › AE Titre 6 | AE M(€) › AE Titre 7 | AE M(€) › Total AE | CP M(€) › CP Titre 3 | CP M(€) › CP Titre 5 | CP M(€) › CP Titre 6 | CP M(€) › CP Titre 7 | CP M(€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1438,10 +1413,8 @@ et réparation 715,59 715,59 - - - - 715,59
 
 Total 17,10 715,59 677,00 724,21 677,00 - - 8,49 1 409,69
 
-##### TABLEAU DES FDC-ADP (EN €)
-
 <!-- tableau id=p046-t494 pages=46 -->
-TABLEAU DES FDC-ADP (EN €)
+- **Titre** : TABLEAU DES FDC-ADP (EN €)
 
 | TBF1n OS | Prévisions crédits 2027 (AE=CP)" |
 | --- | --- |
@@ -1454,10 +1427,8 @@ TABLEAU DES FDC-ADP (EN €)
 
 #### ACTION (46,0 %)
 
-#### 03 – Reconnaissance envers le monde combattant
-
 <!-- tableau id=p047-t172 pages=47 -->
-03 – Reconnaissance envers le monde combattant
+- **Titre** : 03 – Reconnaissance envers le monde combattant
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1486,7 +1457,7 @@ Aucune mesure nouvelle n’est prévue cette année.
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p047-t677 pages=47 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | AE - T6 | CP - T6 | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1529,7 +1500,7 @@ Le soutien au fonctionnement des associations d’anciens combattants et victime
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p048-t694 pages=48 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | TBF1r Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1559,7 +1530,7 @@ La sous-action ne fait pas l’objet de mesure nouvelle cette année.
 ##### Aspects financiers :
 
 <!-- tableau id=p049-t463 pages=49 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | TRF1r Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1589,7 +1560,7 @@ La sous-action diminue de 1,3 M€ en cohérence avec la baisse du nombre de res
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p050-t200 pages=50 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | TBF1r Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1618,7 +1589,7 @@ Elle s’explique d’autre part par le transfert, depuis la SCSP de l’ONaCVG 
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p050-t744 pages=50 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | TBF1r Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -1650,17 +1621,15 @@ La diminution des crédits entre le PLF 2027 et la LFI 2026 (-40 M€) s’expli
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p051-t504 pages=51 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | AE - T6 | CP - T6 | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Allocation de reconnaissance du combattant | 422 134 311 | 422 134 311 | Nombre de bénéficiaires (effectif moyen) | 499 517 | 845 |
 <!-- /tableau -->
 
-##### Évolution des effectifs et des crédits consacrés à l’allocation de reconnaissance du combattant
-
 <!-- tableau id=p051-t615 pages=51 -->
-Évolution des effectifs et des crédits consacrés à l’allocation de reconnaissance du combattant
+- **Titre** : Évolution des effectifs et des crédits consacrés à l’allocation de reconnaissance du combattant
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1695,7 +1664,7 @@ La sous-action ne fait pas l’objet de mesure nouvelle cette année.
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p052-t373 pages=52 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | AE – T3 | CP – T3 | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1710,10 +1679,8 @@ Au 1er juillet 2026, le dispositif compte 697 membres, dont 50 % en cours de ré
 
 ##### COÛTS SYNTHÉTIQUES
 
-##### SYNTHÈSE ACTION 03
-
 <!-- tableau id=p052-t615 pages=52 -->
-SYNTHÈSE ACTION 03
+- **Titre** : SYNTHÈSE ACTION 03
 
 | TBF1t Opérations stratégiques | AE M(€) › AE Titre 3 | AE M(€) › AE Titre 5 | AE M(€) › AE Titre 6 | AE M(€) › AE Titre 7 | AE M(€) › Total AE | CP M(€) › CP Titre 3 | CP M(€) › CP Titre 5 | CP M(€) › CP Titre 6 | CP M(€) › CP Titre 7 | CP M(€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1724,10 +1691,8 @@ SYNTHÈSE ACTION 03
 <!-- p. 53 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p053-t232 pages=53 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1739,10 +1704,8 @@ SYNTHÈSE ACTION 03
 
 #### ACTION (5,7 %)
 
-#### 07 – Actions en faveur des rapatriés
-
 <!-- tableau id=p053-t473 pages=53 -->
-07 – Actions en faveur des rapatriés
+- **Titre** : 07 – Actions en faveur des rapatriés
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1775,7 +1738,7 @@ L’année 2027 sera marquée par l’achèvement du dispositif de droit à rép
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p054-t276 pages=54 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | TBF1rNiveau | Description | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1798,10 +1761,8 @@ Le droit à réparation (DAR) : Les crédits consacrés au droit à réparation 
 
 ##### COÛTS SYNTHÉTIQUES
 
-##### SYNTHÈSE ACTION 07
-
 <!-- tableau id=p055-t164 pages=55 -->
-SYNTHÈSE ACTION 07
+- **Titre** : SYNTHÈSE ACTION 07
 
 | TBF1t Opérations stratégiques | AE M(€) › AE Titre 3 | AE M(€) › AE Titre 5 | AE M(€) › AE Titre 6 | AE M(€) › AE Titre 7 | AE M(€) › Total AE | CP M(€) › CP Titre 3 | CP M(€) › CP Titre 5 | CP M(€) › CP Titre 6 | CP M(€) › CP Titre 7 | CP M(€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,10 +1770,8 @@ SYNTHÈSE ACTION 07
 | Total | - | - | 86,60 | - | 86,60 | - | - | 86,60 | - | 86,60 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p055-t309 pages=55 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1827,10 +1786,8 @@ SYNTHÈSE ACTION 07
 
 #### ACTION (2,7 %)
 
-#### 08 – Liens armées-jeunesse
-
 <!-- tableau id=p056-t172 pages=56 -->
-08 – Liens armées-jeunesse
+- **Titre** : 08 – Liens armées-jeunesse
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1889,7 +1846,7 @@ Les crédits de l’OB « Autres actions en faveur de la jeunesse » s’élève
 <!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t207 pages=58 -->
-\2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 | TBF1r Niveau | Description | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1907,7 +1864,7 @@ Les crédits de l’OB « Formation et soutien formation » s’élèvent à 2,2
 Les crédits de l’OB « Rayonnement et recrutement » s’élèvent à 1,3 M€, en baisse par rapport à 2026 (-0,2 M€ en AE et CP) pour tenir compte des directives interministérielles. Ils sont destinés à financer l’ensemble des actions de représentation et de promotion du service militaire volontaire auprès des jeunes, des organisations privées ainsi que des organismes publics. Ces actions ont pour finalité d’une part, d’assurer un niveau de recrutement conforme à la cible de volontaires définie par le ministre des Armées et, d’autre part, de faciliter l’insertion professionnelle.
 
 <!-- tableau id=p058-t612 pages=58 -->
-\2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 | TBF1r Niveau | Description | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › CP | Unité d’œuvre | Volume* | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1926,7 +1883,7 @@ Depuis 2021, le fonds de concours dédié aux subventions de la formation profes
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t153 pages=59 -->
-En 2027, le SMV devrait bénéficier d’un versement estimé à 23,6 M€ en fin d’année, sur le fonds de concours FSE, au titre du bilan intermédiaire des cinq conventions 25-27.
+- **Titre** : En 2027, le SMV devrait bénéficier d’un versement estimé à 23,6 M€ en fin d’année, sur le fonds de concours FSE, au titre du bilan intermédiaire des cinq conventions 25-27.
 
 | TBF1n OS | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › CP |
 | --- | --- | --- |
@@ -1936,10 +1893,8 @@ En 2027, le SMV devrait bénéficier d’un versement estimé à 23,6 M€ en fi
 
 ##### COÛTS SYNTHÉTIQUES
 
-##### SYNTHÈSE ACTION 08
-
 <!-- tableau id=p059-t301 pages=59 -->
-SYNTHÈSE ACTION 08
+- **Titre** : SYNTHÈSE ACTION 08
 
 | Opérations stratégiques | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1948,10 +1903,8 @@ SYNTHÈSE ACTION 08
 | Total | 40,49 | 0,18 | 0,40 |  | 41,07 | 40,49 | 0,18 | 0,40 |  | 41,07 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE EN M€)
-
 <!-- tableau id=p059-t495 pages=59 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE EN M€)
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | 2026 | 2027 | 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1967,10 +1920,8 @@ SYNTHÈSE ACTION 08
 <!-- p. 60 -->
 <!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
-##### TABLEAU DES FDC-ADP (EN €)
-
 <!-- tableau id=p060-t218 pages=60 -->
-TABLEAU DES FDC-ADP (EN €)
+- **Titre** : TABLEAU DES FDC-ADP (EN €)
 
 | TBF1n OS | Prévisions crédits 2027 (AE=CP) |
 | --- | --- |
@@ -1980,10 +1931,8 @@ TABLEAU DES FDC-ADP (EN €)
 
 #### ACTION (1,3 %)
 
-#### 09 – Politique de mémoire
-
 <!-- tableau id=p060-t380 pages=60 -->
-09 – Politique de mémoire
+- **Titre** : 09 – Politique de mémoire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2034,10 +1983,8 @@ La sous-action « Mémoire et patrimoine mémoriel » retrace deux opérations s
 
 Dans le prolongement des orientations issues des assises du monde combattant, le continuum entre la mémoire combattante et des victimes de la guerre, l’histoire et le patrimoine militaire sera réaffirmé pour mieux faire apparaître les complémentarités par exemple entre le soutien apporté au réseau des musées et mémoriaux des conflits contemporains, l’accompagnement du développement des musées relevant des armées, des hauts lieux de la mémoire nationale gérés par l’Office national des combattants et victimes de guerre, du patrimoine protégé au titre des monuments historiques et de l’UNESCO et le financement des activités des trois musées nationaux. Ces lieux constituent autant d’occasion pour sensibiliser un large public aux enjeux mémoriels.
 
-##### OPÉRATION STRATÉGIQUE : MÉMOIRE
-
 <!-- tableau id=p061-t664 pages=61 -->
-OPÉRATION STRATÉGIQUE : MÉMOIRE
+- **Titre** : OPÉRATION STRATÉGIQUE : MÉMOIRE
 
 | TBF1r Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2067,10 +2014,8 @@ Le budget des subventions et transferts s’élève à 2,9 M€ en AE et en CP, 
 
 - 0,2 M€ permettent à l’ONaCVG de poursuivre ses actions mémorielles et pédagogiques dans les territoires et d’apporter un soutien financier aux projets mémoriels d’intérêt local.
 
-##### OPÉRATION STRATÉGIQUE : SÉPULTURES DE GUERRE ET LIEUX DE MÉMOIRE
-
 <!-- tableau id=p062-t516 pages=62 -->
-OPÉRATION STRATÉGIQUE : SÉPULTURES DE GUERRE ET LIEUX DE MÉMOIRE
+- **Titre** : OPÉRATION STRATÉGIQUE : SÉPULTURES DE GUERRE ET LIEUX DE MÉMOIRE
 
 | TBF1r Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2117,7 +2062,7 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération. L
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
 <!-- tableau id=p063-t670 pages=63 -->
-La subvention pour charges de service public est stable par rapport à la LFI 2026 et s’établit à 1,7 M€ en AE et en CP.
+- **Titre** : La subvention pour charges de service public est stable par rapport à la LFI 2026 et s’établit à 1,7 M€ en AE et en CP.
 
 | TBF1r Niveau | Description | Prévisions de crédits PLF (€) › AE | Prévisions de crédits PLF (€) › CP |
 | --- | --- | --- | --- |
@@ -2128,10 +2073,8 @@ La subvention pour charges de service public est stable par rapport à la LFI 20
 <!-- p. 64 -->
 <!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
-##### SYNTHÈSE ACTION 09
-
 <!-- tableau id=p064-t136 pages=64 -->
-SYNTHÈSE ACTION 09
+- **Titre** : SYNTHÈSE ACTION 09
 
 | TBF1t Opérations stratégiques | AE M(€) › AE Titre 3 | AE M(€) › AE Titre 5 | AE M(€) › AE Titre 6 | AE M(€) › AE Titre 7 | AE M(€) › Total AE | CP M(€) › CP Titre 3 | CP M(€) › CP Titre 5 | CP M(€) › CP Titre 6 | CP M(€) › CP Titre 7 | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2141,10 +2084,8 @@ SYNTHÈSE ACTION 09
 | Total | 9,31 | 6,95 | 3,74 | - | 20,00 | 9,31 | 6,95 | 3,74 | - | 20,00 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p064-t352 pages=64 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 |  | Engagements | Engagements | Engagements |  |  | Paiements | Paiements | Paiements | Paiements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2161,10 +2102,8 @@ SYNTHÈSE ACTION 09
 | Total | 0,06 | 25,79 | 20,10 | 25,79 | 12,21 | 0,06 | - | - | 38,06 |
 <!-- /tableau -->
 
-##### TABLEAU DES FDC-ADP (EN €)
-
 <!-- tableau id=p064-t637 pages=64 -->
-TABLEAU DES FDC-ADP (EN €)
+- **Titre** : TABLEAU DES FDC-ADP (EN €)
 
 | TBF1n OS | Prévisions crédits 2027 (AE=CP)" |
 | --- | --- |
@@ -2178,10 +2117,8 @@ TABLEAU DES FDC-ADP (EN €)
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p065-t199 pages=65 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2202,10 +2139,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p065-t548 pages=65 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2220,10 +2155,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 66 -->
 <!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p066-t151 pages=66 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2275,10 +2208,9 @@ L’année 2027 constituera la première annuité du nouveau COP 2027-2031, avec
 
 Dans ce contexte, un plan d’action a été défini pour garantir un niveau d’activité optimal et permettre de maintenir un solde budgétaire à l’équilibre.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p068-t204 pages=68 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p068-t204 pages=68 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2301,7 +2233,9 @@ La subvention pour charges de service public programmée en 2026 avait fait l’
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p069-t172 pages=69 unite="(en ETPT)" -->
+<!-- tableau id=p069-t172 pages=69 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 419 | 413 |
@@ -2345,10 +2279,9 @@ S’agissant de l’accompagnement des militaires blessés, le transfert du pilo
 
 L’évolution de l’organisation territoriale de l’Office constitue également un enjeu important. Les travaux préparatoires du COP 2026-2029 prévoient l’expérimentation de nouvelles modalités d’organisation au plus près des besoins. Il s’agit de définir un modèle d’Office à l’horizon 2035, adapté à une population de ressortissants profondément renouvelée.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p070-t565 pages=70 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p070-t565 pages=70 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2375,7 +2308,9 @@ Les crédits de transfert s’élèvent à 116,4 M€, contre 151,9 M€ en LFI 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p071-t292 pages=71 unite="(en ETPT)" -->
+<!-- tableau id=p071-t292 pages=71 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 805 | 771 |
@@ -2427,10 +2362,9 @@ Poursuite des actions menées en 2026.
 
 Participation de l’opérateur au plan de relance Sans objet.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p072-t683 pages=72-73 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p072-t683 pages=72-73 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2453,7 +2387,9 @@ La subvention pour charges de service public de l’Ordre de la Libération s’
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p073-t404 pages=73 unite="(en ETPT)" -->
+<!-- tableau id=p073-t404 pages=73 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 17 | 17 |
@@ -2511,7 +2447,7 @@ En vue d’apprécier la réactivité de l’État dans le paiement des dossiers
 #### 1.1 – Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p077-t534 pages=77 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2566,10 +2502,8 @@ Dans ce contexte, il est proposé de maintenir les cibles à 4,5 mois pour les r
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p079-t267 pages=79 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2586,10 +2520,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 1 594 473 | 464 141 | 71 986 096 | 74 044 710 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p079-t471 pages=79 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2609,10 +2541,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 80 -->
 <!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p080-t236 pages=80 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2637,10 +2567,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 <!-- p. 81 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p081-t152 pages=81 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2683,10 +2611,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2027, le montant pris en compte dans le total 2027 correspond au dernier chiffrage connu (montant 2026 ou 2025); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p082-t427 pages=82 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p082-t427 pages=82 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -2694,10 +2621,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Coût total des dépenses fiscales |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p082-t608 pages=82 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p082-t608 pages=82 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -2712,10 +2638,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p083-t254 pages=83 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2736,10 +2660,9 @@ L’action 02 correspond au dispositif du décret n° 2004-751 du 27 juillet 200
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p083-t738 pages=83-84 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p083-t738 pages=83-84 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des › mesures de › périmètre pour 2027 (2) | Effet des › mesures de › transfert pour 2027 (3) | Effet des › corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois › 2026 sur 2027 | dont impact des schémas d'emplois › 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2761,10 +2684,9 @@ Aucune création d’emplois n’est prévue en 2027.
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p084-t514 pages=84 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p084-t514 pages=84 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2026 | PLF 2027 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois 2026 sur 2027 | dont impact du schéma d'emplois 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2773,7 +2695,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 16,00 | 16,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p084-t633 pages=84 unite="(en ETP)" -->
+<!-- tableau id=p084-t633 pages=84 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2027 |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 14,00 |
@@ -2786,10 +2710,8 @@ Les deux postes à l’étranger correspondent à l’antenne de la CIVS à Berl
 <!-- p. 85 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p085-t151 pages=85 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -2800,10 +2722,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 16,00 |
 <!-- /tableau -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p085-t322 pages=85 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2026-2027 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -2812,10 +2732,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Nombre d’apprenti : 1.
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p085-t486 pages=85 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2026 | PLF 2027 |
 | --- | --- | --- |
@@ -2839,7 +2757,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 (en millions d'euros)
 
 <!-- tableau id=p085-t786 pages=85 -->
-Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
+- **Titre** : Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
 
 |  |  |
 | --- | --- |
@@ -2850,7 +2768,9 @@ Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
 <!-- p. 86 -->
 <!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
-<!-- tableau id=p086-t119 pages=86 unite="(en millions d'euros)" -->
+<!-- tableau id=p086-t119 pages=86 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
 | Impact des mesures de transfert et de périmètre 2026–2027 | 0,00 |
@@ -2882,10 +2802,8 @@ Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
 
 Le montant inscrit dans la ligne « Autres » de la rubrique « Autres variations des dépenses de personnels » correspond principalement aux évolutions ponctuelles de rémunération des collaborateurs rémunérés à l’acte (15 k€).
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p086-t571 pages=86 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2027 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2910,20 +2828,16 @@ L’action sociale du programme 158 (hors titre 2) est prise en charge par l’a
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p088-t296 pages=88 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 15 594 | 0 | 74 034 929 | 74 034 929 | 3 180 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p088-t411 pages=88 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2935,10 +2849,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 72 450 237 3 180 0 0
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p088-t643 pages=88 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -2954,10 +2866,8 @@ Conformément à la convention cadre conclue entre l’ONaC-VG et la DSAF le 9 m
 
 #### ACTION (42,9 %)
 
-#### 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
-
 <!-- tableau id=p089-t227 pages=89 -->
-01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
+- **Titre** : 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3034,10 +2944,8 @@ Les montants demandés sont en diminution par rapport aux crédits fixés en loi
 
 #### ACTION (57,1 %)
 
-#### 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
-
 <!-- tableau id=p091-t508 pages=91 -->
-02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
+- **Titre** : 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

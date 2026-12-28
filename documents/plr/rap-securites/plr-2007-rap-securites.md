@@ -39,7 +39,6 @@ errata: []
 Version du 28/05/2008 à 12:43:19
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -165,9 +164,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 2 500 751 691 | 2 425 154 759 | 2 360 266 787 | 2 405 818 847 |
 | › 05 Exercice des missions militaires | Prévision LFI y.c. FDC et ADP | 121 394 876 | 128 251 536 | 121 394 876 | 128 251 536 |
 | + | Consommation | 133 641 707 | 137 033 793 | 133 641 707 | 137 033 793 |
-<!-- /tableau -->
 
-Avertissement : Méthode de répartition des données de l’exécution 2007
+- **Note** : Méthode de répartition des données de l’exécution 2007
+<!-- /tableau -->
 
 Afin de prendre en compte la particularité des activités des services de la police nationale, qui est très souvent pluridisciplinaire, le mode opératoire suivant a été retenu pour la gestion budgétaire du programme en 2007 :
 
@@ -181,7 +180,7 @@ Cet exercice de répartition des crédits des services entre les actions opérat
 <!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Sécurité 9 -->
 
 <!-- tableau id=p009-t224 pages=9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
-Le tableau ci-dessous présente la restitution comptable brute :
+- **Titre** : Le tableau ci-dessous présente la restitution comptable brute :
 
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -352,10 +351,8 @@ Aux premiers rangs des priorités gouvernementales, l’amélioration de la séc
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
-
 <!-- tableau id=p016-t254 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -377,10 +374,8 @@ Aux premiers rangs des priorités gouvernementales, l’amélioration de la séc
 | Totaux des AE consommées |  |  | 7 022 505 169 | 781 845 477 | 347 099 140 | 18 204 | 8 151 467 990 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
-
 <!-- tableau id=p016-t542 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -421,10 +416,8 @@ Cet exercice de répartition des crédits des services entre les actions opérat
 
 Ces deux tableaux présentent la restitution comptable brute :
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -447,10 +440,8 @@ Ces deux tableaux présentent la restitution comptable brute :
 | Totaux des AE consommées |  |  | 7 022 505 169 | 781 845 477 | 347 099 140 | 18 204 | 8 151 467 990 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t524 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -478,10 +469,8 @@ Ces deux tableaux présentent la restitution comptable brute :
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
-
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,10 +490,8 @@ Ces deux tableaux présentent la restitution comptable brute :
 | Totaux des AE consommées |  |  | 6 821 292 102 | 1 326 415 092 | 338 294 452 | 3 422 987 |  | 8 489 424 633 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
-
 <!-- tableau id=p019-t500 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -522,9 +509,9 @@ Ces deux tableaux présentent la restitution comptable brute :
 | + |  | Consommation 2006 | 734 146 664 | 438 541 656 | 221 707 253 | 612 765 |  | 1 395 008 338 |
 | Totaux des CP prévus en LFI |  |  | 6 900 410 478 | 812 476 791 | 265 050 950 | 34 422 559 | 8 012 360 778 | 8 027 764 428 |
 | Totaux des CP consommés |  |  | 6 821 292 102 | 851 859 249 | 302 741 511 | 612 765 |  | 7 976 505 627 |
-<!-- /tableau -->
 
-Avertissement : Méthode de répartition des données de l’exécution 2006
+- **Note** : Méthode de répartition des données de l’exécution 2006
+<!-- /tableau -->
 
 Afin de prendre en compte la particularité des activités des services de la police nationale, qui est très souvent pluridisciplinaire, le mode opératoire suivant a été retenu pour la gestion budgétaire du programme en 2006 :
 
@@ -537,10 +524,8 @@ Pour restituer une information fidèle à la réalité de l'activité des servic
 
 Cet exercice de répartition des crédits des services entre les actions opérationnelles en fonction de la répartition constatée de l'activité des services fonde donc l'élaboration du RAP 2007. Les deux tableaux ci-dessous présentent la restitution comptable brute :
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t254 pages=20 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -560,10 +545,8 @@ Cet exercice de répartition des crédits des services entre les actions opérat
 | Totaux des AE consommées |  |  | 6 821 292 102 | 1 326 415 092 | 338 294 452 | 3 422 987 |  | 8 489 424 633 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t510 pages=20 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,10 +590,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 22 -->
 <!-- entete-page: 22 Police nationale Programme n° 176 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p022-t237 pages=22 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -636,10 +617,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p022-t661 pages=22 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -653,10 +632,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p023-t274 pages=23 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -668,20 +645,16 @@ DÉCRET DE TRANSFERT
 | Totaux |  | 191 029 |  | 191 029 |  | 11 599 827 |  | 10 999 827 |
 <!-- /tableau -->
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p023-t439 pages=23 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/12/2007 |  |  |  |  |  | 767 919 |  | 767 919 |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p023-t534 pages=23 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -690,10 +663,8 @@ DÉCRET D’AVANCE
 | Totaux |  |  |  |  |  | 42 271 697 |  | 38 858 270 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p023-t663 pages=23 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -706,10 +677,8 @@ ARRÊTÉ DE REPORT
 <!-- p. 24 -->
 <!-- entete-page: 24 Police nationale Programme n° 176 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p024-t137 pages=24-25 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -785,20 +754,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 25 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 176 Police nationale 25 -->
 
-### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p025-t386 pages=25 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  |  |  |  | 21 900 000 | 11 552 814 | 21 900 000 | 4 531 850 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p025-t482 pages=25 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -810,10 +775,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p026-t236 pages=26 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement Dépenses directes | Dépenses complètes | Coûts directs | Coûts complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -824,9 +787,9 @@ PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 | 05 | Police judiciaire et concours à la justice | 1 975 233 075 | 1 975 233 075 | 2 454 244 281 | 2 021 770 660 | 2 510 861 877 |
 | 06 | Commandement, ressources humaines et logistique | 1 404 449 673 | 1 384 143 085 | 0 | 1 416 754 264 | 0 |
 | Totaux |  | 8 151 467 990 | 8 147 885 943 | 8 387 494 151 | 10 953 035 294 | 8 580 560 932 |
-<!-- /tableau -->
 
-Avertissement : Méthode de répartition des données de l’exécution 2007
+- **Note** : Méthode de répartition des données de l’exécution 2007
+<!-- /tableau -->
 
 Afin de prendre en compte la particularité des activités des services de la police nationale, qui est très souvent pluridisciplinaire, le mode opératoire suivant a été retenu pour la gestion budgétaire du programme en 2007 :
 
@@ -877,7 +840,7 @@ ACTION n° 06 : Commandement, ressources humaines et logistique
 ### INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Police
 
 <!-- tableau id=p028-t262 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -890,7 +853,7 @@ Commentaires techniques : Les données sont collectées auprès des circonscript
 ### INDICATEUR 1.2 : Taux global d’élucidation en zone Police
 
 <!-- tableau id=p028-t480 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,7 +872,7 @@ Cette baisse globale est d'autant plus remarquable que  les infractions relevée
 ### INDICATEUR 2.1 : Nombre de crimes et délits constatés en délinquance de voie publique (DVP) en zone Police
 
 <!-- tableau id=p029-t369 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -929,7 +892,7 @@ La délinquance de voie publique regroupe des infractions diverses (en particuli
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Police
 
 <!-- tableau id=p030-t209 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -953,7 +916,7 @@ La lutte contre l'insécurité routière a connu des résultats exceptionnels de
 ### INDICATEUR 4.1 : Taux d’emploi des CRS
 
 <!-- tableau id=p031-t209 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -966,7 +929,7 @@ Commentaires techniques : Taux d'emploi des CRS en sécurité générale -  C'es
 ### INDICATEUR 4.2 : Indice de disponibilité des forces de maintien de l’ordre
 
 <!-- tableau id=p031-t403 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -985,7 +948,7 @@ Les taux d'emploi des CRS dépendent des évènements pour une large part. Les a
 ### INDICATEUR 5.1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique
 
 <!-- tableau id=p032-t221 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -997,7 +960,7 @@ Commentaires techniques : Cet indicateur met en relation l'évolution de la part
 ### INDICATEUR 5.2 : Taux de criminalité de voie publique
 
 <!-- tableau id=p032-t418 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1009,7 +972,7 @@ Commentaires techniques : Les données démographiques utilisées par le service
 ### INDICATEUR 5.3 : Taux d’efficacité dans le traitement procédural des violences urbaines
 
 <!-- tableau id=p032-t626 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1028,7 +991,7 @@ Ces trois indicateurs permettent de mesurer l'impact de la présence policière 
 ### INDICATEUR 6.1 : Part de l’activité réalisée à l’extérieur des locaux de service
 
 <!-- tableau id=p033-t505 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,7 +1008,7 @@ L'amélioration de la sécurité de nos concitoyens implique une présence plus 
 ### INDICATEUR 7.1 : Taux de dépistage positif d’alcoolémie
 
 <!-- tableau id=p034-t247 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1057,7 +1020,7 @@ Commentaires techniques : Les données comprennent les dépistages d'alcoolémie
 ### INDICATEUR 7.2 : Taux de dépistage positif de produits stupéfiants
 
 <!-- tableau id=p034-t419 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,7 +1032,7 @@ Commentaires techniques : Les dépistages sont effectués lors d'accidents morte
 ### INDICATEUR 7.3 : Indice d’efficacité des opérations de contrôle de vitesse sur les infractions à la vitesse relevées dans les zones accidentogènes
 
 <!-- tableau id=p034-t630 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1088,7 +1051,7 @@ Si en 2007 les résultats de la politique de sécurité routière n’ont pas é
 ### INDICATEUR 8.1 : Coût moyen d’une rétention en centre de rétention administrative POLICE
 
 <!-- tableau id=p035-t572 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,7 +1067,7 @@ Commentaires techniques : Entre dans le mode de calcul de cet indicateur le coû
 ### INDICATEUR 8.2 : Nombre d’éloignements effectifs.
 
 <!-- tableau id=p036-t154 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1119,7 +1082,7 @@ Commentaires techniques : Sont comptabilisés les étrangers effectivement éloi
 ### INDICATEUR 8.3 : Nombre d’interpellations d’"aidants".
 
 <!-- tableau id=p036-t400 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,7 +1096,7 @@ Commentaires techniques : La nature précise des données de base est : le nombr
 ### INDICATEUR 8.4 : Taux de remise en liberté de personnes placées en rétention administrative par le juge des libertés et de la détention (JLD) pour vice de procédure imputable aux services de police
 
 <!-- tableau id=p036-t637 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,7 +1115,7 @@ La reconduite à la frontière des étrangers en situation irrégulière est une
 ### INDICATEUR 9.1 : Taux d’élucidation des grandes catégories de la délinquance et des atteintes à l’intégrité contre les personnes
 
 <!-- tableau id=p037-t707 pages=37-38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1171,7 +1134,7 @@ Commentaires techniques : Les prévisions des taux d'élucidation des quatre gra
 ### INDICATEUR 9.2 : Taux d’élucidation de la délinquance de voie publique
 
 <!-- tableau id=p038-t313 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1190,7 +1153,7 @@ Le taux d'élucidation des crimes et délits est un indicateur de l'activité de
 ### INDICATEUR 10.1 : Taux de réalisation des formations institutionnelles prioritaires
 
 <!-- tableau id=p039-t209 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1202,7 +1165,7 @@ Commentaires techniques : L'indicateur mesure la performance de la DFPN dans la 
 ### INDICATEUR 10.2 : Pourcentage de policiers affectés en zone couverte par ACROPOL
 
 <!-- tableau id=p039-t407 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,7 +1177,7 @@ Commentaires techniques : Cet indicateur est renseigné mensuellement à partir 
 ### INDICATEUR 10.3 : Taux d’indisponibilité des véhicules de la Police Nationale
 
 <!-- tableau id=p039-t597 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1230,7 +1193,7 @@ Commentaires techniques : Les données de base de cet indicateur concernent uniq
 ### INDICATEUR 10.4 : Pourcentage du montant de l’action 6 par rapport au montant total du programme (en crédits de paiement)
 
 <!-- tableau id=p040-t166 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,10 +1209,8 @@ L'objectif est d'offrir aux services de police les meilleures conditions de form
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t221 pages=41 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1288,7 +1249,7 @@ Cet exercice de répartition des crédits des services entre les actions opérat
 <!-- entete-page: 42 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p042-t145 pages=42 lignes="Prévision LFI|Consommation" -->
-Les données ci-dessous présentent la restitution comptable brute :
+- **Titre** : Les données ci-dessous présentent la restitution comptable brute :
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1341,7 +1302,7 @@ Au total, le montant des crédits disponibles s’est donc élevé à  1 442 969
 ### EXÉCUTION DES AMENDEMENTS PARLEMENTAIRES
 
 <!-- tableau id=p043-t426 pages=43 -->
-La réserve parlementaire a été exécutée conformément aux amendements. La répartition par action et par titre est la suivante : Titre 3 Titre 6 Total HT2
+- **Titre** : La réserve parlementaire a été exécutée conformément aux amendements. La répartition par action et par titre est la suivante : Titre 3 Titre 6 Total HT2
 
 |  | AE | CP | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,10 +1311,8 @@ La réserve parlementaire a été exécutée conformément aux amendements. La r
 | Total | 4 000 | 4 000 | 12 000 | 12 000 | 4 000 | 4 000 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p043-t534 pages=43 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › LFI 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1382,10 +1341,8 @@ DÉPENSES DE PERSONNEL
 
 La consommation annuelle d'ETPT en 2007 s'est élevée à 148 410 ETPT soit un différentiel de 1 555 ETPT par rapport au plafond autorisé par le Parlement en loi de finances initiale (1%). La consommation réelle des effectifs constatée en 2007 révèle des écarts peu significatifs par rapport à la prévision effectuée lors de l'élaboration du PLF 2007. Les écarts les plus importants concernent d’une part les gardiens de la paix dont les recrutements se sont effectués plus tard au cours de l'année que prévu et dont le nombre des sorties a été plus important que prévu notamment en raison d’une augmentation significative des retraites, d’autre part les adjoints de sécurité en raison de la difficulté à stabiliser la population concernée sur ces emplois. L'année 2007 a vu l'application de la dernière tranche de la LOPSI et de la quatrième tranche du protocole du 17 juin 2004 relatif aux « corps et aux carrières de la police nationale ». Par catégorie d'emploi, les flux d'entrées et de sorties ont été les suivants : Hauts-fonctionnaires, corps de conception et de direction, corps de commandement : 268 entrées pour 1 125 sorties, soit un différentiel de -857 correspondant à la déflation des corps d'encadrement supérieur prévue par le protocole corps et carrières : le nombre de commissaires a été réduit de 35 ETP en 2007 et le corps des officiers a été réduit de 822 ETP. Cette déflation a été principalement alimentée par les départs en retraites (79 dans le corps des commissaires et 847 dans le corps des officiers). Corps d'encadrement et d'application : 4 968 entrées pour 4 553 sorties, soit un différentiel de 415 ETP. Les départs à la retraite ont concerné 3 295 fonctionnaires, soit beaucoup plus que ce qui avait été prévu initialement. L’augmentation du nombre des retraites entre 2006 et 2007 (+16%) explique en grande partie la sous consommation des emplois (- 329 ETP) pour cette catégorie. Personnels techniques : 501 entrées pour 259 sorties, soit un différentiel de 242 ETP. Les départs à la retraite ont concerné 103 fonctionnaires. L'augmentation des effectifs des fonctionnaires techniques est liée à l'application de la LOPSI qui a prévu le recrutement de fonctionnaires des corps de soutien et du protocole corps et carrières qui a prévu la création de postes dans les corps de soutien en contrepartie de la déflation des corps de commissaires et d'officiers. Personnels administratifs : 835 entrées pour 688 sorties (dont 154 départs en retraite), soit un solde de 147 ETP. L'accroissement des effectifs de cette catégorie répond aux mêmes explications que celui des fonctionnaires techniques. Personnels scientifiques : 108 entrées pour 75 sorties (dont 6 départs en retraite) soit un solde de 33 ETP. L’augmentation progressive des effectifs de scientifiques au sein de la police nationale répond aux objectifs de la LOPSI de renforcer de façon pluriannuelle les moyens de la police technique et scientifique. Adjoints de sécurité : 4 631 entrées pour 4 787 sorties, soit un différentiel de -156 ADS. Sont comptabilisés dans cette catégorie les adjoints de sécurité, les cadets de la République et les adjoints de sécurité recrutés à partir de février 2006 en contrat d'accompagnement dans l'emploi en application du plan "banlieues". C’est notamment dans cette catégorie d’emploi que l’écart entre les prévisions et la réalité des effectifs présents est le plus important en raison de la « volatilité » de la population concernée sur le marché de l’emploi.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p044-t722 pages=44-45 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1493,7 +1450,7 @@ AE affectées non engagées au 31/12/2007 (*)
 CP ouverts en 2007 (**)
 
 <!-- tableau id=p049-t349 pages=49 -->
-146 674 657 8 171 016 091
+- **Titre** : 146 674 657 8 171 016 091
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 (1) | AE engagées en 2007 (2) | Total des engagements réalisés au 31/12/2007 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -1545,10 +1502,8 @@ sur 2008
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Ordre public et protection de la souveraineté
-
 <!-- tableau id=p050-t204 pages=50 -->
-ACTION n° 01 : Ordre public et protection de la souveraineté
+- **Titre** : ACTION n° 01 : Ordre public et protection de la souveraineté
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1560,10 +1515,8 @@ ACTION n° 01 : Ordre public et protection de la souveraineté
 
 19 854 ETPT contribuent à cette action. Cette action recouvre la fonction « maintien de l’ordre et protection spécialisée » et la fonction « renseignement ». La fonction « maintien de l’ordre et protection spécialisée » représente 14 657 ETPT répartis entre les services suivants : sécurité publique, CRS, préfecture de police (pour ces trois services, part des effectifs correspondant à la clé de répartition par activité), RAID, service de protection des hautes personnalités (SPHP), l’unité de coordination de la lutte anti-terroriste (UCLAT) ainsi que le service de sécurité du ministère de l’intérieur (SSMI) précédemment rattaché à l’action 6. La fonction « renseignement » représente 5 197 ETPT correspondant à la totalité des effectifs de la direction de la surveillance du territoire (DST) et de la direction centrale des renseignements généraux (RG) ainsi qu’une partie des effectifs de la direction des renseignements généraux de la préfecture de police. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t558 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1571,10 +1524,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 150 000 |  | 150 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p050-t666 pages=50 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1625,10 +1576,8 @@ Les dépenses de parc lourd de la police nationale ont été en 2007 de 10 955 9
 
 -39 384 ETPT de la sécurité publique ; - 6 384 ETPT de la préfecture de police (en particulier de la direction de la police urbaine de proximité) ; - 5 844 ETPT des CRS. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p052-t312 pages=52 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1636,10 +1585,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  |  |  |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p052-t421 pages=52 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1662,10 +1609,8 @@ Le budget exécuté pour cette fonction est de 125 087 795 € en AE et en CP. C
 <!-- p. 53 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 53 -->
 
-### ACTION n° 03 : Sécurité routière
-
 <!-- tableau id=p053-t160 pages=53 -->
-ACTION n° 03 : Sécurité routière
+- **Titre** : ACTION n° 03 : Sécurité routière
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1679,20 +1624,16 @@ Cette action emploie 10 067 ETPT, ainsi répartis :
 
 -5 489 ETPT de la sécurité publique ; - 1 542 ETPT de la préfecture de police (en particulier de la direction de l’ordre public et de la circulation) ; - 3 036 ETPT des CRS. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t418 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 32 520 540 | 25 003 897 | 32 520 540 | 25 016 887 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p053-t514 pages=53 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1709,10 +1650,8 @@ Il s’agit de la prévision d’exécution des amendements parlementaires voté
 <!-- p. 54 -->
 <!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### ACTION n° 04 : Police des étrangers et sûreté des transports internationaux
-
 <!-- tableau id=p054-t147 pages=54 -->
-ACTION n° 04 : Police des étrangers et sûreté des transports internationaux
+- **Titre** : ACTION n° 04 : Police des étrangers et sûreté des transports internationaux
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1726,10 +1665,8 @@ ACTION n° 04 : Police des étrangers et sûreté des transports internationaux
 
 -1 272 ETPT de la sécurité publique ; - 614 ETPT de la préfecture de police. Les missions de police de l’immigration sont à titre principal assurées par une partie des effectifs de la direction des renseignements généraux de la préfecture de police à Paris et en petite couronne ; - 258 ETPT des CRS. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p054-t466 pages=54 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1737,10 +1674,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  |  |  |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p054-t574 pages=54 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1785,10 +1720,8 @@ Elle regroupe les crédits dédiés au financement des reconduites à la fronti�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p056-t180 pages=56 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1796,10 +1729,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public | 8 422 000 | 7 969 058 | 8 422 000 | 7 969 058 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p056-t289 pages=56 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1837,10 +1768,8 @@ Les crédits consommés s’élèvent à 97 617 710 € en AE et en CP, soit 12,
 
 -cabinet de la direction générale de la police nationale (DGPN), y compris le service central automobile ; - service de coopération technique internationale de police (SCTIP) ; - inspection générale de la police nationale (IGPN), y compris à Paris l’inspection générale des services (IGS) ; - direction de l’administration de la police nationale (DAPN), ainsi que les secrétariats généraux pour l’administration de la police (SGAP) et des services administratifs et techniques de la police (SATP outre-mer) ; - direction de la formation de la police nationale (DFPN), y compris le réseau d’écoles nationales de police, de centres de formation et les directions régionales du recrutement et de la formation (DRRF) ; - une partie des effectifs de la préfecture de police (secrétariat général pour l’administration : direction des ressources humaines, direction des finances, de la commande publique et de la performance, direction de la logistique, service des affaires immobilières) ; - les élèves en formation dans les écoles de police. Par convention figurent enfin les personnels placés dans une position statutaire particulière (mises à disposition externes, décharges d’activité,…) ainsi que les personnels affectés à l’Ecole nationale supérieure de police (ENSP), établissement public administratif en charge de la formation initiale et continue des commissaires de police qui fait l’objet d’une présentation en tant qu’« opérateur de l’État » pour le compte du programme Police nationale. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t450 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1896,10 +1825,8 @@ Elles comprennent les crédits alloués aux « systèmes d’information et de c
 <!-- p. 60 -->
 <!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p060-t150 pages=60 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2015,10 +1942,8 @@ La quasi-totalité des sommes budgétées en titre 6 (dépenses d'intervention) 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p063-t221 pages=63 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2028,10 +1953,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 38 076 267 | 50 420 115 | 10 598 339 | 10 598 339 | 37 477 073 | 52 437 487 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p063-t396 pages=63 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 (RAP) | Prévision 2007 (Budget prévisionnel) | Réalisation 2007 (Compte financier) |
 | --- | --- | --- | --- |
@@ -2040,10 +1963,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) |  |  |  |
 <!-- /tableau -->
 
-### EMPLOIS DES OPERATEURS
-
 <!-- tableau id=p063-t548 pages=63 -->
-EMPLOIS DES OPERATEURS
+- **Titre** : EMPLOIS DES OPERATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2066,10 +1987,9 @@ L'École Nationale Supérieure de la Police (ENSP) a été érigée en établiss
 
 -participer à la formation continue des fonctionnaires des autres corps de la police nationale ou de toute autre catégorie d'agents publics dans le domaine de la sécurité ; - assurer la formation initiale ou continue des auditeurs et stagiaires étrangers ainsi que les missions de coopération internationale en matière de formation qui lui sont confiées par le ministre de l'Intérieur ; - exercer une mission d'information et de conseil juridique auprès des services de police de sa compétence ; - assurer une préparation au concours externe de commissaire de police. L’ENSP est rattachée à l’action 6 « commandement, ressources humaines et logistique » du programme « police nationale ».
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p064-t540 pages=64 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p064-t540 pages=64 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2081,7 +2001,7 @@ FINANCEMENT DE L’ÉTAT
 ### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p064-t707 pages=64 -->
-Prévision 2007 (En milliers d’euros)
+- **Titre** : Prévision 2007 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -2096,17 +2016,15 @@ Total
 <!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 176 Police nationale 65 -->
 
 <!-- tableau id=p065-t127 pages=65 -->
-Exécution 2007 (En milliers d’euros)
+- **Titre** : Exécution 2007 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
 | 2 176 |  |  | 499 | 2 675 |
 <!-- /tableau -->
 
-### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p065-t218 pages=65 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision 2007 (budget prévisionnel) › Destination | Personnel | Fonctionnement | Intervention | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2117,10 +2035,8 @@ DÉPENSES DE L’OPÉRATEUR
 | Totaux | 115 | 1 814 | 0 | 381 | 2 310 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p065-t405 pages=65 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -2162,10 +2078,9 @@ L'institut national de police scientifique (INPS), créé par l'article 58 de la
 <!-- p. 67 -->
 <!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 176 Police nationale 67 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p067-t160 pages=67 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p067-t160 pages=67 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2174,10 +2089,8 @@ FINANCEMENT DE L’ÉTAT
 | Totaux | 6 927 | 6 927 | 8 000 | 8 000 | 8 000 | 8 000 |
 <!-- /tableau -->
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p067-t322 pages=67 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2186,10 +2099,8 @@ RESSOURCES DE L’OPÉRATEUR
 | › 8 000 |  |  | 3 793 | 11 793 |
 <!-- /tableau -->
 
-### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p067-t487 pages=67 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision 2007 (budget prévisionnel) › Destination | Personnel | Fonctionnement | Intervention | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2200,10 +2111,8 @@ DÉPENSES DE L’OPÉRATEUR
 | Totaux | 4 | 7 869 | 0 | 1 092 | 8 965 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p067-t684 pages=67 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -2337,10 +2246,8 @@ CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 <!-- p. 70 -->
 <!-- entete-page: 70 Police nationale Programme n° 176 ANALYSE DES COÛTS PLR 2007 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p070-t184 pages=70 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2391,7 +2298,7 @@ Afin de prendre en compte la particularité des activités des services de la po
 <!-- /tableau -->
 
 <!-- tableau id=p071-t298 pages=71 -->
-Après répartition des données de l'exécution 2007 :
+- **Titre** : Après répartition des données de l'exécution 2007 :
 
 | Intitulé de l'action | Exécution 2007 Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Ecart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -2415,10 +2322,8 @@ D’un point de vue méthodologique les règles et conventions adoptées lors de
 <!-- p. 72 -->
 <!-- entete-page: 72 Police nationale Programme n° 176 ANALYSE DES COÛTS PLR 2007 -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p072-t169 pages=72 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2471,7 +2376,7 @@ DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 <!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 176 Police nationale 73 -->
 
 <!-- tableau id=p073-t144 pages=73 -->
-Après répartition des données de l'exécution 2007 :
+- **Titre** : Après répartition des données de l'exécution 2007 :
 
 | Intitulé de l'action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d'autre programme | Exécution 2007 après ventilation externe | Écart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -2675,10 +2580,8 @@ En 2007, la politique conduite par le gouvernement pour améliorer la sécurité
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p083-t254 pages=83 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2699,10 +2602,8 @@ En 2007, la politique conduite par le gouvernement pour améliorer la sécurité
 | Totaux des AE consommées |  |  | 6 004 395 215 | 995 801 511 | 476 620 084 | 7 396 106 | 7 484 212 916 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p083-t525 pages=83 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2728,10 +2629,8 @@ En 2007, la politique conduite par le gouvernement pour améliorer la sécurité
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p084-t255 pages=84 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2749,10 +2648,8 @@ En 2007, la politique conduite par le gouvernement pour améliorer la sécurité
 | Totaux des AE consommées |  |  | 5 863 533 202 | 998 474 774 | 616 722 893 | 11 764 556 |  | 7 490 495 425 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p084-t488 pages=84 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2793,10 +2690,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 86 -->
 <!-- entete-page: 86 Gendarmerie nationale Programme n° 152 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p086-t237 pages=86 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2819,10 +2714,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p086-t623 pages=86 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2836,10 +2729,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p087-t274 pages=87 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2850,40 +2741,32 @@ DÉCRET DE TRANSFERT
 | Totaux |  | 11 007 837 |  | 11 007 837 | 3 078 427 |  | 3 078 427 |  |
 <!-- /tableau -->
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p087-t427 pages=87 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/12/2007 |  |  |  |  | 30 000 000 | 900 000 | 30 000 000 |  |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p087-t522 pages=87 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/04/2007 |  |  |  |  |  | 3 502 399 |  | 561 559 |
 <!-- /tableau -->
 
-### DÉCRET D’ANNULATION
-
 <!-- tableau id=p087-t618 pages=87 -->
-DÉCRET D’ANNULATION
+- **Titre** : DÉCRET D’ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 23/08/2007 |  |  |  |  |  | 3 593 |  | 3 593 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p087-t713 pages=87 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2895,10 +2778,8 @@ ARRÊTÉ DE REPORT
 <!-- p. 88 -->
 <!-- entete-page: 88 Gendarmerie nationale Programme n° 152 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p088-t150 pages=88 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2925,10 +2806,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Totaux | 0 | 4 161 501 | 0 | 4 161 501 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p088-t495 pages=88 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2944,7 +2823,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-<!-- tableau id=p089-t336 pages=89 unite="(En millions d’euros)" -->
+<!-- tableau id=p089-t336 pages=89 -->
+- **Unité** : (En millions d’euros)
+
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
@@ -2961,10 +2842,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p090-t236 pages=90 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3015,7 +2894,7 @@ ACTION n° 05 : Exercice des missions militaires
 ### INDICATEUR 1.1 : Nombre de crimes et délits constatés
 
 <!-- tableau id=p092-t262 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3028,7 +2907,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les donnée
 ### INDICATEUR 1.2 : Taux d’élucidation global
 
 <!-- tableau id=p092-t462 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3051,7 +2930,7 @@ En 2007, la délinquance a baissé de 2,2%, soit 22 605 faits en moins par rappo
 ### INDICATEUR 2.1 : Nombre de crimes et délits constatés en DVP
 
 <!-- tableau id=p093-t493 pages=93 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3077,7 +2956,7 @@ Le dépassement de la cible s’explique par :
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB)
 
 <!-- tableau id=p094-t370 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3119,7 +2998,7 @@ La lutte contre l’insécurité routière est une priorité gouvernementale qui
 ### INDICATEUR 4.1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique (DVP)
 
 <!-- tableau id=p095-t599 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3134,7 +3013,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les donnée
 ### INDICATEUR 4.2 : Taux de criminalité de voie publique
 
 <!-- tableau id=p096-t154 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3148,7 +3027,7 @@ Cet objectif vise à améliorer l’organisation du service des unités afin que
 ### INDICATEUR 5.1 : Taux d’interventions réalisées dans un délai supérieur à 2 fois le délai moyen
 
 <!-- tableau id=p096-t613 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3163,7 +3042,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. L’informa
 ### INDICATEUR 5.2 : Part de l’activité réalisée à l’extérieur des locaux de l’unité
 
 <!-- tableau id=p097-t154 pages=97 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3177,7 +3056,7 @@ Deux indicateurs permettent de mesurer la pertinence des dispositifs mis en plac
 ### INDICATEUR 6.1 : Nombre moyen annuel de jours de déplacement par escadron de gendarmerie mobile (EGM)
 
 <!-- tableau id=p097-t691 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3192,7 +3071,7 @@ Commentaires techniques : Indicateur PLF 2007 supprimé au PLF 2008. La saisie d
 ### INDICATEUR 6.2 : Taux d’emploi des EGM en ordre public
 
 <!-- tableau id=p098-t174 pages=98 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3204,7 +3083,7 @@ Commentaires techniques : Indicateur PLF 2007 supprimé au PLF 2008. La saisie d
 ### INDICATEUR 6.3 : Taux d’emploi des EGM en sécurité générale
 
 <!-- tableau id=p098-t325 pages=98 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3229,7 +3108,7 @@ L’engagement des EGM en mission de sécurité générale s’effectue sur réq
 ### INDICATEUR 7.1 : Taux de dépistage positif d’alcoolémie
 
 <!-- tableau id=p099-t295 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3241,7 +3120,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les donnée
 ### INDICATEUR 7.2 : Taux de dépistage positif de produits stupéfiants
 
 <!-- tableau id=p099-t458 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3253,7 +3132,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les donnée
 ### INDICATEUR 7.3 : Nombre d’infractions vitesse par heure de fonctionnement des systèmes embarqués de contrôle automatisé
 
 <!-- tableau id=p099-t631 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3268,7 +3147,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les donnée
 ### INDICATEUR 7.4 : Nombre d’infractions vitesse relevées hors contrôle automatisé par heure-personnel de contrôle
 
 <!-- tableau id=p100-t166 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3297,7 +3176,7 @@ La réalisation de cet objectif mobilise l’ensemble des unités de gendarmerie
 ### INDICATEUR 8.1 : Taux d’élucidation détaillé pour chacune des 4 grandes catégories de la délinquance
 
 <!-- tableau id=p101-t385 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3314,7 +3193,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Le nombre d
 ### INDICATEUR 8.2 : Taux d’élucidation de la délinquance de voie publique
 
 <!-- tableau id=p101-t668 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3353,7 +3232,7 @@ L’objectif englobe la totalité des missions judiciaires de la gendarmerie acc
 ### INDICATEUR 9.1 : Pourcentage de réalisation des objectifs de formation collective fixés par la LPM
 
 <!-- tableau id=p102-t734 pages=102 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3369,7 +3248,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Sources : M
 ### INDICATEUR 9.2 : Taux de disponibilité des véhicules
 
 <!-- tableau id=p103-t226 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3381,7 +3260,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Ce taux est
 ### INDICATEUR 9.3 : Taux de vacance moyen des logements
 
 <!-- tableau id=p103-t388 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3393,7 +3272,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Ratio du no
 ### INDICATEUR 9.4 : Coût du m² loué
 
 <!-- tableau id=p103-t542 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3427,7 +3306,7 @@ La gestion des personnels et des formations ainsi que les politiques de soutien 
 ### INDICATEUR 10.1 : Part de l’activité consacrée aux missions militaires de protection et de contrôle
 
 <!-- tableau id=p105-t209 pages=105 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3448,7 +3327,7 @@ La gendarmerie nationale, force armée investie de missions de sécurité et de 
 ### INDICATEUR 11.1 : Nombre de jours OPEX/nombre de jours au total
 
 <!-- tableau id=p106-t209 pages=106 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3474,10 +3353,8 @@ L'action internationale de la gendarmerie contribue à promouvoir la France à l
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p107-t221 pages=107 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3513,10 +3390,8 @@ Présentation des choix de gestion et analyse générale des résultats (et éca
 <!-- p. 108 -->
 <!-- entete-page: 108 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p108-t143 pages=108 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3542,7 +3417,7 @@ DÉPENSES DE PERSONNEL
 ### ÉVOLUTION DES EMPLOIS
 
 <!-- tableau id=p108-t490 pages=108 -->
-1- Emplois 1 – 1 : Réalisation des effectifs. Exprimé en E.T.P.T
+- **Titre** : 1- Emplois 1 – 1 : Réalisation des effectifs. Exprimé en E.T.P.T
 
 | Catégories | PAP 2007 : Effectifs financés T2 (1) | Réalisation 2007 (2) | Variation | Dépenses 2007 (y/c. Charges sociales) (3) |
 | --- | --- | --- | --- | --- |
@@ -3652,10 +3527,8 @@ Pour le personnel civil, la moyenne d'âge du programme s'élève à 45 ans. Con
 <!-- p. 111 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 111 -->
 
-### 1 – 3 : Flux de sorties et d’entrées.
-
 <!-- tableau id=p111-t139 pages=111 -->
-1 – 3 : Flux de sorties et d’entrées.
+- **Titre** : 1 – 3 : Flux de sorties et d’entrées.
 
 |  | Sorties › Prévu (1) | Sorties › Réalisé | Entrées › Prévu (1) | Entrées › Réalisé |
 | --- | --- | --- | --- | --- |
@@ -3718,10 +3591,8 @@ S’agissant du personnel militaire, il est constaté une augmentation des dépa
 <!-- p. 113 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 113 -->
 
-### 2 - Coûts moyens 2 – 1 : Coût moyen annuel par catégorie d’emploi per capita
-
 <!-- tableau id=p113-t167 pages=113 -->
-2 - Coûts moyens 2 – 1 : Coût moyen annuel par catégorie d’emploi per capita
+- **Titre** : 2 - Coûts moyens 2 – 1 : Coût moyen annuel par catégorie d’emploi per capita
 
 |  | Catégorie 21 Rémunératio n et indemnités | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions | Catégorie 23 Prestations sociales (1) | Coût moyen total per capita 2007 (2) | Coût moyen per capita hors pensions et prestations sociales 2007(2) | (en euros) Rappel du coût moyen per capita hors pensions et prestations sociales du PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3765,10 +3636,8 @@ S’agissant du personnel militaire, les coûts d’entrée et de sortie sont co
 
 Pour le programme 152 « Gendarmerie nationale », le taux de Glissement Vieillesse, Technicité (GVT) positif des personnels militaires est estimé à 1,9 %. Le GVT positif des personnels civils est évalué au niveau ministériel à 1,5 %.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p114-t327 pages=114 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -3789,10 +3658,8 @@ L’écart entre la prévision du plafond d’emplois et la réalisation présen
 
 ### ÉLÉMENTS SALARIAUX
 
-### 1 - Mesures générales
-
 <!-- tableau id=p114-t660 pages=114 -->
-1 - Mesures générales
+- **Titre** : 1 - Mesures générales
 
 | Mesures générales | Prévision (en euros) | Réalisation (en euros) |
 | --- | --- | --- |
@@ -3812,8 +3679,9 @@ Le rachat des jours de congés non pris en 2007 prévu par le décret n° 2007-1
 
 Mesures catégorielles liées aux évolutions statutaires Prévision (en euros)
 
-<!-- tableau id=p115-t248 pages=115 unite="( en euros)" -->
-Réalisation
+<!-- tableau id=p115-t248 pages=115 -->
+- **Titre** : Réalisation
+- **Unité** : ( en euros)
 
 | Personnel civil | Personnel civil | Personnel civil |
 | --- | --- | --- |
@@ -3982,7 +3850,7 @@ Homme  575,84 M €
 ### ECHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
 <!-- tableau id=p118-t188 pages=118 -->
-BILAN FIN 2007  (Les données d’exécution ont été arrêtées à la date du 10 mars 2008)
+- **Titre** : BILAN FIN 2007  (Les données d’exécution ont été arrêtées à la date du 10 mars 2008)
 
 | Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
@@ -3996,7 +3864,7 @@ BILAN FIN 2007  (Les données d’exécution ont été arrêtées à la date du 
 | › | PLR (b) | 714,75 | 1 479,82 | 2 194,57 |
 | › | Écart (b) – (a) | N.C. | N.C. | N.C. |
 
-* Engagements – paiements effectués au 31/12/2006 (a) Somme EC hors AOT (transfert T5 HLPM).
+- **Note** : * Engagements – paiements effectués au 31/12/2006 (a) Somme EC hors AOT (transfert T5 HLPM).
 <!-- /tableau -->
 
 <!-- tableau id=p118-t342 pages=118 -->
@@ -4024,10 +3892,8 @@ L’écart entre prévision et consommation du reste à payer fin 2006 résulte 
 <!-- p. 119 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 119 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p119-t174 pages=119 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -4055,10 +3921,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Ordre et sécurité publics
-
 <!-- tableau id=p120-t204 pages=120 -->
-ACTION n° 01 : Ordre et sécurité publics
+- **Titre** : ACTION n° 01 : Ordre et sécurité publics
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4066,20 +3930,16 @@ ACTION n° 01 : Ordre et sécurité publics
 | Crédits de paiement | 2 731 432 899 | 0 | 2 731 432 899 | 2 765 231 620 | 0 | 2 765 231 620 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p120-t310 pages=120 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 |  | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Catégorie | Prévision LFI | Consommation | Prévision LFI | Consommation |
 <!-- /tableau -->
 
-### ACTION n° 02 : Sécurité routière
-
 <!-- tableau id=p120-t404 pages=120 -->
-ACTION n° 02 : Sécurité routière
+- **Titre** : ACTION n° 02 : Sécurité routière
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4087,10 +3947,8 @@ ACTION n° 02 : Sécurité routière
 | Crédits de paiement | 738 693 584 | 0 | 738 693 584 | 738 790 885 | 0 | 738 790 885 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Police judiciaire et concours à la justice
-
 <!-- tableau id=p120-t520 pages=120 -->
-ACTION n° 03 : Police judiciaire et concours à la justice
+- **Titre** : ACTION n° 03 : Police judiciaire et concours à la justice
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4098,10 +3956,8 @@ ACTION n° 03 : Police judiciaire et concours à la justice
 | Crédits de paiement | 1 525 905 791 | 0 | 1 525 905 791 | 1 418 001 859 | 0 | 1 418 001 859 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Commandement, ressources humaines et logistique
-
 <!-- tableau id=p120-t637 pages=120 -->
-ACTION n° 04 : Commandement, ressources humaines et logistique
+- **Titre** : ACTION n° 04 : Commandement, ressources humaines et logistique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4114,10 +3970,8 @@ ACTION n° 04 : Commandement, ressources humaines et logistique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p121-t180 pages=121 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4131,10 +3985,8 @@ L’action 4 « commandement, ressources humaines et logistique » retrace la fo
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p121-t434 pages=121 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4223,10 +4075,8 @@ Entretien, maintenance et travaux immobiliers : la hausse du coût unitaire s'ex
 <!-- p. 124 -->
 <!-- entete-page: 124 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### 4. Crédits spécifiques
-
 <!-- tableau id=p124-t139 pages=124 -->
-\4. Crédits spécifiques
+- **Titre** : 4. Crédits spécifiques
 
 | Catégorie de coûts | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4248,10 +4098,8 @@ Les dépenses liées aux crédits spécifiques représentent 0,2 % des dépenses
 
 ### 2. DEPENSES DE FONCTIONNEMENT RELEVANT DU PERIMETRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
-### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
-
 <!-- tableau id=p124-t520 pages=124 -->
-DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
 |  | Rubrique ou catégorie de coût | Prévision LFI (a) | Consommation (b) | Écart (b) – (a) |
 | --- | --- | --- | --- | --- |
@@ -4282,10 +4130,8 @@ Entretien programmé du personnel : L’intégralité des crédits consacrés à
 
 - le MCO des matériels de télécommunication et du réseau Rubis : 9,7 M€ d’AE et 9,7 M€ de CP prévus pour 7,9 M€ d’AE et 6,6 M€ de CP consommés. L’écart en CP entre prévision et consommation porte principalement sur le MCO aérien (-7 M€) et sur le MCO moyens informatiques (-5,4 M€). Il résulte des mesures prises en gestion pour maîtriser les dépenses.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p125-t467 pages=125 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4327,10 +4173,8 @@ Nature de l'opération : confier à un opérateur privé la conception, la réal
 
 - Livraisons prévues : en 2010. Coût de l'opération : 68,414 M€.
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L'ETAT (CATEGORIE 51)
-
 <!-- tableau id=p126-t561 pages=126 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L'ETAT (CATEGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L'ETAT (CATEGORIE 51)
 
 |  | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4347,10 +4191,8 @@ Ces crédits sont justifiés en titre 3 et repris dans les tableaux ci-dessus.
 
 ### 2. DEPENSES D’INVESTISSEMENT RELEVANT DU PERIMETRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L'ETAT (CATEGORIE 51)
-
 <!-- tableau id=p127-t162 pages=127 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L'ETAT (CATEGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L'ETAT (CATEGORIE 51)
 
 |  | Type d'opération ou catégorie de coût | Prévision LFI (a) | Consommation (b) | Écart (b) – (a) |
 | --- | --- | --- | --- | --- |
@@ -4416,7 +4258,7 @@ III – Description technique 3.1 – Performances 3.1.1. La composante « sauve
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 131 -->
 
 <!-- tableau id=p131-t165 pages=131 -->
-IV – Calendrier – Dates clés – Échéancier commandes-livraisons 4.1 – Calendrier
+- **Titre** : IV – Calendrier – Dates clés – Échéancier commandes-livraisons 4.1 – Calendrier
 
 | Evénements | Dates | Dates |
 | --- | --- | --- |
@@ -4430,7 +4272,7 @@ IV – Calendrier – Dates clés – Échéancier commandes-livraisons 4.1 – 
 #### 4.2 – Échéancier commandes-livraisons
 
 <!-- tableau id=p131-t301 pages=131 -->
-Composante sauvetage / intervention (EC145) :
+- **Titre** : Composante sauvetage / intervention (EC145) :
 
 | Années |  | Avant 2004 | 2004 | 2005 | 2006 | 2007 | 2008 | Après 2008 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4443,7 +4285,7 @@ Composante sauvetage / intervention (EC145) :
 <!-- /tableau -->
 
 <!-- tableau id=p131-t401 pages=131 -->
-Composante surveillance intervention (EC 135) :
+- **Titre** : Composante surveillance intervention (EC 135) :
 
 | Années |  | Avant 2004 | 2004 | 2005 | 2006 | 2007 | 2008 | Après 2008 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4456,7 +4298,7 @@ Composante surveillance intervention (EC 135) :
 <!-- /tableau -->
 
 <!-- tableau id=p131-t541 pages=131 -->
-V – Aspects financiers 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (en € courants)
+- **Titre** : V – Aspects financiers 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (en € courants)
 
 |  | Opération | Prévision LFI (a) | Consommation (b) | Écart (b)-(a) |
 | --- | --- | --- | --- | --- |
@@ -4472,7 +4314,7 @@ Les 10 M€ d’AE non prévus en LFI correspondent à la couverture des hausses
 | LPM | PLR (b) | 179,47 | 10,41 | 189,88 |
 |  | Écart (b) – (a) |  |  |  |
 
-* Engagements – paiements effectués au 31/12/2006
+- **Note** : * Engagements – paiements effectués au 31/12/2006
 <!-- /tableau -->
 
 <!-- p. 132 -->
@@ -4518,7 +4360,7 @@ Cette opération est conduite par la DGA dans le cadre d’une collaboration ave
 <!-- entete-page: 134 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p134-t165 pages=134 -->
-IV – Calendrier – Dates clés – Échéancier commandes-livraisons 4.1 – Calendrier
+- **Titre** : IV – Calendrier – Dates clés – Échéancier commandes-livraisons 4.1 – Calendrier
 
 | Evénements | Dates | Dates |
 | --- | --- | --- |
@@ -4532,7 +4374,7 @@ IV – Calendrier – Dates clés – Échéancier commandes-livraisons 4.1 – 
 <!-- /tableau -->
 
 <!-- tableau id=p134-t351 pages=134 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Années |  | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | Après 2007 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4545,7 +4387,7 @@ IV – Calendrier – Dates clés – Échéancier commandes-livraisons 4.1 – 
 <!-- /tableau -->
 
 <!-- tableau id=p134-t464 pages=134 -->
-V – Aspects financiers 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (en € courants)
+- **Titre** : V – Aspects financiers 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (en € courants)
 
 |  | Opération | Prévision LFI (a) | Consommation (b) | Écart (b)-(a) |
 | --- | --- | --- | --- | --- |
@@ -4561,7 +4403,7 @@ Le Conseil d’Etat ayant annulé la procédure, les 97 M€ prévus en LFI 2007
 |  | PLR (b) | 0,00 | 0,004 | 0,004 |
 |  | Écart (b) – (a) |  |  |  |
 
-* Engagements – paiements effectués au 31/12/2006
+- **Note** : * Engagements – paiements effectués au 31/12/2006
 <!-- /tableau -->
 
 <!-- tableau id=p134-t689 pages=134 -->
@@ -4576,10 +4418,8 @@ Commentaires : idem commentaires 5.1
 <!-- p. 135 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 135 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p135-t162 pages=135 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4588,10 +4428,8 @@ DÉPENSES D’INTERVENTION
 
 ### DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
 
-### TRANSFERT AUX COLLECTIVITÉS TERRITORIALES (CATÉGORIE 63)
-
 <!-- tableau id=p135-t284 pages=135 -->
-TRANSFERT AUX COLLECTIVITÉS TERRITORIALES (CATÉGORIE 63)
+- **Titre** : TRANSFERT AUX COLLECTIVITÉS TERRITORIALES (CATÉGORIE 63)
 
 |  | Type d'opération ou catégorie de coût | Prévision LFI (a) | Consommation (b) | Écart (b) – (a) |
 | --- | --- | --- | --- | --- |
@@ -4613,10 +4451,8 @@ Les crédits du titre 6 servent à couvrir les subventions d’investissement de
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHESE LPM / HLPM – ACTION 4 (HORS TITRE 2)
-
 <!-- tableau id=p135-t632 pages=135-136 -->
-SYNTHESE LPM / HLPM – ACTION 4 (HORS TITRE 2)
+- **Titre** : SYNTHESE LPM / HLPM – ACTION 4 (HORS TITRE 2)
 
 |  |  | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4647,7 +4483,7 @@ SYNTHESE LPM / HLPM – ACTION 4 (HORS TITRE 2)
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PÉRIMÈTRE LPM HORS T2 – ACTION 4
 
 <!-- tableau id=p136-t307 pages=136 -->
-BILAN FIN 2007
+- **Titre** : BILAN FIN 2007
 
 | Engagements | + | Reste à payer fin 2006* | Engagement 2007 | Total |
 | --- | --- | --- | --- | --- |
@@ -4655,7 +4491,7 @@ BILAN FIN 2007
 | › | PLR (b) | 693,83 | 466,82 | 1 160,65 |
 | › | Écart (b) – (a) | -105,60 | -533,18 | -638,78 |
 
-* Engagements – paiements effectués au 31/12/2006
+- **Note** : * Engagements – paiements effectués au 31/12/2006
 <!-- /tableau -->
 
 <!-- tableau id=p136-t384 pages=136 -->
@@ -4736,10 +4572,8 @@ Exercice des missions militaires
 
 Exercice des missions militaires
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p137-t664 pages=137 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -4786,10 +4620,8 @@ L’écart avec la prévision après ventilation interne est de -52,4 millions d
 <!-- p. 139 -->
 <!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 152 Gendarmerie nationale 139 -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p139-t143 pages=139 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |

@@ -216,8 +216,9 @@ A.  1,21 MILLIARD D’EUROS OUVERTS EN LOI DE FINANCES RECTIFICATIVE
 
 La loi de finances initiale pour 2017 a doté la mission de près de 17,8 milliards d’euros en AE et en CP, en légère augmentation par rapport à la dotation pour 2016. Pourtant, l’exécution pour 2017 dépasse largement la prévision et comptabilise 18,98 milliards d’euros en AE et 19,02 milliards d’euros en CP. L’insuffisante dotation a nécessité une ouverture de crédits lors de la seconde loi de finances rectificative pour 2017 (1).
 
-<!-- tableau id=p005-t261 pages=5 unite="(en millions d’euros)" -->
-EXÉCUTION 2017 DES DÉPENSES DE LA MISSION
+<!-- tableau id=p005-t261 pages=5 -->
+- **Titre** : EXÉCUTION 2017 DES DÉPENSES DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 | Programme |  | LFI | Mouvements en cours d’exercice | Crédits ouverts | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -236,9 +237,9 @@ EXÉCUTION 2017 DES DÉPENSES DE LA MISSION
 | › | AE | 17 825,43 | \+ 1 177,58 | 19 003,01 | 18 983,83 |
 | Total |  |  |  |  |  |
 | › | CP | 17 845,32 | \+ 1 189,67 | 19 035,00 | 19 019,25 |
-<!-- /tableau -->
 
-Source : Commission des finances, d’après le rapport annuel de performances 2017.
+- **Source** : Commission des finances, d’après le rapport annuel de performances 2017.
+<!-- /tableau -->
 
 À périmètre courant, les crédits de la mission sont stables, voire en légère diminution par rapport à l’exécution 2016 (19,07 milliards d’euros en CP). Cette stabilité cache des mesures de périmètre conséquentes intervenues en loi de finances pour 2017, telles que le transfert à l’assurance maladie du financement des ESAT (1,4 milliard d’euros). À périmètre constant, en revanche, on constate une augmentation des crédits consommés de 1,18 milliard d’euros (+ 6,6 %).
 
@@ -263,7 +264,7 @@ ION
 (en mil
 
 <!-- tableau id=p006-t104 pages=6 -->
-llions d’euros)
+- **Titre** : llions d’euros)
 
 |  | Périmètre courant › Exéc. 2016 | Périmètre courant › Exéc. 2017 | Périmètre courant › Évolution 2016-2017 | Périmètre constant (2017) › Exéc. 2016 | Périmètre constant (2017) › Exéc. 2017 | Périmètre constant (2017) › Évolution 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -439,8 +440,9 @@ Parmi les critiques récurrentes de la Cour des comptes, les 29 dépenses fiscal
 
 Cette situation est particulièrement préjudiciable compte tenu des masses financières en jeu : près de 13,7 milliards d’euros en exécution 2017. Neuf sont rattachées au programme 304 et atteignent un manque à gagner estimé à 4,7 milliards d’euros pour 2017. Vingt (2)  sont rattachées au programme 157 pour près de 9 milliards d’euros en 2017.
 
-<!-- tableau id=p007-t243 pages=7 unite="(en millions d’euros)" -->
-DÉPENSES FISCALES RATTACHÉES AU PROGRAMME 304
+<!-- tableau id=p007-t243 pages=7 -->
+- **Titre** : DÉPENSES FISCALES RATTACHÉES AU PROGRAMME 304
+- **Unité** : (en millions d’euros)
 
 | Numéro | Impôt | Bénéficiaire | Dépense fiscale › Exonération des prestations familiales, de l’allocation aux adultes handicapés ou des pensions d’orphelin, de l’aide à la famille pour l’emploi | Prév. coût 2017 |
 | --- | --- | --- | --- | --- |
@@ -464,8 +466,9 @@ DÉPENSES FISCALES RATTACHÉES AU PROGRAMME 304
 <!-- p. 8 -->
 <!-- entete-page: — 8 — -->
 
-<!-- tableau id=p008-t088 pages=8 unite="(en millions d’euros)" -->
-DÉPENSES FISCALES RATTACHÉES AU PROGRAMME 157
+<!-- tableau id=p008-t088 pages=8 -->
+- **Titre** : DÉPENSES FISCALES RATTACHÉES AU PROGRAMME 157
+- **Unité** : (en millions d’euros)
 
 | Numéro | Impôt | Bénéficiaire | Dépense fiscale | Prév. coût 2017 |
 | --- | --- | --- | --- | --- |
@@ -497,9 +500,9 @@ DÉPENSES FISCALES RATTACHÉES AU PROGRAMME 157
 | 150121 | values | Ménages | handicapées à l’occasion de la cession de leur ancienne résidence principale avant leur entrée dans un établissement médicalisé | nc |
 | 050202 | TFPB | Entreprises | Dépenses pour faciliter l’accessibilité pour personnes handicapées | Nc [42] (1) |
 | Total |  |  |  | 8 972 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 (1) Lorsqu’une dépense fiscale est non chiffrable, le montant pris en compte correspond au dernier chiffrage connu.
 
@@ -854,8 +857,9 @@ Sur le programme Égalité entre les femmes et les hommes, 21,45 millions d’eu
 
 Si cette consommation de crédits est bien en deçà des prévisions de la loi de finances initiale, on note une relative stabilité des dépenses de ce programme sur les cinq dernières années.
 
-<!-- tableau id=p014-t458 pages=14 unite="(en millions d’euros)" -->
-PROGRAMME 137 : ÉVOLUTION DE L’EXÉCUTION DES CRÉDITS DE PAIEMENT
+<!-- tableau id=p014-t458 pages=14 -->
+- **Titre** : PROGRAMME 137 : ÉVOLUTION DE L’EXÉCUTION DES CRÉDITS DE PAIEMENT
+- **Unité** : (en millions d’euros)
 
 | Action | Intitulé de l’action | 2013 | 2014 | 2015 | 2016 | LFI 2017 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -865,9 +869,9 @@ PROGRAMME 137 : ÉVOLUTION DE L’EXÉCUTION DES CRÉDITS DE PAIEMENT
 | 14 | Expérimentations | 4,36 | 3,39 | 3,39 | 0 | 0,02 | 0 |
 | 15 | Prévention et lutte contre la prostitution |  | 2,03 | 2,18 | 2,91 | 6,8 | 2,75 |
 |  | Total | 23,18 | 22,96 | 23,38 | 22,66 | 29,8 | 22,29 |
-<!-- /tableau -->
 
-Source : d’après les documents budgétaires.
+- **Source** : d’après les documents budgétaires.
+<!-- /tableau -->
 
 Les deux principaux postes de dépenses du programme 137 sont les actions de prévention et de lutte contre les violences sexistes (15,13 millions d’euros de CP en exécution) et contre la prostitution et la traite des êtres humains (2,75 millions d’euros en exécution).
 
@@ -880,8 +884,9 @@ D.  LE PROGRAMME 124, UN PROGRAMME SUPPORT SOUS TENSION
 
 Le programme 124 est le programme support des missions Solidarité, Santé et Sport. Au total, quinze programmes de politiques publiques partenaires d’autres ministères bénéficient d’un déversement sortant du programme 124. Contrairement aux trois programmes précédents mis en œuvre par la direction générale de la cohésion sociale (DGCS), ce programme est géré par la direction des finances, des achats et des services au secrétariat général des affaires sociales.
 
-<!-- tableau id=p015-t312 pages=15 unite="(en millions euros)" -->
-VARIATION DES DÉPENSES PAR TITRE SUR LE PROGRAMME 124 ENTRE 2016 ET 2017
+<!-- tableau id=p015-t312 pages=15 -->
+- **Titre** : VARIATION DES DÉPENSES PAR TITRE SUR LE PROGRAMME 124 ENTRE 2016 ET 2017
+- **Unité** : (en millions euros)
 
 |  | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Autorisations d’engagement › variation (en %) | Crédits de paiement › 2016 | Crédits de paiement › 2017 | Crédits de paiement › variation (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -890,9 +895,9 @@ VARIATION DES DÉPENSES PAR TITRE SUR LE PROGRAMME 124 ENTRE 2016 ET 2017
 | Titre 5 – Dépenses d’investissement | 0,65 | 0,73 | \+ 12 ,31 | 0,99 | 0,62 | – 37,37 |
 | Titre 6 – Dépenses d’intervention | 13,54 | 9,21 | – 31,98 | 13,78 | 8,62 | – 37,45 |
 | Total | 1 452,5 | 1 438,18 | – 0,99 | 1 477,83 | 1 470,33 | – 0,51 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires.
+- **Source** : commission des finances, d’après les documents budgétaires.
+<!-- /tableau -->
 
 La LFI pour 2017 prévoyait des crédits de 1 487,91 millions d’euros en AE et 1 507,8 millions d’euros en CP. Le solde des mouvements intervenus au titre de l’exercice 2017 s’élève à – 38,01 millions d’euros en AE et – 28,3 millions d’euros en CP, témoignant de la contribution de ce programme support à la diminution de la dépense publique. La consommation est finalement légèrement inférieure aux prévisions, à hauteur de 1 438,18 millions d’euros en AE et 1 470,33 millions d’euros en CP.
 
@@ -974,16 +979,17 @@ Au 31 décembre 2017, 53 associations étaient agréées pour la mise en œuvre 
 
 D’un point de vue budgétaire, l’accompagnement social des personnes prostituées ou ex-prostituées est financé sur l’action 15 Prévention et lutte contre la prostitution et la traite des êtres humains du programme 137, dont les crédits sont retracés dans le tableau suivant :
 
-<!-- tableau id=p019-t481 pages=19 unite="(en millions d’euros)" -->
-FINANCEMENT DE L’ACTION 15 DEPUIS 2015
+<!-- tableau id=p019-t481 pages=19 -->
+- **Titre** : FINANCEMENT DE L’ACTION 15 DEPUIS 2015
+- **Unité** : (en millions d’euros)
 
 |  | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
 | LFI | 2,24 | 4,99 | 6,63 | 5,02 |
 | Exécution | 1,92 | 2,47 | 2,75 | - |
-<!-- /tableau -->
 
-Source : documents budgétaires.
+- **Source** : documents budgétaires.
+<!-- /tableau -->
 
 Cette action existait avant la création du parcours de sortie de la prostitution.
 
@@ -1221,16 +1227,17 @@ Cette disposition n’est devenue effective que huit ans plus tard. Sur recomman
 
 L’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine est financée par l’État sur une nouvelle action 18 du programme 304 Inclusion sociale et protection des personnes depuis le projet de loi de finances pour 2016.
 
-<!-- tableau id=p031-t178 pages=31 unite="(en millions d’euros)" -->
-FINANCEMENT DE L’ARFS DEPUIS 2016
+<!-- tableau id=p031-t178 pages=31 -->
+- **Titre** : FINANCEMENT DE L’ARFS DEPUIS 2016
+- **Unité** : (en millions d’euros)
 
 |  | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
 | LFI | 60 | 10 | 1 |
 | Exécution | 0 | 0 | - |
-<!-- /tableau -->
 
-Source : documents budgétaires
+- **Source** : documents budgétaires
+<!-- /tableau -->
 
 En 2016, la loi de finances prévoyait 60 millions d’euros pour la financer mais 50 millions d’euros (soit 83 % de la somme initialement prévue) ont été annulés par décret dès le mois de juin (1).
 

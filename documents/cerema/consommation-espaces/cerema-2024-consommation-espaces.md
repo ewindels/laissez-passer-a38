@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 1/73 -->
 
 # Analyse de la consommation d’espaces
 
@@ -30,7 +29,6 @@ errata: []
 ##### Mai 2024
 
 <!-- p. 2 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 2/73 -->
 
 Le Cerema est un établissement public sous la tutelle du ministère de la Transition écologique, présent partout en métropole et dans les Outre-mer grâce à ses 26 implantations et ses 2 400 agents. Détenteur d'une expertise nationale mutualisée, le Cerema accompagne l'État et les collectivités territoriales pour la transition écologique, l'adaptation au changement climatique et la cohésion des territoires par l'élaboration coopérative, le déploiement et l'évaluation de politiques publiques d'aménagement et de transport.
 
@@ -39,7 +37,6 @@ Doté d'un fort potentiel d'innovation et de recherche incarné notamment par so
 ###### Site web : www.cerema.fr
 
 <!-- p. 3 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 3/73 -->
 
 # Analyse de la consommation d’espaces
 
@@ -59,10 +56,8 @@ Cerema Hauts-de-France / 44ter rue Jean Bart - CS 20275 - 59019 LILLE CEDEX
 
 ###### Crédit photo de couverture : Arnaud Bouissou / photothèque DRIEA médiathèque Terra
 
-###### Historique des versions du document
-
 <!-- tableau id=p003-t319 pages=3 -->
-Historique des versions du document
+- **Titre** : Historique des versions du document
 
 | Version | Date | Commentaire |
 | --- | --- | --- |
@@ -86,7 +81,6 @@ Historique des versions du document
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 4/73 -->
 
 ###### Résumé de l’étude
 
@@ -110,10 +104,8 @@ Le rapport met en évidence les points-clés suivants :
 
 - Les communes rurales au sens de l’INSEE représentent 65,5 % de la consommation d’espaces entre 2014 et 2020, pour 20,8 % des nouveaux habitants et 28,8 % des nouveaux ménages.
 
-###### 5 à 10 mots clés à retenir de l’étude
-
 <!-- tableau id=p004-t414 pages=4 -->
-5 à 10 mots clés à retenir de l’étude
+- **Titre** : 5 à 10 mots clés à retenir de l’étude
 
 |  |  |
 | --- | --- |
@@ -135,7 +127,6 @@ Accès confidentiel : document non accessible
 Cette étude est capitalisée sur la plateforme documentaire CeremaDoc, via le dépôt de document : https://doc.cerema.fr/depot-rapport.aspx
 
 <!-- p. 5 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 5/73 -->
 
 ## Contexte et objet de l’étude
 
@@ -168,7 +159,6 @@ Les principales données présentées dans ce rapport sont disponibles dans le t
 La méthodologie relative aux données de consommation est disponible à l'adresse suivante : https://artificialisation.developpement-durable.gouv.fr/mesurer-la-consommation-despaces/methodologie-production-des-donnees
 
 <!-- p. 6 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 6/73 -->
 
 ## Synthèse
 
@@ -209,7 +199,6 @@ Le rapport met en évidence les points-clés suivants :
 [^1]: 1 Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets
 
 <!-- p. 7 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 7/73 -->
 
 - 61,3 % de la consommation d’espaces est localisée dans des communes détendues (zonage
 
@@ -218,7 +207,6 @@ Le rapport met en évidence les points-clés suivants :
 - Les principaux leviers pour limiter la consommation d’espaces sont l’augmentation du taux de renouvellement urbain et l’augmentation de la densité. Le potentiel de réduction de la consommation d’espaces doit être analysé territoire par territoire. En particulier, l’augmentation de la densité doit être accompagnée, notamment pour préserver et améliorer la qualité de vie locale.
 
 <!-- p. 8 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 8/73 -->
 
 ## Sommaire
 
@@ -287,7 +275,6 @@ Le rapport met en évidence les points-clés suivants :
 ##### 6.4 Quelles pressions pour le territoire ?44
 
 <!-- p. 9 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 9/73 -->
 
 ###### 6.4.1 La population est un indicateur insuffisant pour évaluer la pression du territoire44
 
@@ -336,7 +323,6 @@ Le rapport met en évidence les points-clés suivants :
 ###### Illustrations69
 
 <!-- p. 10 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 10/73 -->
 
 # 1 INTRODUCTION
 
@@ -375,7 +361,6 @@ Ce rapport est divisé en deux parties :
 2 Soient le Ministère de la transition écologique et solidaire, le Ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales et le Ministère de l’Agriculture et de l’Alimentation. 3 Bocquet M, Méthodologie de mesure de l’artificialisation à l’aide des Fichiers fonciers, août 2023. [en ligne] https://artificialisation.developpement-durable.gouv.fr/mesurer-la-consommation-despaces/methodologie-production-des-donnees
 
 <!-- p. 11 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 11/73 -->
 
 - le rapport détaillé présente les données dans un format plus brut, en détaillant plutôt les éléments de méthodologie permettant de créer les indicateurs.
 
@@ -416,7 +401,6 @@ Le rapport est constitué de parties descriptives (2, 4, 5 et 6) et analytiques 
 À l’exception du début du rapport, les éléments de connaissance concernent des données en flux, c’est-à-dire le différentiel entre deux données au 1er janvier de l’année. Les chiffres de consommation d’espaces sur la période 2009 – 2023 s’entendent donc comme des données entre le 1er janvier 2009 et le 1er janvier 2023. Il est à noter que la loi Climat et Résilience prévoit de diviser par deux la consommation d’espaces entre le 1er janvier 2021 et le 1er janvier 2031, par rapport à la décennie de référence entre le 1er janvier 2011 et le 1er janvier 2021.
 
 <!-- p. 12 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 12/73 -->
 
 # 2 LA CONSOMMATION D’ESPACES A L’ECHELLE NATIONALE
 
@@ -449,12 +433,10 @@ Autrement dit, le conflit d’usage entre espace NAF et espace urbanisé se conc
 5 On nomme ici « stock » l’état du territoire dans l’absolu, c’est-à-dire le pourcentage de sols non-NAF déjà présents. 6 En pratique, l’étude du stock peut être intéressant pour certaines thématiques, telles que le risque d’inondation et de ruissellement ou la fragmentation des espaces.
 
 <!-- p. 13 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 13/73 -->
 
 Illustration 1 : Urbanisation « en stock » (pourcentage de surfaces urbanisées par commune) en 2023
 
 <!-- p. 14 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 14/73 -->
 
 ### 2.2 Evolution temporelle
 
@@ -467,7 +449,6 @@ Depuis la période 2009-2012, on constate au niveau national une baisse du rythm
 Sur la période 2009-2023, le rythme moyen de consommation d’espaces est donc de 24 315 ha / an (soit approximativement la surface du Val-de-Marne ou de la Seine-Saint-Denis chaque année).
 
 <!-- p. 15 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 15/73 -->
 
 Illustration 3 : Consommation annuelle cumulée d’espaces NAF au niveau national.
 
@@ -484,7 +465,6 @@ Au niveau national, entre 2022 et 2023, la consommation d'espaces est destinée 
 7 Un parking dans une zone d’activité sera ainsi compté comme « activité », alors qu’un parking de lotissement sera compté comme « habitat ». Pour plus d’information sur la méthode de comptage, il est possible de se référer à la méthodologie présente sur le portail national (https://artificialisation.developpement-durable.gouv.fr)
 
 <!-- p. 16 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 16/73 -->
 
 variations annuelles importantes. Ces variations sont notamment dues à la mise en service de grandes infrastructures telles que les LGV.
 
@@ -503,7 +483,6 @@ Entre 2009 et 2023, on remarque toutefois que, malgré la tendance baissière co
 8 Il faut cependant rappeler que la mixité est ici mesurée à la parcelle. Ainsi, une opération de lotissement avec un commerce ne sera pas considérée comme mixte selon notre définition.
 
 <!-- p. 17 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 17/73 -->
 
 Ainsi, la hausse de ces 3 dernières années a été portée par l’habitat. Il est cependant encore trop tôt pour tirer des conclusions sur le long terme : cette hausse relative de la part de l’habitat reste encore modérée, et peut n’être qu’une évolution conjoncturelle. A l’inverse, la baisse de la part des routes, certes modeste, peut être annonciatrice d’un mouvement de fond. Il sera cependant nécessaire de surveiller cet indicateur dans les prochaines années.
 
@@ -512,7 +491,6 @@ Illustration 5 : Répartition en % entre les différentes destinations au niveau
 Source : Fichiers fonciers 2009-2023
 
 <!-- p. 18 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 18/73 -->
 
 ### 2.4 Trois facteurs de la consommation d’espaces : le rythme de construction, la part de renouvellement urbain et la densité
 
@@ -555,7 +533,6 @@ Lorsque l’on relie les données de construction avec celles de la consommation
 [^9]: 9 On appelle renouvellement urbain l’action de construire sur un espace déjà artificialisé ou urbanisé, que ce soit en densifiant l’existant, ou en recyclant avec ou sans démolition les espaces déjà artificialisés ou urbanisés. 10 Objectif « zéro artificialisation nette » : quels leviers pour protéger les sols ? https://www.strategie.gouv.fr/publications/objectif-zero-artificialisation-nette-leviers-proteger-sols
 
 <!-- p. 19 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 19/73 -->
 
 Concernant la construction de logements, les surfaces de plancher autorisées ont dépassé en 2022 leur niveau d’avant Covid : 468 000 logements ont été autorisés en 2022, contre 430 000 en 2018 et 374 000 en 2020. Source : Sit@del).
 
@@ -566,7 +543,6 @@ Illustration 6 : Comparaison entre le nombre de m² commencés et les nouvelles 
 Source : Sit@del locaux commencés, date réelle, Fichiers fonciers 2009-2023
 
 <!-- p. 20 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 20/73 -->
 
 Illustration 7 : Comparaison entre le nombre de m² commencés et les nouvelles surfaces consommées entre 2009 et 2023.
 
@@ -587,7 +563,6 @@ Les limites liées au calcul de ces indicateurs sont nombreuses, et doivent donc
 Cette hausse différenciée pourrait expliquer la légère augmentation de la part de l’habitat dans la consommation d'espaces totale. Ainsi, l’efficacité augmente, mais principalement pour l’activité, et de manière plus légère pour l’habitat.
 
 <!-- p. 21 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 21/73 -->
 
 La hausse d’efficacité, si elle est réelle, n’est cependant pas encore suffisante pour atteindre le « zéro artificialisation nette ». A construction équivalente, et avec une augmentation de l’efficacité totale de 40 % tous les 9 ans (soit au-dessus de ce qui est observé aujourd’hui pour l’activité, et deux fois ce qui est le cas pour l’habitat), il ne sera possible d’atteindre le ZAN que vers 207011.
 
@@ -604,7 +579,6 @@ Sources : Sit@del locaux commencés, Fichiers fonciers
 [^11]: 11 On applique au total actuel une efficacité augmentant de 40 % par décennie. Dans ce contexte, une artificialisation basse, permettant une compensation par la renaturation, serait atteinte en 2070. Ces chiffres sont cependant une estimation très grossière : pour une démarche plus poussée, voir CGDD, Adam BAÏZ, Charles CLARON, Géraldine DUCOS, Rosanne LOGEAR, Trajectoires vers l’objectif «zéro artificialisation nette» Éléments de méthode, 2019, https://www.ecologie.gouv.fr/sites/default/files/Th%C3%A9ma%20-%20Trajectoires%20vers%20l%E2%80%99objectif%20z%C3%A9ro%20artificialisation%20nette.pdf
 
 <!-- p. 22 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 22/73 -->
 
 - La première, au niveau national, montre notamment que 51 % de la consommation d’espaces
 
@@ -617,7 +591,6 @@ En parallèle, au regard du poids prépondérant de l’habitat dans la consomma
 [^12]: 12 Cerema, La densité de logement dans les opérations d’aménagement en extension urbaine - Cadrage méthodologique et données nationales, juin 2022, https://artificialisation.developpement-durable.gouv.fr 13 Cerema, Mesure de l’artificialisation induite par le logement social : expérimentation en Hauts-de-France, juin 2023, https://www.cerema.fr/fr/actualites/estimer-consommation-espace-induite-logement-social
 
 <!-- p. 23 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 23/73 -->
 
 # 3 LA CONSOMMATION D’ESPACES A L’ECHELLE REGIONALE
 
@@ -638,7 +611,6 @@ Ces deux indicateurs sont complémentaires. En effet, le nombre d’hectares con
 Depuis 2009, on observe une baisse globale de la consommation d’espaces, mais qui s’exprime différemment selon les territoires.
 
 <!-- p. 24 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 24/73 -->
 
 Illustration 9 : Evolution de la consommation d'espaces (en ha) par région, découpée en
 
@@ -657,7 +629,6 @@ Les régions sont classées en fonction de leur consommation d’espaces 2011-20
 1er janvier 2011 et le 1er janvier 2014. Source : Fichiers fonciers 2009-2023.
 
 <!-- p. 25 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 25/73 -->
 
 On observe de nombreuses disparités selon les régions. Ainsi, la tendance de hausse puis de stagnation, observée sur la période 2017-2020, puis la baisse et la légère augmentation observée depuis 2020, s’expriment de manière différenciée selon les territoires. En d’autres termes, on peut faire la différence entre les régions dont la consommation d’espaces :
 
@@ -682,7 +653,6 @@ et le 1er janvier 2014, 66,2% de la consommation d’espaces de la région Auver
 l’habitat.
 
 <!-- p. 26 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 26/73 -->
 
 # 4 LA CONSOMMATION D’ESPACES A L’ECHELLE DEPARTEMENTALE
 
@@ -701,7 +671,6 @@ De manière générale, la consommation d’espaces est située en grande partie
 Ces premiers éléments font apparaître une coupure géographique Est-ouest, et Nord-Sud : les territoires littoraux de l’Ouest et de la côte d’Azur montrent une forte consommation d’espaces. Il faut ajouter à cela les territoires avec une forte métropolisation (Rhône, Nord, Île-de-France).
 
 <!-- p. 27 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 27/73 -->
 
 Illustration 12 : Consommation d’espaces au niveau départemental sur la période 2009-2023 (en % de la surface
 
@@ -714,7 +683,6 @@ Il est possible de calculer, à la maille départementale, ce qu’on nomme le t
 Ces spécificités pourraient s’expliquer par divers éléments :
 
 <!-- p. 28 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 28/73 -->
 
 - l’habitat, sur ces territoires, est particulièrement dense.
 
@@ -729,7 +697,6 @@ Illustration 13 : Taux de spécialisation (taux de consommation d’espaces à d
 période 2009-2023
 
 <!-- p. 29 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 29/73 -->
 
 # 5 LA CONSOMMATION D’ESPACES AU NIVEAU DES SCOT ET EPCI
 
@@ -748,7 +715,6 @@ Les entités étant de taille différente, les deux indicateurs, en nombre d’h
 Les premiers éléments confortent les premières analyses menées ci avant. Ainsi, on retrouve une très forte polarisation de la consommation d'espaces, notamment autour du littoral atlantique et de la côte d’azur.
 
 <!-- p. 30 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 30/73 -->
 
 Illustration 14 : Evolution de la consommation d'espaces des SCOTs sur la période 2009-2023. La consommation normalisée est égale à la consommation d'espaces divisée par la surface de l’entité.
 
@@ -759,7 +725,6 @@ La consommation normalisée est égale à la consommation d'espaces divisée par
 de l’entité.
 
 <!-- p. 31 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 31/73 -->
 
 ### 5.2 Consommation d’espaces par rapport à la dynamique du territoire
 
@@ -790,14 +755,12 @@ Ainsi, les territoires à faible consommation et forte dynamique sont en pratiqu
 On constate, au sein des territoires très consommateurs d’espaces, des différences entre les espaces. Les territoires du Nord-Pas-de-Calais, de la Normandie, du Nord Bretagne et autour de l’Île-de-France ont une consommation élevée par rapport à leur dynamique. À l’inverse, le littoral Ouest, la côte d’Azur, et les territoires autour de Lyon, Toulouse et Grenoble consomment des espaces de manière importante, mais avec une dynamique qui reste forte.
 
 <!-- p. 32 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 32/73 -->
 
 Illustration 16 : Typologie des SCOT (à gauche) et des EPCI (à droite) selon leur dynamique et leur dynamique de consommation d’espaces.
 
 Les couleurs correspondent aux cadrans des graphes en annexe. Pour des raisons méthodologiques, les DROM ne sont pas analysés ici.
 
 <!-- p. 33 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 33/73 -->
 
 ### 5.3 Taux de spécialisation
 
@@ -808,12 +771,10 @@ L’effet de métropolisation explique en partie ce phénomène, les métropoles
 Illustration 17 : Taux de spécialisation à l’échelle du SCOT
 
 <!-- p. 34 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 34/73 -->
 
 Illustration 18 : Taux de spécialisation à l’échelle des EPCI
 
 <!-- p. 35 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 35/73 -->
 
 # 6 LA CONSOMMATION D’ESPACES AU NIVEAU COMMUNAL
 
@@ -828,17 +789,14 @@ Sur la période 2009-2023, la consommation moyenne communale est de 9,7 ha, et l
 14 Cette attraction s’étend aussi (mais avec une dynamique moindre) aux communes en 2e, voire en 3e rideau (communes adjacentes des communes littorales, ou communes encore un peu plus vers les terres) 15 Il faut toutefois noter que les territoires ruraux sont nombreux, et que leur cumul finit par induire des consommations non négligeables à un niveau national.
 
 <!-- p. 36 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 36/73 -->
 
 Illustration 19 : Consommation d’espaces par commune en ha sur la période 2009-2023
 
 <!-- p. 37 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 37/73 -->
 
 Illustration 20 : Consommation d’espaces par commune (en %) sur la période 2009-2023
 
 <!-- p. 38 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 38/73 -->
 
 ### 6.2 Polarisation des communes
 
@@ -857,7 +815,6 @@ Il est en outre possible de repérer les 524 communes n’ayant pas consommé d�
 16 De même, les 10 % de communes les plus consommatrices sont responsables de 52,3 % de la consommation d’espaces, et 20 % des communes de 69,7 % période. A titre d’illustration, 46 communes sont urbanisées à plus de 90 %17 : leur absence de consommation vient donc aussi d’une absence de foncier à urbaniser.
 
 <!-- p. 39 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 39/73 -->
 
 Il est ainsi nécessaire de regarder, au cas par cas, ces communes avant de conclure sur l’efficacité de leurs modes de construction.
 
@@ -876,7 +833,6 @@ Les leviers à mobiliser pour réduire la consommation d'espaces diffèrent selo
 [^17]: 17 Pour cela, nous calculons avec les données 2023 la surface urbanisée cadastrée, divisée par la surface totale cadastrée de la commune.
 
 <!-- p. 40 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 40/73 -->
 
 ### 6.3 Taux de spécialisation (répartition entre habitat et activité)
 
@@ -893,17 +849,14 @@ A l’inverse, la consommation d’espaces pour la route est répartie de maniè
 18 Les résultats sont calculés sur 34 918 communes : 13 480 communes (38,,6 % du total) ne consomment pas d’ENAF à destination de l’activité. 19 Il faut toutefois rappeler que la méthode de repérage de la consommation d’espaces due aux routes est minorante : certains espaces routiers et / ou consommation d’espaces ne sont pas comptées dans ce total et que les FF présentent parfois des retards de prise en compte sur ce thème. Les chiffres présentés doivent donc être considérés comme des chiffres planchers.
 
 <!-- p. 41 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 41/73 -->
 
 Illustration 24  : Consommation d’espaces pour l’habitat (à gauche) et l’activité (à droite)
 
 <!-- p. 42 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 42/73 -->
 
 Illustration 25  : Consommation d’espaces pour la route (à gauche) et le fer (à droite).
 
 <!-- p. 43 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 43/73 -->
 
 L’étude de la consommation d’espaces pour l’habitat montre toujours une polarisation dans certaines villes. Ainsi, 5 % des communes sont le lieu de 31,4 % de la consommation d’espaces dédiée à l’habitat. Cette répartition est cependant moins polarisée que celle observée pour l’activité, pour laquelle les 5 % les plus consommatrices sont le lieu de 52,3 % de la consommation nationale20.
 
@@ -912,7 +865,6 @@ Encore une fois, on constate que le taux de répartition de l’habitat (taux de
 20 Il s’agit bien de communes différentes de celles dédiées à l’habitat. Il serait toutefois intéressant d’étudier à quel point le classement « habitat » peut recouper le classement « activité ».
 
 <!-- p. 44 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 44/73 -->
 
 Illustration 26 : Taux de spécialisation des communes
 
@@ -931,12 +883,10 @@ On peut considérer qu’un habitant supplémentaire présente une pression supp
 De même, un divorce au sein d’une famille se fait à population constante. Cependant, cet événement a pour conséquence de nécessiter un nouveau logement (de taille équivalente ou non). Ainsi, à population équivalente, la pression est réelle. À l’inverse, au sein du même logement, le remplacement d’un couple sans enfant par un couple avec deux enfants ne crée pas de pression.
 
 <!-- p. 45 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 45/73 -->
 
 Illustration 27 : Evolution de la population communale entre 2014 et 2020 (source : INSEE)
 
 <!-- p. 46 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 46/73 -->
 
 ##### 6.4.2 Evolution du nombre de ménages
 
@@ -947,12 +897,10 @@ Cette approche générale est plus pertinente que l’approche par population. C
 21 En termes de réponses à cette arrivée, il est donc possible de construire un nouveau logement en extension urbaine, de construire dans un espace déjà bâti, ou de réhabiliter un logement vacant existant.
 
 <!-- p. 47 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 47/73 -->
 
 Illustration 28 : Evolution des ménages au niveau communal entre 2014 et 2020 (source : INSEE)
 
 <!-- p. 48 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 48/73 -->
 
 ##### 6.4.3 Evolution de l’emploi
 
@@ -969,14 +917,12 @@ Faute de mieux, la pression en termes économiques sera donc approchée par le n
 22 En effet, la base Sirene liste les entreprises au sens comptable du terme. À titre d’exemple, un dentiste peut avoir 3 entreprises (une pour gérer ses biens, l’une pour les contrôles classiques et l’une pour la pose de prothèses). De même, un important travail de tri est nécessaire pour retirer les entreprises « non productives » (SCI, copropriétés…).
 
 <!-- p. 49 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 49/73 -->
 
 Illustration 29 : Evolution du nombre d’emplois au lieu de travail à une maille communale entre 2014 et 2020 (source :
 
 INSEE)
 
 <!-- p. 50 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 50/73 -->
 
 ##### 6.4.4 Evolution de l’indicateur ménages + emploi
 
@@ -993,7 +939,6 @@ Illustration 30 : Evolution des ménages + emplois au lieu de travail à une mai
 INSEE)
 
 <!-- p. 51 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 51/73 -->
 
 ### 6.5 Comparaison de l’évolution des populations, ménages et emplois et de la consommation d'espaces
 
@@ -1022,12 +967,10 @@ Enfin, on peut noter que certains territoires, pourtant à caractère plus rural
 23 Ainsi, on utilise le différentiel du recensement général de la population par l’INSEE entre 2014 et 2020, ainsi que la consommation d’espaces sur la période 2014-2020.
 
 <!-- p. 52 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 52/73 -->
 
 Illustration 31 : Nombre de m² consommés par ménage + emploi supplémentaire
 
 <!-- p. 53 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 53/73 -->
 
 ##### 6.5.2 Evolution du nombre de ménages par rapport à la consommation d'espaces liée à l’habitat
 
@@ -1048,12 +991,10 @@ responsables de 20 % de la consommation d’espaces totales des opérations.
 [^24]: 24 Cerema, La densité de logement dans les opérations d’aménagement en extension urbaine - Cadrage méthodologique et données nationales, juin 2022, https://artificialisation.developpement-durable.gouv.fr
 
 <!-- p. 54 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 54/73 -->
 
 Illustration 33 : Nombre de ménages accueillis par ha consommé
 
 <!-- p. 55 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 55/73 -->
 
 ##### 6.5.3 Indicateurs d’étalement urbain
 
@@ -1076,7 +1017,6 @@ L'indicateur d'étalement urbain n'est donc pas celui que nous privilégions pou
 25 http://www.annales.org/re/2008/re49/Sainteny.pdf
 
 <!-- p. 56 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 56/73 -->
 
 # 7 CONSOMMATION D’ESPACES SELON LES TYPOLOGIES DE COMMUNE
 
@@ -1113,7 +1053,6 @@ Dans l’ensemble, la consommation d’espaces reste assez forte dans les commun
 [^26]: 26 BOCQUET Martin, CAVAILHES Jean, « Conversion urbaine de terres et métropolisation du territoire », Revue d’Économie Régionale & Urbaine, 2020/5 (Décembre), p. 859-886. DOI : 10.3917/reru.205.0859. URL : https://www.cairn.info/revue-d-economie-regionale-et-urbaine-2020-5-page-859.htm 27 http://geoconfluences.ens-lyon.fr/glossaire/periurbanisation 28 Les Plan d’Occupation des Sols ont été remplacés par les Plans Locaux d’Urbanisme (PLU) par la loi SRU de 2000. La loi ALUR de 2014 a prévu leur extinction : il ne reste donc que très peu de POS au niveau national. 29 On compte dans cette catégorie toutes les communes en RNU, y compris celles avec un document en cours d’élaboration.
 
 <!-- p. 57 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 57/73 -->
 
 A l’inverse, les PLU ont une contribution à la consommation d’espaces légèrement inférieure à leur contribution à la croissance en ménages et emplois. Il en est de même pour les PLUi, en notant que leur efficacité est en moyenne supérieure à celle des PLU.
 
@@ -1136,7 +1075,6 @@ Pour plus d’information sur le sujet, le Cerema a produit une analyse de la co
 [^30]: 30 Cerema, 2020, Consommation d'espaces et Documents d'Urbanisme https://artificialisation.developpement-durable.gouv.fr/mesurer-la-consommation-despaces/analyse-donnees-consommation-espaces
 
 <!-- p. 58 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 58/73 -->
 
 ### 7.2 Quelle différence entre les communes urbaines et rurales ?
 
@@ -1171,7 +1109,6 @@ A l’intérieur de cet espace rural, les bourgs ruraux (15,3 % de la population
 Le rural est donc un contributeur important à la consommation d’espaces, avec un accueil réduit en population, ménages et emplois.
 
 <!-- p. 59 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 59/73 -->
 
 Illustration 35 : répartition de la population, ménage et emplois, ainsi que l’évolution des ménages et emplois, comparé à la
 
@@ -1184,7 +1121,6 @@ représentent 39% des ménages français en 2020, et accueillent 38% des nouveau
 Remarque : les communes rurales à habitat très dispersé perdent de la population et des emplois entre 2014 et 2020, et les communes rurales à habitat dispersé perdent des emplois entre 2014 et 2020. Les barres négatives ont été décalées pour une meilleure visibilité
 
 <!-- p. 60 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 60/73 -->
 
 ### 7.3 Typologie selon le zonage « ABC »
 
@@ -1220,7 +1156,6 @@ Encore une fois, ces données devront être comparées à la production de logem
 [^31]: 31 https://www.ecologie.gouv.fr/zonage-b-c 32 CDC, USH, Villes de France, Observatoire de l’habitat, Impact du zonage sur les dynamiques territoriales, 2016, https://www.union-habitat.org/sites/default/files/articles/documents/2018-03/Observatoire_habitat_2016_Focus_impact_zonage.pdf
 
 <!-- p. 61 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 61/73 -->
 
 ### 7.4 Une évolution contrastée des métropoles
 
@@ -1239,7 +1174,6 @@ Chaque AAV est en outre caractérisée par sa taille : l’INSEE détermine 5 tr
 [^33]: 33 La méthodologie de création et la définition des AAV sont présentés sur le site de l’INSEE (https://www.insee.fr/fr/information/4803954)
 
 <!-- p. 62 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 62/73 -->
 
 inférieure à 200 000 habitants et supérieure à 200 000 habitants. Une troisième catégorie regroupe les communes en dehors des aires d’attraction des villes.
 
@@ -1256,7 +1190,6 @@ La dynamique des AAV est très contrastée. Les AAV de moins de 200 000 habitant
 Les AAV de moins de 200 000 habitants ont donc globalement un centre moins attractif pour les ménages, mais une couronne en croissance. Ces dynamiques importantes de périurbanisation ont un impact très fort sur la consommation d’espaces : les couronnes consomment 3 fois plus d’espaces que le centre. De plus, l’efficacité est moindre : le périurbain des villes moyennes (AAV de moins de 200 000 habitants) représente presque un tiers de la consommation d’espaces nationale, pour accueillir 14,4 % des nouveaux ménages et en diminuant le nombre d’emplois. A l’inverse, le pôle centre concentre 10,7 % de la consommation d’espaces pour l’accueil de 8,4 % des nouveaux ménages (mais une perte de population), donc avec une meilleure efficacité que sa couronne. Un des enjeux, au sein de ces espaces, est de rétablir la dynamique du pôle centre, actuellement concurrencé négativement par son milieu périurbain.
 
 <!-- p. 63 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 63/73 -->
 
 Au niveau national, seules les AAV de plus de 200 000 habitants ont un solde d’emploi positif entre 2014 et 2020 (680 066 emplois créés, dont 73,6% dans le pôle centre), témoignant des dynamiques encore actuelles de métropolisation au niveau national.
 
@@ -1295,7 +1228,6 @@ Cependant, il faut noter plusieurs éléments :
 [^34]: 34 Par abus de langage, nous appelons ici « métropoles » les AAV de plus de 200 000 habitants.
 
 <!-- p. 64 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 64/73 -->
 
 - Le nombre de communes périurbaines est plus important, ce qui revient in fine à un impact global plus important. En d’autres termes, la commune centrale consommera 10 ha, mais les 10 communes aux alentours consommeront chacune 5 hectares : la consommation d'espaces par commune sera plus faible, mais le total plus élevé.
 
@@ -1316,7 +1248,6 @@ De manière triviale, on peut rappeler que la consommation d’espaces d’une t
 - le nombre de communes concernées,
 
 <!-- p. 65 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 65/73 -->
 
 - la consommation par commune.
 
@@ -1347,7 +1278,6 @@ Illustration 39 : Typologies d’espaces dans l’aire d’attraction des villes
 35 À titre d’illustration, on peut citer la commune de Villeurbanne, indépendante administrativement parlant de Lyon, mais dont le fonctionnement urbain est comparable à celui de Lyon
 
 <!-- p. 66 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 66/73 -->
 
 <!-- tableau id=p066-t105 pages=66 -->
 | Typologie de l’espace › Centre › Continuité urbaine | Nombre de communes concernées › 1 par AAV › \+ : nombreuses communes concernées. Ce poste est le 3e plus important | Poids dans l’AAV › La majorité de la population, des emplois et des ménages est située dans la ville-centre › Plus l’AAV est importante, plus l’unité urbaine a de poids, au point de dépasser la ville centre dans les aires urbaines de plus de 500 000 habitants | Dynamique › Dynamique importante dans l’absolu, mais faible par rapport au poids de la ville-centre. › Dynamique très importante dans l’absolu, et moyenne par rapport au poids dans l’aire d’attraction | Taux de spécialisation › Taux d’habitat bien plus faible que les autres espaces › Taux d’habitat légèrement plus faible que les autres espaces | Efficacité de l’urbanisation › \++ › \+ | Consommation d’espaces totale de l’espace › \+ › \++ |
@@ -1357,7 +1287,6 @@ Illustration 39 : Typologies d’espaces dans l’aire d’attraction des villes
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 67/73 -->
 
 # ANNEXE 1 : METHODOLOGIE DE CREATION DES TYPOLOGIES DE SCOT ET EPCI
 
@@ -1398,12 +1327,10 @@ Il s’agit donc d’une somme pondérée de pourcentage de croissance.
 Pour obtenir les coefficients de pondération, nous réalisons une Analyse en Composantes Principales (ACP) sur les deux composantes, et nous retenons le premier axe, qui exprime 86 % de l’inertie totale (89 % pour les SCOTs). Les coefficients sont égaux aux coefficients de l’axe.
 
 <!-- p. 68 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 68/73 -->
 
 Illustration 40 : Répartition des SCOT (à gauche) et des EPCI (à droite) selon leur dynamique et leur dynamique de consommation d’espaces.
 
 <!-- p. 69 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 69/73 -->
 
 ### Table des illustrations
 
@@ -1456,7 +1383,6 @@ Illustration 40 : Répartition des SCOT (à gauche) et des EPCI (à droite) selo
 ###### Illustration 23 et illustration 24 : Localisation des 5 % de communes ayant le plus consommé d’espaces entre 2009 et 2023 (à gauche) et les 524 communes n'ayant consommé aucun ENAF entre 2009 et 2023.39
 
 <!-- p. 70 -->
-<!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 70/73 -->
 
 ###### Illustration 25 : Consommation d’espaces pour l’habitat (à gauche) et l’activité (à droite)41
 

@@ -183,10 +183,8 @@ La mission Action extérieure de l’État représente 0,6 % du budget de l’É
 
 Le budget de la mission connaît une hausse à périmètre courant de 8,96 % en CP (+5,2 % en 2023). Cette évolution est marquée par une hausse en CP du programme 105 (+8,7 %), du programme 151 (+11,6 %) et du programme 185 (+8,4 %).
 
-###### crédits ouverts en LFI pour 2024 par programme à périmètre courant, en CP en M€
-
 <!-- tableau id=p011-t574 pages=11 -->
-crédits ouverts en LFI pour 2024 par programme à périmètre courant, en CP en M€
+- **Titre** : crédits ouverts en LFI pour 2024 par programme à périmètre courant, en CP en M€
 
 | En M€ | AE | Évolution LFI 2024/LFI 2023 | CP | Évolution LFI 2024/LFI 2023 |
 | --- | --- | --- | --- | --- |
@@ -194,9 +192,9 @@ crédits ouverts en LFI pour 2024 par programme à périmètre courant, en CP en
 | Programme 151 | 437,28 | \+ 11,72 % | 436,88 | \+ 11,62 % |
 | Programme 185 | 805,97 | \+ 8,36 % | 805,97 | \+ 8,36 % |
 | Mission Action extérieure de l’État | 3 508,83 | \+8,23 % | 3 506,63 | \+8,96 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -266,10 +264,8 @@ Le montant total des crédits ouverts sur la mission Action extérieure de l’E
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### construction de la LFI 2024 – décomposition tendanciel/mesures nouvelles – détail T2/HT2
-
 <!-- tableau id=p014-t151 pages=14 -->
-construction de la LFI 2024 – décomposition tendanciel/mesures nouvelles – détail T2/HT2
+- **Titre** : construction de la LFI 2024 – décomposition tendanciel/mesures nouvelles – détail T2/HT2
 
 | en CP, en M€ | LFI 2023 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -277,9 +273,9 @@ construction de la LFI 2024 – décomposition tendanciel/mesures nouvelles – 
 | T2 CAS pensions | 166,56 | 0,25 | - 4,42 | 0,00 | 162,13 |
 | Hors T2 | 2 120,50 | 3,94 | 154,85 | 81,67 | 2 360,95 |
 | Total mission AEE (1) | 3 218,13 | 4,19 | 187,48 | 97,09 | 3 515,03 |
-<!-- /tableau -->
 
-Source : données du MEAE, retraitées par la Cour des comptes – Note : les totaux ne correspondent pas toujours à la somme des différentes lignes, en raison d’arrondis.
+- **Source** : données du MEAE, retraitées par la Cour des comptes – Note : les totaux ne correspondent pas toujours à la somme des différentes lignes, en raison d’arrondis.
+<!-- /tableau -->
 
 ###### 1 - De nombreuses mesures nouvelles hors titre 2 adoptées en LFI 2024
 
@@ -320,10 +316,8 @@ Programme 185 – 42 M€ de mesures nouvelles
 
 Sur le titre 2, le montant des mesures catégorielles nouvelles, arbitrées en LFI 2024, était de 9,11 M€, auxquelles se sont ajoutés 0,25 M€ afin de prendre en charge les primes pour les Jeux.
 
-###### mesures nouvelles en T2 sur la mission AEE en LFI 2024
-
 <!-- tableau id=p015-t382 pages=15 -->
-mesures nouvelles en T2 sur la mission AEE en LFI 2024
+- **Titre** : mesures nouvelles en T2 sur la mission AEE en LFI 2024
 
 |  | Mission AEE 2024 Mesures nouvelles |  |
 | --- | --- | --- |
@@ -344,9 +338,9 @@ mesures nouvelles en T2 sur la mission AEE en LFI 2024
 | ›› Fluidification du déroulement des carrières |  | 338 761 € |
 | ›› Hausse de 5 points d’indice au 1er janvier 2024 |  | 2 254 738 € |
 | Total mesures catégorielles nouvelles en 2024 |  | 9 362 518 € |
-<!-- /tableau -->
 
-Source : données MEAE, retraitées par la Cour des comptes
+- **Source** : données MEAE, retraitées par la Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -370,10 +364,8 @@ Enfin, sur le programme 185, la CBCM relève une augmentation de 8 % des crédit
 
 #### C - Écarts entre budgétisation 2024 et exécution 2023
 
-###### écart entre exécution 2023 et LFI 2024
-
 <!-- tableau id=p017-t163 pages=17 -->
-écart entre exécution 2023 et LFI 2024
+- **Titre** : écart entre exécution 2023 et LFI 2024
 
 |  | AE › Exercice 2023 | AE › LFI 2024 | AE › LFI24/Ex 23 | CP › Exercice 2023 | CP › LFI 2024 | CP › LFI24/Ex 23 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -381,9 +373,9 @@ Enfin, sur le programme 185, la CBCM relève une augmentation de 8 % des crédit
 | › P 151 | 389 992 084 € | 437 281 702 € | 12,1 % | 390 897 235 € | 436 881 702 € | 11,8 % |
 | › P 185 | 742 431 353 € | 805 972 195 € | 8,6 % | 740 708 265 € | 805 972 195 € | 8,8 % |
 | Total | 3 157 184 557 € | 3 508 835 292 € | 11,1 % | 3 114 084 307 € | 3 506 629 505 € | 12,6 % |
-<!-- /tableau -->
 
-Source : AEBE, CDBE et Cour des comptes
+- **Source** : AEBE, CDBE et Cour des comptes
+<!-- /tableau -->
 
 Avec un écart dépassant 11 % en AE et près de 13 % en CP par rapport à l’exécution 2023, la LFI 2024 attribue des marges confortables à la mission Action extérieure de l’Etat, en accord avec le réarmement de la diplomatie française et les nouvelles priorités définies par le Président de la République, après les Etats généraux de la diplomatie.
 
@@ -551,10 +543,8 @@ Aucune levée de réserve n’a été exprimée dans le CRG2 en HT2. Dans son av
 
 La CBCM relevait dans son avis sur le document prévisionnel des emplois et des crédits de personnel du 13 février 2024 la nécessité d’un dégel de la réserve de précaution, au regard de la prévision d’exécution hors CAS et des points de vigilance précités. Ce dégel a suffi pour respecter la prévision d’exécution. La CBCM relève cependant dans son avis sur le compte-rendu de gestion 2 des dotations du titre 2 du 25 septembre 2024 qu’il existe des différences entre les programmes nécessitant un pilotage et un suivi rapprochés en fin de gestion.
 
-###### réserve de précaution initiale par programme (M€, CP)
-
 <!-- tableau id=p023-t323 pages=23 -->
-réserve de précaution initiale par programme (M€, CP)
+- **Titre** : réserve de précaution initiale par programme (M€, CP)
 
 |  | Réserve de précaution T2 | Réserve de précaution HT2 |
 | --- | --- | --- |
@@ -562,9 +552,9 @@ réserve de précaution initiale par programme (M€, CP)
 | › Programme 151 | 1,4 M€ | 9,1 M€ |
 | ›› Programme 185 | 0,4 M€ | 20,4 M€ |
 | ›› Mission AEE | 5,7 M€ | 110,6 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données MEAE
+- **Source** : Cour des comptes, à partir des données MEAE
+<!-- /tableau -->
 
 #### C - Des annulations de crédits absorbées grâce à des sous-consommations importantes et une trésorerie élevée des opérateurs
 
@@ -653,10 +643,8 @@ Toutefois, ce taux cache des disparités importantes. Ainsi, concernant les dép
 
 La mission laisse un solde de crédits T2 en fin de gestion de 7,85 M€, dont 0,55 M€ de crédits CAS.
 
-###### solde des crédits non consommés T2
-
 <!-- tableau id=p026-t454 pages=26 -->
-solde des crédits non consommés T2
+- **Titre** : solde des crédits non consommés T2
 
 | Crédits T2 - Mission AEE | HCAS | CAS | Total |
 | --- | --- | --- | --- |
@@ -669,9 +657,9 @@ solde des crédits non consommés T2
 | ›› Ressources | 960 066 742 € | 162 304 143 € | 1 122 370 885 € |
 | › Exécution au 31/12/2024 | 952 767 794 € | 161 753 372 € | 1 114 521 166 € |
 | › Solde de fin de gestion | 7 298 948 € | 550 771 € | 7 849 719 € |
-<!-- /tableau -->
 
-Source : données MEAE, présentation Cour
+- **Source** : données MEAE, présentation Cour
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 27 -->
@@ -784,10 +772,8 @@ Toutefois, ces montants ont été modifiés par les mouvements suivants :
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### mouvements de gestion relatifs aux crédits de titre 2
-
 <!-- tableau id=p030-t138 pages=30 -->
-mouvements de gestion relatifs aux crédits de titre 2
+- **Titre** : mouvements de gestion relatifs aux crédits de titre 2
 
 |  | Texte concerné |  | Programme |  | Crédits de titre 2 |
 | --- | --- | --- | --- | --- | --- |
@@ -801,35 +787,31 @@ mouvements de gestion relatifs aux crédits de titre 2
 | › |  | Programme 151 |  | \+1 605 000 € |  |
 | › |  | Programme 185 |  | \+ 1 650 000 € |  |
 | › Loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024 |  | Programme 151 |  |  | \+3 250 000 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 L’exécution en gestion s’établit à 1 115 M€18 dont 161,8 M€ de crédits CAS Pensions, soit un taux de consommation de 99,3 %. Les crédits non-consommés s’expliquent notamment par le gain au change et des mesures catégorielles qui n’ont pu être exécutées en cours d’année.
 
-###### exécution des crédits de titre 2
-
 <!-- tableau id=p030-t595 pages=30 -->
-exécution des crédits de titre 2
+- **Titre** : exécution des crédits de titre 2
 
 |  | Programme 105 | Programme 151 | Programme 185 | Total mission |
 | --- | --- | --- | --- | --- |
 | LFI | 789 227 766 € | 271 654 955 € | 84 794 416 € | 1 145 677 137 € |
 | › Crédits disponibles | 773 100 267 € | 263 605 135 € | 85 665 483 € | 1 122 370 885 € |
 | › Crédits consommés | 768 754 524 € | 261 083 759 € | 84 682 884 € | 1 114 521 166 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 [^18]: 18 En incluant les dépenses de titre 2 des opérateurs, cela correspond à des dépenses de personnel totales de 2 021 M€ sur le périmètre de la mission.
 
 <!-- p. 31 -->
 <!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 31 -->
 
-###### facteurs d’évolution de la masse salariale au sein de la mission
-
 <!-- tableau id=p031-t137 pages=31 -->
-facteurs d’évolution de la masse salariale au sein de la mission
+- **Titre** : facteurs d’évolution de la masse salariale au sein de la mission
 
 | Facteurs d'évolution de la masse salariale hors en M€ CAS Pensions de 2023 à 2024 › Dépenses de personnel 2023 913,10 |  |
 | --- | --- |
@@ -844,16 +826,14 @@ facteurs d’évolution de la masse salariale au sein de la mission
 | Rebasages de dépenses au profil atypique | 1,63 |
 | Autres variations de dépenses | 6,78 |
 | Dépenses de personnel 2024 952,77 |  |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Le ministère a bénéficié en LFI 2024 d’une enveloppe catégorielle de 12,9 M€ dont 9,36 M€ pour la présente mission. En exécution, le montant s’établit à 11,5 M€ au niveau ministériel, tel que détaillé ci-dessous, et 10,14 M€ au niveau de la mission. Des écarts substantiels sont observables entre la LFI et l’exécution, en particulier concernant le plan de convergence des rémunérations des CDD à l’étranger, les nominations dans les emplois supérieurs d’adjoints au chef de mission (prévues en 2023 et appliquées en 2024), les mesures en faveur des agents de droit local et les majorations familiales.
 
-###### mesures catégorielles exécutées en 2024 pour le ministère
-
 <!-- tableau id=p031-t504 pages=31-32 -->
-mesures catégorielles exécutées en 2024 pour le ministère
+- **Titre** : mesures catégorielles exécutées en 2024 pour le ministère
 
 |  | Mission AEE 2024 Mesures nouvelles | 2024 |
 | --- | --- | --- |
@@ -887,10 +867,8 @@ b) Plafond et schéma d’emploi
 
 Le plafond d’emplois de la mission était prévu en LFI à 12 289 ETPT, soit une évolution de +116 ETPT par rapport au plafond de la LFI 2023 (12 173 ETPT).
 
-###### répartition des emplois par programme
-
 <!-- tableau id=p032-t395 pages=32 -->
-répartition des emplois par programme
+- **Titre** : répartition des emplois par programme
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -898,9 +876,9 @@ répartition des emplois par programme
 | Programme 151 | 3 282 | 3 151 | 3 123 | 3 248 | 3 164 | 3 275 |
 | Programme 185 | 762 | 745 | 747 | 791 | 764 | 800 |
 | Mission AEE | 12 115 | 12 018 | 12 080 | 12 108 | 12 114 | 12 289 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Cette évolution s’expliquait alors par :
 
@@ -917,18 +895,16 @@ Le plafond d’emplois a été exécuté à hauteur de 12 211 ETPT (8 252 ETPT s
 <!-- p. 33 -->
 <!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 33 -->
 
-###### plafond d’emplois et exécution (en ETPT pour la mission)
-
 <!-- tableau id=p033-t191 pages=33 -->
-plafond d’emplois et exécution (en ETPT pour la mission)
+- **Titre** : plafond d’emplois et exécution (en ETPT pour la mission)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d’emplois de la mission | 12 115 | 12 088 | 12 108 | 12 108 | 12 173 | 12 289 |
 | Emplois de la mission exécutés | 12 076 | 12 018 | 12 111 | 12 097 | 12 114 | 12 211 |
-<!-- /tableau -->
 
-Source : données MEAE, présentation Cour des comptes
+- **Source** : données MEAE, présentation Cour des comptes
+<!-- /tableau -->
 
 ###### plafond d’emplois et exécution (en EPTP pour la mission)
 
@@ -988,10 +964,8 @@ Bien que l’affectation des postes ait été faite en conformité avec les anno
 
 Cette absence de stratégie et d’anticipation suffisantes se reflète non seulement dans la sous-exécution du plafond d’emplois, mais également dans les types de recrutement effectués pour pouvoir les postes supplémentaires. Ainsi, sur un total de 165 ETP, seuls 29 postes ont été pourvus par des titulaires ou des CDI, tandis que 129 l’étaient par des contractuels et 35 par des agents de droit local ; ceci en dépit des orientations fournies par le ministère l’an dernier, qui estimait que les titulaires représenteraient 93 des 165 ETP supplémentaires.
 
-###### exécution du schéma d’emploi
-
 <!-- tableau id=p034-t359 pages=34 -->
-exécution du schéma d’emploi
+- **Titre** : exécution du schéma d’emploi
 
 | Catégories d'emplois | Schéma d’emploi 2023 en ETP | Schéma d’emploi 2024 en ETP |
 | --- | --- | --- |
@@ -1000,9 +974,9 @@ exécution du schéma d’emploi
 | G4 – Militaires | -1 | -28 |
 | G5 – ADL | -38 | \+35 |
 | Total | \+107 | \+165 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 En 2023, le motif principal de recours à des contractuels était le calendrier de recrutement, en raison du caractère imprévu de la hausse du schéma d’emploi et du caractère urgent des postes à pourvoir. Toutefois, en 2024, ces arguments ne semblent plus opérants. Seule la nécessité de disposer des compétences spécialisées (numérique, immobilier), non disponibles en interne, peut encore justifier le recours à des contractuels. En effet, le ministère disposait d’un délai suffisant pour mener à bien un exercice de planification stratégique de programmation des effectifs, et pourvoir les postes lors du mouvement annuel à l’été, sans compter la possibilité d’augmenter le nombre de titulaires recrutés dans le cadre du concours de secrétaire des affaires étrangères (catégorie A).
 
@@ -1024,18 +998,16 @@ schéma d’emploi de la mission AEE 2021-2023
 | dont sorties pour retraite | 151 | 192 | 180 | 170 |
 | Entrées | 2 866 | 3 287 | 3 131 | 3 620 |
 | Variation des ETP (entrées moins sorties totales) | -81 | 100 | 236 | 149 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 ###### 2 - Une exécution du titre 3 en hausse
 
 Les crédits inscrits en LFI 2024 au titre des dépenses de fonctionnement (952 M€ en CP) sont en forte hausse (+ 7,5 %) par rapport à ceux figurant en LFI 2023 (885 M€ en CP). En exécution, les crédits de paiement sont en hausse de 46 M€ (+5 %) par rapport à l’an dernier.
 
-###### exécution des crédits du titre 3 (M€)
-
 <!-- tableau id=p035-t388 pages=35 -->
-exécution des crédits du titre 3 (M€)
+- **Titre** : exécution des crédits du titre 3 (M€)
 
 |  | En M€ |  | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -1050,9 +1022,9 @@ exécution des crédits du titre 3 (M€)
 |  |  | Variation | 2 % | 3 % |
 | Total mission 2023 |  |  | 908,3 | 902,9 |
 | Total mission 2024 |  |  | 953,6 | 948,9 |
-<!-- /tableau -->
 
-Source : données AEBE
+- **Source** : données AEBE
+<!-- /tableau -->
 
 a) Programme 105
 
@@ -1146,10 +1118,8 @@ Les crédits d’intervention sont mis en œuvre sous la forme :
 <!-- p. 39 -->
 <!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 39 -->
 
-###### ventilation des crédits d’intervention du programme 185
-
 <!-- tableau id=p039-t138 pages=39 -->
-ventilation des crédits d’intervention du programme 185
+- **Titre** : ventilation des crédits d’intervention du programme 185
 
 |  | LFI 2024 › AE = CP | LFI 2024 net réserve › AE = CP | Exécution 2024 › AE | Exécution 2024 › CP | Variation › AE | Variation › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1159,9 +1129,9 @@ ventilation des crédits d’intervention du programme 185
 | ››› Dotation pour opérations aux EAF | 21,41 M€ | 20,23 M€ | 21,29 M€ | 21,29 M€ | 5% | 5% |
 | ›››› Subventions aux AF | 8,72 M€ | 8,24 M€ | 9,29 M€ | 9,29 M€ | 13% | 13% |
 | ››››› Autres crédits d'intervention | 68,87 M€ | 65,08 M€ | 67,46 M€ | 68,76 M€ | 4% | 6% |
-<!-- /tableau -->
 
-Source : Cour des comptes, données MEAE
+- **Source** : Cour des comptes, données MEAE
+<!-- /tableau -->
 
 En exécution, les crédits s’élèvent à 152,7 M€ en 2024 contre 145 M€ en 2023 en CP, soit une progression de 5 % en un an, en raison des annulations de crédits en gestion.
 
@@ -1171,18 +1141,16 @@ En LFI 2024, les dépenses d’investissement de la mission AEE étaient inscrit
 
 Toutefois, le niveau d’exécution s’établit à 97,1 M€ en AE et 87,7 M€ CP. Cette sous-consommation importante des crédits (22 % en CP), s’explique par divers facteurs (cf. infra) dont le décalage de plusieurs opérations d’investissement du fait des perturbations entraînées par les annulations et le surgel des crédits intervenus en 2024.
 
-###### dépenses d’investissement de la mission AEE
-
 <!-- tableau id=p039-t531 pages=39 -->
-dépenses d’investissement de la mission AEE
+- **Titre** : dépenses d’investissement de la mission AEE
 
 | En CP, en M€ | LFI 2023 | Exéc. 2023 | LFI 2024 | Exéc. 2024 |
 | --- | --- | --- | --- | --- |
 | Investissements (AE) | 104,3 | 109,6 | 124,9 | 97,2 |
 | Investissements (CP) | 95,2 | 70,4 | 114,5 | 87,7 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 a) Les dépenses immobilières
 
@@ -1279,10 +1247,8 @@ Le volume d’engagements qui donnera lieu à des décaissements futurs est d’
 
 Le montant des charges à payer mis à jour au 2 janvier 2025 est détaillé par programme.
 
-###### charges à payer en 2023 et 2024
-
 <!-- tableau id=p042-t519 pages=42 -->
-charges à payer en 2023 et 2024
+- **Titre** : charges à payer en 2023 et 2024
 
 | Programme | 2023 | 2024 |
 | --- | --- | --- |
@@ -1290,9 +1256,9 @@ charges à payer en 2023 et 2024
 | › 151 | 524 051 € | 673 410 € |
 | ›› 185 | 35 266 € | 249 705 € |
 | Total | 6 445 114 € | 16 623 450 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Les 6,4 M€ de charges à payer, constitués essentiellement de factures non encore réceptionnées ou de services faits réalisés après la fin de gestion, seront exécutés en 2025. Concernant le programme 105, elles comprennent notamment 9,9 M€ au titre de la campagne Marque France.
 
@@ -1303,10 +1269,8 @@ Les 6,4 M€ de charges à payer, constitués essentiellement de factures non en
 
 Les engagements non couverts par des paiements s’élèvent à 185,6 M€, en hausse de 8 % par rapport à l’an dernier. L’échéancier de paiement mis à jour au 6 janvier 2025 se décompose comme suit :
 
-###### restes à payer au 31 décembre 2024
-
 <!-- tableau id=p043-t216 pages=43 -->
-restes à payer au 31 décembre 2024
+- **Titre** : restes à payer au 31 décembre 2024
 
 |  | Engagements non couverts par des paiements au 31/12/2024 | CP 2025 sur engagements antérieurs à 2025 | CP 2026 sur engagements antérieurs à 2025 | CP 2027 et au-delà sur engagements antérieurs à 2025 |
 | --- | --- | --- | --- | --- |
@@ -1314,9 +1278,9 @@ restes à payer au 31 décembre 2024
 | › Programme 151 | 2 436 078 € | 2 436 078 € | - € | - € |
 | ›› Programme 185 | 675 € | 675 € | - € | - € |
 | Total – Mission AEE | 185 851 111 € | 135 380 253 € | 50 470 858 € | - € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Pour le programme 105, les restes à payer concernent :
 
@@ -1339,10 +1303,8 @@ Pour la période 2023-2024, l’évolution tendancielle des dépenses de la miss
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### évolution tendancielle des dépenses de la mission à périmètre courant et périmètre constant
-
 <!-- tableau id=p044-t158 pages=44 -->
-évolution tendancielle des dépenses de la mission à périmètre courant et périmètre constant
+- **Titre** : évolution tendancielle des dépenses de la mission à périmètre courant et périmètre constant
 
 | Périmètre courant | LFI › AE | 2023 › CP | Courant LFI 2024 › AE CP | Évolution › AE | Évolution › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1352,9 +1314,9 @@ Pour la période 2023-2024, l’évolution tendancielle des dépenses de la miss
 | constant | AE | CP | AE CP | AE | CP |
 | Mission AEE | 3 220 M€ | 3 218 M€ | 3 505 M€ 3 502 M€ | 8,83 % | 8,83 % |
 | Mission AEE HT2 | 2 123 M€ | 2 120 M€ | 2 359 M€ 2 357 M€ | 11,15 % | 11,15 % |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Dans la continuité des États généraux de la diplomatie, le Parlement avait conféré un caractère prioritaire à la mission Action extérieure de l’État. Ceci s’est traduit par une trajectoire pluriannuelle de hausse des crédits et effectifs alloués au ministère, après plusieurs années de restriction budgétaire. Cependant, face aux contraintes budgétaires fortes qui ont pesé sur l’exercice 2024 et en l’absence de plan d’action traduisant de manière opérationnelle les orientations annoncées par le Président de la République, cette priorité n’a pas été entièrement concrétisée, comme le montrent les nombreuses mesures de régulation ainsi que les sous-exécutions en gestion, en particulier en matière immobilière ou de recrutement.
 
@@ -1497,10 +1459,8 @@ LES MOYENS CONSACRES PAR L’ÉTAT A SA POLITIQUE D’ACTION EXTERIEURE
 
 Le calcul des subventions pour charges de service public (SCSP) des opérateurs intègre un taux de mise en réserve de 0,5 % pour les dépenses de personnel et de 5,5 % pour les dépenses hors charges de personnel (HT2). La mesure d’annulation survenue en février 2024 a affecté les SCSP des trois opérateurs à hauteur de 5,28 M€, dont 3,05 M€ pour l’AEFE, 1,4 M€ pour Campus France et 0,85 M€ pour l’Institut Français. Aucune mesure de dégel n’est intervenue sur le reste de l’exercice budgétaire.
 
-###### le financement des opérateurs (en M€)
-
 <!-- tableau id=p051-t228 pages=51 -->
-le financement des opérateurs (en M€)
+- **Titre** : le financement des opérateurs (en M€)
 
 | En CP, en M€ | LFI 2022* | Exécution 2022 | LFI 2023* | Exécution 2023 | LFI 2024* | Exécution 2024** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1513,9 +1473,9 @@ le financement des opérateurs (en M€)
 | Dépenses | 1 186,54 | 1 172,88 | 1 244,67 | 1 192,59 | 1 275,00 | 1 228,61 |
 | dont personnels (titre 2) | 822,16 | 826,73 | 867,63 | 849,52 | 895,01 | 889,93 |
 | dont autres (hors titre 2) | 364,38 | 346,15 | 377,04 | 343,12 | 379,95 | 338,67 |
-<!-- /tableau -->
 
-Source : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données issues du compte financier
+- **Source** : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données issues du compte financier
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
@@ -1725,10 +1685,8 @@ ANNEXES
 
 61
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p061-t134 pages=61 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- |
@@ -1739,10 +1697,8 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Annexe n° 3 : exécution de la mission Action extérieure de l’État
-
 <!-- tableau id=p062-t127 pages=62 -->
-Annexe n° 3 : exécution de la mission Action extérieure de l’État
+- **Titre** : Annexe n° 3 : exécution de la mission Action extérieure de l’État
 
 | En M€ | N° de programme ou de dotation : 105 | N° de programme ou de dotation : 105 | N° de programme ou de dotation : 151 AE CP 437,28 436,88 0,00 0,00 0,00 0,00 0,00 0,00 0,77 1,74 0,00 0,97 0,77 0,77 1,69 1,69 -9,21 -9,21 | N° de programme ou de dotation : 151 AE CP 437,28 436,88 0,00 0,00 0,00 0,00 0,00 0,00 0,77 1,74 0,00 0,97 0,77 0,77 1,69 1,69 -9,21 -9,21 | N° de programme ou de dotation : 185 | N° de programme ou de dotation : 185 | Total des programmes et dotations | Total des programmes et dotations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1806,7 +1762,7 @@ Hors titre 2, les crédits de fonds de concours et d’attribution de produits s
 <!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t114 pages=64 -->
-La liste des fonds de concours et attributions de produits figure ci-après :
+- **Titre** : La liste des fonds de concours et attributions de produits figure ci-après :
 
 | PROG | Numéro | Titre | LIBELLE |
 | --- | --- | --- | --- |
@@ -1838,7 +1794,7 @@ La liste des fonds de concours et attributions de produits figure ci-après :
 ANNEXES
 
 <!-- tableau id=p065-t096 pages=65 -->
-65
+- **Titre** : 65
 
 | 1-3-00559 | HT2 | Participation de tiers non métropolitains aux projets liés à la diplomatie culturelle et d'influence |
 | --- | --- | --- |
@@ -1853,7 +1809,7 @@ En centrale, chaque fonds est suivi par un seul service, réduisant le risque d�
 Les montants de reports ouverts au titre des crédits 2024 se sont élevés sur la mission à 49,37 M€ en AE et 36,54 M€ en CP, dont 21,5M€ en AE et 25,3 M€ en CP au titre des reports de fonds de concours et attribution de produits.
 
 <!-- tableau id=p065-t437 pages=65 -->
-Les montants de rétablissements de crédits sur la mission se répartissent comme suit:
+- **Titre** : Les montants de rétablissements de crédits sur la mission se répartissent comme suit:
 
 |  | Hors titre 2 › AE | Hors titre 2 › CP | Titre 2 › AE=CP | Titre 2 › dont rétablisseme nts hors erreurs d’imputatio ns* | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1889,7 +1845,7 @@ Virements HT2 :
 - du programme 151 vers le programme 185 pour mettre en œuvre l'expérimentation du Pass éducation, 360 000 € en AE et en CP.
 
 <!-- tableau id=p066-t373 pages=66 -->
-Transferts entrants HT2 :
+- **Titre** : Transferts entrants HT2 :
 
 | Entrant sur le programme : | Objet du mouvement | Objet du programme | Objet du programme | Objet du programme | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1911,7 +1867,7 @@ Transferts entrants HT2 :
 ANNEXES
 
 <!-- tableau id=p067-t096 pages=67 -->
-67
+- **Titre** : 67
 
 | Entrant sur le programme : | Objet du mouvement | Objet du programme | Objet du programme | Objet du programme › recherche universitaire | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1961,7 +1917,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p069-t096 pages=69 -->
-69
+- **Titre** : 69
 
 | Entrant sur le programme : | Objet du mouvement | Objet du programme | Objet du programme | Objet du programme › Développement | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1991,7 +1947,7 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- tableau id=p070-t330 pages=70 -->
-Transferts sortants HT2 :
+- **Titre** : Transferts sortants HT2 :
 
 | Sortant du programme | Objet du mouvement › Commission mixte franco-camerounaise pluridisciplinaire sur le rôle et | vers le programme |  | Soutien de la | Montant AE | Montant CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2012,7 +1968,7 @@ Transferts sortants HT2 :
 ANNEXES
 
 <!-- tableau id=p071-t096 pages=71 -->
-71
+- **Titre** : 71
 
 | Sortant du programme | Objet du mouvement | vers le programme |  | secteur public local | Montant AE | Montant CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2024,7 +1980,7 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- tableau id=p071-t455 pages=71 -->
-Un montant de 206,2 M€ en AE et en CP a été annulé sur la mission en HT2 :
+- **Titre** : Un montant de 206,2 M€ en AE et en CP a été annulé sur la mission en HT2 :
 
 |  | PROGRAMME 105 › AE | PROGRAMME 105 › CP | PROGRAMME 151 › AE | PROGRAMME 151 › CP | PROGRAMME 185 › AE | PROGRAMME 185 › CP |
 | --- | --- | --- | --- | --- | --- | --- |

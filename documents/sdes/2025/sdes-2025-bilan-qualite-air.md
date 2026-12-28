@@ -28,7 +28,6 @@ errata: []
 ### en France en 2025
 
 <!-- p. 2 -->
-<!-- pied-page: 2 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Coordinateur
 
@@ -57,7 +56,6 @@ Le Commissariat général au développement durable (CGDD) est la direction gén
 Directrice de publication : Emmanuelle Walraet Coordination éditoriale : Céline Blivet et Laurianne Courtier Traitement des données : Laurent Létinois (Ineris/LCSQA), Clothilde Mantelle (Ineris/LCSQA), Valisoa Rakotonirinjanahary (Ineris/LCSQA), Jean Salles-Loustau (Ineris/LCSQA), Morgane Salomon (Ineris/LCSQA), Anthony Ung (Ineris/LCSQA), Marlène Kraszewski (SDES), Aurélie Le Moullec (SDES) Cartographie : Ineris/LCSQA, Antea Infographie : Bertrand Gaillet
 
 <!-- p. 3 -->
-<!-- pied-page: 3 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 <!-- sommaire -->
 - AVANT-PROPOS — p. 5
@@ -83,7 +81,6 @@ Directrice de publication : Emmanuelle Walraet Coordination éditoriale : Célin
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 <!-- sommaire -->
   - 4 / LES ÉPISODES DE POLLUTION EN 2025 — p. 53
@@ -104,7 +101,6 @@ Directrice de publication : Emmanuelle Walraet Coordination éditoriale : Célin
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ### Avant-propos
 
@@ -122,7 +118,6 @@ Des données détaillées, consultables sur le site du service des données et �
 
 <!-- p. 6 -->
 <!-- entete-page: SYNTHÈSE ET DONNÉES CLÉS -->
-<!-- pied-page: 6 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ### Synthèse
 
@@ -152,7 +147,6 @@ Les statistiques présentées suivent les critères fixés par les directives eu
 
 <!-- p. 7 -->
 <!-- entete-page: SYNTHÈSE ET DONNÉES CLÉS -->
-<!-- pied-page: 7 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ######  SYNTHÈSE
 
@@ -174,7 +168,6 @@ La France demeure confrontée à des épisodes de pollution durant lesquels les 
 
 <!-- p. 8 -->
 <!-- entete-page: SYNTHÈSE ET DONNÉES CLÉS -->
-<!-- pied-page: 8 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Au niveau européen, 21 États membres de l’Union européenne, dont la France, respectaient en 2024 l’ensemble de leurs plafonds d’émission en vigueur5 pour les cinq polluants concernés par la législation européenne (SO2, NOx, composés organiques volatils non méthaniques - COVNM, PM2,5 et ammoniac - NH3). Les normes réglementaires de qualité de l’air pour la protection de la santé à respecter obligatoirement ne sont toujours pas respectées pour quatre États membres, dont la France, à la fois pour le NO2 et pour les PM10. Pour l’O3, polluant dont la norme réglementaire de qualité de l’air pour la protection de la santé est à respecter dans la mesure du possible, 17 États membres, dont la France, sont concernés par des dépassements de cette norme en moyenne sur la période 2022-2024.
 
@@ -182,12 +175,10 @@ Au niveau européen, 21 États membres de l’Union européenne, dont la France,
 
 <!-- p. 9 -->
 <!-- entete-page: SYNTHÈSE ET DONNÉES CLÉS -->
-<!-- pied-page: 9 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ######  PANORAMA / DONNÉES 2025
 
 <!-- p. 11 -->
-<!-- pied-page: 11 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ##### PARTIE 1
 
@@ -201,7 +192,6 @@ Au niveau européen, 21 États membres de l’Union européenne, dont la France,
 
 <!-- p. 12 -->
 <!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
-<!-- pied-page: 12 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### PARTIE 1
 
@@ -227,7 +217,6 @@ Au niveau européen, 21 États membres de l’Union européenne, dont la France,
 
 <!-- p. 13 -->
 <!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
-<!-- pied-page: 13 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Les impacts sanitaires sont importants et de mieux en mieux documentés
 
@@ -249,7 +238,6 @@ Selon la dernière estimation de Santé publique France (SPF)9 publiée en 2021,
 
 <!-- p. 14 -->
 <!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
-<!-- pied-page: 14 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Estimation par SPF de la morbidité due à la pollution atmosphérique et de ses coûts économiques
 
@@ -269,7 +257,6 @@ Les valeurs guides de qualité de l’air ambiant de l’OMS, qui n’ont pas un
 
 <!-- p. 15 -->
 <!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
-<!-- pied-page: 15 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Les normes réglementaires de qualité de l’air
 
@@ -297,7 +284,6 @@ La pollution de l’air a également des impacts sur l’environnement. Elle con
 
 <!-- p. 16 -->
 <!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
-<!-- pied-page: 16 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 #### FOCUS
 
@@ -319,7 +305,6 @@ En France, la mise en œuvre de ces obligations réglementaires s’appuie sur d
 
 <!-- p. 17 -->
 <!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
-<!-- pied-page: 17 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### >>>
 
@@ -337,7 +322,6 @@ Une étude européenne13 a révélé une hétérogénéité dans les stratégies
 
 <!-- p. 18 -->
 <!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
-<!-- pied-page: 18 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Ses impacts économiques sont toutefois difficiles à évaluer pleinement
 
@@ -367,7 +351,6 @@ En 2023, les moyens financiers mobilisés par la France pour la protection de la
 
 <!-- p. 19 -->
 <!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
-<!-- pied-page: 19 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 1 : évolution du financement de la dépense de protection de l’air extérieur En millions d’euros courants
 
@@ -402,7 +385,6 @@ Le financement21 alloué aux organismes qui assurent la surveillance de la quali
 [^21]: 21 Suivi du financement du dispositif national de surveillance de la qualité de l’air sur la période 2018-2022, LCSQA, juin 2025.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ##### PARTIE 2
 
@@ -414,7 +396,6 @@ Le financement21 alloué aux organismes qui assurent la surveillance de la quali
 
 <!-- p. 22 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 22 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### PARTIE 2
 
@@ -434,7 +415,6 @@ Le financement21 alloué aux organismes qui assurent la surveillance de la quali
 
 <!-- p. 23 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 23 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Les émissions anthropiques de la majorité des polluants ont sensiblement baissé sur la période 2000-2025
 
@@ -468,7 +448,6 @@ Notes : les données de 2025 sont une estimation préliminaire ; sur ce graphiqu
 
 <!-- p. 24 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 24 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Les émissions de NH3 ont nettement moins diminué que celles des autres polluants depuis 2000. Elles proviennent essentiellement de l’agriculture (épandage de fertilisants minéraux et organiques, gestion des déjections animales en bâtiment et stockage, pâture des animaux) – (schéma 1). Elles ont diminué de 22 % depuis 2000, avec une accélération de cette baisse entre 2018 et 2025 (graphique 2). Ces progrès plus marqués en fin de période s’expliquent principalement par la réduction du cheptel bovin (- 16 % d’émissions entre 2018 et 2025 pour ce sous-secteur) et des quantités d’engrais azotés minéraux épandus en lien notamment avec la hausse des prix des engrais (- 16 % d’émissions entre 2018 et 2025).
 
@@ -486,7 +465,6 @@ Les COVNM, qui sont notamment impliqués dans la formation de l’O3, sont major
 
 <!-- p. 25 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 25 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Les émissions des quatre métaux et métalloïdes25 dont les concentrations dans l’air sont réglementées (arsenic – As, cadmium – Cd, nickel - Ni et plomb – Pb) ont également baissé, respectivement de 63 %, 79 %, 90 % et 67 % entre 2000 et 2025. Le secteur de l’industrie est responsable de 66 % des émissions de Cd dans l’air en 2025 (schéma 1). Pour le Ni et le Pb, l’industrie et les transports sont les deux secteurs les plus émetteurs. Ils contribuent également à une grande partie des émissions d’As de même que les activités du résidentiel-tertiaire.
 
@@ -498,7 +476,6 @@ Notes : les données de 2025 sont une estimation préliminaire ; l’industrie r
 
 <!-- p. 26 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 26 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 #### FOCUS
 
@@ -538,7 +515,6 @@ Notes : les données de 2025 sont une estimation préliminaire ; les émissions 
 
 <!-- p. 27 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 27 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Une fois émis dans l’air, les polluants évoluent dans l’atmosphère sous l’effet des conditions météorologiques et subissent notamment l’influence du vent, de la pluie et des gradients de température. Ils peuvent également subir des transformations par réactions chimiques, en fonction des composés présents dans l’air et des conditions (chaleur, température, rayonnement solaire, humidité, etc.), qui produisent des polluants dits « secondaires ».
 
@@ -562,7 +538,6 @@ Des tendances à la baisse sont constatées à proximité du trafic routier pour
 
 <!-- p. 28 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 28 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 4 : évolution des concentrations moyennes annuelles pour le SO2, le NO2, les PM10 et les PM2,5, et des concentrations en pic saisonnier pour l'O3, en fond urbain En indice base 100 des concentrations en 2000 (2009 pour les PM2,5)
 
@@ -600,7 +575,6 @@ Malgré l’amélioration globale de la qualité de l’air, des dépassements d
 
 <!-- p. 29 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 29 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Un nouvel indicateur pour les concentrations en O3
 
@@ -616,7 +590,6 @@ Depuis l’édition 2025 du bilan national de la qualité de l’air extérieur,
 
 <!-- p. 30 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 30 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 #### FOCUS
 
@@ -638,7 +611,6 @@ La loi LAURE fixe des normes en matière de qualité de l’air découlant de ce
 
 <!-- p. 31 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 31 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 #### FOCUS
 
@@ -664,7 +636,6 @@ Selon les projections du sixième rapport du Groupe d'experts intergouvernementa
 
 <!-- p. 32 -->
 <!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
-<!-- pied-page: 32 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### >>>
 
@@ -685,7 +656,6 @@ La directive européenne révisée (2024/2881) concernant la qualité de l’air
 [^33]: 33 Le CNA est une instance consultative placée auprès du ministre chargé de la Transition écologique. Il réunit des représentants de l’État, des collectivités, des experts et des parties prenantes pour émettre des avis sur les politiques publiques relatives à la qualité de l’air.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ##### PARTIE 3
 
@@ -699,7 +669,6 @@ La directive européenne révisée (2024/2881) concernant la qualité de l’air
 
 <!-- p. 34 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 34 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### PARTIE 3
 
@@ -733,14 +702,13 @@ Depuis 2019, l’ampleur des dépassements des normes réglementaires de qualit�
 
 <!-- p. 35 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 35 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### En 2025, le nombre d’agglomérations avec des dépassements des normes réglementaires de qualité de l’air est limité pour le NO2, les PM10 et le Ni mais encore élevé pour l’O3
 
 Douze polluants font l’objet de normes réglementaires de qualité de l’air aux niveaux national et européen (voir le détail des normes en annexe). En 2025, les normes à atteindre dans un délai donné et à ne pas dépasser une fois atteinte (valeurs limites) n’ont pas été respectées pour deux polluants (le NO2 et les PM10). Pour les normes à atteindre dans la mesure du possible (valeurs cibles), deux polluants (l’O3 et le Ni) ne les ont pas respectées en 2025 (schéma 2). Les agglomérations34 affectées par des dépassements des normes réglementaires de qualité de l’air en vigueur en 2025 se situent dans l’est, le sud et le sud-est de la France hexagonale, en Île-de-France, dans les Hauts-de-France et dans les DROM (Mayotte) - (cartes 2 et 3).
 
 <!-- tableau id=p035-t288 pages=35 -->
-SCHÉMA 2 : synthèse des dépassements des normes réglementaires de qualité de l’air en vigueur en 2025 (en moyenne sur la période 2023-2025 pour l’O3)
+- **Titre** : SCHÉMA 2 : synthèse des dépassements des normes réglementaires de qualité de l’air en vigueur en 2025 (en moyenne sur la période 2023-2025 pour l’O3)
 
 |  | Principales sources primaires d’émissions au niveau national ou principaux précurseurs | Agglomérations où la qualité de l’air est mesurée | Normes en vigueur › Respect des normes | Normes en vigueur › Nombre d’agglomérations en dépassement |
 | --- | --- | --- | --- | --- |
@@ -776,7 +744,6 @@ Lecture : les polluants situés au-dessus de la ligne en pointillés rouges disp
 
 <!-- p. 36 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 36 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Pour le NO2, le nombre d’agglomérations présentant des dépassements des valeurs limites en 2025 est en légère hausse par rapport à 2024. Quatre agglomérations sont concernées (Paris, Marseille, Montpellier et Perpignan), soit 2,5 % des agglomérations disposant de mesures de NO2 en 2025. À Paris, les dépassements des normes réglementaires ont été constatés sur les mêmes stations de mesure qu’en 2024 et les concentrations moyennes annuelles sont en légère hausse entre 2024 et 2025. L’agglomération de Marseille a de nouveau été concernée par un dépassement de la norme réglementaire annuelle en 2025, ce qui n’était plus le cas depuis 2021. Cela s’explique par l’ouverture d’une nouvelle station de mesure à proximité du trafic routier. À Montpellier, la situation est assez similaire entre 2024 et 2025 alors qu’à Perpignan, la norme réglementaire annuelle a de nouveau été dépassée alors que des concentrations annuelles inférieures à cette norme avaient été mesurées les deux années précédentes.
 
@@ -788,7 +755,6 @@ Pour l’O3, la norme réglementaire est dépassée en moyenne sur 2023-2025 dan
 
 <!-- p. 37 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 37 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 CARTE 2 : agglomérations présentant des dépassements des normes réglementaires de qualité de l’air à ne pas dépasser une fois atteinte, pour le NO2 et les PM10 en 2025
 
@@ -798,7 +764,6 @@ Note : les normes réglementaires de qualité de l’air prises en compte sont l
 
 <!-- p. 38 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 38 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 #### FOCUS
 
@@ -822,7 +787,6 @@ Cette directive impose aussi de vérifier l’obligation de réduction de l’ex
 
 <!-- p. 39 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 39 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### >>>
 
@@ -852,7 +816,6 @@ Certaines de ces évolutions ont déjà été anticipées en France, avec par ex
 
 <!-- p. 40 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 40 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Le pourcentage d’agglomérations avec des dépassements des normes réglementaires de qualité de l’air a diminué significativement pour le NO2 et les PM10
 
@@ -870,7 +833,6 @@ Si les concentrations maximales d’O3 sont le plus souvent observées en milieu
 
 <!-- p. 41 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 41 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 5 : pourcentage d’agglomérations qui ne respectent pas les normes réglementaires de qualité de l’air, pour les polluants NO2, O3, PM10 et PM2,5 En % d’agglomérations
 
@@ -918,7 +880,6 @@ L’ampleur des dépassements de la norme réglementaire annuelle de qualité de
 
 <!-- p. 42 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 42 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 En outre, les évaluations réalisées par les Aasqa en Île-de-France et sur la métropole de Lyon permettent de constater la baisse drastique du nombre de personnes exposées à des dépassements de la norme réglementaire annuelle de qualité de l’air en NO2. En Île-de-France38, le nombre estimé de personnes exposées a ainsi baissé de plus de 99 % : alors qu’il était d’environ 500 000 en 2019, il n’est plus que de 1 500 personnes en 2025 (800 en 2024, 5 000 en 2023, 40 000 en 2022, 60 000 en 2021). Selon Airparif39, la baisse de 40 % des concentrations annuelles en NO2 à Paris entre 2012 et 2022 s’explique pour moitié par la modernisation du parc roulant, pour un quart par la réduction du trafic routier et pour le quart restant par des mesures prises pour d’autres sources de pollution à Paris et au-delà. Dans la métropole de Lyon, la population potentiellement exposée à ces dépassements est passée de 15 200 personnes en 2019 à aucune depuis 2024.
 
@@ -988,7 +949,6 @@ Pour les PM10, l’ampleur des dépassements de la norme réglementaire journali
 
 <!-- p. 43 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 43 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 7 : nombre d’agglomérations en dépassement de la norme réglementaire journalière en PM10 selon l’ampleur des dépassements En nombre d’agglomérations
 
@@ -1110,7 +1070,6 @@ Lecture : en 2019, la norme réglementaire a été dépassée de plus de 50 % da
 
 <!-- p. 44 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 44 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### L’objectif de réduction de l’exposition en fond urbain aux PM2,5 est respecté depuis 2014 en France
 
@@ -1158,7 +1117,6 @@ Champ : France métropolitaine et DROM. Source : Geod’air, juin 2026. Traiteme
 
 <!-- p. 45 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 45 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 #### FOCUS
 
@@ -1178,7 +1136,6 @@ La composition chimique des particules est de plus en plus étudiée afin notamm
 
 <!-- p. 46 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 46 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Des disparités territoriales persistent néanmoins
 
@@ -1276,7 +1233,6 @@ Lecture : en 2025, la concentration moyenne annuelle maximale mesurée sur l’a
 
 <!-- p. 47 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 47 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 SCHÉMA 4 : situation des agglomérations de 150 000 à 250 000 habitants par rapport à la norme réglementaire annuelle de qualité de l’air en NO2 En µg/m3
 
@@ -1292,7 +1248,6 @@ Des dépassements des normes réglementaires peuvent également être observés 
 
 <!-- p. 48 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 48 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 SCHÉMA 5 : situation des agglomérations de 250 000 habitants et plus par rapport à la norme réglementaire journalière en PM10 En nombre de jours
 
@@ -1304,7 +1259,6 @@ Lecture : en 2025, l’agglomération de Mulhouse ne compte aucune journée avec
 
 <!-- p. 49 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 49 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 SCHÉMA 7 : situation de certaines agglomérations de 150 000 habitants et moins par rapport à la norme réglementaire journalière en PM10 En nombre de jours
 
@@ -1314,7 +1268,6 @@ Sur la période 2013-2025, des concentrations en O3 supérieures à la norme ré
 
 <!-- p. 50 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 50 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 SCHÉMA 8 : situation des agglomérations de 250 000 habitants et plus par rapport à la norme réglementaire relative à l’O3 fixée pour la protection de la santé En nombre de jours
 
@@ -1322,7 +1275,6 @@ Lecture : en moyenne sur la période 2023-2025, l’agglomération de Paris comp
 
 <!-- p. 51 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 51 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 SCHÉMA 9 : situation des agglomérations de 150 000 à 250 000 habitants par rapport à la norme réglementaire relative à l’O3 fixée pour la protection de la santé En nombre de jours
 
@@ -1330,14 +1282,12 @@ Lecture : en moyenne sur la période 2023-2025, l’agglomération de Mulhouse c
 
 <!-- p. 52 -->
 <!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
-<!-- pied-page: 52 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 SCHÉMA 10 : situation de certaines agglomérations de 150 000 habitants et moins par rapport à la norme réglementaire relative à l’O3 fixée pour la protection de la santé En nombre de jours
 
 Lecture : en moyenne sur la période 2023-2025, l’agglomération de Besançon compte entre 21 et 25 jours avec un maximum journalier de la moyenne glissante sur 8 h en O3 supérieur à 120 µg/m3. La valeur cible n’est pas respectée puisque 25 jours de dépassement sont autorisés au maximum. Notes : la norme réglementaire prise en compte est la valeur cible fixée pour la protection de la santé humaine : 120 µg/m3 en maximum journalier de la moyenne glissante sur 8 h en O3, à ne pas dépasser plus de 25 jours en moyenne sur trois ans ; cette norme est dépassée pour les couples année-agglomération indiqués en rouge et rouge foncé ; pour les agglomérations disposant de plusieurs stations de mesure, la valeur la plus importante a été retenue ; les agglomérations sont classées par ordre décroissant de nombre d’habitants (code officiel géographique au 1er janvier 2026). Champ : France métropolitaine et DROM. Source : Geod'air, juin 2026. Traitements : Ineris/LCSQA ; SDES, 2026
 
 <!-- p. 53 -->
-<!-- pied-page: 53 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ##### PARTIE 4
 
@@ -1349,7 +1299,6 @@ Lecture : en moyenne sur la période 2023-2025, l’agglomération de Besançon 
 
 <!-- p. 54 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 54 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### PARTIE 4
 
@@ -1371,7 +1320,6 @@ Lecture : en moyenne sur la période 2023-2025, l’agglomération de Besançon 
 
 <!-- p. 55 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 55 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Un épisode de pollution est caractérisé par le dépassement du seuil d’information et de recommandation ou du seuil d’alerte (protection de la santé à court terme) pour un ou plusieurs polluants. Il est considéré d’ampleur nationale lorsque la superficie des territoires concernés s’étend sur trois régions administratives ou plus et qu’il concerne une période de deux jours consécutifs ou plus.
 
@@ -1389,7 +1337,6 @@ Certaines de ces situations ont conduit à des épisodes de pollution d’ampleu
 
 <!-- p. 56 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 56 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 10 : nombre de stations ayant mesuré un dépassement du seuil d’information et de recommandation en O3 par jour, du 30 avril au 19 août 2025 En nombre de stations de mesure
 
@@ -1419,7 +1366,6 @@ Durant une dernière période allant du 11 au 15 août, les concentrations d’O
 
 <!-- p. 57 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 57 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 CARTE 4 : concentrations maximales en O3, le 11 juin 2025
 
@@ -1439,7 +1385,6 @@ Note : le seuil d’information et de recommandation correspond à une valeur de
 
 <!-- p. 58 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 58 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 CARTE 8 : concentrations maximales en O3, le 2 juillet 2025 CARTE 9 : cumul des dépassements du seuil d’information et de recommandation pour l’O3, entre le 30 juin et le 2 juillet 2025
 
@@ -1473,7 +1418,6 @@ Source : Geod’air, septembre 2026. Traitements : Ineris
 
 <!-- p. 59 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 59 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Un premier épisode d’ampleur nationale est intervenu entre le 14 et le 21 janvier en lien avec les conditions anticycloniques hivernales observées sur l’Hexagone et des températures de 2 à 5 °C sous les normales de saison. Cette météorologie a favorisé d’une part des émissions de particules importantes, notamment provenant du chauffage résidentiel, et d’autre part une faible dispersion de ces émissions et donc une accumulation des polluants dans les basses couches de l’atmosphère. Les régions Auvergne-Rhône-Alpes, Occitanie et Provence-Alpes-Côte d’Azur ont été particulièrement touchées lors de la journée du 20 janvier, avec plusieurs dépassements du seuil d’information et recommandation (carte 10). Durant cet épisode de huit jours, de nombreuses autres régions ont aussi connu des dépassements de ce seuil, mais souvent avec une extension géographique plus localisée (carte 11). Les mesures de l’observatoire français de caractérisation chimique des particules (CARA) ont mis en évidence le rôle important de la combustion du bois dans l’évolution des concentrations de particules sur cette période, en particulier pour les stations de Toulouse, Rennes et Lyon centre (graphiques 12, 13 et 14).
 
@@ -1485,7 +1429,6 @@ Source : Ineris/Prév’air Note : le seuil d’information et de recommandation
 
 <!-- p. 60 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 60 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 12 : composition chimique des PM10 mesurée en fond urbain à Toulouse, du 13 au 21 janvier 2025 En µg/m3
 
@@ -1551,7 +1494,6 @@ Notes : la composition chimique des PM10 a été estimée en combinant les mesur
 
 <!-- p. 61 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 61 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 14 : composition chimique des PM10 mesurée en fond urbain à Lyon, du 10 au 22 janvier 2025 En µg/m3
 
@@ -1595,7 +1537,6 @@ En réponse au besoin grandissant d’information en temps quasi réel, des anal
 
 <!-- p. 62 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 62 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Du 4 au 5 mars, un second épisode d’ampleur nationale aux PM10 est survenu sous l’effet de conditions météorologiques anticycloniques, de températures douces pour la saison (température maximale journalière de 5 °C au-dessus des normales), mais des nuits fraîches. Ces conditions sont caractéristiques des épisodes de pollution de type printanier avec la contribution d’un large éventail de sources d’émissions : chauffage résidentiel, trafic routier, industrie et activités agricoles (intensification de l’épandage d’engrais dans les cultures lors de ces journées, source de NH3). Les régions du nord de l’Hexagone sont les plus affectées par l’augmentation des concentrations de particules (carte 12), avec en premier lieu les Hauts-de-France qui ont concentré une part importante des dépassements du seuil d’information et de recommandation constatés sur cette période. L’Île-de-France et la Normandie sont aussi touchées par des dépassements, mais plus localisés au niveau géographique que dans les Hauts-de-France (carte 13). L’analyse de la composition chimique des PM10 à partir des mesures de l’observatoire CARA sur Rennes, Paris et Lyon, a mis en évidence une contribution importante du nitrate d’ammonium, favorisée par la combinaison d’émissions du trafic routier et de NH3, et de la combustion de biomasse principalement liée au chauffage résidentiel au bois (graphiques 15, 16 et 17).
 
@@ -1609,7 +1550,6 @@ Note : le seuil d’information et de recommandation correspond à une valeur de
 
 <!-- p. 63 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 63 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 15 : composition chimique des PM10 mesurée en fond urbain à Paris, du 27 février au 7 mars 2025 En µg/m3
 
@@ -1671,7 +1611,6 @@ Notes : la composition chimique des PM10 a été estimée en combinant les mesur
 
 <!-- p. 64 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 64 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 17 : composition chimique des PM10 mesurée en fond urbain à Lyon, du 27 février au 6 mars 2025 En µg/m3
 
@@ -1711,7 +1650,6 @@ Ces apports de brumes de sable détériorent la qualité de l’air sur une pér
 
 <!-- p. 65 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 65 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 CARTE 14 : moyenne des concentrations journalières de fond en PM10, le 14 novembre 2025
 
@@ -1733,7 +1671,6 @@ Les données actuelles montrent des effets des brumes de sable sur la santé hum
 
 <!-- p. 66 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 66 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 CARTE 16 : concentrations journalières de fond en PM10 dans les Caraïbes, le 1er juin 2025
 
@@ -1747,7 +1684,6 @@ Le bilan des déclarations de ces dépassements permet de compléter le panorama
 
 <!-- p. 67 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
-<!-- pied-page: 67 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 GRAPHIQUE 18 : déclarations mensuelles d’épisodes de pollution en 2025 En nombre de déclarations jour-département-polluant
 
@@ -1820,7 +1756,6 @@ PM10 O3 SO2
 Source : Vigilance atmosphérique, juin 2026. Traitements : Ineris/LCSQA
 
 <!-- p. 69 -->
-<!-- pied-page: 69 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ##### PARTIE 5
 
@@ -1832,7 +1767,6 @@ Source : Vigilance atmosphérique, juin 2026. Traitements : Ineris/LCSQA
 
 <!-- p. 70 -->
 <!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
-<!-- pied-page: 70 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### PARTIE 5
 
@@ -1850,7 +1784,6 @@ Source : Vigilance atmosphérique, juin 2026. Traitements : Ineris/LCSQA
 
 <!-- p. 71 -->
 <!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
-<!-- pied-page: 71 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### 21 États membres, dont la France, respectent complètement leurs plafonds d’émission européens en 2024
 
@@ -1900,7 +1833,6 @@ Lecture : pour le NH3, 23 États membres ont respecté en 2024 leurs plafonds d�
 
 <!-- p. 72 -->
 <!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
-<!-- pied-page: 72 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 L’atteinte des plafonds fixés pour 2030 et au-delà sera principalement conditionnée par la baisse des émissions de NOx, de NH3 et de PM2,5. En 2024, seuls la Belgique, l’Estonie, la Finlande, la Grèce, les Pays-Bas et la Slovaquie respectaient tous leurs plafonds pour 2030. Pour le NH3, 14 États membres doivent encore réduire leurs émissions : de moins de 10 % par rapport à 2024 pour dix d’entre eux et entre 10 et moins de 30 % pour les quatre restants (graphique 21). La Commission européenne48 juge la situation préoccupante pour le NH3 et estime que de nouvelles actions importantes doivent être mises en œuvre par les États membres pour réduire leurs émissions de ce polluant. Elle souligne également la nécessité de promouvoir de bonnes pratiques agricoles. Pour les NOx, 17 États membres n’ont pas encore atteint leur plafond pour 2030, dont un pour lequel la réduction nécessaire est supérieure ou égale à 50 % par rapport aux niveaux de 2024. Pour les PM2,5, 14 États membres devront encore réduire leurs émissions d’ici à 2030, dont cinq sont concernés par des baisses supérieures ou égales à 30 % par rapport aux émissions de 2024. Les efforts devront essentiellement porter sur les secteurs du chauffage résidentiel, de l’industrie manufacturière et extractive, ainsi que du transport routier.
 
@@ -1966,7 +1898,6 @@ Lecture : pour le NH3, 13 États membres ont respecté en 2024 leurs plafonds d�
 
 <!-- p. 73 -->
 <!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
-<!-- pied-page: 73 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### En 2024, quatre États membres de l’UE, dont la France, présentent encore des dépassements des normes réglementaires de qualité de l’air pour les PM10 et le NO2
 
@@ -1982,7 +1913,6 @@ Notes : les données de concentrations présentées sont celles de 2024, celles 
 
 <!-- p. 74 -->
 <!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
-<!-- pied-page: 74 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 CARTE 18 : États membres de l’UE présentant, en moyenne sur la période 2023-2025, des dépassements de la norme réglementaire de qualité de l’air en vigueur à atteindre dans la mesure du possible (valeur cible) pour l’O3
 
@@ -1990,7 +1920,6 @@ Notes : les données de concentrations présentées sont celles de 2024, celles 
 
 <!-- p. 75 -->
 <!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
-<!-- pied-page: 75 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 #### FOCUS
 
@@ -2008,7 +1937,6 @@ S’agissant des PM10, il est reproché à la France de ne pas se conformer aux 
 
 <!-- p. 76 -->
 <!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
-<!-- pied-page: 76 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### >>>
 
@@ -2017,7 +1945,6 @@ attribuable aux contributions naturelles. Après retranchement de celle-ci, les 
 Au sein de l’Union européenne, quinze États membres, dont la France, font actuellement l’objet de procédures d’infraction engagées par la Commission européenne relatives au dépassement des valeurs limites applicables aux PM10 et/ou au NO2 de la directive 2008/50/CE : Allemagne, Belgique, Bulgarie, Croatie, Espagne, France, Grèce, Hongrie, Italie, Pologne, Portugal, Roumanie, Slovaquie, Suède et Tchéquie. Plusieurs procédures distinctes peuvent être engagées contre un même État. Pour onze de ces États, dont la France, la Commission européenne a, dans le cadre des procédures mentionnées, saisi la CJUE, certaines de ces saisines ayant depuis donné lieu à un arrêt : Allemagne, Bulgarie, Espagne, France, Grèce, Hongrie, Italie, Pologne, Portugal, Roumanie et Slovaquie.
 
 <!-- p. 77 -->
-<!-- pied-page: 77 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ##### ANNEXES
 
@@ -2029,7 +1956,6 @@ Au sein de l’Union européenne, quinze États membres, dont la France, font ac
 
 <!-- p. 78 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 78 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ######  POUR ALLER PLUS LOIN
 
@@ -2057,7 +1983,6 @@ En 2025, un réseau de 542 stations de mesures, complété par des outils de mod
 
 <!-- p. 79 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 79 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Plusieurs articles détaillent ce dispositif de surveillance :
 
@@ -2105,7 +2030,6 @@ La sensibilisation du public est également un moyen pour lutter contre la pollu
 
 <!-- p. 80 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 80 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 - « La qualité de l’air sous haute surveillance » : www.youtube.com/watch?v=5wJ7curxJX4
 
@@ -2119,7 +2043,6 @@ Dans un rapport de juillet 2020, la Cour des comptes dresse un bilan de la polit
 
 <!-- p. 81 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 81 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Des normes réglementaires de qualité de l’air sont fixées aux niveaux européens et français
 
@@ -2143,10 +2066,9 @@ Les définitions des objectifs des normes réglementaires de qualité de l’air
 
 <!-- p. 82 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 82 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 <!-- tableau id=p082-t090 pages=82-83 -->
-TABLEAU 1 : normes réglementaires de qualité de l’air en vigueur en 2025*
+- **Titre** : TABLEAU 1 : normes réglementaires de qualité de l’air en vigueur en 2025*
 
 | Cible à protéger | Objectif | Statistique considérée | Valeur de l’objectif | Précisions |
 | --- | --- | --- | --- | --- |
@@ -2201,19 +2123,17 @@ TABLEAU 1 : normes réglementaires de qualité de l’air en vigueur en 2025*
 | B[a]P dans les PM10 |  |  |  |  |
 | › Santé humaine | Valeur cible | Moyenne annuelle | 1 ng/m3 sur une année civile | En vigueur depuis le 31/12/2012 |
 
-* Les normes réglementaires présentées dans ce tableau sont issues de directives européennes sauf celles avec la mention (FR) qui sont propres à la France. ** Cumul des concentrations observées au-dessus du seuil de 80 μg/m3 (40 ppb) et mesurées de mai à juillet entre 8 h et 20 h. Sources : directives 2004/107/CE et 2008/50/CE et Code de l’environnement
+- **Note** : * Les normes réglementaires présentées dans ce tableau sont issues de directives européennes sauf celles avec la mention (FR) qui sont propres à la France. ** Cumul des concentrations observées au-dessus du seuil de 80 μg/m3 (40 ppb) et mesurées de mai à juillet entre 8 h et 20 h. Sources : directives 2004/107/CE et 2008/50/CE et Code de l’environnement
 <!-- /tableau -->
 
 <!-- p. 83 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 83 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 <!-- p. 84 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 84 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 <!-- tableau id=p084-t102 pages=84 -->
-TABLEAU 2 : normes réglementaires de qualité de l’air fixées pour la protection de la santé par la directive (UE) 2024/2881 à atteindre au plus tard le 1er janvier 2030
+- **Titre** : TABLEAU 2 : normes réglementaires de qualité de l’air fixées pour la protection de la santé par la directive (UE) 2024/2881 à atteindre au plus tard le 1er janvier 2030
 
 | Objectif | Statistique considérée | Valeur de l’objectif |
 | --- | --- | --- |
@@ -2246,13 +2166,12 @@ TABLEAU 2 : normes réglementaires de qualité de l’air fixées pour la protec
 | › Valeur limite | Moyenne annuelle | 20 ng/m3 |
 | B[a]P dans les PM10 |  |  |
 | › Valeur limite | Moyenne annuelle | 1 ng/m3 |
-<!-- /tableau -->
 
-Source : directive (UE) 2024/2881
+- **Source** : directive (UE) 2024/2881
+<!-- /tableau -->
 
 <!-- p. 85 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 85 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 TABLEAU 3 : normes réglementaires de qualité de l’air fixées pour la protection de la santé pour l’O3 par la directive (UE) 2024/2881 à atteindre dans la mesure du possible au plus tard le 1er janvier 2030 ou le 1er janvier 2050
 
@@ -2261,9 +2180,9 @@ TABLEAU 3 : normes réglementaires de qualité de l’air fixées pour la protec
 | --- | --- | --- | --- |
 | Valeur cible | Maximum journalier de la moyenne glissante sur 8 h | 120 µg/m3 à ne pas dépasser, en moyenne sur 3 ans, plus de 18 fois par année civile | À atteindre au plus tard le 01/01/2030 |
 | › Objectif à long terme | Maximum journalier de la moyenne glissante sur 8 h | 100 µg/m3, à ne pas dépasser plus de 3 jours par année civile | À atteindre au plus tard le 01/01/2050 |
-<!-- /tableau -->
 
-Source : directive (UE) 2024/2881
+- **Source** : directive (UE) 2024/2881
+<!-- /tableau -->
 
 TABLEAU 4 : normes réglementaires de qualité de l’air fixées pour la protection de la végétation et des écosystèmes naturels par la directive (UE) 2024/2881 à atteindre dans la mesure du possible au plus tard le 1er janvier 2030 ou le 1er janvier 2050
 
@@ -2279,11 +2198,11 @@ TABLEAU 4 : normes réglementaires de qualité de l’air fixées pour la protec
 | NOx |  |  |  |
 | › Niveau critique | Moyenne annuelle | 30 μg/m3 sur une année civile | - |
 
-* Cumul des concentrations observées au-dessus du seuil de 80 μg/m3 (40 ppb) et mesurées de mai à juillet entre 8 h et 20 h. Source : directive (UE) 2024/2881
+- **Note** : * Cumul des concentrations observées au-dessus du seuil de 80 μg/m3 (40 ppb) et mesurées de mai à juillet entre 8 h et 20 h. Source : directive (UE) 2024/2881
 <!-- /tableau -->
 
 <!-- tableau id=p085-t449 pages=85 -->
-TABLEAU 5 : seuils d’information et d’alerte fixés par la directive européenne 2024/2881
+- **Titre** : TABLEAU 5 : seuils d’information et d’alerte fixés par la directive européenne 2024/2881
 
 | Objectif | Statistique considérée | Valeur de l’objectif |
 | --- | --- | --- |
@@ -2302,20 +2221,19 @@ TABLEAU 5 : seuils d’information et d’alerte fixés par la directive europé
 | PM2,5 |  |  |
 | › Seuil d’information | Moyenne journalière | 50 µg/m3 |
 | ›› Seuil d’alerte | Moyenne journalière | 50 µg/m3 en moyenne sur 3 j consécutifs |
-<!-- /tableau -->
 
-Note : ces seuils seront d'application au délai de transposition de la directive, soit le 12 décembre 2026. Cependant, il est possible qu'ils ne soient pas transposés tels quels dans le droit national, notamment afin de maintenir certains seuils qui sont déjà plus exigeants dans la réglementation française actuelle. Source : directive (UE) 2024/2881
+- **Note** : ces seuils seront d'application au délai de transposition de la directive, soit le 12 décembre 2026. Cependant, il est possible qu'ils ne soient pas transposés tels quels dans le droit national, notamment afin de maintenir certains seuils qui sont déjà plus exigeants dans la réglementation française actuelle. Source : directive (UE) 2024/2881
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 86 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 ###### Des valeurs guides fixées par l’OMS
 
 L’OMS préconise des valeurs guides de qualité de l’air ambiant pour différents polluants visant à protéger la santé des populations. Elles résultent des connaissances sur les effets sur la santé, documentées par les données médicales, épidémiologiques et toxicologiques. Ainsi, en septembre 2021, l’OMS a publié des valeurs guides actualisées pour six polluants : les PM10, les PM2,5, le NO2, l’O3, le SO2 et le CO (tableau 6).
 
 <!-- tableau id=p086-t187 pages=86 -->
-TABLEAU 6 : valeurs guides recommandées par l’OMS, en 2021
+- **Titre** : TABLEAU 6 : valeurs guides recommandées par l’OMS, en 2021
 
 | Polluant | Durée retenue pour le calcul des moyennes | Valeur guide de 2021 | Commentaire |
 | --- | --- | --- | --- |
@@ -2329,18 +2247,15 @@ TABLEAU 6 : valeurs guides recommandées par l’OMS, en 2021
 | ›› | 24 h | 25 µg/m3 | 3 à 4 jours de dépassement par an |
 | ››› SO2 | 24 h | 40 µg/m3 | 3 à 4 jours de dépassement par an |
 | ››› CO | 24 h | 4 000 µg/m3 | 3 à 4 jours de dépassement par an |
-<!-- /tableau -->
 
-Source : OMS, septembre 2021
+- **Source** : OMS, septembre 2021
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 87 Le bilan de la qualité de l’air extérieur en France en 2025 -->
-
-######  SIGLES ET ABRÉVIATIONS
 
 <!-- tableau id=p087-t121 pages=87 -->
- SIGLES ET ABRÉVIATIONS
+- **Titre** :  SIGLES ET ABRÉVIATIONS
 
 |  |  |
 | --- | --- |
@@ -2380,7 +2295,6 @@ Source : OMS, septembre 2021
 
 <!-- p. 88 -->
 <!-- entete-page: ANNEXES -->
-<!-- pied-page: 88 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 <!-- tableau id=p088-t074 pages=88 -->
 | NH 3 | Ammoniac |
@@ -2410,7 +2324,6 @@ Source : OMS, septembre 2021
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- pied-page: 89 Le bilan de la qualité de l’air extérieur en France en 2025 -->
 
 Dépôt légal : octobre 2026 ISSN : 3131-726X
 

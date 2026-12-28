@@ -103,7 +103,6 @@ errata: []
 
 <!-- p. 7 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 1 -->
-<!-- pied-page: - 1 - -->
 
 # INTRODUCTION
 
@@ -129,7 +128,6 @@ errata: []
 
 <!-- p. 8 -->
 <!-- entete-page: 2 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 2 - -->
 
 \6. S’agissant du caractère environnemental de la fiscalité, deux critères peuvent être utilisés :
 
@@ -160,7 +158,6 @@ Source : Conseil des prélèvements obligatoires. *Assiettes autres : foncière,
 
 <!-- p. 9 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 3 -->
-<!-- pied-page: - 3 - -->
 
  les dépenses fiscales et sociales, comprises de manière large comme toutes les pertes de recettes directes fiscales résultant de dérogations fiscales, de réductions fiscales ou de crédits d’impôts, introduites par voie législative. Autrement dit, cela concerne le champ des dépenses fiscales au sens de la définition retenue par l’annexe au projet de loi de finances « évaluation des voies et moyens » relative aux dépenses fiscales2 et les dispositions, que la mission aurait pu identifier, entraînant des pertes de recettes pour l’État non retenues jusqu’ici dans le périmètre des dépenses fiscales. Sont comprises également les dépenses sociales, recensées à l’annexe 5 de la loi de financement de la sécurité sociale (« présentation des mesures d’exonérations de cotisations et contributions et de leurs compensations »). Ces dépenses fiscales peuvent être considérées comme favorables ou défavorables à l’environnement.
 
@@ -170,7 +167,6 @@ Source : Conseil des prélèvements obligatoires. *Assiettes autres : foncière,
 
 <!-- p. 10 -->
 <!-- entete-page: 4 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 4 - -->
 
 Encadré 1 : Les quatre catégories d’assiette environnementale retenues par Eurostat et en
 
@@ -209,7 +205,6 @@ Source : Eurostat, Environmental taxes, A statistical guide, 2013.
 
 <!-- p. 11 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 5 -->
-<!-- pied-page: - 5 - -->
 
 \12. Le fait de retenir le critère de l’assiette peut susciter des interrogations quant à la classification de certaines impositions, n’ayant pas de finalité environnementale. Cette question se pose par exemple s’agissant de l’imposition forfaitaire sur les entreprises de réseaux (IFER). Ainsi, l’examen de l’exposé des motifs de la loi n° 2009 1673 du 30 décembre 2009 de finances pour 2010 établissant l’IFER permet d’indiquer qu’aucune considération environnementale n’a présidé au choix d’une telle taxe. En effet, dans le cadre de la réforme de la taxe professionnelle, le manque à gagner de la réforme et la volonté de ne pas faire trop de gagnants ont justifié la création de l’IFER. De la même façon, la taxe sur les conventions d’assurances (TSCA), dont la part imposant les contrats d’assurances automobiles5 est reversée en partie au bénéfice de la caisse nationale de l’assurance famille (CNAF), ne présente aucun objectif environnemental.
 
@@ -235,17 +230,16 @@ Source : Eurostat, Environmental taxes, A statistical guide, 2013.
 
 <!-- p. 12 -->
 <!-- entete-page: 6 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 6 - -->
 
 <!-- tableau id=p012-t089 pages=12 -->
-Tableau 1 : Périmètres de fiscalité environnementale des principales études sur ce champ
+- **Titre** : Tableau 1 : Périmètres de fiscalité environnementale des principales études sur ce champ
 
 | Eurostat | OCDE | Conseil des impôts |
 | --- | --- | --- |
 | Critère de l’assiette Comptabilité nationale Hors dépenses fiscales Quatre catégories d’assiette (énergie, pollutions, ressources, transports) | Critère de l’assiette Distinction taxes environnementales (assises sur un effet négatif sur l’environnement) / taxes liées à l’environnement | Critère de la finalité pris en compte (« liée à l’environnement si elle « taxe » des éléments qui nuisent à celui-ci ») Périmètre large : taxes, redevances, dépenses fiscales |
-<!-- /tableau -->
 
-Source : Conseil des prélèvements obligatoires.
+- **Source** : Conseil des prélèvements obligatoires.
+<!-- /tableau -->
 
 \16. Les différents périmètres qui pourront être utilisés dans les prochains travaux du Conseil des prélèvements obligatoires, et leurs tenants et aboutissants, sont détaillés à la fin du présent rapport (cf. 3.2).
 
@@ -257,7 +251,6 @@ Source : Conseil des prélèvements obligatoires ; rapport public annuel de la C
 
 <!-- p. 13 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 7 -->
-<!-- pied-page: - 7 - -->
 
 #### 1.1.2. Quels que soient les périmètres retenus, la fiscalité environnementale en France constitue un ensemble hétérogène d’instruments dont la nature et les objectifs sont variés
 
@@ -281,10 +274,9 @@ Source : Conseil des prélèvements obligatoires ; rapport public annuel de la C
 
 <!-- p. 14 -->
 <!-- entete-page: 8 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 8 - -->
 
 <!-- tableau id=p014-t089 pages=14 -->
-Tableau 2 : Inventaire des instruments de fiscalité environnementale en France
+- **Titre** : Tableau 2 : Inventaire des instruments de fiscalité environnementale en France
 
 | Instrument | 2017 (M€) |
 | --- | --- |
@@ -336,13 +328,12 @@ Tableau 2 : Inventaire des instruments de fiscalité environnementale en France
 | Droit de validation du permis de chasse | 5 |
 | Contribution spéciale pour la gestion des déchets radioactifs | 145 |
 | Éco-contributions | N.D.14 |
-<!-- /tableau -->
 
-Source : Conseil des prélèvements obligatoires (données des projets de lois de finances, DGDDI, DGFiP, Observatoire des finances locales, Eurostat, comptes transports). *Adossée à l’avis de CFE (autres montants non disponibles).
+- **Source** : Conseil des prélèvements obligatoires (données des projets de lois de finances, DGDDI, DGFiP, Observatoire des finances locales, Eurostat, comptes transports). *Adossée à l’avis de CFE (autres montants non disponibles).
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 9 -->
-<!-- pied-page: - 9 - -->
 
 #### 1.1.2.2. Les dépenses fiscales et sociales liées à l’environnement forment un ensemble dispersé et aux effets sur l’environnement ambigus
 
@@ -372,7 +363,6 @@ Source : Conseil des prélèvements obligatoires (données des projets de lois d
 
 <!-- p. 16 -->
 <!-- entete-page: 10 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 10 - -->
 
 \28. Il existe également un certain nombre de de « niches sociales » (pertes de recettes en matière de contributions sociales) ayant un effet environnemental (même si le comité d’évaluation des dépenses fiscales et des niches sociales n’en avait pas identifié en tant que tel en 2011). En particulier, la prime transport domicile – travail encadre deux dispositifs, l’un visant à inciter les employeurs à contribuer au financement des frais de carburant ou des frais d’alimentation de véhicules électriques, l’autre à encourager l’usage du vélo pour les trajets entre le domicile et le lieu de travail. Le dispositif consiste en une exemption de cotisation du remboursement des frais de carburant et de l’indemnité kilométrique vélo, qui est plafonnée dans la limite de 200 € par salarié et par an. D’autres leviers peuvent intervenir dans la sphère sociale en matière environnementale, peu identifiés et difficilement quantifiables : dispositifs sectoriels soutenant l’aviation civile ou les transports routiers ou marins.
 
@@ -396,7 +386,6 @@ Source : Conseil des prélèvements obligatoires (données des projets de lois d
 
 <!-- p. 17 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 11 -->
-<!-- pied-page: - 11 - -->
 
 Encadré 3 : Méthode d’évaluation des dépenses fiscales en matière environnementale
 
@@ -422,7 +411,6 @@ Source : Rapport du Comité d’évaluation des dépenses fiscales de 2011 ; Rap
 
 <!-- p. 18 -->
 <!-- entete-page: 12 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 12 - -->
 
  l’instabilité juridique chronique des dispositifs fiscaux et l’absence globale de la fiscalité de l’énergie ;
 
@@ -466,7 +454,6 @@ Source : Rapport du Comité d’évaluation des dépenses fiscales de 2011 ; Rap
 
 <!-- p. 19 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 13 -->
-<!-- pied-page: - 13 - -->
 
 \41. Le pilotage apparaît en conséquence très complexe et particulièrement dilué et la compréhension, non seulement par le contribuable, mais également par l’administration, très difficile. L’exemple de de la TGAP (composante air) illustre bien cette complexité (cf. graphique 2), et la difficulté à assurer une concertation interministérielle. Ainsi, le ministère de la transition écologique et solidaire (MTES) exerce de fait un rôle de « chef de file » en matière d’évolution de la TGAP Air. Pour l’assiette et les taux, les évolutions de la TGAP Air sont proposées par la direction générale de l’énergie et du climat (DGEC) et par la direction générale de la prévention des risques (DGPR) de ce ministère. Ces propositions ne sont pas discutées avec les autres parties prenantes, notamment avec la direction générale de la santé (DGS), ou avec la DGDDI, qui possède l’expérience du recouvrement de la TGAP, ni avec la direction générale des entreprises (DGE), chargée du suivi des filières industrielles. Si les propositions sont retenues, la DLF ne les analyse que du point de vue de la régularité juridique et les intègre dans le projet de loi de finances24.
 
@@ -478,7 +465,6 @@ Source : Rapport du Comité d’évaluation des dépenses fiscales de 2011 ; Rap
 
 <!-- p. 20 -->
 <!-- entete-page: 14 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 14 - -->
 
 Graphique 2 : Pilotage de la composante air de la TGAP
 
@@ -486,7 +472,6 @@ Source : Rapport de la mission IGF-CGE-CGEDD, Évolution de l'impact environneme
 
 <!-- p. 21 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 15 -->
-<!-- pied-page: - 15 - -->
 
 #### 1.1.3.2. L’absence de support d’information budgétaire unifié en matière de fiscalité environnementale constitue un frein supplémentaire à son pilotage
 
@@ -514,7 +499,6 @@ Source : Rapport de la mission IGF-CGE-CGEDD, Évolution de l'impact environneme
 
 <!-- p. 22 -->
 <!-- entete-page: 16 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 16 - -->
 
 ### 1.2. Le périmètre incertain de la fiscalité environnementale en France est en partie l’héritage d’une fiscalité davantage constituée par sédimentation qu’élaborée par une vision politique cohérente
 
@@ -542,7 +526,6 @@ Source : Rapport de la mission IGF-CGE-CGEDD, Évolution de l'impact environneme
 
 <!-- p. 23 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 17 -->
-<!-- pied-page: - 17 - -->
 
 - compenser le défrichement en affectant le produit de la taxe de défrichement à des opérations de boisement et d’aménagement foncier32 ;
 
@@ -576,7 +559,6 @@ Source : Rapport de la mission IGF-CGE-CGEDD, Évolution de l'impact environneme
 
 <!-- p. 24 -->
 <!-- entete-page: 18 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 18 - -->
 
 \57. Les années 2000 sont marquées par l’édification de principes juridiques en matière environnementale mais dont la traduction pratique est incertaine. La Charte de l’environnement de 2005, reconnue de valeur constitutionnelle en 2008, a ainsi consacré le principe pollueur-payeur et les droits en matière environnementale (cf. encadré 3).
 
@@ -606,7 +588,6 @@ Source : Charte de l’environnement ; Conseil constitutionnel.
 
 <!-- p. 25 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 19 -->
-<!-- pied-page: - 19 - -->
 
  la loi Grenelle II36 prévoyait la possibilité de péages urbains pour les agglomérations de plus de 300 000 habitants sous forme d’expérimentation sur trois ans Aucune agglomération n’a à ce jour mis en place une telle expérimentation alors que de nombreuses villes européennes ont déjà instauré des tarifs de congestion dans leur centre (cf. annexe 3) ;
 
@@ -624,7 +605,6 @@ Source : Charte de l’environnement ; Conseil constitutionnel.
 
 <!-- p. 26 -->
 <!-- entete-page: 20 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 20 - -->
 
 Graphique 3 : Principaux jalons de la politique et de la fiscalité environnementales
 
@@ -682,7 +662,6 @@ Source : Conseil des prélèvements obligatoires.
 
 <!-- p. 27 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 21 -->
-<!-- pied-page: - 21 - -->
 
 \67. Les événements récents ont mis en exergue le poids de la TICPE et, en son sein, l’ambition de la trajectoire carbone dans le déclenchement d’un phénomène de perte d’acceptation de la fiscalité environnementale. À cet égard, en mai 2018 la fiscalité sur le litre d’essence ou de gazole représentait environ 60 % du prix à la pompe mais décomposée entre deux taxes : la TICPE et la TVA (sur le produit et sur la TICPE).
 
@@ -758,7 +737,6 @@ Source : Conseil des prélèvements obligatoires (données du ministère de la t
 
 <!-- p. 28 -->
 <!-- entete-page: 22 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 22 - -->
 
 Graphique 5 : Trajectoire de la composante carbone prévue en 2018 (avant gel)
 
@@ -792,7 +770,6 @@ Source : Loi de finances initiale pour 2014 et loi de finances initiale pour 201
 
 <!-- p. 29 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 23 -->
-<!-- pied-page: - 23 - -->
 
 \75. D’autres taxes, aux enjeux financiers plus réduits, font également l’objet de verdissements pour en renforcer les caractéristiques écologiques, soit dans la définition de leur assiette, soit dans l’affectation de leur produit. À titre d’exemple, la taxe sur les véhicules des sociétés41 (TVS) a fait l’objet d’une telle réforme en 200542, en élaborant un barème tenant compte du taux d’émission de dioxyde de carbone des véhicules. Ce barème a depuis fait l’objet d’actualisations régulières pour le faire correspondre à l’évolution des spécifications techniques des moteurs de véhicules, la dernière en date étant intervenue au 1er janvier 2018, avec l’ajout d’une tranche supplémentaire entre zéro et 100 grammes de CO2 par kilomètre et la hausse des tarifs applicables au-delà des 100 grammes de CO2 par kilomètre. Les conditions d’exonération de la première composante de la TVS ont également été modifiées, excluant notamment du champ les véhicules combinant l’énergie électrique et une motorisation au gazole, et portant la durée de l’exonération de huit à douze trimestres. Les conditions d’affectation du produit de l’IFER (composante éolienne) au bénéfice des communes depuis la LFI 2019 constitue un autre exemple de « verdissement » de ces dernières années.
 
@@ -814,7 +791,6 @@ Source : Loi de finances initiale pour 2014 et loi de finances initiale pour 201
 
 <!-- p. 30 -->
 <!-- entete-page: 24 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 24 - -->
 
 \79. Cette fiscalité assise sur l’origine de la défaillance de marché permet de modifier les prix relatifs et de rapprocher le coût privé, supporté par les agents responsables de la défaillance de marché, du coût social, qui inclut les dommages causés aux autres agents, selon le principe du pollueur-payeur.
 
@@ -840,7 +816,6 @@ Source : Loi de finances initiale pour 2014 et loi de finances initiale pour 201
 
 <!-- p. 31 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 25 -->
-<!-- pied-page: - 25 - -->
 
 \87. Ainsi, des obstacles juridiques freinent la mise en œuvre des projets de taxes environnementales : le Conseil constitutionnel a censuré le législateur à plusieurs reprises lorsque celui-ci soumettait un projet de fiscalité environnementale, sur le fondement du principe d’égalité devant l’impôt. En matière de fiscalité environnementale, le Conseil constitutionnel fait une application très stricte de ce principe : il considérera que cette fiscalité est compatible avec le principe d’égalité devant l’impôt uniquement s’il y a adéquation entre les modalités de taxation et les objectifs poursuivis. Ainsi, pour une taxe à vocation strictement budgétaire, le Conseil va simplement s’attacher à vérifier que son assiette est définie de manière suffisamment objective et rationnelle au regard de l’objectif poursuivi ; pour une taxe comportementale, chaque différence de traitement de situation entre les contribuables fait l’objet d’une appréciation indépendante quant à son objectivité et sa rationalité au regard des objectifs environnementaux poursuivis.
 
@@ -854,7 +829,6 @@ Source : Loi de finances initiale pour 2014 et loi de finances initiale pour 201
 
 <!-- p. 32 -->
 <!-- entete-page: 26 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 26 - -->
 
 ## 2. Les enjeux financiers de la fiscalité environnementale représentent entre 2,2 % et 3,3 % du PIB, concentré sur le secteur de l’énergie
 
@@ -902,7 +876,6 @@ Source : Conseil des prélèvements obligatoires. *Dépenses fiscales favorables
 
 <!-- p. 33 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 27 -->
-<!-- pied-page: - 27 - -->
 
 \92. Sur longue période, la part de la fiscalité environnementale dans le PIB et dans les prélèvements obligatoires a fortement décru, avant de se redresser récemment pour retrouver les niveaux atteints au début des années 2000.
 
@@ -974,7 +947,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat).
 
 <!-- p. 34 -->
 <!-- entete-page: 28 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 28 - -->
 
 \95. Cette moyenne reflète néanmoins des situations et des modèles économiques très hétérogènes : l’Italie a une forte fiscalité environnementale (3,5 % du PIB), le Royaume-Uni se situe dans la moyenne (2,4 % du PIB) mais l’Allemagne et l’Espagne ont un poids de leur fiscalité environnementale plus réduit (respectivement 1,9 % et 1,8 % du PIB). La principale source de l’écart à la moyenne européenne tient à la faiblesse des taxes sur les transports (0,26 % du PIB en France contre 0,48 % en moyenne dans l’Union européenne). En revanche, les niveaux de taxation des carburants (1,2 % du PIB), de l’énergie hors carburant (0,6 % du PIB) et des autres activités polluantes (0,1 % du PIB) se situent dans la moyenne européenne.
 
@@ -1018,7 +990,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat).
 
 <!-- p. 35 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 29 -->
-<!-- pied-page: - 29 - -->
 
 \96. La décomposition de la fiscalité environnementale par catégorie d’assiette et par instrument montre une forte prédominance de la fiscalité assise sur l’énergie (41,9 Md€, soit 82,8 % du produit), notamment en raison des recettes de TICPE et de TICFE, qui représentent respectivement 57,3 % et 12,6 % du montant total en 2016. Les autres assiettes représentent des recettes bien plus modestes :
 
@@ -1072,7 +1043,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat).
 
 <!-- p. 36 -->
 <!-- entete-page: 30 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 30 - -->
 
 Graphique 11 : Évolution du rendement de la fiscalité environnementale par catégorie d’assiette (Eurostat) en base 100 en 2008, avec projection des taxes sur l’énergie jusqu’en 2022
 
@@ -1100,7 +1070,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat). La project
 
 <!-- p. 37 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 31 -->
-<!-- pied-page: - 31 - -->
 
 Graphique 12 : Évolution des recettes de fiscalité environnementale depuis 2006 – Montant total et principaux instruments (périmètre Eurostat, en M€)
 
@@ -1148,7 +1117,6 @@ Source : DGFiP, DGDDI, Voies et moyens des projets de loi de finances, National 
 
 <!-- p. 38 -->
 <!-- entete-page: 32 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 32 - -->
 
 #### 2.1.2. Les dépenses fiscales représentent un ensemble varié de dispositifs de 7,5 Md€, dont 3,1 Md€ peuvent être considérées comme favorables à l’environnement
 
@@ -1182,7 +1150,6 @@ Source : DGFiP, DGDDI, Voies et moyens des projets de loi de finances, National 
 
 <!-- p. 39 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 33 -->
-<!-- pied-page: - 33 - -->
 
 \103. Il importe ainsi de relever qu’il demeure des incertitudes sur le périmètre de la liste des dépenses fiscales relatives à l’environnement et qui peuvent être assimilées à des instruments de fiscalité environnementale. En effet, certaines mesures fiscales dérogatoires s’y rattachant ont pu être déclassées ou ne figurent pas dans le recensement opéré annuellement dans le volume des Voies et moyens annexé annuellement au projet de loi de finances. C’est par exemple le cas de deux mesures représentant des montants significatifs : l’exonération de TICPE pour le transport aérien évalué à 2,7 Md€ et le différentiel de taxation entre le gazole et l’essence (évalué à 6,11 Md€ en 2015).
 
@@ -1202,7 +1169,6 @@ Source : I4CE (La composante carbone en France : fonctionnement, revenus et exon
 
 <!-- p. 40 -->
 <!-- entete-page: 34 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 34 - -->
 
 Graphique 14 : Classement des dépenses fiscales environnementales par montant, par caractère favorable ou défavorable et par efficience*
 
@@ -1210,7 +1176,6 @@ Source : Direction du budget (données des projets annuels de performance 2019).
 
 <!-- p. 41 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 35 -->
-<!-- pied-page: - 35 - -->
 
 #### 2.1.3. Les taxes environnementales présentent des coûts de collecte relativement faibles, mais certains dispositifs engendrent des coûts de gestion non proportionnés aux enjeux financiers
 
@@ -1219,7 +1184,7 @@ Source : Direction du budget (données des projets annuels de performance 2019).
 \107. La DGDDI calcule un coût de collecte (appelé taux d’intervention) pour les taxes environnementales dont elle assure le recouvrement : TIC pétrole, TICGN, TICFE, TICC et TGAP (cf. tableau 3). En 2017, ce taux était de 0,07 % pour la TIC pétrole, de 0,18 % pour la TICGN, de 0,14 % pour la TICFE, de 3,95 % pour la TICC et de 0,84 % pour la TGAP (toutes composantes). À titre de comparaison, le taux d’intervention sur l’impôt de la DGDDI en 2017 était de 0,40 %51 et celui de la DGFiP pour l’ensemble des impôts collectés par cette direction était de 0,73 % en 201752.
 
 <!-- tableau id=p041-t337 pages=41 -->
-Tableau 3 : Taux d’intervention de la DGDDI en matière de fiscalité environnementale (en %)
+- **Titre** : Tableau 3 : Taux d’intervention de la DGDDI en matière de fiscalité environnementale (en %)
 
 |  | 2011 | 2012° | 2013 | 2014° | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1230,9 +1195,9 @@ Tableau 3 : Taux d’intervention de la DGDDI en matière de fiscalité environn
 | TICHLC (TICC) | - | 8,43 | 7,46 | 7,45 | 7,99 | 11,29 | 3,95 |
 | TGAP (toutes composantes) | 1,48 | 1,05 | 0,80 | 0,77 | 0,68 | 0,76 | 0,84 |
 | Toutes fiscalités DGDDI | 0,49 | 0,47 | 0,45 | 0,45 | 0,44 | 0,41 | 0,40 |
-<!-- /tableau -->
 
-Source : DGDDI (données transmises aux rapporteurs ; la liste des taxes prises en compte a été limitée par la DGDDI). *y compris remboursements TICPE. **hors remboursements TICPE. °Extrapolation des numérateurs sur la base des enquêtes temps réalisées en 2011 et 2013. °°Recalage pour l'année 2011, contrairement au calcul figurant au tableau 2 "coût de gestion de la fiscalité gérée par la Douane" du rapport 2014 de la Cour des Comptes, la TVA pétrole ne peut être isolée de la TIC pétrole dans la mesure où la liquidation est effectuée électroniquement sur le même support déclaratif.
+- **Source** : DGDDI (données transmises aux rapporteurs ; la liste des taxes prises en compte a été limitée par la DGDDI). *y compris remboursements TICPE. **hors remboursements TICPE. °Extrapolation des numérateurs sur la base des enquêtes temps réalisées en 2011 et 2013. °°Recalage pour l'année 2011, contrairement au calcul figurant au tableau 2 "coût de gestion de la fiscalité gérée par la Douane" du rapport 2014 de la Cour des Comptes, la TVA pétrole ne peut être isolée de la TIC pétrole dans la mesure où la liquidation est effectuée électroniquement sur le même support déclaratif.
+<!-- /tableau -->
 
 \108. Les remboursements de la TICPE engendrent à eux seuls une différence de 0,03 points du taux d’intervention de la TIC pétrole : hors ces remboursements, le taux n’est plus que de 0,04 % en 2017. En effet, si le coût de gestion de la TICPE est limité par le faible nombre de points de taxation (environ 250 établissements sur le territoire national, principalement les raffineries et les entrepôts fiscaux de stockage) et par la dématérialisation de la taxe, les remboursements de TICPE aux transporteurs routiers de marchandises, aux passagers et aux taxis bénéficiant d’exonérations ou de réductions de taxation.
 
@@ -1244,7 +1209,6 @@ Source : DGDDI (données transmises aux rapporteurs ; la liste des taxes prises 
 
 <!-- p. 42 -->
 <!-- entete-page: 36 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 36 - -->
 
 \109. Ces remboursements sont instruits par trois services spécialisés : le service national douanier de fiscalité routière (SNDFR) à Metz pour les transporteurs routiers métropolitains, le bureau de douane de Lille-Lesquin pour les autres transporteurs européens ou étrangers, enfin un service de la direction interrégionale d’Île-de-France pour les taxis parisiens. Pour 89 000 demandes individuelles de remboursement de la part des transporteurs routiers et des taxis, incluant le contrôle de la situation du demandeur et des justificatifs des dépenses de carburant, correspondant à une dépense fiscale de l’ordre de 546 M€, la DGDDI mobilise ainsi 132 agents à temps plein chaque année.
 
@@ -1260,7 +1224,6 @@ Source : DGDDI (données transmises aux rapporteurs ; la liste des taxes prises 
 
 <!-- p. 43 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 37 -->
-<!-- pied-page: - 37 - -->
 
 Encadré 5 : Fraude et fiscalité environnementale
 
@@ -1277,7 +1240,6 @@ Source : Conseil des prélèvements obligatoires ; DGFiP.
 
 <!-- p. 44 -->
 <!-- entete-page: 38 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 38 - -->
 
 ### 2.2. La fiscalité environnementale est concentrée sur les instruments de taxation de l’énergie
 
@@ -1305,7 +1267,6 @@ Source : Conseil des prélèvements obligatoires ; DGFiP.
 
 <!-- p. 45 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 39 -->
-<!-- pied-page: - 39 - -->
 
 \120. Les taux sont fixés annuellement par le Parlement. Entre 2000 et 2002, ils ont pu être modulables en cours d’année à la hausse ou à la baisse, en fonction des variations du cours du pétrole (« TIPP flottante » ; cf. annexe 3). L’article 265 A bis du code des douanes prévoit également une modulation régionale annuelle du tarif de la TICPE (dans la limite de 0,73 € par hectolitre pour les supercarburants et de 1,35 € pour le gazole) et l’article 265 A ter une majoration par le syndicat des transports d’Île-de-France (STIF).
 
@@ -1345,7 +1306,6 @@ Source : Conseil des prélèvements obligatoires (données DGDDI et Direction du
 
 <!-- p. 46 -->
 <!-- entete-page: 40 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 40 - -->
 
 \125. En application des articles 265 sexies, 265 septies et 265 octies du code des douanes, les entreprises qui utilisent les véhicules routiers destinés au transport de marchandises et les exploitants de transport public routier en commun de voyageurs ainsi que les exploitants de taxis peuvent bénéficier, sur demande de leur part, et sous certaines conditions, d’un remboursement partiel de la taxe sur la base de leurs consommations totales de gazole. Le nombre de litres de gazole ouvrant droit au remboursement doit être établi par véhicule et correspondre à la réalité des approvisionnements successifs durant la période concernée. Le montant des remboursements versés représente 1,3 Md€ en 2018.
 
@@ -1375,7 +1335,6 @@ Source : Conseil des prélèvements obligatoires (données DGDDI et Direction du
 
 <!-- p. 47 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 41 -->
-<!-- pied-page: - 41 - -->
 
 #### Graphique 16 : Comparaison des taux nominaux de fiscalité des carburants en Europe en 2018 (en € par hectolitre)
 
@@ -1415,7 +1374,6 @@ Source : Conseil des prélèvements obligatoires (données European Automobile M
 
 <!-- p. 48 -->
 <!-- entete-page: 42 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 42 - -->
 
 Graphique 17 : Taux implicites de taxation de l’énergie en 2016 (€/tonne équivalent pétrole)
 
@@ -1465,7 +1423,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat).
 
 <!-- p. 49 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 43 -->
-<!-- pied-page: - 43 - -->
 
 Graphique 18 : Taux implicites de taxation des carburants en 2014 (€/tonne CO2)
 
@@ -1481,10 +1438,9 @@ Source : ADEME (La fiscalité environnementale : un levier pour atteindre les ob
 
 <!-- p. 50 -->
 <!-- entete-page: 44 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 44 - -->
 
 <!-- tableau id=p050-t089 pages=50 -->
-Tableau 4 : Trajectoire de la composante carbone au sein des TIC (€/tonne de CO2)
+- **Titre** : Tableau 4 : Trajectoire de la composante carbone au sein des TIC (€/tonne de CO2)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1492,9 +1448,9 @@ Tableau 4 : Trajectoire de la composante carbone au sein des TIC (€/tonne de C
 | Loi de finances pour 201867 (hors TVA) | - | - | - | - | 44,6 | 55,0 | 65,4 | 75,8 | 86,2 | - |
 | Trajectoire après LF 2018 (TVA incluse) | 8,4 | 17,3 | 26,3 | 36,6 | 53,5 | 66,0 | 78,5 | 91,0 | 103,4 | - |
 | Augmentation annuelle (hors TVA) | - | - | - | - | \+ 14,1 | \+ 10,4 | \+ 10,4 | \+ 10,4 | \+ 10,4 | - |
-<!-- /tableau -->
 
-Source : Conseil des prélèvements obligatoires. *Les valeurs de la LF 2014 et de la loi de transition énergétique pour les années 2018 à 2020 n’ont pas été appliquées, remplacées par celles votées en LF 2018. La dernière ligne du tableau indique l’augmentation annuelle de la valeur par rapport à l’exercice précédent : en 2018, elle était de 14,1 €, correspondant à l’écart de la valeur de 2017 dans l’ancienne trajectoire (30,5 €) avec la nouvelle valeur pour l’année 2018 (44,6 €). De 2019 à 2022, la trajectoire prévoyait une augmentation annuelle de 10,4 €/tonne.
+- **Source** : Conseil des prélèvements obligatoires. *Les valeurs de la LF 2014 et de la loi de transition énergétique pour les années 2018 à 2020 n’ont pas été appliquées, remplacées par celles votées en LF 2018. La dernière ligne du tableau indique l’augmentation annuelle de la valeur par rapport à l’exercice précédent : en 2018, elle était de 14,1 €, correspondant à l’écart de la valeur de 2017 dans l’ancienne trajectoire (30,5 €) avec la nouvelle valeur pour l’année 2018 (44,6 €). De 2019 à 2022, la trajectoire prévoyait une augmentation annuelle de 10,4 €/tonne.
+<!-- /tableau -->
 
 \137. La « trajectoire 2018 » permettait d’atteindre une valeur de la tonne de CO2 de 86,2 € la tonne soit un différentiel de 13,8 € avec la valeur tutélaire du carbone fixée par la commission présidée par Alain Quinet à 100 € la tonne en 2030 (valeur de référence du carbone calculée en 2008 pour être intégrée dans l’évaluation socio-économique des choix d’investissements publics, réactualisée en 2019 sous le nom de « valeur de l’action pour le climat » à hauteur de 250 € en 2030).
 
@@ -1542,7 +1498,6 @@ Source : Conseil des prélèvements obligatoires.
 
 <!-- p. 51 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 45 -->
-<!-- pied-page: - 45 - -->
 
 \138. Une comparaison des prévisions budgétaires sur la période 2018-2022 entre la trajectoire initiale et celle de la loi de finances pour 2018 permet de chiffrer :
 
@@ -1553,7 +1508,7 @@ Source : Conseil des prélèvements obligatoires.
 Tableau 5 : Estimations du rendement budgétaire issu de la trajectoire carbone avant mesure
 
 <!-- tableau id=p051-t223 pages=51 -->
-de gel (en Md€)68
+- **Titre** : de gel (en Md€)68
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1570,9 +1525,9 @@ de gel (en Md€)68
 | Total cumulé 2018-2022 de recettes supplémentaires attendues liées à la |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  | 36,5 |  |
 | composante carbone (hors rapprochement diesel/essence) |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Évaluation préalable annexée au projet de loi de finances pour 2018. Les données complètes n’ont pu être rassemblées par les rapporteurs, en particulier s’agissant des prévisions budgétaires annualisées de la TICPE, toutes parts comprises (et non seulement part État).
+- **Source** : Évaluation préalable annexée au projet de loi de finances pour 2018. Les données complètes n’ont pu être rassemblées par les rapporteurs, en particulier s’agissant des prévisions budgétaires annualisées de la TICPE, toutes parts comprises (et non seulement part État).
+<!-- /tableau -->
 
 \138. L’annonce, fin 2018, du gel pour 2019 de la trajectoire votée en loi de finances pour 2018 emporte taxation de la tonne de CO2 à la valeur de 2018 soit 44,6 €.
 
@@ -1584,7 +1539,6 @@ Source : Évaluation préalable annexée au projet de loi de finances pour 2018.
 
 <!-- p. 52 -->
 <!-- entete-page: 46 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 46 - -->
 
 Graphique 20 : Trajectoires comparées de la tonne carbone en Suède et en France (1991-2022)
 
@@ -1630,7 +1584,6 @@ Source : Conseil des prélèvements obligatoires (données SER Stockholm et loi 
 
 <!-- p. 53 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 47 -->
-<!-- pied-page: - 47 - -->
 
 \144. La taxe s’applique au gaz naturel utilisé comme combustible. La taxe est due par le fournisseur de gaz naturel sur les livraisons qu’il effectue auprès de consommateurs finals en France ou par le consommateur final lorsque celui-ci a lui-même importé ou produit le gaz naturel qu’il utilise.
 
@@ -1672,7 +1625,6 @@ Source : Conseil des prélèvements obligatoires (données DGDDI).
 
 <!-- p. 54 -->
 <!-- entete-page: 48 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 48 - -->
 
 #### 2.2.1.4. La taxe intérieure de consommation sur le charbon
 
@@ -1702,7 +1654,6 @@ Source : Conseil des prélèvements obligatoires (données DGDDI).
 
 <!-- p. 55 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 49 -->
-<!-- pied-page: - 49 - -->
 
 Graphique 22 : Évolution du produit de la CSPE (M€ constants)
 
@@ -1746,7 +1697,6 @@ Source : Conseil des prélèvements obligatoires (données des lois de finances)
 
 <!-- p. 56 -->
 <!-- entete-page: 50 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 50 - -->
 
  sur le matériel roulant utilisé sur le réseau ferré national pour les opérations de transport de voyageurs ;
 
@@ -1800,7 +1750,6 @@ Source : Conseil des prélèvements obligatoires (données DGFiP).
 
 <!-- p. 57 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 51 -->
-<!-- pied-page: - 51 - -->
 
 \163. L’assiette et le taux applicables varient selon les catégories d’activité et de produit. Ainsi, pour la TGAP sur les déchets, l’assiette de la taxe est basée sur le poids en tonnes (ou en kg) des déchets réceptionnés dans une installation (installation de stockage ou de traitement thermique).
 
@@ -1830,7 +1779,6 @@ première fois de matériaux d'extraction de toutes origines, se présentant nat
 
 <!-- p. 58 -->
 <!-- entete-page: 52 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 52 - -->
 
 \163. S'agissant des installations de stockage, la trajectoire votée en loi de finances pour 2019 est plus importante que celle actuellement définie dans le code des douanes. Le tarif de TGAP augmenterait progressivement pour atteindre 65 € par tonne en 2025 pour toutes les installations autorisées, y compris les installations les plus performantes du point de vue environnemental (par exemple celles qui valorisent énergétiquement plus de 75 % du biogaz capté). S'agissant des installations d'incinération, le tarif de TGAP augmenterait progressivement pour atteindre 25 € par tonne en 2025 pour toutes les installations autorisées, sauf celles réalisant une valorisation énergétique élevée pour lesquelles le tarif serait de 15 € par tonne.
 
@@ -1886,7 +1834,6 @@ Source : Conseil des prélèvements obligatoires (données DGDDI). Les différen
 
 <!-- p. 59 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 53 -->
-<!-- pied-page: - 53 - -->
 
 #### 2.2.3. Les redevances des agences de l’eau
 
@@ -1922,7 +1869,6 @@ Source : Conseil des prélèvements obligatoires (données DGDDI). Les différen
 
 <!-- p. 60 -->
 <!-- entete-page: 54 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 54 - -->
 
 \171. La définition des assiettes des redevances ne répond pas non plus pleinement à une logique de pollueur-payeur. Premièrement, la répartition par secteur économique de la charge fiscale induite ne correspond pas aux pollutions émises par ces secteurs (cf. 2.3). Deuxièmement, l’assiette des redevances pour pollution de l’eau d’origine domestique repose uniquement sur les volumes d’eau facturés à l’abonné, et non sur la pollution effectivement rejetée dans les milieux (assiette de la redevance pour pollution de l’eau d’origine non domestique). Enfin, les redevances qui présentent un caractère plus marqué de fiscalité environnementale (notamment, les redevances pour prélèvements sur la ressource en eau, la redevance pour obstacles sur cours d’eau et la redevance pour pollutions diffuses) « restent insuffisamment utilisées dans cet objectif (différenciation insuffisante des taux par zones selon les enjeux, mise au plafond fixé par la loi des taux de redevances dans les zones à enjeux, etc.) »74.
 
@@ -1952,7 +1898,6 @@ Source : Conseil des prélèvements obligatoires (données des lois de finances)
 
 <!-- p. 61 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 55 -->
-<!-- pied-page: - 55 - -->
 
 ##### 2.2.3.1.1. La taxe sur les enlèvements d’ordures ménagères
 
@@ -1978,7 +1923,6 @@ Source : Conseil des prélèvements obligatoires (données DGFiP).
 
 <!-- p. 62 -->
 <!-- entete-page: 56 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 56 - -->
 
 \181. La personne morale ou physique chargée de la gestion de la résidence est alors considérée comme l'usager du service public et procède à la répartition de la redevance globale entre les foyers.
 
@@ -2007,16 +1951,16 @@ TEOM REOM
 Source : Conseil des prélèvements obligatoires (lois de finances ; Observatoire des finances locales).
 
 <!-- tableau id=p062-t409 pages=62 -->
-Tableau 6 : Évolution des recettes de TEOM et de REOM (M€ constants)
+- **Titre** : Tableau 6 : Évolution des recettes de TEOM et de REOM (M€ constants)
 
 | M€ | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TEOM | 5 199 | 5 356 | 5 654 | 5 786 | 6 108 | 6 219 | 6 295 | 6 346 | 6 284 | 6 567 | 6 683 | 6 792 |
 | dont TEOMI | - | - | - | - | - | - | - | - | 3 | 8 | 9 | 13 |
 | REOM | 542 | 557 | 571 | 494 | 538 | 633 | 651 | 665 | 701 | 728 | 738 | 729 |
-<!-- /tableau -->
 
-Source : Conseil des prélèvements obligatoires (données Observatoire locale des finances).
+- **Source** : Conseil des prélèvements obligatoires (données Observatoire locale des finances).
+<!-- /tableau -->
 
 ##### 2.2.3.1.3. L’introduction d’une incitation au sein des instruments de traitement des déchets
 
@@ -2030,7 +1974,6 @@ Source : Conseil des prélèvements obligatoires (données Observatoire locale d
 
 <!-- p. 63 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 57 -->
-<!-- pied-page: - 57 - -->
 
 \186. L’article 23 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 prévoit une diminution des frais de gestion76 de 8 % à 3 % au titre des trois premières années au cours desquelles est mise en œuvre la part incitative. Il prévoit également une dérogation au plafonnement du produit dans le cadre du démarrage de la mise en place de la part incitative ainsi qu’un élargissement du champ de la taxe aux dépenses liées à la définition et aux évaluations des programmes locaux de prévention des déchets ménagers et assimilés mentionnées à l’article L. 541-15-1 du code de l’environnement.
 
@@ -2054,7 +1997,6 @@ Source : Conseil des prélèvements obligatoires (données DGFiP).
 
 <!-- p. 64 -->
 <!-- entete-page: 58 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 58 - -->
 
 \191. La taxe sur les certificats d’immatriculation représente 2,2 Md€ en 2017, la taxe sur les primes sur les contrats d’assurance automobile 1,0 Md€ et la taxe sur les véhicules de société 798 M€, L’évolution de ces trois taxes est contrastée depuis 2006. En effet, si la taxe sur les certificats d’immatriculation est restée stable, la TVS a vu son rendement diminuer selon un taux de croissance annuel moyen de 2,6 % depuis 2006, date à laquelle il était de 1,1 Md€ (1,2 Md€ en euros constants).
 
@@ -2099,7 +2041,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat et des lois 
 
 <!-- p. 65 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 59 -->
-<!-- pied-page: - 59 - -->
 
 \195. Le malus, ou écotaxe, est une taxe additionnelle perçue sur le certificat d'immatriculation des véhicules dont les émissions en dioxyde de carbone dépassent les taux fixés par l'article 1011 bis du CGI. Modifié par l'article 51 de la loi de finances pour 2018, le malus s'applique aux véhicules neufs émettant plus de 120 g de CO2/km, pour un montant qui s'échelonne de 50 à 10 500 €.
 
@@ -2127,7 +2068,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat et des lois 
 
 <!-- p. 66 -->
 <!-- entete-page: 60 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 60 - -->
 
 \196. La taxe d’aménagement peut également être incluse pour partie dans la fiscalité environnementale dans la mesure où elle peut constituer un instrument pertinent pour limiter l’artificialisation des terres et la consommation d’espaces agricoles et pour favoriser la densification urbaine. Décomposée en trois parts (communale, départementale, régionale), elle versée à l’occasion de la construction ou l’agrandissement de bâtiments et aménagements de toute nature nécessitant une autorisation d’urbanisme. Un tarif de 3 000 € s’applique par exemple par éolienne de plus de 12 mètres de hauteur, et un tarif de 10 € par m² de surface par panneau photovoltaïque (capteurs solaires destinés à la production de l’électricité) fixé au sol (les panneaux solaires thermiques, qui produisent de la chaleur, ne sont pas taxés).
 
@@ -2157,7 +2097,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat et des lois 
 
 <!-- p. 67 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 61 -->
-<!-- pied-page: - 61 - -->
 
  résidentiel et tertiaire : 23 % des émissions ;
 
@@ -2227,7 +2166,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat et INSEE).
 
 <!-- p. 68 -->
 <!-- entete-page: 62 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 62 - -->
 
 Graphique 32 : Répartition par secteur des taxes sur l’énergie (2008 et 2016)
 
@@ -2287,7 +2225,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat).
 
 <!-- p. 69 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 63 -->
-<!-- pied-page: - 63 - -->
 
 Graphique 33 : Répartition par secteur des taxes sur les pollutions (2008 et 2016)
 
@@ -2351,7 +2288,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat).
 
 <!-- p. 70 -->
 <!-- entete-page: 64 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 64 - -->
 
 Graphique 34 : Répartition par secteur des taxes sur les transports (2008 et 2016)
 
@@ -2439,7 +2375,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat).
 
 <!-- p. 71 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 65 -->
-<!-- pied-page: - 65 - -->
 
 \208. Enfin, en matière de fiscalité sur les ressources naturelles, dont il convient de souligner les très faibles enjeux financiers, les services supportent 36 % de la charge en 2016, suivis des industries extractives (27 % de la charge), de l’industrie manufacturière (10 %) et du secteur production et distribution d’eau, assainissement, gestion des déchets et dépollution (10 % également).
 
@@ -2461,7 +2396,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat).
 
 <!-- p. 72 -->
 <!-- entete-page: 66 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 66 - -->
 
 \213. C’est également le cas pour les dispositifs qui sont conçus pour assurer un bouclage budgétaire entre les recettes et les dépenses. Il en va ainsi des comptes d’affectation spéciale du budget de l’État, comme :
 
@@ -2488,7 +2422,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat).
 
 <!-- p. 73 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 67 -->
-<!-- pied-page: - 67 - -->
 
 \218. Outre le versement au CAS-TE, les recettes totales de la TICPE se répartissent de la manière suivante88 :
 
@@ -2534,7 +2467,6 @@ Source : Conseil des prélèvements obligatoires (d’après documents budgétai
 
 <!-- p. 74 -->
 <!-- entete-page: 68 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 68 - -->
 
  la taxe gestion des milieux aquatiques et prévention des inondations (GEMAPI), affectée au financement de la gestion des milieux aquatiques et la prévention des inondations.
 
@@ -2545,7 +2477,7 @@ Source : Conseil des prélèvements obligatoires (d’après documents budgétai
 \223. En 2018, la majorité des instruments de fiscalité environnementale ne sont pas affectés (cf. tableau 7), mais versés au budget général de l’État ou dans les sections de fonctionnement des collectivités territoriales sans obligation de dépense spécifique.
 
 <!-- tableau id=p074-t338 pages=74 -->
-Tableau 7 : Affectation des principaux instruments de fiscalité environnementale
+- **Titre** : Tableau 7 : Affectation des principaux instruments de fiscalité environnementale
 
 | Instrument | Affectation en 2018 |
 | --- | --- |
@@ -2568,15 +2500,14 @@ Tableau 7 : Affectation des principaux instruments de fiscalité environnemental
 | › REOM | Communes / EPCI |
 | › TDFE | Départements |
 | › Taxe sur les certificats d’immatriculation | Régions |
-<!-- /tableau -->
 
-Source : Conseil des prélèvements obligatoires.
+- **Source** : Conseil des prélèvements obligatoires.
+<!-- /tableau -->
 
 [^91]: 91 Article 178 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. Cette garantie s'applique uniquement aux installations éoliennes qui seront implantées sur les communes à partir du 1er janvier 2019. Elle ne s'applique pas au stock qui reste affecté aux EPCI. Cet article est issu d'un amendement parlementaire.
 
 <!-- p. 75 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 69 -->
-<!-- pied-page: - 69 - -->
 
 #### 2.4.2. L’analyse de l’utilisation en fonction des objectifs de politique économique
 
@@ -2608,7 +2539,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat et INSEE).
 
 <!-- p. 76 -->
 <!-- entete-page: 70 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 70 - -->
 
 \227. Selon l’analyse menée par l’Institut I4CE à partir de données de la Banque mondiale93, 46% des recettes issues de la tarification du carbone sont utilisés pour le financement de projets dédiés à la transition bas carbone, 44% sont alloués au bénéfice du budget général, 6% financent des exemptions de taxes et 4% financent directement des transferts aux entreprises et aux ménages.
 
@@ -2630,7 +2560,6 @@ Source : Conseil des prélèvements obligatoires (données Eurostat et INSEE).
 
 <!-- p. 77 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 71 -->
-<!-- pied-page: - 71 - -->
 
 \233. Ainsi, en 2014 le principe de compensation a été appliqué pour couvrir le financement du crédit d’impôt pour la compétitivité et l’emploi (CICE) à hauteur de 3 Md€, pour la partie entreprise, et les taux réduits de taxe sur la valeur ajoutée (TVA) sur les travaux de rénovation énergétique à hauteur de 1 Md€ pour la partie ménages. Cette allocation répond à une logique dite du « double dividende » qui réduit les charges pesant sur le travail (ou le capital) en compensation de la hausse de la fiscalité écologique, sans qu’il soit nécessaire de recourir à une affectation juridique ou budgétaire.
 
@@ -2656,7 +2585,6 @@ Source : Conseil des prélèvements obligatoires.
 
 <!-- p. 78 -->
 <!-- entete-page: 72 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 72 - -->
 
 \237. En outre, si l’affectation des recettes peut être envisagée comme un moyen de favoriser le consentement à l’impôt, l’élaboration d’une fiscalité environnementale en France a pu pâtir d’un manque de lisibilité dans son utilisation budgétaire. À titre d’exemple, la TGAP, à l’origine intégrée dans le budget général, a été affectée, une année après sa création en 199899, au financement de la réforme dite des 35 heures. Par un abondement du fonds de financement de la réforme des cotisations patronales de sécurité sociale (FOREC), créé par la loi de financement de la sécurité sociale pour 2000, elle a permis de compenser les pertes de recettes liées à l’allègement de charges sociales accompagnant la réforme. La TGAP a ainsi représenté jusqu’à 4 % des recettes du FOREC entre 2000 et 2004, date de la suppression du FOREC, à laquelle la TGAP a été de nouveau versée au budget général.
 
@@ -2664,7 +2592,6 @@ Source : Conseil des prélèvements obligatoires.
 
 <!-- p. 79 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 73 -->
-<!-- pied-page: - 73 - -->
 
 ## 3. Plusieurs périmètres sont envisageables selon les instruments fiscaux retenus
 
@@ -2689,7 +2616,6 @@ Source : Conseil des prélèvements obligatoires.
 
 <!-- p. 80 -->
 <!-- entete-page: 74 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 74 - -->
 
 - une baisse de la TVA concomitante sur le recyclage et une hausse supplémentaire de la TGAP sur l’enfouissement en 2019 ;
 - cependant, en octobre 2017, la Commission européenne a abandonné le projet de mettre en place une taxe plastique sur les déchets non recyclés ;
@@ -2718,7 +2644,6 @@ Source : Conseil des prélèvements obligatoires.
 
 <!-- p. 81 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 75 -->
-<!-- pied-page: - 75 - -->
 
 \244. Concernant cet exemple également, l’absence d’évaluation, en particulier s’agissant des dispositifs les plus récents, ne permet pas d’évaluer les effets de chaque réglementation. Pour autant, il est indéniable qu’une interdiction annoncée quelques années en amont pour préparer le secteur permet une suppression à terme de la nuisance alors que le signal-prix induit par la fiscalité peut entraîner un changement de comportement, mais pas forcément l’abandon complet d’une consommation.
 
@@ -2750,7 +2675,6 @@ Source : Conseil des prélèvements obligatoires.
 
 <!-- p. 82 -->
 <!-- entete-page: 76 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 76 - -->
 
 \248. Le recours à des instruments de marché, ou de nature « hybride » entre levier réglementaire et levier fiscal, à l’instar des quotas d’émissions carbone et des CEE, permet de fixer un objectif environnemental de manière globale, dont la réalisation est subordonnée au fonctionnement du marché instauré pour l’échange de ces droits. S’agissant des quotas d’émissions carbone, en Europe, la valeur déterminée par le marché est restée en-deçà des niveaux attendus pour permettre une politique de régulation efficace, justifiant une réforme du système en 2019. S’agissant des CEE, aucune évaluation ne permet de mesurer l’efficacité du dispositif103.
 
@@ -2772,10 +2696,9 @@ Source : Conseil des prélèvements obligatoires.
 
 <!-- p. 83 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 77 -->
-<!-- pied-page: - 77 - -->
 
 <!-- tableau id=p083-t097 pages=83 -->
-Tableau 8 : Trois principaux périmètres possibles pour les travaux du CPO (données 2017)
+- **Titre** : Tableau 8 : Trois principaux périmètres possibles pour les travaux du CPO (données 2017)
 
 | Périmètre › 1° Comptabilité nationale | Avantages › Données Eurostat disponibles | Inconvénients › Critère discutable (assiette) |
 | --- | --- | --- |
@@ -2791,9 +2714,9 @@ Tableau 8 : Trois principaux périmètres possibles pour les travaux du CPO (don
 | › \+ Fiscalité élargie* | Prise en compte d’instruments à | difficilement circonscrit |
 | › 17,6 Md€ | finalité environnementale avérée (éco-contributions) |  |
 |  | Comparaisons internationales avec des instruments hors périmètre français (péages urbains) |  |
-<!-- /tableau -->
 
-Source : Conseil des prélèvements obligatoires. *Versement transport, TEOM/REOM, autres instruments hors Eurostat.
+- **Source** : Conseil des prélèvements obligatoires. *Versement transport, TEOM/REOM, autres instruments hors Eurostat.
+<!-- /tableau -->
 
 \254. À titre indicatif, les rapporteurs ont recensé plusieurs critères pouvant guider le choix de périmètre, aboutissant à des avantages et inconvénients propres à chacun des trois périmètres envisageables :
 
@@ -2811,7 +2734,6 @@ Source : Conseil des prélèvements obligatoires. *Versement transport, TEOM/REO
 
 <!-- p. 84 -->
 <!-- entete-page: 78 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 78 - -->
 
  le caractère plus ou moins consensuel du critère environnemental présidant au choix des instruments retenus dans le périmètre : ainsi, retenir le périmètre 1 peut conduire à une « frustration » liée au critère de l’assiette excluant des instruments à finalité environnementale claire (TEOM notamment) et retenir le périmètre 2 pose la difficulté de l’appréciation du caractère environnemental des dépenses fiscales, et de leur caractère favorable ou défavorable (par exemple les biocarburants) ;
 
@@ -2831,12 +2753,9 @@ Source : Conseil des prélèvements obligatoires. *Versement transport, TEOM/REO
 
 <!-- p. 85 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 79 -->
-<!-- pied-page: - 79 - -->
-
-## Annexe 1 : Principales taxes à caractère environnemental
 
 <!-- tableau id=p085-t128 pages=85 -->
-Annexe 1 : Principales taxes à caractère environnemental
+- **Titre** : Annexe 1 : Principales taxes à caractère environnemental
 
 | Dispositif | Base légale | Assiette | Taux | Rendement (M€) | Gestion et recouvrement | Nombre de redevables | Affectation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2853,7 +2772,6 @@ Annexe 1 : Principales taxes à caractère environnemental
 
 <!-- p. 86 -->
 <!-- entete-page: 80 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 80 - -->
 
 <!-- tableau id=p086-t088 pages=86 -->
 | finale d’électricité (TCFE) › Taxe départementale sur | CGCT art. | souscrite inférieure ou égale à 250 kVA › Quantités d’électricité consommée par les usagers | Tarifs de |  |  |  |  |
@@ -2882,7 +2800,6 @@ Annexe 1 : Principales taxes à caractère environnemental
 
 <!-- p. 87 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 81 -->
-<!-- pied-page: - 81 - -->
 
 <!-- tableau id=p087-t088 pages=87-88 -->
 |  |  | substances émises dans l’atmosphère |  |  |  | Service de la TGAP |  |  |
@@ -2918,18 +2835,14 @@ Annexe 1 : Principales taxes à caractère environnemental
 
 <!-- p. 88 -->
 <!-- entete-page: 82 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 82 - -->
 
 Source : DGFiP ; DGDDI.
 
 <!-- p. 89 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 83 -->
-<!-- pied-page: - 83 - -->
-
-## Annexe 2 : Dépenses fiscales à caractère environnemental
 
 <!-- tableau id=p089-t128 pages=89-91 -->
-Annexe 2 : Dépenses fiscales à caractère environnemental
+- **Titre** : Annexe 2 : Dépenses fiscales à caractère environnemental
 
 | Dépense fiscale | Bénéficiaires | Coût (M€) 2017 |
 | --- | --- | --- |
@@ -2998,13 +2911,11 @@ Annexe 2 : Dépenses fiscales à caractère environnemental
 
 <!-- p. 91 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 85 -->
-<!-- pied-page: - 85 - -->
 
 Source : Direction du budget. * Montant trop réduits pour être retracés, c’est-à-dire inférieurs à 1 M€.
 
 <!-- p. 92 -->
 <!-- entete-page: 86 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 86 - -->
 
 ## Annexe 3 : Autres instruments de fiscalité environnementale
 
@@ -3030,7 +2941,6 @@ Son entrée en vigueur, d’abord prévue pour 2011, n’a cessé d’être repo
 
 <!-- p. 93 -->
 <!-- entete-page: PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E 87 -->
-<!-- pied-page: - 87 - -->
 
 Dans son rapport public annuel de 2017, la Cour des comptes qualifiait l’abandon de l’écotaxe poids lourds d’ « échec stratégique », chiffrant le manque à gagner à environ 10 Md€ en 2026.
 
@@ -3060,7 +2970,6 @@ Les conditions d’une introduction de péages urbains en France ont été étud
 
 <!-- p. 94 -->
 <!-- entete-page: 88 PA NOR A MA DE L A FISC A LI TE ENVIR O NNEM ENTA L E EN F R A NC E -->
-<!-- pied-page: - 88 - -->
 
  la gestion des effets de bord (deux effets : accumulation du trafic autour de la zone soumise à péage, la décentralisation des emplois et l’étalement urbain accru)107.
 

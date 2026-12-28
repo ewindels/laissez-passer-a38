@@ -96,7 +96,7 @@ L’ensemble de cette première vague d’engagements doit permettre de dégager
 <!-- entete-page: PLF 2020 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 7 -->
 
 <!-- tableau id=p007-t129 pages=7 -->
-Le tableau ci-dessous rappelle les objectifs d’ici 2022.
+- **Titre** : Le tableau ci-dessous rappelle les objectifs d’ici 2022.
 
 |  |  | Recensement des effectifs 2018 › Total ETPT | Economies sur le réseau 2018-2022 › 2022 (en M€) | Taux d'effort proposé en % |
 | --- | --- | --- | --- | --- |
@@ -201,7 +201,7 @@ Les postes déployés dans les Amériques et dans l’Union européenne sont les
 <!-- /tableau -->
 
 <!-- tableau id=p011-t488 pages=11 -->
-En complément, le tableau ci-dessous indique le calendrier envisagé des suppressions d’ici 2022.
+- **Titre** : En complément, le tableau ci-dessous indique le calendrier envisagé des suppressions d’ici 2022.
 
 | Suppressions nettes d'ETP par ministère et par année | 2018 | 2019 | 2020 | 2021 | 2022 | Total général |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -241,10 +241,8 @@ En termes de gestion, les réseaux de l’État à l’étranger suivaient jusqu
 
 Entre mai et juin 2018, une étude a été conduite par le MEAE auprès de l’ensemble des ambassades pour identifier tous les agents susceptibles de relever des fonctions soutien. Les réponses des ambassades ont été synthétisées et rapprochées des données transmises par les différentes administrations centrales sur l’état de leur réseau et l’identification de leurs ETP relevant de la fonction soutien. 411 ETP ont été identifiés comme relevant de la fonction soutien et devant été transférés au MEAE. Concernant le réseau des trésoreries, le transfert réalisé en 2019 sera complété de vagues ultérieures, au rythme des fermetures des trésoreries auprès des ambassades de France (TAF), avec une cible totale à 34 ETP pour ces mouvements complémentaires. Pour l’ensemble des administrations concernées, une évaluation a été conduite au premier semestre 2019 pour étudier l’impact des transferts réalisés et ajuster, le cas échéant, le socle déjà transféré en LFI 2019.
 
-### Tableau des effectifs soutien
-
 <!-- tableau id=p014-t287 pages=14 -->
-Tableau des effectifs soutien
+- **Titre** : Tableau des effectifs soutien
 
 | Ministère | ETP › ETP soutien | T2 (estimation en M€) › Masse salariale | dont PLF 2019 › ETP soutien | dont PLF 2019 T2 › Masse salariale |
 | --- | --- | --- | --- | --- |
@@ -311,10 +309,8 @@ Les réformes et rationalisations dans les fonctions culturelles et de coopérat
 
 ## 5. Présentation des économies en ETP et en masse salariale du MEAE
 
-### 2018
-
 <!-- tableau id=p017-t447 pages=17 -->
-2018
+- **Titre** : 2018
 
 | Schéma d’emploi 2018 AP 2022 | P105 | P151 | P185 | P209 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -327,10 +323,8 @@ Les réformes et rationalisations dans les fonctions culturelles et de coopérat
 | Total en masse salariale (effet année pleine) | -1,7 M€ | -1,9 M€ | -1 M€ | -1,7 M€ | -6,3 M€ |
 <!-- /tableau -->
 
-### 2019
-
 <!-- tableau id=p017-t632 pages=17 -->
-2019
+- **Titre** : 2019
 
 | Schéma d’emploi prévu pour 2019 | P105 | P151 | P185 | P209 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -368,7 +362,7 @@ Pour le réseau international de la DG Trésor, la mise en œuvre de la réforme
 Dans le cadre de la réforme des réseaux de l’État à l’étranger, la réduction de masse salariale attendue de la part de la direction générale du Trésor s’élève à 3,6 M€ soit un taux d’effort de 5,9%. Cette économie se traduit par : la suppression d’une vingtaine de postes, la fermeture de 5 implantations au fur et à mesure du départ des agents (dont Kaboul et Port Louis fin 2018, Conakry en 2019), la requalification de certains postes, par exemple le remplacement de cadres A+ par des A ou de A par des VIA ou ADL. Les décisions prises tiennent compte de la plupart des propositions formulées par les ambassadeurs et prennent en considération le souhait du MEAE d’éviter certaines fermetures sèches d’implantations. Elles résultent d’un travail de fond afin d’adapter au mieux le réseau international de la Direction aux priorités de la stratégie économique de la France, et notamment de tenir compte de l’évolution du poids et de la contribution relative, en termes de croissance mondiale, de chaque zone et sous-zone géographique, mais également de répondre aux besoins des entreprises. Ainsi, tout en respectant l’objectif de réduction de sa masse salariale à l’étranger de 5,9%, la DG Trésor pourra être amenée à effectuer des aménagements aux projections initiales pour 2019/2022.
 
 <!-- tableau id=p018-t584 pages=18 -->
-Suppressions nettes de postes de la DG Trésor
+- **Titre** : Suppressions nettes de postes de la DG Trésor
 
 |  | 2018 | Prévisions 2019 (hors transferts soutien) |
 | --- | --- | --- |
@@ -403,7 +397,7 @@ Par ailleurs, la DSFIPE travaille avec le MEAE dans le cadre de l’élaboration
 <!-- entete-page: 20 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2020 -->
 
 <!-- tableau id=p020-t111 pages=20 -->
-Suppressions nettes de postes de la DGFIP
+- **Titre** : Suppressions nettes de postes de la DGFIP
 
 | Zone géographique | 2018 | Prévisions 2019 (hors transferts soutien) |
 | --- | --- | --- |
@@ -428,7 +422,7 @@ Le ministère des Armées, après la fermeture de la mission de défense à Skop
 Dans les grandes missions (États-Unis, Allemagne, Royaume-Uni notamment), le niveau du dialogue stratégique et de la coopération militaire ainsi que les enjeux en matière d’armement impliquent que l’attaché de défense dispose d’un adjoint armement, d’adjoints d’armée et d’assistants militaires spécialisés. Le format des autres missions est ajusté selon les priorités de la coopération militaire ou d’armement, notamment en Afrique avec un dispositif minimal articulé avec ceux de la coopération de défense structurelle, de nos forces de présence et des OPEX, dans les régions du Proche et Moyen-Orient et dans certains pays d’Asie. Plusieurs missions, par exemple en Amérique latine, ont par ailleurs une responsabilité régionale, les adjoints suivant plusieurs pays en non résidence avec des élongations très importantes. Il n’y a plus de marge de manœuvre pour des redéploiements de non résidences dans cette région. Enfin, l’effectif des représentations auprès des organisations internationales continue de subir les rationalisations opérées sur les effectifs de soutien, malgré l’accroissement manifeste des plans de charge de nos représentations à l’OTAN, l’UE et l’ONU. Au-delà de ces aspects techniques, le réseau des missions et représentations de défense doit faire face aux évolutions du contexte stratégique et aux objectifs de la France tels qu’ils ressortent de la Revue stratégique approuvée en 2017 et de la Loi de programmation militaire 2019-2025. La cartographie du réseau diplomatique de défense reflète ainsi la priorité accordée à nos coopérations avec nos partenaires européens et américains. La construction de l’Europe de la défense, le développement de l’Initiative européenne d’intervention et de multiples projets dans les domaines opérationnels et de l’armement exigent une relation de proximité et un dialogue permanent, souvent technique, avec l’ensemble de nos partenaires.
 
 <!-- tableau id=p021-t350 pages=21 -->
-Suppressions nettes de postes des Armées
+- **Titre** : Suppressions nettes de postes des Armées
 
 | Zone géographique | 2018 | Prévisions 2019 (hors transferts soutien) |
 | --- | --- | --- |
@@ -451,7 +445,7 @@ Le réseau à l’étranger du ministère de l’intérieur a connu une déflati
 <!-- entete-page: 22 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2020 -->
 
 <!-- tableau id=p022-t111 pages=22 -->
-Suppressions nettes de postes du Ministère de l’Intérieur (périmètre Police)
+- **Titre** : Suppressions nettes de postes du Ministère de l’Intérieur (périmètre Police)
 
 | Zone géographique | 2018 | Prévisions 2019 (hors transferts soutien) |
 | --- | --- | --- |

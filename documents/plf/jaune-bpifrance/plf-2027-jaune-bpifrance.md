@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 ## Annexe au projet de loi de finances pour 2027
 
@@ -29,7 +28,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: 3 -->
 
 <!-- sommaire -->
 - A. Bpifrance : une activité depuis 2012 au service des PME françaises — p. 6
@@ -65,7 +63,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 1.7 Création ..................................................................................................................................................................... 26 -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
   - 1.7.1 Présentation du métier Création — p. 26
@@ -101,7 +98,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: 3.2 Ressources abondant les fonds de garantie et épuisement des fonds de garantie ............... 48 -->
-<!-- pied-page: 5 -->
 
 <!-- sommaire -->
     - 3.2.1 Présentation des ressources abondant les fonds de garantie — p. 48
@@ -132,7 +128,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 L’article 185 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 prévoit la publication annuelle « d’un rapport sur les activités de la société anonyme Bpifrance mentionnée à l'article 6 de l'ordonnance n° 2005-722 du 29 juin 2005 relative à la Banque publique d'investissement, de toutes ses filiales directes et indirectes et de l'établissement public industriel et commercial Bpifrance, ci-après dénommés “ Bpifrance ”, pour les activités qui sont financées par dotations de l'État. Les activités de Bpifrance qui ne peuvent être rendues publiques du fait de contraintes liées au secret des affaires ainsi que les informations dont la présentation pourrait porter atteinte aux intérêts financiers de Bpifrance sont exclues du périmètre de ce rapport.
 
@@ -146,7 +141,6 @@ Banque publique au service du financement et du développement des très petites
 
 <!-- p. 7 -->
 <!-- entete-page: financement en prêts et en fonds propres. L’action de Bpifrance prend la forme d’un continuum de solutions, disponibles à chaque étape de la vie de l’entreprise, de la création à la transmission, que ce soit sous la forme de prêts, de garantie de prêts, de subventions ou d’investissement en fonds propres. Bpifrance a pour mission de cibler son intervention directe et d’entraîner les acteurs privés (banques et fonds d’investissement) vers les -->
-<!-- pied-page: 7 -->
 
 Extrait de l’article 1er de la loi n° 2012-1559 du 31 décembre 2012
 
@@ -156,7 +150,6 @@ La création de la banque publique d’investissement avait pour objet de poursu
 
 <!-- p. 8 -->
 <!-- entete-page: 2. Une nouvelle organisation mise en place en 2020 -->
-<!-- pied-page: 8 -->
 
 Afin de lever les freins au développement de son activité, le groupe Bpifrance a fait l’objet en 2020 d’une réorganisation interne (voir schéma ci-dessous). Cette restructuration s’est traduite par l'absorption de Bpifrance SA par sa filiale Bpifrance Financement. Le groupe est depuis constitué d’une entité faîtière – Bpifrance - ayant le statut d’établissement bancaire. Depuis cette fusion-absorption, les capitaux propres de l'entité de financement sont de 25 Md€ (3,9 Md€ de Bpifrance Financement, 20,3 Md€ de Bpifrance Participations et 0,9 Md€ de Bpifrance SA).
 
@@ -176,7 +169,6 @@ Comme c’était le cas lors de la création de la banque publique, l’établis
 
 <!-- p. 9 -->
 <!-- entete-page: émissions des sociétés du groupe Bpifrance en contrepartie d’une rémunération au prix du marché. Il perçoit les dividendes en tant qu’actionnaire de la banque qu’il reverse en tout ou partie (cf. infra) à l’État sous forme de recette non fiscale (RNF). -->
-<!-- pied-page: 9 -->
 
 ### 3. Un établissement de crédit règlementé
 
@@ -196,10 +188,8 @@ Au-delà des dispositions de droit commun du code de commerce et du code monéta
 
 Le groupe bénéficie pour l’ensemble de ses missions d’un soutien public important, qu’il s’agisse de l’apport de ses actionnaires au capital, de dotations budgétaires ou de moyens alloués par les programmes d’investissements d’avenir (PIA) successifs ou plus récemment, le plan de relance et le plan France 2030.
 
-##### Chronique des dotations reçues par métier de 2020 à 2025 (en M€)
-
 <!-- tableau id=p009-t652 pages=9 -->
-Chronique des dotations reçues par métier de 2020 à 2025 (en M€)
+- **Titre** : Chronique des dotations reçues par métier de 2020 à 2025 (en M€)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -215,14 +205,11 @@ Chronique des dotations reçues par métier de 2020 à 2025 (en M€)
 
 <!-- p. 10 -->
 <!-- entete-page: Source : Comptabilité de Bpifrance -->
-<!-- pied-page: 10 -->
 
 Bpifrance a été créée pour proposer une offre intégrée de financement et d’accompagnement aux entreprises, de la start-up à la grande entreprise, tout au long de leur cycle de vie. Ses outils incluent des crédits, des garanties bancaires, des aides à l’innovation et des investissements en fonds propres, directs ou via des fonds de capital-investissement. Son offre s’est ensuite étendue à un soutien à l’international avec des crédits et assurances export depuis 2017, un appui à l’entrepreneuriat via les réseaux d’aide à la création depuis 2019, ainsi qu’un accompagnement non financier sous forme de conseil, de formation et de mise en réseau.
 
-##### Nombre d’entreprises soutenues par an et par métier de 2020 à 2024
-
 <!-- tableau id=p010-t183 pages=10 -->
-Nombre d’entreprises soutenues par an et par métier de 2020 à 2024
+- **Titre** : Nombre d’entreprises soutenues par an et par métier de 2020 à 2024
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -234,9 +221,9 @@ Nombre d’entreprises soutenues par an et par métier de 2020 à 2024
 | Prêts bancaires garantis | 38 780 | 48 200 | 62 140 | 48 360 | 49 110 |
 | Conseil | 2 310 | 2 310 | 3 100 | 4 880 | 6 860 |
 | Total | 73 057 | 79 610 | 83 808 | 86 618 | 77 084 |
-<!-- /tableau -->
 
-Source : Bpifrance. * Les données pour l’année 2025 ne sont pas encore disponibles, c’est la raison pour laquelle elles n’apparaissent pas dans le tableau ci-dessus.
+- **Source** : Bpifrance. * Les données pour l’année 2025 ne sont pas encore disponibles, c’est la raison pour laquelle elles n’apparaissent pas dans le tableau ci-dessus.
+<!-- /tableau -->
 
 L’impact de l’action de Bpifrance sur l’économie a été documenté par plusieurs rapports publics récents2. Par ailleurs, opour mesurer et documenter son impact, Bpifrance a développé une démarche rigoureuse d’évaluation, fondée sur des méthodes empiriques et des standards académiques 3, les résultats des évaluations étant systématiquement publiés.
 
@@ -260,20 +247,17 @@ S’agissant des offres déployées pour compte propre, les différentes ressour
 
 <!-- p. 11 -->
 <!-- entete-page: Pour mener à bien son activité, Bpifrance s’appuie sur des dotations publiques afin de réaliser un effet de levier et de mobiliser d’autres sources de financement à l’instar des dotations des Régions et de l’Union européenne. En effet, les financements régionaux et européens ne peuvent être déployés qu’en application d’un principe d’additionnalité. -->
-<!-- pied-page: 11 -->
 
 L’ensemble de l’activité de Garantie ainsi qu’une part structurante de l’activité de Financement, d’Innovation et de Création reposent sur des fonds de garantie initialement dotés principalement par l’Etat ou par d’autres bailleurs. Par l’intermédiaire d’un effet de levier, Bpifrance assure sa production. A l’extinction des risques garantis, les sommes immobilisées pour ces risques sont réinjectées dans le fonds ou les fonds mutualisés pour venir garantir de nouvelles offres. L’utilisation de ces reliquats a permis d’abonder les fonds pour répondre aux besoins des entreprises d’année en année sans nouvelle dotation significative pour le Fonds Maître Garantie Trésor depuis 2023. La garantie s’inscrit dans un modèle par capitalisation qui implique que chaque génération de risques doit être couverte. En revanche, la production capte chaque année une part des fonds disponibles plus importante que celle qui est libérée pour nourrir les reliquats, ce qui implique que les reliquats s’épuisent dans le temps, nécessitant dès lors de nouveaux abondements en loi de finances pour la poursuite des activités.
 
 A compter de 2027, les reliquats auparavant disponibles grâce à la situation exceptionnelle des dernières années (faible sinistralité et dotations nouvelles versées lors du plan de relance) ne seront plus suffisants pour couvrir les besoins de dotations.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 # Partie 1 : Présentation des métiers et activité 2025
 
 <!-- p. 13 -->
 <!-- entete-page: 1.1 Financement -->
-<!-- pied-page: 13 -->
 
 ### 1.1.1 Présentation du métier Financement
 
@@ -303,16 +287,13 @@ o Ces prêts permettent aux entreprises d’obtenir une avance de trésorerie su
 
 <!-- p. 14 -->
 <!-- entete-page: garanties à première demande exigées pour l’exécution de marchés des donneurs d’ordres publics et privés (« mobilisation des comptes clients ») ; -->
-<!-- pied-page: 14 -->
 
 Bpifrance contribue au financement du cycle d’exploitation et finance les besoins de trésorerie des PME clientes des donneurs d’ordres publics et privés. Au titre des marchés financés, elle délivre des engagements par signature (cautions et garanties à première demande).
 
 ### 1.1.2 Activité 2025 du métier Financement
 
-##### Répartition de l’activité 2024 - 2025 par nature de concours
-
 <!-- tableau id=p014-t218 pages=14 -->
-Répartition de l’activité 2024 - 2025 par nature de concours
+- **Titre** : Répartition de l’activité 2024 - 2025 par nature de concours
 
 | ACTIVITE FINANCEMENT (en M€) | 2024 | 2025 | Évolution (en %) |
 | --- | --- | --- | --- |
@@ -344,7 +325,6 @@ Le métier du Financement par Bpifrance s’est affirmé comme un accélérateur
 
 <!-- p. 15 -->
 <!-- entete-page: les investissements d’équipement).8. L’impact est significatif : 65 % des bénéficiaires des Prêts French Fab estiment avoir pu financer des dépenses autrement difficilement finançables9, en ont augmenté l’ambition ou les ont réalisés dans de meilleures conditions. -->
-<!-- pied-page: 15 -->
 
 Enfin, l’ancrage territorial de Bpifrance, dont 95 % des décisions de crédit sont prises en région, et son rôle de cofinanceur aux côtés des banques en font un acteur clé pour l’État : il comble les lacunes du marché, soutient la transition écologique et industrielle, et maximise l’impact des deniers publics en ciblant des projets à fortes retombés économiques et sociales.
 
@@ -378,7 +358,6 @@ Au 31 décembre 2025, l’encours total des fonds de garantie s’élève à 21,
 
 <!-- p. 16 -->
 <!-- entete-page: • Le fonds développement (10%) suivant ls différentes phases de développement d’une entreprise. -->
-<!-- pied-page: 16 -->
 
 La garantie des prêts étudiants, gérée pour compte de l’État (programme 231), permet aux banques d’accorder des prêts aux étudiants sans caution parentale ni autre garantie. Les banques s’engagent à ne pas exiger de suretés. La quotité est fixée à 70 %, avec un plafond de 20 000 € par étudiant.
 
@@ -388,10 +367,8 @@ En 2025, l’activité de la Garantie augmente de +8,1 % en risque (4,83 Md€ c
 
 En 2025, la Garantie Verte a soutenu 1 800 entreprises pour plus de 0,7 Md€ de crédits accompagnés, pour un total à plus d’1 Md€ depuis son lancement en 2024. Pour le compte du ministre de l'Enseignement supérieur, de la Recherche et de l'Espace, 10 000 prêts étudiants ont été garantis (0,15 Md€). En mars 2025, Bpifrance a lancé la garantie de prêts structurels pour les exploitations agricoles en difficulté (ministère de l’Agriculture, de l'Agro-alimentaire et de la Souveraineté alimentaire.), bénéficiant à 1 600 entreprises (0,17 M€ garantis à 70 %). En revanche, l’activité des fonds régionaux de garantie (Bpifrance Régions) recule de 14 % en 2025, du fait de la fin en 2023 du programme FEDER 2014-2020.
 
-##### Chiffres clés 2024 – 2025 de l’activité Garantie
-
 <!-- tableau id=p016-t358 pages=16 -->
-Chiffres clés 2024 – 2025 de l’activité Garantie
+- **Titre** : Chiffres clés 2024 – 2025 de l’activité Garantie
 
 | ACTIVITÉ GARANTIE (enM€) | 2024 | 2025 | Évolution |
 | --- | --- | --- | --- |
@@ -408,9 +385,9 @@ Chiffres clés 2024 – 2025 de l’activité Garantie
 | › Court terme | 224 | 201 | -10,3 % |
 | NOMBRE DE CONCOURS GARANTIS | 103 861 | 108 974 | 4,9 % |
 | ENCOURS TOTAL DE RISQUE AU 31 DECEMBRE (SAINS) (1) | 19 794 | 20 403 | 3,1% |
-<!-- /tableau -->
 
-Source : Bpifrance. (1) Y compris les fonds internes.
+- **Source** : Bpifrance. (1) Y compris les fonds internes.
+<!-- /tableau -->
 
 ### 1.2.3 Les impacts sur l’accès au crédit des TPE et PME françaises.
 
@@ -422,7 +399,6 @@ Une étude conjointe HEC-Banque de France a démontré de façon robuste l’imp
 
 <!-- p. 17 -->
 <!-- entete-page: assouplissement de l’accès à la garantie11 comme expérience naturelle, elle révèle que cet assouplissement a entraîné une hausse de la production totale de crédit bancaire comprise entre +6 % et +13 %. -->
-<!-- pied-page: 17 -->
 
 ## 1.3 Innovation
 
@@ -448,10 +424,8 @@ Bpifrance apporte des financements aux projets innovants individuels ou collabor
 
 ### 1.3.2 Activité 2025 du métier innovation
 
-##### Répartition subventions / avances / prêt 2024 – 2025 de l’activité du métier Innovation
-
 <!-- tableau id=p017-t628 pages=17 -->
-Répartition subventions / avances / prêt 2024 – 2025 de l’activité du métier Innovation
+- **Titre** : Répartition subventions / avances / prêt 2024 – 2025 de l’activité du métier Innovation
 
 | ACTIVITE INNOVATION | 2024 | 2025 |
 | --- | --- | --- |
@@ -468,7 +442,6 @@ Répartition subventions / avances / prêt 2024 – 2025 de l’activité du mé
 
 <!-- p. 18 -->
 <!-- entete-page: TOTAL 5 155 3 399 -->
-<!-- pied-page: 18 -->
 
 Source : Bpifrance
 
@@ -494,7 +467,6 @@ Bpifrance a la double mission de soutenir le développement des entreprises via 
 
 <!-- p. 19 -->
 <!-- entete-page: croissance. Par ses interventions en fonds propres, Bpifrance finance la croissance des TPE/PME, l’émergence, la consolidation et la multiplication des ETI et les exportations françaises. Bpifrance prend aussi des participations minoritaires dans des grandes entreprises (notamment cotées) pour stabiliser leur actionnariat et ancrer leurs centres de décision en France. Bpifrance investit de manière sélective dans les fonds et les -->
-<!-- pied-page: 19 -->
 
 entreprises, en suivant les bonnes pratiques professionnelles et selon le potentiel de création de valeur (pour l’investisseur et l’économie nationale) des entreprises et fonds financés. Bpifrance n’est pas un investisseur classique : c’est un investisseur avisé opérant aux conditions de marché, agissant au service de l’intérêt collectif en complétant l’offre d’investissement sur les segments où les fonds privés sont insuffisants. Bpifrance consacre une part significative de ses interventions en fonds propres, sur ses ressources et celles d’investisseurs tiers qu’elle gère, aux segments de l’amorçage, du capital-risque, du capital-développement et du capital-transmission, ainsi qu’aux fonds dédiés à l’économie sociale et solidaire, moins attractifs pour les investisseurs classiques en raison de leur statut. Bpifrance développe aussi une offre de fonds mezzanine et fonds de dettes privées, en complément ou en alternative aux fonds propres, pour les entreprises dont les actionnaires ne souhaitent pas ouvrir leur capital à des tiers.
 
@@ -518,7 +490,6 @@ L’activité d’investissement de Bpifrance se structure autour de deux axes. 
 
 <!-- p. 20 -->
 <!-- entete-page: Le capital développement -->
-<!-- pied-page: 20 -->
 
 Le Capital-développement investit directement en fonds propres, quasi-fonds propres et dettes pour soutenir la croissance des PME, ETI et grandes entreprises françaises. Avec 50 bureaux régionaux et 184 investisseurs professionnels, cette direction agit comme investisseur minoritaire actif, recherchant une performance durable et responsable sur le long terme. Ce métier inclut les activités :
 
@@ -552,7 +523,6 @@ Les équipes de la Direction du Capital Développement ont investi en 2025 2,5Md
 
 <!-- p. 21 -->
 <!-- entete-page: un fort dynamisme des investissements dans l’industrie (e.g. Technima, FL Metal, Sacred, Tecofi, Lhers, BB DIstribe) et le transport (e.g. Deslog, The Reefer Group, Transarc). En alignement avec les équipes de Mid et Large Cap, les investissements dans la santé continuent (Dentalsoft, Hemodia, Didactic). Du côté des véhicules spécialisés, le fonds Definvest poursuit son déploiement avec 2 nouveaux investissements -->
-<!-- pied-page: 21 -->
 
 (Fleuret, Magellium) et 1 roll-over (Esaris) et peut désormais co-investir avec le fonds retail Bpifrance Défense. Le Fonds de Renforcement des PME a notamment investi dans Lhers et Staphyt. Le Fonds dédié à la décarbonation maritime connait une activité soutenue et termine l'année avec 4 investissements (CWS, Grain de Sail, Vela, Ecomer).
 
@@ -576,7 +546,6 @@ En 2025, le métier de Fonds de fonds a réalisé 76 souscriptions (57 nouveaux 
 
 <!-- p. 22 -->
 <!-- entete-page: fonds régionaux et interrégionaux avec 134 M€ souscrits dans 11 fonds partenaires (dont 5 nouveaux). Cette action, en partenariat avec les Régions, déployée pour des moyens plus limités (environ 30M€/an depuis 2012), permet d’investir dans les fonds privés. -->
-<!-- pied-page: 22 -->
 
 En Afrique, les souscriptions en fonds de fonds ont représenté 26M€.
 
@@ -584,10 +553,8 @@ En 2025, la Direction Fonds de fonds poursuit sa gamme de solutions d’investis
 
 ### 1.4.3 Liste des participations financières significatives détenues dans des entreprises au sein du portefeuille du groupe au 31 décembre 2025
 
-##### Participations de Bpifrance au 31 décembre 2025 par de taille au bilan de Bpifrance Participation
-
 <!-- tableau id=p022-t369 pages=22 -->
-Participations de Bpifrance au 31 décembre 2025 par de taille au bilan de Bpifrance Participation
+- **Titre** : Participations de Bpifrance au 31 décembre 2025 par de taille au bilan de Bpifrance Participation
 
 | Ligne détention | Véhicule d'investissement | Secteur GICS | Secteur GICS | 2025 › # | 2025 › Taux détention › Bpifrance | # | 2024 › # | 2024 › Taux détention |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -637,7 +604,6 @@ Participations de Bpifrance au 31 décembre 2025 par de taille au bilan de Bpifr
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 <!-- tableau id=p023-t036 pages=23 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -658,9 +624,9 @@ Participations de Bpifrance au 31 décembre 2025 par de taille au bilan de Bpifr
 |  |  |  |  |  | Automobiles & |  |  |  |  |  |  |  |  |
 | › |  |  |  |  | Components |  |  |  |  |  |  |  |  |
 | › | BUREAU VERITAS |  | LAC I SLP |  | Industrials |  | 20 |  | 4,10% |  | 18 |  | 4,10% |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 ### 1.4.4 L’impact sur le financement et la croissance des start-ups, PME et ETI françaises
 
@@ -686,7 +652,6 @@ Depuis 2017, Bpifrance Assurance Export (Bpifrance AE) gère les garanties publi
 
 <!-- p. 24 -->
 <!-- entete-page: L’offre de Bpifrance AE vise à soutenir la prospection à l’international, faciliter les cautions et préfinancements bancaires, sécuriser les exportations et investissements à l’étranger, renforcer la compétitivité des financements pour les clients étrangers et protéger contre les fluctuations de devises. -->
-<!-- pied-page: 24 -->
 
 Ces garanties export publiques (32Md€ d’engagements en 2025) se décomposent en effet en plusieurs produits visant à soutenir les entreprises à chaque étape de leur démarche de projection à l’export :
 
@@ -728,7 +693,6 @@ La direction des financements export propose aux entreprises exportatrices domic
 
 <!-- p. 25 -->
 <!-- entete-page: crédit fournisseur (1 à 50 M€) et de crédit acheteur bilatéral (5 à 50 M€) ou en syndication (jusqu’à 100 M€). Cela permet aux exportateurs de réduire les risques de contrepartie tout en offrant à leurs acheteurs des financements compétitifs et long terme. Elles incluent les garanties bancaires pour l’internationalisation et le déploiement de filiales à l’étranger (garantie de projet à l’international). -->
-<!-- pied-page: 25 -->
 
 ##### c) Le métier du développement de l’export
 
@@ -736,10 +700,8 @@ La direction développement export a pour objectif d’accroître les parts de m
 
 ### 1.5.2 Activité 2025 des métiers International
 
-##### Activité 2024 – 2025 de la Direction de l’Export
-
 <!-- tableau id=p025-t227 pages=25 -->
-Activité 2024 – 2025 de la Direction de l’Export
+- **Titre** : Activité 2024 – 2025 de la Direction de l’Export
 
 |  | 2024 › Montant(M€) | 2024 › Nb d'entreprises | 2025 › Montant(M€) | 2025 › Nb d'entreprises | Variation |
 | --- | --- | --- | --- | --- | --- |
@@ -752,9 +714,9 @@ Activité 2024 – 2025 de la Direction de l’Export
 | Garantie Projet International | 111 | 170 | 100 | 193 | -10% |
 | Parcours Business International | 22 missions | 180 (format 9 mois) | 18 missions | 231 | 28% |
 | Diag Business International | n/a | n/a | 98 diags (depuis 2025) | 91 | -% |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 ##### a) Bpifrance assurance export
 
@@ -774,7 +736,6 @@ Le conseil non financier proposé par Bpifrance repose sur une offre à trois di
 
 <!-- p. 26 -->
 <!-- entete-page: • • Conseil aux entreprises pour identifier des leviers de croissance (stratégie, performance, transitions environnementale/digitale, international, innovation), via des missions de conseil (consultants tiers et des responsables conseil Bpifrance) et des diagnostics (bureaux d’études supervisés par Bpifrance). Formation : renforce le capital entrepreneurial et favorise le développement des entreprises. -->
-<!-- pied-page: 26 -->
 
 - La mise en réseau, vectrice d’opportunités business et de partage entre pairs pour les dirigeants.
 
@@ -806,7 +767,6 @@ Pour assurer ces actions, Bpifrance soutient également 26 réseaux associatifs 
 
 <!-- p. 27 -->
 <!-- entete-page: • • • Accompagner et financer ces projets ; Agir pour tous sur l’ensemble du territoire ; Observer l’évolution de la création d’entreprise et professionnaliser les réseaux d’accompagnement pour mieux répondre aux besoins des créateurs. -->
-<!-- pied-page: 27 -->
 
 Depuis 2020, Bpifrance gère le Fonds de Cohésion Sociale (FCS) au nom et pour le compte de l’État17. Créé par la loi du 18 janvier 2005, le FCS, fonds sans personnalité morale, soutient l’insertion professionnelle et financière des personnes en situation de fragilité ou éloignées de l’emploi, et a pour objectif de doter des fonds de garantie ou garantir des prêts accordés par des établissements bancaires et des organismes financiers :
 
@@ -829,13 +789,11 @@ Le métier Création de Bpifrance est un levier majeur pour l’émergence et le
 17 Antérieurement, le FCS était géré par la Caisse des Dépôts.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 # Partie 2 : Liens financiers entre l’Etat et le groupe Bpifrance
 
 <!-- p. 29 -->
 <!-- entete-page: Les flux financiers intervenus entre l’État et Bpifrance en 2025 peuvent être classés en deux catégories : -->
-<!-- pied-page: 29 -->
 
 - Les flux financiers liés aux dotations, servant à financer certaines des activités de Bpifrance : crédits ouverts en loi de finances en autorisations d’engagement et en crédits de paiement, reliquats disponibles constatés sur certains dispositifs, produits financiers issus du placement des dotations reçues de l’État ;
 
@@ -857,10 +815,8 @@ Sont désignés par :
 
 Le programme 134 « Développement des entreprises et régulation » de la mission « Économie » porte les crédits du budget de l’État qui ont initialement doté les fonds de garantie de Bpifrance. Dans le cadre du plan France Relance, 454,5 M€ sont venus renforcer la dotation des fonds de garantie en 2021, 2022, 2024 et 2025.
 
-##### Dotations du budget de l’État aux fonds de garantie de Bpifrance (M€)
-
 <!-- tableau id=p029-t567 pages=29 -->
-Dotations du budget de l’État aux fonds de garantie de Bpifrance (M€)
+- **Titre** : Dotations du budget de l’État aux fonds de garantie de Bpifrance (M€)
 
 |  |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -870,9 +826,9 @@ Dotations du budget de l’État aux fonds de garantie de Bpifrance (M€)
 | › | AE |  | 455 | - | - | - | - |
 | P363 |  | - |  |  |  |  |  |
 | › | CP |  | 163,6 | 163,6 | - | 37,5 | 37,5 |
-<!-- /tableau -->
 
-Source : RAP du programme P363 – Compétitivité pour la garantie du label « relance »et le renforcement des fonds de garantie de Bpifrance ; RAP du programme P134 – Développement des entreprises et régulations ; Direction du budget.
+- **Source** : RAP du programme P363 – Compétitivité pour la garantie du label « relance »et le renforcement des fonds de garantie de Bpifrance ; RAP du programme P134 – Développement des entreprises et régulations ; Direction du budget.
+<!-- /tableau -->
 
 Malgré un volume de garanties octroyées en croissance, il n’a pas été nécessaire de verser depuis 2022 de dotation budgétaire aux fonds de garantie depuis le P134 en raison du mécanisme des résidus futurs probables (voir ci-dessous).
 
@@ -880,7 +836,6 @@ Le développement de l’activité de conseil a entraîné également un besoin 
 
 <!-- p. 30 -->
 <!-- entete-page: Bpifrance et les entreprises ne supportent qu’une fraction du coût des prestations de conseil dont elles bénéficient, le reste à charge. Cette activité est donc déficitaire par construction et a pu être subventionnée en conséquence pour la rapprocher de l’équilibre d’exploitation. Le modèle d’affaires de cette activité a été repensé pour moins dépendre des ressources publiques. -->
-<!-- pied-page: 30 -->
 
 - Le rôle et le financement de Bpifrance pendant la crise sanitaire
 
@@ -896,30 +851,27 @@ Les principaux financeurs externes sont l’EPIC Bpifrance via le retour de divi
 
 Le programme 134 porte aussi une brique correspondant à la rémunération de Bpifrance Assurance Export pour ses prestations réalisées au nom, pour le compte et sous le contrôle de l’État (gestion des garanties publiques et autres outils de soutien financier à l’export). Ces montants sont déterminés dans la convention pluriannuelle 2023-2028 signée entre l’Etat et Bpifrance AE.
 
-##### Dotations du budget de l’État en rémunération de Bpifrance Assurance Export (M€)
-
 <!-- tableau id=p030-t725 pages=30 -->
-Dotations du budget de l’État en rémunération de Bpifrance Assurance Export (M€)
+- **Titre** : Dotations du budget de l’État en rémunération de Bpifrance Assurance Export (M€)
 
 |  | 2025 | 2026 |
 | --- | --- | --- |
 | Dotation budgétaire prévue sur le P134 pour la rémunération de Bpifrance Assurance Export en CP | 81,2 | 81,1 |
-<!-- /tableau -->
 
-Source : Documents budgétaires pour 2025 et 2026.
+- **Source** : Documents budgétaires pour 2025 et 2026.
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: Historique de la rémunération de Bpifrance Assurance Export sur le programme 134 (M€) -->
-<!-- pied-page: 31 -->
 
 <!-- tableau id=p031-t066 pages=31 -->
 |  |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P134 | AE | 0 | 0 | 0 | 324 | 0 | 0 |
 |  | CP | 46,2 | 46,5 | 47,4 | 77,3 | 80,3 | 81,2 |
-<!-- /tableau -->
 
-Source : RAP du programme P134 – Développement des entreprises et régulations
+- **Source** : RAP du programme P134 – Développement des entreprises et régulations
+<!-- /tableau -->
 
 - Sur le programme 114, la compensation des déficits et excédents de l’activité d’assurance-export de Bpifrance
 
@@ -927,10 +879,8 @@ Le financement de l’activité d’assurance-export, hors rémunération de Bpi
 
 ##### Cas particulier de Bpifrance Assurance Export
 
-##### Crédits et recettes budgétaires en 2026 (programme P114) pour couvrir les déficits et excédents des instruments d’assurance-export
-
 <!-- tableau id=p031-t438 pages=31 -->
-Crédits et recettes budgétaires en 2026 (programme P114) pour couvrir les déficits et excédents des instruments d’assurance-export
+- **Titre** : Crédits et recettes budgétaires en 2026 (programme P114) pour couvrir les déficits et excédents des instruments d’assurance-export
 
 | Type d’instrument d’assurance-export | Crédits budgétaires en AE=CP en 2026 (en M€) sur le P114 | Recettes budgétaires en 2026 (reversement du CC915 vers le budget général) (en M€) |
 | --- | --- | --- |
@@ -945,24 +895,21 @@ Crédits et recettes budgétaires en 2026 (programme P114) pour couvrir les déf
 | Total | 60,5 | 587,4 |
 <!-- /tableau -->
 
-##### Consommation de crédits budgétaires pour couvrir les déficits d’assurance-export (M€)
-
 <!-- tableau id=p031-t666 pages=31 -->
-Consommation de crédits budgétaires pour couvrir les déficits d’assurance-export (M€)
+- **Titre** : Consommation de crédits budgétaires pour couvrir les déficits d’assurance-export (M€)
 
 |  |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P114 | AE | 46,2 | 46,4 | 47,4 | 74,54 | 80,3 | 71,3 |
 |  | CP | 46,2 | 46,4 | 47,4 | 74,54 | 80,3 | 71,3 |
-<!-- /tableau -->
 
-Source : RAP du programme P114 – Appels en garantie de l’Etat
+- **Source** : RAP du programme P114 – Appels en garantie de l’Etat
+<!-- /tableau -->
 
 [^18]: 18 Autrement dit, à l’instar du PGE (cf. supra), Bpifrance Assurance Export est opérateur des garanties publiques à l’export au nom et pour le compte de l’Etat et n’expose pas, à ce titre, le bilan de Bpifrance.
 
 <!-- p. 32 -->
 <!-- entete-page: 2.1.2 Le PIA / France 2030 -->
-<!-- pied-page: 32 -->
 
 Les aides octroyées par Bpifrance pour le soutien à l’innovation sont financées sur les crédits budgétaires de la mission « Investir pour la France de 2030 » et plus particulièrement par les deux programmes suivants19 :
 
@@ -972,10 +919,8 @@ Les aides octroyées par Bpifrance pour le soutien à l’innovation sont financ
 
 Auparavant, les aides à l’innovation distribuées par Bpifrance étaient portées par le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » pour près de 250M€ par an. Désormais, l’ensemble des financements de l’État en matière d’aide à l’innovation sont unifiés au sein d’une même mission budgétaire à visibilité pluriannuelle (« Investir pour la France de 2030 »).
 
-##### Financements pluriannuels de l’activité de soutien à l’innovation de Bpifrance sur crédits budgétaires (Md€)
-
 <!-- tableau id=p032-t379 pages=32-33 -->
-Financements pluriannuels de l’activité de soutien à l’innovation de Bpifrance sur crédits budgétaires (Md€)
+- **Titre** : Financements pluriannuels de l’activité de soutien à l’innovation de Bpifrance sur crédits budgétaires (Md€)
 
 | Programme budgétaire | Action concernant Bpifrance › 2. Maturation des | Enveloppe pluriannuelle d’engage-ments (2021-2027) | Enveloppe affectée à Bpifrance à mi-2026 | Catégories d’aides à l’innovation financées par l’action › Appels à projets |
 | --- | --- | --- | --- | --- |
@@ -992,22 +937,18 @@ Financements pluriannuels de l’activité de soutien à l’innovation de Bpifr
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 <!-- p. 32 -->
 <!-- entete-page: 2.1.2 Le PIA / France 2030 -->
-<!-- pied-page: 32 -->
 
 [^19]: 19 Le volet fonds propres de France 2030 suit un circuit budgétaire spécifique. En effet, si les aides à l’innovation sont versées directement à Bpifrance sous la forme d’un simple versement en trésorerie à partir des programmes 424 et 425, le mécanisme de dotation en fonds propres est de nature différente. Le compte d’affectation spéciale (CAS) « Participations financières de l’Etat » sert en effet d’intermédiaire entre le budget général et les fonds d’investissement en fonds propres de Bpifrance. Puisqu’en vertu de l’article 21 de la LOLF, « les opérations de nature patrimoniale liées à la gestion des participations financières de l’Etat […] sont, de droit, retracées sur un unique compte d’affectation spéciale », les programmes 424 et 425 effectuent d’abord des versements au CAS PFE, qui vient ensuite doter les fonds d’investissement gérés par Bpifrance Investissement pour le compte de l’Etat.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 Source : PLF 2023 – PAP « Investir pour la France de 2030 » ; SGPI
 
 <!-- p. 34 -->
 <!-- entete-page: Origine et modalités d’utilisation des ressources budgétaires ayant financés les offres du PIA et de France 2030 déployées par Bpifrance en 2025 -->
-<!-- pied-page: 34 -->
 
 <!-- tableau id=p034-t080 pages=34 -->
 | N° Programme | Nom du Programme | Détail par dispositif destinataire | Montant AE 2025 en k€ | Montant CP 2025 en k€ | GCT / GCP |
@@ -1019,9 +960,9 @@ Source : PLF 2023 – PAP « Investir pour la France de 2030 » ; SGPI
 |  |  | Total | 254 | 532 |  |
 | › P424 | Financement des investissements stratégiques | PIA 4 / FR 2030 Industrialisation et Déploiement PIA 4 / FR 2030 Maturation PIA 4 / FR 2030 Démonstration PIA 4 / FR 2030 Soutien au déploiement | -80 200 -90 500 0 0 | 495 931 40 500 149 843 533 112 | GCT GCT GCT GCT |
 |  |  | Total | - 171 | 1 219 |  |
-<!-- /tableau -->
 
-Source : Comptabilité EPIC. Hors action en fonds propres
+- **Source** : Comptabilité EPIC. Hors action en fonds propres
+<!-- /tableau -->
 
 Bpifrance est l’opérateur principal du plan France 2030 (PIA) en termes d’enveloppes gérées. Les montants indiqués en négatif dans le tableau ci-dessus représentent des redéploiements de crédits entre programmes ou des reversements vers des opérateurs associés, en application des Décisions Premier ministre (DPM) reçues.
 
@@ -1033,7 +974,6 @@ Du point de vue de la comptabilité budgétaire côté Etat, la chronique histor
 
 <!-- p. 35 -->
 <!-- entete-page: Consommation de crédits budgétaires Etat (M€) -->
-<!-- pied-page: 35 -->
 
 <!-- tableau id=p035-t064 pages=35 -->
 |  |  | 2021 | 2022 | 2023 | 2024 | 2025 |
@@ -1044,9 +984,9 @@ Du point de vue de la comptabilité budgétaire côté Etat, la chronique histor
 | + |  | 845 | 2 595 | 1 870 | 2 497 | 1 569 |
 | P425 – Financement des écosystèmes de l’innovation | AE CP | 2 425 | 2 220 | 1 363 | 0 | 242 |
 | + |  | 440 | 1171 | 1 523 | 993 | 520 |
-<!-- /tableau -->
 
-Source : RAP de la mission « Investir pour la France de 2030 »
+- **Source** : RAP de la mission « Investir pour la France de 2030 »
+<!-- /tableau -->
 
 ##### 2.1.2.1 État d’avancement des dispositifs portés par Bpifrance dans le cadre de l’action « Aides à l’innovation Bottom-up », du volet « Aides Guichet » de France 2030, au 31 décembre 2025
 
@@ -1055,7 +995,7 @@ Les aides à l’innovation de Bpifrance, dites « Aides Guichet » constituent 
 Ce volet « Aides Guichet » porte une gamme d’outils de financement à destination notamment des start-ups, des PME et ETI et des partenaires académiques afin de leur permettre de financer des études de faisabilité, des travaux de recherche, de développement, d’innovation, ou bien encore des prestations d’expertises externes, en vue de mettre au point des produits, procédés ou services innovants présentant des perspectives concrètes d’industrialisation et de commercialisation, et d’accompagner les entreprises innovantes dans leur croissance et développement en France et à l’international. Elles sont attribuées sous forme de subventions, d'avances remboursables ou de prêts.
 
 <!-- tableau id=p035-t500 pages=35 -->
-Ce volet « Aides Guichet » de l’action « Aides à l’innovation bottom-up », comportent les dispositifs de financement suivants (voir tableau).
+- **Titre** : Ce volet « Aides Guichet » de l’action « Aides à l’innovation bottom-up », comportent les dispositifs de financement suivants (voir tableau).
 
 |  | Dispositifs |  | Objectifs et caractéristiques principales |
 | --- | --- | --- | --- |
@@ -1067,7 +1007,6 @@ Ce volet « Aides Guichet » de l’action « Aides à l’innovation bottom-up 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 <!-- tableau id=p036-t036 pages=36 -->
 |  |  |
@@ -1097,7 +1036,6 @@ Pour chacun des dispositifs de financement des « Aides Guichet » (hors frais d
 
 <!-- p. 37 -->
 <!-- entete-page: Dotations consommées pour les Aides Guichet en 2025 -->
-<!-- pied-page: 37 -->
 
 <!-- tableau id=p037-t056 pages=37 -->
 | 2025 - DOTATIONS CONSOMMEES | PIA4/France 2030 | FII | TOTAL DOTATIONS CONSOMMEES |
@@ -1118,9 +1056,9 @@ Pour chacun des dispositifs de financement des « Aides Guichet » (hors frais d
 | ›› AIDE AU DEV. DEEPTECH AR | 28 273 705 € | 3 270 333 € | 31 544 039 € |
 | ›› ST AIDES DEEPTECH | 74 589 125 € | 7 871 588 € | 82 460 714 € |
 | TOTAL DOTATIONS D'INTERVENTION | 176 211 833 € | 10 924 285 € | 187 136 118 € |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Soit un montant total de dotations consommées en 2025 de 187,1M€ au titre des « Aides Guichet »21.
 
@@ -1128,10 +1066,8 @@ Soit un montant total de dotations consommées en 2025 de 187,1M€ au titre des
 
 Ces dotations ont permis de déployer 640M€ de financement auprès des entreprises innovantes françaises après effet de levier (coefficients multiplicateurs22).
 
-##### Activité réalisée23 par dispositif en 2025
-
 <!-- tableau id=p037-t471 pages=37 -->
-Activité réalisée23 par dispositif en 2025
+- **Titre** : Activité réalisée23 par dispositif en 2025
 
 | 2025 - ACTIVITES | Coefficients 2025 | Activité PIA4 | Activité FII | Total Activité 2025 |
 | --- | --- | --- | --- | --- |
@@ -1156,14 +1092,11 @@ Activité réalisée23 par dispositif en 2025
 
 <!-- p. 38 -->
 <!-- entete-page: TOTAL ACTIVITES - 617 577 095 € 22 445 099 € 640 022 194 € -->
-<!-- pied-page: 38 -->
 
 Source : Bpifrance
 
-##### Activité en nombres d’aides en 2025
-
 <!-- tableau id=p038-t083 pages=38 -->
-Activité en nombres d’aides en 2025
+- **Titre** : Activité en nombres d’aides en 2025
 
 | 2025 - NOMBRE D'AIDES ACCORDEES | PIA4/France 2030 | FII | TOTAL |
 | --- | --- | --- | --- |
@@ -1183,9 +1116,9 @@ Activité en nombres d’aides en 2025
 | AIDE AU DEV. DEEPTECH AR | 123 | 13 | 136 |
 | ST AIDES DEEPTECH | 596 | 57 | 653 |
 | TOTAL NBRE D'AIDES ACCORDEES | 3 609 | 131 | 3 740 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 ##### 2.1.2.2 État d’avancement des dispositifs portés par Bpifrance dans le cadre des actions structurelles, volet « Financement structurel des écosystèmes d’innovation » et du volet « Financement des investissements stratégiques » de France 2030, au 31 décembre 2025
 
@@ -1206,7 +1139,6 @@ Les procédures de sélection des projets se déroulent sous forme d’appel à 
 Certains projets sont relevés dans un cadre d’un AAP puis réorientés vers un AAP du dirigé, ce qui peut conduire à des écarts entre les répartitions de financements par AAP et celles par thématique.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 Après engagement, les aides sont versées progressivement, au fur et à mesure du bon déroulement du projet. L’avance initiale est généralement comprise entre 10% et 25% de l’aide totale, selon le type de bénéficiaire. Chaque versement d’aide est ensuite conditionné à la fourniture de livrables et le cas échéant au passage de jalons de go/no go, définis contractuellement. En moyenne la durée théorique des projets est de 2,9 ans avec 3,5 versements.
 
@@ -1216,10 +1148,8 @@ Les données relatives à l’état d’avancement des dispositifs portés par B
 
 Certains programmes sont réalisés sur demande de l’Etat et pour son compte. Des dotations dédiées viennent financer ces dispositifs.
 
-##### Historique de la consommation d’AE et de CP sur ces programmes au titre de ces activités
-
 <!-- tableau id=p039-t290 pages=39 -->
-Historique de la consommation d’AE et de CP sur ces programmes au titre de ces activités
+- **Titre** : Historique de la consommation d’AE et de CP sur ces programmes au titre de ces activités
 
 | Consommation de crédits budgétaires (M€) | Dispositif |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1234,9 +1164,9 @@ Historique de la consommation d’AE et de CP sur ces programmes au titre de ces
 | + |  | CP | 0 | 0 | 0 | 6,3 | 2,1 |
 | P103/P364 – Accompagnement des | Fonds de cohésion | AE | 35,7 | 28,8 | 23 | 6,2 | 17,5 |
 | mutations économiques et développement de l’emploi | sociale | CP | 35,7 | 28,8 | 21,85 | 14,9 | 18 |
-<!-- /tableau -->
 
-Source : RAP du programme P192 – Recherche et enseignement supérieur. RAP du programme P362 – Ecologie. RAP du programme P363 – Compétitivité. RAP du programme P134 – Développement des entreprises et régulations. RAP du programme P103 – Accompagnement des mutations économiques et développement de l’emploi. Direction du budget.
+- **Source** : RAP du programme P192 – Recherche et enseignement supérieur. RAP du programme P362 – Ecologie. RAP du programme P363 – Compétitivité. RAP du programme P134 – Développement des entreprises et régulations. RAP du programme P103 – Accompagnement des mutations économiques et développement de l’emploi. Direction du budget.
+<!-- /tableau -->
 
 ## 2.3. Flux financiers entre l’EPIC Bpifrance et Bpifrance
 
@@ -1255,7 +1185,6 @@ L'établissement public Bpifrance (EPIC Bpifrance) a pour objet :
 - Il est l’un des opérateurs majeurs du Programme d’Investissements d’Avenir et du plan France 2030.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 ### 2.3.1 Les flux financiers de Bpifrance à l’EPIC
 
@@ -1265,10 +1194,8 @@ En 2025, Bpifrance a versé un dividende de 157,2 M€ à l’EPIC Bpifrance au 
 
 La chronique des dividendes versés à l’EPIC Bpifrance depuis 2019 est représentée dans le tableau ci-dessous.
 
-##### Chronique des dividendes versés de Bpifrance vers l’EPIC
-
 <!-- tableau id=p040-t177 pages=40 -->
-Chronique des dividendes versés de Bpifrance vers l’EPIC
+- **Titre** : Chronique des dividendes versés de Bpifrance vers l’EPIC
 
 | Exercice | Montant (M€) |
 | --- | --- |
@@ -1279,16 +1206,14 @@ Chronique des dividendes versés de Bpifrance vers l’EPIC
 | 2023 | 260,9 |
 | 2024 | 194,0 |
 | 2025 | 157,2 |
-<!-- /tableau -->
 
-Source : Comptabilité EPIC 2.3.1.2 Commissions de garantie
+- **Source** : Comptabilité EPIC 2.3.1.2 Commissions de garantie
+<!-- /tableau -->
 
 L’EPIC Bpifrance a pour mission de garantir des émissions obligataires effectuées par Bpifrance. Cette garantie accordée fait l’objet d’une rémunération, dont le niveau de tarification est déterminé annuellement par le conseil d’administration de l’EPIC Bpifrance. Le montant des commissions fixé au titre d’un exercice est effectivement versé au cours du premier trimestre de l’exercice suivant. En 2025, l’EPIC Bpifrance a perçu 60 M€ de commissions de garantie au titre de l’exercice 2024. La chronique des commissions de garantie versées au titre des différents exercices est illustrée par le tableau ci-après.
 
-##### Chronique des commissions de garantie versées par Bpifrance à EPIC
-
 <!-- tableau id=p040-t477 pages=40 -->
-Chronique des commissions de garantie versées par Bpifrance à EPIC
+- **Titre** : Chronique des commissions de garantie versées par Bpifrance à EPIC
 
 | Exercice | Montant (M€) |
 | --- | --- |
@@ -1299,9 +1224,9 @@ Chronique des commissions de garantie versées par Bpifrance à EPIC
 | 2024 | 54,4 |
 | 2025 | 60,0 |
 | 2026 | 68,1 |
-<!-- /tableau -->
 
-Source : Comptabilité EPIC- approche de versement
+- **Source** : Comptabilité EPIC- approche de versement
+<!-- /tableau -->
 
 ##### 2.1.3.3 Reversements liés aux activités d’investissement de l’EPIC
 
@@ -1315,10 +1240,9 @@ L’EPIC Bpifrance peut recevoir des versements dans le cadre de ses souscriptio
 
 <!-- p. 41 -->
 <!-- entete-page: Ces versements sont reversés à l’État par l’intermédiaire par l’EPIC Bpifrance. Ainsi, Le montant des distributions des fonds d’investissements PIA/FR30 reversés à l’État à travers l’EPIC Bpifrance s’élève à 33,2M€ en 2025. -->
-<!-- pied-page: 41 -->
 
 <!-- tableau id=p041-t140 pages=41 -->
-Depuis l’origine, l’ensemble des distributions des fonds d’investissements PIA/FR30 reversés à l’Etat s’élève à 467M€. Chronique des distributions de fonds PIA/FR2030
+- **Titre** : Depuis l’origine, l’ensemble des distributions des fonds d’investissements PIA/FR30 reversés à l’Etat s’élève à 467M€. Chronique des distributions de fonds PIA/FR2030
 
 | Exercice | Montant (M€) |
 | --- | --- |
@@ -1328,9 +1252,9 @@ Depuis l’origine, l’ensemble des distributions des fonds d’investissements
 | 2023 | 53,6 |
 | 2024 | 67,6 |
 | 2025 | 33,2 |
-<!-- /tableau -->
 
-Source : Comptabilité EPIC
+- **Source** : Comptabilité EPIC
+<!-- /tableau -->
 
 ### 2.3.2 Les flux financiers de l’EPIC à l’Etat
 
@@ -1346,10 +1270,8 @@ Il est toutefois prévu désormais de remonter l’intégralité du dividende ve
 
 Depuis 2020, l’EPIC Bpifrance a versé 1,0 Md€ de dividendes à l’Etat selon la chronique retracée dans le tableau ci-dessous.
 
-##### Chronique des dividendes versés de l’EPIC Bpifrance vers l’Etat
-
 <!-- tableau id=p041-t691 pages=41 -->
-Chronique des dividendes versés de l’EPIC Bpifrance vers l’Etat
+- **Titre** : Chronique des dividendes versés de l’EPIC Bpifrance vers l’Etat
 
 | Exercice | Montant (en M€) |
 | --- | --- |
@@ -1359,7 +1281,6 @@ Chronique des dividendes versés de l’EPIC Bpifrance vers l’Etat
 24Les disponibilités du fonds de mutualisation (couche de sécurité n°1) sont utilisées lorsque celles d’un fonds de place ou d’un fonds interne insuffisantes. Les disponibilités du fonds de réserve (couche de sécurité n°2) sont utilisées lorsque celles du fonds de mutualisation sont insuffisantes.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 <!-- tableau id=p042-t041 pages=42 -->
 |  |  |
@@ -1369,9 +1290,9 @@ Chronique des dividendes versés de l’EPIC Bpifrance vers l’Etat
 | 2024 | 194,0 |
 | 2025 | 157,2 |
 | 2026 | NC |
-<!-- /tableau -->
 
-Source : EPIC – rapport annuel. Pour 2026, données définitives non disponibles à date. Au titre de 2025, l’État a décidé de faire remonter de l’EPIC Bpifrance un dividende exceptionnel en plus de la remontée du dividende que Bpifrance a fait remonter à l’EPIC (86,9 M€).
+- **Source** : EPIC – rapport annuel. Pour 2026, données définitives non disponibles à date. Au titre de 2025, l’État a décidé de faire remonter de l’EPIC Bpifrance un dividende exceptionnel en plus de la remontée du dividende que Bpifrance a fait remonter à l’EPIC (86,9 M€).
+<!-- /tableau -->
 
 ### 2.3.3 Les flux financiers de l’EPIC à Bpifrance 2.3.3.1 Dotations sur fonds propres EPIC versées à Bpifrance
 
@@ -1385,10 +1306,8 @@ Si, depuis 2023, l’intégralité du dividende versé par Bpifrance à l’EPIC
 
 Le tableau suivant présente les dispositifs financés par l’EPIC sur ses fonds propres afin de déployer les offres de Bpifrance. L’ensemble de ces conventions et activités sont en gestion pour compte propre.
 
-##### Chronique des financements de l’EPIC sur fonds propres depuis 2019
-
 <!-- tableau id=p042-t445 pages=42 -->
-Chronique des financements de l’EPIC sur fonds propres depuis 2019
+- **Titre** : Chronique des financements de l’EPIC sur fonds propres depuis 2019
 
 | Exercice | Montants (M€) | Conventions / Activités |
 | --- | --- | --- |
@@ -1399,9 +1318,9 @@ Chronique des financements de l’EPIC sur fonds propres depuis 2019
 | 2023 | 41,4 2,3 | Activité d’Accompagnement Convention France Nation Verte |
 | 2024 | 12,2 0,7 0,1 | Convention France Nation Verte Convention Académie de l’Export Autres conventions |
 | 2025 | -0,1 0,8 9,0 | Convention France Nation Verte Convention Académie de l’Export Entreprenariat Quartier 2030 |
-<!-- /tableau -->
 
-Source : Comptabilité EPIC
+- **Source** : Comptabilité EPIC
+<!-- /tableau -->
 
 ##### 2.3.3.2 Chronique du montant des dividendes recyclés vers les fonds de garantie
 
@@ -1411,7 +1330,6 @@ Depuis 2020, à la demande de l’Etat et conformément aux délibérations du C
 
 <!-- p. 43 -->
 <!-- entete-page: • Automobile" afin de compléter la dotation de 8M€ apportée par le budget de l'Etat et de porter ainsi la dotation globale de ce fonds à 23M€. En mars 2020, à hauteur de 15M€ le fonds national de garantie "Renforcement de la trésorerie -->
-<!-- pied-page: 43 -->
 
 ### 2.3.4 Le fonctionnement de la trésorerie de l’EPIC
 
@@ -1440,13 +1358,11 @@ Le suivi des investissements en matière d’innovation est complexe en raison d
 Source : Comptabilité EPIC
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 # Partie 3 : Situation des fonds de garantie au 31 décembre 2025
 
 <!-- p. 45 -->
 <!-- entete-page: La garantie est une protection en risque qui couvre une partie de la perte finale de la banque (ou d'un organisme de financement) en cas de défaillance de l'emprunteur, moyennant une commission payée directement par la banque ou par l'emprunteur. Disposer de la garantie de Bpifrance facilite la décision des banques de prêter car elles transfèrent alors une partie du risque du financement à Bpifrance. La garantie de -->
-<!-- pied-page: 45 -->
 
 Bpifrance permet également de limiter la demande de la banque de garantie personnelle de l’emprunteur. Par ce biais, Bpifrance assume une mission d’intérêt économique général pour faciliter le financement des entreprises françaises.
 
@@ -1480,7 +1396,6 @@ Ces fonds de garantie pour compte propre n’ont pas vocation à être rentables
 
 <!-- p. 46 -->
 <!-- entete-page: 3.1.1 Constitution d’un fonds de garantie -->
-<!-- pied-page: 46 -->
 
 La constitution d’un fonds de garantie repose sur la signature d’une convention entre Bpifrance et un tiers, le bailleur, ainsi que sur le versement d’une dotation par ce bailleur.
 
@@ -1532,7 +1447,6 @@ o Le résultat du fonds de l’année N – dont on verra la composition ci-apr�
 
 <!-- p. 47 -->
 <!-- entete-page: • On en retranche les remboursements et redéploiements (qui peuvent être des remboursements de dotation au dotateur et des redéploiements de dotation vers d’autres fonds de garantie géré par Bpifrance par exemple). négatif). -->
-<!-- pied-page: 47 -->
 
 Les actifs comptables des fonds de garantie correspondent au solde du fonds auquel on ajoute :
 
@@ -1554,17 +1468,15 @@ Le résultat annuel du fonds est composé des éléments suivants :
 
 - Ils peuvent néanmoins s’y ajouter en positif s’il y a une reprise de provisions par exemple.
 
-##### Résultat net des fonds de garantie pour compte propre de Bpifrance (M€)
-
 <!-- tableau id=p047-t438 pages=47 -->
-Résultat net des fonds de garantie pour compte propre de Bpifrance (M€)
+- **Titre** : Résultat net des fonds de garantie pour compte propre de Bpifrance (M€)
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Cumulé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat | - 104 | - 103 | - 54 | - 85 | - 166 | - 79 | - 51 | 34 | -247 | -167 | - 1 022 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 ##### 3.1.2.3 Ventilation des ressources des fonds de garantie permettant de couvrir les encours sains
 
@@ -1578,14 +1490,11 @@ Deux catégories de fonds de garantie dotés par l'Etat sont à distinguer, les 
 
 <!-- p. 48 -->
 <!-- entete-page: redéploiement d’éventuels résidus futurs probables (reliquats) selon une modélisation. Les fonds en gestion spécifique ont un cadre de suivi propre : la plupart sont des risques non -->
-<!-- pied-page: 48 -->
 
 - modélisables quantitativement ; d’autres sont trop récents pour avoir une taille suffisante ou un recul nécessaire ; enfin certains dispositifs doivent couvrir leurs risques par le niveau des primes (fonds autoporteurs).
 
-##### Ventilation des ressources des fonds de garantie (enM€)
-
 <!-- tableau id=p048-t145 pages=48 -->
-Ventilation des ressources des fonds de garantie (enM€)
+- **Titre** : Ventilation des ressources des fonds de garantie (enM€)
 
 | Etat – Fonds de réserve et de mutualisation | Fonds de garantie affectés aux risques à venir | Encours sains couverts |
 | --- | --- | --- |
@@ -1604,9 +1513,9 @@ Ventilation des ressources des fonds de garantie (enM€)
 | Fonds DOM | 164,8 | 3,6 |
 | AFT (Agence France Trésor) | 1 622,8 | 13 530,1 |
 | TOTAL | 4 431,5 | 21 326,6 |
-<!-- /tableau -->
 
-Source : Document d’enregistrement universel 2025
+- **Source** : Document d’enregistrement universel 2025
+<!-- /tableau -->
 
 ## 3.2 Ressources abondant les fonds de garantie et épuisement des fonds de garantie
 
@@ -1623,7 +1532,6 @@ Les fonds de garantie disposent aussi de résidus futurs probables, issus de ré
 ##### aux fonds de garantie gérés par Bpifrance pour 2025 et 2026 et ceux qui sont prévus par le PLF 2027 (M€)
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 <!-- tableau id=p049-t036 pages=49 -->
 |  | Financements de l’Etat (M€) | Financements de l’Etat (M€) | 2025 |  | 2026 |  | 2027 |
@@ -1634,9 +1542,9 @@ Les fonds de garantie disposent aussi de résidus futurs probables, issus de ré
 | ›› |  | CP | 37,5 | 0 |  | 0 |  |
 | ›› Recyclage des dividendes |  |  | 0 |  | 0 |  | 0 |
 | ›› Financement direct par la trésorerie de l’EPIC Bpifrance |  |  | 0 |  | 0 |  | 0 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 ### 3.2.2 Coefficients multiplicateurs : principes généraux, évolution et impacts
 
@@ -1654,7 +1562,6 @@ Ainsi, le coefficient multiplicateur d’un fonds est le nombre par lequel il co
 
 <!-- p. 50 -->
 <!-- entete-page: disponible sur ce fonds pour obtenir la capacité d’intervention annuelle du fonds, c’est-à-dire le montant prévisionnel de garanties mises en place. -->
-<!-- pied-page: 50 -->
 
 Le coefficient multiplicateur global des fonds de garantie est différent de l’effet de levier qui pourrait être calculé à partir des totaux du tableau de ventilation des ressources des fonds de garantie permettant de couvrir les encours sains, qui serait de 4.8. L’écart, qui est réduit par les retraitements du tableau nécessaires à une telle comparaison, correspond aux résidus futurs probables qui, combinés avec les reliquats sur fonds extinctifs, devraient permettre de financer la production de l’exercice 2026 sans nouvelle dotation de l’Etat et une partie de l’exercice 2027. Les retraitements nécessaires consistent notamment à retirer la ligne Etat – Fonds de réserve et de mutualisation qui, s’ils sont un élément indispensable de la pyramide des risques, ne couvrent pas de dossier de garantie mais seulement le risque de surconsommation des fonds. Un autre retraitement notable qui devrait être réalisé dans le cadre de cette comparaison serait la soustraction au solde des fonds de garantie de la réserve prudentielle des fonds Trésor, 691M€ en 2025. Cette réserve est définie par la BCE et permet à Bpifrance de couvrir les dossiers contentieux depuis plus de deux ans parmi les dossiers accordés aux autres établissements bancaires.
 
@@ -1680,7 +1587,6 @@ Pour les fonds de garantie de crédit comme pour les aides à l’innovation, le
 
 <!-- p. 51 -->
 <!-- entete-page: Bpifrance s’appuie sur l’analyse de dispositifs proches, sur la simulation de portefeuilles théoriques correspondant au profil de risque attendu ou sur un encadrement du niveau de risque par des dispositifs existants. -->
-<!-- pied-page: 51 -->
 
 Dans une logique d’impact et d’optimisation de la consommation des ressources confiées par ses partenaires, Bpifrance maximise les coefficients multiplicateurs appliqués aux dotations, au profit de l’économie réelle, en s’appuyant notamment sur l’hypothèse d’une solidarité intergénérationnelle des fonds de garantie. En outre, les coefficients multiplicateurs visent à assurer l’équilibre des fonds de garantie sur le long terme, selon une approche de stabilité à travers le cycle pour éviter des effets procycliques. À ce titre, ils n’intègrent pas d’anticipations du contexte économique à court terme. Ils ne prennent pas directement en compte le niveau de sinistralité observé à la date de calcul, ni d’hypothèses sur son évolution à court terme.
 
@@ -1702,7 +1608,6 @@ Source : Bpifrance ailleurs, amené à baisser sensiblement dans les années à 
 
 <!-- p. 52 -->
 <!-- entete-page: Deux facteurs conduisent à considérer que le montant des redéploiements est, toutes choses égales par -->
-<!-- pied-page: 52 -->
 
 - La hausse de la sinistralité;
 
@@ -1724,13 +1629,11 @@ NB : au sein des fonds de garantie figure notamment le Fonds Maître de garantie
 
 <!-- p. 53 -->
 <!-- entete-page: 3.3 Architecture globale du Fonds Maître de garantie Trésor -->
-<!-- pied-page: 53 -->
 
 Sur les 80 fonds de garantie nationaux, 50 sont des compartiments du Fonds maître de garantie Trésor. L’encours actuel du fonds maître Trésor peut être estimé fin 2025 à 19 040 M€, soit 93% de l’encours total du métier Garantie. Le solde comptable était au 31 décembre 2025 de 3 018 M€. Le solde du Fonds Maître Garantie Trésor disponible pour de nouvelles prises en garantie est prévu à 229 M€ à la fin de l’exercice 2026. Il est prévu que ce solde disponible soit consommé en 2027 afin de réduire le besoin en dotation des fonds de garantie de Bpifrance en PLF2027. Les définitions relatives à la « Ventilation du financement du Fonds Maitre de garantie Trésor par compartiment » ainsi qu’à la « Ventilation des produits financiers 2024 du fonds de mutualisation et du fonds de réserve par compartiment du Fonds Maitre de garantie Trésor » sont détaillées en introduction de la partie 2.
 
 <!-- p. 54 -->
 <!-- entete-page: Ventilation du financement du Fonds Maitre de garantie Trésor par compartiment -->
-<!-- pied-page: 54 -->
 
 <!-- tableau id=p054-t068 pages=54 -->
 | Programme |  | Montant total en € | Fonds destinataires | Montant détaillé en € | Fonds sources débités |  |
@@ -1760,7 +1663,7 @@ Sur les 80 fonds de garantie nationaux, 50 sont des compartiments du Fonds maît
 <!-- /tableau -->
 
 <!-- tableau id=p054-t466 pages=54 -->
-Ventilation des produits financiers 2025 du fonds de mutualisation et du fonds de réserve par compartiment du Fonds
+- **Titre** : Ventilation des produits financiers 2025 du fonds de mutualisation et du fonds de réserve par compartiment du Fonds
 
 | Maitre de garantie Trésor | Programme |  | Montant total en € | Maitre de garantie Trésor › Fonds destinataires | Maitre de garantie Trésor › Montant détaillé en € | Fonds sources débités › Produits financiers |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1773,9 +1676,9 @@ Ventilation des produits financiers 2025 du fonds de mutualisation et du fonds d
 |  |  |  |  |  |  | et du Fonds de |  |
 |  |  |  |  |  |  | Mutualisation |  |
 |  |  |  |  | Total | 19 083 116 |  |  |
-<!-- /tableau -->
 
-Source : Avenant 19 à la Convention relative au Fonds Maitre de garantie « Trésor » signé le 26 décembre 2025
+- **Source** : Avenant 19 à la Convention relative au Fonds Maitre de garantie « Trésor » signé le 26 décembre 2025
+<!-- /tableau -->
 
 ## 3.4 Fonds de garantie d’intervention (FGI)
 
@@ -1785,7 +1688,6 @@ Lorsque l’État s’appuie sur Bpifrance pour mettre en œuvre une politique p
 
 <!-- p. 55 -->
 <!-- entete-page: l’innovation au bénéfice des entreprises, Bpifrance créée un « fonds de garantie d’intervention » (« FGI »). -->
-<!-- pied-page: 55 -->
 
 Un FGI correspond à un fonds sans personnalité juridique permettant de sanctuariser les crédits dédiés au dispositif et d’isoler analytiquement toute opération venant impacter au débit ou au crédit le fonds. Les modalités de fonctionnement financier et comptable du FGI répondent à des règles strictes notamment en ce qui concerne les modalités de versement effectif des crédits de paiement, les schémas comptables et natures d’opérations imputables, les conditions de transfert de crédits, la mise en extinction des dispositifs sous-jacents, les reversements à l’État des crédits libres d’emploi ou encore les coûts de gestion associés. Les FGI sont gérés soit pour « compte de tiers » soit pour « compte propre ». Ils sont présentés en annexe des états financiers de Bpifrance pour les premiers et portés au bilan de Bpifrance pour les seconds.
 
@@ -1793,10 +1695,8 @@ Un FGI correspond à un fonds sans personnalité juridique permettant de sanctua
 
 Les éléments relatifs aux fonds de garantie d’intervention actifs et bénéficiant de dotations de l’État sont publiés en annexe dans le rapport annuel de Bpifrance et font l’objet d’une revue complète par les commissaires aux comptes.
 
-#### Situations comptables des fonds de garantie d’intervention (enM€)
-
 <!-- tableau id=p055-t306 pages=55 -->
-Situations comptables des fonds de garantie d’intervention (enM€)
+- **Titre** : Situations comptables des fonds de garantie d’intervention (enM€)
 
 | Fond | Solde au 31/12/2024 | Dotations 2025 (solde net des remboursements et redéploiements) | Résultats 2025 | Solde au 31/12/2025 | Avances Récupérables Sains | Encours Prêts Innovation Sains |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1807,14 +1707,12 @@ Situations comptables des fonds de garantie d’intervention (enM€)
 | FII (*) | 90,8 | 30,0 | -43,6 | 77,2 | 99,7 | 115,5 |
 | Etat autres (*) | 10,9 | 0,0 | -3,2 | 7,7 | 0,1 | 0,1 |
 | TOTAL | 1 391,3 | 178,8 | -324,3 | 1 245,8 | 442,8 | 1 613,2 |
+
+- **Source** : Comptabilité Bpifrance
 <!-- /tableau -->
 
-Source : Comptabilité Bpifrance
-
-#### Résultat des fonds de garantie d’intervention au 31/12/2025 (M€)
-
 <!-- tableau id=p055-t518 pages=55 -->
-Résultat des fonds de garantie d’intervention au 31/12/2025 (M€)
+- **Titre** : Résultat des fonds de garantie d’intervention au 31/12/2025 (M€)
 
 | Fonds | Subventions | Provisions, pertes et constats d'échecs | Expertises et charges diverses | Produits et charges financières | Produits et charges divers | Résultat au 31/12/2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1825,13 +1723,12 @@ Résultat des fonds de garantie d’intervention au 31/12/2025 (M€)
 | FII (*) | -8,5 | -35,1 | -0,4 | 0,0 | 0,4 | -43,6 |
 | Etat autres (*) | -3,3 | 0,0 | 0,0 | 0,0 | 0,1 | -3,2 |
 | TOTAL | -101,0 | -213,7 | -15,5 | 0,7 | 5,2 | -324,3 |
-<!-- /tableau -->
 
-Source : Comptabilité Bpifrance Les ressources nettes des fonds de garantie à l’innovation peuvent être appréhendées au moyen de deux réalités comptables : le bilan et le compte de résultat. Voici comment sont constitués ces deux agrégats/annexes pour les fonds de garantie innovation en gestion pour compte propre. Pour connaître le solde comptable d’un fonds par exemple au 31 décembre de l’année N. Au solde
+- **Source** : Comptabilité Bpifrance Les ressources nettes des fonds de garantie à l’innovation peuvent être appréhendées au moyen de deux réalités comptables : le bilan et le compte de résultat. Voici comment sont constitués ces deux agrégats/annexes pour les fonds de garantie innovation en gestion pour compte propre. Pour connaître le solde comptable d’un fonds par exemple au 31 décembre de l’année N. Au solde
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: comptable en N-1 : -->
-<!-- pied-page: 56 -->
 
 - Il est ajouté :
 
@@ -1901,19 +1798,16 @@ o ETAT PIA4 (AGI COEF+SUB ; FNI - FISO)
 
 <!-- p. 57 -->
 <!-- entete-page: o o FII (AI COEF+SUB; DEEP Tech FII + Bourse French Tech) ETAT AUTRES (OUTRE-MER ; FISO 2 ; Transition Agroécologique) -->
-<!-- pied-page: 57 -->
 
 - Fonds Partenaires et Régionaux o FRI2 (conventions régionales)
 
 o Aides sur financement partenaires (autres conventions régionales et historiques)
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 # Partie 4 : Rémunération perçue par Bpifrance en 2025
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 Bpifrance étant une société commerciale, les actes qu’elle accomplit doivent avoir une contrepartie en lui procurant un avantage économique ou financier sans quoi l’entité se trouve dans une situation d’acte anormal de gestion27. Bpifrance est un établissement de crédit supervisé par la BCE, doté en particulier d’un Comité d’audit28 compétent pour évaluer l’adéquation des revenus avec les coûts supportés par le groupe :
 
@@ -1931,10 +1825,8 @@ La rémunération perçue par Bpifrance pour la gestion des dispositifs couvre t
 
 Le tableau ci-dessous reprend, sur le périmètre des dispositifs confiés par l’État en 2025, la rémunération de Bpifrance au regard de l’ensemble des revenus et des coûts supportés.
 
-##### Rémunération de Bpifrance au regard de l’ensemble des revenus et des coûts supportés
-
 <!-- tableau id=p059-t386 pages=59 -->
-Rémunération de Bpifrance au regard de l’ensemble des revenus et des coûts supportés
+- **Titre** : Rémunération de Bpifrance au regard de l’ensemble des revenus et des coûts supportés
 
 | 2025 (M€) | Revenus Totaux Bpifrance | Dont Rémunération par l'Etat | Mission budgétaire | Charges d'exp. (HC du risque) | dont frais de personnel | dont coût Tech29 | dont frais de locaux | Dont charges externes | Coût du risque | REX |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1946,9 +1838,9 @@ Rémunération de Bpifrance au regard de l’ensemble des revenus et des coûts 
 | Invest - gestion ressources publiques30 | 72,6 | 68 | Investir pour la France de 2030 | -49.6 | -28 | -6 | -4 | -11 | 0 | 23 |
 | Création | -31 | 3 | Economie Travail et emploi | -18 | -8 | -4 | -1 | -6 | 0 | -49 |
 | TOTAL | 427 | 311 |  | -478 | -238 | -104 | -27 | -109 | -68 | -121 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Les rémunérations perçues par Bpifrance ont des natures différentes selon les métiers :
 
@@ -1956,7 +1848,6 @@ Les rémunérations perçues par Bpifrance ont des natures différentes selon le
 
 <!-- p. 60 -->
 <!-- entete-page: • Innovation (Financement) : -->
-<!-- pied-page: 60 -->
 
 o La rémunération versée à Bpifrance par l’État (Aides à l’innovation) est constituée par des frais de gestion. Les frais de gestion sont facturés par dispositif suivant des modalités prévues dans les conventions signées entre l’État et Bpifrance. Les frais de gestion sont prélevés sur les crédits versés par l’État au titre des dispositifs ;
 
@@ -1987,13 +1878,11 @@ o L’activité de Conseil génère en outre des revenus via la refacturation d�
 - Création : Bpifrance n’est que marginalement rémunéré par l’État pour son activité de Création et supporte ainsi sur son compte de résultat la quasi-intégralité des coûts de cette activité.
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 # Partie 5 : Etats financiers synthétiques au 31 décembre 2025 des fonds d’investissement financés par dotation publique
 
 <!-- p. 62 -->
 <!-- entete-page: 5.1. Etats financiers synthétiques au 31 décembre 2025 des fonds d’investissement financés -->
-<!-- pied-page: 62 -->
 
 ## par dotation publique
 
@@ -2005,7 +1894,6 @@ Source : Bpifrance
 
 <!-- p. 63 -->
 <!-- entete-page: Définitions des indicateurs présentés : -->
-<!-- pied-page: 63 -->
 
 Millésimes : Année de création des fonds. Taille : La taille d’un fonds correspond au montant total souscrit par les souscripteurs (ou à l’engagement total). Appels : Les appels correspondent aux montants libérés de l’engagement pris par le(s) souscripteur(s) durant l’année passée. Ces montants appelés permettent au fonds de réaliser ses opérations d’investissement et/ou de réinvestissements et de financer ses frais (commissions de gestion, frais courants et honoraires en lien avec les opérations).
 
@@ -2014,14 +1902,12 @@ Amortissements : Les amortissements correspondent aux distributions remontées a
 Au terme de l’année 2025, les fonds gérés sur ressources publiques (partiellement ou totalement) s’élèvent à 15,5Md€. Sur l’année écoulée, un montant total de 1 280M€ a été décaissé sur l’ensemble des fonds et 1 380M€ ont été distribués aux souscripteurs. Ramenés au périmètre des fonds issus des différents programmes PIA, ces flux s’élèvent à fin 2025 à 673,1M€ pour les décaissements et à 190,4M€ pour les distributions. Depuis la création de tous ces fonds, près de 10Md€ ont été décaissés et plus de 3Md€ ont été remontés par le biais des distributions. Les montants appelés sont amortis à 29%. L’engagement résiduel, au titre des souscriptions non libérées, s’élève à 5,5Md€. Au titre des différents programmes PIA, un montant total de près de 5,3Md€ a été déployé et près de 1,4Md€ ont été encaissés au titre des distributions opérées par les fonds, soit 25% des montants déployés.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 ### 5.1.2 Performance souscripteur des fonds gérés au titre des PIA et pour le compte d’autres tiers publics à fin 2025 (en M€)
 
 Source : Bpifrance – métier Investissement
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 Définitions des indicateurs présentés : TVPI (Total Value To Paid-In) Net : (Distributions versées + valeur de l’actif net des fonds) / Capitaux appelés. Cet indicateur concentre donc la performance réalisée et latente du fonds. Si le TVPI Net > 1 alors la somme de la valeur de l’actif net du fonds et des distributions réalisées est supérieure aux appels cumulés ; le souscripteur du fonds est donc en position de gain en capital. DPI (Distribution to Paid-In) Net est le taux de retour effectif, c'est-à-dire la somme réellement versée aux investisseurs rapportés aux capitaux appelés. RVPI (Residual Value to Paid-In) Net : (Actif Net du fonds / Appels cumulés) est le taux de retour espéré, c'est-à-dire la valeur estimative du fonds rapporté aux capitaux appelés. A fin 2025, les capitaux déployés font ressortir un TVPI Net de 1,07x le montant investi, soit un gain latent, à ce stade, de c.+7% sur le montant total déployé.
 
@@ -2030,25 +1916,22 @@ Définitions des indicateurs présentés : TVPI (Total Value To Paid-In) Net : (
 Bpifrance Participations agit en qualité d’investisseur avisé. La rentabilité qu’elle dégage sur ses investissements en fonds propres lui permet d’autofinancer une grande partie des investissements en fonds propres du groupe.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 # Partie 6 : Annexes
 
 <!-- p. 67 -->
 <!-- entete-page: 6.1 Annexe 1 – Glossaire -->
-<!-- pied-page: 67 -->
 
 AAP : Appel à Projet Acteur de place : employé ici pour évoquer le fait que Bpifrance s’inscrit comme un acteur majeur du marché bancaire français. AMI : Appel à Manifestation d’Intérêt Amorçage : l’amorçage est un terme relatif aux prémices d’une entreprise. On y a recours pour évoquer, d’une part, la période de commencement d’un projet entrepreneurial et de l’autre, les fonds consacrés au financement de cette phase. BEI : Banque Européenne d’Investissement Bottom up : soutien à l’innovation structurelle non ciblée pour financer de façon pérenne les entreprises. S’oppose à l’innovation dirigée. Coefficient multiplicateur : le coefficient multiplicateur, rapport entre les engagements en risque de Bpifrance et le montant de la dotation, est validé par les Comités Financement-Garantie auxquels participe l’État. Il est calculé par Bpifrance en fonction du risque que représentent les bénéficiaires ciblés et les types de prêts garantis. Cet effet de levier permet de maximiser l’impact des crédits publics dédiés à la Garantie Bpifrance. Concours garantis : financement garanti. Contrat de garantie : Le partenaire agréé bénéficie d’une capacité d’engager la Garantie sur un ensemble de dossiers suivant une enveloppe annuelle, des critères d’éligibilité et des conditions générales propres définis dans un Contrat de Garantie PME. Cela ne concerne que les finalités « création » (dont ex nihilo), « transmission », « développement » et « Renforcement de Trésorerie ». Le partenaire bénéficie de la Garantie dans la limite d’un encours de Crédit de 200 000 euros, par entreprise ou groupe d’entreprises indépendamment de l’encours des crédits garantis par Bpifrance en dehors du Contrat de Garantie. Crédit acheteur bilatéral : Le crédit acheteur est une technique de financement des exportations par laquelle un banquier, résident dans le pays de l'exportateur, consent à l'acheteur étranger un ou des crédits, grâce auxquels celui-ci, règle son fournisseur (l'exportateur français). Financement immatériel : prêts, sans garantie prise sur l’entreprise ou le patrimoine du chef d’entreprise permettant de financer des investissements immatériels ou à faible valeur de gage et/ou l’augmentation du besoin en fonds de roulement d’entreprises financièrement. Fonds mezzanine : en finance, la dette mezzanine est un terme financier qui désigne la dette la plus risquée, dont le remboursement est subordonné à celui de la dette senior. Elle est donc davantage rémunérée. Garantie notifiée : Demande de garantie transmise par un partenaire agréé et étudiée par le réseau de Bpifrance (via la Demande de Garantie en Ligne majoritairement) débouchant sur un accord de garantie sur un dossier donné avec des clauses particulières et des conditions générales à respecter (garantie notifiée au cas par cas). Licornes : start-up évaluée à plus d'un milliard de dollars. PIA : Programme d’investissements d’avenir.
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 Prêts bonifiés : un prêt bonifié est un prêt dont le taux d’intérêt est subventionné par l'État, par une collectivité locale ou un autre organisme. Quotité : part du financement garantie. Rachat de crédit fournisseur : il s’agît d’un rachat du crédit accordé par l’exportateur à son client, qu’il soit un État, un organisme public ou parapublic, une banque ou une entreprise étrangère.
 
 ## 6.2 Annexe 2 – État d’avancement des dispositifs portés par Bpifrance, volet National, au 31 décembre 2025
 
 <!-- tableau id=p068-t219 pages=68-69 -->
-France 2030 (unités et K€)
+- **Titre** : France 2030 (unités et K€)
 
 | Actions | Libellés Objetifs-Leviers FRANCE 2030 › Levier 1 – Matières premières / | Dispositifs › Sécuriser la chaîne | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2102,7 +1985,6 @@ France 2030 (unités et K€)
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 Source : Bpifrance
 
@@ -2115,7 +1997,6 @@ Objectif 1 - Production d’énergie décarbonée Sujets rattachés :
 ##### Aides pour la production d’énergie décarbonée (en unité et K€)
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 <!-- tableau id=p070-t036 pages=70 -->
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Projets 2025 | Partenaires 2025 | décidées 2025 | décidées cumulées | versées cumulées | Aides versées 2025 |
@@ -2124,9 +2005,9 @@ Objectif 1 - Production d’énergie décarbonée Sujets rattachés :
 | Développement de réacteurs nucléaires innovants | Réacteurs nucléaires innovants |  |  |  | 157 853 | 80 599 | 31 935 |
 | SN Déchets Nucléaires | Solutions innovantes pour la gestion des matières et déchets radioactifs et la recherche d'alternatives au stockage géologique profond |  |  |  | 71 222 | 33 060 | 9 534 |
 | Total |  |  |  |  | 566 575 | 192 460 | 41 469 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Objectif 2 : Hydrogène vert
 
@@ -2140,19 +2021,17 @@ Bpifrance a uniquement la charge de la contractualisation et du suivi de certain
 
 Décisions en 2025 : 510 226K€
 
-##### Aides pour l’hydrogène vert (en unité et K€)
-
 <!-- tableau id=p070-t390 pages=70 -->
-Aides pour l’hydrogène vert (en unité et K€)
+- **Titre** : Aides pour l’hydrogène vert (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Faire de la France le leader de l'hydrogène décarboné et développer des technologies d’ENR à la pointe | Projets innovants d'envergure européenne ou nationale sur la conception la production et l'usage de systèmes à hydrogène | 4 | 4 | 510 226 | 1 490 434 | 430 641 | 124 787 |
 | SA Systèmes énergétiques et Énergies renouvelables | Projets fléchés du Structurel |  |  |  | 10 362 | 2 590 |  |
 | Total |  | 4 | 4 | 510 226 | 1 500 796 | 433 231 | 124 787 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Objectif 4 : Produire près de 2 millions de véhicules électriques et hybrides
 
@@ -2164,10 +2043,8 @@ Sujets rattachés :
 
 - Véhicules connectés zéro émission. Bpifrance est impliqué sur les différents sujets. Les projets portent sur de la R&D jusqu’à des sujets d’investissement dans des capacités de production (AAP diversification des sous-traitants automobile). L'ADEME a directement la charge de certains AAP. Décisions en 2025 : 108 551K€
 
-##### Aides pour la production de 2M de véhicules électriques et hybrides (en unité et K€)
-
 <!-- tableau id=p070-t686 pages=70-71 -->
-Aides pour la production de 2M de véhicules électriques et hybrides (en unité et K€)
+- **Titre** : Aides pour la production de 2M de véhicules électriques et hybrides (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2188,7 +2065,6 @@ Aides pour la production de 2M de véhicules électriques et hybrides (en unité
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 Source : Bpifrance
 
@@ -2206,18 +2082,16 @@ Objectif 5 – Avion bas carbone. Sujets rattachés :
 
 - Carburant durable pour l’aviation. Bpifrance a la charge de l’AAP Produire en France des Aéronefs Bas Carbone, lancé en décembre 2022. L’ADEME et la DGAC sont en charge des autres sujets. Décisions en 2025 : 3 321K€
 
-##### Aides pour la production d’énergie décarbonée (en unité et K€)
-
 <!-- tableau id=p071-t647 pages=71 -->
-Aides pour la production d’énergie décarbonée (en unité et K€)
+- **Titre** : Aides pour la production d’énergie décarbonée (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concevoir un avion bas carbone pour 2035 | Produire en France des aéronefs bas carbone | 1 | 3 | 3 321 | 71 979 | 33 785 | 15 170 |
 | Total |  | 1 | 3 | 3 321 | 71 979 | 33 785 | 15 170 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Objectif 6 : Alimentation Saine et durable.
 
@@ -2225,16 +2099,13 @@ Sujets rattachés :
 
 <!-- p. 72 -->
 <!-- entete-page: • • • • SA Alimentation durable et favorable à la santé – ADFS ; SA Systèmes agricoles durables et équipements pour la transition écologique – SADEA ; Fermes du futur, entrepreneurs du vivant ; Bois de construction. -->
-<!-- pied-page: 72 -->
 
 Bpifrance est en charge des AAP concernant les SA ADFS et SADEA, ainsi que de coordonner l’organisation du jury de sélection des agroéquipements éligibles à l’aide à l’achat mise en place par FranceAgriMer à destination des agriculteurs.
 
 ##### Décisions en 2025 : 21 448K€
 
-##### Aides pour l’alimentation saine et durable (en unité et K€)
-
 <!-- tableau id=p072-t178 pages=72 -->
-Aides pour l’alimentation saine et durable (en unité et K€)
+- **Titre** : Aides pour l’alimentation saine et durable (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2248,9 +2119,9 @@ Aides pour l’alimentation saine et durable (en unité et K€)
 | SA Systèmes agricoles durables et équipements agricoles contribuant à la transition écologique | Innover pour réussir la transition agroécologique (SADEA) |  |  |  | 68 128 | 26 310 | 7 078 |
 | SA Systèmes agricoles durables et équipements agricoles contribuant à la transition écologique | Projets fléchés du Structurel | 2 | 3 | 4 246 | 11 776 | 3 865 | 1 797 |
 | Total |  | 9 | 11 | 21 448 | 492 042 | 165 341 | 51 282 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Objectif 7 – Produire 20 biomédicaments dans les cancers, les maladies chroniques dont celles liées à l’âge et créer les dispositifs médicaux innovants de demain Sujets rattachés :
 
@@ -2268,10 +2139,8 @@ Objectif 7 – Produire 20 biomédicaments dans les cancers, les maladies chroni
 
 - AMI Capacity Building (Relance). Décisions en 2025 : 694 563K€
 
-##### Aides pour la production de 20 biomédicaments (en unité et K€)
-
 <!-- tableau id=p072-t690 pages=72-73 -->
-Aides pour la production de 20 biomédicaments (en unité et K€)
+- **Titre** : Aides pour la production de 20 biomédicaments (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2305,7 +2174,6 @@ Aides pour la production de 20 biomédicaments (en unité et K€)
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 Source : Bpifrance
 
@@ -2319,7 +2187,6 @@ Appel à projets Grands Défis « Soutenir l'Innovation dans la Stérilisation e
 
 <!-- p. 74 -->
 <!-- entete-page: Objectif 8 – Placer la France à nouveau en tête de la production des contenus culturels et créatifs -->
-<!-- pied-page: 74 -->
 
 Sujet rattaché :
 
@@ -2327,18 +2194,16 @@ Sujet rattaché :
 
 ##### Décisions Bpifrance en 2025 : 27 604K€
 
-##### Aides pour placer la France à nouveau en tête de la production de contenus culturels et créatifs (en unité et K€)
-
 <!-- tableau id=p074-t145 pages=74 -->
-Aides pour placer la France à nouveau en tête de la production de contenus culturels et créatifs (en unité et K€)
+- **Titre** : Aides pour placer la France à nouveau en tête de la production de contenus culturels et créatifs (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | SA Industries Culturelles et Créatives | Culture immersive et métavers | 27 | 43 | 27 604 | 27 604 | 6 364 | 6 364 |
 | Total |  | 27 | 43 | 27 604 | 27 604 | 6 364 | 6 364 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 ###### Objectif 9 : Prendre toute notre part à la nouvelle aventure spatiale
 
@@ -2350,10 +2215,8 @@ Sujets rattachés :
 
 ##### Décisions Bpifrance en 2025 : 27 863K€
 
-##### Aides pour prendre notre part à la nouvelle aventure spatiale (en unité et K€)
-
 <!-- tableau id=p074-t442 pages=74 -->
-Aides pour prendre notre part à la nouvelle aventure spatiale (en unité et K€)
+- **Titre** : Aides pour prendre notre part à la nouvelle aventure spatiale (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2364,31 +2227,28 @@ Aides pour prendre notre part à la nouvelle aventure spatiale (en unité et K�
 | Faire émerger d’ici 5 ans une offre française de lanceur réutilisable, des acteurs du New Space et de constellation de connectivité | Spatial : Développement de systèmes pour la Surveillance de l’Environnement Orbital |  |  |  | 14 449 | 9 134 | 5 368 |
 | Faire émerger d’ici 5 ans une offre française de lanceur réutilisable, des acteurs du New Space et de constellation de connectivité | Spatial : Développement de systèmes pour les Services en Orbite |  |  |  | 17 093 | 9 603 | 6 745 |
 | Total |  | 9 | 16 | 27 863 | 173 177 | 67 713 | 33 806 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Objectif 10 – Investir dans le champ des fonds marins
 
 <!-- p. 75 -->
 <!-- entete-page: Sujets rattachés : • • Grands fonds marins ; Stratégie Polaire. -->
-<!-- pied-page: 75 -->
 
 ##### Décisions en 2025 : 3 000K€
 
-##### Aides pour investir dans le champ des fonds marins (en unité et K€)
-
 <!-- tableau id=p075-t135 pages=75 -->
-Aides pour investir dans le champ des fonds marins (en unité et K€)
+- **Titre** : Aides pour investir dans le champ des fonds marins (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investir le champ des fonds marins | Grands Fonds Marins |  |  |  | 24 850 | 10 039 | 3 132 |
 | Stratégie polaire | Gré à gré | 1 | 1 | 3 000 | 15 999 | 14 199 | 5 150 |
 | Total |  | 1 | 1 | 3 000 | 40 849 | 24 238 | 8 282 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Levier 1 – Matières premières / Sécurisation des approvisionnements
 
@@ -2406,19 +2266,17 @@ Bpifrance est en charge des AAP les sujets métaux critiques.
 
 ##### Décisions en 2025 : 20 571K€
 
-##### Aides pour le levier matières premières/ sécurisation des approvisionnements (en unité et K€)
-
 <!-- tableau id=p075-t406 pages=75 -->
-Aides pour le levier matières premières/ sécurisation des approvisionnements (en unité et K€)
+- **Titre** : Aides pour le levier matières premières/ sécurisation des approvisionnements (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sécuriser la chaîne d’approvisionnement, de raffinage et de recyclage des métaux critiques | Métaux critiques | 1 | 1 | 14 994 | 263 882 | 48 184 | 16 141 |
 | Sécuriser la chaîne d’approvisionnement, de raffinage et de recyclage des métaux critiques | Projets fléchés du Structurel | 1 | 1 | 5 577 | 5 577 | 1 394 | 1 394 |
 | Total |  | 2 | 2 | 20 571 | 269 460 | 49 578 | 17 535 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Les projets relevés dans l’AMI intrants dépendance russe, biélorusse ou ukrainienne sont réorientés vers d’autres AAP.
 
@@ -2434,10 +2292,8 @@ Sujets rattachés :
 
 Décisions en 2025 : 97 463K€
 
-##### Aides pour le levier composants électronique et robotique (en unité et K€)
-
 <!-- tableau id=p075-t707 pages=75-76 -->
-Aides pour le levier composants électronique et robotique (en unité et K€)
+- **Titre** : Aides pour le levier composants électronique et robotique (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2455,7 +2311,6 @@ Aides pour le levier composants électronique et robotique (en unité et K€)
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 Source : Bpifrance
 
@@ -2477,10 +2332,8 @@ Sujets rattachés :
 
 ##### Décisions en 2025 : 159 184K€
 
-##### Aides pour le numérique – technologies souveraines et sûres (en unité et K€)
-
 <!-- tableau id=p076-t441 pages=76-77 -->
-Aides pour le numérique – technologies souveraines et sûres (en unité et K€)
+- **Titre** : Aides pour le numérique – technologies souveraines et sûres (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2522,7 +2375,6 @@ Aides pour le numérique – technologies souveraines et sûres (en unité et K�
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 Source : Bpifrance
 
@@ -2532,7 +2384,6 @@ Actions initiées en 2025 sans engagement en 2025 :
 
 <!-- p. 78 -->
 <!-- entete-page: • Appel à projets « Dispositif Cyber PME » - Phase B ». -->
-<!-- pied-page: 78 -->
 
 Levier 5 – Startups innovantes bottom-up – émergence et industrialisation.
 
@@ -2554,10 +2405,8 @@ Ces sujets sont ouverts de façon générique, avec une reconduction dans la dur
 
 ##### Décisions 2025 : 263 505K€
 
-##### Aides pour le levier startups innovantes bottom up (en unité et K€)
-
 <!-- tableau id=p078-t659 pages=78 -->
-Aides pour le levier startups innovantes bottom up (en unité et K€)
+- **Titre** : Aides pour le levier startups innovantes bottom up (en unité et K€)
 
 | Dispositifs | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2567,7 +2416,6 @@ Aides pour le levier startups innovantes bottom up (en unité et K€)
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 <!-- tableau id=p079-t036 pages=79 -->
 | LAB |  |  |  |  |  |  |  |
@@ -2593,12 +2441,12 @@ Aides pour le levier startups innovantes bottom up (en unité et K€)
 | Total |  |  |  |  | 1 627 |  | 271 |
 | + |  | 123 | 147 | 263 505 |  | 737 883 |  |
 | + |  |  |  |  | 621 |  | 241 |
+
+- **Source** : Bpifrance
 <!-- /tableau -->
 
-Source : Bpifrance
-
 <!-- tableau id=p079-t499 pages=79 -->
-Etat d’avancement des dispositifs portés par Bpifrance dans le cadre du plan de relance financés par FRANCE 2030
+- **Titre** : Etat d’avancement des dispositifs portés par Bpifrance dans le cadre du plan de relance financés par FRANCE 2030
 
 | Convention | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2607,20 +2455,17 @@ Etat d’avancement des dispositifs portés par Bpifrance dans le cadre du plan 
 | Financement structurel des écosystèmes d'innovation | Soutien aux investissements de modernisation de la filière aéronautique |  |  |  | 28 486 | 24 461 | 5 651 |
 | Financement structurel des écosystèmes d'innovation | Soutien aux investissements de modernisation de la filière automobile |  |  |  | 36 608 | 27 961 | 4 151 |
 | Total |  |  |  |  | 344 204 | 231 843 | 35 633 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: Autres dispositifs hors plan de relance -->
-<!-- pied-page: 80 -->
 
 5 projets ont également été décidés sur la convention Grands Défis sur les dispositifs Certification IA, IA et Santé et Cybersécurité.
 
-##### Aides hors plan de relance (en unité et K€)
-
 <!-- tableau id=p080-t112 pages=80 -->
-Aides hors plan de relance (en unité et K€)
+- **Titre** : Aides hors plan de relance (en unité et K€)
 
 | Convention | Appel à projet / Appel à Manifestation d'Intérêts | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2629,14 +2474,12 @@ Aides hors plan de relance (en unité et K€)
 | Financement structurel des écosystèmes d'innovation | Soutien aux investissements de modernisation de la filière aéronautique |  |  |  | 28 486 | 24 461 | 5 651 |
 | Financement structurel des écosystèmes d'innovation | Soutien aux investissements de modernisation de la filière automobile |  |  |  | 36 608 | 27 961 | 4 151 |
 | Total |  |  |  |  | 344 204 | 231 843 | 35 633 |
+
+- **Source** : Bpifrance
 <!-- /tableau -->
 
-Source : Bpifrance
-
-##### Synthèse des aides décidés et des versements pour les conventions des PIA 1 à 3 (en unités et K€)
-
 <!-- tableau id=p080-t321 pages=80 -->
-Synthèse des aides décidés et des versements pour les conventions des PIA 1 à 3 (en unités et K€)
+- **Titre** : Synthèse des aides décidés et des versements pour les conventions des PIA 1 à 3 (en unités et K€)
 
 | Programme | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2648,23 +2491,21 @@ Synthèse des aides décidés et des versements pour les conventions des PIA 1 �
 | Plan batteries |  |  |  | 714 945 | 692 489 |  |
 | PSPC | 4 | 14 | 18 592 | 1 265 227 | 898 563 | 54 490 |
 | Total | 5 | 15 | 18 734 | 3 912 162 | 3 072 896 | 80 024 |
+
+- **Source** : Bpifrance
 <!-- /tableau -->
 
-Source : Bpifrance
-
-##### Synthèse des aides décidés et des versements pour les conventions financées par le MEFR (unités et K€)
-
 <!-- tableau id=p080-t461 pages=80 -->
-Synthèse des aides décidés et des versements pour les conventions financées par le MEFR (unités et K€)
+- **Titre** : Synthèse des aides décidés et des versements pour les conventions financées par le MEFR (unités et K€)
 
 | Programme | Nb Projets 2025 | Nb Partenaires 2025 | Aides décidées 2025 | Aides décidées cumulées | Aides versées cumulées | dont Aides versées 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | IPCEI |  |  |  | 1 271 084 | 700 090 | 125 944 |
 | Plan batteries |  |  |  | 15 000 | 15 000 |  |
 | Total |  |  |  | 1 286 084 | 715 090 | 125 944 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 ## 6.3 Annexes 3 et 4 – Plan de relance
 
@@ -2674,7 +2515,6 @@ Le plan France Relance, qui permet d’accélérer les transformations écologiq
 
 <!-- p. 81 -->
 <!-- entete-page: i. Axe Ecologie (programme 362 du budget de l’État) -->
-<!-- pied-page: 81 -->
 
 Soutien à la filière automobile Soutien aux investissements de modernisation de la filière automobile. Description : Fonds d’accompagnement public à la modernisation, à la diversification et à la transformation environnementale des procédés de la filière automobile. Enveloppe allouée : 407M€ (après avenant 4) Indicateurs :
 
@@ -2734,7 +2574,6 @@ Plan de soutien à la modernisation industrielle et au renforcement des compéte
 
 <!-- p. 82 -->
 <!-- entete-page: • Aides versées : 118,5M€ -->
-<!-- pied-page: 82 -->
 
 Accompagnement à la filière agro écologie (ou agroéquipement) Description : Accompagnement pluridimensionnel visant à soutenir les entreprises dans la phase de rebond et à accompagner leur développement notamment les exploitations agricoles, les agroéquipements, l’agriculture de précision, le biocontrôle et la bio stimulation. Enveloppe allouée : 4M€
 
@@ -2784,7 +2623,6 @@ Fonds France Relance État-régions Description : Prises de participations dans 
 
 <!-- p. 83 -->
 <!-- entete-page: Indicateurs : • • • Nombre total de fonds partenaires ayant fait l’objet d’un engagement du fonds : 20 Montant total engagé par le FFRER dans les fonds partenaires : 126M€ Nombre total de fonds partenaires souscrits par le FFRER : 18 -->
-<!-- pied-page: 83 -->
 
 - Montant total souscrit par le FFRER dans les fonds partenaires : 111M€
 
@@ -2834,7 +2672,6 @@ Description : Hausse de la quotité (à 60%) et baisse du coût de la garantie p
 
 <!-- p. 84 -->
 <!-- entete-page: • Montant garanti : 3,4Md€ -->
-<!-- pied-page: 84 -->
 
 Garantie Création Relance
 
@@ -2894,7 +2731,6 @@ Prêt Croissance Relance Description : Prêt pour encourager les TPE, PME et ETI
 
 <!-- p. 85 -->
 <!-- entete-page: • • • • Renforcer et étendre la capacité de production ; Augmenter la performance ; Renforcer l'efficience industrielle ; Réaliser des opérations de croissance externe. -->
-<!-- pied-page: 85 -->
 
 Indicateurs (données arrêtées au 31/12/2022, les crédits de la Mission Relance étant clôturés au 31/12/2022) :
 
@@ -2950,7 +2786,6 @@ Prêt d’honneur renfort : Description : Prêt permettant au représentant lég
 
 <!-- p. 86 -->
 <!-- entete-page: Prêt d’honneur Quartier : -->
-<!-- pied-page: 86 -->
 
 Description : Dans le cadre du Programme EQ 30, prêt accompagné, permettant à tout actionnaire d’une entreprise, issu ou implanté dans un quartier politique de la ville dans le cadre de son projet de création, développement ou reprise d’entreprise, d’obtenir un financement de ses besoins professionnels.
 
@@ -2986,7 +2821,6 @@ Il n’y a pas de constitution de fonds ni de dotation ex ante pour ce dispositi
 
 <!-- p. 87 -->
 <!-- entete-page: ces demandes auprès de l’État. -->
-<!-- pied-page: 87 -->
 
 Ce dispositif s’est définitivement arrêté au 31 décembre 2023. Ci-dessous les chiffres des PGE réalisés de 2020 à 2025 :
 
@@ -3002,10 +2836,8 @@ Ce dispositif s’est définitivement arrêté au 31 décembre 2023. Ci-dessous 
 
 ## 6.4 Annexe 5 – Situation des fonds de garantie au 31 décembre 2025
 
-##### Situation comptable des fonds de garantie au 31 décembre 2025 (k€)
-
 <!-- tableau id=p087-t593 pages=87-89 -->
-Situation comptable des fonds de garantie au 31 décembre 2025 (k€)
+- **Titre** : Situation comptable des fonds de garantie au 31 décembre 2025 (k€)
 
 | Fonds de garantie | Fonds de place vs fonds associé à un PSG | Solde des fonds de garantie au 31 décembre 2024 | Dotations | Remboursements et redéploiements | Résultats | Solde des fonds de garantie au 31 décembre 2025 | Contentieux et intérêts à payer | Clients Commissions Perçues d'avance | Actifs comptables des fonds de garantie | Engagements | Bailleurs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3142,14 +2974,11 @@ Situation comptable des fonds de garantie au 31 décembre 2025 (k€)
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 (*) Autres gestions : Fonds National Revitalisation du Territoire, Fonds Rénovation Hôtelière, PCE, Crédit Professionnel et divers
 
-##### Résultats des fonds de garantie au 31 décembre 2025 (k€)
-
 <!-- tableau id=p089-t349 pages=89 -->
-Résultats des fonds de garantie au 31 décembre 2025 (k€)
+- **Titre** : Résultats des fonds de garantie au 31 décembre 2025 (k€)
 
 | Fonds de garantie | Fonds de garantie › Fonds de réserve | Produits financiers et honoraires nets | Participations aux plus-values et récupérations | Commissions |  | Provisions contentieuses | Charges contentieuses nettes | Provisons Pré-contentieuses | Résultats |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3215,7 +3044,6 @@ Résultats des fonds de garantie au 31 décembre 2025 (k€)
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 <!-- tableau id=p090-t036 pages=90 -->
 | RT CG AVANCE + OUTRE MER Surgarantie RT TPE-PME Covid19 Surgarantie RT ETI Covid19 Surgarantie LCC TPE-PME Covid19 Surgarantie LCC ETI Covid19 RT TPE-PME Covid19 RT ETI Covid19 LCC TPE-PME Covid19 LCC ETI Covid19 Garantie ATOUT PME Garantie ATOUT ETI RT AUTOMOBILE PRÊT VERT ADEME BPIFRANCE PRÊT METHANISATION INJECTION France NUMERIQUE PRÊT VERT 4 PRÊT CROISSANCE RELANCE DEVELOPPEMENT RELANCE DEVELOPPEMENT RELANCE CONTRAT INTERNATIONNAL DEVELOPPEMENT RELANCE PRÊT D'HONNEUR RENFORT PRÊT D'HONNEUR CREATION REPRISE Création Standard Relance Cas par Cas Création Standard Relance Contrat Transmission Relance Transmission Relance Contrat Création Ex-Nihilo Relance Contrat GARANTIE DE FONDS PROPRES RELANCE GARANTIE VERTE Création Ex-Nihilo Relance Cas par Cas Garantie Verte Contrat RHB Industrie PRÊT NOUVELLE INDUSTRIE ELECTRICITE RENOUVELABLE PRÊT INDUSTRIE VERTE CREATION STANDARD K/K DEVELOPPEMENT STANDART K/K INTERNAT. DEV. STANDARD K/K TRANSMISSION STANDARD K/K RENFORCEMENT TRESO. STD K/K CREATION VERT K/K DEVELOPPEMENT VERT K/K TRANSMISSION VERT K/K CREATION STANDARD CONTRAT DEVELOPPEMENT STANDARD CONTRAT TRANSMISSION STANDARD CONTRAT RT STANDARD CONTRAT CREATION VERT CONTRAT DEVELOPPEMENT VERT CONTRAT TRANSMISSION VERT CONTRAT PRÊT D'HONNEUR QUARTIERS PRÊT FLASH QUARTIERS BEI - ETAT PAYS DE L'EST PIC PME CAPITAL DEVLPT ET PRETS PARTICI. INSTAL. DES JEUNES ENTREPRENEURS RENFORCEMENT TRESORERIE PME - (RT PME) SURGARANTIE RENFORCEMENT TRESO PME - (S RT PME) RENFORCEMENT TRESORERIE ETI - (RT ETI) SURGARANTIE RENFORCEMENT TRESO ETI - (S RT ETI) LIGNES CREDIT CONFIRME PME - (LCC PME) SURGARANTIE LIGNES CREDIT CONFIRME PME - (S LCC PME) LIGNES CREDIT CONFIRME ETI - (LCC ETI) SURGARANTIE LIGNES CREDIT CONFIRME ETI - (S LCC ETI) FGKP TRANCHE 1 FGKP TRANCHE 2 INTERNATIONAL DEVELOPPEMENT - T2 FGKP TRANCHE 3 INTERNATIONAL DEVELOPPEMENT - T3 FGKP TRANCHE 4 INTERNATIONAL DEVELOPPEMENT - T4 DROM | RT CG AVANCE + OUTRE MER Surgarantie RT TPE-PME Covid19 Surgarantie RT ETI Covid19 Surgarantie LCC TPE-PME Covid19 Surgarantie LCC ETI Covid19 RT TPE-PME Covid19 RT ETI Covid19 LCC TPE-PME Covid19 LCC ETI Covid19 Garantie ATOUT PME Garantie ATOUT ETI RT AUTOMOBILE PRÊT VERT ADEME BPIFRANCE PRÊT METHANISATION INJECTION France NUMERIQUE PRÊT VERT 4 PRÊT CROISSANCE RELANCE DEVELOPPEMENT RELANCE DEVELOPPEMENT RELANCE CONTRAT INTERNATIONNAL DEVELOPPEMENT RELANCE PRÊT D'HONNEUR RENFORT PRÊT D'HONNEUR CREATION REPRISE Création Standard Relance Cas par Cas Création Standard Relance Contrat Transmission Relance Transmission Relance Contrat Création Ex-Nihilo Relance Contrat GARANTIE DE FONDS PROPRES RELANCE GARANTIE VERTE Création Ex-Nihilo Relance Cas par Cas Garantie Verte Contrat RHB Industrie PRÊT NOUVELLE INDUSTRIE ELECTRICITE RENOUVELABLE PRÊT INDUSTRIE VERTE CREATION STANDARD K/K DEVELOPPEMENT STANDART K/K INTERNAT. DEV. STANDARD K/K TRANSMISSION STANDARD K/K RENFORCEMENT TRESO. STD K/K CREATION VERT K/K DEVELOPPEMENT VERT K/K TRANSMISSION VERT K/K CREATION STANDARD CONTRAT DEVELOPPEMENT STANDARD CONTRAT TRANSMISSION STANDARD CONTRAT RT STANDARD CONTRAT CREATION VERT CONTRAT DEVELOPPEMENT VERT CONTRAT TRANSMISSION VERT CONTRAT PRÊT D'HONNEUR QUARTIERS PRÊT FLASH QUARTIERS BEI - ETAT PAYS DE L'EST PIC PME CAPITAL DEVLPT ET PRETS PARTICI. INSTAL. DES JEUNES ENTREPRENEURS RENFORCEMENT TRESORERIE PME - (RT PME) SURGARANTIE RENFORCEMENT TRESO PME - (S RT PME) RENFORCEMENT TRESORERIE ETI - (RT ETI) SURGARANTIE RENFORCEMENT TRESO ETI - (S RT ETI) LIGNES CREDIT CONFIRME PME - (LCC PME) SURGARANTIE LIGNES CREDIT CONFIRME PME - (S LCC PME) LIGNES CREDIT CONFIRME ETI - (LCC ETI) SURGARANTIE LIGNES CREDIT CONFIRME ETI - (S LCC ETI) FGKP TRANCHE 1 FGKP TRANCHE 2 INTERNATIONAL DEVELOPPEMENT - T2 FGKP TRANCHE 3 INTERNATIONAL DEVELOPPEMENT - T3 FGKP TRANCHE 4 INTERNATIONAL DEVELOPPEMENT - T4 DROM › CDC (Caisse des Dépôts et Consignations) | 355 178 685 699 138 29 166 479 13 0 1 335 3 513 514 190 222 572 5 489 3 368 314 14 14 5 323 3 609 2 374 2 429 163 1 688 3 333 357 232 0 128 1 667 986 44 443 21 2 332 102 92 8 8 78 5 3 17 1 0 0 22 0 0 0 26 8 2 1 438 339 290 489 100 140 3 17 0 1 038 117 2 678 177 2 224 26 4 055 | 0 0 0 0 0 0 0 0 0 0 21 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 59 2 456 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8 0 0 0 0 0 0 0 0 0 0 2 0 46 0 130 | 1 469 105 1 16 0 0 2 3 0 0 33 717 0 419 102 7 12 128 6 732 4 861 0 129 24 448 7 617 7 197 5 162 400 6 759 2 114 188 490 0 3 789 2 953 100 182 5 019 1 705 129 3 987 967 772 738 105 3 767 602 159 835 64 17 1 41 0 0 0 0 0 0 8 -6 -2 0 0 0 0 0 1 28 0 448 23 2 216 50 -35 | -2 444 -113 -316 0 0 0 0 0 0 0 -3 463 -12 544 0 -2 994 -625 -63 -24 023 -10 370 2 169 0 250 -22 0 -23 077 -18 405 -19 314 -1 655 -16 692 -15 177 -1 193 -1 322 0 -1 023 -2 277 0 0 -3 485 -410 0 -314 -792 -639 -384 0 -1 268 -75 0 -128 0 0 0 0 0 0 0 3 0 0 -828 530 -942 1 737 333 133 0 0 -149 -324 -213 85 -868 -3 151 -501 22 209 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 0 0 0 0 0 0 0 | -837 -42 613 146 0 0 137 0 0 0 4 651 21 568 0 -1 007 0 -121 -17 835 -22 566 -3 916 0 -319 -251 -1 994 -4 916 -1 317 -1 214 -361 307 0 -1 775 307 0 -27 115 -29 005 0 0 -4 131 -2 818 -44 -4 793 -1 523 -1 596 -3 677 3 -2 015 -676 -24 -2 217 0 -45 0 0 0 0 0 0 0 0 5 4 262 -5 0 0 3 0 2 109 0 1 186 165 3 274 104 45 | -1 457 128 983 861 138 29 305 482 13 0 2 577 13 254 514 -3 392 -301 395 -24 241 -22 836 3 428 14 74 -244 -1 223 -16 767 -10 150 -12 937 -1 453 -7 879 -7 274 -2 423 -293 0 -24 221 -26 662 1 086 226 -2 154 -1 502 87 -788 -1 246 -1 371 -3 315 116 562 -144 138 -1 493 65 -28 1 63 0 0 0 29 8 2 631 867 -392 2 221 433 273 6 17 -142 851 -96 4 399 -503 4 609 -321 26 404 |
@@ -3294,12 +3122,9 @@ Résultats des fonds de garantie au 31 décembre 2025 (k€)
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
-
-##### Résultat des fonds de garantie Région au 31 décembre 2025
 
 <!-- tableau id=p091-t393 pages=91 -->
-Résultat des fonds de garantie Région au 31 décembre 2025
+- **Titre** : Résultat des fonds de garantie Région au 31 décembre 2025
 
 | Fonds de garantie | Produits financiers et honoraires nets | Participations aux plus values et récupérations | Commissions | Provisions contentieuses | Charges contentieuses nettes | Provisons pré-contentieuses | Frais de gestion FEDER | Résultats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3355,7 +3180,6 @@ Résultat des fonds de garantie Région au 31 décembre 2025
 ##### Situation comptable des FRGI au 31 décembre 2025 (k€)
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 <!-- tableau id=p092-t036 pages=92-93 -->
 | Fonds de garantie | Soldes des fonds de garantie au 31 décembre 2024 | Dotations | Remboursements et redéploiements | Reversement au fonds d'assurance | Résultats | Soldes des fonds de garantie au 31 décembre 2025 | Contentieux et intérêts à payer | Actifs comptables des fonds de garantie | ENCOURS HORS BILAN DONNES |
@@ -3480,12 +3304,9 @@ Résultat des fonds de garantie Région au 31 décembre 2025
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
-
-##### Résultats des FRGI au 31 décembre 2025 (k€)
 
 <!-- tableau id=p093-t341 pages=93 -->
-Résultats des FRGI au 31 décembre 2025 (k€)
+- **Titre** : Résultats des FRGI au 31 décembre 2025 (k€)
 
 | Fonds de garantie | Produits financiers et honoraires nets | Frais de gestion | Coûts de liquidité | Commissions de risques | Décaissement des subventions | Provisions contentieuses | Charges contentieuses nettes | Résultats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3570,7 +3391,6 @@ Résultats des FRGI au 31 décembre 2025 (k€)
 1
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 <!-- tableau id=p094-t036 pages=94 -->
 | Alsace |  |  |  |  |  |  |  |

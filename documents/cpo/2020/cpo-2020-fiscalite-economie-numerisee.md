@@ -74,7 +74,6 @@ Chaque étude ou enquête est réalisée par un ou deux rapporteurs généraux, 
 Le rapport général comme les rapports particuliers, sont rendus publics et sont consultables sur le site internet www.ccomptes.fr/CPO. Seul le rapport général engage le CPO.
 
 <!-- p. 7 -->
-<!-- pied-page: 1 -->
 
 ## SOMMAIRE
 
@@ -91,7 +90,6 @@ CONCLUSION __________________________________________________________________ 33
 RAPPEL DES RECOMMANDATIONS DU CPO _________________________________________ 35
 
 <!-- p. 9 -->
-<!-- pied-page: 3 -->
 
 ## INTRODUCTION
 
@@ -106,7 +104,6 @@ Si l’IS est au cœur des négociations, les impôts de production se trouvent 
 Outre une présentation des grandes tendances internationales et des spécificités de la France en ce qui concerne les impôts sur les entreprises, le rapport analyse leur capacité d’adaptation aux défis posés par la numérisation de l’économie. Malgré les limites des données disponibles et le caractère évolutif des options de négociation, le rapport présente une estimation des effets économiques des deux piliers de BEPS. Enfin, il aborde la question des marges de manœuvre qui pourraient être utilisées par la France en fonction de l’issue des négociations. Le CPO formule plusieurs recommandations de moyen terme en soulignant les perspectives d’évolution possible du cadre européen.
 
 <!-- p. 11 -->
-<!-- pied-page: 5 -->
 
 # 1. Une concurrence fiscale internationale qui contraint les marges
 
@@ -147,7 +144,6 @@ Les comparaisons internationales sont délicates à opérer. Quatre explications
 [^1]: 1 Source OCDE.
 
 <!-- p. 12 -->
-<!-- pied-page: 6 -->
 
 enfin l’ampleur des dépenses de santé et de protection sociale.
 
@@ -166,10 +162,9 @@ Les comparaisons en matière de taux de prélèvements obligatoires sur les entr
 Les statistiques macro-économiques confirment un niveau de fiscalité directe plus élevé par rapport à la valeur ajoutée des entreprises en France : le total de l’IS et des impôts de production représente environ 11 % de la valeur ajoutée des sociétés non financières. Ce ratio a peu varié entre 2012 et 2017, alors qu’il a convergé dans les autres pays européens vers 5-6 %.
 
 <!-- p. 13 -->
-<!-- pied-page: 7 -->
 
 <!-- tableau id=p013-t195 pages=13 -->
-La fiscalité sur les entreprises en France2 en Md€
+- **Titre** : La fiscalité sur les entreprises en France2 en Md€
 
 |  | 2015 | 2016 | 2017 | 2018 | Évolution 2015- |
 | --- | --- | --- | --- | --- | --- |
@@ -195,9 +190,9 @@ La fiscalité sur les entreprises en France2 en Md€
 | › Taxe sur les salaires (TS) | 13,16 | 13,51 | 13,84 | 13,86 | \+5,0% |
 | › Taxe d’apprentissage (TA) | 1,67 | 1,66 | 1,75 | 1,84 | \+10,3% |
 | Ensemble | 117,06 | 118,38 | 127,57 | 123,97 | \+5,6% |
-<!-- /tableau -->
 
-Source : Insee (« Les entreprises en France »), DGFiP et comptes nationaux.
+- **Source** : Insee (« Les entreprises en France »), DGFiP et comptes nationaux.
+<!-- /tableau -->
 
 ### Une relative convergence du taux, de l’assiette et des règles régissant l’IS français avec ceux des autres États de l’OCDE
 
@@ -208,7 +203,6 @@ Sur longue période, la réduction des taux et du produit de l’impôt sur les 
 [^2]: 2 Ce tableau issu de l’étude annuelle de l’Insee Les entreprises en France ne comprend pas certaines taxes comme le versement mobilité et la contribution au fonds national d’aide au logement (FNAL).
 
 <!-- p. 14 -->
-<!-- pied-page: 8 -->
 
 ### En France, une évolution qui laisse subsister des spécificités
 
@@ -229,7 +223,6 @@ La concurrence fiscale entre États porte aussi sur des aspects de nature plus q
 Les impôts sur la production forment un ensemble hétéroclite constitué de taxes assises sur les salaires et la main d’œuvre (versement mobilité, taxe sur les salaires, etc.), de taxes assises sur la valeur ajoutée (principalement la contribution sur la valeur ajoutée des entreprises ou CVAE), de taxes assises sur le chiffre d’affaires (comme la contribution sociale de solidarité des entreprises ou C3S) et enfin de taxes assises sur le foncier (taxes foncières, cotisation foncière des entreprises ou CFE).
 
 <!-- p. 15 -->
-<!-- pied-page: 9 -->
 
 Selon le Conseil d’analyse économique (CAE), les impôts de production représentent en France 2,1 % du PIB et 3,7 % de la valeur ajoutée brute des entreprises3, soit le deuxième niveau le plus élevé d’Europe. En tendance, les impôts de production sont aussi plus dynamiques en France.
 
@@ -248,12 +241,10 @@ La part des PME dans le produit de la CVAE est inférieure à leur part dans la 
 [^3]: 3 Derniers chiffres publiés par le CAE, dans Philippe Martin, Hélène Paris, « Éclairages complémentaires sur les impôts de production », Focus n° 042-2020, juillet 2020.
 
 <!-- p. 16 -->
-<!-- pied-page: 10 -->
 
 Les impôts de production constituent donc une singularité française par leur nombre, leur hétérogénéité et leur poids dans la valeur ajoutée des entreprises. Ils affectent la compétitivité des entreprises, tout en limitant l’assiette de l’IS. Aussi sont-ils l’objet de réformes visant à les alléger. Ces réformes sont toutefois délicates, car ces impôts constituent des recettes importantes et dynamiques pour la sécurité sociale et les collectivités territoriales.
 
 <!-- p. 17 -->
-<!-- pied-page: 11 -->
 
 # 2. Une adaptation inaboutie des règles fiscales à une économie mondialisée et
 
@@ -276,7 +267,6 @@ Du point de vue fiscal, deux problèmes émergent :
 - d’autre part, les modèles d’affaires reposent sur des combinaisons d’actifs, notamment immatériels, qui peuvent, en raison de la mondialisation des chaînes d’approvisionnement ou de la mobilité desdits actifs, être répartis dans différentes juridictions aux règles fiscales hétérogènes.
 
 <!-- p. 18 -->
-<!-- pied-page: 12 -->
 
 Le fait qu’un géant du numérique puisse se passer de présence physique sur les marchés où il exerce ses activités met en lumière les limites du système d’imposition des entreprises, pensé à une époque où l’économie était d’abord industrielle et où le commerce et les services reposaient sur des points de vente et des contacts physiques. Les actifs immatériels sont centraux dans les nouveaux modèles économiques. Ils soumettent les systèmes fiscaux à des défis spécifiques en raison même de leurs caractéristiques, notamment de leur grande mobilité.
 
@@ -297,7 +287,6 @@ La France fait application du principe de territorialité, particularité qui te
 [^4]: 4 Il s’agit notamment des Pays-Bas, du Royaume-Uni, du Portugal et de l’Italie.
 
 <!-- p. 19 -->
-<!-- pied-page: 13 -->
 
 La logique du principe de territorialité est donc d’imposer en France les bénéfices liés à la présence d’une entreprise, indépendamment de son siège de direction ou de sa nationalité. Les entreprises françaises restent attachées au principe de territorialité pour compenser le niveau élevé de la fiscalité et lutter à armes égales avec leurs concurrents étrangers.
 
@@ -314,7 +303,6 @@ La principale technique d’érosion est le transfert indirect de bénéfices ta
 Des solutions spécifiques ont été trouvées pour les frais financiers et la sous-capitalisation « organisée » désormais strictement encadrés depuis la directive (UE) 2016/1164 du Conseil du
 
 <!-- p. 20 -->
-<!-- pied-page: 14 -->
 
 12 juillet 2016 établissant des règles pour lutter contre les pratiques d'évasion fiscale qui ont une incidence directe sur le fonctionnement du marché intérieur transposée en droit français par la loi de finances initiale pour 2019. De même, les structures interposées situées en territoire à fiscalité privilégiée sont encadrées par les dispositions de l’article 238 A du CGI.
 
@@ -341,7 +329,6 @@ pays avec lequel la France n’a pas passé de convention fiscale, notamment par
 [^5]: 5 Consistant à faire transiter les flux sortants, intérêts et redevances principalement, par un État « tunnel » ou un État « tremplin » lié à la France par une convention fiscale mais ouvrant des facilités pour les flux qui sortent vers un
 
 <!-- p. 21 -->
-<!-- pied-page: 15 -->
 
 flux correspondants nécessitent des installations physiques aux abords des lieux de consommation (cf. les gigantesques entrepôts d’Amazon). Le dynamisme de leurs recettes ne semble pas affecté, à ce stade, par les effets de la numérisation de l’économie.
 
@@ -360,7 +347,6 @@ Si, en matière de prestations de services, la règle générale est l’imposit
 Le « principe de destination » tend donc à s’étendre avec le développement du commerce électronique, qui justifie par son ampleur croissante et irréversible la rétention dans les
 
 <!-- p. 22 -->
-<!-- pied-page: 16 -->
 
 États de consommation de l’assiette taxable à la TVA.
 
@@ -383,7 +369,6 @@ Seul le montant A serait déterminé selon des formules de calcul spécifiques. 
 Le pilier 2 vise à trouver des règles communes permettant d’assurer une taxation minimum des résultats des entreprises multinationales afin de dissuader toute délocalisation des profits réalisés dans des juridictions aux taux d’imposition faibles (proposition appelée GloBE6).
 
 <!-- p. 23 -->
-<!-- pied-page: 17 -->
 
 Les règles envisagées pour le pilier 2
 
@@ -398,7 +383,6 @@ De nombreux points techniques ont été soumis à la discussion aux 137 délégu
 [^6]: 6 « Global anti-base erosion ».
 
 <!-- p. 24 -->
-<!-- pied-page: 18 -->
 
 ### Les premières réponses nationales aux défis de la mondialisation et de la numérisation
 
@@ -419,23 +403,22 @@ Des approches statiques des deux piliers ont pu être réalisées, mais la produ
 [^7]: 7 Article 299 bis du CGI.
 
 <!-- p. 25 -->
-<!-- pied-page: 19 -->
 
 #### Le pilier 1
 
 Le calcul effectué permet d’estimer l’impact sur l’assiette taxable française de l’application du pilier 1 sur le champ des déclarants CbCR français. Les deux types de clefs de source sont appliquées, et les paramètres retenus sont 10 % du chiffre d’affaires comme seuil du surprofit et une redistribution de 20 % de ce surprofit.
 
 <!-- tableau id=p025-t392 pages=25 -->
-Estimation partielle de l’impact sur l’IS français du pilier 1, sur un champ réduit aux seuls déclarants CbCR ayant leur siège en France – en Md€
+- **Titre** : Estimation partielle de l’impact sur l’IS français du pilier 1, sur un champ réduit aux seuls déclarants CbCR ayant leur siège en France – en Md€
 
 |  | Clef de source basée sur les profits › Nombre d’entités concernées | Clef de source basée sur les profits › Gain/perte d’IS | Clef de source basée sur les surprofits › Nombre d’entités concernées | Clef de source basée sur les surprofits › Gain/perte d’IS |
 | --- | --- | --- | --- | --- |
 | Gain d’IS pour la France | 25 | 1,2 | 36 | 1,7 |
 | Perte d’IS pour la France | 58 | -1,5 | 47 | -2,1 |
 | Gain / Perte d’IS pour la France | 83 | -0,3 | 83 | -0,4 |
-<!-- /tableau -->
 
-Source : Données DGFiP (CbCR), calculs du CPO
+- **Source** : Données DGFiP (CbCR), calculs du CPO
+<!-- /tableau -->
 
 Les montants agrégés apparaissent faibles. L’estimation indique une perte d’impôt pour la France de 0,3 à 0,4 Md€. Les montants moyens par entreprise concernée sont relativement limités (souvent de l’ordre de 50 M€). Ces chiffres laissent penser que les sommes transférées d’un pays à l’autre seraient le plus souvent modestes. Plusieurs limites importantes affectent l’estimation des recettes fiscales, allant potentiellement dans des sens opposés.
 
@@ -450,10 +433,9 @@ Les montants supplémentaires que seraient amenées à payer les entités instal
 [^8]: 8 Chiffre d’affaires en France supérieur à 750 M€.
 
 <!-- p. 26 -->
-<!-- pied-page: 20 -->
 
 <!-- tableau id=p026-t244 pages=26 -->
-Surplus d’impôt à acquitter pour les entités résidentes dans le cadre du pilier 2
+- **Titre** : Surplus d’impôt à acquitter pour les entités résidentes dans le cadre du pilier 2
 
 | IS brut IS+CVAE IS+CVAE+C3S IS+CVAE+C3S net du CIR (imputations) IS+CVAE+C3S net du CIR (imputations+restitutions) SNF 1,0 0,5 0,4 0,5 0,8 SF 0,2 0,1 0,1 0,1 0,1 0,6 |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -475,7 +457,6 @@ Au total, les définitions des numérateurs et des dénominateurs du taux effect
 Seules deux autres institutions ont à ce jour réalisé des estimations publiques.
 
 <!-- p. 27 -->
-<!-- pied-page: 21 -->
 
 L’OCDE a mobilisé un très grand nombre de données provenant de nombreuses sources différentes. Ces données lui ont permis de faire une estimation de la répartition, par pays de siège et pays de filiale (de façon croisée), du chiffre d’affaires, du profit et du surprofit des multinationales. Selon son estimation, le groupe de pays auquel appartient la France verrait ses recettes fiscales augmenter de 4 % (soit environ 2 Md€ dans le cas de la France).
 
@@ -484,7 +465,6 @@ L’estimation du CAE repose sur un outil ambitieux prenant la forme d’un mod�
 Ces travaux interviennent toutefois dans un contexte économique, budgétaire et fiscal profondément dégradé à l’échelle mondiale du fait de la crise sanitaire de Covid-19, ce qui pourrait ralentir la dynamique de négociations à l’OCDE.
 
 <!-- p. 29 -->
-<!-- pied-page: 23 -->
 
 # 3. Préserver les choix de politique fiscale dans les différents scenarii
 
@@ -527,7 +507,6 @@ Dans une période de bouleversements si soudains et si profonds, l’État doit 
 24 l’incertitude et non à l’aggraver. S’il n’est pas anormal que les règles fiscales évoluent en fonction des circonstances et des débats politiques, la France se distingue de ses partenaires européens par une grande instabilité fiscale. Or le degré de lisibilité et de prévisibilité des règles fiscales, ainsi que la sécurité de l’environnement fiscal, jouent un rôle important pour les entreprises.
 
 <!-- p. 31 -->
-<!-- pied-page: 25 -->
 
 ### La répartition de l’effort fiscal
 
@@ -568,7 +547,6 @@ Les simulations ont par ailleurs montré que des aspects techniques sont suscept
 26 changements de comportements qui pourraient in fine avoir des effets macro-économiques. Les résultats des estimations sont très sensibles aux écarts qui existent entre les règles fiscales françaises et les règles comptables IFRS. En l’état du projet, les retraitements envisagés ne se distinguent pas significativement de ceux prévus par la réglementation française. Il s’agit notamment de l’élimination des dividendes reçus de filiales, des plus-values de cession de titres de participation, ou de la réintégration de certaines dépenses non déductibles.
 
 <!-- p. 33 -->
-<!-- pied-page: 27 -->
 
 Pour autant, la complexité de ces retraitements rend impérative la réalisation de travaux techniques approfondis pour en mesurer les impacts potentiels, ce qui conduit le CPO à formuler deux recommandations.
 
@@ -609,7 +587,6 @@ Toutes ces issues correspondent à un échec partiel ou total des négociations 
 28 décrites dans le scénario 1. Dans ce cas de figure, l’échelon européen deviendrait pour la France le niveau privilégié dans lequel pourraient se déployer les efforts d’harmonisation de la fiscalité des entreprises, tandis que des mesures défensives pourraient être adoptées au niveau national.
 
 <!-- p. 35 -->
-<!-- pied-page: 29 -->
 
 Le consensus récent qui s’est formé sur le plan de relance de l’économie européenne, la nécessité de mobiliser d’importants moyens en commun et de trouver de nouvelles ressources propres pour l’UE, enfin l’évidence de certaines priorités communes peuvent contribuer à relancer certaines questions aujourd’hui au point mort.
 
@@ -648,7 +625,6 @@ Le CPO suggère à cet égard des pistes qui se limitent à des indications gén
 30
 
 <!-- p. 37 -->
-<!-- pied-page: 31 -->
 
 La TVA présente une souplesse intéressante par rapport à l’évolution du système fiscal international. Elle est adaptée aux transactions internationales, peu propice à l’optimisation fiscale, et répond à l’idée selon laquelle la valeur économique taxable bascule en partie dans les États de consommation. Or sa place dans la structure des prélèvements obligatoires français a eu tendance à décliner depuis trente ans, à la différence des autres États européens. Le taux normal est aujourd’hui inférieur à celui observé dans la majorité des États membres de l’UE.
 
@@ -661,7 +637,6 @@ En ce qui concerne la fiscalité carbone, une remise en cause des mesures dérog
 Enfin, une action sur les recettes ne pourrait être dissociée d’une action structurelle sur les dépenses y compris les dépenses fiscales relatives à l’IS. Dans son rapport de 2017, le CPO a avancé différentes pistes de financement de la baisse du taux normal d’IS selon deux scénarii. Compte tenu des fortes incertitudes sur la relance, le CPO ne juge pas opportun d’afficher de nouvelles recommandations qui pourraient envoyer des signaux négatifs aux agents économiques. La question d’un réexamen des dépenses fiscales en faveur des entreprises pourra néanmoins être réétudiée, dans un environnement économique stabilisé et, le cas échéant, dans une perspective d’harmonisation européenne.
 
 <!-- p. 39 -->
-<!-- pied-page: 33 -->
 
 ## CONCLUSION
 
@@ -702,7 +677,6 @@ Recommandation n° 4 : Pour progresser vers une transparence des données fiscal
 ##### En attendant l’adoption éventuelle d’une taxe numérique européenne, le maintien de la taxe décidée par la France apparaît justifié.
 
 <!-- p. 42 -->
-<!-- pied-page: 36 -->
 
 ##### Recommandation n° 6 : En cohérence avec sa recommandation de 2017, la baisse du taux normal d’IS devrait être menée à son terme.
 

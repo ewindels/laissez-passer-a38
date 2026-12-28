@@ -129,10 +129,8 @@ Dans le domaine de l'audiovisuel, la fusion juridique intervenue en février 201
 
 Le groupe France Télévisions, dans un contexte économique particulièrement difficile, devra poursuivre la mise en œuvre d'une stratégie qui doit lui permettre tout à la fois d’aller à la rencontre de tous les publics et de placer la création au cœur de la stratégie de l’entreprise. L'objectif de retour à l’équilibre des finances publiques a conduit le Gouvernement à prévoir une dotation publique inférieure à celle prévue par le contrat d'objectifs et de moyens (COM) pour la période 2011-2015. Celui-ci fera par conséquent l'objet d'un avenant afin que les objectifs du groupe public soient réévalués dans ce contexte de baisse des ressources publiques et publicitaires. Pour ce qui concerne la composante radiophonique, les radios associatives continueront à assurer, tant en métropole qu'outre-mer, la mission de communication sociale de proximité que le législateur leur a confiée.
 
-### ÉVOLUTION DES CRÉDITS POUR 2013-2015
-
 <!-- tableau id=p009-t404 pages=9 -->
-ÉVOLUTION DES CRÉDITS POUR 2013-2015
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2013-2015
 
 |  | LFI 2012 au format 2013 (1) CP | PLF 2013 CP | 2014 CP | 2015 CP |
 | --- | --- | --- | --- | --- |
@@ -175,10 +173,8 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 
 ### OBJECTIF : Contribuer au développement de la diffusion de la presse
 
-### Indicateur 180-2.1 : Diffusion des titres aidés
-
 <!-- tableau id=p011-t644 pages=11 -->
-Indicateur 180-2.1 : Diffusion des titres aidés
+- **Titre** : Indicateur 180-2.1 : Diffusion des titres aidés
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 180) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -186,10 +182,8 @@ Indicateur 180-2.1 : Diffusion des titres aidés
 | Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces | M d’ex. | 191 |
 <!-- /tableau -->
 
-### Indicateur 180-2.2 : Développement du portage de la presse
-
 <!-- tableau id=p011-t734 pages=11 -->
-Indicateur 180-2.2 : Développement du portage de la presse
+- **Titre** : Indicateur 180-2.2 : Développement du portage de la presse
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 180) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -201,10 +195,8 @@ Indicateur 180-2.2 : Développement du portage de la presse
 
 ### OBJECTIF : Développer la présence française et francophone dans le paysage audiovisuel mondial
 
-### Indicateur 115-2.1 : Audience réelle
-
 <!-- tableau id=p012-t176 pages=12 -->
-Indicateur 115-2.1 : Audience réelle
+- **Titre** : Indicateur 115-2.1 : Audience réelle
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 115) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -345,10 +337,8 @@ Le renforcement du contrôle de la régularité et de l'évaluation de l'efficac
 <!-- p. 18 -->
 <!-- entete-page: 18 Presse Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p018-t150 pages=18 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -381,7 +371,7 @@ La cible retenue pour chaque indicateur correspond à l’objectif qui a été f
 ### INDICATEUR 1.1 : Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p019-t458 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -396,7 +386,7 @@ Les marchés à fort potentiel de croissance sont l’Amérique du Nord, le Moye
 ### INDICATEUR 1.2 : Chiffre d’affaires et résultat net de l’AFP
 
 <!-- tableau id=p019-t670 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,7 +467,7 @@ A l'origine, la prévision pour l'année 2012 du nombre de titres d'IPG et du no
 ### INDICATEUR 3.1 : Nombre de titres d’information politique et générale
 
 <!-- tableau id=p022-t307 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -504,7 +494,7 @@ Avec un taux de 39 %, le bénéfice des aides indirectes demeure en revanche moi
 ### INDICATEUR 4.1 : Effet de levier des aides directes d’investissement à la presse
 
 <!-- tableau id=p023-t341 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -520,7 +510,7 @@ L’effet de levier des aides à l’investissement attribuées dans le cadre de
 ### INDICATEUR 4.2 : Part de l’aide publique globale accordée à la presse d’information politique et générale
 
 <!-- tableau id=p023-t559 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -539,10 +529,8 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t254 pages=24 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -551,10 +539,8 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 | Total |  | 119 621 014 | 396 465 620 | 516 086 634 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t392 pages=24 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -568,10 +554,8 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t255 pages=25 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -580,10 +564,8 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 | Total |  | 117 505 908 | 268 314 134 | 385 820 042 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t385 pages=25 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -595,10 +577,8 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 <!-- p. 26 -->
 <!-- entete-page: 26 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t237 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -620,10 +600,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (3)
-
-<!-- tableau id=p027-t342 pages=27 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+<!-- tableau id=p027-t342 pages=27 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -649,10 +628,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- p. 28 -->
 <!-- entete-page: 28 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p028-t137 pages=28 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p028-t137 pages=28 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -669,10 +647,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t221 pages=29 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,10 +660,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- p. 30 -->
 <!-- entete-page: 30 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p030-t170 pages=30 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -746,10 +720,8 @@ AE nouvelles en 2013
 
 Totaux 516 086 634 27 798 527 14 190 291 11 721 833
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p030-t500 pages=30 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -768,7 +740,7 @@ S’agissant des aides à la presse, l’écart entre la consommation d’AE et 
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 31 -->
 
 <!-- tableau id=p031-t151 pages=31 -->
-Les estimations de CP pour 2014, 2015 et au-delà de 2015 sur les engagements non couverts au 31 décembre 2012 se ventilent de la façon suivante :
+- **Titre** : Les estimations de CP pour 2014, 2015 et au-delà de 2015 sur les engagements non couverts au 31 décembre 2012 se ventilent de la façon suivante :
 
 | En M€ | Estimation des CP 2014 sur engagements non couverts au 31/12/2012 | Estimation des CP 2015 sur engagements non couverts au 31/12/2012 | Estimation du montant maximal de CP nécessaires après 2015 pour couvrir les engagements non couverts au 31/12/2012 | Prévision du solde des engagements non couverts par des CP au 31/12/2012 * |
 | --- | --- | --- | --- | --- |
@@ -790,7 +762,7 @@ Les échéanciers de paiement des trois sections du fonds stratégique pour le d
 ### ACTION n° 01 Relations financières avec l’AFP
 
 <!-- tableau id=p032-t213 pages=32 -->
-23,2 %
+- **Titre** : 23,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -806,10 +778,8 @@ Un nouveau COM, signé le 18 décembre 2008, qui lie l’État et l’AFP jusqu�
 
 2013 verra se tenir les négociations sur le nouveau COM de l'AFP qui visera toujours l'amélioration des performances demandées à l'Agence. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p032-t620 pages=32 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -824,7 +794,7 @@ Le contrat d’objectifs et de moyens (COM) qui lie l’État et l’Agence Fran
 ### ACTION n° 02 Aides à la presse
 
 <!-- tableau id=p033-t159 pages=33 -->
-76,8 %
+- **Titre** : 76,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -839,10 +809,8 @@ Cette action regroupe les crédits du programme consacrés aux aides directes à
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p034-t197 pages=34 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -938,7 +906,7 @@ L’aide aux quotidiens locaux d’information politique et générale à faible
 L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens locaux répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales. L’aide attribuée au titre de la 2e section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la 1ère section mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal. Le total des crédits pour financer l’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces est fixé à 1,4 M€ en 2013.
 
 <!-- tableau id=p037-t513 pages=37 -->
-Si le nombre de bénéficiaires devait rester stable en 2013 par rapport à 2011, soit 16 bénéficiaires, le montant moyen de l’aide serait de 87 500 €.
+- **Titre** : Si le nombre de bénéficiaires devait rester stable en 2013 par rapport à 2011, soit 16 bénéficiaires, le montant moyen de l’aide serait de 87 500 €.
 
 |  | Nombre de bénéficiaires (prévisions 2013) | Aide versée (prévisions 2013) | Montant moyen de l’aide (prévisions 2013) |
 | --- | --- | --- | --- |
@@ -1044,7 +1012,7 @@ CP sur engagements antérieurs à 2012 – Aide à la modernisation de la presse
 Engagements antérieurs à
 
 <!-- tableau id=p041-t313 pages=41 -->
-2010 Engagements 2011 Engagements 2012
+- **Titre** : 2010 Engagements 2011 Engagements 2012
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1064,7 +1032,7 @@ CP sur engagements antérieurs à 2012 – Services de presse en ligne
 Engagements
 
 <!-- tableau id=p041-t556 pages=41 -->
-2010 Engagements 2011 Engagements 2012
+- **Titre** : 2010 Engagements 2011 Engagements 2012
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1093,7 +1061,7 @@ e section du fonds stratégique pour le développement de la presse, dédiée au
 e section
 
 <!-- tableau id=p042-t211 pages=42 -->
-CP sur engagements antérieurs à 2012 – 3
+- **Titre** : CP sur engagements antérieurs à 2012 – 3
 
 |  | Engagements 2012 |
 | --- | --- |
@@ -1109,7 +1077,7 @@ e section. En effet, compte tenu de la mise en place du fonds stratégique en 20
 Enfin, le tableau ci-après correspond aux estimations de décaissements de CP sur les engagements qui seront pris en 2013 au titre du nouveau fonds stratégique pour le développement de la presse :
 
 <!-- tableau id=p042-t417 pages=42 -->
-CP sur engagements 2013 –Fonds stratégique pour le développement de la presse
+- **Titre** : CP sur engagements 2013 –Fonds stratégique pour le développement de la presse
 
 |  | re section AE 2013 1 | e section AE 2013 2 | e section AE 2013 3 | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -1156,10 +1124,8 @@ P224 Transmission des savoirs et démocratisation de la culture
 <!-- p. 44 -->
 <!-- entete-page: 44 Presse Programme n° 180 ANALYSE DES COÛTS PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p044-t171 pages=44 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1289,7 +1255,7 @@ La diffusion du patrimoine écrit et documentaire auprès du public constitue un
 ### INDICATEUR 1.1 : Fréquentation des bibliothèques
 
 <!-- tableau id=p050-t651 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1310,7 +1276,7 @@ Concernant la Bpi, on note qu’après une augmentation du nombre d’entrées e
 ### INDICATEUR 1.2 : Amélioration de l’accès au document écrit
 
 <!-- tableau id=p051-t312 pages=51 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1335,7 +1301,7 @@ La diversité, la vitalité, l'exigence et la plus large diffusion possible de l
 ### INDICATEUR 2.1 : Renouvellement de la création éditoriale
 
 <!-- tableau id=p052-t197 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,7 +1316,7 @@ Précédemment intitulé « Renouvellement des bénéficiaires des dispositifs d
 ### INDICATEUR 2.2 : Part de marché des librairies indépendantes
 
 <!-- tableau id=p052-t489 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1369,7 +1335,7 @@ Une des conséquences majeures de la crise qui affecte le secteur de la musique 
 ### INDICATEUR 3.1 : Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées
 
 <!-- tableau id=p053-t247 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1387,10 +1353,8 @@ Mode de calcul de l'indicateur : N1 / N2 avec : N1 = Nombre de nouvelles product
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t254 pages=54 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1399,10 +1363,8 @@ Mode de calcul de l'indicateur : N1 / N2 avec : N1 = Nombre de nouvelles product
 | Total |  | 210 658 292 | 6 811 900 | 43 145 808 | 260 616 000 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t384 pages=54 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1416,10 +1378,8 @@ Mode de calcul de l'indicateur : N1 / N2 avec : N1 = Nombre de nouvelles product
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t255 pages=55 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1428,10 +1388,8 @@ Mode de calcul de l'indicateur : N1 / N2 avec : N1 = Nombre de nouvelles product
 | Total |  | 215 867 292 |  | 43 514 558 | 259 381 850 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p055-t385 pages=55 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,10 +1401,8 @@ Mode de calcul de l'indicateur : N1 / N2 avec : N1 = Nombre de nouvelles product
 <!-- p. 56 -->
 <!-- entete-page: 56 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p056-t237 pages=56 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1469,10 +1425,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p057-t221 pages=57 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1484,10 +1438,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 58 -->
 <!-- entete-page: 58 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p058-t170 pages=58 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -1545,7 +1497,7 @@ AE nouvelles en 2013
 260 616 000 252 082 615 7 493 635 1 039 750 0
 
 <!-- tableau id=p058-t481 pages=58 -->
-Totaux 268 000 000 8 909 585 1 039 750 0
+- **Titre** : Totaux 268 000 000 8 909 585 1 039 750 0
 
 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2013 demandés sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2014 sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2015 sur AE nouvelles en 2013 / AE 2013 | CP au delà de 2015 sur AE nouvelles en 2013/AE 2013 |
 | --- | --- | --- | --- | --- |
@@ -1578,7 +1530,7 @@ L'évaluation des engagements non couverts par des paiements au 31/12/2012, soit
 ### ACTION n° 01 Livre et lecture
 
 <!-- tableau id=p060-t213 pages=60 -->
-95,2 %
+- **Titre** : 95,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1609,7 +1561,7 @@ La Bpi est une bibliothèque de référence insérée au sein du Centre national
 <!-- entete-page: 62 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p062-t137 pages=62 -->
-Les crédits de l’action « Livre et lecture » sont répartis au sein de 4 sous-actions, comme suit :
+- **Titre** : Les crédits de l’action « Livre et lecture » sont répartis au sein de 4 sous-actions, comme suit :
 
 | AE | Fonctionnement courant (catégorie 31) | Subvention pour charge de service public (catégorie 32) | Investissement (titre 5) | Intervention (titre 6) | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -1627,10 +1579,8 @@ Les crédits de l’action « Livre et lecture » sont répartis au sein de 4 so
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t476 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1661,10 +1611,8 @@ Total 210 413 192 210 413 192
 
 Les crédits de fonctionnement et d'investissement concernant la Bibliothèque nationale de France (BnF) sont intégrés au sein de la sous-action 1 « Bibliothèque nationale de France ». Les crédits de fonctionnement et d'investissement concernant la Bibliothèque publique d’information (Bpi) sont intégrés à la sous-action 3 « Développement de la lecture et des collections ». Depuis 2011, la subvention d’investissement intègre 25 812 € de crédits recherche tandis que la subvention de fonctionnement comprend un montant de 180 k€ lié à la re-facturation des charges locatives par le CNAC GP. Pour retrouver le détail des subventions des opérateurs, il convient de se reporter à la partie « Opérateurs ».
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p063-t280 pages=63 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1687,10 +1635,8 @@ Ces crédits, intégrés au sein de la sous-action 2 « Quadrilatère Richelieu 
 <!-- p. 64 -->
 <!-- entete-page: 64 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t154 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1789,7 +1735,7 @@ Ces crédits ont principalement vocation à alimenter :
 ### ACTION n° 02 Industries culturelles
 
 <!-- tableau id=p067-t159 pages=67 -->
-4,8 %
+- **Titre** : 4,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1804,10 +1750,8 @@ Cette action finance un ensemble de politiques transversales en faveur du dével
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p068-t193 pages=68 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1821,10 +1765,8 @@ SOUS-ACTION 01 : SOUTIEN DANS LE DOMAINE DE LA MUSIQUE ENREGISTREE Crédits cent
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p069-t221 pages=69 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1836,10 +1778,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 A partir de 2013, les subventions d'investissements auparavant versées sous forme de subventions pour charges de service public, sont versées sous forme de dotations en fonds propres aux opérateurs. L’ensemble des crédits est imputé par erreur en subventions pour charges de service public en 2013. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p069-t460 pages=69 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1864,19 +1804,17 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 | CNL - Centre national du livre | 17 | 18 | 18 |
 | Total | 228 | 228 | 227 |
 
-* à compter de 2011 uniquement. En 2009 et 2010, les ETPT étaient rémunérés par le Programme 131.
+- **Note** : * à compter de 2011 uniquement. En 2009 et 2010, les ETPT étaient rémunérés par le Programme 131.
 <!-- /tableau -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p070-t252 pages=70 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 | LFI 2012* › Emplois sous plafond en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous plafond en ETP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 726 |  |  |  |  | -34 | 2 692 |
 
-* Plafond voté en LFI 2012 ou le cas échéant en LFR
+- **Note** : * Plafond voté en LFI 2012 ou le cas échéant en LFR
 <!-- /tableau -->
 
 <!-- p. 71 -->
@@ -1899,7 +1837,7 @@ Missions La Bibliothèque nationale de France (BnF), établissement public à ca
 | › Coût d'un jour de fonctionnement | 533 356 € |
 | › Part de l'investissement pris en charge par l'État* | 37,6 % |
 
-* Avec la subvention CNL Perspectives 2013
+- **Note** : * Avec la subvention CNL Perspectives 2013
 <!-- /tableau -->
 
 Les principaux enjeux de l'année 2013 seront au nombre de trois :
@@ -1912,10 +1850,9 @@ Les principaux enjeux de l'année 2013 seront au nombre de trois :
 
 Par ailleurs, la BnF mettra en œuvre le schéma pluriannuel de stratégie immobilière, discuté en 2011 avec ses tutelles et qui doit conduire à une rationalisation progressive de son parc immobilier. La BnF travaillera notamment sur le développement de la gestion dynamique des collections, qui implique une réflexion sur les collections conservées à Paris intra-muros et celles délocalisées en Ile-de-France.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p072-t488 pages=72 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p072-t488 pages=72 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1941,7 +1878,7 @@ L'établissement participant à l'effort général de réduction des dépenses p
 ### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p073-t155 pages=73 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1958,7 +1895,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p073-t345 pages=73 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1974,8 +1911,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p073-t561 pages=73 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p073-t561 pages=73 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1986,10 +1924,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | Total | 133 476 | 61 197 |  | 39 008 | 233 681 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p073-t694 pages=73 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -2007,10 +1943,9 @@ La baisse du plafond d'emploi correspond à la contribution de l'établissement 
 
 La Bibliothèque publique d'information est un établissement public national à caractère administratif placé sous la tutelle du ministère de la culture et de la communication (direction générale des médias et des industries culturelles - service du livre et de la lecture). C’est un organisme associé du Centre national d'art et de culture Georges Pompidou. Conformément au décret constitutif de 1976, la Bibliothèque publique d'information (Bpi) est une bibliothèque encyclopédique et multimédia accessible gratuitement et sans formalités, qui met à la disposition de tout public des ressources documentaires françaises et étrangères de toute nature à des fins de culture et de loisir, d’information et de formation. Elle offre à la fois des services sur place et à distance, en ligne. Au titre de son statut de bibliothèque nationale, elle coopère avec le réseau des bibliothèques publiques françaises et certains établissements étrangers. Elle participe également aux activités culturelles du Centre Pompidou.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p074-t340 pages=74 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p074-t340 pages=74 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2021,10 +1956,8 @@ FINANCEMENT DE L’ÉTAT
 | Total | 8 354 | 8 354 | 7 056 | 7 056 | 7 055 | 7 055 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p074-t503 pages=74 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -2049,10 +1982,9 @@ La Cinémathèque française, association loi 1901, a pour objet de favoriser, a
 
 - d'être un centre de ressources sur l’art cinématographique dans ses dimensions esthétique, historique, technique, économique et sociologique, par l’accès aux collections et l’offre de services documentaires.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p075-t207 pages=75 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p075-t207 pages=75 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2066,7 +1998,7 @@ A compter de 2012, le financement de la Cinémathèque est intégralement assur�
 ### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p075-t394 pages=75 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2083,7 +2015,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p075-t583 pages=75 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois › Insuffisance d'autofinancement | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources › Capacité d'autofinancement | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2099,10 +2031,8 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- p. 76 -->
 <!-- entete-page: 76 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2013 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p076-t137 pages=76 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -2156,10 +2086,9 @@ La ressource nette totale du CNL se trouve ainsi plafonnée à 33,5M€ (34,7M�
 
 Comme en 2012, le Cnl entend poursuivre les réformes engagées, autour de trois principes : ouverture et visibilité de ses actions en France et à l’étranger ; cohérence et adaptabilité de ses interventions aux enjeux globaux du secteur ; efficience et évaluation de ses dispositifs envers sa tutelle et ses partenaires naturels. Depuis 2004, le CNL ne perçoit plus de subventions de fonctionnement du ministère de tutelle. La subvention mise en place au titre des transferts de compétence intervenus en 2009 entre l’administration centrale et le CNL, qui représentait 2,8 M€ en loi de finances 2012, n'est pas reconduite en inscription initiale pour 2013 ; le périmètre de ce transfert de compétences et les modalités de son financement ont en effet vocation à être réexaminés, au vu notamment des conclusions de travaux et de concertations actuellement en cours, qui sont attendues fin 2012.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p077-t553 pages=77 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p077-t553 pages=77 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2179,7 +2108,7 @@ L’écart entre le montant voté en LFI et celui inscrit dans le tableau primit
 ### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p078-t155 pages=78 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2196,7 +2125,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p078-t345 pages=78 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2212,8 +2141,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p078-t561 pages=78 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p078-t561 pages=78 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2263,10 +2193,8 @@ P224 Transmission des savoirs et démocratisation de la culture
 <!-- p. 80 -->
 <!-- entete-page: 80 Livre et industries culturelles Programme n° 334 ANALYSE DES COÛTS PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p080-t171 pages=80 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2389,7 +2317,7 @@ La part du budget du FSER consacrée aux subventions sélectives traduit le cara
 ### INDICATEUR 1.1 : Contribution des subventions sélectives à l’expression radiophonique locale
 
 <!-- tableau id=p085-t608 pages=85 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2423,7 +2351,7 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 ### INDICATEUR 2.1 : Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- tableau id=p086-t405 pages=86 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2445,10 +2373,8 @@ Source des données : DGMIC.
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p087-t254 pages=87 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -2457,10 +2383,8 @@ Source des données : DGMIC.
 | Total |  | 116 000 | 285 248 864 | 285 364 864 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p087-t392 pages=87 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -2474,10 +2398,8 @@ Source des données : DGMIC.
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p088-t255 pages=88 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2487,10 +2409,8 @@ Source des données : DGMIC.
 | Total |  | 116 000 | 452 858 391 | 452 974 391 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t413 pages=88 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2503,10 +2423,8 @@ Source des données : DGMIC.
 <!-- p. 89 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 89 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p089-t237 pages=89 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -2527,10 +2445,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p090-t342 pages=90 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p090-t342 pages=90 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -2553,10 +2470,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p091-t221 pages=91 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2568,10 +2483,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- p. 92 -->
 <!-- entete-page: 92 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p092-t170 pages=92 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -2629,7 +2542,7 @@ AE nouvelles en 2013
 285 364 864 285 364 864 0 0 0
 
 <!-- tableau id=p092-t481 pages=92 -->
-Totaux 285 364 864 0 0 0
+- **Titre** : Totaux 285 364 864 0 0 0
 
 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2013 demandés sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2014 sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2015 sur AE nouvelles en 2013 / AE 2013 | CP au delà de 2015 sur AE nouvelles en 2013/AE 2013 |
 | --- | --- | --- | --- | --- |
@@ -2644,7 +2557,7 @@ Totaux 285 364 864 0 0 0
 ### ACTION n° 01 France Télévisions
 
 <!-- tableau id=p093-t213 pages=93 -->
-89,8 %
+- **Titre** : 89,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2654,10 +2567,8 @@ Totaux 285 364 864 0 0 0
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p093-t360 pages=93 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2674,7 +2585,7 @@ Cette baisse des crédits budgétaires est portée par l’action « France Tél
 Pour 2013, il est ainsi proposé d’allouer à France Télévisions une dotation totale de ressources publiques de 2 453,3 M€ HT, en baisse de 2,3 % par rapport à la LFI 2012, répartie comme suit : 256,4 M€ à partir du programme 313 du budget général et 2 197,0 M€ HT (2 243,1 M€ TTC) à partir du programme 841 du compte de concours financiers « Avances à l’audiovisuel public ». ACTION n° 03 Soutien à l’expression radiophonique locale
 
 <!-- tableau id=p093-t697 pages=93 -->
-10,2 %
+- **Titre** : 10,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2701,10 +2612,8 @@ Depuis le 27 février 2007, l’aide publique aux radios locales associatives es
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p094-t575 pages=94 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2720,10 +2629,8 @@ Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’étu
 <!-- p. 95 -->
 <!-- entete-page: PLF 2013 Contribution à l’audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 95 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p095-t154 pages=95 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2792,10 +2699,8 @@ de la culture
 <!-- p. 97 -->
 <!-- entete-page: PLF 2013 Contribution à l’audiovisuel et à la diversité radiophonique ANALYSE DES COÛTS Programme n° 313 97 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p097-t175 pages=97 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2917,10 +2822,8 @@ Créée en 1984, la chaîne généraliste francophone est l’expression d’un 
 
 Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Internationale) est détenue à 51 % par les partenaires marocains (à 25,5 % par la Banque marocaine du commerce extérieur et à 25,5 % par le SFG) et à 49 % par la France, par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT). Cette radio bilingue franco-marocaine diffuse au Maroc et en Algérie des programmes d’information et de divertissement. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-### OBJECTIF 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
-
 <!-- tableau id=p103-t626 pages=103 -->
-OBJECTIF 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
+- **Titre** : OBJECTIF 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
 |  |  |
 | --- | --- |
@@ -2951,7 +2854,7 @@ Les ressources publiques affectées aux entités de l’audiovisuel extérieur d
 ### INDICATEUR 1.1 : Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p104-t526 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2977,7 +2880,7 @@ Sources des données : Audiovisuel extérieur de la France et TV5 Monde.
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 105 -->
 
 <!-- tableau id=p105-t125 pages=105 -->
-Indicateur de suivi 1-1-1 : Pour RFI, volume d’heures produites pour la diffusion sur RFI, rapporté au total des effectifs permanents
+- **Titre** : Indicateur de suivi 1-1-1 : Pour RFI, volume d’heures produites pour la diffusion sur RFI, rapporté au total des effectifs permanents
 
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3104,7 +3007,7 @@ TV5 Monde : TNS SOFRES-Africascope pour l’Afrique francophone / EMS pour l’E
 <!-- entete-page: 108 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- tableau id=p108-t125 pages=108 -->
-Indicateur de suivi 2-1-1 : Pour France 24, notoriété totale
+- **Titre** : Indicateur de suivi 2-1-1 : Pour France 24, notoriété totale
 
 | Notoriété totale - Populations leaders d’opinion › Afrique francophone (TNS Sofres – Africascope- Cadres & Dirigeants) | Unité › % | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3144,7 +3047,7 @@ d) Égypte :
 TNS Sofres Baromètre France 24 – Leaders d'opinion.
 
 <!-- tableau id=p108-t476 pages=108 -->
-Indicateur de suivi 2-1-2 : pour TV5 Monde, notoriété totale
+- **Titre** : Indicateur de suivi 2-1-2 : pour TV5 Monde, notoriété totale
 
 | Notoriété totale › Afrique francophone (TNS-Sofres / Africascope – cible 15 ans et +) | Unité › % | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3170,7 +3073,7 @@ Afrique : TNS Sofres/Africascope. Cible : cadres et dirigeants Maghreb : TNS Sof
 ### INDICATEUR 2.2 : Nombre de visites des sites Internet
 
 <!-- tableau id=p108-t740 pages=108 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3197,7 +3100,7 @@ Sources des données : Digital Analytix de ComScore
 ### INDICATEUR 2.3 : Consommation de l’offre de programmes délinéarisés
 
 <!-- tableau id=p109-t305 pages=109 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3267,7 +3170,7 @@ Pour les exercices 2012 et 2013, les indicateurs de gestion prennent en compte l
 ### INDICATEUR 3.1 : Part des ressources propres dans les ressources totales
 
 <!-- tableau id=p110-t632 pages=110 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3295,7 +3198,7 @@ TV5 Monde : les ressources propres développées par TV5MONDE sont constituées 
 Sources des données : Audiovisuel extérieur de la France, TV5 Monde.
 
 <!-- tableau id=p111-t266 pages=111 -->
-Indicateur de suivi 3-1-1 : Pour TV5MONDE, Part des « ressources propres élargies »
+- **Titre** : Indicateur de suivi 3-1-1 : Pour TV5MONDE, Part des « ressources propres élargies »
 
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 | Prévision actualisée 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3313,7 +3216,7 @@ La part de financement de TV5 Monde ne faisant pas appel à la contribution publ
 ### INDICATEUR 3.2 : Part des charges de personnel dans les charges d’exploitation
 
 <!-- tableau id=p111-t430 pages=111 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3344,7 +3247,7 @@ Sources de données : Audiovisuel Extérieur de la France et TV5 Monde.
 <!-- entete-page: 112 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- tableau id=p112-t125 pages=112 -->
-Indicateur de suivi 3-2-1 : Part de l’emploi non permanent dans l’emploi total
+- **Titre** : Indicateur de suivi 3-2-1 : Part de l’emploi non permanent dans l’emploi total
 
 | Audiovisuel Extérieur de la France | Unité › % | Réalisation 2008 n.a. | Réalisation 2009 n.a. | Réalisation 2010 n.a. | Réalisation 2011 n.a. |
 | --- | --- | --- | --- | --- | --- |
@@ -3361,7 +3264,7 @@ La part de l’emploi non permanent dans l’emploi total est égale à la masse
 Sources des données : Audiovisuel Extérieur de la France et TV5 Monde.
 
 <!-- tableau id=p112-t263 pages=112 -->
-Indicateur de suivi 3-2-2 : Nombre d'ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-2-2 : Nombre d'ETP permanents et non permanents
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 (bp) |
 | --- | --- | --- | --- | --- | --- |
@@ -3390,7 +3293,7 @@ Sources des données : Audiovisuel Extérieur de la France et TV5 Monde.
 ### INDICATEUR 3.3 : Part des frais généraux dans les charges d’exploitation
 
 <!-- tableau id=p112-t665 pages=112 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3423,10 +3326,8 @@ Sources des données : Audiovisuel Extérieur de la France et TV5 Monde.
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p114-t254 pages=114 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -3434,10 +3335,8 @@ Sources des données : Audiovisuel Extérieur de la France et TV5 Monde.
 | Total |  | 149 437 827 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p114-t372 pages=114 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -3450,10 +3349,8 @@ Sources des données : Audiovisuel Extérieur de la France et TV5 Monde.
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p115-t255 pages=115 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -3461,10 +3358,8 @@ Sources des données : Audiovisuel Extérieur de la France et TV5 Monde.
 | Total |  | 150 087 308 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p115-t372 pages=115 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -3475,10 +3370,8 @@ Sources des données : Audiovisuel Extérieur de la France et TV5 Monde.
 <!-- p. 116 -->
 <!-- entete-page: 116 Action audiovisuelle extérieure Programme n° 115 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p116-t237 pages=116 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -3493,10 +3386,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p117-t221 pages=117 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3507,10 +3398,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 118 -->
 <!-- entete-page: 118 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p118-t170 pages=118 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -3569,10 +3458,8 @@ AE nouvelles en 2013
 
 Totaux 149 437 827 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p118-t500 pages=118 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3586,10 +3473,8 @@ Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Action audiovisuelle extérieure
-
 <!-- tableau id=p119-t213 pages=119 -->
-ACTION n° 01 Action audiovisuelle extérieure
+- **Titre** : ACTION n° 01 Action audiovisuelle extérieure
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -3599,10 +3484,8 @@ ACTION n° 01 Action audiovisuelle extérieure
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p119-t360 pages=119 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

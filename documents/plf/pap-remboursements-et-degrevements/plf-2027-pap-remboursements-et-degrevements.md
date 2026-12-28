@@ -338,7 +338,7 @@ La réalisation de cet objectif, qui doit concilier les intérêts des entrepris
 #### 1.1 – Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours
 
 <!-- tableau id=p018-t482 pages=18 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -373,7 +373,7 @@ Sur le premier semestre de 2026, le niveau national de l’indicateur s’établ
 #### 1.2 – Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p019-t489 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -406,7 +406,7 @@ Si l’objectif fixé à 60 jours n’est pas atteint, le niveau actuel de 66,3 
 #### 1.3 – Taux net de réclamations contentieuses en matière d'IR et de prélèvement à la source (PAS) des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- tableau id=p020-t384 pages=20 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,10 +438,8 @@ Au terme du premier semestre 2026, l’indicateur s’établit à 96,2 %, en hau
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p021-t267 pages=21-22 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -505,10 +503,8 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- p. 23 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p023-t136 pages=23 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -569,10 +565,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 24 -->
 <!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p024-t236 pages=24 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -590,10 +584,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 140 193 417 535 |  | 140 193 417 535 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p024-t549 pages=24 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -620,10 +612,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p026-t254 pages=26-27 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -668,20 +658,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p028-t296 pages=28 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 2 019 947 | 0 | 141 174 362 742 | 141 174 362 742 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p028-t413 pages=28 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -702,10 +688,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 #### ACTION (76,5 %)
 
-#### 11 – Remboursements et restitutions liés à la mécanique de l'impôt
-
 <!-- tableau id=p029-t213 pages=29 -->
-11 – Remboursements et restitutions liés à la mécanique de l'impôt
+- **Titre** : 11 – Remboursements et restitutions liés à la mécanique de l'impôt
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -783,10 +767,8 @@ En 2025, la dépense de la sous-action 11-06 s’est élevée à 0,5 Md€. Elle
 
 #### ACTION (13,5 %)
 
-#### 12 – Remboursements et dégrèvements liées à des politiques publiques
-
 <!-- tableau id=p032-t172 pages=32 -->
-12 – Remboursements et dégrèvements liées à des politiques publiques
+- **Titre** : 12 – Remboursements et dégrèvements liées à des politiques publiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -847,10 +829,8 @@ Cette sous-action retrace les remboursements de l’accise sur les gaz. Ces tran
 
 #### SOUS-ACTION
 
-#### 12.06 – Contribution pour l'audiovisuel public
-
 <!-- tableau id=p033-t494 pages=33 -->
-12.06 – Contribution pour l'audiovisuel public
+- **Titre** : 12.06 – Contribution pour l'audiovisuel public
 
 |  |
 | --- |
@@ -881,10 +861,8 @@ En 2025, les dépenses de la sous-action se sont élevées à 1,7 Md€. Elles s
 
 #### ACTION (10,0 %)
 
-#### 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat
-
 <!-- tableau id=p034-t526 pages=34 -->
-13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat
+- **Titre** : 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1088,7 +1066,7 @@ L’objectif est d’assurer un service de qualité pour l’usager, en minimisa
 #### 1.1 – Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- tableau id=p041-t569 pages=41 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1118,7 +1096,7 @@ Ce résultat, légèrement supérieur à celui obtenu en 2024 (97,3 %), témoign
 #### 1.2 – Montant annuel des dégrèvements contentieux consécutifs à une erreur d'attribution de taxes foncières
 
 <!-- tableau id=p043-t186 pages=43 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1148,10 +1126,8 @@ Ainsi la cible de 350 M€ est donc maintenue pour les exercices 2027 et suivant
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p044-t267 pages=44 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1175,10 +1151,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 4 312 420 666 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p044-t550 pages=44 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1205,10 +1179,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 45 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p045-t236 pages=45 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1222,10 +1194,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 4 312 420 666 |  | 4 312 420 666 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p045-t511 pages=45 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1246,10 +1216,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p046-t254 pages=46 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1271,20 +1239,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p047-t296 pages=47 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | -780 523 | 0 | 4 426 000 000 | 4 426 000 000 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p047-t413 pages=47 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -1305,10 +1269,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 #### ACTION (29,6 %)
 
-#### 01 – Contribution économique territoriale et autres impôts économiques
-
 <!-- tableau id=p048-t208 pages=48 -->
-01 – Contribution économique territoriale et autres impôts économiques
+- **Titre** : 01 – Contribution économique territoriale et autres impôts économiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1342,10 +1304,8 @@ La dépense 2027 est attendue à 1,3 Md€, dont 0,9 Md€ de plafonnement selon
 
 #### ACTION (43,9 %)
 
-#### 02 – Taxes foncières
-
 <!-- tableau id=p049-t262 pages=49 -->
-02 – Taxes foncières
+- **Titre** : 02 – Taxes foncières
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1365,10 +1325,8 @@ La dépense de l’action 02 s’est élevée à 1,9 Md€ en 2025. Relativement
 
 #### ACTION (10,2 %)
 
-#### 03 – Taxe d'habitation
-
 <!-- tableau id=p049-t660 pages=49 -->
-03 – Taxe d'habitation
+- **Titre** : 03 – Taxe d'habitation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1395,10 +1353,8 @@ Ce plan a permis une baisse progressive des montants dégrevés. Ainsi, la dépe
 
 #### ACTION (16,2 %)
 
-#### 04 – Admission en non-valeur d'impôts locaux
-
 <!-- tableau id=p050-t484 pages=50 -->
-04 – Admission en non-valeur d'impôts locaux
+- **Titre** : 04 – Admission en non-valeur d'impôts locaux
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

@@ -53,10 +53,8 @@ Source : Cour des comptes d’après Chorus
 
 ## Synthèse
 
-###### Tableau n° 1 : les chiffres clés de la mission au 31 décembre 2021 (en M€)
-
 <!-- tableau id=p003-t253 pages=3 -->
-Tableau n° 1 : les chiffres clés de la mission au 31 décembre 2021 (en M€)
+- **Titre** : Tableau n° 1 : les chiffres clés de la mission au 31 décembre 2021 (en M€)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -66,9 +64,9 @@ Tableau n° 1 : les chiffres clés de la mission au 31 décembre 2021 (en M€)
 | CP votés en LFI depuis 2017 | 1 153 | 1 940 | 3 008 | 1 500 | 563 | 8 164 |
 | CP exécutés depuis 2017 | 840 | 2 025 | 3 054 | 1 500 | 565 | 7 984 |
 | Décaissements (Au troisième trimestre de l’année 2021) | 336 | 854 | 667 | 0 | 0 | 1 857 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus et SGPI – annexe n° 8. Durant les exercices 2017-2021, il y a eu des redéploiements et des transferts d’AE et de CP en gestion et loi de finances rectificatives expliquant que les AE et CP exécutés peuvent être supérieurs aux votés.
+- **Source** : Cour des comptes d’après données Chorus et SGPI – annexe n° 8. Durant les exercices 2017-2021, il y a eu des redéploiements et des transferts d’AE et de CP en gestion et loi de finances rectificatives expliquant que les AE et CP exécutés peuvent être supérieurs aux votés.
+<!-- /tableau -->
 
 ###### Une augmentation significative des crédits de cette mission sans impact majeur sur ses modalités de gestion budgétaire
 
@@ -247,19 +245,17 @@ Trois modalités différentes de financement des actions des programmes de la mi
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 2 : répartition en % des modes de financement des crédits en AE ouverts par le PIA
-
 <!-- tableau id=p016-t219 pages=16 -->
-Tableau n° 2 : répartition en % des modes de financement des crédits en AE ouverts par le PIA
+- **Titre** : Tableau n° 2 : répartition en % des modes de financement des crédits en AE ouverts par le PIA
 
 | PIA | Montant d'AE ouvertes en LFI (Md€) | Subventions et dotations décennales (titre 6) | Avances remboursables (titre 7) | Prises de participation (titre 3) |
 | --- | --- | --- | --- | --- |
 | PIA 3 (2017) | 10,00 | 50,50% | 9,50% | 40,00% |
 | PIA 4 (2021) | 16,56 | 84,91% | 0,00% | 15,09% |
 | Total 2021 | 26,56 | 71,95% | 3,58% | 24,47% |
-<!-- /tableau -->
 
-Source : Programmes annuels de performance de la mission IA
+- **Source** : Programmes annuels de performance de la mission IA
+<!-- /tableau -->
 
 Ce sont les subventions et dotations décennales qui sont majoritairement mobilisées. Elles représentent 72 % des AE de la mission Investissements d’avenir ouverts depuis 2017 (5 Md€ d’AE ouvertes en 2017 dans le cadre du PIA 3 et 14 Md€ d’AE ouvertes en 2021 dans le cadre du PIA 414). Les dotations décennales sont venues se substituer aux dotations non consommables mobilisées dans le cadre des PIA 1 et 2, pour remédier aux défauts de ce système15.
 
@@ -527,10 +523,8 @@ La Cour rappelait dans son rapport d’observations définitives de 2021 précit
 
 Une série de graphiques en annexe n° 13 présente la répartition détaillée des crédits de la mission en 2021 par titre38. On relève en particulier le poids majoritaire, en budgétisation 2021, des dépenses d’intervention correspondant aux subventions et dotations décennales pour un montant de 2,78 Md€ sur un total de 3,98 Md€ (soit plus de 69 % des CP 2021).
 
-###### Tableau n° 3 : évolution des crédits votés de LFI 2020 à 2021 pour le PIA 3
-
 <!-- tableau id=p028-t440 pages=28 -->
-Tableau n° 3 : évolution des crédits votés de LFI 2020 à 2021 pour le PIA 3
+- **Titre** : Tableau n° 3 : évolution des crédits votés de LFI 2020 à 2021 pour le PIA 3
 
 | Crédits ouverts par programme | LFI 2020 | Prévisions échéancier PAP 2020 pour 2021 | LFI 2021 | Ecart en volume (M€) 2021/2020 | Ecart en % par rapport à 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -538,9 +532,9 @@ Tableau n° 3 : évolution des crédits votés de LFI 2020 à 2021 pour le PIA 3
 | 422 | 620 | 734 | 660 | 40 | 6,40% |
 | 423 | 1 020 | 690 | 874 | -146 | -14,31% |
 | Total | 2 057 | 1914 | 1 914 | -143 | -6,97% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après lois de finances initiales
+- **Source** : Cour des comptes d’après lois de finances initiales
+<!-- /tableau -->
 
 Les ouvertures de CP en LFI 2021 sont conformes à l’échéancier global publié dans le programme annuel de performance de la mission de 2020 pour le PIA 3, mais avec des redéploiements effectués entre programmes au profit du programme 423 dont les actions ont été largement sollicitées dans le contexte de crise sanitaire.
 
@@ -583,10 +577,8 @@ Des rétablissements de crédits issus des PIA 1 et 2 sont intervenus en cours d
 <!-- p. 31 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 31 -->
 
-###### Tableau n° 4 : des autorisations d’engagement ouvertes à l’exécution en 2021 (en M€)
-
 <!-- tableau id=p031-t206 pages=31 -->
-Tableau n° 4 : des autorisations d’engagement ouvertes à l’exécution en 2021 (en M€)
+- **Titre** : Tableau n° 4 : des autorisations d’engagement ouvertes à l’exécution en 2021 (en M€)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -607,9 +599,9 @@ Tableau n° 4 : des autorisations d’engagement ouvertes à l’exécution en 2
 | Solde des crédits ouverts et annulés (*) (a)+(b)+(c)+(d)+(e) | -318,00 | -80,00 | 242,00 | 12 500,00 | 4 071,13 | 16 415,13 |
 | Exécution (crédits consommés) | -318,00 | -80,00 | 242,00 | 10 500,00 | 3 750,00 | 14 094,00 |
 | Dont rétablissement de crédits | -70,00 | -5,50 | -132,00 | 0,00 | 0,00 | -207,50 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus, SGPI, LFI, LFR
+- **Source** : Cour des comptes d’après données Chorus, SGPI, LFI, LFR
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -657,10 +649,8 @@ Source : Cour des comptes depuis données Chorus
 
 La LFI 2017 a ouvert 10 Md€ en autorisations d’engagement pour les crédits du PIA 3. Cette enveloppe a évolué entre 2018 et 2021 du fait des redéploiements effectués via les rétablissements de crédits issus des PIA 1 et 2, des transferts ou annulations en faveur de la mission Culture, du compte de concours financiers (CCF) Prêts et avances à des organismes privés ou à des particuliers, programme 876 - Prêts octroyés dans le cadre des programmes des investissements d’avenir et de la mission interministérielle Recherche et Enseignement Supérieur (MIRES) pour atteindre un total de 10 461 M€ (tableau n° 4).
 
-###### Tableau n° 5 : évolution de l’enveloppe PIA 3 entre 2017 et 2021 (en M€)
-
 <!-- tableau id=p033-t593 pages=33 -->
-Tableau n° 5 : évolution de l’enveloppe PIA 3 entre 2017 et 2021 (en M€)
+- **Titre** : Tableau n° 5 : évolution de l’enveloppe PIA 3 entre 2017 et 2021 (en M€)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -668,9 +658,9 @@ Tableau n° 5 : évolution de l’enveloppe PIA 3 entre 2017 et 2021 (en M€)
 | PIA 1 & 2 |  | 34 | 475 | 38 | 72 | 619 |
 | 876 - CCF |  |  | 200 |  |  | 200 |
 | Total | 10 000 | 10 034 | 10 491 | 10 499 | 10 461 | 10 461 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Jaunes, NEB, PAP et LFRI des missions concernées
+- **Source** : Cour des comptes d’après Jaunes, NEB, PAP et LFRI des missions concernées
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -723,10 +713,8 @@ L’enveloppe du PIA 4 n’a donc pas évolué en 2021 de manière significative
 
 Les AE du PIA 3 ont été ouvertes en 2017 à hauteur de 10 Md€. La consommation des AE nécessite la signature et la publication des conventions entre l’État et les opérateurs pour chaque action. Le rythme de publication des conventions entre 2017 et 2020 a impacté celui de la consommation des AE (tableau n° 5).
 
-###### Tableau n° 6 : reports d’autorisations d’engagement 2017-2020
-
 <!-- tableau id=p036-t439 pages=36 -->
-Tableau n° 6 :  reports d’autorisations d’engagement 2017-2020
+- **Titre** : Tableau n° 6 :  reports d’autorisations d’engagement 2017-2020
 
 |  | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -734,9 +722,9 @@ Tableau n° 6 :  reports d’autorisations d’engagement 2017-2020
 | AE consommées (en M€) | 5 080 | 3 970 | 700 | 232 |
 | Reports (en M€) | 4 920 | 950 | 232 | 0 |
 | Taux de consommation des AE disponibles (%) | 50,80 | 90,50 | 97,50 | 100,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données SGPI
+- **Source** : Cour des comptes, d’après données SGPI
+<!-- /tableau -->
 
 À la fin de l’exercice 2017, 23 conventions avaient été publiées aboutissant à la consommation de 50,8 % des AE ouvertes. En 2018, un report anticipé de 3,5 Md€ était intervenu par arrêté du 25 janvier 2018, correspondant pour l’essentiel à des conventions signées en fin de gestion 2017, et un report complémentaire de 1,42 Md€ a fait l’objet d’un arrêté du 29 mars 2018. En 2019, un report de 950 M€50 est intervenu par arrêté du 13 mars 2019. La non publication de la convention concernant Territoires d’innovation pédagogique a entraîné le report en 2020 de 232 M€ par arrêté du 7 février 2020 pour le programme 421.
 
@@ -770,10 +758,8 @@ La mission Investissements d’avenir a fait l’objet de transferts en cours de
 
 Lors de l’exercice 2021, les lois de finances rectificatives 1 et 2 (LFR1 et LFR2) ont permis le redéploiement de 666 M€ en AE et 386 M€ en CP. Hors LFR, 36 M€ ont été redéployés en AE=CP (cf. tableau n° 6 et annexe n° 7).
 
-###### Tableau n° 7 : redéploiements bruts en LFR 1 et 2 en 2021 pour le PIA 3 et 4 (en M€)
-
 <!-- tableau id=p038-t468 pages=38 -->
-Tableau n° 7 : redéploiements bruts en LFR 1 et 2 en 2021 pour le PIA 3 et 4 (en M€)
+- **Titre** : Tableau n° 7 : redéploiements bruts en LFR 1 et 2 en 2021 pour le PIA 3 et 4 (en M€)
 
 | Prog | LFR 1 › Ouverture › AE | LFR 1 › Ouverture › CP | LFR 1 › Annulation › AE | LFR 1 › Annulation › CP | LFR 2 › Ouverture › AE | LFR 2 › Ouverture › CP | LFR 2 › Annulation › AE | LFR 2 › Annulation › CP | LFR 1 + LFR 2 › Total › AE | LFR 1 + LFR 2 › Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -785,9 +771,9 @@ Tableau n° 7 : redéploiements bruts en LFR 1 et 2 en 2021 pour le PIA 3 et 4 (
 | Total | 50 | 50 | 96 | 96 | 415 | 135 | 415 | 135 | -46 | -46 |
 | 190 | 46 | 46 |  |  |  |  |  |  | 46 | 46 |
 | 731 |  |  |  |  | 156 | 156 | 156 | 156 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI, projet de loi de finances rectificatives 1 et 2
+- **Source** : Cour des comptes d’après données SGPI, projet de loi de finances rectificatives 1 et 2
+<!-- /tableau -->
 
 La LFR1 permet le redéploiement de 96 M€ en AE=CP au travers d’une annulation de 50 M€ (AE=CP) sur le programme 422 et une ouverture de 4 M€ (AE=CP) sur le programme 423 et de 46 M€ (AE=CP) sur le programme 190 - Recherche dans le domaine de l’énergie, du développement et de la mobilité durable. Cela résulte de la combinaison des deux mouvements suivants :
 
@@ -830,10 +816,8 @@ Il est à noter qu’en cours de gestion, 500 M€ ont été réorientés vers l
 <!-- p. 41 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 41 -->
 
-###### Tableau n° 8 : ventilation des crédits du plan de relance au sein du PIA 4
-
 <!-- tableau id=p041-t206 pages=41 -->
-Tableau n° 8 : ventilation des crédits du plan de relance au sein du PIA 4
+- **Titre** : Tableau n° 8 : ventilation des crédits du plan de relance au sein du PIA 4
 
 | Axe du plan de relance | Mesure du plan de relance | Enveloppe du PIA consacrée au plan de relance en Md€ | Montant cible du PIA 4 sur 5 ans (2021-2026) | Imputation budgétaire |
 | --- | --- | --- | --- | --- |
@@ -854,9 +838,9 @@ Tableau n° 8 : ventilation des crédits du plan de relance au sein du PIA 4
 | › | supérieur, de recherche et de valorisation de la recherche |  | 4,25 |  |
 | › Montant total du volet structurel du PIA 4 |  | 4,50 | 7,50 |  |
 | › Montant total des enveloppes du PIA 4 au sein du plan de relance en comparaison au montant cible du PIA 4 |  | 11,0055 | 20,00 |  |
-<!-- /tableau -->
 
-Source : Données transmises par le SGPI
+- **Source** : Données transmises par le SGPI
+<!-- /tableau -->
 
 Le suivi des crédits du PIA consacrés au plan de relance présente plusieurs spécificités.
 
@@ -871,19 +855,17 @@ En second lieu, ce suivi se fonde sur les engagements des crédits de paiement p
 
 Ces choix, qui prennent en compte la spécificité de cette mission, expliquent en partie le fort taux d’engagement des crédits de la relance au sein du PIA. Ainsi au 30 décembre 2021, 5,7 Md€, soit plus de la moitié du montant total de ces crédits (11 Md€) ont déjà été consommés principalement sur le volet dirigé du PIA 4 (cf section 2.4 et annexe n° 12).
 
-###### Tableau n° 9 : montant des crédits du PIA 4 engagés dans le plan de relance
-
 <!-- tableau id=p042-t269 pages=42 -->
-Tableau n° 9 : montant des crédits du PIA 4 engagés dans le plan de relance
+- **Titre** : Tableau n° 9 : montant des crédits du PIA 4 engagés dans le plan de relance
 
 | Programme 424- volet dirigé (stratégies d’accélération) hors fonds propres- | Programme du PIA › Programme 424- volet dirigé (stratégies d’accélération) hors fonds propres- | Stratégies d’accélération | Action du programme › Stratégies d’accélération | 3 35457 | Montant engagé en M€ › 3 35457 |
 | --- | --- | --- | --- | --- | --- |
 | Programme 425- volet struturel |  |  | Soutien à l’ESR | 1 299 |  |
 |  |  |  | Aides à l’innovation | 1 095 |  |
 | Total |  |  |  |  | 5 748 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le rapport trimestriel du SGPI
+- **Source** : Cour des comptes d’après le rapport trimestriel du SGPI
+<!-- /tableau -->
 
 Enfin, il convient de signaler que, selon les élements communiqués par le SGPI, les dépenses du PIA mobilisées dans le plan de relance, donneront lieu à un engagement de trois annuités en deux ans afin d’accélerer leur consommation. Les crédits issus du FII et des DNC seront eux engagés sur 3 ans au fil de l’eau.
 
@@ -924,10 +906,8 @@ Lors de l’exécution 2021, deux mesures prises dans le cadre de la crise sanit
 <!-- p. 45 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 45 -->
 
-###### Tableau n° 10 : synthèse des mesures prises dans le cadre de la crise sanitaire
-
 <!-- tableau id=p045-t206 pages=45 -->
-Tableau n° 10 : synthèse des mesures prises dans le cadre de la crise sanitaire
+- **Titre** : Tableau n° 10 : synthèse des mesures prises dans le cadre de la crise sanitaire
 
 | Nature des mesures | PIA concerné | Montant mobilisé en M€ |
 | --- | --- | --- |
@@ -952,9 +932,9 @@ Tableau n° 10 : synthèse des mesures prises dans le cadre de la crise sanitair
 | Plan aéronautique | PIA 1 et 2 | 135 |
 | Total |  | 825 |
 | Total de l'ensemble des moyens mobilisés |  | 1 472 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le « jaune » budgétaire investissements d’avenir
+- **Source** : Cour des comptes d’après le « jaune » budgétaire investissements d’avenir
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
@@ -995,10 +975,8 @@ La soutenabilité de cette mission dépendra donc en premier lieu de la réducti
 
 En effet, au troisième trimestre 2021, selon les données communiquées par le SGPI, les restes à payer s’établissaient à plus de 15 Md€ et portaient principalement sur le programme 424 (dont l’enveloppe est de 12,5 Md€ d’AE au total) comme le montre le tableau ci-dessous.
 
-###### Tableau n° 11 : enveloppe au troisième trimestre 2021 des restes à payer par programme
-
 <!-- tableau id=p048-t567 pages=48 -->
-Tableau n° 11 : enveloppe au troisième trimestre 2021 des restes à payer par programme
+- **Titre** : Tableau n° 11 : enveloppe au troisième trimestre 2021 des restes à payer par programme
 
 | Programmes PIA 3 et 4 | Programmes PIA 3 et 4 | Montant des restes à payer en M€ |
 | --- | --- | --- |
@@ -1008,9 +986,9 @@ Tableau n° 11 : enveloppe au troisième trimestre 2021 des restes à payer par 
 |  | 424 | 9 000 |
 |  | 425 | 3 185 |
 | Total |  | 15 866 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations transmises par le SGPI
+- **Source** : Cour des comptes d’après les informations transmises par le SGPI
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 49 -->
@@ -1394,10 +1372,8 @@ Les tableaux ci-après rappellent les moyens dévolus à chacun de ces « opéra
 
 ###### Tableau n° 12 : répartition des enveloppes de crédits (AE en M€)
 
-###### par programmes et opérateurs des PIA 3 et 4 au 31/12/2021
-
 <!-- tableau id=p071-t328 pages=71 -->
-par programmes et opérateurs des PIA 3 et 4 au 31/12/2021
+- **Titre** : par programmes et opérateurs des PIA 3 et 4 au 31/12/2021
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1408,14 +1384,12 @@ par programmes et opérateurs des PIA 3 et 4 au 31/12/2021
 | 425- Financement structurel des écosystèmes d'innovation | 325 | 2 746 | 1 000 | 0 | 4 071 |
 | Total mission | 3 520 | 12 571 | 8 105 | 2 835 | 27 031 |
 | Répartition | 13,02% | 46,51% | 29,98% | 10,49% | 100% |
+
+- **Source** : Cour des comptes d’après des données du SGPI
 <!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI
-
-###### Tableau n° 13 : répartition des actions et des crédits entre les mêmes « opérateurs » au titre des PIA précédents
-
 <!-- tableau id=p071-t523 pages=71 -->
-Tableau n° 13 : répartition des actions et des crédits entre les mêmes « opérateurs » au titre des PIA précédents
+- **Titre** : Tableau n° 13 : répartition des actions et des crédits entre les mêmes « opérateurs » au titre des PIA précédents
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1424,9 +1398,9 @@ Tableau n° 13 : répartition des actions et des crédits entre les mêmes « op
 | Répartition | 13,7 % | 18,3 % | 60,9 % | 7,1 % | 100,0 % |
 | dont crédits "maastrichtiens" en M€ | 2 870,3 | 3 364,5 | 4 717,4 | 2 026,2 | 12 978,4 |
 | Part des crédits "maastrichtiens" | 54,46 % | 47,56 % | 20,07 % | 74,04 % | 33,64 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI.
+- **Source** : Cour des comptes d’après des données du SGPI.
+<!-- /tableau -->
 
 [^85]: 85 Cour des comptes, Le programme investissement d’avenir : un acquis à consolider, un rôle spécifique à mieux définir, rapport d’observations définitives, octobre 2021. Exercices 2010-2020 - consacrés à la valorisation de la recherche publique : Une forte ambition stratégique, des réalisations en retrait
 
@@ -1502,10 +1476,8 @@ Cinq fonds sans personnalité juridique (FSPJ) sont recensés, par le SGPI, au t
 <!-- p. 75 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 75 -->
 
-###### Tableau n° 15 : exécution des enveloppes des fonds du PIA 3
-
 <!-- tableau id=p075-t194 pages=75 -->
-Tableau n° 15 : exécution des enveloppes des fonds du PIA 3
+- **Titre** : Tableau n° 15 : exécution des enveloppes des fonds du PIA 3
 
 | Intitulé | Enveloppe cible en M€ | Montant contractualisé au 30/06/2021 | Montant décaissé au 30/06/2021 | Part du montant contractualisé/à l'enveloppe cible |
 | --- | --- | --- | --- | --- |
@@ -1516,9 +1488,9 @@ Tableau n° 15 : exécution des enveloppes des fonds du PIA 3
 | Projets industriels d'avenir - Fonds SPI 2 | 71590 | 0 | 0 | 0% |
 | Multi cap croissance n° 2 (MC3) | 600 | 395 | 102 | 66% |
 | Fonds national d'amorçage n°2 (FNA2) | 500 | 143 | 32 | 29% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le RAP Investissements d’avenir 2022 et les données du SGPI
+- **Source** : Cour des comptes d’après le RAP Investissements d’avenir 2022 et les données du SGPI
+<!-- /tableau -->
 
 Dans le cadre de la crise sanitaire, des dispositifs exceptionnels d’investissements employant des fonds propres, ont également été créés. Un nouveau volet « French Tech Bridge » de 160 M€ a été introduit au sein du fond « French Tech Seed » qui s’intègre dans le fonds « Fonds national post maturation Frontier Venture ». Il est destiné à organiser un investissement relais pour permettre à des jeunes pousses de poursuivre leurs levées de fonds durant la crise sanitaire.
 
@@ -1531,19 +1503,17 @@ Le PIA 4 ne donne pas lieu à la création d’un nouveau fonds mais abonde des 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
 
-###### Tableau n° 16 : ventilation des fonds propres du PIA4 au sein des FSPJ en 2021
-
 <!-- tableau id=p076-t206 pages=76 -->
-Tableau n° 16 : ventilation des fonds propres du PIA4 au sein des FSPJ en 2021
+- **Titre** : Tableau n° 16 : ventilation des fonds propres du PIA4 au sein des FSPJ en 2021
 
 | Programme 424 (PIA 4) - Fonds propres | Programme 424 (PIA 4) - Fonds propres | Programme 424 (PIA 4) - Fonds propres | Montant des abondements en M€ | Montant des abondements en M€ |
 | --- | --- | --- | --- | --- |
 | Fonds abondés par les fonds propres du PIA 4 | French Tech souveraineté |  | 200 |  |
 |  |  | Fonds écotechnologie2 |  | 300 |
 | Montant total des CP 2021 de l'action 5 du programme 424 du PIA 4 en M€ |  |  |  | 500 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du SGPI
+- **Source** : Cour des comptes d’après les données du SGPI
+<!-- /tableau -->
 
 #### B - Ces fonds n’échappent pas aux critiques d’ordre général visant les FSPJ
 
@@ -1610,10 +1580,8 @@ Pour autant, il demeure difficile d’évaluer, sur un seul exercice, la fiabili
 
 On constate une intensification de ces retours. Ils s’élèvent à 1 872 Md€ sur la période 2010 - 2020 (contre 850 M€ sur la période 2011 - 2019) soit près du double. Cette augmentation se répercute sur l’estimation des retours prévisionnels entre 2010 et 2025 qui s’élève désormais à 6 673,5 M€ (contre 6 304 M€ l’année précédente).
 
-###### Tableau n° 17 : retours financiers par nature : réalisation et prévision
-
 <!-- tableau id=p079-t390 pages=79 -->
-Tableau n° 17 : retours financiers par nature : réalisation et prévision
+- **Titre** : Tableau n° 17 : retours financiers par nature : réalisation et prévision
 
 | Nature des retours | Retours réalisés 2010-2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › 2024 | Retours prévisionnels › À partir de 2025 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1626,9 +1594,9 @@ Tableau n° 17 : retours financiers par nature : réalisation et prévision
 | Les investissements en fonds propres |  |  |  |  |  |  |  |
 | Dividendes et produits assimilés (cessions liquidation) – en M€ | 175,2 | 159,7 |  |  |  |  | 334,90 |
 | Total | 1 872,8 | 705,7 | 351,9 | 1 256,2 | 654,2 | 1 673,0 | 6 673,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du « jaune » budgétaires 2022
+- **Source** : Cour des comptes d’après les données du « jaune » budgétaires 2022
+<!-- /tableau -->
 
 Toutefois, il convient de rappeler que cette présentation n’effectue toujours pas de distinction entre les recettes encaissées par l’État et celles encaissées par les opérateurs, appelée de ses vœux par la Cour. L’amélioration de cette présentation devra donc être poursuivie en ce sens pour assurer un meilleur suivi de l’évolution de ces actifs de l’État, en complément de la mesure des immobilisations financières de l’État effectuée aux comptes 26 et 27.
 
@@ -1863,10 +1831,8 @@ Cour des comptes, Le budget de l’État en 2020, rapport annuel prévu par le 4
 
 92 COUR DES COMPTES
 
-#### Annexe n° 2 Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p092-t202 pages=92 -->
-Annexe n° 2 Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1877,7 +1843,7 @@ Annexe n° 2 Suivi des recommandations formulées au titre de l’exécution bud
 <!-- p. 93 -->
 
 <!-- tableau id=p093-t176 pages=93 -->
-MISSION INVESTISSEMENTS D’AVENIR 93
+- **Titre** : MISSION INVESTISSEMENTS D’AVENIR 93
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1923,10 +1889,8 @@ L’article 345 du traité sur le fonctionnement de l’Union européenne dispos
 
 Source : Cour des comptes, Le programme d’investissement d’avenir : un acquis à consolider, un rôle spécifique à mieux définir, rapport d’observations définitive, Octobre 2021.
 
-###### Tableau n° 1 : Impact sur les finances publiques des différentes modalités d'intervention du PIA
-
 <!-- tableau id=p095-t462 pages=95 -->
-Tableau n° 1 :  Impact sur les finances publiques des différentes modalités d'intervention du PIA
+- **Titre** : Tableau n° 1 :  Impact sur les finances publiques des différentes modalités d'intervention du PIA
 
 | Modalité | Dette | Dette | Déficit budgétaire | Déficit budgétaire |  | Déficit |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1938,17 +1902,15 @@ Tableau n° 1 :  Impact sur les finances publiques des différentes modalités d
 | ››› remboursables |  |  |  |  |  | (impact positif les années de remboursement) |
 | ›› Prises de | Impact lors du décaissement |  | Lors de l’inscription des CP en LF |  |  | 0 % au décaissement, |
 | ›› participation |  |  |  |  |  | impact si réévaluation ultérieure |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-#### Annexe n° 4 évolution des enveloppes des actions PIA 3 au 31 décembre 2021
-
 <!-- tableau id=p096-t216 pages=96-97 -->
-Annexe n° 4 évolution des enveloppes des actions PIA 3 au 31 décembre 2021
+- **Titre** : Annexe n° 4 évolution des enveloppes des actions PIA 3 au 31 décembre 2021
 
 |  |  | Opérateur | LFI 2017 | Au | Au | Au | Au |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2019,10 +1981,8 @@ Sources : Cour des comptes à partir du « jaune » budgétaire 2022 et SGPI
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-#### Annexe n° 5 des crédits de paiement ouverts en LFI à l’exécution en 2021 (en M€)
-
 <!-- tableau id=p098-t216 pages=98 -->
-Annexe n° 5 des crédits de paiement ouverts en LFI à l’exécution en 2021 (en M€)
+- **Titre** : Annexe n° 5 des crédits de paiement ouverts en LFI à l’exécution en 2021 (en M€)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2043,17 +2003,15 @@ Annexe n° 5 des crédits de paiement ouverts en LFI à l’exécution en 2021 (
 | Solde des crédits ouverts et annulés (*) (a)+(b)+(c)+(d)+(e) | 182,00 | 610,00 | 966,00 | 1 500,00 | 564,76 | 3 822,76 |
 | Exécution (crédits consommés) | 182,00 | 610,00 | 966,00 | 1 500,00 | 564,76 | 3 822,76 |
 | Dont rétablissement de crédits | -70,00 | -5,50 | -132,00 | 0,00 | 0,00 | -207,05 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de LFI, LFR, données chorus et SGPI
+- **Source** : Cour des comptes à partir de LFI, LFR, données chorus et SGPI
+<!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 99 -->
 
-#### Annexe n° 6 écart entre budgétisation et consommation en 2021 par programme et par action (CP en M€)
-
 <!-- tableau id=p099-t230 pages=99-100 -->
-Annexe n° 6 écart entre budgétisation et consommation en 2021 par programme et par action (CP en M€)
+- **Titre** : Annexe n° 6 écart entre budgétisation et consommation en 2021 par programme et par action (CP en M€)
 
 | Numéro et intitulé du programme et de l’action | CP LFI 2021 | CP 2021 consommés |
 | --- | --- | --- |
@@ -2102,10 +2060,8 @@ Source : Cour des comptes à partir du PAP 2021 et des données Chorus
 
 MISSION INVESTISSEMENTS D’AVENIR 101
 
-#### Annexe n° 7 tableau des redéploiements en cours de gestion en 2021
-
 <!-- tableau id=p101-t202 pages=101 -->
-Annexe n° 7 tableau des redéploiements en cours de gestion en 2021
+- **Titre** : Annexe n° 7 tableau des redéploiements en cours de gestion en 2021
 
 | LFR | Objet | Actions contributrices | PIA | Prog. | Actions cibles | PIA | Montant (AE en M€) | Prog. | Type de mouvements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2126,7 +2082,7 @@ Annexe n° 7 tableau des redéploiements en cours de gestion en 2021
 <!-- p. 102 -->
 
 <!-- tableau id=p102-t177 pages=102 -->
-102 COUR DES COMPTES
+- **Titre** : 102 COUR DES COMPTES
 
 | LFR | Objet | Actions contributrices | PIA | Prog. | Actions cibles | PIA |  | Montant (AE en M€) | Prog. | Type de mouvements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2143,18 +2099,16 @@ Annexe n° 7 tableau des redéploiements en cours de gestion en 2021
 | › 1 | Avion hydrogène (avance strat H2) | Projets industriels d'avenir (PIAVE) | 2 | 423 | Recherche aéronautique | 1 et 2 |  | 46 | 190 | Rétablissement crédits |
 | › Hors LFR | Financement dernière vague PIA 3 du concours d'innovation | Concours d'innovation (Bpifrance) | 3 | 423 | Concours d'innovation (ADEME) | 3 |  | 9 | 423 | Redéploiement AE |
 | › Hors LFR | Recharge ATF "surmobilisée" à la suite des décisions de fin d'année prises dans le cadre du CORAM (IPCEI Batteries) en réponse à la crise sanitaire | Filières industrielles stratégiques | 1 | 423 | Accompagnement et transformation des filières (ATF) | 3 |  | 27 | 423 | Rétablissement crédits |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->
 
 <!-- p. 103 -->
 
 MISSION INVESTISSEMENTS D’AVENIR 103
 
-#### Annexe n° 8 consommation des AE et des CP du PIA sur la période 2017-2021 (en M€)
-
 <!-- tableau id=p103-t202 pages=103 -->
-Annexe n° 8 consommation des AE et des CP du PIA sur la période 2017-2021 (en M€)
+- **Titre** : Annexe n° 8 consommation des AE et des CP du PIA sur la période 2017-2021 (en M€)
 
 | Année › Prog. | 2017 › AE › LFI | 2017 › AE › Ex | 2017 › CP › LFI | 2017 › CP › Ex | 2018 › AE › LFI | 2018 › AE › Ex | 2018 › CP › LFI | 2018 › CP › Ex | 2019 › AE › LFI | 2019 › AE › Ex | 2019 › CP › LFI | 2019 › CP › Ex | 2020 › AE › LFI | 2020 › AE › Ex | 2020 › CP › LFI | 2020 › CP › Ex | 2021 › AE › LFI | 2021 › AE › Ex | 2021 › CP › LFI | 2021 › CP › Ex | Total 2017-2021 › AE › LFI | Total 2017-2021 › AE › Ex | Total 2017-2021 › CP › LFI | Total 2017-2021 › CP › Ex |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2164,9 +2118,9 @@ Annexe n° 8 consommation des AE et des CP du PIA sur la période 2017-2021 (en 
 | 424 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 500 | 10 500 | 1 500 | 1 500 | 12 500 | 10 500 | 1 500 | 1 500 |
 | 425 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 063 | 3 750 | 563 | 565 | 4 063 | 3 750 | 563 | 565 |
 | Total | 10 000 | 5 080 | 0 | 0 | 0 | 4 013 | 1 080 | 1 114 | 0 | 470 | 1 050 | 1 020 | 0 | 202 | 2 057 | 2 027 | 16 563 | 14 094 | 3 977 | 3 823 | 26 563 | 23 850 | 8 164 | 7 984 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après loi de finances et données Chorus
+- **Source** : Cour des comptes d’après loi de finances et données Chorus
+<!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
@@ -2318,10 +2272,8 @@ Source : Cour des comptes d’après SGPI
 
 110 COUR DES COMPTES
 
-###### Tableau n° 2 : jalons 2021 du Plan national de relance et de résilience pour le PIA
-
 <!-- tableau id=p110-t204 pages=110 -->
-Tableau n° 2 : jalons 2021 du Plan national de relance et de résilience pour le PIA
+- **Titre** : Tableau n° 2 : jalons 2021 du Plan national de relance et de résilience pour le PIA
 
 | Composante Numéro UE | Mesure | Montant total (en M€) | Montant PNRR (en M€) | Cibles / Jalons | Nom de l'indicateur | Type indicateur | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2331,9 +2283,9 @@ Tableau n° 2 : jalons 2021 du Plan national de relance et de résilience pour l
 | › Composante 6 6.5 | C6.I2 PIA – Technologies numériques clés | 2 600 | 1 800 | Cible | Nombre de stratégies validées | Nombre | Les six stratégies (technologies quantiques, cybersécurité, éducation numérique, industries culturelles et créatives, 5G, cloud) ont été validées et publiées sur le site du secrétariat général pour l’investissement (SGPI). |
 | › Composante 9 | C9.I8 PIA4 - |  |  |  |  | Publication | « ExcellencES », « Diversification des ressources des établissements supérieur et de recherche » et |
 | › – 9.18 | Soutien aux écosystèmes ESRI | 2 550 | 750 | Jalon | Trois Appels à projets | des appels sur le site internet | « Transformation de l’enseignement scolaire en y promouvant l’innovation et de nouvelles formes d’organisation et de gestion » |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->
 
 <!-- p. 111 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 111 -->
@@ -2356,10 +2308,8 @@ Source : Extrait du bilan d 3éme trimestre du PIA 4 (SGPI)
 
 #### Annexe n° 13 mesures en budgétisation 2021
 
-###### Tableau n° 1 : répartition par titre des AE et CP votés en LFI depuis 2017 (en M€)
-
 <!-- tableau id=p113-t234 pages=113 -->
-Tableau n° 1 : répartition par titre des AE et CP votés en LFI depuis 2017 (en M€)
+- **Titre** : Tableau n° 1 : répartition par titre des AE et CP votés en LFI depuis 2017 (en M€)
 
 |  | Montants en M€ | Subventions et dotations décennales (Titre 6) | Avances remboursables (Titre 7) | Prises de participation (titre 3) | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2382,13 +2332,11 @@ Tableau n° 1 : répartition par titre des AE et CP votés en LFI depuis 2017 (e
 |  | Source : PAP et SGPI pour 2022 total CP ouverts en 2021 depuis 2017 total AE ouvertes en 2022 (PIA 3 et PIA 4) % AE sur AE totales en 2022 (PIA3 + PIA 4) | 4 448,1 49 121,8 | 534,7 950,0 | 3 180,0 10 500,0 | 8 162,8 60 571,8 |
 |  |  | 81,097% | 1,568% | 17,335% | 100,000% |
 
-Source : P
+- **Source** : P
 <!-- /tableau -->
 
-###### Tableau n° 2 : montants de crédits maastrichtiens et non maastrichtiens ouverts en LFI depuis 2018 (en M€)
-
 <!-- tableau id=p113-t527 pages=113 -->
-Tableau n° 2 : montants de crédits maastrichtiens et non maastrichtiens ouverts en LFI depuis 2018 (en M€)
+- **Titre** : Tableau n° 2 : montants de crédits maastrichtiens et non maastrichtiens ouverts en LFI depuis 2018 (en M€)
 
 | CP LFI – en M€ | Crédits maastrichtiens | Crédits non maastrichtiens | Total |
 | --- | --- | --- | --- |
@@ -2397,9 +2345,9 @@ Tableau n° 2 : montants de crédits maastrichtiens et non maastrichtiens ouvert
 | 2020 | 977,3 | 1 080,0 | 2 057,3 |
 | 2021 | 2 976,5 | 1 000,0 | 3 976,5 |
 | 2022 | 5 223,6 | 1 780,0 | 7 003,6 |
-<!-- /tableau -->
 
-Source : PAP et SGPI pour 2022
+- **Source** : PAP et SGPI pour 2022
+<!-- /tableau -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
@@ -2544,10 +2492,8 @@ La mission Investir pour la France de 2030 prévoit pour 2022 une enveloppe de c
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
 
-###### Tableau n° 1 : répartition des crédits de France 2030 au sein des actions du PIA 4
-
 <!-- tableau id=p118-t206 pages=118 -->
-Tableau n° 1 : répartition des crédits de France 2030 au sein des actions du PIA 4
+- **Titre** : Tableau n° 1 : répartition des crédits de France 2030 au sein des actions du PIA 4
 
 | Programme | actions 01 – Programmes et équipements prioritaires de recherche | PLF 2022 (M€) AE CP 0,00 1 500,00 | PLF 2022 (M€) AE CP 0,00 1 500,00 | LFI 2022 (M€) AE CP 27 998,30 4 078,30 | LFI 2022 (M€) AE CP 27 998,30 4 078,30 | écart PLF/LFI 2022 AE CP 27 998,30 2 578,30 0,0 0,0 | écart PLF/LFI 2022 AE CP 27 998,30 2 578,30 0,0 0,0 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2559,19 +2505,17 @@ Tableau n° 1 : répartition des crédits de France 2030 au sein des actions du 
 | 425– Financement structurel des écosystèmes d'innovation |  |  |  |  |  |  |  |
 | › | 03- Aides à l’innovation « bottom-up » (fonds propres) | 0,00 | 0,00 | 3 000,00 | 600,00 | 3 000,0 | 600,0 |
 |  | Total PIA 4 | 11,00 | 1 995,82 | 34 009,30 | 5 494,12 | 33 998,30 | 3 498,30 |
-<!-- /tableau -->
 
-Source : SGPI – En jaune, les nouvelles actions créées.
+- **Source** : SGPI – En jaune, les nouvelles actions créées.
+<!-- /tableau -->
 
 Les crédits du Plan France 2030 abondent plusieurs actions existantes du PIA 4 et en créent deux nouvelles (06 au sein du programme 424 et 03 au sein du programme 425).
 
 <!-- p. 119 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 119 -->
 
-#### Annexe n° 15 Suivi des modifications de la maquette de performance suite aux recommandations formulées dans la note d’exécution budgétaire 2020
-
 <!-- tableau id=p119-t230 pages=119 -->
-Annexe n° 15 Suivi des modifications de la maquette de performance suite aux recommandations formulées dans la note d’exécution budgétaire 2020
+- **Titre** : Annexe n° 15 Suivi des modifications de la maquette de performance suite aux recommandations formulées dans la note d’exécution budgétaire 2020
 
 |  | Indicateur LFI 2021 | Préconisations Cour des comptes NEB 2020 | Suivi ou modifications PLF 2022 |
 | --- | --- | --- | --- |
@@ -2582,18 +2526,16 @@ Annexe n° 15 Suivi des modifications de la maquette de performance suite aux re
 | 424 | Croissance du chiffre d’affaires des entreprises soutenues par le PIA 4 » ciblés sur les actions 2 et 3 du programme 424 (phase aval) | Réflexion sur l’élargissement du périmètre de l’indicateur pour y inclure les actions 1 et 2 de la phase amont du programme | Pas de modification du périmètre. Modification prévue dans le PLF 2023 pour intégrer les stratégies d’accélération |
 | › | L’effet de levier du PIA 4 sur des cofinancements publics et privés | Nécessité de fiabiliser l’obtention de données issues du système d’information pour le suivi et l’évaluation (SISE) | Pas de modification relative au recueil de données |
 | 425 | Nombre de start-up accompagnées par le PIA 4 | Indicateur ne reflétant pas l’ensemble des objectifs du programme et notamment le soutien à l’ESR | Pas d’introduction d’indicateurs sur l’ESR Introduction d’un indicateur « Écart entre la croissance des entreprises aidées par Bpifrance financement et celle des entreprises comparables » |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SGPI
+- **Source** : Cour des comptes d’après SGPI
+<!-- /tableau -->
 
 <!-- p. 120 -->
 
 120 COUR DES COMPTES
 
-#### Annexe n° 16 Maquette de performances de la mission Investissements d’avenir
-
 <!-- tableau id=p120-t202 pages=120 -->
-Annexe n° 16 Maquette de performances de la mission Investissements d’avenir
+- **Titre** : Annexe n° 16 Maquette de performances de la mission Investissements d’avenir
 
 | Programmes | Objectifs | Objectifs | Création-suppression-modification-maintien | Indicateurs | Intitulé | Périmètre - Commentaires | Sous-indicateurs | Source des données |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2612,7 +2554,7 @@ Annexe n° 16 Maquette de performances de la mission Investissements d’avenir
 <!-- p. 121 -->
 
 <!-- tableau id=p121-t177 pages=121 -->
-MISSION INVESTISSEMENTS D’AVENIR 121
+- **Titre** : MISSION INVESTISSEMENTS D’AVENIR 121
 
 | Programmes | Objectifs | Objectifs | Création-suppression-modification-maintien › Maintien | Indicateurs › 1.2. | Intitulé › Capacité à faire travailler les acteurs de l'innovation territoriale ensemble | Périmètre - Commentaires › Action TIGA (24 projets au total) Détailler les sous-jacents dans la partie littéraire : partenaires privés/publics | Sous-indicateurs › Moyenne du nombre de partenaires par projet d'innovation territoriale | Source des données › CDC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2626,7 +2568,7 @@ MISSION INVESTISSEMENTS D’AVENIR 121
 <!-- p. 122 -->
 
 <!-- tableau id=p122-t177 pages=122 -->
-122 COUR DES COMPTES
+- **Titre** : 122 COUR DES COMPTES
 
 | Programmes | Objectifs |  | Création-suppression-modification-maintien | Indicateurs | Intitulé | Périmètre - Commentaires | Sous-indicateurs | Source des données |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2637,17 +2579,15 @@ MISSION INVESTISSEMENTS D’AVENIR 121
 | › Financement |  |  |  |  |  |  |  |  |
 | › structurel des | 1 | Accompagner les entreprises innovantes |  |  |  |  | Écart entre le taux de croissance à 3 ans du CA des entreprises soutenues par les aides à l'innovation de Bpifrance Financement et celui des entreprises similaires |  |
 | › écosystèmes d'innovation |  |  | Création | 1.2 |  | Aides guichets des aides à l’Inno (action 2) |  | Bpifrance |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->
 
 <!-- p. 123 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 123 -->
 
-#### Annexe n° 17 listes des appels à projets et à manifestation d’intérêt initiés en 2021
-
 <!-- tableau id=p123-t216 pages=123 -->
-Annexe n° 17 listes des appels à projets et à manifestation d’intérêt initiés en 2021
+- **Titre** : Annexe n° 17 listes des appels à projets et à manifestation d’intérêt initiés en 2021
 
 | Action › Démonstrateurs et territoires d'innovation de grande ambition - | Procédure › Démonstrateur de solutions industrielles pour l'éco-conception et | Objet › Cet AAP a pour objectif de faire émerger des solutions industrielles innovantes qui doivent permettre de structurer la filière française de manière profonde. Cet AAP concerne aussi bien le développement d’une filière | Date JO › 04/09/ | Fin › 30/04/ |
 | --- | --- | --- | --- | --- |
@@ -2707,17 +2647,15 @@ Annexe n° 17 listes des appels à projets et à manifestation d’intérêt ini
 | amorçage et premières commerciales | aux équipements agricoles | pour l’opérateur, la logistique de la ferme au champ, leur performance technique et écologique en conditions réelles (consommation d’énergie, réduction d’intrants, fertilisants ou produits phytopharmaceutiques, émission de GES, bien-être animal, impact sur l’environnement, etc.). | 2021 | 22 |
 | Démonstration en conditions réelles, | CORIMER 2022 | Le CORIMER 2022 vise dans un premier temps à orienter les projets vers les appels à projets appropriés tant sur le volet structurel (i-Démo, i-Nov, | 21/12/ | 08/06/ |
 | amorçage et premières commerciales |  | etc.) que sur le volet dirigé (AAP en cours sur les différentes stratégies d’accélération). | 2021 | 22 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->
 
 <!-- p. 127 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 127 -->
 
-#### Annexe n° 18 récapitulatif des crédits mobilisés dans le cadre de la crise sanitaire
-
 <!-- tableau id=p127-t216 pages=127 -->
-Annexe n° 18 récapitulatif des crédits mobilisés dans le cadre de la crise sanitaire
+- **Titre** : Annexe n° 18 récapitulatif des crédits mobilisés dans le cadre de la crise sanitaire
 
 | Programme Action | Intitulé de la dépense | CP 2020 (M€) | Commentaires du SGPI 2020 | CP 2021 (M€) | Commentaires du SGPI 2021 | Prolongation au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2729,6 +2667,6 @@ Annexe n° 18 récapitulatif des crédits mobilisés dans le cadre de la crise s
 | Nouveaux l’université cursus à | formations » lancé au titre de l'action « Nouveaux cursus à l'université » | 20 | Territoires d'innovation pédagogique ont été directement consommées sur l'action Nouveaux cursus à l'université |  |  | Non |
 |  | Développer les outils |  | Redéploiement effectué en subventions depuis l’action Investissements dans la formation en alternance du |  |  |  |
 |  | d’enseignement numérique (via le CNED) | 15 | PIA 1 pour recharger l’action Territoires d’innovation pédagogique du PIA 3 (rétablissements de crédits et annulation). |  |  | Non |
-<!-- /tableau -->
 
-Source : Cours des comptes d’après données SGPI
+- **Source** : Cours des comptes d’après données SGPI
+<!-- /tableau -->

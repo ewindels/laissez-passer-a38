@@ -478,10 +478,8 @@ Une des caractéristiques principales du programme « Formations supérieures et
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,10 +504,8 @@ Une des caractéristiques principales du programme « Formations supérieures et
 <!-- p. 22 -->
 <!-- entete-page: 22 Formations supérieures et recherche universitaire Programme n° 150 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t254 pages=22 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -536,10 +532,8 @@ Une des caractéristiques principales du programme « Formations supérieures et
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -565,10 +559,8 @@ Une des caractéristiques principales du programme « Formations supérieures et
 <!-- p. 24 -->
 <!-- entete-page: 24 Formations supérieures et recherche universitaire Programme n° 150 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t254 pages=24 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,10 +588,8 @@ Une des caractéristiques principales du programme « Formations supérieures et
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t255 pages=25 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -625,10 +615,8 @@ Une des caractéristiques principales du programme « Formations supérieures et
 <!-- p. 26 -->
 <!-- entete-page: 26 Formations supérieures et recherche universitaire Programme n° 150 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t254 pages=26 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -654,10 +642,8 @@ Une des caractéristiques principales du programme « Formations supérieures et
 <!-- p. 27 -->
 <!-- entete-page: PLF 2008 Formations supérieures et recherche universitaire CRÉDITS DU PROGRAMME Programme n° 150 27 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p027-t237 pages=27 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -693,7 +679,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p028-t321 pages=28 unite="(En millions d’euros)" -->
+<!-- tableau id=p028-t321 pages=28 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -703,10 +691,9 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 |  | Changement de méthode de chiffrage par rapport au dernier PLF: Non - Année de création de la dépense: 2006 - Année de dernière modification substantielle de la dépense : 2006 |  |  |  |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p028-t489 pages=28-29 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p028-t489 pages=28-29 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -739,10 +726,8 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p030-t236 pages=30 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -994,7 +979,7 @@ L’ajustement formation-emploi est un processus qui dépend de la formation des
 #### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
 <!-- tableau id=p042-t216 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,7 +991,7 @@ Précisions méthodologiques : C’est un indicateur conjoncturel qui mesure le 
 #### INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
 
 <!-- tableau id=p042-t485 pages=42 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1029,7 +1014,7 @@ Précisions méthodologiques : Observation triennale réalisée par le CEREQ sur
 #### INDICATEUR 1.3 : Pourcentage d’une classe d’âge accédant aux différents niveaux de diplôme de l’enseignement supérieur
 
 <!-- tableau id=p043-t332 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,7 +1044,7 @@ Un nouvel indicateur, «Taux d’usage de la procédure du dossier unique», a �
 #### INDICATEUR 2.1 : Part des inscrits dans les formations professionnelles courtes STS et IUT parmi les bacheliers technologiques et professionnels poursuivant leurs études dans l’enseignement supérieur
 
 <!-- tableau id=p044-t228 pages=44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1074,7 +1059,7 @@ Précisions méthodologiques : Champ : enseignement public et privé sous contra
 #### INDICATEUR 2.2 : Jeunes sortis non diplômés de l’enseignement supérieur
 
 <!-- tableau id=p044-t491 pages=44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1086,7 +1071,7 @@ Source des données : INSEE Commentaires : Les données sont disponibles en juin
 #### INDICATEUR 2.3 : Part des licences obtenues trois ans après une première inscription en L1 (1ère année de licence ou 1ère année de Deug) dans le total des licenciés
 
 <!-- tableau id=p044-t673 pages=44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1101,7 +1086,7 @@ Précisions méthodologiques : Champ : Etudiants français (enseignement public 
 #### INDICATEUR 2.4 : Réussite au DUT et BTS selon le bac d’origine
 
 <!-- tableau id=p045-t174 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1120,7 +1105,7 @@ Précisions méthodologiques : Mode de calcul : BTS : Nombre de candidats admis 
 #### INDICATEUR 2.5 : Taux d’usage de la procédure du dossier unique
 
 <!-- tableau id=p045-t491 pages=45 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1132,7 +1117,7 @@ Source des données : DGES Commentaires : La mise en œuvre du dossier unique es
 #### INDICATEUR 2.6 : Pourcentage des doctorants allocataires soutenant leur thèse en trois ans au plus
 
 <!-- tableau id=p045-t680 pages=45 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1155,7 +1140,7 @@ Le système français d’enseignement supérieur souffrait de deux maux : d’u
 #### INDICATEUR 3.1 : Pourcentage de sites secondaires dont le nombre d’étudiants est inférieur à 1000
 
 <!-- tableau id=p046-t655 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1172,7 +1157,7 @@ Source des données : DEPP Commentaires : Malgré l’objectif du ministère de 
 #### INDICATEUR 3.2 : Part des mentions à faibles effectifs (L et M)
 
 <!-- tableau id=p047-t221 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1190,7 +1175,7 @@ Plusieurs facteurs se conjuguent pour faire de la formation tout au long de la v
 #### INDICATEUR 4.1 : Pourcentage de diplômés en formation continue par rapport au nombre total de diplômés
 
 <!-- tableau id=p048-t180 pages=48 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1204,7 +1189,7 @@ Précisions méthodologiques : Les sources et le calcul de cet indicateur ont é
 #### INDICATEUR 4.2 : Nombre des validations des acquis de l’expérience dans les universités et au CNAM
 
 <!-- tableau id=p048-t411 pages=48 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1226,7 +1211,7 @@ L’ouverture et l’action internationales comportent un développement de la m
 #### INDICATEUR 5.1 : Part des étudiants étrangers inscrits en Master et en Doctorat (non titulaires du baccalauréat en France)
 
 <!-- tableau id=p049-t484 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1244,7 +1229,7 @@ Précisions méthodologiques : Nombre d’étudiants étrangers non titulaires d
 #### INDICATEUR 5.2 : Ratio de réussite comparé des étudiants étrangers par rapport aux étudiants français en licence, master
 
 <!-- tableau id=p050-t156 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,7 +1242,7 @@ Précisions méthodologiques : Le ratio est le suivant : (nombre de diplômés �
 #### INDICATEUR 5.3 : Nombre de diplômes conjoints aux niveaux Master et Doctorat
 
 <!-- tableau id=p050-t379 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1281,7 +1266,7 @@ Afin que la documentation soit un élément majeur d’attractivité dans les co
 #### INDICATEUR 6.1 : Mesure de la disponibilité hebdomadaire des places de bibliothèque
 
 <!-- tableau id=p051-t475 pages=51 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,7 +1285,7 @@ Précisions méthodologiques : Champ couvert : services communs de documentation
 #### INDICATEUR 6.2 : Taux de fréquentation des bibliothèques par lecteur inscrit
 
 <!-- tableau id=p052-t144 pages=52 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1318,7 +1303,7 @@ Précisions méthodologiques : Mode de calcul : nombre d’entrées / nombre de 
 #### INDICATEUR 6.3 : Consultation des ressources électroniques : nombre de documents téléchargés et taux de demandes satisfaites
 
 <!-- tableau id=p052-t415 pages=52 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1344,7 +1329,7 @@ La qualité de la science française se manifeste par sa capacité à produire d
 #### INDICATEUR 7.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p053-t522 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1360,7 +1345,7 @@ Précisions méthodologiques : Cet indicateur permet de mesurer la production de
 #### INDICATEUR 7.2 : Reconnaissance scientifique des opérateurs du programme
 
 <!-- tableau id=p054-t164 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1374,7 +1359,7 @@ Pour être compétitive au plan international, la recherche publique doit faire 
 #### INDICATEUR 8.1 : Réactivité scientifique thématique des opérateurs du programme
 
 <!-- tableau id=p054-t651 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1394,7 +1379,7 @@ Les opérateurs de recherche du programme forment un socle de production de conn
 #### INDICATEUR 9.1 : Part des opérateurs du programme dans les brevets déposés
 
 <!-- tableau id=p055-t639 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1412,7 +1397,7 @@ Source des données : INPI-OEB, indicateurs OST. Commentaires : Les réalisation
 #### INDICATEUR 9.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p056-t244 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1424,7 +1409,7 @@ Source des données : DEPP Commentaires : Une hausse modeste de la part des ress
 #### INDICATEUR 9.3 : Part des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p056-t461 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1441,7 +1426,7 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 #### INDICATEUR 10.1 : Attractivité des opérateurs du programme
 
 <!-- tableau id=p057-t167 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1459,7 +1444,7 @@ La construction de l’espace européen de la recherche décidée par les Chefs 
 #### INDICATEUR 11.1 : Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R & D de l’Union européenne
 
 <!-- tableau id=p058-t156 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision | 2008 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1475,7 +1460,7 @@ Précisions méthodologiques : Mode de calcul : Nombre de participation des opé
 #### INDICATEUR 11.2 : Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R & D de l’Union européenne
 
 <!-- tableau id=p058-t434 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision | 2008 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1491,7 +1476,7 @@ Précisions méthodologiques : Mode de calcul : nombre de projets dans lesquels 
 #### INDICATEUR 11.3 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 25) dans les articles des opérateurs du programme
 
 <!-- tableau id=p058-t732 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1514,7 +1499,7 @@ L’optimisation de la gestion des établissements et l’évolution du patrimoi
 #### INDICATEUR 12.1 : Pourcentage d’établissements disposant d’un dispositif d’autoévaluation ou d’assurance qualité
 
 <!-- tableau id=p059-t549 pages=59 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1542,7 +1527,7 @@ Cote 2 : la définition d’un plan d’action, sa mise en œuvre, le suivi et l
 #### INDICATEUR 12.2 : Montant des ressources propres procurées par les prestations de services
 
 <!-- tableau id=p060-t320 pages=60 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1554,7 +1539,7 @@ Précisions méthodologiques : Les modalités de calcul de cet indicateur ont é
 #### INDICATEUR 12.3 : Part des ressources propres liées à des prestations de services sur les recettes de fonctionnement, hors droits d’inscription
 
 <!-- tableau id=p060-t569 pages=60 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1569,7 +1554,7 @@ Précisions méthodologiques : Les modalités de calcul de cet indicateur ont é
 #### INDICATEUR 12.4 : Taux d’occupation des locaux
 
 <!-- tableau id=p061-t144 pages=61 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,10 +1568,8 @@ Précisions méthodologiques : Aucune donnée chiffrée ne peut être renseigné
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p062-t221 pages=62 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1611,10 +1594,8 @@ Précisions méthodologiques : Aucune donnée chiffrée ne peut être renseigné
 <!-- p. 63 -->
 <!-- entete-page: PLF 2008 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 63 -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p063-t143 pages=63 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1632,7 +1613,7 @@ DÉPENSES DE PERSONNEL
 Catégorie Autorisations d’engagement
 
 <!-- tableau id=p063-t361 pages=63 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 |  |  |  |
 | --- | --- | --- |
@@ -1714,10 +1695,8 @@ Les professeurs des universités sont au nombre de 18 371. D’ici 2012, 5 343 p
 <!-- p. 66 -->
 <!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p066-t137 pages=66 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1744,10 +1723,8 @@ Ce programme regroupe les rémunérations des personnels intervenant au titre de
 
 #### MESURES GÉNÉRALES
 
-#### 1 - Coût annuel en euros par catégorie d’emplois hors CAS pensions (valeur du point 2008)
-
 <!-- tableau id=p066-t590 pages=66 -->
-1 - Coût annuel en euros par catégorie d’emplois hors CAS pensions (valeur du point 2008)
+- **Titre** : 1 - Coût annuel en euros par catégorie d’emplois hors CAS pensions (valeur du point 2008)
 
 | Catégories d’emplois | Coût entrant | Coût sortant | Coût moyen |
 | --- | --- | --- | --- |
@@ -1760,7 +1737,7 @@ Ce programme regroupe les rémunérations des personnels intervenant au titre de
 | Personnels administratifs, techniques et de service hors encadrement | 25 331 | 27 503 | 26 180 |
 | Personnels des bibliothèques et des musées | 24 648 | 44 167 | 30 836 |
 
-** Les coûts de la catégorie  d’emplois « enseignants chercheurs et assimilés » sont déterminés hors allocataires de recherche. Le coût annuel d’un allocataire de recherche est un coût unique de 24 354 € pour 2008.
+- **Note** : ** Les coûts de la catégorie d’emplois « enseignants chercheurs et assimilés » sont déterminés hors allocataires de recherche. Le coût annuel d’un allocataire de recherche est un coût unique de 24 354 € pour 2008.
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -1825,7 +1802,7 @@ L’évolution de la dépense de Cas pensions  et de la cotisation FNAL entre 20
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p069-t293 pages=69 -->
-Crédits de paiement de la génération CPER 2000-2006
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006
 
 | Action | CP demandés pour 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- | --- |
@@ -1834,7 +1811,7 @@ Crédits de paiement de la génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p069-t368 pages=69 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2007 | AE demandées pour 2008 | CP demandés pour 2008 sur engagements antérieurs | CP demandés pour 2008 sur AE 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1843,7 +1820,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p069-t462 pages=69 -->
-Totaux des crédits de paiement pour ce programme
+- **Titre** : Totaux des crédits de paiement pour ce programme
 
 | CP demandés pour 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- |
@@ -1903,10 +1880,8 @@ Dans le cadre du présent PLF, le ministère donne suite aux recommandations exp
 <!-- p. 72 -->
 <!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p072-t173 pages=72 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1922,7 +1897,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 157 620 000 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 343 147 347 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La ventilation des crédits de paiement destinés à couvrir les engagements prévus au 31 décembre 2008 concerne uniquement l’action 14 « immobilier ». Ces crédits relèvent de plusieurs types : les crédits contractualisés (CPER 2000-2006 et contrats de projet 2007-2013) et les crédits spécifiques (Plan de mise en sécurité, établissement public du campus de Jussieu et autres établissements hors CPER ou contrats de partenariat public-privé). Les propositions de ventilation des crédits de paiement sur les années 2009 et suivantes prennent en compte pour une part les prévisions d’engagement des travaux (Jussieu, constructions hors CPER ou plan de mise en sécurité), pour une autre part un échéancier théorique pour la nouvelle génération des contrats 2007-2013 qu’il faudra nécessairement recadrer en fonction du rythme effectif des opérations et enfin le solde des engagements non couverts en crédits de paiement pour les CPER 2000-2006, soit 206,5M€ en 2009.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La ventilation des crédits de paiement destinés à couvrir les engagements prévus au 31 décembre 2008 concerne uniquement l’action 14 « immobilier ». Ces crédits relèvent de plusieurs types : les crédits contractualisés (CPER 2000-2006 et contrats de projet 2007-2013) et les crédits spécifiques (Plan de mise en sécurité, établissement public du campus de Jussieu et autres établissements hors CPER ou contrats de partenariat public-privé). Les propositions de ventilation des crédits de paiement sur les années 2009 et suivantes prennent en compte pour une part les prévisions d’engagement des travaux (Jussieu, constructions hors CPER ou plan de mise en sécurité), pour une autre part un échéancier théorique pour la nouvelle génération des contrats 2007-2013 qu’il faudra nécessairement recadrer en fonction du rythme effectif des opérations et enfin le solde des engagements non couverts en crédits de paiement pour les CPER 2000-2006, soit 206,5M€ en 2009.
 <!-- /tableau -->
 
 <!-- p. 73 -->
@@ -1930,10 +1905,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Formation initiale et continue du baccalauréat à la licence
-
 <!-- tableau id=p073-t207 pages=73 -->
-ACTION n° 01 : Formation initiale et continue du baccalauréat à la licence
+- **Titre** : ACTION n° 01 : Formation initiale et continue du baccalauréat à la licence
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1941,10 +1914,8 @@ ACTION n° 01 : Formation initiale et continue du baccalauréat à la licence
 | Crédits de paiement | 1 877 857 632 | 500 242 347 | 2 378 099 979 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p073-t307 pages=73 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1953,10 +1924,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p073-t455 pages=73 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1993,10 +1962,8 @@ Ce montant comprend la dotation globale de fonctionnement à hauteur de 337,3 M�
 | Crédits de paiement | 1 689 907 055 | 471 940 696 | 2 161 847 751 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p075-t476 pages=75 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2005,10 +1972,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p075-t615 pages=75 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2043,10 +2008,8 @@ Rémunérations. Le nombre total des personnels contribuant à ce programme et p
 | Crédits de paiement | 163 499 142 | 26 559 930 | 190 059 072 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p077-t653 pages=77 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2058,10 +2021,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p078-t184 pages=78 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2096,10 +2057,8 @@ La première concerne l’accueil de jeunes chercheurs étrangers en séjour pos
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p079-t467 pages=79 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2136,10 +2095,8 @@ Le mode de calcul de la subvention s’effectue sur la base du nombre d’étudi
 | Crédits de paiement | 237 905 076 | 111 921 736 | 349 826 812 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p080-t325 pages=80 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2148,10 +2105,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p080-t464 pages=80 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2202,10 +2157,8 @@ Dotations aux Centres d’acquisition et de diffusion de l’information scienti
 | Crédits de paiement | 736 162 820 | 65 603 016 | 801 765 836 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p082-t492 pages=82 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2214,10 +2167,8 @@ EFFECTIFS
 
 Des mesures nouvelles augmentent les actions 6 à 12 de 7 M€. Celles-ci ont pour objectif d’une part de favoriser les contrats sur la recherche universitaire à hauteur de 6,4 M€ et sont réparties entre les actions 6 à 12. D’autre part, elles ont pour but de renforcer les moyens alloués à l’institut universitaire de France à hauteur de 0,6 M€ et sont réparties entre les actions 7 et 8. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t686 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2249,10 +2200,8 @@ Les subventions pour charges de service public de cette action s’élèvent à 
 <!-- p. 84 -->
 <!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p084-t156 pages=84 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2261,10 +2210,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p084-t300 pages=84 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2295,10 +2242,8 @@ Par ailleurs sont prévus :
 | Crédits de paiement | 429 710 433 | 66 080 872 | 495 791 305 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p085-t362 pages=85 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2307,10 +2252,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p085-t506 pages=85 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2343,10 +2286,8 @@ L’ensemble des établissements de cette vague rassemblent en 2006, pour cette 
 | Crédits de paiement | 12 387 796 | 1 262 966 | 13 650 762 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p086-t595 pages=86 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2355,10 +2296,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p086-t737 pages=86 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2379,10 +2318,8 @@ Sur cette action, sont inscrits en subventions pour charges de service public 1,
 | Crédits de paiement | 109 375 468 | 19 041 648 | 128 417 116 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p087-t345 pages=87 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2391,10 +2328,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p087-t489 pages=87 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2430,10 +2365,8 @@ L’ensemble des établissements de cette vague rassemblent en 2006, pour cette 
 | Crédits de paiement | 756 876 448 | 82 697 398 | 839 573 846 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p088-t667 pages=88 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2445,10 +2378,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p089-t184 pages=89 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2481,10 +2412,8 @@ Les subventions pour charges de service public de cette action s’élèvent à 
 | Crédits de paiement | 902 725 386 | 96 778 888 | 999 504 274 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p090-t412 pages=90 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2493,10 +2422,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p090-t557 pages=90 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2532,10 +2459,8 @@ L’essentiel des dépenses de cette action concerne le financement des contrats
 | Crédits de paiement | 31 001 410 | 46 698 358 | 77 699 768 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p091-t558 pages=91 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2544,10 +2469,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p091-t700 pages=91 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2574,10 +2497,8 @@ Les subventions pour charges de service public de cette action s’élèvent à 
 
 - de l’Office de coopération et d’information muséographiques (OCIM) Ce centre de ressources à vocation nationale, installé au sein de l’université de Bourgogne, est spécialisé en muséographie et muséologie des sciences et des techniques. Il reçoit une subvention de 0,4 M€ pour organiser notamment 10 stages de formation et journées d’études et assurer la parution bimestrielle de « la lettre de l’OCIM », périodique de référence pour les professionnels de la muséologie. Une action nouvelle sera conduite en 2008 : la mise en place d’un observatoire de la culture scientifique et technique. Enfin, le ministère assure le financement d’actions spécifiques : La part destinée aux actions spécifiques représente sur cette action un montant de 1,3 M€. Ces crédits sont destinés à financer les projets de sauvegarde et de valorisation du patrimoine et de diffusion de la culture scientifique et technique présentés par les muséums d’histoire naturelle en région et les musées scientifiques nationaux.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p093-t330 pages=93 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2585,7 +2506,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p093-t448 pages=93 -->
-0,02 M€ sont destinés au financement d’associations dans le domaine de la muséologie. ACTION n° 14 : Immobilier
+- **Titre** : 0,02 M€ sont destinés au financement d’associations dans le domaine de la muséologie. ACTION n° 14 : Immobilier
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2593,10 +2514,8 @@ DÉPENSES D’INTERVENTION
 | Crédits de paiement | 325 899 735 | 1 105 653 144 | 1 431 552 879 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p093-t550 pages=93 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2605,10 +2524,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p093-t680 pages=93 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2649,10 +2566,8 @@ C’est donc une enveloppe globale de 67,5 M€ d’AE et de 82,5 M€ de CP qui
 
 Par décret du 7 décembre 2006 a été créé un établissement public d’aménagement universitaire chargé, par son expertise, d’appuyer l’État et ses établissements dans les politiques du patrimoine immobilier universitaire et dans les opérations menées sur tout le territoire. La montée en charge de cet établissement s’effectuera de façon progressive. Dans un premier temps, il est adossé à l’établissement public du campus de Jussieu (EPCJ) et bénéficie ainsi de l’expérience acquise par celui-ci sur des opérations complexes. Cet adossement permet en outre une mutualisation des moyens des deux établissements. La dotation affectée à l’EPAU s’élève à 1,84 M€ en 2008.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p095-t709 pages=95 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2672,10 +2587,8 @@ Compte tenu de la nature des opérations prévues, ces crédits se répartissent
 
 Un certain nombre de projets ne sont pas intégrés dans les contrats de projet signés entre l’État et les régions, à l’image d’opérations telles que la rénovation du Muséum national d’histoire naturelle (MNHN), les travaux liés à l’institut national d’histoire de l’art (INHA) ou la mise en œuvre du contrat triennal de Strasbourg. Muséum national d’histoire naturelle (MNHN) Au-delà de l’exceptionnelle valeur historique de certains édifices, il est nécessaire de protéger l’ensemble du patrimoine immobilier de cet établissement. L’ampleur des travaux et leur coût ont nécessité un échelonnement sur une durée correspondant à deux contrats de plan État Régions, 2000-2006 et 2007-2013. Institut national d’histoire de l’art (INHA) L’INHA a bénéficié dans le cadre de la gestion 2007 d’une AE de 1,9 M€ couverte à hauteur de 1,2 M€. II convient en 2008 de solder l’AE avec 0,7 M€ en CP et de prévoir les moyens nécessaires à la tranche 2008. Contrat triennal 2006-2008 « Strasbourg capitale européenne » Un contrat triennal 2006-2008 a été signé le 13 novembre 2006 entre l’état, la ville, la communauté urbaine de Strasbourg, la région Alsace et le département du Bas-Rhin. En 2008, dernière année du contrat triennal, il convient de prévoir une enveloppe d’AE de 7,25 M€ (11,25 M€ desquels sont déduits les AE déjà mises en place pour la BNUS soit 4 M€) couverte en CP à hauteur de 25 % soit 2 M€, ainsi qu’une enveloppe de CP destinés à couvrir des AE déjà mises en place de 3 M€. En outre d’autres opérations ont vocation à s’imputer sur cette enveloppe, à l’exemple du début de la reconstruction de l’école nationale supérieure de chimie de Mulhouse rattachée à l’université de Haute Alsace, de la rénovation de l’Institut national supérieur de formation et de recherche pour l’éducation des jeunes handicapés et les enseignements adaptés, du solde des engagements ouverts suite à l’explosion de l’usine AZF à Toulouse ou de l’inscription des autorisations d’engagement nécessaires à la mise en place des opérations en partenariat public privé. Compte tenu de la nature des opérations hors CPER prévues, ces crédits d’un montant total de 168,5 M€ en AE et 53,1 M€ en CP se répartissent entre les titres 5 (pour les opérations pilotées par l’État) et 7 (pour les opérations à maîtrise d’ouvrage Établissements ou collectivités locales). Sur le titre 5, il est prévu d’ouvrir 14,2 M€ en AE et 30,6 M€ en CP. Au-delà des crédits budgétaires, il est en outre prévu de rattacher des crédits provenant d’une part de collectivités territoriales et d’autres organismes tels que les universités, les centres régionaux des œuvres universitaires, le Centre national de la recherche scientifique (CNRS), l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), et, d’autre part, du Fonds européen de développement régional (FEDER), pour un montant de 45 M€ en AE et en CP (dont 15 M€ pour le FEDER). La majorité des opérations liées aux fonds de concours relatifs aux constructions universitaires s’inscrivent dans le cadre des contrats passés entre l’État et les régions.
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p096-t726 pages=96 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2699,10 +2612,8 @@ Compte tenu de la nature des opérations hors CPER prévues, ces crédits se ré
 
 Sur l’enveloppe des crédits d’opérations, une part correspondant notamment aux opérations de reconstruction et de restructuration est inscrite en titre 7 (70,1 M€ en AE et 91,8 M€ en CP), le solde étant imputé sur le titre 3. COÛTS SYNTHÉTIQUES
 
-#### Décomposition de la dépense immobilière
-
 <!-- tableau id=p097-t441 pages=97 -->
-Décomposition de la dépense immobilière
+- **Titre** : Décomposition de la dépense immobilière
 
 |  | 2005 › AP | 2005 › CP | 2006 › AE | 2006 › CP | 2007 › AE | 2007 › CP | 2008 AE CP 216,5 51,5 265,0 168,5 53,1 385 369,6 140,8 140,8 7,7 7,7 294,6 294,6 171,0 171,0 91,4 91,4 18,2 18,2 16,0 16,0 435,4 435,4 67,5 82,5 151,6 216,4 1,8 1,8 220,9 300,7 1 041,4 1 105,7 › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2733,10 +2644,8 @@ Décomposition de la dépense immobilière
 <!-- p. 98 -->
 <!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### ACTION n° 15 : Pilotage et support du programme
-
 <!-- tableau id=p098-t151 pages=98 -->
-ACTION n° 15 : Pilotage et support du programme
+- **Titre** : ACTION n° 15 : Pilotage et support du programme
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2744,10 +2653,8 @@ ACTION n° 15 : Pilotage et support du programme
 | Crédits de paiement | 838 895 445 | 167 755 833 | 1 006 651 278 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p098-t251 pages=98 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Ens. 1er degré | Ens. 2nd degré | Ens. stagiaires | Ens. chercheurs | Suivi des étudiants | Pers. Encad. | Pers. ATOS | Bib musées | ETPT 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2756,10 +2663,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p098-t388 pages=98 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2787,10 +2692,8 @@ Les subventions pour charge de service public pour cette action correspondent à
 
 L’accroissement de la dimension internationale de l'enseignement supérieur Dans un contexte accru de concurrence internationale entre universités, le ministère participe au rayonnement de ses établissements d’enseignement supérieur et promeut la mobilité des étudiants pour un montant total de 10,5 M€. Dans cette enveloppe, 4,9 M€ assurent le financement des politiques d'ouverture internationale menées par établissements, notamment via les contrats d’établissement.  Une enveloppe de 3,0 M€ finance également divers organismes chargés de promouvoir l’enseignement supérieur français à l’étranger. Enfin, 2,6 M€ sont consacrés à des actions destinées notamment à soutenir la mobilité et les échanges internationaux des étudiants, des enseignants et des chercheurs, à développer de formations vers l’international ou encore le soutien à la mise en œuvre de projets communautaires et multilatéraux (une enveloppe complémentaire est inscrite à ce titre en dépenses d’intervention pour les organismes non opérateurs). La formation des personnels enseignants chercheurs et IATOS Le montant total consacré à la formation des personnels enseignants chercheurs et IATOS s’élève à 8,3 M€. La formation des personnels enseignants chercheurs et IATOS est principalement soutenue via les contrats quadriennaux pour un montant de 4,0 M€. Des actions spécifiques d’un montant de 2,4 M€ visent à soutenir la formation des personnels enseignant et IATOS (0,7M€) ainsi que l’organisation d’examens et concours à hauteur de 1,7 M€. Une mesure de transfert en provenance de l’action 05 Bibliothèques a permis d’inscrire sur cette action les 0,4 M€ alloués à l’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB). Enfin, de cette action relèvent également des crédits destinés à soutenir les centres d’initiation à l’enseignement supérieur pour un montant de 1,5 M€. La vocation des CIES est en effet d’assurer aux moniteurs une offre de formation les préparant à l’exercice du métier d’enseignant chercheur (10 jours de formation annuelle prévoyant notamment la mise en place d’ateliers-projets destinés à la diffusion de la culture scientifique et technique).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p100-t529 pages=100 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2814,10 +2717,8 @@ Les dépenses de transferts sur cette action comprennent les transferts à diver
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p102-t221 pages=102 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2854,10 +2755,8 @@ L’évolution du plafond d’emploi sur le programme 150 est décrite dans le v
 <!-- p. 105 -->
 <!-- entete-page: PLF 2008 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 105 -->
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p105-t143 pages=105 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2901,10 +2800,9 @@ Le recteur d'académie, en qualité de chancelier des universités, représente 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2008 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 107 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p107-t231 pages=107 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p107-t231 pages=107 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2950,7 +2848,7 @@ Le chiffre correspondant aux subventions de l'état dans les ressources de l'op�
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p108-t224 pages=108 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -2962,7 +2860,7 @@ Les ressources des universités proviennent :
 -des subventions de l’État, pour 49% ; - des subventions d’autres collectivités pour 17%, dont une part importante émane des collectivités territoriales (43%) et de l’union européenne (15%) ; - des ressources propres pour 34%, sur trois postes principaux représentant les deux tiers de ces ressources : les droits d’inscription, les ressources de la formation continue et celles des contrats de recherche.
 
 <!-- tableau id=p108-t380 pages=108 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -2991,10 +2889,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 
 Les montants indiqués en dépenses et recettes sont issus d’une enquête déclarative des établissements. Les écarts constatés entre dépenses et recettes sont généralement dus aux modalités de décompte des dépenses décaissables qui ne sont pas homogènes d’un établissement à l’autre. La refonte de l'application Cofisup permettra dès 2008 de fiabiliser le volet opérateurs du PAP.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p109-t212 pages=109 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -3036,10 +2932,9 @@ Les principaux objectifs des IUFM sont l’amélioration :
 
 -de leur taux de réussite aux concours de recrutement des personnels enseignants et d’éducation ; - de leur capacité à délivrer une formation de qualité en adéquation avec la politique éducative du ministère. Une réflexion est actuellement en cours pour rénover les indicateurs permettant de mesurer la réussite de ces deux objectifs.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p111-t234 pages=111 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p111-t234 pages=111 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3065,7 +2960,7 @@ Le chiffre correspondant aux subventions de l'État dans les ressources de l'op�
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p111-t632 pages=111 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -3082,7 +2977,7 @@ Total
 <!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p112-t127 pages=112 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -3100,10 +2995,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 | Totaux | 27 167 | 93 302 | 28 777 | 149 246 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p112-t397 pages=112 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -3138,10 +3031,9 @@ Le directeur d’un IEP est nommé par décret, sur proposition du conseil d’a
 
 La Fondation nationale des sciences politiques (FNSP) est régie par ses textes fondateurs, l’ordonnance n° 45-2284 du 9 octobre 1945 et le décret n°46-492 du 22 mars 1946 qui en a fixé les règles d’organisation. La Fondation est une personne morale de droit privé chargée d’une mission de service public. Dépourvue de capital, elle est donc privée de l’indépendance financière qui caractérise habituellement les fondations d’utilité publique. La FNSP assure la gestion administrative et financière de l’Institut d’études politiques de Paris. Elle fixe notamment les moyens de fonctionnement de l’Institut et les droits de scolarité pour les diplômes propres à l’Institut. L’Institut d’études politiques de Paris est un établissement public à caractère scientifique, culturel et professionnel constitué sous la forme d’un grand établissement au sens de l'article L. 717-1 du code de l'éducation. Son budget intègre la rémunération de l’intégralité des personnels qui lui sont affectés.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p113-t620 pages=113-114 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p113-t620 pages=113-114 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3177,7 +3069,7 @@ Le chiffre correspondant aux subventions de l'État dans les ressources de l'op�
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p114-t502 pages=114 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -3189,7 +3081,7 @@ Total
 -des subventions de l’État, pour 53% ; - des subventions d’autres collectivités pour 7%, dont près de la moitié émane des collectivités territoriales ; - des ressources propres pour 40%, sur trois postes principaux représentant plus des deux tiers de ces ressources : les droits d’inscription (51%) les ressources de la formation continue (14%) et celles des contrats de recherche (4%).
 
 <!-- tableau id=p114-t658 pages=114-115 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -3220,10 +3112,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 
 Les montants indiqués en dépenses et recettes sont issus d’une enquête déclarative des établissements. Les écarts constatés entre dépenses et recettes sont généralement dus aux modalités de décompte des dépenses décaissables qui ne sont pas homogènes d’un établissement à l’autre. La refonte de l'application Cofisup permettra dès 2008 de fiabiliser le volet opérateurs du PAP.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p115-t340 pages=115 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -3252,10 +3142,9 @@ Au titre du programme 150, les ENS relèvent essentiellement de l’action 02 «
 
 Les décrets du 26 août 1987 portant respectivement statut des quatre écoles normales supérieures placent ces établissements sous la tutelle de la ministre chargée de l’enseignement supérieur. Chaque ENS conclut un contrat quadriennal avec le ministère en charge de l’enseignement supérieur. Cet engagement permet de fixer les objectifs en termes d’offre de formation, de diversification des parcours, d’ouverture internationale, de développement et de rayonnement de l’école. Les contrats des deux ENS d’Île-de-France couvrent la période 2006-2009 et ceux des 2 écoles lyonnaises, qui ont été signés le 18 juillet 2007, concernent les années 2007-2010.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p116-t382 pages=116-117 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p116-t382 pages=116-117 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3298,7 +3187,7 @@ Le chiffre correspondant aux subventions de l'État dans les ressources de l'op�
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p117-t392 pages=117 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -3312,7 +3201,7 @@ Total
 -des subventions de l’État, pour 44% ; - des subventions d’autres collectivités pour 32%, dont un tiers provient des collectivités territoriales et de l’union européenne (20%) ; - des ressources propres pour 24%, sur deux postes principaux : les ressources des contrats de recherche pour 38% et dans une moindre mesure celles des droits d’inscription.
 
 <!-- tableau id=p117-t548 pages=117-118 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -3340,10 +3229,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 
 Les montants indiqués en dépenses et recettes sont issus d’une enquête déclarative des établissements. Les écarts constatés entre dépenses et recettes sont généralement dus aux modalités de décompte des dépenses décaissables qui ne sont pas homogènes d’un établissement à l’autre. La refonte de l'application Cofisup permettra dès 2008 de fiabiliser le volet opérateurs du PAP.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p118-t340 pages=118 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -3384,10 +3271,9 @@ Les EFE relèvent principalement de l’action 11 « Recherche universitaire en 
 
 L’article L.717-1 du code de l’éducation dispose que des décrets en conseil d’Etat fixent les règles particulières d’organisation et de fonctionnement des écoles françaises à l’étranger. Les cinq écoles sont placées sous la tutelle du ministère chargé de l’enseignement supérieur. Les contrats quadriennaux fixent les objectifs de la politique scientifique de ces établissements. Chaque renouvellement de contrat donne lieu à une évaluation des écoles. Les cinq écoles françaises à l’étranger appartiennent à la vague contractuelle B (2004-2007). Compte tenu de la spécificité de ces établissements, deux objectifs du programme sont privilégiés pour la mesure de la performance : la valorisation des activités scientifiques (publications d’ouvrages et d’articles, opérations donnant lieu à des rencontres scientifiques) et l’accès aux ressources documentaires.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p119-t546 pages=119 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p119-t546 pages=119 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3406,7 +3292,7 @@ Le chiffre correspondant aux subventions de l'État dans les ressources de l'op�
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p120-t151 pages=120 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3418,7 +3304,7 @@ Les ressources des écoles françaises à l’étranger proviennent :
 -des subventions de l’État, pour 90% ; - des subventions d’autres collectivités pour 3% ; - des ressources propres pour 7%.
 
 <!-- tableau id=p120-t283 pages=120 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -3433,10 +3319,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 
 Les montants indiqués en dépenses et recettes sont issus d’une enquête déclarative des établissements. Les écarts constatés entre dépenses et recettes sont généralement dus aux modalités de décompte des dépenses décaissables qui ne sont pas homogènes d’un établissement à l’autre. La refonte de l'application Cofisup permettra dès 2008 de fiabiliser le volet opérateurs du PAP.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p120-t539 pages=120 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -3490,10 +3374,9 @@ Les liens entre les établissements et le ministère relèvent essentiellement d
 <!-- p. 122 -->
 <!-- entete-page: 122 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2008 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p122-t144 pages=122 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p122-t144 pages=122 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3536,7 +3419,7 @@ Le chiffre correspondant aux subventions de l'État dans les ressources de l'op�
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p123-t151 pages=123 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3548,7 +3431,7 @@ Les ressources des écoles et formations d’ingénieurs proviennent :
 -des subventions de l’État, pour 40% ; - des subventions d’autres collectivités pour 16%, dont la moitié émane des collectivités territoriales et de 15% de l’union européenne ; - des ressources propres pour 44%, sur trois postes principaux représentant plus de la moitié de ces ressources : les droits d’inscription (11%), les ressources de la formation continue (13%) et surtout celles des contrats de recherche (29%).
 
 <!-- tableau id=p123-t319 pages=123 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -3576,10 +3459,8 @@ Les montants indiqués en dépenses et recettes sont issus d’une enquête déc
 <!-- p. 124 -->
 <!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2008 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p124-t137 pages=124 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -3611,10 +3492,9 @@ Ces établissements sont rattachés au titre du programme 150 aux actions relati
 
 Tous les établissements de cette catégorie disposent d'un contrat conclu au cours de vagues successives. Les négociations quadriennales conduites, notamment avec la direction de la recherche, fixent les objectifs de la politique scientifique de ces établissements, dont l’évaluation est réalisée lors de chaque renouvellement de contrat.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p126-t383 pages=126-127 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p126-t383 pages=126-127 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3656,7 +3536,7 @@ Le chiffre correspondant aux subventions de l'État dans les ressources de l'op�
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p127-t377 pages=127 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -3670,7 +3550,7 @@ Total
 -des subventions de l’État, pour 62% ; - des subventions d’autres collectivités pour 8%, dont les deux tiers proviennent des collectivités territoriales (43%) et de l’union européenne (20%) ; - des ressources propres pour 30%, sur deux postes principaux : les droits d’inscription et les ressources des contrats de recherche.
 
 <!-- tableau id=p127-t534 pages=127 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -3693,10 +3573,8 @@ Les montants indiqués en dépenses et recettes sont issus d’une enquête déc
 <!-- p. 128 -->
 <!-- entete-page: 128 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2008 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p128-t188 pages=128 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -3723,10 +3601,9 @@ Dans le programme 150 « Formations supérieures et recherche universitaire », 
 
 Tous ces opérateurs disposent de l’autonomie pédagogique, administrative et financière. La tutelle des grands établissements est assurée directement par la ministre chargée de l'enseignement supérieur, à l'exception de l’université de technologie Paris-Dauphine, qui relève du recteur de l'académie de Paris. S'agissant des EPA, la tutelle est assurée par le recteur de l'académie compétent. Leurs activités de formation, de recherche et de documentation font l’objet, dans le cadre de la carte des formations supérieures, de contrats d’établissement quadriennaux avec l’État. Ils délivrent des diplômes propres et sont pour la plupart d’entre eux également habilités par la ministre chargée de l’enseignement supérieur à délivrer des diplômes nationaux. Chaque renouvellement de contrat donne lieu à une évaluation des établissements.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p129-t607 pages=129-130 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p129-t607 pages=129-130 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3771,7 +3648,7 @@ Le chiffre correspondant aux subventions de l'État dans les ressources de l'op�
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p130-t665 pages=130 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -3788,7 +3665,7 @@ Total
 <!-- entete-page: PLF 2008 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 131 -->
 
 <!-- tableau id=p131-t127 pages=131 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -3814,10 +3691,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 
 Les montants indiqués en dépenses et recettes sont issus d’une enquête déclarative des établissements. Les écarts constatés entre dépenses et recettes sont généralement dus aux modalités de décompte des dépenses décaissables qui ne sont pas homogènes d’un établissement à l’autre. La refonte de l'application Cofisup permettra dès 2008 de fiabiliser le volet opérateurs du PAP.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p131-t594 pages=131 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -3849,10 +3724,9 @@ Le ministère siège au conseil d’administration de l’établissement public 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2008 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 133 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p133-t144 pages=133 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p133-t144 pages=133 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3865,7 +3739,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p133-t306 pages=133 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -3879,7 +3753,7 @@ Total
 -5,28 M€ de ressources propres et produits financiers, - 35,56 M€ de prélèvement sur le fonds de roulement de l’établissement et - 11,0 M€ (prévision de financement de l’opération de restructuration de l’îlot Cuvier sur le CPER).
 
 <!-- tableau id=p133-t476 pages=133 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -3894,10 +3768,8 @@ De nombreuses études et travaux déjà en cours en 2006 se poursuivront sur 200
 <!-- p. 134 -->
 <!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2008 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p134-t167 pages=134 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -4049,10 +3921,8 @@ DU PREMIER DEGRÉ
 <!-- p. 136 -->
 <!-- entete-page: 136 Formations supérieures et recherche universitaire Programme n° 150 ANALYSE DES COÛTS PLF 2008 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p136-t168 pages=136 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4183,10 +4053,8 @@ L’amélioration de la vie étudiante constitue l’un des cinq grands chantier
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p144-t254 pages=144 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4197,10 +4065,8 @@ L’amélioration de la vie étudiante constitue l’un des cinq grands chantier
 | Totaux |  | 81 378 865 | 376 573 398 | 1 487 652 008 | 4 848 980 | 1 950 453 251 | 4 000 000 |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p144-t440 pages=144 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4216,10 +4082,8 @@ L’amélioration de la vie étudiante constitue l’un des cinq grands chantier
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p145-t255 pages=145 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4230,10 +4094,8 @@ L’amélioration de la vie étudiante constitue l’un des cinq grands chantier
 | Totaux |  | 73 000 068 | 343 123 398 | 1 423 737 258 | 7 048 980 | 1 846 909 704 | 5 000 000 |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p145-t441 pages=145 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4249,10 +4111,8 @@ L’amélioration de la vie étudiante constitue l’un des cinq grands chantier
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p146-t255 pages=146 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4263,10 +4123,8 @@ L’amélioration de la vie étudiante constitue l’un des cinq grands chantier
 | Totaux |  | 44 488 728 | 421 275 878 | 1 327 223 142 | 2 265 195 | 1 795 252 943 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p146-t441 pages=146 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4280,10 +4138,8 @@ L’amélioration de la vie étudiante constitue l’un des cinq grands chantier
 <!-- p. 147 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 231 Vie étudiante 147 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p147-t237 pages=147 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4313,7 +4169,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p148-t321 pages=148 unite="(En millions d’euros)" -->
+<!-- tableau id=p148-t321 pages=148 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -4327,10 +4185,9 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 |  | Réf. CGI: 81-36° - Bénéficiaires: Ménages - Nombre de bénéficiaires non déterminé - Méthode de chiffrage: Reconstitution de base taxable à partir de données DGI - Niveau de fiabilité du chiffrage: ordre de grandeur - Changement de méthode de chiffrage par rapport au dernier PLF: Oui - Année de création de la dépense: 2004 - Année de dernière modification substantielle de la dépense : 2007 |  |  |  |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p148-t591 pages=148-149 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p148-t591 pages=148-149 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -4364,10 +4221,8 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p150-t236 pages=150 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4487,7 +4342,7 @@ Les études statistiques montrent que les chances de réussite pour l’enfant s
 #### INDICATEUR 1.1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p156-t144 pages=156 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4501,7 +4356,7 @@ Précisions méthodologiques : Pourcentage de jeunes suivant ou ayant suivi des 
 #### INDICATEUR 1.2 : Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p156-t437 pages=156 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4517,7 +4372,7 @@ Précisions méthodologiques : Le niveau visé de chaque diplôme a été reclas
 #### INDICATEUR 1.3 : Taux de réussite des boursiers par rapport aux non-boursiers
 
 <!-- tableau id=p156-t713 pages=156 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | (1)Ecart de taux de réussite en Licence | Unité › Points | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4540,7 +4395,7 @@ Précisions méthodologiques : Indicateur en cours de construction. Date de livr
 #### INDICATEUR 1.4 : Taux de paiement des bourses sur critères sociaux pour les mois de novembre et de décembre
 
 <!-- tableau id=p157-t338 pages=157 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4570,7 +4425,7 @@ Le développement de l’accueil d’étudiants étrangers dans les établisseme
 #### INDICATEUR 2.1 : Répartition de la couverture des besoins en logements
 
 <!-- tableau id=p158-t229 pages=158 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4584,7 +4439,7 @@ Précisions méthodologiques : Cet indicateur présente la moyenne de l’offre 
 #### INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p158-t518 pages=158 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4600,7 +4455,7 @@ Précisions méthodologiques : Cet indicateur est basé sur les enquêtes de l�
 #### INDICATEUR 2.3 : Coût de fonctionnement par lit en gestion directe et par repas
 
 <!-- tableau id=p159-t144 pages=159 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4618,7 +4473,7 @@ L’objectif est d’assurer un meilleur suivi sanitaire de l’état de la popu
 #### INDICATEUR 3.1 : Pourcentage des étudiants du cursus licence ayant bénéficié d’une visite médicale au cours de l’année
 
 <!-- tableau id=p160-t156 pages=160 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4633,10 +4488,8 @@ Précisions méthodologiques : L’enquête a été lancée pour la première fo
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p161-t221 pages=161 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4647,10 +4500,8 @@ Précisions méthodologiques : L’enquête a été lancée pour la première fo
 | Totaux |  | 81 378 865 | 1 869 074 386 | 1 950 453 251 | 81 378 865 | 1 869 074 386 | 1 950 453 251 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p161-t413 pages=161 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -4684,10 +4535,8 @@ Le programme comprend 1 687 ETPT. A structure courante, le nombre d’ETPT augme
 
 Cette augmentation est due au transfert en provenance du programme 150 « Formations supérieures et recherche universitaire », de 180 ETPT correspondant à 179 ETPT de personnels administratifs, techniques et de service et à 1 ETPT de personnels d’encadrement. Ce transfert complète celui opéré en 2007. Parmi les personnels de ce programme, environ 42 % appartiennent à la catégorie A, 32 % à la catégorie B et 26 % à la catégorie C.
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p162-t225 pages=162 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -4701,10 +4550,8 @@ Ce programme regroupe les rémunérations des personnels intervenant au titre de
 
 #### MESURES GÉNÉRALES
 
-#### 1 - Coût annuel en euros par catégorie d’emploi hors CAS pensions (vp 2008)
-
 <!-- tableau id=p162-t484 pages=162 -->
-1 - Coût annuel en euros par catégorie d’emploi hors CAS pensions (vp 2008)
+- **Titre** : 1 - Coût annuel en euros par catégorie d’emploi hors CAS pensions (vp 2008)
 
 | Catégories d’emplois | Coût entrant | Coût sortant | Coût moyen |
 | --- | --- | --- | --- |
@@ -4750,10 +4597,8 @@ L’évolution de la dépense de Cas pensions  et de la cotisation FNAL entre 20
 <!-- p. 164 -->
 <!-- entete-page: 164 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p164-t173 pages=164 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -4769,7 +4614,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. En 2008, l’ensemble des dépenses du programme est géré en AE = CP.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. En 2008, l’ensemble des dépenses du programme est géré en AE = CP.
 <!-- /tableau -->
 
 <!-- p. 165 -->
@@ -4777,10 +4622,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Aides directes
-
 <!-- tableau id=p165-t207 pages=165 -->
-ACTION n° 01 : Aides directes
+- **Titre** : ACTION n° 01 : Aides directes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4790,10 +4633,8 @@ ACTION n° 01 : Aides directes
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p165-t346 pages=165 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4804,10 +4645,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le réseau des œuvres universitaires et scolaires consacre 22,46 M€ sur la subvention pour charges de service public qu’il reçoit de l’Etat au titre de cette action. Cette part correspond au financement de la rémunération et des charges connexes des personnels administratifs chargés des questions relatives aux aides directes (gestion du dossier social unique) dans les 28 centres régionaux des œuvres universitaires et scolaires (CROUS). Sur les 2 856 personnels administratifs titulaires rémunérés sur le budget des établissements du réseau, 653 assurent l’instruction des dossiers de bourses.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p165-t570 pages=165 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4856,10 +4695,8 @@ A ces dépenses, il convient d’ajouter :
 
 - Le versement de financement au CNASEA : 0,7 M€ Ces crédits contribuent à la réinsertion professionnelle de demandeurs d’emploi qui ne peuvent bénéficier d’un autre régime conventionnel, ni d’une prise en charge par le conseil régional, en leur accordant les moyens de s’inscrire dans une démarche de formation professionnelle continue dans l’enseignement supérieur grâce à une aide financière attribuée sur plusieurs mois. Ces aides sont versées par le CNASEA, prestataire de service. Elles consistent en une indemnité mensuelle (« un mois-stagiaire ») de 683 € (773 € charges incluses) versée sur une durée comprise entre 6 et 12 mois, qui a été réduite à 4,6 ou 8 mois afin de permettre d’aider un plus grand nombre de demandeurs. Pour l’année universitaire 2006-2007, 265 candidats ont été sélectionnés.
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p167-t624 pages=167 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4874,7 +4711,7 @@ Les crédits d’un montant de 4,85 M€ en autorisations d’engagement et cré
 <!-- entete-page: 168 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p168-t215 pages=168 -->
-En 2008, il est prévu de financer 3 873 prêts au taux moyen de 2 282 €, soit 8,85 M€, dont 4,0 M€ de rattachements de crédits de fonds de concours. ACTION n° 02 : Aides indirectes
+- **Titre** : En 2008, il est prévu de financer 3 873 prêts au taux moyen de 2 282 €, soit 8,85 M€, dont 4,0 M€ de rattachements de crédits de fonds de concours. ACTION n° 02 : Aides indirectes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4884,10 +4721,8 @@ En 2008, il est prévu de financer 3 873 prêts au taux moyen de 2 282 €, soit
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p168-t354 pages=168 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4920,10 +4755,8 @@ Les crédits prévus au titre des transferts aux autres collectivités s‘élè
 | Crédits de paiement | 81 378 865 | 56 222 439 | 137 601 304 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p169-t539 pages=169 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- |
@@ -4936,10 +4769,8 @@ EFFECTIFS
 
 (*) Enseignants des services (inter)universitaires d’activités physiques et sportives – S(I)UAPS NB: effectifs en ETPT ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p169-t724 pages=169 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4973,10 +4804,8 @@ Les subventions pour charges de service public, d’un montant de 47,6 M€, cou
 
 - des aides au financement de dispositifs structurels et collectifs nécessaires à l’accompagnement des études : acquisition de matériel et de logiciels adaptés, mise en accessibilité de la documentation dans les bibliothèques, périphériques de travail…. A ces crédits, vient s’ajouter une dotation nouvelle de 15,0 M€, destinée à financer les travaux immobiliers d’accessibilité comme les rampes d’accès, l’automatisation d’ouverture des portes, l’installation d’ascenseurs, la pose d’appareils sanitaires adaptés…
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p171-t465 pages=171 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5009,10 +4838,8 @@ Le montant des transferts aux autres collectivités de cette action s’élève 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p172-t340 pages=172 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5036,10 +4863,8 @@ Cette action « pilotage et animation du programme » regroupe les crédits :
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p173-t221 pages=173 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5061,10 +4886,8 @@ La majeure partie de la dépense est destinée au réseau des œuvres universita
 
 Les emplois imputés sur le programme 231 sont inclus dans le plafond d’emplois du ministère et correspondent aux emplois affectés dans les établissements d’enseignement supérieur, opérateurs de l’Etat, au titre de la vie étudiante. Les emplois rémunérés par les opérateurs, hors plafond d’emploi du ministère, concernent  les emplois du réseau des œuvres universitaires. Les emplois des établissements d’enseignement supérieur apparaissent dans la partie opérateur du programme 150, sans qu’il ne soit fait à ce stade de distinction entre les emplois dédiés à la vie étudiante et les emplois dédiés à la formation et à la recherche.
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p173-t662 pages=173 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5129,10 +4952,9 @@ Le réseau s’est fixé comme objectif dans son contrat quadriennal des mesures
 <!-- p. 176 -->
 <!-- entete-page: 176 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2008 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p176-t182 pages=176 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p176-t182 pages=176 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5151,7 +4973,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p176-t433 pages=176 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -5346,10 +5168,8 @@ L’ÉDUCATION NATIONALE
 <!-- p. 183 -->
 <!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 231 Vie étudiante 183 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p183-t168 pages=183 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5483,10 +5303,8 @@ Européenne
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p190-t254 pages=190 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -5510,10 +5328,8 @@ Européenne
 <!-- p. 191 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires CRÉDITS DU PROGRAMME Programme n° 172 191 -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p191-t254 pages=191 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -5539,10 +5355,8 @@ Européenne
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p192-t255 pages=192 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5566,10 +5380,8 @@ Européenne
 <!-- p. 193 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires CRÉDITS DU PROGRAMME Programme n° 172 193 -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p193-t254 pages=193 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5595,10 +5407,8 @@ Européenne
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p194-t255 pages=194 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5610,10 +5420,8 @@ Européenne
 | Totaux |  | 277 193 034 | -2 039 883 | 419 023 | 104 410 460 | 379 982 634 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p194-t458 pages=194 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5628,10 +5436,8 @@ Européenne
 <!-- p. 195 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires CRÉDITS DU PROGRAMME Programme n° 172 195 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p195-t237 pages=195 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5662,7 +5468,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p196-t321 pages=196 unite="(En millions d’euros)" -->
+<!-- tableau id=p196-t321 pages=196 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -5676,10 +5484,9 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 |  | PLF: Non - Année de création de la dépense: 2006 - Année de dernière modification substantielle de la dépense : 2006 |  |  |  |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p196-t560 pages=196 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p196-t560 pages=196 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -5694,10 +5501,9 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- p. 197 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires CRÉDITS DU PROGRAMME Programme n° 172 197 -->
 
-#### DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p197-t143 pages=197 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p197-t143 pages=197 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -5725,10 +5531,8 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p198-t236 pages=198 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -6010,7 +5814,7 @@ La qualité de la science française se manifeste principalement par sa capacit�
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p210-t349 pages=210 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6026,7 +5830,7 @@ Précisions méthodologiques : Cet indicateur permet de mesurer la part de la pr
 #### INDICATEUR 1.2 : Reconnaissance scientifique des opérateurs du programme
 
 <!-- tableau id=p211-t144 pages=211 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6040,7 +5844,7 @@ Le financement de la recherche sur projets est un mécanisme très répandu dans
 #### INDICATEUR 2.1 : Part des financements sur projets de l’ANR dans les financements (hors masse salariale) alloués aux opérateurs principaux de recherche
 
 <!-- tableau id=p211-t606 pages=211 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6071,7 +5875,7 @@ Limites et biais connus : Au numérateur apparaissent les versements de l’ANR 
 #### INDICATEUR 2.2 : Taux de retour français sur les projets financés par les programmes cadres de l’Union Européenne
 
 <!-- tableau id=p212-t444 pages=212 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6088,7 +5892,7 @@ Pour être compétitive au plan international, la recherche publique doit faire 
 #### INDICATEUR 3.1 : Part des crédits recherche de la mission consacrée à chacun des domaines prioritaires de l’action gouvernementale définis en comité interministériel (sciences du vivant et sciences et technologies de l’information et de la communication)
 
 <!-- tableau id=p213-t178 pages=213 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6101,7 +5905,7 @@ Précisions méthodologiques : Cet indicateur est construit à partir de l’enq
 #### INDICATEUR 3.2 : Réactivité scientifique thématique des opérateurs du programme
 
 <!-- tableau id=p213-t440 pages=213 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6121,7 +5925,7 @@ Les organismes de recherche du programme forment un socle de production de conna
 #### INDICATEUR 4.1 : Part des opérateurs du programme dans les brevets déposés
 
 <!-- tableau id=p214-t261 pages=214 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6135,7 +5939,7 @@ Précisions méthodologiques : Cet indicateur mesure la part des demandes de dé
 #### INDICATEUR 4.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p214-t584 pages=214 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6151,7 +5955,7 @@ Précisions méthodologiques : Cet indicateur est construit par la Direction de 
 #### INDICATEUR 4.3 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p215-t156 pages=215 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6164,7 +5968,7 @@ Précisions méthodologiques : Cet indicateur est construit par le DEPP sur la b
 #### INDICATEUR 4.4 : Effet de levier des moyens incitatifs publics mobilisés en faveur de la création d’entreprises
 
 <!-- tableau id=p215-t424 pages=215 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6176,7 +5980,7 @@ Précisions méthodologiques : Cet indicateur est construit à partir d’une en
 #### INDICATEUR 4.5 : Dépenses de R&D privée supplémentaire par euro de crédit d’impôt recherche
 
 <!-- tableau id=p215-t669 pages=215 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6195,7 +5999,7 @@ La construction de l’espace européen de la recherche décidée par les Chefs 
 #### INDICATEUR 5.1 : Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (PCRD)
 
 <!-- tableau id=p216-t485 pages=216 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6210,7 +6014,7 @@ Précisions méthodologiques : La commission européenne maintient une base de d
 #### INDICATEUR 5.2 : Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (PCRD)
 
 <!-- tableau id=p217-t156 pages=217 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6222,7 +6026,7 @@ Précisions méthodologiques : Cet indicateur, comme l’indicateur de participa
 #### INDICATEUR 5.3 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 25) dans les articles des opérateurs du programme
 
 <!-- tableau id=p217-t336 pages=217 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6236,7 +6040,7 @@ La mobilité des chercheurs vers le secteur socio-économique est un des instrum
 #### INDICATEUR 6.1 : Pourcentage de chercheurs des établissements publics de recherche ayant rejoint l’enseignement supérieur dans l’année
 
 <!-- tableau id=p217-t708 pages=217 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6253,7 +6057,7 @@ Source des données : Direction générale de la recherche et de l’innovation.
 #### INDICATEUR 6.2 : Pourcentage de chercheurs du secteur public ayant rejoint une entreprise dans l’année
 
 <!-- tableau id=p218-t251 pages=218 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6267,7 +6071,7 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 #### INDICATEUR 7.1 : Attractivité des opérateurs du programme mesurée par la proportion d’étrangers parmi les chercheurs, postdoctorants et ingénieurs de recherche rémunérés par les opérateurs du programme
 
 <!-- tableau id=p218-t633 pages=218 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6281,10 +6085,8 @@ Précisions méthodologiques : Cet indicateur est construit par la DEPP à parti
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p219-t221 pages=219 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6313,7 +6115,7 @@ Précisions méthodologiques : Cet indicateur est construit par la DEPP à parti
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p220-t199 pages=220 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2007 | AE demandées pour 2008 | CP demandés pour 2008 sur engagements antérieurs | CP demandés pour 2008 sur AE 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6322,7 +6124,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p220-t297 pages=220 -->
-Totaux des crédits de paiement pour ce programme
+- **Titre** : Totaux des crédits de paiement pour ce programme
 
 | CP demandés pour 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- |
@@ -6339,10 +6141,8 @@ Le principe de ces contrats consiste à structurer fortement la recherche et la 
 <!-- p. 221 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 221 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p221-t173 pages=221 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -6358,7 +6158,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 7 690 000 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 222 -->
@@ -6366,10 +6166,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Pilotage et animation du programme et de la mission
-
 <!-- tableau id=p222-t207 pages=222 -->
-ACTION n° 01 : Pilotage et animation du programme et de la mission
+- **Titre** : ACTION n° 01 : Pilotage et animation du programme et de la mission
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6379,10 +6177,8 @@ ACTION n° 01 : Pilotage et animation du programme et de la mission
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p222-t346 pages=222 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6416,10 +6212,8 @@ Le support du programme regroupe les crédits de fonctionnement  (hors personnel
 
 - L’administration centrale du ministère de l’enseignement supérieur et de la recherche (site de la rue Descartes) En cohérence avec le décret n° 2007-1001 du 31 mai 2007 relatif aux attributions du ministre de l’enseignement supérieur et de la recherche, les crédits de fonctionnement et de communication de l’administration centrale du ministère de l’enseignement supérieur et de la recherche, dont l’essentiel figure en 2007 au programme 214 « soutien à la politique de l’éducation nationale », sont regroupés en 2008 sur le programme 172 « recherches scientifiques et technologiques pluridisciplinaires ». Ces crédits financent les moyens nécessaires au fonctionnement de la rue Descartes (notamment : fluides, gardiennage, nettoyage, chauffage, etc.), les frais de bureautique (impression, routage, reprographie) ainsi que les frais de déplacement et de représentation des services et du cabinet de la ministre. Ils ne comprennent pas les dépenses d’informatique ni celles d’investissement qui restent imputées sur le programme 214. Rapportées à l’effectif qu’accueillera le site en 2008 (direction générale de la recherche et de l’innovation (DGRI), direction générale de l’enseignement supérieur (DGES) et services associés, soit environ 550 personnes), ils représentent 10 000 € par agent environ. Ces crédits couvrent également les dépenses de communication. Globalement les crédits de fonctionnement du HCST et des services de l’administration centrale s’élèvent à 8,180 M€ en AE = CP.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p223-t465 pages=223 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6470,10 +6264,8 @@ Les moyens d’intervention et d’études de l’administration centrale de la 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p224-t521 pages=224 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6511,10 +6303,8 @@ Ils poursuivront notamment les objectifs généraux suivants :
 
 - les dettes subsistantes au titre des anciens dispositifs du fonds national de la science, du fonds de la recherche technologique et du fonds de compétitivité des entreprises, qui ont été reprises au budget de l’agence lors de sa création en application de l’article 138 de la loi de finances pour 2006. Une partie des moyens supplémentaires sera consacrée à des programmes orientés vers les besoins de recherche en matière d’écologie, de développement et d’aménagement durables, tels qu’ils seront identifiés à l’occasion du Grenelle de l’environnement ainsi que vers la recherche industrielle, y compris à travers le renforcement de certains programmes existants, tels ceux sur les écotechnologies ou les matériaux.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p225-t500 pages=225 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6528,10 +6318,8 @@ En 2008, les crédits d’intervention de cette action, inscrits jusqu’en 2006
 <!-- p. 226 -->
 <!-- entete-page: 226 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### ACTION n° 03 : Dispositifs d’aide à la formation à et par la recherche
-
 <!-- tableau id=p226-t151 pages=226 -->
-ACTION n° 03 : Dispositifs d’aide à la formation à et par la recherche
+- **Titre** : ACTION n° 03 : Dispositifs d’aide à la formation à et par la recherche
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6541,10 +6329,8 @@ ACTION n° 03 : Dispositifs d’aide à la formation à et par la recherche
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p226-t290 pages=226 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6559,10 +6345,8 @@ La procédure d'accueil de post-doctorants permet de recruter de jeunes docteurs
 
 - 400 contrats signés le 1er juillet 2003 et redistribués le 1er janvier 2005 puis le 1er juillet 2006 puis le 1er janvier 2008 (vague A) - 200 contrats signés le 1er juillet 2004 et redistribués le 1er janvier 2006 puis le 1er juillet 2007 (vague B) - 100 contrats signés le 1er juillet 2006 et redistribués le 1er janvier 2008 (vague C) - 100 contrats signés le 1er juillet 2007 (vague D) Au total, en 2008, l’encours représente 800 contrats post-doc (722 en EPST et 78 en EPIC). Le coût total théorique est le produit du coût du salaire mensuel chargé par le nombre de « mois contrats » à payer dans l'année. Il a été ajusté afin de prendre en compte forfaitairement la taxe sur les salaires qu’acquittent de façon résiduelle certains EPIC (BRGM, IRSN, IFREMER, CEA, CIRAD), suite à la modification du régime de la TVA applicable à chacun de ces établissements intervenue en 2006. Les organismes de recherche peuvent, sur la base de l’enveloppe de crédits reçue, moduler le niveau de rémunérations des post-doctorants qu’ils recrutent. Compte tenu de ces paramètres, le coût total s’élève à 28, 107 M€.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p226-t743 pages=226 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6580,10 +6364,8 @@ Les CIFRE constituent des contrats à durée déterminée de trois ans basés su
 
 Les conventions de formation par la recherche de techniciens supérieurs (CORTECHS) permettent l’embauche sur 12 mois au niveau BTS/DUT sur un projet de développement technologique. La gestion du dispositif est confiée à OSEO innovation qui subventionne l'entreprise d'accueil. Le coût budgétaire est calculé sur la base d’une subvention annuelle forfaitaire de 13.000 € versée par OSEO innovation à l’entreprise. L’encours (140 conventions passées au 1er juillet 2007) représente 0,910 M€. L’objectif pour 2008 de réaliser un flux de 300 conventions représente un coût total annuel de 1,950 M€. A ce montant  s’ajoutent les frais de gestion d’ OSEO innovation, représentant 5% du montant total des conventions nouvelles, soit 0,143 M€. La dotation CORTECHS au projet de loi de finances pour 2008 s’établit ainsi, comme en 2007, à  3,003 M€.
 
-#### ACTION n° 04 : Renforcement des liens entre science et société
-
 <!-- tableau id=p227-t626 pages=227 -->
-ACTION n° 04 : Renforcement des liens entre science et société
+- **Titre** : ACTION n° 04 : Renforcement des liens entre science et société
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6596,10 +6378,8 @@ ACTION n° 04 : Renforcement des liens entre science et société
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p228-t180 pages=228 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6619,10 +6399,8 @@ L’Institut des hautes études pour la science et la technologie (IHEST) est un
 <!-- p. 229 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 229 -->
 
-#### ACTION n° 05 : Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé
-
 <!-- tableau id=p229-t151 pages=229 -->
-ACTION n° 05 : Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé
+- **Titre** : ACTION n° 05 : Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6632,10 +6410,8 @@ ACTION n° 05 : Recherches scientifiques et technologiques en sciences de la vie
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p229-t290 pages=229 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6654,10 +6430,8 @@ Il est prévu une subvention pour charges de service public aux principaux opér
 
 - promouvoir le site d'Evry et la génomique. La subvention allouée au Genopôle en 2007 (3,000 M€) sera reconduite en 2008.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p229-t694 pages=229 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6720,10 +6494,8 @@ pérenniser les actions menées en 2007 : produire des connaissances scientifiqu
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p232-t678 pages=232 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6739,10 +6511,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs d’
 
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p233-t205 pages=233 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6760,10 +6530,8 @@ Les crédits d’intervention de cette action (0,521 M€) assurent le financeme
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p233-t590 pages=233 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6777,10 +6545,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs d’
 <!-- p. 234 -->
 <!-- entete-page: 234 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### ACTION n° 08 : Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies
-
 <!-- tableau id=p234-t151 pages=234 -->
-ACTION n° 08 : Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies
+- **Titre** : ACTION n° 08 : Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6790,10 +6556,8 @@ ACTION n° 08 : Recherches scientifiques et technologiques en physique nucléair
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p234-t290 pages=234 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6804,10 +6568,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu une subvention pour charges de service public aux opérateurs d’un montant de 209,350 M€ en autorisations d’engagement et crédits de paiement (dont opérateurs principaux : CNRS : 168,334 M€ ; CEA : 41,016 M€). Des éléments de justification complémentaire figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p234-t488 pages=234 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6830,10 +6592,8 @@ Agence ITER-France : 33,900 M€ Le projet ITER réunit l’Union européenne, l
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p235-t529 pages=235 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6844,10 +6604,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu une subvention pour charges de service public aux opérateurs d’un montant de 262,202 M€ en autorisations d’engagement et crédits de paiement (dont opérateurs principaux : CNRS : 228,454 M€ ; CEA : 27,185 M€ ; IPEV : 6,563 M€). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p235-t727 pages=235 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6870,10 +6628,8 @@ L’Observatoire européen austral (ESO) : 20,741 M€. Les installations opéra
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p236-t641 pages=236 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6887,10 +6643,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs d’
 <!-- p. 237 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 237 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p237-t167 pages=237 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6908,10 +6662,8 @@ Il est prévu le versement d’une dotation de 1,355 M€ au profit du CEPREMAP 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p237-t490 pages=237 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6934,10 +6686,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs d’
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p238-t184 pages=238 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6957,10 +6707,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs d’
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p238-t544 pages=238 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6975,7 +6723,7 @@ Il est prévu une subvention pour charges de service public aux opérateurs prin
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 239 -->
 
 <!-- tableau id=p239-t139 pages=239 -->
-Le détail par organisme des très grandes infrastructures de recherche est explicité dans le tableau ci-dessous.
+- **Titre** : Le détail par organisme des très grandes infrastructures de recherche est explicité dans le tableau ci-dessous.
 
 | Opérations | Description succincte | AE | CP |
 | --- | --- | --- | --- |
@@ -7014,10 +6762,8 @@ Le détail par organisme des très grandes infrastructures de recherche est expl
 | Total CEA |  | 62 200 000 | 62 200 000 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p239-t703 pages=239 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7040,10 +6786,8 @@ Afin que la France retrouve une puissance de calcul compatible avec son rang de 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p240-t465 pages=240 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7059,10 +6803,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs d’
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p241-t221 pages=241 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7072,10 +6814,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 6 080 000 | 6 080 000 | 3 540 208 364 | 3 540 208 364 | 4 677 180 030 | 4 677 180 030 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p241-t386 pages=241 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -7095,10 +6835,8 @@ Le PLF 2008 prévoit une progression de 491,0 ETPT des effectifs rémunérés pa
 <!-- p. 242 -->
 <!-- entete-page: 242 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2008 -->
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p242-t143 pages=242 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7144,10 +6882,9 @@ Le bilan de la programmation 2006 fait ressortir une forte croissance des activi
 <!-- p. 244 -->
 <!-- entete-page: 244 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2008 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p244-t144 pages=244 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p244-t144 pages=244 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7159,7 +6896,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p244-t293 pages=244 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -7175,7 +6912,7 @@ Total
 - 825,000 M€ de crédits d’intervention (+25,000 M€ en AE ; +235,000 M€ en CP) provenant de l’affectation d’une ressource fiscale. A ces moyens prévus en LFI 2007 viendront s’ajouter, en décision modificative au budget 2007, les reports de CP non consommés en 2006 (retards dans le financement de certains projets financés en régions dans le cadre du volet « recherche » des CPER, utilisation de ressources affectées telles celles reçues du ministère chargé de l’Emploi pour le programme « Santé-travail, santé-environnement », ou de l’Union européenne dans le cadre des Era-Nets).
 
 <!-- tableau id=p244-t572 pages=244 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Interventions | Total |
 | --- | --- | --- | --- | --- |
@@ -7233,10 +6970,8 @@ Ils poursuivront notamment les objectifs généraux suivants :
 <!-- p. 247 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 247 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p247-t192 pages=247 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -7277,10 +7012,9 @@ Entre 2004 et 2006, ce sont 349 projets de recherche, dont 29 contrats d’initi
 
 Quelques 64 études ont été menées dans les pays en développement dont plus de la moitié en recherche clinique, soit 22% des dépenses de subvention en 2006. Cette politique de recherche dans les pays du Sud repose sur l’implantation de sites permettant d’établir un réel partenariat avec les chercheurs et décideurs des pays. Avec la création d’une plateforme d’analyse génomique au cours de l’année 2006, l’ANRS s’est dotée d’un outil puissant pour mener des études de haut niveau sur l’influence du génome humain sur l’évolution de l’infection par le VIH et par les virus des hépatites. Cette plateforme sera ouverte à d’autres thématiques et résulte d’une collaboration réussie entre l’ANRS, l’INSERM et l’Université. Elle est située dans des locaux du site de la Pitié-Salpétrière à Paris et a été financée par l’ANRS, l’INSERM et les Universités Paris VI et XI. Tous les trois ans, la stratégie scientifique de l’ANRS est déterminée dans le cadre d’un schéma de programmation scientifique et de moyens. Le premier en date portait sur la période 2004-2006. Le schéma de programmation prévu pour la période 2007-2009 prévoit un renforcement des moyens dévolus aux recherches dans les pays en développement, sur les hépatites virales et sur le vaccin préventif. Le développement des collaborations et des stratégies européennes et internationales est également prévu. L’ANRS contribue aux actions 5 et 14 du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p248-t394 pages=248 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p248-t394 pages=248 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7292,7 +7026,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p248-t551 pages=248 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -7302,7 +7036,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Total
 
 <!-- tableau id=p248-t681 pages=248 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -7327,10 +7061,8 @@ Le soutien de l’État aux actions de l’ANRS s’inscrira à la fois dans les
 
 Le maintien de l’enveloppe ministérielle permettra d’assurer le développement du programme « Génomique » dans le cadre d’une nouvelle plate-forme génomique évolutive et d’accélérer la production des meilleurs candidats vaccins et d’assurer rapidement leur développement à l’horizon 2008-2009.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p250-t200 pages=250 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -7353,10 +7085,9 @@ L’Institut soutient et met en œuvre en moyenne 65 projets scientifiques par a
 
 Depuis le début des années 2000, les deux principaux enjeux pour l’IPEV ont consisté à exploiter de façon optimale les deux très grandes infrastructures que sont la station continentale antarctique « Concordia » et le navire océanographique « Marion Dufresne ». Objet d’une collaboration à parité entre la France et l’Italie, la station « Concordia » est la troisième base permanente sur le plateau continental Antarctique. Son exploitation a permis le lancement de programmes de recherche comme la reconstitution des climats du passé, l’étude de la composition chimique des basses et hautes couches de l’atmosphère, la mise en place d’observatoires des sciences de la planète ou l’analyse du comportement humain en milieu confiné. Le « Marion Dufresne », navire logistique pour le ravitaillement des îles australes françaises, est utilisé les deux tiers de l’année par l’IPEV pour la réalisation de campagnes. L’IPEV contribue aux actions 9, 13 et 14 du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p251-t305 pages=251 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p251-t305 pages=251 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7372,7 +7103,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p251-t517 pages=251 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -7382,7 +7113,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Total
 
 <!-- tableau id=p251-t659 pages=251 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -7413,10 +7144,8 @@ Une mesure de périmètre  en LFI 2007 (-0,207 M€) consolide les impacts liés
 
 Le soutien de l’État aux actions de l’IPEV s’inscrira à la fois dans les priorités nationales (sciences du vivant) et les évolutions stratégiques de l’établissement, dans le respect des priorités du contrat d’objectifs de l’établissement (développement et poursuite du soutien des programmes scientifiques de la station « Concordia », entretien de la jouvence des infrastructures antarctiques, remplacement du parc de véhicules indispensables pour les « raids » d’approvisionnement de la base « Concordia » , valorisation des travaux scientifiques, logistiques et technologiques de la communauté française dans le cadre de l’évènement exceptionnel que constitue l’Année Polaire Internationale). L’année 2008 verra par ailleurs l’IPEV poursuivre les investissements destinés à accompagner la croissance soutenue que connaît l’établissement depuis ces dernières années. La subvention pour charges de service public inscrite sur l’enveloppe de crédits du programme s’établit à 20,936 M€ au projet de loi de finances, contre 19,958 M€ en loi de finances initiale pour 2007 (+4,9%). Son évolution (+0,978 M€) intègre le financement de l’augmentation des coûts d’exploitation du navire « Marion Dufresne » et de la station « Concordia » (hausse des carburants, révision contractuelle du coût d’affrètement pour le Marion Dufresne, recadrage des coûts de transports du personnel, du matériel, des consommables, jouvence des appareils scientifiques)
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p253-t377 pages=253 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -7451,10 +7180,9 @@ Le CNRS est un EPST placé sous la tutelle du ministre chargé de la Recherche. 
 
 Avec une implantation sur l’ensemble du territoire national (19 Délégations en régions, assurant une gestion directe et locale des laboratoires et entretiennent les liens avec les partenaires locaux et les collectivités locales), le CNRS exerce son  activité dans tous les champs de la connaissance, en s’appuyant sur 1.190 unités de recherche, dont 79 unités propres et 988 unités mixtes. Environ 90% de ces unités travaillent en partenariat avec les établissements de l’enseignement supérieur et les autres organismes de recherche français. Les disciplines majeures sont regroupées au sein de six départements scientifiques (Mathématiques, physique, planète et univers ; Chimie ; Sciences du vivant ; Sciences humaines et sociales ; Environnement et développement durable (EDD) ; Sciences et technologies de l’information et de l’ingénierie) et de deux instituts nationaux (Institut national de physique nucléaire et de physique des particules ; Institut national des sciences de l’univers). Disposant de représentations à Bonn, Bruxelles, Johannesburg, Moscou, Pékin, Santiago du Chili, Tokyo, Washington, et une antenne à Hanoï, le CNRS est impliqué dans 80 accords de coopération avec plus de 55 pays, 332 programmes internationaux de coopération scientifique, 54 laboratoires internationaux associés et 56 groupements de recherche internationaux, 13 jumelages de laboratoires et 10 unités mixtes internationales (UMI). Afin d’assurer ses missions complémentaires, le CNRS a modifié son organisation en 2006 et 2007, se dotant d’une direction des partenariats en charge des relations avec les établissements d’enseignement supérieur et de recherche, les collectivités locales et les autres organismes, d’une direction de la politique industrielle, d’une direction des relations européennes et internationales. Il s’est engagé dans un programme de modernisation de sa gestion et d’adaptation des fonctions d’appui à la stratégie scientifique du Centre. Le CNRS a mis en place un Conseil de politique européenne et internationale (CPEI), rattaché à la présidence de l’établissement. Ce conseil est chargé de proposer à la gouvernance les éléments nécessaires à la stratégie et à la politique de l'organisme en matière européenne et internationale. La création du CPEI vient compléter la réorganisation des relations internationales du CNRS. Un schéma stratégique est en cours d’élaboration. Le contrat d’objectifs sera ensuite négocié dans ce cadre. Le précédent contrat d’action pluriannuel Etat-CNRS couvrait la période 2002-2005. Le CNRS contribue à l’action 3 et aux actions 5 à 14 du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p254-t567 pages=254-255 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p254-t567 pages=254-255 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7489,7 +7217,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p255-t437 pages=255 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -7503,7 +7231,7 @@ Total
 -2.308,760 M€ de subvention récurrente (intégrant notamment le relèvement du taux de cotisations civiles au 1er janvier 2007 pour 59,389 M€, l’extension en année pleine des 293 emplois créés en LFI 2006 en fraction d’année (40 chercheurs, 160 ingénieurs et techniciens, 93 CDD de haut niveau) pour 10,084 M€ et le financement, à compter du 1er octobre 2007, de 274 emplois supplémentaires (+68,50 ETPT) : 200 emplois statutaires (50 chercheurs, 126 ingénieurs, 24 techniciens) et 74 CDD de haut niveau) pour 3,167 M€ ; - et 12,600 M€ au titre du dispositif post-doctoral ministériel, avant répartition de la « vague D » inscrite en LFI 2007. L’estimation des ressources propres, à 415,52 M€ (+5,03%), prend en compte les évolutions observées au cours de l’année 2006 (ultimes prévisions de la 2ème décision modificative), les contrats de recherche (290,000 M€) continuant d’être portés par les aides de l’Agence nationale de la recherche. Présentées a minima, elles devraient être substantiellement corrigées en gestion sous l’effet de l’inscription des financements de l’ANR obtenus sur la programmation 2007 de celle-ci.
 
 <!-- tableau id=p255-t703 pages=255 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -7537,10 +7265,8 @@ La subvention pour charges de service public inscrite sur l’enveloppe de créd
 
 La participation du CNRS à la société civile GENCI (grand équipement national en calcul intensif ; 4,000 M€ en 2008) autorise une réduction des moyens inscrits pour l’IDRIS. Compte tenu de l’extension en année pleine des emplois inscrits en LFI 2007 et des transferts inscrits au PLF 2008, l’effectif prévisionnel 2008 du CNRS s’établit à 31.955,9 ETPT : 25.973,4 titulaires (+145,0 ETPT), 273,5 « CDD de haut niveau » (+55,5 ETPT) et 5.709,0 non titulaires (reconduction, à ce stade). Pour information, la répartition du dispositif post-doctoral ministériel relevant de l’action 3 du programme 172 s’établira à 397 contrats (sur 800), soit 4.764 « mois post-docs » et 13,856 M€.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p258-t263 pages=258 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -7581,10 +7307,9 @@ Seul organisme public de recherche français entièrement dédié à la santé h
 
 - aux côtés des collaborations développées avec le monde industriel (400 entreprises partenaires, 1.000 contrats, 600 portefeuilles de familles de brevets, 60 créations d’entreprises innovantes), 41 Centres d’investigation clinique (CIC) forment un partenariat unique avec les hôpitaux. L’animation de la recherche s’effectue notamment au travers des différents programmes nationaux de recherche et par l’intermédiaire du Réseau national inter-organismes des plates-formes (RIO). L’INSERM est en effet à l’initiative de plusieurs programmes nationaux qui associent chercheurs, médecins spécialistes à des représentants de la société civile. Au nombre de huit, ces programmes s’intéressent particulièrement aux problèmes de santé comme l’allongement de la longévité et les modifications des modes de vie. L’INSERM est également partie prenante avec l’INRA, le CEA et le CNRS, du comité RIO qui permet de mutualiser les efforts financiers et les ressources humaines des établissements de recherche autour des plates-formes technologiques. L’INSERM est promoteur d’essais et d’investigations cliniques dans tous ses domaines de compétences : physiopathologie, prévention et diagnostic. Un département a été créé pour encadrer et soutenir cette activité. Les centres d’investigation clinique constituent l’outil majeur pour la recherche clinique. Le développement des partenariats concerne tout d’abord les liens très étroits avec l’hôpital et les centres de lutte contre le cancer du fait de l’implantation majoritaire des unités Inserm dans les hôpitaux. Par exemple, l’INSERM est membre fondateur des 9 Centres thématiques de recherche et de soins (CTRS) créés en 2007 sous forme de Fondations de coopération scientifique (FCS), et dotés par l’Etat de 36,000 M€. L’INSERM entretient également un partenariat étroit avec les entreprises et les universités. Ainsi, 27 universités françaises ont signé des conventions de coopération et de partenariat avec l’INSERM. L’INSERM cherche à renforcer sa visibilité internationale à l’aide de partenariats scientifiques bilatéraux et au montage de projets d’excellence, à l’image du programme « Join INSERM » qui a permis d’accueillir David Sassoon et Thomas Voit pour l’Institut de myologie. D’ores et déjà, l’INSERM gère 21 accords de coopération avec des organismes étrangers provenant de 14 pays hors Europe. Par ailleurs, au sein du 6ème PCRD, les unités de recherche INSERM (et INSERM Transfert SA) ont été impliquées dans plus de 122 projets, dont 27 en tant que coordonnateur. En matière de valorisation de la recherche, INSERM Transfert a pour mission d’établir une collaboration entre des équipes de recherche de l’INSERM et des industriels afin de promouvoir le développement de produits de santé issus de leurs découvertes. Cette filiale privée de l’INSERM aide les chercheurs à passer d’un concept émergent au développement de méthodes ou de produits innovants. L’INSERM contribue aux actions 3, 5, 12 et 14 du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p259-t602 pages=259 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p259-t602 pages=259 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7605,7 +7330,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p260-t164 pages=260 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -7615,7 +7340,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Les ressources de l’opérateur sont présentées avant répartition totale des post-doctorants relevant du dispositif ministériel au programme 172. Le budget de l’INSERM est financé à hauteur de 80,4% (492,275 M€) par les subventions pour charges de service public inscrites au programme 172 de la MIRES, dont 489,238 M€ en financement récurrent de l’organisme et 3,036 M€ en tant que support financier du dispositif post-doctoral ministériel. Les autres ressources affichées par l’organisme (120,0 M€) représentent 19,6% des financements. Elles se décomposent en subventions (91,995 M€), contrats (19,147 M€) sur projets de recherche, revenus provenant des prestations fournies par l’organisme (4,080 M€) et ressources diverses (3,277 M€).
 
 <!-- tableau id=p260-t355 pages=260 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -7645,10 +7370,8 @@ L’INSERM souhaite maintenir une recherche fondamentale multithématique ancré
 
 Parallèlement à la montée en puissance de l’ANR (955,000 M€ au budget 2008), les moyens de base des unités de recherche de l’INSERM sont également renforcés, avec un soutien spécifique à l’Institut clinique de la souris (+1,700 M€) et aux unités implantées à l’IGR (+1,500 M€). Compte tenu de l’extension en année pleine des emplois inscrits en LFI 2007, l’effectif prévisionnel 2008 de l’INSERM s’établit à 7.173,3 ETPT : 5.102,1 titulaires (+ 88,0 ETPT) et 2.071,2 non titulaires, dont 114,0 « CDD de haut niveau » (+ 37,5 ETPT). Pour information, la répartition du dispositif post-doctoral ministériel relevant de l’action 3 du programme 172 s’établira à 98 contrats (sur 800), soit 1.176 « mois post-docs » et 3,420 M€.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p262-t288 pages=262 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -7703,10 +7426,9 @@ Le développement des relations internationales est un domaine d’investissemen
 
 - s’engager sur des priorités géographiques en particulier les relations avec les pays d’Asie, en particulier la Chine (création du laboratoire de recherche Liama). L’INRIA s’est impliqué fortement dans la construction de l’espace européen de la recherche à travers le 6ème PCRD et l’activité du consortium ERCIM (European research consortium in informatics and mathematics) dont il a été l’initiateur et qui réunit 18 organismes européens de recherche. Le contrat quadriennal 2006-2009 engageant l’INRIA sur des objectifs et l’État sur des moyens, a été signé le 7 mars 2007. Dans la continuité du précédent contrat, l’INRIA s’engage sur quatre grands objectifs: réaliser des percées scientifiques et technologiques au meilleur niveau mondial ; construire des pôles d’excellence à l’aide de partenariats ; accroître son attractivité dans la compétition internationale ; consolider les fonctions d’appui en développant une politique de ressources humaines et une culture de gestion. En contrepartie, l’État maintient son soutien financier sur la période afin que l’établissement double ses effectifs en dix ans. L’État confirme ainsi le rôle stratégique des STIC dans une économie mondialisée. L’INRIA contribue aux actions 3, 6, 12 et 14 du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p263-t593 pages=263 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p263-t593 pages=263 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7727,7 +7449,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p264-t175 pages=264 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -7737,7 +7459,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Les ressources de l’opérateur sont présentées avant répartition totale des post-doctorants relevant du dispositif ministériel au programme 172. Le budget de l’INRIA est financé à hauteur de 80,9% (142,312 M€) par les subventions pour charges de service public inscrites aux programmes 172, dont 139,799 M€ de financement récurrent de l’organisme et 2,512 M€ au titre de l’accompagnement financier des post-doctorants ministériels. Les autres ressources affichées par l’organisme (33,559 M€) représentent 19,1% des financements. Elles se décomposent en subventions (2,250 M€) et contrats (25,696 M€) sur projets de recherche, revenus provenant des prestations fournies par l’organisme (1,606 M€) et enfin, les ressources diverses (3,810 M€).
 
 <!-- tableau id=p264-t366 pages=264 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -7770,10 +7492,8 @@ Le soutien de l’État  aux actions de l’INRIA s’inscrira à la fois dans l
 
 La subvention pour charges de service public inscrite sur l’enveloppe de crédits du programme s’établit à 152,424 M€ au projet de loi de finances, contre 139,799 M€ en loi de finances initiale pour 2007 (+9,0%). Dans le cadre du transfert des moyens des services de contrôle budgétaire et comptable ministériel au ministère du Budget, des Comptes publics et de la Fonction publique (MBCPFP) à compter du 1er janvier 2008, la subvention de l’INRIA subira une correction de -0,106 M€. L’établissement fournit en effet 2,0 ETPT aux services du CBCM sous la forme de mises à disposition. Son évolution intègre par ailleurs le financement de mesures salariales à caractère réglementaire ou général : a) le second relèvement, à compter du 1er janvier 2008, du taux de cotisation aux pensions civiles (de 39,5% à 50,0%) et au FNAL (de 0,30% à 0,50%) : +4,373 M€ ; b) la prise en compte de l’évolution du point Fonction publique (+0,0662%), pour ses valeurs pondérées sur 2007 (54,3753 €) et 2008 (54,4113 €) : +0,044 M€ ; c) les extensions en année pleine des 180 emplois financés en fraction d’année au budget 2007 (+135,0 ETPT ; +6,574 M€) : 50 chercheurs statutaires (+37,5 ETPT ; +2,273 M€), 90 ingénieurs et techniciens statutaires (+67,5 ETPT ; +2,609 M€) et 40 CDD de haut niveau (+30,0 ETPT ; +1,691 M€). La situation des personnels titulaires sera améliorée à la suite de la modification du régime d’attribution de l’indemnité spécifique pour fonctions d’intérêt collectif (ISFIC) par le décret n° 2006-491 du 26 avril 2006. La poursuite de l’aménagement du dispositif fait l’objet d’une mesure particulière à hauteur de 0,040 M€ en faveur de porteurs de projets structurants. Il est en outre prévu le renforcement des moyens affectés aux unités de recherche (+1,700 M€) dans le double but d’accompagner l’importante progression des effectifs de l’INRIA et de soutenir la montée en charge de l’UR Futurs. Au delà de cette nécessité structurelle, les moyens supplémentaires accordés aux UR permettront de renforcer les 5 thématiques prioritaires de l’INRIA (Médecine et biologie calculatoires ; Information, communication et calcul ubiquitaires ; Perception, action et interaction ; Modélisation, simulation et optimisation ; Sécurité et fiabilité informatiques) ainsi que le développement des actions internationales (7e PCRD et programmes internationaux tels que « Equipes associées » ou « Explorateurs »). Compte tenu de l’extension en année pleine des emplois inscrits en LFI 2007, ainsi que du transfert des personnels affectés au CBCM, l’effectif prévisionnel 2008 de l’INRIA s’établit à 2.200,0 ETPT : 1.209,8 titulaires (+ 103,0 ETPT) ; 86,9 « CDD de haut niveau » (+ 30,0 ETPT) et 903,3 autres non titulaires (reconduction, à ce stade). Pour information, la répartition du dispositif post-doctoral ministériel relevant de l’action 3 du programme 172 s’établira à 87 contrats (sur 800), soit 1.044 « mois post-docs » et 3,036 M€.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p266-t611 pages=266 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -7821,10 +7541,9 @@ Concernant le secteur du nucléaire civil, le CEA a comme objectif stratégique 
 <!-- p. 268 -->
 <!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2008 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p268-t309 pages=268 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p268-t309 pages=268 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7861,7 +7580,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p269-t151 pages=269 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -7880,7 +7599,7 @@ Caractérisé par un très haut niveau de ressources externes (dont l’ANR), r�
 <!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p270-t140 pages=270 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -7902,10 +7621,8 @@ Parmi les dépenses de fonctionnement et d’investissement, la dotation des « 
 
 Dans un contexte politique et technologique marqué par le respect des orientations du Pacte pour la recherche, des conclusions du Comité de l’énergie atomique du 20 décembre 2006 (priorité marquée aux nouvelles technologies de l’énergie - NTE) et la réorientation du pilotage des recherches sur les déchets avec l’ANDRA, la « subvention civile » (titre 3) du CEA s’établit à 961,500 M€ au PLF 2008, à structure constante : 451,244 M€ au programme 172 475,256 M€ au programme 188 et 35,000 M€ au programme 191. Ce montant respecte l’annuité 2008 (soit 960,000 M€) prévue au contrat d’objectifs conclu avec l’État, et prend en compte la participation du CEA (à parité avec le CNRS) aux grandes infrastructures de recherche européennes (pour 1,500 M€, au-delà du périmètre du contrat d’objectifs) « Xfel » (laser à électrons libres) et « Fair » (accélérateur de particules) lancées en Allemagne ; les moyens budgétés au titre des TGIR atteignent ainsi 62,200 M€ en 2008 (action 13 du programme). La SCSP relevant du programme 172 intègre l’extension en année pleine des 50 créations d’emplois (+37,5 ETPT ; +2,311 M€) financés en fraction d’année en LFI 2007 et les renforcement des moyens des sous segments « Micro-nanotechnologies » (+0,950 M€), « Technologies nucléaires pour la santé et biotechnologies » (+2,235 M€) et la mise à niveau des TGIR aux fins de tenir compte de la contribution du CEA à la nouvelle société civile GENCI (grand équipement national en calcul intensif ; +4,000 M€). A structure courante, la subvention civile s’établit à 989,950 M€ compte tenu de l’intégration (+28,450 M€) du GIP CNRG (en fait, les composantes CNS et CNG du Consortium national de recherche en génomique, le RNG ayant fait préalablement fait l’objet d’un financement spécifique par l’ANR en 2007) au CEA. L'intégration de ces deux plates-formes technologiques (231,0 ETPT en CDI, au 31 décembre 2006) dans le périmètre d'activités du CEA a été réalisée au 1er mai 2007, apportant ainsi potentiel d'innovation important à sa Direction des sciences du vivant (DSV), à sa Direction de la recherche technologique (DRT) et à sa Direction des sciences de la matière (DSM) et aux recherches actuellement menées par elles (transcriptomique, radio et toxico-sensibilité, bioterrorisme, bioinformatique associée, imagerie médicale et thérapies innovantes...). Le GIP CNRG sera juridiquement dissous le 31 décembre 2007, et sa dotation (28,450 M€ sur le programme 172 en LFI 2007) logiquement mise à zéro au PLF 2008. La contribution française à l’Agence ITER-France, portée par le CEA, fait l’objet d’un transfert (titre 6) de 33,900 M€ (+17,000 M€).
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p271-t737 pages=271 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -7953,10 +7670,9 @@ Les orientations stratégiques de l’INED 2006-2009 ont fait l’objet d’une 
 
 L’INED contribue aux actions 3, 10, 12 et 14 du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p273-t183 pages=273 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p273-t183 pages=273 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7974,7 +7690,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p273-t438 pages=273 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -7986,7 +7702,7 @@ Total
 16 080 Les ressources de l’opérateur sont présentées avant répartition totale des post-doctorants relevant du dispositif ministériel au programme 172. Afin de réaliser l’équilibre budgétaire, l’établissement procède à un prélèvement de 0,500 M€ sur son fonds de roulement. Le budget de l’INED est financé à hauteur de 91,2% (14,667 M€) par les subventions pour charges de service public inscrites aux programmes 172 au titre du financement récurrent de l’établissement (14,632 M€) et en support financier du dispositif post-doctoral ministériel (0,035 M€). Les autres ressources affichées par l’organisme (1,413 M€) représentent 8,8% des financements. Elles se décomposent en subventions (0,854 M€) et contrats (0,285 M€) sur projets de recherche, revenus provenant des prestations fournies par l’organisme (0,150 M€) et enfin, les ressources diverses (0,124 M€).
 
 <!-- tableau id=p273-t641 pages=273 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -8017,10 +7733,8 @@ Le soutien de l’État  aux actions de l’INED s’inscrira dans le cadre des 
 <!-- p. 275 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 275 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p275-t450 pages=275 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -8192,10 +7906,8 @@ L’EDUCATION NATIONALE
 <!-- p. 277 -->
 <!-- entete-page: PLF 2008 Recherches scientifiques et technologiques pluridisciplinaires ANALYSE DES COÛTS Programme n° 172 277 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p277-t171 pages=277 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -8372,10 +8084,8 @@ Ils contribuent  à la construction de l’espace européen de la recherche, à 
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p286-t254 pages=286 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8393,10 +8103,8 @@ Ils contribuent  à la construction de l’espace européen de la recherche, à 
 <!-- p. 287 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine de la gestion des milieux et des ressources CRÉDITS DU PROGRAMME Programme n° 187 287 -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p287-t254 pages=287 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8416,10 +8124,8 @@ Ils contribuent  à la construction de l’espace européen de la recherche, à 
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p288-t255 pages=288 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -8437,10 +8143,8 @@ Ils contribuent  à la construction de l’espace européen de la recherche, à 
 <!-- p. 289 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine de la gestion des milieux et des ressources CRÉDITS DU PROGRAMME Programme n° 187 289 -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p289-t254 pages=289 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -8460,10 +8164,8 @@ Ils contribuent  à la construction de l’espace européen de la recherche, à 
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p290-t255 pages=290 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -8481,10 +8183,8 @@ Ils contribuent  à la construction de l’espace européen de la recherche, à 
 <!-- p. 291 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine de la gestion des milieux et des ressources CRÉDITS DU PROGRAMME Programme n° 187 291 -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p291-t254 pages=291 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -8502,10 +8202,8 @@ Ils contribuent  à la construction de l’espace européen de la recherche, à 
 <!-- p. 292 -->
 <!-- entete-page: 292 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p292-t237 pages=292 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8519,10 +8217,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p293-t236 pages=293 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -8664,7 +8360,7 @@ La production de connaissances nouvelles en recherche à dominante finalisée r�
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p299-t385 pages=299 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8680,7 +8376,7 @@ Précisions méthodologiques : Cet indicateur permet de mesurer la part des publ
 #### INDICATEUR 1.2 : Reconnaissance scientifique des opérateurs du programme
 
 <!-- tableau id=p300-t144 pages=300 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8694,7 +8390,7 @@ Cet objectif se propose d’analyser l’activité des six opérateurs du progra
 #### INDICATEUR 2.1 : Efficacité de la politique de valorisation
 
 <!-- tableau id=p300-t676 pages=300 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8711,7 +8407,7 @@ Précisions méthodologiques Cet indicateur permet de mesurer la part des demand
 #### INDICATEUR 2.2 : Efficience de la politique de valorisation
 
 <!-- tableau id=p301-t381 pages=301 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8723,7 +8419,7 @@ Précisions méthodologiques : Source des données : Les données sont extraites
 #### INDICATEUR 2.3 : Intensité du partenariat avec les entreprises exprimée par la part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources de recherche totales des opérateurs du programme
 
 <!-- tableau id=p301-t660 pages=301 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8743,7 +8439,7 @@ Dans un monde complexe où les choix locaux peuvent entraîner des conséquences
 #### INDICATEUR 3.1 : Proportion des ETP (équivalent temps plein) annuels consacrés par les établissements du programme aux expertises, avis et productions de données pour des donneurs d’ordre publics
 
 <!-- tableau id=p302-t414 pages=302 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8760,7 +8456,7 @@ La plus grande partie de la biodiversité se trouve dans les pays du Sud, qui so
 #### INDICATEUR 4.1 : Intensité du partenariat scientifique et technologique des opérateurs du programme avec les pays du Sud
 
 <!-- tableau id=p303-t240 pages=303 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8772,7 +8468,7 @@ Précisions méthodologiques : Source des données : l’indicateur est construi
 #### INDICATEUR 4.2 : Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- tableau id=p303-t504 pages=303 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8791,7 +8487,7 @@ La construction de l’offre de recherche du programme implique la prise en comp
 #### INDICATEUR 5.1 : Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de l’Union européenne (PCRD)
 
 <!-- tableau id=p304-t397 pages=304 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8803,7 +8499,7 @@ Précisions méthodologiques : La commission européenne maintient une base de d
 #### INDICATEUR 5.2 : Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de l’Union européenne (PCRD)
 
 <!-- tableau id=p304-t690 pages=304 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8820,7 +8516,7 @@ La Commission européenne maintient une base de données de projets qu’elle fi
 #### INDICATEUR 5.3 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 25) dans les articles des opérateurs du programme
 
 <!-- tableau id=p305-t333 pages=305 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8834,10 +8530,8 @@ Précisions méthodologiques : La communauté scientifique est fortement interco
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p306-t221 pages=306 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8857,7 +8551,7 @@ Précisions méthodologiques : La communauté scientifique est fortement interco
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p306-t655 pages=306 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2007 | AE demandées pour 2008 | CP demandés pour 2008 sur engagements antérieurs | CP demandés pour 2008 sur AE 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8866,7 +8560,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p306-t770 pages=306 -->
-Totaux des crédits de paiement pour ce programme
+- **Titre** : Totaux des crédits de paiement pour ce programme
 
 | CP demandés pour 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- |
@@ -8888,10 +8582,8 @@ Le principe de ces contrats consiste à structurer fortement la recherche et la 
 <!-- p. 308 -->
 <!-- entete-page: 308 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p308-t173 pages=308 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -8907,7 +8599,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) |  |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 309 -->
@@ -8915,10 +8607,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité
-
 <!-- tableau id=p309-t219 pages=309 -->
-ACTION n° 01 : Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité
+- **Titre** : ACTION n° 01 : Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8928,10 +8618,8 @@ ACTION n° 01 : Recherches scientifiques et technologiques sur les ressources, l
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p309-t358 pages=309 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8951,10 +8639,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs prin
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p309-t731 pages=309 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8977,10 +8663,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs prin
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p310-t413 pages=310 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9003,10 +8687,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs prin
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p311-t184 pages=311 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9026,10 +8708,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs prin
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p311-t544 pages=311 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9073,10 +8753,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs prin
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p312-t570 pages=312 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9091,7 +8769,7 @@ Il est prévu une subvention pour charges de service public aux opérateurs prin
 <!-- entete-page: PLF 2008 Recherche dans le domaine de la gestion des milieux et des ressources JUSTIFICATION AU PREMIER EURO Programme n° 187 313 -->
 
 <!-- tableau id=p313-t143 pages=313 -->
-Le détail par organisme des très grandes infrastructures de recherche est explicité dans le tableau ci-dessous.
+- **Titre** : Le détail par organisme des très grandes infrastructures de recherche est explicité dans le tableau ci-dessous.
 
 | Opérations | Description succincte | AE | CP |
 | --- | --- | --- | --- |
@@ -9102,10 +8780,8 @@ Le détail par organisme des très grandes infrastructures de recherche est expl
 | Total IFREMER |  | 42 200 000 | 42 200 000 |
 <!-- /tableau -->
 
-#### ACTION n° 08 : Moyens généraux et d’appui à la recherche
-
 <!-- tableau id=p313-t306 pages=313 -->
-ACTION n° 08 : Moyens généraux et d’appui à la recherche
+- **Titre** : ACTION n° 08 : Moyens généraux et d’appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9115,10 +8791,8 @@ ACTION n° 08 : Moyens généraux et d’appui à la recherche
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p313-t444 pages=313 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9134,10 +8808,8 @@ Il est prévu une subvention pour charges de service public aux opérateurs prin
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p314-t221 pages=314 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9147,10 +8819,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 968 873 857 | 1 112 258 082 | 1 163 116 925 | 1 163 116 925 | 1 220 812 427 | 1 220 812 427 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p314-t386 pages=314 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -9170,10 +8840,8 @@ Le PLF 2008 prévoit une progression de 122,0 ETPT des effectifs rémunérés pa
 <!-- p. 315 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 315 -->
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p315-t143 pages=315 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9220,10 +8888,9 @@ Le BRGM est un établissement public à caractère industriel et commercial plac
 
 Le BRGM a obtenu, en 2006, le label Carnot et amplifie son action de recherche partenariale tout en renforçant son « ressourcement » (thèses, accueil de chercheurs étrangers …). Les enjeux qui découlent de la construction européenne dans ces domaines sont communs à presque tous les services géologiques européens. Ils portent autant sur l’espace européen lui-même que sur la place de l’Europe dans le monde (effet de serre, ressources, environnement). Dans la perspective de la présidence française se pose notamment la question de la structuration de l’information géologique (en application de la directive INSPIRE) mais aussi des systèmes de surveillance, des bases de données et de modélisation. Au titre du programme, le BRGM contribue à six actions dont trois dans des domaines associés à des enjeux de société (actions 1, 2 et 5) et trois transversales concernant la valorisation, l’expertise et la gestion d’infrastructures (actions 6, 7, et 8).
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p317-t319 pages=317 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p317-t319 pages=317 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9256,7 +8923,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p318-t151 pages=318 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -9266,7 +8933,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Il est à noter que le montant des ressources propres inclut des contributions de l’Etat, parmi lesquelles clles du MEDAD et de la DARQSI au titre des travaux de l’après mines. Lors de l'élaboration de son budget initial, le BRGM n'avait pas encore eu connaissance du montant définitif de la subvention de soutien au dispositif post-doctoral au titre du programme 172. Cette dernière n'a en effet été notifiée qu'au début de l'année 2007. Par ailleurs, cette subvention est versée TTC à l'établissement qui l'inscrit HT au sein de son budget. Ces raisons expliquent le décalage de montants entre le tableau de financement (0,188 M€) et le budget (0,100 M€). Le budget du BRGM est financé à hauteur de 50,5% (53,550 M€) par les subventions pour charges de service public inscrites aux programmes 172 (financement du dispositif post-doctoral ministériel : 0,100 M€), 187 (47,600 M€) et 174 (5,850 M€). Les autres ressources affichées par l’organisme (52,450 M€) représentent 49,5% des financements. Elles assurent le financement des activités de recherche (11,900 M€), de service public (18,200 M€), de service (17,000 M€), et de l’après-mine (5,350 M€).
 
 <!-- tableau id=p318-t404 pages=318 -->
-Dépenses de l’opérateur (En milliers d’euros HT)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros HT)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -9284,10 +8951,8 @@ A l’inverse du programme « Aléa retrait gonflement », non reconduit,  le pr
 
 Le BRGM assure un accroissement continu des connaissances concernant le sol et le sous-sol et de la compréhension des mécanismes qui s’y déroulent, naturels ou anthropiques. Dans ce contexte, il poursuivra notamment en 2008, ses recherches sur les méthodes d’évaluation et de gestion des risques résiduels à l’échelle régionale ou semi-régionale ainsi que la mise en œuvre et l’information du public sur la géothermie, l’accélération de la production du référentiel hydrogéologique français, l’appui aux administrations pour le stockage du CO2. Dans le domaine de l’après mine, l’expertise pour les services de l’Etat continuera à être apportée à travers la participation, à parité avec l’INERIS, au GIP GEODERIS. Cette activité fera en 2008 comme pour les années antérieures l’objet d’un financement spécifique du ministère chargé de l’Industrie. Elle ne mobilise pas de dotation du programme 187. On rappellera que 2008 est pour le BRGM une année particulièrement importante compte tenu du rôle que l'établissement public va jouer pour contribuer à l'organisation en France de « l’année de la planète Terre ». La subvention pour charges de service public inscrite sur l’enveloppe de crédits du programme s’établit à 56,928 M€ au projet de loi de finances, contre 56,599 M€ en loi de finances initiale pour 2007 (+0,6%). Son évolution intègre tout d’abord le financement des extensions en année pleine des 7 emplois financés en fraction d’année au budget 2007 (+5,3 ETPT ; +0,328 M€). Pour information, la répartition du dispositif post-doctoral ministériel relevant de l’action 3 du programme 172 s’établira à 5 contrats (sur 800), soit 60 « mois post-docs » et 0,209 M€.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p319-t478 pages=319 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -9312,10 +8977,9 @@ Au coeur des enjeux du développement durable, les recherches sont organisées e
 
 Dans le cadre du contrat quadriennal 2005-2008, signé le 10 février 2005, le CEMAGREF est engagé dans un processus de modernisation de la gestion du personnel basé sur la requalification, le redéploiement des emplois et l’accueil de doctorants, de post-doctorants et de scientifiques confirmés français et étrangers. Le CEMAGREF doit également s’associer aux chantiers ouverts par l’INRA et le CIRAD pour organiser une offre de compétences scientifiques plus visible et plus efficiente sur des enjeux du Sud comme du Nord, en particulier sur les thèmes de la forêt et de l’horticulture, dans les partenariats avec les pays émergents et pour la valorisation. Le CEMAGREF s’est engagé dans la révision de son plan stratégique en vue de l’élaboration à partir de mars 2008 du prochain contrat quadriennal. Le CEMAGREF contribue aux actions 1, 2, 3, 5, 6, 8 du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p320-t481 pages=320-321 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p320-t481 pages=320-321 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9344,7 +9008,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p321-t277 pages=321 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -9356,7 +9020,7 @@ Total
 88 902 Les ressources de l’opérateur sont présentées avant répartition totale des post-doctorants relevant du dispositif ministériel au programme 172. Le budget du CEMAGREF est financé à hauteur de 79,5% (70,711 M€) par les subventions pour charges de service public inscrites aux programmes 172 (0,593 M€), 187 (47,787 M€) et 142 (22,331 M€) de la MIRES. Les autres ressources affichées par l’organisme (18,191 M€) représentent 20,5% des financements. Elles se décomposent en subventions sur projets de recherche (5,426 M€) et contrats (8,973 M€) sur projets de recherche, revenus provenant des prestations fournies par l’organisme (2,438 M€) et enfin, les ressources diverses (1,1354 M€).
 
 <!-- tableau id=p321-t457 pages=321 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -9383,10 +9047,8 @@ Le soutien de l’Etat aux actions du CEMAGREF s’inscrira à la fois dans les 
 
 La subvention pour charges de service public inscrite sur l’enveloppe de crédits du programme s’établit à 52,791 M€ au projet de loi de finances, contre 47,787 M€ en loi de finances initiale pour 2007 (+10,5%). Son évolution intègre tout d’abord le financement de mesures salariales à caractère réglementaire ou général : a) le second relèvement, à compter du 1er janvier 2008, du taux de cotisation aux pensions civiles (de 39,5% à 50,0%) et au FNAL (de 0,30% à 0,50%) : +3,077 M€ ; b) la prise en compte de l’évolution du point Fonction publique (+0,0662%), pour ses valeurs pondérées sur 2007 (54,3753 €) et 2008 (54,4113 €) : +0,036 M€ ; c) les extensions en année pleine des emplois financés en fraction d’année au budget 2007 (+14,3 ETPT ; +0,658 M€) : 5 chercheurs statutaires (+3,6 ETPT ; +0,172 M€), 9 ingénieurs et techniciens statutaires (+6,8 ETPT ; +0,275 M€) et 5 CDD de haut niveau (+3,8 ETPT ; +0,211 M€). La situation des personnels titulaires sera améliorée par une enveloppe spécifique dédiée aux repyramidages et requalifications des emplois statutaires, pour 0,032 M€. Les moyens de base des unités de recherche du CEMAGREF et la réalisation des CPER sont renforcés (+1,200 M€). Ces mesures contribueront au développement des projets scientifiques prioritaires et à la réalisation de l’opération de transfert de l’implantation lyonnaise au campus universitaire de la Doua. Compte tenu de l’extension en année pleine des emplois inscrits en LFI 2007, l’effectif prévisionnel 2008 du CEMAGREF s’établit à 1.122,4 ETPT : 928,1 titulaires (+10,5  ETPT) ; 15,0 « CDD de haut niveau » (+3,75  ETPT) et 179,2 autres non titulaires (reconduction, à ce stade). Pour information, la répartition du dispositif post-doctoral ministériel relevant de l’action 3 du programme 172 s’établira à 19 contrats (sur 800), soit  228 « mois post-docs » et 0,663 M€.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p323-t468 pages=323 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -9413,10 +9075,9 @@ Avec soixante unités de recherche, dont 20 unités mixtes et 3 unités de reche
 
 -la création le 11 avril 2007 du GIP « Alliance nationale pour la recherche agronomique à l’international » (ANRAI) permettant à l’INRA et au CIRAD d’assurer en commun la fonction de programmation de la recherche sur les thématiques d’intérêt partagé ; - la labellisation de projets scientifiques communs ; - la mise en commun de moyens dans certains domaines d’appui à la recherche. Le CIRAD est également ouvert aux opportunités suscitées par la création de l’Agence inter établissements de recherche pour le développement (AIRD) animée par l’IRD. Le CIRAD joue, avec l’INRA, un rôle moteur dans le développement du RTRA « Montpellier-Agronomie et développement durable ». Le CIRAD contribue à toutes les actions du programme hormis l’action 7.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p324-t545 pages=324-325 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p324-t545 pages=324-325 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9445,7 +9106,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p325-t340 pages=325 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -9457,7 +9118,7 @@ Total
 203 948 Les ressources de l’opérateur sont présentées avant répartition totale des post-doctorants relevant du dispositif ministériel au programme 172. Le budget du CIRAD est financé à hauteur de 63,0% (128,492 M€) par les subventions pour charges de service public inscrites aux programmes 172 (0,184 M€) et 187 (128,308 M€) de la MIRES. Les autres ressources affichées par l’organisme (75,456 M€) représentent 37,0% des financements. Elles se décomposent en subventions (0,707M€) et revenus provenant des prestations fournies par l’organisme (54,753 M€) et enfin, les ressources diverses (19,996 M€ dont 1,285 M€ de produits financiers).
 
 <!-- tableau id=p325-t519 pages=325 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -9484,10 +9145,8 @@ M€) ; b) le financement par l’Etat d’une fraction de la progression encadr
 
 la base des ETPT permanents inscrits au budget de l’établissement en 2007 (1.810,0 ETPT). Le soutien des chercheurs des unités mixtes de recherche impliquées dans le rapprochement avec l’INRA est renforcé (+0,650 M€). Il s’agit, pour l’établissement, de mettre sur un pied d’égalité les chercheurs du CIRAD avec leurs homologues des EPST. Pour information, la répartition du dispositif post-doctoral ministériel relevant de l’action 3 du programme 172 s’établira à 13 contrats (sur 800), soit 156 « mois post-docs » et 0,479 M€.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p327-t446 pages=327 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -9518,10 +9177,9 @@ L’établissement comprend 261 unités de recherche dont 146 associées à d’
 
 -la création le 11 avril 2007 du GIP « Alliance nationale pour la recherche agronomique à l’international » (ANRAI) permettant à l’INRA et au CIRAD d’assurer en commun la fonction de programmation de la recherche sur les thématiques d’intérêt partagé ; - la labellisation de projets scientifiques communs. Un appel d’offres sera lancé en 2007 sur trois premiers sujets : la forêt, les maladies émergentes et l’horticulture ; - la mise en commun de moyens dans certains domaines d’appui à la recherche. L’INRA a ouvert un chantier sur la consolidation de l’ensemble de ses partenariats et le renouvellement de sa collaboration avec eux, tant sur le plan des objectifs que des modalités. Associé à 40 universités, 15 écoles supérieures d’enseignement agronomique ou vétérinaire et les grands organismes de recherche (CNRS, INSERM, CIRAD, IRD, Institut Pasteur, AFSSA…), l’INRA est également partenaire de plus de 50 groupements d’intérêt scientifique (GIS) et impliqué dans 30 instituts fédératifs de recherche (IFR). L’INRA participe à l’ensemble des actions du programme hormis l’action 7.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p328-t518 pages=328-329 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p328-t518 pages=328-329 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9552,7 +9210,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p329-t340 pages=329 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -9564,7 +9222,7 @@ Total
 731 622 Les ressources de l’opérateur sont présentées avant répartition totale des post-doctorants relevant du dispositif ministériel au programme 172. Le budget de l’INRA est financé à hauteur de 83,1% (607,938 M€) par les subventions pour charges de service public inscrites aux programmes 172 (0,939 M€), 187 (604,338 M€) et 142 (2,661 M€) de la MIRES. Les autres ressources affichées par l’organisme (123,684 M€) représentent 16,9% des financements. Elles se décomposent en subventions (22,806 M€) et contrats (61,081 M€) sur projets de recherche, revenus provenant des prestations fournies par l’organisme (34,003 M€) et enfin, les ressources diverses (5,795 M€).
 
 <!-- tableau id=p329-t519 pages=329 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -9602,10 +9260,8 @@ Le soutien de l’Etat aux actions de l’INRA s’inscrira à la fois dans les 
 
 Parallèlement à la montée en puissance de l’ANR (955,000 M€ au budget 2008), les moyens de base des unités de recherche de l’INRA sont également renforcés afin de rattraper une stagnation de la « part chercheur » observée depuis deux ans (+0,522 M€). Il s’agit, pour l’établissement, de redonner une dimension à plus long terme aux investissements structurants pour le devenir du système français de recherche et d’innovation (SFRI). Compte tenu de l’extension en année pleine des emplois inscrits en LFI 2007, l’effectif prévisionnel 2008 de l’INRA s’établit à 10.085,9 ETPT : 8.350,7 titulaires (+48,0 ETPT) ; 104,0 « CDD de haut niveau » (+ 19,5 ETPT) et 1.631,2 autres non titulaires (reconduction, à ce stade). Pour information, la répartition du dispositif post-doctoral ministériel relevant de l’action 3 du programme 172 s’établira à 98 contrats (sur 800), soit 1.176 « mois post-docs » et 3,420 M€.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p332-t330 pages=332 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -9648,10 +9304,9 @@ Créé en 1944, l’Institut de recherche pour le développement est un établis
 
 - développement et mondialisation : dynamiques socioéconomiques identitaires et spatiales. Le nouveau contrat d’objectifs 2006-2009 a été signé le 28 juin 2006. Il fixe les priorités scientifiques de la recherche pour le développement autour de six défis : lutte contre la pauvreté, migrations internationales, maladies infectieuses émergentes, changement climatique, ressources et accès à l’eau, écosystèmes et ressources naturelles, et les priorités géographiques sur l’Afrique et la Méditerranée, l’Europe de la recherche, les dynamiques régionales dans le Sud et le partenariat Sud/Sud. Le contrat prévoit également une réorientation d’une partie de son activité vers une mission d’agence d’objectifs, de programmation et de moyens au service du développement. Le Comité interministériel de la coopération internationale et du développement (CICID), présidé par le Premier ministre, a distingué l’IRD pour mobiliser la communauté scientifique nationale, notamment les universités et le CNRS, mais également la communauté scientifique européenne et internationale sur la recherche pour le développement et pour accroître la coopération scientifique avec le Sud. La principale innovation de ce contrat est la mise en place au sein de l’IRD d’une fonction d’agence de moyens pour mobiliser l’ensemble de la communauté scientifique nationale au service du développement ainsi que la coopération renforcée avec le CNRS, l’INSERM et les universités. L’IRD participe à l’ensemble des actions du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p333-t546 pages=333-334 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p333-t546 pages=333-334 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9682,7 +9337,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p334-t367 pages=334 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -9694,7 +9349,7 @@ Total
 196 167 Les ressources de l’opérateur sont présentées avant répartition totale des post-doctorants relevant du dispositif ministériel au programme 172. Le budget de l’IRD est financé à hauteur de 92,0% (180,377 M€) par les subventions pour charges de service public inscrites aux programmes 172 (0,209 M€) et 187 (180,168 M€) de la MIRES. Les autres ressources affichées par l’organisme (15,790 M€) représentent 8,0% des financements. Elles se décomposent en contrats sur projets de recherche (14,700 M€), revenus provenant des prestations fournies par l’organisme (0,500 M€) et enfin, les ressources diverses (0,590 M€).
 
 <!-- tableau id=p334-t546 pages=334 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -9723,10 +9378,8 @@ Au sein des personnels titulaires, les chercheurs représentent 747,0 ETPT et le
 
 Le soutien de l’Etat aux actions de l’IRD s’inscrira dans le respect des priorités du contrat d’objectifs de l’établissement dont l’année 2008 marque le mi-parcours. Dans ce contexte, l’institut de la recherche pour le développement s’engage notamment à améliorer la structuration des activités et des équipes de recherche (poursuite du renforcement des unités par leur regroupement, leur transformation en UMR et la constitution d’unités mixtes internationales)  et à rendre plus visible l’action de l’institut dans le cadre d’une politique de site (l’effort de restructuration couplé à la recherche de synergies avec d’autres organismes implique une remise à niveau des représentations internationales de l’Institut, d’en rationaliser l’utilisation, et d’en rénover l’équipement). La subvention pour charges de service public inscrite sur l’enveloppe de crédits du programme s’établit à 196,536 M€ au projet de loi de finances, contre 180,167 M€ en loi de finances initiale pour 2007 (+9,1%). Au sein de cette enveloppe, l’IRD fera l’objet d’une mesure de compensation de 10,070 M€ en contrepartie de l’augmentation de son assiette de taxe sur les salaires (cette assiette étant adossée au prorata général de déduction de TVA). Cette mesure de compensation fait suite à la régularisation initiale du régime TVA de l’IRD opérée au 1er janvier 2006. Son évolution intègre ensuite le financement de mesures salariales à caractère réglementaire ou général : a) le second relèvement, à compter du 1er janvier 2008, du taux de cotisation aux pensions civiles (de 39,5% à 50,0%) et au FNAL (de 0,30% à 0,50%) : +5,966 M€ ; b) la prise en compte de l’évolution du point Fonction publique (+0,0662%), pour ses valeurs pondérées sur 2007 (54,3753 €) et 2008 (54,4113 €) : +0,068 M€ ; c) les extensions en année pleine des 5 CDD de haut niveau financés en fraction d’année au budget 2007 (+3,75 ETPT ; +0,211 M€). La situation des personnels titulaires sera améliorée par une enveloppe spécifique dédiée aux repyramidages et requalifications des emplois statutaires pour 0,053 M€. Compte tenu de l’extension en année pleine des emplois inscrits en LFI 2007, l’effectif prévisionnel 2008 de l’IRD s’établit à 2.184,3 ETPT : 1.496,2 titulaires ; 35,1 « CDD de haut niveau » (+3,75 ETPT) et 653,0 autres non titulaires (reconduction, à ce stade). Pour information, la répartition du dispositif post-doctoral ministériel relevant de l’action 3 du programme 172 s’établira à 9 contrats (sur 800), soit 108 « mois post-docs » et 0,314 M€.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p336-t575 pages=336 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -9755,10 +9408,9 @@ L’IFREMER assure les missions suivantes :
 
 - favoriser le développement socio-économique du monde maritime. L'IFREMER contribue, par ses travaux et expertises, à la connaissance des océans et de leurs ressources, à la surveillance du milieu marin et littoral et au développement durable des activités maritimes. A ces fins, il conçoit et met en oeuvre des outils d'observation, d'expérimentation et de surveillance, et met à la disposition de la communauté scientifique quatre navires hauturiers (« Pourquoi pas ? », « L’Atalante », « Thalassa », « Le Suroît ») et trois navires côtiers (« L’Europe », « Gwen Drez » et « Thalia »), ainsi que leurs systèmes sous-marins opérationnels et disponibles pour la communauté scientifique (« Nautile », ROV « Victor 6000 », l’AUV « Asterx »…). L’IFREMER compte plus de 1380 cadres, chercheurs, ingénieurs, techniciens et administratifs, affectés dans 72 laboratoires ou services de recherche répartis dans 24 stations ou centres, sur tout le territoire métropolitain et dans les DOM-TOM. Six grands thèmes, divisés en programmes pluridisciplinaires, ont été créés et couvrent la totalité des activités de recherche et d'étude, de développement technologique, de surveillance, d'expertise et de valorisation de l'institut, définis dans le second contrat quadriennal (2005-2008) signé le 25 mai 2005 avec les tutelles. A travers ces activités de surveillance et d'expertise, l'IFREMER confirme son engagement à répondre aux attentes de la société et au traitement des questions complexes soulevées par le monde socio-économique maritime, ainsi que son rôle d'appui à la décision publique. L’IFREMER poursuit une démarche systématique de partenariats avec les établissements universitaires, les autres organismes nationaux, les ministères en charge de la défense, de l’industrie et de l’outre mer, les collectivités locales, et également les industriels et les organisations professionnelles. Il s’est engagé dans la construction de l’espace européen de la recherche en sciences de la mer, notamment pour ce qui concerne l’accompagnement de la politique commune de la pêche et l’application des conventions internationales dans le domaine de l’environnement et de la pêche. L’IFREMER contribue aux actions 1, 2, 3, 5, 6, 7, 8 du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p337-t583 pages=337-338 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p337-t583 pages=337-338 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9791,7 +9443,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p338-t437 pages=338 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -9803,7 +9455,7 @@ Total
 222 565 Les ressources de l’opérateur sont présentées avant répartition totale des post-doctorants relevant du dispositif ministériel au programme 172. Le budget présenté est un budget consolidé (compte de résultat + tableau de financement des investissements). Il s’élève à 222,904 M€ en ressources et 220,804 M€ en dépenses. La différence entre les produits encaissables et les charges décaissables détermine une insuffisance d’autofinancement, à hauteur de 1,048 M€. Le budget de l’IFREMER est financé à hauteur de 66,5% (151,162 M€) par les subventions pour charges de service public inscrites aux programmes 172 (0,185 M€), 187 (145,917 M€) de la MIRES. L’établissement a budgété au titre des programmes 153 et 154 (hors MIRES) respectivement 2,500 M€ et 2,900 M€. Les autres ressources affichées par l’organisme (31,135 M€) représentent 15,6% des financements. Elles se décomposent en subventions (3,219 M€), revenus provenant des prestations fournies par l’organisme (26,157 M€) et enfin, les ressources diverses (1,759 M€).
 
 <!-- tableau id=p338-t679 pages=338 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -9839,10 +9491,8 @@ Le soutien de l’Etat aux actions de l’IFREMER s’inscrira à la fois dans l
 <!-- p. 341 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 341 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p341-t154 pages=341 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -9902,10 +9552,8 @@ SOUTIEN DE LA POLITIQUE DE L’ÉDUCATION NATIONALE
 <!-- p. 343 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine de la gestion des milieux et des ressources ANALYSE DES COÛTS Programme n° 187 343 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p343-t184 pages=343 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -10033,10 +9681,8 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p350-t254 pages=350 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -10050,10 +9696,8 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 | Totaux |  | 568 637 726 | 709 110 000 | 1 277 747 726 |  |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p350-t519 pages=350 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -10072,10 +9716,8 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p351-t255 pages=351 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -10089,10 +9731,8 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 | Totaux |  | 543 217 058 | 717 837 000 | 1 261 054 058 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p351-t520 pages=351 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -10111,10 +9751,8 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p352-t255 pages=352 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -10128,10 +9766,8 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 | Totaux |  | 522 716 000 | 716 588 000 | 1 239 304 000 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p352-t520 pages=352 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -10148,10 +9784,8 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- p. 353 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 193 Recherche spatiale 353 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p353-t237 pages=353 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10167,10 +9801,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p354-t236 pages=354 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -10225,9 +9857,9 @@ Le programme a pour finalité d’assurer à la France et à l’Europe la maît
 | En M€ (en %) | Marché institutionnel | Marché commercial |
 | --- | --- | --- |
 | Chiffre d’affaires consolidé de l’industrie spatiale française en 2006 | 1 007 (47 %) | 1 126 (53 %) |
-<!-- /tableau -->
 
-Source : Eurospace
+- **Source** : Eurospace
+<!-- /tableau -->
 
 <!-- p. 356 -->
 <!-- entete-page: 356 Recherche spatiale Programme n° 193 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
@@ -10311,7 +9943,7 @@ Les techniques spatiales contribuent de manière essentielle aux progrès de la 
 #### INDICATEUR 1.1 : Indicateur de production scientifique
 
 <!-- tableau id=p360-t348 pages=360 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10328,7 +9960,7 @@ Précisions méthodologiques :
 #### INDICATEUR 1.2 : Indicateur de reconnaissance scientifique
 
 <!-- tableau id=p360-t630 pages=360 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10347,7 +9979,7 @@ Précisions méthodologiques :
 #### INDICATEUR 1.3 : Chiffre à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années
 
 <!-- tableau id=p361-t156 pages=361 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10367,7 +9999,7 @@ L’accès à l’espace est évidemment indispensable à toute politique spatia
 #### INDICATEUR 2.1 : Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
 <!-- tableau id=p361-t538 pages=361 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10388,7 +10020,7 @@ Précisions méthodologiques :
 #### INDICATEUR 2.2 : Prix d’un lancement rapporté à la performance du lanceur Ariane 5
 
 <!-- tableau id=p362-t144 pages=362 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10408,7 +10040,7 @@ La maîtrise des technologies spatiales génériques permet de réaliser les sys
 #### INDICATEUR 3.1 : Taux de bon fonctionnement des satellites fabriqués par l’industrie française
 
 <!-- tableau id=p362-t542 pages=362 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10430,7 +10062,7 @@ Précisions méthodologiques :
 #### INDICATEUR 3.2 : Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p363-t144 pages=363 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10450,7 +10082,7 @@ Un des buts fondamentaux de la recherche spatiale est de préparer la mise en pl
 #### INDICATEUR 4.1 : Part des brevets européens d’origine française dans le domaine du programme (en référence européenne)
 
 <!-- tableau id=p363-t616 pages=363 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10471,7 +10103,7 @@ Entre 2005 et 2006, le nombre de brevets considérés déposés par la France es
 #### INDICATEUR 4.2 : Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins d’application
 
 <!-- tableau id=p364-t225 pages=364 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10489,7 +10121,7 @@ Un programme spatial complet doit associer nos partenaires européens, en partic
 #### INDICATEUR 5.1 : Rapport du budget pondéré alloué par le CNES aux projets européens sur le budget total de projets du CNES
 
 <!-- tableau id=p364-t578 pages=364 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10507,10 +10139,8 @@ Précisions méthodologiques :
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p365-t221 pages=365 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10529,7 +10159,7 @@ Précisions méthodologiques :
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p365-t575 pages=365 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2007 | AE demandées pour 2008 | CP demandés pour 2008 sur engagements antérieurs | CP demandés pour 2008 sur AE 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10538,7 +10168,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p365-t685 pages=365 -->
-Totaux des crédits de paiement pour ce programme
+- **Titre** : Totaux des crédits de paiement pour ce programme
 
 | CP demandés pour 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- |
@@ -10549,10 +10179,8 @@ Totaux des crédits de paiement pour ce programme
 <!-- p. 366 -->
 <!-- entete-page: 366 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p366-t173 pages=366 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -10568,7 +10196,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) |  |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 367 -->
@@ -10576,10 +10204,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Développement de la technologie spatiale au service de la science
-
 <!-- tableau id=p367-t207 pages=367 -->
-ACTION n° 01 : Développement de la technologie spatiale au service de la science
+- **Titre** : ACTION n° 01 : Développement de la technologie spatiale au service de la science
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10589,10 +10215,8 @@ ACTION n° 01 : Développement de la technologie spatiale au service de la scien
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p367-t346 pages=367 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10601,10 +10225,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu une subvention pour charges de service public au CNES d’un montant de 65,393 M€ en autorisations d’engagement et crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p367-t510 pages=367 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10640,10 +10262,8 @@ Sur la base du rapport des engagements financiers des États membres et la mise 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p369-t411 pages=369 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10652,10 +10272,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu une subvention pour charges de service public au CNES d’un montant de 100,080 M€ en autorisations d’engagement et crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p369-t588 pages=369 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10667,10 +10285,8 @@ La justification des subventions versées à l’ESA est détaillée dans l’ac
 <!-- p. 370 -->
 <!-- entete-page: 370 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### ACTION n° 03 : Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la communication
-
 <!-- tableau id=p370-t163 pages=370 -->
-ACTION n° 03 : Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la communication
+- **Titre** : ACTION n° 03 : Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la communication
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10699,7 +10315,7 @@ Crédits de paiement
 Transferts aux autres collectivités 116 450 000 116 450 000
 
 <!-- tableau id=p370-t615 pages=370 -->
-La justification des subventions versées à l’ESA est détaillée dans l’action 1 du programme. ACTION n° 04 : Maîtrise de l’accès à l’espace
+- **Titre** : La justification des subventions versées à l’ESA est détaillée dans l’action 1 du programme. ACTION n° 04 : Maîtrise de l’accès à l’espace
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10709,10 +10325,8 @@ La justification des subventions versées à l’ESA est détaillée dans l’ac
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p370-t754 pages=370 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10724,10 +10338,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu une subvention pour charges de service public au CNES d’un montant de 139,885 M€ en autorisations d’engagement et crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p371-t243 pages=371 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10735,7 +10347,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p371-t379 pages=371 -->
-La justification des subventions versées à l’ESA est détaillée dans l’action 1 du programme. ACTION n° 05 : Maîtrise des technologies orbitales et de l’innovation technologique
+- **Titre** : La justification des subventions versées à l’ESA est détaillée dans l’action 1 du programme. ACTION n° 05 : Maîtrise des technologies orbitales et de l’innovation technologique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10745,10 +10357,8 @@ La justification des subventions versées à l’ESA est détaillée dans l’ac
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p371-t518 pages=371 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10757,10 +10367,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu une subvention pour charges de service public au CNES d’un montant de 133,630 M€ en autorisations d’engagement et crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p371-t695 pages=371 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10772,10 +10380,8 @@ La justification des subventions versées à l’ESA est détaillée dans l’ac
 <!-- p. 372 -->
 <!-- entete-page: 372 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### ACTION n° 06 : Moyens généraux et d’appui à la recherche
-
 <!-- tableau id=p372-t151 pages=372 -->
-ACTION n° 06 : Moyens généraux et d’appui à la recherche
+- **Titre** : ACTION n° 06 : Moyens généraux et d’appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10785,10 +10391,8 @@ ACTION n° 06 : Moyens généraux et d’appui à la recherche
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p372-t290 pages=372 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10797,10 +10401,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu une subvention pour charges de service public au CNES d’un montant de 105,767 M€ en autorisations d’engagement et crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p372-t466 pages=372 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10808,7 +10410,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p372-t603 pages=372 -->
-La justification des subventions versées à l’ESA est détaillée dans l’action 1 du programme. ACTION n° 07 : Développement des satellites de météorologie
+- **Titre** : La justification des subventions versées à l’ESA est détaillée dans l’action 1 du programme. ACTION n° 07 : Développement des satellites de météorologie
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10818,10 +10420,8 @@ La justification des subventions versées à l’ESA est détaillée dans l’ac
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p372-t742 pages=372 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10842,10 +10442,8 @@ Selon les perspectives financières d'EUMETSAT pour la période 2009-2010, un re
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p374-t221 pages=374 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10855,10 +10453,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 1 207 716 000 | 1 207 716 000 | 1 228 224 058 | 1 228 224 058 | 1 253 637 726 | 1 253 637 726 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p374-t386 pages=374 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -10867,10 +10463,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) | 2 417 | 2 420 | 2 420 |
 <!-- /tableau -->
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p374-t527 pages=374 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10889,10 +10483,9 @@ EMPLOIS DES OPÉRATEURS
 
 #### CENTRE NATIONAL D’ÉTUDES SPATIALES
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p375-t248 pages=375 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p375-t248 pages=375 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10922,7 +10515,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p375-t675 pages=375 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -10939,7 +10532,7 @@ Total
 Les recettes contractuelles et prestations vendues (444,033 M€, dont 131,554 M€ pour le compte de l’ESA dans le cadre de l’activité de maître d’ouvrage déléguée sur les programmes de lanceurs) affichent une évolution encourageante (+11,932 M€ ; +2,8%). Sur un périmètre désormais stabilisé (hors études de R&T et de phases 0/A), la production interne immobilisée (PII) progresse nettement (270,000 M€ ; +8,0%), en corrélation directe avec le volume financier des programmes en cours ; pour mémoire, les cinq programmes ou projets les plus importants immobilisés en 2005 étaient « Pléiades » (116,499 M€), « Corot » (22,832 M€), « Jason 2 » (16,156 M€), « Alph@bus » (14,874 M€) et « Calipso » (12,135 M€). Les autres subventions d’exploitation (73,364 M€) recouvrent désormais les concours de l’ESA versés dans le cadre des accords de Kourou.
 
 <!-- tableau id=p376-t277 pages=376 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -10983,10 +10576,8 @@ Dans un contexte de renforcement de la politique spatiale européenne (élaborat
 
 A structure courante, la SCSP globale du CNES est de 733,638 M€, soit 568,638 M€ sur le programme 193 et 165,000 M€ sur le programme 191.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p379-t192 pages=379 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -11040,10 +10631,8 @@ SOUTIEN DE LA POLITIQUE DE L’ÉDUCATION NATIONALE
 <!-- p. 381 -->
 <!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 193 Recherche spatiale 381 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p381-t184 pages=381 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -11165,10 +10754,8 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p388-t254 pages=388 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -11180,10 +10767,8 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 | Totaux |  | 271 683 057 | 8 160 000 | 279 843 057 |  |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p388-t510 pages=388 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -11200,10 +10785,8 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p389-t255 pages=389 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -11215,10 +10798,8 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 | Totaux |  | 269 682 404 | 7 160 653 | 276 843 057 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p389-t511 pages=389 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -11235,10 +10816,8 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p390-t255 pages=390 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -11250,10 +10829,8 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 | Totaux |  | 259 419 976 | 6 050 362 | 265 470 338 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p390-t511 pages=390 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -11268,10 +10845,8 @@ La stratégie globale de ce programme consiste à regrouper et à coordonner l�
 <!-- p. 391 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine des risques et des pollutions CRÉDITS DU PROGRAMME Programme n° 189 391 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p391-t237 pages=391 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11290,10 +10865,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p392-t236 pages=392 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -11498,7 +11071,7 @@ Les caractéristiques que ces indicateurs mesurent ont fait l'objet d'efforts im
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme (instituts de recherche : INERIS, IRSN)
 
 <!-- tableau id=p402-t678 pages=402-403 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11521,7 +11094,7 @@ n.d. : non déterminé Précisions méthodologiques : Les trois sous-indicateurs
 #### INDICATEUR 1.2 : Reconnaissance scientifique des opérateurs du programme
 
 <!-- tableau id=p403-t478 pages=403 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11536,7 +11109,7 @@ n.d. : non déterminé. Précisions méthodologiques : Cet indicateur est harmon
 #### INDICATEUR 1.3 : Taux de participation des opérateurs du programme au niveau européen
 
 <!-- tableau id=p404-t144 pages=404 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11560,7 +11133,7 @@ Les leviers d’action :
 #### INDICATEUR 2.1 : Synergie expertise/recherche (IRSN) exprimée par la part de l’activité consacrée à la recherche dans le budget de l’IRSN
 
 <!-- tableau id=p404-t733 pages=404 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11585,7 +11158,7 @@ Les leviers d’action envisagés :
 #### INDICATEUR 3.1 : Effet de levier des budgets incitatifs (ADEME)
 
 <!-- tableau id=p405-t578 pages=405 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11599,10 +11172,8 @@ Précisions méthodologiques : L’indicateur est exprimé par le montant des d�
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p406-t221 pages=406 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11625,10 +11196,8 @@ Les emplois de l’action 05 intitulée « Pilotage du programme et recherche pa
 <!-- p. 407 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine des risques et des pollutions JUSTIFICATION AU PREMIER EURO Programme n° 189 407 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p407-t173 pages=407 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -11644,7 +11213,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 6 250 000 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 4 250 000 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Au 31 décembre 2008, le solde des engagements non couverts par les crédits de paiement se décomposera en :
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Au 31 décembre 2008, le solde des engagements non couverts par les crédits de paiement se décomposera en :
 <!-- /tableau -->
 
 - 1,27 M€ sur l’action 1 au titre des AE 2002, - 6,9 M€ sur l’action 4 au titre des AE 1999 à 2006, - 19,81 M€ sur l’action 5 au titre des AE 2004 à 2008.
@@ -11654,10 +11223,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions
-
 <!-- tableau id=p408-t207 pages=408 -->
-ACTION n° 01 : Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions
+- **Titre** : ACTION n° 01 : Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11667,10 +11234,8 @@ ACTION n° 01 : Recherche sur l’évaluation et la prévention des risques tech
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p408-t346 pages=408 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11720,10 +11285,8 @@ Des éléments complémentaires figurent dans le projet annuel de performance du
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p409-t636 pages=409 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11738,7 +11301,7 @@ Cette subvention à l'Agence Française de Sécurité Sanitaire de l’Environne
 <!-- entete-page: 410 Recherche dans le domaine des risques et des pollutions Programme n° 189 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p410-t142 pages=410 -->
-Subvention 2008 : (AE en €)
+- **Titre** : Subvention 2008 : (AE en €)
 
 |  |  |  |
 | --- | --- | --- |
@@ -11766,10 +11329,8 @@ Crédits de fonctionnement (0,14 M€ en AE et CP) : L’ouverture au niveau eur
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p411-t180 pages=411 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11826,10 +11387,8 @@ Cette sous-action identifie les crédits couvrant les activités d’expertise e
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p414-t180 pages=414 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11849,7 +11408,7 @@ La subvention a pour but de permettre à l'ADEME la mise en œuvre de recherches
 <!-- /tableau -->
 
 <!-- tableau id=p414-t477 pages=414 -->
-Sur ces crédits incitatifs, au titre du programme 189, l'agence finance 9 programmes de recherche regroupant environ 185 projets de Recherche et Développement, ainsi qu’une trentaine de thèses.
+- **Titre** : Sur ces crédits incitatifs, au titre du programme 189, l'agence finance 9 programmes de recherche regroupant environ 185 projets de Recherche et Développement, ainsi qu’une trentaine de thèses.
 
 | Programme de recherche budget (AE) en euros | Part du programme 189 | Budget recherche et développement total |
 | --- | --- | --- |
@@ -11932,10 +11491,8 @@ Des éléments complémentaires figurent dans le projet annuel de performance du
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p416-t378 pages=416 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11951,10 +11508,8 @@ Les crédits de fonctionnement du service de la recherche et de la prospective (
 <!-- p. 417 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine des risques et des pollutions JUSTIFICATION AU PREMIER EURO Programme n° 189 417 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p417-t154 pages=417 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11993,10 +11548,8 @@ Dépenses liées à la valorisation des programmes : 790 000 €. L’animation 
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p419-t221 pages=419 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12018,10 +11571,8 @@ Il s’agit des crédits versés par le ministère de l’écologie, du dévelop
 
 Seuls figurent dans ce tableau les emplois de l'IRSN, opérateur principal du programme. Les emplois de l’INERIS, et l’ADEME, sont présentés dans le projet annuel de performance du programme 181 «Protection de l’environnement et prévention des risques» de la mission « écologie développement et aménagement durables ». Les emplois de l’AFSSET sont présentés dans le projet annuel de performance du programme 111 « Amélioration de la qualité de l'emploi et des relations du travail » de la mission « travail et emploi ».
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p419-t649 pages=419 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12059,10 +11610,9 @@ L’Institut de radioprotection et de sûreté nucléaire (IRSN) est un établis
 
 - un objectif de mise à disposition de la nation des connaissances scientifiques et de l’expertise, nécessaires au maintien d’un très haut niveau de protection contre les risques nucléaires et radiologiques mesuré par un indicateur de « synergie expertise/recherche » exprimé par la part de l’activité consacrée à la recherche dans le budget subventionné de l’établissement.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p421-t219 pages=421 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p421-t219 pages=421 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12086,7 +11636,7 @@ La structure budgétaire de l’action 3 du programme 189 est modifiée, ce qui 
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p421-t638 pages=421 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -12103,19 +11653,17 @@ Total
 Les ressources fiscales correspondent à une affectation partielle du produit de la taxe sur les installations nucléaires de base. Les ressources propres et autres incluent les participations aux contrats de recherche versées notamment par l’Union européenne. Le déséquilibre entre ressources et dépenses entraîne un prélèvement sur le fond de roulement de l’institut de 3 148 €.
 
 <!-- tableau id=p422-t203 pages=422 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 119 429 | 141 152 | 34 496 | 295 077 |
+
+- **Source** : EPRD initial 2007 retraités en dépenses décaissables soit hors dotations aux amortissements et provisions pour les dépenses Le budget de l’opérateur est établi HTNR. Les dépenses de personnel : En 2007, ce budget s’élève à 119 M€ et représente 40 % de la totalité des dépenses. L’effectif du personnel permanent est quasiment stable par rapport à 2006. La hausse des coûts (+2,9 M€) s’explique par la revalorisation des taux horaires. La dépense relative au personnel temporaire (thésards, post-docs et stagiaires) progresse en 2007 et marque la volonté de l’institut d’intensifier les relations avec les universités et de mettre en œuvre son programme d’excellence scientifique (+0,8 M€). Les autres dépenses de rémunération (indemnité de départ à la retraite, cantine, UNEDIC …) en hausse de +1,4 M€ intègrent l’ajustement des dépenses par rapport au montant exécuté fin septembre 2006 (hausse des dépenses de l’UNEDIC consécutif à l’accroissement du nombre d’étudiants travaillant temporairement à l’Institut, abondement du plan épargne entreprise, indemnités de départ à la retraite …). Les dépenses de fonctionnement : Le poste des achats (études, fournitures, services) qui représente 122 M€ poursuit sa réduction (-6,6 %) par rapport au budget révisé en 2006. L’Institut limite le recours à la sous-traitance, à savoir les achats de prestations intellectuelles et de travaux. Cette diminution des dépenses de sous-traitance est constituée pour moitié par la limitation des achats auprès du CEA. Les dépenses fiscales diminuent par rapport au budget révisé en 2006, car l’IRSN anticipe la baisse de la taxe professionnelle (de –3,5 M€) suite à la réduction du périmètre de la taxe professionnelle à la seule activité lucrative. Les dépenses d’investissements : Les principaux postes de dépenses sont liés au remboursement de l’emprunt contracté pour le financement du transfert du siège social (1,4 M€), à l’alimentation du fonds dédié au démantèlement (1,1 M€) et au financement de projets IRSN pour 31,9 M€ (projet CABRI, dispositif de surveillance radiologique, renouvellement des moyens d’intervention, rénovation des moyens de simulation …).
 <!-- /tableau -->
 
-Source : EPRD initial 2007 retraités en dépenses décaissables soit hors dotations aux amortissements et provisions pour les dépenses Le budget de l’opérateur est établi HTNR. Les dépenses de personnel : En 2007, ce budget s’élève à 119 M€ et représente 40 % de la totalité des dépenses. L’effectif du personnel permanent est quasiment stable par rapport à 2006. La hausse des coûts (+2,9 M€) s’explique par la revalorisation des taux horaires. La dépense relative au personnel temporaire (thésards, post-docs et stagiaires) progresse en 2007 et marque la volonté de l’institut d’intensifier les relations avec les universités et de mettre en œuvre son programme d’excellence scientifique (+0,8 M€). Les autres dépenses de rémunération (indemnité de départ à la retraite, cantine, UNEDIC …) en hausse de +1,4 M€ intègrent l’ajustement des dépenses par rapport au montant exécuté fin septembre 2006 (hausse des dépenses de l’UNEDIC consécutif à l’accroissement du nombre d’étudiants travaillant temporairement à l’Institut, abondement du plan épargne entreprise, indemnités de départ à la retraite …). Les dépenses de fonctionnement : Le poste des achats (études, fournitures, services) qui représente 122 M€ poursuit sa réduction (-6,6 %) par rapport au budget révisé en 2006. L’Institut limite le recours à la sous-traitance, à savoir les achats de prestations intellectuelles et de travaux. Cette diminution des dépenses de sous-traitance est constituée pour moitié par la limitation des achats auprès du CEA. Les dépenses fiscales diminuent par rapport au budget révisé en 2006, car l’IRSN anticipe la baisse de la taxe professionnelle (de –3,5 M€) suite à la réduction du périmètre de la taxe professionnelle à la seule activité lucrative. Les dépenses d’investissements : Les principaux postes de dépenses sont liés au remboursement de l’emprunt contracté pour le financement du transfert du siège social (1,4 M€), à l’alimentation du fonds dédié au démantèlement (1,1 M€) et au financement de projets IRSN pour 31,9 M€ (projet CABRI, dispositif de surveillance radiologique, renouvellement des moyens d’intervention, rénovation des moyens de simulation …).
-
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p422-t629 pages=422 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -12204,10 +11752,8 @@ PLURIDISCIPLINAIRES
 <!-- p. 424 -->
 <!-- entete-page: 424 Recherche dans le domaine des risques et des pollutions Programme n° 189 ANALYSE DES COÛTS PLF 2008 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p424-t184 pages=424 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -12364,10 +11910,8 @@ financements publics sur la recherche industrielle en matière de NTE et d’URE
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p430-t254 pages=430 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -12377,10 +11921,8 @@ financements publics sur la recherche industrielle en matière de NTE et d’URE
 | Totaux |  | 662 402 949 | 9 083 016 | 671 485 965 |  |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p430-t452 pages=430 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -12395,10 +11937,8 @@ financements publics sur la recherche industrielle en matière de NTE et d’URE
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p431-t255 pages=431 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -12408,10 +11948,8 @@ financements publics sur la recherche industrielle en matière de NTE et d’URE
 | Totaux |  | 651 097 239 | 8 201 965 | 659 299 204 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p431-t445 pages=431 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -12426,10 +11964,8 @@ financements publics sur la recherche industrielle en matière de NTE et d’URE
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p432-t255 pages=432 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -12439,10 +11975,8 @@ financements publics sur la recherche industrielle en matière de NTE et d’URE
 | Totaux |  | 1 785 018 135 | 10 000 | 31 123 | 1 785 059 258 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p432-t452 pages=432 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -12455,10 +11989,8 @@ financements publics sur la recherche industrielle en matière de NTE et d’URE
 <!-- p. 433 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 188 Recherche dans le domaine de l’énergie 433 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p433-t237 pages=433 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12482,7 +12014,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p434-t321 pages=434 unite="(En millions d’euros)" -->
+<!-- tableau id=p434-t321 pages=434 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure |  | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -12498,10 +12032,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p435-t236 pages=435 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -12630,7 +12162,7 @@ Le choix de l’objectif correspond à la première des priorités du CEA ; il v
 #### INDICATEUR 1.1 : Taux d’atteinte des résultats dans les délais prévus sur les volets « optimisation et évolution de l’outil industriel » et « déchets radioactifs, maîtrise de l’impact des activités nucléaires »
 
 <!-- tableau id=p441-t600 pages=441 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12660,7 +12192,7 @@ Source des données : CEA (contrat d’objectifs 2006-2009) et reportings annuel
 #### INDICATEUR 1.2 : Taux de participation des industriels et des partenaires au financement de la recherche en matière nucléaire (CEA)
 
 <!-- tableau id=p442-t296 pages=442 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12691,7 +12223,7 @@ Le premier indicateur doit être interprété tout en prenant en compte :
 #### INDICATEUR 2.1 : Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP
 
 <!-- tableau id=p443-t411 pages=443 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12719,7 +12251,7 @@ Source des données : CEA  et IFP
 #### INDICATEUR 2.2 : Mesure de l’incitation à la recherche industrielle sur les NTE et l’URE : effets de levier des financements publics sur la recherche industrielle en matière de NTE et d’URE
 
 <!-- tableau id=p444-t230 pages=444 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12750,7 +12282,7 @@ Cet indicateur mesure la capacité de l’IFP à développer des activités de R
 #### INDICATEUR 3.1 : Mesure de l’utilité de la recherche pour les industriels : Participation des industriels au financement des projets de recherche menés par l’IFP liés à cet objectif et hors NTE / charges directes de l’IFP sur même périmètre (hors dividendes)
 
 <!-- tableau id=p445-t312 pages=445 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12787,7 +12319,7 @@ Pour conserver la lisibilité des objectifs précédents, les indicateurs d’ef
 #### INDICATEUR 4.1 : Mesure de la valorisation des programmes de recherche
 
 <!-- tableau id=p446-t414 pages=446 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12805,7 +12337,7 @@ Ligne 2 : - IFP : Au numérateur figure le chiffre d’affaires réalisé par l�
 #### INDICATEUR 4.2 : Mesure de l’efficience de la gestion des brevets : montant des redevances et licences sur brevets IFP / dépenses de propriété intellectuelle afférentes
 
 <!-- tableau id=p447-t234 pages=447 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12829,10 +12361,8 @@ Les prévisions 2007 et 2008 ainsi que la valeur cible 2010 ont été mises en c
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p448-t221 pages=448 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12845,10 +12375,8 @@ Les prévisions 2007 et 2008 ainsi que la valeur cible 2010 ont été mises en c
 <!-- p. 449 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 188 Recherche dans le domaine de l’énergie 449 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p449-t173 pages=449 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -12864,7 +12392,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) |  |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. (*) Rappel : A l’ouverture de la gestion 2006, le montant des engagements pris au titre des autorisations d’engagement des années antérieures s’élevait à : 82,5 M€.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. (*) Rappel : A l’ouverture de la gestion 2006, le montant des engagements pris au titre des autorisations d’engagement des années antérieures s’élevait à : 82,5 M€.
 <!-- /tableau -->
 
 <!-- p. 450 -->
@@ -12872,10 +12400,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Compétitivité, sécurité et développement de l’énergie nucléaire
-
 <!-- tableau id=p450-t207 pages=450 -->
-ACTION n° 01 : Compétitivité, sécurité et développement de l’énergie nucléaire
+- **Titre** : ACTION n° 01 : Compétitivité, sécurité et développement de l’énergie nucléaire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12885,10 +12411,8 @@ ACTION n° 01 : Compétitivité, sécurité et développement de l’énergie nu
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p450-t346 pages=450 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12948,10 +12472,8 @@ Les crédits sont destinés à financer le fonctionnement de la Commission natio
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p452-t537 pages=452 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13044,10 +12566,8 @@ Cet opérateur fait l’objet d’un descriptif détaillé dans le volet opérat
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p455-t347 pages=455 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13076,7 +12596,7 @@ Enfin, la diffusion des savoirs IFP sera renforcée via sa double mission de for
 <!-- entete-page: 456 Recherche dans le domaine de l’énergie Programme n° 188 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p456-t183 pages=456 -->
-Les besoins en crédits de paiement pour l’ensemble des actions définies ci-dessus sont les suivants :
+- **Titre** : Les besoins en crédits de paiement pour l’ensemble des actions définies ci-dessus sont les suivants :
 
 | Programmes de recherche | Crédits prévus pour 2008 (en M€) (1) | Dont personnel › ETPT | Dont personnel › Personnel valorisé (2) | Part de frais de personnel (3) | Dont investissement (4) | Dont fonctionnement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13110,10 +12630,8 @@ Les besoins en crédits de paiement pour l’ensemble des actions définies ci-d
 
 (1) La dotation budgétaire publique pour 2008 correspond aux chiffres nets de cette colonne. La répartition en termes de frais de personnel, de fonctionnement et d’investissement figurant dans les colonnes de droite concerne pour sa part les dépenses totales de l’institut sur chaque thématique. (2) Les frais de personnel valorisé s’entendent d’un coût analytique complet du personnel incluant salaires, charges sociales et frais généraux de fonctionnement non affectables directement sur les projets. (3) La part des frais de personnel dans les coûts de personnel valorisé correspond à la somme salaires + charges sociales. (4) Les coûts d’investissement ne sont pas individualisés par axe de recherche mais inclus sous la forme d’une charge d’amortissements dans les coûts de personnel valorisé (environ 13%. Ce montant est indiqué pour lecture). (5) Dont 38,6 inclus dans le personnel valorisé.
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p456-t623 pages=456 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13142,10 +12660,8 @@ Sur la base de cette hypothèse, il est alloué pour l’année 2008 un montant 
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p458-t221 pages=458 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13167,10 +12683,8 @@ Il s’agit des crédits versés au Commissariat à l’Energie Atomique (CEA), 
 
 Il s’agit des emplois de l’IFP, seul opérateur dont le programme est chef de file. Les chiffres comprennent les contrats en alternance, les contrats de professionnalisation, les stagiaires et les vacataires. Les emplois du CEA et de l’ADEME sont affichés dans leur programme chef de file, respectivement les programmes « recherches scientifiques et technologiques pluridisciplinaires » et « protection de l’environnement et prévention des risques ».
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p458-t626 pages=458 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13282,10 +12796,9 @@ Sa performance sur ces trois objectifs est mesurée par :
 
 Partie « JPE » : Voir JPE du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p462-t562 pages=462 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p462-t562 pages=462 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13299,7 +12812,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p462-t768 pages=462 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -13316,7 +12829,7 @@ Total
 Subventions de l’Etat :  LFI 2007 diminuée de la réserve légale (art 51 de la LOLF). Autres subventions et dotations : Union Européenne : 2,4 M€ ;RTPG : 1,5 M€ ; ANR : 4,4 M€ ; Ademe (hors ANR) : 2,0 M€ ; Divers : 0,7 M€. Ressources propres : Prestations et recherches collaboratives : 39,1 M€ ; Redevances : 34,2 M€ ; Dividendes : 31,5 M€ ;  Production immobilisée (investissements réalisés par l'IFP pour lui-même) : 15,8 M€.
 
 <!-- tableau id=p463-t216 pages=463 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel (3) | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -13330,10 +12843,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 
 (3) les dépenses de personnel sont valorisées au coût complet (incluant une part de dépenses de fonctionnement et de charges d'amortissement).
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p463-t431 pages=463 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | Emplois (ETPT) rémunérés par l’opérateur dont titulaires | Réalisation 2006 › 2042 ETPT | Prévision 2007 › 2034 ETPT | Prévision 2008 › 2031 ETPT |
 | --- | --- | --- | --- |
@@ -13403,10 +12914,8 @@ RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 <!-- p. 465 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine de l’énergie ANALYSE DES COÛTS Programme n° 188 465 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p465-t184 pages=465 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -13547,10 +13056,8 @@ Dans un contexte de concurrence internationale renforcée, le soutien public à 
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p472-t254 pages=472 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -13560,10 +13067,8 @@ Dans un contexte de concurrence internationale renforcée, le soutien public à 
 | Totaux |  | 136 908 950 | 560 411 232 | 697 320 182 |  |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p472-t421 pages=472 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -13578,10 +13083,8 @@ Dans un contexte de concurrence internationale renforcée, le soutien public à 
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p473-t255 pages=473 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -13591,10 +13094,8 @@ Dans un contexte de concurrence internationale renforcée, le soutien public à 
 | Totaux |  | 140 568 950 | 503 751 232 | 644 320 182 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p473-t421 pages=473 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -13609,10 +13110,8 @@ Dans un contexte de concurrence internationale renforcée, le soutien public à 
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p474-t255 pages=474 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -13622,10 +13121,8 @@ Dans un contexte de concurrence internationale renforcée, le soutien public à 
 | Totaux |  | 83 021 844 | 236 799 090 | 8 277 609 | 328 098 543 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p474-t428 pages=474 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -13638,10 +13135,8 @@ Dans un contexte de concurrence internationale renforcée, le soutien public à 
 <!-- p. 475 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 192 Recherche industrielle 475 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p475-t237 pages=475 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13666,7 +13161,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p476-t321 pages=476-477 unite="(En millions d’euros)" -->
+<!-- tableau id=p476-t321 pages=476-477 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -13727,10 +13224,9 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- p. 477 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 192 Recherche industrielle 477 -->
 
-#### DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p477-t690 pages=477-478 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p477-t690 pages=477-478 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -13754,10 +13250,8 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p479-t236 pages=479 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -13935,7 +13429,7 @@ Les pôles ont pour objectif, dans une zone géographique et un domaine technolo
 #### INDICATEUR 1.1 : Progression de la dépense de R&D d’entreprises aidées par le Fonds Unique interministériel (FCE) dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-4
 
 <!-- tableau id=p486-t348 pages=486 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13956,7 +13450,7 @@ Optimiser les  résultats de la recherche par une valorisation industrielle effi
 #### INDICATEUR 2.1 : Produit des redevances sur brevets rapporté aux dépenses de propriété intellectuelle pour les écoles du programme
 
 <!-- tableau id=p487-t156 pages=487 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13968,7 +13462,7 @@ Précisions méthodologiques : Montant des redevances sur brevets obtenues en an
 #### INDICATEUR 2.2 : Part des montants des contrats de recherche sur les ressources des écoles
 
 <!-- tableau id=p487-t349 pages=487 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13981,7 +13475,7 @@ Précisions méthodologiques : a) Montant des contrats de recherche de l'ensembl
 #### INDICATEUR 2.3 : Part des docteurs formés par les écoles du programme, employés dans une entreprise ou un établissement industriel dans l’année qui suit l’obtention de leur diplôme
 
 <!-- tableau id=p487-t597 pages=487 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13996,7 +13490,7 @@ Précisions méthodologiques : part des docteurs formés par les écoles concern
 #### INDICATEUR 2.4 : Bibliométrie des écoles
 
 <!-- tableau id=p488-t144 pages=488 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14011,7 +13505,7 @@ L’innovation et l’intégration de nouvelles technologies dans les produits e
 #### INDICATEUR 3.1 : Ecart du taux de croissance sur 3 ans du CA des entreprises aidées par OSEO innovation rapporté à celui des entreprises similaires
 
 <!-- tableau id=p488-t587 pages=488 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14028,7 +13522,7 @@ L’indicateur est égal à la différence entre le taux de croissance de la pop
 #### INDICATEUR 3.2 : Ecart entre le taux de survie à trois ans des entreprises technologiques aidées par les écoles, et le taux moyen de survie des entreprises nouvelles
 
 <!-- tableau id=p489-t233 pages=489 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14040,7 +13534,7 @@ Précisions méthodologiques : Différence entre le rapport (nombre d'entreprise
 #### INDICATEUR 3.3 : Incidence du dispositif d’aide aux projets des jeunes entreprises innovantes (JEI) sur l’accroissement de la recherche et développement privés
 
 <!-- tableau id=p489-t448 pages=489 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14054,7 +13548,7 @@ La DGE a confié à OSEO Innovation un rôle spécifique dans le dispositif de s
 #### INDICATEUR 4.1 : Taux de remboursement en année n des aides à l’innovation engagées par OSEO innovation en année n-7
 
 <!-- tableau id=p489-t720 pages=489 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14069,7 +13563,7 @@ Précisions méthodologiques : Total des remboursements perçus par OSEO Innovat
 #### INDICATEUR 4.2 : Part des aides donnant lieu à un retour, au sein de l’enveloppe des aides attribuées par OSEO innovation
 
 <!-- tableau id=p490-t265 pages=490 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14081,7 +13575,7 @@ Précisions méthodologiques : Montant total des engagements juridiques nets d�
 #### INDICATEUR 4.3 : Progression de la dépense de R&D d’entreprises aidées par l’AII, entre la dernière année précédant le versement de la première aide et la première année de remboursement de cette aide
 
 <!-- tableau id=p490-t445 pages=490 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14098,7 +13592,7 @@ Cet objectif porte sur l'efficience des aides de l'État mises en œuvre pour su
 #### INDICATEUR 5.1 : Effet de levier moyen des aides du Fonds de compétitivité des entreprises
 
 <!-- tableau id=p491-t144 pages=491 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14110,7 +13604,7 @@ Précisions méthodologiques : L’effet de levier moyen est calculé en rapport
 #### INDICATEUR 5.2 : Proportion des aides de l’Agence nationale de la recherche attribuées aux entreprises
 
 <!-- tableau id=p491-t333 pages=491 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14122,7 +13616,7 @@ Précisions méthodologiques : la proportion des aides de l’Agence nationale d
 #### INDICATEUR 5.3 : Effet de levier moyen des aides de l’Agence de l’innovation industrielle
 
 <!-- tableau id=p491-t484 pages=491 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14136,10 +13630,8 @@ Précisions méthodologiques : L’effet de levier moyen est calculé en rapport
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p492-t221 pages=492 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14152,10 +13644,8 @@ Précisions méthodologiques : L’effet de levier moyen est calculé en rapport
 <!-- p. 493 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 192 Recherche industrielle 493 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p493-t173 pages=493 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -14171,7 +13661,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 149 244 080 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 127 923 497 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 494 -->
@@ -14179,10 +13669,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Recherche publique sur les technologies de base
-
 <!-- tableau id=p494-t207 pages=494 -->
-ACTION n° 01 : Recherche publique sur les technologies de base
+- **Titre** : ACTION n° 01 : Recherche publique sur les technologies de base
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14192,10 +13680,8 @@ ACTION n° 01 : Recherche publique sur les technologies de base
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p494-t346 pages=494 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14224,10 +13710,8 @@ Les subventions attribuées annuellement à ces écoles ont pour objet de leur p
 <!-- p. 496 -->
 <!-- entete-page: 496 Recherche industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### ACTION n° 02 : Soutien et diffusion de l’innovation technologique
-
 <!-- tableau id=p496-t160 pages=496 -->
-ACTION n° 02 : Soutien et diffusion de l’innovation technologique
+- **Titre** : ACTION n° 02 : Soutien et diffusion de l’innovation technologique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14236,10 +13720,8 @@ ACTION n° 02 : Soutien et diffusion de l’innovation technologique
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p496-t299 pages=496 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14269,10 +13751,8 @@ Les dotations prévues en faveur d’OSEO innovation, d’un montant identique �
 
 Les modalités et les conséquences du rapprochement entre l’AII et le groupe OSEO, notamment en termes de structure et de fonctionnement, sont en cours de définition et ne peuvent donc être détaillées à ce stade. L’augmentation du nombre de dossiers que devra traiter la nouvelle agence unique, du fait du recentrage sur les PME et les entreprises intermédiaires, devrait accroître l’efficacité des soutiens à l’innovation. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p497-t267 pages=497 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14281,7 +13761,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p497-t357 pages=497 -->
-Les crédits d’intervention de cette action s’élèvent à 129,15 M€ en AE =CP.
+- **Titre** : Les crédits d’intervention de cette action s’élèvent à 129,15 M€ en AE =CP.
 
 | Dispositifs | AE | CP |
 | --- | --- | --- |
@@ -14302,10 +13782,8 @@ Ils recouvrent :
 <!-- p. 498 -->
 <!-- entete-page: 498 Recherche industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### ACTION n° 03 : Soutien de la recherche industrielle stratégique
-
 <!-- tableau id=p498-t151 pages=498 -->
-ACTION n° 03 : Soutien de la recherche industrielle stratégique
+- **Titre** : ACTION n° 03 : Soutien de la recherche industrielle stratégique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14315,10 +13793,8 @@ ACTION n° 03 : Soutien de la recherche industrielle stratégique
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p498-t290 pages=498 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14376,10 +13852,8 @@ Sur la base d’une dotation de 431.261.232 € en AE, en augmentation de 39,51 
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p500-t221 pages=500 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14390,7 +13864,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- /tableau -->
 
 <!-- tableau id=p500-t411 pages=500 -->
-Il s’agit des crédits versés au Groupe des Écoles des Télécommunications (GET), aux Écoles des mines, à OSEO innovation  et à l’Agence de l’innovation industrielle. CONSOLIDATION DES EMPLOIS
+- **Titre** : Il s’agit des crédits versés au Groupe des Écoles des Télécommunications (GET), aux Écoles des mines, à OSEO innovation  et à l’Agence de l’innovation industrielle. CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -14401,10 +13875,8 @@ Il s’agit des crédits versés au Groupe des Écoles des Télécommunications 
 
 Seuls figurent dans ce tableau les emplois d’OSEO innovation et de l’Agence de l’innovation industrielle, opérateurs principaux du programme. Les emplois des deux autres opérateurs du programme, le Groupe des Écoles des Télécommunications (GET) et les Écoles des mines, sont présentés dans le programme n°134 « Développement des entreprises, des services et de l’activité touristique ».
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p500-t612 pages=500 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14451,10 +13923,9 @@ L’opérateur OSEO innovation contribue à la performance du programme en parti
 
 - Part des aides donnant lieu à un retour au sein de l'enveloppe des aides attribuées. Ces trois indicateurs présentés dans le PAP sont également inscrits dans le contrat quadriennal 2004-2007 entre l’État et OSEO innovation, évoqué ci-dessus, au regard de la mesure des impacts et de la performance de la gestion des aides à l’innovation.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p502-t635 pages=502 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p502-t635 pages=502 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14470,7 +13941,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p503-t151 pages=503 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -14480,7 +13951,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Les « subventions de l’Etat » comprennent une subvention de fonctionnement (montant exprimé en HT) et une dotation d’intervention « bonification » de 7 M€ en 2007 spécifiquement dédiés aux pôles de compétitivité. Les interventions de l’agence sont financées par des ressources fiscales de 130 M€ complétées par une dotation d’OSEO de 30 M€. Les autres ressources proviennent notamment des provisions relatives aux avances remboursables pour 68 M€, des « financements partenaires » (ex aides déléguées par des tiers)  pour 31,5 M€  en provenance, notamment, des régions, pour diverses interventions de soutiens à l’innovation et du concours pour la création d’entreprises, pour 18 M€.
 
 <!-- tableau id=p503-t299 pages=503 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel* | Fonctionnement* | Investissement** | Total |
 | --- | --- | --- | --- |
@@ -14489,10 +13960,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 *Les dépenses de personnel et de fonctionnement intègrent EUREKA et RDT. ** Regroupe l’ensemble des dépenses d’intervention de l’opérateur.
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p503-t404 pages=503 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -14517,10 +13986,9 @@ L’AII est rattachée au programme n° 192 « Recherche industrielle », action
 
 L’AII est pilotée par un conseil de surveillance, composé de treize personnalités qualifiées (dont quatre parlementaires et trois représentants des organisations syndicales) et de sept représentants de l’État, qui détermine les orientations générales de l’agence et sélectionne les programmes qui seront soutenus. Il est aussi doté d'un directoire, composé de trois membres, nommés par décret. L’établissement public est soumis au contrôle de l’État sur les entreprises publiques nationales et au contrôle économique et financier. Le commissaire du Gouvernement placé auprès de l’établissement public est le Directeur général des entreprises du ministère de l’économie, des finances et de l’emploi. Celui-ci a accès aux documents nécessaires à l’exercice de sa mission et peut s’opposer à toute délibération du conseil de surveillance Description des principaux objectifs et indicateurs de l’opérateur qui concourent à la réalisation des objectifs du programme La contribution de l’AII à la performance du programme est retracée dans le projet annuel de performance au travers de sa participation à deux objectifs. L’AII contribue ainsi à la réalisation de l’objectif « Renforcer l’efficience des aides de l’État au travers de leur ciblage » via l’Indicateur : « Effet de levier moyen des aides de l’Agence de l’Innovation Industrielle ». L’opérateur participe aussi à l’objectif « Développer l’efficience dans la gestion des aides à l’innovation » à travers le suivi de l’indicateur  « Progression de la dépense de R&D de l’ensemble des entreprises aidées par l’AII, entre la dernière année précédent le versement de la première aide et la première année de remboursement de cette aide ».
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p504-t496 pages=504 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p504-t496 pages=504 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14532,7 +14000,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p504-t653 pages=504 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -14549,19 +14017,17 @@ Total
 <!-- entete-page: PLF 2008 OPÉRATEURS Programme n° 192 Recherche industrielle 505 -->
 
 <!-- tableau id=p505-t127 pages=505 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel* | Fonctionnement** | Investissement | Total |
 | --- | --- | --- | --- |
 | 2 974 | 15 559 | 363 233 | 381 766 |
 
-* dont 13,773 k€ de dépenses de fonctionnement liées aux interventions ; ** et intervention, dont 363 093 k€ de dépenses d’interventions.
+- **Note** : * dont 13,773 k€ de dépenses de fonctionnement liées aux interventions ; ** et intervention, dont 363 093 k€ de dépenses d’interventions.
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p505-t232 pages=505 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -14639,10 +14105,8 @@ RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 <!-- p. 507 -->
 <!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 192 Recherche industrielle 507 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p507-t171 pages=507 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -14744,10 +14208,8 @@ Les indicateurs de contexte ci-après reflètent l’évolution de l’activité
 | › Solde de la balance commerciale en M€ | 7.532 | 7.823 | 8.336 | 8.234 | 10.860 | 10.897 | 12.306 | 13.412 |
 <!-- /tableau -->
 
-#### Évolution des parts de marché d’Airbus sur le marché des avions de plus de 100 places.
-
 <!-- tableau id=p514-t320 pages=514 -->
-Évolution des parts de marché d’Airbus sur le marché des avions de plus de 100 places.
+- **Titre** : Évolution des parts de marché d’Airbus sur le marché des avions de plus de 100 places.
 
 | Unités | 2003 Réalisation | 2004 Réalisation | 2005 Réalisation | 2006 Réalisation |
 | --- | --- | --- | --- | --- |
@@ -14783,10 +14245,8 @@ Les indicateurs de contexte ci-après reflètent l’évolution de l’activité
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p515-t254 pages=515 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14810,10 +14270,8 @@ Les indicateurs de contexte ci-après reflètent l’évolution de l’activité
 <!-- p. 516 -->
 <!-- entete-page: 516 Recherche dans le domaine des transports, de l’équipement et de l’habitat Programme n° 190 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p516-t254 pages=516 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14839,10 +14297,8 @@ Les indicateurs de contexte ci-après reflètent l’évolution de l’activité
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p517-t255 pages=517 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14865,10 +14321,8 @@ Les indicateurs de contexte ci-après reflètent l’évolution de l’activité
 <!-- p. 518 -->
 <!-- entete-page: 518 Recherche dans le domaine des transports, de l’équipement et de l’habitat Programme n° 190 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p518-t254 pages=518 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14893,10 +14347,8 @@ Les indicateurs de contexte ci-après reflètent l’évolution de l’activité
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p519-t255 pages=519 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14919,10 +14371,8 @@ Les indicateurs de contexte ci-après reflètent l’évolution de l’activité
 <!-- p. 520 -->
 <!-- entete-page: 520 Recherche dans le domaine des transports, de l’équipement et de l’habitat Programme n° 190 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p520-t254 pages=520 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14945,10 +14395,8 @@ Les indicateurs de contexte ci-après reflètent l’évolution de l’activité
 <!-- p. 521 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine des transports, de l’équipement et de l’habitat CRÉDITS DU PROGRAMME Programme n° 190 521 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p521-t237 pages=521 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14973,10 +14421,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p522-t236 pages=522 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -15081,7 +14527,7 @@ Choix de l’objectif : Les programmes incitatifs (PREDIT, RGCU, PUCA et PREBAT)
 #### INDICATEUR 1.1 : Effet de levier des crédits incitatifs
 
 <!-- tableau id=p527-t411 pages=527 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15094,7 +14540,7 @@ Précisions méthodologiques : Sources des données : RGCU, PUCA, PREDIT, PREBAT
 #### INDICATEUR 1.2 : Part des contrats de recherche sur les recettes totales des organismes
 
 <!-- tableau id=p527-t659 pages=527 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15115,7 +14561,7 @@ Choix de l’objectif : Des thématiques prioritaires ont été définies dans c
 #### INDICATEUR 2.1 : Part des thématiques prioritaires dans l’effort financier réalisé
 
 <!-- tableau id=p528-t346 pages=528 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15129,7 +14575,7 @@ Choix de l’objectif : La reconnaissance, aux niveaux européen et internationa
 #### INDICATEUR 3.1 : Nombre de publications dans des revues scientifiques internationales par chercheur
 
 <!-- tableau id=p528-t623 pages=528 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15144,7 +14590,7 @@ Précisions méthodologiques : Sources des données : CSTB, LCPC, INRETS Explica
 #### INDICATEUR 3.2 : Reconnaissance scientifique des opérateurs du programme
 
 <!-- tableau id=p529-t144 pages=529 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15170,7 +14616,7 @@ Cet objectif est rattaché à l’action « Recherche et développement dans le 
 #### INDICATEUR 4.1 : Effet de levier de l’aide publique
 
 <!-- tableau id=p529-t672 pages=529 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15189,7 +14635,7 @@ Cet objectif est rattaché à l’action « Recherche et développement dans le 
 #### INDICATEUR 5.1 : Taux de remboursement cumulé et actualisé des avances remboursables allouées depuis la mise en oeuvre de ce dispositif au profit de la construction aéronautique civile
 
 <!-- tableau id=p530-t382 pages=530 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15203,10 +14649,8 @@ Précisions méthodologiques : Il s’agit du taux de remboursement des avances 
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p531-t221 pages=531 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15243,10 +14687,8 @@ Le programme « Recherche dans le domaine des transports, de l’équipement et 
 <!-- p. 533 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine des transports, de l’équipement et de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 190 533 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p533-t173 pages=533 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -15262,7 +14704,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 96 606 856 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 5 952 019 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 534 -->
@@ -15270,10 +14712,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Recherche et développement dans le domaine du génie civil et de l’aménagement
-
 <!-- tableau id=p534-t207 pages=534 -->
-ACTION n° 01 : Recherche et développement dans le domaine du génie civil et de l’aménagement
+- **Titre** : ACTION n° 01 : Recherche et développement dans le domaine du génie civil et de l’aménagement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -15285,10 +14725,8 @@ ACTION n° 01 : Recherche et développement dans le domaine du génie civil et d
 
 La mission génie civil (MGC) au sein de la Direction de la recherche et de l’animation scientifique et technique (SG/DRAST) se compose de 6 agents rémunérés sur le programme « Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables » « CPPEDAD » du ministère de l’Ecologie, du Développement et de l’Aménagement Durables et est déversée en analyse des coûts sur le programme « Recherche dans le domaine des transports, de l’équipement et de l’habitat ». Elle a en charge le programme incitatif réseau génie civil et urbain (RGCU). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p534-t476 pages=534 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15298,10 +14736,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 La dotation globale du Laboratoire central des Ponts et chaussées (LCPC) s’élève pour 2008 à 45,30 M€, c’est à dire + 2,24 M€ par rapport à 2007. Cette augmentation permet de financer l’augmentation du taux de cotisation au CAS pension (passage de 39,5 % à 50 %) pour un montant de +1,5 M€, l’augmentation courante des charges de personnel +0,5 M€, la création de la prime spécifique des chercheurs +0,1M€, enfin une partie des équipements nouveaux +0,2 M€ (la station chute de blocs par exemple). Le montant des dépenses de fonctionnement du RGCU représente 200 k€. Le montant attribué au RGCU va permettre de soutenir la plate-forme technologique française « construction-BTP » (ECTP) et d’organiser son forum annuel. De façon plus générale, ces crédits permettent de soutenir certaines manifestations scientifiques et de favoriser la mise en réseau de nouveaux partenaires pour une politique de contractualisation avec les associations de recherches européennes et une  participation très active à la plate-forme technologique européenne.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p534-t732 pages=534 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15336,10 +14772,8 @@ Les effectifs de la Direction des programmes aéronautiques et de la coopératio
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p536-t197 pages=536 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15355,10 +14789,8 @@ Le montant des crédits en faveur de la recherche amont de l’aéronautique civ
 
 - la subvention au Bureau de normalisation de l’aéronautique (BNAé), association dépendant de l’AFNOR qui assure l’élaboration des normes appliquées par les industriels de la construction aéronautique, la normalisation étant un des outils permettant de renforcer la sécurité des aéronefs (0,114 M€).
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p536-t689 pages=536 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15381,10 +14813,8 @@ Une dotation est destinée à financer les aides d’État aux développements d
 | Total | 188,7 | 177,2 |
 <!-- /tableau -->
 
-#### ACTION n° 03 : Recherche et développement dans le domaine des transports
-
 <!-- tableau id=p537-t330 pages=537 -->
-ACTION n° 03 : Recherche et développement dans le domaine des transports
+- **Titre** : ACTION n° 03 : Recherche et développement dans le domaine des transports
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -15396,10 +14826,8 @@ ACTION n° 03 : Recherche et développement dans le domaine des transports
 
 Les personnels de la mission transport et du secrétariat permanent du PREDIT représente 11 ETPT, auxquels il faut ajouter 3 personnes mises à disposition, par la RATP, par le CNRS, par l’université de Lille. L’association franco-allemande Deufrako, dans les locaux du secrétariat permanent du PREDIT, a pour mission le rapprochement des deux pays dans le domaine de la recherche sur les transports. Ces agents sont rémunérés sur le programme « Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables» de la mission « Ecologie du développement et de l’aménagement durables » et ventilés en comptabilité d’analyse des coûts sur le programme « Recherche dans le domaine des transports, de l’équipement et de l’habitat ». En outre les personnels de la sous-direction des affaires financières et internationales composée de 9 personnes et du centre de prospective et de veille scientifique et technologique (4 personnes) sont également rémunérés sur le programme « Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables » et ventilés en comptabilité d’analyse des coûts sur cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p537-t659 pages=537 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15414,10 +14842,8 @@ La dotation globale de l’INRETS s’élève pour 2008 à 42,42 M€, soit +2,3
 
 L’année 2008 est une étape importante du schéma directeur immobilier de l’INRETS avec la fermeture du site d’Arcueil, la relocalisation de la direction générale de l’INRETS à Lyon-Bron, et celle des unités de recherche localisées à Arcueil sur les sites de Satory et de Marne la Vallée. Le fonctionnement du PREDIT et des autres programmes de recherches scientifiques et techniques représentent 5 M€ en AE et CP, 3,6 M€ pour le PREDIT et 1,4 M€ pour les autres programmes. La répartition des crédits entre fonctionnement et intervention est conforme à la réalisation 2006 des consommations de crédits. Ces crédits de fonctionnement servent à la valorisation des résultats du PREDIT 3, ainsi qu’au bilan et à l’évaluation de la recherche scientifique et technique : (séminaires, journées d’information, plaquettes, publications d’ouvrage, maintenance et développement du site web, etc.). Ces crédits permettent également de financer des études, (une vingtaine d’études pour le PREDIT et pour les autres programmes dans le domaine des transports de la prospective et des risques). Ces crédits servent aussi à développer les relations et les recherches internationales, dans le cadre de Deufrako (coopération franco-allemande de recherche en transport) et à mobiliser tous les organismes de recherche, publics comme privés, sur les appels à proposition de la Commission européenne (la DRAST est le point de contact national sur la priorité transport dans le cadre du 7ème PCRD). Ainsi le MEDAD participe-t-il à plusieurs ERA-NETs dans le domaine des transports, des transports maritimes et de la prospective. De plus, la mission transport de la DRAST participe au groupe de travail interministériel (GTI) qui a en charge une mission générale d'accompagnement et de suivi des pôles de compétitivité labélisés, du choix des pôles au financement annuel des projets.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p538-t386 pages=538 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15447,10 +14873,8 @@ d’ultimes recherches des groupes du PREDIT 3 (mobilité des personnes, transpo
 
 Le service « Plan urbanisme construction architecture » fait partie de la Direction générale de l’urbanisme, de l’habitat et de la construction, il comprend 44 agents rémunérés sur le programme « Aménagement, urbanisme et ingénierie publique ». ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p539-t457 pages=539 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15463,10 +14887,8 @@ La subvention pour charges de service public du CSTB atteint 23,1 M€. Cette su
 <!-- p. 540 -->
 <!-- entete-page: 540 Recherche dans le domaine des transports, de l’équipement et de l’habitat Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p540-t154 pages=540 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15496,10 +14918,8 @@ L’année 2008 sera marquée par le lancement d’un nouveau programme (PREVILL
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p542-t221 pages=542 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15528,10 +14948,8 @@ Commentaires : observations sur les emplois, justification des variations emploi
 <!-- p. 543 -->
 <!-- entete-page: PLF 2008 Recherche dans le domaine des transports, de l’équipement et de l’habitat OPÉRATEURS Programme n° 190 543 -->
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p543-t143 pages=543 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15571,10 +14989,9 @@ L’INRETS est un  Institut de Recherche finalisée, au  statut d’EPST. Il est
 
 - une filiale est entièrement dédiée à la gestion des contrats européens, et notamment de trois réseaux d’excellence qui se sont développés à l’occasion du 6ème PCRD et qui s’implique également dans le 7ème PCRD. L’INRETS s’est engagé dans quatre pôles de compétitivité : un à vocation mondiale en matière ferroviaire, itrans dans le Nord-Pas de Calais, deux en matière de camion et d’autobus à vocation nationale en Rhône-Alpes (Lyon Urban Truck et Bus 2015), un sur la mobilité urbaine (Ville et mobilité durables Île-de-France). Il répond aux appels d’offre de l’ANR et a actuellement plusieurs contrats en cours. Il réalise un schéma directeur immobilier comprenant deux grandes opérations majeures : l’une à court terme qui consiste dans le déplacement à Lyon de la direction générale, et le renforcement des équipes de recherche déjà existantes en Rhône-Alpes et une autre à horizon 5 ans qui prévoit le regroupement à côté de l’ENPC et de l’université de Marne la Vallée de plusieurs établissements de recherche appartenant à la sphère « MEDAD ».
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p545-t638 pages=545 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p545-t638 pages=545 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15589,7 +15006,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p546-t151 pages=546 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -15609,10 +15026,8 @@ Les ressources propres représentent 18 % du budget dont 5 990 000 € de contra
 
 La différence entre les ressources et les dépenses de l'opérateur qui peut être constatée dans ces tableaux résulte de différences de présentation entre les documents comptables de l'opérateur et les chiffres volontairement simplifiés du tableau de synthèse des dépenses figurant dans les PAP. Les dépenses de l’opérateur INRETS présentées dans ce tableau sont des dépenses décaissables et ne représentent pas l’intégralité des charges de l’établissement. La différence entre les dépenses et les recettes a été financée par un prélèvement sur fond de roulement de 5,5 M€ votée par le CA de l’établissement.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p546-t466 pages=546 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -15653,10 +15068,9 @@ Le Laboratoire central des ponts et chaussées (LCPC), établissement public à 
 <!-- p. 548 -->
 <!-- entete-page: 548 Recherche dans le domaine des transports, de l’équipement et de l’habitat Programme n° 190 OPÉRATEURS PLF 2008 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p548-t144 pages=548 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p548-t144 pages=548 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15668,7 +15082,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p548-t301 pages=548 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -15680,7 +15094,7 @@ Total
 51 473 La part des contrats de recherche du LCPC représente 3,2 M€. Les ressources indiquées dans le tableau sont les ressources encaissables de l’opérateur LCPC.
 
 <!-- tableau id=p548-t407 pages=548 -->
-Dépenses de l’opérateur LCPC (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur LCPC (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -15694,10 +15108,8 @@ Dépenses de l’opérateur LCPC (En milliers d’euros)
 
 Le tableau des dépenses de l’opérateur LCPC représente l’intégralité des dépenses décaissables de l’établissement.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p548-t604 pages=548 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -15729,10 +15141,9 @@ Le budget du CSTB représente 85,2 M€ dont 65,6 M€ de ressources propres et 
 
 - maîtrise des risques pour 29% de l’effort de recherche dont protection contre les risques naturels et accidentels (pandémies et qualité de l’air intérieur), - Constructions et évolutions sociétales pour 22%. Le CSTB valorise ses recherches par le transfert de technologie et l’appropriation par l’ensemble des acteurs du secteur du bâtiment. A ces quatre activités se rajoute la fonction de soutien - Communication système d’information ( 1,5 M€) et la recherche et développement innovation et prospective (0,5 M€). Le CSTB est labélisé Carnot et répond également aux appels d’offre de l’ANR, de l’ADEME. Il est fortement impliqué au plan européen (PCRD).
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p549-t550 pages=549 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p549-t550 pages=549 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15744,7 +15155,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p549-t707 pages=549 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -15759,7 +15170,7 @@ Total
 <!-- entete-page: 550 Recherche dans le domaine des transports, de l’équipement et de l’habitat Programme n° 190 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p550-t127 pages=550 -->
-Dépenses de l’opérateur CSTB (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur CSTB (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -15773,10 +15184,8 @@ Dépenses de l’opérateur CSTB (En milliers d’euros)
 
 Le tableau des dépenses de l’opérateur CSTB représente l’intégralité des dépenses décaissables de l’établissement. Le budget total des produits et des charges représente 85,2 M€ en 2007.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p550-t320 pages=550 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -15862,10 +15271,8 @@ PLURIDISCIPLINAIRES
 <!-- p. 552 -->
 <!-- entete-page: 552 Recherche dans le domaine des transports, de l’équipement et de l’habitat Programme n° 190 ANALYSE DES COÛTS PLF 2008 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p552-t171 pages=552 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -15979,10 +15386,8 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p559-t254 pages=559 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -15993,10 +15398,8 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 | Totaux |  | 200 000 000 |  |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p559-t458 pages=559 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -16012,10 +15415,8 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p560-t255 pages=560 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -16026,10 +15427,8 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 | Totaux |  | 198 000 000 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p560-t458 pages=560 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -16045,10 +15444,8 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p561-t255 pages=561 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -16059,10 +15456,8 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 | Totaux |  | 198 105 266 | 198 105 266 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p561-t458 pages=561 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -16076,10 +15471,8 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 <!-- p. 562 -->
 <!-- entete-page: 562 Recherche duale (civile et militaire) Programme n° 191 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p562-t237 pages=562 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16093,10 +15486,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p563-t236 pages=563 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -16184,7 +15575,7 @@ Pour cet objectif, il s’agira d’élaborer dans le cadre d’une concertation
 #### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p567-t438 pages=567 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16198,7 +15589,7 @@ Les valeurs cibles sont fixées en cohérence avec les cibles générales de la 
 #### INDICATEUR 2.1 : Pourcentage de montant total des projets dont bénéficient les PME-PMI.
 
 <!-- tableau id=p567-t694 pages=567 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16212,10 +15603,8 @@ Précisions méthodologiques : Montant annuel des projets conduits par des PME/P
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p568-t221 pages=568 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16231,7 +15620,7 @@ Précisions méthodologiques : Montant annuel des projets conduits par des PME/P
 Les crédits du programme 191 « Recherche duale (civile et militaire) » appartiennent au périmètre de la loi de programmation militaire (LPM) pour les années 2003-2008.
 
 <!-- tableau id=p568-t488 pages=568 -->
-Actions en M€ (AE=CP)
+- **Titre** : Actions en M€ (AE=CP)
 
 | Acteurs et catégorie de coût LPM / thèmes | BCRD / Sciences du vivant | BCRD / Information Communication | BCRD / Aérospatial | BCRD / R&D duaux (1) |
 | --- | --- | --- | --- | --- |
@@ -16256,10 +15645,8 @@ Total
 <!-- p. 569 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 191 Recherche duale (civile et militaire) 569 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p569-t173 pages=569 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -16275,7 +15662,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 570 -->
@@ -16283,10 +15670,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Recherche duale en sciences du vivant
-
 <!-- tableau id=p570-t207 pages=570 -->
-ACTION n° 01 : Recherche duale en sciences du vivant
+- **Titre** : ACTION n° 01 : Recherche duale en sciences du vivant
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -16296,10 +15681,8 @@ ACTION n° 01 : Recherche duale en sciences du vivant
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p570-t346 pages=570 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16308,10 +15691,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
-#### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
-
 <!-- tableau id=p570-t456 pages=570 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
 | Catégories de coûts LPM – Thématique | Prévisions de crédits 2008 › AE | Prévisions de crédits 2008 › CP |
 | --- | --- | --- |
@@ -16325,14 +15706,14 @@ Cette action finance le Commissariat à l’Énergie Atomique (CEA), hors progra
 #### ÉCHÉANCIER DES CREDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 <!-- tableau id=p570-t723 pages=570 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2008
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2008
 
 | Engagements | Reste à payer fin 2006* | Engagements 2007 | Total |
 | --- | --- | --- | --- |
 | LPM |  | 19 662 587 | 19 662 587 |
 | Total |  | 19 662 587 | 19 662 587 |
 
-* Engagements – paiements effectués au 31/12/2006
+- **Note** : * Engagements – paiements effectués au 31/12/2006
 <!-- /tableau -->
 
 <!-- p. 571 -->
@@ -16346,7 +15727,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2008
 <!-- /tableau -->
 
 <!-- tableau id=p571-t202 pages=571 -->
-AU TITRE DE L’EXERCICE 2008
+- **Titre** : AU TITRE DE L’EXERCICE 2008
 
 | Engagements | 2008 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -16356,10 +15737,8 @@ AU TITRE DE L’EXERCICE 2008
 | Total | 19 000 000 |  |  |  | 19 000 000 |
 <!-- /tableau -->
 
-#### ACTION n° 02 : Recherche duale en sciences et techniques de l’information et de la communication
-
 <!-- tableau id=p571-t377 pages=571 -->
-ACTION n° 02 : Recherche duale en sciences et techniques de l’information et de la communication
+- **Titre** : ACTION n° 02 : Recherche duale en sciences et techniques de l’information et de la communication
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -16369,10 +15748,8 @@ ACTION n° 02 : Recherche duale en sciences et techniques de l’information et 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p571-t516 pages=571 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16381,10 +15758,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
-#### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
-
 <!-- tableau id=p571-t626 pages=571 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
 | Catégories de coûts LPM - Thématique | Prévisions de crédits 2008 › AE | Prévisions de crédits 2008 › CP |
 | --- | --- | --- |
@@ -16402,7 +15777,7 @@ La subvention pour charges de service public versée au CEA dans le cadre de cet
 #### ÉCHÉANCIER DES CREDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 <!-- tableau id=p572-t194 pages=572 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2008
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2008
 
 | Engagements | Reste à payer fin 2006* | Engagements 2007 |  |  |  |  | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16416,10 +15791,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2008
 | Total |  |  | 4 000 000 |  |  |  | 4 000 000 |
 <!-- /tableau -->
 
-#### ACTION n° 03 : Recherche duale dans le domaine aérospatial
-
 <!-- tableau id=p572-t530 pages=572 -->
-ACTION n° 03 : Recherche duale dans le domaine aérospatial
+- **Titre** : ACTION n° 03 : Recherche duale dans le domaine aérospatial
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -16429,10 +15802,8 @@ ACTION n° 03 : Recherche duale dans le domaine aérospatial
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p572-t673 pages=572 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16444,10 +15815,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
-#### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
-
 <!-- tableau id=p573-t162 pages=573 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
 | Catégories de coûts LPM - Thématique | Prévisions de crédits 2008 › AE | Prévisions de crédits 2008 › CP |
 | --- | --- | --- |
@@ -16460,14 +15829,14 @@ La subvention pour charges de service public versée au Centre National d'Étude
 #### ÉCHÉANCIER DES CREDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 <!-- tableau id=p573-t410 pages=573 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2008
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2008
 
 | Engagements | Reste à payer fin 2006* | Engagements 2007 | Total |
 | --- | --- | --- | --- |
 | LPM |  | 162 216 343 | 162 216 343 |
 | Total |  | 162 216 343 | 162 216 343 |
 
-* Engagements – paiements effectués au 31/12/2006
+- **Note** : * Engagements – paiements effectués au 31/12/2006
 <!-- /tableau -->
 
 <!-- tableau id=p573-t489 pages=573 -->
@@ -16478,7 +15847,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2008
 <!-- /tableau -->
 
 <!-- tableau id=p573-t572 pages=573 -->
-AU TITRE DE L’EXERCICE 2008
+- **Titre** : AU TITRE DE L’EXERCICE 2008
 
 | Engagements | 2008 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -16488,10 +15857,8 @@ AU TITRE DE L’EXERCICE 2008
 | Total | 165 000 000 |  |  |  | 165 000 000 |
 <!-- /tableau -->
 
-#### ACTION n° 04 : Autres recherches et développements technologiques duaux
-
 <!-- tableau id=p573-t742 pages=573 -->
-ACTION n° 04 : Autres recherches et développements technologiques duaux
+- **Titre** : ACTION n° 04 : Autres recherches et développements technologiques duaux
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -16504,10 +15871,8 @@ ACTION n° 04 : Autres recherches et développements technologiques duaux
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p574-t197 pages=574 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16516,10 +15881,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
-#### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
-
 <!-- tableau id=p574-t307 pages=574 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
 | Catégories de coûts LPM - Thématique | Prévisions de crédits 2008 › AE | Prévisions de crédits 2008 › CP |
 | --- | --- | --- |
@@ -16532,14 +15895,14 @@ La subvention pour charges de service public versée au CEA dans le cadre de cet
 #### ÉCHÉANCIER DES CREDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 <!-- tableau id=p574-t507 pages=574 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2008
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2008
 
 | Engagements | Reste à payer fin 2006* | Engagements 2007 | Total |
 | --- | --- | --- | --- |
 | LPM |  | 9 831 295 | 9 831 295 |
 | Total |  | 9 831 295 | 9 831 295 |
 
-* Engagements – paiements effectués au 31/12/2006
+- **Note** : * Engagements – paiements effectués au 31/12/2006
 <!-- /tableau -->
 
 <!-- tableau id=p574-t592 pages=574 -->
@@ -16558,10 +15921,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2008
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p575-t221 pages=575 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16675,10 +16036,8 @@ Autres recherches et développements technologiques duaux
 <!-- p. 579 -->
 <!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 191 Recherche duale (civile et militaire) 579 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p579-t184 pages=579 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -16774,10 +16133,8 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p584-t254 pages=584 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16788,10 +16145,8 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 | Totaux |  | 36 457 741 | 116 921 434 | 771 067 | 5 698 448 | 159 848 690 |  |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p584-t434 pages=584 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16807,10 +16162,8 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p585-t255 pages=585 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16821,10 +16174,8 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 | Totaux |  | 34 273 153 | 110 287 589 | 1 112 496 | 5 771 282 | 151 444 520 | 40 000 |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p585-t434 pages=585 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16840,10 +16191,8 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p586-t255 pages=586 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16854,10 +16203,8 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 | Totaux |  | 32 650 379 | 102 171 858 | 842 615 | 4 852 441 | 140 517 293 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p586-t434 pages=586 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16871,10 +16218,8 @@ Le programme Recherche culturelle et culture scientifique vise d’une part à p
 <!-- p. 587 -->
 <!-- entete-page: PLF 2008 Recherche culturelle et culture scientifique CRÉDITS DU PROGRAMME Programme n° 186 587 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p587-t237 pages=587 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16903,10 +16248,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p588-t236 pages=588 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -16985,7 +16328,7 @@ La progression des connaissances scientifiques et techniques dépend étroitemen
 #### INDICATEUR 1.1 : Nombre moyen de publications scientifiques de rang A par rapport au nombre de chercheurs (en ETP) dans les domaines du patrimoine et de la création
 
 <!-- tableau id=p593-t419 pages=593 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17004,7 +16347,7 @@ On décompte, en 2006, 38 unités mixtes de recherche (UMR, UMS), 1 groupement d
 #### INDICATEUR 2.1 : Part des crédits destinés à des projets de recherche partenariaux ou menés en coopération avec des institutions européennes par rapport au total des crédits destinés aux projets de recherche
 
 <!-- tableau id=p594-t298 pages=594 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17024,7 +16367,7 @@ La fréquentation des opérateurs, physique ou virtuelle (connexions aux sites) 
 #### INDICATEUR 3.1 : Evolution du nombre de visites des bases de données et des collections en ligne du ministère
 
 <!-- tableau id=p595-t447 pages=595 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17040,7 +16383,7 @@ Précisions méthodologiques : En 2007, le premier sous-indicateur (nombre de vi
 #### INDICATEUR 3.2 : Evolution du nombre annuel de visiteurs physiques et virtuels des opérateurs de la culture scientifique et technique
 
 <!-- tableau id=p596-t156 pages=596 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17059,7 +16402,7 @@ Précisions méthodologiques : En 2007, les sous-indicateurs, désormais exprim�
 #### INDICATEUR 3.3 : Taux de satisfaction des visiteurs de la CSI
 
 <!-- tableau id=p596-t528 pages=596 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17078,7 +16421,7 @@ Les recettes relatives à la location des espaces du Centre des congrès atteign
 #### INDICATEUR 4.1 : Part de ressources propres des opérateurs de la culture scientifique et technique
 
 <!-- tableau id=p597-t254 pages=597 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17093,10 +16436,8 @@ Précisions méthodologiques : Le périmètre des ressources prises en compte re
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p598-t221 pages=598 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17107,10 +16448,8 @@ Précisions méthodologiques : Le périmètre des ressources prises en compte re
 | Totaux |  | 36 457 741 | 123 390 949 | 159 848 690 | 36 457 741 | 120 840 949 | 157 298 690 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p598-t421 pages=598 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -17153,9 +16492,9 @@ Les coûts moyens comprennent les éléments suivants :
 | --- | --- | --- | --- |
 | Filière administrative | 21 154 | 28 780 | 25 147 |
 | Filière scientifique | 43 335 | 47 659 | 42 647 |
-<!-- /tableau -->
 
-NB : La structuration des effectifs par filière d’emploi agrège des catégories statutaires très différentes (A+, A, B et contractuels). Les coûts moyens sont en réalité des coûts composites. Hypothèses de flux (en ETP) :
+- **Note** : La structuration des effectifs par filière d’emploi agrège des catégories statutaires très différentes (A+, A, B et contractuels). Les coûts moyens sont en réalité des coûts composites. Hypothèses de flux (en ETP) :
+<!-- /tableau -->
 
 Les données qui suivent doivent être prises avec précaution en raison de la marge d’erreur inhérente à ce type de prévisions, compte tenu du faible niveau  des effectifs du programme. Le rapprochement entre les coûts entrants, sortants et coûts moyens doit donc être fait avec prudence. En effet, le périmètre restreint des effectifs concernés et l’absence d’homogénéité de la répartition par corps au sein des flux permettent d’expliquer une évolution atypique des coûts d’emploi d’une année sur l’autre, et, pour certaines filières, que des coûts entrants soient supérieurs aux coûts moyens ou sortants. Hypothèses de sorties
 
@@ -17165,10 +16504,8 @@ Les données qui suivent doivent être prises avec précaution en raison de la m
 
 Le GVT positif est estimé à 1,72% (le taux moyen du ministère a été utilisé pour tous les programmes), ce qui représente une progression de la masse salariale de 0,42 M€ (hors crédits destinés au CAS pensions). Le GVT négatif est estimé à -0,69% (le taux moyen du ministère a été utilisé pour tous les programmes), ce qui représente une réduction de la masse salariale de -0,17 M€ (hors crédits destinés au CAS pensions).
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p599-t708 pages=599 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -17183,10 +16520,8 @@ Tous les agents du ministère de la culture et de la communication appartenant �
 
 Par convention et compte tenu du faible niveau des effectifs, tous les emplois du programme ont été regroupés sur l’action 04 « Recherches transversales et pilotage du programme ».
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p600-t192 pages=600 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 |  | Effectifs gérants (1) | Effectits gérés (2) | Ratio (1) / (2) |
 | --- | --- | --- | --- |
@@ -17220,10 +16555,8 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement est
 <!-- p. 602 -->
 <!-- entete-page: 602 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p602-t173 pages=602 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17243,7 +16576,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  |  | (11) = (8) - (9) - (10) |
 |  |  |  |  |  |  | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 603 -->
@@ -17251,10 +16584,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Recherche en faveur des patrimoines
-
 <!-- tableau id=p603-t207 pages=603 -->
-ACTION n° 01 : Recherche en faveur des patrimoines
+- **Titre** : ACTION n° 01 : Recherche en faveur des patrimoines
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -17264,10 +16595,8 @@ ACTION n° 01 : Recherche en faveur des patrimoines
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p603-t346 pages=603 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17293,10 +16622,8 @@ Conformément à la nature des crédits et à l’exécution 2006, la subvention
 <!-- p. 604 -->
 <!-- entete-page: 604 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### Les subventions pour charges de service public :
-
 <!-- tableau id=p604-t127 pages=604 -->
-Les subventions pour charges de service public :
+- **Titre** : Les subventions pour charges de service public :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -17308,10 +16635,8 @@ Les subventions pour charges de service public :
 | TOTAL | 1, 11 | 1, 11 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p604-t314 pages=604 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17330,10 +16655,8 @@ Les opérations d’investissement se répartissent entre l’achat d’équipem
 | TOTAL crédits d’investissement | 0,78 | 0,78 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p604-t573 pages=604 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17355,10 +16678,8 @@ Les crédits d’interventions participent aux recherches des services de la dir
 <!-- p. 605 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 186 Recherche culturelle et culture scientifique 605 -->
 
-#### Transferts aux autres collectivités :
-
 <!-- tableau id=p605-t126 pages=605 -->
-Transferts aux autres collectivités :
+- **Titre** : Transferts aux autres collectivités :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -17366,10 +16687,8 @@ Transferts aux autres collectivités :
 | TOTAL | 0,21 | 0,21 |
 <!-- /tableau -->
 
-#### ACTION n° 02 : Recherche en faveur de la création
-
 <!-- tableau id=p605-t236 pages=605 -->
-ACTION n° 02 : Recherche en faveur de la création
+- **Titre** : ACTION n° 02 : Recherche en faveur de la création
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -17379,10 +16698,8 @@ ACTION n° 02 : Recherche en faveur de la création
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p605-t375 pages=605 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17400,10 +16717,8 @@ Conformément à la nature des crédits et à l’exécution 2006, la subvention
 | TOTAL | 1,7 | 1,7 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p605-t630 pages=605 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie Transferts aux autres collectivités | Autorisations d’engagement 376 510 | Crédits de paiement 376 510 AE CP | Crédits de paiement 376 510 AE CP |
 | --- | --- | --- | --- |
@@ -17416,10 +16731,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 606 -->
 <!-- entete-page: 606 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### ACTION n° 03 : Opérateurs de la culture scientifique et technique
-
 <!-- tableau id=p606-t151 pages=606 -->
-ACTION n° 03 : Opérateurs de la culture scientifique et technique
+- **Titre** : ACTION n° 03 : Opérateurs de la culture scientifique et technique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -17438,7 +16751,7 @@ Crédits de paiement
 Subventions pour charges de service public 111 590 949 109 040 949
 
 <!-- tableau id=p606-t392 pages=606 -->
-Deux opérateurs émargent sur cette action : la Cité des sciences et de l’industrie et le Palais de la découverte. Cité des sciences et de l'industrie :
+- **Titre** : Deux opérateurs émargent sur cette action : la Cité des sciences et de l’industrie et le Palais de la découverte. Cité des sciences et de l'industrie :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -17448,7 +16761,7 @@ Deux opérateurs émargent sur cette action : la Cité des sciences et de l’in
 <!-- /tableau -->
 
 <!-- tableau id=p606-t508 pages=606 -->
-Pour le détail de cet opérateur se reporter  à la partie « opérateurs ». Palais de la découverte :
+- **Titre** : Pour le détail de cet opérateur se reporter  à la partie « opérateurs ». Palais de la découverte :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -17469,10 +16782,8 @@ Au PLF 2008, 944 000 € en AE=CP sont transférés depuis le programme « Forma
 <!-- p. 607 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 186 Recherche culturelle et culture scientifique 607 -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p607-t143 pages=607 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -17482,10 +16793,8 @@ EFFECTIFS
 
 Ces effectifs recouvrent les personnels des 4 corps de recherche (ingénieurs de recherche, ingénieurs d’étude, assistants ingénieurs, techniciens de recherche) et les contractuels « recherche ». Ils sont affectés pour un tiers dans les directions d’administration centrale et leurs services à compétence nationale (principalement à la direction des musées de France, à la direction de l’architecture et du patrimoine et à la délégation au développement et aux affaires internationales). Les deux tiers des effectifs servent dans les services déconcentrés, principalement au sein des conservations régionales des monuments historiques, et de façon croissante dans les écoles du ministère. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p607-t376 pages=607 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17495,10 +16804,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Conformément à la nature des crédits et à l’exécution 2006, la subvention versée à la BPI inscrite jusque là sur l’action 1 en catégorie 32 a fait l’objet d’un transfert sur l’action 4 catégorie 32 au PLF 2008.
 
-#### Les subventions pour charges de service public :
-
 <!-- tableau id=p607-t538 pages=607 -->
-Les subventions pour charges de service public :
+- **Titre** : Les subventions pour charges de service public :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -17516,10 +16823,8 @@ Les dépenses de fonctionnement autres que celles de personnel : Les crédits de
 <!-- p. 608 -->
 <!-- entete-page: 608 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p608-t154 pages=608 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17540,10 +16845,8 @@ Les crédits d’intervention de l’action 4 sont en grande partie réservés a
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p609-t221 pages=609 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17565,10 +16868,8 @@ Les subventions pour charges de service public regroupent principalement les dot
 
 Les emplois de la CSI rémunérés par l’Etat sont des mises à disposition rattachées au ministère de l’éducation nationale.
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p609-t616 pages=609 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17622,10 +16923,9 @@ Comme le montre le tableau ci-dessous, la masse salariale représente 48.5% du b
 
 Quatrième établissement public culturel le plus fréquenté de France après le Louvre, Versailles et Pompidou, la Cité a reçu en 2006, 3 millions de visiteurs (dont 1,7 million de payants) ce qui constitue son second record historique de fréquentation après l’année 2005. En 2008, la Cité va mettre en place un projet volontariste d’amélioration des modalités d’accueil des visiteurs, facteur-clé de son attractivité, de l’augmentation de sa fréquentation et de la fidélisation de nouveaux publics. Il visera principalement à renforcer la lisibilité de l’offre par la construction de parcours de visite et à optimiser l’exploitation et la gestion des fonctions d’accueil. Par ailleurs, la Cité engagera dans la continuité de ce qui a été fait en 2007 le renouvellement de son offre permanente avec la rénovation de la Cité des enfants (5-12 ans) et la restructuration progressive des espaces d’exposition permanente (Grand récit de l’Univers et observatoire des innovations). Enfin, après avoir signé en 2007 la convention d’occupation temporaire de la 4ème travée du bâtiment avec l’opérateur privé « Apsys », les travaux d’aménagement devraient commencer en 2008. Cet espace, resté inoccupé depuis l’inauguration du site, accueillera un pôle de commerces et de loisirs culturels grand public sur le thème de la convergence numérique et du cinéma. L’ouverture est prévue pour 2012.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p611-t423 pages=611 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p611-t423 pages=611 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17637,7 +16937,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p611-t580 pages=611 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -17647,7 +16947,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Total
 
 <!-- tableau id=p611-t648 pages=611 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -17665,10 +16965,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 <!-- p. 612 -->
 <!-- entete-page: 612 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLF 2008 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p612-t141 pages=612 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision › Titulaires | 2007 › Contractuels | Prévision 2008 |
 | --- | --- | --- | --- | --- |
@@ -17728,10 +17026,9 @@ Les 2 M€ de subvention versés par le ministère de la culture  au titre des t
 
 Le Palais de la Découverte poursuivra les travaux de sécurité menés en 2007. L’année 2008 marquera également l’installation de l’Académie des technologies dans les locaux du Palais.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p613-t355 pages=613 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p613-t355 pages=613 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17743,7 +17040,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p613-t512 pages=613 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -17753,7 +17050,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Total
 
 <!-- tableau id=p613-t630 pages=613 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -17767,10 +17064,8 @@ Le décalage entre les ressources et les dépenses de l’opérateur s’expliqu
 <!-- p. 614 -->
 <!-- entete-page: 614 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLF 2008 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p614-t137 pages=614 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévisions 2008 |
 | --- | --- | --- | --- |
@@ -17832,10 +17127,8 @@ Recherches transversales et pilotage du programme
 <!-- p. 616 -->
 <!-- entete-page: 616 Recherche culturelle et culture scientifique Programme n° 186 ANALYSE DES COÛTS PLF 2008 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p616-t188 pages=616 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou au sein du programme | Ventilation des crédits de pilotage, › de polyvalence entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17941,10 +17234,8 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p622-t254 pages=622 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17953,10 +17244,8 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 | Totaux |  | 159 636 008 | 74 362 210 | 43 857 790 | 277 856 008 |  |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p622-t392 pages=622 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17970,10 +17259,8 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p623-t255 pages=623 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17982,10 +17269,8 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 | Totaux |  | 158 935 032 | 77 056 341 | 36 408 842 | 272 400 215 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p623-t393 pages=623 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17999,10 +17284,8 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p624-t255 pages=624 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -18011,10 +17294,8 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 | Totaux |  | 148 554 954 | 58 407 859 | 42 594 223 | 249 557 036 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p624-t393 pages=624 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -18026,10 +17307,8 @@ Le programme « Enseignement supérieur et recherche agricoles » vise à assure
 <!-- p. 625 -->
 <!-- entete-page: PLF 2008 Enseignement supérieur et recherche agricoles CRÉDITS DU PROGRAMME Programme n° 142 625 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p625-t237 pages=625 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18056,7 +17335,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p626-t321 pages=626 unite="(En millions d’euros)" -->
+<!-- tableau id=p626-t321 pages=626 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure |  | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -18064,10 +17345,9 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 |  | Réf. CGI: 206-5 - Bénéficiaires: Entreprises - Nombre de bénéficiaires non déterminé - Changement de méthode de chiffrage par rapport au dernier PLF: Non - Année de création de la dépense: 1948 - Année de dernière modification substantielle de la dépense : 2002 |  |  |  |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p626-t473 pages=626 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p626-t473 pages=626 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -18083,10 +17363,8 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p627-t236 pages=627 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -18235,7 +17513,7 @@ L’efficacité socio-économique de l’enseignement supérieur agricole et vé
 #### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
 <!-- tableau id=p633-t460 pages=633 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18258,7 +17536,7 @@ Les formations concernées sont celles des ingénieurs, des vétérinaires et de
 #### INDICATEUR 2.1 : Dépense moyenne de formation par catégorie de formés
 
 <!-- tableau id=p634-t144 pages=634 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18288,7 +17566,7 @@ Il s’agit de renforcer l’appui scientifique et technique aux politiques publ
 #### INDICATEUR 3.1 : Taux d’efficacité de l’appui scientifique et technique aux politiques publiques et au développement
 
 <!-- tableau id=p634-t642 pages=634 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18316,10 +17594,8 @@ Précisions méthodologiques :
 
 # JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p636-t221 pages=636 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18328,10 +17604,8 @@ Précisions méthodologiques :
 | Totaux |  | 159 636 008 | 118 220 000 | 277 856 008 | 159 636 008 | 121 660 000 | 281 296 008 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p636-t375 pages=636 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18362,7 +17636,7 @@ Le programme emploie 2 691 ETPT pour une masse salariale globale de 159 636 008 
 #### HYPOTHÈSES DE SORTIES
 
 <!-- tableau id=p637-t236 pages=637 -->
-Ces sorties définitives se font à la date moyenne du 1er juillet.
+- **Titre** : Ces sorties définitives se font à la date moyenne du 1er juillet.
 
 |  | Départs en retraite | Autres sorties(1) | Total | Date moyenne de sortie (mois) | Coût moyen indiciaire et indemnitaire hors charges sociales |
 | --- | --- | --- | --- | --- | --- |
@@ -18376,10 +17650,8 @@ Ces sorties définitives se font à la date moyenne du 1er juillet.
 
 (1) détachements, disponibilités, décès,…
 
-#### HYPOTHÈSES D’ENTRÉES
-
 <!-- tableau id=p637-t406 pages=637 -->
-HYPOTHÈSES D’ENTRÉES
+- **Titre** : HYPOTHÈSES D’ENTRÉES
 
 |  | Recrutements externes | Autres entrées(1) | Total | Date moyenne d’entrée (mois) | Coût moyen indiciaire et indemnitaire hors charges sociales |
 | --- | --- | --- | --- | --- | --- |
@@ -18392,7 +17664,7 @@ HYPOTHÈSES D’ENTRÉES
 <!-- /tableau -->
 
 <!-- tableau id=p637-t585 pages=637 -->
-(1) recrutements externes hors concours, hors contrats, retours de mobilité, de détachement, de disponibilité,… Répartition des ETPT par catégorie d’emplois en pourcentage et âge moyen des agents
+- **Titre** : (1) recrutements externes hors concours, hors contrats, retours de mobilité, de détachement, de disponibilité,… Répartition des ETPT par catégorie d’emplois en pourcentage et âge moyen des agents
 
 |  | Pourcentage par catégorie d’emplois | Age moyen des agents |
 | --- | --- | --- |
@@ -18411,10 +17683,8 @@ Le GVT positif est estimé à 1,98% en 2008, ce qui représente une progression 
 <!-- p. 638 -->
 <!-- entete-page: 638 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### Coûts moyens par catégorie d’emplois (en €)
-
 <!-- tableau id=p638-t144 pages=638 -->
-Coûts moyens par catégorie d’emplois (en €)
+- **Titre** : Coûts moyens par catégorie d’emplois (en €)
 
 |  |  |
 | --- | --- |
@@ -18425,10 +17695,8 @@ Coûts moyens par catégorie d’emplois (en €)
 | Enseignants | 52 666 |
 <!-- /tableau -->
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p638-t250 pages=638 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -18440,7 +17708,7 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 #### LA RÉPARTITION DES EFFECTIFS
 
 <!-- tableau id=p638-t384 pages=638 -->
-Le programme comprend 2 691 ETPT.
+- **Titre** : Le programme comprend 2 691 ETPT.
 
 |  | ETPT | % du total |
 | --- | --- | --- |
@@ -18512,7 +17780,7 @@ Aides à la famille - Prestation pour la garde de jeunes enfants de moins de 3 a
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p640-t199 pages=640 -->
-Crédits de paiement de la génération CPER 2000-2006
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006
 
 | Action | CP demandés pour 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- | --- |
@@ -18522,7 +17790,7 @@ Crédits de paiement de la génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p640-t294 pages=640 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2007 | AE demandées pour 2008 | CP demandés pour 2008 sur engagements antérieurs | CP demandés pour 2008 sur AE 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18532,7 +17800,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p640-t405 pages=640 -->
-Totaux des crédits de paiement pour ce programme
+- **Titre** : Totaux des crédits de paiement pour ce programme
 
 | CP demandés pour 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- |
@@ -18552,10 +17820,8 @@ Les crédits demandés (1,41 M€ en AE et CP) permettront, d’une part, le fin
 <!-- p. 641 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 641 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p641-t173 pages=641 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -18571,7 +17837,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 1 369 840 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 2 609 292 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les CP demandés en 2008 pour couvrir les AE antérieures à 2008 correspondent d’une part (1,39 M€) au paiement du solde de programmes de recherche dans le domaine agroalimentaire (CPER et hors CPER), et d’autre part, à du rattrapage de report de charges (1,6 M€) concernant les travaux dans les établissements de l’enseignement supérieur (CPER et hors CPER).
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les CP demandés en 2008 pour couvrir les AE antérieures à 2008 correspondent d’une part (1,39 M€) au paiement du solde de programmes de recherche dans le domaine agroalimentaire (CPER et hors CPER), et d’autre part, à du rattrapage de report de charges (1,6 M€) concernant les travaux dans les établissements de l’enseignement supérieur (CPER et hors CPER).
 <!-- /tableau -->
 
 <!-- p. 642 -->
@@ -18579,10 +17845,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Enseignement supérieur
-
 <!-- tableau id=p642-t207 pages=642 -->
-ACTION n° 01 : Enseignement supérieur
+- **Titre** : ACTION n° 01 : Enseignement supérieur
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -18594,10 +17858,8 @@ ACTION n° 01 : Enseignement supérieur
 
 L’action 01 comprend 2 655 ETPT. Elle regroupe les personnels de l’enseignement supérieur agricole public. Pour cette action, les autorisations d’engagement et les crédits de paiement des dépenses de personnels s’élèvent à 157 078 469 €. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p642-t453 pages=642 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18615,10 +17877,8 @@ Fonctionnement des établissements : AE : 20 725 570 €  CP : 20 725 570 € Le
 <!-- p. 644 -->
 <!-- entete-page: 644 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p644-t154 pages=644 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18643,10 +17903,8 @@ Enseignement supérieur privé : AE : 22 400 000 €  CP : 22 400 000 € Le fin
 <!-- p. 645 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 645 -->
 
-#### ACTION n° 02 : Recherche, développement et transfert de technologie
-
 <!-- tableau id=p645-t151 pages=645 -->
-ACTION n° 02 : Recherche, développement et transfert de technologie
+- **Titre** : ACTION n° 02 : Recherche, développement et transfert de technologie
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -18658,10 +17916,8 @@ ACTION n° 02 : Recherche, développement et transfert de technologie
 
 L’action 02 comprend 36  ETPT. Elle regroupe les personnels de la recherche mis à disposition. Pour cette action les autorisations d’engagement et les crédits de paiement des dépenses de personnels s’élèvent à : 2 557 539 €. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p645-t393 pages=645 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18699,10 +17955,8 @@ Ces crédits sont destinés à couvrir la rémunération de 84 agents qui assure
 
 Il est prévu une subvention pour charges de service public à l’Association de coordination technique agricole (ACTA) et à l’Association de coordination technique pour l’industrie agroalimentaire (ACTIA) d’un montant de 1 580 000 € en AE et CP. Cette subvention permet à ces associations de remplir leur rôle de têtes de réseau des organismes de développement (instituts et centres techniques agricoles et agroalimentaires). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p646-t408 pages=646 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18762,10 +18016,8 @@ L’objectif est de produire des connaissances nécessaires à l’évaluation e
 
 # OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p649-t221 pages=649 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18785,10 +18037,8 @@ En 2008, des subventions pour charges de service public pour un montant de 23,1 
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) | 889 | 868 | 868 |
 <!-- /tableau -->
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p649-t577 pages=649 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18861,10 +18111,9 @@ AXES POLITIQUES DES ÉTABLISSEMENTS : Le MAP a défini les quatre axes suivants 
 <!-- p. 653 -->
 <!-- entete-page: PLF 2008 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 653 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p653-t208 pages=653 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p653-t208 pages=653 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18886,7 +18135,7 @@ Les chiffres indiqués dans les tableaux prennent en compte l’intégration du 
 #### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p653-t496 pages=653 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -18896,7 +18145,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Total
 
 <!-- tableau id=p653-t589 pages=653 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -18910,10 +18159,8 @@ Les dépenses d’intervention ( 5 440 milliers d’euros) ne sont pas retracée
 <!-- p. 654 -->
 <!-- entete-page: 654 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2008 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p654-t137 pages=654 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -18934,10 +18181,9 @@ L’ACTA et l’ACTIA, associations loi 1901, sont les structures de coordinatio
 <!-- p. 655 -->
 <!-- entete-page: PLF 2008 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 655 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p655-t144 pages=655 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p655-t144 pages=655 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18950,10 +18196,8 @@ FINANCEMENT DE L’ÉTAT
 | Totaux | 7 202 | 9 353 | 9 581 | 10 024 | 8 431 | 8 880 |
 <!-- /tableau -->
 
-#### BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
-
 <!-- tableau id=p655-t351 pages=655 -->
-BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
+- **Titre** : BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 | Ressources de l’opérateur › Subventions de l’État | Ressources de l’opérateur › Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -18962,10 +18206,8 @@ BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 La différence entre les dépenses et les ressources de l'opérateur s'explique par le montant des transferts que l'opérateur reverse aux membres de son réseau. Il s'agit de versement du CAS « développement agricole et rural » au titre de l'activité de "tête de réseau" que l'ACTA exerce auprès des ICTA (instituts et centres techniques agricoles). L'ACTIA n'en bénéficie pas. Dépenses de transfert non retracées dans le tableau des dépenses : les AE ( 4,85 M€) et CP (5,30 M€)  autres que ceux correspondant aux subventions pour charges de service public sont utilisés pour le financement des projets retenus dans le cadre des appels d’offres lancés par l’ACTA et l’ACTIA.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p655-t640 pages=655 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -19043,10 +18285,8 @@ TECHNOLOGIQUES PLURIDISCIPLINAIRES
 <!-- p. 657 -->
 <!-- entete-page: PLF 2008 Enseignement supérieur et recherche agricoles ANALYSE DES COÛTS Programme n° 142 657 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p657-t168 pages=657 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

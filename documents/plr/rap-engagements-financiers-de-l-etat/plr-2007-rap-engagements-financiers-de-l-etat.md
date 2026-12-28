@@ -39,7 +39,6 @@ errata: []
 Version du 28/05/2008 à 11:56:17
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -310,10 +309,8 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t254 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’Etat | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -328,10 +325,8 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | Totaux des AE consommées |  |  | 39 550 398 822 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t479 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’Etat | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -351,10 +346,8 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’Etat | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -367,10 +360,8 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | Totaux des AE consommées |  |  | 38 945 816 205 | 38 945 816 205 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t441 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 4 Charges de la dette de l’Etat | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -404,10 +395,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 18 -->
 <!-- entete-page: 18 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -428,10 +417,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -489,7 +476,7 @@ L’année 2007 n’a vu aucune adjudication non couverte. Sur les titres à moy
 #### INDICATEUR 2.1 : Indicateur temps.
 
 <!-- tableau id=p021-t709 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,7 +489,7 @@ L’année 2007 n’a vu aucune adjudication non couverte. Sur les titres à moy
 #### INDICATEUR 2.2 : Indicateur allocation.
 
 <!-- tableau id=p022-t165 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -516,7 +503,7 @@ En ce qui concerne l’indicateur 2.1, un écart de – 10 signifie que le progr
 #### INDICATEUR 3.1 : Durée de vie moyenne de la dette après swaps.
 
 <!-- tableau id=p022-t537 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,7 +522,7 @@ La prévision pour 2007 prévoyait une réduction de 6 mois de la durée de vie 
 #### INDICATEUR 4.1 : Taux d’anomalie sur les opérations de remboursement de la dette non négociable.
 
 <!-- tableau id=p023-t221 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,7 +538,7 @@ Aucune anomalie n’a été constatée sur les opérations exécutées.
 #### INDICATEUR 5.1 : Solde du compte de l’État à la Banque de France en fin de journée.
 
 <!-- tableau id=p023-t458 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,7 +557,7 @@ Pour la deuxième fois, le solde de fin de journée du compte de l’État à la
 #### INDICATEUR 6.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT).
 
 <!-- tableau id=p024-t221 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Rémunération des opérations de dépôts | Unité › % | 2005 Réalisation › EONIA + | 2006 Réalisation › EONIA + | 2007 Prévision PAP 2007 › EONIA | 2007 Prévision mi 2007 › EONIA | 2007 Réalisation › EONIA + | 2007 Cible PAP 2007 › EONIA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -580,7 +567,7 @@ Pour la deuxième fois, le solde de fin de journée du compte de l’État à la
 #### INDICATEUR 6.2 : Rémunération des opérations de pensions livrées réalisées avec les Spécialistes en Valeur du Trésor (prêts de liquidités garantis par une mise en pension auprès du Trésor de titres d’État d’un montant équivalent).
 
 <!-- tableau id=p024-t364 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Rémunération des opérations de pensions livrées réalisées avec les Spécialistes en | Unité › % | 2005 Réalisation › SWAP EONIA - | 2006 Réalisation › SWAP EONIA - | 2007 Prévision PAP 2007 › SWAP EONIA - 0,02 | 2007 Prévision mi 2007 › SWAP EONIA - 0,02 | 2007 Réalisation › SWAP EONIA - | 2007 Cible PAP 2007 › SWAP EONIA - 0,02 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +586,7 @@ La rémunération moyenne obtenue par l’AFT sur ses placements de trésorerie 
 #### INDICATEUR 7.1 : Taux d’annonce par les collectivités locales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor.
 
 <!-- tableau id=p025-t233 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -676,7 +663,7 @@ Précisions L’indicateur est suivi conjointement par la direction générale d
 #### INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
 
 <!-- tableau id=p026-t547 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -694,7 +681,7 @@ Précisions L’indicateur est suivi conjointement par la direction générale d
 #### INDICATEUR 8.2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
 
 <!-- tableau id=p027-t154 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,10 +705,8 @@ En ce qui concerne l’indicateur 8.1, les auditeurs externes ont confirmé les 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t221 pages=28 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,10 +946,8 @@ Effets calendaires et autres
 
 #### 2.1 Évolution du besoin de financement de l’État : tableau de financement pour 2007
 
-#### En milliards d’euros
-
 <!-- tableau id=p032-t462 pages=32 -->
-En milliards d’euros
+- **Titre** : En milliards d’euros
 
 |  |  | 2006 2006 (PLF) (réalisé) | 2006 2006 (PLF) (réalisé) | 2007 2007 LFI (réalisé) | 2007 2007 LFI (réalisé) | 2007 2007 LFI (réalisé) | 2008 (LFI) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -985,7 +968,7 @@ En milliards d’euros
 | › Variation du compte du Trésor |  | 0,4 | 27,8 | -7,5 -8,1***** |  |  | 2,1 |
 | › Autres ressources de trésorerie***** |  |  |  |  |  | 0,5 |  |
 
-* Les flux retracés dans le tableau de financement et le tableau des flux de trésorerie recouvrent les mêmes opérations. Toutefois, les périmètres différents entre les lignes du plan comptable de l’État et celles du tableau de financement font obstacle à toute comparaison directe. Le rapprochement entre les deux documents et en particulier le rapprochement de l’impact en trésorerie du solde de la gestion issu du tableau de financement et du tableau des flux de trésorerie nécessitent des retraitements qui mobilisent des données extracomptables. ** Le rapprochement avec le tableau des flux de trésorerie demande à également retraiter la variation des dépôts de garantie sur pensions livrées et instruments financiers à terme qui constitue la contrepartie des flux financiers intégrés à ce titre dans la variation du solde du compte unique. *** Ce montant se décompose en émissions brutes pour un montant de 107,6Mds€ et 10,1Mds€.
+- **Note** : * Les flux retracés dans le tableau de financement et le tableau des flux de trésorerie recouvrent les mêmes opérations. Toutefois, les périmètres différents entre les lignes du plan comptable de l’État et celles du tableau de financement font obstacle à toute comparaison directe. Le rapprochement entre les deux documents et en particulier le rapprochement de l’impact en trésorerie du solde de la gestion issu du tableau de financement et du tableau des flux de trésorerie nécessitent des retraitements qui mobilisent des données extracomptables. ** Le rapprochement avec le tableau des flux de trésorerie demande à également retraiter la variation des dépôts de garantie sur pensions livrées et instruments financiers à terme qui constitue la contrepartie des flux financiers intégrés à ce titre dans la variation du solde du compte unique. *** Ce montant se décompose en émissions brutes pour un montant de 107,6Mds€ et 10,1Mds€.
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -995,10 +978,8 @@ En milliards d’euros
 
 #### 2.2 Évolution de l’encours de la dette et structure de la dette de l’État
 
-#### Évolution de la structure de la dette de l’État (en Mds€)
-
 <!-- tableau id=p033-t237 pages=33 -->
-Évolution de la structure de la dette de l’État (en Mds€)
+- **Titre** : Évolution de la structure de la dette de l’État (en Mds€)
 
 |  | Fin 2004 | Fin 2005 | Fin 2006 | Fin 2007 (estimé dans PAP 2008) | Fin 2007 Réalisé |
 | --- | --- | --- | --- | --- | --- |
@@ -1009,7 +990,7 @@ En milliards d’euros
 <!-- /tableau -->
 
 <!-- tableau id=p033-t363 pages=33 -->
-Charge budgétaire constatée en exécution et/ou prévue (en millions d’euros)
+- **Titre** : Charge budgétaire constatée en exécution et/ou prévue (en millions d’euros)
 
 | Composantes du programme3 | 2004 Résultat | 2005 Résultat | 2006 Résultat | 2007 LFI | 2007 Résultat | 2008 LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,10 +1011,8 @@ Ces chiffres représentent la charge budgétaire liée à la dette de l’État.
 <!-- p. 34 -->
 <!-- entete-page: 34 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### 2.3 Une présentation du détail de la charge de la dette de l’État pour 2007 en optique budgétaire
-
 <!-- tableau id=p034-t297 pages=34 -->
-2.3 Une présentation du détail de la charge de la dette de l’État pour 2007 en optique budgétaire
+- **Titre** : 2.3 Une présentation du détail de la charge de la dette de l’État pour 2007 en optique budgétaire
 
 | Comptabilité budgétaire (en millions d’euros) | Recettes | Dépenses | Solde* |
 | --- | --- | --- | --- |
@@ -1056,7 +1035,7 @@ Ces chiffres représentent la charge budgétaire liée à la dette de l’État.
 | Divers |  | 15,54 | 15,54 |
 | ENSEMBLE | - 2.747,73 | 42 298,13 | 39 550,40 |
 
-* Dépenses - recettes (valeur négative si recettes > dépenses) Cette présentation en optique budgétaire correspond aux opérations retracées dans la section 1 du compte de commerce 903 « Gestion de la dette et de la trésorerie de l’État » qui fait l’objet des versements du budget général. N’y figurent pas les gains issus des opérations de swaps retracés au sein de la 2ème section du compte de commerce.
+- **Note** : * Dépenses - recettes (valeur négative si recettes > dépenses) Cette présentation en optique budgétaire correspond aux opérations retracées dans la section 1 du compte de commerce 903 « Gestion de la dette et de la trésorerie de l’État » qui fait l’objet des versements du budget général. N’y figurent pas les gains issus des opérations de swaps retracés au sein de la 2ème section du compte de commerce.
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1077,7 +1056,7 @@ AE affectées non engagées au 31/12/2007 (*)
 CP ouverts en 2007 (**)
 
 <!-- tableau id=p035-t349 pages=35 -->
-39 191 000 000
+- **Titre** : 39 191 000 000
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 (1) | AE engagées en 2007 (2) | Total des engagements réalisés au 31/12/2007 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -1176,10 +1155,8 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- p. 37 -->
 <!-- entete-page: PLR 2007 Charge de la dette et trésorerie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 37 -->
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p037-t171 pages=37 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1202,9 +1179,9 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Dette non négociable | 3 578 805 | 0 | 3 578 805 | -2 421 195 | -5 657 120 |
 | Trésorerie de l’Etat |  | 0 | 0 | 0 | 0 |
 | Total | 39 550 398 822 | 0 | 39 550 398 822 | \+359 398 822 | \+604 582 617 |
-<!-- /tableau -->
 
-Avertissement : la comptabilité d’analyse du coût des actions est présentée selon le format initial du PLF 2007 en identifiant les déversements depuis ou vers les programme du ministère de l’économie des finances et de l’industrie (MINEFI), qui depuis est devenu, d’une part le ministère de l’économie, de l’industrie et de l’emploi et d’autre part le ministère du budget, des comptes publics et de la fonction publique. Le programme, qui ne comporte pas d’action soutien, ne donne lieu à aucun déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Note** : la comptabilité d’analyse du coût des actions est présentée selon le format initial du PLF 2007 en identifiant les déversements depuis ou vers les programme du ministère de l’économie des finances et de l’industrie (MINEFI), qui depuis est devenu, d’une part le ministère de l’économie, de l’industrie et de l’emploi et d’autre part le ministère du budget, des comptes publics et de la fonction publique. Le programme, qui ne comporte pas d’action soutien, ne donne lieu à aucun déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+<!-- /tableau -->
 
 <!-- tableau id=p037-t646 pages=37 -->
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
@@ -1338,10 +1315,8 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t254 pages=46 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1370,10 +1345,8 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 <!-- p. 47 -->
 <!-- entete-page: PLR 2007 Appels en garantie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 114 47 -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t254 pages=47 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1404,10 +1377,8 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t255 pages=48 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1432,10 +1403,8 @@ Cependant, ils s’adaptent au mieux et en permanence aux besoins de leurs expor
 <!-- p. 49 -->
 <!-- entete-page: PLR 2007 Appels en garantie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 114 49 -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p049-t254 pages=49 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1480,10 +1449,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 51 -->
 <!-- entete-page: PLR 2007 Appels en garantie de l’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 114 51 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p051-t237 pages=51 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1502,10 +1469,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p052-t236 pages=52 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1581,7 +1546,7 @@ ACTION n° 05 : Autres garanties
 #### INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays).
 
 <!-- tableau id=p055-t274 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1601,7 +1566,7 @@ Synthèse sur l’objectif : L’objectif d’équilibre des risques pris en gar
 #### INDICATEUR 2.1 : Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l’année).
 
 <!-- tableau id=p056-t259 pages=56 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1613,7 +1578,7 @@ Commentaires techniques : La position nette réévaluée correspond à la valeur
 #### INDICATEUR 2.2 : Nombre d’entreprises ayant bénéficié d’une garantie de change, dont nombre de PME.
 
 <!-- tableau id=p056-t428 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1633,7 +1598,7 @@ L’indicateur de nombre d’entreprises ayant bénéficié d’une garantie de 
 #### INDICATEUR 3.1 : Effet de levier de l’assurance-prospection.
 
 <!-- tableau id=p057-t371 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1645,7 +1610,7 @@ Commentaires techniques : Somme des exportations générées par les prospection
 #### INDICATEUR 3.2 : Taux de retour en fin de période de garantie.
 
 <!-- tableau id=p057-t524 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1661,10 +1626,8 @@ L’assurance prospection donne lieu à l’ouverture annuelle de crédits éval
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p059-t221 pages=59 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1696,10 +1659,8 @@ L’assurance prospection donne lieu à l’ouverture annuelle de crédits éval
 <!-- p. 60 -->
 <!-- entete-page: 60 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p060-t170 pages=60 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1730,10 +1691,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Agriculture et environnement
-
 <!-- tableau id=p061-t204 pages=61 -->
-ACTION n° 01 : Agriculture et environnement
+- **Titre** : ACTION n° 01 : Agriculture et environnement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1741,20 +1700,16 @@ ACTION n° 01 : Agriculture et environnement
 | Crédits de paiement |  | 5 500 000 | 5 500 000 |  |  |  |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t310 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Appels en garantie | 5 500 000 |  | 5 500 000 |  |
 <!-- /tableau -->
 
-#### ACTION n° 02 : Soutien au domaine social, logement, santé
-
 <!-- tableau id=p061-t420 pages=61 -->
-ACTION n° 02 : Soutien au domaine social, logement, santé
+- **Titre** : ACTION n° 02 : Soutien au domaine social, logement, santé
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -1764,10 +1719,8 @@ ACTION n° 02 : Soutien au domaine social, logement, santé
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t566 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1790,20 +1743,16 @@ En raison du respect par les établissements du taux de sinistralité, la fracti
 | Crédits de paiement |  | 32 000 000 | 32 000 000 |  | 13 000 000 | 13 000 000 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p062-t406 pages=62 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Appels en garantie | 32 000 000 | 13 000 000 | 32 000 000 | 13 000 000 |
 <!-- /tableau -->
 
-#### ACTION n° 04 : Développement international de l’économie française
-
 <!-- tableau id=p062-t516 pages=62 -->
-ACTION n° 04 : Développement international de l’économie française
+- **Titre** : ACTION n° 04 : Développement international de l’économie française
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -1813,10 +1762,8 @@ ACTION n° 04 : Développement international de l’économie française
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p062-t662 pages=62 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1837,10 +1784,8 @@ Les crédits inscrits sur cette action pour 2007 devaient couvrir les appels ém
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p063-t659 pages=63 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1934,10 +1879,8 @@ DEVELOPPEMENT DES ENTREPRISES
 <!-- p. 66 -->
 <!-- entete-page: 66 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLR 2007 -->
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p066-t171 pages=66 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1964,17 +1907,15 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Développement international de l’économie française | 40 700 000 | 0 | 40 700 000 | -11 300 000 | \+40 452 045 |
 | Autres garanties | 206 865 570 | 0 | 206 865 570 | \+27 765 570 | -3 581 134 |
 | Total | 282 539 728 | 0 | 282 539 728 | -10 060 272 | \+16 676 869 |
-<!-- /tableau -->
 
-Avertissement : la comptabilité d’analyse du coût des actions est présentée selon le format initial du PLF 2007 en identifiant les déversements depuis ou vers les programme du ministère de l’économie des finances et de l’industrie (MINEFI), qui depuis est devenu, d’une part le ministère de l’économie, de l’industrie et de l’emploi et d’autre part le ministère du budget, des comptes publics et de la fonction publique. Le programme qui ne comporte pas d’action soutien ne donne lieu à aucun déversement interne.
+- **Note** : la comptabilité d’analyse du coût des actions est présentée selon le format initial du PLF 2007 en identifiant les déversements depuis ou vers les programme du ministère de l’économie des finances et de l’industrie (MINEFI), qui depuis est devenu, d’une part le ministère de l’économie, de l’industrie et de l’emploi et d’autre part le ministère du budget, des comptes publics et de la fonction publique. Le programme qui ne comporte pas d’action soutien ne donne lieu à aucun déversement interne.
+<!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: PLR 2007 Appels en garantie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 67 -->
 
-#### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p067-t143 pages=67 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2100,10 +2041,8 @@ Après une année 2006 riche en événements concernant le programme Epargne (fi
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p073-t254 pages=73 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2118,10 +2057,8 @@ Après une année 2006 riche en événements concernant le programme Epargne (fi
 | Totaux des AE consommées |  |  | 891 553 | 1 368 108 447 | 1 369 000 000 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p073-t456 pages=73 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2141,10 +2078,8 @@ Après une année 2006 riche en événements concernant le programme Epargne (fi
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p074-t255 pages=74 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2156,10 +2091,8 @@ Après une année 2006 riche en événements concernant le programme Epargne (fi
 | Totaux des AE consommées |  |  | 857 274 | 1 419 142 727 |  | 1 420 000 001 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p074-t418 pages=74 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2191,10 +2124,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 76 -->
 <!-- entete-page: 76 Épargne Programme n° 145 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p076-t237 pages=76 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2217,20 +2148,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p077-t274 pages=77 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  | 220 000 000 |  | 220 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p077-t369 pages=77 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2246,7 +2173,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (31)
 
-<!-- tableau id=p078-t336 pages=78-82 unite="(En millions d’euros)" -->
+<!-- tableau id=p078-t336 pages=78-82 -->
+- **Unité** : (En millions d’euros)
+
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100112 | Déduction des cotisations versées au titre de l’épargne individuelle et facultative : PERP et produits assimilés (PREFON, COREM et CGOS) | 490 | 450 | 380 |
@@ -2458,10 +2387,8 @@ La dépense fiscale afférente aux contrats d’assurance-vie est en grande part
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p084-t236 pages=84 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2519,7 +2446,7 @@ ACTION n° 02 : Instruments de financement du logement
 #### INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année).
 
 <!-- tableau id=p086-t274 pages=86 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2531,7 +2458,7 @@ Précisions méthodologiques : Sources des données : les données sont issues d
 #### INDICATEUR 1.2 : Marge moyenne des établissements de crédit sur les prêts locatifs sociaux (PLS).
 
 <!-- tableau id=p086-t472 pages=86 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2550,7 +2477,7 @@ La totalité de l’enveloppe de PLS, soit 2,6 Mds €, a été souscrite à mar
 #### INDICATEUR 2.1 : Marge moyenne des établissements de crédit sur le financement des prêts sociaux de location-accession (PSLA) accordés sur les ressources des fonds d’épargne.
 
 <!-- tableau id=p087-t283 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2562,7 +2489,7 @@ Précisions méthodologiques : Sources des données : la source des données est
 #### INDICATEUR 2.2 : Taux de sinistralité sur prêts « accession sociale » bénéficiant de la garantie de l’État.
 
 <!-- tableau id=p087-t488 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2574,7 +2501,7 @@ Précisions méthodologiques : Sources des données : les données sont fournies
 #### INDICATEUR 2.3 : Taux de régularisation des multi-détentions de PEL dans les établissements contrôlés.
 
 <!-- tableau id=p087-t714 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2589,7 +2516,7 @@ Précisions méthodologiques : La multi-détention de PEL se traduit par des hom
 #### INDICATEUR 2.4 : Taux de transformation des dépôts d’épargne logement en prêts.
 
 <!-- tableau id=p088-t230 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2615,7 +2542,7 @@ L'indicateur 2.3 a été modifié à l'occasion du PAP 2008 en raison du manque 
 #### INDICATEUR 3.1 : Résultat net des fonds d’épargne.
 
 <!-- tableau id=p089-t447 pages=89 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2627,7 +2554,7 @@ Précisions méthodologiques : Source des données : Fonds d’épargne. Mode de
 #### INDICATEUR 3.2 : Indicateur de liquidité globale.
 
 <!-- tableau id=p089-t590 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2643,10 +2570,8 @@ Le résultat des fonds d’épargne dépend de plusieurs facteurs, notamment les
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p091-t221 pages=91 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2668,10 +2593,8 @@ Les dépenses du programme Épargne ont fortement augmenté depuis les réformes
 <!-- p. 92 -->
 <!-- entete-page: 92 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p092-t170 pages=92 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2702,10 +2625,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Épargne logement
-
 <!-- tableau id=p093-t204 pages=93 -->
-ACTION n° 01 : Épargne logement
+- **Titre** : ACTION n° 01 : Épargne logement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2715,10 +2636,8 @@ ACTION n° 01 : Épargne logement
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p093-t353 pages=93 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2727,10 +2646,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 L’absence de crédit de fonctionnement en LFI s’explique par la non séparation lors des prévisions budgétaires des dépenses d’épargne logement relevant des dépenses de fonctionnement et de celles relevant des dépenses d’intervention. Les dépenses de fonctionnement de l’action 1 correspondent aux frais de gestion du Crédit Foncier générés par le paiement des primes épargne logement. Ces dépenses de fonctionnement qui s’élèvent à 625 991 € sont en légère baisse par rapport à 2006 (641 346 €).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p093-t536 pages=93 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2742,10 +2659,8 @@ Les réformes du dispositif des plans épargne logement ont eu pour conséquence
 <!-- p. 94 -->
 <!-- entete-page: 94 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### ACTION n° 02 : Instruments de financement du logement
-
 <!-- tableau id=p094-t147 pages=94 -->
-ACTION n° 02 : Instruments de financement du logement
+- **Titre** : ACTION n° 02 : Instruments de financement du logement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2755,10 +2670,8 @@ ACTION n° 02 : Instruments de financement du logement
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p094-t297 pages=94 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2767,10 +2680,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 L’absence de crédit de fonctionnement en LFI s’explique par la non distinction lors du PAP entre dépenses de fonctionnement et dépenses d’intervention. Cette lacune a été comblée dans le PAP 2008. Les dépenses de fonctionnement de l’action 2 du programme Epargne se composent des dépenses au titre de frais de gestion des prêts conventionnés par la SGFGAS soit 260 338 € et des dépenses au titre de frais de gestion du Crédit Foncier pour les primes rurales soit 5 223 €. Les dépenses liées aux primes rurales sont en diminution en raison de l’extinction des primes gérées par le crédit Foncier. L’augmentation de la dépense 2007 sur les frais de gestion des prêts conventionnés (200 155 € en 2006) s’explique par le paiement en 2007 d’une année complète, alors que seuls trois trimestres avaient été payés sur l’année budgétaire 2006. En dehors de l’augmentation liée à l’inflation, la dépense sur les prêts conventionnés est relativement stable.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p094-t529 pages=94 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2850,10 +2761,8 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- p. 97 -->
 <!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 145 Épargne 97 -->
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p097-t184 pages=97 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2874,12 +2783,12 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Épargne logement | 1 362 625 991 | 0 | 1 362 625 991 | \+219 394 991 | -48 368 050 |
 | Instruments de financement du logement | 6 374 009 | 0 | 6 374 009 | \+605 009 | -2 631 951 |
 | Total | 1 369 000 000 | 0 | 1 369 000 000 | \+220 000 000 | -51 000 001 |
+
+- **Note** : la comptabilité d’analyse du coût des actions est présentée selon le format initial du PLF 2007 en identifiant les déversements depuis ou vers les programme du ministère de l’économie des finances et de l’industrie (MINEFI), qui depuis est devenu, d’une part le ministère de l’économie, de l’industrie et de l’emploi et d’autre part le ministère du budget, des comptes publics et de la fonction publique. Le programme qui ne comporte pas d’action soutien ne donne lieu à aucun déversement interne. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
-Avertissement : la comptabilité d’analyse du coût des actions est présentée selon le format initial du PLF 2007 en identifiant les déversements depuis ou vers les programme du ministère de l’économie des finances et de l’industrie (MINEFI), qui depuis est devenu, d’une part le ministère de l’économie, de l’industrie et de l’emploi et d’autre part le ministère du budget, des comptes publics et de la fonction publique. Le programme qui ne comporte pas d’action soutien ne donne lieu à aucun déversement interne. ANALYSE DES RÉSULTATS
-
 <!-- tableau id=p097-t689 pages=97 -->
-Le programme ne donne pas lieu à déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : Le programme ne donne pas lieu à déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2986,10 +2895,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p103-t254 pages=103 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -3002,10 +2909,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 | Totaux des AE consommées |  |  | 226 587 679 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p103-t432 pages=103 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -3023,10 +2928,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p104-t255 pages=104 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -3036,10 +2939,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 | Totaux des AE consommées |  |  | 233 297 509 | 233 297 509 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p104-t395 pages=104 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -3052,10 +2953,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 <!-- p. 105 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 168 Majoration de rentes 105 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p105-t237 pages=105 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3075,20 +2974,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p106-t274 pages=106 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25/10/2007 |  |  |  |  |  | 3 400 000 |  | 3 400 000 |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p106-t369 pages=106 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3100,10 +2995,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p107-t236 pages=107 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3125,10 +3018,8 @@ ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p109-t221 pages=109 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3148,10 +3039,8 @@ Les dépenses du programme 168 sont obligatoires. L’Etat est en effet tenu en 
 <!-- p. 110 -->
 <!-- entete-page: 110 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p110-t170 pages=110 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3182,10 +3071,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
-
 <!-- tableau id=p111-t204 pages=111 -->
-ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
+- **Titre** : ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3195,10 +3082,8 @@ ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p111-t353 pages=111 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

@@ -260,7 +260,7 @@ Le présent programme (785) a essentiellement vocation à couvrir le financement
 ### INDICATEUR 1.1 Contribution à l’exploitation ramenée aux véhicules-kilomètres
 
 <!-- tableau id=p016-t290 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -291,7 +291,7 @@ Enfin, pour 2020, la cible s’établit à un peu plus de 15 € / véhicules-km
 ### INDICATEUR 1.2 Taux de remplissage
 
 <!-- tableau id=p017-t171 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -319,7 +319,7 @@ Ces chiffres pourront évoluer à l’issue des travaux de revoyure en cours.
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- tableau id=p017-t589 pages=17 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -353,10 +353,8 @@ A noter que la densification des travaux de maintenance et de renouvellement de 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -365,10 +363,8 @@ A noter que la densification des travaux de maintenance et de renouvellement de 
 | Total | 1 500 000 | 300 400 000 | 301 900 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t412 pages=19 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -382,10 +378,8 @@ A noter que la densification des travaux de maintenance et de renouvellement de 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t255 pages=20 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -394,10 +388,8 @@ A noter que la densification des travaux de maintenance et de renouvellement de 
 | Total | 1 000 000 | 257 000 000 | 258 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t412 pages=20 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -409,10 +401,8 @@ A noter que la densification des travaux de maintenance et de renouvellement de 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2018 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 21 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p021-t237 pages=21 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -429,10 +419,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p022-t224 pages=22 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -446,20 +434,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p023-t187 pages=23 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | 392 946 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 341 603 534 | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 341 994 289 | Évaluation des engagements non couverts par des paiements au 31/12/2017 | 41 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p023-t311 pages=23 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2018 |  | CP 2019 |  | CP 2020 |  | CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -469,10 +453,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 Totaux 301 900 000 41 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p023-t535 pages=23 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -488,10 +470,8 @@ La prévision des engagements non couverts par des paiements au 31 décembre 201
 
 ACTION N° 01 99,5 %
 
-### Contribution à l’exploitation des services nationaux de transport conventionnés
-
 <!-- tableau id=p024-t222 pages=24 -->
-Contribution à l’exploitation des services nationaux de transport conventionnés
+- **Titre** : Contribution à l’exploitation des services nationaux de transport conventionnés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -503,10 +483,8 @@ Les crédits de l’action n° 01 permettent de contribuer, d’une part, à la 
 
 Il a été estimé que les travaux en cours dans le cadre de la revoyure de la convention d’exploitation des TET devait permettre de limiter à 300,4 M€ le niveau de dépenses hors études du programme 785 en tenant compte des accords conclus avec les régions.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p024-t470 pages=24 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -518,10 +496,8 @@ Il a été estimé que les travaux en cours dans le cadre de la revoyure de la c
 
 ACTION N° 02 0,5 %
 
-### Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
-
 <!-- tableau id=p024-t658 pages=24 -->
-Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
+- **Titre** : Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -534,10 +510,8 @@ Conformément à la volonté de l’État de renforcer son rôle d’autorité o
 <!-- p. 25 -->
 <!-- entete-page: PLF 2018 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p025-t156 pages=25 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -587,10 +561,8 @@ Aux termes de l’article 5.2.3.2. de la convention TET, un programme d’invest
 
 L’État a en outre prévu de poursuivre le renouvellement du matériel roulant des trains d’équilibre du territoire (TET) engagé fin 2013. Dans le cadre de sa feuille de route, l’État a prévu de continuer à investir pour renouveler le matériel roulant TET sur les lignes dont l’État reste autorité organisatrice de manière pérenne comme sur les lignes devant être reprises par les régions. A ce jour, 34 premières rames neuves Coradia Liner bimodes sont en cours de déploiement. Elles seront complétées par 30 autres rames Alstom ainsi que par des rames Bombardier à deux niveaux destinées aux lignes normandes. Deux autres opérations de renouvellement prévues dans les accords avec les régions Hauts-de-France et Centre-Val de Loire restent à engager. Pour les lignes TET structurantes, un appel d’offres est en cours de préparation.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p028-t702 pages=28 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -609,7 +581,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- tableau id=p029-t290 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -631,7 +603,7 @@ Pour 2020, la cible s’établit à partir de projections réalisées par l’É
 ### INDICATEUR 1.2 Nombre de trains supprimés à cause d'une défaillance du matériel roulant (du point de vue de l'usager)
 
 <!-- tableau id=p029-t742 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -660,10 +632,8 @@ Le retrait de cette ligne des statistiques futures (compte-tenu de sa reprise pa
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t260 pages=31 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -672,10 +642,8 @@ Le retrait de cette ligne des statistiques futures (compte-tenu de sa reprise pa
 | Total | 81 300 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t424 pages=31 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -689,10 +657,8 @@ Le retrait de cette ligne des statistiques futures (compte-tenu de sa reprise pa
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -701,10 +667,8 @@ Le retrait de cette ligne des statistiques futures (compte-tenu de sa reprise pa
 | Total | 0 | 100 000 000 | 100 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t420 pages=32 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -716,10 +680,8 @@ Le retrait de cette ligne des statistiques futures (compte-tenu de sa reprise pa
 <!-- p. 33 -->
 <!-- entete-page: PLF 2018 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 33 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p033-t237 pages=33 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -734,10 +696,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p034-t224 pages=34 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -827,10 +787,8 @@ au-delà de 2020 sur AE nouvelles en 2018
 
 Totaux 81 300 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p035-t535 pages=35 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -844,10 +802,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 ACTION N° 01 100,0 %
 
-### Contribution au matériel roulant des services nationaux de transport conventionnés
-
 <!-- tableau id=p036-t222 pages=36 -->
-Contribution au matériel roulant des services nationaux de transport conventionnés
+- **Titre** : Contribution au matériel roulant des services nationaux de transport conventionnés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -859,10 +815,8 @@ La présente action a vocation à couvrir le financement de la part de la compen
 
 Elle retrace plus précisément en dépenses la part de la compensation nécessaire pour couvrir les dotations pour amortissements et frais financiers relatifs au matériel roulant existant.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t436 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

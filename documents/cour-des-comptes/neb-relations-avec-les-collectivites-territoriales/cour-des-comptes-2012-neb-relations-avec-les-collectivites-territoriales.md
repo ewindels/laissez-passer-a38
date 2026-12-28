@@ -161,10 +161,8 @@ Les dotations de la mission font partie de l’enveloppe des concours de l’Ét
 
 ## I - Une prévision budgétaire et une gestion infra-annuelle perfectibles
 
-##### Tableau de synthèse des crédits ouverts et de leur consommation (en M€)
-
 <!-- tableau id=p008-t254 pages=8 -->
-Tableau de synthèse des crédits ouverts et de leur consommation (en M€)
+- **Titre** : Tableau de synthèse des crédits ouverts et de leur consommation (en M€)
 
 | Relations avec les collectivités territoriales | 119 "concours financiers aux communes et groupements de communes" › AE | 119 "concours financiers aux communes et groupements de communes" › CP | "120" concours financiers aux départements › AE | "120" concours financiers aux départements › CP | 121 "concours financiers aux régions" › AE | 121 "concours financiers aux régions" › CP | 122 "concours spécifiques et administration" * › AE | 122 "concours spécifiques et administration" * › CP | Ensemble de la mission › AE | Ensemble de la mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -188,9 +186,9 @@ Tableau de synthèse des crédits ouverts et de leur consommation (en M€)
 | Total des crédits ouverts | 817,27 | 771,93 | 489,09 | 485,13 | 909,13 | 909,13 | 589,35 | 583,29 | 2 804,84 | 2 749,48 |
 | Crédits consommés 2012 | 766,77 | 743,45 | 480,66 | 480,67 | 908,18 | 908,18 | 521,70 | 529,07 | 2 677,31 | 2 661,36 |
 | Rappel consommés 2011 | 761,64 | 742,93 | 473,79 | 473,18 | 899,28 | 899,28 | 486,78 | 488,15 | 2 621,48 | 2 603,55 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 ### A - Des dépenses supérieures en 2012 à celles de 2011
 
@@ -203,10 +201,8 @@ COLLECTIVITES TERRITORIALES                                                     
 
 La consommation s’élève à 2,72 Md€ en AE et 2,66 Md€ en CP. Elle est en hausse de 3,6 % en AE et de 2,2 % en CP par rapport à la consommation 2011. Le principal facteur d’accroissement des dépenses est la hausse de la dotation globale de compensation pour la Nouvelle-Calédonie (41 M€).
 
-##### Aperçu général de l’exécution des crédits en AE (en M€)
-
 <!-- tableau id=p009-t258 pages=9 -->
-Aperçu général de l’exécution des crédits en AE (en M€)
+- **Titre** : Aperçu général de l’exécution des crédits en AE (en M€)
 
 | Programmes | + | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -219,10 +215,8 @@ Aperçu général de l’exécution des crédits en AE (en M€)
 
 (a) LFI+ solde des mouvements de toutes natures + fonds de concours et attributions de produits. (b)  Dépenses totales, y compris fonds de concours.
 
-##### Aperçu général de l’exécution des crédits en CP (en M€)
-
 <!-- tableau id=p009-t455 pages=9 -->
-Aperçu général de l’exécution des crédits en CP (en M€)
+- **Titre** : Aperçu général de l’exécution des crédits en CP (en M€)
 
 | Programmes | + | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -270,10 +264,8 @@ L’action « aides exceptionnelles aux collectivités locales » au sein du pro
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-##### Programmation et évolution des crédits de « subventions pour travaux divers d’intérêt local »
-
 <!-- tableau id=p012-t258 pages=12 -->
-Programmation et évolution des crédits de « subventions pour travaux divers d’intérêt local »
+- **Titre** : Programmation et évolution des crédits de « subventions pour travaux divers d’intérêt local »
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -284,9 +276,9 @@ Programmation et évolution des crédits de « subventions pour travaux divers d
 | Prévision d'exécution | 143,30 | 115,20 |
 | Crédits ouverts | 143,36 | 134,27 |
 | Crédits consommés | 124,00 | 134,17 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La prévision d’exécution associée à la programmation budgétaire initiale montrait un besoin d’AE supérieur aux crédits votés et un besoin en CP inférieurs à ceux-ci. Pourtant la consommation des AE aura été finalement inférieure de 4 M€ aux crédits votés, alors que la consommation des CP leur aura été supérieure de 13 M€. Ces écarts soulèvent des interrogations sur la qualité de la programmation de ces subventions.
 
@@ -301,10 +293,8 @@ De même, aucun crédit n’a été ouvert en loi de finances initiale pour l’
 
 La programmation des aides aux communes en difficulté financière, des aides aux communes minières et pour la sécurité des établissements scolaires montre également un écart entre la prévision d’exécution et la consommation.
 
-##### Programmation et exécution des autres crédits d’aides exceptionnelles aux collectivités territoriales
-
 <!-- tableau id=p013-t430 pages=13 -->
-Programmation et exécution des autres crédits d’aides exceptionnelles aux collectivités territoriales
+- **Titre** : Programmation et exécution des autres crédits d’aides exceptionnelles aux collectivités territoriales
 
 |  | En M€ | LFI | PBI | Prévision d'exécution | Crédits ouverts | Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -331,10 +321,8 @@ Recommandation 1 : Adapter la programmation des crédits pour les « aides excep
 
 ### C - Une gestion marquée par des ouvertures et annulations parfois contraires
 
-#### 1 - Une réserve de précaution au périmètre trop large
-
 <!-- tableau id=p014-t279 pages=14 -->
-1 -  Une réserve de précaution au périmètre trop large
+- **Titre** : 1 -  Une réserve de précaution au périmètre trop large
 
 | Mouvements de la réserve (en M€) | Programme 119 › AE | Programme 119 › CP | Programme 120 › AE | Programme 120 › CP | Programme 121 › AE | Programme 121 › CP | Programme 122 › AE | Programme 122 › CP | Ensemble mission › AE | Ensemble mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -343,9 +331,9 @@ Recommandation 1 : Adapter la programmation des crédits pour les « aides excep
 | Réserve modifiée | 48,92 | 36,83 | 3,97 | 14,57 | 54,33 | 54,33 | 20,29 | 19,69 | 127,51 | 125,42 |
 | Demande de dégel | 47,71 | 35,63 | 3,97 | 14,57 | 54,33 | 54,33 | 20,29 | 19,69 | 126,30 | 124,22 |
 | Dégel accordé AE | 47,71 | 14,83 | 3,97 | 6,37 | 54,33 | 54,33 | 20,28 | 19,68 | 126,29 | 95,21 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les programmes 119 - Concours financiers aux communes et groupements de commune, 120 - Concours financiers aux départements, 121 - Concours financiers aux régions connaissent une mise en réserve de leurs crédits à hauteur de 6 %, par application de la norme générale relative aux crédits autres que de dépenses de rémunération. Cette mise en réserve ne peut porter sur la DETR dont les enveloppes départementales doivent être notifiées au cours du premier trimestre de l’année civile.
 
@@ -381,10 +369,8 @@ Le report effectué pour le programme 120 - Concours financiers aux département
 
 Enfin 2,8 M€ d’AE et de CP ont été reportés pour le programme 121 - Concours financiers aux régions.
 
-##### Crédits non consommés en 2011 et reportés en 2012 (en M€)
-
 <!-- tableau id=p016-t414 pages=16 -->
-Crédits non consommés en 2011 et reportés en 2012 (en M€)
+- **Titre** : Crédits non consommés en 2011 et reportés en 2012 (en M€)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -397,9 +383,9 @@ Crédits non consommés en 2011 et reportés en 2012 (en M€)
 | Consommés en 2011 | 761,64 | 742,93 | 473,79 | 473,18 | 899,28 | 899,28 |
 | Non consommés | 54,97 | 35,08 | 26,91 | 25,52 | 2,81 | 2,81 |
 | Écrêté |  | 11,80 |  | 10,77 |  | 0,04 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 b) Un décret ouvrant des crédits non nécessaires au vu du disponible
 
@@ -510,10 +496,8 @@ La gestion de ces diverses dotations s’inscrit dans le cadre de l’enveloppe 
 
 Les « subventions pour travaux divers d’intérêt local », pour lesquelles l’essentiel du montant des crédits n’est arrêté chaque année que lors du débat parlementaire, constituent également des dépenses d’intervention. Les subventions accordées le sont par décisions des présidents des commissions des finances des Assemblées parlementaires.
 
-##### Crédits disponibles et crédits consommés pour les « subventions pour travaux divers d’intérêt local »
-
 <!-- tableau id=p023-t317 pages=23 -->
-Crédits disponibles et crédits consommés pour les « subventions pour travaux divers d’intérêt local »
+- **Titre** : Crédits disponibles et crédits consommés pour les « subventions pour travaux divers d’intérêt local »
 
 | Année | AE disponible s | AE consommées | CP disponible s | CP consommé s | Taux de consommation des CP |
 | --- | --- | --- | --- | --- | --- |
@@ -521,9 +505,9 @@ Crédits disponibles et crédits consommés pour les « subventions pour travaux
 | 2010 | 190,16 | 157,90 | 137,48 | 137,17 | 99,77% |
 | 2011 | 168,95 | 144,49 | 126,35 | 125,83 | 99,59% |
 | 2012 | 143,36 | 124 ,00 | 134,27 | 134,17 | 99,92 % |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Si les AE ouvertes en 2012 étaient en diminution de 15 % par rapport à 2011, les ouvertures de CP avaient augmenté de 6,3 %. En exécution, la consommation d’AE a diminué de 14,2 % tandis que celle de CP augmentait de 6,6 %. Le taux de consommation a pratiquement atteint 100 %.
 
@@ -638,10 +622,8 @@ L’annexe précitée contient enfin trois indicateurs liés à l’objectif « 
 
 ### C - La soutenabilité budgétaire
 
-#### 1 - Une budgétisation et une exécution 2012 légèrement supérieures au budget triennal 2011-2013
-
 <!-- tableau id=p030-t286 pages=30 -->
-1 -  Une budgétisation et une exécution 2012 légèrement supérieures au budget triennal 2011-2013
+- **Titre** : 1 -  Une budgétisation et une exécution 2012 légèrement supérieures au budget triennal 2011-2013
 
 | (En Md€) | AE › 2011 | AE › 2012 | CP › 2011 | CP › 2012 |
 | --- | --- | --- | --- | --- |
@@ -654,9 +636,9 @@ L’annexe précitée contient enfin trois indicateurs liés à l’objectif « 
 | Écart |  |  |  | - |
 | (plafond triennal exécuté) | 0,07 | -0,15 | -0,09 |  |
 |  |  |  |  | 0,14 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Les dépenses ont été légèrement supérieures à celles prévues au budget triennal : plus de 80 M€ en AE et 230 M€ en CP sur l’ensemble des deux années 2011 et 2012.
 
@@ -720,10 +702,8 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 33
 
 # Subventions pour travaux divers d’intérêt local
 
-##### Crédits de paiement consommés par département rapportés à la population INSEE
-
 <!-- tableau id=p033-t296 pages=33 -->
-Crédits de paiement consommés par département rapportés à la population INSEE
+- **Titre** : Crédits de paiement consommés par département rapportés à la population INSEE
 
 | Département | Montant consommé en CP (en milliers d’€) › 2008 | Montant consommé en CP (en milliers d’€) › 2009 | Montant consommé en CP (en milliers d’€) › 2010 | Montant consommé en CP (en milliers d’€) › 2011 | Montant consommé en CP (en milliers d’€) › 2012 | Montant par habitant (en €) › 2008 | Montant par habitant (en €) › 2009 | Montant par habitant (en €) › 2010 | Montant par habitant (en €) › 2011 | Montant par habitant (en €) › 2012 | Montant par habitant (en €) › Moyenne 2008 à 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -738,7 +718,7 @@ Crédits de paiement consommés par département rapportés à la population INS
 <!-- p. 34 -->
 
 <!-- tableau id=p034-t146 pages=34 -->
-34 COUR DES COMPTES
+- **Titre** : 34 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -768,7 +748,7 @@ Crédits de paiement consommés par département rapportés à la population INS
 <!-- p. 35 -->
 
 <!-- tableau id=p035-t161 pages=35 -->
-MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 35
+- **Titre** : MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 35
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -799,7 +779,7 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 35
 <!-- p. 36 -->
 
 <!-- tableau id=p036-t146 pages=36 -->
-36 COUR DES COMPTES
+- **Titre** : 36 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -828,7 +808,7 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 35
 <!-- p. 37 -->
 
 <!-- tableau id=p037-t161 pages=37 -->
-MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 37
+- **Titre** : MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 37
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -858,7 +838,7 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 37
 <!-- p. 38 -->
 
 <!-- tableau id=p038-t146 pages=38 -->
-38 COUR DES COMPTES
+- **Titre** : 38 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -886,7 +866,7 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 39
 Hors Polynésie, Wallis et Futuna, Nouvelle Calédonie, Mayotte :
 
 <!-- tableau id=p039-t286 pages=39 -->
-Crédits de paiement consommés par département rapportés à la population DGF
+- **Titre** : Crédits de paiement consommés par département rapportés à la population DGF
 
 | Ordonnateur | Population 2012 DGF | Montant consommés- en milliers d’€ › DGE/DDR 2010 | Montant consommés- en milliers d’€ › DETR 2011 | Montant consommés- en milliers d’€ › DETR 2012 | Par habitant DGF 2012 - en € › 2010 | Par habitant DGF 2012 - en € › 2011 | Par habitant DGF 2012 - en € › 2012/ | Par habitant DGF 2012 - en € › Moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -906,7 +886,7 @@ Crédits de paiement consommés par département rapportés à la population DGF
 <!-- p. 40 -->
 
 <!-- tableau id=p040-t145 pages=40 -->
-40 COUR DES COMPTES
+- **Titre** : 40 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -941,7 +921,7 @@ Crédits de paiement consommés par département rapportés à la population DGF
 <!-- p. 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
-MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 41
+- **Titre** : MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 41
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,7 +954,7 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 41
 <!-- p. 42 -->
 
 <!-- tableau id=p042-t145 pages=42 -->
-42 COUR DES COMPTES
+- **Titre** : 42 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1009,7 +989,7 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 41
 <!-- p. 43 -->
 
 <!-- tableau id=p043-t161 pages=43 -->
-MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 43
+- **Titre** : MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 43
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

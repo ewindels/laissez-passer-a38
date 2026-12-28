@@ -406,7 +406,7 @@ OBJECTIF P302-20129 : Reprendre l'avantage sur les fraudeurs et les criminels
 ### Efficacité de la lutte contre la fraude fiscale
 
 <!-- tableau id=p026-t341 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -493,7 +493,7 @@ Ce sous-indicateur est soumis à une forte volatilité, les créances les plus i
 ### Lutter contre la fraude financière
 
 <!-- tableau id=p030-t327 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -522,7 +522,7 @@ Sous-indicateur «  Nombre de constatations financières ayant permis de saisir 
 ### Améliorer le contrôle des marchandises
 
 <!-- tableau id=p031-t244 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -553,7 +553,7 @@ Améliorer le contrôle des marchandises L’objectif de cet indicateur est de g
 ### PROGRAMME P156 – Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- tableau id=p034-t203 pages=34 -->
-Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Amélie VERDIER, Directrice générale des Finances publiques
+- **Titre** : Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Amélie VERDIER, Directrice générale des Finances publiques
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -634,7 +634,7 @@ Les entreprises s’appuient sur leurs organisations professionnelles, leurs exp
 ### PROGRAMME P302 – Facilitation et sécurisation des échanges
 
 <!-- tableau id=p038-t190 pages=38 -->
-Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Florian COLAS, Directeur général des douanes et droits indirects
+- **Titre** : Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Florian COLAS, Directeur général des douanes et droits indirects
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -967,7 +967,7 @@ En parallèle, l’arsenal législatif a été renforcé : renforcement du régi
 #### c) La lutte contre la fraude à la TVA
 
 <!-- tableau id=p054-t475 pages=54 -->
-D’une façon générale, les services de contrôle sont régulièrement sensibilisés et particulièrement attentifs à la fraude à la TVA.
+- **Titre** : D’une façon générale, les services de contrôle sont régulièrement sensibilisés et particulièrement attentifs à la fraude à la TVA.
 
 | Rendement financier des principaux axes de CFE (1) | 2025 | 2024 | 2023 |
 | --- | --- | --- | --- |
@@ -993,9 +993,9 @@ Ces suspensions de numéros de TVAI ont poursuivi leur consolidation ces derniè
 | 2023 | 687 |
 | 2024 | 692 |
 | 2025 | 700 |
-<!-- /tableau -->
 
-Source : DNEF
+- **Source** : DNEF
+<!-- /tableau -->
 
 - Ces données concernent uniquement les contrôles conduits par les brigades d’intervention rapide de la DNEF.
 
@@ -1737,10 +1737,8 @@ S’agissant des enceintes permanentes de coopération, EUROFISC est un réseau 
 
 #### III- LES RÉSULTATS GLOBAUX DU CONTRÔLE FISCAL
 
-#### A. RÉSULTATS DU CONTRÔLE FISCAL
-
 <!-- tableau id=p085-t245 pages=85 -->
-A. RÉSULTATS DU CONTRÔLE FISCAL
+- **Titre** : A. RÉSULTATS DU CONTRÔLE FISCAL
 
 | (nombre en unités et montants en M€) |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | % Évolution › 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1828,7 +1826,7 @@ La part des opérations de contrôle fiscal externe à caractère répressif, qu
 - La concentration des enjeux budgétaires Globalement, les directions nationales qui contrôlent les grandes entreprises et les contribuables disposant de revenus élevés et les DIRCOFI en charge des entreprises de taille intermédiaire, représentent 42 % des contrôles, pour 66 % des droits nets. Par ailleurs, les montants des droits rectifiés proviennent pour 41 % de la vérification des grandes entreprises20. La répartition des résultats entre les différents impôts traduit encore, en 2025, la prépondérance de l’impôt sur les sociétés, avec des droits rectifiés qui s’élèvent à près de 3 Md€ (contre 3 Md€ en 2024, 2,2 Md€ en 2023 et 2,5 Md€ en 2022), près d’un tiers du montant total des contrôles externes).
 
 <!-- tableau id=p087-t671 pages=87-88 -->
-Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en M€).
+- **Titre** : Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en M€).
 
 | Par tranche de rappels | Directions Départementales de Finances Publiques | Directions Départementales de Finances Publiques | DIRCOFI | DIRCOFI | Directions nationales* | Directions nationales* | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1938,7 +1936,7 @@ Le contrôle fiscal externe est organisé par inter-régions, au sein desquelles
 <!-- p. 91 -->
 
 <!-- tableau id=p091-t409 pages=91 -->
-(1) : Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
+- **Titre** : (1) : Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
 | INTER-RÉGION |  | ÎLE DE FRANCE | CENTRE OUEST | SUD PYRÉNÉES | BRIG. VERIF. NATIONALES | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2032,7 +2030,7 @@ En 2025, les services de contrôle de la DGFiP ont mis en œuvre cette procédur
 La totalité des régularisations effectuées se rapporte à des rehaussements effectués en matière de prix de transfert. S’agissant de la destination géographique des flux contrôlés, les dossiers sont essentiellement concentrés sur les États-Unis (22 affaires), la Suisse (11), le Royaume-Uni (10). Au sein de la zone UE, les États les plus concernés sont l’Espagne (7), l’Italie (7), l’Allemagne (6), le Danemark (5) et la Suède (4). Deux dossiers concernent la Russie, pays inscrit sur la liste européenne des États non coopératifs en 2025. Enfin, l’article 223 quinquies B du CGI prévoit le dépôt dématérialisé de la déclaration 2257 SD relative aux prix de transfert (moins détaillée que la documentation demandée aux grands groupes multinationaux, cf. ci-dessus) pour les entreprises de taille moyenne (lorsque le chiffre d’affaires annuel hors taxe ou l’actif brut figurant au bilan d’une entreprise est supérieur ou égal à 50 M€). Les directions de contrôle observent que cette obligation est respectée par les entreprises contrôlées.
 
 <!-- tableau id=p094-t320 pages=94 -->
-Afin de sécuriser leurs pratiques en matière de prix de transfert, les entreprises peuvent solliciter la procédure de l’accord préalable en matière de prix de transfert (APP)
+- **Titre** : Afin de sécuriser leurs pratiques en matière de prix de transfert, les entreprises peuvent solliciter la procédure de l’accord préalable en matière de prix de transfert (APP)
 
 |  | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -2088,7 +2086,7 @@ Les articles 205 B, C et D du CGI ont pour objectif de lutter contre les disposi
 Le périmètre de l’indicateur mesurant la part de dossiers répressifs excluait en 2018 et 2019, les défaillances déclaratives, celles-ci ont été réintégrées à partir de 2020. En 2025, la part des contrôles sur place réprimant les fraudes les plus caractérisées s’élève à 34,4 %, en progression par rapport à 2024 (+1,1 point). Les droits et pénalités relatifs à ces contrôles s’élèvent à 5.2 Md€, en hausse de 791 M€ par rapport à 2024 et représentant 45,3 % du total des droits et pénalités des contrôles sur place.
 
 <!-- tableau id=p096-t363 pages=96 -->
-Les résultats sont présentés ci-dessous :
+- **Titre** : Les résultats sont présentés ci-dessous :
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2121,13 +2119,13 @@ Au total, en ajoutant les plaintes pour escroquerie fiscale (82), ce sont 2 138 
 | Autres procédés de fraude** | 133 | 6,47 % |
 | Totaux | 2 056 | 100 % |
 
-* Dénonciations obligatoires transmises aux parquets, plaintes autorisées par la CIF et plaintes pour saisine d’un service d’enquête judiciaire fiscale (« police fiscale »).
-
-** La rubrique « Autres procédés de fraude » comprend notamment les plaintes pour saisine d’un service d’enquête judiciaire fiscale (« police fiscale »). C. PLAINTES POUR ESCROQUERIE FISCALE
+- **Note** : * Dénonciations obligatoires transmises aux parquets, plaintes autorisées par la CIF et plaintes pour saisine d’un service d’enquête judiciaire fiscale (« police fiscale »).
+- **Note** : ** La rubrique « Autres procédés de fraude » comprend notamment les plaintes pour saisine d’un service d’enquête judiciaire fiscale (« police fiscale »). C. PLAINTES POUR ESCROQUERIE FISCALE
 <!-- /tableau -->
 
-<!-- tableau id=p097-t625 pages=97 unite="(Montants en millions €)" -->
-Le nombre de plaintes pour escroquerie fiscale déposées depuis 2016 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+<!-- tableau id=p097-t625 pages=97 -->
+- **Titre** : Le nombre de plaintes pour escroquerie fiscale déposées depuis 2016 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+- **Unité** : (Montants en millions €)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2870,10 +2868,8 @@ En 2025, les services douaniers ont réalisé 15 046 constatations, contre 13 77
 
 À ces résultats, s’ajoutent ceux de l’ONAF qui, pour les affaires clôturées en 2025, a identifié un préjudice aux finances publiques d’un montant de plus de 397 millions d’euros (313 millions d’euros pour les affaires clôturées en 2024).
 
-#### Préjudice aux finances publiques identifié dans les procédures SEJF/ONAF
-
 <!-- tableau id=p129-t675 pages=129 -->
-Préjudice aux finances publiques identifié dans les procédures SEJF/ONAF
+- **Titre** : Préjudice aux finances publiques identifié dans les procédures SEJF/ONAF
 
 |  | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -2888,10 +2884,8 @@ Préjudice aux finances publiques identifié dans les procédures SEJF/ONAF
 
 <!-- p. 130 -->
 
-#### Montant des avoirs criminels saisis ou proposés à la saisie dans les procédures SEJF/ONAF
-
 <!-- tableau id=p130-t154 pages=130 -->
-Montant des avoirs criminels saisis ou proposés à la saisie dans les procédures SEJF/ONAF
+- **Titre** : Montant des avoirs criminels saisis ou proposés à la saisie dans les procédures SEJF/ONAF
 
 |  | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -3083,17 +3077,15 @@ Enfin, il est indiqué que les agents de l’inspection du travail participent a
 
 <!-- p. 137 -->
 
-#### Tableaux des effectifs au 31/12/2025 pour URACTI, GNVAC et agents de contrôle des unités départementales :
-
 <!-- tableau id=p137-t140 pages=137 -->
-Tableaux des effectifs au 31/12/2025 pour URACTI, GNVAC et agents de contrôle des unités départementales :
+- **Titre** : Tableaux des effectifs au 31/12/2025 pour URACTI, GNVAC et agents de contrôle des unités départementales :
 
 | Effectifs UCT et UCR hors URACTI | 2025 › eff.phys | 2025 › ETPT | 2025 › Estimation du poids des ETPT consacrés à LTI (7,4 %) | 2025 › Estimation de la masse salariale (avec CAS) consacrée à LTI (7,4 %) |
 | --- | --- | --- | --- | --- |
 | TOTAL | 1 782,00 | 1 682,10 | 131,87 | 10 563 450,96 |
-<!-- /tableau -->
 
-Source : DGT (enquête flash effectifs), effectifs au 31/12/2025, agents de contrôle des unités territoriales, dont RUC inspectant Poids des ETPT consacrés à la LTI : évaluation sommaire basée sur le poids des suites à intervention relevant de la LTI – valeur indicative Masse salariale avec CAS : source DRH base 31/12/2025
+- **Source** : DGT (enquête flash effectifs), effectifs au 31/12/2025, agents de contrôle des unités territoriales, dont RUC inspectant Poids des ETPT consacrés à la LTI : évaluation sommaire basée sur le poids des suites à intervention relevant de la LTI – valeur indicative Masse salariale avec CAS : source DRH base 31/12/2025
+<!-- /tableau -->
 
 <!-- tableau id=p137-t268 pages=137 -->
 | Effectifs URACTI | 2025 eff.phys | ETPT | poids des ETPT consacrés à LTI (100 %) | masse salariale (avec CAS) consacrée à LTI |
@@ -3104,9 +3096,9 @@ Source : DGT (enquête flash effectifs), effectifs au 31/12/2025, agents de cont
 | › | 2025 |  |  |  |
 | › Effectifs GNVAC | eff.phys | ETPT | poids des ETPT consacrés à LTI (90 %) | masse salariale (avec CAS) consacrée à LTI (90 %) |
 | › GNVAC (DGT) | 7,00 | 6,80 | 6,12 | 570 348,00 |
-<!-- /tableau -->
 
-Source : DGT (enquête flash effectifs), effectifs au 31/12/2025, agents de contrôle des unités régionales, dont RUC inspectant Masse salariale avec CAS, source DRH 16/07/2026
+- **Source** : DGT (enquête flash effectifs), effectifs au 31/12/2025, agents de contrôle des unités régionales, dont RUC inspectant Masse salariale avec CAS, source DRH 16/07/2026
+<!-- /tableau -->
 
 #### II - LE BILAN 2025 DE L’ACTIVITÉ DE LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES
 
@@ -3115,7 +3107,7 @@ Source : DGT (enquête flash effectifs), effectifs au 31/12/2025, agents de cont
 #### 1. La mise en œuvre du plan de contrôle de l’année 2025 par les URSSAF
 
 <!-- tableau id=p137-t573 pages=137 -->
-Dans un contexte d’intensification des contrôles ciblés, 38 039 actions de lutte contre le travail dissimulé ont été conduites par le réseau des URSSAF en 2025 (+11,14 %).
+- **Titre** : Dans un contexte d’intensification des contrôles ciblés, 38 039 actions de lutte contre le travail dissimulé ont été conduites par le réseau des URSSAF en 2025 (+11,14 %).
 
 | Type d’actions de contrôle | Nombre d’actions de contrôle |
 | --- | --- |
@@ -3172,7 +3164,7 @@ La verbalisation du travail dissimulé par les URSSAF et CGSS progresse (+22 %).
 #### b) Les redressements par type d’actions
 
 <!-- tableau id=p139-t335 pages=139 -->
-Les URSSAF (et CGSS) ont procédé au redressement de plus de 1 503 millions d’euros qui se déclinent selon les activités, de la manière suivante :
+- **Titre** : Les URSSAF (et CGSS) ont procédé au redressement de plus de 1 503 millions d’euros qui se déclinent selon les activités, de la manière suivante :
 
 | Types d’actions de contrôle | Montants de redressement | Évolution 2025 / 2024 |
 | --- | --- | --- |
@@ -3187,7 +3179,7 @@ Les URSSAF (et CGSS) ont procédé au redressement de plus de 1 503 millions d�
 <!-- /tableau -->
 
 <!-- tableau id=p139-t558 pages=139 -->
-Les montants moyens de redressements sont globalement à la hausse au cours des 5 dernières années :
+- **Titre** : Les montants moyens de redressements sont globalement à la hausse au cours des 5 dernières années :
 
 |  | Actions ciblées régime général | Actions ciblées travailleur indépendant | Actions exploitation PV partenaires |
 | --- | --- | --- | --- |
@@ -3262,7 +3254,7 @@ Le montant de la fraude aux cotisations s’établit à 5,8 millions d’euros (
 <!-- /tableau -->
 
 <!-- tableau id=p142-t257 pages=142 -->
-Le montant de l’ensemble des redressements et l’application des sanctions financières associées au travail illégal s’établit comme suit au cours des 5 dernières années :
+- **Titre** : Le montant de l’ensemble des redressements et l’application des sanctions financières associées au travail illégal s’établit comme suit au cours des 5 dernières années :
 
 |  | Montants des redressements Travail illégal (en millions euros) | dont redressements forfaitaires (en millions euros) | dont majorations de redressement et annulations d’exonération (en millions euros) | Montants des redressements Fraude aux cotisations (en millions euros) |
 | --- | --- | --- | --- | --- |
@@ -3336,30 +3328,30 @@ Note : Une seule et même suite peut concerner plusieurs sous-sujets incontourna
 En matière de détachement de salariés en France dans le cadre de prestations de services internationales, les agents de contrôle de l’inspection du travail constatant certains manquements[6], peuvent transmettre un rapport au Directeur régional de l’économie, de l’emploi, du travail et des solidarités (DREETS) en vue du prononcé d’amendes administratives, notamment en cas de non-respect des obligations de déclaration préalable de détachement, de l’obligation de désignation d’un représentant en France, de l’obligation de procéder à la déclaration de tout accident du travail, de l’obligation de présentation des documents exigibles traduits en langue française, de l’obligation de vigilance et obligations subsidiaires des donneurs d’ordre, maîtres ’ouvrage ou entreprise utilisatrice.
 
 <!-- tableau id=p144-t497 pages=144 -->
-Le tableau ci-dessous présente les éléments de bilan en volume de sanctions administratives en matière de PSI sur les trois dernières années :
+- **Titre** : Le tableau ci-dessous présente les éléments de bilan en volume de sanctions administratives en matière de PSI sur les trois dernières années :
 
 |  | 2023 › Total des amendes administratives | 2023 › PSI | 2024 › Total des amendes administratives | 2024 › PSI | 2025 › Total des amendes administratives | 2025 › PSI |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de sanctions notifiées au 31/12/année | 1 887 | 388 | 1 940 | 373 | 2 127 | 314 |
 | Montant unitaire moyen indicatif par manquement | 1 059 | 1 217 | 989 | 1 127 | 963 | 1 168 |
 | Nombre moyen de salariés concernés par manquement | 8 | 4 | 13 | 22 | 13 | 4 |
-<!-- /tableau -->
 
-Source : Delphes export du 29/06/2026 Le poids des sanctions administratives notifiées en matière de PSI sur le nombre total de sanctions administratives évolue un peu à la baisse sur trois ans (21 % en 2023, 19 % en 2024 et 15 % en 2025).
+- **Source** : Delphes export du 29/06/2026 Le poids des sanctions administratives notifiées en matière de PSI sur le nombre total de sanctions administratives évolue un peu à la baisse sur trois ans (21 % en 2023, 19 % en 2024 et 15 % en 2025).
+<!-- /tableau -->
 
 Le tableau ci-dessous présente les éléments de bilan financier des sanctions administratives en matière de PSI, en cumul depuis 2017 :
 
 <!-- p. 145 -->
 
 <!-- tableau id=p145-t130 pages=145 -->
-2017-2025
+- **Titre** : 2017-2025
 
 | Montant total : factures et annulations PEC (TTC) en € | Montant annulé PEC (TTC) | Montant Remises Gracieuses | Montant ANV (admissions en non-valeur) | Montant recouvré | Montant restant à recouvrer |
 | --- | --- | --- | --- | --- | --- |
 | 29 209 853 | 1 153 676 (soit 4 % du montant total) | 11 082 | 7 530 309 (soit 26 % du montant total) | 18 412 914 (soit 63 % du montant total) | 3 255 548 |
-<!-- /tableau -->
 
-Source : Chorus (INF-RNF-11- Suivi détaillé des factures) export au 03/02/2026
+- **Source** : Chorus (INF-RNF-11- Suivi détaillé des factures) export au 03/02/2026
+<!-- /tableau -->
 
 Les sanctions administratives en matière de PSI représente 24 % des sanctions administratives totales[7] (en cumul depuis 2017). En revanche, la part des admissions en non-valeur pour les PSI est bien plus importante que pour les autres thématiques de mobilisation de sanctions administratives :
 
@@ -3706,10 +3698,8 @@ Les magistrats du parquet se tournent vers la BRDP pour une grande partie de leu
 
 Face à ces difficultés de traitement de la masse du contentieux, les critères de compétence ont été revus avec les différents parquets afin de resserrer le nombre de saisines. Les critères retenus portent sur la complexité technique des investigations à mener et le rehaussement du montant seuil de saisine, déterminé par le niveau de préjudice subi par l’État, en rapport avec le nombre d’années visées (seuil de 1 million d’euros contre 400 000 euros auparavant). Afin de répondre plus rapidement et efficacement à l’inflation du nombre de dossiers de travail dissimulé, une stratégie de traitement simplifié des dossiers a également été instituée. Cette stratégie consiste à ne diligenter des investigations approfondies, à la suite de celles déjà réalisées par l’URSSAF, l’inspection du travail ou TRACFIN que si les sociétés impliquées sont toujours actives. En effet, si les agents de l’URSSAF évaluent de façon systématique le préjudice subi par l’État, qui se chiffre rapidement à plusieurs millions d’euros du fait de l’emploi de main d’œuvre non déclarée, ils procèdent également aux auditions des gérants des sociétés incriminées ce qui a pour conséquence que ces structures éphémères n’existent plus au moment de la saisine du service et qu’aucune saisie n’est alors possible, les gérants de fait étant la plupart du temps en fuite dans leur pays d’origine ou impossibles à identifier. Afin de cibler prioritairement les sociétés encore actives et de réaliser des saisies d’avoirs criminels, les services fiscaux sont toujours étroitement associés aux enquêtes diligentées via la BNEE et son GREE parisien. Le GREE peut quant à lui initier des procédures de vérification de ces entités. Face à l’ampleur de la fraude et à l’efficacité limitée du traitement des procédures par les services de police pour les raisons évoquées ci-dessus, il conviendrait de renforcer d’autres voies de traitement du contentieux du TD, comme de conférer aux agents des URSSAF davantage de prérogatives en termes de recouvrement, voire judiciaires ainsi que le législateur l’a déjà réalisé pour certains agents du MINEFI, mais également permettre une implication plus forte d’autres services (exemple de la SLDII de la DSPAP que le parquet ne saisit que très ponctuellement).
 
-##### Bilan chiffré et qualitatif de la BRDP
-
 <!-- tableau id=p158-t458 pages=158 -->
-Bilan chiffré et qualitatif de la BRDP
+- **Titre** : Bilan chiffré et qualitatif de la BRDP
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3721,7 +3711,7 @@ Bilan chiffré et qualitatif de la BRDP
 | Dont gardes à vue | 12 | 10 | 9 | 8 | 2 | 15 | 7 | 24 |
 | Avoirs criminels saisis | 0 | 545 215 € | 1 080 911 € | 953 487 € | 2 215 178 € | 1.488.003 € | 4 421 566,59 € | 5 574 218 € |
 
-* calculés à partir des préjudices estimés par l’URSSAF dans leurs rapports (dossiers entrants) et estimés a posteriori par l’URSSAF sur les notes TRACFIN (dossiers sortants).
+- **Note** : * calculés à partir des préjudices estimés par l’URSSAF dans leurs rapports (dossiers entrants) et estimés a posteriori par l’URSSAF sur les notes TRACFIN (dossiers sortants).
 <!-- /tableau -->
 
 <!-- p. 159 -->
@@ -3866,10 +3856,8 @@ Il est à préciser que les formations ETIF et ESTIF ont été suspendues en 202
 
 - une formation d’accompagnement à la reconnaissance en organisation des Cellules de Lutte contre le Travail Illégal et les Fraudes (CeLTIF).
 
-#### Personnels formés ETIF
-
 <!-- tableau id=p165-t629 pages=165 -->
-Personnels formés ETIF
+- **Titre** : Personnels formés ETIF
 
 | ETIF | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3883,10 +3871,8 @@ Personnels formés ETIF
 
 <!-- p. 166 -->
 
-#### Personnels formés ESTIF
-
 <!-- tableau id=p166-t140 pages=166 -->
-Personnels formés ESTIF
+- **Titre** : Personnels formés ESTIF
 
 | ESTIF | 2015 - 1 | 2015 - 2 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4057,7 +4043,7 @@ Un état relatif aux affaires nouvelles et terminées en 1re instance à partir 
 - Nombre d’affaires terminées = nombre d’affaires jugées au fond devant le TC2 (y compris les jugements sur opposition) + nombre d’affaires jugées en CRPC3 + nombre d’affaires jugées en OP4.
 
 <!-- tableau id=p171-t314 pages=171 -->
-Les statistiques ont été produites à partir des données saisies dans Cassiopée au 05/05/2026.
+- **Titre** : Les statistiques ont été produites à partir des données saisies dans Cassiopée au 05/05/2026.
 
 | E21 - Fraude fiscale | Affaires enregistrées au parquet | Affaires nouvelles et terminées - Vision nationale | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › Jugements devant le TC | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › CRPC | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › Ordonnances pénales | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4178,7 +4164,7 @@ Dans le cadre des détachements offerts aux magistrats de l’ordre judiciaire, 
 Au 1er juin 2026, 27 magistrats sont détachés ou mis à disposition de cinq organismes compétents en matière de lutte contre la fraude et l’évasion fiscale.
 
 <!-- tableau id=p173-t758 pages=173-174 -->
-Ainsi, le tableau ci-dessous met en évidence les magistrats actuellement détachés sur ce type de postes :
+- **Titre** : Ainsi, le tableau ci-dessous met en évidence les magistrats actuellement détachés sur ce type de postes :
 
 | ORGANISME D’ACCUEIL | FONCTION DU MAGISTRAT DETACHE |
 | --- | --- |
@@ -4232,7 +4218,7 @@ Cependant, pour la 5e année consécutive, conformément aux préconisations du 
 | TJ RENNES | 1 | 6,8 | 7,8 |
 | TOTAL (hors absentéisme) | 16,0 | 93,3 | 109,3 |
 
-* données de 2024
+- **Note** : * données de 2024
 <!-- /tableau -->
 
 <!-- p. 176 -->
@@ -4379,10 +4365,8 @@ Le volume des personnes dans les affaires poursuivables suit le même schéma qu
 
 Au niveau de la structure de la réponse pénale, le taux de poursuites en matière de fraude fiscale est en baisse depuis 2018 passant de 84,1 % à 57,8 % en 2025. Les personnes poursuivies font l’objet de poursuites correctionnelles dans 77,5 % des cas : principalement des COPJ[3] (44,8 % de l’ensemble des poursuites), des CRPC[4] (13,8 %) et des citation directes (12,2 %). Sur les 761 personnes poursuivies en 2025, 171 ont fait l’objet d’une ouverture d’information judiciaire (22,5 % des poursuites). Le choix des procédures alternatives, en forte hausse, atteint 42,2 % de la réponse pénale en 2025 avec 69,7 % de poursuites ou sanctions non pénales..
 
-#### Tableau 1 : Évolution des orientations des personnes mises en cause dans des affaires de fraude fiscale
-
 <!-- tableau id=p178-t448 pages=178-179 -->
-Tableau 1 : Évolution des orientations des personnes mises en cause dans des affaires de fraude fiscale
+- **Titre** : Tableau 1 : Évolution des orientations des personnes mises en cause dans des affaires de fraude fiscale
 
 | Unité de compte : Personnes - Actualisation des données : 28/04/2026 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4420,10 +4404,8 @@ b) Les condamnations et peines prononcées en matière de fraude fiscale i) Les 
 
 La baisse observée en 2023 du nombre d’infractions liées à la fraude fiscale sanctionnées, se poursuit en 2024 et 2025, avec -35,4 % par rapport à 2022, soit 896 infractions en 2025 correspondant à 534 condamnations, dont 418 où l’infraction de fraude fiscale est principale.
 
-#### Tableau 2 : Condamnations prononcées par les juridictions correctionnelles de première instance
-
 <!-- tableau id=p179-t488 pages=179 -->
-Tableau 2 : Condamnations prononcées par les juridictions correctionnelles de première instance
+- **Titre** : Tableau 2 : Condamnations prononcées par les juridictions correctionnelles de première instance
 
 | Année | Infractions de fraude fiscale visées par les condamnations | Condamnations visant au moins une infraction de fraude fiscale | Condamnations visant une infraction principale de fraude fiscale |
 | --- | --- | --- | --- |
@@ -4438,7 +4420,7 @@ Tableau 2 : Condamnations prononcées par les juridictions correctionnelles de p
 <!-- /tableau -->
 
 <!-- tableau id=p179-t680 pages=179-180 -->
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP Tableau 3 : Condamnations visant une infraction principale de fraude fiscale selon sa nature :
+- **Titre** : Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP Tableau 3 : Condamnations visant une infraction principale de fraude fiscale selon sa nature :
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4456,10 +4438,8 @@ Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
 
 ii) Peines principales L’analyse des peines porte sur les condamnations en infraction principale. Ainsi, lorsque plusieurs incriminations sont visées, sont retenues les condamnations pour lesquelles l’infraction est définie comme l’infraction la plus grave visée par la condamnation, selon l’ordre défini par le code pénal (crimes, délits, puis contraventions) et pour lesquelles le quantum de la peine encourue est le plus élevé. Elles ne prennent donc pas en compte les condamnations pour lesquelles l’infraction concernée est connexe ou apparaît à un rang inférieur. Entre 2018 et 2025, le taux de peines d’emprisonnement prononcées oscille entre 79 % et 87 %. Au cours de cette même période, le taux de condamnations comportant une peine d’emprisonnement ferme, en tout ou partie, varie entre 14 % à 24 %. Le quantum moyen d’emprisonnement ferme varie entre 10,9 et 13,3 mois. En 2025, le taux de peines d’emprisonnement et d’emprisonnement ferme sont en hausse par rapport à 2024, respectivement de 81,3 % et 17,9 %. En 2025, 46,2 % des condamnations prononcées étaient assorties d’une peine d’amende ferme, dont le montant moyen était de 68 099 euros.
 
-#### Tableau 4 : Condamnations et peines prononcées en matière de fraude fiscale, lorsque celles-ci constituent l’infraction principale
-
 <!-- tableau id=p180-t406 pages=180 -->
-Tableau 4  : Condamnations et peines prononcées en matière de fraude fiscale, lorsque celles-ci constituent l’infraction principale
+- **Titre** : Tableau 4  : Condamnations et peines prononcées en matière de fraude fiscale, lorsque celles-ci constituent l’infraction principale
 
 | Année | Condamnation s (infraction principale) | Emp. | Taux d’emp. | Emp. ferme | Taux d’emp. ferme | Quantum emp. ferme | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4471,14 +4451,12 @@ Tableau 4  : Condamnations et peines prononcées en matière de fraude fiscale, 
 | 2023 | 485 | 382 | 78,8 % | 67 | 13,8 % | 13,0 mois | 237 | 210 | 56 110 € |
 | 2024 | 411 | 327 | 79,6 % | 64 | 15,6 % | 13,3 mois | 213 | 183 | 32 639 € |
 | 2025 | 418 | 340 | 81,3 % | 75 | 17,9 % | 13,1 mois | 214 | 193 | 68 099 € |
+
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP Les chiffres relatifs aux condamnations selon la procédure de CRPC pour fraude fiscale au sens large, comprenant donc la circonstance de bande organisée, les autres aggravations, le blanchiment de fraude fiscale et le recel de fraude fiscale aggravée, sont en hausse passant de 7 en 2018 à 103 en 2022, baissant ces trois dernières années pour atteindre 70 en 2025.
 <!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP Les chiffres relatifs aux condamnations selon la procédure de CRPC pour fraude fiscale au sens large, comprenant donc la circonstance de bande organisée, les autres aggravations, le blanchiment de fraude fiscale et le recel de fraude fiscale aggravée, sont en hausse passant de 7 en 2018 à 103 en 2022, baissant ces trois dernières années pour atteindre 70 en 2025.
-
-#### Tableau 5 : Condamnations et peines prononcées par la voie procédurale de la CRPC par les juridictions correctionnelles de première instance
-
 <!-- tableau id=p180-t700 pages=180-181 -->
-Tableau 5 : Condamnations et peines prononcées par la voie procédurale de la CRPC par les juridictions correctionnelles de première instance
+- **Titre** : Tableau 5 : Condamnations et peines prononcées par la voie procédurale de la CRPC par les juridictions correctionnelles de première instance
 
 | Année | Condamnation s (infraction principale) | Emp. | Taux d’emp. | Emp. ferme | Taux d’emp. ferme | Quantum emp. ferme | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4506,18 +4484,16 @@ iii) Autres mesures prononcées En 2025, les juridictions pénales ont prononcé
 | Peines d’affichage, de publication de la décision et de diffusion de message informant le public d’une condamnation | 40 | 68 | 55 | 131 | 222 | 97 | 168 | 196 |
 | Peine de suspension du permis de conduire | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Total | 282 | 251 | 176 | 373 | 487 | 320 | 375 | 415 |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 #### c) Focus sur les infractions de blanchiment de fraude fiscale
 
 Le nombre de personnes orientées pour des infractions de blanchiment de fraude fiscale augmente depuis 2018, passant de 210 à 353 en 2025. Le taux de réponse pénale pour ces infractions très élevé avec plus de 97,1 %, et il concerne quasi-exclusivement des poursuites, 96,7 % en 2025. En 2025, sur les 291 personnes poursuivies, 66,7 % ont fait l’objet de poursuites correctionnelles (principalement des COPJ avec 35,1 % de l’ensemble des poursuites) et 33,3 % ont fait l’objet d’une ouverture d’information judiciaire.
 
-#### Tableau 7 : Évolution des orientations des personnes mises en cause dans des affaires de blanchiment de fraude fiscale
-
 <!-- tableau id=p181-t719 pages=181-182 -->
-Tableau 7  : Évolution des orientations des personnes mises en cause dans des affaires de blanchiment de fraude fiscale
+- **Titre** : Tableau 7  : Évolution des orientations des personnes mises en cause dans des affaires de blanchiment de fraude fiscale
 
 | Unité de compte : Personnes - Actualisation des données : 28/04/2026 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4556,9 +4532,9 @@ Depuis 2018, le nombre d’infractions de blanchiment de fraude fiscale ne cesse
 | 2023 | 119 | 109 | 58 |
 | 2024 | 188 | 178 | 83 |
 | 2025 | 161 | 151 | 67 |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 Entre 2018 et 2025, le taux de peines d’emprisonnement prononcées oscille entre 70 % et 93 %. Au cours de cette même période, le taux de condamnations comportant une peine d’emprisonnement ferme, en tout ou partie est assez fluctuant, allant de 11 % à 27 %. Le quantum moyen d’emprisonnement ferme varie entre 7,3 et 44 mois. En 2025, 52,2 % des condamnations prononcées étaient assorties d’une peine d’amende ferme, dont le montant moyen était de 72 471 euros.
 
@@ -4577,9 +4553,9 @@ Entre 2018 et 2025, le taux de peines d’emprisonnement prononcées oscille ent
 | 2023 | 58 | 49 | 84,5 % | 15 | 25,9 % | 12,3 mois | 28 | 25 | 227 768 € [6] |
 | 2024 | 83 | 77 | 92,8 % | 16 | 19,3 % | 18,4 mois | 32 | 30 | 24 212 € |
 | 2025 | 67 | 57 | 85,1 % | 14 | 20,9 % | 14,5 mois | 35 | 35 | 72 471 € |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 Au 1er juillet 2026, 17 CJIP ont été conclues en matière fiscale pour un montant total de 1 782 896 358 euros d’amende d’intérêt public :
 
@@ -4688,10 +4664,8 @@ Depuis 2018, les infractions douanières sanctionnées varient entre 5 837 (ann�
 
 L’unité de compte par infraction tend à surévaluer le volume des condamnations annuelles pour ses infractions douanières. En effet, il n’est pas rare que les condamnations visent plusieurs infractions de ce champ. Ainsi, les 7 654 infractions douanières visées par les condamnations de 2025 concernent en réalité 4 718 décisions de condamnation dont 3 514 comme infraction principale.
 
-#### Tableau 2 : Condamnations de personnes physiques prononcées par les juridictions correctionnelles de première instance
-
 <!-- tableau id=p186-t217 pages=186 -->
-Tableau 2  : Condamnations de personnes physiques prononcées par les juridictions correctionnelles de première instance
+- **Titre** : Tableau 2  : Condamnations de personnes physiques prononcées par les juridictions correctionnelles de première instance
 
 | Année | Infractions douanières visées par les condamnations | Condamnations visant au moins une infraction douanière | Condamnations visant une infraction principale douanière |
 | --- | --- | --- | --- |
@@ -4703,9 +4677,9 @@ Tableau 2  : Condamnations de personnes physiques prononcées par les juridictio
 | 2023 | 6 888 | 4 333 | 3 278 |
 | 2024 | 7 861 | 4 853 | 3 600 |
 | 2025 | 7 654 | 4 718 | 3 514 |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP L’analyse des peines s’effectue à partir des condamnations en infraction principale. Ainsi, lorsque plusieurs incriminations sont visées, sont retenues les condamnations pour lesquelles l’infraction est définie comme l’infraction la plus grave visée par la condamnation selon l’ordre défini par le code pénal (crimes, délits, puis contraventions) et pour lesquelles le quantum de la peine encourue est le plus élevé. Elles ne prennent donc pas en compte les condamnations pour lesquelles l’infraction concernée est connexe ou apparaît à un rang inférieur. S’agissant des infractions douanières, le taux de prononcé de l’emprisonnement est en général proche de 90 %. Il est de 88,1 % en 2025.
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP L’analyse des peines s’effectue à partir des condamnations en infraction principale. Ainsi, lorsque plusieurs incriminations sont visées, sont retenues les condamnations pour lesquelles l’infraction est définie comme l’infraction la plus grave visée par la condamnation selon l’ordre défini par le code pénal (crimes, délits, puis contraventions) et pour lesquelles le quantum de la peine encourue est le plus élevé. Elles ne prennent donc pas en compte les condamnations pour lesquelles l’infraction concernée est connexe ou apparaît à un rang inférieur. S’agissant des infractions douanières, le taux de prononcé de l’emprisonnement est en général proche de 90 %. Il est de 88,1 % en 2025.
+<!-- /tableau -->
 
 Le taux d’emprisonnement ferme en tout ou partie semble en diminution, il était proche de 70 % de 2018 à 2020, puis descend en dessous de 60 % à partir de 2023, (58,8 % en 2025). Le quantum d’emprisonnement ferme tourne autour de 20 mois depuis 2018 (19,5 mois en 2025). Des peines d’amendes sont prononcées dans 97,6 % des cas en 2025, avec un quantum moyen d’amende ferme de 178 066 €. Tableau 3 : Condamnations de personnes physiques et peines prononcées en matière douanière
 
@@ -4720,16 +4694,14 @@ Le taux d’emprisonnement ferme en tout ou partie semble en diminution, il éta
 | 2023 | 3 278 | 2 869 | 87,5 % | 1 939 | 59,2 % | 19,1 mois | 3 063 | 93,4 % | 3 033 | 128 564 € |
 | 2024 | 3 600 | 3 152 | 87,6 % | 2 140 | 59,5 % | 18,5 mois | 3 393 | 94,3 % | 3 347 | 335 487 € |
 | 2025 | 3 514 | 3 092 | 88,1 % | 2 065 | 58,8 % | 19,5 mois | 3 429 | 97,6 % | 3 386 | 178 066 € |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP ii) Condamnations des personnes morales Depuis 2018, les infractions douanières sanctionnées fluctuent, variant entre 13 et 52 infractions sanctionnées sur la période étudiée.
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP ii) Condamnations des personnes morales Depuis 2018, les infractions douanières sanctionnées fluctuent, variant entre 13 et 52 infractions sanctionnées sur la période étudiée.
+<!-- /tableau -->
 
 <!-- p. 187 -->
 
-#### Tableau 4 : Condamnations de personnes morales prononcées par les juridictions correctionnelles de première instance
-
 <!-- tableau id=p187-t140 pages=187 -->
-Tableau 4 : Condamnations de personnes morales prononcées par les juridictions correctionnelles de première instance
+- **Titre** : Tableau 4 : Condamnations de personnes morales prononcées par les juridictions correctionnelles de première instance
 
 | Année | infractions douanières visées par les condamnations | Condamnations visant au moins une infraction douanière | Condamnations visant une infraction principale douanière |
 | --- | --- | --- | --- |
@@ -4741,14 +4713,12 @@ Tableau 4 : Condamnations de personnes morales prononcées par les juridictions 
 | 2023 | 30 | 23 | 18 |
 | 2024 | 48 | 32 | 26 |
 | 2025 | 37 | 26 | 24 |
+
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
 <!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
-
-#### Tableau 5 : Condamnations de personnes morales et peines prononcées en matière douanière
-
 <!-- tableau id=p187-t320 pages=187 -->
-Tableau 5  : Condamnations de personnes morales et peines prononcées en matière douanière
+- **Titre** : Tableau 5  : Condamnations de personnes morales et peines prononcées en matière douanière
 
 | Année | Condamnations (infraction principale) | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes |
 | --- | --- | --- | --- | --- |
@@ -4759,9 +4729,9 @@ Tableau 5  : Condamnations de personnes morales et peines prononcées en matièr
 | 2022 | 18 | 22 | 21 | 896 648 € |
 | 2023 | 18 | 27 | 23 | 56 993 € |
 | 2024 | 26 | 41 | 40 | 307 047 € |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP 3 - Les réponses pénales en matière de cotisations sociales (travail illégal)
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP 3 - Les réponses pénales en matière de cotisations sociales (travail illégal)
+<!-- /tableau -->
 
 Méthodologie : Les infractions constitutives du travail illégal sont définies à l’article L.8211-1 du code du travail : « Sont constitutives de travail illégal, dans les conditions prévues par le présent livre, les infractions suivantes : 1° Travail dissimulé [articles L.8221-1 à L.8224-6 du code du travail] ;
 
@@ -4785,10 +4755,8 @@ Depuis 2018, le nombre de personnes mises en cause dans des affaires de travail 
 
 Le taux de procédures alternatives de 45,6 % en 2025 est essentiellement réparti entre les réponses de nature autres que pénales, qui représentent 37,9 % des alternatives aux poursuites, suivies des compositions pénales avec 25,8 %, puis des régularisations sur demande du parquet avec 21,4 %. . Le taux de poursuites est de 54,4 % en 2025, sur la période, les COPJ restent le mode de poursuite privilégié par les parquets avec 38,2 % des affaires poursuivies en 2025, suivies des comparutions sur reconnaissance préalable de culpabilité, 25,2 % des poursuites et des citations directes, 13,7 % des poursuites.
 
-#### Tableau 1 : Évolution des orientations des personnes mises en cause dans des affaires de travail illégal
-
 <!-- tableau id=p188-t410 pages=188-189 -->
-Tableau 1 : Évolution des orientations des personnes mises en cause dans des affaires de travail illégal
+- **Titre** : Tableau 1 : Évolution des orientations des personnes mises en cause dans des affaires de travail illégal
 
 | Unité de compte : Personnes - Actualisation des données : 28/04/2026 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4833,28 +4801,24 @@ Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP ii) Condamnations et peines 
 
 Depuis 2022, les condamnations pour travail illégal varient autour de 4 100, avec 4 174 condamnations prononcées en 2025. 16,4 % des condamnations prononcées en 2025 concernent des personnes morales.
 
-#### Tableau 2 : Condamnations avec au moins une infraction de travail illégal
-
 <!-- tableau id=p189-t658 pages=189 -->
-Tableau 2  : Condamnations avec au moins une infraction de travail illégal
+- **Titre** : Tableau 2  : Condamnations avec au moins une infraction de travail illégal
 
 | Au moins une infraction du champ étudié | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Travail illégal | 4 464 | 4 576 | 3 039 | 4 381 | 4 085 | 4 121 | 4 108 | 4 174 |
 | Dont de personnes physiques | 3 988 | 4 086 | 2 694 | 3 864 | 3 480 | 3 524 | 3 416 | 3 490 |
 | Dont de personnes morales | 476 | 490 | 345 | 517 | 605 | 597 | 692 | 684 |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 <!-- p. 190 -->
 
 L’analyse des peines s’effectue à partir des condamnations comme infraction principale. Ainsi, lorsque plusieurs incriminations sont visées, sont retenues les condamnations pour lesquelles l’infraction est définie comme l’infraction la plus grave visée par la condamnation selon la classification prévue par le code pénal (crimes, délits, puis contraventions) et pour lesquelles le quantum de la peine encourue est le plus élevé. Elles ne prennent donc pas en compte les condamnations pour lesquelles l’infraction concernée est connexe ou apparaît à un rang inférieur. S’agissant des peines prononcées contre des personnes physiques, les peines d’emprisonnement représentent 52,8 % des peines en 2025. Le taux d’emprisonnement ferme en tout ou partie est faible 7,2 % en 2025, lorsque celui-ci est prononcé, le quantum moyen d’emprisonnement ferme est de 8,4 mois. Des peines d’amendes fermes sont prononcées dans 62,2 % des cas en 2025, avec un quantum moyen d’amende ferme en hausse, atteignant 3 600 €.
 
-#### Tableau 3 : Peines prononcées pour des infractions de travail illégal pour des personnes physiques
-
 <!-- tableau id=p190-t281 pages=190 -->
-Tableau 3  : Peines prononcées pour des infractions de travail illégal pour des personnes physiques
+- **Titre** : Tableau 3  : Peines prononcées pour des infractions de travail illégal pour des personnes physiques
 
 | Année | Condamnation s (infraction principale) | Emp. | Taux d’emp. | Emp. ferme | Taux d’emp. ferme | Quantum emp. ferme | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4866,14 +4830,12 @@ Tableau 3  : Peines prononcées pour des infractions de travail illégal pour de
 | 2023 | 2 458 | 1 270 | 51,7 % | 181 | 7,4 % | 8,1 mois | 1 800 | 1 486 | 3 446 € |
 | 2024 | 2 402 | 1 188 | 49,5 % | 143 | 6,0 % | 9,0 mois | 1 791 | 1 501 | 3 781 € |
 | 2025 | 2 306 | 1 216 | 52,8 % | 166 | 7,2 % | 8,4 mois | 1 693 | 1 434 | 3 600 € |
+
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP S’agissant des peines prononcées contre des personnes morales, le quantum moyen d’amende ferme est de 15 351 € en 2025.
 <!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP S’agissant des peines prononcées contre des personnes morales, le quantum moyen d’amende ferme est de 15 351 € en 2025.
-
-#### Tableau 4 : Peines prononcées pour des infractions de travail illégal pour des personnes morales
-
 <!-- tableau id=p190-t524 pages=190 -->
-Tableau 4  : Peines prononcées pour des infractions de travail illégal pour des personnes morales
+- **Titre** : Tableau 4  : Peines prononcées pour des infractions de travail illégal pour des personnes morales
 
 | Année | Condamnations (infraction principale) | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes |
 | --- | --- | --- | --- | --- |
@@ -4885,9 +4847,9 @@ Tableau 4  : Peines prononcées pour des infractions de travail illégal pour de
 | 2023 | 520 | 558 | 474 | 11 831 € |
 | 2024 | 578 | 688 | 587 | 9 957 € |
 | 2025 | 569 | 637 | 539 | 15 351 € |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP b) Focus sur le travail dissimulé
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP b) Focus sur le travail dissimulé
+<!-- /tableau -->
 
 ##### i) Structure de la réponse pénale en matière de travail dissimulé
 
@@ -4895,10 +4857,8 @@ Le nombre de personnes mises en cause dans des affaires de travail dissimulé or
 
 <!-- p. 191 -->
 
-#### Tableau 5 : Évolution des orientations des personnes mises en cause dans des affaires de travail dissimulé
-
 <!-- tableau id=p191-t179 pages=191-192 -->
-Tableau 5  : Évolution des orientations des personnes mises en cause dans des affaires de travail dissimulé
+- **Titre** : Tableau 5  : Évolution des orientations des personnes mises en cause dans des affaires de travail dissimulé
 
 | Unité de compte : Personnes - Actualisation des données : 28/04/2026 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4949,14 +4909,12 @@ Depuis 2022, les condamnations pour travail dissimulé est stable, autour de 3 8
 | Travail dissimulé | 4 163 | 4 277 | 2 862 | 4 096 | 3 790 | 3 824 | 3 831 | 3 888 |
 | Dont de personnes physiques | 3 725 | 3 830 | 2 555 | 3 641 | 3 254 | 3 299 | 3 226 | 3 292 |
 | Dont de personnes morales | 438 | 447 | 307 | 455 | 536 | 525 | 605 | 596 |
+
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP En 2025, 56,3 % des condamnations contre des personnes physiques en répression de délits de travail dissimulé ont prononcé une peine d’emprisonnement, 7,5 % sont assorties d’un emprisonnement ferme en tout ou partie, avec un quantum moyen d’emprisonnement ferme de 8,4 mois. 60,5 % des condamnations ont également prononcé une peine d’amende ferme, dont le montant moyen s’élève à 3 759 € en 2025.
 <!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP En 2025, 56,3 % des condamnations contre des personnes physiques en répression de délits de travail dissimulé ont prononcé une peine d’emprisonnement, 7,5 % sont assorties d’un emprisonnement ferme en tout ou partie, avec un quantum moyen d’emprisonnement ferme de 8,4 mois. 60,5 % des condamnations ont également prononcé une peine d’amende ferme, dont le montant moyen s’élève à 3 759 € en 2025.
-
-#### Tableau 7 : Peines prononcées pour des infractions de travail dissimulé pour des personnes physiques
-
 <!-- tableau id=p192-t614 pages=192 -->
-Tableau 7  : Peines prononcées pour des infractions de travail dissimulé pour des personnes physiques
+- **Titre** : Tableau 7  : Peines prononcées pour des infractions de travail dissimulé pour des personnes physiques
 
 | Année | Condamnation s (infraction principale) | Emp. | Taux d’emp. | Emp. ferme | Taux d’emp. ferme | Quantum emp. ferme | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4968,18 +4926,16 @@ Tableau 7  : Peines prononcées pour des infractions de travail dissimulé pour 
 | 2023 | 2 036 | 1 084 | 53,2 % | 159 | 7,8 % | 8,0 mois | 1 465 | 1 206 | 3 620 € |
 | 2024 | 2 017 | 1 065 | 52,8 % | 121 | 6,0 % | 9,1 mois | 1 447 | 1 244 | 3 951 € |
 | 2025 | 1 938 | 1 091 | 56,3 % | 146 | 7,5 % | 8,4 mois | 1 375 | 1 173 | 3 759 € |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 <!-- p. 193 -->
 
 S’agissant des peines prononcées contre des personnes morales, le quantum moyen d’amende ferme est de 15 613 € en 2025.
 
-#### Tableau 8 : Peines prononcées pour des infractions de travail dissimulé pour des personnes morales
-
 <!-- tableau id=p193-t180 pages=193 -->
-Tableau 8  : Peines prononcées pour des infractions de travail dissimulé pour des personnes morales
+- **Titre** : Tableau 8  : Peines prononcées pour des infractions de travail dissimulé pour des personnes morales
 
 | Année | Condamnations (infraction principale) | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes |
 | --- | --- | --- | --- | --- |
@@ -4991,9 +4947,9 @@ Tableau 8  : Peines prononcées pour des infractions de travail dissimulé pour 
 | 2023 | 434 | 465 | 397 | 11 846 € |
 | 2024 | 482 | 581 | 505 | 10 353 € |
 | 2025 | 479 | 543 | 463 | 15 613 € |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 #### c) Focus sur l’emploi d’étranger
 
@@ -5001,10 +4957,8 @@ Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
 
 Le nombre de personnes mises en cause dans des affaires portant sur l’infraction d’emploi d’étranger sans titre de travail orientées par les parquets varie entre 3 600 et 4 100 personnes sur la période 2018 à 2025. Le nombre de personnes dans les affaires poursuivables varie lui entre 2 400 et 3 100. En 2025, le taux de réponse pénale est de 84,6 %. Le taux d’alternatives aux poursuites est de 42 % en 2025, les compositions pénales constituent la procédure alternative la plus utilisée en 2025 (34,9 % des alternatives), suivis des réponses de nature non pénales avec 32,4 % des alternatives. Le taux de poursuites pour travail dissimulé est de 58 % en 2025, où les COPJ sont majoritaires avec 53,2 % des poursuites.
 
-#### Tableau 9 : Évolution des orientations des personnes mises en cause dans des affaires d’emploi d’étrangers
-
 <!-- tableau id=p193-t513 pages=193-194 -->
-Tableau 9  : Évolution des orientations des personnes mises en cause dans des affaires d’emploi d’étrangers
+- **Titre** : Tableau 9  : Évolution des orientations des personnes mises en cause dans des affaires d’emploi d’étrangers
 
 | Unité de compte : Personnes - Actualisation des données : 28/04/2026 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5041,28 +4995,24 @@ Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
 
 ii) Condamnations et peines pour emploi d’étranger sans titre de travail rendues par les juridictions correctionnelles de première instance De 2018 à 2025, les condamnations pour emploi d’étranger sans titre de travail varient entre 662 et 1 038. En 2025, ce nombre est de 929, dont 24,9 % de condamnations de personnes morales.
 
-#### Tableau 10 : Nombre de condamnations avec au moins une infraction d’emploi d’étranger
-
 <!-- tableau id=p194-t533 pages=194 -->
-Tableau 10  : Nombre de condamnations avec au moins une infraction d’emploi d’étranger
+- **Titre** : Tableau 10  : Nombre de condamnations avec au moins une infraction d’emploi d’étranger
 
 | Au moins une infraction du champ étudié | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Travail emploi d’étranger | 1 038 | 988 | 662 | 1 004 | 985 | 937 | 964 | 929 |
 | Dont de personnes physiques | 888 | 830 | 538 | 814 | 738 | 713 | 719 | 698 |
 | Dont de personnes morales | 150 | 158 | 124 | 190 | 247 | 224 | 245 | 231 |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 En 2025, 31,7 % des condamnations de personnes physiques pour emploi d’étranger sans titre de travail ont prononcé une peine d’emprisonnement, dont 4,9 % sont assorties d’un emprisonnement ferme en tout ou partie, avec un quantum moyen d’emprisonnement ferme de 7,9 mois. 73,8 % des condamnations ont également prononcé une peine d’amende ferme, dont le montant moyen s’élève à 2 784 € en 2025.
 
 <!-- p. 195 -->
 
-#### Tableau 11 : Peines prononcées pour des infractions d’emploi d’étranger pour des personnes physiques
-
 <!-- tableau id=p195-t127 pages=195 -->
-Tableau 11  : Peines prononcées pour des infractions d’emploi d’étranger pour des personnes physiques
+- **Titre** : Tableau 11  : Peines prononcées pour des infractions d’emploi d’étranger pour des personnes physiques
 
 | Année | Condamnation s (infraction principale) | Emp. | Taux d’emp. | Emp. ferme | Taux d’emp. ferme | Quantum emp. ferme | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5074,9 +5024,9 @@ Tableau 11  : Peines prononcées pour des infractions d’emploi d’étranger p
 | 2023 | 369 | 151 | 40,9 % | 19 | 5,1 % | 8,5 mois | 310 | 260 | 2 575 € |
 | 2024 | 348 | 103 | 29,6 % | 18 | 5,2 % | 7,7 mois | 318 | 238 | 2 463 € |
 | 2025 | 328 | 104 | 31,7 % | 16 | 4,9 % | 7,9 mois | 293 | 242 | 2 784 € |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 En 2025, 81,4 % des peines prononcées contre des personnes morales pour emploi d’étranger sont des peines d’amende fermes, dont le quantum moyen s’élève à 12 653 €. Tableau 12  : Peines prononcées pour des infractions d’emploi d’étranger pour des personnes morales
 
@@ -5091,9 +5041,9 @@ En 2025, 81,4 % des peines prononcées contre des personnes morales pour emploi 
 | 2023 | 60 | 67 | 56 | 8 289 € |
 | 2024 | 72 | 82 | 61 | 4 697 € |
 | 2025 | 70 | 70 | 57 | 12 653 € |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 [^1]: [1] La nature d’affaire « Fraude fiscale » est plus large que le champ retenu pour le traitement des condamnations, car elle inclut des infractions spécifiques aux contributions indirectes (articles 1791 et suivants du CGI)
 

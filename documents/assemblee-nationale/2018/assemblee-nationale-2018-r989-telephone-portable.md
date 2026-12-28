@@ -585,7 +585,7 @@ R. 421-5 du code de l’éducation et circulaire n° 2011-112 du 1er août 2011 
 <!-- entete-page: — 37 — -->
 
 <!-- tableau id=p037-t128 pages=37 -->
-Le tableau ci-après présente les conditions d’élaboration du règlement intérieur, distinctes selon qu’il s’agit d’une école du premier degré ou d’un établissement secondaire :
+- **Titre** : Le tableau ci-après présente les conditions d’élaboration du règlement intérieur, distinctes selon qu’il s’agit d’une école du premier degré ou d’un établissement secondaire :
 
 |  | École maternelle et élémentaire | Établissement secondaire |
 | --- | --- | --- |
@@ -988,10 +988,8 @@ responsabilité sociale de l’entreprise, et M. Jean-Baptiste Piacentino, respo
 <!-- p. 55 -->
 <!-- entete-page: — 55 — -->
 
-# ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DE LA PROPOSITION DE LOI
-
 <!-- tableau id=p055-t169 pages=55 -->
-ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DE LA PROPOSITION DE LOI
+- **Titre** : ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DE LA PROPOSITION DE LOI
 
 | Projet de loi › Article › Premier | Dispositions en vigueur modifiées › Codes et lois › Code de l'éducation | Dispositions en vigueur modifiées › Numéro d'article › L. 511-5 |
 | --- | --- | --- |

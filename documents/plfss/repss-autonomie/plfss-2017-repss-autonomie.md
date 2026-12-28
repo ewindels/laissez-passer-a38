@@ -32,7 +32,6 @@ errata: []
 # PLFSS 2017
 
 <!-- p. 3 -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 3 -->
 
 ## SOMMAIRE
 
@@ -71,7 +70,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: 4 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 <!-- sommaire -->
     - Indicateur n°3-4 : Indicateurs de suivi du plan maladies neuro-dégénératives 2014-2019 — p. 60
@@ -83,7 +81,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 5 -->
 
 ## PRÉSENTATION STRATÉGIQUE
 
@@ -103,7 +100,6 @@ La loi du 28 décembre 2015 relative à l'adaptation de la société au vieillis
 
 <!-- p. 6 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 6 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 Enfin le volet « accompagner la perte d’autonomie » a revalorisé l’APA dès le 1er mars 2016 en augmentant les plafonds d’aide pour tous les bénéficiaires vivant à domicile et en baissant le ticket modérateur pour les personnes dont les plans d’aide sont les plus lourds. Les bénéficiaires de l’allocation de solidarité aux personnes âgées (ASPA) sont par ailleurs exonérés du ticket modérateur. Des dispositions permettant d’améliorer la qualité des interventions à domicile ont été prises dès 2015 (via la revalorisation des salaires des aides à domicile). Enfin, la loi consacre la reconnaissance du rôle des aidants proches et du droit au répit : une aide annuelle d’au plus 500 € permettra de financer le recours à un hébergement temporaire, un accueil de jour ou de nuit ou un renforcement de l’aide à domicile.
 
@@ -141,7 +137,6 @@ L’offre d’accueil des personnes handicapées a fortement progressé ces dern
 
 <!-- p. 7 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 7 -->
 
 Toutefois, malgré un certain rattrapage de l’offre d’accueil, en particulier en faveur des adultes handicapés, des disparités territoriales subsistent (indicateur n°2-1, cf. graphique). Elles demeurent plus élevées sur le champ des adultes handicapés, même si elles tendent à diminuer avec un rééquilibrage par des créations de places en maisons d’accueil spécialisées (MAS) et foyers d’accueil médicalisés (FAM) ainsi qu’avec le développement de services (soins à domicile, accompagnement médico-social).
 
@@ -215,7 +210,6 @@ La part des dispositifs qui favorisent le maintien à domicile des personnes âg
 
 <!-- p. 8 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 8 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 Prolonger cette évolution au cours des prochaines années constitue un enjeu majeur, afin que la proportion de personnes âgées bénéficiaires de l’allocation personnalisée d’autonomie vivant à domicile augmente (59 % en 2014, indicateur n°3-3). Globalement, depuis 2005, si la part des bénéficiaires de l’APA à domicile est stable, elle a crû pour les degrés de dépendance modérée (GIR 3 et 4), mais est en diminution pour les cas de dépendance lourde (GIR 1 et 2 cf. graphique ci-après).
 
@@ -271,7 +265,6 @@ En matière de financement des établissements médico-sociaux accueillant des p
 
 <!-- p. 9 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 9 -->
 
 L’OGD pour 2016 a été fixé par arrêté à 19,5 Md€.
 
@@ -307,14 +300,11 @@ Les responsables administratifs portant à titre principal les politiques sous-j
 
 <!-- p. 13 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 13 -->
 
 ## LISTE DES INDICATEURS DE CADRAGE
 
-## ET DES PRODUCTEURS TECHNIQUES
-
 <!-- tableau id=p013-t144 pages=13 -->
-ET DES PRODUCTEURS TECHNIQUES
+- **Titre** : ET DES PRODUCTEURS TECHNIQUES
 
 | Indicateur | Producteurs techniques |
 | --- | --- |
@@ -330,7 +320,6 @@ ET DES PRODUCTEURS TECHNIQUES
 
 <!-- p. 14 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 14 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°1 : Évaluation de la population concernée par un handicap
 
@@ -366,12 +355,9 @@ Les personnes de 60 ans et plus sont proportionnellement les plus nombreuses à 
 
 <!-- p. 15 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 15 -->
-
-#### Caractérisation des différents types de population ayant des incapacités
 
 <!-- tableau id=p015-t072 pages=15 -->
-Caractérisation des différents types de population ayant des incapacités
+- **Titre** : Caractérisation des différents types de population ayant des incapacités
 
 | Groupe de population | Caractérisation du groupe | Effectifs de 16 ans et plus (en milliers) | Effectifs de 60 ans et plus (en milliers) |
 | --- | --- | --- | --- |
@@ -383,9 +369,9 @@ Caractérisation des différents types de population ayant des incapacités
 | › 5 | Personnes qui déclarent une limitation fonctionnelle mais pas de limitation depuis au moins 6 mois pour raison de santé ni de restriction dans les activités du quotidien. | 5 395 | 2 316 |
 | › 6 | Personnes qui déclarent une limitation depuis au moins 6 mois pour raison de santé mais pas de limitation fonctionnelle ni de restriction dans les activités du quotidien. | 977 | 329 |
 | 7 | Personnes qui déclarent une restriction dans les activités du quotidien mais pas de limitation depuis au moins 6 mois pour raison de santé ni de limitation fonctionnelle. | 229 | 128 |
-<!-- /tableau -->
 
-Source : Enquête Handicap-Santé, volet ménages (HSM – 2008, INSEE).
+- **Source** : Enquête Handicap-Santé, volet ménages (HSM – 2008, INSEE).
+<!-- /tableau -->
 
 Précisions méthodologiques L’enquête Handicap-Santé, dont la maitrise d’ouvrage a été assurée par l’INSEE et la DREES, a été réalisée en 2008 auprès de personnes de tous âges vivant en ménages ordinaires (HSM) et en 2009 auprès de personnes hébergées en structure spécialisée dans l’accueil de personnes âgées, handicapées ou en grandes difficultés sociales (HSI). Les présents résultats concernent le champ de la population vivant en domicile ordinaire et âgée d’au moins 16 ans. Ils sont issus de l’exploitation du volet HSM de l’enquête. Les sept populations présentées ont été déterminées par comparaison de trois indicateurs :
 
@@ -397,7 +383,6 @@ Précisions méthodologiques L’enquête Handicap-Santé, dont la maitrise d’
 
 <!-- p. 16 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 16 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Sous-indicateur n°1-2 : Effectifs de bénéficiaires des différents types d’aides
 
@@ -461,7 +446,6 @@ L’allocation personnalisée d’autonomie (APA), s’adresse aux personnes âg
 
 <!-- p. 17 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 17 -->
 
 <!-- tableau id=p017-t055 pages=17 -->
 |  |  | Conditions d’accès | Conditions d’accès | Conditions d’accès | Conditions d’accès | Type d’aide | Montant variable selon les ressources |  | Montant | Prestations complémentaires | Financeur |
@@ -484,7 +468,6 @@ Précisions méthodologiques La description des aides présentées dans cet indi
 
 <!-- p. 18 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 18 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°2 : Nombre de personnes percevant une pension d’invalidité et dépenses d’invalidité par régime
 
@@ -538,7 +521,6 @@ Les dépenses totales d’invalidité tous régimes s’élèvent à 6,6 Md€ e
 
 <!-- p. 19 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 19 -->
 
 #### Évolution des effectifs de bénéficiaires de pensions d’invalidité, sur la période 2003-2015
 
@@ -604,7 +586,6 @@ Concernant le régime général, à compter de 2011, la réforme des retraites d
 
 <!-- p. 20 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 20 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 Précisions méthodologiques
 
@@ -638,7 +619,6 @@ La structure des pensionnées d’invalidité par catégorie (du régime génér
 
 <!-- p. 21 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 21 -->
 
 ### Indicateur n°3 : Évolution et répartition du nombre de bénéficiaires de l'allocation personnalisée d'autonomie (APA)
 
@@ -686,7 +666,6 @@ Depuis 2006, la structure des bénéficiaires par GIR est stable. En 2014, 9 % d
 
 <!-- p. 22 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 22 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 #### Évolution du nombre de bénéficiaires de l’APA au 31 décembre, par GIR, de 2002 à 2014
 
@@ -726,7 +705,6 @@ Sources : DREES, enquête Bénéficiaires de l’aide sociale départementale 20
 
 <!-- p. 23 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 23 -->
 
 Précisions méthodologiques La grille AGGIR (autonomie gérontologique, groupe iso-ressources) évalue la dépendance des personnes âgées en termes de niveau de demande de soins requis (appelé groupe iso-ressources (GIR)). Elle s'appuie sur le constat d’activités de la vie quotidienne que la personne est en mesure ou non d'effectuer seule. La grille comporte 10 items ou « variables discriminantes » (la cohérence, l'orientation, la toilette, l'habillage, l'alimentation, l'élimination urinaire et fécale, les transferts, les déplacements à l'intérieur et à l'extérieur du logement et la communication à distance). Un algorithme classe, à partir des combinaisons de réponse, les personnes âgées en six niveaux de perte d'autonomie, des plus aux moins dépendants :
 
@@ -750,7 +728,6 @@ DREES, n°942, novembre 2015.
 
 <!-- p. 24 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 24 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°4 : Bénéficiaires de la prestation de compensation du handicap (PCH), de l’allocation compensatrice pour tierce personne (ACTP), de l'allocation d'éducation de l'enfant handicapé (AEEH)
 
@@ -806,7 +783,6 @@ Les bénéficiaires de l’ACTP ou de la PCH peuvent choisir de conserver ces pr
 
 <!-- p. 25 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 25 -->
 
 #### Évolution du nombre de bénéficiaires de la PCH et de l’ACTP entre 2004 et 2014, selon l’âge
 
@@ -844,7 +820,6 @@ Les disparités constatées peuvent être liées à plusieurs facteurs. D’une 
 
 <!-- p. 26 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 26 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 Précisions méthodologiques Créée par la loi du 11 février 2005, et entrée en vigueur le 1er janvier 2006, la prestation de compensation (PCH) est une aide personnalisée, visant à financer les besoins de compensation des personnes handicapées au regard de leur projet de vie. Il est possible de bénéficier de la prestation à domicile ou en établissement (réduite à 10 % dans ce cas). Cette prestation comprend cinq éléments : les aides humaines (élément 1), les aides techniques (élément 2), l’aménagement du logement, du véhicule et les surcoûts éventuels liés aux frais de transport (élément 3), les charges spécifiques ou exceptionnelles (élément 4), les aides animalières (élément 5). La PCH vise à remplacer l’allocation compensatrice pour tierce personne (ACTP), créée par la loi du 30 juin 1975 et destinée aux personnes handicapées ayant besoin de l'aide d'une personne pour les actes essentiels de la vie. L’ACTP concerne les personnes âgées d’au moins 20 ans (ou d’au moins 16 ans si la personne n'est plus considérée à la charge de ses parents au sens des prestations familiales), dont le taux d’incapacité est supérieur ou égal à 80 %. Elle est peut être versée à domicile et en établissement (également réduite à 10 %). Lorsqu’une personne bénéficiaire de la PCH ou de l’ACTP dépasse les 60 ans, elle peut choisir de conserver cette prestation ou de bénéficier de l’APA lors du renouvellement de ses droits. La PCH a été étendue aux enfants et adolescents handicapés de 0 à 20 ans pour tous les éléments depuis le 1er avril 2008. L’enfant doit bénéficier d’un complément de l'allocation d’éducation de l’enfant handicapé (’AEEH) et répondre aux mêmes critères d’éligibilité de la PCH que les adultes. Lorsque l’enfant est éligible à la PCH, les parents peuvent choisir entre le complément d’AEEH et la PCH. (cf. indicateur de cadrage n°4-3) Pour suivre statistiquement la montée en charge de la PCH, on peut recourir à plusieurs indicateurs :
 
@@ -866,16 +841,13 @@ Précisions méthodologiques Créée par la loi du 11 février 2005, et entrée 
 
 <!-- p. 27 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 27 -->
 
 ### Sous-indicateur n°4-2 : Contenu de la prestation de compensation du handicap
 
 La prestation de compensation du handicap (PCH) possède la particularité d’être composée de cinq éléments : les aides humaines (élément 1), les aides techniques (élément 2), l’aménagement du logement, du véhicule et les surcoûts éventuels liés aux frais de transport (élément 3), les charges spécifiques ou exceptionnelles (élément 4) et les aides animalières (élément 5). En analysant les décisions relatives à la PCH, prises par la commission départementale des droits et de l’autonomie des personnes handicapées (CDAPH), on obtient la composition moyenne du contenu de la prestation en termes de volumes et en termes de montants attribués.
 
-#### Répartition au sein de la prestation, en nombre d’éléments attribués en 2015
-
 <!-- tableau id=p027-t193 pages=27 -->
-Répartition au sein de la prestation, en nombre d’éléments attribués en 2015
+- **Titre** : Répartition au sein de la prestation, en nombre d’éléments attribués en 2015
 
 |  | Éléments de la PCH * | Répartition des éléments de la PCH attribués – en % |
 | --- | --- | --- |
@@ -904,7 +876,6 @@ L’évolution du contenu de la prestation est en outre à rapprocher des chiffr
 
 <!-- p. 28 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 28 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 #### Évolution des montants moyens attribués par la CDAPH par élément de la PCH1
 
@@ -994,7 +965,6 @@ Précisions méthodologiques Tous les mois, depuis 2006, date de l’entrée en 
 
 <!-- p. 29 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 29 -->
 
 ### Sous-indicateur n°4-3 : Nombre de bénéficiaires de l’allocation d’éducation de l’enfant handicapé (AEEH) par complément
 
@@ -1040,7 +1010,6 @@ La seconde hausse significative, (2011-2012) provient également d’un changeme
 
 <!-- p. 30 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 30 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 Depuis 2002, six compléments à l’allocation de base ont été créés, attribués selon un barème reflétant d’une part le coût que représente le handicap de l’enfant pour la famille et, d’autre part, la perte de revenu induite par la cessation ou la réduction d’activité professionnelle des parents ou le cout supplémentaire lié à l’embauche d’une tierce personne. Environ 36 % des allocataires de l’AEEH ont bénéficié de compléments en 2015.
 
@@ -1090,12 +1059,9 @@ Depuis le 1er avril 2008, si un droit au complément de l’AEEH est reconnu, le
 
 <!-- p. 31 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 31 -->
-
-#### Barème de l’AEEH en vigueur au 1er avril 2016
 
 <!-- tableau id=p031-t072 pages=31 -->
-Barème de l’AEEH en vigueur au 1er avril 2016
+- **Titre** : Barème de l’AEEH en vigueur au 1er avril 2016
 
 | Montants | AEEH › en % de la BMAF(1) | AEEH › Montant mensuel au 01/04/2016 | Majoration parent isolé › en % de la BMAF(1) | Majoration parent isolé › Montant mensuel au 01/04/2016 |
 | --- | --- | --- | --- | --- |
@@ -1106,15 +1072,14 @@ Barème de l’AEEH en vigueur au 1er avril 2016
 | ›› Complément 4 | 142,57 % | 579,72 € | 57 % | 231,54 € |
 | ›› Complément 5 | 182,21 % | 740,90 € | 73 % | 296,53 € |
 | ›› Complément 6 | MTP (2) | 1 104,18 € | 107 % | 434,64 € |
-<!-- /tableau -->
 
-Source : CNAF (barème en vigueur au le 01/04/2016). (1) La BMAF est la base mensuelle de calcul des allocations familiales qui sert à fixer le montant des prestations familiales, elle est fixée à 406,62 € depuis le 01/04/2016. (2) Majoration pour tierce personne. Lecture : un parent élevant seul son enfant handicapé bénéficiant d’un complément de type 4 percevra 941,61 € mensuels.
+- **Source** : CNAF (barème en vigueur au le 01/04/2016). (1) La BMAF est la base mensuelle de calcul des allocations familiales qui sert à fixer le montant des prestations familiales, elle est fixée à 406,62 € depuis le 01/04/2016. (2) Majoration pour tierce personne. Lecture : un parent élevant seul son enfant handicapé bénéficiant d’un complément de type 4 percevra 941,61 € mensuels.
+<!-- /tableau -->
 
 Précisions méthodologiques Le dénombrement des familles et enfants bénéficiaires de l’AEEH est centralisé par la CNAF qui le restitue dans ses publications périodiques. A noter que le nombre de familles comptabilisé est nécessairement inférieur à celui du nombre d’enfants, une famille pouvant compter plusieurs enfants handicapés. Les données de bénéficiaires présentées dans cet indicateur sont issues de la CNAF et couvrent l’ensemble des régimes de sécurité sociale à l’exception des régimes agricoles sur le champ France entière. Les commissions des droits et de l’autonomie des personnes en situation de handicap (CDAPH) au sein des maisons départementales des personnes handicapées (MDPH) sont en charge des décisions d’attribution de l’AEEH, de ses compléments et de la PCH. Les CAF interviennent ensuite pour le versement de l’AEEH auprès des familles. La PCH est versée par le conseil général.
 
 <!-- p. 32 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 32 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°5 : Dépenses de protection sociale liées à la compensation de la perte d’autonomie des personnes âgées et handicapées et répartition par financeur
 
@@ -1157,7 +1122,7 @@ Personnes âgées dépendantes
 Etat Sécurité sociale CNSA Départements AGEFIPH FIPH
 
 <!-- tableau id=p032-t309 pages=32 -->
-Sources : DSS, DGCS, DGFIP, CNSA, Drees et AGEFIPH/FIPHFP
+- **Titre** : Sources : DSS, DGCS, DGFIP, CNSA, Drees et AGEFIPH/FIPHFP
 
 |  | Dépenses en faveur des personnes âgées dépendantes (en millions d'euros) | 2015 |
 | --- | --- | --- |
@@ -1190,7 +1155,6 @@ Sources : DSS, DGCS, DGFIP, CNSA, Drees et AGEFIPH/FIPHFP
 
 <!-- p. 33 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 33 -->
 
 <!-- tableau id=p033-t055 pages=33 -->
 |  | Dépenses en faveur des personnes handicapées (en millions d'euros) | 2015 |
@@ -1243,7 +1207,6 @@ La Caisse nationale de solidarité pour l’autonomie (CNSA), établissement pub
 
 <!-- p. 34 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 34 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 Par ailleurs, l’Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées (AGEFIPH) et le fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) interviennent pour promouvoir l’insertion professionnelle des personnes handicapées à hauteur de 2 % des dépenses en faveur de cette population.
 
@@ -1253,7 +1216,6 @@ Précisions méthodologiques Les sommes allouées à la protection sociale des p
 
 <!-- p. 35 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et disp -->
 
 ### Indicateur n°6 : Offre d’équipem
 
@@ -1401,7 +1363,6 @@ positifs gérés par la CNSA" • 35
 
 <!-- p. 36 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 36 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 Le programme pluriannuel de création de places pour un accompagnement tout au long de la vie des personnes handicapées (2008-2012) prévoyait ainsi la création de 12 250 places pour les enfants et 29 200 pour les adultes (auxquelles s’ajoutent 10 000 places d’établissements et services d’aides par le travail financées sur crédits d’État) soit 41 450 places. Le troisième plan Autisme entre 2013 et 2017 a permis l’autorisation de près de 6 600 places ainsi que l’installation d’environ 1 600 places. L’année 2015 se caractérise par une accélération significative de sa mise en œuvre (plus de 1 000 places autorisées et 1 500 places installées). Au total près de 35 200 places nouvelles étaient installées fin 2015. Ce programme continuera donc de produire des effets jusqu’en 2016.
 
@@ -1419,7 +1380,6 @@ Source : FINESS, traitements CNSA, INSEE.
 
 <!-- p. 37 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 37 -->
 
 Sur le secteur des enfants handicapés, un faible nombre de départements ont vu leur taux d’équipement baisser par rapport à 2004. Près de deux tiers des départements présentent néanmoins en 2015 un taux d’équipement supérieur à la moyenne. Ce phénomène de diminution du taux d’équipement peut avoir plusieurs explications : une plus faible progression de l’offre couplée à une démographie particulièrement dynamique dans certains départements, des opérations de création de places en internat (plus chères et donc moins nombreuses mais répondant à des besoins spécifiques), ou enfin la réduction progressive des places occupées par des enfants en provenance d’autres régions qui ont désormais la capacité d’offrir une solution à proximité du domicile de leurs ressortissants.
 
@@ -1433,7 +1393,6 @@ Précisions méthodologiques : Les lits ou places des structures bénéficiant d
 
 <!-- p. 38 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 38 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°7 : Offre d’équipements et de services en faveur des personnes âgées
 
@@ -1525,7 +1484,6 @@ En 2015, le nombre de places en établissements et services pour personnes âgé
 
 <!-- p. 39 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 39 -->
 
 Le nombre de places installées, en sensible hausse depuis 2006, a augmenté d'environ 125 000 en 2015 principalement sous l’impulsion du plan solidarité grand âge (PSGA) 2006-2012 qui prévoyait initialement le financement de 98 000 places nouvelles sur la période (42 500 places en EHPAD, 36 000 places de SSIAD, 19 500 places d’accueil de jour et d’hébergement temporaire).
 
@@ -1541,7 +1499,6 @@ Après une baisse constatée jusqu’en 2007 (liée à une progression plus fort
 
 <!-- p. 40 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 40 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 #### Nombre d’actes infirmiers de soins (AIS) pour 1000 habitants âgés de plus de 75 ans par département en 2015
 
@@ -1559,7 +1516,6 @@ Précisions méthodologiques On distingue parmi les structures bénéficiant d�
 
 <!-- p. 41 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 41 -->
 
 ### Indicateur n°8 : Nombre de personnes suivies pour la maladie d’Alzheimer, la maladie de Parkinson et la sclérose en plaques
 
@@ -1570,7 +1526,7 @@ Les maladies neuro-dégénératives sont des affections très souvent invalidant
 S’agissant du nombre de personnes touchées, les données disponibles sont de deux types : celles relatives à la prise en charge, fournies par la CNAMTS, et celles évaluant le nombre de personnes malades. Les écarts entre ces deux types d’indicateurs sont parfois importants, ce qui s’explique notamment par un sous-diagnostic de ces maladies et par différents phénomènes de codage qui ne permettent pas de repérer facilement les malades. Dans le cadre du suivi du PMND, il est envisagé d’engager un travail sur ce sujet afin de s’accorder sur des données reconnues par tous. Les données CNAMTS ont été établies sur la base d’une méthodologie précise et robuste. A ce stade, ce sont donc les données retenues ici. Le travail nécessaire pour produire ces données étant important, les dernières données actuellement disponibles sont celles de 2013. S’agissant la maladie d’Alzheimer, d’après les estimations de l’assurance maladie basées sur les consommations de soins, le nombre de personnes prises en charge par le régime général s’élevait à 507 100 en 2013, un nombre nettement inférieur à celui de l’ensemble des personnes touchées, compris entre 762 500 et 880 000 personnes selon des estimations européennes pour 2013.
 
 <!-- tableau id=p041-t373 pages=41 -->
-On estime à 195 000 le nombre de personnes traitées pour la maladie de Parkinson et à 84 900 celles traitées pour la sclérose en plaques.
+- **Titre** : On estime à 195 000 le nombre de personnes traitées pour la maladie de Parkinson et à 84 900 celles traitées pour la sclérose en plaques.
 
 | Nombre de personnes prises en charge pour la maladie d’Alzheimer, la maladie de Parkinson, la sclérose en plaques | 2013 |
 | --- | --- |
@@ -1583,9 +1539,9 @@ On estime à 195 000 le nombre de personnes traitées pour la maladie de Parkins
 | Sclérose en plaques | 84 900 |
 | dont femmes | 61 900 |
 | dont hommes | 23 000 |
-<!-- /tableau -->
 
-Source : SNIIRAM, régime général et sections locales mutualistes.
+- **Source** : SNIIRAM, régime général et sections locales mutualistes.
+<!-- /tableau -->
 
 En moyenne la maladie d’Alzheimer touche des personnes âgées, avec une moyenne d’âge s’établissant à 83 ans et plus de 88 % sont âgés de plus de 75 ans. Les femmes représentent plus de 70 % des personnes atteintes.
 
@@ -1607,7 +1563,6 @@ Le pilotage du Plan maladies neuro-dégénératives est confié à une équipe p
 
 <!-- p. 42 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 42 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 Précisions méthodologiques La CNAMTS, estime le nombre de personnes prises en charge au titre de ces pathologies à partir des données de remboursement de l’assurance maladie (base SNIIRAM). Plus précisément, les malades sont identifiés de la manière suivante. Maladie d’Alzheimer : personne ayant une ALD au cours de l’année n avec code CIM-10 de démences et/ou personnes ayant reçu 3 délivrances de 3 médicaments spécifiques Alzheimer au cours de l’année n et / ou personnes hospitalisées pour maladie d’Alzheimer et autres démences au cours des années n à n-4 (PMSI –MCO) et /ou personnes hospitalisées pour maladie d’Alzheimer ou autres démences au cours des années n à n-4 en psychiatrie. Maladie de Parkinson : personne ayant une ALD au cours de l’année n avec code CIM-10 de maladie de Parkinson et/ou personnes ayant reçu 3 délivrances de 3 médicaments spécifiques de la maladie de Parkinson au cours de l’année n et / ou personnes hospitalisées pour maladie de Parkinson au cours des années n à n-4 (PMSI –MCO). Sclérose en plaques : personne ayant une ALD au cours de l’année n avec code CIM-10 de sclérose en plaques n et / ou personnes hospitalisées pour une sclérose en plaques au cours des années n à n-4 (PMSI –MCO).
 
@@ -1617,12 +1572,9 @@ Précisions méthodologiques La CNAMTS, estime le nombre de personnes prises en 
 
 <!-- p. 45 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 45 -->
-
-## LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
 
 <!-- tableau id=p045-t117 pages=45 -->
-LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
+- **Titre** : LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
 
 | Objectif | Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
 | --- | --- | --- | --- | --- |
@@ -1641,7 +1593,6 @@ LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
 
 <!-- p. 46 -->
 <!-- entete-page: Obj ectif n°1 : Assurer un ni veau de vi e adapté aux personnes invalides PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 46 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°1-1 : Nombre et proportion de titulaires de pensions d’invalidité bénéficiant de l’allocation du Fonds spécial d’invalidité (FSI)
 
@@ -1658,7 +1609,7 @@ Catégorie 2 : « invalides absolument incapables d’exercer une profession que
 Catégorie 3 : « invalides qui, étant absolument incapables d’exercer une profession, sont, en outre, dans l’obligation d’avoir recours à l’assistance d’une tierce personne pour effectuer les actes ordinaires de la vie » ; le montant de la pension est calculé de façon identique à celui des pensionnés de deuxième catégorie, augmenté au titre de la majoration pour tierce personne (soit au total 1 386,12 € par mois au 1er avril 2016).
 
 <!-- tableau id=p046-t455 pages=46 -->
-Résultats : le nombre des bénéficiaires du FSI et leur part, par catégorie de pension, dans l’ensemble des pensionnés d’invalidité sont retracés dans le tableau suivant.
+- **Titre** : Résultats : le nombre des bénéficiaires du FSI et leur part, par catégorie de pension, dans l’ensemble des pensionnés d’invalidité sont retracés dans le tableau suivant.
 
 | P i enson | 2009 › Eff. | 2009 › % | 2010 › Eff. | 2010 › % | 2011 › Eff. | 2011 › % | 2012 › Eff. | 2012 › % | 2013 › Eff. | 2013 › % | 2014 › Eff. | 2014 › % | 2015 › Eff. | 2015 › % | Ob if ject |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,9 +1618,9 @@ Résultats : le nombre des bénéficiaires du FSI et leur part, par catégorie d
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Diminution |
 | 3ème catégorie | 3 500 | 21 % | 3 500 | 21 % | 3 100 | 20 % | 2 900 | 19 % | 2 900 | 18 % | 2 600 | 17 % | 2 600 | 17 % |  |
 | Total* | 83 700 | 14 % | 79 000 | 13 % | 74 600 | 13 % | 72 500 | 12 % | 71 200 | 11 % | 69 000 | 10 % | 68 300 | 10 % |  |
-<!-- /tableau -->
 
-Source : CNAMTS (DSES) - données France métropolitaine. * Les effectifs totaux incluent d’autres pensions (essentiellement les pensions des conjoints survivants) en plus des principales que sont celles de 1re, 2e et 3e catégorie. Lecture : En 2015, le nombre de bénéficiaires de l’ASI de 1ère catégorie s’élevait à 9 9000 personnes. Ceux-ci représentent près de 6 % des bénéficiaires d’une pension d’invalidité de 1ère catégorie.
+- **Source** : CNAMTS (DSES) - données France métropolitaine. * Les effectifs totaux incluent d’autres pensions (essentiellement les pensions des conjoints survivants) en plus des principales que sont celles de 1re, 2e et 3e catégorie. Lecture : En 2015, le nombre de bénéficiaires de l’ASI de 1ère catégorie s’élevait à 9 9000 personnes. Ceux-ci représentent près de 6 % des bénéficiaires d’une pension d’invalidité de 1ère catégorie.
+<!-- /tableau -->
 
 En moyenne, 10 % des personnes qui perçoivent une pension d’invalidité du régime général bénéficient de l’allocation supplémentaire du FSI en 2015, cette part est en constante diminution depuis 2009, où ils étaient 14 % à la recevoir. Cette tendance à la baisse s’observe sur chacune des trois catégories de pension, et de façon relativement uniforme (baisse de 3 à 4 points sur la période 2009-2015).
 
@@ -1677,7 +1628,6 @@ Les pensionnés de 1re catégorie sont moins fréquemment titulaires de l’allo
 
 <!-- p. 47 -->
 <!-- entete-page: Objectif n°1 :Assurer un niveau de vie adapté aux personnes invalides -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 47 -->
 
 Par ailleurs, l’ASI est plus fréquemment octroyée aux pensionnés de 3e catégorie (17 % des pensionnés de cette catégorie ont bénéficié de l’allocation supplémentaire en 2015 contre 11 % des pensionnés de 2e catégorie).
 
@@ -1701,7 +1651,6 @@ La pension d’invalidité n’est pas un droit définitif, elle peut être réd
 
 <!-- p. 48 -->
 <!-- entete-page: Obj ectif n°2 : Répondr e au besoin d’autonomi e des personnes handicapées PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 48 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°2-1 : Écarts d'équipements interrégionaux et interdépartementaux en établissements et services médico-sociaux pour adultes et enfants handicapés
 
@@ -1725,9 +1674,9 @@ Résultats : les disparités d’équipement concernant les établissements et s
 | › Médiane des départements | 9,4 | 9,5 | 9,6 | 9,9 | 9,9 | 10,3 | 10,2 | 10,2 | 10,3 | 10,3 |  |
 | › Médiane des régions | 9,6 | 9,6 | 9,9 | 9,9 | 9,8 | 10,1 | 10,2 | 10,3 | 10,5 | 10,6 |  |
 | › Moyenne nationale | 8,7 | 8,8 | 8,9 | 9,1 | 9,1 | 9,3 | 9,3 | 9,4 | 9,4 | 9,5 |  |
-<!-- /tableau -->
 
-Source : FINESS 2006-2014, traitements CNSA. Champ : France métropolitaine. Lecture : en 2015, on compte en moyenne sur la France métropolitaine (hors DOM) 9,5 places en établissements et services pour 1 000 enfants ; la moitié des départements dispose d’au moins 10,3 places pour 1 000 enfants. On observe une dispersion des taux d’équipement de 17,8 % autour de la moyenne nationale pour les régions et de 30,5 % autour de la moyenne nationale si l’on considère les départements.
+- **Source** : FINESS 2006-2014, traitements CNSA. Champ : France métropolitaine. Lecture : en 2015, on compte en moyenne sur la France métropolitaine (hors DOM) 9,5 places en établissements et services pour 1 000 enfants ; la moitié des départements dispose d’au moins 10,3 places pour 1 000 enfants. On observe une dispersion des taux d’équipement de 17,8 % autour de la moyenne nationale pour les régions et de 30,5 % autour de la moyenne nationale si l’on considère les départements.
+<!-- /tableau -->
 
 <!-- tableau id=p048-t515 pages=48 -->
 |  | Écarts d’équipements en euros pour 1000 enfants › 2006 | Écarts d’équipements en euros pour 1000 enfants › 2007 | Écarts d’équipements en euros pour 1000 enfants › 2008 | Écarts d’équipements en euros pour 1000 enfants › 2009 | Écarts d’équipements en euros pour 1000 enfants › 2010 | Écarts d’équipements en euros pour 1000 enfants › 2011 | Écarts d’équipements en euros pour 1000 enfants › 2012 | Écarts d’équipements en euros pour 1000 enfants › 2013 | Écarts d’équipements en euros pour 1000 enfants › 2014 | Écarts d’équipements en euros pour 1000 enfants › 2015 | Objectif |
@@ -1737,9 +1686,9 @@ Source : FINESS 2006-2014, traitements CNSA. Champ : France métropolitaine. Lec
 | › Médiane des départements | 332 | 337 | 356 | 377 | 392 | 384 | 394 | 401 | 405 | 407 |  |
 | › Médiane des régions | 342 | 357 | 367 | 383 | 401 | 400 | 400 | 393 | 408 | 418 |  |
 | › Moyenne nationale | 317 | 331 | 343 | 361 | 369 | 366 | 366 | 377 | 381 | 383 |  |
-<!-- /tableau -->
 
-Source : CNSA/CNAMTS, dépenses de l’assurance maladie concernant les ESMS pour les personnes handicapées, en euros pour 1 000 enfants. Champ : France métropolitaine. Lecture : en 2015, l’effort financier moyen de l’assurance maladie sur le champ des ESMS est de 383 € pour 1 000 enfants ; la moitié des départements dépense au moins 407 € pour 1 000 enfants. On observe une dispersion de la dépense en euros pour 1 000 enfants de 18,3 % autour de la moyenne nationale pour les régions et de 41,7 % autour de la moyenne nationale si l’on considère les départements.
+- **Source** : CNSA/CNAMTS, dépenses de l’assurance maladie concernant les ESMS pour les personnes handicapées, en euros pour 1 000 enfants. Champ : France métropolitaine. Lecture : en 2015, l’effort financier moyen de l’assurance maladie sur le champ des ESMS est de 383 € pour 1 000 enfants ; la moitié des départements dépense au moins 407 € pour 1 000 enfants. On observe une dispersion de la dépense en euros pour 1 000 enfants de 18,3 % autour de la moyenne nationale pour les régions et de 41,7 % autour de la moyenne nationale si l’on considère les départements.
+<!-- /tableau -->
 
 #### Analyse des disparités des capacités d’accueil
 
@@ -1747,7 +1696,6 @@ Les écarts interdépartementaux sont en légère baisse sur la période 2006-20
 
 <!-- p. 49 -->
 <!-- entete-page: Objectif n°2 :Répondre au besoin d’autonomie des personnes handicapées -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 49 -->
 
 En dynamique, l’évolution des écarts territoriaux dans les champs des enfants et des adultes handicapés depuis 2007 ne repose pas sur les mêmes leviers d’action. Pour les enfants handicapés, secteur où l’offre est beaucoup moins dispersée que pour les adultes, la répartition des moyens, essentiellement en SESSAD, permet de corriger significativement les déséquilibres observés entre les régions/départements. On rappelle que le programme 2008-2012 de création de places destinait environ 30 % des créations en faveur des enfants.
 
@@ -1773,7 +1721,6 @@ Les dépenses d’assurance maladie sont fournies par l’agence comptable de la
 
 <!-- p. 50 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 50 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Sous-indicateur n°2-1-2 : Écarts d’équipements interrégionaux et interdépartementaux en nombre de places et en euros pour 1000 adultes
 
@@ -1795,9 +1742,9 @@ Résultats : les disparités d’équipement concernant les établissements et s
 | › Médiane des départements | 1,2 | 1,4 | 1,6 | 1,8 | 2,0 | 2,1 | 2,2 | 2,3 | 2,4 | 2,5 |  |
 | › Médiane des régions | 1,3 | 1,5 | 1,7 | 1,8 | 2,0 | 2,1 | 2,1 | 2,2 | 2,3 | 2,5 |  |
 | › Moyenne nationale | 1,3 | 1,5 | 1,6 | 1,8 | 1,9 | 2,0 | 2,1 | 2,2 | 2,3 | 2,4 |  |
-<!-- /tableau -->
 
-Source : FINESS, traitements CNSA, INSEE. Champ : France métropolitaine. Lecture : en 2015, on compte en moyenne sur la France métropolitaine (hors DOM) 2,4 places en établissements et services pour 1 000 adultes ; la moitié des départements dispose d’au moins 2,5 places pour 1 000 adultes. On observe une dispersion des taux d’équipement de 26,3 % autour de la moyenne nationale pour les régions et de 72,7 % autour de la moyenne nationale si l’on considère les départements.
+- **Source** : FINESS, traitements CNSA, INSEE. Champ : France métropolitaine. Lecture : en 2015, on compte en moyenne sur la France métropolitaine (hors DOM) 2,4 places en établissements et services pour 1 000 adultes ; la moitié des départements dispose d’au moins 2,5 places pour 1 000 adultes. On observe une dispersion des taux d’équipement de 26,3 % autour de la moyenne nationale pour les régions et de 72,7 % autour de la moyenne nationale si l’on considère les départements.
+<!-- /tableau -->
 
 <!-- tableau id=p050-t488 pages=50 -->
 |  | Écarts d’équipements en euros pour 1000 adultes › 2006 | Écarts d’équipements en euros pour 1000 adultes › 2007 | Écarts d’équipements en euros pour 1000 adultes › 2008 | Écarts d’équipements en euros pour 1000 adultes › 2009 | Écarts d’équipements en euros pour 1000 adultes › 2010 | Écarts d’équipements en euros pour 1000 adultes › 2011 | Écarts d’équipements en euros pour 1000 adultes › 2012 | Écarts d’équipements en euros pour 1000 adultes › 2013 | Écarts d’équipements en euros pour 1000 adultes › 2014 | Écarts d’équipements en euros pour 1000 adultes › 2015 | Objectif |
@@ -1807,9 +1754,9 @@ Source : FINESS, traitements CNSA, INSEE. Champ : France métropolitaine. Lectur
 | › Médiane des départements | 56 | 59 | 64 | 64 | 75 | 82 | 89 | 92 | 97 | 99 |  |
 | › Médiane des régions | 52 | 57 | 61 | 61 | 73 | 77 | 83 | 89 | 92 | 98 |  |
 | › Moyenne nationale | 53 | 57 | 62 | 66 | 73 | 80 | 85 | 89 | 94 | 97 |  |
-<!-- /tableau -->
 
-Sources : CNSA/CNAMTS, dépenses de l’assurance maladie concernant les ESMS pour les personnes handicapées, Insee. Champ : France métropolitaine. Lecture : en 2015, l’effort financier moyen de l’assurance maladie sur le champ des ESMS est de 97 € pour 1 000 adultes ; la moitié des départements dépense au moins 99 € pour 1 000 adultes. On observe une dispersion de la dépense en euros pour 1 000 adultes de 27,6 % autour de la moyenne nationale pour les régions et de 103,3 % autour de la moyenne nationale si l’on considère les départements.
+- **Source** : CNSA/CNAMTS, dépenses de l’assurance maladie concernant les ESMS pour les personnes handicapées, Insee. Champ : France métropolitaine. Lecture : en 2015, l’effort financier moyen de l’assurance maladie sur le champ des ESMS est de 97 € pour 1 000 adultes ; la moitié des départements dépense au moins 99 € pour 1 000 adultes. On observe une dispersion de la dépense en euros pour 1 000 adultes de 27,6 % autour de la moyenne nationale pour les régions et de 103,3 % autour de la moyenne nationale si l’on considère les départements.
+<!-- /tableau -->
 
 #### Analyse des disparités des capacités d’accueil
 
@@ -1817,7 +1764,6 @@ Les indicateurs de dispersion mettent en évidence une situation inégalement r�
 
 <!-- p. 51 -->
 <!-- entete-page: Objectif n°2 :Répondre au besoin d’autonomie des personnes handicapées -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 51 -->
 
 En dynamique, l’évolution des écarts territoriaux depuis 2006 ne repose pas sur les mêmes leviers d’action s’agissant des enfants handicapés et des adultes. Pour les adultes handicapés, le rééquilibrage s’opère progressivement, étant donné le point de départ initial, par des créations de places de MAS-FAM et le développement des services (SAMSAH-SSIAD).
 
@@ -1845,7 +1791,6 @@ Les dépenses d’assurance maladie, fournies par l’agence comptable de la CNA
 
 <!-- p. 52 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 52 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°2-2 : Part des services dans les structures médico-sociales pour personnes handicapées
 
@@ -1873,9 +1818,9 @@ Résultats : la part des services dans l’offre totale de places médico-social
 | Médiane des départements | 0,0 | 10,0 | 16,1 | 18,0 | 17,2 | 18,8 | 18,5 | 18,6 | 18,0 | 19,1 | services |
 | Écart interdépartemental | 175,7 % | 84,1 % | 66,1 % | 59,9 % | 55,1 % | 48,4 % | 47,7 % | 47,2 % | 45,6 % | 44,3 % |  |
 | Écart interrégional | 105,0 % | 58,4 % | 46,6 % | 44,0 % | 41,3 % | 39,4 % | 40,4 % | 43,1 % | 39,1 % | 37,1 % |  |
-<!-- /tableau -->
 
-Source : FINESS, traitements CNSA. Champ : France métropolitaine. SSIAD : Services de soins infirmier à domicile ; SAMSAH : Service d’accompagnement médico-social pour adultes handicapés. Lecture : pour les enfants handicapés, on compte en moyenne, sur la France métropolitaine (hors DOM) 32,9 % de places en services dans l’ensemble des places en établissements et services en 2015. La moitié des régions dispose d’au moins 33,0 % de places en services par rapport au total des places en établissements et services. On observe, pour les régions, une dispersion de la part des places en services, mesurée par le coefficient de variation, de 16,9 % autour de la moyenne nationale en 2015. Plus le coefficient de variation est élevé plus les valeurs sont dispersées autour de la moyenne - une diminution de l’écart type signifie donc une réduction des écarts territoriaux.
+- **Source** : FINESS, traitements CNSA. Champ : France métropolitaine. SSIAD : Services de soins infirmier à domicile ; SAMSAH : Service d’accompagnement médico-social pour adultes handicapés. Lecture : pour les enfants handicapés, on compte en moyenne, sur la France métropolitaine (hors DOM) 32,9 % de places en services dans l’ensemble des places en établissements et services en 2015. La moitié des régions dispose d’au moins 33,0 % de places en services par rapport au total des places en établissements et services. On observe, pour les régions, une dispersion de la part des places en services, mesurée par le coefficient de variation, de 16,9 % autour de la moyenne nationale en 2015. Plus le coefficient de variation est élevé plus les valeurs sont dispersées autour de la moyenne - une diminution de l’écart type signifie donc une réduction des écarts territoriaux.
+<!-- /tableau -->
 
 L’objectif de diversification de l’offre de services inscrit dans les plans nationaux connaît une traduction réelle sur l’ensemble du territoire depuis 2006. La part des services est toujours plus élevée dans le secteur des enfants handicapés, même si l’offre de services pour adultes a considérablement progressé depuis 2006.
 
@@ -1885,7 +1830,6 @@ Pour le secteur des adultes, le poids relatif des SAMSAH-SSIAD dans l’offre gl
 
 <!-- p. 53 -->
 <!-- entete-page: Objectif n°2 :Répondre au besoin d’autonomie des personnes handicapées -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 53 -->
 
 Construction de l’indicateur : pour les enfants handicapés, la part des services est mesurée en rapportant le nombre de places de SESSAD au nombre total de lits et places en établissements médico-sociaux pour enfants financés totalement ou partiellement par l’assurance maladie.
 
@@ -1903,7 +1847,6 @@ Le champ couvert par l’indicateur n’intègre pas les services d’accompagne
 
 <!-- p. 54 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 54 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°2-3 : Délai moyen de traitement de l'AEEH
 
@@ -1920,16 +1863,16 @@ Cette définition est « aménagée » en pratique. En effet, la date de recevab
 L’indicateur présenté majore donc le délai moyen de traitement réel des demandes.
 
 <!-- tableau id=p054-t507 pages=54 -->
-Résultats : le délai moyen de traitement des demandes d’AEEH est présenté dans le tableau ci-dessous :
+- **Titre** : Résultats : le délai moyen de traitement des demandes d’AEEH est présenté dans le tableau ci-dessous :
 
 |  | 2010 | 2012 | 2013 | 2014 | 2015 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement des demandes de l’AEEH (en nombre de mois) | 3,1 | 3,3 | 3,5 | 3,4 | 3,4 | Réduction |
 | Taille d’échantillon (nombre de MDPH) | 52 | 66 | 72 | 78 | 73 |  |
 | Dispersion (écart à la moyenne, en nombre de mois) |  | 0,97 | 1,08 | 1,1 | 1,04 |  |
-<!-- /tableau -->
 
-Source : CNSA, Résultats de l’enquête annuelle adressée aux MDPH. Données 2011 non disponibles.
+- **Source** : CNSA, Résultats de l’enquête annuelle adressée aux MDPH. Données 2011 non disponibles.
+<!-- /tableau -->
 
 En 2015, près de 3 mois et demi en moyenne sont nécessaires pour qu’une famille dispose de la décision de la CDAPH relative à la demande d’AEEH qu’elle a formulée. Trois mois et douze jours sont nécessaires en moyenne.
 
@@ -1941,7 +1884,6 @@ Ce délai est à nuancer pour au moins deux raisons :
 
 <!-- p. 55 -->
 <!-- entete-page: Objectif n°2 :Répondre au besoin d’autonomie des personnes handicapées -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 55 -->
 
 Moyennant les réserves décrites sur le calcul de l’indicateur et les délais administratifs incompressibles de l’instruction des demandes, les données montrent que 25 % des MDPH de l’échantillon ont un délai inférieur à 2,6 mois et 50 % ont un délai inférieur ou égal à 3,3 mois (soit 3 mois et neuf jours) ;
 
@@ -1955,7 +1897,6 @@ Précisions méthodologiques : les résultats sont déclaratifs. Chaque année, 
 
 <!-- p. 56 -->
 <!-- entete-page: Obj ectif n°3 : Répondr e au besoin d’autonomi e des personnes âgées PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 56 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°3-1 : Écarts d’équipements interrégionaux et interdépartementaux en nombre de places et en euros pour 1000 personnes âgées
 
@@ -1977,9 +1918,9 @@ Résultats : les disparités d’équipement concernant les établissements et s
 | › Médiane des départements | 132,0 | 129,6 | 127,8 | 131,1 | 132,9 | 133,1 | 131,9 | 132,6 | 133,1 | 133,4 |  |
 | › Médiane des régions | 131,9 | 130,5 | 129,8 | 130,5 | 131,5 | 130,7 | 129,7 | 129,5 | 129,5 | 128,8 |  |
 | › Moyenne nationale | 125,9 | 124,1 | 125,3 | 126,3 | 127,3 | 128,1 | 127,3 | 128,0 | 128,2 | 128,4 |  |
-<!-- /tableau -->
 
-Source : traitement CNSA sur données DREES (FINESS) Champ : France métropolitaine. Lecture : en 2015, on compte en moyenne sur la France métropolitaine 128,4 places en établissements et services pour 1 000 personnes âgées de 75 ans et plus ; la moitié des départements dispose d’au moins 133,4 places pour 1 000 personnes âgées. On observe pour les régions une dispersion des taux d’équipement de 13,6 % autour de la moyenne nationale. Si l’on considère les départements, la dispersion est de 18 % autour de la moyenne nationale.
+- **Source** : traitement CNSA sur données DREES (FINESS) Champ : France métropolitaine. Lecture : en 2015, on compte en moyenne sur la France métropolitaine 128,4 places en établissements et services pour 1 000 personnes âgées de 75 ans et plus ; la moitié des départements dispose d’au moins 133,4 places pour 1 000 personnes âgées. On observe pour les régions une dispersion des taux d’équipement de 13,6 % autour de la moyenne nationale. Si l’on considère les départements, la dispersion est de 18 % autour de la moyenne nationale.
+<!-- /tableau -->
 
 <!-- tableau id=p056-t533 pages=56 -->
 |  | Écarts d’équipements en euros pour 1000 personnes âgées › 2006 | Écarts d’équipements en euros pour 1000 personnes âgées › 2007 | Écarts d’équipements en euros pour 1000 personnes âgées › 2008 | Écarts d’équipements en euros pour 1000 personnes âgées › 2009 | Écarts d’équipements en euros pour 1000 personnes âgées › 2010 | Écarts d’équipements en euros pour 1000 personnes âgées › 2011 | Écarts d’équipements en euros pour 1000 personnes âgées › 2012 | Écarts d’équipements en euros pour 1000 personnes âgées › 2013 | Écarts d’équipements en euros pour 1000 personnes âgées › 2014 | Écarts d’équipements en euros pour 1000 personnes âgées › 2015 | Objectif |
@@ -1989,15 +1930,14 @@ Source : traitement CNSA sur données DREES (FINESS) Champ : France métropolita
 | › Médiane des départements | 1 441 | 1 489 | 1 661 | 1 822 | 1 895 | 2 018 | 2 031 | 2 079 | 2 094 | 2 108 |  |
 | › Médiane des régions | 1 391 | 1 484 | 1 636 | 1 814 | 1 832 | 1 929 | 1 966 | 2 069 | 2 105 | 2 121 |  |
 | › Moyenne nationale | 1 436 | 1 505 | 1 652 | 1 826 | 1 861 | 1 978 | 2 030 | 2 092 | 2 144 | 2 144 |  |
-<!-- /tableau -->
 
-Source : CNSA/CNAMTS - dépenses assurance maladie en euros pour 1 000 personnes âgées. Champ : France métropolitaine. Lecture : en 2015 on compte en moyenne sur la France hors DOM une dépense de 2 144 € pour 1 000 personnes âgées : la moitié des départements enregistre une dépense d’au moins 2 108 € pour 1 000 personnes âgées. Sur ce secteur on observe pour les régions une dispersion de la dépense pour 1 000 personnes âgées de 11,3 % autour de la moyenne nationale. Si l’on considère les départements, la dispersion est de 15,5 % autour de la moyenne nationale.
+- **Source** : CNSA/CNAMTS - dépenses assurance maladie en euros pour 1 000 personnes âgées. Champ : France métropolitaine. Lecture : en 2015 on compte en moyenne sur la France hors DOM une dépense de 2 144 € pour 1 000 personnes âgées : la moitié des départements enregistre une dépense d’au moins 2 108 € pour 1 000 personnes âgées. Sur ce secteur on observe pour les régions une dispersion de la dépense pour 1 000 personnes âgées de 11,3 % autour de la moyenne nationale. Si l’on considère les départements, la dispersion est de 15,5 % autour de la moyenne nationale.
+<!-- /tableau -->
 
 L’offre médico-sociale pour personnes âgées est historiquement peu dispersée, par rapport au constat fait dans le secteur du handicap, notamment dans le secteur des adultes (cf. indicateur « objectifs/résultats » n°2-1). Les écarts observés entre les départements résultent en grande partie d’une hétérogénéité entre régions. Depuis 2007, les écarts interdépartementaux enregistrent une baisse constante : sur la période 2007-2015 ils ont été réduits de près de 6,4 points. Les disparités qui subsistent se concentrent sur l’offre en institution, par rapport à l’offre de services. La tendance se prolonge favorablement en 2015.
 
 <!-- p. 57 -->
 <!-- entete-page: Objectif n°3 :Répondre au besoin d’autonomie des personnes âgées -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 57 -->
 
 L’évolution démographique des personnes âgées, la saisonnalité des installations de capacités nouvelles dans certaines régions où l’offre de création (nombre de promoteurs) est tendue, les délais de création de places nouvelles en EHPAD et en accueil de jour ou en hébergement temporaire (AJ-HT) sont autant de facteurs pouvant contribuer à améliorer ou détériorer la situation de certaines régions, et affecter en conséquence la mesure des écarts.
 
@@ -2029,14 +1969,13 @@ La dépense d’assurance maladie concerne l’ensemble des dépenses relatives 
 
 <!-- p. 58 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 58 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°3-2 : Part des services et formules intermédiaires dans les structures médico-sociales pour personnes âgées
 
 Finalité : la mise en place des programmes interdépartementaux d’accompagnement des personnes âgées et handicapées (PRIAC) début 2006 a notamment pour objectif une diversification de l’offre de structures accueillant des personnes âgées. Cet indicateur vise à mesurer la diversification des accompagnements, en repérant la part des places financées par l’assurance maladie dédiées à l’accompagnement et aux soins des personnes âgées par des services exerçant au domicile (services de soins infirmiers à domicile (SSIAD) ou par des formules intermédiaires (accueil de jour ou hébergement temporaire).
 
 <!-- tableau id=p058-t211 pages=58 -->
-Résultats : la part des services dans les structures médico-sociales pour personnes âgées évolue de la façon suivante :
+- **Titre** : Résultats : la part des services dans les structures médico-sociales pour personnes âgées évolue de la façon suivante :
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2045,9 +1984,9 @@ Résultats : la part des services dans les structures médico-sociales pour pers
 | ›› Médiane des départements | 14,3 % | 15,6 % | 16,1 % | 17,1 % | 17,9 % | 17,8 % | 18,5 % | 18,8 % | 18,8 % | 18,7 % |  |
 | ›› Écart interdépartemental | 30,9 % | 31,2 % | 28,4 % | 25,3 % | 23,8 % | 22,8 % | 22,2 % | 22,0 % | 21,3 % | 21,1 % |  |
 | › Écart interrégional | 20,1 % | 21,7 % | 21,9 % | 20,0 % | 18,2 % | 15,9 % | 15,3 % | 15,9 % | 15,3 % | 15,7 % |  |
-<!-- /tableau -->
 
-Source : FINESS 2006-2015, traitements CNSA Champ : France métropolitaine. Lecture : pour les personnes âgées, on compte en moyenne, sur la France métropolitaine 19,2 % de places en services rapportés à l’ensemble des places en établissements et services en 2015. La moitié des régions dispose d’au moins 19,1 % de places en services. On observe, pour les régions, une dispersion de la part des places en services de 15,7 % autour de la moyenne nationale en 2015. Plus le coefficient de variation est élevé plus les valeurs sont dispersées autour de la moyenne - une diminution du coefficient de variation signifie donc une réduction des écarts territoriaux.
+- **Source** : FINESS 2006-2015, traitements CNSA Champ : France métropolitaine. Lecture : pour les personnes âgées, on compte en moyenne, sur la France métropolitaine 19,2 % de places en services rapportés à l’ensemble des places en établissements et services en 2015. La moitié des régions dispose d’au moins 19,1 % de places en services. On observe, pour les régions, une dispersion de la part des places en services de 15,7 % autour de la moyenne nationale en 2015. Plus le coefficient de variation est élevé plus les valeurs sont dispersées autour de la moyenne - une diminution du coefficient de variation signifie donc une réduction des écarts territoriaux.
+<!-- /tableau -->
 
 La part des services et formules intermédiaires dans l’ensemble des structures médico-sociales en faveur des personnes âgées s’établit à 19,2 % en 2015. Après avoir sensiblement progressé entre 2006 et 2010, passant de 14,6 % à 17,9 % (+3,3 points), elle continue depuis d’augmenter mais à un rythme plus modéré, (+1,3 point entre 2010 et 2015).
 
@@ -2061,14 +2000,13 @@ Précisions méthodologiques : les structures accueillant des personnes âgées 
 
 <!-- p. 59 -->
 <!-- entete-page: Objectif n°3 :Répondre au besoin d’autonomie des personnes âgées -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 59 -->
 
 ### Indicateur n°3-3 : Proportion de bénéficiaires de l’APA vivant à domicile selon le niveau de dépendance
 
 Finalité : permettre aux personnes âgées en perte d’autonomie de vivre plus nombreuses et plus longtemps à domicile est l’une des ambitions affichées par le Gouvernement au travers notamment de la réforme de l’APA, des mesures en faveur des aidants, et d’un meilleur accès aux aides techniques prévues dans la loi relative à l’adaptation de la société au vieillissement. L’objectif est de permettre à ces personnes de s’assurer une certaine autonomie au quotidien en leur fournissant les aides humaines, techniques et en aménagement de leur logement nécessaires. Sans méconnaître la diversité des situations, cet objectif s’applique à l’ensemble des personnes en perte d’autonomie, quelle que soit l’importance de celle-ci.
 
 <!-- tableau id=p059-t234 pages=59 -->
-Résultats : la proportion de bénéficiaires de l’APA vivant à domicile selon le niveau de perte d’autonomie évolue comme suit (en %) :
+- **Titre** : Résultats : la proportion de bénéficiaires de l’APA vivant à domicile selon le niveau de perte d’autonomie évolue comme suit (en %) :
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2077,9 +2015,9 @@ Résultats : la proportion de bénéficiaires de l’APA vivant à domicile selo
 | GIR3 | 60 | 62 | 64 | 66 | 66 | 67 | 67 | 66 | 66 | 67 | 67 | 65 | Augmentation |
 | GIR4 | 73 | 74 | 75 | 77 | 78 | 78 | 79 | 80 | 79 | 79 | 80 | 79 |  |
 | Total | 55 | 57 | 58 | 60 | 61 | 61 | 61 | 61 | 60 | 61 | 60 | 59 |  |
-<!-- /tableau -->
 
-Source : DREES, enquête Aide sociale ; Champ : France entière (hors Mayotte).
+- **Source** : DREES, enquête Aide sociale ; Champ : France entière (hors Mayotte).
+<!-- /tableau -->
 
 La proportion de bénéficiaires de l’APA vivant à domicile a augmenté de 5 points entre 2003 et 2006, passant de 55 % à 60 %. Depuis 2006, la part des bénéficiaires de l’APA vivant à domicile s’est stabilisée à un haut niveau, autour de 60 %.
 
@@ -2095,14 +2033,13 @@ Précisions méthodologiques : le ratio est calculé en prenant au numérateur l
 
 <!-- p. 60 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 60 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°3-4 : Indicateurs de suivi du plan maladies neuro-dégénératives 2014-2019
 
 Finalité : les 96 mesures du plan maladies neuro-dégénératives sont regroupées autour de quatre axes stratégiques: soigner et accompagner tout au long de la vie sur l’ensemble du territoire, favoriser l’adaptation de la société aux enjeux des maladies neuro-dégénératives et atténuer les conséquences personnelles et sociales sur la vie quotidienne, développer et coordonner la recherche sur les maladies neuro-dégénératives (MND) et faire de la gouvernance du plan un véritable outil d’innovation, de pilotage des politiques publiques et de la démocratie en santé.
 
 <!-- tableau id=p060-t202 pages=60 -->
-Résultats : le tableau suivant présente certains indicateurs de suivi du plan maladies neuro-dégénératives.
+- **Titre** : Résultats : le tableau suivant présente certains indicateurs de suivi du plan maladies neuro-dégénératives.
 
 |  | 2013 | 2014 | 2015 | Objectif 2019 |
 | --- | --- | --- | --- | --- |
@@ -2114,9 +2051,9 @@ Résultats : le tableau suivant présente certains indicateurs de suivi du plan 
 |  |  |  |  | \+ 20 à 30 par |
 | Nombre d’unités cognitivo- comportementales (UCC) créées | 66 |  | 94 | rapport à décembre 2013 |
 | Nombre d’unités d'hébergement renforcées (UHR) | Entre 81 et 94 UHR, soit 1135 places installées |  | 2087 | \+660 places par rapport à décembre 2013 |
-<!-- /tableau -->
 
-Sources : CNSA, DGAS, DREES, HAS, DGOS.
+- **Source** : CNSA, DGAS, DREES, HAS, DGOS.
+<!-- /tableau -->
 
 Le plan Maladies neuro-dégénératives 2014-2019 rappelle le rôle fondamental et le soutien que la société se doit d’apporter aux aidants (enjeu 7) : non seulement dans leur vie sociale ou professionnelle, mais dans tous les aspects de leur propre santé. Quatre mesures concernent directement ces aidants, qui portent notamment sur le développement et l’élargissement des missions des plates-formes d’accompagnement et de répit expérimentées dans le cadre du précédent plan Alzheimer (mesure 28), l’adaptation et l’amélioration de l’organisation de l’offre d’accueil de jour et d’hébergement temporaire (mesure 29), la réflexion sur l’accès à un soutien psychologique adapté au besoin des aidants (mesure 51), poursuivre et/ou développer des conventions avec les associations de personnes malades et/ou aidants au niveau national ou local (mesure 86), l'ensemble de ces mesures s'inscrivant plus largement dans un axe consacré à : « la structuration et la mise en œuvre d’une politique active envers les proches aidants » (mesure 50).
 
@@ -2128,7 +2065,6 @@ La mesure 28 du plan vise à conforter et poursuivre le développement des plate
 
 <!-- p. 61 -->
 <!-- entete-page: Objectif n°3 :Répondre au besoin d’autonomie des personnes âgées -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 61 -->
 
 Pour favoriser le libre choix de la vie à domicile, des équipes spécialisées (ESA) au sein des services de soins infirmiers à domicile, composées d’assistants de soins en gérontologie et de psychomotriciens ou ergothérapeutes, au sein de services spécialisés de soins fournissant une nouvelle prestation de « soins d’accompagnement et de réhabilitation » ont été créées par le plan Alzheimer 2008-2012. Le PMND (mesure 21) prévoit de renforcer ces dispositifs, non pas tant quantitativement (le territoire est relativement bien couvert) que dans leur mode d’intervention (par exemple expérimentation d’un temps de présence de psychologue). S’agissant des ESA (mesure 22), il est prévu d’en augmenter le nombre de 74 à l'issue du plan, portant la cible à 574 ESA en 2019. On estime que 86 % des nouvelles places prévues par le plan ont déjà été crées, portant leur nombre à 564 en 2015.
 
@@ -2150,7 +2086,6 @@ Les unités cognitivo- comportementales (UCC) sont des unités de soins dans des
 
 <!-- p. 62 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 62 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 Les unités d’hébergement renforcé (UHR) : leur nombre était estimé entre 81 et 94 au 31/12/2013 (bilan plan Alzheimer) pour un total de 1135 places installées. Le PMND prévoit de renforcer le nombre d’UHR aussi bien sanitaires que médico-sociales (+660 places soit +68 UHR en EHPAD) et d’assurer le transfert de moyens entre sous-objectifs de dépenses d’assurance maladie pour assurer la soutenabilité financière d’un développement de l’offre basé sur le médico-social. Le PMND prévoit en outre une évolution du cahier des charges des UHR à réaliser sur la base d’une évaluation de leur fonctionnement. La CNSA a depuis financé 952 nouvelles places (crédits notifiés- source SEPIA) dans le cadre du PMND. Sur ces bases, on peut estimer le nombre de places à 2087 en 2015.
 
@@ -2172,7 +2107,6 @@ Le nombre d'unités d’hébergement renforcé est estimé à partir des crédit
 
 <!-- p. 63 -->
 <!-- entete-page: Objectif n°3 :Répondre au besoin d’autonomie des personnes âgées -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 63 -->
 
 ### Indicateur n°3-5 : Coûts des différentes prises en charge des personnes âgées dépendantes et impact sur le reste à charge de ces personnes
 
@@ -2187,7 +2121,7 @@ Résultats : le tableau suivant récapitule le montant des aides qu’une person
 | › APL (aide personnalisée au logement) ou ALS (allocation de logement social) | varie selon les ressources du bénéficiaire, la composition du foyer et la zone géographique |  |  |  |  |
 | ›› Réduction d’impôt | 6 000 €/an (cas général) |  | 2 500 €/an |  |  |
 
-* Montant mensuel du plan d’aide maximum en vigueur au 01/03/2016 (cf. encadré) Le modèle de microsimulation Autonomix de la Drees permet d’étudier les dépenses et les ressources des personnes âgées dépendantes. Selon ce modèle, la dépense mensuelle moyenne par résident en établissement est d’environ 2 167 € par mois. Avec une aide publique à hauteur de 396 € par mois en moyenne, dont 292 € au titre de l’APA, 69 € d’aides au logement et 35 € de réduction d’impôt, le reste à charge des personnes résidant en établissement est estimé à 1 771 € par mois. Leur reste à vivre est globalement négatif (-433 € par mois en moyenne). Les dépenses liées à l’hébergement constituent l’essentiel de leur reste à charge, à hauteur de 1 634 € en moyenne, contre 137 € pour les dépenses de dépendance. Lorsque les personnes âgées ne disposent pas de moyens suffisants pour couvrir les dépenses liées à l’hébergement, elles peuvent avoir recours à l’aide sociale à l’hébergement.
+- **Note** : * Montant mensuel du plan d’aide maximum en vigueur au 01/03/2016 (cf. encadré) Le modèle de microsimulation Autonomix de la Drees permet d’étudier les dépenses et les ressources des personnes âgées dépendantes. Selon ce modèle, la dépense mensuelle moyenne par résident en établissement est d’environ 2 167 € par mois. Avec une aide publique à hauteur de 396 € par mois en moyenne, dont 292 € au titre de l’APA, 69 € d’aides au logement et 35 € de réduction d’impôt, le reste à charge des personnes résidant en établissement est estimé à 1 771 € par mois. Leur reste à vivre est globalement négatif (-433 € par mois en moyenne). Les dépenses liées à l’hébergement constituent l’essentiel de leur reste à charge, à hauteur de 1 634 € en moyenne, contre 137 € pour les dépenses de dépendance. Lorsque les personnes âgées ne disposent pas de moyens suffisants pour couvrir les dépenses liées à l’hébergement, elles peuvent avoir recours à l’aide sociale à l’hébergement.
 <!-- /tableau -->
 
 #### Reste à charge des bénéficiaires de l’APA résidant en établissement – médiane et écart interdécile (€, 2011)
@@ -2220,7 +2154,6 @@ Sources : Drees – Modèle Autonomix. Champ : résidents en établissements rel
 
 <!-- p. 64 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 64 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 S’agissant de la prise en charge à domicile, il est difficile d’appréhender le niveau du reste à charge des personnes dépendantes, en raison notamment du poids important des aides indirectes : déductions fiscales et exonérations de cotisations sociales, recours à des aidants informels, etc.…
 
@@ -2256,7 +2189,6 @@ Les mesures d’amélioration de l’APA prévues par la loi du 28 décembre 201
 
 <!-- p. 65 -->
 <!-- entete-page: Objectif n°3 :Répondre au besoin d’autonomie des personnes âgées -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 65 -->
 
 Les montants des plans d’aide notifiés aux bénéficiaires de l’APA à domicile sont déterminés après évaluation des besoins par les équipes médico-sociales des conseils généraux, dans la limite de plafonds nationaux croissant avec le niveau de dépendance (GIR ou groupe iso-ressources de niveau de dépendance) des bénéficiaires (le GIR 1 correspond à la perte d’autonomie la plus importante).
 
@@ -2306,7 +2238,6 @@ Le reste à vivre est obtenu en déduisant le reste à charge des ressources des
 
 <!-- p. 66 -->
 <!-- entete-page: Obj ectif n°4 : Assurer l a viabilité fi nanci ère de la CNSA PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 66 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°4-1 : Taux d’adéquation des recettes et des dépenses de la Caisse nationale de solidarité pour l’autonomie (CNSA) relatives au financement des établissements ou services sociaux et médico-sociaux
 
@@ -2324,9 +2255,9 @@ Résultats : le tableau suivant présente le taux d’adéquation des recettes e
 | Taux d’adéquation secteur personnes âgées | 111,2 % | 109,1 % | 105,9 % | 98,4 % | 101,3 % | 101,9 % | 102,0 % | 101,8 % | 100,2 % | 99,6 % |  |
 | › Produits (Md €) | 5,2 | 5,7 | 6,4 | 7,1 | 8,1 | 8,5 | 9 | 9,3 | 9,5 | 9,6 |  |
 | › Charges (Md €) | 4,7 | 5,2 | 6,1 | 7,3 | 8 | 8,3 | 8,8 | 9,2 | 9,5 | 9,7 |  |
-<!-- /tableau -->
 
-Source : Comptes de résultat de la CNSA.
+- **Source** : Comptes de résultat de la CNSA.
+<!-- /tableau -->
 
 Jusqu’en 2008, les produits obtenus en faveur du financement des établissements ou services sociaux et médico-sociaux ont été supérieurs aux charges utilisées à cet effet. Ceci s’explique par le fait qu’une nouvelle recette, la contribution solidarité autonomie (CSA), dont une part (52,74 % en 2006 et 2007 et 54 % depuis 2008) est allouée au financement des établissements et services, est affectée à la Caisse depuis mi-2004. Dans le contexte de la croissance rapide du nombre de places en établissements et services pour personnes handicapées et âgées, les financements attribués par la CNSA n’avaient pas été systématiquement utilisés au cours de l’exercice budgétaire, compte tenu des délais d’installation des places nouvelles.
 
@@ -2346,7 +2277,6 @@ de fin d'exercice), qui a atteint 55M€ en 2013.
 
 <!-- p. 67 -->
 <!-- entete-page: Objectif n°4 :Assurer la viabilité financière de la CNSA -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 67 -->
 
 Le nouveau dispositif de suivi et de pilotage de la dépense médico-sociale "Harmonisation et Partage d’Information" (HAPI), basé sur les données collectées pour chaque établissement ou service, a été déployé début 2012 et a été utilisé par l’ensemble des ARS à l’occasion des campagnes tarifaires 2013 et 2014.
 
@@ -2364,23 +2294,22 @@ Précisions méthodologiques : les données utilisées pour la réalisation de c
 
 <!-- p. 68 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 68 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 ### Indicateur n°4-2 : Part des dépenses d’APA et de PCH financées par la CNSA
 
 Finalité : l’allocation personnalisée d’autonomie (APA) et la prestation de compensation du handicap (PCH) sont gérées par les départements mais cofinancées par la CNSA et les départements. Cet indicateur vise à évaluer la part des dépenses relatives à l’APA et à la PCH financées par la Caisse nationale de solidarité pour l’autonomie (CNSA), le restant étant à la charge des départements.
 
 <!-- tableau id=p068-t190 pages=68 -->
-Résultats : la part des dépenses d’APA et de PCH financées par la CNSA évolue de la manière suivante :
+- **Titre** : Résultats : la part des dépenses d’APA et de PCH financées par la CNSA évolue de la manière suivante :
 
 | Type de prestation (M€) › Dépenses d’APA versées par les départements dont concours versés par la CNSA aux départements au titre de l’APA Part des dépenses d’APA financées par la CNSA › Dépenses de PCH versées par les | 2008 › 4 855 1 599 32,9 % | 2009 › 5 029 1 548 30,8 % | 2010 › 5 183 1 536 29,6 % | 2011 › 5 263 1 622 30,8 % | 2012 › 5 370 1 656 30,8 % | 2013 › 5 385 1 729 32,1 % | 2014 › 5 478 1776 32,4 % | 2015 › 5 529 1788 32,3 % | Objectif › Stabilité (pour la PCH, une fois la |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | départements | 569 | 843 | 1 078 | 1 241 | 1 397 | 1 511 | 1 599 | 1 699 | montée en charge achevée) |
 | dont concours versés par la CNSA aux départements au titre de la PCH | 551 | 510 | 502 | 527 | 545 | 549 | 547 | 555 |  |
 | Part des dépenses de PCH financées par la CNSA | 96,8 % | 60,4 % | 46,6 % | 42,5 % | 39,0 % | 36,3 % | 34,2 % | 32,7 % |  |
-<!-- /tableau -->
 
-Source : CNSA - compte de résultat - chiffres arrondis.
+- **Source** : CNSA - compte de résultat - chiffres arrondis.
+<!-- /tableau -->
 
 Après une diminution entre 2008 et 2010, la part des dépenses relative à l’allocation personnalisée d’autonomie financée par la CNSA a évolué favorablement entre 2010 et 2015. En 2010, elle s’établissait à 29,6 %, et ce malgré un ralentissement notable de l’évolution de la dépense totale au titre de cette prestation. Cela est imputable à la contraction de 30 M€ des recettes « nettes » de la CNSA (augmentation significative des atténuations de recettes et moindre produits financiers). Ces derniers résultats ne sont donc pas représentatifs de la réalité de la contribution de la CNSA au financement des prestations de compensation en milieu de cycle conjoncturel. En effet, en 2011, le taux est remonté de plus d’un point à 30,8 % (soit le niveau de 2009) en raison d’une dynamique satisfaisante des recettes (+ 4,8 %) et d’une hausse limitée des dépenses (+ 1,6 %). En 2012, le taux s’est stabilisé à 30,8 %, les dépenses ayant augmenté à un rythme équivalent aux recettes (2 %). En 2013, le taux augmente à 32,1 % en raison du dynamisme des recettes de CSG et de CASA (+ 4,2 %) observé en 2013. Enfin, on constate en 2014 une légère remontée du taux (32,4 % au lieu de 32,1 %), les recettes de CSA, CSG et CASA augmentant légèrement plus vite (+ 3 %) que les dépenses d’APA (+ 1,7 %). En 2015, il est quasiment stable à 32,3 %.
 
@@ -2394,7 +2323,6 @@ En 2013, le taux de couverture des dépenses de PCH par le concours de la CNSA a
 
 <!-- p. 69 -->
 <!-- entete-page: Objectif n°4 :Assurer la viabilité financière de la CNSA -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 69 -->
 
 Le taux de couverture a diminué de 2 points en 2014 à 34,2 % ; net de la baisse de l’ACTP, il se situait à 42 %. Les dépenses qui augmentaient moins vite en 2014 (+ 5,8 %) ne permettaient pas de compenser la faible augmentation des recettes de CSA (+ 0,8 %).
 
@@ -2427,12 +2355,9 @@ A noter que le décret n°2012-1434 du 20 décembre 2012 a introduit deux modifi
 De plus, l’article 18 de la loi de finances rectificative pour 2014 substitue au critère du potentiel fiscal celui du potentiel fiscal corrigé, déjà utilisé pour la répartition du fonds de solidarité départemental alimenté par les DMTO, qui ne tient pas compte des montants correspondant à la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) et au fonds national de garantie individuelle de ressources (FNGIR), afin de neutraliser l’impact de la réforme de la fiscalité locale intervenue en 2010 sur le montant du concours de chaque département. Il introduit également pour les exercices 2014 à 2016 une garantie de baisse limitée du concours pour les départements fortement affectés par l’impact de ce nouveau potentiel fiscal.
 
 <!-- p. 71 -->
-<!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 71 -->
-
-## LISTE DES SIGLES UTILISÉS
 
 <!-- tableau id=p071-t119 pages=71 -->
-LISTE DES SIGLES UTILISÉS
+- **Titre** : LISTE DES SIGLES UTILISÉS
 
 | A |  | CSA | Contribution de solidarité pour l'autonomie |
 | --- | --- | --- | --- |
@@ -2480,7 +2405,6 @@ LISTE DES SIGLES UTILISÉS
 
 <!-- p. 72 -->
 <!-- entete-page: Liste des sigles utilisés -->
-<!-- pied-page: 72 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 <!-- tableau id=p072-t064 pages=72 -->
 | L |  |

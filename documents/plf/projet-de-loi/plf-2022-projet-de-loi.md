@@ -596,10 +596,8 @@ Une mesure de périmètre de -27 M€ sur le fonds de mobilisation département
 <!-- p. 28 -->
 <!-- entete-page: 28 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2022 -->
 
-###### Typologie des changements de périmètre depuis 2018
-
 <!-- tableau id=p028-t136 pages=28-30 -->
-Typologie des changements de périmètre depuis 2018
+- **Titre** : Typologie des changements de périmètre depuis 2018
 
 |  | LFI 2018 | LFI 2019 | LFI 2020 | LFI 2021 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -628,10 +626,9 @@ Typologie des changements de périmètre depuis 2018
 <!-- p. 31 -->
 <!-- entete-page: PLF 2022 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 31 -->
 
-#### Évaluation des Recettes du budget général
-
-<!-- tableau id=p031-t169 pages=31 unite="(en millions d'euros)" -->
-Évaluation des Recettes du budget général
+<!-- tableau id=p031-t169 pages=31 -->
+- **Titre** : Évaluation des Recettes du budget général
+- **Unité** : (en millions d'euros)
 
 | Désignation des recettes | Évaluations initiales pour 2021 LFI LFI+LFR | Évaluations révisées pour 2021 | Évaluations pour 2022 |
 | --- | --- | --- | --- |
@@ -688,10 +685,9 @@ Le présent projet de loi, délibéré en Conseil des ministres, après avis du 
 
 (1) Les prévisions de solde structurel et de solde effectif de l'ensemble des administrations publiques pour l'année  2022, l'exécution de l'année 2020 et la prévision d'exécution de l'année 2021 s'établissent comme suit :
 
-###### (2)
-
-<!-- tableau id=p035-t277 pages=35 unite="(En points de produit intérieur brut)" -->
-(2)
+<!-- tableau id=p035-t277 pages=35 -->
+- **Titre** : (2)
+- **Unité** : (En points de produit intérieur brut)
 
 |  | Exécution 2020 | Prévision d’exécution 2021 | Prévision 2022 |
 | --- | --- | --- | --- |
@@ -731,7 +727,7 @@ Les hypothèses ayant servi au calcul du solde structurel sont celles de la loi 
 S'il est probable que la crise aura un impact sur la croissance potentielle, la réévaluation de celle-ci ne pourra être réalisée précisément que postérieurement à la crise.
 
 <!-- tableau id=p036-t372 pages=36 -->
-Pour mémoire :
+- **Titre** : Pour mémoire :
 
 | En Md€ | Exécution 2020 | Prévision d’exécution 2021 | Prévision 2022 |
 | --- | --- | --- | --- |
@@ -808,7 +804,7 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 (17) 1° Le tableau du second alinéa du a est ainsi rédigé :
 
 <!-- tableau id=p038-t658 pages=38-39 -->
-(18) «
+- **Titre** : (18) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -842,7 +838,7 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 (20) 2° Le tableau du second alinéa du b est ainsi rédigé :
 
 <!-- tableau id=p039-t360 pages=39 -->
-(21) «
+- **Titre** : (21) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -876,7 +872,7 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 (23) 3° Le tableau du second alinéa du c est ainsi rédigé :
 
 <!-- tableau id=p040-t146 pages=40 -->
-(24) «
+- **Titre** : (24) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -1934,10 +1930,8 @@ Le présent article vise enfin à définir des dispositions transitoires pour la
 
 (1) Pour 2022, les prélèvements opérés sur les recettes de l'État au profit des collectivités territoriales sont évalués à 43 211 649 565 € qui se répartissent comme suit :
 
-###### (2)
-
 <!-- tableau id=p071-t262 pages=71-72 -->
-(2)
+- **Titre** : (2)
 
 | Intitulé du prélèvement | Montant (en euros) |
 | --- | --- |
@@ -2181,7 +2175,9 @@ S’agissant des dépenses, l’estimation est fondée sur les crédits de paiem
 
 (1) I. - Pour 2022, les ressources affectées au budget, évaluées dans l’état A annexé à la présente loi, les plafonds des charges et l’équilibre général qui en résulte sont fixés aux montants suivants :
 
-<!-- tableau id=p079-t344 pages=79 unite="(en millions d'euros*)" -->
+<!-- tableau id=p079-t344 pages=79 -->
+- **Unité** : (en millions d'euros*)
+
 |  | RESSOURCES | CHARGES | SOLDES |
 | --- | --- | --- | --- |
 | Budget général |  |  |  |
@@ -2218,8 +2214,9 @@ S’agissant des dépenses, l’estimation est fondée sur les crédits de paiem
 
 (2) II. - Pour 2022 :
 
-<!-- tableau id=p080-t158 pages=80 unite="(En milliards d’euros)" -->
-(3) 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
+<!-- tableau id=p080-t158 pages=80 -->
+- **Titre** : (3) 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
+- **Unité** : (En milliards d’euros)
 
 | Besoin de financement |  |
 | --- | --- |
@@ -2365,10 +2362,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 
 (1) Le plafond des autorisations d’emplois de l’État, pour 2022, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p086-t336 pages=86 -->
-(2)
+- **Titre** : (2)
 
 | Désignation du ministère ou du budget annexe | Plafond exprimé en ETPT |
 | --- | --- |
@@ -2430,10 +2425,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 
 (1) Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2022, exprimé en équivalents temps plein travaillé, est fixé à 405 322 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p088-t249 pages=88-90 -->
-(2)
+- **Titre** : (2)
 
 | Mission / Programme | Plafond exprimé en ETPT |
 | --- | --- |
@@ -2551,10 +2544,8 @@ Cette évolution intègre :
 
 (1) I. - Pour 2022, le plafond des autorisations d’emplois des agents de droit local des établissements à autonomie financière mentionnés à l’article 66 de la loi de finances pour 1974 (n° 73-1150 du 27 décembre 1973), exprimé en équivalents temps plein, est fixé à 3 411. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p091-t261 pages=91 -->
-(2)
+- **Titre** : (2)
 
 | MISSION / PROGRAMME | PLAFOND exprimé en équivalents temps plein |
 | --- | --- |
@@ -2577,10 +2568,8 @@ Les EAF sont des établissements et organismes de diffusion culturelle ou de rec
 
 (1) Pour 2022, le plafond des autorisations d’emplois de diverses autorités publiques dont les effectifs ne sont pas inclus dans un plafond d’autorisation des emplois rémunérés par l’État, exprimé en équivalents temps plein travaillé, est fixé à 2 809 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p092-t261 pages=92 -->
-(2)
+- **Titre** : (2)
 
 |  | PLAFOND exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -2628,10 +2617,8 @@ Les plafonds des autres entités sont stables par rapport à 2021. En particuli
 
 (1) Les reports de 2021 sur 2022 susceptibles d’être effectués à partir des programmes mentionnés dans le tableau figurant ci-dessous ne pourront excéder le montant des crédits ouverts sur ces mêmes programmes par la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021.
 
-###### (2)
-
 <!-- tableau id=p094-t322 pages=94 -->
-(2)
+- **Titre** : (2)
 
 | INTITULE DU PROGRAMME 2021 | INTITULE DE LA MISSION DE RATTACHEMENT 2021 | INTITULE DU PROGRAMME 2022 | INTITULE DE LA MISSION DE RATTACHEMENT 2022 |
 | --- | --- | --- | --- |
@@ -3913,10 +3900,9 @@ Olivier DUSSOPT
 
 #### ÉTAT A (Article 19 du Projet de loi) Voies et moyens
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p140-t260 pages=140-144 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p140-t260 pages=140-144 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2022 |
 | --- | --- | --- |
@@ -4112,10 +4098,9 @@ BUDGET GÉNÉRAL
 <!-- p. 145 -->
 <!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 145 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p145-t192 pages=145 unite="(en euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p145-t192 pages=145 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (en euros)
 
 | Intitulé de la recette | Évaluation pour 2022 |
 | --- | --- |
@@ -4148,10 +4133,9 @@ Récapitulation des recettes du budget général
 <!-- p. 146 -->
 <!-- entete-page: 146 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2022 -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p146-t192 pages=146 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p146-t192 pages=146 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2022 |
 | --- | --- | --- |
@@ -4197,10 +4181,9 @@ BUDGETS ANNEXES
 <!-- p. 147 -->
 <!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 147 -->
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p147-t192 pages=147-150 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p147-t192 pages=147-150 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2022 |
 | --- | --- | --- |
@@ -4314,10 +4297,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 151 -->
 <!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 151 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p151-t192 pages=151-152 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p151-t192 pages=151-152 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2022 |
 | --- | --- | --- |
@@ -4382,10 +4364,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT B (Article 20 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p153-t262 pages=153-158 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p153-t262 pages=153-158 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4629,10 +4610,9 @@ BUDGET GÉNÉRAL
 
 #### ÉTAT C (Article 21 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p159-t262 pages=159 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p159-t262 pages=159 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4653,10 +4633,9 @@ BUDGETS ANNEXES
 
 #### ÉTAT D (Article 22 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p160-t278 pages=160 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p160-t278 pages=160 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4693,10 +4672,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 161 -->
 <!-- entete-page: PLF 2022 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 161 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p161-t192 pages=161-162 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p161-t192 pages=161-162 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4747,10 +4725,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT E (Article 23 du projet de loi) Répartition des autorisations de découvert
 
-### COMPTES DE COMMERCE
-
-<!-- tableau id=p163-t262 pages=163 unite="(en euros)" -->
-COMPTES DE COMMERCE
+<!-- tableau id=p163-t262 pages=163 -->
+- **Titre** : COMPTES DE COMMERCE
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -4769,10 +4746,9 @@ COMPTES DE COMMERCE
 |  | Total | 20 080 809 800 |
 <!-- /tableau -->
 
-### COMPTES D'OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p163-t592 pages=163 unite="(en euros)" -->
-COMPTES D'OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p163-t592 pages=163 -->
+- **Titre** : COMPTES D'OPÉRATIONS MONÉTAIRES
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -4789,10 +4765,8 @@ COMPTES D'OPÉRATIONS MONÉTAIRES
 <!-- p. 166 -->
 <!-- entete-page: 166 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
-#### Présentation des recettes et dépenses budgétaires pour 2022 en une section de fonctionnement et une section d'investissement
-
 <!-- tableau id=p166-t184 pages=166-167 -->
-Présentation des recettes et dépenses budgétaires pour 2022 en une section de fonctionnement et une section d'investissement
+- **Titre** : Présentation des recettes et dépenses budgétaires pour 2022 en une section de fonctionnement et une section d'investissement
 
 | I.Section de fonctionnement (en Md€) |  |  |  |
 | --- | --- | --- | --- |
@@ -4836,10 +4810,9 @@ Présentation des recettes et dépenses budgétaires pour 2022 en une section de
 
 #### Tableaux d’évolution des dépenses et observations générales
 
-#### 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2022 à ceux votés pour 2021 (hors fonds de concours)
-
-<!-- tableau id=p168-t232 pages=168-173 unite="(en euros)" -->
-\1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2022 à ceux votés pour 2021 (hors fonds de concours)
+<!-- tableau id=p168-t232 pages=168-173 -->
+- **Titre** : 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2022 à ceux votés pour 2021 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement › LFI 2021 | Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
@@ -5025,10 +4998,9 @@ Présentation des recettes et dépenses budgétaires pour 2022 en une section de
 <!-- p. 173 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 173 -->
 
-#### 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2022 à ceux votés pour 2021 (hors fonds de concours)
-
-<!-- tableau id=p173-t470 pages=173 unite="(en euros)" -->
-\2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2022 à ceux votés pour 2021 (hors fonds de concours)
+<!-- tableau id=p173-t470 pages=173 -->
+- **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2022 à ceux votés pour 2021 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics |
 | --- | --- | --- | --- | --- |
@@ -5054,7 +5026,9 @@ Présentation des recettes et dépenses budgétaires pour 2022 en une section de
 <!-- p. 174 -->
 <!-- entete-page: 174 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
-<!-- tableau id=p174-t117 pages=174-176 unite="(en euros)" -->
+<!-- tableau id=p174-t117 pages=174-176 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Titre 2. Dépenses de Autorisations d’engagement › LFI 2021 | personnel › Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -5150,7 +5124,9 @@ Présentation des recettes et dépenses budgétaires pour 2022 en une section de
 <!-- p. 177 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 177 -->
 
-<!-- tableau id=p177-t131 pages=177-178 unite="(en euros)" -->
+<!-- tableau id=p177-t131 pages=177-178 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2021 | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -5231,7 +5207,9 @@ Présentation des recettes et dépenses budgétaires pour 2022 en une section de
 <!-- p. 179 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 179 -->
 
-<!-- tableau id=p179-t117 pages=179-181 unite="(en euros)" -->
+<!-- tableau id=p179-t117 pages=179-181 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2021 | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
 | Administration générale et territoriale de l'État | 1 261 064 094 | 1 374 480 736 | 1 258 747 552 | 1 332 016 924 |
@@ -5317,7 +5295,9 @@ Présentation des recettes et dépenses budgétaires pour 2022 en une section de
 <!-- p. 182 -->
 <!-- entete-page: 182 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
-<!-- tableau id=p182-t143 pages=182 unite="(en euros)" -->
+<!-- tableau id=p182-t143 pages=182 -->
+- **Unité** : (en euros)
+
 | Titre 4. Charges de la dette de l’État › Mission / Programme | Titre 4. Charges de la dette de l’État › Autorisations d’engagement › LFI 2021 | Titre 4. Charges de la dette de l’État › Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -5332,7 +5312,9 @@ Présentation des recettes et dépenses budgétaires pour 2022 en une section de
 <!-- p. 183 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 183 -->
 
-<!-- tableau id=p183-t139 pages=183 unite="(en euros)" -->
+<!-- tableau id=p183-t139 pages=183 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -5341,10 +5323,8 @@ Présentation des recettes et dépenses budgétaires pour 2022 en une section de
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p183-t287 pages=183 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -5368,10 +5348,8 @@ Missions interministérielles
 | › Vie étudiante | 16 600 000 | 16 600 000 | 15 570 000 | 15 570 000 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p183-t640 pages=183 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -5388,7 +5366,9 @@ Missions ministérielles
 <!-- p. 184 -->
 <!-- entete-page: 184 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
-<!-- tableau id=p184-t117 pages=184 unite="(en euros)" -->
+<!-- tableau id=p184-t117 pages=184 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations d’engagement › LFI 2021 | Titre 5. Dépenses d’investissement › Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 79 861 486 | 82 391 017 | 79 861 486 | 78 679 219 |
@@ -5432,7 +5412,9 @@ Missions ministérielles
 <!-- p. 185 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 185 -->
 
-<!-- tableau id=p185-t117 pages=185 unite="(en euros)" -->
+<!-- tableau id=p185-t117 pages=185 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses › Mission / Programme | Titre 5. Dépenses › Autorisations d’engagement › LFI 2021 | d’investissement › Autorisations d’engagement | d’investissement › Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Médias, livre et industries culturelles |  | 0 | 0 | 8 023 500 | 0 |
@@ -5454,7 +5436,9 @@ Missions ministérielles
 <!-- p. 186 -->
 <!-- entete-page: 186 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
-<!-- tableau id=p186-t139 pages=186 unite="(en euros)" -->
+<!-- tableau id=p186-t139 pages=186 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -5463,10 +5447,9 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
-<!-- tableau id=p186-t287 pages=186-187 unite="(en euros)" -->
-Missions interministérielles
+<!-- tableau id=p186-t287 pages=186-187 -->
+- **Titre** : Missions interministérielles
+- **Unité** : (en euros)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -5528,10 +5511,9 @@ Missions interministérielles
 <!-- p. 187 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 187 -->
 
-###### Missions ministérielles
-
-<!-- tableau id=p187-t663 pages=187-190 unite="(en euros)" -->
-Missions ministérielles
+<!-- tableau id=p187-t663 pages=187-190 -->
+- **Titre** : Missions ministérielles
+- **Unité** : (en euros)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -5638,7 +5620,9 @@ Missions ministérielles
 <!-- p. 191 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 191 -->
 
-<!-- tableau id=p191-t139 pages=191 unite="(en euros)" -->
+<!-- tableau id=p191-t139 pages=191 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -5647,10 +5631,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p191-t287 pages=191 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -5688,7 +5670,9 @@ Missions interministérielles
 <!-- p. 192 -->
 <!-- entete-page: 192 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
-<!-- tableau id=p192-t130 pages=192 unite="(en euros)" -->
+<!-- tableau id=p192-t130 pages=192 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2021 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
 | Agriculture, alimentation, forêt et affaires rurales | 35 753 260 | 42 738 360 | 35 465 760 | 42 738 360 |
@@ -5725,10 +5709,9 @@ Missions interministérielles
 <!-- p. 193 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 193 -->
 
-#### 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2022 à ceux votés pour 2021 (budget général ; hors fonds de concours)
-
-<!-- tableau id=p193-t205 pages=193 unite="(en euros)" -->
-\3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2022 à ceux votés pour 2021 (budget général ; hors fonds de concours)
+<!-- tableau id=p193-t205 pages=193 -->
+- **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2022 à ceux votés pour 2021 (budget général ; hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre / Catégorie | Autorisations d’engagement › LFI 2021 | Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
@@ -5762,10 +5745,9 @@ Missions interministérielles
 <!-- p. 194 -->
 <!-- entete-page: 194 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
-#### 4. Tableau d’évolution des plafonds d’emplois
-
-<!-- tableau id=p194-t148 pages=194-195 unite="(en ETPT)" -->
-\4. Tableau d’évolution des plafonds d’emplois
+<!-- tableau id=p194-t148 pages=194-195 -->
+- **Titre** : 4. Tableau d’évolution des plafonds d’emplois
+- **Unité** : (en ETPT)
 
 | Ministère ou budget annexe / Programme | Emplois 2021 | Emplois 2022 |
 | --- | --- | --- |
@@ -5848,10 +5830,9 @@ Missions interministérielles
 <!-- p. 196 -->
 <!-- entete-page: 196 Projet de loi de finances INFORMATIONS ANNEXES PLF 2022 -->
 
-#### 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2022 à celles de 2021
-
-<!-- tableau id=p196-t162 pages=196 unite="(en euros)" -->
-\5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2022 à celles de 2021
+<!-- tableau id=p196-t162 pages=196 -->
+- **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2022 à celles de 2021
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations | d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5860,10 +5841,8 @@ Missions interministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p196-t303 pages=196 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -5899,7 +5878,9 @@ Missions interministérielles
 <!-- p. 197 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 197 -->
 
-<!-- tableau id=p197-t117 pages=197-198 unite="(en euros)" -->
+<!-- tableau id=p197-t117 pages=197-198 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2021 | Autorisations d’engagement › PLF 2022 | Crédits de LFI 2021 | paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
 | Solidarité, insertion et égalité des chances | 805 000 | 12 455 000 | 805 000 | 12 455 000 |
@@ -5975,10 +5956,9 @@ Missions interministérielles
 <!-- p. 199 -->
 <!-- entete-page: PLF 2022 INFORMATIONS ANNEXES Projet de loi de finances 199 -->
 
-#### 6. Présentation, regroupée par ministère, des crédits proposés pour 2022 par programme du budget général
-
-<!-- tableau id=p199-t194 pages=199-202 unite="(en euros)" -->
-\6. Présentation, regroupée par ministère, des crédits proposés pour 2022 par programme du budget général
+<!-- tableau id=p199-t194 pages=199-202 -->
+- **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2022 par programme du budget général
+- **Unité** : (en euros)
 
 | Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6139,10 +6119,9 @@ Missions interministérielles
 
 #### Tableaux de synthèse des comptes spéciaux
 
-###### Solde des comptes spéciaux
-
-<!-- tableau id=p203-t229 pages=203 unite="(en euros)" -->
-Solde des comptes spéciaux
+<!-- tableau id=p203-t229 pages=203 -->
+- **Titre** : Solde des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -6161,10 +6140,9 @@ Solde des comptes spéciaux
 
 (+ : excédent ; - : charge)
 
-###### Autorisations de découvert des comptes spéciaux
-
-<!-- tableau id=p203-t524 pages=203 unite="(en euros)" -->
-Autorisations de découvert des comptes spéciaux
+<!-- tableau id=p203-t524 pages=203 -->
+- **Titre** : Autorisations de découvert des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2021 | PLF 2022 |
 | --- | --- | --- |

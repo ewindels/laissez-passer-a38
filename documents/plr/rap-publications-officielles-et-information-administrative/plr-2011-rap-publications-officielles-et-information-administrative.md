@@ -37,7 +37,6 @@ errata: []
 # PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
 <!-- p. 3 -->
-<!-- pied-page: http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -195,10 +194,8 @@ SACIJO ;
 
 ## RECETTES CONSTATÉES
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p011-t186 pages=11 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -214,10 +211,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total recettes de fonctionnement |  | 203 500 000 | 224 449 757 | \+20 949 757 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p011-t400 pages=11 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -259,7 +254,7 @@ Total recettes nettes y.c. FDC et ADP 203 500 000 224 449 757 +20 949 757 Le bil
 Les recettes liées à la publication des annonces légales s’élèvent en 2011 à 205 M€ contre 184 M€ en 2010 et 178 M€ en 2009 ce qui traduit la bonne santé du secteur malgré les difficultés économiques liées à la crise.
 
 <!-- tableau id=p012-t297 pages=12 -->
-Elles se décomposent de la façon suivante :
+- **Titre** : Elles se décomposent de la façon suivante :
 
 | catégories | 2011 | 2010 | % d'évolution |
 | --- | --- | --- | --- |
@@ -277,7 +272,7 @@ Comme énoncé plus haut, les recettes des annonces représentent plus de 90 % d
 ### Les autres recettes
 
 <!-- tableau id=p012-t627 pages=12-13 -->
-Elles se déclinent en comptabilité de la façon suivante :
+- **Titre** : Elles se déclinent en comptabilité de la façon suivante :
 
 | Libellé | 2011 |
 | --- | --- |
@@ -316,7 +311,7 @@ Les ventes d’édition et de publications périodiques au numéro et par abonne
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p014-t296 pages=14 -->
-Avertissement Les montants en autorisations d’engagement et crédits de paiement sont présentés hors résultat d’exploitation et hors variation du fonds de roulement.
+- **Titre** : Avertissement Les montants en autorisations d’engagement et crédits de paiement sont présentés hors résultat d’exploitation et hors variation du fonds de roulement.
 
 | Programme / Ministre intéressé Crédits | Autorisations d’engagement | Crédits de paiement | ETPT (*) |
 | --- | --- | --- | --- |
@@ -341,10 +336,8 @@ Avertissement Les montants en autorisations d’engagement et crédits de paieme
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p015-t260 pages=15 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro et intitulé du programme | Autorisations d’engagement › 2010 | Autorisations d’engagement › 2011 | Crédits de paiement › 2010 | Crédits de paiement › 2011 |
 | --- | --- | --- | --- | --- |
@@ -353,10 +346,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 167 024 369 | 161 741 442 | 157 083 049 | 164 482 894 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p015-t380 pages=15 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme | Autorisations d’engagement › 2010 | Autorisations d’engagement › 2011 | Crédits de paiement › 2010 | Crédits de paiement › 2011 |
 | --- | --- | --- | --- | --- |
@@ -392,10 +383,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p017-t260 pages=17 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -413,10 +402,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 161 741 442 | 164 482 894 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p017-t513 pages=17 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -479,10 +466,8 @@ Les effectifs du programme 623 sont ramenés à 419 ETPT, contre 439 réalisés 
 
 Le secteur de la publication des annonces légales a également évolué en 2011 avec la nouvelle offre, dès juillet, des forfaits d’unités de publication d’annonces de marchés publics dont le succès a largement contribué au dynamisme des ventes et des recettes dans ce secteur. En outre, la DILA s’est préparée en 2011 à l’arrêt de la production papier du BOAMP au 1er janvier 2012 et à sa dématérialisation totale dont les investissements nécessaires seront effectués en 2012. En outre, la refonte de la gamme éditoriale de La Documentation française et des Journaux officiels s’est poursuivie en 2011 avec réflexion engagée sur les contenus de périodiques (Cahiers français), leur format (numérisation des projetables de la Documentation Photographique), l’arrêt de certaines revues (Problèmes politiques et sociaux, Regards sur l’actualité, Grande Europe), et le lancement début 2012 de nouvelles collections d’ouvrages comme « Doc en poche ». Le renseignement administratif par téléphone continue sa progression en 2011 avec une augmentation de 9% des appels en 2011. La fréquentation des sites de la DILA a également connu en 2011 une progression des visites, avec plus de 160 millions de visites pour les seuls sites Service Public et Légifrance. Enfin, le programme 623 a apporté sa contribution financière afin de soutenir budgétairement la partie du projet ETALAB correspondante à la promotion et à l’attractivité du site data.gouv.fr ouvert au public début décembre 2011 Les commentaires et les résultats des objectifs et des indicateurs 2011 pour le programme 623 sont présentés dans le volet performance. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-### OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative
-
 <!-- tableau id=p021-t464 pages=21 -->
-OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative
+- **Titre** : OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative
 
 |  |  |
 | --- | --- |
@@ -510,10 +495,8 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 
 ### 2011 / PRÉSENTATION PAR ACTION DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t254 pages=22 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -530,10 +513,8 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 | Total y.c. FDC et ADP ouverts | 0 | 104 523 756 | 104 523 756 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t473 pages=22 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -555,10 +536,8 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 
 ### 2011 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -567,10 +546,8 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 86 437 213 | 6 866 006 | 93 303 219 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t387 pages=23 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -584,10 +561,8 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 
 ### 2010 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t255 pages=24 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -596,10 +571,8 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 82 160 237 | 16 867 791 | 99 028 028 |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t387 pages=24 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -613,10 +586,8 @@ OBJECTIF 1 Moderniser la diffusion légale en développant l’offre numérique 
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p025-t252 pages=25 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2010 | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Consommées pour 2011 | Crédits de paiement › Consommés en 2010 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Consommés pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -631,10 +602,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP prévus | 82 160 237 | 95 158 264 | 86 437 213 | 77 071 935 | 94 811 903 | 88 350 239 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p025-t510 pages=25 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2010 | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Consommées pour 2011 | Crédits de paiement › Consommés en 2010 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Consommés pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -649,20 +618,16 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p026-t274 pages=26 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2011 |  | 6 005 492 |  | 2 047 012 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p026-t390 pages=26 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -674,10 +639,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p027-t236 pages=27 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -713,7 +676,7 @@ ACTION n° 02 : Edition et information administrative
 ### INDICATEUR 1.1 : Progression du nombre de visiteurs uniques sur les nouveaux sites internet créés en 2009 (sites « BOAMP » et « Circulaires »)
 
 <!-- tableau id=p029-t280 pages=29 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -732,7 +695,7 @@ Commentaires : L’outil ne permet pas de mesurer le nombre total de visiteurs d
 ### INDICATEUR 1.2 : Satisfaction des visiteurs du portail "service-public.fr"
 
 <!-- tableau id=p029-t482 pages=29 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -752,7 +715,7 @@ Commentaires : L’enquête statistique est complétée par des questions et des
 ### INDICATEUR 1.3 : Nombre de téléchargements de documents numériques
 
 <!-- tableau id=p029-t705 pages=29 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,7 +744,7 @@ La DILA continue ses efforts de modernisation de la diffusion légale et de dév
 ### INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance », « Journal officiel », « Service-Public »
 
 <!-- tableau id=p031-t338 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -801,7 +764,7 @@ Commentaires : Les règles d’accessibilité sont susceptibles d’augmenter le
 ### INDICATEUR 2.2 : Coût unitaire du renseignement téléphonique sur le "39-39"
 
 <!-- tableau id=p031-t549 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -819,7 +782,7 @@ Commentaires : Le marché avec le prestataire du niveau 1 a été renouvelé fin
 ### INDICATEUR 2.3 : Pourcentage d’annonces traitées en moins de cinq jours
 
 <!-- tableau id=p031-t748 pages=31 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -840,7 +803,7 @@ Commentaires : Le délai inclut les samedis, dimanches et jours fériés.
 ### INDICATEUR 2.4 : Coût moyen de traitement de la page PDF
 
 <!-- tableau id=p032-t235 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -858,7 +821,7 @@ Commentaires : Une augmentation du nombre de pages a été constatée pour les a
 ### INDICATEUR 2.5 : Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- tableau id=p032-t426 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -880,10 +843,8 @@ Le second objectif de performance du programme 623 vise à « Optimiser la produ
 <!-- p. 35 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 35 -->
 
-## JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p035-t127 pages=35 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -908,10 +869,9 @@ Précisions méthodologiques
 
 Les variations sensibles des ETPT par catégories entre la LFI 2011 et le RAP 2011 résultent du changement de méthode de classement des agents dans les différentes catégories d’emplois opéré au RAP 2010. En effet, jusqu’à l’élaboration de la LFI 2011, les agents contractuels de droit public de l’ex DDF étaient ventilés dans les catégories A, B et C et seuls les agents contractuels de droit privé de l’ex DJO figuraient dans la catégorie des contractuels. Ce changement de méthode consiste à considérer que désormais l’ensemble des contractuels de droit public ou privé, sont regroupés dans la catégorie des contractuels, d’où les mouvements de vases communicants constatés entre les catégories A, B et C et la catégorie des contractuels.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p035-t547 pages=35 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p035-t547 pages=35 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -927,10 +887,8 @@ Les variations sensibles des ETPT par catégories entre la LFI 2011 et le RAP 20
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p036-t162 pages=36 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2011 | ETPT Réalisation 2011 | ETP au 31/12/2011 |
 | --- | --- | --- | --- |
@@ -949,10 +907,8 @@ Le plafond d’emplois est fixé pour 2011 à 448 ETPT. Le niveau de consommatio
 
 - départements « Impressions et de la transparence économique et financière » (DTEF). Ces deux services, engagés dans la modernisation de leurs procédures et de leur organisation ont mis en place, dans le cadre d’accords d’entreprise, des formations (à la conduite de machines pour le premier, au traitement de plusieurs types d’annonces pour le second) qui rendent nécessaire le remplacement en production des agents pendant les sessions de formation. Le recours à des CDD satisfait également d’autres besoins, de nature plus classique tels que le surcroît d’activité et le remplacement de départs pour maladie de longue durée.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p036-t608 pages=36 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -964,10 +920,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 37 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 37 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p037-t137 pages=37 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -1016,10 +970,8 @@ Le socle de l’exécution 2010 correspond au coût total sur 12 mois des effect
 
 En 2011, la seule mesure générale intervenue a été l’augmentation conventionnelle des personnels de droit privé à compter du 1er juin.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p038-t360 pages=38 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,10 +982,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Total |  |  |  |  |  | 222 090 | 222 090 |
 <!-- /tableau -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p038-t528 pages=38 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2010 | LFI 2011 | Réalisation 2011 |
 | --- | --- | --- | --- |
@@ -1050,10 +1000,8 @@ La contribution au CAS Pensions pour l’année 2011 est fondée sur un taux de 
 <!-- p. 39 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 39 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p039-t150 pages=39 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1210,10 +1158,8 @@ Les engagements non couverts par des paiements au 31 décembre 2011 s’élèven
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Diffusion légale
-
 <!-- tableau id=p042-t204 pages=42 -->
-ACTION n° 01 : Diffusion légale
+- **Titre** : ACTION n° 01 : Diffusion légale
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1230,10 +1176,8 @@ Les crédits consommés en achats et services extérieurs se montent en 2011 à 
 <!-- p. 43 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 43 -->
 
-### ACTION n° 02 : Edition et information administrative
-
 <!-- tableau id=p043-t147 pages=43 -->
-ACTION n° 02 : Edition et information administrative
+- **Titre** : ACTION n° 02 : Edition et information administrative
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1378,7 +1322,7 @@ Les dépenses d’investissement s’élèvent, pour l’année 2011, à 6 866 0
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 45 -->
 
 <!-- tableau id=p045-t141 pages=45 -->
-n° libellé AE EJ Paiements
+- **Titre** : n° libellé AE EJ Paiements
 
 |  |  |  |
 | --- | --- | --- |
@@ -1555,10 +1499,8 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 
 ### 2011 / PRÉSENTATION PAR ACTION DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p050-t254 pages=50 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1575,10 +1517,8 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 | Total y.c. FDC et ADP ouverts | 0 | 87 326 060 | 87 326 060 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p050-t481 pages=50 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1600,10 +1540,8 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 
 ### 2011 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t255 pages=51 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1612,10 +1550,8 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 75 304 229 | 6 515 683 | 81 819 912 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p051-t395 pages=51 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1629,10 +1565,8 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 
 ### 2010 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t255 pages=52 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1641,10 +1575,8 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 84 864 132 | 5 121 724 | 89 985 856 |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t395 pages=52 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1658,10 +1590,8 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p053-t252 pages=53 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2010 | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Consommées pour 2011 | Crédits de paiement › Consommés en 2010 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Consommés pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1676,10 +1606,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP prévus | 84 864 132 | 77 265 486 | 75 304 229 | 80 011 114 | 80 723 632 | 76 132 655 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p053-t494 pages=53 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2010 | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Consommées pour 2011 | Crédits de paiement › Consommés en 2010 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Consommés pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1693,20 +1621,16 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p054-t274 pages=54 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2011 |  | 2 997 274 |  | 1 560 503 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p054-t390 pages=54 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1718,10 +1642,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p055-t236 pages=55 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1761,7 +1683,7 @@ ACTION n° 02 : Promotion et distribution des publications
 ### INDICATEUR 1.1 : Ratio d’efficience bureautique
 
 <!-- tableau id=p057-t256 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1779,7 +1701,7 @@ Commentaires : L’acquisition de nouveaux postes a été ralentie au 2e semestr
 ### INDICATEUR 1.2 : Ratio d’efficience de la gestion des ressources humaines
 
 <!-- tableau id=p057-t445 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1799,7 +1721,7 @@ Commentaires : Il est tenu compte du nombre de fiches de paie établies chaque m
 ### INDICATEUR 1.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-5217 du 10 juillet 1987
 
 <!-- tableau id=p057-t650 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1824,7 +1746,7 @@ Par commodité, ce sont trois ratios interministériels qui sont associés à ce
 ### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
 <!-- tableau id=p058-t528 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1853,10 +1775,8 @@ Retardée par les changements de locaux intervenus fin 2009 et fin 2010, la cons
 <!-- p. 60 -->
 <!-- entete-page: 60 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-## JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p060-t127 pages=60 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -1883,10 +1803,9 @@ Les variations sensibles des ETPT par catégories entre la LFI 2011 et le RAP 20
 
 \1. 5 ETPT en LFI 2011 et non pas 4, et 0 en écart à la LFI 2011 et non pas +1 pour la catégorie A+ 2. 133 ETPT en LFI 2011 et non pas 134, et  -104 en écart à la LFI 2011 et non pas -105 pour la catégorie A.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p060-t634 pages=60 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p060-t634 pages=60 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1902,10 +1821,8 @@ Les variations sensibles des ETPT par catégories entre la LFI 2011 et le RAP 20
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p061-t162 pages=61 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2011 | ETPT Réalisation 2011 | ETP au 31/12/2011 |
 | --- | --- | --- | --- |
@@ -1926,10 +1843,8 @@ Janvier : - 12 Mai : - 9,5 Décembre : - 9,84 -Contractuels de  droit public « 
 
 Janvier : - 20.65 Décembre : - 13,33 2/ Les populations de CDI de droit privé demeurent au contraire stables en 2011, avec des motifs très ponctuels embauche (avec éventuellement tuilage durant quelques mois) ou titularisation de quelques agents sur des emplois très spécifiques (médecin, gestionnaire de rémunération…).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p061-t573 pages=61 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -1938,10 +1853,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total Transferts de gestion |  | 402 | 368 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p061-t696 pages=61-62 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -2019,10 +1932,8 @@ Enfin, la différence entre le total des éléments salariaux et l’exécution 
 
 En 2011, la seule mesure générale intervenue a été l’augmentation conventionnelle des personnels de droit privé à compter du 1er juin.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p063-t421 pages=63 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2033,10 +1944,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Total |  |  |  |  |  | 193 093 | 193 093 |
 <!-- /tableau -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p063-t589 pages=63 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2010 | LFI 2011 | Réalisation 2011 |
 | --- | --- | --- | --- |
@@ -2053,10 +1962,8 @@ La contribution au CAS Pension pour l’année 2011 est fondée sur un taux de 6
 <!-- p. 64 -->
 <!-- entete-page: 64 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p064-t150 pages=64 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -2072,10 +1979,8 @@ PRESTATIONS SOCIALES
 
 La rubrique « autres » des prestations sociales est constituée des versements effectués dans le cadre d’aides aux séjours en colonies de vacance, d’aides de secours et  d’allocations pour la garde des jeunes enfants.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p064-t351 pages=64 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2095,10 +2000,8 @@ Les dépenses d’action sociale en fonctionnement ont représentées en 2011 :
 <!-- p. 65 -->
 <!-- entete-page: PLR 2011 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 65 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p065-t170 pages=65 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -2109,7 +2012,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p065-t409 pages=65 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2142,10 +2045,8 @@ Le montant total des engagements non couverts par des paiements au 31/12/2011 s�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Pilotage, modernisation et activités numériques
-
 <!-- tableau id=p067-t204 pages=67 -->
-ACTION n° 01 : Pilotage, modernisation et activités numériques
+- **Titre** : ACTION n° 01 : Pilotage, modernisation et activités numériques
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2284,7 +2185,7 @@ L’exécution des dépenses d’investissement pour l’année 2011 s’élève
 <!-- entete-page: PLR 2011 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 69 -->
 
 <!-- tableau id=p069-t129 pages=69 -->
-n° libellé AE EJ Paiements
+- **Titre** : n° libellé AE EJ Paiements
 
 | Progiciel GRH |  |  |
 | --- | --- | --- |
@@ -2360,10 +2261,8 @@ n° libellé AE EJ Paiements
 
 TOTAUX : 5 307 949,98 6 515 683,29 6 532 909,95
 
-### ACTION n° 02 : Promotion et distribution des publications
-
 <!-- tableau id=p069-t491 pages=69 -->
-ACTION n° 02 : Promotion et distribution des publications
+- **Titre** : ACTION n° 02 : Promotion et distribution des publications
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |

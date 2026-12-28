@@ -299,19 +299,17 @@ Concernant le programme 741, les dépenses de pensions des fonctionnaires civils
 
 Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte d'augmentation des dépenses, les taux de contributions ont nettement progressé depuis la création du CAS « Pensions ». Les taux civils ont progressé en effet de 3,05 points de pourcentage par an en moyenne entre 2006 et 2014 et les taux militaires de 3,26 points. Ils n’ont plus évolué depuis 2014.
 
-### Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2017
-
 <!-- tableau id=p015-t188 pages=15 -->
-Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2017
+- **Titre** : Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2017
 
 |  | 2006 | / | 2010 | 2011 | 2012 | 2013 | 2014 | / | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | au titre des pensions civiles | 49,90 % | / | 62,14 % | 65,39 % | 68,59 % | 71,78 % * | 74,28 % | / | 74,28 % |
 | › au titre des pensions militaires | 100,00 % | / | 108,63 % | 114,14 % | 121,55 % | 126,07 % | 126,07 % | / | 126,07 % |
 | › au titre des allocations temporaire d’invalidité (civils) | 0,30 % | / | 0,33 % | 0,33 % | 0,33 % | 0,32 % | 0,32 % | / | 0,32 % |
-<!-- /tableau -->
 
-Note : * Le taux pour 2013 est présenté en moyenne annuelle (74,28 % sur les 11 premiers mois et 40,28 % en décembre). L’historique des taux depuis 2006 est disponible dans le Rapport sur les pensions de retraite de la fonction publique (« Jaune Pensions ») annexé chaque année au PLF.
+- **Note** : * Le taux pour 2013 est présenté en moyenne annuelle (74,28 % sur les 11 premiers mois et 40,28 % en décembre). L’historique des taux depuis 2006 est disponible dans le Rapport sur les pensions de retraite de la fonction publique (« Jaune Pensions ») annexé chaque année au PLF.
+<!-- /tableau -->
 
 ### Graphique : Progression des dépenses de pensions civiles et militaires de l’État et du régime des ouvriers d’État entre 1990 et 2017 (et en moyenne par an)
 
@@ -321,10 +319,8 @@ Concernant le programme 742, l’augmentation des dépenses de pensions des ouvr
 
 La subvention de l’État au Fonds spécial des pensions des ouvriers des établissements industriels d’État est également dynamique. De 2006 à 2017, elle progresse de 3,6 % par an en moyenne, soit une augmentation de 423 M€ sur la période. Toutefois, du fait du recul des pensionnés, cette subvention a connu entre 2016 et 2017 un recul de 1,0 %.
 
-### Tableau : Montant de la subvention d’équilibre du budget de l’État au FSPOEIE (M€ courants)
-
 <!-- tableau id=p015-t653 pages=15 -->
-Tableau : Montant de la subvention d’équilibre du budget de l’État au FSPOEIE (M€ courants)
+- **Titre** : Tableau : Montant de la subvention d’équilibre du budget de l’État au FSPOEIE (M€ courants)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -338,17 +334,15 @@ Outre la subvention, la participation de l’État au financement des dépenses 
 <!-- p. 16 -->
 <!-- entete-page: 16 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
-### Tableau : Taux de la contribution employeur au FSPOEIE (en %)
-
 <!-- tableau id=p016-t131 pages=16 -->
-Tableau : Taux de la contribution employeur au FSPOEIE (en %)
+- **Titre** : Tableau : Taux de la contribution employeur au FSPOEIE (en %)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux | 24,00 | 24,00 | 24,00 | 27,00 | 30,00 | 33,00 | 33,04* | 33,23 | 33,87 | 34,28 | 34,51 | 34,63 |
-<!-- /tableau -->
 
-Note : * Le taux pour 2012 est présenté en moyenne annuelle (33,0 % sur les 10 premiers mois et 33,23 % en novembre-décembre). Les taux pour 2015, 2016 et 2017 tiennent compte de la combinaison des augmentations prévues par le décret n° 2012-847 du 2 juillet 2012 (financement de l’élargissement des départs anticipés pour carrière longue), par la réforme des retraites de 2013-2014 (décrets n°2013-1290 du 27 décembre 2013 et n° 2014-1531 du 17 décembre 2014 concrétisant l’augmentation de la cotisation déplafonnée à la Cnav de 0,05 point prévue pour 2015, 2016 et 2017) et par les accords Agirc-Arrco du 13 mars 2013 et du 30 octobre 2015.
+- **Note** : * Le taux pour 2012 est présenté en moyenne annuelle (33,0 % sur les 10 premiers mois et 33,23 % en novembre-décembre). Les taux pour 2015, 2016 et 2017 tiennent compte de la combinaison des augmentations prévues par le décret n° 2012-847 du 2 juillet 2012 (financement de l’élargissement des départs anticipés pour carrière longue), par la réforme des retraites de 2013-2014 (décrets n°2013-1290 du 27 décembre 2013 et n° 2014-1531 du 17 décembre 2014 concrétisant l’augmentation de la cotisation déplafonnée à la Cnav de 0,05 point prévue pour 2015, 2016 et 2017) et par les accords Agirc-Arrco du 13 mars 2013 et du 30 octobre 2015.
+<!-- /tableau -->
 
 Concernant le programme 743, la spécificité de ses dépenses (pensions et allocations non soumises à cotisation) entraîne mécaniquement un ajustement des recettes provenant du budget général.
 
@@ -392,10 +386,8 @@ Le solde cumulé du compte s’élève à 5,1 Md€ à fin 2017, après 3,2 Md�
 
 Son niveau est actuellement situé au-dessus du seuil minimal mentionné dans les recommandations de la Cour des comptes et du Parlement. Ce niveau élevé ne pose pas de difficulté budgétaire ; il n’apparaît donc pas souhaitable de réduire le niveau des taux de contribution au CAS Pensions, en budgétisation ou en cours d’année, dans la mesure où la dynamique spontanée des dépenses de pension fera décroître mécaniquement le niveau du solde cumulé du CAS Pensions à un niveau plus proche du seuil minimal de 1 Md€ à partir de 2020.
 
-### Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
-
 <!-- tableau id=p018-t222 pages=18 -->
-Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
+- **Titre** : Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -822,7 +814,7 @@ En exécution, le solde budgétaire de l’exercice 2017 du programme s’établ
 | P 743 | 30 971 574 | 0 | -5 285 151 | 25 686 423 |
 | Total CAS | 3 162 348 832 | 2 217 559 000 | 1 938 476 438 | 5 100 825 271 |
 
-* Le solde cumulé du CAS au 31/12/2016 correspond au montant inscrit dans la loi de règlement pour 2016. Les montants 2017 sont issus de restitutions Chorus.
+- **Note** : * Le solde cumulé du CAS au 31/12/2016 correspond au montant inscrit dans la loi de règlement pour 2016. Les montants 2017 sont issus de restitutions Chorus.
 <!-- /tableau -->
 
 ### Appréciation globale de la performance
@@ -876,7 +868,7 @@ L'extension de ce parcours usagers rénové est appuyé par un dispositif de com
 ### INDICATEUR 1.1 Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- tableau id=p034-t308 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -899,7 +891,7 @@ Source des données : Direction du budget / DGFiP - Service des retraites de l�
 ### INDICATEUR 1.2 Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
 <!-- tableau id=p034-t651 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,7 +923,7 @@ Les résultats 2017 des indicateurs 1.1 et 1.2 ne sont pas disponibles à la dat
 ### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p035-t421 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -958,15 +950,15 @@ L’évolution de cet indicateur peut s’analyser au regard de trois indicateur
 ### Âge moyen à la date de radiation des cadres
 
 <!-- tableau id=p036-t242 pages=36 -->
-Indicateur de suivi 2-1-1 : Âge moyen à la radiation des cadres
+- **Titre** : Indicateur de suivi 2-1-1 : Âge moyen à la radiation des cadres
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels civils | An | 60,78 | 61,05 | 61,30 | 61,36 | 61,60 | 61,55 | 61,56 |
 | Personnels militaires | An | 47,09 | 47,62 | 48,01 | 48,02 | 48,70 | 48,22 | 48,36 |
-<!-- /tableau -->
 
-Champ : flux de nouveaux retraités ayants droit liquidant pour ancienneté seule (c'est-à-dire hors départs pour invalidité et motifs familiaux) dont la pension a commencé à être payée l’année considérée. Nota : Le périmètre de calcul de la durée moyenne de cotisation des militaires exclut les soldes de réserves qui sont devenues des pensions à l'âge de 67 ans afin de ne pas augmenter artificiellement l’âge moyen à la radiation des cadres.
+- **Champ** : flux de nouveaux retraités ayants droit liquidant pour ancienneté seule (c'est-à-dire hors départs pour invalidité et motifs familiaux) dont la pension a commencé à être payée l’année considérée. Nota : Le périmètre de calcul de la durée moyenne de cotisation des militaires exclut les soldes de réserves qui sont devenues des pensions à l'âge de 67 ans afin de ne pas augmenter artificiellement l’âge moyen à la radiation des cadres.
+<!-- /tableau -->
 
 Source des données : DGFiP – service des retraites de l'État, base de flux annuels.
 
@@ -974,10 +966,8 @@ L’âge moyen de départ à la retraite des cadres civils progresse de plus de 
 
 #### Personnels civils
 
-### Âge moyen à la radiation des cadres des personnels civils de 2013 à 2017, hommes/femmes, actifs/sédentaires
-
 <!-- tableau id=p036-t492 pages=36 -->
-Âge moyen à la radiation des cadres des personnels civils de 2013 à 2017, hommes/femmes, actifs/sédentaires
+- **Titre** : Âge moyen à la radiation des cadres des personnels civils de 2013 à 2017, hommes/femmes, actifs/sédentaires
 
 |  |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -990,11 +980,10 @@ L’âge moyen de départ à la retraite des cadres civils progresse de plus de 
 | › Ensemble | Hommes | 60,51 | 60,78 | 61,01 | 61,09 | 61,32 |
 | › | Femmes | 61,06 | 61,33 | 61,62 | 61,64 | 61,82 |
 |  | Ensemble | 60,78 | 61,05 | 61,30 | 61,36 | 61,56 |
+
+- **Source** : DGFiP – service des retraites de l'État, bases des pensions 2013 à 2017 (provisoire pour 2017).
+- **Champ** : flux de nouveaux retraités civils de droits directs, dont la pension est entrée en paiement l’année considérée, et qui ont liquidé leur pension pour ancienneté.
 <!-- /tableau -->
-
-Source : DGFiP – service des retraites de l'État, bases des pensions 2013 à 2017 (provisoire pour 2017).
-
-Champ : flux de nouveaux retraités civils de droits directs, dont la pension est entrée en paiement l’année considérée, et qui ont liquidé leur pension pour ancienneté.
 
 Un élargissement du dispositif de retraite anticipée pour carrière longue est intervenu en 2012. En conséquence les départs anticipés pour carrière longue continuent à augmenter : 9 600 départs en 2017 contre 8 600 en 2016. Comme l'âge moyen de retraite hors carrière longue pour les sédentaires est de 61 ans 9 mois en 2017 alors que pour les carrières longues, il est de 60 ans 6 mois, cela ralentit la progression de l’âge moyen de départ à la retraite.
 
@@ -1003,21 +992,18 @@ Un élargissement du dispositif de retraite anticipée pour carrière longue est
 
 #### Militaires
 
-### Âge moyen à la radiation des cadres des militaires, distingué entre officiers et non officiers
-
 <!-- tableau id=p037-t150 pages=37 -->
-Âge moyen à la radiation des cadres des militaires, distingué entre officiers et non officiers
+- **Titre** : Âge moyen à la radiation des cadres des militaires, distingué entre officiers et non officiers
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Officiers | 52,35 | 52,70 | 52,74 | 52,59 | 53,44 |
 | Non officiers | 46,06 | 46,48 | 46,97 | 47,21 | 47,50 |
 | Tous militaires | 47,09 | 47,62 | 48,01 | 48,02 | 48,36 |
+
+- **Source** : DGFiP – service des retraites de l'État, bases des pensions 20013 à 2017 (provisoire pour 2017).
+- **Champ** : flux de nouveaux retraités militaires de droits directs, dont la pension est entrée en paiement l’année considérée, et qui ont liquidé leur pension pour ancienneté (hors soldes de réserve ou pensions d’anciennes soldes de réserve).
 <!-- /tableau -->
-
-Source : DGFiP – service des retraites de l'État, bases des pensions 20013 à 2017 (provisoire pour 2017).
-
-Champ : flux de nouveaux retraités militaires de droits directs, dont la pension est entrée en paiement l’année considérée, et qui ont liquidé leur pension pour ancienneté (hors soldes de réserve ou pensions d’anciennes soldes de réserve).
 
 En 2017, l’âge moyen de radiation des cadres des militaires progresse de 4 mois. Cette progression est beaucoup plus forte chez les officiers (+9 mois) alors qu'elle est de un peu moins de 4 mois pour les non-officiers.
 
@@ -1026,15 +1012,15 @@ Cette progression s’explique par celle de l’âge de départ suite à la réf
 ### Durée moyenne de cotisation
 
 <!-- tableau id=p037-t406 pages=37 -->
-Indicateur de suivi 2-1-2 : Durée moyenne de cotisation* au sein du régime PCMR
+- **Titre** : Indicateur de suivi 2-1-2 : Durée moyenne de cotisation* au sein du régime PCMR
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels civils | Trimestre | 145,4 | 146,1 | 146,9 | 147,6 | 148,0 | 147,3 | 148,2 |
 | Personnels militaires | Trimestre | 135,8 | 138,5 | 142,0 | 139,9 | 144,0 | 140,9 | 138,6 |
-<!-- /tableau -->
 
-Champ : flux de nouveaux retraités ayants droit liquidant pour ancienneté seule (c'est-à-dire hors départs pour invalidité et motifs familiaux) dont la pension a commencé à être payée l’année considérée. Nota : Le périmètre de calcul de la durée moyenne de cotisation des militaires exclut les soldes de réserves qui sont devenues des pensions à l'âge de 67 ans afin de ne pas augmenter artificiellement la durée moyenne de cotisation.
+- **Champ** : flux de nouveaux retraités ayants droit liquidant pour ancienneté seule (c'est-à-dire hors départs pour invalidité et motifs familiaux) dont la pension a commencé à être payée l’année considérée. Nota : Le périmètre de calcul de la durée moyenne de cotisation des militaires exclut les soldes de réserves qui sont devenues des pensions à l'âge de 67 ans afin de ne pas augmenter artificiellement la durée moyenne de cotisation.
+<!-- /tableau -->
 
 Source des données : DGFiP – service des retraites de l'État, base de flux annuels.
 
@@ -1042,21 +1028,18 @@ Source des données : DGFiP – service des retraites de l'État, base de flux a
 
 #### Personnels civils
 
-### Durées moyennes de services et bonifications retenues pour les civils (en trimestres)
-
 <!-- tableau id=p037-t604 pages=37 -->
-Durées moyennes de services et bonifications retenues pour les civils (en trimestres)
+- **Titre** : Durées moyennes de services et bonifications retenues pour les civils (en trimestres)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Sédentaires | 143,9 | 144,4 | 144,8 | 145,4 | 145,9 |
 | Actifs | 149,8 | 151,0 | 152,8 | 153,7 | 154,7 |
 | Tous civils | 145,4 | 146,1 | 146,9 | 147,6 | 148,2 |
+
+- **Source** : DGFiP – service des retraites de l'État, bases des pensions 2007 à 2017 (provisoire pour 2017).
+- **Champ** : flux de nouveaux retraités civils ayants droit, dont la pension est entrée en paiement l’année considérée, et qui ont liquidé leur pension pour ancienneté.
 <!-- /tableau -->
-
-Source : DGFiP – service des retraites de l'État, bases des pensions 2007 à 2017 (provisoire pour 2017).
-
-Champ : flux de nouveaux retraités civils ayants droit, dont la pension est entrée en paiement l’année considérée, et qui ont liquidé leur pension pour ancienneté.
 
 Pour les fonctionnaires civils, la durée moyenne de services et bonifications retenus progresse de plus 2 mois et atteint 148,2 trimestres. La durée de services et bonifications retenus pour les hommes progresse de plus de 2 mois, cette évolution doit être mise en regard de l’évolution de la durée d’assurance tous régimes, qui progresse de 1 trimestre sur le même périmètre.
 
@@ -1068,18 +1051,17 @@ L’évolution de la durée moyenne de services et bonifications retenus pour la
 La progression de la durée moyenne est essentiellement la conséquence de l'augmentation des services et non des bonifications.
 
 <!-- tableau id=p038-t240 pages=38 -->
-Militaires Durées moyennes de services et bonifications retenues pour les militaires (en trimestres)
+- **Titre** : Militaires Durées moyennes de services et bonifications retenues pour les militaires (en trimestres)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Officiers | 157,0 | 158,5 | 160,5 | 160,9 | 158,7 |
 | Non officiers | 131,6 | 134,0 | 137,9 | 136,1 | 135,2 |
 | Tous militaires | 135,8 | 138,5 | 142,0 | 139,9 | 138,6 |
+
+- **Source** : DGFiP – service des retraites de l'État, bases des pensions 2007 à 2017 (provisoire pour 2017).
+- **Champ** : flux de nouveaux retraités militaires de droits directs, dont la pension est entrée en paiement l’année considérée, et qui ont liquidé leur pension pour ancienneté (hors soldes de réserve ou pensions d’anciennes soldes de réserve).
 <!-- /tableau -->
-
-Source : DGFiP – service des retraites de l'État, bases des pensions 2007 à 2017 (provisoire pour 2017).
-
-Champ : flux de nouveaux retraités militaires de droits directs, dont la pension est entrée en paiement l’année considérée, et qui ont liquidé leur pension pour ancienneté (hors soldes de réserve ou pensions d’anciennes soldes de réserve).
 
 En 2017, la durée moyenne retenue de services et bonifications des militaires baisse de 4 mois. La durée moyenne diminue de 6 mois pour les officiers et d'environ 3 mois pour les autres militaires.
 
@@ -1088,15 +1070,15 @@ Cette évolution résulte essentiellement d’une diminution marquée de la dur�
 ### Parts des agents concernés par la décote et la surcote
 
 <!-- tableau id=p038-t486 pages=38 -->
-Indicateur de suivi 2-1-3 : Part des agents concernés par la décote et par la surcote
+- **Titre** : Indicateur de suivi 2-1-3 : Part des agents concernés par la décote et par la surcote
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents concernés par la décote (civils) | % | 15,71 | 14,18 | 13,08 | 12,54 | 14,00 | 11,75 | 14,11 |
 | Part des agents concernés par la surcote (civils) | % | 31,25 | 31,14 | 31,49 | 29,86 | 29,00 | 27,77 | 27,56 |
-<!-- /tableau -->
 
-Champ : flux de nouveaux retraités ayants droit dont la pension a commencé à être payée l'année considérée (tous motifs confondus). Cet indicateur est établi sur la base de l'ensemble des départs à la retraite. Les décotes ou surcotes relatives aux pensions élevées au minimum garanti (article L. 17 du CPCMR) ne sont pas prises en compte dans l'indicateur.
+- **Champ** : flux de nouveaux retraités ayants droit dont la pension a commencé à être payée l'année considérée (tous motifs confondus). Cet indicateur est établi sur la base de l'ensemble des départs à la retraite. Les décotes ou surcotes relatives aux pensions élevées au minimum garanti (article L. 17 du CPCMR) ne sont pas prises en compte dans l'indicateur.
+<!-- /tableau -->
 
 Source des données : DGFiP – service des retraites de l'État, base de flux annuels.
 
@@ -1107,18 +1089,16 @@ Ces deux dispositifs sont une incitation significative dans arbitrage entre l'â
 <!-- p. 39 -->
 <!-- entete-page: PLR 2017 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 39 -->
 
-### Montants mensuels moyens de la décote et de la surcote pour les agents civils concernés (en euros)
-
 <!-- tableau id=p039-t132 pages=39 -->
-Montants mensuels moyens de la décote et de la surcote pour les agents civils concernés (en euros)
+- **Titre** : Montants mensuels moyens de la décote et de la surcote pour les agents civils concernés (en euros)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Perte liée à la décote | 120,66 | 138,38 | 140,81 | 156,45 | 163,18 |
 | Bénéfice lié à la surcote | 304,02 | 322,58 | 317,32 | 290,46 | 271,22 |
-<!-- /tableau -->
 
-Champ : flux de nouveaux retraités ayants droit civils dont la pension a commencé à être payée l'année considérée (tous motifs confondus). Cet indicateur est établi sur la base de l'ensemble des départs à la retraite. Les décotes ou surcotes relatives aux pensions élevées au minimum garanti (article L. 17 du CPCMR) ne sont pas prises en compte dans l'indicateur.
+- **Champ** : flux de nouveaux retraités ayants droit civils dont la pension a commencé à être payée l'année considérée (tous motifs confondus). Cet indicateur est établi sur la base de l'ensemble des départs à la retraite. Les décotes ou surcotes relatives aux pensions élevées au minimum garanti (article L. 17 du CPCMR) ne sont pas prises en compte dans l'indicateur.
+<!-- /tableau -->
 
 Source des données : DGFiP – service des retraites de l'État, base de flux annuels.
 
@@ -1137,10 +1117,8 @@ En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1157,10 +1135,8 @@ En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit
 | Total des AE consommées |  | 53 879 958 893 | 79 235 | 314 027 | 53 880 352 155 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t488 pages=40 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1182,10 +1158,8 @@ En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p041-t255 pages=41 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1199,10 +1173,8 @@ En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit
 | Total des AE consommées |  | 53 156 333 901 | 65 421 | 131 259 |  | 53 156 530 581 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p041-t450 pages=41 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1219,10 +1191,8 @@ En 2017, 28 % des nouvelles pensions civiles bénéficient d’une surcote, soit
 <!-- p. 42 -->
 <!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p042-t237 pages=42 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,20 +1216,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p043-t274 pages=43 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2017 | 1 297 692 380 | 2 339 370 | 1 297 692 380 | 2 339 370 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p043-t382 pages=43 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1271,10 +1237,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t224 pages=44 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1293,10 +1257,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p044-t490 pages=44 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1316,10 +1278,8 @@ Le montant des reports de crédits est identique en autorisations d’engagement
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p045-t195 pages=45 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2016 | Prévision LFI 2017 | Exécution 2017 |
 | --- | --- | --- | --- |
@@ -1340,10 +1300,8 @@ Les AE et CP sont détaillés selon la catégorie budgétaire des dépenses : co
 <!-- p. 46 -->
 <!-- entete-page: 46 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p046-t161 pages=46 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1354,7 +1312,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p046-t403 pages=46 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1380,10 +1338,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p047-t220 pages=47 -->
-ACTION N° 01 Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
+- **Titre** : ACTION N° 01 Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1396,7 +1352,7 @@ ACTION N° 01 Fonctionnaires civils relevant du code des pensions civiles et mil
 Les dépenses de l'action comprennent pour l'essentiel les pensions civiles ; elles incluent également des transferts inter-régimes au titre des fonctionnaires civils et, marginalement, d'autres dépenses.
 
 <!-- tableau id=p047-t415 pages=47 -->
-Les dépenses de pensions civiles en 2017 (43 016 M€) sont inférieures de 50 M€ au montant prévu en LFI.
+- **Titre** : Les dépenses de pensions civiles en 2017 (43 016 M€) sont inférieures de 50 M€ au montant prévu en LFI.
 
 | En M€ | LFI 2017 | RAP 2017 | Écart entre le RAP et la LFI 2017 |
 | --- | --- | --- | --- |
@@ -1452,10 +1408,8 @@ Les autres dépenses (remboursements de cotisations et contributions acquittées
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p049-t182 pages=49 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1464,10 +1418,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses exécutées sur ce titre correspondent aux intérêts moratoires et frais de justice payés suite à des décisions de justice défavorables à l’État.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p049-t329 pages=49 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1476,10 +1428,8 @@ DÉPENSES D’INTERVENTION
 
 La dépense de 314 k€ exécutée sur ce titre correspond au remboursement fait auprès du fonds de solidarité vieillesse (FSV) dans le cadre du minimum vieillesse. En effet, sur l’année 2016, le montant de l’avance a été supérieur au montant des prestations versées au titre du minimum vieillesse. La régularisation, en l’occurrence le remboursement au FSV, est intervenue en 2017.
 
-### ACTION N° 02 Militaires relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p049-t535 pages=49 -->
-ACTION N° 02 Militaires relevant du code des pensions civiles et militaires de retraite
+- **Titre** : ACTION N° 02 Militaires relevant du code des pensions civiles et militaires de retraite
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1544,10 +1494,8 @@ Les autres dépenses exécutées sur le titre 2 s’élèvent à 65 K€ et corr
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p051-t233 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1556,10 +1504,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses exécutées sur ce titre correspondent aux intérêts moratoires et frais de justice payés suite à des décisions de justice défavorables à l’État.
 
-### ACTION N° 03 Allocations temporaires d'invalidité
-
 <!-- tableau id=p051-t415 pages=51 -->
-ACTION N° 03 Allocations temporaires d'invalidité
+- **Titre** : ACTION N° 03 Allocations temporaires d'invalidité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1567,20 +1513,16 @@ ACTION N° 03 Allocations temporaires d'invalidité
 | Crédits de paiement | 138 750 000 | 50 000 | 138 800 000 | 138 655 781 | 0 | 138 655 781 |
 <!-- /tableau -->
 
-### TITRE 2
-
 <!-- tableau id=p051-t514 pages=51 -->
-TITRE 2
+- **Titre** : TITRE 2
 
 |  |
 | --- |
 | Les dépenses d’allocations temporaires d’invalidité pour 2017 s’élèvent à 139 M€ et ont été correctement anticipées en LFI, dans un contexte de stabilité des effectifs bénéficiaires, de 59 400 allocataires fin 2017 contre 59 600 fin 2016, et du taux d'invalidité moyen oscillant entre 16 et 17 %. ÉLÉMENTS DE LA DÉPENSE PAR NATURE |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p051-t665 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1671,7 +1613,7 @@ La performance du programme met en évidence globalement une amélioration des i
 ### INDICATEUR 1.1 Coût du processus de contrôle d'une liquidation
 
 <!-- tableau id=p056-t308 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1687,7 +1629,7 @@ Source des données : Caisse des dépôts et consignations (CDC) Mode de calcul 
 ### INDICATEUR 1.2 Dépenses de gestion pour 100€ de pension
 
 <!-- tableau id=p056-t584 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1720,7 +1662,7 @@ S’agissant du rapport entre la rémunération versée par l’État à la CDC 
 ### INDICATEUR 2.1 Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p057-t478 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1751,7 +1693,7 @@ Il convient de souligner que l’ancien indicateur 2.2 « taux de recouvrement d
 ### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p058-t322 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1777,10 +1719,8 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1799,10 +1739,8 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 | Total des AE consommées |  | 1 895 749 511 | 7 422 415 | 1 903 171 926 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t511 pages=59 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1826,10 +1764,8 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p060-t255 pages=60 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1845,10 +1781,8 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 | Total des AE consommées |  | 1 890 456 432 | 7 177 933 |  | 1 897 634 365 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p060-t473 pages=60 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1867,10 +1801,8 @@ L’actualisation des dépenses de prestations versées aux ouvriers de l’Éta
 <!-- p. 61 -->
 <!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 61 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p061-t237 pages=61 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1892,20 +1824,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p062-t274 pages=62 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2017 | 60 000 000 | 2 000 000 | 60 000 000 | 2 000 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p062-t382 pages=62 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1917,10 +1845,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p063-t224 pages=63 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1941,10 +1867,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p063-t500 pages=63 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1953,10 +1877,8 @@ PASSAGE DU PLF À LA LFI
 | LFI | 1 880 107 000 | 8 344 000 | 1 888 451 000 | 1 880 107 000 | 8 344 000 | 1 888 451 000 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p063-t616 pages=63 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2016 | Prévision LFI 2017 | Exécution 2017 |
 | --- | --- | --- | --- |
@@ -1971,10 +1893,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 <!-- p. 64 -->
 <!-- entete-page: 64 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p064-t161 pages=64 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1985,7 +1905,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p064-t403 pages=64 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2010,10 +1930,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Prestations vieillesse et invalidité
-
 <!-- tableau id=p065-t220 pages=65 -->
-ACTION N° 01 Prestations vieillesse et invalidité
+- **Titre** : ACTION N° 01 Prestations vieillesse et invalidité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2033,10 +1951,8 @@ L’exécution est supérieure à la LFI notamment en raison d’un effet combin
 
 - d’un montant moyen de pension plus élevé qu’initialement prévu suite aux revalorisations de pensions plus élevées que prévues (+0,8 % au 1er octobre et +0,3 % au 1er avril en exécution, contre +0,6 % au 1er octobre et +0,2 % au 1er avril en LFI 2017), qui ont augmenté la dépense de 1 M€.
 
-### ACTION N° 03 Autres dépenses spécifiques
-
 <!-- tableau id=p065-t563 pages=65 -->
-ACTION N° 03 Autres dépenses spécifiques
+- **Titre** : ACTION N° 03 Autres dépenses spécifiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2055,10 +1971,8 @@ L’exécuté 2017 comptabilise des dépenses inférieures de 1,6 M€ à la LFI
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p066-t182 pages=66 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2067,10 +1981,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement de cette action regroupent en 2017 les frais d’acte et contentieux.
 
-### ACTION N° 04 Gestion du régime
-
 <!-- tableau id=p066-t334 pages=66 -->
-ACTION N° 04 Gestion du régime
+- **Titre** : ACTION N° 04 Gestion du régime
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2080,10 +1992,8 @@ ACTION N° 04 Gestion du régime
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p066-t489 pages=66 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2092,10 +2002,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits consommés au titre de cette action correspondent aux dépenses dévolues à la gestion administrative du FSPOEIE et engagées par la Caisse des dépôts et consignations. Ces dépenses sont pour partie corrélées aux volumétries à traiter mais recouvrent également des dépenses d’investissements notamment informatiques. Les frais de gestion de la CDC en 2017 s’élèvent à 6,9 M€, contre 7,7 M€ en LFI, résultant mécaniquement d’une légère baisse de la volumétrie à traiter sur l’exercice.
 
-### ACTION N° 05 Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
-
 <!-- tableau id=p066-t689 pages=66 -->
-ACTION N° 05 Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
+- **Titre** : ACTION N° 05 Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2106,20 +2014,16 @@ ACTION N° 05 Rentes accidents du travail des ouvriers civils des établissement
 <!-- p. 67 -->
 <!-- entete-page: PLR 2017 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 67 -->
 
-### TITRE 2
-
 <!-- tableau id=p067-t126 pages=67 -->
-TITRE 2
+- **Titre** : TITRE 2
 
 |  |
 | --- |
 | Les crédits consommés au titre de cette action correspondent en titre 2 aux dépenses des rentes accidents du travail des ouvriers civils des établissements militaires. Sur un total de 56,6 M€ de dépenses, 89 % correspondent à des versements de rentes et le reste à des capitaux. Au 31 décembre 2017, le nombre total de bénéficiaires de rentes s’est élevé à 8 276. ÉLÉMENTS DE LA DÉPENSE PAR NATURE |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p067-t288 pages=67 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2182,10 +2086,8 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p072-t255 pages=72 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2213,10 +2115,8 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 <!-- p. 73 -->
 <!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 73 -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p073-t256 pages=73 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2246,10 +2146,8 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p074-t255 pages=74 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2271,10 +2169,8 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 | Total des AE consommées |  | 15 357 184 | 446 475 | 1 956 791 850 |  | 1 972 595 509 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p074-t542 pages=74 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2299,10 +2195,8 @@ Le niveau des recettes et des dépenses exécutées au cours de l'année 2017 es
 <!-- p. 75 -->
 <!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 75 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p075-t237 pages=75 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2325,20 +2219,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p076-t274 pages=76 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2017 | 2 665 654 | 70 000 000 | 2 665 654 | 70 000 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p076-t382 pages=76 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2350,10 +2240,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p077-t224 pages=77 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2380,10 +2268,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p077-t590 pages=77 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2403,10 +2289,8 @@ Contrairement aux programmes du budget général de l’État et aux budgets ann
 
 Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève à 72 665 654 € (dont titre 2 : 2 665 654 €).
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p078-t219 pages=78 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2016 | Prévision LFI 2017 | Exécution 2017 |
 | --- | --- | --- | --- |
@@ -2421,10 +2305,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 <!-- p. 79 -->
 <!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 79 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p079-t161 pages=79 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -2435,7 +2317,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p079-t403 pages=79 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2461,10 +2343,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Reconnaissance de la Nation
-
 <!-- tableau id=p080-t220 pages=80 -->
-ACTION N° 01 Reconnaissance de la Nation
+- **Titre** : ACTION N° 01 Reconnaissance de la Nation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2472,20 +2352,16 @@ ACTION N° 01 Reconnaissance de la Nation
 | Crédits de paiement |  | 749 263 500 | 749 263 500 | -444 | 745 808 158 | 745 807 714 |
 <!-- /tableau -->
 
-### TITRE 2
-
 <!-- tableau id=p080-t319 pages=80 -->
-TITRE 2
+- **Titre** : TITRE 2
 
 |  |
 | --- |
 | Les dépenses exécutées sur ce titre correspondent à des erreurs de saisie au niveau du compte budgétaire. ÉLÉMENTS DE LA DÉPENSE PAR NATURE |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p080-t446 pages=80 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2507,10 +2383,8 @@ La justification des crédits consommés afférents à cette action est dévelop
 <!-- p. 81 -->
 <!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 81 -->
 
-### ACTION N° 02 Réparation
-
 <!-- tableau id=p081-t162 pages=81 -->
-ACTION N° 02 Réparation
+- **Titre** : ACTION N° 02 Réparation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2518,20 +2392,16 @@ ACTION N° 02 Réparation
 | Crédits de paiement |  | 1 147 350 000 | 1 147 350 000 | 7 582 | 1 133 241 210 | 1 133 248 792 |
 <!-- /tableau -->
 
-### TITRE 2
-
 <!-- tableau id=p081-t261 pages=81 -->
-TITRE 2
+- **Titre** : TITRE 2
 
 |  |
 | --- |
 | Les dépenses exécutées sur ce titre correspondent à des erreurs de saisie au niveau du compte budgétaire. ÉLÉMENTS DE LA DÉPENSE PAR NATURE |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p081-t388 pages=81 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2540,10 +2410,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits consommés en titre 3 sur cette action correspondent à des dépenses d’intérêts moratoires suite à des décisions de justice.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p081-t540 pages=81 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2559,10 +2427,8 @@ La justification des crédits consommés afférents à cette action est dévelop
 <!-- p. 82 -->
 <!-- entete-page: 82 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### ACTION N° 03 Pensions d'Alsace-Lorraine
-
 <!-- tableau id=p082-t162 pages=82 -->
-ACTION N° 03 Pensions d'Alsace-Lorraine
+- **Titre** : ACTION N° 03 Pensions d'Alsace-Lorraine
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2580,10 +2446,8 @@ Les crédits ouverts en titre 2 en 2017 ont été suffisants pour couvrir les d�
 
 La justification des crédits consommés pour cette action est présentée dans le RAP du programme n° 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ».
 
-### ACTION N° 04 Allocations de reconnaissance des anciens supplétifs
-
 <!-- tableau id=p082-t475 pages=82 -->
-ACTION N° 04 Allocations de reconnaissance des anciens supplétifs
+- **Titre** : ACTION N° 04 Allocations de reconnaissance des anciens supplétifs
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2593,10 +2457,8 @@ ACTION N° 04 Allocations de reconnaissance des anciens supplétifs
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p082-t631 pages=82 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2612,10 +2474,8 @@ Après le transfert en 2015 de la dépense à l’ONAC-VG, les modalités de fin
 
 Les dépenses 2017 (16,22 M€) sont supérieures de 7,6 % au montant prévu en LFI pour 2017 (15,07 M€). La justification des crédits consommés afférents à cette action est développée à l’action 07 du rapport annuel de performances du programme n° 169 du budget général « Reconnaissance et réparation en faveur du monde combattant » relevant de la mission « Anciens combattants, mémoire et liens avec la Nation ».
 
-### ACTION N° 05 Pensions des anciens agents du chemin de fer franco-éthiopien
-
 <!-- tableau id=p083-t247 pages=83 -->
-ACTION N° 05 Pensions des anciens agents du chemin de fer franco-éthiopien
+- **Titre** : ACTION N° 05 Pensions des anciens agents du chemin de fer franco-éthiopien
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2625,10 +2485,8 @@ ACTION N° 05 Pensions des anciens agents du chemin de fer franco-éthiopien
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p083-t402 pages=83 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2637,10 +2495,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses correspondent aux frais de gestion de la Caisse des dépôts et consignation qui assure, pour le compte de l'État, la gestion du régime des pensions des anciens agents du chemin de fer franco-éthiopien.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p083-t549 pages=83 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2654,10 +2510,8 @@ La justification des crédits consommés relatifs à la présente action est dé
 <!-- p. 84 -->
 <!-- entete-page: 84 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### ACTION N° 06 Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
-
 <!-- tableau id=p084-t162 pages=84 -->
-ACTION N° 06 Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
+- **Titre** : ACTION N° 06 Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2667,10 +2521,8 @@ ACTION N° 06 Pensions des sapeurs-pompiers et anciens agents de la défense pas
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p084-t318 pages=84 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2679,10 +2531,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses correspondent aux frais de gestion de la Caisse des dépôts et consignations qui assure, pour le compte de l'État, la gestion du régime des pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t477 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2696,10 +2546,8 @@ La justification des crédits consommés relatifs à la présente action est dé
 <!-- p. 85 -->
 <!-- entete-page: PLR 2017 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 85 -->
 
-### ACTION N° 07 Pensions de l'ORTF
-
 <!-- tableau id=p085-t181 pages=85 -->
-ACTION N° 07 Pensions de l'ORTF
+- **Titre** : ACTION N° 07 Pensions de l'ORTF
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2709,10 +2557,8 @@ ACTION N° 07 Pensions de l'ORTF
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p085-t337 pages=85 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2721,10 +2567,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses correspondent aux frais de gestion de l’Association pour la prévoyance collective (APC) qui liquide et paie pour le compte de l’État les allocations sur-complémentaires de retraite des anciens agents non journalistes de l’ORTF.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p085-t498 pages=85 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

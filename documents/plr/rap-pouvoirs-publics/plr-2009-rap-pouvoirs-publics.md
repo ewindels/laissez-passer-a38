@@ -35,7 +35,6 @@ errata: []
 # POUVOIRS PUBLICS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -401,10 +400,8 @@ Action I   - Contrôle des normes   3.589.900 € Action II  - Élections 0 € 
 
 ### ANALYSE DES DÉPENSES PAR ACTION
 
-### Action I : Contrôle des normes
-
 <!-- tableau id=p026-t409 pages=26 -->
-Action I : Contrôle des normes
+- **Titre** : Action I : Contrôle des normes
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -420,7 +417,7 @@ La prévision budgétaire a été légèrement dépassée (3%), du fait essentie
 <!-- /tableau -->
 
 <!-- tableau id=p026-t691 pages=26 -->
-Le contentieux électoral n’a pas fait l’objet d’une dotation en 2009, année sans élection nationale. Action III : Relations extérieures – formation
+- **Titre** : Le contentieux électoral n’a pas fait l’objet d’une dotation en 2009, année sans élection nationale. Action III : Relations extérieures – formation
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -436,10 +433,8 @@ Par ailleurs, l’année 2009 a vu l’achèvement des célébrations du 50e ann
 
 Enfin, le Conseil constitutionnel a accueilli le 17 octobre la première édition du salon du livre juridique.
 
-### Action IV : Entretien et travaux
-
 <!-- tableau id=p027-t234 pages=27 -->
-Action IV : Entretien et travaux
+- **Titre** : Action IV : Entretien et travaux
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -491,10 +486,8 @@ Solde général global 1 857 614
 <!-- p. 32 -->
 <!-- entete-page: 32 Cour de justice de la République RAPPORT RELATIF AUX DOTATIONS PLR 2009 -->
 
-### DOTATION 2009 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
-
 <!-- tableau id=p032-t164 pages=32 -->
-DOTATION 2009 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
+- **Titre** : DOTATION 2009 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
 
 | Rubrique | Prévision | Dépense | Solde |
 | --- | --- | --- | --- |

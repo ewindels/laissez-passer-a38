@@ -206,8 +206,9 @@ Initiée par le président de la République, en juillet 2018, la mobilisation n
 
 ### ÉVOLUTION DES CRÉDITS
 
-<!-- tableau id=p010-t629 pages=10 unite="(en millions d'euros)" -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+<!-- tableau id=p010-t629 pages=10 -->
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+- **Unité** : (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -217,10 +218,9 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 <!-- p. 11 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 11 -->
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
-<!-- tableau id=p011-t150 pages=11 unite="(en millions d'euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+<!-- tableau id=p011-t150 pages=11 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Unité** : (en millions d'euros)
 
 | Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -251,7 +251,7 @@ En  2020, le montant des financements GPI mobilisés par l'Agence est en hausse
 ### Indicateur : Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc (P109)
 
 <!-- tableau id=p011-t555 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -278,7 +278,7 @@ En  2020, le montant des financements GPI mobilisés par l'Agence est en hausse
 ### Indicateur : Fluidité du parc de logements sociaux (P135)
 
 <!-- tableau id=p012-t178 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2017 Réalisation › SO | 2018 Réalisation › SO | 2019 Prévision PAP 2019 › SO | 2019 Prévision actualisée › SO | 2020 Prévision › SO | 2020 Cible › SO |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -298,7 +298,7 @@ En  2020, le montant des financements GPI mobilisés par l'Agence est en hausse
 ### Indicateur : Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement (P177)
 
 <!-- tableau id=p012-t448 pages=12 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -311,7 +311,7 @@ En  2020, le montant des financements GPI mobilisés par l'Agence est en hausse
 ### Indicateur : Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes (P147)
 
 <!-- tableau id=p012-t614 pages=12 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -327,7 +327,7 @@ En  2020, le montant des financements GPI mobilisés par l'Agence est en hausse
 ### Indicateur : Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale (P112)
 
 <!-- tableau id=p013-t182 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -650,7 +650,7 @@ Le pilotage du programme ainsi que l’animation interministérielle et partenar
 ### INDICATEUR     mission Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement
 
 <!-- tableau id=p026-t327 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -698,7 +698,7 @@ Les prévisions 2019 et 2020 ont été calculées à partir d’un taux d’évo
 ### INDICATEUR Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p027-t354 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -742,7 +742,7 @@ Cependant, ces facteurs positifs supposent un niveau soutenu de production de lo
 ### INDICATEUR Proportion de places en logement accompagné par rapport au nombre de places d'hébergement (HI + HS + HU)
 
 <!-- tableau id=p028-t326 pages=28 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,7 +781,7 @@ La stratégie du logement d’abord mise en œuvre à partir de 2018 a pour obje
 ### INDICATEUR Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p029-t254 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -826,10 +826,8 @@ Les prévisions 2020 prévues dans le cadre du PAP 2019 ont été révisées lé
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p030-t273 pages=30 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -839,10 +837,8 @@ Les prévisions 2020 prévues dans le cadre du PAP 2019 ont été révisées lé
 | Total | 262 657 | 1 965 151 820 | 1 965 414 477 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t429 pages=30 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -857,10 +853,8 @@ Les prévisions 2020 prévues dans le cadre du PAP 2019 ont été révisées lé
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p031-t263 pages=31 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -870,10 +864,8 @@ Les prévisions 2020 prévues dans le cadre du PAP 2019 ont été révisées lé
 | Total | 262 657 | 1 872 851 820 | 1 873 114 477 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t419 pages=31 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -886,10 +878,8 @@ Les prévisions 2020 prévues dans le cadre du PAP 2019 ont été révisées lé
 <!-- p. 32 -->
 <!-- entete-page: 32 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p032-t226 pages=32 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -918,10 +908,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p033-t425 pages=33 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p033-t425 pages=33 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -929,10 +918,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total |  | 15 | 15 | 15 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
-
-<!-- tableau id=p033-t609 pages=33-34 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
+<!-- tableau id=p033-t609 pages=33-34 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -973,20 +961,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p036-t256 pages=36 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 85 715 164 | 0 | 1 877 801 293 | 1 901 683 174 | 67 615 164 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p036-t364 pages=36 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -998,10 +982,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 1 991 214 477 | 20 107 582 | 21 707 582 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p036-t576 pages=36 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -1015,10 +997,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 11 2,6%
 
-### Prévention de l'exclusion
-
 <!-- tableau id=p037-t218 pages=37 -->
-Prévention de l'exclusion
+- **Titre** : Prévention de l'exclusion
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1045,10 +1025,8 @@ La loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a réformé la t
 <!-- p. 38 -->
 <!-- entete-page: 38 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t152 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1097,10 +1075,8 @@ Enfin, au titre des autres actions de prévention de lutte contre l’exclusion,
 
 ### ACTION n° 12 97,0%
 
-### Hébergement et logement adapté
-
 <!-- tableau id=p039-t507 pages=39 -->
-Hébergement et logement adapté
+- **Titre** : Hébergement et logement adapté
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1152,10 +1128,8 @@ Le renforcement du pilotage de l’État suppose également d’avoir une connai
 
 La fixation de « tarifs plafonds »   pour les centres d’hébergement et de réinsertion sociale (CHRS) établis à partir des groupes homogènes d’activité et de missions (GHAM) identifiés dans l’ENC a pris effet pour la campagne tarifaire 2018 des CHRS. La convergence s’effectuera progressivement jusqu’en 2021. La généralisation de la contractualisation pluriannuelle avec les établissements tarifés au travers des contrats pluriannuels d’objectifs et de moyens (CPOM) rendus obligatoires dans le cadre de l’article 125 de loi « évolution du logement et aménagement numérique » (ELAN) doit contribuer également à rationaliser l’offre et à maîtriser les dépenses tout en favorisant la transformation de l’offre et son adaptation aux besoins au plan local.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p041-t266 pages=41 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1304,10 +1278,8 @@ Cette enveloppe de crédits est dédiée au financement d’actions spécifiques
 
 ### ACTION n° 14 0,5%
 
-### Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
-
 <!-- tableau id=p045-t645 pages=45 -->
-Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
+- **Titre** : Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1332,10 +1304,8 @@ Par ailleurs, elle participe aux travaux et réflexions du conseil national de l
 
 Enfin, le secteur associatif est un acteur essentiel des politiques de lutte contre l’exclusion. Qu’elles interviennent en tant que gestionnaires d’établissements ou services sociaux ou médico-sociaux (au sens de la loi n°  2002-2 du 2 janvier 2002 rénovant l’action sociale et médico-sociale) ou par leurs actions de solidarité, les associations représentent un moyen d’intervention irremplaçable au contact des populations en difficulté.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t452 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1503,7 +1473,7 @@ Les aides personnelles au logement visent à diminuer les dépenses de logement 
 ### INDICATEUR mission Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- tableau id=p054-t401 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1574,10 +1544,8 @@ La réforme de « contemporanéisation » des ressources présente un fort imp
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p056-t273 pages=56 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -1587,10 +1555,8 @@ La réforme de « contemporanéisation » des ressources présente un fort imp
 | Total | 12 038 850 337 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p056-t429 pages=56 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -1605,10 +1571,8 @@ La réforme de « contemporanéisation » des ressources présente un fort imp
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p057-t263 pages=57 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -1618,10 +1582,8 @@ La réforme de « contemporanéisation » des ressources présente un fort imp
 | Total | 13 442 551 717 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t419 pages=57 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -1634,10 +1596,8 @@ La réforme de « contemporanéisation » des ressources présente un fort imp
 <!-- p. 58 -->
 <!-- entete-page: 58 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p058-t226 pages=58 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1665,10 +1625,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p059-t425 pages=59 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p059-t425 pages=59 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -1676,10 +1635,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total |  | 63 | 60 | 60 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p059-t601 pages=59 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p059-t601 pages=59 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -1690,10 +1648,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 60 -->
 <!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p060-t150 pages=60 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p060-t150 pages=60 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -1737,10 +1694,8 @@ Cette prévision du montant des crédits budgétaires dédiées aux APL pour 202
 
 - d’une revalorisation de l’ensemble des paramètres du barème à un taux forfaitaire de 0,3% en 2020.
 
-### MESURES DE PÉRIMÈTRE
-
 <!-- tableau id=p061-t664 pages=61 -->
-MESURES DE PÉRIMÈTRE
+- **Titre** : MESURES DE PÉRIMÈTRE
 
 |  | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1756,20 +1711,16 @@ MESURES DE PÉRIMÈTRE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p062-t256 pages=62 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 13 442 551 717 | 13 442 551 717 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p062-t364 pages=62 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -1782,10 +1733,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 12 038 850 337 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p062-t576 pages=62 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -1799,10 +1748,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 99,9%
 
-### Aides personnelles
-
 <!-- tableau id=p063-t218 pages=63 -->
-Aides personnelles
+- **Titre** : Aides personnelles
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1844,7 +1791,7 @@ Les aides personnelles au logement sont versées mensuellement aux bénéficiair
 Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés concernant les aides personnelles au logement.
 
 <!-- tableau id=p064-t372 pages=64 -->
-Tableau 1 : financement des aides personnelles au logement en 2018 (compte financier du FNAL arrêté au 31/12/2018)
+- **Titre** : Tableau 1 : financement des aides personnelles au logement en 2018 (compte financier du FNAL arrêté au 31/12/2018)
 
 |  |  | En M€ | En % |
 | --- | --- | --- | --- |
@@ -1856,7 +1803,7 @@ Tableau 1 : financement des aides personnelles au logement en 2018 (compte fina
 <!-- /tableau -->
 
 <!-- tableau id=p064-t545 pages=64 -->
-Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2018
+- **Titre** : Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2018
 
 |  | Bénéficiaires (en milliers) |
 | --- | --- |
@@ -1867,7 +1814,7 @@ Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2018
 <!-- /tableau -->
 
 <!-- tableau id=p064-t671 pages=64 -->
-Tableau 3 : montants moyens mensuels des aides versées au 31/12/2018
+- **Titre** : Tableau 3 : montants moyens mensuels des aides versées au 31/12/2018
 
 | En € | Montant moyen en locatif et foyer | Montant moyen en accession |
 | --- | --- | --- |
@@ -1879,10 +1826,8 @@ Tableau 3 : montants moyens mensuels des aides versées au 31/12/2018
 <!-- p. 65 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 65 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t152 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1937,7 +1882,7 @@ Conformément à l’article L. 813-1 du code de la construction et de l’habit
 - de la revalorisation à un taux forfaitaire de 0,3% de l’ensemble des paramètres du barème.
 
 <!-- tableau id=p066-t201 pages=66 -->
-Les modalités d’équilibre du FNAL pour 2020 sont détaillées dans le tableau ci-après :
+- **Titre** : Les modalités d’équilibre du FNAL pour 2020 sont détaillées dans le tableau ci-après :
 
 |  | en M€ |
 | --- | --- |
@@ -1958,10 +1903,8 @@ Ainsi, afin d’assurer l’équilibre du FNAL, la contribution de l’État au 
 
 ### ACTION n° 02 0,1%
 
-### Information relative au logement et accompagnement des publics en difficulté
-
 <!-- tableau id=p066-t475 pages=66 -->
-Information relative au logement et accompagnement des publics en difficulté
+- **Titre** : Information relative au logement et accompagnement des publics en difficulté
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1990,10 +1933,8 @@ Les ADIL participent à la mise en œuvre du droit au logement opposable (DALO).
 
 Enfin les ADIL et l’ANIL sont fortement impliquées dans la mise en œuvre du réseau des observatoires locaux des loyers (cf. programme 135).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t486 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2008,10 +1949,8 @@ La subvention que perçoit chaque ADIL comprend une somme forfaitaire et une par
 
 ### ACTION n° 03 0,0%
 
-### Sécurisation des risques locatifs
-
 <!-- tableau id=p067-t740 pages=67 -->
-Sécurisation des risques locatifs
+- **Titre** : Sécurisation des risques locatifs
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2026,10 +1965,8 @@ La garantie des risques locatifs (GRL) est destinée à faciliter l’accès à 
 
 Début 2016, la GRL a été remplacée par un nouveau dispositif de sécurisation entièrement financé par Action Logement, appelé VISALE (Visa pour le Logement et l’Emploi). L’APAGL (Association Pour l’Accès aux Garanties locatives) a mis fin à la GRL en résiliant les conventions partenariales entre les assurances et l’APAGL : depuis le 1er janvier 2016, aucun nouveau contrat GRL ne peut être souscrit. Toutefois par dérogation, un décret a permis en 2016, aux assureurs de renouveler les contrats en cours pour une année supplémentaire. Par ailleurs, les contrats arrivés à échéance peuvent toujours produire des effets juridiques du fait de sinistres en cours.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t328 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2308,7 +2245,7 @@ Enfin, les résultats positifs obtenus par l’accroissement de l’offre de log
 ### INDICATEUR mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p077-t592 pages=77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2017 Réalisation › SO | 2018 Réalisation › SO | 2019 Prévision PAP 2019 › SO | 2019 Prévision actualisée › SO | 2020 Prévision › SO | 2020 Cible › SO |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2363,7 +2300,7 @@ Le recentrage des dernières années des aides directes sur les zones les plus t
 ### INDICATEUR Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS, PLS) par zone
 
 <!-- tableau id=p078-t565 pages=78 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2401,7 +2338,7 @@ Cette orientation qui répond à un enjeu d’égalité des territoires se tradu
 ### INDICATEUR Nombre de personnes reconnues DALO logées ou n’étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile
 
 <!-- tableau id=p079-t350 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2517,7 +2454,7 @@ Enfin, la loi relative à l’égalité et à la citoyenneté du 27 janvier 2017
 ### INDICATEUR Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p081-t615 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2570,7 +2507,7 @@ Le programme « Habiter Mieux » permet également, pour un gain énergétique
 ### INDICATEUR Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
 <!-- tableau id=p083-t450 pages=83 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2654,7 +2591,7 @@ Dans le parc social, la Caisse des dépôts et consignations proposera aux organ
 ### INDICATEUR Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
 <!-- tableau id=p085-t473 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2698,7 +2635,7 @@ De même, la constitution (ou la reconstitution) de pôles de développement urb
 ### INDICATEUR Taux de pénétration de la planification urbaine intercommunale
 
 <!-- tableau id=p086-t709 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2752,7 +2689,7 @@ A noter que la baisse du taux en 2019 est uniquement due au nouveau mode de comp
 ### INDICATEUR Développement des pôles urbains d'intérêt national
 
 <!-- tableau id=p087-t637 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2808,10 +2745,8 @@ Concernant le second sous-indicateur , la valeur-cible recherchée doit être su
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p089-t273 pages=89 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2825,10 +2760,8 @@ Concernant le second sous-indicateur , la valeur-cible recherchée doit être su
 | Total | 83 363 861 | 6 800 000 | 254 706 000 | 344 869 861 | 469 562 320 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t483 pages=89 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2847,10 +2780,8 @@ Concernant le second sous-indicateur , la valeur-cible recherchée doit être su
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p090-t263 pages=90 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -2863,10 +2794,8 @@ Concernant le second sous-indicateur , la valeur-cible recherchée doit être su
 | Total | 85 366 864 | 5 900 000 | 199 903 280 | 291 170 144 | 453 088 018 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p090-t460 pages=90 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -2882,10 +2811,8 @@ Concernant le second sous-indicateur , la valeur-cible recherchée doit être su
 <!-- p. 91 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 91 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p091-t226 pages=91 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2919,10 +2846,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
-
-<!-- tableau id=p092-t425 pages=92-98 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
+<!-- tableau id=p092-t425 pages=92-98 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -2980,10 +2906,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
 <!-- p. 98 -->
 <!-- entete-page: 98 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p098-t342 pages=98 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p098-t342 pages=98 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -2995,10 +2920,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 99 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 99 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p099-t165 pages=99 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p099-t165 pages=99 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -3009,10 +2933,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 | Total |  | 2 094 | 1 257 | 1 224 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p099-t559 pages=99 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p099-t559 pages=99 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -3043,10 +2966,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p100-t509 pages=100 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3063,7 +2984,7 @@ TRANSFERTS EN CRÉDITS
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p101-t231 pages=101 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant contractuali sé) | AE engagées au 31/12/2019 | CP réalisés au 31/12/2019 | AE demandées pour 2020 | CP demandés pour 2020 | CP sur engagement s à couvrir après 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3074,7 +2995,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p101-t438 pages=101 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2020 | CP sur engagements à couvrir après 2020 |
 | --- | --- |
@@ -3086,20 +3007,16 @@ Total des crédits de paiement pour ce programme
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p102-t214 pages=102 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 1 959 703 844 | 0 | 788 071 562 | 897 630 081 | 1 953 351 475 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p102-t322 pages=102 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -3111,10 +3028,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 816 032 181 | 503 538 209 | 451 693 074 | 996 520 192 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p102-t534 pages=102 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -3128,10 +3043,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 5,1%
 
-### Construction locative et amélioration du parc
-
 <!-- tableau id=p103-t218 pages=103 -->
-Construction locative et amélioration du parc
+- **Titre** : Construction locative et amélioration du parc
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3195,10 +3108,8 @@ Dans le cadre de la révision des schémas départementaux, l’État continue d
 
 En complément de ce dispositif, l’État participe également au financement des dépenses de fonctionnement de ces aires permanentes d’accueil (aide au logement temporaire) dont les crédits figurent au sein du programme 177 « Prévention de l’exclusion et insertion des personnes vulnérables » de la présente mission.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p105-t244 pages=105 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3264,10 +3175,8 @@ En outre, sont également financées pour partie sur cette enveloppe les actions
 
 ### ACTION n° 02 1,2%
 
-### Soutien à l'accession à la propriété
-
 <!-- tableau id=p107-t429 pages=107 -->
-Soutien à l'accession à la propriété
+- **Titre** : Soutien à l'accession à la propriété
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3296,10 +3205,8 @@ Il est notamment complété par les dispositifs suivants :
 
 - les dispositifs d'épargne-logement (plan d'épargne logement et compte épargne logement) et les aides à l'accession d'Action Logement.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p108-t244 pages=108 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3318,10 +3225,8 @@ La dotation prévue en 2020 pour ces commissions de gestion de la SGFGAS rattach
 
 ### ACTION n° 03 4,5%
 
-### Lutte contre l'habitat indigne
-
 <!-- tableau id=p108-t637 pages=108 -->
-Lutte contre l'habitat indigne
+- **Titre** : Lutte contre l'habitat indigne
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3338,10 +3243,8 @@ L’Anah finance l’essentiel des interventions publiques nationales dans ce do
 
 L’article 196 de la loi ELAN a généralisé et systématisé l’application du dispositif de l’astreinte administrative à toutes les procédures de police administrative spéciale de lutte contre l’habitat indigne (hors urgence), ainsi qu’à la lutte contre le saturnisme. Il s’agit d’exercer une pression financière importante sur le propriétaire pour qu’il exécute les prescriptions de l’arrêté et ainsi éviter la mise en oeuvre de travaux et mesures d’office par la puissance publique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p109-t292 pages=109 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3394,10 +3297,8 @@ En 2019, ces crédits ont permis à l’Anah de renforcer son intervention sur s
 
 ### ACTION n° 04 64,6%
 
-### Réglementation, politique technique et qualité de la construction
-
 <!-- tableau id=p110-t457 pages=110 -->
-Réglementation, politique technique et qualité de la construction
+- **Titre** : Réglementation, politique technique et qualité de la construction
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3415,10 +3316,8 @@ Cette action regroupe les crédits budgétaires relatifs à la politique de qual
 
 - la subvention versée à l'ANAH pour la rénovation énergétique des logements des ménages à revenus modestes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p110-t683 pages=110 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3499,10 +3398,8 @@ En 2019, le réseau de l’observation locale des loyers compte 28 observatoires
 
 Les crédits inscrits en 2020 permettent de poursuivre les démarches engagées, en tenant compte de l’amélioration de l’efficacité du réseau d’observation, en particulier la réduction attendue des coûts unitaires de traitement des collectes. Ce budget intègre par ailleurs le lancement de cinq nouveaux observatoires, ainsi que le traitement des nouvelles sources massives de données obtenues qu’il convient de traiter et analyser (notamment les données de la CNAF et de l'Anah).
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p113-t315 pages=113 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3524,10 +3421,8 @@ A ce titre, 320 M€ seront mobilisées en faveur de l’Anah en 2020 via :
 
 ### ACTION n° 05 6,7%
 
-### Soutien
-
 <!-- tableau id=p113-t633 pages=113 -->
-Soutien
+- **Titre** : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3552,10 +3447,8 @@ Cette action regroupe les crédits budgétaires qui concourent globalement à la
 
 L’action regroupe également les dotations relatives au haut comité pour le logement des personnes défavorisées (HCLPD) et, en partie, à la délégation interministérielle pour l’hébergement et l’accès au logement (DIHAL) des personnes sans abri ou mal logées.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p114-t244 pages=114 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3643,10 +3536,8 @@ En parallèle, dans le cadre du programme d’investissement d’avenir « Dite
 
 ### ACTION n° 07 17,9%
 
-### Urbanisme et aménagement
-
 <!-- tableau id=p116-t266 pages=116 -->
-Urbanisme et aménagement
+- **Titre** : Urbanisme et aménagement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3660,10 +3551,8 @@ Cette action recouvre l’activité d’élaboration et d’évaluation des poli
 
 Les crédits de cette action participent enfin à l’intervention directe de l’État à travers les grandes opérations d’urbanisme en cours et au financement d’acteurs concourant à un aménagement durable des territoires (agences d’urbanisme, Plan Urbanisme, Construction et Architecture (PUCA), architectes-conseils et paysagistes-conseils, etc.).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p116-t562 pages=116 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3793,7 +3682,7 @@ Outre un montant forfaitaire lié à leurs missions d’observation, les subvent
 Une enveloppe de 31 M€ sera affectée aux financements des Opérations d’Intérêt national, dans le cadre des engagements pris par l’Etat (CPER 2015-2020 et conventions avec des collectivités territoriales pour la mise en œuvre des OIN). Elle servira aussi au soutien de l’activité de l’Office foncier de Corse dans le cadre du Plan Exceptionnel d’Investissement.
 
 <!-- tableau id=p120-t303 pages=120 -->
-Tableau des engagements Etat aux CPER 2015/2020
+- **Titre** : Tableau des engagements Etat aux CPER 2015/2020
 
 | Région | EPA | P 135 (en M€) |
 | --- | --- | --- |
@@ -3820,10 +3709,9 @@ Par construction les CPER actuels portent sur des opérations déjà démarrées
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p121-t218 pages=121 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p121-t218 pages=121 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3840,10 +3728,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p121-t520 pages=121 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3859,10 +3745,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 122 -->
 <!-- entete-page: 122 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p122-t139 pages=122 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -3991,10 +3875,9 @@ L’Anah bénéficie enfin  d’une fraction de la taxe sur les logements vacan
 <!-- p. 127 -->
 <!-- entete-page: PLF 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 127 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p127-t150 pages=127 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p127-t150 pages=127 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4007,7 +3890,9 @@ FINANCEMENT DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p127-t373 pages=127 unite="(en ETPT)" -->
+<!-- tableau id=p127-t373 pages=127 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 111,00 | 145,00 |
@@ -4061,10 +3946,9 @@ Enfin, elle gère le fonds national d’accompagnement vers et dans le logement 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2020 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 129 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p129-t150 pages=129 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p129-t150 pages=129 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4077,7 +3961,9 @@ FINANCEMENT DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p129-t373 pages=129 unite="(en ETPT)" -->
+<!-- tableau id=p129-t373 pages=129 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 28,00 | 28,00 |
@@ -4118,10 +4004,9 @@ Le financement de l’ANCOLS est assuré par :
 
 - une cotisation versée par les organismes de logement social (OLS), avec un plafond fixé à 11,3 M€ depuis 2017.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p130-t412 pages=130 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p130-t412 pages=130 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4134,7 +4019,9 @@ FINANCEMENT DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p130-t635 pages=130 unite="(en ETPT)" -->
+<!-- tableau id=p130-t635 pages=130 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 142,00 | 139,00 |
@@ -4196,10 +4083,9 @@ Le niveau des ressources affectées au FNAP pour 2020 permettra notamment à ce 
 
 Enfin, conformément aux dispositions de l’article R.435-8 du code de la construction et de l’habitation, le ministre chargé du logement met à disposition de l'établissement à titre gratuit les moyens humains et matériels nécessaires à son fonctionnement.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p132-t486 pages=132 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p132-t486 pages=132 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4319,7 +4205,7 @@ Enfin, l’État poursuit les actions en faveur des territoires concernés par l
 ### INDICATEUR     mission Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p138-t327 pages=138 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4358,7 +4244,7 @@ En raison de ces éléments, l’écart du taux de création d’entreprises en 
 ### INDICATEUR Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire
 
 <!-- tableau id=p139-t369 pages=139 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4412,7 +4298,7 @@ La cible 2019, prévue au PAP 2018, bâtie à partir du montant des investisseme
 ### INDICATEUR Réduction du temps d'accès des usagers à une maison de services au public (MSAP) ou à une maison « France Services »
 
 <!-- tableau id=p140-t639 pages=140 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4450,10 +4336,8 @@ Le deuxième sous-indicateur relatif aux opérateurs partenaires permet de mesur
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p142-t273 pages=142 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -4464,10 +4348,8 @@ Le deuxième sous-indicateur relatif aux opérateurs partenaires permet de mesur
 | Total | 54 486 483 | 154 592 498 | 209 078 981 | 15 000 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p142-t442 pages=142 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -4483,10 +4365,8 @@ Le deuxième sous-indicateur relatif aux opérateurs partenaires permet de mesur
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p143-t263 pages=143 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -4496,10 +4376,8 @@ Le deuxième sous-indicateur relatif aux opérateurs partenaires permet de mesur
 | Total | 19 932 626 | 13 498 058 | 165 968 212 | 199 398 896 | 16 738 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p143-t419 pages=143 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -4512,10 +4390,8 @@ Le deuxième sous-indicateur relatif aux opérateurs partenaires permet de mesur
 <!-- p. 144 -->
 <!-- entete-page: 144 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p144-t226 pages=144 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4550,10 +4426,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
-
-<!-- tableau id=p145-t425 pages=145-147 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
+<!-- tableau id=p145-t425 pages=145-147 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -4581,10 +4456,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
 <!-- p. 147 -->
 <!-- entete-page: PLF 2020 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 147 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
-
-<!-- tableau id=p147-t638 pages=147-148 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
+<!-- tableau id=p147-t638 pages=147-148 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -4603,10 +4477,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 149 -->
 <!-- entete-page: PLF 2020 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 149 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
-
-<!-- tableau id=p149-t179 pages=149 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
+<!-- tableau id=p149-t179 pages=149 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -4642,10 +4515,8 @@ La création de l'Agence nationale de la cohésion des territoires (ANCT) entrai
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p150-t594 pages=150-151 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4667,10 +4538,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 151 -->
 <!-- entete-page: PLF 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 151 -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p151-t288 pages=151 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -4724,10 +4593,9 @@ Au total, le solde des transferts entrants et sortants sur le programme 112 s'é
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p152-t562 pages=152 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p152-t562 pages=152 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4742,10 +4610,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 <!-- p. 153 -->
 <!-- entete-page: PLF 2020 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 153 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p153-t150 pages=153 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p153-t150 pages=153 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4759,10 +4626,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p153-t394 pages=153 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p153-t394 pages=153 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -4775,10 +4641,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 265 | 0 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p153-t591 pages=153 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -4794,10 +4658,8 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  0
 <!-- p. 154 -->
 <!-- entete-page: 154 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p154-t136 pages=154 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -4832,10 +4694,8 @@ Socle Exécution 2019 retraitée 0,00 Prévision Exécution 2019 hors CAS Pensio
 | Total | 0,00 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p155-t553 pages=155 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4846,10 +4706,8 @@ COÛTS ENTRÉE-SORTIE
 | Contractuels | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p155-t712 pages=155 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4864,7 +4722,7 @@ MESURES CATÉGORIELLES
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p156-t217 pages=156 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant contractualisé) | AE engagées au 31/12/2019 | CP réalisés au 31/12/2019 | AE demandées pour 2020 | CP demandés pour 2020 | CP sur engagements à couvrir après 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4873,7 +4731,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p156-t305 pages=156 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2019 | CP réalisés au 31/12/2019 | AE demandées pour 2020 | CP demandés pour 2020 | CP sur engagements à couvrir après 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4882,7 +4740,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p156-t392 pages=156 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2020 | CP sur engagements à couvrir après 2020 |
 | --- | --- |
@@ -4903,20 +4761,16 @@ Au total, les crédits affectés aux CPER et au CCT, toutes générations confon
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p157-t211 pages=157 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | 428 204 534 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | 0 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 5 857 253 | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 7 664 910 | Évaluation des engagements non couverts par des paiements au 31/12/2019 | 388 031 710 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p157-t319 pages=157 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2020 |  | CP 2021 |  | CP 2022 |  | CP au-delà 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4928,10 +4782,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 Totaux 260 146 315 127 743 998 66 042 666 161 877 712
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p157-t534 pages=157 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -4941,7 +4793,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 La couverture des engagements 2020 nécessite un montant de 111,09 M€ en CP dès 2020, soit un taux de couverture de 52 % dès la première année d’engagement.
 
 <!-- tableau id=p157-t660 pages=157 -->
-Cette clé d’ouverture résulte de la combinaison des différents dispositifs portés par le programme 112, qui connaissent un rythme d’ouverture de CP variable, tel qu’il est explicité ci-dessous.
+- **Titre** : Cette clé d’ouverture résulte de la combinaison des différents dispositifs portés par le programme 112, qui connaissent un rythme d’ouverture de CP variable, tel qu’il est explicité ci-dessous.
 
 |  | Prévision d'engagements 2020 | CP 2020 sur engagements 2020 | Clé d'ouverture 2020 |
 | --- | --- | --- | --- |
@@ -4981,10 +4833,8 @@ Dans l’échéancier récapitulatif des CP ci-dessus, le montant de CP programm
 
 ### ACTION n° 11 59,1%
 
-### FNADT section locale
-
 <!-- tableau id=p159-t218 pages=159 -->
-FNADT section locale
+- **Titre** : FNADT section locale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4992,10 +4842,8 @@ FNADT section locale
 | Crédits de paiement | 0 | 111 161 252 | 111 161 252 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p159-t336 pages=159 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5092,10 +4940,8 @@ Conformément au mandat de négociation, les projets qui sont soutenus dans le v
 
 ### ACTION n° 12 11,9%
 
-### FNADT section générale
-
 <!-- tableau id=p161-t518 pages=161 -->
-FNADT section générale
+- **Titre** : FNADT section générale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5103,10 +4949,8 @@ FNADT section générale
 | Crédits de paiement | 0 | 32 573 072 | 32 573 072 | 15 000 000 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p161-t636 pages=161 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5154,10 +4998,8 @@ Les CP seront notamment mobilisés pour financer les dernières tranches de subv
 
 ### ACTION n° 13 26,1%
 
-### Soutien aux Opérateurs
-
 <!-- tableau id=p163-t236 pages=163 -->
-Soutien aux Opérateurs
+- **Titre** : Soutien aux Opérateurs
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5165,10 +5007,8 @@ Soutien aux Opérateurs
 | Crédits de paiement | 0 | 54 486 483 | 54 486 483 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p163-t354 pages=163 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5189,10 +5029,8 @@ L’agence Business France, opérateur né de la fusion au 1er janvier 2015 entr
 
 ### ACTION n° 14 2,9%
 
-### Prime d’aménagement du territoire, contrats de ruralité et pacte Etat-métropoles
-
 <!-- tableau id=p163-t749 pages=163 -->
-Prime d’aménagement du territoire, contrats de ruralité et pacte Etat-métropoles
+- **Titre** : Prime d’aménagement du territoire, contrats de ruralité et pacte Etat-métropoles
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5203,10 +5041,8 @@ Prime d’aménagement du territoire, contrats de ruralité et pacte Etat-métro
 <!-- p. 164 -->
 <!-- entete-page: 164 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p164-t166 pages=164 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5241,10 +5077,9 @@ Les CP 2020 serviront à couvrir les restes à payer des engagements pris en 201
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p165-t218 pages=165 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p165-t218 pages=165 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5262,10 +5097,8 @@ L'agence nationale de la cohésion des territoires a été créée par la loi n�
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p165-t571 pages=165 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5278,10 +5111,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 166 -->
 <!-- entete-page: 166 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p166-t139 pages=166 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -5338,10 +5169,9 @@ Elle pilote des programmes nationaux territorialisés, assure ainsi la mise en �
 <!-- p. 168 -->
 <!-- entete-page: 168 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2020 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p168-t150 pages=168 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p168-t150 pages=168 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5356,7 +5186,9 @@ L'agence ne sera financée que par une subvention pour charges de service public
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p168-t387 pages=168 unite="(en ETPT)" -->
+<!-- tableau id=p168-t387 pages=168 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : |  | 331,00 |
@@ -5470,7 +5302,7 @@ L’indicateur mesure l’évolution de la concentration moyenne en nitrates des
 ### INDICATEUR Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes
 
 <!-- tableau id=p172-t489 pages=172 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5519,7 +5351,7 @@ Cet indicateur s’attache à rendre compte du gain de temps de parcours pour l�
 ### INDICATEUR Qualité des équipements structurants de la Corse
 
 <!-- tableau id=p173-t542 pages=173 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5554,7 +5386,7 @@ Bien que l’ensemble des actions du plan chlordécone concourent à réduire l�
 ### INDICATEUR Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p174-t340 pages=174 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5599,10 +5431,8 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p176-t273 pages=176 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -5616,10 +5446,8 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 | Total | 3 366 982 | 40 185 090 | 43 552 072 | 20 000 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p176-t515 pages=176 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -5638,10 +5466,8 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p177-t263 pages=177 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -5653,10 +5479,8 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 | Total | 2 261 074 | 33 308 371 | 35 569 445 | 20 000 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p177-t462 pages=177 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -5671,10 +5495,8 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 <!-- p. 178 -->
 <!-- entete-page: 178 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p178-t226 pages=178 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5754,10 +5576,8 @@ Les crédits du programme « Interventions territoriales de l'Etat », ouverts
 
 - 60 000€ en AE et 700 000€ en CP pour l'action 11 "reconquête de la qualité des cours d'eau en Pays de la Loire", issus du programme 149 – compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p180-t544 pages=180 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5783,20 +5603,16 @@ TRANSFERTS EN CRÉDITS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p181-t211 pages=181 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | 201 157 102 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | 0 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 64 419 958 | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 58 142 448 | Évaluation des engagements non couverts par des paiements au 31/12/2019 | 210 237 612 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p181-t319 pages=181 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2020 |  | CP 2021 |  | CP 2022 |  | CP au-delà 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5808,10 +5624,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 Totaux 56 721 223 49 708 188 37 735 101 129 625 172
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p181-t534 pages=181 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -5839,10 +5653,8 @@ S’agissant du volet « Transport » du PEI, financé par des crédits de l’A
 
 ### ACTION n° 02 4,6%
 
-### Eau - Agriculture en Bretagne
-
 <!-- tableau id=p182-t218 pages=182 -->
-Eau - Agriculture en Bretagne
+- **Titre** : Eau - Agriculture en Bretagne
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5875,10 +5687,8 @@ L’action Eau - agriculture en Bretagne est articulée autour des 5 axes suivan
 <!-- p. 183 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 183 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p183-t152 pages=183 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5954,10 +5764,8 @@ Par ailleurs, le soutien apporté aux communes pour le ramassage, le transport e
 
 ### ACTION n° 04 38,7%
 
-### Programme exceptionnel d'investissements en faveur de la Corse
-
 <!-- tableau id=p184-t667 pages=184 -->
-Programme exceptionnel d'investissements en faveur de la Corse
+- **Titre** : Programme exceptionnel d'investissements en faveur de la Corse
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5982,10 +5790,8 @@ Une quatrième convention d’application (PEI 4) signée le 20 décembre 2016 p
 
 Piloté par la préfète de Corse, en relation étroite avec la collectivité de Corse, le PEI achèvera sa programmation au 31 décembre 2020, conformément aux dispositions de l’article 234 de la loi n°2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique (ELAN), qui prolongent le PEI de 2 années supplémentaires. Les dates limites de fin d'engagement et de fin de paiement inscrites dans la convention d'application seront également reportées de deux ans afin de permettre les engagements jusqu'en 2022 et les paiements jusqu'en 2026.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p185-t452 pages=185 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6040,10 +5846,8 @@ Outre le PITE, plusieurs organismes interviennent dans la mise en œuvre du PEI�
 
 ### ACTION n° 06 0,0%
 
-### Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
-
 <!-- tableau id=p186-t510 pages=186 -->
-Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
+- **Titre** : Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6074,10 +5878,8 @@ Les actions de l’axe 4 sont spécifiques aux services de l’État, celles des
 
 La programmation 2020 permet de solder les dernières opérations avant la clôture de l’action «  Plan gouvernemental pour le Marais poitevin » et la poursuite des actions de l’État par d’autres modalités.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p187-t260 pages=187 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6119,10 +5921,8 @@ La somme de 7 230 € est prévue pour solde de l’opération de mise en place 
 
 ### ACTION n° 08 6,9%
 
-### Volet territorialisé du plan national d'action chlordécone
-
 <!-- tableau id=p188-t162 pages=188 -->
-Volet territorialisé du plan national d'action chlordécone
+- **Titre** : Volet territorialisé du plan national d'action chlordécone
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6159,10 +5959,8 @@ Le PITE participe à la mise en œuvre de ce plan par le biais des actions suiva
 <!-- p. 189 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 189 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p189-t152 pages=189 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6228,10 +6026,8 @@ L'axe 4 intègre également pour une grande part l'accompagnement et la reconver
 
 ### ACTION n° 09 11,1%
 
-### Plan littoral 21
-
 <!-- tableau id=p190-t699 pages=190 -->
-Plan littoral 21
+- **Titre** : Plan littoral 21
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6256,10 +6052,8 @@ A ce jour, en Occitanie, le plan littoral 21 est articulé autour des 3 axes sui
 
 -Axe 3  : Pour un littoral symbole d’attractivité, d’accueil et de cohésion
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p191-t390 pages=191 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6323,10 +6117,8 @@ Gardoise qui ont la double caractéristique de mettre en valeur un patrimoine an
 
 ### ACTION n° 10 38,7%
 
-### Fonds interministériel pour la transformation de la Guyane
-
 <!-- tableau id=p193-t233 pages=193 -->
-Fonds interministériel pour la transformation de la Guyane
+- **Titre** : Fonds interministériel pour la transformation de la Guyane
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6359,10 +6151,8 @@ L’action 10 « fonds interministériel pour la transformation de la Guyane �
 <!-- p. 194 -->
 <!-- entete-page: 194 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p194-t152 pages=194 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6455,10 +6245,8 @@ Objectif stratégique 3 : Développement des filières à enjeu, déploiement de
 
 ### ACTION n° 11 0,1%
 
-### Reconquête de la qualité des cours d’eau en Pays de la Loire
-
 <!-- tableau id=p196-t485 pages=196 -->
-Reconquête de la qualité des cours d’eau en Pays de la Loire
+- **Titre** : Reconquête de la qualité des cours d’eau en Pays de la Loire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6481,10 +6269,8 @@ Elle est articulée autour des 3 axes suivants :
 <!-- p. 197 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 197 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p197-t152 pages=197 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -6543,10 +6329,9 @@ Les mesures initiées en 2020 concerneront :
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p199-t218 pages=199 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p199-t218 pages=199 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6697,10 +6482,8 @@ Ce portail Dauphin comprend un espace usagers pour chaque porteur de projet et u
 <!-- p. 205 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Politique de la ville Programme n° 147 205 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p205-t182 pages=205 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires |
 | --- | --- |
@@ -6721,7 +6504,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p206-t327 pages=206 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6767,7 +6550,7 @@ La prévision pour 2020 est de -27 toutes catégories confondues et de -2,9 pour
 ### INDICATEUR Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p207-t463 pages=207 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6816,7 +6599,7 @@ A l'horizon 2020, la cible fixée est ambitieuse puisqu'elle vise une réduction
 ### INDICATEUR mission Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes
 
 <!-- tableau id=p208-t593 pages=208 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6858,10 +6641,8 @@ En 2018, le taux de chômage annuel moyen chez les 15-64 ans habitants des quart
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p210-t273 pages=210 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6872,10 +6653,8 @@ En 2018, le taux de chômage annuel moyen chez les 15-64 ans habitants des quart
 | Total | 18 871 649 | 29 406 486 | 425 109 594 | 0 | 473 387 729 | 350 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p210-t446 pages=210 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6891,10 +6670,8 @@ En 2018, le taux de chômage annuel moyen chez les 15-64 ans habitants des quart
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p211-t263 pages=211 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6905,10 +6682,8 @@ En 2018, le taux de chômage annuel moyen chez les 15-64 ans habitants des quart
 | Total | 19 419 002 | 32 663 591 | 614 271 487 | 2 581 002 | 668 935 082 | 350 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p211-t436 pages=211 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6922,10 +6697,8 @@ En 2018, le taux de chômage annuel moyen chez les 15-64 ans habitants des quart
 <!-- p. 212 -->
 <!-- entete-page: 212 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p212-t226 pages=212 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6962,10 +6735,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p213-t425 pages=213 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p213-t425 pages=213 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -6978,10 +6750,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- p. 214 -->
 <!-- entete-page: 214 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
-
-<!-- tableau id=p214-t150 pages=214-215 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
+<!-- tableau id=p214-t150 pages=214-215 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -7003,10 +6774,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 215 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 215 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
-
-<!-- tableau id=p215-t568 pages=215-217 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
+<!-- tableau id=p215-t568 pages=215-217 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (12)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -7047,10 +6817,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p218-t469 pages=218 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7059,10 +6827,8 @@ TRANSFERTS EN CRÉDITS
 | Création de l'ANCT - fonctions support | ► 112 |  |  |  | -2 400 000 | -2 400 000 | -2 400 000 | -2 400 000 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p218-t594 pages=218 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -7083,10 +6849,9 @@ Pour une présentation plus détaillée de l'opérateur, se référer au program
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p219-t295 pages=219 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p219-t295 pages=219 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7103,10 +6868,9 @@ Pour 2020, le plafond d'emplois du programme 147 s'élève à 291 ETPT.
 
 Ce plafond d'emplois comprend le schéma d'emplois de - 8 postes de délégués du préfet fixé au programme pour 2020.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p219-t575 pages=219 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p219-t575 pages=219 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7120,10 +6884,9 @@ Ce plafond d'emplois comprend le schéma d'emplois de - 8 postes de délégués 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p220-t187 pages=220 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p220-t187 pages=220 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -7136,10 +6899,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 299 | 291 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p220-t384 pages=220 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -7152,10 +6913,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  0
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p220-t575 pages=220 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -7211,10 +6970,8 @@ Socle Exécution 2019 retraitée 14,20 Prévision Exécution 2019 hors CAS Pensi
 | Total | 13,80 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p222-t516 pages=222 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7235,10 +6992,8 @@ Les coûts immobiliers sont supportés par le programme 112 - IMPULSION ET COORD
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p223-t256 pages=223 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -7254,10 +7009,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 479 866 080 | 25 000 000 | 25 000 000 | 85 000 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p223-t576 pages=223 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -7271,10 +7024,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 88,2%
 
-### Actions territorialisées et Dispositifs spécifiques de la politique de la ville
-
 <!-- tableau id=p224-t218 pages=224 -->
-Actions territorialisées et Dispositifs spécifiques de la politique de la ville
+- **Titre** : Actions territorialisées et Dispositifs spécifiques de la politique de la ville
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7298,10 +7049,8 @@ Prévus à l’article 6 de la loi n° 2014-173 du 21 février 2014 de programma
 
 Trois priorités transversales sont déclinées dans chacun des trois piliers du contrat : la jeunesse, l’égalité femmes-hommes et la lutte contre les discriminations liées à l’origine et à l’adresse.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p224-t630 pages=224 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7628,10 +7377,8 @@ Afin de renforcer la logique d’insertion professionnelle, des financements son
 
 ### ACTION n° 02 7,8%
 
-### Revitalisation économique et emploi
-
 <!-- tableau id=p235-t162 pages=235 -->
-Revitalisation économique et emploi
+- **Titre** : Revitalisation économique et emploi
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7641,10 +7388,8 @@ Revitalisation économique et emploi
 
 L’action 02 regroupe la subvention de l’Établissement public d’insertion de la défense (EPIDe), ainsi que les crédits dédiés à la compensation auprès des régimes de sécurité sociale des exonérations de charges sociales en zones franches urbaines (ZFU). Les dispositifs portés dans le cadre des contrats de ville en faveur du développement économique et de l’insertion professionnelle sont, quant à eux, rattachés à l’action 01 de ce programme.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p235-t330 pages=235 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7696,10 +7441,8 @@ Conformément aux dernières prévisions établies par les caisses de sécurité
 
 ### ACTION n° 03 4,0%
 
-### Stratégie, ressources et évaluation
-
 <!-- tableau id=p236-t574 pages=236 -->
-Stratégie, ressources et évaluation
+- **Titre** : Stratégie, ressources et évaluation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7716,10 +7459,8 @@ Les crédits relatifs aux dépenses locales  portant sur les études, les forma
 <!-- p. 237 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 237 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p237-t166 pages=237 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7741,10 +7482,8 @@ Les dépenses de fonctionnement afférentes à la politique de la ville sont int
 
 ### ACTION n° 04 0,0%
 
-### Rénovation urbaine et amélioration du cadre de vie
-
 <!-- tableau id=p237-t571 pages=237 -->
-Rénovation urbaine et amélioration du cadre de vie
+- **Titre** : Rénovation urbaine et amélioration du cadre de vie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7754,10 +7493,8 @@ Rénovation urbaine et amélioration du cadre de vie
 
 Cette action porte la contribution apportée par l’État au financement du nouveau programme national de renouvellement urbain (NPNRU) mis en place par l’Agence nationale de rénovation urbaine. L'État contribue au doublement du programme, à hauteur de 1 milliard d'euros.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p237-t727 pages=237 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7809,10 +7546,9 @@ L’ANRU a en outre été retenue pour la mise en œuvre de certaines dépenses 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p240-t218 pages=240 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p240-t218 pages=240 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |

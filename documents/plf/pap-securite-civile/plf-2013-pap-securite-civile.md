@@ -119,10 +119,8 @@ La mission « Sécurité civile », qui comprend deux programmes (161 – Interv
 
 En ce qui concerne les programmes d’investissement, plusieurs grands projets seront poursuivis en 2013 tels que le développement de la formation en matière de gestion de crises nucléaires notamment avec la montée en puissance du centre de formation commun civil et militaire en matière NRBC-E, la montée en puissance dans l’équipement des départements en système d’alerte et d’information de la population (SAIP), le renforcement du centre opérationnel de gestion interministérielle des crises, d’une part, en capacités d’analyse et de synthèse, et, d’autre part, en capacité de gestion des crises avec la constitution d’une réserve parmi les personnels de la DGSCGC, ou encore la rénovation des liens de la DGSCGC avec les services départementaux d’incendie et de secours. Par ailleurs, la transposition dans la fonction publique territoriale de la réforme de la catégorie B a été engagée en partenariat avec les élus locaux et les organisations représentatives de la profession. Elle permettra, s'agissant des sapeurs-pompiers professionnels, de fournir un point d'appui à une refonte de l'ensemble de la filière dont l'objectif sera notamment de valoriser les parcours professionnels dynamiques.
 
-### ÉVOLUTION DES CRÉDITS POUR 2013-2015
-
 <!-- tableau id=p009-t310 pages=9 -->
-ÉVOLUTION DES CRÉDITS POUR 2013-2015
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2013-2015
 
 |  | LFI 2012 au format 2013 (1) CP | PLF 2013 CP | 2014 CP | 2015 CP |
 | --- | --- | --- | --- | --- |
@@ -160,10 +158,8 @@ L’indicateur 2.2 permet de suivre la progression de l’arrivée des SDIS sur 
 
 ### OBJECTIF : Obtenir un potentiel d’activités et d’engagement opérationnels maximal des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
-### Indicateur 161-2.1 : Taux d’activités opérationnelles des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
-
 <!-- tableau id=p010-t371 pages=10 -->
-Indicateur 161-2.1 : Taux d’activités opérationnelles des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
+- **Titre** : Indicateur 161-2.1 : Taux d’activités opérationnelles des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 161) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -172,10 +168,8 @@ Indicateur 161-2.1 : Taux d’activités opérationnelles des Unités d’Instru
 
 ### OBJECTIF : Assurer l’efficacité en milieux difficiles des opérations de secours aux personnes en hélicoptères en maîtrisant leur coût
 
-### Indicateur 161-3.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
-
 <!-- tableau id=p010-t520 pages=10 -->
-Indicateur 161-3.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
+- **Titre** : Indicateur 161-3.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 161) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -184,10 +178,8 @@ Indicateur 161-3.2 : Rapport entre le nombre de missions médicalisées et le no
 
 ### OBJECTIF : Obtenir une capacité opérationnelle maximale des moyens nationaux
 
-### Indicateur 161-6.1 : Capacité opérationnelle des moyens nationaux
-
 <!-- tableau id=p010-t644 pages=10 -->
-Indicateur 161-6.1 : Capacité opérationnelle des moyens nationaux
+- **Titre** : Indicateur 161-6.1 : Capacité opérationnelle des moyens nationaux
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 6 du programme n° 161) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -204,10 +196,8 @@ Indicateur 161-6.1 : Capacité opérationnelle des moyens nationaux
 
 ### OBJECTIF : Optimiser la coordination de la mise en oeuvre des opérations de maîtrise des feux de forêts
 
-### Indicateur 128-1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
-
 <!-- tableau id=p011-t176 pages=11 -->
-Indicateur 128-1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
+- **Titre** : Indicateur 128-1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 128) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -217,10 +207,8 @@ Indicateur 128-1.2 : Efficacité du dispositif de protection des forêts pendant
 
 ### OBJECTIF : Harmoniser les moyens des services départementaux d’incendie et de secours
 
-### Indicateur 128-2.2 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropole-Antarès
-
 <!-- tableau id=p011-t314 pages=11 -->
-Indicateur 128-2.2 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropole-Antarès
+- **Titre** : Indicateur 128-2.2 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropole-Antarès
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 128) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -361,7 +349,7 @@ L’objectif n°1 reflète le dispositif de performance attaché à l’action n
 ### INDICATEUR 1.1 : Rapport entre les dépenses de maintenance hors forfait et les dépenses totales du marché de maintenance
 
 <!-- tableau id=p019-t342 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -425,7 +413,7 @@ L’objectif est atteint lorsque la valeur de l’indicateur oscille entre 65% e
 ### INDICATEUR 2.2 : Taux d’engagement opérationnel des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
 <!-- tableau id=p020-t640 pages=20 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -458,7 +446,7 @@ L’objectif n° 3 traduit la dualité des missions de la direction générale d
 ### INDICATEUR 3.1 : Durée moyenne de la visite programmée pour hélicoptères de type 600 h ou 24 mois
 
 <!-- tableau id=p021-t457 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,7 +493,7 @@ Depuis avril 2012, le centre de coordination sur les chargements chimiques (C4) 
 ### INDICATEUR 4.1 : Taux d’évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
 <!-- tableau id=p022-t418 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -534,7 +522,7 @@ L’expertise du service de déminage permet de dispenser des actions de sensibi
 ### INDICATEUR 5.1 : Interventions sur objets suspects hors délais (Improvised explosive devices disposal ou IEDD)
 
 <!-- tableau id=p023-t276 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -625,7 +613,7 @@ Spécifiques : note de 1 à 5 permettant de mesurer un critère spécifique à c
 ### INDICATEUR 6.2 : Taux de renouvellement de la réserve nationale
 
 <!-- tableau id=p024-t581 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,10 +643,8 @@ Le calcul s’effectue pour chaque famille et pour la valeur globale du stock.
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t254 pages=25 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -670,10 +656,8 @@ Le calcul s’effectue pour chaque famille et pour la valeur globale du stock.
 | Total |  | 161 322 434 | 99 610 264 | 10 839 774 | 271 772 472 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t454 pages=25 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -690,10 +674,8 @@ Le calcul s’effectue pour chaque famille et pour la valeur globale du stock.
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t255 pages=26 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -705,10 +687,8 @@ Le calcul s’effectue pour chaque famille et pour la valeur globale du stock.
 | Total |  | 159 389 023 | 86 062 954 | 10 236 000 | 255 687 977 | 722 000 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t454 pages=26 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -723,10 +703,8 @@ Le calcul s’effectue pour chaque famille et pour la valeur globale du stock.
 <!-- p. 27 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Intervention des services opérationnels 27 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p027-t237 pages=27 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -752,10 +730,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p028-t342 pages=28 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p028-t342 pages=28 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -774,10 +751,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t221 pages=29 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -789,10 +764,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | Total |  | 161 322 434 | 110 450 038 | 271 772 472 | 161 322 434 | 116 996 500 | 278 318 934 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p029-t449 pages=29 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -833,10 +806,9 @@ Le programme « Intervention des services opérationnels » comprend 2 465 ETPT,
 | Prestations sociales et allocations diverses | 451 110 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p030-t236 pages=30 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p030-t236 pages=30 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -888,10 +860,8 @@ Précision méthodologique : les mois moyens apparaissant dans le tableau sont d
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p031-t162 pages=31 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -906,10 +876,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Sont comptabilisés dans la rubrique « Autres » les personnels des services délocalisés de la sécurité civile (unités d’instruction et d’intervention de la sécurité civile, centres de déminage, base d’avions, centres de maintenance et bases d’hélicoptères, établissements de soutien opérationnel et logistique), ainsi que les militaires affectés dans les états-majors de zone.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p031-t379 pages=31 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -942,10 +910,8 @@ Le programme « Intervention des services opérationnels » comprend 2 465 ETPT,
 <!-- p. 32 -->
 <!-- entete-page: 32 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p032-t137 pages=32 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -969,10 +935,8 @@ Le programme « Intervention des services opérationnels » comprend 2 465 ETPT,
 
 La ligne « Autres » comprend l’impact de l’application du jour de carence (-0,2 M€) ainsi que l’indemnisation de jours CET (0,3 M€).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p032-t440 pages=32 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1010,10 +974,8 @@ Un montant de 0,02 M€ est prévu au titre de l’indemnité dite de garantie i
 
 Le GVT positif (ou effet de carrière) est estimé à  2,76% en 2013, ce qui représente une progression de la masse salariale, hors CAS pensions, de 1,7 M€. Le GVT positif correspond au différentiel de la masse indiciaire des effectifs présents sur deux années consécutives. Le GVT négatif (ou effet de noria) est estimé à -2,2 M€. Le GVT solde est donc estimé à - 0,5 M€.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p033-t324 pages=33 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1039,10 +1001,8 @@ Une enveloppe de 0,80 M€ hors CAS est prévue pour les personnels affectés su
 
 Les mesures concernant les personnels administratifs et techniques gérés par la direction des ressources humaines (DRH) du ministère sont présentées dans le projet annuel de performance du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État », en raison de leur caractère transversal et du rattachement à ce programme 216 de la direction des ressources humaines, qui les a conçues et en pilote la mise en œuvre. Pour 2013, ces mesures s’élèvent pour les personnels affectés sur le programme « Intervention des services opérationnels » à 0,18 M€ répartis comme suit : 0,07 M€ au titre des mesures statutaires et 0,11 M€ au titre des mesures indemnitaires. Une enveloppe de 0,01 M€ est prévue au titre de l’actualisation de la solde des volontaires de l’armée de terre présents au sein des formations militaires de la sécurité civile ainsi que 0,45 M€ au titre de l’indemnité de départ des personnels non officiers (IDPNO) et 0,15 M€ pour le versement de l’indemnité proportionnelle de reconversion (IPR).
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p034-t324 pages=34 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -1068,10 +1028,8 @@ Le montant de la cotisation employeur à la caisse nationale d’allocations fam
 
 Le montant de la cotisation employeur au fonds national d’aide au logement est de 0,33 M€ (taux de 0,5%) pour les personnels titulaires et non titulaires.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p034-t659 pages=34 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -1147,10 +1105,8 @@ Le bureau des moyens aériens (BMA) acquitte des redevances de route auprès de 
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p037-t196 pages=37 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1209,10 +1165,8 @@ AE nouvelles en 2013
 
 Totaux 116 996 500 38 981 080 22 483 971 3 743 403
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p037-t500 pages=37 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1220,7 +1174,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 <!-- /tableau -->
 
 <!-- tableau id=p037-t601 pages=37 -->
-Les CP demandés sur les AE antérieures à 2013 se répartissent de la manière suivante :
+- **Titre** : Les CP demandés sur les AE antérieures à 2013 se répartissent de la manière suivante :
 
 |  |  |
 | --- | --- |
@@ -1239,7 +1193,7 @@ Les CP demandés sur les AE antérieures à 2013 se répartissent de la manière
 ### ACTION n° 01 Participation de l’Etat à la lutte aérienne contre les feux de forêts
 
 <!-- tableau id=p038-t213 pages=38 -->
-23,6 %
+- **Titre** : 23,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1251,10 +1205,8 @@ La doctrine de lutte contre les feux de forêts s’est révélée efficace ces 
 
 Les activités qui contribuent à l’action 1 relative à la participation de l’État à la lutte aérienne contre les feux de forêts, représentent 123 ETPT. Elles sont prises en charge par le personnel de la base d’avions de la sécurité civile, soit 104 personnels techniques, 12 ouvriers d’État et 7 personnels administratifs. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p038-t550 pages=38 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1286,10 +1238,8 @@ Les marchés de maintenance des avions de la sécurité civile entrés en vigueu
 
 La dotation 2013 pour le carburant aérien, soit 3,9 M€ en AE et CP, permettra de réaliser environ 5 241 heures de vol sur la base d’une consommation de 760 litres par heure de vol et d’un prix d’achat du litre estimé à 0.9696 €, soit 737 € par heure.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p039-t430 pages=39 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1299,7 +1249,7 @@ DÉPENSES D’INVESTISSEMENT
 En 2013, les crédits d’investissement de l’action 1 permettront la poursuite des programmes aéronautiques lancés à concurrence de 0,375 M€ en AE en 2012 et 0,233 M€ de CP en 2013 (aménagement des deux Dash en version « Combi » ce qui leur permettra de transporter des passagers et du fret simultanément, ce qui augmentera donc leur polyvalence). ACTION n° 02 Interventions spécialisées des moyens nationaux terrestres
 
 <!-- tableau id=p039-t583 pages=39 -->
-33,4 %
+- **Titre** : 33,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1324,10 +1274,8 @@ Pour faire face aux différents risques et menaces, la logique d’engagement r�
 
 Sont rattachés à cette action 1446 ETPT de militaires en poste dans les unités et à l’état-major. À cela s’ajoute 2 personnels techniques, 1 personnel administratif et 1 ouvrier d’État en poste à l’unité d’instruction et d’intervention de la sécurité civile de Brignoles (UIISC 7). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p040-t436 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1355,10 +1303,8 @@ Ces dépenses sont d’un montant très proche de celui de l’an passé.
 <!-- p. 41 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 41 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p041-t154 pages=41 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1368,7 +1314,7 @@ DÉPENSES D’INVESTISSEMENT
 Hors crédits immobiliers présentés dans la partie relative aux dépenses transversales (1,67 M€ en CP), les crédits d'investissement de l'action 2, qui s’élèvent à 3,16 M€ en AE et 3 M€ en CP, sont destinés à l’acquisition de véhicules banalisés, de matériels de restauration, de matériels spécialisés pour le secours à personne et de matériels spécifiques pour les feux de forêts (véhicules spécialisés ou autres matériels). ACTION n° 03 Secours à personne par hélicoptère en milieux difficiles
 
 <!-- tableau id=p041-t319 pages=41 -->
-23,1 %
+- **Titre** : 23,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1384,10 +1330,8 @@ Afin d'assurer sa mission principale de secours à personne par hélicoptère, l
 
 Les 311 ETPT de l’action 3 correspondent aux personnels du groupement d'hélicoptères de Nîmes et des 22 bases d'hélicoptères, soit 233 personnels techniques, 8 personnels administratifs, 15 ouvriers d’État, 24 personnels relevant de la catégorie « hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale et 31 ETPT du corps d’encadrement et d’application de la police nationale. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t679 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1415,10 +1359,8 @@ La dotation 2013 pour le carburant aérien destiné aux hélicoptères, soit 3,4
 
 Le protocole interministériel d’emploi des deux hélicoptères de service public Dauphin basés en Polynésie Française, stipule que leur fonctionnement est financé à hauteur de 30% par le ministère de l’Intérieur. Les besoins sont estimés à 1,2 M€ pour 2013, soit une charge de 0,36 M€ pour le programme 161, qui se répartit en 0,08 M€ pour le carburant et 0,28 M€ pour le fonctionnement.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p042-t531 pages=42 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1428,7 +1370,7 @@ DÉPENSES D’INVESTISSEMENT
 Hors les dépenses d’immobilier (2,1 M€ en CP) présentées dans la partie réservée aux dépenses transversales du programme, les crédits d’investissement de cette action s’élèvent à 0,86 M€ en AE et 2,25 M€ en CP. Ils financeront les achats de véhicules pour la Martinique, quelques aménagements sur les hélicoptères (0,47 M€ en AE et 0,45 M€ en CP) et les échéances annuelles de la contribution de la DGSCGC à l’acquisition d’hélicoptères en Polynésie et Outre-mer (0,4 M€ en AE et 1,8 M€ en CP). ACTION n° 04 Neutralisation des engins explosifs
 
 <!-- tableau id=p042-t709 pages=42 -->
-13,8 %
+- **Titre** : 13,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1447,10 +1389,8 @@ L’action 4 finance les deux missions du service du déminage de la sécurité 
 
 Sont compris dans cette action les personnels des 20 centres et 6 antennes de déminage, soit 312 ETPT. Ces effectifs se composent de 12 personnels techniques, 2 ouvriers d’État, 72 personnels relevant de la catégorie des hauts fonctionnaires, corps de conception et de direction et corps de commandement de la police nationale, 225 personnels du corps d’encadrement et d’application de la police nationale et 1 personnel administratif. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t374 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1459,10 +1399,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement courant des services de déminage s’élèvent à 2,67 M€, pour une valorisation par agent de 8 472 €. Le coût de fonctionnement est calculé sur la base du nombre d’interventions sur engins de guerre (12 260) et sur colis suspects (2 665) réalisées en 2011. Cela représente un total de 14 925 interventions. Rapporté à une intervention, le coût est de 179 €.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p043-t553 pages=43 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1481,7 +1419,7 @@ Un programme d’équipement pluriannuel a été engagé en 2009. Il sera poursu
 ### ACTION n° 05 Pilotage de la politique de sécurité civile
 
 <!-- tableau id=p044-t159 pages=44 -->
-6,1 %
+- **Titre** : 6,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1573,10 +1511,8 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- p. 46 -->
 <!-- entete-page: 46 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p046-t147 pages=46 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1738,7 +1674,7 @@ Cet objectif répond à l’action 1 « Préparation et gestion des crises ». L
 ### INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives pendant la campagne "saison feux"
 
 <!-- tableau id=p052-t504 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1832,7 +1768,7 @@ Cet objectif, qui répond également à l’action 2 « Coordination des acteurs
 ### INDICATEUR 2.1 : Part de l’activité de l’ENSOSP destinée aux formations initiales et continues
 
 <!-- tableau id=p054-t530 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1894,10 +1830,8 @@ Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens natio
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p056-t254 pages=56 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1907,10 +1841,8 @@ Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens natio
 | Total |  | 24 905 196 | 6 845 000 | 103 384 785 | 2 190 000 | 137 324 981 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p056-t420 pages=56 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1925,10 +1857,8 @@ Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens natio
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t255 pages=57 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1938,10 +1868,8 @@ Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens natio
 | Total |  | 0 | 23 356 994 | 2 195 000 | 122 336 797 | 5 167 361 | 153 056 152 | 13 600 000 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t417 pages=57 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1954,10 +1882,8 @@ Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens natio
 <!-- p. 58 -->
 <!-- entete-page: 58 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p058-t237 pages=58 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1986,10 +1912,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p059-t342 pages=59 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p059-t342 pages=59 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -2008,10 +1933,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p060-t221 pages=60 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2064,10 +1987,8 @@ Le programme "Coordination des moyens de secours" regroupe les dépenses de fonc
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p063-t196 pages=63 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2126,10 +2047,8 @@ AE nouvelles en 2013
 
 Totaux 161 946 500 23 871 519 26 621 519 40 767 537
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p063-t500 pages=63 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2137,7 +2056,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 <!-- /tableau -->
 
 <!-- tableau id=p063-t595 pages=63 -->
-Les CP demandés sur les AE antérieures à 2013 se répartissent de la manière suivante :
+- **Titre** : Les CP demandés sur les AE antérieures à 2013 se répartissent de la manière suivante :
 
 |  |  |
 | --- | --- |
@@ -2155,7 +2074,7 @@ Les CP demandés sur les AE antérieures à 2013 se répartissent de la manière
 ### ACTION n° 01 Préparation et gestion des crises
 
 <!-- tableau id=p064-t213 pages=64 -->
-6,7 %
+- **Titre** : 6,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2173,10 +2092,8 @@ La préparation et la gestion des crises comprennent :
 
 - la formation des acteurs de la gestion des crises. L’action comporte également la veille des événements de sécurité civile et la mobilisation des chaînes opérationnelles appropriées en cas de crise. Il s’agit, en ce cas, de l’activité du centre opérationnel de gestion interministérielle des crises (COGIC). Les colonnes de renforts, en cas de catastrophe majeure, sont mises à disposition des préfets de zone de défense ou du COGIC, selon l’ampleur des sinistres. Ces colonnes de renforts, composées de sapeurs-pompiers des services départementaux d’incendie et de secours (SDIS), sont remboursées par l’État. La direction générale de la sécurité civile et de la gestion des crises (DGSCGC) en décide la constitution, le pré-positionnement ou l’envoi, selon le principe de solidarité nationale. La DGSCGC gère par ailleurs les crédits d’extrême urgence (CEU). Ces crédits permettent, dans les premières heures ou les premiers jours d’une catastrophe, d’apporter une première réponse financière de l’État. Une fois la crise passée ou les exercices terminés, il convient de procéder à l’analyse des événements, afin de constituer un retour d’expérience dont les enseignements seront utilisés pour améliorer la préparation des plans de prévention, d’alerte ou d’intervention suivants, ou la réglementation en vigueur. Ceci implique aussi l’animation permanente d’un réseau national d’interlocuteurs spécialisés. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p064-t674 pages=64 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2210,10 +2127,8 @@ En 2013, 0,34 M€ sont dédiés au renouvellement et à l’acquisition de peti
 
 En 2013, 0,32 M€ sont inscrits en AE et en CP pour couvrir des dépenses de soutien logistique aux services qui interviennent dans le cadre de cette action. Ces crédits couvrent les frais de téléphonie opérationnelle (0,19 M€) ainsi que les dépenses de logistique opérationnelle du COGIC (notamment la cartographie et les crédits d’alimentation des personnels mobilisés en temps de crise) et du fonctionnement du centre interministériel de crise (CIC) Beauvau (0,13 M€).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p065-t477 pages=65 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2235,10 +2150,8 @@ A terme, et conformément aux recommandations du Livre blanc sur la défense et 
 
 La réserve nationale est constituée de matériels destinés au secours et à la protection des populations. Il s'agit de matériels livrables à tout instant en tous points du territoire. Les trois établissements de soutien opérationnel et logistique disposent à cette fin de 17 000 m3 de capacité de stockage.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p066-t267 pages=66 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2286,7 +2199,7 @@ L’État participe par la voie de transferts à diverses actions de prévention
 Le montant total des dépenses relatives aux actions de prévention des feux de forêts est fixé à 0,89 M€  pour 2013. ACTION n° 02 Coordination des acteurs de la sécurité civile
 
 <!-- tableau id=p067-t540 pages=67 -->
-82,9 %
+- **Titre** : 82,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2316,10 +2229,8 @@ La coordination des acteurs de la sécurité civile comporte :
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p068-t197 pages=68 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2328,10 +2239,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits de fonctionnement de l'action 2 relative à la coordination des acteurs de la sécurité civile s’élèvent, pour 2013, à 7,16 M€ en AE et à 8,76 M€ en CP. Outre le projet ANTARES présenté dans la partie relative aux grands projets (6,90 M€ en AE et CP au titre du coût de fonctionnement et 1,59 M€ en CP pour le marché de crédit-bail), ces crédits couvrent une dotation de 0,26 M€  en AE et en CP destinée au financement de la logistique des concours de sapeurs-pompiers professionnels (frais de convocation et de réservations de salles, …).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p068-t368 pages=68 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2340,10 +2249,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’investissement de l'action 2 relative à la coordination des acteurs de la sécurité civile sont entièrement consacrés au projet ANTARES, présenté dans la partie relative aux grands projets. Ils s’élèvent à 4,65 M€ en AE et à 13,96 M€ en CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p068-t509 pages=68 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2380,10 +2287,8 @@ Les frais de fonctionnement du service interdépartemental de la protection civi
 
 Le montant de la subvention de fonctionnement de l’ENSOSP s’élève, pour 2013, à 4,18 M€. Depuis 2011, l’ENSOSP n’étant plus considérée comme un opérateur de l’État, la subvention de fonctionnement apparaît depuis comme une dépense d’intervention. Il convient de noter qu’un complément de 2,19 M€ est attribué à l’ENSOSP au titre des dotations en fonds propres (titre 7, catégorie 72), destiné à financer le remboursement de l’emprunt contracté par l’établissement pour le financement de la construction de sa nouvelle implantation à Aix-en-Provence. Subvention à des associations et organismes concourant à la mission de sécurité civile (0,57 M€ en AE = CP) Des subventions sont versées notamment à l’œuvre des pupilles des sapeurs-pompiers, à la Société nationale de sauvetage en mer et à la Fédération nationale de protection civile. Leur montant total s’établit à 0,57 M€  en 2013.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p069-t623 pages=69 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2398,7 +2303,7 @@ Le montant des crédits inscrits en dotation en fonds propres, soit 2,19 M€ en
 ### ACTION n° 03 Soutien aux acteurs de la sécurité civile
 
 <!-- tableau id=p070-t159 pages=70 -->
-10,3 %
+- **Titre** : 10,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2408,10 +2313,8 @@ Le montant des crédits inscrits en dotation en fonds propres, soit 2,19 M€ en
 
 L’action de soutien de la politique de sécurité civile regroupe les crédits de fonctionnement courant des services centraux et des établissements de soutien opérationnel et logistique (ESOL). Elle comprend l’ensemble des crédits liés aux fonctions d’état-major et de gestion de la direction générale de la sécurité civile et de la gestion des crises (DGSCGC), notamment les mises à disposition de sapeurs-pompiers par la brigade de sapeurs-pompiers de Paris (BSPP) et par les services départementaux d’incendie et de secours (SDIS). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p070-t376 pages=70 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2440,7 +2343,7 @@ Par ailleurs, 66 sapeurs-pompiers de la BSPP seront mis à disposition du minist
 Ces mises à disposition donnent lieu à remboursement sur la base de conventions passées entre la DGSCGC et les SDIS, ainsi qu’entre la DGSCGC et la préfecture de police, agissant pour le compte de la ville de Paris.
 
 <!-- tableau id=p071-t289 pages=71 -->
-Le tableau ci-dessous établit un coût moyen des sapeurs-pompiers mis à disposition de la DGSCGC.
+- **Titre** : Le tableau ci-dessous établit un coût moyen des sapeurs-pompiers mis à disposition de la DGSCGC.
 
 | Personnels sapeurs-pompiers mis à disposition de la DDSC | AE | CP | ETPT | Coût moyen (en €) |
 | --- | --- | --- | --- | --- |
@@ -2455,10 +2358,8 @@ Ce poste correspond aux dépenses de fonctionnement liées à la maintenance et 
 
 Ces crédits sont consacrés aux loyers versés au titre des immeubles domaniaux hébergeant majoritairement des bureaux. Sont ainsi concernés à la sécurité civile les locaux de l’ESOL Sud à Marseille, de l’ESOL Nord à Méry-sur-Oise et de l’ESOL Ouest à Jarnac.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p071-t531 pages=71 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2467,10 +2368,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’investissement de l’action 3 relative au soutien à la politique de la sécurité civile, recouvrent les dépenses liées au renouvellement du parc des véhicules des ESOL et de l’administration centrale. La dotation, qui s’élève à 0,15 M€ en AE et en CP en 2013, est destinée au renouvellement du parc de véhicules conformément aux orientations de l’État qui préconise le renouvellement des véhicules de plus de 7 ans ainsi qu’à l’achat de véhicules hybrides.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t681 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2525,10 +2424,8 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- p. 73 -->
 <!-- entete-page: PLF 2013 Coordination des moyens de secours ANALYSE DES COÛTS Programme n° 128 73 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p073-t147 pages=73 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

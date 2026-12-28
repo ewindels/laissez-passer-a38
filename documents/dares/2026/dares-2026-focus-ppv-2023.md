@@ -44,10 +44,8 @@ En 2023, dans le secteur privé non agricole, 5,6 millions de salariés (soit 
 
 #### TABLEAU 1 | Recours à la prime de partage de la valeur (PPV)
 
-#### selon la taille de l'entreprise en 2023
-
 <!-- tableau id=p001-t361 pages=1 -->
-selon la taille de l'entreprise en 2023
+- **Titre** : selon la taille de l'entreprise en 2023
 
 |  | Entreprises de moins de 10 salariés | Entreprises de 10 salariés ou plus | Ensemble des entreprises |
 | --- | --- | --- | --- |
@@ -58,13 +56,11 @@ selon la taille de l'entreprise en 2023
 | Part d'entreprises versant la PPV (en %) | 25,1 | 32,1 | 26,3 |
 | Part de la PPV dans la masse salariale des bénéficiaires (en %) | 4,0 | 2,2 | 2,4 |
 | Montant moyen perçu par salarié bénéficiaire (en euros brut) | 1 238 | 836 | 901 |
+
+- **Lecture** : en 2023, 5,6 millions de salariés du secteur privé non agricole béné-ficient de la prime de partage de la valeur (PPV), pour un montant moyen de 901 euros brut par bénéficiaire. 24,5 % des salariés des entreprises de moins de 10 salariés bénéficient d'une PPV et 25,1 % des entreprises de cette tranche de taille versent une PPV.
+- **Champ** : France, hors Mayotte ; entreprises du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales.
+- **Source** : Dares, enquêtes Acemo-Pipa, Acemo-TPE et données DSN, traite-ment Dares.
 <!-- /tableau -->
-
-Lecture : en 2023, 5,6 millions de salariés du secteur privé non agricole béné-ficient de la prime de partage de la valeur (PPV), pour un montant moyen de 901 euros brut par bénéficiaire. 24,5 % des salariés des entreprises de moins de 10 salariés bénéficient d'une PPV et 25,1 % des entreprises de cette tranche de taille versent une PPV.
-
-Champ :  France, hors Mayotte ; entreprises du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales.
-
-Source : Dares, enquêtes Acemo-Pipa, Acemo-TPE et données DSN, traite-ment Dares.
 
 ## Cela représente 2,4 % de la masse salariale des bénéficiaires et correspond à une prime moyenne de 901 euros brut par bénéficiaire.
 
@@ -96,14 +92,12 @@ Les employeurs peuvent verser la prime à une partie seulement de leurs effectif
 | Ensemble des entreprises de 10 salariés ou plus versant la PPV | 79 181 | 100,0 | 8 039 | 100,0 | 1 130 | 100,0 |
 | Part dans l'ensemble des entreprises de 10 salariés ou plus versant la PPV* (en %) | 89,8 |  |  | 9,1 | 1,3 |  |
 
+- **Lecture** : en 2023, 89,8 % des entreprises de 10 salariés ou plus attribuent une PPV par décision unilatérale de l'employeur. Parmi ces entreprises, 86,2 % emploient de 10 à 49 salariés.
+- **Champ** : France, hors Mayotte ; entreprises de 10 salariés ou plus attribuant la PPV en 2023, du secteur privé hors agriculture, particuliers employeurs et activités extraterritoriales.
+- **Source** : Dares, enquête Acemo-Pipa.
+
 *Depuis le 1er décembre 2023, les entreprises peuvent verser deux PPV au titre d’une même année civile. Si deux PPV sont versées au cours de la même année, elles peuvent être mises en place selon des modalités distinctes : par accord collectif (d’entreprise, de groupe), ou par décision unilatérale de l’employeur. En conséquence, la somme des modalités de mise en place dépasse très légèrement 100 %.
 <!-- /tableau -->
-
-Lecture : en 2023, 89,8 % des entreprises de 10 salariés ou plus attribuent une PPV par décision unilatérale de l'employeur. Parmi ces entreprises, 86,2 % emploient de 10 à 49 salariés.
-
-Champ : France, hors Mayotte ; entreprises de 10 salariés ou plus attribuant la PPV en 2023, du secteur privé hors agriculture, particuliers employeurs et activités extraterritoriales.
-
-Source : Dares, enquête Acemo-Pipa.
 
 #### GRAPHIQUE 1 | Modulation du montant de la prime de partage de la valeur au sein des entreprises en 2023
 
@@ -177,10 +171,8 @@ Le plafond d’exonération sociale et fiscale de la PPV est porté de 3 000�
 
 À compter du 1er janvier 2024, le régime dérogatoire d’exoné-ration de contributions sociales et d’impôt sur le revenu n’est maintenu que dans les entreprises de moins de 50 salariés, et ce pour les primes de partage de la valeur versées jusqu’au 31 décembre 2026.
 
-#### TABLEAU 3 | Répartition, selon la présence d’un accord d’intéressement, des entreprises de 10 salariés ou plus attribuant une PPV et montant de PPV par bénéficiaire en 2023, par taille et secteur d’activité
-
 <!-- tableau id=p003-t452 pages=3 -->
-TABLEAU 3 | Répartition, selon la présence d’un accord d’intéressement, des entreprises de 10 salariés ou plus attribuant une PPV et montant de PPV par bénéficiaire en 2023, par taille et secteur d’activité
+- **Titre** : TABLEAU 3 | Répartition, selon la présence d’un accord d’intéressement, des entreprises de 10 salariés ou plus attribuant une PPV et montant de PPV par bénéficiaire en 2023, par taille et secteur d’activité
 
 |  | Part des entreprises attribuant une PPV … (en %) › ...et ne disposant pas d'accord d'intéressement | Part des entreprises attribuant une PPV … (en %) › ...et disposant d'un accord d'intéressement | Montant PPV moyen par salarié bénéficiaire dans les entreprises attribuant une PPV… (en euros brut) › ...et ne disposant pas d'accord d'intéressement | Montant PPV moyen par salarié bénéficiaire dans les entreprises attribuant une PPV… (en euros brut) › ...et disposant d'un accord d'intéressement |
 | --- | --- | --- | --- | --- |
@@ -203,13 +195,11 @@ TABLEAU 3 | Répartition, selon la présence d’un accord d’intéressement,
 | › Activités spécialisées, scientifiques et techniques et activités de services administratifs et de soutien | 78,5 | 21,5 | 834 | 1 086 |
 | › Administration publique, enseignement, santé humaine et action sociale | 91,5 | 8,5 | 503 | 546 |
 | › Ensemble des entreprises de 10 salariés ou plus versant la PPV | 80,5 | 19,5 | 735 | 938 |
+
+- **Lecture** : en 2023, le montant moyen de la PPV par salarié bénéficiaire s’élève à 938 euros brut dans les entreprises de 10 salariés ou plus disposant d'un accord d'intéressement.
+- **Champ** : France, hors Mayotte ; entreprises de 10 salariés ou plus attribuant la PPV en 2023, du secteur privé hors agriculture, particuliers employeurs et activités extraterritoriales.
+- **Source** : Dares, enquête Acemo-Pipa.
 <!-- /tableau -->
-
-Lecture : en 2023, le montant moyen de la PPV par salarié bénéficiaire s’élève à 938 euros brut dans les entreprises de 10 salariés ou plus disposant d'un accord d'intéressement.
-
-Champ : France, hors Mayotte ; entreprises de 10 salariés ou plus attribuant la PPV en 2023, du secteur privé hors agriculture, particuliers employeurs et activités extraterritoriales.
-
-Source : Dares, enquête Acemo-Pipa.
 
 DARES FOCUS N° 11 • MARS 2026 3
 
@@ -241,10 +231,8 @@ Les écarts moyens de primes versées selon la couverture ou non par un accord d
 
 ### [1] Favaro A. (2024), « Les textes et accords collectifs d'entreprise en 2023 : Un nombre d'accords en repli mais à un niveau encore élevé », Dares Résultats, n° 57, octobre.
 
-### [2] Urssaf Caisse Nationale (2024), « La prime de partage de la valeur (PPV) en 2023 », Bulletin n° 3, mars.
-
 <!-- tableau id=p004-t679 pages=4 -->
-[2] Urssaf Caisse Nationale (2024), « La prime de partage de la valeur (PPV) en 2023 », Bulletin n° 3, mars.
+- **Titre** : [2] Urssaf Caisse Nationale (2024), « La prime de partage de la valeur (PPV) en 2023 », Bulletin n° 3, mars.
 
 | Directeur de la publication Réponses à la demande Michel Houdebine dares.travail-emploi.gouv.fr/contact Directrice de la rédaction Contact presse Anne-Juliette Bessone dares.communication@travail.gouv.fr Secrétaires de rédaction Thomas Cayet, Sabine Clerc Maquettistes Christophe Chauvin, Valérie Olivier Mise en page | La Dares est la direction de l’Animation de la recherche, des Études et des Statistiques du ministère chargé du Travail. Elle contribue à la conception, au suivi et à l’évaluation des politiques publiques, et plus largement à éclairer le débat économique et social. dares.travail-emploi.gouv.fr RETROUVEZ LES DONNÉES DES GRAPHIQUES ET TABLEAUX SUR NOTRE SITE INTERNET. |
 | --- | --- |

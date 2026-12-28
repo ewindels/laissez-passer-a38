@@ -30,7 +30,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 3 -->
 
 ### Table des matières
 
@@ -70,7 +69,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
 - 9. Annexes — p. 83
@@ -81,7 +79,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 5 -->
 
 ## 1. Présentation générale
 
@@ -101,7 +98,6 @@ L’action des agences de l’eau au sein des territoires repose sur des interve
 
 <!-- p. 6 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 6 -->
 
 - des lettres de cadrage adressées par le ministre aux présidents des comités de bassin (novembre 2017 et juillet 2018 pour leur version initiale et juin 2021 pour leur révision).
 
@@ -131,7 +127,6 @@ L’article 46 de la loi de finances pour 2012 fixe un plafond annuel de taxes e
 
 <!-- p. 7 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 7 -->
 
 Les lois de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM) et portant nouvelle organisation territoriale de la République (NOTRe) de 2014 et 2015 fixent un objectif de rationalisation de l’organisation des compétences eau et assainissement en favorisant le transfert à l’échelon intercommunal. Ce transfert doit être achevé au 31 décembre 2026. Les lois précitées ont en outre confié la gestion des milieux aquatiques et la prévention des inondations (GEMAPI) aux intercommunalités, avec une entrée en vigueur au 1er janvier 2018. Les agences de l’eau poursuivent l’accompagnement des collectivités concernées dans leur structuration pour leur permettre de mener les actions nécessaires à la restauration et à la préservation des milieux aquatiques en privilégiant une approche intégrée à l’échelle des bassins versants et en synergie avec les enjeux de prévention des risques d’inondation. Pour la mise en œuvre de ces compétences décentralisées, les agences de l’eau accompagnent les collectivités pour améliorer la connaissance de leur patrimoine, mettre en place une gestion durable de leurs équipements et développer des investissements de nature à prévenir les risques d’inondation et restaurer les milieux aquatiques.
 
@@ -141,7 +136,6 @@ Les lois de modernisation de l’action publique territoriale et d’affirmation
 
 <!-- p. 8 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 8 -->
 
 ### 1.2. L’action des agences de l’eau en période de crise
 
@@ -171,7 +165,6 @@ Les aides attribuées avec ces recettes fléchées sont considérées hors plafo
 
 <!-- p. 9 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 9 -->
 
 ## 2. Activité de l’année 2023 des six agences de l’eau
 
@@ -199,7 +192,6 @@ En parallèle de l’adoption par la France de son premier plan national d’ada
 
 <!-- p. 10 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 10 -->
 
 Ainsi, 55% des subventions accordées dans le cadre des programmes d’intervention en 2023 à l’échelle des sept bassins (53% sur les cinq premières années des programmes) y sont consacrées.
 
@@ -227,7 +219,6 @@ Les agences de l’eau accompagnent techniquement et financièrement des porteur
 
 <!-- p. 11 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 11 -->
 
 La restauration de milieux aquatiques passe également par la restauration de la continuité écologique des cours d’eau. De nombreux barrages ou seuils ont été construits par le passé qui entraînent fréquemment un ralentissement important des écoulements, conduisant au réchauffement de l’eau et à la diminution de son oxygénation ou au développement d’algues et réduisant ainsi les capacités d’autoépuration des cours d’eau. Ces barrages et seuils peuvent également empêcher la libre circulation des espèces aquatiques, en particulier des poissons migrateurs qui accèdent difficilement à leurs habitats de reproduction ou de croissance. Aussi, les agences de l’eau luttent pour la restauration de la continuité écologique en rendant franchissables certains ouvrages. En 2023, elles ont pu aider au rétablissement de la franchissabilité de 230 ouvrages en liste 2 sur le territoire métropolitain (soit 1 406 ouvrages en liste 2 depuis 2019).
 
@@ -249,7 +240,6 @@ Pour diminuer ces pressions, elles orientent principalement leurs actions sur la
 
 <!-- p. 12 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 12 -->
 
 #### Gestion quantitative
 
@@ -265,7 +255,6 @@ Le littoral français est sujet à de nombreuses menaces telles que la pollution
 
 <!-- p. 13 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 13 -->
 
 ### 2.1.2. Sur le plan « France relance »
 
@@ -291,7 +280,6 @@ Suite à cette annonce, les agences de l’eau se sont mobilisées, pour agir en
 
 <!-- p. 14 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 14 -->
 
 ### 2.1.5. Sur la préparation des 12es programmes d’intervention pour la période 2025-2030
 
@@ -323,7 +311,6 @@ Cette réforme a fait l’objet d’un chantier majeur, engagé dans le cadre du
 
 <!-- p. 15 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 15 -->
 
 Corse, elle vise à remplacer les redevances actuelles « pollution domestique » et « modernisation des réseaux de collecte » et le dispositif des primes pour performance épuratoire fin 2024 par la création de trois nouvelles redevances :
 
@@ -335,7 +322,6 @@ Pour conduire cette réforme, la concertation avec les associations de collectiv
 
 <!-- p. 16 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 16 -->
 
 TABLEAU Suivi des indicateurs du COP 2019-2024 - Bilan des années 2019-2020-2021-2022-2023 des contrats d’objectifs et de performance des agences de l’eau                                                                                                                                                (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -358,7 +344,6 @@ TABLEAU Suivi des indicateurs du COP 2019-2024 - Bilan des années 2019-2020-202
 
 <!-- p. 17 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 17 -->
 
 <!-- tableau id=p017-t071 pages=17 -->
 | Activités | Objectifs | Sous-objectifs | N° Indicateur | Libellé de l'indicateur | Libellé de l'indicateur | Unité de mesure | Précision | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Prévisions 2023 | Réalisation 2023 |
@@ -388,7 +373,6 @@ TABLEAU Suivi des indicateurs du COP 2019-2024 - Bilan des années 2019-2020-202
 
 <!-- p. 18 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 18 -->
 
 <!-- tableau id=p018-t073 pages=18 -->
 | Objectifs | Sous-objectifs | N° Indicateur | Libellé de l'indicateur | Libellé de l'indicateur | Unité de mesure | Précision | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Prévisions 2023 | Réalisation 2023 |
@@ -432,7 +416,6 @@ TABLEAU Suivi des indicateurs du COP 2019-2024 - Bilan des années 2019-2020-202
 
 <!-- p. 19 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 19 -->
 
 ### 2.2. Exécution budgétaire
 
@@ -460,7 +443,6 @@ Par ailleurs, les encaissements font également l’objet d’opérations non bu
 
 <!-- p. 20 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 20 -->
 
 - le recouvrement des redevances mutualisées (cynégétique, protection du milieu, pollutions diffuses et élevage) par les agences de l’eau Adour-Garonne, Artois-Picardie et Loire-Bretagne perçues pour le compte des autres agences, comptabilisées en comptes de tiers ;
 
@@ -488,7 +470,6 @@ Le plafond d’autorisations d’emplois au titre de l’année 2023 a été ét
 
 <!-- p. 21 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 21 -->
 
 L’enveloppe « fonctionnement », consommée à hauteur de 79,6% en AE et 78,5% en CP par rapport aux derniers budgets rectificatifs votés, représente 45,7 M€ en AE et 46,3 M€ en CP. Malgré des ajustements intervenus en cours d’année, les postes de fonctionnement ont été impactés par des évolutions de certains frais (formation, postaux), le report d’aménagements immobiliers et des factures reçues en fin d’année n’ayant pu être prises en compte au titre de l’exercice 2023. Par ailleurs, la montée en puissance de la direction des systèmes d’information et des usages numériques (DSIUN) complexifie les prévisions budgétaires informatiques. Enfin, des charges de régularisation, principalement constituées de remboursements de redevances suite à des changements de redevables et des annulations / réductions de redevances sur exercices antérieurs n’ont pas été exécutées du fait de leur caractère non maîtrisable (-5,5 M€ pour SN, -2,5 M€ pour RMC).
 
@@ -508,7 +489,6 @@ En complément, des décaissements font également l’objet d’opérations non
 
 <!-- p. 22 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 22 -->
 
 <!-- tableau id=p022-t077 pages=22 -->
 | Les 6 agences de l'eau › Dépenses | BI 2023 › AE | BI 2023 › CP | BR1 2023 › AE | BR1 2023 › CP | BR3 2023 › AE | BR3 2023 › CP | CF 2023 › AE | CF 2023 › CP |
@@ -554,7 +534,6 @@ La variation de trésorerie de 2022 à 2023 se caractérise par un prélèvement
 
 <!-- p. 23 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 23 -->
 
 <!-- tableau id=p023-t119 pages=23 -->
 | en M€ | 6 agences › réel | 6 agences › prévu | AEAG › réel | AEAG › prévu | AEAP › réel | AEAP › prévu | AELB › réel | AELB › prévu | AERM › réel | AERM › prévu | AERMC › réel | AERMC › prévu | AESN › réel | AESN › prévu |
@@ -591,7 +570,6 @@ Les engagements relatifs aux interventions exécutés en 2023 se répartissent e
 
 <!-- p. 24 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 24 -->
 
 - 168,5 M€ (154,6 M€ en 2022) dans le domaine 1 « actions de connaissance, de planification et de gouvernance » ;
 
@@ -637,7 +615,6 @@ Ces CP se répartissent selon les domaines de dépenses d’intervention comme s
 
 <!-- p. 25 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 25 -->
 
 - 10,1 M€ pour la rénovation des réseaux d’alimentation d’eau potable financés par les crédits octroyés par la LFR 2022, - 36,5 M€ dans le cadre des actions Fonds vert financées par le programme 380, - 383,7 M€ dédiés à la contribution aux opérateurs de l’eau et de la biodiversité, dont celle des agences à l’OFB de 382,9 M€, et celle de l’Agence de l’eau Loire-Bretagne à l’EPMP de 0,807 M€.
 
@@ -663,7 +640,6 @@ Le rendement des redevances perçues par les agences de l’eau se décompose de
 
 <!-- p. 26 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 26 -->
 
 - Le rendement de la redevance pour pollutions diffuses atteint 174,8 M€ en 2023, inférieur à celui de 2022 de 187,1 M€ (188,7 M€ en 2021 DONT la part de 41 M€ dédiée au programme Ecophyto, 96,9 M€ en 2020 et 139,2 M€ en 2019, HORS Ecophyto). Le rendement de cette taxe est très fluctuant, principalement dû à la météorologie de l’année qui a un impact direct sur les décisions d’achats de produits phytosanitaires.
 
@@ -675,7 +651,6 @@ Le rendement des redevances perçues par les agences de l’eau se décompose de
 
 <!-- p. 27 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 27 -->
 
 TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) au titre des 11es programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -746,7 +721,6 @@ TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’enga
 
 <!-- p. 28 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 28 -->
 
 ## TABLEAU 2 – Suivi des engagements et des paiements relatifs aux 11es programmes en cours au 31 décembre 2023 (en M€)
 
@@ -912,12 +886,11 @@ Total
 
 <!-- p. 29 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 29 -->
 
 ## TABLEAU 3 – Suivi des redevances encaissées – Réalisations 2019-2023_Prévisions 2023-2024 (en M€)
 
 <!-- tableau id=p029-t118 pages=29 -->
-(Source : MTECT/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 | en M€ | 2019 (exécution) | 2020 (exécution) | 2021 (exécution) | 2022 (exécution) | 2023 (projection) | 2023 (exécution) | 2024 (projection) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -960,7 +933,6 @@ Total
 
 <!-- p. 30 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 30 -->
 
 ## 3. AGENCE DE L’EAU ADOUR-GARONNE
 
@@ -982,7 +954,6 @@ Les impacts du changement climatique dans le grand sud-ouest de la France sur la
 
 <!-- p. 31 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 31 -->
 
 Le siège de l’Agence de l’eau Adour-Garonne est à Toulouse. L’agence compte quatre autres implantations dans le bassin : Bordeaux, Brive, Rodez et Pau. Le comité de bassin a créé 8 commissions territoriales (Adour, Charente, Dordogne, Garonne, Littoral et fleuves côtiers, Lot, Nappes profondes et Tarn-Aveyron).
 
@@ -1008,7 +979,6 @@ Par ailleurs, les encaissements font également l’objet des opérations non bu
 
 <!-- p. 32 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 32 -->
 
 - le remboursement des avances par les bénéficiaires d’aides, d’un montant de 11,35 M€ proche des prévisions de 10,2 M€ ;
 
@@ -1046,7 +1016,6 @@ Le solde budgétaire (déficit prévu de 38,5 M€) s’avère finalement excéd
 
 <!-- p. 33 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 33 -->
 
 L’évolution de la trésorerie de 2022 à 2023 s’explique essentiellement par l’impact du contexte économique, notamment l’inflation et le conflit en Ukraine, sur les projets des maitres d’ouvrage et des entreprises, qui a mené à un niveau d’engagement plus faible que prévu et un ralentissement des demandes de paiement sur les dossiers en cours d’exécution.
 
@@ -1064,7 +1033,6 @@ Le tableau ci-après illustre les données 2023 relatives aux recettes et dépen
 
 <!-- p. 34 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 34 -->
 
 <!-- tableau id=p034-t085 pages=34 -->
 | Adour-Garonne › Dépenses | BI 2023 › AE | BI 2023 › CP | BR1 2023 › AE | BR1 2023 › CP | BR2 2023 › AE | BR2 2023 › CP | CF 2023 › AE | CF 2023 › CP |
@@ -1108,7 +1076,6 @@ L’année 2023 se caractérise par un taux d’exécution à hauteur de 74,5% d
 
 <!-- p. 35 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 35 -->
 
 Concernant les mesures générales de gestion de l’eau, le niveau global des engagements montre un taux d’exécution de 46% des prévisions du BR2 2023, avec notamment un taux de réalisation des lignes consacrées à l’eau potable (ligne 25) et à la réduction des pollutions domestiques (lignes 11,12,15) respectivement de -76 % et – 40% par rapport au BR2 2023.
 
@@ -1130,7 +1097,6 @@ Le niveau de consommation des crédits de paiement varie suivant les domaines :
 
 <!-- p. 36 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 36 -->
 
 - les paiements relatifs aux mesures générales de gestion de l’eau atteignent 95,6% des prévisions ajustées, hors France Relance. En effet, suite à la crise sanitaire, et afin de soutenir les entreprises déjà fragilisées par la crise, des mesures ont été mises en œuvre pour accélérer les paiements des aides, notamment un assouplissement des conditions de versement d’acomptes et de soldes et une augmentation des taux d’acomptes pour les collectivités. A noter que des ajustements à la hausse ont été effectués en BR1 sur la LP25 dédiés au plan de résilience, puis revus à la baisse en BR2 suite à la nouvelle répartition du Plan de Résilience vers la LP21.
 
@@ -1148,13 +1114,11 @@ Par ailleurs, une stabilité du taux de télédéclaration des redevances est co
 
 <!-- p. 37 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 37 -->
 
 Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 11ème programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 38 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 38 -->
 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Adour-Garonne au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -1217,7 +1181,6 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 
 <!-- p. 39 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 39 -->
 
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Adour-Garonne au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateur)
 
@@ -1318,7 +1281,7 @@ Total
 Restes à décaisser
 
 <!-- tableau id=p039-t438 pages=39 -->
-Avances Remboursables Retraits d'avances non restituées Paiements du 11ème Programme
+- **Titre** : Avances Remboursables Retraits d'avances non restituées Paiements du 11ème Programme
 
 | Total des dotations d'Avances initiales du 11ème Programme | Total des dotations actualisées du programme révisé | Engagements des exercices antérieurs au 31/12/2022 | Engagement s de l'année 2023 | Cumul des Avances au 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -1375,7 +1338,6 @@ Total
 
 <!-- p. 40 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 40 -->
 
 ## 4. Agence de l’eau Artois-Picardie
 
@@ -1393,7 +1355,6 @@ Longtemps épargné, le bassin Artois-Picardie connait désormais régulièremen
 
 <!-- p. 41 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 41 -->
 
 Par ailleurs, la fin d’année 2023 a été marquée par les conséquences catastrophiques des inondations qui ont touché 370 communes principalement dans le Pas-de-Calais. L’agence de l’eau s’est mobilisée dès novembre pour apporter de l’aide aux collectivités afin de financer les investissements réalisés pour réparer les dégâts causés sur les milieux naturels et sur les réseaux d’eau potable ou assainissement (à hauteur de 20 M€).
 
@@ -1419,7 +1380,6 @@ De plus, les ressources propres, encaissées à hauteur de 3,53 M€ pour 2,58 M
 
 <!-- p. 42 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 42 -->
 
 L’agence a également bénéficié de recettes fléchées à hauteur de 17,13 M€, dont 7,36 M€ relatifs à la mise en œuvre du plan France relance en 2023 et 2,24 M€ au titre du Fonds vert. De plus, dans le cadre du dispositif (LFG2023) en faveur des opérations de rénovation des réseaux d’alimentation en eau potable pour la réduction des fuites, un encaissement de 7,53 M€ a été réalisé en fin d’exercice.
 
@@ -1453,7 +1413,6 @@ Le solde budgétaire excédentaire s’établit à 21,83 M€ (solde déficitair
 
 <!-- p. 43 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 43 -->
 
 Ainsi, en fin d’exercice, le niveau de la trésorerie s’élève à 118,6 M€, après un apport à hauteur de 28,6 M€ (11,6 M€ prévus). Cette hausse porte essentiellement sur des encaissements supérieurs liés à une absence d’écrêtement des redevances (Cf. supra) et des recettes supplémentaires au titre des crédits fléchés perçus en fin d’année. Contrairement à la diminution constatée lors des premières années de la mise en œuvre du 11ème programme, la trésorerie est en progression depuis fin 2022 pour les raisons évoquées. A noter qu’au niveau infra-annuel, l’analyse du plan de trésorerie fait apparaitre un niveau de trésorerie contenu entre 81,39 M€ et 168,21 M€.
 
@@ -1465,7 +1424,6 @@ Le tableau ci-après illustre les données 2023 relatives aux recettes et dépen
 
 <!-- p. 44 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 44 -->
 
 <!-- tableau id=p044-t071 pages=44 -->
 | Artois-Picardie › Dépenses | BI 2023 › AE | BI 2023 › CP | BR1 2023 › AE | BR1 2023 › CP | BR2 2023 › AE | BR2 2023 › CP | CF 2023 › AE | CF 2023 › CP |
@@ -1507,7 +1465,6 @@ A l’échelle pluriannuelle du 11ème programme 2019-2024, les autorisations d�
 
 <!-- p. 45 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 45 -->
 
 A ces interventions sous forme de subventions ou sous maîtrise d’ouvrage agence, consommant des AE, s’ajoutent les aides octroyées sous forme d’avances remboursables de 42,4 M€ en 2023.
 
@@ -1539,13 +1496,11 @@ Pour mémoire, lors de l’élaboration et du vote du 11e programme d’interven
 
 <!-- p. 46 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 46 -->
 
 Par ailleurs, le recours à la télé-déclaration demeure très élevé sur le bassin Artois-Picardie (93,1% en 2023), supérieur aux valeurs-cibles définies dans le contrat d’objectifs et de performance (92,9%). S’agissant des contrôles fiscaux, ils ont porté en 2023 sur 26,3% du montant total des redevances perçues et 15,7% du total des redevables et ont ainsi rempli les exigences mentionnées dans le COP. Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements du 11e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 47 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 47 -->
 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Artois-Picardie au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -1590,7 +1545,6 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 
 <!-- p. 48 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 48 -->
 
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Artois-Picardie au 31 décembre 2023 (en M€) (source MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -1752,7 +1706,6 @@ différent de B
 
 <!-- p. 49 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 49 -->
 
 ## 5. AGENCE DE L’EAU LOIRE-BRETAGNE
 
@@ -1770,7 +1723,6 @@ Le comité de bassin s’appuie sur cinq commissions thématiques (commission mi
 
 <!-- p. 50 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 50 -->
 
 Le siège de l’agence de l’eau est à Orléans. L’agence a cinq délégations régionales : Centre-Loire située à Orléans sur le même site que le siège, Allier-Loire amont à Clermont-Ferrand, Maine Loire Océan à Nantes et au Mans, Poitou-Limousin à Saint-Benoît (Poitiers) et Armorique à Ploufragan (Saint-Brieuc).
 
@@ -1796,7 +1748,6 @@ Par ailleurs, les opérations non budgétaires suivantes font l’objet d’enca
 
 <!-- p. 51 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 51 -->
 
 ### 5.2.2. Dépenses
 
@@ -1832,14 +1783,13 @@ La trésorerie atteint un niveau de 38,7 M€ au 31 décembre 2023, après un pr
 
 <!-- p. 52 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 52 -->
 
 En conséquence, compte tenu de ces deux paramètres, la trésorerie de l’agence aurait dû atteindre 30,4 M€ fin 2023, soit un niveau de moins d’un mois de dépenses.
 
 Enfin, le montant total des restes à payer (RAP) s’élève à 634 85 M€, dont 628,32 M€ de RAP sur subventions. Les 6,53 M€ de RAP hors subventions s’analysent en 5,61 M€ de RAP en interventions hors aides, 0,61 M€ de RAP de fonctionnement et 0,32 M€ de RAP d’investissement. Les RAP sur subventions incluent à la fois les acomptes versés à l’ASP de 26,38 M€ et 7,94 M€ au titre des PSE (mouvement de trésorerie) mais non encore comptabilisés (inscription en charges en comptabilité générale et en dépenses en comptabilité budgétaire), et les RAP « fléchés » relatifs au Plan de Relance, soit 1,66 M€ (0,92 M€ au titre des aides attribuées en 2021 financées par l’État et 0,74 M€ au titre des dossiers des études HMUC financés par les crédits France relance délégués par le MASA), à la rénovation des réseaux d’alimentation en eau potable pour 3,61 M€ et au Fonds vert pour 25,2 M€. En conséquence, le montant net des RAP sur subventions est de 563,53 fin 2023. Pour mémoire, ce montant est à rapporter également au total des avances accordées, dont le remboursement doit intervenir sous 15 ans et qui s’élève à près de 219,4 M€ fin 2023. A noter que les RAP dits « fléchés » sont financés en totalité par des crédits de l’Etat au fil de l’exécution des dossiers engagés et n’impactent donc pas la trésorerie ni la soutenabilité de l’agence.
 
 <!-- tableau id=p052-t360 pages=52 -->
-Le tableau ci-après illustre les données 2023 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Loire-Bretagne.
+- **Titre** : Le tableau ci-après illustre les données 2023 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Loire-Bretagne.
 
 | Loire-Bretagne › Dépenses | BI 2023 › AE | BI 2023 › CP | BR1 2023 › AE | BR1 2023 › CP | BR2 2023 › AE | BR2 2023 › CP | CF 2023 › AE | CF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1874,7 +1824,6 @@ Le niveau des engagements en matière d’interventions en 2023 s’élève à 5
 
 <!-- p. 53 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 53 -->
 
 Ainsi, les interventions d’un total de 450,6 M€ (466,8 M€ prévus) en 2023, hors contributions aux opérateurs de l’eau et de la biodiversité à hauteur de 57,7 M€ (56,9 M€ pour l’OFB et 0,8 M€ pour l’EPMP), se répartissent de la manière suivante :
 
@@ -1902,7 +1851,6 @@ Selon les domaines, ces crédits de paiement spécifiques aux interventions, hor
 
 <!-- p. 54 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 54 -->
 
 - 215 M€ (pour 213,5 M€ prévus) dans le domaine 3, dont 70 M€ (pour 73,6 M€ prévus) pour la restauration et gestion des milieux ;
 
@@ -1928,7 +1876,6 @@ Par ailleurs, le recours à la télé déclaration demeure très élevé sur le 
 
 <!-- p. 55 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 55 -->
 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Loire-Bretagne au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -1972,10 +1919,9 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 
 <!-- p. 56 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 56 -->
 
 <!-- tableau id=p056-t111 pages=56 -->
-Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Loire-Bretagne au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Loire-Bretagne au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION | + | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 11ème Programme - ET Plan Relance 2021 › A = 6 ans | Autorisations d'Engagement (AE) › Total des dotations actualisées du programme révisé - Arrêté du 12 janvier 2024 › B = 6 ans | Autorisations d'Engagement (AE) › Engagement s des exercices antérieurs à l'année N soit au 31/12/2022 › C = années passées du programme en cours | Autorisations d'Engagement (AE) › Engagement s de l'année 2023 › D (*) | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2023 › E = C+D | Autorisations d'Engagement (AE) › Taux d'exécution des AE › F = E / A si A=B ou F = E / B si A différent de B | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2022 › G | Retraits d'AE non restituées › Annulations - Réductions de l'année 2023 › H (**) | Retraits d'AE non restituées › Cumul des retraits d'engageme nt au 31/12/2023 › I = G+H | Crédits de paiement (CP) du 11ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2022 › J | Crédits de paiement (CP) du 11ème Programme › CP de l'année 2023 › K | Crédits de paiement (CP) du 11ème Programme › Cumul des CP au 31/12/2023 › L = J+K | Restes à payer › Situation au 31/12/2023 › M = E-I-L |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2034,7 +1980,6 @@ Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme 
 
 <!-- p. 57 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 57 -->
 
 ## 6. AGENCE DE L’EAU RHIN-MEUSE
 
@@ -2060,7 +2005,6 @@ Le siège de l’Agence de l’eau Rhin-Meuse est situé à Rozérieulles, dans 
 
 <!-- p. 58 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 58 -->
 
 ### 6.1. Bilan du contrat d’objectifs et de performance 2019-2024
 
@@ -2090,7 +2034,6 @@ Les dépenses budgétaires totales en crédits de paiement (CP) de l’année 20
 
 <!-- p. 59 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 59 -->
 
 38 M€ par rapport à 2021. Cette progression s’explique à la fois par les revues de dossiers régulières menées avec les bénéficiaires ayant le plus d’aides en cours, et par l’augmentation du taux de premier acompte relevé à 70% en 2022 et maintenu à ce niveau en 2023.
 
@@ -2120,12 +2063,11 @@ On observe une augmentation de 8% des RAP de 2022 à 2023, traduisant l’affect
 
 <!-- p. 60 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 60 -->
 
 Enfin, le niveau de trésorerie fin 2023 de 4,5 mois de dépenses (5,9 mois fin 2022), permet d’assurer une couverture des restes à payer et de faire face à la montée en puissance des engagements, notamment dès 2024 avec la mise en œuvre du Plan eau à hauteur de 38 M€.
 
 <!-- tableau id=p060-t283 pages=60 -->
-Le tableau ci-après illustre les données 2023 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Rhin-Meuse.
+- **Titre** : Le tableau ci-après illustre les données 2023 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Rhin-Meuse.
 
 | Rhin-Meuse › Dépenses | BI 2023 › AE | BI 2023 › CP | BR1 2023 › AE | BR1 2023 › CP | BR3 2023 › AE | BR3 2023 › CP | CF 2023 › AE | CF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2156,7 +2098,6 @@ Les engagements de l’agence en matière d’interventions s’élèvent en 202
 
 <!-- p. 61 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 61 -->
 
 - 62,55 M€ (pour 73.6 M€ prévus) dans le domaine 2 « mesures générales de gestion de l’eau », soit 71,7% des prévisions 2019-2024 ;
 
@@ -2194,7 +2135,6 @@ La dynamique des paiements accompagne celle des engagements, sachant que les bé
 
 <!-- p. 62 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 62 -->
 
 ### 6.3.3. Recettes de redevances encaissées
 
@@ -2208,7 +2148,6 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 
 <!-- p. 63 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 63 -->
 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhin-Meuse au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -2271,10 +2210,9 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 
 <!-- p. 64 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 64 -->
 
 <!-- tableau id=p064-t102 pages=64 -->
-Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Rhin-Meuse au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateur
+- **Titre** : Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Rhin-Meuse au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateur
 
 | DESTINATION › 41 42 43 | DESTINATION › Fonctionnement, hors amortissements, hors personnel Immobilisations Personnel | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 11ème Programme › A = 6 ans › 18,3 9,7 76,6 | Autorisations d'Engagement (AE) › Total des dotations actualisées du programme révisé CA Novembre 2023 › B = 6 ans › 17,9 8,0 79,1 | Autorisations d'Engagement (AE) › Engagement s des exercices antérieurs à l'année N soit au 31/12/2022 › C = années passées du programme en cours › 11,0 3,6 51,5 | Autorisations d'Engagement (AE) › Engagement s de l'année 2023 › D (*) › 2,8 1,3 13,0 | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2023 › E = C+D › 13,8 4,8 64,5 | Autorisations d'Engagement (AE) › Taux d'exécution des AE › F = E / A si A=B ou F = E / B si A différent de B › 76,9% 60,5% 81,6% | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2022 › G › 0,3 0,1 | Retraits d'AE non restituées › Annulations - Réductions de l'année 2023 › H (**) › 0,0 0,0 | Retraits d'AE non restituées › Cumul des retraits d'engageme nt au 31/12/2023 › I = G+H › 0,3 0,1 | Crédits de paiement (CP) du 11ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2022 › J › 8,9 2,8 51,5 | Crédits de paiement (CP) du 11ème Programme › CP de l'année 2023 › K › 2,8 1,2 13,0 | Crédits de paiement (CP) du 11ème Programme › Cumul des CP au 31/12/2023 › L = J+K › 11,7 4,1 64,5 | Restes à payer › Situation au 31/12/2023 › M = E-I-L › 1,8 0,7 0,0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2300,7 +2238,6 @@ Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme 
 
 <!-- p. 65 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 65 -->
 
 ## 7. AGENCE DE L’EAU RHONE-MEDITERRANEE CORSE
 
@@ -2344,7 +2281,6 @@ Le SDAGE 2022-2027 du bassin de Corse se fixe six orientations fondamentales :
 
 <!-- p. 66 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 66 -->
 
 - lutter contre les pollutions en renforçant la maitrise des risques pour la santé ;
 
@@ -2380,7 +2316,6 @@ L’écart entre les prévisions et les réalisations masque des variations sign
 
 <!-- p. 67 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 67 -->
 
 - la redevance pour pollutions diffuses, dont la gestion mutualisée est pilotée par l’agence de l’eau Artois Picardie, s’avère supérieure à la prévision attendue (+0,69 M€). A noter que la prospective demeure délicate pour cette redevance dont l’évolution règlementaire influence le rendement (interdiction / substitution de certaines molécules et stratégie de stockage des utilisateurs /acheteurs de produits phytosanitaires ;
 
@@ -2422,7 +2357,6 @@ En complément, les décaissements font également l’objet des opérations non
 
 <!-- p. 68 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 68 -->
 
 - le solde du remboursement de l’avance de trésorerie d’Artois Picardie pour un montant de 5 M€.
 
@@ -2444,7 +2378,6 @@ Le tableau ci-après illustre les données 2023 relatives aux recettes et dépen
 
 <!-- p. 69 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 69 -->
 
 <!-- tableau id=p069-t085 pages=69 -->
 | Rhône-Méditerranée Corse › Dépenses | BI 2023 › AE | BI 2023 › CP | BR1 2023 › AE | BR1 2023 › CP | BR2 2023 › AE | BR2 2023 › CP | CF 2023 › AE | CF 2023 › CP |
@@ -2488,7 +2421,6 @@ L’agence s’est ainsi engagée en matière d’interventions à hauteur de 52
 
 <!-- p. 70 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 70 -->
 
 - 42,8 M€ au titre du Fonds vert, dont 13,8 M€ pour la renaturation en villes (14,4 M€ prévus) et 29 M€ pour la biodiversité (30,1 M€ prévus)
 
@@ -2526,7 +2458,6 @@ Cette baisse résulte essentiellement du rendement des redevances pour prélève
 
 <!-- p. 71 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 71 -->
 
 S’agissant des redevances perçues au titre des autres usages de la ressource en eau, leur montant est identique à celui de 2022 (1,93 M€), sachant qu’il est principalement constitué de la redevance pour protection du milieu aquatique. Les redevances cynégétiques, quant à elles, observent une légère hausse de 0,3 M€.
 
@@ -2538,7 +2469,6 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 
 <!-- p. 72 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 72 -->
 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhône-Méditerranée-Corse au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -2602,7 +2532,6 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 
 <!-- p. 73 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 73 -->
 
 Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Rhône-Méditerranée-Corse au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -2846,7 +2775,6 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 
 <!-- p. 81 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 81 -->
 
 Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Seine-Normandie au titre des 11e programmes d’intervention – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
@@ -2915,10 +2843,9 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 
 <!-- p. 82 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 82 -->
 
 <!-- tableau id=p082-t104 pages=82 -->
-Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Seine-Normandie au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme en cours de l’agence de l’eau Seine-Normandie au 31 décembre 2023 (en M€) (source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION › 41 42 43 | DESTINATION › Fonctionnement, hors amortissements, hors personnel Immobilisations Personnel | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 11ème Programme › A = 6 ans › 48,0 34,8 184,2 | Autorisations d'Engagement (AE) › Total des dotations actualisées du programme révisé - Plan eau 2024 › B = 6 ans › 50,2 92,1 183,7 | Autorisations d'Engagement (AE) › Engagement s des exercices antérieurs à l'année N soit au 31/12/2022 › C = années passées du programme en cours › 30,9 76,8 119,3 | Autorisations d'Engagement (AE) › Engagement s de l'année 2023 › D (*) › 7,6 3,1 31,7 | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2023 › E = C+D › 38,5 80,0 151,0 | Autorisations d'Engagement (AE) › Taux d'exécution des AE › F = E / A si A=B ou F = E / B si A différent de B › 76,7% 86,8% 82,2% | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2022 › G › 0,9 2,2 0,0 | Retraits d'AE non restituées › Annulations - Réductions de l'année 2023 › H (**) | Retraits d'AE non restituées › Cumul des retraits d'engageme nt au 31/12/2023 › I = G+H › 0,9 2,2 0,0 | Crédits de paiement (CP) du 11ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2022 › J › 27,9 73,4 119,2 | Crédits de paiement (CP) du 11ème Programme › CP de l'année 2023 › K › 7,9 3,5 31,3 | Crédits de paiement (CP) du 11ème Programme › Cumul des CP au 31/12/2023 › L = J+K › 35,8 76,9 150,4 | Restes à payer › Situation au 31/12/2023 › M = E-I-L › 1,8 0,9 0,6 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2943,7 +2870,6 @@ Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme 
 
 <!-- p. 83 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 83 -->
 
 ## 9. ANNEXES
 
@@ -2969,7 +2895,6 @@ Tableau 2 : Suivi des engagements et des paiements relatifs au 11ème programme 
 
 <!-- p. 84 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 84 -->
 
 Aussi, le plafond global encadrant les dépenses des 11es programmes sur la période 2019-2024 a fait l’objet d’une évolution dans le cadre de l’arrêté 12 janvier 2022, modifiant l’arrêté initial du 13 mars 2019. Les engagements au titre des avances remboursables ont ainsi été plafonnés à hauteur de 0,948 Mds€ et les autorisations d’engagement à hauteur de 12,495 Mds€ réparties suivant leur nature :
 
@@ -2995,7 +2920,6 @@ Aussi, le plafond global encadrant les dépenses des 11es programmes sur la pér
 
 <!-- p. 86 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 86 -->
 
 <!-- tableau id=p086-t078 pages=86 -->
 | Lignes Programme | + | Contenu (items principaux) |
@@ -3059,7 +2983,6 @@ Domaine 2 : Mesures générales de gestion de l'eau (eau potable et assainisseme
 
 <!-- p. 87 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 87 -->
 
 <!-- tableau id=p087-t071 pages=87 -->
 | Lignes Programme | Contenu (items principaux) |
@@ -3081,7 +3004,6 @@ Domaine 2 : Mesures générales de gestion de l'eau (eau potable et assainisseme
 
 <!-- p. 88 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 88 -->
 
 ### 9.2. Les taxes affectées aux agences de l’eau
 
@@ -3115,13 +3037,11 @@ Selon l'article L. 213-10-2 du code de l’environnement, « I. Toute personne, 
 
 <!-- p. 89 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 89 -->
 
 La redevance d'une personne ayant des activités d'élevage est assise sur le nombre de ses unités de gros bétail et sur un chargement supérieur à 1,4 unité de gros bétail par hectare de surface agricole utilisée. Le taux de la redevance est de 3 euros par unité. Le seuil de perception de la redevance est fixé à 90 unités et à 150 unités dans les zones visées aux articles 3 et 4 de la loi n° 85-30 du 9 janvier 1985 relative au développement et à la protection de la montagne et, pour les élevages de monogastriques, la conversion des effectifs animaux en unités de gros bétail s'effectue en tenant compte des bonnes pratiques d'alimentation réduisant les rejets de composés azotés. La redevance est perçue à partir de la quarante et unième unité de gros bétail détenue. Son montant est multiplié par trois pour les élevages condamnés pénalement au titre des réglementations relatives à la protection de la qualité des eaux. Pour chaque élément d'assiette, à l'exception des activités d'élevage, le tarif de la redevance est fixé par unité géographique cohérente définie en tenant compte : 1° De l'état des masses d'eau ; 2° Des risques d'infiltration ou d'écoulement des polluants dans les masses d'eau souterraines ; 3° Des prescriptions imposées au titre de la police de l'eau ou relatives à l'eau au titre d'une autre police ; 4° Des objectifs fixés par le schéma directeur d'aménagement et de gestion des eaux et le schéma d'aménagement et de gestion des eaux. » Redevance pour pollution de l’eau d’origine domestique Selon l'article L. 213-10-3 du code de l’environnement, « I. Sont assujettis à la redevance pour pollution de l'eau d'origine domestique : 1° Les personnes abonnées au service d'eau potable, à l'exception de celles acquittant la redevance visée au I de l'article L. 213-10-2 ; 2° Les personnes visées au même I dont les activités entraînent des rejets d'éléments de pollution inférieurs aux seuils visés au IV du même article ; 3° Les usagers visés à l'article L. 2224-12-5 du code général des collectivités territoriales ; 4° Les personnes disposant d'un forage pour leur alimentation en eau, qui mettent en place un dispositif de comptage de l'eau prélevée. II. — L'assiette de la redevance est le volume d'eau facturé à l'abonné (article R. 213-48-2). Pour les personnes visées au 2° du I du présent article, l'assiette de la redevance est plafonnée à 6 000 mètres cubes. Pour les personnes visées aux 3° et 4° du même I, cette assiette comprend également le volume d'eau prélevé sur des sources autres que le réseau de distribution. Le volume d'eau utilisé pour l'élevage est exclu de cette assiette s'il fait l'objet d'un comptage spécifique. Lorsque la tarification de l'eau ne comporte pas de terme proportionnel au volume d'eau consommé, et en l'absence de comptage de l'eau distribuée, l'assiette de la redevance est calculée sur la base d'un forfait par habitant déterminé par décret. III. — L'agence de l'eau fixe, dans la limite de 0,5 euro par mètre cube, un taux par unité géographique cohérente définie en tenant compte : 1° De l'état des masses d'eau ; 2° Des risques d'infiltration ou d'écoulement des polluants dans les masses d'eau souterraines ; 3° Des prescriptions imposées au titre de la police de l'eau ou relatives à l'eau au titre d'une autre police ; 4° Des objectifs fixés par le schéma directeur d'aménagement et de gestion des eaux et le schéma d'aménagement et de gestion des eaux. »
 
 <!-- p. 90 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 90 -->
 
 ### Redevance pour modernisation des réseaux de collecte
 
@@ -3129,7 +3049,6 @@ Selon l'article L. 213-10-5 du code de l’environnement, « Les personnes qui a
 
 <!-- p. 91 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 91 -->
 
 ### Redevance pour prélèvement sur la ressource en eau
 
@@ -3137,7 +3056,6 @@ Selon l’article L. 213-10-9 du code l’environnement, I. — Toute personne d
 
 <!-- p. 92 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 92 -->
 
 5° Les prélèvements effectués hors de la période d'étiage, pour des ouvrages destinés à la réalimentation des milieux naturels ; 6° Les prélèvements liés à la lutte antigel pour les cultures pérennes ; 7° Dans la limite d'un maximum de 5 000 mètres cubes par fontaine, les prélèvements destinés exclusivement à l'alimentation en eau des fontaines patrimoniales situées en zone de montagne, à partir d'une ressource classée en catégorie 1, ainsi que la part plafonnée de même manière, destinée à ce même usage, des prélèvements dans une ressource de cette même catégorie pour plusieurs usages. Les fontaines patrimoniales sont celles existant avant 1950. III. — La redevance est assise sur le volume d'eau prélevé au cours d'une année. Lorsqu'une personne dispose d'un forage pour son alimentation en eau, elle est tenue de mettre en place un dispositif de comptage de l'eau prélevée. L'assiette de la redevance est alors majorée par le volume d'eau ainsi prélevé. Lorsque le redevable ne procède pas à la mesure de ses prélèvements, la redevance est assise sur un volume forfaitaire calculé en prenant en compte le caractère avéré ou non de l'impossibilité de la mesure et des grandeurs caractéristiques de l'activité en cause déterminées à partir de campagnes générales de mesure ou d'études fondées sur des échantillons représentatifs. IV. — L'agence de l'eau fixe les montants de volume prélevé au-dessous desquels la redevance n'est pas due. Ces montants ne peuvent être supérieurs à 10 000 mètres cubes par an pour les prélèvements dans des ressources de catégorie 1 et à 7 000 mètres cubes par an pour les prélèvements dans des ressources de catégorie 2. V. — Pour la fixation du tarif de la redevance, les ressources en eau de chaque bassin sont classées en catégorie 1 lorsqu'elles sont situées hors des zones de répartition des eaux définies en application du 2° du II de l'article L. 211-2 ou en catégorie 2 dans le cas contraire. Le tarif de la redevance est fixé par l'agence de l'eau en centimes d'euros par mètre cube, dans la limite des plafonds suivants, en fonction des différents usages auxquels donnent lieu les prélèvements :
 
@@ -3160,7 +3078,6 @@ Selon l’article L. 213-10-10 du code l’environnement, « I. - Une redevance 
 
 <!-- p. 93 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 93 -->
 
 « I. - Une redevance pour protection du milieu aquatique est due par les personnes mentionnées au II. Elle est collectée par les fédérations départementales ou interdépartementales des associations agréées de pêche et de protection du milieu aquatique, les associations agréées de pêcheurs amateurs aux engins et filets, la commission syndicale de la Grande Brière Mottière et les associations agréées de pêche professionnelle en eau douce. II. - La redevance est fixée chaque année par l'agence de l'eau, dans la limite des plafonds suivants : a) 10 euros par personne majeure qui se livre à l'exercice de la pêche, pendant une année, au sein d'une structure mentionnée au I ; b) 4 euros par personne qui se livre à l'exercice de la pêche, pendant sept jours consécutifs, au sein d'une structure mentionnée au I ; c) 1 euro par personne qui se livre à l'exercice de la pêche, à la journée, au sein d'une structure mentionnée au I ; d) 20 euros de supplément annuel par personne qui se livre à l'exercice de la pêche de l'alevin d'anguille, du saumon et de la truite de mer au sein d'une structure mentionnée au I. III.- Les plafonds mentionnés au II sont indexés sur l'inflation dans les conditions prévues au chapitre II du titre III du livre Ier du code des impositions sur les biens et services. IV.- Un décret détermine les modalités d'application du présent article. » Redevance cynégétique Selon l’article L213-10-11 du code de l’environnement « La redevance cynégétique nationale ou départementale due par les personnes mentionnées à l'article L. 423-19 est régie par les articles L. 423-19 à L. 423-21-1. » Selon l’article L423-19 du code de l’environnement « La validation du permis de chasser donne lieu annuellement au paiement d'une redevance cynégétique départementale ou nationale. Pour obtenir la validation départementale du permis de chasser, le demandeur doit être membre de la fédération des chasseurs correspondante. La première validation annuelle du permis de chasser qu'il obtient l'habilite à chasser sur l'ensemble du territoire national. Un décret détermine les modalités du versement du produit de cette redevance à l'une des agences créées en application de l'article L. 213-8-1. »
 
@@ -3170,10 +3087,9 @@ Selon l’article L. 213-10-10 du code l’environnement, « I. - Une redevance 
 
 <!-- p. 94 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 94 -->
 
 <!-- tableau id=p094-t113 pages=94 -->
-Suivi des redevances encaissées de l’Agence de l’eau Adour-Garonne – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Suivi des redevances encaissées de l’Agence de l’eau Adour-Garonne – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 | en M€ | 2019 (exécution) | 2020 (exécution) | 2021 (exécution) | 2022 (exécution) | 2023 (projection) | 2023 (exécution) | 2024 (BR1) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3216,10 +3132,9 @@ Suivi des redevances encaissées de l’Agence de l’eau Adour-Garonne – Réa
 
 <!-- p. 95 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 95 -->
 
 <!-- tableau id=p095-t113 pages=95 -->
-Suivi des redevances encaissées de l’Agence de l’eau Artois-Picardie – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Suivi des redevances encaissées de l’Agence de l’eau Artois-Picardie – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 | en M€ | 2019 (exécution) | 2020 (exécution) | 2021 (exécution) | 2022 (exécution) | 2023 (projection) | 2023 (exécution) | 2024 (projection) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3262,10 +3177,9 @@ Suivi des redevances encaissées de l’Agence de l’eau Artois-Picardie – R�
 
 <!-- p. 96 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 96 -->
 
 <!-- tableau id=p096-t113 pages=96 -->
-Suivi des redevances encaissées de l’Agence de l’eau Loire-Bretagne – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Suivi des redevances encaissées de l’Agence de l’eau Loire-Bretagne – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 | en M€ | 2019 (exécution) | 2020 (exécution) | 2021 (exécution) | 2022 (exécution) | 2023 (projection) | 2023 (exécution) | 2024 (BR1) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3308,10 +3222,9 @@ Suivi des redevances encaissées de l’Agence de l’eau Loire-Bretagne – Ré
 
 <!-- p. 97 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 97 -->
 
 <!-- tableau id=p097-t113 pages=97 -->
-Suivi des redevances encaissées de l’Agence de l’eau Rhin-Meuse – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Suivi des redevances encaissées de l’Agence de l’eau Rhin-Meuse – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 | en M€ | 2019 (exécution) | 2020 (exécution) | 2021 (exécution) | 2022 (exécution) | 2023 (projection) | 2023 (exécution) | 2024 (projection) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3354,10 +3267,9 @@ Suivi des redevances encaissées de l’Agence de l’eau Rhin-Meuse – Réalis
 
 <!-- p. 98 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 98 -->
 
 <!-- tableau id=p098-t117 pages=98 -->
-Suivi des redevances encaissées de l’Agence de l’eau Rhône-Méditerranée-Corse – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Suivi des redevances encaissées de l’Agence de l’eau Rhône-Méditerranée-Corse – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 | en M€ | 2019 (exécution) | 2020 (exécution) | 2021 (exécution) | 2022 (exécution) | 2023 (projection) | 2023 (exécution) | 2024 (BI) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3400,10 +3312,9 @@ Suivi des redevances encaissées de l’Agence de l’eau Rhône-Méditerranée-
 
 <!-- p. 99 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 99 -->
 
 <!-- tableau id=p099-t128 pages=99 -->
-Suivi des redevances encaissées de l’Agence de l’eau Seine-Normandie – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Suivi des redevances encaissées de l’Agence de l’eau Seine-Normandie – Réalisations 2019-2023_Prévisions 2023-2024 (en M€) (Source : MTECT/DGALN/DEB/CASP-Opérateurs)
 
 | en M€ | 2019 (exécution) | 2020 (exécution) | 2021 (exécution) | 2022 (exécution) | 2023 (projection) | 2023 (exécution) | 2024 (projection) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3446,7 +3357,6 @@ Suivi des redevances encaissées de l’Agence de l’eau Seine-Normandie – R�
 
 <!-- p. 100 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 100 -->
 
 ### 9.3. Les contrats d’objectifs et de performance 2019-2024 : Axes stratégiques, objectifs opérationnels et indicateurs
 
@@ -3474,7 +3384,6 @@ Ces axes ont été développés et déclinés sous forme d’objectifs opératio
 
 <!-- p. 101 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 101 -->
 
 Le suivi de l’état des milieux aquatiques est mis en œuvre avec les programmes de surveillance issus de la directive cadre européenne sur l’eau (DCE) de chaque bassin hydrographique et de la directive cadre stratégie pour le milieu marin (DCSMM). Ce sont des programmes collectifs de production de données émanant des services déconcentrés de l’État et des établissements publics. Les agences de l’eau sont productrices de données sur l’eau et sur les milieux marins et gestionnaires de réseaux de surveillance de la qualité des eaux naturelles, aux côtés de l’Office français de la biodiversité (OFB) et des DREAL.
 
@@ -3506,7 +3415,6 @@ Aussi, les agences doivent poursuivre et amplifier les démarches de mutualisati
 
 <!-- p. 102 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 102 -->
 
 ### 9.3.3. Bilan du contrat d’objectifs et de performance 2019-2024 par bassin hydrographique
 
@@ -3514,10 +3422,9 @@ Aussi, les agences doivent poursuivre et amplifier les démarches de mutualisati
 
 <!-- p. 103 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 103 -->
 
 <!-- tableau id=p103-t096 pages=103-105 -->
-Agence de l’eau Adour-Garonne
+- **Titre** : Agence de l’eau Adour-Garonne
 
 | Activités › Gouvernance, planification, international | Objectifs › G-1 : Faire vivre et renouveler les instruments de planification à l’échelle des grands bassins hydrographiques et des bassins versants pour progresser vers le bon état des masses d’eau | Sous-objectifs › G-1.1 : Définir et porter les politiques et priorités d’actions partagées dans le cadre des SDAGE et de leur PDM 2022-2027 | N° Indicateur › G-1.1 | Libellé de l'indicateur › Respect des échéances d’élaboration du SDAGE 2022-2027 (état des lieux, consultation du public, ...) | Libellé de l'indicateur › Adoption de l'état des lieux et des questions importantes fin 2019 › Consultation du public sur le projet Sdage/Pdm fin 2020 › Adoption du Sdage/Pdm et du programme de surveillance fin 2021 › Validation du tableau de bord du SDAGE fin 2022 | Unité de mesure › O / N | Précision oui / non | Réalisation 2019 › Oui CB 02/12/2019 | Réalisation 2020 › Décalée au 01/03/21 | Réalisation 2021 › Consultation du public et des partenaires menée en 2021 › Décalée à mars 2022 | Réalisation 2022 › Oui CB 10/03/2022 › TdB validé en Com. Planification le 16/06/2022 | Prévisions 2023 | Réalisation 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3582,14 +3489,12 @@ Agence de l’eau Adour-Garonne
 
 <!-- p. 105 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 105 -->
 
 <!-- p. 106 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 106 -->
 
 <!-- tableau id=p106-t096 pages=106-108 -->
-Agence de l’eau Artois-Picardie
+- **Titre** : Agence de l’eau Artois-Picardie
 
 | Activités › Gouvernance, planification, international | Objectifs › G-1 : Faire vivre et renouveler les instruments de planification à l’échelle des grands bassins hydrographiques et des bassins versants pour progresser vers le bon état des masses d’eau | Sous-objectifs › G-1.1 : Définir et porter les politiques et priorités d’actions partagées dans le cadre des SDAGE et de leur PDM 2022-2027 | N° Indicateur › G-1.1 | Libellé de l'indicateur › Respect des échéances d’élaboration du SDAGE 2022-2027 (état des lieux, consultation du public, ...) | Libellé de l'indicateur › Adoption de l'état des lieux et des questions importantes fin 2019 › Consultation du public sur le projet Sdage/Pdm fin 2020 › Adoption du Sdage/Pdm et du programme de surveillance fin 2021 › Validation du tableau de bord du SDAGE fin 2022 | Unité de mesure › O / N | Précision oui / non | Réalisation 2019 › Oui CB 06/12/2019 | Réalisation 2020 › Oui du 01/03/21 au 01/09/21 | Réalisation 2021 › Oui en mars 2022 | Réalisation 2022 › Oui CB 15/03/2022 › Non (Terminé / présenté au CB 31/03/2023) | Prévisions 2023 | Réalisation 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3654,14 +3559,12 @@ Agence de l’eau Artois-Picardie
 
 <!-- p. 108 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 108 -->
 
 <!-- p. 109 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 109 -->
 
 <!-- tableau id=p109-t108 pages=109-111 -->
-Agence de l’eau Loire-Bretagne
+- **Titre** : Agence de l’eau Loire-Bretagne
 
 | Activités › Gouvernance, planification, international | Objectifs › G-1 : Faire vivre et renouveler les instruments de planification à l’échelle des grands bassins hydrographiques et des bassins versants pour progresser vers le bon état des masses d’eau | Sous-objectifs › G-1.1 : Définir et porter les politiques et priorités d’actions partagées dans le cadre des SDAGE et de leur PDM 2022-2027 | N° Indicateur › G-1.1 | Libellé de l'indicateur › Respect des échéances d’élaboration du SDAGE 2022-2027 (état des lieux, consultation du public, ...) | Libellé de l'indicateur › Adoption de l'état des lieux et des questions importantes fin 2019 › Consultation du public sur le projet Sdage/Pdm fin 2020 › Adoption du Sdage/Pdm et du programme de surveillance fin 2021 › Validation du tableau de bord du SDAGE fin 2022 | Unité de mesure › O / N | Précision oui / non | Réalisation 2019 › Oui CB 12/12/2019 | Réalisation 2020 › Fait le 22/10/2020 | Réalisation 2021 › Fait le 17/12/2021 | Réalisation 2022 › CB 03/03/2022 | Prévisions 2023 | Réalisation 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3730,14 +3633,12 @@ Agence de l’eau Loire-Bretagne
 
 <!-- p. 111 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 111 -->
 
 <!-- p. 112 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 112 -->
 
 <!-- tableau id=p112-t096 pages=112-114 -->
-Agence de l’eau Rhin-Meuse
+- **Titre** : Agence de l’eau Rhin-Meuse
 
 | Activités › Gouvernance, planification, international | Objectifs › G-1 : Faire vivre et renouveler les instruments de planification à l’échelle des grands bassins hydrographiques et des bassins versants pour progresser vers le bon état des masses d’eau | Sous-objectifs › G-1.1 : Définir et porter les politiques et priorités d’actions partagées dans le cadre des SDAGE et de leur PDM 2022-2027 | N° Indicateur › G-1.1 | Libellé de l'indicateur › Respect des échéances d’élaboration du SDAGE 2022-2027 (état des lieux, consultation du public, ...) | Libellé de l'indicateur › Adoption de l'état des lieux et des questions importantes fin 2019 › Consultation du public sur le projet Sdage/Pdm fin 2020 › Adoption du Sdage/Pdm et du programme de surveillance fin 2021 › Validation du tableau de bord du SDAGE fin 2022 | Unité de mesure › O / N | Précision oui / non | Réalisation 2019 › CB 6 décembre 2019 | Réalisation 2020 › Non | Réalisation 2021 › Oui › Non | Réalisation 2022 › Oui CB 18/03/2022 › Oui CB 09/12/2022 | Prévisions 2023 | Réalisation 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3805,14 +3706,12 @@ Agence de l’eau Rhin-Meuse
 
 <!-- p. 114 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 114 -->
 
 <!-- p. 115 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 115 -->
 
 <!-- tableau id=p115-t096 pages=115-117 -->
-Agence de l’eau Rhône-Méditerranée-Corse
+- **Titre** : Agence de l’eau Rhône-Méditerranée-Corse
 
 | Activités › Gouvernance, planification, international | Objectifs › G-1 : Faire vivre et renouveler les instruments de planification à l’échelle des grands bassins hydrographiques et des bassins versants pour progresser vers le bon état des masses d’eau | Sous-objectifs › G-1.1 : Définir et porter les politiques et priorités d’actions partagées dans le cadre des SDAGE et de leur PDM 2022-2027 | N° Indicateur › G-1.1 | Libellé de l'indicateur › Respect des échéances d’élaboration du SDAGE 2022-2027 (état des lieux, consultation du public, ...) | Libellé de l'indicateur › Adoption de l'état des lieux et des questions importantes fin 2019 › Consultation du public sur le projet Sdage/Pdm fin 2020 › Adoption du Sdage/Pdm et du programme de surveillance fin 2021 › Validation du tableau de bord du SDAGE fin 2022 | Unité de mesure › O / N | Précision oui / non | Réalisation 2019 › Oui CB RM 06/12/2019 CB Corse 19/11/2019 | Réalisation 2020 › Projets SDAGE/PDM 2022-2027 adoptés / CB RM 25/09/20 + Corse 07/10/20 | Réalisation 2021 › Partiel SDAGE Corse CB 03/12/2021 | Réalisation 2022 › Oui RM CB 18/03/2022 › Oui 07/12/2022 Corse 09/12/2022 RM | Prévisions 2023 | Réalisation 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3879,14 +3778,12 @@ Agence de l’eau Rhône-Méditerranée-Corse
 
 <!-- p. 117 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 117 -->
 
 <!-- p. 118 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 118 -->
 
 <!-- tableau id=p118-t108 pages=118-120 -->
-Agence de l’eau Seine-Normandie
+- **Titre** : Agence de l’eau Seine-Normandie
 
 | Activités › Gouvernance, planification, international | Objectifs › G-1 : Faire vivre et renouveler les instruments de planification à l’échelle des grands bassins hydrographiques et des bassins versants pour progresser vers le bon état des masses d’eau | Sous-objectifs › G-1.1 : Définir et porter les politiques et priorités d’actions partagées dans le cadre des SDAGE et de leur PDM 2022-2027 | N° Indicateur › G-1.1 | Libellé de l'indicateur › Respect des échéances d’élaboration du SDAGE 2022-2027 (état des lieux, consultation du public, ...) | Libellé de l'indicateur › Adoption de l'état des lieux et des questions importantes fin 2019 › Consultation du public sur le projet Sdage/Pdm fin 2020 › Adoption du Sdage/Pdm et du programme de surveillance fin 2021 › Validation du tableau de bord du SDAGE fin 2022 | Unité de mesure › O / N | Précision oui / non | Réalisation 2019 › Oui CB 04/12/2019 | Réalisation 2020 › Reporté début 2021 | Réalisation 2021 › Oui CB 06/10/2021 | Réalisation 2022 › Oui CB 23/03/2022 › Oui CB 07/12/2022 | Prévisions 2023 | Réalisation 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3952,4 +3849,3 @@ Agence de l’eau Seine-Normandie
 
 <!-- p. 120 -->
 <!-- entete-page: Agences de l’eau -->
-<!-- pied-page: 120 -->

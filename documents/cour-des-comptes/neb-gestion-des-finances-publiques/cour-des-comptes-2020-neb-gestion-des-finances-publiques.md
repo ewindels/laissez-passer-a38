@@ -176,10 +176,8 @@ Elle se compose de quatre programmes qui peuvent être regroupés comme suit :
 <!-- p. 13 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 13 -->
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2020 par programme
-
 <!-- tableau id=p013-t232 pages=13 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2020 par programme
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2020 par programme
 
 | En M€ | AE | Évolution LFI 2020/ LFI 2019 | CP | Évolution LFI 2020/ LFI 2019 |
 | --- | --- | --- | --- | --- |
@@ -188,9 +186,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2020 par programme
 | Programme 302 | 1 585,8 | - 1,5 % | 1 588,8 | \+ 3,8 % |
 | Programme 148 | 209,9 | \+ 2,1 % | 209,9 | \+ 2,1 % |
 | Mission | 10 498,4 | - 1,8 % | 10 444 | 0% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -457,10 +455,8 @@ Sur le programme 218, les dépenses de personnel programmées en LFI pour 2020 s
 
 La LFI pour 2020 a fixé une baisse du schéma d’emplois de - 1 653 ETP, très largement portée par le programme 156 (- 1 500 ETP), les baisses des programmes 302 (- 93 ETP) et 218 (- 60 ETP) étant plus modestes. Le schéma d’emplois réalisé en 2020 présente une diminution de 2 050 ETP, soit 397 ETP de plus que prévu en LFI (contre 135 ETP de plus en 2019 et 452 ETP de plus en 2018).
 
-###### Tableau n° 2 : schéma d’emplois 2020 de la mission GFPRH (en ETP)
-
 <!-- tableau id=p029-t334 pages=29 -->
-Tableau n° 2 : schéma d’emplois 2020 de la mission GFPRH (en ETP)
+- **Titre** : Tableau n° 2 : schéma d’emplois 2020 de la mission GFPRH (en ETP)
 
 | Schéma d'emplois en ETP | Exécution 2018 | Exécution 2019 | LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -468,9 +464,9 @@ Tableau n° 2 : schéma d’emplois 2020 de la mission GFPRH (en ETP)
 | dont sorties pour retraite | 5 070 | 4 923 | 5 070 | 4 806 |
 | Entrées | 6 062 | 5 895 | 6 341 | 5 656 |
 | Variation des ETP (entrées moins sorties totales) | - 1 902 | -2 081 | - 1 653 | - 2 050 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFR
+- **Source** : secrétariat général du MEFR
+<!-- /tableau -->
 
 Cet écart à la programmation se décompose comme suit : les programme 156 et 302 ont supprimé respectivement 360 et 75 ETP de plus que prévu, le programme 218 en a supprimé 38 ETP de moins.
 
@@ -651,10 +647,8 @@ Les charges à payer sont en forte augmentation (+ 16,9 M€) par rapport à l�
 
 Les charges à payer, résultant des engagements ayant donné lieu au constat d’un service fait avant le 31 décembre 2020 et n’ayant pas donné lieu à un mandatement, s’élèvent à 78,8 M€ fin 2020, en hausse de 16,9 M€ (+ 27,3 %) par rapport aux charges à payer fin 2019. Cette forte hausse est portée par les programmes 156 et 302, dont les responsables estiment en première analyse que cette augmentation est liée aux difficultés rencontrées du fait de la crise sanitaire dans la réception et le traitement des factures de leurs partenaires.
 
-###### Tableau n° 3 : charges à payer par programme (en M€)
-
 <!-- tableau id=p038-t404 pages=38 -->
-Tableau n° 3 : charges à payer par programme (en M€)
+- **Titre** : Tableau n° 3 : charges à payer par programme (en M€)
 
 | Programme | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -663,9 +657,9 @@ Tableau n° 3 : charges à payer par programme (en M€)
 | 302 | 14,6 | 13,5 | 17,5 |
 | 148 | 2,3 | 1,9 | 2,2 |
 | Total | 67,6 | 61,9 | 78,8 |
-<!-- /tableau -->
 
-Source : Secrétariat général du MEFR
+- **Source** : Secrétariat général du MEFR
+<!-- /tableau -->
 
 ##### 1.4.2 Restes à payer
 
@@ -676,10 +670,8 @@ En 2020 comme en 2019, les nouveaux engagements de la DGFiP expliquent une grand
 <!-- p. 39 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 39 -->
 
-###### Tableau n° 4 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p039-t244 pages=39 -->
-Tableau n° 4 : restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 4 : restes à payer en fin d’exercice (en M€)
 
 | Programme | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -688,9 +680,9 @@ Tableau n° 4 : restes à payer en fin d’exercice (en M€)
 | 302 | 139,1 | 166,8 | 174,9 |
 | 148 | 27 | 31,6 | 33,5 |
 | Total | 928,1 | 1 034,4 | 1 120,6 |
-<!-- /tableau -->
 
-Source : Secrétariat général du MEFR
+- **Source** : Secrétariat général du MEFR
+<!-- /tableau -->
 
 ##### 1.4.3 La soutenabilité à court et moyen terme
 
@@ -889,10 +881,8 @@ En conséquence, le coût global de ces dépenses fiscales a connu une augmentat
 <!-- p. 49 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 49 -->
 
-###### Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la mission (M€)
-
 <!-- tableau id=p049-t217 pages=49 -->
-Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la mission (M€)
+- **Titre** : Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la mission (M€)
 
 | Dépense fiscale | Objectif | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -900,9 +890,9 @@ Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la missi
 | DF 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | Orienter certains contribuables vers un centre de gestion ou une association agréés | 45 | 80 | 91 | 101 |
 | DF 730225 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion57 | Exclure de la base d’imposition de la TVA les marges commerciales postérieures à la fabrication ou à l’importation des tabacs manufacturés dans les départements d’outre-mer (art. 298 sexdecies du CGI) | // | // | 75 | 75 |
 | TOTAL |  | 59 | 94 | 166 | 176 |
-<!-- /tableau -->
 
-Source : Annexe au PLF 2021, Évaluation des voies et moyens *Chiffres provisoires
+- **Source** : Annexe au PLF 2021, Évaluation des voies et moyens *Chiffres provisoires
+<!-- /tableau -->
 
 ### 3.2 Les opérateurs et les taxes affectées
 
@@ -917,10 +907,8 @@ Au sein de la mission, le financement des opérateurs est concentré sur le prog
 
 Les dépenses exécutées à ce titre en 2020 ont été de 70,1 M€, dont 30,4 M€ pour l’ENA et 39,7 M€ pour les IRA. Elles sont en baisse de 5,3 M€ par rapport à 2019. Cette forte diminution s’explique par la baisse de 9 % de la subvention pour charges de services publics versées aux IRA, dans un contexte d’impact de la crise sanitaire sur l’organisation des formations en 2020, mais surtout de poursuite de la réforme de la scolarité dont 2020 est la première année pleine de mise en œuvre58.
 
-###### Tableau n° 6 : financement des écoles de formation des fonctionnaires (CP en exécution)
-
 <!-- tableau id=p050-t347 pages=50 -->
-Tableau n° 6 : financement des écoles de formation des fonctionnaires (CP en exécution)
+- **Titre** : Tableau n° 6 : financement des écoles de formation des fonctionnaires (CP en exécution)
 
 |  | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -937,9 +925,9 @@ Tableau n° 6 : financement des écoles de formation des fonctionnaires (CP en e
 | Total |  |  |  |  |
 | ETPT sous plafond | 1 233 | 1 254 | 1 120 | 1042 |
 | Subventions (en M€) | 71,5 | 76 | 75,4 | 70,1 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFR
+- **Source** : secrétariat général du MEFR
+<!-- /tableau -->
 
 L’année 2019 était pour le ministère de l’Intérieur la dernière année de recrutement de ses propres attachés. En 2020, les recrutements des attachés d’administration de tous les ministères ont été effectués via les concours d’entrée aux IRA, à l’exception du ministère de l’Éducation nationale qui continue à recruter une partie de ses attachés par recrutement direct, les IRA ne formant pas suffisamment d’attachés au regard de ses besoins.
 
@@ -1009,10 +997,8 @@ La DGFiP et DGDDI ont travaillé ensemble sur l’indicateur mesurant le civisme
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-###### Tableau n° 7 : état de l’harmonisation en matière de civisme fiscal
-
 <!-- tableau id=p054-t194 pages=54 -->
-Tableau n° 7 : état de l’harmonisation en matière de civisme fiscal
+- **Titre** : Tableau n° 7 : état de l’harmonisation en matière de civisme fiscal
 
 |  | Programme 156 | Programme 302 |
 | --- | --- | --- |
@@ -1020,9 +1006,9 @@ Tableau n° 7 : état de l’harmonisation en matière de civisme fiscal
 | › Dénominateur PLF 2019 | Total des charges brutes de l'année hors contrôle fiscal (paiements intervenus spontanément +créances correspondant aux déclarations non accompagnées du paiement) | Montant total des créances dues |
 | ›› Numérateur PLF 2020 | Somme des paiements acquittés spontanément et des recouvrements sur les prises en charge brutes (hors CF) de l’année | Sommes à recouvrer payées + restes à recouvrer payés + bordereaux payés + admissions en non-valeur de l’année N sur des créances de l’année N |
 | › Dénominateur PLF 2020 | Total des charges brutes de l'année hors contrôle fiscal (paiements intervenus spontanément +créances correspondant aux déclarations non accompagnées du paiement) | Sommes à recouvrer créées + restes à payer de sommes à recouvrées annulées + restes à recouvrer créés non issus de prise en charge de sommes à recouvrer + bordereaux créés – restes à recouvrer admis en décharge |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des projets annuels de performance
+- **Source** : Cour des comptes à partir des projets annuels de performance
+<!-- /tableau -->
 
 Le calcul de l’indicateur de la DGDDI inclut à présent, comme pour celui de la DGFiP, les restes à recouvrer. À la différence de ce dernier, il fait cependant intervenir au dénominateur des admissions en non-valeur (restes à recouvrer admis en décharge) et au numérateur.
 
@@ -1091,10 +1077,8 @@ La fraude aux prélèvements obligatoires, communication au Premier ministre, no
 
 60 COUR DES COMPTES
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p060-t203 pages=60 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

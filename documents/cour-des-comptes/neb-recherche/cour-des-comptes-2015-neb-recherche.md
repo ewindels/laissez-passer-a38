@@ -218,10 +218,8 @@ Le circuit complexe mis en place pour le financement de l’A350 est pérennisé
 
 La gestion des autorisations d’engagement des fonds de concours provenant d’investissements d’avenir et destinés aux avances remboursables de l’A350 a été particulièrement examinée au regard de la régularité de la procédure utilisée.
 
-#### Appréciation d’ensemble
-
 <!-- tableau id=p006-t442 pages=6 -->
-Appréciation d’ensemble
+- **Titre** : Appréciation d’ensemble
 
 |  |
 | --- |
@@ -241,10 +239,8 @@ En ce qui concerne le programme 142, après une année 2014 déficitaire, la pr�
 
 La situation financière du budget opérationnel de programme (BOP) aéronautique (programme 190) reste très tendue. L’exercice 2015 s'est en effet soldé par 19,2 M€ de restes à payer - soit près de 30 % des crédits de ce BOP, hors fonds de concours.
 
-#### Les recommandations de la Cour
-
 <!-- tableau id=p007-t402 pages=7 -->
-Les recommandations de la Cour
+- **Titre** : Les recommandations de la Cour
 
 |  |
 | --- |
@@ -341,10 +337,8 @@ Comme en 2014, la consommation d’AE dans Chorus est minorée. Une différence 
 
 ###### COUR DES COMPTES
 
-###### Tableau n° 1 : exécution des crédits en 2015 (en €)
-
 <!-- tableau id=p012-t194 pages=12 -->
-Tableau n° 1 : exécution des crédits en 2015 (en €)
+- **Titre** : Tableau n° 1 : exécution des crédits en 2015 (en €)
 
 | Autorisations d'engagements (en €) | programme 150 | programme 231 | programme 172 | programme 193 | programme 190 | programme 192 | programme 191 | programme 186 | programme 142 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -364,7 +358,7 @@ Tableau n° 1 : exécution des crédits en 2015 (en €)
 <!-- /tableau -->
 
 <!-- tableau id=p012-t334 pages=12 -->
-Programmation et exécution des crédits en 2015 - Crédits de paiement en millions d'euros
+- **Titre** : Programmation et exécution des crédits en 2015 - Crédits de paiement en millions d'euros
 
 | Crédits de paiement (en €) | programme 150 | programme 231 | programme 172 | programme 193 | programme 190 | programme 192 | programme 191 | programme 186 | programme 142 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -381,9 +375,9 @@ Programmation et exécution des crédits en 2015 - Crédits de paiement en milli
 | Fonds de concours et att. produits | 26 599 415 | 12 948 685 | 22 322 |  | 270 025 741 | 98 210 000 |  | 3 227 770 |  | 411 033 933 |
 | Total des crédits disponibles | 12 770 571 747 | 2 571 278 109 | 6 305 080 008 | 1 354 301 948 | 1 589 063 625 | 963 633 263 | 183 735 104 | 115 467 666 | 322 488 759 | 26 175 620 229 |
 | Crédits consommés | 12 743 744 700 | 2 556 028 893 | 6 221 452 352 | 1 354 301 948 | 1 589 058 981 | 923 333 906 | 183 735 104 | 112 363 311 | 320 676 953 | 26 004 696 148 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données ministères et Chorus
+- **Source** : Cour des comptes, d’après données ministères et Chorus
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 13 -->
@@ -608,10 +602,8 @@ Les modalités de constitution de la réserve de précaution des autres programm
 
 ###### L’utilisation de la réserve en fin de gestion
 
-###### Tableau n° 2 : Gestion de la réserve de précaution (en M€)
-
 <!-- tableau id=p025-t352 pages=25 -->
-Tableau n° 2 : Gestion de la réserve de précaution (en M€)
+- **Titre** : Tableau n° 2 : Gestion de la réserve de précaution (en M€)
 
 |  | Réserve initiale + surgels hors crédits PPP › T2 AE=CP | Réserve initiale + surgels hors crédits PPP › HT2 - AE | Réserve initiale + surgels hors crédits PPP › HT2 - CP | Dégel fin de gestion › T2 AE=CP | Dégel fin de gestion › % | Dégel fin de gestion › HT2 - AE | Dégel fin de gestion › % | Dégel fin de gestion › HT2 - CP | Dégel fin de gestion › % | Total gels en CP | Total dégels CP | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -682,19 +674,17 @@ Recommandation n° 4 : décider et construire un schéma de résorption des repo
 
 Le plafond des autorisations d’emplois (PAE) fixé en LFI 2015 est de 13 215 ETPT (+ 2 % par rapport à 2014). Celui des opérateurs s’élève à 256 343. Depuis 2012, le plafond d’autorisation d’emplois de la MIRES a augmenté de 2,1 % (à la faveur d’une baisse de 38 % du plafond « hors opérateurs » et d’une hausse de 6,5 % du plafond des opérateurs).
 
-###### Tableau n° 3 : plafonds d’autorisations d’emplois votés en LFI
-
 <!-- tableau id=p028-t347 pages=28 -->
-Tableau n° 3 : plafonds d’autorisations d’emplois votés en LFI
+- **Titre** : Tableau n° 3 : plafonds d’autorisations d’emplois votés en LFI
 
 | , | 2012 | 2013 | 2014 | 2015 | Evol. 2012-2015 |
 | --- | --- | --- | --- | --- | --- |
 | Opérateurs | 240 656 | 250 408 | 250 550 | 256 343 | \+6,5% |
 | Hors opérateurs | 21 288 | 14 320 | 13 316 | 13 215 | -37,9% |
 | Total | 261 944 | 264 728 | 263 866 | 269 231 | \+2,8% |
-<!-- /tableau -->
 
-Source : LFI 2012-2015. (*) Évolution annuelle moyenne.
+- **Source** : LFI 2012-2015. (*) Évolution annuelle moyenne.
+<!-- /tableau -->
 
 Le plafond d’autorisation d’emplois des opérateurs rattachés au programme 150 augmente pour la troisième année consécutive (+ 1 088 ETPT) en lien avec le plan quinquennal de création de 5 000 emplois dans l’enseignement supérieur. Ce plan contribue au relèvement du plafond du programme 150 pour 980 ETPT, dont 759 pour les opérateurs RCE et 221 pour ceux émargeant sur le titre 2 (les « 1 000 emplois » étant atteints par une autorisation de + 20 ETPT pour les opérateurs du programme 142 portant l’enseignement agricole).
 
@@ -754,10 +744,8 @@ Le constat précédent peut être transposé en partie aux organismes de recherc
 
 De même, l’exécution est inférieure au plafond d’autorisation d’emploi pour le programme 192 portant la recherche économique et industrielle (-54 ETPT par rapport au plafond de 1 248 ETPT fixé en LFI, cet écart s’expliquant principalement, selon la direction générale des entreprises, par des vacances de poste). S’agissant du programme 191 (recherche duale), les plafonds d’emplois applicables à ses opérateurs relèvent d’autres programmes (172 pour le CEA et 193 pour le CNES).
 
-###### Tableau n° 4 : évolution des emplois des opérateurs de la MIRES
-
 <!-- tableau id=p030-t374 pages=30 -->
-Tableau n° 4 : évolution des emplois des opérateurs de la MIRES
+- **Titre** : Tableau n° 4 : évolution des emplois des opérateurs de la MIRES
 
 |  | Emplois hors plafond (en ETPT) › 2014 | Emplois hors plafond (en ETPT) › 2 015 | Emplois hors plafond (en ETPT) › évol. 14-15 (%) | Emplois sous plafond (en ETPT) › 2014 | Emplois sous plafond (en ETPT) › 2 015 | Emplois sous plafond (en ETPT) › évol. 14-15 (%) | Total (hors et sous plafond) › 2014 | Total (hors et sous plafond) › 2 015 | Total (hors et sous plafond) › évol. 14-15 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -771,9 +759,9 @@ Tableau n° 4 : évolution des emplois des opérateurs de la MIRES
 | P.186 | 9 | 5 | -44,4% | 1 059 | 1 042 | -1,6% | 1 068 | 1 047 | -2,0% |
 | P.142 | 329 | 323 | -1,8% | 3 746 | 3 699 | -1,3% | 4 075 | 4 022 | -1,3% |
 | Total | 41 301 | 43 442 | 5,2% | 246 213 | 250 126 | 1,6% | 287 514 | 293 568 | 2,1% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les RAP et données des ministères. Note sur les programmes 172 et 192 : des modifications de périmètre (programme 172 : intégration sous plafond 2015 du CEA  des effectifs de la direction des applications militaires ; programme  192 : rattachement du Laboratoire national de métrologie et d’essai (LNE), sortie de Supélec) rendent non significatives les comparaisons entre 2014 et 2015.
+- **Source** : Cour des comptes d’après les RAP et données des ministères. Note sur les programmes 172 et 192 : des modifications de périmètre (programme 172 : intégration sous plafond 2015 du CEA des effectifs de la direction des applications militaires ; programme 192 : rattachement du Laboratoire national de métrologie et d’essai (LNE), sortie de Supélec) rendent non significatives les comparaisons entre 2014 et 2015.
+<!-- /tableau -->
 
 Les données d’exécution d’emplois, partielles et provisoires dans l’attente de la parution des RAP,  font état d’un recul presque systématique des emplois sous plafond des grands opérateurs de recherche des programmes 172, 192 et 193. Parallèlement, une augmentation des emplois hors plafond, financés sur ressources propres, est souvent observée (cf. détail par opérateur en annexe n° 2).
 
@@ -807,10 +795,8 @@ Quatre programmes présentent une part de dépenses d’intervention significati
 
 ##### 2.3.1 La budgétisation des bourses et des aides au mérite
 
-###### Tableau n° 5 : budgétisation et exécution au 31/12/2015 (en M€)
-
 <!-- tableau id=p032-t406 pages=32 -->
-Tableau n° 5 : budgétisation et exécution au 31/12/2015 (en M€)
+- **Titre** : Tableau n° 5 : budgétisation et exécution au 31/12/2015 (en M€)
 
 |  | Crédits PAP 2015 | Dépenses Chorus au 31/12/2015 | Ecart |
 | --- | --- | --- | --- |
@@ -818,10 +804,8 @@ Tableau n° 5 : budgétisation et exécution au 31/12/2015 (en M€)
 | Aides au mérite | 28,10 | 66,34 | -38,24 (-136 %) |
 <!-- /tableau -->
 
-###### Tableau n° 6 : reports des bourses et aides au mérite (en M€)
-
 <!-- tableau id=p032-t465 pages=32 -->
-Tableau n° 6 : reports des bourses et aides au mérite (en M€)
+- **Titre** : Tableau n° 6 : reports des bourses et aides au mérite (en M€)
 
 |  | 2013 sur 2014 |  | 2014 sur 2015 |  | 2015 sur 2016 (prévision) |
 | --- | --- | --- | --- | --- | --- |
@@ -860,10 +844,8 @@ Recommandation n° 5 : fiabiliser les prévisions de décaissement de l’ANR, c
 
 ### 2.4 Les dépenses d’investissement
 
-###### Tableau n° 7 : évolution des dépenses d’investissement (en M€)
-
 <!-- tableau id=p034-t529 pages=34 -->
-Tableau n° 7 :  évolution des dépenses d’investissement (en M€)
+- **Titre** : Tableau n° 7 :  évolution des dépenses d’investissement (en M€)
 
 |  | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -871,9 +853,9 @@ Tableau n° 7 :  évolution des dépenses d’investissement (en M€)
 | P231 | 16,96 | 8,48 | 2,45 | 8,69 | 14,82 | 5,09 | 20,50 | 12,93 | 17,10 | 21,12 |
 | P186 | 0,75 | 0,38 | 0,29 | 0,64 | 1,15 | 0,81 | 0,35 | 0,35 | 0,71 | 0,57 |
 | Total | 91,46 | 112,63 | 84,24 | 110,68 | 112,11 | 88,51 | 68,82 | 94,63 | 40,87 | 109,31 |
-<!-- /tableau -->
 
-Source : MENESR
+- **Source** : MENESR
+<!-- /tableau -->
 
 Il s’agit principalement de dépenses des programmes 150, 231 et 186, correspondant à des opérations immobilières CPER et hors CPER. Sur le programme 150, qui représente l’essentiel des dépenses,  les CP sont en légère augmentation en 2015, après avoir diminué de 2012 à 2014. Les AE, qui augmentaient depuis 2012, sont divisées par deux entre 2014 et 2015.
 
@@ -888,10 +870,8 @@ A l’issue de sa prolongation d’un an, soit à la date du 31/12/2014, le taux
 
 Le volet « immobilier universitaire » du CPER 2015-2020 représente un engagement financier de l’État de 998 M€. L’échéancier d’ouverture des AE retenu sur le programme 150 (qui représente 90 % des crédits) conduit à une ouverture très progressive : seulement 10 %  en 2015 et 12 % en 2016 (contre 35 % après deux ans pour le précédent CPER), 25 %  en 2017, 30 % en 2018 et 23 % en 2019. Au total (programmes 150 et 231) les crédits ouverts en 2015 au titre du nouveau CPER représentent 121,9 M€ en AE et 15,7 M€ en CP.
 
-###### Tableau n° 8 : suivi de l’exécution du CPER 2015-2020
-
 <!-- tableau id=p035-t540 pages=35 -->
-Tableau n° 8 : suivi de l’exécution du CPER 2015-2020
+- **Titre** : Tableau n° 8 : suivi de l’exécution du CPER 2015-2020
 
 |  | P150 | P231 | TOTAL | % |
 | --- | --- | --- | --- | --- |
@@ -904,9 +884,9 @@ Tableau n° 8 : suivi de l’exécution du CPER 2015-2020
 | › 2017 | 25,6 | 4,7 | 30,3 | 25% |
 | › 2018 | 30,7 |  | 30,7 | 25% |
 | › 2019 | 23,4 |  | 23,4 | 19% |
-<!-- /tableau -->
 
-Source : MENESR
+- **Source** : MENESR
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -1018,10 +998,8 @@ Le nombre d’opérateurs RCE ayant accusé un déficit en 2014 continue à se r
 <!-- p. 43 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 43 -->
 
-###### Tableau n° 9 : opérateurs RCE en déficit entre 2011 et 2014
-
 <!-- tableau id=p043-t205 pages=43 -->
-Tableau n° 9 : opérateurs RCE en déficit entre 2011 et 2014
+- **Titre** : Tableau n° 9 : opérateurs RCE en déficit entre 2011 et 2014
 
 |  | Déficit |  | Simple |  | Double |  | Triple |  | Quadruple |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1029,9 +1007,9 @@ Tableau n° 9 : opérateurs RCE en déficit entre 2011 et 2014
 | › 2012 16 opérateurs |  | 9 opérateurs : Bordeaux 4, Caen, Le Mans, Lorraine, Marne la vallée, Montpellier 2, Montpellier 3, Paris 5, Rouen |  | 4 opérateurs : Bordeaux 2, Evry, Mulhouse, Versailles St Quentin |  | 3 opéra-teurs : Paris 1, Paris 6, Paris 13 |  |  |  |
 | › 2013 10 opérateurs |  | 5 opérateurs : Clermont-Ferrand 2, Ecole centrale Paris, Grenoble 1, INP Grenoble, Montpellier 3 |  | 2 opérateurs : Marne la vallée, Versailles St. Quentin |  | 1 opérateur Bordeaux |  | 2 opérateurs Paris 1, Paris 13 |  |
 | › 2014 9 opérateurs |  | 5 opérateurs : ENSAM, Lille 1, Pau – Pays de l’Adour, Reims Champagne Ardenne, Toulouse 3. |  | 3 opérateurs : Clermont-Ferrand 2, Grenoble 1, INP Grenoble |  | 1 opérateur Marne la Vallée |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données NEB 2012 à 2014, MENESR pour 2015.
+- **Source** : Cour des comptes, d’après données NEB 2012 à 2014, MENESR pour 2015.
+<!-- /tableau -->
 
 La grille d’alerte renseignée par MENESR48, depuis 2012, permet en outre d’identifier les établissements en situation financière préoccupante, classés selon quatre niveaux de risque49. En décembre 2015, 9 universités50 présentaient une situation financière insoutenable, dont l’université des Antilles et celle Guyane, scindées depuis la création de cette dernière le 1er janvier 2015. Quatorze universités étaient en situation dégradée avec risque d’insoutenabilité à court terme. Sur le site Grenoblois, les trois universités qui fusionneront au 1er janvier 2016 étaient classées en niveau d’alerte 1 (Grenoble 1) ou 2 (Grenoble 2 et 3).
 
@@ -1192,10 +1170,8 @@ Les précédents rapports d’analyse de l’exécution budgétaire de la Cour, 
 
 Toutefois, ce programme composite de soutien à l’A350, lancé à partir d’AE du budget général, puis pris en charge par un premier puis un deuxième PIA, a entraîné, pour la première fois dans l’exécution budgétaire de 2015, une difficulté résolue seulement par l’introduction68, d’après la direction de la recherche et de l’innovation (DRI)69, d’« un rattachement d’un fonds de concours de 20 M€ en AE non consommable en mesure technique CHORUS pour permettre l’ouverture des CP correspondants, pour la participation au financement du soutien au développement de l’A350 ».
 
-###### Tableau n° 10 : crédits en AE et CP du programme 190 des avances remboursables au développement de l’A350
-
 <!-- tableau id=p052-t470 pages=52 -->
-Tableau n° 10 :  crédits en AE et CP du programme 190 des avances remboursables au développement de l’A350
+- **Titre** : Tableau n° 10 :  crédits en AE et CP du programme 190 des avances remboursables au développement de l’A350
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016* | Sous TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1205,7 +1181,7 @@ Tableau n° 10 :  crédits en AE et CP du programme 190 des avances remboursable
 | CP FDC |  |  | 100 | 150 | 200 | 250 | 270 | 270 | 1240 |
 | AE techniques FDC dits "non consommables" pour permettre l’équilibre AE = CP dans Chorus |  |  |  |  |  |  | 20 | 240*** | 260 |
 
-* D’après la LFI 2016 ;**Hors « AE techniques non consommables » ; *** Prévisionnel
+- **Note** : * D’après la LFI 2016 ;**Hors « AE techniques non consommables » ; *** Prévisionnel
 <!-- /tableau -->
 
 [^67]: 67 Cour des comptes, Rapport public thématique, Le programme d’investissements d’avenir, Une démarche exceptionnelle, des dérives à corriger, décembre 2015, 187 pages, disponible sur www.ccomptes.fr. 68 Arrêté du 15 décembre 2015 portant ouverture de crédits de fonds de concours. 69 Réponse de la DRI à la Cour, confirmée en entretien par le CBCM.
@@ -1260,10 +1236,8 @@ Les principales règles de gestion fixées par la LOLF ont été respectées sur
 
 Sept programmes de la mission génèrent des restes à payer. Leur montant au 31 décembre est évalué à 3,16 Md€, en diminution de 6 % par rapport à la fin de l'exercice 2014.
 
-###### Tableau n° 11 : évolution des restes à payer (en M€)
-
 <!-- tableau id=p056-t521 pages=56 -->
-Tableau n° 11 :  évolution des restes à payer (en M€)
+- **Titre** : Tableau n° 11 :  évolution des restes à payer (en M€)
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1272,9 +1246,9 @@ Tableau n° 11 :  évolution des restes à payer (en M€)
 | 2014 | 1 061,23 | 28,47 | 715,48 | 9,80 | 546,54 | 995,00 | 3,41 | 6,76 | 3 366,69 |
 | 2013 | 1 140,40 | 16,02 | 474,34 | 0,00 | 565,65 | 1 021,28 | 4,69 | 6,82 | 3 229,20 |
 | 2012 | 1 173,89 | 24,94 | 372,33 | 0,00 | 527,46 | 1 057,41 | 8,92 | 8,60 | 3 173,55 |
-<!-- /tableau -->
 
-Source : RAP jusqu’en 2014, données ministères et CHORUS pour 2015.
+- **Source** : RAP jusqu’en 2014, données ministères et CHORUS pour 2015.
+<!-- /tableau -->
 
 Sur le programme 190, la soutenabilité du BOP 5 est à surveiller. Ce BOP présente la particularité d’être alimenté en 2016 par un fonds de concours de 30 M€ en AE et 270 M€ en CP, qui représente 31% des AE disponibles et 80% des CP, destiné à financer l’AIRBUS A350, dans le cadre d’une opération de soutien qui devrait s’achever en 2016.
 
@@ -1295,17 +1269,15 @@ En ce qui concerne les aides aux étudiants, un risque de dérapage subsiste sur
 
 Sous réserve de fiabilité des données figurant dans le jaune « opérateurs », les engagements hors bilan du CROUS, contractés auprès des bailleurs sociaux, restent à un niveau proche de 1,2 Md€.
 
-###### Tableau n° 12 : engagements hors bilan des CROUS (en M€)
-
 <!-- tableau id=p057-t449 pages=57 -->
-Tableau n° 12 :  engagements hors bilan des CROUS (en M€)
+- **Titre** : Tableau n° 12 :  engagements hors bilan des CROUS (en M€)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Engagements hors bilan | 876,34 | 1178,02 | 1 123,30 | 1 210,89 | 1 176,47 |
-<!-- /tableau -->
 
-Source : jaunes « opérateurs » 2011 à 2016.
+- **Source** : jaunes « opérateurs » 2011 à 2016.
+<!-- /tableau -->
 
 La NEB 2014 avait souligné que le plan de construction de 40 000 logements aura pour effet d’accroître encore ces engagements, qui doivent être surveillés, et recommandait la réalisation d’un plan de financement intégrant les ressources consolidées du MENESR et du ministère du logement. En réponse à cette recommandation, le MENESR indique qu’une mission dédiée au suivi de ce plan effectue « […] une mise à jour annuelle des opérations inscrites dans les objectifs du plan […] en lien avec le ministère du logement, de l'égalité des territoires et de la ruralité. » Pour autant, on relève toujours l’absence de document présentant de façon consolidée le montant et les modes de financements prévus par ces deux ministères, pour conduire ce plan de construction devant mobiliser des subventions d’investissement et des prêts aidés.
 
@@ -1386,10 +1358,8 @@ Pour le programme 191 « recherche duale civile et militaire », la Cour avait r
 
 # 4 Les recommandations de la Cour
 
-### 4.1 Le suivi des recommandations formulées au titre de 2014
-
 <!-- tableau id=p062-t254 pages=62 -->
-4.1 Le suivi des recommandations formulées au titre de 2014
+- **Titre** : 4.1 Le suivi des recommandations formulées au titre de 2014
 
 | n° | Recommandations 2014 | Mise en œuvre | Recommandations 2015 |
 | --- | --- | --- | --- |
@@ -1533,10 +1503,8 @@ o Hors titre 2, en AE et CP :
 
 ##### Annexe n° 2 : évolution des emplois rémunérés par les principaux opérateurs de la mission (hors programmes 150 et 231) (ETPT en moyenne annuelle)
 
-###### I. Programmes 172 et 193
-
 <!-- tableau id=p068-t234 pages=68 -->
-I. Programmes 172 et 193
+- **Titre** : I. Programmes 172 et 193
 
 |  |  | 2012 › Sous plaf. | 2012 › Hors plaf. | 2012 › Total | 2013 › Sous plaf. | 2013 › Hors plaf. | 2013 › Total | 2014 › Sous plaf. | 2014 › Hors plaf. | 2014 › Total | 2015 › Sous plaf. | 2015 › Hors plaf. | 2015 › Total | évolution 2014-2015 (%) › Sous plaf. | évolution 2014-2015 (%) › Hors plaf. | évolution 2014-2015 (%) › Total | évolution annuelle moyenne 2012-2015 (%) › Sous plaf. | évolution annuelle moyenne 2012-2015 (%) › Hors plaf. | évolution annuelle moyenne 2012-2015 (%) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1556,7 +1524,7 @@ I. Programmes 172 et 193
 MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 <!-- tableau id=p069-t177 pages=69 -->
-69
+- **Titre** : 69
 
 |  |  | 2012 › Sous plaf. | 2012 › Sous plaf. | 2012 › Hors plaf. | 2012 › Hors plaf. | 2012 › Total | 2013 › Sous plaf. | 2013 › Hors plaf. | 2013 › Total | 2014 › Sous plaf. | 2014 › Hors plaf. | 2014 › Total | 2015 › Sous plaf. | 2015 › Sous plaf. | 2015 › Hors plaf. | 2015 › Hors plaf. | 2015 › Total | 2015 › Total | évolution 2014-2015 (%) › Sous plaf. | évolution 2014-2015 (%) › Sous plaf. | évolution 2014-2015 (%) › Hors plaf. | évolution 2014-2015 (%) › Hors plaf. | évolution 2014-2015 (%) › Total | évolution 2014-2015 (%) › Total | évolution annuelle moyenne 2012-2015 (%) › Sous plaf. | évolution annuelle moyenne 2012-2015 (%) › Sous plaf. | évolution annuelle moyenne 2012-2015 (%) › Hors plaf. | évolution annuelle moyenne 2012-2015 (%) › Total | évolution annuelle moyenne 2012-2015 (%) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1572,9 +1540,9 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 | 193 | Recherche spatiale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | CNES |  | 2 392 |  | 215 | 2 607 | 2 402 | 321 | 2 723 | 2 390 | 298 | 2 688 |  | 2 398 |  | 265 |  | 2 663 |  | 0,3% |  | -11,1% |  | -0,9% | 0,1% |  | 7,2% |  | 0,7% |
 | Total |  | 64 600 |  | 14 901 |  | 79 501 | 63 491 | 15 387 | 78 878 | 62 674 | 15 484 | 78 158 |  | 66 653 |  | 15 116 |  | 81 769 |  | 6,3% |  | -2,4% |  | 4,6% |  | 1,0% | 0,5% |  | 0,9% |
-<!-- /tableau -->
 
-Source : RAP des programmes de la MIRES et données MENESR ; les données 2012 sont en ETP sauf pour l'INED, l'INRIA, le BRGM, l'IRD et l'IRSTEA.
+- **Source** : RAP des programmes de la MIRES et données MENESR ; les données 2012 sont en ETP sauf pour l'INED, l'INRIA, le BRGM, l'IRD et l'IRSTEA.
+<!-- /tableau -->
 
 <!-- p. 70 -->
 
@@ -1589,10 +1557,8 @@ Cf. données d’exécution 0 ci-dessous.
 <!-- p. 71 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 71 -->
 
-##### Annexe n° 3 : évolution des autres dépenses de fonctionnement courant hors PIA (en €)
-
 <!-- tableau id=p071-t241 pages=71 -->
-Annexe n° 3 : évolution des autres dépenses de fonctionnement courant hors PIA (en €)
+- **Titre** : Annexe n° 3 : évolution des autres dépenses de fonctionnement courant hors PIA (en €)
 
 | Autorisations d'engagement | Exec. 2013 | Exec. 2014 | LFI 2015 | Exec. 2015 |
 | --- | --- | --- | --- | --- |
@@ -1617,17 +1583,15 @@ Annexe n° 3 : évolution des autres dépenses de fonctionnement courant hors PI
 | P186 | 2 611 638 | Nd | 2 399 661 | 3 761 925 |
 | P142 | 8 000 | 11 439 | 0 | 291 024 |
 | TOTAL | 54 548 632 | 49 439 076 | 49 456 200 | 47 007 365 |
-<!-- /tableau -->
 
-Source : Cour des comptes d'après Chorus et réponses des ministères - dépenses à périmètre courant.
+- **Source** : Cour des comptes d'après Chorus et réponses des ministères - dépenses à périmètre courant.
+<!-- /tableau -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-##### Annexe n° 4 : dépenses d’intervention par catégorie (en €)
-
 <!-- tableau id=p072-t202 pages=72 -->
-Annexe n° 4 : dépenses d’intervention par catégorie (en €)
+- **Titre** : Annexe n° 4 : dépenses d’intervention par catégorie (en €)
 
 | P150 | Exec. 2013 | Exec. 2014 | LFI 2015 | Exec. 2015 |
 | --- | --- | --- | --- | --- |
@@ -1669,10 +1633,8 @@ Annexe n° 4 : dépenses d’intervention par catégorie (en €)
 <!-- p. 73 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 73 -->
 
-##### Annexe n° 5 : : versements effectués en 2015 au titre des opérations Campus financées sur crédits budgétaires
-
 <!-- tableau id=p073-t228 pages=73 -->
-Annexe n° 5 : : versements effectués en 2015 au titre des opérations Campus financées sur crédits budgétaires
+- **Titre** : Annexe n° 5 : : versements effectués en 2015 au titre des opérations Campus financées sur crédits budgétaires
 
 | En M€ › Projets | Ligne de dépense | Programmation 2015 › AE | Programmation 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1702,19 +1664,17 @@ Annexe n° 5 : : versements effectués en 2015 au titre des opérations Campus f
 | › Nice Saint-Jean d’Angély | Etudes et travaux | 1,92 | 0,6 | 0 | 0 |
 | › Valenciennes | Etudes et travaux | 20 | 4 | 1,5 | 0 |
 | TOTAL |  | 105,96 | 34,97 | 71,44 | 24,75 |
-<!-- /tableau -->
 
-Source : MENESR
+- **Source** : MENESR
+<!-- /tableau -->
 
 Aucun financement n’était programmé en 2015 pour les projets Campus non cités.
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-##### Annexe n° 6 : plan campus : état récapitulatif de l’allocation et de l’emploi des fonds (en M€)
-
 <!-- tableau id=p074-t216 pages=74 -->
-Annexe n° 6 : plan campus : état récapitulatif de l’allocation et de l’emploi des fonds (en M€)
+- **Titre** : Annexe n° 6 : plan campus : état récapitulatif de l’allocation et de l’emploi des fonds (en M€)
 
 | SITE | DOTATION › Allouée | DOTATION › Transférée | INTERETS DE LA DOTATION EN DEPOT A L’ANR › Alloués (conventions) | INTERETS DE LA DOTATION EN DEPOT A L’ANR › Versés | PROGRAMME 150 › Autorisations d’engagement › Prévues | PROGRAMME 150 › Autorisations d’engagement › Déléguées au 31/07/2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1751,10 +1711,8 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 75
 
-##### Annexe n° 7 : évolution de la dotation versée aux opérateurs RCE du programme 150 (en €)
-
 <!-- tableau id=p075-t216 pages=75 -->
-Annexe n° 7 : évolution de la dotation versée aux opérateurs RCE du programme 150 (en €)
+- **Titre** : Annexe n° 7 : évolution de la dotation versée aux opérateurs RCE du programme 150 (en €)
 
 |  | Crédits de masse salariale 2015 | Crédits de masse salariale 2012 | % évolution sur trois exercices | % évol. en rythme annuel moyen | Crédits de fonctionnement 2015 | Crédits de fonctionnement 2012 | % évolution | % évol. en rythme annuel moyen | Crédits d'investissement 2015 | Crédits d'investissement 2012 | mobilisation des fonds de roulement 2015 | Réserve de précaution 2015 | Réserve de précaution 2012 | TOTAL CP 2015 | TOTAL CP 2012 | % évolution | % évol. en rythme annuel moyen |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1813,10 +1771,8 @@ Annexe n° 7 : évolution de la dotation versée aux opérateurs RCE du programm
 
 76
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p076-t163 pages=76 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 |  | Crédits de masse salariale 2015 | Crédits de masse salariale 2012 | % évolution sur trois exercices | % évol. en rythme annuel moyen | Crédits de fonctionnement 2015 | Crédits de fonctionnement 2012 | % évolution | % évol. en rythme annuel moyen | Crédits d'investissement 2015 | Crédits d'investissement 2012 | mobilisation des fonds de roulement 2015 | Réserve de précaution 2015 | Réserve de précaution 2012 | TOTAL CP 2015 | TOTAL CP 2012 | % évolution | % évol. en rythme annuel moyen |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1891,10 +1847,8 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 ###### I. Les opérateurs de recherche des programmes 172 et 193
 
-###### Tableau n° 13 : SCSP des opérateurs et mise en réserve de crédits en 2014 et 2015 (en M€)
-
 <!-- tableau id=p077-t258 pages=77 -->
-Tableau n° 13 : SCSP des opérateurs et mise en réserve de crédits en 2014 et 2015 (en M€)
+- **Titre** : Tableau n° 13 : SCSP des opérateurs et mise en réserve de crédits en 2014 et 2015 (en M€)
 
 | Programme | Opérateur | SCSP exécutée (2014) | LFI 2015 | Réserve (base LFI) › montant | Réserve (base LFI) › % LFI | SCSP nette de réserve | SCSP exécutée | Evolution de la réserve de précaution 2014/2015 › montant | Evolution de la réserve de précaution 2014/2015 › variation | Évolution de l'exécution 2014/2015 › montant | Évolution de l'exécution 2014/2015 › variation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1911,10 +1865,8 @@ Tableau n° 13 : SCSP des opérateurs et mise en réserve de crédits en 2014 et
 
 78
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p078-t177 pages=78 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 | Programme |  | Opérateur | SCSP exécutée (2014) | SCSP exécutée (2014) | LFI 2015 | LFI 2015 | Réserve (base LFI) › montant | Réserve (base LFI) › montant | Réserve (base LFI) › % LFI | Réserve (base LFI) › % LFI | SCSP nette de réserve | SCSP nette de réserve | SCSP exécutée | SCSP exécutée | Evolution de la réserve de précaution 2014/2015 › montant | Evolution de la réserve de précaution 2014/2015 › montant | Evolution de la réserve de précaution 2014/2015 › variation | Evolution de la réserve de précaution 2014/2015 › variation | Évolution de l'exécution 2014/2015 › montant | Évolution de l'exécution 2014/2015 › montant | Évolution de l'exécution 2014/2015 › variation | Évolution de l'exécution 2014/2015 › variation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1936,7 +1888,7 @@ COUR DES COMPTES
 MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 <!-- tableau id=p079-t177 pages=79 -->
-79
+- **Titre** : 79
 
 | Programme | Opérateur | SCSP exécutée (2014) | LFI 2015 | Réserve (base LFI) › montant | Réserve (base LFI) › % LFI | SCSP nette de réserve | SCSP exécutée | Evolution de la réserve de précaution 2014/2015 › montant | Evolution de la réserve de précaution 2014/2015 › variation | Évolution de l'exécution 2014/2015 › montant | Évolution de l'exécution 2014/2015 › variation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1959,10 +1911,8 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 80
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p080-t177 pages=80 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 | Programme |  | Opérateur | SCSP exécutée (2014) | SCSP exécutée (2014) | LFI 2015 | LFI 2015 | Réserve (base LFI) › montant | Réserve (base LFI) › montant | Réserve (base LFI) › % LFI | Réserve (base LFI) › % LFI | SCSP nette de réserve | SCSP nette de réserve | SCSP exécutée | SCSP exécutée | Evolution de la réserve de précaution 2014/2015 › montant | Evolution de la réserve de précaution 2014/2015 › montant | Evolution de la réserve de précaution 2014/2015 › variation | Evolution de la réserve de précaution 2014/2015 › variation | Évolution de l'exécution 2014/2015 › montant | Évolution de l'exécution 2014/2015 › montant | Évolution de l'exécution 2014/2015 › variation | Évolution de l'exécution 2014/2015 › variation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1980,9 +1930,9 @@ COUR DES COMPTES
 | + | Programme | 193, total AE | 543,96 | 575,10 | -23,28 | -4,0% | 551,83 | 551,73 | -0,01 | -0,1% | 7,77 | 1,4% |
 | P | 193 | CNES | 543,96 | 575,10 | -23,28 | -4,0% | 551,83 | 551,73 | -0,01 | -0,1% | 7,77 | 1,4% |
 | + | Programme | 193, total CP | 543,96 | 575,10 | -23,28 | -4,0% | 551,83 | 551,73 | -0,01 | -0,1% | 7,77 | 1,4% |
-<!-- /tableau -->
 
-Source :Cour des comptes d’après données MENESR
+- **Source** : Cour des comptes d’après données MENESR
+<!-- /tableau -->
 
 <!-- p. 81 -->
 
@@ -1990,10 +1940,8 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 81
 
-###### Tableau n° 14 : masse salariale des opérateurs de recherche (programmes 172 et 193) (en M€)
-
 <!-- tableau id=p081-t194 pages=81 -->
-Tableau n° 14 : masse salariale des opérateurs de recherche (programmes 172 et 193) (en M€)
+- **Titre** : Tableau n° 14 : masse salariale des opérateurs de recherche (programmes 172 et 193) (en M€)
 
 | Programme | Statut | Opérateurs de recherche | dépenses de personnel | dont CAS PENSIONS |
 | --- | --- | --- | --- | --- |
@@ -2011,9 +1959,9 @@ Tableau n° 14 : masse salariale des opérateurs de recherche (programmes 172 et
 | 172 | EPIC | BRGM | 67,65 | nd |
 | 193 | EPIC | CNES | 246,35 | nd |
 | Total |  |  | 4 023,40 | 1 098,53 |
-<!-- /tableau -->
 
-Source : MENESR, d’après données de comptes financiers 2015 provisoires . Note : EPST : masse salariale limitative ; EPIC : masse salariale totale.
+- **Source** : MENESR, d’après données de comptes financiers 2015 provisoires . Note : EPST : masse salariale limitative ; EPIC : masse salariale totale.
+<!-- /tableau -->
 
 <!-- p. 82 -->
 
@@ -2023,10 +1971,8 @@ Source : MENESR, d’après données de comptes financiers 2015 provisoires . No
 
 ###### II. Les opérateurs du programme 190
 
-###### Tableau n° 15 : exécution des opérateurs en AE (en €)
-
 <!-- tableau id=p082-t213 pages=82 -->
-Tableau n° 15 :  exécution des opérateurs en AE (en €)
+- **Titre** : Tableau n° 15 :  exécution des opérateurs en AE (en €)
 
 | AE | LFI 2015 | Réserve arbitrée (base LFI) et notifiée › Montant | Réserve arbitrée (base LFI) et notifiée › % LFI | Surgel |  | Réserve nette | versées au 31/12/2015 Dotation | Dotation versées au 31/12/2014 | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2053,7 +1999,7 @@ au 31/12/2014 Evolution
 MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 <!-- tableau id=p083-t177 pages=83 -->
-83
+- **Titre** : 83
 
 |  |  | Montant | %LFI |  |  |  | Dotation |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2074,10 +2020,8 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 Le tableau suivant présente les dotations (après application du gel ministériel) aux établissements publics d’enseignement supérieur d’après les notifications qui leur ont été adressées par la direction générale de l’enseignement et de la recherche (DGER) du MAAF, le 20 janvier 2015.
 
-###### Tableau n° 17 : Dotations notifiées aux opérateurs sur le programme 142* (en €)
-
 <!-- tableau id=p084-t297 pages=84 -->
-Tableau n° 17 : Dotations notifiées aux opérateurs sur le programme 142* (en €)
+- **Titre** : Tableau n° 17 : Dotations notifiées aux opérateurs sur le programme 142* (en €)
 
 | Établissement | Plafond emplois 142 | Plafond emplois établisseme nt | Subvention CP (€) | dont fonctionne ment | dont investissem ent |
 | --- | --- | --- | --- | --- | --- |
@@ -2102,18 +2046,16 @@ Source : Cour des comptes d’après données DGER.
 
 ###### IV. Programme 186 : Universcience
 
-###### Tableau n° 18 : dotations d’Universcience (en M€)
-
 <!-- tableau id=p084-t587 pages=84 -->
-Tableau n° 18 : dotations d’Universcience (en M€)
+- **Titre** : Tableau n° 18 : dotations d’Universcience (en M€)
 
 | Budget total de référence | Loi de finances › Subvention totale › AE | Loi de finances › Subvention totale › CP | Loi de finances › Fonctionnement › AE=CP | Loi de finances › Investissement › AE | Loi de finances › Investissement › CP | Mise en réserve › Subvention totale › AE | Mise en réserve › Subvention totale › CP | Mise en réserve › Fonctionnement › AE=CP | Mise en réserve › Investissement › AE | Mise en réserve › Investissement › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 142,51 | 106,84 | 109,84 | 103,21 | 3,63 | 6,63 | 3,60 | 3,78 | 3,38 | 0,22 | 0,40 |
 | 142,96 | 103,85 | 105,75 | 97,80 | 6,05 | 7,95 | 4,11 | 4,24 | 3,68 | 0,42 | 0,56 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données MCC
+- **Source** : Cour des comptes d’après données MCC
+<!-- /tableau -->
 
 <!-- p. 85 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 85 -->
@@ -2145,10 +2087,8 @@ Le nombre des dépenses fiscales rattachées à la MIRES reste stable en PLF 201
 
 ###### 1. Panorama des dépenses fiscales de la MIRES
 
-###### Tableau n° 19 : Nombre et montants (en M€) des dépenses fiscales de la MIRES
-
 <!-- tableau id=p086-t279 pages=86 -->
-Tableau n° 19 : Nombre et montants (en M€) des dépenses fiscales de la MIRES
+- **Titre** : Tableau n° 19 : Nombre et montants (en M€) des dépenses fiscales de la MIRES
 
 |  | Dépenses rattachées à titre principal › Nombre de dispositifs | Dépenses rattachées à titre principal › Montant total (*) | Dépenses rattachées à titre subsidiaire › Nombre de dispositifs | Dépenses rattachées à titre subsidiaire › Montant total | Total › Nombre de dispositifs | Total › Montant total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2158,9 +2098,9 @@ Tableau n° 19 : Nombre et montants (en M€) des dépenses fiscales de la MIRES
 | 2014 | 16 | 5810 | 8 | 3378 | 24 | 9188 |
 | 2015 | 16 | 5784 | 8 | 3423 | 24 | 9207 |
 | 2016 | 16 | 6051 | 8 | 3444 | 24 | 9495 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les lois de finances (Voies et moyens tome 2). (*) Le dernier chiffrage connu est retenu.
+- **Source** : Cour des comptes d’après les lois de finances (Voies et moyens tome 2). (*) Le dernier chiffrage connu est retenu.
+<!-- /tableau -->
 
 Le détail des dépenses fiscales rattachées à la MIRES ainsi que leur chiffrage estimé au tome 2 du fascicule « Voies et moyens » annexé au PLF, est repris ci-dessous.
 
@@ -2170,10 +2110,8 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 87
 
-###### Tableau n° 20 : Chiffrage des différentes dépenses fiscales rattachées à la MIRES (en M€)
-
 <!-- tableau id=p087-t212 pages=87 -->
-Tableau n° 20 : Chiffrage des différentes dépenses fiscales rattachées à la MIRES (en M€)
+- **Titre** : Tableau n° 20 : Chiffrage des différentes dépenses fiscales rattachées à la MIRES (en M€)
 
 | n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2186,10 +2124,8 @@ Tableau n° 20 : Chiffrage des différentes dépenses fiscales rattachées à la
 
 88
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p088-t177 pages=88 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 | n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2204,7 +2140,7 @@ COUR DES COMPTES
 MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 <!-- tableau id=p089-t177 pages=89 -->
-89
+- **Titre** : 89
 
 | n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2218,10 +2154,8 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 90
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p090-t177 pages=90 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 | n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2237,7 +2171,7 @@ COUR DES COMPTES
 MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 <!-- tableau id=p091-t177 pages=91 -->
-91
+- **Titre** : 91
 
 | n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2254,10 +2188,8 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 92
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p092-t177 pages=92 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 | n° | Intitulé | Prog. | 2011 chiffrage 2013 | 2012 chiffrage 2014 | 2013 chiffrage 2015 | 2014 chiffrage 2016 | 2015 chiffrage 2016 | 2016 chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2281,9 +2213,9 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 |  | 230404 | Provision pour reconstitution des gisements d’hydrocarbures | 190 | 0 | 0 | 0 | so | so | so |
 |  | 200308 | Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement | 172 | 3 | 3 | so | so | so | so |
 |  | 160102 | Abattement de 30 % sur les produits de cession de licences autres que ceux taxés au taux forfaitaire de 16 % | 190 | 1 | 1 | so | so | so | so |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les PLF (fascicules Voies et Moyens, Tome 2). Les derniers chiffrages conus ont été retenus pour les différents dispositifs. Les totaux 2011 à 2013 intègrent les chiffrages des dipositifs successivement éteints en 2013 et 2014.
+- **Source** : Cour des comptes, d’après les PLF (fascicules Voies et Moyens, Tome 2). Les derniers chiffrages conus ont été retenus pour les différents dispositifs. Les totaux 2011 à 2013 intègrent les chiffrages des dipositifs successivement éteints en 2013 et 2014.
+<!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
@@ -2317,10 +2249,8 @@ La Cour avait relevé, au titre des exercices 2011 et 2012, les incertitudes li�
 
 Comme le montre le tableau ci-dessous, les projets de lois de finances initiales ont souffert d’une sous-estimation des ordres de grandeur de la dépense fiscale finalement constatée.
 
-###### Tableau n° 21 : évolution de la dépense fiscale liée au CIR dans les LFI successives
-
 <!-- tableau id=p095-t374 pages=95 -->
-Tableau n° 21 : évolution de la dépense fiscale liée au CIR dans les LFI successives
+- **Titre** : Tableau n° 21 : évolution de la dépense fiscale liée au CIR dans les LFI successives
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2330,9 +2260,9 @@ Tableau n° 21 : évolution de la dépense fiscale liée au CIR dans les LFI suc
 | LFI 2014 |  |  | 3370 | 4050 | 5800 |  |  |
 | LFI 2015 |  |  |  | 3269 | 5550 | 5340 |  |
 | LFI 2016 |  |  |  |  | 5108 | 5270 | 5510 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les fascicules Voies et Moyens, tome 2.
+- **Source** : Cour des comptes d’après les fascicules Voies et Moyens, tome 2.
+<!-- /tableau -->
 
 [^81]: 81 Communication à la commission des finances de l’Assemblée nationale au titre de l’article 58-2 de la LOLF, Rapport sur l’évolution et les conditions de maîtrise du crédit d’impôt recherche (CIR), 265 p., juillet 2013, disponible sur www.ccomptes.fr.
 
@@ -2345,18 +2275,16 @@ La situation s’est toutefois améliorée dans les projets de loi de finances p
 
 La LFI pour 2015 a confirmé les nouveaux ordres de grandeur cible estimés (5,5 Md€), avec toutefois un décalage de millésime, ramenant ainsi la prévision 2013 de 4,05 à 3,26 Md€, et réduisant de 250 M€ celle pour 2014. De tels écarts de prévisions s’expliquent par l’actualisation des données relatives aux créances et aux dépenses fiscales (cf. point c) ci-après). Enfin, la LFI pour 2016 ajuste à la baisse les prévisions de dépenses pour 2014 et 2015. La prévision 2016 s’inscrit, quant à elle, en augmentation régulière par rapport à 2014 et 2015 (cf. point d) ci-après).
 
-###### Tableau n° 22 : évolution des montants de créance et de dépense fiscale du CIR (en M€)
-
 <!-- tableau id=p096-t514 pages=96 -->
-Tableau n° 22 : évolution des montants de créance et de dépense fiscale du CIR (en M€)
+- **Titre** : Tableau n° 22 : évolution des montants de créance et de dépense fiscale du CIR (en M€)
 
 | Année | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Créance fiscale | 4500 | 4700 | 5660 | 5270 | 5570 | 5800 | 5700 | 5900 | nd |
 | Dépense fiscale | 1500 | 6200 | 4900 | 3070 | 3370 | 3269 | 5108 | 5270 | 5510 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des lois de finances et de données de la DGRI et de la DLF.
+- **Source** : Cour des comptes à partir des lois de finances et de données de la DGRI et de la DLF.
+<!-- /tableau -->
 
 [^82]: 82 L’annexe au PLF 2014 a également été enrichie par des précisions méthodologiques relatives à l’indicateur 3.3 du programme 172 « Mesures de l’impact du crédit d’impôt-recherche » et par la création d’un second sous-indicateur.
 
@@ -2379,10 +2307,8 @@ Source : Direction de la législation fiscale.
 
 Les hypothèses suivantes de clés de consommation des créances sont retenues.
 
-###### Tableau n° 24 : Clés de consommation des créances, par millésime
-
 <!-- tableau id=p097-t479 pages=97 -->
-Tableau n° 24 : Clés de consommation des créances, par millésime
+- **Titre** : Tableau n° 24 : Clés de consommation des créances, par millésime
 
 |  |
 | --- |
@@ -2425,10 +2351,8 @@ Par ailleurs, six millésimes de créances ont un impact sur le coût budgétair
 
 Comme pour l’ensemble des mesures fiscales présentées en PLF, le niveau de fiabilité des chiffrages est tributaire de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages ne peuvent intégrer, a priori, ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
 
-###### Tableau n° 25 : chiffrage des dépenses fiscales associées au programme 192 (en M€)
-
 <!-- tableau id=p099-t331 pages=99 -->
-Tableau n° 25 :  chiffrage des dépenses fiscales associées au programme 192 (en M€)
+- **Titre** : Tableau n° 25 :  chiffrage des dépenses fiscales associées au programme 192 (en M€)
 
 | Dispositif | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -2443,9 +2367,9 @@ Tableau n° 25 :  chiffrage des dépenses fiscales associées au programme 192 (
 | Exonération des dividendes perçus par l’associé unique d’une société unipersonnelle d’investissement à risque (SUIR) | ε | ε | ε |
 | Exonération des plus-values de cession : - d’actions ou de parts de sociétés agréées pour la recherche scientifique ou technique - de titres de sociétés financières d’innovation conventionnées | nc | nc | nc |
 | Total | 683 | 833 | 63086 |
-<!-- /tableau -->
 
-Sources : PAP 2015 et RPROG
+- **Source** : PAP 2015 et RPROG
+<!-- /tableau -->
 
 [^86]: 86 Ce chiffrage a été révisé, dans le PLF 2016, à environ 360 M€, soit un montant plus de 40% inférieur au chiffrage du PLF 2015.
 
@@ -2465,10 +2389,8 @@ Par ailleurs, l’ANR a bénéficié, pour renforcer ses capacités de gestion, 
 
 ###### 2. Les sommes engagées depuis 2010 au profit d’actions rattachées à la MIRES
 
-###### Tableau n° 26 : Montants des crédits ouverts au titre des PIA 1 et 2 (périmètre MIRES)
-
 <!-- tableau id=p101-t247 pages=101 -->
-Tableau n° 26 : Montants des crédits ouverts au titre des PIA 1 et 2 (périmètre MIRES)
+- **Titre** : Tableau n° 26 : Montants des crédits ouverts au titre des PIA 1 et 2 (périmètre MIRES)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2498,9 +2420,9 @@ Tableau n° 26 : Montants des crédits ouverts au titre des PIA 1 et 2 (périmè
 |  |  |  |  |  | 5 | 6 |
 | Total PIA | 219 | 219 | 219 | 218 | 273 | 270 |
 | + | 00 | 00 | 00 | 63 | 83 | 44 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le rapport annexé au PLF 2016 (« jaune ») relatif à la mise en œuvre des investissements d’avenir.
+- **Source** : Cour des comptes, d’après le rapport annexé au PLF 2016 (« jaune ») relatif à la mise en œuvre des investissements d’avenir.
+<!-- /tableau -->
 
 ###### 3. Les redéploiements de crédits opérés en 2015 : deux actions nouvelles et une action renforcée
 
@@ -2509,10 +2431,8 @@ Les actions Equipex et Technologies-clés génériques (KETs) ont financé, en 2
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
 
-###### Tableau n° 27 : Redéploiements de crédits PIA (périmètre MIRES)
-
 <!-- tableau id=p102-t200 pages=102 -->
-Tableau n° 27 : Redéploiements de crédits PIA (périmètre MIRES)
+- **Titre** : Tableau n° 27 : Redéploiements de crédits PIA (périmètre MIRES)
 
 |  | Action |  | DC |  | DNC | Redéploiements 2015 › Commentaires |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2520,9 +2440,9 @@ Tableau n° 27 : Redéploiements de crédits PIA (périmètre MIRES)
 | › PIA 2 | Equipex | - - | 15 M€ 30 M€ | - | 1 65 M€ | Vers l'action " Innovation numérique pour l'excellence éducative" Vers l'action "Instituts convergences" |
 | ›› | Instituts convergences |  | 30 M€ |  | 1 65 M€ | En provenance de l'action Equipex |
 | › | Recherche hospitalo-universitaire en santé |  | 240 M€ |  |  | En provenance de l'action "Développement des réseaux à très haut débit" |
-<!-- /tableau -->
 
-Source : MENESR
+- **Source** : MENESR
+<!-- /tableau -->
 
 a) Le lancement de l’action « Innovation numérique pour l’excellence éducative » (51M€)
 
@@ -2635,10 +2555,8 @@ Le protocole d’accord entre l’ et la société Airbus relatif au programme A
 
 Le programme 190 est en charge de la recherche aéronautique et donc initialement du soutien au projet d’A350. Le plan de financement prévoit 1,4 Md€ d’avances remboursables. Les dispositions du protocole du 23 juin 2009 ont été reprises dans une convention passée entre l' et Airbus signée le 31 décembre 2009 et fixant les modalités de versement de l'avance :
 
-###### Tableau n° 29 : crédits de la convention de 2009 -EADS pour le soutien à l’A350
-
 <!-- tableau id=p105-t458 pages=105 -->
-Tableau n° 29 :  crédits de la convention de 2009 -EADS pour le soutien à l’A350
+- **Titre** : Tableau n° 29 :  crédits de la convention de 2009 -EADS pour le soutien à l’A350
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2672,10 +2590,8 @@ C’est ainsi qu’en 2012 et 2013, respectivement 150 M€ et 200 M€ d’avan
 
 La programmation était la suivante, le programme 190 devant, à partir de 2014, financer à nouveau l’A350 :
 
-###### Tableau n° 30 : crédits pour l’A350 en 2013
-
 <!-- tableau id=p107-t236 pages=107 -->
-Tableau n° 30 :  crédits pour l’A350 en 2013
+- **Titre** : Tableau n° 30 :  crédits pour l’A350 en 2013
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2702,10 +2618,8 @@ Les NEB précédentes avaient mentionné la complexité de ce dispositif résult
 
 Le tableau ci-dessous, mis à jour, montre la nouvelle programmation 2015-2016 en AE de 280 M€ et en CP de 540 M€ :
 
-###### Tableau n° 31 : programmation mise à jour des aides à l’A350
-
 <!-- tableau id=p108-t226 pages=108 -->
-Tableau n° 31 : programmation mise à jour des aides à l’A350
+- **Titre** : Tableau n° 31 : programmation mise à jour des aides à l’A350
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2716,9 +2630,9 @@ Tableau n° 31 : programmation mise à jour des aides à l’A350
 | cumul AE** | 70 | 140 | 240 | 490 | 740 | 990 | 1240 | 1270 |  |
 | cumul CP | 0 | 30 | 130 | 280 | 480 | 730 | 1000 | 1270 |  |
 | restes à payer | 70 | 110 | 110 | 210 | 260 | 260 | 240 | 0 |  |
-<!-- /tableau -->
 
-Source : données DRI/CGDD/MEDDE.
+- **Source** : données DRI/CGDD/MEDDE.
+<!-- /tableau -->
 
 ###### V. Un effet de substitution reconnu par tous, mais « plus une question de procédure que de fond »
 
@@ -2780,10 +2694,8 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 
 La France est membre de huit organisations internationales dans le secteur de la recherche. La contribution annuelle la plus importante est portée par le CNES vis-à-vis de l’ESA. Les programmations à moyen terme (PMT) du CNES (programme spatial national et programmes de l’ESA) font l’objet d’une révision biannuelle, présentée pour information en conseil d’administration.
 
-###### Tableau n° 32 : programmes souscrits par la France (actualisation 2014-2025 ; CA du 10 décembre 2015)
-
 <!-- tableau id=p111-t284 pages=111 -->
-Tableau n° 32 : programmes souscrits par la France (actualisation 2014-2025 ; CA du 10 décembre 2015)
+- **Titre** : Tableau n° 32 : programmes souscrits par la France (actualisation 2014-2025 ; CA du 10 décembre 2015)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2811,7 +2723,7 @@ thèmes et secteurs ( M€ ; HT ) M€ % M€ % thèmes et secteurs ( M€ ; HT 
 Marge pour risques et opportunités Marge pour risques et opportunités
 
 <!-- tableau id=p112-t253 pages=112 -->
-\> Total des programmes engagés 651,002 100% 778,075 100% 842,318 96,8% 1 103,318 97,5% 1 103,273 97,1% 1 058,813 96,5% 978,395 95,7% 961,059 95,4%
+- **Titre** : > Total des programmes engagés 651,002 100% 778,075 100% 842,318 96,8% 1 103,318 97,5% 1 103,273 97,1% 1 058,813 96,5% 978,395 95,7% 961,059 95,4%
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2824,9 +2736,9 @@ Marge pour risques et opportunités Marge pour risques et opportunités
 | Augmentation de la dette ESA | - |  |  | 252,700 | 224,845 | 183,813 | 103,395 | 86,059 |
 | Réduction de la dette ESA | -187,333 | -15,957 | -16,943 |  | - | - |  |  |
 | > Dette ESA en fin d'année ( M€ ) | 32,773 | 16,816 | -0,127 | 252,573 | 477,418 | 661,231 | 764,626 | 850,685 |
-<!-- /tableau -->
 
-Source : MENESR
+- **Source** : MENESR
+<!-- /tableau -->
 
 <!-- p. 113 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 113 -->
@@ -2939,19 +2851,17 @@ Source : Données MENESR et NEB MIRES 2014. 2015, données de trésorerie prévi
 
 L’épuisement du potentiel de trésorerie de l’agence, constaté fin 2015, impose désormais une gestion prévisionnelle précise des flux de décaissement. À cet égard, le travail engagé pour la fiabilisation des prévisions de décaissements, sur engagements de millésimes antérieurs à l’année de gestion, apparaît essentiel. Toutefois, les écarts encore observés entre plans de trésorerie votés au budget initial de l’agence, et réalisation en gestion, soulèvent des interrogations quant à la fiabilité des méthodes employées.
 
-###### Tableau n° 33 : écart de trésorerie entre prévision (BI) et réalisation (comptes financiers) en M€
-
 <!-- tableau id=p115-t510 pages=115 -->
-Tableau n° 33 : écart de trésorerie entre prévision (BI) et réalisation (comptes financiers) en M€
+- **Titre** : Tableau n° 33 : écart de trésorerie entre prévision (BI) et réalisation (comptes financiers) en M€
 
 |  | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
 | Prévision au BI du solde de trésorerie 31/12 | 372,81 | 187,93 | 6,32 |
 | Solde de trésorerie définitif au 31/12 (compte financier) | 353,75 | 154,85 | 26,33 |
 | Écart | 19,06 | 33,08 | -20,01 |
-<!-- /tableau -->
 
-Source : données MENESR. Note : en 2015, données de compte financier provisoires.
+- **Source** : données MENESR. Note : en 2015, données de compte financier provisoires.
+<!-- /tableau -->
 
 Le MENESR et le ministère des finances et des comptes publics ont sollicité, début 2015, une mission conjointe de l’inspection générale de l’administration de l’éducation nationale et de la recherche (IGAENR) et du contrôle général économique et financier (CGEFi), pour l’analyse de l’encours d’engagements de l’agence.
 

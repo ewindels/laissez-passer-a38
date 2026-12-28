@@ -263,9 +263,9 @@ En 2022, la hausse des surfaces de 1 % est liée à la réintégration du parc 
 | Bâtiments mesurés par une SUB | 92 000 | 49 millions m² SUB | 92 000 | 46,5 millions m² SUB | 93 800 | 45,9 millions m² SUB | 91 900 | 45,7 millions m² SUB |
 | Terrains mesurés en hectares | 8 000 | 47 000 ha | 8 000 | 49 000 ha | 8 000 | 50 000 ha | 8 000 | 50 615 ha |
 | Total | 100 000 |  | 100 000 |  | 101 000 |  | 99 900 |  |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année.
+- **Source** : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année.
+<!-- /tableau -->
 
 ##### Pour les terrains
 
@@ -273,10 +273,8 @@ La surface totale de terrains non bâtis est au 31 décembre 2020 de près de 4 
 
 L’essentiel est occupé par les établissements publics nationaux, soit 3,8 millions d’hectares (95 %), dont 3,5 millions d’hectares sont des propriétés de l’État. Le parc national de Guyane (1,9 millions ha), l’office national des forêts (1,7 millions ha) et le conservatoire de l’espace littoral et des rivages lacustres (210 000 ha) couvrent la majeure partie de cette superficie.
 
-##### Pour les bâtiments
-
 <!-- tableau id=p011-t610 pages=11 -->
-Pour les bâtiments
+- **Titre** : Pour les bâtiments
 
 | Superficie des bâtiments inventoriés, occupés par l’État, ses opérateurs/établi ssements | 31-déc12 | 31-déc13 | 31-déc14 | 31-déc15 | 31-déc16 | 31-déc17 | 31-déc18 | 31-déc19 | 31-déc20 | 31-déc21 | 31-déc-22 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -294,7 +292,7 @@ Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaq
 De manière globale, les surfaces sont tendanciellement baissières. Ces chiffres doivent néanmoins être analysés avec le périmètre global intéressant l’État en prenant en compte les transferts de biens liés à la décentralisation.
 
 <!-- tableau id=p012-t398 pages=12 -->
-Ces surfaces ventilées par types de bâtiments sont les suivantes :
+- **Titre** : Ces surfaces ventilées par types de bâtiments sont les suivantes :
 
 | Superficie bâtiments inventoriés (État, opérateurs et/ou établissements publics nationaux) par type de biens | 31-déc17 | 31-déc18 | 31-déc19 | 31-déc20 | 31-déc21 | 31-déc-22 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -320,7 +318,7 @@ En 2022, la diminution d’occupation des surfaces de bureaux concerne principal
 <!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique immobilière de l'État DPT 13 -->
 
 <!-- tableau id=p013-t142 pages=13 -->
-Évolution entre 2020 et 2022 des surfaces de bureaux occupées par l’État et les opérateurs :
+- **Titre** : Évolution entre 2020 et 2022 des surfaces de bureaux occupées par l’État et les opérateurs :
 
 | Superficies bureaux occupées par ministère (m²SUB) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total | Occupation 2022 par… › l’État | Occupation 2022 par… › les opérateurs | Occupation 2022 par… › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -338,9 +336,9 @@ En 2022, la diminution d’occupation des surfaces de bureaux concerne principal
 | Multi-occupation | 2 373 813 | 97 907 | 2 471 720 | 2 357 971 | 108 791 | 2 466 762 | 2 591 954 | 104 162 | 2 696 116 |
 | Biens remis au Domaine | 214 480 |  | 214 480 | 218 023 |  | 218 023 | 196 494 |  | 196 494 |
 | Total en m² bâtis SUB | 18 014 014 | 4 081 044 | 22 095 058 | 17 964 130 | 4 968 922 | 22 933 052 | 18 027 239 | 4 330 059 | 22 357 298 |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année (hors biens domaniaux occupés par des tiers hors État et opérateurs, par exemple grands ports maritimes de Marseille et de la Martinique, La Monnaie de Paris…).
+- **Source** : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année (hors biens domaniaux occupés par des tiers hors État et opérateurs, par exemple grands ports maritimes de Marseille et de la Martinique, La Monnaie de Paris…).
+<!-- /tableau -->
 
 L’augmentation en 2021 de la surface de bureaux dans l’inventaire de 872 milliers de m² SUB concerne essentiellement les surfaces de bureaux occupées par les opérateurs sous tutelle des ministères chargés des affaires sociales (fiabilisation des surfaces suivies dans l’inventaire) : agence nationale pour la formation professionnelle des adultes (AFPA) pour 637 milliers de m² et Pôle emploi pour 245 milliers de m².
 
@@ -367,9 +365,9 @@ La valeur comptable du patrimoine immobilier contrôlé par l’État est de 73,
 | Valeur comptable du patrimoine contrôlé | 31-déc12 | 31-déc13 | 31-déc14 | 31-déc15 | 31-déc16 | 31-déc17 | 31-déc18 | 31-déc19 | 31-déc20 | 31-déc21 | 31-déc-22 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | En M€ | 59 064 | 58 568 | 58 425 | 60 910 | 59 988 | 63 124 | 65 213 | 65 716 | 68 214 | 70 330 | 73 327 |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année.
+- **Source** : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année.
+<!-- /tableau -->
 
 Depuis 2016, l’évolution à la hausse de la valeur du parc contrôlé par l’État se concentre essentiellement sur les ministères de la justice, de la transition écologique et de l’intérieur. Au cours de l’année 2018, ont été mis en service : la direction régionale de la police judiciaire de la préfecture de police de Paris (pour 162,5 M€), les établissements pénitentiaires de la santé à Paris (211 M€), d’Aix-Luynes 2 à Aix-en-Provence (120 M€) et des Baumettes 2 à Marseille (117 M€).
 
@@ -401,7 +399,7 @@ En 2022, l’évolution de la valeur des biens contrôlés par l’État se déc
 Les méthodes comptables d’évaluation demeurent hétérogènes conformément au recueil des normes comptables de l’État. Jusqu’au 31 décembre 2017, les biens contrôlés par l’État étaient valorisés au bilan à la valeur vénale pour la majorité d’entre eux. Désormais seuls les bâtiments de bureaux et de logements restent évalués en valeur vénale, les autres biens étant désormais valorisés majoritairement au coût (amorti pour le bâti). Aussi la réévaluation en valeur vénale dont il est fait état supra concerne-t-elle le segment limité du parc immobilier que représentent les bureaux et les logements. Le conseil de normalisation des comptes publics (CNoCP) a depuis poursuivi ses travaux d’homogénéisation des normes comptables d’évaluation des biens immobiliers de l’État, avec l’établissement d’une nouvelle norme conduisant à évaluer au coût les bâtiments de bureaux et de logements. Cette nouvelle norme entrera en vigueur en 2024.
 
 <!-- tableau id=p015-t589 pages=15 -->
-Cette valeur nette comptable se ventile ainsi par ministère :
+- **Titre** : Cette valeur nette comptable se ventile ainsi par ministère :
 
 | Valeur nette comptable du parc immobilier contrôlé par l’État ventilée par ministère | Valeur nette comptable (en M€) › 31/12/2017 | Valeur nette comptable (en M€) › 31/12/2018 | Valeur nette comptable (en M€) › 31/12/2019 | Valeur nette comptable (en M€) › 31/12/2020 | Valeur nette comptable (en M€) › 31/12/2021 | Valeur nette comptable (en M€) › 31/12/2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -417,9 +415,9 @@ Cette valeur nette comptable se ventile ainsi par ministère :
 | Services du premier ministre | 1 356 | 1 325 | 1 420 | 1 377 | 1 336 | 1 502 |
 | Transition écologique | 3 165 | 3 325 | 3 385 | 3 462 | 1 395 | 2 550 |
 | Total | 63 124 | 65 213 | 65 716 | 68 214 | 70 330 | 73 327 |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État REFX au 31 décembre de chaque année.
+- **Source** : inventaire immobilier de l’État REFX au 31 décembre de chaque année.
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Politique immobilière de l'État DPT Présentation stratégique de la politique transversale PLF 2024 -->
@@ -429,7 +427,7 @@ Source : inventaire immobilier de l’État REFX au 31 décembre de chaque ann�
 ##### Évolution du parc occupé par les établissements publics nationaux et/ou opérateurs
 
 <!-- tableau id=p016-t212 pages=16 -->
-Au 31 décembre 2022, ce parc est composé de 57 355 bâtiments et terrains représentant plus de 32 millions de m² de surface utile brute (SUB) et plus de 3,8 millions d’hectares non bâtis.
+- **Titre** : Au 31 décembre 2022, ce parc est composé de 57 355 bâtiments et terrains représentant plus de 32 millions de m² de surface utile brute (SUB) et plus de 3,8 millions d’hectares non bâtis.
 
 | Nature de propriété | m² SUB (bâtiments et autres infrastructures) › 2019 | m² SUB (bâtiments et autres infrastructures) › 2020 | m² SUB (bâtiments et autres infrastructures) › 2021 | m² SUB (bâtiments et autres infrastructures) › 2022 | m² contenance cadastrale (terrains) › 2019 | m² contenance cadastrale (terrains) › 2020 | m² contenance cadastrale (terrains) › 2021 | m² contenance cadastrale (terrains) › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -440,7 +438,7 @@ Au 31 décembre 2022, ce parc est composé de 57 355 bâtiments et terrains rep
 <!-- /tableau -->
 
 <!-- tableau id=p016-t361 pages=16 -->
-Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année
+- **Titre** : Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année
 
 | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › Opérateurs › Parc national de Guyane › Office national des forêts | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2019 › 1,9 millions › 1,7 millions | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2020 › 1,9 millions › 1,7 millions | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2021 › 1,9 millions › 1,7 millions | 2022 › 1,9 millions › 1,7 millions |
 | --- | --- | --- | --- | --- |
@@ -454,9 +452,9 @@ Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaq
 | Parc national du Mercantour | 1 070 | 1 070 | 1 070 | 1 070 |
 | […] | […] | […] | […] |  |
 | Total général | 3,8 millions | 3,8 millions | 3,8 millions | 3,8 millions |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année
+- **Source** : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année
+<!-- /tableau -->
 
 ##### Biens immobiliers figurant au bilan des établissements publics nationaux et/ou opérateurs
 
@@ -478,16 +476,16 @@ Parmi les actifs immobiliers les plus importants, on peut relever la Société d
 En 2022, les universités occupent 12 365 603 m² SUB dont 442 420 m² SUB en multi-occupation.
 
 <!-- tableau id=p017-t226 pages=17 -->
-La propriété de ce patrimoine se répartit comme suit (en SUB) :
+- **Titre** : La propriété de ce patrimoine se répartit comme suit (en SUB) :
 
 | Propriété du parc immobilier occupé par les universités (m² SUB) | État | Collectivités territoriales | Universités | Tiers |
 | --- | --- | --- | --- | --- |
 | 2022 | 9 745 778 | 1 299 733 | 1 065 698 | 254 394 |
 | 2021 | 9 522 805 | 1 286 761 | 421 364 | 540 972 |
 | 2020 | 9 821 606 | 1 398 241 | 397 896 | 314 383 |
-<!-- /tableau -->
 
-Source : comptabilité des établissements publics au 31/12/2022
+- **Source** : comptabilité des établissements publics au 31/12/2022
+<!-- /tableau -->
 
 ##### Dévolution du patrimoine des universités
 
@@ -536,10 +534,8 @@ La connaissance du parc progresse à chaque campagne même si elle reste naturel
 
 Par ailleurs, la DIE a engagé les travaux de refonte de son système d’information immobilier (projet « nouveau socle de gestion ») qui doit conduire à améliorer le processus et les modalités d’actualisation des données de la part des services occupants.
 
-##### Dépenses immobilières de l’État
-
 <!-- tableau id=p018-t598 pages=18 -->
-Dépenses immobilières de l’État
+- **Titre** : Dépenses immobilières de l’État
 
 | Décaissements (en M€) | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -563,7 +559,7 @@ Source de données : Comptabilité générale de l’État (décaissements réa
 ##### Effort d’investissement immobilier de l’État
 
 <!-- tableau id=p019-t170 pages=19 -->
-Entre 2012 et 2022, les dépenses immobilières d’investissement des programmes de l’État évoluent ainsi :
+- **Titre** : Entre 2012 et 2022, les dépenses immobilières d’investissement des programmes de l’État évoluent ainsi :
 
 | Décaissements (en M€) | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,17 +585,15 @@ Source de données : Comptabilité générale de l’État - RAP pour le CAS / 
 
 Le CAS immobilier finance une partie réduite des dépenses relevant des objectifs de la politique immobilière de l’État (hors dépenses immobilières de fonctionnement courant et d’entretien courant). La plupart des ministères financent en effet sur leurs programmes supports des dépenses d’investissement immobilier relevant du propriétaire sur le parc domanial qu’ils occupent. Pour autant, le CAS immobilier, à vocation interministérielle, demeure un vecteur non négligeable à disposition de la direction de l’immobilier de l’État et des préfets de région pour orienter et impulser l’action des acteurs conformément à la politique immobilière de l’État. La proportion du financement de l’investissement porté par le CAS immobilier diminue à mesure de la croissance des dépenses globales d’investissement immobilier de l’État, notamment avec les programmes 348 et 362.
 
-##### Acquisitions immobilières de l’État
-
 <!-- tableau id=p019-t645 pages=19 -->
-Acquisitions immobilières de l’État
+- **Titre** : Acquisitions immobilières de l’État
 
 | Acquisitions immobilières de l’État | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 264 | 300 | 298 | 187 | 204 | 225 |
-<!-- /tableau -->
 
-Source : enquête DIE auprès des services du Domaine.
+- **Source** : enquête DIE auprès des services du Domaine.
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Politique immobilière de l'État DPT Présentation stratégique de la politique transversale PLF 2024 -->
@@ -651,9 +645,9 @@ Source : enquête DIE auprès des services du Domaine.
 | Meurthe-et-Moselle | Nancy | 15/11/2019 | État - Intérieur | 1 |
 | › Rhône | Villefranche-sur-Saône | 13/03/2019 | État - Intérieur | 0,7 |
 | Pyrénées-Atlantiques | Pau | 19/09/2019 | État - Justice | 0,5 |
-<!-- /tableau -->
 
-Source : enquête DIE auprès des services du Domaine.
+- **Source** : enquête DIE auprès des services du Domaine.
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique immobilière de l'État DPT 21 -->
@@ -668,10 +662,8 @@ En 2022, la répartition des acquisitions par ministère en valeur est la suivan
 
 Le ministère de l’intérieur est le ministère pour lequel les montant engagés sont les plus importants (acquisition de réserves foncières, ou encore de bâtiments pour l’implantation de nouveaux commissariats par exemple).
 
-##### Loyers payés par l’État
-
 <!-- tableau id=p021-t642 pages=21 -->
-Loyers payés par l’État
+- **Titre** : Loyers payés par l’État
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -700,7 +692,7 @@ Prises à bail (ou renouvellement de contrat, ou avenant) les plus importantes e
 Il s’agit des prises à bail (ou renouvellement de contrat ou avenant) dont la signature est intervenue entre le 1er janvier et le 31 décembre 2022, par l’État et ses opérateurs, dont le loyer est supérieur à 1 M€ dans la région Île-de-France et à 0,5 M€ hors taxe
 
 <!-- tableau id=p022-t213 pages=22 -->
-dans les autres régions.
+- **Titre** : dans les autres régions.
 
 | Ministère | Date de prise d’effet du bail | Surface louée PAB | Occupation | Loyer annuel actuel HT | Département | Prix au m² |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -724,15 +716,15 @@ dans les autres régions.
 <!-- /tableau -->
 
 <!-- tableau id=p022-t545 pages=22 -->
-Source de données : PAB Web – extraction du 7 juillet 2023.
+- **Titre** : Source de données : PAB Web – extraction du 7 juillet 2023.
 
 | Emphytéoses et baux à construction dont l’État est titulaire | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 155 | 148 | 156 | 154 | 156 | 208 |
 | Valeur comptable, État (M€) | 427 | 393 | 410 | 418 | 469 | 699 |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État REFX.
+- **Source** : inventaire immobilier de l’État REFX.
+<!-- /tableau -->
 
 Les baux emphytéotiques constituent des cessions de droits immobiliers. Le propriétaire délivre le bail à l’État, le titre étant constitutif de droits réels. Pendant la durée du titre, l’État contrôle comptablement le bien (il est à son bilan) mais ne peut céder le bien. Le nombre et le montant des baux emphytéotiques au profit de l’État sont stables sur les trois dernières années.
 
@@ -777,14 +769,14 @@ En 2023, compte tenu des résultats de cette première phase, la DIE a relancé 
 ##### Nombre et type de biens cédés
 
 <!-- tableau id=p024-t212 pages=24 -->
-En 2022, 661 biens ont été cédés pour un prix de vente moyen de 307 110 € (282 602 € en 2021).
+- **Titre** : En 2022, 661 biens ont été cédés pour un prix de vente moyen de 307 110 € (282 602 € en 2021).
 
 | Cessions (flux) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 1 044 | 1 040 | 944 | 687 | 655 | 704 | 567 | 688 | 661 |
-<!-- /tableau -->
 
-Source : outil de suivi des cessions.
+- **Source** : outil de suivi des cessions.
+<!-- /tableau -->
 
 En 2022, la répartition en nombre de biens cédés, par typologie d’actif est la suivante :
 
@@ -807,9 +799,9 @@ En 2022, le prix de vente moyen est de 307 110 € (282 558 € en 2021, 170
 | Valeur des biens cédés (montant des actes de cession signés) en flux | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Valeur des biens cédés (M€) | 450 | 574 | 533 | 357 | 240 | 625 | 97 | 194 | 203 |
-<!-- /tableau -->
 
-Source : outil de suivi des cessions.
+- **Source** : outil de suivi des cessions.
+<!-- /tableau -->
 
 Le tableau ci-après présente l’évolution du produit des cessions constatée dans les actes entre 2014 et 2022, incluant les cessions exceptionnelles dont la prévision tant sur la date que sur le montant est souvent complexe à établir avec précision (en M€) :
 
@@ -823,7 +815,7 @@ Source : outil de suivi des cessions.
 Source : outil de suivi des cessions.
 
 <!-- tableau id=p026-t417 pages=26 -->
-La répartition des cessions par type de biens (en valeur de cessions) au 6 janvier 2023 est la suivante :
+- **Titre** : La répartition des cessions par type de biens (en valeur de cessions) au 6 janvier 2023 est la suivante :
 
 | Nature du bien | 2020 › Nombre de biens cédés | 2020 › Somme des prix de vente (M€) | 2021 › Nombre de biens cédés | 2021 › Somme des prix de vente (M€) | 2022 › Nombre de biens cédés | 2022 › Somme des prix de vente M(€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -835,12 +827,12 @@ La répartition des cessions par type de biens (en valeur de cessions) au 6 janv
 | Bâtiments d’enseignement ou de sport | 4 | 1,2 |  |  | - | - |
 | Cultes & monuments | - | - | 1 | 0,001 | 2 | 0,6 |
 | Total général | 296 | 110,9 | 688 | 194,4 | 661 | 203 |
+
+- **Source** : outil de suivi des cessions au 6 janvier 2023.
 <!-- /tableau -->
 
-Source : outil de suivi des cessions au 6 janvier 2023.
-
 <!-- tableau id=p026-t633 pages=26 -->
-Les cessions 2022 dont les montants sont supérieurs à 2 M€, hors cession à l’étranger, sont indiquées ci-dessous :
+- **Titre** : Les cessions 2022 dont les montants sont supérieurs à 2 M€, hors cession à l’étranger, sont indiquées ci-dessous :
 
 | Département | Commune | Ministère occupant | Prix de cession (€) |
 | --- | --- | --- | --- |
@@ -862,7 +854,7 @@ En 2022, la répartition du parc immobilier cédé par l’État par ministère 
 Source : outil de suivi des cessions.
 
 <!-- tableau id=p027-t428 pages=27 -->
-Du 1er janvier 2017 au 31 décembre 2022, la répartition du parc immobilier cédé par l’État par administration occupante (en euros) est la suivante :
+- **Titre** : Du 1er janvier 2017 au 31 décembre 2022, la répartition du parc immobilier cédé par l’État par administration occupante (en euros) est la suivante :
 
 | Administration occupante (€) | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -892,17 +884,15 @@ Source de données : outil de suivi des cessions au 1er juillet 2022.
 
 En 2022, le montant des cessions en Île-de-France représente plus de 50 % du montant des cessions enregistrées sur tout le territoire. À elle seule, la cession la plus importante, l’Hôtel du timbre à Paris, constitue 39 % des produits de cession de l’année.
 
-##### Produits de cessions encaissés
-
 <!-- tableau id=p028-t536 pages=28 -->
-Produits de cessions encaissés
+- **Titre** : Produits de cessions encaissés
 
 | Encaissements des cessions des droits réels immobiliers de l’État | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Encaissements en M€ | 821 | 395 | 475 | 502 | 598 | 514 | 391 | 506 | 609 | 559 | 339 | 256 | 613 | 158 | 194 | 157 |
-<!-- /tableau -->
 
-Source : comptabilité de l’État.
+- **Source** : comptabilité de l’État.
+<!-- /tableau -->
 
 Les deux cessions exceptionnelles réalisées en 2019 mises à part, et malgré une légère hausse de 4 % en 2022, la baisse tendancielle des produits de cessions constatée depuis 2015 se poursuit. Cette tendance est globalement liée à la diminution du nombre de biens vendus ainsi qu’à la diminution du prix de vente moyen, dans le contexte de la pandémie et des tendances baissières générales de l’immobilier.
 
@@ -926,7 +916,7 @@ Pour l’année 2022, l’État a cédé cinq fonciers disponibles situés en r�
 Ces emprises permettent la réalisation de près de 13 300 logements, dont plus de 9 900 sociaux. L’effort financier consenti par l’État à l’occasion de ces cessions s’élève sur la période 2013-2021 au total à 248 M€ (montant total des décotes constatées, situation au 31 décembre 2022), pour un produit de cession de plus de 17 M€.
 
 <!-- tableau id=p029-t604 pages=29-31 -->
-À fin 2022, les biens de l’État cédés en faveur du logement social avec décote sont les suivants :
+- **Titre** : À fin 2022, les biens de l’État cédés en faveur du logement social avec décote sont les suivants :
 
 | Département | Ville | Date de cession | Service occupant | Opérateur social | Nb de logements programmé s (dont sociaux) | Programme prévisionnel | Valeur vénale (€) | Décote et déductions (€) | Prix de cession (€) | taux global de décote (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,7 +982,7 @@ Logements financés à l’aide d’un prêt locatif aidé d’intégration (PLA
 <!-- entete-page: 32 Politique immobilière de l'État DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 <!-- tableau id=p032-t154 pages=32 -->
-Les taux moyens de décote des biens oscillent entre 2014 à 2022 de la manière suivante (2013 étant non significatif) :
+- **Titre** : Les taux moyens de décote des biens oscillent entre 2014 à 2022 de la manière suivante (2013 étant non significatif) :
 
 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1000,7 +990,7 @@ Les taux moyens de décote des biens oscillent entre 2014 à 2022 de la manière
 <!-- /tableau -->
 
 <!-- tableau id=p032-t441 pages=32 -->
-Les montants en millions d’euros de décote des biens sont les suivants entre 2013 et 2022 :
+- **Titre** : Les montants en millions d’euros de décote des biens sont les suivants entre 2013 et 2022 :
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,9 +1097,9 @@ Par ailleurs, la DIE a engagé la diversification des moyens de valorisation du 
 | Valorisations par des baux à très long terme (bail emphytéotique, bail à construction...) au profit de tiers (biens domaniaux) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 766 | 789 | 751 | 761 | 755 | 746 |
-<!-- /tableau -->
 
-Source : Inventaire immobilier de l’État.
+- **Source** : Inventaire immobilier de l’État.
+<!-- /tableau -->
 
 Les baux emphytéotiques figurant dans le tableau ci-dessus ne sont pas représentatifs de la nouvelle orientation en matière de valorisation du parc immobilier de l’État. Très divers et souvent anciennes, certaines emphytéoses correspondent notamment à des biens confiés à des organismes du logement social (plus de 150 baux) tenus en contrepartie de réserver une part de leurs logements à des agents de l’État. Près de 300 baux emphytéotiques sont de type maritime, permettant ainsi de valoriser le patrimoine côtier en Guyane.
 
@@ -1128,9 +1118,9 @@ Entre 2020 et 2022, le montant total des redevances domaniales a progressé de 1
 | CAS immobilier | 94 | 103 | 98 |
 | Pour le compte de tiers | 375 | 342 | 399 |
 | Total : | 661 | 646 | 731 |
-<!-- /tableau -->
 
-Source : comptabilité de l’État.
+- **Source** : comptabilité de l’État.
+<!-- /tableau -->
 
 Le graphique ci-après compare par année les produits des redevances encaissées sur le CAS« Gestion du patrimoine immobilier de l’État » prévus en loi de finances initiale et encaissés à la fin août de chaque année, ainsi qu’à l’exécution annuelle :
 
@@ -1144,7 +1134,7 @@ Au 31 août 2023, le CAS comptabilise en recettes 78,78 M€ de produits de red
 Parmi les redevances encaissées sur le CAS immobilier en 2021, les plus importantes concernent notamment une convention d’occupation temporaire à l’arsenal de Toulon pour un montant de 2,4 M€, une concession de plage à la Croisette à Cannes pour un montant de 1,3 M€, ou encore une autorisation d’occupation temporaire sur l’île de Chatou (Yvelines) pour 1,1 M€.
 
 <!-- tableau id=p037-t326 pages=37 -->
-S’agissant des redevances encaissées sur le budget général, leur répartition est la suivante :
+- **Titre** : S’agissant des redevances encaissées sur le budget général, leur répartition est la suivante :
 
 | Principales redevances domaniales encaissées (flux) sur le budget général en M€ | 2022 |
 | --- | --- |
@@ -1153,9 +1143,9 @@ S’agissant des redevances encaissées sur le budget général, leur répartiti
 | Droits de passage exploitants télécoms | 1,1 |
 | Énergie hydraulique | 194 |
 | Personnels de l’État logés sur le domaine privé | 1,3 |
-<!-- /tableau -->
 
-Source : comptabilité de l’État.
+- **Source** : comptabilité de l’État.
+<!-- /tableau -->
 
 Enfin, parmi les 399 M€ de redevances encaissées pour le compte de tiers, 370 M€ correspondent aux concessions autoroutières, reversées au profit de l’agence de financement des infrastructures de transport de France.
 
@@ -1290,7 +1280,7 @@ Au global, la DIE pilote :
 ##### Structures de gouvernance
 
 <!-- tableau id=p041-t185 pages=41 -->
-Le tableau ci-après récapitule la gouvernance au niveau central :
+- **Titre** : Le tableau ci-après récapitule la gouvernance au niveau central :
 
 | Nom | Rôle | Présidence et composition | Texte |
 | --- | --- | --- | --- |
@@ -1336,7 +1326,7 @@ Au cours de l’année 2021, le cadre méthodologique d’élaboration du SPSI p
 ##### Schémas pluriannuels de stratégie immobilière ministériels
 
 <!-- tableau id=p043-t183 pages=43 -->
-Le tableau ci-dessous présente, pour chaque ministère, l’état d’avancement de son SPSI d’administration centrale :
+- **Titre** : Le tableau ci-dessous présente, pour chaque ministère, l’état d’avancement de son SPSI d’administration centrale :
 
 | Ministères | Statut du SPSI d’administration centrale | Observations |
 | --- | --- | --- |
@@ -1568,7 +1558,7 @@ La circulaire du premier ministre du 24 juillet 2018 relative à l’organisatio
 Pour produire tous leurs effets, ces opérations de regroupement doivent être optimisées en termes de densification, faciliter la mutualisation des services communs (accueil, personnel d’entretien, salle de réunion…) et générer des économies substantielles, notamment en matière d’énergie.
 
 <!-- tableau id=p051-t372 pages=51 -->
-La surface des biens multi-occupés par plusieurs services de l’État est en proportion croissante au sein de son parc immobilier.
+- **Titre** : La surface des biens multi-occupés par plusieurs services de l’État est en proportion croissante au sein de son parc immobilier.
 
 | Surface utile brute (m²) des biens multi-occupés (tous biens y compris bureaux, logement, bâtiments techniques…) par les services de l’État | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1635,14 +1625,14 @@ Un sursaut est cependant constaté en 2022 résultant principalement de l’actu
 | Densification des espaces de bureaux (SUB par poste de travail) | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
 | m² SUB/poste | 24,57 | 23,37 | 24,54 | 24,76 |
-<!-- /tableau -->
 
-Sources : les informations sont extraites du référentiel technique (RT. Cet outil s’appuie sur les données socles de l’inventaire du parc immobilier de l’État et de ses opérateurs, suivies dans l’inventaire immobilier de l’État.
+- **Source** : les informations sont extraites du référentiel technique (RT. Cet outil s’appuie sur les données socles de l’inventaire du parc immobilier de l’État et de ses opérateurs, suivies dans l’inventaire immobilier de l’État.
+<!-- /tableau -->
 
 La direction de l’immobilier de l’État exploite ainsi les données de l’inventaire ainsi que celles du RT conjointement pour calculer la moyenne du rendement d’occupation des surfaces (nombre de m² de SUB par poste de travail). La SUB correspond à la surface horizontale disponible et dégagée de toute emprise située à l’intérieur des locaux, de laquelle sont déduits les éléments structuraux (poteaux, murs extérieurs, gaines techniques, circulations verticales), les locaux techniques hors combles et sous-sols (chauffage, ventilation, poste électrique, commutateur téléphonique).
 
 <!-- tableau id=p053-t406 pages=53 -->
-Le périmètre retenu prend en compte l’occupation des surfaces par les services de l’État (hors établissements publics et opérateurs) en propriété ou en location.
+- **Titre** : Le périmètre retenu prend en compte l’occupation des surfaces par les services de l’État (hors établissements publics et opérateurs) en propriété ou en location.
 
 | Bilan de l’occupation des surfaces occupées par l’État par ministère (en m² de SUB par poste de travail) | 2021 SUB/Postes de travail | 2022 SUB/Postes de travail |
 | --- | --- | --- |
@@ -1658,9 +1648,9 @@ Le périmètre retenu prend en compte l’occupation des surfaces par les servic
 | Multi-occupants | 25,74 | 26,25 |
 | Services du premier ministre | 26,81 | 27,29 |
 | Affaires sociales - Travail | 23,54 | 23,89 |
-<!-- /tableau -->
 
-Source : OAD fin 2022.
+- **Source** : OAD fin 2022.
+<!-- /tableau -->
 
 Périmètre : Bureaux, Hors étranger et hors biens remis au Domaine, État + MO, SUB > 0, Postes de travail > 0.
 
@@ -1680,7 +1670,7 @@ L’objectif est de couvrir l’ensemble des biens immobiliers domaniaux utilis�
 Par ailleurs, les premières CDU conclues entre 2010 et 2014 par l’État propriétaire avec les administrations occupantes sont arrivées à expiration ses dernières années (les CDU étant conclues pour 9 ans pour une grande majorité d’entre elles). Depuis fin 2018, les utilisateurs des biens domaniaux sont donc constamment mis à contribution par la direction de l’immobilier de l’État et les services du Domaine afin de renouveler les CDU arrivées à terme et éviter ainsi de nombreuses occupations sans titre au sein des immeubles appartenant à l’État.
 
 <!-- tableau id=p054-t308 pages=54 -->
-Déploiement des conventions d’utilisation par ministère au 31 décembre 2022
+- **Titre** : Déploiement des conventions d’utilisation par ministère au 31 décembre 2022
 
 | Ministère | Surfaces non couvertes par une CDU (antérieurement affectées ou remises aux administrations) | Surfaces couvertes par une CDU (signée et enregistrée dans l’inventaire immobilier) | Total des surfaces | % |
 | --- | --- | --- | --- | --- |
@@ -1696,9 +1686,9 @@ Déploiement des conventions d’utilisation par ministère au 31 décembre 2022
 | Sociaux | 1 | 598 | 599 | 99,83 |
 | Services du premier ministre | 22 | 120 | 142 | 84,51 |
 | Multi-occupants / divers | 3 | 1 236 | 1 239 | 99,76 |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État REFX
+- **Source** : inventaire immobilier de l’État REFX
+<!-- /tableau -->
 
 À partir d’un modèle de CDU adapté, élaboré avec la direction de l’immobilier de l’État, suite à l’arrêté du 06/11/2018 modifié relatif au modèle de convention d’utilisation, le ministère de l’Europe et des affaires étrangères a lancé dès 2019 une campagne générale d’établissement des CDU pour le parc immobilier à l’étranger. Au 31 décembre 2022, 87,88 % des surfaces louées relatives aux biens situés à l’étranger sont intégrées à une CDU en cours de validité, soit 1 987 surfaces louées sur un total de 2 261.
 
@@ -1757,7 +1747,7 @@ Les biens immeubles et terrains domaniaux inoccupés détenus par l’État et s
 - les biens vacants et sans maître devenus propriété de l’État qui n’ont jamais été mis à disposition d’un occupant.
 
 <!-- tableau id=p056-t722 pages=56 -->
-Au 31 décembre 2022, 3 247 sites comportaient des biens remis au Domaine et/ou des biens vacants et sans maître.
+- **Titre** : Au 31 décembre 2022, 3 247 sites comportaient des biens remis au Domaine et/ou des biens vacants et sans maître.
 
 | Biens remis au Domaine | 31/08/2019 | 31/12/2020 | 31/12/2021 | 31/12/2022 |
 | --- | --- | --- | --- | --- |
@@ -1768,7 +1758,7 @@ Au 31 décembre 2022, 3 247 sites comportaient des biens remis au Domaine et/ou
 <!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique immobilière de l'État DPT 57 -->
 
 <!-- tableau id=p057-t154 pages=57 -->
-Le rapport entre le total des surfaces de bureaux remis au Domaine depuis 36 mois et plus et le total des surfaces de bureaux remis au Domaine à la fin de chaque exercice est le suivant :
+- **Titre** : Le rapport entre le total des surfaces de bureaux remis au Domaine depuis 36 mois et plus et le total des surfaces de bureaux remis au Domaine à la fin de chaque exercice est le suivant :
 
 | Réduction du stock de bureaux remis au Domaine - Surfaces de bureaux remis au Domaine, non réutilisés depuis 36 mois ou plus | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1916,7 +1906,7 @@ Au-delà de ces actions d’ores et déjà engagées, la transition énergétiqu
 La performance énergétique d’un bâtiment est évaluée par son niveau de consommation d’énergie (en kWh d’énergie finale qui correspond à la consommation affichée sur la facture). Cette consommation concerne tous les usages (chauffage, refroidissement, éclairage, eau chaude sanitaire, bureautique…).
 
 <!-- tableau id=p061-t516 pages=61 -->
-Enfin, la DIE positionne résolument la densification des surfaces comme un levier majeur d’atteinte des objectifs de sobriété environnementale attendus à l’échelle du parc immobilier de l’État.
+- **Titre** : Enfin, la DIE positionne résolument la densification des surfaces comme un levier majeur d’atteinte des objectifs de sobriété environnementale attendus à l’échelle du parc immobilier de l’État.
 
 | Évolution de la consommation énergétique (État et opérateurs) | juillet 2016 | juillet 2017 | juillet 2018 | Juillet 2020 | Juillet 2021 | Juillet 2022 | Juillet 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1943,9 +1933,9 @@ Néanmoins, la performance constatée entre 2022 et 2023 (passage de 172 KWh/an/
 | Chauffage Climatisation | 45,5 | 44,2 | 48,4 | 72,6 |
 | Autres énergies | 13,5 | 11,8 | 10,2 | 23,1 |
 | TOTAL | 687,0 | 675 | 690,6 | 850,2 |
-<!-- /tableau -->
 
-Source : comptabilité générale de l’État. Données exprimées en euros, donc sujettes aux variations des prix de l’énergie.
+- **Source** : comptabilité générale de l’État. Données exprimées en euros, donc sujettes aux variations des prix de l’énergie.
+<!-- /tableau -->
 
 A contrario, la très forte variation des prix de l’énergie sur la période rend complexe l’interprétation de la dépense sur ces postes, du point de vue des variations de la consommation.
 
@@ -2035,7 +2025,7 @@ En fin d’année 2020, l’ensemble des porteurs de projets sélectionnés avai
 <!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique immobilière de l'État DPT 65 -->
 
 <!-- tableau id=p065-t142 pages=65 -->
-En juillet 2023, l’état d’avancement des projets est le suivant :
+- **Titre** : En juillet 2023, l’état d’avancement des projets est le suivant :
 
 | Projets | Labellisations | Travaux immobiliers engagés |
 | --- | --- | --- |
@@ -2241,7 +2231,7 @@ Ces démarches s’inscrivent dans l’action plus globale de professionnalisati
 En 2022, une collection « immobilier » a été créée sur la plateforme de formation en ligne interministérielle Mentor déployée par la DGAFP. La DIE a mis en ligne fin 2022 une première formation : MOOC RT OAD module basé sur les outils « référentiel technique » et « outils d’aide aux diagnostics » qui sont essentiels pour les ministères pour élaborer leur stratégie immobilière. D’autres e-formations sont en cours de conception en 2023, dont une sur les fondamentaux de la politique immobilière de l’État et une sur la transition énergétique en collaboration avec le ministère de la transition écologique.
 
 <!-- tableau id=p071-t441 pages=71 -->
-Les effectifs dédiés à l’immobilier de l’État sont les suivants :
+- **Titre** : Les effectifs dédiés à l’immobilier de l’État sont les suivants :
 
 |  | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2015 › ETPT | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2015 › M€ | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2016 › ETPT | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2016 › M€ | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2017 › ETPT | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2017 › M€ | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2018 › ETPT | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2018 › M€ | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2019 › ETPT | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2019 › M€ | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2020 › ETPT | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2020 › M€ | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2021 › ETPT | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2021 › M€ | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2022 › ETPT | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › 2022 › M€ | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › LFI 2023 › ETPT | Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État › LFI 2023 › M€ | PLF 2024 › ETPT | PLF 2024 › M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2249,9 +2239,9 @@ Les effectifs dédiés à l’immobilier de l’État sont les suivants :
 | B | 3272 | 191 | 3300 | 191 | 3470 | 169 | 3 594 | 218 | 3 831 | 214 | 3890 | 231 | 4278 | 250 | 4313 | 259 | 4594 | 282 | 4535 | 282 |
 | C | 5758 | 253 | 5787 | 255 | 5554 | 232 | 5 354 | 266 | 5 182 | 245 | 4960 | 252 | 5111 | 254 | 5224 | 261 | 4937 | 251 | 5236 | 269 |
 | Total | 11987 | 680 | 12110 | 686 | 11613 | 595 | 11 904 | 738 | 12 174 | 701 | 11938 | 751 | 13021 | 813 | 13193 | 833 | 13533 | 883 | 13879 | 911 |
-<!-- /tableau -->
 
-Source : enquête réalisée au second semestre 2023 auprès des responsables de programme.
+- **Source** : enquête réalisée au second semestre 2023 auprès des responsables de programme.
+<!-- /tableau -->
 
 Les données ne comprennent pas les réponses du ministère de l’intérieur pour le programme 161.
 
@@ -2496,7 +2486,7 @@ P155 Conception, gestion et évaluation des politiques de l'emploi et du travail
 #### Optimisation de l'occupation de l'immobilier de bureau
 
 <!-- tableau id=p080-t338 pages=80 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2556,7 +2546,7 @@ Parallèlement, le ratio d’entretien courant par mètre carré de surface util
 #### Efficience de la gestion immobilière
 
 <!-- tableau id=p081-t539 pages=81 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2664,7 +2654,7 @@ En ce qui concerne les services déconcentrés, le ratio prévisionnel 2024 rela
 #### Qualité de la gestion immobilière
 
 <!-- tableau id=p083-t733 pages=83 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2729,7 +2719,7 @@ Les prévisions pour l’année 2024 sont fondées selon les établissements, so
 #### Efficience immobilière
 
 <!-- tableau id=p085-t421 pages=85 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2839,7 +2829,7 @@ Il convient de préciser que les calculs de ces 2 ratios intègrent les revalori
 #### Efficience de la gestion immobilière
 
 <!-- tableau id=p087-t404 pages=87 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2898,7 +2888,7 @@ Globalement, le ratio entretien lourd/SUB continuera d’augmenter au cours du t
 #### Efficience de la gestion immobilière
 
 <!-- tableau id=p088-t617 pages=88 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2946,7 +2936,7 @@ Dans le cadre du plan de sobriété énergétique, de nouveaux projets sont envi
 #### Efficience de la gestion immobilière
 
 <!-- tableau id=p089-t475 pages=89 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2996,7 +2986,7 @@ Les récentes réflexions sur la rationalisation des sites occupés pourrait per
 #### Indicateur PAP 12211 non rattaché à un objectif PAP
 
 <!-- tableau id=p090-t405 pages=90 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3043,7 +3033,7 @@ Les ratios indiqués pour 2022 et 2023 ne prennent pas en compte le potentiel d�
 #### Efficience de la gestion immobilière
 
 <!-- tableau id=p091-t332 pages=91 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3086,7 +3076,7 @@ Enfin, les dépenses d’entretien lourd, imputées sur le CAS « Gestion du pa
 #### Efficience immobilière du site de Balard
 
 <!-- tableau id=p092-t230 pages=92 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3114,7 +3104,7 @@ Les opérations de densification des espaces sur le site de Balard conduisent à
 #### Efficience de la gestion immobilière
 
 <!-- tableau id=p092-t613 pages=92 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3167,7 +3157,7 @@ La cible du ratio SUB/poste de travail (PDT) pour les ARS qui est stable en 2021
 #### Efficience de la fonction immobilière
 
 <!-- tableau id=p093-t679 pages=93 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3245,7 +3235,7 @@ Le taux d’écart budgétaire s’explique par la mise en œuvre de dispositifs
 #### Respect des délais et des coûts des grands projets d'infrastructure
 
 <!-- tableau id=p095-t523 pages=95 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3287,7 +3277,7 @@ Les crédits de paiement du plan de charge du service, ayant évolué de 1 Md�
 #### Qualité de la maîtrise d'ouvrage État
 
 <!-- tableau id=p096-t303 pages=96 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3319,7 +3309,7 @@ L’indicateur 1.3 mesure la qualité de la maîtrise d’ouvrage déléguée à
 #### Respect des coûts et des délais des grands projets immobiliers
 
 <!-- tableau id=p096-t674 pages=96 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3397,7 +3387,7 @@ en mois
 (1)
 
 <!-- tableau id=p097-t616 pages=97 -->
-(3)
+- **Titre** : (3)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3455,7 +3445,7 @@ Le taux d’écart calendaire judiciaire pour 2023 passe de 18.25 % à 23.65 %
 Les cibles 2024, 2025 et 2026 évoluent uniquement du fait du changement du périmètre d’opérations prises en compte dans le calcul suite à la livraison de certaines des opérations.
 
 <!-- tableau id=p099-t196 pages=99 -->
-Immobilier pénitentiaire
+- **Titre** : Immobilier pénitentiaire
 
 |  | Coût prévisionnel € TTC (1) | Coût révisé € TTC (2) | [ (2) - (1) ] / (1) | Durée prévisionnell e en mois (3) | Durée révisée en mois (4) | [ (4) - (3) ] / (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3515,7 +3505,7 @@ Les cibles 2024, 2025 et 2026 évoluent uniquement du fait du changement du pér
 #### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
 <!-- tableau id=p102-t209 pages=102 -->
-Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3640,7 +3630,7 @@ Le programme 104 contribue à la politique transversale à travers son opérateu
 #### PROGRAMME P303 – Immigration et asile
 
 <!-- tableau id=p106-t490 pages=106 -->
-Mission : Immigration, asile et intégration Responsable du programme : Eric JALON, Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : Eric JALON, Directeur général des étrangers en France
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3692,7 +3682,7 @@ Par ailleurs, les travaux de sécurisation des CRA doivent se poursuivre en 2024
 #### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p107-t703 pages=107 -->
-Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3848,7 +3838,7 @@ Accompagnant les travaux relatifs à la convergence des régions 21 vers les ré
 #### PROGRAMME P161 – Sécurité civile
 
 <!-- tableau id=p112-t237 pages=112 -->
-Mission : Sécurités Responsable du programme : Julien MARION, Directeur général de la sécurité civile et de la gestion des crises
+- **Titre** : Mission : Sécurités Responsable du programme : Julien MARION, Directeur général de la sécurité civile et de la gestion des crises
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3937,7 +3927,7 @@ L’effectif immobilier au sein de la DGSCGC est stable et se compose d’un ing
 #### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p114-t190 pages=114 -->
-Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4063,7 +4053,7 @@ La prévision de crédits pour le PLF 2024 s’élève à 737,8 M€ en AE et 4
 #### PROGRAMME P207 – Sécurité et éducation routières
 
 <!-- tableau id=p117-t190 pages=117 -->
-Mission : Sécurités Responsable du programme : Florence GUILLAUME, Déléguée à la sécurité routière
+- **Titre** : Mission : Sécurités Responsable du programme : Florence GUILLAUME, Déléguée à la sécurité routière
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4156,7 +4146,7 @@ Ces crédits devraient permettre de :
 #### PROGRAMME P232 – Vie politique
 
 <!-- tableau id=p119-t190 pages=119 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4186,7 +4176,7 @@ Compte tenu de la structure et de la taille de la Commission, aucun emploi n’e
 #### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p120-t190 pages=120 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4251,7 +4241,7 @@ La mise en œuvre du décret éco-tertiaire dans les bâtiments assujettis a ét
 #### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p122-t190 pages=122 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4330,7 +4320,7 @@ Les emplois du programme 354 relatifs à la politique immobilière de l’État 
 #### PROGRAMME P138 – Emploi outre-mer
 
 <!-- tableau id=p124-t528 pages=124 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4561,7 +4551,7 @@ Ces projets devraient être complétés par un projet d’envergure équivalent 
 #### PROGRAMME P215 – Conduite et pilotage des politiques de l'agriculture
 
 <!-- tableau id=p130-t287 pages=130 -->
-Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Cécile BIGOT-DEKEYZER, Secrétaire générale
+- **Titre** : Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Cécile BIGOT-DEKEYZER, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4685,7 +4675,7 @@ Les opérations immobilières conduites jusqu’alors, bien que nécessaires, n�
 #### PROGRAMME P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- tableau id=p133-t224 pages=133 -->
-Mission : Anciens combattants, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
+- **Titre** : Mission : Anciens combattants, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4745,7 +4735,7 @@ Par rapport à la ressource LFI, le programme présente une sous-exécution en 2
 #### PROGRAMME P144 – Environnement et prospective de la politique de défense
 
 <!-- tableau id=p134-t615 pages=134 -->
-Mission : Défense Responsable du programme : Alice RUFO, Directrice générale des relations internationales et de la stratégie
+- **Titre** : Mission : Défense Responsable du programme : Alice RUFO, Directrice générale des relations internationales et de la stratégie
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4828,7 +4818,7 @@ Par rapport à la ressource LFI, le programme présente une sous-exécution en 2
 #### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p136-t395 pages=136 -->
-Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4911,7 +4901,7 @@ Par rapport à la ressource LFI, le programme présente une sur-exécution en 20
 #### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p138-t503 pages=138 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5009,7 +4999,7 @@ Enfin, l’effort sur la transition énergétique sera de 69 M€ en AE et 27 
 #### PROGRAMME P146 – Équipement des forces
 
 <!-- tableau id=p141-t712 pages=141 -->
-Mission : Défense Responsable du programme : Général d'armée Thierry BURKHARD / Emmanuel CHIVA, Chef d'état-major des armées / Délégué général pour l'armement
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée Thierry BURKHARD / Emmanuel CHIVA, Chef d'état-major des armées / Délégué général pour l'armement
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5084,7 +5074,7 @@ Par rapport à la ressource LFI, le programme présente une sous-exécution en 2
 #### PROGRAMME P175 – Patrimoines
 
 <!-- tableau id=p143-t190 pages=143 -->
-Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
+- **Titre** : Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5128,7 +5118,7 @@ Pour ce qui est des briques « Musées », « Autres opérateurs » et « M
 #### PROGRAMME P131 – Création
 
 <!-- tableau id=p144-t274 pages=144 -->
-Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
+- **Titre** : Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5176,7 +5166,7 @@ Les projets ainsi financés sont notamment :
 #### PROGRAMME P224 – Soutien aux politiques du ministère de la culture
 
 <!-- tableau id=p145-t349 pages=145 -->
-Mission : Culture Responsable du programme : Aude ACCARY-BONNERY, Secrétaire générale adjointe
+- **Titre** : Mission : Culture Responsable du programme : Aude ACCARY-BONNERY, Secrétaire générale adjointe
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5218,7 +5208,7 @@ Ces augmentations constatées en 2023 seront financées à hauteur de 3,7 M€,
 #### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p146-t488 pages=146 -->
-Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
+- **Titre** : Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5305,7 +5295,7 @@ Le programme 334 ne supporte que marginalement des dépenses immobilières. Les 
 #### PROGRAMME P126 – Conseil économique, social et environnemental
 
 <!-- tableau id=p148-t587 pages=148 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Thierry BEAUDET, Président du Conseil économique, social et environnemental
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Thierry BEAUDET, Président du Conseil économique, social et environnemental
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5386,7 +5376,7 @@ Les emplois dédiés à la fonction immobilière ont évolué en 2022 à travers
 #### PROGRAMME P164 – Cour des comptes et autres juridictions financières
 
 <!-- tableau id=p150-t708 pages=150 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Pierre MOSCOVICI, Premier président de la Cour des comptes
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Pierre MOSCOVICI, Premier président de la Cour des comptes
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5470,7 +5460,7 @@ S’agissant des emplois mobilisés, 34 ETPT sont recensés pour la gestion imm
 #### PROGRAMME P165 – Conseil d'État et autres juridictions administratives
 
 <!-- tableau id=p153-t264 pages=153 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Didier-Roland TABUTEAU, Vice-président du Conseil d'État
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Didier-Roland TABUTEAU, Vice-président du Conseil d'État
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5555,7 +5545,7 @@ L’évolution des emplois et des crédits de masse salariale liés aux fonction
 #### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p155-t190 pages=155 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5649,7 +5639,7 @@ Les dépenses de personnel consacrées à la mise en œuvre de la politique immo
 #### PROGRAMME P308 – Protection des droits et libertés
 
 <!-- tableau id=p158-t190 pages=158 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5717,7 +5707,7 @@ Les emplois dédiés à la fonction immobilière restent stables.
 #### PROGRAMME P203 – Infrastructures et services de transports
 
 <!-- tableau id=p159-t641 pages=159 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Thierry COQUIL, Directeur général des infrastructures, des transports et des mobilités
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Thierry COQUIL, Directeur général des infrastructures, des transports et des mobilités
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5778,7 +5768,7 @@ Par ailleurs, VNF continue de se faire accompagner par la société OXAND pour l
 #### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
 <!-- tableau id=p161-t411 pages=161 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5884,7 +5874,7 @@ Le programme 159 ne participe pas directement à la politique immobilière de l�
 #### PROGRAMME P181 – Prévention des risques
 
 <!-- tableau id=p164-t354 pages=164 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6004,7 +5994,7 @@ Le programme 197 contribue à la politique transversale à travers son opérateu
 #### PROGRAMME P613 – Soutien aux prestations de l'aviation civile
 
 <!-- tableau id=p168-t190 pages=168 -->
-Mission : Contrôle et exploitation aériens Responsable du programme : Aline PILLAN, Secrétaire générale de la direction générale de l'aviation civile
+- **Titre** : Mission : Contrôle et exploitation aériens Responsable du programme : Aline PILLAN, Secrétaire générale de la direction générale de l'aviation civile
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6109,7 +6099,7 @@ Concernant le SNIA, l’année 2022 n’est pas marquée par une évolution sens
 #### PROGRAMME P134 – Développement des entreprises et régulations
 
 <!-- tableau id=p170-t488 pages=170 -->
-Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
+- **Titre** : Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6178,7 +6168,7 @@ Les effectifs sont stables et ne connaîtront pas d’évolution majeure.
 #### PROGRAMME P220 – Statistiques et études économiques
 
 <!-- tableau id=p172-t251 pages=172 -->
-Mission : Économie Responsable du programme : Jean-Luc TAVERNIER, Directeur général de l'Insee
+- **Titre** : Mission : Économie Responsable du programme : Jean-Luc TAVERNIER, Directeur général de l'Insee
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6210,7 +6200,7 @@ Le maintien des effectifs (96 ETP) sur la période se justifie par la nécessit
 #### PROGRAMME P156 – Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- tableau id=p173-t209 pages=173 -->
-Mission : Gestion des finances publiques Responsable du programme : Jérôme FOURNEL, Directeur général des finances publiques
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Jérôme FOURNEL, Directeur général des finances publiques
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6275,7 +6265,7 @@ Enfin, la DGFiP a réalisé son bilan de ses émissions de gaz à effet de ser
 #### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p175-t190 pages=175 -->
-Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6370,7 +6360,7 @@ Les effectifs sont stables.
 #### PROGRAMME P302 – Facilitation et sécurisation des échanges
 
 <!-- tableau id=p177-t619 pages=177 -->
-Mission : Gestion des finances publiques Responsable du programme : Isabelle BRAUN-LEMAIRE, Directrice générale des douanes et droits indirects
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Isabelle BRAUN-LEMAIRE, Directrice générale des douanes et droits indirects
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6511,7 +6501,7 @@ Par ailleurs, l’ENSAI, implantée à Bruz (35), bénéficie d’un bâtiment d
 #### PROGRAMME P723 – Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- tableau id=p181-t592 pages=181 -->
-Mission : Gestion du patrimoine immobilier de l'État Responsable du programme : Alain RESPLANDY-BERNARD, Directeur de l'immobilier de l’État
+- **Titre** : Mission : Gestion du patrimoine immobilier de l'État Responsable du programme : Alain RESPLANDY-BERNARD, Directeur de l'immobilier de l’État
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6564,7 +6554,7 @@ Le programme ne participe pas directement à la politique immobilière de l’É
 #### PROGRAMME P348 – Performance et résilience des bâtiments de l'Etat et de ses opérateurs
 
 <!-- tableau id=p183-t393 pages=183 -->
-Mission : Transformation et fonction publiques Responsable du programme : Alain Resplandy-Bernard, Directeur de l'immobilier de l'Etat
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : Alain Resplandy-Bernard, Directeur de l'immobilier de l'Etat
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6577,7 +6567,7 @@ Mission : Transformation et fonction publiques Responsable du programme : Alain 
 #### PROGRAMME P362 – Écologie
 
 <!-- tableau id=p183-t629 pages=183 -->
-Mission : Plan de relance Responsable du programme : Laurent PICHARD, Sous-directeur à la direction du budget
+- **Titre** : Mission : Plan de relance Responsable du programme : Laurent PICHARD, Sous-directeur à la direction du budget
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6609,7 +6599,7 @@ Il s’agit également de répondre aux objectifs traditionnels de la politique 
 #### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p184-t359 pages=184 -->
-Mission : Justice Responsable du programme : Paul HUBER, Directeur des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Paul HUBER, Directeur des services judiciaires
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6701,7 +6691,7 @@ Ainsi, le nombre d’ ETPT dédiés au soutien immobilier est en constante augm
 #### PROGRAMME P107 – Administration pénitentiaire
 
 <!-- tableau id=p187-t276 pages=187 -->
-Mission : Justice Responsable du programme : Laurent RIDEL, Directeur de l'administration pénitentiaire
+- **Titre** : Mission : Justice Responsable du programme : Laurent RIDEL, Directeur de l'administration pénitentiaire
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6768,7 +6758,7 @@ Ainsi, l’enveloppe budgétaire nécessaire pour couvrir le besoin pour le prog
 #### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p189-t524 pages=189 -->
-Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6823,7 +6813,7 @@ Enfin, les conditions de santé et de sécurité au travail (SST) restent une pr
 #### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
 <!-- tableau id=p191-t420 pages=191 -->
-Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6873,7 +6863,7 @@ Au global, le besoin sur les briques immobilières propriétaire et occupant s�
 #### PROGRAMME P214 – Soutien de la politique de l'éducation nationale
 
 <!-- tableau id=p192-t646 pages=192 -->
-Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7035,7 +7025,7 @@ En 2023, la programmation du nombre d’emplois consacrés à cet aspect progres
 #### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p197-t326 pages=197 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7660,7 +7650,7 @@ Les trois objectifs de performance retenus dans le cadre du programme assurent l
 #### PROGRAMME P124 – Conduite et soutien des politiques sanitaires et sociales
 
 <!-- tableau id=p215-t330 pages=215 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8205,7 +8195,7 @@ Affaires étrangères
 |  | 2021 | 43 335 066 | 294 433 | 5 280 668 | 7 118 495 | 56 028 663 |
 |  | 2022 | 43 554 569 | 257 121 | 5 265 543 | 7 302 530 | 56 379 763 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». *** Multi-occupation par l’État : bien dont au moins l’un des occupants est un service de l’État.
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». *** Multi-occupation par l’État : bien dont au moins l’un des occupants est un service de l’État.
 <!-- /tableau -->
 
 <!-- p. 228 -->
@@ -8513,7 +8503,7 @@ Les opérateurs de l’État occupent majoritairement des surfaces qui sont la p
 |  | 2021 | 19 412 541 | 7 504 359 | 2 065 646 | 3 432 125 | 32 414 671 |
 |  | 2022 | 19 317 101 | 7 819 774 | 2 107 768 | 3 456 822 | 32 701 465 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville » ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics » *** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville » ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics » *** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
 <!-- /tableau -->
 
 <!-- p. 236 -->
@@ -8524,7 +8514,7 @@ VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 Les surfaces occupées par les opérateurs de l’État sont majoritairement propriété de l’État (59  %) et sont principalement situées en France (98 % dont 96 % en France métropolitaine et 2 % en Outre-mer).
 
 <!-- tableau id=p236-t580 pages=236-238 -->
-Les régions Île-de-France et Auvergne-Rhône-Alpes concentrent 36 % du parc immobilier occupé par les opérateurs de l’État.
+- **Titre** : Les régions Île-de-France et Auvergne-Rhône-Alpes concentrent 36 % du parc immobilier occupé par les opérateurs de l’État.
 
 | Région | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8830,7 +8820,7 @@ Le parc immobilier de type « bureau » est principalement occupé par le mini
 |  | 2021 | 12 651 673 | 65 188 | 2 575 130 | 2 672 138 | 17 964 130 |
 |  | 2022 | 12 676 490 | 72 570 | 2 538 279 | 2 739 900 | 18 027 239 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». *** Multi-occupation par l’État : bien dont au moins l’un des occupants est un service de l’État.
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». *** Multi-occupation par l’État : bien dont au moins l’un des occupants est un service de l’État.
 <!-- /tableau -->
 
 <!-- p. 243 -->
@@ -8842,7 +8832,7 @@ Le parc immobilier de type « bureau » est principalement occupé par le mini
 VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 
 <!-- tableau id=p244-t200 pages=244-246 -->
-Plus du quart du parc immobilier de type « bureau » occupé par l’État est situé en Île-de-France (28 %).
+- **Titre** : Plus du quart du parc immobilier de type « bureau » occupé par l’État est situé en Île-de-France (28 %).
 
 | Région | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9066,9 +9056,8 @@ Le parc immobilier de type « bureau » est majoritairement occupé par les op
 |  | 2021 | 1 060 250 | 2 138 080 | 191 902 | 1 578 690 | 4 968 921 |
 |  | 2022 | 1 020 054 | 1 514 737 | 240 417 | 1 554 852 | 4 330 059 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
-
-*** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
+- **Note** : *** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
 <!-- /tableau -->
 
 <!-- p. 248 -->

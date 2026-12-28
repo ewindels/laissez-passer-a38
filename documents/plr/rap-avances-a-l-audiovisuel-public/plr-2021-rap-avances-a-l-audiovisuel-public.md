@@ -202,7 +202,7 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 ##### Indicateur 1.1 : Audiences de France Télévisions (P841)
 
 <!-- tableau id=p009-t319 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -215,7 +215,7 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 ##### Indicateur 2.1 : Audience des antennes de Radio France (P843)
 
 <!-- tableau id=p009-t516 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -315,7 +315,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 3 719 020 269 | 3 719 020 269 |  |
 | Total Exécution | 3 719 020 269 | 3 719 020 269 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -507,7 +507,7 @@ Dans ce contexte d’ambitions réaffirmées dans un cadre économique très con
 #### 1.1 – Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p019-t334 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -529,7 +529,7 @@ Source des données : France Télévisions.
 #### 1.2 – Qualité des programmes de fiction et d'information
 
 <!-- tableau id=p019-t557 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -553,7 +553,7 @@ Le chiffre annuel correspond à la moyenne des moyennes des différentes offres 
 Source des données  : Harris et IFOP.
 
 <!-- tableau id=p020-t178 pages=20 -->
-Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
+- **Titre** : Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Réalisation | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -569,7 +569,7 @@ Nombre d’heures de fiction diffusées sur France 2 France 3, France 4, France 
 Source des données : rapports d’exécution du cahier des charges de France Télévisions.
 
 <!-- tableau id=p020-t368 pages=20 -->
-Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d'œuvres audiovisuelles européennes et d'expression originale française
+- **Titre** : Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d'œuvres audiovisuelles européennes et d'expression originale française
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Réalisation | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -583,7 +583,7 @@ Mode de calcu l : dépenses réglementaires consacrées à la production d’œu
 Source des données : France Télévisions.
 
 <!-- tableau id=p020-t523 pages=20 -->
-Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
+- **Titre** : Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
 
 |  | Unité | 2017 Réalisatio n | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Réalisation | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,7 +664,7 @@ Il est à noter que le maintien d’un niveau élevé de confiance envers l’of
 #### 2.1 – Audiences de France Télévisions
 
 <!-- tableau id=p022-t516 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -708,7 +708,7 @@ Mode de calcul : Taux de couverture mensuelle 4 écrans. Ce nouvel indicateur la
 Source des données  : Médiamétrie et France Télévisions. Base population France entière
 
 <!-- tableau id=p023-t250 pages=23 -->
-Indicateur de suivi 2-1-2 : Structure de l'audience de France Télévisions par tranche d'âge
+- **Titre** : Indicateur de suivi 2-1-2 : Structure de l'audience de France Télévisions par tranche d'âge
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Réalisation | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -799,7 +799,7 @@ En lien avec la transformation des usages numériques, le trafic mobile de Franc
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p025-t232 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -819,7 +819,7 @@ Source des données : France Télévisions.
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p025-t482 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -831,7 +831,7 @@ Commentaires techniques
 Mode de calcul : Somme des lignes « publicité et parrainage », autres recettes, résultat des autres activités du compte de résultat métier, retraité des recettes affectées qui trouvent une contrepartie dans les charges de France Télévisions et ne peuvent être considérées comme des ressources propres.
 
 <!-- tableau id=p025-t636 pages=25 -->
-Source des données : France Télévisions
+- **Titre** : Source des données : France Télévisions
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Réalisation | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -852,7 +852,7 @@ Source des données : France Télévisions
 #### 3.3 – Résultat net
 
 <!-- tableau id=p026-t171 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -907,10 +907,8 @@ Dans ce contexte, France Télévisions a préservé une exploitation équilibré
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p028-t263 pages=28 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -922,10 +920,8 @@ Dans ce contexte, France Télévisions a préservé une exploitation équilibré
 | Total des AE consommées |  | 2 421 053 594 | 2 421 053 594 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t451 pages=28 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -942,10 +938,8 @@ Dans ce contexte, France Télévisions a préservé une exploitation équilibré
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p029-t189 pages=29 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -955,10 +949,8 @@ Dans ce contexte, France Télévisions a préservé une exploitation équilibré
 | Total des AE consommées 2 481 865 294 |  |  |  | 2 481 865 294 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t336 pages=29 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -968,10 +960,8 @@ Dans ce contexte, France Télévisions a préservé une exploitation équilibré
 | Total des CP consommés 2 481 865 294 |  |  |  | 2 481 865 294 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p029-t556 pages=29 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -980,7 +970,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 2 421 053 594 |  |  | 2 421 053 594 |  |
 | Total* | 2 481 865 294 | 2 421 053 594 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 | 2 421 053 594 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -1000,10 +990,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p030-t406 pages=30 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p030-t406 pages=30 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2020 | Chiffrage initial 2021 | Chiffrage actualisé 2021 |
 | --- | --- | --- | --- |
@@ -1021,10 +1010,8 @@ Il est à noter que les six entités de l'audiovisuel public sont exonérées du
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p031-t258 pages=31 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1036,7 +1023,7 @@ Il est à noter que les six entités de l'audiovisuel public sont exonérées du
 | Total des crédits consommés |  | 0 | 2 421 053 594 | 2 421 053 594 | 0 | 2 421 053 594 | 2 421 053 594 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 La loi de finances 2022 est le quatrième exercice de mise en œuvre de la transformation de l’audiovisuel public à l’horizon 2022, dont les grands déterminants ont été rendus publics par le gouvernement à l’été 2018.
@@ -1175,10 +1162,8 @@ La trésorerie du groupe (175,8 M€) augmente de 8,7 M€ sur 12 mois contre 
 
 ##### Compte de résultat métier de France Télévisions
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p035-t592 pages=35 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1190,10 +1175,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 36 -->
 <!-- entete-page: 36 France Télévisions Programme n° 841 Justification au premier euro PLR 2021 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p036-t164 pages=36 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -1203,10 +1186,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2021 sur engagements 2021 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p036-t407 pages=36 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1230,10 +1211,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – France Télévisions
-
 <!-- tableau id=p037-t213 pages=37 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – France Télévisions
+- **Titre** : ACTION 01 – France Télévisions
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,10 +1220,8 @@ ACTION 01 – France Télévisions
 | + | Réalisation |  | 2 421 053 594 | 2 421 053 594 |  | 2 421 053 594 | 2 421 053 594 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t384 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1327,7 +1304,7 @@ La dotation publique allouée à ARTE France en 2021 s’élève à 278,3 M€ 
 #### 1.1 – Part des investissements dans les programmes dans les dépenses totales
 
 <!-- tableau id=p042-t334 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1341,7 +1318,7 @@ Commentaires techniques
 Le montant total des investissements programmes est comparé au total des dépenses hors coûts de diffusion et hors contribution à ARTE GEIE. Par ailleurs, le budget d’ARTE GEIE (financé à parité par ARTE France et ARTE Deutschland) intègre aussi le financement de programmes.
 
 <!-- tableau id=p042-t520 pages=42 -->
-Indicateur de suivi 1-1-1 : engagement de production d'œuvres audiovisuelles, cinématographiques et multimédias européennes
+- **Titre** : Indicateur de suivi 1-1-1 : engagement de production d'œuvres audiovisuelles, cinématographiques et multimédias européennes
 
 |  | 2016 Réalisatio n | 2017 Réalisatio n | 2018 Réalisatio n | 2019 Réalisatio n | 2020 Réalisatio n | 2021 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1359,7 +1336,7 @@ Total des productions européennes hors acquisitions et productions non europée
 #### 1.2 – Volume horaire de programmes inédits engagés par ARTE France
 
 <!-- tableau id=p042-t720 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1401,7 +1378,7 @@ ARTE France préserve en 2021, grâce au soutien de l’État, la trajectoire de
 #### 2.1 – Audiences linéaire et non linéaire
 
 <!-- tableau id=p044-t237 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1440,7 +1417,7 @@ L’intérêt du public pour des programmes culturels de qualité s’est accent
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p045-t232 pages=45 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1459,7 +1436,7 @@ Frais généraux : ils correspondent aux dépenses de services communs et d’a
 Sources des données : ARTE France, arrêté prévisionnel des comptes 2021.
 
 <!-- tableau id=p045-t418 pages=45 -->
-Indicateur de suivi n°3-1-1 : Équivalents temps plein (ETP) :
+- **Titre** : Indicateur de suivi n°3-1-1 : Équivalents temps plein (ETP) :
 
 |  | 2018 › Réalisation | 2019 › Réalisation | 2020 › Réalisation | 2021 › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1485,10 +1462,8 @@ Les charges de personnel d’ARTE France s’établissent à 22,6 M€ en 2021,
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p046-t263 pages=46 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1500,10 +1475,8 @@ Les charges de personnel d’ARTE France s’établissent à 22,6 M€ en 2021,
 | Total des AE consommées |  | 279 047 063 | 279 047 063 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t451 pages=46 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1520,10 +1493,8 @@ Les charges de personnel d’ARTE France s’établissent à 22,6 M€ en 2021,
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p047-t189 pages=47 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1533,10 +1504,8 @@ Les charges de personnel d’ARTE France s’établissent à 22,6 M€ en 2021,
 | Total des AE consommées 281 109 563 |  |  |  | 281 109 563 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t336 pages=47 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1546,10 +1515,8 @@ Les charges de personnel d’ARTE France s’établissent à 22,6 M€ en 2021,
 | Total des CP consommés 281 109 563 |  |  |  | 281 109 563 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p047-t556 pages=47 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1558,7 +1525,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 279 047 063 |  |  | 279 047 063 |  |
 | Total* | 281 109 563 | 279 047 063 | 279 047 063 | 281 109 563 | 279 047 063 | 279 047 063 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1568,10 +1535,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p048-t258 pages=48 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,7 +1548,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total des crédits consommés |  | 0 | 279 047 063 | 279 047 063 | 0 | 279 047 063 | 279 047 063 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 ##### I - Synthèse de l’activité 2021
@@ -1620,10 +1585,8 @@ Le tableau budgétaire et les comptes sociaux 2021 seront définitivement approu
 <!-- p. 53 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Programme n° 842 ARTE France 53 -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p053-t436 pages=53 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1635,10 +1598,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 54 -->
 <!-- entete-page: 54 ARTE France Programme n° 842 Justification au premier euro PLR 2021 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p054-t164 pages=54 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -1648,10 +1609,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2021 sur engagements 2021 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p054-t407 pages=54 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1675,10 +1634,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – ARTE France
-
 <!-- tableau id=p055-t213 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – ARTE France
+- **Titre** : ACTION 01 – ARTE France
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1686,10 +1643,8 @@ ACTION 01 – ARTE France
 | + | Réalisation |  | 279 047 063 | 279 047 063 |  | 279 047 063 | 279 047 063 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t384 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1794,7 +1749,7 @@ Note : les éléments présentés ci-après sont issus des comptes provisoires 2
 #### 1.1 – Proposer une offre radiophonique et culturelle de service public
 
 <!-- tableau id=p060-t334 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1814,7 +1769,7 @@ Source des données : Yacast
 #### 1.2 – Nombre d'évènements produits à la Maison de la radio
 
 <!-- tableau id=p060-t598 pages=60 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1872,7 +1827,7 @@ Ces résultats illustrent le statut de média public de référence et d’acteu
 #### 2.1 – Audience des antennes de Radio France
 
 <!-- tableau id=p062-t237 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1896,7 +1851,7 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126
 #### 2.2 – Audience des offres numériques
 
 <!-- tableau id=p062-t582 pages=62 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1922,7 +1877,7 @@ Sources des données : OJD pour les visites, Médiamétrie pour les podcasts, AT
 #### 2.3 – Fréquentation des évènements produits à la Maison de la radio
 
 <!-- tableau id=p063-t171 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1983,7 +1938,7 @@ Avec plus de 15 millions d’auditeurs quotidiens et près de 264 millions de vi
 #### 3.1 – Charges de personnel
 
 <!-- tableau id=p064-t590 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2006,7 +1961,7 @@ Source des données  : Radio France, comptes 2019 et 2020, Budget Initial 2021 e
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p065-t171 pages=65 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2026,7 +1981,7 @@ Source des données  : Radio France, comptes 2019 et 2020, Budget Initial 2021 e
 #### 3.3 – Evolution du résultat net
 
 <!-- tableau id=p065-t399 pages=65 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2095,10 +2050,8 @@ Les dépenses de fonctionnement (achats et charges externes) sont en économie, 
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p067-t263 pages=67 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -2110,10 +2063,8 @@ Les dépenses de fonctionnement (achats et charges externes) sont en économie, 
 | Total des AE consommées |  | 591 434 670 | 591 434 670 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p067-t451 pages=67 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -2130,10 +2081,8 @@ Les dépenses de fonctionnement (achats et charges externes) sont en économie, 
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p068-t189 pages=68 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -2143,10 +2092,8 @@ Les dépenses de fonctionnement (achats et charges externes) sont en économie, 
 | Total des AE consommées 599 602 670 |  |  |  | 599 602 670 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t336 pages=68 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -2156,10 +2103,8 @@ Les dépenses de fonctionnement (achats et charges externes) sont en économie, 
 | Total des CP consommés 599 602 670 |  |  |  | 599 602 670 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p068-t556 pages=68 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2168,7 +2113,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 591 434 670 |  |  | 591 434 670 |  |
 | Total* | 599 602 670 | 591 434 670 | 591 434 670 | 599 602 670 | 591 434 670 | 591 434 670 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -2178,10 +2123,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p069-t258 pages=69 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2193,7 +2136,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total des crédits consommés |  | 0 | 591 434 670 | 591 434 670 | 0 | 591 434 670 | 591 434 670 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 En 2021, les concours publics versés à Radio France se sont élevés à 579,4  M€ HT (591,4 M€ TTC) en diminution de 8 M€ HT par rapport à 2020 (-1,4 %). Ils sont composés d’une dotation de fonctionnement de 569,4  M€ HT et d’une dotation d’investissement de 10 M€ HT consacrée au financement du programme de réhabilitation de la Maison de la Radio et de la Musique.
@@ -2295,10 +2238,8 @@ Les principales données financières issues des comptes 2021 (non arrêtés à 
 <!-- p. 72 -->
 <!-- entete-page: 72 Radio France Programme n° 843 Justification au premier euro PLR 2021 -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p072-t624 pages=72 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2310,10 +2251,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 73 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Programme n° 843 Radio France 73 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p073-t164 pages=73 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -2323,10 +2262,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2021 sur engagements 2021 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p073-t407 pages=73 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2350,10 +2287,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Radio France
-
 <!-- tableau id=p074-t213 pages=74 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Radio France
+- **Titre** : ACTION 01 – Radio France
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2361,10 +2296,8 @@ ACTION 01 – Radio France
 | + | Réalisation |  | 591 434 670 | 591 434 670 |  | 591 434 670 | 591 434 670 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t384 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2455,7 +2388,7 @@ Note : Sont présentées ci-après les données prévisionnelles d’arrêté de
 #### 1.1 – Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p078-t334 pages=78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2473,7 +2406,7 @@ Source des données : France Médias Monde.
 #### 1.2 – Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence
 
 <!-- tableau id=p078-t535 pages=78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2548,7 +2481,7 @@ A noter que la partie des données liées au Soudan n’a pu être actualisée e
 #### 2.1 – Volume de contacts pour France Médias Monde (audience linéaire et numérique)
 
 <!-- tableau id=p080-t232 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2576,7 +2509,7 @@ Source des données pour l’empreinte numérique :
 L’empreinte numérique prend en compte : les visiteurs uniques sur les environnements propres (fixes ou mobiles) de FMM, la couverture Youtube (nombre de personnes atteintes chaque semaine par au moins un contenu de FMM), la couverture Facebook (nombre de personnes atteintes chaque semaine par au moins un des contenus FMM), la couverture estimée pour les contenus de FMM sur Twitter, les visiteurs uniques des contenus de FMM diffusés par les partenaires de syndication (MSN…).
 
 <!-- tableau id=p080-t603 pages=80 -->
-Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
+- **Titre** : Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
 
 | Notoriété totale – Populations leaders d’opinion | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2618,7 +2551,7 @@ Sources des données :
 #### 2.2 – Audience linéaire
 
 <!-- tableau id=p081-t390 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2653,7 +2586,7 @@ En 2020, FMM a fait évoluer sa méthodologie en matière de quantification glob
 <!-- entete-page: 82 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2021 -->
 
 <!-- tableau id=p082-t134 pages=82 -->
-Indicateur de suivi 2-2-1 : suivi des audiences linéaires par zone stratégique et par média
+- **Titre** : Indicateur de suivi 2-2-1 : suivi des audiences linéaires par zone stratégique et par média
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2671,7 +2604,7 @@ Indicateur de suivi 2-2-1 : suivi des audiences linéaires par zone stratégique
 #### 2.3 – Audience des offres numériques
 
 <!-- tableau id=p082-t384 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2692,7 +2625,7 @@ Source des données : Digital Analytix de ComScore jusqu’en Septembre 2017, de
 Indicateur de suivi 2-3-1-Consommation des contenus délinéarisé sur tous les environnements de FMM tant internes qu’externes
 
 <!-- tableau id=p082-t667 pages=82 -->
-{plateformes, réseaux sociaux, etc.)
+- **Titre** : {plateformes, réseaux sociaux, etc.)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2801,7 +2734,7 @@ Enfin, France Médias Monde attire en 2021 de nouveaux abonnés sur les réseaux
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p085-t656 pages=85 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2822,7 +2755,7 @@ Tout comme pour les effectifs, les charges de personnel prennent en compte I’i
 Source des données : France Médias Monde
 
 <!-- tableau id=p086-t206 pages=86 -->
-Indicateur de suivi 3-1-1 : Nombre d'ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-1-1 : Nombre d'ETP permanents et non permanents
 
 |  |  | 2018 | 2019 | 2020 | 2021 | Cible 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2844,7 +2777,7 @@ Sources de données : France Médias Monde
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p086-t448 pages=86 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2871,7 +2804,7 @@ Source des données : France Médias Monde.
 #### 3.3 – Résultat net
 
 <!-- tableau id=p087-t171 pages=87 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2924,10 +2857,8 @@ L’amélioration de 2,7 M€ par rapport à la perte prévue dans le budget po
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p089-t263 pages=89 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -2939,10 +2870,8 @@ L’amélioration de 2,7 M€ par rapport à la perte prévue dans le budget po
 | Total des AE consommées |  | 259 997 750 | 259 997 750 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t451 pages=89 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -2959,10 +2888,8 @@ L’amélioration de 2,7 M€ par rapport à la perte prévue dans le budget po
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p090-t189 pages=90 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -2972,10 +2899,8 @@ L’amélioration de 2,7 M€ par rapport à la perte prévue dans le budget po
 | Total des AE consommées 260 508 150 |  |  |  | 260 508 150 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p090-t336 pages=90 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -2985,10 +2910,8 @@ L’amélioration de 2,7 M€ par rapport à la perte prévue dans le budget po
 | Total des CP consommés 260 508 150 |  |  |  | 260 508 150 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p090-t556 pages=90 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2997,7 +2920,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 259 997 750 |  |  | 259 997 750 |  |
 | Total* | 260 508 150 | 259 997 750 | 259 997 750 | 260 508 150 | 259 997 750 | 259 997 750 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 91 -->
@@ -3007,10 +2930,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p091-t258 pages=91 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3022,7 +2943,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total des crédits consommés |  | 0 | 259 997 750 | 259 997 750 | 0 | 259 997 750 | 259 997 750 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 ##### 1 / L’activité en 2021 : contexte et faits marquants
@@ -3153,10 +3074,8 @@ Au-delà du résultat opérationnel positif de 2,8 M€ réalisé en 2021, en d
 
 - Le non assujettissement de FMM en 2021 à l’impôt sur les sociétés permettant une économie de 0,5 M€ versus 2020.
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p095-t630 pages=95 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3168,10 +3087,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 96 -->
 <!-- entete-page: 96 France Médias Monde Programme n° 844 Justification au premier euro PLR 2021 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p096-t164 pages=96 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -3181,10 +3098,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2021 sur engagements 2021 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p096-t407 pages=96 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3208,10 +3123,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – France Médias Monde
-
 <!-- tableau id=p097-t213 pages=97 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – France Médias Monde
+- **Titre** : ACTION 01 – France Médias Monde
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3219,10 +3132,8 @@ ACTION 01 – France Médias Monde
 | + | Réalisation |  | 259 997 750 | 259 997 750 |  | 259 997 750 | 259 997 750 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p097-t384 pages=97 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3305,7 +3216,7 @@ Note : Sont présentées ci-après les données prévisionnelles d’arrêté de
 #### 1.1 – Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p102-t321 pages=102 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3327,7 +3238,7 @@ Source des données  : INA.
 #### 1.2 – Nombre de vidéos vues en ligne par le grand public
 
 <!-- tableau id=p102-t535 pages=102 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3416,7 +3327,7 @@ Le développement de la présence des contenus INA sur Facebook (699 millions de
 #### 2.1 – Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p105-t232 pages=105 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3459,7 +3370,7 @@ Le taux d’insertion professionnelle pour l’année 2021 atteint 84,1% pour l�
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p106-t237 pages=106 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3480,7 +3391,7 @@ Mode de calcul :
 Source des données  : INA, arrêté prévisionnel des comptes 2021.
 
 <!-- tableau id=p106-t442 pages=106 -->
-Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non permanents
 
 |  | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3493,7 +3404,7 @@ Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non permanents
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p106-t606 pages=106 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3507,7 +3418,7 @@ Précisions méthodologiques
 Mode de calcul : Recettes commerciales totales de l’INA
 
 <!-- tableau id=p106-t748 pages=106 -->
-Source des données  : INA, rapports d’exécution du COM4,  rapports de gestion des exercices clôturés pour les réalisations 2015-2019, arrêté prévisionnel des comptes 2021.
+- **Titre** : Source des données  : INA, rapports d’exécution du COM4,  rapports de gestion des exercices clôturés pour les réalisations 2015-2019, arrêté prévisionnel des comptes 2021.
 
 |  | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisatio n 2020 | Réalisation 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3566,10 +3477,8 @@ L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit à
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p109-t263 pages=109 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -3581,10 +3490,8 @@ L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit à
 | Total des AE consommées |  | 89 738 042 | 89 738 042 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p109-t451 pages=109 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -3601,10 +3508,8 @@ L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit à
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p110-t189 pages=110 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -3614,10 +3519,8 @@ L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit à
 | Total des AE consommées 88 185 942 |  |  |  | 88 185 942 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p110-t336 pages=110 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -3627,10 +3530,8 @@ L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit à
 | Total des CP consommés 88 185 942 |  |  |  | 88 185 942 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p110-t556 pages=110 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3639,7 +3540,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 89 738 042 |  |  | 89 738 042 |  |
 | Total* | 88 185 942 | 89 738 042 | 89 738 042 | 88 185 942 | 89 738 042 | 89 738 042 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 111 -->
@@ -3649,10 +3550,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p111-t258 pages=111 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3664,7 +3563,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total des crédits consommés |  | 0 | 89 738 042 | 89 738 042 | 0 | 89 738 042 | 89 738 042 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 En 2021, l’INA a souhaité faire évoluer son organisation interne afin de la mettre en cohérence avec les priorités stratégiques définies dans son COM5, développer la transversalité au sein de l’établissement et accompagner l’évolution des modes de travail.
@@ -3821,10 +3720,8 @@ Au 31 décembre 2021, la trésorerie de l’établissement s’établit à 10,3�
 <!-- p. 117 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 117 -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p117-t164 pages=117 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3836,10 +3733,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 118 -->
 <!-- entete-page: 118 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLR 2021 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p118-t164 pages=118 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -3849,10 +3744,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2021 sur engagements 2021 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p118-t407 pages=118 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3876,10 +3769,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Institut national de l'audiovisuel
-
 <!-- tableau id=p119-t213 pages=119 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Institut national de l'audiovisuel
+- **Titre** : ACTION 01 – Institut national de l'audiovisuel
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3887,10 +3778,8 @@ ACTION 01 – Institut national de l'audiovisuel
 | + | Réalisation |  | 89 738 042 | 89 738 042 |  | 89 738 042 | 89 738 042 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p119-t384 pages=119 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3961,7 +3850,7 @@ En 2019, dans le cadre de la contribution à l’effort de redressement des fina
 #### 1.1 – Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p124-t329 pages=124 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4000,7 +3889,7 @@ En 2021, en dépit de la diminution de ses recettes propres (publicitaires et de
 #### 2.1 – Audience réelle
 
 <!-- tableau id=p125-t340 pages=125 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4030,7 +3919,7 @@ Asie – BARC
 <!-- entete-page: 126 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLR 2021 -->
 
 <!-- tableau id=p126-t134 pages=126 -->
-Indicateur de suivi 2-1-1 : notoriété totale
+- **Titre** : Indicateur de suivi 2-1-1 : notoriété totale
 
 | Notoriété totale | Unité | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4053,7 +3942,7 @@ Le pourcentage de notoriété totale est obtenu en divisant le nombre de répond
 #### 2.2 – Audience des offres numériques
 
 <!-- tableau id=p126-t444 pages=126 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4110,7 +3999,7 @@ Au sein de cette mesure, la plateforme TV5MONDEplus comptabilise 1,5 million de 
 #### 3.1 – Evolution des ressources propres
 
 <!-- tableau id=p128-t232 pages=128 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4144,7 +4033,7 @@ Le numérateur de ce ratio correspond à la somme des ressources provenant des f
 #### 3.2 – Maîtrise des charges
 
 <!-- tableau id=p128-t607 pages=128 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4166,7 +4055,7 @@ Source des données  : TV5 Monde
 <!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 129 -->
 
 <!-- tableau id=p129-t134 pages=129 -->
-Indicateur de suivi 3-2-1 : Nombre d'ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-2-1 : Nombre d'ETP permanents et non permanents
 
 |  |  | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4225,10 +4114,8 @@ D’une manière générale, les efforts de maîtrise des coûts déployés par 
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p131-t263 pages=131 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -4240,10 +4127,8 @@ D’une manière générale, les efforts de maîtrise des coûts déployés par 
 | Total des AE consommées |  | 77 749 150 | 77 749 150 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p131-t451 pages=131 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -4260,10 +4145,8 @@ D’une manière générale, les efforts de maîtrise des coûts déployés par 
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p132-t189 pages=132 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -4273,10 +4156,8 @@ D’une manière générale, les efforts de maîtrise des coûts déployés par 
 | Total des AE consommées 77 749 150 |  |  |  | 77 749 150 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p132-t336 pages=132 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -4286,10 +4167,8 @@ D’une manière générale, les efforts de maîtrise des coûts déployés par 
 | Total des CP consommés 77 749 150 |  |  |  | 77 749 150 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p132-t556 pages=132 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4298,7 +4177,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 77 749 150 |  |  | 77 749 150 |  |
 | Total* | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 133 -->
@@ -4308,10 +4187,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p133-t258 pages=133 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4323,7 +4200,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total des crédits consommés |  | 0 | 77 749 150 | 77 749 150 | 0 | 77 749 150 | 77 749 150 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 ###### L’ACTIVITÉ EN 2021
@@ -4372,10 +4249,8 @@ Compte tenu des autres résultats (financier et exceptionnel) qui représentent 
 
 Les comptes sociaux de la SA TV5MONDE dégagent un résultat net comptable positif de 44 K€.
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p135-t630 pages=135 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4387,10 +4262,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 136 -->
 <!-- entete-page: 136 TV5 Monde Programme n° 847 Justification au premier euro PLR 2021 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p136-t164 pages=136 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -4400,10 +4273,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2021 sur engagements 2021 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p136-t407 pages=136 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4427,10 +4298,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – TV5 Monde
-
 <!-- tableau id=p137-t213 pages=137 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – TV5 Monde
+- **Titre** : ACTION 01 – TV5 Monde
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4438,10 +4307,8 @@ ACTION 01 – TV5 Monde
 | + | Réalisation |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p137-t384 pages=137 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |

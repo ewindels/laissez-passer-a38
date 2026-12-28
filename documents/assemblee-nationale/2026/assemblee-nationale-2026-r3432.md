@@ -223,7 +223,7 @@ C’est avec cette ambition maintenue et pour assurer dès aujourd’hui la cont
 # COMMENTAIRE DES ARTICLES
 
 <!-- tableau id=p013-t164 pages=13 -->
-Article 1er Pérennisation et amélioration du dispositif d’encadrement des loyers
+- **Titre** : Article 1er Pérennisation et amélioration du dispositif d’encadrement des loyers
 
 |  |
 | --- |
@@ -297,7 +297,7 @@ Votre rapporteur espère que la prolongation de deux ans sera mise à profit pou
 * *     *
 
 <!-- tableau id=p016-t502 pages=16 -->
-Article 1er bis A Amélioration du suivi et de l’évaluation de l’encadrement des loyers
+- **Titre** : Article 1er bis A Amélioration du suivi et de l’évaluation de l’encadrement des loyers
 
 |  |
 | --- |
@@ -343,10 +343,8 @@ La Commission a adopté l’article sans modification.
 
 Article 1er bis (supprimé) Doublement des amendes encoures en cas de non-respect de l’obligation de
 
-# transmettre des informations aux observatoires locaux des loyers
-
 <!-- tableau id=p018-t337 pages=18 -->
-transmettre des informations aux observatoires locaux des loyers
+- **Titre** : transmettre des informations aux observatoires locaux des loyers
 
 |  |
 | --- |
@@ -376,7 +374,7 @@ La Commission a confirmé la suppression de l’article.
 * *     *
 
 <!-- tableau id=p019-t449 pages=19 -->
-Article 1er ter (supprimé) Encadrement de la fixation du montant du loyer de référence majoré
+- **Titre** : Article 1er ter (supprimé) Encadrement de la fixation du montant du loyer de référence majoré
 
 |  |
 | --- |
@@ -408,7 +406,7 @@ La Commission a confirmé la suppression de l’article.
 * *     *
 
 <!-- tableau id=p020-t435 pages=20 -->
-Article 2 (supprimé) Justification du congé délivré par le bailleur pour vente ou pour reprise
+- **Titre** : Article 2 (supprimé) Justification du congé délivré par le bailleur pour vente ou pour reprise
 
 |  |
 | --- |
@@ -446,10 +444,8 @@ La Commission a confirmé la suppression de l’article.
 
 Article 2 bis (supprimé) Précision relative à la révision du loyer en cas d’application
 
-# d’un complément de loyer
-
 <!-- tableau id=p022-t116 pages=22 -->
-d’un complément de loyer
+- **Titre** : d’un complément de loyer
 
 |  |
 | --- |
@@ -480,10 +476,8 @@ La suppression de l’article a été confirmée par la Commission.
 
 Article 3 (supprimé)
 
-# Gage financier
-
 <!-- tableau id=p023-t104 pages=23 -->
-Gage financier
+- **Titre** : Gage financier
 
 |  |
 | --- |

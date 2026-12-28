@@ -173,10 +173,8 @@ La loi de finances rectificative du 2 novembre 2011 a constaté une baisse de 59
 
 ##### Crédits ouverts et consommés depuis 2006 sur la dotation pour
 
-##### dépenses accidentelles et imprévisibles
-
 <!-- tableau id=p012-t203 pages=12 -->
-dépenses accidentelles et imprévisibles
+- **Titre** : dépenses accidentelles et imprévisibles
 
 | Année | Source | Autorisations d’engagement | Crédits de paiement | Taux de consommatio n des CP ouverts en LFI |
 | --- | --- | --- | --- | --- |
@@ -263,10 +261,8 @@ Le budget triennal prévoit comme dotations en crédits de paiement pour la miss
 
 ##### Programmation de la mission Provisions issue de la loi de
 
-##### programmation du 28 décembre 2010
-
 <!-- tableau id=p015-t517 pages=15 -->
-programmation du 28 décembre 2010
+- **Titre** : programmation du 28 décembre 2010
 
 | Md € | Autorisations d’engagement | Crédits de paiement | Dont réserve de budgétisation |
 | --- | --- | --- | --- |

@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -107,18 +106,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Écologie et développement durable -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Écologie et développement durable -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | + | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -131,12 +126,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Écologie et développement durable -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,12 +161,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Écologie et développement durable -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -207,7 +196,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 9 -->
 
 # Programme 181 :
 
@@ -215,16 +203,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -237,10 +222,8 @@ Autorisations d’engagement
 | Totaux |  | 104.834.031 | 27.148.487 | 46.120.979 | 178.103.497 | 4.290.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t442 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -255,14 +238,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -275,10 +255,8 @@ Autorisations d’engagement
 | Totaux | 110.261.270 | 31.264.412 | 258.956.490 | 400.482.172 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t372 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -293,12 +271,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -322,14 +297,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 13 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p013-t180 pages=13 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p013-t180 pages=13 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -346,10 +319,9 @@ Dépenses fiscales dont l’objet principal contribue au programme
 | 800402 Remboursement de la taxe intérieure de consommation sur le gaz naturel et sur le gaz de pétrole liquéfié carburant, aux exploitants de transport public et de bennes de ramassage des déchets ménagers dans la limite d’un contingent annuel | 2 | 2 | 2 |
 <!-- /tableau -->
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p013-t613 pages=13-14 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p013-t613 pages=13-14 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -359,24 +331,19 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 14 -->
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 13 -->
 
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 15 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p015-t222 pages=15 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -405,7 +372,6 @@ Action n°06 (5,86%)
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 16 -->
 
 ### Présentation du programme
 
@@ -473,7 +439,6 @@ AASQA : Association agréée de surveillance de la qualité de l'air ; ADEME : A
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 17 -->
 
 Institut de prévention et de gestion des risques urbains ; MEDD : Ministère de l’écologie et du développement durable ; MIES : Mission interministérielle de l'effet de serre ; ONF : Office national des forêts ; PPRN : Plans de prévention des risques naturels ; SN : Services de navigation ; UNALCI : Union nationale des associations de lutte contre les inondations
 
@@ -507,7 +472,6 @@ Elle instaure, par ailleurs, de nouvelles obligations en matière de garanties f
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 18 -->
 
 \3. Opérateurs participant à la mise en œuvre de l’action
 
@@ -543,10 +507,8 @@ L'indicateur 3 mesure la qualité du service rendu au contribuable en matière d
 
 L'indicateur 4 est un indicateur de qualité de gestion du traitement des sols pollués à responsable défaillant.
 
-###### Indicateur n° 1 : Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETP)
-
 <!-- tableau id=p018-t615 pages=18 -->
-Indicateur n° 1 : Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETP)
+- **Titre** : Indicateur n° 1 : Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETP)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -565,12 +527,9 @@ Les différents types de contrôles, tous justifiés mais avec des objectifs dif
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 19 -->
-
-###### Indicateur n° 2 : Nombre de sanctions administratives sur nombre de mises en demeure prononcées
 
 <!-- tableau id=p019-t097 pages=19 -->
-Indicateur n° 2 : Nombre de sanctions administratives sur nombre de mises en demeure prononcées
+- **Titre** : Indicateur n° 2 : Nombre de sanctions administratives sur nombre de mises en demeure prononcées
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -587,10 +546,8 @@ Source des données : La DPPR réalise chaque année avec l’aide des DRIRE un 
 
 Nota: indicateur d'efficacité de gestion : un indicateur de ce type est prévu dans l'action-miroir "Contrôle et prévention des nuisances et des risques industriels" figurant dans le programme "Contrôle et prévention des risques technologiques et développement industriel" de la mission "Développement et régulation économiques" (MINEFI) : il s'agit du coût unitaire de fonctionnement d’une inspection réalisée par les DRIRE.
 
-###### Indicateur n° 3 : Pourcentage de mesures de la qualité de l’air rendu immédiatement disponible pour le public
-
 <!-- tableau id=p019-t365 pages=19 -->
-Indicateur n° 3 : Pourcentage de mesures de la qualité de l’air rendu immédiatement disponible pour le public
+- **Titre** : Indicateur n° 3 : Pourcentage de mesures de la qualité de l’air rendu immédiatement disponible pour le public
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -601,10 +558,8 @@ Indicateur n° 3 : Pourcentage de mesures de la qualité de l’air rendu imméd
 
 - Définition : rapport entre le nombre de mesures rendues effectivement accessibles au public (fourni par le nombre de mesures transmises par les AASQA à la « base de données sur la qualité de l’air » (BDQA)) et le nombre de mesures attendues (nombre total des mesures que peuvent théoriquement fournir l’ensemble des appareils de mesure en stations fixes).
 
-###### Indicateur n° 4 : Délai entre la date de l’arrêté préfectoral confiant à l’ADEME les travaux de dépollution des sols d’un site à responsable défaillant et la date de lancement effectif de travaux significatifs
-
 <!-- tableau id=p019-t537 pages=19 -->
-Indicateur n° 4 : Délai entre la date de l’arrêté préfectoral confiant à l’ADEME les travaux de dépollution des sols d’un site à responsable défaillant et la date de lancement effectif de travaux significatifs
+- **Titre** : Indicateur n° 4 : Délai entre la date de l’arrêté préfectoral confiant à l’ADEME les travaux de dépollution des sols d’un site à responsable défaillant et la date de lancement effectif de travaux significatifs
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -621,7 +576,6 @@ Cet indicateur mesure la réactivité de l'ADEME aux demandes d'intervention des
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 20 -->
 
 ##### Action n° 02 : Prévention des risques naturels
 
@@ -669,7 +623,6 @@ AASQA : Association agréée de surveillance de la qualité de l'air ; ADEME : A
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 21 -->
 
 <!-- tableau id=p021-t078 pages=21 -->
 |  |
@@ -686,10 +639,8 @@ AASQA : Association agréée de surveillance de la qualité de l'air ; ADEME : A
 
 -Le montant total des travaux de prévention réalisés sur le montant total des subventions accordées ; au-delà de l’action directe de l’État, celui-ci doit inciter, par des aides, les collectivités territoriales, les entreprises et les particuliers à se protéger ; l’indicateur proposé caractérise l’efficacité de gestion et l'effet d'entraînement de cette incitation sur les investissements de prévention des risques naturels.
 
-###### Indicateur n° 1 : Coût total des PPR approuvés sur nombre total de communes couvertes par ces PPR approuvés
-
 <!-- tableau id=p021-t378 pages=21 -->
-Indicateur n° 1 : Coût total des PPR approuvés sur nombre total de communes couvertes par ces PPR approuvés
+- **Titre** : Indicateur n° 1 : Coût total des PPR approuvés sur nombre total de communes couvertes par ces PPR approuvés
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -705,10 +656,8 @@ En ce qui concerne les dotations budgétaires aux services déconcentrés, leur 
 
 - Mode de calcul : Le processus d'élaboration d'un PPR dure en moyenne trois ans. Par conséquent, le calcul du coût total des PPR approuvés une année donnée devra intégrer des dépenses réalisées sur plusieurs exercices budgétaires. La méthode de calcul correspondante est en cours d'affinement.
 
-###### Indicateur n° 2 : Montant total des travaux subventionnés de prévention des risques majeurs sur montant des subventions accordées
-
 <!-- tableau id=p021-t604 pages=21 -->
-Indicateur n° 2 : Montant total des travaux subventionnés de prévention des risques majeurs sur montant des subventions accordées
+- **Titre** : Indicateur n° 2 : Montant total des travaux subventionnés de prévention des risques majeurs sur montant des subventions accordées
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -723,7 +672,6 @@ Indicateur n° 2 : Montant total des travaux subventionnés de prévention des r
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 22 -->
 
 ##### Action n° 03 : Gestion des crues
 
@@ -777,7 +725,6 @@ Cet indicateur est en cours de construction et les données seront disponibles p
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 23 -->
 
 Les atlas des zones inondables assurent la connaissance des phénomènes auxquels sont soumises les populations résidant en zone inondable. La politique actuelle du MEDD vise à généraliser l’accès Internet aux atlas des zones inondables.
 
@@ -797,10 +744,8 @@ Le SCHAPI prépare, pour fin 2005 ou début 2006, la mise en œuvre opérationne
 
 Les 22 SPC alimenteront, à partir de juillet 2006, cette carte nationale de vigilance crues permettant au public d’accéder à toutes les données relatives aux crues prévues ou observées sur les cours d’eau inscrits dans les schémas directeurs de la prévision des crues. A chaque mise à jour de la carte, une couleur de vigilance est attribuée à chaque tronçon de cours d’eau. La fiabilité de la carte de vigilance est essentiellement liée aux taux de passages en orange ou rouge non justifiés et au taux de « non-passages » en orange ou rouge non justifiés (passages en orange ou rouge qui auraient dû être faits). L’évaluation est faite par le comité de suivi, après l’événement. La question posée est de savoir si en fonction des éléments dont disposait le prévisionniste au moment de la publication de la carte, il était pertinent ou non de passer en orange/rouge, respectivement de ne pas passer en orange/rouge.
 
-###### Indicateur n° 1 : Exhaustivité de l’information environnementale
-
 <!-- tableau id=p023-t486 pages=23 -->
-Indicateur n° 1 : Exhaustivité de l’information environnementale
+- **Titre** : Indicateur n° 1 : Exhaustivité de l’information environnementale
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -825,7 +770,6 @@ Le sous-indicateur n°2 est en cours de construction. Les premières données, r
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 24 -->
 
 ###### Objectif n° 4 (du point de vue du citoyen / de l’usager / du contribuable) : Réduire les dommages par l’amélioration des ouvrages et dispositifs de prévention.
 
@@ -851,10 +795,8 @@ Cet indicateur mesure ainsi l’efficacité des programmes de travaux en termes 
 
 Le coût moyen des projets de prévention des inondations est estimé à 1000 € par habitant en zone inondable. Le taux de subvention de l’État des projets de prévention des inondations variant de 25 % (contrats de plan) à 40 % (programmes d’actions de prévention des inondations), le coût moyen des subventions de l’État relatives à des projets de prévention des inondations se situe entre 250 et 400 € par habitant en zone inondable.
 
-###### Indicateur n° 1 : Sécurité et prévention : taux de conformité des barrages autorisés au titre de la loi sur l’eau ne faisant pas partie du domaine public fluvial navigable et intéressant la sécurité publique
-
 <!-- tableau id=p024-t622 pages=24 -->
-Indicateur n° 1 : Sécurité et prévention : taux de conformité des barrages autorisés au titre de la loi sur l’eau ne faisant pas partie du domaine public fluvial navigable et intéressant la sécurité publique
+- **Titre** : Indicateur n° 1 : Sécurité et prévention : taux de conformité des barrages autorisés au titre de la loi sur l’eau ne faisant pas partie du domaine public fluvial navigable et intéressant la sécurité publique
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -865,7 +807,6 @@ Indicateur n° 1 : Sécurité et prévention : taux de conformité des barrages 
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 25 -->
 
 ###### Précisions méthodologiques :
 
@@ -891,10 +832,8 @@ Source des données : rapport annuel d’activité des missions inter-service de
 
 La valeur de l’indicateur en 2003 n’est pas significative car la base de données Bardigues était en cours de mise à jour.
 
-###### Indicateur n° 2 : Sécurité et entretien : mesure de l’impact d’un projet subventionné
-
 <!-- tableau id=p025-t404 pages=25 -->
-Indicateur n° 2 : Sécurité et entretien : mesure de l’impact d’un projet subventionné
+- **Titre** : Indicateur n° 2 : Sécurité et entretien : mesure de l’impact d’un projet subventionné
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,7 +854,6 @@ Baisse d’aléa significative : passage d’une situation d’aléa fort (haute
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 26 -->
 
 ##### Action n° 04 : Gestion des déchets et évaluation des produits
 
@@ -955,7 +893,6 @@ La mise en œuvre de l’action mobilise les établissements suivants, sous tute
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 27 -->
 
 <!-- tableau id=p027-t078 pages=27 -->
 |  |
@@ -968,10 +905,8 @@ Il s’agit d’un objectif présentant de façon synthétique les réalisations
 
 Trois indicateurs ont été choisis. Deux concernent les déchets, l’un pour les aspects plus amont (développement du recyclage qui permet ainsi d’économiser des matières premières), l’autre pour les aspects aval (émissions de dioxines) qui représente bien les progrès réalisés pour le traitement des déchets ainsi que l’action des services pour la mise en conformité des installations. Le troisième donne le coût moyen des réhabilitations de décharges subventionnées par l'ADEME, en euro par m2.
 
-###### Indicateur n° 1 : Taux de recyclage des déchets d’emballages
-
 <!-- tableau id=p027-t273 pages=27 -->
-Indicateur n° 1 : Taux de recyclage des déchets d’emballages
+- **Titre** : Indicateur n° 1 : Taux de recyclage des déchets d’emballages
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -984,10 +919,8 @@ Indicateur n° 1 : Taux de recyclage des déchets d’emballages
 
 - La filière des emballages ménagers, comme celle des emballages industriels, est encadrée par des textes réglementaires dont le suivi est assuré par le MEDD et l’ADEME. Cet encadrement vise à développer le recyclage des déchets d’emballages. Celui-ci se mesure en pourcentage de la masse des emballages mis sur le marché.
 
-###### Indicateur n° 2 : Rejets de dioxines des incinérateurs.
-
 <!-- tableau id=p027-t462 pages=27 -->
-Indicateur n° 2 : Rejets de dioxines des incinérateurs.
+- **Titre** : Indicateur n° 2 : Rejets de dioxines des incinérateurs.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -998,10 +931,8 @@ Indicateur n° 2 : Rejets de dioxines des incinérateurs.
 
 - Sources des données : Enquête réalisée annuellement auprès des préfets.
 
-###### Indicateur n° 3 : Coût moyen des réhabilitations de décharges subventionnées par l’ADEME
-
 <!-- tableau id=p027-t592 pages=27 -->
-Indicateur n° 3 : Coût moyen des réhabilitations de décharges subventionnées par l’ADEME
+- **Titre** : Indicateur n° 3 : Coût moyen des réhabilitations de décharges subventionnées par l’ADEME
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1020,7 +951,6 @@ L'ADEME intervient financièrement dans le cadre de contractualisations avec des
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 28 -->
 
 1° trimestre 2006. Une évaluation sur les années antérieures est prévue au 2ème semestre 2005 pour des résultats attendus fin 2006. La fourchette observée sur un échantillon d'opérations va de 8,6 €/m² à 100 €/m².
 
@@ -1080,7 +1010,6 @@ Les principaux textes par domaines qui s’appliquent  sont les suivants :
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 29 -->
 
 <!-- tableau id=p029-t078 pages=29 -->
 |  |
@@ -1111,10 +1040,8 @@ Ce sont les collectivités (communes) qui ont compétence obligatoire en matièr
 
 Cependant, afin d’assurer la résorption des retards constatés dans les meilleurs délais et d’assurer le suivi strict de l’avancement des procédures de mise en conformité, dont la France doit rendre régulièrement compte à la Commission européenne, le ministère de l'écologie a été conduit à donner les instructions pour mobiliser les acteurs de l’assainissement des eaux usées urbaines : services de police de l'eau sous l'autorité des préfets et agences de l'eau en tant qu'opérateurs de l'État qui consacrent 40% de leur programme d'intervention à ces actions.
 
-###### Indicateur n° 1 : Taux de conformité aux normes européennes en équipement des stations d’épuration
-
 <!-- tableau id=p029-t555 pages=29 -->
-Indicateur n° 1 : Taux de conformité aux normes européennes en équipement des stations d’épuration
+- **Titre** : Indicateur n° 1 : Taux de conformité aux normes européennes en équipement des stations d’épuration
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,7 +1060,6 @@ Indicateur n° 1 : Taux de conformité aux normes européennes en équipement de
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 30 -->
 
 ###### Source des données :
 
@@ -1145,10 +1071,8 @@ Pour l’échéance 2005, il s’agit de résultats relatifs aux stations d'épu
 
 Les données seront mises à jour tous les ans jusqu’en 2005 et environ tous les deux ans par la suite.
 
-###### Indicateur n° 2 : Diminution de la pollution de l’eau par les nitrates
-
 <!-- tableau id=p030-t225 pages=30 -->
-Indicateur n° 2 : Diminution de la pollution de l’eau par les nitrates
+- **Titre** : Indicateur n° 2 : Diminution de la pollution de l’eau par les nitrates
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,10 +1102,8 @@ Indicateur n° 2 : Diminution de la pollution de l’eau par les nitrates
 
 -sous-indicateur n°2 : rapport d’activité annuel des missions inter-service de l’eau (MISE).
 
-###### Indicateur n° 3 : Dépenses de fonctionnement des agences de l’eau sur montant des aides versées (indicateur disponible à compter de 2007)
-
 <!-- tableau id=p030-t612 pages=30 -->
-Indicateur n° 3 : Dépenses de fonctionnement des agences de l’eau sur montant des aides versées (indicateur disponible à compter de 2007)
+- **Titre** : Indicateur n° 3 : Dépenses de fonctionnement des agences de l’eau sur montant des aides versées (indicateur disponible à compter de 2007)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1201,7 +1123,6 @@ Les activités correspondant à l’action ont pour finalité la maîtrise de l�
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 31 -->
 
 -le développement des énergies renouvelables (EnR) ;
 
@@ -1231,7 +1152,6 @@ Pour la production d'électricité de source EnR, compte tenu de la réglementat
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 32 -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -1245,10 +1165,8 @@ Parmi les priorités fixées par le plan climat coordonné par le MEDD, l’util
 
 Il permettra d'évaluer l'efficience des moyens mobilisés et d'illustrer la qualité des services rendus et l'efficacité de gestion des fonds publics consacrés à la réalisation de l'action.
 
-###### Indicateur n° 1 : Coût moyen de la tonne de CO2 évitée grâce aux aides à la décision dans les entreprises et grâce au solaire thermique dans les logements collectifs
-
 <!-- tableau id=p032-t348 pages=32 -->
-Indicateur n° 1 : Coût moyen de la tonne de CO2 évitée grâce aux aides à la décision dans les entreprises et grâce au solaire thermique dans les logements collectifs
+- **Titre** : Indicateur n° 1 : Coût moyen de la tonne de CO2 évitée grâce aux aides à la décision dans les entreprises et grâce au solaire thermique dans les logements collectifs
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007URE 2010SoTh cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1264,10 +1182,8 @@ En matière d’utilisation rationnelle de l’énergie (URE), le numérateur to
 
 Source : Ademe.
 
-###### Indicateur n° 2 : (ADEME) : Nombre de contacts approfondis des espaces information énergie (EIE) par ETP concerné
-
 <!-- tableau id=p032-t644 pages=32 -->
-Indicateur n° 2 : (ADEME) : Nombre de contacts approfondis des espaces information énergie (EIE) par ETP concerné
+- **Titre** : Indicateur n° 2 : (ADEME) : Nombre de contacts approfondis des espaces information énergie (EIE) par ETP concerné
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1280,7 +1196,6 @@ Indicateur n° 2 : (ADEME) : Nombre de contacts approfondis des espaces informat
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 33 -->
 
 - Les Espaces Information Énergie (EIE) renseignent une base d'information, la base "contact " en fonction des types de contacts tenus. Les contacts approfondis qui traduisent leur activité de conseil sont ceux proposés au titre de l'indicateur 1. Cependant, ils ne représentent qu'une partie de leur activité qui inclut aussi une part importante d'animation.
 
@@ -1288,16 +1203,13 @@ Les réalisations 2004 reflètent la montée en puissance du réseau des EIE for
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 34 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p034-t240 pages=34 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1314,10 +1226,8 @@ Les réalisations 2004 reflètent la montée en puissance du réseau des EIE for
 
 ##### Action n° 01 : Prévention des risques technologiques et des pollutions
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p034-t534 pages=34 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1331,12 +1241,9 @@ Crédits demandés pour 2006
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 35 -->
-
-##### DÉPENSES DE FONCTIONNEMENT COURANT
 
 <!-- tableau id=p035-t102 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1347,7 +1254,7 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 | Prévention des risques chroniques : connaissance des émissions, légionellose, tours aéroréfrigérantes, risques accidentels et chroniques, | 4 046 000 | 4 046 000 |
 | Total titre 3-1* | 11 569 716 | 11 569 716 |
 
-* Après déduction des montants nécessaires au PITE Plan Durance de la région PACA au titre de la définition d’une stratégie en matière d’extraction de matériaux sur les terrasses alluviales (14 000 € en AE et 14 000 € en CP) et des montants nécessaires au PITE de la région Bretagne au titre du renforcement des contrôles de terrain dans le cadre de la police ICPE (40 000 € en AE et 40 000 € en CP).
+- **Note** : * Après déduction des montants nécessaires au PITE Plan Durance de la région PACA au titre de la définition d’une stratégie en matière d’extraction de matériaux sur les terrasses alluviales (14 000 € en AE et 14 000 € en CP) et des montants nécessaires au PITE de la région Bretagne au titre du renforcement des contrôles de terrain dans le cadre de la police ICPE (40 000 € en AE et 40 000 € en CP).
 <!-- /tableau -->
 
 Les actions bruit : La mise en ligne sur internet à destination du grand public et sur les sites des préfectures de la cartographie du bruit des transports terrestres dans les 100 départements est à réaliser sur 3 ans (2005-2007). En 2006, eu égard à l’avancement de la démarche de classement, la mise en ligne est envisagée dans 45 départements. Coût moyen par département : 15 000 €.
@@ -1376,7 +1283,6 @@ Le nombre de CLIC créés ou dont la création est attendue en 2005, supérieur 
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 36 -->
 
 ° Programme de modernisation de l’inspection. Le Gouvernement a décidé en 2002 de renforcer l’inspection des installations classées dans les DRIRE.
 
@@ -1400,10 +1306,8 @@ Publication de documents et mise à disposition sur Internet de données sur l�
 
 L’action dans le domaine de la qualité de l’air et de la lutte contre la pollution atmosphérique s’appuie sur une réglementation internationale et européenne très riche et une réglementation nationale appuyée sur la loi sur l’air, qui forment un cadre cohérent et fixent des objectifs précis en termes de réduction des émissions et d’amélioration de la qualité de l’air ambiant.
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p036-t512 pages=36 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1422,14 +1326,11 @@ Il est prévu une subvention pour charges de service public à l’INERIS d’un
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 37 -->
 
 Il est prévu une subvention pour charges de service public à l’AFSSET d’un montant de 1 780 000 € en autorisations d’engagement et de 1 780 000 € en crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p037-t162 pages=37 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1452,10 +1353,8 @@ La réalisation et les publications des plans de prévention des risques technol
 
 ##### DÉPENSES D’INTERVENTION
 
-###### Transferts aux ménages
-
 <!-- tableau id=p037-t613 pages=37 -->
-Transferts aux ménages
+- **Titre** : Transferts aux ménages
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1469,16 +1368,13 @@ Il s’agit de réduire les nuisances sonores générées par le survol de l’a
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 38 -->
 
 Il a été décidé par le Gouvernement de traiter, en 5 ans, 50 000 logements recensés comme étant des points noirs dus au bruit des réseaux routier et ferroviaire nationaux très exposés au bruit ou situés en Zones Urbaines Sensibles. Objectif 2006 : Insonoriser 245 logements. Le coût moyen d’un logement est de 8 000 €.
 
 Dans le cadre du Plan national d’action contre le bruit, il conviendra de procéder à une campagne visant à réhabiliter, en 5 ans, l’acoustique de 500 crèches, de 500 salles de repos d’écoles maternelles, de 500 cantines scolaires et de 250 salles de sport utilisées par les collèges et les lycées. Objectif 2006 : Réhabiliter 85 établissements sensibles. Coût par établissement : 7 100 €.
 
-###### Transferts aux collectivités territoriales
-
 <!-- tableau id=p038-t192 pages=38 -->
-Transferts aux collectivités territoriales
+- **Titre** : Transferts aux collectivités territoriales
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1486,10 +1382,8 @@ Transferts aux collectivités territoriales
 | Total titre 6-3 | 50 000 | 22 339 |
 <!-- /tableau -->
 
-###### Transferts aux autres collectivités
-
 <!-- tableau id=p038-t281 pages=38 -->
-Transferts aux autres collectivités
+- **Titre** : Transferts aux autres collectivités
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1497,17 +1391,15 @@ Transferts aux autres collectivités
 | Assistance et appui technique du LCSQA et du CITEPA. | 752 000 | 335 984 |
 | Total titre 6-4 * | 3 000 002 | 618 577 |
 
-* Après déduction des montants nécessaires au PITE/BOP Forêt-filière bois de la région Limousin au titre du management environnemental dans les industries de la filière bois (35 000 € en AE et 17 500 € en CP) La mise en œuvre d’un plan de prévention des risques technologiques inclut notamment le financement de mesures de délaissement et d’expropriation par l’État, les collectivités territoriales et les industriels concernés. Le coût de mise en œuvre de ces mesures est très variable d’un plan à l’autre et d’une année à l’autre en raison du rythme d’approbation des plans et de leur mise en œuvre, non connue par avance.
+- **Note** : * Après déduction des montants nécessaires au PITE/BOP Forêt-filière bois de la région Limousin au titre du management environnemental dans les industries de la filière bois (35 000 € en AE et 17 500 € en CP) La mise en œuvre d’un plan de prévention des risques technologiques inclut notamment le financement de mesures de délaissement et d’expropriation par l’État, les collectivités territoriales et les industriels concernés. Le coût de mise en œuvre de ces mesures est très variable d’un plan à l’autre et d’une année à l’autre en raison du rythme d’approbation des plans et de leur mise en œuvre, non connue par avance.
 <!-- /tableau -->
 
 Les organismes tels que le BRGM et l’INRIA sont pour partie financés ainsi que les interventions du CITEPA pour l’inventaire d’émission.
 
 Il s’agit aussi de financer l’appui technique apporté aux réseaux de surveillance et de la qualité de l’air en capteurs par les LCSQA et le CITEPA (Évaluation des préleveurs et des analyseurs automatiques, mise en place d’une chaine de calibrage nationale).
 
-##### Coûts synthétiques
-
 <!-- tableau id=p038-t544 pages=38 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1520,14 +1412,11 @@ Coûts synthétiques
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 39 -->
 
 ##### Action n° 02 : Prévention des risques naturels
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p039-t147 pages=39 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1539,10 +1428,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p039-t312 pages=39 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1564,10 +1451,8 @@ CPER : Il s’agit du montant des engagements financiers en matière de prévent
 
 Publications et mise en ligne de l’information relative aux risques et information et sensibilisation des élus et des populations.
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p039-t634 pages=39 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1578,16 +1463,13 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 40 -->
 
 L’INERIS apporte son expertise dans le domaine des risques géologiques. Il est prévu une subvention pour charges de service public à l’INERIS d’un montant de 690 042 € en autorisations d’engagement et de 539 591 € en crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 Au titre de la connaissance, il s’agit de subventions aux opérateurs œuvrant dans le domaine des risques majeurs  (association nationale pour l’étude de la neige et des avalanches (ANENA), institut français des formateurs risques majeurs et protection de l’environnement (IFFORME), association française du génie parasismique (AFPS)…
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p040-t215 pages=40 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1595,32 +1477,28 @@ DÉPENSES D’INVESTISSEMENT
 | Réglementation et planification : PPR (plans de prévention des risques) | 5 465 000 | 2 437 334 |
 | Total titre 5-2* | 5 665 000 | 2 526 691 |
 
-* Après déduction des montants nécessaires au PITE Plan Durance de la région PACA au titre de l’élaboration d’un PPRI sur la Basse-Durance (35 000 € en AE et 35 000 € en CP)
+- **Note** : * Après déduction des montants nécessaires au PITE Plan Durance de la région PACA au titre de l’élaboration d’un PPRI sur la Basse-Durance (35 000 € en AE et 35 000 € en CP)
 <!-- /tableau -->
 
 Il s’agit d’études et développement des plans de préventions des risques (PPR) dans toutes les communes exposées à un risque avéré. Le coût des PPRN est d’ environ 35 000 € par commune dont 50% à la charge de l’État.
 
 ##### DÉPENSES D’INTERVENTION
 
-###### Transferts aux entreprises
-
 <!-- tableau id=p040-t428 pages=40 -->
-Transferts aux entreprises
+- **Titre** : Transferts aux entreprises
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
 | Études et expertises dans le domaine des risques naturels | 4 485 550 | 226 870 |
 | Total titre 6-2* | 4 485 550 | 226 870 |
 
-* Après déduction des montants nécessaires au PITE Plan Durance de la région PACA au titre de la définition d’un programme de communication et de concertation (26 000 € en AE et 26 000 € en CP).
+- **Note** : * Après déduction des montants nécessaires au PITE Plan Durance de la région PACA au titre de la définition d’un programme de communication et de concertation (26 000 € en AE et 26 000 € en CP).
 <!-- /tableau -->
 
 Études et expertises dans le domaine des risques. Il s’agit pour l’essentiel des interventions du BRGM, du CEMAGREF, de l’ONF et d’autres établissements  (Météo-France, LCPC…).
 
-###### Transferts aux collectivités territoriales
-
 <!-- tableau id=p040-t592 pages=40 -->
-Transferts aux collectivités territoriales
+- **Titre** : Transferts aux collectivités territoriales
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1632,12 +1510,9 @@ La dotation couvre des engagements de l’État en matière de contrat de plan. 
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 41 -->
-
-###### Transferts aux autres collectivités
 
 <!-- tableau id=p041-t091 pages=41 -->
-Transferts aux autres collectivités
+- **Titre** : Transferts aux autres collectivités
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1647,10 +1522,8 @@ Transferts aux autres collectivités
 
 Il s’agit de subventions aux associations œuvrant dans le domaine des risques majeurs.
 
-##### Coûts synthétiques
-
 <!-- tableau id=p041-t232 pages=41 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1663,10 +1536,8 @@ Coûts synthétiques
 
 ##### Action n° 03 : Gestion des crues
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p041-t442 pages=41 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1678,10 +1549,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-###### Dépenses liées à l'activité des services :
-
 <!-- tableau id=p041-t589 pages=41-42 -->
-Dépenses liées à l'activité des services :
+- **Titre** : Dépenses liées à l'activité des services :
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1695,12 +1564,9 @@ Dépenses liées à l'activité des services :
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 42 -->
-
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- tableau id=p042-t183 pages=42 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1721,7 +1587,7 @@ Prévision des
 liés aux inondations
 
 <!-- tableau id=p042-t428 pages=42 -->
-inondations
+- **Titre** : inondations
 
 |  |  |  |
 | --- | --- | --- |
@@ -1730,10 +1596,8 @@ inondations
 | dont crédits de paiement au titre des engagements nouveaux | 5,73 | 3,43 |
 <!-- /tableau -->
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p042-t542 pages=42-43 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1748,7 +1612,6 @@ DÉPENSES D’INVESTISSEMENT
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 43 -->
 
 1 Hors PITE action Plan Loire (5 900 000 euros  en AE et 2 355 000 euros en CP) 2 Hors PITE action Rhin-bande rhénane (400 000 euros en AE et 300 000 euros en CP)
 
@@ -1761,7 +1624,7 @@ Prévision des
 liés aux inondations
 
 <!-- tableau id=p043-t218 pages=43 -->
-inondations
+- **Titre** : inondations
 
 |  |  |  |
 | --- | --- | --- |
@@ -1772,10 +1635,8 @@ inondations
 
 ##### DÉPENSES D’INTERVENTION
 
-###### Transferts aux collectivités territoriales
-
 <!-- tableau id=p043-t337 pages=43 -->
-Transferts aux collectivités territoriales
+- **Titre** : Transferts aux collectivités territoriales
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1791,10 +1652,8 @@ Transferts aux collectivités territoriales
 | Total titre 6-3 | 28 920 000 | 17 881 439 | 11 490 719 | 6 390 720 |
 <!-- /tableau -->
 
-###### Transferts aux autres collectivités
-
 <!-- tableau id=p043-t615 pages=43 -->
-Transferts aux autres collectivités
+- **Titre** : Transferts aux autres collectivités
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1807,7 +1666,6 @@ Transferts aux autres collectivités
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 44 -->
 
 ###### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -1818,7 +1676,7 @@ Prévision des
 liés aux inondations
 
 <!-- tableau id=p044-t113 pages=44 -->
-inondations
+- **Titre** : inondations
 
 |  |  |  |
 | --- | --- | --- |
@@ -1827,10 +1685,8 @@ inondations
 | dont crédits de paiement au titre des engagements nouveaux | 6,74 | 0,05 |
 <!-- /tableau -->
 
-##### Coûts synthétiques
-
 <!-- tableau id=p044-t218 pages=44 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1853,15 +1709,13 @@ Coûts synthétiques
 | - dont titre 6 | 220 000 | 530 000 | 480 000 | 50 000 |
 | TOTAL | 52 145 700 | 35 967 139 | 15 070 719 | 20 896 420 |
 
-* Hors PITE action Plan Loire de 9 100 000 euros en AE (dont 5,9M en titre 5 et 3,2M en titre 6) et de 3 000 000 euros en CP (dont 2,355M en titre V et 0,645M en titre 6) ** Hors PITE action Rhin bande rhénane de 400 000 € en AE et 300 000 € en CP ***  Hors PITE action Durance de 480 000 euros en AE et 310 000 euros en CP.
+- **Note** : * Hors PITE action Plan Loire de 9 100 000 euros en AE (dont 5,9M en titre 5 et 3,2M en titre 6) et de 3 000 000 euros en CP (dont 2,355M en titre V et 0,645M en titre 6) ** Hors PITE action Rhin bande rhénane de 400 000 € en AE et 300 000 € en CP *** Hors PITE action Durance de 480 000 euros en AE et 310 000 euros en CP.
 <!-- /tableau -->
 
 ##### Action n° 04 : Gestion des déchets et évaluation des produits
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p044-t654 pages=44 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1871,16 +1725,13 @@ Crédits demandés pour 2006
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 45 -->
 
 ##### Justification des éléments de la dépense par nature
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p045-t191 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1892,10 +1743,8 @@ Ce sont des études sur le traitement et la planification de la gestion des déc
 
 La mise en place des filières de produits en fin de vie nécessite l’organisation de réunions de concertation ce qui, dans certains cas, entraîne quelques dépenses (location de salle, de l’ordre de 300€ par réunion, location de matériel etc.)
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p045-t362 pages=45 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -1915,12 +1764,9 @@ Il est prévu une subvention pour charges de service public à l’ADEME d’un 
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 46 -->
-
-##### Coûts synthétiques
 
 <!-- tableau id=p046-t105 pages=46 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1931,10 +1777,8 @@ Coûts synthétiques
 
 ##### Action n° 05 : Lutte contre les pollutions de l’eau et des milieux aquatiques
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p046-t291 pages=46 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1948,10 +1792,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
-###### Dépenses liées à l'activité des services :
-
 <!-- tableau id=p046-t478 pages=46 -->
-Dépenses liées à l'activité des services :
+- **Titre** : Dépenses liées à l'activité des services :
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1966,12 +1808,9 @@ Dépenses liées à l'activité des services :
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 47 -->
-
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- tableau id=p047-t108 pages=47 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1994,10 +1833,8 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 | dont crédits de paiement au titre des engagements nouveaux | 0 | 0,55 | 3,55 |
 <!-- /tableau -->
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p047-t544 pages=47 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -2008,12 +1845,9 @@ DÉPENSES D’INVESTISSEMENT
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 48 -->
-
-###### PRINCIPALES MESURES DE L’ANNÉE
 
 <!-- tableau id=p048-t110 pages=48 -->
-PRINCIPALES MESURES DE L’ANNÉE
+- **Titre** : PRINCIPALES MESURES DE L’ANNÉE
 
 | (en millions d’euros) | Plan POLMAR | Mise en conformité avec la directive ERU | Connaissance dans le domaine de la lutte contre les pollutions de l’eau et des milieux aquatiques |
 | --- | --- | --- | --- |
@@ -2024,10 +1858,8 @@ PRINCIPALES MESURES DE L’ANNÉE
 
 ##### DÉPENSES D’INTERVENTION
 
-###### Transferts aux collectivités territoriales
-
 <!-- tableau id=p048-t272 pages=48 -->
-Transferts aux collectivités territoriales
+- **Titre** : Transferts aux collectivités territoriales
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -2038,10 +1870,8 @@ Transferts aux collectivités territoriales
 
 1 Hors PITE action PEI Corse (401 200 euros en AE) 2 Hors PITE action PEI Corse au MEDD (2 773 800 euros en CP)
 
-###### Transferts aux autres collectivités
-
 <!-- tableau id=p048-t473 pages=48 -->
-Transferts aux autres collectivités
+- **Titre** : Transferts aux autres collectivités
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -2049,10 +1879,8 @@ Transferts aux autres collectivités
 | Total titre 6-4 | 200 000 | 200 000 | 0 | 200 000 |
 <!-- /tableau -->
 
-###### PRINCIPALES MESURES DE L’ANNÉE
-
 <!-- tableau id=p048-t597 pages=48 -->
-PRINCIPALES MESURES DE L’ANNÉE
+- **Titre** : PRINCIPALES MESURES DE L’ANNÉE
 
 | (en millions d’euros) | Plan POLMAR | Mise en conformité avec la directive ERU | Connaissance dans le domaine de la lutte contre les pollutions de l’eau et des milieux aquatiques |
 | --- | --- | --- | --- |
@@ -2063,14 +1891,11 @@ PRINCIPALES MESURES DE L’ANNÉE
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 49 -->
 
 ##### Action n° 06 : Lutte contre le changement climatique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p049-t147 pages=49 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2082,10 +1907,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p049-t312 pages=49 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -2095,10 +1918,8 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 
 Il s’agit d’études relatives à la mise en place du marché de permis d’émission de gaz à effet de serre et des actions de communications correspondantes
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p049-t440 pages=49 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -2108,10 +1929,8 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 Il est prévu une subvention pour charges de service public à l’ADEME d’un montant de 10 000 000 € en autorisations d’engagement et de 10 000 000 € en crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p049-t621 pages=49 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 |  | AE 2006 | CP 2006 |
 | --- | --- | --- |
@@ -2123,12 +1942,9 @@ DÉPENSES D’INVESTISSEMENT
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 50 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p050-t125 pages=50 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2136,21 +1952,18 @@ DÉPENSES D’INVESTISSEMENT
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 212.242.971 |  | 75.368.450 | 136.874.521 |
 |  | Total pour le programme | 390.346.468 |  | 173.995.997 | 216.350.471 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 51 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p051-t241 pages=51 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2197,14 +2010,11 @@ IFFORME : Institut français des formateurs risques majeurs et protection de l'e
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 52 -->
 
 IPGR : Institut de prévention et de gestion des risques urbains.
 
-### Consolidation des emplois
-
 <!-- tableau id=p052-t160 pages=52 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2213,17 +2023,15 @@ Consolidation des emplois
 | Total général |  | 1.967 | 1.977 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p052-t292 pages=52 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
 | INERIS AFSSET ADEME CEDRE AASQA Associations | 510 51 847 52 429 30* |  |
 | Total général | 1919 |  |
 
-* ETPT financés sur subventions du programme
+- **Note** : * ETPT financés sur subventions du programme
 <!-- /tableau -->
 
 ### Présentation des principaux opérateurs
@@ -2252,14 +2060,11 @@ Au titre du programme « Prévention des risques et lutte contre les pollutions 
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 53 -->
 
 -Action 6 « Lutte contre le changement climatique » : maîtrise de l’évolution des gaz à effet de serre, par l’utilisation rationnelle de l’énergie, le développement des énergies renouvelables et la promotion des approches environnementales transversales (cf. indicateurs 1 et 2).
 
-#### Financements de l’État *
-
 <!-- tableau id=p053-t180 pages=53 -->
-Financements de l’État *
+- **Titre** : Financements de l’État *
 
 |  | Programme ou action intéressé / nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2282,7 +2087,9 @@ Financements de l’État *
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p053-t573 pages=53 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p053-t573 pages=53 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -2296,9 +2103,10 @@ Budget prévisionnel 2005
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 54 -->
 
-<!-- tableau id=p054-t089 pages=54 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p054-t089 pages=54 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement * | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Prévention des risques et lutte contre les pollutions MEDD | 21.867 | 9.133 | 162.000 | 193.000 |
@@ -2308,17 +2116,15 @@ Budget prévisionnel 2005
 | Dépenses financées sur ressources propres | 4.028 | 1.683 | 9.782 | 15.493 |
 | Total** | 47.034 | 19.644 | 220.237 | 286 915 |
 
-* Ces chiffres correspondent aux crédits incitatifs redistribués par l'ADEME aux maîtres d'ouvrage réalisant des opérations ayant fait l'objet d'une décision d'attribution d'aide publique et aux dépenses relatives aux activités de soutien et d'accompagnement réalisées par l'agence (conseil, études, accompagnement des collectivités et des entreprises dans leurs démarches de développement durable, communication, information, formation, activités européennes et internationales).
+- **Note** : * Ces chiffres correspondent aux crédits incitatifs redistribués par l'ADEME aux maîtres d'ouvrage réalisant des opérations ayant fait l'objet d'une décision d'attribution d'aide publique et aux dépenses relatives aux activités de soutien et d'accompagnement réalisées par l'agence (conseil, études, accompagnement des collectivités et des entreprises dans leurs démarches de développement durable, communication, information, formation, activités européennes et internationales).
 
 **Hors compte d’affectation spéciale 902-24 d’un montant de 40 000 K€ prévu en 2005
 <!-- /tableau -->
 
 Dépenses de transfert non retracées dans ce tableau : 19 215 k€ (FEDER)
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p054-t400 pages=54 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -2347,7 +2153,6 @@ Opérateur principal du programme "Prévention des risques et lutte contre les p
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 55 -->
 
 -Action 2 « Prévention des risques naturels » : évaluation et maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol ;
 
@@ -2369,10 +2174,8 @@ Les modalités de pilotage de l'INERIS actuellement en vigueur sont les suivante
 
 -un système d’assurance qualité certifié ISO 9001.
 
-#### Financements de l’État
-
 <!-- tableau id=p055-t398 pages=55 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Programme ou action intéressé / nature de la dépense |  | LFI 2005 › Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2392,11 +2195,12 @@ Financements de l’État
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 56 -->
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p056-t113 pages=56 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p056-t113 pages=56 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -2408,7 +2212,9 @@ Budget prévisionnel 2005
 
 Pour l’année 2005, les ressources de l’INERIS ne couvrent que partiellement les dépenses d’investissement en cours. En effet, une part significative de ses acquisitions sera autofinancée (de l’ordre de 5 M€ dont exceptionnellement 1,5 M€ par emprunt et 1 M€ par augmentation à court terme du besoin en fonds de roulement).
 
-<!-- tableau id=p056-t278 pages=56 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p056-t278 pages=56 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel * | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement ** | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Prévention des risques et lutte contre les pollutions MEDD | 20.738 | 7.462 | 4.040 | 32.240 |
@@ -2417,19 +2223,16 @@ Pour l’année 2005, les ressources de l’INERIS ne couvrent que partiellement
 | Autres prestations contractuelles et autofinancement | 24.794 | 4.461 | 7.650 | 36.905 |
 | Total | 51.099 | 13.611 | 12.140 | 76.850 |
 
-* Évalué en coût complet INERIS (salaires, charges sociales et autres charges liées aux effectifs, frais généraux d'exploitation non imputables à la production technique (maintenance, gestion administrative et budgétaire…) loyers et charges locatives, amortissement du matériel et charges fixes indirectes (charges des services fonctionnels).
-
-** Dépenses directes des activités.
+- **Note** : * Évalué en coût complet INERIS (salaires, charges sociales et autres charges liées aux effectifs, frais généraux d'exploitation non imputables à la production technique (maintenance, gestion administrative et budgétaire…) loyers et charges locatives, amortissement du matériel et charges fixes indirectes (charges des services fonctionnels).
+- **Note** : ** Dépenses directes des activités.
 <!-- /tableau -->
 
 Dépenses de transferts non retracées dans les dépenses de l’opérateur :
 
 Dans le cadre de ses missions, l’INERIS se voit aussi confier la coordination de certaines actions de recherche financées dans le cadre de programmes nationaux (1 convention PARTICULES , 2 conventions PNETOX, 3 conventions PESTICIDES, 1 convention PRIMEQUAL, 1 convention « Suivi des conséquences Erika » pour le MEDD/D4E, 1 convention GISOS pour le MINEFI) ou européens (4 coordinations dans le cadre du 5eme PCRD et 2 coordinations acquises à ce jour dans le cadre du 6ème PCRD).
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p056-t609 pages=56 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -2442,7 +2245,6 @@ De 2004 à 2005, l'INERIS voit ses effectifs croître significativement (de l'or
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 57 -->
 
 ##### Agence française de sécurité environnementale et du travail
 
@@ -2480,12 +2282,9 @@ L’agence bénéficie également de financements au titre du programme « reche
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 58 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p058-t131 pages=58 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Programme ou action intéressé / nature de la dépense › Action n° 01 : Prévention des risques technologiques et des pollutions › Subventions pour charges de service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | 1.780.000 1.780.000 | LFI 2005 › Autorisations d’engagement › 1.780.000 1.780.000 | LFI 2005 › 1.780.000 1.780.000 | LFI 2005 › Crédits de paiement › 1.780.000 1.780.000 | 1.780.000 1.780.000 | PLF 2006 › Autorisations d’engagement › 1.780.000 1.780.000 | PLF 2006 › 1.780.000 1.780.000 | PLF 2006 › Crédits de paiement › 1.780.000 1.780.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2501,7 +2300,9 @@ Financements de l’État
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p058-t458 pages=58 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p058-t458 pages=58 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -2510,10 +2311,12 @@ Budget prévisionnel 2005
 | --- | --- | --- | --- | --- |
 | 8.213 |  |  | 4.219* | 12.432 |
 
-* dont 2740 K€ de l'Etat versés sur convention en cours d'année : 1 000 k€ Plan Cancer 2005 (PAP Santé publique et prévention -SPP- du Min. de la santé) et 1740 K€ de crédits nouveaux  au titre du Plan Santé au travail 2005-2009 (crédits du Ministère du travail),. auxquels s'ajoutent 1 179 K€ de rémunération des évaluations Biocides et 290 K€ d'origines diverses (dont 70 K€ INSERM et 120 K€ INCA).
+- **Note** : * dont 2740 K€ de l'Etat versés sur convention en cours d'année : 1 000 k€ Plan Cancer 2005 (PAP Santé publique et prévention -SPP- du Min. de la santé) et 1740 K€ de crédits nouveaux au titre du Plan Santé au travail 2005-2009 (crédits du Ministère du travail),. auxquels s'ajoutent 1 179 K€ de rémunération des évaluations Biocides et 290 K€ d'origines diverses (dont 70 K€ INSERM et 120 K€ INCA).
 <!-- /tableau -->
 
-<!-- tableau id=p058-t622 pages=58 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p058-t622 pages=58 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Prévention des risques et lutte contre les pollutions MEDD | 1.424 | 2.086 | 217 | 3.727 |
@@ -2525,16 +2328,13 @@ Budget prévisionnel 2005
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 59 -->
 
 Remarques :
 
 Le budget est établi en déficit, l'équilibre étant assuré par un prélèvement de 2840 K€ sur le fonds de roulement provenant des reports à nouveau accumulés, dont 2075 K€ de reports automatiques de crédits engagés mais non consommés en 2004 (notamment CP du BCRD et crédits Plan Cancer 2004) et 765 K€ d’autorisation de prélèvement supplémentaire ouverte dès le BP 2005.
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p059-t224 pages=59 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -2549,7 +2349,6 @@ Dans les "autres emplois", l’AFSSET compte les ETP correspondant aux agents mi
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 60 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2661,12 +2460,9 @@ DÉVELOPPEMENT INDUSTRIEL
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 61 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p061-t106 pages=61 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2706,7 +2502,6 @@ Le MEDD a fait le choix de ne disposer d’actions comportant des crédits de so
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
-<!-- pied-page: 62 -->
 
 ###### Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
 
@@ -2778,7 +2573,6 @@ RAP : rapport annuel de performance
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 63 -->
 
 # Programme 153 :
 
@@ -2786,16 +2580,13 @@ RAP : rapport annuel de performance
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 64 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p064-t244 pages=64 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2806,10 +2597,8 @@ Autorisations d’engagement
 | Totaux |  | 104.961.462 | 2.457.000 | 59.935.081 | 167.353.543 | 1.560.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p064-t424 pages=64 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2822,14 +2611,11 @@ Crédits de paiement
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 65 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p065-t174 pages=65 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2840,10 +2626,8 @@ Autorisations d’engagement
 | Totaux | 108.342.373 | 11.415.331 | 61.092.895 | 180.850.599 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p065-t354 pages=65 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2856,12 +2640,9 @@ Crédits de paiement
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 66 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p066-t131 pages=66 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2885,14 +2666,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 67 -->
 
 #### Évaluation des dépenses fiscales2
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p067-t180 pages=67 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p067-t180 pages=67 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -2903,14 +2682,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 68 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p068-t222 pages=68 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2933,7 +2709,6 @@ Action n°04 (48,53%)
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 69 -->
 
 ### Présentation du programme
 
@@ -2985,7 +2760,6 @@ Le programme est structuré en 4 actions :
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 70 -->
 
 ### Présentation des actions
 
@@ -3037,7 +2811,6 @@ La mise en œuvre de la directive et donc l'atteinte de l'objectif de "bon état
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 71 -->
 
 regard des obligations prescrites par la législation européenne (directive cadre sur l’eau, etc.) ; elle doit aussi aider à prévoir les risques de crue et d’étiage et à gérer les situations de crise correspondantes. L’ensemble de ces informations doit désormais être considéré comme un bien collectif, que l’État a pour mission de mettre à la disposition des citoyens, de la société civile et des autorités publiques, aux termes de la Convention d’Aarhus et de la Charte de l’environnement.
 
@@ -3077,10 +2850,8 @@ Il s'agira pour l'essentiel des directions départementales de l'agriculture et 
 
 La mise en place de la nouvelle organisation se fera progressivement selon les départements et sera effective dans tous les départements au plus tard le 1er janvier 2007.
 
-###### Indicateur n° 1 : Réalisation des objectifs environnementaux de la directive cadre sur l’eau (DCE) (en construction)
-
 <!-- tableau id=p071-t708 pages=71 -->
-Indicateur n° 1 : Réalisation des objectifs environnementaux de la directive cadre sur l’eau (DCE) (en construction)
+- **Titre** : Indicateur n° 1 : Réalisation des objectifs environnementaux de la directive cadre sur l’eau (DCE) (en construction)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3090,16 +2861,13 @@ Indicateur n° 1 : Réalisation des objectifs environnementaux de la directive c
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 72 -->
 
 ###### Précisions méthodologiques :
 
 L’indicateur est en cours de construction. Les premières données, relatives à l’année 2007, seront disponibles dans le projet annuel de performances joint au PLF 2008.
 
-###### Indicateur n° 2 : Evolution de l’efficacité de la police de l’eau
-
 <!-- tableau id=p072-t165 pages=72 -->
-Indicateur n° 2 : Evolution de l’efficacité de la police de l’eau
+- **Titre** : Indicateur n° 2 : Evolution de l’efficacité de la police de l’eau
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3145,7 +2913,6 @@ Les activités que recouvre l’action portent sur l’organisation, le traiteme
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 73 -->
 
 Le pilotage de l’action est assuré par la DE, qui mobilise les DIREN, les DDAF et les SN.
 
@@ -3206,7 +2973,6 @@ Cependant, pour assurer sa sécurité juridique, le SAGE doit s’inscrire dans 
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 74 -->
 
 - le SAGE doit être compatible avec le SDAGE ;
 
@@ -3216,10 +2982,8 @@ C’est donc l’originalité et la complexité de mise en œuvre de la démarch
 
 ###### Indicateur n° 1 : Pourcentage de territoire couvert par les schémas d’aménagement et de gestion des eaux (SAGE)
 
-###### approuvés et délai moyen d’approbation
-
 <!-- tableau id=p074-t234 pages=74 -->
-approuvés et délai moyen d’approbation
+- **Titre** : approuvés et délai moyen d’approbation
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3249,7 +3013,6 @@ L’action consistera notamment en la création et la gestion des réserves natu
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 75 -->
 
 Autres opérateurs et partenaires : les gestionnaires publics ou privés de réserves naturelles ou de sites classés, l’association Réserves naturelles de France (RNF) qui fédère les gestionnaires de réserves naturelles.
 
@@ -3315,7 +3078,6 @@ Sur la base des orientations qu’il a déjà définies en ce domaine, le minist
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 76 -->
 
 ###### 3 : maîtriser les coûts pour l’État des espaces protégés
 
@@ -3325,10 +3087,8 @@ L’ajustement des moyens de fonctionnement et d’investissement aux paramètre
 
 Les espaces protégés par la voie réglementaire, tels que les réserves naturelles, les parcs nationaux et les sites classés, ont pour vocation d’assurer la préservation ou la conservation d’espèces, d’écosystèmes ou de paysages remarquables ou menacés à protéger. L’objectif proposé traduit la nécessité d’assurer, par la voie de la protection réglementaire, un taux plus pertinent et plus efficace de protection des espèces, écosystèmes ou paysages concernés tout en garantissant une gestion efficiente de cette politique. Il s’agit donc de faire évoluer le réseau d’espaces protégés par la voie réglementaire vers un réseau plus pertinent et plus efficace, notamment au regard de la protection des espèces et des écosystèmes à assurer. Cela se traduira par une priorité accordée aux espaces contribuant à l’amélioration de ce réseau, cette priorité s’accompagnant de dispositifs de gestion contribuant à améliorer la qualité de service aux usagers que sont les acteurs locaux.
 
-###### A titre d’information, le tableau ci-dessous retrace le pourcentage des espaces naturels et des espèces animales et végétales menacés présents dans les réserves naturelles nationales ou dans les parcs nationaux
-
 <!-- tableau id=p076-t322 pages=76 -->
-A titre d’information, le tableau ci-dessous retrace le pourcentage des espaces naturels et des espèces animales et végétales menacés présents dans les réserves naturelles nationales ou dans les parcs nationaux
+- **Titre** : A titre d’information, le tableau ci-dessous retrace le pourcentage des espaces naturels et des espèces animales et végétales menacés présents dans les réserves naturelles nationales ou dans les parcs nationaux
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision |
 | --- | --- | --- | --- | --- | --- |
@@ -3339,10 +3099,8 @@ Cet indice est actuellement fondé sur la notion d’ « habitats prioritaires �
 
 L’indicateur n° 1 vise à renseigner les coûts à l’hectare des espaces protégés par la voie réglementaire afin d’illustrer le souci de la maîtrise du coût mentionné dans l’objectif.
 
-###### Indicateur n° 1 : Coût annuel pour le MEDD de l’hectare (ha) d’espace protégé
-
 <!-- tableau id=p076-t530 pages=76 -->
-Indicateur n° 1 : Coût annuel pour le MEDD de l’hectare (ha) d’espace protégé
+- **Titre** : Indicateur n° 1 : Coût annuel pour le MEDD de l’hectare (ha) d’espace protégé
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3356,7 +3114,6 @@ Le MEDD (administration centrale et déconcentrée), chargé de la tutelle des P
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 77 -->
 
 ###### Explications sur la construction de l’indicateur
 
@@ -3420,7 +3177,6 @@ Elle met en œuvre une législation et une réglementation marquées notamment p
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 78 -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -3462,16 +3218,13 @@ Il permet de mesurer le rapport entre les moyens financiers que le MEDD consacre
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 79 -->
 
 ###### Indicateur n° 3
 
 L’indicateur vise à mesurer l’efficience des moyens budgétaires consacrés à Natura 2000 en isolant, par l’intermédiaire de deux sous-indicateurs, les coûts nécessaires à la définition des objectifs (coût moyen des DOCOB) et les coûts des mesures de gestion contractuelle (coût moyen des contrats).
 
-###### Indicateur n° 1 : Variation moyenne depuis 10 ans de l’indice d’évolution de la biodiversité avifaunistique
-
 <!-- tableau id=p079-t159 pages=79 -->
-Indicateur n° 1 : Variation moyenne depuis 10 ans de l’indice d’évolution de la biodiversité avifaunistique
+- **Titre** : Indicateur n° 1 : Variation moyenne depuis 10 ans de l’indice d’évolution de la biodiversité avifaunistique
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3490,10 +3243,8 @@ Cet indicateur intégrateur donne une vision globale de la tendance d’évoluti
 
 Les cibles mentionnées (> 0) reflètent l’objectif auquel les actions du MEDD en matière de nature et paysages contribuent, à savoir l’arrêt de la perte de la biodiversité.
 
-###### Indicateur n° 2 : Coût de l’action pour le MEDD de l’hectare de surface écologique intéressante couverte par l’un des dispositifs partenariaux compris dans cette action
-
 <!-- tableau id=p079-t440 pages=79 -->
-Indicateur n° 2 : Coût de l’action pour le MEDD de l’hectare de surface écologique intéressante couverte par l’un des dispositifs partenariaux compris dans cette action
+- **Titre** : Indicateur n° 2 : Coût de l’action pour le MEDD de l’hectare de surface écologique intéressante couverte par l’un des dispositifs partenariaux compris dans cette action
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3511,10 +3262,8 @@ Le calcul final de l’indicateur sera effectué par le MEDD par détermination 
 
 L’indicateur est en cours de construction. Les premières données seront disponibles dans le PAP joint au PLF 2007.
 
-###### Indicateur n° 3 : Coût annuel pour le MEDD de Natura 2000 à l’hectare de site doté de comité de pilotage
-
 <!-- tableau id=p079-t701 pages=79 -->
-Indicateur n° 3 : Coût annuel pour le MEDD de Natura 2000 à l’hectare de site doté de comité de pilotage
+- **Titre** : Indicateur n° 3 : Coût annuel pour le MEDD de Natura 2000 à l’hectare de site doté de comité de pilotage
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3527,7 +3276,6 @@ Coût moyen des documents d’objectifs (DOCOB) Coût moyen des contrats
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 80 -->
 
 ###### Sources des données
 
@@ -3545,16 +3293,13 @@ Le deuxième sous-indicateur témoignera de la maîtrise des coûts des mesures 
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 81 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p081-t240 pages=81 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3569,10 +3314,8 @@ Le deuxième sous-indicateur témoignera de la maîtrise des coûts des mesures 
 
 ##### Action n° 01 : Préservation du bon état écologique de l’eau et des milieux aquatiques
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p081-t517 pages=81 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3582,7 +3325,6 @@ Crédits demandés pour 2006
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 82 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3590,10 +3332,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
-###### Dépenses liées à l'activité des services :
-
 <!-- tableau id=p082-t213 pages=82 -->
-Dépenses liées à l'activité des services :
+- **Titre** : Dépenses liées à l'activité des services :
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3606,10 +3346,8 @@ Dépenses liées à l'activité des services :
 
 1 Hors PITE action Bretagne  (426 760 euros en AE et CP)
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p082-t418 pages=82 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3626,7 +3364,6 @@ Des éléments de justification complémentaires relatifs à la subvention pour 
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 83 -->
 
 ###### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -3641,10 +3378,8 @@ Les dépenses de l’action « préservation du bon état écologique de l’eau
 | engagements nouveaux |  |  |  | 15,00 |
 <!-- /tableau -->
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p083-t321 pages=83 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3657,10 +3392,8 @@ DÉPENSES D’INVESTISSEMENT
 
 1 Hors PITE action Bretagne (93 000 euros en AE et CP)
 
-###### PRINCIPALES MESURES DE L’ANNÉE
-
 <!-- tableau id=p083-t517 pages=83 -->
-PRINCIPALES MESURES DE L’ANNÉE
+- **Titre** : PRINCIPALES MESURES DE L’ANNÉE
 
 | (en millions d’euros) | Police de l’eau | Gestion de la transition après décroisement des aides du budget général vers les agences de l’eau | Autres actions non décroisées | SIEau |
 | --- | --- | --- | --- | --- |
@@ -3676,7 +3409,6 @@ PRINCIPALES MESURES DE L’ANNÉE
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 84 -->
 
 <!-- tableau id=p084-t078 pages=84 -->
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
@@ -3686,10 +3418,8 @@ PRINCIPALES MESURES DE L’ANNÉE
 | Total titre 6-3 | 0 | 2 550 383 | 2 550 383 | 0 |
 <!-- /tableau -->
 
-###### Transferts aux autres collectivités
-
 <!-- tableau id=p084-t416 pages=84 -->
-Transferts aux autres collectivités
+- **Titre** : Transferts aux autres collectivités
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3700,10 +3430,8 @@ Transferts aux autres collectivités
 
 1 Hors PITE action Durance (39 000 euros en AE et 35 000 euros en CP)
 
-###### PRINCIPALES MESURES DE L’ANNÉE
-
 <!-- tableau id=p084-t582 pages=84 -->
-PRINCIPALES MESURES DE L’ANNÉE
+- **Titre** : PRINCIPALES MESURES DE L’ANNÉE
 
 | (en millions d’euros) | Police de l’eau | Gestion de la transition après décroisement des aides du budget général vers les agences de l’eau | Autres actions non décroisées | SIEau |
 | --- | --- | --- | --- | --- |
@@ -3715,14 +3443,11 @@ PRINCIPALES MESURES DE L’ANNÉE
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 85 -->
 
 ##### Coûts synthétiques
 
-###### Synthèse des coûts de la police de l’eau
-
 <!-- tableau id=p085-t121 pages=85 -->
-Synthèse des coûts de la police de l’eau
+- **Titre** : Synthèse des coûts de la police de l’eau
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3734,10 +3459,8 @@ Synthèse des coûts de la police de l’eau
 
 ##### Action n° 02 : Gouvernance dans le domaine de l’eau
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p085-t315 pages=85 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3747,7 +3470,6 @@ Crédits demandés pour 2006
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 86 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3755,10 +3477,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
-###### Dépenses liées à l'activité des services :
-
 <!-- tableau id=p086-t197 pages=86 -->
-Dépenses liées à l'activité des services :
+- **Titre** : Dépenses liées à l'activité des services :
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3771,10 +3491,8 @@ Dépenses liées à l'activité des services :
 
 1 Hors PITE action Bretagne (90 000 euros en AE et CP) et PITE action Durance (103 000 euros en AE et CP)
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p086-t369 pages=86 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3803,7 +3521,6 @@ Les dépenses de l’action « gouvernance dans le domaine de l’eau » sont re
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 87 -->
 
 <!-- tableau id=p087-t078 pages=87 -->
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
@@ -3813,10 +3530,8 @@ Les dépenses de l’action « gouvernance dans le domaine de l’eau » sont re
 | Total titre 6-3 | 640 000 | 640 000 | 0 | 640 000 |
 <!-- /tableau -->
 
-###### Transferts aux autres collectivités
-
 <!-- tableau id=p087-t209 pages=87 -->
-Transferts aux autres collectivités
+- **Titre** : Transferts aux autres collectivités
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3827,10 +3542,8 @@ Transferts aux autres collectivités
 | Total titre 6-4 | 907 000 | 907 000 | 0 | 907 000 |
 <!-- /tableau -->
 
-###### PRINCIPALES MESURES DE L’ANNÉE
-
 <!-- tableau id=p087-t471 pages=87 -->
-PRINCIPALES MESURES DE L’ANNÉE
+- **Titre** : PRINCIPALES MESURES DE L’ANNÉE
 
 | (en millions d’euros) | SIEau | Autres actions de gouvernance |
 | --- | --- | --- |
@@ -3841,10 +3554,8 @@ PRINCIPALES MESURES DE L’ANNÉE
 
 ##### Coûts synthétiques
 
-###### Synthèse des coûts du système d’information sur l’eau (action 1 et action 2 du programme « Gestion des milieux et biodiversité »)
-
 <!-- tableau id=p087-t628 pages=87-88 -->
-Synthèse des coûts du système d’information sur l’eau (action 1 et action 2 du programme « Gestion des milieux et biodiversité »)
+- **Titre** : Synthèse des coûts du système d’information sur l’eau (action 1 et action 2 du programme « Gestion des milieux et biodiversité »)
 
 |  | AE 2006 | CP 2006 | CP 2006 sur engagements antérieurs | CP 2006 sur AE nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3862,14 +3573,11 @@ Synthèse des coûts du système d’information sur l’eau (action 1 et action
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 88 -->
 
 ##### Action n° 03 : Développement du réseau des espaces réglementés au titre de la nature et des paysages
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p088-t222 pages=88 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3915,7 +3623,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 89 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -3965,14 +3672,11 @@ CP= 1 049 430 €.
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 90 -->
 
 ##### Action n° 04 : Incitation à la gestion durable du patrimoine naturel
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p090-t147 pages=90 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4019,7 +3723,6 @@ Hormis Natura 2000, les subventions pour charges de service public sont dédiée
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 91 -->
 
 <!-- tableau id=p091-t078 pages=91 -->
 | Chambord |  |  | Æ moyens de fonctionnement pour l’expertise, la connaissance, la recherche et la conservation : |
@@ -4049,7 +3752,6 @@ Les dépenses d’intervention comprises dans la présente action, hormis celles
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 92 -->
 
 <!-- tableau id=p092-t078 pages=92 -->
 | Intitulé du dispositif | Autorisations de programme | Crédits de paiement | Commentaires notamment les conservatoires botaniques nationaux (catégorie 6-4) AE=CP=1,4 M€ AE≠CP : AE=0,4 M€, CP=0,4 M€ |
@@ -4087,12 +3789,9 @@ Les crédits de l’action 4 mis en place dans le cadre de Natura 2000 visent à
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 93 -->
-
-###### Répartition par titre des crédits Natura 2000 pour l’action 4:
 
 <!-- tableau id=p093-t293 pages=93 -->
-Répartition par titre des crédits Natura 2000 pour l’action 4:
+- **Titre** : Répartition par titre des crédits Natura 2000 pour l’action 4:
 
 |  | Titre 3 | Titre 6 |
 | --- | --- | --- |
@@ -4100,10 +3799,8 @@ Répartition par titre des crédits Natura 2000 pour l’action 4:
 | › CP | 5,2 M€ | 16,7 M€ |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p093-t424 pages=93 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4111,21 +3808,18 @@ Répartition par titre des crédits Natura 2000 pour l’action 4:
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 75.822.186 |  | 16.345.383 | 59.476.803 |
 |  | Total pour le programme | 243.175.729 |  | 154.142.022 | 89.033.707 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 94 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p094-t241 pages=94 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4166,12 +3860,9 @@ Opérateurs non principaux ne faisant pas l’objet d’une présentation détai
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 95 -->
-
-### Consolidation des emplois
 
 <!-- tableau id=p095-t124 pages=95 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -4180,10 +3871,8 @@ Consolidation des emplois
 | Total général |  | 4.955 | 5.035 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p095-t263 pages=95 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -4220,7 +3909,6 @@ Ainsi, le programme quadriennal d’intervention de chaque agence, adopté par s
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 96 -->
 
 Les agences de l’eau sont placées sous la tutelle du ministère de l’Ecologie et du Développement Durable (Direction de l’Eau).
 
@@ -4244,7 +3932,9 @@ Les indicateurs communs aux six agences y figurent, et seront renseignés pour l
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p096-t467 pages=96 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p096-t467 pages=96 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -4254,7 +3944,9 @@ Budget prévisionnel 2005
 | 0 | 0 | 1 614 354 | 374 823 | 1 989 177 |
 <!-- /tableau -->
 
-<!-- tableau id=p096-t551 pages=96 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p096-t551 pages=96 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Intervention au bénéfice de l’agriculture | nd | 25 958 | 94 045 | 120 003 |
@@ -4274,23 +3966,20 @@ Rq : total des BP des 6 agences y compris amortissement : 2 202 786 milliers d�
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 97 -->
 
 La colonne « fonctionnement » comprend les aides au fonctionnement et le fonctionnement des agences (inscrit sur la ligne « fonctions de support et autres dépenses »). Le total, soit 692 875 milliers d’euros, additionne deux notions différentes.
 
 Les ressources et les dépenses de l’opérateur s’équilibrent par un prélèvement sur fonds de roulement de 196 734 milliers d’euros.
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p097-t171 pages=97 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 | Emplois (ETPT) rémunérés par l’opérateur | Prévision 2005 › 1845* | Prévision 2006 › 1845* |
 | --- | --- | --- |
 | Autres emplois (ETPT) en fonction dans l’opérateur | 3 | 3 |
 | Total | 1848 | 1848 |
 
-* dont 45 en sureffectif budgétaire
+- **Note** : * dont 45 en sureffectif budgétaire
 <!-- /tableau -->
 
 ##### Conseil supérieur de la pêche
@@ -4337,12 +4026,9 @@ En ce qui concerne l’activité de soutien, et plus particulièrement la gestio
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 98 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p098-t103 pages=98 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4363,7 +4049,9 @@ en milliers  d’euros)
 | 10.500 | 1.980 | 34.900 | 2 780 | 50 160 |
 <!-- /tableau -->
 
-<!-- tableau id=p098-t359 pages=98 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p098-t359 pages=98 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Police de la pêche et des milieux aquatiques | 19 735 | 767 | 5 042 | 25 544 |
@@ -4376,10 +4064,8 @@ en milliers  d’euros)
 
 (1) inclus les écritures pour ordre dont amortissements (compte 68 : 1 952 000 €, quote-part de subvention d’investissement :: 154 000 €)
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p098-t538 pages=98 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -4402,7 +4088,6 @@ Il acquiert et gère les espaces naturels les plus remarquables du littoral, en 
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 99 -->
 
 En 30 ans, le Conservatoire est devenu propriétaire de 70 500 hectares, représentant environ 300 ensembles et environ 750 km de rivages.
 
@@ -4476,12 +4161,9 @@ Par ailleurs, l’ensemble des terrains acquis par le Conservatoire et les moyen
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 100 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p100-t103 pages=100 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4494,7 +4176,9 @@ Le PLF 2006 prévoit l’affectation au budget du Conservatoire de l’Espace li
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p100-t303 pages=100 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p100-t303 pages=100 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -4506,18 +4190,17 @@ Budget prévisionnel 2005
 
 8M€ de subventions de l’État inscrits au budget du Conservatoire provenant de l’adoption de la loi de finances rectificative pour 2004 et 0,3 M€ inscrits en loi de finances initiale à titre non-reconductible mais exclus du budget prévisionnel justifient l’écart avec les montants inscrits en LFI 2005.
 
-<!-- tableau id=p100-t440 pages=100 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p100-t440 pages=100 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 4.769 | 5.056 | 21.504 | 31.329 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p100-t544 pages=100 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -4538,7 +4221,6 @@ Parc national des Cévennes ; Parc national des Écrins ; Parc national de la Gu
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 101 -->
 
 Parc national de Port-Cros ; Parc national des Pyrénées Occidentales ; Parc national de la Vanoise.
 
@@ -4584,10 +4266,8 @@ que sont les habitats dits prioritaires au niveau européen et les habitats spé
 
 mis en évidence, dans le cadre de l’action « Développement du réseau des espaces réglementés au titre de la nature et des paysages », les coûts à l’hectare, pour l’État (ministère de l’Écologie et du développement durable), en fonctionnement comme en investissement, des espaces protégés par la voie réglementaire : les Parcs nationaux et les réserves naturelles nationales.
 
-#### Financements de l’État
-
 <!-- tableau id=p101-t560 pages=101 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4600,14 +4280,13 @@ Financements de l’État
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 102 -->
 
 #### Budget prévisionnel 2005
 
 (en milliers  d’euros)
 
 <!-- tableau id=p102-t129 pages=102 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -4618,10 +4297,8 @@ Ressources de l’opérateur
 | 21.961 11.387 5.468 38.816 |  |  |  |  |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p102-t296 pages=102 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -4664,7 +4341,6 @@ Il permettra de mieux suivre l’accomplissement  des missions sur les activité
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 103 -->
 
 ###### Recherche :
 
@@ -4696,10 +4372,8 @@ Il permettra de mieux suivre l’accomplissement  des missions sur les activité
 
 -construction et valorisation de programmes de vulgarisation et de formation.
 
-#### Financements de l’État
-
 <!-- tableau id=p103-t338 pages=103 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4713,7 +4387,9 @@ Les transferts et dotations correspondent aux conventions d’indemnisation de d
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p103-t531 pages=103 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p103-t531 pages=103 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -4725,8 +4401,9 @@ Budget prévisionnel 2005
 *dont 3 M€ issus de la LFR 2004
 <!-- /tableau -->
 
-<!-- tableau id=p103-t631 pages=103 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p103-t631 pages=103 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -4737,12 +4414,9 @@ Le déséquilibre entre les ressources et les dépenses de l’opérateur est d�
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 104 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p104-t102 pages=104 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -4755,7 +4429,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 105 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4801,12 +4474,9 @@ CONDUITE ET PILOTAGE DES POLITIQUES DE L’AGRICULTURE
 
 <!-- p. 106 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 106 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p106-t106 pages=106 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -4849,7 +4519,6 @@ Les déversements du programme « Conduite et pilotage des politiques environnem
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2006 Programme 153 : Gestion des milieux et biodiversité -->
-<!-- pied-page: 107 -->
 
 - déversement de la masse salariale globale du MEDD (concentrée initialement dans l’action ‘management et soutien’), pour la part d’activité de l’ensemble des personnels du MEDD qui concerne effectivement les finalités de chaque action du programme (masse salariale de production) et pour une part de la masse salariale des fonctions support globales, au prorata de ce que la masse salariale de production de chaque action représente de la masse salariale de production totale ;
 
@@ -4923,7 +4592,6 @@ RAP : rapport annuel de performance
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 109 -->
 
 # Programme 211 :
 
@@ -4933,16 +4601,13 @@ RAP : rapport annuel de performance
 
 <!-- p. 110 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 110 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p110-t244 pages=110 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4957,10 +4622,8 @@ Autorisations d’engagement
 | Totaux |  | 224.039.650 | 47.766.726 | 5.033.625 | 10.676.332 | 287.516.333 | 657.365 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p110-t461 pages=110 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4977,14 +4640,11 @@ Crédits de paiement
 
 <!-- p. 111 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 111 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p111-t174 pages=111 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4999,10 +4659,8 @@ Autorisations d’engagement
 | Totaux | 139.352.678 | 49.471.156 | 7.666.000 | 13.384.300 | 209.874.134 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p111-t390 pages=111 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5019,12 +4677,9 @@ Crédits de paiement
 
 <!-- p. 112 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 112 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p112-t131 pages=112 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5052,14 +4707,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 113 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p113-t222 pages=113 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5094,7 +4746,6 @@ Action n°08 (0,67%)
 
 <!-- p. 114 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 114 -->
 
 ### Présentation du programme
 
@@ -5142,7 +4793,6 @@ Le programme est structuré en 8 actions :
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 115 -->
 
 ### Présentation des actions
 
@@ -5181,12 +4831,9 @@ Le séminaire gouvernemental du 23 février 2005 a réaffirmé son intérêt pou
 
 <!-- p. 116 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 116 -->
-
-###### Indicateur n° 1 : Nombre de projets de développement durable locaux répondant aux critères de reconnaissance des agendas 21
 
 <!-- tableau id=p116-t107 pages=116 -->
-Indicateur n° 1 : Nombre de projets de développement durable locaux répondant aux critères de reconnaissance des agendas 21
+- **Titre** : Indicateur n° 1 : Nombre de projets de développement durable locaux répondant aux critères de reconnaissance des agendas 21
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5227,14 +4874,11 @@ L’indicateur n° 1 de croissance annuelle de consultations du site de l’inst
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 117 -->
 
 L’indicateur n° 2 « taux de réponse aux demandes des organisations internationales » est aussi un indicateur intégré puisqu’il tient compte à la fois de la complétude, de la fraîcheur et de la rapidité de mise à disposition des données.
 
-###### Indicateur n° 1 : Croissance annuelle du nombre de consultations des informations mises à disposition par voie électronique
-
 <!-- tableau id=p117-t159 pages=117 -->
-Indicateur n° 1 : Croissance annuelle du nombre de consultations des informations mises à disposition par voie électronique
+- **Titre** : Indicateur n° 1 : Croissance annuelle du nombre de consultations des informations mises à disposition par voie électronique
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5253,10 +4897,8 @@ L’indicateur est fourni annuellement. Si cela est possible, il distinguera deu
 
 -l’utilisation par les citoyens, les acteurs économiques et les collectivités territoriales.
 
-###### Indicateur n° 2 : Taux de réponse aux demandes des organisations internationales
-
 <!-- tableau id=p117-t376 pages=117 -->
-Indicateur n° 2 : Taux de réponse aux demandes des organisations internationales
+- **Titre** : Indicateur n° 2 : Taux de réponse aux demandes des organisations internationales
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5295,7 +4937,6 @@ Le pilotage de l’action est assuré par la DGA.
 
 <!-- p. 118 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 118 -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -5309,10 +4950,8 @@ Il est proposé d’apprécier la proportion d’interlocuteurs du MEDD considé
 
 La multiplication des accords internationaux en matière d’environnement au cours des dernières années est la traduction du caractère de plus en plus global des problématiques environnementales. Ceci doit donc conduire le MEDD à s’organiser pour mieux peser sur les débats internationaux et par conséquent à mobiliser son expertise et son savoir-faire pour contribuer à l’élaboration des positions françaises puis à leur diffusion.
 
-###### Indicateur n° 1 : Pourcentage des interlocuteurs du MEDD considérant que celui-ci contribue significativement au renforcement de l’influence de la France à l’international
-
 <!-- tableau id=p118-t388 pages=118 -->
-Indicateur n° 1 : Pourcentage des interlocuteurs du MEDD considérant que celui-ci contribue significativement au renforcement de l’influence de la France à l’international
+- **Titre** : Indicateur n° 1 : Pourcentage des interlocuteurs du MEDD considérant que celui-ci contribue significativement au renforcement de l’influence de la France à l’international
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5335,7 +4974,6 @@ L’effort porte aussi sur la coordination, l’animation et le soutien aux serv
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 119 -->
 
 - les établissements publics
 
@@ -5396,12 +5034,9 @@ L’objectif s’inscrit dans la démarche soutenue par le Premier ministre au t
 
 <!-- p. 120 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 120 -->
-
-###### Indicateur n° 1 : Transposition des directives communautaires
 
 <!-- tableau id=p120-t097 pages=120 -->
-Indicateur n° 1 : Transposition des directives communautaires
+- **Titre** : Indicateur n° 1 : Transposition des directives communautaires
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5445,10 +5080,8 @@ Exemple :
 
 En conclusion, à partir des mêmes données, la première partie de l’indicateur donne un résultat de deux directives restant à transposer au 31/12/04. Sur ces deux directives, une seule directive arrivait à échéance en 2004 et n’a pas été transposée dans l’année 2004.
 
-###### Indicateur n° 2 : Taux de contentieux communautaires gagnés par grief relevant du MEDD
-
 <!-- tableau id=p120-t588 pages=120 -->
-Indicateur n° 2 : Taux de contentieux communautaires gagnés par grief relevant du MEDD
+- **Titre** : Indicateur n° 2 : Taux de contentieux communautaires gagnés par grief relevant du MEDD
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5465,7 +5098,6 @@ Calcul du nombre de requêtes déposées correspondant à X griefs relevant du M
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 121 -->
 
 ##### Action n° 05 : Management et soutien
 
@@ -5503,7 +5135,6 @@ La mise en œuvre de l’action implique l’ensemble des administrations centra
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 122 -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -5519,10 +5150,8 @@ L’objectif de l’action consiste à mieux coordonner les mouvements de person
 
 -un troisième indicateur mesure la surface immobilière par agent.
 
-###### Indicateur n° 1 : Nombre de postes pourvus sur nombre de postes ouverts, sur une période de recrutement d’une année
-
 <!-- tableau id=p122-t380 pages=122 -->
-Indicateur n° 1 : Nombre de postes pourvus sur nombre de postes ouverts, sur une période de recrutement d’une année
+- **Titre** : Indicateur n° 1 : Nombre de postes pourvus sur nombre de postes ouverts, sur une période de recrutement d’une année
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5535,10 +5164,8 @@ Indicateur n° 1 : Nombre de postes pourvus sur nombre de postes ouverts, sur un
 
 - Les informations (nombre de postes ouverts et nombre de postes pourvus) seront mises à jour par catégorie d’emploi et par service pour l’ensemble des effectifs du MEDD (correspondant au plafond d’emplois ministériel), après chaque commission administrative paritaire (CAP) de mutation ou chaque recrutement direct. L’indicateur (somme des postes pourvus sur somme des postes publiés) sera construit en juillet, sur les 12 mois écoulés et pour tous les types de postes publiés (du 01/07 au 30/06)
 
-###### Indicateur n° 2 : Dépense moyenne de fonctionnement par agent
-
 <!-- tableau id=p122-t569 pages=122 -->
-Indicateur n° 2 : Dépense moyenne de fonctionnement par agent
+- **Titre** : Indicateur n° 2 : Dépense moyenne de fonctionnement par agent
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5553,12 +5180,9 @@ Indicateur n° 2 : Dépense moyenne de fonctionnement par agent
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 123 -->
-
-###### Indicateur n° 3 : Nombre de m2 par agent
 
 <!-- tableau id=p123-t097 pages=123 -->
-Indicateur n° 3 : Nombre de m2 par agent
+- **Titre** : Indicateur n° 3 : Nombre de m2 par agent
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5616,16 +5240,13 @@ Le choix de l’objectif du MEDD en matière d’information et de communication
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 124 -->
 
 ###### Indicateurs
 
 Les deux indicateurs retenus permettent de mesurer si l’objectif est atteint pour le public en tant que citoyen-contribuable (indicateur n° 1) et en tant qu’acteur des politiques environnementales (indicateur n° 2).
 
-###### Indicateur n° 1 : Perception par le public des politiques environnementales : niveau de connaissance des grandes orientations des politiques environnementales par le public
-
 <!-- tableau id=p124-t176 pages=124 -->
-Indicateur n° 1 : Perception par le public des politiques environnementales : niveau de connaissance des grandes orientations des politiques environnementales par le public
+- **Titre** : Indicateur n° 1 : Perception par le public des politiques environnementales : niveau de connaissance des grandes orientations des politiques environnementales par le public
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5638,10 +5259,8 @@ Indicateur n° 1 : Perception par le public des politiques environnementales : n
 
 - L’indicateur est obtenu en faisant la moyenne annuelle du pourcentage de la population qui s’estime bien informé sur les grandes orientations de la politique générale du ministère ainsi que sur ses politiques thématiques (déchets, eau, air…).
 
-###### Indicateur n° 2 : Perception par le public des politiques environnementales : niveau d’implication du public en tant qu’acteur des politiques environnementales
-
 <!-- tableau id=p124-t354 pages=124 -->
-Indicateur n° 2 : Perception par le public des politiques environnementales : niveau d’implication du public en tant qu’acteur des politiques environnementales
+- **Titre** : Indicateur n° 2 : Perception par le public des politiques environnementales : niveau d’implication du public en tant qu’acteur des politiques environnementales
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5674,7 +5293,6 @@ En s’appuyant sur cette capacité d’expertise, le MEDD produit le cadre juri
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 125 -->
 
 ###### 2. Les opérateurs
 
@@ -5707,10 +5325,8 @@ Les indicateurs retenus permettent de mesurer :
 
 -d’autre part, l’activité de garant environnemental. Cette dernière est reflétée par la production et la coproduction de textes réglementaires et par l’impact des avis émis par le MEDD.
 
-###### Indicateur n° 1 : Nombre d’équivalents-études produits par le MEDD en matière d’évaluation économique et environnementale satisfaisant un niveau de qualité défini, dont taux des équivalents-études publiés/diffusés
-
 <!-- tableau id=p125-t554 pages=125 -->
-Indicateur n° 1 : Nombre d’équivalents-études produits par le MEDD en matière d’évaluation économique et environnementale satisfaisant un niveau de qualité défini, dont taux des équivalents-études publiés/diffusés
+- **Titre** : Indicateur n° 1 : Nombre d’équivalents-études produits par le MEDD en matière d’évaluation économique et environnementale satisfaisant un niveau de qualité défini, dont taux des équivalents-études publiés/diffusés
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5726,12 +5342,9 @@ Indicateur n° 1 : Nombre d’équivalents-études produits par le MEDD en mati�
 
 <!-- p. 126 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 126 -->
-
-###### Indicateur n° 2 : Taux des avis émis par le MEDD dans le cadre de l’évaluation environnementale et de l’intégration de l’environnement dans les politiques publiques suivis par leurs destinataires (pouvoirs publics, maîtres d’ouvrage)
 
 <!-- tableau id=p126-t118 pages=126 -->
-Indicateur n° 2 : Taux des avis émis par le MEDD dans le cadre de l’évaluation environnementale et de l’intégration de l’environnement dans les politiques publiques suivis par leurs destinataires (pouvoirs publics, maîtres d’ouvrage)
+- **Titre** : Indicateur n° 2 : Taux des avis émis par le MEDD dans le cadre de l’évaluation environnementale et de l’intégration de l’environnement dans les politiques publiques suivis par leurs destinataires (pouvoirs publics, maîtres d’ouvrage)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5762,16 +5375,13 @@ Aucun objectif n’est mentionné car, la CNDP ne pouvant s’autosaisir, son ac
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 127 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p127-t240 pages=127 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5790,10 +5400,8 @@ Aucun objectif n’est mentionné car, la CNDP ne pouvant s’autosaisir, son ac
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p127-t528 pages=127 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -5802,7 +5410,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  | 959 | 969 | \+10 | 39.539.520 |
 | Total |  | 3.647 | 3.717 | \+70 | 224.039.650 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -5813,7 +5421,6 @@ Le programme 211 du MEDD comprend 3 799 agents, soit 3 717 ETPT, dont 1 821 agen
 
 <!-- p. 128 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 128 -->
 
 ##### HYPOTHÈSES DE SORTIES
 
@@ -5857,16 +5464,13 @@ Le montant des cotisations employeur à la Caisse nationale d’allocations fami
 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 129 -->
 
 ##### PRINCIPALES MESURES CATÉGORIELLES
 
 Une enveloppe pour les mesures catégorielles de 1 487 115 € a été prévue, correspondant aux mesures dites mesures « miroir ». Ces mesures ont été actées au bénéfice des agents appartenants à des corps gérés par les ministères partenaires du MEDD (Équipement, Agriculture, Finances).
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p129-t181 pages=129 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 | Répartition des emplois par action / sous-action |  |
 | --- | --- |
@@ -5886,7 +5490,7 @@ Effectifs et activité des services
 L’effectif est constitué d’un socle de 3647 ETPT auxquels s’ajoutent 46 ETPT provenant d’un transfert des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) vers le MEDD au titre du renforcement de l’inspection des installations classées et de 26 ETPT du transfert des emplois INSEE correspondant aux personnels des corps concernés exerçant au MEDD. Deux emplois sont supprimés.
 
 <!-- tableau id=p129-t439 pages=129 -->
-Les personnels inscrits sur l’action 5 « Management et soutien » et l’action 8 « Commission nationale du débat public », sont répartis en 3 catégories : A, B et C :
+- **Titre** : Les personnels inscrits sur l’action 5 « Management et soutien » et l’action 8 « Commission nationale du débat public », sont répartis en 3 catégories : A, B et C :
 
 |  | Nombre d’ETPT | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -5909,16 +5513,13 @@ En ce qui concerne les crédits d'action sociale, d'hygiène et de sécurité et
 
 <!-- p. 130 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 130 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Développement durable
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p130-t212 pages=130 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5948,7 +5549,6 @@ Ces crédits sont consacrés :
 
 <!-- p. 131 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 131 -->
 
 Les crédits de cette action couvrent également les frais liés à la formation au développement durable (196 759 € d’AE et de CP au titre du PLF 2006 contre 249 648 € au titre de la loi de finances initiale (LFI) pour 2005). Cette baisse de 52 889 € (soit 21,19%) traduit le développement du multi-partenariat dans les formations à l’éco-responsabilité et au développement durable.
 
@@ -5976,7 +5576,6 @@ Les crédits d’intervention de cette action comprennent également les crédit
 
 <!-- p. 132 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 132 -->
 
 - contribuant au développement d’une véritable éducation à l’environnement pour un développement durable allant au-delà de l’information ou de la sensibilisation et permettant des actions à impact collectif visant un public en milieu urbain et pouvant entraîner une évolution des comportements. Ce soutien ne doit pas être réservé à des projets s’adressant à un public jeune. Il doit encourager les associations portant des initiatives si possible innovantes visant les adultes, en milieu professionnel notamment.
 
@@ -5992,10 +5591,8 @@ Les principales subventions versées régulièrement à la fédération FNE, à 
 
 ##### Action n° 02 : Connaissance environnementale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p132-t492 pages=132 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6019,7 +5616,6 @@ Les opérations prévues en 2006 s'inscrivent dans les thèmes prioritaires de l
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 133 -->
 
 Parmi les opérations importantes en 2006, il y aura à achever le rapport sur l'état de l'environnement en France commencé en 2005, à participer aux opérations du système d'information "nature et paysages" ainsi qu'à l'observatoire statistique de la biodiversité et à transmettre aux organisations internationales des flux de données.
 
@@ -6049,10 +5645,8 @@ Deux chantiers importants commencés en 2005, la rénovation du système d’inf
 
 ##### Action n° 03 : Action internationale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p133-t636 pages=133 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6062,7 +5656,6 @@ Crédits demandés pour 2006
 
 <!-- p. 134 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 134 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -6102,7 +5695,6 @@ Les crédits d’intervention de cette action (1 737 042 € en autorisations d�
 
 <!-- p. 135 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 135 -->
 
 De façon globalisée par type de transferts et type de bénéficiaires, les dépenses d’intervention peuvent se résumer de la façon suivante :
 
@@ -6112,10 +5704,8 @@ De façon globalisée par type de transferts et type de bénéficiaires, les dé
 
 ##### Action n° 04 : Qualité de la réglementation et efficacité de la police de l’environnement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p135-t296 pages=135 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6137,10 +5727,8 @@ Les crédits de fonctionnement dédiés à l’efficacité et mise en œuvre de 
 
 ##### Action n° 05 : Management et soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p135-t662 pages=135 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6150,7 +5738,6 @@ Crédits demandés pour 2006
 
 <!-- p. 136 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 136 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -6192,7 +5779,6 @@ Concernant l’eau et milieux aquatiques (300 000 €) : l’IFORE tente de rép
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 137 -->
 
 L’IFORE a également un programme très complet :
 
@@ -6218,7 +5804,6 @@ Il s’agit, en administration centrale, des frais de déplacement, de réceptio
 
 <!-- p. 138 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 138 -->
 
 Ces crédits correspondent à 5.061.653 € d’AE et de CP.
 
@@ -6256,14 +5841,11 @@ Les crédits d’investissement informatique de cette action (731 975 € en aut
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 139 -->
 
 ##### Action n° 06 : Information et communication
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p139-t170 pages=139 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6295,14 +5877,11 @@ Enfin, le ministère poursuivra avec 48 707 € la professionnalisation des agen
 
 <!-- p. 140 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 140 -->
 
 ##### Action n° 07 : Evaluation et expertise
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p140-t147 pages=140 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6332,7 +5911,6 @@ Les crédits d'intervention de cette action sont destinés à la constitution de
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 141 -->
 
 <!-- tableau id=p141-t091 pages=141 -->
 |  | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
@@ -6343,10 +5921,8 @@ Les crédits d'intervention de cette action sont destinés à la constitution de
 
 ##### Action n° 08 : Commission nationale du débat public
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p141-t230 pages=141 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6374,12 +5950,9 @@ La CNDP loue également un box archives pour un montant de 6 000 € (AE=CP).
 
 <!-- p. 142 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 142 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p142-t125 pages=142 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -6387,12 +5960,11 @@ La CNDP loue également un box archives pour un montant de 6 000 € (AE=CP).
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 32.513.010 |  | 5.771.538 | 26.741.472 |
 |  | Total pour le programme | 320.029.343 |  | 287.456.150 | 32.573.193 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 143 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -6444,12 +6016,9 @@ POLLUTIONS
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 144 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p144-t106 pages=144 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -6491,7 +6060,6 @@ Pour autant, le programme « Conduite et pilotage des politiques environnemental
 
 <!-- p. 145 -->
 <!-- entete-page: PLF 2006 Programme 211 : Conduite et pilotage des politiques environnementales et développement durable -->
-<!-- pied-page: 145 -->
 
 ###### Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
 

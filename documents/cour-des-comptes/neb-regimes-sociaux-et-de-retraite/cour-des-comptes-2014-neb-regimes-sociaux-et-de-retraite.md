@@ -40,10 +40,8 @@ errata: []
 
 ### Programme 197 – Régimes de retraite et de sécurité sociale des marins
 
-### Programme 198 – Régimes sociaux et de retraite des transports terrestres
-
 <!-- tableau id=p002-t356 pages=2 -->
-Programme 198 – Régimes sociaux et de retraite des transports terrestres
+- **Titre** : Programme 198 – Régimes sociaux et de retraite des transports terrestres
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -249,10 +247,8 @@ Les dépenses de subvention aux régimes spéciaux contenus dans la Mission ont 
 
 ###### Tableau n° 3 : Crédits autorisés, disponibles et exécutés par action (M€,
 
-###### AE=CP)
-
 <!-- tableau id=p012-t497 pages=12 -->
-AE=CP)
+- **Titre** : AE=CP)
 
 |  | LFI 2014 | Crédits disponibles après LFR et régulation | Crédits consommés | Ecart à la LF régulée | Ecart à la LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -264,9 +260,9 @@ AE=CP)
 | ENIM (P 197) | 825,5 | 820,2 | 820,2 | 0 | -5,3 |
 | Mines, SEITA et autres (P 195) | 1556,8 | 1556,8 | 1556,8 | 0 | 0 |
 | Total | 6513,4 | 6506,3 | 6506,4 | 0 | -7 |
-<!-- /tableau -->
 
-Sources : direction générale des infrastructures, des transports et de la mer, direction des affaires maritimes, direction du budget
+- **Source** : direction générale des infrastructures, des transports et de la mer, direction des affaires maritimes, direction du budget
+<!-- /tableau -->
 
 Concernant l’ENIM (P 197), une sous-exécution de 8 M€ a été prévue dès le mois de mai 2014, confirmée alors par l’établissement. Cette prévision a donné lieu à un gel de 5 M€ en fin d’année8. Cet écart s’explique par le gel de revalorisation des trois derniers mois de pensions, la prise en compte du versement (en 2015) d’une prime forfaitaire de 40€ pour les pensions inférieures à 1200€, et pour le reste par la démographie du régime, au sein duquel les carrières incomplètes représentent une part croissante.
 
@@ -316,10 +312,8 @@ L’ampleur de la sous-budgétisation pouvait être connue dès la phase de prog
 
 ###### Tableau n° 4 : La sous-budgétisation des crédits à destination des fonds
 
-###### CFA de 2011 à 2015 (M€, AE=CP)
-
 <!-- tableau id=p016-t203 pages=16 -->
-CFA de 2011 à 2015 (M€, AE=CP)
+- **Titre** : CFA de 2011 à 2015 (M€, AE=CP)
 
 | Subvention État (M€) | 2011 | 2012 | 2013 | 2014 | 2015 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -329,9 +323,9 @@ CFA de 2011 à 2015 (M€, AE=CP)
 | Ecart à la prévision (a-b) | 3,6 | 6,2 | 4 | 46,7 |  |
 | Restes-à-payer en fin d’année | N/A | N/A | 8,2 | 17,9 |  |
 | Avance consentie par les partenaires sociaux | 13,5 | 13,5 | 13,5 | 4,5 |  |
-<!-- /tableau -->
 
-Sources : direction générale des infrastructures, des transports et de la mer
+- **Source** : direction générale des infrastructures, des transports et de la mer
+<!-- /tableau -->
 
 La programmation de la loi de finances pour 2015 prend en compte 4,5 M€ d’avances restant à payer par l’Etat. Si cette programmation  s’avérait exacte, il demeurerait toutefois, selon les informations transmises par la DGITM, 17,9 M€ de restes-à-payer issues des sous-budgétisations antérieures. S’agissant de dépenses obligatoires résultant d’engagements contractuels de l’Etat, cette sous-budgétisation récurrente fait peser un risque de sincérité sur les lois de finances successives. L’extrême difficulté à obtenir des informations fiables sur les paramètres du dispositif des fonds CFA, aussi bien sur ses déterminants sur ses aspects financiers, complique considérablement l’exercice de budgétisation de la subvention aux fonds CFA. La surconsommation des crédits sur ce dispositif est donc la conséquence d’une sous-budgétisation initiale des crédits aggravée par cette absence de transparence dans la gestion ; celle-ci renvoie plus largement au pilotage défaillant du dispositif des fonds CFA décrit en annexe n°3.
 
@@ -350,10 +344,8 @@ S’agissant de dépenses de pensions présentant un caractère obligatoire, les
 
 Seule l’annulation de crédits sur le P 197 par décret de virement du 17 novembre 2014 est intervenue après la levée de la réserve et n’a donc pas pu être imputée sur celle-ci. Toutefois, cette annulation, motivée par la baisse prévisible du niveau des pensions exécutées, a pu être réalisée dans des conditions permettant à l’organisme gestionnaire (ENIM) d’assurer ses dépenses obligatoires tout en conservant un niveau de trésorerie proche du niveau visé en programmation initiale, mais faible (44 M€)16.
 
-###### Tableau n° 5 : Mise en réserve et levées de réserve par programme
-
 <!-- tableau id=p017-t448 pages=17 -->
-Tableau n° 5 :  Mise en réserve et levées de réserve par programme
+- **Titre** : Tableau n° 5 :  Mise en réserve et levées de réserve par programme
 
 | M€ (AE=CP) | Taux de mise en réserve appliqué | Montant mis en réserve | Surgel | Levée de la réserve | Réserve résiduelle |
 | --- | --- | --- | --- | --- | --- |
@@ -363,9 +355,9 @@ Tableau n° 5 :  Mise en réserve et levées de réserve par programme
 | Action 3 | 7% |  | 15,0 (LFR) |  |  |
 | Action 4 | 7% |  |  |  |  |
 | Action 5 | 7% |  |  |  |  |
-<!-- /tableau -->
 
-Sources : CBCM du ministère de l’écologie, CBCM du ministère des finances
+- **Source** : CBCM du ministère de l’écologie, CBCM du ministère des finances
+<!-- /tableau -->
 
 ##### 2 - Une régulation infra-annuelle insatisfaisante du programme 198
 
@@ -399,10 +391,8 @@ A mi-parcours de l’exécution du budget triennal 2013-2015, la Mission appara�
 
 ###### Tableau n° 6 : Crédits autorisés dans la LPFP 2013-2015 et crédits
 
-###### consommés (M€, AE=CP)
-
 <!-- tableau id=p019-t203 pages=19 -->
-consommés (M€, AE=CP)
+- **Titre** : consommés (M€, AE=CP)
 
 |  | 2013 | 2014 | 2015 (p) |
 | --- | --- | --- | --- |
@@ -419,9 +409,9 @@ consommés (M€, AE=CP)
 | › Triennal | 6540 | 6750 | 6840 |
 | › LFI | 6543,3 | 6513,3 | 6414 |
 | › exécuté | 6437,9 | 6506,3 | 6414 (p) |
-<!-- /tableau -->
 
-Sources : loi de programmation des finances publiques 2013-2015, lois de finances pour 2013, 2014 et 2015
+- **Source** : loi de programmation des finances publiques 2013-2015, lois de finances pour 2013, 2014 et 2015
+<!-- /tableau -->
 
 b) Une sous-exécution largement due à la moindre inflation
 
@@ -474,10 +464,8 @@ Par rapport aux précédentes prévisions fournies en 2012 par les caisses de re
 
 ###### Tableau n° 7 : Ecart entre les prévisions de 2012 et 2014 des pensions des
 
-###### CPRP-SNCF et CRP-RATP après la réforme de 2008 (M€)
-
 <!-- tableau id=p022-t203 pages=22 -->
-CPRP-SNCF et CRP-RATP après la réforme de 2008 (M€)
+- **Titre** : CPRP-SNCF et CRP-RATP après la réforme de 2008 (M€)
 
 | M€ courants | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,18 +537,16 @@ Deux organismes présentent également des frais financiers financés par la sub
 
 ###### Tableau n° 8 : Charges financières des organismes subventionnés de
 
-###### 2010 à 2014 (M€, AE=CP)
-
 <!-- tableau id=p026-t306 pages=26 -->
-2010 à 2014 (M€, AE=CP)
+- **Titre** : 2010 à 2014 (M€, AE=CP)
 
 | M€ | 2010 | 2011 | 2012 | 2013 | 2014 (p) |
 | --- | --- | --- | --- | --- | --- |
 | CPRP-SNCF | 4,4 | 5,6 | 4,8 | 3,6 | 5,1 |
 | CANSSM | 3,6 | 1,3 | 4,8 | 4 | 3,9 |
-<!-- /tableau -->
 
-Sources : lois de finances et de règlement de 2010 à 2015
+- **Source** : lois de finances et de règlement de 2010 à 2015
+<!-- /tableau -->
 
 Comme la Cour l’avait mis en lumière dans son analyse de l’exécution budgétaire de l’exercice 2013, la mensualisation du paiement des allocations de la caisse de la SNCF, qui sera effective au 1er janvier 2016, permettra de réduire fortement ces charges pour l’avenir.
 
@@ -583,10 +569,8 @@ Comme cela avait été mis en évidence dans la NEB pour 2013, l’ENIM s’est 
 
 ###### Tableau n° 9 : Charges de personnel et de fonctionnement de l’ENIM :
 
-###### objectifs et crédits consommés (2013-2015)
-
 <!-- tableau id=p027-t472 pages=27 -->
-objectifs et crédits consommés (2013-2015)
+- **Titre** : objectifs et crédits consommés (2013-2015)
 
 |  | 2013 | 2014 | 2015 | 2014/2013 | 2015/2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -606,9 +590,9 @@ objectifs et crédits consommés (2013-2015)
 | Total dépenses de fonctionnement |  |  |  |  |  |
 | Objectif COG | 34,1 | 32,24 | 30,41 | -5,5% | -10,8% |
 | Exécution | 29,87 | 27,95 |  | -6,4% |  |
-<!-- /tableau -->
 
-Sources : direction des affaires maritimes, ENIM
+- **Source** : direction des affaires maritimes, ENIM
+<!-- /tableau -->
 
 En 2014, le rythme de réduction obtenu est supérieur à celui prévu par la COG sur l’ensemble des postes, et les objectifs de la COG pour la période 2013-2015 sont déjà atteints. Cependant les objectifs de départ de 2013 présents dans la COG étaient déjà, pour la plupart, atteints fin 2012. Ce sous-calibrage initial de la COG devra faire l’objet d’une attention particulière au cours du renouvellement de la COG qui entrera en vigueur pour la période commençant au 1er janvier 2016.
 
@@ -670,10 +654,8 @@ La Cour a reconstitué rétrospectivement l’évolution de ces principaux déte
 
 ###### Tableau n° 11 : Evolution des principaux déterminants des pensions des
 
-###### CPRP-SNCF et CRP-RATP depuis 2010 (M€, AE=CP)
-
 <!-- tableau id=p031-t203 pages=31 -->
-CPRP-SNCF et CRP-RATP depuis 2010 (M€, AE=CP)
+- **Titre** : CPRP-SNCF et CRP-RATP depuis 2010 (M€, AE=CP)
 
 |  |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -690,9 +672,9 @@ CPRP-SNCF et CRP-RATP depuis 2010 (M€, AE=CP)
 | › | Stock | 1 860,00 € | 1 857,50 € | 1 966,67 € | 2 011,67 € |
 | › |  | 1,60% | -0,1% | 5,9% | 2,3% |
 | Revalorisation des pensions |  | 0,90% | 2,10% | 2,10% | 1,30% |
-<!-- /tableau -->
 
-Sources : CPRP-SNCF, CRP-RATP (rapports d’activité, comptés)
+- **Source** : CPRP-SNCF, CRP-RATP (rapports d’activité, comptés)
+<!-- /tableau -->
 
 b) L’absence préjudiciable de mise en lumière des impacts des réformes
 
@@ -732,18 +714,16 @@ La comparaison des résultats entre régimes apparaît peu pertinente : d’une 
 
 ###### Tableau n° 12 : Principaux indicateurs de performance de la Mission
 
-###### (prévisions de réalisation 2014)
-
 <!-- tableau id=p033-t203 pages=33 -->
-(prévisions de réalisation 2014)
+- **Titre** : (prévisions de réalisation 2014)
 
 |  | CPRP-SNCF | CPR-RATP | ENIM | CANSSM |
 | --- | --- | --- | --- | --- |
 | ratio de frais de gestion (c€) | 0,45 | 0,63 | 0,89 | 1,26 |
 | coût unitaire de liquidation (€) | 328 | 460 | 856 | 175 |
-<!-- /tableau -->
 
-Sources : direction générale des infrastructures, des transports et de la mer, direction des affaires maritimes, direction du budget
+- **Source** : direction générale des infrastructures, des transports et de la mer, direction des affaires maritimes, direction du budget
+<!-- /tableau -->
 
 L’existence de biais limitant la comparaison entre les indicateurs de gestion retenus a déjà été soulignée par l’Inspection générale des finances (IGF) et l’Inspection générale des affaires sociales (IGAS) dans deux rapports de 2012 et 201433. En 2012, ce constat a conduit à la suspension des travaux de la DSS et de la CNAVTS de mesure des coûts de gestion par processus34, dans l’attente de la conception de nouveaux indicateurs. Il serait plus pertinent que les documents budgétaires se limitent à un seul ratio global d’efficience de la gestion35. Celui-ci pourrait rapporter les charges nettes de gestion de la branche vieillesse des organismes à un facteur davantage en lien avec l’activité réelle des caisses, notion dont la définition suppose l’identification par la direction de la sécurité sociale de données communes aux régimes et comparables, comme le nombre de pensions effectivement liquidées (droits directs et indirects).
 
@@ -841,7 +821,7 @@ Tableau d’annexe n°1 : régime au ratio démographique très faible, se tradu
 <!-- /tableau -->
 
 <!-- tableau id=p037-t506 pages=37 -->
-Tableau d’annexe n°2 : régimes au ratio démographique favorable, permettant une plus forte couverture des prestations par les cotisations, mais dont le besoin de financement s’accroît.
+- **Titre** : Tableau d’annexe n°2 : régimes au ratio démographique favorable, permettant une plus forte couverture des prestations par les cotisations, mais dont le besoin de financement s’accroît.
 
 | M€ | SNCF › 2010 | SNCF › 2011 | SNCF › 2012 | SNCF › 2013 | SNCF › 2014 | SNCF › 2015 (p) | SNCF › Evol 2015/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

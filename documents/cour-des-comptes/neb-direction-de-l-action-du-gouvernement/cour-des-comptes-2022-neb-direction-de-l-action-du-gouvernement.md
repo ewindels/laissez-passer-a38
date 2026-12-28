@@ -254,10 +254,8 @@ Pour construire le tendanciel entre la LFI 2021 et la LFI 2022, la méthode gén
 
 En 2022, seul le programme 308 a connu une évolution dans son périmètre. La loi n° 2021-1382 du 25 octobre 2021 relative à la régulation et à la protection de l'accès aux œuvres culturelles à l'ère numérique prévoit la fusion du CSA et de la HADOPI au 1er janvier 2022 pour créer une nouvelle API : l’ARCOM (Autorité de régulation de la communication audiovisuelle et numérique). Ses crédits sont portés en LFI sur l’action 3 du programme 308, précédemment dédiée au CSA.
 
-###### Tableau n° 1 : de la LFI 2021 à la LFI 2022 (CP en M€)
-
 <!-- tableau id=p013-t487 pages=13 -->
-Tableau n° 1 : de la LFI 2021 à la LFI 2022 (CP en M€)
+- **Titre** : Tableau n° 1 : de la LFI 2021 à la LFI 2022 (CP en M€)
 
 |  | Prog 129 | Prog 308 | Prog 359 | Mission |
 | --- | --- | --- | --- | --- |
@@ -269,17 +267,15 @@ Tableau n° 1 : de la LFI 2021 à la LFI 2022 (CP en M€)
 | Economies non reconductibles |  |  |  | 0 |
 | Economies structurelles | -1,6 | -0,1 |  | -1,7 |
 | LFI 2022 | 739,9 | 117,5 | 102,6 | 960 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 2 : de la LFI 2021 à la LFI 2022 par catégorie de dépenses (CP en M€)
-
 <!-- tableau id=p014-t130 pages=14 -->
-Tableau n° 2 : de la LFI 2021 à la LFI 2022 par catégorie de dépenses (CP en M€)
+- **Titre** : Tableau n° 2 : de la LFI 2021 à la LFI 2022 par catégorie de dépenses (CP en M€)
 
 | en M€ | PRG | LFI 2021 | Mesures de périmètre et de transfert | Tendancie l | Mesures nouvelles | LFI 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -296,9 +292,9 @@ Tableau n° 2 : de la LFI 2021 à la LFI 2022 par catégorie de dépenses (CP en
 | + | 359 | 46,81 |  | 53,46 |  | 100,27 |
 | Mission |  | 569,93 | 9,01 | 39,46 | 35,69 | 654,09 |
 | Total mission |  | 857,26 | 9,41 | 46,70 | 46,58 | 959,95 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Les mesures nouvelles du programme129 correspondent toutes à des mesures pérennes, à l’exception :
 
@@ -658,10 +654,8 @@ L’augmentation des dépenses de la mission constatée en 2021 et 2022 en CP tr
 
 ###### 1 - Plafond d’emplois
 
-###### Tableau n° 3 : évolution du plafond d’emplois
-
 <!-- tableau id=p023-t178 pages=23 -->
-Tableau n° 3 : évolution du plafond d’emplois
+- **Titre** : Tableau n° 3 : évolution du plafond d’emplois
 
 | en ETPT | PRG | 2020 | 2021 | 2022 | Évolution 2022/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -677,9 +671,9 @@ Tableau n° 3 : évolution du plafond d’emplois
 |  | Transferts prévus en gestion | 7 | 3 | 8 | 5 |
 | › Mission DAG | Exécution | 3 185 | 3 353 | 3 373 | 20 |
 |  | Ecart entre plafond et exécution | -331 | -29 | -125 | 0 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le plafond d’emplois autorisé du programme 129 était de 2 819 ETPT en 2022 (il s’élevait à 2 758 ETPT en 2021 et à 2 914 ETPT en 2020).
 
@@ -741,10 +735,8 @@ Le programme 359 ne portait pas d’emplois, mais des crédits de titre 2 avaien
 
 ###### 2 - Schéma d’emplois
 
-###### Tableau n° 4 : évolution du schéma d’emploi 2020-2022
-
 <!-- tableau id=p025-t199 pages=25 -->
-Tableau n° 4 : évolution du schéma d’emploi 2020-2022
+- **Titre** : Tableau n° 4 : évolution du schéma d’emploi 2020-2022
 
 | Schéma d'emplois en ETP | PRG | Exécution 2020 | Exécution 2021 | LFI 2022 | Exécutio n 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -761,9 +753,9 @@ Tableau n° 4 : évolution du schéma d’emploi 2020-2022
 | + | 359 |  |  |  |  |
 | Sous-total |  | 1 239 | 1 197 | 717 | 1 523 |
 | Variation des ETP (entrées moins sorties totales) |  | 125 | 121 | 137 | 210 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le schéma d’emplois du programme 129 arbitré en LFI 2022 était de +134 ETP, hors transferts d’emplois entre ministères. Ce schéma d’emplois reflétait les priorités données aux orientations stratégiques du gouvernement, tout en maintenant un effort de rationalisation à l’échelle des services du Premier ministre. Il correspond aux éléments suivants :
 
@@ -831,10 +823,8 @@ Le schéma d’emplois réalisé (hors transfert) s’élève à 29,4 ETP, soit 
 
 ###### 3 - La gestion des crédits du titre 2
 
-###### Tableau n° 5 : L’exécution des crédits du titre 2
-
 <!-- tableau id=p027-t349 pages=27 -->
-Tableau n° 5 :  L’exécution des crédits du titre 2
+- **Titre** : Tableau n° 5 :  L’exécution des crédits du titre 2
 
 | DAG Exécution 2022 | LFI 2022 | Crédits disponibles | Exécution | Exécution/ LFI |
 | --- | --- | --- | --- | --- |
@@ -850,9 +840,9 @@ Tableau n° 5 :  L’exécution des crédits du titre 2
 | Mission DAG HCAS | 264,4 | 268,3 | 258 | - 6,4 |
 | Mission DAG CAS | 41,5 | 42,6 | 35,1 | -6,4 |
 | Mission DAG Total T2 | 305,9 | 309,8 | 293,2 | -12,7 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 La consommation de crédits de titre 2 au titre du programme 129 s’élève au 31/12/2022 à 238,5 M€, dont 208,1 M€ hors CAS et 30,4 M€ de CAS Pensions. La dotation accordée en LFI 2022 au titre du programme 129 s’élevait à 249,8 M€, dont 214,2 M€ HCAS et 35,6 M€ de CAS Pensions.
 
@@ -865,10 +855,8 @@ La sous-consommation de la masse salariale du SGDSN s’explique par les nombreu
 
 La sous-consommation sur le BOP Soutien s’explique par une surestimation du CAS Pensions en budgétisation et par la sous-exécution du schéma d’emplois des commissions.
 
-###### Tableau n° 6 : facteurs d’évolution de la masse salariale
-
 <!-- tableau id=p028-t232 pages=28 -->
-Tableau n° 6 : facteurs d’évolution de la masse salariale
+- **Titre** : Tableau n° 6 : facteurs d’évolution de la masse salariale
 
 | P 129 | P 129 › HC AS | P 308 | P 308 › HC AS | P 359 | P 359 › HC AS |
 | --- | --- | --- | --- | --- | --- |
@@ -876,9 +864,9 @@ Tableau n° 6 : facteurs d’évolution de la masse salariale
 | Pensions * | 20 | Pensions * | 5 | Pensions * |  |
 | impact des mesures de transfert et de périmètre impact du schéma d’emploi mesures générales mesures catégorielles GVT négatif (effet noria) GVT positif (mesures individuelles) mesures diverses | 0,27 7,28 2,22 2,07 - 0,57 2,24 - 0,59 | impact des mesures de transfert et de périmètre impact du schéma d’emploi mesures générales mesures catégorielles GVT négatif (effet noria) GVT positif (mesures individuelles) mesures diverses | 0,00 2,79 0,62 0,32 - 0,08 0,74 - 0,01 | impact des mesures de transfert et de périmètre impact du schéma d’emploi mesures générales mesures catégorielles GVT négatif (effet noria) GVT positif (mesures individuelles) mesures diverses | 1,13 |
 | Exécution 2022 | 208, 12 | Exécution 2022 | 48,8 4 | Exécution 2022 | 1,13 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 L’exécution des mesures catégorielles nouvelles 2022 s’est élevée à 2,07 M€ pour le programme 129 « Coordination du travail gouvernemental ».
 
@@ -899,28 +887,24 @@ Ces mêmes mesures représentent un coût de 0,32 M€ pour le programme 308 « 
 
 Le titre 3 est en augmentation depuis 2020 pour l’ensemble de la mission. Il représente 51,2 % des CP consommés par la mission en 2022.
 
-###### Tableau n° 7 : évolution des dépenses de fonctionnement de la mission
-
 <!-- tableau id=p029-t363 pages=29 -->
-Tableau n° 7 : évolution des dépenses de fonctionnement de la mission
+- **Titre** : Tableau n° 7 : évolution des dépenses de fonctionnement de la mission
 
 | M€ | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | LFI | 315 | 360,9 | 415,7 |
 | Consommation | 340,4 | 390,2 | 455,8 |
-<!-- /tableau -->
 
-Source : RAP 2020, PAP 2022 et RPROG.
+- **Source** : RAP 2020, PAP 2022 et RPROG.
+<!-- /tableau -->
 
 Mais la situation est très différente entre les programmes 129 et 308. Le titre 3 représente 52,4 % des AE et 51,7 % des CP du programme 129, 94 % des AE et 95 % des CP du programme 359, mais seulement 13,7 % des AE et 14,1 % des CP du programme 308.
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 8 : exécution des dépenses de fonctionnement
-
 <!-- tableau id=p030-t110 pages=30 -->
-Tableau n° 8 : exécution des dépenses de fonctionnement
+- **Titre** : Tableau n° 8 : exécution des dépenses de fonctionnement
 
 | En € | Catég | Intitulé | Exéc. 2021 › AE | Exéc. 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exéc. 2022 › AE | Exéc. 2022 › CP | Evol exéc 2022/2021 › AE | Evol exéc 2022/2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,9 +920,9 @@ Tableau n° 8 : exécution des dépenses de fonctionnement
 | MISSION | 31 | Dépenses de fonctionnement de l'Etat | 324,3 | 357,0 | 279,1 | 380,6 | 383,4 | 420,1 | 59,1 | 63,1 |
 |  | 32 | Subventions pour charges de service public | 33,9 | 33,7 | 35,1 | 35,1 | 35,6 | 35,7 | 1,8 | 2,0 |
 |  | TOTAL MISSION |  | 358,2 | 390,7 | 314,2 | 415,7 | 419,0 | 455,8 | 61 | 60,8 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 ###### 1 - Programme 129 Coordination du travail gouvernemental
 
@@ -982,10 +966,8 @@ Les travaux de rénovation de l’îlot « Ségur-Fontenoy » réalisés en 2016
 
 #### D - Dépenses d’investissement
 
-###### Tableau n° 9 : dépenses d’investissement
-
 <!-- tableau id=p032-t275 pages=32 -->
-Tableau n° 9 : dépenses d’investissement
+- **Titre** : Tableau n° 9 : dépenses d’investissement
 
 | en M€ | Exéc. 2021 (1) › AE | Exéc. 2021 (1) › CP | LFI 2022 › AE | LFI 2022 › CP | Exéc. 2022 › AE | Exéc. 2022 › CP | Evol exéc 2022/2021 › AE | Evol exéc 2022/2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -993,9 +975,9 @@ Tableau n° 9 : dépenses d’investissement
 | PRG 308 | 0,1 | 0,0 | 0,8 | 0,8 | 0,0 | 0,0 | -0,1 | 0 |
 | PRG 359 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0 | 0 |
 | TOTAL MISSION | 44,9 | 25,2 | 132,7 | 141,8 | 29,2 | 30,2 | -15,7 | \+5 |
-<!-- /tableau -->
 
-Source : SGG (1) Format 2022
+- **Source** : SGG (1) Format 2022
+<!-- /tableau -->
 
 En 2022, les dépenses d’investissement représentent 4 % en AE et 4 % en CP des dépenses du programme 129.
 
@@ -1020,10 +1002,8 @@ En isolant les transferts du SGDSN, le solde des écarts (-9,19 M€ en AE et -1
 
 En 2022, les dépenses d’intervention (titre 6) représentent 12,1 % des dépenses totales de la mission DAG en CP. Elles augmentent de 15,9 % en AE et CP par rapport à l’exécution 2021.
 
-###### Tableau n° 10 : dépenses d’intervention mission DAG
-
 <!-- tableau id=p033-t241 pages=33 -->
-Tableau n° 10 : dépenses d’intervention mission DAG
+- **Titre** : Tableau n° 10 : dépenses d’intervention mission DAG
 
 | En Intitulé M€ | Exéc. 2021 › AE | Exéc. 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exéc. 2022 › AE | Exéc. 2022 › CP | Evol exéc 2022/2021 › AE | Evol exéc 2022/2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,9 +1011,9 @@ Tableau n° 10 : dépenses d’intervention mission DAG
 | P 308 | 37,5 | 37,5 | 46,6 | 46,6 | 46,4 | 46,4 | 8,9 | 8,9 |
 | P 359 | 4,1 | 3,6 | 0 | 0 | 1,9 | 2,50 | -2,2 | -1,1 |
 | TOTAL MISSION | 97,8 | 93 | 94,4 | 94,1 | 107,6 | 107,8 | \+9,8 | \+14,6 |
-<!-- /tableau -->
 
-Source : SGG.
+- **Source** : SGG.
+<!-- /tableau -->
 
 Les dépenses d’intervention représentent 9 % des dépenses du programme 129 en AE et CP.
 
@@ -1056,10 +1036,8 @@ Ces charges sont prises en compte dans la programmation des différents BOP du p
 
 #### B - Les restes à payer
 
-###### Tableau n° 11 : évolution des restes à payer
-
 <!-- tableau id=p034-t315 pages=34 -->
-Tableau n° 11 :  évolution des restes à payer
+- **Titre** : Tableau n° 11 :  évolution des restes à payer
 
 |  | Restes à payer au 31/12/2020 | Restes à payer au 31/12/2021 | Restes à payer au 31/12/2022 | Évolution 2022/2021 |
 | --- | --- | --- | --- | --- |
@@ -1067,9 +1045,9 @@ Tableau n° 11 :  évolution des restes à payer
 | P 308 | 2,4 | 3,6 | 3,1 | -13,9 % |
 | P 359 |  | 26,7 | 0,7 | -97,4 % |
 | Mission | 454,7 | 443,1 | 405,1 | - 8,5 % |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le montant des restes à payer a diminué de 8,5 % entre 2021 et 2022.
 
@@ -1088,10 +1066,8 @@ Sur le programme 359, le stock d’EJ 2021 et les EJ créés en 2022 ont été e
 
 #### C - Les AENE
 
-###### Tableau n° 12 : évolution des AENE
-
 <!-- tableau id=p035-t262 pages=35 -->
-Tableau n° 12 : évolution des AENE
+- **Titre** : Tableau n° 12 : évolution des AENE
 
 | En € | 2020 | 2021 | 2022 | Var. 2022/2021 |
 | --- | --- | --- | --- | --- |
@@ -1099,9 +1075,9 @@ Tableau n° 12 : évolution des AENE
 | P 308 | 0 | 0 | 0 | 0,0% |
 | P 359 | 0 | 0 | 0 | 0,0% |
 | Total mission DAG | 428 652 | 92 601 | 4 888 288 | 51,79 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le montant des AE affectées non engagées à la fin de l’exercice 2022 et demandées en report sur 2023 s’élève à 2,15 M€ (opérations immobilières, notamment pour la finalisation du treillage dans le jardin de l’hôtel de Matignon, la création d’un point de contrôle et de sécurité et l’aménagement de l’accueil au 58, rue de Varenne).
 
@@ -1210,10 +1186,8 @@ Tous les opérateurs de la mission DAG respectent les trois critères relatifs �
 
 #### B - Évolution des dépenses des opérateurs
 
-###### Tableau n° 13 : évolution des dépenses de fonctionnement de chaque opérateur entre 2020 et 2022 (M€).
-
 <!-- tableau id=p042-t399 pages=42 -->
-Tableau n° 13 :  évolution des dépenses de fonctionnement de chaque opérateur entre 2020 et 2022 (M€).
+- **Titre** : Tableau n° 13 :  évolution des dépenses de fonctionnement de chaque opérateur entre 2020 et 2022 (M€).
 
 | Opérateurs | Exécution 2020 | Exécution 2021 | BI 2022 | Evolution 2020-2022 |
 | --- | --- | --- | --- | --- |
@@ -1221,9 +1195,9 @@ Tableau n° 13 :  évolution des dépenses de fonctionnement de chaque opérateu
 | IHEDN | 1,96 | 2,04 | 5,66 | 65% |
 | OFDT | 0,90 | 1,14 | 1,17 | 23% |
 | Total | 8,17 | 8,99 | 13,60 | 40% |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Les dépenses de fonctionnement des opérateurs rattachés au programme 129 sont en augmentation depuis 2020, mais 2020 et 2021 ne représentent pas des années de référence du fait de la crise COVID, période au cours de laquelle certains opérateurs ont connu un net ralentissement de leur activité.
 
@@ -1236,10 +1210,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT AUX OBJECTIFS DE LA MISSION DAG
 
 #### C - Le financement des opérateurs
 
-###### Tableau n° 14 : évolution des SCSP versées à chaque opérateur entre 2020 et 2022.
-
 <!-- tableau id=p043-t179 pages=43 -->
-Tableau n° 14 : évolution des SCSP versées à chaque opérateur entre 2020 et 2022.
+- **Titre** : Tableau n° 14 : évolution des SCSP versées à chaque opérateur entre 2020 et 2022.
 
 |  |  |  |
 | --- | --- | --- |
@@ -1248,16 +1220,14 @@ Tableau n° 14 : évolution des SCSP versées à chaque opérateur entre 2020 et
 | ›› IHEDN | 5,34 5,92 | 7,03 6,92 23% |
 | ››› OFDT | 2,52 2,53 | 2,57 2,53 0% |
 | › Total | 32,72 33,54 | 35,10 35,39 8% |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Les subventions notifiées sont nettes de la réserve. La SCSP versée aux opérateurs de la mission DAG a augmenté de 8 % de 2020 à 2022, passant de 32,7 M€ à 35,39 M€, principalement du fait de la reprise des activités de l’IHEDN à son niveau normal.
 
-###### Tableau n° 15 : plafond d’emplois des opérateurs de la mission
-
 <!-- tableau id=p043-t348 pages=43 -->
-Tableau n° 15 : plafond d’emplois des opérateurs de la mission
+- **Titre** : Tableau n° 15 : plafond d’emplois des opérateurs de la mission
 
 | Opérateurs de la mission | 2020 | 2021 | 2022 | Évolution 2022/2021 |
 | --- | --- | --- | --- | --- |
@@ -1276,9 +1246,9 @@ Tableau n° 15 : plafond d’emplois des opérateurs de la mission
 | IHEDN | 0 | -2 | -3 | -1 |
 | INHESJ | -24 |  |  |  |
 | OFDT | -2 | -1 | -3 | -2 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le plafond d’emplois des opérateurs de la mission, à périmètre 2022, est en baisse depuis 2020 de 11 ETPT, du fait d’une réduction technique du plafond d’emplois de l’IHEDN qui était surévalué.
 

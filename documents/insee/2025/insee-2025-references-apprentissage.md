@@ -19,7 +19,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: Depuis 2018, l’apprentissage s’ouvre -->
-<!-- pied-page: Insee Références – Édition 2025 – Dossiers – Depuis 2018, l’apprentissage s’ouvre massivement aux formations... 59 -->
 
 # massivement aux formations du supérieur et des services
 
@@ -36,7 +35,6 @@ Entre 2017, année précédant la loi, et décembre 2023, le nombre d’apprenti
 Cette hausse de l’apprentissage s’est accompagnée d’une augmentation du taux de rupture des contrats d’apprentissage entre 2017 et 2022, légère dans l’ensemble mais marquée dans le supérieur encadré 3. Sur la même période, le nombre de contrats de professionnalisation, l’autre voie de l’alternance, a fortement baissé pour les publics ayant aussi accès à l’apprentissage : 69 700 contrats de professionnalisation ont été signés par des moins de 30 ans en 2022, soit 115 500 contrats en moins en cinq ans [Plé, 2024].
 
 <!-- p. 2 -->
-<!-- pied-page: 60 Formations et emploi – Insee Références – Édition 2025 -->
 
 ## Encadré 1 – La loi « pour la liberté de choisir son avenir professionnel » de 2018 et
 
@@ -48,10 +46,8 @@ La réforme de 2018 simplifie les aides perçues par les employeurs d’apprenti
 
 La réforme facilite aussi l’ouverture de CFA : il n’est désormais plus nécessaire de conventionner avec l’État ou un conseil régional. Le financement de l’apprentissage est également transféré des conseils régionaux aux opérateurs de compétences (Opco) et aux branches professionnelles en lien avec France compétences.
 
-## Aides versées aux employeurs d’apprentis à partir de 2019 selon la date de signature du contrat
-
 <!-- tableau id=p002-t331 pages=2 -->
-Aides versées aux employeurs d’apprentis à partir de 2019 selon la date de signature du contrat
+- **Titre** : Aides versées aux employeurs d’apprentis à partir de 2019 selon la date de signature du contrat
 
 | Année du contrat | Première année | Deuxième année | Troisième année |
 | --- | --- | --- | --- |
@@ -69,7 +65,6 @@ Aides versées aux employeurs d’apprentis à partir de 2019 selon la date de 
 [^1]: 1 Depuis le 1er juillet 2020, les employeurs de 250 salariés ou plus peuvent bénéficier de l’aide s’ils ont atteint le taux de 5 % de contrats favorisant l’insertion professionnelle (contrats d’alternance, contrats CIFRE et VIE) ou au moins 3 % d’alternants et une progression significative du nombre d’alternants. Note : Les critères d’attribution des aides et les montants définis dans cette figure sont à date de décembre 2024. Champ : France. Source : Journal officiel.
 
 <!-- p. 3 -->
-<!-- pied-page: Insee Références – Édition 2025 – Dossiers – Depuis 2018, l’apprentissage s’ouvre massivement aux formations... 61 -->
 
 ## 1. Effectifs d’apprentis par niveau et par année
 
@@ -110,7 +105,6 @@ Le nombre d’apprentis augmente dans toutes les spécialités de formation. La 
 En conséquence, en 2023, la majorité des apprentis se forment dans une spécialité des services : 63 %, contre 42 % en 2017 figure 2. Dans le même temps, la part d’apprentis relevant d’une spécialité de production s’est repliée, atteignant 35 % contre 57 % auparavant. Une part mineure d’apprentis étudient une spécialité dite « disciplinaire » (sciences, droit, lettres, etc.), le plus souvent dans le supérieur long. Cette inversion du poids relatif des spécialités traduit à la fois la hausse de la part d’apprentis dans les services pour tous les niveaux de diplôme (par exemple, +7 points au niveau baccalauréat professionnel, +21 points au niveau bac+2) et la croissance particulièrement forte des effectifs du supérieur, où les apprentis des services sont plus présents.
 
 <!-- p. 4 -->
-<!-- pied-page: 62 Formations et emploi – Insee Références – Édition 2025 -->
 
 ## 2. Apprentis par domaine et spécialité de formation fin 2017 et fin 2023
 
@@ -165,7 +159,6 @@ La part de la spécialité « Communication et information », qui comprend no
 Entre 2017 et 2023, le nombre de femmes apprenties a davantage augmenté que celui des hommes apprentis sans toutefois atteindre la parité tous types de formation confondus. La hausse du nombre d’apprenties a été particulièrement marquée dans les BTS et les écoles de commerce. En 2023, les femmes représentent 34 % des apprentis dans le secondaire et 46 % dans le supérieur (hors licences générales), contre respectivement 29 % et 37 % en 2017 figure 3. Au global, en 2023, elles représentent 40 % des apprentis contre 32 % six ans auparavant. À l’exception des étudiantes en école de commerce, les femmes continuent à moins s’inscrire en apprentissage que les hommes au sein d’une même filière. Même en master, où elles représentent 63 % des inscrits, elles ne représentent que 56 % des apprentis.
 
 <!-- p. 5 -->
-<!-- pied-page: Insee Références – Édition 2025 – Dossiers – Depuis 2018, l’apprentissage s’ouvre massivement aux formations... 63 -->
 
 ## 3. Part des femmes parmi les apprentis et parmi les inscrits en formation initiale fin 2017
 
@@ -210,7 +203,6 @@ De façon générale, pour les élèves de troisième, il est plus facile d’ob
 Les garçons de troisième accèdent davantage à l’apprentissage que les filles. Un garçon sur deux ayant fait un vœu pour l’apprentissage devient apprenti, ce n’est le cas que pour une fille sur trois. Les filles se concentrent dans quelques spécialités de formation : deux apprenties sur trois se retrouvent dans cinq spécialités, la plus demandée étant la coiffure [Jaspar, 2022].
 
 <!-- p. 6 -->
-<!-- pied-page: 64 Formations et emploi – Insee Références – Édition 2025 -->
 
 Des travaux de recherche ont mis en évidence que les postulants à un contrat d’apprentissage de niveau d’études inférieur au bac font face à des discriminations selon le genre, les connaissances des codes du milieu professionnel, l’âge, l’origine géographique ou encore l’origine sociale, similaires à celles observées plus généralement sur le marché du travail [Kergoat et al., 2017]. Pour l’enseignement supérieur, les recherches se sont beaucoup concentrées sur les critères de sélection à l’entrée dans des filières sélectives en apprentissage : les CFA très sélectifs du supérieur privilégient les candidats ayant à la fois les codes du monde du travail et de bons résultats académiques [Chajia et al., 2021].
 
@@ -225,7 +217,7 @@ Les apprentis en CAP sont aussi plus souvent issus des zones rurales, où l’en
 ## 4. Caractéristiques des élèves en CAP apprentissage et en CAP voie scolaire
 
 <!-- tableau id=p006-t387 pages=6 -->
-en %
+- **Titre** : en %
 
 | Caractéristiques en 20201 | CAP Apprentissage | CAP Voie scolaire |
 | --- | --- | --- |
@@ -251,7 +243,6 @@ en %
 [^1]: 1 Les caractéristiques des élèves proviennent de la dernière vague de l’enquête à laquelle les familles ont répondu, soit 2020 pour 90 % des élèves, 2016 ou 2012 à défaut. 2 Famille mixte : famille dont l’un des deux parents est immigré. Lecture : Parmi les apprentis en CAP, 7 % proviennent d’une famille immigrée. Champ : France, élèves entrés en CP en 2011 et en CAP en 2020 ou en 2021. Source : Depp, panel d’élèves recrutés en 2011.
 
 <!-- p. 7 -->
-<!-- pied-page: Insee Références – Édition 2025 – Dossiers – Depuis 2018, l’apprentissage s’ouvre massivement aux formations... 65 -->
 
 # En école de commerce et d’ingénieurs, les apprentis viennent d’un milieu social moins favorisé que les autres étudiants dans ces écoles
 
@@ -274,7 +265,6 @@ Les apprentis peuvent également différer des élèves ou étudiants par d’au
 Après une licence professionnelle ou un master, le taux d’insertion dans l’emploi des apprentis est également plus élevé que celui des autres étudiants, les écarts étant toutefois moindres que dans le secondaire, et les apprentis sont aussi plus souvent en emploi stable que les autres [Yildiz, 2023a et 2023b].
 
 <!-- p. 8 -->
-<!-- pied-page: 66 Formations et emploi – Insee Références – Édition 2025 -->
 
 ## Encadré 2 – Les entreprises accueillent des alternants en vue d’un recrutement
 
@@ -323,7 +313,6 @@ La majorité des employeurs d’alternants (63 %) déclarent avoir recruté un 
 Parmi les structures ayant accueilli des alternants en 2021, 42 % disent en avoir employé plus qu’en 2018. Elles attribuent la hausse de ce recours à des raisons variées, notamment la mise en place d’aides spécifiques (41 % des entreprises concernées) et « l’augmentation des tâches à proposer à ces profils » (32 %).
 
 <!-- p. 9 -->
-<!-- pied-page: Insee Références – Édition 2025 – Dossiers – Depuis 2018, l’apprentissage s’ouvre massivement aux formations... 67 -->
 
 ## Encadré 3 – Les ruptures des contrats d’apprentissage sont en légère hausse
 
@@ -370,7 +359,6 @@ Cette hausse des taux de rupture est plus marquée dans les entreprises de 250 
 Auteurs : Emeline Jounin (Dares) Guirane Ndao (Sies) Willy Thao Khamsing (Sies) Aurore Domps (Depp)
 
 <!-- p. 10 -->
-<!-- pied-page: 68 Formations et emploi – Insee Références – Édition 2025 -->
 
 ## Définitions
 
@@ -401,7 +389,6 @@ InserJeunes est un système d’information porté par la Depp et la Dares, qui 
 InserSup est un système d’information porté par le Sies et la Dares, qui permet de rendre compte de l’insertion professionnelle des diplômés du supérieur, par l’appariement de fichiers de suivi des formations et des déclarations sociales nominatives.
 
 <!-- p. 11 -->
-<!-- pied-page: Insee Références – Édition 2025 – Dossiers – Depuis 2018, l’apprentissage s’ouvre massivement aux formations... 69 -->
 
 Pour en savoir plus
 

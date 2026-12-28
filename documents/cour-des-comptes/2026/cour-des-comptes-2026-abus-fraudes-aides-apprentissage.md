@@ -35,7 +35,6 @@ errata: []
 ###### Novembre 2026
 
 <!-- p. 3 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -74,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -98,7 +96,6 @@ Cette enquête, préparée par la cinquième chambre de la Cour des comptes, a p
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le périmètre de l’instruction a compris la délégation générale à l’emploi et à la formation
 
@@ -115,7 +112,6 @@ Des traitements statistiques ont été réalisés à partir des données nationa
 Le projet de rapport public thématique a été préparé, puis délibéré le 16 juillet 2026, par la cinquième chambre, présidée par Mme Thibault, présidente de la cinquième chambre, et composée de Mmes de Coincy et Lajus, conseillères maîtres et M. Duboscq, conseiller maître ainsi que, en tant que rapporteurs, M. Rabaté, conseiller maître, Mme Crifo, conseillère maître, et M. Gomet, conseiller référendaire en service extraordinaire, et, en tant que contre-rapporteur, M. Chatelain, conseiller maître.
 
 <!-- p. 7 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -128,7 +124,6 @@ programmes de la Cour des comptes, composé de Mme de Montchalin, Première pré
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 9 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -146,7 +141,6 @@ La lutte contre les fraudes aux aides à l’apprentissage n’est devenue que r
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’enquête de la Cour met en évidence plusieurs types de faiblesses concernant le cadre actuel des contrôles.
 
@@ -163,7 +157,6 @@ La mesure du risque constitue un préalable à la structuration d’une politiqu
 D’autres signaux peuvent éclairer les risques d’abus, notamment les anomalies relevées dans certaines ruptures de contrat susceptibles de maximiser artificiellement les montants versés aux entreprises. Selon les hypothèses retenues, leur prise en compte porterait l’exposition cumulée aux fraudes et aux abus à un ordre de grandeur pouvant atteindre environ 20 % des dépenses totales. Cet ordre de grandeur ne constitue pas une évaluation des fraudes avérées : il mesure l’exposition du dispositif à des situations qui appellent des contrôles.
 
 <!-- p. 11 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -174,7 +167,6 @@ Ces estimations ont vocation à orienter la mobilisation des opérateurs et de l
 L’efficacité de cette politique dépend enfin d’une mobilisation accrue des systèmes d’information pour détecter les risques, d’une meilleure coordination des contrôles et d’un traitement partagé des alertes. La fiabilisation de l’identification des bénéficiaires, des apprentis et des maîtres d’apprentissage constitue également un préalable. Le rétablissement de l’usage du numéro d’inscription au répertoire (NIR) pour ces derniers figure parmi les leviers identifiés.
 
 <!-- p. 13 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Recommandations
 
@@ -189,7 +181,6 @@ L’efficacité de cette politique dépend enfin d’une mobilisation accrue des
 \5. Définir sans délai un cadre commun de traitement des signalements, prévoyant selon leur gravité des décisions de suspension des aides prévues par la loi du 30 juin 2025 (ministère du travail et des solidarités).
 
 <!-- p. 15 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -203,7 +194,6 @@ L’enquête conduite par la Cour ne vise pas à examiner la politique de soutie
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La fraude se caractérise par un manquement à une obligation, l’existence d’un préjudice pour les financeurs ou payeurs de fonds publics et surtout un élément intentionnel. Mais comme l’a précisé en 2011 le vice-président du Conseil d’État4, la frontière entre fraude, erreur non intentionnelle, abus et optimisation est souvent délicate à tracer, notamment dans le domaine des prestations ou aides sociales. Pour autant, l’importance des enjeux justifie un effort de clarification.
 
@@ -220,7 +210,6 @@ Le présent contrôle intervient à un moment de recomposition du cadre juridiqu
 [^4]: 4 Conseil d’État, Jean-Marc Sauvé, vice-président du Conseil d’État, Fraudes et protection sociale, intervention au colloque organisé par le Conseil d’État, la direction de la sécurité sociale et l’École nationale supérieure de sécurité sociale, 11 février 2011.
 
 <!-- p. 17 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -235,7 +224,6 @@ Un contrôle plus rigoureux n’entrave pas par principe le développement de l�
 [^5]: 5 Cour des comptes, L’Agence de service et de paiement (ASP) : des services rendus appréciés, des procédures à renforcer, observations définitives et référé au Premier ministre, mai 2026 ; notamment les recommandations n° 3 : « définir au niveau de l’Agence un socle minimal de contrôles à intégrer obligatoirement dans les conventions de mandat avec les donneurs d’ordre et mettre en place un contrôle interne de "bout en bout", placé sous la responsabilité des CBCM concernés », et n° 4 : « en matière de lutte anti-fraude, se doter d’objectifs chiffrés rendant compte des fraudes estimées, détectées et recouvrées ».
 
 <!-- p. 19 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -261,7 +249,6 @@ Les soutiens publics à l’apprentissage forment un ensemble composite. Le prin
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À ce financement principal s’ajoutent des prises en charge accessoires financées par les OPCO, en particulier certains frais annexes à la formation (hébergement, restauration, premier équipement pédagogique ou mobilité internationale) ainsi que des concours au fonctionnement ou à l’investissement des CFA et OFA.
 
@@ -273,7 +260,6 @@ Enfin, l’apprentissage bénéficie d’exonérations fiscales et sociales, en 
 
 <!-- p. 21 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 21 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 1 : parcours d’un contrat d’apprentissage en 2024
 
@@ -285,7 +271,6 @@ Les autres prises en charge sont imputées sur le budget de l’État ou font l�
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - Une réforme structurelle aux effets multiformes
 
@@ -301,7 +286,6 @@ La progression de l’apprentissage depuis 2018 s’est accompagnée d’une tra
 
 <!-- p. 23 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 23 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Avant la loi du 5 septembre 2018, le système reposait sur une architecture relativement concentrée : les régions occupaient une place centrale dans le pilotage de l’offre, l’ouverture des CFA et leur financement ; la taxe d’apprentissage, collectée par les organismes collecteurs de taxe d’apprentissage (OCTA), alimentait à la fois les centres de formation des apprentis (CFA), les régions et les formations technologiques ; l’État complétait cet ensemble par des crédits budgétaires, des compensations d’exonérations et diverses aides ciblées. Aussi la Cour relevait-elle, en 2018, que la politique de l’apprentissage mobilisait principalement la taxe d’apprentissage versée aux OCTA, des crédits du budget général de l’État et des concours régionaux11.
 
@@ -319,7 +303,6 @@ Le schéma qui suit, pourtant simplifié, illustre la complexité de « l’éco
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 3 : écosystème de l’apprentissage
 
@@ -335,7 +318,6 @@ Cette deuxième catégorie comprend aussi les services de l’État qui concoure
 
 <!-- p. 25 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 25 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Troisième catégorie : les services qui ont vocation à exercer – outre leurs interventions directes –
 
@@ -357,7 +339,6 @@ Pour les aides versées par l’ASP aux entreprises, comme dans une moindre mesu
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La recherche de rapidité se traduit nettement dans les modalités mêmes de versement. Pour le volet des aides aux entreprises, comme l’indique le décret du 6 mars 2026 relatif à l’aide exceptionnelle aux employeurs d’apprentis, l’aide est versée par l’ASP chaque mois, avant le paiement de la rémunération par l’employeur, dans l’attente des données issues de la déclaration sociale nominative (DSN). En d’autres termes, le dispositif repose non sur une vérification complète ex ante, mais sur une logique d’avance mensuelle, l’exploitation de la DSN permettant ensuite la confirmation ou, à défaut, la suspension du versement pour le mois suivant. Le texte prévoit également que l’aide cesse en cas de rupture anticipée du contrat, qu’elle est suspendue en cas de non-transmission des données DSN, et que l’ASP procède, le cas échéant, au recouvrement des indus. Mais ces correctifs interviennent pour l’essentiel après l’entrée du contrat dans la chaîne de paiement, et parfois après le versement de plusieurs mensualités.
 
@@ -375,7 +356,6 @@ Jusqu’à une période récente, les politiques de lutte contre la fraude ont �
 
 <!-- p. 27 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 27 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En 2020, la délégation nationale à la lutte contre la fraude a été remplacée par la mission interministérielle de coordination anti-fraude (MICAF), explicitement chargée de coordonner « l’ensemble des partenaires engagés dans la lutte contre la fraude aux finances publiques », selon les textes qui l’ont instituée18. Au niveau local, les comités opérationnels départementaux anti-fraude (CODAF) demeurent prioritairement orientés vers les prestations sociales, la fraude fiscale, le travail illégal, la contrefaçon ou les trafics de tabac. Autrement dit, avant 2025, la formation professionnelle n’était pas intégrée dans une doctrine transversale de lutte contre la fraude en tant que secteur à enjeu.
 
@@ -387,7 +367,6 @@ Dans le champ de la formation professionnelle, l’arsenal antérieur à 2025 re
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La seule véritable inflexion antérieure à 2025 a concerné le compte personnel de formation (CPF), dont la gestion est confiée à la Caisse des dépôts et consignations (CDC), sous l’effet d’une fraude devenue visible dans l’espace public23 (notamment en raison des démarchages téléphoniques, visant à mobiliser les comptes de particuliers de manière fictive, en les rémunérant à cet effet). La loi du 19 décembre 2022 visant à lutter contre la fraude au CPF et à interdire le démarchage de ses titulaires constitue, de ce point de vue, un texte ciblé et réactif. Elle n’a toutefois concerné qu’un segment précis de la formation professionnelle, le CPF, et non l’ensemble de l’écosystème du financement de la formation professionnelle ni, a fortiori, l’apprentissage. Le décret du 28 décembre 202324 en a ensuite précisé l’application. Ainsi, avant la loi du 30 juin 2025 contre toutes les fraudes aux aides publiques (cf. l’encadré infra), le CPF a été le seul champ du secteur de la formation professionnelle ayant fait l’objet d’une réponse législative spécifique, sans doute en raison de l’ampleur et de la médiatisation induite par cette fraude.
 
@@ -403,7 +382,6 @@ Cette montée en puissance des enjeux de lutte anti-fraude dans le champ de la f
 
 <!-- p. 29 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 29 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans ses notes sur l’exécution budgétaire de la mission Travail, emploi et administration des ministères sociaux, la Cour relève également depuis 2023 que la dépense en faveur de l’alternance n’est toujours pas soutenable et recommande de façon réitérée « [d’]intégrer dans les documents budgétaires au stade du projet de loi de finances l’ensemble des éléments permettant de suivre chaque année la trajectoire pluriannuelle des dépenses totales en faveur de l’apprentissage et [de] prendre toutes les mesures assurant leur soutenabilité dès la loi de finances initiale ».
 
@@ -419,7 +397,6 @@ Cette loi marque un changement de méthode. Son exposé des motifs indique expli
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans le champ de la formation professionnelle, la loi comporte plusieurs apports structurants.
 
@@ -441,7 +418,6 @@ Si la loi a ouvert des possibilités, elle ne crée pas, à elle seule, des prat
 
 <!-- p. 31 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 31 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Quelques bonnes pratiques de lutte anti-fraude adoptées par la Caisse des dépôts
 
@@ -465,7 +441,6 @@ Les différents opérateurs – OPCO ou ASP – ont tous relevé des types de fr
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin les « cartes des risques » établies par les différents opérateurs doivent être perfectionnées. Si l’OPCO Atlas26 identifie et suit les sources potentielles de dysfonctionnement, l’OPCO EP27 analyse et hiérarchise les risques selon leur criticité, et seule l’ASP indique disposer d’indicateurs financiers pour quantifier le risque de fraude. Le renforcement de la quantification et la consolidation des évaluations sont indispensables pour éviter que ces cartographies ne demeurent générales avec des estimations lacunaires et peu documentées.
 
@@ -473,10 +448,8 @@ Enfin les « cartes des risques » établies par les différents opérateurs doi
 
 Le tableau ci-après synthétise les principaux cas de fraudes mentionnés par les opérateurs, ainsi que les outils dont ils indiquent disposer pour les prévenir, les détecter ou y remédier. Il met en évidence la diversité des schémas frauduleux identifiés, dont plusieurs sont étayés par des cas constatés. À l’exception de l’ASP qui quantifie l’impact et la probabilité de survenance du risque, le tableau montre également deux limites importantes : d’une part, l’absence d’évaluation de la fréquence potentielle et de l’ampleur financière de ces différents schémas ; d’autre part, l’incertitude qui demeure sur la capacité effective des opérateurs à mobiliser, de manière homogène et coordonnée, les mesures de prévention et de traitement qu’ils recensent eux-mêmes.
 
-###### Tableau n° 1 : typologie des fraudes détectées
-
 <!-- tableau id=p032-t383 pages=32 -->
-Tableau n° 1 : typologie des fraudes détectées
+- **Titre** : Tableau n° 1 : typologie des fraudes détectées
 
 | Type de fraude | Mécanisme | Données mobilisables | Signaux faibles | Leviers d’actions possibles | Actions possibles |
 | --- | --- | --- | --- | --- | --- |
@@ -487,15 +460,14 @@ Tableau n° 1 : typologie des fraudes détectées
 | ›››› Fraude organisée (réseaux) | Réseaux de CFA et/ou d'entreprises fictives | INPI, INSEE, DECA | Liens entre dirigeants, structures répétées | Cartographie des réseaux | Audit ciblé, démantèlement |
 | ››››› Fraude aux aides | Maintien d'aides après la rupture du contrat | ASP, DECA, OPCO | Décalage entre la fin de contrat et le flux de paiement | Rapprochement des flux contractuels et financiers | Arrêt de l’aide, récupération des indus |
 | ››››› Fraude aux paiements | Comptes frauduleux ou détournement | FICOBA, OPCO, ASP | IBAN atypiques, incohérences sur les bénéficiaires | Vérification des comptes | Blocage du paiement |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses des opérateurs (OPCO, ASP, GIE D²OF et CDC)
+- **Source** : Cour des comptes à partir des réponses des opérateurs (OPCO, ASP, GIE D²OF et CDC)
+<!-- /tableau -->
 
 [^26]: 26 Opérateur de compétences des services financiers et du conseil. 27 Opérateur de compétences des entreprises de proximité.
 
 <!-- p. 33 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 33 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Malgré leur diversité apparente, ces cas de fraudes ne présentent pas tous une spécificité propre à l’apprentissage. Plusieurs d’entre eux relèvent de schémas déjà observés dans d’autres dispositifs de financement de la formation professionnelle, en particulier dans le cadre du compte personnel de formation (CPF).
 
@@ -513,7 +485,6 @@ Le droit positif fixe une règle simple : « le nombre maximal d’apprentis pou
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les exceptions au seuil limite de deux apprentis par maître d’apprentissage
 
@@ -535,7 +506,6 @@ Cette évolution reste toutefois en deçà de ce qu’impliquerait un véritable
 
 <!-- p. 35 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 35 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette prudence peut s’expliquer par les réticences des OPCO, mais aussi par un doute de l’administration sur la qualité de la donnée disponible dans DECA et sur la capacité technique à rattacher de manière fiable chaque contrat à un maître d’apprentissage, ce qui motive le recours à un identifiant technique anonyme construit à cette fin. Elle peut aussi témoigner d’une forme d’embarras, les comportements des entreprises pouvant varier, selon des usages sectoriels :
 
@@ -557,24 +527,21 @@ L’une des principales causes de risque est que, en cas de rupture du contrat d
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 On relève, sur les dix dernières années pour lesquelles des données consolidées sont disponibles, une forte progression des ruptures de contrat, qui font ensuite l’objet d’une reprise d’apprentissage. Les données permettent de distinguer entre ruptures dites « brutes » (toutes les ruptures de contrat) et « nettes » (hors celles qui se poursuivent par un autre contrat dans la période de six mois après cette rupture). Le tableau qui suit montre que l’écart entre les deux agrégats est passé de près de 9 % à plus de 15 % de 2011 à 2022.
 
 Certes, un décret en date du 22 février 2025 a interdit le bénéfice des aides dites exceptionnelles versées à l’employeur pour un deuxième contrat consécutif, avec le même apprenti et le même diplôme ou titre professionnel visé, mais des variations opportunes de ces titres, sans réelle modification des parcours, restent possibles.
 
-###### Tableau n° 2 : taux de ruptures brutes et nettes des contrats d’apprentissage privés et publics (en %)
-
 <!-- tableau id=p036-t307 pages=36 -->
-Tableau n° 2 : taux de ruptures brutes et nettes des contrats d’apprentissage privés et publics (en %)
+- **Titre** : Tableau n° 2 : taux de ruptures brutes et nettes des contrats d’apprentissage privés et publics (en %)
 
 |  | 2011 | 2015 | 2018 | 2022 |
 | --- | --- | --- | --- | --- |
 | Taux de rupture brutes | 26,4 | 26,4 | 29,9 | 32,9 |
 | Taux de ruptures nettes. | 17,6 | 17,2 | 19,7 | 17,9* |
-<!-- /tableau -->
 
-Source : DARES, https://dares.travail-emploi.gouv.fr/donnees/series-longues-le-contrat-dapprentissage Note : les ruptures brutes correspondent aux ruptures survenues sur l'ensemble de la durée prévue des contrats, à l'exclusion des deux mois qui précèdent le terme prévu à la signature du contrat. Les ruptures nettes correspondent aux ruptures survenues sur l'ensemble de la durée prévue des contrats, à l'exclusion des deux mois qui précèdent le terme prévu à la signature du contrat, sans retour en apprentissage au cours des six premiers mois suivant la rupture. * Donnée de 2021.
+- **Source** : DARES, https://dares.travail-emploi.gouv.fr/donnees/series-longues-le-contrat-dapprentissage Note : les ruptures brutes correspondent aux ruptures survenues sur l'ensemble de la durée prévue des contrats, à l'exclusion des deux mois qui précèdent le terme prévu à la signature du contrat. Les ruptures nettes correspondent aux ruptures survenues sur l'ensemble de la durée prévue des contrats, à l'exclusion des deux mois qui précèdent le terme prévu à la signature du contrat, sans retour en apprentissage au cours des six premiers mois suivant la rupture. * Donnée de 2021.
+<!-- /tableau -->
 
 Sur les données plus récentes, de 2022 à 2024, une analyse complémentaire de la DGEFP a été engagée, dont les résultats sont encore à confirmer, mais qui mettent en évidence une temporalité marquée des ruptures, avec une concentration des ruptures notamment à la fin de la première année (date où l’aide exceptionnelle s’interrompt).
 
@@ -584,7 +551,6 @@ Certes, ces résultats ne suffisent pas, à eux seuls, à caractériser un compo
 
 <!-- p. 37 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 37 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Même s’il ne s’agit pas d’une fraude au sens strict (puisqu’aucune règle juridique n’est enfreinte), un tel comportement d’optimisation confine à l’abus. En tout état de cause, ces données justifient que la rupture soit traitée comme un signal de risque. Son exploitation, croisée avec la taille de l’employeur, le secteur d’activité, le niveau de diplôme, la chronologie des aides, le maître d’apprentissage et les caractéristiques du CFA, permettrait d’identifier des configurations dans lesquelles la recherche d’aubaine est privilégiée.
 
@@ -612,7 +578,6 @@ La difficulté réside dans la mise en œuvre de ces dispositions. Les constats 
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une telle preuve n’est pas aisée à documenter, en raison de la faiblesse relative des référentiels sur ce volet. En revanche, cette exigence quand elle a pu être détectée est vérifiée avec rigueur par le juge administratif. Selon la jurisprudence sur ce point, la charge de la preuve de la réalité des actions de formation pèse sur l’organisme de formation, en application de l’article L. 6362-5 du code du travail. Si les feuilles d’émargement quotidiennes conservent, à ce titre, une valeur probante particulière, encore faut-il qu’elles soient fiables, authentiques et cohérentes ; à défaut, seules peuvent être admises des pièces alternatives se corroborant entre elles sans contradiction32. Les irrégularités retenues par les juges recoupent, au demeurant, plusieurs des signaux de risque : signatures manifestement uniformes ou discordantes, incohérences d’horaires, impossibilité matérielle pour plusieurs formations de se tenir simultanément, absence d’identification du formateur, du lieu, de la durée ou de l’intitulé exact de la formation, incapacité à justifier la disponibilité des locaux ou la cohérence des plannings. Ont ainsi été jugées dépourvues de force probante des feuilles d’émargement comportant de multiples incohérences matérielles ou temporelles33 ou de nombreuses corrections sans indication fiable des horaires34. La preuve de la réalité de la formation ne se réduit donc pas à la production d’un dossier, elle suppose un faisceau cohérent d’indices matériels, précisément ce que les contrôles les plus formels peinent encore à vérifier.
 
@@ -626,7 +591,6 @@ Les manquements détectés supposeront, là encore, une réponse graduée. Tous 
 
 <!-- p. 39 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 39 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Mais il manque aussi, en complément, une gradation dans la détection des manquements observés, qui permettrait de mettre en correspondance les observations faites, par rapport à une grille type de comportements attendus, ainsi qu’une cotation globale, assortie d’une qualification.
 
@@ -648,7 +612,6 @@ L’OPCO EP se distingue par un niveau de formalisation avancé : il déclare di
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette structuration est complétée par une dynamique de renforcement : un projet dénommé
 
@@ -672,7 +635,6 @@ Il revient donc à la DGEFP de contrôler de façon effective la mise en place d
 
 <!-- p. 41 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 41 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - La carte des risques de l’agence de services et de paiement (ASP)
 
@@ -716,7 +678,6 @@ Risques identifiés par l’ASP dans sa carte des risques associés aux aides à
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un groupe de travail réunissant plusieurs directeurs régionaux de l’ASP avait, en amont de la cartographie, analysé l’ampleur de ces risques systémiques, résumés dans une note de 2024, dont un extrait est reproduit ci-dessous : il montre que les cas de fraude détectés par l’ASP révèlent parfois des failles systémiques graves, mais que, pour autant, une simple carte des risques ne permet ni d’apprécier leur fréquence et leur ampleur, ni d’organiser de manière efficace leur maîtrise, qui dépend de l’ensemble de la chaîne de traitement. Cet outil, pour être efficace, devrait être étendu à l’ensemble de la chaîne d’acteurs, matérialisant le contrôle interne sur l’ensemble du processus de gestion et de paiement des aides.
 
@@ -734,20 +695,17 @@ Au total, l’ASP a identifié le risque de fraude à l’apprentissage comme si
 
 <!-- p. 43 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 43 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 3 : part des aides à l’apprentissage dans l'ensemble des suspicions de fraude enregistrées dans la base SySIPHE de l’ASP
 
 <!-- tableau id=p043-t149 pages=43 -->
-Tableau n° 3 : part des aides à l’apprentissage dans l'ensemble des suspicions de fraude enregistrées dans la base SySIPHE de l’ASP
+- **Titre** : Tableau n° 3 : part des aides à l’apprentissage dans l'ensemble des suspicions de fraude enregistrées dans la base SySIPHE de l’ASP
 
 |  | Montant demandé | Montant invalidé avant paiement | Montant payé |
 | --- | --- | --- | --- |
 | Toutes aides DIREEPS | 19 457 009 € | 10 982 974 € | 8 474 036 € |
 | › Dont aide à l’apprentissage | 8 186 126 € | 3 657 768 € | 4 528 358 € |
-<!-- /tableau -->
 
-Source : ASP données saisies dans SySIPHE entre le 01/01/2025 et le 31/12/2025
+- **Source** : ASP données saisies dans SySIPHE entre le 01/01/2025 et le 31/12/2025
+<!-- /tableau -->
 
 Ainsi, dans les OPCO comme au sein de l’ASP, des cas types de fraudes ont été rapportés. Mais à l’exception de l’ASP, aucun des organismes n’a procédé, à partir de ce repérage, à une analyse approfondie de l’ampleur des séries potentielles ni à un inventaire des mesures correctives possibles et donc des risques dits résiduels, après intervention de ces mesures.
 
@@ -765,7 +723,6 @@ Plusieurs de ces services disposent pourtant d’informations utiles. La DARES p
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les autres services de l’État interviennent, pour leur part, sur des segments spécialisés et étroits. Les services chargés de la concurrence, de la consommation et de la répression des fraudes concentrent ainsi leurs interventions sur la conformité des communications commerciales et des prestations offertes, sans chercher à consolider une connaissance d’ensemble des risques de fraude à l’apprentissage.
 
@@ -781,7 +738,6 @@ Ainsi, aucun acteur n’assure aujourd’hui la construction d’une connaissanc
 
 <!-- p. 45 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 45 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La DGEFP déclare partager ce constat et annonce avoir mené des travaux en ce sens, en identifiant les points de contrôle déjà existants dans l’ensemble des processus et en établissant une matrice de priorisation des contrôles devant être renforcés ou créés, selon l’impact financier des risques et la disponibilité des outils et données. Cette démarche montre un progrès dans l’appréhension des cas de fraude. Elle doit être poursuivie par la construction d’une carte des risques prenant comme paramètres, outre l’impact financier des risques qui reste à documenter, les possibilités de fraude indépendamment des outils et données pour les détecter et aboutissant à un plan d’actions réparties entre les différents acteurs.
 
@@ -801,7 +757,6 @@ L’Opcommerce déploie des outils de datamining depuis 2025 qui permettent d’
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 OPCO 2I précise, pour sa part, que la fraude détectée correspond aux remboursements demandés à l’issue de contrôles approfondis, tandis que la fraude non détectée demeure inconnue. Le suivi de la fraude évitée ne devrait, selon les éléments transmis, être mis en place qu’au cours de l’année 2026.
 
@@ -823,7 +778,6 @@ Les financeurs d’actions de formation professionnelle, dont les 11 OPCO, ont c
 
 <!-- p. 47 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 47 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À la demande du GIE D2OF, un cabinet d’avocats a remis, le 4 mars 2024, un mémorandum consacré à « l’appréhension juridique et optimisée du régime de contrôle des organismes de formation par les organismes financiers ». Ce document rappelle que le pouvoir de contrôle des financeurs ne trouve pas son fondement exclusif dans les textes réglementaires propres à la formation professionnelle. Il procède plus largement de leur responsabilité générale dans l’emploi de fonds affectés au financement de la formation et, à ce titre, de l’obligation de mettre en place des dispositifs de gestion des risques et de contrôle interne, propres à prévenir un usage irrégulier des fonds.
 
@@ -841,7 +795,6 @@ Il en résulte une difficulté de pilotage. En l’absence d’indicateurs commu
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une analyse comparée des modalités de contrôle a été réalisée par la DGEFP en janvier 2026. Elle permet de confronter pour chacune des étapes distinguées dans la procédure le degré de rigueur des interventions. Il y est signalé, notamment, que dès la première phase, « dans la procédure d’OP-Commerce, l’employeur n’est pas dans l’obligation, avec la dématérialisation, de déposer son CERFA signé, ce dernier est demandé (seulement) lors d’un contrôle de service fait ». Ce type de pratiques est partagé par plusieurs OPCO. Mais il n’est pas indiqué si la DGEFP considère que ce manque de rigueur est problématique, ni s’il pourrait constituer de son point de vue une faute, susceptible d’engager la responsabilité de l’OPCO. Plus largement, la portée des observations faites à l’occasion de cet examen chronophage est réduite, même si ces questions du contrôle ont pu être abordées à l’occasion des échanges préparatoires aux futures conventions d’objectifs et de moyens.
 
@@ -859,7 +812,6 @@ Le même article R. 6332-26 prévoit que l’OPCO peut, notamment en cas de plai
 
 <!-- p. 49 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 49 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le texte est plus prescriptif en ce qui concerne les suites à donner aux constats. Il prévoit que les OPCO « signalent, de manière étayée, aux services de l'État chargés du contrôle de la formation professionnelle tout manquement par un prestataire de formation ou un employeur dans l'exécution des actions [de formation] (…) et, aux services de l'État chargés du contrôle pédagogique, toute incohérence, pour les actions de formation par apprentissage, entre le contenu de la formation proposée et le référentiel de compétences du diplôme concerné ».
 
@@ -879,7 +831,6 @@ Les signalements constituent un second vecteur de détection. Leur volume demeur
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le système d’information DECA, piloté par la DGEFP, apporte un appui complémentaire. Conçu avant tout pour fiabiliser les données contractuelles et vérifier l’éligibilité aux aides à l’embauche, il n’a pas été pensé comme un outil de lutte contre la fraude. Il permet néanmoins plusieurs niveaux de contrôle utiles à cette fin : contrôles de surface sur la qualité formelle des données, contrôles bloquants en cas d’anomalie critique et alertes informatives sur des situations à surveiller. Il améliore la qualité de la donnée et sécurise le dépôt ; il ne constitue pas encore, à lui seul, un dispositif anti-fraude structuré. Mais les pratiques des OPCO face aux flux d’alertes ainsi reçus en retour sont variables, selon les déclarations mêmes des OPCO : certains les retiennent parmi l’ensemble de leurs signalements, d’autres n’en tiennent pas compte.
 
@@ -887,10 +838,8 @@ La variabilité des pratiques sur ce point significatif conduit à un volume hé
 
 Au-delà de cet indicateur quantitatif, il serait utile de pouvoir distinguer la nature des contrôles réalisés : contrôles automatisés, contrôles documentaires, contrôles approfondis, contrôles sur place, etc., afin de les situer dans une stratégie globale. La nécessité d’un renforcement des capacités de pilotage et de ciblage des contrôles est partagée par les opérateurs.
 
-###### Tableau n° 4 : contrôles des OPCO 2022-2024
-
 <!-- tableau id=p050-t470 pages=50 -->
-Tableau n° 4 : contrôles des OPCO 2022-2024
+- **Titre** : Tableau n° 4 : contrôles des OPCO 2022-2024
 
 | OPCO | Nombre de contrôles 2022 | % | Nombre de contrôles 2023 | % | Nombre de contrôles prévus en 2024 | % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -907,13 +856,12 @@ Tableau n° 4 : contrôles des OPCO 2022-2024
 | UNIFORMATION | 2 867 | 7,58 | 2 743 | 6,10 | 2 700 | 6,00 |
 | GIE D2OF | 359 | 0,95 | 431 | 0,96 | 500 | 1,11 |
 | Total | 37 842 | 100 | 44 996 | 100 | 44 992 | 100 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGEFP
+- **Source** : Cour des comptes d’après DGEFP
+<!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 51 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le décalage entre les masses financières gérées et l’intensité des contrôles atteint ainsi des proportions considérables, telles qu’il conduit à se demander si les notions sont bien analogues, dans les réponses par les OPCO transmises à la DGEFP et confirmées par celles transmises à la Cour. Ainsi, sans exclure des formes de malentendu sur des notions pourtant élémentaires telles que le nombre de contrôles, l’écart affiché qui demeure sur la mesure des effets financiers traduit une forte hétérogénéité des pratiques et en tout état de cause, une insuffisante concentration des moyens sur les principaux gisements de risque.
 
@@ -921,10 +869,8 @@ Cette variabilité dans l’effectivité des contrôles, et en amont dans la mob
 
 Les outils de détection existent donc, ou commencent à émerger. Leur principal point faible réside dans leur traduction opérationnelle. Développer l’automatisation permettrait par exemple de renforcer les capacités de contrôle. En l’état, la capacité à repérer des anomalies progresse plus vite que la capacité à les transformer en contrôles ciblés, en suites effectives et en résultats financiers mesurables.
 
-###### Tableau n° 5 : contrôles et volumes gérés par les OPCO - 2024
-
 <!-- tableau id=p051-t394 pages=51 -->
-Tableau n° 5 : contrôles et volumes gérés par les OPCO - 2024
+- **Titre** : Tableau n° 5 : contrôles et volumes gérés par les OPCO - 2024
 
 | OPCO | Nombre de contrôles prévus | % | Fonds gérés (€) | % | Ratio effets contrôles/fonds gérés (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -941,15 +887,14 @@ Tableau n° 5 : contrôles et volumes gérés par les OPCO - 2024
 | UNIFORMATION | 2 700 | 6,00 | 399 402 391 | 3,52 | 0,12 |
 | GIE D2OF | 500 | 1,11 |  |  |  |
 | Total | 44 992 | 100 | 11 337 832 322 | 100 | 0,87 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGEFP Note : les effets des contrôles correspondent aux sommes bloquées identifiées par la DGEFP. Par exemple pour l’OPCO Uniformation, 0,12 % des fonds gérés ont été déclarés comme bloqués à la DGEFP.
+- **Source** : Cour des comptes d’après DGEFP Note : les effets des contrôles correspondent aux sommes bloquées identifiées par la DGEFP. Par exemple pour l’OPCO Uniformation, 0,12 % des fonds gérés ont été déclarés comme bloqués à la DGEFP.
+<!-- /tableau -->
 
 [^46]: 46 Ce nombre, qui correspond à la moyenne des années antérieures, n’a pas été atteint en 2024, du fait d’hésitations sur le référentiel (50 réalisés). Un report relatif a été fait sur 2025 (plus de 700 contrôles réalisés par le GIE).
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - Des référentiels de contrôle cloisonnés et conçus sans plan de contrôle quantitatif
 
@@ -967,7 +912,6 @@ De son côté, la CDC a mis en place un triple niveau de contrôle, dimensionné
 
 <!-- p. 53 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 53 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La sélectivité des contrôles de premier niveau permet d’ajuster les moyens en ciblant les anomalies considérées comme les plus saillantes, reportant les contrôles plus exigeants sur les organismes les plus exposés au risque.
 
@@ -985,7 +929,6 @@ La lutte contre la fraude aux aides à l’apprentissage bute moins, désormais,
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La plateforme de partage des données AGORA, de son côté, est devenu une plateforme d’échange étendue, alimentée fin 2025 par 60 partenaires fournisseurs ou consommateurs de données et déjà nourrie par les données des 11 OPCO. Mais ses usages, en particulier anti-fraude, restent en cours de construction et supposent encore des conventions de partage, des dictionnaires de données stabilisés et des « objets métier » suffisamment homogènes pour être réellement actionnables. Le cadre juridique a certes progressé, en particulier depuis la loi du 30 juin 2025 contre toutes les fraudes aux aides publiques (cf. encadré supra) et les textes d’application relatifs à la suspension conservatoire, mais la traduction opérationnelle de ce cadre demeure inachevée.
 
@@ -1001,7 +944,6 @@ Dans le même temps, la réflexion collective des OPCO sur la lutte contre la fr
 
 <!-- p. 55 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 55 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Il en résulte notamment, en pratique, une réflexion encore limitée sur l’articulation entre les interventions du GIE et les systèmes d’information des OPCO. Or, l’absence de procédures intégrées entre ces deux niveaux conduit d’une part à ne pas rendre systématique l’usage des alertes, contenues notamment dans le fichier DataDock (voir annexe n° 2 ; et d’autre part à sous-exploiter les informations ou signalements émis par le GIE à destination des OPCO comme d’ailleurs, en amont, à ne mobiliser les alertes reçues que de manière partielle et mal documentée dans la programmation des travaux.
 
@@ -1017,7 +959,6 @@ De fait, depuis le 1er janvier 2024, l’article R. 6316-7 du code du travail pr
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un travail de fond avait pourtant été engagé en 2022 et 2023 avec l’appui d’un cabinet d’avocats. Il poursuivait un double objectif : d’une part, formaliser un mandat multipartite entre les membres du GIE et celui-ci ; d’autre part, harmoniser les stipulations contractuelles et les conditions générales applicables aux organismes de formation afin de consolider la base juridique des contrôles mutualisés et de leurs suites. Le premier chantier n’a cependant pas été mené à son terme et n’a pas abouti ; quant au second, il n’a abouti que partiellement : seuls certains OPCO ont adapté leur documentation. Une simple mention, dans les conditions générales, de la possibilité d’une mutualisation ne saurait toutefois tenir lieu, à elle seule, de mandat suffisant pour conférer au GIE une capacité propre à agir au nom du financeur.
 
@@ -1029,7 +970,6 @@ Les constats réalisés par le GIE lors de ses contrôles sont insuffisamment ex
 
 <!-- p. 57 -->
 <!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 57 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1048,7 +988,6 @@ La Cour formule les recommandations suivantes :
 \2. formaliser dès l’année 2027 un mandat explicite, opposable et harmonisé, définissant précisément les missions confiées par les OPCO au GIE D²OF en matière de contrôle (GIE D²OF).
 
 <!-- p. 59 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -1068,7 +1007,6 @@ Les estimations qui en sont déduites conservent nécessairement une part de fra
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Des données encore imparfaites, mais suffisantes pour fonder une première estimation
 
@@ -1091,7 +1029,6 @@ Plusieurs opérations peuvent, en théorie, constituer des indices utiles de fra
 Le changement de CFA en cours de contrat en fournit un premier exemple. Lorsqu’il se répète à l’échelle d’un même organisme, il pourrait justifier des contrôles ciblés. Cet événement n’est cependant pas isolable dans les données disponibles : sur le CERFA, il est codé sous une même rubrique que d’autres modifications, telles que le changement de maître d’apprentissage, de rémunération ou de durée hebdomadaire de travail. L’indicateur existe donc formellement, sans pouvoir être effectivement piloté par les OPCO et sans permettre de déduire une mesure financière des manquements.
 
 <!-- p. 61 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1115,7 +1052,6 @@ Une première famille de contrôles pouvant être mis en place dès l’enregist
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les données de la DARES montrent ainsi que, tous OPCO confondus, 37 106 entreprises comptent plus de 70 % d’apprentis dans leurs effectifs. Parmi elles, 45,6 % relèvent de l’OPCO EP, 11,4 % de l’Opcommerce, 5,4 % d’Atlas et 0,6 % d’OPCO 2I.
 
@@ -1134,7 +1070,6 @@ Ces cas ne sont pas marginaux à l’échelle des signalements initiaux. Selon l
 [^48]: 48 C’est en particulier le cas des microentreprises ou d’associations.
 
 <!-- p. 63 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1154,7 +1089,6 @@ L’intégration d’une composante correspondant à ce sous-ensemble, dans l’
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 4 - Des concentrations anormales d’apprentis auprès d’un même maître d’apprentissage
 
@@ -1179,7 +1113,6 @@ Les OPCO ont commencé à développer des outils visant à mieux exploiter ces s
 Pourtant, comme le confirment les données de l’Opcommerce (dans sa base d’organismes de formation), l'augmentation des taux d'encadrement est fortement corrélée à une hausse de la probabilité de refus de prise en charge (et de blocages comptables), les deux « événements » pouvant être décomptés et mis en corrélation. Cela indique que les structures avec un nombre élevé d'apprentis par tuteur pourraient être plus susceptibles de rencontrer des difficultés ou de générer des irrégularités.
 
 <!-- p. 65 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1209,7 +1142,6 @@ Dans les données de l’OPCO 2I, si le taux d’encadrement de trois apprentis 
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans les données de l’OPCO EP, si le taux d’encadrement de trois apprentis et plus s’élève à 3 % sur l’ensemble de la base d’apprentis (2,9 % en l’absence de second tuteur déclaré, et 0,1 % avec un second tuteur déclaré), l’intensité d’encadrement de trois apprentis et plus est estimée à 8 % sur l’ensemble de la base (7,8 % en l’absence de second tuteur déclaré et 0,2 % avec un second tuteur déclaré). Or la base des CFA de l’OCPO EP met quant à elle en évidence des écarts encore plus importants, avec un taux d’encadrement de trois apprentis et plus s’élevant à 10,6 % sans second tuteur et 0,7 % avec second tuteur.
 
@@ -1217,41 +1149,36 @@ Dans les données de l’Opcommerce, si le taux d’encadrement de trois apprent
 
 Si l’on se concentre sur les très petites entreprises, ces taux sont également élevés. Dans les données de l’OPCO EP (base d’apprentis), pour les entreprises de zéro et un salarié, le taux d’encadrement de deux apprentis et plus s’élève à 16,4 % et l’intensité d’encadrement de deux apprentis et plus à 29,7 % (28,6 % en l’absence de second tuteur déclaré et 1,1 % avec un second tuteur déclaré).
 
-###### Tableau n° 6 : encadrement des apprentis
-
 <!-- tableau id=p066-t394 pages=66 -->
-Tableau n° 6 : encadrement des apprentis
+- **Titre** : Tableau n° 6 : encadrement des apprentis
 
 |  | Contrats d’apprentissage | Tuteurs | Tuteurs avec 3 apprentis et plus (taux d’encadrement) | Contrats avec 3 apprentis et plus (intensité d’encadrement) |
 | --- | --- | --- | --- | --- |
 | EP | 168 685 | 137 613 | 3 % 0,1 % avec second tuteur 2 % entreprises 0-1 salarié | 7,8 % 0,2 % avec second tuteur 5,5 % entreprises 0-1 salarié |
 | 2I | 115 657 | 104 531 | 1 % 1,6 % entreprises 0-1 salarié | 3 % 4,5 % entreprises 0-1 salarié |
 | Commerce | 95 480 | 76 699 | 3,8 % 0,04 % avec second tuteur | 10,5 % 0,1 % avec second tuteur |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des bases de données des OPCO EP 2I et Commerce
+- **Source** : Cour des comptes, à partir des bases de données des OPCO EP 2I et Commerce
+<!-- /tableau -->
 
 [^49]: 49 Des travaux en cours au sein de l’OPCO EP et de l’Opcommerce ont été portés à la connaissance de la Cour. Pour l’Opcommerce notamment « une fois déduits les effets de rupture probatoire (1,3 % en 2024 ; 1,1 % en 2025) et les chevauchements temporaires sur contrats longs (1,1 % en 2024 ; 1 % en 2025), les situations effectivement susceptibles d'interrogation se réduisent à une fraction de l'ordre de 5,6 % en 2024 et 4,8 % en 2025 ». Mais ces données sont insuffisamment documentées à ce stade pour en permettre l’appariement avec les données précédemment transmises et exploitées par la Cour.
 
 <!-- p. 67 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
 67
 
-###### Tableau n° 7 : encadrement des apprentis dans les entreprises de 0 et 1 salarié
-
 <!-- tableau id=p067-t136 pages=67 -->
-Tableau n° 7 : encadrement des apprentis dans les entreprises de 0 et 1 salarié
+- **Titre** : Tableau n° 7 : encadrement des apprentis dans les entreprises de 0 et 1 salarié
 
 | Entreprises 0-1 salariés | Contrats d’apprentissage | Tuteurs | Tuteurs avec 2 apprentis et + par tuteur (taux d’encadrement) | Contrats avec 2 apprentis et + par tuteur (intensité d’encadrement) |
 | --- | --- | --- | --- | --- |
 | EP | 30 438 | 25 607 | 16,7 % 0,6 % avec second tuteur | 29,7 % 1,2 % avec second tuteur |
 | 2I | 2 810 | 2 459 | 12,2 % | 23 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des bases de données des OPCO EP et 2I
+- **Source** : Cour des comptes, à partir des bases de données des OPCO EP et 2I
+<!-- /tableau -->
 
 Lorsque les contrats font l’objet d’une alerte ou d’un signalement, ils sont fréquemment associés à des charges d’encadrement plus élevées. Dans les données de l’OPCO 2I, 4 % des contrats ont fait l’objet d’un signalement (4 580 contrats sur 112 847). Cette proportion est relativement stable quelle que soit la taille de l’entreprise (5 % de signalements pour les entreprises de moins d’un salarié et 3,9 % pour celles de deux salariés et plus). Si les signalements restent des événements peu fréquents, l’augmentation des taux d’encadrement est en revanche significativement associée à une hausse de la probabilité de signalement. Un apprenti supplémentaire par tuteur augmente la probabilité de signalement de 0,19 point (elle passe de 3,96 % à 4,15 %), soit une augmentation relative de + 4,79 %.
 
@@ -1271,7 +1198,6 @@ D’autres signaux, tels que les ruptures, les changements de CFA ou les insuffi
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 3 - Des masses financières élevées associées aux configurations les plus atypiques
 
@@ -1291,41 +1217,36 @@ Les deux estimations sont relativement proches, et il est possible de poser l’
 
 Les mesures présentées ci-dessus montrent qu’il est possible d’identifier des dossiers montrant une non-conformité, traduisant un risque de fraude et nécessitant donc un contrôle plus strict des financeurs ; ils totalisent 10 % des sommes distribuées.
 
-###### Tableau n° 8 : montants engagés sur les contrats d’apprentissage en dépassement du seuil de trois apprentis et plus par maître d’apprentissage, entreprises de toutes tailles
-
 <!-- tableau id=p068-t554 pages=68 -->
-Tableau n° 8 : montants engagés sur les contrats d’apprentissage en dépassement du seuil de trois apprentis et plus par maître d’apprentissage, entreprises de toutes tailles
+- **Titre** : Tableau n° 8 : montants engagés sur les contrats d’apprentissage en dépassement du seuil de trois apprentis et plus par maître d’apprentissage, entreprises de toutes tailles
 
 |  | Montants engagés au-delà du seuil de 3 apprentis et + par tuteur |
 | --- | --- |
 | EP | 163,35 M€ dont 124,18 M€ pour les entreprises de 2 salariés et plus 9,9 % de 1 638 M€ |
 | › 2I | 61,588 M€ dont 60,05 M€ pour les entreprises de 2 salariés et plus 5,6 % de 1 098 M€ |
 | ›› Commerce | 114,57 M€ 13,9 % de 824 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des bases de données des OPCO EP 2I et Commerce
+- **Source** : Cour des comptes, à partir des bases de données des OPCO EP 2I et Commerce
+<!-- /tableau -->
 
 [^50]: 50 Les sommes gérées au titre de l’apprentissage communiquées par les opérateurs pour l’année 2025 sont de 1 638 M€ pour l’OPCO EP, 1 098 M€ pour l’OPCO 2I. Pour l’Opcommerce le rapport annuel du CGéFI indique 824 M€.
 
 <!-- p. 69 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
 69
 
-###### Tableau n° 9 : montants engagés sur les contrats d’apprentissage en dépassement du seuil de deux apprentis et plus par maître d’apprentissage, entreprises de zéro et un salarié
-
 <!-- tableau id=p069-t163 pages=69 -->
-Tableau n° 9 : montants engagés sur les contrats d’apprentissage en dépassement du seuil de deux apprentis et plus par maître d’apprentissage, entreprises de zéro et un salarié
+- **Titre** : Tableau n° 9 : montants engagés sur les contrats d’apprentissage en dépassement du seuil de deux apprentis et plus par maître d’apprentissage, entreprises de zéro et un salarié
 
 | Entreprises 0-1 salariés | Montants engagés au-delà du seuil de 2 apprentis et + par tuteur |
 | --- | --- |
 | EP | 110,1 M€ 6,7 % de 1 638 M€ |
 | › 2I | 2,98 M€ 0,27 % de 1 098 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des bases de données des OPCO EP et 2I
+- **Source** : Cour des comptes, à partir des bases de données des OPCO EP et 2I
+<!-- /tableau -->
 
 L’enjeu financier des abus peut être, quant à lui, approché à partir d’autres signaux, notamment les ruptures « opportunistes », destinées à maximiser de manière artificielle les montants versés aux entreprises. L’écart entre ruptures brutes et nettes sur l’ensemble des contrats d’apprentissage est passé de 9 % en 2011 à 15% en 2022 (voir tableau n° 2). En termes financiers, l’enjeu cumulé des fraudes (estimé autour de 10 % à partir du dépassement de seuil d’encadrement sur les contrats non rompus), et des abus (estimé autour de 10 % à partir des ruptures opportunistes) pourrait ainsi représenter entre 10 % et 20 % des dépenses totales.
 
@@ -1341,7 +1262,6 @@ Cette extrapolation doit être maniée avec prudence : elle peut surévaluer que
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’intérêt d’une telle approche, même à titre d’hypothèse de travail, est également de permettre une meilleure distinction entre les situations observées, d’un OPCO à l’autre et même d’une branche à l’autre. Dans certains secteurs, notamment la construction, le sport ou le commerce, les dépassements des seuils réglementaires peuvent correspondre à des pratiques assez répandues, dans lesquelles la concentration formelle des désignations sur un même maître d’apprentissage s’accompagne d’ailleurs parfois en réalité d’un encadrement réparti de manière informelle. Si de telles situations existent, elles devraient être décrites, documentées et portées à la connaissance des OPCO. Le cas échéant, elles doivent appeler non une tolérance implicite, mais un traitement explicite, transparent et juridiquement sécurisé, si dans ces secteurs le seuil de deux apprentis par maître d’apprentissage s’avérait impossible à respecter, pour des motifs légitimes. Comme le prévoit la réglementation, le recours à des accords de branche serait donc indispensable, le cas échéant à l’issue d’une période de transition, encadrée par la tutelle.
 
@@ -1356,7 +1276,6 @@ Cette méthode est cohérente avec la démarche désormais reconnue au plan inte
 [^51]: 51 On retrouve ici une approche reconnue par la littérature spécialisée. Voir par exemple Murgatroyd, A, et Hall, JW, « Selecting Indicators and Optimizing Decision Rules for Long-Term Water Resources Planning » Water Resources Research 57 (5), 2021.
 
 <!-- p. 71 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1376,7 +1295,6 @@ La consolidation du cadre juridique ne répond pas seulement à un objectif de c
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’intérêt d’un indicateur synthétique est moins de fournir, à lui seul, une mesure définitive que de structurer l’action des acteurs concernés et de susciter les corrections nécessaires. Une partie de ces corrections découle directement des constats précédents et appelle, en premier lieu, un renforcement du cadre juridique de la lutte contre les fraudes.
 
@@ -1395,7 +1313,6 @@ Ce texte fonde ainsi une intervention de la tutelle, destinée à définir plus 
 [^52]: 52 Article L. 6332-1 du code du travail, version en vigueur depuis le 27 juin 2026.
 
 <!-- p. 73 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1413,7 +1330,6 @@ Dans ces conditions, un premier chantier devra porter sur la réécriture ou la 
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans sa réponse aux observations provisoires de la Cour, un des OPCO soutient le projet d’un référentiel unifié et partagé, permettant d’harmoniser les critères de référencement et de contrôle, de sécuriser juridiquement les décisions prises par les financeurs, et de renforcer la cohérence des positions en cas de contentieux ; et résume en des termes qui ont paru pertinents les évolutions nécessaires : « une transformation organisationnelle ne peut à elle seule combler certaines limites identifiées en matière de sécurisation des dispositifs. (…) Une évolution du cadre normatif constituerait un levier plus direct et plus efficace. Il pourrait être envisagé de : préciser par voie réglementaire les obligations de contrôle confiées aux OPCO ; définir un socle de contrôles obligatoires et harmonisés au-delà des sept points de contrôle actuellement prévus par la réglementation ; préciser explicitement les vérifications attendues, notamment en matière d’éligibilité des maîtres d’apprentissage. »
 
@@ -1426,7 +1342,6 @@ Pourtant sa position dans la chaîne déclarative lui confère une capacité de 
 Or le respect du plafond de deux apprentis par maître d’apprentissage constitue un critère particulièrement adapté à la sécurisation du processus. Ce point est d’autant plus pertinent que la désignation d’un maître d’apprentissage et l’attestation de ses conditions de compétence ne sont pas extérieures au contrat : elles figurent dans le régime juridique de conclusion du contrat d’apprentissage. Le code du travail prévoit que le dossier du contrat comporte notamment l’attestation de l’employeur précisant que le maître d’apprentissage remplit les conditions de compétence professionnelle requises ; à défaut d’accord de branche fixant ces conditions, celles-ci sont encadrées réglementairement. Le droit positif rattache ainsi explicitement la validité concrète de l’accueil en entreprise à l’existence d’un maître d’apprentissage identifié et qualifié. Dès lors, contrôler non seulement l’existence formelle de ce maître d’apprentissage mais aussi la cohérence du nombre d’apprentis qui lui sont rattachés ne reviendrait pas à ajouter une condition nouvelle au contrat, mais à vérifier l’effectivité d’une condition déjà inscrite dans son économie juridique.
 
 <!-- p. 75 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1446,7 +1361,6 @@ Une telle évolution aurait aussi l’avantage de mieux articuler les rôles res
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - L’indispensable unification des signalements autour de deux niveaux d’alerte
 
@@ -1463,7 +1377,6 @@ Le défaut de suivi est aussi temporel. Un certain nombre de signalements produi
 L’actuel dispositif souffre, en réalité, de l’absence d’un registre partagé des alertes. Les acteurs rencontrés, notamment parmi les OPCO, disposent de tableaux, de notes, de courriels ou d’outils internes ; ils ne disposent pas d’un environnement commun permettant de savoir, pour un acteur donné, s’il a déjà fait l’objet d’alertes, pour quels motifs, à quel niveau de gravité et avec quelles suites. La circulation de l’information demeure ainsi dépendante des personnes, des habitudes de coopération et de la stabilité des organisations. Le signalement, faute d’infrastructure commune, reste trop souvent un fait local, peu transmissible et mal réutilisé.
 
 <!-- p. 77 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1489,7 +1402,6 @@ Le premier est celui des organismes de formation et des CFA. Les signaux à pren
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le deuxième segment est celui des entreprises et employeurs. Là encore, les marqueurs sont identifiés : activité économique insuffisante ou fictive, société éphémère, usurpation d’identité, ratio d’apprentis sans cohérence économique, recours massif à l’apprentissage dans des structures sans capacité apparente d’encadrement, anomalies affectant les coordonnées bancaires ou la DSN. Ces situations ne relèvent pas non plus d’irrégularités marginales, mais touchent au support même du contrat et à la réalité de la relation de travail censée en justifier le financement.
 
@@ -1504,7 +1416,6 @@ Le présent contrôle montre pourtant que des capacités existent déjà. Certai
 Outre les progrès à accomplir dans l’enregistrement et le suivi des signalements, un autre axe de progrès dépend de la capacité de l’écosystème à adopter des standards partagés. La mise en place d’une notation (scoring) partagée du risque permettrait de répondre à cette carence, à condition d’en fixer strictement l’usage. Il ne s’agit pas de substituer une « boîte noire » algorithmique à l’appréciation des agents, mais de leur fournir un outil d’aide à la décision fondé sur des critères simples, documentés et contrôlables. Les échanges conduits durant le contrôle, notamment avec l’ONAF et les OPCO, montrent l’intérêt d’un ciblage transversal reposant moins sur des typologies propres à chaque aide que sur des marqueurs récurrents : stabilité des identités, existence économique, cohérence entre domiciliation, volume de contrats et masse d’activité, récurrence des acteurs, liens bancaires, multi-positionnement d’un même individu, antécédents de signalement, temporalité des ruptures, anomalies répétées de dépôt ou de versement. La vocation de cette notation est d’agréger les événements connus, d’en pondérer la gravité, de faire émerger la criticité et d’orienter le traitement vers la mesure conservatoire ou la surveillance renforcée.
 
 <!-- p. 79 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1534,7 +1445,6 @@ Dans un dispositif de cette ampleur, l’efficacité du contrôle tient moins au
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 1 - Une programmation des contrôles fondée sur les besoins
 
@@ -1547,7 +1457,6 @@ Le recentrage demandé pour 2026-2027 est donc justifié. La circulaire dispose 
 [^54]: 54 IGAS-IGÉSR, La qualité de la formation professionnelle, octobre 2023.
 
 <!-- p. 81 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1567,7 +1476,6 @@ Or le présent contrôle montre que, malgré des progrès réels, les doctrines 
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La mise en place de référentiels gradués constitue, dans ces conditions, une nécessité. Ces référentiels devraient, en premier lieu, organiser une typologie commune des anomalies, en distinguant clairement celles qui relèvent d’une irrégularité documentaire ou procédurale, celles qui affectent la réalité ou la régularité de la prestation financée, et celles qui révèlent un risque élevé d’atteinte aux deniers publics. Ils devraient, en deuxième lieu, associer à chaque catégorie un niveau de réponse prédéfini : demande de régularisation, surveillance renforcée, contrôle approfondi, suspension conservatoire, ou transmission à d’autres acteurs. Ils devraient, en troisième lieu, préciser les éléments de preuve attendus, les délais de traitement, les règles de traçabilité des suites et les conditions dans lesquelles l’information doit être partagée avec les autres membres de la chaîne de contrôle.
 
@@ -1582,7 +1490,6 @@ Le contrôle sur place demeure, dans le champ de l’apprentissage comme plus la
 Le contrôle sur place est d’autant plus nécessaire que plusieurs des incohérences les plus significatives ne peuvent être établies de manière sûre par le seul examen de pièces transmises à distance. La jurisprudence récente en donne plusieurs illustrations : impossibilité matérielle d’assurer plusieurs formations aux mêmes dates et heures, absence de justification de la disponibilité des salles, incompatibilité entre les plannings des formateurs et les formations facturées, ou encore discordance entre les déplacements allégués et l’emploi du temps produit. La cour administrative d’appel de Marseille a ainsi relevé, le 24 juin 2022 (n° 22MA04707), que le refus de produire les états quotidiens d’occupation des salles plaçait l’administration dans
 
 <!-- p. 83 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1602,7 +1509,6 @@ La consolidation des moyens consacrés aux contrôles sur place apparaît ainsi 
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Fiabiliser les données à la source pour rendre les contrôles opérants
 
@@ -1629,7 +1535,6 @@ En d’autres termes, il s’agirait de faire de DECA non pas un outil anti-frau
 [^55]: 55 Il pourrait prendre le statut d’un groupement d’intérêt public (GIP), dont la création et la forme sont à l’étude.
 
 <!-- p. 85 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1655,7 +1560,6 @@ Sur ce second niveau de mutualisation, la loi demeure moins précise. Elle menti
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La première, implicite mais décisive, tient à ce que l’imprécision des missions confiées serait compensée par la possibilité d’un portage institutionnel, éventuellement sous la forme de groupement d’intérêt public (GIP). Présentée comme une faculté, cette option traduit en réalité une inflexion profonde par rapport à l’organisation actuelle.
 
@@ -1670,7 +1574,6 @@ La loi reste, en revanche, relativement imprécise sur le contenu de la mission 
 La question est plus délicate pour les fonctions récurrentes de contrôle des engagements et de contrôle de la liquidation et des paiements. Plusieurs options sont envisageables. Une première consisterait à confier ces missions à un OPCO existant, agissant pour le compte des autres sur la base de mandats spécifiques. Une telle solution serait probablement praticable sur le plan fonctionnel, mais elle soulèverait une difficulté politique majeure, en consacrant de fait une forme de prééminence d’une branche, ou d’un groupe de branches, sur les autres. Une deuxième option reviendrait à transférer tout ou partie de ces tâches à un opérateur spécialisé, tel que la Caisse des dépôts et consignations ou l’ASP. Il pourrait ainsi être envisagé de confier à la première le contrôle des contrats et à la seconde celui des paiements, à partir d’états liquidatifs établis par les OPCO. Une troisième hypothèse serait de faire du nouvel acteur de mutualisation l’opérateur de ces fonctions, au moins pour ce qui concerne le contrôle des engagements, c’est-à-dire des prises en charge.
 
 <!-- p. 87 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1694,14 +1597,12 @@ Le pilotage de l’ensemble des contrôles, avec pour objectif commun de maîtri
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À cet effet, cette dernière pourrait préparer une réunion de coordination rassemblant au moins annuellement l’ensemble des opérateurs et acteurs de la lutte contre les fraudes à l’apprentissage56. Elle aurait vocation à assurer un examen partagé des difficultés d’application, des signalements intervenus et des points appelant une clarification ou un arbitrage, afin de garantir une mise en œuvre plus cohérente du dispositif. Par exemple, les services de l’ASP ont signalé que la pratique de plus en plus fréquente des organismes de formation de scinder en deux volets les parcours de master leur semblait irrégulière, du point de vue du droit à l’aide exceptionnelle, et que cela pouvait être interprété comme un fractionnement du cursus abusif et opportuniste. Le master est un diplôme unique57, mais avec deux mentions au répertoire national des certifications professionnelles, selon les OPCO. C’est un exemple des arbitrages qui pourraient utilement clarifier les modalités d’application des règles entre opérateurs.
 
 [^56]: 56 Aucune instance n’existe aujourd’hui, réunissant des organismes pourtant partenaires d’un même dispositif global. 57 « Le master est organisé sur 4 semestres en unités d'enseignements capitalisables » ONISEP : https://www.onisep.fr/formation/apres-le-bac-les-etudes-superieures/les-principales-filieres-d-etudes-superieures/les-masters
 
 <!-- p. 89 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE LUTTE CONTRE LA FRAUDE À STRUCTURER À LA HAUTEUR DES RISQUES
 
@@ -1724,7 +1625,6 @@ La Cour formule les recommandations suivantes :
 \5. définir sans délai un cadre commun de traitement des signalements, prévoyant selon leur gravité des décisions de suspension des aides prévues par la loi du 30 juin 2025 (ministère du travail et des solidarités).
 
 <!-- p. 91 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations
 
@@ -1734,12 +1634,10 @@ ACOSS ............. Agence centrale des organismes de sécurité sociale (ancien
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EP ..................... OPCO des entreprises de proximité FICOBA ........... Fichier national des comptes bancaires et assimilés GEIQ ................ Groupement d’employeurs pour l’insertion et la qualification GIE ................... Groupement d’intérêt économique GIP ................... Groupement d’intérêt public IBAN ................ International Bank Account Number (numéro international de compte bancaire) IGAS ................ Inspection générale des affaires sociales IGÉSR .............. Inspection générale de l’éducation, du sport et de la recherche IGF ................... Inspection générale des finances INPI .................. Institut national de la propriété industrielle INSEE .............. Institut national de la statistique et des études économiques MFA ................. Authentification multifacteur (multi-factor authentication) MICAF ............. Mission interministérielle de coordination anti-fraude MSA ................. Mutualité sociale agricole NAF .................. Nomenclature d’activités française NIR ................... Numéro d’inscription au répertoire des personnes physiques NPEC ............... Niveaux de prise en charge OCTA ............... Organisme collecteur de la taxe d’apprentissage OF ..................... Organisme de formation OFA .................. Organisme de formation par apprentissage ONAF ............... Office national anti-fraude ONISEP ............ Office national d’information sur les enseignements et les professions OPCA ............... Organisme paritaire collecteur agréé OPCO ............... Opérateur de compétences PDC .................. Plan de développement des compétences PIB ................... Produit intérieur brut RIB ................... Relevé d’identité bancaire SFTP ................. SSH File Transfer Protocol (protocole sécurisé de transfert de fichiers) SI ...................... Système d’information SIA ................... Système d’information sur l’apprentissage SIRET ............... Système d’identification du répertoire des établissements SMIC ................ Salaire minimum interprofessionnel de croissance SRC .................. Service régional de contrôle de la formation professionnelle SYLAé.............. Système de libre accès des employeurs TA .................... Tribunal administratif TRACFIN ......... Traitement du renseignement et action contre les circuits financiers clandestins TVA ................. Taxe sur la valeur ajoutée URSSAF ........... Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales
 
 <!-- p. 93 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -1749,7 +1647,6 @@ hétérogènes : engagement, mise en œuvre, paiement ..........................
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : les outils de lutte anti-fraude mis à la disposition de la Caisse des dépôts pour la gestion du compte personnel de formation
 
@@ -1764,7 +1661,6 @@ Ces moyens techniques s’articulent avec une chaîne de contrôle dite « de bo
 [^58]: 58 Nom du portail d’information des organismes de formation géré par la CDC.
 
 <!-- p. 95 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1784,7 +1680,6 @@ Au total, le CPF bénéficie d’un dispositif de régulation beaucoup plus int�
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 2 : la plateforme DataDock du GIE D²OF
 
@@ -1803,7 +1698,6 @@ L’insuffisante formalisation du cadre de maîtrise constitue une fragilité s�
 Le GIE n’a pas été en mesure de documenter de façon complète la cartographie applicative et des flux, les politiques de sécurité et d’habilitation, les dispositifs de journalisation et de conservation, ni les stipulations contractuelles encadrant la sécurité, la réversibilité et la sous-traitance. La maîtrise effective du système d’information, de ses interfaces et des risques qui leur sont attachés demeure donc insuffisamment établie. Dans sa réponse aux observations provisoires, le GIE précise avoir engagé des mesures correctrices, notamment le renforcement du SFTP et la documentation de la cartographie applicative.
 
 <!-- p. 97 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1827,14 +1721,12 @@ Deuxièmement, le système souffre d’une absence d’exploitation analytique d
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Troisièmement, le traitement des signalements est défaillant. Les signalements transmis au GIE ne représentent qu’une part de ceux traités par les OPCO et ne sont pas intégrés dans un circuit outillé, normalisé et traçable. Il en résulte une perte de portée : les alertes ne sont ni pleinement mutualisées, ni inscrites dans une chaîne d’exploitation commune. Ce travail de normalisation, pourtant nécessaire pour tirer parti des nouvelles possibilités d’intervention conservatoire, n’a pas été conduit collectivement.
 
 Le GIE a indiqué partager l’objectif de transformer DataDock ou son environnement fonctionnel en un support plus structuré de capitalisation des signalements et des suites. Cependant, sans une hiérarchisation des priorités et une volonté politique forte, le risque demeure que l’outil reste cantonné à une fonction de consolidation passive, incapable de soutenir un véritable pilotage par les risques.
 
 <!-- p. 99 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1858,7 +1750,6 @@ Cette logique rejoint les méthodes d’évaluation du risque de fraude promues 
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’articulation entre un indicateur synthétique et une analyse multifactorielle concilie ainsi lisibilité, comparabilité et parcimonie avec la représentation des dimensions du risque. L’indicateur peut servir de règle de décision initiale pour identifier les situations atypiques (et pourrait alors nécessiter une clarification du cadre juridique demandant une vérification au regard du nombre d’apprentis encadrés par le maître d’apprentissage, comme suggéré par un OPCO), suivies d’une évaluation structurée des facteurs de risque (biais déclaratifs, informations incomplètes, chevauchements temporaires etc. comme rapportés par les OPCO), afin d’apprécier le risque résiduel et proportionner les contrôles. Cette démarche séquentielle – détection, appréciation du risque, identification des déterminants – associe la simplicité de l’indicateur à la puissance explicative de l’analyse multidimensionnelle, essentielle dans un domaine où la fraude est difficilement observable directement.
 
@@ -1873,7 +1764,6 @@ Les données utilisées s’appuient sur deux types de sources : d’une part, l
 Source : Cour des comptes, d’après DARES - Système d'Information sur l'apprentissage (SIA), extraction au 7/10/2025 Champ : situation au 31/12/2024 ; Entreprises du secteur privé ayant au moins un apprenti en contrat au 31/12/2024. Les lignes pour lesquelles les règles du secret statistique (au moins 3 entreprises ou 5 apprentis, pas d'entreprise représentant plus de 85 % des apprentis de la ligne) ne sont pas respectées ont été masquées.
 
 <!-- p. 101 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1883,10 +1773,8 @@ ANNEXES
 
 Source : Cour des comptes, d’après DARES - Système d'information sur l'apprentissage (SIA), extraction au 7/10/2025 Champ : situation au 31/12/2024 ; Entreprises du secteur privé ayant au moins un apprenti en contrat au 31/12/2024. Les lignes pour lesquelles les règles du secret statistique (au moins 3 entreprises ou 5 apprentis, pas d'entreprise représentant plus de 85 % des apprentis de la ligne) ne sont pas respectées ont été masquées.
 
-###### Tableau n° 10 : contrats d’apprentissage et situation des apprentis avant le contrat 2015-2023
-
 <!-- tableau id=p101-t445 pages=101 -->
-Tableau n° 10 : contrats d’apprentissage et situation des apprentis avant le contrat 2015-2023
+- **Titre** : Tableau n° 10 : contrats d’apprentissage et situation des apprentis avant le contrat 2015-2023
 
 | Contrats d’apprentissage › Année | Tous secteurs* › 2015 | Tous secteurs* › 2023 | Commerce de détail › 2015 | Commerce de détail › 2023 | Clubs sportifs › 2015 | Clubs sportifs › 2023 | Entreprises à effectif nul › 2015 | Entreprises à effectif nul › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1896,13 +1784,12 @@ Tableau n° 10 : contrats d’apprentissage et situation des apprentis avant le 
 |  | 4,9 % | 5,8 % | 6,5 % | 7,2 % | 12,1 % | 11,5 % | 2,6 % | 7,5 % |
 | Diplôme préparé inférieur au diplôme obtenu | 34 754 | 78 698 | 579 | 669 | 28 | 475 | 2 004 | 2 867 |
 |  | 12,8 % | 9,37 % | 1,9 % | 2 % | 3,2 % | 3,5 % | 10,6% | 8,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après la base de données Contrats d’apprentissage (DARES, INSEE-Centre d’accès sécurisé aux données) * Contient tous les contrats d'apprentissage y compris lorsque le champ "effectif de l'entreprise" n'est pas renseigné. Lecture : le nombre de contrats d’apprentissage est passé de 271789 en 2015 à 839600 en 2023 soit une multiplication par 3,09. En 2023, 32 528 contrats d’apprentissage, soit 3,9 %, concernent des entreprises à effectif nul, contre 18 796, soit 6,9 %, en 2015. Le nombre d’apprentis dont la situation avant le contrat était « Salarié » est passé de 13 360 en 2015 à 48 959 en 2023 soit une multiplication par 3,66. Le nombre d’apprentis dont le diplôme préparé pendant le contrat est inférieur au diplôme déjà obtenu est passé de 34 754 en 2015 à 78 698 en 2023 soit une multiplication par 2,26.
+- **Source** : Cour des comptes, d’après la base de données Contrats d’apprentissage (DARES, INSEE-Centre d’accès sécurisé aux données) * Contient tous les contrats d'apprentissage y compris lorsque le champ "effectif de l'entreprise" n'est pas renseigné. Lecture : le nombre de contrats d’apprentissage est passé de 271789 en 2015 à 839600 en 2023 soit une multiplication par 3,09. En 2023, 32 528 contrats d’apprentissage, soit 3,9 %, concernent des entreprises à effectif nul, contre 18 796, soit 6,9 %, en 2015. Le nombre d’apprentis dont la situation avant le contrat était « Salarié » est passé de 13 360 en 2015 à 48 959 en 2023 soit une multiplication par 3,66. Le nombre d’apprentis dont le diplôme préparé pendant le contrat est inférieur au diplôme déjà obtenu est passé de 34 754 en 2015 à 78 698 en 2023 soit une multiplication par 2,26.
+<!-- /tableau -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Bases de données OPCO 2I, Commerce et EP
 
@@ -1927,7 +1814,6 @@ Pour évaluer le niveau d’engagement financier associé au contrat, des indica
 Des variables indicatrices ont été construites pour identifier un signalement / refus / blocage ou une rupture sur le contrat, la reconnaissance d’un statut de travailleur handicapé le cas échéant, la présence d’un second tuteur déclaré et certaines variables ont été transformées (logarithmes) afin de limiter l’influence des valeurs extrêmes.
 
 <!-- p. 103 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1935,10 +1821,8 @@ ANNEXES
 
 Statistiques issues des données
 
-###### Tableau n° 11 : taux et intensité d’encadrement et coûts engagés, toutes entreprises, OPCO EP
-
 <!-- tableau id=p103-t176 pages=103 -->
-Tableau n° 11 : taux et intensité d’encadrement et coûts engagés, toutes entreprises, OPCO EP
+- **Titre** : Tableau n° 11 : taux et intensité d’encadrement et coûts engagés, toutes entreprises, OPCO EP
 
 | Second tuteur | Nombre d’apprentis | Nombre de tuteurs | Taux d’encadrement | Contrats pondérés | Intensité d’encadrement | Coûts engagés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1953,18 +1837,15 @@ Tableau n° 11 : taux et intensité d’encadrement et coûts engagés, toutes e
 | Oui | 2 | 889 | 0,6 % | 1 778 | 1,1 % | 22 846 472,46 € |
 | Oui | 3 et + | 91 | 0,1 % | 293 | 0,2 % | 3 597 794,89 € |
 | + | Total | 137 613 | 100,0 % | 168 569 | 100,0 % | 2 139 825 060,80 € |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après base de données apprentis OPCO EP contrats valides au 31/12/2025 Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés. Lecture : parmi les 137 613 tuteurs encadrant un contrat en cours au 31/12/2025, 111 833 encadrent 1 apprenti (dont 101 177 sans second tuteur déclaré, 10 656 avec second tuteur déclaré), 21 668 encadrent 2 apprentis (dont 20 779 sans second tuteur déclaré, 889 avec second tuteur déclaré), 4 112 encadrent 3 apprentis et plus (dont 4 021 sans second tuteur déclaré, 91 avec second tuteur déclaré) pour un coût de 163 M€. Sur 168 569 contrats d’apprentissage, 111 833 concernent des apprentis dont le tuteur encadre 1 apprenti, 43 336 dont le tuteur encadre 2 apprentis et 13 400 dont le tuteur encadre 3 apprentis et plus.
+- **Source** : Cour des comptes, d’après base de données apprentis OPCO EP contrats valides au 31/12/2025 Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés. Lecture : parmi les 137 613 tuteurs encadrant un contrat en cours au 31/12/2025, 111 833 encadrent 1 apprenti (dont 101 177 sans second tuteur déclaré, 10 656 avec second tuteur déclaré), 21 668 encadrent 2 apprentis (dont 20 779 sans second tuteur déclaré, 889 avec second tuteur déclaré), 4 112 encadrent 3 apprentis et plus (dont 4 021 sans second tuteur déclaré, 91 avec second tuteur déclaré) pour un coût de 163 M€. Sur 168 569 contrats d’apprentissage, 111 833 concernent des apprentis dont le tuteur encadre 1 apprenti, 43 336 dont le tuteur encadre 2 apprentis et 13 400 dont le tuteur encadre 3 apprentis et plus.
+<!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 12 : taux et intensité d’encadrement et coûts engagés, entreprises 2 salariés et plus, OPCO EP
 
 <!-- tableau id=p104-t149 pages=104 -->
-Tableau n° 12 : taux et intensité d’encadrement et coûts engagés, entreprises 2 salariés et plus, OPCO EP
+- **Titre** : Tableau n° 12 : taux et intensité d’encadrement et coûts engagés, entreprises 2 salariés et plus, OPCO EP
 
 | Second tuteur | Nombre d’apprentis | Nombre de tuteurs | Taux d’encadrement | Contrats pondérés | Intensité d’encadrement | Coûts engagés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1979,14 +1860,12 @@ Tableau n° 12 : taux et intensité d’encadrement et coûts engagés, entrepri
 | Oui | 2 | 672 | 0,7 % | 1 344 | 1,1 % | 17 549 414 € |
 | Oui | 3 et + | 74 | 0,1 % | 237 | 0,2 % | 2 960 352 € |
 | Total |  | 96 947 | 100,0 % | 119 667 | 100,0 % | 1 548 359 584 € |
+
+- **Source** : Cour des comptes, d’après base de données apprentis OPCO EP contrats valides au 31/12/2025 Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés. Lecture : parmi les 96 947 tuteurs encadrant un contrat en cours au 31/12/2025 dans des entreprises de deux salariés et plus, 78 086 encadrent 1 apprenti (dont 70 362 sans second tuteur déclaré, 7 724 avec second tuteur déclaré), 15 761 encadrent 2apprentis (dont 15 089 sans second tuteur déclaré, 672 avec second tuteur déclaré), 3 100 encadrent 3 apprentis et plus (dont 3 026 sans second tuteur déclaré, 74 avec second tuteur déclaré) pour un coût engagé de 124 M€. Sur 119 667 contrats d’apprentissage dans des entreprises de deux salariés et plus, 78 086 concernent des apprentis dont le tuteur encadre 1 apprenti, 31 522 dont le tuteur encadre 2 apprentis et 10 059 dont le tuteur encadre 3 apprentis et plus.
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après base de données apprentis OPCO EP contrats valides au 31/12/2025 Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés. Lecture : parmi les 96 947 tuteurs encadrant un contrat en cours au 31/12/2025 dans des entreprises de deux salariés et plus, 78 086 encadrent 1 apprenti (dont 70 362 sans second tuteur déclaré, 7 724 avec second tuteur déclaré), 15 761 encadrent 2apprentis (dont 15 089 sans second tuteur déclaré, 672 avec second tuteur déclaré), 3 100 encadrent 3 apprentis et plus (dont 3 026 sans second tuteur déclaré, 74 avec second tuteur déclaré) pour un coût engagé de 124 M€. Sur 119 667 contrats d’apprentissage dans des entreprises de deux salariés et plus, 78 086 concernent des apprentis dont le tuteur encadre 1 apprenti, 31 522 dont le tuteur encadre 2 apprentis et 10 059 dont le tuteur encadre 3 apprentis et plus.
-
-###### Tableau n° 13 : taux et intensité d’encadrement et coûts engagés, entreprises 0-1 salarié, OPCO EP
-
 <!-- tableau id=p104-t514 pages=104 -->
-Tableau n° 13 : taux et intensité d’encadrement et coûts engagés, entreprises 0-1 salarié, OPCO EP
+- **Titre** : Tableau n° 13 : taux et intensité d’encadrement et coûts engagés, entreprises 0-1 salarié, OPCO EP
 
 | Second tuteur | Nombre d’apprentis | Nombre de tuteurs | Taux d’encadrement | Contrats pondérés | Intensité d’encadrement | Coûts engagés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1998,21 +1877,18 @@ Tableau n° 13 : taux et intensité d’encadrement et coûts engagés, entrepri
 | Oui | 1 | 2 109 | 8,2 % | 2 109 | 6,9 % | 26 262 501 € |
 | Oui | 2 et + | 164 | 0,6 % | 342 | 1,1 % | 4 211 219 € |
 | Total |  | 25 607 | 100,0 % | 30 438 | 100,0 % | 376 374 093 € |
+
+- **Source** : Cour des comptes, d’après base de données apprentis OPCO EP Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés. Lecture : parmi les 25 607 tuteurs encadrant un contrat en cours au 31/12/2025 dans des entreprises 0 et 1 salarié, 21 400 encadrent 1 apprenti (dont 19 291 sans second tuteur déclaré, 2 109 avec second tuteur déclaré), 4 207 encadrent 2 apprentis et plus (dont 4 043 sans second tuteur déclaré, 164 avec second tuteur déclaré) pour un coût engagé de 110 M€. Sur 30 438 contrats d’apprentissage dans des entreprises 0 et 1 salarié, 21 400 concernent des apprentis dont le tuteur encadre 1 apprenti, 9 038 dont le tuteur encadre 2 apprentis plus.
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après base de données apprentis OPCO EP Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés. Lecture : parmi les 25 607 tuteurs encadrant un contrat en cours au 31/12/2025 dans des entreprises 0 et 1 salarié, 21 400 encadrent 1 apprenti (dont 19 291 sans second tuteur déclaré, 2 109 avec second tuteur déclaré), 4 207 encadrent 2 apprentis et plus (dont 4 043 sans second tuteur déclaré, 164 avec second tuteur déclaré) pour un coût engagé de 110 M€. Sur 30 438 contrats d’apprentissage dans des entreprises 0 et 1 salarié, 21 400 concernent des apprentis dont le tuteur encadre 1 apprenti, 9 038 dont le tuteur encadre 2 apprentis plus.
-
 <!-- p. 105 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 105
 
-###### Tableau n° 14 : taux et intensité d’encadrement, OPCO 2I
-
 <!-- tableau id=p105-t134 pages=105 -->
-Tableau n° 14 : taux et intensité d’encadrement, OPCO 2I
+- **Titre** : Tableau n° 14 : taux et intensité d’encadrement, OPCO 2I
 
 | Effectif | Nombre d’apprentis par tuteur | Nombre de tuteurs | Taux d’encadrement | Contrats pondérés | Intensité d’encadrement | Coûts engagés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2027,43 +1903,37 @@ Tableau n° 14 : taux et intensité d’encadrement, OPCO 2I
 | 2 salariés et + | 2 | 8 397 | 8,2 % | 16 794 | 14,9 % | 284 706 678 € |
 | 2 salariés et + | 3 et + | 1 028 | 1,0 % | 3 383 | 3,0 % | 60 049 515 € |
 | 2 salariés et + | Total | 102 072 | 100,0 % | 112 824 | 100,0 % | 1 878 943 395 € |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après base de données apprentis OPCO 2I Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés Lecture : parmi les 104 531 tuteurs encadrant un contrat en cours au 31/12/2025, 94 807 encadrent 1 apprenti, 8 656 encadrent 2 apprentis, 1 068 encadrent 3 apprentis et plus pour un coût engagé de 61,6 M€. Sur 2 459 tuteurs encadrant un contrat en cours au 31/12/2025 dans des entreprises 0 et 1 salarié, 2 160 concernent des apprentis dont le tuteur encadre 1 apprenti, 299 dont le tuteur encadre 2 apprentis et plus pour un coût engagé de 2,98 M€.
+- **Source** : Cour des comptes, d’après base de données apprentis OPCO 2I Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés Lecture : parmi les 104 531 tuteurs encadrant un contrat en cours au 31/12/2025, 94 807 encadrent 1 apprenti, 8 656 encadrent 2 apprentis, 1 068 encadrent 3 apprentis et plus pour un coût engagé de 61,6 M€. Sur 2 459 tuteurs encadrant un contrat en cours au 31/12/2025 dans des entreprises 0 et 1 salarié, 2 160 concernent des apprentis dont le tuteur encadre 1 apprenti, 299 dont le tuteur encadre 2 apprentis et plus pour un coût engagé de 2,98 M€.
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 4 : probabilité prédite de signalement, OPCO 2I
 
 Source : Cour des comptes, d’après base de données apprentis OPCO 2I Note : estimation de la probabilité prédite de l’événement « signalement », à partir de modèles simples (modèle linéaire de probabilité et modèle logit) en fonction notamment du taux d’encadrement (ratio apprenti/tuteur). Le taux de signalement est de 3,9 % sur les entreprises avec deux salariés et plus, et 5 % sur les entreprises avec 0 et 1 salarié. La probabilité de signalement augmente avec le ratio apprenti/tuteur ; un apprenti supplémentaire par tuteur augmente la probabilité de signalement de 0,19 point (elle passe de 3,96 % à 4,15 %).
 
-###### Tableau n° 15 : situation avant contrat, OPCO 2I
-
 <!-- tableau id=p106-t531 pages=106 -->
-Tableau n° 15 : situation avant contrat, OPCO 2I
+- **Titre** : Tableau n° 15 : situation avant contrat, OPCO 2I
 
 | Effectif | Nombre de salariés › n | Nombre de salariés › % | Nombre d’apprentis › n | Nombre d’apprentis › % | Étudiants et autres › n | Étudiants et autres › % | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Toute taille | 5 576 | 4,8 % | 35 900 | 31,0 % | 74 181 | 64,1 % | 115 657 |
 | 0-1 salarié | 150 | 5,3 % | 772 | 27,5 % | 1 888 | 67,2 % | 2 810 |
 | 2 salariés et + | 5 426 | 4,8 % | 35 128 | 31,1 % | 72 293 | 64,1 % | 112 847 |
+
+- **Source** : Cour des comptes, d’après base de données apprentis OPCO 2I Lecture : sur 115 657 apprentis, 5 576 étaient salariés avant le début du contrat d’apprentissage, 35 900 étaient apprentis et 74 181 étaient étudiants ou autre.
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après base de données apprentis OPCO 2I Lecture : sur 115 657 apprentis, 5 576 étaient salariés avant le début du contrat d’apprentissage, 35 900 étaient apprentis et 74 181 étaient étudiants ou autre.
-
 <!-- p. 107 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 107
 
-###### Tableau n° 16 : taux et intensité d’encadrement, Opcommerce
-
 <!-- tableau id=p107-t140 pages=107 -->
-Tableau n° 16 : taux et intensité d’encadrement, Opcommerce
+- **Titre** : Tableau n° 16 : taux et intensité d’encadrement, Opcommerce
 
 | Second tuteur | Nombre d’apprentis | Nombre de tuteurs | Taux d’encadrement | Contrats pondérés | Intensité d’encadrement | Coûts engagés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2077,14 +1947,12 @@ Tableau n° 16 : taux et intensité d’encadrement, Opcommerce
 | Oui | 1 | 3 834 | 5,0 % | 3 834 | 4,0 % | 54 587 423 € |
 | Oui | 2 | 227 | 0,3 % | 454 | 0,5 % | 6 272 134 € |
 | Oui | 3 et + | 32 | 0,04 % | 101 | 0,1 % | 1 344 665 € |
+
+- **Source** : Cour des comptes, d’après base de données apprentis Opcommerce Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés. Lecture : parmi les 76 699 tuteurs encadrant un contrat en cours au 31/12/2025, 62 158 encadrent 1 apprenti (58 324 sans second tuteur, 3 834 avec un second tuteur déclaré), 11 651 encadrent 2 apprentis (11 424 sans second tuteur, 227 avec second tuteur déclaré), 2 890 encadrent 3 apprentis et plus (2 858 sans second tuteur, 32 avec second tuteur déclaré) pour un coût engagé de 114,5 M€. Sur 95 480 contrats d’apprentissage, 62 158 concernent des apprentis dont le tuteur encadre 1 apprenti, 23 302 dont le tuteur encadre 2 apprentis et 10 020 dont le tuteur encadre 3 apprentis et plus.
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après base de données apprentis Opcommerce Le taux d’encadrement est le rapport entre le nombre de tuteur encadrant 1, 2, 3 apprentis et plus sur le nombre total de tuteurs. Le nombre de contrats pondérés est le produit du nombre de tuteur encadrant 1, 2, 3 apprentis et plus par le nombre d’apprenti. L’intensité d’encadrement est le ratio entre le nombre de contrats pondérés pour 1, 2, 3 apprentis et plus sur le nombre total de contrats pondérés. Lecture : parmi les 76 699 tuteurs encadrant un contrat en cours au 31/12/2025, 62 158 encadrent 1 apprenti (58 324 sans second tuteur, 3 834 avec un second tuteur déclaré), 11 651 encadrent 2 apprentis (11 424 sans second tuteur, 227 avec second tuteur déclaré), 2 890 encadrent 3 apprentis et plus (2 858 sans second tuteur, 32 avec second tuteur déclaré) pour un coût engagé de 114,5 M€. Sur 95 480 contrats d’apprentissage, 62 158 concernent des apprentis dont le tuteur encadre 1 apprenti, 23 302 dont le tuteur encadre 2 apprentis et 10 020 dont le tuteur encadre 3 apprentis et plus.
-
-###### Tableau n° 17 : nombre de contrats d’apprentissage dans les entreprises à effectif nul
-
 <!-- tableau id=p107-t535 pages=107 -->
-Tableau n° 17 : nombre de contrats d’apprentissage dans les entreprises à effectif nul
+- **Titre** : Tableau n° 17 : nombre de contrats d’apprentissage dans les entreprises à effectif nul
 
 | Nombre de contrats d’apprentissage | Effectifs | Pourcentage |
 | --- | --- | --- |
@@ -2093,22 +1961,19 @@ Tableau n° 17 : nombre de contrats d’apprentissage dans les entreprises à ef
 | 2–10 | 970 | 27,8 |
 | 11–100 | 819 | 23,5 |
 | 101–1000 | 98 | 2,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après base de données Organismes de formation Opcommerce Pourcentages calculés sur les observations non manquantes.
+- **Source** : Cour des comptes, d’après base de données Organismes de formation Opcommerce Pourcentages calculés sur les observations non manquantes.
+<!-- /tableau -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 4 : le traitement des dossiers par les OPCO en trois blocs, avec des contrôles hétérogènes : engagement, mise en œuvre, paiement
 
 Comme le montre le tableau qui suit, les dépenses liées à l’alternance (en 2024) représentent plus des trois-quarts des sommes gérées par les OPCO (cette moyenne recouvrant des fortes disparités entre OPCO), et l’essentiel de la section des prises en charge financées sur des ressources légales et obligatoires (aux dépenses d’alternance on ajoute les dépenses des « plans de développement des compétences », réservés aux entreprises de moins de 250 salariés).
 
-###### Tableau n° 18 : dépenses liées à l’alternance, 2024
-
 <!-- tableau id=p108-t280 pages=108 -->
-Tableau n° 18 : dépenses liées à l’alternance, 2024
+- **Titre** : Tableau n° 18 : dépenses liées à l’alternance, 2024
 
 | En 2024 (en M €) | Fonds gérés | Dépenses alternance | Dépenses PDC | Dépenses conventionnelle | Dépenses volontaire |
 | --- | --- | --- | --- | --- | --- |
@@ -2124,9 +1989,9 @@ Tableau n° 18 : dépenses liées à l’alternance, 2024
 | OPCO SANTE | 541,0 | 176,9 | 14,1 | 73,3 | 220,7 |
 | UNIFORMATION | 399,0 | 215,4 | 17,0 | 189,2 | 19,6 |
 | Total | 11 309,0 | 8 642,2 | 620,8 | 707,6 | 1 023,0 |
-<!-- /tableau -->
 
-Source : Jaune budgétaire
+- **Source** : Jaune budgétaire
+<!-- /tableau -->
 
 ###### La procédure de traitement des demandes de prise en charge est encadrée par les textes réglementaires.
 
@@ -2135,7 +2000,6 @@ L’OPCO assure le traitement des demandes de prise en charge des dossiers d’a
 Depuis le 1er janvier 2020 et en application des articles L. 6211-1, L. 6222-1 à L. 6222-3, L. 6223-8-1 alinéa 1, D. 6222-26, L. 6225-1 à L. 6225-6, R. 6113-16, et L. 6316-1, R. 6316-9 et R. 6332-26 du Code du travail, les contrats d’apprentissage doivent être déposés (par l’entreprise ou le CFA que l’entreprise a mandaté pour le faire) de manière dématérialisée auprès de l’OPCO compétent, dans un délai de cinq jours ouvrables suivant le début d’exécution
 
 <!-- p. 109 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2157,7 +2021,6 @@ Seule une non-conformité concernant l’âge de l’apprenti peut donner lieu �
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En pratique, au-delà de ces dérogations à la limite d’âge, des erreurs de saisie dans les dates de naissance, ainsi que des variations typographiques dans les noms et prénoms, peuvent entraîner l'acceptation de demandes pour des apprentis ne respectant pas les conditions d'âge. De plus, ces erreurs peuvent conduire à l'attribution de plusieurs contrats au cours d'une même période pour un même apprenti ou maître d'apprentissage, car les erreurs de saisie dans le nom ou la date de naissance peuvent faire considérer comme uniques des individus identiques. Sans contrôles automatiques sur l’identité et l’âge de l’apprenti et du maître d’apprentissage l’unicité du contrat d’apprentissage n’est pas garantie.
 
@@ -2180,7 +2043,6 @@ La facture est saisie dans l’application de l’OPCO et contrôlée sur les cr
 Le certificat de réalisation est considéré conforme si et seulement si les dates de réalisation spécifiées correspondent aux dates de l’échéance précédente. Dans une logique de simplification, la facture émise par le CFA peut valoir certificat de réalisation à condition que toutes les informations nécessaires soient reprises et que l’émetteur de la facture et la date soient correctement identifiés.
 
 <!-- p. 111 -->
-<!-- pied-page: Les abus et les fraudes aux aides à l’apprentissage - novembre 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

@@ -210,10 +210,8 @@ Contrairement aux années précédentes, l’exécution des crédits s’est dé
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Des crédits initiaux aux crédits consommés
-
 <!-- tableau id=p014-t206 pages=14 -->
-Tableau n° 1 : Des crédits initiaux aux crédits consommés
+- **Titre** : Tableau n° 1 : Des crédits initiaux aux crédits consommés
 
 | En M€ | Total mission AE | AGTE CP |
 | --- | --- | --- |
@@ -233,9 +231,9 @@ Tableau n° 1 : Des crédits initiaux aux crédits consommés
 | Annulation de crédits gelés ( d ) | 22 065 023 | 24 161 723 |
 | Crédits disponibles | 2 805 674 688 | 2 851 623 061 |
 | Crédits consommés | 2 756 420 978 | 2 821 617 458 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données ministère de l’intérieur et Chorus
+- **Source** : Cour des comptes – données ministère de l’intérieur et Chorus
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: Mission Administration générale et territoriale de l’État 15 -->
@@ -249,10 +247,8 @@ Source : Cour des comptes – données Chorus
 
 ##### 1.2.2 Une mise en réserve plus faible que les années précédentes utilisée pour la solidarité ministérielle en loi de finances rectificative
 
-###### La réserve de précaution et son utilisation pour la mission AGTE en 2018 (CP)
-
 <!-- tableau id=p016-t285 pages=16 -->
-La réserve de précaution et son utilisation pour la mission AGTE en 2018 (CP)
+- **Titre** : La réserve de précaution et son utilisation pour la mission AGTE en 2018 (CP)
 
 |  |  |
 | --- | --- |
@@ -262,9 +258,9 @@ La réserve de précaution et son utilisation pour la mission AGTE en 2018 (CP)
 | Réserve initiale |  |
 | › | Dégels en gestion |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes – données CBCM
+- **Source** : Cour des comptes – données CBCM
+<!-- /tableau -->
 
 La mise en réserve a été appliquée aux trois programmes de la mission AGTE conformément aux instructions de la direction du budget, à hauteur de 0,5 % pour les dépenses de personnel et 3 % pour les autres titres. Cette mise en réserve plus faible que les années précédentes (8 % sur le HT2 en 2017) a rendu l’exercice d’exécution des crédits plus aisé pour les services gestionnaires. De plus, conformément à la recommandation n°47 de la NEB AGTE 2017, les crédits de contentieux n’ont pas fait l’objet d’une mise en réserve. En effet, compte tenu des risques identifiés en 2018 et des reports attendus, le rebasage de 25 M€ était juste suffisant pour assurer l’exécution des dépenses.
 
@@ -381,10 +377,8 @@ La comparaison entre l’exécution 2018 et la loi de programmation des finances
 <!-- p. 23 -->
 <!-- entete-page: Mission Administration générale et territoriale de l’État 23 -->
 
-###### Tableau n° 2 : Comparaison LPFP – exécution 2018 – Mission AGTE
-
 <!-- tableau id=p023-t195 pages=23 -->
-Tableau n° 2 : Comparaison LPFP – exécution 2018 – Mission AGTE
+- **Titre** : Tableau n° 2 : Comparaison LPFP – exécution 2018 – Mission AGTE
 
 | En CP (Md€) |  |
 | --- | --- |
@@ -394,9 +388,9 @@ Tableau n° 2 : Comparaison LPFP – exécution 2018 – Mission AGTE
 | Contribution de la mission au CAS pensions (d) | 579,05 |
 | Exécution 2018 hors fonds de concours et pensions (II = b - c - d) | 2 180,76 |
 | Écart Exécution-LPFP (III=I-II) | -34,51 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 ###### Les dépenses de la mission par titre
 
@@ -415,10 +409,8 @@ Source : Cour des comptes – données Chorus
 
 Source : Cour des comptes – données ministère de l’intérieur
 
-###### Tableau n° 3 : Évolution et exécution du plafond d’emplois de la mission de 2015 à 2018 (en ETPT)
-
 <!-- tableau id=p024-t487 pages=24 -->
-Tableau n° 3 : Évolution et exécution du plafond d’emplois de la mission de 2015 à 2018 (en ETPT)
+- **Titre** : Tableau n° 3 : Évolution et exécution du plafond d’emplois de la mission de 2015 à 2018 (en ETPT)
 
 | en ETPT | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -426,9 +418,9 @@ Tableau n° 3 : Évolution et exécution du plafond d’emplois de la mission de
 | Transferts prévus en gestion | 0 | -511 | -526 | -114 |
 | Exécution du plafond d'emplois | 32 851 | 32 277 | 32 467 | 32 566 |
 | Ecart entre plafond et exécution | -924 | -763 | -660 | -686 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: Mission Administration générale et territoriale de l’État 25 -->
@@ -452,10 +444,8 @@ L’article 11 de la LPFP 2018 – 2022 introduit un nouveau mode de calcul des 
 
 En LFI, le schéma d’emplois de la mission AGTE prévoyait une diminution de 450 ETP. Ce schéma concernait plus particulièrement le programme 307 – AT avec un objectif de - 415 ETP dans le cadre, notamment, du déploiement du PPNG. Le programme 216 – CPPI avait un schéma d’emplois négatif de 35 ETP, respecté en exécution.
 
-###### Tableau n° 4 : Schéma d’emplois de la mission en 2018 (en ETP)
-
 <!-- tableau id=p026-t293 pages=26 -->
-Tableau n° 4 : Schéma d’emplois de la mission en 2018 (en ETP)
+- **Titre** : Tableau n° 4 : Schéma d’emplois de la mission en 2018 (en ETP)
 
 | Schéma d'emplois en ETP | LFI 2018 | Exécution 2018 |
 | --- | --- | --- |
@@ -463,9 +453,9 @@ Tableau n° 4 : Schéma d’emplois de la mission en 2018 (en ETP)
 | dont sorties pour retraite | 844 | 1 157 |
 | Entrées | 4 520 | 9 510 |
 | Variation des ETP (entrées moins sorties totales) | -450 | -450 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Le schéma d’emplois du programme 307 – AT en 2018 vient clore l’effort de réduction des postes lié au déploiement du PPNG et qui a permis la suppression de 1 300 emplois sur trois ans (200 en 2016, 685 en 2017, 415 en 2018).
 
@@ -484,10 +474,8 @@ Par ailleurs, le programme 216 – CPPI compte en 2018, 105 personnels mis à di
 
 ##### 1.3.3 Les dépenses de fonctionnement
 
-###### Tableau n° 5 : Dépenses de fonctionnement de la mission par programme 2017 – 2018
-
 <!-- tableau id=p027-t400 pages=27 -->
-Tableau n° 5 : Dépenses de fonctionnement de la mission par programme 2017 – 2018
+- **Titre** : Tableau n° 5 : Dépenses de fonctionnement de la mission par programme 2017 – 2018
 
 | En M€ | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- |
@@ -495,9 +483,9 @@ Tableau n° 5 : Dépenses de fonctionnement de la mission par programme 2017 –
 | P307 | 137,4 | 163,9 | 126,0 | 165,8 |
 | P232 | 321,0 | 249,5 | 44,3 | 100,5 |
 | Mission AGTE | 788,7 | 815,6 | 485,7 | 610 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 L’évolution des dépenses de fonctionnement entre 2017 et 2018, tant en prévision qu’en exécution, s’explique pour les trois quarts par les crédits affectés au programme 232 – VPCA et liés au calendrier électoral. Les dépenses de fonctionnement du programme pour l’organisation matérielle des élections sont largement dépendantes des variations du prix du papier et de l’acheminement des plis. Au regard de ces contraintes, la dématérialisation de la propagande électorale constituerait une piste d’économie possible et cela plus particulièrement dans un contexte où le prix de la matière première connaît des fluctuations à la hausse de 15 % depuis les dernières élections générales de 201715. Les programmes 307 – AT et 216 – CPPI cumulent 60,5 M€ de baisse de dépenses sur la même période. Dans sa réponse à la Cour, le ministère explique, pour le programme 307 – AT, ses économies à hauteur de 2 M€ soit du fait de l’impact des mesures du PPNG soit par les gains achats réalisés.
 
@@ -532,15 +520,15 @@ Les économies constatées sur le programme 216 – CPPI proviennent essentielle
 ###### Dépenses d’investissement de la mission AGTE –
 
 <!-- tableau id=p029-t236 pages=29 -->
-2017 – 2018
+- **Titre** : 2017 – 2018
 
 | En M€ | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- |
 | AE | 92,2 | 52,4 | 85,7 | 72,1 |
 | CP | 104,1 | 52,5 | 112,3 | 75 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 L’exécution du programme 307 – AT concerne en premier lieu les dépenses d’immobilier et notamment le programme national d’équipement des préfectures (PNE). L’année est notamment marquée par le début du projet de relogement de la préfecture d’Ille-et-Vilaine pour un montant global de 20 M€ et qui devrait aboutir en 2021.
 
@@ -557,19 +545,17 @@ La sous-exécution des crédits de 37,3 M€ se répartit entre le programme 307
 
 ##### 1.3.5 Les dépenses d’intervention
 
-###### Tableau n° 6 : Dépenses d’intervention de la mission par programme et par nature – 2017 - 2018
-
 <!-- tableau id=p030-t247 pages=30 -->
-Tableau n° 6 : Dépenses d’intervention de la mission par programme et par nature – 2017 - 2018
+- **Titre** : Tableau n° 6 : Dépenses d’intervention de la mission par programme et par nature – 2017 - 2018
 
 | En M€ | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet mission | 99,7 | 95,7 | 71,4 | 69,6 |
 | Dépenses discrétionnaires mission | 80,8 | 73,4 | 66,7 | 69,5 |
 | Total des dépenses d'intervention | 180,5 | 169,1 | 138,1 | 139,1 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Les dépenses d’intervention du programme 232 – VPCA concernent l’aide publique aux partis politiques, les frais d’assemblée électorale pour les dépenses de guichet et la subvention aux cultes et à la formation des imams pour les dépenses discrétionnaires. Les montants alloués au Fonds interministériel de prévention de la délinquance (FIPD) positionnés sur le programme 216 – CPPI diminuent de 15 % en dotation LFI. Cet écart se réduit à 2 % en exécution.
 
@@ -612,17 +598,15 @@ Pour le programme 307 – AT, ces restes à payer ont quasiment doublé depuis 2
 <!-- p. 33 -->
 <!-- entete-page: Mission Administration générale et territoriale de l’État 33 -->
 
-###### Tableau n° 7 : Évolution des restes à payer du programme 307 – AT (2015 – 2018)
-
 <!-- tableau id=p033-t207 pages=33 -->
-Tableau n° 7 : Évolution des restes à payer du programme 307 – AT (2015 – 2018)
+- **Titre** : Tableau n° 7 : Évolution des restes à payer du programme 307 – AT (2015 – 2018)
 
 | En M€ | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
 | RàP | 42,85 | 56,33 | 69,79 | 78,38 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Pour le programme 232 – VPCA, il s’agit notamment de dépenses liées à l’organisation des différents scrutins, le paiement du loyer de la commission nationale de contrôle des comptes de campagne et des financements politiques et les opérations d’entretien et de sécurisation des bâtiments cultuels en Alsace-Moselle. Le montant des restes à payer fluctue en fonction du calendrier électoral sans incidence sur la soutenabilité des crédits de la mission.
 
@@ -828,18 +812,16 @@ Le Conseil national des activités privées de sécurité (CNAPS) est un établi
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 8 : Dépenses de fonctionnement du CNAPS (2012 – 2018)
-
 <!-- tableau id=p046-t206 pages=46 -->
-Tableau n° 8 : Dépenses de fonctionnement du CNAPS (2012 – 2018)
+- **Titre** : Tableau n° 8 : Dépenses de fonctionnement du CNAPS (2012 – 2018)
 
 | En M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Charges de fonctionnement | 1,6 | 4 | 4,2 | 4,1 | 3,9 | 4,6 | 4,9 |
 | Charges de personnel | 5,1 | 11,2 | 11,3 | 11,3 | 11,7 | 13,2 | 13,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données ministère de l’intérieur
+- **Source** : Cour des comptes – données ministère de l’intérieur
+<!-- /tableau -->
 
 Les dépenses de fonctionnement du CNAPS sont en hausse continue depuis 2012. Les postes de dépenses contribuant à l’augmentation des charges de fonctionnement sont les frais de justice, les frais de déplacements pour les contrôles et les dépenses immobilières. En 2018, l’établissement a eu recours à la fongibilité asymétrique à hauteur de 200 000 euros afin de compenser une partie de cette augmentation. Cette situation doit être analysée à la lumière des observations de la Cour qui constatait, pour l’exercice 2016, que plus de 1 M€ par an de coûts de fonctionnement du CNAPS ne pouvaient être retracés dans ses comptes financiers compte tenu de la prise en charge par des programmes du budget général de dépenses directes de l’opérateur.31 Ces modalités de financement n’ont pas été modifiées.
 
@@ -856,20 +838,16 @@ Un nouveau contrat d’objectif et de performance et une lettre de mission pour 
 
 L’ANTS est un établissement public administratif créé par décret du 22 février 2007 dont l’objet est de répondre aux besoins des administrations en matière de titres sécurisés.
 
-###### Tableau n° 9 : Évolution du budget total de l’ANTS (2016 – 2018)
-
 <!-- tableau id=p047-t376 pages=47 -->
-Tableau n° 9 : Évolution du budget total de l’ANTS (2016 – 2018)
+- **Titre** : Tableau n° 9 : Évolution du budget total de l’ANTS (2016 – 2018)
 
 | En M€ | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
 | Budget total ANTS | 219,7 | 236,2 | 238,3 |
 <!-- /tableau -->
 
-###### Tableau n° 10 : Dépenses de fonctionnement ANTS (2016 – 2019)
-
 <!-- tableau id=p047-t466 pages=47 -->
-Tableau n° 10 : Dépenses de fonctionnement ANTS (2016 – 2019)
+- **Titre** : Tableau n° 10 : Dépenses de fonctionnement ANTS (2016 – 2019)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -877,9 +855,9 @@ Tableau n° 10 : Dépenses de fonctionnement ANTS (2016 – 2019)
 | Administration générale | 2,66 | 2,82 | 2,51 | 2,83 |
 | Relations aux usagers | - | - | 7,98 | 9,86 |
 | Total | 2,66 | 2,82 | 10,49 | 12,69 |
-<!-- /tableau -->
 
-Sources : Cour des comptes d’après données ANTS
+- **Source** : Cour des comptes d’après données ANTS
+<!-- /tableau -->
 
 [^32]: 32 Le criblage récurrent vise à sécuriser dans la durée la moralité des acteurs de la sécurité privée en vérifiant si les conditions de moralité sont toujours remplies. 33 Source : comptes financiers pour 2015 et 2016, prévision d’exécution pour 2018, budget initial pour 2019. 34 Prévision de l’opérateur.
 
@@ -957,19 +935,17 @@ La démarche de performance du programme vise à mesurer les résultats des miss
 
 Certains indicateurs sont orientés vers l’efficacité socio-économique pour le citoyen, comme l’indicateur de délai moyen de délivrance des titres, d’autres orientés vers la qualité de service, comme le taux de préfectures certifiées qualité, ou encore vers l’efficience pour le contribuable, comme le taux d’actes télétransmis via le système d’information ACTES. Cette variété des indicateurs permet au responsable de programme de mobiliser utilement les résultats nationaux et territoriaux dans le cadre du dialogue de gestion. Un focus plus particulier est fait cette année sur l’indicateur de délivrance des titres.
 
-###### Tableau n° 11 : Résultats 2018 des indicateurs relatifs à la délivrance des titres
-
 <!-- tableau id=p051-t492 pages=51 -->
-Tableau n° 11 : Résultats 2018 des indicateurs relatifs à la délivrance des titres
+- **Titre** : Tableau n° 11 : Résultats 2018 des indicateurs relatifs à la délivrance des titres
 
 | Titre concerné | % de titres délivrés dans le délai cible | Cible actualisée (PAP 2019) | Cible initiale (PAP 2018) | écart à la cible actualisée | écart à la cible initiale | délai moyen de délivrance 2018 (en jours) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de passeports biométriques mis à disposition dans un délai de 15 jours | 53 | 76 | 85 | -23 | -32 | 16,5 |
 | Pourcentage de CNI mis à disposition dans un délai de 15 jours | 58 | 78 | 85 | -20 | -27 | 15,5 |
 | Pourcentage de permis de conduire délivrés dans un délai de 19 jours | 97 | 87,4 | 85 | 9 | 12 | 8,4 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Plus de la moitié des CNI et des passeports ont été délivrés dans un délai inférieur ou égal à 15 jours en 2018, soit une légère dégradation par rapport à 2017. L’analyse du volume des demandes de titres sur longue période met en évidence des pics de demandes comme en 2018 où les demandes de titres ont augmenté de 24 %. Ce phénomène a été accentué par la mise en œuvre récente des CERT nécessitant une montée en compétence. Le délai délivrance des permis de conduire (19 jours) est respecté à 97 % avec un délai moyen de 8,4 jours.
 
@@ -1064,10 +1040,8 @@ https://www.ccomptes.fr/fr/publications/le-rapport-public-annuel-2019.
 
 Mission Administration générale et territoriale de l’État 57
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p057-t220 pages=57 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1089,10 +1063,8 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 
 Mission Administration générale et territoriale de l’État 59
 
-##### Annexe n° 3 : Détail des principaux facteurs d’évolution des dépenses de rémunération du programme 307 - AT hors CAS pensions
-
 <!-- tableau id=p059-t217 pages=59 -->
-Annexe n° 3 : Détail des principaux facteurs d’évolution des dépenses de rémunération du programme 307 - AT hors CAS pensions
+- **Titre** : Annexe n° 3 : Détail des principaux facteurs d’évolution des dépenses de rémunération du programme 307 - AT hors CAS pensions
 
 | Facteurs d'évolution de la masse salariale en M€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Evolution cumulée hors socle | % / évolution cumulée hors socle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,9 +1076,9 @@ Annexe n° 3 : Détail des principaux facteurs d’évolution des dépenses de r
 | Rebasage de dépenses au profil atypique |  |  |  | 16,9 | 15 | 30,9 | 11,2 | 9,1 | 3,9 | 87 | 54% |
 | Autres | 1,8 | 7,9 | 4,6 | 8,4 | 1,5 | -6,1 | 4,7 | -1,3 | -0,7 | 20,8 | 13% |
 | Total des évolutions hors socle | 16,4 | 1,7 | 9,7 | 40,3 | 19,3 | 24,2 | 9,5 | 30,4 | 9,5 | 161 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RAP et des prévisions du RPROG pour 2018
+- **Source** : Cour des comptes à partir des données RAP et des prévisions du RPROG pour 2018
+<!-- /tableau -->
 
 <!-- p. 60 -->
 
@@ -1120,10 +1092,8 @@ Source : rapport d’activité 2018 de la CCSP
 
 Mission Administration générale et territoriale de l’État 61
 
-##### Annexe n° 5 : Évolution des plafonds des versements sur le produit des taxes affectées à l’ANTS
-
 <!-- tableau id=p061-t203 pages=61 -->
-Annexe n° 5 : Évolution des plafonds des versements sur le produit des taxes affectées à l’ANTS
+- **Titre** : Annexe n° 5 : Évolution des plafonds des versements sur le produit des taxes affectées à l’ANTS
 
 | en M€ | 2015 › Produit | 2015 › Plafond | 2016 › Produit | 2016 › Plafond | 2017 › Produit | 2017 › Plafond | 2018 › Produit | 2018 › Plafond |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,17 +1103,15 @@ Annexe n° 5 : Évolution des plafonds des versements sur le produit des taxes a
 | Titres de séjour et de voyage (TSVE) | 19,93 | 14,49 | 16,67 | 14,49 | 19,30 | 14,49 | N.D | 14,49 |
 | Carte nationale d’identité (CNI) | 20,30 | 11,25 | 20,67 | 11,25 | 19,80 | 11,25 | N.D | 11,25 |
 | Permis de conduire | 8,66 | 10,00 | 11,99 | 7,00 | 9,80 | 7,00 | N.D | 7,00 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Annexe n° 6 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2017 – 2018)
-
 <!-- tableau id=p062-t228 pages=62 -->
-Annexe n° 6 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2017 – 2018)
+- **Titre** : Annexe n° 6 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2017 – 2018)
 
 | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS |
 | --- | --- | --- |
@@ -1158,6 +1126,6 @@ Annexe n° 6 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2
 | › 2017 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application SIV | 3,05 M€ (AE/CP) |
 | ›› 2018 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application SIV | 1,17 M€ (AE/CP) |
 | ›› 2018 | Remboursement des dépenses liées à l’hébergement de l’application TES | 0,6 M€ (AE/CP) |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->

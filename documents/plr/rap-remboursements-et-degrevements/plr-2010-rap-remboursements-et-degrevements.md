@@ -37,7 +37,6 @@ errata: []
 # REMBOURSEMENTS ET DÉGRÈVEMENTS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -220,10 +219,8 @@ Les crédits du programme “ Remboursements et dégrèvements d’impôts d’�
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t254 pages=15 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -283,10 +280,8 @@ Les crédits du programme “ Remboursements et dégrèvements d’impôts d’�
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t229 pages=17 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -333,10 +328,8 @@ Les crédits du programme “ Remboursements et dégrèvements d’impôts d’�
 <!-- p. 18 -->
 <!-- entete-page: 18 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p018-t236 pages=18 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -359,10 +352,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p019-t274 pages=19 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 |  | Ouvertures | Ouvertures | Ouvertures | Ouvertures | Annulations | Annulations | Annulations | Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -373,10 +364,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p019-t403 pages=19 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -385,10 +374,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  |  |  |  |  | 3 764 536 000 |  | 3 764 536 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p019-t532 pages=19 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -400,10 +387,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -446,7 +431,7 @@ ACTION n° 13 : Remboursements et dégrèvements liés à la gestion des produit
 ### INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours
 
 <!-- tableau id=p022-t268 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -460,7 +445,7 @@ Exprimé en taux, cet indicateur mesure le pourcentage des remboursements de cr�
 ### INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p022-t485 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -474,7 +459,7 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 ### INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois
 
 <!-- tableau id=p022-t679 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -526,7 +511,7 @@ Ce dispositif en faveur de la trésorerie des entreprises avait alors généré 
 Ce tassement du flux de demandes a impacté le niveau de l'indicateur REMB-IS, qui s'établit à 94,7 % en 2010 contre 95,6 % en 2009. Le rapport n° 1967 de l’Assemblée nationale – annexe n° 39 Remboursements et dégrèvements – produit par le rapporteur spécial Monsieur Cousin, a émis une série de recommandations. Deux d’entre elles sont traitées dans le présent document. Recommandation n° 1:
 
 <!-- tableau id=p024-t371 pages=24 -->
-Distinguer au sein de l’indicateur 1.1 (REMB) les remboursements d’IS et de TVA.
+- **Titre** : Distinguer au sein de l’indicateur 1.1 (REMB) les remboursements d’IS et de TVA.
 
 | Impôt | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -580,10 +565,8 @@ L'indicateur portant sur les réclamations contentieuses relatives à l'impôt s
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p026-t221 pages=26 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -643,10 +626,8 @@ L'indicateur portant sur les réclamations contentieuses relatives à l'impôt s
 <!-- p. 28 -->
 <!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t184 pages=28 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -674,9 +655,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 74 503 014 000 |
 | AE reportées sur 2011 |  |  |
 | CP reportés sur 2011 |  |  |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
@@ -685,10 +666,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 11 : Remboursements et restitutions liés à la mécanique de l’impôt
-
 <!-- tableau id=p029-t204 pages=29 -->
-ACTION n° 11 : Remboursements et restitutions liés à la mécanique de l’impôt
+- **Titre** : ACTION n° 11 : Remboursements et restitutions liés à la mécanique de l’impôt
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -698,10 +677,8 @@ ACTION n° 11 : Remboursements et restitutions liés à la mécanique de l’imp
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p029-t353 pages=29 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -724,10 +701,8 @@ Le coût budgétaire du bouclier fiscal a été estimé à 700 M€ en LFI 2010.
 <!-- p. 30 -->
 <!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ACTION n° 12 : Remboursements et dégrèvements liées à des politiques publiques
-
 <!-- tableau id=p030-t160 pages=30 -->
-ACTION n° 12 : Remboursements et dégrèvements liées à des politiques publiques
+- **Titre** : ACTION n° 12 : Remboursements et dégrèvements liées à des politiques publiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -737,10 +712,8 @@ ACTION n° 12 : Remboursements et dégrèvements liées à des politiques publiq
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p030-t310 pages=30 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -786,10 +759,8 @@ La LFI prévoyait une cible à 561 800 000 €. Le montant dégrevé se chiffre 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p031-t474 pages=31 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -805,10 +776,8 @@ Les dépenses de fonctionnement propres à la sous-action 06 couvrent notamment 
 <!-- p. 32 -->
 <!-- entete-page: 32 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p032-t150 pages=32 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -888,10 +857,8 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -915,10 +882,8 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t229 pages=38 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -937,10 +902,8 @@ Au-delà de cette stratégie de qualité de service, l’estimation des crédits
 <!-- p. 39 -->
 <!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 39 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p039-t236 pages=39 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -960,10 +923,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p040-t274 pages=40 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 |  | Ouvertures | Ouvertures | Ouvertures | Ouvertures | Annulations | Annulations | Annulations | Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,10 +935,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p040-t403 pages=40 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -986,10 +945,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 168 700 000 |  | 168 700 000 |  | 60 000 000 |  | 60 000 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p040-t532 pages=40 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,10 +958,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p041-t236 pages=41 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1050,7 +1005,7 @@ ACTION n° 04 : Admission en non valeur d’impôts locaux
 ### INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- tableau id=p043-t268 pages=43 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1070,10 +1025,8 @@ En 2010, le taux des réclamations contentieuses traitées dans le délai d'un m
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1097,10 +1050,8 @@ En 2010, le taux des réclamations contentieuses traitées dans le délai d'un m
 <!-- p. 45 -->
 <!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 45 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p045-t184 pages=45 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1128,9 +1079,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 16 049 000 000 |
 | AE reportées sur 2011 |  |  |
 | CP reportés sur 2011 |  |  |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
@@ -1139,10 +1090,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Taxe professionnelle et contribution économique territoriale
-
 <!-- tableau id=p046-t204 pages=46 -->
-ACTION n° 01 : Taxe professionnelle et contribution économique territoriale
+- **Titre** : ACTION n° 01 : Taxe professionnelle et contribution économique territoriale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,10 +1101,8 @@ ACTION n° 01 : Taxe professionnelle et contribution économique territoriale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t353 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1168,10 +1115,8 @@ L’autorisation d’engagement inscrite dans la LFI pour 2010 s’élevait à 1
 <!-- p. 47 -->
 <!-- entete-page: PLR 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
-### ACTION n° 02 : Taxes foncières
-
 <!-- tableau id=p047-t173 pages=47 -->
-ACTION n° 02 : Taxes foncières
+- **Titre** : ACTION n° 02 : Taxes foncières
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1181,10 +1126,8 @@ ACTION n° 02 : Taxes foncières
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p047-t323 pages=47 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1202,10 +1145,8 @@ L’autorisation d’engagement inscrite en LFI était de 611 300 000 €. Ce mo
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p047-t641 pages=47 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1217,10 +1158,8 @@ Les crédits ouverts en LFI s’élevaient à 3 260 000 000 €. Cette cible a �
 <!-- p. 48 -->
 <!-- entete-page: 48 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ACTION n° 04 : Admission en non valeur d’impôts locaux
-
 <!-- tableau id=p048-t147 pages=48 -->
-ACTION n° 04 : Admission en non valeur d’impôts locaux
+- **Titre** : ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1230,10 +1169,8 @@ ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t297 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

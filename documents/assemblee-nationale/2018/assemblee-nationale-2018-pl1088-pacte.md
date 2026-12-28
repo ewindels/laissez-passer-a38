@@ -8630,7 +8630,6 @@ NOR : ECOT1810669L/Bleue-1
 20 juin 2018
 
 <!-- p. 243 -->
-<!-- pied-page: 3 -->
 
 #### TABLE DES MATIÈRES
 
@@ -8695,7 +8694,6 @@ Article 19 relatif aux clauses de solidarité dans les baux commerciaux ________
 CHAPITRE II : DES ENTREPRISES PLUS INNOVANTES __________________________ 242
 
 <!-- p. 244 -->
-<!-- pied-page: 4 -->
 
 SECTION 1 : AMÉLIORER ET DIVERSIFIER LES FINANCEMENTS ___________________________ 242
 
@@ -8762,7 +8760,6 @@ SECTION 1 : MIEUX PARTAGER LA VALEUR _________________________________________ 4
 Article 57 visant à favoriser le développement et la mise en place d’accords de participation et d’intéressement _____________________________________________________________ 488
 
 <!-- p. 245 -->
-<!-- pied-page: 5 -->
 
 I - Suppression du forfait social applicable à l’épargne salariale pour les entreprises de moins de 50 salariés et aux accords d’intéressement pour les entreprises de moins de 250 salariés – modification du code de la sécurité sociale _______________________________________ 488
 
@@ -8817,7 +8814,6 @@ I – Emissions obligataires ___________________________________________________
 II – Régime de résolution pour le secteur de l'assurance _____________________________ 665
 
 <!-- p. 246 -->
-<!-- pied-page: 6 -->
 
 III – Ratification de l’ordonnance relative à l’agent des sûretés proposé au XII du présent article de loi _____________________________________________________________________ 667
 
@@ -8828,7 +8824,6 @@ ANNEXES ____________________________________________________________________ 678
 Annexe1 (article 68) : Tableaux comparatifs « Code modifié - directive BRRD2 » et « directive BRRD2 - code » ____________________________________________________________ 678
 
 <!-- p. 247 -->
-<!-- pied-page: 7 -->
 
 ## INTRODUCTION GÉNÉRALE
 
@@ -8847,12 +8842,9 @@ Le chapitre II pose les jalons nécessaires pour favoriser l’innovation au sei
 Le chapitre III s’attache à promouvoir des impératifs de justice au sein du monde de l’entreprise, au travers de dispositions recherchant une meilleure répartition de la richesse (section 1). Il propose également, dans une perspective de justice, des dispositions permettant de repenser la place des entreprises dans la société (section 2).
 
 <!-- p. 249 -->
-<!-- pied-page: 9 -->
-
-#### TABLEAU SYNOPTIQUE DES CONSULTATIONS
 
 <!-- tableau id=p249-t126 pages=249 -->
-TABLEAU SYNOPTIQUE DES CONSULTATIONS
+- **Titre** : TABLEAU SYNOPTIQUE DES CONSULTATIONS
 
 | Article › 1er | Objet de l’article › Création d’un guichet unique électronique pour l’accomplissement des formalités liées à la création et à la vie des entreprises | Consultations obligatoires | Consultations facultatives › Consultation publique en ligne du 15 janvier au 5 février 2018 CCI France Assemblée permanente des chambres de métiers et de l’artisanat (APCMA) Conseil national des greffes des tribunaux de commerce (CNGTC) Assemblée permanente des chambres d’agriculture (APCA) Agence centrale des organismes de sécurité sociale (ACOSS) |
 | --- | --- | --- | --- |
@@ -8864,7 +8856,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- pied-page: 10 -->
 
 <!-- tableau id=p250-t073 pages=250 -->
 | Article | Objet de l’article | Consultations obligatoires (CNNC) | Consultations facultatives |
@@ -8880,7 +8871,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- pied-page: 11 -->
 
 <!-- tableau id=p251-t073 pages=251 -->
 | Article | Objet de l’article | Consultations obligatoires mutualité (CSM) | Consultations facultatives |
@@ -8899,7 +8889,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- pied-page: 12 -->
 
 <!-- tableau id=p252-t073 pages=252 -->
 | Article | Objet de l’article › Modernisation du cadre comptable de la | Consultations obligatoires | Consultations facultatives › Commission de surveillance de la Caisse des dépôts et consignations |
@@ -8918,7 +8907,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- pied-page: 13 -->
 
 <!-- tableau id=p253-t073 pages=253 -->
 | Article | Objet de l’article | Consultations obligatoires la négociation collective (CNNC) Caisses de Sécurité Sociale : Agence centrale des organismes de sécurité sociale (ACOSS) Caisse nationale d’assurance vieillesse (CNAV) | Consultations facultatives |
@@ -8933,7 +8921,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- pied-page: 14 -->
 
 <!-- tableau id=p254-t073 pages=254 -->
 | Article | Objet de l’article décembre 2017 | Consultations obligatoires › Comité consultatif de la législation et de la réglementation financières | Consultations facultatives |
@@ -8944,12 +8931,9 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- pied-page: 15 -->
-
-#### TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 
 <!-- tableau id=p255-t151 pages=255 -->
-TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
+- **Titre** : TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 
 | Article › 1er | Objet de l’article › Création d’un guichet unique électronique pour l’accomplissement des formalités liées à la création et à la vie des entreprises | Texte d’ d’application › Décret en Conseil d’Etat Décret | Administration compétente › Direction générale des entreprises (DGE) |
 | --- | --- | --- | --- |
@@ -8964,7 +8948,6 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- pied-page: 16 -->
 
 <!-- tableau id=p256-t073 pages=256 -->
 | Article | Objet de l’article experts comptables | Texte d’ d’application | Administration compétente › Finances publique (DGFiP) |
@@ -8985,7 +8968,6 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- pied-page: 17 -->
 
 <!-- tableau id=p257-t073 pages=257 -->
 | Article | Objet de l’article dépôts et consignations | Texte d’ d’application | Administration compétente |
@@ -9006,7 +8988,6 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- pied-page: 18 -->
 
 <!-- tableau id=p258-t073 pages=258 -->
 | Article | Objet de l’article | Texte d’ d’application | Administration compétente |
@@ -9017,7 +8998,6 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- pied-page: 19 -->
 
 #### ER : DES ENTREPRISES LIBÉRÉES
 
@@ -9046,7 +9026,6 @@ La loi n° 94-126 du 11 février 1994 relative à l'initiative et à l'entrepris
 [^5]: 5 Décret n° 98-326 du 27 avril 1998 modifiant le décret n° 96-650 du 19 juillet 1996 relatif aux centres de formalités des entreprises.
 
 <!-- p. 260 -->
-<!-- pied-page: 20 -->
 
 Les CFE ont pour missions (articles R. 123-1 et suivants du code de commerce) : - de mettre à disposition des déclarants une documentation sur les obligations des centres et les éléments que doit contenir le dossier de déclaration ; - de recevoir les formulaires accompagnés des pièces justificatives ; - de délivrer un récépissé ; - d’assurer un contrôle de complétude du dossier et d’informer le déclarant si son dossier est incomplet ; - de transmettre le dossier aux organismes destinataires des formalités.
 
@@ -9063,7 +9042,6 @@ Les CFE peuvent être saisis selon trois modalités : dépôt physique du dossie
 Tous réseaux confondus, sur l’ensemble du territoire national, quelque 1 400 CFE traitent chaque année près de trois millions de formalités, dont environ 30 % concernent la création, 55 % la modification et 15 % la radiation. En 2016, le traitement des formalités de création s’est réparti de la manière suivante entre les divers CFE : 290 000 par les Urssaf, 234 000 par les greffes6, 197 000 par les CCI, 138 000 par les CMA, 39 000 par les services des impôts et 31 000 par les chambres d’agriculture (cf. graphique n° 1).
 
 <!-- p. 261 -->
-<!-- pied-page: 21 -->
 
 ##### Graphique 1 : Activité des CFE en 2016 (en milliers d’événements traités)
 
@@ -9074,12 +9052,9 @@ La réalisation des formalités liées aux CFE occupe actuellement environ 960 �
 [^6]: 6 Pour les greffes, ces chiffres incluent les formalités traitées en application des dispositions de l’article R. 123-5 du code de commerce aux termes desquelles « lorsque la déclaration comporte une demande d'immatriculation au registre du commerce et des sociétés, d'inscription modificative ou de radiation, le déclarant a la faculté de déposer le dossier de déclaration directement auprès du greffe du tribunal compétent pour y procéder, soit sur support papier, soit par voie électronique. […] Le greffe, qui conserve la demande d'inscription, transmet sans délai le dossier au centre de formalités des entreprises compétent ».
 
 <!-- p. 262 -->
-<!-- pied-page: 22 -->
-
-##### Tableau 1 : Nombre d’ETP affectés aux formalités CFE en 2016
 
 <!-- tableau id=p262-t116 pages=262 -->
-Tableau 1 : Nombre d’ETP affectés aux formalités CFE en 2016
+- **Titre** : Tableau 1 : Nombre d’ETP affectés aux formalités CFE en 2016
 
 | Réseau d’appartenance des CFE | Nombre d’ETP | Nombre total de formalités CFE réalisés en 2016 |
 | --- | --- | --- |
@@ -9090,9 +9065,9 @@ Tableau 1 : Nombre d’ETP affectés aux formalités CFE en 2016
 | URSSAF | Non disponible | 931 824 |
 | Greffes | 600 | 602 454 |
 | Total | Non applicable | 2 984 561 |
-<!-- /tableau -->
 
-Source : IGF.
+- **Source** : IGF.
+<!-- /tableau -->
 
 Les missions des CFE ont été complétées par l’intervention des dispositions du V de l’article 8 de la loi n° 2008-776 du 4 août 2008 de modernisation de l'économie qui confient aux CFE le rôle de guichet unique au sens de la directive 2006/123/CE du Parlement européen et du Conseil du 12 décembre 2006 relative aux services dans le marché intérieur (dite directive « services »). Ces dispositions ont été précisées par le décret n° 2010-210 du 1er mars 2010 relatif aux centres de formalités des entreprises. Ce décret organise les modalités selon lesquelles les CFE peuvent recevoir, en sus des déclarations relatives à la création, aux modifications de la situation ou à la cessation d'activité des entreprises, les dossiers de demandes concernant les autorisations que les entreprises doivent obtenir pour l'accès à certaines activités et l’exercice de celles-ci.
 
@@ -9103,7 +9078,6 @@ Les CFE sont chargés de transmettre ces demandes d’autorisation aux autorité
 [^8]: 8 Décret n° 2016-1030 du 26 juillet 2016 relatif aux centres de formalités des entreprises.
 
 <!-- p. 263 -->
-<!-- pied-page: 23 -->
 
 La directive 2006/123/CE du Parlement européen et du Conseil du 12 décembre 2006 relative aux services dans le marché intérieur, dite directive « services », impose par ailleurs aux Etats membres la mise à disposition d’un guichet unique électronique pour effectuer toutes les procédures et formalités nécessaires à l’accès à une activité de service9.
 
@@ -9126,7 +9100,6 @@ Ainsi, 43 793 (dont 91 % de créations) et 61 955 (dont 89 % de créations) form
 [^13]: 13 Article 26 de la loi n° 2014-626 du 18 juin 2014 relative à l’artisanat, au commerce et aux très petites entreprises.
 
 <!-- p. 264 -->
-<!-- pied-page: 24 -->
 
 Pour veiller à l’application homogène par tous les réseaux des dispositions relatives aux CFE, une commission de coordination des CFE (CCCFE) a été instituée par l'article 9 du décret n° 2002-375 du 19 mars 200214, dont les dispositions ont été depuis codifiées à l’article R. 123-28 du code de commerce. Composée de représentants de chaque ministre qui assure la tutelle des réseaux de CFE et des organismes destinataires des formalités, la CCCFE donne son avis sur toutes questions relatives au fonctionnement des centres dont elle est saisie par ceux-ci ou par les organismes destinataires des formalités. Elle peut également se saisir d'office. La commission élabore et met à jour les formulaires administratifs utilisés comme supports des déclarations. Enfin, la CCCFE est chargée de définir les modalités de normalisation des échanges informatisés d’informations entre les différents CFE et les organismes destinataires.
 
@@ -9147,7 +9120,6 @@ des CFE sont aussi des organismes destinataires, ce qui engendre une confusion d
 [^15]: 15 « La compétence des centres de formalités des entreprises des services des impôts pour les activités exercées par les assujettis ou les redevables susmentionnés peut être transférée aux organismes mentionnés aux 1° à 6° par convention conclue entre le directeur général des finances publiques et le représentant de la personne morale placée à la tête du réseau des organismes destinataires de ce transfert. Cette convention est approuvée par arrêté conjoint du ministre chargé du budget et du ministre assurant la tutelle des organismes destinataires de ce transfert ».
 
 <!-- p. 265 -->
-<!-- pied-page: 25 -->
 
 Par ailleurs, le recours à la dématérialisation comme moyen d’accomplissement des formalités demeure relativement faible (cf. graphique 2), alors même que les procédés électroniques garantissent l’efficience et accroissent la rapidité du traitement des dossiers. A ce jour, le traitement des dossiers de déclaration doit être assuré dans le respect des dispositions de l’article R. 123-9 du code de commerce qui impose au centre de formalités des entreprises compétent saisi du dossier complet de le transmettre « le jour même aux organismes destinataires, et le cas échéant aux autorités habilitées à délivrer les autorisations ». Les délais de transmission sont influencés par la situation spécifique de chaque CFE (charge de travail, nombre de dossiers reçus, nombre d’agents…), mais aussi par les modalités de gestion des dossiers qui sont mises en œuvre au sein du CFE et le format du dossier déposé. Un dossier papier nécessite davantage de traitements qu’un dossier dématérialisé, ce qui a des conséquences négatives sur l’efficience et la rapidité du traitement des dossiers.
 
@@ -9156,7 +9128,6 @@ Par ailleurs, le recours à la dématérialisation comme moyen d’accomplisseme
 [^16]: 16 L’impossibilité de quantifier les moyens humains et matériels exclusivement consacrés aux missions des CFE empêche d’évaluer précisément les budgets consacrés par les différents réseaux à ces seules missions.
 
 <!-- p. 266 -->
-<!-- pied-page: 26 -->
 
 Source : DITP.
 
@@ -9175,7 +9146,6 @@ Cette mesure améliorera la qualité des échanges entre partenaires en mettant 
 [^17]: 17 L’obligation de création d’entreprise en ligne existe déjà pour les micro-entrepreneurs depuis la loi n° 2014-626 du 18 juin 2014 relative à l'artisanat, au commerce et aux très petites entreprises.
 
 <!-- p. 267 -->
-<!-- pied-page: 27 -->
 
 La mission d’assistance et d’accompagnement des déclarants pour l’accomplissement des formalités sur le guichet unique électronique, notamment pour les déclarants éloignés du numérique, demeurera assurée par les organismes assurant actuellement les missions de CFE.
 
@@ -9194,7 +9164,6 @@ Quant à l’intervention de la commission de coordination des CFE pour mettre e
 Il s’agit d’inscrire dans l’ordonnancement juridique national qu’un guichet unique électronique se substitue aux réseaux de CFE et assure l’interface entre les entreprises et les organismes actuellement destinataires des informations collectées par les CFE. Par voie de conséquence, les formalités de création, de modification de la situation et de cessation d’activité des entreprises seront désormais accomplies exclusivement par voie électronique (cf. graphique 3). Ce guichet unique électronique pourra être construit sur le fondement du service électronique développé par le Guichet Entreprises.
 
 <!-- p. 268 -->
-<!-- pied-page: 28 -->
 
 ##### Graphique 3 – Circuit des démarches de création
 
@@ -9219,7 +9188,6 @@ Le guichet unique électronique assurera par ailleurs une assistance de premier 
 [^18]: 18 L’accusé d’enregistrement sera délivré en application de l’article L. 112-11 du code des relations entre le public et l’administration.
 
 <!-- p. 269 -->
-<!-- pied-page: 29 -->
 
 En sa qualité de CFE, le guichet unique électronique ne délivrera pas d’assistance aux déclarants pour l’accomplissement des formalités. La mission d’assistance et d’accompagnement pour l’accomplissement des formalités sur le guichet unique électronique, notamment pour les déclarants éloignés du numérique, demeurera assurée par les organismes assurant actuellement les missions de CFE.
 
@@ -9250,7 +9218,6 @@ La mesure nécessite par ailleurs la modification, par coordination, de plusieur
 [^19]: 19 Une association doit effectuer des formalités auprès d’un CFE (aboutissant notamment à une inscription au répertoire Sirene) lorsqu'elle remplit au moins l'une des conditions suivantes :
 
 <!-- p. 270 -->
-<!-- pied-page: 30 -->
 
 procédures fiscales, dans le code rural et de la pêche maritime ainsi que dans le code de la sécurité sociale. Au titre de ces mesures de coordination figure notamment la suppression du récépissé de dépôt de dossier de création d’entreprise (RDDCE), instauré par la loi n° 2003-721 du 1er août 2003 pour l'initiative économique au bénéfice des entreprises devant s’immatriculer à un registre de publicité légale. En effet, ce récépissé avait essentiellement pour objet de pallier un éventuel délai de transmission du dossier entre le CFE et le teneur de registre, délai de transmission qui n’a plus lieu d’être grâce à l’intervention du guichet unique dématérialisé.
 
@@ -9273,7 +9240,6 @@ La création d’un guichet unique électronique pour les formalités liées à 
 Cette création ne relève pas du champ de la directive (UE) 2015/1535 du Parlement européen et du Conseil du 9 septembre 2015 prévoyant une procédure d'information dans le domaine des réglementations techniques et des règles relatives aux services de la société de l'information.
 
 <!-- p. 271 -->
-<!-- pied-page: 31 -->
 
 En effet, la réforme vise à simplifier les démarches que les entreprises sont tenues d’accomplir lors de leur création, de la modification de leur situation ou de la cessation de leur activité. Le champ d’application de ces dispositions dépasse donc largement le secteur spécifique des services de la société de l’information, tels que définis dans la directive (UE) 2015/1535. Ces dispositions ne prévoient pas de règle relative à l’accès à des services numériques, ni aux conditions de leur exercice. Au surplus la réalisation des démarches par le CFE unique électronique sera assurée sans contrepartie économique pour la réalisation des échanges dématérialisés. Les dispositions relatives à la création d’un guichet unique électronique ne peuvent donc pas être considérées comme des règles relatives aux services devant faire l’objet d’une notification européenne au titre de la directive (UE) 2015/1535.
 
@@ -9296,14 +9262,11 @@ Le service Guichet Entreprises doté d’un budget de 4 millions d’euros annue
 [^21]: 21 Soit (570 765+274 300) x 3,80€ (tarif 2018 d’une lettre prioritaire de 100 à 250 g).
 
 <!-- p. 272 -->
-<!-- pied-page: 32 -->
 
 Le budget alloué à ce service nécessitera une revalorisation évaluée à 4 millions d’euros annuels pour les développements techniques (cf. tableau n° 2) et une augmentation de l’effectif évaluée à 4 équivalents temps plein (ETP) représentant, s’agissant d’agents de catégorie A, un coût salarial annuel supplémentaire de 238 000 €22.
 
-##### Tableau 2 : Estimation des moyens nécessaires au Guichet Entreprises
-
 <!-- tableau id=p272-t185 pages=272 -->
-Tableau 2 : Estimation des moyens nécessaires au Guichet Entreprises
+- **Titre** : Tableau 2 : Estimation des moyens nécessaires au Guichet Entreprises
 
 | Année Type de travaux | 2019 Projet | 2020 Projet et mise en place du fonctionnement récurrent | 2021 et après Fonctionnement récurrent |
 | --- | --- | --- | --- |
@@ -9317,9 +9280,9 @@ Tableau 2 : Estimation des moyens nécessaires au Guichet Entreprises
 | › Support technique niveau 3 |  | 300 k€ | 600 k€ |
 | ›› Audit |  | 200 k€ | 200 k€ |
 | Total | 4 000 k€ | 4 000 k€ | 4 000 k€ |
-<!-- /tableau -->
 
-Source : Guichet Entreprises.
+- **Source** : Guichet Entreprises.
+<!-- /tableau -->
 
 L’augmentation du budget sera consacrée à l’extension de l’hébergement et à la maintenance du téléservice ainsi qu’aux évolutions applicatives nécessaires pour couvrir l’ensemble des formalités. Cet accroissement des ressources sera également utilisé pour financer les prestations d’assistance de premier niveau23. Les ETP supplémentaires auront notamment pour mission d’assurer le pilotage de l’assistance de niveau 2.
 
@@ -9328,7 +9291,6 @@ L’augmentation du budget sera consacrée à l’extension de l’hébergement 
 [^23]: 23 Cette assistance, actuellement assurée par un prestataire extérieur, consiste à répondre aux questions des internautes concernant le fonctionnement du site.
 
 <!-- p. 273 -->
-<!-- pied-page: 33 -->
 
 ##### 4.2.3 Impacts en termes d’accès au numérique
 
@@ -9351,7 +9313,6 @@ De même, le site « Infogreffe.fr » a vocation à perdurer grâce à son offre
 [^24]: 24 Journal Le Monde du mardi 6 février 2018.
 
 <!-- p. 274 -->
-<!-- pied-page: 34 -->
 
 ##### 4.3. IMPACTS SUR LES COLLECTIVITÉS TERRITORIALES
 
@@ -9380,7 +9341,6 @@ La mesure, génératrice d’économies de mutualisation et d’échelle, dégag
 [^25]: 25 Alinéa issu du V de l’article 8 de la loi n° 2008-776 du 4 août 2008 de modernisation de l'économie.
 
 <!-- p. 275 -->
-<!-- pied-page: 35 -->
 
 Si l’on considère que le personnel affecté dans les services CFE consacre 50 % de son temps à la gestion administrative des dossiers, l’autre partie du temps étant consacrée à l’assistance à formalités (estimation prudente), et que le salaire moyen brut d’un agent s’élève à 30 000 euros annuels, l’impact financier peut être estimé à 23 M€ par an (1560 ETP26 x 50 % x 30 K€) pour l’ensemble des CFE des organismes consulaires et des greffes des tribunaux de commerce.
 
@@ -9393,7 +9353,6 @@ Un impact positif est attendu de la réforme auprès des organismes destinataire
 [^26]: 26 ETP des CFE des chambres d’agriculture, des CCI, des CMA et des greffes des tribunaux de commerce, cf. tableau 1.
 
 <!-- p. 276 -->
-<!-- pied-page: 36 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -9404,7 +9363,6 @@ Dans le cadre de la préparation du plan d’action pour la croissance et la tra
 Les principaux organismes placés à la tête des réseaux de CFE (Assemblée permanente des chambres de métiers de l’artisanat [APCMA], CCI France, Assemblée permanente des chambres d’agriculture [APCA], Agence centrale des organismes de sécurité sociale [Acoss] et Conseil national des greffes des tribunaux de commerce [CNGTC]) ont été consultés dans le cadre de la préparation de la mesure. CCI France et le CNGTC n’ont pas formulé d’objection majeure à la mesure, exprimant la volonté d’encourager toute initiative visant à simplifier les démarches des entreprises. L’APCMA a quant à elle proposé une mesure alternative de renforcement des CFE de son réseau. Le conseil d’administration de l’Acoss a pour sa part émis un vote  défavorable sur ce dispositif. Certains organismes consultés ont souligné la nécessité du maintien d’un point d’accueil physique des déclarants. CCI France a demandé en particulier que, pour le bon accomplissement de ses missions, le réseau des CCI continue à être destinataire des informations collectées à l’occasion des formalités accomplies auprès du service Guichet Entreprises, ce qui s’est traduit par une modification des dispositions de l’article L. 711-3 du code de commerce relatives aux missions de ce réseau.
 
 <!-- p. 277 -->
-<!-- pied-page: 37 -->
 
 Dans la mesure où la réforme n’engendrera pas de nouvelle charge pour les collectivités territoriales, la consultation du Conseil national d’évaluation des normes n’a pas été requise.
 
@@ -9427,7 +9385,6 @@ Le régime législatif et réglementaire caractérisant les collectivités régi
 Les dispositions sont également applicables aux collectivités régies par l'article 74 de la Constitution et par le principe d’identité législative (Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon). En revanche, le dispositif créé n’est pas étendu aux collectivités régies par le principe de spécialité législative (Wallis-et-Futuna, Polynésie Française, Nouvelle-Calédonie).
 
 <!-- p. 278 -->
-<!-- pied-page: 38 -->
 
 ##### 5.2.3 Textes d’application
 
@@ -9450,7 +9407,6 @@ Les registres et répertoires relatifs aux entreprises sont principalement desti
 Le répertoire national d’identification des entreprises et de leurs établissements est mis en œuvre au moyen du SIRENE (système informatique pour le répertoire des entreprises et des établissements) qui enregistre l'état civil de toutes les entreprises et leurs établissements, quels que soient leur forme juridique et leur secteur d'activité. Il a été instauré par le décret n° 73-314 du 14 mars 1973 portant création d'un système national d'identification et d'un répertoire des entreprises et de leurs établissements. Il est notamment chargé d’attribuer à chaque entreprise le numéro unique d’identification prévu par la loi n° 94-126 du 11 février 1994 relative à l'initiative et à l'entreprise individuelle, qui est le seul à pouvoir être exigé d’une entreprise dans ses relations avec l’administration, les organismes de sécurité sociale ou encore les organismes chargés de la tenue d’un registre de publicité légale. Les dispositions relatives à ce répertoire sont aujourd’hui codifiées aux articles R. 123-220 à R. 123-234 et D. 123-235 à D. 123-236 du code de commerce.
 
 <!-- p. 280 -->
-<!-- pied-page: 40 -->
 
 Avec 10 millions d’entreprises actives et 12 millions d’établissements actifs27, ce répertoire recouvre le champ le plus important. Il est ainsi le seul à répertorier les personnes physiques exerçant une activité libérale non réglementée.
 
@@ -9478,7 +9434,6 @@ Parmi les informations figurant au répertoire SIRENE listées aux articles R. 1
 [^27]: 27 19 millions d’unités légales et 26 millions d’établissements depuis la création du répertoire en 1973 (source : INSEE).
 
 <!-- p. 281 -->
-<!-- pied-page: 41 -->
 
 ##### 1.1.2 Modalités d’inscription et coûts associés
 
@@ -9503,7 +9458,6 @@ Le répertoire SIRENE a pour fonctions :
 Aucun effet juridique ne s'attache à l'identification d'une personne inscrite au répertoire des entreprises et la conformité aux dispositions législatives et règlementaires des informations figurant au répertoire n’est pas contrôlée par l’INSEE. Ce contrôle de conformité est fait par les teneurs de registres ou répertoires légaux ou les autorités compétentes. Le répertoire
 
 <!-- p. 282 -->
-<!-- pied-page: 42 -->
 
 SIRENE se doit d’être en cohérence avec le contenu des registres et répertoires légaux. Par ailleurs l’information contenue au répertoire SIRENE, issue du seul contenu des formalités, ne porte que sur les données d’identification (hors celles des dirigeants des personnes morales). Aucune pièce n’est en effet transmise ni annexée au répertoire SIRENE.
 
@@ -9531,14 +9485,13 @@ Les dispositions relatives aux RCS figurent dans le chapitre III du titre II du 
 [^28]: 28 Il institue par ailleurs auprès du ministère de l’industrie et du commerce un registre central du commerce tenu par l’institut de la propriété industrielle.
 
 <!-- p. 283 -->
-<!-- pied-page: 43 -->
 
 ##### 1.2.1 Tenue des registres du commerce et des sociétés
 
 Les RCS sont tenus par les services du greffe des juridictions commerciales du premier degré. Il existe un registre par greffe de tribunal de commerce tenu, dans la plupart des départements métropolitains, par un greffier de tribunal de commerce, officier public et ministériel. Dans les départements et régions d’outre-mer, cette mission relève d’un greffier fonctionnaire d’un tribunal mixte de commerce, et dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, d’un greffier fonctionnaire du tribunal d’instance.
 
 <!-- tableau id=p283-t200 pages=283 -->
-Il existe 152 registres du commerce et des sociétés au total, répartis comme suit :
+- **Titre** : Il existe 152 registres du commerce et des sociétés au total, répartis comme suit :
 
 | Nombre de RCS selon le type de tribunal (source : annuaire du Ministère de la justice) | Nombre de RCS selon le type de tribunal (source : annuaire du Ministère de la justice) |
 | --- | --- |
@@ -9561,10 +9514,9 @@ Les greffiers contrôlent les mentions qui figurent au registre et les actes dé
 L’immatriculation, les inscriptions modificatives et les radiations donnent lieu au versement d’émoluments aux greffiers et de redevances à l’INPI. Ces formalités font l’objet d’une tarification réglementée par le titre IV bis du livre IV du code de commerce relatif à certains tarifs réglementés (cf. plus spécifiquement pour les greffiers des tribunaux de commerce les articles A. 743-10 et suivants du code de commerce modifiés par l’arrêté du 27 février 2018 fixant les tarifs réglementés des greffiers des tribunaux de commerce). Aucun émolument n’est dû pour les formalités d’immatriculation, d’inscription modificative ou de radiation par les micro-entrepreneurs.
 
 <!-- p. 284 -->
-<!-- pied-page: 44 -->
 
 <!-- tableau id=p284-t176 pages=284 -->
-Tarifs des principales prestations liées au RCS au 1er mars 2018 Greffiers de tribunaux de commerce (source : article A. 743-10 du code de commerce)
+- **Titre** : Tarifs des principales prestations liées au RCS au 1er mars 2018 Greffiers de tribunaux de commerce (source : article A. 743-10 du code de commerce)
 
 | Immatriculation principale, immatriculation secondaire, inscription complémentaire, et radiation d'une personne physique / morale › Immatriculation principale par création d'une entreprise, personne physique / de sociétés commerciales › Inscription modificative pour les personnes physiques / morales › Mise à jour des renseignements figurant dans les immatriculations principales aux immatriculations secondaires et dans les immatriculations secondaires aux immatriculations principales des personnes physiques / morales | 42,24€ /51, 62 € › 21,12 €/25,81 € › 37,54 €/49,28 € › 21,12 €/ 29,34 € |
 | --- | --- |
@@ -9574,10 +9526,9 @@ Tarifs des principales prestations liées au RCS au 1er mars 2018 Greffiers de t
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- pied-page: 45 -->
 
 <!-- tableau id=p285-t084 pages=285 -->
-Tarifs des principales prestations liées au RNCS (INPI) (Source : arrêté du 24 avril 2008 relatif aux redevances de procédures perçues par l'Institut national de la propriété industrielle)
+- **Titre** : Tarifs des principales prestations liées au RNCS (INPI) (Source : arrêté du 24 avril 2008 relatif aux redevances de procédures perçues par l'Institut national de la propriété industrielle)
 
 | Immatriculation principale d'une personne physique requise pour cause de création d'établissement. › Immatriculation d'une personne morale (constitution sans activité ou avec création d'établissement) › Immatriculation principale requise suite à la prise d'un fonds en location gérance personne physique / morale › Immatriculation principale requise suite à achat ou apport d'un fonds de commerce (mutation à titre onéreux) et pour toute autre cause (donation, transmission de patrimoine, héritage, transfert hors ressort), ou faisant suite à la caducité d'une inscription précédente, personne physique / morale | Gratuit › 5,90 € / 11,60 € |
 | --- | --- |
@@ -9597,7 +9548,6 @@ Le RCS est un registre de publicité légale qui délivre au public une informat
 -présomption de la qualité de commerçant pour les personnes physiques ; - attribution de la personnalité morale aux sociétés ; - opposabilité des informations qu’il contient.
 
 <!-- p. 286 -->
-<!-- pied-page: 46 -->
 
 ##### 1.2.4 Accessibilité des informations et coûts associés
 
@@ -9623,7 +9573,6 @@ La loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’ég
 [^29]: 29 Depuis mars 2017, l’INPI propose des licences gratuites de réutilisation portant sur les immatriculations, modifications et radiations (IMR) des sociétés enregistrées au RNCS depuis le 1er janvier 2017, ainsi que sur les comptes annuels déposés depuis le 1er janvier 2017.
 
 <!-- p. 287 -->
-<!-- pied-page: 47 -->
 
 ##### 1.3. LES RÉPERTOIRES DES MÉTIERS
 
@@ -9634,7 +9583,7 @@ Les actuels répertoires des métiers (RM) sont régis par la loi n° 96-603 du 
 En tout état de cause, l’immatriculation au RM ne dispense pas, le cas échéant, de l’obligation de s’immatriculer au RCS. Les sociétés exerçant une activité artisanale et entreprises individuelles exerçant une activité commerciale et artisanale sont ainsi tenues de s’immatriculer aux deux registres. On estime à environ 800 000 le nombre d’entités double immatriculées au RCS et au RM, dont 164 000 entreprises individuelles 31.
 
 <!-- tableau id=p287-t420 pages=287 -->
-Au 1er janvier 2015, plus de 1,3 million d’entreprises étaient immatriculées au RM, dont 0,7 million d’entreprises individuelles et 0,6 million de sociétés.
+- **Titre** : Au 1er janvier 2015, plus de 1,3 million d’entreprises étaient immatriculées au RM, dont 0,7 million d’entreprises individuelles et 0,6 million de sociétés.
 
 | Nombre de personnes immatriculées à un RM au 1/01/2015 (en millions, source : DGE, chiffres clés de l’artisanat 2017) | Nombre de personnes immatriculées à un RM au 1/01/2015 (en millions, source : DGE, chiffres clés de l’artisanat 2017) |
 | --- | --- |
@@ -9652,7 +9601,6 @@ Un répertoire des métiers est tenu par chaque chambre de métiers et de l’ar
 [^31]: 31 Source : INSEE, 2018.
 
 <!-- p. 288 -->
-<!-- pied-page: 48 -->
 
 <!-- tableau id=p288-t073 pages=288 -->
 | Nombre de répertoires des métiers (source : DGE, 2018) | Nombre de répertoires des métiers (source : DGE, 2018) |
@@ -9681,7 +9629,6 @@ Le RM est un registre public qui permet la diffusion d’informations relatives 
 Seul le dépôt au RM de la déclaration d’affectation de patrimoine des entrepreneurs individuels à responsabilité limitée (EIRL) rend cette dernière opposable aux tiers dans les conditions prévues à l’article L. 526-12 du code de commerce.
 
 <!-- p. 289 -->
-<!-- pied-page: 49 -->
 
 ##### 1.3.4 Accessibilité des informations et coûts associés
 
@@ -9715,7 +9662,6 @@ La loi n° 88-1202 du 30 décembre 1988 relative à l’adaptation de l’exploi
 [^33]: 33 Ces informations sont :
 
 <!-- p. 290 -->
-<!-- pied-page: 50 -->
 
 a) Tenue des registres de l’agriculture
 
@@ -9724,7 +9670,7 @@ Les registres de l’agriculture sont tenus par les chambres d’agriculture qui
 b) Modalités d’immatriculation et coûts associés
 
 <!-- tableau id=p290-t185 pages=290 -->
-L’immatriculation à un registre de l’agriculture s’effectue dans le cadre du circuit des centres de formalités des entreprises (CFE).
+- **Titre** : L’immatriculation à un registre de l’agriculture s’effectue dans le cadre du circuit des centres de formalités des entreprises (CFE).
 
 | Tarifs des formalités à un registre de l’agriculture (Art. D. 311-17 du code rural et de la pêche maritime) | Tarifs des formalités à un registre de l’agriculture (Art. D. 311-17 du code rural et de la pêche maritime) |
 | --- | --- |
@@ -9741,7 +9687,7 @@ La déclaration d’affectation de patrimoine déposée en application de l’ar
 d) Accessibilité des informations et coûts associés
 
 <!-- tableau id=p290-t439 pages=290 -->
-Toute personne peut obtenir les documents suivants :
+- **Titre** : Toute personne peut obtenir les documents suivants :
 
 | Tarifs de délivrance – registres de l’agriculture (Art. D. 311-17 du code rural et de la pêche maritime) | Tarifs de délivrance – registres de l’agriculture (Art. D. 311-17 du code rural et de la pêche maritime) |
 | --- | --- |
@@ -9757,7 +9703,6 @@ Ces informations ne sont pas disponibles sous la forme électronique.
 Le registre des actifs agricoles a été institué par la loi n° 2014-1170 du 13 octobre 2014 d'avenir pour l'agriculture, l'alimentation et la forêt (article L. 311-2 du code rural et de la pêche maritime) et par le décret n° 2017-916 du 9 mai 2017 (articles D. 311-23 et suivants du même code), dont l’entrée en vigueur est prévue le 1er juillet 2018. Ce registre recense par ordre alphabétique tous les chefs d’exploitation agricole. Il se surajoute aux registres de l’agriculture, dont l’extinction n’a pas été programmée. L’immatriculation à ce registre s’effectue sans préjudice des autres obligations d’inscription à un registre (RCS ou RM, par exemple).
 
 <!-- p. 291 -->
-<!-- pied-page: 51 -->
 
 e) Tenue du registre des actifs agricoles
 
@@ -9774,7 +9719,7 @@ La loi n’accorde aucun effet particulier aux informations contenues dans le re
 h) Accessibilité des informations et coûts associés
 
 <!-- tableau id=p291-t422 pages=291 -->
-Toute personne peut obtenir les documents suivants auprès de l’APCA ou du CFE compétent :
+- **Titre** : Toute personne peut obtenir les documents suivants auprès de l’APCA ou du CFE compétent :
 
 | Tarifs de délivrance – registres des actifs agricoles (Art. D. 311-35 du code rural et de la pêche maritime) | Tarifs de délivrance – registres des actifs agricoles (Art. D. 311-35 du code rural et de la pêche maritime) |
 | --- | --- |
@@ -9785,7 +9730,6 @@ Toute personne peut obtenir les documents suivants auprès de l’APCA ou du CFE
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- pied-page: 52 -->
 
 ##### 1.5. AUTRES REGISTRES
 
@@ -9802,7 +9746,6 @@ D’autres registres dont la finalité est plus spécifique existent. Parmi ceux
 [^34]: 34 Source : rapport d’activité CNBA, 2016.
 
 <!-- p. 293 -->
-<!-- pied-page: 53 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -9839,7 +9782,6 @@ Cette multiplicité des registres et répertoires soulève plusieurs difficulté
 [^35]: 35 Lors d’une création de société artisanale, le RCS assortit son immatriculation d’une condition suspensive d’inscription au RM. Or, en pratique, la CMA n’informe pas en retour le RCS de la finalisation de l’inscription de la société au RM, ce qui contraint le dirigeant social à produire lui-même auprès du greffe du tribunal de commerce un extrait d’immatriculation au RM afin de lever la condition suspensive d’immatriculation au RM et ainsi finaliser la création de sa société.
 
 <!-- p. 294 -->
-<!-- pied-page: 54 -->
 
 -elle génère des coûts inutiles pour les entreprises. L’immatriculation à plusieurs registres peut conduire à des paiements multiples. Plus généralement, la multiplicité des registres génère des coûts inutiles financés par le contribuable ou répercutés sur les tarifs acquittés lors de la création, des changements de situation et de la radiation ainsi qu’à l’occasion de la délivrance d’actes et d’extraits ;
 
@@ -9866,7 +9808,6 @@ Il conviendrait également d’examiner l’opportunité de supprimer ou de réd
 Les mesures envisagées devraient permettre une baisse des coûts liés à l’immatriculation, aux changements de situation et à la cessation d’activité ainsi qu’à la consultation des informations figurant dans les registres.
 
 <!-- p. 295 -->
-<!-- pied-page: 55 -->
 
 ##### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -9889,7 +9830,6 @@ L’analyse précise des incidences de chacune des mesures envisagées sera effe
 La mesure impliquera de modifier les dispositions relatives aux différents registres d’entreprises, notamment celles figurant dans le code de commerce, le code de la propriété intellectuelle et la loi n° 96-603 du 5 juillet 1996 relative à la promotion du commerce et de l'artisanat. Elle impliquera également un travail de mise en cohérence et d’adaptation des législations faisant référence à ces règles.
 
 <!-- p. 296 -->
-<!-- pied-page: 56 -->
 
 ##### 4.1.2 Articulation avec le droit international et le droit de l’Union européenne
 
@@ -9926,7 +9866,6 @@ Cette mesure a été soumise à la consultation du public qui s’est déroulée
 [^37]: 37 Source : Insee, nombre d’entreprises au 31/01/2018.
 
 <!-- p. 297 -->
-<!-- pied-page: 57 -->
 
 ##### 6. JUSTIFICATION DU DÉLAI D’HABILITATION
 
@@ -9955,7 +9894,6 @@ Cette loi confie à chaque préfet de département le soin de dresser annuelleme
 [^40]: 40 Cf. le décret n° 97-1065 du 20 novembre 1997 relatif à la commission paritaire des publications et agences de presse.
 
 <!-- p. 299 -->
-<!-- pied-page: 59 -->
 
 Ce dispositif a été progressivement modernisé au cours des dernières années dans un souci de simplification et d’efficacité.
 
@@ -9972,7 +9910,6 @@ Ce processus de réforme doit cependant se poursuivre, à la fois pour ouvrir le
 [^41]: 41 Les tarifs sont réduits de 70 % pour les annonces faites par ou pour le compte des personnes bénéficiant de l’aide juridictionnelle et de 50 % pour les annonces prescrites dans le cadre des procédures relatives aux entreprises en difficulté (art. 3 de la loi de 1955 précitée et art. 4 de l’arrêté de 2012 précité).
 
 <!-- p. 300 -->
-<!-- pied-page: 60 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -9993,7 +9930,6 @@ Plusieurs éléments de la procédure actuelle d’habilitation seront conservé
 [^42]: 42 « On entend par service de presse en ligne tout service de communication au public en ligne édité à titre professionnel par une personne physique ou morale qui a la maîtrise éditoriale de son contenu, consistant en la production et la mise à disposition du public d'un contenu original, d'intérêt général, renouvelé régulièrement, composé d'informations présentant un lien avec l'actualité et ayant fait l'objet d'un traitement à caractère journalistique, qui ne constitue pas un outil de promotion ou un accessoire d'une activité industrielle ou commerciale ».
 
 <!-- p. 301 -->
-<!-- pied-page: 61 -->
 
 La réforme envisagée consiste principalement :
 
@@ -10016,7 +9952,6 @@ Cette ouverture concernerait non seulement les SPEL accessibles par abonnement (
 Afin d’éviter le dévoiement de l’esprit des AJL qu’a pu constituer la diffusion de titres majoritairement dédiés à ces annonces, alors que ce dispositif repose sur l’idée que c’est à travers la fréquentation de contenus d’information de qualité au plan local que l’accès à l’information sur la vie économique peut prendre tout son sens, il importe de relever le niveau d’exigence sur la part des contenus qui doit être exigée des titres concernés.
 
 <!-- p. 302 -->
-<!-- pied-page: 62 -->
 
 A cette fin, les conditions d’inscription des publications de presse à la CPPAP seront durcies de manière à limiter la surface dévolue aux AJL à 50 % de la surface totale du titre (à ce jour cette proportion peut atteindre les 2/3 de la surface du titre). Deux textes réglementaires, qui ne sont pas à proprement parler des textes d’application de la loi de 1955 précitée, seront modifiés à cette fin (art. D.18 du code des postes et communications électroniques et art. 72 de l’annexe IIII au code général des impôts).
 
@@ -10039,7 +9974,6 @@ L’objectif est de généraliser, autant que faire se peut, la tarification au 
 Ce processus de forfaitisation pourrait ainsi concerner les annonces pour lesquelles les entreprises exposent jusqu’à 2/3 de leurs dépenses totales en matière d’AJL.
 
 <!-- p. 303 -->
-<!-- pied-page: 63 -->
 
 ##### c) La réduction des coûts pour les entreprises et les collectivités publiques
 
@@ -10064,7 +9998,6 @@ Les mesures envisagées conduiront à modifier les articles suivants de la loi n
 [^43]: 43 Selon l’étude Xerfi précitée (2014), le coût moyen de publication des AJL serait de l’ordre de 53 € par an et par société.
 
 <!-- p. 304 -->
-<!-- pied-page: 64 -->
 
 ##### 3.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -10085,12 +10018,9 @@ Sous cette hypothèse indicative, l’effort demandé à la presse judiciaire ap
 [^44]: 44 Selon les informations communiquées par le SPIIL
 
 <!-- p. 305 -->
-<!-- pied-page: 65 -->
-
-##### Détail de l’incidence d’une réduction de 10 % du tarif des annonces par famille de presse
 
 <!-- tableau id=p305-t097 pages=305 -->
-Détail de l’incidence d’une réduction de 10 % du tarif des annonces par famille de presse
+- **Titre** : Détail de l’incidence d’une réduction de 10 % du tarif des annonces par famille de presse
 
 | Famille de presse - Syndicat | CA AJL 2017 en millions € | Part dans le CA total | Réduction du CA lié à la décote de - 10 % | Réduction du CA total induite par la réforme |
 | --- | --- | --- | --- | --- |
@@ -10109,7 +10039,6 @@ Détail de l’incidence d’une réduction de 10 % du tarif des annonces par fa
 Comme d’autres personnes publiques (Etat, établissement publics) astreintes à l’obligation de publier des AJL dans certaines circonstances (marchés publics, enquêtes publiques, avis administratifs divers), les collectivités territoriales bénéficieront également de la diminution programmée du tarif de publication des AJL. Toutefois, comme pour les entreprises, le montant de cette économie ne peut être chiffré à ce stade. Selon l’étude Xerfi précitée de 2014, le marché des AJL dont les annonceurs sont des personnes publiques est évalué à 50 M€ par an.
 
 <!-- p. 306 -->
-<!-- pied-page: 66 -->
 
 ##### 3.3. IMPACTS SUR LES SERVICES ADMINISTRATIFS
 
@@ -10134,7 +10063,6 @@ Les mesures envisagées ont été transmises pour avis au Conseil national de l�
 La réforme projetée a déjà fait l’objet d’une large concertation avec les représentants de l’APTE et du SPIIL. La direction générale des médias et des industries culturelles du ministère de la culture a rencontré ces représentants à 5 reprises, au cours de réunions qui se sont tenues de juillet à décembre 2017. Une concertation sur l’article de loi a également été menée  en 2018.
 
 <!-- p. 307 -->
-<!-- pied-page: 67 -->
 
 ##### 4.2. MODALITÉS D’APPLICATION
 
@@ -10165,7 +10093,6 @@ L’article 125 de la loi n° 2016-1691 du 9 décembre 2016 relative à la trans
 L’article 118 de la loi n° 83-1179 du 29 décembre 1983 de finances pour 1984 fixe le prix du stage de préparation à l’installation à 1,5 fois le montant du droit fixe pour frais de chambres de métiers prévu à l’article 1601 du code général des impôts. Le prix est de 194 euros en 2017.
 
 <!-- p. 309 -->
-<!-- pied-page: 69 -->
 
 Les modalités d’organisation, le contenu et la durée (30 heures minimum) du stage de préparation à l’installation sont fixés par le décret n° 83-517 du 24 juin 1983.
 
@@ -10188,7 +10115,6 @@ Selon l’Assemblée permanente des chambres de métiers et d’artisanat (APCMA
 Ce stage représente un coût de 194 euros qui s’ajoute au coût engendré par la perte d’activité en attendant l’inscription au répertoire des métiers. Ces coûts peuvent être rédhibitoires pour certains professionnels, notamment ceux envisageant une activité réduite (micro-entrepreneurs notamment). Il peut retarder jusqu’à un mois le début de l’activité, les entrepreneurs ne pouvant être immatriculés au répertoire des métiers - et donc débuter leur activité - avant de l’avoir suivi.
 
 <!-- p. 310 -->
-<!-- pied-page: 70 -->
 
 Pour ces raisons, il est proposé de supprimer l’obligation pour le chef d’entreprise artisanale de suivre le stage de préparation à l’installation et d’harmoniser les dispositions relatives à ce stage avec celles prévues pour le stage d’initiation à la gestion organisé par les chambres de commerce et d’industrie au bénéfice des commerçants. Cette mesure permettra de rétablir l’égalité de traitement entre les artisans et les autres travailleurs indépendants puisque pour les commerçants le stage d’initiation à la gestion (SIG) est facultatif.
 
@@ -10203,7 +10129,6 @@ En supprimant l’obligation de suivre le stage de préparation à l’installat
 La suppression de l’obligation de suivre le SPI facilitera la création de l’entreprise artisanale. Les créateurs, qui ressentiraient le besoin d’une formation au démarrage de leur activité, pourraient disposer d’une offre de formation plus adaptée à leur besoin et personnalisée proposée par les réseaux consulaires ou par tout autre réseau d’accompagnement à la création d’entreprise. Par ailleurs, le réseau des chambres de métiers et de l’artisanat reste tenu en application de l’article 59 de la loi n° 73-1193 du 27 décembre 1973 de proposer un accompagnement à la création et peut le compléter librement.
 
 <!-- p. 311 -->
-<!-- pied-page: 71 -->
 
 ##### 3. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -10232,7 +10157,6 @@ Le gain financier de cette mesure pour le créateur d’entreprise artisanale es
 En 2017, le SPI est facturé à l’artisan 194 €.
 
 <!-- p. 312 -->
-<!-- pied-page: 72 -->
 
 Pendant la durée de la formation, la perte de ressources est estimée à 48 € pour un artisan ayant opté pour le régime « microentreprise » et à 354 € pour les autres en prenant en compte le revenu mensuel moyen de ces entrepreneurs45.
 
@@ -10285,7 +10209,6 @@ Compte tenu de l’obligation de réduire le poids des prélèvements obligatoir
 [^47]: 47 Plafond fixé au I de l'article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 ; https://www.legifrance.gouv.fr/affichCodeArticle.do?cidTexte=LEGITEXT000006069577&idArticle=LEGIAR TI000006306553&dateTexte=&categorieLien=cid
 
 <!-- p. 314 -->
-<!-- pied-page: 74 -->
 
 Comptes dans un rapport de 2013, qui préconisaient de confier aux professionnels de l’artisanat l’initiative de la promotion de leur image48.
 
@@ -10306,7 +10229,6 @@ https://www.ccomptes.fr/fr/publications/le-fonds-national-de-promotion-et-de-com
 [^48]: 48 Conseil des prélèvements obligatoires (2013), La fiscalité affectée : constats, enjeux et réformes ?
 
 <!-- p. 315 -->
-<!-- pied-page: 75 -->
 
 ##### 2.2. OBJECTIFS POURSUIVIS
 
@@ -10325,7 +10247,6 @@ Le Gouvernement souhaite favoriser la mise en place d’un dispositif permettant
 Il semble donc préférable de remplacer la TFA du FNPCA par une Contribution conventionnelle obligatoire (CCO), créance de droit privé, qui bénéficiera aux organisations professionnelles d’employeurs intéressées par l’artisanat et qui leur permettra de poursuivre les actions collectives de promotion et de communication en faveur de l’artisanat.
 
 <!-- p. 316 -->
-<!-- pied-page: 76 -->
 
 L’option envisagée au départ de confier les missions du FNPCA à l’Assemblée permanente des chambres des métiers (APCMA) a été rapidement abandonnée. L’APCMA étant un établissement public administratif, sous tutelle de l’Etat, avec un contrat d’objectifs et de performance, le fait de lui confier la perception et la gestion d’une CCO risquait d’être assimilé à une politique conduite par l’Etat et de constituer une aide d’Etat au sens de l’article 107 § 1 du TFUE. Or sans ressource complémentaire, l’APCMA ne pourrait pas absorber cette mission supplémentaire,  au regard de son budget actuel de 21M€.
 
@@ -10350,7 +10271,6 @@ En l’espèce, les quatre conditions sont remplies, les pouvoirs publics n’in
 [^49]: 49 CJCE, 15 juillet 2004, Pearle BV, aff. C-345/02
 
 <!-- p. 317 -->
-<!-- pied-page: 77 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -10373,7 +10293,6 @@ Cette situation est paradoxale, car il s’agit de métiers de, porteurs de sens
 [^50]: 50 http://ism.infometiers.org/ISM/Barometre-de-l-artisanat/Les-chiffres-de-l-emploi
 
 <!-- p. 318 -->
-<!-- pied-page: 78 -->
 
 Le secteur de l’artisanat souffre également d’emplois non pourvus alors que près d’un jeune Français de 15 à 29 ans sur cinq est au chômage en 2017 selon une étude de la DARES51. Les campagnes de promotion en faveur de l’artisanat contribuent à instaurer une image positive de l’artisanat auprès du public, qui est essentiel pour le développement de l’apprentissage et l’emploi (des jeunes ou du public en reconversion notamment), la reprise-transmission des entreprises artisanales (beaucoup d’artisans sont en effet proches de la retraite et il faut favoriser la relève) et, enfin,  l’activité économique des entreprises artisanales. Elles sont en effet plus de 1,3 million en France et sont au cœur de l’économie des territoires. Notamment, les artisans du secteur alimentaire contribuent à la création de valeur en amont, chez les agriculteurs, par une meilleure mise en valeur des produits du terroir.
 
@@ -10394,7 +10313,6 @@ Les actions de communication et de promotion en faveur de l’artisanat ont des 
 [^52]: 52 http://ism.infometiers.org/ISM/Barometre-de-l-artisanat/Les-chiffres-de-l-apprentissage2
 
 <!-- p. 319 -->
-<!-- pied-page: 79 -->
 
 ##### 4.4. IMPACTS SUR LES SERVICES ADMINISTRATIFS
 
@@ -10419,7 +10337,6 @@ Le dispositif est prévu pour entrer en vigueur rapidement après la publication
 À noter que l’arrêté d’extension de l’accord prévu par la loi ne pourra être pris qu’après un délai de quelques semaines, un mois de publication de l’accord étant prévu pour faire droit à une éventuelle opposition.
 
 <!-- p. 320 -->
-<!-- pied-page: 80 -->
 
 ##### 5.2.2 Application dans l’espace
 
@@ -10470,7 +10387,6 @@ La petite taille des PME, leur jeune âge et/ou leur caractère innovant peuvent
 -l’accès aux financements externes. Les risques de défaillance plus élevés pour les PME, ainsi que leur moindre capacité à mobiliser du collatéral (surtout pour les PME disposant de peu d’actifs matériels) peuvent aussi rendre plus difficile leur accès au financement ;
 
 <!-- p. 322 -->
-<!-- pied-page: 82 -->
 
 -les coûts administratifs représentent une part plus élevée des charges pour les PME, dans la mesure où ils incluent un coût fixe (par exemple, remplir un formulaire fiscal représente le même coût quel que soit le montant déclaré) et où les grandes entreprises peuvent bénéficier d’économies d’échelle en spécialisant certains salariés.
 
@@ -10480,14 +10396,14 @@ Ces différentes défaillances de marché peuvent se renforcer mutuellement (par
 |  | 10-19 salariés | 20-49 50-99 100-249 250 salariés Total salariés salariés salariés et plus |
 | --- | --- | --- |
 | Ensemble Cessations Taux | 124 851 3 763 3,0% | 57 828 14 730 9 266 4 972 211 647 1 401 287 133 54 5 638 2,4% 1,9% 1,4% 1,1% 2,7% |
-<!-- /tableau -->
 
-Source : BPCE publications 2017, correspondant aux cessations de l’année 2014.
+- **Source** : BPCE publications 2017, correspondant aux cessations de l’année 2014.
+<!-- /tableau -->
 
 Afin de remédier à ces défaillances de marché et  de proportionner les contraintes administratives ou financières à la taille des entreprises, certaines obligations ou régimes juridiques ne s’appliquent que lorsqu’un seuil d’effectif est atteint.
 
 <!-- tableau id=p322-t356 pages=322 -->
-Un recensement a identifié cent quatre-vingt-dix-neuf seuils ainsi répartis :
+- **Titre** : Un recensement a identifié cent quatre-vingt-dix-neuf seuils ainsi répartis :
 
 | Code / législations | Seuils de moins de 11 salariés1 | Seuils de 11 salariés2 | Seuils de 20 salariés3 | Seuils entre 20 et 50 salariés4 | Seuils de 50 salariés5 | Seuils entre 50 et 250 salariés 6 | Seuils de 250 salariés7 | Seuils de plus de 250 salariés8 | totaux |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10513,7 +10429,6 @@ Un recensement a identifié cent quatre-vingt-dix-neuf seuils ainsi répartis :
 Cette approche crée un environnement juridique adapté à la taille des entreprises.
 
 <!-- p. 323 -->
-<!-- pied-page: 83 -->
 
 Plus de 58 % des seuils d’effectifs sont se situent à des niveaux inférieurs à  « cinquante salariés au plus » et près de 83 % à des niveaux inférieurs à « deux cent cinquante salariés au plus ».
 
@@ -10538,7 +10453,6 @@ a) Des différences tenant à la période ou date de référence sur laquelle l�
 La période d’appréciation est aujourd’hui fixée pour l’ensemble du code de la sécurité sociale à l’article R. 130-1 de ce même code. L’effectif salarié est fondé sur une moyenne établie au cours de l’année civile précédente. Pour les autres législations, la période ou la date de référence est variable en fonction du régime juridique concerné. En droit du travail, il peut s’agir par exemple d’une période de douze mois consécutifs pour ce qui concerne le comité social et économique53, de la date d’envoi de la lettre de licenciement en matière de licenciement54 ou une période de six mois pour l’obligation d’un règlement intérieur55. En droit fiscal, il peut s’agir de l’exercice fiscal en cours (par exemple pour un crédit d’impôt56 ou pour l’option au régime des sociétés de personnes57), de l’avant-dernière année précédant celle de l’imposition (par exemple pour une exonération de cotisation foncière des entreprises - CFE58) ou encore d’une date ponctuelle (par exemple pour un crédit d’impôt lié à la CFE59 ou pour un dispositif fiscal concernant le rachat d’une société60). Dans le code de commerce, il peut s’agir de la date d’ouverture de la procédure collective61 ou du dernier exercice pour les obligations comptables62.
 
 <!-- p. 324 -->
-<!-- pied-page: 84 -->
 
 b) Des différences tenant aux effectifs pris en compte
 
@@ -10565,7 +10479,6 @@ Le code de la sécurité sociale (article R. 130-1) et le code du travail (artic
 [^62]: 62 Voir notamment : articles L. 123-16, L. 123-16-1, L. 221-9, L. 227-9-1, L. 233-17 et L. 823-12-1 du code de commerce.
 
 <!-- p. 325 -->
-<!-- pied-page: 85 -->
 
 d’effectifs prises en compte ne sont pas unifiées. Elles varient en fonction du régime juridique mis en œuvre.
 
@@ -10586,7 +10499,6 @@ La plupart des législations fixent les seuils d’effectifs au niveau de l’en
 Toutefois, le code du travail fixe un nombre important de seuils au niveau de l’établissement, comme pour l’obligation de règlement intérieur (article L. 1311-2 du code du travail), l’obligation d’emploi de travailleurs handicapés (article L. 5212-3 du code du travail) ou l’obligation d’un infirmier (article R. 4623-32 du code du travail). Le seuil peut également être fixé au niveau de l’unité économique et sociale, comme pour l’obligation d’un régime de participation (article L. 3322-2 du code du travail). Par ailleurs, le code de l’environnement renvoie à la notion d’implantation (article D. 543-286) et le code des transports à celle de site (art. L. 1214-8-2). Le seuil peut donc être apprécié dans un cadre différent de celui de l’entreprise, plus restreint ou plus large, ce qui peut aussi être une source de complexités juridiques pour le chef d’entreprise.
 
 <!-- p. 326 -->
-<!-- pied-page: 86 -->
 
 ##### 1.1.2 Des niveaux de seuils d’effectifs qui sont trop nombreux
 
@@ -10615,7 +10527,6 @@ Un premier dispositif concerne le versement de transport à partir de onze salar
 [^63]: 63 Depuis l’ordonnance n°2017-1386 du 22 septembre 2017, le comité social et économique (CSE) remplace les représentants élus du personnel dans l'entreprise. Il fusionne l'ensemble des instances représentatives du personnel (IRP), à savoir : délégués du personnel (DP), comité d'entreprise (CE) et comité d'hygiène, de sécurité et des conditions de travail (CHSCT). Le CSE devra être mis en place dans toutes les entreprises concernées le 1er janvier 2020 au plus tard.
 
 <!-- p. 327 -->
-<!-- pied-page: 87 -->
 
 Un autre dispositif pérenne a été prévu pour la fin du taux réduit au titre de la formation professionnelle à partir de onze salariés (articles L. 6331-15 et R. 6331-12 du code du travail). Il consiste lui aussi en un dispositif de gel, puis en un dispositif de lissage. Celui-ci diminue respectivement, pour les quatrième et cinquième années, le montant des rémunérations versées pendant l'année en cours d'un montant équivalent à 30 % puis 10 %. Ce prélèvement a représenté, selon les documents annexés à la dernière loi de finances, un montant de 5,2 Md€ de collecte légale pour les organismes collecteurs agréés en 2017.
 
@@ -10628,7 +10539,6 @@ Il s’est appliqué à des dispositifs qui avaient été pris en compte dans le
 -l’exonération d’impôt sur les bénéfices des entreprises de moins de onze salariés dans les zones de revitalisation rurale (article 44 quindecies du code général des impôts) ; - la possibilité pour les sociétés employant moins de cinquante salariés d’opter pour le régime fiscal des sociétés de personnes (article 239 bis AB du code général des impôts) ;
 
 <!-- p. 328 -->
-<!-- pied-page: 88 -->
 
 -le crédit d'impôt au titre des primes d'intéressement pour les sociétés employant moins de cinquante salariés (article 244 quater T du code général des impôts) ; - l’exonération de CFE en faveur des sociétés coopératives agricoles qui emploient au plus trois salariés (article 1451 du code général des impôts) ; - le crédit de CFE en faveur des micro-entreprises employant au plus onze salariés situées dans une zone de restructuration de la défense (article 1647 C septies du code général des impôts) ; - l’abattement de cotisation de taxe sur les salaires pour les mutuelles employant moins de trente salariés (article 1679 A du code général des impôts) ; - le non-assujettissement des employeurs occupant moins de dix salariés au forfait social dû sur la prévoyance (article L. 137-15 du code de la sécurité sociale) ; - la déduction forfaitaire applicable en matière de cotisations sociales dues au titre des heures supplémentaires dans les entreprises employant moins de vingt salariés (article L. 241-18 du code de sécurité sociale) ; - le taux réduit et l’assiette minorée de la contribution au fonds national d’aide au logement (FNAL) pour les employeurs occupant moins de vingt salariés (article L. 834-1 du code de sécurité sociale). Il est à noter que quelques prélèvements obligatoires n’ont jamais fait l’objet de tels dispositifs (par exemple les seuils applicables pour les cotisations sociales en matière d’accident du travail et de maladie professionnelle : article D. 242-6-2 du code de la sécurité sociale). D’autres n’ont pas été repris dans le champ de la loi de finances pour 2016 (l’exonération totale de cotisations sociales pour les apprentis).
 
@@ -10643,7 +10553,6 @@ Quelques exceptions peuvent être identifiées comme par exemple dans le code de
 La recommandation européenne du 6 mai 2003 concernant la définition des micro, petites et moyennes entreprises [notifiée sous le numéro C(2003) 1422] prévoit que la catégorie des micro, petites et moyennes entreprises (PME) est constituée des entreprises qui occupent moins de deux cent cinquante personnes et dont le chiffre d'affaires annuel n'excède pas 50 millions d'euros ou dont le total du bilan annuel n'excède pas 43 millions d'euros. Dans la catégorie des PME, une petite entreprise y est définie comme une entreprise qui occupe moins de cinquante personnes et dont le chiffre d'affaires annuel ou le total du bilan annuel n'excède pas 10 millions d'euros et une microentreprise comme une entreprise qui occupe moins de dix personnes et dont le chiffre d'affaires annuel ou le total du bilan annuel n'excède pas 2 millions d'euros.
 
 <!-- p. 329 -->
-<!-- pied-page: 89 -->
 
 L’annexe I du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité reprend les critères fixés par cette recommandation pour définir les différentes catégories d’entreprises.
 
@@ -10664,7 +10573,6 @@ Enfin, les obligations comptables prévues dans le code de commerce sont princip
 [^65]: 65 Sous certaines conditions, les attributions d’actions gratuites dans les entreprises n'ayant pas distribué de dividendes peuvent bénéficier d’une exonération de contribution patronale dans les PME (article L. 137-13 du code de la sécurité sociale).
 
 <!-- p. 330 -->
-<!-- pied-page: 90 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -10693,7 +10601,6 @@ Tout d’abord, les travaux de Lagarde (2005), conduits à partir des données f
 De même, une étude de l'institut allemand pour la recherche économique (Institut fur Wirtschaftsforschung/ IFO) a été consacrée à l'effet sur l'emploi des seuils sociaux en France et en Allemagne (2015) dans le secteur manufacturier. Cette étude souligne que les entreprises françaises sont de plus en plus concentrées en-dessous des seuils sociaux correspondant aux dix, vingt, et cinquante  employés et relève notamment que « la part des entreprises avec 48 et 49 employés en France est 1,8 fois celle de la part correspondante en Allemagne » et que « le passage au-dessus du seuil social de 50 employés semble donc très clairement imposer des coûts additionnels aux entreprises françaises ».  Ces travaux montrent ainsi que les seuils ont une incidence significative sur l’évolution des entreprises : « les entreprises françaises sont 15% moins susceptibles de croître en taille d’effectif lorsqu’elles se retrouvent juste en-dessous du seuil de 50 employés. Cet effet peut être observé pour les entreprises avec 48 et 49 employés. Les entreprises françaises du secteur manufacturier avec un effectif de 47 employés ont une probabilité de croissance estimée à 38%. Cette probabilité baisse juste avant le seuil à seulement 25% (…). De tels effets de distorsion sont absents pour les entreprises allemandes dont l’effectif est entre 47 et 51 employés. La probabilité estimée de croissance de l'emploi chez les petites et moyennes entreprises manufacturières allemandes demeure relativement constante à des niveaux de 44 à 49% par taille des entreprises (…) Juste avant le seuil social de 50 employés, les entreprises [françaises] semblent augmenter leur investissement en capital productif pour absorber les barrières à l’emploi. »
 
 <!-- p. 331 -->
-<!-- pied-page: 91 -->
 
 Par ailleurs, une étude récente (2016) a été menée sur  les distorsions dues à la taille d’entreprise et la distribution de la productivité 66  relativement au seuil de cinquante  salariés, sur une période observée de 1995 à 2007. Cette étude estime que le passage de seuil de cinquante  salariés représente une augmentation du coût du travail par travailleur non négligeable et variable selon les secteurs (de 0,8% dans les services aux entreprises à 3,5% dans les transports). Elle met également en évidence une concentration d’entreprises avant le seuil de 50 salariés en France, qui n’existe pas aux Etats-Unis.
 
@@ -10704,7 +10611,6 @@ Il est donc important de mettre en œuvre une mesure forte pour remédier aux ef
 [^66]: 66 L. Garicano, Cl. Lelarge et J. Van Reenen, Firm Size Distortions and the Productivité Distribution : Evidence from France (2016). 67 Rapport de la Commission pour la libération de la croissance française, sous la présidence de Jacques Attali, pp. 48-49. La Documentation française, 2008.
 
 <!-- p. 332 -->
-<!-- pied-page: 92 -->
 
 A cet égard, les dispositifs actuellement en vigueur de limitation des effets de seuil ne sont pas satisfaisants.
 
@@ -10723,7 +10629,6 @@ Par ailleurs, le taux de pérennité (hors du régime du micro-entrepreneur) des
 [^68]: 68 Pacte pour la compétitivité de l’industrie française, novembre 2012. Cf. p. 31 : « Les raisons pour lesquelles les PME françaises grandissent trop rarement pour devenir de véritables ETI sont multiples : d’abord le manque de fonds propres, mais aussi les obstacles juridiques et fiscaux (fiscalité de la transmission d’entreprises et des plus-values, seuils fiscaux et sociaux multiples) ». 69 cf. recommandation n°4 du Conseil du 12 juillet 2016 recommandant à la France d’« approfondir la réforme des critères de taille réglementaires qui freinent la croissance des entreprises » (JOUE du 18.8.2016, p. C 299/118). Le rapport pays de février 2017 note qu’ « Aucun progrès n’a été fait pour ce qui est d’atténuer les effets sur les entreprises des seuils légaux liés à la taille. »
 
 <!-- p. 333 -->
-<!-- pied-page: 93 -->
 
 Une mesure sur cinq ans permettrait ainsi de protéger les entreprises dont la croissance est fragile et qui fluctuent autour d’un même seuil : elle garantirait que seules les entreprises qui ont durablement franchi un seuil soit contrainte à des obligations nouvelles. En même temps, pour celles qui ont un réel potentiel, elle lèverait l’anxiété et les freins psychologiques que les seuils génèrent dans l’esprit d’un chef d’entreprise. Elle leur donnerait aussi un délai pour consolider leur croissance avant de mettre en œuvre de nouveaux régimes juridiques.
 
@@ -10750,7 +10655,6 @@ Les différentes options qui étaient notamment ouvertes sont les suivantes :
 -un dispositif harmonisé sur la base des seuils d’effectif issus de la réforme du code du travail résultant de la loi n° 2017-1340 du 15 septembre 2017 d'habilitation à prendre par ordonnances les mesures pour le renforcement du dialogue social ; - un dispositif harmonisé sur le mode de calcul prévu par le code de la sécurité sociale et mis en œuvre dans le cadre de la déclaration sociale nominative ;
 
 <!-- p. 334 -->
-<!-- pied-page: 94 -->
 
 -un dispositif harmonisé sur la base des définitions données par la recommandation de la commission européenne du 6 mai 2003 concernant la définition des micro, petites et moyennes entreprises (notifiée sous le numéro C(2003) 1422).
 
@@ -10775,7 +10679,6 @@ Les dispositions envisagées prévoient une harmonisation à partir du mode de d
 [^70]: 70 L’article L. 133-5-3 du code de la sécurité sociale dispose que « tout employeur de personnel salarié ou assimilé adresse à un organisme désigné par décret une déclaration sociale nominative établissant pour chacun des salariés ou assimilés le lieu d'activité et les caractéristiques du contrat de travail, les montants des rémunérations, des cotisations et contributions sociales et la durée de travail retenus ou établis pour la paie de chaque mois, les dates de début et de fin de contrat, de suspension et de reprise du contrat de travail intervenant au cours de ce mois, ainsi que, le cas échéant, une régularisation au titre des données inexactes ou incomplètes transmises au cours des mois précédents ».
 
 <!-- p. 335 -->
-<!-- pied-page: 95 -->
 
 Les dispositions envisagées visent à reprendre les principales caractéristiques du mode de calcul prévu par le code de la sécurité sociale au sein d’un article législatif (nouvel article L. 130-1). L’effectif de l’entreprise correspondra à une moyenne appréciée sur l’année civile précédente. Demeurent au niveau réglementaire la détermination des catégories de personnes incluses dans cet effectif ainsi que les modalités de leur décompte. Les dispositions réglementaires actuellement en vigueur du code de la sécurité sociale seront toutefois modifiées pour que les mandataires sociaux du régime général ne soient plus pris en compte. Le mode de calcul ainsi retenu garantira la neutralité du statut de l’entreprise dans le décompte de l’effectif (les règles seraient les mêmes quelle que soit l’affiliation sociale du dirigeant) et correspondra à la règle habituellement retenue dans les autres législations (notamment code général des impôts, code du travail, code de commerce) pour cette catégorie.
 
@@ -10790,7 +10693,6 @@ Il est à noter que le code de la sécurité sociale s’appliquait déjà au se
 [^71]: 71 L’article R. 133-14 du code de la sécurité sociale dispose que la déclaration sociale nominative (DSN) permet de satisfaire « la déclaration des effectifs prévue au code de la sécurité sociale s'il a effectué chaque mois de l'année civile une déclaration sociale nominative pour tous ses salariés ».
 
 <!-- p. 336 -->
-<!-- pied-page: 96 -->
 
 Sont également créé s de nouveaux  articles L. 1231-7, L. 4228-1, L. 4461-1 et L. 4621-2 dans le code du travail pour que l’article L. 130-1 puisse s’appliquer aux seuils du code du travail de niveau réglementaire suivants :
 
@@ -10811,7 +10713,6 @@ Dans ce contexte, il est tout d’abord prévu de :
 - faire passer de « pas plus de dix » à « moins de onze salariés » le seuil en dessous duquel l’immatriculation au répertoire des métiers est obligatoire pour les activités artisanales (article 19 de la loi n° 96-603 du 5 juillet 1996 relative au développement et à la promotion du commerce et de l'artisanat) ;
 
 <!-- p. 337 -->
-<!-- pied-page: 97 -->
 
 - faire passer de « plus de cinquante » à « cinquante ou plus » le seuil relatif à l’exonération de cotisations sociales à la charge de l'employeur au titre des assurances sociales et des allocations familiales pour les salariés embauchés dans les zones de revitalisation rurale (article L. 131-4-2 du code de la sécurité sociale).
 
@@ -10834,7 +10735,6 @@ D’autres modifications ou regroupements de seuils pourront intervenir dans le 
 [^72]: 72 Source : Agence centrale des organismes de recouvrement (ACOSS), données 2017.
 
 <!-- p. 338 -->
-<!-- pied-page: 98 -->
 
 ##### 3.2.3 Pour la limitation des effets de seuils avec un mécanisme unifié
 
@@ -10861,7 +10761,6 @@ Enfin, il est proposé que le nouveau seuil de cinquante salariés pour le règl
 [^74]: 74 Circulaire Acoss n° 2008-002 du 02/01/2008, qui cite une réponse ministérielle de M. Sauvadet à une question écrite de l’Assemblée nationale publiée au J.O. le 12/01/1998, ou encore arrêt de la Cour de cassation 2e civ. 30-11-2017 n° 16-26.464 F-PB).
 
 <!-- p. 339 -->
-<!-- pied-page: 99 -->
 
 ##### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -10878,7 +10777,6 @@ Les dispositions envisagées à L. 130-1 du code de la sécurité sociale s’ap
 [^75]: 75 Le relèvement du seuil est prévu à vingt salariés dans le cadre du projet de loi pour un État au service d’une société de confiance.
 
 <!-- p. 340 -->
-<!-- pied-page: 100 -->
 
 -l’application d'un taux collectif pour les cotisations d'accident du travail et de maladie professionnelle aux entreprises employant moins de vingt salariés (article D. 242-6-2 du code de la sécurité sociale) ; - le seuil de cinquante salariés pour la détermination du taux du forfait social (article L. 137-16 du code de sécurité sociale) ; - l’exonération de cotisations sociales à la charge de l'employeur n’employant pas plus de cinquante salariés au titre des assurances sociales et des allocations familiales pour les salariés embauchés dans les zones de revitalisation rurale (article L. 131-4-2 du code de la sécurité sociale) ; - le versement mensuel obligatoire des cotisations sociales le 5 du mois (au lieu du 15) suivant la période de travail au titre de laquelle les cotisations sont dues par les employeurs d’au moins cinquante salariés (article R. 243-6 du code de la sécurité sociale) ; - l’application d’un taux collectif pour les cotisations d’accident du travail et de maladie professionnelle pour les départements du Haut-Rhin, du Bas-Rhin et de la Moselle pour les entreprises de moins de cinquante salariés (article D. 242-30 du code de la sécurité sociale) ; - l’application d'un taux mixte (collectif et individuel) aux entreprises employant moins de cent cinquante salariés pour le calcul des cotisations d'accident du travail et de maladie professionnelle (article D. 242-6-2 du code de la sécurité sociale et D. 242-30 du code de la sécurité sociale) ; - la majoration forfaitaire, sous conditions, du taux net collectif, dans la limite de 10% de la cotisation d’accident du travail et des maladies professionnelles pour les entreprises d’au moins dix, d’au moins vingt et d’au moins trente-cinq salariés dans les départements du Haut-Rhin, du Bas-Rhin et de la Moselle (article D. 242-35 du code de la sécurité sociale). - l’obligation pour l'entreprise employant au moins deux cent cinquante salariés de verser les cotisations afférentes à l'ensemble de ses établissements aux unions de recouvrement des cotisations de sécurité sociale et d'allocation familiale (articles R. 243-6-3, L. 213-1 et L. 752-1 du code de la sécurité sociale) ; Elles s’appliqueront également à une série de seuils prévus dans d’autres codes (voir point 3.2.1).
 
@@ -10889,7 +10787,6 @@ Les dispositions envisagées ne modifient pas la législation nationale lorsque 
 Par ailleurs, les dispositions envisagées ne constituent pas une aide d’Etat, au sens de l’article 107 du traité sur le fonctionnement de l’Union européenne.
 
 <!-- p. 341 -->
-<!-- pied-page: 101 -->
 
 Les mesures envisagées ne constituent pas des dérogations à l’économie générale du système de référence et ne peuvent donc être regardées comme des mesures sélectives.
 
@@ -10916,7 +10813,6 @@ Des mesures comportant un élément de spécificité (mesures dérogatoires) peu
 [^79]: 79 CJCE, 2 juillet 1974, Italie c/Commisison, aff. 173/73 et TPICE 18 septembre 1995, Tiercé Ladbroke c/Commission, aff. T-471/93.
 
 <!-- p. 342 -->
-<!-- pied-page: 102 -->
 
 Le seuil d’effectifs a fait l’objet de diverses modifications, en 2008 pour lisser l’effet de seuil des entreprises atteignant ou dépassant le seuil, puis en 2015. Depuis cette date, l’ensemble des entreprises sont assujetties à une seule cotisation. La contribution au FNAL est due par tous les employeurs, quelle que soit la taille de l’entreprise. En revanche, le taux varie selon le nombre de salariés et l’activité de l’entreprise :
 
@@ -10933,7 +10829,6 @@ A cet égard, l’avocat général Darmon écrivait dans ses conclusions mention
 Le taux est appliqué au montant total des rémunérations imposables (salaires, cotisations salariales, primes, gratifications, indemnités, etc.) et avantages en nature versé au personnel au cours de l'année N-1, correspondant à la base de calcul des cotisations de sécurité sociale.
 
 <!-- p. 343 -->
-<!-- pied-page: 103 -->
 
 Depuis la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l'exclusion, le seuil d’effectif fait l’objet d’un dispositif de lissage sur six ans.
 
@@ -10956,7 +10851,6 @@ Les dispositions envisagées relèvent de vingt à cinquante salariés le seuil 
 [^81]: 81 Voir en ce sens CJCE, C-72/91 et C-73/91, Sloman Neptun Schiffahrts AG, pt. 21
 
 <!-- p. 344 -->
-<!-- pied-page: 104 -->
 
 À ce titre, ces mesures sont susceptibles d’occasionner des effets positifs sur l’emploi et l’activité. Ces effets se manifestent à travers plusieurs canaux. D’une part, il existe une relation négative entre le coût du travail et l’emploi mise en évidence par la littérature économique82. Ainsi, les entreprises sont encouragées à embaucher davantage de salariés, entraînant des effets favorables sur l’activité via une hausse de pouvoir d’achat des ménages. D’autre part, la baisse du coût du travail améliore la compétitivité-coût de l’économie française vis-à-vis des autres pays, ce qui stimule les exportations, donc l’activité et l’emploi.
 
@@ -10977,14 +10871,12 @@ Il s’applique déjà tout d’abord à la plupart des seuils existant dans le 
 [^84]: 84 Le relèvement du seuil est prévu à vingt salariés dans le cadre du projet de loi pour un État au service d’une société de confiance.
 
 <!-- p. 345 -->
-<!-- pied-page: 105 -->
 
 -l’application d'une déduction de cotisations patronales sur les heures supplémentaires pour les entreprises de moins de vingt salariés (article L. 241-18 du code de la sécurité sociale) ; - la réduction générale renforcée sur les bas salaires jusqu'à 1,6 SMIC pour les entreprises employant moins de cinquante salariés (articles L. 834-1, L. 241-13 et D. 241-7 du code de la sécurité sociale) ; - l’application d’un taux réduit pour la participation au fonds national d’aide au logement (FNAL) aux entreprises employant moins de cinquante salariés (article L. 834-1 du code de sécurité sociale) ; - l’application d'un taux collectif pour les cotisations d'accident du travail et de maladie professionnelle aux entreprises employant moins de vingt salariés (article D. 242-6-2 du code de la sécurité sociale) ; - l’exonération de cotisations sociales à la charge de l'employeur n’employant pas plus de cinquante salariés au titre des assurances sociales et des allocations familiales pour les salariés embauchés dans les zones de revitalisation rurale (article L. 131-4-2 du code de la sécurité sociale) ; - le versement mensuel obligatoire des cotisations sociales le 5 du mois (au lieu du 15) suivant la période de travail au titre de laquelle les cotisations sont dues par les employeurs d’au moins cinquante salariés (article R. 243-6 du code de la sécurité sociale) ; - l’application d’un taux collectif pour les cotisations d’accident du travail et de maladie professionnelle pour les départements du Haut-Rhin, du Bas-Rhin et de la Moselle pour les entreprises de moins de cinquante salariés (article D. 242-30 du code de la sécurité sociale) ; - l’application d'un taux mixte (collectif et individuel) aux entreprises employant moins de cent cinquante salariés pour le calcul des cotisations d'accident du travail et de maladie professionnelle (article D. 242-6-2 du code de la sécurité sociale et D. 242-30 du code de la sécurité sociale) ; - la majoration forfaitaire, sous conditions, du taux net collectif, dans la limite de 10% de la cotisation d’accident du travail et des maladies professionnelles pour les entreprises d’au moins dix, d’au moins vingt et d’au moins trente-cinq  salariés dans les départements du Haut-Rhin, du Bas-Rhin et de la Moselle (article D. 242-35 du code de la sécurité sociale) ; - l’obligation pour l'entreprise employant au moins deux cent cinquante salariés de verser les cotisations afférentes à l'ensemble de ses établissements aux unions de recouvrement des cotisations de sécurité sociale et d'allocation familiale (articles R. 243-6-3, L. 213-1 et L. 752-1 du code de la sécurité sociale) ; Il s’applique déjà à certains seuils en dehors du code de la sécurité sociale. Sont concernés :
 
 -l’assujettissement au versement de transport à partir du seuil de onze salariés (article s L. 2333-64 et 2531-2 du code général des collectivités territoriales) ; - la participation de l’employeur à l’effort de construction (article L. 313-1 du code de la construction et de l’habitat).
 
 <!-- p. 346 -->
-<!-- pied-page: 106 -->
 
 Le seul élément qui sera modifié pour l’ensemble de ces régimes auxquels le mode de décompte de la sécurité sociale s’applique déjà sera le retrait des effectifs pris en compte des mandataires sociaux du régime général.
 
@@ -11005,7 +10897,6 @@ En toute hypothèse, l’évolution sera favorable pour l’entreprise car elle 
 [^86]: 86 Même si des disparités peuvent être mises en exergue : ainsi, la durée moyenne s’élève à 5,8 semaines dans la fabrication de matériel et de transport (source : DARES, « L’emploi intérimaire au 4ème trimestre 2017).
 
 <!-- p. 347 -->
-<!-- pied-page: 107 -->
 
 En outre, les relèvements de seuils permettront d’alléger les obligations de nombreuses entreprises.
 
@@ -11030,7 +10921,6 @@ La petite taille des PME, leur jeune âge et/ou leur caractère innovant peuvent
 87L. Garicano, Cl. Lelarge et J. Van Reenen, Firm Size Distortions and the Productivité Distribution : Evidence from France (2016).
 
 <!-- p. 348 -->
-<!-- pied-page: 108 -->
 
 peut décourager l’embauche ou, a minima, les efforts de formation de l’entreprise. En outre, le risque de cessation d’activité plus important pour les PME, conduisant à un risque de perte d’emploi du salarié plus élevé, réduit encore leur attractivité ; - l’accès aux financements externes. Les risques de défaillance plus élevés pour les PME, ainsi que leur moindre capacité à mobiliser du collatéral (surtout pour les PME disposant de peu d’actifs matériels) peuvent aussi rendre plus difficile leur accès au financement ; - les coûts administratifs représentent une part plus élevée des charges pour les PME, dans la mesure où ils incluent un coût fixe (par exemple, remplir un formulaire fiscal représente le même coût quel que soit le montant déclaré) et où les grandes entreprises peuvent bénéficier d’économies d’échelle en spécialisant certains salariés.
 
@@ -11042,9 +10932,9 @@ Ces défaillances de marché justifient certains régimes spécifiques pour les 
 |  | 10-19 salariés | 20-49 50-99 100-249 250 salariés Total salariés salariés salariés et plus |
 | --- | --- | --- |
 | Ensemble Cessations Taux | 124 851 3 763 3,0% | 57 828 14 730 9 266 4 972 211 647 1 401 287 133 54 5 638 2,4% 1,9% 1,4% 1,1% 2,7% |
-<!-- /tableau -->
 
-Source : BPCE publications 2017, correspondant aux cessations de l’année 2014.
+- **Source** : BPCE publications 2017, correspondant aux cessations de l’année 2014.
+<!-- /tableau -->
 
 Pour contrer les effets pervers des effets de seuils, des dispositifs complexes de gel et/ou de lissage ont vu le jour mais dans certains cas uniquement.
 
@@ -11053,7 +10943,6 @@ Les mesures prévues dans ce projet de loi créent une nouvelle règle de franch
 [^88]: 88 Selon les Bordereaux récapitulatifs de cotisations, publiés par l’Acoss.
 
 <!-- p. 349 -->
-<!-- pied-page: 109 -->
 
 ##### 4.2.3 Impacts budgétaires
 
@@ -11070,7 +10959,6 @@ Concernant le nouveau dispositif visant à atténuer le passage des seuils, l’
 [^90]: 90 Outre le gain en lisibilité pour les entreprises, qui diminuera leur coût de gestion, le nouveau dispositif est plus avantageux financièrement pour les entreprises. En allégeant le coût du travail, cette mesure fait gagner en compétitivité et renforce la demande de travail des entreprises.
 
 <!-- p. 350 -->
-<!-- pied-page: 110 -->
 
 <!-- tableau id=p350-t073 pages=350 -->
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 et suivantes |
@@ -11079,9 +10967,9 @@ Concernant le nouveau dispositif visant à atténuer le passage des seuils, l’
 | PEEC (effort construction) | 0 | 0 | 0 | -5 | -10 | -10 |
 | FNAL (allocation logement) | -15 | -30 | -50 | -65 | -80 | -80 |
 | TOTAL | -15 | -30 | -50 | -85 | -135 | -120 |
-<!-- /tableau -->
 
-Source : DG Trésor, 2018. Note de lecture : les données sont exprimées en M€ en année pleine, en écart par rapport au coût des dispositifs existants.
+- **Source** : DG Trésor, 2018. Note de lecture : les données sont exprimées en M€ en année pleine, en écart par rapport au coût des dispositifs existants.
+<!-- /tableau -->
 
 ##### 4.3. IMPACTS SUR LES COLLECTIVITÉS TERRITORIALES
 
@@ -11100,7 +10988,6 @@ Aux fins de simplification, il est prévu l’application du nouvel article L. 1
 [^91]: 91 Ce taux est estimé en rapportant la recette de versement transport (8,5 Md€ en 2017, d’après les prévisions de la comptabilité nationale) à l’ensemble de la masse salariale des employeurs privés et publics (770 Md€ en 2017, selon les DADS 2015 vieillies pour représenter l’année 2017).
 
 <!-- p. 351 -->
-<!-- pied-page: 111 -->
 
 Ces mesures sont complémentaires de celles en cours d’élaboration dans le cadre du projet de loi  pour la liberté de choisir son avenir professionnel
 
@@ -11125,7 +11012,6 @@ Enfin, en application de l’article L. 200-3 du code de la sécurité sociale, 
 [^95]: 95 L’article L. 4641-1 du code du travail prévoit que le Conseil d’orientation des conditions de travail est consulté sur les projets de textes législatifs et réglementaires concernant en matière de santé et sécurité au travail et d’amélioration des conditions de travail.
 
 <!-- p. 352 -->
-<!-- pied-page: 112 -->
 
 ##### 5.1.2 Consultations facultatives
 
@@ -11146,7 +11032,6 @@ Sont également exclues du champ d’application de cette règle les entreprises
 -l’assujettissement au versement de transport, à partir de onze salariés (articles L. 2531-2 et L. 2333-64 du code général des collectivités territoriales) ; - la participation à l’effort de construction, à partir de vingt salariés (article L.313-2 du code de construction et de l’habitation) ; - le non-assujettissement des employeurs occupant moins de dix salariés au forfait social dû sur la prévoyance (article L. 137-15 du code de la sécurité sociale) ; - la déduction forfaitaire applicable en matière de cotisations sociales dues au titre des heures supplémentaires dans les entreprises employant moins de vingt salariés (article L. 241-18 du code de sécurité sociale) ;
 
 <!-- p. 353 -->
-<!-- pied-page: 113 -->
 
 -le taux réduit et l’assiette minorée de la contribution au fonds national d’aide au logement (FNAL) pour les employeurs occupant moins de vingt salariés (article L. 834-1 du code de sécurité sociale).
 
@@ -11165,7 +11050,6 @@ L’article L. 225-115 du code de commerce s’applique en Guadeloupe, en Guyane
 Les articles L. 411-1 et L. 411-9 du code de tourisme s’appliquent en Guyane et en Guadeloupe, en Martinique, à Mayotte et à La Réunion, ainsi qu’à Saint-Pierre-et-Miquelon. Ils s’appliquent également à Saint-Barthélemy et à Saint-Martin, s’agissant de dispositions en matière de droit de la sécurité sociale. Ils ne s'appliquent pas en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna et dans les Terres australes et antarctiques françaises.
 
 <!-- p. 354 -->
-<!-- pied-page: 114 -->
 
 L’article L. 2333-64 du code général des collectivités territoriales s’applique en Guadeloupe, en Guyane, en Martinique, à Mayotte et à La Réunion. Il s’applique à Saint-Pierre-et-Miquelon, mais n’est pas applicable à Saint-Barthélemy et à Saint-Martin. Il n’est pas applicable en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna et dans les Terres australes et antarctiques françaises.
 
@@ -11184,7 +11068,6 @@ En effet, les dispositions envisagées nécessitent notamment les modifications 
 -la réécriture de l’article R. 130-1, compte tenu de la création de l’article L. 130-1 du code de la sécurité sociale ; - l’abrogation de l’article 8 du décret n° 98-247 du 2 avril 1998 relatif à la qualification artisanale et au répertoire des métiers qui prévoit un mode de calcul des effectifs fondé sur le code du travail ; - la modification de l’article R. 3262-20 du code du travail relatif à l’émission de titres-restaurant par l’employeur lui-même compte tenu de la modification de l’article L. 3262-2 du code du travail ; - l’abrogation des articles R. 121-3 et R. 121-4 du code de commerce qui régissent le seuil d’effectif pour le conjoint collaborateur du gérant associé unique ou du gérant associé majoritaire d'une société à responsabilité limitée ou d'une société d'exercice libéral à responsabilité limitée ; - la modification des articles D. 2531-9 et D. 2333-91 du code général des collectivités territoriales pour tenir compte du renvoi à l’article L. 130-1 du code de la sécurité sociale aux articles L. 2333-64 et L. 2531-2 modifiés ;
 
 <!-- p. 355 -->
-<!-- pied-page: 115 -->
 
 -la modification de l’article R. 1321-5 du code du travail, compte tenu des modifications intervenues à l’article L. 1311-2 du code du travail concernant l’obligation d’un règlement intérieur ; - l’abrogation de l’article R.* 313-1 du code de la construction et de l’habitat du fait du renvoi à l’article L. 130-1 du code de la sécurité sociale par l’article L. 313-1 modifié. la modification du code du travail pour l’application des nouveaux articles L. 1231-7, L. 4228-1, L. 4461-1 et L. 4621-2 du code du travail afin que l’article L. 130-1 du code de la sécurité sociale puisse s’appliquer à certains seuils du code du travail de niveau réglementaire.
 
@@ -11193,7 +11076,6 @@ Des dispositions réglementaires pourront également renvoyer à cet article L. 
 Des dispositions réglementaires pourront également prévoir les modalités d’application de certaines dispositions de l’article L. 130-1 du code de la sécurité sociale aux seuils d’effectif du code de commerce.
 
 <!-- p. 356 -->
-<!-- pied-page: 116 -->
 
 ### Article 7 relatif à l’adaptation de la gouvernance de Business France dans le cadre de la réforme du dispositif d'accompagnement à l'export
 
@@ -11212,7 +11094,6 @@ Dans ce contexte, il est apparu nécessaire de revoir et d’adapter les outils 
 La gouvernance de Business France est actuellement prévue par le II de l’article 50 de la loi n° 2003-721 du 1er août 2003 modifiée pour l'initiative économique, qui dispose que : « Par dérogation à l'article 5 de la loi n° 83-675 du 26 juillet 198396 relative à la démocratisation du secteur public, le conseil d'administration de l'agence est composé :
 
 <!-- p. 357 -->
-<!-- pied-page: 117 -->
 
 « 1° D'un député et d'un sénateur ; « 2° De représentants de l'Etat ; « 3° De représentants des régions ; « 4° De représentants des organisations professionnelles et des réseaux consulaires ; « 5° De personnalités qualifiées en matière de développement économique international ; « 6° De représentants du personnel élus dans les conditions prévues au chapitre II du titre II de la loi du 26 juillet 1983 mentionnée ci-dessus. »
 
@@ -11229,7 +11110,6 @@ Le conseil d'administration (CA) comporte ainsi actuellement six catégories dif
 96L’article 5 de la loi n° 83-675 du 26 juillet 1983 ne comporte en effet que 3 catégories de membres : « Le conseil d'administration ou de surveillance comprend : 1° des représentants de l'Etat nommés par décret ; 2° des personnalités choisies, soit en raison de leur compétence technique, scientifique ou technologique, soit en raison de leur connaissance des aspects régionaux, départementaux ou locaux des activités en cause, soit en raison de leur connaissance des activités publiques et privées concernées par l'activité de l'entreprise, soit en raison de leur connaissance des problématiques liées à l'innovation et au développement d'entreprises innovantes, soit en raison de leur qualité de représentants des consommateurs ou des usagers, nommées par décret pris, le cas échéant, après consultation d'organismes représentatifs desdites activités ; 3° des représentants des salariés, élus dans les conditions prévues au chapitre II. Le nombre des représentants de chacune de ces catégories est déterminé par décret, le nombre de représentants des salariés devant être égal au moins au tiers du nombre des membres du conseil d'administration ou du conseil de surveillance. Dans les conseils d'administration ou de surveillance des entreprises publiques mentionnées au présent article et qui sont chargés d'une mission de service public, au moins une des personnalités désignées en application du 2° du présent article doit être choisie parmi les représentants des consommateurs ou des usagers.
 
 <!-- p. 358 -->
-<!-- pied-page: 118 -->
 
 Cette modification normative s’accompagnera d’autre part d’une réforme de la gouvernance de l’ensemble de l’écosystème export. Il est ainsi proposé de confier le pilotage de la réforme qui va s’engager à la demande du Gouvernement, selon une approche partenariale réunissant Business France, les CCI, les délégataires de la mission de service public à l’étranger, et les régions à une instance ad hoc, constituée à cette fin et réunissant l’ensemble des parties prenantes à sa mise en œuvre. L’institution de cette instance n’implique aucune modification législative.
 
@@ -11250,7 +11130,6 @@ CA au niveau de la loi. Il est ainsi proposé de supprimer les parlementaires et
 Pour resserrer la composition du CA, il est nécessaire à la fois de réduire le nombre de catégories (par la loi) et le nombre de représentants par catégorie (par le décret). Les deux mesures sont complémentaires.
 
 <!-- p. 359 -->
-<!-- pied-page: 119 -->
 
 ##### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -11275,7 +11154,6 @@ Les Régions resteront membres du CA de Business France. Cependant leur poids, d
 Le resserrement de la composition du CA ne devrait pas engendrer de gain considérable compte tenu du fait que, selon le dernier alinéa de l’article 7 du décret 2014-1571 « Le président, le vice-président et les autres membres du conseil d'administration exercent leurs fonctions à titre gratuit. Ils bénéficient du remboursement de leurs frais dans les conditions prévues par la réglementation applicable aux fonctionnaires de l'Etat. »
 
 <!-- p. 360 -->
-<!-- pied-page: 120 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -11336,7 +11214,6 @@ Les périodes de soldes s’appliquent au commerce physique, sur internet et à 
 Le poids des soldes sur le chiffre d’affaires des commerçants est variable selon le secteur d’activité. Si les soldes représentent moins de 5 % des ventes dans les secteurs du jardinage, du bricolage et du jouet, ils pèsent 21 % dans le chiffre d’affaires du secteur de l’habillement, avec des disparités selon les circuits de distribution. En outre, les soldes représentent aussi une part importante du chiffre d’affaires des secteurs du meuble et de l’électroménager (20 à 25 %). Il convient de souligner que le secteur de l’habillement, qui représente plus de 70 % des achats des consommateurs, est particulièrement sensible aux soldes. Les marchés français de l’habillement et du meuble ont représenté respectivement des chiffres d’affaires d’environ 30 et 9,5 milliards d’euros en 201697. Par ailleurs, selon l’Institut français de la mode, la part des soldes dans la consommation d’habillement, stable en 2016, a chuté de 7,1 % en 2017, tandis que celle des promotions a crû de 5,1 %98.
 
 <!-- p. 362 -->
-<!-- pied-page: 122 -->
 
 La loi n°2008-776 du 4 août 2008 de modernisation de l’économie avait institué une période complémentaire de soldes, en plus des deux périodes existantes qui s’étalaient précédemment chacune sur quatre semaines. Cette période complémentaire de soldes, appelée « soldes flottants », à l’initiative libre des commerçants, était d’une durée maximale de deux semaines, fractionnable en deux périodes d’une semaine. Toutefois, ces soldes flottants n’ont pas eu d’impact sur le niveau des ventes (à la hausse). En outre, après 2009, on a observé en pratique un mouvement de rattachement des soldes flottants aux soldes saisonniers pour allonger ces deux périodes classiques et bénéficier d’effets organisationnels. Ces constats ont conduit à la suppression du régime des soldes flottants par la loi n°2014-626 du 18 juin 2014 relative à l’artisanat, au commerce et aux très petites entreprises. Cette dernière a, en outre, modifié la durée des périodes de soldes pour les porter de quatre à six semaines chacune.
 
@@ -11345,7 +11222,7 @@ Or la pratique des ventes-privées qui commencent avant la date officielle des s
 ##### 1.2. ELÉMENTS DE DROIT COMPARÉ
 
 <!-- tableau id=p362-t459 pages=362 -->
-S’il n’existe pas de réglementation européenne commune pour les soldes, les pratiques des différents pays d’Europe en la matière sont récapitulées dans le tableau ci-après :
+- **Titre** : S’il n’existe pas de réglementation européenne commune pour les soldes, les pratiques des différents pays d’Europe en la matière sont récapitulées dans le tableau ci-après :
 
 | Pays | Dates des soldes |
 | --- | --- |
@@ -11362,7 +11239,6 @@ https://www.entreprises.gouv.fr/files/files/directions_services/secteurs-profess
 [^98]: 98 Source : Journal du Textile n° 2360 du 12 décembre 2017, page 6.
 
 <!-- p. 363 -->
-<!-- pied-page: 123 -->
 
 <!-- tableau id=p363-t074 pages=363-364 -->
 | Pays | Dates des soldes |
@@ -11451,12 +11327,10 @@ https://www.entreprises.gouv.fr/files/files/directions_services/secteurs-profess
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- pied-page: 124 -->
 
 Source : Toute l’Europe, https://www.touteleurope.eu/actualite/les-soldes-en-europe.html
 
 <!-- p. 365 -->
-<!-- pied-page: 125 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -11485,7 +11359,6 @@ La présente disposition modifie l’article L. 310-3 du code du commerce et pr�
 Les deux premiers alinéas du I de l’article L.310-3 du code de commerce devront être modifiés.
 
 <!-- p. 366 -->
-<!-- pied-page: 126 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -11514,7 +11387,6 @@ https://www.entreprises.gouv.fr/files/files/directions_services/secteurs-profess
 [^99]: 99 Source : Rapport de concertation sur les soldes d’Octobre 2017
 
 <!-- p. 367 -->
-<!-- pied-page: 127 -->
 
 ##### 4.5. IMPACTS SUR LES PARTICULIERS
 
@@ -11563,7 +11435,6 @@ L’article 34 de la directive impose en revanche aux « entités d’intérêt 
 Les commissaires aux comptes certifient, en justifiant de leurs appréciations, que les comptes annuels sont réguliers et sincères et donnent une image fidèle du résultat des opérations de l'exercice écoulé ainsi que de la situation financière et du patrimoine de la personne ou de l'entité à la fin de cet exercice. Lorsqu'une personne ou une entité établit des comptes consolidés, les commissaires aux comptes certifient, en justifiant de leurs appréciations, que les comptes consolidés sont réguliers et sincères et donnent une image fidèle du patrimoine, de la situation financière ainsi que du résultat de l'ensemble constitué par les personnes et entités comprises dans la consolidation.
 
 <!-- p. 370 -->
-<!-- pied-page: 130 -->
 
 Les commissaires aux comptes ont pour mission permanente, à l'exclusion de toute immixtion dans la gestion, de vérifier les valeurs et les documents comptables de la personne ou de l'entité dont ils sont chargés de certifier les comptes et de contrôler la conformité de sa comptabilité aux règles en vigueur. Ils vérifient également la sincérité et la concordance avec les comptes annuels des informations données dans le rapport de gestion du conseil d'administration, du directoire ou de tout organe de direction, et dans les documents adressés aux actionnaires ou associés sur la situation financière et les comptes annuels. Ils attestent spécialement l'exactitude et la sincérité des informations relatives aux rémunérations et aux avantages de toute nature versés à chaque mandataire social.
 
@@ -11576,7 +11447,6 @@ Modifiant en profondeur le cadre européen de l’activité de commissariat aux 
 i) la rotation obligatoire des cabinets d’audit tous les 10 ans avec une possibilité d’extension jusqu’à 20 ans en cas de mise en œuvre d’un appel d’offres et jusqu’à 24 ans en cas de co-commissariat aux comptes (système en vigueur en France) ; ii) l’interdiction pour l’auditeur d’une société de fournir à celle-ci certains services non audit (notamment services de conseil) ; iii) la limitation des honoraires perçus par les cabinets pour la fourniture des services non audit autorisés (70% du total des honoraires) ; iv) le renforcement de la coordination entre les superviseurs nationaux d’audit au sein d’une nouvelle instance (comité européen des superviseurs d’audit – CEAOB) ; v) la possibilité d’introduire des normes internationales d’audit (ISA – International standards on auditing) dans l’ordre juridique communautaire.
 
 <!-- p. 371 -->
-<!-- pied-page: 131 -->
 
 D’après le rapport de la mission de l’inspection générale des finances (IGF) sur la certification légale des comptes des petites entreprises françaises101, 260 000 mandats de certification légale des comptes sont détenus en France par 9 600 commissaires aux comptes (sur les 13 000 inscrits au registre), pour un montant d’honoraires total de 2,5 Mds€. Les entreprises commerciales représentent 80 % de ces mandats (208 000 mandats).
 
@@ -11593,16 +11463,13 @@ Ces difficultés ne se posent pas pour les sociétés qui établissent des compt
 [^102]: 102 ou CA HT
 
 <!-- p. 372 -->
-<!-- pied-page: 132 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
 Les seuils à compter desquels la certification légale est obligatoire (cf. supra) se trouvent sous les seuils de certification légale obligatoire du droit européen. Par ailleurs, ces seuils varient en France, selon les formes sociales.
 
-##### Comparaison des seuils France / Union européenne :
-
 <!-- tableau id=p372-t157 pages=372 -->
-Comparaison des seuils France / Union européenne :
+- **Titre** : Comparaison des seuils France / Union européenne :
 
 | Forme sociale | Seuils nationaux |  | Seuils de la directive |
 | --- | --- | --- | --- |
@@ -11627,7 +11494,6 @@ Une étude réalisée par la Federation of European Accountants, Audit exemption
 [^105]: 105 i.e. Deloitte, EY (Ernst & Young), KMPG et PwC (PricewaterhouseCoopers)
 
 <!-- p. 373 -->
-<!-- pied-page: 133 -->
 
 <!-- tableau id=p373-t073 pages=373 -->
 | Pays | Total du Bilan (€) | Chiffre d’affaires | Nombre d’employés |
@@ -11659,7 +11525,6 @@ Une mesure de rehaussement des seuils à compter desquels la certification léga
 [^106]: 106 Rapport n° 2017-M-088, mars 2018
 
 <!-- p. 374 -->
-<!-- pied-page: 134 -->
 
 ##### 2.2. OBJECTIFS POURSUIVIS
 
@@ -11682,7 +11547,6 @@ L’introduction de seuils pour les SA et SCA (associée à l’alignement par d
 L’option étudiée et retenue  consiste en la création d’un audit de groupe, pour les ensembles échappant à l’exigence de certification légale des comptes. Il s’agirait alors qu’il soit procédé à la certification légale des comptes de la société-mère. En effet, l’exception à l’obligation d’établir des comptes consolidés peut permettre, pour des groupes de petite taille, d’échapper assez largement à l’obligation de faire certifier leurs comptes en filialisant leurs activités au sein de sociétés n’excédant pas les seuils de désignation. Des ensembles relativement importants, en termes de volume d’activité et d’emploi salarié, peuvent ainsi éviter toute intervention d’un commissaire aux comptes. Le rehaussement des seuils au niveau individuel aura pour effet de favoriser ce phénomène.
 
 <!-- p. 375 -->
-<!-- pied-page: 135 -->
 
 ##### Certification des comptes des EIP
 
@@ -11707,7 +11571,6 @@ L’introduction d’un seuil à partir duquel le commissaire aux comptes interv
 Les modifications du code de commerce, mesures de coordination incluses, portent sur les articles suivants : L. 225-7, L. 225-16, L. 225-26, L. 225-73, L. 225-100, L. 225-40, L.225-40-1, L.225-88-1, L. 225-135, L. 225-42, L. 225-90, L. 225-88, L. 225-115, L. 225-136, L. 225-138, L. 225-146, L. 225-177, L.225-197-1, L. 225-204, L. 225-209-2, L. 225-218, L. 225-231, L. 225-232, L. 225-235, L. 225-244, L. 226-6, L. 226-9, L.226-10-1, L. 227-9-1, L.
 
 <!-- p. 376 -->
-<!-- pied-page: 136 -->
 
 228-19, L.232-3, L. 232-19, L. 232-23, , L. 823-12-1, L. 950-1. En outre, deux nouveaux articles après l’article L. 823-2. Par ailleurs, un décret devra être pris pour fixer les seuils dont le principe sera prévu par la loi.
 
@@ -11732,7 +11595,6 @@ Le montant des honoraires est, pour ces petites entreprises, proportionnellement
 [^107]: 107 IGF, La certification légale des comptes des petites entreprises françaises, n° 2017-M-088, mars 2018.
 
 <!-- p. 377 -->
-<!-- pied-page: 137 -->
 
 L’impact d’une mesure d’harmonisation et de relèvement des seuils sera important pour les petites entreprises (~600 M€ d’après la mission IGF). Cela, d’autant qu’elle n’empêcherait pas de recourir aux services d’un expert-comptable lorsqu’un audit des comptes serait jugé nécessaire par l’une des parties prenantes, notamment à l’occasion de certains événements importants de la vie de l’entreprise, comme une demande de financement, une opération d’acquisition ou de cession, ou de désigner volontairement un commissaire aux comptes pour un mandat de certification de six exercices.
 
@@ -11747,7 +11609,6 @@ http://www.igf.finances.gouv.fr/files/live/sites/igf/files/contributed/IGF%20int
 [^108]: 108 La CNCC conteste ces chiffres. Elle estime que 153 828 mandats sur les 196 390 mandats dans des sociétés commerciales seraient amenés à disparaître, soit 78 % des mandats concernant les sociétés commerciales. La CNCC considère également que l’IGF sous-estime la perte de chiffre d’affaires pour la profession, qu’elle évalue à 881 millions d’euros, soit 35% du chiffre d’affaires total de la profession. L’annexe III du rapport de l’IGF explique les retraitements des statistiques fournies par la CNCC que la mission a dû effectuer. S’agissant du nombre de mandats, l’IGF a exclu les mandats ne donnant pas lieu à un rapport de certification, les mandats concernant les entités d’intérêt public, ainsi que les mandats concernant plusieurs fois la même entreprise (situation s’expliquant par la présence d’un co-commissariat aux comptes). De même, les honoraires de certification ont dû être retraités, en raison d’erreur sur certains mandat (un mandat avec des honoraires d’1,8Md€, 2 mandats avec une durée certifications supérieure à 10 000 h)
 
 <!-- p. 378 -->
-<!-- pied-page: 138 -->
 
 Toutefois, la réduction de chiffre d’affaires pour les commissaires aux comptes ne serait d’après l’inspection générale des finances pas de cet ordre de grandeur, car plusieurs autres effets interviendront, tant en volume qu’en prix, qu’il est impossible d’anticiper, même approximativement.
 
@@ -11768,7 +11629,6 @@ Le rehaussement de seuils va provoquer une perte d’activité pour la professio
 Dans un livre blanc communiqué le 23 mars 2018, la CNCC estime que 4000 professionnels exerçant 75 à 100% de leurs mandats auprès de petites entreprises (parmi ceux- ci, 500 environ exercent la totalité de leurs mandats auprès de petites entreprises) seraient menacés de disparition. En ce qui concerne leurs collaborateurs, l’estimation faite par la CNCC est une disparition de 6300 emplois en équivalent temps plein. La CNCC n’a pas, à ce stade, fourni d’informations sur la proportion de ces professionnels qui n’exercerait que des fonctions de commissaires aux comptes.
 
 <!-- p. 379 -->
-<!-- pied-page: 139 -->
 
 Cependant, la fin de l’obligation de certification des comptes pour les petites entreprises pourrait avoir une incidence sur le travail de l’expert-comptable. Selon certains experts, cette situation pourrait accroître les tâches et les responsabilités de l’expert-comptable. L’étendue de ce report ne peut toutefois être anticipée.
 
@@ -11793,7 +11653,6 @@ Les dispositions s'appliquent à compter du premier exercice ouvert postérieure
 Le présent article s’applique dans l’ensemble du territoire national. L’extension de l’ensemble des dispositions modifiées ou créées dans le code de commerce par l’article 9 figure à l’article 71 bisqui procède à une modification de l’article L.950-1 du code de commerce.
 
 <!-- p. 380 -->
-<!-- pied-page: 140 -->
 
 ##### 5.2.3 Textes d’application
 
@@ -11826,7 +11685,6 @@ L'ordonnance n° 45-2138 du 19 septembre 1945 susmentionnée définit les struct
 [^113]: 113 TC, 13 février 1984, Cordier, n° 02314.
 
 <!-- p. 382 -->
-<!-- pied-page: 142 -->
 
 Le conseil supérieur de l’ordre des experts-comptables doit vérifier le respect par les professionnels de leurs obligations dont celles en matière de lutte contre le financement du terrorisme et le blanchiment d’argent. Il assure le fonctionnement régulier des divers organismes de l'ordre, coordonne l'activité des conseils régionaux de l’ordre des experts-comptables. Le conseil supérieur organise la formation et le perfectionnement professionnel des membres de l'ordre. Le conseil supérieur est composé de 69 membres, dont 23 présidents de conseils régionaux et 46 membres élus par les conseils régionaux selon un mode de scrutin indirect. Lors des élections ordinales, organisées tous les 4 ans, les experts-comptables élisent leurs représentants parmi leurs pairs. L’article 1er de l’ordonnance confère à l’ordre des experts-comptables la personnalité civile. L'article 39 de l'ordonnance de 1945 susmentionnée précise que les conseils régionaux ont l'exercice des droits de la personnalité morale.
 
@@ -11841,7 +11699,6 @@ Le nombre de conseils régionaux passerait ainsi de 23 à 16 et le nombre d'élu
 [^114]: 114 Il est précisé que, dans les circonscriptions ordinales de Guyane et de Mayotte, les missions des CROEC sont exercées par des comités départementaux de l’ordre des experts-comptables (CDOEC).
 
 <!-- p. 383 -->
-<!-- pied-page: 143 -->
 
 <!-- tableau id=p383-t084 pages=383 -->
 | CROEC impactés par la réforme territoriale | CROEC impactés par la réforme territoriale |
@@ -11873,7 +11730,6 @@ La dissolution d’une personne morale telle qu’un conseil régional de l’or
 De plus, certaines règles relatives à la composition, aux modalités de l'élection et au fonctionnement du conseil supérieur de l'ordre des experts-comptables et des conseils régionaux sont prévues dans l'ordonnance du 19 septembre 1945 alors même que l’article 34 de la Constitution ne prévoit pas expressément que les règles applicables à l’organisation des ordres professionnels relèvent du domaine de la loi. Dans un souci de rationalisation, il convient désormais d’aligner l’organisation du cadre juridique applicable aux professionnels de l’expertise comptable sur celui, prévu par voie réglementaire, applicable à de nombreuses professions réglementées. Ainsi, s'agissant des notaires, des huissiers de justice, des médecins, des chirurgiens-dentistes et des sages-femmes, la loi se contente d'énumérer les instances ordinales de ces professions et procède à un renvoi vers un décret pour en déterminer la composition et les modalités d'élection. Concernant les commissaires aux comptes, le régime électoral de la compagnie nationale est prévu par décret.
 
 <!-- p. 384 -->
-<!-- pied-page: 144 -->
 
 Pour des raisons de bonne gestion et d'efficience accrue de l’organisation de la profession, le I de la mesure envisagée vise tout d'abord à organiser les opérations de restructuration des conseils régionaux.
 
@@ -11894,7 +11750,6 @@ Il est toutefois précisé que les règles favorisant l’égal accès aux manda
 Les articles 28, 29, 33 et 34 de l'ordonnance n° 45-2138 du 19 septembre 1945 susmentionnée sont modifiés. L'essentiel des règles de composition, d'élection et de fonctionnement du conseil supérieur et des conseils régionaux seront déterminées dans un décret d’application modifiant le décret du 30 mars 2012 précité.
 
 <!-- p. 385 -->
-<!-- pied-page: 145 -->
 
 ##### 2.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -11909,7 +11764,6 @@ La mesure sera donc neutre sur le plan économique pour les conseils régionaux 
 La mesure visant à assurer la neutralité juridique des transferts des biens meubles et immeubles, droits et obligations des conseils régionaux devant se regrouper n'a aucun impact direct sur les entreprises, ni sur les 21 000 cabinets d’expertise comptable et ni sur les 216 associations de gestion et de comptabilité. Sur le long terme, des économies d’échelles peuvent être attendues de la réforme territoriale (mutualisation des services techniques et des moyens). La diminution des frais occasionnés est susceptible de réduire les cotisations payées par les experts-comptables, qui alimentent le budget des conseils régionaux de l'ordre des experts-comptables.
 
 <!-- p. 386 -->
-<!-- pied-page: 146 -->
 
 Le tableau ci-après illustre l’impact de la réforme sur la population des experts-comptables.
 
@@ -11922,7 +11776,6 @@ Indirectement, les deux millions d’entreprises clientes de la profession ne pe
 S'agissant du I (neutralité juridique des transferts des biens meubles et immeubles, droits et obligations des conseils régionaux devant se regrouper), cette mesure n'a aucun impact sur les administrations.
 
 <!-- p. 387 -->
-<!-- pied-page: 147 -->
 
 La mesure, qui vise à renvoyer vers un décret les règles prévues actuellement dans l'ordonnance n° 45-2138 du 19 septembre 1945 précitée relatives à la composition, les modalités de l'élection et celles du fonctionnement des conseils régionaux et du conseil supérieur n'a pas d'impact immédiat sur les administrations. A terme, elle donnera les moyens tant à l'ordre qu'à la tutelle d'adapter son fonctionnement plus aisément dans un contexte de plus en plus changeant et évolutif.
 
@@ -11975,7 +11828,6 @@ Celui-ci dispose que tout travailleur indépendant affilié à la sécurité soc
 [^116]: 116 Article 15 de la loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018.
 
 <!-- p. 389 -->
-<!-- pied-page: 149 -->
 
 L’organisme qui prononce cette radiation doit en informer les autres administrations, personnes et organismes destinataires des informations collectées par les centres de formalités des entreprises117, à savoir notamment les services fiscaux et les teneurs du registre du commerce et des sociétés, du répertoire des métiers et du répertoire des entreprises et des établissements (répertoire SIRENE). Selon les données communiquées à la direction générale des finances publiques (DGFIP) par le RSI et par l’Institut national de la statistique et des études économiques (INSEE), 66 000 entrepreneurs ont été radiés socialement en 2016, mais restent actifs au répertoire SIRENE.
 
@@ -11988,14 +11840,12 @@ A l’heure actuelle, les administrations, personnes et organismes informés qu�
 [^117]: 117 Sont destinataires des informations collectées par les centres de formalités des entreprises : les services des impôts des entreprises, les organismes de sécurité sociale (affiliation aux Urssaf et aux caisses de sécurité sociale), l’Insee (inscription au répertoire Sirene), l’inspection du travail (déclaration), les greffes des tribunaux de commerce ou des tribunaux de grande instance statuant commercialement (inscription au registre du commerce et des sociétés – RCS – pour les activités commerciales et les sociétés, au registre spécial des entrepreneurs individuels à responsabilité limitée - RSEIRL- pour les EIRL et au registre spécial des agents commerciaux pour les agents commerciaux), les chambres de métiers et de l'artisanat (inscription au répertoire des métiers pour les activités artisanales), les chambres d’agriculture (immatriculation au registre de l’agriculture), la Chambre nationale de la batellerie artisanale (immatriculation au registre des entreprises de la batellerie artisanale).
 
 <!-- p. 390 -->
-<!-- pied-page: 150 -->
 
 Il résulte du dispositif actuel que les travailleurs indépendants radiés d’office par leur organisme de sécurité sociale doivent prendre l’initiative d’une déclaration de cessation d’activité auprès du centre de formalités des entreprises dont ils relèvent pour mettre fin à l’existence de leur activité indépendante dans les fichiers, registres ou répertoires tenus par les administrations autres que leur organisme de sécurité sociale. Cette déclaration peut être effectuée par dépôt physique d’un dossier, transmission postale (lettre simple) ou saisine par voie électronique.
 
 Si le travailleur indépendant n’accomplit pas cette formalité, il demeure inscrit dans les fichiers des services fiscaux, au répertoire des métiers ou au registre du commerce et des sociétés ainsi que dans la plupart des cas au répertoire SIRENE, bien que sans affiliation sociale en tant qu’entrepreneur et ayant cessé toute activité indépendante.
 
 <!-- p. 391 -->
-<!-- pied-page: 151 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -12016,7 +11866,6 @@ C’est pourquoi la mesure ne vaudra que pour les entrepreneurs individuels. Les
 La formulation actuelle des dispositions relatives au droit d’opposition à la radiation que peuvent exercer les personnes concernées est ambigüe, les termes « procédure contradictoire » pouvant laisser supposer que l’opposition est subordonnée à des motifs de fait ou de droit soumis à l’appréciation de l’organisme social.
 
 <!-- p. 392 -->
-<!-- pied-page: 152 -->
 
 Or, compte tenu des effets d’une radiation, il est indispensable que le travailleur indépendant puisse s’y opposer, après en avoir été informé, sans avoir à justifier sa demande par des motifs de fait ou de droit.
 
@@ -12043,7 +11892,6 @@ La mesure proposée simplifie les démarches des entrepreneurs individuels radi�
 Elle prévoit que cette radiation emporte de plein droit radiation des fichiers, registres ou répertoires tenus par les autres administrations, personnes ou organismes destinataires des informations recueillies par les centres de formalités des entreprises, à savoir notamment les fichiers des services fiscaux, le registre du commerce et des sociétés, le répertoire des métiers et le répertoire SIRENE.
 
 <!-- p. 393 -->
-<!-- pied-page: 153 -->
 
 Elle supprime ainsi la nécessité pour l’entrepreneur individuel de déposer une déclaration de cessation d’activité auprès du centre de formalités des entreprises et permet de garantir la cohérence des informations détenues par les administrations et teneurs de registres.
 
@@ -12076,7 +11924,6 @@ Cette mesure supprime la nécessité d’une déclaration de cessation d’activ
 [^118]: 118 https://extraqual.pm.ader.gouv.fr/evaluation.html
 
 <!-- p. 394 -->
-<!-- pied-page: 154 -->
 
 Elle permet ainsi d’éliminer des procédures inutiles à la charge des administrations, personnes ou organismes chargés de traiter les formalités de cessation d’activité et de garantir une meilleure mise à jour des fichiers, répertoires et registres. Les administrations et organismes concernés sont :
 
@@ -12099,7 +11946,6 @@ La mesure a été soumise à l’avis du conseil d’administration de l’Agenc
 [^119]: 119 L’article L. 200-3 du code de la sécurité sociale dispose que « le conseil ou les conseils d'administration de la Caisse nationale de l'assurance maladie, de la Caisse nationale d'assurance vieillesse, de la Caisse nationale des allocations familiales et de l'Agence centrale des organismes de sécurité sociale et la commission prévue à l'article L. 221-4 sont saisis, pour avis et dans le cadre de leurs compétences respectives, de tout projet de mesure
 
 <!-- p. 395 -->
-<!-- pied-page: 155 -->
 
 ##### 5.1.2 Consultations facultatives
 
@@ -12124,7 +11970,6 @@ législative ou réglementaire ayant des incidences sur l'équilibre financier d
 [^121]: 121 dont les conditions d'application des dispositions nouvelles dans les collectivités régies par les articles 73 et 74 de la Constitution, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises, en justifiant, le cas échéant, les adaptations proposées et l'absence d'application des dispositions à certaines de ces collectivités.
 
 <!-- p. 396 -->
-<!-- pied-page: 156 -->
 
 ##### 5.2.3 Textes d’application
 
@@ -12159,7 +12004,6 @@ Le régime du micro-entrepreneur s’applique aux entrepreneurs individuels, mai
 [^122]: 122 Auparavant, il fallait exercer une option.
 
 <!-- p. 398 -->
-<!-- pied-page: 158 -->
 
 Le régime a connu un succès très important en contribuant, depuis son entrée en vigueur, à redynamiser la création d’entreprises. Fin juin 2017, le nombre de micro-entrepreneurs inscrits, ayant ou non déclaré un chiffre d’affaires, est de 1 197 000123. Les micro-entrepreneurs représentaient, en 2016, 40 % des cotisants du RSI hors conjoints collaborateurs124.
 
@@ -12186,7 +12030,6 @@ Par ailleurs, le micro-entrepreneur a été soumis à de nouveaux prélèvements
 [^125]: 125 Bulletin statistique n° 265 de l’ACOSS, janvier 2018.
 
 <!-- p. 399 -->
-<!-- pied-page: 159 -->
 
 La loi du 18 juin 2014 susmentionnée a rétabli le caractère universel de l’immatriculation en supprimant les dispenses d’immatriculation au registre du commerce et des sociétés et au répertoire des métiers dont bénéficiaient les micro-entrepreneurs commerçants et artisans à titre complémentaire.
 
@@ -12205,7 +12048,6 @@ Pour le reste, les micro-entrepreneurs sont soumis aux mêmes droits et obligati
 -le calcul simplifié du bénéfice imposable par l’application d’un abattement forfaitaire au chiffre d’affaires et des obligations comptables allégées pour les activités relevant du régime de la micro-entreprise ; - la franchise en base de TVA qui s’applique à toutes les formes d’entreprise (y compris les sociétés) dont le chiffre d’affaires ne dépasse pas 33 200 € pour les activités de prestation de services et 82 800 € pour les activités de commerce, de restauration et d'hébergement (ces plafonds n’ont pas été relevés comme ceux des régimes micro-fiscal et micro-social) ;
 
 <!-- p. 400 -->
-<!-- pied-page: 160 -->
 
 -l’exonération de cotisation foncière des entreprises minimum en dessous de 5 000 € hors taxes annuels de chiffre d’affaires, prévue à compter du 1er janvier 2019 qui s’appliquera également à toutes les entreprises.
 
@@ -12228,7 +12070,6 @@ Dans le cadre de la consultation publique en ligne du 15 janvier au 5 février 2
 [^127]: 127 Le rapporteur du projet de loi relatif à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique, M. Sébastien Dénaja, avait résumé l’esprit de la mesure lors des débats parlementaires : « Pour simplifier, voici le message que nous passons aux auto-entrepreneurs que, comme vous, je côtoie beaucoup sur le terrain : nous attendons qu’ils aient fait entrer un peu d’argent dans les caisses pour ouvrir un compte et engager des frais. Je rappelle qu’il faut cinq minutes pour ouvrir un compte bancaire (…) Cessez de parler d’alourdissement, d’obligations ! Nous offrons au contraire une liberté aux entrepreneurs en leur accordant du temps avant de leur imposer ce qui est une simple formalité. »
 
 <!-- p. 401 -->
-<!-- pied-page: 161 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -12251,7 +12092,6 @@ Par ailleurs, d’après les données de l’ACOSS relatives à la répartition 
 [^130]: 130 D’après le site gouvernemental qui permet de disposer d’une vue d’ensemble des différents types de tarifs bancaires pratiqués : https://www.tarifs-bancaires.gouv.fr
 
 <!-- p. 402 -->
-<!-- pied-page: 162 -->
 
 Lorsqu’il n’est pas professionnel, un compte bancaire (avec carte bancaire et accès au compte par internet) génère en moyenne des frais d’un montant de l’ordre de 60 à 96 € par an.
 
@@ -12278,7 +12118,6 @@ L’objectif poursuivi de la mesure envisagée est triple :
 Les gérants/ associés uniques d’EURL ne sont pas concernés par le dispositif dans la mesure où leur activité est exercée sous forme d’une société qui a une personnalité juridique distincte de la leur.
 
 <!-- p. 403 -->
-<!-- pied-page: 163 -->
 
 ##### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -12307,7 +12146,6 @@ La mesure procède à une réécriture de l’article L. 133-6-8-4 du code de la
 La mesure contribue à harmoniser le critère de déclenchement de l’obligation de compte bancaire dédié à l’activité professionnelle – un chiffre d’affaires hors taxes annuel de 5 000 € – avec celui retenu par la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 qui exonère les entrepreneurs de cotisation foncière des entreprises minimum.
 
 <!-- p. 404 -->
-<!-- pied-page: 164 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -12334,7 +12172,6 @@ Par ailleurs, d’après les données disponibles sur les sites EXTRAQUAL et Lé
 131 Cf. https://www.legifrance.gouv.fr/Droit-francais/Evaluation-prealable-des-projets-de-normes/Etudes-d-impact-des-lois/Methodologie
 
 <!-- p. 405 -->
-<!-- pied-page: 165 -->
 
 ##### 4.3. IMPACTS SOCIAUX
 
@@ -12363,7 +12200,6 @@ La mesure entrera en vigueur au lendemain de la publication de la loi au Journal
 [^133]: 133 L’article L. 614-2 du code monétaire et financier dispose que « Le Comité consultatif de la législation et de la réglementation financières est saisi pour avis par le ministre chargé de l'économie de tout projet de loi ou d'ordonnance et de toute proposition de règlement ou de directive communautaires avant son examen par le Conseil de l'Union européenne, traitant de questions relatives au secteur de l'assurance, au secteur bancaire, aux émetteurs de monnaie électronique, aux prestataires de services de paiement et aux entreprises d'investissement, à l'exception des textes portant sur l'Autorité des marchés financiers ou entrant dans les compétences de celle-ci. ».
 
 <!-- p. 406 -->
-<!-- pied-page: 166 -->
 
 ##### 5.2.2 Application dans l’espace
 
@@ -12392,7 +12228,6 @@ Financement des 4 principales missions des CCI134 :
 [^134]: 134 Source : CCI France, comptabilité analytique 2016
 
 <!-- p. 408 -->
-<!-- pied-page: 168 -->
 
 <!-- tableau id=p408-t071 pages=408 -->
 | Programmes | TFC affectée | Autres ressources publiques (taxe d'apprentissag e et subventions) | Total ressources publiques | Chiffre d'Affaires et autres produits | Total produits | Dépe n-dance à la TFC |
@@ -12415,7 +12250,6 @@ Parmi ces missions générales figurent les missions de nature marchande qui lui
 Cette capacité à exercer des activités de nature marchande est peu précise et souvent contestée, notamment par les opérateurs de droit privé, quand bien même les CCI respectent les conditions qui leur sont applicables tant par le code de commerce que par la réglementation communautaire, qui retient la notion d’activités économiques ou de services d’intérêt général économique ou non économique. Il est donc proposé de reformuler les conditions dans lesquelles les CCI interviennent, que ce soit dans le domaine concurrentiel ou non.
 
 <!-- p. 409 -->
-<!-- pied-page: 169 -->
 
 L’article 1er de la loi n° 52-1311 du 10 décembre 1952 relative à l’établissement obligatoire d’un statut du personnel administratif des chambres d’agriculture, des chambres de commerce et des chambres de métiers précise que « la situation du personnel administratif des chambres (...) est déterminée par un statut établi par des commissions paritaires (…) ». Chaque réseau dispose d’une commission nationale paritaire, présidée par le représentant du ministre de tutelle, et composée de 6 présidents de CCI, dont celui de CCI France et des 6 représentants du personnel des chambres (hors directeurs généraux), désignés par les organisations les plus représentatives, dans les conditions prévues à l’article L.712-11 du code de commerce. Cette commission est la seule instance qui peut faire évoluer les dispositions du statut, ses décisions ont valeur réglementaire.
 
@@ -12436,7 +12270,6 @@ En 2010, on comptait au sein de l’Union européenne sept autres réseaux relev
 [^136]: 136 Source : bilan social 2016 de CCI France
 
 <!-- p. 410 -->
-<!-- pied-page: 170 -->
 
 Le statut de la chambre du Grand Duché du Luxembourg a été confirmé dans la constitution et elle a été dotée de pouvoirs normatifs.
 
@@ -12461,7 +12294,6 @@ Dès lors, les statuts privés dominent dans l’UE, les pays de l’Est ayant a
 La définition des missions des CCI et leur capacité à assurer des activités concurrentielles étant déjà fixées par la loi, leur modification intervient aussi par voie législative.
 
 <!-- p. 411 -->
-<!-- pied-page: 171 -->
 
 Le principe de spécialité qui s’applique aux établissements publics leur interdit d’exercer des activités extérieures à leur mission, sauf si celles-ci constituent le complément normal de leur mission principale, et si elles sont à la fois d’intérêt général et directement utiles à l’accomplissement de leurs missions..
 
@@ -12484,7 +12316,6 @@ La transformation du statut des CCI a également été envisagée, soit par leur
 Si ces options sont a priori attrayantes, car elles permettent aux entreprises de choisir elles-mêmes le mode d’accompagnement dont elles souhaitent bénéficier, elles présentent toutefois l’inconvénient de remettre en cause le modèle de péréquation jusqu’ici en vigueur consistant à ce que ce soient les grandes entreprises qui financent les services mis à disposition des entreprises de taille plus modeste.
 
 <!-- p. 412 -->
-<!-- pied-page: 172 -->
 
 ##### 3.2. OPTION RETENUE
 
@@ -12505,7 +12336,6 @@ Le présent article modifie le livre VII du code de commerce, et notamment l’a
 Le développement de nouvelles prestations, et de nouvelles formes de services, notamment avec l’essor du numérique, rend nécessaire une évolution du modèle de fonctionnement et d’organisation des CCI. Ainsi, les modifications envisagées adaptent le champ d’intervention des établissements du réseau des CCI aux règles de concurrence, nationales et européennes.
 
 <!-- p. 413 -->
-<!-- pied-page: 173 -->
 
 Par ailleurs, les CCI pourront, pour l’intégralité de leurs missions, faire appel au marché du travail pour recruter les personnes les mieux à même de développer ces nouveaux services, dans les conditions du code de travail.
 
@@ -12528,7 +12358,6 @@ Ces actions devraient permettre d’optimiser les moyens des CCI et de renforcer
 Cette réforme s’inscrit dans un contexte de baisse très importante des ressources fiscales du réseau (-43,3% entre 2013 et 2018, soit - 1263 M€) à laquelle se sont ajoutés deux prélèvements exceptionnels, en 2014 et 2015, d’un montant total de 670 M€, dont un prélèvement sur fonds propres de 500 M€. Cette réduction s’accompagne de mesures de restructurations et de reconfiguration des services qui nécessitent de reconsidérer le modèle économique qui s’applique au réseau en développant les prestations payantes.
 
 <!-- p. 414 -->
-<!-- pied-page: 174 -->
 
 ##### 4.2.2 Impacts sur les entreprises
 
@@ -12545,7 +12374,6 @@ En contrepartie de ces nouvelles perspectives, le le financement de missions et 
 Les modifications envisagées concernent essentiellement les conditions dans lesquelles les CCI exercent leurs missions. Elles visent notamment à permettre aux CCI, établissements publics de l’Etat, de développer leurs offres de services, dans un contexte juridique sécurisé, en distinguant notamment celles qui sont financées par la taxe pour frais de chambres et celles qui doivent faire l’objet d’une facturation aux bénéficiaires des prestations. Elles n’ont pas vocation à affecter les relations qu’entretiennent les CCI avec les collectivités territoriales : les CCI conservent leur capacité à contractualiser avec les collectivités territoriales, à développer leur complémentarité et à proposer leurs services et expertises, à être des acteurs du développement économique local et les représentants des entreprises des secteurs du commerce, de l’industrie et des services.
 
 <!-- p. 415 -->
-<!-- pied-page: 175 -->
 
 ##### 4.4. IMPACTS SUR LES SERVICES ADMINISTRATIFS
 
@@ -12560,7 +12388,6 @@ Globalement, la dématérialisation permettra de sécuriser les opérations éle
 Le développement de l’exercice d’activités concurrentielles par les CCI correspond à la fois à un objectif gouvernemental et à un souhait du réseau. Ce dernier a engagé, depuis plusieurs mois, une réflexion sur son avenir et sur les évolutions nécessaires. L’assemblée générale de CCI France, composée de tous les présidents des établissements du réseau, établissements publics ou non, a adopté un premier plan intitulé « Faire réseau » le 24 octobre 2017, suivi d’engagements plus précis adoptés lors de l’assemblée générale du 6 mars 2018 par 97,5 % de ses membres. Cette délibération précise que les CCI s’engagent à poursuivre leur rationalisation « en intensifiant la diversification des ressources, incluant notamment la capacité d’être organisme intermédiaire pour la gestion des fonds européens sur délégation des régions ainsi que la facturation de prestations à valeur ajoutée afin de compenser la baisse des ressources fiscales » et adressent au Gouvernement le vœu de « pouvoir exercer des missions de service public et des services d’intérêt économique général de façon sécurisée dans le cadre des dispositions européennes sur les services d’intérêt général (à caractère économique ou non économique) » et de « pouvoir développer parallèlement des prestations à valeur ajoutée dans un cadre juridique sécurisé, dans le respect du droit de la concurrence pour permettre aux CCI évoluant dans un contexte concurrentiel le permettant de proposer ces prestations aux entreprises». Enfin, un séminaire organisé le 17 avril 2018 et réunissant les membres du comité directeur de CCI France (tous les présidents de CCI de régions et des présidents de CCI territoriales, représentant la diversité des CCI, rurales, métropolitaines…), les présidents ont travaillé sur les mesures nécessaires démontrant la capacité du réseau à s’adapter aux changements. Ils ont acté le fait que « l’évolution des attentes des entreprises, comme la nécessité de faire changer le modèle économique des CCI [les] conduisent à commercialiser davantage [leurs] services et prestations. Cette commercialisation doit pouvoir se faire dans un cadre juridiquement sécurisé, ce qui n’est pas le cas aujourd’hui ».
 
 <!-- p. 416 -->
-<!-- pied-page: 176 -->
 
 Parallèlement, le ministre de l’économie et des finances a procédé, depuis le début de l’année 2018, à des consultations de Présidents de CCI, notamment de CCI de région, ainsi que du Président de CCI France, pour s’assurer de l’acceptation d’un tel dispositif et de sa faisabilité.
 
@@ -12577,14 +12404,12 @@ Les dispositions relatives aux élections des membres des CCI correspondent auss
 Les mesures sont applicables dès l’entrée en vigueur de la loi.
 
 <!-- p. 417 -->
-<!-- pied-page: 177 -->
 
 ##### 5.2.2 Application dans l’espace
 
 Les mesures sont applicables à l’ensemble des établissements publics du réseau sous tutelle de l’Etat.
 
 <!-- p. 418 -->
-<!-- pied-page: 178 -->
 
 #### SECTION 3 : FACILITER LE REBOND DES ENTREPRENEURS ET
 
@@ -12609,7 +12434,6 @@ La procédure de redressement judiciaire commence par une période d'observation
 [^139]: 139 Statistiques issues du site infogreffe
 
 <!-- p. 419 -->
-<!-- pied-page: 179 -->
 
 Les dirigeants d’une société en redressement judiciaire demeurent en fonction. Si, pour une raison quelconque, la société ou la personne morale était privée d'un de ses organes, il « appartiendrait à ses membres, réunis, le cas échéant, en assemblée générale conformément à la loi et aux statuts, de procéder aux nominations nécessaires. À défaut, l'administrateur n'aurait pas qualité pour se substituer aux organes normaux de la société, sous réserve des règles relatives à l'administration »140. ; il pourrait seulement s'adresser à la justice pour faire désigner un administrateur provisoire qui représenterait la société ou la personne morale et qui pourrait notamment convoquer l'assemblée générale à fin de nomination de nouveaux gérants, administrateurs, membres du conseil de surveillance ou autres organes de direction.
 
@@ -12624,7 +12448,6 @@ Cet article législatif est précisé au niveau réglementaire par l’article R
 [^140]: 140 Répertoire de droit des sociétés DALLOZ - Entreprises en difficulté - Redressement judiciaire (Personnes morales et dirigeants) – Jean-Jacques DAIGRE – décembre 1996 (actualisation : juin 2011)
 
 <!-- p. 420 -->
-<!-- pied-page: 180 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -12649,7 +12472,6 @@ La loi du 25 janvier 1985145 a cherché à résoudre cette difficulté et a supp
 [^145]: 145 Loi n° 85-98 du 25 janvier 1985 relative au redressement et à la liquidation judiciaires des entreprises
 
 <!-- p. 421 -->
-<!-- pied-page: 181 -->
 
 Le caractère systématique de cette procédure n’apparait toutefois plus autant justifié qu’en 1967, dans la mesure le législateur a fait évoluer le rôle du dirigeant en le responsabilisant davantage : en effet, alors que la loi de 1967 organise un dessaisissement total, les dispositions actuelles obligent désormais le tribunal à s’interroger sur ce dessaisissement, en leur demandant de moduler cette limitation : l’assistance de l’administrateur peut ainsi concerner « tous les actes la gestion ou certains d'entre eux, ou d'assurer seuls, entièrement ou en partie, l'administration de l'entreprise » (article L. 631-12 du code de commerce). De même, la période d’observation est aujourd’hui de six mois (la détermination de la durée de la période d'observation est fixée par les articles L. 621-3 et R. 621-9 du code de commerce, auxquels renvoie l'article L. 631-7 du même code pour le redressement judiciaire).
 
@@ -12668,7 +12490,6 @@ La mesure envisagée vise à ne plus rendre systématique la fixation par le jug
 Cette mesure vise à limiter les atteintes à l’honneur ou à la réputation liées à la procédure de redressement judiciaire. La modification systématique de la rémunération n’est en effet utile que si elle apparait problématique pour le redressement de l’entreprise. Les autres cas, qui pourraient être écartés par l’administrateur avec cette mesure, sont ceux qui abritent le plus de désavantages et de risques d’atteinte à l’honneur ou à la réputation par rapport aux bénéfices attendus d’une potentielle modification de la rémunération.
 
 <!-- p. 422 -->
-<!-- pied-page: 182 -->
 
 ##### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -12687,7 +12508,6 @@ Cette appréciation in concreto apparait préférable à celle de l’indication
 En laissant l’opportunité de la saisine du juge-commissaire à l’administrateur ou au ministère public, les cas écartés, c’est-à-dire ceux qui ne feraient pas l’objet d’une demande, seraient ceux qui abritent actuellement le plus de désavantages et de risques d’atteinte à l’honneur ou à la réputation par rapport aux bénéfices attendus d’une potentielle modification de la rémunération. Les autres, problématiques, seraient traités de la même manière qu’actuellement. La mesure devrait ainsi permettre de traiter les désavantages de la situation actuelle en préservant la sécurité de la procédure.
 
 <!-- p. 423 -->
-<!-- pied-page: 183 -->
 
 En l’absence d’administrateur (dès lors que la désignation n’est que facultative lorsque le chiffre d'affaires HT du débiteur est inférieur à 3 000 000 € et le nombre de salariés à 20, conformément aux articles L. 621-4 et R. 621-11 du code de commerce), le mandataire judiciaire, systématiquement présent, pourrait saisir le juge-commissaire.
 
@@ -12712,7 +12532,6 @@ demeureront identiques à celles versées avant la procédure.
 La différence avec la situation actuelle réside donc dans les rémunérations qui ne feront pas l’objet d’une demande. Par la fonction même de l’administrateur, seules les rémunérations qui ne soulèvent aucune difficulté par rapport aux perspectives de redressement de la société sont susceptibles de ne pas faire l’objet d’une demande. Ces rémunérations, par définition, n’ont pas d’impact économique sur les chances de redressement de l’entreprise concernée.
 
 <!-- p. 424 -->
-<!-- pied-page: 184 -->
 
 ##### 4.3. IMPACTS SUR LES DIRIGEANTS
 
@@ -12757,7 +12576,6 @@ Pour accélérer les opérations de liquidation des petites entreprises ne compo
 [^148]: 148 Exposé des motifs de la loi n°2005-845 du 26 juillet 2005
 
 <!-- p. 426 -->
-<!-- pied-page: 186 -->
 
 Deux variantes de la liquidation judiciaire simplifiée existent désormais :
 
@@ -12772,10 +12590,9 @@ Deux variantes de la liquidation judiciaire simplifiée existent désormais :
 - de vendre les actifs sans recours à une autorisation préalable du juge commissaire. À tout moment, le tribunal peut décider de ne plus faire application des règles dérogatoires et adopter le régime général de la liquidation judiciaire, par décision spécialement motivée. Cette procédure opère donc une simplification des opérations portant sur l’actif (art. L. 644-2), du traitement du passif (art. L. 644-3) et par une clôture rapide de la procédure (art. L. 644-5).
 
 <!-- p. 427 -->
-<!-- pied-page: 187 -->
 
 <!-- tableau id=p427-t106 pages=427 -->
-Le tableau reproduit ci-dessous expose la structure des liquidations judiciaires (régime général et régime simplifié) entre 2010 et 2017 :
+- **Titre** : Le tableau reproduit ci-dessous expose la structure des liquidations judiciaires (régime général et régime simplifié) entre 2010 et 2017 :
 
 | Année d'ouverture de la LJ | Tout régime* | Régime général | Régime simplifié › Total des LJS | Régime simplifié › % sur l'ensemble des LJ | Régime simplifié › dont simplifié obligatoire › effectif | Régime simplifié › dont simplifié obligatoire › Part des LJS-O | Régime simplifié › dont simplifié facultatif | NR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12787,9 +12604,9 @@ Le tableau reproduit ci-dessous expose la structure des liquidations judiciaires
 | 2015 | 52 293 | 24 816 | 25 815 | 49,4 | 21 758 | 84,3 | 4 057 | 1 662 |
 | 2016 | 47 193 | 21 202 | 24 597 | 52,1 | 20 872 | 84,9 | 3 725 | 1 394 |
 | 2017 | 43 700 | 19 011 | 23 402 | 53,6 | 20 097 | 85,9 | 3 305 | 1 287 |
-<!-- /tableau -->
 
-Source : statistiques DACS
+- **Source** : statistiques DACS
+<!-- /tableau -->
 
 Il est constaté que149 :
 
@@ -12808,7 +12625,6 @@ Il est constaté que149 :
 [^149]: 149 Ces données sont issues des statistiques DACS du Ministère de la justice
 
 <!-- p. 428 -->
-<!-- pied-page: 188 -->
 
 Liquidations judiciaires ouvertes à l'égard des entreprises dont le nombre de salarié est compris entre 6 et 10 salariés et dont le chiffre d'affaires HT est compris entre 750 000
 
@@ -12840,7 +12656,6 @@ et 1,5 millions Source : statistiques DACS
 La Commission européenne (DG Justice) a publié une étude comparative sur le droit substantiel de l’insolvabilité au sein de l’Union européenne (« Study on a new approach to business failure and insolvency: Comparative legal analysis of the Member States’ relevant provisions and practices »)150.
 
 <!-- p. 429 -->
-<!-- pied-page: 189 -->
 
 Les rédacteurs du rapport, dans le prolongement de la recommandation151 du 12 mars 2014 de la Commission relative à une nouvelle approche en matière de défaillances et d’insolvabilité des entreprises152, ont eu l’occasion de rappeler que la libération des dettes du débiteur honnête est inhérente au droit au rebond des entrepreneurs qui veulent recréer une entreprise. Les législations sont très différentes au sein de l’Union européenne : certains Etats membres (ont mis en œuvre des procédures distinctes pour les particuliers et les entrepreneurs (Belgique, Luxembourg, France, par exemple), alors que d’autres appliquent les mêmes dispositions (Royaume-Uni, Autriche, par exemple) et qu’enfin, certains Etats membres ne disposent pas de législation applicable aux particuliers (Croatie, Bulgarie, par exemple)153.
 
@@ -12859,7 +12674,6 @@ Une procédure de restructuration de la dette est également ouverte aux entrepr
 [^153]: 153 Page 399 du rapport Study on a new approach to business failure and insolvency - Comparative legal analysis of the Member States’ relevant provisions and practices (Tender No. JUST/2014/JCOO/PR/CIVI/0075).
 
 <!-- p. 430 -->
-<!-- pied-page: 190 -->
 
 Concernant la liquidation des entreprises et des personnes physiques, un liquidateur est désigné à l’initiative des créanciers, ou par décision de justice à l’initiative du débiteur (la requête pouvant s’effectuer en ligne). L'accord du débiteur, personne morale est obtenu par résolution de l’assemblée des actionnaires prise à la majorité des porteurs de parts. Le liquidateur a pour mission de réaliser les actifs aux fins d’apurer le passif. A l'issue d'une période de 12 mois, la société est dissoute ou, dans le cas d'une personne physique, les dettes sont effacées.
 
@@ -12880,7 +12694,6 @@ Quant à la procédure de faillite de droit commun, elle se termine officielleme
 En droit allemand, le débiteur sollicite l’ouverture d’une pré-procédure pendant trois mois, à l’issue de laquelle le tribunal de l’insolvabilité décide si les actifs (libres de toute sûreté) de l’entreprise sont suffisants pour payer les frais de procédure (notamment les honoraires du praticien de l'insolvabilité), qui correspondent environ à 10 % de la valeur des actifs. Dans l’affirmative, le tribunal ouvre une procédure d’insolvabilité. Dans le cas inverse, aucune procédure collective n’est ouverte et chaque créancier peut poursuivre le débiteur individuellement, dans la mesure de l’actif disponible. Lorsqu’il n’y a plus d’actifs, la société est radiée et les créanciers ne peuvent donc plus poursuivre la personne morale ni ses dirigeants.
 
 <!-- p. 431 -->
-<!-- pied-page: 191 -->
 
 En revanche, lorsque l’entrepreneur est une personne physique qui a moins de 20 créanciers et n’emploie aucun salarié, la loi allemande (Verbraucherinsolvenzverfahren, § 304 du code de l’insolvabilité) prévoit une procédure dérogatoire spécifique qui peut permettre un effacement partiel de dettes. Le débiteur de bonne foi peut ainsi se voir libéré d’une partie de ses dettes, à l’expiration d’un délai de 3 ans, s’il arrive à payer, dans ce délai, 35 % au moins du passif qu’il a généré. Ce délai est porté à 5 ans s’il n’a réussi à payer que les frais de procédure.
 
@@ -12901,7 +12714,6 @@ Au Luxembourg, un projet de loi présenté par le Gouvernement prévoit d’intr
 En droit nord-américain, les petites entreprises (« small businesses ») sont régies par les dispositions du chapitre 7 ou 11 du code de la faillite (U.S. Bankruptcy Code), étant précisé que les small businesses détenus par des personnes physiques peuvent aussi tomber sous le coup du chapitre 13 du même code.
 
 <!-- p. 432 -->
-<!-- pied-page: 192 -->
 
 L’option offerte par le chapitre 7 (« liquidation bankruptcies ») est la plus souvent choisie lorsque l’entreprise dispose de peu d’actifs et que le dirigeant ne croit plus à la viabilité de son entreprise. Comme dans le cas du surendettement des particuliers, un trustee est désigné pour vendre les actifs, et apurer le passif. Les dettes demeurées impayées font l’objet d’un effacement et il est mis fin à l’entreprise.
 
@@ -12918,7 +12730,6 @@ Enfin, il est possible d’utiliser une procédure dite Fast-Track instituée pa
 Il est déduit de tout ce qui précède qu’il semble opportun d’étendre le champ d’application de la liquidation judiciaire simplifiée obligatoire aux seuils prévus pour la liquidation judiciaire simplifiée facultative à savoir ne pas avoir réalisé un chiffre d’affaires excédant 750 000 euros à la clôture du dernier exercice comptable.
 
 <!-- p. 433 -->
-<!-- pied-page: 193 -->
 
 Cette modification présenterait les avantages suivants :
 
@@ -12949,7 +12760,6 @@ C’est pourquoi cette option n°1 n’a pas été retenue.
 \2. Réduire les délais applicables : option n°2 écartée: L’ensemble des praticiens intervenant dans les procédures collectives s’accordent à considérer qu’en gagnant du temps à toutes les étapes, celle de la vérification des créances et celle de la réalisation des actifs, le paiement des créanciers pourra intervenir plus rapidement.
 
 <!-- p. 434 -->
-<!-- pied-page: 194 -->
 
 Ainsi, la clôture de la procédure, subordonnée elle-même à la distribution du prix des actifs, pourra intervenir beaucoup plus vite. Cette préoccupation est essentielle pour réduire la durée du dessaisissement frappant le débiteur, ce qui est spécialement important pour un débiteur personne physique, privé du droit de reprendre une nouvelle activité indépendante, tant que la clôture n'est pas intervenue.
 
@@ -12974,7 +12784,6 @@ Ainsi, la procédure de liquidation judiciaire simplifiée d’une durée de six
 [^154]: 154 Conseil National des Administrateurs Judiciaires et des Mandataires Judiciaires, Institut Français des Praticiens des Procédures Collectives
 
 <!-- p. 435 -->
-<!-- pied-page: 195 -->
 
 \1. ne pas détenir de bien immobilier, 2. ne pas avoir employé plus de cinq salariés au cours des 6 mois précédant l’ouverture de la procédure, 3. ne pas réaliser un chiffre d’affaires excédant 750 000 euros HT à la clôture du dernier exercice comptable.
 
@@ -13003,7 +12812,6 @@ Cette disposition du présent projet de loi répond aux exigences de la proposit
 [^155]: 155 https://ec.europa.eu/transparency/regdoc/rep/1/2016/FR/COM-2016-723-F1-FR-MAIN-PART-1.PDF
 
 <!-- p. 436 -->
-<!-- pied-page: 196 -->
 
 Elle s’articule en particulier de manière cohérente avec les mesures du Titre III favorisant le droit au rebond de l’entrepreneur, qui prévoient notamment un délai de réhabilitation de trois ans compatibles avec les liquidations concernées par la liquidation judiciaire simplifiée.
 
@@ -13032,7 +12840,6 @@ Toutefois, il reste difficile d’établir des simulations d’impacts macroéco
 [^156]: 156 Source : INSEE
 
 <!-- p. 437 -->
-<!-- pied-page: 197 -->
 
 - Enfin, on assiste au plan national à une baisse d’environ 8% des ouvertures de procédures en 2017 (cette baisse se poursuivant au mois de janvier 2018)157 et, en parallèle, les procédures ouvertes concernent de plus en plus de petites, voire très petites structures, avec peu de salariés et un chiffre d’affaires très faible. Ces évolutions s’inscrivent dans un contexte où l'économie mondiale apparaît plus dynamique et où la croissance française continue de se redresser. Les effets quantifiés de cette disposition sont donc difficilement objectivables.
 
@@ -13061,7 +12868,6 @@ http://www.cci-paris-idf.fr/etudes/organisation/oced-etudes difficultés économ
 [^157]: 157 Source : Observatoire Consulaire des Entreprises en difficulté
 
 <!-- p. 438 -->
-<!-- pied-page: 198 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -13090,7 +12896,6 @@ En revanche ces dispositions ne sont pas étendues en Nouvelle Calédonie et en 
 Il conviendra de modifier l’article D. 641-10 du code de commerce qui fixe les seuils de la liquidation judiciaire simplifiée obligatoire et facultative.
 
 <!-- p. 439 -->
-<!-- pied-page: 199 -->
 
 ### Le rétablissement professionnel
 
@@ -13117,7 +12922,6 @@ Enfin, ce nouvel instrument s’inscrivait pleinement dans le cadre de la recomm
 [^161]: 161 Points 30 et 31 ; page 71 du JO de l’Union Européenne du 14 mars 2014.
 
 <!-- p. 440 -->
-<!-- pied-page: 200 -->
 
 ##### Descriptif de la mesure
 
@@ -13138,12 +12942,11 @@ faillite personnelle ou d'interdiction de gérer ou encore d'exercer le commerce
 [^162]: 162 La valeur de l’actif est fixée à l’article R.645-1 du code de commerce
 
 <!-- p. 441 -->
-<!-- pied-page: 201 -->
 
 ##### Données statistiques sur la mesure163 :
 
 <!-- tableau id=p441-t143 pages=441 -->
-Evolution des ouvertures de rétablissement professionnel
+- **Titre** : Evolution des ouvertures de rétablissement professionnel
 
 | Année d'ouverture du RP | TCom | TGI | Total |
 | --- | --- | --- | --- |
@@ -13153,11 +12956,11 @@ Evolution des ouvertures de rétablissement professionnel
 | 2017 | 78 | 49 | 127 |
 | 2014-2017 | 446 | 71 | 517 |
 
-Source : SDSE-RGC / Exploitation : DACS-PEJC
+- **Source** : SDSE-RGC / Exploitation : DACS-PEJC
 <!-- /tableau -->
 
 <!-- tableau id=p441-t234 pages=441 -->
-Evolution des demandes d’ouverture de rétablissement professionnel
+- **Titre** : Evolution des demandes d’ouverture de rétablissement professionnel
 
 | Année de la demande d’ouverture d’un RP | TCom | TGI | Total |
 | --- | --- | --- | --- |
@@ -13167,7 +12970,7 @@ Evolution des demandes d’ouverture de rétablissement professionnel
 | 2017 | 125 | 72 | 197 |
 | 2014-2017 | 541 | 156 | 697 |
 
-Source : SDSE-RGC / Exploitation : DACS-PEJC
+- **Source** : SDSE-RGC / Exploitation : DACS-PEJC
 <!-- /tableau -->
 
 On constate que les demandes d’ouverture de rétablissement professionnel sont supérieures d’environ 25% au nombre de procédures réellement ouvertes par les tribunaux, ce qui correspond à l’appréciation des juges de la réunion des conditions d’éligibilité pour pouvoir en bénéficier.
@@ -13185,7 +12988,6 @@ La Commission européenne (DG Justice) a publié une étude comparative sur le d
 [^163]: 163 Sources : données statistiques de la Chancellerie – Pôle d’évaluation de la justice civile.
 
 <!-- p. 442 -->
-<!-- pied-page: 202 -->
 
 Les rédacteurs du rapport, dans le prolongement de la recommandation165 du 12 mars 2014 de la Commission, ont eu l’occasion de rappeler que la libération des dettes du débiteur honnête est inhérente au droit au rebond des entrepreneurs qui veulent recréer une entreprise166. Les législations sont très différentes au sein de l’Union européenne : certains Etats membres ont mis en œuvre des procédures distinctes pour les particuliers et les entrepreneurs (Belgique, Luxembourg, France, par exemple), alors que d’autres appliquent les mêmes dispositions (Royaume-Uni, Autriche, par exemple) et qu’enfin, certains Etats membres ne disposent pas de législation applicable aux particuliers (Croatie, Bulgarie, par exemple)167.
 
@@ -13206,7 +13008,6 @@ Aux Pays-Bas, la loi sur la restructuration de la dette des personnes physiques 
 [^167]: 167 Page 399 du rapport Study on a new approach to business failure and insolvency - Comparative legal analysis of the Member States’ relevant provisions and practices (Tender No. JUST/2014/JCOO/PR/CIVI/0075)
 
 <!-- p. 443 -->
-<!-- pied-page: 203 -->
 
 Pour pouvoir bénéficier de la restructuration de la dette, plusieurs conditions sont requises :
 
@@ -13221,7 +13022,6 @@ Pour bénéficier de cette procédure dérogatoire, le débiteur doit former une
 -un certificat établissant qu’il a initié une conciliation avec ses créanciers mais qu’elle n’a pu aboutir au paiement de l’arriéré de dettes dans les six mois précédant la demande ; - une déclaration précisant qu’il sollicite un effacement des dettes résiduelles (Restschuldbefreiung, § 287 du code de l’insolvabilité) ; - une liste de ses actifs, de ses créanciers, ainsi que des contentieux et actions à son encontre ; - un plan de remboursement de ses dettes (Schuldenbereinigungsplan). Le tribunal approuve ou non le plan de remboursement, par décision motivée notamment au regard de la viabilité du plan, et sous réserve que les créanciers l’aient adopté à la majorité.
 
 <!-- p. 444 -->
-<!-- pied-page: 204 -->
 
 Les créanciers récalcitrants se voient dès lors imposer les conditions du plan. Ce n’est qu’à l’expiration du délai de trois ans (ou de cinq ans) que le tribunal décidera de l’effacement des dettes résiduelles du débiteur.
 
@@ -13238,7 +13038,6 @@ Alternativement, un entrepreneur personne physique n’employant aucun salarié 
 Le chapitre 11 du code de la faillite permet la continuité de l’activité sous réserve de présenter un plan de réorganisation. Les petites entreprises et les entrepreneurs individuels ont très peu recours à cette procédure en raison de son coût, des délais et de sa complexité. Toutefois, cette procédure est la seule qui puisse être mise en œuvre si l’entrepreneur entend continuer son activité et s’il dépasse les seuils d’éligibilité pour la procédure du chapitre 13 prévue pour les particuliers.
 
 <!-- p. 445 -->
-<!-- pied-page: 205 -->
 
 Enfin, il est possible d’utiliser une procédure dite Fast-Track instituée par la loi de prévention des abus et de protection des consommateurs (Bankruptcy Abuse Prevention and Consumer Protection Act) dite BAPCPA, adoptée en 2005 pour les entreprises dont le passif ne dépasse pas 2 millions de dollars américains. Cette procédure dénommée « Fast-Track Business Bankruptcy Case » réduit le délai de la poursuite d’activité de 120 à 100 jours, et fixe le délai pour présenter un plan à 160 jours. La constitution d’un comité de créanciers n’est pas obligatoire si l’une des parties le souhaite.
 
@@ -13259,7 +13058,6 @@ Il est déduit de tout ce qui précède qu’il serait nécessaire de systémati
 [^168]: 168 Sources du nombre des ouvertures de rétablissement professionnel par tribunal : données statistiques de la Chancellerie – Pôle d’évaluation de la justice civile.
 
 <!-- p. 446 -->
-<!-- pied-page: 206 -->
 
 L’examen des critères du rétablissement professionnel serait ainsi un préalable obligatoire pour le tribunal saisi d’une demande de résolution du plan de sauvegarde ou de redressement judiciaire, ou d’une demande de liquidation judiciaire émanant du débiteur, du Ministère public ou d’un créancier.
 
@@ -13276,7 +13074,6 @@ Ce dispositif, qui offre au débiteur personne physique les effets de la clôtur
 Accroître le recours à cette procédure a dès lors pour objectif de sauver de la liquidation judiciaire les petits débiteurs personnes physiques, en particulier ceux qui exercent une profession libérale (médecins, avocats,…) de manière indépendante ou les micro- entrepreneurs qui se sont lancés dans l’entrepreneuriat pour échapper à une situation de non emploi. Ces personnes peuvent en effet bénéficier d’un rebond déterminant dans l’exercice de leur profession, dès lors qu’elles n’ont pas à attendre la clôture de la procédure pour continuer à exercer leur activité.
 
 <!-- p. 447 -->
-<!-- pied-page: 207 -->
 
 Aguerri par son échec, le débiteur pourra ainsi rebondir vite (fresh start à l’américaine). A cet égard, la recommandation du 12 mars 2014 a notamment pour objectif de donner une seconde chance aux entrepreneurs et fait l’éloge de l’apprentissage par l’échec : « il semble démontré que les entrepreneurs faillis ont plus de chance de réussir la seconde fois »169 ; toutefois, aucune étude n’est citée.
 
@@ -13299,7 +13096,6 @@ Enfin, il est difficilement concevable de contraindre des entrepreneurs à conti
 [^169]: 169 Point 20 de la Recomm. Comm. Europ. Précitée – pages 67 et 69 du JO de l’Union Européenne du 14 mars 2014 relative à une nouvelle approche en matière de défaillance et d’insolvabilité des entreprises (2014/135/UE).
 
 <!-- p. 448 -->
-<!-- pied-page: 208 -->
 
 Ainsi, au regard de ce qui vient d’être exposé, l’option de rendre obligatoire la procédure de rétablissement professionnel, outre la difficulté qui surviendrait de la coexistence et donc de l’articulation de ce dispositif avec la liquidation judiciaire simplifiée, favoriserait les situations d’aubaine, si ce n’est de fraude.
 
@@ -13324,7 +13120,6 @@ Si un doublement de ce seuil induirait un accroissement théorique du nombre de 
 [^174]: 174 Depuis sa création en 2003, le FFDI permet de compenser en partie, au bénéfice des mandataires judiciaires, l’absence totale ou l’insuffisance de rémunération lorsqu’ils traitent des dossiers impécunieux. La somme versée au mandataire judiciaire est prélevée sur une quote-part des intérêts servis par la Caisse des Dépôts sur une partie des fonds des procédures collectives obligatoirement déposés à la CDC. Cette quote-part est spécialement
 
 <!-- p. 449 -->
-<!-- pied-page: 209 -->
 
 Source : Caisse des dépôts
 
@@ -13347,7 +13142,6 @@ L’option qui a été retenue consiste à systématiser l’examen par le tribu
 affectée au FFDI géré par l’établissement public. Le modèle du FFDI serait aujourd’hui fragilisé en raison du nombre élevé de dossiers impécunieux et du faible niveau des intérêts servis compte tenu des conditions de marché.
 
 <!-- p. 450 -->
-<!-- pied-page: 210 -->
 
 L’examen des critères du rétablissement professionnel serait ainsi un préalable obligatoire pour le tribunal saisi d’une demande de résolution du plan de sauvegarde ou de redressement judiciaire, d’une demande de redressement émanant du débiteur, ou d’une demande de liquidation judiciaire émanant du débiteur, du Ministère public ou d’un créancier.
 
@@ -13364,7 +13158,6 @@ Cette réforme consistera à :
 -modifier l’article L. 626-27 du code du commerce pour permettre au tribunal qui prononce la résolution du plan de sauvegarde d’ouvrir un rétablissement professionnel avec l’accord du débiteur, - modifier l’article L. 631-7 du code du commerce pour permettre au tribunal saisi d’une demande de redressement judiciaire d’ouvrir un rétablissement professionnel avec l’accord du débiteur, - modifier l’article L. 631-20-1 pour permettre au tribunal qui prononce la résolution du plan de redressement judiciaire d’ouvrir un rétablissement professionnel avec l’accord du débiteur, - modifier l’article L. 641-1 en le complétant pour permettre au tribunal saisi d’une ouverture de liquidation judiciaire d’orienter le débiteur vers le rétablissement professionnel, - modifier l’article L. 645-1 aux fins de mettre en cohérence ce texte avec la nouvelle possibilité de prononcer le rétablissement professionnel en cas de résolution du plan de sauvegarde ou de redressement, - modifier l’article L. 645-3 afin de tenir compte de la modification des modalités d’ouverture de la procédure de rétablissement professionnel qui n’est plus une demande du débiteur mais une initiative obligatoire du tribunal qui l’ouvre avec l’accord du débiteur, - modifier l’article L. 645-9 afin d’intégrer les nouvelles hypothèses d’ouverture de la procédure de rétablissement professionnel, - modifier l’article L. 950-1 concernant l’application du dispositif dans les Iles Wallis et Futuna. Enfin, ces dispositions ne modifieront pas les autres procédures collectives (sauvegarde, redressement, et liquidation judiciaire).
 
 <!-- p. 451 -->
-<!-- pied-page: 211 -->
 
 ##### 4.1.2 Articulation avec le droit international et le droit de l’Union européenne
 
@@ -13389,7 +13182,6 @@ Ainsi, ceux qui exercent une profession libérale (médecins, avocats,…) de ma
 [^175]: 175 https://ec.europa.eu/transparency/regdoc/rep/1/2016/FR/COM-2016-723-F1-FR-MAIN-PART-1.PDF
 
 <!-- p. 452 -->
-<!-- pied-page: 212 -->
 
 En 2014, le régime de l'autoentrepreneur a séduit la moitié des créateurs d'entreprises, avec 283 500 immatriculations. En 2015, il a été constaté une baisse de 21% au profit de la création des entreprises individuelles (+28%).
 
@@ -13414,7 +13206,6 @@ http://www.cci-paris-idf.fr/etudes/organisation/oced-etudes
 [^178]: 178 Source : Observatoire Consulaire des Entreprises en Difficulté (OCED)
 
 <!-- p. 453 -->
-<!-- pied-page: 213 -->
 
 Les effets quantitatifs de cette disposition sont donc difficilement objectivables.
 
@@ -13439,7 +13230,6 @@ Il devrait également en résulter une réduction des délais de procédure, ce 
 [^179]: 179 Rapport de mars 2016 de Stéphane Rapelli : « Invisibilité sociale : publics et mécanismes – Les travailleurs non salariés pauvres ».
 
 <!-- p. 454 -->
-<!-- pied-page: 214 -->
 
 ##### 4.4. IMPACTS SOCIAUX
 
@@ -13454,7 +13244,6 @@ Ces deux rapports, s’ils permettent de prendre conscience de la pauvreté des 
 [^181]: 181 Rapport de mars 2016 de Stéphane Rapelli : « Invisibilité sociale : publics et mécanismes – Les travailleurs non salariés pauvres ».
 
 <!-- p. 455 -->
-<!-- pied-page: 215 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -13477,7 +13266,6 @@ Sur le délai de quatre mois, certains ont avancé sa brièveté et l'éventuali
 Sur le basculement du rétablissement professionnel vers une liquidation judiciaire, il a été répondu que les motifs reposaient principalement sur une absence de bonne foi du débiteur ou sur la découverte de contentieux en cours ou d'actifs supérieurs au seuil fixé.
 
 <!-- p. 456 -->
-<!-- pied-page: 216 -->
 
 Enfin, les personnes consultées ont considéré que lorsque la procédure de rétablissement professionnel était clôturée, il ne devait plus être possible d'obtenir l'effacement de dettes antérieures au jugement d'ouverture mais non prises en compte dans le cadre de la procédure. Toutefois, certains ont évoqué l'idée de conserver le délai initial de 15 jours pour contraindre le débiteur à remettre la liste dans un délai raisonnable, mais qu'il serait souhaitable de prévoir la possibilité d’intégrer les créances oubliées pendant la durée de l'enquête.
 
@@ -13500,7 +13288,6 @@ Elles ne sont en revanche pas rendues applicables en Nouvelle-Calédonie et en P
 Ces dispositions entraîneront une modification des articles R. 645-1 et suivants du code de commerce.
 
 <!-- p. 457 -->
-<!-- pied-page: 217 -->
 
 ### Article 16 relatif aux sûretés
 
@@ -13521,7 +13308,6 @@ Or, le cautionnement, qui est une sûreté couramment utilisée en pratique, con
 [^183]: 183 En particulier et sans que cela ne soit exhaustif, à l’article L. 211-20 du code monétaire et financier, aux articles L. 313-23 à L. 313-29-2 du code monétaire et financier, au titre deuxième du livre V du code de commerce (articles L. 521-1 à L. 527-9) et dans le code de la consommation, au titre I (articles L. 314-15 à L. 314-19) et au titre III (articles L. 331-1 à L. 333-2) du livre III. 184 La recherche par NAC (base du ministère de la justice) fait ressortir entre 4500 et 4800 demandes par an en première instance, uniquement TGI et TI, relatives à un cautionnement entre 2013 et 2016. Ce contentieux donnerait lieu à environ 6000 décisions par an en 1re instance entre 2013 et 2016 si on inclut TI, TGI et tribunaux de commerce (6314 décisions en 2016).
 
 <!-- p. 458 -->
-<!-- pied-page: 218 -->
 
 contenu et la sanction différent parfois, exigence de proportionnalité sanctionnée par la déchéance de la caution …).
 
@@ -13540,7 +13326,6 @@ Cette complexité résulte également de la multiplicité des registres d’insc
 A l’inverse, notre droit ignore certaines sûretés connues à l’étranger comme la cession de créance à titre de garantie, aujourd’hui réservée aux établissements bancaires et assimilés (cession dite « Dailly » régie dans le code monétaire et financier) : il s’agirait de permettre qu’un débiteur puisse céder à son créancier, quelle que soit sa qualité, fournisseur par exemple, la propriété de créances détenues sur des tiers, en garantie de ses dettes, pour doter le droit français d’un instrument qui existe déjà dans les pays voisins (« security assignment » de droit anglais notamment). Quant à la fiducie-sûreté, qui permet de transférer la propriété d’un bien ou d’un droit à titre de garantie, si elle a été consacrée dans le système juridique français par la loi n° 2007-211 du 19 février 2007, son régime formaliste nuit à son efficacité.
 
 <!-- p. 459 -->
-<!-- pied-page: 219 -->
 
 Le régime des sûretés réelles immobilières mérite quant à lui d’être amélioré en vue d’une plus grande lisibilité (en remplaçant les privilèges immobiliers spéciaux soumis à publicité par des hypothèques légales) et efficacité (en élargissant, en particulier, les dérogations à la prohibition des hypothèques de biens à venir).
 
@@ -13559,7 +13344,6 @@ La direction des affaires civiles et du sceau du ministère de la justice a conf
 Les praticiens de la place ont également entamé des réflexions en ce sens puisque la commission droit des sûretés de Paris Europlace, présidée par Me Etienne Gentil, après avoir remis des propositions de réforme du droit des sûretés au ministère de la justice et au ministère de l’économie en septembre 2015, dont certaines ont été reprises par la commission Capitant, se réunit de nouveau depuis novembre 2017 en vue de compléter et d’adapter ces propositions.
 
 <!-- p. 460 -->
-<!-- pied-page: 220 -->
 
 Une habilitation à réformer le droit des sûretés par voie d’ordonnance permettra de prendre en compte l’ensemble de ces propositions, émanant tant d’universitaires que de praticiens, en vue de compléter et d’ajuster la réforme intervenue par ordonnance en 2006.
 
@@ -13584,7 +13368,6 @@ La première option consisterait à se cantonner à la poursuite de la réforme 
 La seconde option, plus large, consisterait à simplifier et à moderniser le droit français des sûretés en prenant en compte tous ses aspects, y compris l’articulation avec le droit des procédures collectives, par une modification des relatives aux sûretés et aux créanciers titulaires de sûretés dans le livre VI du code de commerce.
 
 <!-- p. 461 -->
-<!-- pied-page: 221 -->
 
 La seconde option part du constat que l’efficacité des sûretés en procédure collective est un critère essentiel du choix des sûretés par le créancier. Il s’agirait en outre du moment dans la vie de l’entreprise débitrice où la balance entre les équilibres en présence est la plus délicate. Afin de parfaire complètement la réforme de 2006, cette seconde option semblerait être privilégiée.
 
@@ -13609,7 +13392,6 @@ La réforme entend aussi, dans le livre VI du code de commerce, assurer un équi
 Une meilleure articulation entre le droit des sûretés et le droit des entreprises en difficulté favorisera enfin la lisibilité du droit français et son attractivité pour les investisseurs étrangers.
 
 <!-- p. 462 -->
-<!-- pied-page: 222 -->
 
 ##### 5. MODALITÉS D’APPLICATION
 
@@ -13622,7 +13404,6 @@ Un délai de 24 mois est sollicité pour élaborer et adopter l’ordonnance ré
 A l’issue, un projet de loi de ratification sera déposé devant le Parlement dans un délai de quatre mois à compter de la publication de l’ordonnance.
 
 <!-- p. 463 -->
-<!-- pied-page: 223 -->
 
 ### Article 17 relatif à la publicité du privilège du Trésor
 
@@ -13641,7 +13422,6 @@ Cette publicité effectuée sur un calendrier glissant au terme d'un délai de 9
 Enfin, cette publicité est mal vécue par les entreprises qui la jugent stigmatisante et entraîne souvent une aggravation de leurs difficultés économiques car certains partenaires se détournent d'elles en raison de cette publicité alors même que le montant de leur dette est d'un montant peu élevé (15 000 €).
 
 <!-- p. 464 -->
-<!-- pied-page: 224 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -13668,7 +13448,6 @@ Option 2 (écartée): il s'agit d’une suppression de la publicité du privilè
 Option 3 (retenue) : il s'agit de prévoir la publicité obligatoire du privilège selon des règles plus simples de mise en œuvre et plus lisibles par tous avec, en outre, la création d'une exception supplémentaire à la publicité obligatoire en cas de dépôt, par le redevable, d'une réclamation d'assiette régulière assortie d'une demande de sursis de paiement (mesure proposée également par le Médiateur des ministères économique et financier dans son rapport pour 2017) et un relèvement du seuil de publicité obligatoire de 15 000 € à 200 000 € par voie réglementaire.
 
 <!-- p. 465 -->
-<!-- pied-page: 225 -->
 
 ##### 3.2. DISPOSITIF RETENU
 
@@ -13687,14 +13466,13 @@ Les entreprises sauront que si leur situation n'est pas régularisée, par un pa
 En outre, les droits du débiteur seront élargis avec la création d'une exception supplémentaire à la publicité en cas de dépôt par le redevable d'une réclamation d'assiette régulière, assortie d'une demande de sursis de paiement. Ce nouveau dispositif permettra de lever la publicité lorsque la dette est contestée et d'un montant parfois peu élevé.
 
 <!-- p. 466 -->
-<!-- pied-page: 226 -->
 
 Enfin, le relèvement du seuil de publicité obligatoire de 15 000 € à 200 000 €, par voie de décret, permettra de circonscrire la publicité aux cas présentant un réel enjeu financier en préservant l'information des tiers et de ne pas détériorer, pour les entreprises présentant des dettes d'un montant inférieur à ce seuil, leur santé économique par l'effet réputationnel de la publicité.
 
 Le régime des exonérations de publicité est une garantie actuelle des droits du redevable déjà prévues par le législateur dans certains cas : plan de règlement échelonné respecté, pour certaines catégories de redevables (professions libérales, artisans, agriculteurs, particuliers accomplissant des actes de commerce isolés, personnes morales de droit public), dans le cas des droits d'enregistrement. Le dispositif d'exonération en cas de réclamation d'assiette s'inscrit dans ce régime d'exonération déjà existant.
 
 <!-- tableau id=p466-t274 pages=466-467 -->
-A titre illustratif, le tableau ci-dessous présente les étapes de la procédure avant et après la réforme de la périodicité de la publicité du privilège du Trésor :
+- **Titre** : A titre illustratif, le tableau ci-dessous présente les étapes de la procédure avant et après la réforme de la périodicité de la publicité du privilège du Trésor :
 
 | Etapes de la procédure | Avant réforme | Après réforme |
 | --- | --- | --- |
@@ -13706,10 +13484,8 @@ A titre illustratif, le tableau ci-dessous présente les étapes de la procédur
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- pied-page: 227 -->
 
 <!-- p. 468 -->
-<!-- pied-page: 228 -->
 
 ##### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -13734,7 +13510,6 @@ Outre l'automatisation des travaux et la simplification en termes de gestion, la
 [^185]: 185 Chambres de commerce et d'industrie et greffes des tribunaux de commerce sur le résultat de l’activité grâce au dépôt obligatoire des comptes sociaux annuels : bilan, compte de résultat et annexes accompagnés du rapport du commissaire aux comptes.
 
 <!-- p. 469 -->
-<!-- pied-page: 229 -->
 
 ##### 5. MODALITÉS D’APPLICATION
 
@@ -13753,7 +13528,6 @@ L'application de la mesure nécessite un décret en Conseil d’Etat et un décr
 [^186]: 186 Ce coût est calculé sur la base des tarifs des greffes des tribunaux de commerce avec frais postaux qui sont de 3,28 € TTC pour une 1ère publicité et 4,06 € pour un renouvellement. On estime que la moitié des frais de publicité (36 200 /2) est constitué par les premières publicités et que l'autre moitié est constituée par des renouvellements.
 
 <!-- p. 470 -->
-<!-- pied-page: 230 -->
 
 ### Article 18 relatif au traitement des créances publiques en procédure collective
 
@@ -13774,7 +13548,6 @@ Dans le dispositif dérogatoire actuel, le délai de droit commun est complété
 [^187]: 187 Source : INFOGREFFE
 
 <!-- p. 471 -->
-<!-- pied-page: 231 -->
 
 Cependant, par quatre arrêts du 25 octobre 2017188, la Cour de cassation a considéré que seul l'engagement d'une procédure de contrôle fiscal ou de rectification de l'impôt est visée par la notion de "procédure administrative d'établissement de l'impôt" à l'exclusion d'une liquidation en cours d'imposition courante.
 
@@ -13793,7 +13566,6 @@ Le présent article a pour objet de préciser les délais nécessaires au créan
 188Cass. com, 25 octobre 2017, n°s 16-18938, 16-18939, 16-18940, 16-18942 l'impôt, ou la date butoir du dépôt par le mandataire de son compte rendu de fin de mission, dans le cas d'une procédure de contrôle ou de rectification de l'impôt. Dans le cadre des liquidations judiciaires et des liquidations judiciaires simplifiées, le délai de droit commun, prévu par l'article L. 624-1 du code de commerce, continue à s'appliquer.
 
 <!-- p. 472 -->
-<!-- pied-page: 232 -->
 
 L'objectif de la mesure est de favoriser la clôture de la procédure collective et, par corollaire, le rebond rapide de l'entreprise en préservant les possibilités de paiement des créances publiques et sociales pour lesquelles la date du fait générateur et de l'exigibilité diffèrent.
 
@@ -13810,7 +13582,6 @@ Option 2 (retenue) : il semble préférable de préciser le régime dérogatoire
 La mesure proposée en matière de déclaration de créances à titre provisionnel  clarifie la notion d'établissement de l'impôt et sécurise juridiquement le dispositif dérogatoire en le rendant plus intelligible dans l'esprit de l'ordonnance de 2014 susmentionnée. Il apparaît en effet nécessaire de préciser dans le texte, les délais dans lesquels les comptables publics peuvent émettre leurs titres pour être admis au passif de la procédure collective sans pour autant en rallonger les délais actuels pour favoriser rapidement le rebond de l'entreprise.
 
 <!-- p. 473 -->
-<!-- pied-page: 233 -->
 
 ##### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -13839,7 +13610,6 @@ Les dispositions du présent article s'appliquent aux procédures collectives ou
 Les présentes dispositions seront applicables en France métropolitaine et en outre-mer.
 
 <!-- p. 474 -->
-<!-- pied-page: 234 -->
 
 ### Article 19 relatif aux clauses de solidarité dans les baux commerciaux
 
@@ -13860,7 +13630,6 @@ En 2017191, on dénombrait 952 plans de cession totale ou partielle d’entrepri
 [^191]: 191 Statistiques du ministère de la justice.
 
 <!-- p. 475 -->
-<!-- pied-page: 235 -->
 
 Le bail commercial est souvent le principal actif cessible des petites et moyennes entreprises. Or les clauses de « garantie inversée » interdisent ou presque toute reprise en plan de cession. Ainsi, dans une affaire soumise à la 12e Chambre du tribunal de commerce de Paris le 22 février 2017, le débiteur, preneur d’un bail commercial dans lequel il exploitait un bar, devait plus de 600 000 € d’arriérés de loyers. Compte tenu de l’inscription dans le contrat de bail commercial d’une clause de « garantie « inversée », il a été impossible de trouver un repreneur qui accepte de régler ces arriérés de loyers. L’entreprise s’est retrouvée en liquidation judiciaire, sans reprise du bail, avec la perte de 6 emplois.
 
@@ -13881,7 +13650,6 @@ En droit positif, la clause de « garantie inversée » est ainsi opposable au r
 [^194]: 194 (cf. CA Versailles, 13e ch., 12 mars 2015, n° 14/02599 et 14/03274
 
 <!-- p. 476 -->
-<!-- pied-page: 236 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -13904,7 +13672,6 @@ La question a été posée de savoir si la clause de « garantie inversée » ne
 [^197]: 197 Analyse des difficultés découlant de la situation actuelle ; Analyse de l’inadaptation des règles en vigueur ; Exposé de la nécessité d’adopter des dispositions nouvelles.
 
 <!-- p. 477 -->
-<!-- pied-page: 237 -->
 
 Il apparaît dès lors nécessaire de réputer non écrites les clauses de « garantie inversée » imposant une solidarité au repreneur avec l’ancien locataire.
 
@@ -13927,7 +13694,6 @@ L’option large consiste à réputer non écrites les clauses de « garantie in
 [^198]: 198 Exemple de rédaction : « le cessionnaire sera dans tous les cas, du seul fait de la cession, garant du paiement par le preneur de la totalité des sommes dues au titre du présent bail par ledit preneur à la date de la cession ».
 
 <!-- p. 478 -->
-<!-- pied-page: 238 -->
 
 La seconde option, au champ d’application plus réduit, consiste à réputer non écrites les clauses de « garantie inversée » des baux, uniquement en cas de cession judiciaire organisée en plan de cession, c’est-à-dire lorsque la poursuite d’activité et le maintien de l’emploi constituent, à côté du paiement des créanciers, les objectifs et les critères légaux de la cession conformément à l’article L. 642-5 du code de commerce199.
 
@@ -13940,7 +13706,6 @@ Il est dès lors proposé de modifier l’article L. 642-7 du code de commerce a
 [^199]: 199 Article L. 642-5 du code de commerce (extrait) : « le tribunal retient l'offre qui permet dans les meilleures conditions d'assurer le plus durablement l'emploi attaché à l'ensemble cédé, le paiement des créanciers et qui présente les meilleures garanties d'exécution ».
 
 <!-- p. 479 -->
-<!-- pied-page: 239 -->
 
 ##### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -13965,7 +13730,6 @@ En dehors du champ d’application du règlement (UE) n° 2015/848, la jurisprud
 [^201]: 201 C. cass., 1ère civ., 19 novembre 2000, n° 00-22334, BC 214 ; C. cass., com. 21 mars 2006, n° 04-17.869, BC 74.
 
 <!-- p. 480 -->
-<!-- pied-page: 240 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -13986,7 +13750,6 @@ Le fait de réputer non écrites les clauses de « garantie inversée » des con
 La modification envisagée ne devrait pas avoir d’impact significatif sur les services des tribunaux.
 
 <!-- p. 481 -->
-<!-- pied-page: 241 -->
 
 ##### 5. MODALITÉS D’APPLICATION
 
@@ -14003,7 +13766,6 @@ Elles sont également applicables dans les îles Wallis et Futuna. Le 6° du I d
 Elles ne sont en revanche pas rendues applicables en Nouvelle-Calédonie et en Polynésie française où le droit des entreprises en difficulté est une compétence locale.
 
 <!-- p. 482 -->
-<!-- pied-page: 242 -->
 
 ## CHAPITRE II : DES ENTREPRISES PLUS INNOVANTES
 
@@ -14026,7 +13788,6 @@ De façon schématique, les produits spécifiquement créés pour l’épargne r
 On trouve ainsi, au sein des entreprises :
 
 <!-- p. 483 -->
-<!-- pied-page: 243 -->
 
 -des plans à cotisations définies, dits « article 83 », qui visent à compléter la retraite de certaines catégories de salariés (principalement les cadres), voire de tous les salariés ; - des plans à prestations définies, avec des droits conditionnés à l’achèvement  de la carrière dans l’entreprise, dits « article 39 » (régimes de retraite « maison » ou pour les cadres dirigeants) ; - des dispositifs d’épargne en vue de la retraite avec le PERCO (plan d’épargne retraite collectif, créé en 2003).
 
@@ -14047,14 +13808,11 @@ Les PERCO, produits collectifs souscrits dans le cadre de l’entreprise, prése
 [^202]: 202 Introduits par la loi n°94-126 du 11 février 1994 relative à l'initiative et à l'entreprise individuelle.
 
 <!-- p. 484 -->
-<!-- pied-page: 244 -->
 
 Le tableau ci-après précise les règles de fonctionnement, de fiscalité et de traitement social des différents produits, ainsi que les publics ciblés et les encours concernés203.
 
-##### Tableau récapitulatif des masses financières en jeux / des règles juridiques et fiscales applicables
-
 <!-- tableau id=p484-t199 pages=484 -->
-Tableau récapitulatif des masses financières en jeux / des règles juridiques et fiscales applicables
+- **Titre** : Tableau récapitulatif des masses financières en jeux / des règles juridiques et fiscales applicables
 
 | Nom du dispositif | Article 83 du CGI/L.242-1 CSS | Loi Madelin et Madelin agricole | PERP | PERCO |
 | --- | --- | --- | --- | --- |
@@ -14072,7 +13830,6 @@ Tableau récapitulatif des masses financières en jeux / des règles juridiques 
 [^204]: 204 VFU : versement forfaitaire unique.
 
 <!-- p. 485 -->
-<!-- pied-page: 245 -->
 
 <!-- tableau id=p485-t073 pages=485 -->
 | Nom du dispositif | Article 83 du Loi Madelin et PERP CGI/L.242-1 CSS Madelin agricole | PERCO |
@@ -14085,7 +13842,6 @@ Tableau récapitulatif des masses financières en jeux / des règles juridiques 
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- pied-page: 246 -->
 
 <!-- tableau id=p486-t073 pages=486-487 -->
 | Nom du dispositif | Article 83 du CGI/L.242-1 CSS | Loi Madelin et Madelin agricole | PERP | PERCO |
@@ -14098,10 +13854,8 @@ Tableau récapitulatif des masses financières en jeux / des règles juridiques 
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- pied-page: 247 -->
 
 <!-- p. 488 -->
-<!-- pied-page: 248 -->
 
 ##### 1.1.2 Diagnostic détaillé
 
@@ -14130,7 +13884,6 @@ Les porteurs de PERCO sont propriétaires des parts et actions des organismes de
 [^205]: 205 Sources : Fédération française de l’assurance (FFA) et Association française de gestion financière (AFG).
 
 <!-- p. 489 -->
-<!-- pied-page: 249 -->
 
 d) Des produits d’épargne peu développés206
 
@@ -14157,7 +13910,6 @@ D’autre part, le cadre juridique actuel présente de nombreuses limites en mat
 [^207]: 207 Cf. Objectifs poursuivis – b) dynamiser la gestion des encours
 
 <!-- p. 490 -->
-<!-- pied-page: 250 -->
 
 - d’environnement concurrentiel, car le cloisonnement des produits d’assurance d’une part, réservés à des entreprises d’assurance, et des PERCO d’autre part, réservés à des sociétés de gestion d’actifs, n’est pas justifiée par la nature ni par les caractéristiques de ces produits.
 
@@ -14178,7 +13930,6 @@ o un produit universel, c’est-à-dire proposé à l’ensemble des salariés d
 salariés (comme les contrats « article 83 », alimentés par des cotisations obligatoires et des versements facultatifs).
 
 <!-- p. 492 -->
-<!-- pied-page: 252 -->
 
 ##### 2.2.2 Objectifs détaillés
 
@@ -14201,7 +13952,6 @@ Les opérations liées au PERP font aujourd’hui l’objet d’une comptabilit�
 208 https://www.afg.asso.fr%2Fwp-content%2Fuploads%2F2018%2F03%2F2018_03_20_CP-AFG-Epargne-salariale-au-31-d%25C3%25A9cembre-2017-.pdf&usg=AOvVaw13oVMZqryVvVRFKIb6hFWI.
 
 <!-- p. 493 -->
-<!-- pied-page: 253 -->
 
 -en premier lieu, protéger les actifs correspondant aux engagements de retraite afin de préserver les droits des assurés en cas de défaillance de l’entreprise d’assurance ;
 
@@ -14222,7 +13972,6 @@ La clientèle « captive » de l’épargne retraite est confrontée aux difficu
 Dans le contexte de l’harmonisation des règles applicables à ces produits, il pourra être mis fin au cloisonnement de l’offre. Seules les entreprises d’assurance resteront cependant autorisées à proposer des produits comportant des garanties en capital ou biométriques, dès lors que ces garanties supposent la mobilisation de fonds propres et l’assujettissement à des règles prudentielles spécifiques telles que celles auxquelles sont soumises les entreprises d’assurance.
 
 <!-- p. 494 -->
-<!-- pied-page: 254 -->
 
 e) Accroitre l’attractivité des produits d’épargne retraite
 
@@ -14241,7 +13990,6 @@ Les modalités de sortie et la fiscalité applicable ont fait l’objet d’une 
 L’étude d’impact établie en 2017 par la Commission européenne dans le cadre du projet de « pan european pension product » (PEPP) montre que de nombreux pays européens proposent des sorties en capital des produits d’épargne retraite supplémentaire. Ainsi, sur un échantillon de 49 produits d’épargne retraite supplémentaire individuelle proposés dans les 28 pays membres, 56 % autorisent des sorties totales ou partielles en capital.
 
 <!-- p. 495 -->
-<!-- pied-page: 255 -->
 
 Ce résultat converge avec les données produites par la Fédération française de l’assurance : sur un échantillon de 13 Etats membres de l’Union européenne209, 7 Etats, représentant 65 % de la population de l’échantillon, autorisent une sortie intégrale en capital (Pays-Bas, Autriche, Italie, Belgique, Espagne, Irlande, Royaume-Uni). Parmi ces 7 Etats, seuls l’Autriche et les Pays avantagent fiscalement la sortie en rente210. Dans les 5 autres Etats, la sortie en capital est majoritaire, qu’elle soit fiscalement avantagée (Espagne, Irlande, Royaume-Uni) ou neutre fiscalement (Italie, Belgique).
 
@@ -14254,7 +14002,6 @@ Au Royaume-Uni, une réforme entrée en vigueur le 1er avril 2015 (« pension fr
 [^210]: 210 Dans les 2 cas, la sortie en rente est majoritaire dans les choix des clients, même si l’avantage fiscal est limité En Autriche, les sorties en rente sont exonérées d’IR, alors que les sorties en capital sont soumises à un prélèvement de 6%. Aux Pays-Bas, les sorties en capital sont fiscalisées à l’IR si le taux de remplacement dépasse 70%, contre 100% pour les sorties en rente. Source : FFA
 
 <!-- p. 496 -->
-<!-- pied-page: 256 -->
 
 Un premier bilan établi fin 2017 par la Financial conduct authority (FCA)211 montre que les épargnants ont bien accueilli la réforme. Si les sorties en capital sont plus fréquentes, certains épargnants continuent de privilégier la sortie en rente. Les observations montrent que les sorties en capital n’ont pas donné lieu à des achats déraisonné, les retraités utilisant leur capital pour des placements prudents (32 %) ou en actions (20 %), pour des remboursements de prêts (14 %) ou pour d’autres dépenses (34 %). L’enjeu principal de consolidation de la réforme réside dans le renforcement du devoir de conseil apporté aux épargnants au moment du départ en retraite, tant pour le choix de la modalité de sortie que pour le placement des capitaux retirés.
 
@@ -14269,7 +14016,6 @@ Au Danemark, la sortie en rente est privilégiée. Les produits d’épargne ret
 [^211]: 211 FCA Retirement outcomes review: interim report - https://www.fca.org.uk/publications/market-studies/retirement-outcomes-review
 
 <!-- p. 497 -->
-<!-- pied-page: 257 -->
 
 Aux Pays-Bas, le 3ème pilier du système de retraite représente 10 % des revenus des retraités (contre 50 % pour les retraites de base du 1er pilier et 40 % pour les retraites professionnelles collectives du 2ème pilier). A l’entrée, les versements sont déductibles de l’impôt sur le revenu, dans la limite de 13,5 % du salaire brut et de 12 362 € par an. A la sortie, les retraits en capital sont fiscalisés à l’IR lorsque le taux de remplacement dépasse 70 %. Les sorties en rente sont soumises à l’IR lorsque le taux de remplacement dépasse 100 %212
 
@@ -14288,7 +14034,6 @@ Il a semblé préférable d’engager cette réforme d’ampleur en trois étape
 [^212]: 212 Source : FFA
 
 <!-- p. 498 -->
-<!-- pied-page: 258 -->
 
 ##### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -14307,7 +14052,6 @@ Ces normes communes ne seront rendues applicables qu’à compter d’une date q
 Les mesures à prendre devront tenir compte des dispositions de la directive n° 2014/50/UE du Parlement européen et du Conseil du 16 avril 2014 relative aux prescriptions minimales visant à accroître la mobilité des travailleurs entre les États membres en améliorant l'acquisition et la préservation des droits à pension complémentaire, dont la transposition fait l’objet d’un article du présent projet de loi.
 
 <!-- p. 499 -->
-<!-- pied-page: 259 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -14326,7 +14070,6 @@ En généralisant une modalité de gestion financière plus adaptée à ces enga
 [^213]: 213 Source : direction de la recherche, des études, de l'évaluation et des statistiques (DREES).
 
 <!-- p. 500 -->
-<!-- pied-page: 260 -->
 
 <!-- tableau id=p500-t141 pages=500 -->
 |  |  | Investissement en equity (réallocation en Mds€) | Investissement en equity (réallocation en Mds€) | Taux d'equity dans les engagements de retraite après la réforme (actuellement 15%) | Taux d'equity dans les engagements de retraite après la réforme (actuellement 15%) |
@@ -14355,7 +14098,6 @@ A l’issue de la réforme de l’épargne retraite, le ré-arbitrage des déten
 [^215]: 215 DREES, Etudes et résultats, Prévoir sa retraite : une personne sur cinq épargne, n°880, avril 2014
 
 <!-- p. 501 -->
-<!-- pied-page: 261 -->
 
 <!-- tableau id=p501-t073 pages=501 -->
 | Taux equity | Assurance-vie classique › 18%216 | Retraite supplémentaire en gestion pilotée › 35%217 |
@@ -14384,7 +14126,6 @@ Au-delà des impacts positifs sur le financement en fonds propres des entreprise
 [^218]: 218 Ce qui équivaut à une réorientation de 22% des détenteurs d’assurance-vie parmi les 23% qui épargnent principalement pour la retraite.
 
 <!-- p. 502 -->
-<!-- pied-page: 262 -->
 
 ##### 4.2.3 Impacts budgétaires
 
@@ -14405,7 +14146,6 @@ Il est attendu une réallocation de l’épargne des ménages en faveur des disp
 Situation actuelle : transférabilité limitée
 
 <!-- p. 503 -->
-<!-- pied-page: 263 -->
 
 <!-- tableau id=p503-t073 pages=503 -->
 | De -> Vers | PERP | Madelin | Article 83 | PERCO |
@@ -14439,7 +14179,6 @@ Par exemple, un épargnant ayant acquis tout au long de sa carrière 20 000 € 
 [^219]: 219 Etude OCDE 2010 : Assessing default investment strategies in defined contribution pension plans.
 
 <!-- p. 504 -->
-<!-- pied-page: 264 -->
 
 La présente étude d’impact ne peut déterminer avec précision les effets attendus de la possibilité de dénouer le plan par le paiement d’un capital. En effet, le comportement des épargnants dépendra largement de la différence de traitement fiscal applicable aux sorties en rente et en capital, qui sera déterminée en loi de finances. Toutefois, il convient de relever plusieurs éléments :
 
@@ -14458,7 +14197,6 @@ Tandis que les règles actuelles qui régissent les différents produits d’ép
 [^221]: 221 Données de place et document de travail du COR.
 
 <!-- p. 505 -->
-<!-- pied-page: 265 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -14487,7 +14225,6 @@ Les sujets traités par cet article n’appellent pas de dispositions relatives 
 Les dispositions du présent article du projet de loi nécessitent les textes d’application suivants :
 
 <!-- p. 506 -->
-<!-- pied-page: 266 -->
 
 -un décret définissant les conditions d’application des dispositions relatives au versement dans des plans d’épargne retraite d’entreprise, en l'absence de compte épargne-temps dans l'entreprise, des sommes correspondant à des jours de repos non pris ; - un décret en Conseil d’Etat et un décret qui délimiteront les conditions et modalités d’affectation des versements dans les plans d’épargne retraite ; - un décret en Conseil d’Etat prévoyant, en cas de transfert des droits individuels, les conditions et limites selon lesquelles un contrat d’assurance peut prévoir de réduire la valeur de transfert ; - un décret en Conseil d’Etat qui précisera les conditions d’application des dispositions relatives à l’information des titulaires ; - un décret qui déterminera les modalités d’affectation de l'allocation de l'épargne mentionnée au deuxième alinéa de l’article L. 224-3 du code monétaire et financier ; - un décret fixera l’entrée en vigueur des dispositions du I et du II du présent article.
 
@@ -14496,7 +14233,6 @@ Les dispositions du présent article du projet de loi nécessitent les textes d�
 Pour la partie III de l’article habilitant le Gouvernement à prendre des mesures par voie d’ordonnance, un délai de 12 mois est proposé compte tenu des travaux restant à mener en concertation avec les différents acteurs pour définir les paramètres de la réforme et de la nécessité d’intervenir dans de nombreux codes, impliquant un travail interministériel important (code des assurances, code monétaire et financier, code de la mutualité, code de la sécurité sociale, code du travail, code de commerce et code général des impôts).
 
 <!-- p. 507 -->
-<!-- pied-page: 267 -->
 
 ### Article 21 relatif à différentes mesures pour renforcer le rôle de l'assurance-vie dans le financement de l'économie
 
@@ -14519,7 +14255,6 @@ Les contrats d’assurance-vie peuvent être composés de trois supports différ
 [^222]: 222 Sources : Fédération française de l’assurance, Autorité de contrôle prudentiel et de résolution.
 
 <!-- p. 508 -->
-<!-- pied-page: 268 -->
 
 La baisse constante des taux obligataires enregistrée ces dernières années a fragilisé le modèle de l’assurance-vie investie principalement sur des supports en euros. Le taux de rendement de l’actif des assureurs est ainsi passé de 4,2 % en 2008 à moins de 3 % en 2016 selon l’ACPR.
 
@@ -14540,7 +14275,6 @@ Par ailleurs, les fonds professionnels de capital investissement (FPCI), qui con
 [^223]: 223 Source : Fédération française de l’assurance.
 
 <!-- p. 509 -->
-<!-- pied-page: 269 -->
 
 Enfin, une minorité de contribuables français parmi les plus fortunés utilisent les marges de manœuvre offertes à l’étranger dans le paiement de la prime de leur contrat d’assurance pour y placer leurs propres titres de sociétés et bénéficier du régime fiscal français de l’assurance-vie, plus favorable que le droit commun notamment en matière de fiscalité successorale.
 
@@ -14561,7 +14295,6 @@ Cela tient en premier lieu aux plus strictes conditions d’investissement en as
 [^225]: 225 Cour de cassation, 2e chambre civile, 19 mai 2016, n° 15-13606.
 
 <!-- p. 510 -->
-<!-- pied-page: 270 -->
 
 Cela s’explique également par l’insécurité juridique issue des dispositions concernant le paiement en titres de son contrat. En effet, la loi du 6 août 2015 précitée a introduit une règle anti-abus pour éviter que les assurés aient recours à ce dispositif pour contourner les règles d’imposition des plus-values ou des transmissions de titres de sociétés.
 
@@ -14582,7 +14315,6 @@ Cet article vise à :
 [^226]: 226 cf. les articles L.132-5-1 et L.132-13 du code des assurances qui évoquent « les sommes versées ».
 
 <!-- p. 511 -->
-<!-- pied-page: 271 -->
 
 -moderniser le dispositif euro-croissance, adapté à l’investissement de moyen-terme en assurance-vie ; - améliorer les conditions d’investissement en capital-investissement dans les contrats d’assurance-vie en unités de compte ; - clarifier les modalités de paiement de la prime d’un contrat pour éviter les pratiques d’optimisation fiscale constatée à l’étranger. Cette dernière mesure poursuit l’objectif de limiter la concurrence faussée exercée par les contrats à l’étranger ne respectant les règles d’investissement permettant d’éviter tout contournement fiscal. Elle poursuit également un objectif de lutte contre les pratiques d’optimisation fiscale à travers la souscription de contrats à l’étranger dans lesquels sont placés des titres de sociétés familiales.
 
@@ -14597,7 +14329,6 @@ Une deuxième série de mesures vise améliorer les conditions d’investissemen
 D’une part, en réponse à l’insécurité juridique liée à la rédaction actuelle de la clause anti-abus, le projet de loi améliore sa rédaction en instaurant un seuil pour apprécier la condition de détention familiale de titres identiques à ceux remis par l’assureur, en s’inspirant de la clause similaire existante pour le plan d’épargne en actions (article L. 221-31 du code monétaire et financier). A travers l’instauration d’un seuil de 10 % de détention de titres détenus en propre en-dehors de l’assurance-vie au moment du paiement au-delà duquel le paiement en titres du contrat d’assurance-vie n’est plus possible, la mesure adopte une approche proportionnée pour lutter contre les risques d’optimisation fiscale et pour inciter les assureurs à proposer des supports d’investissement pour lesquels ils souhaitent se prémunir d’un risque de liquidité. De plus, le projet de loi prévoit que lorsque le souscripteur du contrat opte pour la remise en titre, cette option est réputée s’appliquer aussi au bénéficiaire, sauf mention expresse contraire.
 
 <!-- p. 512 -->
-<!-- pied-page: 272 -->
 
 D’autre part, l’article ouvre également la possibilité pour des assurés d’investir via des unités de comptes dans des fonds professionnels, dans des conditions proches sur le modèle des règles existantes pour les investisseurs en direct. Cette mesure s’inscrit dans le respect des principes de devoir de conseil et de protection suffisante de l’épargne définis également au niveau législatif.
 
@@ -14622,7 +14353,6 @@ Conformément à l’article 7 du règlement n° 593 du Parlement européen et d
 [^227]: 227 Sur le fondement de l’article 23 de la directive 2002/83/CE du 5 novembre 2002.
 
 <!-- p. 513 -->
-<!-- pied-page: 273 -->
 
 Dans ce contexte, seule une disposition d’intérêt général de droit interne pourrait limiter la commercialisation de ces contrats.
 
@@ -14645,7 +14375,6 @@ Le financement des entreprises en fonds propres en France, notamment des PME, po
 Les mesures relatives à l’euro-croissance n’ont pas d’impact budgétaire direct. La mesure visant à empêcher les pratiques d’optimisation fiscale issues de l’apport en titres dans des contrats d’assurance-vie peut avoir un impact budgétaire positif, néanmoins difficilement estimable en l’absence de données sur les montants concernés.
 
 <!-- p. 514 -->
-<!-- pied-page: 274 -->
 
 ##### 4.3. IMPACTS SUR LES PARTICULIERS
 
@@ -14676,7 +14405,6 @@ Les dispositions sont applicables sur le territoire de la République française
 [^228]: 228 Source : Fédération française de l’assurance, 2017.
 
 <!-- p. 515 -->
-<!-- pied-page: 275 -->
 
 En revanche, le texte n’est pas applicable à la Nouvelle-Calédonie et la Polynésie française qui disposent d’une compétence propre en matière d’assurance. En outre, l’extension des dispositions à Wallis-et-Futuna dépasse le cadre du présent texte. Les articles de la partie législative et des parties règlementaires du code des assurances, dans leur rédaction postérieure à la promulgation de la loi n°91-716 du 26 juillet 1991 portant diverses dispositions d'ordre économique et financier, n’ont pas été étendus à Wallis-et-Futuna. Il ne s’agit pas de les étendre avec ce texte.
 
@@ -14689,7 +14417,6 @@ Par ailleurs, un décret en Conseil d’Etat définira les conditions d’applic
 Enfin, un décret en Conseil d’Etat déterminera les fonds concernés et les conditions de souscription pour l’accès à des fonds professionnels à travers les unités de compte.
 
 <!-- p. 516 -->
-<!-- pied-page: 276 -->
 
 ### Article 22 relatif à la simplification de l’accès des entreprises aux marchés financiers
 
@@ -14712,7 +14439,6 @@ Le déclin relatif des introductions en bourse peut s’expliquer par trois prin
 [^231]: 231 Rapport annuel de l’observatoire du financement des entreprises par le marché (octobre 2017).
 
 <!-- p. 517 -->
-<!-- pied-page: 277 -->
 
 lui est possible d’agir sur les contraintes réglementaires pesant sur les sociétés cotées dans la limite de la marge de manœuvre laissée par le droit de l’Union européenne.
 
@@ -14727,7 +14453,6 @@ Cette situation, d’une offre au public de titres financiers « directe », cor
 En vertu de l’article L. 433-4, II et III du Code monétaire et financier, le ou les actionnaires majoritaires, agissant seuls ou de concert, représentant au moins 95 % du capital ou des droits de vote peuvent, moyennant indemnisation, exiger le transfert à leur profit des titres détenus par les actionnaires minoritaires, communément appelé « squeeze out ». Conformément à l’article L. 433-4, II, du code monétaire et financier et à l’article 237-1 du règlement général de l’Autorité des marchés financiers (RG AMF), le retrait obligatoire peut être mis en œuvre à la suite d’une demande ou d’une offre de retrait233 visée à l’article L. 433-4, I, 1° du Code monétaire et financier234. En vertu de l’article L. 433-4, III, du Code monétaire et financier et à l’article 237-14 du RG AMF, le retrait obligatoire peut également être mis en œuvre à l’issue de toute offre publique (c’est-à-dire une offre autre qu’une offre de retrait)235.
 
 <!-- p. 518 -->
-<!-- pied-page: 278 -->
 
 Les conditions de mise en œuvre de cette procédure de retrait obligatoire sont les suivantes :
 
@@ -14744,7 +14469,6 @@ Les conditions de mise en œuvre de cette procédure de retrait obligatoire sont
 [^237]: 237 Art. L. 433-4, V, du code monétaire et financier : « le 1° du I et les II à IV sont également applicables, dans les conditions et selon les modalités fixées par le règlement général de l'Autorité des marchés financiers, aux instruments financiers négociés sur tout marché d'instruments financiers ne constituant pas un marché réglementé d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen, lorsque la personne qui gère ce marché en fait la demande auprès de cette autorité ».
 
 <!-- p. 519 -->
-<!-- pied-page: 279 -->
 
 - le retrait obligatoire peut porter sur les titres donnant ou pouvant donner accès au capital238 ;
 
@@ -14765,7 +14489,6 @@ D’une part, cela alourdit la lecture car les dispositions spéciales venant, s
 [^238]: 238 Conformément à l’article L. 433-4, IV du code monétaire et financier et à l’art. 237-1 du RG AMF, il en va ainsi « dès lors que les titres de capital susceptibles d'être créés par conversion, souscription, échange, remboursement, ou de toute autre manière, des titres donnant ou pouvant donner accès au capital non présentés, une fois additionnés avec les titres de capital existants non présentés, ne représentent pas plus de 5 % de la somme des titres de capital existants et susceptibles d'être créés ».
 
 <!-- p. 520 -->
-<!-- pied-page: 280 -->
 
 D’autre part, cela gêne l’interprétation, car coexistent au sein des mêmes articles des dispositions de source et d’inspiration différentes : le droit des sociétés cotées est en effet principalement issu de directives européennes qui poursuivent des objectifs précis que l’on tend à perdre de vue lorsqu’on en disperse les dispositions au sein d’articles ayant un objet initial distinct.
 
@@ -14780,7 +14503,6 @@ Le régime français actuel des offres publiques de titres financiers est l’h�
 [^239]: 239 https://www.insee.fr/fr/statistiques/3152833, p. 64
 
 <!-- p. 521 -->
-<!-- pied-page: 281 -->
 
 Par ailleurs, la réglementation française sur la commercialisation des produits et services financiers ou bancaires, prévu à l’article L. 341-1 du code monétaire et financier, se caractérise par son encadrement très strict, notamment s’agissant des conditions de vente lors du démarchage et du statut des personnes physiques ou morales habilitées à faire du démarchage. Pour renforcer la protection des investisseurs, il a été décidé que le code monétaire et financier apporterait ainsi un cadre juridique aux conditions de démarchage bancaire ou financier, lequel va au-delà du cadre européen fixé par la directive « MiFID 2 ».
 
@@ -14797,7 +14519,6 @@ Suite à un échange informel au sein de l’Agence européenne des marchés fin
 [^240]: 240 Depuis, l’Allemagne a relevé de 1 à 2,5 millions € son seuil d’exemption de prospectus pour les offres de financement participatif.
 
 <!-- p. 522 -->
-<!-- pied-page: 282 -->
 
 Les Pays-Bas appliquent, depuis le 1er octobre 2017241, un seuil de 5 millions d’euros (au lieu de 2,5 millions d’euros antérieurement) pour les offres au public de titres financiers242 ce qu’il importe de prendre en considération dans la décision française puisqu’il s’agit du deuxième marché de l’opérateur Euronext, qui organise la bourse de Paris. Toutes les offres inférieures à ce seuil doivent être notifiées à l’AFM, l’équivalent néerlandais de l’AMF – en lui adressant certaines informations « basiques » sur l’émetteur et l’offre – et faire l’objet d’un nouveau document d’information simplifié, présenté comme proche du document clé d’information (« DICI » ou « KID » en anglais) de la réglementation européenne de protection des consommateurs financiers dit « PRIIPs » et qui inclut, notamment, des informations sur les risques majeurs, le marché cible, la nature de l’investissement et les coûts. Ce document ne fait pas l’objet d’un visa préalable et la documentation commerciale doit y faire référence.
 
@@ -14812,7 +14533,6 @@ L’autorité belge de régulation (FSMA) a indiqué à l’AMF qu’une consult
 [^243]: 243 Relèvement du seuil d’OPA de 30 % à 50 % pour les sociétés dont les actions sont cotées sur Alternext et le Marché Libre (dénominations telles que mentionnées dans le document de consultation), introduction d’un régime spécifique pour les OPA sur titres de créance, suppression de l’approbation par la FSMA des « autres documents et avis se rapportant à une offre publique ».
 
 <!-- p. 523 -->
-<!-- pied-page: 283 -->
 
 « significativement plus concise qu’un prospectus » et dont un avant-projet d’arrêté fixe le contenu.
 
@@ -14837,7 +14557,6 @@ Le droit espagnol, depuis 2010, dédie un titre du code de commerce aux sociét�
 La méthode proposée ici se rapproche de la démarche du législateur espagnol. Elle consiste à dédier un chapitre du code de commerce aux sociétés cotées, après avoir rapatrié dans le code monétaire et financier les dispositions issues des grandes directives européennes relatives aux marchés financiers.
 
 <!-- p. 524 -->
-<!-- pied-page: 284 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -14856,7 +14575,6 @@ Il est proposé d’abaisser le seuil de retrait obligatoire en fixant comme con
 Sur la période 2015-2017, selon l’AMF, sur 38 offres publiques déposées par des initiateurs détenant moins de 95 % de la cible et ayant annoncé leur intention de mettre en œuvre une procédure de retrait obligatoire à l’issue de l’offre public, 12 initiateurs n’avaient pas atteint le seuil de 95 % à la clôture de l’offre, soit près de 32 % des cas. Sur ces 12 offres publiques,
 
 <!-- p. 525 -->
-<!-- pied-page: 285 -->
 
 42 % avaient atteint le seuil de 90 % du capital et des droits de vote et auraient pu mettre en œuvre un retrait obligatoire si le seuil avait été moins élevé.
 
@@ -14875,7 +14593,6 @@ Il est proposé d’améliorer la lisibilité du droit français des sociétés 
 Par ailleurs, il est proposé d’habiliter le Gouvernement à réformer le droit français des offres au public de titres financiers et de démarchage afin de le mettre en conformité avec le droit de l’Union européenne. Ces modifications sont appelées d’une part par l’effet direct du « règlement Prospectus 3 » qui entrera en vigueur complète le 21 juillet 2019 et par le choix du Premier ministre de procéder à une revue systématique des cas de « sur-transposition » du droit de l’union européenne d’autre part, concernant le démarchage bancaire et financier formulé dans la circulaire du 26 juillet 2017.
 
 <!-- p. 526 -->
-<!-- pied-page: 286 -->
 
 Il est nécessaire recourir à la loi dès lors que la réforme implique de modifier la partie législative du code de commerce et du code monétaire et financier par voie d’ordonnance, conformément à l’article 38 de la Constitution.
 
@@ -14902,7 +14619,6 @@ Nettoyer le droit commun des sociétés anonymes des dispositions applicables au
 Dans le même temps, isoler le droit des sociétés cotées dans un chapitre dédié permettrait de disposer d’un corpus bien identifié et aisément accessible et de retrouver le sens de ces dispositions spéciales brouillé par leur dispersion : améliorer la gouvernance, renforcer l’information des actionnaires, accroître leur pouvoir de contrôle…
 
 <!-- p. 527 -->
-<!-- pied-page: 287 -->
 
 Enfin, rassembler dans le code monétaire et financier certaines dispositions issues de la transposition de directives UE (directive OPA, Transparence, Abus de marché notamment) afin d’assurer une meilleure lisibilité de ce droit.
 
@@ -14927,7 +14643,6 @@ Il aurait été possible de maintenir le seuil actuel de retrait obligatoire à 
 Il aurait été possible de conserver l’état du droit actuel, bien qu’il soit moins lisible et qu’il rende donc moins aisée la simplification à laquelle entend se livrer le Gouvernement afin de mieux proportionner les contraintes des émetteurs à la taille de leurs émissions. La conservation du statu quo ante est possible mais fait survivre une construction juridique peu lisible par un non expert.
 
 <!-- p. 528 -->
-<!-- pied-page: 288 -->
 
 En ce qui concerne la mise en conformité avec le droit européen, aucune autre option n’est ouverte.
 
@@ -14952,7 +14667,6 @@ La situation qui résultera de la réforme proposée pourra être résumée ains
 [^244]: 244 Article L. 411-2 du code monétaire et financier
 
 <!-- p. 529 -->
-<!-- pied-page: 289 -->
 
 b) Abaissement du seuil de retrait obligatoire
 
@@ -14961,7 +14675,6 @@ Il est proposé de modifier l’article L. 433-4 du code monétaire et financier
 Cette mesure vise par ailleurs à simplifier la rédaction de cet article notamment en fusionnant les II (retrait obligatoire à l’issue d’une offre publique de retrait) et III (retrait obligatoire à l’issue de toute offre publique), cette dichotomie apparaissant inutile et étant le résultat d’une sédimentation juridique inopportune.
 
 <!-- p. 530 -->
-<!-- pied-page: 290 -->
 
 c) Accessibilité du droit des sociétés
 
@@ -15000,7 +14713,6 @@ Le déplacement de ces dispositions, dont le champ d’application n’est pas r
 [^256]: 256 Article L. 236-11.
 
 <!-- p. 531 -->
-<!-- pied-page: 291 -->
 
 Deuxièmement, pourraient être transférés dans le code monétaire et financier le statut de l’intermédiaire inscrit (article L. 228-1 du code de commerce), les obligations de déclaration des franchissements de seuils (articles L. 233-7 et suivants, intégrés aux articles L. 451-2 et suivants du code monétaire et financier) et certaines dispositions relatives au déroulement des offres publiques, notamment celles relatives aux effets des limitations statutaires de vote à l’issue d’une OPA (article L. 225-125, alinéa 2) ou les dispositions concernant les actions de défense que la société peut prendre en période d’OPA, pour faire échouer l’offre (L233-32). A noter que ne seraient pas concernées les dispositions applicables à la fois aux sociétés cotées et à celles non cotées dépassant certains seuils (de chiffres d’affaires, de total de bilan ou de nombre de salariés), telles que les dispositions sur la déclaration de performance extra-financière ou sur la parité dans les conseils d’administration ou de surveillance.
 
@@ -15017,7 +14729,6 @@ démarchage
 Concernant le prospectus d’offre de titres, il importe de relever que des différences conceptuelles demeurent entre le droit français issu de la transposition de la directive Prospectus et le règlement du 14 juin 2017. Plus particulièrement, le droit français (articles L. 411-1 et suivants du code monétaire et financier) considère qu’un certain nombre d’opérations ne donnant pas lieu à prospectus ne constituent pas une offre au public de titres financiers alors que, selon le règlement « Prospectus 3 » qui entrera en application dans son intégralité le 21 juillet 2019, elles seront désormais qualifiées d’offres au public de titres financiers exemptées de prospectus.
 
 <!-- p. 532 -->
-<!-- pied-page: 292 -->
 
 Il en est ainsi notamment d’au moins 5 cas identifiés : (i) offres d’un montant inférieur à un certain plafond sur 12 mois (actuellement 5 millions d’euros, chiffre qui devrait être porté à 8 millions d’euros) et à une quotité de capital fixés par le règlement général de l’AMF (ce dernier critère à vocation à disparaître avec l’entrée en vigueur de la présente loi), des offres constitutives de « placements privés », c’est-à-dire (ii) adressées exclusivement à des investisseurs qualifiés (entendus comme des clients professionnels ou des contreparties éligibles au sens de la directive « MiFID 2 ») ou (iii) à un cercle restreint de moins de 150 investisseurs non qualifiés, (iv) des offres dont le montant unitaire de souscription ou la valeur nominale des titres est d’au moins 100 000 euros et, enfin, (v) des offres de financement participatif. Il conviendra ainsi de procéder aux adaptations législatives nécessaires pour que l’entrée en application du règlement « Prospectus 3 » soit la plus neutre possible pour les émetteurs qui réaliseraient de telles offres.
 
@@ -15028,7 +14739,6 @@ Cette réforme sera menée à droit constant s’agissant des dispositions relev
 Il conviendra également de modifier les dispositions législatives qui recourent à des notions définies par la règlementation sur le prospectus dans des domaines qui ne relèvent pas strictement de cette règlementation mais qui ont recours à cette notion dans une logique d’harmonisation. Il s’agit, par exemple, des dispositions du code de commerce (notamment ses articles L. 228-51, L. 225-136, L. 225-145, L. 227-2,), du code civil (article 1841), du code des assurances (notamment son article L. 322-26-8), du code de l’énergie (notamment ses articles L. 314-27 et L. 314-28), du code forestier (notamment son article L. 331-4-1), du code général des impôts (notamment son article 212), du code pénal (notamment ses articles 131-39 et 131-47), du code de procédure pénale (notamment son article 776-1), du code rural (notamment son article L. 523-9), du code du sport (notamment ses articles L. 122-5, L. 122-10 et L. 122-8), de lois non codifiées mentionnées dans le visa de l’ordonnance n° 2009-80 du 22 janvier 2009 et d’autres dispositions du code monétaire et financier relatives aux offres publiques d’acquisition (IX de l’article L. 621-8), au financement participatif (article L. 547-1), aux offres au public réalisées par des banques mutualistes (article L. 512-1).
 
 <!-- p. 533 -->
-<!-- pied-page: 293 -->
 
 Les dispositions qui ne relèvent pas strictement du champ d’application de la réglementation sur le prospectus mais utilisent des concepts qui en sont issus, pourront aussi être modernisées pour mieux servir les objectifs qu’elles poursuivent. A titre d’exemple, il pourra être retenu une définition de l’offre au public de parts sociales plus large que celle de l’offre au public de titres financiers afin de mieux protéger le public lorsque l’offre implique une responsabilité de l’investisseur supérieure au montant de son investissement.
 
@@ -15041,7 +14751,6 @@ La demande d’habilitation permettant de moderniser ce régime pourrait répond
 - Au-delà de ces questions, une réflexion pourrait par ailleurs être menée sur une possible levée de l’interdiction du démarchage pour certains instruments financiers non cotés. Il pourrait être opportun de considérer, par exemple, un assouplissement du régime au profit des offres donnant lieu non pas seulement à un prospectus (au demeurant peu lu des investisseurs individuels), mais de manière plus générale, à un document d’information du public. Un tel principe d’information permettrait de couvrir, par exemple, le document d’information réglementaire synthétique (DIRS) dans le cas du financement participatif, un document équivalent à un prospectus dans le cas d’une admission par placement privé sur un système multilatéral de négociation tel que Euronext Growth, ou le futur document d’information des offres de titres sous le seuil de prospectus, compte tenu des garanties d’information claire et complète des investisseurs que présentent ces types de documents. Il en résulterait une simplification du régime applicable et une mesure de « dé-sur-transposition », tout en conservant un niveau satisfaisant de protection des investisseurs.
 
 <!-- p. 534 -->
-<!-- pied-page: 294 -->
 
 ##### 4.1.2 Articulation avec le droit international et le droit de l’Union européenne
 
@@ -15060,7 +14769,6 @@ Il s’agit de mesures de mise en cohérence avec d’une part le règlement n°
 Les mesures relatives à l’organisation du code de commerce et du code monétaire et financier n’ont pas en elles-mêmes d’enjeu d’articulation avec le droit international ou le droit de l’Union européenne.
 
 <!-- p. 535 -->
-<!-- pied-page: 295 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -15079,7 +14787,6 @@ c) Accessibilité du droit des sociétés
 Ces différentes mesures permettront aux entreprises de comprendre plus facilement au droit financier, dont la complexité est marquée. Par l’exercice de révision des différentes contraintes auxquelles sont soumises les entreprises, elles permettront d’alléger certaines obligations, notamment pour les plus petites entreprises.
 
 <!-- p. 536 -->
-<!-- pied-page: 296 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -15108,7 +14815,6 @@ a) Rehaussement du seuil d’établissement du prospectus
 Cette mesure sera suivie des modifications rendues nécessaires aux articles 211-3 et suivants du Règlement général de l’AMF.
 
 <!-- p. 537 -->
-<!-- pied-page: 297 -->
 
 b) Abaissement du seuil de retrait obligatoire
 
@@ -15119,7 +14825,6 @@ Cette mesure sera suivie des modifications rendues nécessaires aux articles 237
 La mesure relative à l’accessibilité du droit des sociétés nécessitent un délai d’habilitation de douze mois afin de réorganiser et simplifier les règles applicables aux sociétés cotées et réformer le régime des offres de titres financiers. Cette ordonnance sera suivie des modifications rendues nécessaires dans la partie réglementaire du code monétaire et financier et dans le Règlement général de l’AMF.
 
 <!-- p. 538 -->
-<!-- pied-page: 298 -->
 
 ### Article 23 relatif au renforcement de l’attractivité de la Place de Paris
 
@@ -15136,7 +14841,6 @@ Le champ des opérations éligibles à la compensation-résiliation257 prévu à
 [^257]: 257 La technique de la résiliation-compensation a été conçue pour réduire le risque systémique dans les contrats de dérivé de gré à gré. Elle permet à des parties qui ont conclu plusieurs contrats de dérivés de ramener, via une convention-cadre, le risque de contrepartie entre elles d’un montant brut d’engagements réciproques à un solde net. En cas de défaillance (avant l’entrée en faillite) d’une des contreparties, l’ensemble des contrats entre elles est résilié : le préjudice que représente pour chaque partie la résiliation de chaque contrat est évalué aux conditions de marchés, puis les indemnités de résiliation sont compensées dans un solde unique. Cette technique peut être appliquée à une même catégorie de contrats, ou à plusieurs catégories (par exemple à la fois des dérivés de taux et des dérivés de change).
 
 <!-- p. 539 -->
-<!-- pied-page: 299 -->
 
 ##### 1.1.2 Affiliation à l’assurance vieillesse
 
@@ -15153,7 +14857,6 @@ Pour les banques de financement et d’investissement, la directive 2013//36/UE 
 Pour les gestionnaires d’actifs, les directives européennes OPCVM et AIFM (directive 2009/65/CE et 2011/61/UE) prévoient elles aussi un étalement des bonus, et le gestionnaire doit rester en mesure d’ajuster la rémunération variable différée attribuée aux preneurs de risque au regard de l’évolution des résultats des actions entreprises. Cet ajustement doit pouvoir être réalisé au moyen de clauses de malus ou de restitution.
 
 <!-- p. 540 -->
-<!-- pied-page: 300 -->
 
 En France, en l’état actuel du droit, il n’est, dans les faits, pas possible de prévoir la récupération des bonus. En effet, l’article L. 1331-2 du code du travail prévoit que les sanctions pécuniaires et les amendes à l’encontre des salariés sont interdites.
 
@@ -15170,7 +14873,6 @@ Par ailleurs, la transposition de la directive MIF2 a établi un cadre de contr�
 [^258]: 258 Directive 2014/65 UE du 15 mai 2014 sur les marchés d’instruments financiers (MiFID 2). Règlement 600/2014 du 15 mai 2014 sur les marchés d’instruments financiers (MiFIR)
 
 <!-- p. 541 -->
-<!-- pied-page: 301 -->
 
 ##### 1.1.6 Dispositions de « dé-surtransposition » et de modernisation
 
@@ -15183,7 +14885,6 @@ Actuellement :
 (iii) Les dispositions concernant la diversification des fonds commun de placement pouvant être souscrits dans le cadre d’un plan d’épargne pour la retraite collectif font l’objet d’une incohérence entre code du travail d’une part et code monétaire et financier d’autre part. En effet, la loi n° 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques a modifié l’article L. 3332-17 du code du travail en permettant à un fonds commun de placement d’entreprises d’investir dans des véhicules de capital investissement (fonds communs de placement à risques et fonds communs dans l’innovation – FCPR et FCPI) et des Organismes de Placement Collectif Immobilier (OPCI) à hauteur de 30 %. Toutefois, le code monétaire et financier ainsi que d’autres articles du code du travail n’ont pas répercuté cette évolution.
 
 <!-- p. 542 -->
-<!-- pied-page: 302 -->
 
 ##### 1.1.7 Modes de négociabilité des titres de créances négociables
 
@@ -15208,7 +14909,6 @@ Tout d’abord, il représente un frein à l’attractivité de la Place de Pari
 Le coût des cotisations vieillesse représente par ailleurs un différentiel de compétitivité important par rapport à d’autres places financières européennes, qui opèrent un plafonnement des cotisations sociales à partir d’un certain niveau de salaire. Le principe de cette exemption est justifié par les éléments suivants : (i) les impatriés hors UE peuvent être considérés comme étant dans une situation spécifique au regard des régimes de retraite, dès lors qu’ils ne sont pas soumis aux règlements européens en matière de sécurité sociale, qu’ils ne travaillent en France que pour une période limitée, et ne bénéficieront pas du régime à l’issue de leur période de travail en France ; (ii) un motif d’intérêt général justifie cette différence de traitement, la mesure contribuant à renforcer l’attractivité du territoire français et permet de répondre aux besoins exprimés par de grands groupes français et internationaux.
 
 <!-- p. 543 -->
-<!-- pied-page: 303 -->
 
 Enfin, il est nécessaire de donner une meilleure efficacité aux pouvoirs des autorités compétentes, afin de leur permettre de réagir de manière opportune et rapide aux évolutions rapides des marchés.
 
@@ -15233,7 +14933,6 @@ Les objectifs poursuivis sont les suivants :
 Les options envisageables étaient au nombre de deux : (i) ne pas adapter le droit, ce qui aurait considérablement limité la possibilité pour un contrat de droit français de se voir adopter par les acteurs européens comme support de leurs transactions de dérivés ; de fait, ce développement se ferait alors sous l’empire d’un autre droit de l’UE-27, limitant ainsi la capacité de la place juridique de Paris de se positionner au sein de l’UE comme une place centrale du traitement du contentieux technique du droit financier ; (ii) effectuer deux modifications ciblées du droit, identifiées par un groupe de travail du Haut conseil juridique de place, permettant de palier à deux spécificités du droit français.
 
 <!-- p. 544 -->
-<!-- pied-page: 304 -->
 
 ##### 3.1.2 Mesure de dispense d’assurance vieillesse
 
@@ -15256,7 +14955,6 @@ Les options envisagées étaient au nombre de deux : (i) rester sur la définiti
 Les modifications envisagées visent dans l’ensemble à rendre le droit français cohérent avec les exigences du niveau européen ; aussi, il n’est pas possible d’envisager d’autres options que le respect strict des exigences européennes.
 
 <!-- p. 545 -->
-<!-- pied-page: 305 -->
 
 ##### 3.1.7 Modernisation du marché des titres de créances négociables
 
@@ -15279,7 +14977,6 @@ Il est donc proposé d’inscrire dans le code de la sécurité sociale la mise 
 Le régime envisagé cible les salariés quelle que soit leur nationalité, venant travailler en France pour une période déterminée, lorsqu’ils répondent aux conditions d’affiliation à la sécurité sociale française et aux conditions mentionnées dans l’article 23 du projet de loi (cf. infra). Un salarié maintenu à une législation de sécurité sociale étrangère coordonnée dans le cadre des règlements européens ou d’un accord international (détachement) ne pourra toutefois pas en bénéficier.
 
 <!-- p. 546 -->
-<!-- pied-page: 306 -->
 
 Cette dispense serait accordée pour une durée de trois ans (renouvelable une fois) et couvrirait l’affiliation au régime de retraite obligatoire de base et complémentaire. Cette mesure serait subordonnée à la double condition de ne pas avoir été affilié en France au cours des cinq dernières années, et d’être déjà affilié à un régime d’assurance.
 
@@ -15302,7 +14999,6 @@ Le principe de cette exemption est justifié par les éléments suivants :
 - Veiller à ce qu’aucun droit gratuit à retraite, résultant notamment de périodes assimilées liées aux autres risques ne puisse être constitué durant la période de dispense, en s’inspirant des dispositions prévues pour les travailleurs détachés.
 
 <!-- p. 547 -->
-<!-- pied-page: 307 -->
 
 Il convient de souligner que la mesure n’est pas conçue pour bénéficier uniquement au secteur financier ; d’autres secteurs employant des cadres à forte valeur ajoutée, et soumis à la concurrence internationale en matière de recrutement de talents, pourront bénéficier de cette mesure (par exemple s’agissant de l’industrie pharmaceutique ou aéronautique).
 
@@ -15329,7 +15025,6 @@ Les modifications suivantes sont envisagées :
 MIFIR, il n’a pas été prévu la possibilité offerte par le niveau 1 (article 46(4), dernier alinéa du règlement), permettant aux succursales d’entreprises d’investissement de pays tiers de servir des clients professionnels si le pays tiers n’est pas reconnu comme équivalent. Il est donc envisagé de prévoir cette possibilité dans le droit français ;
 
 <!-- p. 548 -->
-<!-- pied-page: 308 -->
 
 - Il s’agit également de compléter les dispositions du CMF afin de le rendre bien conforme aux dispositions de la directive MIFID II, et d’étendre également l’application des dispositions essentielles de la directive CRD IV et de la directive BRRD à ces entités. Ainsi, au premier alinéa du futur article L. 532-50 sont énumérées les dispositions du CMF directement applicables. Au second alinéa, se trouvent les dispositions du CMF qui devront s’appliquer de manière proportionnée à ces succursales : la proposition qui est faite est d’aligner les exigences applicables aux SPT EI à celles retenues pour les succursales de pays tiers d’établissement de crédit. Enfin, le IV de l’article L. 532-50 recense l’ensemble des dispositions indispensables à l’organisation et la viabilité de l’activité des SPT EI : capacité de conclure des obligations financières et de bénéficier du régime dérogatoire aux procédures collectives prévu par la directive collatéral, dispositions comptables, participation aux chambres de compensation, dispositions relatives à la LAB-FT, dispositions pénales applicables à la fourniture de services d’investissement ;
 
@@ -15342,7 +15037,6 @@ MIFIR, il n’a pas été prévu la possibilité offerte par le niveau 1 (articl
 - L’article L. 612-2 définit la compétence dans le domaine de la surveillance prudentielle et dans le domaine de la résolution de l’ACPR. Contrairement aux succursales de pays tiers d’établissement de crédit qui sont assimilées aux établissements du 1° du A de l’article, les succursales de pays tiers d’entreprises d’investissement doivent être expressément mentionnées pour permettre leur supervision par l’ACPR. Cela résulte des dispositions de la directive MIFID II qui institue de manière spécifique le statut de succursale de pays tiers d’entreprise d’investissement. L’insertion de ces succursales au 2° du A de l’article permet en outre de rendre applicable par renvoi les dispositions relatives aux pouvoirs de supervision et de contrôle de l’ACPR qui sont détaillées dans la suite du chapitre (notamment les articles L. 612-33, L. 612-34, L. 612-40, L. 612-44, L. 613-24) ;
 
 <!-- p. 549 -->
-<!-- pied-page: 309 -->
 
 - L’article L. 613-34 définit la compétence de l’ACPR dans le domaine de la résolution des entités soumises à BRRD, dont font partie les succursales de pays tiers d’entreprise d’investissement. La proposition vise à aligne le régime applicable à ces succursales sur celui existant dont relèvent les succursales de pays tiers d’établissement de crédit.
 
@@ -15363,7 +15057,6 @@ b) Désignation de l’autorité compétente en charge de l’application du rè
 L’objet de la modification est de confirmer que l’Autorité des marchés financiers est l’autorité compétente pour l’application du règlement n° 600/2014 du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers et modifiant le règlement (UE) no 648/2012, dit règlement « MIFIR ». Cette inscription dans la loi, à l’instar de ce qui avait été prévu pour le règlement EMIR pour le règlement CSDR, vise à donner davantage de sécurité juridique aux décisions prises par cette autorité et aux acteurs à qui elles sont destinées.
 
 <!-- p. 550 -->
-<!-- pied-page: 310 -->
 
 c) Convention de coopération entre l’Autorité des marchés financiers et
 
@@ -15386,7 +15079,6 @@ Ces dispositions ont été transposées dans les articles L. 420-11 et L. 420-12
 La modification envisagée permet d’assurer une réactivité optimale au fonctionnement du marché, afin de permettre au régime prévu par MIF2 toute sa potentialité, au bénéfice des participants de marché.
 
 <!-- p. 551 -->
-<!-- pied-page: 311 -->
 
 e) Suspension des plateformes de négociation en cas d’évènement exceptionnel
 
@@ -15409,7 +15101,6 @@ Or, lorsque cette situation concerne un OPCVM, le schéma retenu par le code mon
 Il est proposé de modifier le régime des OPCVM sur ce point pour le rendre conforme aux exigences de la directive OPCVM 5. Il s’agirait de prévoir que ce sont les actifs sains qui sont transférés dans un nouveau fonds OPCVM. Les autres actifs resteraient dans l’ancien OPCVM pour lequel la liquidation serait immédiatement ordonnée. Cette révision du régime nécessite une modification des dispositions législatives applicables. Par souci de cohérence des régimes applicables aux différents OPC, ce nouveau mode de fonctionnement serait étendu aux situations concernant les autre OPC.
 
 <!-- p. 552 -->
-<!-- pied-page: 312 -->
 
 b) Adaptation du régime de fonctionnement des organismes de financement
 
@@ -15426,7 +15117,6 @@ La proposition de modification vise à élargir les modes de négociabilité des
 Cet élargissement est rendu nécessaire au vu de l’émergence de plusieurs initiatives privées dont certaines ont approché l’AMF et l’ACPR en vue d’un agrément de plateforme de négociation (SMN ou SON) de titres de créances négociables, dans l’objectif de la création d’un marché secondaire des NeuCP.
 
 <!-- p. 553 -->
-<!-- pied-page: 313 -->
 
 Le développement de ces plateformes est un vecteur fort d’attractivité pour la Place de Paris, alors que de nombreuses entreprises françaises et parfois mêmes des organismes publics vont encore émettre à Londres en devises. La perspective du Brexit renforce encore l’intérêt pour la Place de bénéficier de telles plateformes à l’état de l’art technologique, de nature à favoriser l’attractivité du principal marché de titres courts en zone euro. La création de marchés secondaires profonds serait un atout certain dans cette perspective.
 
@@ -15447,7 +15137,6 @@ Par ailleurs, toute renumérotation a été évitée.
 Plusieurs modifications envisagées s’analysent soient comme (i) une mise en adéquation du droit français avec les exigences du droit européens, qu’il s’agisse des directives MIFID2, OPCVM ou AIMFD ; (ii) un affinement de la transposition déjà opérée par le passé, afin de rendre plus efficace le travail des autorités compétentes.
 
 <!-- p. 554 -->
-<!-- pied-page: 314 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -15468,7 +15157,6 @@ S’agissant de la mesure de dispense d’assurance vieillesse, l’impact finan
 D’un côté, la mesure entrainera une perte de recettes immédiate pour les régimes d’assurance vieillesse correspondant à l’effet d’aubaine dont pourront bénéficier les personnes susceptibles de demander à bénéficier du dispositif fiscal d’impatriation et qui seraient venues s’installer provisoirement en France même en l’absence de mesure (environ 4 000 bénéficient chaque année du dispositif fiscal d’impatriation), qui pourront demander à être dispensées d’affiliation à l’assurance vieillesse. Toutefois, les recettes de cotisations d’assurance vieillesse qui ne seront pas recouvrées sur les rémunérations perçues par les nouveaux impatriés qui ne seraient pas venus sans cette mesure ne sauraient constituer des pertes de recettes, puisque ces personnes ne seraient pas venues s’établir en France. Enfin, il importe de rappeler que les personnes bénéficiant de cette mesure ne se verront pas de droit ouvert, et donc que la mesure est parfaitement neutre sur le cycle de vie également pour les régimes d’assurance vieillesse.
 
 <!-- p. 555 -->
-<!-- pied-page: 315 -->
 
 D’un autre côté, les nouveaux impatriés s’acquitteront de cotisations et contributions sociales hors vieillesse (cotisations maladie, AT-MP et famille, CSG/CRDS, cotisations chômage, contributions transport, FNAL…) qui n’auraient pas été perçues en l’absence de mesure.
 
@@ -15483,7 +15171,6 @@ Aucun impact administratif notable n’est à noter ; le fonctionnement interne 
 La branche recouvrement du régime général devra toutefois gérer le nouveau dispositif d’impatriation et l’intégrer à ses procédures de contrôle.
 
 <!-- p. 556 -->
-<!-- pied-page: 316 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -15510,7 +15197,6 @@ Les dispositions modifiées du code du travail et du code de la sécurité socia
 Les modifications de l’article 5 de l’ordonnance n° 2017-1432 ne nécessitent aucune mention d’extension, car les articles concernés par les modifications de dates d’entrée en vigueur prévues, sont expressément mentionnés comme applicables dans leur rédaction issue de cette même ordonnance.
 
 <!-- p. 557 -->
-<!-- pied-page: 317 -->
 
 ##### 5.2.2 Textes d’application
 
@@ -15521,7 +15207,6 @@ Les textes suivants sont nécessaires pour l’application des dispositions envi
 - un décret d’application concernant la dispense temporaire d’affiliation à l’assurance vieillesse.
 
 <!-- p. 558 -->
-<!-- pied-page: 318 -->
 
 ### Article 24 relatif à la modernisation des pouvoirs de l’Autorité des marchés financiers
 
@@ -15540,7 +15225,6 @@ Le Conseil constitutionnel a néanmoins reporté au 31 décembre 2018 les effets
 [^259]: 259 Décision n° 2017-646/647 QPC du 21 juillet 2017
 
 <!-- p. 559 -->
-<!-- pied-page: 319 -->
 
 L’abrogation immédiate du texte aurait eu pour effet, d’une part, d’empêcher l’AMF de rechercher les auteurs d’une transmission d’information privilégiée dès lors que ceux-ci communiqueraient par téléphone ; d’autre part, de faire peser un risque sur les instances en cours en annulant de manière généralisée un élément de preuve parfois essentiel à la démonstration de la transmission et la détention d’une information privilégiée.
 
@@ -15565,7 +15249,6 @@ La censure par le Conseil constitutionnel de la base légale permettant à l’A
 [^260]: 260 Arrêt de la Cour de Justice (grande chambre) du 21 décembre 2016 C-203/15 - Tele2 Sverige
 
 <!-- p. 560 -->
-<!-- pied-page: 320 -->
 
 En effet, avant la décision du 21 juillet 2017, les enquêteurs de l’AMF faisaient très souvent usage de la possibilité de demander des « fadets » (factures détaillées) afin d’étayer les enquêtes d’initiés dans lesquelles il doit être établi un circuit plausible de transmission d’une information privilégiée entre deux ou plusieurs personnes. Ces demandes de fadets sont essentielles à l’accomplissement de la mission répressive de l’Autorité des marchés financiers, comme prévu dans le règlement MAR (cf. supra, cadre général). En 2016, l’AMF a ainsi procédé à 2251 demandes aux opérateurs téléphoniques. Ces demandes ont concerné 30 enquêtes sur un total de 42 enquêtes en cours (71,4 %).
 
@@ -15584,7 +15267,6 @@ L’objectif du présent texte, qui crée un nouvel article dans le code monéta
 L’autorité chargée d’assurer le contrôle préalable des données a constitué le principal point de réflexion. En effet, il convenait de mettre en place un dispositif de nature à garantir l’indépendance de l’autorité chargée d’autoriser ce recours aux données de connexion, sans pour autant compromettre l’efficacité du traitement des demandes formulées par l’Autorité des marchés financiers, tout en se conformant à l’arrêt du 21 décembre 2016 de la Cour de justice de l’Union européenne qui offre le choix entre une juridiction et une entité administrative indépendante.
 
 <!-- p. 561 -->
-<!-- pied-page: 321 -->
 
 La juridiction naturellement compétente pour connaitre de ces questions aurait pu être le juge de la liberté et de la détention (JLD) à l’instar de la procédure prévue pour les visites domiciliaires en application de l’article L. 621-12 du code monétaire et financier. Cependant, en accord avec le Ministère de la justice, cette option a été rapidement écartée pour des raisons de rapidité de l’autorisation et de volumétrie (nombre élevé de demandes de données de connexion). A titre de comparaison, aujourd’hui, un délai de deux mois environ est nécessaire pour obtenir une ordonnance en matière de visites domiciliaires.
 
@@ -15603,7 +15285,6 @@ Un contrôle préalable de la demande présentée par le secrétaire général d
 Ce contrôleur ne pourra recevoir d’instructions, ni de l’Autorité des marchés financiers, ni d’une autre autorité, dans le cadre de l’exercice de cette mission. Il ne pourra être mis fin aux fonctions du contrôleur des données de connexion que sur sa demande ou en cas d’empêchement constaté. Cette solution correspond, dans la décision de la Cour de Justice de l’Union européenne, à un contrôle opéré, non par une juridiction, mais par une « entité administrative indépendante », qui offre tous les gages d’indépendance en étant extérieure à l’Autorité des marchés financiers. Confier cette mission administrative à un magistrat apparaît comme une garantie supplémentaire au regard des prérequis de la décision de la Cour de
 
 <!-- p. 562 -->
-<!-- pied-page: 322 -->
 
 Justice de l’Union européenne. Dans le même temps, rester dans le cadre d’une décision non juridictionnelle, rendue par un magistrat chargé d’une mission administrative, apparaît adapté aux exigences de célérité et d’efficacité des enquêtes de l’Autorité des marchés financiers.
 
@@ -15622,7 +15303,6 @@ Le texte proposé prévoit ensuite, une série de garanties, tenant à (i) la pr
 (iii) Une définition précise des données pouvant être remises a été privilégiée par rapport au renvoi à l’article L. 34-1 du code des postes et communications électroniques qui est aujourd’hui prévu dans l’article L. 621-10 du code monétaire et financier. La liste proposée est très largement inspirée des termes des articles L. 246-1 et L. 851-1 du code de la sécurité intérieure, à l’exception notable que le texte proposé prévoit expressément que le contenu lui-même des communications ne peut être demandé et remis. Ces données sont notamment les suivantes :
 
 <!-- p. 563 -->
-<!-- pied-page: 323 -->
 
 -l’identification du titulaire d’un numéro de téléphone ; - la liste des appels ou SMS entrant et sortant d’une ligne identifiée, des numéros de téléphone appelés et appelants, de leur durée (dans le cas d’un échange vocal), de leur date ; - la géolocalisation du terminal depuis lequel les appels sont passés ; - l’adresse IP d’un terminal donné.
 
@@ -15641,7 +15321,6 @@ Les dispositions proposées suppriment le premier alinéa de l’article L. 621-
 [^261]: 261 Conseil constitutionnel, décision n° 2017-646/647 QPC du 21 juillet 2017.
 
 <!-- p. 564 -->
-<!-- pied-page: 324 -->
 
 ##### 4.1.2 Articulation avec le droit international et le droit de l’Union européenne
 
@@ -15670,7 +15349,6 @@ Ces dispositions visent à renforcer la protection des particuliers qui font l�
 L’avis du Collège de l’AMF a été recueilli le 3 octobre 2017.
 
 <!-- p. 565 -->
-<!-- pied-page: 325 -->
 
 La consultation du Collège de l’AMF n’est pas obligatoire et elle n’est requise par aucun texte mais il est d’usage de recueillir l’avis du Collège de l’AMF sur les projets de texte ayant des conséquences sur les pouvoirs de l’AMF.
 
@@ -15687,7 +15365,6 @@ Concernant la Nouvelle-Calédonie, la Polynésie française et les îles Wallis 
 Un décret en Conseil d’Etat viendra préciser les modalités d’application du nouvel article L. 621-10-2 du code monétaire et financier.
 
 <!-- p. 566 -->
-<!-- pied-page: 326 -->
 
 ### Article 25 relatif aux infrastructures de marché
 
@@ -15714,7 +15391,6 @@ On compte aujourd’hui 17 chambres de compensation implantées dans toute l’U
 Les systèmes de paiement et de règlement-livraison de titres, notifiés à l’Autorité européenne des marchés financiers, sont plus de 140 dans l’Union européenne, et incluent les chambres de compensation (conformément à la réglementation européenne, les chambres de compensation sont notifiées en tant que systèmes de paiement). Les systèmes de règlement-livraison en Europe sont dominés par le groupe Euroclear, qui détient la plupart des systèmes nationaux, comme Euroclear France, et le groupe Clearstream (qui détient Clearstream Allemagne et Clearstream Luxembourg).
 
 <!-- p. 567 -->
-<!-- pied-page: 327 -->
 
 Enfin, il y a 8 registres centraux de données, la majorité étant localisés au Royaume-Uni.
 
@@ -15735,7 +15411,6 @@ C’est un accord formel conclu entre au moins trois participants (sans compter 
 [^262]: 262 Banque des règlements internationaux, « Rapport du comité sur les systèmes de compensation interbancaires des banques centrales des pays du groupe des dix », 1990
 
 <!-- p. 568 -->
-<!-- pied-page: 328 -->
 
 Il est régi par la législation d’un Etat membre choisi par les participants (dans lequel l’un d’entre eux au moins a son siège social) ;
 
@@ -15750,7 +15425,6 @@ L’objectif de la directive 98/26/CE du Parlement européen et du Conseil du 19
 Le règlement n° 909/2014 du Parlement européen et du Conseil du 23 juillet 2014 concernant l'amélioration du règlement de titres dans l'Union européenne et les dépositaires centraux de titres étend ces dispositions aux dépositaires centraux de titres, définis comme toute personne morale exploitant un système de règlement de titres financiers. Ce règlement a également pour objectif d’instaurer un cadre harmonisé des activités de ces entités, d’ouvrir le marché des services de dépositaires centraux et de favoriser l’accès à ces services : ainsi, le règlement autorise tout participant de l’Union européenne à utiliser les services d’un dépositaire central de titres à condition que celui-ci soit agréé. De plus, le dépositaire central de titres doit disposer de critères de participation publics, transparents, objectifs et non discriminatoires, permettant un accès équitable et ouvert pour toutes les personnes morales souhaitant devenir des participants. Seul l’objectif de la maîtrise d’un risque donné auquel le dépositaire est exposé peut constituer un critère restreignant cet accès.
 
 <!-- p. 569 -->
-<!-- pied-page: 329 -->
 
 Les dispositions de la Directive 98/26/CE se retrouvent aux articles L. 330-1 et L. 330-2 du code monétaire et financier pour les systèmes de paiement et les systèmes de règlement – livraison de titres et à l’article L. 440-2 pour les chambres de compensation.
 
@@ -15759,14 +15433,12 @@ Elle a été transposée en droit français par les lois n° 98-546 du 2 juillet
 L’article L. 330-1-I du code monétaire et financier définit un système de règlement interbancaire et de règlement-livraison d’instruments financiers comme une procédure nationale ou internationale organisant les relations entre trois participants au moins, permettant, conformément à des règles communes et des procédures normalisées, l’exécution à titre habituel de paiements ou de livraison d’instruments financiers entre les participants. L’article L. 330-3 du même code étend cette définition aux systèmes de paiement, qui sont des systèmes de règlement interbancaire ou tout autre système permettant le transfert de fonds ou le traitement d’ordres de paiement selon des procédures normalisées et des règles communes. Ce système doit obligatoirement soit avoir été institué par une autorité publique, soit être régi par une convention-cadre respectant les principes généraux d’une convention – cadre de place, ou par une convention type. La qualification n’est donc pas subordonnée à la condition que le système fonctionne dans un cadre institutionnel. Le ministre chargé de l’économie est tenu de notifier à l’Autorité européenne des marchés financiers la liste des systèmes et leurs gestionnaires respectifs.
 
 <!-- p. 570 -->
-<!-- pied-page: 330 -->
 
 L’article L. 330-1-II du code monétaire et financier dresse une liste limitative des participants d’un système de règlements interbancaires ou d’un système de règlement livraison d’instruments financiers. Il s’agit des établissements de crédit, des entreprises d’investissement ayant leur siège social ou à défaut de siège social, leur direction effective, dans un Etat membre de l’Union européenne ou dans un autre Etat partie à l’accord de l’Espace économique européen, les institutions ou entreprises mentionnées à l’article L. 518-1 (Trésor public, Banque de France, La Poste…), les adhérents d’une chambre de compensation (article L. 440-2), les dépositaires centraux, les banques centrales ou encore les gestionnaires de système de règlements interbancaires ou de règlement-livraison d’instruments financiers. Pour les établissements de crédit et les entreprises d’investissement n’ayant pas leur siège social ou à défaut de siège social, leur direction effective, dans un Etat membre de l’Union européenne ou dans un autre Etat partie à l’accord de l’Espace économique européen, ils seront soumis aux mêmes critères non discriminatoires, transparents et objectifs que ceux qui s’appliquent aux participants ayant leur siège social en France, mais le système peut refuser l’accès pour des raisons commerciales légitimes. Enfin, le ministre chargé de l’économie peut désigner sur une base individuelle des organisations ou organismes financiers internationaux, les autres organismes publics et les entreprises contrôlées opérant sous garantie d’un Etat comme participant.
 
 L’article L. 330-1-III assure que même en cas d’ouverture d’une procédure d’insolvabilité, les obligations contractuelles seront exécutées, et confère aux opérations un caractère irrévocable afin qu’elles ne puissent être remises en cause par l’application du droit des procédures collectives. Les instructions et opérations de compensation introduites dans le système produisent leurs effets en droit et sont opposables aux tiers y compris si elles ont été introduites avant l’expiration du jour ouvrable (définit par les règles de fonctionnement du système) où est rendu un jugement d’ouverture de sauvegarde, de redressement ou de liquidation judiciaires ou avant que soit engagée une procédure à l’encontre d’un participant, et ce, nonobstant toute disposition législative contraire et toute mention contraire de ce jugement. De plus, en cas de sauvegarde, redressement ou liquidation judiciaire d’un participant à un système de l’Espace économique européen, les droits et obligations découlant ou liés à sa participation sont déterminés par la loi qui régit le système, à condition que cette loi soit celle d’un Etat partie à l’Espace économique européen. Cette dernière disposition ne s’applique donc pas lorsque le système est régi par une loi d’un Etat ne faisant pas partie de l'Espace économique européen, et le droit commun de la faillite français s’applique au participant. Lors de la transposition de la directive en droit français en 2002, le législateur français n’avait pas transposé le considérant 7 de la directive mentionné plus haut car seuls les articles des directives avaient fait l’objet d’une transposition, les considérants restant des clés de lecture des articles et ne constituant pas d’obligations juridiques.
 
 <!-- p. 571 -->
-<!-- pied-page: 331 -->
 
 ##### 1.1.2 Chambres de compensation
 
@@ -15783,7 +15455,6 @@ Le règlement EMIR repose sur les principes suivants :
 -une obligation de compensation centrale de l’ensemble des dérivés négociés de gré à gré jugés par l’ESMA suffisamment liquides et standardisés. De ce fait, le risque de contrepartie sera intégralement transféré aux chambres de compensation ; - un cadre juridique harmonisé au niveau européen destiné à assurer que les contreparties centrales respectent des exigences fortes en termes de capital, d’organisation, et de règles de conduite ; - le recours à un ensemble de techniques d’atténuation des risques opérationnels et de contrepartie pour les contrats non compensés ; - une obligation de déclaration à des référentiels centraux de l’ensemble des transactions sur produits dérivés.
 
 <!-- p. 572 -->
-<!-- pied-page: 332 -->
 
 Il s’applique à toute contrepartie, financière (établissement de crédit, entreprises d’investissement, compagnies d’assurance, sociétés de gestion…) ou non financière qui effectue une transaction sur un produit dérivé. Des exemptions existent pour les acteurs non financiers dont le volume de transactions est en-dessous d’un certain seuil et pour certains types de transactions (notamment les transactions entre deux entités d’un même groupe).
 
@@ -15796,7 +15467,6 @@ Le règlement EMIR fait actuellement l’objet de deux révisions, l’une visan
 [^263]: 263 Considérant (5) du Règlement délégué (UE) n° 149/2013 de la Commission complétant le règlement EMIR.
 
 <!-- p. 573 -->
-<!-- pied-page: 333 -->
 
 Ces deux révisions ne remettent pas en cause les dispositions concernant la définition des contreparties centrales et des adhérents compensateurs.
 
@@ -15807,7 +15477,6 @@ D’une part, l’article L. 440-1 du code monétaire et financier définit les 
 D’autre part, l’article L. 440-2 du code monétaire et financier dresse une liste limitative des entités autorisées à adhérer à une chambre de compensation française. Parmi celles-ci sont principalement visés les établissements de crédit et les entreprises d’investissement ayant leur siège social en France, intervenant sur le territoire français dans le cadre d’un passeport européen ou ayant leur siège social ou à défaut leur direction effective dans un Etat membre de l’Union européenne dans un Etat partie à l’accord sur l’Espace économique européen. L’adhésion des établissements de crédit et des entreprises d’investissement dont le siège social est situé dans un Etat non partie à l’Espace économique européen ainsi que celle des personnes morales ayant pour objet principal ou unique la compensation d’instruments financiers et non établies en France est soumise à l’autorisation préalable de l’Autorité des marchés financiers. Celle-ci s’assure que les organismes concernés sont soumis dans leur Etat d’origine à des règles d’exercice de la compensation et de contrôle équivalentes à celles en vigueur en France. L’Autorité des marchés financiers doit également conclure des accords d’échanges d’informations avec les autorités compétentes de l’Etat d’origine (articles 541-16 et 541-17 du Règlement général de l’Autorité des marchés financiers). Les personnes morales dont les membres ou associés sont des établissements de crédit ou des entreprises d’investissement et sont indéfiniment et solidairement responsables des dettes et engagements, les personnes morales ayant leur siège en France et dont l’objet principal ou unique est la compensation d’instruments financiers, les organisations ou organismes financiers internationaux, les autres organismes publics et les entreprises contrôlées opérant sous garantie d’un Etat désignées sur une base individuelle ou par catégorie par arrêté du ministre chargé de l’économie font également partie de la liste des participants à une chambre de compensation.
 
 <!-- p. 574 -->
-<!-- pied-page: 334 -->
 
 Le règlement général de l’Autorité des marchés financiers précise à l’article 541-13 que les règles de fonctionnement de la chambre de compensation doivent préciser les catégories d’adhérents compensateurs admissibles aux services de compensation et les conditions d’admission applicables à chacune des catégories, notamment le montant minimum de ressources financières et, le cas échéant, de garanties dont doivent disposer les adhérents compensateurs ainsi que les exigences en matière de capacité opérationnelle. Ces règles de fonctionnement sont approuvées par l’Autorité des marchés financiers (article L. 440-1 du code monétaire et financier).
 
@@ -15816,7 +15485,6 @@ Les règles de fonctionnement de la chambre de compensation française LCH Clear
 Les autorités compétentes sur les chambres de compensation sont en France l’Autorité des marchés financier (article L. 621-7 du code monétaire et financier) et la Banque de France (article L. 141-4-II du code monétaire et financier). La compétence de l’Autorité de contrôle prudentiel et de résolution découle quant à elle du statut d’établissement de crédit de la chambre de compensation, et non de sa qualité de chambre de compensation : l’article L. 612-2 du code monétaire et financier, relatif aux compétences de l’Autorité de contrôle prudentiel et de résolution, ne mentionne pas les chambres de compensation. Ainsi, si une chambre de compensation n’est pas un établissement de crédit, elle n’est donc pas assujettie au contrôle de l’Autorité de contrôle prudentiel et de résolution, ce qui d’une part n’assure pas un cadre cohérent pour la supervision des chambres de compensation (les autorités compétentes seraient différentes selon le statut de la chambre de compensation) et d’autre part ne confère plus à la Banque de France un outil administratif de contrôle des chambres de compensation (la Banque de France est certes également désignée comme autorité sur les chambres de compensation en application du règlement EMIR mais ne dispose pas dans ses statuts des pouvoirs de police administrative qui relève d’une autorité administrative).
 
 <!-- p. 575 -->
-<!-- pied-page: 335 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -15847,7 +15515,6 @@ En Allemagne, chaque chambre de compensation, et notamment Eurex, est à titre p
 [^270]: 270 Spanish insolvency Act, article 204 271 Le participant doit être domicilié dans un pays de l’Union européenne ou en Suisse et être autorisé à fournir des opérations de crédit à des clients effectuant des transactions, recevant du collatéral sous forme de cash ou de titres et supervisée par les autorités compétentes désignées par les normes réglementaires de l’Union européenne
 
 <!-- p. 576 -->
-<!-- pied-page: 336 -->
 
 La chambre de compensation britannique, LCH Limited, permet aussi l’accès à tout type d’entités, sous réserve que celles-ci satisfassent à des exigences particulières (notamment de capital, et des systèmes appropriés pour gérer les activités de compensation et le paiement / versement des marges) et ne présentent pas de risques pour sa gestion interne des risques. Seul le service RepoClear de cette chambre de compensation, destiné à compenser les opérations sur pension livrée, restreint l’accès aux seuls établissements de crédit et entreprises d’investissement.
 
@@ -15864,7 +15531,6 @@ Certains systèmes régis par la législation d’un Etat ne faisant pas partie 
 ou par la FINMA dans le cas suisse. Dans le cas où l’institution n’est ni domiciliée dans l’ l’Union européenne ni en Suisse, elle doit respecter des normes réglementaires équivalentes à celle de l’ l’Union européenne (cette équivalence est soumise à la décision d’Eurex) et son autorité compétente de supervision doit être signataire de l’Appendix A du Multilateral Memorandum of Understanding de l’IOSCO ou avoir signé un Memorandum of Understanding bilatéral avec l’autorité de supervision d’Eurex, la BaFin. Pour les fonds, les compagnies d’assurances,…, le membre doit être conforme à l’article 4 paragraphe 1 du règlement européen n° 575/2013 concernant les exigences prudentielles applicables aux établissements de crédit et aux entreprises d’investissement. Pour les fonds de pension de retraite, le membre doit être conforme à la directive 2003/41/EC. Enfin, les firmes de trading domiciliées aux Etats-Unis et dont Eurex estime le niveau de supervision suffisant peuvent aussi être participants. Selon les cas de figures, les exigences en fonds propres de la directive 2013/36/EU et du règlement 575/2013 sont applicables. Enfin, le participant doit posséder une liste de comptes titres et de comptes cash définie par Eurex et un certain nombre de requêtes opérationnelles, permettant la connexion technique à la chambre de compensation allemande sont imposées.
 
 <!-- p. 577 -->
-<!-- pied-page: 337 -->
 
 C’est notamment le cas du système britannique Continuous Linked Settlement qui effectue 51 % des règlements des opérations de change (en moyenne, 4 800 Md$ de transactions entrées dans le système sont réglées quotidiennement) dans des conditions particulières permettant de réduire drastiquement le risque de règlement et de garantir un niveau élevé de sécurisation (règlement en monnaie de banque centrale et en mode paiement contre paiement). Ce système n’a pas d’équivalent dans le monde.
 
@@ -15883,7 +15549,6 @@ La législation actuelle ne permet pas d’introduire suffisamment de flexibilit
 [^272]: 272 Ces coûts sont liés d’une part aux exigences prudentielles liées au règlement européen n° 575/2013 concernant les exigences prudentielles applicables aux établissements de crédit et aux entreprises d’investissement, et d’autre part à l’assujettissement à deux dispositifs de supervision distinct, l’un relevant de la compétence du mécanisme de supervision unique des activités bancaires, l’autre des autorités nationales en charge de la supervision des chambres de compensation, et les frais de contrôle qu’ils peuvent présenter.
 
 <!-- p. 578 -->
-<!-- pied-page: 338 -->
 
 Par ailleurs, les compétences de l’Autorité de contrôle prudentiel et de résolution ne portent pas sur les chambres de compensation. Ainsi, si une chambre de compensation n’est pas un établissement de crédit, elle n’est pas assujettie au contrôle de l’Autorité de contrôle prudentiel et de résolution, ce qui d’une part n’assure pas un cadre cohérent pour la supervision des chambres de compensation (les autorités compétentes seraient différentes selon le statut de la chambre de compensation) et d’autre part ne confère plus à la Banque de France un outil administratif de contrôle des chambres de compensation (la Banque de France est certes également désignée comme autorité sur les chambres de compensation en application du règlement EMIR mais ne dispose pas dans ses statuts des pouvoirs de police administrative qui relève d’une autorité administrative).
 
@@ -15900,7 +15565,6 @@ S’il s’avérait pertinent, pour s’adapter au cadre concurrentiel européen
 Les mesures envisagées visent à renforcer l’attractivité de la Place de Paris, notamment dans le contexte du Brexit, afin d’attirer des activités qui pourraient se relocaliser au sein de l’Union européenne et de s’adapter rapidement à des opportunités de développement qui pourraient émerger suite au Brexit, et d’assurer un niveau de jeu concurrentiel égal entre la France et les autres pays européens.
 
 <!-- p. 579 -->
-<!-- pied-page: 339 -->
 
 En particulier, ces mesures assouplissent le cadre réglementaire s’appliquant aux chambres de compensation et aux systèmes de paiement et de règlement et de livraison d'instruments financiers, tout en s’assurant que la stabilité financière est préservée.
 
@@ -15923,7 +15587,6 @@ Le projet de loi aura pour effet :
 -de modifier l’article L. 330-1 du code monétaire et financier pour faire bénéficier certains systèmes de paiement spécifiques et systémiques établis dans un pays tiers des protections applicables aux systèmes régis par une loi d’un Etat membre de l’EEE ; - de modifier l’article L. 440-1 du code monétaire et financier pour introduire une optionalité sur l’obtention du statut d’établissement de crédit pour une chambre de compensation, dans des conditions précisées par décret ; - de modifier l’article L. 612-2 du code monétaire et financier pour assujettir les chambres de compensation au contrôle de l’Autorité de contrôle prudentiel et de résolution ; - de modifier les articles L. 440-2 et L. 330-1 du code monétaire et financier pour étendre par décret la liste des entités pouvant participer à une chambre de compensation et à un système de règlement interbancaire et de règlement livraison d’instruments financiers.
 
 <!-- p. 580 -->
-<!-- pied-page: 340 -->
 
 ##### 3.1.2 Articulation avec le droit international et le droit de l’Union européenne
 
@@ -15948,7 +15611,6 @@ Dans cette option, l’effet de netting est beaucoup moins efficace que celui ob
 [^274]: 274 Le système permet un taux de compensation particulièrement élevé, entre 96% à 99% ; cela signifie que pour régler ses transactions dont le montant notionnel brut s’élève à 100, une banque n’a besoin de fournir qu’entre 1 et 4 de liquidité.
 
 <!-- p. 581 -->
-<!-- pied-page: 341 -->
 
 c) Délocaliser leurs activités de change dans un Etat membre dont la législation assure la protection du système
 
@@ -15969,7 +15631,6 @@ Ces différents coûts pourraient nuire à l’attractivité de la Place de Pari
 Cette mesure permet d’assouplir les conditions légales d’adhésion à une chambre de compensation française afin d’autoriser plus facilement des établissements situés hors de l’Union européenne, par exemple au Royaume-Uni après le Brexit, ou de l’Espace économique européen, à devenir membre d’une chambre de compensation française.
 
 <!-- p. 582 -->
-<!-- pied-page: 342 -->
 
 De plus, dans le cadre du Brexit et de la revue du règlement EMIR, certains services britanniques, jugés très systémiques pour la stabilité financière de l’Union européenne, pourraient ne plus être autorisés à fournir leurs services aux participants européens pour les transactions en euros. Ces services devront donc être implantés au sein de l’Union européenne. Cela pourrait concerner entre autres classes d’actifs, les swaps de taux d’intérêt, pour un montant notionnel total de 80 000 Md€, dont 14 % sont effectués par au moins un participant européen selon le London Stock Exchange Group, les pensions livrées, dont le notionnel total s’élève à 60 000 Md€, et les taux d’intérêt à court terme, dont le montant notionnel représente environ 226 Md€. Assouplir les conditions d’accès à une chambre de compensation française pourrait permettre d’attirer en France ces nouvelles activités de compensation, en n’interdisant pas l’accès à la chambre de compensation à des entités qui bénéficieraient d’un accès direct à une chambre de compensation dans un autre Etat membre de l’Union européenne. Ces catégories d’entreprises envisagées aujourd’hui seraient les entreprises d’assurance et de réassurance, les organismes de placement collectifs, les fonds d’investissement alternatifs. L’attractivité de la chambre de compensation pourrait en effet pâtir de la nécessité pour ces entités doivent en effet passer par un adhérent compensateur pour accéder à la chambre de compensation française. Cet accès direct, si il permet de s’affranchir des coûts liés à la fourniture de services de compensation par les adhérents compensateurs275, peut nécessiter des coûts supplémentaires pour se conformer aux exigences opérationnelles (informatiques notamment) ou prudentielles (exigences en fonds propres etc…) de la chambre de compensation.
 
@@ -15980,7 +15641,6 @@ Par ailleurs, les changements prudentiels à venir dans le cadre du règlement e
 [^275]: 275 L’estimation de ces coûts est très difficile à réaliser dans la mesure où la facturation du service de compensation par l’adhérent compensateur dépend de chaque client (nature du portefeuille, frais de compte, nature du collatéral, autres services demandés par le client…). Une note de recherche de l’ISDA (“Key Trends of Clearing for Small Derivatives Users”, Octobre 2016) évoque des honoraires minimum compris entre 100 k€ et 280 k€ par an pour les petites financières (dont le notionnel brut de dérivés est inférieur à 8 Md€).
 
 <!-- p. 583 -->
-<!-- pied-page: 343 -->
 
 -Revenir sur le marché bilatéral pour leurs transactions de pensions livrées. Cette option induit un coût lié aux échanges de marges bilatérales et la perte de l’effet de netting multilatéral des transactions au sein de la chambre de compensation ; - Utiliser les services d’une chambre de compensation implantée dans un autre Etat membre qui offre un accès direct de ces entités, par exemple Eurex en Allemagne. Cette option serait préjudiciable à la position de leader de la chambre de compensation française LCH Clearnet SA sur le marché des pensions livrées sur les dettes souveraines européennes.
 
@@ -16005,7 +15665,6 @@ Le Comité consultatif de la législation et de la réglementation financière (
 Les mesures entrent en vigueur le lendemain de la publication de la loi au Journal officiel..
 
 <!-- p. 584 -->
-<!-- pied-page: 344 -->
 
 ##### 4.2.2 Application dans l’espace
 
@@ -16020,7 +15679,6 @@ L’application de la mesure nécessite des décrets pour définir les condition
 L’application de la mesure nécessite également un arrêté pour l’homologation des systèmes destinés à régler des opérations de change en mode paiement contre paiement et en monnaie de banque centrale.
 
 <!-- p. 585 -->
-<!-- pied-page: 345 -->
 
 ### Article 26 relatif à la création d’un régime français des offres de jetons
 
@@ -16041,7 +15699,6 @@ Aucune règle ou position officielle n’a été adoptée au niveau européen à
 [^276]: 276 Universal Node to ICO’s Research & Network
 
 <!-- p. 586 -->
-<!-- pied-page: 346 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -16064,7 +15721,6 @@ Le dispositif envisagé vise à :
 -rendre l’Autorité des marchés financiers compétente pour superviser les émissions de jetons qui échapperait au cadre actuel de la réglementation financière, notamment celui des offres au public de titres financiers ; - mettre en place au niveau législatif des contraintes minimales (existence d’une personne morale, mise en place d’un dispositif de séquestre), qui pourront être complétées par le règlement général de l’Autorité des marchés financiers ; - autoriser l’Autorité des marchés financiers à délivrer un visa aux acteurs qui respectent les contraintes posées, permettant ainsi aux investisseurs de distinguer les acteurs légitimes et incitant ces derniers à mener leurs projets en France.
 
 <!-- p. 587 -->
-<!-- pied-page: 347 -->
 
 ##### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -16089,7 +15745,6 @@ Il a été envisagé de permettre à l’Autorité des marchés financiers de d�
 S’agissant d’un visa optionnel et dans un contexte où aucune règle légale n’a été mise en place dans les autres pays de l’Union européenne, une autre option consiste à limiter le champ d’application de cette mesure aux personnes morales ayant une présence en France et adressant leur offre, au moins en partie, au marché français. Il s’agit de l’option retenue dans le cadre du présent texte.
 
 <!-- p. 588 -->
-<!-- pied-page: 348 -->
 
 ##### 3.2. OPTION RETENUE
 
@@ -16122,7 +15777,6 @@ Ces dispositions interviennent dans un champ non régi, à ce stade, par le droi
 Cette mesure devrait favoriser les levées de fonds en France. Pour autant, l’existence de ces règles nouvelles est susceptible de modérer les montants levés (qui peuvent aujourd’hui monter à plusieurs centaines de millions d’euros pour un projet au niveau international).
 
 <!-- p. 589 -->
-<!-- pied-page: 349 -->
 
 En France, d’après les travaux de l’AMF, une vingtaine d’ICO ont été lancées l’année passée ou sont en préparation, pour un montant moyen de 25 millions d’euros.
 
@@ -16153,7 +15807,6 @@ Une consultation publique a été menée par l’AMF du 26 octobre au 22 décemb
 Des consultations de place ont également été menées sur le projet de dispositions (AMAFI, ANSA, Chaintech, cabinets d’avocats, acteurs de la blockchain). En majorité, les répondants étaient favorables au projet mais ont proposé des modifications rédactionnelles.
 
 <!-- p. 590 -->
-<!-- pied-page: 350 -->
 
 Enfin, le comité consultatif de la législation et de la réglementation financières a été consulté.
 
@@ -16174,7 +15827,6 @@ Concernant la Nouvelle-Calédonie, la Polynésie française et les îles Wallis 
 La mise en œuvre des dispositions envisagées nécessitera de modifier le règlement général de l’Autorité des marchés financiers.
 
 <!-- p. 591 -->
-<!-- pied-page: 351 -->
 
 ### Article 27 relatif à l’élargissement des instruments éligibles au PEA-PME
 
@@ -16189,7 +15841,6 @@ Hormis le montant de l’enveloppe fiscale, le PEA-PME se distingue à titre pri
 La France ne dispose néanmoins pas d’enveloppe fiscale dédiée aux instruments commercialisés par les plateformes de financement participatif – bien que le périmètre de ces instruments recouvre en partie celui de l’actuel PEA-PME. Ainsi, les instruments de financement en titres de dette des PME commercialisés via des plateformes (obligations à taux fixe, minibons, titres participatifs) ne jouissent pas d’un traitement fiscal favorable.
 
 <!-- p. 592 -->
-<!-- pied-page: 352 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -16218,7 +15869,6 @@ Néanmoins, la double condition de montant maximal et d’obligation de conseil 
 277 https://www.gov.uk/government/publications/income-tax-crowdfunding-and-individual-savings-accounts/income-tax-crowdfunding-and-individual-savings-accounts.
 
 <!-- p. 593 -->
-<!-- pied-page: 353 -->
 
 participatif fait l’objet de règles fixées par le règlement général de l’Autorité des marchés financiers.
 
@@ -16249,7 +15899,6 @@ Cette réforme doit constituer une incitation supplémentaire au financement des
 Par ailleurs, cette mesure est de nature à encourager le développement du financement participatif et donc des plateformes qui commercialisent les instruments éligibles au nouveau plan, mais aussi des instruments déjà éligibles (actions).
 
 <!-- p. 594 -->
-<!-- pied-page: 354 -->
 
 ##### 4.2.3 Impacts budgétaires
 
@@ -16276,14 +15925,12 @@ Concernant la Nouvelle-Calédonie, la Polynésie française et les îles Wallis 
 278 116 réponses pour 74 plateformes interrogées. http://financeparticipative.org/wp-content/uploads/2018/01/Barometre-CrowdFunding-2017_KPMG-FPF_page-%C3%A0-page.pdf
 
 <!-- p. 595 -->
-<!-- pied-page: 355 -->
 
 ##### 5.2.1 Textes d’application
 
 Il est nécessaire d’adapter par décret des dispositions réglementaires applicables au PEA-PME.
 
 <!-- p. 596 -->
-<!-- pied-page: 356 -->
 
 ### Article 28 visant à développer l’émission d’actions de préférence
 
@@ -16304,7 +15951,6 @@ L’article L. 228-11 du code de commerce, applicable à toutes les sociétés p
 [^280]: 280 Ont notamment été introduites les dispositions suivantes : la dispense de droit préférentiel de souscription attaché aux actions de préférence sans droit de vote avec un droit limité de participation aux dividendes, aux réserves ou au partage du patrimoine en cas de liquidation, sauf clause contraire des statuts (article 57-V de la loi du 4 août 2008), la possibilité de faire figurer l’évaluation des avantages particuliers dans le rapport spécial des commissaires aux comptes lorsque l’émission des actions de préférence porte sur des actions d’une catégorie déjà créée (article 57-VI de la loi du 4 août 2008) et des précisions sur les conditions de création d’actions de préférence dans une société ayant émis des valeurs mobilières donnant accès au capital (article 57-VII de la loi du 4 août 2008).
 
 <!-- p. 597 -->
-<!-- pied-page: 357 -->
 
 L’article prévoit toutefois que les droits particuliers conférés par les actions de préférence doivent respecter les règles suivantes du code de commerce, applicables aux SA et SCA :
 
@@ -16323,7 +15969,6 @@ Le législateur français a exercé partiellement cette option prévue par la di
 [^282]: 282 Directive 77/91/CEE du 13 décembre 1976.
 
 <!-- p. 598 -->
-<!-- pied-page: 358 -->
 
 ##### 1.3. RÈGLES APPLICABLES EN MATIÈRE DE PROCÉDURE DES AVANTAGES PARTICULIERS
 
@@ -16342,7 +15987,6 @@ MOBILIÈRES DONNANT ACCÈS AU CAPITAL (VMDAC)
 L’article L. 228-98 du code de commerce interdit un certain nombre d’opérations aux sociétés ayant émis des VMDAC. Les VMDAC sont des titres de créance qui présentent la particularité de permettre à leurs détenteurs (créanciers) un accès différé au capital de la société (débitrice) par conversion, échange, remboursement, présentation d’un bon ou de toute autre manière donnant lieu à l’attribution de titres représentant une quotité du capital. Elles comprennent, notamment, les obligations convertibles, les obligations avec bons de souscription d’actions (OBSA), les obligations remboursables en actions (ORA), les obligations convertibles et/ou échangeables en actions nouvelles ou existantes (OCEANE).
 
 <!-- p. 599 -->
-<!-- pied-page: 359 -->
 
 L’objectif de l’interdiction posée par l’article L. 228-98 est d’assurer aux porteurs de VMDAC que l’appréciation qu’ils ont faite, au jour de la souscription, de la valeur des titres escomptés, ne sera pas dévaluée par des opérations décidées par la société.
 
@@ -16365,7 +16009,6 @@ Il en résulte :
 -une impossibilité d’octroyer rapidement des droits politiques forts à certains actionnaires, par exemple aux fondateurs, ce qui prive ces derniers d’un outil qui leur permet d’éviter d’être dilué, notamment dans le modèle des start-ups qui dissocie le rôle des investisseurs de celui des fondateurs. Or, les entreprises françaises ont un réel besoin de renforcer leurs fonds propres pour financer leur développement. Un raisonnement identique peut être tenu s’agissant d’anticiper la transmission de l’entreprise ou de fidéliser des salariés ; - une différence injustifiée entre les SA et les SCA, d’une part, et les SAS, d’autre part : les SAS ne sont pas soumises aux dispositions des articles L. 225-122 à L. 225-125 du code de commerce et elles peuvent ainsi émettre des actions de préférence à droit de vote double dès leur émission et même à droit de vote multiple. Une incertitude subsiste toutefois sur cette faculté : certains auteurs estiment en effet que les actions émises par une SAS restent soumises au principe de proportionnalité et au plafonnement des droits de vote dans les assemblées en application de l’article L. 228-11, au regard de la généralité de cet article postérieur à celui introduisant cette faculté dans les SAS.
 
 <!-- p. 600 -->
-<!-- pied-page: 360 -->
 
 ##### 2.1.2 Les règles applicables en matière de droit préférentiel de souscription (DPS) constituent un frein à leur émission
 
@@ -16380,7 +16023,6 @@ De telles limitations se sont révélées excessives en pratique.
 [^283]: 283 Lettre du DACS du 7 mai 2012 : bull. CNCC juin 2012, p. 304.
 
 <!-- p. 601 -->
-<!-- pied-page: 361 -->
 
 ##### 2.1.3 Les règles applicables en matière de procédure des avantages particuliers sont ambigües
 
@@ -16405,7 +16047,6 @@ Les mesures proposées visent à favoriser le recours aux actions de préférenc
 Les actions de préférence constituent notamment un outil privilégié pour renforcer les fonds propres des entreprises indispensables à leur croissance et améliorer les capacités de financement des entreprises. Contrairement aux obligations qui représentent une dette de la société émettrice, les actions de préférence font partie du capital de la société émettrice284 au même titre que les actions ordinaires.
 
 <!-- p. 602 -->
-<!-- pied-page: 362 -->
 
 Dotées de droit vote multiple, les actions de préférence émises au profit des fondateurs de start-ups devraient permettre à ces dernières de faire entrer au capital des tiers extérieurs tout en maintenant le contrôle aux mains des fondateurs de l’entreprise. Les actions de préférence constituent ainsi le moyen de lever un frein à la croissance de ces entreprises. En effet, les fondateurs sont souvent réticents à ouvrir leur capital de peur de subir un abus de majorité en devenant minoritaires au sein de la société qu’ils ont créée.
 
@@ -16428,7 +16069,6 @@ Afin de ne pas créer une instabilité juridique concernant le droit des sociét
 [^285]: 285 Source : M.-A. Coudert, Acquérir une société par effet de levier : le LBO, Jurisclasseur Sociétés formulaire – Fasc. Q-40.
 
 <!-- p. 603 -->
-<!-- pied-page: 363 -->
 
 En second lieu, l’article vise à clarifier et à assouplir les règles d’émission des actions de préférence à plusieurs titres :
 
@@ -16443,7 +16083,6 @@ L’incertitude juridique liée à la rédaction du premier alinéa de l’artic
 - Concernant l’interdiction de créer des actions de préférence entraînant une modification des règles de répartition des bénéfices ou un amortissement du capital : il est proposé d’apporter une clarification en supprimant le troisième alinéa qui est redondant avec le deuxième alinéa : l’autorisation de la masse des porteurs de VMDAC et les dispositions nécessaires au maintien des droits des porteurs de VMDAC ne sont pas requises lorsque les actions de préférence à émettre ne modifient pas les règles de répartition du bénéfice et n’entraînent pas un amortissement du capital. Il s’agit là d’une solution de bon sens, qui découle du texte même du deuxième alinéa de l’article L. 228-98, lequel se suffit à lui-même.
 
 <!-- p. 604 -->
-<!-- pied-page: 364 -->
 
 ##### 3. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -16470,7 +16109,6 @@ Les autres mesures sont conformes au droit international et au droit de l’Unio
 Les mesures proposées permettront d’améliorer le financement des entreprises. En renforçant les fonds propres des sociétés, les mesures :
 
 <!-- p. 605 -->
-<!-- pied-page: 365 -->
 
 - améliorent la solidité financière des sociétés et par voie de conséquence, réduisent les risques de défaillance, - favorisent leur croissance, - favorisent la diversité des sources de financement et réduisent la dépendance des sociétés à l’égard du crédit bancaire.
 
@@ -16495,7 +16133,6 @@ Les dispositions sont étendues à Wallis-et-Futuna par l’article spécifique 
 En revanche, aucune extension n’est prévue pour la Polynésie française et la Nouvelle-Calédonie, dans la mesure où la matière relève de la compétence de ces collectivités.
 
 <!-- p. 606 -->
-<!-- pied-page: 366 -->
 
 ### Article 29 relatif à l’amélioration du dispositif Entreprise solidaire d’utilité sociale
 
@@ -16522,7 +16159,6 @@ En premier lieu, l’ESS a été élargie au-delà du périmètre historique de 
 [^292]: 292 Observatoire national de l’ESS – CNCRESS, Atlas de l’économie sociale et solidaire, Edition 2017.
 
 <!-- p. 607 -->
-<!-- pied-page: 367 -->
 
 En second lieu, au sein de ce vaste ensemble, qui réunit une grande diversité de modèles économiques et de secteurs d’activités, la loi ESS a redéfini l’agrément ESUS ou « agrément solidaire ». Ce dispositif initialement créé par la loi n° 2001-152 du 19 février 2001 sur l’épargne salariale ne faisait pas l’objet, dans ses modalités résultant de la loi n° 2008-152 du 4 août 2018 de modernisation de l’économie, d’un cadrage législatif suffisamment précis, si bien que toutes les entreprises de l’ESS, quelle que soit leur activité, pouvaient juridiquement être considérées comme éligibles à l’agrément. Désormais, seules en bénéficient les entreprises de l’ESS poursuivant comme objectif principal la recherche d’une utilité sociale, au sens de l’article 2 de la loi ESS, cette définition recouvrant principalement le soutien à des publics en situation de fragilité, ainsi que le maintien et le renforcement de solidarités territoriales. Cette notion est clé pour apprécier l’éligibilité ou non de tel ou tel modèle économique entrepreneurial. Ces entreprises doivent également appliquer strictement des principes de limitation des écarts de salaire, définis par la loi, ainsi que disposer d’une gouvernance démocratique. Cet agrément est délivré par les services déconcentrés de l’Etat (Direccte) pour une durée de cinq ans. Par exception, pour les entreprises créées depuis moins de trois ans à la date de la demande d’agrément, l’agrément est délivré pour une durée de deux ans.
 
@@ -16541,7 +16177,6 @@ Les fonds « 90-10 » combinent : le respect d’un quota de leur actif global, 
 [^293]: 293 Article 199 terdecies-0 AA du code général des impôts.
 
 <!-- p. 608 -->
-<!-- pied-page: 368 -->
 
 ESUS» ; des rentabilités globales à peine moins élevées, voire identiques, à celles offertes par les autres fonds d’épargne salariale ; un degré de protection élevé de l’épargne investi. Face aux attentes des épargnants, une telle combinaison a contribué à une augmentation exponentielle des encours collectés, passant ainsi de 1.4 milliards d’euros en 2010, à plus 6 milliards d’euros en 2016294.
 
@@ -16564,7 +16199,6 @@ L’existence du dispositif ESUS a rendu possible le développement de fonds de 
 [^295]: 295 Source DG Trésor.
 
 <!-- p. 609 -->
-<!-- pied-page: 369 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -16589,7 +16223,6 @@ Il est ainsi proposé :
 -de simplifier les modalités d’appréciation de l’impact des activités d’utilité sociale sur le modèle économique du demandeur, lesquelles s’appuient actuellement en partie sur un mode de justification complexe (et mal utilisé), basé sur la notion de rentabilité financière ;
 
 <!-- p. 610 -->
-<!-- pied-page: 370 -->
 
 -de simplifier certaines exigences formelles faites aux entreprises demandeuses de l’agrément ESUS : ainsi, ce plafonnement de rémunération n’aurait plus à être inscrit dans les statuts de l’entreprise demandeuse, comme c’est le cas actuellement, ce qui a pénalisé l’accès à l’ESUS notamment pour de nombreuses associations, alors qu’il est très simple de justifier du respect du plafond par d’autres moyens.
 
@@ -16606,7 +16239,6 @@ Au terme d’un premier bilan de mise en œuvre du dispositif ESUS, une série d
 Les trois évolutions législatives proposées (clarifications de la notion d’utilité sociale ; clarification des modalités d’appréciation de l’impact des activités d’utilité sociale sur le modèle économique de l’entreprise ; harmonisation de la condition d’écart maximal de rémunérations) s’inscriraient dans le cadre d’une série plus large d’améliorations visant globalement à augmenter la lisibilité du dispositif et à accélérer et fluidifier l’instruction des demandes.
 
 <!-- p. 611 -->
-<!-- pied-page: 371 -->
 
 ##### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -16623,7 +16255,6 @@ Toutefois, pour assurer la pleine effectivité et la cohérence de cet ensemble 
 Comme indiqué au point précédent, les adaptations législatives ponctuelles proposées constituent le point de passage nécessaire d’un ensemble de mesures de simplification, fluidification et harmonisation du dispositif ESUS.
 
 <!-- p. 612 -->
-<!-- pied-page: 372 -->
 
 En l’absence de ces mesures législatives, les voies d’amélioration de nature infra-législatives qui pourraient être apportées continueraient de buter sur des blocages que ces mesures ponctuelles contribueraient à lever.
 
@@ -16654,7 +16285,6 @@ La simplification opérée rendra également le dispositif plus lisible, notamme
 [^296]: 296 Source : Observatoire national de l’ESS – CNCRESS, Atlas de l’économie sociale et solidaire, Edition 2017.
 
 <!-- p. 613 -->
-<!-- pied-page: 373 -->
 
 Au-delà de l’impact qu’elle pourra avoir sur les entreprises qui seront directement éligibles à l’agrément ESUS, la structuration de discussions « de place » autour des pratiques d’investissement à impact social pourra aussi avoir des effets indirects utiles.
 
@@ -16675,7 +16305,6 @@ Pour les entreprises qui ne bénéficient pas de l’agrément et y seraient él
 Un tel exercice exige un investissement technique de la part des porteurs de projet, investissement qui est le plus souvent disproportionné par rapport à l’objectif recherché : à savoir apprécier l’importance occupée par les principales missions d’utilité sociale de l’entreprise dans son modèle économique.
 
 <!-- p. 614 -->
-<!-- pied-page: 374 -->
 
 Il est donc proposé via la présente mesure que ce critère d’appréciation soit formulé de manière plus simple, ouvrant la voie à des justifications plus aisées.
 
@@ -16696,7 +16325,6 @@ L’agrément ESUS est un dispositif national, à ce stade encore très peu util
 [^1]: [1] Source : DG Trésor
 
 <!-- p. 615 -->
-<!-- pied-page: 375 -->
 
 L’impact à court terme de ces évolutions sur les collectivités territoriales devrait donc demeurer marginal.
 
@@ -16725,7 +16353,6 @@ Le dispositif de l’agrément ESUS constitue une action de promotion de modèle
 Toutefois les évolutions proposées de ce dispositif n’ont pas en soi d’effet sur la jeunesse.
 
 <!-- p. 616 -->
-<!-- pied-page: 376 -->
 
 ##### 4.6. IMPACTS SUR LES PARTICULIERS
 
@@ -16758,7 +16385,6 @@ Les dispositions législatives modifiées ont vocation à entrer en vigueur à l
 L'article L.3332-17-1 du code du travail est applicable à Mayotte depuis le 1er janvier 2018 sans modification. Cet article est également applicable, de plein droit et sans adaptation, en
 
 <!-- p. 617 -->
-<!-- pied-page: 377 -->
 
 Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon.
 
@@ -16771,7 +16397,6 @@ Cependant, le code du travail n'est pas applicable en Nouvelle-Calédonie, en Po
 Certains textes réglementaires pris pour l’application des dispositions législatives concernées devront être adaptés. C’est notamment le cas de l’article R. 3332-21-1 du code du travail, qui transcrit par voie réglementaire les modalités, prévues au 2° du I. de l’article L. 3332-17-1 du code du travail, d’appréciation de l’impact des activités d’utilité sociale sur le modèle économique de l’entreprise.
 
 <!-- p. 618 -->
-<!-- pied-page: 378 -->
 
 ### Article 30 à 39 : Moderniser la gouvernance de la CDC pour améliorer ses actions en faveur des territoires
 
@@ -16790,7 +16415,6 @@ La Caisse des dépôts et consignations est, enfin, chargée de la gestion du fo
 S’agissant de sa gouvernance, la Caisse des dépôts et consignations est, depuis sa création, « placée de la manière la plus spéciale sous la surveillance et la garantie de l’autorité législative » (L.518-2 du code monétaire et financier), notamment afin d’assurer la mission de dépositaire de confiance des fonds privés. A cet égard, la Caisse des dépôts et consignations est placée, aux termes de l’article L.518-7 du code monétaire et financier, sous la surveillance d’une « commission de surveillance » chargée de présenter un rapport annuel au Parlement sur les activités de l’établissement. Aux termes de l’article L.518-4 du code monétaire et financier, cette commission de surveillance est composée de treize membres, dont cinq parlementaires (trois députés et deux sénateurs, parmi lesquels est élu son Président), trois membres issus des corps de contrôle (deux membres de la Cour des comptes et un membre du Conseil d’Etat), de trois personnalités qualifiées (dont deux nommées par le Président de l’Assemblée nationale et une par le Président du Sénat), du gouverneur ou du sous-gouverneur de la Banque de France et du directeur général du Trésor.
 
 <!-- p. 619 -->
-<!-- pied-page: 379 -->
 
 Aux termes des dispositions en vigueur (articles L.518-7 à L.518-10 du code monétaire et financier), la Commission de surveillance ne constitue pas un organe délibérant et n’est pas qualifiée par la loi d’organe concourant à l’administration de la Caisse des dépôts et consignations. Cette instance joue un rôle de surveillance de la solvabilité de l’établissement et de ses filiales et bénéficie, à ce titre, de pouvoirs de police comparables à ceux d’une autorité de supervision. A l’inverse, la commission de surveillance ne dispose pas des pouvoirs d’un organe délibérant, dans la mesure où l’essentiel de ses avis (sur les orientations stratégiques, les missions d’intérêt général, la stratégie d’investissement, les comptes ou la situation financière du groupe) ne revêtent aucun caractère contraignant pour le directeur général.
 
@@ -16801,7 +16425,6 @@ En matière comptable, la Caisse des dépôts et consignations est soumise au r�
 Le contrôle de la Cour des comptes sur la Caisse des dépôts et consignations est également encadré par des dispositions spécifiques (L.518-15 du code monétaire et financier et L.131-3 du code des juridictions financières) qui prévoient que le contrôle juridictionnel de la Cour sur la Caisse est précisé par un décret en Conseil d’Etat, compte tenu du statut spécial de l’établissement. La Cour exerce par ailleurs un contrôle plus large, selon les modalités de droit commun applicables aux personnes morales de droit public, sur  la Caisse des dépôts et consignations, qui a donné lieu à une abondante production de rapports.
 
 <!-- p. 620 -->
-<!-- pied-page: 380 -->
 
 En matière de supervision prudentielle, l’Autorité de contrôle prudentiel et de résolution (ACPR), aux termes des articles L.518-15-2 et L.518-15-3 du code monétaire et financier, n’exerce qu’une simple mission d’assistance auprès de la Commission de surveillance, qui dispose ensuite du pouvoir de mettre en œuvre ou non ses recommandations (à l’exception des domaines touchant à la règlementation de lutte anti-blanchiment de financement du terrorisme, figurant au VII de  l’article L.561-36-1 du code monétaire et financier, pour lesquels l’ACPR dispose de pouvoirs de police administrative de droit commun). En matière de contrôle externe, la Caisse des dépôts et consignations n’est pas soumise à la règlementation européenne (Directive CRDIV et règlement CRR), un décret en Conseil d’Etat297 précisant les spécificités du cadre dans lequel s’exerce ce contrôle prudentiel.
 
@@ -16812,7 +16435,6 @@ Sur un plan financier, au 31 décembre 2017, le bilan de la Caisse des dépôts 
 [^297]: 297 Décret n° 2016-1983 du 30 décembre 2016 relatif au contrôle externe de la Caisse des dépôts et consignations
 
 <!-- p. 621 -->
-<!-- pied-page: 381 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -16833,7 +16455,6 @@ Placée sous la protection du Parlement, la Caisse des dépôts et consignations
 [^298]: 298 Communication de la Commission européenne au Parlement et au Conseil du 22 juillet 2015 « Travailler ensemble pour l’emploi et la croissance : la contribution des banques nationales de développement (BND) au plan d’investissement pour l’Europe ».
 
 <!-- p. 622 -->
-<!-- pied-page: 382 -->
 
 Roger Chinaud de 1992299, qui mettait en avant l’ « ambiguïté du rôle » de la commission de surveillance et son « manque de pouvoirs effectifs ».
 
@@ -16846,7 +16467,6 @@ En particulier, cette situation a pu autoriser, par le passé, le directeur gén
 [^299]: 299 Rapport d'information de M. Roger CHINAUD, fait au nom de la commission des finances n° 394 (1991-1992) - 9 juin 1992
 
 <!-- p. 623 -->
-<!-- pied-page: 383 -->
 
 ##### 2.2. OBJECTIFS POURSUIVIS
 
@@ -16871,7 +16491,6 @@ Le projet de loi vise à mettre en œuvre une réforme de la gouvernance de la C
 [^300]: 300 LOI n° 2008-776 du 4 août 2008 de modernisation de l'économie, voir en particulier son article 141.
 
 <!-- p. 624 -->
-<!-- pied-page: 384 -->
 
 ##### Modernisation la composition de la commission de surveillance afin d’accroître son efficacité et son exemplarité.
 
@@ -16892,7 +16511,6 @@ Le projet de loi a pour objectif de renforcer les prérogatives de la commission
 Alors que les pouvoirs de la commission de surveillance sont aujourd’hui essentiellement d’ordre consultatif, il est proposé de renforcer son pouvoir délibératif sur les grandes décisions ayant trait à la gouvernance de l’établissement, notamment les orientations stratégiques et le plan moyen terme, la mise en œuvre des missions d’intérêt général, la définition de la stratégie d’investissement, l’adoption du budget de l’établissement et le niveau d’appétence au risque. La commission de surveillance sera également formellement chargée d’approuver les comptes, le cadre du contrôle permanent de gestion, l’organisation générale et les orientations du contrôle interne et la politique de l’établissement sur les questions d’égalité homme-femme.
 
 <!-- p. 625 -->
-<!-- pied-page: 385 -->
 
 L’ensemble de ces dispositions permet de renforcer très significativement les prérogatives du Parlement vis-à-vis de la Caisse des dépôts et consignations tout en rapprochant le fonctionnement de cet établissement des meilleurs standards en vigueur en matière de gouvernance d’entreprise. La gestion de l’établissement devrait être améliorée par ces dispositions et en permettant à sa gouvernance de mieux prioriser les axes d’intervention de la Caisse des dépôts et consignations.
 
@@ -16909,7 +16527,6 @@ Le Gouvernement souhaite soumettre la Caisse des dépôts et consignation au con
 Le projet de loi vise également à clarifier les relations financières entre la Caisse des dépôts et consignations et l’Etat, en prévoyant, dans un souci de transparence accrue, un mécanisme de fixation du versement par décret pris après avis de la Commission de surveillance de l’établissement.
 
 <!-- p. 626 -->
-<!-- pied-page: 386 -->
 
 ##### Conforter le cadre juridique des activités de mandataire de la Caisse des dépôts et consignations
 
@@ -16928,7 +16545,6 @@ L’article L.518-4 relatif à la composition de surveillance et les articles L.
 Une série de dispositions précisent les attributions dont dispose le directeur général. L’article L.518-10 prévoit désormais la capacité, pour le directeur général, à être auditionné annuellement par les commissions permanentes chargées des affaires économiques et des finances de l’Assemblée nationale et du Sénat. L’article L.518-11 sera modifié pour supprimer la référence selon laquelle la Caisse des dépôts et consignation est administrée par le directeur général, afin de s’articuler avec les prérogatives nouvelles dont dispose la Commission de surveillance. Les articles L. 518-11 et L.518-12 du code monétaire et financier sont également complétés par des dispositions précisant la capacité du directeur général à mettre en œuvre les orientations de la commission de surveillance en matière de contrôle interne et à encadrer son pouvoir de délégation de ses pouvoirs à des directeurs délégués. Cette dernière disposition permet au directeur général de disposer d’une autonomie accrue dans sa gestion ; elle s’articule avec l’abrogation des dispositions règlementaires en vigueur prévoyant une nomination par décret des principaux directeurs de la Caisse des dépôts et consignations (articles R.518-2 à R.518-4 du code monétaire et financier). L’article L.518-12 prévoit par ailleurs que la commission de surveillance peut déléguer une partie de ses prérogatives au directeur général, qui doit alors lui rendre compte des décisions qu’il a prises en vertu de cette délégation.
 
 <!-- p. 627 -->
-<!-- pied-page: 387 -->
 
 L’article L.518-13 voit les dispositions relatives au caissier général supprimées, suivant en cela les recommandations récurrentes de la Cour des comptes. Du fait de cette évolution, la Caisse des dépôts et consignation est dorénavant soumise à la comptabilité privée, ce qui impliquera une modification de l’article L.518-15 du code monétaire et financier et de l’article L.131-3 du code des juridictions financières.
 
@@ -16939,7 +16555,6 @@ Les articles L.518-15-2 et L.518-15-3 du code monétaire et financier sont compl
 L’article L.518-16 relatif à l’affectation du résultat de la Caisse des dépôts et consignation prévoit que la fraction du résultat net versée chaque année à l’Etat est désormais fixée par décret du ministre chargé de l’économie, pris après avis de la commission de surveillance. Cette modalité de fixation du versement permet de clarifier la pratique existante, en rapprochant les relations financières entre l’Etat et la Caisse des dépôts de celles du droit commun des établissements publics.
 
 <!-- p. 628 -->
-<!-- pied-page: 388 -->
 
 Enfin, la réforme prévoit l’inclusion d’un paragraphe supplémentaire au sein de la sous-section 4 relatif aux opérations de mandataire de la Caisse des dépôts et consignations et l’ajout d’un article L.518-24-1 fixant un cadre pour la conclusion, les opérations et la régularisation des mandats confiés par des personnes publiques (l’Etat, des établissements publics ou des collectivités locales) à la Caisse des dépôts et consignations. Dans le détail, le premier alinéa vise à établir un certain nombre de principes directeurs communs pour ces activités de mandataires exercées par la Caisse des dépôts et consignation (autorisation préalable des conventions par les ministres en charge de l’économie et des comptes publics, détermination des opérations de recette et de dépenses pouvant être couverte, principe d’une reddition annuelle des compte, catégories de personnes publiques concernées) alors que l’alinéa 2 vise plus spécifiquement les missions que la Caisse des dépôts peut assurer pour les collectivités territoriales. Enfin l’alinéa 3 vise à régulariser, au regard des principes établis par les deux premiers alinéas les conventions passées, au moment de leur renouvellement ou dans un délai courant jusqu’au 31 décembre 2022.
 
@@ -16956,7 +16571,6 @@ En premier lieu, du fait de la réforme, la gouvernance de l’établissement se
 En second lieu, la gouvernance de la Caisse des dépôts et consignations sera davantage en mesure de mobiliser les capacités d’intervention de l’établissement, particulièrement dans les domaines soumis à une défaillance de marché, dans lesquelles l’intervention de la Caisse des dépôts et consignations dispose d’une réelle additionnalité.
 
 <!-- p. 629 -->
-<!-- pied-page: 389 -->
 
 Enfin, la supervision de la Caisse des dépôts et consignations par l’ACPR constituera un gage de solidité pour l’établissement, avec des effets positifs potentiels sur sa notation, sa capacité d’émission et sa réputation.
 
@@ -16979,7 +16593,6 @@ Enfin, les prérogatives nouvelles octroyées à la Commission de surveillance p
 Le projet de réforme préserve la prééminence du Parlement au sein de la Commission de surveillance, conformément au statut spécial de la Caisse des dépôts et consignations, placée sous la surveillance et la garantie de l’autorité législative. Par ailleurs, en accroissant très substantiellement les prérogatives de cet organe (notamment vis-à-vis du directeur général), le projet de réforme renforce la capacité du Parlement à peser sur la gouvernance de l’établissement. En effet, celle-ci prévoit un accroissement des pouvoirs dévolus à la commission de surveillance, qui deviendra le véritable organe délibérant de l’établissement. La commission de surveillance disposera désormais de véritables prérogatives s’agissant, par exemple, la fixation de la stratégie de l’établissement, l’arrêté de ses comptes, l’élaboration de son budget et ses décisions d’investissements.
 
 <!-- p. 630 -->
-<!-- pied-page: 390 -->
 
 En outre, la singularité de la gouvernance de la CDC, marquée par la prééminence, au sein de l’instance, des parlementaires, est confortée par la réforme. L’inclusion de parlementaires issus des commissions des affaires économiques de l’Assemblée nationale et du Sénat, aux côtés de ceux issus des commission des finances des deux assemblées, dans la gouvernance de l’établissement est de nature à accroître l’appropriation et la surveillance, par le Parlement, des activités de la Caisse des dépôts et consignations au service de l’économie nationale.
 
@@ -17000,7 +16613,6 @@ Le projet de réforme proposé marquera un progrès au plan social, à travers l
 Le projet de loi se traduit également par des avancées importantes en matière de parité en prévoyant l’application de ce principe (issu de la loi n° 2011-103 du 27 janvier 2011 relative à la représentation équilibrée des femmes et des hommes au sein des conseils d'administration et de surveillance et à l'égalité professionnelle et codifié notamment, s’agissant des sociétés anonymes, à l’article L.225-18-1 du code monétaire et financier) au sein de la commission de surveillance de la Caisse des dépôts et consignation et en permettant à cette instance de se prononcer sur la politique d’égalité femme-homme au sein de l’établissement.
 
 <!-- p. 631 -->
-<!-- pied-page: 391 -->
 
 ##### 4.5. IMPACTS SUR LES PARTICULIERS
 
@@ -17019,7 +16631,6 @@ La commission de surveillance a, en premier lieu, exprimé des réticences s’a
 A l’issue de ces consultations, des évolutions du texte ont été incluses par le gouvernement, comprenant, notamment, la capacité de la commission de surveillance à fixer dans son règlement intérieur le mode de fonctionnement des comités spécialisés et le régime indemnitaire de ses membres, ainsi que l’inclusion de dispositions plus précises relatives à la capacité de la commission de surveillance à fixer le besoin en fonds propres et de liquidité adaptés au risque, en se référant à un modèle prudentiel qu’elle continuera de déterminer.
 
 <!-- p. 632 -->
-<!-- pied-page: 392 -->
 
 Des consultations ont également été menées avec les services de la Caisse des dépôts et avec les membres de la commission de surveillance, qui ont permis d’enrichir substantiellement le projet de loi.
 
@@ -17042,7 +16653,6 @@ Toutefois, le projet de loi prévoit une série de mesures transitoires via des 
 -l’évolution de la composition de la commission de surveillance et de l’application du principe de parité en son sein : si les représentants des salariés ont vocation à devenir membres de la commission de surveillance dès l’entrée en vigueur de la loi, les quatre personnalités qualifiées nommés par décret qui remplaceront les représentants issus des corps de contrôle (Cour des comptes, Conseil d’Etat) et de la Banque de France seront désignés à compter du 1er janvier 2020, permettant une articulation avec la soumission de la Caisse des dépôts à la supervision de l’ACPR applicable à la même date (cf. infra) ; les autres catégories de membres de la Commission de surveillance (parlementaires, personnalités qualifiées désignées par les présidents de l’Assemblée nationale et du Sénat) n’ont vocation à faire l’objet d’un renouvellement qu’à l’issue de leur mandat actuel, permettant d’assurer une continuité dans la gouvernance de l’établissement ;
 
 <!-- p. 633 -->
-<!-- pied-page: 393 -->
 
 -la soumission de la Caisse des dépôts à la supervision de l’ACPR : cette disposition sera applicable au 1er janvier 2020 ; - la suppression de la caisse générale, la fin du contrôle juridictionnel de la Cour des comptes et la soumission de l’établissement aux règles de la comptabilité privée : ces dispositions seront applicables au 1er janvier 2020 afin de ne pas créer de rupture en cadre légal applicable en cours d’exercice budgétaire et comptable.
 
@@ -17059,7 +16669,6 @@ Caisse des dépôts et consignations par le comité mixte d’information et de 
 - Un arrêté fixant chaque année le défraiement de l’ACPR par la CDC au titre de ses missions de supervision prudentielle.
 
 <!-- p. 634 -->
-<!-- pied-page: 394 -->
 
 #### SECTION 2 : PROTÉGER LES INVENTIONS ET
 
@@ -17082,7 +16691,6 @@ Le livre VI du code de la propriété intellectuelle établit les dispositions j
 Le brevet d’invention constitue un droit autorisant son titulaire à empêcher toute autre personne à exploiter l’invention à des fins commerciales, pour une durée maximale de 20 ans. Le droit résultant du brevet est géographiquement limité au pays ou à la région de délivrance du titre de propriété industrielle. En contrepartie du droit exclusif d’exploitation, l’invention brevetée est divulguée au public, afin que d’autres personnes puissent acquérir ce nouveau savoir puis améliorer l’invention. La divulgation de l’invention constitue un élément essentiel de la procédure d’obtention d’un brevet. Le système des brevets est conçu de façon à établir un équilibre entre les intérêts des inventeurs et du public. En France, 16 000 demandes de brevet d’invention sont déposées annuellement auprès de l’INPI, dont les trois quarts sont issus de personnes morales françaises301. En 2015, les petites et moyennes entreprises (PME) sont à l’origine de 2 592 demandes de brevet publiées à l’INPI, soit 22,1 % du total des demandes de brevet publiées par des personnes morales françaises. Avec 6 655 demandes, les grandes entreprises sont à l’origine de plus de la moitié (56,8 %) des demandes de brevet publiées en 2015 par des personnes morales françaises. On observe que la part de chaque catégorie d’entreprise dans la publication annuelle des demandes de brevet par des personnes morales françaises est stable dans le temps.
 
 <!-- p. 635 -->
-<!-- pied-page: 395 -->
 
 Le certificat d’utilité est un titre de propriété industrielle délivré par l’INPI qui, comme le brevet d’invention, donne un monopole d’exploitation sur une invention, mais pour une période maximale de 6 ans. Adapté aux inventions à cycle court, il dispose de conditions d’obtention moins contraignantes que celles du brevet. Si les critères de brevetabilité demeurent identiques (nouveauté, activité inventive, application industrielle), les conditions d’examen diffèrent : il n’est pas procédé à l’établissement d’un rapport de recherche, ce qui raccourcit la durée d’instruction. Une demande de brevet est convertible en demande de certificat d’utilité, mais la réciproque n’est pas possible. Ce titre est très peu utilisé en France : seulement 503 demandes contre 16 886 dépôts de brevet d’invention en 2013 (soit 3 %)302.
 
@@ -17097,7 +16705,6 @@ En Allemagne, le titre analogue au certificat d’utilité  « Gebrauchmuster »
 [^303]: 303 Etude menée par l’office chinois de propriété industrielle (SIPO) en partenariat avec les offices de propriété industrielle autrichien, tchèque, finlandais, français, allemand et italien.
 
 <!-- p. 636 -->
-<!-- pied-page: 396 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -17118,7 +16725,6 @@ Le projet d’article allonge la durée de protection du certificat d’utilité
 Afin de prendre en compte les attentes des créateurs d’entreprises innovantes et de start-ups et de répondre aux difficultés observées, il convient de simplifier les modalités de renforcer la protection offerte par le certificat d’utilité. Ces évolutions nécessitent la modification de la partie législative du code de la propriété intellectuelle.
 
 <!-- p. 637 -->
-<!-- pied-page: 397 -->
 
 ##### 3.2. OPTION RETENUE
 
@@ -17149,12 +16755,9 @@ Compte tenu des chiffres disponibles auprès des offices étrangers concernant l
 -le nombre de demandes de certificats d’utilité, aujourd’hui très faible, devrait doubler (passage de 500 à 1000 demandes annuelles).
 
 <!-- p. 638 -->
-<!-- pied-page: 398 -->
-
-##### Eléments de comparaison internationale
 
 <!-- tableau id=p638-t098 pages=638 -->
-Eléments de comparaison internationale
+- **Titre** : Eléments de comparaison internationale
 
 | Pays | Certificats d’utilité (% dépôts) | Dépôts de brevets |
 | --- | --- | --- |
@@ -17162,9 +16765,9 @@ Eléments de comparaison internationale
 | DE | 15 472 (24%) | 63 158 |
 | AUS | 1 856 (7%) | 26 358 |
 | CN | 892 362 (37%) | 2 377 061 |
-<!-- /tableau -->
 
-Source : Rapports annuels des offices de propriété industrielle (année 2013, sauf Australie année 2012)
+- **Source** : Rapports annuels des offices de propriété industrielle (année 2013, sauf Australie année 2012)
+<!-- /tableau -->
 
 ##### 4.3. IMPACTS SUR LES ENTREPRISES
 
@@ -17187,7 +16790,6 @@ Le projet de texte a été élaboré conjointement avec les services de l’Inst
 Par ailleurs, une consultation des praticiens de la propriété industrielle (principaux déposants auprès de l’INPI, représentants des conseils en propriété industrielle, fédérations professionnelles) a été organisée, une première fois en 2016 (préparation du projet de loi relatif à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique) et de nouveau en novembre 2017 (travaux préparatoires au programme d’action pour la croissance et la transformation des entreprises).
 
 <!-- p. 639 -->
-<!-- pied-page: 399 -->
 
 ##### 5.2. MODALITÉS D’APPLICATION
 
@@ -17208,14 +16810,12 @@ A Wallis-et-Futuna, la compétence de principe de l'Etat se fonde sur l'article 
 Concernant les Terres australes antarctiques françaises, en application de l’article 1-1 de la loi n° 55-1052 du 6 août 1955 portant statut des Terres australes et antarctiques françaises et de l’île de Clipperton, les dispositions relevant du droit commercial relèvent des matières dont l’application est de plein droit.
 
 <!-- p. 640 -->
-<!-- pied-page: 400 -->
 
 ##### 5.2.3 Textes d’application
 
 L’entrée en vigueur de la mesure est conditionnée à la prise d’un décret en Conseil d’Etat, modifiant la partie réglementaire du code de la propriété intellectuelle.
 
 <!-- p. 641 -->
-<!-- pied-page: 401 -->
 
 ### Article 41 relatif aux chercheurs entrepreneurs
 
@@ -17234,7 +16834,6 @@ Si depuis 1999 la mobilité des chercheurs s’est quelque peu améliorée, la m
 [^304]: 304 Beylat Jean-Luc, Tambourin Pierre, Ducarre Marrion, « La création d'entreprise par les chercheurs et l'intéressement des inventeurs - Proposition de modernisation de la loi Allègre et de simplification de l’intéressement », février 2017.
 
 <!-- p. 642 -->
-<!-- pied-page: 402 -->
 
 L’Etat consacre en effet des moyens importants pour la valorisation de la recherche et le transfert de technologie, notamment via le fonds national de valorisation qui a créé les sociétés d’accélération du transfert de technologie. Les sociétés d’accélération et de transfert de technologie ont ainsi soutenu depuis 2012 plus de 10 000 projets de maturation issus des laboratoires de recherche et créé plus de 270 start-ups à fort contenu technologique. Un fonds d’investissement a également été créé en 2017 pour permettre d’investir dans des entreprises en phase de post-maturation technologique. Enfin, le concours national d’aide à la création d’entreprises à technologie innovante, appelé I-LAB, est un des dispositifs permettant ce premiers pas vers la création d’entreprises à fort contenu technologique et scientifique. Depuis 1999, 1828 entreprises ont été créées, dont 70% sont toujours en activité. Les performances atteintes par les entreprises lauréates du concours i-LAB sont significativement importantes, avec une moyenne de 23 salariés et 3,3 M€ de chiffre d’affaires pour les entreprises de plus de 10 ans. Parmi les lauréats, 14% des porteurs sont des chercheurs ou des enseignant-chercheurs alors que 60% des projets sont issus de la recherche publique. Ces outils ont un effet transformant sur le milieu académique où l’esprit entrepreneurial se développe, à l’instar de la société française dans son ensemble. Aussi, il paraît nécessaire d’optimiser les moyens qui sont ainsi mobilisés et améliorer la création de valeur.
 
@@ -17247,7 +16846,6 @@ Sur la base des auditions d’entrepreneurs, chercheurs et personnels de recherc
 Les articles L. 531-1 à L. 531-16 du code de la recherche sont dérogatoires à la loi n° 83-634 du 13 juillet 1983 portant droit et obligations des fonctionnaires. Le périmètre des bénéficiaires demeure restreint aux personnels spécifiques dont les missions de recherche sont prévues à l’article L. 411-1 du code de la recherche qui recouvrent notamment le développement des connaissances, leur transfert, ainsi que leur application dans les entreprises. En outre, les missions de diffusion et de valorisation des résultats de la recherche publique sont considérées comme des missions majeures du service public d’enseignement supérieur (article L. 123-3 du code de l’éducation). Pour ces raisons, les personnels du service public de la recherche sont les seuls agents publics encouragés à développer des liens avec le secteur privé relatifs à leur activité publique. Cela justifie un traitement particulier et garantit de plus, le développement d’une expertise sur ces sujets par les employeurs publics.
 
 <!-- p. 643 -->
-<!-- pied-page: 403 -->
 
 Sont ainsi concernés par la loi Allègre, les fonctionnaires civils participant à la recherche publique, notamment dans les établissements publics d’enseignement supérieur, de recherche, de santé et dans les entreprises publiques. Bénéficient ainsi des dérogations introduites par la loi, les personnels ingénieurs, techniciens et administratifs de la recherche et de l’enseignement supérieur, les chercheurs au sens statutaire des établissements publics à caractère scientifique et technologique, les enseignants-chercheurs. En 2014, l’ensemble des personnels de recherche (chercheurs et personnels de soutien hors IR) représentait 90977 Emplois Equivalents Recherche au sein des EPST et EPSCP sous tutelle MENESR. De plus, en vertu du décret 2001-125 du 6 février 2001 portant application de l’article L. 531-15 du code de la recherche, et sous réserve d’être employés de manière continue depuis au moins un an, les personnels non fonctionnaires chargés de fonctions d’enseignement ou de recherche peuvent également bénéficier des deux premiers dispositifs de création d’entreprise et de concours scientifique.
 
@@ -17260,7 +16858,6 @@ A l’issue de cette période, le chercheur peut, conformément à l’article L
 Le concours scientifique (articles L. 531-8 à L. 531-11 du code de la recherche) : autorisation donnée à un personnel de la recherche, par l’établissement employeur, après avis de la commission de déontologie, d’apporter son concours scientifique à une entreprise qui valorise ses travaux de recherche. Par un avis rendu le 15 novembre 2001 (avis n° 01AR0073), la commission a déclaré être favorable à une telle autorisation à condition que celle-ci n’excède pas une quotité de travail de 20% de son temps de travail, l’agent restant rémunéré à temps plein. Pour valider cette autorisation, une convention de concours scientifique doit être signée entre l’employeur de l’agent et l’entreprise, ainsi qu’un contrat de valorisation. Le chercheur peut également être autorisé à détenir 49 % du capital de cette entreprise. L’autorisation de concours scientifique est accordée pour 5 ans renouvelables. La rémunération perçue pour le concours scientifique par l’agent est plafonnée à un montant fixé par décret n° 99-1081 du 20 décembre 1999 modifié. Le montant brut annuel était de 74226 euros au 1er février 2017.
 
 <!-- p. 644 -->
-<!-- pied-page: 404 -->
 
 A l’issue de cette période, le chercheur peut soit se mettre en disponibilité, soit démissionner de la fonction publique, ou bien être réintégré dans son emploi public, à condition de céder ses parts de l’entreprise dans les 12 mois, ou enfin être autorisé à rester dans la gouvernance de l’entreprise.
 
@@ -17277,7 +16874,6 @@ Plusieurs freins à l’utilisation de ces dispositifs ont ainsi été relevés 
 -l’interdiction de maintenir un lien avec le service public de la recherche en cas de création d’entreprise : elle apparaît comme un obstacle important pour les fonctionnaires qui restent attachés à leur administration et hésitent à franchir le pas en raison des incertitudes autour de leur rémunération à venir et leur capacité entrepreneuriale (l’article L.531-4 disposant que l’agent doit être détaché ou mis à disposition à temps complet dans l’entreprise) ; - l’interdiction de maintenir tout lien avec l’entreprise à l’issue du concours scientifique : la rédaction différenciée des articles relatifs à la sortie de la création d’entreprise et du concours scientifique et leur lecture très stricte par les utilisateurs ont abouti à une interprétation de ses dispositions rendant impossible le passage du concours scientifique à la création d’entreprise. En effet, l’article L.531-6 indique expressément la possibilité d’apporter son concours scientifique ou être membre d’un organe de direction, la fin de l’autorisation pour création d’entreprise,  ce qui n’est pas le cas pour l’article L531-11 relatif à la sortie du concours scientifique. De plus, la circulaire du 7 octobre 1999 relative à la mise en œuvre des dispositions de la loi Allègre y contribue également en ne prévoyant que la démission ou la mise en disponibilité « lorsque l'autorisation est parvenue à son terme sans être renouvelée, ou lorsqu'elle est retirée » et « si (l’agent) souhaite continuer à travailler avec l'entreprise ». Identifiée par les auteurs du rapport Beylat –Tambourin précité, cette difficulté a fait l’objet de la proposition n°4 de modification de la loi visant à améliorer la sortie du concours scientifique en indiquant expressément la possibilité de passage d’un dispositif à l’autre ; - l’impossibilité de conserver le capital à l’issue de l’autorisation : elle dissuade les chercheurs de consacrer leurs meilleurs efforts dans cette activité privée aux résultats incertains et met parfois en difficulté ceux qui ont pris le risque et ne parviennent pas à revendre leurs parts, faute de repreneurs. En outre, les évolutions proposées permettront à l’établissement employeur de garder la maîtrise de la gestion de ses ressources humaines et de le responsabiliser davantage dans la procédure d’autorisation.
 
 <!-- p. 645 -->
-<!-- pied-page: 405 -->
 
 ##### 2.2. OBJECTIFS POURSUIVIS
 
@@ -17292,7 +16888,6 @@ Afin de faciliter l’appropriation des nouvelles dispositions par l’ensemble 
 Les procédures d’autorisations de création d’entreprise, de concours scientifique, de participation au capital d’une entreprise et de participation au conseil d’administration ou au conseil de surveillance d’une société de capital sont simplifiées. La décision d’autorisation de l’administration n’est plus subordonnée à l’avis préalable de la commission de déontologie Cette mesure consiste à adapter l’état du droit avec la pratique. Nous constatons en effet que les deux tiers des avis formulés par la commission concernent le dispositif du concours scientifique qui dans leur grande majorité ne pose aucune difficulté au regard des critères qui ont été posés par la commission. En vue de traiter les situations les plus problématiques, l’établissement à l’origine de l’autorisation devra demander l’avis de la commission de déontologie s’il ne s’estime pas en mesure d’apprécier si le fonctionnaire se trouve en situation de conflits d’intérêts.
 
 <!-- p. 646 -->
-<!-- pied-page: 406 -->
 
 Il est proposé aux articles L. 531-4, L. 531-6, L. 531-11 et L. 531-13 que le suivi de l’autorisation soit assuré désormais par l’établissement dont relève le fonctionnaire plutôt que par la commission de déontologie. Ces mesures visent à davantage responsabiliser l’établissement qui est à l’origine de l’autorisation tout en s’assurant que les situations les plus complexes puissent être expertisées dans de bonnes conditions par la commission de déontologie. Cet assouplissement permet de concilier les impératifs de déontologie et ceux de valorisation des résultats de la recherche. En soi, ceci n’est pas une nouveauté puisque les employeurs ont déjà, seuls, la responsabilité d’autoriser les cumuls d’activité en vertu de l’article 25 septies de la loi du 13 juillet 1983 susmentionnée.
 
@@ -17305,7 +16900,6 @@ En outre, il est ajouté une disposition afin que la mobilité du personnel de l
 Concernant plus spécifiquement le concours scientifique, le projet de loi introduit la possibilité pour le fonctionnaire de consacrer jusqu’à 50% de son temps de travail dans l’entreprise. Auparavant, la commission de déontologie ne le permettait que pour une quotité limitée à 20%. Il est également prévu que la mise à disposition du fonctionnaire donne obligatoirement lieu à remboursement sauf dérogations prévues par décret en Conseil d’Etat.
 
 <!-- p. 647 -->
-<!-- pied-page: 407 -->
 
 Par ailleurs, la rédaction actuellement en vigueur des articles du code de la recherche permet à un fonctionnaire détaché ou mis à disposition pour création d’entreprise de quitter ce dispositif pour apporter son concours scientifique à cette entreprise, mais il ne permet pas le mouvement inverse. Le projet de loi prévoit donc la possibilité pour le fonctionnaire, à l’issue du concours scientifique de reprendre l’entreprise valorisant ses travaux ou bien encore de participer au conseil d’administration ou au conseil de surveillance d’une société de capitaux. Il est autorisé à accéder à ces deux dispositifs par l’autorité administrative dont il relève.
 
@@ -17330,7 +16924,6 @@ Enfin, sans modification du périmètre du personnel concerné, la question de l
 Une plus grande mobilité des personnels de recherche vers l’entrepreneuriat et la consultance scientifique contribue à faciliter le transfert des résultats de la recherche vers le monde des entreprises.
 
 <!-- p. 648 -->
-<!-- pied-page: 408 -->
 
 A ce jour, le CNRS revendique plus de 1200 entreprises créées depuis 35 ans, il est le 5ème titulaire de brevet  publié en 2017 à l’INPI. Il est, avec l’INSERM305, un des organismes les plus innovants. Tous les établissements publics à caractère scientifique et technologiques mènent une politique volontariste d’entrepreneuriat et visent dans leurs contrats d’objectifs et de performance (COP) une augmentation du nombre de transfert via la création d’entreprises (autour de 5/10 par an). L’INRIA a créé 25 entreprises lors des 5 dernières années mais vise la création de 10 entreprises par an dans son nouveau contrat. En 2016, on comptabilise 20 start-ups créées issues des laboratoires de Sorbonne Université.
 
@@ -17355,7 +16948,6 @@ Si l’on compare les ratios du nombre de sociétés créées pour 1000 permanen
 [^305]: 305 classement Thomson Reuters
 
 <!-- p. 649 -->
-<!-- pied-page: 409 -->
 
 Aussi, une facilitation de l’utilisation des dispositifs évoqués à l’aide d’un accompagnement approprié  aura un impact en termes de création d’entreprises à l’instar des résultats obtenus par d’autres dispositifs comme la création d’entreprise  I-Lab. En outre, cette mobilité renforcée constituera, pour des équipes constituées au sein de la recherche publique, un puissant vecteur d’appropriation culturelle des exigences et finalités du monde des entreprises.
 
@@ -17388,14 +16980,12 @@ Les mesures envisagées entreraient en vigueur au lendemain de la publication de
 Les articles L. 545-1, L. 546-1 et L. 547-1 du code de la recherche seront modifiés afin de permettre l’application des dispositions modifiées dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie.
 
 <!-- p. 650 -->
-<!-- pied-page: 410 -->
 
 ##### 5.2.3 Textes d’application
 
 Au niveau réglementaire, des décrets et des décrets en Conseil d’Etat sont nécessaires pour l’application des dispositions envisagées.
 
 <!-- p. 651 -->
-<!-- pied-page: 411 -->
 
 ### Article 42 relatif à la création d’une procédure d’opposition aux brevets d’invention
 
@@ -17414,7 +17004,6 @@ La loi ne donne aucune définition de l’invention. En revanche, l’article L.
 Le brevet français se distingue en ce sens du brevet européen délivré par l’Office européen des brevets (OEB).
 
 <!-- p. 652 -->
-<!-- pied-page: 412 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -17455,7 +17044,6 @@ L’introduction dans le code de la propriété intellectuelle d’une procédur
 L’instruction des demandes de brevets par l’Institut national de la propriété industrielle (INPI) est aujourd’hui critiquée, en raison de l’absence d’examen au fond des critères de brevetabilité (nouveauté, invention impliquant une activité inventive, invention susceptible d’application industrielle). La sécurité juridique du brevet français est considérée moindre du fait de cette absence de rejet par l’INPI des demandes de brevet présentant un défaut d’activité inventive. Comme le note la Cour des Comptes dans son référé du 20 octobre 2014, il apparaît cependant que « l’instauration d’un examen au fond n’est guère envisageable, eu égard aux moyens substantiels qu’il faudrait mobiliser pour un volume d’activité limité à la France »306.
 
 <!-- p. 653 -->
-<!-- pied-page: 413 -->
 
 Le code de la propriété intellectuelle ne prévoit pas de procédure d’opposition pour les brevets d’invention. La nullité d’un brevet d’invention délivré par l’Institut national de la propriété industrielle (INPI) ne peut être prononcée que dans le cadre d’une procédure judiciaire.
 
@@ -17472,7 +17060,6 @@ La procédure d’opposition envisagée constituera un dispositif administratif 
 [^306]: 306 Cour des comptes (2014), référé n° 70807, Institut national de la propriété industrielle (INPI).
 
 <!-- p. 654 -->
-<!-- pied-page: 414 -->
 
 -l’opposition va permettre, par une procédure administrative, de révoquer ou de limiter les brevets dénués de fondement et conduira, à terme, au « nettoyage des registres ». L’élimination des brevets « faibles » va mécaniquement renforcer la présomption de validité de l’ensemble des brevets français et améliorer la sécurité juridique associée aux titres, offrant une plus grande sérénité à leurs détenteurs pour intenter une éventuelle action en contrefaçon et faire valoir leurs droits devant les juridictions.
 
@@ -17497,7 +17084,6 @@ Compte tenu de la technicité des dispositions législatives à prévoir et eu �
 L’instauration d’une procédure d’opposition crée, parallèlement à la voie judiciaire existante, une voie administrative permettant d’obtenir pendant un délai limité une révocation ou une limitation d’un brevet d’invention délivré par l’INPI. Une articulation entre ces deux voies de recours sera à prévoir afin de prévenir tout risque de décisions discordantes (le principe d’un sursis à statuer de la juridiction durant le délai d’opposition est privilégié à ce stade).
 
 <!-- p. 655 -->
-<!-- pied-page: 415 -->
 
 L’impact juridique de cette nouvelle procédure pourrait être de  deux types :
 
@@ -17522,7 +17108,6 @@ Ainsi, le taux d’opposition devrait se situer entre une estimation basse à 12
 D’un point de vue qualitatif, les gains économiques issus de la mesure pourraient être de trois types :
 
 <!-- p. 656 -->
-<!-- pied-page: 416 -->
 
 -mieux réguler l’activité économique : la procédure d’opposition donne la possibilité aux entreprises les plus innovantes d'attaquer à moindre coût un brevet de faible qualité détenu par un concurrent et donc de libérer rapidement un marché ; - renforcer la confiance dans le brevet français et faciliter l’exportation des inventions, de même que le transfert de technologie : un brevet plus solide du point de vue juridique sera plus susceptible d’être étendu à l’international et la technologie sera plus aisément exportable, en raison d’un risque de contentieux amoindri ; - rendre le marché français plus attractif pour les investisseurs : l’augmentation de la valeur économique des brevets maintenus à la suite d'une procédure d'opposition permettra de valoriser le capital immatériel d'une entreprise, notamment des petites et moyennes entreprises (PME), auprès de futurs investisseurs.
 
@@ -17541,7 +17126,6 @@ La possibilité de contester un brevet gênant d’une grande entreprise par le 
 La procédure d’opposition va nécessiter, de la part de l’INPI, la mise en place d’une nouvelle organisation (création d’une chambre de recours), accompagnée de la mise à dispositions de nouveaux moyens matériels (notamment systèmes informatiques spécifiques à développer) et humains (besoin de compétences nouvelles, mise en place d’un programme de formation).
 
 <!-- p. 657 -->
-<!-- pied-page: 417 -->
 
 L’INPI, dont le budget annuel est de 220 M€, est exclusivement financé par les redevances payées par les entreprises pour le dépôt et le maintien de leurs brevets d’invention ou autres titres de propriété industrielle, sans subvention de l’Etat. Les investissements nécessaires à la mise en place de la procédure d’opposition seront intégralement pris en charge par le budget de l’établissement.
 
@@ -17568,7 +17152,6 @@ Le projet d’article d’habilitation pour la prise d’une ordonnance a été 
 La procédure d’opposition va nécessiter, de la part de l’INPI, la mise en place d’une nouvelle organisation (création d’une chambre de recours), accompagnée de la mise à dispositions de nouveaux moyens matériels (notamment systèmes informatiques spécifiques à développer) et humains (besoin de compétences nouvelles, mise en place d’un programme de formation). La mobilisation de ces nouvelles ressources impose de disposer d’un cadre juridique établi. Ainsi, un délai prévisionnel de l’ordre de 18 mois sera nécessaire, après publication de l’ordonnance, pour permettre l’entrée en vigueur du dispositif.
 
 <!-- p. 658 -->
-<!-- pied-page: 418 -->
 
 ##### 5.2.2 Application dans l’espace
 
@@ -17579,7 +17162,6 @@ Le droit commercial est de la compétence autonome des collectivités d’outre-
 -concernant la Nouvelle-Calédonie, en application de la loi du pays n° 2012-2 du 20 janvier 2012 relative au transfert de la Nouvelle-Calédonie des compétences de l’Etat en matière de droit civil, de règles concernant l’état civil et de droit commercial, et ce depuis le 1er juillet 2013, les compétences détenues par l’Etat en matière de droit commercial, auquel il y a lieu de rattacher le droit de propriété industrielle, ont été transférées à la Nouvelle-Calédonie les conditions posées par l’article 1er précité de la loi du pays ayant été remplies ; - concernant la Polynésie française, aux termes des articles 13 et 14 de la loi organique n° 2004-192 du 27 février 2004 portant statut d’autonomie de la Polynésie française, les autorités de la Polynésie française sont compétentes dans les matières qui ne sont pas dévolues à l’Etat par l’article 14. Or le droit commercial, y compris le droit de la propriété industrielle, ne figure pas dans les matières dévolues expressément à l’Etat dans ce même article ; - à Wallis-et-Futuna, la compétence de principe de l'Etat se fonde sur l'article 4 de la loi n° 61-814 du 29 juillet 1961 conférant aux îles Wallis et Futuna le statut de territoire d'outre-mer. Le décret n° 57-811 du 22 juillet 1957 relatif aux attributions de l'assemblée territoriale, du conseil territorial et de l'administrateur supérieur des îles Wallis et Futuna attribue certaines compétences à l'assemblée territoriale en son article 40. La propriété industrielle ne figure pas parmi ces compétences ; - concernant les Terres australes antarctiques françaises, en application de l’article 1-1 de la loi n° 55-1052 du 6 août 1955 portant statut des Terres australes et antarctiques françaises et de l’île de Clipperton, les dispositions relevant du droit commercial relèvent des matières dont l’application est de plein droit.
 
 <!-- p. 659 -->
-<!-- pied-page: 419 -->
 
 ### Sous-Section 2 - Protéger les expérimentations de nos entreprises
 
@@ -17600,7 +17182,6 @@ Au-delà de la mise au point technique des voitures particulières autonomes sur
 L’article 37 de la loi n° 2015-992 du 7 août 2015 relative à la transition énergétique pour la croissance verte, visait à permettre la circulation sur la voie publique de véhicules à délégation partielle ou totale de conduite à des fins expérimentales. L’ordonnance n° 2016-1057 du 3 août 2016 relative à l'expérimentation de véhicules à délégation de conduite sur les voies publiques, prise en application de cette loi, indique que la circulation à des fins expérimentales d'un véhicule à délégation partielle ou totale de conduite sur une voie ouverte à la circulation publique est subordonnée à la délivrance d'une autorisation destinée à assurer la sécurité du déroulement de l'expérimentation. Cette autorisation est accordée par le ministre chargé des transports après avis du ministre de l'intérieur, s'il y a lieu, après avis du gestionnaire de la voirie, de l'autorité compétente en matière de la police de la circulation et de l'autorité organisatrice des transports concernés.
 
 <!-- p. 660 -->
-<!-- pied-page: 420 -->
 
 Les conditions de délivrance de l'autorisation et les modalités de sa mise en œuvre sont précisées par décret en Conseil d’État307.
 
@@ -17617,7 +17198,6 @@ Les expérimentations ont permis aux constructeurs d’acquérir de nombreuses d
 [^307]: 307 En cours de publication.
 
 <!-- p. 661 -->
-<!-- pied-page: 421 -->
 
 Pour sécuriser la conduite des expérimentations et fluidifier l’instruction des demandes, le décret en Conseil d’État prévu par l’ordonnance n° 2016-1057 (décret n° 2018-211 du 28 mars 2018) prévoit que les véhicules concernés par l’autorisation définie dans l’ordonnance peuvent circuler sur des voies ouvertes à la circulation publique sous couvert d’un titre provisoire de circulation spécifique, de sorte que le décret procède également à la modification nécessaire du code de la route. Pour les véhicules affectés au service de transport public de personnes ou de marchandises, ce texte procède à des adaptations aux articles R. 3113-10, R. 3211-7 et R. 3211-12 du code des transports. Il pose également les principes généraux contribuant à la sécurité des expérimentations, comme l’enregistrement des données permettant de connaître l’état de la fonction de délégation, une obligation de marche à blanc pour les véhicules destinés au transport de public, les conditions relatives au conducteur et aux personnes transportées.
 
@@ -17628,7 +17208,6 @@ Face à de possibles incertitudes quant aux règles applicables, en matière de 
 De plus, la loi de transition énergétique susmentionnée indiquait que « La circulation des véhicules à délégation partielle ou totale de conduite ne peut être autorisée sur les voies réservées aux transports collectifs, sauf s'il s'agit de véhicules affectés à un transport public de personnes ». Or les projets d’expérimentations concernent de plus en plus des services de transports publics, nécessitant des évaluations et des validations en conditions réelles d’expérimentation utilisant des voies réservées aux transports collectifs.
 
 <!-- p. 662 -->
-<!-- pied-page: 422 -->
 
 ##### 1.3. ÉLÉMENTS DE DROIT COMPARÉ308
 
@@ -17653,7 +17232,6 @@ L'absence de cadre législatif adopté permettant de clarifier les responsabilit
 [^308]: 308 Aperçu des réglementations (ou projets) dans les principaux pays – source : Driveless vehicle survey, mars 2018).
 
 <!-- p. 663 -->
-<!-- pied-page: 423 -->
 
 ##### 2.2. OBJECTIFS POURSUIVIS
 
@@ -17680,7 +17258,6 @@ Le développement des expérimentations, permis par ce nouveau cadre législatif
 L’objectif général est de construire un socle de connaissances, de méthodes et d’outils partagés entre les acteurs publics et privés afin de démontrer la sécurité et l’évaluation des systèmes de mobilité autonome. La construction de ce socle de connaissances nécessite des expérimentations à grande échelle sur des cas d’usage sélectionnés, afin notamment de :
 
 <!-- p. 664 -->
-<!-- pied-page: 424 -->
 
 - coordonner et mettre en œuvre un plan d’expérimentation national basé sur des méthodologies partagées, permettant de caractériser les sites d’expérimentation, de collecter et capitaliser les données et résultats attendus ;
 
@@ -17709,7 +17286,6 @@ La règle proposée ouvre explicitement la possibilité de conduire des expérim
 Elle modifie l’ordonnance n° 2016-1057 du 3 août 2016.
 
 <!-- p. 665 -->
-<!-- pied-page: 425 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -17732,7 +17308,6 @@ Au plan technologique et industriel, les entreprises auront à maîtriser de nom
 [^309]: 309 https://www.economie.gouv.fr/nouvelle-france-industrielle/mobilite-ecologique
 
 <!-- p. 666 -->
-<!-- pied-page: 426 -->
 
 ##### 4.3. IMPACTS SUR LES COLLECTIVITÉS TERRITORIALES
 
@@ -17751,7 +17326,6 @@ La mesure proposée ne crée pas de charge supplémentaire sur les administratio
 La présente disposition va permettre de s’assurer que les systèmes développés sont conformes aux attentes individuelles et sociétales en termes de sécurité. L’expérimentation constitue le pilier de l’élaboration d’un cadre de validation de la sécurité de ces systèmes.
 
 <!-- p. 667 -->
-<!-- pied-page: 427 -->
 
 ##### 4.5.1 Prise en compte du handicap
 
@@ -17770,7 +17344,6 @@ Il s’agit par ailleurs de s’assurer que l’adéquation des services permis 
 Les impacts environnementaux sont potentiellement très importants. Les véhicules automatisés, qu’ils soient destinés au transport de personnes ou de marchandises, pourront permettre des conduites et des optimisations de circulations ou de parcours plus respectueuses de l’environnement. De plus, ces technologies se développeront en même temps que les nouvelles motorisations alternatives (dont l’électromobilité). Les effets bénéfiques sur la sécurité pourraient indirectement permettre de réduire le poids des véhicules. Enfin, le développement des transports publics automatisés devrait permettre d’adresser des segments de demande non satisfaits, ou dépendants du véhicule particulier : rabattement vers les gares, transports à la demande, zones rurales. L'expérimentation contribue également à évaluer ce type d’impacts.
 
 <!-- p. 668 -->
-<!-- pied-page: 428 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -17797,7 +17370,6 @@ Le présent article est applicable sur l’ensemble du territoire de la Républi
 Un décret en Conseil d’État précisera les conditions de délivrance de l’autorisation à laquelle sera soumise chaque expérimentation, et les modalités de sa mise en œuvre.
 
 <!-- p. 669 -->
-<!-- pied-page: 429 -->
 
 #### SECTION 3 : FAIRE ÉVOLUER LE CAPITAL ET LA
 
@@ -17842,7 +17414,6 @@ Schiphol
 Source : société.
 
 <!-- p. 670 -->
-<!-- pied-page: 430 -->
 
 La société Aéroports de Paris a réalisé en 2017 un chiffre d'affaires consolidé de 3 617 millions d’euros et un résultat net part du groupe de 571 millions d’euros. Depuis la transformation de l’établissement public en société anonyme, intervenue en 2005, Aéroports de Paris a connu une augmentation annuelle moyenne de 3,8% de ses revenus (hors effet périmètre de la consolidation de TAV intervenue en 2017), et de 10 % de son résultat net part du groupe. La société s’est particulièrement développée à l’international, réalisant désormais près de 20% de son chiffre d’affaires hors de France, contre 2% en 2005.
 
@@ -17867,7 +17438,6 @@ Investissements (M€)
 Source : société.
 
 <!-- p. 671 -->
-<!-- pied-page: 431 -->
 
 ##### 1.2. ETAT DU DROIT
 
@@ -17894,7 +17464,6 @@ ADP dispose également de la pleine propriété de ses actifs313 mais ce régime
 [^314]: 314 Ibid., art. 2 dernier alinéa.
 
 <!-- p. 672 -->
-<!-- pied-page: 432 -->
 
 - à la fermeture à la circulation aérienne de tout ou partie d’un aérodrome, ADP verse à l’Etat au moins 70% de la plus-value réalisée315 ;
 
@@ -17921,7 +17490,6 @@ Par ailleurs, l’Etat conservera, dès le transfert au secteur privé de la maj
 [^316]: 316 Code des transports, art. L. 6323-6.
 
 <!-- p. 673 -->
-<!-- pied-page: 433 -->
 
 ##### 3.2. IMPACTS JURIDIQUES
 
@@ -17946,7 +17514,6 @@ Le versement de la première partie de l’indemnité garantit notamment son car
 [^319]: 319 Pour ne pas payer deux fois la VNC des actifs (déjà intégrée dans l’actualisation des flux futurs post-70 ans) une estimation de la VNC actualisée des actifs transférés à l’Etat dans 70 ans est déduite du premier versement effectué au moment de la mise en place du nouveau régime d’ADP, c’est-à-dire au moment de la privatisation.
 
 <!-- p. 674 -->
-<!-- pied-page: 434 -->
 
 Le paiement au bout de 70 ans de la VNC constatée des actifs lors de leur transfert permet d’indemniser la société au plus près de la réalité de son préjudice (sans cette indemnisation la société constaterait une charge dans ses comptes) et incite la société à investir dans les actifs jusqu’au terme des 70 ans.
 
@@ -17969,7 +17536,6 @@ Enfin l’ensemble des règles applicables, notamment en matière de sécurité,
 Dans la mesure où les activités exercées par la société Aéroports de Paris en Ile-de-France sont essentielles à la connectivité de la France avec le reste du monde ainsi qu’au développement économique et touristique du pays, le transfert au secteur privé de la majorité de son capital s’accompagne d’une formalisation dans le cahier des charges des prérogatives du ministre de l’Aviation civile en matière de contrôle de l’exercice de ces activités.
 
 <!-- p. 675 -->
-<!-- pied-page: 435 -->
 
 ##### 3.5. IMPACTS SUR LES FINANCES PUBLIQUES
 
@@ -17992,7 +17558,6 @@ L’ensemble des règles applicables, en matière d’environnement restera inch
 Les dispositions législatives s’appliquent aux biens exploités en Ile-de-France (y  compris les titres de capital des entreprises exerçant tout ou partie de leur activité en Ile-de-France) et aux activités exercées par la société Aéroports de Paris en Ile-de-France. Le périmètre des biens transférés retenu dans le projet de loi prend en compte l’exigence de mutabilité du service public aéroportuaire. Aussi, ce périmètre ne se limite pas aux biens aujourd’hui affectés au service public aéroportuaire, mais inclut des biens qui pourraient le devenir pendant ou à l’issue des 70 ans.
 
 <!-- p. 676 -->
-<!-- pied-page: 436 -->
 
 ##### 4.2. MISE EN ŒUVRE DANS LE TEMPS
 
@@ -18015,7 +17580,6 @@ Sont prévus à ce jour quatre textes d’application :
 [^320]: 320 Fixée en dernier lieu par l’ordonnance n° 2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique
 
 <!-- p. 677 -->
-<!-- pied-page: 437 -->
 
 ### Article 51 relatif au transfert de la majorité du capital de FRANCAISE DES JEUX au secteur privé
 
@@ -18036,7 +17600,6 @@ La Française des jeux participe à la poursuite d’objectifs d’intérêt gé
 -préserver l’ordre social en prévenant les phénomènes de dépendance et en luttant contre le jeu des mineurs.
 
 <!-- p. 678 -->
-<!-- pied-page: 438 -->
 
 L’État dispose auprès des titulaires de droits exclusifs – la Française des jeux et le Pari mutuel urbain (PMU) – d’un double rôle d’élaboration de la politique de jeu d’une part et de tutelle des opérateurs se trouvant chargés de sa mise en œuvre d’autre part.
 
@@ -18059,7 +17622,6 @@ b. L’autorisation d’exploiter des casinos, régie par le code de la sécurit
 c. L’autorisation, pour des opérateurs agréés, d’exploiter des jeux d’argent et de hasard en ligne (loi n° 2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne).
 
 <!-- p. 679 -->
-<!-- pied-page: 439 -->
 
 La loi n° 2010-476 du 12 mai 2010 relative à l'ouverture à la concurrence et à la régulation du secteur des jeux d'argent et de hasard en ligne a par ailleurs défini, par son article 3, les objectifs de la politique de jeu menée par l’État.
 
@@ -18094,7 +17656,6 @@ Par ailleurs, le droit de l’Union européenne reconnaît les jeux d’argent e
 [^321]: 321 CJCE, 24 mars 1994, Her Majesty's Customs and Excise (Royaume-Uni) contre Gerhart Schindler et Jörg Schindler, C-275/92, conclusions Claus Gulman.
 
 <!-- p. 680 -->
-<!-- pied-page: 440 -->
 
 En l’absence de droit dérivé spécifique, le droit relatif à ce secteur se résume à une quarantaine d’arrêts manifestant le souci du juge de s’assurer que la puissance publique assure un contrôle étroit sur le titulaire de droits exclusifs, et que la régulation est menée de façon cohérente sur l’ensemble du secteur suivant les objectifs fixés par la politique de jeu.
 
@@ -18111,7 +17672,6 @@ Le contrôle actionnarial d’une entreprise, limité par essence dans ses moyen
 Il apparaît ainsi que le maintien de l’État comme actionnaire majoritaire de l’entreprise ne revêt ni un caractère stratégique pour l’État actionnaire, ni une nécessité pour assurer le respect par l’entreprise de ces impératifs de contrôle de l’offre.
 
 <!-- p. 681 -->
-<!-- pied-page: 441 -->
 
 Cependant, dans le cadre du transfert d’une majorité du capital au secteur privé, les objectifs poursuivis par le Gouvernement sont :
 
@@ -18132,7 +17692,6 @@ L’analyse des incidences juridiques de chacune des mesures envisagées sera ef
 La Française des jeux est à un moment charnière de son histoire dans un environnement en profonde transformation : le paysage concurrentiel se polarise, les vecteurs de croissance évoluent. Dans ce contexte, l’ouverture du capital représente une opportunité majeure pour la Française des jeux. En effet, si l’entreprise dispose d’ores et déjà des atouts nécessaires pour accélérer sa transformation, l’ouverture du capital permettrait à la Française des jeux de faciliter son activation.
 
 <!-- p. 682 -->
-<!-- pied-page: 442 -->
 
 L’ouverture du capital permettrait ainsi à la Française des jeux d’accélérer sur un certain nombre de points essentiels. Cela permettra à l’entreprise d’adapter son niveau d’investissement en facilitant l’accès aux financements nécessaires pour son développement dans le cadre d’acquisition externes. Cela renforcera par ailleurs sa capacité d’innovation et sa capacité à s’ouvrir au monde extérieur pour accélérer sa montée en compétences.
 
@@ -18151,7 +17710,6 @@ Enfin, toute cession d’actif, quel qu’en soit le moyen, emporterait les cons
 Conformément au 7° de l’habilitation, les dispositions de l’ordonnance pourraient nécessiter des adaptations dans les départements et régions et collectivités d'outre-mer, ainsi que les Terres australes et antarctiques françaises. Le cas échéant, de telles adaptations seraient alors prévues par l’ordonnance.
 
 <!-- p. 683 -->
-<!-- pied-page: 443 -->
 
 ##### 4.2. MISE EN ŒUVRE DANS LE TEMPS
 
@@ -18164,7 +17722,6 @@ Conformément aux dispositions de l’article 22 de l’ordonnance n° 2014-948 
 Les textes d’application portant sur le périmètre de l’habilitation seront définis dans l’ordonnance.
 
 <!-- p. 684 -->
-<!-- pied-page: 444 -->
 
 ### Article 52 relatif à la composition du capital des sociétés ENGIE et GRTgaz
 
@@ -18187,7 +17744,6 @@ L’action spécifique confère à l’Etat le droit de s’opposer aux décisio
 [^322]: 322 Constitué de 2 435 285 011 actions
 
 <!-- p. 685 -->
-<!-- pied-page: 445 -->
 
 - les stockages souterrains de gaz naturel situés sur le territoire national,
 
@@ -18208,7 +17764,6 @@ L’art. 111-49 du code de l’énergie prévoit que le capital de la société 
 [^324]: 324 « Art. L. 443-8-1.-Les fournisseurs de gaz naturel sont tenus d'assurer la continuité de fourniture de leurs clients dans des conditions fixées par décret en Conseil d'Etat. En cas de manquement, l'autorité administrative peut prononcer, sans mise en demeure préalable, une sanction pécuniaire conformément à l'article L. 142-32. Le montant de cette sanction est proportionné à la gravité du manquement. »
 
 <!-- p. 686 -->
-<!-- pied-page: 446 -->
 
 En premier lieu, comme indiqué plus haut, la contrainte de détention minimale du capital ou des droits de vote d’ENGIE par l’Etat n’a pas de justification au regard de la préservation des intérêts essentiels de la France en matière de continuité et de sécurité d’approvisionnement en énergie. Il s’agit donc d’une norme disproportionnée qui mérite d’être abrogée dans un souci de simplification de la norme.
 
@@ -18223,7 +17778,6 @@ Les dispositions concernées sont prévues par la loi et doivent donc être modi
 [^325]: 325 A fin 2017, le ratio dette nette / EBITDA est de plus de 2,2x et le ratio dette économique / EBITDA est proche de 4,0x.
 
 <!-- p. 687 -->
-<!-- pied-page: 447 -->
 
 ##### 2. OBJECTIFS POURSUIVIS
 
@@ -18246,7 +17800,6 @@ Cette option permettrait certes, dans le cas où le seuil minimal serait fixé �
 [^326]: 326 Conformément à la possibilité qui lui est octroyée par les articles 4 et 6 de l’Ordonnance n°2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique.
 
 <!-- p. 688 -->
-<!-- pied-page: 448 -->
 
 France en matière de continuité et de sécurité d’approvisionnement en énergie, compte tenu de l’existence de l’action spécifique.
 
@@ -18275,7 +17828,6 @@ Le recours à la loi est indispensable compte-tenu de la nature législative des
 La suppression de l’article L111-68 du code de l’énergie impliquera la modification de textes réglementaires qui font référence à cet article (notamment l’article R 445-1 du code de l’énergie). Cette disposition vise à supprimer une contrainte de détention publique et rapproche cette entreprise du droit commun des sociétés ; Elle reste néanmoins soumise aux dispositions de l’ordonnance n°214-948 du 20 aout 2014).
 
 <!-- p. 689 -->
-<!-- pied-page: 449 -->
 
 La modification du seuil de détention concernant le capital de GRTgaz assouplie également la contrainte de détention par Engie et des personnes publiques. Cette modification est conforme aux dispositions du cadre réglementaire européen.
 
@@ -18286,7 +17838,6 @@ L’impact économique des dispositions envisagées est difficile à estimer mai
 Les dispositions proposées n’entraînent pas de nouvelle charge pour les entreprises, les personnes publiques ou les particuliers.
 
 <!-- p. 690 -->
-<!-- pied-page: 450 -->
 
 ### Article 53 relatif aux ressources de l’EPIC Bpifrance
 
@@ -18303,7 +17854,6 @@ L’EPIC Bpifrance exerce aujourd’hui trois missions principales :
 -il porte la participation de l’Etat, avec la Caisse des dépôts et consignations, dans le capital de Bpifrance SA ; - il opère une mission de garantie des émissions effectuées par Bpifrance Financement, filiale de Bpifrance SA ;
 
 <!-- p. 691 -->
-<!-- pied-page: 451 -->
 
 -il est opérateur dans la mise en œuvre de conventions conclues avec l’Etat, notamment dans le cadre du PIA.
 
@@ -18328,7 +17878,6 @@ La composition actuelle du conseil d’administration de l’EPIC Bpifrance est 
 - la rémunération des missions qu'il exerce directement en son nom propre ou pour compte de tiers ;
 
 <!-- p. 692 -->
-<!-- pied-page: 452 -->
 
 - des concours financiers de l'Etat et des collectivités territoriales ou de leurs établissements publics ;
 
@@ -18347,7 +17896,6 @@ Le second objectif est de sécuriser juridiquement le champ des ressources possi
 Le nombre de représentants de l’Etat au conseil d’administration de l’EPIC Bpifrance et les ressources possibles de l’établissement étant prévus par la loi, aucune autre option ne serait possible en dehors d’une règle législative.
 
 <!-- p. 693 -->
-<!-- pied-page: 453 -->
 
 ##### 4. IMPACTS DES MESURES ENVISAGÉES
 
@@ -18372,7 +17920,6 @@ Afin de s’assurer d’un rendement sur la première dotation en numéraire d�
 Le décret en conseil d’Etat n° 2015-1498 du 18 novembre 2015 portant statuts de l'établissement public Bpifrance et définissant les modalités particulières du contrôle de l'Etat devra être modifié pour tenir compte de la nouvelle composition souhaitée du conseil d’administration de l’EPIC Bpifrance. En particulier, il y sera précisé qu’un des 6 représentants de l’Etat sera désigné sur proposition du Secrétaire général pour l’investissement. Enfin, ce nouveau membre devra être nommé par décret.
 
 <!-- p. 695 -->
-<!-- pied-page: 455 -->
 
 ### Article 54 relatif à la composition du conseil d’administration de La Poste
 
@@ -18391,7 +17938,6 @@ Le décret en conseil d’Etat n° 2015-1498 du 18 novembre 2015 portant statuts
 Sur ce fondement, le conseil d’administration de La Poste, renouvelé en 2015, compte 21 membres, dont sept administrateurs salariés, deux administrateurs nommés par décret (représentant des communes et de leurs groupements et représentant des usagers), un représentant de l’Etat nommé par arrêté ministériel sur le fondement de l’article 4 de l’ordonnance du 20 août 2014, et onze représentants des actionnaires nommés par l’assemblée générale (dont trois proposés par la Caisse des dépôts et consignations, sept par l’Etat, et un administrateur proposé conjointement par les actionnaires).
 
 <!-- p. 696 -->
-<!-- pied-page: 456 -->
 
 ##### 2. OBJECTIFS POURSUIVIS ET NÉCESSITÉ DE LÉGIFÉRER
 
@@ -18414,7 +17960,6 @@ En second lieu, l’article 10 de la loi du 2 juillet 1990 appelle plusieurs mes
 - à rebours de son premier alinéa qui pose le principe de l’applicabilité de l’ordonnance du 20 août 2014, la suite de l’article 10 fixe des règles dérogatoires à cette ordonnance : le nombre d’administrateurs salariés est fixé à un tiers (et non à « au moins un tiers » selon l’article 7 de l’ordonnance) ; deux administrateurs peuvent être nommés par décret afin de représenter les communes et les usagers, ce que ne prévoit pas l’ordonnance ; le texte pose une règle spécifique de détention conjointe de la majorité des voix par les administrateurs représentant les actionnaires ; enfin, en évoquant uniquement des représentants « nommés par l’assemblée générale », le dernier alinéa de l’article 10 ne prévoit pas expressément la nomination possible (et effective en pratique) d’un représentant de l’Etat par arrêté ministériel, conformément à l’article 4 de l’ordonnance et au décret n° 2014-949 du 20 août 2014. Sa présence est fondée sur le premier alinéa rappelant de manière générale l’applicabilité de cette ordonnance. Il est souhaitable de clarifier cette rédaction en indiquant que la composition du conseil d’administration de La Poste déroge à cette ordonnance (ce qui, a contrario, atteste d’ailleurs de ce que cette ordonnance s’applique à La Poste pour le surplus) et en en fixant complètement les règles dans la loi de 1990. Le dernier alinéa vise clarifier que la désignation des administrateurs proposés par l’Etat s’effectue bien selon les modalités prévues à l’article 6 de l’ordonnance précitée ;
 
 <!-- p. 697 -->
-<!-- pied-page: 457 -->
 
 - s’agissant de l’élection des administrateurs salariés, outre que le renvoi que fait l’actuel article 10 à la loi n° 83-675 du 26 juillet 1983 « précitée » procède d’une erreur matérielle dans la mesure où cette loi n’est pas mentionnée précédemment dans le texte, les modalités de l’élection des administrateurs salariés sont fixées plus complètement par l’article 12 de la loi du 2 juillet 1990 qui prévoit des adaptations réglementaires aux règles issues de la loi de 1983. Il convient donc de renvoyer à cet article 12.
 
@@ -18433,7 +17978,6 @@ Les principales règles de composition du conseil d’administration d’une ent
 ##### Pour le surplus, elle conforte juridiquement la composition actuelle du conseil d’administration de La Poste.
 
 <!-- p. 698 -->
-<!-- pied-page: 458 -->
 
 ##### 3.2. IMPACT SUR LES FINANCES PUBLIQUES
 
@@ -18450,7 +17994,6 @@ Les principales règles de composition du conseil d’administration d’une ent
 ##### Elle pourra éventuellement donner lieu à un toilettage des statuts de La Poste.
 
 <!-- p. 699 -->
-<!-- pied-page: 459 -->
 
 #### SECTION 4 : PROTÉGER NOS ENTREPRISES STRATÉGIQUES
 
@@ -18483,7 +18026,6 @@ I.- Toute personne, physique ou morale, est considérée, pour l'application des
 [^327]: 327 Article L. 233-3 du code de commerce :
 
 <!-- p. 700 -->
-<!-- pied-page: 460 -->
 
 -l’acquisition de tout ou partie d’une branche d’activité d’une entreprise dont le siège social est établi en France (lorsque l’investisseur étranger est européen ou non) - le franchissement du seuil de 33,33% de détention du capital ou des droits de vote d’une entreprise dont le siège social est établi en France (uniquement lorsque l’investisseur provient d’un Etat tiers à l’Union européenne).
 
@@ -18498,7 +18040,6 @@ II.- Elle est présumée exercer ce contrôle lorsqu'elle dispose directement ou
 III.- Pour l'application des mêmes sections du présent chapitre, deux ou plusieurs personnes agissant de concert sont considérées comme en contrôlant conjointement une autre lorsqu'elles déterminent en fait les décisions prises en assemblée générale.
 
 <!-- p. 701 -->
-<!-- pied-page: 461 -->
 
 o L’approvisionnement en énergie ; o L’approvisionnement en eau ; o Les réseaux et services de transport ; o Les réseaux de communications électroniques ; o Les établissements, installations et ouvrages d’importance vitale au sens du code de la défense ; o La protection de la santé.
 
@@ -18519,7 +18060,6 @@ Une opération réalisée sans autorisation préalable est nulle de plein droit 
 Dans le cas où un investisseur étranger n’aurait pas respecté la réglementation, soit en n’obtenant pas l’autorisation préalable requise, soit en ne respectant pas les conditions dont était assortie l’autorisation, le ministère dispose d’un pouvoir d’injonction auprès des investisseurs délictueux. Le ministre de l’économie peut enjoindre à l’investisseur de ne pas donner suite à l'opération, de la modifier ou de faire rétablir à ses frais la situation antérieure.
 
 <!-- p. 702 -->
-<!-- pied-page: 462 -->
 
 En cas de non-respect de l’injonction, le ministre peut prononcer une sanction pécuniaire pouvant aller jusqu’au double du montant de l’investissement irrégulier.
 
@@ -18540,7 +18080,6 @@ C’est dans ce contexte que la France, l’Allemagne et l’Italie ont conjoint
 [^331]: 331 Courrier des Ministres français, allemand et italien de l’économie à la Commission européenne (2017).
 
 <!-- p. 703 -->
-<!-- pied-page: 463 -->
 
 La proposition de règlement de la Commission333 comporte en résumé trois volets principaux :
 
@@ -18561,7 +18100,6 @@ L’existence d’un mécanisme destiné à contrôlé les investissements étra
 [^334]: 334 Allemagne, France, Italie, Portugal, Espagne, Danemark, Finlande, Lettonie, Lituanie, Autriche, Royaume-Uni, Pologne.
 
 <!-- p. 704 -->
-<!-- pied-page: 464 -->
 
 La réforme de 2009 a fondé le contrôle des investissements étrangers sur une possible atteinte à l’ordre public et à la sécurité de l’Etat fédéral. Ces notions ne sont pas définies dans le texte de loi, mais l’exposé des motifs précise que le champ d’application peut inclure, en cas de crise, les problématiques de sécurisation des approvisionnements énergétiques, de garanties des moyens de télécommunication, de fourniture d’électricité, enfin certains services publics « stratégiques » seraient aussi concernés. Il est possible, pour les autorités allemandes, d’examiner et de restreindre l’acquisition directe ou indirecte par des investisseurs étrangers d’entreprises ou de parts d’entreprises allemandes, lorsque l’ordre public et la sécurité sont menacés. La loi s’applique à tous les investissements, qu’ils émanent de fonds souverains, d’entreprises publiques ou privées étrangères ou d’entreprises publiques et privées nationales. L’objectif principal du contrôle exercé est de garantir les « intérêts essentiels de la République Fédérale », l’ordre et la sécurité publique.
 
@@ -18574,7 +18112,6 @@ Le contrôle exercé prend la forme d’une autorisation préalable et obligatoi
 [^335]: 335 Le 12 juillet 2017 les autorités allemandes ont décidé d’élargir le champ du contrôle des investissements étrangers dans le domaine de la défense, autrefois limité aux matériels de guerre stricto sensu, aux « technologies clés en matière de défense», notamment les dispositifs de commande de tir, les simulateurs, les dispositifs de reconnaissance militaire et les systèmes de contrôle à distance.
 
 <!-- p. 705 -->
-<!-- pied-page: 465 -->
 
 Les autorités allemandes ont modifié le 12 juillet 2017 leur décret d’application du dispositif (« Außenwirtschaftsverordnung » - AWV) :
 
@@ -18593,7 +18130,6 @@ Le contrôle des investissements est régi par le décret-loi n. 21 du 15 mars 2
 Le dispositif distingue les activités d’importance stratégique pour le système de défense et de sécurité nationale (décret n. 108 du 6 juin 2014 pour l’identification des activités d’importance stratégique pour le système de défense et de sécurité nationale), et pour les secteurs de l’énergie, des transports et des communications (décret n. 85 du 25 mars 2014 pour l’identification des activités stratégiques dans les secteurs de l’énergie, des transports et des communications).
 
 <!-- p. 706 -->
-<!-- pied-page: 466 -->
 
 En pratique le dispositif italien repose sur un mécanisme de notification par les investisseurs étrangers des opérations d’investissement qui entrent dans le champ du dispositif. L’absence de réaction de l’Etat vaut autorisation de l’opération. Les « pouvoirs spéciaux » conférés au gouvernement lui donne la possibilité de :
 
@@ -18610,7 +18146,6 @@ Dans les secteurs ainsi définis, et en cas de menace de grave préjudice pour l
 a) (a priori) Imposition de conditions spécifiques relatives à la sécurité des approvisionnements et des informations, en cas d’acquisition (par une personne de l’Union européenne ou extérieur à l’UE) de participations dans les entreprises qui exercent une activité d’importance stratégique dans les secteurs indiqués ; ou bien opposition à l’acquisition de ces participations si l’acquisition compromet les intérêts de la défense ou de la sécurité nationale.
 
 <!-- p. 707 -->
-<!-- pied-page: 467 -->
 
 b) (a posteriori) Veto à l’adoption de délibérations sociales ayant une incidence particulière sur la gestion ou la stratégie de la société (fusion/scission, transfert du siège ou d’une branche d’activités, changement de l’objet social, dissolution, modification statutaire, cession de droits réels ou d’utilisation de biens matériels ou immatériels).
 
@@ -18629,7 +18164,6 @@ Le dispositif encadrant les investissements étrangers repose sur un décret d�
 -les investissements en provenance de paradis fiscaux ; - les investissements qui « par leur nature, leur forme ou leurs conditions de réalisation, […] peuvent affecter […] des activités liées à l’exercice des pouvoirs publics […] ou peuvent affecter l’ordre public, la sécurité publique et la santé publique », pourront voir le régime de libéralisation suspendu par décision motivée du Conseil des ministres. Il sera alors nécessaire de solliciter une autorisation administrative préalable pour la réalisation de ces investissements ; - Les investissements directement liés à la défense nationale. Dans ce cas-là, l’investisseur doit solliciter une autorisation administrative préalable qui doit être validée en Conseil des ministres (articles 10 et 11 du décret-royal 664/1999) ; - Les investissements directs ou indirects réalisés en Espagne par les Etats hors UE concernant une acquisition immobilière destinée à leur représentation diplomatique ou consulaire. Une autorisation préalable du Conseil des ministres est également requise, excepté si l’Etat en question jouit d’un accord international avec l’Espagne.
 
 <!-- p. 708 -->
-<!-- pied-page: 468 -->
 
 Aucune condition n’est associée à une autorisation préalable.
 
@@ -18644,7 +18178,6 @@ Les autorités espagnoles ont un délai de six mois pour se prononcer. Ce délai
 Le présent projet vise à renforcer les dispositifs permettant de faire respecter la réglementation sur les investissements étrangers en France et à renforcer le caractère dissuasif des sanctions, dans le cas où un investisseur étranger n’aurait pas respecté la réglementation, soit en ne demandant pas l’autorisation préalable requise, soit en ne respectant pas les conditions dont était assortie l’autorisation. La réforme comporte trois axes : (i) renforcement des mesures de police administrative ; (ii) renforcement des sanctions et (iii) modification du traitement des opérations réalisées sans autorisation préalable.
 
 <!-- p. 709 -->
-<!-- pied-page: 469 -->
 
 ##### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -18663,7 +18196,6 @@ La réforme envisagée consiste à renforcer les pouvoirs de police administrati
 Afin de prévenir rapidement les risques d’atteinte à l’ordre public, la sécurité publique ou la défense nationale, le ministre aura également la possibilité de s prendre des mesures conservatoires et de suspendre les droits de vote de l’investisseur, d’empêcher l’investisseur de disposer des actifs ou de percevoir des dividendes et de désigner un mandataire chargé de veiller à la protection des intérêts nationaux.
 
 <!-- p. 710 -->
-<!-- pied-page: 470 -->
 
 ##### 3.2. RENFORCEMENT DU RÉGIME DE SANCTIONS
 
@@ -18686,7 +18218,6 @@ Maintenir la voie pénale pour sanctionner la réalisation d’une opération sa
 Le maintien de la dualité, combiné à un élargissement des sanctions administratives à de nouveaux manquements (réalisation d’une opération sans autorisation préalable, manquement aux engagements, obtention frauduleuse d’une autorisation), participe de l’objectif de mieux graduer les sanctions susceptibles d’être prononcées et d’améliorer leur efficacité.
 
 <!-- p. 711 -->
-<!-- pied-page: 471 -->
 
 ##### 3.2.3 Option 3 (retenue) : Modification du quantum de la sanction
 
@@ -18709,7 +18240,6 @@ Une opération réalisée sans autorisation préalable est nulle de plein droit,
 Plusieurs pays exercent un contrôle des investissements étrangers postérieurement à la réalisation des opérations, au moins pour certains investissements (c’est le cas par exemple en Allemagne et au Royaume-Uni). Revenir en France sur le principe d’une autorisation préalable n’apparait toutefois pas souhaitable, dans la mesure où cela permet de mieux combiner protection des intérêts nationaux d’une part (les conditions fixées s’appliquent dès la réalisation de l’opération et permettent ainsi de prévenir les risques éventuels qui découleraient de l’opération) et prévisibilité pour les investisseurs d’autre part (ils sont informés des contraintes qui vont s’imposer, avant la finalisation de l’opération).
 
 <!-- p. 712 -->
-<!-- pied-page: 472 -->
 
 ##### 3.3.3 Option 3 (retenue) : Permettre au Ministre de régulariser les opérations réalisées sans autorisation préalable, tout en conservant le principe selon lequel l’autorisation doit être préalable
 
@@ -18728,7 +18258,6 @@ Les modifications apportées ne portent pas sur le régime du contrôle des inve
 La procédure de contrôle des investissements étrangers en France est instruite et coordonnée par la direction générale du Trésor. Elle associe l’ensemble des administrations sectorielles intéressées par les opérations. Elle coordonne  également le suivi des conditions réalisé par les administrations sectorielles compétentes.  La direction générale du Trésor est également compétente pour le suivi des éventuels manquements à la réglementation, sur signalement des ministères sectoriels.. Elle sera également chargée de la mise en œuvre du nouveau dispositif de police et de sanction.
 
 <!-- p. 713 -->
-<!-- pied-page: 473 -->
 
 ##### 5. MODALITÉS D’APPLICATION
 
@@ -18749,7 +18278,6 @@ Les dispositions envisagées sont également applicables en Nouvelle-Calédonie,
 Des dispositions réglementaires d’application sont nécessaires. Le projet de loi renvoie à un décret en Conseil d’Etat le soin de préciser, notamment, le montant et le régime de l’astreinte. La publication de ce décret sera nécessaire pour que le ministre puisse prononcer effectivement des astreintes.
 
 <!-- p. 714 -->
-<!-- pied-page: 474 -->
 
 ### Article 56 relatif aux actions spécifiques dans les sociétés à participation publique
 
@@ -18772,7 +18300,6 @@ Il était cependant nécessaire que l’article 10 de la loi de 1986 soit mainte
 [^336]: 336 Sous peine, pour l’acquéreur, de se voir privé de ses droits de vote, assortie d’une obligation de cession dans le cas où l’activité de l’entreprise relève des intérêts essentiels de la défense ou de la sécurité nationales.
 
 <!-- p. 715 -->
-<!-- pied-page: 475 -->
 
 Plusieurs actions spécifiques ont été mises en place au capital des entreprises afin de préserver un droit de regard de l’État sur leurs actifs stratégiques définis supra (exclusivement au sein du portefeuille de l’Agence des Participations de l’État – APE) – voir tableau ci-dessous. Pour chaque entreprise, les mesures associées à l’action spécifique sont strictement proportionnées à l’objectif poursuivi en matière de protection des intérêts essentiels du pays.
 
@@ -18792,7 +18319,6 @@ Plusieurs actions spécifiques ont été mises en place au capital des entrepris
 [^339]: 339 Les actifs visés sont définis par leur fonction, ce qui permet de couvrir toute possibilité de contournement par l’entreprise.
 
 <!-- p. 716 -->
-<!-- pied-page: 476 -->
 
 Contrôle des cessions d’actifs stratégiques340 et de leurs affectations à titre de garantie : le Ministre de l’Economie peut s’y opposer par arrêté.
 
@@ -18809,7 +18335,6 @@ Là encore, le Conseil constitutionnel admet les atteintes qui sont fondées non
 [^340]: 340 Idem.
 
 <!-- p. 717 -->
-<!-- pied-page: 477 -->
 
 ##### 1.3. LE DROIT EUROPÉEN ET LA JURISPRUDENCE DE LA CJUE ENCADRENT LES
 
@@ -18828,7 +18353,6 @@ Enfin, la CJUE rappelle que les exigences de sécurité publique doivent être e
 [^341]: 341 CJUE, 4 juin 2002, Commission c/ Belgique.
 
 <!-- p. 718 -->
-<!-- pied-page: 478 -->
 
 Le champ d’application de la mesure pour le secteur de la défense s’entend des entreprises dont l’activité relève des intérêts essentiels de la défense nationale au sens de l’article 346 du TFUE qui prévoit dans son paragraphe 1 b) que « tout État membre peut prendre les mesures qu’il estime nécessaires à la protection des intérêts essentiels de sa sécurité et qui se rapportent à la production ou au commerce d’armes, de munitions et de matériel de guerre ».
 
@@ -18845,7 +18369,6 @@ Le second modèle repose sur des interventions plus ciblées, qui sont des alter
 1/ Des mécanismes réglementaires permettent à l’État de protéger des actifs stratégiques et de bénéficier de pouvoirs particuliers sans détenir d’action spécifique ou d’action de préférence. Plusieurs pays ont prévu, dans leurs lois de privatisation, des mécanismes octroyant des droits spécifiques à l’État, indépendamment de la détention d’une action spécifique ou en complément (notamment l’Espagne, le Portugal, l’Italie et la Grèce). L’Italie a renoncé à son dispositif d’actions spécifiques, au profit de pouvoirs plus importants, afin de généraliser le contrôle de l’État sur l’ensemble des activités stratégiques, sans cibler préalablement les entreprises concernées – ce mécanisme a été surnommé « golden power ». Ce dispositif est particulièrement étendu, et confère à l’État des pouvoirs importants : en généralisant le contrôle de l’État à l’ensemble des activités stratégiques visées par les décrets d’application, quelle que soit la nationalité des investisseurs, il constitue un unique dispositif permettant de contrôler les opérations significatives d’activités stratégiques, que l’investissement soit italien ou étranger. L’État italien peut en pratique se prononcer, dans toutes les entreprises participant à ces activités stratégiques, sur une multitude d’opérations ne relevant pas de l’unique cas de la prise de contrôle étrangère. L’Italie dispose ainsi d’un unique dispositif exorbitant de droit commun au champ d’application très large, alors que la France, avec les actions spécifiques et la procédure relative aux investissements étrangers, dispose d’instruments plus ciblés. Le système italien, plusieurs fois mis en œuvre déjà, n’a pas suscité à date de critiques au regard du droit communautaire.
 
 <!-- p. 719 -->
-<!-- pied-page: 479 -->
 
 2/ D’autres pays ont fait le choix de cibler leurs dispositifs de protection en instituant des actions spécifiques.
 
@@ -18872,7 +18395,6 @@ L’État envisage une respiration de son portefeuille de participations et ente
 [^342]: 342 Autorisation préalable du ministre de tutelle pour toute cession des actifs stratégiques, droit d’opposition si la cession porte atteinte aux intérêts nationaux dans le domaine de l’énergie, nomination de deux représentants du gouvernement fédéral au conseil d’administration pouvant proposer au ministre l’annulation de toute décision estimée contraire aux lignes directrices de la politique énergétique.
 
 <!-- p. 720 -->
-<!-- pied-page: 480 -->
 
 Par ailleurs, toujours dans l’objectif d’assurer la protection de certains actifs stratégiques pour la souveraineté nationale sans immobiliser de capitaux publics de façon non-justifiée, il est nécessaire d’étendre ce dispositif au périmètre de Bpifrance.
 
@@ -18895,7 +18417,6 @@ Les mesures associées à une action spécifique doivent pouvoir évoluer au cou
 - Cela permettrait enfin de tenir compte des évolutions de périmètre des entités protégées, liées aux restructurations juridiques inhérentes à la vie d’une entreprise, limitant ainsi l’insécurité juridique résultant de textes vieillis et imprécis.
 
 <!-- p. 721 -->
-<!-- pied-page: 481 -->
 
 ##### 2.2. NÉCESSITÉ DE LÉGIFÉRER
 
@@ -18916,7 +18437,6 @@ France, les dispositions de l’article 31-1 auraient vocation à s’appliquer 
 Cet élargissement n’aura pas d’impact sur les motifs nécessaires pour justifier la création d’une action spécifique : cette mesure restera limitée aux cas précis où cela est justifié, nécessaire et proportionné, dans le respect du droit constitutionnel et européen. Celui-ci ne fait pas de la nécessité d’un franchissement à la baisse d’un seuil de détention du capital significatif une condition à la conformité d’une action spécifique à ce droit. L’application de ce dispositif demeurera exceptionnelle : l’État devra, chaque fois qu’il recourt à une action spécifique, non seulement démontrer que son instauration est nécessaire à la protection des actifs stratégiques, mais surtout qu’elle est le meilleur moyen d’atteindre l’objectif poursuivi, le nombre d’entreprises concernées étant de plus circonscrit ab initio.
 
 <!-- p. 722 -->
-<!-- pied-page: 482 -->
 
 b) Les précisions apportées à la notion de cession d’actifs stratégiques et la précision des informations relatives à ces actifs pouvant faire l’objet d’une communication au Ministre devraient rendre le dispositif plus efficace
 
@@ -18941,7 +18461,6 @@ La mesure offre donc davantage de souplesse aux entreprises dans leurs évolutio
 Plusieurs options pouvaient être envisagées quant à l’élargissement des possibilités de créer une action spécifique dans une entreprise. L’option maximaliste, qui n’était pas sans soulever d’importantes questions juridiques et d’attractivité de la France, aurait consisté à permettre à l’État de créer une action spécifique dans toute entreprise dont il détient une action. Finalement, l’option retenue impose une présence préalable du secteur public au capital de l’entreprise à un niveau plus élevé.
 
 <!-- p. 723 -->
-<!-- pied-page: 483 -->
 
 Les autres propositions de la présente réforme n’ont pas fait débat entre plusieurs options.
 
@@ -18962,7 +18481,6 @@ Il en résulte que l’assouplissement des conditions préalablement requises po
 La possibilité de réviser les décrets instituant l’action spécifique apparaît en outre bienvenue, dans la mesure où il importe, au regard de la grille d’analyse de la Cour de justice (et du Conseil constitutionnel), de vérifier que les conditions de nécessité et de proportionnalité sont toujours satisfaites.
 
 <!-- p. 724 -->
-<!-- pied-page: 484 -->
 
 ##### 4.1.2 La réforme proposée est conforme aux exigences constitutionnelles
 
@@ -18981,7 +18499,6 @@ L’action spécifique existe de longue date (cf. supra) en France et en Europe.
 Cette mesure s’inscrit pleinement dans le cadre communiqué aux investisseurs par le Gouvernement : les investisseurs étrangers sont les bienvenus et la France croit aux vertus économiques des échanges internationaux. Cependant, les investisseurs doivent savoir que leurs investissements devront être respectueux des règles et des intérêts souverains français, tout comme le font les autres pays, y compris les plus favorables au libre-échange.
 
 <!-- p. 725 -->
-<!-- pied-page: 485 -->
 
 ##### 4.2.2 L’impact du nouveau dispositif sur les entreprise est circonscrit
 
@@ -19006,7 +18523,6 @@ France, ces dispositions s’appliqueraient à leurs filiales ayant leur siège 
 Les actions spécifiques sont actuellement suivies par l’Agence des Participations de l’État (APE), en lien étroit avec les ministères techniques concernées (essentiellement la Direction Générale de l’Armement). Si de nouvelles actions spécifiques étaient mises en place, cela augmenterait marginalement la charge de travail de l’APE. Etant donné que l’action spécifique confère des pouvoirs exorbitants du droit commun au Ministre en charge de l’Economie, il est logique que cette action soit donc possédée directement par l’État, c'est-à- dire gérée par l’APE. Pour cette raison, la proposition de loi prévoit que, lorsque l’action destinée à être transformée en action spécifique n’est pas détenue directement par l’État, elle lui est cédée préalablement à sa transformation en action spécifique, nonobstant toute disposition statutaire ou conventionnelle contraire.
 
 <!-- p. 726 -->
-<!-- pied-page: 486 -->
 
 La gestion de ces actions spécifiques représente en pratique une faible charge de travail pour l’APE, dans la mesure où les opérations nécessitant que le Ministre en charge de l’Economie se prononce sont relativement rares. Toutefois, la mise en place de nouvelles actions spécifiques et la modification des actions spécifiques existantes vont accroître la charge de travail de l’APE dans l’année suivant la présente réforme. Par ailleurs, étant donné que les actions spécifiques devront désormais prévoir une évaluation quinquennale, il en résultera une charge de travail accrue tous les cinq ans, pouvant facilement être échelonnée au fil du temps, entreprise par entreprise.
 
@@ -19025,7 +18541,6 @@ RÉFORME
 Il est prévu que les actions spécifiques existantes qui ont été créées en vertu de l’article 10 de la loi n° 86-912 du 6 août 1986 relative aux modalités des privatisations et ses mesures d’application restent régies par les dispositions de ce texte.
 
 <!-- p. 727 -->
-<!-- pied-page: 487 -->
 
 ##### 5.3. POUR S’ASSURER DU RESPECT DES EXIGENCES CONSTITUTIONNELLES ET
 
@@ -19036,7 +18551,6 @@ CONVENTIONNELLES, IL EST PROPOSÉ QUE L’ACTION SPÉCIFIQUE SOIT INSTITUÉE PAR
 Le présent article prévoit que la création d’une action spécifique, résultant dans la rédaction actuelle d’un décret simple, soit désormais l’objet d’un décret en Conseil d’État.
 
 <!-- p. 728 -->
-<!-- pied-page: 488 -->
 
 ## CHAPITRE III - DES ENTREPRISES PLUS JUSTES
 
@@ -19059,7 +18573,6 @@ La participation est quant à elle un dispositif collectif prévoyant la redistr
 Le cadre fiscal et social de la participation et de l’intéressement demeure favorable et attractif pour les salariés comme pour les entreprises. Les bénéficiaires des primes versées au titre de l’intéressement ou de la participation ont le choix entre opter pour une perception immédiate (soumise à l’impôt sur le revenu) ou l’investissement sur un plan d’épargne salariale (PEE, PERCO) s’il en existe dans l’entreprise.
 
 <!-- p. 729 -->
-<!-- pied-page: 489 -->
 
 Dans cette seconde hypothèse, les sommes versées sont exonérées d’impôt sur le revenu et de cotisations sociales et peuvent être abondées par l’employeur en contrepartie du blocage des avoirs sur une certaine durée (5 ans dans le cadre du PEE, et jusqu’au départ à la retraite de l’intéressé pour le Perco sauf en cas de déblocages anticipés limitativement énumérés par les dispositions réglementaires du code du travail). Pour l’entreprise, les sommes versées sont assujetties à la CSG-CRDS et, depuis 2008, soumises au forfait social, à la charge de l’employeur (taux porté à 20% en 2012).
 
@@ -19076,10 +18589,9 @@ Entré en vigueur au 1er janvier 2009 en application de la loi du 17 décembre 2
 [^344]: 344 Source : Dares résultats n°055 – août 2017
 
 <!-- p. 730 -->
-<!-- pied-page: 490 -->
 
 <!-- tableau id=p730-t097 pages=730 -->
-Historique des taux pleins du forfait social
+- **Titre** : Historique des taux pleins du forfait social
 
 |  | 2009 | 2010 | 2011 | Du 1er janvier 2012 au 30 juillet 2012 | Depuis le 1er août 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -19099,7 +18611,6 @@ Le taux réduit ne s’applique pas aux sommes versées au titre de l’abondeme
 D’après la Dares, environ 4 000 entreprises auraient bénéficié de ce taux réduit en 2016. Cette baisse de forfait social n’ayant pas eu l’effet incitatif escompté, le Gouvernement entend donner une véritable impulsion à la négociation d’un dispositif de partage de la valeur ajoutée dans les entreprises de moins de 50 salariés, en supprimant cette contribution.
 
 <!-- p. 731 -->
-<!-- pied-page: 491 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -19116,21 +18627,20 @@ Le taux réduit de forfait social ne peut trouver à s’appliquer à la fois po
 Dans le cas d’une mise en place concomitante d’un accord d’intéressement et d’un accord de participation, l’accord pour lequel le taux réduit s’applique est le premier accord déposé auprès de la DIRECCTE. Si des accords sont déposés auprès de la DIRECCTE à des dates identiques, une clause dans le texte de l’accord éligible doit permettre de déterminer lequel est placé sous l’empire de l’article L. 137-16 du code de la sécurité sociale référencé supra.
 
 <!-- tableau id=p731-t400 pages=731 -->
-Tableau 1 : État des lieux de la diffusion des dispositifs dans les entreprises de moins de 50 salariés en 2013
+- **Titre** : Tableau 1 : État des lieux de la diffusion des dispositifs dans les entreprises de moins de 50 salariés en 2013
 
 | Taille | Nb de salariés (en milliers) | Nb de salariés couverts par au moins un dispositif (en milliers) | Montant global versé (en M€, hors forfait social) | Nb de salariés bénéficiaires d'une prime › (en milliers) | Montant moyen de prime versée par salarié (abondement inclus) en euros |
 | --- | --- | --- | --- | --- | --- |
 | De 1 à 9 salariés | 2 993 | 305 | 522 | 218 | 2 394 |
 | De 10 à 49 salariés | 3 428 | 712 | 928 | 482 | 1 925 |
 | Ensemble | 6 421 | 1 017 | 1 450 | 700 | 2 071 |
-<!-- /tableau -->
 
-Source : Dares, enquête Acemo-Pipa 2014. Total entreprise (champ Acemo) : 1 216 058
+- **Source** : Dares, enquête Acemo-Pipa 2014. Total entreprise (champ Acemo) : 1 216 058
+<!-- /tableau -->
 
 En 2013 selon la Dares, seuls 20% des salariés des entreprises de 10 à 49 salariés et 10% des salariés de 1 à 9 salariés étaient couverts par au moins un dispositif. De plus, au sein des salariés bénéficiaires, la répartition des primes de participation et d’intéressement est plus inégalitaire que celle des salaires : les 10% des salariés les mieux rémunérés se partagent 26% des salaires et les 10% des salariés bénéficiant des primes les plus élevées en concentrent 37%345. La taille de l’entreprise et son secteur d’activité sont les principaux facteurs explicatifs des inégalités d’accès.
 
 <!-- p. 732 -->
-<!-- pied-page: 492 -->
 
 D’une manière générale, les secteurs d’activités pour lesquels ces dispositifs sont les plus répandus sont l’énergie, les activités financières et assurance, la cokéfaction et le raffinage. Ainsi, la Dares estime que plus de 90% des salariés ont eu accès en 2015 à au moins un des dispositifs dans certaines activités de l’industrie telle que la cokéfaction et le raffinage (97,3%) et la fabrication de matériels de transport (90, 8%). A l’inverse, l’accès est nettement plus limité dans les secteurs où les entreprises sont de petite taille comme l’hébergement et la restauration (27,4%) ou les activités de services (18,6%, incluant notamment la coiffure et les soins de beauté).346
 
@@ -19147,12 +18657,11 @@ Les entreprises de moins de 250 salariés composent une catégorie relativement 
 [^347]: 347 Rapport n°2013-128R. de l’IGF et de l’IGAS « Mission d’évaluation – diagnostic sur les dispositifs d’épargne salariale », décembre 2013, p.22. L’inspection générale des finances et l’inspection générale des affaires sociales (IGAS) relèvent notamment que « l’inégalité de diffusion des dispositifs d’épargne salariale en fonction de la taille de l’entreprise perdure alors que plusieurs dispositifs incitatifs ont été mis en place depuis 2008 ».
 
 <!-- p. 733 -->
-<!-- pied-page: 493 -->
 
 Les entreprises de moins de 250 salariés qui proposent un dispositif d’intéressement sont sensibles à la fiscalité du forfait social. Ainsi, entre 2012 et 2013, lors du passage de 8% à 20%, le nombre d’entreprises proposant un dispositif d’intéressement a reculé de 1% dans celles entre 50 et 250 salariés tandis qu’il progressait de 4% pour les entreprises de plus de 250 salariés.
 
 <!-- tableau id=p733-t246 pages=733 -->
-Tableau 2 : État des lieux de la diffusion des dispositifs d’intéressement en 2015
+- **Titre** : Tableau 2 : État des lieux de la diffusion des dispositifs d’intéressement en 2015
 
 | Taille | Nb de salariés (en millions) | Salariés couverts par au moins un dispositif d'intéressement (en millions et en %) | Salariés couverts par au moins un dispositif d'intéressement (en millions et en %) | % des entreprises proposant un accord d’intéressement | Montant global versé (en M€, hors forfait social) | Nb de salariés bénéficiaires d'une prime (en millions et en %) | Nb de salariés bénéficiaires d'une prime (en millions et en %) | Montant moyen de prime versée par salarié en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19161,9 +18670,9 @@ Tableau 2 : État des lieux de la diffusion des dispositifs d’intéressement e
 | 250 |  |  |  |  |  |  |  |  |
 | › salariés et | 6,2 | 4.2 | 68% |  | 6308 | 3.6 | 57% | 1774 |
 | › plus |  |  |  | 57% |  |  |  |  |
-<!-- /tableau -->
 
-Source : Calculs DG Trésor, Dares, enquête Acemo-Pipa 2016
+- **Source** : Calculs DG Trésor, Dares, enquête Acemo-Pipa 2016
+<!-- /tableau -->
 
 ##### 2.2. OBJECTIFS POURSUIVIS
 
@@ -19172,7 +18681,6 @@ Afin d’encourager la diffusion des dispositifs d’épargne salariale et d’a
 Afin de développer l’intéressement dans les petites et moyennes entreprises (PME), la suppression du forfait social s’applique également aux entreprises de moins de 250 salariés qui disposent ou concluent un accord d’intéressement.
 
 <!-- p. 734 -->
-<!-- pied-page: 494 -->
 
 ##### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -19197,7 +18705,6 @@ Le nouvel article L. 137-16 du code de la sécurité sociale supprime le forfait
 Par ailleurs, les entreprises qui emploient au moins cinquante salariés et moins de deux cent cinquante salariés ne sont pas redevables de cette contribution sur les sommes versées au titre de l’intéressement mentionné au titre Ier du même livre III.
 
 <!-- p. 735 -->
-<!-- pied-page: 495 -->
 
 ##### 4.1.1 Articulation avec le droit international et le droit de l’Union européenne
 
@@ -19226,7 +18733,6 @@ Comme l’indique l’avocat général Darmon dans ses conclusions sur l’affai
 [^350]: 350 CJCE, C-72/91 et C-73/91, Sloman Neptun Schiffahrts AG, et point 53 des conclusions de l’avocat général
 
 <!-- p. 736 -->
-<!-- pied-page: 496 -->
 
 Des mesures comportant un élément de spécificité (mesures dérogatoires) peuvent ainsi être considérées comme générales, lorsqu’elles « s’insèrent dans la logique interne du système » ou « constituent une dérogation justifiée au système général ».351
 
@@ -19253,7 +18759,6 @@ La cohérence d’ensemble du dispositif a pu être questionnée lors des travau
 [^351]: 351 CJCE, 2 juillet 1974, Italie c/Commisison, aff. 173/73 et TPICE 18 septembre 1995, Tiercé Ladbroke c/Commission, aff. T-471/93.
 
 <!-- p. 737 -->
-<!-- pied-page: 497 -->
 
 Les réformes du forfait social intervenues ultérieurement ne sont venues que s’insérer dans l’économie générale du dispositif et se sont, dans la plupart des cas, traduites par une augmentation du taux, assortie d’une modification du champ d’application (visant à exclure certaines fractions des montants concernés de l’application du forfait social).
 
@@ -19278,7 +18783,6 @@ Le passage en 2012 du taux de cette contribution de 8% à 20% a pu constituer un
 Dans cette section est analysé le coût pour les finances publiques de la réduction du taux de forfait social applicable à l’épargne salariale pour les entreprises de moins de 50 salariés ainsi que pour les entreprises de moins de 250 salariés qui disposent ou concluent d’un accord d’intéressement.
 
 <!-- p. 738 -->
-<!-- pied-page: 498 -->
 
 -La suppression du forfait social : contre 20 % actuellement ; - L’augmentation du taux de couverture de l’épargne salariale induite par la réforme au sein des petites entreprises : pour les entreprises de moins de 50 salariés, nous prenons comme hypothèse de taux de couverture un scenario médian correspondant à 32 % de salariés contre 10,9 % actuellement (à comparer au pourcentage des salariés qui appartiennent à une entreprise qui réalise un résultat comptable positif352 sur le champ des entreprises de moins de 50 salariés, soit 64 %) ; En ce qui concerne la suppression du forfait social sur les accords d’intéressement des entreprises de 50 à 249 salariés, nous envisageons les taux de couverture suivants : 33 % pour les 50 à 99 salariés et 35 % pour les 100 à 249 salariés, des hypothèses de taux de couverture qui suggèrent un fort effet d’entrainement de la mesure, cela correspond environ à la moitié de salariés qui font partie d’entreprises qui déclarent un résultat comptable positif353 ; - Le montant moyen d’épargne salariale versé aux salariés : 1 500 € bruts correspondant à une prime d’épargne salariale de l’ordre de 5% du salaire brut (contre un versement moyen observé de 2 000 € brut pour les petites entreprises disposant actuellement d’un dispositif d’épargne salariale) ; - La provenance de l’épargne salariale supplémentaire : à court terme, elle serait prélevée sur les bénéfices des entreprises.
 
@@ -19299,7 +18803,6 @@ L’ensemble des chiffrages est basé sur un raisonnement toutes choses égales 
 [^353]: 353 D’après les liasses fiscales de 2016 sur les entreprises soumises à l’IS, environ 65% des salariés des entreprises de 50 à 99 salariés et 69% des salariés des entreprises de 100 à 249 salariés appartiennent à des entreprises qui déclarent un résultat net comptable positif.
 
 <!-- p. 739 -->
-<!-- pied-page: 499 -->
 
 Les effets de la réduction du taux de forfait social sur les finances publiques ne se matérialiseront que progressivement :
 
@@ -19328,7 +18831,6 @@ En 2015 d’après les données publiées par la Dares, 54,9% des salariés du s
 [^354]: 354 Cohérent avec l’hypothèse de montée en charge du taux de couverture sur deux ans.
 
 <!-- p. 740 -->
-<!-- pied-page: 500 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -19355,7 +18857,6 @@ Au titre de l’article L. 200-3 du code de la sécurité sociale (CSS), le cons
 Le conseil d’administration de la CNAV a émis un avis majoritairement favorable sur cette mesure du projet de loi, en date du 5 juin 2018.
 
 <!-- p. 741 -->
-<!-- pied-page: 501 -->
 
 ##### 5.2. MODALITÉS D’APPLICATION
 
@@ -19370,7 +18871,6 @@ Ces dispositions sont applicables dans les collectivités relevant de l’articl
 En revanche, dans les collectivités de Polynésie française et de Wallis-et-Futuna ainsi qu’en Nouvelle-Calédonie, elles ne sont applicables que si une mention expresse est réalisée. Cependant, le droit du travail est une compétence propre dans ces territoires, ce qui engendre la non extension de toutes les dispositions qui s’y rattachent, dont l’épargne salariale. Il n’y a donc pas lieu d’ajouter une disposition d’extension pour cet article.
 
 <!-- p. 742 -->
-<!-- pied-page: 502 -->
 
 ### II - Développer la mise en place d’accords d’intéressement et de participation aux entreprises de moins de 50 salariés
 
@@ -19389,7 +18889,6 @@ D’après le bilan de la négociation collective réalisé par la Direction gé
 Concernant l’assujettissement à la participation, ce dispositif n’est obligatoire que dans les entreprises employant au moins 50 salariés et dégageant un bénéfice suffisant. Toute entreprise employant habituellement au moins cinquante salariés est obligatoirement soumise à la participation, quelles que soient la nature de son activité et sa forme juridique (article L. 3322-2 du code du travail). Sont notamment assujetties à la participation les entreprises dont le bénéfice est soumis à un taux réduit de l’impôt sur les sociétés en faveur des petites et moyennes entreprises prévu au b du I de l’article 219 du code général des impôts (article
 
 <!-- p. 743 -->
-<!-- pied-page: 503 -->
 
 L. 3324-1 du code du travail) ainsi que les entreprises exonérées du paiement de l’impôt sur les bénéfices par certaines dispositions du code général des impôts (article L. 3324-1 1 du code du travail).
 
@@ -19412,7 +18911,6 @@ Or, cette mesure n’a pas rencontré l’effet escompté. Les informations publ
 L’inégalité d’accès entre grandes et petites entreprises est un constat essentiel relevé dans les études de la Dares. Les freins à la diffusion de l’épargne salariale sont connus : la complexité perçue de la gestion des dispositifs de participation et d’intéressement par les employeurs de TPE/PME ne disposant pas de services juridiques spécialisés, l’habitude d’attribution de gratifications individuelles plutôt que collectives, le manque de lisibilité du cadre juridique, et surtout l’instabilité du prélèvement public (forfait social).
 
 <!-- p. 744 -->
-<!-- pied-page: 504 -->
 
 En donnant de la lisibilité sur l’évolution des taux de forfait social, en allégeant son coût et en simplifiant les dispositifs, les chefs d’entreprise de TPE/PME pourraient être plus enclins à partager la valeur créée avec leurs salariés dans le cadre des dispositifs d’épargne salariale.
 
@@ -19431,7 +18929,6 @@ En vue de faciliter la négociation d’accords-type au niveau des branches, l�
 De plus, pour pouvoir être étendus, les accords de branche qui traitent de l’épargne salariale (intéressement, participation et plans d’épargne salariale) devraient comporter des accords d’intéressement et de participation « clé en mains » pour les entreprises de moins de 50 salariés.
 
 <!-- p. 745 -->
-<!-- pied-page: 505 -->
 
 Par ailleurs, aux niveaux des entreprises, dans une optique de simplification, la continuité des accords d’intéressement serait facilité en cas de rupture dans la mise en place des instances de représentation du personnel (IRP) en cas de modification survenue dans la situation juridique de l'entreprise, notamment par fusion, cession ou scission. En effet, il existe une obligation de satisfaire à la mise en place des IRP, prévue à l’article L. 3312-2 du code du travail, pour conclure un accord d’intéressement. Dans la pratique, cette obligation a pour conséquence de différer la mise en place d’un accord d’intéressement lorsque l’entreprise procède à des élections (délégués du personnel, CSE) et de priver les salariés de ce dispositif pendant une, voire deux années.
 
@@ -19456,7 +18953,6 @@ L’effectif salarié à prendre en compte pour le calcul de la participation es
 Les mesures envisagées visent à améliorer l’accès aux dispositifs d’épargne salariale pour les salariés des entreprises de moins de 50 salariés et encourager le partage des fruits de la croissance. Selon la littérature économique, le principal apport économique du développement de l’épargne salariale et, plus globalement, des dispositifs de partage de la valeur ajoutée résiderait dans une hausse de la motivation et de la satisfaction des salariés au travail.
 
 <!-- p. 746 -->
-<!-- pied-page: 506 -->
 
 Si l’ampleur de cet effet est débattue355, une étude de Pierre Cahuc et Brigitte Dormont (1992), qui reste à ce jour la référence dans la littérature sur l’épargne salariale, indique que la mise en place de l’intéressement permettrait d’atteindre des gains de productivité substantiels pour les entreprises : à partir d’estimations réalisées sur la base d’un échantillon de 172 entreprises françaises observées sur la période 1986 – 1989, l’introduction d’un dispositif d’intéressement ou l’augmentation de son intensité de 0,5 point356 conduirait à une variation des gains de productivité qui se situeraient entre 2% et 2,2%. Une étude de Virginie Pérotin et Fathi Fakhfakh (2000) mesurant l’effet des dispositifs d’intéressement et de participation sur un échantillon plus large d’entreprises (5000) observées entre 1986 et 1990357 confirme ces résultats et met en avant des gains de productivités encore plus élevés (6 à 7 %).
 
@@ -19477,7 +18973,6 @@ Les entreprises gagneront en lisibilité et en transparence de l’information s
 [^358]: 358 Selon le rapport de l’IGAS et l’IGF « Les dispositifs d’épargne salariale » publié en décembre 2013, Annexe II
 
 <!-- p. 747 -->
-<!-- pied-page: 507 -->
 
 ##### 4.3. IMPACTS SOCIAUX
 
@@ -19504,7 +18999,6 @@ Le COPIESAS s’est réuni, en instance plénière, le mardi 13 février 2018 af
 [^360]: 360 cf. Dares résultats n°55, août 2017, tableau 3, p.5
 
 <!-- p. 748 -->
-<!-- pied-page: 508 -->
 
 Le COPIESAS s’est réuni en assemblée plénière le 7 juin 2018 mais n’a pas adopté son rapport de manière définitive. Une prochaine séance doit se dérouler en juillet.
 
@@ -19521,7 +19015,6 @@ Les partenaires sociaux disposeront jusqu’au 31 décembre 2020 pour conclure u
 Les présentes dispositions entrent en vigueur au lendemain de l’application de la loi si les conditions sont dûment remplies.
 
 <!-- p. 749 -->
-<!-- pied-page: 509 -->
 
 ### III – Élargir le champ des bénéficiaires
 
@@ -19542,7 +19035,6 @@ Concernant la participation, bénéficient de ce dispositif, le chef d’entrepr
 Enfin, s’agissant des plans d’épargne salariale, le mandataire social titulaire d’un contrat de travail peut en principe bénéficier du plan d’épargne au seul titre de son contrat de travail. Toutefois, dans une entreprise dont l’effectif est compris entre 1 (en plus du dirigeant lui-même) et 250 salariés, les plans d’épargne entreprise/inter-entreprises (PEE-PEI) et Perco sont également ouverts au conjoint du chef d’entreprise s’il a le statut de conjoint collaborateur ou de conjoint associé.
 
 <!-- p. 750 -->
-<!-- pied-page: 510 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER, OBJECTIFS POURSUIVIS ET OPTION RETENUE
 
@@ -19573,7 +19065,6 @@ Seraient modifiés les 3° des articles L. 3312-3 et L. 3332-2 ainsi que le deux
 Les impacts macroéconomiques devraient être négligeables en raison d’un nombre limité de personnes concernées par la mesure.
 
 <!-- p. 751 -->
-<!-- pied-page: 511 -->
 
 ##### 3.2.2 Impacts sur les entreprises
 
@@ -19600,7 +19091,6 @@ La mesure permettra d’élargir le champ des bénéficiaires sans distinction d
 Au titre de l’article L. 3346-1 du code du travail, le Conseil d'orientation de la participation, de l'intéressement, de l'épargne salariale et de l'actionnariat salariée (COPIESAS) a été saisi de cette disposition.
 
 <!-- p. 752 -->
-<!-- pied-page: 512 -->
 
 Le COPIESAS s’est réuni, en instance plénière, le mardi 13 février 2018 afin de favoriser davantage l’association des salariés à la réussite de l’entreprise et de contribuer à une meilleure conciliation des apports du capital et du travail.
 
@@ -19621,7 +19111,6 @@ Ces dispositions sont applicables dans les collectivités relevant de l’articl
 En revanche, dans les collectivités de Polynésie française et de Wallis-et-Futuna ainsi qu’en Nouvelle-Calédonie, elles ne sont applicables que si une mention expresse est réalisée. Cependant, le droit du travail est une compétence propre dans ces territoires, ce qui engendre la non extension de toutes les dispositions qui s’y rattachent, dont l’épargne salariale. Il n’y a donc pas lieu d’ajouter une disposition d’extension pour cet article.
 
 <!-- p. 753 -->
-<!-- pied-page: 513 -->
 
 ### Article 58 visant à favoriser le développement et l’appropriation des plans d’épargne salariale
 
@@ -19642,7 +19131,6 @@ ii) Le plan d’épargne retraite collectif (PERCO) a été mis en place par la 
 La loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites a encouragé les salariés à utiliser différents moyens d’épargne en vue de la retraite et a incité les entreprises à étendre à l’ensemble des salariés les mécanismes de complément de retraite ; en outre, elle comporte différentes dispositions visant à développer le PERCO.
 
 <!-- p. 754 -->
-<!-- pied-page: 514 -->
 
 Depuis le 1er janvier 2013, en application de la loi n° 2010-1330 du 9 novembre 2010 précitée, tous les accords doivent permettre l’affectation de la participation à l’épargne salariale sur un PEE ou un PERCO. Par ailleurs, les sommes portées à la réserve spéciale de participation dont le bénéficiaire ne demande pas de versement immédiat sont obligatoirement affectées à un plan d’épargne salariale – plan d’épargne entreprise (PEE), plan d’épargne interentreprises (PEI) ou plan d’épargne retraite collectif (PERCO) – ou, dans une certaine limite, à un compte que l’entreprise doit consacrer à des investissements. Par défaut (c’est-à-dire lorsque la personne ne demande pas le versement immédiat ou l’affectation à un plan d’épargne entreprise ou interentreprises), la moitié de la quote-part de la réserve spéciale de participation calculée selon la formule légale est affectée au PERCO.
 
@@ -19655,7 +19143,6 @@ La loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chance
 Lorsque le salarié quitte l’entreprise, il reçoit un état récapitulatif de l’ensemble des sommes et valeurs mobilières épargnées au sein de l’entreprise. Celui-ci distingue les actifs disponibles et mentionne tout élément utile au salarié pour en obtenir la liquidation ou le transfert. Il précise également les échéances auxquelles ces actifs seront disponibles ainsi que tout élément utile au transfert éventuel vers un autre plan. Désormais inséré dans le livret d’épargne salariale, cet état récapitulatif doit à présent informer le bénéficiaire que les frais de tenue de compte-conservation sont pris en charge soit par l’entreprise, soit par l’épargnant lui-même, par prélèvements sur ses avoirs (cf. article L. 3341-7 du code du travail). La personne chargée de la tenue du registre des comptes administratifs établit un relevé des actions ou des parts appartenant à chaque adhérent. Une copie de ce relevé est adressée, au moins une fois par an, aux intéressés avec l'indication de l'état de leur compte (cf. article R. 3332-16 du code du travail).
 
 <!-- p. 755 -->
-<!-- pied-page: 515 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -19678,7 +19165,6 @@ Par ailleurs, il est souhaitable de flexibiliser la mise en place des PERCO au s
 Dans le cadre des travaux préparatoires du projet de loi, le Gouvernement a constitué six binômes réunissant des parlementaires et des chefs d’entreprises dont l’un spécifiquement consacré au « partage de la valeur » mené par deux personnalités qualifiées : Stanislas Guérini, député de Paris, et Agnès Touraine, Présidente de l'Institut Français des Administrateurs. Ce binôme a remis ses conclusions au ministre de l’Économie et des Finances le 10 décembre 2017. Il a été ainsi envisagé, lors de ces travaux préparatoires, de veiller à ce que l’information transmise aux salariés soit la plus intelligible et la plus transparente possible. Une étude réalisée par Kantar TNS pour l’AMF, en janvier 2018, a également démontré que si la plupart des détenteurs estiment connaître les caractéristiques de leur épargne salariale (mode d’alimentation et cas de déblocage), ils sont moins nombreux à en connaître la dimension financière (les fonds, le risque). Seuls 48 % d’entre eux ont le sentiment de connaître les fonds sur lesquels investir et seuls 54 % s’estiment capables de choisir les placements au sein de leur épargne salariale. L’harmonisation des relevés annuels de situation facilitera donc la compréhension de leur épargne par les salariés et contribuera à la meilleure affectation de celle-ci.
 
 <!-- p. 756 -->
-<!-- pied-page: 516 -->
 
 S’agissant de la mise en place du PERCO, une autre option maximaliste consistait à supprimer la condition de mise en place d’un PEE lorsqu’un dispositif de participation est mis en place, pourvu qu’un PERCO soit mis en place. Cette option paraissait néanmoins disproportionnée, dans la mesure où, dans les cas où le versement de la participation est obligatoire, il paraît souhaitable d’assurer qu’il existe pour les salariés un produit d’épargne de moyen terme.
 
@@ -19699,7 +19185,6 @@ L’article L. 3334-5 du code du travail serait abrogé, sans interférence avec
 Les relevés annuels de situation pourraient être harmonisés entre les différents gestionnaires d’actifs, ce qui permettrait à l’épargnant d’avoir une information plus lisible sur les avoirs qu’il détient.
 
 <!-- p. 757 -->
-<!-- pied-page: 517 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -19730,7 +19215,6 @@ Le COPIESAS s’est réuni, en instance plénière, le mardi 13 février 2018 af
 Le COPIESAS s’est réuni en assemblée plénière le 7 juin 2018 mais n’a pas adopté son rapport de manière définitive. Une prochaine séance doit se dérouler en juillet.
 
 <!-- p. 758 -->
-<!-- pied-page: 518 -->
 
 ##### 5.1.2 La Commission nationale de la négociation collective
 
@@ -19749,7 +19233,6 @@ En revanche, dans les collectivités de Polynésie française et de Wallis-et-Fu
 Un décret précisera les informations obligatoires qui devront figurer impérativement sur le relevé annuel de situation transmis au salarié. Par défaut, ces informations devraient être transmises aux salariés sous forme « digitale », sauf refus de leur part ou absence d’adresse électronique transmise par l’entreprise ou le salarié.
 
 <!-- p. 759 -->
-<!-- pied-page: 519 -->
 
 ### Article 59 visant à stimuler l’actionnariat salarié dans les entreprises privées
 
@@ -19770,7 +19253,6 @@ D’après l’enquête sur la participation, l’intéressement, les plans d’
 [^362]: 362 Données de l’association française de la gestion financière (AFG)
 
 <!-- p. 760 -->
-<!-- pied-page: 520 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -19795,7 +19277,6 @@ Enfin, l’actionnariat salarié pourrait être encouragé au plan du traitement
 [^364]: 364 https://www.eres-group.com/etudes-et-enquetes/france-championne-deurope-de-lactionnariat-salarie/
 
 <!-- p. 761 -->
-<!-- pied-page: 521 -->
 
 ##### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -19826,7 +19307,6 @@ Les articles L. 227-2 et L. 227-2-1 du code du commerce et l’article L. 3332-1
 La mesure étant ciblée sur l’abondement des employeurs qui sont plafonnés et compte tenu de la taille des montants actuels, l’impact macroéconomique devrait être négligeable.
 
 <!-- p. 762 -->
-<!-- pied-page: 522 -->
 
 ##### 4.2.2 Impacts sur les entreprises
 
@@ -19845,7 +19325,6 @@ A titre illustratif est présentée ci-dessous, une trajectoire de coût pour le
 ##### Tableau des effets sur les finances publiques du passage à 10 % du taux du forfait social pour l’abondement employeur à destination de l’actionnariat salarié
 
 <!-- p. 763 -->
-<!-- pied-page: 523 -->
 
 <!-- tableau id=p763-t074 pages=763 -->
 | Coût pour les finances publiques | 2019 | 2020 |
@@ -19876,7 +19355,6 @@ Le forfait social représente une source de financement pour les organismes de s
 Au titre de l’article L. 200-3 du code de la sécurité sociale (CSS), le conseil ou les conseils d'administration de la Caisse nationale de l'assurance maladie, de la Caisse nationale d'assurance vieillesse, de la Caisse nationale des allocations familiales et de l'Agence centrale des organismes de sécurité sociale et la commission prévue à l'article L. 221-4 sont saisis, pour avis et dans le cadre de leurs compétences respectives, de tout projet de mesure législative ou réglementaire ayant des incidences sur l'équilibre financier de la branche ou entrant dans leur domaine de compétence et notamment des projets de loi de financement de la sécurité sociale. Les avis sur les projets de loi sont motivés.
 
 <!-- p. 764 -->
-<!-- pied-page: 524 -->
 
 ##### 5.2. MODALITÉS D’APPLICATION
 
@@ -19891,7 +19369,6 @@ En revanche, dans les collectivités de Polynésie française et de Wallis-et-Fu
 Les plafonds de versement annuel ainsi que les modalités de versement seront fixés par décret en Conseil d’État.
 
 <!-- p. 765 -->
-<!-- pied-page: 525 -->
 
 ### Article 60 relatif au développement de l'actionnariat salarié des sociétés à capitaux publics
 
@@ -19910,7 +19387,6 @@ Cet article prévoit qu’en cas de cession par l’Etat d’une participation s
 [^365]: 365 Art. 11 de la loi 86-912 du 6 août 1986.
 
 <!-- p. 766 -->
-<!-- pied-page: 526 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -19933,7 +19409,6 @@ Il apparaît donc nécessaire de modifier ce texte, par la loi compte tenu du ni
 [^366]: 366 L’ordonnance n° 2014-948 du 20 août 2014 a été ratifiée par l’article 182 I de la loi n° 2015-990 du 6 août 2015.
 
 <!-- p. 767 -->
-<!-- pied-page: 527 -->
 
 ##### 2.2. OBJECTIFS POURSUIVIS
 
@@ -19956,7 +19431,6 @@ Une seconde option aurait été au contraire d’étendre ces dispositions, sans
 [^367]: 367 FEAS, Eres – Etude Actionnariat salarié 2017 – Echantillon : 2 335 sociétés européennes cotées (dont 266 en France)
 
 <!-- p. 768 -->
-<!-- pied-page: 528 -->
 
 S’agissant des options de mise en œuvre de l’option retenue, précisée dans la partie 3.2, il aurait pu être proposé de fixer un délai maximum de mise en œuvre de l’ORS à la suite d’une cession de l’Etat. Néanmoins, une telle option aurait été trop contraignante en raison de la complexité et du coût de ces opérations, qui incitent plutôt à les mutualiser avec des plans d’actionnariat salarié prévus par l’entreprise. Il aurait également pu être proposé de maintenir la disposition prévoyant, dans le cas d’une cession des titres à l’entreprise, que, à l’issue du délai d’un an, l’entreprise revende les titres non souscrits par les salariés sur le marché. Cette option faisait courir un risque très important à l’entreprise car elle la contraignait à revendre des titres à un cours non connu à l’avance, et surtout à une date imposée, qui pouvait très bien correspondre à un moment inopportun (cours momentanément déprimé pour des raisons exogènes aux fondamentaux de l’entreprise). Enfin, la Fédération des associations d’actionnaires salariés (FAS) a suggéré que les opérations de cessions réalisées par des organismes publics relèvent également du périmètre de l’article 31-2. Cette proposition n’est pas reprise car l’obligation d’ORS pourrait s’avérer trop contraignante au regard des approches d’investissement mises en œuvre par certaines entités publiques. Elle risquerait notamment d’interférer avec la doctrine d’investissement de certains acteurs, qui réalisent souvent des opérations sur des horizons de temps beaucoup plus courts que l’Etat. Il serait par exemple difficilement justifiable qu’un plan d’actionnariat salarié soit mis en place dans une société qui n’a été détenu par un actionnaire public que pendant une durée courte, en réponse à des problématiques particulières, au même titre qu’une société dont l’Etat est un actionnaire de long terme.
 
@@ -19969,7 +19443,6 @@ Afin de résoudre les difficultés pratiques de mise en œuvre des ORS qu’entr
 -le second consiste pour l’Etat à demander à l’entreprise de mettre en place le processus de cession en quelque sorte « à son initiative et pour son compte », la cession s’effectuant par l’intermédiaire de la société : celle-ci acquiert auprès de l’Etat le seul quantum de titres qui ont été préalablement réservés fermement par les salariés et anciens salariés éligibles, au cours de référence calculé comme la moyenne pondérée par les volumes des cours de bourse sur les 20 derniers jours, conformément aux dispositions du code du travail. Elle les leur rétrocède immédiatement, au même cours (donc sans exposition à un risque de marché), moins le rabais qu’elle prend en charge, conformément aux dispositions du code du travail. Dans ce cas de figure, il est proposé que l’Etat prenne en charge une quote-part des frais du processus d’ORS, afin d’aider et d’inciter l’entreprise à mettre en œuvre cette offre. Les modalités de calcul de la quote-part des frais pris en charge seront déterminées par décret.
 
 <!-- p. 769 -->
-<!-- pied-page: 529 -->
 
 Celui-ci devra limiter la prise en charge à proportion de la part des titres offerts en provenance de l’Etat par rapport au volume total de titres proposés aux salariés. De plus, cette prise en charge sera plafonnée à un montant défini par décret.
 
@@ -19988,7 +19461,6 @@ Afin d’éviter de devoir mettre en place des opérations d’ORS, par nature c
 -d’introduire deux seuils de minimis déterminés par décret en Conseil d’Etat, l’un exprimé en pourcentage du capital que représente la cession, l’autre exprimé en montant de cession. Ces seuils réglementaires sont déterminés sur la base de l’expérience des opérations mises en œuvre sur le portefeuille de l’Agence des Participations de l’Etat. Ils éviteront que des ORS, qui sont des opérations complexes et coûteuses, ne doivent être mises en œuvre à l’occasion d’opérations non significatives.
 
 <!-- p. 770 -->
-<!-- pied-page: 530 -->
 
 Le renvoi à un décret en Conseil d’Etat pour la détermination de ces différents seuils permet d’envisager une éventuelle modification si leur calibrage ne s’avérait pas optimal, tout en assurant la robustesse juridique du mécanisme envisagé étant donné le risque de contentieux sur le sujet.
 
@@ -20009,7 +19481,6 @@ Il n’est pas prévu d’instaurer de nouveaux concepts juridiques à l’occas
 Les dispositions envisagées ne devraient pas ou peu interférer avec le droit européen. Ces dispositions ne transposant notamment aucun texte communautaire. La mise en œuvre de ces dispositions de l’ordonnance devra toutefois respecter les conditions prévues par le règlement n° 596/2014 du Parlement Européen et du Conseil du 16 avril 2014 sur les abus de marché, notamment s’agissant des conditions dans lesquelles l’Etat qui est fréquemment représenté dans la gouvernance des sociétés « cotées » dont il est actionnaire pourra procéder à des cessions de titres avec ces sociétés afin que ces titres soient offerts aux salariés et anciens salariés éligibles, comme cela est envisagé.
 
 <!-- p. 771 -->
-<!-- pied-page: 531 -->
 
 ##### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -20030,7 +19501,6 @@ Deux dispositions sont susceptibles d’affecter les finances publiques.
 [^368]: 368 Par exemple Zhu, Wang et al., Employee Stock Ownership Plans and Their Effect on Productivity : The Case of Huawei, 2013 ; Park et Song, Employee Stock Ownership Plans, Firm Performance, and Monitoring by Outside Blockholders, 1995 ; Aubert, N., Chassagnon, V. & Hollandts, X. (2016). Actionnariat salarié, gouvernance et performance de la firme : une étude de cas économétrique portant sur un groupe français coté . Revue d'économie industrielle, 154,(2), 151-176.
 
 <!-- p. 772 -->
-<!-- pied-page: 532 -->
 
 Elle concernerait d’une part, dans le cadre d’opérations de privatisation, la prise en charge par l’Etat d’un rabais au bénéfice des salariés, appliquée sur le prix de référence calculé selon les modalités prévues par le code du travail, ou sur le prix de cession des titres par l’Etat. Il est difficile de chiffrer l’impact potentiel de cette disposition, qui concerne un nombre très limité d’entreprises potentiellement concernées.
 
@@ -20051,7 +19521,6 @@ Enfin, la plupart de ces opérations devraient nécessiter le recours à des con
 La disposition proposée nécessitera, lors de chaque opération concernée, la mobilisation d’équipes de l’Agence des Participations de l’Etat (sans nécessité d’augmenter les ETP),  tant dans le cadre d’une offre directe aux salariés que dans celui d’une cession à l’entreprise. Elle requerra également de leur part l’instruction des documents justifiant une prise en charge d’une partie des frais, dans les cas de privatisation
 
 <!-- p. 773 -->
-<!-- pied-page: 533 -->
 
 ##### 4.4. IMPACTS SUR LES PARTICULIERS
 
@@ -20084,7 +19553,6 @@ Les dispositions proposées nécessitent :
 -un décret prévoyant les modalités de calcul des frais d’organisation d’ORS par l’entreprise, pouvant être pris en charge par l’Etat ;
 
 <!-- p. 774 -->
-<!-- pied-page: 534 -->
 
 <!-- tableau id=p774-t075 pages=774 -->
 |  |  |
@@ -20094,7 +19562,6 @@ Les dispositions proposées nécessitent :
 <!-- /tableau -->
 
 <!-- p. 775 -->
-<!-- pied-page: 535 -->
 
 #### SECTION 2 : REPENSER LA PLACE DES ENTREPRISES DANS LA SOCIÉTÉ
 
@@ -20115,7 +19582,6 @@ Face à cette dichotomie, le besoin de définir des catégories mixtes a trouvé
 [^371]: 371 Loi du 17 juillet 2001 portant diverses dispositions d'ordre social, éducatif et culturel et créant ces sociétés coopératives d’intérêt collectif.
 
 <!-- p. 776 -->
-<!-- pied-page: 536 -->
 
 Chaque définition de ces différentes entités, qui édicte leur spécialité (ou finalité) légale, a un effet de qualification qui emporte un régime juridique, souvent associé à un régime fiscal, dédié et conçu pour répondre à leur activité particulière. Ces régimes ont été édifiés pour encourager ou pour encadrer le plus efficacement possible la poursuite de l’objectif qu’ils supportent. Ainsi, par exemple, les fondations, qui répondent à l’objectif de la réalisation d'une œuvre d'intérêt général et à but non lucratif, ne reçoivent le bénéfice de la personnalité morale qu’à partir de la reconnaissance de leur utilité publique. Cette reconnaissance s’accompagne d’un contrôle étroit et spécifique des pouvoirs publics sur leur gouvernance et l’utilisation de leur dotation. Ce contrôle est a contrario naturellement complètement absent du régime des sociétés commerciales, dont l’objectif de recherche et de partage des bénéfices conduit à des règles d’organisation et de contrôle différentes.
 
@@ -20138,7 +19604,6 @@ En outre, même en l’absence de support textuel expresse, la notion d’intér
 [^378]: 378 Cass. com., 17 oct. 1989.
 
 <!-- p. 777 -->
-<!-- pied-page: 537 -->
 
 Ces différents exemples permettent de mesurer l'enjeu pratique de savoir précisément ce que recouvre cette notion. En l'absence de définition légale, les nombreuses décisions rendues par l’autorité judiciaire ont pu inspirer aux auteurs, en doctrine, des conceptions sensiblement différentes. Ainsi, dans la doctrine moderne, le débat s’est, schématiquement, polarisé entre les auteurs proches de l’« École de Rennes »382, qui défendent l’idée selon laquelle la société est une technique d’organisation juridique mise au service de l’entreprise sous-jacente, et ceux, portés par le développement des standards anglo-américains de corporate governance durant les années 1990, qui perçoivent plutôt la société comme un nœud de contrats, créé dans le but « [d’optimiser] la valeur des actions »383, nécessitant par conséquent d’aligner les intérêts des dirigeants sur ceux des associés384. La doctrine de l’entreprise a ainsi pu influencer une vision élargie de l'intérêt social, tendant à demander aux dirigeants d’arbitrer dans leurs actions les intérêts des différentes parties prenantes de la société ; a contrario, la pleine adaptation de la logique contractualiste de la corporate governance supposerait pour certains que l'intérêt social soit pleinement assimilé à l'intérêt des actionnaires385.
 
@@ -20163,7 +19628,6 @@ Ces différents exemples permettent de mesurer l'enjeu pratique de savoir préci
 [^387]: 387 Didier Poracchia, Didier Martin : Regard sur l'intérêt social, Revue des sociétés 2012 p.475
 
 <!-- p. 778 -->
-<!-- pied-page: 538 -->
 
 Différentes décisions témoignent de cette approche. Par exemple, n’a pas été jugée constitutive d’un abus de majorité, la mise en réserve de bénéfices pendant plusieurs années ayant permis à la société de réaliser de nombreux investissements388, tandis que la mise en réserve systématique, pendant 20 ans, de la totalité des bénéfices sans réalisation d’investissement a pu l’être389. De même, du point de vue de la gestion, le choix de conserver des activités diversifiées, même déficitaires, n’est pas constitutif d’une faute de gestion, dès lors qu’il s’agit d’un choix stratégique dont la mise en œuvre n’a pas démontré qu’il a été manifestement malheureux ni contraire aux intérêts de la société390. Les juges ne cherchent ainsi généralement pas à déterminer quelle aurait été la meilleure décision pour la société, ce qui reviendrait à s’immiscer dans sa gestion, mais plus simplement à estimer si celle-ci n’a pas ignoré l’intérêt social, c’est-à-dire fait obstacle à la possibilité de créer de la valeur durant la vie de la société.
 
@@ -20182,7 +19646,6 @@ a. d’une part, les lois et règlements substantiels en matière sociale et env
 [^391]: 391 Rapport « Le Conseil d’Administration des Sociétés cotées » (rapport Viennot I, 1995)
 
 <!-- p. 779 -->
-<!-- pied-page: 539 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -20205,7 +19668,6 @@ Une entreprise à mission peut être définie comme une entreprise constituée p
 [^392]: 392 Les principales lois RSE sont les suivantes :
 
 <!-- p. 780 -->
-<!-- pied-page: 540 -->
 
 l’ensemble des pays européens. Selon cette étude, une entreprise sociale européenne dispose des caractéristiques suivantes : elle s’engage dans une activité économique ; elle poursuit un « objectif social » explicite et principal ; elle limite la distribution de ses bénéfices et/ou la cession de ses actifs ; elle est indépendante vis-à-vis de l’État et des autres structures à but lucratif ; elle est régie par une gouvernance inclusive (procédures de décision participatives).
 
@@ -20216,7 +19678,6 @@ Certains États ont directement adapté le modèle américain. C’est le cas de
 D’autres États ont développé des modèles propres. C’est le cas du Royaume-Uni, qui a créé en 2005 le statut de Community Interest Company (CIC), premier statut hybride européen. La CIC est une entreprise de droit privé à responsabilité limitée qui prend l’engagement de réaliser une mission spécifique au service d’une « communauté ». Cette communauté doit être précisément identifiée. Il peut par exemple s’agir des habitants d’une commune, des demandeurs d’emploi, etc. La principale caractéristique de ce statut est l’asset lock : tous les actifs de l’entreprise doivent être conservés au sein de la CIC ; s’ils venaient à être cédés, ce doit être pour une valeur inférieure à leur valeur de marché (les plus-values sont interdites) ou à une autre CIC.
 
 <!-- p. 781 -->
-<!-- pied-page: 541 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER, OPTIONS ENVISAGÉES ET OBJECTIFS POURSUIVIS
 
@@ -20231,7 +19692,6 @@ De même, dans ses résolutions du 6 février 2013 portant, respectivement, sur 
 Le législateur français n’est pas resté à l’écart de ces préoccupations. Les défis soulevés par la crise économique et financière, la mondialisation, ou encore l'environnement ont conduit à l’adoption, ces dernières années, d’un nombre conséquent de dispositions relatives à l’encadrement de l’activité des sociétés : normes sociales et environnementales393, normes sectorielles encadrant les activités financières, développement simultané des obligations de transparence liées à la responsabilité sociale et environnementale des entreprise (RSE) citées plus haut, auxquelles doit être ajoutée la loi du 27 mars 2017 relative au devoir de vigilance des sociétés mères et des entreprises donneuses d’ordre.
 
 <!-- p. 782 -->
-<!-- pied-page: 542 -->
 
 Malgré ces évolutions et leur rythme soutenu, les attentes de la société civile vis-à-vis des entreprises apparaissent toujours en demande d’adaptation du droit et d’évolutions.
 
@@ -20242,7 +19702,6 @@ Le rapport définitif a été rendu public le 9 mars 2018. Les réflexions qui y
 [^393]: 393 Dans le seul domaine de l’environnement stricto sensu, les deux derniers gouvernements ont adopté les lois suivantes : Loi du 8 août 2016 pour la reconquête de la biodiversité, de la nature et des paysages, Loi du 25 juillet 2016 précisant les modalités de création d’une installation de stockage réversible en couche géologique profonde des déchets radioactifs de haute et moyenne activité à vie longue, Loi du 15 juin 2016 autorisant la ratification de l’accord de Paris adopté le 12 décembre 2015, Loi du 13 octobre 2014 d’avenir pour l’agriculture, l’alimentation et la forêt, Loi du 2 juin 2014 relative à l’interdiction de la mise en culture des variétés de maïs génétiquement modifié, Loi du 6 février 2014 visant à mieux encadrer l’utilisation des produits phytosanitaires sur le territoire national, Loi du 24 décembre 2012 visant à l’interdiction totale du bisphénol A pour les conditionnements à vocation alimentaire, Loi du 7 mars 2012 portant diverses dispositions d’ordre cynégétique, Loi du 13 juillet 2011 visant à interdire l’exploitation des gaz de schiste par fracturation hydraulique, Loi du 12 juillet 2010 portant engagement national pour l’environnement, Loi du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement, Loi du 1er août 2008 relative à la responsabilité environnementale et à diverses dispositions d’adaptation au droit communautaire dans le domaine de l’environnement, Loi du 25 juin 2008 relative aux organismes génétiquement modifiés.
 
 <!-- p. 783 -->
-<!-- pied-page: 543 -->
 
 ##### 2.2. OPTIONS ENVISAGÉES
 
@@ -20261,7 +19720,6 @@ Les contours de la raison d’être seraient alors opportunément définis dans 
 Cette proposition a été faite par la recommandation n°12 du rapport Senard-Notat. L’écriture d’un nouveau statut dans la loi a été écarté pour les raisons suivantes : (i) il n’aurait pas été normatif, dans le sens où les sociétés souhaitant poursuivre des objectifs sociaux ou environnementaux peuvent déjà le faire, comme le relève le rapport Senard-Notat ; (ii) le nombre de statuts de sociétés existant est déjà très nombreux en France ; (iii) la concurrence avec le cadre de l’ESS présenterait des risques de redondance ou d’illisibilité du paysage juridique ; (iv) il serait préférable d’organiser les conditions pour que la place s’empare de ce sujet et propose d’elle-même des statuts types ou des labels efficaces. C’est le processus choisi aux Etats Unis et dans de nombreux pays.
 
 <!-- p. 784 -->
-<!-- pied-page: 544 -->
 
 Le Gouvernement entend ainsi introduire dans la loi la notion nouvelle de « raison d’être » de la société, prévoyant que les statuts pourront la préciser.
 
@@ -20276,7 +19734,6 @@ D’autre part, le projet d’article associe à cette reconnaissance de la noti
 Ce sont ces moyens et ces réflexions que seraient amenés à mettre en place les conseils d’administration et les directoires dans les sociétés anonymes et les gérants des sociétés en commandites par actions. Les modifications proposées au sein du code de commerce visent en effet à faire de ces organes les acteurs d’une politique de gestion prenant en considération ces enjeux sociaux et environnementaux de l’activité de leur société, comme le demanderait le nouvel article 1833 du code civil. Les modifications proposées dans le code de commerce sont ainsi des précisions, adaptées aux sociétés connaissant une organisation complexe et abritant les activités et les enjeux les plus importants, permettant de saisir un organe en particulier de la tâche de réfléchir à ces enjeux.
 
 <!-- p. 785 -->
-<!-- pied-page: 545 -->
 
 Le champ « social et environnemental » doit être entendu comme le plus large possible et permettant de fixer tout objectif concernant les personnes (dans la société ou parties prenantes au sens large) ou la nature. C’est le sens qu’en donne la notion de responsabilité sociale et environnementale : ainsi, le rapport « RSE », tel que prévu par les articles L. 225-102-1 et R. 225-105 du code de commerce, comprend des informations sociales (emploi, santé et sécurité, relations sociales, formation, égalité de traitement), des informations environnementales (pollution, économie circulaire, changement climatique, protection de la biodiversité etc.) et des informations sociétales (développement durable, relations avec les sous-traitants et fournisseurs, sécurité des consommateurs etc.).
 
@@ -20295,7 +19752,6 @@ a. une vocation de clarification des pratiques observées dans certaines sociét
 En ce qui concerne la modification visant à consacrer la notion jurisprudentielle d’intérêt social, au sein de l’article 1833 du code civil, l’impact juridique devrait être nul, puisqu’il ne s’agit que de reprendre explicitement une notion actuellement appliquée par la jurisprudence suivie dans ces matières. Le choix de respecter la même expression d’intérêt social témoigne de cet objectif. Prise en considération des enjeux sociaux et environnementaux :
 
 <!-- p. 786 -->
-<!-- pied-page: 546 -->
 
 En ce qui concerne l’ajout, à l’article 1833 susmentionné, du principe d’une « prise en considération des enjeux sociaux et environnementaux » de l’activité d’une société lors de sa gestion, précisé dans les modifications opérées dans le code de commerce, l’impact juridique devrait être limité : l’obligation d’une prise en considération correspond en effet à une obligation de moyens devant être observée à l’occasion des décisions de gestion. En tant que principe devant guider la gestion de la société, elle oblige le dirigeant à examiner en amont d’une décision de gestion donnée, les effets éventuels de celle-ci en matière sociale et environnementale. La substance de cette prise en considération n’est en outre pas précisée, ni dans la nature des actes à accomplir ni dans leurs modalités. De la même manière que l’intérêt social qu’elle sert, cette prise en considération devra naturellement être adaptée à chaque société, notamment en fonction de sa taille et de son activité.
 
@@ -20308,7 +19764,6 @@ Au regard des textes sur la responsabilité des dirigeants, la recherche d’une
 -une violation des dispositions législatives ou réglementaires. L’obligation de prendre en considération les enjeux sociaux et environnementaux résultant de la nouvelle rédaction de l’article 1833 du code civil et de ses corollaires dans le code de commerce, sa méconnaissance pourrait donc fonder une action en responsabilité à l’encontre du dirigeant ; - une violation des statuts. Certains enjeux sociaux et environnementaux pourraient – car la nouvelle rédaction ne l’interdit pas – être inscrits dans les statuts en tant que principes de gestion. Avec certains enjeux explicitement identifiés, toute méconnaissance de ces principes de gestion permettrait de caractériser une faute et donnerait potentiellement prise à une action en responsabilité ; - une faute commise dans la gestion. Le nouvel article 1833 impose de prendre en considération les enjeux sociaux et environnementaux dans la gestion de la société (« la société est gérée […] en prenant en considération… »). Or la faute de gestion obéit à un régime bien circonscrit par la jurisprudence. Il s’agit de tout acte qui contrevient à l’intérêt de la société en tant que personne morale autonome. Cette règle ne devrait pas être remise en cause par la nouvelle rédaction qui consacre le principe selon lequel la gestion doit se faire dans « l’intérêt social ». La prise en considération des enjeux sociaux et environnementaux pourrait être analysée comme principe de bonne gestion. Cela ne revient toutefois pas à élargir l’intérêt social pour y inclure des intérêts d’autres parties prenantes extérieures à la société, qui peuvent trouver un avantage à ce que la société  poursuive des objectifs d’ordre social et environnemental distincts de la recherche du profit. Il importe de souligner à cet égard que la rédaction de l’article 1833 est à même de résoudre une difficulté résultant d’une éventuelle contradiction entre l’intérêt social et certains enjeux sociaux et environnementaux. Pour tout acte de gestion, elle affirme en effet la primauté du respect de l’intérêt social ; les enjeux sociaux et environnementaux doivent quant à eux seulement être « pris en considération ». L’article 1833 dans cette nouvelle rédaction ne devrait pas être lu comme autorisant le dirigeant à se fonder sur des considérations d’ordre social ou environnemental pour prendre une décision contraire à l’intérêt social.
 
 <!-- p. 787 -->
-<!-- pied-page: 547 -->
 
 ###### Modification du code de commerce :
 
@@ -20321,7 +19776,6 @@ La raison d’être doit être bien distinguée tant de l’objet social que de 
 -raison d’être et objet social. L’objet social définit le champ des actes possibles de la société, conformément au principe de spécialité des personnes morales. Il s’agit en quelque sorte de la nature de l’activité que la société déploie pour partager un bénéfice ou profiter d’une économie. Au sens du second alinéa de l’article 1835, la « raison d’être » ne définit pas un champ d’actes possibles mais décrit un « amer » vers lequel l’activité de la société devrait tendre. Il  s’agit en ce sens non pas de la nature de l’activité de la société, mais d’une ambition que les fondateurs de la société proposent de poursuivre. - raison d’être et intérêt social. L’intérêt social est l’intérêt de la société, en tant que personne morale, dans ses aspects patrimoniaux. Il correspond à l’intérêt pour la société à avoir une viabilité économique, du moins à conserver une aptitude pérenne à fonctionner normalement et à ne pas faire faillite. C’est ainsi que la jurisprudence l’emploie comme critère pour apprécier divers mécanismes en droit des sociétés : nomination d’un administrateur provisoire, responsabilité du dirigeant pour faute de gestion, justes motifs de la révocation d’un dirigeant, etc.. Tandis que l’intérêt social est une composante essentielle de la société, la raison d’être en est une composante facultative. Si l’intérêt social est l’intérêt principal de la société, la raison d’être en est l’intérêt accessoire, éventuellement non patrimonial, qui ne contredit pas l’intérêt social mais que l’activité de la société doit contribuer à satisfaire.
 
 <!-- p. 788 -->
-<!-- pied-page: 548 -->
 
 Les conséquences du non-respect de la « raison d’être » se situent en premier lieu dans les relations entre le dirigeant et les associés. Etant inscrite dans les statuts, la raison d’être émane de la volonté de ceux-ci et la méconnaissance de la « raison d’être » devrait aboutir à une décision de sanction émanant des associés. Les associés pourraient décider de sanctionner le dirigeant qui ne respectant pas la raison d’être de la société, ne respecterait donc pas ses statuts. La sanction des violations les plus graves pourrait consister en sa révocation.
 
@@ -20336,14 +19790,11 @@ Aux côtés de la société civile de droit commun, figurent notamment la socié
 Les sociétés commerciales présentent plusieurs modèles: la société en nom collectif (SNC), la société en commandite simple (SCS), la société à responsabilité limitée (SARL ou EURL lorsqu’elle ne comporte qu’un associé), la société anonyme (SA) qui peut être de type moniste (SA à conseil d’administration) ou dualiste (SA à directoire et conseil de surveillance), la société par actions simplifiée (SAS ou SASU lorsqu’elle ne comporte qu’un associé), la société en commandite par actions (SCS). On distingue au sein de ces différents modèles deux catégories de sociétés : les sociétés par actions [SA, SCA, SAS et les Sociétés européennes (qui sont le fruit de la transformation d’une SA] et les sociétés dont le capital est composé de parts sociales (SARL, SNC, SCS).
 
 <!-- p. 789 -->
-<!-- pied-page: 549 -->
 
 Le tableau suivant fournit quelques indications sur le nombre de sociétés impactées par la modification envisagée
 
-##### Nombre et principales caractéristiques des sociétés françaises par forme juridique394
-
 <!-- tableau id=p789-t157 pages=789 -->
-Nombre et principales caractéristiques des sociétés françaises par forme juridique394
+- **Titre** : Nombre et principales caractéristiques des sociétés françaises par forme juridique394
 
 |  | Type de société | Type de société |  |  | Principales caractéristiques |  | Nombre |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20361,7 +19812,6 @@ Nombre et principales caractéristiques des sociétés françaises par forme jur
 [^396]: 396 Peuvent être citée les sociétés civiles à objet immobilier (sociétés civiles immobilières de location, sociétés civiles de placement immobilier (SCPI), sociétés civiles d’attribution, sociétés civiles de construction vente, sociétés de pluri-propriété), les sociétés civiles de portefeuille, les sociétés à objet professionnel (les sociétés civiles professionnelles, les sociétés civiles de moyens, les sociétés pluri-professionnelles, les sociétés civiles et groupements agricoles (dont les groupements agricoles d’exploitation en commun (GAEC), les groupements fonciers agricoles (GFA), les groupements forestiers, les groupements pastoraux, les sociétés civiles d’exploitation agricole (SCEA) les exploitations agricoles à responsabilité limitée (EARL), les groupements fonciers ruraux (GFR), les sociétés d’épargne forestière (SEF)).
 
 <!-- p. 790 -->
-<!-- pied-page: 550 -->
 
 <!-- tableau id=p790-t073 pages=790 -->
 |  |  | (SAS ou SASU). › La société européenne (SE). | contrepartie, ses titres ne peuvent être cotés. › Elle comporte de nombreux emprunts à la SA et quelques-uns à la SAS et à la SARL. | < 50 |
@@ -20378,14 +19828,12 @@ Nombre et principales caractéristiques des sociétés françaises par forme jur
 Aucun impact direct sur les personnes en situation de handicap, sur l’égalité entre les femmes et les hommes sur la jeunesse n’est prévu, hormis les effets bénéfiques que pourraient avoir une gestion respectueuse d’objectifs sociaux dans la réalisation de l’activité des sociétés.
 
 <!-- p. 791 -->
-<!-- pied-page: 551 -->
 
 ##### 3.4. IMPACTS ENVIRONNEMENTAUX
 
 L’impact environnemental est anticipé comme positif dans l’ensemble, au travers d’un meilleur respect des enjeux environnementaux lors de la prise de décision de gestion dans les sociétés, et par la fixation anticipée d’objectifs environnementaux.
 
 <!-- p. 792 -->
-<!-- pied-page: 552 -->
 
 ### Article 62 relatif aux administrateurs salariés
 
@@ -20404,7 +19852,6 @@ Le dispositif de représentation des salariés dans les organes d’administrati
 L’ancien comité d’entreprise (devenu comité social et économique) a bénéficié, dès la loi n° 82-915 du 28 octobre 1982 relative au développement des institutions représentatives du personnel (dite « loi Auroux »), d’une représentation obligatoire au conseil d’administration ou de surveillance. Une délégation du comité d'entreprise assiste, avec voix consultative, à toutes les séances du conseil d’administration ou du conseil de surveillance (CS) selon le cas (article L. 2323-62 du code du travail), dans toutes les SA, SCA, ou toute société dotée statutairement d’un tel organe. Les représentants délégués ont le droit, dans l’exercice de leur mission, d’accéder aux mêmes documents que ceux adressés ou remis aux membres de ces instances. S’ils ne participent pas au vote, ils peuvent prendre la parole et exprimer un avis sur tout sujet évoqué. Ils peuvent également soumettre les vœux du comité au conseil d'administration ou de surveillance, lequel doit donner un avis motivé sur ces vœux (article L. 2323-63, al. 2 du code du travail).
 
 <!-- p. 793 -->
-<!-- pied-page: 553 -->
 
 La loi n° 2001-420 du 15 mai 2001 relative aux nouvelles régulations économiques a pour la première fois ouvert la possibilité de désigner des administrateurs représentants les salariés dans les organes d’administration avec voix délibérative (article L. 225-27 du code de commerce). Le nombre de ces administrateurs ne peut être supérieur à quatre dans les sociétés cotées et à cinq dans les sociétés non cotées, ni excéder le tiers du nombre des autres administrateurs. Il convient de noter que la représentation des actionnaires salariés dans les organes dirigeants des sociétés est également prévue dans le droit. En effet, la loi n° 2001-152 du 19 février 2001 relative à l'épargne salariale a rendu obligatoire la présence de représentants des salariés actionnaires au sein des organes de gestion des sociétés cotées à la condition que l’ensemble des salariés détiennent plus de 3 % du capital de la société (article L. 225-23 du code de commerce pour les sociétés monistes et L. 223-71 pour les sociétés duales).
 
@@ -20415,7 +19862,6 @@ Le dispositif a été renforcé par la loi n° 2015-994 du 17 août 2015 relativ
 Cette loi prévoit, concernant les administrateurs salariés, une désignation obligatoire dans les sociétés qui emploient, à la clôture de deux exercices consécutifs, au moins mille salariés permanents dans la société et ses filiales, directes ou indirectes, dont le siège social est fixé sur le territoire français, ou au moins cinq mille salariés permanents dans la société et ses filiales, directes ou indirectes, dont le siège social est fixé sur le territoire français et à l'étranger.
 
 <!-- p. 794 -->
-<!-- pied-page: 554 -->
 
 Le dispositif prévoit des exemptions. Sauf lorsqu'elle est soumise à l'obligation de mettre en place un comité d'entreprise, une société dont l'activité principale est d'acquérir et de gérer des filiales et des participations peut ne pas prévoir la désignation d’administrateurs salariés si elle détient une ou plusieurs filiales remplissant les conditions et appliquant l'obligation. En outre, une société n'est pas soumise à l'obligation dès lors qu'elle est la filiale, directe ou indirecte, d'une société elle-même soumise à cette obligation.
 
@@ -20436,7 +19882,6 @@ Tout salarié peut demander au président du tribunal statuant en référé d'en
 La loi Rebsamen visait également à apporter aux administrateurs salariés les garanties pour exercer leur mandat dans les meilleures conditions. Les administrateurs des salariés peuvent bénéficier d’une formation d’au moins 20 heures adaptée à l'exercice de leur mandat, à la charge de la société, en application de l’article L. 225-30-2 du code de commerce. Ils disposent également du temps nécessaire à la préparation des réunions du conseil d’administration ou du conseil de surveillance, fixé à 15 heures en application de l’article L. 225-30-1 du code précité.
 
 <!-- p. 795 -->
-<!-- pied-page: 555 -->
 
 La loi du 17 août 2015 précitée avait prévu une entrée en vigueur différée des dispositions relatives à l'élection ou la désignation des représentants des salariés397. L'assemblée générale portant les modifications statutaires nécessaires à l'élection ou la désignation des représentants des salariés devait intervenir :
 
@@ -20457,7 +19902,6 @@ Aucun bilan d’application des dispositions relatives à l’administrateur sal
 [^399]: 399 Par contraste, avant l’adoption de la loi de 2015, n’étaient concernés, sur la base des effectifs français que 93 groupes employant plus de 5 000 personnes en France et dont la tête de groupe emploie plus de 50 salariés en France.
 
 <!-- p. 796 -->
-<!-- pied-page: 556 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -20484,7 +19928,6 @@ La codétermination de la gouvernance des entreprises est obligatoire, sous cond
 [^401]: 401 Lois sur la participation par tiers de 2004 (Drittelbeteiligungsgesetz), la loi sur la cogestion de 1976 (Mitbestimmungsgesetz) et lois sur la cogestion de 1951 et 1956 spécifiques à l’industrie du charbon et de l’acier (respectivement Montan-Mitbestimmungsgesetz et Montan-Mitbestimmungsergänzungsgesetz).
 
 <!-- p. 797 -->
-<!-- pied-page: 557 -->
 
 - dans les sociétés de 500 à 2 000 salariés, le tiers du conseil de surveillance doit être composé de représentants des salariés (codétermination au tiers).
 
@@ -20501,7 +19944,6 @@ Le droit néerlandais prévoit également la participation des salariés aux org
 [^402]: 402 Instaurés en 1950, leur champ d'action et leurs pouvoirs ont progressivement été élargis, l'essentiel du cadre juridique les régissant étant fixé par la loi sur les comités d'entreprise de 1979.
 
 <!-- p. 798 -->
-<!-- pied-page: 558 -->
 
 ##### L’exception britannique : une faible représentation dans la vie interne et la gouvernance de l’entreprise
 
@@ -20514,7 +19956,6 @@ Les syndicats demeurent le principal moyen de représentation des salariés. Tou
 Dans les faits, la procédure juridique n’est que peu employée et les employeurs reconnaissent les syndicats et mettent en place des organes de concertation en fonction de la force de représentation (et donc de blocage) des syndicats en présence.
 
 <!-- p. 799 -->
-<!-- pied-page: 559 -->
 
 ##### 1.2.2 La représentation des salariés dans la gouvernance des entreprises en Europe
 
@@ -20528,17 +19969,15 @@ Comme le montre le tableau ci-dessous, trois groupes d’États doivent être di
 
 Par ailleurs, les cadres juridiques existants en Europe sont très hétérogènes. Ils se distinguent suivant les seuils applicables aux sociétés visées, le nombre de représentants salariés autorisé et le mécanisme de désignation.
 
-##### Représentation des salariés dans les organes d’administration ou de surveillance (2015)
-
 <!-- tableau id=p799-t267 pages=799 -->
-Représentation des salariés dans les organes d’administration ou de surveillance (2015)
+- **Titre** : Représentation des salariés dans les organes d’administration ou de surveillance (2015)
 
 | Droit de représentation reconnu dans les sociétés publiques et privées | Droit de représentation limité aux seules sociétés publiques ou récemment privatisées) | Aucun droit reconnu |
 | --- | --- | --- |
 | Autriche, Croatie, Allemagne, Danemark, Finlande, France, Hongrie, Luxembourg, Pays-Bas, Norvège, Suède, Slovénie, Slovaquie | République tchèque, Espagne, Grèce, Irlande, Pologne, Portugal | Belgique, Bulgarie, Chypre, Estonie, Islande, Italie, Lettonie, Liechtenstein, Lituanie, Malte, Roumanie, Royaume-Uni403 |
-<!-- /tableau -->
 
-Source : Aline Conchon, La voix des travailleurs dans la gouvernance d’entreprise : une perspective européenne, 2015.
+- **Source** : Aline Conchon, La voix des travailleurs dans la gouvernance d’entreprise : une perspective européenne, 2015.
+<!-- /tableau -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -20549,7 +19988,6 @@ Cette disposition donne suite à une des recommandations du rapport présenté p
 [^403]: 403 Une proposition portant sur la reconnaissance d’un tel droit a été introduite dans le programme législatif de Theresa May en vue des prochaines élections législatives de juin 2017.
 
 <!-- p. 800 -->
-<!-- pied-page: 560 -->
 
 Les auteurs de ce rapport observent que :
 
@@ -20576,7 +20014,6 @@ Option 2 : étendre l’obligation de désignation obligatoire des administrateu
 Option 3 : étendre l’obligation de désignation obligatoire des administrateurs salariés aux sociétés de 500 salariés après évaluation de l’impact de la désignation obligatoire des administrateurs salariés.
 
 <!-- p. 801 -->
-<!-- pied-page: 561 -->
 
 ##### 3.2. OPTION RETENUE
 
@@ -20599,7 +20036,6 @@ D’après le rapport Senard-Notat, des travaux mettent en avant le rôle que pe
 Il n’existe pas à ce jour de position établie de la recherche académique scientifique à propos de l’impact des administrateurs salariés sur la performance des entreprises. Il convient tout d’abord de signaler la relative rareté de la recherche en la matière, le monde anglo-saxon, grand pourvoyeur d’articles en matière d’impact économique de la gouvernance d’entreprise, ne connaissant pas ce phénomène tandis que la recherche académique allemande s’attache principalement à étudier la codétermination au sens national, principe proprement allemand.
 
 <!-- p. 802 -->
-<!-- pied-page: 562 -->
 
 Le rapport Senard-Notat cite néanmoins une étude anglo-saxonne mettant en lumière l’impact positif de la codétermination sur l’innovation, en mesurant le nombre de brevets déposes, avant et après la réforme allemande de 1976 (Kornelius Kraft, Jorg Stank & Ralf Dewenter, "Co-determination and innovation", Cambridge Journal of Economics, 35(1), january 2011, pp.145-172).
 
@@ -20620,7 +20056,6 @@ Tout salarié pourrait demander au président du tribunal statuant en référé 
 Cette mesure devrait renforcer l’implication des salariés dans l’administration des sociétés anonymes et les sociétés en commandite par action.
 
 <!-- p. 803 -->
-<!-- pied-page: 563 -->
 
 ##### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -20641,7 +20076,6 @@ Les dispositions relatives aux administrateurs salariés dans les mutuelles entr
 La disposition envisagée serait applicable sur le territoire national.
 
 <!-- p. 804 -->
-<!-- pied-page: 564 -->
 
 ## CHAPITRE IV : DIVERSES DISPOSITIONS D’ADAPTATION AU DROIT DE L’UNION EUROPÉENNE, DISPOSITIONS
 
@@ -20674,7 +20108,6 @@ III.-L' article 25 de la loi du 4 août 2008 susvisée est abrogé à compter du
 [^404]: 404 Il résulte de l’article 3 de l’ordonnance n°2014-697 du 26 juin 2014 relative au développement de la facturation électronique que :
 
 <!-- p. 805 -->
-<!-- pied-page: 565 -->
 
 établissements publics nationaux et locaux) et plus de 80 000 fournisseurs (dont 80 % sont des petites et moyennes entreprises - PME).
 
@@ -20703,7 +20136,6 @@ S’agissant d’une directive, la France est dans l’obligation de prendre les
 [^409]: 409 Voir à sujet : Décision d'exécution (UE) 2017/1870 de la commission du 16 octobre 2017concernant la publication de la référence de la norme européenne sur la facturation électronique et de la liste des syntaxes en vertu de la directive 2014/55/ue du parlement européen et du conseil
 
 <!-- p. 806 -->
-<!-- pied-page: 566 -->
 
 La transposition de la directive facturation électronique, en ce qu’elle implique d’une part, l’obligation de recevoir des factures électroniques dans un format européen notamment à la charge des collectivités territoriales et d’acheteurs non public et d’autre part, de moderniser et simplifier, en conséquence, le dispositif national issu de l’ordonnance du 26 juin 2014, nécessite l’intervention du législateur.
 
@@ -20726,7 +20158,6 @@ Par ailleurs, la mise en place d’un format européen de facture permettra aux 
 [^413]: 413 Voir à ce sujet : Décision d'exécution (UE) 2017/1870 de la commission du 16 octobre 2017concernant la publication de la référence de la norme européenne sur la facturation électronique et de la liste des syntaxes en vertu de la directive 2014/55/ue du parlement européen et du conseil
 
 <!-- p. 807 -->
-<!-- pied-page: 567 -->
 
 ##### 3. OPTION POSSIBLE ET DISPOSITIF RETENU
 
@@ -20743,7 +20174,6 @@ Les différents impacts – sociaux, économiques et financiers, – seront dév
 Compte tenu de la technicité des dispositions législatives devant être modifiées lesquelles devront pouvoir être intégrées au futur code de la commande publique, un délai de six mois est prévu pour prendre l’ordonnance puis, à compter de sa publication, de trois mois pour déposer devant le Parlement un projet de loi de ratification.
 
 <!-- p. 808 -->
-<!-- pied-page: 568 -->
 
 ### Article 64 relatif à l’insolvabilité
 
@@ -20770,7 +20200,6 @@ Les négociations sur la proposition de directive ont commencé au Conseil en ja
 1.2.1 Les règles en matière d’insolvabilité diffèrent d’un État membre de l’Union européenne à l’autre, tant du point de vue de l’éventail des procédures ouvertes aux débiteurs en difficulté, que du point de vue des objectifs assignés à ces procédures.
 
 <!-- p. 809 -->
-<!-- pied-page: 569 -->
 
 La principale innovation de la proposition de directive est l’instauration d’un cadre de restructuration préventive inspiré du droit français mais également du droit américain414 et du droit allemand, permettant de favoriser le sauvetage des entreprises viables. La directive prévoit également de mieux prendre en compte les intérêts des différents créanciers pour l’organisation en classes de créanciers dans le cadre de la consultation sur le projet de plan de restructuration.
 
@@ -20789,7 +20218,6 @@ Les règles nationales qui offrent aux entrepreneurs une seconde chance en leur 
 [^415]: 415 Les éléments de droit comparé sont issus de l’étude de droit comparé « Study on a new approcah to business failure and insolvency » réalisée par l’université de Leeds à la demande de la Commission européenne, et de l’étude d’impact de la proposition de directive « insolvabilité » réalisée par la Commission européenne. Ces documents sont disponibles sur le site de la Commission : https://ec.europa.eu/info/strategy/justice-and-fundamental-rights/civil-justice/civil-and-commercial-law/insolvency-proceedings_en
 
 <!-- p. 810 -->
-<!-- pied-page: 570 -->
 
 Les Etats membres dans lesquels une remise totale des dettes est possible sont : la Belgique, la République tchèque, Chypre, Estonie, France, la Grèce, l’Irlande, le Luxembourg, la Roumanie, la Slovénie et le Royaume-Uni.
 
@@ -20812,7 +20240,6 @@ La plupart des Etats membres ne disposent pas de tribunaux spécialisés pour le
 Les praticiens de l’insolvabilité, expression issue du règlement (UE) n°2015/848 du 20 mai 2015 relatif aux procédures d’insolvabilité, désignent des professionnels divers au sein de l’Union européenne. Dans la majorité des Etats membres, à la différence de la France, les praticiens de l’insolvabilité ne constituent pas une profession règlementée séparée. En Allemagne, ces missions sont exercées par des avocats et des experts-comptables qui doivent justifier, devant les juges, du suivi de formation spécialisée et de leur expérience. La situation est similaire en Italie et au Luxembourg. Certains Etats membres ont, en outre, établi une réglementation spécifique à l’exercice de la profession : la Roumanie, le Portugal, le Royaume-Uni, l’Irlande et Chypre.
 
 <!-- p. 811 -->
-<!-- pied-page: 571 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -20835,7 +20262,6 @@ Un défaut de transposition de la directive « insolvabilité » conduirait la F
 C’est pourquoi le Gouvernement a jugé nécessaire d’opérer cette transposition par ordonnance ; ce qui permettra de transposer la directive dès son adoption et de s’assurer du respect par la France de ses engagements européens ; étant entendu que le recours aux ordonnances est usuel non seulement pour les transpositions de directive, mais également pour l’adoption de dispositions de nature législative dans la matière très technique du droit des entreprises en difficulté416.
 
 <!-- p. 812 -->
-<!-- pied-page: 572 -->
 
 ##### 3.2. MISE EN COHÉRENCE DU REDRESSEMENT JUDICIAIRE
 
@@ -20860,7 +20286,6 @@ En ce qui concerne les impacts juridiques, il peut être indiqué à ce stade qu
 [^417]: 417 cf tableau ci-dessous.
 
 <!-- p. 813 -->
-<!-- pied-page: 573 -->
 
 Le droit français prévoit que le débiteur qui fait l’objet d’une clôture de liquidation judiciaire pour insuffisance d’actif bénéficie de la règle de la non-reprise des poursuites. Cette règle lui permet, sauf exceptions (ex : fraude), de ne pas avoir à acquitter les dettes non réglées et en conséquence de pouvoir prendre un nouveau départ professionnel. Cependant, aucun délai maximal n’est prévu pour pouvoir bénéficier de ce nouveau départ.
 
@@ -20887,7 +20312,6 @@ La réforme pourrait notamment comporter les modifications suivantes dans la par
 <!-- /tableau -->
 
 <!-- p. 814 -->
-<!-- pied-page: 574 -->
 
 ##### 5. CONSULTATION MENÉE ET JUSTIFICATION DU DÉLAI D’HABILITATION
 
@@ -20900,7 +20324,6 @@ Lors de consultation en ligne « PACTE » sur le site du ministère de l’écon
 L’habilitation à légiférer par ordonnance est sollicitée pour 24 mois afin de permettre aux négociations de la proposition de directive d’aboutir et pour permettre des consultations de toutes les parties prenantes.
 
 <!-- p. 815 -->
-<!-- pied-page: 575 -->
 
 ### Article 65 relatif à la transposition de la directive 2014/50/UE du Parlement européen et du Conseil du 16 avril 2014 relative aux prescriptions minimales visant à accroître la mobilité des travailleurs entre les États membres
 
@@ -20921,7 +20344,6 @@ Sont également exclus du champ d’application de la directive :
 [^418]: 418 Pour autant, les travaux de transposition devraient conduire à réserver aux affiliés des régimes couverts par la directive des droits identiques, en termes de portabilité, qu’ils effectuent ou non une mobilité professionnelle en France ou dans un autre Etat membre de l’Union européenne.
 
 <!-- p. 816 -->
-<!-- pied-page: 576 -->
 
 -les régimes de retraite supplémentaire soumis à des mesures de protection ou de redressement judiciaire impliquant des interventions administratives, pendant le délai de ces interventions ; - les régimes de garantie en cas d’insolvabilité, les régimes de compensation, les fonds nationaux de réserve pour les retraites ; - les périodes d’emploi accomplies avant la transposition de la directive.
 
@@ -20942,7 +20364,6 @@ Les contrats régis par l’article L. 137-11 du code de la sécurité sociale, 
 Ces contrats présentent un régime fiscal spécifique :
 
 <!-- p. 817 -->
-<!-- pied-page: 577 -->
 
 -à l’entrée, les versements de l’employeur sont déductibles de l’impôt sur les sociétés en application des dispositions générales de l’article 39 du code général des impôts. Ces versements ne sont pas assujettis à l’impôt sur le revenu des salariés bénéficiaires de ces dispositifs ; - à la sortie, les rentes viagères versées sont soumises au régime des rentes viagères à titre gratuit, c’est-à-dire assujetties à l’impôt sur le revenu des bénéficiaires après un abattement de 10%.
 
@@ -20963,7 +20384,6 @@ L’article 229 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l'act
 Enfin, l’article 111 de la loi n°2010-1330 du 9 novembre 2010 portant réforme des retraites a conditionné la mise en place d’un contrat régi par l’article L 137-11 du code de la sécurité sociale « article 39 » à l’existence préalable d’un PERCO ou d’un régime de retraite supplémentaire ouvert à tous les travailleurs de l’entreprise.
 
 <!-- p. 818 -->
-<!-- pied-page: 578 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -20986,7 +20406,6 @@ Dans cette perspective, ces mesures viseront notamment :
 En outre, ces mesures viseront à déterminer des plafonds d’acquisition des droits à retraite supplémentaire, ainsi que la possibilité/l’obligation de subordonner l’acquisition de ces droits au respect de conditions liées aux performances des bénéficiaires, permettant de bénéficier du régime fiscal et social prévu par l’alinéa précédent.
 
 <!-- p. 819 -->
-<!-- pied-page: 579 -->
 
 Seront également précisées les conditions dans lesquelles la mise en place de ces régimes doit être subordonnée à l’existence ou à la mise en place préalable, dans l’entreprise, d’un régime de retraite bénéficiant à l’ensemble des salariés.
 
@@ -21009,14 +20428,12 @@ L’analyse complète des impacts interviendra lors de l’évaluation préalabl
 [^420]: 420 Source : DREES
 
 <!-- p. 820 -->
-<!-- pied-page: 580 -->
 
 ##### 5. JUSTIFICATION DU DÉLAI D’HABILITATION
 
 Le projet de loi prévoit un délai d’habilitation de 12 mois tenant compte des travaux techniques à mener pour transposer cette directive (analyse des impacts juridiques, économiques, prudentiels et comptables, consultation des acteurs concernés, rédaction des dispositions), parallèlement aux travaux qui seront engagés dans le cadre de la réforme de l’épargne retraite.
 
 <!-- p. 821 -->
-<!-- pied-page: 581 -->
 
 ### Article 66 relatif à la transposition de la directive (UE) 2017/828 du 17 mai 2017 sur les droits des actionnaires
 
@@ -21035,7 +20452,6 @@ D’une part, la loi n° 2003-706 du 1er août 2003 de sécurité financière av
 D’autre part, la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte (article 173, VI) demande à ce que les sociétés de gestion, mais également d’autres investisseurs (assurances, notamment) « mentionnent (…) une information sur les modalités de prise en compte dans leur politique d'investissement des critères relatifs au respect d'objectifs sociaux, environnementaux et de qualité de gouvernance et sur les moyens mis en œuvre pour contribuer à la transition énergétique et écologique. Ils précisent la nature de ces critères et la façon dont ils les appliquent, selon une présentation type fixée par décret. Ils indiquent comment ils exercent les droits de vote attachés aux instruments financiers résultant de ces choix. » (article L. 533-22-1 du code monétaire et financier). Concernant davantage d’acteurs que la directive, ces dispositions sont toutefois plus limitées dans leur contenu en ce qu’elles apparaissent strictement orientées dans une optique de responsabilité sociétale des entreprises (RSE)421.
 
 <!-- p. 822 -->
-<!-- pied-page: 582 -->
 
 Le droit français connait ainsi deux dispositifs distincts dont les dispositions recoupent en partie les obligations introduites par la directive en matière d’engagement actionnarial. Le premier, relatif à la politique de vote, concerne un nombre d’entités plus réduit – uniquement les sociétés de gestion – tout en présentant, sur la seule partie de la politique de vote, un détail d’information parfois plus dense ; le second, qui couvre davantage d’entités que la directive, porte sur des obligations d’investissement et de vote, mais d’un point de vue moins général qui est celui de la RSE.
 
@@ -21048,7 +20464,6 @@ La politique d’engagement actionnarial introduite par la directive consiste à
 [^421]: 421 RSE : Ensemble des pratiques mises en place par les entreprises dans le but de respecter les principes du développement durable (social, environnemental et économique)
 
 <!-- p. 823 -->
-<!-- pied-page: 583 -->
 
 ##### 1.2. SUR LA TRANSPARENCE DES INVESTISSEURS INSTITUTIONNELS
 
@@ -21069,7 +20484,6 @@ Il n’existe pas en droit français de disposition équivalente imposant une te
 La crise financière a montré que le contrôle des actionnaires ne fonctionnait pas de manière adéquate dans le secteur financier. Plutôt que de freiner la prise de risque à court terme des gestionnaires, les actionnaires l’encourageaient souvent. L’actionnariat des sociétés cotées n’est en général pas fondamentalement différent de celui des établissements financiers, et il apparaît clairement que les investisseurs institutionnels et les gestionnaires d’actifs n’exercent pas assez de suivi et ne s’engagent pas assez à l’égard des entreprises détenues. Le récent rapport Sénart Notat422 notait ainsi que « la durée de détention moyenne des actions cotées à la Bourse de New York, hors trading à haute fréquence, atteindrait même 11 mois ». Il dresse le constat que les investisseurs et gestionnaires ne se focalisent pas assez sur les performances à long terme des entreprises, mais plutôt sur les fluctuations du cours des actions et la structure des indices du marché des capitaux, ce qui peut conduire à un rendement qui ne soit pas optimal pour les bénéficiaires finals et met une pression à court terme sur les entreprises.
 
 <!-- p. 824 -->
-<!-- pied-page: 584 -->
 
 Ce court-termisme semble trouver son origine dans un décalage des intérêts entre les propriétaires et les gestionnaires d’actifs. Les grands propriétaires d’actifs, tels que les fonds de pension et les assureurs, ont des intérêts à long terme étant donné que leurs engagements sont à long terme. Toutefois, pour la sélection et l’évaluation des gestionnaires d’actifs, ils se fondent souvent sur des critères de référence, tels que les indices de marché, et les performances des gestionnaires d’actifs sont souvent évaluées sur une base trimestrielle. En cas de sous-performance, le gestionnaire d’actifs peut perdre son mandat. En conséquence, la principale préoccupation de nombreux gestionnaires d’actifs est devenue leur performance à court terme par rapport à un critère de référence ou à d’autres gestionnaires d’actifs, alors que l’intérêt des bénéficiaires réside dans les performances absolues à long terme de l’investissement. Les incitations à court terme tendent à faire négliger l’investissement basé sur les fondamentaux et les perspectives à plus long terme et la création de valeur à long terme grâce à l’engagement des actionnaires, et entraînent une pression à court terme sur les entreprises, décourageant ainsi les investissements permettant d’accroître la compétitivité.
 
@@ -21084,16 +20498,13 @@ Le présent projet d’article permet de transposer ces dispositions en droit fr
 [^422]: 422 « L’entreprise, objet d’intérêt collectif », 9 mars 2018.
 
 <!-- p. 825 -->
-<!-- pied-page: 585 -->
 
 ##### 3 OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
 ##### 3.1 APPLICATION TERRITORIALE DES DISPOSITIONS
 
-###### Comparaison entre le dispositif français et les dispositions de la directive
-
 <!-- tableau id=p825-t146 pages=825 -->
-Comparaison entre le dispositif français et les dispositions de la directive
+- **Titre** : Comparaison entre le dispositif français et les dispositions de la directive
 
 |  | Droit français | Disposition de la directive | Commentaire |
 | --- | --- | --- | --- |
@@ -21106,10 +20517,8 @@ La directive n’offre pas d’option de transposition en ce qui concerne son ch
 
 ##### 3.2.1 Les entités concernées par le dispositif
 
-###### Comparaison entre le dispositif français et les dispositions de la directive
-
 <!-- tableau id=p825-t548 pages=825 -->
-Comparaison entre le dispositif français et les dispositions de la directive
+- **Titre** : Comparaison entre le dispositif français et les dispositions de la directive
 
 |  | Droit français | Disposition | Commenta |
 | --- | --- | --- | --- |
@@ -21117,7 +20526,6 @@ Comparaison entre le dispositif français et les dispositions de la directive
 <!-- /tableau -->
 
 <!-- p. 826 -->
-<!-- pied-page: 586 -->
 
 <!-- tableau id=p826-t073 pages=826 -->
 |  |  | vote » (RGAMF) |  |  |  |
@@ -21130,7 +20538,6 @@ Comparaison entre le dispositif français et les dispositions de la directive
 [^424]: 424 Étant compris « a) les organismes de placement collectif en valeurs mobilières (OPCVM) au sens de l’article 1er, paragraphe 2, de la directive 2009/65/CE du Parlement européen et du Conseil (*); b) les organismes de placement collectif au sens de l’article 4, paragraphe 1, point a), de la directive 2011/61/UE du Parlement européen et du Conseil (**); c) les sociétés coopératives. (Art. 1er 6. c) 3 bis).
 
 <!-- p. 827 -->
-<!-- pied-page: 587 -->
 
 <!-- tableau id=p827-t073 pages=827 -->
 |  |  |  | gérant le régime public de retraite additionnel obligatoire et - la Caisse nationale de retraites des agents des collectivités locales |  |  | étendu, et ne se limite pas aux entités qui investissent dans des actions cotées. |
@@ -21141,7 +20548,6 @@ Comparaison entre le dispositif français et les dispositions de la directive
 <!-- /tableau -->
 
 <!-- p. 828 -->
-<!-- pied-page: 588 -->
 
 <!-- tableau id=p828-t073 pages=828 -->
 |  |  | l’article 5 de ladite directive; |
@@ -21159,7 +20565,6 @@ La directive n’offre pas d’option de transposition en ce qui concerne son ch
 [^425]: 425 «société de gestion», une société dont l’activité habituelle est la gestion d’OPCVM prenant la forme de fonds communs de placement ou de sociétés d’investissement (gestion collective de portefeuille d’OPCVM);
 
 <!-- p. 829 -->
-<!-- pied-page: 589 -->
 
 <!-- tableau id=p829-t073 pages=829 -->
 |  |  | Droit français › « Politiq ue de vote » | Droit français › « Art. 173, VI » | Directive 2017-828 | Commenta ire |
@@ -21169,7 +20574,6 @@ La directive n’offre pas d’option de transposition en ce qui concerne son ch
 <!-- /tableau -->
 
 <!-- p. 830 -->
-<!-- pied-page: 590 -->
 
 - présentation des politiques d'engagement menées auprès des émetteurs ;
 
@@ -21192,7 +20596,6 @@ b) Annuellement, les sociétés concernées rendent publiques les informations
 -sur la manière dont leur politique d’engagement a été mise en œuvre, - une description générale de leur comportement de vote, - une explication des votes les plus importants et - le recours à des services de conseillers en vote. - la manière dont ont été exprimés leurs votes. (peut exclure les votes qui sont insignifiants en raison de l’objet du vote ou de la taille de la
 
 <!-- p. 831 -->
-<!-- pied-page: 591 -->
 
 <!-- tableau id=p831-t073 pages=831 -->
 | Publicité des informatio ns | Le RG AMF prévoit qu’un rapport annuel doit être mis en ligne et tenu à la disposition de l’AMF et de tout porteur ou actionnaire, et au siège social. | Informations mentionnées dans le rapport annuel et mises à la disposition des souscripteurs (L. 533-22-1). | participation dans la société) › Les informations visées sont mises à disposition gratuitement sur le site internet. Les États membres peuvent prévoir que les informations sont publiées gratuitement par d’autres moyens aisément accessibles en ligne. › Lorsqu’un gestionnaire d’actifs met en œuvre la politique d’engagement, y compris en matière de vote, au nom d’un investisseur institutionnel, l’investisseur institutionnel indique l’endroit où le gestionnaire d’actifs a publié les informations sur le vote. | La mise en ligne sur le site internet devra être intégrée dans le code de commerce sur le périmètre des informations prévu par la directive. |
@@ -21201,7 +20604,6 @@ b) Annuellement, les sociétés concernées rendent publiques les informations
 <!-- /tableau -->
 
 <!-- p. 832 -->
-<!-- pied-page: 592 -->
 
 point b), et l’article 14, paragraphe 1, point d), de la directive 2009/65/CE et les modalités d’application pertinentes, et l’article 23 de la directive 2014/65/UE s’appliquent également en ce qui concerne les activités d’engagement.
 
@@ -21216,7 +20618,6 @@ En outre, la directive demande à ce que le compte-rendu annuel public de la mis
 ###### Comparaison entre le dispositif français et les dispositions de la directive
 
 <!-- p. 833 -->
-<!-- pied-page: 593 -->
 
 <!-- tableau id=p833-t073 pages=833 -->
 |  |  | Droit français | Directive 2017-828 | Commentaire |
@@ -21229,7 +20630,6 @@ En outre, la directive demande à ce que le compte-rendu annuel public de la mis
 <!-- /tableau -->
 
 <!-- p. 834 -->
-<!-- pied-page: 594 -->
 
 <!-- tableau id=p834-t073 pages=834 -->
 |  |  | la durée des engagements de l’investisseur institutionnel, notamment des engagements à long terme, et tiennent compte des performances absolues à long terme; |
@@ -21241,10 +20641,8 @@ En outre, la directive demande à ce que le compte-rendu annuel public de la mis
 
 ##### 3.4 PUBLICITÉ DES MESURES
 
-###### Comparaison entre le dispositif français et les dispositions de la directive
-
 <!-- tableau id=p834-t429 pages=834 -->
-Comparaison entre le dispositif français et les dispositions de la directive
+- **Titre** : Comparaison entre le dispositif français et les dispositions de la directive
 
 |  | Droit français |  | Directive 2017-828 |  | Commentaire |
 | --- | --- | --- | --- | --- | --- |
@@ -21252,7 +20650,6 @@ Comparaison entre le dispositif français et les dispositions de la directive
 <!-- /tableau -->
 
 <!-- p. 835 -->
-<!-- pied-page: 595 -->
 
 <!-- tableau id=p835-t073 pages=835 -->
 |  |  | intervenue. Les États membres peuvent prévoir que ces informations sont mises à disposition gratuitement par d’autres moyens aisément accessibles en ligne. |  |
@@ -21273,7 +20670,6 @@ Droit français Directive 2017-828 Commentai
 ##### re
 
 <!-- p. 836 -->
-<!-- pied-page: 596 -->
 
 Les gestionnaires d’actifs doivent communiquer, une fois par an, à l’investisseur institutionnel avec lequel ils ont conclu les accords, la manière dont leur stratégie d’investissement et sa mise en œuvre respectent cet accord et contribuent aux performances à moyen et long terme des actifs de l’investisseur institutionnel ou du fonds.
 
@@ -21288,7 +20684,6 @@ Dispositions éparses des titre I et Ibis (FIA) di Livre III du RG AMF concernan
 Communicat ion d’informatio ns par le gestionnaire d’actif à l’investisseu r institutionne l client
 
 <!-- p. 837 -->
-<!-- pied-page: 597 -->
 
 <!-- tableau id=p837-t073 pages=837 -->
 |  |  |  |  |
@@ -21303,7 +20698,6 @@ La directive permet d’autoriser les sociétés relevant de la directive OPCVM 
 La directive permet d’exiger que, lorsque le gestionnaire d’actifs ne gère pas les actifs sur une base discrétionnaire et individualisée, les informations communiquées soient également fournies aux autres investisseurs du même fonds, au moins sur demande. Il est proposé de lever cette option de commodité.
 
 <!-- p. 838 -->
-<!-- pied-page: 598 -->
 
 ##### 4 ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -21328,7 +20722,6 @@ Il n’existe pas en droit français de disposition équivalente imposant une te
 Les impacts juridiques de cette transposition sont détaillés et commentés dans le tableau de transposition joint en annexe à la présente étude d’impact.
 
 <!-- p. 839 -->
-<!-- pied-page: 599 -->
 
 ##### 4.1.2 Articulation avec le droit international et le droit de l’Union européenne
 
@@ -21353,7 +20746,6 @@ L’Autorité des marchés financiers a été consultée à plusieurs reprises s
 Le Comité consultatif de la législation et de la réglementation financières a rendu un avis favorable sur le projet d’article (avis n°2018-16) le 15 mars 2018.
 
 <!-- p. 840 -->
-<!-- pied-page: 600 -->
 
 ##### 5.2 MODALITÉS D’APPLICATION
 
@@ -21370,7 +20762,6 @@ Les dispositions envisagées seraient également applicables en Nouvelle-Calédo
 Des textes d’application de niveau réglementaire seront nécessaires pour prévoir (i) le contenu détaillé de la politique d’engagement, (ii) le contenu de son compte rendu, (iii) le contenu de la transparence entre les gestionnaires d’actifs et les investisseurs institutionnels.
 
 <!-- p. 841 -->
-<!-- pied-page: 601 -->
 
 ### II. La transparence des conseillers en vote
 
@@ -21385,7 +20776,6 @@ Au niveau européen, l’Autorité européenne des marchés financiers a réalis
 La révision de la directive « droits des actionnaires » constitue la première incursion du législateur européen dans ce domaine. Dans les dispositions qu’il lui consacre, il s’appuie en grande partie sur l’état actuel des règles et de l’autorégulation européenne : il reprend en effet dans la directive les règles du comply or explain concernant l’application du code de bonne conduite, et introduit de la transparence sur les principaux aspects de l’activité des agences et quant à la gestion des conflits d’intérêts.
 
 <!-- p. 842 -->
-<!-- pied-page: 602 -->
 
 ##### 2 NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -21406,14 +20796,11 @@ Prises dans leur ensemble, les mesures proposées pourraient avoir une incidence
 ##### 3.1 OPTIONS ENVISAGÉES
 
 <!-- p. 843 -->
-<!-- pied-page: 603 -->
 
 ##### Champ d’application des dispositions de la directive
 
-###### Description des dispositions nouvelles
-
 <!-- tableau id=p843-t116 pages=843 -->
-Description des dispositions nouvelles
+- **Titre** : Description des dispositions nouvelles
 
 |  | Disposition de la directive |  | Commentaire |
 | --- | --- | --- | --- |
@@ -21422,7 +20809,6 @@ Description des dispositions nouvelles
 <!-- /tableau -->
 
 <!-- p. 844 -->
-<!-- pied-page: 604 -->
 
 <!-- tableau id=p844-t073 pages=844 -->
 |  | siège social dans un État membre et dont les actions sont admises à la négociation sur un marché réglementé établi ou opérant dans un État membre. |  |
@@ -21433,10 +20819,8 @@ Description des dispositions nouvelles
 
 ##### Code de conduite (art. 3 undecies, 1.)
 
-###### Description des dispositions nouvelles
-
 <!-- tableau id=p844-t462 pages=844 -->
-Description des dispositions nouvelles
+- **Titre** : Description des dispositions nouvelles
 
 |  | Dispositions de la directive |  | Commentaire |
 | --- | --- | --- | --- |
@@ -21445,7 +20829,6 @@ Description des dispositions nouvelles
 <!-- /tableau -->
 
 <!-- p. 845 -->
-<!-- pied-page: 605 -->
 
 <!-- tableau id=p845-t076 pages=845 -->
 |  |  | de leurs raisons d’agir ainsi. Lorsque les conseillers en vote appliquent un code de conduite mais qu’ils s’écartent d’une de ses recommandations, ils précisent les parties dont ils s’écartent, fournissent une | & Analysis. › Ce code a été élaboré par le Best practice principles Group, présidé par le Dr. Dirk Zetzsche, |
@@ -21471,7 +20854,6 @@ Description des dispositions nouvelles
 <!-- /tableau -->
 
 <!-- p. 846 -->
-<!-- pied-page: 606 -->
 
 <!-- tableau id=p846-t073 pages=846 -->
 |  |
@@ -21490,7 +20872,6 @@ Les informations visées dans le présent paragraphe sont mises gratuitement à 
 ###### Description des dispositions nouvelles
 
 <!-- p. 847 -->
-<!-- pied-page: 607 -->
 
 <!-- tableau id=p847-t073 pages=847 -->
 |  | Dispositions de la directive |  | Commentaire |
@@ -21519,7 +20900,6 @@ Les conseillers qui seront concernées par les règles françaises sont :
 La directive prévoit la superposition des compétences des États membres dans le cas où une agence de conseil n’y aurait ni son siège social ni son administration centrale, mais possèderait plusieurs entités, par exemple succursale, dans plusieurs États membres (dont la France). Contrairement aux succursales d’une agence qui aurait son siège ou son administration centrale dans un Etat membre, la société mère d’un pays tiers possédant plusieurs succursales dans plusieurs États membres sera soumise aux dispositions prévues selon la législation de chaque État membre concerné.
 
 <!-- p. 848 -->
-<!-- pied-page: 608 -->
 
 La directive prévoit, d’une part, une application du principe « comply or explain » au code de bonne conduite, c’est-à-dire l’obligation de l’appliquer ou d’expliquer pourquoi il ne l’est pas (ou pas complètement). Il n’existe à ce jour qu’un seul code de conduite utilisé en Europe, le Best Practice Principles for Providers of Shareholder Voting Research & Analysis. Ce code a été élaboré par le Best practice principles Group, présidé par le Dr. Dirk Zetzsche, LL.M. (Toronto), et composé des agences de conseil en vote signataires ISS, Glass Lewis, Proxinvest, Ivox GmbH, Manifest Information Services Ltd et PIRC Ltd), ainsi que sur la base de travaux de consultations.
 
@@ -21544,7 +20924,6 @@ La mise en œuvre des dispositions envisagées devrait générer une améliorati
 L’autorité des marchés financiers a été régulièrement associée à la préparation du dispositif envisagée.
 
 <!-- p. 849 -->
-<!-- pied-page: 609 -->
 
 ##### 5.2 MODALITÉS D’APPLICATION
 
@@ -21561,7 +20940,6 @@ Les dispositions envisagées seraient également applicables en Nouvelle-Calédo
 Des textes de niveau réglementaire sont nécessaires pour transposer le détail du contenu des obligations de transparence.
 
 <!-- p. 850 -->
-<!-- pied-page: 610 -->
 
 ### III. L’encadrement des transactions avec les parties liées
 
@@ -21578,7 +20956,6 @@ Les articles L. 225-38 à L. 225-42 du code de commerce applicables aux sociét�
 Aux termes de ces dispositions, une autorisation préalable du conseil d’administration est nécessaire pour les conventions intervenant entre la société et une des personnes suivantes (ou à laquelle une de ces personnes est indirectement intéressée) : le directeur général, un directeur général délégué, un administrateur, un actionnaire ayant plus de 10% des droits de vote (ou si cet actionnaire est une société, la société qui la contrôle). Une autorisation préalable est aussi requise pour les conventions entre la société et une entreprise lorsque l’un des mandataires sociaux de la société est également dirigeant de cette entreprise (propriétaire, associé indéfiniment responsable, gérant, administrateur, membre du conseil de surveillance, liste non limitative). L’autorisation du conseil d’administration doit être motivée au regard de l’intérêt de la société (article L. 225-38 du code de commerce).
 
 <!-- p. 851 -->
-<!-- pied-page: 611 -->
 
 Sont dispensées d’autorisation préalable les conventions portant sur des opérations courantes et conclues à des conditions normales, ainsi que les conventions entre une société et sa filiale détenue à 100 % (article L. 225-39 du code de commerce).
 
@@ -21599,7 +20976,6 @@ En outre, l’identification des conventions courantes et conclues à des condit
 Enfin, si les personnes directement intéressées à une convention sont exclues du vote de l’assemblée générale en vue de son approbation, aucune exclusion semblable n’est prévue pour les personnes indirectement intéressées, ce qui traduit une asymétrie dans le régime juridique. L’exclusion des personnes directement intéressées se traduit non seulement par une absence de prise en compte de leurs voix dans le calcul de la majorité mais également au stade du calcul du quorum, ce qui peut entraver la possibilité pour les associés de délibérer utilement sur ces conventions.
 
 <!-- p. 852 -->
-<!-- pied-page: 612 -->
 
 ##### 2.2 OBJECTIFS POURSUIVIS
 
@@ -21620,7 +20996,6 @@ L’article 9 quater de la directive, intitulé « transparence et approbation d
 Le code de commerce ne contient pas de définition des conventions réglementées en tant que telle , il définit le champ d’application de la procédure de contrôle applicable par l’énumération des personnes susceptibles d’être parties aux conventions soumises à la procédure (article L. 225-38 du code de commerce) et par la définition d’exceptions (article L. 225-39 du code de commerce). Ce faisant, le code de commerce cible déjà les conventions dont la connaissance par les personnes qui y sont intéressées peut avoir une influence sur les décisions économiques des actionnaires et qui peuvent créer des risques pour la société et les autres actionnaires.
 
 <!-- p. 853 -->
-<!-- pied-page: 613 -->
 
 Ainsi, il est proposé de ne pas créer de définition des « conventions importantes ». En définissant avec précision le champ d’application de la procédure des conventions réglementées, le code de commerce fournit un cadre satisfaisant – par référence à la position des parties et à la nature des transactions – pour déterminer quelles conventions peuvent être considérées comme des « transactions importantes » au sens de la directive.
 
@@ -21639,7 +21014,6 @@ L’article 14 de la directive impose aux Etats membres de déterminer le régim
 En application de cette disposition, le défaut d’annonce publique pourrait désormais être sanctionné par un mécanisme d’injonction sous astreinte, dont l’initiative appartiendrait à toute personne intéressée qui pourrait alors saisir le président du tribunal statuant en référé afin que celui-ci enjoigne au conseil d’administration ou au directoire de communiquer les informations. Ce mécanisme est approprié compte tenu des mécanismes existants en droit des sociétés et constitue une sanction au sens de la directive. En effet, pour assurer l’effectivité d’une obligation analogue de publication d’informations (publication d’informations non financières), instaurée pour la transposition de la directive 2014/95 du 22 octobre 2014 (« directive RSE »), cette sanction a déjà été retenue à l’article L. 225-102-1 VI du code de commerce par l’ordonnance n° 2017-1180 du 19 juillet 2017 relative à la publication d'informations non financières par certaines grandes entreprises et certains groupes d'entreprises,
 
 <!-- p. 854 -->
-<!-- pied-page: 614 -->
 
 Les impacts juridiques de cette transposition sont détaillés et commentés dans le tableau de transposition joint en annexe à la présente étude d’impact.
 
@@ -21658,7 +21032,6 @@ Le droit français est conforme à la directive en ce qu’une personne intéres
 -clarifiant l’ambigüité résultant de la différence entre les termes employés par les dispositions régissant l’autorisation du conseil d’administration et celles régissant l’approbation par l’assemblée générale pour définir les parties liées qui ne sont pas admises à prendre part au vote ; - excluant la prise en compte des voix des personnes intéressées et indirectement intéressées dans le calcul de la majorité et non dans celui du quorum, ce qui constituerait une mesure favorable aux actionnaires minoritaires, en leur permettant de voter de manière utile sur une convention dès la première convocation à l’assemblée (proposition suggérée par l’Autorité des marchés financiers) ; - Les impacts juridiques de ces modifications sont détaillés et commentés dans le tableau de transposition joint en annexe à la présente étude d’impact.
 
 <!-- p. 855 -->
-<!-- pied-page: 615 -->
 
 ##### 4.1.2 Articulation avec le droit international et le droit de l’Union européenne
 
@@ -21689,7 +21062,6 @@ Les dispositions envisagées seraient applicables sur le territoire métropolita
 Des textes d’application de niveau réglementaire seront nécessaires pour transposer le détail des informations contenues dans l’annonce publique des conventions réglementées, les modalités de la procédure interne de contrôle des conventions courantes ainsi que l’établissement de leur liste.
 
 <!-- p. 857 -->
-<!-- pied-page: 617 -->
 
 ### IV. L’identification et le dialogue avec les actionnaires
 
@@ -21706,7 +21078,6 @@ En droit français, le processus d’identification par l’émetteur des propri
 -L'expression « titres nominatifs » désigne les titres inscrits sur un compte tenu par la personne morale émettrice (article R. 211-2 du code monétaire et financier) ou chez un intermédiaire habilité (article R. 211-3 du même code) qu'elle a choisi (les titres étant alors considérés comme étant au « nominatif administré »). Les actions des sociétés cotées peuvent être nominatives si les statuts le décident. Les actionnaires peuvent le demander lorsqu'ils veulent bénéficier d'un droit de vote double (article L. 225-123 du code de commerce) ou d'un dividende majoré (article L. 232-14 du même code), ou encore s'ils souhaitent participer à une association d'actionnaires (article L. 225-120 du code de commerce). - L'expression « titres au porteur » désigne toutes les valeurs mobilières non nominatives : (i) toutes les valeurs mobilières (actions, obligations et autres) admises aux négociations sur un marché réglementé, sauf si les statuts imposent la nominativité, ou, pour les actions, si l'actionnaire demande d'être inscrit nominativement ; (ii) les actions émises par les sociétés d'investissement à capital variable (SICAV). Ces valeurs sont inscrites en compte chez un intermédiaire agréé (mentionné aux 2° à 7° de l’article L. 542-1 du code monétaire et financier).
 
 <!-- p. 858 -->
-<!-- pied-page: 618 -->
 
 L'inconvénient principal du titre au porteur pour la société émettrice étant son anonymat, une loi du 17 juin 1987426, a instauré le régime du « titre au porteur identifiable » (art. L. 228-1 à L. 228-3-1 du code de commerce) permettant aux émetteurs de connaître leur actionnariat. Ce système facultatif - une clause des statuts est nécessaire pour l’appliquer - est réservé aux valeurs mobilières conférant immédiatement ou à terme427 un droit de vote aux assemblées d'actionnaires. Le système permet à la société émettrice d'obtenir du dépositaire central de titres (DCT) des renseignements lui permettant d'identifier ses actionnaires et de connaître le nombre de titres qu’ils détiennent selon le processus suivant : le DCT interroge les intermédiaires habilités qui conservent les titres (les teneurs de compte conservateurs, ou TCC) ; ces derniers doivent répondre dans les 10 jours ; le dépositaire central dispose alors de 5 jours pour répondre à la demande d'identification de l’émetteur. Lorsqu'il n'a pas obtenu de réponse des teneurs de compte, il peut obtenir du président du tribunal de grande instance statuant en la forme des référés, une injonction sous astreinte (art. L. 228-2, al. 3 du code de commerce).
 
@@ -21719,7 +21090,6 @@ Ces règles sont prévues aux articles L. 228-1 et suivants du code de commerce 
 [^427]: 427 Les valeurs mobilières donnant accès au capital (BSA, ABSA, OBSA, obligations convertibles, ORA, etc.) sont donc incluses, à la différence des simples titres de créance (obligations ordinaires par exemple) et des titres de capital non votant (actions sans droit de vote).
 
 <!-- p. 859 -->
-<!-- pied-page: 619 -->
 
 Afin d’identifier ses actionnaires en présence d’intermédiaires inscrits, la société peut mettre en œuvre la procédure organisée par les articles L. 228-2 et L. 228-3 du code de commerce. La première phase est la même que celle décrite ci-dessus pour les titres au porteurs. À son issu, une seconde phase autorise la société à demander à toutes les personnes qui lui semblent figurer sur cette liste pour le compte de tiers de révéler l'identité des propriétaires. Quand il s'agit de titres nominatifs, la société peut demander directement à l'intermédiaire de révéler l'identité des propriétaires des titres pour lesquels il est inscrit (ainsi que le nombre de titres détenus par chacun) : la réponse devra être fournie dans les dix jours ouvrables à compter de la demande (art. R. 228-5). La société émettrice, quelle que soit la forme des titres, peut renouveler ses demandes tant qu'elle estime qu'elle n'a pas obtenu l'identité du véritable propriétaire des titres (art. L. 228-3-1-I) ; elle peut également demander à toute personne morale propriétaire de ses actions et possédant des participations dépassant le quarantième du capital ou des droits de vote de lui faire connaître l'identité des personnes détenant directement ou indirectement plus du tiers du capital social de cette personne morale ou des droits de vote (art. L. 228-3-1-II).
 
@@ -21730,7 +21100,6 @@ Les sanctions attachées à ces dispositions sont de nature diverse. Certaines c
 L’article 3 bis de la directive consacre le droit pour les sociétés cotées européennes d’identifier leurs actionnaires. Il prévoit des règles en présence d’une chaîne de plusieurs intermédiaires, de manière à ce que la demande soit transmise entre eux et que les informations relatives à l’identité des actionnaires soient transmises à la société. La société doit être en mesure d’obtenir de l’information auprès de tout intermédiaire dans la chaîne détenant des informations. La société peut également passer par le dépositaire central pour recueillir les informations relatives à l’identité des actionnaires.
 
 <!-- p. 860 -->
-<!-- pied-page: 620 -->
 
 La portée de ce dispositif est extraterritoriale puisqu’il s’applique également aux intermédiaires qui, sans avoir de siège social ou d’administration centrale au sein de l’Union Européenne, fournissent des services aux actionnaires ou à d’autres intermédiaires en ce qui concerne les actions de sociétés qui ont leur siège social dans un État membre et dont les actions sont admises à la négociation sur un marché réglementé établi ou opérant dans un État membre.
 
@@ -21747,7 +21116,6 @@ Le droit français, à l’article R. 225-73-1 du code de commerce, énumère, c
 En ce qui concerne la transmission de la documentation relative aux assemblées, l’inscription au nominatif permet aux actionnaires de recevoir une convocation individuelle (R. 225-68 du code de commerce). L’inscription au nominatif permet également à l’actionnaire de demander à l’émetteur de lui transmettre la documentation relative à l’assemblée générale sans avoir à justifier préalablement de sa qualité d’actionnaire (R. 225-88 du code de commerce). Les actionnaires au porteur, au contraire, sont uniquement informés de l’existence d’une convocation à une assemblée générale par un avis inséré dans un Journal habilité à recevoir les annonces légales dans le département du siège social de l’émetteur (JAL) et d’une publication au Bulletin des annonces légales obligatoires (BALO) (R. 225-67 du code de commerce). Pour obtenir communication des documents, ils doivent joindre à cette demande une attestation d’inscription en compte que son établissement teneur de compte-conservateur peut lui facturer (R. 225-88 du code de commerce). L’Autorité des marchés financiers recommande aux établissements teneurs de comptes-conservateurs de « veiller à ce que les actionnaires qui en formulent la demande disposent, dans les meilleurs délais, des documents préparatoires aux assemblées générales »428.
 
 <!-- p. 861 -->
-<!-- pied-page: 621 -->
 
 Enfin, en matière de vote, à défaut d’assister personnellement à une assemblée générale, un actionnaire résident peut :
 
@@ -21766,7 +21134,6 @@ La première version de la directive (n° 2007/36/CE du 11 juillet 2007) avait r
 [^430]: 430 Contrairement au formulaire de vote à distance (R. 225-77), aucune disposition ne règlemente la date limite de réception des procurations données sous format papier. Pour les procurations électroniques la date limite de réception est fixée à 15h00 la veille de l’assemblée générale (J-1 à 15h00) (R. 225-80)
 
 <!-- p. 862 -->
-<!-- pied-page: 622 -->
 
 En outre, les intermédiaires doivent également faciliter l’exercice par l’actionnaire de ses droits, notamment le droit de participer aux assemblées générales et d’y voter, y compris, le cas échéant, en exécutant les instructions explicites de l’actionnaire. Une confirmation de vote devra être envoyée. Enfin, la directive prévoit un dispositif de transparence des coûts associés pour les intermédiaires (frais susceptibles d’être prélevés pour chaque service fourni).
 
@@ -21783,7 +21150,6 @@ L’une des questions essentielles concerne la séparation entre la propriété 
 [^431]: 431 Impact assessment on Proposal for a Directive on encouraging shareholder engagement amending Directive 2007/36/EC on the exercise of certain rights of shareholders in listed companies and proposal for a Recommendation on enhancing the corporate governance framework
 
 <!-- p. 863 -->
-<!-- pied-page: 623 -->
 
 Plus particulièrement, concernant l’indentification et l’exercice des droits des actionnaires, il est parfois difficile pour les actionnaires d’exercer les droits découlant de leurs actions, en particulier si la propriété de celles-ci est transfrontalière. Ce constat est clairement ressorti de la réunion de place, tenue à la direction générale du Trésor le 13 décembre 2017, consacrée à la transposition des articles 3 bis à 3 septies de la directive 2017/828, relatifs à l’identification, par les émetteurs, de leurs actionnaires, la facilitation de l’exercice de leurs droits, la transmission d’informations entre sociétés et actionnaires et la transparence de certains frais prélevés par les intermédiaires financiers dans ce cadre (cf. supra consultations menées). Les teneurs de compte présents ont indiqué ainsi que le système français actuel peut permettre d’identifier 98% des actionnaires d’un émetteur, mais que cela nécessite beaucoup de temps (plus de 3 semaines) et d’argent (selon l’Association française des entreprises privées précisant que 100 000 euros sont nécessaires). Pour arriver à ce résultat, les émetteurs, après avoir reçu les informations d’Euroclear, s’adressent à des spécialistes de l’identification actionnariale, dont le métier est de s’adresser aux TCC internationaux pour recomposer l’actionnariat. Cette situation peut être améliorée comme le prévoit la directive, notamment en ce qui concerne les coûts.
 
@@ -21796,7 +21162,6 @@ Le droit français est, de manière générale, conforme aux dispositions de cet
 Le projet d’article sollicite cependant de transposer cette partie de la directive au moyen d’une ordonnance prise sur la base d’une habilitation, pour des raisons techniques : les articles 3 bis, 3 ter et 3 quater habilitent en effet la Commission à adopter des actes d’exécution pour (i) préciser les exigences minimales en matière de transmission des informations d’identification, en ce qui concerne le format des informations à transmettre, le format de la demande, y compris leur sécurité et leur interopérabilité, et les délais à respecter (article 3 bis) ; (ii) préciser les exigences minimales en matière de transmission des informations relatives à l’exercice des droit en ce qui concerne les types et le format des informations à transmettre, y compris leur sécurité et leur interopérabilité, et les délais à respecter (article 3 ter) ; (iii)préciser les exigences minimales en matière de facilitation de l’exercice des droits des actionnaires en ce qui concerne les types de facilitation, le format de la confirmation électronique de réception des votes, le format pour la transmission de la confirmation que les votes ont bien été enregistrés et pris en compte dans la chaîne d’intermédiaires, y compris leur sécurité et leur interopérabilité, et les délais à respecter. (article 3 quater).
 
 <!-- p. 864 -->
-<!-- pied-page: 624 -->
 
 Ces actes d’exécution doivent être adoptés au plus tard le 10 septembre 2018. La date limite de transposition des dispositions édictées par ces articles est conséquemment repoussée à 24 mois après l’adoption de ces actes, c’est-à-dire au plus tard le 10 septembre 2020. La Commission a indiqué, lors des différentes réunions de travail relatives à la transposition, que cette date ne serait pas anticipée.
 
@@ -21807,7 +21172,7 @@ Ces actes d’exécution doivent être adoptés au plus tard le 10 septembre 201
 ##### 3.1.1 Champ d’application du dispositif
 
 <!-- tableau id=p864-t295 pages=864 -->
-Tableau comparatif du droit français et de la directive
+- **Titre** : Tableau comparatif du droit français et de la directive
 
 |  | Droit français |  | Disposition de la | Commentaire |
 | --- | --- | --- | --- | --- |
@@ -21816,7 +21181,6 @@ Tableau comparatif du droit français et de la directive
 <!-- /tableau -->
 
 <!-- p. 865 -->
-<!-- pied-page: 625 -->
 
 <!-- tableau id=p865-t073 pages=865 -->
 |  |  |  | de 0,5%. |
@@ -21829,7 +21193,7 @@ En option, la directive permet aux Etats membres de prévoir que les sociétés 
 ##### 3.1.2 Transmission de la demande
 
 <!-- tableau id=p865-t460 pages=865-866 -->
-Tableau comparatif du droit français et de la directive
+- **Titre** : Tableau comparatif du droit français et de la directive
 
 |  | Droit français | Disposition de la directive | Commentaire |
 | --- | --- | --- | --- |
@@ -21838,12 +21202,11 @@ Tableau comparatif du droit français et de la directive
 <!-- /tableau -->
 
 <!-- p. 866 -->
-<!-- pied-page: 626 -->
 
 ##### 3.1.3 Informations concernées par la demande d’identification, délais et stockage des données
 
 <!-- tableau id=p866-t369 pages=866-867 -->
-Tableau comparatif du droit français et de la directive
+- **Titre** : Tableau comparatif du droit français et de la directive
 
 |  | Droit français | Disposition de la directive | Commentaire |
 | --- | --- | --- | --- |
@@ -21853,15 +21216,13 @@ Tableau comparatif du droit français et de la directive
 <!-- /tableau -->
 
 <!-- p. 867 -->
-<!-- pied-page: 627 -->
 
 <!-- p. 868 -->
-<!-- pied-page: 628 -->
 
 ##### 3.1.4 Transmission d’information
 
 <!-- tableau id=p868-t134 pages=868 -->
-Tableau comparatif du droit français et de la directive
+- **Titre** : Tableau comparatif du droit français et de la directive
 
 | Informations à transmettre | Cf ci-dessous | Droit français › Cf ci-dessous | (i) La transmission concerne les informations que la société est tenue de fournir à l’actionnaire, pour permettre à celui-ci d’exercer les droits découlant de ses actions, et qui sont adressées à tous les détenteurs d’actions de cette classe; ou alors la transmission d’un lien internet vers ces informations. (ii) Elle concerne également, pour les intermédiaires vers la société, les instructions des actionnaires, et les informations que donnent ceux-ci en ce qui concerne l’exercice des droits découlant de leurs actions. | Disposition de la directive (i) La transmission concerne les informations que la société est tenue de fournir à l’actionnaire, pour permettre à celui-ci d’exercer les droits découlant de ses actions, et qui sont adressées à tous les détenteurs d’actions de cette classe; ou alors la transmission d’un lien internet vers ces informations. (ii) Elle concerne également, pour les intermédiaires vers la société, les instructions des actionnaires, et les informations que donnent ceux-ci en ce qui concerne l’exercice des droits découlant de leurs actions. | Des actes d’exécution sont attendus sur ces points. Le droit français ne prévoit pas d’obligation de communication dans les sociétés cotées en l’absence de sollicitation de l’actionnaire, mais simplement une mise sur internet des informations. | Commentaire › Des actes d’exécution sont attendus sur ces points. Le droit français ne prévoit pas d’obligation de communication dans les sociétés cotées en l’absence de sollicitation de l’actionnaire, mais simplement une mise sur internet des informations. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21874,7 +21235,6 @@ Tableau comparatif du droit français et de la directive
 Tableau comparatif du droit français et de la directive
 
 <!-- p. 869 -->
-<!-- pied-page: 629 -->
 
 <!-- tableau id=p869-t073 pages=869 -->
 | Obligations des intermédiaires vis-à-vis du vote | Droit français › Pour les actionnaires résidents, la possibilité de vote à distance à autorise l’intermédiaire habilité à établir une procuration ou de faire parvenir un formulaire de vote à la société. Le rôle des intermédiaires n’est pas encadré dans le code de commerce. Pour les non-résidents, le rôle de l’intermédiaire inscrit est davantage encadré (L. 228-3-2). | Disposition de la directive a) L’intermédiaire prend les mesures nécessaires pour que l’actionnaire ou un tiers désigné par l’actionnaire puisse exercer les droits lui-même; et/ou b) L’intermédiaire exerce les droits découlant des actions sur autorisation et instruction explicites de l’actionnaire et dans l’intérêt de l’actionnaire. | Commentaire › Des actes d’exécution sont attendus sur ces points. |
@@ -21887,7 +21247,6 @@ Tableau comparatif du droit français et de la directive
 Tableau comparatif du droit français et de la directive
 
 <!-- p. 870 -->
-<!-- pied-page: 630 -->
 
 <!-- tableau id=p870-t073 pages=870 -->
 |  | Droit français | Disposition de la directive | Commentaire |
@@ -21904,7 +21263,6 @@ La directive permet d’interdire aux intermédiaires de facturer des frais pour
 Le droit français est, de manière générale, conforme aux dispositions de cette partie de la directive. Le projet d’article sollicite de transposer cette partie de la directive au moyen d’une ordonnance prise sur la base d’une habilitation, pour des raisons techniques : ainsi qu’indiqué ci-dessus, des actes d’exécution importants doivent être adoptés au plus tard le 10 septembre 2018. La date limite de transposition des dispositions édictées par ces articles est conséquemment repoussée à 24 mois après l’adoption de ces actes, c’est-à-dire au plus tard le 10 septembre 2020. La Commission a indiqué, lors des différentes réunions de travail relatives à la transposition, que cette date ne serait pas anticipée.
 
 <!-- p. 871 -->
-<!-- pied-page: 631 -->
 
 Dans l’attente de ces actes qui préciseront des points essentiels de ces mécanismes, il n’est pas proposé de transposer les dispositions. Les différentes options seront donc tranchées à l’occasion de l’ordonnance de transposition.
 
@@ -21927,7 +21285,6 @@ Le Comité consultatif de la législation et de la réglementation financières 
 Un délai d’habilitation de douze mois à compter de la publication de la loi est apparu proportionné aux objectifs poursuivis.
 
 <!-- p. 872 -->
-<!-- pied-page: 632 -->
 
 ### V. L’encadrement de la rémunération des dirigeants
 
@@ -21942,7 +21299,6 @@ Ce dispositif s’est ajouté à un encadrement préexistant portant sur les eng
 La coexistence de ces deux dispositifs similaires empruntant des procédures distinctes s’explique par la raison suivante : la procédure des conventions réglementées n’a pas pu s’appliquer aux rémunérations principales des dirigeants parce que ces dernières n’ont pas de nature contractuelle mais institutionnelle, ce qui ne permet pas de les considérer comme des engagements – ou conventions – pour lesquels le conseil doit donner son accord. Le conseil doit au contraire directement déterminer les rémunérations principales. Réciproquement, la sanction du non-versement d’une partie de la rémunération ne peut s’accorder qu’avec des rémunérations institutionnelles, et ne peut pas être étendue à des rémunérations contractuelles sans courir le risque d’être considérée comme une condition contractuelle purement potestative, ou d’atteindre aux principes de liberté et de force obligatoire des contrats.
 
 <!-- p. 873 -->
-<!-- pied-page: 633 -->
 
 ##### 1.2. CADRE DE LA DIRECTIVE
 
@@ -21959,7 +21315,6 @@ Le droit de regard des actionnaires sur la rémunération des administrateurs s�
 Une transposition stricte de la directive, notamment au niveau de son dispositif ex post, conduirait à rendre le droit français extrêmement complexe, en y ajoutant un vote supplémentaire sur le rapport des rémunérations lors de l’assemblée générale. Les champs d’application de ces votes ne seraient en outre pas les mêmes puisque la directive inclut également les membres du conseil d’administration. Par ailleurs, le dispositif français actuel peut susciter certaines incompréhensions chez les sociétés concernées, notamment au niveau de la détermination des rémunérations suspendues (difficulté de définition du caractère « exceptionnel » d’une rémunération), que la transposition pourrait permettre de corriger.
 
 <!-- p. 874 -->
-<!-- pied-page: 634 -->
 
 Ces raisons conduisent à proposer une refonte cohérente du dispositif français, ce qui nécessiterait une habilitation à légiférer par ordonnance. Dans le dispositif envisagé à ce stade, les actionnaires seraient appelés à se prononcer, ex ante, sur une politique de rémunération unifiée et contraignante couvrant l’ensemble des rémunérations, étant précisé que toute modification importante de la politique entrainerait l’obligation d’un nouveau vote. Ex post, un vote négatif conserverait également un caractère contraignant assorti d’une sanction efficace. Toutefois, l’application du non versement de la partie variable de la rémunération ne serait pas possible en ce qui concerne les administrateurs. L’économie globale du dispositif ex post devrait donc être ajustée, en veillant à améliorer la clarté, la praticabilité et la sécurité juridique de l’ensemble.
 
@@ -21984,7 +21339,6 @@ L’analyse complète des impacts interviendra lors de l’évaluation préalabl
 Un délai d’habilitation de douze mois à compter de la publication de la loi est apparu proportionné aux objectifs poursuivis.
 
 <!-- p. 875 -->
-<!-- pied-page: 635 -->
 
 ### Article 67 relatif à l’habilitation à transposer la directive (UE) 2016/2341 du parlement européen et du conseil du 14 décembre 2016 concernant les activités et la surveillance des institutions de retraite professionnelle (IRP)
 
@@ -21999,7 +21353,6 @@ L’ordonnance n° 2017-484 du 6 avril 2017 relative à la création d'organisme
 La directive 2003/41/CE permet également la mise en place d’organisme permettant de gérer des régimes de retraite professionnels non assurantiels. C’est à ce titre que l’ordonnance n° 2006-344 du 23 mars 2006 a autorisé et encadré la gestion transfrontalière de régimes de retraite non assurantiels. Cette faculté n’est cependant pas utilisée en France, le cadre réglementaire défini par l’ordonnance de 2006 s’étant avéré inadapté. Une réforme permettrait de clarifier le cadre applicable aux IRP non assurantielles mentionnées dans l’ordonnance de
 
 <!-- p. 876 -->
-<!-- pied-page: 636 -->
 
 2006, en redéfinissant dans le cadre ouvert par la directive IORP leur périmètre d’intervention, les règles applicables à l’exercice de leurs activités, ainsi que leurs modalités d’agrément et de contrôle. Dans l’objectif d’une utilisation transfrontalière, il convient de veiller à la mise en place d’un cadre souple, permettant de tenir compte de la diversité des droits du travail européens et de la mobilité croissante des salariés. Cette réforme constituerait le pendant de la création des FRPS pour les régimes de retraite par capitalisation non assurantiels (sans garantie).
 
@@ -22016,7 +21369,6 @@ Aucun organisme dédié à l'exercice assurantiel de l'activité de retraite pro
 Il convient d’adapter la loi française à la refonte de la directive 2003/41/CE, notamment pour prendre en compte les évolutions des exigences européennes en termes de gouvernance et d’activité transfrontalière.
 
 <!-- p. 877 -->
-<!-- pied-page: 637 -->
 
 ##### 2.2. OBJECTIFS POURSUIVIS
 
@@ -22039,7 +21391,6 @@ Les différents impacts – sociaux, économiques et financiers, – seront dév
 Il peut être indiqué dès à présent que les dispositions du titre VIII du livre III du code des assurances relatif aux fonds de retraite professionnelle supplémentaire devront être ajustées pour permettre la transposition de la directive. Afin de prendre en compte les spécificités introduites par la directive 2016/2341 concernant les transferts de portefeuille entre organismes dédiés à la retraite professionnelle supplémentaire, le chapitre IV du titre VI du livre III du même code pourra également être modifié.
 
 <!-- p. 878 -->
-<!-- pied-page: 638 -->
 
 L’application de la mesure nécessitera également des ajustements et des mesures de coordination au niveau réglementaire. A ce titre un décret en Conseil d’Etat pourrait modifier le titre VIII du livre III de la partie réglementaire du code des assurances.
 
@@ -22048,7 +21399,6 @@ L’application de la mesure nécessitera également des ajustements et des mesu
 La directive 2003/41/CE étant abrogée au 13 janvier 2019 (article 65 de la directive 2016/2341 susmentionnée), il est apparu nécessaire que le Gouvernement dispose d’une habilitation jusqu’à cette échéance.
 
 <!-- p. 879 -->
-<!-- pied-page: 639 -->
 
 ### Article 68 relatif aux mesures nécessaires pour transposer la directive relative à la réforme européenne de la hiérarchie des créanciers bancaires (Directive 2017/2399/UE) adoptée le 12 décembre 2017
 
@@ -22065,7 +21415,6 @@ En effet, l’article L. 613-30-3 du code monétaire et financier permet déjà 
 Pour mémoire, cette réforme avait complété le cadre législatif issu de la transposition par l’ordonnance n° 2015-1024 du 20 août 2015 portant diverses dispositions d’adaptation de la législation au droit de l’Union européenne en matière financière de la directive 2014/59/UE du Parlement européen et du Conseil du 15 mai 2014, dite « BRRD ». Ces dispositions ont introduit un nouveau cadre juridique permettant la résolution ordonnée d’une banque défaillante en tant qu’alternative à sa mise en liquidation.
 
 <!-- p. 880 -->
-<!-- pied-page: 640 -->
 
 La directive renvoie explicitement au droit national le soin de définir les règles applicables en matière de liquidation. Le droit de la faillite n’a pas été harmonisé au niveau européen, y compris en matière bancaire. La directive 2001/24/CE du Parlement européen et du Conseil concernant l'assainissement et la liquidation des établissements de crédit (transposée aux articles L.613-31-1 à L. 613-31-10 du code monétaire et financier - CMF) prévoit uniquement les conditions d’application des législations nationales en matière de faillite bancaire et le régime de reconnaissance intra-communautaire de ces législations ainsi que des décisions prises les autorités nationales chargées de les appliquer.
 
@@ -22084,7 +21433,6 @@ La réforme intervenue avec l’adoption de l’article 151 de la loi n°2016-16
 [^433]: 433 Tirant les enseignements de la crise financière, les chefs d’État et de gouvernement du G20 ont pris la décision de mieux protéger les déposants et de prévenir le recours aux finances publiques en assurant la mise à contribution prioritairement des actionnaires et des créanciers en cas de défaillance ou de risque de défaillance d’une banque.
 
 <!-- p. 881 -->
-<!-- pied-page: 641 -->
 
 Ces passifs constituent la nouvelle tranche chirographaire qui a vocation à croître à mesure des émissions de titres de créance et des emprunts qui sont rattachés par les stipulations du contrat à cette catégorie. La réforme ne porte ainsi pas atteinte aux situations contractuelles en cours : l’égalité de traitement à l’intérieur de l’ancienne tranche chirographaire ou de la dernière tranche de passifs subordonnés est totalement préservée (l’Allemagne avait par exemple initialement fait le choix de dégrader la situation de certains créanciers, ce qui n’est pas le cas de la France) ; le niveau de protection des créanciers chirographaires existants (avant l’adoption de la réforme) est au contraire promis à s’améliorer à mesure que croîtront les émissions de titres de créance et les emprunts rattachés à la nouvelle tranche, cette dernière étant destinée à absorber des pertes avant eux.
 
@@ -22101,7 +21449,6 @@ Les règles prévues par cette directive doivent être transposées dans les dif
 La directive  2017/2399 du Parlement européen et du Conseil du 12 décembre 2017 doit être transposée au plus tard le 29 décembre 2018. Elle prévoit que les Etats membres mettent en conformité leurs dispositions législatives nationales régissant la procédure normale d’insolvabilité avec celles prévues par la directive avant cette date.
 
 <!-- p. 882 -->
-<!-- pied-page: 642 -->
 
 Pour ce faire, il est nécessaire d’étendre le champ d’application de l’article L. 613-30-3 du code monétaire et financier aux entités prévues par ce texte. Le champ des personnes auxquelles sont applicables les dispositions de fond de l’article L. 613-30-3 est défini par ce même article : il est aujourd’hui limité aux établissements de crédit. Or, la directive mentionnée ci-dessus prévoit que les nouvelles règles qu’elle définit doivent également pouvoir être appliquées aux autres personnes auxquelles la directive 2014/59/UE est applicable, à savoir les entreprises d'investissement, les établissements financiers mentionnés au 4 de l'article L. 511-21 du même code, les compagnies financières holding et les compagnies financières holding mères dans un Etat membre ou dans l'Union, les compagnies financières holding mixtes et les compagnies financières holding mixtes mères dans un Etat membre ou dans l'Union et les compagnies holding mixtes.
 
@@ -22122,7 +21469,6 @@ L’identification de classes de passifs homogènes, susceptibles de concourir �
 [^435]: 435 La directive prévoit que la différence de traitement est appréciée par rapport à la situation qui aurait été celle des créanciers dans l’hypothèse où l’établissement de crédit aurait été liquidé. Elle conduit ainsi à bâtir un scenario théorique de liquidation de l’établissement de crédit à la date de l’entrée en résolution, la résolution constituant précisément une alternative à la liquidation. Le scenario contrefactuel de la liquidation sert ainsi à
 
 <!-- p. 883 -->
-<!-- pied-page: 643 -->
 
 L’adoption de ces mesures permet, d’une manière immédiate, de faciliter la satisfaction par les établissements concernés des nouvelles exigences de capacités d’absorption de pertes qui s’imposent à eux et, d’une manière générale, de conforter la stabilité financière en minimisant les risques de recours aux finances publiques en cas de crise.
 
@@ -22147,7 +21493,6 @@ déterminer l’amplitude maximale des mesures de résolution au-delà de laquel
 [^436]: 436 Cf. Annexe 1
 
 <!-- p. 884 -->
-<!-- pied-page: 644 -->
 
 ##### 3.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -22162,9 +21507,9 @@ Les entreprises concernées par l’extension de champ437 disposeront de la mêm
 | CFH (i) les compagnies financières holding, (ii) compagnie financières holding mixtes (iii) compagnie financières holding mères |  |  | 30 |
 | CHM (Compagnies holding mixtes) |  |  | 18 |
 | Établissements financiers, filiale d’un EC, EI, …. |  | 169 dont : - Filiale EP : 2 - Filiale EME : 3 - Filiale SFEI : 4 - Filiale SFEP : 21 - Filiale SF : 139 |  |
-<!-- /tableau -->
 
-Source : ACPR
+- **Source** : ACPR
+<!-- /tableau -->
 
 L’extension du champ d’application à d’autres catégories de personnes que les établissements de crédit qui repose sur des règles harmonisées au sein de l’Union européenne permet d’envisager un approfondissement du marché des titres et passifs concernés et la diminution globale des coûts de financement qui y sont associés.
 
@@ -22175,7 +21520,6 @@ L’impact sur les particuliers est limité et indirect. Les mesures proposées 
 [^437]: 437 Sont potentiellement concernées par la mesure proposée les seules personnes agrées en France et qui sont de ce fait soumises aux règles prévues par le code de commerce en matière de procédures collectives.
 
 <!-- p. 885 -->
-<!-- pied-page: 645 -->
 
 ##### 4. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -22192,7 +21536,6 @@ Ces dispositions sont applicables dans l’ensemble du territoire de la Républi
 [^438]: 438 Ce cadre est composé de la directive 2014/65 UE du 15 mai 2014 sur les marchés d’instruments financiers (MiFID 2 qui abroge la MiFID 1) et du règlement 600/2014 du 15 mai 2014 sur les marchés d’instruments financiers couvrant les aspects de transparence des marchés vis-à-vis du public et modifiant le règlement 648/2012 du 4 juillet 2012 sur les produits dérivés négociés de gré à gré (dit règlement « EMIR »). Ce nouveau cadre prévoit notamment une amélioration du fléchage des produits financiers vers une clientèle bénéficiant d’un niveau d’information renforcé.
 
 <!-- p. 886 -->
-<!-- pied-page: 646 -->
 
 ### Article 69 relatif à la transposition du « paquet Marques »
 
@@ -22213,7 +21556,6 @@ Des mécanismes de protection ont également été instaurés au niveau communau
 En France, plus de 90 000 marques sont déposées annuellement auprès de l’Institut national de la propriété industrielle (INPI- Etablissement public administratif. Selon une étude du
 
 <!-- p. 887 -->
-<!-- pied-page: 647 -->
 
 Service des études et des statistiques industrielles439, « les biens et services commercialisés sous une marque représentent la moitié du chiffre d’affaires des entreprises. Cette part est plus élevée pour les grandes entreprises et celles produisant des biens à destination des ménages. La proportion d'entreprises possédant au moins une marque croît très fortement avec la taille. Les PME commercialisent une plus grande part de leur chiffre d’affaires sous des licences de marques que sous des marques dont elles sont propriétaires. ». En 2015, 9,5% des entreprises françaises étaient propriétaires d’une marque ; cette proportion était de 9% pour l’industrie, de 19,8% pour l’industrie manufacturière (en dehors des industries agro-alimentaires) et s’élevait à 23,7% pour le secteur de l’industrie des biens de consommation ; elle était de 16,3% pour le secteur du commerce. Cette étude montrait que les entreprises concernées par la contrefaçon représentaient 8% des entreprises dans l’ensemble de l’économie, 17% dans l’industrie manufacturière et que cette proportion s’élevait à deux tiers pour les entreprises possédant au moins une marque.
 
@@ -22230,7 +21572,6 @@ Faisant le constat d’une divergence des pratiques et d’un faible niveau de c
 [^441]: 441 Rapport sur l’impact économique de la contrefaçon dans les secteurs de la bijouterie, de l’horlogerie, de la maroquinerie et des articles de voyage, février 2016, Observatoire européen des atteintes aux droits de propriété intellectuelle.
 
 <!-- p. 888 -->
-<!-- pied-page: 648 -->
 
 Le règlement modificatif (UE) 2015/2424 sur la marque de l’Union européenne a été codifié à droit constant par le règlement (UE) 2017/1001 entré en vigueur le 1er octobre 2017.
 
@@ -22251,7 +21592,6 @@ Les motifs de refus ou d’annulation d’une marque sont les causes de refus d�
 Parmi les motifs de refus d’enregistrement et d’annulation de la marque introduits par la directive, on peut citer l’existence antérieure de protections nationales liées aux indications géographiques (IGP), appellations d’origines (AOP), spécialités traditionnelles garanties et mentions traditionnelles pour les vins, dénominations de variété végétale. Le dépôt d’une marque par un agent en son nom sans l’autorisation du titulaire figure également parmi les motifs relatifs de refus d’enregistrement ou d’annulation de la marque. D’autres motifs peuvent être transposés par les Etats membres de manière facultative. Il est en particulier prévu qu’un signe portant atteinte à un signe utilisé dans la vie des affaires ne peut être adopté comme marque.
 
 <!-- p. 889 -->
-<!-- pied-page: 649 -->
 
 ##### Le renforcement de la procédure d’opposition des marques
 
@@ -22272,7 +21612,6 @@ Il est instauré une obligation pour les Etats membres d’offrir au sein de l�
 Cette procédure se fera sans préjudice du droit des parties de faire appel de la décision rendue devant les juridictions compétentes.
 
 <!-- p. 890 -->
-<!-- pied-page: 650 -->
 
 ##### Le renforcement de la lutte contre la contrefaçon notamment par le rétablissement des contrôles douaniers sur les marchandises en transit
 
@@ -22295,7 +21634,6 @@ Ainsi, l’objectif du « paquet Marques » est de favoriser la croissance et l�
 [^442]: 442 Arrêt de la CJUE du 1er décembre 2011, C-446-09 et C-495/09)
 
 <!-- p. 891 -->
-<!-- pied-page: 651 -->
 
 ##### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -22316,7 +21654,6 @@ Dans le détail, les principales dispositions concernées sont les suivantes :
 Compte tenu de la technicité des dispositions législatives à prévoir et eu égard aux échanges nécessaires au niveau interministériel dans le cadre de la préparation des textes associés, il est proposé d’habiliter le Gouvernement à prendre une ordonnance dans un délai de 6 mois.
 
 <!-- p. 892 -->
-<!-- pied-page: 652 -->
 
 ##### 2.2. OBJECTIFS POURSUIVIS
 
@@ -22343,7 +21680,6 @@ Les différents impacts, en particulier sociaux, économiques et financiers – 
 Néanmoins, il peut être souligné les impacts suivants.
 
 <!-- p. 893 -->
-<!-- pied-page: 653 -->
 
 ##### 4.1. IMPACTS JURIDIQUES
 
@@ -22368,7 +21704,6 @@ De plus, comme il l’a été exposé plus haut, la directive (UE) 2015/2436 per
 -la mesure ne présente pas d’impact organisationnel, dans la mesure où les équipes réalisant ce type de contrôles de marchandises sont déjà constituées ;
 
 <!-- p. 894 -->
-<!-- pied-page: 654 -->
 
 -le règlement européen n° 2015/2424 du 16 décembre 2015 relatif à la marque de l’Union européenne a déjà permis la reprise des contrôles sur les marchandises en transit protégées par une marque de l’Union européenne. Ainsi, l’impact de la mesure vis-à-vis de la charge de travail des services douaniers devrait être relativement faible ;
 
@@ -22393,7 +21728,6 @@ Une concertation avec les praticiens de la propriété industrielle a été men�
 La directive (UE) 2015/2436 doit être transposée dans les droits nationaux avant le 14 janvier 2019, à l’exception des dispositions de l’article 45 relatives à la procédure administrative de déchéance et de nullité bénéficiant d’un délai supplémentaire de 4 ans, soit une transposition avant le 14 janvier 2023.
 
 <!-- p. 895 -->
-<!-- pied-page: 655 -->
 
 ##### 5.2.2 Application dans l’espace
 
@@ -22416,14 +21750,12 @@ L’entrée en vigueur de la mesure est conditionnée à la prise de deux textes
 -au niveau réglementaire : un décret en Conseil d’Etat modifiant la partie réglementaire du code de la propriété intellectuelle.
 
 <!-- p. 896 -->
-<!-- pied-page: 656 -->
 
 ##### 6. JUSTIFICATION DU DÉLAI D’HABILITATION
 
 L’article d’habilitation prévu dans le projet de loi prévoit un délai de six mois pour la publication de l’ordonnance, afin de préparer conjointement le projet d’ordonnance et le projet de décret d’application.
 
 <!-- p. 897 -->
-<!-- pied-page: 657 -->
 
 ### Article 70 concernant la possibilité de procéder à une réévaluation comptable des immobilisations corporelles des grands ports maritimes relevant de l’État et des ports autonomes de Paris et de Strasbourg
 
@@ -22446,7 +21778,6 @@ Les grands ports maritimes ont réalisé en 2017 un trafic commercial de plus de
 [^445]: 445 Source : direction générale des infrastructures, des transports et de la mer, 2018
 
 <!-- p. 898 -->
-<!-- pied-page: 658 -->
 
 Concernant les ports autonomes, Paris et Strasbourg sont les deux premiers ports fluviaux français en termes de trafic446.
 
@@ -22467,7 +21798,6 @@ Le calendrier de clôture et de certification des comptes de l'exercice 2017 est
 [^446]: 446 Source : direction générale des infrastructures, des transports et de la mer, 2018
 
 <!-- p. 899 -->
-<!-- pied-page: 659 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -22486,7 +21816,6 @@ Le dispositif retenu permet un arrêt des comptes de l'exercice 2017, par l'orga
 Lors du comité interministériel de la mer (CIMer) de novembre 2017, présidé par le Premier ministre, le Gouvernement s’est engagé dans la définition d’une nouvelle stratégie portuaire afin de gagner en compétitivité. Cette stratégie implique la transformation du modèle économique des ports qui doit permettre de redonner des capacités d’autofinancement aux grands ports maritimes et aux ports autonomes fluviaux afin de pouvoir faire face à l’évolution rapide de la concurrence avec les autres ports européens et de l’accroissement de la taille des navires. Cette transformation du modèle économique passe notamment par le renforcement des investissements et le développement économique de la zone industrialo-portuaire dans son ensemble en attirant davantage d’investisseurs (logisticiens et industriels).
 
 <!-- p. 900 -->
-<!-- pied-page: 660 -->
 
 Cette stratégie concerne tout autant les grands ports maritimes de métropoles indispensables à l’économie française, les grands ports maritimes d’outre-mer indispensables au maintien de la continuité territoriale de la France et les ports autonomes fluviaux de l’Etat assurant la performance des chaînes logistiques depuis les principaux points d’entrée maritime. Cette stratégie passe également par la recherche d’une meilleure complémentarité entre les ports en mettant en place une nouvelle gouvernance plus efficace et plus lisible.
 
@@ -22511,7 +21840,6 @@ Pour les ports concernés, les commissaires aux comptes procéderont à la certi
 Cette mesure présente un gain substantiel sur la qualité des comptes présentés par les ports concernés. En effet, l’opération de réévaluation comptable par laquelle les biens figurant au bilan se voient donner une valeur proche de leur valeur réelle permettra de rendre le bilan plus exact. Les ports concernés pourront donc ainsi présenter à leurs instances une meilleure sincérité de leurs comptes.
 
 <!-- p. 901 -->
-<!-- pied-page: 661 -->
 
 Par ailleurs, cette meilleure connaissance des actifs portuaires est un élément déterminant pour améliorer le pilotage stratégique des établissements portuaires par les instances de gouvernance du port et l’Etat. Elle leur permet notamment d’optimiser la valorisation et la gestion de leur domaine et ainsi exercer de façon plus performante leur rôle d’aménageur que la loi portant réforme portuaire de 2008 leur a confié.
 
@@ -22532,7 +21860,6 @@ Cette mesure entrera en vigueur le lendemain de la publication de la loi.
 Cependant, cette réévaluation peut nécessiter un travail préalable conséquent du fait du nombre d'actifs concernés, et, à engager dans les prochains mois. De ce fait, un décalage du calendrier de clôture et de certification des comptes de l'exercice 2017, fixé notamment pour les Grands ports maritimes au 30 juin de l'exercice suivant par l'article L. 5312-8 du code des transports, est nécessaire afin qu'ils retracent la valeur économique actualisée des établissements. Ces comptes devront être soumis à l'organe délibérant au plus tard le 31 mai 2019. Les établissements portuaires concernés pourront procéder à une réévaluation comptable de leurs immobilisations corporelles à leur valeur actuelle à la date de clôture des comptes de l'exercice 2017, même si les comptes de cet exercice ont été arrêtés et approuvés à la date d’entrée en vigueur de la loi.
 
 <!-- p. 902 -->
-<!-- pied-page: 662 -->
 
 ### Article 71 diverses ratifications d’ordonnances
 
@@ -22555,7 +21882,6 @@ Les dispositions de l'article 2 de la loi du 31 mai 1916 portant restriction du 
 La suppression proposée par le présent projet de loi permet, conformément à l’avis du Conseil d’Etat au cours de son analyse sur l’ordonnance n° 2017-970 du 10 mai 2017 tendant à favoriser le développement des émissions obligataires, de supprimer un texte daté qui n’est plus appliqué.
 
 <!-- p. 903 -->
-<!-- pied-page: 663 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -22576,7 +21902,6 @@ Hormis la ratification de l’ordonnance n° 2017-970 du 10 mai 2017 tendant à 
 La suppression proposée permet essentiellement de procéder à une clarification juridique de la réglementation financière concernant les émissions obligataires. En effet, l’article 82 de la loi n° 46-2914 du 23 décembre 1946 portant ouverture de crédits provisoires fait en premier lieu référence aux sanctions prévues par l'article 2 de la loi du 31 mai 1916 portant restriction du droit d'émission de valeurs mobilières pendant la durée des hostilités, laquelle n’est applicable qu’en période de conflit armé. En second lieu, l’article 82 fait référence à l’article 463 du code pénal alors en vigueur relatif à l’application des peines et aux circonstances atténuantes, lequel a été abrogé par la loi n° 92-1336 du 16 décembre 1992.
 
 <!-- p. 904 -->
-<!-- pied-page: 664 -->
 
 Par ailleurs, l’article 21 de l’ordonnance du 10 mai 2017 susmentionnée a abrogé l’article L. 1611-3 du code général des collectivités territoriales qui renvoyait à l’article 82 de la loi du 23 décembre 1946en matière d’autorisation pour les émissions obligataires des collectivités publiques. L’article 82 en question a donc d’ores et déjà été supprimé des références du droit positif.
 
@@ -22587,7 +21912,6 @@ Ainsi, si le ministre perd formellement une compétence en matière d’autorisa
 Le comité consultatif de la législation et de la réglementation financières a été consulté le 5 juillet 2017 et a rendu un avis favorable sur le projet de loi.
 
 <!-- p. 905 -->
-<!-- pied-page: 665 -->
 
 ### II – Régime de résolution pour le secteur de l'assurance
 
@@ -22612,7 +21936,6 @@ La présente disposition étend ce dispositif aux catégories de personnel autre
 D’un point de vue préventif, ce dispositif doit permettre de réduire l’aléa moral du personnel dont les activités professionnelles ont une incidence significative sur le profil de risque des organismes ou des groupes d’assurance. A ce titre elle devrait permettre d’améliorer la gestion des risques des plus importants organismes et améliorer la confiance des parties prenantes au secteur de l’assurance.
 
 <!-- p. 906 -->
-<!-- pied-page: 666 -->
 
 ##### 3. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -22625,7 +21948,6 @@ L’ensemble des fédérations professionnelles concernées ont été associées
 Le Comité consultatif de la législation et de la réglementation financière a donné un avis favorable sur le texte lors de sa séance du 20 décembre 2017. Le Conseil Supérieur de la Mutualité a rendu un avis favorable lors de sa séance du 9 janvier 2018.
 
 <!-- p. 907 -->
-<!-- pied-page: 667 -->
 
 ### III – Ratification de l’ordonnance relative à l’agent des sûretés proposé au XII du présent article de loi
 
@@ -22644,7 +21966,6 @@ Toutefois, le caractère lacunaire de l’article 2328-1 du code civil a rapidem
 448 Légifrance, Loi n° 2008-776 du 4 août 2008 de modernisation de l'économie, https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000019283050&categorieLien=id.
 
 <!-- p. 908 -->
-<!-- pied-page: 668 -->
 
 C’est pourquoi la loi du 9 décembre 2016 relative à la transparence, la lutte contre la corruption et la modernisation de la vie économique449, a habilité le Gouvernement à réformer le régime de l’agent des sûretés par voie d’ordonnance. L’ordonnance n° 2017-748 du 4 mai 2017 relative à l'agent des sûretés, prise en application de cette habilitation et entrant en vigueur le 1er octobre 2017, a modifié les dispositions applicables à l’agent des sûretés afin de rendre plus sûr et efficace le dispositif français. A cet effet, l’article 2328-1 du code civil a été abrogé et de nouvelles dispositions plus complètes ont été insérées aux articles 2488-6 à 2488-12 du code civil dans un nouveau titre III consacré à l’agent des sûretés, à la fin du livre IV du code civil relatif aux sûretés.
 
@@ -22663,7 +21984,6 @@ La clarification opérée par l’ordonnance, visant à distinguer patrimoine d�
 [^451]: 451 Code civil, article 2488-6 alinéas 2 et 3.
 
 <!-- p. 909 -->
-<!-- pied-page: 669 -->
 
 ‒ d’une part, seuls les titulaires de créances nées de la conservation ou de la gestion des biens et droits acquis par l’agent des sûretés dans l’exercice de sa mission peuvent les saisir, à l’exclusion des créanciers personnels de l’agent des sûretés452 ;
 
@@ -22688,7 +22008,6 @@ Or, cette liste n’est pas exhaustive puisque l’agent des sûretés pourrait 
 [^454]: 454 Code civil, article 2488-11.
 
 <!-- p. 910 -->
-<!-- pied-page: 670 -->
 
 En pratique, l’agent des sûretés est bien souvent désigné parmi les établissements prêteurs. Or les défaillances des établissements bancaires font l'objet d'une réglementation particulière, dérogatoire au droit commun des procédures collectives et qui figure dans le code monétaire et financier, à la section 4 du chapitre III du titre Ier du livre VI.
 
@@ -22709,7 +22028,6 @@ Pour que le dispositif soit complet, il faut également envisager l’hypothèse
 Sont exclus de la procédure de traitement du surendettement les commerçants, artisans et agriculteurs ainsi que toutes les personnes qui exercent une activité professionnelle indépendante, y compris une profession libérale, ces professionnels relevant des procédures prévues dans le livre VI du code de commerce. Cette exclusion concerne même les auto-entrepreneurs, qui bénéficient de la procédure collective du code de commerce. Elle exclut le débiteur lui-même, quelle que soit la nature de ses dettes : la personne qui relève des procédures collectives du code de commerce ne peut bénéficier de la procédure de surendettement, même si ses dettes sont majoritairement personnelles.
 
 <!-- p. 911 -->
-<!-- pied-page: 671 -->
 
 Toutefois, l’entrepreneur individuel qui aura affecté à son activité professionnelle un patrimoine séparé de son patrimoine personnel, peut bénéficier de la procédure de surendettement, si sa situation obérée résulte uniquement de dettes non professionnelles. Seul le patrimoine non affecté à une activité professionnelle sera concerné par la procédure de surendettement. Un agent des sûretés exerçant sa mission sous cette forme juridique pourrait donc faire l’objet d’une procédure de surendettement à raison de ses dettes non professionnelles.
 
@@ -22732,7 +22050,6 @@ Ainsi complété, le régime de l’agent des sûretés offrira toutes les garan
 S’agissant de la ratification de l’ordonnance relative à l’agent des sûretés, le Comité consultatif de la législation et de la réglementation financières avait été saisi d’un projet de loi de ratification dont le contenu était identique à celui proposé dans le cadre de la présente loi et avait émis un avis favorable le 5 juillet 2017.
 
 <!-- p. 912 -->
-<!-- pied-page: 672 -->
 
 ##### 4.2. MODALITÉS D’APPLICATION
 
@@ -22745,7 +22062,6 @@ Une entrée en vigueur différée a été prévue par l’ordonnance, au 1er oct
 L’ordonnance ayant été rendue applicable à Wallis-et-Futuna, les ajouts apportés au texte par la présente loi sont également rendus applicables dans ce territoire.
 
 <!-- p. 913 -->
-<!-- pied-page: 673 -->
 
 ### IV – Gestion d’actifs
 
@@ -22764,7 +22080,6 @@ C'est pourquoi, le ministre de l'économie et des finances a présenté en conse
 Ainsi, l'ordonnance n° 2017-1432 du 4 octobre 2017 portant modernisation du cadre juridique de la gestion d'actifs et du financement par la dette vise à introduire une séparation entre les véhicules d'investissement - dits « organismes de financement » - et les organismes de titrisation classique, pour permettre d'identifier sans ambiguïté le régime juridique auquel chaque véhicule juridique est soumis ; notamment en ce qui concerne le régime applicable au dépositaire et les règles de commercialisation. L'ordonnance vise également un renforcement du cadre réglementaire applicable aux dépositaires des organismes de titrisation, pour clarifier les responsabilités et missions respectives de la société de gestion et du dépositaire, et renforcer la protection des investisseurs.
 
 <!-- p. 914 -->
-<!-- pied-page: 674 -->
 
 ##### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -22787,7 +22102,6 @@ Le troisième alinéa, inspiré des textes existants s'agissant des sociétés d
 Le quatrième alinéa précise les conditions dans lesquelles un organisme de financement doit produire un document contenant une appréciation des caractéristiques des parts ou actions et des titres de créance, en supprimant l'extension à l'admission sur un marché réglementé. En effet, l'ordonnance n°2013-676 du 25 juillet 2013 modifiant le cadre juridique de la gestion d'actifs avait supprimé l'exigence de fournir ce document lors de l'admission à la négociation sur un marché réglementé des parts, actions ou titres de créances émis par l'organisme de titrisation (disposition auparavant contenue à l'article L.214-44 du code monétaire et financier).
 
 <!-- p. 915 -->
-<!-- pied-page: 675 -->
 
 Le cinquième alinéa vise à rétablir une disposition nécessaire pour la mise en œuvre de la réforme des organismes de titrisation. Cette disposition qui limite les possibilités de démarchage pour les organismes de titrisation aux seuls investisseurs qualifiés était présente à l'article L. 214-170 avant la séparation avec les organismes de financement spécialisé.
 
@@ -22806,7 +22120,6 @@ Le XVIII du présent article vise à clarifier et préciser certains articles de
 Les dispositions du projet de loi emportent principalement des impacts juridiques en cherchant à procéder à une clarification de la réglementation financière dans le cadre de la mise en œuvre de la réforme prévue par l'ordonnance n° 2017-1432 du 4 octobre 2017.
 
 <!-- p. 916 -->
-<!-- pied-page: 676 -->
 
 L’article L. 214-170 concernant l’offre au public doit être adapté compte tenu de l’élargissement de la  notion d’offre au public découlant du règlement (UE) 2017/1129455.
 
@@ -22835,7 +22148,7 @@ Projet de texte Version consolidée Directive Commentaires
 Sauf mention expresse les textes concernés sont codifiés dans le code monétaire et financier.. En gras ou rayé gras, les dispositions qui sont ajoutées ou supprimées aux fins de la transposition des dispositions de la directive.
 
 <!-- tableau id=p918-t224 pages=918 -->
-Partie législative (article 68 du PJL PACTE relatif aux mesures nécessaires pour transposer la directive relative à la réforme européenne de la hiérarchie des créanciers bancaires (Directive 2017/2399/UE) adoptée le 12 décembre 2017
+- **Titre** : Partie législative (article 68 du PJL PACTE relatif aux mesures nécessaires pour transposer la directive relative à la réforme européenne de la hiérarchie des créanciers bancaires (Directive 2017/2399/UE) adoptée le 12 décembre 2017
 
 | I. – L’article L. 613-30-3 du code monétaire et financier est ainsi modifié : 1° Au dernier alinéa du 4° du I, le mot : « prévoie » est remplacé par les mots : « et, le cas échéant, leur prospectus au sens du règlement (UE) 2017/1129 du Parlement européen et du Conseil | L. 613-30-3 I. – Dans le cas où une procédure de liquidation judiciaire est ouverte à l'encontre d'un établissement de crédit dans le cadre du livre VI du code de commerce, concourent aux répartitions dans la proportion de leurs créances admises après les créanciers titulaires d'un privilège, d'un gage, d'un nantissement ou | Article 1er […] 2) L’article 108 est remplacé par le texte suivant: Article 108 Niveau de priorité dans la | S’agissant du c) du §2 de l’article 108 de la directive modifiée, la mention « le cas échéant, le prospectus… » a été ajouté. La portée de cet ajout est cependant limitée, les informations figurant dans le prospectus ayant vocation à être annexées dans le contrat d’émission. L’ajout parait cependant nécessaire afin d’éviter |
 | --- | --- | --- | --- |
@@ -23022,7 +22335,7 @@ Les États membres appliquent ces dispositions à partir de la date de leur entr
 Sauf mention expresse les textes concernés sont codifiés dans le code monétaire et financier. En gras ou rayé gras, les dispositions qui sont ajoutées ou supprimées aux fins de la transposition des dispositions de la directive.
 
 <!-- tableau id=p930-t155 pages=930-931 -->
-Article premier Modifications de la directive 2014/59/UE
+- **Titre** : Article premier Modifications de la directive 2014/59/UE
 
 | La directive 2014/59/UE est modifiée comme suit: 1) À l’article 2, paragraphe 1, le point 48 est remplacé par le texte suivant: «48. “instruments de dette”: i) aux fins de l’article 63, paragraphe 1, points g) et j), les obligations et autres formes de dette négociables et les instruments créant ou reconnaissant une dette ou conférant le droit d’acquérir des instruments de dette; et ii) aux fins de l’article 108, les obligations et autres formes de dette |  | Absence de transposition dans le CMF de la définition donnée par l'article 2, paragraphe 1, le point 48 (titres de dette) de la BRRD. La transposition intervient directement dans le corps du dispositif. Le même schéma est conservé ici (sinon cela conduirait à donner deux définitions différentes des instruments de dette, ce qui n’apparait pas souhaitable). La condition posée par la directive vise seulement à distinguer les instruments de dette selon qu’ils comportent ou non des options, c’est-à-dire comportent des dérivés |
 | --- | --- | --- |
@@ -23250,7 +22563,7 @@ du CMF depuis l’entrée en vigueur de la loi n°2016-1691 du 9 décembre 2016 
 <!-- p. 950 -->
 
 <!-- tableau id=p950-t096 pages=950-951 -->
-Article 2 Transposition
+- **Titre** : Article 2 Transposition
 
 | 1. Les États membres mettent en vigueur les dispositions législatives, réglementaires et administratives nécessaires pour se conformer à la présente directive au plus tard le 29 décembre 2018. Ils en informent immédiatement la Commission. Les États membres appliquent ces dispositions à partir de la date de leur entrée en vigueur en droit interne. › 2. Lorsque les États membres adoptent les dispositions visées au paragraphe 1, celles-ci contiennent une référence à la présente directive ou sont accompagnées d’une telle référence lors de leur publication officielle. Les modalités de cette référence sont arrêtées par les États | II de l’article 68 du projet de loi PACTE (dispositions non codifiées) […] II° – B – Le 2° du I est applicable aux procédures de liquidation ouvertes à l’encontre des personnes qui y sont mentionnées à compter de l’entrée en vigueur de la présente loi. | Transposition non nécessaire pour le premier alinéa. › Transposition non nécessaire |
 | --- | --- | --- |
@@ -23263,7 +22576,7 @@ Article 2 Transposition
 <!-- p. 951 -->
 
 <!-- tableau id=p951-t264 pages=951 -->
-Article 3 Réexamen
+- **Titre** : Article 3 Réexamen
 
 | Au plus tard le 29 décembre 2020, la Commission réexamine l’application de l’article 108, paragraphe 1, de la directive 2014/59/UE. La Commission établit, en particulier, s’il est nécessaire d’apporter de nouvelles | Transposition non nécessaire |
 | --- | --- |
@@ -23291,7 +22604,7 @@ Transposition non nécessaire
 <!-- p. 953 -->
 
 <!-- tableau id=p953-t084 pages=953 -->
-Partie règlementaire Projet de décret précisant les conditions dans lesquelles un titre, une créance, un instrument ou un droit est considéré comme non structuré au sens du 4° du I de l’article L. 613-30-3 du code monétaire et financier
+- **Titre** : Partie règlementaire Projet de décret précisant les conditions dans lesquelles un titre, une créance, un instrument ou un droit est considéré comme non structuré au sens du 4° du I de l’article L. 613-30-3 du code monétaire et financier
 
 | Article 1er A la sous-section 2 de la section 2 du Chapitre III du titre Ier du livre VI du code monétaire et financier, après l’article R. 613-27, il est ajouté un article ainsi rédigé : « Art. R. 613-28. – I. – Sont considérés comme non structurés au sens du 4° du I de l’article L. 613-30-3 les titres, créances, instruments ou droits qui présentent les caractéristiques suivantes : | R. 613-28 (nouveau) I. – Sont considérés comme non structurés au sens du 4° du I de l’article L. 613-30-3 les titres, créances, instruments ou droits qui présentent les caractéristiques suivantes : | Article 1er […] 2) L’article 108 est remplacé par le texte suivant: Article 108 Niveau de priorité dans la hiérarchie en cas d’insolvabilité […] 2. Les États membres veillent à ce que, pour les entités visées à l’article 1er, paragraphe 1, premier alinéa, points a) à d), les créances ordinaires non garanties aient, selon leurs dispositions législatives nationales régissant la procédure normale d’insolvabilité, un rang de priorité plus élevé que celui des créances non garanties résultant des instruments de dette qui remplissent les conditions | Le décret est pris en application du III (actuel II) de l’article L. 613-30-3. Compte tenu des difficultés juridiques à définir « un titre, une créance, un instrument ou un droit non structuré » en partant d’éléments complexes de structuration dont les définitions peuvent être sujettes à discussion, il a été privilégié de définir de manière limitative les caractéristiques simples que doit présenter un titre, une créance, un instrument ou un droit pour être considéré comme non structuré. Cette approche dispense en particulier de devoir définir au regard de la directive, ce qu’est un dérivé incorporé, le cumul des conditions énumérées interdisant les options (hors remboursement anticipé), les dérivés ou d’autres types de rémunération que des taux simples (néanmoins |
 | --- | --- | --- | --- |

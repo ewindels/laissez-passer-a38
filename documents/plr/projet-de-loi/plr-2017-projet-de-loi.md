@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: N° 980 -->
 
 R É P U B L I Q U E F R A N Ç A I S E
 
@@ -99,7 +98,6 @@ par M. Gérald DARMANIN Ministre de l’action et des comptes publics
 
 <!-- p. 5 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 1 -->
 
 <!-- sommaire -->
 - Article 5 Budgets annexes – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement — p. 83
@@ -108,13 +106,11 @@ par M. Gérald DARMANIN Ministre de l’action et des comptes publics
 
 <!-- p. 6 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 5 -->
 
 ### EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 8 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 7 -->
 
 ## Les engagements pris dès mai 2017 ont été tenus
 
@@ -138,7 +134,6 @@ Le Gouvernement s’engage durablement à améliorer la transparence et l’acce
 
 <!-- p. 9 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 8 -->
 
 - La refonte de l’exposé général des motifs du projet de loi en un rapport sur l’exécution budgétaire et la situation financière de l’État.
 
@@ -158,7 +153,6 @@ L’ensemble de ces mesures permettait de sécuriser la cible de déficit public
 
 <!-- p. 10 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 9 -->
 
 ##### Une année 2017 marquée par des événements exceptionnels
 
@@ -178,7 +172,6 @@ Les dépenses de l’État ont progressé trop rapidement en 2017 sous l’effet
 
 <!-- p. 11 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 10 -->
 
 L’examen des comptes 2017 démontre par ailleurs la nécessité d’agir pour réduire nos déficits :
 
@@ -214,7 +207,6 @@ Le déficit public rapporté au PIB publié le 26 mars par l’Insee
 
 <!-- p. 12 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 11 -->
 
 ## 1. Un déficit public qui repasse sous la barre des 3 % du PIB
 
@@ -238,7 +230,6 @@ Cette accélération de la croissance témoigne du retour de la confiance des ac
 
 <!-- p. 13 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 12 -->
 
 En 2017, la consommation des ménages a ralenti (+ 1,0 % après + 2,1 % en 2016), ralentissement optique après une année 2016 où elle avait été soutenue par des événements exceptionnels (euro de football, baisse du cours du pétrole). Elle est en effet restée bien orientée dans un contexte d’évolution favorable du marché du travail avec la création de près de 240 000 emplois marchands, au plus haut depuis 2007, ce qui a permis une progression du pouvoir d’achat des ménages de 1,3 %.
 
@@ -264,7 +255,6 @@ L’Insee a publié le 26 mars 2018 les premiers résultats du compte des admini
 
 <!-- p. 14 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 13 -->
 
 Au final, sans les mesures discrétionnaires en dépenses comme en recettes mises en œuvre par le Gouvernement au second semestre de l’année 2017, nos objectifs de finances publiques n’auraient donc pas été atteints malgré l’amélioration conjoncturelle.
 
@@ -277,13 +267,12 @@ Au total, avec un déficit à 2,6 % du PIB en 2017, la France respecte l’engag
 | --- | --- | --- | --- | --- |
 | Déficit des administrations publiques (Md€) | 84 | 80 | 76 | 59 |
 | Déficit public (en pourcentage du PIB) | 3,9 | 3,6 | 3,4 | 2,6 |
-<!-- /tableau -->
 
-Source : Insee, notification du 26 mars 2018 mise à jour des révisions des comptes nationaux intégrées le 15 mai 2018 selon les principes du système européen des comptes 2010
+- **Source** : Insee, notification du 26 mars 2018 mise à jour des révisions des comptes nationaux intégrées le 15 mai 2018 selon les principes du système européen des comptes 2010
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 14 -->
 
 ## 2. Une situation financière de l’État assainie à fin 2017
 
@@ -293,7 +282,6 @@ Le déficit budgétaire s’établit à - 67,7 Md€ à fin 2017, en améliorati
 
 <!-- p. 16 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 15 -->
 
 ##### 2.2. Une nette amélioration du résultat patrimonial entre 2016 et 2017
 
@@ -347,7 +335,6 @@ L’écart entre le résultat patrimonial et le solde budgétaire s’établit �
 
 <!-- p. 17 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 16 -->
 
 -les opérations comptables traitées en opérations de trésorerie, principalement l’étalement des primes et décotes sur OAT et BTAN (+ 6,8 Md€ en 2017) ;
 
@@ -394,7 +381,7 @@ dépenses
 charges
 
 <!-- tableau id=p017-t543 pages=17 -->
-recettes
+- **Titre** : recettes
 
 | en Md€ | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -412,7 +399,6 @@ Nota : Le résultat patrimonial 2016 présenté ici est non retraité des change
 
 <!-- p. 18 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 17 -->
 
 ##### 2.3. Un déficit public réduit, au-delà du solde budgétaire
 
@@ -442,7 +428,6 @@ Solde en comptabilité nationale
 
 <!-- p. 19 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 18 -->
 
 ###### En 2017, sur le seul périmètre État, le solde d’exécution du budget s’établit à - 67,7 Md€ contre un déficit en comptabilité nationale de - 64,3 Md€, soit un écart positif de +3,4 Md€ dû au traitement différent de certaines opérations dans les deux comptabilités.
 
@@ -463,7 +448,7 @@ le solde de 0,9 Md€ (ligne « Corrections de droits constatés ») ;
 comptabilité budgétaire, à hauteur de 7,0 Md€, réduisant d’autant le besoin de financement de l’État (« ligne Opérations non budgétaires affectant le besoin de financement »). Les différences de comptabilisation portent sur les intérêts courus non échus, les obligations assimilables du Trésor (OAT) indexées sur l’inflation et l’étalement des primes et décotes.
 
 <!-- tableau id=p019-t446 pages=19 -->
-Le tableau ci-dessous retrace l’évolution de ces écarts entre comptabilité budgétaire et comptabilité nationale de 2014 à 2017.
+- **Titre** : Le tableau ci-dessous retrace l’évolution de ces écarts entre comptabilité budgétaire et comptabilité nationale de 2014 à 2017.
 
 | en Md€ | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -477,7 +462,6 @@ Le tableau ci-dessous retrace l’évolution de ces écarts entre comptabilité 
 
 <!-- p. 20 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 19 -->
 
 ##### 2.4. Un compte de résultat marqué par la hausse des produits régaliens et la baisse des charges nettes
 
@@ -491,10 +475,9 @@ Il retrace les décisions financières présentes et passées et donne une visio
 
 -des engagements hors bilan.
 
-###### COMPTE DE RÉSULTAT 2017
-
-<!-- tableau id=p020-t277 pages=20 unite="(en M€)" -->
-COMPTE DE RÉSULTAT 2017
+<!-- tableau id=p020-t277 pages=20 -->
+- **Titre** : COMPTE DE RÉSULTAT 2017
+- **Unité** : (en M€)
 
 | CHARGES |  | CHARGES › 2017 | CHARGES › 2016 retraité | PRODUITS | PRODUITS › 2017 | PRODUITS › 2016 retraité |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -533,7 +516,6 @@ Charges de fonctionnement nettes
 
 <!-- p. 21 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 20 -->
 
 L’amélioration du résultat patrimonial résulte principalement des évolutions suivantes :
 
@@ -567,7 +549,6 @@ En effet, en 2017, les produits des immobilisations financières progressent de 
 
 <!-- p. 22 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 21 -->
 
 Les charges d’intervention nettes affichent en 2017 un léger recul par rapport à 2016 (- 0,2 Md€) et s’établissent à 152,3 Md€. Il s’agit d’une inversion de tendance marquée par rapport à la hausse de + 14% enregistrée au cours de l’exercice 2016.
 
@@ -581,10 +562,9 @@ L’actif net de l’État s’élève à 1 011,2 Md€ à fin 2017. Il est prin
 
 Le passif, évalué à 2 271,7 Md€, est constitué à plus de 75 % des dettes financières de l’État, qui s’élèvent à la fin de l’exercice 2017 à 1 710,7 Md€.
 
-###### BILAN 2017
-
-<!-- tableau id=p022-t494 pages=22 unite="(en M€)" -->
-BILAN 2017
+<!-- tableau id=p022-t494 pages=22 -->
+- **Titre** : BILAN 2017
+- **Unité** : (en M€)
 
 | ACTIF | 2017 | 2016 retraité |
 | --- | --- | --- |
@@ -607,7 +587,6 @@ BILAN 2017
 
 <!-- p. 23 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 22 -->
 
 Les évolutions du bilan de l’État entre 2016 et 2017 sont principalement caractérisées par :
 
@@ -621,7 +600,6 @@ La hausse des immobilisations financières nettes, de plus de 3 %, résulte nota
 
 <!-- p. 24 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 23 -->
 
 ###### Une gestion dynamique des participations de l’État en soutien aux secteurs stratégiques
 
@@ -647,7 +625,6 @@ L’exercice 2017 est également marquée par une hausse des provisions pour ris
 
 <!-- p. 25 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 24 -->
 
 Il résulte de cette augmentation du passif de l’État plus rapide que celle des actifs une dégradation de la situation nette de l’État en 2017, soit - 1 260,5 Md€ contre - 1 210,3 Md€ en 2016.
 
@@ -655,7 +632,9 @@ Le graphique ci-dessous illustre le poids de la dette dans le passif de l’Éta
 
 Le tableau ci-dessous illustre le poids déterminant de la dette financière de l’État dans la dette publique au sens du Traité de Maastricht. En effet, la dette financière de l’État constitue l’essentiel de la dette publique, qui lui ajoute la dette des autres administrations publiques (ODAC, APUL et ASSO), des éléments de trésorerie passive de l’État comme les dépôts des correspondants du Trésor et les dettes de l’État à l’égard d’organismes tiers comme l’AFD, le FESF ou EDF.
 
-<!-- tableau id=p025-t583 pages=25 unite="(En Md€)" -->
+<!-- tableau id=p025-t583 pages=25 -->
+- **Unité** : (En Md€)
+
 | en Md€ | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Situation nette | - 6 86 | - 723 | - 757 | - 835 | - 910 | - 938 | - 1 018 | - 1 115 | - 1 210 | - 1 261 |
@@ -666,7 +645,6 @@ Le tableau ci-dessous illustre le poids déterminant de la dette financière de 
 
 <!-- p. 26 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 25 -->
 
 ##### 2.6. Des engagements hors bilan de l’État dans la continuité des années antérieures
 
@@ -674,10 +652,9 @@ Les engagements hors bilan (EHB) de l’État sont présentés dans les annexes 
 
 Les principaux engagements hors bilan de l’État en 2017 s’inscrivent dans la continuité des années antérieures et sont les suivants :
 
-###### PRINCIPAUX ENGAGEMENTS HORS BILAN 2017
-
-<!-- tableau id=p026-t269 pages=26 unite="(En Md €)" -->
-PRINCIPAUX ENGAGEMENTS HORS BILAN 2017
+<!-- tableau id=p026-t269 pages=26 -->
+- **Titre** : PRINCIPAUX ENGAGEMENTS HORS BILAN 2017
+- **Unité** : (En Md €)
 
 |  | 2017 | 2016 retraité |
 | --- | --- | --- |
@@ -698,7 +675,6 @@ L’augmentation des engagements au titre de la dette garantie par l’État (+ 
 
 <!-- p. 27 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 26 -->
 
 ## 3. Une évolution des recettes et des dépenses entre 2016 et 2017 contribuant à l’amélioration du solde budgétaire
 
@@ -738,7 +714,6 @@ Les mesures de transfert relèvent de mouvements consistant en une simple réimp
 
 <!-- p. 28 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 27 -->
 
 Exemples : transferts entre missions du budget général sous norme, transformation d’une taxe affectée plafonnée en subvention pour charge de service public.
 
@@ -764,7 +739,6 @@ L’analyse à champ courant inclut au contraire ces effets et tient compte de l
 
 <!-- p. 29 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 28 -->
 
 Décomposition de l’évolution du niveau d’exécution des recettes fiscales nettes entre 2016 et 2017
 
@@ -788,7 +762,6 @@ Enfin, outre la mesure de transfert évoquée ci-avant, les autres recettes fisc
 
 <!-- p. 30 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 29 -->
 
 ###### B. La prise en compte du retard de comptabilisation des droits d’enregistrement dans les trois comptabilités de l’État
 
@@ -806,7 +779,6 @@ L’impact de ce retard d’enregistrement sur les recettes fiscales se traduira
 
 <!-- p. 31 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 30 -->
 
 ###### C. Une progression très forte des contentieux, sous l’effet du contentieux « 3 % dividendes »
 
@@ -832,7 +804,6 @@ Les données d’exécution pour 2017 font ressortir un montant de remboursement
 
 <!-- p. 32 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 31 -->
 
 Les enjeux financiers des contentieux fiscaux sont retracés chaque année dans le bilan de l'État dans la provision pour risques sur litiges fiscaux et la provision pour charges liées à l'impôt. Les provisions pour litiges liés à l'impôt (contentieux de série, dossiers à fort enjeux, provisions statistiques) représentent 20,2 Md€ dans les comptes 2017, montant en baisse de 3,8 Md€. Cette variation s’explique essentiellement par la reprise de la provision pour risques relative à des contentieux de série qui ont fait l’objet de décisions du Conseil constitutionnel défavorables à l’administration (cf. encadré), justifiant une requalification en provision pour charges. La sincérité de ce provisionnement a été soulignée par la Cour des comptes dans le cadre de la certification des comptes 2017.
 
@@ -850,7 +821,6 @@ Le STDR a généré 8,4 Md€ de recettes en quatre ans sur la période 2014-201
 
 <!-- p. 33 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 32 -->
 
 ###### E. Des dépenses fiscales en augmentation, notamment sous l’effet du CICE
 
@@ -870,7 +840,6 @@ Les recettes non fiscales perçues au titre des procédures de soutien financier
 
 <!-- p. 34 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 33 -->
 
 Les recettes non fiscales s’élèvent à 13,8 Md€ en 2017, en diminution de - 2,4 Md€ par rapport à l’exécution 2016 qui s’établissait à un niveau particulièrement élevé. Cet écart s’explique principalement par les évolutions suivantes :
 
@@ -892,7 +861,6 @@ Mais elle provient également d’un niveau de budgétisation en LFI insuffisant
 
 <!-- p. 35 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 34 -->
 
 ##### 3.4. Une nette inflexion dans la dynamique des charges à payer
 
@@ -906,7 +874,6 @@ Les charges à payer, notion de comptabilité générale, recouvrent les dépens
 
 <!-- p. 36 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 35 -->
 
 ###### L’augmentation des restes à payer en 2017 se concentre sur quelques secteurs très ciblés, notamment le lancement des investissements d’avenir.
 
@@ -950,7 +917,6 @@ Au-delà, la hausse se concentre essentiellement sur trois missions :
 
 <!-- p. 37 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 36 -->
 
 ###### A l’inverse, les décisions prises au second semestre ont permis une diminution globale des charges à payer sur les dépenses ministérielles.
 
@@ -990,7 +956,6 @@ La loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques po
 
 <!-- p. 38 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 37 -->
 
 ##### 3.5. Une forte hausse de la masse salariale, liée aux mesures catégorielles et générales
 
@@ -1007,7 +972,7 @@ Les dépenses de titre 2 du budget général, nettes des rattachements de fonds 
 Bien que dans une moindre mesure, les dépenses de l’ensemble des autres ministères sont également en hausse, excepté celle du ministère du Travail, globalement stables.
 
 <!-- tableau id=p038-t435 pages=38 -->
-Progression de la dépense T2 d’exécution à exécution par ministère
+- **Titre** : Progression de la dépense T2 d’exécution à exécution par ministère
 
 | Ministère | Total T2 HCAS › RAP 2016 (en M€) | Total T2 HCAS › RAP 2017 (en M€) | Total T2 HCAS › Ecart (en M€) | Total T2 HCAS › Ecart (en % de l'exec.2016) | Total T2 y. c. CAS › RAP 2016 (en M€) | Total T2 y. c. CAS › RAP 2017 (en M€) | Total T2 y. c. CAS › Ecart (en M€) | Total T2 y. c. CAS › Ecart (en % de l'exec.2016) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1034,10 +999,9 @@ Après une baisse ponctuelle en 2013 (- 0,3%), liée principalement à l’exten
 
 <!-- p. 39 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 38 -->
 
 <!-- tableau id=p039-t180 pages=39 -->
-Progression de la masse salariale hors CAS pensions d’exécution à exécution
+- **Titre** : Progression de la masse salariale hors CAS pensions d’exécution à exécution
 
 |  | Exécution RAP 2016 | Exécution RAP 2017 | Progression (en M€) |
 | --- | --- | --- | --- |
@@ -1094,7 +1058,6 @@ constant
 
 <!-- p. 40 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 39 -->
 
 ##### Emplois
 
@@ -1122,7 +1085,6 @@ En ETP, l’évolution des effectifs entre le 31 décembre 2016 et le 31 décemb
 
 <!-- p. 41 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 40 -->
 
 <!-- tableau id=p041-t122 pages=41 -->
 En 2017, la vacance sous plafond - c’est-à-dire l’écart entre les plafonds d’emplois votés par le Parlement pour chaque ministère et la consommation effective des emplois - s’établit à 1,7 % pour l’ensemble des ministères (BG+BA), soit 33 133 ETP. Cette vacance sera réévaluée dans l’élaboration du PLF 2019 au regard de l’application de l’article 11 de la LPFP. Vacance sous plafond par ministère (BG + BA – chiffres 2017)
@@ -1152,7 +1114,6 @@ L’écart entre la consommation des emplois et le plafond d’emplois autorisé
 
 <!-- p. 42 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 41 -->
 
 ##### 3.6. Une moindre exécution des prélèvements sur recettes
 
@@ -1198,12 +1159,9 @@ Cette moindre exécution est expliquée par de nombreux événements intervenus 
 
 <!-- p. 43 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 42 -->
-
-###### B. Évolution des prélèvements sur recettes au profit des collectivités territoriales
 
 <!-- tableau id=p043-t128 pages=43 -->
-B. Évolution des prélèvements sur recettes au profit des collectivités territoriales
+- **Titre** : B. Évolution des prélèvements sur recettes au profit des collectivités territoriales
 
 | Prélèvements sur recettes des collectivités locales exécutés (en M€) | Exécution 2016 | Exécution 2017 | Ecart exécution 2017-2016 |
 | --- | --- | --- | --- |
@@ -1235,7 +1193,6 @@ Les prélèvements sur recettes de l’État au profit des collectivités territ
 
 <!-- p. 44 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 43 -->
 
 ##### 3.7. Un excédent des comptes spéciaux contribuant à la résorption du déficit budgétaire
 
@@ -1259,7 +1216,6 @@ En 2017, le solde des comptes spéciaux hors FMI s’élève à + 5,5 Md€, soi
 
 <!-- p. 45 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 44 -->
 
 -s’agissant du CAS « Participations financières de l’État », les dépenses 2017 visent à refonder la filière nucléaire avec la recapitalisation d’AREVA ainsi qu’à assurer les investissements futurs d’EDF ; plusieurs cessions ont également eu lieu notamment des actions Engie (2,7 Md€) et Renault (1,2 Md€) ; le solde du CAS s’exécute ainsi à - 0,8 Md€ en 2017, soit en diminution de - 2,0 Md€ par rapport à l’exécution 2016 ;
 
@@ -1267,7 +1223,6 @@ En 2017, le solde des comptes spéciaux hors FMI s’élève à + 5,5 Md€, soi
 
 <!-- p. 46 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 45 -->
 
 ## 4. Une exécution du budget 2017 caractérisée par un plan de redressement lancé dès l’été et des prévisions de recettes revues à la hausse
 
@@ -1293,7 +1248,6 @@ En 2017, le solde des comptes spéciaux hors FMI s’élève à + 5,5 Md€, soi
 
 <!-- p. 47 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 46 -->
 
 Prise en compte des budgets annexes dans la présentation du solde budgétaire
 
@@ -1325,7 +1279,6 @@ L’impôt net sur les sociétés ressort en plus-value de + 2,5 Md€ par rappo
 
 <!-- p. 48 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 47 -->
 
 L’impôt net sur le revenu ressort en plus-value de 0,5 Md€ par rapport à la prévision en LFR. La plus-value trouve son origine dans une évolution des traitements et salaires supérieure aux prévisions, un rendement du Service de traitement des déclarations rectificatives supérieur à la cible retenue et des remboursements et dégrèvements moindres qu’attendus.
 
@@ -1349,7 +1302,6 @@ Dans son audit sur la situation des finances publiques remis en juin au Gouverne
 
 <!-- p. 49 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 48 -->
 
 En exécution, ces analyses ont été en partie confirmées par la nécessité d’ouvrir des crédits pour certaines dépenses inéluctables et urgentes non financées, tels la recapitalisation d’AREVA, les refus d’apurements communautaires, la prime d’activité, le surcoût des opérations du ministère des Armées, le financement du plan formation et des contrats aidés, l’intervention en faveur des demandeurs d’asile et de l’hébergement d’urgence, l’allocation aux adultes handicapés, et les réponses aux crises sanitaires et agricoles.
 
@@ -1371,7 +1323,6 @@ De façon plus détaillée, le tableau infra présente les écarts entre la loi 
 
 <!-- p. 50 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 49 -->
 
 (enM€)
 
@@ -1379,14 +1330,12 @@ Périmètre : Missions du budget général, hors remboursements et dégrèvement
 
 <!-- p. 51 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 50 -->
 
 ##### 4.4. Des mouvements législatifs et réglementaires de grande ampleur, qui ont permis une forte réduction des reports de crédits
 
-###### A. Les modifications liées aux mesures législatives
-
-<!-- tableau id=p051-t175 pages=51 unite="(En M€)" -->
-A. Les modifications liées aux mesures législatives
+<!-- tableau id=p051-t175 pages=51 -->
+- **Titre** : A. Les modifications liées aux mesures législatives
+- **Unité** : (En M€)
 
 | Lo i de finances initiale n° 2016-1917 du 29 décembre 2016 | Lo i de finances initiale n° 2016-1917 du 29 décembre 2016 | Lo i de finances rectificative n° 2017-1640 du 1er décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1640 du 1er décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1775 du 28 décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1775 du 28 décembre 2017 Ouvertures A nnulatio ns To tal net | Lo i de finances rectificative n° 2017-1775 du 28 décembre 2017 Ouvertures A nnulatio ns To tal net | To tal des lo is de finances |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1434,7 +1383,6 @@ La loi de finances rectificative n° 2017-1775 du 28 décembre 2017 a procédé 
 
 <!-- p. 52 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 51 -->
 
 S’agissant du budget général, les modifications de crédits, nettes de remboursements et dégrèvements, se sont établies à 3,5 Md€ en AE et 3,4 Md€ en CP.
 
@@ -1464,7 +1412,6 @@ Le décret n° 2017-1639 du 30 novembre 2017 a ouvert 853 M€ en AE et 843 M€
 
 <!-- p. 53 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 52 -->
 
 Ces ouvertures ont été gagées par des annulations d’un même montant, tant en AE qu’en CP, applicables à divers programmes, sur plusieurs missions du budget général.
 
@@ -1492,7 +1439,6 @@ La fin de gestion 2017 a permis l’apurement de certaines dettes ainsi que la r
 
 <!-- p. 54 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 53 -->
 
 ###### 3. Les modifications de crédits demandées dans le projet de loi de règlement
 
@@ -1506,9 +1452,10 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 
 <!-- p. 55 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 54 -->
 
-<!-- tableau id=p055-t139 pages=55 unite="(en M€)" -->
+<!-- tableau id=p055-t139 pages=55 -->
+- **Unité** : (en M€)
+
 | Prévisions des lois de finances initiale et rectificative | Prévisions des lois de finances initiale et rectificative | Décrets d'avance Ouvertures Annulations | Décrets d'avance Ouvertures Annulations | Décret d'annulation n°2017-1183 du 20 juillet 2017 | Reports de la gestion précédente | Virements Ouvertures Annulations | Virements Ouvertures Annulations | Transferts Ouvertures Annulations | Transferts Ouvertures Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | I. Autorisations d'engagement |  |  |  |  |  |  |  |  |  |
@@ -1543,9 +1490,10 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 
 <!-- p. 56 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 EXPOSE GENERAL DES MOTIFS -->
-<!-- pied-page: 55 -->
 
-<!-- tableau id=p056-t153 pages=56 unite="(en M€)" -->
+<!-- tableau id=p056-t153 pages=56 -->
+- **Unité** : (en M€)
+
 | Répartitions Ouvertures Annulations | Répartitions Ouvertures Annulations | Fonds de concours | M odifications de crédits liées à des plus-values de recettes | Crédits ouverts | Reports à la gestion suivante | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement Ajustements de crédits Consommation Ouvertures Annulations | Projet de loi de règlement Ajustements de crédits Consommation Ouvertures Annulations | Projet de loi de règlement Ajustements de crédits Consommation Ouvertures Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 17 | - 17 | 4 287 |  | 476 975 | - 23 236 | 453 739 | 448 833 | 204 | - 5 111 |
@@ -1566,7 +1514,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 
 <!-- p. 58 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 57 -->
 
 #### DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001
 
@@ -1574,13 +1521,11 @@ La loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation
 
 <!-- p. 60 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 59 -->
 
 ### ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 62 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 61 -->
 
 #### PROJET DE LOI
 
@@ -1594,7 +1539,6 @@ Le Premier ministre, Sur le rapport du ministre de l’action et des comptes pub
 
 <!-- p. 64 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 63 -->
 
 ###### Article liminaire Solde structurel et solde effectif de l’ensemble des administrations publiques de l’année 2017
 
@@ -1602,8 +1546,9 @@ Le solde structurel et le solde effectif de l’ensemble des administrations pub
 
 1
 
-<!-- tableau id=p064-t230 pages=64 unite="(en points de produit intérieur brut - PIB)" -->
-2
+<!-- tableau id=p064-t230 pages=64 -->
+- **Titre** : 2
+- **Unité** : (en points de produit intérieur brut - PIB)
 
 | Solde structurel (1) Solde conjoncturel (2) Mesures ponctuelles et temporaires (3) | Exécuté 2017 › - 2,2 - 0,3 - 0,1 | LPFP 2018-2022 › Prévision Écart 2017 › - 2,2 0,0 - 0,6 0,3 - 0,1 0,0 | LFI 2017 › Prévision Écart 2017 › - 1,0 - 1,1 - 1,6 1,3 - 0,1 0,0 |
 | --- | --- | --- | --- |
@@ -1614,7 +1559,6 @@ Exposé des motifs : Le solde public nominal exécuté en 2017 de l’ensemble d
 
 <!-- p. 65 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 64 -->
 
 <!-- tableau id=p065-t134 pages=65 -->
 |  | Exécuté › 2017 | LPFP 2018 - 2022 | LPFP 2018 - 2022 › Prévision › 2017 | LPFP 2018 - 2022 › Écart | LFI 2017 | LFI 2017 › Prévision › 2017 | LFI 2017 › Écart |
@@ -1628,7 +1572,6 @@ Par rapport à la LPFP 2018-2022, le solde nominal est plus élevé de 0,3 point
 
 <!-- p. 66 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 65 -->
 
 ###### Article 1er Résultats du budget de l’année 2017
 
@@ -1640,7 +1583,6 @@ I – Le résultat budgétaire de l’État en 2017, hors opérations avec le Fo
 
 <!-- p. 67 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 66 -->
 
 Exposé des motifs : À la fin de chaque exercice, l’article 1er de la loi de règlement arrête le montant définitif des dépenses et des recettes de l’État et le solde budgétaire de l’exercice qui en découle. Il est à mettre en regard avec l’article 50 de la loi de finances pour 2017 du 29 décembre 2016, qui fixe les plafonds de charges, les prévisions de recettes ainsi que l’équilibre financier qui en découle selon un format analogue. A noter toutefois que le solde budgétaire présenté dans le présent projet de loi de règlement intègre pour la première fois, pour l’exercice 2017, le résultat des deux budgets annexes (« Contrôle et exploitation aériens » et « Publications officielles et information administrative ») dans la détermination du solde, permettant ainsi de renforcer la sincérité de l’information communiquée au Parlement. Le solde budgétaire de l’exercice budgétaire 2017 s’établit à - 67,7 Md€, en amélioration de +1,4 Md€ par rapport au solde de l’exercice 2016. Ce solde ressort également en amélioration par rapport aux prévisions établies par la loi de finances initiale ainsi que les lois de finances rectificatives adoptées au cours de l’exercice 2017. En effet, le solde d’exécution budgétaire 2017 excède de 1,4 Md€ la prévision établie par la LFI 2017 et de 6,4 Md€ celle de seconde loi de finances rectificative pour 2017.
 
@@ -1668,7 +1610,6 @@ Cette amélioration est principalement due à : -un hausse des recettes de l’�
 
 <!-- p. 68 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 67 -->
 
 ###### Article 2 Tableau de financement de l’année 2017
 
@@ -1709,7 +1650,6 @@ Les autres besoins de financement sont de 0,2 Md€, contre 0,9 Md€ en LFI.
 
 <!-- p. 69 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 68 -->
 
 Les ressources de financement comprennent en premier lieu 185,0 Md€ d’émissions de titres à moyen et long terme, nettes des rachats, dans le respect du programme d’émission prévu en LFI.
 
@@ -1731,10 +1671,9 @@ Compte tenu de la durée moyenne de la dette à moyen-long terme qui s’établi
 
 <!-- p. 70 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 69 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
-Besoin de financement de l’État depuis 2010 (au format du tableau de financement en vigueur depuis 2014) :
+- **Titre** : Besoin de financement de l’État depuis 2010 (au format du tableau de financement en vigueur depuis 2014) :
 
 | en milliards € | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1747,7 +1686,6 @@ Besoin de financement de l’État depuis 2010 (au format du tableau de financem
 
 <!-- p. 71 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 70 -->
 
 ###### Article 3
 
@@ -1760,7 +1698,7 @@ I. – Le compte de résultat de l’exercice 2017 est approuvé tel que présen
 1
 
 <!-- tableau id=p071-t205 pages=71 -->
-2
+- **Titre** : 2
 
 | En millions € › Charges de personnel Achats, variations de stocks et prestations externes Dotations aux amortissements, aux provisions et aux dépréciations NETTES Autres charges de fonctionnement Total des charges de fonctionnement direct (I) FONCTIONNEMENT Subventions pour charges de service public Dotations aux provisions Autres charges de fonctionnement indirect Total des charges de fonctionnement indirect (II) Total des charges de fonctionnement (III = I + II) DE Ventes de produits et prestations de service CHARGES Production stockée et immobilisée Reprises sur provisions et sur dépréciations Autres produits de fonctionnement Total des produits de fonctionnement (IV) | + | 2017 › 143 220 22 722 66 596 9 069 241 607 29 257 0 3 169 32 426 |
 | --- | --- | --- |
@@ -1795,10 +1733,9 @@ I. – Le compte de résultat de l’exercice 2017 est approuvé tel que présen
 
 <!-- p. 72 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 71 -->
 
 <!-- tableau id=p072-t134 pages=72 -->
-Tableau des produits régaliens nets
+- **Titre** : Tableau des produits régaliens nets
 
 | En millions € | 2017 |
 | --- | --- |
@@ -1818,7 +1755,7 @@ Tableau des produits régaliens nets
 <!-- /tableau -->
 
 <!-- tableau id=p072-t428 pages=72 -->
-Tableau de détermination du solde des opérations de l’exercice
+- **Titre** : Tableau de détermination du solde des opérations de l’exercice
 
 | En millions € | 2017 |
 | --- | --- |
@@ -1839,7 +1776,6 @@ II. – Le résultat comptable de l’exercice 2017 est affecté au bilan à la 
 
 <!-- p. 73 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 72 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1905,7 +1841,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2017 est appr
 
 <!-- p. 74 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 73 -->
 
 Exposé des motifs : La loi de règlement approuve le compte de résultat de l’exercice établi à partir des ressources et des charges. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que l’annexe. La présentation du compte de résultat comprend :
 
@@ -1921,7 +1856,6 @@ Exposé des motifs : La loi de règlement approuve le compte de résultat de l�
 
 <!-- p. 75 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 74 -->
 
 ###### Article 4 Budget général – Dispositions relatives aux autorisations d’engagement
 
@@ -2091,12 +2025,11 @@ et aux crédits de paiement I. Le montant des autorisations d’engagement conso
 
 <!-- p. 79 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 78 -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2017 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
 <!-- tableau id=p079-t313 pages=79 -->
-3
+- **Titre** : 3
 
 | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- |
@@ -2132,7 +2065,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 
 <!-- p. 80 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 79 -->
 
 <!-- tableau id=p080-t091 pages=80-82 -->
 | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -2269,24 +2201,21 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 
 <!-- p. 82 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 81 -->
 
 <!-- p. 83 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 82 -->
 
 Exposé des motifs : L’exercice 2017 revêt un caractère exceptionnel compte tenu du changement de mandature intervenu entre le vote de la LFI 2017 et la présente loi de règlement. L’exercice a ainsi fait l’objet de mesures de redéploiement de crédits et d’efforts d’économie importants, qui ont permis aux dépenses exécutées de respecter la prévision établie en LFR 2 pour 2017 (avec des dépenses totales de 326,8 Md€ tandis que la prévision de la LFR 2 s’établissait à 327,2 Md€) et, partant, à la France de rétablir son déficit public dans le respect de ses engagements européens. En effet, le Gouvernement a été en cours d’exercice confronté à la nécessité d’ouvrir des crédits pour certaines dépenses inéluctables et urgentes non financées, tels la recapitalisation d’AREVA, les refus d’apurements communautaires, la prime d’activité, le surcoût des opérations du ministère de la Défense, le financement du plan formation et des contrats aidés, l’intervention en faveur des demandeurs d’asile et de l’hébergement d’urgence, l’allocation aux adultes handicapés, et les réponses aux crises sanitaires et agricoles. Dès lors, la seule ouverture de crédits complémentaire effectuée par la présente loi de règlement est celle à laquelle il est nécessairement procédé lors de chaque exercice en raison de sa nature, s’agissant de crédits évaluatifs ayant une nature de dépense fiscale. Cette ouverture est effectuée sur le programme « Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) », à hauteur de 204 273 791,50 € en autorisations d’engagement et 204 293 633,00 € en crédits de paiement. La présente loi contient des données relatives aux autorisations d'engagement et aux crédits de paiement consommés durant l'année qui peuvent différer à la marge avec celles contenues dans les rapports annuels de performances. Ces derniers, en raison du temps nécessaire à leur confection, se basent en effet sur des données d’exécution qui peuvent encore varier très faiblement en raison des derniers travaux techniques de bascule des engagements. L’analyse de l’exécution 2017 montre que les principales missions portant les dépenses sont, dans l’ordre décroissant, les suivantes (contributions aux pensions comprises) : -Enseignement scolaire : 70,3 Md€ ; -Engagements financiers de l’État : 42,4 Md€ ; -Défense : 42,3 Md€ ; -Recherche et enseignement supérieur : 27,2 Md€ ; -Sécurités : 19,5 Md€. L’exercice 2017 a été marqué (à périmètre constant) par une allocation de crédits accrue aux missions suivantes : -Enseignement scolaire : +2,6 Md€ ; -Economie : +1,6 Md€ ; -Solidarité, insertion et égalité des chances : +1,2 Md€ ; -Recherche et enseignement supérieur : +1,1 Md€ ; -Défense : +1,1 Md€.
 
 <!-- p. 84 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 83 -->
 
 ###### Article 5 Budgets annexes – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
 I. Le montant des autorisations d’engagement consommées sur les budgets annexes au titre de l’année 2017 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p084-t206 pages=84 -->
-1
+- **Titre** : 1
 
 | Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non engagées et non reportées |
 | --- | --- | --- | --- |
@@ -2321,13 +2250,11 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2017 sont
 
 <!-- p. 85 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 84 -->
 
 Exposé des motifs : Pour la première fois en 2017, la présentation du solde budgétaire inclut le solde des budgets annexes, ce qui renforce la sincérité du solde budgétaire présenté au Parlement. L’article 18 de la LOLF prévoit que « des budgets annexes peuvent retracer, dans les conditions prévues par une loi de finances, les seules opérations des services de l’État non dotés de la personnalité morale résultant de leur activité de production de biens ou de prestation de services donnant lieu à paiement de redevance, lorsqu’elles sont effectuées à titre principal par lesdits services ». Deux budgets annexes ont ainsi été créés au sein du budget de l’État : le budget annexe « Contrôle et exploitation aériens » (BACEA), qui retrace les recettes et les dépenses de la direction générale de l’aviation civile (DGAC), et le budget annexe « Publications officielles et information administrative » (BAPOIA), qui retrace les recettes et les dépenses de la direction de l’information légale et administrative (DILA). Le solde des deux budgets annexes n’avait jamais été pris en compte dans le solde budgétaire de la loi de règlement, ce qui ne reflétait pas la réalité des opérations qui y sont retracées. Le solde du BACEA ressort à 115 M€ en 2017, contre une prévision nulle en LFI 2017. Cette amélioration est essentiellement due à un surplus de recettes lié, notamment, à une hausse des recettes au titre des redevances de navigation aérienne et de la taxe de l’aviation civile du fait du dynamisme du trafic aérien (progression annuelle de +6,1 % en 2017). Le solde du BAPOIA ressort quant à lui à 35 M€ en 2017, soit une amélioration de 20 M€ par rapport à la prévision inscrite en LFI 2017 qui s’explique principalement par de moindres dépenses notamment sur les achats et services extérieurs (-14 M€ par rapport à la LFI 2017) ainsi que par une diminution des charges de personnel (-5 M€ par rapport à la LFI 2017). Au total, les budgets annexes améliorent le solde budgétaire de l’État à hauteur de 0,1 Md€.
 
 <!-- p. 86 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 85 -->
 
 ###### Article 6 Comptes spéciaux – Dispositions relatives aux autorisations d’engagement, aux crédits de paiement et aux découverts autorisés.
 
@@ -2336,7 +2263,7 @@ Exposé des motifs : Pour la première fois en 2017, la présentation du solde b
 I. Le montant des autorisations d’engagement consommées sur les comptes spéciaux est arrêté, au 31 décembre 2017, par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p086-t203 pages=86 -->
-1
+- **Titre** : 1
 
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- |
@@ -2374,7 +2301,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 
 <!-- p. 87 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 86 -->
 
 <!-- tableau id=p087-t076 pages=87 -->
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -2425,12 +2351,11 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 
 <!-- p. 88 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 87 -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2017, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p088-t114 pages=88 -->
-3
+- **Titre** : 3
 
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- | --- |
@@ -2468,7 +2393,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2017, p
 
 <!-- p. 89 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 88 -->
 
 <!-- tableau id=p089-t091 pages=89-90 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -2516,7 +2440,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2017, p
 
 <!-- p. 90 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 89 -->
 
 <!-- tableau id=p090-t415 pages=90 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Majorations du découvert |
@@ -2542,12 +2465,11 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2017, p
 
 <!-- p. 91 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 90 -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2018 sont arrêtés, à la date du 31 décembre 2017, aux sommes ci-après :
 
 <!-- tableau id=p091-t129 pages=91 -->
-5
+- **Titre** : 5
 
 | Désignation des comptes spéciaux | Soldes au 31 décembre 2017 (en euros) › Débiteurs | Soldes au 31 décembre 2017 (en euros) › Créditeurs |
 | --- | --- | --- |
@@ -2595,7 +2517,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2018 à l’excepti
 
 <!-- p. 92 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 91 -->
 
 Exposé des motifs : Après avoir été légèrement excédentaire entre 2012 et 2015, le solde des comptes spéciaux hors FMI, enregistre un solde excédentaire de 5,5 Md€ pour 2017, qui contribue fortement à l’amélioration du solde budgétaire de l’État en 2017, comme en 2016.
 
@@ -2619,7 +2540,6 @@ Sur le compte de concours financiers « Prêts à des États étrangers », un s
 
 <!-- p. 93 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 92 -->
 
 Sur le compte de commerce « Opérations commerciales des domaines », un solde créditeur de 199 690 502,89 € n’est pas reporté pour tenir compte d’une évolution des recettes du compte plus dynamique que celle des dépenses. Cela permet de répondre à une critique formulée depuis 2013 par la Cour des comptes dans ses notes d’exécution budgétaire.
 
@@ -2629,7 +2549,6 @@ Sur le compte d’opérations monétaires « Pertes et bénéfices de change »,
 
 <!-- p. 94 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2017 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLES -->
-<!-- pied-page: 93 -->
 
 Fait à Paris, le 23 mai 2018 M. Édouard PHILIPPE Par le Premier ministre :
 

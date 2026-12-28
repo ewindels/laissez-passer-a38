@@ -259,7 +259,7 @@ OBJECTIF DPT-2037 : Relever les défis de la mondialisation et du développement
 #### Production scientifique des opérateurs du programme
 
 <!-- tableau id=p014-t311 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -337,7 +337,7 @@ Les principaux leviers d’action mis en œuvre sont les suivants :
 #### Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université
 
 <!-- tableau id=p018-t325 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -431,7 +431,7 @@ Pour les élèves relevant d’un dépistage infirmier dans leur 12e année, so
 #### Qualité de vie perçue des élèves de troisième
 
 <!-- tableau id=p020-t171 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -499,7 +499,7 @@ Le déploiement de la démarche « École promotrice de santé » vise égalem
 #### Proportion d'actes de violence grave signalés
 
 <!-- tableau id=p021-t700 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,7 +555,7 @@ Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la
 #### Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs
 
 <!-- tableau id=p023-t430 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -587,7 +587,7 @@ Dans le cadre des Jeux Olympiques et Paralympiques de Paris, un effort plus impo
 #### Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle
 
 <!-- tableau id=p024-t251 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -638,7 +638,7 @@ Les cibles 2021 et 2022 ont dû être revues à la baisse en raison du contexte 
 #### Prévalence du tabagisme quotidien en population de 18 ans à 75 ans
 
 <!-- tableau id=p025-t545 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -704,7 +704,7 @@ Ce futur plan complétera les axes d’intervention de l’actuel PNLT par la mi
 #### Alternatives aux poursuites (TJ)
 
 <!-- tableau id=p028-t325 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -816,7 +816,7 @@ La gendarmerie nationale :
 #### Nombre annuel des tués (France métropolitaine et départements d'outre-mer)
 
 <!-- tableau id=p030-t318 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -901,7 +901,7 @@ La gendarmerie nationale :
 #### Lutte contre les filières, l'économie souterraine et les profits illicites
 
 <!-- tableau id=p031-t683 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -959,7 +959,7 @@ Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus
 #### Lutte contre les filières, l'économie souterraine et les profits illicites
 
 <!-- tableau id=p033-t171 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1053,7 +1053,7 @@ Afin de renforcer la lutte contre l’économie souterraine et les profits illic
 #### Part des versements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p036-t321 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1134,7 +1134,7 @@ Il convient enfin de noter que le pilier thématique du nouvel instrument NDICI-
 #### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
 <!-- tableau id=p040-t201 pages=40 -->
-Mission : Action extérieure de l'État Responsable du programme : Philippe ERRERA, Directeur général des affaires politiques et de sécurité
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Philippe ERRERA, Directeur général des affaires politiques et de sécurité
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1203,7 +1203,7 @@ La mise en œuvre des crédits sur le programme 105 concourant à la politique e
 #### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 
 <!-- tableau id=p043-t193 pages=43 -->
-Mission : Aide publique au développement Responsable du programme : Aurélien LECHEVALLIER, Directeur général de la mondialisation, de la culture, de l'enseignement et du développement international
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Aurélien LECHEVALLIER, Directeur général de la mondialisation, de la culture, de l'enseignement et du développement international
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1309,7 +1309,7 @@ Enfin, la contribution versée à l’ONUDC (l’Office des Nations unies contre
 #### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p047-t346 pages=47 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1398,7 +1398,7 @@ La MILDECA bénéficie également du produit de la vente après jugement des bie
 #### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p050-t612 pages=50 -->
-Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1449,7 +1449,7 @@ en océan Pacifique : saisie de 2,5 kg de cocaïne.
 ##### Prévention et lutte contre la consommation de drogues au sein des armées
 
 <!-- tableau id=p051-t609 pages=51 -->
-Exécution 2021 LFI 2022 PLF 2023
+- **Titre** : Exécution 2021 LFI 2022 PLF 2023
 
 | Numéro et intitulé du programme ou de l’action | Crédits de paiement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1559,7 +1559,7 @@ Ces actions de formation sur le dépistage se poursuivent en 2022 en privilégia
 #### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p054-t507 pages=54 -->
-Mission : Cohésion des territoires Responsable du programme : Stanislas BOURRON, Directeur général des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Stanislas BOURRON, Directeur général des collectivités locales
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1629,7 +1629,7 @@ Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction 
 #### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p056-t520 pages=56 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,7 +1667,7 @@ Le projet doit être inscrit au plan académique de formation (PAF) et être dé
 #### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p058-t184 pages=58 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1700,7 +1700,7 @@ Enfin, le programme Unplugged, déployé à titre expérimental depuis juin 2018
 #### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p059-t474 pages=59 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1744,7 +1744,7 @@ L’action 2 « Santé scolaire », à travers la mission de suivi de la sant�
 #### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p061-t184 pages=61 -->
-Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1789,7 +1789,7 @@ La contribution budgétaire du programme 143 « Enseignement technique agricole
 #### PROGRAMME P302 – Facilitation et sécurisation des échanges
 
 <!-- tableau id=p062-t636 pages=62 -->
-Mission : Gestion des finances publiques Responsable du programme : Isabelle BRAUN-LEMAIRE, Directrice générale des douanes et droits indirects
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Isabelle BRAUN-LEMAIRE, Directrice générale des douanes et droits indirects
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1806,7 +1806,7 @@ ______________________________________________________________________________
 ##### APPLIQUER LA LOI ET LUTTER CONTRE LE TRAFIC
 
 <!-- tableau id=p063-t231 pages=63 -->
-INDICATEUR 1.1 : Lutte contre la fraude douanière et la criminalité organisée (du point de vue du citoyen)
+- **Titre** : INDICATEUR 1.1 : Lutte contre la fraude douanière et la criminalité organisée (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision actualisée | 2021 Cible | 2022 Cible | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1859,10 +1859,8 @@ Cet indicateur d’impact a été introduit en 2018 pour la douane judiciaire un
 
 ##### ________________________________________________________________________________
 
-##### FACILITATION ET SECURISATION DES ECHANGES (302)
-
 <!-- tableau id=p064-t670 pages=64 -->
-FACILITATION ET SECURISATION DES ECHANGES (302)
+- **Titre** : FACILITATION ET SECURISATION DES ECHANGES (302)
 
 | Numéro et intitulé de l’action | + | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1944,7 +1942,7 @@ La création en 2019 de la Direction nationale garde-côtes des douanes, service
 #### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p068-t184 pages=68 -->
-Mission : Justice Responsable du programme : Paul HUBER, Directeur des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Paul HUBER, Directeur des services judiciaires
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1956,7 +1954,7 @@ INDICATEUR P166
 Taux d’alternatives aux poursuites (TGI) [Programme 166]
 
 <!-- tableau id=p068-t334 pages=68 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2011,7 +2009,7 @@ Concernant les mineurs, la baisse des affaires poursuivables est de -7 % (-10 
 Pour la trajectoire 2018-2020, la cible fixée pour 2020 reste cohérente, dans la mesure où les alternatives aux poursuites restent une priorité dans les affaires concernant des mineurs. Toutefois, on constate que les poursuites de mineurs devant le juge des enfants ou le tribunal des enfants (49 000 en 2017, 48 000 en 2016, et 47000 en 2015), ainsi que celles devant un juge d’instruction (1 816 en 2017, pour 1 724 en 2015 et 1 664 en 2015), sont en constante augmentation, signe d’une évolution vers des actes plus graves commis par les mineurs, ce qui impacte à la baisse les possibilités de diriger ces mineurs vers des mesures alternatives et qui rend dès lors plus difficile l’atteinte de la cible 2020, sans que cette dernière apparaisse encore inatteignable.
 
 <!-- tableau id=p069-t618 pages=69 -->
-JUSTICE JUDICIAIRE (166)
+- **Titre** : JUSTICE JUDICIAIRE (166)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2083,11 +2081,10 @@ S’ajoutent à ces condamnations plus de 5 500 personnes pour lesquelles une c
 | % OP | 71 % | 69 % | 67 % | 69 % | 69 % | 78 % |
 | % CRPC | 9 % | 9 % | 10 % | 10 % | 11 % | 7 % |
 | Personnes dans les affaires classées après composition pénale | 8 513 | 8 855 | 8 662 | 8 568 | 7 773 | 5 557 |
+
+- **Source** : Ministère de la justice/SDSE, Tables SID-CASSIOPEE, traitement DACG/PEPP
+- **Champ** : tribunaux correctionnels, tribunaux pour enfants et juges des enfants.
 <!-- /tableau -->
-
-Source : Ministère de la justice/SDSE, Tables SID-CASSIOPEE, traitement DACG/PEPP
-
-Champ : tribunaux correctionnels, tribunaux pour enfants et juges des enfants.
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2023 Politique de lutte contre les drogues et les conduites addictives Présentation des crédits par programme DPT 73 -->
@@ -2154,7 +2151,7 @@ En 2020, moins de 30 000 personnes ont été condamnées pour trafic de stupéf
 <!-- entete-page: 76 Politique de lutte contre les drogues et les conduites addictives DPT Présentation des crédits par programme PLF 2023 -->
 
 <!-- tableau id=p076-t132 pages=76 -->
-Condamnations pour trafic de stupéfiant, selon l’infraction principale
+- **Titre** : Condamnations pour trafic de stupéfiant, selon l’infraction principale
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2165,16 +2162,15 @@ Condamnations pour trafic de stupéfiant, selon l’infraction principale
 | Autres-Trafic | 2 134 | 2 200 | 2 374 | 2 760 | 2 767 | 2 168 |
 | Ensemble | 36 501 | 37 907 | 38 020 | 35 560 | 36 281 | 29 022 |
 | Evolution N/N-1 |  | 4 % | 0 % | -6 % | 2 % | -20 % |
+
+- **Source** : Ministère de la justice/SDSE, Tables SID-CASSIOPEE, traitement DACG/PEPP
+- **Champ** : tribunaux correctionnels, tribunaux pour enfants et juges des enfants.
 <!-- /tableau -->
-
-Source : Ministère de la justice/SDSE, Tables SID-CASSIOPEE, traitement DACG/PEPP
-
-Champ : tribunaux correctionnels, tribunaux pour enfants et juges des enfants.
 
 #### PROGRAMME P107 – Administration pénitentiaire
 
 <!-- tableau id=p076-t370 pages=76 -->
-Mission : Justice Responsable du programme : Laurent RIDEL, Directeur de l'administration pénitentiaire
+- **Titre** : Mission : Justice Responsable du programme : Laurent RIDEL, Directeur de l'administration pénitentiaire
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2330,7 +2326,7 @@ De ce fait, l’évaluation financière de la participation du programme 107 à 
 #### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p080-t184 pages=80 -->
-Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2452,7 +2448,7 @@ La DPJJ participera à l’élaboration de la future stratégie gouvernementale 
 #### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p084-t184 pages=84 -->
-Mission : Outre-mer Responsable du programme : Sophie BROCAS, Directrice générale des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Sophie BROCAS, Directrice générale des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2513,7 +2509,7 @@ Par ailleurs, ces mesures s’articulent avec les autres plans gouvernementaux, 
 Enfin, la loi de financement de la sécurité sociale 2019, dans son article 11, a introduit l’alignement en 5 ans des taxes sur les boissons alcooliques d’outre-mer à celles des taxes de métropole. Les recettes ainsi collectées sont destinées à alimenter le fonds de lutte contre les addictions liées aux substances psychoactives (article 57 de la loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019). Créé au sein de la Caisse nationale de l’assurance maladie, ce fonds comprend une section qui retrace les actions à destination de l’outre-mer. Le décret n° 2019-622 du 21 juin 2019 relatif au fonds de lutte contre les addictions liées aux substances psychoactives en précise les règles de fonctionnement, avec, notamment, la participation de la DGOM au comité d’orientation stratégique (COS). La loi de financement de la sécurité sociale pour 2022, dans son article 84, est venu élargir le périmètre d’intervention de ce fonds à l’ensemble du champ des addictions. Par conséquent, il couvre désormais, en complément des addictions liées aux substances psychoactives, les addictions sans substance telles que les usages problématiques des écrans, des jeux vidéo ou des jeux d’argent et de hasard.
 
 <!-- tableau id=p085-t722 pages=85 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2021 › Autorisations d’engagement | Exécution 2021 › Crédits de paiement | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2532,7 +2528,7 @@ Concernant le fonds de lutte contre les addictions, les axes prioritaires défin
 #### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p086-t330 pages=86 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
 
 |  | Exécution 2021 | Exécution 2021 | LFI + LFRs 2022 | LFI + LFRs 2022 | PLF 2023 | PLF 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2689,7 +2685,7 @@ Un MOOC « conduites addictives » est accessible depuis le printemps 2021, d�
 #### PROGRAMME P231 – Vie étudiante
 
 <!-- tableau id=p091-t184 pages=91 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l'enseignement supérieur et de l'insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l'enseignement supérieur et de l'insertion professionnelle
 
 |  | Exécution 2021 | Exécution 2021 | LFI + LFRs 2022 | LFI + LFRs 2022 | PLF 2023 | PLF 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2749,7 +2745,7 @@ Des actions liées à la lutte contre les conduites addictives sont financées p
 #### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
 <!-- tableau id=p093-t358 pages=93 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2780,7 +2776,7 @@ La contribution budgétaire du programme 142 « Enseignement supérieur et rech
 #### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
 <!-- tableau id=p094-t518 pages=94 -->
-Mission : Santé Responsable du programme : Jérôme SALOMON, Directeur général de la santé
+- **Titre** : Mission : Santé Responsable du programme : Jérôme SALOMON, Directeur général de la santé
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2794,7 +2790,7 @@ Mission : Santé Responsable du programme : Jérôme SALOMON, Directeur généra
 ##### Indicateurs programme 204 : Prévalence du tabagisme quotidien en population de 18 à 75 ans
 
 <!-- tableau id=p094-t685 pages=94 -->
-[Éléments extraits du PAP du programme]
+- **Titre** : [Éléments extraits du PAP du programme]
 
 | Numéro et intitulé de l’action | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3199,7 +3195,7 @@ Depuis 2022 les écrans, les jeux d’argent et de hasard ainsi que les jeux vid
 #### PROGRAMME P304 – Inclusion sociale et protection des personnes
 
 <!-- tableau id=p108-t278 pages=108 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Virginie LASSERRE, Directrice générale de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Virginie LASSERRE, Directrice générale de la cohésion sociale
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3240,7 +3236,7 @@ Le projet de l’association Convergence, qui vise à faciliter l’accès des g
 #### PROGRAMME P219 – Sport
 
 <!-- tableau id=p109-t302 pages=109 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3327,7 +3323,7 @@ En 2021, 145 000 volontaires ont pu réaliser une mission de service civique d
 #### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p112-t278 pages=112 -->
-Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3380,7 +3376,7 @@ Trois autres actions du programme police nationale contribuent d’autre part de
 La lutte contre les trafics de stupéfiants constitue un enjeu sécuritaire de niveau national et une priorité majeure pour la police nationale. En 2021, le nombre de mis en cause pour infraction à la législation sur les stupéfiants repart à la hausse après un fort recul en 2020.
 
 <!-- tableau id=p113-t516 pages=113 -->
-En France métropolitaine, l’évolution 2014-2021 des faits constatés s’établit comme suit :
+- **Titre** : En France métropolitaine, l’évolution 2014-2021 des faits constatés s’établit comme suit :
 
 | Année | Faits constatés | Variation N/N-1 |
 | --- | --- | --- |
@@ -3392,9 +3388,9 @@ En France métropolitaine, l’évolution 2014-2021 des faits constatés s’ét
 | › 2019 | 30 004 | \+6,7 % |
 | › 2020 | 26 881 | -10,4 % |
 | 2021 | 32 357 | \+20 % |
-<!-- /tableau -->
 
-Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente) et 58 (autres infractions à la législation sur les stupéfiants – ex : provocation à l’usage), à l’exclusion de l’index 57 (usages simples)
+- **Source** : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente) et 58 (autres infractions à la législation sur les stupéfiants – ex : provocation à l’usage), à l’exclusion de l’index 57 (usages simples)
+<!-- /tableau -->
 
 Les mesures de restrictions mises en œuvre dans le cadre de l’état d’urgence sanitaire ont perturbé les modes opératoires des trafiquants de produits stupéfiants, sans mettre un terme à leurs activités. La baisse de la demande a amplifié le phénomène d’ubérisation de la drogue, avec le mode opératoire davantage usité des livraisons à domicile et le rôle renforcé des plateformes d’appels complété par une utilisation des réseaux sociaux. Dans ce contexte, l’action contre la drogue s’est poursuivie et s’est intensifiée notamment dans le cadre du plan de lutte contre les stupéfiants.
 
@@ -3545,7 +3541,7 @@ Dans le cadre du renforcement des brigades cynophiles de recherche de produits s
 #### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p119-t414 pages=119 -->
-Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3688,7 +3684,7 @@ Les chiffres relevés sur la période 2020/2021, démontrent une très nette aug
 #### PROGRAMME P207 – Sécurité et éducation routières
 
 <!-- tableau id=p124-t266 pages=124 -->
-Mission : Sécurités Responsable du programme : Florence GUILLAUME, Déléguée à la sécurité routière
+- **Titre** : Mission : Sécurités Responsable du programme : Florence GUILLAUME, Déléguée à la sécurité routière
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3921,7 +3917,7 @@ Un groupe de travail « addictions et Sécurité Routière » va se réunir à
 #### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p131-t184 pages=131 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Jean-Benoît ALBERTINI, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Jean-Benoît ALBERTINI, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé du programme | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3958,7 +3954,7 @@ L’estimation financière 2023 a été faite sur la base des hypothèses d’é
 #### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p132-t304 pages=132 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
 
 |  | Exécution 2021 | Exécution 2021 | LFI + LFRs 2022 | LFI + LFRs 2022 | PLF 2023 | PLF 2023 |
 | --- | --- | --- | --- | --- | --- | --- |

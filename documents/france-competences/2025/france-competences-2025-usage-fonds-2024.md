@@ -530,10 +530,8 @@ et leur famille (hors rémunération8), 34 % d’aides reçues par l’entrepris
 
 ###### 2. LES COÛTS UNITAIRES ENGAGÉS ET LEUR ÉVOLUTION EN 2021, 2022 ET 2023
 
-###### En euros
-
 <!-- tableau id=p012-t104 pages=12 -->
-En euros
+- **Titre** : En euros
 
 | Nature des coûts | 2021 | 2022 | 2023 | Évolution 2021-2022 | Évolution 2022-2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -563,10 +561,8 @@ Les OPCO et l’État restent les principaux financeurs finaux en volume. Néanm
 
 ###### he sur la première année du contrat pour un montant maximum de 6 000 euros 3. .
 
-###### 3. DES ENGAGEMENTS NETS DES ANNULATIONS EN BAISSE EN 2023 En millions d’euros
-
 <!-- tableau id=p012-t569 pages=12 -->
-\3.   DES ENGAGEMENTS NETS DES ANNULATIONS EN BAISSE EN 2023 En millions d’euros
+- **Titre** : 3.   DES ENGAGEMENTS NETS DES ANNULATIONS EN BAISSE EN 2023 En millions d’euros
 
 | Financeurs finaux | Engagements nets des annulations 2022 | Engagements nets des annulations 2023 | Évolution 2022-2023 | Poids des financeurs finaux 2023 |
 | --- | --- | --- | --- | --- |
@@ -978,10 +974,8 @@ En 2023, les OFA ont comptabilisé un total de charges d’environ 8,3 milliards
 
 ###### 1. CHARGES, PRODUITS ET RÉSULTAT NET DES OFA
 
-###### En millions d’euros
-
 <!-- tableau id=p017-t383 pages=17 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -2760,10 +2754,8 @@ sont suivies dans l’annexe du projet de loi de finances, dite « Jaune budgét
 
 ###### DESTINÉES AUX PERSONNES EN RECHERCHE D’EMPLOI
 
-###### En millions d’euros
-
 <!-- tableau id=p040-t338 pages=40 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |

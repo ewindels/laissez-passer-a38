@@ -147,10 +147,8 @@ Différentes dans leur objet comme dans leur finalité, les deux dotations const
 
 ### 1.1 La programmation initiale
 
-###### Tableau n° 1 : exécution 2019 et programmation 2020 de la mission Crédits non répartis
-
 <!-- tableau id=p010-t348 pages=10 -->
-Tableau n° 1 :  exécution 2019 et programmation 2020 de la mission Crédits non répartis
+- **Titre** : Tableau n° 1 :  exécution 2019 et programmation 2020 de la mission Crédits non répartis
 
 | En M€ | + | PLF 2019 | LFI 2019 | Exéc. 2019 | PLF 2020 | LFI 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -162,9 +160,9 @@ Tableau n° 1 :  exécution 2019 et programmation 2020 de la mission Crédits no
 | › | CP | 124 | 124 | 83,64 | 124 | 124 |
 | › Total mission | AE | 503 | 476,75 | 109,67 | 450 | 440 |
 | ›› | CP | 203 | 176,75 | 109,67 | 150 | 140 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Avec 440 M€ en AE et 140 M€ en CP en loi de finances initiale (LFI), le montant des crédits de la mission Crédits non répartis pour l’année 2020 se maintient à un niveau similaire à ceux votés ces deux dernières années en LFI.
 

@@ -210,10 +210,8 @@ Le ministère en convient et reconnaît, dans sa réponse à la Cour, cette sous
 
 L’année 2016 a laissé une dette de contentieux d’environ 30,2 M€, en forte augmentation par rapport à l’exercice précédent. Les crédits inscrits au PLF 2017 s’élevaient à 55 M€. Après application de la réserve de précaution, ce montant a été ramené à 50,6 M€. Pourtant, dès la programmation, la prévision de dépense de la direction des libertés publiques et des affaires juridiques (DLPAJ) s’établissait à 115,3 M€ reports de charge inclus. Cette programmation, affichée à l’avis au programme pour 2017, a été confirmée en CRG1 puis portée à 144,36 M€ en CRG 2 dont 33,6 M€ de contentieux exceptionnels. En 2017, le montant total des crédits mis à disposition du BOP contentieux s’est élevé à 149,79 M€ en AE/CP. Au 31 décembre 2017, le montant des crédits consommés s’est élevé à 139,93 M€ en AE et 139,34 M€ en CP.
 
-###### Tableau n° 1 : Évolution des dépenses de contentieux
-
 <!-- tableau id=p013-t394 pages=13 -->
-Tableau n° 1 : Évolution des dépenses de contentieux
+- **Titre** : Tableau n° 1 : Évolution des dépenses de contentieux
 
 | M€ | LFI | Réalisation | Part des crédits ouverts en LFI dans le réalisé |
 | --- | --- | --- | --- |
@@ -225,9 +223,9 @@ Tableau n° 1 : Évolution des dépenses de contentieux
 | 2015 | 63,3 | 97,9 | 64,66 % |
 | 2016 | 43,3 | 84,09 | 50,6 % |
 | 2017 | 55,00 | 139,34 | 39,47 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de l’intérieur et LFI
+- **Source** : Cour des comptes, d’après ministère de l’intérieur et LFI
+<!-- /tableau -->
 
 L’anticipation des charges de contentieux peut être difficile puisque par essence, elles ne peuvent faire l’objet d’une prévision certaine tant en termes de risque que de dépenses. Toutefois, la méthode consistant à fonder une prévision de dépense sur la dépense moyenne des années antérieures se révèle juste a posteriori. De la même manière, l’imprévisibilité des contentieux exceptionnels doit être relativisée. Ces contentieux dits exceptionnels étaient pour la plupart déjà connus mais n’avaient pas été intégrés dans la prévision de dépenses du programme du fait des arbitrages ministériel et interministériels en attente sur l’imputation des dépenses. En définitive, les crédits réellement imprévisibles, concernaient le contentieux EDF Martinique (EDF Sara) qui a fait l’objet d’une décision de la Cour administrative d’appel de Bordeaux le 27 juillet 2017 pour un montant imputable au ministère de l’intérieur de 20,2 M€. Les autres contentieux exceptionnels relèvent de décisions de justice prises en 2016.
 
@@ -288,10 +286,8 @@ Enfin, s’agissant du programme 216 – CPPI, si le DPGECP reçoit le visa du C
 
 ### 1.2 La gestion des crédits
 
-###### Tableau n° 2 : Des crédits initiaux aux crédits consommés
-
 <!-- tableau id=p018-t241 pages=18 -->
-Tableau n° 2 : Des crédits initiaux aux crédits consommés
+- **Titre** : Tableau n° 2 : Des crédits initiaux aux crédits consommés
 
 | En M€ | Programme 216 AE CP | Programme 216 AE CP | Programme 232 AE CP | Programme 232 AE CP | Programme 307 AE CP | Programme 307 AE CP | Total mission AGTE AE CP | Total mission AGTE AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,9 +309,9 @@ Tableau n° 2 : Des crédits initiaux aux crédits consommés
 | Annulation de crédits gelés ( d ) | 8,00 | 1,70 | 11,24 | 12,98 | 50,70 | 50,25 | 69,94 | 64,93 |
 | Crédits disponibles | 942,57 | 955,91 | 474,17 | 467,02 | 1 788,97 | 1 749,94 | 3 206 | 3 173 |
 | Crédits consommés | 923,64 | 943,50 | 381,05 | 370,84 | 1 725,43 | 1 705,28 | 3 030 | 3 020 |
-<!-- /tableau -->
 
-Source : Cour des comptes - données Ministère de l’intérieur et Chorus
+- **Source** : Cour des comptes - données Ministère de l’intérieur et Chorus
+<!-- /tableau -->
 
 ##### 1.2.1 Un dégel des crédits au profit des dépenses de contentieux du programme 216 – CPPI et de remboursement des campagnes électorales pour le programme 232 - VPCA
 
@@ -350,9 +346,9 @@ Réserve en fin de
 | › Réserve initiale | gestion |
 |  | Dégel initial |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes – données ministère de l’intérieur
+- **Source** : Cour des comptes – données ministère de l’intérieur
+<!-- /tableau -->
 
 La réserve de précaution a été appliquée de manière proportionnelle à tous les autres crédits de la mission. Au regard de la situation relative aux crédits de contentieux et du sous-dimensionnement des crédits pour faire face aux besoins exprimés par le responsable de programme, il est surprenant que la mise en réserve ait été appliquée à l’identique à ces crédits pourtant inéluctables.
 
@@ -466,17 +462,15 @@ Le rapport de la Cour relatif à la situation et les perspectives des finances p
 
 ##### 1.3.1 Évolution de la dépense exécutée 2016 – 2017
 
-###### Tableau n° 3 : Évolution de la dépense 2016 – 2017
-
 <!-- tableau id=p026-t313 pages=26 -->
-Tableau n° 3 : Évolution de la dépense 2016 – 2017
+- **Titre** : Tableau n° 3 : Évolution de la dépense 2016 – 2017
 
 | M€ | LFI 2016 | Crédits disponibles 2016 | Exéc. 2016 | LFI 2017 | Crédits disponibles 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission AGTE | 2 549 | 2 752 | 2 700 | 3 106 | 3 173 | 3 019 |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 Les crédits accordés à la mission en 2017 sont supérieurs à ceux de 2016 : + 22 % en LFI et + 15 % en crédits disponibles. Cette évolution s’explique en grande partie par les crédits en hausse du programme 232 – VPCA, du fait d’une année électorale chargée. L’exécution budgétaire reflète cette tendance à la hausse mais dans des proportions moindres (+ 12 %) en raison d’une consommation des crédits de 95,81 %, en recul par rapport à l’exécution 2016 (98,1 %), et notamment d’une moindre réalisation des crédits du programme 232 – VPCA.
 
@@ -489,10 +483,8 @@ La comparaison entre l’exécution 2017 et la LPFP 2017 montre une sous-consomm
 <!-- p. 27 -->
 <!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 27 -->
 
-###### Tableau n° 4 : Comparaison LPFP – exécution 2017 (mission AGTE)
-
 <!-- tableau id=p027-t204 pages=27 -->
-Tableau n° 4 : Comparaison LPFP – exécution 2017 (mission AGTE)
+- **Titre** : Tableau n° 4 : Comparaison LPFP – exécution 2017 (mission AGTE)
 
 | En CP (M€) | 2017 |
 | --- | --- |
@@ -504,9 +496,9 @@ Tableau n° 4 : Comparaison LPFP – exécution 2017 (mission AGTE)
 | Contribution de la mission au CAS pensions (e) | 574,93 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) | 2 357,42 |
 | Écart Exécution-LPFP (III=I-II) | 56,39 |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 Le programme 216 – CPPI dépasse la norme de la LPFP de 44,5 M€. Cette situation s’explique essentiellement par l’exécution des dépenses de contentieux et l’effort consenti dans le cadre du pacte de sécurité, tempérés par des mouvements négatifs sur le titre 2 (10 M€ en amendements et 25 M€23 de rétro-transfert des personnels déconcentrés de sécurité routière).
 
@@ -530,7 +522,7 @@ La gestion par le responsable de programme des rétablissements de crédits doit
 Tableau n° 5 : Rétablissements de crédits intervenus
 
 <!-- tableau id=p028-t506 pages=28 -->
-sur le programme216 - CPPI
+- **Titre** : sur le programme216 - CPPI
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -563,10 +555,8 @@ Pour le programme 307 – AT, ces restes à payer ont connu une hausse de 62,87 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Évolution des restes à payer du programme 307 – AT (2015 – 2017)
-
 <!-- tableau id=p030-t286 pages=30 -->
-Tableau n° 6 : Évolution des restes à payer du programme 307 – AT (2015 – 2017)
+- **Titre** : Tableau n° 6 : Évolution des restes à payer du programme 307 – AT (2015 – 2017)
 
 | Restes à payer (hors charges à payer) | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -574,9 +564,9 @@ Tableau n° 6 : Évolution des restes à payer du programme 307 – AT (2015 –
 | › Programme national d’équipement | 17,6 M€ | 12,24 M€ | 22,74 M€ |
 | ›› Plan national informatique et production de la carte nationale d’identité | 12,02 M€ | 16,3 M€ | 22,74 M€ |
 | ››› Divers marchés pluriannuels | 13,13 M€ | 27,78 M€ | 31,46 M€ |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 Pour le programme 232 – VPCA, il s’agit notamment de dépenses liées à l’organisation des différents scrutins, le paiement du loyer de la CNCCFP et les opérations liées à l’entretien et la sécurisation des bâtiments cultuels en Alsace et en Moselle.
 
@@ -629,10 +619,8 @@ L’administration n’a pas communiqué à la Cour les prévisions d’investis
 
 ##### 2.1.1 Le plafonds d’emplois et le schéma d’emplois
 
-###### Tableau n° 7 : Évolution et exécution du plafond d’emplois 2015-2017 (en ETPT)
-
 <!-- tableau id=p033-t319 pages=33 -->
-Tableau n° 7 : Évolution et exécution du plafond d’emplois 2015-2017 (en ETPT)
+- **Titre** : Tableau n° 7 : Évolution et exécution du plafond d’emplois 2015-2017 (en ETPT)
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -661,9 +649,9 @@ Tableau n° 7 : Évolution et exécution du plafond d’emplois 2015-2017 (en ET
 | › P216 | - 328 | - 320 | - 272 |
 | › P232 | - | - 1 | - 1 |
 | › P307 | - 686 | - 485 | - 387 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -697,19 +685,17 @@ Le respect du schéma d’emplois et de la programmation des crédits de titre 2
 
 ##### 2.1.2 L’évolution de la masse salariale
 
-###### Tableau n° 8 : Évolution de la masse salariale entre 2016 et 2017
-
 <!-- tableau id=p035-t233 pages=35 -->
-Tableau n° 8 : Évolution de la masse salariale entre 2016 et 2017
+- **Titre** : Tableau n° 8 : Évolution de la masse salariale entre 2016 et 2017
 
 | en M € | P 216-CPPI | P 232-VPCA | P 307-AT | Total mission |
 | --- | --- | --- | --- | --- |
 | Exéc. 2016 | 439,86 | 13,38 | 1 455,28 | 1 908,93 |
 | LFI 2017 | 483,54 | 45,18 | 1 510,49 | 2 039,22 |
 | Exéc. 2017 | 442,74 | 22,9 | 1 483,42 | 1 949,06 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données Chorus
+- **Source** : Cour des comptes – données Chorus
+<!-- /tableau -->
 
 La masse salariale de la mission a été majorée de 2,1 % entre 2016 et 2017. Cette majoration est due à la conjonction de plusieurs facteurs :
 
@@ -746,10 +732,8 @@ Source : Cour des comptes – données MI et Chorus
 
 ### 2.2 Les dépenses de fonctionnement de l’État
 
-###### Tableau n° 9 : Dépenses de fonctionnement de la mission par programme 2016 – 2017
-
 <!-- tableau id=p036-t621 pages=36 -->
-Tableau n° 9 : Dépenses de fonctionnement de la mission par programme 2016 – 2017
+- **Titre** : Tableau n° 9 : Dépenses de fonctionnement de la mission par programme 2016 – 2017
 
 | En M€ | LFI 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- |
@@ -757,9 +741,9 @@ Tableau n° 9 : Dépenses de fonctionnement de la mission par programme 2016 –
 | Programme 307 | 134,2 | 131,2 | 163,9 |
 | Programme 232 | 2,6 | 321,0 | 249,5 |
 | Total Mission | 424,26 | 782,59 | 815,56 |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 37 -->
@@ -783,10 +767,8 @@ Les pistes d’optimisation pour le programme résident essentiellement dans la 
 
 ### 2.3 Les dépenses d’intervention
 
-###### Tableau n° 10 : Dépenses d’intervention de la mission en 2017
-
 <!-- tableau id=p038-t364 pages=38 -->
-Tableau n° 10 : Dépenses d’intervention de la mission en 2017
+- **Titre** : Tableau n° 10 : Dépenses d’intervention de la mission en 2017
 
 | Catégorie | Liste | Montant 2017 (M€) |
 | --- | --- | --- |
@@ -800,9 +782,9 @@ Tableau n° 10 : Dépenses d’intervention de la mission en 2017
 | › | Fonds interministériel de prévention de la délinquance | 71.1 |
 | Redevance ANTS pour services rendus |  | 33.2 |
 | Total |  | 202,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données ministère de l’intérieur
+- **Source** : Cour des comptes – données ministère de l’intérieur
+<!-- /tableau -->
 
 [^26]: 26 Une mesure nouvelle d’1M€ en 2017 a été votée sur le programme 232 – VPCA pour le répertoire électoral unique. Partant du constat du rapport parlementaire n° 2173 "Mieux établir nos listes électorales pour revitaliser notre démocratie" selon lequel près d'un électeur sur 5 est mal inscrit, non-inscrit ou doublement inscrit, cette mesure vise à mettre en œuvre la loi n° 2016-1048 du 1er août 2016 qui crée un répertoire électoral unique duquel seront extraites les listes électorales, municipales et consulaires. Si le ministère de l'intérieur est maître d'ouvrage, le répertoire sera géré par l'INSEE.
 
@@ -846,7 +828,7 @@ Comme elles participent toutes deux au processus de délivrance des titres sécu
 <!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 41 -->
 
 <!-- tableau id=p041-t201 pages=41 -->
-Tableau n° 11 : Flux financiers entre la mission AGTE et l’ANTS (2016 – 2017)
+- **Titre** : Tableau n° 11 : Flux financiers entre la mission AGTE et l’ANTS (2016 – 2017)
 
 | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS |
 | --- | --- | --- |
@@ -860,9 +842,9 @@ Tableau n° 11 : Flux financiers entre la mission AGTE et l’ANTS (2016 – 201
 | Montants versés par l’ANTS au programme 216 – CPPI |  |  |
 | › 2016 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application SIV | 1,9 M€ (AE/CP) |
 | ›› 2017 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application SIV | 3,05 M€ (AE/CP) |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 ###### 2.5.1.2 Des effectifs à la hausse
 
@@ -873,19 +855,17 @@ L’agence est un acteur essentiel de la réforme portée par le PPNG (voir 1.4.
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 12 : État annuel des effectifs de l’ANTS par catégorie (2016 – 2017)
-
 <!-- tableau id=p042-t322 pages=42 -->
-Tableau n° 12 : État annuel des effectifs de l’ANTS par catégorie (2016 – 2017)
+- **Titre** : Tableau n° 12 : État annuel des effectifs de l’ANTS par catégorie (2016 – 2017)
 
 | ETPT | 31/12/2016 | 31/12/2017 |
 | --- | --- | --- |
 | Fonctionnaires détachés | 23,57 | 24,30 |
 | Contractuels de droit public | 89,4 | 103,76 |
 | Total | 112,9730 | 128,06 |
-<!-- /tableau -->
 
-Sources : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 ###### 2.5.1.3 Des dépenses de fonctionnement (hors dépenses de personnel) stables en 2017, qui s’accélèrent en 2018
 

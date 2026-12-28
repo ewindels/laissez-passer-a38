@@ -190,7 +190,7 @@ La sous-budgétisation initiale de la mission a donc été confirmée : en gesti
 <!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t122 pages=12 -->
-Tableau n° 1 : Exécution 2017 en AE sur la mission ETL
+- **Titre** : Tableau n° 1 : Exécution 2017 en AE sur la mission ETL
 
 | Autorisations d'engagement (en milliers d'€) | P.177 | P.109 | P.135 | P.337 | Mission | Mission hors P.337 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -209,9 +209,9 @@ Tableau n° 1 : Exécution 2017 en AE sur la mission ETL
 | Fonds de concours et attributions de produits | 360,59 |  | 366 363,018 |  | 366 723,60 | 366 723,60 |
 | Total des crédits disponibles | 2 142 727,97 | 15 515 019,16 | 595 173,95 | 0 | 18 252 921,08 | 18 252 921,08 |
 | Crédits consommés | 2 071 025,46 | 15 514 966,169 | 567 413,7010 | 0 | 18 153 405,32 | 18 153 405,32 |
-<!-- /tableau -->
 
-Source : Cour des comptes, retraitement avec les données DHUP-DGCS-CHORUS.
+- **Source** : Cour des comptes, retraitement avec les données DHUP-DGCS-CHORUS.
+<!-- /tableau -->
 
 [^7]: 7 Ce montant ne tient pas compte des « AE techniques » bloquées en gestion en 2016, non reportées en 2017 et qui feront l’objet d’une annulation en loi de règlement 2016. 8 Ce montant ne tient pas compte des AE qui ont été bloquées en gestion et qui seront annulées en loi de règlement 2017 (voir partie relative au FNAP). 9 Reste à payer de 6 500 euros au titre de crédits engagés sur la réserve parlementaire au bénéfice d’une association. 10 Les données Chorus indiquent un niveau de consommation d’AE de 541,14 M€. Il s’agit d’un montant de consommation brute qui ne tient pas compte des retraits d’engagement effectués en 2017 (50,3 M€) dont 24,03 M€ ont été recyclés puisqu’intervenant sur un exercice non-antérieur. Le chiffre de consommation de 567,41 M€ a été validé par le CBCM.
 
@@ -219,7 +219,7 @@ Source : Cour des comptes, retraitement avec les données DHUP-DGCS-CHORUS.
 <!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 13 -->
 
 <!-- tableau id=p013-t122 pages=13 -->
-Tableau n° 2 : Exécution 2017 en CP sur la mission ETL
+- **Titre** : Tableau n° 2 : Exécution 2017 en CP sur la mission ETL
 
 | Crédits de paiement (en milliers d'€) | P.177 | P.109 | P.135 | P.337 | Mission | Mission hors P.337 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -238,9 +238,9 @@ Tableau n° 2 : Exécution 2017 en CP sur la mission ETL
 | Fonds de concours et attributions de produits | 360,59 |  | 366 363,01 |  | 366 723,60 | 366 723,60 |
 | Total des crédits disponibles | 2 059 261,68 | 15 515 019,16 | 720 53,54 | 0 | 18 294 812,38 | 18 294 812,38 |
 | Crédits consommés | 1 963 039,65 | 15 514 959,66 | 611 331,5311 | 0 | 18 089 330,84 | 18 089 330,84 |
-<!-- /tableau -->
 
-Source : Cour des comptes, retraitement avec les données DHUP-DGCS-CHORUS.
+- **Source** : Cour des comptes, retraitement avec les données DHUP-DGCS-CHORUS.
+<!-- /tableau -->
 
 ### 1.1 La programmation des crédits initiaux
 
@@ -418,10 +418,8 @@ Malgré une sous-budgétisation initiale, la LFR n’ouvre donc qu’un montant 
 <!-- p. 25 -->
 <!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 25 -->
 
-###### Tableau n° 3 : Le financement des aides au logement en 2017
-
 <!-- tableau id=p025-t125 pages=25 -->
-Tableau n° 3 : Le financement des aides au logement en 2017
+- **Titre** : Tableau n° 3 : Le financement des aides au logement en 2017
 
 | Exécution provisoire 201754 | + | En M€ |
 | --- | --- | --- |
@@ -448,9 +446,9 @@ Tableau n° 3 : Le financement des aides au logement en 2017
 | Crédit budgétaires LFI versés |  | 15 456 |
 | LFR versée |  | 46 |
 | Manque de recette du FNAL |  | 260 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 ##### 1.2.3 S’agissant du programme 135 : les conséquences du décret d’annulation de juillet 2017 sur le financement des aides à la pierre
 
@@ -535,9 +533,9 @@ Taux d'évolution de la dotation initiale en LFI (CP)
 | 5,13% |  |  |  |
 |  | 3,81% |  |  |
 | 2014 | 2015 | 2016 | 2017 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données retraitées LFI-Chorus
+- **Source** : Cour des comptes à partir des données retraitées LFI-Chorus
+<!-- /tableau -->
 
 La hausse continue de la dépense globale du programme 177 porte en réalité sur certains dispositifs de l’action 12, « Hébergement et logement adapté ». En effet, les deux autres actions du programme connaissent une stabilité budgétaire marquée :
 
@@ -864,10 +862,8 @@ Les chiffres et les commentaires adossés sont présentés sur le fondement des 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Evolution des plafonds d’emploi et des dépenses programmées (T2) du programme 337107
-
 <!-- tableau id=p044-t137 pages=44 -->
-Tableau n° 4 : Evolution des plafonds d’emploi et des dépenses programmées (T2) du programme 337107
+- **Titre** : Tableau n° 4 : Evolution des plafonds d’emploi et des dépenses programmées (T2) du programme 337107
 
 |  | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -875,9 +871,9 @@ Tableau n° 4 : Evolution des plafonds d’emploi et des dépenses programmées 
 | Dépenses (M€) | 804 | 777,19 | 765,55 | 780,74 |
 | Evolution du plafond d'emploi(ETPT) | - 717 | - 670 | - 315 | - 396 |
 | Evolution des dépenses prévisionnelles (M€) | - 12,13 | - 26,81 | - 11,64 | 15,19 |
-<!-- /tableau -->
 
-Source : Projets annuels de performance 2014, 2015, 2016 et 2017.
+- **Source** : Projets annuels de performance 2014, 2015, 2016 et 2017.
+<!-- /tableau -->
 
 Entre 2016 et 2017, les crédits de titre 2 alloués au ministère du logement s’inscrivent en hausse de 1,98 % après une baisse de 1,5 % entre 2015 et 2016 et alors que le plafond d’emplois diminue. L’évolution en LFI du plafond d’emploi du programme 337 du MCT de 12 807 ETPT en 2015 à 12 288 ETPT en 2017 (-519 ETPT) s’explique par les effets des schémas d’emploi successifs (-283 en 2016 et -217 en 2017), les mesures de transfert et de périmètre (-67 ETPT en 2016 et -18 ETPT en 2017), l’impact en plafonds d’emplois du recrutement des apprentis en 2015 et 2016 (+35 ETPT en 2016 et +30 ETPT en 2017), un ajustement technique d’un ETPT en 2017. La baisse de -186 ETPT (+60 A, +111 B et -357 C) prévue au PLF 2017 a été réalisée. Elle correspond à l’effet du schéma d’emploi 2016 et 2017 (soit -217 ETPT), l’impact des plafonds d’emploi du recrutement des apprentis en 2016 (soit +30 ETPT,) ainsi qu’un ajustement technique d’un ETPT en 2017. Le programme 337 a connu en 2017 les mesures de transfert et de périmètre suivants :
 
@@ -957,10 +953,8 @@ Les dépenses de fonctionnement du programme 135 s’élèvent à 66,28 M€ en 
 
 Aménagement », qui correspondent, pour partie, à des frais de déplacements.
 
-###### Tableau n° 5 : Evolution des dépenses de fonctionnement du programme 135 entre 2016 et 2017
-
 <!-- tableau id=p048-t188 pages=48 -->
-Tableau n° 5 : Evolution des dépenses de fonctionnement du programme 135 entre 2016 et 2017
+- **Titre** : Tableau n° 5 : Evolution des dépenses de fonctionnement du programme 135 entre 2016 et 2017
 
 | P135 - Exécution en M€ (CP) | 2016 | 2017 | évolution en % |
 | --- | --- | --- | --- |
@@ -971,9 +965,9 @@ Tableau n° 5 : Evolution des dépenses de fonctionnement du programme 135 entre
 | Action 5 - soutien | 12,1 | 12,6 | 4,13 |
 | Action 7 - urbanisme et aménagement | 7,3 | 6,5 | -10,96 |
 | TOTAL | 79,7 | 66 | -17,19 |
-<!-- /tableau -->
 
-Source : Cour des comptes, retraitement d’après les données Chorus.
+- **Source** : Cour des comptes, retraitement d’après les données Chorus.
+<!-- /tableau -->
 
 La LFI 2017 prévoyait un montant de dépenses de fonctionnement supérieur à 72,6 M€ et anticipait en particulier des dépenses plus élevées au titre du contentieux de l’habitat (40 M€). Or, les dépenses de l’action 4, principalement liées au contentieux DALO115, ont connu une dynamique moindre que prévue. Selon la DHUP, un montant de 27,7 M€ d’astreintes a été versé par l’Etat au FNAVDL en 2017 (contre 42,36 M€ en 2016, 2016 étant cependant une année atypique116). Pour rappel, la loi n°2015-1785 du 29 décembre 2015 de finances pour 2016 a modifié l’article L.441-2-3-1 du CCH : ce dernier prévoit désormais une liquidation immédiate des astreintes dès le prononcé de l’injonction par le juge puis un versement obligatoire par les services déconcentrés débiteurs au FNAVDL tous les six mois. Il n’est actuellement par possible de connaître le montant des « charges-à-payer » dues par l’Etat au titre de ce dispositif, puisque ni le Conseil d’Etat, ni la DHUP ne centralise le montant total des astreintes prononcées par les juges sur le territoire. En revanche, les données transmises par le Conseil d’Etat117 indiquent que le nombre de recours contentieux de l’habitat traités par les tribunaux administratifs a baissé en 2017 ( (8178 en 2015, 7 532 en 2016 et 6 395 en 2017).
 
@@ -1009,10 +1003,8 @@ Les dépenses d’intervention représentent la majorité des dépenses du progr
 
 En termes de « catégories de dépenses », l’année 2017 est marquée par l’extinction progressive des dépenses dites « de guichet », qui représentaient 200 M€ en 2016 et ne s’élèvent plus qu’à 17,46 M€ en 2017. Cette diminution est liée à la suppression du dispositif « aides aux maires bâtisseurs » et à la fin du financement des travaux de rénovation thermique (financement du FART pour 150 M€ en AE=CP en 2016). Les dépenses règlementées, qui ne concernent que les diagnostics réalisés dans le cadre de la lutte contre le plomb et les travaux d’office, dans le cadre de la compétence « lutte contre l’insalubrité » restent marginales.
 
-###### Tableau n° 6 : Présentation des dépenses d’intervention du programme 135
-
 <!-- tableau id=p050-t386 pages=50 -->
-Tableau n° 6 : Présentation des dépenses d’intervention du programme 135
+- **Titre** : Tableau n° 6 : Présentation des dépenses d’intervention du programme 135
 
 | Dépenses de Titre 6 - Programme 135. En M€ et CP | 2017 |
 | --- | --- |
@@ -1031,9 +1023,9 @@ Tableau n° 6 : Présentation des dépenses d’intervention du programme 135
 | lutte contre le plomb | 1,24 |
 | travaux d'office - lutte contre l'insalubrité - total des dépenses de titre 6 | 1,52 |
 | + | 542,63 |
-<!-- /tableau -->
 
-Source : Cour des comptes, retraitement à partir des données Chorus.
+- **Source** : Cour des comptes, retraitement à partir des données Chorus.
+<!-- /tableau -->
 
 Ainsi, alors que les dépenses d’aides à la pierre ou d’aménagement sont prévues dans des contrats pluriannuels conclus avec les partenaires de l’Etat (conventions de délégations, CPER, convention Etat-FNAP, etc.), elles sont catégorisées comme des « dépenses discrétionnaires ». Ces engagements pluriannuels ne sont d’ailleurs pas honorés de manière exhaustive : via des avenants annuels, l’Etat revient ainsi sur le montant des engagements prévus, afin d’en diminuer le plus souvent le montant.
 
@@ -1111,10 +1103,8 @@ Ce montant est reconduit en 2018. La contribution d’Action Logement a été fi
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Recettes de l’Anah en 2017
-
 <!-- tableau id=p056-t125 pages=56 -->
-Tableau n° 7 : Recettes de l’Anah en 2017
+- **Titre** : Tableau n° 7 : Recettes de l’Anah en 2017
 
 |  | Budget initial 2017 | Prévision d’exécution 2017 | Budget initial 2018 |
 | --- | --- | --- | --- |
@@ -1127,9 +1117,9 @@ Tableau n° 7 : Recettes de l’Anah en 2017
 | Contribution de l’enveloppe spéciale « transition énergétique » | 70 | 50 | 0 |
 | Contribution du programme 135 | / | / | 110 |
 | Total | 572,64 | 499,65 | 579,63 |
-<!-- /tableau -->
 
-Source : DHUP.
+- **Source** : DHUP.
+<!-- /tableau -->
 
 Ces évolutions sont intervenues alors que les besoins de décaissements de l’agence étaient inférieurs aux prévisions notamment en raison de la non-réalisation d’une partie des objectifs du programme « Habiter mieux ». Le montant des autorisations d’engagement inscrit au budget initial (BI) 2017 correspondait au financement de 100 000 logements au titre du programme. Les prévisions de réalisation pour 2017 ont été estimées à 60 000 logements, ce qui a conduit à ajuster les autorisations d’engagement en budget rectificatif n°2 à hauteur de 668 M€ (BI 2017 : 823 M€).
 
@@ -1165,10 +1155,8 @@ Si l’Etat reste présent dans la gouvernance du FNAP, notamment au sein de son
 
 Le budget 2017 voté par l’opérateur est le premier budget voté en année pleine. Il prévoyait un montant total de recettes de 462,19 M€, incluant une participation de l’Etat de 180,19 M€ (montant voté en LFI net de l’application de la réserve de précaution). Cette dernière n’ayant été que de 84,13 M€, les recettes encaissées par l’opérateur ont diminué d’autant127. En ce qui concerne le budget 2018, il a été voté le 15 décembre 2017 et s’inscrit dans le contexte de réforme du secteur du logement social. Le niveau de contribution des bailleurs, prévu à hauteur de 375 M€ via la dotation CGLLS, pourrait comprendre une partie du prélèvement sur les produits de cession réalisés par les organismes HLM et SEM. La contribution de l’Etat est prévue à hauteur de 38,8 M€128 et une contribution d’Action Logement est, pour la première fois, envisagée à hauteur de 50 M€. En 2018, une recette exceptionnelle sera versée au FNAP en application des dispositions du III de l’article 99 de la loi du 27 janvier 2017 Egalité et citoyenneté qui a supprimé les fonds d’aménagement urbain (FAU), et qui a prévu le transfert au FNAP des crédits non engagés par ces FAU avant la publication de la loi.
 
-###### Tableau n° 8 : Recettes du FNAP de 2016 à 2018 (en M€)
-
 <!-- tableau id=p058-t390 pages=58 -->
-Tableau n° 8 : Recettes du FNAP de 2016 à 2018 (en M€)
+- **Titre** : Tableau n° 8 : Recettes du FNAP de 2016 à 2018 (en M€)
 
 | FNAP (recettes) | 2016 | 2017 | 2018 (budget voté) |
 | --- | --- | --- | --- |
@@ -1180,9 +1168,9 @@ Tableau n° 8 : Recettes du FNAP de 2016 à 2018 (en M€)
 | Recettes Action Logement | 0 | 0 | 50 |
 | Total des recettes perçues ou | 400,8 | 370,8 |  |
 | votées | 6 | 5 | 486,77 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données d’exécution 2017 et le budget 2018 voté par l’opérateur.
+- **Source** : Cour des comptes, d’après les données d’exécution 2017 et le budget 2018 voté par l’opérateur.
+<!-- /tableau -->
 
 [^126]: 126 Le décret n° 2016-901 du 1er juillet 2016 dispose que le conseil d’administration comprend : cinq représentants de l’Etat, cinq représentants d’organismes intervenant dans le domaine du logement social, cinq représentants du Parlement, des collectivités territoriales et de leurs groupements. 127 Deux recettes ont été en revanche plus dynamiques que prévues : la majoration « SRU », budgétée à 12 M€, qui a été plus élevée en exécution (14,55 M€) ainsi que l’encaissement d’une recette nouvelle, issue de l’application de la loi Egalité et citoyenneté du 27 janvier 2017, pour un montant de 2,17 M€. 128 Considérant que l’Etat s’engage par ailleurs à financer, en LFI 2018, le fonctionnement du GIP SNE, du système d’information dédié et des gestionnaires territoriaux du SI SNE, pour un montant total de 4,85 M€.
 
@@ -1233,10 +1221,8 @@ FNAP.
 
 Concernant les dépenses de l’opérateur, elles s’effectuent en cinq lignes budgétaires distinctes, et quatre fonds différents. Par rapport à l’exercice 2016, la nouveauté réside dans l’introduction d’un quatrième « fonds », destiné à prendre en charge des mesures d’accompagnement et des dépenses de maîtrise d’œuvre urbaine et sociale (MOUS) :
 
-###### Tableau n° 9 : Dépenses 2017 du FNAP
-
 <!-- tableau id=p059-t501 pages=59 -->
-Tableau n° 9 : Dépenses 2017 du FNAP
+- **Titre** : Tableau n° 9 : Dépenses 2017 du FNAP
 
 | Budget du FNAP en 2017 (en M€) | budget initial | dépenses exécutées |
 | --- | --- | --- |
@@ -1246,9 +1232,9 @@ Tableau n° 9 : Dépenses 2017 du FNAP
 | Fonds 4 Actions annexes MOUS, accompagnement de réformes (AE=CP) | 4,7 | 4,7 |
 | Frais divers (frais de fonctionnement, remboursement de majorations SRU, etc.) | 0,01 | 0,5 |
 | Total | 462,19 | 366,62 |
-<!-- /tableau -->
 
-Source : budget et données exécutées du FNAP.
+- **Source** : budget et données exécutées du FNAP.
+<!-- /tableau -->
 
 L’exercice de programmation du FNAP s’effectue dans le cadre du Fonds n°2, qui a vocation à solliciter auprès de l’Etat l’ouverture « d’AE préalables » visant à répartir, sur les territoires, le montant des engagements nouveaux que pourront accorder les services déconcentrés. Dans le cadre du budget 2017, cinq scenarii de répartition entre les BOP régionaux avaient été envisagés. Le scenario adopté conduit à s’appuyer à 75 % sur la méthode de répartition 2016, mais en pondérant l’enveloppe budgétaire de 20 % en fonction de la tension non frictionnelle de la région, et de 5 % en fonction du taux de pauvreté. Par ailleurs, l’évolution de l’enveloppe allouée doit être limitée à + ou – 10 % par rapport à l’exercice 2016.
 
@@ -1285,10 +1271,8 @@ En 2017, la mission ETL comportait 53 mesures fiscales rattachées à titre prin
 
 Le coût des dépenses fiscales rattachées à titre principal132 à la mission ETL est estimé à 13,29 Md€ en 2017133. Les dépenses fiscales de la mission sont en baisse de 2,3 % par rapport à l’exercice 2016 où le coût de ces dépenses représentait 13,60 Md€. Les dépenses fiscales de la mission diminuent donc de 0,31 Md€. En 2018, la DLF anticipe une inversion de la trajectoire d’évolution de ces dépenses avec un coût total des dépenses fiscales rattachées à titre principal de la mission de 13,65 Md€.
 
-###### Tableau n° 10 : Les dépenses fiscales de la mission ETL en M€
-
 <!-- tableau id=p062-t255 pages=62 -->
-Tableau n° 10 : Les dépenses fiscales de la mission ETL en M€
+- **Titre** : Tableau n° 10 : Les dépenses fiscales de la mission ETL en M€
 
 |  | Estimations 2016 | Estimations 2017 | Prévisions 2018 |
 | --- | --- | --- | --- |
@@ -1296,9 +1280,9 @@ Tableau n° 10 : Les dépenses fiscales de la mission ETL en M€
 | Programme 109 | 102 | 102 | 100 |
 | Programme 135 | 13 501 | 13 188 | 13 548 |
 | Total | 13 603 | 13 290 | 13 648 |
-<!-- /tableau -->
 
-Source : Tome II « voies et moyens » ,2018
+- **Source** : Tome II « voies et moyens » ,2018
+<!-- /tableau -->
 
 La diminution du coût global des dépenses fiscales entre 2016 et 2017 s’explique par l’extinction progressive de dispositifs fiscaux (clôture du fait générateur de la dépense fiscale) :
 
@@ -1527,10 +1511,8 @@ pour 112 M€ en AE=CP, dont les AE sont bloquées en gestion pour la plupart. L
 
 Les deux tableaux ci-après synthétisent ces mouvements pluriannuels et montrent par ailleurs que le programme n’est pas en capacité de consommer la totalité des crédits de fonds de concours attribués au titre de 2017, dont une partie sera reportée en 2018 et permettra d’assurer le début de gestion.
 
-###### Tableau n°11 : origine de la consommation d’AE d’aides à la pierre du programme 135 sur 2017
-
 <!-- tableau id=p073-t469 pages=73 -->
-Tableau n°11 : origine de la consommation d’AE d’aides à la pierre du programme 135 sur 2017
+- **Titre** : Tableau n°11 : origine de la consommation d’AE d’aides à la pierre du programme 135 sur 2017
 
 | Consommation des AE "aides à la pierre" 2017 | Reports FDC 2016 | AE FDC 2017 (BI FNAP) | AE FDC post décret du 20/07 | AE fongibilisées entre Fdc | Total AE consommées | AE non consommées (reports 2018) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1538,9 +1520,9 @@ Tableau n°11 : origine de la consommation d’AE d’aides à la pierre du prog
 | AE FNAP PLAI adaptés et IML Fonds 3 | 10,86 | 12 | 12 | 0 | 6,46 | 16,4 |
 | AE FNAP actions d'accompagnement Fonds 4 | 0 | 4,7 | 4,7 | 0,18 | 4,7 | 0,18 |
 | TOTAL général | 12,92 | 462,18 | 366,12 | 0 | 358,86 | 20,18 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DHUP.
+- **Source** : Cour des comptes à partir des données DHUP.
+<!-- /tableau -->
 
 [^148]: 148 Réintégration faite des 11,64 M€ d’AE dues au titre de la première tranche de paiement en 2017 des opérations nouvelles engagées en 2016 par le FNAP (5 % de 232 M€, selon les clefs de paiements convenues). L’arrêté du 10 novembre 2017, pris en compte tel quel dans Chorus, n’intègre pas cet aspect qui a été revu par la DHUP et le CBCM. 149 Le différentiel de 0,5 M€ en AE/CP avec le budget exécuté du FNAP (366,62 M€) étant dû aux dépenses diverses de l’opérateur (frais de fonctionnement, remboursements de pénalités indus à certaines communes au titre de la loi SRU, etc.), soit aux dépenses « hors » versements au programme 135.
 
@@ -1550,7 +1532,7 @@ Source : Cour des comptes à partir des données DHUP.
 ###### Tableau n° 12 : origine de la consommation de CP d’aides à la pierre du programme 135 sur 2017
 
 <!-- tableau id=p074-t148 pages=74 -->
-==
+- **Titre** : ==
 
 | Consommation des CP "aides à la pierre" 2017 | Reports FDC 2016 | CP FDC 2017 | CP budgétaires | CP fongibilsés entre FDC | Total CP consommés | CP non consommés (reports 2018) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1560,9 +1542,9 @@ Source : Cour des comptes à partir des données DHUP.
 | CP FNAP PLAI adaptés et IML Fonds 3 | 14,5 | 12 | 0 | 0 | 0,8 | 25,78 |
 | CP FNAP actions d'accompagnement Fonds 4 | 0 | 4,7 | 0 | 0,19 | 4,64 | 0,25 |
 | TOTAL général | 123,71 | 366,12 | 6,76 | 0 | 390,3 | 106,37 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DHUP.
+- **Source** : Cour des comptes à partir des données DHUP.
+<!-- /tableau -->
 
 Au final, il ressort que le programme 135 reste, en raison de sa dépense principale que constituent les aides à la pierre, un programme fortement marqué par la pluri-annualité: 28 % des crédits consommés sont issus de reports de fonds de concours.
 
@@ -1895,10 +1877,8 @@ L’enquête de la DHUP aura donc permis de confirmer l’existence d’un enjeu
 <!-- p. 93 -->
 <!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 93 -->
 
-##### Annexe n° 3 : Part des délégataires dans la production de LLS
-
 <!-- tableau id=p093-t147 pages=93 -->
-Annexe n° 3 :  Part des délégataires dans la production de LLS
+- **Titre** : Annexe n° 3 :  Part des délégataires dans la production de LLS
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1908,19 +1888,17 @@ Annexe n° 3 :  Part des délégataires dans la production de LLS
 | Montant de subventions total (M€) | 428,63 | 444, 52 | 411, 56 | 329, 75 | 441, 16 |
 | Montant de subventions engagées par les délégataires (€) | 255, 64 | 231, 18 | 230, 56 | 182, 62 | 223,47 |
 | % | 59.6% | 52% | 56% | 55,40% | 50,70% |
-<!-- /tableau -->
 
-Source : Tableau DGALN /DHUP –Infocentre SISAL, univers consolidé – Données au 12/09/2017.
+- **Source** : Tableau DGALN /DHUP –Infocentre SISAL, univers consolidé – Données au 12/09/2017.
+<!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : Evolution des coûts moyens et marginaux des capacités d’hébergement d’urgence entre 2016 et 2017 en €
 
-###### Evolution des capacités d’hébergement d’urgence
-
 <!-- tableau id=p094-t178 pages=94 -->
-Evolution des capacités d’hébergement d’urgence
+- **Titre** : Evolution des capacités d’hébergement d’urgence
 
 | Nombre de places ouvertes et financées en AHI (parc pérenne) | au 30/06/2016 | au 30/06/2017 | évolution |
 | --- | --- | --- | --- |
@@ -1934,13 +1912,11 @@ Evolution des capacités d’hébergement d’urgence
 | TOTAL DE L'HERBEGEMENT D URGENCE PERENNE* | 118 296 | 130 005 | 10% |
 | Total Hébergement généraliste (prog 177) |  |  |  |
 
-* ne tenant pas compte des places ouvertes au cours du dispositif hivernal
+- **Note** : * ne tenant pas compte des places ouvertes au cours du dispositif hivernal
 <!-- /tableau -->
 
-###### Evolution des crédits consommés
-
 <!-- tableau id=p094-t335 pages=94 -->
-Evolution des crédits consommés
+- **Titre** : Evolution des crédits consommés
 
 | crédits de paiement consommés en fin d'exercice | 31/12/2016 | au 31-12-2017 | évolution |
 | --- | --- | --- | --- |
@@ -1953,13 +1929,11 @@ Evolution des crédits consommés
 | › Hébergement de stabilisation et insertion en CHRS | 72 479 873,00 | 81 573 477,00 | 12,55% |
 | TOTAL DE L'HERBEGEMENT D URGENCE PERENNE* | 1 214 946 763,00 | 1 373 266 937,00 | 13,03% |
 
-* imputation budgétaire partielle des places du dispositif hivernal
+- **Note** : * imputation budgétaire partielle des places du dispositif hivernal
 <!-- /tableau -->
 
-###### Evolution des coûts moyens et marginaux
-
 <!-- tableau id=p094-t484 pages=94 -->
-Evolution des coûts moyens et marginaux
+- **Titre** : Evolution des coûts moyens et marginaux
 
 | Coût moyen à la place par type d'HU | coût moyen 2016 | coût moyen 2017 | évolution | coût marginal 2017 |
 | --- | --- | --- | --- | --- |
@@ -1971,9 +1945,9 @@ Evolution des coûts moyens et marginaux
 | Hébergement d'urgence en CHRS | 9 946,00 | 10 340,00 | 3,96% | 15 106,00 |
 | Hébergement de stabilisation et insertion en CHRS | 14 953,00 | 14 740,00 | -1,42% | 3 017,00 |
 | TOTAL DE L'HERBEGEMENT D URGENCE PERENNE* | 10 270,00 | 10 583,00 | 3,05% | 13 521,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DGCS.
+- **Source** : Cour des comptes à partir des données DGCS.
+<!-- /tableau -->
 
 <!-- p. 95 -->
 <!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 95 -->
@@ -1990,10 +1964,8 @@ Source : Graphiques fournis par le CBCM du ministère de la santé et des affair
 <!-- p. 97 -->
 <!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 97 -->
 
-##### Annexe n° 6 : Le financement de nouvelles opérations de LLS en 2017
-
 <!-- tableau id=p097-t169 pages=97 -->
-Annexe n° 6 :  Le financement de nouvelles opérations de LLS en 2017
+- **Titre** : Annexe n° 6 :  Le financement de nouvelles opérations de LLS en 2017
 
 |  | objectifs notifiés au début de l’année 2017 › PLUS PLAI PLS | objectifs estimés avec une baisse de 20 › PLUS | objectifs estimés avec une baisse de 20 › PLAI | % de l’enveloppe › PLS |
 | --- | --- | --- | --- | --- |
@@ -2030,17 +2002,15 @@ Annexe n° 6 :  Le financement de nouvelles opérations de LLS en 2017
 | Pays de la Loire | 3 072 | 1 581 | 1 641 |
 | Corse | 241 | 131 | 59 |
 | TOTAL | 50 833 | 30 458 | 31 750 |
-<!-- /tableau -->
 
-Source : DHUP.
+- **Source** : DHUP.
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-##### Annexe n° 7 : Liste des dépenses fiscales majeures rattachées à la mission ETL en 2017 (coût supérieur à 100 M€)
-
 <!-- tableau id=p098-t160 pages=98 -->
-Annexe n° 7 :  Liste des dépenses fiscales majeures rattachées à la mission ETL en 2017 (coût supérieur à 100 M€)
+- **Titre** : Annexe n° 7 :  Liste des dépenses fiscales majeures rattachées à la mission ETL en 2017 (coût supérieur à 100 M€)
 
 | Déensefiscale p | Imôt p | Libellé | Programme - rattachement à titre principal | PLF 2018 › Exécution 2016 | PLF 2018 › Prévision 2017 | PLF 2018 › Prévision 2018 | PLF 2017 › Prévision 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2067,9 +2037,9 @@ Annexe n° 7 :  Liste des dépenses fiscales majeures rattachées à la mission 
 | 730213 | TVA | d'aménagement et d'entretien, autres que ceux mentionnés à l'article 278-0 ter du CGI, portant sur des logements achevés depuis plus de deux ans | 135 - Urbanisme, territoires et amélioration de l'habitat | 3 450 | 3 540 | 3 640 | 3 410 |
 | › |  | Taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des |  |  |  |  |  |
 | 730223 | TVA | locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés | 135 - Urbanisme, territoires et amélioration de l'habitat | 1 180 | 1 200 | 1 240 | 1 120 |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale.
+- **Source** : Direction de la législation fiscale.
+<!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 99 -->

@@ -29,7 +29,6 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 2 -->
 
 ## NOTICE EXPLICATIVE
 
@@ -47,7 +46,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 
 <!-- p. 3 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 3 -->
 
 # Table des matières
 
@@ -87,7 +85,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 5 -->
 
 # I. ORGANISATION D’ACTION LOGEMENT
 
@@ -135,7 +132,6 @@ L’agence nationale de contrôle du logement social (ANCOLS) a été créée le
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 6 -->
 
 L’ANCOLS a notamment pour mission de contrôler le respect des dispositions législatives et réglementaires applicables aux organismes du réseau Action Logement ou bénéficiant de ses aides, et des acteurs du logement locatif social. L’ANCOLS a également pour compétence d’évaluer la contribution de la PEEC aux catégories d’emploi prévues par la loi ainsi que l'efficience de la gestion, de l'organisation territoriale et de l'ensemble de l'activité consacrée à la mission de construction et de gestion du logement social et des organismes HLM.
 
@@ -171,7 +167,6 @@ La réforme instaurée par la loi du 25 mars 2009 (dite MOLLE) poursuivait l’o
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 7 -->
 
 Cette démarche a produit des résultats limités :
 
@@ -219,7 +214,6 @@ Enfin, l’ordonnance du 20 octobre 2016 a prévu diverses mesures permettant le
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 8 -->
 
 Un bilan global de la réforme du groupe Action Logement a été effectué par la Cour des comptes en 2020-2021.
 
@@ -245,7 +239,6 @@ Ces évolutions sont formalisées dans un courrier du 30 juillet 2021 de la mini
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 9 -->
 
 # II. RESSOURCES ET EMPLOIS D’ACTION LOGEMENT
 
@@ -273,10 +266,8 @@ La réduction significative et durable des frais de fonctionnement du réseau é
 
 La convention du 16 janvier 2018 précise les enveloppes minimales et maximales pour chaque catégorie d’emploi :
 
-### a. Aides aux personnes morales
-
 <!-- tableau id=p009-t589 pages=9-10 -->
-a. Aides aux personnes morales
+- **Titre** : a. Aides aux personnes morales
 
 | Emploi | Dénomination | Enveloppes minimales › 2018 | Enveloppes minimales › 2019 | Enveloppes minimales › 2020 | Enveloppes minimales › 2021 | Enveloppes minimales › 2022 | Enveloppes maximales › 2018 | Enveloppes maximales › 2019 | Enveloppes maximales › 2020 | Enveloppes maximales › 2021 | Enveloppes maximales › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -295,17 +286,14 @@ a. Aides aux personnes morales
 | › Fracture territoriales | Prêts Subventions* | 126 | 150 | 250 | 486 | 488 |  |  |  |  |  |
 | › Contreparties des programmes RU (dont AFL) | Prêts Subventions |  |  |  |  |  |  | 50 | 40 | 109 | 75 |
 
-* Nota : pour la fracture territoriale et la vente HLM, la répartition entre années est une évaluation indicative à date
+- **Note** : * Nota : pour la fracture territoriale et la vente HLM, la répartition entre années est une évaluation indicative à date
 <!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 10 -->
-
-### b. Aides aux personnes physiques
 
 <!-- tableau id=p010-t223 pages=10 -->
-b. Aides aux personnes physiques
+- **Titre** : b. Aides aux personnes physiques
 
 | Emploi | Dénomination | Enveloppes minimales › 2018 | Enveloppes minimales › 2019 | Enveloppes minimales › 2020 | Enveloppes minimales › 2021 | Enveloppes minimales › 2022 | Enveloppes maximales › 2018 | Enveloppes maximales › 2019 | Enveloppes maximales › 2020 | Enveloppes maximales › 2021 | Enveloppes maximales › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -314,20 +302,18 @@ b. Aides aux personnes physiques
 | Rénovation énergétique du parc privé | Subventions* | 30 | 70 | 100 | 150 | 150 |  |  |  |  |  |
 | Autres emplois personnes physiques |  |  |  |  |  |  | 243 | 223 | 213 | 208 | 203 |
 
-* une utilisation sous forme de prêts serait le cas échéant comptabilisée en équivalent-subvention
+- **Note** : * une utilisation sous forme de prêts serait le cas échéant comptabilisée en équivalent-subvention
 <!-- /tableau -->
 
-### c. Politiques publiques nationales
-
 <!-- tableau id=p010-t381 pages=10 -->
-c. Politiques publiques nationales
+- **Titre** : c. Politiques publiques nationales
 
 | Emploi | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Programme de rénovation urbaine* | 692 | 692 | 692 | 692 | 692 |
 | ANIL/ADIL | 9 | 9 | 9 | 9 | 9 |
 
-* Nota : La facilité de trésorerie pour l’ANRU de 180 M€ non versée en 2017 sera décaissable à tout moment.
+- **Note** : * Nota : La facilité de trésorerie pour l’ANRU de 180 M€ non versée en 2017 sera décaissable à tout moment.
 <!-- /tableau -->
 
 ## 2. Le plan d’investissement volontaire 2019-2022 du 25 avril 2019
@@ -352,7 +338,6 @@ Une contribution exceptionnelle au Fonds national des aides à la pierre (FNAP),
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 11 -->
 
 Enfin, la distribution de nouvelles aides dans le cadre du PIV induisant des coûts complémentaires estimés à 278 M€ sur la période 2019-2022, le montant cumulé des charges nécessaires au fonctionnement et à l’amortissement des investissements sur la période 2018-2022 est porté de 1 552 M€ à 1 830 M€. Le montant 2022 est porté à 340 M€.
 
@@ -380,12 +365,11 @@ La séquence de négociations (cf. supra en I.2.C) engagée dès la fin de l’a
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 12 -->
 
 - Tableau emploi-ressources du PIV (post avenant du 15 février 2021)
 
 <!-- tableau id=p012-t104 pages=12-13 -->
-• Tableau emploi-ressources du PIV (post avenant du 15 février 2021)
+- **Titre** : • Tableau emploi-ressources du PIV (post avenant du 15 février 2021)
 
 | AXES PLAN D'INVESTISSEMENT Après contribution impact RLS | Dispositif › Nombre estimé Lgts/familles | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › Subventions (min-max) | Investissement Montant (M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -422,7 +406,6 @@ La séquence de négociations (cf. supra en I.2.C) engagée dès la fin de l’a
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 13 -->
 
 ## 4. Exécution 2019 et 2020 de la convention quinquennale 2018-2022
 
@@ -434,7 +417,6 @@ Pour l’année 2020, les ressources s’élèvent à 2 924 M€, en augmentatio
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 14 -->
 
 <!-- tableau id=p014-t085 pages=14 -->
 | Ressources PEEC – chiffres exprimés en M€ | 2019 | 2020 | Écart 2020/2019 › Valeur | Écart 2020/2019 › % |
@@ -486,7 +468,6 @@ En 2020, les aides en faveur des personnes physiques s’élèvent à 425 M€ e
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 15 -->
 
 ## 5. Exécution 2020 du PIV 2019-2022 et contribution aux politiques nationales
 
@@ -534,7 +515,6 @@ En 2020, les financements de politiques nationales, au titre du PIV et de la con
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 16 -->
 
 ## 6. Situation financière d’Action Logement et perspectives d’évolution des réserves
 
@@ -556,7 +536,7 @@ Action Logement Services a été créé au 1er janvier 2017. Il comporte 5 fonds
 | Fonds de fonctionnement |  | 0 | 0 | \+1 | \+3 |
 | Résultat net consolidé d’ALI |  | 762 | 650 | 730 | 1 111 |
 
-* Résultat net du groupe, part du groupe, obtenu après divers retraitements dont la neutralisation des dividendes internes, des plus-values ou moins-values liées aux cessions et des subventions d’ALS aux autres entités (ALI, AFL).
+- **Note** : * Résultat net du groupe, part du groupe, obtenu après divers retraitements dont la neutralisation des dividendes internes, des plus-values ou moins-values liées aux cessions et des subventions d’ALS aux autres entités (ALI, AFL).
 <!-- /tableau -->
 
 ### b. Niveau de trésorerie et liquidité du réseau
@@ -580,7 +560,6 @@ Fin 2020, selon les comptes sociaux d’ALS, la trésorerie de l’ensemble des 
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 17 -->
 
 # III. CONTRIBUTION DE LA PEEC AU FINANCEMENT DES POLITIQUES NATIONALES
 
@@ -603,7 +582,7 @@ L’agence est sous la tutelle conjointe du ministère chargé de la politique d
 Depuis 2009, en application de la loi du 25 mars 2009 de mobilisation pour le logement et de lutte contre l’exclusion, l’origine des moyens d’intervention de l’ANRU est largement modifiée par rapport aux exercices antérieurs. L’essentiel de ses ressources est désormais constitué d’une partie de la PEEC.
 
 <!-- tableau id=p017-t626 pages=17 -->
-À partir de 2009, le montant des contributions financières d’Action Logement à l’ANRU s’est accru sensiblement par rapport à la période pré-réforme :
+- **Titre** : À partir de 2009, le montant des contributions financières d’Action Logement à l’ANRU s’est accru sensiblement par rapport à la période pré-réforme :
 
 | Année | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -616,7 +595,6 @@ La loi du 21 février 2014 de programmation pour la ville et la rénovation urba
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 18 -->
 
 L’enveloppe du nouveau programme de renouvellement urbain (NPNRU) a ensuite été doublée pour atteindre 10 Md€, afin d’améliorer les conditions de vie des habitants des quartiers qui présentent les dysfonctionnements urbains les plus importants. Ce doublement de l’enveloppe de renouvellement urbain s’est accompagné du retour de l’État au financement de l’Agence nationale pour la rénovation urbaine (ANRU), avec une contribution d’un milliard d’euros sur la durée du programme, aux côtés d’Action Logement et des bailleurs sociaux. En application de la convention quinquennale 2018-2022 entre l’État et Action Logement, une convention d’application a été signée entre l’État, l’ANRU et Action Logement Groupe le 11 juillet 2018, portant sur le financement du NPNRU et déclinant l’augmentation de 5 à 10 Mds€ précitée.
 
@@ -651,7 +629,6 @@ Selon le plan d’action arrêté avec l’association, durant la période 2013-
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 19 -->
 
 L’ensemble de ces mesures ont permis de concilier l’objectif d’achèvement des logements dont la réalisation était confiée à l’AFL dans le cadre du PNRU, et de minimisation du programme de cessions de logements afin d’assurer l’équilibre économique de l’association, dans la perspective d’une cession aux caisses de retraite complémentaire des salariés (AGIRC-ARRCO).
 

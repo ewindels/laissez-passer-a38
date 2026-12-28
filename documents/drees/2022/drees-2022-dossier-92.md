@@ -30,7 +30,6 @@ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : mé
 ###### Travaux pilotés par Céline Marc et Laure Omalek (DREES) avec la collaboration de Claire Laporte, Vincent Lignon, Florence Thibault (CNAF) et François Legendre (ERUDITE, université Paris-Est Créteil)
 
 <!-- p. 3 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats
 
@@ -43,7 +42,6 @@ Travaux pilotés par Céline Marc et Laure Omalek (DREES) avec la collaboration 
 ###### Retrouvez toutes nos données sur : data.drees.sante.gouv.fr
 
 <!-- p. 4 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 # AVANT-PROPOS
 
@@ -102,7 +100,6 @@ Synthèse - Mesurer régulièrement le non-recours au RSA et à la prime d’act
 [^8]: 8 Pour le calcul du droit au RSA, une unité de consommation est attribuée au premier adulte du foyer, 0,5 pour une personne supplémentaire (couple sans enfant ou famille monoparentale avec 1 enfant), 0,3 pour le premier enfant dans un couple et le deuxième enfant dans une famille monoparentale et 0,4 pour tout enfant supplé-mentaire.
 
 <!-- p. 7 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 1 -->
 
 ## SOMMAIRE
 
@@ -146,7 +143,6 @@ Synthèse - Mesurer régulièrement le non-recours au RSA et à la prime d’act
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: 2 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 <!-- sommaire -->
   - 2 En 2018, un tiers des foyers éligibles au RSA seraient non recourants chaque trimestre, un cinquième de façon prolongée — p. 30
@@ -168,7 +164,6 @@ Synthèse - Mesurer régulièrement le non-recours au RSA et à la prime d’act
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 3 -->
 
 ## PARTIE 1 : ESTIMER LE NON-RECOURS À PARTIR
 
@@ -201,7 +196,6 @@ Pour mesurer et analyser le non-recours au RSA et à la PA, l’ERFS offre de mu
 [^12]: 12 L’ERFS résulte d’un appariement de l’enquête Emploi en continu (données du 4e trimestre de l’année) avec les fichiers fiscaux (issus des déclarations annuelles de revenus) de la direction générale des finances publiques (DGFiP) et ceux dont disposent la caisse nationale des allocations familiales (CNAF), la caisse nationale d'assurance vieillesse (CNAV) et la caisse centrale de la mutualité sociale agricole (CCMSA) sur les prestations versées au cours de la même année.
 
 <!-- p. 10 -->
-<!-- pied-page: 4 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 - l’ERFS est d’ores et déjà la base d’entrée du modèle de microsimulation socio-fiscale Ines13. Les modules de simulation de l’éligibilité au RSA et à la PA peuvent ainsi être directement implémentés, ce qui limite le coût de programmation et permet davantage de réactivité. La législation socio-fiscale étant mise à jour chaque année dans Ines, l’application des règles de calcul est ainsi facilement mobilisable (voir Annexe 1) ;
 
@@ -236,7 +230,6 @@ Les prestations sociales traditionnellement agrégées au niveau du ménage sont
 [^15]: 15 Les informations issues des déclarations d’impôt sur le revenu sont également connues au niveau du foyer fiscal, mais seules les personnes résidant dans le logement enquêté (donc dans le même ménage) sont conservées dans le champ.
 
 <!-- p. 11 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 5 -->
 
 Les revenus d’activité et de remplacement sont mensualisés ou trimestrialisés à l’aide du calendrier rétrospectif d’activité des douze derniers mois issu de l’enquête Emploi. Bien que cette information de l’enquête Emploi permette d’estimer les res-sources mensuelles, cette estimation reste nécessairement imparfaite (distribution uniforme des ressources selon la situation principale d’activité déclarée au cours des mois précédents par les personnes interrogées) [voir Annexe 5].
 
@@ -253,7 +246,6 @@ Dans la perspective de mesurer le non-recours directement à partir de l’ERFS,
 [^17]: 17 Les fichiers de référence à six mois (FR6) produits par la CNAF sont exhaustifs. Un filtre spécifique pour détecter les allocataires en logement non ordinaire est créé à partir des informations fournies par les bénéficiaires d’allocations logement, de RSA et de PA sur leur situation de logement. La définition de logement ordinaire selon la CNAF ne recouvre pas complètement celle de l’Insee (voir Partie 1, point 2.2.1 et Annexe 3).
 
 <!-- p. 12 -->
-<!-- pied-page: 6 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### 2.1 Les bénéficiaires du RSA sont sous-estimés dans l’ERFS par rapport aux données exhaustives CNAF (FR6), à champ et temporalité comparables
 
@@ -261,10 +253,8 @@ Dans la perspective de mesurer le non-recours directement à partir de l’ERFS,
 
 Sur un champ et des concepts comparables, les foyers bénéficiaires du RSA apparaissent nettement sous-estimés dans l’ERFS par rapport aux observations issues des données exhaustives de la CNAF : sur l’ensemble de l’année 2018, en France métropolitaine et parmi les résidents en logement ordinaire, les effectifs sont inférieurs de 20 % dans l’ERFS et les masses financières de 16 %, ce qui représente 1,4 milliard d’euros d’écart (tableau 1). Pour la PA, les sources de données sont plus proches et la sous-estimation est plus faible : -6 % en effectif et -1 % en masses financières.
 
-###### Tableau 1 Foyers bénéficiaires du RSA et de la PA en France métropoloitaine au cours de l’année 2018 selon l’ERFS et les données exhaustives de la CNAF (FR6)
-
 <!-- tableau id=p012-t240 pages=12 -->
-Tableau 1  Foyers bénéficiaires du RSA et de la PA en France métropoloitaine au cours de l’année 2018 selon l’ERFS et les données exhaustives de la CNAF (FR6)
+- **Titre** : Tableau 1  Foyers bénéficiaires du RSA et de la PA en France métropoloitaine au cours de l’année 2018 selon l’ERFS et les données exhaustives de la CNAF (FR6)
 
 |  |  | RSA › Foyers › (en millions) | RSA › Masse financière › (en milliards d’euros) | PA › Foyers › (en millions) | PA › Masse financière › (en milliards d’euros) |
 | --- | --- | --- | --- | --- | --- |
@@ -284,7 +274,6 @@ Tableau 1  Foyers bénéficiaires du RSA et de la PA en France métropoloitaine 
 FR6 2018 (données exhaustives mensuelles de la CNAF produites avec six mois de recul pour être considérées comme stabilisées) – ERFS 2018 Insee-DGFiP-CNAF-CNAV-CCMSA (construction des foyers sociaux à partir d’Ines figé 2018).
 
 <!-- p. 13 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 7 -->
 
 Ces écarts relatifs sont du même ordre au niveau trimestriel (tableau 2), un peu plus faibles pour ce qui concerne le nombre de foyers bénéficiaires. On en déduit que parmi l’ensemble des bénéficiaires sur l’année, la part des bénéficiaires touchant la prestation plusieurs trimestres dans l’année est un peu plus forte dans l’ERFS que dans les données de la CNAF.
 
@@ -305,7 +294,7 @@ Tableau 2  Comparaisons ERFS-FR6 : nombre de bénéficiaires et masses financiè
 <!-- /tableau -->
 
 <!-- tableau id=p013-t335 pages=13 -->
-Foyers bénéficiaires Masse financière (en millions) (en milliard d’euros)
+- **Titre** : Foyers bénéficiaires Masse financière (en millions) (en milliard d’euros)
 
 | PA | FR6 2018 | ERFS 2018 | Écart ERFS-FR6 en % | FR6 2018 | ERFS 2018 | Écart ERFS-FR6 en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -314,14 +303,14 @@ Foyers bénéficiaires Masse financière (en millions) (en milliard d’euros)
 | T3 | 2,76 | 2,72 | -2 % | 1,19 | 1,19 | -1 % |
 | T4 | 2,98 | 2,93 | -3 % | 1,31 | 1,31 | -1 % |
 | Moyenne trimestrielle | 2,82 | 2,75 | -2 % | 1,21 | 1,19 | -1 % |
-<!-- /tableau -->
 
-Lecture > Au premier trimestre 2018, sur le champ considéré, 1,63 millions de foyers sont allocataires du RSA dans les données FR6 contre 1,40 million dans l’ERFS. L’écart représente 14 % de bénéficiaires en moins dans l’ERFS par rapport aux données exhaustives de la CNAF. Champ > France métropolitaine, logement ordinaire (dans le FR6, filtre selon la dernière situation connue) – bénéficiaires PA/RSA au moins une fois dans le trimestre, y compris RSA majoré, hors prime de Noël. ERFS : montant apparié CNAF ou imputé.
+- **Lecture** : Au premier trimestre 2018, sur le champ considéré, 1,63 millions de foyers sont allocataires du RSA dans les données FR6 contre 1,40 million dans l’ERFS. L’écart représente 14 % de bénéficiaires en moins dans l’ERFS par rapport aux données exhaustives de la CNAF.
+- **Champ** : France métropolitaine, logement ordinaire (dans le FR6, filtre selon la dernière situation connue) – bénéficiaires PA/RSA au moins une fois dans le trimestre, y compris RSA majoré, hors prime de Noël. ERFS : montant apparié CNAF ou imputé.
+<!-- /tableau -->
 
 FR6 2018 (données exhaustives mensuelles de la CNAF produites avec six mois de recul pour être considérées comme stabilisées) – ERFS 2018 Insee-DGFiP-CNAF-CNAV-CCMSA (construction des foyers sociaux à partir d’Ines figé 2018).
 
 <!-- p. 14 -->
-<!-- pied-page: 8 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### 2.1.2 Le nombre de personnes seules est sous-estimé, tandis que celui des couples est surestimé
 
@@ -470,7 +459,6 @@ Lecture > Au quatrième trimestre 2018, dans les données exhaustives de la CNAF
 FR6 2018 (données exhaustives mensuelles de la CNAF produites avec six mois de recul pour être considérées comme stabilisées) – ERFS 2018 Insee-DGFiP-CNAF-CNAV-CCMSA (construction des foyers sociaux à partir d’Ines figé 2018).
 
 <!-- p. 15 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 9 -->
 
 ###### 2.1.3 Les foyers sans revenus d’activité ni revenus de remplacement sont sous-représentés
 
@@ -511,7 +499,6 @@ L’exploration d’un éventail de pistes pouvant conduire à une surestimation
 [^18]: 18 Ce constat a été établi en comparant les revenus des bénéficiaires du RSA dans l’ERFS avec ceux d’un sous échantillon des allocataires CAF dont les revenus de 2018 ont été retrouvés en 2020. Il s’agit d’allocataires qui perçoivent en 2020 des prestations basées sur leurs revenus de l’année 2018 (non neutralisés) et dont la situation familiale n'a pas changé, soit 9 % des bénéficiaires du RSA en 2018.
 
 <!-- p. 16 -->
-<!-- pied-page: 10 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 - Difficulté à repérer les foyers en logement ordinaire dans les données exhaustives de la CNAF. Le filtre utilisé pour restreindre le champ d’analyse aux foyers situés dans des logements ordinaires conduit à supprimer 9 % des bénéficiaires du RSA et 6 % des allocataires de la PA dans les fichiers FR619. Cette proportion n’est pas négligeable, mais pourrait ne pas être suffisante, auquel cas le nombre de bénéficiaires dans les données exhaustives de la CNAF serait surestimé par rapport à celui observé dans l’ERFS. Une comparaison entre les données exhaustives de la CNAF et l’enquête de la DREES sur les bénéficiaires de minima sociaux (BMS 2018) montre qu’une partie des allocataires du RSA déclarés comme « hébergés à titre gratuit par des particuliers » dans les données du FR6 et considérés à ce titre en logement ordinaire avec le filtre utilisé, sont en réalité en logement non ordinaire, principalement en résidence mobile (selon les réponses à l’enquête BMS). Ils devraient donc être retirés du champ. Cependant, exclure ces situations ne réduirait que de 3 % l’écart constaté avec l’ERFS, en nombre et en masse financière. En outre, la proportion d’allocataires du RSA en logement ordinaire n’apparaît pas plus élevée dans le traitement effectué à partir des fichiers FR6 que dans l’enquête BMS, ce qui ne va pas dans le sens d’une surestimation des logements ordinaires dans les données exhaustives de la CNAF.
 
@@ -532,7 +519,6 @@ L’ensemble de ces pistes ne peuvent expliquer l’importance de l’écart obs
 [^20]: 20 À partir des questions de l’enquête Emploi sur la perception de différentes prestations sociales au moment de l’enquête, posées chaque trimestre aux personnes en 1ère et 6ème interrogation.
 
 <!-- p. 17 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 11 -->
 
 - Sous-estimation des personnes hébergées temporairement dans des ménages ordinaires. L’ERFS sous-estimerait le nombre de personnes hébergées, potentiellement bénéficiaires de minima sociaux. À partir des informations disponibles sur la situation de logement des allocataires du RSA dans l’enquête BMS et dans l’ERFS, la proportion de ceux qui seraient hébergés au sein des ménages peut être estimée, selon une définition proche21, à 18 % dans BMS et à 15 % dans l’ERFS22. Cet écart, s’il était avéré, représenterait 10 % de l’écart ERFS-CNAF en nombre et 7 % de l’écart en masse financière.
 
@@ -607,7 +593,6 @@ ERFS 2017 et Filosofi 2017.
 [^24]: 24 Le nombre d’unités de consommation (UC) est défini selon l’échelle de l’OCDE « modifiée », par la règle suivante, : UC=1 pour la première personne du ménage ; UC= 0,5 pour toute autre personne âgée de 14 ans ou plus et UC = 0,3 par personne âgée de moins de 14 ans. Le nombre d’UC est directement observable dans Filosofi. Dans l’ERFS, ce n’est pas le cas (l’information est connue au niveau du ménage mais pas du ménage fiscal, car certaines personnes du ménage peuvent ne pas se trouver dans le ménage fiscal, et à l’inverse toutes les personnes du ménage fiscal ne se trouvent pas forcément dans le ménage), il est nécessaire de partir de l’information contenue dans les cases fiscales. On utilise par conséquent, la variable « declar » qui permet d’identifier les dates de naissances du déclarant, de son/sa conjoint(e) et des enfants fiscalement à charge.
 
 <!-- p. 18 -->
-<!-- pied-page: 12 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 3 Mesurer éligibles et recourants à partir de la même source (ERFS)
 
@@ -626,7 +611,6 @@ Par ailleurs, une plus forte proportion de foyers sans revenus dans l’ERFS (fo
 A contrario, si on utilisait deux sources différentes avec le nombre de bénéficiaires du RSA observé à partir des données exhaustives de la CNAF d’une part, et les éligibles simulés par le modèle Ines à partir des données de l’ERFS d’autre part, le taux de non-recours au RSA serait de fait sous-estimé. Il faudrait, d’une façon ou d’une autre, corriger à la baisse le nombre relativement important de bénéficiaires du RSA observés par la CNAF pour le mettre en cohérence avec la mesure de l’éligi-bilité sans être en capacité de calibrer précisément cette correction.
 
 <!-- p. 19 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 13 -->
 
 ## PARTIE 2 : SIMULER L’ÉLIGIBILITÉ À L’ÉPREUVE
 
@@ -653,7 +637,6 @@ L’évaluation du droit suppose donc d’avoir bien défini au préalable la co
 [^27]: 27 Fin 2018, une personne seule percevant uniquement des revenus d’activité et les aides au logement pouvait toucher jusqu’à 290 euros par mois de prime d’activité pour un salaire mensuel égal à 40 % du smic, les droits devenant ensuite dégressifs, passant sous les 160 euros au niveau du smic et s’annulant après 1,3 smic. En janvier 2019, les bonifications individuelles de la PA ont été fortement revalorisées (leur montant maximal passant de 12,75 % à 29,10 % du montant forfaitaire pour une personne seule). Le montant maximum de la PA pour une personne seule percevant des aides au logement reste proche de 300 euros autours de 0,4 smic mais la dégressivité est moindre ensuite : la prestation peut être perçue jusqu’à 1,5 smic (soit environ 1 600 euros nets).
 
 <!-- p. 20 -->
-<!-- pied-page: 14 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 Compte tenu des informations disponibles, l’option retenue dans la simulation consiste à choisir la situation la plus favorable, celle donnant droit au montant maximum de prestation pour le ménage : pour la simulation de la prime d’activité, 240 000 jeunes ont ainsi été détachés du foyer familial, soit près de 40 % des foyers de 18 à 25 ans éligibles. Cette situation peut ne pas correspondre à la situation connue des CAF pour les bénéficiaires.
 
@@ -690,7 +673,6 @@ Par ailleurs, le trimestre de référence dépend de la date de dépôt de la de
 [^30]: 30 Les allocations logement entrent dans la base ressources du RSA et de la PA, dans la limite d’un forfait : le forfait logement représente 12 % du montant forfaitaire pour une personne seule (en moyenne 66 euros par mois pour le RSA en 2018), 16 % du montant forfaitaire pour un foyer composé de deux personnes (soit 132 euros par mois) et 16,5 % pour un foyer de trois personnes ou plus (163 euros). Le forfait logement s’applique également aux foyers propriétaires de leur logement (sans charge de remboursement) ou logés gratuitement (y compris pour les jeunes logés à titre gratuit chez leurs parents).
 
 <!-- p. 21 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 15 -->
 
 - Le choix s’est porté sur les trimestres calendaires, avec une année composée de quatre trimestres. Cependant, la simulation du droit pour le premier trimestre de l’année n’est pas estimable, parce que l’ERFS ne dispose pas des revenus du dernier trimestre de l’année précédente31. L’analyse est donc restreinte aux deuxième, troisième et qua-trième trimestres de l’année32. L’éligibilité est ainsi simulée pour avril-mai-juin sur la base des revenus de janvier-février-mars, pour juillet-août-septembre à partir des revenus d’avril-mai-juin, et pour octobre-novembre-décembre d’après les revenus de juillet-août-septembre. Ce choix implique que pour une partie des bénéficiaires, un décalage entre la simulation du droit et le montant réellement versé est inévitable, si le versement du droit correspond à une trimestrialité différente de la trimestrialité calendaire.
 
@@ -715,7 +697,6 @@ Des indus et rappels six mois après le mois de droit demeurent, et par définit
 [^33]: 33 Sur l’année 2017, « environ 60 % des rappels bruts hors contrôles corrigent le droit du mois même ou du mois précédant leur détection. Le plus souvent, ils sont le fait de la réception ou du traitement de la déclaration de ressources après la date de paiement de la prestation. Si l’allocataire ne transmet pas sa déclaration de ressources en temps voulu, la prime d’activité est suspendue. Une fois la déclaration de ressources réceptionnée et traitée, la suspension est levée et le versement est effectué sous forme de rappel brut. Dans environ 20 % des cas, ces rappels bruts correspondent à des ouvertures de droits. » (Chantel, 2018).
 
 <!-- p. 22 -->
-<!-- pied-page: 16 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### 1.6 Certaines situations sont exclues du droit à la prestation
 
@@ -756,7 +737,6 @@ Les changements de situation familiale dans l’année sont difficilement repér
 [^35]: 35 L’ERFS peut être appariée avec toutes les vagues de l’enquête Emploi d’une année N afin de retrouver une information complémentaire les trimestres précédents sur la situation familiale. Cependant, les données diffusées de l’ERFS n’ont pas permis de réaliser ce traitement, les identifiants de l’enquête Emploi étant différent de ceux de l’ERFS. De surcroît, cette information ne serait disponible toute l’année que pour les personnes interrogées les trimestres précédents.
 
 <!-- p. 23 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 17 -->
 
 La connaissance imparfaite des revenus infra-annuels s’ajoute à cette difficulté. Le calendrier mensuel d’activité, déclaratif, ne donne en effet qu’un aperçu schématique de l’année écoulée. Seul le statut principal d’activité, tel que déclaré par les per-sonnes interrogées, est connu (en activité salariée, à son compte, au chômage, à la retraite, au foyer, etc.), de sorte qu’une personne ayant travaillé toute l’année se verra attribuer le même montant de salaire chaque mois : par conséquent, la percep-tion de primes exceptionnelles sera lissée sur l’année. Il en va de même pour les personnes se déclarant au chômage, alors que les allocations perçues sont par nature dégressives, allant jusqu’à s’annuler après une certaine durée d’indemnisation. Enfin, le cumul de plusieurs types de revenus sur un même mois (salaire et allocation chômage par exemple) ne peut être appréhendé précisément36.
 
@@ -789,7 +769,6 @@ Au total, 37 378 individus sont retirés chaque trimestre du champ initial de l�
 [^40]: 40 Ce sous-champ représente les trois quarts des foyers bénéficiaires du RSA en France, en tenant compte de ceux qui ne vivent pas dans des logements ordinaires ou qui résident dans les départements d’outre-mer. Il est possible les foyers qui entrent dans le champ non couvert par l’analyse connaissent des situations de non-recours spécifiques, non mesurables dans le cadre de ce dossier.
 
 <!-- p. 24 -->
-<!-- pied-page: 18 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 2 Une illustration des difficultés méthodologiques rencontrées : la présence de recourants non éligibles
 
@@ -811,9 +790,10 @@ Ensemble des recourants
 | RSA socle seul | 727 | 63 | 9 % |
 | RSA activité seul | 429 | 87 | 20 % |
 | RSA socle + activité | 260 | 34 | 13 % |
-<!-- /tableau -->
 
-Lecture > Fin 2010, parmi les 727 000 recourants au RSA socle seul, 63 000 n’ont pas été simulés comme éligibles à la suite du test d’éligibilité, soit 9 % d’entre eux. Champ > France métropolitaine, logement ordinaire.
+- **Lecture** : Fin 2010, parmi les 727 000 recourants au RSA socle seul, 63 000 n’ont pas été simulés comme éligibles à la suite du test d’éligibilité, soit 9 % d’entre eux.
+- **Champ** : France métropolitaine, logement ordinaire.
+<!-- /tableau -->
 
 Enquête quantitative sur le RSA, 2011, Dares – première phase enquête téléphonique ; Calcul des auteur(trice)s.
 
@@ -826,7 +806,6 @@ Par rapport à cette enquête, les situations d’indus et rappels (réaffectés
 [^42]: 42 Le mécanisme de « cumul intégral » a depuis été remplacé par un système plus simple de versement fixe du RSA sur les trois mois du trimestre de droit, quelle que soit l’évolution de la situation de l’allocataire au cours de ce trimestre (sauf neutralisations éventuelles en cas de perte de certains revenus).
 
 <!-- p. 25 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 19 -->
 
 ###### 2.2 Le « beta error » : un indicateur de la qualité de la simulation
 
@@ -842,10 +821,8 @@ Dans les études étrangères, les auteur(trice)s ne font pas systématiquement 
 
 La microsimulation réalisée à partir de l’ERFS 2018 est assortie d’un « beta error » plus élevé que l’enquête spécifique de 2010-2011, mais qui pour le RSA reste relativement limité (tableau 4) : parmi les foyers bénéficiaires du RSA un trimestre donné, 17 % sont simulés non éligibles (12 % en masse financière). Parmi les foyers bénéficiaires de la PA en revanche, près de 40 % en moyenne sont non éligibles (27 % en masse financière).
 
-###### Tableau 4 Proportion de foyers non éligibles parmi les recourants au RSA et à la PA en 2018 (beta error)
-
 <!-- tableau id=p025-t356 pages=25 -->
-Tableau 4  Proportion de foyers non éligibles parmi les recourants au RSA et à la PA en 2018 (beta error)
+- **Titre** : Tableau 4  Proportion de foyers non éligibles parmi les recourants au RSA et à la PA en 2018 (beta error)
 
 | RSA | RSA › Nombre (en millions) › Recourant | RSA › Nombre (en millions) › Beta error | RSA › Masse financière (en milliards) › Recourant | Masse financière (en milliards) › Beta error | Nombre (en millions) › Recourant | Nombre (en millions) › Beta error | PA › Masse financière (en milliards) › Recourant | PA › Masse financière (en milliards) › Beta error |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,7 +849,6 @@ alors le foyer devient recourant.
 [^44]: 44 Pour un mois de droit donné, la reprise d’indus est en effet susceptible de réduire le nombre de recourants non éligibles (si l’indu concerne la totalité de la prestation), tandis que les rappels sont susceptibles d’augmenter le nombre de recourants éligibles. Tenir compte de ces corrections de droit a été rendu possible grâce à un enrichissement original de l’ERFS à partir de données issues du système d’information de la CNAF : les tables indus (FIIC) et rappels (FRIC). Ces deux tables mensuelles peuvent être appariées sur les numéros de dossier allocataire, ce qui permet d’identifier la chronique des indus et rappels. Pour chaque indu/rappel, on connaît la temporalité du droit à laquelle est associé le contrôle. Par exemple, un montant d’indu pour l’individu Y détecté en mai 2018 pour le droit PA versée entre décembre 2017 et février 2018. Nous utilisons donc ces informations pour déterminer pour chaque mois de l’année 2018 tous les indus et rappels détectés six mois et plus après un droit versé, jusqu’à décembre 2020 (dernière donnée disponible). À partir de ces informations, nous calculons l’indu net qui est la différence entre un montant d’indu et un montant de rappel pour chaque dossier, un mois donné (un indu net positif signale un total d’indu supérieur aux rappels ; un indu net négatif signale un rappel de droit). Puis on corrige les mois de droit de cet indu net. Si ce droit mensuel est en dessous du seuil de versement (6 euros pour le RSA et 15 euros pour la PA), alors l’allocataire devient non recourant le mois concerné. À l’inverse, si on n’observait pas de montant versable de droit mais qu’après correction ce montant devient positif,
 
 <!-- p. 26 -->
-<!-- pied-page: 20 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### 2.4 La moitié des recourants non éligibles au RSA concernés par une divergence de situation familiale entre l’ERFS et les données de la CNAF, ou par des imputations de revenus réa-lisées dans l’ERFS
 
@@ -880,10 +856,8 @@ Les imputations de revenus ou de montants de prestations dans l’ERFS (à la su
 
 De fait, ces situations concernent 51 % des recourants non éligibles au RSA (tableau 5), contre seulement 17 % des recou-rants éligibles : 33 % sont concernés par des divergences sur la situation familiale (dont 19 % sont concernés par des diver-gences de situation conjugale [sans imputation de revenus] ; 6 % sont concernés par des divergences de situation conjugale [avec imputation de revenus] ; 6 % sont concernés par des divergences sur le nombre d’enfants seulement [sans imputation de revenus] ; 2 % sont concernés par des divergences sur le nombre d’enfants seulement [avec imputation de revenus]), 12 % sont concernés par des imputations de revenus d’activité ou de remplacement45 sans écart de situation familiale et 6 % par des imputations sur le RSA (et éventuellement d’autres prestations).
 
-###### Tableau 5 Pistes d’explication de l’erreur de simulation (beta error) pour le RSA (en %)
-
 <!-- tableau id=p026-t302 pages=26 -->
-Tableau 5  Pistes d’explication de l’erreur de simulation (beta error) pour le RSA (en %)
+- **Titre** : Tableau 5  Pistes d’explication de l’erreur de simulation (beta error) pour le RSA (en %)
 
 |  | Recourants non éligibles › Nombre (en milliers) |  | Recourants non éligibles | Recourants non éligibles › Masse financière (en millions d’euros) | Recourants éligibles › Nombre (en milliers) | Recourants éligibles | Recourants éligibles › Masse financière (en millions d’euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -895,9 +869,10 @@ Tableau 5  Pistes d’explication de l’erreur de simulation (beta error) pour 
 | imputation de revenus d’activité ou de remplacement dans l'ERFS (hors non-correspondance de situation familiale) |  | 12 % |  | 14 % | 5 % |  | 4 % |
 | imputations de RSA (et éventuellement d'autres prestations) dans l'ERFS |  | 6 % |  | 5 % | 2 % |  | 2 % |
 | Total « expliqué » |  | 51 % |  | 60 % | 17 % |  | 17 % |
-<!-- /tableau -->
 
-Lecture > En moyenne, en 2018, parmi les 218 000 foyers recourants au RSA simulés non éligibles, 51 % pouvaient s'expliquer tant par des non-correspondances de situation familiale que par des imputations de revenus et de prestations. En moyenne, en 2018, les non-correspondances de situation conjugale entre l’ERFS et FR6 (sans imputation de revenus) représentent 17 % des recourants non éligibles. Champ > France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap. Indus et rappels de droits de plus de six mois pris en compte.
+- **Lecture** : En moyenne, en 2018, parmi les 218 000 foyers recourants au RSA simulés non éligibles, 51 % pouvaient s'expliquer tant par des non-correspondances de situation familiale que par des imputations de revenus et de prestations. En moyenne, en 2018, les non-correspondances de situation conjugale entre l’ERFS et FR6 (sans imputation de revenus) représentent 17 % des recourants non éligibles.
+- **Champ** : France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap. Indus et rappels de droits de plus de six mois pris en compte.
+<!-- /tableau -->
 
 ERFS 2018 - Simulation éligibilité Ines figé 2018.
 
@@ -906,12 +881,9 @@ En écartant les situations de divergences de situation familiale ou d’imputat
 [^45]: 45 Il existe également des imputations de revenus du patrimoine dans l’ERFS (pour les revenus de livrets non imposables, l’assurance-vie ou des revenus de produits soumis à prélèvement libératoire). En tenir compte ou pas a cependant peu d’impact sur l’éligibilité et sur les droits simulés, que ce soit pour le RSA ou pour la PA.
 
 <!-- p. 27 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 21 -->
-
-###### Tableau 5b Part des recourants non éligibles au RSA (beta error) avec ou sans imputations et écarts de situations familiales
 
 <!-- tableau id=p027-t100 pages=27 -->
-Tableau 5b  Part des recourants non éligibles au RSA (beta error) avec ou sans imputations et écarts de situations familiales
+- **Titre** : Tableau 5b  Part des recourants non éligibles au RSA (beta error) avec ou sans imputations et écarts de situations familiales
 
 |  | Nombre (en milliers) | Masse financière (en millions d’euros) |
 | --- | --- | --- |
@@ -919,9 +891,10 @@ Tableau 5b  Part des recourants non éligibles au RSA (beta error) avec ou sans 
 | dont proportion de non-éligibles | 17 % | 12 % |
 | Ensemble des recourants hors imputations et écarts de situation familiale | 977 | 1315 |
 | dont proportion de non-éligibles | 11 % | 6 % |
-<!-- /tableau -->
 
-Lecture > En moyenne, en 2018, la proportion de recourants RSA non éligibles se situe à 17 %. En écartant les imputations de ressources et les écarts de situation familiale parmi l'ensemble des recourants, le beta error atteint 11 %. Champ > France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap. Indus et rappels de droits de plus de six mois pris en compte.
+- **Lecture** : En moyenne, en 2018, la proportion de recourants RSA non éligibles se situe à 17 %. En écartant les imputations de ressources et les écarts de situation familiale parmi l'ensemble des recourants, le beta error atteint 11 %.
+- **Champ** : France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap. Indus et rappels de droits de plus de six mois pris en compte.
+<!-- /tableau -->
 
 ERFS 2018 - Simulation éligibilité Ines figé 2018.
 
@@ -944,16 +917,13 @@ Les imputations de revenus d’activité ou de remplacement concernent en moyenn
 [^47]: 47 Les imputations de revenus d’activité et de remplacement sont directement identifiables au niveau individuel dans les données diffusées par l’Insee. Dans la production de l’ERFS, les revenus du patrimoine font également l’objet d’imputation. Simuler avec ou sans les revenus du patrimoine imputés a très peu d’impact sur l’éligibilité au RSA ou à la PA.
 
 <!-- p. 28 -->
-<!-- pied-page: 22 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### 2.5 Pour la PA, les divergences de situations familiales et les imputations de ressources n’expliquent qu’une faible proportion des erreurs de simulation
 
 Parmi les foyers bénéficiaires de la prime d’activité un trimestre donné alors qu’ils sont simulés non éligibles, 23 % sont con-cernés par une divergence de situation familiale entre l’ERFS et les données administratives CNAF (dont 12 % sont concernés par des non-correspondances de situation conjugale [sans imputation de revenu] ; 1 % sont concernés par des non-corres-pondances de situation conjugale [avec imputation de revenu] ; 8 % sont concernés par des divergences sur le nombre d’en-fants seulement [sans imputation de revenu] ; 2 % sont concernés par des divergences sur le nombre d’enfants seulement [avec imputation de revenu], et 7 % par des imputations de revenus48 sans écart sur la situation familiale). Au total, 30 % sont concernés par au moins une de ces situations, contre 20 % des bénéficiaires éligibles (37 % contre 20 % en masse financière) [tableau 6].
 
-###### Tableau 6 Pistes d’explication de l’erreur de simulation (beta error) pour la PA (en %)
-
 <!-- tableau id=p028-t239 pages=28 -->
-Tableau 6  Pistes d’explication de l’erreur de simulation (beta error) pour la PA (en %)
+- **Titre** : Tableau 6  Pistes d’explication de l’erreur de simulation (beta error) pour la PA (en %)
 
 |  | Recourants non éligibles › Nombre (en milliers) |  | Recourants non éligibles | Recourants non éligibles › Masse financière (en millions d’euros) | Recourants éligibles › Nombre (en milliers) | Recourants éligibles | Recourants éligibles › Masse financière (en millions d’euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -964,23 +934,21 @@ Tableau 6  Pistes d’explication de l’erreur de simulation (beta error) pour 
 | non-correspondance du nombre d'enfants (sans écart de situation conjugale), avec imputation de revenus |  | 2 % |  | 3 % | 1 % |  | 1 % |
 | imputation de revenus d’activité ou de remplacement dans l'ERFS (hors non-correspondance de situation familiale) |  | 7 % |  | 8 % | 8 % |  | 8 % |
 | Total « expliqué » |  | 30 % |  | 37 % | 20 % |  | 20 % |
-<!-- /tableau -->
 
-Lecture > En moyenne, en 2018, parmi les 1,05 million de foyers recourants à la PA simulés non éligibles, 30 % pouvaient s'expliquer tant par des non-correspondances de situation familiale que par des imputations de revenus et de prestations. En moyenne, en 2018, les non-correspondances de situation conjugale entre l’ERFS et FR6 (sans imputation de revenus) représentent 20 % des recourants non éligibles. Champ > France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap. Indus et rappels de droits de plus de six mois pris en compte.
+- **Lecture** : En moyenne, en 2018, parmi les 1,05 million de foyers recourants à la PA simulés non éligibles, 30 % pouvaient s'expliquer tant par des non-correspondances de situation familiale que par des imputations de revenus et de prestations. En moyenne, en 2018, les non-correspondances de situation conjugale entre l’ERFS et FR6 (sans imputation de revenus) représentent 20 % des recourants non éligibles.
+- **Champ** : France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap. Indus et rappels de droits de plus de six mois pris en compte.
+<!-- /tableau -->
 
 ERFS 2018 - Simulation éligibilité Inès figé 2018.
 
 [^48]: 48 La PA peut faire l’objet d’imputations dans l’ERFS en fonction des taux de couverture à l’issue de l’appariement. Ce n’est toutefois pas systématiquement le cas : de telles imputations ne se sont pas avérées nécessaires pour l’ERFS 2018.
 
 <!-- p. 29 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 23 -->
 
 Les trois quarts des recourants non éligibles à la PA ne sont donc reliés ni à des écarts de situation familiale, ni à des imputa-tions de revenus. En enlevant ces situations du champ d’analyse, la proportion de non-éligibles parmi les bénéficiaires reste particulièrement élevée, égale à 36 % (22 % en masse financière) [tableau 6b].
 
-###### Tableau 6b Part des recourants non éligibles à la PA (beta error) avec ou sans imputations et écarts de situations familiales
-
 <!-- tableau id=p029-t158 pages=29 -->
-Tableau 6b  Part des recourants non éligibles à la PA (beta error) avec ou sans imputations et écarts de situations familiales
+- **Titre** : Tableau 6b  Part des recourants non éligibles à la PA (beta error) avec ou sans imputations et écarts de situations familiales
 
 |  | Nombre (en milliers) | Masse financière (en millions d’euros) |
 | --- | --- | --- |
@@ -988,14 +956,14 @@ Tableau 6b  Part des recourants non éligibles à la PA (beta error) avec ou san
 | dont proportion de non-éligibles | 39 % | 27 % |
 | Ensemble des recourants hors imputations et écarts de situation familiale | 2 061 | 892 |
 | dont proportion de non-éligibles | 36 % | 22 % |
-<!-- /tableau -->
 
-Lecture > En moyenne, en 2018, la proportion de recourants PA non éligibles se situe à 39 %. En écartant les imputations de ressources et les écarts de situation familiale parmi l'ensemble des recourant, le beta error atteint 36 %. Champ > France métropolitaine, logements ordinaires ; Hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap. Indus et rappels de droits de plus de 6 mois pris en compte.
+- **Lecture** : En moyenne, en 2018, la proportion de recourants PA non éligibles se situe à 39 %. En écartant les imputations de ressources et les écarts de situation familiale parmi l'ensemble des recourant, le beta error atteint 36 %.
+- **Champ** : France métropolitaine, logements ordinaires ; Hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap. Indus et rappels de droits de plus de 6 mois pris en compte.
+<!-- /tableau -->
 
 ERFS 2018 - Simulation éligibilité Inès figé 2018.
 
 <!-- p. 30 -->
-<!-- pied-page: 24 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### 2.6 Une meilleure connaissance des variations infra-annuelles de revenus semble indispen-sable pour améliorer la simulation de l’éligibilité et consolider la mesure du non-recours, notamment à la PA
 
@@ -1034,7 +1002,6 @@ Pour dépasser cette limite, la mobilisation du dispositif de ressources mensuel
 Dans l’attente des résultats de ces approfondissements, le taux élevé d’erreurs de simulation attaché à la prime d’activité, et une explication trop partielle de ce phénomène, amènent à ne pas proposer d’estimation de taux de non-recours à la PA. Seule une mesure du non-recours au RSA sera donc présentée dans la Partie 3.
 
 <!-- p. 31 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 25 -->
 
 ## PARTIE 3 : CALCULER UN TAUX DE RECOURS EN
 
@@ -1063,7 +1030,6 @@ Pour une autre part, la non-éligibilité résulterait simplement d’une erreur
 En dehors des écarts de situations conjugales, les autres facteurs conduisant à la présence de recourants non éligibles ne font pas apparaître de biais systématiques tendant à surestimer ou à sous-estimer la mesure de l’éligibilité. Ce résultat conduit à rapporter l’ensemble des recourants aux éligibles sur un champ restreint.
 
 <!-- p. 32 -->
-<!-- pied-page: 26 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### 1.1 Le cas des écarts de situation familiale entre ERFS et données administratives CNAF
 
@@ -1075,10 +1041,8 @@ Au regard de la situation observée dans l’ERFS, qui prévaut pour la simulati
 
 Plus généralement, on propose d’exclure du champ du calcul l’ensemble des foyers bénéficiaires du RSA pour les-quels une divergence de situation conjugale entre l’ERFS et les données de la CNAF est observée.  La proportion de non-éligibles parmi les bénéficiaires (beta error) s’en trouve ainsi réduite, de 17 % en incluant les cas de divergences de situation conjugale à 14 % en les excluant51.
 
-###### Tableau 7 Écarts de situation familiale entre l’ERFS et données exhaustives de la CNAF pour les foyers bénéfi-ciaires du RSA en 2018
-
 <!-- tableau id=p032-t349 pages=32 -->
-Tableau 7  Écarts de situation familiale entre l’ERFS et données exhaustives de la CNAF pour les foyers bénéfi-ciaires du RSA en 2018
+- **Titre** : Tableau 7  Écarts de situation familiale entre l’ERFS et données exhaustives de la CNAF pour les foyers bénéfi-ciaires du RSA en 2018
 
 |  | T2 | Recourants non éligibles | Recourants non éligibles › T3 | Recourants non éligibles › T4 | T2 | Recourants éli-gibles | Recourants éli-gibles › T3 | Recourants éli-gibles › T4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,9 +1054,11 @@ Tableau 7  Écarts de situation familiale entre l’ERFS et données exhaustives
 | (nombre d’enfants ERFS>CNAF) |  | 4 % | 3 % | 4 % |  | 5 % | 4 % | 4 % |
 | (nombre d’enfants ERFS<CNAF) |  | 4 % | 4 % | 5 % |  | 2 % | 2 % | 2 % |
 | Ensemble des non-correspondances de situation familiale |  | 35 % | 36 % | 34 % |  | 12 % | 10 % | 10 % |
-<!-- /tableau -->
 
-Note > La configuration familiale du foyer dans l’ERFS est celle déclarée par les personnes interrogées à l’EEC lors du quatrième trimestre 2018. Celle retenue dans les données exhaustives CNAF (FR6) est la dernière situation connue du trimestre de droit. Lecture > Au deuxième trimestre 2018, parmi les 228 000 recourants au RSA simulés non éligibles, 27 % sont concernés par des non-correspondances de situation conjugale. Champ > France métropolitaine, logements ordinaires ; Hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap.
+- **Note** : La configuration familiale du foyer dans l’ERFS est celle déclarée par les personnes interrogées à l’EEC lors du quatrième trimestre 2018. Celle retenue dans les données exhaustives CNAF (FR6) est la dernière situation connue du trimestre de droit.
+- **Lecture** : Au deuxième trimestre 2018, parmi les 228 000 recourants au RSA simulés non éligibles, 27 % sont concernés par des non-correspondances de situation conjugale.
+- **Champ** : France métropolitaine, logements ordinaires ; Hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap.
+<!-- /tableau -->
 
 ERFS 2018 - Simulation éligibilité Ines figé 2018 ; données exhaustives de la CNAF (FR6).
 
@@ -1103,7 +1069,6 @@ ERFS 2018 - Simulation éligibilité Ines figé 2018 ; données exhaustives de l
 [^51]: 51 En 2018, ces situations concernent 100 000 foyers en moyenne chaque trimestre, soit 7 % des foyers bénéficiaires du RSA dans l’ERFS. Cela représente une masse financière de186 millions d’euros , soit 10 % des masses financières versées chaque trimestre au titre du RSA sur le champ ERFS.
 
 <!-- p. 33 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 27 -->
 
 Concernant le nombre d’enfants à charge, les écarts sont moins marqués et la situation apparaît plus équilibrée, des écarts entre les données de l’enquête et celles de la CNAF s’observant dans les deux sens (davantage d’enfants dans l’une ou l’autre source selon le cas), parmi les recourants non éligibles au RSA comme parmi les éligibles (tableau 7). Les écarts sur le nombre d’enfants (sans écart de situation conjugale) concernent environ 7 % des recourants (éligibles ou non).
 
@@ -1124,7 +1089,6 @@ Enfin, la non-connaissance des conditions de séjour pour les étrangers pourrai
 [^52]: 52 Des conditions de présence sur le territoire (au moins neuf mois dans l’année) concernent aussi les personnes de nationalité française.
 
 <!-- p. 34 -->
-<!-- pied-page: 28 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### Graphique 5 Part des foyers dont la personne référente est étrangère parmi les éligibles et les recourants au RSA
 
@@ -1197,7 +1161,6 @@ ou :
 𝐸𝐸 ൰. 100
 
 <!-- p. 35 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 29 -->
 
 L’effectif des non-recourants (NR), au numérateur, peut donc se définir par différence entre le nombre total d’éligibles et le nombre total de recourants, ou par différence entre le nombre de non-recourants éligibles (NR.E) et celui des recourants non éligibles (R.NE)53.
 
@@ -1240,7 +1203,6 @@ Par construction, la première formule donne le taux de non-recours le plus éle
 [^53]: 53 À cause des imprécisions de la simulation, il n’est donc pas possible de considèrer que l’ensemble des non-recourants éligibles (NR.E) puissent être un estimateur sans biais des non-recourants (NR). En effet, parmi eux, des éligibles à tort auraient dû être simulés non éligibles. De même, parmi les non-recourants non éligibles, certains auraient dû être simulés éligibles.
 
 <!-- p. 36 -->
-<!-- pied-page: 30 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 2 En 2018, un tiers des foyers éligibles au RSA seraient non recourants chaque trimestre, un cinquième de façon prolongée
 
@@ -1250,10 +1212,8 @@ En 2018, chaque trimestre, on estime qu’en moyenne, sur 1,76 million de foyers
 
 En ce qui concerne l’enveloppe budgétaire, 32 % des sommes qui seraient allouées aux personnes susceptibles de bénéficier de la prestation ne seraient pas versées. Les sommes non versées correspondant au non-recours au RSA atteindraient 750 millions d’euros par trimestre sur le champ couvert (tableau 8). L’estimation de la masse financière non allouée serait plus importante si elle portait sur l’ensemble des résidents en France, y compris en tenant compte des personnes en logement non ordinaire.
 
-###### Tableau 8 Taux de non-recours moyen au RSA en 2018
-
 <!-- tableau id=p036-t274 pages=36 -->
-Tableau 8  Taux de non-recours moyen au RSA en 2018
+- **Titre** : Tableau 8  Taux de non-recours moyen au RSA en 2018
 
 |  | Nombre de foyers › (en milliers) | Masse financière › (en millions d’euros) | Montant moyen mensuel de droit › (en euros) | Montant moyen mensuel de droits par UC › (en euros) |
 | --- | --- | --- | --- | --- |
@@ -1279,7 +1239,6 @@ Ces résultats sont proches de ceux issus de l’enquête quantitative sur le RS
 [^56]: 56 Ces résultats ont été obtenus en rapportant au numérateur l’ensemble des non-recourants (diminué du nombre de foyers en demande de RSA au moment de l’enquête) à l’ensemble des éligibles au dénominateur (Domingo, Pucci, 2011).
 
 <!-- p. 37 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 31 -->
 
 ###### 2.2 Les non-recourants ont des droits relativement proches de ceux des recourants
 
@@ -1324,7 +1283,6 @@ ERFS 2018 - Simulation éligibilité Ines figé 2018.
 [^59]: 59 Pour rappel, le nombre de foyers non-recourants est obtenu par différence entre le nombre de foyers éligibles et le nombre de recourants (ou entre le nombre de non-recourants éligibles et celui des recourants non éligibles, cf. formule au 1.3). Il est ainsi possible d’estimer le nombre de non-recourants pour chaque montant de la prestation.
 
 <!-- p. 38 -->
-<!-- pied-page: 32 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### Encadré 3 Un quart des recourants non éligibles ont des droits inférieurs à 50 euros par mois et par UC
 
@@ -1367,7 +1325,6 @@ De fait, la proportion de foyers avec des droits simulés inférieurs à 50 euro
 Cette seconde hypothèse ne semble toutefois pas prépondérante au regard des droits estimés pour l’ensemble des non-recourants, qu’ils aient été simulés éligibles ou non (la proportion de foyers disposant de droits au RSA inférieurs à 50 euros par mois est estimée à 9 % parmi les non-recourants contre 6 % parmi les recourants [graphique 6a], soit un écart nettement plus resserré que celui observé sur les seuls éligibles).
 
 <!-- p. 39 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 33 -->
 
 ###### Graphique 6c Distribution des montants de RSA simulés pour les éligibles
 
@@ -1422,7 +1379,6 @@ Lecture > Chaque trimestre, en moyenne, 25 % des foyers recourants éligibles au
 ERFS 2018 - Simulation éligibilité Ines figé 2018.
 
 <!-- p. 40 -->
-<!-- pied-page: 34 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### 2.3 Ne pas simuler les neutralisations de revenus réduirait le taux de non-recours de 4 points de pourcentage
 
@@ -1434,10 +1390,8 @@ Les foyers concernés sont ceux qui disposent de revenus d’activité ou de rem
 
 La simulation de cette mesure se traduit par une hausse du nombre de foyers éligibles, a priori plus proche de la réalité, alors que le nombre observé de recourants reste inchangé. Elle joue donc à la hausse sur le non-recours : sans la simulation de la neutralisation, le taux de non-recours au RSA serait de 4 points inférieur en effectif (30 % contre 34 %), et de 5 points inférieur en masse financière (tableau 9).
 
-###### Tableau 9 Effet de la neutralisation sur la mesure du non-recours (en moyenne trimestrielle)
-
 <!-- tableau id=p040-t338 pages=40 -->
-Tableau 9  Effet de la neutralisation sur la mesure du non-recours (en moyenne trimestrielle)
+- **Titre** : Tableau 9  Effet de la neutralisation sur la mesure du non-recours (en moyenne trimestrielle)
 
 |  |  | Recourant | Nombre de foyers › (en milliers) › Recourant | Nombre de foyers › (en milliers) › Éligible | Recourant | Masses financières versées › (en millions d’euros) › Recourant | Masses financières versées › (en millions d’euros) › Éligible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1450,9 +1404,10 @@ Tableau 9  Effet de la neutralisation sur la mesure du non-recours (en moyenne t
 | › Différence | Total | 0 |  | 107 | 0 |  | 168 |
 |  | Beta error | -1 ppt |  |  | -1 ppt |  |  |
 |  | TNR | \+4 ppt |  |  | \+5 ppt |  |  |
-<!-- /tableau -->
 
-Lecture > En moyenne, en 2018, simuler la neutralisation des ressources dans l’ERFS ne change pas le nombre total de recourant (1,16 million de foyers), mais augmente le nombre d'éligible de 107 000 foyers. Le beta error serait réduit de 1 point de pourcentage, tandis que le taux de non-recours au RSA augmente de 4 points de pourcentage. Champ > France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap, et hors décalage de situation conjugale enquête Emploi/CNAF.
+- **Lecture** : En moyenne, en 2018, simuler la neutralisation des ressources dans l’ERFS ne change pas le nombre total de recourant (1,16 million de foyers), mais augmente le nombre d'éligible de 107 000 foyers. Le beta error serait réduit de 1 point de pourcentage, tandis que le taux de non-recours au RSA augmente de 4 points de pourcentage.
+- **Champ** : France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap, et hors décalage de situation conjugale enquête Emploi/CNAF.
+<!-- /tableau -->
 
 ERFS 2018 - Simulation éligibilité Ines figé 2018.
 
@@ -1463,14 +1418,11 @@ Les foyers rendus éligibles par la neutralisation sont, plus souvent que les au
 60Par ailleurs, 251 000 foyers demeurent non éligibles au RSA malgré la neutralisation d’une partie de leurs ressources : il s’agit le plus souvent de couples (plus de 90 % d’entre eux), dont les ressources du conjoint interviennent également dans le calcul du droit.
 
 <!-- p. 41 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 35 -->
 
 Les éligibles du fait de la neutralisation sont majoritairement non recourants le trimestre sur lequel se fait la neutralisation : au deuxième trimestre, 80 000 foyers sur 95 000 sont non recourants. Tout comme les recourants, ils restent pour la plupart éligibles les trimestres suivants (56 % le sont trois trimestres) mais demeurent non recourants dans l’immense majorité des cas.
 
-###### Tableau 10 Durée d’éligibilité et impact de la neutralisation pour les éligibles (en milliers)
-
 <!-- tableau id=p041-t158 pages=41 -->
-Tableau 10  Durée d’éligibilité et impact de la neutralisation pour les éligibles (en milliers)
+- **Titre** : Tableau 10  Durée d’éligibilité et impact de la neutralisation pour les éligibles (en milliers)
 
 | Durée éligibilité |  | Durée éligibilité › Ensemble (milliers) | Durée éligibilité › dont 1 trimestre | Durée éligibilité › dont 2 trimestres | Durée éligibilité › dont 3 trimestres |
 | --- | --- | --- | --- | --- | --- |
@@ -1479,9 +1431,10 @@ Tableau 10  Durée d’éligibilité et impact de la neutralisation pour les él
 | Au deuxième trimestre |  |  |  |  |  |
 | › | Ensemble des éligibles | 1 724 | 7 % | 9 % | 84 % |
 | › | dont non-recourants éligibles | 728 | 13 % | 14 % | 72 % |
-<!-- /tableau -->
 
-Lecture > Au deuxième trimestre 2018, parmi les 95 000 foyers devenus éligibles au RSA du fait de la neutralisation des ressources, 17 % le sont seulement ce trimestre, 22 % deux trimestres, et 61 % trois trimestres. Champ > France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap, et hors décalage de situation conjugale enquête Emploi/CNAF.
+- **Lecture** : Au deuxième trimestre 2018, parmi les 95 000 foyers devenus éligibles au RSA du fait de la neutralisation des ressources, 17 % le sont seulement ce trimestre, 22 % deux trimestres, et 61 % trois trimestres.
+- **Champ** : France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap, et hors décalage de situation conjugale enquête Emploi/CNAF.
+<!-- /tableau -->
 
 ERFS 2018 - Simulation éligibilité Ines figé 2018.
 
@@ -1496,7 +1449,6 @@ Le non-recours au RSA est plus répandu parmi les foyers propriétaires (61 %) o
 Le non-recours au RSA est élevé chez les jeunes entre 25 et 29 ans (44 %) et parmi les diplômés du supérieur (54 %). Il pourrait pour partie s’agir de situations transitoires, notamment pour des jeunes en sortie d’études. Le fort taux de non-recours pour les diplômés du supérieur pourrait aussi s’expliquer par le « besoin non perçu » (penser que l’on va trouver un emploi), par des transferts monétaires des parents vers les enfants ou par l’effet de stigmate associé au bénéfice du RSA.
 
 <!-- p. 42 -->
-<!-- pied-page: 36 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 Enfin, les foyers dont la personne de référence était en activité indépendante durant les trois mois du trimestre de référence sont plus souvent non- recourants que les autres : 65 % d’entre eux seraient en situation de non-recours contre 29 % des foyers dont la personne de référence s’est déclarée au chômage tout le trimestre sans percevoir d’allocation61.
 
@@ -1505,12 +1457,9 @@ Le beta error le plus élevé s’observe parmi les couples sans enfant (32%). L
 [^61]: 61 La notion d’activité provient du calendrier d’activité renseigné dans l’enquête Emploi. Le calendrier renseigne chaque mois sur la position principale des personnes vis-à-vis du marché du travail (en emploi, salarié ou indépendant, au chômage ou inactif). On complète cette observation par la mensualisation des revenus d’activité et de remplacement, issus de la source fiscale, pour créer une typologie de situations sur le marché du travail un trimestre donné. Ainsi, une personne se trouve en situation de chômage indemnisé si elle s’est déclaré au chômage dans le calendrier d’activité durant tout le trimestre de référence et si elle a perçu des allocations chômage au cours de l’année.
 
 <!-- p. 43 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 37 -->
-
-###### Tableau 11 Taux de non-recours au RSA en 2018 (moyenne trimestrielle), selon les caractéristiques du foyer social
 
 <!-- tableau id=p043-t096 pages=43 -->
-Tableau 11  Taux de non-recours au RSA en 2018 (moyenne trimestrielle), selon les caractéristiques du foyer social
+- **Titre** : Tableau 11  Taux de non-recours au RSA en 2018 (moyenne trimestrielle), selon les caractéristiques du foyer social
 
 | Caractéristiques … | Caractéristiques … | Caractéristiques … | TNR |  | Foyers éligibles | Beta error |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1564,7 +1513,6 @@ AL : aides au logement ; PF :prestations familiales ; PA : prime d’activité. 
 ERFS 2018 - Simulation éligibilité Ines figé 2018.
 
 <!-- p. 44 -->
-<!-- pied-page: 38 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### 2.5 Parmi les foyers éligibles un trimestre donné, 20 % seraient en situation de non-recours pérenne (trois trimestres consécutifs)
 
@@ -1601,7 +1549,6 @@ La comparaison avec le dispositif Filosofi (voir Annexe 3) laisse penser que des
 [^62]: 62 Du fait de la présence de « faux non-éligibles » et de « faux éligibles » dont on a tenu compte pour définir leur nombre, on ne peut pas repérer ni donc suivre individuellement les non-recourants. Comme indiqué précedemment (au 1.3 de la partie 3), l’effectif des non-recourants se définit par différence entre le nombre total d’éligibles (E) et le nombre total de recourants (R) ou, ce qui revient mathématiquement au même, par différence entre le nombre de non-recourants simulés éligibles (E.NR) et celui des recourants simulés non-éligibles (R.NE) : NR = E – R = E.NR – R.NE.
 
 <!-- p. 45 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 39 -->
 
 La proportion de foyers non recourants au RSA parmi les foyers sans revenus d’activité ni de remplacement présents dans l’ERFS étant légèrement plus élevée que parmi les autres foyers (36 % contre 34 % en moyenne), la sous-représentation de ces foyers sans revenus dans l’ERFS pourrait conduire à sous-estimer la mesure du non-recours au RSA.
 
@@ -1609,10 +1556,8 @@ Cependant, l’écart sur le taux de non-recours est faible, puisqu’en ajoutan
 
 En définitive, ce résultat montre que le défaut de représentativité des foyers à revenus nuls ne joue qu’à la marge sur l’esti-mation du taux de non-recours.
 
-###### Tableau 12 Impact potentiel d’une sous-représentation des foyers sans revenus dans l’ERFS sur le taux de non-recours au RSA
-
 <!-- tableau id=p045-t251 pages=45 -->
-Tableau 12  Impact potentiel d’une sous-représentation des foyers sans revenus dans l’ERFS sur le taux de non-recours au RSA
+- **Titre** : Tableau 12  Impact potentiel d’une sous-représentation des foyers sans revenus dans l’ERFS sur le taux de non-recours au RSA
 
 | Recourants non éligibles | Recourants non éligibles | Recourants éligibles | Non-recourants Beta error éligibles | Non-recourants Beta error éligibles | TNR |
 | --- | --- | --- | --- | --- | --- |
@@ -1620,9 +1565,10 @@ Tableau 12  Impact potentiel d’une sous-représentation des foyers sans revenu
 | Foyers à revenus nuls | 5 | 666 | 381 | 0,7 % | 35,9 % |
 | Scénario 1 : 30 000 foyers sociaux manquants sans revenus primaires | - | 1 022 | 769 | 13,4 % | 34,0 % |
 | Scénario 2 : 100 000 foyers sociaux manquants sans revenus primaires | - | 1 067 | 794 | 13,0 % | 34,0 % |
-<!-- /tableau -->
 
-Lecture > En moyenne en 2018, ajouter 30 000 foyers sociaux sans revenus primaires éligibles au RSA diminue légèrement la part de recourant non éligibles de 13,7 % à 13,4 % et le taux de non-recours au RSA augmente légèrement de 33,9 % à 34,0 %. Champ > France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap, et hors décalage de situation conjugale enquête Emploi/CNAF.
+- **Lecture** : En moyenne en 2018, ajouter 30 000 foyers sociaux sans revenus primaires éligibles au RSA diminue légèrement la part de recourant non éligibles de 13,7 % à 13,4 % et le taux de non-recours au RSA augmente légèrement de 33,9 % à 34,0 %.
+- **Champ** : France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap, et hors décalage de situation conjugale enquête Emploi/CNAF.
+<!-- /tableau -->
 
 ERFS 2018 - Simulation éligibilité Ines figé 2018.
 
@@ -1635,12 +1581,9 @@ L’augmentation (respectivement la diminution) des seuils d’éligibilité dim
 L’augmentation (diminution) des seuils d’éligibilité diminue (augmente) faiblement le taux de non-recours, qui reste relativement stable (de -1 ppt à +1 ppt autour du niveau de référence pour le RSA). En nombre de foyers, le beta error est aussi faiblement impacté par une augmentation (diminution) des seuils d’éligibilité.
 
 <!-- p. 46 -->
-<!-- pied-page: 40 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
-
-###### Tableau 13 Variation du montant forfaitaire (MF) de RSA et impact sur les éligibles et taux de non-recours
 
 <!-- tableau id=p046-t089 pages=46 -->
-Tableau 13  Variation du montant forfaitaire (MF) de RSA et impact sur les éligibles et taux de non-recours
+- **Titre** : Tableau 13  Variation du montant forfaitaire (MF) de RSA et impact sur les éligibles et taux de non-recours
 
 |  | Recourants | Eligibles | Recourants non éligibles | Recourants éligibles | Non-recourants éligibles | Beta error | TNR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,14 +1592,14 @@ Tableau 13  Variation du montant forfaitaire (MF) de RSA et impact sur les élig
 | Situation de référence | 1163 | 1761 | 159 | 1003 | 758 | 14 % | 34 % |
 | MF +1 % | 0 % | 1 % | -4 % | 1 % | 2 % | -1 | 1 |
 | MF +3 % | 0 % | 2 % | -7 % | 1 % | 4 % | -1 | 1 |
-<!-- /tableau -->
 
-Lecture > En moyenne en 2018, augmenter le montant forfaitaire (MF) de RSA de +1 % n’a pas d'incidence sur le nombre de recourants (le taux de variation est de 0 %), mais augmente le nombre d’éligibles de 1 %. La part des recourants non éligibles diminuerait de 1 point de pourcentage et le taux de non-recours augmenterait de 1 point de pourcentage. Champ > France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap, et hors décalage de situation conjugale enquête Emploi/CNAF.
+- **Lecture** : En moyenne en 2018, augmenter le montant forfaitaire (MF) de RSA de +1 % n’a pas d'incidence sur le nombre de recourants (le taux de variation est de 0 %), mais augmente le nombre d’éligibles de 1 %. La part des recourants non éligibles diminuerait de 1 point de pourcentage et le taux de non-recours augmenterait de 1 point de pourcentage.
+- **Champ** : France métropolitaine, logements ordinaires ; hors ménages dont le revenu disponible (ou déclaré) est négatif, hors foyers sociaux dont la personne de référence a plus de 64 ans ou est étudiante ou en congé parental, hors perception de pension d’invalidité ou situations de handicap, et hors décalage de situation conjugale enquête Emploi/CNAF.
+<!-- /tableau -->
 
 ERFS 2018 - Simulation éligibilité Ines figé 2018.
 
 <!-- p. 47 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 41 -->
 
 ## CONCLUSION
 
@@ -1673,7 +1616,6 @@ Si la mesure du taux de non-recours est un défi important pour la statistique p
 [^64]: 64 Les bénéficiaires sont observés dans l’ERFS via l’appariement avec les données issues des organismes sociaux, principalement de la CNAF pour le RSA et la PA.
 
 <!-- p. 48 -->
-<!-- pied-page: 42 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ## POUR EN SAVOIR PLUS
 
@@ -1722,7 +1664,6 @@ Terracol, A. (2001). Coûts de perception et taux de non-recours aux prestations
 Van Oorschot, W., Math, A. (1996). La question du non-recours aux prestations sociales. Recherches et Prévisions, 43, pp. 5-17.
 
 <!-- p. 49 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 43 -->
 
 ### Sources et outils
 
@@ -1753,7 +1694,6 @@ ne sont pas prises en compte. Il s’agit le plus souvent d’enfants à charge 
 [^67]: 67 Il est par exemple possible de récupérer les revenus de l’année N pour les bénéficiaires du RSA toute l’année, ou les revenus de l’année N-2 vieillis pour les bénéficiaires de prestations familiales sous conditions de ressources.
 
 <!-- p. 50 -->
-<!-- pied-page: 44 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ##### Les fichiers de référence statistiques des allocataires des CAF (données définitives) : CNAF-Allstat FR6
 
@@ -1774,7 +1714,6 @@ Outre les fichiers de référence Allstat, la CNAF dispose aussi de fichiers men
 [^68]: 68 Selon leur âge, les enfants peuvent être considérés à charge pour l’attribution d’une prestation et pas pour une autre : par exemple, un jeune de 22 ans peut être compté à charge pour l’attribution du RSA, mais pas pour les allocations familiales. L’information sur les enfants à charge est indiquée dans le dossier allocataire pour chaque prestation versée.
 
 <!-- p. 51 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 45 -->
 
 ##### L’enquête sur les bénéficiaires de minima sociaux (BMS)
 
@@ -1809,7 +1748,6 @@ Plus de détail sur le site de l’Insee :
 ###### https://www.insee.fr/fr/metadonnees/source/operation/s1560/documentation-methodologique https://www.insee.fr/fr/metadonnees/source/serie/s1172?debut=0
 
 <!-- p. 52 -->
-<!-- pied-page: 46 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ##### Le modèle de microsimulation Ines
 
@@ -1836,7 +1774,6 @@ Références :
 [^69]: 69 Dès le début de son histoire, le modèle Ines a été utilisé comme outil d’aide à la décision pour calibrer certaines réformes sur la fiscalité et la redistribution. Ainsi, le modèle a été utilisé pour chiffrer la mise en place de la prime pour l’emploi, première tentative d’impôt négatif, en 2001, la construction et la mise en place du RSA en 2009, de la prestation d’accueil du jeune enfant en 2014 (Paje), et de la prime d’activité en 2016. En 2019, il a servi à calibrer les mesures de réponse à l’urgence sociale suite au mouvement des gilets jaunes. En 2021 il permet d’alimenter les travaux autour du revenu universel d’activité (RUA).
 
 <!-- p. 53 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 47 -->
 
 ### Construction des foyers sociaux dans l’ERFS
 
@@ -1867,12 +1804,9 @@ La notion de foyer social n’est pas intégrée dans l’ERFS, qui agrège les 
 [^74]: 74 Si plusieurs allocataires CAF sont retrouvés au sein d’un même foyer ERFS, on s’assure qu’il n’existe pas de doublons de montants. Deux cas de figure peuvent se présenter : si le montant de prestation est le même, ce montant est affecté au foyer (c’est le cas notamment d’un même dossier social ayant été apparié à deux personnes formant un couple) ; si les montants de prestation diffèrent (cas de figure rare), la somme des montants est attribuée au foyer (c’est le cas notamment de deux dossiers sociaux dissociés en cours d’année). Ce traitement aboutit à des résultats cohérents avec les montants figurant dans l’ERFS au niveau ménage.
 
 <!-- p. 54 -->
-<!-- pied-page: 48 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
-
-###### Tableau A1 Type de ressources, statut dans l’ERFS et traitement effectué dans la base de données « foyer social »
 
 <!-- tableau id=p054-t090 pages=54 -->
-Tableau A1  Type de ressources, statut dans l’ERFS et traitement effectué dans la base de données « foyer social »
+- **Titre** : Tableau A1  Type de ressources, statut dans l’ERFS et traitement effectué dans la base de données « foyer social »
 
 |  |  | Type de ressources |  | Statut dans l’ERFS |  | Traitement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1887,7 +1821,6 @@ Tableau A1  Type de ressources, statut dans l’ERFS et traitement effectué dan
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 49 -->
 
 ### Pistes d’explication des écarts en nombre de foyers bénéficiaires et en masses financières du RSA et de la PA entre l’ERFS et les données exhaustives de la CNAF (FR6)
 
@@ -1918,21 +1851,19 @@ Pour explorer cette piste, la situation de logement fin 2018 des répondants à 
 [^77]: 77 Cette proportion de 5,8 % est bien inférieure à la proportion équivalente pour l’ensemble des foyers allocataires du FR6, ce qui peut s’expliquer par la spécificité de l’échantillon retenu (foyers allocataires un an plus tôt et retrouvés dans les fichiers CNAF).
 
 <!-- p. 56 -->
-<!-- pied-page: 50 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
-
-###### Tableau A2 Correspondances BMS/FR6 sur la situation de logement des allocataires RSA et PA en 2018
 
 <!-- tableau id=p056-t148 pages=56 -->
-Tableau A2  Correspondances BMS/FR6 sur la situation de logement des allocataires RSA et PA en 2018
+- **Titre** : Tableau A2  Correspondances BMS/FR6 sur la situation de logement des allocataires RSA et PA en 2018
 
 | RSA | RSA › Logements ordinaires BMS | RSA › Logements non ordinaires BMS | TOTAL BMS | Logements ordinaires BMS | PA › Logements non ordinaires BMS | PA › TOTAL BMS |
 | --- | --- | --- | --- | --- | --- | --- |
 | Logements ordinaires FR6 | 92,2% | 2,2% | 94,4% | 94,8% | 0,8% | 95,6% |
 | › Logements non ordinaires FR6 | 2,6% | 3,1% | 5,6% | 3,4% | 1,0% | 4,4% |
 | TOTAL FR6 | 94,8% | 5,2% | 100,0% | 98,2% | 1,8% | 100,0% |
-<!-- /tableau -->
 
-Lecture > Parmi les bénéficiaires du RSA fin 2017 ayant répondu à l’enquête BMS et retrouvés dans les données CNAF en 2018, 92,2% sont en logement ordinaire dans les deux sources de données, 2,2 % sont en logement non ordinaire selon BMS et en logement ordinaire selon la CNAF (résultats non pondérés). Champ > Allocataires CNAF (du RSA ou de la PA) fin 2017, répondants à l’enquête BMS fin 2018, et retrouvés dans les fichiers CNAF FR6 en 2018.
+- **Lecture** : Parmi les bénéficiaires du RSA fin 2017 ayant répondu à l’enquête BMS et retrouvés dans les données CNAF en 2018, 92,2% sont en logement ordinaire dans les deux sources de données, 2,2 % sont en logement non ordinaire selon BMS et en logement ordinaire selon la CNAF (résultats non pondérés).
+- **Champ** : Allocataires CNAF (du RSA ou de la PA) fin 2017, répondants à l’enquête BMS fin 2018, et retrouvés dans les fichiers CNAF FR6 en 2018.
+<!-- /tableau -->
 
 BMS 2018 (hors champ y compris) ; FR6 2018.
 
@@ -1959,7 +1890,6 @@ Cependant, en examinant les réponses à cette question au regard de la percepti
 [^79]: 79 En pratique, des traitements de l’ERFS permettent de récupérer la réponse aux questions à l’ensemble des interrogations de l’année, si bien qu’une personne qui n’aura pas répondu à la question ou répondu qu’elle n’a pas perçu le RSA au quatrième trimestre mais l’a déclaré à une autre interrogation, sera éligible à l’imputation.
 
 <!-- p. 57 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 51 -->
 
 ###### Tableau A3 Imputation de montants de RSA dans l’ERFS selon la réponse apportée à la question sur le bénéfice de la prestation au moment de l’enquête
 
@@ -1973,9 +1903,10 @@ Bénéficiaires du RSA
 | Appariés (en milliers) | 360 | 260 | 910 |
 | Non-appariés (RSA imputé) [en milliers] | 20 | 40 | 90 |
 | Proportion d’imputations | 5 % | 13 % | 9 % |
-<!-- /tableau -->
 
-Note > La question de la perception du RSA n’étant posée qu’en 1re et 6e interrogation, les personnes situées entre les 2e et 5e interrogations au T4 2017 sont non répondants. Lecture > Sur l’ensemble des bénéficiaires du RSA en 2017 dans l’ERFS ayant répondu percevoir la prestation au quatrième trimestre lors de leur interrogation à l’enquête Emploi, le montant de RSA a pu être récupéré par appariement pour 360 000 d’entre eux, et a été imputé pour 20 000 autres, soit 5 %.
+- **Note** : La question de la perception du RSA n’étant posée qu’en 1re et 6e interrogation, les personnes situées entre les 2e et 5e interrogations au T4 2017 sont non répondants.
+- **Lecture** : Sur l’ensemble des bénéficiaires du RSA en 2017 dans l’ERFS ayant répondu percevoir la prestation au quatrième trimestre lors de leur interrogation à l’enquête Emploi, le montant de RSA a pu être récupéré par appariement pour 360 000 d’entre eux, et a été imputé pour 20 000 autres, soit 5 %.
+<!-- /tableau -->
 
 ERFS 2017
 
@@ -2002,7 +1933,6 @@ La quantification de ce phénomène passe, comme pour la piste précédente, par
 [^80]: 80 Dans le cas contraire, si deux foyers sociaux sont créés dans l’ERFS alors qu’il n’y en a en réalité qu’un seul, cela n’aura pas d’impact sur le nombre de bénéficiaires (puisqu’un seul montant sera recueilli) ni sur les masses perçues (qui seront a priori attribuées au foyer des parents). Dans un cas comme dans l’autre, ces erreurs pourront en revanche avoir un impact sur le nombre de foyers et les montants éligibles, ainsi que sur la présence de recourants non éligibles.
 
 <!-- p. 58 -->
-<!-- pied-page: 52 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### Piste n°5 : le dédoublement de certains dossiers d’allocataires des CAF
 
@@ -2037,7 +1967,6 @@ Pour explorer l’idée d’un défaut de représentativité des personnes hébe
 - Cet écart, s’il était avéré, conduirait à une sous-estimation de l’ordre de 40 000 bénéficiaires pour environ 100 millions d’euros.
 
 <!-- p. 59 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 53 -->
 
 ###### Piste n°7 : sous-représentation des ménages à très bas revenus, susceptibles de percevoir le RSA, dans l’ERFS ?
 
@@ -2053,18 +1982,17 @@ L’ERFS et Filosofi se situent sur le même champ des logements ordinaires. Tou
 
 Pour se rapprocher de cette notion de ménage fiscal dans l’ERFS, il est possible d’utiliser la table « foyer fiscal » qui décrit chaque déclaration fiscale retrouvée lors de l’appariement entre les personnes enquêtées à l’enquête Emploi et les données fiscales. Cette table recense les revenus de l’ensemble des membres du foyer, même ceux exclus du champ de l’ERFS car ne résidant pas dans le logement enquêté. L’information sur les foyers fiscaux est alors agrégée au niveau de chaque ménage : 28 millions de ménages fiscaux sont ainsi comptabilisés, soit un nombre légèrement plus élevé que dans Filosofi, alors que le nombre de foyers fiscaux apparaît lui plus faible (tableau A4).
 
-###### Tableau A4 Effectifs des foyers et ménages fiscaux dans l’ERFS et Filosofi (avec et sans pondération)
-
 <!-- tableau id=p059-t438 pages=59 -->
-Tableau A4  Effectifs des foyers et ménages fiscaux dans l’ERFS et Filosofi (avec et sans pondération)
+- **Titre** : Tableau A4  Effectifs des foyers et ménages fiscaux dans l’ERFS et Filosofi (avec et sans pondération)
 
 | ERFS | ERFS › Effectif non pondéré (nombre d’observations) | Effectif pondéré (en millions) | Filosofi › Effectif (en millions) |
 | --- | --- | --- | --- |
 | Nombre de foyers fiscaux | 60 225 | 33,3 | 34,1 |
 | Nombre de ménages fiscaux | 50 826 | 28,0 | 27,5 |
-<!-- /tableau -->
 
-Lecture > Le nombre de foyers fiscaux (en tenant compte des pondérations) s’élève à 33,3 millions en 2017 dans l’ERFS et à 34,1 millions dans Filosofi. Champ > France métropolitaine, logements ordinaires.
+- **Lecture** : Le nombre de foyers fiscaux (en tenant compte des pondérations) s’élève à 33,3 millions en 2017 dans l’ERFS et à 34,1 millions dans Filosofi.
+- **Champ** : France métropolitaine, logements ordinaires.
+<!-- /tableau -->
 
 ERFS 2017 – Filosofi 2017.
 
@@ -2085,7 +2013,6 @@ Dans l’ERFS, ces revenus proviennent de la déclaration fiscale, et ne concern
 [^82]: 82 Le nombre d’unités de consommation (UC) suit la règle suivante : UC = 1 pour la première personne du ménage ; UC = 0,5 pour chaque personne supplémentaire âgée de 14 ans ou plus ; UC = 0,3 pour chaque personne âgée de moins de 14 ans. Le nombre d’UC dans le ménage fiscal est directement observable dans Filosofi. Dans l’ERFS ce n’est pas le cas (l’information est connue au niveau du ménage mais pas du ménage fiscal, car certaines personnes du ménage peuvent ne pas se
 
 <!-- p. 60 -->
-<!-- pied-page: 54 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 - L’allure de la distribution des revenus d’activité et de remplacement apparait globalement similaire dans les deux sources de données (graphique A1).
 
@@ -2129,25 +2056,24 @@ ERFS 2017 – Filosofi 2017.
 
 - De fait, le revenu maximum des 5 % de ménages fiscaux les moins rétribués est plus bas dans Filosofi que dans l’ERFS (tableau A5). Ce constat irait dans le sens d’une sous-représentation de ces ménages à très bas revenus dans l’ERFS, même s’il est délicat de l’affirmer à partir de cette seule comparaison.
 
-###### Tableau A5 Centiles annuels de revenu d’activité et de remplacement par unité de consommation
-
 <!-- tableau id=p060-t533 pages=60 -->
-Tableau A5  Centiles annuels de revenu d’activité et de remplacement par unité de consommation
+- **Titre** : Tableau A5  Centiles annuels de revenu d’activité et de remplacement par unité de consommation
 
 | C1 | C1 | C2 | C3 | C4 | C5 | C10 | C25 | C50 | C75 | C90 | C95 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ERFS 2017 | 0€ | 0€ | 352€ | 1 829€ | 3 277€ | 7 495€ | 14 089€ | 20 885€ | 29 353 € | 40 652 € | 50 925 € |
 | › Filosofi 2017 | 0€ | 0€ | 94€ | 1 494€ | 2 953€ | 7 298€ | 13 844€ | 20 693€ | 29 067 € | 40 253 € | 50 386 € |
-<!-- /tableau -->
 
-Note > Unité d’observation : ménages fiscaux. Lecture > En 2017, 10 % des ménages fiscaux de l'ERFS perçoivent des revenus d’activité et de remplacement inférieurs à 7 300 euros annuels (par unité de consommation), tandis que dans Filosofi, 10 % des ménages fiscaux perçoivent moins de 7 500 euros. Champ > France métropolitaine – ménages fiscaux en logements ordinaires.
+- **Note** : Unité d’observation : ménages fiscaux.
+- **Lecture** : En 2017, 10 % des ménages fiscaux de l'ERFS perçoivent des revenus d’activité et de remplacement inférieurs à 7 300 euros annuels (par unité de consommation), tandis que dans Filosofi, 10 % des ménages fiscaux perçoivent moins de 7 500 euros.
+- **Champ** : France métropolitaine – ménages fiscaux en logements ordinaires.
+<!-- /tableau -->
 
 ERFS 2017 – Filosofi 2017
 
 trouver dans le ménage fiscal, et à l’inverse toutes les personnes du ménage fiscal ne se trouvent pas forcément dans le ménage) ; il est donc nécessaire de partir de l’information contenue dans les déclarations fiscales, qui permettent d’identifier les dates de naissances du déclarant, de son ou sa conjoint(e) et des enfants fiscalement à charge.
 
 <!-- p. 61 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 55 -->
 
 ### Revenu de solidarité active et prime d’activité : critères d’éligibilité, ressources prises en compte et calcul du droit
 
@@ -2184,7 +2110,6 @@ L’accès au RSA est soumis à condition de ressources du foyer social (au sens
 [^87]: 87 Les revenus suivants sont exclus du calcul : prime d’activité, la Garantie jeunes, l’allocation personnalisée de retour à l’emploi, l’aide à la recherche du premier emploi (ARPE), la prime transitoire de solidarité, la prestation de compensation du handicap (PCH), la majoration pour tierce personne, l’allocation compensatrice et l’allocation personnalisée d’autonomie pour la part qui sert à rémunérer un tiers extérieur au foyer RSA, les prestations en nature dues au titre de l’Assurance maladie accident du travail (AT) ou aide médicale, l’allocation de remplacement pour maternité, l’indemnité en capital due à la victime d’un AT, la prime de rééducation et le prêt d’honneur
 
 <!-- p. 62 -->
-<!-- pied-page: 56 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 -Les revenus d’activité ou assimilés (salaires, traitements, revenus d’activité des indépendants, gratifications de stage, indemnités versées aux élus locaux, allocation d’engagement de service public…)
 
@@ -2207,7 +2132,6 @@ dus au titre d’un AT, les remboursements de frais funéraires dus au titre de 
 [^89]: 89 À 65 ans : pour tous les bénéficiaires non inaptes, obligation de faire valoir les droits à l’Aspa.
 
 <!-- p. 63 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 57 -->
 
 ###### Calcul du droit
 
@@ -2234,7 +2158,6 @@ Enfin, pour déterminer les montants de prestations auxquels les allocataires on
 [^92]: 92 Sont considérées comme isolées les personnes veuves, divorcées, séparées ou célibataires, ne vivant pas en couple de manière notoire et permanente.
 
 <!-- p. 64 -->
-<!-- pied-page: 58 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ###### La prime d’activité (PA)
 
@@ -2281,7 +2204,6 @@ Au 1er avril 2021, le montant forfaitaire était égal à 554 euros pour une per
 [^94]: 94 En 2018, année de l’étude, le montant forfaitaire de la PA s’élevait en moyenne à 535 euros.
 
 <!-- p. 65 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 59 -->
 
 et peut être temporairement majoré dans le cas d’un parent isolé assumant la charge d’un ou de plusieurs enfants ou pour une femme enceinte isolée (selon les mêmes taux que pour le RSA majoré).
 
@@ -2312,7 +2234,6 @@ Avec 𝑠𝑠, le niveau de smic horaire brut. Les paramètres 𝑥𝑥1 et 𝑥
 [^96]: 96 Depuis sa création en 2016, la prime d’activité à fait l’objet d’évolutions significatives des règles de son barème. En octobre 2018, le montant forfaitaire a été exceptionnellement revalorisé de 20 euros (parallèlement à une baisse de la « pente » de 62 % à 61 %), puis en janvier 2019, à la suite notamment du mouvement social des « Gilets jaunes », la bonification individuelle a été modifiée pour décaler la borne supérieure d’application du bonus, ainsi que son montant maximal (revalorisé de 90 euros par mois).
 
 <!-- p. 66 -->
-<!-- pied-page: 60 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 ### Simulation de l’éligibilité au RSA et à la PA
 
@@ -2347,7 +2268,6 @@ L’un des enjeux de la simulation est de pouvoir identifier des revenus trimest
 \1. en emploi salarié ; 2. en emploi indépendant ;, 3. en étude ; 4. au chômage (indemnisé ou non) ; 5. à la retraite ; 6. en congé parental ; 7. au foyer ; 8. invalide ; 9. dans une autre situation.
 
 <!-- p. 67 -->
-<!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 61 -->
 
 Les différents types de revenus (salaires, allocations chômage, pensions de retraite, etc.) sont alors affectés aux mois corres-pondant à ce type d’activité. Ainsi, si un individu travaille deux mois pendant un trimestre, et trois mois un autre, son salaire sera réparti en 2/5 le premier trimestre et 3/5 le suivant.
 
@@ -2361,10 +2281,8 @@ L’Annexe 4 décrit de façon détaillée les règles de calcul qui s’appliqu
 
 Le versement du RSA ou de la PA s’effectue pendant trois mois, lors du trimestre de droit, en fonction des revenus perçus les trois mois précédents, lors du trimestre de référence (schéma A1).
 
-###### Schéma A1 Trimestrialité « simulée » du RSA et de la PA
-
 <!-- tableau id=p067-t292 pages=67 -->
-Schéma A1  Trimestrialité « simulée » du RSA et de la PA
+- **Titre** : Schéma A1  Trimestrialité « simulée » du RSA et de la PA
 
 | T1 | T1 | T1 | T2 | T2 | T2 | T3 | T3 | T3 | T4 | T4 | T4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2388,7 +2306,6 @@ La simulation tient compte du dispositif de neutralisation des revenus d’activ
 [^97]: 97 Il n’existe pas, pour le RSA, de dispositif d’abattement sur les revenus d’activité en cas de passage au chômage indemnisé, comme ce peut être le cas pour d’autres prestations telles que les allocations logement.
 
 <!-- p. 68 -->
-<!-- pied-page: 62 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
 Dans la simulation, pour toute personne dont les revenus mensuels d’activité et de remplacement (salarial, indépendant, chô-mage, pensions et retraite) sont nuls pendant deux mois consécutifs (sur le deuxième mois et le troisième mois du trimestre de référence, ou le troisième mois du trimestre de référence et le premier mois du trimestre de droit ou les deux premiers mois du trimestre de droit) les revenus du chômage et les revenus d’activités du trimestre de référence sont neutralisés.
 

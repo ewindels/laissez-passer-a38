@@ -180,10 +180,8 @@ Les crédits ouverts en LFI diminuent sensiblement par rapport à 2015. Hors cr�
 
 La baisse des ouvertures de crédits est plus notable sur le programme 154, qui avait pourtant fait l’objet d’une exécution tendue en 2015 : les AE baissent de 15,5 % (-257,1 M€) tandis que les CP baissent de 9,4 % (-149,1 M€). Le programme 206, qui avait également fait l’objet de surconsommations en 2015 présente une diminution de 4,3 % des AE et CP ouverts en 2016, toujours hors titre 2.
 
-###### Tableau n° 1 : Tableau de passage de la LFI 2015 à la LFI 2016
-
 <!-- tableau id=p011-t484 pages=11 -->
-Tableau n° 1 :  Tableau de passage de la LFI 2015 à la LFI 2016
+- **Titre** : Tableau n° 1 :  Tableau de passage de la LFI 2015 à la LFI 2016
 
 | CP en M€ | LFI 2015 | Mesures de périmètre et de transfert | Tendanciel € | Tendanciel % | Mesures nouvelles | LFI 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -195,9 +193,9 @@ Tableau n° 1 :  Tableau de passage de la LFI 2015 à la LFI 2016
 | P206 | 209,3 | 0,0 | 13,3 | 0,1 | 4,4 | 200,3 |
 | P215 | 92,8 | 0,5 | 4,4 | 0,0 |  | 97,7 |
 | Total mission | 2 006,3 | 2,5 | - 117,5 | 0,0 | 4,4 | 1 893,7 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -230,10 +228,8 @@ La programmation du 206 a également reçu un avis défavorable, les impasses bu
 
 ### 1.2 Une gestion infra-annuelle très tendue
 
-###### Tableau n° 2 : Synthèse de la gestion des crédits 2016 de la mission
-
 <!-- tableau id=p014-t224 pages=14 -->
-Tableau n° 2 : Synthèse de la gestion des crédits 2016 de la mission
+- **Titre** : Tableau n° 2 : Synthèse de la gestion des crédits 2016 de la mission
 
 | (en M€) | Programme 154 › AE | Programme 154 › CP | Programme 149 › AE | Programme 149 › CP | Programme 206 › AE | Programme 206 › CP | Programme 215 › AE | Programme 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -247,9 +243,9 @@ Tableau n° 2 : Synthèse de la gestion des crédits 2016 de la mission
 | Fonds de concours et attr. produits | 0,00 | 0,00 | 0,20 | 0,20 | 2,46 | 2,46 | 11,65 | 11,65 | 14,31 | 14,31 |
 | Total des crédits disponibles | 2 215,84 | 1 951,04 | 255,73 | 253,75 | 563,24 | 555,40 | 687,68 | 687,95 | 3 722,49 | 3 448,14 |
 | Crédits consommés | 1 824,89 | 1 678,74 | 246,49 | 244,95 | 556,57 | 551,02 | 678,68 | 682,71 | 3 306,62 | 3 157,41 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 ##### 1.2.1 Une LFI très largement sur-exécutée.
 
@@ -279,10 +275,8 @@ La mise en réserve a été calculée en appliquant les taux de droit commun. Qu
 
 \154. Le programme 215 a quant à lui bénéficié d’une levée de la réserve de précaution, à hauteur de 0,73 M€ et de 2,87 M€ pour les crédits de titre 2 (soit 100 %).
 
-###### Tableau n° 3 : Gestion de la réserve de précaution (HT2)
-
 <!-- tableau id=p016-t244 pages=16 -->
-Tableau n° 3 : Gestion de la réserve de précaution (HT2)
+- **Titre** : Tableau n° 3 : Gestion de la réserve de précaution (HT2)
 
 | en M€ (HT2) | Prog 149* › AE | Prog 149* › CP | Prog 154* › AE | Prog 154* › CP | Prog 206 › AE | Prog 206 › CP | Prog 215 › AE | Prog 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -291,9 +285,9 @@ Tableau n° 3 : Gestion de la réserve de précaution (HT2)
 | Crédits annulés | - 3,7 | -20,0 |  |  | -17,1 | -27,2 | -5,2 | -5,6 | -36,0 | -52,8 |
 | Crédits restitués |  |  | -97,9 |  |  |  | -0,7 | -0,7 | -98,6 | -0,7 |
 | Solde * | - | 6,9 |  | 259,2 |  | 0,04 | - | 0,01 | - | 266,1 |
-<!-- /tableau -->
 
-Source : MAAF. Pour les programmes 149 et 154, le solde des crédits restants sont reportés en 2017.
+- **Source** : MAAF. Pour les programmes 149 et 154, le solde des crédits restants sont reportés en 2017.
+<!-- /tableau -->
 
 Les impasses identifiées en cours de gestion ont été majoritairement financées par des ouvertures de crédits en décret d’avance et surtout en LFR de fin d’année pour le programme 154. Les crédits ouverts en gestion représentent 32 % des AE et 25 % des CP ouverts en LFI.
 
@@ -336,9 +330,9 @@ La trajectoire fixée par la loi de programmation des finances publiques (LPFP) 
 | Contribution de la mission au CAS pensions (e) |  | 0,24 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) |  | 2,90 |
 | Écart Exécution-LPFP (III=I-II) |  | 0,13 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 ### 1.4 La soutenabilité à court et moyen terme
 
@@ -353,10 +347,8 @@ titre de l’influenza aviaire, 49,9 M€ au titre de la crise laitière, 48 M�
 
 À moyen terme, les restes à payer (RAP) de la mission continuent d’augmenter – comme c’est le cas depuis 2014 – avec une hausse de 8,3 % entre fin 2015 et fin 2016. Cette augmentation concerne en particulier le programme 206 (liée notamment à la récurrence des crises : FCO, IAHP, Xyllela fastidiosa) avec une hausse des restes à payer de 12,3 % entre fin 2015 et fin 2016. Le programme 154 est également concerné, avec une augmentation des restes à payer de 9,7 % (crises sanitaires, sécheresse, crise de l’élevage). Les différents plans d’aide mis en place se sont en effet traduits par des engagements non soldés en fin d’année.
 
-###### Tableau n° 4 : État des restes à payer au 31/12
-
 <!-- tableau id=p019-t441 pages=19 -->
-Tableau n° 4 : État des restes à payer au 31/12
+- **Titre** : Tableau n° 4 : État des restes à payer au 31/12
 
 | (en M€) | 2014 | 2015 | 2016 | Évolution 2015 / 2016 |
 | --- | --- | --- | --- | --- |
@@ -365,28 +357,26 @@ Tableau n° 4 : État des restes à payer au 31/12
 | Prog 206 | 42,7 | 44,5 | 50,3 | \+ 12,9 % |
 | Prog 215 | 64,6 | 57,0 | 54,2 | - 5% |
 | Total mission hors CAS | 1 723,8 | 1 819,2 | 1 970,9 | \+ 8,3 % |
-<!-- /tableau -->
 
-Source : CBCM MAAF
+- **Source** : CBCM MAAF
+<!-- /tableau -->
 
 Le montant des charges à payer concerne particulièrement, quant à lui, les programmes 149 et 154 :
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 5 : État des charges à payer au 31/12/2016
-
 <!-- tableau id=p020-t193 pages=20 -->
-Tableau n° 5 : État des charges à payer au 31/12/2016
+- **Titre** : Tableau n° 5 : État des charges à payer au 31/12/2016
 
 | (en M€) | Charges à payer automatiques | Charges à payer supplémentaires | Charges à payer complémentaires | TOTAL |
 | --- | --- | --- | --- | --- |
 | Prog 149 et 154* | 1,39 | 439,14 | 0,00 | 440,53 |
 | Prog 206 | 2,75 | 0,17 | 0,00 | 2,92 |
 | Prog 215 | 1,74 | 0,04 | 0,05 | 1,83 |
-<!-- /tableau -->
 
-Source : MAAF. * Dont apurement et ASP.
+- **Source** : MAAF. * Dont apurement et ASP.
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 21 -->
@@ -412,17 +402,15 @@ La seule masse salariale s’établit à 647 M€, soit une hausse de 23,6 M€.
 
 Les autres dépenses de fonctionnement concernent essentiellement les programmes 206 et 21510. Au niveau de la mission, elles sont accrues en exécution par le montant des refus d’apurement (357,4 M€) qui s’imputent sur les dépenses de fonctionnement du programme 154. Dans cette partie, l’analyse sera faite hors refus d’apurement.
 
-###### Tableau n° 6 : Dépenses de fonctionnement
-
 <!-- tableau id=p022-t510 pages=22 -->
-Tableau n° 6 :  Dépenses de fonctionnement
+- **Titre** : Tableau n° 6 :  Dépenses de fonctionnement
 
 | (En M€) | LFI 2015 › AE | LFI 2015 › CP | Exéc. 2015 › AE | Exéc. 2015 › CP | LFI 2016 › AE | LFI 2016 › CP | Exéc. 2016 › AE | Exéc. 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement à périmètre constant | 144,4 | 148,9 | 194,44 | 212,4 | 160,02 | 162,1 | 217,9 | 222,1 |
-<!-- /tableau -->
 
-Source : MAAF. Dépenses de fonctionnement hors refus d’apurements. Montant 2015 renseigné en format 2016 (périmètre constant).
+- **Source** : MAAF. Dépenses de fonctionnement hors refus d’apurements. Montant 2015 renseigné en format 2016 (périmètre constant).
+<!-- /tableau -->
 
 Les dépenses de fonctionnement sont en augmentation sensible par rapport à 2015 puisque les AE augmentent de 11,5 % tandis que les CP augmentent de 4,5 %. Si ces crédits ne représentent qu’environ 10 % des crédits de la mission (hors refus d’apurement), ils équivalent à 136 % des crédits ouverts en LFI pour les AE et 137 % pour les CP. Cette sur-exécution s’explique très largement par celle du programme 206, sur lequel ces dépenses augmentent de 17,5 % % en AE et 15,9 % en CP par rapport à 2015. Les dépenses de fonctionnement s’établissent à 80,5 M€ d’AE et 84 M€ de CP soit environ 75 % des crédits hors titre 2. Le contexte sanitaire défavorable explique en grande partie cette augmentation (hausse des frais de fonctionnement relatifs aux mesures de lutte contre l’influenza aviaire et la FCO notamment). Ce programme a par ailleurs bénéficié d’une ouverture de crédits de fonctionnement en décret d’avance (6 M€ en AE et CP) au titre du contentieux sur les retraites vétérinaires.
 
@@ -444,19 +432,17 @@ Les dépenses d’intervention se montent à 1 218,2 M€ AE et 1 065,6 M€ en 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Dépenses d’intervention par catégorie (en M€)
-
 <!-- tableau id=p024-t193 pages=24 -->
-Tableau n° 7 :  Dépenses d’intervention par catégorie (en M€)
+- **Titre** : Tableau n° 7 :  Dépenses d’intervention par catégorie (en M€)
 
 | En M€ de CP | LFI 2015 format 2016 | Exéc. 2015 format 2016 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 994,1 | 1 160,5 | 908,1 | 803,7 |
 | Dépenses discrétionnaires | 303,4 | 305,1 | 236,0 | 260,9 |
 | Total des dépenses d'intervention | 1 297,5 | 1 465,6 | 1 144,1 | 1 064,6 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 La diminution des dépenses d’intervention observée entre 2015 et 2016 est sensible, avec - 391,4 M€ de CP soit une baisse de 27 %. Cette baisse est supportée par le programme 154 (-404,3 M€ de CP soit - 30 %) tandis que les dépenses du programme 206 augmentent (+10,4 M€ de CP). Toutefois, et notamment en ce qui concerne le 154, cette évolution s’explique par les reports sur 2017 du paiement de plusieurs dispositifs (cf. supra). En tenant compte de ces reports, la diminution est de 6 % entre 2015 et 2016 à l’échelle de la mission et de 7,4 % pour le programme 154.
 
@@ -488,17 +474,15 @@ Les autres programmes de la mission présentent une exécution plus favorable, m
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
-###### Tableau n° 8 : Dépenses d’investissement (M€)
-
 <!-- tableau id=p026-t432 pages=26 -->
-Tableau n° 8 :  Dépenses d’investissement (M€)
+- **Titre** : Tableau n° 8 :  Dépenses d’investissement (M€)
 
 | En M€ | LFI 2015 › AE | LFI 2015 › CP | Exéc. 2015 › AE | Exéc. 2015 › CP | LFI 2016 › AE | LFI 2016 › CP | Exéc. 2016 › AE | Exéc. 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mission AAFAR | 15,6 | 19,7 | 7,8 | 8,6 | 14,4 | 16,9 | 7,3 | 9,0 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Les dépenses d’investissement sont très minoritaires sur la mission (0,2 % des AE et 0,3 % des CP) et principalement portées par le programme 215. Après une forte baisse en 2015, ces dépenses sont globalement stables en 2016 : -6,4 % pour les AE et + 4,7 % pour les CP.
 
@@ -517,18 +501,16 @@ Les opérateurs demeurent une composante essentielle de la mission, avec 27 % de
 
 Le montant des subventions pour charges de service public (SCSP) a enregistré des évolutions comptables depuis 2015, puisqu’une partie des versements auparavant comptabilisés comme transferts sont désormais comptabilités comme SCSP.
 
-###### Tableau n° 9 : Le financement des opérateurs de la mission (en M€)
-
 <!-- tableau id=p027-t398 pages=27 -->
-Tableau n° 9 :  Le financement des opérateurs de la mission (en M€)
+- **Titre** : Tableau n° 9 :  Le financement des opérateurs de la mission (en M€)
 
 | En M€ | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- | --- |
 | Crédits budgétaires à périmètre courant | 538,2 | 543,4 | 523,2 | 508,0 |
 | Taxes affectées | 65 | 74,1 | 62,8 | 64,7 |
-<!-- /tableau -->
 
-Source : MAAF. Les crédits budgétaires intègrent les SCSP et les dotations en fonds propres mais pas les crédits issus du PIA pour FAM.
+- **Source** : MAAF. Les crédits budgétaires intègrent les SCSP et les dotations en fonds propres mais pas les crédits issus du PIA pour FAM.
+<!-- /tableau -->
 
 À périmètre constant, les crédits budgétaires versés aux opérateurs s’établissent à 508 M€ pour l’ensemble de la mission, soit une exécution inférieure de 15,2 M€ par rapport à la LFI et une baisse de 35,4 M€ par rapport à 2015 (-6,5 %). En particulier, le montant de SCSP versé baisse de 6,5 % par rapport à 2015 pour s’établir à 496,9 M€. La LFI est sous-exécutée de 23,5 M€.
 
@@ -556,31 +538,27 @@ Le plafond d’emploi des opérateurs de la mission est fixé à 14 635 ETPT en 
 <!-- p. 29 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES (AAFAR) 29 -->
 
-###### Tableau n° 10 : Plafond d’emploi des opérateurs de la mission
-
 <!-- tableau id=p029-t203 pages=29 -->
-Tableau n° 10 :  Plafond d’emploi des opérateurs de la mission
+- **Titre** : Tableau n° 10 :  Plafond d’emploi des opérateurs de la mission
 
 | En M€ | LFI 2015 (ETPT) | Réalisation 2015 (ETPT) | LFI 2016 (ETPT) | Schéma d’emploi 2016 (ETP) |
 | --- | --- | --- | --- | --- |
 | Plafond d’emploi et schéma d’emploi | 15 005 | 14 570 | 14 456 | -309 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 La masse salariale des opérateurs devrait toutefois augmenter en 2016 (+2,6 % en prévision par rapport à l’exécution 2015 et +1 % de LFI à LFI). Cette hausse relève principalement de l’ASP (+4 %) et de l’Anses (+2 %). Pour l’ASP, elle est pour partie due à un renforcement des missions de l’opérateur mais également d’un GVT positif, qui n’est pas compensé par le schéma d’emploi en 2016. L’enveloppe de masse salariale pour 2016 est toutefois respectée, avec un taux d’exécution de 93 % (141,4 M€ contre 151,8 M€ budgétés). Pour l’Anses, la hausse s’explique par des évolutions comptables21 mais aussi par un GVT positif, malgré un schéma d’emploi en légère baisse (-5 ETP). La masse salariale de l’ONF se stabilise entre 2015 et 2016. Il est toutefois à noter que le contrat d’objectifs et de performance pour la période 2016-2020 acte le remplacement de 100 % des départs à la retraite et donc une stabilité des effectifs.
 
-###### Tableau n° 11 : Masse salariale des opérateurs de la mission
-
 <!-- tableau id=p029-t472 pages=29 -->
-Tableau n° 11 :  Masse salariale des opérateurs de la mission
+- **Titre** : Tableau n° 11 :  Masse salariale des opérateurs de la mission
 
 | En M€ | LFI 2015 | Exécution 2015 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
 | Masse salariale totale | 915,0 | 898,7 | 922,3 | ND |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Après s’être stabilisées en 2015, les dépenses de fonctionnement des opérateurs devraient sensiblement augmenter en 2016 (+5 % à 470,4 M€)22. Cette augmentation est sensible pour l’ASP, avec une hausse de 13 %. C’est également le cas des autres « gros » opérateurs de la mission, notamment l’ONF (+4 %), l’Anses et l’IFCE (+3 %). L’enjeu de la rationalisation des implantations immobilières et de la poursuite de la baisse des effectifs de l’IFCE demeure ainsi majeur.
 
@@ -762,10 +740,8 @@ En 2015, la décision d’apurement ad hoc 47 du 16 janvier 2015 portant sur 1,1
 
 La tranche 2015 a été payée en LFR pour 2015, ainsi que la majeure partie (300 M€) de la tranche 2016. Ceci explique que le montant des refus d’apurement ait sensiblement augmenté entre 2014 et 2015.
 
-###### Tableau n° 12 : Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2015 (en M€)
-
 <!-- tableau id=p041-t560 pages=41 -->
-Tableau n° 12 :  Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2015 (en M€)
+- **Titre** : Tableau n° 12 :  Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2015 (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -777,10 +753,8 @@ Le montant du refus d’apurement communautaire engagé et payé en 2016 est de 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Refus d’apurement réglés en 2016
-
 <!-- tableau id=p042-t194 pages=42 -->
-Tableau n° 13 :  Refus d’apurement réglés en 2016
+- **Titre** : Tableau n° 13 :  Refus d’apurement réglés en 2016
 
 | Acte administratif | Notification | Montant (en M€) |
 | --- | --- | --- |
@@ -791,9 +765,9 @@ Tableau n° 13 :  Refus d’apurement réglés en 2016
 | Apurement comptable |  | 5,8 |
 | dont dépassement de délais |  | 1,2 |
 | TOTAL GENERAL |  | 357,5 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Ce montant a été couvert par une ouverture en LFR de fin d’année.
 

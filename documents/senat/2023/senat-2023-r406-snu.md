@@ -122,8 +122,9 @@ Les retours sur la qualité des séjours proposés aux jeunes durant la phase ex
 
 La représentativité sociale du séjour de cohésion peut être améliorée. Les jeunes issus des quartiers prioritaires de la ville (QPV) ont représenté environ 5 % des jeunes qui ont participé au séjour de cohésion en 2022, alors qu’ils constituent 8 % des 15-17 ans en France. Surtout, il y a une surreprésentation des jeunes participants dont l’un des parents travaille dans les corps en uniforme (33 % en 2022, contre 2 % dans la population générale). Les retours de terrain indiquent qu’il est déjà très difficile de trouver suffisamment de centres d’hébergement disponibles en été, et le recrutement du nombre d’encadrants nécessaires à la généralisation du SNU soulève également de nombreuses questions. Aussi, le rythme du déploiement du déploiement du SNU s’est-il déroulé de manière plus lente que prévue, même si l’on prend en compte la crise sanitaire, et le nombre de jeunes effectuant le SNU est resté inférieur aux objectifs en 2021 et en 2022.
 
-<!-- tableau id=p006-t533 pages=6 unite="(en nombre de jeunes)" -->
-Déroulement de l’expérimentation du service national universel
+<!-- tableau id=p006-t533 pages=6 -->
+- **Titre** : Déroulement de l’expérimentation du service national universel
+- **Unité** : (en nombre de jeunes)
 
 | Année | Objectifs | Réalisation |
 | --- | --- | --- |
@@ -132,9 +133,9 @@ Déroulement de l’expérimentation du service national universel
 | 2021 | 25 000 | 14 653 |
 | 2022 | 50 000 | 32 416 |
 | 2023 | 64 000 | - |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires
+- **Source** : commission des finances, d’après les documents budgétaires
+<!-- /tableau -->
 
 [^1]: 1 La pandémie a conduit à l’annulation du séjour de cohésion sur le territoire métropolitain.
 
@@ -148,7 +149,7 @@ Deux scénarios de généralisation du SNU ont été présentés devant le rappo
 Le premier consiste à généraliser le SNU hors du temps scolaire, dans la lignée des expérimentations qui ont été menées jusqu’à présent. Dans le second, le SNU serait généralisé sur le temps scolaire, et de nombreux séjours de cohésion seraient organisés tout au long de l’année. Le second a la préférence de la secrétaire d'État.
 
 <!-- tableau id=p007-t308 pages=7 -->
-Les deux scénarios de généralisation du SNU : principaux chiffres
+- **Titre** : Les deux scénarios de généralisation du SNU : principaux chiffres
 
 |  | Scénario 1 : généralisation hors temps scolaire | Scénario 2 : généralisation sur le temps scolaire |
 | --- | --- | --- |
@@ -157,9 +158,9 @@ Les deux scénarios de généralisation du SNU : principaux chiffres
 | ›› Nombre de centres requis | Entre 2 100 et 2 800 | Entre 748 et 862 |
 | ›› Nombre d’encadrants requis | Entre 39 375 et 52 500 | Entre 14 000 et 16 153 |
 | ›› Nombre de jours de travail moyen par encadrant | Entre 30 et 45 | Entre 90 et 120 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Si le second scénario est plus « réaliste » que le premier en termes de nombre d’encadrants et de centres d’hébergement requis, il suppose une articulation entre l’administration du SNU et l’éducation nationale qui reste à construire. L’absence des élèves pendant les deux semaines du séjour de cohésion aura un impact sur la structuration des programmes, et fera l’objet d’oppositions au sein de l’éducation nationale. Si ce scénario devait être mis en œuvre, il faudrait s’assurer que les élèves de seconde « rattrapent » les deux semaines de cours perdues.
 
@@ -423,8 +424,9 @@ Le rythme de l’expérimentation s’est déroulé de manière bien plus lente 
 <!-- p. 19 -->
 <!-- entete-page: - 19 - -->
 
-<!-- tableau id=p019-t137 pages=19 unite="(en nombre de jeunes)" -->
-Déroulement de l’expérimentation du service national universel
+<!-- tableau id=p019-t137 pages=19 -->
+- **Titre** : Déroulement de l’expérimentation du service national universel
+- **Unité** : (en nombre de jeunes)
 
 | Année | Trajectoire initiale | Objectifs | Réalisation |
 | --- | --- | --- | --- |
@@ -433,9 +435,9 @@ Déroulement de l’expérimentation du service national universel
 | 2021 | 150 000 | 25 000 | 14 653 |
 | 2022 | 400 000 | 50 000 | 32 416 |
 | 2023 | 800 000 | 64 000 | - |
-<!-- /tableau -->
 
-Note : la trajectoire initiale a été définie en septembre 2019, tandis que les objectifs correspondent à la cible indiquée dans le projet de performance pour chaque année.
+- **Note** : la trajectoire initiale a été définie en septembre 2019, tandis que les objectifs correspondent à la cible indiquée dans le projet de performance pour chaque année.
+<!-- /tableau -->
 
 Le ralentissement du déploiement du SNU s’explique d’abord par les difficultés matérielles rencontrées lors des expérimentations. En effet, le nombre de jeunes volontaires est très inférieur à celui de l’ensemble d’une classe d’âge, mais les retours de terrain indiquent qu’il est déjà très difficile de trouver suffisamment de centres d’hébergement disponibles en été. Le recrutement du nombre d’encadrants nécessaires à la généralisation du SNU soulève également de nombreuses questions.
 
@@ -478,7 +480,7 @@ Au niveau financier, le nombre de centres d’hébergement nécessaires en simul
 Le tableau suivant présente les hypothèses retenues dans ce contrôle sur le nombre de centres de séjours et de centres d’hébergement requis dans les deux scénarios.
 
 <!-- tableau id=p021-t269 pages=21 -->
-Les deux scénarios de généralisation du service national universel : principaux chiffres
+- **Titre** : Les deux scénarios de généralisation du service national universel : principaux chiffres
 
 |  | Scénario 1 : généralisation hors temps scolaire | Scénario 2 : généralisation sur le temps scolaire |
 | --- | --- | --- |
@@ -489,11 +491,10 @@ Les deux scénarios de généralisation du service national universel : principa
 | ››› Nombre d’encadrants requis par séjour | Entre 26 250 et 35 000 | Entre 7 000 et 8 076 |
 | ›› Nombre d’encadrants requis au total | Entre 39 375 et 52 500 | Entre 14 000 et 16 153 |
 | ›› Nombre de jours de travail moyen par encadrant | Entre 30 et 45 | Entre 90 et 120 |
+
+- **Source** : commission des finances
+- **Note** : les hypothèses retenues pour la construction de ce tableau sont les suivantes :
 <!-- /tableau -->
-
-Source : commission des finances
-
-Notes : les hypothèses retenues pour la construction de ce tableau sont les suivantes :
 
 - « séjour » désigne ici une période où les jeunes partent en même temps effectuer le séjour de cohésion. Les chiffres données « par séjour » indiquent donc le nombre de centres et d’encadrants requis en simultané sur toute la France à une période donnée ;
 
@@ -625,7 +626,7 @@ En 2022, ont été recrutés 5 460 encadrants (507 pour février, 2 377 pour jui
 Participation et encadrement des jeunes
 
 <!-- tableau id=p028-t132 pages=28 -->
-dans les séjours de cohésion en 2022
+- **Titre** : dans les séjours de cohésion en 2022
 
 |  | Cible de jeunes participant au séjour de cohésion | Nombre de dossiers validés | Jeunes ayant participé au séjour de cohésion | Nombre d’encadrants recrutés |
 | --- | --- | --- | --- | --- |
@@ -642,11 +643,10 @@ dans les séjours de cohésion en 2022
 | Juin | 65,1 % | 89,1 % | 7,1 | 6,3 |
 | Juillet | 65,2 % | 75,3 % | 7,7 | 5,8 |
 | Total | 64,8 % | 81,6 % | 7,3 | 6,0 |
+
+- **Source** : réponses de la DJEPVA au questionnaire du rapporteur spécial
+- **Note** : le « total » des taux d’encadrement est obtenu en faisant la moyenne des taux pondérée par le nombre de jeunes accomplissant le séjour.
 <!-- /tableau -->
-
-Source : réponses de la DJEPVA au questionnaire du rapporteur spécial
-
-Note : le « total » des taux d’encadrement est obtenu en faisant la moyenne des taux pondérée par le nombre de jeunes accomplissant le séjour.
 
 Le taux d’encadrement effectif au cours de la session est environ d’un adulte pour six jeunes, ce qui est un taux meilleur que celui fixé dans les objectifs du service national universel (un adulte pour huit jeunes), mais qui s’explique en partie par les désistements : environ 20 % des jeunes qui ont eu leur dossier validé ne sont pas rendus au séjour de cohésion.
 
@@ -686,7 +686,7 @@ Il faut souligner que l’hypothèse retenue dans les estimations du rapporteur 
 <!-- entete-page: - 31 - -->
 
 <!-- tableau id=p031-t119 pages=31 -->
-Emploi du temps type d’une journée du séjour de cohésion
+- **Titre** : Emploi du temps type d’une journée du séjour de cohésion
 
 |  | Heure |  | Jour d’arrivée |  | Jours complets |  | Jour de départ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -700,9 +700,9 @@ Emploi du temps type d’une journée du séjour de cohésion
 | › 19h-20h30 |  | Dîner en un seul ou plusieurs services |  |  |  |  |  |
 | › 20h30-21h30 |  | Démocratie interne |  |  |  |  |  |
 | › 21h30-22h30 |  | Temps libre Coucher |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : réponses de la DJEPVA au questionnaire du rapporteur spécial
+- **Source** : réponses de la DJEPVA au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Ces conditions de travail sont admises par les encadrants dans la mesure où, dans la phase expérimentale du SNU, seuls quelques séjours de cohésion sont organisés par an. En revanche, il n’est pas certain que les encadrants soient en mesure d’effectuer, par exemple, 8 séjours de cohésion au cours d’une année.
 
@@ -783,7 +783,7 @@ Au mois de juin, la part des centres de vacances était de 34,3 %, tandis que ce
 Répartition des types de centre d’hébergement
 
 <!-- tableau id=p035-t414 pages=35 -->
-du séjour de cohésion en 2022
+- **Titre** : du séjour de cohésion en 2022
 
 | Typologie des centres de cohésion | Part des centres de cohésion (février) | Part des centres de cohésion (juin) | Part des centres de cohésion (juillet) | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -794,9 +794,9 @@ du séjour de cohésion en 2022
 | › Autres structures | 19,3% | 13% | 6,7% | 13% |
 | › Non renseigné | 16,1% | 6% | 4,6% | 9% |
 | Total général | 100,0% | 100,0% | 100,0% | 100,0% |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses de la DJEPVA au questionnaire du rapporteur spécial
+- **Source** : commission des finances, d’après les réponses de la DJEPVA au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: - 36 - -->
@@ -871,7 +871,7 @@ Les coûts du SNU ont déjà été évoqués tout au long des développements pr
 Les crédits du service national universel sont retracés dans l’action 06 du programme 163, « Jeunesse et vie associative », de la mission « Sport, jeunesse et vie associative » (en AE et en CP). Les crédits inscrits en loi de finances initiale ont connu une progression importante de 2020 à 2021 (+ 109,1 %) et entre 2021 et 2022 (+ 76,6 %). Les crédits progressent toujours entre 2022 et 2023, mais de manière moins rapide (27,2 %).
 
 <!-- tableau id=p039-t433 pages=39 -->
-Coûts prévisionnels du service national universel
+- **Titre** : Coûts prévisionnels du service national universel
 
 | Année | Coût du SNU dans le projet annuel de performance (en millions d’euros) | Objectifs (en nombre de jeunes) | Rapport cible de jeunes/ coût (en euros) |
 | --- | --- | --- | --- |
@@ -879,9 +879,9 @@ Coûts prévisionnels du service national universel
 | 2021 | 62,3 | 25 000 | 2 492 |
 | 2022 | 110,0 | 50 000 | 2 200 |
 | 2023 | 140,0 | 64 000 | 2 187,5 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires
+- **Source** : commission des finances, d’après les documents budgétaires
+<!-- /tableau -->
 
 L’évolution du coût de la politique comparée à celle de la cible de jeunes est cohérente à partir de 2021. En revanche, les coûts du SNU ont plus que doublé entre 2020 et 2021, alors que la cible de jeunes n’a augmenté que de 25 % sur la même période. Ces chiffres avaient amené le rapporteur spécial à mettre en doute la sincérité des estimations qui avaient été données en 2020.
 
@@ -934,8 +934,9 @@ De plus, les centres d’hébergement disponibles risquent de devenir de plus en
 
 Coûts prévisionnels du service national universel en 2022
 
-<!-- tableau id=p042-t326 pages=42 unite="(en millions d’euros)" -->
-par poste de dépense
+<!-- tableau id=p042-t326 pages=42 -->
+- **Titre** : par poste de dépense
+- **Unité** : (en millions d’euros)
 
 | Poste de dépense | Coût |
 | --- | --- |
@@ -947,9 +948,9 @@ par poste de dépense
 | Transport | 6 |
 | Formation et déplacements | 6 |
 | Divers | 1,6 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses de la DJEPVA au questionnaire du rapporteur spécial
+- **Source** : commission des finances, d’après les réponses de la DJEPVA au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: - 43 - -->

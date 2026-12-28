@@ -177,7 +177,7 @@ Par ailleurs, afin de répondre à des besoins imprévus et urgents, il est prop
 Depuis 2005, le BACEA (budget annexe « Contrôle et exploitation aériens ») bénéficie d’avances du Trésor. Le remboursement du capital des avances est étalé sur plusieurs années selon des échéanciers établis chaque année.
 
 <!-- tableau id=p009-t747 pages=9 -->
-Le montant des recettes prévues en 2013 correspond au remboursement par le BACEA d’une partie des avances octroyées depuis 2005 :
+- **Titre** : Le montant des recettes prévues en 2013 correspond au remboursement par le BACEA d’une partie des avances octroyées depuis 2005 :
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -317,7 +317,7 @@ Un tel principe est conforme au bon usage des deniers publics. Il évite que les
 ### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p017-t169 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -337,10 +337,8 @@ Source des données : Direction générale du Trésor.
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -348,10 +346,8 @@ Source des données : Direction générale du Trésor.
 | Total |  | 7 200 000 000 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t395 pages=18 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -364,10 +360,8 @@ Source des données : Direction générale du Trésor.
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -375,10 +369,8 @@ Source des données : Direction générale du Trésor.
 | Total |  | 7 500 000 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t395 pages=19 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -389,10 +381,8 @@ Source des données : Direction générale du Trésor.
 <!-- p. 20 -->
 <!-- entete-page: 20 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -406,10 +396,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p021-t221 pages=21 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -422,10 +410,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p022-t196 pages=22 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -484,10 +470,8 @@ AE nouvelles en 2013
 
 Totaux 7 200 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p022-t500 pages=22 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -499,10 +483,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Avances au titre du préfinancement des aides communautaires de la politique agricole commune
-
 <!-- tableau id=p023-t213 pages=23 -->
-ACTION n° 01 Avances au titre du préfinancement des aides communautaires de la politique agricole commune
+- **Titre** : ACTION n° 01 Avances au titre du préfinancement des aides communautaires de la politique agricole commune
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -512,10 +494,8 @@ ACTION n° 01 Avances au titre du préfinancement des aides communautaires de la
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p023-t354 pages=23 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -637,7 +617,7 @@ L'objectif reste celui du strict respect des règles de durée.
 ### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p029-t166 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -653,7 +633,7 @@ Source des données : Direction générale du Trésor.
 ### INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
 <!-- tableau id=p029-t366 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -672,10 +652,8 @@ Précisions méthodologiques (a) L’avance accordée en 2009 à l’Agence de f
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t254 pages=30 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -683,10 +661,8 @@ Précisions méthodologiques (a) L’avance accordée en 2009 à l’Agence de f
 | Total |  | 62 500 000 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t395 pages=30 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -699,10 +675,8 @@ Précisions méthodologiques (a) L’avance accordée en 2009 à l’Agence de f
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t255 pages=31 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -710,10 +684,8 @@ Précisions méthodologiques (a) L’avance accordée en 2009 à l’Agence de f
 | Total |  | 62 600 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t395 pages=31 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -724,10 +696,8 @@ Précisions méthodologiques (a) L’avance accordée en 2009 à l’Agence de f
 <!-- p. 32 -->
 <!-- entete-page: 32 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p032-t237 pages=32 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -741,10 +711,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p033-t221 pages=33 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,10 +725,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p034-t196 pages=34 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -819,10 +785,8 @@ AE nouvelles en 2013
 
 Totaux 62 500 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p034-t500 pages=34 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -836,10 +800,8 @@ Les crédits de 2012 apparaissent négatifs en raison d’une annulation opéré
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Avances à des organismes distincts de l’État et gérant des services publics
-
 <!-- tableau id=p035-t213 pages=35 -->
-ACTION n° 01 Avances à des organismes distincts de l’État et gérant des services publics
+- **Titre** : ACTION n° 01 Avances à des organismes distincts de l’État et gérant des services publics
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -849,10 +811,8 @@ ACTION n° 01 Avances à des organismes distincts de l’État et gérant des se
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p035-t354 pages=35 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -963,7 +923,7 @@ L’objectif reste celui du strict respect de la règle de durée.
 ### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p040-t184 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -979,7 +939,7 @@ Source des données : Direction générale du Trésor.
 ### INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
 <!-- tableau id=p040-t385 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Avances ayant donné lieu, au cours de l’année, à renouvellement | Unité › Nombre | 2010 Réalisation › 0 (a) | 2011 Réalisation › 0 (a) | 2012 Prévision PAP 2012 › 0 (a) | 2012 Prévision actualisée › 0 (a) | 2013 Prévision › 0 (a) | 2015 Cible › 0 (a) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -999,10 +959,8 @@ Source des données : Direction générale du Trésor.
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p041-t254 pages=41 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -1011,10 +969,8 @@ Source des données : Direction générale du Trésor.
 | Total |  | 247 949 304 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p041-t387 pages=41 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -1028,10 +984,8 @@ Source des données : Direction générale du Trésor.
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p042-t255 pages=42 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -1040,10 +994,8 @@ Source des données : Direction générale du Trésor.
 | Total |  | 250 291 607 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p042-t387 pages=42 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -1055,10 +1007,8 @@ Source des données : Direction générale du Trésor.
 <!-- p. 43 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 824 Avances à des services de l’État 43 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p043-t237 pages=43 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1072,10 +1022,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t221 pages=44 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1088,10 +1036,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p045-t196 pages=45 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1150,10 +1096,8 @@ AE nouvelles en 2013
 
 Totaux 247 949 304 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p045-t500 pages=45 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1165,10 +1109,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Avances au budget annexe « Contrôle et exploitation aériens »
-
 <!-- tableau id=p046-t213 pages=46 -->
-ACTION n° 01 Avances au budget annexe « Contrôle et exploitation aériens »
+- **Titre** : ACTION n° 01 Avances au budget annexe « Contrôle et exploitation aériens »
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1178,10 +1120,8 @@ ACTION n° 01 Avances au budget annexe « Contrôle et exploitation aériens »
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p046-t354 pages=46 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1280,7 +1220,7 @@ L'objectif reste celui du strict respect des règles de durée.
 ### INDICATEUR 1.1 : Respect des conditions de durée des avances du Trésor
 
 <!-- tableau id=p050-t166 pages=50 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1297,10 +1237,8 @@ L'objectif reste celui du strict respect des règles de durée.
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t254 pages=51 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -1309,10 +1247,8 @@ L'objectif reste celui du strict respect des règles de durée.
 | Total |  | 15 000 000 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p051-t395 pages=51 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -1324,10 +1260,8 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- p. 52 -->
 <!-- entete-page: 52 Avances à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l’indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p052-t237 pages=52 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1341,10 +1275,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p053-t221 pages=53 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1435,10 +1367,8 @@ AE nouvelles en 2013
 
 Totaux 15 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p054-t500 pages=54 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1450,10 +1380,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Avances à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex
-
 <!-- tableau id=p055-t213 pages=55 -->
-ACTION n° 01 Avances à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex
+- **Titre** : ACTION n° 01 Avances à l’ONIAM au titre de l’indemnisation des victimes du Benfluorex
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1463,10 +1391,8 @@ ACTION n° 01 Avances à l’ONIAM au titre de l’indemnisation des victimes du
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p055-t354 pages=55 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

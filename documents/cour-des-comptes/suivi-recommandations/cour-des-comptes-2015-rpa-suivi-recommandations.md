@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 # Chapitre I
 
@@ -42,7 +41,6 @@ Ainsi, le suivi 2014 des recommandations a porté sur 1 924 recommandations.
 
 <!-- p. 2 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 # L’évolution de l’indicateur de suivi I -
 
@@ -54,23 +52,20 @@ Les recommandations formulées par les chambres régionales et territoriales des
 
 L’indicateur est défini comme la part, dans les recommandations les plus significatives formulées au cours de la période, de celles qui ont été suivies d’une mise en œuvre effective. Pour être considérée comme effective, la mise en œuvre ne doit pas nécessairement être totale ; elle peut n’être que partielle.
 
-### Tableau n° 15 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
-
 <!-- tableau id=p002-t513 pages=2 -->
-Tableau n° 15 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
+- **Titre** : Tableau n° 15 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
 
 |  | 2012 (suivi des recommandations formulées en 2009, 2010 et 2011) | 2013 (suivi des recommandations formulées en 2010, 2011 et 2012) | 2014 (suivi des recommandations formulées en 2011, 2012 et 2013) | Progression du nombre de recommandations entre les suivis 2012 et 2014 |
 | --- | --- | --- | --- | --- |
 | Nombre de recommandations suivies | 1213 | 1671 | 1924 | \+ 58,6 % |
 | dont recommandations partiellement ou totalement mises en œuvre | 862 | 1033 | 1343 | \+ 55,8 % |
 | soit | 71,1 % | 62 % | 69,8 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 3 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 En raison de l’augmentation du nombre de publications de la Cour, le nombre de recommandations formulées et suivies a nettement progressé en 2014 (1 924 recommandations suivies en 2014 contre 1 671 en 2013 et 1 213 en 2012). En effet, les années 2012 et 2013 sont toutes les deux marquées par un niveau important de publications, avec un impact fort sur le nombre de recommandations à suivre en 2014. Par ailleurs, depuis 2012, la publication des référés et des recommandations en découlant est quasi systématique51.
 
@@ -92,7 +87,6 @@ Si les effets des interventions de la Cour sont généralement progressifs, le s
 
 <!-- p. 4 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 Inversement, d’autres recommandations, nécessitant des réformes structurelles, sont plus longues à mettre en œuvre.
 
@@ -112,7 +106,6 @@ Parmi les recommandations totalement mises en œuvre du référé de février 20
 
 <!-- p. 5 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 c) Le remboursement des sommes dues par les élèves et anciens élèves des écoles normales supérieures en cas de rupture de leur engagement
 
@@ -132,7 +125,6 @@ Dans le rapport public annuel 201355, la Cour avait recommandé de concentrer le
 
 <!-- p. 6 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 Cour, un programme de la convention d’objectifs et de gestion relative aux accidents du travail et maladies professionnelles (AT-MP) 2014-2017 prévoit de concentrer les efforts de prévention de la branche sur un nombre restreint de risques ou de secteurs d'activité (troubles musculo-squelettiques, chutes dans le BTP, exposition à certains cancérogènes, etc.) et de développer une méthode d'évaluation des actions pour en mesurer les résultats et leur impact, notamment sur la sinistralité. Cette dimension inclut un ciblage au niveau local des établissements les plus à risque et un ciblage au niveau national de certaines populations telles que les seniors, les nouveaux embauchés, les salariés des TPE et ceux exposés à l'amiante.
 
@@ -148,7 +140,6 @@ La Cour avait recommandé dans un référé de 201357 d’améliorer l’action 
 
 <!-- p. 7 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 Or, cinq des six recommandations préconisées par ce référé ont d’ores et déjà été mises en œuvre. Ainsi, le projet de loi d’avenir pour l’agriculture, l’alimentation et la forêt adopté par le Sénat le 24 juillet 2014 prévoit l’élargissement de la mission de l’observatoire national de la consommation des espaces agricoles au suivi de la consommation des espaces naturels et forestiers. Par ailleurs, cet observatoire a remis au ministre de l’agriculture un rapport chiffré sur la consommation nationale d’espaces. Enfin, le rôle du niveau régional en matière d’aménagement des territoires a été renforcé par la loi du 27 janvier 2014 de modernisation de l’action publique territoriale le rendant chef de file dans l’aménagement et le développement durable du territoire.
 
@@ -166,7 +157,6 @@ Dans son rapport annuel 201258, la Cour avait examiné les suites données au ra
 
 <!-- p. 8 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 b) Les achats de maintenance des armées
 
@@ -184,7 +174,6 @@ Dans plusieurs de ses publications successives, la Cour avait insisté sur la n�
 
 <!-- p. 9 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 Le décret du 20 août 2014 relatif aux obligations de service et aux missions des personnels enseignants exerçant dans un établissement public d’enseignement du second degré prend en compte ces recommandations et prévoit, outre la mission d’enseignement, des missions directement liées au service d’enseignement (temps de préparation, activités de suivi, d’évaluation et d’aide à l’orientation des élèves, le travail en équipe pédagogique) et des missions complémentaires exercées par certains enseignants. Pour la première fois, les décrets de 1950 ont donc été révisés. Si cette avancée doit être saluée, elle peut également être considérée comme un premier pas pour la mise en œuvre des recommandations du rapport « Gérer les enseignants autrement ».
 
@@ -198,7 +187,6 @@ Ainsi, la recommandation demandant des enquêtes locales annuelles et l’actual
 
 <!-- p. 10 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 En outre, la recommandation visant à ramener le délai de traitement des demandes d’asile à 9 mois est partiellement suivie d’effets puisque les délais ont été sensiblement réduits mais n’atteignent pas encore l’objectif.
 
@@ -214,7 +202,6 @@ La mise en œuvre des cinq recommandations émises en 201363 dans le chapitre du
 
 <!-- p. 11 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 En dépit de ce résultat insatisfaisant, on note une prise de conscience sur plusieurs des questions que la Cour a soulevées. Le projet de loi de santé déposé au Parlement au mois d’octobre dernier contient en effet deux projets de mesures qui devraient permettre, si elles sont adoptées puis correctement mises en œuvre, d’apporter une suite aux remarques de la Cour sur l’obscurité, la rareté et la confusion de l’information apportée au public. La création d’un service public de l’information en santé devrait tout d’abord conduire à la mise en place d’une base de renseignements unique, gratuite et à jour sur les informations relatives à la permanence des soins, y compris les pharmacies de garde. La définition d’un numéro d’appel national pour joindre un médecin aux heures de fermeture des cabinets médicaux devrait ensuite mettre fin, à terme, à l’extrême complexité du système actuel dénoncée par la Cour, où existent des numéros d’appel différents dans presque tous les départements.
 
@@ -230,7 +217,6 @@ La Cour a l’intention de réaliser de nouveaux contrôles sur ce sujet prochai
 
 <!-- p. 12 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 ### 3 - Les refus de mise en œuvre
 
@@ -252,7 +238,6 @@ La suppression de la chancellerie des universités de Paris, pour laquelle le so
 
 <!-- p. 13 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 b) Le référé relatif à la gestion des ouvriers de l’État au ministère de
 
@@ -276,7 +261,6 @@ Le suivi annuel permet à la Cour, lorsqu’une recommandation s’y prête, de 
 
 <!-- p. 14 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 Des exemples tirés de rapports récents illustrent les économies réalisables à la suite des recommandations de la Cour.
 
@@ -294,7 +278,6 @@ Des pistes d’économies potentielles, qu’il n’est pas encore possible de c
 
 <!-- p. 15 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 ### 2 - Les recommandations relatives à l’assurance maladie formulées dans le cadre des rapports sur l'application des lois de financement de la sécurité sociale
 
@@ -310,7 +293,6 @@ En matière de dépenses d’analyses médicales, la Cour estime qu’une action
 
 <!-- p. 16 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Cour des comptes Rapport public annuel 2015 – février 2015 -->
 
 Dans le domaine des dépenses de transports de patients à la charge de l’assurance maladie qui augmentent systématiquement à un rythme plus soutenu que les autres postes, une action plus ferme sur la prescription, notamment hospitalière, une redéfinition plus stricte de certaines modalités de prise en charge, un contingentement global de l’offre d’ambulances, de véhicules sanitaires et de taxis conventionnés plus rigoureux une lutte contre les abus et les fraudes plus décidés, une réorganisation du système de garde permettrait de réaliser au minimum 450 M€ par an d’économies.
 

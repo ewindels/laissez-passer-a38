@@ -19,7 +19,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: Version web : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5756 -->
-<!-- pied-page: Page 1 / 2 -->
 
 # ASSEMBLÉE NATIONALE
 
@@ -37,7 +36,6 @@ En application de l'article 244 quater B du code général des impôts (CGI), le
 
 <!-- p. 2 -->
 <!-- entete-page: Version web : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5756 -->
-<!-- pied-page: Page 2 / 2 -->
 
 # Données clés
 

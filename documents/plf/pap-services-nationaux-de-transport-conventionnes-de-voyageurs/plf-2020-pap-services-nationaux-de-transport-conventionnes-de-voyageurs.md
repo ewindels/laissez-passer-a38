@@ -144,8 +144,9 @@ Le compte d’affectation spéciale « services nationaux de transport conventi
 
 ### ÉVOLUTION DES CRÉDITS
 
-<!-- tableau id=p009-t428 pages=9 unite="(en millions d'euros)" -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+<!-- tableau id=p009-t428 pages=9 -->
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+- **Unité** : (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -348,7 +349,7 @@ Ce programme permet donc de contribuer au financement de l’exploitation des tr
 ### INDICATEUR Contribution à l'exploitation ramenée aux véhicules-kilomètres
 
 <!-- tableau id=p018-t441 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -416,7 +417,7 @@ Enfin, la cible 2020 indiquée pour cet indicateur correspond à la somme des ci
 ### INDICATEUR Taux de remplissage
 
 <!-- tableau id=p020-t343 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,7 +458,7 @@ Les travaux de seconde révision de la trajectoire financière conventionnelle, 
 ### INDICATEUR Régularité des services nationaux de transport conventionnés à 5 minutes
 
 <!-- tableau id=p021-t222 pages=21 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -483,7 +484,7 @@ La prévision 2019 pour cet indicateur, établie à 79,7 %, est en nette progre
 La régularité moyenne de chacune des lignes du périmètre conventionné sur les mois de janvier à avril 2019 est précisée à titre indicatif dans le tableau ci-après :
 
 <!-- tableau id=p021-t609 pages=21 -->
-Régularité à 5 minutes des TET de jour de janvier à avril 2019
+- **Titre** : Régularité à 5 minutes des TET de jour de janvier à avril 2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -518,10 +519,8 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p023-t262 pages=23 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -531,10 +530,8 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 | Total | 1 500 000 | 244 600 000 | 246 100 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t467 pages=23 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -549,10 +546,8 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p024-t263 pages=24 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -562,10 +557,8 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 | Total | 1 000 000 | 285 200 000 | 286 200 000 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t468 pages=24 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -578,10 +571,8 @@ Cet indicateur étant créée à l’occasion du PAP 2020, la cible 2020 est fix
 <!-- p. 25 -->
 <!-- entete-page: PLF 2020 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 25 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p025-t226 pages=25 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -616,10 +607,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p027-t256 pages=27 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -635,10 +624,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 246 100 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p027-t576 pages=27 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -652,10 +639,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 68,2%
 
-### Contribution à l’exploitation des services nationaux de transport conventionnés
-
 <!-- tableau id=p028-t218 pages=28 -->
-Contribution à l’exploitation des services nationaux de transport conventionnés
+- **Titre** : Contribution à l’exploitation des services nationaux de transport conventionnés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -667,10 +652,8 @@ Les crédits de l’action n° 01 permettent de contribuer à la couverture du d
 
 Les travaux de seconde révision de la trajectoire financière de la convention conclue par l’État avec SNCF Mobilités pour la période 2016-2020 doivent permettre de limiter à 167,9 M€ le niveau de dépenses (hors études, hors contributions versées aux régions au titre de l’exploitation des lignes TET antérieurement conventionnées) du programme 785 pour l’année 2020.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t450 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -681,10 +664,8 @@ Les travaux de seconde révision de la trajectoire financière de la convention 
 
 ### ACTION n° 02 0,6%
 
-### Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
-
 <!-- tableau id=p028-t601 pages=28 -->
-Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
+- **Titre** : Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -699,10 +680,8 @@ L’action n° 02 couvre ainsi le financement des dépenses relatives aux enquê
 <!-- p. 29 -->
 <!-- entete-page: PLF 2020 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 29 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t152 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -713,10 +692,8 @@ L’action n° 02 couvre ainsi le financement des dépenses relatives aux enquê
 
 ### ACTION n° 03 31,2%
 
-### Contributions versées aux régions au titre de l’exploitation des services nationaux de transports antérieurement conventionnés
-
 <!-- tableau id=p029-t338 pages=29 -->
-Contributions versées aux régions au titre de l’exploitation des services nationaux de transports antérieurement conventionnés
+- **Titre** : Contributions versées aux régions au titre de l’exploitation des services nationaux de transports antérieurement conventionnés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -728,10 +705,8 @@ Depuis l’année 2018, le programme n° 785 du compte d’affectation spéciale
 
 Les crédits de l’action n° 03 correspondent ainsi aux contributions qui seront versées aux régions Grand Est (13 M€), Centre-Val-de-Loire (39,2 M€), Nouvelle Aquitaine (5 M€), Occitanie (4,5 M€) et Hauts-de-France (15 M€) en 2020, pour un total de 76,7 M€, conformément aux accords conclus avec ces régions.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t558 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -807,7 +782,7 @@ Le financement des opérations de renouvellement du matériel roulant des lignes
 ### INDICATEUR Nombre de trains fortement impactés à cause d'une défaillance du matériel roulant
 
 <!-- tableau id=p033-t458 pages=33 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -843,7 +818,7 @@ La prévision 2019 a été révisée (0,5 % contre 0,31 % dans le cadre du PAP
 Le pourcentage de trains supprimés à cause d'une défaillance du matériel roulant pour chacune des lignes du périmètre conventionné sur les mois de janvier à avril 2019 est précisé à titre indicatif dans le tableau ci-après :
 
 <!-- tableau id=p034-t272 pages=34 -->
-Pourcentage de trains supprimés à cause d’une défaillance du matériel roulant de janvier à avril 2019
+- **Titre** : Pourcentage de trains supprimés à cause d’une défaillance du matériel roulant de janvier à avril 2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -873,7 +848,7 @@ Le pourcentage de trains en grand retard à cause d'une défaillance du matérie
 Pourcentage de trains en grand retard à cause d’une défaillance
 
 <!-- tableau id=p034-t695 pages=34 -->
-du matériel roulant de janvier à avril 2019
+- **Titre** : du matériel roulant de janvier à avril 2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -893,7 +868,7 @@ du matériel roulant de janvier à avril 2019
 Pourcentage de trains en grand retard à cause d’une défaillance
 
 <!-- tableau id=p035-t144 pages=35 -->
-du matériel roulant de janvier à avril 2019
+- **Titre** : du matériel roulant de janvier à avril 2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -917,10 +892,8 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p036-t262 pages=36 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -929,10 +902,8 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 | Total | 66 600 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t429 pages=36 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -946,10 +917,8 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p037-t263 pages=37 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -957,10 +926,8 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 | Total | 73 000 000 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t392 pages=37 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -971,10 +938,8 @@ Cet indicateur étant créé à l’occasion du PAP 2020, la cible 2020 est fix�
 <!-- p. 38 -->
 <!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p038-t226 pages=38 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1005,20 +970,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p040-t256 pages=40 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 73 000 000 | 73 000 000 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p040-t364 pages=40 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -1030,10 +991,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 66 600 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p040-t576 pages=40 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -1047,10 +1006,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 100,0%
 
-### Contribution au matériel roulant des services nationaux de transport conventionnés
-
 <!-- tableau id=p041-t218 pages=41 -->
-Contribution au matériel roulant des services nationaux de transport conventionnés
+- **Titre** : Contribution au matériel roulant des services nationaux de transport conventionnés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1058,10 +1015,8 @@ Contribution au matériel roulant des services nationaux de transport convention
 | Crédits de paiement | 0 | 66 600 000 | 66 600 000 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p041-t336 pages=41 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1078,10 +1033,8 @@ Ce montant de 66,6 M€ pour 2020 couvre en particulier les dotations pour amort
 
 ### ACTION n° 02 0,0%
 
-### Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés
-
 <!-- tableau id=p041-t619 pages=41 -->
-Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés
+- **Titre** : Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |

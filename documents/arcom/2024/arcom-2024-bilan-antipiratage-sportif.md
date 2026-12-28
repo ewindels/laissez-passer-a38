@@ -25,13 +25,11 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: MOT D’OUVERTURE -->
-<!-- pied-page: 2 -->
 
 Denis Rapone, membre du collège et président du groupe de travail « Protection des droits sur Internet »
 
 <!-- p. 3 -->
 <!-- entete-page: PRÉSENTATION DES ÉTUDES ET DES DONNÉES -->
-<!-- pied-page: 3 -->
 
 PAR L’ARCOM
 
@@ -46,13 +44,11 @@ Didier Wang, chef du département Données et technologies à la direction des �
 [^28]: 28 novembre 2024
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 ## Les usages légaux progressent
 
 <!-- p. 6 -->
 <!-- entete-page: USAGES LÉGAUX -->
-<!-- pied-page: 6 -->
 
 L’encouragement de l’offre légale portée par l’Arcom
 
@@ -86,7 +82,6 @@ Arcom/CNC
 
 <!-- p. 7 -->
 <!-- entete-page: USAGES LÉGAUX -->
-<!-- pied-page: * Panier mensuel à partir du 1er euro dépensé Accès via abonnement foyer et Accès via codes appartenant à personne extérieure au foyer Source : Arcom, baromètre de la consommation des biens culturels et sportifs, édition 2024 7 -->
 
 Une propension des internautes à payer pour l’offre légale qui progresse
 
@@ -176,7 +171,6 @@ Changement de méthodologie en 2022 En 2022, mesure dans une même question des 
 
 <!-- p. 8 -->
 <!-- entete-page: LUTTE CONTRE LE PIRATAGE SPORTIF -->
-<!-- pied-page: 8 -->
 
 Un dispositif de lutte contre le piratage sportif est plébiscité :  protection de 14 compétitions par cinq titulaires de droits depuis 2022
 
@@ -224,7 +218,6 @@ Paris 2024
 
 <!-- p. 9 -->
 <!-- entete-page: LUTTE CONTRE LE PIRATAGE SPORTIF -->
-<!-- pied-page: Source : Arcom 9 -->
 
 Plus de 7 000 noms de domaine bloqués depuis 2022
 
@@ -249,13 +242,11 @@ par l’Arcom
 [^7]: 7 013 noms de domaine bloqués Actuellement : environ 1 300 noms de domaine bloqués
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 # Des usages illicites qui évoluent
 
 <!-- p. 11 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: Source : Arcom 11 -->
 
 Baisse globale du piratage s’agissant des canaux traditionnels : streaming et live streaming, téléchargement direct et pair à pair
 
@@ -303,7 +294,6 @@ Audience de septembre 2024 :
 
 <!-- p. 12 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: Source : Arcom 12 -->
 
 L’IPTV illicite devient un enjeu majeur
 
@@ -335,7 +325,6 @@ ayants droit
 
 <!-- p. 13 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: Source : Arcom 13 -->
 
 Des utilisateurs illicites plus jeunes, plus masculins, plus CSP+…
 
@@ -373,7 +362,6 @@ dépensés en moyenne par mois pour accéder à l’IPTV illicite, soit 29 % de 
 
 <!-- p. 14 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: Source : Arcom 14 -->
 
 La simplicité d’usage, premier moteur d’utilisation de l’IPTV illicite, devant le prix
 
@@ -398,7 +386,7 @@ Les services IPTV donnent accès à…
 …une large offre de contenus sportifs
 
 <!-- tableau id=p014-t254 pages=14 -->
-23%
+- **Titre** : 23%
 
 |  |  |  |
 | --- | --- | --- |
@@ -408,13 +396,11 @@ Les services IPTV donnent accès à…
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 ## Avec un impact économique important
 
 <!-- p. 16 -->
 <!-- entete-page: IMPACT ÉCONOMIQUE -->
-<!-- pied-page: Source : Données Arcom, CNC, Analyse et estimations PMP Strategy 16 -->
 
 Répartition des recettes entre contenus audiovisuels et sportifs, en 2023 et en milliards d’euros
 
@@ -462,7 +448,6 @@ audiovisuels
 
 <!-- p. 17 -->
 <!-- entete-page: IMPACT ÉCONOMIQUE -->
-<!-- pied-page: Source : Données issues du sondage Médiamétrie, Internautes consommateurs illicites de 15 à 80 ans, interrogés entre le 28/06/2024 et le 18/07/2024 17 -->
 
 Contenus sportifs : près d’un consommateur illicite sur deux prêt à se reporter vers l’offre légale existante
 
@@ -542,7 +527,6 @@ Grille de lecture : ’Si le contenu n’avait pas été disponible depuis un su
 
 <!-- p. 18 -->
 <!-- entete-page: IMPACT ÉCONOMIQUE -->
-<!-- pied-page: Source : Analyse PMP Strategy d’après les données du sondage Médiamétrie (Internautes consommateurs illicites de 15 à 80 ans; interrogés entre le 28/06/2024 et le 18/07/2024) 18 -->
 
 Un manque à gagner estimé à 290 M€ pour l’ensemble de l’industrie des contenus sportifs
 
@@ -608,7 +592,6 @@ Note : (1) Comprend les éditeurs de TV payante et les recettes publicitaires de
 
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE COMPARATIVE 2019-2024 -->
-<!-- pied-page: Source : Données issues du sondage Médiamétrie, Internautes consommateurs illicites de 15 à 80 ans, interrogés entre le 28/06/2024 et le 18/07/2024. Données 2019 retraitées par PMP Strategy, hors manque à gagner lié à la billetterie sportive au stade 19 -->
 
 ÉVOLUTION DU MANQUE À GAGNER ENTRE 2019 ET 2023 Depuis 2019, le manque à gagner a augmenté malgré la baisse du nombre de ces consommateurs illicites, en raison de l’augmentation de la fréquence de consommation des contenus illicites, de la propension de ces consommateurs à se reporter davantage vers l’offre légale et de la hausse des prix.
 
@@ -689,13 +672,11 @@ audiovisuel 2023
 au contenu sportif
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 # Une action de l’Arcom importante, à renforcer
 
 <!-- p. 21 -->
 <!-- entete-page: LUTTE CONTRE LE PIRATAGE SPORTIF -->
-<!-- pied-page: Source : audience Internet Global Médiamétrie // Netratings (France) - Base : internautes 2 ans et plus - retraitement Arcom, données pouvant être revues rétroactivement 21 -->
 
 Un effet avéré sur les sites de live streaming
 
@@ -879,7 +860,6 @@ Moyenne annuelle (live streaming) Live streaming
 
 <!-- p. 22 -->
 <!-- entete-page: LUTTE CONTRE LE PIRATAGE SPORTIF -->
-<!-- pied-page: Source : Arcom 22 -->
 
 Les services d’IPTV de plus en plus visés par les mesures de blocage
 
@@ -974,13 +954,11 @@ janvier et le 25 novembre 2024
 oct.-23 nov.-23 déc.-23 janv.-24 févr.-24 mars-24 avr.-24 mai-24 juin-24 juil.-24 août-24 sept.-24 oct.-24
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 ## Focus sur l’IPTV illicite
 
 <!-- p. 24 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: 24 -->
 
 Rappel sur le fonctionnement des modes de piratage « traditionnels »
 
@@ -1004,7 +982,6 @@ Modèle du téléchargement direct et du streaming
 
 <!-- p. 25 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: 25 -->
 
 Derrière l’IPTV illicite, une structure composite et un écosystème complexe
 
@@ -1022,7 +999,6 @@ Terminal, TV connectée, boitier TV…
 
 <!-- p. 26 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: 26 -->
 
 Des offres commerciales diverses et furtives
 
@@ -1048,7 +1024,6 @@ que « lien d’affranchissement »
 
 <!-- p. 27 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: 27 -->
 
 Une configuration et un usage relativement simples
 
@@ -1060,13 +1035,11 @@ Une configuration et un usage relativement simples
 
 <!-- p. 28 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: 28 -->
 
 Des flux vidéo multiples, redondants et évolutifs
 
 <!-- p. 29 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: 29 -->
 
 La question des contenus adultes ou interdits
 
@@ -1086,7 +1059,6 @@ russes)
 
 <!-- p. 30 -->
 <!-- entete-page: USAGES ILLICITES -->
-<!-- pied-page: 30 -->
 
 Quels risques pour les consommateurs ?
 
@@ -1102,7 +1074,6 @@ Quels risques pour les consommateurs ?
 
 <!-- p. 32 -->
 <!-- entete-page: RETOURS D’EXPÉRIENCES ET DÉMONSTRATIONS -->
-<!-- pied-page: 32 -->
 
 DES SOLUTIONS EXISTANTES
 
@@ -1118,7 +1089,6 @@ Benedetta Liberatore, Head of Digital Service Directorate at AGCOM
 
 <!-- p. 33 -->
 <!-- entete-page: RETOURS D’EXPÉRIENCES ET DÉMONSTRATIONS -->
-<!-- pied-page: 33 -->
 
 DES SOLUTIONS EXISTANTES
 
@@ -1126,7 +1096,6 @@ Benjamin Morel, directeur général de LFP Media
 
 <!-- p. 34 -->
 <!-- entete-page: RETOURS D’EXPÉRIENCES ET DÉMONSTRATIONS -->
-<!-- pied-page: 34 -->
 
 DES SOLUTIONS EXISTANTES
 
@@ -1210,7 +1179,6 @@ FAI Blocages
 
 <!-- p. 38 -->
 <!-- entete-page: LIMITER LE RISQUE DE SURBLOCAGE -->
-<!-- pied-page: BLOCAGE -->
 
 ADRESSES IP IMPLIQUEES DANS LA RETRANSMISSION ILLICITE DE
 
@@ -1241,7 +1209,6 @@ Audience des adresses IP détectées avant et pendant le match et transmises aux
 
 <!-- p. 41 -->
 <!-- entete-page: RETOURS D’EXPÉRIENCES ET DÉMONSTRATIONS -->
-<!-- pied-page: 41 -->
 
 DES SOLUTIONS EXISTANTES
 
@@ -1249,14 +1216,12 @@ Tim Cooper, Director of Content Protection at The Premier League
 
 <!-- p. 42 -->
 <!-- entete-page: Premier League -->
-<!-- pied-page: 42 -->
 
 Server Level Blocking (UK)
 
 ARCOM Meeting – November 2024
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 ###### Evolution of digital piracy
 
@@ -1265,7 +1230,6 @@ ARCOM Meeting – November 2024
 #### 2024
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 ###### Who we are Anti-piracy team
 
@@ -1293,7 +1257,6 @@ Investigations
 
 <!-- p. 45 -->
 <!-- entete-page: Premier League -->
-<!-- pied-page: 45 -->
 
 ###### Anti-piracy strategy
 
@@ -1301,7 +1264,6 @@ Investigations
 
 <!-- p. 46 -->
 <!-- entete-page: Blocking Applications -->
-<!-- pied-page: 46 -->
 
 ###### Premier League Timeline
 
@@ -1321,7 +1283,6 @@ Blocking thousands of domains and IPs globally
 
 <!-- p. 47 -->
 <!-- entete-page: Server Level Blocking -->
-<!-- pied-page: 47 -->
 
 ###### Safety is key
 
@@ -1339,7 +1300,6 @@ Analytics
 
 <!-- p. 48 -->
 <!-- entete-page: Server Level Blocking -->
-<!-- pied-page: 48 -->
 
 ###### Lessons learnt
 
@@ -1358,7 +1318,6 @@ Analysis & measurement Identify & measure the
 ###### problem
 
 <!-- p. 49 -->
-<!-- pied-page: © Premier League 2023 -->
 
 # Thank you
 
@@ -1370,7 +1329,6 @@ tcooper@premierleague.com
 
 <!-- p. 50 -->
 <!-- entete-page: RETOURS D’EXPÉRIENCES ET DÉMONSTRATIONS -->
-<!-- pied-page: 50 -->
 
 DES SOLUTIONS EXISTANTES
 
@@ -1791,7 +1749,6 @@ IP: more than 7.000
 
 <!-- p. 75 -->
 <!-- entete-page: ENJEUX TECHNIQUES -->
-<!-- pied-page: 75 -->
 
 Modéré par Pauline Blassel, directrice générale adjointe de l’Arcom
 
@@ -1802,7 +1759,6 @@ Romain Bonenfant, directeur général de la Fédération Française des Téléco
 Arnaud Vergnes, Legal & Public Policy Manager at Google France
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 ###### QUESTIONS/RÉPONSES
 

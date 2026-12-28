@@ -50,7 +50,6 @@ errata: []
 ##### Avril 2026
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 ### TABLE DES MATIÈRES
 
@@ -90,7 +89,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 <!-- sommaire -->
 - 7. La « saisine du recteur ». Une procédure au bord de l’implosion — p. 93
@@ -103,19 +101,16 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 ### Table des tableaux, graphiques et schémas
 
 Figure 1 : Évolution du nombre de places offertes sur Parcoursup entre 2018 et 2025 (en apprentissage et hors apprentissage) _____________________________________________________ 15 Figure 2 : Temps d’attente (en jours) des candidats admis sur Parcoursup pour recevoir la proposition qu’ils accepteront finalement _________________________________________________ 16 Figure 3:  Comparaison du pourcentage de néo-bacheliers n’ayant eu aucune proposition Parcoursup 2025 _________________________________________________________________________ 22 Figure 4 : Évolution de la population de 0 à 24 ans en France hexagonale et dans le Grand Est entre 1975 et 2026 (base 100 en 1975) ____________________________________________________ 36 Figure 5 : Les flux interacadémiques des néo-bacheliers candidats sur Parcoursup en 2024 ___ 38 Figure 6 : Accessibilité aux pôles intermédiaires et majeurs d’enseignement supérieur ________ 39 Figure 7 : Pourcentage de jeunes scolarisés de 15 à 17 ans en fonction de la distance (en minutes) à un pôle majeur et à un pôle intermédiaire. ______________________________________ 41 Figure 8 : Distribution des lycées de six régions en fonction de l’IPS moyen de leurs élèves de série générale et technologique ___________________________________________________________ 48 Figure 9 : Moyenne de 2019 à 2025 des pourcentages d’admis dans Parcoursup et des candidats qui quittent la plateforme avec ou sans proposition ________________________________________ 49 Figure 10 : Propositions et admissions en phase principale pour les néo-bacheliers 2025, en fonction de la série du baccalauréat ______________________________________________________ 54 Figure 11 : Admissions des néo-bacheliers professionnels de la région Grand Est en 2024 _____ 55 Figure 12 : Position des inscrits 2022/2023 en terminale professionnelle et en deuxième année de BTS en janvier 2024. ___________________________________________________________________ 60 Figure 13 : Taux d’insertion des sortants de terminale professionnelle et de deuxième année de BTS en janvier 2024, six mois après la fin de l’année, en fonction de l’obtention du diplôme et du statut (élève/étudiant vs apprenti) _____________________________________________________ 61 Figure 14 : Répartition des places offertes en BTS selon le secteur et caractère des organismes de formation de support _________________________________________________________________ 68 Figure 15 : Répartition géographique de l’offre de formation en licence et en master de droit _________________________________________________________________________________________ 85 Figure 16 : Attractivité des différentes mentions de master de droit _________________________ 86 Figure 17 : Répartition géographique de l’offre de formation en licence et en master de psychologie ______________________________________________________________________________ 89 Figure 18 : Attractivité des différentes mentions de master de psychologie __________________ 90 Figure 19 : Évolution du nombre de saisines de 2017 à 2025 _________________________________ 95 Figure 20 : Répartition des saisines par domaines et sous-domaines _________________________ 96 Figure 21 : Répartition des saisines par régions académiques ________________________________ 97 Figure 22 : Évolution des capacités d’accueil en master, au niveau national et toutes disciplines confondues _____________________________________________________________________________ 101 Figure 23 : Évolution du nombre d’apprentis entre 2017 et 2024 ___________________________ 113 Figure 24 : Évolution du nombre d’apprentis inscrits aux différents niveaux post-bac entre 2017 et 2024. ________________________________________________________________________________ 114 Figure 25 : Évolution du nombre d’inscrits aux niveaux 7 et 8 entre 2017 et 2024. ___________ 115 Tableau 1 : Les catégories de formation sur Parcoursup en 2025 (chiffres issus de la Carte des formations) ........................................................................................................................................................ 27 Tableau 2 : Répartition des diplômes et des certifications présentes sur Parcoursup en 2025 ... 67
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 Tableau 3 : Résultats des campagnes 2023 et 2024 pour le secteur « Sciences de gestion » par la voie hors apprentissage et par la voie apprentissage ............................................................................. 69
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 #### ________
 
@@ -140,7 +135,6 @@ La liste des recommandations du Comité est détaillée ci-dessous.
 \7. Identifier les territoires à enjeux où se pose fortement la question de l’accessibilité à l’enseignement supérieur pour mieux répondre à leurs difficultés spécifiques en matière de transports et logements étudiants. Et mieux tenir compte de la distance géographique aux formations supérieures pour le calcul des bourses et des aides aux étudiants.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 \8. Développer plus systématiquement la dynamique, entre eux, des projets « Dispositifs Territoriaux pour l’Orientation vers les études supérieures » (DTO, Programme d’Investissements d’avenir, volet 3) sur le plan régional et national. En diffuser les bonnes pratiques et les outils qui fonctionnent sans attendre le bilan final en 2030-2031.
 
@@ -161,7 +155,6 @@ La liste des recommandations du Comité est détaillée ci-dessous.
 \16. Assouplir certaines contraintes pesant sur les recrutements en apprentissage dans Mon Master, par exemple en permettant de signer un contrat plus tôt, au fil de l’eau et en affichant une capacité intégrant du surbooking.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 \17. Concernant les masters de droit :
 
@@ -186,7 +179,6 @@ La liste des recommandations du Comité est détaillée ci-dessous.
 \22. Passer de 15 vœux possibles au niveau des mentions à 20 au niveau des parcours (hors apprentissage) et limiter au maximum les places vacantes dans les masters à l’issue de la phase complémentaire grâce à une meilleure gestion des classements et des appels.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 #### ________
 
@@ -197,7 +189,6 @@ La liste des recommandations du Comité est détaillée ci-dessous.
 Ce rapport 2025 est le huitième du Comité éthique et scientifique de Parcoursup et Mon Master (CESPM) et le deuxième dans ses prérogatives élargies. Fonctionnement du CESPM Instance indépendante créée par la loi du 8 mars 2018 relative à l’orientation et à la réussite des étudiants (ORE) et placée auprès du ministre en charge de l’enseignement supérieur, le CESPM a pour mission de veiller au respect des principes juridiques et éthiques qui fondent la procédure d’accès des étudiants au premier et au deuxième cycles d’études supérieures via les plateformes nationales de préinscription Parcoursup et, depuis deux ans, de candidature Mon Master. Il contribue aussi aux réflexions transversales liées au devenir des lycéens et des étudiants, par le biais notamment des parcours d’études à construire en formation initiale et tout au long de la vie. Il remet tous les ans son rapport au ministre et au parlement. Présidé depuis 2022 par Gilles Roussel, le Comité est composé de huit personnalités aux profils divers dont l’expertise s’étend du scolaire au supérieur (Fabienne Blaise, Simone Bonnafous, Christian Cuesta, Max Dauchet, Jean-Marie Filloque, Catherine Mary, Catherine Moisan et Eric Piozin). Dans ses travaux, le CESPM a bénéficié de l’appui de Pierre Senellart (ENS-PSL) et d’Anne-Valérie Solignat (IGÉSR). Depuis sa création, le CESPM a construit ses analyses à partir de quatre notions-clés : mesurer l’efficacité du système au regard des objectifs fixés par la loi ; s’assurer de la transparence des procédures, qui se doivent d’être lisibles et compréhensibles par tous ; garantir l’équité de traitement des dossiers de candidature ; et enfin veiller à la sécurité et la sûreté de l’ensemble des processus qui reposent tout à la fois sur un système informatique et sur une chaîne de responsabilités humaines. Cette année encore, le CESPM a ancré sa méthodologie dans une trilogie d’études de cas autour d’un territoire (la région Grand-Est), d’une population particulière (les bacheliers professionnels) et d’un type de formation (l’apprentissage dans l’enseignement supérieur). Le Comité s’est aussi penché sur l’offre de formations présente sur Parcoursup et sur Mon Master en interrogeant la question de l’attractivité, ancrée depuis longtemps, des masters de psychologie et de droit. Axes de travaux du huitième rapport Des nombreuses auditions menées auprès des acteurs de terrain, le Comité a tiré une réflexion en sept chapitres. Le premier chapitre revient sur le fonctionnement de Parcoursup et sur ses évolutions depuis sa création, il y a huit ans. C’est aussi l’occasion de dresser un tableau d’ensemble représentatif, à défaut d’être exhaustif, des transformations de l’enseignement supérieur à travers ce que révèlent les données collectées sur les huit millions de candidatures sur Parcoursup depuis 2018. Le deuxième chapitre s’intéresse à Parcoursup et à Mon Master qui, s’ils sont de formidables catalogues des formations de l’enseignement supérieures existantes en France, peuvent, par les effets de l’ordonnancement des résultats de recherche ou de la visibilité et de l’équité d’accès à l’information sur les formations recherchées, avoir une influence sur les choix d’orientation des jeunes. Le troisième chapitre porte sur la région Grand-Est. Dans les divers rapports du CESPM, ce focus annuel sur une région particulière sert à analyser, au plus près possible des usagers, les problématiques liées à la présence des formations de l’enseignement supérieur dans un territoire, notamment celle de la mobilité dans l’accès aux études supérieur et à leur poursuite. L’étude de cette région, aux espaces différenciés et contrastés, a porté particulièrement sur les dispositifs d’orientations instaurés pour améliorer la transition entre lycée et établissements d’enseignement supérieur et avec une attention au passage dans le supérieur des bacheliers professionnels. Dans le quatrième chapitre, le Comité a poursuivi ses analyses sur le devenir, à l’échelle nationale, des bacheliers professionnels confrontés au choix de la poursuite d’études ou de l’insertion professionnelle en post-baccalauréat. Les freins, tout comme les effets des politiques publiques mise en œuvre pour favoriser la poursuite d’études, sont abordées à l’aune du développement de l’apprentissage dans l’enseignement supérieur. L’apprentissage est d’ailleurs l’objet du chapitre 5. Le Comité fait le constat, à travers l’analyse de l’offre de formations et de leurs modalités de recrutement, qu’à la suite de la réforme de 2018, le paysage de l’apprentissage dans le supérieur est particulièrement concurrentiel et libéralisé, avec des outils de contrôle et de régulation qui demeurent insuffisants. Les deux derniers chapitres de ce rapport sont consacrés à des réflexions spécifiques au master. À travers le succès jamais démenti des masters de droit et de psychologie, le chapitre 6 revient sur l’articulation entre le passage au LMD et l’insertion sur le marché du travail des étudiants titulaires d’un master de droit ou de psychologie. Par exemple, l’effet de la mastérisation sur le recrutement des professions réglementées a incidemment favorisé un affaiblissement des débouchés professionnels pour les licenciés alors même que les acteurs entendus rappellent l’importance des métiers du droit et de la psychologie recrutant au niveau bac+3. Enfin, le chapitre 7 concerne une spécificité française, la procédure de saisine du recteur pour l’entrée en master. En effet, en vertu du droit à la poursuite d’études, tout étudiant titulaire d’un diplôme national de licence, obtenue dans les trois dernières années avant sa candidature à un master, peut saisir le recteur de la région académique d’obtention de sa licence dès lors qu’il n’a pas reçu, via Mon Master, d’affectation compatible avec sa licence et son projet personnel. Cependant, l’engorgement des saisines joint à sa faible efficience rend le dispositif peu utile. Le Comité remercie toutes les personnes auditionnées dans le cadre de la conception de ce huitième rapport. Également, il sait gré à Laure Vagner-Shaw, cheffe du service de la stratégie des formations et de la vie étudiante, adjointe au directeur général de l’enseignement supérieur et de l’insertion professionnelle, à Jérôme Teillard, chef de projet Parcoursup auprès du ministre chargé de l’enseignement supérieur et de la recherche, les personnels du service à compétence nationale Parcoursup, et à la sous-direction des systèmes d’information et des études statistiques (SIES) pour leur aide précieuse apportée constamment depuis la création du CESPM. Le Comité remercie également Olivier Bouba-Olga, professeur des universités, chef de service études et prospective à la direction de l’intelligence territoriale et de la prospective du pôle DATAR de la région Nouvelle-Aquitaine.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 #### ________
 
@@ -225,7 +216,6 @@ Ce résultat montre une évolution positive mais il est à considérer avec beau
 En 2025, on compte plus d’un million de candidats sur Parcoursup. Pour mesurer l’évolution du nombre de candidats, il faut prendre en compte ceux qui candidatent en phase principale (PP) – la grande majorité –, mais aussi ceux qui candidatent uniquement en phase complémentaire (PC) et ceux qui candidatent uniquement en apprentissage. Si la seconde catégorie (vœux en PC) reste stable autour de 30 000 à 35 000 candidats, la troisième (uniquement apprentissage) est passée de 16 500 candidats en 2018 à 45 000 en 2024 avant d’accuser une légère baisse, à 42 000, en 2025. Cette forte augmentation en sept ans est due à celle de l’offre en apprentissage.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Depuis la mise en service de la plateforme, Parcoursup accueille 4 types de candidats :
 
@@ -244,7 +234,6 @@ La typologie de l’offre de formation hors apprentissage s’est stabilisée en
 [^1]: 1 Voir chapitre 2 du 5e rapport du Comité pour les reprises d’études et 6éme rapport du Comité pour les réorientations
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Deux types de formations présentent des capacités d’accueil très stables depuis huit ans : les classes préparatoires aux grandes écoles (CPGE) – 46 500 places – et les IUT (DUT2 puis BUT), dont l’offre n’a pas du tout évolué entre 2018 et 2025 (63 000 places dont 3 500 en apprentissage). Les formations diplômantes sanitaires et sociales et les « écoles », arrivées en 2020 sur Parcoursup, voient leur nombre de places offertes augmenter jusqu’en 2025 : 7 000 places supplémentaires en IFSI et en EFTS, 11 000 places de plus dans les « écoles ».
 
@@ -261,7 +250,6 @@ Le graphique qui suit montre que l’offre en apprentissage a sans doute atteint
 [^2]: 2 En 2021, le DUT (diplôme universitaire de technologie) en 2 ans a été transformé en BUT (bachelor universitaire de technologie) en 3 ans.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Figure 1 : Évolution du nombre de places offertes sur Parcoursup entre 2018 et 2025 (en apprentissage et hors apprentissage)
 
@@ -278,7 +266,6 @@ Pour mesurer ce rythme et son évolution, on peut comparer au fil des années le
 [^3]: 3 Tous types de candidats ayant confirmé au moins un vœu en procédure principale.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 Figure 2 : Temps d’attente (en jours) des candidats admis sur Parcoursup pour recevoir la proposition qu’ils accepteront finalement
 
@@ -295,12 +282,10 @@ La lenteur de la première campagne de Parcoursup pendant l’été 2018 a provo
 [^4]: 4 Ces points d’étape ont été introduits en 2019 jusqu’en 2022, à quoi s’est ajoutée à partir de 2023 la hiérarchisation des vœux en attente.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 -une assistance humaine renforcée (envoi de SMS, appels téléphoniques) et des campagnes d’alerte sur les réseaux sociaux à l’approche des échéances ; - l’intégration de nouvelles formations dans Parcoursup et la systématisation d’une attestation de sortie pour les inscriptions hors Parcoursup. Toutes ces mesures visant à diminuer le nombre de vœux en attente et à fluidifier la procédure ont porté leurs fruits. Toutefois, pour améliorer encore l’efficacité, un travail approfondi s’est engagé sur l’accélération de l’appel par des techniques d’anticipation des démissions à partir de l’exploitation des statistiques des campagnes précédentes. Il s’agit d’un appui aux responsables de formation. Ce sont, en effet, les responsables de formation qui ont la responsabilité de définir l’appel. Calibrer l’appel n’est pas simple. Il faut appeler plus de candidats que le nombre prévu par la capacité d’accueil pour être certain de remplir à la hauteur de la capacité d’accueil. Mais il ne faut pas non plus courir le risque de dépasser cette capacité lors des admissions. Pour ce faire, il fallait donc un recul historique pour analyser le comportement des candidats et l’attractivité des formations. En effet, le « taux de pression » (rapport entre le nombre de candidats et la capacité) ne suffit pas pour prévoir le comportement des candidats. Par exemple, une formation de 100 places avec 900 candidats semble attractive. Mais si 10 % seulement de ces candidats acceptent les propositions de cette formation, alors 90 candidats seulement seront admis et 10 places resteront vacantes. Parmi les 900 candidats, certains auront en effet accepté une autre formation ou quitté Parcoursup avant d’avoir reçu une proposition, d’autres auront reçu une proposition mais en auront accepté une autre. Grâce au recul historique nécessaire, le ministère en charge de l’enseignement supérieur a développé des outils sécurisés permettant aux formations de calibrer leur appel de façon plus optimale (accélération sans risque de dépassement). Il s’agit des techniques de « surbooking » et de « l’appel par bloc », décrites dans l’encadré qui suit. Ces techniques donnent lieu à des enrichissements depuis 2020 et à des sessions de formations régulières avec les responsables de formation.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 La formation A a 100 places et 900 candidats, elle est autorisée, comme toutes les formations, à faire du « surbooking » avec un plafond de 20 %. Ceci signifie que, le premier jour, elle peut appeler 120 candidats plutôt que 100 et qu’elle continuera au fur et à mesure à appeler 20 % de candidats en plus des places disponibles. Il lui faudra cependant surveiller régulièrement les réponses des candidats, par sécurité. Dans cette même optique de sécurisation, des remises à zéro du surbooking sont régulièrement prévues en associant les responsables de formation. Si la formation le souhaite, elle peut même demander l’autorisation de pratiquer un surbooking à 50 % ; dans ce cas, elle appellera 150 candidats dès le premier jour. Pour les formations qui ne sont pas attractives et qui ne remplissent pas depuis plusieurs années, un « appel par bloc » est recommandé, dans la limite d’un plafond fixé par le ministère, de manière à éviter tout dépassement. Dans ce cas, il ne s’agit pas d’un pourcentage mais d’un nombre de candidats. La formation appellera par exemple 500 ou 600 candidats dès le premier jour. Dans des cas limités, elle peut même être autorisée à appeler tous les candidats dès le premier jour, même si le nombre de candidats est supérieur à la capacité. En 2025, pour accélérer l’appel et améliorer la qualité du recrutement en licences, un appel par bloc proposé par le ministère en charge de l’enseignement supérieur est mis en place par défaut dans l’appel de certaines licences non sélectives, sauf si le responsable de formation s’y oppose. Celui-ci peut également faire varier le niveau de l’appel.
 
@@ -315,7 +300,6 @@ En 2025 la hiérarchisation des vœux en attente a été avancée début juin. L
 [^5]: 5 D’autres raisons peuvent aussi expliquer ce problème, voir chapitre « Bacheliers professionnels ».
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ###### Continuer à réduire encore les délais d’attente
 
@@ -328,7 +312,6 @@ Le calibrage de l’appel est d’autant plus délicat que la capacité d’accu
 [^6]: 6 Les exceptions concernent une trentaine de formations (sur 14 000) qui ont toutes une capacité d’accueil inférieure à 10. 7 6e rapport du CESP mars 2024 chapitre 1, recommandation n°4.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 15 places et, comme expliqué précédemment, le calibrage de l’appel devient nettement plus difficile.8 Cette mesure participerait à réduire encore les délais d’attente.
 
@@ -345,7 +328,6 @@ Les chances d’accès à l’enseignement supérieur ou à certaines de ses for
 [^9]: 9 Voir notamment le 6ème rapport du Comité, recommandation 1.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 En ce qui concerne la procédure d’accès à l’enseignement supérieur, les quotas de boursiers10, institués par la loi orientation et réussite des étudiants (ORE), produisent leur effet de discrimination positive : en 2025, 17 000 néo-bacheliers boursiers ont été admis dans une formation pour laquelle ils n’auraient vraisemblablement pas eu de proposition en phase principale sans les quotas. Ces quotas ont été augmentés dès 2019 et sont maintenant supérieurs de 2 points au pourcentage de boursiers candidats dans les trois quarts des formations. Les formations très peu attractives sont exonérées car elles accepteront tous les candidats. Celles qui ont leur propre système d’accueil des boursiers (IEP de Paris par exemple) le sont également ainsi que les formations en apprentissage.
 
@@ -362,7 +344,6 @@ Hormis bien sûr les quotas de boursiers (voir plus haut), les remèdes sont don
 [^11]: 11 Pôle majeur d’enseignement supérieur : commune siège d’une université et quelques communes proches ainsi que d’autres communes dont l’offre est importante et diversifiée (par exemple Nancy, siège de l’Université de Lorraine, et Metz).
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 L’inégalité due à l’éloignement ne peut, quant à elle, être résolue en offrant partout tous les types de formations : la solution réside essentiellement dans une amélioration significative des transports, du logement et des aides destinées aux étudiants concernés avec un travail concerté entre État et collectivités locales, notamment les Régions.
 
@@ -377,7 +358,6 @@ Cet écart se reporte sur les admissions. L’Île-de-France détient d’ailleu
 Comme le Comité l’a souligné à plusieurs reprises, cette inégalité, qui concerne la plus grande région de France (20 % des néo-bacheliers), a des causes bien identifiées, qui tiennent en premier lieu au déséquilibre de l’offre de formation :
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 -insuffisance de formations professionnalisantes, et notamment déficit en BUT ; - prédominance de formations très attractives, ouvertes à toute la France, parmi les formations sélectives.
 
@@ -400,7 +380,6 @@ Par exemple :
 -une licence de droit très attractive a envoyé « régulièrement » des propositions aux bacheliers généraux (de 4 doublettes de spécialités) et avec plus de 14 de moyenne, « rarement » avec 12 de moyenne ; - dans une CPGE « Mathématiques Physique Sciences de l’Ingénieur » (MPSI), 9 élèves sur 10 admis avaient entre 16 et 20 de moyenne depuis 3 ans. On voit aussi que deux doublettes de spécialités seulement reçoivent des propositions ; - dans un BUT « Gestion de Entreprises et des Administrations » (GEA), plus de 80 % des admis « Sciences et technologies du management et de la gestion » (STMG) avaient au moins 13 de moyenne. Ces informations sont beaucoup moins complètes pour les formations à petite capacité (dont un bon nombre de BTS), car non représentatives, et surtout pour les formations en apprentissage, ce qui s’explique par la primauté du contrat.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Cette évolution de la plateforme depuis deux ans est précieuse pour les candidats car elle leur permet de se situer, mais elle a ses limites. En premier lieu, ce sont des informations sur les résultats des années passées et non pas sur les critères utilisés pour la procédure en cours. En second lieu, pour les formations sélectives, même si l’on peut obtenir le profil des candidats refusés dans les multiples tableaux des rapports de jury, aucune indication ne figure sur les critères simples utilisés pour ces refus. La note de cadrage de la Direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP) le demande pourtant expressément12. Une telle « transparence minimale » des critères de classement et surtout de refus tarde à venir ; le Comité renouvelle des recommandations sur ce sujet depuis huit ans.
 
@@ -421,12 +400,10 @@ L’idéal serait évidemment de disposer d’un suivi complet de la classe de s
 [^13]: 13 Voir le 7 e rapport du CESPM mars 2025, chapitre 3, recommandation n°10.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 En attendant la construction et l’analyse d’une cohorte de la seconde à bac+3, il serait possible de mieux outiller les lycées sur le devenir de leurs élèves. Ces indicateurs sont fortement demandés par les proviseurs et leurs syndicats et aussi par les universités. Il existe déjà une plateforme, ARCHIPEL, non publique mais accessible aux chefs d’établissement, qui permet au principal de collège de savoir où sont ses élèves de 3e un an et deux ans plus tard. C’est exactement le même type d’indicateur qu’il faudrait créer pour les lycées et pour les universités. Ainsi, le proviseur d’un lycée pourrait par exemple connaître le nombre de ses élèves de terminale inscrits en BUT l’année suivante (ou en formation sanitaire et sociale, ou en licence, etc.) et combien sont inscrits en 2e année de ces formations deux ans plus tard. L’information serait également précieuse pour les responsables de formation des universités. Ces indicateurs ne peuvent être générés que par les services compétents, c’est-à-dire les deux services statistiques des ministères en charge de l’éducation nationale et de l’enseignement supérieur, leur séparation ne simplifiant pas les choses. Des observatoires locaux se créent grâce aux PIA (voir chapitre Grand Est) mais ils ne disposent pas des moyens des services nationaux et, malgré les demandes réitérées des proviseurs, des universités et de régions académiques, ce sujet n’avance pas.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 ## _______ 2. Présentation de l’offre de formation sur Parcoursup et Mon Master
 
@@ -439,10 +416,9 @@ Le catalogue de l’offre de formation est la partie la plus visible des platefo
 Une différence majeure entre Parcoursup et Mon Master est le volume et la diversité des formations proposées : en 2025, Parcoursup présentait 25 827 formations réparties dans 6 415 établissements ; Mon Master en présentait 8 471 dans 115 établissements. Cette différence est due à la plus grande diversité de l’offre de formation au niveau post-bac par rapport au niveau master et au public plus nombreux et varié, mais aussi au cadrage des formations admissibles sur ces deux plateformes : Mon Master ne présente que les formations conduisant à un diplôme national de master, tandis que Parcoursup a pour vocation de présenter la quasi-totalité des formations post-bac, conduisant à des diplômes très divers, comme illustré dans la table ci-dessous indiquant le nombre de formations sur Parcoursup en 2025 classées par grandes catégories (pour celles comprenant au moins 100 formations) :
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 <!-- tableau id=p027-t127 pages=27 -->
-Tableau 1 : Les catégories de formation sur Parcoursup en 2025 (chiffres issus de la Carte des formations)
+- **Titre** : Tableau 1 : Les catégories de formation sur Parcoursup en 2025 (chiffres issus de la Carte des formations)
 
 | Catégorie de formation | Nombre de formations |
 | --- | --- |
@@ -470,7 +446,6 @@ Tableau 1 : Les catégories de formation sur Parcoursup en 2025 (chiffres issus 
 Parcoursup opère ainsi à très grande échelle (fort volume de formations, grande hétérogénéité de statuts et de filières), ce qui amplifie les enjeux d’ordonnancement, de visibilité, et d’équité d’accès à l’information.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 ##### 2.2. Moteur de recherche
 
@@ -491,7 +466,6 @@ Aucune des deux plateformes n’a mis en place de suivi de la navigation des ét
 [^14]: 14 Code Elasticsearch.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 ##### 2.3. Accès aux fiches de formations
 
@@ -506,7 +480,6 @@ Sur Parcoursup, une « fiche d’identité » de la formation présente les info
 Le dossier à fournir par le candidat et les modalités de candidature sont largement codifiés sur les deux plateformes et incluent état civil, informations sur la scolarité, relevés de notes, autres expériences, etc. Une différence majeure entre Parcoursup et Mon Master est que les informations sur la scolarité (relevés de notes, appréciations) sur Parcoursup sont renseignées par les établissements d’origine, lorsque les candidats étaient scolarisés l’année précédente dans le secondaire en France, ce qui représente environ les deux tiers des candidats ; sur Mon Master en revanche, les candidats mettent eux-mêmes ces informations sur la plateforme, comme le font sur Parcoursup les candidats étrangers, en reprise d’études ou en réorientation, ce qui empêche leur certification.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 Un projet en cours explore la possibilité d’interfacer Mon Master et Parcoursup avec les principaux progiciels de scolarité utilisés dans les universités (comme Apogée ou Pégase)15, ainsi qu’avec des informations issues des enquêtes mises en place pour le suivi des étudiants et le référentiel Statut Étudiant, afin de pouvoir récupérer des informations certifiées sur la scolarité et les résultats passés des étudiants. Cela concerne principalement Mon Master, mais également Parcoursup pour ce qui concerne les étudiants en réorientation. En plus du dossier commun, des pièces complémentaires peuvent être fournies à la demande des formations. Sur Parcoursup, cela se limite à une lettre de motivation (obligatoire jusqu’en 2024), que de fait, plus de 70 % des formations demandent. Sur Mon Master, les établissements peuvent demander des pièces additionnelles (codifiées par le ministère), des pièces complémentaires non codifiées (limitées à 2), ainsi que la réponse à des questions complémentaires, choisies par l’établissement – ces éléments peuvent parfois être redondants avec ce qui est demandé dans le dossier commun. Ces éléments additionnels sont indiqués clairement sur le descriptif de la formation. Par ailleurs, certaines formations présentes sur Parcoursup ou sur Mon Master peuvent inclure des modalités de candidature supplémentaires, telles que des examens oraux ou écrits, ces modalités étant également clairement indiquées.
 
@@ -521,7 +494,6 @@ Les critères d’examen des candidatures sont rappelés sur le descriptif des f
 [^15]: 15 Il serait utile d’étendre ce projet aux formations post-bac dans les lycées, dont beaucoup utilisent le système Pronote.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 ###### Recommandation
 
@@ -538,7 +510,6 @@ Mon Master, lui, n’offre pas de simulateur. Le Comité note que les données d
 En ce qui concerne les formations en apprentissage, les taux d’accès ne sont présentés ni sur Parcoursup ni sur Mon Master, du fait des difficultés à déterminer quels étudiants parmi les appelés dans une formation ont effectivement conclu un contrat d’apprentissage. Cela peut nuire fortement à une orientation éclairée des étudiants (cf. chapitre 5).
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 ###### Recommandation
 
@@ -557,7 +528,6 @@ Cet arrêté donne un tableau de compatibilité entre mentions de licence et mas
 [^17]: 17 Arrêté du 6 juillet 2017 fixant la liste des compatibilités des mentions du diplôme national de licence avec les mentions du diplôme national de master.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 ###### Recommandation
 
@@ -570,7 +540,6 @@ Les besoins de Parcoursup et de Mon Master en terme d’affichage de l’offre d
 Le Comité rappelle la dernière recommandation de son rapport 2024, qui appelait à l’établissement d’un dialogue régulier entre les équipes travaillant sur les plateformes Parcoursup et Mon Master, afin de bénéficier des retours d’expérience de chacune. Le Comité recommande également la mise en place de groupes de travail ou de services communs sur les sujets qui concernent naturellement les deux plateformes.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 ## ________ 3. La région Grand Est
 
@@ -591,7 +560,6 @@ Le niveau de vie médian (22 960 euros par an – INSEE19) est très proche du r
 [^19]: 19 INSEE, L’essentiel sur le Grand Est, octobre 2025.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 Pour l’ensemble de la région Grand Est, les taux de scolarisation des 18-24 ans (49 %), ainsi que la part de la population diplômée de l’enseignement supérieur (26 %), sont inférieurs à la moyenne nationale (respectivement 52 % et 31 %). C’est aussi une région où la part des étudiants issus d’une famille d’ouvriers (17 %) est la plus importante de France métropolitaine (France : 12 %)20.
 
@@ -606,7 +574,6 @@ Depuis 50 ans, la population totale du Grand Est est à peu près stable, cepend
 [^21]: 21 INSEE Analyses n°121 octobre 2020 : « La déprise démographique touche la moitié du territoire du Grand Est » ; « Le phénomène de déprise sera entendu… comme une diminution de population au cours d’une période couvrant au moins une génération, soit…près de 50 ans ».
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Figure 4 : Évolution de la population de 0 à 24 ans en France hexagonale et dans le Grand Est entre 1975 et 2026 (base 100 en 1975)
 
@@ -617,7 +584,6 @@ Si l’on regarde plus en détail la géographie du Grand Est, on voit que l’A
 Une telle baisse démographique, avec une offre de formation qui décroît moins vite, peut aussi expliquer les bons taux régionaux d’admission dans Parcoursup. Mais ces constats entraîneront inévitablement des conséquences sur l’offre de formation. Les décisions à prendre ne sont pas faciles : comment faire dans un territoire tel que la Meuse où le nombre de néo-bacheliers candidats à Parcoursup qui y résident risquent de diminuer fortement dans les années à venir ? Il est impossible d’y implanter plus de formations du supérieur qui seraient quasiment vides. La seule solution est de faciliter les déplacements et le logement.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 ##### 3.2. L’offre de formation et sa géographie
 
@@ -628,7 +594,6 @@ L’attractivité des 3 académies de la région, de celle de Strasbourg notamme
 [^22]: 22 STRATER Grand Est 2022. 23 Par exemple, IEP Paris, Centrale Supélec, ENSAM, ESTP...
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 Figure 5 : Les flux interacadémiques des néo-bacheliers candidats sur Parcoursup en 2024
 
@@ -643,21 +608,18 @@ Avec la même méthodologie25 que dans le rapport 2025 sur la région Nouvelle-A
 [^26]: 26 Pour rappel : Rapport 2025 du CESPM, p.92 et suivantes. - pôle majeur : pour les communes sièges d’université (avec la particularité de l’université de Lorraine implantée sur deux métropoles Nancy et Metz) - pôle local : pour les communes disposant uniquement de BTS et/ou de diplômes d’État « sanitaire et social » - - pôle intermédiaire : communes ni pôle majeur, ni pôle local mais disposant de formations supérieures.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 Figure 6 : Accessibilité aux pôles intermédiaires et majeurs d’enseignement supérieur
 
 Ce travail cartographique fait apparaître les territoires à enjeux qui cumulent les difficultés spécifiques liées à l’éloignement des opportunités de formation et d’emploi, à la distance aux équipements publics, à la mobilité contrainte qui accentue la déprise démographique.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 Ce travail de repérage apparaît comme une étape préalable indispensable à l’élaboration de toute réponse appropriée. Les cartes ci-dessus font bien apparaître la diagonale nord-sud qui traverse les départements les plus ruraux de Haute-Marne, de la Meuse, et des Vosges dans une moindre mesure. C’est bien le long de cette « diagonale des faibles densités » que l’on retrouve le pourcentage des jeunes les plus éloignés des pôles majeurs et intermédiaires d’enseignement supérieur : apparaît également nettement le « corridor Nancy-Strasbourg », « espace en déprise sans centralité et loin des influences urbaines »27.
 
 [^27]: 27 « Entre les influences urbaines de Strasbourg et de Nancy existe un corridor… Dans cet espace, la population a diminué de 21% entre 1968 et 2015… », dans INSEE Analyses, « La déprise démographique touche la moitié du territoire du Grand Est », n°121, octobre 2020.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 Figure 7 : Pourcentage de jeunes scolarisés de 15 à 17 ans en fonction de la distance (en minutes) à un pôle majeur et à un pôle intermédiaire.
 
@@ -666,7 +628,6 @@ Source : Données produites par Olivier Bouba-Olga et son équipe du pôle DATAR
 Aquitaine. Dans un département comme la Meuse où 60 % des jeunes sont à plus de 45 minutes d’un pôle intermédiaire d’enseignement supérieur et où n’est implanté aucun pôle d’enseignement supérieur, intermédiaire ou majeur, les néo-bacheliers sont certes peu nombreux (1 439 néo-bacheliers dont 1 057 qui résident à plus de 45 minutes d’un pôle majeur) mais ils n’ont pratiquement aucun accès aux études supérieures sans devoir quitter leur département.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 C’est ce que souligne la Cour des comptes dans son rapport public annuel en 2025 : « Ainsi, les cursus proposés sont limités à 10 domaines dans la Meuse… à 12 domaines en Haute-Marne et à 20 domaines dans les Vosges, principalement dans les filières professionnelles ou technologiques. Comparativement, les jeunes du département voisin de la Meurthe-et-Moselle peuvent accéder, grâce au pôle universitaire nancéien, à des formations dans 28 grands domaines, portées par les facultés de lettres, de sciences humaines, de droit-économie-sciences politiques, de gestion-management, de sciences, de médecine et de sciences des activités physiques et sportives (STAPS). Ils peuvent également suivre des cursus dans des écoles d’ingénieurs, des écoles de commerce, des Instituts universitaires de technologie (IUT) et des classes préparatoires aux grandes écoles (CPGE). Cette offre s’ajoute à celle de BTS des lycées et des centres de formation d’apprentis présents dans le département. »
 
@@ -679,7 +640,6 @@ Devant cette mobilité contrainte, des aides spécifiques ne pourraient-elles pa
 [^29]: 29 Recommandation de la Cour des comptes, rapport public annuel 2025 : « …renforcer le poids du critère d’éloignement géographique dans le calcul des bourses… ».
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 ###### Recommandation
 
@@ -696,7 +656,6 @@ L’université de Strasbourg (Unistra) a son siège à Strasbourg et plusieurs 
 L’université de Lorraine (UL) propose 11 661 places en licence et 6 572 en master (344 formations offertes) et se déploie aussi sur plusieurs campus : à Nancy, Metz, Bar-le-Duc, Épinal, Forbach, Longwy, Lunéville, Saint-Avold, Saint-Dié-des-Vosges, Sarreguemines et Thionville. Son offre de formation est pluridisciplinaire et complète, avec une dominante de cursus technologiques (8 IUT et 11 écoles d’ingénieurs). Son projet d’établissement 2024-2028 est construit autour des enjeux territoriaux de la Lorraine en étroit partenariat avec les collectivités territoriales.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 L’université de Reims Champagne-Ardenne (URCA) offre 5 804 places en licence et 2 245 en master (122 formations) et compte deux IUT et deux écoles d’ingénieurs. Elle a son siège à Reims et des campus à Troyes, Châlons-en-Champagne, Chaumont et Charleville-Mézières. Son territoire agricole et viticole est très différent de celui de la Lorraine et sa position géographique favorise moins les partenariats internationaux. À travers les différents entretiens menés par le comité avec les équipes universitaires, des questions identiques ont été soulevées :
 
@@ -713,7 +672,6 @@ L’université de Reims Champagne-Ardenne (URCA) offre 5 804 places en licence 
 [^33]: 33 Voir le rapport 2024 du CESP, p. 66 : « Parcoursup et le repérage des néo-bacheliers potentiellement fragiles. La question de l’efficacité du dispositif appelé « oui si »».
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 -Celle du stress occasionné par Parcoursup, nourri par la crainte médiatisée de « ne pas avoir de place » : or ce qui se passe en Île-de-France ne représente pas ce qui se passe dans le reste de la France. Dans les différents entretiens menés par le Comité est apparu le regret de voir la presse nationale relayer la pression de l’Île-de-France et l’accentuer par son traitement médiatique. Mais la pression n’existe pas objectivement avec la même intensité, ou sous la même forme, dans les autres académies. Par exemple en 2025, on retrouve en beaucoup plus forte proportion en Île-de-France que dans la région Grand Est des bacheliers professionnels restés sans proposition d’admission après Parcoursup. Dans le chapitre 1 de ce rapport le Comité a d’ailleurs émis une « alerte renouvelée concernant l’Île-de-France ».
 
@@ -724,7 +682,6 @@ De multiples actions se déploient sur tous les territoires grâce aux projets �
 [^34]: 34 Mise en œuvre du Plan Avenir à partir de l’année scolaire 2025-2026. Bulletin Officiel n°27 du 3 juillet 2025.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 AILES « Accompagnement à l’Intégration des Lycéens dans l’Enseignement Supérieur ». AILES est aussi un projet DTO, résultant d’un partenariat entre l’université de Reims Champagne-Ardenne, l’université de Lorraine, l’université technologique de Troyes (UTT35) et les rectorats des académies de Reims et Nancy-Metz. Le projet AILES présente les mêmes objectifs que NORIA : mieux informer les lycéens (dès la classe de seconde) et leurs familles, leur donner confiance et ambition, leur proposer des immersions, etc., avec un accent mis en priorité sur la formation des professionnels de l’orientation, notamment formations communes entre les professeurs du secondaire et du supérieur. Le pilotage des actions du projet prend lui aussi appui sur la création d’un Observatoire des parcours chargé de recenser les données relatives aux lycéens et aux étudiants propres à leurs parcours, à leurs environnements géographiques et à leurs ambitions. Cet outil d’aide au développement, au pilotage et à l’évaluation du projet permettra la mise en commun des données, la sélection et le suivi de cohortes afin d’analyser le devenir de chaque lycéen et de donner des clefs de compréhension aux différents acteurs de l’orientation pour mieux accompagner les élèves et les étudiants. Une nécessité et une même volonté qui se heurte aux difficultés de construire localement des observatoires des parcours
 
@@ -733,7 +690,6 @@ Les axes des projets AILES et NORIA témoignent de la même nécessité et du m�
 [^35]: 35 L’UTT est une école d’ingénieurs qui appartient au modèle original des « universités de technologie » françaises.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 La convergence et l’intérêt des actions déployées dans le cadre des DTO observés en région Grand Est par le Comité (comme dans les autres régions les années précédentes) donnent des pistes essentielles, et souvent similaires, pour développer des écosystèmes de l’orientation ancrés sur leur territoire : ces pistes méritent une diffusion plus large, sans attendre le bilan final des DTO à la fin des projets (2030-2031), en repérant les actions les plus efficaces – malgré les différences entre établissements et territoires – et mutualisant les outils (notamment numériques) qui fonctionnent.
 
@@ -750,7 +706,6 @@ Au regard des indices de position sociale (IPS36) des lycées généraux et tech
 [^36]: 36 L’indice de position sociale (IPS) d’un établissement scolaire est un indicateur calculé par la Direction de l’évaluation, de la prospective et de la performance (DEPP) qui résume les conditions socio-économiques et culturelles des familles des élèves accueillis dans l'établissement. L'IPS permet ainsi de rendre compte des disparités sociales existantes entre établissements.
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 Figure 8 : Distribution des lycées de six régions en fonction de l’IPS moyen de leurs élèves de série générale et technologique
 
@@ -761,12 +716,10 @@ Dans le Grand Est, les choix des néo-bacheliers se portent davantage qu’aille
 [^37]: 37 Rapport annuel de la Cour des comptes, 2025, p.203 et p.206.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 Source : Notes Flash SIES de 2019 à 2024 Lecture : En moyenne de 2019 à 2025, 8,4 % des néo bacheliers issus du Grand Est et candidats en phase principale ont été admis, 12,5 % ont reçu une proposition mais ont quitté la plateforme sans l’accepter, 4,2 % n’ont reçu aucune proposition. Cependant, comme le Comité l’a montré pour la Nouvelle-Aquitaine, la distance aux formations influe toujours significativement sur les choix des candidats, notamment pour les bacheliers professionnels, moins mobiles que les autres bacheliers. L’apprentissage joue aussi un rôle important dans la demande de formation des néo-bacheliers du Grand Est : c’est pourquoi le Comité a choisi cette année de porter une attention particulière au devenir des bacheliers professionnels dans le continuum bac-3/bac+3 et au développement de l’apprentissage post-bac.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 ## ________ 4. Les bacheliers professionnels : poursuite d’études ou insertion ?
 
@@ -787,7 +740,6 @@ Ce référentiel de compétences de chaque baccalauréat professionnel comprend 
 ###### 9. S’inspirer du contrôle en cours de formation du baccalauréat professionnel pour créer un contrôle continu standardisé des autres baccalauréats afin de disposer de notes harmonisées dans les dossiers Parcoursup.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 Qui sont les bacheliers professionnels ?
 
@@ -804,7 +756,6 @@ La population des bacheliers professionnels n’est pas homogène en raison de l
 [^38]: 38 Note d’information de la DEPP : NI 21-15 et NI 21-16.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 -les seconds suivent un parcours de préparation à la poursuite d’études supérieures de six semaines comprenant 25 heures de cours hebdomadaires et 5 heures de travail personnel : consolidation et renforcement disciplinaires et méthodologiques, développement de compétences psychosociales. De plus, le ministère a avancé les dates des épreuves terminales du baccalauréat professionnel de fin juin à mi-mai afin de libérer le mois de juin pour les PFMP.
 
@@ -815,7 +766,6 @@ L’un des défauts majeurs de cette mise en œuvre réside dans son uniformité
 Le Comité apprécie la décision du ministère de l’Éducation nationale de supprimer ce « parcours en Y » à la rentrée 2026. Dans l’avenir, il faudrait inciter les lycées professionnels à engager cet accompagnement des choix entre poursuite d’étude et insertion professionnelle tout au long du cursus de formation. Il convient également d’abandonner des mesures uniformes et de laisser les lycées professionnels et leurs partenaires (entreprises et BTS) décider des modalités de cet accompagnement en fonction des spécialités et des territoires.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 ##### 4.2. Les bacheliers professionnels et Parcoursup
 
@@ -834,7 +784,6 @@ Les résultats publiés annuellement par le SIES41 permettent de comparer le pou
 [^41]: 41 Note flash du SIES 2025 n°28.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 Figure 10 : Propositions et admissions en phase principale pour les néo-bacheliers 2025, en fonction de la série du baccalauréat
 
@@ -845,7 +794,6 @@ Source : Note Flash SIES Lecture : 61 % des néo bacheliers professionnels candi
 Grâce à un fichier commandé spécifiquement au SIES par le Comité, il nous est cependant possible de connaître le détail des vœux, propositions et admissions pour tous les néo-bacheliers candidats issus de la région Grand Est, quelle que soit la phase dans laquelle ils candidatent. Ces données sont certes partielles (une seule région) et ne peuvent pas résoudre le problème de la remontée des contrats, mais elles permettent du moins d’éclairer le devenir des bacheliers professionnels. Il convient de rappeler que le nombre d’admis en apprentissage (7 % des bacheliers professionnels) est sous-estimé et, en conséquence, le nombre total d’admis est supérieur à 39 %, sans que l’on puisse l’estimer.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 Figure 11 : Admissions des néo-bacheliers professionnels de la région Grand Est en 2024
 
@@ -862,7 +810,6 @@ Ces quotas destinés aux bacheliers professionnels sont parfois trop faibles en 
 [^42]: 42 Taux d’inscription immédiate des néo-bacheliers dans l’ensemble de l’enseignement supérieur, pourcentage parmi les néo-bacheliers entrants. Cet indicateur ne permet pas de comparer avec les indicateurs de Parcoursup car le champ des bacheliers est différent et surtout celui des formations d’enseignement supérieur car les formations hors Parcoursup sont prises en compte. Voir le 7e rapport du Comité.
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 Dans son 6e rapport, le Comité a recommandé de supprimer les « quotas » de bacheliers technologiques dans les BTS production mais deux ans plus tard, cette recommandation n’a pas été suivie d’effet. Il convient donc de la renouveler et de l’étendre à tous les BTS pour quatre raisons :
 
@@ -871,7 +818,6 @@ Dans son 6e rapport, le Comité a recommandé de supprimer les « quotas » de b
 Il ne s’agit pas pour autant de réserver les BTS aux seuls bacheliers professionnels, ni d’adopter une mesure uniforme comme celle des BUT. Il est possible, au contraire, de moduler les quotas en fonction de l’insertion professionnelle constatée respectivement à l’issue du baccalauréat professionnel et à l’issue du BTS. Par exemple, pour une famille de métiers où l’insertion est faible avec un baccalauréat professionnel et beaucoup plus forte avec un BTS, on pourrait définir un quota supérieur à 50 % (voir point 3 du présent chapitre). Il appartient ensuite à chaque recteur de région académique de moduler en fonction de la structure économique du bassin d’emploi.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 ###### Recommandation
 
@@ -888,7 +834,6 @@ En étudiant les lycées et les CFA de la région Grand Est qui ont des terminal
 Certes, il va falloir permettre aux élèves de devenir mobiles, condition nécessaire pour leur carrière, en particulier en cas de restructuration d’entreprise, mais si l’on veut faciliter la poursuite d’études immédiate des bacheliers professionnels, alors il faut rapprocher les BTS des lycées professionnels qui offrent des spécialités compatibles. Ceci permettrait de créer des échanges didactiques entre enseignants de lycées professionnels et de BTS et d’ouvrir les postes d’enseignants de BTS aux PLP qui connaissent mieux les bacheliers professionnels. Surtout, les lycées qui le font déjà sont insérés dans le tissu économique de leur territoire et ont des liens étroits avec les entreprises, ce qui facilite les stages des bacheliers professionnels et des BTS et l’apprentissage. Ce rapprochement suppose un changement de culture long et difficile mais, comme avec les quotas, il s’agit d’affirmer une priorité pour les jeunes les plus fragiles économiquement et socialement.
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 ###### Recommandation
 
@@ -901,7 +846,6 @@ Les auditions ont permis d’identifier les évolutions des lycées à l’égar
 Quand le lycée est bien inséré dans son tissu économique, les jeunes trouvent des contrats avec l’aide du lycée et il arrive même qu’ils fassent 5 ans d’apprentissage (3 de baccalauréat professionnel et 2 de BTS) dans la même entreprise. Toutefois, quand la demande existe du côté des jeunes et des entreprises, les lycées publics concernés sont confrontés à l’extrême lenteur du processus de création de sections supplémentaires. Ce manque de souplesse, dû à la complexité du pilotage de la carte des formations, est particulièrement dommageable pour les secteurs industriels des territoires qui tentent de retrouver de l’emploi. Enfin, les modalités de refus de candidatures des BTS des lycées et des CFA privés ne sont pas les mêmes. Un lycée public va refuser des candidats si la spécialité de bac pro n’est pas cohérente avec celle du BTS, mais surtout si le dossier scolaire mentionne un absentéisme important. Le CFA privé va s’en remettre davantage à l’entreprise en considérant que, si celle-ci accepte un contrat, alors on ne refuse pas le candidat.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 ##### 4.3. Et après le bac ? Réussite et insertion professionnelle.
 
@@ -930,7 +874,6 @@ Grâce au dispositif Inserjeunes46, il est possible de mesurer l’insertion dan
 [^46]: 46 Appariement des bases de données de scolarité (élèves relevant des ministères de l’éducation et de l’agriculture MEN, apprentis) et des bases de l’emploi (Déclarations Sociales Nominatives - DSN).
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 En 2023, 45 % des inscrits en terminales professionnelles étaient « sortants ». Parmi ces « sortants », 48 % étaient en emploi salarié en janvier 2024. En 2023, 54 % des inscrits en 2e année de BTS étaient « sortants ». Parmi ces sortants, 64 % étaient en emploi salarié en janvier 2024.
 
@@ -941,7 +884,6 @@ Source : Notes d’information DEPP Insertion professionnelle, MEN, Agriculture,
 Ces taux d’insertion des sortants 2023 à 6 mois sont variables en fonction de la modalité des études (lycéens ou étudiants vs apprentis), de l’obtention du diplôme et de la spécialité.
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 Le taux d’insertion des sortants diplômés est supérieur à celui des sortants non diplômés, mais dans une moindre mesure pour les BTS. Le taux d’insertion des sortants apprentis est nettement supérieur à celui des sortants élèves (ou étudiants). Figure 13 : Taux d’insertion des sortants de terminale professionnelle et de deuxième année de BTS en janvier 2024, six mois après la fin de l’année, en fonction de l’obtention du diplôme et du statut (élève/étudiant vs apprenti)
 
@@ -954,7 +896,6 @@ La vie professionnelle ne s’arrête pas six mois après la sortie. Parmi les s
 [^47]: 47 Niveau 3 : CAP ; Niveau 4 : Baccalauréat ; Niveau 5 : Bac + 2.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 En conclusion, pour réindustrialiser un pays, il faut une main-d’œuvre qualifiée. Étant donné les perspectives démographiques, c’est sur l’avenir des bacheliers professionnels qu’il faut compter et sur une formation continue performante. En effet, le nombre de bacheliers professionnels va augmenter dans les années qui viennent et le nombre de ceux qui suivent une formation industrielle ne diminue pas, contrairement aux bacheliers STI2D et STL, dont les effectifs ont diminué de 25 % depuis 2018.
 
@@ -965,7 +906,6 @@ L’ensemble de ces données permet une analyse fine des poursuites d’études 
 ###### 12. Donner une réalité à la formation tout au long de la vie en raisonnant en parcours et non pas seulement en orientation après le baccalauréat et en considérer qu’un parcours peut comprendre des allers-retours entre formation et emploi.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 ## ________ 5. L’apprentissage et l’enseignement supérieur
 
@@ -982,7 +922,6 @@ La loi du 5 septembre 2018 a transformé le système de l’apprentissage :
 Dans un paysage désormais concurrentiel et libéral, sans régulation administrative des régions, ni de fixation des capacités d’accueil, on a assisté à une augmentation très importante du nombre d’organismes de formation par apprentissage (OFA)/CFA et d’apprentis.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 Avant la réforme de 2018, tous niveaux confondus, il existait un peu moins de 1 000 CFA, 49 % des effectifs d’apprentis relevaient alors d’un établissement géré par un organisme privé, 27 % par une chambre (d’agriculture, de métiers, de commerce ou d’industrie), 16 % par des établissements d’enseignement (lycées, universités ou sections d’apprentissage). En 2023-202448, on recense 3 465 CFA (implantés sur 7 577 sites de formation), dont 90 % sont privés. Les 3 115 CFA privés accueillent désormais 83 % des effectifs d’apprentis (même pourcentage pour le supérieur), alors que c’était le cas d’un apprenti sur deux il y a 6 ans. La région Grand Est connaît la même évolution, de 39 200 apprentis accueillis dans 98 CFA en 2019 à désormais près de 72 000 apprentis formés dans 251 CFA implantés dans 648 sites de formation49, dont 88 % sont privés et accueillent près de 70 % des 71 600 apprentis de la région.
 
@@ -997,7 +936,6 @@ Tous les acteurs rencontrés confirment leur attachement à cette modalité de f
 [^51]: 51 Comme le note France compétences dans son document « La massification de l’apprentissage depuis 2018 : quels enseignements des études évaluatives ? », la dernière enquête formation-employeur (EFE) montre que « la moitié des entreprises employeuses d’apprentis déclarent ne pas avoir de contact avec leur organisme de formation d’apprentis (OFA) en dehors des phases initiale et finale » et que « des pédagogies de l’alternance variées et inégalement déployées » sont observées. Un récent rapport de recherche commandé par France compétences conclut que « ces constats conduisent les pouvoirs publics à se préoccuper de la qualité pédagogique des formations en alternance, alors même qu’ils disposent de peu de moyens et de repères pour s’en assurer ». France Compétences Note d’études n°12, janvier 2025. Et Laurent Veillard coord., Les situations intermédiaires dans les formations en alternance, France Compétences, mai 2024.
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 Ces observations partagées par le Comité conduisent à préconiser qu’une attention particulière soit portée sur la capacité des organismes porteurs de formations proposées sur les plateformes Parcoursup et Mon Master à assurer une formation en alternance respectant les critères pédagogiques liés aux contraintes et attendus d’une telle formation. Ce point sera abordé dans la suite tant à l’amont, pour le recensement des formations, qu’à l’aval, au niveau des contrôles. Bref aperçu du financement de l’apprentissage instauré par la loi de 2018
 
@@ -1014,7 +952,6 @@ Différentes mesures se succèdent depuis quelques années pour réduire le dés
 [^55]: 55 cf. dossier de presse sur la réforme du financement de l’apprentissage d’avril 2025 : https://travail-emploi.gouv.fr/reforme-du-financement-de-lapprentissage-dossier-de-presse
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 ###### Zoom sur les niveaux de prise en charge (NPEC)
 
@@ -1039,7 +976,6 @@ Les formations par apprentissage présentes sur la plateforme étaient au nombre
 [^58]: 58 Soit 264 763 places et 23 en moyenne par formation. Cf. Chapitre 1.
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 En 2025, les organismes publics sont majoritaires pour les préparations à des diplômes nationaux uniquement pour les BUT et les certificats de spécialisation (cf. Tableau n°2). Le BTS, qui représente 82 % des formations, est essentiellement proposé par des structures privées (48 % privé hors contrat, 24 % privé sous contrat). Les BUT sont sous-représentés dans cette offre alors même que la plupart d’entre eux sont organisés en apprentissage à partir de la 2e ou de la 3e année. L’information est donnée sur la plateforme dans la description de la formation mais un meilleur affichage devrait être envisagé afin qu’une recherche avec ce critère les fasse apparaître d’une manière ou d’une autre.
 
@@ -1048,7 +984,7 @@ En 2025, les organismes publics sont majoritaires pour les préparations à des 
 ###### 13. Rendre visibles, dans les recherches de formations par apprentissage sur Parcoursup celles qui ne l’organisent qu’à partir de la 2e ou 3e année en plus de celles qui commencent dès la première année.
 
 <!-- tableau id=p067-t338 pages=67 -->
-Tableau 2 : Répartition des diplômes et des certifications présentes sur Parcoursup en 2025
+- **Titre** : Tableau 2 : Répartition des diplômes et des certifications présentes sur Parcoursup en 2025
 
 | Diplômes préparés | Nombre de formations | Public | Privé sous contrat | Privé |
 | --- | --- | --- | --- | --- |
@@ -1061,16 +997,15 @@ Tableau 2 : Répartition des diplômes et des certifications présentes sur Parc
 | DCG | 100 | 3 % | 15 % | 82 % |
 | DEUST | 96 | 27 % | 51 % | 22 % |
 | Métiers du sport (JEPS) | 78 | 15 % | 19 % | 66 % |
-<!-- /tableau -->
 
-Source : site Parcoursup, consulté le 16/12/2025.
+- **Source** : site Parcoursup, consulté le 16/12/2025.
+<!-- /tableau -->
 
 La figure 14 illustre le déséquilibre considérable entre les places ouvertes pour les formations du secteur des services par rapport aux deux autres secteurs. Sur les 114 spécialités de BTS par apprentissage présentes sur la plateforme en 2025, les trois les plus nombreuses cumulent 30 % des formations et 39°% des places offertes et sont toutes dans le domaine des services59.
 
 [^59]: 59 Management commercial opérationnel, Négociation et digitalisation de la relation client et Gestion de la PME.
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 Figure 14 : Répartition des places offertes en BTS selon le secteur et caractère des organismes de formation de support
 
@@ -1093,7 +1028,6 @@ Le périmètre de Mon Master est actuellement restreint aux seules formations co
 [^63]: 63 Soit 21 370 places et 20 places en moyenne par formation. Opendata MonMaster 2024 et 2025.
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 La majorité de l’offre en apprentissage se concentre sur le secteur disciplinaire « Sciences de gestion » avec 46 % des places offertes en 2023 et 48 % en 2024. Le deuxième contributeur (« Informatique ») se situe à 8 %, suivi d’un autre secteur du domaine tertiaire à 6 % (« Droit, sciences économiques, AES »). Les sciences de gestion proposent 18 mentions et partagent leur capacité d’accueil entre l’apprentissage (58 %) et la voie scolaire (42 %). C’est un secteur porté essentiellement par les Instituts d’administration des entreprises (IAE), qui ont une longue tradition de formation en alternance. D’autres secteurs, de tailles plus réduites, partagent au même niveau leur capacité d’accueil : « Pluridisciplinaire droit », « Sciences économiques », « AES », « Technologie et sciences industrielles » et « Mathématiques appliquées et sciences sociales » dans une moindre mesure. Par ailleurs, 8 secteurs n’ont aucune offre en apprentissage et les autres (34) restent très en retrait. En 2024, l’introduction de la phase complémentaire a permis d’améliorer les taux de remplissage en apprentissage sans pour autant les saturer. En 2024, 16 801 apprentis ont été recrutés, soit 12 % des admis en master. Si on observe le secteur des sciences de gestion, on constate qu’à l’issue de la phase complémentaire en 2024, le taux de pression a augmenté en apprentissage, passant de 15 à 17 candidatures par place, et les taux de classement ont diminué alors que les taux de remplissage restent très en retrait de la voie hors apprentissage. Ce phénomène s’explique principalement par la difficulté d’obtenir un contrat en raison de la publication tardive des résultats du classement. L’évolution de la procédure en 2025, discutée infra, devra être observée à cette aune. Tableau 3 : Résultats des campagnes 2023 et 2024 pour le secteur « Sciences de gestion » par la voie hors apprentissage et par la voie apprentissage
 
@@ -1103,16 +1037,15 @@ La majorité de l’offre en apprentissage se concentre sur le secteur disciplin
 | Taux de pression | 18 | 15 | 23 | 17 |
 | Taux de classement | 23 % | 22 % | 20 % | 17 % |
 | Taux de remplissage | 83 % | 51 % | 92 % | 60 % |
-<!-- /tableau -->
 
-Source : Opendata MonMaster. De la nécessité d’une meilleure remontée des données d’admission sur les plateformes
+- **Source** : Opendata MonMaster. De la nécessité d’une meilleure remontée des données d’admission sur les plateformes
+<!-- /tableau -->
 
 La faiblesse des données publiques64 accessibles venant jusqu’à présent documenter les procédures et leur déroulement pour l’apprentissage rend difficile l’analyse de leur impact réel dans un domaine où deux lois majeures ont transformé les équilibres précédents au même moment. Cette faiblesse est liée à plusieurs causes. Que ce soit sur Parcoursup ou Mon Master, les admissions par la voie de l’apprentissage ne sont pas remontées systématiquement, soit parce que les CFA négligent la plateforme une fois le candidat recruté, soit parce que les signatures de contrat se font après sa fermeture65. Toutefois, les remontées pour Mon Master sont plus systématiques. Comme signalé dans le chapitre 1, la parution, en février 2026, d’une Note d’information du SIES décrivant le profil des candidats en apprentissage66, ainsi que de l’open data sur les formations en apprentissage de 2022 à 2025, apportent une meilleure connaissance sur les candidatures et les candidats mais pas sur les admissions pour les raisons indiquées ci-dessus.  L’open data de Mon Master comporte, quant à lui, certaines données concernant les apprentis mais l’accès à ces données est limité, tardif et partiel. Enfin, la DEPP fournit des données annuelles à partir des remontées du Système d’information sur les formations en apprentissage SIFA, mais avec plus de 2 années de décalage et sans lien avec les candidatures sur les plateformes d’accès. La mise à jour des données est rendue difficile du fait de la multiplicité et de la diversité des acteurs concernés mais reste une nécessité si l’on veut assurer un meilleur pilotage de l’ensemble du dispositif. On peut percevoir la difficulté à obtenir une vue exhaustive de la situation si on s’intéresse au tableau de bord de l’apprentissage, initiative lancée en interministériel67 qui ne recense que 30 % des apprentis trois ans après son lancement… Le Comité réitère ici la recommandation 4 énoncée au chapitre 2 pour que l’État lance une initiative dotée de moyens pour permettre une collecte de données fiables à partir des contrats d’apprentissage signés adaptée aux plateformes d’accès des CFA. Pour la session 2026 de Parcoursup68, une évolution majeure a été introduite, via un arrêté du 19 février 2025, qui prévoit l’engagement des organismes de formation référencés sur la plateforme Parcoursup à saisir les contrats d’apprentissage conclus entre le candidat et un employeur sur cette même plateforme, et qui met la vérification du respect de la charte à la charge de la DGESIP.
 
 [^64]: 64 Comme c’est le cas aussi pour les candidats en reprise d’études, qui représentent 13% des candidats en 2025.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 ##### 5.3. L’intégration de l’offre de formation par apprentissage sur Parcoursup et Mon Master et les contrôles
 
@@ -1131,7 +1064,6 @@ Les conditions d’intégration d’une formation sur la plateforme Parcoursup s
 [^69]: 69 https://services.dgesip.fr/fichiers/FICHE_CONDITIONS_OFSA_2026_VDEF.pdf.
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 Parcoursup et la troisième sur les engagements des établissements référencés et la vérification du respect de ces engagements. L’éligibilité Doivent être obligatoirement référencées sur la plateforme les formations portées par un établissement public ou par un établissement privé sous contrat ou EESPIG, ou par tout autre établissement privé s’il prépare à un diplôme national ou délivré au nom de l’État, sous réserve de la décision d’habilitation par l’État. Les préparations à un BTS entrent dans cette catégorie mais posent justement la question de leur habilitation par l’État. Le seul texte qui évoque la notion « d’habilitation » pour le ministère de l’Éducation nationale concerne la mise en œuvre du contrôle en cours de formation (CCF)70. Cette procédure très contraignante apparaît comme un bon indicateur de la qualité pédagogique de la formation. Certains CFA font cette demande d’habilitation, mais pas tous. Dans ce cas, ils inscrivent leurs candidats aux épreuves ponctuelles en fin de deuxième année. En revanche, le ministère de l’Agriculture dispose d’une circulaire de 201471, toujours active, qui rend nécessaire la démarche d’habilitation à la mise en œuvre du CCF pour tous les centres de formation. L’habilitation à former étant le seul moyen de s’assurer de la capacité d’un CFA à accompagner ses apprentis vers la réussite, l’absence d’obligation spécifique pour ce diplôme national conduit à des dysfonctionnements et des fraudes que le Comité a déjà signalées, comme le non-respect du référentiel de formation par exemple72. Le ministère de l’Éducation nationale a reconnu les limites de cette absence d’obligation d’habilitation préalable pour les préparations aux diplômes du CAP au BTS. Il a présenté un grand plan de lutte contre la fraude dans la formation professionnelle73 qui imposera aux CFA d’être habilités par le rectorat avant de mettre en œuvre une préparation au BTS. Les services des rectorats consultés ne semblent pas à ce jour connaître les modalités d’une telle procédure généralisée.
 
@@ -1150,7 +1082,6 @@ L’enregistrement Les demandes d’intégration de formations diplômantes sur 
 [^75]: 75 CARIF-OREF : Centres d'animation, de ressources et d'information sur la formation- Observatoire régional emploi-formation.
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 Finalement, pour Parcoursup, la problématique est double :
 
@@ -1167,7 +1098,6 @@ L’offre de formation sur Mon Master était collectée via l’outil Bac@SAS DN
 [^76]: 76 Décret n° 2021-792 du 22 juin 2021 relatif aux missions des CARIF-OREF et du réseau des CARIF-OREF https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043688656.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 ###### Recommandation
 
@@ -1184,7 +1114,6 @@ Qualiopi, un label nécessaire mais insuffisant L’ouverture d’un CFA et l’
 [^77]: 77 https://services.dgesip.fr/fichiers/FICHE_CONDITIONS_OFSA_2026_VDEF.pdf.
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 ou par une instance de labellisation reconnue par France compétences. Le référentiel national qualité Qualiopi est composé de 32 indicateurs répartis en 7 critères, parmi lesquels « accueil, suivi et évaluation du public78 » ou encore « qualification du personnel ». À noter que la loi dispense certains établissements de la certification externe pour Qualiopi79, dont les universités. Certaines choisissent malgré tout de se soumettre à cette évaluation externe et ainsi avoir un « vrai » Qualiopi, comme le demandent certains OPCO. L’obtention de ce label, et le travail en amont qu’il exige, permettent sans doute d’éviter que des prestataires de formation peu fiables se retrouvent sur le marché de l’apprentissage, mais ce n’est pas un gage absolu de qualité. Si le contrôle est réel, il porte avant tout sur des processus qui améliorent la structuration des CFA, sans garantir une bonne qualité pédagogique des formations dispensées ; de fait, certains CFA peuvent être certifiés tout en ayant un niveau pédagogique variable. Comme le souligne le rapport d’information n° 2458 de l’Assemblée nationale80, « La certification Qualiopi s’attache principalement à des garanties procédurales, dans un contexte où environ 40 000 organismes de formation sont certifiés Qualiopi. En revanche, Qualiopi comporte très peu d’éléments en lien avec la qualité pédagogique, et aucun élément relatif aux personnels ou au taux d’encadrement. De très nombreuses personnes auditionnées par les rapporteurs ont insisté sur le fait que Qualiopi atteste globalement des procédures mises en œuvre par l’organisme, mais non du contenu des formations dispensées ou des modalités pédagogiques ». De l’aveu même de responsables de CFA rencontrés, « il paraît assez facile d’obtenir le label, les certificateurs étant peu pointilleux ». Aussi, certains organismes de formation se dotent de mécanismes complémentaires, comme le recrutement d’un responsable de la qualité identifié, ou encore, pour les universités, la mise en œuvre d’une charte nationale pour la qualité de l’apprentissage de l’enseignement supérieur81.
 
@@ -1203,7 +1132,6 @@ Le ministère du Travail, dans la contribution écrite adressée aux rapporteuse
 [^82]: 82 Rapport de l’IGAS n°2023-024R/(IGÉSR n°22-23 181A, octobre 2023. https://igas.gouv.fr/sites/igas/files/202406/La%20qualit%C3%A9%20de%20la%20formation%20professionnelle.pdf.
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 effective des formations délivrées. Dans le cadre de son plan interministériel en faveur de la qualité des formations précitées, le Gouvernement envisage de nouveaux indicateurs pour Qualiopi qui renforceront notamment les exigences portant sur les CFA83. Dans ce contexte, la vérification de la qualité pédagogique des formations délivrées par la voie de l’apprentissage semble reposer principalement sur les contrôles prévus par le législateur. Des contrôles pédagogiques trop peu opérés L’article 24 de la loi de 2018 a installé, à compter du 1er janvier 2019, un contrôle pédagogique associant les corps d’inspection et des représentants désignés par les branches professionnelles et les chambres consulaires (cf Annexe 2). Les inspections pédagogiques sont effectives mais loin d’être systématiques. Elles n’ont pas lieu chaque année et souvent sur un échantillonnage ou à la suite d’un signalement, les formations de BTS comme les CFA privés récents étant les cibles privilégiées des programmes de contrôle annuels. De manière générale, la mission de contrôle a du mal à se mettre en place en raison du manque de personnel qui s’y consacre, tant du côté des partenaires que des corps d’inspection accaparés par de nombreuses missions prioritaires. Ainsi, 16 formations seulement sont contrôlées par an en Bretagne, et une soixantaine en Auvergne-Rhône-Alpes, comme en région Grand Est (cela fait donc 60 contrôles par an pour environ 2 000 formations par la voie de l’apprentissage…).
 
@@ -1214,7 +1142,6 @@ effective des formations délivrées. Dans le cadre de son plan interministérie
 [^84]: 84 Recommandation n°14 : « Encourager une montée en puissance du dispositif de contrôle pédagogique de l’apprentissage, en dégageant des moyens supplémentaires et en modifiant le cadre réglementaire pour permettre des sanctions en cas de défaillances avérées, notamment par l’interdiction au CFA de mention du diplôme concerné dans quelque communication et sous quelle forme que ce soit ou la suspension de l’habilitation de l’organisme lorsqu’elle existe ».
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 Même s’il faut, bien sûr, se préoccuper de la faiblesse des contrôles pédagogiques opérés sur les formations diplômantes de type BTS, du moins ceux-ci ont-ils le mérite d’exister et d’être effectifs, contrairement par exemple aux formations relevant de l’enseignement supérieur qui ne sont que très rarement contrôlées. Alors que notamment les diplômes nationaux proposés à l’apprentissage par les universités et les écoles d’ingénieurs font l’objet d’une évaluation par le Hcéres et d’un processus d’accréditation, rien ne paraît formalisé pour les autres formations post-bac proposées par les CFA. Cette lacune est d’autant plus grave que ces formations se sont très fortement développées depuis 2018 : en 2020, le nombre d’apprentis en écoles de commerce ou préparant une certification autre qu’un BTS, DUT/BUT, licence, master ou diplôme d’ingénieur était de 114 500, soit le tiers des apprentis en apprentissage post-bac (323 300) ; il est passé à 295 700, soit un peu plus de la moitié des apprentis en formation post-bac (576 300) en 202385.
 
@@ -1235,12 +1162,10 @@ Le calendrier de la procédure pour l’apprentissage est plus long et moins str
 [^86]: 86 Arrêté du 22 février 2024 relatif au calendrier 2024 de la procédure nationale de préinscription pour l’accès dans les formations initiales du premier cycle de l’enseignement supérieur : « Art. 2. – Par dérogation au 1o de l’article 1er, des vœux peuvent être formulés au-delà du 14 mars 2024 lorsqu’ils portent sur une formation dispensée par la voie de l’apprentissage. La date limite de dépôt des vœux est fixée par l’établissement qui dispense cette formation, dans la limite du 10 septembre 2024, à 23 h 59 (heure de Paris) ».
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 [^87]: 87 Instruction interministérielle DGEFP/MAAQ/DGESCO/DGESIP/DGER/DGAFP n°2025/10 du 15 juillet 2025. 88 https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051244863.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 déréférencement de tout ou partie des formations proposées sur Parcoursup par l’établissement concerné peut être décidé. Le CESPM se félicite de cette nouvelle règlementation et sera attentif à une mise en place effective de celle-ci.
 
@@ -1255,7 +1180,6 @@ Comme pour Parcoursup, le calendrier de recrutement de Mon Master pose problème
 [^90]: 90 Chiffres 2024 de l’opendata Parcoursup.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 ###### Recommandation
 
@@ -1268,7 +1192,6 @@ Le réseau des IAE a soulevé la question du conflit réglementaire entre format
 [^92]: 92 Permettre aux établissements d’enseignement supérieur de gérer la fongibilité entre les deux capacités d’accueil pour les formations de master offrant les deux modalités (apprentissage et statut étudiant), au cas où une modalité se retrouverait avec des places vacantes sans candidat, comme cela se fait pour Parcoursup.
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 ###### Une différence d’approche de l’articulation détention d’un contrat d’apprentissage/sélection entre Parcoursup et Mon Master
 
@@ -1279,7 +1202,6 @@ Le réseau des IAE a soulevé la question du conflit réglementaire entre format
 [^94]: 94 Décret no 2025-151 du 19 février 2025 Art. 4, alinéa 2 -A « L’établissement valide, via la plateforme, le document téléversé dès lors que celui-ci est conforme aux exigences pédagogiques de la formation et aux dispositions législatives et réglementaires. A défaut de décision prise par l’établissement dans le délai prévu par le calendrier mentionné au II de l’article D. 612-36-2, le document téléversé par le candidat est considéré comme validé par l’établissement ».
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 ## ________ 6. L’engouement pour les masters de droit et de psychologie
 
@@ -1304,7 +1226,6 @@ Droit et psychologie sont les deux secteurs de master qui débouchent essentiell
 [^97]: 97 « Activité ou ensemble d'activités professionnelles dont l'accès, l'exercice ou une des modalités d'exercice est subordonné directement ou indirectement, en vertu de dispositions législatives, réglementaires ou administratives, à la possession de qualifications professionnelles déterminées; l'utilisation d'un titre professionnel limitée par des
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 ###### Le processus de Bologne
 
@@ -1329,7 +1250,6 @@ dispositions législatives, réglementaires ou administratives aux détenteurs d
 [^102]: 102 Chiffres extraits de l’open data de l’enseignement supérieur.
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 ###### 6.2. Le droit
 
@@ -1370,7 +1290,6 @@ Avec plus de 20 000 diplômés de master par an, le secteur du droit met donc an
 [^108]: 108 À titre indicatif, en 2021-2022, l’enseignement primaire et secondaire français, public et privé sous contrat, comptait 892 300 enseignants, et en a recruté 21 028 sur concours externes (Panorama statistique des personnels de l'enseignement scolaire 2021-2022, septembre 2022, publication DEEP), ce qui représente 2,35 % des effectifs. Ce pourcentage correspond aussi à environ un quarante troisième des effectifs, 43 ans correspondant à la durée de cotisation pour une retraite à taux plein. En réalité, ce taux anticipe une baisse d’effectif, et les chiffres empiriques tournent souvent autour d’un taux de renouvellement de 4 %, compte tenu des carrières incomplètes, des départs et des fluctuations dans la pyramide des âges. 4 % est par exemple une moyennes des chiffres avancés dans la note d’information du SIES de janvier 2024 sur les départs en retraite des enseignants du supérieur
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 Il n’y a pas de formations privées conduisant aux professions réglementées, puisque celles-ci exigent un diplôme national. Néanmoins il existe des formations privées à l’ombre des universités les plus réputées dans le domaine, qui jouent sur des confusions de dénomination. Ces formations jouent aussi et surtout sur la confusion entre les grades et d’autres appellations, labels… comme entre master, mastère ou MBA109, et sur l’ignorance des exigences des professions réglementées. Leurs promesses, lorsqu’elles sont trompeuses, sont particulièrement dommageables pour les étudiants car le diplôme obtenu ne leur permet pas d’accéder à l’examen final ou d’exercer en pratique la profession qu’ils pensaient obtenir. La Conférence des doyens de droit conduit des transactions avec ces formations afin de les contraindre à de meilleures pratiques et le Gouvernement a présenté en juillet 2025 un « plan d’amélioration de la qualité de la formation professionnelle et de lutte contre la fraude »110 comportant une enquête sur les formations réglementées, notamment dans les secteurs de la santé et du droit.
 
@@ -1393,7 +1312,6 @@ L’offre de formation Les masters de droit remplissent leurs capacités d’acc
 [^112]: 112 Compte tenu des bifurcations vers la vie active ou d’autres poursuites d’études qu’un master à l’issue de la licence, ce taux de 75% est empiriquement satisfaisant, puisque l’ensemble des masters n’est pas saturé.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 En droit, la pression de la demande provient donc davantage de l’attractivité de la filière que du manque de places.
 
@@ -1430,7 +1348,6 @@ Commentaire : il y a en moyenne 38 places en master de droit pour 100 places en 
 [^115]: 115 Voir chapitre 2, recommandation 2.
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 Si l’on considère l’offre par mention, seules des mentions à très faible effectif remplissent à moins de 80 % (trois mentions remplissent à moins de 70 % pour un total de 44 places offertes, et trois mentions remplissent entre 70 et 80 % pour un total de 244 places offertes). En outre, le nombre de candidats par mention est à peu près proportionnel aux capacités d’accueil nationales de la mention (Figure 16), indice d’une bonne adéquation de la structure de l’offre par rapport à la demande. Parmi les mentions à fort effectif, on note une pression plus forte de la demande sur le droit notarial, le droit pénal et les sciences criminelles, ainsi que sur le droit privé plutôt que le droit public. 30 % des formations recrutent en phase complémentaire et seulement 6 % des candidats acceptés le sont en phase complémentaire.
 
@@ -1447,7 +1364,6 @@ Lecture : En axe horizontal la capacité d’accueil de l’ensemble des formati
 Le taux actuel autour de 95 % de remplissage est important, cependant les 5 % disponibles représentent 1 000 places. On peut donc recommander au tiers des formations qui participent à la phase complémentaire d’appeler davantage de candidats lors de la phase principale en anticipant les désistements à l’expérience naissante des années précédentes116 (premier point de la recommandation 21)117. Cependant il est tout aussi important de recruter mieux, c’est-à-dire selon des critères fiables, que de recruter plus. La charge de classement des milliers de candidatures que reçoivent certaines formations de droit peut être comparée à celle des « grandes » CPGE, à une différence près : en CPGE les dossiers sont formatés sur la base d’un programme national précis, les notes font l’objet d’une remontée informatique qui les garantit, où figurent les classements des candidats par discipline dans leur groupe de spécialité ou leur classe et les appréciations circonstanciées des professeurs. Les classements à partir de tels dossiers sont ainsi facilités et crédibilisés aux yeux des candidats. Une piste d’amélioration serait que les enseignants de droit conviennent entre eux de faire évoluer les dossiers de candidature à Mon Master dans le sens de la normalisation et de l’homogénéisation, selon des grilles se référant notamment au RNCP (deuxième point).
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 Certains établissements comme Paris 1 et Paris 2, et certaines mentions comme le droit privé, le droit des affaires ou le droit pénal ont à traiter des milliers de candidatures, vingt à cinquante fois plus nombreuses que le nombre de places. Le taux de réussite à l’École de la magistrature ou la proximité des grands cabinets sont parmi les traits liés aux professions visées qui peuvent expliquer cette concentration (voir annexe). Cependant c’est aussi sur l’ensemble du territoire que certaines formations sont confrontées à un tel afflux. Mon Master, en facilitant la multiplication des candidatures, a amplifié le phénomène. Pour le Comité, des règles dérogatoires comme la connaissance des préférences des candidats  lors de l’examen des dossiers (ce qui avait été demandé par certaines formations la première année et est maintenant explicitement interdit), ou l’autorisation de classer un nombre restreint de candidats, comme le souhaiteraient certains enseignants, ne sont pas envisageables car elles conduiraient par contagion à nier les principes de base de Mon Master, qui visent à un examen de tous les dossiers sans biais de stratégie de candidature118. Néanmoins d’autres évolutions sont à envisager, comme ajuster les capacités d’accueil afin d’atténuer les disparités territoriales illustrées par la figure 15, ou même éviter l’émiettement des candidatures au niveau des parcours, ce qui multiplie les examens des vœux et les classements pour de faibles capacités d’accueil, en considérant les parcours comme des options au sein d’une seule formation119.
 
@@ -1458,7 +1374,6 @@ Certains établissements comme Paris 1 et Paris 2, et certaines mentions comme l
 [^119]: 119 Cette piste de spécialisation au sein d’une même formation, à l’instar des écoles d’ingénieurs, est à explorer en évitant la réintroduction d’une sélection en M2.
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 ###### Recommandation
 
@@ -1483,7 +1398,6 @@ Pour exercer le métier de psychologue, dans les secteurs privé ou public, il e
 [^123]: 123 « Alors que la France comptait 38 128 psychologues en 2012, ils étaient 74 195 en 2023, soit une augmentation de près de 95 %. Cette hausse a concerné tous les modes d’exercice mais elle est plus marquée s’agissant des psychologues libéraux. ». https://www.assemblee-nationale.fr/dyn/17/rapports/cion-soc/l17b0714_rapport-information.
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 L’accès aux masters de psychologie, un goulet d’étranglement manquant d’alternatives Les masters de psychologie remplissent à 102 %, chacune des 9 mentions remplissant au-delà de ses capacités d’accueil, dès la phase principale pour 4 d’entre elles. Il y a en moyenne 28 candidatures par place, contre 13 pour l’ensemble des masters (Figure 18). A peine la moitié (49,4 % en 2025) des néo-licenciés en psychologie reçoivent une proposition d’affectation dans un de ces masters. Cette difficulté à intégrer un master pousse selon l’AEPU124 des étudiants en licence de psychologie à redoubler volontairement pour améliorer leurs notes. On note en outre une grande disparité des capacités d’accueil rapportées aux populations selon les régions (Figure 17). Figure 17 : Répartition géographique de l’offre de formation en licence et en master de psychologie
 
@@ -1500,7 +1414,6 @@ Commentaire : Il y a en moyenne 29 places en master de psychologie pour 100 plac
 [^124]: 124 Association des enseignants-chercheurs de psychologie d'université.
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 Figure 18 : Attractivité des différentes mentions de master de psychologie
 
@@ -1519,7 +1432,6 @@ Ces exigences se retrouvent dans l’obligation d’effectuer six mois de stages
 [^125]: 125 Ce sont en partie les mêmes. Comme en droit, les psychologues exercent souvent à la fois en libéral et à l’université.
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 Un mal-être des étudiants de licence de psychologie ?
 
@@ -1532,7 +1444,6 @@ En droit, les métiers dits paralégaux accessibles avec une licence sont reconn
 [^127]: 127 Enquête co-réalisée par la Plateforme de prévention de la santé mentale Taile, l’IESEG et IPSOS BVA, octobre 2025.
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 Le but est de faire sortir la psychologie d’une logique de silo (un master pour être psychologue ou rien) au profit d’un éventail d’offres de formation, porté par le développement de débouchés à bac+3 et de passerelles. Il importe aussi d’éclairer en amont les étudiants sur les cursus et les métiers liés à ce domaine dont les matières ne sont pas enseignées au lycée.
 
@@ -1555,7 +1466,6 @@ Le but est de faire sortir la psychologie d’une logique de silo (un master pou
 [^130]: 130 https://metiers.siep.be/metier/assistant-psychologie/
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 ## ________ 7. La « saisine du recteur ». Une procédure au bord de l’implosion
 
@@ -1576,7 +1486,6 @@ Précisons que ce « droit à la poursuite d’études » est réservé aux titu
 [^132]: 132 Une bonne part des juristes reste cependant assez critique, considérant que la sélection en fin de M1 leur permettait de mieux apprécier le niveau des étudiants et leur adaptation aux différentes spécialités proposées en M2. Pour eux, cinq semestres de licence sont tout à fait insuffisants pour vraiment apprécier le potentiel des étudiants. Ils accusent aussi la remontée de la sélection à l’entrée du master d’avoir provoqué un relâchement des efforts des étudiants, dont beaucoup ne viseraient plus en master que d’obtenir la moyenne pour passer en seconde année. In fine, cela se traduirait par une baisse de niveau constatée, selon eux, à la fois par les enseignants et les professionnels.
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 Précisons aussi que, sauf dans le cas d’une saisine pour motif de handicap ou maladie invalidante, sur laquelle nous reviendrons plus tard, le recteur a une obligation de moyens et non une obligation de résultats. Point qui n’est pas non plus toujours compris par les intéressés.
 
@@ -1591,7 +1500,6 @@ Précisons enfin que cette procédure dite de « saisine du recteur » n’a pas
 [^134]: 134 On trouvera une description détaillée de ces différentes procédures sur les sites ci-dessous. https://eurydice.eacea.ec.europa.eu/ https://eurydice.eacea.ec.europa.eu/fr/eurypedia/france/programmes-de-deuxieme-cycle (rapport par pays/France et rapports sur les autres pays européens). https://eurydice.eacea.ec.europa.eu/publications/validation-non-formal-and-informal-learning-higher-education-europe (rapport comparatif).
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 ##### 7.2. Une procédure inefficiente
 
@@ -1602,7 +1510,7 @@ Au niveau national, les saisines, au sens du nombre d’étudiants qui saisissen
 Master en 2023 puis de la phase complémentaire en 2024.
 
 <!-- tableau id=p095-t279 pages=95 -->
-Figure 19 : Évolution du nombre de saisines de 2017 à 2025
+- **Titre** : Figure 19 : Évolution du nombre de saisines de 2017 à 2025
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1610,15 +1518,14 @@ Figure 19 : Évolution du nombre de saisines de 2017 à 2025
 | Restées au stade de brouillons | 162 | 212 | 270 | 486 | 1 641 | 909 | 847 | 418 | 529 |
 | Abandonnées par les étudiants | 641 | 836 | 1 031 | 2 363 | 1 873 | 1 306 | 1 237 | 693 | 947 |
 | Recevables | 2 094 | 2 784 | 2 887 | 7 201 | 6 434 | 4 281 | 4 805 | 3 336 | 5 298 |
+
+- **Source** : DGESIP ; bureau des masters Toutes les disciplines sont cependant loin d’être concernées de la même façon. Au 31 octobre 2025, les saisines se concentrent ainsi sur deux secteurs – Droit, Économie, Gestion et Sciences Humaines et Sociales – et au sein de ces deux secteurs, sur trois disciplines : droit, gestion et psychologie.
 <!-- /tableau -->
 
-Sources : DGESIP ; bureau des masters Toutes les disciplines sont cependant loin d’être concernées de la même façon. Au 31 octobre 2025, les saisines se concentrent ainsi sur deux secteurs – Droit, Économie, Gestion et Sciences Humaines et Sociales – et au sein de ces deux secteurs, sur trois disciplines : droit, gestion et psychologie.
-
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 <!-- tableau id=p096-t102 pages=96 -->
-Figure 20 : Répartition des saisines par domaines et sous-domaines
+- **Titre** : Figure 20 : Répartition des saisines par domaines et sous-domaines
 
 | Domaine | Nombre de saisines (statuts « Vérifiée » et « Abandonnée ») |
 | --- | --- |
@@ -1646,12 +1553,11 @@ Figure 20 : Répartition des saisines par domaines et sous-domaines
 | Sciences de l'ingénieur | 59 |
 | Sciences de la vie et de la Terre, santé | 478 |
 | Sport | 83 |
+
+- **Source** : DGESIP ; bureau des masters Et au niveau régional, c’est l’Île-de-France (IDF) qui concentre le maximum de saisines, ce qui n’est pas surprenant compte tenu de la densité de l’enseignement supérieur dans cette région et de la présence d’universités et de filières parmi les plus attractives.
 <!-- /tableau -->
 
-Sources : DGESIP ; bureau des masters Et au niveau régional, c’est l’Île-de-France (IDF) qui concentre le maximum de saisines, ce qui n’est pas surprenant compte tenu de la densité de l’enseignement supérieur dans cette région et de la présence d’universités et de filières parmi les plus attractives.
-
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 ###### Figure 21 : Répartition des saisines par régions académiques
 
@@ -1666,7 +1572,6 @@ Le service est donc obligé de recruter des contractuels de février (ouverture 
 Outre la réponse aux courriels, qui suppose souvent précision et doigté, malgré une liste de formules toutes prêtes dans laquelle il est possible de puiser, la principale tâche des services rectoraux consiste à vérifier l’éligibilité des demandes de saisine, c’est-à-dire que les étudiants remplissent bien les conditions requises pour avoir droit à cette procédure : être titulaire d’un diplôme national de licence depuis moins de trois ans, n’avoir reçu aucune réponse positive et ne pas être en liste d’attente, avoir au moins effectué cinq candidatures, dans au moins deux masters différents et deux universités différentes, et dans des mentions compatibles avec la mention de licence obtenue… C’est ainsi qu’un tiers des saisines est écarté en Île-de-France (et même 42 % au niveau national), générant alors de nouveaux courriers d’information et autant de protestations…
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 Au fur et à mesure des validations, les services rectoraux envoient des demandes d’admission aux universités de leur région – et parfois au-delà135 – en ciblant les mentions disposant de places vacantes. Or, pour avoir une chance de pouvoir faire une, deux ou trois propositions aux étudiants, les services rectoraux multiplient les demandes aux universités. C’est ainsi qu’au niveau national, 5298 saisines reconnues comme recevables avaient généré 97 832 demandes d’admission aux établissements au 31/10/2025, dont 52 041 pour la seule Ile de France. À la saturation des équipes rectorales succède donc celle des vice-présidents aux formations, des référents saisine, quand il y en a, et des équipes enseignantes qui commencent à recevoir ces demandes à la mi-juillet, après avoir traité les milliers de dossiers de demande d’entrée en master de la phase principale et complémentaire, et en reçoivent encore en septembre et octobre. Pour un résultat dérisoire
 
@@ -1683,7 +1588,6 @@ Les chiffres parlent d’eux-mêmes : à la date du 31/10/2025, au niveau nation
 [^138]: 138 Article D. 6123631 du code de l’éducation, créé par le décret n° 2021752 du 11 juin 2021.
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 Le ministère a du mal à connaître le chiffre exact des réussites de ces saisines pour handicap, du fait du manque de visibilité sur les inscriptions administratives à proprement parler. En Île-de-France en tout cas, ce sont 17 étudiants qui n’ont finalement pas été inscrits par les établissements sur les 62 que le rectorat avait « affectés » d’office. Les difficultés des recteurs de région à obtenir une place en master pour ces étudiants en situation de handicap, qui ne représentent pourtant au national que 3,8 % des saisines éligibles et 3,5 % en Île-de-France, entrent alors en contradiction avec la volonté du législateur, comme cela a été récemment rappelé par le tribunal administratif de Paris139.
 
@@ -1702,7 +1606,6 @@ Une hypothèse souvent avancée pour expliquer la multiplication des saisines se
 [^140]: 140 Voir chapitre consacré à ce sujet dans ce même rapport.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 Le cas des masters de droit, également étudié dans ce rapport, montre aussi qu’il peut y avoir dans certains secteurs disciplinaires un nombre suffisant de places en master, en comparaison du nombre de diplômés de licence, mais une concentration de la demande sur quelques spécialités de masters, voire parcours, et sur quelques universités parisiennes. Ce qui appelle à une meilleure répartition de l’offre sur le territoire, en termes de masters mais aussi de spécialités et de parcours.
 
@@ -1723,15 +1626,14 @@ Précisons pour finir que la multiplication des saisines par 2,25 entre 2017 et 
 [^141]: 141 On voit la difficulté de promouvoir une insertion à bac+3 avec la première génération 2024 des diplômés de BUT qui ont majoritairement poursuivi leurs études.
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 <!-- tableau id=p101-t242 pages=101 -->
 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 | 2025-2026 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 185 144 | 191 770 | 197 162 | 193 111 | 210 803 | 211 600 | 207 605 |
-<!-- /tableau -->
 
-Sources : DGESIP ; bureau des masters
+- **Source** : DGESIP ; bureau des masters
+<!-- /tableau -->
 
 La seule explication plausible réside donc dans l’inscription dans le temps de cette procédure de saisine, qui a maintenant huit ans, et dans le fait que l’ouverture de la plateforme Mon Master en 2023 lui a donné une visibilité et une notoriété qu’elle n’avait pas à ses débuts.
 
@@ -1748,7 +1650,6 @@ La préconisation qui semble faire l’unanimité serait de rapprocher le foncti
 [^144]: 144 François Dubet et Marie Duru-Bellat, L'emprise scolaire : Quand trop d’école tue l’éducation, Paris, Sciences Po Les Presses, 2024, p. 225 et titre du chapitre 2.
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 ###### Recommandation
 
@@ -1763,7 +1664,6 @@ Pour atteindre cet objectif, plusieurs mesures techniques pourraient être adopt
 [^145]: 145 Ce que semblent déjà faire certains rectorats.
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 ###### Recommandation
 
@@ -1782,7 +1682,6 @@ Nous renouvelons de même notre recommandation sur la nécessité d’éviter de
 ###### 22. Passer de 15 vœux possibles au niveau des mentions à 20 au niveau des parcours (hors apprentissage) et limiter au maximum les places vacantes dans les masters à l’issue de la phase complémentaire grâce à une meilleure gestion des classements et des appels.
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 Il faudrait enfin tout faire pour accélérer le processus Mon Master, afin que la phase de saisine puisse démarrer plus tôt qu’aujourd’hui et qu’en conséquence, elle puisse aussi se terminer plus tôt.
 
@@ -1791,7 +1690,6 @@ Parmi les mesures techniques qui pourraient faire l’objet d’une concertation
 -l’harmonisation des délais de réponse entre les différentes phases de Mon Master afin de réduire les confusions des étudiants ; - une planification des clôtures des phases nationales évitant que les services rectoraux aient à répondre à trop de questions envoyées pendant le week-end, avec le risque de ne pas pouvoir traiter à temps les sollicitations pour les échéances fixées au lundi ; - la mise en place d’un courriel automatique de validation quand l’étudiant a classé et soumis ses vœux, afin de mettre fin aux réclamations pour « bug » informatique. Certains étudiants se plaignent en effet de ce que leurs vœux n’aient pas été enregistrés alors même qu’ils avaient parfaitement suivi la procédure.
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 #### ________
 
@@ -1850,7 +1748,6 @@ initiale et continue (DRAFPIC)
 formation professionnel initiale, continue et l’apprentissage Grand Est (DRAFPICA)
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 ###### Région académique Île-de-France
 
@@ -1915,7 +1812,6 @@ universitaire
 -Patrick DUGAND, proviseur, et son équipe pédagogique
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 ###### Lycée Nicole Mangin, Verdun
 
@@ -1974,7 +1870,6 @@ technologiques (DDFPT)
 -Nathalie DUBOIS, directrice juridique du groupe FNAC Darty
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 ###### Carif-Oref Grand Est et réseau interCarif
 
@@ -2039,7 +1934,6 @@ l’ONISEP, et son équipe
 -Fabienne VILLESEQUE DUBUS, directrice de l’IAE de Perpignan
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 ###### Réseau Univpro
 
@@ -2056,7 +1950,6 @@ l’Université de Bretagne Occidentale
 -Nicolas OGET, co-coordinateur du réseau
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 ##### ________
 
@@ -2144,15 +2037,12 @@ l’Université de Bretagne Occidentale
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 RGPD Règlement général de la protection des données SCNP Service à compétences nationales Parcoursup SIES Sous-direction des systèmes d’information et des études statistiques du MESR SIFA Système d’Information sur les formations par apprentissage SISE Système d’information sur le suivi des étudiants STAPS Sciences et techniques des activités physiques et sportives STI2D Baccalauréat technologique sciences et technologies de l’industrie et du développement durable STMG Baccalauréat technologique sciences et technologies du management et de la gestion TMM Trouver Mon Master UE Unité d’enseignement UL Université de Lorraine UFR Unité de formation et de recherche URSSAF Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales UTT Université technologique de Troyes VES Validation des études supérieures
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 ##### _____
 
@@ -2201,7 +2091,6 @@ La DEPP publie chaque année une note d’information s’appuyant sur les remon
 [^148]: 148 L’enquête SIFA répertorie les inscriptions par niveau de certification préparée, quelle que soit l’année d’inscription. Par exemple pour les masters, sont comptés ensemble les M1 et les M2, même si l’apprentissage ne se fait qu’en M2.
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
 
 700 000
 
@@ -2238,7 +2127,6 @@ Source : Note d’information de la DEPP 2025-25-44. Aux niveaux 7 et 8, ce sont
 [^150]: 150 « Autres » : certifications professionnelles, diplômes du CNAM, diplômes des grandes écoles, etc.
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
 
 Figure 25 : Évolution du nombre d’inscrits aux niveaux 7 et 8 entre 2017 et 2024.
 
@@ -2269,7 +2157,6 @@ Ingénieur Master Autres
 Source : Note d’information de la DEPP 2025-25-44
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 ### Annexe n°2
 
@@ -2278,7 +2165,6 @@ Source : Note d’information de la DEPP 2025-25-44
 relevant des ministères chargés de l’éducation nationale et de l’enseignement supérieur L’article 24 de la loi de 2018 (article L. 6211-2 du code du travail) a instauré, à compter du 1er janvier 2019, un contrôle pédagogique des formations par la voie de l’apprentissage. En application de l’article R. 6251-1 du code du travail, un arrêté de chaque ministère certificateur vient préciser les modalités d’organisation et de fonctionnement des missions de contrôle pédagogique pour les diplômes le concernant. Pour les formations relevant des ministères chargés de l’éducation nationale et de l’enseignement supérieur, un dispositif réglementaire complet a été édicté pour mettre en œuvre ce contrôle pédagogique. Les diplômes relevant de l’éducation nationale et de l’enseignement supérieur concernés par la mission de contrôle pédagogique des formations par apprentissage sont les certificats d’aptitude professionnelle (CAP), les baccalauréats professionnels (Bac Pro), les mentions complémentaires (MC), les brevets professionnels (BP), les brevets des métiers d’art (BMA), les brevets de technicien supérieur (BTS), le diplôme de comptabilité et gestion (DCG), le diplôme supérieur de comptabilité et gestion (DSCG), le diplôme des métiers d’art (DMA) et le diplôme national des métiers d’art et du design (DNMADE). Le décret n° 2018-1210 du 21 décembre 2018 fixe la composition des missions et la désignation de ses membres, définit les attributions des missions placées sous l’autorité des ministères certificateurs, ainsi que l’objet des contrôles, les modalités de saisine des missions et l’organisation générale des contrôles et leur suivi (articles R. 6251-1 à R. 6251-4 du code du travail). Ce décret procède également au remplacement, dans le code de l’éducation, du service académique de l’inspection de l’apprentissage (SAIA) par la mission de contrôle pédagogique des formations par apprentissage (article R. 241-22 du code de l’éducation) et inscrit celle-ci dans les missions des corps d’inspection (article R. 241-19 du code de l’éducation). L’arrêté du 25 avril 2019 fixant la création de la mission de contrôle pédagogique des formations par apprentissage vient préciser l’organisation générale de la mission et le rôle du coordonnateur pour les formations relevant des ministères chargés de l’éducation nationale et de l’enseignement supérieur. Enfin, la circulaire du 19 juin 2023 apporte des précisions sur l’ensemble du dispositif pour les formations conduisant aux diplômes de l’éducation nationale et à certains diplômes de l’enseignement supérieur par la voie de l’apprentissage. Ainsi, tous les inspecteurs de l’éducation nationale (IEN) relevant des spécialités de l’enseignement technique et de l’enseignement général et tous les inspecteurs d’académie-inspecteurs pédagogiques régionaux (IA-IPR) de l’académie sont membres de la mission de contrôle pédagogique des formations par apprentissage (MCPFA). Pour les formations relevant du ministère chargé de l’enseignement supérieur, hors BTS, des enseignants-chercheurs et enseignants de l’enseignement supérieur sont également membres de la mission, ainsi que des experts nommés par les branches professionnelles et par les chambres consulaires. La circulaire de 2023 a fort justement prévu que le contrôle puisse s’effectuer en l’absence de désignation de ces experts.
 
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
 
 ### Annexe n°3
 
@@ -2293,7 +2179,6 @@ Pour exercer le métier d’avocat en France, il faut avoir le CAPA (certificat 
 [^151]: 151 Commission nationale de l’examen d’accès au CRFPA, rapport sur les sessions 2023 et 2024, Conseil national des barreaux https://www.cnb.avocat.fr/.
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
 
 ###### Les magistrats
 
@@ -2314,7 +2199,6 @@ Les études de notaire ont connu plusieurs évolutions. La dernière en date est
 [^155]: 155 Il convient d’ajouter la voie interne, qui valorise l’expérience professionnelle, voie du certificat d’aptitude aux fonctions de notaire obtenu à la suite de l’examen du contrôle des connaissances techniques (ECCT).
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 -voie professionnelle : maîtrise de droit suivie d’un an d’'enseignement professionnel dans un centre de formation professionnelle notariale, puis deux ans de stage professionnels. Avec le LMD, le master de droit notarial a remplacé le cursus maîtrise-DESS, et depuis 2018 l’INFN assure en alternance les deux années de formation professionnelle. La sélectivité du cursus, qui se situait jadis au niveau du DESS, se situe maintenant à l’entrée en master. En effet l’obtention d’un master de droit notarial donne accès de droit à l’INFN, alors que les candidatures des étudiants ayant un master en droit d’une autre mention sont examinées par une commission nationale. Les titulaires d’un master de droit notarial représentent les deux tiers d’une promotion.
 

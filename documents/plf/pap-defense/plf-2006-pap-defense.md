@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -114,18 +113,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Défense -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Défense -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -138,12 +133,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Défense -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -181,12 +173,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Défense -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -227,7 +216,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 9 -->
 
 # Programme 144 :
 
@@ -235,16 +223,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -263,10 +248,8 @@ Autorisations d’engagement
 | Totaux |  | 569.633.640 | 1.086.918.253 | 115.478.144 | 21.935.500 | 1.793.965.537 | 285.600 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t529 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -287,14 +270,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -307,10 +287,8 @@ Autorisations d’engagement
 | Totaux | 574.944.378 | 631.236.453 | 129.646.717 | 128.877.595 | 1.464.705.143 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t372 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -325,12 +303,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -355,14 +330,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -391,7 +363,6 @@ Action n°06 (6,58%)
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 14 -->
 
 ### Présentation du programme
 
@@ -431,7 +402,6 @@ Le programme 144 comprend des entités très diverses. Le choix des objectifs po
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 15 -->
 
 ### Présentation des actions
 
@@ -481,7 +451,6 @@ La prospective des systèmes de forces regroupe les activités destinées à ide
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 16 -->
 
 L’évolution des différents moyens humains et techniques qui concourent à produire un effet opérationnel est examinée au sein d’ensembles fédérateurs et cohérents de capacités : les systèmes de forces. Cette approche, soucieuse d’efficacité et d’optimisation, privilégie l’aptitude des forces à opérer ensemble. Elle a pour objectif de rationaliser les efforts en matière d’équipements.
 
@@ -523,12 +492,9 @@ L’adhésion de nos partenaires à la démarche que la France entend promouvoir
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 17 -->
-
-###### Indicateur n° 1 : Taux de coopération européenne en matière de prospective
 
 <!-- tableau id=p017-t097 pages=17 -->
-Indicateur n° 1 : Taux de coopération européenne en matière de prospective
+- **Titre** : Indicateur n° 1 : Taux de coopération européenne en matière de prospective
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -575,7 +541,6 @@ Acteur et pilotage de la sous-action : la DPSD est le service dont dispose le mi
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 18 -->
 
 Son champ de compétences englobe, au-delà des forces armées et des établissements relevant du ministère de la défense, les entreprises titulaires de marchés intéressant la défense et les points et réseaux sensibles civils, placés sous l'autorité du ministère de la défense.
 
@@ -613,12 +578,9 @@ Les voies d'amélioration des performances de la DPSD passent par une optimisati
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 19 -->
-
-###### Indicateur n° 1 : Taux d’avis émis dans les délais prescrits
 
 <!-- tableau id=p019-t097 pages=19 -->
-Indicateur n° 1 : Taux d’avis émis dans les délais prescrits
+- **Titre** : Indicateur n° 1 : Taux d’avis émis dans les délais prescrits
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -641,10 +603,8 @@ Le "taux moyen de dépassement des délais d'émission des avis de sécurité" e
 
 ###### Service responsable de la synthèse des données : DPSD
 
-###### Indicateur n° 2 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
-
 <!-- tableau id=p019-t389 pages=19 -->
-Indicateur n° 2 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
+- **Titre** : Indicateur n° 2 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -669,7 +629,6 @@ Cet indicateur qui est en cours de développement permettra ainsi de mesurer l�
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 20 -->
 
 ##### Action n° 04 : Maintien des capacités technologiques et industrielles
 
@@ -707,12 +666,9 @@ L'indicateur est destiné à mesurer l'impact sur les capacités technologiques 
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 21 -->
-
-###### Indicateur n° 1 : Taux de progression des capacités technologiques
 
 <!-- tableau id=p021-t097 pages=21 -->
-Indicateur n° 1 : Taux de progression des capacités technologiques
+- **Titre** : Indicateur n° 1 : Taux de progression des capacités technologiques
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -743,10 +699,8 @@ Pour  veiller au maintien des capacités industrielles nécessaires à la défen
 
 Pour rendre compte de la performance liée au maintien des capacités industrielles, deux indicateurs restituent le rôle du ministère de la défense.
 
-###### Indicateur n° 1 : Performance de traitement des dossiers d’investissements étrangers en France
-
 <!-- tableau id=p021-t604 pages=21 -->
-Indicateur n° 1 : Performance de traitement des dossiers d’investissements étrangers en France
+- **Titre** : Indicateur n° 1 : Performance de traitement des dossiers d’investissements étrangers en France
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -759,7 +713,6 @@ En cas de non réponse dans les délais, il y a donc un risque que les intérêt
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 22 -->
 
 L’indicateur est calculé comme le ratio entre le nombre de dossiers traités dans les délais fixés et le nombre de dossiers instruits. Il est présenté comme un pourcentage.
 
@@ -797,10 +750,8 @@ Dans le cadre de cette mission, la DDI pilote des actions variées, en particuli
 
 Les exportations d’armement constituent à la fois l’un des leviers d’action de la politique internationale et un moyen de soutenir au plan économique la base industrielle et technologique de défense. Le soutien étatique à ces exportations est animé par la DDI en liaison avec les autres services de la DGA, les forces, voire d’autres ministères ou le SGDN. Pour cette raison, l’indicateur figure dans la catégorie d’efficacité socio-économique. Il détermine une cible visant à optimiser le rapport existant entre les prises de commandes d’armements à l’exportation et les moyens affectés à l’activité étatique de soutien.
 
-###### Indicateur n° 1 : Coût de la direction du développement international dans les contrats de vente à l’exportation
-
 <!-- tableau id=p022-t724 pages=22 -->
-Indicateur n° 1 : Coût de la direction du développement international dans les contrats de vente à l’exportation
+- **Titre** : Indicateur n° 1 : Coût de la direction du développement international dans les contrats de vente à l’exportation
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -809,7 +760,6 @@ Indicateur n° 1 : Coût de la direction du développement international dans le
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 23 -->
 
 L’indicateur permet au décideur de prendre en compte de façon non univoque, d’un côté, l’effet de levier des activités de soutien (pouvant justifier un résultat au dessus de la cible), et de l’autre, le souci d’économiser les moyens de l’État (tendant à un résultat en dessous de la cible).
 
@@ -861,7 +811,6 @@ Le contrôle des transferts des biens et des technologies est un enjeu essentiel
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 24 -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -873,10 +822,8 @@ Le choix de l'indicateur prend en compte le souci de bien correspondre au périm
 
 ###### Objectif n° 6 (du point de vue du citoyen) : Contribuer à l’autorisation et au contrôle des transferts des biens et technologies sensibles.
 
-###### Indicateur n° 1 : Délais de traitement des dossiers d’exportation de matériels de guerre rapportés au nombre de dossiers à traiter
-
 <!-- tableau id=p024-t395 pages=24 -->
-Indicateur n° 1 : Délais de traitement des dossiers d’exportation de matériels de guerre rapportés au nombre de dossiers à traiter
+- **Titre** : Indicateur n° 1 : Délais de traitement des dossiers d’exportation de matériels de guerre rapportés au nombre de dossiers à traiter
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -893,16 +840,13 @@ Dénominateur: nombre de dossiers dont l'avis a été formulé dans le mois.
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 25 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p025-t240 pages=25 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -927,12 +871,9 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 26 -->
-
-#### Emplois exprimés en ETPT et répartis par catégorie
 
 <!-- tableau id=p026-t125 pages=26 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales)** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -946,7 +887,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Volontaires |  |  |  | 73 | 73 |  | 0 |  | 1.417.260 |
 |  | Total |  |  | 9.356 | 9.381 |  | \+25 |  | 568.618.055 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** y compris prestations sociales et allocations diverses.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** y compris prestations sociales et allocations diverses.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -973,7 +914,6 @@ Les coûts moyens sont les suivants :
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 27 -->
 
 - volontaires : 21.804 €
 
@@ -1017,7 +957,6 @@ Le fonds de consolidation de la professionnalisation est doté d'une enveloppe d
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 28 -->
 
 Les crédits consacrés en 2006 au plan de reconnaissance professionnelle du personnel civil s’élèvent à 14,5 M€ auquel il convient d’ajouter 1 M€ au profit de la DGSE. Le montant arrêté s’inscrit dans la logique des plans obtenus aux budgets 2003, 2004 et 2005 pour des montants respectifs de 13 M€  (11 + 2 M€), 13,5 M€  (11,5 + 2 M€) et 12 M€  (11,3 + 0,7 M€). Les mesures prévues peuvent être détaillées en trois grandes catégories :
 
@@ -1069,7 +1008,6 @@ TSEF : Technicien supérieur d'études et de fabrications
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 29 -->
 
 ###### Répartition des emplois par catégorie
 
@@ -1117,14 +1055,13 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 51
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 30 -->
 
 ##### Éléments salariaux
 
 ###### Détail des mesures générales
 
 <!-- tableau id=p030-t171 pages=30 -->
-Les principales mesures générales affectant le programme se décomposent comme suit :
+- **Titre** : Les principales mesures générales affectant le programme se décomposent comme suit :
 
 | Mesures générales | + | Montant (en milliers d'euros) |
 | --- | --- | --- |
@@ -1147,7 +1084,7 @@ Les principales mesures générales affectant le programme se décomposent comme
 - Les mesures statutaires
 
 <!-- tableau id=p030-t534 pages=30 -->
-Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
+- **Titre** : Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
 
 | Mesures catégorielles relatives au statut | Montant (en milliers d’euros) |  | Montant (en milliers d’euros) |
 | --- | --- | --- | --- |
@@ -1157,12 +1094,11 @@ Les principales mesures catégorielles relatives aux statuts qui affectent le pr
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 31 -->
 
 - Les mesures indemnitaires
 
 <!-- tableau id=p031-t124 pages=31 -->
-Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit :
+- **Titre** : Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit :
 
 | Mesures catégorielles relatives au régime indemnitaire | Montant (en milliers d'euros) |  | Montant (en milliers d'euros) |
 | --- | --- | --- | --- |
@@ -1172,10 +1108,8 @@ Les principales mesures catégorielles relatives au régime indemnitaire qui aff
 | Total Général |  | 2 542 |  |
 <!-- /tableau -->
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p031-t521 pages=31 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -1197,7 +1131,6 @@ La DAS est composée de personnels civils et militaires mis à disposition par l
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 32 -->
 
 L'action n° 2 a pour but d'éclairer les choix nationaux qui vont permettre de définir l'outil de défense futur en contribuant à la construction européenne.
 
@@ -1229,14 +1162,13 @@ L'action sociale du ministère, répartie entre les titres II et III en fonction
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 33 -->
 
 ##### Coûts synthétiques transversaux
 
 ###### Mise en œuvre de la loi de programmation militaire
 
 <!-- tableau id=p033-t155 pages=33 -->
-Ce programme comprend les crédits suivants ouverts au titre de la loi de programmation militaire (LPM).
+- **Titre** : Ce programme comprend les crédits suivants ouverts au titre de la loi de programmation militaire (LPM).
 
 |  | Autorisation d'engagement › Titre 2 | Autorisation d'engagement › Titre 3 | Autorisation d'engagement › Titre 5 | Autorisation d'engagement › Titre 6 | Autorisation d'engagement › TOTAL | Crédits de paiement › Titre 2 | Crédits de paiement › Titre 3 | Crédits de paiement › Titre 5 | Crédits de paiement › Titre 6 | Crédits de paiement › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1252,10 +1184,8 @@ Ce programme comprend les crédits suivants ouverts au titre de la loi de progra
 
 ##### Action n° 01 : Analyse stratégique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p033-t415 pages=33 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1281,7 +1211,6 @@ Les études politico-militaire, économiques et sociales (EPMES) permettent d'an
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 34 -->
 
 Le programme 2005 des EPMES compte 162 études, auxquelles s’ajoutent des besoins en études ponctuelles, en fonction de la conjoncture géopolitique. Le besoin en crédits pour conduire cet objectif d'études est de 4,4 M€. En effet, le coût moyen d’une étude est d’environ 27 000 €. Ce montant est appelé à se maintenir pour 2006.
 
@@ -1289,10 +1218,8 @@ L’objectif pour 2006 est de continuer à répondre avec une bonne réactivité
 
 La commande des études contribue également à stimuler l’activité des instituts de recherche spécialisés dans les relations internationales et les études de défense.
 
-##### Coûts synthétiques
-
 <!-- tableau id=p034-t206 pages=34 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Type de prestation | Prévisions 2006 | Volume | Unité | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -1302,10 +1229,8 @@ Coûts synthétiques
 
 ##### Action n° 02 : Prospective des systèmes de forces
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p034-t353 pages=34 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1325,7 +1250,6 @@ Les crédits de fonctionnement de cette action couvrent les besoins des organism
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 35 -->
 
 Ces systèmes de forces sont au nombre de cinq :
 
@@ -1358,16 +1282,13 @@ Les crédits d'intervention de cette action couvrent les transferts opérés au 
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 36 -->
 
 Le financement de la part française du budget administratif de l'AED est déterminé par l'accord entre les gouvernements partenaires européens. Le budget administratif de l'AED est destiné à couvrir ses dépenses de fonctionnement dans le cadre des missions de prospection assurées par cet organisme.
 
 Une subvention est versée à la FRS pour des travaux de soutien à la démarche prospective de la défense qu'elle conduit.
 
-##### Coûts synthétiques
-
 <!-- tableau id=p036-t169 pages=36 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Type de prestation | Prévisions 2006 | Volume | Unité | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -1379,10 +1300,8 @@ Coûts synthétiques
 
 ##### Action n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p036-t332 pages=36 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1414,7 +1333,6 @@ Ce poste de dépense connaît en 2006 une progression de 2,3 % par rapport à la
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 37 -->
 
 Les crédits liés à l'activité comprennent les dépenses d'informatique et de télécommunication, de déplacement, de formation des personnels, de relations publiques et d'acquisition de petits matériels spécifiques au métier du renseignement.
 
@@ -1464,7 +1382,6 @@ Les crédits d'équipement couvrent l'acquisition de matériels opérationnels d
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 38 -->
 
 ###### Sous-action n° 3.2 : Renseignement de sécurité de défense
 
@@ -1490,10 +1407,8 @@ Dans le cadre de son activité, la DPSD a besoin de moderniser chaque année des
 
 ##### Coûts synthétiques
 
-###### Sous-action n° 3.1 : Renseignement extérieur
-
 <!-- tableau id=p038-t470 pages=38 -->
-Sous-action n° 3.1 : Renseignement extérieur
+- **Titre** : Sous-action n° 3.1 : Renseignement extérieur
 
 | Type de prestation | Prévisions 2006 | Volume | Unité | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -1514,12 +1429,9 @@ Sous-action n° 3.1 : Renseignement extérieur
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 39 -->
-
-###### Sous-action n° 3.2 : Renseignement de sécurité de défense
 
 <!-- tableau id=p039-t107 pages=39 -->
-Sous-action n° 3.2 : Renseignement de sécurité de défense
+- **Titre** : Sous-action n° 3.2 : Renseignement de sécurité de défense
 
 | Type de prestation | Prévisions 2006 | Volume | Unité | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -1535,10 +1447,8 @@ Sous-action n° 3.2 : Renseignement de sécurité de défense
 
 ##### Action n° 04 : Maintien des capacités technologiques et industrielles
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p039-t428 pages=39 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1562,7 +1472,6 @@ La D4S est une entité relevant de la Délégation générale pour l'armement (D
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 40 -->
 
 Les études amont du ministère de la défense sont des recherches et études, qui contribuent à constituer ou à garantir la base technologique et industrielle nécessaire à la réalisation des programmes d’armement.
 
@@ -1598,7 +1507,6 @@ Un effort particulier est fait en liaison avec le Secrétariat général de la d
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 41 -->
 
 - les recherches et innovations scientifiques : en vue d’accroître les synergies avec la recherche civile, le volume de travaux correspondant à des études en liaison avec des laboratoires civils ainsi qu’à des thèses, augmentera en 2006, sous le pilotage d’une nouvelle structure créée à la DGA, la Mission pour la recherche et l’innovation scientifique (MRIS).
 
@@ -1616,10 +1524,8 @@ La recherche fait partie intégrante de la formation dans les écoles d'ingénie
 
 Les écoles d'ingénieurs (l'École polytechnique, l'École supérieure de l'aéronautique et de l'espace (SUPAERO), l'École nationale supérieure de techniques avancées (ENSTA), l’École nationale supérieure d'ingénieurs de constructions aéronautiques (ENSICA), l'École supérieure  des ingénieurs des études et techniques d'armement (ENSIETA) bénéficient d'une subvention au titre notamment de leur effort de recherche, notamment pour les besoins de la défense. Cette contribution est fixée dans un contrat d'objectifs et de moyens, passé avec chacune d'elles. Elle s'élève à 109 238 902 € au titre de 2006.
 
-##### Coûts synthétiques
-
 <!-- tableau id=p041-t439 pages=41 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Type de prestation | Autorisations d'engagement 2006 | Crédits de paiement 2006 |
 | --- | --- | --- |
@@ -1631,10 +1537,8 @@ Coûts synthétiques
 
 ##### Action n° 05 : Soutien aux exportations
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p041-t619 pages=41 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1648,7 +1552,6 @@ La ventilation des effectifs figure dans la présentation des éléments transve
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 42 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1662,10 +1565,8 @@ La DDI est une entité relevant de la délégation générale pour l'armement (D
 
 Les frais de déplacement correspondent aux missions menées essentiellement à l'étranger par les personnels de la DDI pour la promotion des matériels d'armement français auprès des Etats étrangers ainsi que leur participation aux salons d'armement étrangers, nécessaire pour souligner les efforts déployés auprès des gouvernements étrangers.
 
-##### Coûts synthétiques
-
 <!-- tableau id=p042-t326 pages=42 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Type de prestation | Prévisions 2006 | Volume | Unité | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -1675,10 +1576,8 @@ Coûts synthétiques
 
 ##### Action n° 06 : Diplomatie de défense
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p042-t476 pages=42 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1702,7 +1601,6 @@ Les frais de déplacement des PPE représentent 0,45 M €.
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 43 -->
 
 Les frais de location et d'entretien des locaux des postes à l'étranger représentent 1,45 M€.
 
@@ -1723,10 +1621,8 @@ Ces crédits correspondent à l'aide versée au gouvernement de la République d
 | Fonctionnement de l'UEO (Part française) |  | 0,56 |  |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p043-t415 pages=43 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1734,23 +1630,19 @@ Ces crédits correspondent à l'aide versée au gouvernement de la République d
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |
 |  | Total pour le programme |  | n.d.** | 1.642.974.537 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 44 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p044-t246 pages=44 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | Autorisations d’engagement | LFI › Autorisations d’engagement | 2005 | Crédits de paiement | PLF › Autorisations d’engagement | 2006 | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1765,10 +1657,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | * dont | Institut Saint-Louis, organismes d’études |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p044-t526 pages=44 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1783,12 +1673,9 @@ Sur la période 2004-2006, la diminution du nombre de personnels « mis à dispo
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 45 -->
-
-#### Tableau des emplois des opérateurs – année 2004
 
 <!-- tableau id=p045-t099 pages=45 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -1803,7 +1690,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 46 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1867,12 +1753,9 @@ Diplomatie de défense
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
-<!-- pied-page: 47 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p047-t136 pages=47 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1924,7 +1807,6 @@ La contribution de ce programme est calculée selon les modalités précisées d
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 49 -->
 
 # Programme 178 :
 
@@ -1932,16 +1814,13 @@ La contribution de ce programme est calculée selon les modalités précisées d
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 50 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p050-t244 pages=50-51 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2003,12 +1882,9 @@ Autorisations d’engagement
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 51 -->
-
-#### Crédits de paiement
 
 <!-- tableau id=p051-t598 pages=51-53 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2070,18 +1946,14 @@ Crédits de paiement
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 53 -->
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 54 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p054-t174 pages=54 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2095,10 +1967,8 @@ Autorisations d’engagement
 | Totaux |  | 15.806.949.128 | 5.486.587.466 | 478.197.825 | 2.931.100 | 21.774.665.519 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p054-t386 pages=54 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2114,12 +1984,9 @@ Crédits de paiement
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 55 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p055-t131 pages=55 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,14 +2012,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 56 -->
 
 #### Évaluation des dépenses fiscales2
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p056-t180 pages=56 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p056-t180 pages=56 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -2164,14 +2029,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 57 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p057-t222 pages=57 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2203,7 +2065,6 @@ Action n°07 (0,00%)
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 58 -->
 
 ### Présentation du programme
 
@@ -2257,7 +2118,6 @@ En outre, la structuration en BOP d'armée offre, dans le domaine technique, des
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 59 -->
 
 -limitation du nombre d'interlocuteurs du CEMA, permettant d'optimiser le pilotage du programme ;
 
@@ -2309,7 +2169,6 @@ Cette action se décline en six sous actions :
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 60 -->
 
 -« Système d'information et de communication ». Cette sous-action concerne la DIRISI. Elle participe au traitement et à l'acheminement des informations nécessaires au fonctionnement de l'ensemble du ministère et, en toutes circonstances, au commandement et au soutien des opérations, conjointement et en cohérence avec les moyens projetables mis en œuvre par les armées. Cette direction est chargée de fournir des services communs au meilleur rapport coût/efficacité. Pour cela, la DIRISI assure la direction, l'exploitation et le soutien des systèmes qui lui sont confiés, en métropole et outre-mer, tout en contribuant par ailleurs à leurs évolutions qui sont en partie traitées comme opérations d'armement (programme 146). Créé en 2004, ce service interarmées participe à la stratégie ministérielle de réforme et rassemblera, d'ici à 2008, les organismes
 
@@ -2357,7 +2216,6 @@ Ces sous-actions comprennent les moyens permettant à chaque groupe de forces d�
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 61 -->
 
 La fonction « ressources humaines » vise à la satisfaction quantitative et qualitative des besoins en personnel. Elle correspond à deux sous-actions « Formation du personnel - forces terrestres» et « Gestion, recrutement, fidélisation et reconversion des ressources humaines-forces terrestres» qui constituent les deux piliers de la politique des ressources humaines. Premier recruteur des armées en volume (14 500 militaires en 2004) pour des niveaux de qualification initiale allant du CAP à Bac+5, l’armée de terre est aussi un manager de carrières qui forme son personnel sur 400 métiers différents, les gère, les apprécie et les réinsère à la fin de leurs contrats d’engagement.
 
@@ -2399,7 +2257,6 @@ Dans ce but, la marine met en œuvre un dispositif de surveillance et d’interv
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 62 -->
 
 Ce dispositif s’articule autour de trois axes :
 
@@ -2443,7 +2300,6 @@ Cette action regroupe la majeure partie des forces de l’armée de l’air ains
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 63 -->
 
 Le chef d’état-major de l’armée de l’air est responsable, devant le chef d’état-major des armées, de l’aptitude des forces aériennes à la réalisation des contrats opérationnels assignés y compris l'accomplissement des missions de service public qui lui incombent. Il conduit et organise les actions permettant de procurer aux forces aériennes les ressources humaines dont elles ont besoin, le soutien qu’elles requièrent et l’entraînement nécessaire pour pouvoir être engagées.
 
@@ -2487,7 +2343,6 @@ Le service de santé des armées (SSA) bénéficie, au titre de son activité ho
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 64 -->
 
 ###### Présentation des sous-actions
 
@@ -2541,7 +2396,6 @@ L’objectif est de parvenir à une budgétisation achevée en 2007. D’ici là
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 65 -->
 
 ##### Action n° 07 : Surcoûts liés aux opérations intérieures
 
@@ -2562,7 +2416,7 @@ A l’instar de l’action précédente, cette action n’a pas de contenu physi
 ##### Objectifs et indicateurs
 
 <!-- tableau id=p065-t379 pages=65 -->
-La stratégie du programme s’articule selon trois axes prioritaires portant les huit objectifs stratégiques du programme.
+- **Titre** : La stratégie du programme s’articule selon trois axes prioritaires portant les huit objectifs stratégiques du programme.
 
 | Axes stratégiques | Objectifs stratégiques |
 | --- | --- |
@@ -2583,12 +2437,9 @@ Il s'agit de satisfaire, dans une dimension politique et stratégique, aux oblig
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 66 -->
-
-###### Indicateur n° 1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier
 
 <!-- tableau id=p066-t107 pages=66 -->
-Indicateur n° 1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier
+- **Titre** : Indicateur n° 1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2613,10 +2464,8 @@ En ce qui concerne le deuxième sous-indicateur, la proportion de personnel qu�
 
 En ce qui concerne le troisième sous-indicateur, les valeurs seront renseignées dès que seront connus les critères de certification de l'UE.
 
-###### Indicateur n° 2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers
-
 <!-- tableau id=p066-t571 pages=66 -->
-Indicateur n° 2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers
+- **Titre** : Indicateur n° 2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2633,7 +2482,6 @@ Le niveau de certification se mesure par le ratio: "critères satisfaits/somme d
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 67 -->
 
 ###### Précisions méthodologiques :
 
@@ -2651,10 +2499,8 @@ Les indicateurs liés à la tenue de la posture de dissuasion sont classifiés.
 
 La projection des forces et l’action extérieure ont structuré la conception du modèle d’armée avec des objectifs globaux traduits dans la loi de programmation militaire 2003-2008. Les travaux sur une formulation plus précise des contrats opérationnels associés à ces objectifs, pour chacune des armées et des services interarmées (santé et essences), sont disponibles à l’été 2005.
 
-###### Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière d’intervention extérieure
-
 <!-- tableau id=p067-t384 pages=67 -->
-Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière d’intervention extérieure
+- **Titre** : Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière d’intervention extérieure
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2677,7 +2523,6 @@ La performance recherchée par l’armée de terre consiste, tout en assurant la
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 68 -->
 
 L’indicateur traduit les taux de satisfaction du contrat opérationnel de l’armée de terre. La mesure porte sur le volume des forces jugées disponibles, c’est-à-dire des forces disposant des hommes, des compétences et des équipements nécessaires, et ayant fait l’objet d’un entraînement et d’une évaluation. Cet indicateur est en particulier fortement dépendant du niveau d’entraînement des unités et de la disponibilité technique des matériels.
 
@@ -2693,10 +2538,8 @@ Pour chacune des lignes du tableau, la mesure porte sur le ratio des forces réa
 
 Le résultat présenté est une moyenne sur l’année qui permet de traduire le fait que les formations ne sont pas abonnées à un aspect particulier des capacités présentées mais y contribuent à tour de rôle selon un cycle de préparation et d’engagement opérationnel.
 
-###### Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
-
 <!-- tableau id=p068-t361 pages=68 -->
-Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
+- **Titre** : Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2728,12 +2571,9 @@ Pour le groupe aéronaval, ce résultat est pondéré par le taux de disponibili
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 69 -->
-
-###### Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure
 
 <!-- tableau id=p069-t097 pages=69 -->
-Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure
+- **Titre** : Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2764,10 +2604,8 @@ Un objectif seuil de disponibilité technique des aéronefs permet d'assurer les
 
 - Soutien : 15 avions des flottes C135, E3-F, C160 G.
 
-###### Indicateur n° 4 : Niveau de réalisation, par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels
-
 <!-- tableau id=p069-t540 pages=69 -->
-Indicateur n° 4 : Niveau de réalisation, par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels
+- **Titre** : Indicateur n° 4 : Niveau de réalisation, par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2781,7 +2619,6 @@ L’indicateur donne l’état des possibilités de projection du SSA en évalua
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 70 -->
 
 ###### Précisions méthodologiques :
 
@@ -2799,10 +2636,8 @@ L’indicateur (données issues d’une base d’information actuellement en cou
 
 La protection sur le territoire et dans les approches aéromaritimes concerne la participation des armées aux deux fonctions stratégiques majeures que sont la prévention et la protection. Elle intègre la participation, permanente ou occasionnelle, des armées à des missions de sécurité intérieure et de service public.
 
-###### Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière de protection
-
 <!-- tableau id=p070-t328 pages=70 -->
-Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière de protection
+- **Titre** : Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière de protection
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2826,12 +2661,9 @@ Pour rendre plus lisible la réalité recouverte par ces indicateurs, les taux d
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 71 -->
-
-###### Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer
 
 <!-- tableau id=p071-t107 pages=71 -->
-Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer
+- **Titre** : Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2855,10 +2687,8 @@ L’indicateur associé à la réalisation du contrat opérationnel, exprimé en
 
 Celui lié à la surveillance est un taux de présence qui donne le nombre de bâtiments en mer à tout instant dans les ZEE françaises (et en Méditerranée où il n’y a pas de ZEE délimitée). La valeur de cet objectif, déterminée par des données peu nombreuses à partir d'un outil informatique en cours de mise au point, est susceptible d'évoluer.
 
-###### Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
-
 <!-- tableau id=p071-t432 pages=71 -->
-Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
+- **Titre** : Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2885,7 +2715,6 @@ Près de 70 % des effectifs du ministère sont au sein du programme « Préparat
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 72 -->
 
 L’objectif est d’améliorer la performance des chaînes ressources humaines du programme et de vérifier que les efforts entrepris ne pénalisent pas les unités opérationnelles.
 
@@ -2893,10 +2722,8 @@ Il s’agit en particulier d’améliorer l’efficience du processus de recrute
 
 En prévision du PAP 2007, un indicateur mesurant le taux de personnes projetables sur un théâtre d'opérations est étudié.
 
-###### Indicateur n° 1 : Effort de reconversion
-
 <!-- tableau id=p072-t186 pages=72 -->
-Indicateur n° 1 : Effort de reconversion
+- **Titre** : Indicateur n° 1 : Effort de reconversion
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2926,7 +2753,6 @@ Le coût global de la reconversion a diminué en 2004, essentiellement afin de l
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 73 -->
 
 Le taux de reclassement des militaires à l’issue de leur parcours de reconversion se maintient.
 
@@ -2946,10 +2772,8 @@ Il est rapporté au nombre de personnel ayant-droit qui a sollicité une aide à
 
 Pour la marine, compte tenu des données disponibles, la part des militaires ayant bénéficié d'une aide à la reconversion représente le nombre de congés de reconversion accordés, rapporté au nombre d'ayant droit ayant quitté le service.
 
-###### Indicateur n° 2 : Coût annuel de recrutement par personnel ayant été recruté
-
 <!-- tableau id=p073-t327 pages=73 -->
-Indicateur n° 2 : Coût annuel de recrutement par personnel ayant été recruté
+- **Titre** : Indicateur n° 2 : Coût annuel de recrutement par personnel ayant été recruté
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2975,12 +2799,9 @@ Cet indicateur, déjà disponible dans le tableau de bord RH du ministre, permet
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 74 -->
-
-###### Indicateur n° 3 : Taux de fidélisation du personnel militaire
 
 <!-- tableau id=p074-t097 pages=74 -->
-Indicateur n° 3 : Taux de fidélisation du personnel militaire
+- **Titre** : Indicateur n° 3 : Taux de fidélisation du personnel militaire
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3005,10 +2826,8 @@ L'indicateur mesure la part de la population totale militaire que soit l'adminis
 
 Les objectifs de préparation opérationnelle ont étés fixés par le CEMA et traduits dans la loi de programmation militaire 2003-2008. Elle fixe à chaque armée des normes quantitatives annuelles de préparation opérationnelles et en prévoit le renforcement qualitatif. A cet effet, il est nécessaire de préserver la part des frais de fonctionnement destinés à la préparation opérationnelle.
 
-###### Indicateur n° 1 : Niveau de réalisation des objectifs de préparation et d’activité opérationnelle fixés à chaque armée
-
 <!-- tableau id=p074-t465 pages=74 -->
-Indicateur n° 1 : Niveau de réalisation des objectifs de préparation et d’activité opérationnelle fixés à chaque armée
+- **Titre** : Indicateur n° 1 : Niveau de réalisation des objectifs de préparation et d’activité opérationnelle fixés à chaque armée
 
 | Unités jours | 2003 › Réalisation › 95 (40) | 2004 › Prévision › 90 (45) | 2004 › Réalisation › 90 (40) | 2005 › Prévision › 96 (46) | 2006 › Prévision › 96 (46) | 2008 cible › 100 (50) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3028,7 +2847,6 @@ La diminution du nombre d’heures de vol est la conséquence de contraintes li�
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 75 -->
 
 ###### Précisions méthodologiques :
 
@@ -3036,10 +2854,8 @@ La diminution du nombre d’heures de vol est la conséquence de contraintes li�
 
 - Explications sur la construction de l’indicateur : cet indicateur est une moyenne par pilote, par bâtiment ou par homme du temps consacré à la préparation et l’activité opérationnelle
 
-###### Indicateur n° 2 : Part des crédits de fonctionnement contribuant à la préparation opérationnelle (hors OPEX et OPINT)(UB Activité/T3).
-
 <!-- tableau id=p075-t177 pages=75 -->
-Indicateur n° 2 : Part des crédits de fonctionnement contribuant à la préparation opérationnelle (hors OPEX et OPINT)(UB Activité/T3).
+- **Titre** : Indicateur n° 2 : Part des crédits de fonctionnement contribuant à la préparation opérationnelle (hors OPEX et OPINT)(UB Activité/T3).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3064,10 +2880,8 @@ Complémentaire de l’indicateur n°1, cet indicateur, devrait rendre compte de
 
 La restauration du niveau de disponibilité des équipements constitue l’un des enjeux prioritaires du ministère, traduit dans la LPM 2003 – 2008. Les deux indicateurs mesurant son atteinte sont complémentaires. Le premier donne le niveau de disponibilité atteint tandis que le second apporte un éclairage sur le coût de la fonction maintien en condition opérationnelle.
 
-###### Indicateur n° 1 : Taux global de disponibilité technique par armée
-
 <!-- tableau id=p075-t531 pages=75 -->
-Indicateur n° 1 : Taux global de disponibilité technique par armée
+- **Titre** : Indicateur n° 1 : Taux global de disponibilité technique par armée
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3084,12 +2898,9 @@ Même si le taux global est calculé selon des modalités différentes pour chaq
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 76 -->
-
-###### Indicateur n° 2 : Coût de la fonction maintien en condition opérationnelle
 
 <!-- tableau id=p076-t097 pages=76 -->
-Indicateur n° 2 : Coût de la fonction maintien en condition opérationnelle
+- **Titre** : Indicateur n° 2 : Coût de la fonction maintien en condition opérationnelle
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3110,10 +2921,8 @@ Remarque : le périmètre 2004 inclut le nucléaire (hors nucléaire CEA).
 
 De la qualité du soutien  des forces dépend en grande partie l’efficacité opérationnelle. Cet objectif de qualité de service englobe l’ensemble des services et organismes chargés de la logistique interarmées mais les indicateurs retenus se réfèrent à deux des principaux services : le service des essences des armées (SEA) et la direction des réseaux et systèmes des informations (DIRISI).
 
-###### Indicateur n° 1 : Taux de satisfaction global du soutien pétrolier
-
 <!-- tableau id=p076-t448 pages=76 -->
-Indicateur n° 1 : Taux de satisfaction global du soutien pétrolier
+- **Titre** : Indicateur n° 1 : Taux de satisfaction global du soutien pétrolier
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3137,7 +2946,6 @@ Pour assurer les prestations nécessaires aux forces armées en opérations le S
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 77 -->
 
 Évaluation du soutien pétrolier par les autorités du théâtre d’opérations, sur la base d’une grille d’évaluation comportant une vingtaine de questions notées sur 20. La note moyenne caractérise l’OPEX considérée. Le taux présenté est la moyenne des notes obtenues par les différentes OPEX de l’année exprimée en %.
 
@@ -3145,10 +2953,8 @@ Pour assurer les prestations nécessaires aux forces armées en opérations le S
 
 Évaluation du soutien pétrolier fondée sur le ratio du nombre d’opérations de livraison défaillantes sur le nombre d’opérations effectuées. Le taux exprimé en pourcentage caractérise la qualité des prestations en métropole et dans les DOM-TOM, sur l’ensemble de l’année considérée.
 
-###### Indicateur n° 2 : Taux de disponibilité des réseaux et systèmes d’information (non-interruption de service)
-
 <!-- tableau id=p077-t196 pages=77 -->
-Indicateur n° 2 : Taux de disponibilité des réseaux et systèmes d’information (non-interruption de service)
+- **Titre** : Indicateur n° 2 : Taux de disponibilité des réseaux et systèmes d’information (non-interruption de service)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3169,16 +2975,13 @@ Cet indicateur est élaboré à partir des informations remontées par les unit�
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 78 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p078-t240 pages=78 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3217,7 +3020,6 @@ Cet indicateur est élaboré à partir des informations remontées par les unit�
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 79 -->
 
 <!-- tableau id=p079-t078 pages=79 -->
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
@@ -3251,10 +3053,8 @@ Cet indicateur est élaboré à partir des informations remontées par les unit�
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p079-t654 pages=79 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
 | --- | --- | --- | --- | --- | --- |
@@ -3265,7 +3065,6 @@ Emplois exprimés en ETPT et répartis par catégorie
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 80 -->
 
 <!-- tableau id=p080-t078 pages=80 -->
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
@@ -3277,7 +3076,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Volontaires |  |  | 5.207 | 5.185 | -22 | 130.748.571 |
 |  | Total |  | 298.109 | 297.497 | -612 | 14.967.589.853 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** y compris prestations sociales et allocations diverses.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** y compris prestations sociales et allocations diverses.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -3318,7 +3117,6 @@ Le plafond ministériel d'emplois autorisé (PMEA) prend en compte les objectifs
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 81 -->
 
 Au titre du présent programme le transfert de 23 ETPT est réalisé au profit des services du Premier ministre (- 1 M€), correspondant à des personnels mis à disposition des services du Premier ministre.
 
@@ -3356,7 +3154,6 @@ Une enveloppe  de 4,6 M€ a été prévue à ce titre. Pour l'essentiel, elles 
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 82 -->
 
 ###### Fusion des corps et déconcentration de la gestion
 
@@ -3402,7 +3199,6 @@ TSEF : Technicien supérieur d'études et de fabrications
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 83 -->
 
 ###### Répartition des emplois par catégorie
 
@@ -3452,14 +3248,13 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 26
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 84 -->
 
 ##### Éléments salariaux
 
 ###### Détail des mesures générales
 
 <!-- tableau id=p084-t154 pages=84 -->
-Les principales mesures générales affectant le programme se décomposent comme suit :
+- **Titre** : Les principales mesures générales affectant le programme se décomposent comme suit :
 
 | Mesures générales | + | Montant › (en milliers d'euros) |
 | --- | --- | --- |
@@ -3482,7 +3277,7 @@ Les principales mesures générales affectant le programme se décomposent comme
 ###### - Les mesures statutaires
 
 <!-- tableau id=p084-t493 pages=84 -->
-Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
+- **Titre** : Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
 
 | Mesures catégorielles relatives au statut | Montant (en milliers d'euros) |  |
 | --- | --- | --- |
@@ -3493,12 +3288,11 @@ Les principales mesures catégorielles relatives aux statuts qui affectent le pr
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 85 -->
 
 ###### - Les mesures indemnitaires
 
 <!-- tableau id=p085-t124 pages=85 -->
-Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit :
+- **Titre** : Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit :
 
 | Mesures catégorielles relatives au régime indemnitaire › Personnel civil dont : Revalorisation de l'indemnité forfaitaire pour travaux supplémentaires (IFTS) et de la prime de rendement des agents de catégorie A et B d'administration centrale Revalorisation de l'indemnité forfaitaire pour travaux supplémentaires (IFTS) des services déconcentrés Revalorisation de l'indemnité d'administration et de technicité (IAT) d'administration centrale Personnel militaire dont : Revalorisation de l'ICM au taux non logé Prime de haute technicité D’autres mesures catégorielles pourront être mises en œuvre en 2006 en fonction des disponibilités budgétaires | Montant (en milliers d'euros) › 1 966 40 850 |  |
 | --- | --- | --- |
@@ -3509,12 +3303,9 @@ Total général 48 262
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 86 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p086-t122 pages=86 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 | Planification des moyens et conduite des opérations Définition du cadre d’emploi Renseignement d’intérêt militaire Posture de dissuasion nucléaire Commandement - Interarmées Systèmes d’information et de communication Soutien - autres programmes › Préparation des forces terrestres Commandement - forces terrestres Activités des brigades interarmes Activités des brigades d’appui spécialisées Activités des brigades logistiques Activités des autres forces terrestres Activités du niveau supérieur au niveau brigade Formation du personnel - forces terrestres Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces terrestres Soutien des matériels tactiques Soutien des matériels aéronautiques - forces terrestres Soutien de l’homme Autres soutiens des forces terrestres › Préparation des forces navales Commandement - forces navales Activités de la force d’action navale Activités des forces sous-marines Activités de l’aviation navale Activités de la force des fusiliers marins et commandos Formation du personnel - forces navales Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces navales Soutien de la force d’action navale Soutien de la force sous-marine Soutien de l’aviation navale Soutien de la force des fusiliers marins et commandos Soutiens transverses des forces navales Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales › Préparation des forces aériennes Commandement - forces aériennes Activités des forces aériennes de combat Activités des forces aériennes stratégiques Activités des forces aériennes de projection Activités des forces de protection Activités des forces de détection Formation du personnel - forces aériennes Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces aériennes Soutien des matériels aéronautiques - forces aériennes Soutien non aéronautique - forces aériennes Soutien du réseau des bases des forces aériennes Service de la maintenance aéronautique : rémunération des personnels | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action | 7.611 806 1.600 87 3.426 1.632 60 › 153.701 14.196 51.852 23.614 16.698 10.226 1.839 14.847 3.307 5.731 47 7.191 4.153 › 50.612 4.545 13.310 3.035 7.062 2.292 6.317 1.664 2.491 5.535 568 248 3.545 › 65.488 2.819 5.147 1.923 4.454 6.694 8.583 5.793 2.161 486 7.199 20.229 |
 | --- | --- | --- | --- |
@@ -3528,7 +3319,6 @@ Le programme 178 constitue le cœur de l'activité et la raison d'être de la mi
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 87 -->
 
 L'action 1 est composée de l'état-major des armées, de la direction du renseignement militaire, des systèmes d'information et de communication à vocation opérationnelle ainsi que de la composante internationale du ministère en lien avec l'OTAN et l'Union européenne. Par ailleurs, la sous-action 15 "Soutien autres programmes" porte les personnels militaires hors DGA de l'action 1 du programme 144 pour les raisons évoquées dans ce programme. L'analyse de cette action doit prendre en compte le positionnement à la sous-action 13 "Commandement – interarmées" d'un montant de crédits de 29,7 M€ destiné à faire face à l'impact, d'une part du GVT sur l'ensemble des programmes et d'autre part des retours GIAT et DCN, dont l'imputation sur chacune des actions ne peut être déterminée à ce stade avec précision.
 
@@ -3555,7 +3345,7 @@ L'action sociale du ministère, répartie entre les titres II et III en fonction
 Mise en œuvre de la loi de programmation militaire
 
 <!-- tableau id=p087-t646 pages=87 -->
-Ce programme comprend les crédits suivants ouverts au titre de la loi de programmation militaire (LPM).
+- **Titre** : Ce programme comprend les crédits suivants ouverts au titre de la loi de programmation militaire (LPM).
 
 |  | Autorisation d'engagement › Titre 3 | Autorisation d'engagement › Titre 5 | Autorisation d'engagement › Titre 6 | Autorisation d'engagement › TOTAL | Crédits de paiement › Titre 3 | Crédits de paiement › Titre 5 | Crédits de paiement › Titre 6 | Crédits de paiement › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3569,16 +3359,13 @@ Ce programme comprend les crédits suivants ouverts au titre de la loi de progra
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 88 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Planification des moyens et conduite des opérations
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p088-t215 pages=88 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3626,7 +3413,6 @@ Les effectifs mentionnés prennent en compte, au-delà des ETPT de la sous-actio
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 89 -->
 
 <!-- tableau id=p089-t091 pages=89 -->
 | Type de prestation | Prévisions crédits 2006 | Effectifs | Coût unitaire |
@@ -3640,7 +3426,7 @@ Les effectifs mentionnés prennent en compte, au-delà des ETPT de la sous-actio
 Les crédits liés aux installations (titre 3) destinés à l'acquisition et à l'utilisation du petit matériel et des infrastructures :
 
 <!-- tableau id=p089-t260 pages=89 -->
-Les télécommunications comprennent les dépenses des communications par inmarsat.
+- **Titre** : Les télécommunications comprennent les dépenses des communications par inmarsat.
 
 | Type de prestation | Prévisions crédits 2006 | Effectifs | Coût unitaire |
 | --- | --- | --- | --- |
@@ -3658,10 +3444,8 @@ L'emploi des crédits liés aux personnes relève de chaque armée ou direction 
 
 La direction du renseignement militaire (DRM) et ses organismes extérieurs sont directement impliqués dans la conduite des opérations militaires. Ils contribuent aux travaux de planification opérationnelle et à ceux liés à l'anticipation des crises dans le cadre du programme  178 "préparation et emploi des forces", en liaison avec les activités menées dans le cadre du programme 144 "environnement et prospective de la politique de défense".
 
-###### II - Unités concernées
-
 <!-- tableau id=p089-t524 pages=89 -->
-II -  Unités concernées
+- **Titre** : II -  Unités concernées
 
 | Description | Lieu | Matériels majeurs |
 | --- | --- | --- |
@@ -3678,7 +3462,6 @@ En 2006, la DRM et ses organismes extérieurs continueront à être directement 
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 90 -->
 
 ###### IV - Aspects financiers
 
@@ -3703,7 +3486,7 @@ Les crédits liés aux installations (titre 3) sont destinés à l'entretien des
 <!-- /tableau -->
 
 <!-- tableau id=p090-t487 pages=90 -->
-Les crédits liés aux personnes (titre 3) sont destinés à leur fournir l'environnement nécessaire à leur travail. Ils regroupent les crédits d'entretien du personnel, de communication et de formation.
+- **Titre** : Les crédits liés aux personnes (titre 3) sont destinés à leur fournir l'environnement nécessaire à leur travail. Ils regroupent les crédits d'entretien du personnel, de communication et de formation.
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -3732,7 +3515,6 @@ S'y ajoute une participation, à l'élaboration des programmes concernant l'util
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 91 -->
 
 ###### II - Unités concernées
 
@@ -3772,7 +3554,6 @@ Les crédits activité (titre 3 et titre 5) : destinés aux dépenses directemen
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 92 -->
 
 <!-- tableau id=p092-t078 pages=92 -->
 | Type de prestation | Prévisions crédits 2006 | Effectifs | Coût unitaire |
@@ -3787,7 +3568,7 @@ Les crédits activité (titre 3 et titre 5) : destinés aux dépenses directemen
 <!-- /tableau -->
 
 <!-- tableau id=p092-t314 pages=92 -->
-. Les crédits liés aux installations (titre 3) destinés à l'acquisition et à l'utilisation du petit matériel et des infrastructures
+- **Titre** : . Les crédits liés aux installations (titre 3) destinés à l'acquisition et à l'utilisation du petit matériel et des infrastructures
 
 | Type de prestation | Prévisions crédits 2006 | Effectifs | Coût unitaire |
 | --- | --- | --- | --- |
@@ -3818,7 +3599,6 @@ Les crédits destinés à l'UE et au budget militaire de l'OTAN correspondent à
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 93 -->
 
 ###### Sous-action : 14 - Systèmes d'informations et de communications
 
@@ -3830,10 +3610,8 @@ Cette sous-action : regroupe les services dont la finalité opérationnelle est 
 
 Cette sous-action regroupe : 1 direction centrale, 5 directions régionales et 7 directions locales outre-mer.
 
-###### III - Activités principales de la DIRISI incluses dans la sous-action prévues en 2006
-
 <!-- tableau id=p093-t242 pages=93 -->
-III -  Activités principales de la DIRISI incluses dans la sous-action prévues en 2006
+- **Titre** : III -  Activités principales de la DIRISI incluses dans la sous-action prévues en 2006
 
 | Matériels soutenus | Age moyen |
 | --- | --- |
@@ -3850,10 +3628,8 @@ Compte tenu de la situation de montée en puissance de la DIRISI, il n'a pu êtr
 
 ##### Action n° 02 : Préparation des forces terrestres
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p093-t522 pages=93 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3877,7 +3653,6 @@ Cette sous action regroupe l'état-major de l'armée de terre, l'état-major de 
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 94 -->
 
 ###### III - Activités principales des forces incluses dans la sous action prévues en 2006
 
@@ -3885,10 +3660,8 @@ Commandement et inspection des forces, programmation et gestion des activités e
 
 ###### IV - Aspects financiers
 
-###### . Les crédits activité (titre 3)
-
 <!-- tableau id=p094-t216 pages=94 -->
-. Les crédits activité (titre 3)
+- **Titre** : . Les crédits activité (titre 3)
 
 | Type de prestation | Prévisions crédits 2006 | Effectif concerné | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -3898,7 +3671,7 @@ Commandement et inspection des forces, programmation et gestion des activités e
 <!-- /tableau -->
 
 <!-- tableau id=p094-t372 pages=94 -->
-. Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location et d'entretien locatif
+- **Titre** : . Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location et d'entretien locatif
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -3906,7 +3679,7 @@ Commandement et inspection des forces, programmation et gestion des activités e
 <!-- /tableau -->
 
 <!-- tableau id=p094-t480 pages=94 -->
-. Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Déterminant | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -3933,14 +3706,11 @@ Cette sous action regroupe, outre la brigade franco-allemande, neuf brigades int
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 95 -->
 
 ###### IV - Aspects financiers
 
-###### . Les crédits activité (titre 3 et titre 5)
-
 <!-- tableau id=p095-t140 pages=95 -->
-. Les crédits activité (titre 3 et titre 5)
+- **Titre** : . Les crédits activité (titre 3 et titre 5)
 
 | Type de prestation | Prévisions crédits 2006 (€) | Prévisions crédits 2006 (€) | Effectif concerné | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3952,7 +3722,7 @@ Cette sous action regroupe, outre la brigade franco-allemande, neuf brigades int
 <!-- /tableau -->
 
 <!-- tableau id=p095-t394 pages=95 -->
-. Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
+- **Titre** : . Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -3960,7 +3730,7 @@ Cette sous action regroupe, outre la brigade franco-allemande, neuf brigades int
 <!-- /tableau -->
 
 <!-- tableau id=p095-t534 pages=95 -->
-. Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Prévisions crédits 2006 | Effectif concerné | Déterminant | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -3983,7 +3753,6 @@ Cette sous action regroupe les quatre brigades d'appui spécialisées (artilleri
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 96 -->
 
 . Nationales : Exercices de la Force d'action terrestre, des brigades et des régiments: FATSIC, EEB, Guibert, prestation IHEDN, Aurige, Antares
 
@@ -3991,10 +3760,8 @@ Cette sous action regroupe les quatre brigades d'appui spécialisées (artilleri
 
 ###### IV - Aspects financiers
 
-###### . Les crédits activité (titre 3)
-
 <!-- tableau id=p096-t183 pages=96 -->
-. Les crédits activité (titre 3)
+- **Titre** : . Les crédits activité (titre 3)
 
 | Type de prestation | Prévisions crédits › 2006 | Effectif concerné | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -4005,7 +3772,7 @@ Cette sous action regroupe les quatre brigades d'appui spécialisées (artilleri
 <!-- /tableau -->
 
 <!-- tableau id=p096-t333 pages=96 -->
-. Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location et d'entretien locatif
+- **Titre** : . Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location et d'entretien locatif
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4013,7 +3780,7 @@ Cette sous action regroupe les quatre brigades d'appui spécialisées (artilleri
 <!-- /tableau -->
 
 <!-- tableau id=p096-t446 pages=96 -->
-. Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Déterminant | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4040,12 +3807,9 @@ Cette sous action regroupe les deux brigades logistiques qui assurent l'achemine
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 97 -->
-
-###### . Les crédits activité (titre 3)
 
 <!-- tableau id=p097-t108 pages=97 -->
-. Les crédits activité (titre 3)
+- **Titre** : . Les crédits activité (titre 3)
 
 | Type de prestation | Prévisions crédits 2006 |  | Effectif concerné | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4054,7 +3818,7 @@ Cette sous action regroupe les deux brigades logistiques qui assurent l'achemine
 <!-- /tableau -->
 
 <!-- tableau id=p097-t240 pages=97 -->
-. Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location et d'entretien locatif
+- **Titre** : . Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location et d'entretien locatif
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4062,7 +3826,7 @@ Cette sous action regroupe les deux brigades logistiques qui assurent l'achemine
 <!-- /tableau -->
 
 <!-- tableau id=p097-t356 pages=97 -->
-. Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Déterminant | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4089,14 +3853,11 @@ Cette sous action regroupe les régiments et bataillons prépositionnés (Séné
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 98 -->
 
 ###### IV - Aspects financiers
 
-###### . Les crédits activité (titre 3)
-
 <!-- tableau id=p098-t124 pages=98 -->
-. Les crédits activité (titre 3)
+- **Titre** : . Les crédits activité (titre 3)
 
 | Type de prestation | Prévisions crédits 2006 | Effectif concerné | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -4107,7 +3868,7 @@ Cette sous action regroupe les régiments et bataillons prépositionnés (Séné
 <!-- /tableau -->
 
 <!-- tableau id=p098-t266 pages=98 -->
-. Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
+- **Titre** : . Les crédits liés aux installations (titre 3) crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4115,7 +3876,7 @@ Cette sous action regroupe les régiments et bataillons prépositionnés (Séné
 <!-- /tableau -->
 
 <!-- tableau id=p098-t376 pages=98 -->
-. Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Déterminant | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4142,14 +3903,11 @@ Cette sous-action regroupe le corps de réaction rapide type OTAN (PC CRR), le c
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 99 -->
 
 ###### IV - Aspects financiers
 
-###### . Les crédits activité (titre 3)
-
 <!-- tableau id=p099-t124 pages=99 -->
-. Les crédits activité (titre 3)
+- **Titre** : . Les crédits activité (titre 3)
 
 | Type de prestation | Prévisions crédits 2006 | Effectif concerné | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -4157,7 +3915,7 @@ Cette sous-action regroupe le corps de réaction rapide type OTAN (PC CRR), le c
 <!-- /tableau -->
 
 <!-- tableau id=p099-t263 pages=99 -->
-. Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
+- **Titre** : . Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4165,7 +3923,7 @@ Cette sous-action regroupe le corps de réaction rapide type OTAN (PC CRR), le c
 <!-- /tableau -->
 
 <!-- tableau id=p099-t367 pages=99 -->
-. Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Déterminant | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4190,14 +3948,11 @@ Cette sous-action regroupe un centre d'enseignement supérieur, une école d'ét
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 100 -->
 
 ###### IV - Aspects financiers
 
-###### . Les crédits activité (titre 3)
-
 <!-- tableau id=p100-t124 pages=100 -->
-. Les crédits activité (titre 3)
+- **Titre** : . Les crédits activité (titre 3)
 
 | Type de prestation | Prévisions crédits 2006 | Effectif concerné | Volume |  | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4207,7 +3962,7 @@ Cette sous-action regroupe un centre d'enseignement supérieur, une école d'ét
 <!-- /tableau -->
 
 <!-- tableau id=p100-t275 pages=100 -->
-. Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
+- **Titre** : . Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
 
 | Type de prestation | Volume |  | Unité de référence | Coût unitaire | Prévisions crédits 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4215,7 +3970,7 @@ Cette sous-action regroupe un centre d'enseignement supérieur, une école d'ét
 <!-- /tableau -->
 
 <!-- tableau id=p100-t386 pages=100 -->
-. Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Volume |  | Déterminant | Coût unitaire | Prévisions crédits 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4234,10 +3989,8 @@ Cette sous-action regroupe une direction centrale, un centre militaire de format
 
 ###### III - Aspects financiers
 
-###### . Les crédits "activité" (titre 3)
-
 <!-- tableau id=p100-t646 pages=100 -->
-. Les crédits "activité" (titre 3)
+- **Titre** : . Les crédits "activité" (titre 3)
 
 | Nature de l'activité | Prévisions crédits 2006 | Effectif concerné | Volume |  | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4248,10 +4001,9 @@ Cette sous-action regroupe une direction centrale, un centre militaire de format
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 101 -->
 
 <!-- tableau id=p101-t107 pages=101 -->
-. Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
+- **Titre** : . Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4259,7 +4011,7 @@ Cette sous-action regroupe une direction centrale, un centre militaire de format
 <!-- /tableau -->
 
 <!-- tableau id=p101-t220 pages=101 -->
-. Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4276,10 +4028,8 @@ Cette sous-action a pour vocation la gestion, le maintien en condition opératio
 
 Cette sous-action regroupe les organismes et unités du matériel : une direction centrale et cinq directions régionales, quatre bases de soutien du matériel. Le personnel civil représente deux  tiers des effectifs.
 
-###### III - Activités principales des forces incluses dans la sous action prévues en 2006
-
 <!-- tableau id=p101-t477 pages=101 -->
-III -  Activités principales des forces incluses dans la sous action prévues en 2006
+- **Titre** : III -  Activités principales des forces incluses dans la sous action prévues en 2006
 
 | Matériels majeurs soutenus | Parc en unité | Age moyen |
 | --- | --- | --- |
@@ -4298,14 +4048,11 @@ III -  Activités principales des forces incluses dans la sous action prévues e
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 102 -->
 
 ###### IV - Aspects financiers
 
-###### . Les crédits activité (titre 3 et titre 5) : entretien du matériel terrestre
-
 <!-- tableau id=p102-t124 pages=102 -->
-. Les crédits activité (titre 3 et titre 5) : entretien du matériel terrestre
+- **Titre** : . Les crédits activité (titre 3 et titre 5) : entretien du matériel terrestre
 
 |  | Nature du soutien |  | Prévision crédits 2006 |  |  | Effectif concerné | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4315,7 +4062,7 @@ III -  Activités principales des forces incluses dans la sous action prévues e
 <!-- /tableau -->
 
 <!-- tableau id=p102-t304 pages=102 -->
-. Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
+- **Titre** : . Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4323,7 +4070,7 @@ III -  Activités principales des forces incluses dans la sous action prévues e
 <!-- /tableau -->
 
 <!-- tableau id=p102-t409 pages=102 -->
-. Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Volume | Unité de référence | Coût unitaire | Prévisions crédits 2006 |
 | --- | --- | --- | --- | --- |
@@ -4340,10 +4087,8 @@ Cette sous-action a pour vocation la gestion, le maintien en condition opératio
 
 Cette sous-action regroupe la composante Terre de la SIMMAD.
 
-###### III - Activités principales des forces incluses dans la sous action prévues en 2006
-
 <!-- tableau id=p102-t645 pages=102 -->
-III -  Activités principales des forces incluses dans la sous action prévues en 2006
+- **Titre** : III -  Activités principales des forces incluses dans la sous action prévues en 2006
 
 | Matériels majeurs soutenus | Parc en unité | Age moyen |
 | --- | --- | --- |
@@ -4354,12 +4099,11 @@ III -  Activités principales des forces incluses dans la sous action prévues e
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 103 -->
 
 ###### IV - Aspects financiers
 
 <!-- tableau id=p103-t124 pages=103 -->
-. Les crédits activité (titre 3 et titre 5) : entretien des matériels aéronautiques :
+- **Titre** : . Les crédits activité (titre 3 et titre 5) : entretien des matériels aéronautiques :
 
 | Nature du soutien | Prévisions crédits 2006 | Volume | Unité de référence |
 | --- | --- | --- | --- |
@@ -4401,10 +4145,9 @@ Ils regroupent en particulier les ressources consacrées à l'indemnité compens
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 104 -->
 
 <!-- tableau id=p104-t108 pages=104 -->
-. Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
+- **Titre** : . Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4412,7 +4155,7 @@ Ils regroupent en particulier les ressources consacrées à l'indemnité compens
 <!-- /tableau -->
 
 <!-- tableau id=p104-t211 pages=104 -->
-. Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -4445,10 +4188,9 @@ Cette sous-action comprend cinq directions régionales des télécommunications 
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 105 -->
 
 <!-- tableau id=p105-t107 pages=105 -->
-. Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
+- **Titre** : . Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4456,7 +4198,7 @@ Cette sous-action comprend cinq directions régionales des télécommunications 
 <!-- /tableau -->
 
 <!-- tableau id=p105-t212 pages=105 -->
-. Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
+- **Titre** : . Les crédits liés aux personnes (titre 3) : crédits d'alimentation, d'entretien du personnel et de communication
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4465,10 +4207,8 @@ Cette sous-action comprend cinq directions régionales des télécommunications 
 
 ##### Action n° 03 : Préparation des forces navales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p105-t345 pages=105 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4504,7 +4244,6 @@ Sont rattachés à cette sous-action :
 
 <!-- p. 106 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 106 -->
 
 - les préfectures maritimes (Manche - Mer du Nord, Atlantique, Méditerranée) ;
 
@@ -4539,7 +4278,7 @@ Cette sous-action regroupe les crédits nécessaires au fonctionnement de l'EMM,
 ###### . Les crédits liés aux installations (titre 3)
 
 <!-- tableau id=p106-t544 pages=106 -->
-La sous-action regroupe les crédits de fonctionnement des installations à terre.
+- **Titre** : La sous-action regroupe les crédits de fonctionnement des installations à terre.
 
 | Type de prestation | Prévisions crédits 2006 (€) |  | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -4548,7 +4287,7 @@ La sous-action regroupe les crédits de fonctionnement des installations à terr
 <!-- /tableau -->
 
 <!-- tableau id=p106-t702 pages=106 -->
-. Les crédits liés aux personnes (titre 3) correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
+- **Titre** : . Les crédits liés aux personnes (titre 3) correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4557,7 +4296,6 @@ La sous-action regroupe les crédits de fonctionnement des installations à terr
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 107 -->
 
 ###### Sous-action 41 : Activités de la force d'action navale
 
@@ -4609,7 +4347,6 @@ Bâtiments de combat :  52 Bâtiments de souveraineté : 21 Bâtiments de soutie
 
 <!-- p. 108 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 108 -->
 
 <!-- tableau id=p108-t078 pages=108 -->
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
@@ -4622,7 +4359,7 @@ Bâtiments de combat :  52 Bâtiments de souveraineté : 21 Bâtiments de soutie
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p108-t252 pages=108 -->
-Les crédits  présentés correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
+- **Titre** : Les crédits  présentés correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Déterminant | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4665,14 +4402,13 @@ SNA :
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 109 -->
 
 ###### IV - Aspects financiers
 
 ###### . Les crédits d'activité (titre 3)
 
 <!-- tableau id=p109-t134 pages=109 -->
-Ils regroupent les crédits de fonctionnement des escadrilles des deux types de sous-marins (ESNLE et ESNA
+- **Titre** : Ils regroupent les crédits de fonctionnement des escadrilles des deux types de sous-marins (ESNLE et ESNA
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4683,7 +4419,7 @@ Ils regroupent les crédits de fonctionnement des escadrilles des deux types de 
 ###### . Les crédits liés aux installations (titre 3)
 
 <!-- tableau id=p109-t292 pages=109 -->
-Sont présentés les crédits nécessaires au fonctionnement des principaux centres à terre.
+- **Titre** : Sont présentés les crédits nécessaires au fonctionnement des principaux centres à terre.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4693,7 +4429,7 @@ Sont présentés les crédits nécessaires au fonctionnement des principaux cent
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p109-t412 pages=109 -->
-Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
+- **Titre** : Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Déterminant | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4726,7 +4462,6 @@ Aéronefs affectés dans les formations
 
 <!-- p. 110 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 110 -->
 
 - aéronefs de formation : 26
 
@@ -4761,7 +4496,7 @@ Ils regroupent les crédits d'entraînement et d'activités opérationnelles aé
 ###### . Les crédits liés aux installations (titre 3)
 
 <!-- tableau id=p110-t505 pages=110 -->
-Ils regroupent les crédits de fonctionnement des principales installations à terre
+- **Titre** : Ils regroupent les crédits de fonctionnement des principales installations à terre
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire moyen (€) |
 | --- | --- | --- | --- | --- |
@@ -4771,7 +4506,7 @@ Ils regroupent les crédits de fonctionnement des principales installations à t
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p110-t636 pages=110 -->
-Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
+- **Titre** : Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Déterminant | Coût unitaire moyen (€) |
 | --- | --- | --- | --- | --- |
@@ -4786,7 +4521,6 @@ Les activités de la force des fusiliers marins et commandos (FORFUSCO), dont le
 
 <!-- p. 111 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 111 -->
 
 - Les activités opérationnelles (opérations spéciales dans le cadre des opérations extérieures, protection des bases navales et des zones sensibles de la marine et notamment les implantations de la force océanique stratégique - FOST-, sauvegarde maritime et notamment lutte contre le narco-trafic et contre le terrorisme) ;
 
@@ -4824,7 +4558,7 @@ Ils regroupent les crédits destinés à l'entraînement et aux activités opér
 . Les crédits liés aux installations (titre 3) : les installations correspondantes relevant de la sous-action de soutien de la force des fusiliers marins et commandos (sous-action 51).
 
 <!-- tableau id=p111-t647 pages=111 -->
-. Les crédits liés aux personnes (titre 3) : Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
+- **Titre** : . Les crédits liés aux personnes (titre 3) : Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Déterminant | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4833,7 +4567,6 @@ Ils regroupent les crédits destinés à l'entraînement et aux activités opér
 
 <!-- p. 112 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 112 -->
 
 ###### Sous-action 46 : Formation - forces navales.
 
@@ -4854,7 +4587,7 @@ Au cours de l'année 2006, les écoles formeront  830 officiers, 2 010 officiers
 ###### . Les crédits activité (titre 3)
 
 <!-- tableau id=p112-t413 pages=112 -->
-Ils regroupent les crédits de déplacement liés aux formations, ainsi que les crédits de formation hors école.
+- **Titre** : Ils regroupent les crédits de déplacement liés aux formations, ainsi que les crédits de formation hors école.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4868,7 +4601,7 @@ Ils regroupent les crédits de déplacement liés aux formations, ainsi que les 
 ###### . Les crédits liés aux installations (titre 3 et titre 5)
 
 <!-- tableau id=p112-t621 pages=112 -->
-Ils correspondent aux crédits de fonctionnement  et aux investissements consacrés aux équipements des écoles dont les matériels audiovisuels et photographiques.
+- **Titre** : Ils correspondent aux crédits de fonctionnement  et aux investissements consacrés aux équipements des écoles dont les matériels audiovisuels et photographiques.
 
 | Type de prestation | Volume | Unité de référence | Coût unitaire (€) | Prévisions crédits 2006 (€) |
 | --- | --- | --- | --- | --- |
@@ -4878,12 +4611,11 @@ Ils correspondent aux crédits de fonctionnement  et aux investissements consacr
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 113 -->
 
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p113-t132 pages=113 -->
-Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation. Le personnel officier à terre, en particulier officier élève, ne bénéficie pas de droit à alimentation.
+- **Titre** : Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation. Le personnel officier à terre, en particulier officier élève, ne bénéficie pas de droit à alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4921,12 +4653,11 @@ Ils regroupent les ressources de la fonction RH, et la quote part financée par 
 
 <!-- p. 114 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 114 -->
 
 ###### . Les crédits liés aux installations (titre 3)
 
 <!-- tableau id=p114-t124 pages=114 -->
-Ils regroupent les crédits d'environnement de la chaîne RH (électricité, chauffage, eau,…).
+- **Titre** : Ils regroupent les crédits d'environnement de la chaîne RH (électricité, chauffage, eau,…).
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4936,7 +4667,7 @@ Ils regroupent les crédits d'environnement de la chaîne RH (électricité, cha
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p114-t234 pages=114 -->
-Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
+- **Titre** : Ils correspondent aux droits réglementairement ouverts au personnel pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -4958,7 +4689,7 @@ La force d'action navale, constituée de l'ensemble des bâtiments de surface, p
 ###### III - Activités principales prévues en 2006
 
 <!-- tableau id=p114-t553 pages=114 -->
-Les principales unités de surface concernées sont mentionnées ci-dessous:
+- **Titre** : Les principales unités de surface concernées sont mentionnées ci-dessous:
 
 | Matériels majeurs soutenus | Parc en unité | Age moyen |
 | --- | --- | --- |
@@ -4974,7 +4705,6 @@ Les principales unités de surface concernées sont mentionnées ci-dessous:
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 115 -->
 
 ###### IV - Aspects financiers
 
@@ -4983,7 +4713,7 @@ Les principales unités de surface concernées sont mentionnées ci-dessous:
 Ils regroupent les crédits de maintien en condition opérationnelle (MCO) strictement dédiés aux bâtiments de surface et la part consacrée aux "munitions" en service inscrite dans la loi de programmation militaire 2003-2008 (essentiellement missiles Crotale et Exocet), ainsi que les crédits d'entretien élémentaire effectué par les unités et les ateliers militaires de la flotte.
 
 <!-- tableau id=p115-t193 pages=115 -->
-Les crédits d'investissement représentent 28,1 M€.
+- **Titre** : Les crédits d'investissement représentent 28,1 M€.
 
 | Matériels majeurs soutenus | Opérations de référence (ATM et EC) | Nombre d'opérations commençant ou se terminant dans l'année | Coût moyen d'une opération (k€ TTC) | Prévisions crédits 2006 (CP en M€) |
 | --- | --- | --- | --- | --- |
@@ -5004,7 +4734,7 @@ Les crédits d'investissement représentent 28,1 M€.
 ATM = arrêt technique majeur (IPER,  …)
 
 <!-- tableau id=p115-t478 pages=115 -->
-EC = entretien courant
+- **Titre** : EC = entretien courant
 
 | Principales munitions entretenues (Titre 5) | Prévisions crédits 2006 (CP en M€) |
 | --- | --- |
@@ -5021,7 +4751,7 @@ EC = entretien courant
 ###### . Les crédits liés aux installations (titre 3)
 
 <!-- tableau id=p115-t682 pages=115 -->
-Ils regroupent les crédits de fonctionnement des bases de soutien.
+- **Titre** : Ils regroupent les crédits de fonctionnement des bases de soutien.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire moyen (€) |
 | --- | --- | --- | --- | --- |
@@ -5031,12 +4761,11 @@ Ils regroupent les crédits de fonctionnement des bases de soutien.
 
 <!-- p. 116 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 116 -->
 
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p116-t124 pages=116 -->
-Ils correspondent aux droits réglementairement ouverts aux personnels des bases pour leur alimentation.
+- **Titre** : Ils correspondent aux droits réglementairement ouverts aux personnels des bases pour leur alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire moyen (€) |
 | --- | --- | --- | --- | --- |
@@ -5053,10 +4782,8 @@ Les forces sous-marines sont constituées de deux escadrilles de sous-marins. L'
 
 - Base des sous-marins nucléaires lanceurs d'engins (SNLE) de l'Ile Longue - Base des sous-marins nucléaires d'attaque (SNA) de Toulon.
 
-###### III - Activités principales prévues en 2006
-
 <!-- tableau id=p116-t431 pages=116 -->
-III -  Activités principales prévues en 2006
+- **Titre** : III -  Activités principales prévues en 2006
 
 | Matériels majeurs soutenus | Unités en parc | Age moyen |
 | --- | --- | --- |
@@ -5071,7 +4798,7 @@ III -  Activités principales prévues en 2006
 ###### Les crédits activité (titre 3 et titre 5)
 
 <!-- tableau id=p116-t607 pages=116 -->
-Ils regroupent les crédits de MCO exclusivement consacrés aux équipements des forces sous-marines. Les crédits d'investissement  (titre 5)  ne concernent qu'une seule opération et représentent 2,8 M€.
+- **Titre** : Ils regroupent les crédits de MCO exclusivement consacrés aux équipements des forces sous-marines. Les crédits d'investissement  (titre 5)  ne concernent qu'une seule opération et représentent 2,8 M€.
 
 | Matériels majeurs soutenus | Opérations de référence (ATM et EC) | Nombre d'opérations commençant ou se terminant dans l'année | Coût moyen d'une opération (k€ TTC) | Prévisions crédits 2006 (CP en M€) |
 | --- | --- | --- | --- | --- |
@@ -5085,7 +4812,6 @@ ATM = arrêt technique majeur (IPER, ...) ;  EC = entretien courant
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 117 -->
 
 <!-- tableau id=p117-t078 pages=117 -->
 | Matériels majeurs soutenus (hors navires) | Prévisions crédits 2006 (CP en M€) |
@@ -5097,7 +4823,7 @@ ATM = arrêt technique majeur (IPER, ...) ;  EC = entretien courant
 ###### . Les crédits liés aux installations (titre 3)
 
 <!-- tableau id=p117-t194 pages=117 -->
-Ils regroupent les crédits de fonctionnement des bases de soutien.
+- **Titre** : Ils regroupent les crédits de fonctionnement des bases de soutien.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -5108,7 +4834,7 @@ Ils regroupent les crédits de fonctionnement des bases de soutien.
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p117-t321 pages=117 -->
-Ils correspondent aux droits réglementairement ouverts au personnel des bases pour son alimentation.
+- **Titre** : Ils correspondent aux droits réglementairement ouverts au personnel des bases pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -5125,10 +4851,8 @@ L'objectif est de satisfaire le contrat opérationnel fixé par l'état major de
 
 Sont rattachés à cette sous-action les établissements, ateliers et entrepôts de l'aéronautique navale, ainsi que le personnel détaché dans les structures de l'armée de l'air à vocation de soutien interarmées, en particulier la structure interarmées de maintien en condition opérationnelle des matériels aériens de défense (SIMMAD).
 
-###### III - Activités principales prévues en 2006
-
 <!-- tableau id=p117-t581 pages=117 -->
-III -  Activités principales prévues en 2006
+- **Titre** : III -  Activités principales prévues en 2006
 
 | Matériels majeurs soutenus | Parc | Age moyen | Heures de vol |
 | --- | --- | --- | --- |
@@ -5142,7 +4866,6 @@ III -  Activités principales prévues en 2006
 
 <!-- p. 118 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 118 -->
 
 Le soutien des aéronefs Falcon 200 (Gardian), Falcon 50 SURMAR, Falcon 10, Dauphin de service public est externalisé, pour un montant d'environ 29 M€
 
@@ -5151,7 +4874,7 @@ Le soutien des aéronefs Falcon 200 (Gardian), Falcon 50 SURMAR, Falcon 10, Daup
 . Les crédits activité (titre 3 et titre 5) regroupent les crédits de MCO concernés.
 
 <!-- tableau id=p118-t183 pages=118 -->
-Les coûts à l'heure de vol sont issus du dernier rapport de conseil de gestion de la SIMMAD.
+- **Titre** : Les coûts à l'heure de vol sont issus du dernier rapport de conseil de gestion de la SIMMAD.
 
 | Matériels majeurs soutenus | Activités : heures de vol à soutenir | Nb de visites majeures (restauration de potentiel) | Coût moyen à l'heure de vol (incluant les visites majeures) (1) |
 | --- | --- | --- | --- |
@@ -5163,7 +4886,7 @@ Les coûts à l'heure de vol sont issus du dernier rapport de conseil de gestion
 | Avions de liaison et logistique Sauvegarde des approches maritimes | 8 500 | 3 | 4 500 |
 | Activités d'ingénierie et de gestion des rechanges Coûts inclus dans l'heure de vol | / | / | / |
 
-(1) Les coûts à l'heure de vol sont issus du dernier rapport de conseil de gestion de la SIMMAD
+- **Note** : (1) Les coûts à l'heure de vol sont issus du dernier rapport de conseil de gestion de la SIMMAD
 <!-- /tableau -->
 
 ###### . Les crédits liés aux installations (titre 3 et titre 5)
@@ -5180,7 +4903,7 @@ Ils regroupent les crédits de fonctionnement des établissements, ateliers et e
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p118-t644 pages=118 -->
-Ils correspondent aux droits réglementairement ouverts au personnel des structures de soutien pour son alimentation.
+- **Titre** : Ils correspondent aux droits réglementairement ouverts au personnel des structures de soutien pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -5189,7 +4912,6 @@ Ils correspondent aux droits réglementairement ouverts au personnel des structu
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 119 -->
 
 ###### Sous-action 51 : soutien de la force des fusiliers marins et commandos
 
@@ -5212,7 +4934,7 @@ Type de soutiens fournis :
 ###### . Les crédits de titre 3 et titre 5
 
 <!-- tableau id=p119-t408 pages=119 -->
-Ils regroupent les crédits relevant du soutien des munitions concernées
+- **Titre** : Ils regroupent les crédits relevant du soutien des munitions concernées
 
 | Opérations principales | Prévisions CP PLF 2006 |
 | --- | --- |
@@ -5224,7 +4946,7 @@ Ils regroupent les crédits relevant du soutien des munitions concernées
 ###### . Les crédits liés aux installations (titre 3)
 
 <!-- tableau id=p119-t578 pages=119 -->
-Ils correspondent aux crédits de fonctionnement de la base des fusiliers marins et commandos.
+- **Titre** : Ils correspondent aux crédits de fonctionnement de la base des fusiliers marins et commandos.
 
 | Type de prestation | Prévisions crédits 2006 (€) |  | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -5232,7 +4954,7 @@ Ils correspondent aux crédits de fonctionnement de la base des fusiliers marins
 <!-- /tableau -->
 
 <!-- tableau id=p119-t696 pages=119 -->
-. Les crédits liés aux personnes (titre 3) correspondent aux droits réglementairement ouverts au personnel de la base des fusiliers marins et commandos pour son alimentation.
+- **Titre** : . Les crédits liés aux personnes (titre 3) correspondent aux droits réglementairement ouverts au personnel de la base des fusiliers marins et commandos pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -5241,7 +4963,6 @@ Ils correspondent aux crédits de fonctionnement de la base des fusiliers marins
 
 <!-- p. 120 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 120 -->
 
 ###### Sous-action 54 : soutiens transverses
 
@@ -5290,7 +5011,6 @@ Ils regroupent divers crédits de fonctionnement tels que ceux des services, ain
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 121 -->
 
 <!-- tableau id=p121-t078 pages=121 -->
 | Type de prestation | Prévisions crédits › 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
@@ -5304,7 +5024,7 @@ Ils regroupent divers crédits de fonctionnement tels que ceux des services, ain
 ###### . Les crédits liés aux installations (titre 3)
 
 <!-- tableau id=p121-t284 pages=121 -->
-Ces crédits comprennent en particulier les ressources nécessaires à l'achat du fioul domestique destiné au chauffage des formations de la marine assurant le soutien transverse des forces.
+- **Titre** : Ces crédits comprennent en particulier les ressources nécessaires à l'achat du fioul domestique destiné au chauffage des formations de la marine assurant le soutien transverse des forces.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -5314,7 +5034,7 @@ Ces crédits comprennent en particulier les ressources nécessaires à l'achat d
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p121-t394 pages=121 -->
-Ils correspondent aux droits réglementairement ouverts au personnel rattaché à la sous-action pour son alimentation.
+- **Titre** : Ils correspondent aux droits réglementairement ouverts au personnel rattaché à la sous-action pour son alimentation.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire moyen (€) |
 | --- | --- | --- | --- | --- |
@@ -5323,10 +5043,8 @@ Ils correspondent aux droits réglementairement ouverts au personnel rattaché �
 
 ##### Action n° 04 : Préparation des forces aériennes
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p121-t524 pages=121 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5346,7 +5064,6 @@ Cette sous-action intègre le haut commandement de l'armée de l'air ainsi que l
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 122 -->
 
 ###### II - Unités concernées
 
@@ -5398,7 +5115,6 @@ Cette sous-action regroupe le commandement de la force aérienne de combat (CFAC
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 123 -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5411,7 +5127,7 @@ Cette sous-action regroupe le commandement de la force aérienne de combat (CFAC
 ###### IV - Aspects financiers
 
 <!-- tableau id=p123-t253 pages=123 -->
-. les crédits activité permettant aux unités de s'entraîner. Ils regroupent principalement les crédits de carburants aéronautiques et de déplacement liés à la conduite des activités.
+- **Titre** : . les crédits activité permettant aux unités de s'entraîner. Ils regroupent principalement les crédits de carburants aéronautiques et de déplacement liés à la conduite des activités.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -5445,7 +5161,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 124 -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5458,7 +5173,7 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 ###### IV - Aspects financiers
 
 <!-- tableau id=p124-t236 pages=124 -->
-. les crédits activité permettant aux unités de s'entraîner. Ils regroupent principalement les crédits de carburants aéronautiques et de déplacement liés à la conduite des activités.
+- **Titre** : . les crédits activité permettant aux unités de s'entraîner. Ils regroupent principalement les crédits de carburants aéronautiques et de déplacement liés à la conduite des activités.
 
 | Type de prestation | Volume | Unité de référence | Coût unitaire (€) | Prévisions crédits 2006 (€) |
 | --- | --- | --- | --- | --- |
@@ -5493,7 +5208,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 125 -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5541,7 +5255,6 @@ Cette sous-action regroupe le commandement des forces de protection et de sécur
 
 <!-- p. 126 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 126 -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5552,7 +5265,7 @@ Cette sous-action regroupe le commandement des forces de protection et de sécur
 ###### IV - Aspects financiers
 
 <!-- tableau id=p126-t274 pages=126 -->
-. les crédits activité permettant aux unités de s'entraîner : Ils regroupent les crédits de déplacement et d'instruction spécifique liés à la conduite des activités.
+- **Titre** : . les crédits activité permettant aux unités de s'entraîner : Ils regroupent les crédits de déplacement et d'instruction spécifique liés à la conduite des activités.
 
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- |
@@ -5587,7 +5300,6 @@ Cette sous-action regroupe le commandement air des systèmes de surveillance, d'
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 127 -->
 
 III -  Activités principales des forces incluses dans la sous-action prévues en 2006 . Internationales : 41 activités programmées (exercices, échanges). . Nationales : participer à la mise en œuvre de la posture permanente de sûreté. Fournir les moyens issus du contrat opérationnel d'alerte de la posture permanente de sûreté et d'entraînement des forces. Fournir les moyens issus du contrat opérationnel de défense sol-air sur le territoire national. Mettre à disposition les capacités modulaires de projection. 2 exercices nationaux Air programmés.
 
@@ -5630,7 +5342,6 @@ Cette sous-action regroupe les crédits destinés à financer l'activité du com
 
 <!-- p. 128 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 128 -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5679,7 +5390,6 @@ Cette sous-action a pour but de fournir, en fonction des moyens disponibles, le 
 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 129 -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5688,7 +5398,7 @@ Cette sous-action a pour but de fournir, en fonction des moyens disponibles, le 
 ###### IV - Aspects financiers
 
 <!-- tableau id=p129-t204 pages=129 -->
-. les crédits activité permettant aux unités de s'entraîner. Ils regroupent les crédits de transport, de déplacement et d'instruction spécifique liés à la conduite des activités.
+- **Titre** : . les crédits activité permettant aux unités de s'entraîner. Ils regroupent les crédits de transport, de déplacement et d'instruction spécifique liés à la conduite des activités.
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -5730,7 +5440,6 @@ Cette sous-action regroupe l'ensemble des moyens dont la finalité est d'optimis
 
 <!-- p. 130 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 130 -->
 
 ###### IV - Aspects financiers
 
@@ -5776,7 +5485,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 
 <!-- p. 131 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 131 -->
 
 <!-- tableau id=p131-t078 pages=131 -->
 | Type de prestation | Volume | Unité de référence | Coût unitaire | Prévisions crédits › 2006 |
@@ -5823,7 +5531,6 @@ Cette sous-action regroupe les unités des 2 régions aériennes, les 35 bases a
 
 <!-- p. 132 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 132 -->
 
 . Interarmées : soutien des aéronefs des autres armées de passage.
 
@@ -5867,7 +5574,6 @@ Cette sous-action regroupe les unités des 2 régions aériennes, les 35 bases a
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 133 -->
 
 ###### CEAM
 
@@ -5888,7 +5594,7 @@ Les unités du CEAM sont : 1 escadron d'expérimentation drône, 1 escadron de s
 ###### IV - Aspects financiers
 
 <!-- tableau id=p133-t358 pages=133 -->
-. les crédits activité permettant aux unités de s'entraîner. Ils regroupent principalement les crédits de transport, de déplacement lié à la conduite des activités et d'instruction spécifique.
+- **Titre** : . les crédits activité permettant aux unités de s'entraîner. Ils regroupent principalement les crédits de transport, de déplacement lié à la conduite des activités et d'instruction spécifique.
 
 | Type de prestation | Prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -5909,10 +5615,8 @@ Les unités du CEAM sont : 1 escadron d'expérimentation drône, 1 escadron de s
 
 ##### Action n° 05 : Logistique interarmées
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p133-t689 pages=133 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5922,7 +5626,6 @@ Crédits demandés pour 2006
 
 <!-- p. 134 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 134 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -5940,10 +5643,8 @@ Placé sous l’autorité du CEMA, le SSA a pour mission prioritaire de soutenir
 
 En outre, l’exercice des compétences vétérinaires lui est rattaché. Enfin, il concourt au service public hospitalier.
 
-###### II - Unités concernées
-
 <!-- tableau id=p134-t393 pages=134 -->
-II -  Unités concernées
+- **Titre** : II -  Unités concernées
 
 | Type d'établissements | Nombre | Effectif (civils + militaires) |
 | --- | --- | --- |
@@ -5973,10 +5674,9 @@ Les ressources prises en compte dans cette partie concernent les crédits budgé
 
 <!-- p. 135 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 135 -->
 
 <!-- tableau id=p135-t155 pages=135 -->
-Les investissements liés à l'activité concernent l'achat de petits matériels médicaux et d'exploitation d'un montant supérieur à 600 €.
+- **Titre** : Les investissements liés à l'activité concernent l'achat de petits matériels médicaux et d'exploitation d'un montant supérieur à 600 €.
 
 | Type de prestation | Prévisions crédits 2006 |  | dont T V | Volume | Unité de référence | Coût unitaire |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5997,7 +5697,7 @@ Il s'agit des crédits d'entretien des structures qui regroupent les crédits d'
 ###### . Les crédits liés aux personnes (titre 3)
 
 <!-- tableau id=p135-t463 pages=135 -->
-Les dépenses d'investissement liées à l'homme correspondent aux achats de matériel de reprographie et de téléphonie.
+- **Titre** : Les dépenses d'investissement liées à l'homme correspondent aux achats de matériel de reprographie et de téléphonie.
 
 | Type de prestation | Prévisions crédits 2006 (€) | dont T 5 | Volume | Unité de référence | Coût unitaire (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -6018,12 +5718,9 @@ Cette sous-action regroupe 66 établissements pétroliers de stockage et de ravi
 
 <!-- p. 136 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 136 -->
-
-###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
 <!-- tableau id=p136-t107 pages=136 -->
-III -  Activités principales des forces incluses dans la sous-action prévues en 2006
+- **Titre** : III -  Activités principales des forces incluses dans la sous-action prévues en 2006
 
 | Activités principales | Volume de produit pétrolier (M3) |
 | --- | --- |
@@ -6068,7 +5765,6 @@ Cette sous-action regroupe des unités de soutien diverses telles que l'école i
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 137 -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -6104,10 +5800,8 @@ IV - Aspects financiers  Enveloppe globale (en titre 3) : 8 290 716 € (hors tr
 
 ##### Action n° 06 : Surcoûts liés aux opérations extérieures
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p137-t680 pages=137 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6117,14 +5811,11 @@ Crédits demandés pour 2006
 
 <!-- p. 138 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 138 -->
 
 ##### Action n° 07 : Surcoûts liés aux opérations intérieures
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p138-t147 pages=138 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6132,10 +5823,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 0 | 0 |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p138-t268 pages=138 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6143,23 +5832,19 @@ Crédits demandés pour 2006
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
 |  | Total pour le programme |  | n.d.** |  | 20.900.058.963 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 139 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p139-t246 pages=139 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 |  | Nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI › Autorisations d’engagement | 2005 | 2005 › Crédits de paiement | Crédits de paiement | Autorisations d’engagement | PLF › Autorisations d’engagement | 2006 | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6174,10 +5859,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  |  | * dont études du service |  | hydrographique et océanographique de la marine |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p139-t536 pages=139 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -6188,10 +5871,8 @@ Consolidation des emplois
 
 * L’emploi inscrit comme rémunéré par l’opérateur correspond à un effectif sous contrat d’engagement à titre bénévole.
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p139-t686 pages=139 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs › Académie de marine | Emplois en ETPT › 1* | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -6200,7 +5881,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 140 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 140 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -6236,12 +5916,9 @@ Surcoûts liés aux opérations intérieures
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 141 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p141-t136 pages=141 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -6295,7 +5972,6 @@ Le programme « Préparation et emploi des forces » contribue au programme « E
 
 <!-- p. 142 -->
 <!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
-<!-- pied-page: 142 -->
 
 z reçues d’autres programmes.
 
@@ -6307,7 +5983,6 @@ Les crédits du programme « Soutien de la politique de défense » reversés su
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 143 -->
 
 # Programme 212 :
 
@@ -6315,16 +5990,13 @@ Les crédits du programme « Soutien de la politique de défense » reversés su
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 144 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p144-t244 pages=144 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6341,10 +6013,8 @@ Autorisations d’engagement
 | Totaux |  | 894.984.951 | 799.037.295 | 1.254.825.656 | 95.464.191 | 3.044.312.093 | 63.716.800 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p144-t487 pages=144 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6363,14 +6033,11 @@ Crédits de paiement
 
 <!-- p. 145 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 145 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p145-t174 pages=145 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6383,10 +6050,8 @@ Autorisations d’engagement
 | Totaux | 786.897.687 | 810.757.563 | 1.120.580.890 | 31.204.980 | 2.749.441.120 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p145-t356 pages=145 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6401,12 +6066,9 @@ Crédits de paiement
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 146 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p146-t131 pages=146 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6432,14 +6094,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 147 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p147-t222 pages=147 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6468,7 +6127,6 @@ Action n°06 (5,43%)
 
 <!-- p. 148 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 148 -->
 
 ### Présentation du programme
 
@@ -6528,7 +6186,6 @@ Le décret n° 64-726 du 16 juillet 1964 modifié relatif aux attributions, à l
 
 <!-- p. 149 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 149 -->
 
 -des attributions particulières en matière de réglementation et de contrôle des matériels de guerre (art 10), d’inspection du travail et des installations classées (art 13), de propriété intellectuelle et de
 
@@ -6557,10 +6214,8 @@ Le service des moyens généraux (SMG) organise et met en œuvre les moyens néc
 
 Cet objectif vise à optimiser le coût des directions et services du SGA.
 
-###### Indicateur n° 1 : Dépense des fonctions support ministérielles / dépenses du ministère
-
 <!-- tableau id=p149-t573 pages=149 -->
-Indicateur n° 1 : Dépense des fonctions support ministérielles / dépenses du ministère
+- **Titre** : Indicateur n° 1 : Dépense des fonctions support ministérielles / dépenses du ministère
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6575,16 +6230,13 @@ Indicateur n° 1 : Dépense des fonctions support ministérielles / dépenses du
 
 <!-- p. 150 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 150 -->
 
 ###### Objectif n° 2 (du point de vue du citoyen) : Respecter les échéances juridiques ou légales.
 
 Cet objectif s’attache à mesurer la qualité des services rendus par l’administration à travers le respect des échéances portant sur la fonction juridique.
 
-###### Indicateur n° 1 : Proportion des décrets, dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
-
 <!-- tableau id=p150-t208 pages=150 -->
-Indicateur n° 1 : Proportion des décrets, dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
+- **Titre** : Indicateur n° 1 : Proportion des décrets, dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6620,7 +6272,6 @@ La mise en œuvre de ce dispositif repose sur une organisation adaptée, en cour
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 151 -->
 
 <!-- tableau id=p151-t078 pages=151 -->
 |  |
@@ -6641,10 +6292,8 @@ Par ailleurs, deux indicateurs relatifs au coût des m2 construits ou rénovés 
 
 Un indicateur, intitulé taux de vacance moyen des logements par armée et pour la gendarmerie permettra d’évaluer l’adéquation du parc aux besoins et l’efficacité de la chaîne logement.
 
-###### Indicateur n° 1 : Pourcentage de dépassement de la durée prévisionnelle des projets d’infrastructure
-
 <!-- tableau id=p151-t364 pages=151 -->
-Indicateur n° 1 : Pourcentage de dépassement de la durée prévisionnelle des projets d’infrastructure
+- **Titre** : Indicateur n° 1 : Pourcentage de dépassement de la durée prévisionnelle des projets d’infrastructure
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6657,10 +6306,8 @@ Indicateur n° 1 : Pourcentage de dépassement de la durée prévisionnelle des 
 
 - Sources des données : Cet indicateur qui devrait être produit par le service d’infrastructure de la défense (SID) en cours de constitution, ne sera pas disponible avant 2007.
 
-###### Indicateur n° 2 : Pourcentage de dépassement du coût initial des projets d’infrastructure
-
 <!-- tableau id=p151-t510 pages=151 -->
-Indicateur n° 2 : Pourcentage de dépassement du coût initial des projets d’infrastructure
+- **Titre** : Indicateur n° 2 : Pourcentage de dépassement du coût initial des projets d’infrastructure
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6673,10 +6320,8 @@ Indicateur n° 2 : Pourcentage de dépassement du coût initial des projets d’
 
 - Source des données : Cet indicateur qui devait être produit par le service de l’infrastructure de la défense (SID) en constitution, ne sera pas disponible avant 2007.
 
-###### Indicateur n° 3 : Coût du mètre carré construit et rénové
-
 <!-- tableau id=p151-t654 pages=151 -->
-Indicateur n° 3 : Coût du mètre carré construit et rénové
+- **Titre** : Indicateur n° 3 : Coût du mètre carré construit et rénové
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6691,12 +6336,9 @@ Indicateur n° 3 : Coût du mètre carré construit et rénové
 
 <!-- p. 152 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 152 -->
-
-###### Indicateur n° 4 : Coût d’intervention du service d’infrastructure
 
 <!-- tableau id=p152-t097 pages=152 -->
-Indicateur n° 4 : Coût d’intervention du service d’infrastructure
+- **Titre** : Indicateur n° 4 : Coût d’intervention du service d’infrastructure
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6709,10 +6351,8 @@ Indicateur n° 4 : Coût d’intervention du service d’infrastructure
 
 - Sources des données : cet indicateur qui devait être produit par le service d’infrastructure de la défense (SID) en cours de constitution, ne sera pas disponible avant 2007.
 
-###### Indicateur n° 5 : Taux de vacance moyen des logements par armée et pour la gendarmerie
-
 <!-- tableau id=p152-t254 pages=152 -->
-Indicateur n° 5 : Taux de vacance moyen des logements par armée et pour la gendarmerie
+- **Titre** : Indicateur n° 5 : Taux de vacance moyen des logements par armée et pour la gendarmerie
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6727,10 +6367,8 @@ Déclinaison de l’indicateur par armée et pour la gendarmerie
 
 - Sources des données : cet indicateur qui devait être produit par le service d’infrastructure de la défense (SID) en cours de constitution, ne sera pas produit avant 2007.
 
-###### Indicateur n° 6 : Dépense de fonctionnement des services d’infrastructure et de la DMPA (SDP/MRAI) rapporté au budget total de la fonction
-
 <!-- tableau id=p152-t408 pages=152 -->
-Indicateur n° 6 : Dépense de fonctionnement des services d’infrastructure et de la DMPA (SDP/MRAI) rapporté au budget total de la fonction
+- **Titre** : Indicateur n° 6 : Dépense de fonctionnement des services d’infrastructure et de la DMPA (SDP/MRAI) rapporté au budget total de la fonction
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6743,10 +6381,8 @@ Indicateur n° 6 : Dépense de fonctionnement des services d’infrastructure et
 
 - Sources des données : cet indicateur qui devait être produit par le service d’infrastructure de la défense (SID) en cours de constitution, ne sera pas disponible avant 2007.
 
-###### Indicateur n° 7 : Coût total (maintenance/exploitation/location) du mètre carré loué
-
 <!-- tableau id=p152-t532 pages=152 -->
-Indicateur n° 7 : Coût total (maintenance/exploitation/location) du mètre carré loué
+- **Titre** : Indicateur n° 7 : Coût total (maintenance/exploitation/location) du mètre carré loué
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6763,10 +6399,8 @@ Déclinaison de l’indicateur par type de locaux (distinguer locaux banalisés,
 
 ###### Indicateur n° 8 : Taux moyen de réalisation des exigences techniques pour les opérations d’infrastructure (hors logement)
 
-###### : exigences techniques réalisées/exigences techniques spécifiées
-
 <!-- tableau id=p152-t704 pages=152 -->
-: exigences techniques réalisées/exigences techniques spécifiées
+- **Titre** : : exigences techniques réalisées/exigences techniques spécifiées
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6777,7 +6411,6 @@ Déclinaison de l’indicateur par type de locaux (distinguer locaux banalisés,
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 153 -->
 
 ###### Précisions méthodologiques :
 
@@ -6800,10 +6433,8 @@ L'instance de pilotage du ministère est la commission des SIAG, présidée par 
 
 Cet objectif vise à rationaliser le développement des projets informatiques. Le respect de cet objectif sera assuré au moyens de deux indicateurs ; l’un portant sur la mutualisation des projets informatiques, l’autre sur la maîtrise des coûts.
 
-###### Indicateur n° 1 : Part du budget annuel des projets de système d’information et de gestion allouée à des projets concernant au moins trois grands organismes subordonnés au ministre.
-
 <!-- tableau id=p153-t476 pages=153 -->
-Indicateur n° 1 : Part du budget annuel des projets de système d’information et de gestion allouée à des projets concernant au moins trois grands organismes subordonnés au ministre.
+- **Titre** : Indicateur n° 1 : Part du budget annuel des projets de système d’information et de gestion allouée à des projets concernant au moins trois grands organismes subordonnés au ministre.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6818,10 +6449,8 @@ Indicateur n° 1 : Part du budget annuel des projets de système d’information
 
 - Explications sur la construction de l’indicateur : les données nécessaires seront fiabilisées au cours du 2ème semestre 2005, ce qui permettra le calcul de l'indicateur pour 2005 et la prévision pour 2006.
 
-###### Indicateur n° 2 : Pourcentage de dépassement du coût initial des projets.
-
 <!-- tableau id=p153-t676 pages=153 -->
-Indicateur n° 2 : Pourcentage de dépassement du coût initial des projets.
+- **Titre** : Indicateur n° 2 : Pourcentage de dépassement du coût initial des projets.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6830,7 +6459,6 @@ Indicateur n° 2 : Pourcentage de dépassement du coût initial des projets.
 
 <!-- p. 154 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 154 -->
 
 ###### Précisions méthodologiques :
 
@@ -6860,10 +6488,8 @@ Le respect de cet objectif est mesuré au moyen de deux indicateurs. Ces indicat
 
 -établir les coûts de fonctionnement de l'action sociale.
 
-###### Indicateur n° 1 : Proportion des aides accordées dans un délai inférieur à 14 jours.
-
 <!-- tableau id=p154-t620 pages=154 -->
-Indicateur n° 1 : Proportion des aides accordées dans un délai inférieur à 14 jours.
+- **Titre** : Indicateur n° 1 : Proportion des aides accordées dans un délai inférieur à 14 jours.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6876,7 +6502,6 @@ Indicateur n° 1 : Proportion des aides accordées dans un délai inférieur à 
 
 <!-- p. 155 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 155 -->
 
 - Sources des données : Synthèse annuelle de "Meryon directeur local" (application informatique de suivi des prestations traitées par les directions locales de l'action sociale). Validation définitive des données de l'année n au printemps de l'année n+1 par la sous-direction des actions sociales de la DFP.
 
@@ -6884,10 +6509,8 @@ Indicateur n° 1 : Proportion des aides accordées dans un délai inférieur à 
 
 ###### Objectif n° 6 : Allouer les prestations d’action sociale au moindre coût.
 
-###### Indicateur n° 1 : Coût d’intervention de l’action sociale
-
 <!-- tableau id=p155-t248 pages=155 -->
-Indicateur n° 1 : Coût d’intervention de l’action sociale
+- **Titre** : Indicateur n° 1 : Coût d’intervention de l’action sociale
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6906,16 +6529,13 @@ Indicateur n° 1 : Coût d’intervention de l’action sociale
 
 <!-- p. 156 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 156 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p156-t240 pages=156 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6938,12 +6558,9 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 
 <!-- p. 157 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 157 -->
-
-#### Emplois exprimés en ETPT et répartis par catégorie
 
 <!-- tableau id=p157-t125 pages=157 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
 | --- | --- | --- | --- | --- | --- |
@@ -6957,7 +6574,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Volontaires |  | 52 | 158 | \+106 | 3.415.643 |
 | Total |  | 10.273 | 10.466 | \+193 | 594.662.300 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** y compris prestations sociales et allocations diverses.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** y compris prestations sociales et allocations diverses.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -6984,7 +6601,6 @@ Les coûts moyens sont les suivants :
 
 <!-- p. 158 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 158 -->
 
 - volontaires : 26.895 €
 
@@ -7034,7 +6650,6 @@ Pour le personnel militaire, le budget 2006 permet de poursuivre l'effort d'amé
 
 <!-- p. 159 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 159 -->
 
 Le PACM permet la poursuite au titre II de la revalorisation de l'indemnité pour charges militaires (ICM), à hauteur de 25,96 M€.
 
@@ -7084,7 +6699,6 @@ PAGRE : Plan d'adaptation des grades aux responsabilités exercées
 
 <!-- p. 160 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 160 -->
 
 TCT (ou Technicien ICT) : Technicien ingénieur cadre technico-commercial
 
@@ -7136,14 +6750,13 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 66
 
 <!-- p. 161 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 161 -->
 
 ##### Éléments salariaux
 
 ###### 1. Détail des mesures générales
 
 <!-- tableau id=p161-t154 pages=161 -->
-Les principales mesures générales affectant le programme se décomposent comme suit :
+- **Titre** : Les principales mesures générales affectant le programme se décomposent comme suit :
 
 | Mesures générales | + | Montant › (en milliers d'euros) |
 | --- | --- | --- |
@@ -7169,14 +6782,13 @@ Le solde positif de +193 en faveur de ce programme tient quasi exclusivement aux
 
 <!-- p. 162 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 162 -->
 
 ###### Principales mesures catégorielles
 
 ###### Les mesures statutaires
 
 <!-- tableau id=p162-t156 pages=162 -->
-Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
+- **Titre** : Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
 
 | Mesures catégorielles relatives au statut | Montant (en milliers d'euros ) |  |
 | --- | --- | --- |
@@ -7188,7 +6800,7 @@ Les principales mesures catégorielles relatives aux statuts qui affectent le pr
 ###### Les mesures indemnitaires
 
 <!-- tableau id=p162-t392 pages=162 -->
-Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit :
+- **Titre** : Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit :
 
 | Mesures catégorielles relatives au régime indemnitaire | + | Montant (en milliers d'euros ) |
 | --- | --- | --- |
@@ -7199,12 +6811,9 @@ Les principales mesures catégorielles relatives au régime indemnitaire qui aff
 
 <!-- p. 163 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 163 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p163-t122 pages=163 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -7237,7 +6846,6 @@ L'action 6 regroupe la masse salariale et les effectifs de l'ensemble de la fonc
 
 <!-- p. 164 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 164 -->
 
 ##### Autres éléments
 
@@ -7256,7 +6864,7 @@ Sur les 6 370 000 € de crédits prévus au titre II de l'action 6 du programme
 ###### Mise en œuvre de la loi de programmation militaire et de la loi organique pour la sécurité intérieure
 
 <!-- tableau id=p164-t376 pages=164 -->
-Ce programme comprend les crédits suivants ouverts au titre de la loi de programmation militaire (LPM) et de la loi organique pour la sécurité intérieure (LOPSI).
+- **Titre** : Ce programme comprend les crédits suivants ouverts au titre de la loi de programmation militaire (LPM) et de la loi organique pour la sécurité intérieure (LOPSI).
 
 |  | Autorisation d'engagement › Titre 2 | Autorisation d'engagement › Titre 3 | Autorisation d'engagement › Titre 5 | Autorisation d'engagement › Titre 6 | Autorisation d'engagement › TOTAL | Crédits de paiement › Titre 2 | Crédits de paiement › Titre 3 | Crédits de paiement › Titre 5 | Crédits de paiement › Titre 6 | Crédits de paiement › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7272,10 +6880,8 @@ Ce programme comprend les crédits suivants ouverts au titre de la loi de progra
 
 ##### Action n° 01 : Direction et pilotage
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p164-t636 pages=164 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7285,7 +6891,6 @@ Crédits demandés pour 2006
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 165 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -7307,10 +6912,8 @@ Les subventions pour charges de services publics de cette action sont consacrée
 
 Les crédits de transferts aux autres collectivités de cette action sont consacrés à divers organismes, qui conduisent des recherches sensibles en matière de défense. Ces crédits correspondent à 265 000 € d'autorisations d'engagement et à 265 000 € de crédits de paiement.
 
-##### Coûts synthétiques
-
 <!-- tableau id=p165-t460 pages=165 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Type de prestation | Prévisions 2006 | Volume | Unité | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -7324,10 +6927,8 @@ Coûts synthétiques
 
 ##### Action n° 02 : Fonction de contrôle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p165-t656 pages=165 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7337,7 +6938,6 @@ Crédits demandés pour 2006
 
 <!-- p. 166 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 166 -->
 
 ##### Ventilation des effectifs
 
@@ -7359,10 +6959,8 @@ Les dépenses de déplacement correspondent aux missions de contrôle conduites 
 
 Les frais engagés au titre des formations permettent d'assurer aux contrôleurs du CGA le niveau de qualification technique nécessaire à leurs missions de contrôle ou d'expertise.
 
-##### Coûts synthétiques
-
 <!-- tableau id=p166-t439 pages=166 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Type de prestation | Prévisions 2006 | Volume | Unité | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -7374,10 +6972,8 @@ Coûts synthétiques
 
 ##### Action n° 03 : Gestion centrale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p166-t619 pages=166 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7391,7 +6987,6 @@ Cette action regroupe les effectifs du secrétariat général pour l'administrat
 
 <!-- p. 167 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 167 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -7443,7 +7038,6 @@ Les crédits consacrés aux mesures d'aides au départ et à la politique de rec
 
 <!-- p. 168 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 168 -->
 
 Le recrutement des personnels de qualité passe par une offre globale, compétitive et attrayante où l'existence d'une organisation de reconversion efficace joue un rôle essentiel.
 
@@ -7487,12 +7081,9 @@ Les projets se répartissent en trois types :
 
 <!-- p. 169 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 169 -->
-
-##### Coûts synthétiques
 
 <!-- tableau id=p169-t105 pages=169 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Type de prestation | Prévisions 2006 | Volume | Unité | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -7516,10 +7107,8 @@ Coûts synthétiques
 
 ##### Action n° 04 : Politique immobilière
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p169-t395 pages=169 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7536,7 +7125,7 @@ Ce sont les crédits alloués au fonctionnement du nouveau Service d'infrastruct
 ##### DÉPENSES D’INVESTISSEMENT
 
 <!-- tableau id=p169-t620 pages=169 -->
-Dépenses d'investissement (LPM + LOPSI) en M€ courants
+- **Titre** : Dépenses d'investissement (LPM + LOPSI) en M€ courants
 
 | Programme | Action | AP/AE › LFI 2005 | AP/AE › 2006 | CP › LFI 2005 | CP › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -7545,10 +7134,9 @@ Dépenses d'investissement (LPM + LOPSI) en M€ courants
 
 <!-- p. 170 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 170 -->
 
 <!-- tableau id=p170-t091 pages=170 -->
-Ventilation par système de force
+- **Titre** : Ventilation par système de force
 
 | Système de force | AP/AE › LFI 2005 | AP/AE › 2006 | CP › LFI 2005 | CP › 2006 |
 | --- | --- | --- | --- | --- |
@@ -7570,7 +7158,7 @@ PREP : Préparation et maintien de la capacité opérationnelle
 \1. Les programmes d'infrastructure
 
 <!-- tableau id=p170-t327 pages=170 -->
-Ventilation des programmes d'infrastructure par système de force
+- **Titre** : Ventilation des programmes d'infrastructure par système de force
 
 |  |  | AP/AE | AP/AE | CP | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -7608,14 +7196,11 @@ centre opérationnel des forces nucléaires (COFN) ; direction du renseignement 
 
 <!-- p. 171 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 171 -->
 
 - réinstaller, provisoirement ou définitivement des organismes de l'ISG impactés par le PSP et notamment l'EMAT : la réinstallation sur l'ISG et l'Ecole militaire de divers organismes (EMA, OED, DAR, CF, DPSD) et en particulier de l'EMAT dans un bâtiment à reconstruire à l'Ecole militaire dans des conditions de sécurité et de fonctionnement optimisées ; extension du centre d'alimentation de l'Ecole militaire pour répondre à l'augmentation des effectifs.
 
-###### II- CALENDRIER - DATES CLES
-
 <!-- tableau id=p171-t155 pages=171 -->
-II- CALENDRIER - DATES CLES
+- **Titre** : II- CALENDRIER - DATES CLES
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -7625,7 +7210,7 @@ II- CALENDRIER - DATES CLES
 ###### III - ASPECTS FINANCIERS
 
 <!-- tableau id=p171-t331 pages=171 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 | Ressources › Antérieurement | AE | CP 4,03 | Ressources › Antérieurement à | AE | CP 0,75 |
 | --- | --- | --- | --- | --- | --- |
@@ -7639,10 +7224,8 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 Ce second volet du programme n'ayant pas été doté en LFI 2005, les ressources nécessaires ont été dégagées en gestion.
 
-###### Coût total prévisionnel du programme
-
 <!-- tableau id=p171-t478 pages=171 -->
-Coût total prévisionnel du programme
+- **Titre** : Coût total prévisionnel du programme
 
 |  |  |
 | --- | --- |
@@ -7671,14 +7254,11 @@ Dans le cadre de sa mission de soutien des forces, cette reconstruction permet a
 
 <!-- p. 172 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 172 -->
 
 Lyonnaise, Région parisienne) (10 à 15% de sa capacité). Elle contribue au soutien de la zone sud et du risque spécifique de la façade méditerranéenne. L’HIA Sainte Anne présente l’avantage d’avoir un accès facile par voies aérienne et maritime. L'hôpital dispose, entre autres d’un centre de traitement des blessés radio contaminés (civils ou militaires) pour la Région Maritime Méditerranée dans l’hypothèse d’accidents nucléaires sur des bâtiments de la marine nationale.
 
-###### II- CALENDRIER - DATES CLES
-
 <!-- tableau id=p172-t155 pages=172 -->
-II- CALENDRIER - DATES CLES
+- **Titre** : II- CALENDRIER - DATES CLES
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -7691,10 +7271,8 @@ II- CALENDRIER - DATES CLES
 
 ###### III - ASPECTS FINANCIERS
 
-###### Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p172-t312 pages=172 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | 2006 | TOTAL |
 | --- | --- | --- |
@@ -7702,10 +7280,8 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 | CP | 79,45 | 79,45 |
 <!-- /tableau -->
 
-###### Utilisation des crédits de paiements au titre de l'année 2006
-
 <!-- tableau id=p172-t407 pages=172 -->
-Utilisation des crédits de paiements au titre de l'année 2006
+- **Titre** : Utilisation des crédits de paiements au titre de l'année 2006
 
 | Paiements sur AE ouvertes antérieurement à 2006 | + | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7746,7 +7322,6 @@ Soutien du matériel :
 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 173 -->
 
 Simulation :
 
@@ -7758,10 +7333,8 @@ Commandement :
 
 Les principales opérations d’infrastructure (bâtiment de maintenance et de remisage, bâtiment simulation) doivent être réalisées en fonction du cadencement de la livraison des systèmes d’armes (TIGRE et simulateurs). Le périmètre final de l’infrastructure dédiée aux TIGRE et aux simulateurs est donc dépendant du volume global de ces systèmes d’armes.
 
-###### II- CALENDRIER - DATES CLES
-
 <!-- tableau id=p173-t226 pages=173 -->
-II- CALENDRIER - DATES CLES
+- **Titre** : II- CALENDRIER - DATES CLES
 
 |  |  | Référence |
 | --- | --- | --- |
@@ -7773,10 +7346,8 @@ II- CALENDRIER - DATES CLES
 
 ###### III ASPECTS FINANCIERS
 
-###### Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p173-t361 pages=173 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | 2006 | TOTAL |
 | --- | --- | --- |
@@ -7784,10 +7355,8 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 | CP | 30,05 | 30,05 |
 <!-- /tableau -->
 
-###### Utilisation des crédits de paiements au titre de l'année 2006
-
 <!-- tableau id=p173-t456 pages=173 -->
-Utilisation des crédits de paiements au titre de l'année 2006
+- **Titre** : Utilisation des crédits de paiements au titre de l'année 2006
 
 | Paiements sur AE ouvertes antérieurement à 2006 | + | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7818,7 +7387,6 @@ Les travaux prévus comportent principalement la construction de :
 
 <!-- p. 174 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 174 -->
 
 - 4 bâtiments destinés à recevoir les simulateurs ;
 
@@ -7834,10 +7402,8 @@ Les travaux prévus comportent principalement la construction de :
 
 Les principales opérations d’infrastructure (bâtiment de maintenance et de remisage, bâtiment simulation) ont été ou seront réalisées en fonction du cadencement de la livraison des systèmes d’armes (TIGRE et simulateurs). Le périmètre final de l’infrastructure de la simulation est maintenant stabilisé puisque les Allemands et les Français ont déterminé la cible finale en simulateurs ; de ce fait, la cinquième travée du bâtiment simulation ne sera pas réalisée.
 
-###### II- CALENDRIER - DATES CLES
-
 <!-- tableau id=p174-t263 pages=174 -->
-II- CALENDRIER - DATES CLES
+- **Titre** : II- CALENDRIER - DATES CLES
 
 | Evénements › Dossier de lancement de la réalisation › Dossier de suivi n°4 | Dates › 5 octobre 2000 › 15 mars 2004 | Référence initiale |
 | --- | --- | --- |
@@ -7846,10 +7412,8 @@ II- CALENDRIER - DATES CLES
 
 ###### III - ASPECTS FINANCIERS
 
-###### Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p174-t415 pages=174 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | 2006 | TOTAL |
 | --- | --- | --- |
@@ -7857,10 +7421,8 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 | CP | 5,27 | 5,27 |
 <!-- /tableau -->
 
-###### Utilisation des crédits de paiements au titre de l'année 2006
-
 <!-- tableau id=p174-t506 pages=174 -->
-Utilisation des crédits de paiements au titre de l'année 2006
+- **Titre** : Utilisation des crédits de paiements au titre de l'année 2006
 
 | Paiements sur AE ouvertes antérieurement à 2006 | + | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7887,7 +7449,6 @@ Le but du programme est de réaliser les infrastructures nécessaires :
 
 <!-- p. 175 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 175 -->
 
 Les travaux prévus comportent principalement les constructions suivantes :
 
@@ -7901,10 +7462,8 @@ Simulation :
 
 Les principales opérations d’infrastructure (bâtiment de maintenance et de remisage, bâtiment simulation) doivent être réalisées en fonction du cadencement de la livraison des systèmes d’armes (chars et simulateurs). Le périmètre final de l’infrastructure dédiée aux chars LECLERC et aux simulateurs est donc dépendant du volume global de ces systèmes d’armes.
 
-###### II - CALENDRIER - DATES CLES
-
 <!-- tableau id=p175-t226 pages=175 -->
-II - CALENDRIER - DATES CLES
+- **Titre** : II - CALENDRIER - DATES CLES
 
 |  |  | Référence |
 | --- | --- | --- |
@@ -7916,10 +7475,8 @@ II - CALENDRIER - DATES CLES
 
 ###### III - ASPECTS FINANCIERS
 
-###### Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p175-t355 pages=175 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | 2006 | TOTAL |
 | --- | --- | --- |
@@ -7927,10 +7484,8 @@ Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 | CP | 11,72 | 11,72 |
 <!-- /tableau -->
 
-###### Utilisation des crédits de paiements au titre de l'année 2006
-
 <!-- tableau id=p175-t453 pages=175 -->
-Utilisation des crédits de paiements au titre de l'année 2006
+- **Titre** : Utilisation des crédits de paiements au titre de l'année 2006
 
 | Paiements sur AE ouvertes antérieurement à 2006 | + | Paiements sur AE ouvertes antérieurement à 2006 › Avant 2006 | Paiements sur AE ouvertes antérieurement à 2006 › 2006 | Paiements sur AE ouvertes antérieurement à 2006 › Total | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 | Paiements sur AE ouvertes en 2006 › 2006 | Paiements sur AE ouvertes en 2006 › Après 2006 | Paiements sur AE ouvertes en 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7961,7 +7516,6 @@ Le second volet présente la répartition des autres crédits d'investissement. 
 
 <!-- p. 176 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 176 -->
 
 a. Les opérations structurantes pour l'accomplissement des missions (458 M€)
 
@@ -8017,7 +7571,6 @@ Fondée sur les schémas directeurs interarmées, la ressource 2006 permettra à
 
 <!-- p. 177 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 177 -->
 
 -l'amélioration des conditions de travail et de vie des personnels de la défense ;
 
@@ -8071,7 +7624,6 @@ Les ressources consacrées à la maintenance lourde des immeubles sont employée
 
 <!-- p. 178 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 178 -->
 
 Ces opérations d'entretien lourd sont souvent réalisées en régie mais pour certaines installations, comme les installations nucléaires, ou pyrotechniques, ces prestations sont externalisées du fait de leur caractère industriel.
 
@@ -8139,12 +7691,11 @@ Il s'agit de subventions pour la construction de casernes et de subventions d'in
 
 <!-- p. 179 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 179 -->
 
 ##### Coûts synthétiques
 
 <!-- tableau id=p179-t138 pages=179 -->
-\1. Total agrégat LPM + LOPSI
+- **Titre** : 1. Total agrégat LPM + LOPSI
 
 | Programme | Action | AP/AE › LFI 2005 | AP/AE › 2006 | CP › LFI 2005 | CP › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -8152,7 +7703,7 @@ Il s'agit de subventions pour la construction de casernes et de subventions d'in
 <!-- /tableau -->
 
 <!-- tableau id=p179-t240 pages=179 -->
-\2. Ventilation par système de force
+- **Titre** : 2. Ventilation par système de force
 
 | Système de force | AP/AE › LFI 2005 | AP/AE › 2006 | CP › LFI 2005 | CP › 2006 |
 | --- | --- | --- | --- | --- |
@@ -8172,7 +7723,7 @@ TER : Maîtrise du milieu aéroterrestre
 PREP : Préparation et maintien de la capacité opérationnelle
 
 <!-- tableau id=p179-t491 pages=179 -->
-\3. Ventilation des programmes d'infrastructure par système de force
+- **Titre** : 3. Ventilation des programmes d'infrastructure par système de force
 
 | Système de force | Nom du programme | AP/AE › LFI 2005 | AP/AE › 2006 | CP › LFI 2005 | CP › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -8184,19 +7735,16 @@ PREP : Préparation et maintien de la capacité opérationnelle
 | S/Total PREP |  | 43,85 | 87,63 | 71,98 | 89,39 |
 | Total |  | 49 | 91 | 86 | 101 |
 
-* Les ressources complémentaires qui seraient nécessaires en gestion devront être dégagées sur les ressources du programme qui pourront être abondées par des ressources de Compte d’affectation spéciale « valorisation du patrimoine immobilier de l’Etat ».
+- **Note** : * Les ressources complémentaires qui seraient nécessaires en gestion devront être dégagées sur les ressources du programme qui pourront être abondées par des ressources de Compte d’affectation spéciale « valorisation du patrimoine immobilier de l’Etat ».
 <!-- /tableau -->
 
 <!-- p. 180 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 180 -->
 
 ##### Action n° 05 : Systèmes d’information, d’administration et de gestion
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p180-t147 pages=180 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8248,7 +7796,6 @@ Les crédits consacrés aux programmes relatifs au secteur "soutien du personnel
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 181 -->
 
 Outre le maintien des applications existantes, les dépenses sont relatives à la poursuite du déploiement de l'application de gestion des cercles et mess de l'armée de terre, ainsi que le début de la réalisation du système d'information relatif à l'habillement.
 
@@ -8274,10 +7821,8 @@ Ce poste correspond au renouvellement périodique d'une partie du parc matériel
 
 ##### Action n° 06 : Action sociale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p181-t417 pages=181 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8301,7 +7846,6 @@ Les crédits prévus pour les secours (4,13 M€) comprennent les chèques socia
 
 <!-- p. 182 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 182 -->
 
 La défense a lancé une action particulièrement significative dans le domaine de la petite enfance qui prend la forme notamment de réservation de places dans les établissements de garde au profit des ressortissants de la défense et s’est traduite également par la création d'une prestation pour la garde d'enfants en horaires atypiques des parents.
 
@@ -8337,12 +7881,9 @@ Les associations bénéficiaires de subventions sont les associations qui jouent
 
 <!-- p. 183 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 183 -->
-
-##### Coûts synthétiques
 
 <!-- tableau id=p183-t105 pages=183 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Type de prestation | Prévisions 2006 | Volume | Unité | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -8361,10 +7902,8 @@ Coûts synthétiques
 | Etablissements sociaux | 4 895 010 | 30 | établissement | 163 167 |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p183-t367 pages=183 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8372,23 +7911,19 @@ Coûts synthétiques
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
 |  | Total pour le programme |  | n.d.** |  | 2.908.033.563 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 184 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 184 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p184-t241 pages=184 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8407,7 +7942,6 @@ Cet opérateur est présenté de manière détaillée dans le programme "recherc
 
 <!-- p. 185 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 185 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -8455,12 +7989,9 @@ PRÉPARATION ET EMPLOI DES FORCES
 
 <!-- p. 186 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 186 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p186-t136 pages=186 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -8509,7 +8040,6 @@ Elle regroupe les directions (Direction des affaires financières, Direction des
 
 <!-- p. 187 -->
 <!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
-<!-- pied-page: 187 -->
 
 Les crédits de cette action sont ventilés au prorata des effectifs des actions de politique publique des programmes relevant du périmètre de gestion du ministère de la Défense.
 
@@ -8543,7 +8073,6 @@ Les crédits de cette action sont ventilés au prorata des effectifs des actions
 
 <!-- p. 189 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 189 -->
 
 # Programme 146 :
 
@@ -8551,16 +8080,13 @@ Les crédits de cette action sont ventilés au prorata des effectifs des actions
 
 <!-- p. 190 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 190 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p190-t244 pages=190-192 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8654,12 +8180,9 @@ Autorisations d’engagement
 
 <!-- p. 192 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 192 -->
-
-#### Crédits de paiement
 
 <!-- tableau id=p192-t442 pages=192-194 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -8753,18 +8276,14 @@ Crédits de paiement
 
 <!-- p. 194 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 194 -->
 
 <!-- p. 195 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 195 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p195-t174 pages=195 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8776,10 +8295,8 @@ Autorisations d’engagement
 | Totaux | 899.802.657 | 423.422.253 | 8.498.708.815 | 3.187.500 | 9.825.121.225 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p195-t351 pages=195 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8793,12 +8310,9 @@ Crédits de paiement
 
 <!-- p. 196 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 196 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p196-t131 pages=196 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8822,14 +8336,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 197 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 197 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p197-t222 pages=197 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8855,7 +8366,6 @@ Action n°05 (19,79%)
 
 <!-- p. 198 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 198 -->
 
 ### Présentation du programme
 
@@ -8913,7 +8423,6 @@ La cinquième action et les cinq dernières sous-actions correspondantes regroup
 
 <!-- p. 199 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 199 -->
 
 Fonctions opérationnelles de la composante terrestre : aéromobilité, combat embarqué, combat débarqué antichar, défense sol-air, frappes dans la profondeur, guerre électronique, simulation, systèmes d’information et de communication (SIC), renseignement, mobilité logistique, agencement de l’espace terrestre, autres opérations d’armement des forces terrestres.
 
@@ -8947,7 +8456,6 @@ cette fonction opérationnelle, composée de cinq sous-actions, concerne les op�
 
 <!-- p. 200 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 200 -->
 
 ##### Action n° 02 : Équipement des forces terrestres
 
@@ -8987,7 +8495,6 @@ mettent en œuvre, notamment, les réseaux nécessaires au traitement de l’inf
 
 <!-- p. 201 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 201 -->
 
 - agencement de l’espace terrestre : ensemble des activités permettant de rendre le terrain conforme aux besoins de l’action. Il s’agit d’aider au déploiement des forces amies ou de réduire les possibilités de mouvement de l’adversaire en entravant sa progression par la mise en œuvre d’obstacles. Il s’agit, également, de permettre l’installation des forces amies.
 
@@ -9037,7 +8544,6 @@ SCALP-EG, AASM) : réaliser ou moderniser  les moyens de la composante navale n�
 
 <!-- p. 202 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 202 -->
 
 ##### Action n° 04 : Équipement des forces aériennes
 
@@ -9085,7 +8591,6 @@ FASF) a pour finalité la fourniture des équipements nécessaires à l’exerci
 
 <!-- p. 203 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 203 -->
 
 ##### Action n° 05 : Préparation et conduite des opérations d’armement
 
@@ -9147,7 +8652,6 @@ L’ensemble des crédits du BOP DGA afférents aux rémunérations et charges s
 
 <!-- p. 204 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 204 -->
 
 ###### Nucléaire
 
@@ -9187,12 +8691,9 @@ Afin de disposer d’une vue complète sur la réalisation des équipements de c
 
 <!-- p. 205 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 205 -->
-
-###### Indicateur n° 1 : Taux de réalisation des équipements principaux de la composante interarmées
 
 <!-- tableau id=p205-t097 pages=205 -->
-Indicateur n° 1 : Taux de réalisation des équipements principaux de la composante interarmées
+- **Titre** : Indicateur n° 1 : Taux de réalisation des équipements principaux de la composante interarmées
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9248,7 +8749,6 @@ En 2006, les programmes d’armement suivis par l’EMA vont ainsi contribuer, d
 
 <!-- p. 206 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 206 -->
 
 ###### Sous-indicateur 1.2 : Evolution annuelle moyenne des devis à terminaison de la composante interarmées
 
@@ -9274,10 +8774,8 @@ Source des données : Cet indicateur est établi par la DGA à partir du contrô
 
 Explications : A partir de 2007, ce sous-indicateur traduira l'évolution des performances techniques des opérations d'armement du périmètre considéré.
 
-###### Indicateur n° 2 : Taux de réalisation des équipements principaux de l’armée de terre
-
 <!-- tableau id=p206-t444 pages=206 -->
-Indicateur n° 2 : Taux de réalisation des équipements principaux de l’armée de terre
+- **Titre** : Indicateur n° 2 : Taux de réalisation des équipements principaux de l’armée de terre
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9295,7 +8793,6 @@ Les principaux programmes d’armement terrestres concernés sont l’hélicopt�
 
 <!-- p. 207 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 207 -->
 
 - Sources des données : Cet indicateur est établi par l’EMAT à partir d’éléments fournis par la DGA. Il s’agit d’un indicateur nouveau, construit à partir de 2005.
 
@@ -9329,10 +8826,8 @@ Source des données : Cet indicateur est établi par la DGA à partir du contrô
 
 Explications : A partir  de 2007, ce sous-indicateur traduira l'évolution des performances techniques des opérations d'armement du périmètre considéré.
 
-###### Indicateur n° 3 : Taux de réalisation des équipements principaux de la marine
-
 <!-- tableau id=p207-t572 pages=207 -->
-Indicateur n° 3 : Taux de réalisation des équipements principaux de la marine
+- **Titre** : Indicateur n° 3 : Taux de réalisation des équipements principaux de la marine
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9348,7 +8843,6 @@ Les principaux programmes d'armement navals concernés sont :
 
 <!-- p. 208 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 208 -->
 
 - adaptation ASMP A sur le Rafale,
 
@@ -9430,7 +8924,6 @@ Explications sur la construction de l'indicateur : L'indicateur s'appuie sur les
 
 <!-- p. 209 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 209 -->
 
 L’affaire est une commande, une livraison, un jalon technique ou une étape importante du programme à franchir dans l’année considérée.
 
@@ -9462,10 +8955,8 @@ Source des données : Cet indicateur est établi par la DGA à partir du contrô
 
 Explications : A partir de 2007, ce sous-indicateur  traduira l'évolution des performances techniques des opérations d'armement du périmètre considéré.
 
-###### Indicateur n° 4 : Taux de réalisation des équipements principaux de l’armée de l’air
-
 <!-- tableau id=p209-t582 pages=209 -->
-Indicateur n° 4 : Taux de réalisation des équipements principaux de l’armée de l’air
+- **Titre** : Indicateur n° 4 : Taux de réalisation des équipements principaux de l’armée de l’air
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9479,7 +8970,6 @@ Les principaux programmes d’armement aérien concernés sont le Rafale, le Mir
 
 <!-- p. 210 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 210 -->
 
 ###### Sous-indicateur 4.1 : progression dans la réalisation des opérations d’armement de l’armée de l’air
 
@@ -9517,10 +9007,8 @@ Source des données : ce sous-indicateur est établi par la DGA à partir du con
 
 Explications : à partir de 2007, ce sous-indicateur  traduira l'évolution des performances techniques des opérations d'armement du périmètre considéré.
 
-###### Indicateur n° 5 : Qualité de la dépense pour l’équipement des forces
-
 <!-- tableau id=p210-t648 pages=210 -->
-Indicateur n° 5 : Qualité de la dépense pour l’équipement des forces
+- **Titre** : Indicateur n° 5 : Qualité de la dépense pour l’équipement des forces
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9532,7 +9020,6 @@ La finalité de cet indicateur est de contrôler le montant des intérêts morat
 
 <!-- p. 211 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 211 -->
 
 ###### Sous-indicateur 5.1 : Montants des intérêts moratoires versés.
 
@@ -9558,10 +9045,8 @@ Les intérêts moratoires sont décomptés selon le périmètre « ordonnateur s
 
 Les quatre indicateurs mesurent, par composante, la capacité à respecter les engagements financiers au profit des autres opérations d'armement participant à la cohérence opérationnelle. De nature très diverses, ces opérations d'armement ont vocation à garantir l’efficacité opérationnelle de chacune des composantes, soit en complétant un programme d'armement majeur, soit en offrant des capacités particulières complémentaires qui n’ont pas fait l’objet d’un programme qualifié de « majeur ».
 
-###### Indicateur n° 1 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la composante interarmées
-
 <!-- tableau id=p211-t472 pages=211 -->
-Indicateur n° 1 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la composante interarmées
+- **Titre** : Indicateur n° 1 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la composante interarmées
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9578,10 +9063,8 @@ Rapport entre le volume d'autorisation d'engagement (AE) au profit de ces autres
 
 Une cible de 90 % permet de garantir la réalisation de ces autres opérations d'armement en ne faisant pas porter les aléas de gestion sur les seules petites opérations d'armement, mais aussi sur les grands programmes.
 
-###### Indicateur n° 2 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de terre
-
 <!-- tableau id=p211-t700 pages=211 -->
-Indicateur n° 2 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de terre
+- **Titre** : Indicateur n° 2 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de terre
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9592,7 +9075,6 @@ Indicateur n° 2 : Indice de réalisation des besoins en autres équipements par
 
 <!-- p. 212 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 212 -->
 
 - Sources des données : Cet indicateur est établi par l’EMAT. Il s’agit d’un indicateur nouveau, construit à partir de 2005.
 
@@ -9602,10 +9084,8 @@ Rapport entre le volume d'autorisation d'engagement (AE) au profit de ces autres
 
 Une cible de 90 % permet de garantir la réalisation de ces autres opérations d'armement en ne faisant pas porter les aléas de gestion sur les seules petites opérations d'armement, mais aussi sur les grands programmes.
 
-###### Indicateur n° 3 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la marine
-
 <!-- tableau id=p212-t223 pages=212 -->
-Indicateur n° 3 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la marine
+- **Titre** : Indicateur n° 3 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la marine
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9622,10 +9102,8 @@ Rapport entre le volume d'autorisation d'engagement (AE) au profit de ces autres
 
 Une cible de 90 % permet de garantir la réalisation de ces autres opérations d'armement en ne faisant pas porter les aléas de gestion sur les seules petites opérations d'armement, mais aussi sur les grands programmes.
 
-###### Indicateur n° 4 : Indice de réalisation des autres équipements participant à la cohérence opérationnelle de l’armée de l’air
-
 <!-- tableau id=p212-t424 pages=212 -->
-Indicateur n° 4 : Indice de réalisation des autres équipements participant à la cohérence opérationnelle de l’armée de l’air
+- **Titre** : Indicateur n° 4 : Indice de réalisation des autres équipements participant à la cohérence opérationnelle de l’armée de l’air
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9644,16 +9122,13 @@ Une cible de 90 % permet de garantir la réalisation de ces autres opérations d
 
 <!-- p. 213 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 213 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p213-t240 pages=213-215 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9747,16 +9222,13 @@ Une cible de 90 % permet de garantir la réalisation de ces autres opérations d
 
 <!-- p. 215 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 215 -->
 
 ##### Dépenses de personnel (titre 2)
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p215-t526 pages=215 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
 | --- | --- | --- | --- | --- | --- |
@@ -9770,12 +9242,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Volontaires |  | 202 | 203 | \+1 | 4.241.312 |
 | Total |  | 16.873 | 16.860 | -13 | 1.011.820.693 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** y compris prestations sociales et allocations diverses
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006. ** y compris prestations sociales et allocations diverses
 <!-- /tableau -->
 
 <!-- p. 216 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 216 -->
 
 ##### Éléments sur les effets de structure
 
@@ -9819,7 +9290,6 @@ De manière globale au niveau du ministère, les prévisions de sorties, compren
 
 <!-- p. 217 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 217 -->
 
 ###### 3. Glissement vieillesse technicité (GVT)
 
@@ -9865,7 +9335,6 @@ CER : Contrôleur civil de la circulation aérienne "essais-réceptions"
 
 <!-- p. 218 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 218 -->
 
 IAT : Indemnité d'administration et de technicité
 
@@ -9939,7 +9408,6 @@ Volontaires
 
 <!-- p. 219 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 219 -->
 
 2006 : afin de les exprimer en ETPT, il convient de les réduire de moitié comme explicité supra, soit 521 entrées et 536 sorties pour un solde de - 15 ETPT.
 
@@ -9948,7 +9416,7 @@ Volontaires
 ###### Détail des mesures générales
 
 <!-- tableau id=p219-t182 pages=219 -->
-Les principales mesures générales affectant le programme se décomposent comme suit :
+- **Titre** : Les principales mesures générales affectant le programme se décomposent comme suit :
 
 | Mesures générales | + | Montant (en milliers d'euros) |
 | --- | --- | --- |
@@ -9971,7 +9439,7 @@ Les principales mesures générales affectant le programme se décomposent comme
 - Les mesures statutaires
 
 <!-- tableau id=p219-t533 pages=219 -->
-Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
+- **Titre** : Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
 
 | Mesures catégorielles relatives au statut | Montant (en milliers d'euros ) |  | Montant (en milliers d'euros ) |
 | --- | --- | --- | --- |
@@ -9986,7 +9454,6 @@ Les principales mesures catégorielles relatives au régime indemnitaire qui aff
 
 <!-- p. 220 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 220 -->
 
 <!-- tableau id=p220-t091 pages=220 -->
 | Mesures catégorielles relatives au régime indemnitaire | Montant (en milliers d'euros ) |  |
@@ -9998,12 +9465,9 @@ Les principales mesures catégorielles relatives au régime indemnitaire qui aff
 
 <!-- p. 221 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 221 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p221-t122 pages=221 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action |
 | --- | --- |
@@ -10015,7 +9479,6 @@ Effectifs et activité des services
 
 <!-- p. 222 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 222 -->
 
 <!-- tableau id=p222-t078 pages=222 -->
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
@@ -10045,7 +9508,6 @@ La sous-action 91 "Soutien autres programmes" de l'action 5 porte les militaires
 
 <!-- p. 223 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 223 -->
 
 ##### Autres éléments
 
@@ -10064,7 +9526,7 @@ L'action sociale du ministère, répartie entre les titres II et III en fonction
 ###### Mise en œuvre de la loi de programmation militaire
 
 <!-- tableau id=p223-t335 pages=223 -->
-Ce programme comprend les crédits suivants ouverts au titre de la loi de programmation militaire (LPM).
+- **Titre** : Ce programme comprend les crédits suivants ouverts au titre de la loi de programmation militaire (LPM).
 
 | Numéro de l’action | Autorisations d’engagement › Titre 3 | Autorisations d’engagement › Titre 5 | Autorisations d’engagement › Total | Titre 3 | Crédits de paiement | Crédits de paiement › Titre 5 | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10080,10 +9542,8 @@ Ce programme comprend les crédits suivants ouverts au titre de la loi de progra
 
 ##### Action n° 01 : Équipement de la composante interarmées
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p223-t578 pages=223 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -10101,7 +9561,6 @@ Sigle ou acronyme : ASMPA
 
 <!-- p. 224 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 224 -->
 
 ###### I - BESOINS OPERATIONNELS
 
@@ -10111,10 +9570,8 @@ La sous-action "dissuasion - ASMPA" correspond  au programme ASMPA (développeme
 
 Le système ASMPA remplacera, à partir de 2008, le système ASMP actuellement en service.
 
-###### 1.2 - Cible ASMPA
-
 <!-- tableau id=p224-t193 pages=224 -->
-1.2 - Cible ASMPA
+- **Titre** : 1.2 - Cible ASMPA
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -10147,10 +9604,8 @@ Charge utile TNA : CEA/DAM.
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p224-t541 pages=224 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -10159,10 +9614,8 @@ Charge utile TNA : CEA/DAM.
 | ›› première capacité opérationnelle significative | fin 2008 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons des missiles ASMPA
-
 <!-- tableau id=p224-t652 pages=224 -->
-4.2 - Echéancier commandes-Livraisons des missiles ASMPA
+- **Titre** : 4.2 - Echéancier commandes-Livraisons des missiles ASMPA
 
 | Années | <2006 | 2006 | Ult | Cible totale |
 | --- | --- | --- | --- | --- |
@@ -10172,14 +9625,11 @@ Charge utile TNA : CEA/DAM.
 
 <!-- p. 225 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 225 -->
 
 ###### V - Aspects financiers
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p225-t107 pages=225 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -10194,7 +9644,7 @@ Charge utile TNA : CEA/DAM.
 (1) autres : charges et adaptations.
 
 <!-- tableau id=p225-t284 pages=225 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10220,10 +9670,8 @@ Sigle ou acronyme : M51 Nom du PRG : Missile mer sol balistique stratégique  M5
 
 La sous-action "dissuasion - M51" correspond au programme M51 (développement et fabrication du missile M51, ainsi que de ses moyens de mise en oeuvre), au MCO du missile M51, au développement, à la fabrication et au MCO de sa charge utile TNO. Le missile M51 est un missile mer-sol balistique embarqué sur les SNLE type LE TRIOMPHANT. Le système M51 remplacera le système M45 actuellement en service.
 
-###### 1.2 - Cible missiles M51
-
 <!-- tableau id=p225-t650 pages=225 -->
-1.2 - Cible missiles M51
+- **Titre** : 1.2 - Cible missiles M51
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -10236,7 +9684,6 @@ Le programme correspond à la conception et à la réalisation du vecteur M51. I
 
 <!-- p. 226 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 226 -->
 
 TNO, dont le concept a été validé lors de la dernière campagne d'essais et dont la garantie de fonctionnement sera assurée par la simulation, ainsi que de nouvelles aides à la pénétration plus performantes.
 
@@ -10260,10 +9707,8 @@ Charge utile TNO : CEA/DAM ;
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p226-t394 pages=226 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -10272,10 +9717,8 @@ Charge utile TNO : CEA/DAM ;
 | première capacité opérationnelle significative : embarquement de la 1ère dotation de missiles M51 de 1ère version | 2010 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons de missiles M51
-
 <!-- tableau id=p226-t560 pages=226 -->
-4.2 - Echéancier commandes-Livraisons de missiles M51
+- **Titre** : 4.2 - Echéancier commandes-Livraisons de missiles M51
 
 | Années | 2003 | 2004 | 2005 | 2006 | ult | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10285,14 +9728,11 @@ Charge utile TNO : CEA/DAM ;
 
 <!-- p. 227 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 227 -->
 
 ###### V - Aspects financiers
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p227-t107 pages=227 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -10305,7 +9745,7 @@ Charge utile TNO : CEA/DAM ;
 <!-- /tableau -->
 
 <!-- tableau id=p227-t284 pages=227 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10348,12 +9788,9 @@ ASMP : maintien en condition opérationnelle du missile air sol moyenne portée 
 
 <!-- p. 228 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 228 -->
-
-###### 1.3 - Description technique
 
 <!-- tableau id=p228-t091 pages=228 -->
-1.3 - Description technique
+- **Titre** : 1.3 - Description technique
 
 | Programmes ou opérations | Cible initiale | Cible actuelle |
 | --- | --- | --- |
@@ -10375,10 +9812,8 @@ Charges : CEA/DAM
 
 ###### II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 - Calendrier
-
 <!-- tableau id=p228-t339 pages=228 -->
-2.1 - Calendrier
+- **Titre** : 2.1 - Calendrier
 
 |  | Jalons 2006 | Date |
 | --- | --- | --- |
@@ -10387,10 +9822,8 @@ Charges : CEA/DAM
 | ›› SYDEREC | Mise en service opérationnel | 2005-2006 |
 <!-- /tableau -->
 
-###### 2.2 - Echéancier commandes-livraisons
-
 <!-- tableau id=p228-t440 pages=228 -->
-2.2 - Echéancier commandes-livraisons
+- **Titre** : 2.2 - Echéancier commandes-livraisons
 
 | M45 | Commandes › Livraisons | Avant 2006 › 3 lots | 2006 | Ult | Cible totale › 3 lots |
 | --- | --- | --- | --- | --- | --- |
@@ -10400,10 +9833,8 @@ Charges : CEA/DAM
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p228-t605 pages=228 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -10415,7 +9846,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 229 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 229 -->
 
 <!-- tableau id=p229-t078 pages=229 -->
 |  | Engagements antérieurement à 2006 › Avant 2005 | Engagements antérieurement à 2006 › Prévisions › 2005 | Engagements antérieurement à 2006 | Engagements antérieurement à 2006 | Engagements antérieurement à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -10443,10 +9873,8 @@ Le programme Hélios II est un système d'observation spatiale à capteurs optiq
 
 Succédant à Hélios I, il a été conçu pour améliorer les capacités d'acquisition, les délais de transmission et le niveau de résolution des images.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p229-t403 pages=229 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -10483,7 +9911,6 @@ Elles sont exprimées en terme de capacité de traitement, de production et d'ex
 
 <!-- p. 230 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 230 -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -10501,10 +9928,8 @@ Programme mené en coopération européenne (comité directeur France-Espagne, B
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p230-t320 pages=230 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Jalons | Dates | Référence initiale |
 | --- | --- | --- |
@@ -10513,10 +9938,8 @@ Programme mené en coopération européenne (comité directeur France-Espagne, B
 | ›› disponibilité 2nd satellite au sol | mars-06 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p230-t431 pages=230 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | <2006 | 2006 | Ult. | Cible totale |
 | --- | --- | --- | --- | --- |
@@ -10528,10 +9951,8 @@ Programme mené en coopération européenne (comité directeur France-Espagne, B
 
 ###### V - Aspects financiers
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p230-t563 pages=230 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -10549,7 +9970,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 231 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 231 -->
 
 <!-- tableau id=p231-t078 pages=231 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -10581,10 +10001,8 @@ C'est un programme qui a pour vocation de raccorder divers réseaux métropolita
 
 Il répond au besoin opérationnel de liaisons de transit par noyaux durs nucléaires et non nucléaires.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p231-t478 pages=231 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels › Fibres optiques | Initiale › 10500 km | Actuelle › 10500 km | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -10612,7 +10030,6 @@ La sûreté et la sécurité des télécommunications contre les agressions éle
 
 <!-- p. 232 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 232 -->
 
 - le chiffrement des artères et le contrôle d'accès ;
 
@@ -10626,10 +10043,8 @@ De nombreux sous- traitants, dont les opérateurs France Télécom et Télécom 
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p232-t238 pages=232 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | jalons | Dates |
 | --- | --- |
@@ -10638,10 +10053,8 @@ De nombreux sous- traitants, dont les opérateurs France Télécom et Télécom 
 | première capacité opérationnelle significative (fin de déploiement de l'étape 2) | 2008 |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p232-t339 pages=232 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | < 2006 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- |
@@ -10651,10 +10064,8 @@ De nombreux sous- traitants, dont les opérateurs France Télécom et Télécom 
 
 ###### V - Aspects financiers
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p232-t455 pages=232 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -10670,7 +10081,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 233 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 233 -->
 
 <!-- tableau id=p233-t078 pages=233 -->
 |  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -10707,10 +10117,8 @@ accroître la capacité de résistance des télécommunications des liaisons sat
 
 mettre à disposition des armées un grand nombre de stations sol (Opération en réseaux, numérisation du champ de bataille,...).
 
-###### 1.2 - Cible
-
 <!-- tableau id=p233-t506 pages=233 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -10733,7 +10141,6 @@ Le système SYRACUSE III est constitué :
 
 <!-- p. 234 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 234 -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -10771,10 +10178,8 @@ L'offre européenne a été choisie dans le cadre du projet SATCOM OTAN post 200
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p234-t492 pages=234 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates |
 | --- | --- |
@@ -10783,10 +10188,8 @@ L'offre européenne a été choisie dans le cadre du projet SATCOM OTAN post 200
 | franchissement de jalon identifié (mise en service Syracuse III B) | juin-06 |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p234-t593 pages=234 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | 1999 | 2002 | 2003 | 2004 | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10798,14 +10201,11 @@ L'offre européenne a été choisie dans le cadre du projet SATCOM OTAN post 200
 
 <!-- p. 235 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 235 -->
 
 ###### V - Aspects financiers
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p235-t140 pages=235 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -10818,7 +10218,7 @@ L'offre européenne a été choisie dans le cadre du projet SATCOM OTAN post 200
 <!-- /tableau -->
 
 <!-- tableau id=p235-t268 pages=235 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10863,7 +10263,6 @@ Le programme est limité aux phases de développement et de fabrication. La prod
 
 <!-- p. 236 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 236 -->
 
 Selon la cible initiale prévue,  643 terminaux devraient équiper le Rafale de la Marine et de l'armée de l'air (361), les stations- sols de l'armée de l'air (106), des navires (20), et les plates -formes de l'armée de terre (156).  Au titre de la coopération internationale, 3563 terminaux seront produits (Etats-Unis : 1967, France : 643, Italie : 454, Espagne : 233, Allemagne : 266).
 
@@ -10885,10 +10284,8 @@ Un contrat a été passé pour assurer la continuité du soutien des terminaux p
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p236-t408 pages=236 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -10897,10 +10294,8 @@ Un contrat a été passé pour assurer la continuité du soutien des terminaux p
 | ›› première capacité opérationnelle significative | le programme s'arrête à la fin de la phase d'industrialisation |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p236-t540 pages=236 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10915,14 +10310,11 @@ Un contrat a été passé pour assurer la continuité du soutien des terminaux p
 
 <!-- p. 237 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 237 -->
 
 ###### V - Aspects financiers
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p237-t140 pages=237 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -10935,7 +10327,7 @@ Un contrat a été passé pour assurer la continuité du soutien des terminaux p
 <!-- /tableau -->
 
 <!-- tableau id=p237-t302 pages=237 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10966,12 +10358,9 @@ La sous-action comprend notamment les programmes SSO étape 1 (production et exp
 
 <!-- p. 238 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 238 -->
-
-###### 1.2 - Contenu physique
 
 <!-- tableau id=p238-t107 pages=238 -->
-1.2 - Contenu physique
+- **Titre** : 1.2 - Contenu physique
 
 | Programmes de cohérence opérationnelle | Cible initiale | Cible actuelle |
 | --- | --- | --- |
@@ -10980,10 +10369,8 @@ La sous-action comprend notamment les programmes SSO étape 1 (production et exp
 | › SELTIC | 571 stations | 571 stations |
 <!-- /tableau -->
 
-###### 1.3 - Description technique
-
 <!-- tableau id=p238-t228 pages=238 -->
-1.3 - Description technique
+- **Titre** : 1.3 - Description technique
 
 |  |  |
 | --- | --- |
@@ -10992,10 +10379,8 @@ La sous-action comprend notamment les programmes SSO étape 1 (production et exp
 | › SELTIC | SELTIC est destiné à doter l'EMA, les trois armées, la DGA, la DGSE et la DPSD de moyens d'élaboration ou d'acquisition, de distributions et de gestion des clés de chiffrement. Il gère également les interfaces avec d'autres systèmes. |
 <!-- /tableau -->
 
-###### 1.4 - Aspects industriels et internationaux
-
 <!-- tableau id=p238-t343 pages=238 -->
-1.4 - Aspects industriels et internationaux
+- **Titre** : 1.4 - Aspects industriels et internationaux
 
 |  |  |
 | --- | --- |
@@ -11006,10 +10391,8 @@ La sous-action comprend notamment les programmes SSO étape 1 (production et exp
 
 ###### II- CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 - Calendrier
-
 <!-- tableau id=p238-t474 pages=238 -->
-2.1 - Calendrier
+- **Titre** : 2.1 - Calendrier
 
 |  | Jalons 2006 | Date |
 | --- | --- | --- |
@@ -11017,10 +10400,8 @@ La sous-action comprend notamment les programmes SSO étape 1 (production et exp
 | › SELTIC | livraison de 343 stations | 2006 |
 <!-- /tableau -->
 
-###### 2.2 - Echéancier commandes-livraisons (s'il y a lieu)
-
 <!-- tableau id=p238-t542 pages=238 -->
-2.2 - Echéancier commandes-livraisons (s'il y a lieu)
+- **Titre** : 2.2 - Echéancier commandes-livraisons (s'il y a lieu)
 
 |  |  | < 2006 | 2006 | 2007 | ult. | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11038,14 +10419,11 @@ La sous-action comprend notamment les programmes SSO étape 1 (production et exp
 
 <!-- p. 239 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 239 -->
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p239-t123 pages=239 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -11060,7 +10438,7 @@ La sous-action comprend notamment les programmes SSO étape 1 (production et exp
 (1) Autres : SSO, SICA, multiples opérations SIC (aucune opération n'est d'un montant significatif).
 
 <!-- tableau id=p239-t300 pages=239 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11088,10 +10466,8 @@ Sous-action 19
 
 La sous-action comprend notamment les programmes DETECBIO (détection au plus tôt d'agression biologique dans l'environnement (terre, air, mer)), SECOIA (site d'élimination de chargements d'objets identifiés anciens), DNG3D (données numériques géographiques et 3 dimensions : cartographie et données d'entrées de certains systèmes d'armes), HUS (hélicoptères pour unités spécialisées (COS)).
 
-###### 1.2 - Contenu physique
-
 <!-- tableau id=p239-t667 pages=239 -->
-1.2 - Contenu physique
+- **Titre** : 1.2 - Contenu physique
 
 | Programmes de cohérence opérationnelle | Cible initiale | Cible actuelle |
 | --- | --- | --- |
@@ -11103,12 +10479,9 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 
 <!-- p. 240 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 240 -->
-
-###### 1.3 - Description technique
 
 <!-- tableau id=p240-t091 pages=240 -->
-1.3 - Description technique
+- **Titre** : 1.3 - Description technique
 
 |  |  |
 | --- | --- |
@@ -11118,10 +10491,8 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 | › HUS unités spéciales | hélicoptère moyen (EC 725 MK2) capable de voler par tout temps en toute zone masse au décollage: 11 tonnes - capacités de transport: 14 à 20 commandos 2 moteurs Makila 2A de 1400 kW PMC |
 <!-- /tableau -->
 
-###### 1.4 - Aspects industriels et internationaux
-
 <!-- tableau id=p240-t245 pages=240 -->
-1.4 - Aspects industriels et internationaux
+- **Titre** : 1.4 - Aspects industriels et internationaux
 
 |  |  |
 | --- | --- |
@@ -11133,10 +10504,8 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 
 ###### II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 - Calendrier
-
 <!-- tableau id=p240-t388 pages=240 -->
-2.1 - Calendrier
+- **Titre** : 2.1 - Calendrier
 
 |  | Jalons 2006 | Date |
 | --- | --- | --- |
@@ -11144,10 +10513,8 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 | › HUS (DS2004) | Dernières livraisons | févr-06 |
 <!-- /tableau -->
 
-###### 2.2 - Echéancier commandes-livraisons (s'il y a lieu)
-
 <!-- tableau id=p240-t473 pages=240 -->
-2.2 - Echéancier commandes-livraisons (s'il y a lieu)
+- **Titre** : 2.2 - Echéancier commandes-livraisons (s'il y a lieu)
 
 |  |  | <2006 | 2006 | Ult | Cible |
 | --- | --- | --- | --- | --- | --- |
@@ -11163,14 +10530,11 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 
 <!-- p. 241 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 241 -->
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p241-t140 pages=241 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -11183,7 +10547,7 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 <!-- /tableau -->
 
 <!-- tableau id=p241-t300 pages=241 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11202,10 +10566,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 ##### Action n° 02 : Équipement des forces terrestres
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p241-t562 pages=241 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -11227,12 +10589,9 @@ Le NH-90 est un hélicoptère de la classe des 9 - 10 tonnes réalisé en coopé
 
 <!-- p. 242 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 242 -->
-
-###### 1.2 - Cible
 
 <!-- tableau id=p242-t160 pages=242 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -11257,10 +10616,8 @@ Le programme est conduit par l'OTAN avec la NAHEMO (NATO Helicopter Management O
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p242-t449 pages=242 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -11268,13 +10625,11 @@ Le programme est conduit par l'OTAN avec la NAHEMO (NATO Helicopter Management O
 | Livraison attendue dans l'année 2006 ou franchissement de jalon identifié Spécifications définitives du TTH français Emission de la demande d'offre vers l'industrie | 2006 2006 |  |
 | Première capacité opérationnelle significative | 2011 |  |
 
-* : premiers exemplaires sont destinés à l'Allemagne et l'Italie
+- **Note** : * : premiers exemplaires sont destinés à l'Allemagne et l'Italie
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p242-t631 pages=242 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2006 | 2006 | Ult | Cible totale |
 | --- | --- | --- | --- | --- |
@@ -11285,14 +10640,11 @@ Le programme est conduit par l'OTAN avec la NAHEMO (NATO Helicopter Management O
 
 <!-- p. 243 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 243 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p243-t108 pages=243 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -11305,7 +10657,7 @@ Le programme est conduit par l'OTAN avec la NAHEMO (NATO Helicopter Management O
 <!-- /tableau -->
 
 <!-- tableau id=p243-t229 pages=243 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11325,10 +10677,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Lutte de jour et de nuit contre des objectifs terrestres (dont chars) et aériens lents. Mission appui-destruction (HAD) et mission appui-protection (HAP).
 
-###### 1.2 - Cible
-
 <!-- tableau id=p243-t506 pages=243 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -11353,7 +10703,6 @@ HAD : 4 missiles air-air Mistral + canon de 30 mm + roquettes guidées et non gu
 
 <!-- p. 244 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 244 -->
 
 ###### 3.2 - Aspects industriels et commerciaux et coopération internationale
 
@@ -11363,10 +10712,8 @@ Maître d'œuvre industriel : Eurocopter TIGER Gmbh.
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p244-t183 pages=244 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates |
 | --- | --- |
@@ -11375,10 +10722,8 @@ Maître d'œuvre industriel : Eurocopter TIGER Gmbh.
 
 Référence initiale
 
-###### 4.2- Echéancier commandes-Livraisons d'hélicoptères Tigre
-
 <!-- tableau id=p244-t299 pages=244 -->
-4.2-  Echéancier commandes-Livraisons d'hélicoptères Tigre
+- **Titre** : 4.2-  Echéancier commandes-Livraisons d'hélicoptères Tigre
 
 | Années | <2006 | 2006 | 2007 | 2008 | ult | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11389,10 +10734,8 @@ Référence initiale
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p244-t399 pages=244 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -11405,7 +10748,7 @@ Référence initiale
 <!-- /tableau -->
 
 <!-- tableau id=p244-t559 pages=244 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11421,7 +10764,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 245 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 245 -->
 
 ###### Sous-action 23 Aéromobilité
 
@@ -11451,20 +10793,16 @@ Industriels divers du domaine de l'aéronautique.
 
 ###### II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 - Calendrier
-
 <!-- tableau id=p245-t453 pages=245 -->
-2.1 - Calendrier
+- **Titre** : 2.1 - Calendrier
 
 | Matériels | Jalon 2006 | Date |
 | --- | --- | --- |
 | Numérisation ALAT Environnement des matériels aériens Matériels TAP - ALAT | Poursuite des développements et des fabrications |  |
 <!-- /tableau -->
 
-###### 2.2 - Echéancier commandes-livraisons
-
 <!-- tableau id=p245-t554 pages=245 -->
-2.2 - Echéancier commandes-livraisons
+- **Titre** : 2.2 - Echéancier commandes-livraisons
 
 |  | Avant 2003 | 2003 | 2004 | 2005 | 2006 | Cible LPM |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11474,10 +10812,8 @@ Industriels divers du domaine de l'aéronautique.
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p245-t654 pages=245 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | 2006 |
 | --- | --- |
@@ -11489,7 +10825,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 246 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 246 -->
 
 <!-- tableau id=p246-t078 pages=246 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -11510,10 +10845,8 @@ Sous-action  24 - Combat embarqué - Char LECLERC
 
 Char de combat destiné à remplacer l'AMX 30 B2 en dotation dans les régiments de l'arme blindée, le LECLERC, hautement protégé, est capable de détruire les chars adverses les plus modernes, de jour comme de nuit, en menant un combat continu. Il est doté d’un armement secondaire capable de prendre à partie des objectifs semi-protégés et d’assurer son autodéfense.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p246-t374 pages=246 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -11549,14 +10882,11 @@ Les 390 chars Leclerc commandés par les Emirats Arabes Unis (EAU) ont été liv
 
 <!-- p. 247 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 247 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p247-t112 pages=247 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Programmes | Jalons 2006 |
 | --- | --- |
@@ -11567,7 +10897,7 @@ Les 390 chars Leclerc commandés par les Emirats Arabes Unis (EAU) ont été liv
 ###### 4.2 - Echéancier commandes-Livraisons
 
 <!-- tableau id=p247-t207 pages=247 -->
-Char LECLERC
+- **Titre** : Char LECLERC
 
 | Années | <2003 | 2003 | 2004 | 2005 | 2006 | >2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11577,7 +10907,7 @@ Char LECLERC
 <!-- /tableau -->
 
 <!-- tableau id=p247-t291 pages=247 -->
-DCL
+- **Titre** : DCL
 
 | Années | <2003 | 2003 | 2004 | 2005 | 2006 | >2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11588,10 +10918,8 @@ DCL
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p247-t391 pages=247 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -11610,7 +10938,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 248 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 248 -->
 
 <!-- tableau id=p248-t078 pages=248 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -11637,10 +10964,8 @@ Fonction opérationnelle Combat embarqué
 
 Mener le combat avec, pour l'essentiel, des unités équipées de blindés (chars).
 
-###### 1.2 - Cible
-
 <!-- tableau id=p248-t449 pages=248 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -11668,14 +10993,11 @@ VBL : Maîtrise d'œuvre assurée par la société Panhard.
 
 <!-- p. 249 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 249 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p249-t107 pages=249 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Programmes | Jalons 2006 |
 | --- | --- |
@@ -11685,7 +11007,7 @@ VBL : Maîtrise d'œuvre assurée par la société Panhard.
 ###### 4.2 - Echéancier commandes-Livraisons
 
 <!-- tableau id=p249-t207 pages=249 -->
-Rénovation 10 RC
+- **Titre** : Rénovation 10 RC
 
 | Années | <2003 | 2003 | 2004 | 2005 | 2006 | ult | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11695,7 +11017,7 @@ Rénovation 10 RC
 <!-- /tableau -->
 
 <!-- tableau id=p249-t291 pages=249 -->
-VBL
+- **Titre** : VBL
 
 | Années | <2003 | 2003 | 2004 | 2005 | 2006 | ult | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11706,10 +11028,8 @@ VBL
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p249-t391 pages=249 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -11728,7 +11048,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 250 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 250 -->
 
 <!-- tableau id=p250-t078 pages=250 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -11755,10 +11074,8 @@ Sigle ou acronyme : FELIN Nom du PRG : Fantassin à Equipements et Liaisons Int�
 
 Le système combattant Fantassin à Équipements et Liaisons Intégrés (FELIN) est destiné à valoriser les capacités des combattants débarqués. Grâce à une forte modularité, il pourra s’adapter à la diversité des situations opérationnelles et prendra en compte d’une manière globale les fonctions mobilité (MOB), observation (OBS), communication (COM), agression (AGR), protection (PROT), soutien (SOUT). Il assurera notamment une autonomie, un fonctionnement en mode dégradé, une intégration dans les systèmes d’armes ou d’information actuellement en service, une capacité d’évolution en cohérence avec les missions du combattant débarqué.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p250-t468 pages=250 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -11781,14 +11098,11 @@ Maîtrise d'œuvre assurée par la société SAGEM, à l'issue d'une mise en con
 
 <!-- p. 251 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 251 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 Calendrier
-
 <!-- tableau id=p251-t107 pages=251 -->
-4.1 Calendrier
+- **Titre** : 4.1 Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -11798,10 +11112,8 @@ Maîtrise d'œuvre assurée par la société SAGEM, à l'issue d'une mise en con
 | ›› Dernier équipement de série | mai-13 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p251-t225 pages=251 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | <2002 | 2005 | 2006 | Ult. | Cible totale |
 | --- | --- | --- | --- | --- | --- |
@@ -11812,10 +11124,8 @@ Maîtrise d'œuvre assurée par la société SAGEM, à l'issue d'une mise en con
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p251-t325 pages=251 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -11828,7 +11138,7 @@ Maîtrise d'œuvre assurée par la société SAGEM, à l'issue d'une mise en con
 <!-- /tableau -->
 
 <!-- tableau id=p251-t447 pages=251 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11854,12 +11164,9 @@ Véhicule Poste de Commandement : assurer l'accueil, le transport et la protecti
 
 <!-- p. 252 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 252 -->
-
-###### 1.2 - Cible
 
 <!-- tableau id=p252-t107 pages=252 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -11893,10 +11200,8 @@ Maîtrise d'ouvrage industriel (MOI) assurée par un groupement d'entreprises co
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p252-t436 pages=252 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -11906,10 +11211,8 @@ Maîtrise d'ouvrage industriel (MOI) assurée par un groupement d'entreprises co
 | Première capacité opérationnelle significative | Décembre 2008 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p252-t586 pages=252 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années › Commandes | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | ult | Cible totale › 550 VCI 150 VPC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11922,14 +11225,11 @@ Maîtrise d'ouvrage industriel (MOI) assurée par un groupement d'entreprises co
 
 <!-- p. 253 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 253 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p253-t108 pages=253 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -11942,7 +11242,7 @@ Maîtrise d'ouvrage industriel (MOI) assurée par un groupement d'entreprises co
 <!-- /tableau -->
 
 <!-- tableau id=p253-t229 pages=253 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11962,10 +11262,8 @@ Fonction opérationnelle : Combat débarqué
 
 Mener le combat avec les unités d'infanterie, au contact de l'adversaire, contre des troupes débarquées et des blindés.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p253-t510 pages=253 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels › VAB fiabilisés/VAB valorisés | Initiale › 2278/1710 | Actuelle › 2278/1710 | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -11988,7 +11286,6 @@ ERYX : système antichar courte portée dotant la totalité des sections d’inf
 
 <!-- p. 254 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 254 -->
 
 AMX10P/Rénovation : Vise à améliorer la protection, et garantir la disponibilité technique jusqu'à leur retrait du service des véhicules de combat principaux de l’infanterie des brigades blindées et mécanisées qui composent, avec l’emploi des chars LECLERC, le noyau de coercition de l’armée de terre.
 
@@ -12004,10 +11301,8 @@ ERYX: maîtrise d'œuvre assurée par la société MBDA
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p254-t306 pages=254 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Programmes | Jalons 2006 | Référence initiale |
 | --- | --- | --- |
@@ -12015,10 +11310,8 @@ ERYX: maîtrise d'œuvre assurée par la société MBDA
 | › ERYX | Commande de 500 missiles d'entraînement |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p254-t411 pages=254 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années › Commandes | Av 2003 | 2003 | 2004 | 2005 | 2006 | Ult | Cible totale › 1710 Valo VAB 500 ERYX |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12031,10 +11324,8 @@ ERYX: maîtrise d'œuvre assurée par la société MBDA
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p254-t589 pages=254 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -12053,7 +11344,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 255 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 255 -->
 
 <!-- tableau id=p255-t092 pages=255 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -12080,10 +11370,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Système d'autodéfense des bâtiments de la marine (SAAM), de défense antiaérienne du corps de bataille (SAMP/T) et de défense des bases aériennes de l'armée de l'air (SAMP/T).
 
-###### 1.2 - Cibles
-
 <!-- tableau id=p255-t473 pages=255 -->
-1.2 - Cibles
+- **Titre** : 1.2 - Cibles
 
 |  | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -12109,14 +11397,11 @@ Programme en coopération franco-italienne, intégré à l'OCCAR depuis 1999, et
 
 <!-- p. 256 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 256 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p256-t107 pages=256 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -12127,10 +11412,8 @@ Programme en coopération franco-italienne, intégré à l'OCCAR depuis 1999, et
 | Première section opérationnelle terre | 2008 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p256-t242 pages=256 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12144,10 +11427,8 @@ Programme en coopération franco-italienne, intégré à l'OCCAR depuis 1999, et
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p256-t380 pages=256 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -12160,7 +11441,7 @@ Programme en coopération franco-italienne, intégré à l'OCCAR depuis 1999, et
 <!-- /tableau -->
 
 <!-- tableau id=p256-t501 pages=256 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12184,12 +11465,9 @@ Protéger les forces terrestres et les installations contre les attaques aérien
 
 <!-- p. 257 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 257 -->
-
-###### 1.2 - Cible
 
 <!-- tableau id=p257-t107 pages=257 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -12217,10 +11495,8 @@ RMV Mistral: maîtrise d'œuvre confiée à la société MBDA
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p257-t461 pages=257 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Jalon 2006 | Référence initiale |
 | --- | --- | --- |
@@ -12230,10 +11506,8 @@ RMV Mistral: maîtrise d'œuvre confiée à la société MBDA
 
 RMV Mistral : lancement de la réalisation en 2005, premières livraisons en 2010.
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p257-t561 pages=257 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Martha 2 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ult. | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12243,14 +11517,11 @@ RMV Mistral : lancement de la réalisation en 2005, premières livraisons en 201
 
 <!-- p. 258 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 258 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p258-t108 pages=258 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -12266,7 +11537,7 @@ RMV Mistral : lancement de la réalisation en 2005, premières livraisons en 201
 <!-- /tableau -->
 
 <!-- tableau id=p258-t305 pages=258 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12292,10 +11563,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Localisation des batteries adverses composées de canons, mortiers ou de lance-roquettes multiples. Dans un emploi type maintien de la paix, le COBRA effectue des missions de renseignement. Dans un conflit ouvert, vient s'ajouter à cette mission l'acquisition d'objectifs pour la contrebatterie. Le radar COBRA est le moyen d'acquisition préférentiel des cibles pour les régiments de lance-roquettes multiples. Il peut également restituer les coordonnées du point d'impact des trajectoires adverses et aider au réglage des tirs de l'artillerie amie
 
-###### 1.2 - Cible
-
 <!-- tableau id=p258-t717 pages=258 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -12304,7 +11573,6 @@ Localisation des batteries adverses composées de canons, mortiers ou de lance-r
 
 <!-- p. 259 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 259 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -12328,10 +11596,8 @@ Programme mené en coopération internationale (FR, GE, UK). Le programme est g�
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p259-t361 pages=259 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -12340,10 +11606,8 @@ Programme mené en coopération internationale (FR, GE, UK). Le programme est g�
 | ›› Première capacité opérationnelle significative | déc-05 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p259-t472 pages=259 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12353,10 +11617,8 @@ Programme mené en coopération internationale (FR, GE, UK). Le programme est g�
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p259-t572 pages=259 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -12372,7 +11634,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 260 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 260 -->
 
 <!-- tableau id=p260-t078 pages=260 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -12395,10 +11656,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Déclencher les feux d'appui de l'artillerie, visant à faciliter la manœuvre des unités ou à réduire le potentiel de l'adversaire.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p260-t381 pages=260 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -12429,14 +11688,11 @@ Canon CAESAR : Maîtrise d'œuvre assurée par GIAT Industries avec participatio
 
 <!-- p. 261 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 261 -->
 
 ###### III - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 3.1 - Calendrier
-
 <!-- tableau id=p261-t107 pages=261 -->
-3.1 - Calendrier
+- **Titre** : 3.1 - Calendrier
 
 | Evénements | Jalons 2006 | Date |
 | --- | --- | --- |
@@ -12445,10 +11701,8 @@ Canon CAESAR : Maîtrise d'œuvre assurée par GIAT Industries avec participatio
 | LRM NG |  |  |
 <!-- /tableau -->
 
-###### 3.2 Echéancier commandes-Livraisons
-
 <!-- tableau id=p261-t208 pages=261 -->
-3.2 Echéancier commandes-Livraisons
+- **Titre** : 3.2 Echéancier commandes-Livraisons
 
 |  | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Ult. | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12463,10 +11717,8 @@ Canon CAESAR : Maîtrise d'œuvre assurée par GIAT Industries avec participatio
 
 ###### IV - ASPECTS FINANCIERS
 
-###### 4.1 - Autorisation d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p261-t376 pages=261 -->
-4.1 - Autorisation d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 4.1 - Autorisation d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -12486,7 +11738,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 262 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 262 -->
 
 <!-- tableau id=p262-t078 pages=262 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -12515,10 +11766,8 @@ Fonction opérationnelle : Guerre électronique
 
 Déterminer, exploiter, réduire ou empêcher l'utilisation par l'ennemi du spectre électromagnétique. Assurer son emploi par les forces amies.
 
-###### 1.2 - Contenu physique
-
 <!-- tableau id=p262-t475 pages=262 -->
-1.2 - Contenu physique
+- **Titre** : 1.2 - Contenu physique
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -12538,10 +11787,8 @@ Sans objet.
 
 ###### II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 - Calendrier
-
 <!-- tableau id=p262-t716 pages=262 -->
-2.1 - Calendrier
+- **Titre** : 2.1 - Calendrier
 
 | Programmes | Jalon | Date |
 | --- | --- | --- |
@@ -12551,14 +11798,13 @@ Sans objet.
 
 <!-- p. 263 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 263 -->
 
 version V1+ et fabrication du prototype
 
 ###### 2.2 - Echéancier commandes-livraisons
 
 <!-- tableau id=p263-t152 pages=263 -->
-Valo SGEA
+- **Titre** : Valo SGEA
 
 | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12567,7 +11813,7 @@ Valo SGEA
 <!-- /tableau -->
 
 <!-- tableau id=p263-t248 pages=263 -->
-SAEC
+- **Titre** : SAEC
 
 | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12577,10 +11823,8 @@ SAEC
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p263-t360 pages=263 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -12593,7 +11837,7 @@ SAEC
 <!-- /tableau -->
 
 <!-- tableau id=p263-t519 pages=263 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12613,7 +11857,6 @@ Fonction opérationnelle : Simulation
 
 <!-- p. 264 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 264 -->
 
 ###### I – CARACTERISTIQUES
 
@@ -12637,10 +11880,8 @@ CENTAURE : système d'instrumentation du centre d’entraînement au combat de l
 
 En 2006, il n'y a pas de commandes ou de livraisons majeures dans cette fonction opérationnelle.
 
-###### 2.2 - Echéancier commandes-livraisons
-
 <!-- tableau id=p264-t373 pages=264 -->
-2.2 - Echéancier commandes-livraisons
+- **Titre** : 2.2 - Echéancier commandes-livraisons
 
 | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | Cible LPM |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12650,10 +11891,8 @@ En 2006, il n'y a pas de commandes ou de livraisons majeures dans cette fonction
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p264-t474 pages=264 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -12666,7 +11905,7 @@ En 2006, il n'y a pas de commandes ou de livraisons majeures dans cette fonction
 <!-- /tableau -->
 
 <!-- tableau id=p264-t595 pages=264 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12680,7 +11919,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 265 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 265 -->
 
 ###### Sous-action 35 - Systèmes d’information et de communication - PR4G
 
@@ -12694,10 +11932,8 @@ PR4G VS IV IP: Répondre au besoin post-2004 des systèmes d’armes et SIC en t
 
 Compléter les besoins non couverts par les postes PR4G VS2 et remplacer les postes d'anciennes générations.
 
-###### 1.2 Cible
-
 <!-- tableau id=p265-t232 pages=265 -->
-1.2 Cible
+- **Titre** : 1.2 Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -12727,10 +11963,8 @@ Maître d'œuvre : THALES COMMUNICATIONS.
 
 ###### IV- CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 Calendrier
-
 <!-- tableau id=p265-t572 pages=265 -->
-4.1 Calendrier
+- **Titre** : 4.1 Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -12740,10 +11974,8 @@ Maître d'œuvre : THALES COMMUNICATIONS.
 | Fin des livraisons série | 2013 |  |
 <!-- /tableau -->
 
-###### 4.2 Echéancier commandes-Livraisons
-
 <!-- tableau id=p265-t710 pages=265 -->
-4.2 Echéancier commandes-Livraisons
+- **Titre** : 4.2 Echéancier commandes-Livraisons
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ult. | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12753,14 +11985,11 @@ Maître d'œuvre : THALES COMMUNICATIONS.
 
 <!-- p. 266 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 266 -->
 
 ###### V ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p266-t124 pages=266 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -12773,7 +12002,7 @@ Maître d'œuvre : THALES COMMUNICATIONS.
 <!-- /tableau -->
 
 <!-- tableau id=p266-t284 pages=266 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12797,10 +12026,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Mettre en œuvre les réseaux nécessaires au traitement de l'information et à la communication entre les postes de commandement (PC) et les forces pour coordonner et conduire la manœuvre.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p266-t635 pages=266 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -12811,7 +12038,6 @@ Mettre en œuvre les réseaux nécessaires au traitement de l'information et à 
 
 <!-- p. 267 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 267 -->
 
 ###### II- CONTENU PHYSIQUE
 
@@ -12843,10 +12069,8 @@ Valorisation RITA et ATLAS Canon : Maîtrise d'œuvre assurée par la société 
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 Calendrier
-
 <!-- tableau id=p267-t499 pages=267 -->
-4.1 Calendrier
+- **Titre** : 4.1 Calendrier
 
 | Programmes | Jalons 2006 | Référence initiale |
 | --- | --- | --- |
@@ -12857,12 +12081,9 @@ Valorisation RITA et ATLAS Canon : Maîtrise d'œuvre assurée par la société 
 
 <!-- p. 268 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 268 -->
-
-###### 4.2 - Echéancier commandes-Livraisons
 
 <!-- tableau id=p268-t091 pages=268 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années › Commandes | Av 2003 | 2003 | 2004 | 2005 | 2006 | ult | Cible totale › 752 SIR Etape1, 9 Atlas Canon Etape 1 et 213 Valorisation RITA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12877,10 +12098,8 @@ Valorisation RITA et ATLAS Canon : Maîtrise d'œuvre assurée par la société 
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p268-t313 pages=268 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -12900,7 +12119,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 269 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 269 -->
 
 <!-- tableau id=p269-t078 pages=269 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -12929,10 +12147,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Acquérir, rendre utilisable et diffuser les informations sur les forces adverses ou leur présence et le milieu. Tromper l'adversaire sur la manœuvre envisagée par les forces amies.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p269-t457 pages=269 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels › RMV HORIZON | Initiale › 1 système | Actuelle › 1 système | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -12956,14 +12172,11 @@ DRAC: la maîtrise d'œuvre est confiée à la société EADS.
 
 <!-- p. 270 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 270 -->
 
 ###### III - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 3.1 - Calendrier
-
 <!-- tableau id=p270-t107 pages=270 -->
-3.1 - Calendrier
+- **Titre** : 3.1 - Calendrier
 
 | Programmes | Jalons 2006 | Référence initiale |
 | --- | --- | --- |
@@ -12972,10 +12185,8 @@ DRAC: la maîtrise d'œuvre est confiée à la société EADS.
 | ›› RAPSODIE | Lancement du programme |  |
 <!-- /tableau -->
 
-###### 3.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p270-t218 pages=270 -->
-3.2 - Echéancier commandes-Livraisons
+- **Titre** : 3.2 - Echéancier commandes-Livraisons
 
 | Années › Commandes | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | ult | Cible totale › 1 RMV, 160 DRAC et 97 RAPSODIE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12990,10 +12201,8 @@ DRAC: la maîtrise d'œuvre est confiée à la société EADS.
 
 ###### IV - ASPECTS FINANCIERS
 
-###### 4.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p270-t420 pages=270 -->
-4.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 4.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -13012,7 +12221,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 271 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 271 -->
 
 <!-- tableau id=p271-t078 pages=271 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -13039,10 +12247,8 @@ Fonction opérationnelle      Mobilité logistique
 
 Donner aux forces terrestres les moyens de transport et de déplacement nécessaire à leur action.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p271-t416 pages=271 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -13061,20 +12267,16 @@ PPT: Porteur Polyvalent Terrestre, porteur logistique adapté, disposant d'une b
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p271-t656 pages=271 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Programmes | Jalons 2006 | Référence initiale |
 | --- | --- | --- |
 | PPT | décision modalités de financement |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p271-t718 pages=271 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Ult. | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13085,14 +12287,11 @@ PPT: Porteur Polyvalent Terrestre, porteur logistique adapté, disposant d'une b
 
 <!-- p. 272 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 272 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p272-t124 pages=272 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -13105,7 +12304,7 @@ PPT: Porteur Polyvalent Terrestre, porteur logistique adapté, disposant d'une b
 <!-- /tableau -->
 
 <!-- tableau id=p272-t284 pages=272 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13129,10 +12328,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Rendre le terrain conforme aux besoins de l'action. Aider au déploiement des forces amies ou réduire les possibilités de mouvement de l'adversaire en entravant sa progression par la mise en œuvre d'obstacles. Permettre l'installation des forces amies.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p272-t606 pages=272 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -13146,7 +12343,6 @@ Outre les programmes cités ci-dessus, la sous-action contient l'opération EGAC
 
 <!-- p. 273 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 273 -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -13162,20 +12358,16 @@ SPRAT : Maîtrise d'œuvre assurée par la société CNIM
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p273-t302 pages=273 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Programmes | Jalons 2006 | Référence initiale |
 | --- | --- | --- |
 | SPRAT | Commande de 8 systèmes |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p273-t369 pages=273 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13189,10 +12381,8 @@ SPRAT : Maîtrise d'œuvre assurée par la société CNIM
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p273-t503 pages=273 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -13208,7 +12398,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 274 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 274 -->
 
 <!-- tableau id=p274-t078 pages=274 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -13233,10 +12422,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 - NBC : Il s'agit principalement de l'acquisition de systèmes de décontamination pour le personnel et pour les matériels sensibles, d’équipements pour les équipes de reconnaissance et d’évaluation et de moyens de détection biologique.
 
-###### 1.2 - Contenu physique
-
 <!-- tableau id=p274-t443 pages=274 -->
-1.2 - Contenu physique
+- **Titre** : 1.2 - Contenu physique
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -13252,10 +12439,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 ###### II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 - Calendrier
-
 <!-- tableau id=p274-t655 pages=274 -->
-2.1 - Calendrier
+- **Titre** : 2.1 - Calendrier
 
 | Programmes | Jalons 2006 |
 | --- | --- |
@@ -13265,12 +12450,9 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 275 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 275 -->
-
-###### 2.2 - Echéancier commandes-livraisons (s'il y a lieu)
 
 <!-- tableau id=p275-t091 pages=275 -->
-2.2 - Echéancier commandes-livraisons (s'il y a lieu)
+- **Titre** : 2.2 - Echéancier commandes-livraisons (s'il y a lieu)
 
 | Années › Commandes | Avant 2003 | 2003 | 2004 | 2005 | 2006 | Ult. | Cible totale › 25 stations |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13281,10 +12463,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p275-t235 pages=275 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | 2006 |
 | --- | --- |
@@ -13293,7 +12473,7 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- tableau id=p275-t318 pages=275 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13323,12 +12503,11 @@ Interarmées.
 
 <!-- p. 276 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 276 -->
 
 ###### IV - ASPECTS FINANCIERS
 
 <!-- tableau id=p276-t134 pages=276 -->
-Les éléments salariaux (Titre II) permettant de payer les rémunérations et charges sociales (RCS) du personnel de la sous-action.
+- **Titre** : Les éléments salariaux (Titre II) permettant de payer les rémunérations et charges sociales (RCS) du personnel de la sous-action.
 
 |  | Effectifs (dont militaires) | Crédits de masse salariale (militaires uniquement) |
 | --- | --- | --- |
@@ -13364,10 +12543,8 @@ Les crédits liés aux personnes (titre III) de ces organismes et destinés à l
 
 ##### Action n° 03 : Équipement des forces navales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p276-t686 pages=276 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -13377,7 +12554,6 @@ Crédits demandés pour 2006
 
 <!-- p. 277 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 277 -->
 
 ##### Grands projets
 
@@ -13391,10 +12567,8 @@ Crédits demandés pour 2006
 
 Assurer la pérennité de la force océanique stratégique (FOST) par des sous-marins adaptés à la menace.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p277-t252 pages=277 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -13434,16 +12608,13 @@ SNLE NG :
 
 <!-- p. 278 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 278 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 ###### 4.1 - Calendrier
 
-###### SNLE NG :
-
 <!-- tableau id=p278-t156 pages=278 -->
-SNLE NG :
+- **Titre** : SNLE NG :
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -13455,10 +12626,8 @@ SNLE NG :
 | › embarquement de la cuve de la chaufferie nucléaire sur le SNLE-NG n°4 | 2006 |  |
 <!-- /tableau -->
 
-###### Adaptation au M51 des SNLE
-
 <!-- tableau id=p278-t324 pages=278 -->
-Adaptation au M51 des SNLE
+- **Titre** : Adaptation au M51 des SNLE
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -13471,10 +12640,8 @@ Adaptation au M51 des SNLE
 
 ###### 4.2 - Echéancier commandes-Livraisons
 
-###### SNLE NG :
-
 <!-- tableau id=p278-t535 pages=278 -->
-SNLE NG :
+- **Titre** : SNLE NG :
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13482,10 +12649,8 @@ SNLE NG :
 | Liv | 2 |  |  | 1 |  |  | 1 | 4 |
 <!-- /tableau -->
 
-###### Adaptation au M51 des SNLE :
-
 <!-- tableau id=p278-t619 pages=278 -->
-Adaptation au M51 des SNLE :
+- **Titre** : Adaptation au M51 des SNLE :
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13495,14 +12660,11 @@ Adaptation au M51 des SNLE :
 
 <!-- p. 279 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 279 -->
 
 ###### V - Aspects financiers
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p279-t123 pages=279 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -13517,7 +12679,7 @@ Adaptation au M51 des SNLE :
 <!-- /tableau -->
 
 <!-- tableau id=p279-t322 pages=279 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13558,7 +12720,6 @@ l'adaptation à l'ASMP-A du Rafale standard F3 Marine, qui opère à partir du C
 
 <!-- p. 280 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 280 -->
 
 le démantèlement des SNLE type Le Redoutable ;
 
@@ -13576,10 +12737,8 @@ Les principaux industriels concernés sont les sociétés EADS, DCN, Dassault (a
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p280-t303 pages=280 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -13592,10 +12751,8 @@ S.O.
 
 ###### V ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p280-t534 pages=280 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -13604,7 +12761,7 @@ S.O.
 <!-- /tableau -->
 
 <!-- tableau id=p280-t617 pages=280 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13619,7 +12776,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 281 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 281 -->
 
 Sous-action  44 – sauvegarde Sigle ou acronyme :  44 - Sauvegarde
 
@@ -13631,10 +12787,8 @@ Assurer la protection et la sécurité des approches maritimes du territoire nat
 
 Cette fiche décrit particulièrement l'opération SPATIONAV comme étant la plus représentative de la sous-action.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p281-t232 pages=281 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -13675,39 +12829,32 @@ Financement par la défense (part marine 19 M€) et par le ministère de l'équ
 
 <!-- p. 282 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 282 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p282-t124 pages=282 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
 | Livraison SPATIONAV V0 Lancement de la réalisation de la phase Spationav V1 Livraison attendue dans l'année 2006 ou franchissement de jalon identifié SPATIONAV : livraison d'une capacité AIS intermédiaire pour les Dispositif de Séparation du Traffic Manche Première capacité opérationnelle significative | décembre 2004 août 2005 Premier trimestre 2006 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p282-t276 pages=282 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- |
 | Commande | 1* |  |  |
 | › Livraison |  | 1* |  |
 
-* capacité AIS intermédiaire
+- **Note** : * capacité AIS intermédiaire
 <!-- /tableau -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p282-t410 pages=282 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -13716,7 +12863,7 @@ Financement par la défense (part marine 19 M€) et par le ministère de l'équ
 <!-- /tableau -->
 
 <!-- tableau id=p282-t493 pages=282 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13741,12 +12888,9 @@ Le deuxième porte-avions a pour mission de garantir à la France la disponibili
 
 <!-- p. 283 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 283 -->
-
-###### 1.2 - Cible
 
 <!-- tableau id=p283-t107 pages=283 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -13784,10 +12928,8 @@ La coopération avec le Royaume-Uni conduira vraisemblablement à une optimisati
 | ›› Réception du PA2 | année 2014 | année 2014 |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p283-t600 pages=283 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Ult. | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13797,14 +12939,11 @@ La coopération avec le Royaume-Uni conduira vraisemblablement à une optimisati
 
 <!-- p. 284 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 284 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p284-t140 pages=284 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -13813,7 +12952,7 @@ La coopération avec le Royaume-Uni conduira vraisemblablement à une optimisati
 <!-- /tableau -->
 
 <!-- tableau id=p284-t225 pages=284 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006l | Total engagements à fin 2006l | Total engagements à fin 2006l › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13833,10 +12972,8 @@ Sigle ou acronyme :  RAFALE Nom du PRG :  46 - Action depuis la mer contre la te
 
 L'avion Rafale est un appareil polyvalent susceptible d'effectuer les missions suivantes : dissuasion nucléaire, pénétration et attaque au sol par tous les temps, attaque à la mer, défense et supériorité aérienne, intervention à long rayon d'action avec ravitaillement en vol, reconnaissance tactique et stratégique.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p284-t535 pages=284 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -13853,7 +12990,6 @@ Les opérations décrites sont indissociables des sous-actions 4-69, 3-43 et 4-6
 
 <!-- p. 285 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 285 -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -13879,10 +13015,8 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p285-t400 pages=285 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référentiel initial |
 | --- | --- | --- |
@@ -13894,10 +13028,8 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 | › Qualification F3 | 30.06.2008 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p285-t551 pages=285 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ult. | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13907,14 +13039,11 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 
 <!-- p. 286 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 286 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p286-t123 pages=286 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -13927,7 +13056,7 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 <!-- /tableau -->
 
 <!-- tableau id=p286-t286 pages=286 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13951,10 +13080,8 @@ Sigle ou acronyme : SCALP EG Nom du PRG :  47 - Action depuis la mer contre la t
 
 Au sein de la famille de missiles air-sol tirés à distance de sécurité, le missile SCALP/EG a pour mission la neutralisation ou la destruction de cibles fixes de haut intérêt tactique ou politique. Ce système d’armes est particulièrement efficace en précision et en maîtrise des effets collatéraux contre des infrastructures durcies.
 
-###### 1.2 - Cible Principale
-
 <!-- tableau id=p286-t656 pages=286 -->
-1.2 - Cible Principale
+- **Titre** : 1.2 - Cible Principale
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -13967,7 +13094,6 @@ Réalisation des missiles et intégration au RAFALE Marine sur porte-avions Char
 
 <!-- p. 287 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 287 -->
 
 ###### III - DESCRITION TECHNIQUE
 
@@ -13981,10 +13107,8 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 
 ###### IV - CALENDRIER - JALONS - ECHEANCIERS - COMMANDES – LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p287-t285 pages=287 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -13997,10 +13121,8 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 | › Première capacité opérationnelle significative | 2008 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p287-t464 pages=287 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14010,10 +13132,8 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p287-t580 pages=287 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -14025,7 +13145,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 288 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 288 -->
 
 <!-- tableau id=p288-t078 pages=288 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -14046,10 +13165,8 @@ Sigle ou acronyme : AASM Nom du PRG :  48 - Action depuis la mer contre la terre
 
 L'armement air-sol modulaire a pour mission de détruire ou de neutraliser les cibles terrestres. Il est complémentaire des missiles de la famille SCALP/APACHE réservés, en priorité, aux objectifs de grande valeur situés dans la profondeur  d'un territoire ou d'un dispositif adverse. Il sera mis en oeuvre à partir des versions  air  et marine du Rafale.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p288-t393 pages=288 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -14078,14 +13195,11 @@ Maître d'œuvre industriel : SAFRAN pour le développement et la production des
 
 <!-- p. 289 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 289 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p289-t124 pages=289 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référentiel initial |
 | --- | --- | --- |
@@ -14096,10 +13210,8 @@ Maître d'œuvre industriel : SAFRAN pour le développement et la production des
 | › première capacité opérationnelle significative | 2008 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p289-t279 pages=289 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | av 2004 | 2004 | 2005 | 2006 | Ap. 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14109,10 +13221,8 @@ Maître d'œuvre industriel : SAFRAN pour le développement et la production des
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p289-t395 pages=289 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -14121,7 +13231,7 @@ Maître d'œuvre industriel : SAFRAN pour le développement et la production des
 <!-- /tableau -->
 
 <!-- tableau id=p289-t480 pages=289 -->
-Les montants  d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants  d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14141,7 +13251,6 @@ Missile de croisière naval (MDCN) : Conduite d'opérations vers la terre en dis
 
 <!-- p. 290 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 290 -->
 
 SEM STD 5 : Attaque de précision métrique et attaque de jour et de nuit d’objectifs terrestres à partir de bases terrestres et du groupe aéronaval. Reconnaissance tactique de jour et de nuit d’objectifs maritimes et terrestres à partir de bases terrestres et du groupe aéronaval.
 
@@ -14155,10 +13264,8 @@ Préparation de mission (SLPRM) : Systèmes de préparations de missions destin�
 
 Programme de cohérence opérationnelle (PCO) : les activités concernent la gestion de configuration des aéronefs de l'aéronavale, le suivi des modifications (respect des normes de l'aviation civile par exemple) ainsi que les moyens sol affectés à ces aéronefs.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p290-t288 pages=290 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -14197,7 +13304,6 @@ SEM STD 5 : compatibilité avec l’environnement électromagnétique du porte-a
 
 <!-- p. 291 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 291 -->
 
 POD DAMOCLES : ce pod est utilisable sur tous les standards de SEM existants. Pour le STD 5 : activation de toutes les fonctions résidentes du pod.
 
@@ -14226,7 +13332,7 @@ SLPRM : Les maîtres d'œuvre de ces opérations d'armement sont SAFRAN (branche
 ###### 4.1 - Calendrier
 
 <!-- tableau id=p291-t478 pages=291 -->
-MDCN
+- **Titre** : MDCN
 
 | Evénements | Dates |
 | --- | --- |
@@ -14237,7 +13343,7 @@ MDCN
 <!-- /tableau -->
 
 <!-- tableau id=p291-t596 pages=291 -->
-SEM STD 5
+- **Titre** : SEM STD 5
 
 | Evénements | Dates |
 | --- | --- |
@@ -14248,10 +13354,9 @@ SEM STD 5
 
 <!-- p. 292 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 292 -->
 
 <!-- tableau id=p292-t091 pages=292 -->
-Post modernisation SEM
+- **Titre** : Post modernisation SEM
 
 | Evénements | Dates |
 | --- | --- |
@@ -14270,7 +13375,7 @@ Post modernisation SEM
 <!-- /tableau -->
 
 <!-- tableau id=p292-t360 pages=292 -->
-SLPRM
+- **Titre** : SLPRM
 
 | Evénements | Dates |
 | --- | --- |
@@ -14285,7 +13390,7 @@ SLPRM
 ###### 4.2 - Echéanciers commandes livraisons
 
 <!-- tableau id=p292-t570 pages=292 -->
-MDCN
+- **Titre** : MDCN
 
 | Années | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14294,7 +13399,7 @@ MDCN
 <!-- /tableau -->
 
 <!-- tableau id=p292-t656 pages=292 -->
-SEM STD 5
+- **Titre** : SEM STD 5
 
 | Années | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14304,10 +13409,9 @@ SEM STD 5
 
 <!-- p. 293 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 293 -->
 
 <!-- tableau id=p293-t091 pages=293 -->
-Post modernisation SEM
+- **Titre** : Post modernisation SEM
 
 | Années | 2006 | Ap. 2006 | Cible totale |
 | --- | --- | --- | --- |
@@ -14320,7 +13424,7 @@ Post modernisation SEM
 <!-- /tableau -->
 
 <!-- tableau id=p293-t257 pages=293 -->
-SLPRM
+- **Titre** : SLPRM
 
 | Années | Av 2006 | 2006 | Ap. 2006 | Cible totale |
 | --- | --- | --- | --- | --- |
@@ -14334,10 +13438,8 @@ SLPRM
 
 ###### V ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p293-t444 pages=293 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -14359,7 +13461,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 294 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 294 -->
 
 <!-- tableau id=p294-t078 pages=294 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -14390,10 +13491,8 @@ Sigle ou acronyme : NH 90 Nom du PRG : 50 - Lutte sur mer contre menaces aérien
 
 Le NH-90 est un hélicoptère de la classe des 9-10 tonnes réalisé dans le cadre d'une coopération européenne et destiné au renouvellement des flottes de transport tactique et de lutte anti sous-marine pour la France, l'Allemagne, L'Italie, les Pays-Bas et le Portugal. Il se décline en deux versions principales, le TTH (Tactical Transport Helicopter) et le NFH (NATO Frigate Helicopter). Le NFH remplacera  les Lynx et les Super Frelon de la Marine. Ses principales missions seront : lutte anti sous-marine et anti-navire à partir de frégates, transport à partir de la terre ou de bâtiments, service public, sauvegarde, sauvetage.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p294-t549 pages=294 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -14414,7 +13513,6 @@ La puissance maximale continue de la motorisation est de 2 x 1500 kW.
 
 <!-- p. 295 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 295 -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -14422,20 +13520,16 @@ Le programme est conduit par l'OTAN sous l'égide de la NAHEMO (NATO Helicopter 
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 Calendrier
-
 <!-- tableau id=p295-t193 pages=295 -->
-4.1 Calendrier
+- **Titre** : 4.1 Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
 | Lancement du développement du programme Lancement de la production Franchissement de jalon identifié dans l'année 1 er vol NFH première capacité opérationnelle significative | 1992 2000 2006 2010 |  |
 <!-- /tableau -->
 
-###### 4.2 Echéancier commandes-livraisons
-
 <!-- tableau id=p295-t328 pages=295 -->
-4.2 Echéancier commandes-livraisons
+- **Titre** : 4.2 Echéancier commandes-livraisons
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | >2010 | Total LPM |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14445,10 +13539,8 @@ Le programme est conduit par l'OTAN sous l'égide de la NAHEMO (NATO Helicopter 
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p295-t444 pages=295 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -14457,7 +13549,7 @@ Le programme est conduit par l'OTAN sous l'égide de la NAHEMO (NATO Helicopter 
 <!-- /tableau -->
 
 <!-- tableau id=p295-t530 pages=295 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14477,7 +13569,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 296 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 296 -->
 
 ###### I - BESOINS OPERATIONNELS
 
@@ -14485,10 +13576,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Les torpilles MU 90 ont pour objectif opérationnel, dans le cadre plus général de la lutte contre les menaces aérienne, maritime et sous-marine, d'assurer la lutte contre les sous-marins nucléaires et conventionnels les plus performants.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p296-t183 pages=296 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -14515,10 +13604,8 @@ Exportations : l'Allemagne a commandé 285 torpilles ; le Danemark  30 torpilles
 
 ###### IV- CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p296-t526 pages=296 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -14529,10 +13616,8 @@ Exportations : l'Allemagne a commandé 285 torpilles ; le Danemark  30 torpilles
 | › première capacité opérationnelle significative | 2006 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p296-t688 pages=296 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2004 | 2004 | 2005 | 2006 | 2005 | 2006 | Ap. 2006 | Total Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14542,14 +13627,11 @@ Exportations : l'Allemagne a commandé 285 torpilles ; le Danemark  30 torpilles
 
 <!-- p. 297 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 297 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p297-t123 pages=297 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -14558,7 +13640,7 @@ Exportations : l'Allemagne a commandé 285 torpilles ; le Danemark  30 torpilles
 <!-- /tableau -->
 
 <!-- tableau id=p297-t210 pages=297 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14582,10 +13664,8 @@ Sigle ou acronyme : MICA
 
 Missile d'Interception, de Combat et d'Autodéfense, le MICA constitue l'armement principal du Rafale dans ses missions de défense aérienne et l'armement d'autodéfense dans ses missions d'intervention et d'attaque au sol.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p297-t518 pages=297 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -14606,7 +13686,6 @@ Le MICA confère au porteur une capacité multicibles "tire et oublie". La port�
 
 <!-- p. 298 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 298 -->
 
 ###### 3.2 - Aspects industriel et commerciaux
 
@@ -14614,10 +13693,8 @@ Le maître d'œuvre industriel est MBDA France. Export vers Taïwan, le Qatar, l
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p298-t173 pages=298 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -14631,10 +13708,8 @@ Le maître d'œuvre industriel est MBDA France. Export vers Taïwan, le Qatar, l
 | › IR (Infrarouge) | 2008 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p298-t391 pages=298 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | av 2004 | 2004 | 2005 | 2006 | après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14648,10 +13723,8 @@ Le maître d'œuvre industriel est MBDA France. Export vers Taïwan, le Qatar, l
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p298-t575 pages=298 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -14663,7 +13736,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 299 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 299 -->
 
 <!-- tableau id=p299-t078 pages=299 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -14684,10 +13756,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Sous-marin de maîtrise des espaces maritimes, seul ou en coopération.Soutien de la force océanique stratégique (FOST) ou d'une force aéronavale. Opérations de projection de forces et de frappe dans la profondeur (missile de croisière). Opérations spéciales (commandos, nageurs de combat, mines...).
 
-###### 1.2 - Cible
-
 <!-- tableau id=p299-t396 pages=299 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -14714,14 +13784,11 @@ La maîtrise d'œuvre d'ensemble du navire est confiée à la société DCN. Dan
 
 <!-- p. 300 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 300 -->
 
 ###### IV- CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p300-t124 pages=300 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -14731,10 +13798,8 @@ La maîtrise d'œuvre d'ensemble du navire est confiée à la société DCN. Dan
 | › livraison du premier sous-marin | 2014 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p300-t268 pages=300 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | 2002 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Total Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14744,10 +13809,8 @@ La maîtrise d'œuvre d'ensemble du navire est confiée à la société DCN. Dan
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p300-t384 pages=300 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -14756,7 +13819,7 @@ La maîtrise d'œuvre d'ensemble du navire est confiée à la société DCN. Dan
 <!-- /tableau -->
 
 <!-- tableau id=p300-t469 pages=300 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14781,7 +13844,6 @@ garantissent la sûreté de la FOST et participent au dispositif permanent de pr
 
 <!-- p. 301 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 301 -->
 
 assurent la maîtrise du milieu aéromaritime au large et dans les zones littorales, dans un cadre interarmées de participation active tant au soutien du groupe aéronaval qu'aux opérations amphibies : frappe dans la profondeur (au moyen de missiles de croisière navals), lutte au-dessus de la surface(*), pré-positionnement, surveillance, service public (toutes FREMM), action vers la terre (FREMM AVT) et action anti sous-marine (FREMM ASM) ;
 
@@ -14791,10 +13853,8 @@ s'avèrent les plus adaptées à la réalisation des opérations de sauvegarde m
 
 (*) : une capacité anti aérienne complémentaire est envisagée à ce titre.
 
-###### 1.2 - Cible principale
-
 <!-- tableau id=p301-t198 pages=301 -->
-1.2 - Cible principale
+- **Titre** : 1.2 - Cible principale
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -14830,14 +13890,11 @@ Ce programme est conduit en coopération avec l'Italie. Le marché de réalisati
 
 <!-- p. 302 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 302 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p302-t124 pages=302 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -14848,10 +13905,8 @@ Ce programme est conduit en coopération avec l'Italie. Le marché de réalisati
 | › Livraison de la frégate n°1 | 2011 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p302-t292 pages=302 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | av 2003 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14861,10 +13916,8 @@ Ce programme est conduit en coopération avec l'Italie. Le marché de réalisati
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p302-t392 pages=302 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -14891,7 +13944,6 @@ Le cas échéant, les crédits supplémentaires nécessaires aux besoins à couv
 
 <!-- p. 303 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 303 -->
 
 ###### I - BESOINS OPERATIONNELS
 
@@ -14899,10 +13951,8 @@ Le cas échéant, les crédits supplémentaires nécessaires aux besoins à couv
 
 Défense aérienne de zone, défense locale et autodéfense pour les frégates HORIZON (FR/IT) et T45 (UK).
 
-###### 1.2 - Cible
-
 <!-- tableau id=p303-t173 pages=303 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -14930,20 +13980,16 @@ Données classifiées
 
 ###### III - CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p303-t496 pages=303 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
 | lancement du programme Approbation du DLR livraison attendue dans l'année ou franchissement de jalon identifié qualification du système : essais terminés et documentation technique livrée (dossier de définition) acceptation de 4 tirs d'essais "systèmes" livraison des premiers missiles. 60 missiles (20Aster 15 et 40 Aster 30) première capacité opérationnelle significative | 2 avril 1998 déc-06 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p303-t659 pages=303 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | av 2003 | 2003 | 2004 | 2005 | 2006 | après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14954,14 +14000,11 @@ Données classifiées
 
 <!-- p. 304 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 304 -->
 
 ###### IV - ASPECTS FINANCIERS
 
-###### 4.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p304-t123 pages=304 -->
-4.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 4.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -14970,7 +14013,7 @@ Données classifiées
 <!-- /tableau -->
 
 <!-- tableau id=p304-t210 pages=304 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15000,10 +14043,8 @@ escorte d'un groupe de bâtiments faiblement armés ;
 
 intervention isolée.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p304-t578 pages=304 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -15022,7 +14063,6 @@ Equipage : 193 personnes, Propulsion type CODOG ( turbines et diesels ).
 
 <!-- p. 305 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 305 -->
 
 Vitesse maximale de 29 nœuds, Distance franchissable : 7000 Nq à 18 nœuds, Durée de vie : 25 ans.
 
@@ -15046,10 +14086,8 @@ La production et les essais sont réalisés par DCN Lorient côté français, et
 
 ###### IV - CALENDRIER. DATES CLES. ECHEANCIER. COMMANDES. LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p305-t351 pages=305 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -15062,10 +14100,8 @@ La production et les essais sont réalisés par DCN Lorient côté français, et
 | › première capacité opérationnelle significative | 2007 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p305-t556 pages=305 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Ap 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15075,10 +14111,8 @@ La production et les essais sont réalisés par DCN Lorient côté français, et
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p305-t673 pages=305 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -15090,7 +14124,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 306 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 306 -->
 
 <!-- tableau id=p306-t078 pages=306 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -15116,10 +14149,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Système d'autodéfense des bâtiments de la marine (SAAM), de défense antiaérienne du corps de bataille (SAMP/T) et de défense des bases aériennes de l'armée de l'air (SAMP/T).
 
-###### 1.2 - Nature
-
 <!-- tableau id=p306-t385 pages=306 -->
-1.2 - Nature
+- **Titre** : 1.2 - Nature
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -15142,14 +14173,11 @@ Programme en coopération franco-italienne dont le gestion est confiée à l'OCC
 
 <!-- p. 307 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 307 -->
 
 ###### III- CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
-###### 3.1 - Calendrier
-
 <!-- tableau id=p307-t124 pages=307 -->
-3.1 - Calendrier
+- **Titre** : 3.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -15161,10 +14189,8 @@ Programme en coopération franco-italienne dont le gestion est confiée à l'OCC
 | Commandes munitions pour FREMM | 2009 |  |
 <!-- /tableau -->
 
-###### 3.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p307-t275 pages=307 -->
-3.2 - Echéancier commandes-Livraisons
+- **Titre** : 3.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15174,10 +14200,8 @@ Programme en coopération franco-italienne dont le gestion est confiée à l'OCC
 
 ###### IV ASPECTS FINANCIERS
 
-###### 4.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p307-t391 pages=307 -->
-4.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 4.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -15186,7 +14210,7 @@ Programme en coopération franco-italienne dont le gestion est confiée à l'OCC
 <!-- /tableau -->
 
 <!-- tableau id=p307-t477 pages=307 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15214,7 +14238,6 @@ Les unités concernées sont notamment :
 
 <!-- p. 308 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 308 -->
 
 les ATL2 pour pérenniser leurs capacités de détection et de lutte contre les sous marins, de recherche et sauvetage, de recueil de renseignement ;
 
@@ -15232,10 +14255,8 @@ les torpilles lourdes tirées de sous-marin contre bâtiment de surface et sous-
 
 les missiles anti-aériens très courte portée MISTRAL faisant l'objet d'une rénovation.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p308-t290 pages=308 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -15279,7 +14300,6 @@ Le développement du missile MIDE ;
 
 <!-- p. 309 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 309 -->
 
 Le développement et la production des missiles Mistral rénovés.
 
@@ -15325,14 +14345,11 @@ Systèmes acoustiques et de guerre des mines : Thales, DCN.
 
 <!-- p. 310 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 310 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p310-t124 pages=310 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates |
 | --- | --- |
@@ -15343,10 +14360,8 @@ Systèmes acoustiques et de guerre des mines : Thales, DCN.
 | FTL : notification du contrat de développement | 2006 |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p310-t494 pages=310 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Av 2004 | 2004 | 2005 | 2006 | Ap. 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15372,7 +14387,6 @@ Systèmes acoustiques et de guerre des mines : Thales, DCN.
 
 <!-- p. 311 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 311 -->
 
 <!-- tableau id=p311-t078 pages=311 -->
 | Années | + | >2005 | 2005 | 2006 | 2007 | 2008 | Ap 2008 | Cible totale |
@@ -15383,10 +14397,8 @@ Systèmes acoustiques et de guerre des mines : Thales, DCN.
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p311-t196 pages=311 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -15405,7 +14417,7 @@ Systèmes acoustiques et de guerre des mines : Thales, DCN.
 <!-- /tableau -->
 
 <!-- tableau id=p311-t470 pages=311 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15428,7 +14440,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 312 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 312 -->
 
 ###### Sous-action 59, lutte contre les mines
 
@@ -15440,10 +14451,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Modernisation des bâtiments chasseurs de mines tripartite (CMT) type Eridan et des moyens d'entraînement associés.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p312-t222 pages=312 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -15464,10 +14473,8 @@ Modernisation des CMT : DCN, Thalès.
 
 ###### IV- CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p312-t452 pages=312 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -15475,10 +14482,8 @@ Modernisation des CMT : DCN, Thalès.
 | Modernisation du 13ème CMT | août 2005 | août 2005 |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p312-t536 pages=312 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Avant 2005 | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- | --- |
@@ -15489,10 +14494,8 @@ Modernisation des CMT : DCN, Thalès.
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p312-t652 pages=312 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -15504,7 +14507,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 313 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 313 -->
 
 <!-- tableau id=p313-t078 pages=313 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -15532,10 +14534,8 @@ Accueil d'un poste de commandement de niveau opératif.
 
 Missions secondaires de soutien santé ou de transport de fret.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p313-t404 pages=313 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -15558,14 +14558,11 @@ Maîtrise d'œuvre industrielle DCN
 
 <!-- p. 314 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 314 -->
 
 ###### IV- CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p314-t124 pages=314 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -15578,10 +14575,8 @@ Maîtrise d'œuvre industrielle DCN
 | › première capacité opérationnelle significative | 2006 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p314-t366 pages=314 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15591,10 +14586,8 @@ Maîtrise d'œuvre industrielle DCN
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p314-t492 pages=314 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -15603,7 +14596,7 @@ Maîtrise d'œuvre industrielle DCN
 <!-- /tableau -->
 
 <!-- tableau id=p314-t578 pages=314 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15615,7 +14608,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 315 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 315 -->
 
 ###### Sous-action 62 C4ISR des forces navales
 
@@ -15641,10 +14633,8 @@ Elle comporte en particulier :
 
 - diverses opérations (liaisons de données tactiques, utilisation de satellites de télécommunications civils, moyens de reconnaissance,...).
 
-###### 1.2 - Cible
-
 <!-- tableau id=p315-t357 pages=315 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels › SIC 21 : Bâtiments de surface et sous marins / Centres à terre | Initiale › 69/32 | Actuelle › 69/32 | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -15672,7 +14662,6 @@ II - CONTENU PHYSIQUE : Le contenu des opérations est le suivant :
 
 <!-- p. 316 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 316 -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -15686,10 +14675,8 @@ Les principaux industriels concernés sont les sociétés Thalès et DCN. Les av
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p316-t265 pages=316 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -15698,10 +14685,8 @@ Les principaux industriels concernés sont les sociétés Thalès et DCN. Les av
 | › Premières capacités opérationnelles significatives : SIC 21 MINREM OMAR HF NG RIFAN | Fin 2006 2006 2004 Fin 2005 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p316-t568 pages=316-317 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Avant 2005 2006 Ult. 2005 | Avant 2005 2006 Ult. 2005 | Avant 2005 2006 Ult. 2005 | Avant 2005 2006 Ult. 2005 | Cible totale |
 | --- | --- | --- | --- | --- | --- |
@@ -15713,12 +14698,11 @@ Les principaux industriels concernés sont les sociétés Thalès et DCN. Les av
 | Commandes MINREM | 1 |  |  |  | 1 |
 | Livraisons MINREM |  | 1* |  |  | 1 |
 
-* Il s'agit de la réception contractuelle précédant l'admission au service actif
+- **Note** : * Il s'agit de la réception contractuelle précédant l'admission au service actif
 <!-- /tableau -->
 
 <!-- p. 317 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 317 -->
 
 <!-- tableau id=p317-t195 pages=317 -->
 | Années | Avant 2005 | 2005 | 2006 | Ult. | Cible totale |
@@ -15736,10 +14720,8 @@ Les principaux industriels concernés sont les sociétés Thalès et DCN. Les av
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p317-t428 pages=317 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -15761,7 +14743,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 318 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 318 -->
 
 <!-- tableau id=p318-t078 pages=318 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -15804,14 +14785,11 @@ Sans objet s'agissant d'actions diverses destinées à assurer la cohérence d'e
 
 <!-- p. 319 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 319 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p319-t123 pages=319 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -15820,7 +14798,7 @@ Sans objet s'agissant d'actions diverses destinées à assurer la cohérence d'e
 <!-- /tableau -->
 
 <!-- tableau id=p319-t208 pages=319 -->
-Les montant  d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montant  d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15856,7 +14834,6 @@ Par ailleurs, la CPPE est l'organisme habilité à délivrer les autorisations  
 
 <!-- p. 320 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 320 -->
 
 ###### II - Unités concernées
 
@@ -15887,7 +14864,7 @@ recette des bouées anti sous-marine pour avions de patrouille maritime ATL2…
 ###### IV - Aspects financiers
 
 <!-- tableau id=p320-t437 pages=320 -->
-Les éléments salariaux (Titre II) permettent de payer les rémunérations et charges sociales (RCS) du personnel de la sous-action.
+- **Titre** : Les éléments salariaux (Titre II) permettent de payer les rémunérations et charges sociales (RCS) du personnel de la sous-action.
 
 |  | Effectifs | Crédits de masse salariale |
 | --- | --- | --- |
@@ -15895,7 +14872,7 @@ Les éléments salariaux (Titre II) permettent de payer les rémunérations et c
 <!-- /tableau -->
 
 <!-- tableau id=p320-t514 pages=320 -->
-Les crédits d'activité (titre III et titre 5) regroupent les crédits destinés au fonctionnement courant des deux formations rattachées à la sous-action 64 de l'action 3.
+- **Titre** : Les crédits d'activité (titre III et titre 5) regroupent les crédits destinés au fonctionnement courant des deux formations rattachées à la sous-action 64 de l'action 3.
 
 |  | Volume | Unité de référence | Coût unitaire | prévisions crédits 2006 |
 | --- | --- | --- | --- | --- |
@@ -15910,14 +14887,11 @@ Les crédits liés aux personnes (titre 3 et titre 5) : les crédits de ce type 
 
 <!-- p. 321 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 321 -->
 
 ##### Action n° 04 : Équipement des forces aériennes
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p321-t147 pages=321 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -15937,10 +14911,8 @@ Crédits demandés pour 2006
 
 Fournir aux forces aériennes les moyens nécessaires et adaptés pour la réalisation de la mission de dissuasion.
 
-###### 1.2 Contenu physique
-
 <!-- tableau id=p321-t364 pages=321 -->
-1.2 Contenu physique
+- **Titre** : 1.2 Contenu physique
 
 | Matériels › Rafale : Adaptation ASMPA | Initiale › Sans objet | Actuelle |
 | --- | --- | --- |
@@ -15975,14 +14947,11 @@ M2000N-K3 : Le marché principal est passé en co-traitance à Dassault Aviation
 
 <!-- p. 322 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 322 -->
 
 ###### II- CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 Calendrier
-
 <!-- tableau id=p322-t107 pages=322 -->
-2.1 Calendrier
+- **Titre** : 2.1 Calendrier
 
 | Matériels | Jalon 2006 | Date |
 | --- | --- | --- |
@@ -15992,10 +14961,8 @@ M2000N-K3 : Le marché principal est passé en co-traitance à Dassault Aviation
 | › | Mise en service du dernier VSRE | Fin 2006 |
 <!-- /tableau -->
 
-###### 2.2 Echéancier commandes-livraisons (s'il y a lieu)
-
 <!-- tableau id=p322-t236 pages=322 -->
-2.2 Echéancier commandes-livraisons (s'il y a lieu)
+- **Titre** : 2.2 Echéancier commandes-livraisons (s'il y a lieu)
 
 | Années | + | av 2003 | 2003 | 2004 | 2005 | 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16010,10 +14977,8 @@ M2000N-K3 : Le marché principal est passé en co-traitance à Dassault Aviation
 
 ###### III ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p322-t407 pages=322 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -16037,7 +15002,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 323 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 323 -->
 
 <!-- tableau id=p323-t078 pages=323 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -16063,7 +15027,7 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 | Autres* | 2055,30 | 15,62 | 16,79 | 22,35 | 2110,06 | 9,09 | 26,37 | 35,46 | 25,88 | 48,72 | 2145,52 |
 | TOTAL | 2521,69 | 80,17 | 62,90 | 109,95 | 2774,71 | 30,12 | 188,63 | 218,75 | 93,02 | 298,58 | 2993,46 |
 
-* comprend notamment l'entretien des infrastructures spécifiques aux forces nucléaires.
+- **Note** : * comprend notamment l'entretien des infrastructures spécifiques aux forces nucléaires.
 <!-- /tableau -->
 
 ###### Sous-action 66 - Transport long rayon d'action - TLRA
@@ -16084,10 +15048,8 @@ participation à l'assistance immédiate aux opérations humanitaires ;
 
 transport médicalisé.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p323-t598 pages=323 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -16106,7 +15068,6 @@ Les aéronefs seront capables d'acheminer sans escale technique :
 
 <!-- p. 324 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 324 -->
 
 26 tonnes (160 passagers avec fret et bagages) sur 5500 NM ;
 
@@ -16124,10 +15085,8 @@ Les appareils pourront être mis à la disposition de "l'European Airlift Center
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p324-t281 pages=324 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -16136,10 +15095,8 @@ Les appareils pourront être mis à la disposition de "l'European Airlift Center
 | ›› Mise en service 2ème appareil | Janvier 2007 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p324-t382 pages=324 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | 2005 | 2006 | Ap. 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -16149,10 +15106,8 @@ Les appareils pourront être mis à la disposition de "l'European Airlift Center
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p324-t498 pages=324 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -16167,7 +15122,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 325 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 325 -->
 
 <!-- tableau id=p325-t078 pages=325 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -16192,10 +15146,8 @@ Sigle ou acronyme : ATF Nom du PRG : Avion de transport futur - A400M
 
 L'ATF est destiné à réaliser l'aérotransport de troupes et de matériels, l'aérolargage de parachutistes et de matériels en environnement hostile, l'aérotransport logistique interthéâtre et intrathéâtre de passagers et de matériels. Il est destiné à remplacer la flotte de C160 Transall et de C130 Hercules et à combler le déficit de transport aérien stratégique aujourd'hui constaté.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p325-t373 pages=325 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -16222,14 +15174,11 @@ Le programme est réalisé en coopération à 6 pays : Allemagne, France, Espagn
 
 <!-- p. 326 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 326 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p326-t124 pages=326 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -16243,10 +15192,8 @@ Le programme est réalisé en coopération à 6 pays : Allemagne, France, Espagn
 | ›› Livraison du dernier avion | mai 2019 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p326-t308 pages=326 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16256,10 +15203,8 @@ Le programme est réalisé en coopération à 6 pays : Allemagne, France, Espagn
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p326-t425 pages=326 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -16270,7 +15215,7 @@ Le programme est réalisé en coopération à 6 pays : Allemagne, France, Espagn
 <!-- /tableau -->
 
 <!-- tableau id=p326-t563 pages=326 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16286,7 +15231,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 327 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 327 -->
 
 ###### Sous-action 68 - Projection de forces
 
@@ -16298,10 +15242,8 @@ Fonction opérationnelle : Projection de forces
 
 Fournir aux forces une capacité de transport aérien militaire tactique et stratégique répondant aux besoins des armées.
 
-###### 1.2 Contenu physique
-
 <!-- tableau id=p327-t222 pages=327 -->
-1.2 Contenu physique
+- **Titre** : 1.2 Contenu physique
 
 | Matériels | Cible initiale | Cible Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -16325,20 +15267,16 @@ Réno C130 : Garantir le maintien de la navigabilité des C130 par mise à nivea
 
 ###### II- CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 Calendrier
-
 <!-- tableau id=p327-t539 pages=327 -->
-2.1 Calendrier
+- **Titre** : 2.1 Calendrier
 
 |  | Jalon 2006 | Date |
 | --- | --- | --- |
 | Réno C 130 | Notification de la commande | Année 2006 |
 <!-- /tableau -->
 
-###### 2.2 Echéancier commandes-livraisons (s'il y a lieu)
-
 <!-- tableau id=p327-t602 pages=327 -->
-2.2 Echéancier commandes-livraisons (s'il y a lieu)
+- **Titre** : 2.2 Echéancier commandes-livraisons (s'il y a lieu)
 
 | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Cible LPM |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16348,14 +15286,11 @@ Réno C130 : Garantir le maintien de la navigabilité des C130 par mise à nivea
 
 <!-- p. 328 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 328 -->
 
 ###### III ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p328-t123 pages=328 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -16370,7 +15305,7 @@ Réno C130 : Garantir le maintien de la navigabilité des C130 par mise à nivea
 <!-- /tableau -->
 
 <!-- tableau id=p328-t338 pages=328 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16401,12 +15336,9 @@ Le programme Rafale ne peut être dissocié d'autres opérations figurant dans d
 
 <!-- p. 329 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 329 -->
-
-###### 1.2- Cible
 
 <!-- tableau id=p329-t091 pages=329 -->
-1.2-  Cible
+- **Titre** : 1.2-  Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -16448,14 +15380,11 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 
 <!-- p. 330 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 330 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p330-t124 pages=330 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -16467,10 +15396,8 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 | › Qualification F3 | 30.06.08 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p330-t275 pages=330 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap.2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16480,10 +15407,8 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p330-t391 pages=330 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -16501,7 +15426,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 331 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 331 -->
 
 <!-- tableau id=p331-t078 pages=331 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -16528,10 +15452,8 @@ Sigle ou acronyme : MIRAGE 2000D Nom du PRG : MIRAGE 2000 D
 
 Le programme Mirage 2000D donne à l'Armée de l'air la capacité de pénétration et d'attaque au sol tout temps avec tir d'armements conventionnels, de jour comme de nuit.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p331-t482 pages=331 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -16560,7 +15482,6 @@ Cellule et coordination industrielle : Dassault-Aviation
 
 <!-- p. 332 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 332 -->
 
 Moteur : SNECMA (groupe SAFRAN)
 
@@ -16572,10 +15493,8 @@ Contre-mesures : Thales, Matra
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p332-t222 pages=332 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -16591,10 +15510,8 @@ Contre-mesures : Thales, Matra
 | ›› Dernière livraison de série | 31-janv-02 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p332-t440 pages=332 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16604,10 +15521,8 @@ Contre-mesures : Thales, Matra
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p332-t556 pages=332 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -16621,7 +15536,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 333 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 333 -->
 
 <!-- tableau id=p333-t078 pages=333 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -16642,10 +15556,8 @@ Sigle ou acronyme : AASM Nom du PRG : Armement Air Sol Modulaire
 
 L'armement air sol modulaire (AASM) a pour mission de détruire ou de neutraliser des cibles terrestres. Il est complémentaire des missiles de la famille SCALP / APACHE réservés, en priorité, aux objectifs de grande valeur situés dans la profondeur d'un territoire ou d'un dispositif adverse. Il sera mis en oeuvre à partir du Rafale.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p333-t394 pages=333 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -16681,14 +15593,11 @@ L'AASM est proposé à l'exportation.
 
 <!-- p. 334 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 334 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p334-t140 pages=334 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -16700,10 +15609,8 @@ L'AASM est proposé à l'exportation.
 | ›› Première livraisons de la version métrique jour/nuit | Mai 2008 | mars-08 |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-livraisons
-
 <!-- tableau id=p334-t291 pages=334 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16713,10 +15620,8 @@ L'AASM est proposé à l'exportation.
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p334-t407 pages=334 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -16727,7 +15632,7 @@ L'AASM est proposé à l'exportation.
 <!-- /tableau -->
 
 <!-- tableau id=p334-t547 pages=334 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16739,7 +15644,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 335 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 335 -->
 
 ###### Sous action 73 - Frappe dans la profondeur - SCALP-EG
 
@@ -16751,10 +15655,8 @@ Sigle ou acronyme :  SCALP-EG Nom du PRG :  Système de croisière à longue por
 
 Au sein de la famille de missiles air-sol tirés à distance de sécurité, le missile SCALP/EG a pour mission la neutralisation ou la destruction de cibles fixes de haut intérêt tactique ou politique. Ce système d’arme est particulièrement efficace en précision et en maîtrise des effets collatéraux contre des infrastructures durcies.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p335-t242 pages=335 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -16781,10 +15683,8 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p335-t596 pages=335 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -16794,10 +15694,8 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 | ›› livraison de 140 missiles | courant 2006 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons (missiles bons de guerre uniquement)
-
 <!-- tableau id=p335-t713 pages=335 -->
-4.2 - Echéancier commandes-Livraisons (missiles bons de guerre uniquement)
+- **Titre** : 4.2 - Echéancier commandes-Livraisons (missiles bons de guerre uniquement)
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16807,14 +15705,11 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 
 <!-- p. 336 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 336 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p336-t123 pages=336 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -16825,7 +15720,7 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 <!-- /tableau -->
 
 <!-- tableau id=p336-t278 pages=336 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16848,16 +15743,14 @@ Fonction opérationnelle : Frappe dans la profondeur
 
 En cohérence avec les grands programmes d'armements, fournir aux forces aériennes les équipements nécessaires aux frappes dans la profondeur.
 
-###### 1.2 - Contenu physique
-
 <!-- tableau id=p336-t572 pages=336 -->
-1.2 - Contenu physique
+- **Titre** : 1.2 - Contenu physique
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
 | Pods de désignation laser (version PDL CTS)* | 30 | 30 |  |
 
-* Une nouvelle version du pod de désignation laser (Damoclès) est à l'étude, les cibles et calendriers de commande/livraison restant à  consolider.
+- **Note** : * Une nouvelle version du pod de désignation laser (Damoclès) est à l'étude, les cibles et calendriers de commande/livraison restant à consolider.
 <!-- /tableau -->
 
 La sous action inclut également des bombes et munitions d'exercice.
@@ -16872,7 +15765,6 @@ Bombes et munitions : Equipements spécialisés pour appareils en service.
 
 <!-- p. 337 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 337 -->
 
 ###### 1.4 - Aspects industriels et internationaux
 
@@ -16880,20 +15772,16 @@ PDL : Thalès est maître d'œuvre pour la nacelle nouvelle génération DAMOCLE
 
 ###### II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 - Calendrier
-
 <!-- tableau id=p337-t204 pages=337 -->
-2.1 - Calendrier
+- **Titre** : 2.1 - Calendrier
 
 | Matériels | Jalons 2006 |
 | --- | --- |
 | PDL Bombes et munitions | Pas de jalon significatif |
 <!-- /tableau -->
 
-###### 2.2 - Echéancier commandes-livraisons
-
 <!-- tableau id=p337-t283 pages=337 -->
-2.2 - Echéancier commandes-livraisons
+- **Titre** : 2.2 - Echéancier commandes-livraisons
 
 |  | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | >2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16904,10 +15792,8 @@ PDL : Thalès est maître d'œuvre pour la nacelle nouvelle génération DAMOCLE
 
 ###### III ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p337-t402 pages=337 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -16920,7 +15806,7 @@ PDL : Thalès est maître d'œuvre pour la nacelle nouvelle génération DAMOCLE
 <!-- /tableau -->
 
 <!-- tableau id=p337-t562 pages=337 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16936,7 +15822,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 338 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 338 -->
 
 ###### Sous-action 75 - RESCO
 
@@ -16948,10 +15833,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Fournir aux forces une capacité de recherche et sauvetage au combat répondant aux besoins des armées.
 
-###### 1.2 - Contenu physique
-
 <!-- tableau id=p338-t222 pages=338 -->
-1.2 - Contenu physique
+- **Titre** : 1.2 - Contenu physique
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -16968,10 +15851,8 @@ La production des machines est assurée par la société Eurocopter.
 
 ###### II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 - Calendrier
-
 <!-- tableau id=p338-t413 pages=338 -->
-2.1 - Calendrier
+- **Titre** : 2.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -16980,10 +15861,8 @@ La production des machines est assurée par la société Eurocopter.
 | ›› Dernière livraison | Année 2006 |  |
 <!-- /tableau -->
 
-###### 2.2 - Echéancier commandes-livraisons
-
 <!-- tableau id=p338-t508 pages=338 -->
-2.2 - Echéancier commandes-livraisons
+- **Titre** : 2.2 - Echéancier commandes-livraisons
 
 | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16995,10 +15874,8 @@ Parmi les 6 EC 725 commandés avant 2003, 2 sont issus d'un programme (programme
 
 ###### III ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p338-t661 pages=338 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -17010,10 +15887,9 @@ Parmi les 6 EC 725 commandés avant 2003, 2 sont issus d'un programme (programme
 
 <!-- p. 339 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 339 -->
 
 <!-- tableau id=p339-t108 pages=339 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17036,10 +15912,8 @@ Sigle ou acronyme : MIRAGE 2000-5 Nom du PRG : MIRAGE 2000-5
 
 Le programme Mirage 2000-5 permet à la France d'accroître sa supériorité aérienne grâce à la technologie du missile à guidage actif (de type "tire et oublie"). Il permet de disposer de deux escadrons de Mirage 2000-5 France (37 aéronefs) aux capacités opérationnelles accrues.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p339-t415 pages=339 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -17072,7 +15946,6 @@ configuration: 4 MICA EM + 2 MAGIC + 2 x 2000 litres + 1 x 1300 litres.
 
 <!-- p. 340 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 340 -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -17082,10 +15955,8 @@ Dassault-Aviation est architecte industriel du système d'armes et assure la coo
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p340-t226 pages=340 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -17097,10 +15968,8 @@ Dassault-Aviation est architecte industriel du système d'armes et assure la coo
 | ›› Dernière livraison | févr-00 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p340-t377 pages=340 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17110,10 +15979,8 @@ Dassault-Aviation est architecte industriel du système d'armes et assure la coo
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p340-t494 pages=340 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -17124,7 +15991,7 @@ Dassault-Aviation est architecte industriel du système d'armes et assure la coo
 <!-- /tableau -->
 
 <!-- tableau id=p340-t616 pages=340 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17136,7 +16003,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 341 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 341 -->
 
 ###### Sous-action 77 - Sûreté du domaine aérien et spatial – SCCOA
 
@@ -17154,10 +16020,8 @@ Les systèmes développés s'appuient sur ceux déjà existants.
 
 Ils devront également être compatibles avec les systèmes civils de la circulation aérienne (cf. programme de la DNA, EATMS 2000+,...). Ils accompagneront les évolutions nécessaires au resserrement du dispositif de contrôle aérien.
 
-###### 1.2 Cible
-
 <!-- tableau id=p341-t302 pages=341 -->
-1.2 Cible
+- **Titre** : 1.2 Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -17203,7 +16067,6 @@ Consultation internationale pour les opérations réalisées dans le cadre de l'
 
 <!-- p. 342 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 342 -->
 
 ###### 3.3 Coopération et export
 
@@ -17211,10 +16074,8 @@ Exportation: possibilité d'exporter principalement des radars, des systèmes de
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 Calendrier
-
 <!-- tableau id=p342-t183 pages=342 -->
-4.1 Calendrier
+- **Titre** : 4.1 Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -17230,10 +16091,8 @@ Exportation: possibilité d'exporter principalement des radars, des systèmes de
 
 ###### V ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p342-t417 pages=342 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -17253,7 +16112,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 343 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 343 -->
 
 <!-- tableau id=p343-t078 pages=343 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -17282,10 +16140,8 @@ Sigle ou acronyme : MICA Nom du PRG : Missile air air d'Interdiction, de Combat 
 
 Missile d'Interception, de combat et d'autodéfense, le MICA constitue l'armement principal du Rafale dans ses missions de défense aérienne et l'armement d'autodéfense dans ses missions d'intervention et d'attaque au sol. Il équipe également le Mirage 2000-5.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p343-t450 pages=343 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -17313,14 +16169,11 @@ Export vers Taïwan, le Qatar, les EAU et la Grèce.
 
 <!-- p. 344 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 344 -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p344-t140 pages=344 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -17330,10 +16183,8 @@ Export vers Taïwan, le Qatar, les EAU et la Grèce.
 | ›› Livraison de 192 MICA | courant 2006 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-livraisons (missiles bons de guerre uniquement)
-
 <!-- tableau id=p344-t257 pages=344 -->
-4.2 - Echéancier commandes-livraisons (missiles bons de guerre uniquement)
+- **Titre** : 4.2 - Echéancier commandes-livraisons (missiles bons de guerre uniquement)
 
 | Années | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17343,10 +16194,8 @@ Export vers Taïwan, le Qatar, les EAU et la Grèce.
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p344-t374 pages=344 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -17357,7 +16206,7 @@ Export vers Taïwan, le Qatar, les EAU et la Grèce.
 <!-- /tableau -->
 
 <!-- tableau id=p344-t496 pages=344 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17369,7 +16218,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 345 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 345 -->
 
 ###### Sous-action 79 - Sûreté du domaine aérien et spatial - FSAF
 
@@ -17381,10 +16229,8 @@ Sigle ou acronyme : FSAF Nom du PRG : Famille surface-air futurs
 
 Système d'autodéfense des bâtiments de la marine (SAAM), de défense antiaérienne du corps de bataille (SAMP/T) et de défense des bases aériennes de l'armée de l'air (SAMP/T).
 
-###### 1.2 - Cible
-
 <!-- tableau id=p345-t232 pages=345 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -17414,10 +16260,8 @@ Coopération franco-italienne.
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p345-t647 pages=345 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -17430,12 +16274,9 @@ Coopération franco-italienne.
 
 <!-- p. 346 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 346 -->
-
-###### 4.2 - Echéancier commandes-livraisons
 
 <!-- tableau id=p346-t091 pages=346 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | Ap. 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17445,10 +16286,8 @@ Coopération franco-italienne.
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p346-t207 pages=346 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -17459,7 +16298,7 @@ Coopération franco-italienne.
 <!-- /tableau -->
 
 <!-- tableau id=p346-t346 pages=346 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17479,24 +16318,21 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Fournir aux forces les armements adaptés à la mission de protection de l'espace aérien.
 
-###### 1.2 - Contenu physique
-
 <!-- tableau id=p346-t643 pages=346 -->
-1.2 - Contenu physique
+- **Titre** : 1.2 - Contenu physique
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
 | SDCA (dont améliorations) | 4 | 4 |  |
 | MIDE | 252* | 252* |  |
 
-* La France n'est pas engagée à ce jour dans la phase de production. Seules des intentions ont été annoncées et constituent des options.
+- **Note** : * La France n'est pas engagée à ce jour dans la phase de production. Seules des intentions ont été annoncées et constituent des options.
 <!-- /tableau -->
 
 L'adaptation au remplacement du MAGIC 2 est inclus dans la sous-action.
 
 <!-- p. 347 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 347 -->
 
 Les programmes MIRAGE 2000-5, SCCOA, MICA, FSAF bien que participant à la fonction opérationnelle "Sûreté du domaine aérien et spatial" font l'objet d'un suivi particulier au sein d'une autre sous-action.
 
@@ -17512,10 +16348,8 @@ MIDE : Programme européen dont le Royaume-Uni est l'initiateur. Principaux indu
 
 II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 - Calendrier
-
 <!-- tableau id=p347-t275 pages=347 -->
-2.1 - Calendrier
+- **Titre** : 2.1 - Calendrier
 
 | Programmes | Jalons 2006 | Référence initiale |
 | --- | --- | --- |
@@ -17525,7 +16359,7 @@ II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 ###### 2.2 - Echéancier commandes-livraisons
 
 <!-- tableau id=p347-t358 pages=347 -->
-SDCA (version initiale) :
+- **Titre** : SDCA (version initiale) :
 
 | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | ult | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17535,10 +16369,8 @@ SDCA (version initiale) :
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p347-t475 pages=347 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -17554,7 +16386,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 348 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 348 -->
 
 <!-- tableau id=p348-t078 pages=348 -->
 |  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -17577,7 +16408,7 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 | + |  |  |  |  | 1730,15 | 4,55 | 13,96 | 18,51 | 53,40 | 98,85 | 1748,66 |
 | TOTAL | 1505,77 | 90,64 | 48,85 | 84,89 |  |  |  |  |  |  |  |
 
-* Cf. paragraphe 1.3 Description technique
+- **Note** : * Cf. paragraphe 1.3 Description technique
 <!-- /tableau -->
 
 ###### Sous-action 81 - Systèmes d'information et de communication - MTBA
@@ -17592,10 +16423,8 @@ Satisfaire tous les besoins de communication fixe des sites de l'armée de l'air
 
 Satisfaire les besoins en communication des unités projetées sur les théâtres d'opérations extérieurs.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p348-t554 pages=348 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels › MTBA "fixes" | Initiale › 40 MTBA sur 102 sites | Actuelle › 36 MTBA sur 100 sites | Raisons de la modification › Les travaux de définition ont permis d'affiner le besoin |
 | --- | --- | --- | --- |
@@ -17607,7 +16436,6 @@ Satisfaire les besoins en communication des unités projetées sur les théâtre
 
 <!-- p. 349 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 349 -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -17643,20 +16471,16 @@ Sous-traitants : Alcatel ABS, Alcatel CIT, Alcatel ATA, Sagem (groupe SAFRAN), C
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p349-t492 pages=349 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
 | Lancement de la production Livraison du premier MTBA D Livraison du premier MTBA Livraison du 6ème MTBA D Livraison du 36ème MTBA | Décembre 1997 Octobre 1999 Novembre 1999 Février 2001 Mai 2005 |  |
 <!-- /tableau -->
 
-###### 4.2 - Echéancier commandes-livraisons
-
 <!-- tableau id=p349-t624 pages=349 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Années › Commandes | Av 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | ult | Cible totale › 36 MTBA et 6 MTBA D |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17669,14 +16493,11 @@ Sous-traitants : Alcatel ABS, Alcatel CIT, Alcatel ATA, Sagem (groupe SAFRAN), C
 
 <!-- p. 350 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 350 -->
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p350-t125 pages=350 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | 2006 |
 | --- | --- |
@@ -17685,7 +16506,7 @@ Sous-traitants : Alcatel ABS, Alcatel CIT, Alcatel ATA, Sagem (groupe SAFRAN), C
 <!-- /tableau -->
 
 <!-- tableau id=p350-t207 pages=350 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17705,10 +16526,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Fournir aux forces aériennes les moyens nécessaires et adaptés aux besoins actuels et futurs en matière de télécommunication.
 
-###### 1.2 - Cible
-
 <!-- tableau id=p350-t478 pages=350 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -17729,7 +16548,6 @@ RESEAUX : Suivi et extension du réseau intranet. Externalisation du contrat de 
 
 <!-- p. 351 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 351 -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -17743,10 +16561,8 @@ Sans objet.
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 4.1 - Calendrier
-
 <!-- tableau id=p351-t271 pages=351 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Evénements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -17759,10 +16575,8 @@ Sans objet (cf. remarque du § 1.2)
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p351-t451 pages=351 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | 2006 |
 | --- | --- |
@@ -17771,7 +16585,7 @@ Sans objet (cf. remarque du § 1.2)
 <!-- /tableau -->
 
 <!-- tableau id=p351-t534 pages=351 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17785,7 +16599,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 352 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 352 -->
 
 ###### Sous-action 83 - Renseignement des forces aériennes
 
@@ -17797,10 +16610,8 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 Fournir aux forces aériennes une capacité recueil de renseignement image répondant aux besoins des armées.
 
-###### 1.2 Contenu physique
-
 <!-- tableau id=p352-t222 pages=352 -->
-1.2 Contenu physique
+- **Titre** : 1.2 Contenu physique
 
 | Matériels | Cible Initiale | Cible Actuelle |
 | --- | --- | --- |
@@ -17820,20 +16631,16 @@ RECO NG : Maître d'œuvre industriel : THALES; Export envisageable, lié au pro
 
 ###### II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
-###### 2.1 Calendrier
-
 <!-- tableau id=p352-t516 pages=352 -->
-2.1 Calendrier
+- **Titre** : 2.1 Calendrier
 
 | Programme | Jalon 2006 | Date |
 | --- | --- | --- |
 | RECO NG | Qualification fonctionnelle | Avril 2006 |
 <!-- /tableau -->
 
-###### 2.2 Echéancier commandes-livraisons
-
 <!-- tableau id=p352-t578 pages=352 -->
-2.2 Echéancier commandes-livraisons
+- **Titre** : 2.2 Echéancier commandes-livraisons
 
 |  | Années | Av 2003 | 2003 | 2004 | 2005 | 2006 | >2006 | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17846,14 +16653,11 @@ RECO NG : Maître d'œuvre industriel : THALES; Export envisageable, lié au pro
 
 <!-- p. 353 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 353 -->
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p353-t107 pages=353 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -17870,7 +16674,7 @@ RECO NG : Maître d'œuvre industriel : THALES; Export envisageable, lié au pro
 <!-- /tableau -->
 
 <!-- tableau id=p353-t322 pages=353 -->
-Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17886,7 +16690,7 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 |  |  |  |  |  | 350,29 | 0,75 | 41,45 | 42,20 | 37,22 | 184,16 | 392,49 |
 | TOTAL | 151,19 | 19,92 | 37,22 | 141,96 |  |  |  |  |  |  |  |
 
-* comprend le système de drone intérimaire MALE SIDM
+- **Note** : * comprend le système de drone intérimaire MALE SIDM
 <!-- /tableau -->
 
 ###### Sous-action 84 - Autres opérations d'armement des forces aériennes
@@ -17901,12 +16705,9 @@ Soutien des avions en service.
 
 <!-- p. 354 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 354 -->
-
-###### 1.2 Contenu physique
 
 <!-- tableau id=p354-t091 pages=354 -->
-1.2 Contenu physique
+- **Titre** : 1.2 Contenu physique
 
 | Programmes de cohérence opérationnelle | Initiale | Actuelle |
 | --- | --- | --- |
@@ -17929,14 +16730,11 @@ Sans objet s'agissant d'actions diverses destinées à assurer la cohérence d'e
 
 <!-- p. 355 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 355 -->
 
 ###### III ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants
-
 <!-- tableau id=p355-t107 pages=355 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -17972,7 +16770,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 356 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 356 -->
 
 <!-- tableau id=p356-t078 pages=356 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -18048,7 +16845,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 
 <!-- p. 357 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 357 -->
 
 ###### Action 4 - Equipement des forces aériennes
 
@@ -18077,7 +16873,7 @@ Son objectif est de permettre de satisfaire au mieux et au plus vite le juste be
 ###### II - Aspects financiers
 
 <!-- tableau id=p357-t501 pages=357 -->
-Les éléments salariaux (Titre II) permettant de payer les rémunérations et charges sociales (RCS) du personnel de la sous-action.
+- **Titre** : Les éléments salariaux (Titre II) permettant de payer les rémunérations et charges sociales (RCS) du personnel de la sous-action.
 
 |  | Effectifs | Crédits de masse salariale |
 | --- | --- | --- |
@@ -18087,7 +16883,7 @@ Les éléments salariaux (Titre II) permettant de payer les rémunérations et c
 Les crédits activité permettant aux unités de s'entraîner.
 
 <!-- tableau id=p357-t600 pages=357 -->
-Ils regroupent principalement les crédits de transport, de déplacement et d'instruction spécifique.
+- **Titre** : Ils regroupent principalement les crédits de transport, de déplacement et d'instruction spécifique.
 
 | Type de prestation | prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -18099,7 +16895,6 @@ Les crédits de structure destinés à l'entretien des structures regroupent pri
 
 <!-- p. 358 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 358 -->
 
 <!-- tableau id=p358-t078 pages=358 -->
 | Type de prestation | prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
@@ -18118,10 +16913,8 @@ Les crédits liés aux personnes de ces organismes et destinés à leur fournir 
 
 ##### Action n° 05 : Préparation et conduite des opérations d’armement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p358-t327 pages=358 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -18134,7 +16927,7 @@ Crédits demandés pour 2006
 ##### DÉPENSES DE FONCTIONNEMENT
 
 <!-- tableau id=p358-t493 pages=358 -->
-JPE programme « Equipement des forces »
+- **Titre** : JPE programme « Equipement des forces »
 
 | en M€ | Dép. personnel (TII) | Dép. fonctionnement (TIII) | Dép. d'investissement (TV) › hors LPM | Dép. d'investissement (TV) › LPM | Dép. d'investissement (TV) › total | Dép. d'intervention (TVI) › hors LPM | Dép. d'intervention (TVI) › LPM | Dép. d'intervention (TVI) › total | TOTAL P146 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18146,7 +16939,7 @@ Les crédits de fonctionnement de la DGA du programme 146 sont regroupés sur la
 Ce budget de fonctionnement mutualise un ensemble de dépenses de la Délégation pour leur globalité (dépenses liées à la structure, dépenses de droit) ou pour partie (dépenses liées à l’homme, dépenses d’activité).
 
 <!-- tableau id=p358-t640 pages=358 -->
-Crédits hors RCS et hors LPM
+- **Titre** : Crédits hors RCS et hors LPM
 
 | en M€ | Dép. liées à la structure | Dép. liées à l'homme | Dépenses de droit | Dép. liées à l'activité. |
 | --- | --- | --- | --- | --- |
@@ -18154,7 +16947,7 @@ Crédits hors RCS et hors LPM
 <!-- /tableau -->
 
 <!-- tableau id=p358-t720 pages=358-359 -->
-Dépenses liées à la structure
+- **Titre** : Dépenses liées à la structure
 
 | Type de dépense | Ratio budgétaire | Montant des crédits |
 | --- | --- | --- |
@@ -18169,10 +16962,9 @@ Crédits hors RCS et hors LPM
 
 <!-- p. 359 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 359 -->
 
 <!-- tableau id=p359-t230 pages=359 -->
-Dépenses liées à l'homme
+- **Titre** : Dépenses liées à l'homme
 
 | Type de dépense | Ratio budgétaire | Montant des crédits |
 | --- | --- | --- |
@@ -18182,7 +16974,7 @@ Dépenses liées à l'homme
 <!-- /tableau -->
 
 <!-- tableau id=p359-t346 pages=359 -->
-Dépenses de droit
+- **Titre** : Dépenses de droit
 
 | Type de dépense | Ratio budgétaire | Montant des crédits |
 | --- | --- | --- |
@@ -18190,7 +16982,7 @@ Dépenses de droit
 <!-- /tableau -->
 
 <!-- tableau id=p359-t420 pages=359 -->
-Dépenses liées à l'activité
+- **Titre** : Dépenses liées à l'activité
 
 | Type de dépense | Ratio budgétaire | Montant des crédits |
 | --- | --- | --- |
@@ -18209,7 +17001,6 @@ Dépenses liées à l'activité
 
 <!-- p. 360 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 360 -->
 
 ##### Grands projets
 
@@ -18247,10 +17038,8 @@ Sans objet : opérations à flux.
 
 ###### V - ASPECTS FINANCIERS
 
-###### 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p360-t598 pages=360 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -18268,7 +17057,6 @@ Sans objet : opérations à flux.
 
 <!-- p. 361 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 361 -->
 
 <!-- tableau id=p361-t108 pages=361 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
@@ -18321,7 +17109,6 @@ Aéronefs et investissements techniques de la DGA : sans objet : opérations à 
 
 <!-- p. 362 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 362 -->
 
 ###### 2.2 - Echéancier commandes-livraisons (s'il y a lieu)
 
@@ -18329,10 +17116,8 @@ Sans objet
 
 ###### III ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p362-t189 pages=362 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -18383,7 +17168,6 @@ Ces actions sont principalement mises en œuvre par le CEA/Direction des Applica
 
 <!-- p. 363 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 363 -->
 
 ###### II - Calendrier – dates clés – échéancier commandes – livraisons
 
@@ -18397,10 +17181,8 @@ En cohérence avec les besoins opérationnels.
 
 ###### III - ASPECTS FINANCIERS
 
-###### 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p363-t255 pages=363 -->
-3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 3.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | 2006 |
 | --- | --- | --- |
@@ -18419,10 +17201,8 @@ En cohérence avec les besoins opérationnels.
 
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p363-t545 pages=363 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18430,23 +17210,19 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
 |  | Total pour le programme |  | n.d.** |  | 10.609.679.031 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 364 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 364 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p364-t241 pages=364 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18485,7 +17261,6 @@ Enfin, il intervient (en tant qu'expert technique) dans les instances nationales
 
 <!-- p. 365 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 365 -->
 
 ###### Action de rattachement
 
@@ -18507,7 +17282,6 @@ Les budgets et emplois du CEA sont présentés de manière détaillée dans le p
 
 <!-- p. 366 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 366 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -18563,12 +17337,9 @@ SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 <!-- p. 367 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 367 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p367-t136 pages=367 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -18618,7 +17389,6 @@ Les crédits relatifs aux investissements du SPN particuliers au domaine nucléa
 
 <!-- p. 368 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
-<!-- pied-page: 368 -->
 
 Le contenu budgétaire de cette sous-action ne permet pas d'élaborer une clé de répartition représentative reposant sur des agrégats autres que financiers. Les crédits sont répartis sur les actions soutenues au prorata de leurs crédits respectifs.
 

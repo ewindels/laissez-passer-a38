@@ -97,10 +97,8 @@ Les résultats présentés ci-après s’appuient sur les données de l’année
 
 Un peu plus de 113 000 versements aux associations au niveau des programmes constituent le périmètre des versements décrit plus haut, qu’il s’agisse de subventions ou d’autres crédits dont notamment les prestations de service. Au total, les versements représentent 11,7 milliards d’euros, soit une moyenne de 103 710 € par versement d’un programme au siège d’une association ou à un de ses établissements. Le montant médian est, quant à lui, égal à 5 906 euros (pour la moitié des versements, le montant est inférieur ou égal à 5 906 euros).
 
-#### Répartition des versements des programmes aux sièges des associations ou à leurs établissements
-
 <!-- tableau id=p008-t479 pages=8 -->
-Répartition des versements des programmes aux sièges des associations ou à leurs établissements
+- **Titre** : Répartition des versements des programmes aux sièges des associations ou à leurs établissements
 
 | Nombre de versements | Montant en M€ | Montant moyen en € |
 | --- | --- | --- |
@@ -126,7 +124,9 @@ Le fonds pour le développement de la vie associative (FDVA) accompagne financi�
 
 Les dépenses fiscales relatives aux associations sont celles qui peuvent concerner une association soit comme bénéficiaire de la mesure, soit comme tierce partie pour laquelle le bénéficiaire de la mesure peut bénéficier de la dépense fiscale quand il lui verse des fonds. Les associations ne sont pas forcément exclusivement concernées par les dépenses fiscales de cette liste. Les informations sont extraites de l’annexe « Évaluation des voies et moyens » (tome 2).
 
-<!-- tableau id=p009-t258 pages=9-11 unite="(en millions d'euros)" -->
+<!-- tableau id=p009-t258 pages=9-11 -->
+- **Unité** : (en millions d'euros)
+
 | Dépense fiscale | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- |
 | 070201 Dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées Taxe d'habitation Bénéficiaires 2023 : 51100 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1998 - Dernière modification : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414-II | 93 | 33 | 33 |
@@ -474,10 +474,8 @@ La liste des crédits attribués est fondée à partir des paiements effectués,
 <!-- p. 24 -->
 <!-- entete-page: 24 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
-##### Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
-
 <!-- tableau id=p024-t140 pages=24-25 -->
-Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
+- **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
 
 | Nom de la colonne | Description du contenu |
 | --- | --- |

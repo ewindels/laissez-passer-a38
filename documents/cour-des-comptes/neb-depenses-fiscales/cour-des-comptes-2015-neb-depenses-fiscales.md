@@ -34,10 +34,8 @@ errata: []
 
 ### Les dépenses fiscales
 
-###### Évaluation du coût des dépenses fiscales pour l’année 2015 (Md€)
-
 <!-- tableau id=p002-t247 pages=2 -->
-Évaluation du coût des dépenses fiscales pour l’année 2015 (Md€)
+- **Titre** : Évaluation du coût des dépenses fiscales pour l’année 2015 (Md€)
 
 |  | PLF 2015 | PLF 2016 | Révision |
 | --- | --- | --- | --- |
@@ -176,19 +174,17 @@ L’exécution des dépenses fiscales en 2015 est analysée dans cette note à p
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Évaluation du coût des dépenses fiscales pour l’année 2015 (Md€)
-
 <!-- tableau id=p008-t192 pages=8 -->
-Tableau n° 1 : Évaluation du coût des dépenses fiscales pour l’année 2015 (Md€)
+- **Titre** : Tableau n° 1 : Évaluation du coût des dépenses fiscales pour l’année 2015 (Md€)
 
 |  | PLF 2015 | PLF 2016 | Révision |
 | --- | --- | --- | --- |
 | Total | 81,93 | 84,36 | \+2,42 |
 | Dépenses fiscales hors CICE | 71,93 | 71,86 | -0,08 |
 | CICE | 10,00 | 12,50 | \+2,50 |
-<!-- /tableau -->
 
-Source : PLF 2015 et 2016 – Cour des comptes
+- **Source** : PLF 2015 et 2016 – Cour des comptes
+<!-- /tableau -->
 
 Le PLF 2015 évaluait le coût total des dépenses fiscales en 2015 à 81,93 Md€, et à 71,93 Md€ hors crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE). Dans le PLF 2016, les dépenses fiscales en 2015 sont évaluées à 84,36 Md€, dont 71,86 Md€ hors CICE. Le coût total des dépenses fiscales en 2015 est donc révisé à la hausse de 2,42 Md€, cette hausse correspondant essentiellement à celle du CICE.
 
@@ -222,10 +218,8 @@ Le coût du CICE en 20153 a été révisé à la hausse de 2,5 Md€, passant de
 
 L’accélération de la montée en charge du CICE constatée en 2015 ne conduit toutefois pas à revoir l’estimation de son coût budgétaire final (20 Md€). En 2016, le coût du CICE devrait peu évoluer par rapport à 2015. Il augmenterait sensiblement en 2017, première année au cours de laquelle les entreprises autres que les PME pourront obtenir la restitution de la fraction non imputée de leur créance acquise au titre de 2013.
 
-###### Tableau n° 2 : Chronique budgétaire du CICE inscrite dans le PLF 2016 sur 2014-2019 (Md€)
-
 <!-- tableau id=p010-t425 pages=10 -->
-Tableau n° 2 : Chronique budgétaire du CICE inscrite dans le PLF 2016 sur 2014-2019 (Md€)
+- **Titre** : Tableau n° 2 : Chronique budgétaire du CICE inscrite dans le PLF 2016 sur 2014-2019 (Md€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -233,9 +227,9 @@ Tableau n° 2 : Chronique budgétaire du CICE inscrite dans le PLF 2016 sur 2014
 | Dont : |  |  |  |  |  |  |
 | › IS | -6,1 | -11,8 | -12,3 | -15,7 | -17,8 | -18,8 |
 | › IR | -0,3 | -0,7 | -0,7 | -0,7 | -0,8 | -0,8 |
-<!-- /tableau -->
 
-Note : le CICE peut, suivant le statut des entreprises, s’appliquer à l’impôt sur le revenu ou l’impôt sur les sociétés. Source : direction de la législation fiscale
+- **Note** : le CICE peut, suivant le statut des entreprises, s’appliquer à l’impôt sur le revenu ou l’impôt sur les sociétés. Source : direction de la législation fiscale
+<!-- /tableau -->
 
 [^5]: 5 Un retour sur l’historique des évaluations du CICE figure dans la note d’analyse de l’exécution budgétaire de la mission Économie. 6 France Stratégie, Comité de suivi du crédit d'impôt pour la compétitivité et l'emploi, Rapport de septembre 2015. 7 En 2014, au contraire, l’entrée en vigueur du CICE avait été moins rapide que prévu, son coût s’élevant à 6,5 Md€, sensiblement en-dessous de la prévision de 10 Md€ de la LFI pour 2014.
 
@@ -246,10 +240,8 @@ Note : le CICE peut, suivant le statut des entreprises, s’appliquer à l’imp
 
 Alors que dans ses analyses précédentes, la Cour observait que l’évolution spontanée des dépenses fiscale était très souvent révisée à la hausse à l’occasion de l’actualisation des chiffrages dans les PLF successifs, tel n’est pas le cas cette année : le PLF 2016 revoit ainsi à la baisse de 528 M€8 l’évolution spontanée en 2015 des dépenses fiscales autres que le CICE, (i.e. hors changements de méthode et mesures nouvelles, voir infra) par rapport à son estimation du PLF 2015.
 
-###### Tableau n° 3 : Révisions de l’évolution spontanée des dépenses fiscales dans les PLF des années 2013 à 2016
-
 <!-- tableau id=p011-t351 pages=11 -->
-Tableau n° 3 : Révisions de l’évolution spontanée des dépenses fiscales dans les PLF des années 2013 à 2016
+- **Titre** : Tableau n° 3 : Révisions de l’évolution spontanée des dépenses fiscales dans les PLF des années 2013 à 2016
 
 |  | Dépenses fiscales de l’année › 2011 | Dépenses fiscales de l’année › 2012 | Dépenses fiscales de l’année › 2013 | Dépenses fiscales de l’année › 2014 hors CICE | Dépenses fiscales de l’année › 2015 hors CICE |
 | --- | --- | --- | --- | --- | --- |
@@ -257,9 +249,9 @@ Tableau n° 3 : Révisions de l’évolution spontanée des dépenses fiscales d
 | PLF 2014 |  | \+0,3 | \+3,4 |  |  |
 | PLF 2015 |  |  | -0,3 | \+0,5 |  |
 | PLF 2016 |  |  |  | -0,5 | -0,5 |
-<!-- /tableau -->
 
-Note de lecture : l'évolution spontanée des dépenses fiscales de l’année 2011 a été révisée de +2,5 Md€ dans le PLF 2013 (par rapport à l'évaluation précédente du PLF 2012). Source : direction de la législation fiscale - Cour des comptes
+- **Lecture** : l'évolution spontanée des dépenses fiscales de l’année 2011 a été révisée de +2,5 Md€ dans le PLF 2013 (par rapport à l'évaluation précédente du PLF 2012). Source : direction de la législation fiscale - Cour des comptes
+<!-- /tableau -->
 
 La révision de -0,5 Md€ de l’évolution spontanée des dépenses fiscales de l’année 2015 représente 0,7 % de leur montant total hors CICE. Elle est la résultante de corrections sur de nombreuses dépenses fiscales. Les développements qui suivent décrivent les dix plus fortes révisions à la baisse et à la hausse, qui témoignent de la fragilité de beaucoup de chiffrages.
 
@@ -272,10 +264,8 @@ La révision de -0,5 Md€ de l’évolution spontanée des dépenses fiscales d
 
 Les textes officiels ne démentent pas la fragilité de certains chiffrages. Selon les annexes Voies et moyens (tome II) des PLF de 2013 à 2016, la qualité de la méthode d’évaluation peut être qualifiée de « très bonne » ou « bonne » pour moins de la moitié des dépenses fiscales. Parmi les autres, les évaluations peuvent n’être que des ordres de grandeur. Enfin, dans certains cas, les dépenses fiscales sont considérées comme non chiffrables.
 
-###### Nombre de dépenses fiscales par niveau de fiabilité
-
 <!-- tableau id=p012-t290 pages=12 -->
-Nombre de dépenses fiscales par niveau de fiabilité
+- **Titre** : Nombre de dépenses fiscales par niveau de fiabilité
 
 | Fiabilité | PLF 2013 | PLF 2014 | PLF 2015 | PLF 2016 |
 | --- | --- | --- | --- | --- |
@@ -284,9 +274,9 @@ Nombre de dépenses fiscales par niveau de fiabilité
 | Ordre de grandeur | 196 | 185 | 182 | 182 |
 | Non chiffrable | 41 | 48 | 56 | 51 |
 | Total | 464 | 460 | 453 | 449 |
-<!-- /tableau -->
 
-Source : annexe Voies et moyens (tome II) des PLF
+- **Source** : annexe Voies et moyens (tome II) des PLF
+<!-- /tableau -->
 
 Si les dépenses fiscales dont la méthode de chiffrage est considérée comme bonne ou très bonne sont minoritaires en nombre, elles sont en revanche majoritaires en montant. Ainsi, dans le PLF 2015, les mesures dont la méthode de chiffrage était considérée comme très bonne représentaient 30,4 % du montant total des dépenses fiscales en 2015, celles dont la méthode de chiffrage était considérée comme bonne en représentaient 42,5 %, soit au total 72,9 % pour ces deux catégories.
 
@@ -300,10 +290,8 @@ L’examen des dix plus importantes corrections à la baisse illustre les princi
 
 13
 
-###### Tableau n° 4 : Les dix plus importantes révisions à la baisse de l’évolution spontanée (M€)
-
 <!-- tableau id=p013-t189 pages=13 -->
-Tableau n° 4 : Les dix plus importantes révisions à la baisse de l’évolution spontanée (M€)
+- **Titre** : Tableau n° 4 : Les dix plus importantes révisions à la baisse de l’évolution spontanée (M€)
 
 | N° | Impôt | Libellé de la mesure › Taux de 5,5 % pour les travaux d'amélioration de la qualité énergétique des locaux à | PLF 2015 | PLF 2016 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -318,9 +306,9 @@ Tableau n° 4 : Les dix plus importantes révisions à la baisse de l’évoluti
 | › 400112 | ISF | Exonération partielle des titres détenus par les salariés et mandataires sociaux | 180 | 55 | -125 |
 | 200310 | Impôt sur le revenu et impôt sur les sociétés | Crédit d'impôt en faveur de l'innovation | 190 | 70 | -120 |
 | 170103 | Impôt sur le revenu | Déduction spécifique à l'investissement au bénéfice des exploitants agricoles | 260 | 150 | -110 |
-<!-- /tableau -->
 
-Source : direction de la législation fiscale
+- **Source** : direction de la législation fiscale
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -397,10 +385,8 @@ Les autres corrections (parmi les dix plus fortes révisions à la hausse) prolo
 
 19
 
-###### Tableau n° 5 : Les dix plus importantes révisions à la hausse de l’évolution spontanée hors CICE (M€)
-
 <!-- tableau id=p019-t189 pages=19 -->
-Tableau n° 5 :  Les dix plus importantes révisions à la hausse de l’évolution spontanée hors CICE (M€)
+- **Titre** : Tableau n° 5 :  Les dix plus importantes révisions à la hausse de l’évolution spontanée hors CICE (M€)
 
 | N° | Impôt | Libellé de la mesure | PLF 2015 | PLF 2016 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -419,10 +405,8 @@ Tableau n° 5 :  Les dix plus importantes révisions à la hausse de l’évolut
 
 20
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p020-t163 pages=20 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -430,9 +414,9 @@ COUR DES COMPTES
 | 110102 | Impôt sur le revenu | Demi-part supplémentaire pour les contribuables vivant seuls ayant eu à titre exclusif ou principal, en vivant seuls, la charge d'enfants pendant au moins cinq ans | 470 | 550 | 80 |
 | 110103 | Impôt sur le revenu | Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 75 ans titulaires de la carte du combattant | 460 | 520 | 60 |
 | 130201 | Impôt sur le revenu | Déduction des dépenses de réparations et d'amélioration (revenus fonciers) | 900 | 960 | 60 |
-<!-- /tableau -->
 
-Source : DLF – Cour des comptes
+- **Source** : DLF – Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: LES DÉPENSES FISCALES 21 -->
@@ -591,19 +575,17 @@ La LPFP 2014-2019 (article 19) a conservé le principe d’un plafond pour les d
 <!-- p. 27 -->
 <!-- entete-page: LES DÉPENSES FISCALES 27 -->
 
-###### Tableau n° 6 : Plafonds pour les dépenses fiscales dans la LPFP 2014- 2019 (Md€)
-
 <!-- tableau id=p027-t192 pages=27 -->
-Tableau n° 6 : Plafonds pour les dépenses fiscales dans la LPFP 2014- 2019 (Md€)
+- **Titre** : Tableau n° 6 : Plafonds pour les dépenses fiscales dans la LPFP 2014- 2019 (Md€)
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Projet de LPFP | 70,6 | 70,6 | 70,6 |
 | Inclusion du CICE | 10,0 | 11,2 | 15,4 |
 | LPFP adoptée | 80,6 | 81,8 | 86,0 |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale
+- **Source** : Direction de la législation fiscale
+<!-- /tableau -->
 
 La continuité avec la précédente LPFP avait pour conséquence que le nouveau plafond conservait (à 0,2 Md€) la valeur du précédent mais aussi qu’il restait évalué selon les méthodes du PLF 2013, ce qui présente certains inconvénients :
 
@@ -620,19 +602,17 @@ Si le plafond des dépenses fiscales est défini selon les méthodes du PLF 2013
 
 \2015. Son périmètre inclut également le CICE, après un amendement adopté à l’Assemblée nationale. La valeur de ce plafond retenue pour 2015 correspondait à l’évaluation du coût des crédits d’impôt en 2015.
 
-###### Tableau n° 7 : Plafond pour les crédits d’impôt dans la LPFP 2014- 2019 (Md€)
-
 <!-- tableau id=p028-t244 pages=28 -->
-Tableau n° 7 : Plafond pour les crédits d’impôt dans la LPFP 2014- 2019 (Md€)
+- **Titre** : Tableau n° 7 : Plafond pour les crédits d’impôt dans la LPFP 2014- 2019 (Md€)
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Projet de LPFP | 14,7 | 14,7 | 14,7 |
 | Inclusion du CICE | 10,0 | 11,2 | 15,4 |
 | LPFP adoptée | 24,7 | 25,9 | 30,1 |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale
+- **Source** : Direction de la législation fiscale
+<!-- /tableau -->
 
 Si la nouvelle LPFP a étendu le champ du plafonnement en ajoutant au plafond des dépenses fiscales un plafond spécifique aux crédits d’impôt, il est néanmoins regrettable que les deux plafonds n’aient pas été définis selon les mêmes méthodes. S’agissant des dépenses fiscales, la référence aux méthodes du PLF 2013 interdisait la comparaison des montants du PLF 2015 et du PLPFP 2014-2019 pourtant discutés simultanément.
 
@@ -647,18 +627,16 @@ Ces deux écarts s’expliquent par la réévaluation du coût du CICE, dont le 
 <!-- p. 29 -->
 <!-- entete-page: LES DÉPENSES FISCALES 29 -->
 
-###### Tableau n° 8 : Plafond des dépenses fiscales et des crédits d’impôt de l’année 2015 (Md€)
-
 <!-- tableau id=p029-t192 pages=29 -->
-Tableau n° 8 : Plafond des dépenses fiscales et des crédits d’impôt de l’année 2015 (Md€)
+- **Titre** : Tableau n° 8 : Plafond des dépenses fiscales et des crédits d’impôt de l’année 2015 (Md€)
 
 |  | Plafond LPFP 2014-2019 pour 2015 | Évaluation dans le PLF 2015 | Évaluation dans le PLF 2016 |
 | --- | --- | --- | --- |
 | Dépenses fiscales | 80,6 | 80,6 | 83,2 |
 | Dont crédits d’impôt | 24,7 | 24,7 | 27,1 |
-<!-- /tableau -->
 
-Source : LPFP 2014-2019 ; PLF 2015 et 2016 – direction de la législation fiscale Note : les évaluations sont réalisées à méthodes constantes du PLF 2013 pour les dépenses fiscales et du PLF 2015 pour les crédits d’impôt.
+- **Source** : LPFP 2014-2019 ; PLF 2015 et 2016 – direction de la législation fiscale Note : les évaluations sont réalisées à méthodes constantes du PLF 2013 pour les dépenses fiscales et du PLF 2015 pour les crédits d’impôt.
+<!-- /tableau -->
 
 Le plafond des dépenses fiscales a été dépassé en 2015, mais aucune conséquence n’en a été tirée. En particulier, aucune mesure correctrice n’a été prise dans le cadre de la LFI pour 2016.
 
@@ -736,18 +714,16 @@ Par ailleurs, en termes de nombre des dépenses fiscales, que les conférences f
 <!-- p. 33 -->
 <!-- entete-page: LES DÉPENSES FISCALES 33 -->
 
-###### Tableau n° 9 : Évolution du nombre des dépenses fiscales
-
 <!-- tableau id=p033-t180 pages=33 -->
-Tableau n° 9 : Évolution du nombre des dépenses fiscales
+- **Titre** : Tableau n° 9 : Évolution du nombre des dépenses fiscales
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses fiscales | 491 | 464 | 460 | 453 | 449 |
 | Dépenses fiscales ayant un impact budgétaire35 | 449 | 433 | 427 | 420 | 430 |
-<!-- /tableau -->
 
-Source : PLF 2012 à 2015
+- **Source** : PLF 2012 à 2015
+<!-- /tableau -->
 
 Aucun mouvement significatif de réduction du nombre des dépenses fiscales n’est donc réellement engagé. La Cour observe par exemple que, pour la mission Économie, les seules suppressions de mesures fiscales intervenues sur la mission depuis au moins quatre ans (2013 à 2016) concernent en fait des mesures dont la fin d’incidence budgétaire est antérieure à la suppression, ce qui ne permet de dégager aucune économie. Sur les 14 dépenses fiscales jugées inefficaces par le rapport sur les aides aux entreprises établi au titre de la MAP36, seules deux mesures ont été supprimées, après la fin de leur incidence budgétaire. De même, pour la mission Agriculture, les évaluations ont davantage entraîné le renforcement des dépenses fiscales existantes que la suppression des dispositifs les moins performants37.
 
@@ -834,10 +810,8 @@ Recommandation n° 3 : à l’image de la charte de budgétisation qui s’appli
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Annexe n° 1 : Mesures nouvelles depuis le PLF 2015
-
 <!-- tableau id=p038-t187 pages=38 -->
-Annexe n° 1 :  Mesures nouvelles depuis le PLF 2015
+- **Titre** : Annexe n° 1 :  Mesures nouvelles depuis le PLF 2015
 
 | N° | Libellé de la mesure | Coût en 2015 (M€) |
 | --- | --- | --- |
@@ -856,10 +830,8 @@ Annexe n° 1 :  Mesures nouvelles depuis le PLF 2015
 <!-- p. 39 -->
 <!-- entete-page: LES DÉPENSES FISCALES 39 -->
 
-###### Annexe n° 2 : Changements de méthode
-
 <!-- tableau id=p039-t187 pages=39 -->
-Annexe n° 2 : Changements de méthode
+- **Titre** : Annexe n° 2 : Changements de méthode
 
 | N° | Libellé de la mesure | Impact en 2015 (M€) |
 | --- | --- | --- |

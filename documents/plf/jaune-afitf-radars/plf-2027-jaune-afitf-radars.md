@@ -125,7 +125,7 @@ La majeure partie de l’effort financier de l’État en faveur de la sécurit�
 En 2025, le montant total des recouvrements des amendes routières a été de 2 129 M€.
 
 <!-- tableau id=p007-t349 pages=7 -->
-La répartition du produit des amendes entre contrôle automatisé et autres amendes de la police de circulation est la suivante pour 2025 :
+- **Titre** : La répartition du produit des amendes entre contrôle automatisé et autres amendes de la police de circulation est la suivante pour 2025 :
 
 | (en M€) | 2025 | Part du total |
 | --- | --- | --- |
@@ -177,7 +177,7 @@ territoriales pour 53 % des recettes (589 M€) et l’Etat pour 47 % des recett
 ## III. L’affectation de l’ensemble des recettes
 
 <!-- tableau id=p011-t456 pages=11 -->
-L’affectation de l’ensemble des recettes recouvrées en 2025 (radars et hors radars) est retracée dans le tableau et le graphe ci-dessous :
+- **Titre** : L’affectation de l’ensemble des recettes recouvrées en 2025 (radars et hors radars) est retracée dans le tableau et le graphe ci-dessous :
 
 | ensemble des recettes | 2025 | Part du total |
 | --- | --- | --- |

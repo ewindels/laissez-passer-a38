@@ -44,7 +44,6 @@ errata: []
 # Joyce Sultan Parraud (IPP)
 
 <!-- p. 3 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 2 -->
 
 # Remerciements
 
@@ -61,7 +60,6 @@ errata: []
 ### Enfin, pour les discussions stimulantes qui s’y sont tenues, les autrices et auteurs remercient les participantes et les participants au séminaire interne de la Dares, à l’occasion duquel cette étude a été discutée par Aurélien Boyer, ainsi que les participantes et les participants aux séminaires de recherche de l’IPP.
 
 <!-- p. 4 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 3 -->
 
 # Sommaire
 
@@ -95,7 +93,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 4 -->
 
 <!-- sommaire -->
   - 3.3. Résultats sur l’emploi aidé — p. 88
@@ -129,7 +126,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 5 -->
 
 <!-- sommaire -->
   - Annexe 3.2 : Statistiques descriptives post-matching — p. 144
@@ -142,7 +138,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 6 -->
 
 # Introduction
 
@@ -155,7 +150,6 @@ errata: []
 ### L’évaluation de cette expérimentation, qui n’a pas fait l’objet d’un protocole randomisé, soulève plusieurs difficultés méthodologiques. Les territoires expérimentateurs n’ont pas été choisis au hasard : les départements se sont portés volontaires et ont sélectionné en leur sein des zones d’expérimentation dotées de caractéristiques propres. Au sein de ces territoires, les bénéficiaires du RSA effectivement entrés dans l’expérimentation n’ont pas non plus été sélectionnés aléatoirement. Ils peuvent différer des autres bénéficiaires par leurs caractéristiques observables, mais aussi par des dimensions plus difficiles à mesurer, comme la motivation, la proximité au marché du travail ou la qualité du lien avec les services d’accompagnement. Enfin, les conseillers participant à l’expérimentation peuvent eux-mêmes avoir été sélectionnés ou volontaires. Ces différents mécanismes de sélection peuvent biaiser les comparaisons simples entre bénéficiaires « traités » (accompagnés dans le cadre de cette expérimentation) et les autres.
 
 <!-- p. 8 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 7 -->
 
 ### Pour répondre à ces enjeux, cette évaluation mobilise plusieurs méthodes économétriques complémentaires. La première consiste à estimer des effets dits en intention de traitement
 
@@ -172,7 +166,6 @@ errata: []
 ### Le champ de cette évaluation diffère selon les indicateurs de résultats : si les analyses relatives aux trajectoires en emploi portent sur l’ensemble des bénéficiaires du RSA, quel que soit leur référent d’accompagnement, les analyses sur la nature de l’accompagnement sont conduites sur les seuls bénéficiaires du RSA dont France Travail est le référent d’accompagnement, compte tenu des données disponibles.
 
 <!-- p. 9 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 8 -->
 
 ### L’évaluation porte sur la période précédant la mise en place de la loi pour le plein emploi, soit de mars 2023 à décembre 2024, durant laquelle l’expérimentation a été déployée progressivement.
 
@@ -193,14 +186,12 @@ errata: []
 ### Au-delà de l’emploi, l’entrée en expérimentation réduit la probabilité de rester au RSA, sans pour autant accroître la probabilité de sortir du champ de vision du réseau pour l’emploi — défini ici comme l’ensemble des bénéficiaires du RSA, des inscrits à France Travail et des personnes en emploi salarié — ni diminuer les flux d’entrée au RSA.
 
 <!-- p. 10 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 9 -->
 
 ### Les résultats de l’expérimentation doivent être interprétés avec prudence quant à leurs enseignements pour la généralisation mise en œuvre à partir du 1er janvier 2025. En effet, les conditions de la généralisation diffèrent de celles de l’expérimentation : procédures d’orientation renouvelées, nouveau cadre d’engagement et de sanctions, conditions budgétaires différentes, et application à l’ensemble de la France. Ces résultats offrent néanmoins certains éclairages dans la perspective de la généralisation. En particulier, l’évaluation conduit à questionner la capacité de l’accompagnement rénové, tel qu’il a été expérimenté, à accroître significativement le retour à l’emploi de l’ensemble des bénéficiaires du RSA. Trois éléments vont dans ce sens. Premièrement, une partie des effets positifs sur les participants semble contrebalancée par des effets négatifs sur d’autres bénéficiaires du RSA exposés à la même concurrence locale pour l’emploi. Deuxièmement, le retour à l’emploi observé dans le cadre de cette expérimentation repose pour une part importante sur les contrats aidés, dont le volume dépend des financements disponibles et tend plutôt à décroître ces dernières années. Troisièmement, les effets sont plus importants pour les premières cohortes entrées en expérimentation, souvent plus proches de l’emploi et déjà inscrites à France Travail, et les personnes entrées dans l’expérimentation pourraient ne pas être représentatives de l’ensemble des bénéficiaires du RSA.
 
 ### La suite de ce rapport est organisée comme suit. Le Chapitre 1 présente le déploiement de l’expérimentation de l’accompagnement rénové des bénéficiaires du RSA, les caractéristiques des territoires expérimentateurs et les données mobilisées. Le Chapitre 2 expose les méthodes d’évaluation utilisées pour estimer les effets de l’expérimentation, en distinguant les effets territoriaux, les effets sur les participants et les effets de bord. Le Chapitre 3 présente les principaux résultats, d’abord sur l’accompagnement dispensé par France Travail, puis sur les trajectoires professionnelles et sociales des bénéficiaires du RSA et des autres publics potentiellement affectés. Le Chapitre 4 analyse l’hétérogénéité des résultats selon les territoires, ainsi que selon la tranche d’âge et le genre des bénéficiaires. Enfin, la conclusion discute les enseignements pouvant être tirés de l’expérimentation dans la perspective de la généralisation de l’accompagnement rénové à compter du 1er janvier 2025.
 
 <!-- p. 11 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 10 -->
 
 # 1. Contexte institutionnel et description de l’expérimentation
 
@@ -219,7 +210,6 @@ errata: []
 ##### 2 Drees, Minima sociaux et prestations sociales – Ménages aux revenus modestes et redistribution, Panorama, Edition 2024.
 
 <!-- p. 12 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 11 -->
 
 ### personnalisé d’accès à l’emploi (PPAE) pour France Travail (dénommé Pôle emploi avant 2024), ou contrat d’engagement réciproque (CER) pour les autres organismes.
 
@@ -244,7 +234,6 @@ errata: []
 ##### 3 Enquête annuelle sur l’orientation et l’accompagnement des bénéficiaires du RSA (OARSA), Drees, 2024
 
 <!-- p. 13 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 12 -->
 
 ### la Creuse. Le Tableau 1.1 liste les 18 zones d’expérimentation de la première vague, mettant en lumière la diversité des échelles.
 
@@ -254,10 +243,8 @@ errata: []
 
 ### (Tableau 1.1). Deux territoires, celui du Loiret et des Vosges, ont démarré l’expérimentation plus tôt, en mars, tandis qu’un autre territoire pilote, celui des Yvelines, a démarré en juillet4.
 
-### Tableau 1.1 : Mois d’implémentation de l’expérimentation en fonction du territoire concerné
-
 <!-- tableau id=p013-t209 pages=13 -->
-Tableau 1.1 : Mois d’implémentation de l’expérimentation en fonction du territoire concerné
+- **Titre** : Tableau 1.1 : Mois d’implémentation de l’expérimentation en fonction du territoire concerné
 
 | Mois | Départements | Zones concernées | Nombre de bénéficiaires du RSA géolocalisés dans la zone d’expérimentation en février 2023 |
 | --- | --- | --- | --- |
@@ -280,16 +267,14 @@ Tableau 1.1 : Mois d’implémentation de l’expérimentation en fonction du te
 | ›› | Réunion (974) | Trois-Bassins, 2 quartiers prioritaires de la ville de Saint Leu | 2 100 |
 | ›› | Loire-Atlantique (44) | Saint-Nazaire Gare | 2 000 |
 | ›› Juillet 2023 | Yvelines (78) | Saint-Quentin en Yvelines | 5 200 |
+
+- **Note** : Ce tableau présente le mois d’entrée de chaque zone dans l’expérimentation. Le mois d’entrée correspond au premier mois pour lequel au moins un bénéficiaire du RSA a été orienté vers un nouveau mode de suivi intensif.
+- **Source** : MiDAS Vague 6. Tableau de bord de suivi des expérimentations de l’accompagnement rénové des bénéficiaires du RSA
 <!-- /tableau -->
-
-Note : Ce tableau présente le mois d’entrée de chaque zone dans l’expérimentation. Le mois d’entrée correspond au premier mois pour lequel au moins un bénéficiaire du RSA a été orienté vers un nouveau mode de suivi intensif.
-
-Source : MiDAS Vague 6. Tableau de bord de suivi des expérimentations de l’accompagnement rénové des bénéficiaires du RSA
 
 ##### 4 France Travail (2023), Tableau de bord du réseau pour l’emploi. L’entrée postérieure des Yvelines s’explique par le fait que le département a été sélectionné plus tard pour remplacer la Seine-Saint-Denis, qui avait décidé de se retirer de l’expérimentation.
 
 <!-- p. 14 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 13 -->
 
 ### 1.1.3. Modalités de mise en œuvre de l’expérimentation
 
@@ -302,12 +287,9 @@ Source : MiDAS Vague 6. Tableau de bord de suivi des expérimentations de l’ac
 ### Le Tableau 1.2 présente les principales différences entre les pratiques standards ayant cours en 2023 (avant la mise en place de la loi plein emploi en 2025) et celles ayant prévalu durant l’expérimentation sur les territoires associés.
 
 <!-- p. 15 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 14 -->
-
-### Tableau 1.2 : Pratiques adoptées dans l’expérimentation pour chaque dimension de l’accompagnement des bénéficiaires du RSA
 
 <!-- tableau id=p015-t112 pages=15 -->
-Tableau 1.2 : Pratiques adoptées dans l’expérimentation pour chaque dimension de l’accompagnement des bénéficiaires du RSA
+- **Titre** : Tableau 1.2 : Pratiques adoptées dans l’expérimentation pour chaque dimension de l’accompagnement des bénéficiaires du RSA
 
 |  | Avant la réforme, jusqu'à avril 2023 dans l’ensemble des territoires | 18 territoires de la 1ère vague d'expérimentation : d'avril 2023 à janvier 2025 |
 | --- | --- | --- |
@@ -319,7 +301,6 @@ Tableau 1.2 : Pratiques adoptées dans l’expérimentation pour chaque dimensio
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 15 -->
 
 ### L’accompagnement en parcours professionnel, destiné à des populations plus proches de l’emploi, est dans la plupart des cas géré par France Travail. L’accompagnement social, qui cible des populations confrontées à de lourds freins (logement, santé, garde d’enfants, etc.)
 
@@ -344,7 +325,6 @@ Tableau 1.2 : Pratiques adoptées dans l’expérimentation pour chaque dimensio
 7 France Travail propose quatre modalités d’accompagnement : (i) « global », qui correspond à l’accompagnement le plus intensif, destiné à une minorité de personnes les plus éloignées de l’emploi et cumulant plusieurs freins sociaux ; (ii) « renforcé », accompagnement intensif destiné aux personnes éloignées de l’emploi ; (iii) « guidé », consistant en un accompagnement intermédiaire ; et (iv) « suivi », destiné aux personnes les plus proches de l’emploi.
 
 <!-- p. 17 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 16 -->
 
 ### entrée, ils sont majoritairement (49 %) en accompagnement guidé, peu intensif. Deux mois après leur entrée, ils sont majoritairement en accompagnement renforcé (69 %), plus intensif.
 
@@ -387,7 +367,6 @@ Lecture : Un mois avant leur entrée dans l’expérimentation, 28 % des partici
 ### plus de la moitié des entrants orientés en parcours « social » ne sont pas accompagnés par
 
 <!-- p. 18 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 17 -->
 
 ### France Travail, avant (63 %) comme après (60 %) l’entrée dans l’expérimentation. La part de bénéficiaires accompagnés en guidé diminue de 10 points après l’entrée dans l’expérimentation, au profit de l’accompagnement renforcé (12 % un mois avant l’entrée, 24 % deux mois après), plus intensif.
 
@@ -406,7 +385,6 @@ Lecture : Un mois avant leur entrée dans l’expérimentation, 28 % des partici
 8 Le contexte relatif à la communication concernant les sanctions liées à la mise en œuvre de France Travail devra donc être pris en compte dans l’évaluation de l’expérimentation, mais les sanctions ne seront pas évaluées en tant que telles car le système de sanctions reste inchangé durant l’expérimentation.
 
 <!-- p. 19 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 18 -->
 
 ### le taux par rapport au mois précédent. Sur l’ensemble des territoires, en juin 2024, 46 % des bénéficiaires du RSA vivant dans des zones d’expérimentation participent effectivement à l’expérimentation. Ce taux est toutefois très hétérogène selon les territoires, allant de 25 % pour le territoire d’expérimentation de Tourcoing, à plus de 80 % pour celui de l’Yonne. Dans sept territoires d’expérimentation sur les 18, moins de la moitié des bénéficiaires du RSA participent effectivement à l’expérimentation en juin 2024.
 
@@ -425,7 +403,6 @@ Source : MiDAS Vague 6
 ### Le taux d’entrée dans l’expérimentation semble donc relativement modeste pour plusieurs territoires, quinze mois après le lancement officiel du pilote. Ceci peut être pour partie dû au délai de contact et de prise de rendez-vous avec les bénéficiaires, ainsi qu’à la liberté laissée à ces derniers de ne pas participer à l’expérimentation. Les disparités territoriales suggèrent, pour certains territoires au moins, des difficultés de mise en œuvre et un besoin de temps d’adaptation aux nouvelles exigences d’accompagnement, notamment pour recruter des professionnels et adapter l’offre de services, comme le documente le rapport d’évaluation qualitatif sur l’expérimentation RSA, réalisé par Amnyos-Pluricité (2024).
 
 <!-- p. 20 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 19 -->
 
 ### (ii) Des répartitions hétérogènes dans les 3 parcours d’accompagnement
 
@@ -444,7 +421,6 @@ Source : MiDAS Vague 6
 ##### 11 L’accompagnement rénové des allocataires du RSA - Présentation et foire aux questions sur travail-emploi.gouv.fr
 
 <!-- p. 21 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 20 -->
 
 ### systématiquement à un niveau élevé, même dans les territoires qui y recourent le moins (31 % dans l’Eure). Certains territoires orientent majoritairement vers le parcours professionnel, comme ceux de La Réunion (63 %), de Marseille (59 %) et de Tourcoing (56 %), tandis que d’autres orientent majoritairement vers le parcours social, comme les territoires d’expérimentation de l’Ille-et-Vilaine (52 %) et de l’Yonne (54 %). L’orientation vers le parcours socio-professionnel est minoritaire, mais elle est assez marquée dans les zones d’expérimentation de la Creuse (40 %), de la Mayenne (40 %), de la métropole de Lyon (39 %), des Yvelines (38 %), et de la Somme (36 %). Ces écarts dans la répartition des bénéficiaires du
 
@@ -461,7 +437,6 @@ Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 ### (iii) Des actions d’accompagnement hétérogènes
 
 <!-- p. 22 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 21 -->
 
 ### Six mois après leur entrée dans l’expérimentation12, l’intensité de l’accompagnement des bénéficiaires du RSA dont le référent est France Travail est inégale entre les 18 territoires pilotes. Parmi les entrants accompagnés par France Travail, le taux d’entrants accompagnés selon une modalité intensive (global ou renforcé) dans les six mois suivant leur entrée varie fortement entre les zones d’expérimentation : ce taux est très élevé dans les zones d’expérimentation de l’Ille-et-Vilaine (97 %), de la Creuse (97 %) et de la Somme (96 %), mais faible dans les zones d’expérimentation de Saint-Nazaire (53 %), de la Mayenne (46 %), du
 
@@ -488,7 +463,6 @@ Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 ##### 15 Ne disposant pas de la date de sortie de l’accompagnement rénové, les données ne nous permettent pas de prendre en compte la durée de parcours des bénéficiaires de l’expérimentation.
 
 <!-- p. 23 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 22 -->
 
 ### Tourcoing (99 %). En moyenne, les bénéficiaires du RSA ont eu 5 entretiens dans les six mois suivant leur entrée dans l’expérimentation (Graphique 1.6). Le nombre moyen d’entretiens varie entre les zones d’expérimentation : il est le plus faible (3) dans les zones d’expérimentation de la Creuse, de Lyon, des Pyrénées-Atlantiques, de l’Yonne et des Yvelines, et le plus élevé dans la zone d’expérimentation de l’Aveyron (8).
 
@@ -501,7 +475,6 @@ Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 ### Amnyos-Pluricité (2024).
 
 <!-- p. 24 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 23 -->
 
 ### Graphique 1.4 : Participation à une modalité d’accompagnement intensive (global ou renforcé)
 
@@ -514,7 +487,6 @@ Lecture : 90 % des bénéficiaires du RSA du territoire d’expérimentation de 
 Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 
 <!-- p. 25 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 24 -->
 
 ### Graphique 1.5 : Participation des entrants en expérimentation à au moins un entretien à
 
@@ -527,7 +499,6 @@ Lecture : 99 % des bénéficiaires du RSA du territoire d’expérimentation de 
 Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 
 <!-- p. 26 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 25 -->
 
 ### Graphique 1.6 : Nombre moyen d’entretiens des entrants en expérimentation au cours des
 
@@ -540,7 +511,6 @@ Lecture : Les bénéficiaires du RSA du territoire d’expérimentation de l’A
 Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 
 <!-- p. 27 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 26 -->
 
 ### Graphique 1.7 : Participation des entrants en expérimentation aux formations intermédiées par France Travail au cours des 6 mois suivant leur entrée dans l’expérimentation
 
@@ -553,7 +523,6 @@ Lecture : 8 % des bénéficiaires du RSA du territoire d’expérimentation de l
 Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 
 <!-- p. 28 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 27 -->
 
 ### Graphique 1.8 : Participation des entrants en expérimentation aux mises en relation avec des entreprises au cours des 6 mois suivant leur entrée dans l’expérimentation
 
@@ -564,7 +533,6 @@ Lecture : 7 % des bénéficiaires du RSA du territoire d’expérimentation de l
 Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 
 <!-- p. 29 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 28 -->
 
 ### Graphique 1.9 : Participation des entrants en expérimentation aux immersions en entreprise au cours des 6 mois suivant leur entrée dans l’expérimentation
 
@@ -575,7 +543,6 @@ Lecture : 4 % des bénéficiaires du RSA du territoire d’expérimentation de l
 Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 
 <!-- p. 30 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 29 -->
 
 ### Encadré 1.1 : Présentation des données et du champ de l’étude
 
@@ -606,7 +573,6 @@ Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 #### repérer dans MiDAS les populations qui résident dans ces zones. La géolocalisation des individus s’effectue à partir des adresses renseignées dans les trois sources de données de MiDAS. La géolocalisation nous permet de définir la variable d’assignement au traitement, qui correspond au fait de vivre dans une zone d’expérimentation.
 
 <!-- p. 31 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 30 -->
 
 ## 1.2. Qui sont les bénéficiaires de l’expérimentation ?
 
@@ -625,7 +591,6 @@ Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 18 Cette sous-section et les suivantes se rapprochent des analyses présentées au chapitre 6 du Rapport intermédiaire du comité scientifique d’évaluation de la loi pour le plein emploi (Dares, 2025). Les résultats sont cependant différents comparés à ceux du rapport, en raison de l’utilisation de pondérations différentes, comme précisé en notes de tableau, et de la mise à jour des données.
 
 <!-- p. 32 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 31 -->
 
 ### bénéficiaires du RSA précédemment en emploi ont moins de chances de participer à l’accompagnement rénové.
 
@@ -637,10 +602,8 @@ Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 
 ### 2,5 %). Cependant, aucune de ces spécificités moyennes n’est statistiquement significative au seuil de 5 %, et les départements pilotes présentent une variabilité importante de situations.
 
-### Tableau 1.3 : Caractéristiques démographiques des départements volontaires et retenus pour l’expérimentation, en février 2023
-
 <!-- tableau id=p032-t403 pages=32 -->
-Tableau 1.3 : Caractéristiques démographiques des départements volontaires et retenus pour l’expérimentation, en février 2023
+- **Titre** : Tableau 1.3 : Caractéristiques démographiques des départements volontaires et retenus pour l’expérimentation, en février 2023
 
 |  | Départements pilotes › Moyenne | Départements pilotes › Écart-type | Autres départements › Moyenne | Autres départements › Écart-type |
 | --- | --- | --- | --- | --- |
@@ -652,20 +615,17 @@ Tableau 1.3 : Caractéristiques démographiques des départements volontaires et
 | Part des minima sociaux dans le revenu disponible (%) | 2,9 | 0,26 | 2,5 | 0,13 |
 | Part de bénéficiaires du RSA (%) | 5,2 | 0,49 | 4,4 | 0,24 |
 | Effectif | 18 |  |  | 81 |
+
+- **Note** : Les observations sont pondérées par la population du département en 2022. Les données démographiques (nombre d’habitants, densité de population, médiane de niveau de vie, diplômés du Bac) sont issues du recensement français de 2022 et agrégées au niveau départemental. La définition du chômage utilisée est celle du recensement. La part de bénéficiaires du RSA est calculée à partir du nombre de bénéficiaires en décembre 2022 rapporté à la population totale issue du recensement 2022. Les écarts-types sont issus de la régression linéaire de chaque caractéristique sur une indicatrice « habiter un département d’expérimentation ».
+- **Lecture** : Les départements participant à l’expérimentation comptent en moyenne 5,2 % de bénéficiaires du RSA en février 2023.
+- **Source** : MiDAS Vague 6 ; Insee, Recensement de la population 2022.
 <!-- /tableau -->
-
-Note : Les observations sont pondérées par la population du département en 2022. Les données démographiques (nombre d’habitants, densité de population, médiane de niveau de vie, diplômés du Bac) sont issues du recensement français de 2022 et agrégées au niveau départemental. La définition du chômage utilisée est celle du recensement. La part de bénéficiaires du RSA est calculée à partir du nombre de bénéficiaires en décembre 2022 rapporté à la population totale issue du recensement 2022. Les écarts-types sont issus de la régression linéaire de chaque caractéristique sur une indicatrice « habiter un département d’expérimentation ».
-
-Lecture : Les départements participant à l’expérimentation comptent en moyenne 5,2 % de bénéficiaires du RSA en février 2023.
-
-Source : MiDAS Vague 6 ; Insee, Recensement de la population 2022.
 
 ### Le profil socio-démographique des bénéficiaires du RSA diffère relativement peu entre les départements pilotes et les autres départements avant la mise en œuvre de l’expérimentation
 
 19 Les chômeurs au sens du recensement de la population sont d’une part les personnes de 15 ans ou plus qui se sont déclarées chômeurs (inscrits ou non à France Travail) sauf si elles ont déclaré explicitement ne pas rechercher de travail ; et d’autre part les personnes âgées de 15 ans ou plus qui ne se sont déclarées spontanément ni en emploi, ni au chômage, mais qui ont néanmoins déclaré rechercher un emploi. Un chômeur au sens du recensement n'est pas forcément un chômeur au sens du BIT, et inversement (source : Insee).
 
 <!-- p. 33 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 32 -->
 
 ### (Tableau 1.4). Ces légères différences sont toutefois statistiquement significatives20. Parmi la population de bénéficiaires du RSA, davantage sont des familles monoparentales dans les départements pilotes (30,6 % contre 28,6 %) et moins des personnes seules (46,9 % contre
 
@@ -682,12 +642,9 @@ Source : MiDAS Vague 6 ; Insee, Recensement de la population 2022.
 21 Les contrats aidés se caractérisent par l’aide versée à l’employeur pour l’embauche d’un salarié. Les contrats d’insertion par l’activité économique (IAE) regroupent différents dispositifs visant à aider les personnes sans emploi rencontrant des difficultés sociales et professionnelles particulières à se réinsérer progressivement sur le marché du travail, au sein de divers structures (ateliers et chantiers d’insertion, entreprises d’insertion, associations intermédiaires et entreprises de travail temporaire d’insertion). Les contrats uniques d’insertion (CUI) visent à faciliter l’accès à l’emploi des personnes rencontrant des difficultés professionnelles ou sociales, et associent formation et/ou accompagnement professionnel pour le bénéficiaire.
 
 <!-- p. 34 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 33 -->
-
-### Tableau 1.4 : Profil des bénéficiaires du RSA dans les départements volontaires et retenus pour l’expérimentation, en février 2023
 
 <!-- tableau id=p034-t112 pages=34 -->
-Tableau 1.4 : Profil des bénéficiaires du RSA dans les départements volontaires et retenus pour l’expérimentation, en février 2023
+- **Titre** : Tableau 1.4 : Profil des bénéficiaires du RSA dans les départements volontaires et retenus pour l’expérimentation, en février 2023
 
 |  | Départements pilotes › Moyenne | Départements pilotes › Écart-type | Autres départements › Moyenne | Autres départements › Écart-type |
 | --- | --- | --- | --- | --- |
@@ -704,15 +661,12 @@ Tableau 1.4 : Profil des bénéficiaires du RSA dans les départements volontair
 | Durée moyenne du contrat aidé (mois) | 10,6 | 0,14 | 8,7 | 0,08 |
 | Part d’inscrits et accompagnés par France Travail le mois précédent (%) | 48,0 | 0,08 | 44,0 | 0,04 |
 | Effectif | 565 000 |  | 1 486 000 |  |
+
+- **Champ** : Bénéficiaires du RSA en février 2023, hors bénéficiaires résidant dans les zones de la seconde vague d’expérimentation, et hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
+- **Note** : Le nombre de mois passés au RSA depuis janvier 2017 inclut les mois non nécessairement consécutifs avec un versement de RSA non nul depuis janvier 2017. Un bénéficiaire du RSA est dit entrant au RSA un trimestre donné s’il n’en était pas bénéficiaire sur aucun des mois du trimestre précédent, et devient bénéficiaire au trimestre donné. Les écarts-types sont issus de la régression linéaire de chaque caractéristique sur l’indicatrice « habiter un département d’expérimentation ».
+- **Lecture** : En février 2023, les bénéficiaires du RSA résidant dans les départements d’expérimentation ont en moyenne 40,7 ans.
+- **Source** : MiDAS Vague 6
 <!-- /tableau -->
-
-Champ : Bénéficiaires du RSA en février 2023, hors bénéficiaires résidant dans les zones de la seconde vague d’expérimentation, et hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
-
-Note : Le nombre de mois passés au RSA depuis janvier 2017 inclut les mois non nécessairement consécutifs avec un versement de RSA non nul depuis janvier 2017. Un bénéficiaire du RSA est dit entrant au RSA un trimestre donné s’il n’en était pas bénéficiaire sur aucun des mois du trimestre précédent, et devient bénéficiaire au trimestre donné. Les écarts-types sont issus de la régression linéaire de chaque caractéristique sur l’indicatrice « habiter un département d’expérimentation ».
-
-Lecture : En février 2023, les bénéficiaires du RSA résidant dans les départements d’expérimentation ont en moyenne 40,7 ans.
-
-Source : MiDAS Vague 6
 
 ### 1.2.2. Spécificités des territoires d’expérimentation au sein de leurs départements
 
@@ -725,16 +679,13 @@ Source : MiDAS Vague 6
 ### France Travail (contre 48 % hors zones d’expérimentation), 11,6 % ont travaillé au moins un jour en emploi salarié dans le mois (contre 10,5 %), dont une part similaire en contrats aidés
 
 <!-- p. 35 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 34 -->
 
 ### (1,3 %).
 
 ### Au sein de leur territoire, les départements pilotes ont donc choisi des zones d’expérimentation où les bénéficiaires du RSA disposent de légèrement plus de ressources, sont un peu plus proches du marché du travail et sont plus souvent inscrits à France Travail.
 
-### Tableau 1.5 : Profil des bénéficiaires du RSA dans les zones d’expérimentation en février 2023
-
 <!-- tableau id=p035-t193 pages=35 -->
-Tableau 1.5 : Profil des bénéficiaires du RSA dans les zones d’expérimentation en février 2023
+- **Titre** : Tableau 1.5 : Profil des bénéficiaires du RSA dans les zones d’expérimentation en février 2023
 
 |  | Départements d’expérimentation › Zones d’expérimentation › Moyenne | Départements d’expérimentation › Zones d’expérimentation › Écart-type | Départements d’expérimentation › Extérieur des zones d’expérimentation › Moyenne | Départements d’expérimentation › Extérieur des zones d’expérimentation › Écart-type |
 | --- | --- | --- | --- | --- |
@@ -751,15 +702,12 @@ Tableau 1.5 : Profil des bénéficiaires du RSA dans les zones d’expérimentat
 | Durée moyenne du contrat aidé (mois) | 8,7 | 0,43 | 10,8 | 0,12 |
 | Part d’inscrits et accompagnés par France Travail le mois précédent (%) | 49,0 | 0,25 | 48,0 | 0,07 |
 | Effectif | 41 900 |  | 523 100 |  |
+
+- **Champ** : Bénéficiaires du RSA résidant dans un département d’expérimentation en février 2023, hors bénéficiaires résidant dans les zones de la seconde vague d’expérimentation ou dans les zones d’expérimentation TZCLD.
+- **Note** : Le nombre de mois passés au RSA depuis janvier 2017 inclut les mois non nécessairement consécutifs avec un versement de RSA non nul depuis janvier 2017. Un bénéficiaire du RSA est dit entrant au RSA à un trimestre donné s’il n’en était pas bénéficiaire sur aucun des mois du trimestre précédent, et devient bénéficiaire au trimestre donné. Les écarts-types sont issus de la régression linéaire de chaque caractéristique sur l’indicatrice « habiter une zone d’expérimentation » sur l’échantillon des bénéficiaires qui habitent dans un des 18 départements retenus pour l’expérimentation.
+- **Lecture** : En février 2023, les bénéficiaires du RSA résidant dans les zones d’expérimentation ont en moyenne 40,5 ans.
+- **Source** : MiDAS Vague 6
 <!-- /tableau -->
-
-Champ : Bénéficiaires du RSA résidant dans un département d’expérimentation en février 2023, hors bénéficiaires résidant dans les zones de la seconde vague d’expérimentation ou dans les zones d’expérimentation TZCLD.
-
-Note : Le nombre de mois passés au RSA depuis janvier 2017 inclut les mois non nécessairement consécutifs avec un versement de RSA non nul depuis janvier 2017. Un bénéficiaire du RSA est dit entrant au RSA à un trimestre donné s’il n’en était pas bénéficiaire sur aucun des mois du trimestre précédent, et devient bénéficiaire au trimestre donné. Les écarts-types sont issus de la régression linéaire de chaque caractéristique sur l’indicatrice « habiter une zone d’expérimentation » sur l’échantillon des bénéficiaires qui habitent dans un des 18 départements retenus pour l’expérimentation.
-
-Lecture : En février 2023, les bénéficiaires du RSA résidant dans les zones d’expérimentation ont en moyenne 40,5 ans.
-
-Source : MiDAS Vague 6
 
 ### 1.2.3. Spécificités des individus entrants dans l’expérimentation par rapport aux autres bénéficiaires du RSA
 
@@ -768,7 +716,6 @@ Source : MiDAS Vague 6
 22 Le fait de ne pas pouvoir identifier les bénéficiaires du RSA des zones pilotes ayant été contactés pour rejoindre l’expérimentation nous empêche de déterminer si les différences entre entrants et non-entrants relèvent du choix des bénéficiaires eux-mêmes, ou d’un ciblage de certains profils de bénéficiaires de la part des organismes d’accompagnement.
 
 <!-- p. 36 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 35 -->
 
 ### géographiques garantissent que la comparaison s'effectue exclusivement entre individus d'une même zone, neutralisant ainsi les disparités géographiques. Les effets fixes temporels assurent, quant à eux, que les entrants sont comparés aux autres bénéficiaires éligibles au même mois, permettant de saisir les dynamiques d'entrée au cours du temps et de vérifier si les profils des entrants tardifs convergent vers ceux des non-participants. Les erreurs-types sont clustérisées au niveau individuel. Les coefficients obtenus sont présentés dans le Tableau
 
@@ -791,17 +738,13 @@ Source : MiDAS Vague 6
 ### 2023, apparaissent toutefois légèrement plus proches du marché du travail que les cohortes d’entrants plus tardives (mars 2024 à juin 2024). En contrôlant des autres caractéristiques individuelles et de la situation sur le marché du travail, pour les premières cohortes d’entrants, la probabilité de participer à l’expérimentation est significativement plus élevée pour les personnes nouvellement entrées au RSA sur le trimestre (+2,2 pp), tandis que cet indicateur ne joue pas significativement pour les dernières cohortes d’entrants. De plus, le fait d’avoir travaillé le mois précédent réduit moins fortement la probabilité d’entrer dans l’expérimentation pour les cohortes de mars à juin 2023 (-1,5 pp) que pour celles de mars à juin
 
 <!-- p. 37 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 36 -->
 
 ### 2024 (-1,9 pp). Enfin, le fait d’être inscrit à France Travail le mois précédent augmente significativement la probabilité d’être traité de +4 pp, pour les premières cohortes comme pour les dernières.
 
 <!-- p. 38 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 37 -->
-
-### Tableau 1.6 : Probabilité d’entrer dans l’expérimentation à un mois donné selon les caractéristiques des bénéficiaires du RSA dans les zones d’expérimentation Variable dépendante : Indicatrice d'entrée dans l’expérimentation à un mois donné
 
 <!-- tableau id=p038-t119 pages=38 -->
-Tableau 1.6 : Probabilité d’entrer dans l’expérimentation à un mois donné selon les caractéristiques des bénéficiaires du RSA dans les zones d’expérimentation Variable dépendante : Indicatrice d'entrée dans l’expérimentation à un mois donné
+- **Titre** : Tableau 1.6 : Probabilité d’entrer dans l’expérimentation à un mois donné selon les caractéristiques des bénéficiaires du RSA dans les zones d’expérimentation Variable dépendante : Indicatrice d'entrée dans l’expérimentation à un mois donné
 
 | Variable › Age (en années) › Homme › Personne seule › Famille monoparentale | Modèle (1) › 0.0001 (0.0000) › -0.0007 (0.0012) › 0.0110*** (0.0015) › 0.0122*** (0.0019) | Modèle (2) › 0.0003*** (0.0001) › -0.0047*** (0.0012) › 0.0014 (0.0014) › 0.0066*** (0.0017) |
 | --- | --- | --- |
@@ -815,18 +758,14 @@ Tableau 1.6 : Probabilité d’entrer dans l’expérimentation à un mois donn�
 | R² | 0.100 | 0.133 |
 | R² ajusté | 0.097 | 0.129 |
 | RMSE | 0.23 | 0.23 |
+
+- **Champ** : Bénéficiaires du RSA résidant dans une zone d’expérimentation chaque mois entre février 2023 et juin 2024, hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
+- **Note** : Ce tableau rapporte les effets marginaux moyens issus d'une estimation logit de la probabilité d'entrer dans l'expérimentation à un mois donné. Le groupe de référence pour chaque mois est constitué des bénéficiaires du RSA de la même zone n'ayant jamais intégré l’expérimentation. Les erreurs-types indiquées entre parenthèses sont clustérisées au niveau individuel. Significativité des coefficients : *** p<0.01, ** p<0.05, * p<0.1. Effets fixes zone × mois inclus dans les deux modèles. Le modèle (1) inclut uniquement les variables de contrôle socio-démographiques. Le modèle (2) inclut l’ensemble des variables de contrôle.
+- **Lecture** : Le fait d’être un homme réduit la probabilité d’entrer dans l’expérimentation de 0,07 point de pourcentage (modèle 1, non significatif). Après contrôle des trajectoires passées (modèle 2), cet effet devient significatif et s'élève à -0,47 point de pourcentage.
+- **Source** : MiDAS Vague 6
 <!-- /tableau -->
 
-Champ : Bénéficiaires du RSA résidant dans une zone d’expérimentation chaque mois entre février 2023 et juin 2024, hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
-
-Note : Ce tableau rapporte les effets marginaux moyens issus d'une estimation logit de la probabilité d'entrer dans l'expérimentation à un mois donné. Le groupe de référence pour chaque mois est constitué des bénéficiaires du RSA de la même zone n'ayant jamais intégré l’expérimentation. Les erreurs-types indiquées entre parenthèses sont clustérisées au niveau individuel. Significativité des coefficients : *** p<0.01, ** p<0.05, * p<0.1. Effets fixes zone × mois inclus dans les deux modèles. Le modèle (1) inclut uniquement les variables de contrôle socio-démographiques. Le modèle (2) inclut l’ensemble des variables de contrôle.
-
-Lecture : Le fait d’être un homme réduit la probabilité d’entrer dans l’expérimentation de 0,07 point de pourcentage (modèle 1, non significatif). Après contrôle des trajectoires passées (modèle 2), cet effet devient significatif et s'élève à -0,47 point de pourcentage.
-
-Source : MiDAS Vague 6
-
 <!-- p. 39 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 38 -->
 
 # 2. Cadre conceptuel et méthodes
 
@@ -845,7 +784,6 @@ Source : MiDAS Vague 6
 ### Nous commençons par estimer l'effet d'intention de traitement (intention to treat, ITT), qui mesure l'impact de la mise en place du dispositif à l’échelle d’un territoire, indépendamment de la participation effective des individus au programme. Bien qu'il soit informatif sur les performances globales des territoires d'expérimentation en matière d'accompagnement et d'emploi au fur et à mesure de la montée en puissance du dispositif, cet effet présente l'inconvénient d'être mécaniquement atténué lorsque seule une fraction des individus éligibles bénéficie effectivement du traitement : plus la proportion de participants effectifs (ou compliers) est faible, plus l’effet estimé est dilué.
 
 <!-- p. 40 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 39 -->
 
 ### Nous complétons ainsi cette analyse ITT par l’estimation de l’effet moyen du traitement sur les individus traités (average treatment effect on the treated, ATT), afin de mesurer l’impact du dispositif sur les bénéficiaires ayant effectivement reçu l’accompagnement rénové. Cette approche consiste à comparer ces individus à des bénéficiaires du RSA similaires, mais qui n’ont pas bénéficié du dispositif. Elle repose sur des hypothèses d’identification supplémentaires sur la sélection des individus participant effectivement à l’expérimentation dans les zones concernées. Nous mobilisons en pratique une méthode de matching, qui associe chaque individu traité à un individu comparable en termes de caractéristiques observables et résidant dans un territoire non concerné par l’expérimentation (voir la Section
 
@@ -860,7 +798,6 @@ Source : MiDAS Vague 6
 23 Pour la plupart, les territoires d’expérimentation sont inclus dans des zones d’emploi plus larges. Dans le cas du territoire d’expérimentation de la Creuse, la zone d’expérimentation correspond à la zone d’emploi. Des précisions sur l’identification des zones d’emploi traitées sont apportées en Annexe 1.
 
 <!-- p. 41 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 40 -->
 
 ### zone d'emploi correspond à l’espace géographique au sein duquel la plupart des actifs résident et travaillent, et dans lequel les établissements peuvent trouver l'essentiel de la main-d'œuvre nécessaire pour pourvoir les emplois offerts24. Ce zonage constitue une partition du territoire adaptée aux études locales sur le marché du travail, et, a fortiori, aux analyses d’effets de bord sur l’emploi.
 
@@ -891,7 +828,6 @@ Source : MiDAS Vague 6
 ##### 24 Cette évaluation mobilise la base des zones d’emploi 2020 de l’Insee, dans laquelle le découpage des zones d’emploi se fonde sur les flux de déplacement domicile-travail des actifs observés lors du recensement de 2016.
 
 <!-- p. 42 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 41 -->
 
 ### d’outcome potentiel entre les bénéficiaires du RSA participants et non participants, en l’absence de traitement. On peut ainsi écrire de façon générale25 :
 
@@ -926,7 +862,6 @@ Source : MiDAS Vague 6
 25 Pour les personnes résidant dans les territoires d’expérimentation, il est possible de décomposer l’ITT de la façon suivante : 𝐼𝐼𝐼𝐼𝐼𝐼= 𝐸𝐸[𝑌𝑌(1)] −𝐸𝐸[𝑌𝑌(0)] = 𝑃𝑃(𝑇𝑇𝑖𝑖= 1) × ൫(𝐸𝐸[𝑌𝑌(1)|𝑇𝑇𝑖𝑖= 1] −𝐸𝐸[𝑌𝑌(0)|𝑇𝑇𝑖𝑖= 1]൯+ (𝐸𝐸[𝑌𝑌(0)|𝑇𝑇𝑖𝑖= 1] −𝐸𝐸[𝑌𝑌(0)])) + 𝑃𝑃(𝑇𝑇𝑖𝑖= 0) × ((𝐸𝐸[𝑌𝑌(1)|𝑇𝑇𝑖𝑖= 0] −𝐸𝐸[𝑌𝑌(0)|𝑇𝑇𝑖𝑖= 0]) + (𝐸𝐸[𝑌𝑌(0)|𝑇𝑇𝑖𝑖= 0] −𝐸𝐸[𝑌𝑌(0)])), étant donné que par définition 𝐸𝐸[𝑌𝑌(1)] = 𝑃𝑃(𝑇𝑇𝑖𝑖= 1) × 𝐸𝐸[𝑌𝑌(1)|𝑇𝑇𝑖𝑖= 1] + 𝑃𝑃(𝑇𝑇𝑖𝑖= 0) × 𝐸𝐸[𝑌𝑌(1)|𝑇𝑇𝑖𝑖= 0] et de même pour E[Y(0)]. Ainsi, 𝐼𝐼𝐼𝐼𝐼𝐼= 𝛼𝛼. (𝐴𝐴𝐴𝐴𝐴𝐴+ 𝑆𝑆+) + (1 −𝛼𝛼). (𝐸𝐸𝐸𝐸+ 𝑆𝑆−), avec 𝐴𝐴𝐴𝐴𝐴𝐴= 𝐸𝐸[𝑌𝑌(1)|𝑇𝑇𝑖𝑖= 1]-𝐸𝐸[𝑌𝑌(0)|𝑇𝑇𝑖𝑖= 1], 𝑆𝑆+ = E[Y(0)|𝑇𝑇𝑖𝑖= 1] −E[Y(0)], 𝐸𝐸𝐸𝐸= 𝐸𝐸[𝑌𝑌(1)|𝑇𝑇𝑖𝑖= 0] −E[Y(0)|𝑇𝑇𝑖𝑖= 0], 𝑆𝑆−= 𝐸𝐸[𝑌𝑌(0)|𝑇𝑇𝑖𝑖= 0] −E[Y(0)] et 𝛼𝛼= 𝑃𝑃(𝑇𝑇𝑖𝑖= 1). Notez également que les espérances mathématiques sont toutes conditionnelles au fait de résider dans un territoire d’expérimentation, ce que nous avons omis afin d’alléger les notations.
 
 <!-- p. 43 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 42 -->
 
 ## 2.1. Effets moyens de l’expérimentation : approche par intention de traitement (ITT)
 
@@ -971,7 +906,6 @@ Source : MiDAS Vague 6
 27 Pour chaque zone, 𝑡𝑡0 correspond au mois d’entrée du premier participant à l’expérimentation dans cette zone, indiqué dans le Tableau 1.1 en Section 1.1.2. Par convention, 𝑡𝑡0 = +∞ pour les zones qui n’entrent pas dans l’expérimentation ; le terme d’interaction entre la variable d’assignation au traitement et les indicatrices temporelles étant toujours nulles pour les individus du groupe de contrôle.
 
 <!-- p. 44 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 43 -->
 
 ### d’expérimentation en mars 2023 sur la présence en emploi en septembre 2023 (𝜏𝜏= 6 ). Enfin,
 
@@ -1000,7 +934,6 @@ Source : MiDAS Vague 6
 ##### 29 Notre échantillon s’arrête en juin 2024 de manière à considérer les variables d’intérêt avec six mois de recul, soit jusqu’à décembre 2024, avant la généralisation de janvier 2025.
 
 <!-- p. 45 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 44 -->
 
 - Proximité géographique : tous les bénéficiaires du RSA résidant dans la partie non traitée des 18 départements concernés par la première vague de l’expérimentation sont exclus du groupe de contrôle (N ≈ 512 000 bénéficiaires du RSA chaque mois).
 
@@ -1039,7 +972,6 @@ Source : MiDAS Vague 6
 ### prospectives (forward-looking outcomes). Elles permettent de conclure sur l’impact d’être au 𝑡𝑡+ 𝜏𝜏 , et ce pour différents horizons 𝜏𝜏 > 0 . Les variables prospectives permettent de prendre
 
 <!-- p. 46 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 45 -->
 
 ### ne sont pas immédiats. Par exemple, lorsque 𝜏𝜏= 6 , nous examinons, pour un bénéficiaire
 
@@ -1082,7 +1014,6 @@ Source : MiDAS Vague 6
 ### L’échantillon décrit ci-dessus est utilisé pour estimer les ITT sur l’accompagnement, le retour à l’emploi et la perception de minima sociaux des individus déjà bénéficiaires du RSA. Il ne permet donc pas d’examiner si l’introduction de l’expérimentation dans un territoire dissuade ou au contraire encourage le recours au RSA. Pour ce faire, il est nécessaire d’estimer l’effet de l’expérimentation sur les flux mensuels d’entrée au RSA, ce qui nécessite de construire un échantillon différent30. Dans ce cas, nous utilisons l’exhaustivité des bénéficiaires du RSA contrôles potentiels (hors départements d’expérimentation, hors zones de la deuxième vague d’expérimentation et hors zones affectées par d’autres dispositifs). La possibilité d’utiliser l'ensemble des allocataires, plutôt que le sous-échantillon aléatoire de 20 % retenu pour les autres analyses en ITT, repose sur la nature des données : contrairement aux variables d'emploi, dont la récupération et la structuration (nature des contrats, durées, etc.) s’avèrent particulièrement chronophages et lourdes, l’information de présence au RSA est une donnée binaire beaucoup plus rapide à extraire pour l’ensemble de la population.
 
 <!-- p. 47 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 46 -->
 
 ### Cette analyse est ensuite menée sur un panel de zones d’emploi31. Pour chaque zone d’emploi, le taux d’entrée dans le RSA au mois t est défini comme le rapport entre le nombre de nouveaux bénéficiaires du RSA à cette date (c’est-à-dire les individus qui n’étaient pas au RSA au mois t-1 mais le perçoivent au mois t) et le nombre total de bénéficiaires du RSA dans cette zone d’emploi au mois t.
 
@@ -1101,7 +1032,6 @@ Source : MiDAS Vague 6
 31 L’analyse est réalisée à l’échelle des zones d’emploi afin d’éviter les limites des comparaisons entre zones d’expérimentation et départements de contrôle, ainsi qu’entre départements eux-mêmes. D’une part, les différences de taille entre zones d’expérimentation et départements de contrôle compliquent une analyse pondérée à ce niveau ; d’autre part, considérer un département entier comme unité traitée peut conduire à une dilution des effets observés.
 
 <!-- p. 48 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 47 -->
 
 ### L’entrée dans le dispositif n’ayant pas été déterminée de manière aléatoire, l’enjeu de cette approche est de constituer un groupe de contrôle permettant d’affirmer de la manière la plus crédible possible qu’en l’absence de traitement, les individus traités et le groupe de contrôle auraient connu des évolutions comparables de leurs variables de résultats. Nous constituons ce groupe de contrôle grâce à une stratégie de matching, qui consiste à associer à chaque bénéficiaire du RSA de l’expérimentation un bénéficiaire du RSA contrôle (c’est-à- dire ne participant pas à l’expérimentation) ayant des caractéristiques observables similaires (âge, genre, composition familiale, trajectoire passée au RSA, etc.) au mois d’entrée dans le traitement. Une fois ce groupe de contrôle constitué, l’analyse se concentre sur la comparaison de chaque individu traité à son semblable non traité identifié par le matching.
 
@@ -1142,7 +1072,6 @@ Source : MiDAS Vague 6
 ### l’analyse par event study permet d’évaluer les effets du programme mois par mois après l’entrée d’un individu dans l’expérimentation, et cela quelle que soit la durée depuis laquelle l’expérimentation est en place dans le territoire auquel cet individu est rattaché. À l’inverse, l’ITT mesure des effets à échéance fixée au niveau individuel (par exemple « 6 mois plus tard »), mais mois par mois par rapport à l’entrée des territoires dans l’expérimentation.
 
 <!-- p. 49 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 48 -->
 
 ### Construction de l’échantillon en panel cylindré
 
@@ -1165,24 +1094,20 @@ Source : MiDAS Vague 6
 ##### 33 L’échantillon du panel cylindré s’arrête en décembre 2023, de manière à observer les variables d’intérêt avec 12 mois de recul, soit jusqu’en décembre 2024, avant la généralisation du 1er janvier 2025.
 
 <!-- p. 50 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 49 -->
-
-#### Tableau 2.1 – Procédure de matching des participants à l’expérimentation pour l’estimation des ATT
 
 <!-- tableau id=p050-t095 pages=50 -->
-Tableau 2.1 – Procédure de matching des participants à l’expérimentation pour l’estimation des ATT
+- **Titre** : Tableau 2.1 – Procédure de matching des participants à l’expérimentation pour l’estimation des ATT
 
 | Caractéristiques générales | Variables incluses au niveau individuel | Variables incluses au niveau de la zone d’emploi |
 | --- | --- | --- |
 | Matching par distance de Mahalanobis au mois d’entrée dans le traitement Matching 1:1 : chaque participant à l’expérimentation est associé à un seul individu contrôle Sans remplacement dans un mois donné : au cours d’un même mois, un individu contrôle ne peut pas être associé à plusieurs participants à l’expérimentation | - Âge<br>- Genre<br>- Composition familiale (couple sans enfant, couple avec enfant, famille monoparentale, personne isolée)<br>- Montants des minima sociaux (RSA, PA, AAH) perçus sur les 12 derniers mois (en euros)<br>- Inscrit à France Travail en m-1<br>- Parcours d’accompagnement par France Travail en m-1 (suivi, guidé, renforcé, global, non inscrit à France Travail) | - Densité de population (hab. / km2)<br>- Taux de chômage des 15-64 ans (%)<br>- Part de diplômés du BAC (%) |
-<!-- /tableau -->
 
-Notes : Ce tableau résume les caractéristiques et les variables incluses dans la procédure de matching mise en œuvre pour sélectionner les bénéficiaires du RSA du groupe de contrôle dans l’estimation des ATT.
+- **Note** : Ce tableau résume les caractéristiques et les variables incluses dans la procédure de matching mise en œuvre pour sélectionner les bénéficiaires du RSA du groupe de contrôle dans l’estimation des ATT.
+<!-- /tableau -->
 
 ### Une comparaison des bénéficiaires du RSA traités et de leurs homologues du groupe de contrôle est disponible en Annexe 3 (Tableau A.3). Cette analyse, qui se concentre sur l’échantillon constitué des bénéficiaires du RSA traités et de leurs contrôles appariés, consiste à régresser une variable indiquant le fait d’entrer dans le traitement au mois m sur des caractéristiques individuelles et territoriales. Elle indique que le matching a globalement permis d’équilibrer les caractéristiques observables entre les deux groupes (voir la comparaison des Tableaux A.2 et 1.6). En particulier, les contrôles appariés ne diffèrent pas significativement des bénéficiaires traités en termes de caractéristiques individuelles (part d’hommes, de personnes seules ou de familles monoparentales, ressources du foyer, ancienneté au RSA), à l’exception de l’âge, pour lequel un effet statistiquement significatif mais économiquement faible est observé. Les bénéficiaires du RSA traités et contrôles sont également similaires en ce qui concerne les montants de RSA, de prime d’activité et d’allocation adulte handicapé perçus, ainsi que le suivi par France Travail. Les traités et leurs contrôles appariés diffèrent toutefois en ce qui concerne les caractéristiques territoriales (densité de population, taux de chômage, part de diplômés du baccalauréat). Cela suggère que, si notre procédure de matching a permis d’équilibrer les caractéristiques individuelles entre les deux groupes, elle ne suffit pas à rendre comparables les territoires de résidence des individus traités et contrôles. Cela peut s’expliquer par le fait que les variables décrivant les zones d’emploi présentent une variabilité plus limitée que les variables individuelles. Ces écarts ne compromettent pas la stratégie d’identification tant que l’hypothèse des tendances parallèles est respectée.
 
 <!-- p. 51 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 50 -->
 
 ### La base de données finale pour les estimations basées sur la participation au
 
@@ -1201,7 +1126,6 @@ Notes : Ce tableau résume les caractéristiques et les variables incluses dans 
 ### La littérature économique récente sur les politiques actives de l’emploi a mis en évidence l'existence d'effets de bord pouvant avoir un impact important sur les publics proches de ceux visés par ces politiques (Le Barbanchon et al., 2024). Dans le contexte de cette évaluation, l'absence de moyens supplémentaires alloués à France Travail pour mettre en place l'expérimentation pourrait accentuer la concurrence pour accéder aux services proposés par France Travail et ses partenaires entre les bénéficiaires du RSA des zones d’expérimentation participant à celle-ci et les autres publics n’y participant pas (par exemple, une diminution de l'intensité du suivi des autres bénéficiaires du RSA ou des autres demandeurs d’emploi). De plus, dans une zone d’emploi contenant une zone d’expérimentation, si les bénéficiaires du RSA accompagnés voient leurs perspectives sur le marché du travail s’améliorer (par exemple, s’ils accèdent plus rapidement à l’emploi), ils pourraient réduire les opportunités des autres demandeurs d’emploi et bénéficiaires du RSA qui sont en concurrence pour les mêmes offres. Ces réflexions motivent une étude détaillée des effets de l’expérimentation sur les publics les plus proches, mais non directement concernés par l’expérimentation : les bénéficiaires du RSA n’entrant pas dans l’expérimentation, et les demandeurs d’emploi indemnisables à l’assurance chômage. Les enjeux d’identification des effets de bord étant différents pour les différentes populations et niveaux géographiques, nous les déclinons séparément ci-dessous.
 
 <!-- p. 52 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 51 -->
 
 ### Effets de bord sur les bénéficiaires du RSA des zones d’expérimentation ne participant pas à l’expérimentation
 
@@ -1228,7 +1152,6 @@ Notes : Ce tableau résume les caractéristiques et les variables incluses dans 
 34 Une approche naïve consisterait à ne garder que les bénéficiaires du RSA dont on sait qu'ils ne rentreront jamais dans l'expérimentation. Celle-ci est incorrecte car elle sélectionne les populations concernées sur la base de leur situation future et donc de leurs outcomes potentiels. Par exemple, les personnes qui retrouvent rapidement un emploi n'entreront pas dans l'expérimentation non pas parce qu'elles ne sont pas sélectionnées, mais parce qu'elles ont justement pu rapidement retrouver un emploi.
 
 <!-- p. 53 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 52 -->
 
 ### Effets de bord sur les bénéficiaires du RSA non traités des zones d’emploi incluant une zone d’expérimentation
 
@@ -1277,7 +1200,6 @@ d’expérimentation (22 zones)36, à l'exception de ceux localisés dans la zon
 36 Bien qu’un territoire d’expérimentation soit généralement rattaché à une seule zone d’emploi, quatre territoires d’expérimentation sont associés à deux zones d’emploi distinctes. Cela s’explique par le fait que nous identifions les zones d’emploi traitées à partir de la liste des agences France Travail traitées. Nous retenons ainsi un total de 22 zones d’emploi. L’élargissement de la zone d’analyse qui en découle est susceptible de légèrement atténuer l’ampleur des effets observés. L’Annexe 1 fournit davantage de détails sur la méthode de définition de ces zones.
 
 <!-- p. 54 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 53 -->
 
 ### La base de données finale pour les estimations des effets de bord sur les
 
@@ -1300,7 +1222,6 @@ d’expérimentation (22 zones)36, à l'exception de ceux localisés dans la zon
 ### La méthode utilisée est donc la même que celle employée pour les bénéficiaires du RSA non traités des zones d’emploi traitées, et est appliquée à l’étude de deux niveaux géographiques.
 
 <!-- p. 55 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 54 -->
 
 ### Plus précisément, nous considérons ici deux versions de l’équation (4), l’une dans laquelle z désigne la zone d’expérimentation et l’autre dans laquelle z désigne la zone d’emploi.
 
@@ -1329,7 +1250,6 @@ d’expérimentation (22 zones)36, à l'exception de ceux localisés dans la zon
 ### L’échantillon est constitué, pour chaque mois 𝑡𝑡, des indemnisables à l’ARE ce mois-là, sur la période de janvier 2022 à juin 2024. La base de données ainsi construite ne permet pas de suivre les trajectoires individuelles.
 
 <!-- p. 56 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 55 -->
 
 # 3. Résultats de l’étude
 
@@ -1340,7 +1260,6 @@ d’expérimentation (22 zones)36, à l'exception de ceux localisés dans la zon
 ### Cette section examine dans quelle mesure la mise en œuvre de l'accompagnement rénové dans le cadre de l’expérimentation étudiée ici a modifié la nature et l'intensité du suivi des bénéficiaires du RSA par France Travail. La première sous-section décrit la montée en charge du dispositif d’accompagnement renforcé dans les territoires d’expérimentation ; la seconde analyse ensuite les changements de nature et d’intensité du suivi à l'échelle des territoires d'expérimentation dans leur ensemble (ITT) ; la troisième se concentre sur les bénéficiaires effectivement entrés dans le dispositif (ATT) ; et la quatrième s'intéresse aux effets de bord, en examinant si l'expérimentation a également affecté le suivi des bénéficiaires du RSA non traités et des demandeurs d'emploi indemnisables à l'assurance chômage. Pour l’ensemble des variables étudiées dans cette section, le champ est restreint aux bénéficiaires du RSA dont le référent d'accompagnement est France Travail, les variables d'accompagnement n'étant pas observables dans les données utilisées pour les personnes suivies par d'autres structures. Ces individus représentent environ 44 % de l’ensemble des bénéficiaires du RSA entrés dans l’expérimentation.
 
 <!-- p. 57 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 56 -->
 
 ### 3.1.1. Montée en charge du dispositif
 
@@ -1355,7 +1274,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 2
 37 Les taux présentés dans le Graphique 3.1 sont légèrement inférieurs à ceux figurant dans les tableaux de comparaison entre les estimations en ITT et en ATT (Tableaux 3.2, 3.3 et 3.4.). Cela tient à une différence de construction des indicateurs : dans ces tableaux, un bénéficiaire est compté comme au RSA dès lors qu'il perçoit le RSA au moins une fois au cours d'un intervalle trimestriel (0-3 mois, 4-6 mois, etc.), ce qui tend à élever mécaniquement les taux observés. Le Graphique 3.1 repose quant à lui sur une mesure ponctuelle, ce qui explique l'écart.
 
 <!-- p. 58 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 57 -->
 
 ### 3.1.2. Estimations basées sur l’assignation au traitement
 
@@ -1368,7 +1286,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 2
 ### Notons finalement que cet effet à la marge extensive implique une hausse du stock de bénéficiaires du RSA effectivement suivis par France Travail, alors même que les moyens des agences participant à l’expérimentation sont demeurés constants. Ces agences ont donc dû non seulement proposer un accompagnement plus intensif à une part croissance de leurs bénéficiaires du RSA, mais aussi accompagner de nouveaux bénéficiaires qu’elles n’auraient pas suivi sinon. Cette forte contrainte sur les moyens pourrait expliquer que l’effet en ITT sur la probabilité d’être suivi par France Travail décroit à partir du 10e mois alors même que le nombre de bénéficiaires du RSA participants à l’expérimentation continue de croître : faute de moyens suffisants, les agences France Travail n’ont pas pu continuer à suivre une fraction aussi importante des bénéficiaires du RSA à mesure qu’elles devaient proposer un accompagnement plus intensif à une part importante d’entre eux.
 
 <!-- p. 59 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 58 -->
 
 ### Graphique 3.2 – Effet de résider dans une zone d'expérimentation (ITT) sur la probabilité d’être accompagné par France Travail
 
@@ -1383,7 +1300,6 @@ Champ : Bénéficiaires du RSA qui résident dans un territoire d’expérimenta
 ### Les résultats indiquent une intensification modérée de l'accompagnement dans les zones d'expérimentation, au regard des indicateurs analysés ici. Celle-ci se traduit uniquement par une hausse du nombre d'entretiens mensuels avec un conseiller France Travail, l’effet moyen en intention de traitement n’étant pas significatif pour les trois autres indicateurs.
 
 <!-- p. 60 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 59 -->
 
 ### Graphique 3.3 – Effet de résider dans une zone d'expérimentation (ITT) sur les pratiques d’accompagnement des bénéficiaires du RSA accompagnés par France Travail
 
@@ -1406,7 +1322,6 @@ Champ : Bénéficiaires du RSA qui résident dans des territoires d’expérimen
 ### L’augmentation de l’effet au cours du temps reflète par ailleurs la montée en charge du dispositif avec une fraction de plus en plus importante de participants à l’expérimentation au sein des zones concernées.
 
 <!-- p. 61 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 60 -->
 
 ### Aucun effet significatif n'est détecté pour les autres indicateurs d’accompagnement (entrées en formation, immersions en entreprise et mises en relation) avant le dixième mois d’expérimentation. Les coefficients pré-expérimentation sont non significatifs, ce qui valide l'hypothèse de tendances parallèles. Les coefficients post-expérimentation oscillent autour de zéro sur l'ensemble de la période, avec des intervalles de confiance larges au regard des niveaux moyens observés dans les zones de contrôle (respectivement 0,9 % d'entrées en formation, 0,3 % d'immersions en entreprise et 1,1 % de mises en relation), ce qui souligne la rareté de ces outils d'accompagnement dans la population des bénéficiaires du RSA suivis par
 
@@ -1425,7 +1340,6 @@ Champ : Bénéficiaires du RSA qui résident dans des territoires d’expérimen
 38 Au cours du premier mois de mise en œuvre dans chaque territoire, seuls 1 % des bénéficiaires intègrent le parcours rénové. Il faut attendre huit mois pour que ce taux dépasse les 30 %, avant de se stabiliser autour de 46 % quinze mois après le début de la mise en œuvre de l’expérimentation (Graphique 1.2 en Section 1).
 
 <!-- p. 62 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 61 -->
 
 ### rapidement, sans doute parce qu’un certain nombre de bénéficiaires du RSA (traités et contrôles39) ont retrouvé un emploi ou ont été orientés vers le conseil départemental, puis se stabilise autour de 5 points de pourcentage à partir du huitième mois, niveau auquel il demeure significatif jusqu'à la fin de la période d'observation. Cet effet représente une hausse de 9 % par rapport à la probabilité moyenne d’être accompagné par France Travail dans le groupe de contrôle, qui s'établit à 54,8 %, confirmant que l’expérimentation a bien augmenté durablement le stock total de bénéficiaires du RSA effectivement suivis par France
 
@@ -1442,7 +1356,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 39 Une fraction croissante des bénéficiaires du RSA retrouve un emploi au cours du temps et sort alors partiellement ou totalement des dispositifs d'accompagnement et des minimas sociaux. Ce phénomène fait mécaniquement décroitre les différences entre traités et contrôles en termes de modalité d'accompagnement avec le temps passé depuis l'entrée dans l'expérimentation.
 
 <!-- p. 63 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 62 -->
 
 ### Graphique 3.5 – Effet moyen du traitement pour les traités (ATT) sur les pratiques d’accompagnement des bénéficiaires du RSA accompagnés par France Travail
 
@@ -1455,7 +1368,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 ### Le panel (a) présente l’effet en ATT sur le nombre d’entretiens, confirmant une hausse dont l'ampleur est nettement supérieure à celle observée en ITT. Au mois d'entrée, les participants bénéficient de près d'un entretien supplémentaire par rapport à leurs homologues du groupe de contrôle, ce qui est cohérent avec le fait que l’entrée dans le dispositif débute par un entretien d'orientation visant à orienter les bénéficiaires dans un parcours d’accompagnement. Au cours des mois suivants, l'effet décroît et se stabilise huit mois après l’entrée entre 0,2 et 0,3 entretien supplémentaire par mois. Ces résultats indiquent que l'accompagnement rénové ne se limite pas à un entretien d'orientation initial, mais implique un renforcement du suivi dans la durée ; toutefois, l’ampleur des effets observés demeure relativement limitée au regard de l’intensité que suggère la qualification d’« accompagnement intensif »40. En moyenne, les participants bénéficient d'un nombre d'entretiens mensuels environ deux fois plus élevé que leurs homologues du groupe de contrôle, ce qui traduit un écart substantiel en termes relatifs, mais qui reste modéré en niveau absolu. Cette augmentation modérée du nombre d’entretiens peut sans doute s’expliquer en partie par le fait que l’expérimentation a été mise en œuvre à moyens constants.
 
 <!-- p. 64 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 63 -->
 
 ### Le panel (b) présente l’effet sur les entrées en formation. Les coefficients post-traitement sont positifs et significatifs sur une partie de la période, avec un pic autour du quatrième mois atteignant environ 0,6 point de pourcentage, ce qui correspond à une augmentation d’environ 100 % lorsqu’on rapporte l’effet à une moyenne de 0,6 % dans le groupe de contrôle. Au pic, ce serait ainsi environ deux bénéficiaires du RSA sur 200 traités qui entreraient en formation, contre un seul dans le groupe de contrôle. Toutefois, les intervalles de confiance sont relativement larges et plusieurs coefficients pré-traitement sont significativement différents de zéro, ce qui fragilise l'hypothèse de tendances parallèles pour cet indicateur, et implique de considérer les résultats avec prudence.
 
@@ -1468,7 +1380,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 40 Dans une méta-analyse sur l’accompagnement des demandeurs d’emploi, van Hooft et al. (2021) montrent qu’un accompagnement peut être qualifié d’intensif dans la littérature économique selon la fréquence des contacts avec le conseiller (au moins un entretien par mois, voire un entretien par semaine), selon la durée des échanges (au moins 4 heures d’échanges par mois avec un conseiller), ou encore selon la fréquence d’accès à des dispositifs d’insertion (au moins une proposition de stage ou de formation par trimestre).
 
 <!-- p. 65 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 64 -->
 
 ### Par ailleurs, nous effectuons une analyse de robustesse afin de déterminer dans quelle mesure les effets de l’expérimentation estimés ci-dessus sont dus à des différences systématiques entre les conseillers d’expérimentation et les autres conseillers de France
 
@@ -1485,7 +1396,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 ### L'estimation d'effets de bord causaux sur les bénéficiaires du RSA non traités des zones d'expérimentation est méthodologiquement complexe : cette population est éligible au dispositif mais n'y participe pas, pour des raisons inobservables (moindre motivation, absence de contact de la part des agences, contraintes personnelles, etc.), ce qui rend toute comparaison fragile. En outre, les non-participants à un moment donné se divisent entre les personnes qui ne participeront jamais, et celles qui participeront ultérieurement à l’expérimentation. Les secondes sont des futurs participants, et examiner des effets non immédiats pour elles induit un risque de mesurer des effets du traitement lui-même. Les premières sont finalement potentiellement sélectionnées en rapport à leur situation ultérieure : elles peuvent par exemple ne jamais avoir participé parce qu’elles ont retrouvé un emploi, ce qui conduit les analyses sur ce groupe à devoir être considérées avec beaucoup de prudence, quand bien-même elles ne reflètent pas d’effets futurs directs de l’expérimentation. Pour ces raisons, nous nous limitons dans cette sous-section à une comparaison descriptive de l'accompagnement entre trois groupes : les bénéficiaires du RSA des zones d’expérimentation n’ayant jamais participé à celle-ci et qui sont éligibles à l’expérimentation (c’est-à-dire qui ont perçu le RSA au moins une fois après mars 2023), les bénéficiaires du RSA ayant participé à l’expérimentation et les bénéficiaires du RSA des zones de contrôle.
 
 <!-- p. 66 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 65 -->
 
 ### Pour chaque mois de la période, nous identifions les individus appartenant à l'un de ces trois groupes qui sont au RSA ce mois-ci, puis nous examinons l’évolution de nos variables d’intérêt séparément pour les trois groupes.
 
@@ -1502,7 +1412,6 @@ Notes : Évolution du nombre d’entretiens mensuels avec un conseiller France T
 ### De plus, si les bénéficiaires du RSA non traités des zones d’expérimentation bénéficient de légèrement plus d’entretiens que les bénéficiaires du RSA du groupe de contrôle avant la mise en œuvre de l’expérimentation, cet écart disparaît, puis s’inverse tout en restant limité à partir de cette mise en œuvre. Au total, ces dynamiques, bien qu’elles ne soient pas causales, suggèrent que les effets de bord sur les bénéficiaires du RSA non traités des zones d’expérimentation, au sens des indicateurs d’accompagnement analysés ici, sont limités. Ce résultat est corroboré par l'analyse de robustesse réalisée selon la méthode de Lalive et al.
 
 <!-- p. 67 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 66 -->
 
 ### (2015), dont les résultats sont présentés sur le Graphique A.1 de l'Annexe 4.1.
 
@@ -1515,7 +1424,6 @@ Notes : Évolution du nombre d’entretiens mensuels avec un conseiller France T
 ### La seule variable pour laquelle nous détectons un effet significatif de l’expérimentation est le nombre d’entretiens (panel (a)) : en moyenne, sur l’ensemble de la période suivant l’entrée en expérimentation, l’expérimentation entraîne une baisse de 0,01 entretien par mois pour les indemnisables à l’assurance chômage, soit une diminution de 5 % par rapport à la situation de référence. Cet effet moyen n’est pas statistiquement significatif. L’effet estimé à partir de dix mois après le début de l’expérimentation est quant à lui significatif (baisse de 0,023 entretien à 12 mois, soit 12 % par rapport à la référence), ce qui suggère une compétition croissante pour les ressources d’accompagnement à mesure de la montée en charge du dispositif. On n’observe pas d’effet significatif pour les autres dimensions de l’accompagnement pour lesquels les données sont disponibles.
 
 <!-- p. 68 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 67 -->
 
 ### Graphique 3.7 – Effet de résider dans une zone d'expérimentation sur les pratiques d’accompagnement par France Travail des indemnisables à l’assurance chômage
 
@@ -1530,7 +1438,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 4
 ### Les résultats précédents suggèrent qu’une réallocation très limitée des ressources est réalisée au sein des agences France Travail en faveur des bénéficiaires de l’expérimentation, au détriment des autres demandeurs d’emploi indemnisables inscrits dans l’agence. Nous estimons également les effets de bord de l’expérimentation sur l’accompagnement des autres publics au niveau des zones d’emploi, et reportons les résultats sur les Graphiques A.6 et A.7 de l’Annexe 4.1. Nous ne détectons aucun effet de bord sur les demandeurs d’emploi ou sur les bénéficiaires du RSA non-traités de la même zone d’emploi, au sens des indicateurs d’accompagnement analysés ici, à horizon immédiat ou à 6 mois, ce qui suggère une absence de réallocation des ressources entre les agences d’une même zone d’emploi.
 
 <!-- p. 69 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 68 -->
 
 ### Effet net sur le nombre d’entretiens dispensés par France Travail pour les bénéficiaires du RSA
 
@@ -1565,7 +1472,6 @@ Source : MiDAS Vague 6
 ### Travail. À la même échéance, un demandeur d’emploi indemnisable à l’assurance chômage résidant dans une zone d’expérimentation réalise en moyenne 0,01 entretien de moins avec
 
 <!-- p. 70 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 69 -->
 
 ### France Travail qu’un demandeur d’emploi indemnisable du groupe de contrôle. Rapporté à l’ensemble des demandeurs d’emploi indemnisables concernés, cet effet correspond à environ 691 entretiens en moins.
 
@@ -1586,7 +1492,6 @@ Source : MiDAS Vague 6
 ##### 41 Fin 2024, 2,15 millions d’inscrits à France Travail ne sont pas indemnisables par une allocation chômage et les deux tiers d’entre eux ne perçoivent pas le RSA (Indemnisation des inscrits à France Travail en 2024, Dares Résultats, N°8, février 2026).
 
 <!-- p. 71 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 70 -->
 
 ### Tableau 3.2 - Synthèse des résultats ITT/ATT sur le nombre d’entretiens avec France Travail à différents horizons et selon le nombre de mois depuis l’implémentation sur le territoire
 
@@ -1607,7 +1512,6 @@ Compliers share 17 % : Nombre de compliers suivis par France Travail traités en
 ### D’une part, l’effet ATT est particulièrement fort le premier mois après l’entrée individuelle dans le traitement, et ce pour l’ensemble des cohortes de bénéficiaires du RSA entrant dans l’expérimentation. Cela s’explique probablement par la nature des premières étapes de l’accompagnement qui ont lieu le mois d’entrée dans l’expérimentation, avec l’entretien d’orientation notamment. Une fois cette étape franchie, l’accompagnement semble impliquer une moindre fréquence des échanges directs avec son conseiller, comme l’indique la forte baisse de l’ATT trois mois et 6 mois après l’entrée individuelle dans l’expérimentation observée au sein de chaque colonne, c’est à dire quel que soit le temps depuis lequel les territoires sont entrés dans l’expérimentation. La baisse encore plus marquée de l’effet au sixième mois suggère que le retour à l’emploi des bénéficiaires du RSA joue un rôle à plus long terme, une fois l’accompagnement rénové terminé (les effets sur l’accompagnement sont notamment plus faibles si une part importante de bénéficiaires a retrouvé un emploi).
 
 <!-- p. 72 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 71 -->
 
 ### D’autre part, à nombre de mois équivalent passés dans l’accompagnement rénové, l’effet sur le nombre d’entretiens est plus marqué pour les bénéficiaires du RSA entrés dans l’expérimentation au début de son lancement dans le territoire. Deux hypothèses peuvent expliquer ce phénomène. D’abord, les premiers entrants font l’objet d’une sélection, les entrants plus tardifs étant en moyenne plus éloignés du marché du travail que les primo- entrants (cf. Tableau A.1). Ensuite, l’augmentation progressive du nombre de participants à l’expérimentation rend plus difficile le maintien d’un accompagnement intensif à moyens constants, ce qui peut amener les conseillers à proposer moins d’entretiens aux personnes entrant plus tardivement dans le dispositif. Cette seconde hypothèse nous paraît la plus plausible, d’autant plus que les moyens alloués aux participants à l’expérimentation en termes d’entretien notamment, n’ont pratiquement pas été compensés par des moyens plus faibles dédiés aux non participants (cf. estimation sur les demandeurs d’emploi indemnisables ci- dessus) : il paraît donc cohérent que ces moyens décroissent à mesure que le nombre de participants augmente.
 
@@ -1624,7 +1528,6 @@ Compliers share 17 % : Nombre de compliers suivis par France Travail traités en
 ### Ces écarts sont liés aux différents éléments d’interprétation déjà évoqués, mais également à l’incertitude statistique autour des estimateurs qui peut aussi induire des divergences. Sur la première ligne, l’ATT reflète un très fort effet pour les participants au moment de leur entrée qui n’est pas capté par l’ITT, celui-ci capturant un effet tiré par l’ensemble des participants à l’expérimentation, quel que soit leur mois d’entrée. Cette distinction illustre bien l’intérêt des deux approches, tant les effets peuvent différer selon le temps passé dans l’expérimentation par les participants, et selon la maturité de l’expérimentation dans un territoire (qui détermine sa montée en charge, et donc les moyens disponibles par bénéficiaire).
 
 <!-- p. 73 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 72 -->
 
 ### À partir de la deuxième ligne, et si l’on exclut la dernière colonne, le ratio ITT/ATT correspond globalement à la part de participants, ce qui montre bien qu’en l’absence d’effets transitoires sur les participants capturés par l’ATT, la formule théorique explicitée dans la Section 2 s’applique. Dans ce cas, les biais de sélection et les effets de bord se compensent partiellement ou sont d'ampleur limitée.
 
@@ -1639,7 +1542,6 @@ Compliers share 17 % : Nombre de compliers suivis par France Travail traités en
 ### Afin d’apprécier l’efficacité globale de l’expérimentation en matière de retour à l’emploi des bénéficiaires du RSA, cette section propose également une estimation de la création nette d’emplois salariés imputable au dispositif, entendue comme le nombre net de contrats salariés signés depuis sa mise en œuvre. À cette fin, nous comparons, pour différents délais écoulés depuis le début de l’expérimentation dans les territoires et pour plusieurs horizons d’observation, la création d’emplois salariés induite par l’effet en intention de traiter (ITT) à celle résultant des effets de bord.
 
 <!-- p. 74 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 73 -->
 
 ### 3.2.1. Estimations basées sur l’assignement au traitement
 
@@ -1658,7 +1560,6 @@ Compliers share 17 % : Nombre de compliers suivis par France Travail traités en
 ### Cette estimation repose sur les bénéficiaires du RSA éligibles au traitement (c’est-à-dire résidant dans une zone d’expérimentation) (N = 466 236) et sur les bénéficiaires du RSA du groupe de contrôle, issus du panel décrit dans la Section 2.1.
 
 <!-- p. 75 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 74 -->
 
 ### Graphique 3.8 – Effet de résider dans une zone d'expérimentation (ITT) sur la présence en emploi salarié à 6 mois
 
@@ -1673,7 +1574,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification (
 ### 15,8 % dans le groupe de contrôle, ce qui correspond à une hausse de 6 % par rapport à la situation de référence. Les panels (b) à (d) montrent que cette hausse est principalement tirée par l’augmentation de la probabilité d’occuper un emploi durable (de plus de 6 mois, en CDD ou en CDI) : en moyenne, cette probabilité est plus élevée de 0,7 point de pourcentage pour les personnes résidant dans un territoire d’expérimentation par rapport à des personnes résidant dans un territoire de contrôle.
 
 <!-- p. 76 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 75 -->
 
 ### Au-delà de la durabilité de l'emploi (dont les résultats précédents ont montré qu'elle augmentait significativement dans les territoires expérimentaux, avec une hausse de 0,7 pp de la probabilité d'être en contrat salarié de plus de six mois), nous nous intéressons ici à d'autres dimensions de la qualité de l'emploi retrouvé. La qualité de l'emploi ne se prête pas à une mesure unique ; nous retenons donc une approche multidimensionnelle, en mobilisant plusieurs indicateurs complémentaires. Cette mesure demeure cependant partielle, faute de données disponibles sur certaines dimensions pourtant essentielles, telles que les conditions de travail ou la conciliation entre vie professionnelle et vie familiale.
 
@@ -1688,7 +1588,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification (
 ##### 42 Le salaire annuel total redressé, issu des Bases tous salariés (BTS) de l’Insee, est également disponible dans les données, mais nous ne disposons pas d'une profondeur temporelle suffisante pour exploiter cet indicateur.
 
 <!-- p. 77 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 76 -->
 
 ### Graphique 3.9 – Effet de résider dans une zone d'expérimentation (ITT) sur la qualité de l’emploi retrouvé à 6 mois
 
@@ -1711,7 +1610,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification (
 ### L’effet positif sur la présence en emploi salarié paraît principalement porté par l’emploi durable en niveau, un résultat déjà mis en évidence par l’analyse en ITT présentée ci-dessus.
 
 <!-- p. 78 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 77 -->
 
 ### La présence en emploi salarié durable (CDI ou CDD de plus de mois) des bénéficiaires du RSA participant à l’expérimentation augmente de 2,7 points de pourcentage (soit +27 %) un an après leur entrée en expérimentation, par rapport à des bénéficiaires du RSA comparables n’ayant pas participé à l’expérimentation.
 
@@ -1728,7 +1626,6 @@ Source : MiDAS Vague 6.
 ### Le Graphique 3.11 présente les résultats en ATT sur les indicateurs de qualité de l’emploi retrouvé (part des emplois à temps partiel et salaire de base), afin d’apprécier dans quelle mesure les tendances se confirment lorsque l’on restreint l’analyse aux bénéficiaires effectivement traités. Aucun effet n’est observé pour ces deux indicateurs lorsque l’on se concentre sur les participants à l’expérimentation.
 
 <!-- p. 79 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 78 -->
 
 ### Graphique 3.11 – Effet moyen du traitement pour les traités (ATT) sur la qualité de l’emploi retrouvé
 
@@ -1747,7 +1644,6 @@ Source : MiDAS Vague 6.
 ### ITT et ATT sur la probabilité d’être en emploi salarié durable est présentée dans le Tableau A.3 en Annexe 4.4.
 
 <!-- p. 80 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 79 -->
 
 ### Tableau 3.3 - Synthèse des résultats ITT/ATT sur la probabilité d’être en emploi salarié (toutes durées confondues) à différents horizons et selon le nombre de mois depuis l’implémentation sur le territoire
 
@@ -1776,7 +1672,6 @@ Source : MiDAS Vague 6
 ### France Travail reflète le fait que ces bénéficiaires, en parcours professionnel avant la mise en place de l’expérimentation, sont déjà connus de France Travail et sont plus proches de l’emploi que les autres bénéficiaires du RSA.
 
 <!-- p. 81 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 80 -->
 
 ### 2. L'effet ATT sur la probabilité d'être en emploi salarié présente un profil dynamique cohérent entre les cohortes. Premièrement, les bénéficiaires entrés le plus tôt après l'implémentation du dispositif sur leur territoire (cohorte 0-3 mois) bénéficient d'un effet nettement plus fort que les cohortes suivantes, quel que soit l'horizon considéré.
 
@@ -1801,7 +1696,6 @@ Source : MiDAS Vague 6
 ### D’autre part, il augmente avec l’horizon temporel auquel la présence en emploi salarié est observée. Cela peut s’expliquer par le fait que l’effet sur le retour à l’emploi croît dans le temps, à mesure que la durée passée dans l’accompagnement augmente (Tableau 3.3, en colonne).
 
 <!-- p. 82 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 81 -->
 
 ### 4. Le ratio ITT/ATT estimé est relativement proche de la part de participants effectifs.
 
@@ -1822,7 +1716,6 @@ Source : MiDAS Vague 6
 ### RSA en contrat salarié (panel (a)) ou en contrat salarié durable (panel (b)) parmi les bénéficiaires du RSA traités des zones d’expérimentation, parmi les bénéficiaires du RSA non traités, mais éligibles, des zones d’expérimentation et enfin parmi les bénéficiaires du RSA du groupe de contrôle. Les deux panels révèlent des dynamiques similaires. Avant la mise en œuvre de l’expérimentation, les taux d’emploi à 6 mois des bénéficiaires du RSA traités évoluent de façon assez similaire à ceux des bénéficiaires du RSA des zones de contrôle, mais augmentent substantiellement à partir du début de celle-ci, l’expérimentation se traduit donc par un rattrapage du groupe traité, dont le taux d'emploi converge vers celui des autres groupes. À l’inverse, les taux d’emploi à 6 mois des bénéficiaires du RSA non traités des zones d’expérimentation diminuent à partir du début de celle-ci. Si cette baisse est bien moins importante que la hausse observée pour les individus traités, elle suggère toutefois que les individus non traités des territoires d’expérimentation font face à une concurrence accrue pour trouver un emploi.
 
 <!-- p. 83 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 82 -->
 
 ### Graphique 3.12 – Part de bénéficiaires du RSA en contrat salarié à 6 mois, selon le statut de traitement des bénéficiaires du RSA
 
@@ -1835,7 +1728,6 @@ Notes :  Évolution de la part de bénéficiaires du RSA en contrat salarié (pa
 43 La tendance à la hausse du taux d’emploi des bénéficiaires du RSA non traités des zones d’expérimentation avant la mise en œuvre de celle-ci pourrait aussi découler de la définition même de ce groupe : le fait de conditionner la sélection au fait d’être au RSA au moins une fois sur la période d’expérimentation sur-sélectionne avant la mise en place de celle-ci des individus sans doute davantage éloignés de l'emploi (parce qu’ils seront, par construction, encore au RSA plusieurs mois plus tard). Cet effet de sélection s'atténue au fil du temps, car la contrainte d’être observé au RSA pendant l’expérimentation porte sur une période de plus en plus courte.
 
 <!-- p. 84 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 83 -->
 
 ### Au niveau de la zone d’expérimentation - Indemnisables à l’assurance chômage
 
@@ -1852,7 +1744,6 @@ Notes :  Évolution de la part de bénéficiaires du RSA en contrat salarié (pa
 ### 4 % par rapport au groupe de contrôle. Cet effet négatif sur l’emploi est observé en fin de période, lorsque la part de personnes entrées en expérimentation est la plus élevée, c’est-à- dire lorsque les effets de congestion sur le marché du travail sont les plus marqués. Cette baisse de la présence en emploi salarié est principalement tirée par les contrats d'un à six mois (panel (c)) et les contrats durables (panel (d)). Pour ces derniers, la diminution est quantitativement importante bien que statistiquement non significative. Cela est cohérent avec le fait que les bénéficiaires du RSA inclus dans l’expérimentation voient leurs chances d’obtenir un contrat durable augmenter.
 
 <!-- p. 85 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 84 -->
 
 ### Graphique 3.13 – Effet de résider dans une zone d'emploi qui contient une zone
 
@@ -1865,14 +1756,12 @@ Notes :  Évolution de la part de bénéficiaires du RSA en contrat salarié (pa
 Notes : Cette figure présente les coefficients estimés par la spécification 4 sur la probabilité de présence en emploi salarié à 6 mois des bénéficiaires du RSA des zones d’emploi contenant un territoire d’expérimentation. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la première période de mise en œuvre de l’expérimentation dans chaque territoire pilote. Lecture : Parmi les bénéficiaires du RSA qui résident dans la partie de la zone d’emploi complémentaire de la zone d’expérimentation au moment de l’intégration de cette zone dans l’expérimentation, le taux de présence en emploi salarié six mois plus tard n’est pas significativement différent de celui des bénéficiaires du RSA des zones d’emploi de contrôle. Champ : Bénéficiaires du RSA résidant dans la partie des zones d’emploi complémentaire de la zone d’expérimentation. Source : MiDAS Vague 6
 
 <!-- p. 86 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 85 -->
 
 ### Au niveau de la zone d'emploi - Indemnisables à l'assurance chômage
 
 ### Le Graphique 3.14 présente les effets de l’expérimentation sur la présence en emploi salarié à six mois des indemnisables à l’assurance chômage résidant dans les zones d’emploi incluant un territoire d’expérimentation. Les indemnisables à l’assurance chômage voient leurs perspectives d’emploi à 6 mois se réduire très légèrement et temporairement, comme le montre le panel (a) : l’expérimentation a un effet de -0,007 point de pourcentage entre le 6ème et le 8ème mois sur la probabilité d’emploi salarié, pour un effet moyen de -0,004 point de pourcentage. Cela correspond à un taux de présence en emploi salarié à 6 mois 1 % plus faible que celui du groupe de contrôle. Cet effet ne provient pas des contrats de moins d’un mois (b), ni des contrats durables (d). L’effet est ainsi essentiellement porté par les contrats salariés d’une durée de 1 à 6 mois. On trouve pour ce type de contrat un effet négatif allant de -0,004 à -0,007 point de pourcentage entre le 4ème et le 9ème mois d’expérimentation, avec un effet moyen de –0,0025 point de pourcentage, soit 4 % de moins que le groupe de contrôle. Par ailleurs, ces résultats sont soumis à de forts effets saisonniers différenciés entre les territoires d’expérimentation et de contrôle, certainement dus à une surreprésentation des secteurs caractérisés par une activité saisonnière, comme l’hôtellerie et la restauration, dans les territoires de contrôle. Cette saisonnalité nous amène à faire preuve de prudence dans l’interprétation de ces résultats.
 
 <!-- p. 87 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 86 -->
 
 ### Graphique 3.14 – Effet de résider dans une zone d’emploi qui contient une zone
 
@@ -1893,7 +1782,6 @@ Source : MiDAS Vague 6
 ### Le Tableau 3.4 présente ces résultats déclinés selon l'horizon de la variable de résultat (+3, +6 et +9 mois, en lignes) et pour différentes durées depuis l’entrée du territoire dans l’expérimentation (3 mois, 6 mois, 9 mois, en colonne). Cette analyse permet d'évaluer l’impact net de l’expérimentation sur l'emploi salarié en agrégeant deux indicateurs. D'une part, l'ITT estimé au sein des zones d'expérimentation saisit l'effet net local : il combine le gain direct pour les individus entrés dans l’accompagnement rénové et les éventuels effets de bord négatifs subis par les bénéficiaires du RSA non traités résidant dans ces mêmes zones. D'autre part, l'analyse intègre les effets de bord sur les bénéficiaires du RSA non traités résidant dans les zones d'emploi contenant des zones d’expérimentation et résidant hors de ces zones d’expérimentation, illustrant une concurrence accrue pour les opportunités d'emploi locales.
 
 <!-- p. 88 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 87 -->
 
 ### Par exemple, six mois après le lancement de l’expérimentation, la probabilité d'être en emploi à horizon 6 mois augmente de 1 point de pourcentage au sein des zones d’expérimentation.
 
@@ -1914,7 +1802,6 @@ Source : MiDAS Vague 6
 ### Sur l'ensemble des horizons et des délais considérés, on ne peut rejeter l’hypothèse selon laquelle la création nette d’emploi liée à l’expérimentation est nulle. Les effets de bord semblent compenser intégralement les gains observés chez les bénéficiaires du RSA traités dans les zones d’emplois considérées. Ce résultat suggère l’existence d’une concurrence accrue pour les emplois disponibles localement. De plus, ces résultats constituent vraisemblablement une borne inférieure de l'effet de bord total : les externalités négatives, au niveau des zones d’expérimentation et des zones d’emploi, sur d'autres segments de la population, notamment les demandeurs d'emploi indemnisés à l’assurance chômage (voir
 
 <!-- p. 89 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 88 -->
 
 ### Graphique 3.14), ne sont pas intégrées dans ce tableau restreint aux seuls allocataires du RSA.
 
@@ -1941,7 +1828,6 @@ Source : MiDAS Vague 6
 ##### 45 https://dares.travail-emploi.gouv.fr/donnees/poem-tableau-de-bord-des-politiques-de-lemploi
 
 <!-- p. 90 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 89 -->
 
 ### implique nécessairement une réduction du nombre de places disponibles pour les autres publics et/ou une réduction de la durée des contrats proposés.
 
@@ -1988,7 +1874,6 @@ N°9, février 2026.
 ### Le panel (b) montre que résider dans une zone d’expérimentation augmente significativement la probabilité d’occuper un contrat aidé. Cet effet est principalement tiré par les entrées en dispositif d’IAE (panel (c)) : à partir du 7e mois suivant l’entrée du territoire dans l’expérimentation, on observe une hausse significative de la probabilité à 6 mois d’être en dispositif d’IAE pour les bénéficiaires du RSA résidant dans une zone d’expérimentation : +0,15 point de pourcentage en moyenne, ce qui correspond à une augmentation de 11 % par rapport aux individus résidant dans les territoires témoins.
 
 <!-- p. 91 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 90 -->
 
 ### Graphique 3.16 – Effet de résider dans une zone d'expérimentation (ITT) sur la probabilité d’occuper un emploi aidé à 6 mois
 
@@ -2009,7 +1894,6 @@ Source : MiDAS Vague 6
 ### La comparaison des Graphiques 3.8 (panel (d)) et 3.16 (panel (a)) suggère que l'effet positif sur l'emploi en contrat durable (Section 3.2.1) est en partie tiré par l'effet sur les contrats aidés.
 
 <!-- p. 92 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 91 -->
 
 ### L’effet moyen à six mois sur l’année suivant l’entrée des territoires dans l’expérimentation du fait de résider dans une zone d’expérimentation sur les contrats durables, hors contrats aidés, est de 0,6 point de pourcentage, contre 0,7 point de pourcentage pour l’ensemble des contrats durables.
 
@@ -2040,7 +1924,6 @@ Source : MiDAS Vague 6
 ### En revanche, l'effet de l’assignation au traitement sur la durée des CUI (panel (b)) est moins clair. Bien que positifs sur toute la période, les coefficients ne sont pas significativement différents de zéro, ce qui nous empêche d’affirmer avec certitude que la durée moyenne des contrats uniques d’insertion a changé dans les zones d’expérimentation.
 
 <!-- p. 93 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 92 -->
 
 ### Finalement, nous combinons les marges extensive et intensive et étudions l’effet de l’assignation au traitement sur le volume total de contrats aidés, défini comme la somme des durées individuelles en contrats aidés (en mois), les personnes sans contrat aidé au cours d’un mois donné étant bien incluses dans l’estimation mais comptabilisées avec une durée de contrat nulle. Le Graphique 3.18 montre l’effet de résider dans une zone d’emploi incluant un territoire d’expérimentation sur ce volume total de contrats aidés. Le panel (a) présente cet effet pour les contrats d’IAE et le panel (b) pour les contrats uniques d’insertion.
 
@@ -2063,7 +1946,6 @@ Source : MiDAS Vague 6
 ### Les sous-sections suivantes serviront à déterminer si la baisse de la durée des contrats aidés de type IAE affecte prioritairement les bénéficiaires du RSA non traités des zones d’expérimentation, ou si les bénéficiaires du RSA traités se sont eux aussi vu proposer des contrats aidés plus courts afin de limiter les effets de bord sur les autres publics.
 
 <!-- p. 94 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 93 -->
 
 ### 3.3.2. Estimations basées sur la participation au traitement
 
@@ -2082,7 +1964,6 @@ Source : MiDAS Vague 6
 47 L’effet sur l’emploi aidé est principalement porté par les bénéficiaires du RSA résidant dans la zone d’expérimentation de la Réunion. Nous montrons dans l’Annexe 4.3 que l’effet est moins élevé lorsque nous excluons les individus résidant dans cette zone, mais qu’il reste significativement positif.
 
 <!-- p. 95 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 94 -->
 
 ### Graphique 3.19 – Effet moyen du traitement pour les traités (ATT) sur la trajectoire en emploi aidé
 
@@ -2097,7 +1978,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 4
 Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés. Source : MiDAS Vague 6
 
 <!-- p. 96 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 95 -->
 
 ### Tableau 3.5 - Synthèse des résultats ITT/ATT sur la probabilité d’occuper un emploi aidé à différents horizons et selon le nombre de mois depuis l’implémentation sur le territoire
 
@@ -2124,7 +2004,6 @@ Source : MiDAS Vague 6
 ### En effet, France Travail joue un rôle important dans l'accès aux contrats aidés, à la fois comme étant l’un des prescripteurs habilités des contrats uniques d’insertion et comme un vecteur essentiel d'information et d'appui administratif48. En outre, les contraintes budgétaires de ces subventions à l’emploi peuvent limiter l’accès aux contrats aidés pour les dernières cohortes d’entrants.
 
 <!-- p. 97 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 96 -->
 
 ### De plus, l’effet ATT augmente après l’entrée individuelle dans le traitement, puis croît à un rythme plus lent à partir du sixième mois suivant l’entrée (Tableau 3.5). Cette évolution pourrait s’expliquer par un effet progressif et cumulatif de l’expérimentation sur la présence en contrat aidé., les participants restant plus longtemps au RSA du fait même de leur participation à l’expérimentation, comme expliqué en commentaire du Tableau 3.2.
 
@@ -2137,7 +2016,6 @@ Source : MiDAS Vague 6
 48 L’orientation vers l’IAE peut être assurée par d’autres acteurs que les conseillers de France Travail, notamment les travailleurs sociaux des départements. Dans la mesure où nous ne disposons que des données d’accompagnement réalisées par France Travail, il n’est possible d’établir qu’un lien partiel entre la diminution des entretiens menés par ces conseillers et la baisse du nombre de contrats aidés.
 
 <!-- p. 98 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 97 -->
 
 ### 3.3.3. Estimations des effets de bord sur les bénéficiaires du RSA non traités et les demandeurs d’emploi indemnisables à l’assurance chômage sur la trajectoire en contrat aidé
 
@@ -2158,7 +2036,6 @@ Source : MiDAS Vague 6
 ### Ces résultats suggèrent que les bénéficiaires du RSA non traités des zones d’expérimentation ont non seulement vu leurs chances d’obtenir un contrat aidé diminuer, mais aussi que ceux qui en ont un en bénéficient pour des durées plus courtes. Il est important de rappeler que ces résultats ne doivent pas être interprétés sous un angle causal. Ils sont cependant cohérents avec les résultats présentés dans le Tableau 3.5.
 
 <!-- p. 99 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 98 -->
 
 ### Graphique 3.20 – Part de bénéficiaires du RSA en contrat aidé à 6 mois et durée des contrats, selon le statut de traitement des bénéficiaires du RSA
 
@@ -2177,7 +2054,6 @@ Notes :  Évolution de la part de bénéficiaires du RSA en contrat aidé d’IA
 ### Ces éléments suggèrent que la réallocation des contrats aidés évoquée précédemment s’opère principalement à l’échelle de la zone d’expérimentation — donc, a priori, au niveau de l’agence France Travail — plutôt qu’à celle de la zone d’emploi.
 
 <!-- p. 100 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 99 -->
 
 ### Graphique 3.21 – Effet de résider dans une zone d’emploi qui contient une zone
 
@@ -2194,7 +2070,6 @@ Notes :  Cette figure présente les coefficients estimés par la spécification 
 ### Les résultats concernant l’effet de l’expérimentation sur les indemnisables à l’assurance chômage montrent qu’il n’y a pas d’effet sur l’accès aux emplois aidés pour cette population, que l’on considère l’échelle de la zone d’expérimentation (Graphique A.11 de l’Annexe 4.1) ou celle de la zone d’emploi (Graphique A.12 de l’Annexe 4.1). En effet, cette population, plus proche de l’emploi que les bénéficiaires du RSA, n’est pas la cible première des contrats aidés, et ce même avant l’expérimentation. L’effet de compétition entre ces deux populations n’agit pas sur les contrats aidés.
 
 <!-- p. 101 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 100 -->
 
 ### Création nette d’emplois aidés pour les bénéficiaires du RSA
 
@@ -2221,7 +2096,6 @@ Source : MiDAS Vague 6
 ### Par exemple, six mois après le lancement de l’expérimentation, la probabilité d'être en contrat aidé à horizon six mois augmente de 0,3 point de pourcentage au sein des zones d’expérimentation. Cependant, cette progression est contrebalancée par une baisse de 0,02 pp de l'emploi parmi les bénéficiaires du RSA dans le reste des zones d'emploi concernées par l’expérimentation. Si l’on rapporte cela au nombre de zones et à la taille de chacune (voir détails du calcul dans la note de lecture du Tableau 3.6), cela représente environ 109 nouveaux emplois aidés dans les zones d’expérimentation et 34 emplois aidés en moins dans les zones d’emploi concernées, hors zones d’expérimentation.
 
 <!-- p. 102 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 101 -->
 
 ### Sur l'ensemble des horizons et des délais considérés, on ne peut rejeter l’hypothèse
 
@@ -2238,7 +2112,6 @@ Source : MiDAS Vague 6
 ##### 49 Les effets de bord sur les demandeurs d’emploi de la zone d’expérimentation semblent limités, mais on peut envisager des externalités négatives sur d’autres publics comme les jeunes suivis en Mission locale, qui ne sont pas pris en compte dans l’analyse.
 
 <!-- p. 103 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 102 -->
 
 ### 3.4.1. Estimations basées sur l’assignation au traitement
 
@@ -2251,7 +2124,6 @@ Source : MiDAS Vague 6
 ### Le Graphique 3.22 présente les résultats de l’analyse comparant les flux d’entrée du RSA des territoires traités et des territoires de contrôle. Il montre que l’expérimentation n’a pas eu d’effet sur les flux mensuels d’entrée au RSA, les coefficients n'étant pas significativement différents de zéro, ni avant ni après sa mise en place. Nous présentons sur le Graphique A.13 de l‘Annexe 4.2 les résultats de la même estimation sur les flux de sortie du RSA par zone d’emploi. Pour les flux de sortie du RSA nous revenons aux estimations au niveau individuel à partir de la spécification (2) qui permet d’avoir des estimations plus précises.
 
 <!-- p. 104 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 103 -->
 
 ### Graphique 3.22 – Flux mensuel d’entrants au RSA à un mois donné
 
@@ -2262,7 +2134,6 @@ Lecture : 3 mois après leur entrée dans l’expérimentation, les zones d’em
 ### Les résultats du panel (b) mettent toutefois en évidence un effet positif de l'expérimentation sur la sortie du RSA hors emploi salarié (quoique transitoire), dont la nature exacte reste difficile à établir (il peut s'agir notamment de créations d'entreprise, ou d’une hausse des revenus du conjoint dans le cas des couples). En tout état de cause, rien n'indique que l'expérimentation ait conduit à une augmentation des situations de personnes perdues de vue du service public de l'emploi : le panel (d) montre que la probabilité d’être non- bénéficiaire du RSA, de ne pas être en emploi salarié et pas accompagné par France Travail reste comparable pour les bénéficiaires du RSA résidant dans des zones traitées et non- traitées ; au contraire, cet effet suggère des trajectoires de sortie actives.
 
 <!-- p. 105 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 104 -->
 
 ### Graphique 3.23 – Effet de résider dans une zone d'expérimentation (ITT) sur la trajectoire au RSA ou à France Travail à 6 mois
 
@@ -2279,7 +2150,6 @@ Source : MiDAS Vague 6
 50  Il aurait été intéressant d'étudier l'effet de l'expérimentation sur le revenu total des bénéficiaires afin d'avoir une perspective économique plus globale de l'effet de l'expérimentation. Cette analyse est cependant difficile à mettre en œuvre car nous ne disposons pas de l'ensemble des sources pouvant constituer le revenu total (revenus non salariaux, pensions alimentaires, prestations familiales, etc.). Par ailleurs, l'agrégation des différents revenus composant le revenu total est complexe et nécessite des hypothèses sur l'individualisation des ressources en fonction de la situation conjugale de l'individu. Certaines composantes du revenu total sont en effet appréciées au niveau du foyer social (comme le RSA) tandis que d'autres (salaires, ARE, ASS) sont individualisés.
 
 <!-- p. 106 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 105 -->
 
 ### référence de 84 € correspondant au salaire de base mensuel moyen dans le groupe de contrôle (y compris absence de salaire), soit une hausse d’environ 5 %.
 
@@ -2296,7 +2166,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 ### RSA à destination du foyer social du bénéficiaire à six mois. On observe une diminution de 7,3 euros en moyenne sur la période, soit une baisse de 1,7 % par rapport à la situation de référence. Cet effet peut s’expliquer, ici aussi, par un taux de sortie du RSA plus important dans le groupe assigné au traitement que dans le groupe de contrôle. Les effets sur les montants d’ARE (panel (c)) et d’ASS (panel (d)), négligeables, sont approfondis dans l’analyse de l’effet de la participation au traitement.
 
 <!-- p. 107 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 106 -->
 
 ### 3.4.2. Estimations basées sur la participation au traitement
 
@@ -2307,7 +2176,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 ##### 51 David Card, Jochen Kluve, and Andrea Weber. What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations. Journal of the European Economic Association, 16(3) :894931, 2018. URL https://ideas.repec.org/a/oup/jeurec/v16y2018i3p894-931..html.
 
 <!-- p. 108 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 107 -->
 
 ### Graphique 3.25 – Effet d’entrer dans l’expérimentation (ATT) sur le salaire mensuel et les prestations sociales
 
@@ -2318,7 +2186,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 Notes : Cette figure présente les coefficients estimés par la spécification 3 sur les montants perçus des bénéficiaires du RSA en expérimentation. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la première période de mise en œuvre de l’expérimentation dans chaque territoire pilote. Lecture : Les participants à l’expérimentation, 6 mois après leur entrée dans l’expérimentation voient leur salaire de base moyen augmenter de 12,5€. Champ : Entrants en expérimentation Source : MiDAS Vague 6
 
 <!-- p. 109 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 108 -->
 
 ### 3.4.3. Estimations de l’effet de l’expérimentation sur les revenus observables
 
@@ -2333,7 +2200,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 ### L’effet de l’expérimentation sur les revenus observables perçus par les bénéficiaires du RSA résidant en zone d’expérimentation n’est pas significatif sur la période (panel (a)). Cependant, l’effet sur les participants à l’expérimentation est significativement positif, avec une hausse moyenne de 21 € par mois de revenus, soit +2,5 % (panel (b)). L’effet moyen sur ce cumul de revenus apparait légèrement supérieur à l’effet sur le salaire de base, alors même que l’effet sur le montant du RSA est négatif à partir du 6ème mois. Cette dynamique s’explique notamment par le rôle de la prime d’activité, qui agit comme un mécanisme d’intéressement à la reprise d’emploi.
 
 <!-- p. 110 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 109 -->
 
 # 4. Hétérogénéité de l’effet moyen de la participation à l’expérimentation (ATT) par territoire et par profil de bénéficiaires
 
@@ -2348,7 +2214,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 ### Par ailleurs, ces estimations reposent exclusivement sur les bénéficiaires du RSA entrés dans le traitement et leurs contrôles appariés (ATT). Elles sont donc susceptibles d’être affectées par des effets de sélection : les différences observées entre sous-groupes peuvent en partie refléter des différences dans la probabilité d’entrer dans le traitement, et non uniquement des différences d’effet causal. Ces résultats doivent, à ce titre, être interprétés avec prudence.
 
 <!-- p. 111 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 110 -->
 
 ## 4.1. Hétérogénéité de l’ATT selon les territoires
 
@@ -2383,7 +2248,6 @@ L’effet diminue ensuite au fil de l’accompagnement dans tous les territoires
 ##### spécification en ATT avec interaction du traitement avec chaque territoire d’expérimentation.
 
 <!-- p. 112 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 111 -->
 
 ### les territoires est similaire avant et après l'expérimentation, ce qui suggère des choix relativement homogènes d’un territoire à l’autre.
 
@@ -2402,7 +2266,6 @@ Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne
 Lecture : Au mois d'entrée dans l'expérimentation, le nombre d’entretiens pour les participants, par rapport à leurs homologues du groupe de contrôle, est supérieur de +0,25 à +1 entretien selon les zones d’expérimentation. Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés, accompagnés par France Travail. Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 113 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 112 -->
 
 ### 4.1.2. Hétérogénéité des effets sur l’emploi
 
@@ -2411,7 +2274,6 @@ Lecture : Au mois d'entrée dans l'expérimentation, le nombre d’entretiens po
 ### RSA comparables non participants. Il montre que l’effet de la participation à l’expérimentation sur l’emploi salarié varie d’un territoire à l’autre (panel a). Dans les territoires où l’effet sur l’emploi salarié est significatif et positif, celui-ci est essentiellement porté par une hausse de l’accès à l’emploi durable (CDI ou CDD d’au moins six mois), cet effet étant également de large ampleur (panel d). La plus grande variabilité des effets territoriaux sur l’emploi salarié que sur l’accompagnement est cohérente avec le fait que les conséquences de l’accompagnement rénové en termes de présence en emploi ne dépendent pas uniquement des actions d’accompagnement menées par France Travail, mais également de facteurs inobservés dans le cadre de cette évaluation, tels que l’accompagnement déployé par les conseils départementaux ou les synergies entre opérateurs (collaborations, échanges d’informations, etc.). Il est important de noter que ces résultats doivent être interprétés avec précaution, non seulement parce que l'hypothèse de tendances parallèles ne semble pas vérifiée dans tous les territoires, mais aussi en raison d'un bruit statistique plus important dans l'analyse de l'hétérogénéité.
 
 <!-- p. 114 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 113 -->
 
 ### Graphique 4.2 – Effet moyen du traitement pour les traités (ATT) sur la trajectoire en emploi salarié des bénéficiaires du RSA, selon les territoires d’expérimentation
 
@@ -2428,7 +2290,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ### Dans la plupart des territoires pour lesquels la probabilité de retour à l’emploi augmente significativement, cet effet positif de la participation à l’expérimentation est essentiellement porté par une hausse significative de l’emploi aidé, dont l’ampleur, comme pour l’insertion en emploi durable, varie fortement d’un territoire à l’autre (panel b). En particulier, le territoire qui se distingue dans le panel (c) par un fort effet sur l’IAE n’est pas le même que celui qui se distingue dans le panel (d) par un très net effet sur les contrats CUI-CIE-PEC. Ces résultats révèlent ainsi une forte hétérogénéité des trajectoires en emploi salarié aidé53 entre les 18 territoires pilotes.
 
 <!-- p. 115 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 114 -->
 
 ### Graphique 4.3 – Effet moyen du traitement pour les traités (ATT) sur la trajectoire en emploi aidé des bénéficiaires du RSA, selon le territoire d’expérimentation
 
@@ -2445,7 +2306,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ##### 53 Un territoire se distingue des autres dans le panel d ; les pratiques d’orientation en CUI-CIE-PEC étant initialement très différentes des autres. Nous montrons en annexe 4.3 qu’en excluant ce territoire de l’analyse principale, l’effet moyen est moins élevé mais reste significatif.
 
 <!-- p. 116 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 115 -->
 
 ## 4.2. Hétérogénéité de l’ATT selon le mois d’entrée en accompagnement par rapport au mois de déploiement de la zone d’expérimentation
 
@@ -2454,7 +2314,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ### Le Graphique 4.4 présente l’effet du traitement sur le nombre d’entretiens des bénéficiaires du RSA avec France Travail, selon leur cohorte d’entrée dans le dispositif. Toutes les cohortes connaissent un fort effet dès le premier mois, correspondant à l’entretien d’orientation, mais celui-ci est plus marqué pour les premières cohortes que pour les suivantes. Cette différence se maintient dans le temps : l’impact du dispositif pour la première cohorte d’entrants est nettement supérieur à celui observé pour les cohortes ultérieures. Ces écarts peuvent s’expliquer à la fois par des différences de caractéristiques des bénéficiaires du RSA entrant en premier dans le dispositif — France Travail ayant rappelé en priorité des individus déjà proches du marché du travail —, et par un possible essoufflement des capacités d’accompagnement à mesure de la montée en charge du dispositif. Le graphique montre également que l’hypothèse des tendances parallèles est plus fragile pour les premières cohortes d’entrants, ce qui suggère que celles-ci ont, en moyenne, davantage d’entretiens avec France Travail avant le début de l’expérimentation.
 
 <!-- p. 117 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 116 -->
 
 ### Graphique 4.4 – Effet moyen du traitement pour les traités (ATT) sur le nombre d’entretiens avec un conseiller FT des bénéficiaires du RSA accompagnés par France Travail, par cohorte d’entrants
 
@@ -2469,7 +2328,6 @@ Lecture : Au mois d’entrée dans l'expérimentation, le nombre d’entretiens 
 ### Enfin, le Graphique 4.6 présente l’effet du traitement sur la probabilité d’être en contrat aidé selon la cohorte d’entrée. Il montre que l’effet du dispositif sur la probabilité d’être en IAE ne varie pas significativement selon la cohorte (panel a). En revanche, l’effet sur la probabilité d’occuper un CUI-CIE-PEC est principalement porté par la cohorte des premiers entrants. Ce résultat est cohérent avec le fait que ces derniers sont plus proches du marché du travail. En effet, les CUI-CIE-PEC ciblent des publics relativement proches de l’emploi, contrairement aux dispositifs de l’IAE, qui relèvent d’un système d’insertion renforcé reposant sur des structures spécialisées et un accompagnement plus intensif. L’effet plus marqué sur la présence en contrats aidés chez les premiers entrants peut également s’expliquer par leur entrée plus précoce dans le dispositif, à un moment où l’enveloppe dédiée aux contrats aidés est encore largement disponible, contrairement aux périodes ultérieures où elle devient plus contrainte.
 
 <!-- p. 118 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 117 -->
 
 ### Graphique 4.5 – Effet moyen du traitement pour les traités (ATT) sur la trajectoire en emploi salarié, par cohorte d’entrants
 
@@ -2484,7 +2342,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 Notes : Cette figure présente les coefficients estimés par la spécification 3 sur la probabilité de retour à l’emploi aidé des bénéficiaires du RSA traités des zones d’expérimentation, selon la date d’entrée en parcours. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la période d’entrée dans l’expérimentation de chaque bénéficiaire du RSA traité. Lecture : Cinq mois après l’entrée dans l'expérimentation, la probabilité d’occuper un emploi aidé type CUI-CIE ou PEC pour les participants entrés entre 0 et 3 mois après le lancement de l’expérimentation sur leur territoire est supérieure de +2 pp par rapport à leurs homologues du groupe de contrôle. Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés. Source : MiDAS Vague 6
 
 <!-- p. 119 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 118 -->
 
 ## 4.3. Hétérogénéité de l’ATT selon la modalité d’accompagnement à France Travail pré-expérimentation
 
@@ -2501,7 +2358,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 ### Le Graphique 4.7 présente l’effet moyen du traitement sur les pratiques d’accompagnement des bénéficiaires du RSA suivis par France Travail. Les résultats sont ventilés selon la modalité d’accompagnement à France Travail pré-expérimentation, utilisée ici comme indicateur de la proximité au marché du travail et du niveau d’autonomie dans la recherche d’emploi. Les modalités d‘accompagnement considérées sont présentées de la moins intensive à la plus intensive (suivi, guidé, renforcé, global).
 
 <!-- p. 120 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 119 -->
 
 ### Graphique 4.7 – Effet moyen du traitement pour les traités (ATT) sur les pratiques
 
@@ -2520,7 +2376,6 @@ Lecture : Au mois d’entrée dans l'expérimentation, le nombre d’entretiens 
 Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 121 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 120 -->
 
 ### Au mois d’entrée dans l’expérimentation, l’effet sur le nombre d’entretiens est relativement homogène entre les groupes, et varie de + 1,1 entretien pour les personnes auparavant accompagnées en modalité « suivi », à + 0,6 entretien pour les personnes auparavant en modalité « global » (panel a). Ce plus faible effet observé au premier mois pour les personnes auparavant en « global » par rapport aux autres modalités d’accompagnement est statistiquement significatif. Dans les mois suivants, cet effet décroît au même rythme pour l’ensemble des groupes, et le groupe « global » ne se distingue plus significativement des autres modalités d’accompagnement. L’entrée en expérimentation ne s’est donc pas traduite par une augmentation du nombre d’entretiens nettement plus marquée pour les personnes initialement accompagnées dans de grands portefeuilles (modalités « suivi » ou « guidé ») que pour celles dans des portefeuilles de taille limitée (« renforcé » ou « global »). L’effet de la participation à l’expérimentation est rarement significatif sur les autres pratiques d’accompagnement, quel que soit la modalité d’accompagnement à France Travail pré- expérimentation.
 
@@ -2533,7 +2388,6 @@ Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 ### (Graphique 4.8 panel c).
 
 <!-- p. 122 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 121 -->
 
 ### Graphique 4.8 – Effet moyen du traitement pour les traités (ATT) sur la trajectoire en emploi salarié selon la modalité d’accompagnement pré-expérimentation
 
@@ -2546,7 +2400,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité d’être en emploi salarié pour les participants précédemment accompagnés par France Travail en modalité « suivi » est supérieure de +2 pp par rapport à leurs homologues du groupe de contrôle. Cet effet n’est pas significativement différent de 0. Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés. Source : MiDAS Vague 6.
 
 <!-- p. 123 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 122 -->
 
 ### Graphique 4.9 – Effet moyen du traitement pour les traités (ATT) sur la trajectoire en emploi aidé selon la modalité d’accompagnement pré-expérimentation
 
@@ -2557,7 +2410,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 Notes : Cette figure présente les coefficients estimés par la spécification 3 sur la probabilité de retour à l’emploi aidé des bénéficiaires du RSA traités des zones d’expérimentation, selon les modalités d’accompagnement pré-expérimentation. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la période d’entrée dans l’expérimentation de chaque bénéficiaire du RSA traité. Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité d’être en emploi salarié durable hors contrats aidés pour les participants précédemment accompagnés par France Travail en modalité « suivi » est supérieure de +2 pp par rapport à leurs homologues du groupe de contrôle. Cet effet n’est pas significativement différent de 0. Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés. Source : MiDAS Vague 6.
 
 <!-- p. 124 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 123 -->
 
 ## 4.4. Hétérogénéité de l’ATT selon l’âge
 
@@ -2580,7 +2432,6 @@ Lecture : Au mois d’entrée dans l'expérimentation, le nombre d’entretiens 
 Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 125 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 124 -->
 
 ### Le Graphique 4.11 décline, selon la classe d’âge, les résultats d’estimation de la spécification 3 sur la trajectoire en emploi salarié de l’ensemble des entrants dans l’expérimentation par rapport à des bénéficiaires du RSA comparables non participants. Il montre que l’effet de la participation à l’expérimentation est plus marqué pour les bénéficiaires du RSA âgés de 40 à
 
@@ -2595,7 +2446,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 ##### 54 Les moins de 25 ans, qui ne peuvent bénéficier du RSA que selon des conditions particulières (RSA jeune, parents de jeunes enfants) sont exclus de cette analyse.
 
 <!-- p. 126 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 125 -->
 
 ### Le Graphique 4.12 se concentre ensuite sur l’effet du traitement sur la présence en emploi aidé, selon l’âge du bénéficiaire. Il montre que l’effet différencié du traitement sur l’emploi salarié durable selon l’âge est tiré par la présence en emploi aidé (+1,6 pp pour les 25-39 ans ;
 
@@ -2612,7 +2462,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité d’être en emploi salarié durable hors contrats aidés pour les participants âgés de 25 à 39 ans est supérieure de +0,6 pp par rapport à leurs homologues du groupe de contrôle. Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés. Source : MiDAS Vague 6
 
 <!-- p. 127 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 126 -->
 
 ## 4.5. Hétérogénéité de l’ATT selon le genre
 
@@ -2633,14 +2482,12 @@ RSA traités des zones d’expérimentation et accompagnés par France Travail, 
 Lecture : Au mois d’entrée dans l'expérimentation, le nombre d’entretiens pour les hommes participants est supérieur de +0,9 entretien par rapport à leurs homologues du groupe de contrôle. Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés, accompagnés par France Travail. Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 128 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 127 -->
 
 ### Les Graphiques 4.14 et 4.15 déclinent, selon le genre, les résultats d’estimation de la spécification 3 sur la trajectoire en emploi salarié de l’ensemble des entrants dans l’expérimentation par rapport à des bénéficiaires du RSA comparables non participants. Les résultats suggèrent un effet moyen de l’expérimentation sur l’emploi plus favorable aux hommes qu’aux femmes : un an après leur entrée dans l’expérimentation, la probabilité d’être en contrat salarié augmente de +5 pp pour les hommes, contre +2,5 pp pour les femmes (Graphique 4.14 panel a). Cet écart significatif s’explique principalement par un effet différencié sur l’insertion en emploi aidé (+3 pp pour les hommes, contre +1 pp pour les femmes ; Graphique 4.15 panel b), essentiellement porté par l’IAE (+2 pp pour les hommes, contre +0,5 pp ; Graphique 4.15 panel c). Seuls les hommes bénéficient d’un effet positif sur l’emploi durable dès les premiers mois suivant l’entrée dans l’expérimentation, mais l’écart avec les femmes s’estompe toutefois à l’horizon 12 mois (Graphique 4.14 panel d). Il convient également d'être prudent dans l'interprétation de ces résultats, car les femmes et les hommes peuvent différer selon d'autres dimensions que leur seul genre (par exemple, dans leur répartition dans les différents parcours d'accompagnement, en raison d'une proximité différente avec le marché du travail, ou dans leur situation familiale, les mères de familles monoparentales étant surreprésentées parmi les bénéficiaires du RSA55). Les différences d'effets soulignées ici pourraient donc en réalité refléter d'autres différences que celles liées au genre.
 
 ##### 55 Minima sociaux et prestations de solidarité, Drees, 2025.
 
 <!-- p. 129 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 128 -->
 
 ### Graphique 4.14 – Effet moyen du traitement pour les traités (ATT) sur la trajectoire en emploi salarié selon le genre (a) En contrat salarié (toutes durées) (b) En contrat salarié de - 1 mois
 
@@ -2649,7 +2496,6 @@ Lecture : Au mois d’entrée dans l'expérimentation, le nombre d’entretiens 
 Notes : Cette figure présente les coefficients estimés par la spécification 3 sur la probabilité de retour à l’emploi des bénéficiaires du RSA traités des zones d’expérimentation, en fonction du genre. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la période d’entrée dans l’expérimentation de chaque bénéficiaire du RSA traité. Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité d’être en emploi salarié pour les hommes participants est supérieure de +5 pp par rapport à leurs homologues du groupe de contrôle. Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés. Source : MiDAS Vague 6
 
 <!-- p. 130 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 129 -->
 
 ### Graphique 4.15 – Effet moyen du traitement pour les traités (ATT) sur la trajectoire en emploi aidé selon le genre
 
@@ -2662,7 +2508,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 3
 Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité d’être en emploi salarié durable hors contrats aidés pour les hommes participants est supérieure de +1 pp par rapport à leurs homologues du groupe de contrôle. Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés. Source : MiDAS Vague 6
 
 <!-- p. 131 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 130 -->
 
 # Conclusion : évaluer l’expérimentation dans la perspective de sa généralisation
 
@@ -2683,7 +2528,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ### Deuxièmement, l’expérimentation a amélioré les trajectoires en emploi des bénéficiaires effectivement entrés dans le dispositif, mais ces effets sont hétérogènes, plus marqués pour les premières cohortes et largement tirés par les contrats aidés.
 
 <!-- p. 132 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 131 -->
 
 - Les résultats sur les trajectoires professionnelles indiquent une augmentation en moyenne sur la première année de l’expérimentation de 6 % du taux de présence en emploi salarié à horizon six mois pour les bénéficiaires du RSA des territoires d’expérimentation, par rapport aux territoires de contrôle. Cette hausse est principalement tirée par des contrats durables (CDI ou CDD de plus de six mois). Elle est portée par les bénéficiaires du RSA effectivement entrés dans le dispositif, pour lesquels la présence en emploi (durable ou non) augmente de 24 % six mois après leur entrée, et de 25 % un an après leur entrée (+3,6 points de taux d’emploi salarié), par rapport à des bénéficiaires du RSA comparables qui n’ont pas participé à l’expérimentation.
 
@@ -2700,7 +2544,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ### L’expérimentation a cependant eu des effets négatifs très limités sur le retour à l’emploi à court terme de cette population. Les bénéficiaires du RSA résidant hors des zones d’expérimentation mais dans les mêmes zones d’emploi voient quant à eux leurs perspectives d’emploi se dégrader légèrement. Ce résultat est cohérent avec l’existence d’une concurrence accrue pour les emplois disponibles localement (y compris emplois aidés). Les estimations de création nette d’emplois suggèrent ainsi que les gains observés dans les zones d’expérimentation peuvent être compensés par des pertes dans le reste des zones d’emploi concernées. À l’horizon observé, on ne peut donc pas exclure que l’effet net de l’expérimentation sur l’emploi des bénéficiaires du
 
 <!-- p. 133 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 132 -->
 
 ### RSA soit nul.
 
@@ -2717,7 +2560,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ### si l'accompagnement renforcé ne peut, à moyens constants, bénéficier qu'à une partie des bénéficiaires du RSA, la question de savoir lesquels cibler — et selon quels critères — devient un enjeu central de conception du dispositif.
 
 <!-- p. 134 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 133 -->
 
 ### Le rôle des contrats aidés invite également à nuancer l’interprétation des effets sur l’emploi.
 
@@ -2736,7 +2578,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ##### 57 Voir par exemple Benoteau (2015), Rémy et Calavrezo (2018), Borel et Pichavant (2021), Dubost et Farges (2021). Euzénat (2023) estime les effets d’aubaine des contrats aidés par une approche Bartik par variables instrumentales.
 
 <!-- p. 135 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 134 -->
 
 ### est que les conditions de l’expérimentation diffèrent de celles de sa généralisation.
 
@@ -2751,7 +2592,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 59 La loi de finances initiale pour 2025 maintenait les effectifs de conseillers, mais augmentait les financements de France Travail. Pour 2026, le projet de loi de finances prévoit une baisse des subventions allouées à France Travail et une réduction de son plafond d’effectifs à hauteur de 515 ETPT. L’État engage 170 M€ en 2025 puis 120 M€ en 2026 au titre de la contractualisation insertion-emploi avec les conseils départementaux pour l’accompagnement des bénéficiaires du RSA.
 
 <!-- p. 136 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 135 -->
 
 ### candidats et employeurs et inciter les entreprises à créer davantage de postes. De tels mécanismes ne peuvent être identifiés dans le cadre de cette évaluation, du fait d’un horizon temporel borné par la généralisation de l’accompagnement rénové à compter du 1er janvier
 
@@ -2768,7 +2608,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ### Certaines dimensions importantes de l’expérimentation n’ont cependant pas pu être explorées, faute de données adéquates. Premièrement, l’accompagnement intensif dispensé par France Travail aurait pu être mesuré plus précisément sous réserve de disposer d’informations permettant le suivi statistique des demandeurs d’emploi au sein des portefeuilles. Deuxièmement, les actions d’accompagnement dispensées par les conseils départementaux n’ont pas pu faire l’objet d’une évaluation, en l’absence d’informations centralisées à l’échelle nationale sur la période concernée. Cette limite est d'autant plus importante qu'une partie des bénéficiaires du RSA n'étaient pas inscrits à France Travail au moment de leur entrée dans l'expérimentation, et relevaient donc principalement du suivi assuré par les conseils départementaux. Or, l'expérimentation visait précisément à renforcer la coordination entre ces deux opérateurs. Faute de données sur les pratiques des conseils départementaux, il n’est pas possible de déterminer dans quelle mesure cette coordination s'est effectivement traduite par une intensification de leur suivi — et donc d'évaluer l'expérimentation dans toutes ses dimensions, ni quel en aurait été l'effet sur les trajectoires professionnelles de ces publics. À cet égard, la base de données de remontées individuelles sur l’insertion (RI-Insertion) en cours d’élaboration par la Drees, portant sur l’orientation, l’accompagnement et l’insertion des bénéficiaires du RSA, constitue une initiative prometteuse pour les évaluations futures.
 
 <!-- p. 137 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 136 -->
 
 ### Au-delà de ces prolongements, l'enseignement le plus structurant de cette évaluation est peut- être d'ordre programmatique : il plaide pour la poursuite et le renouvellement de la démarche expérimentale elle-même. D’une part, l'expérimentation évaluée ici a été conduite à moyens constants, ce qui a contraint l'intensité effective de l'accompagnement et, partant, la possibilité d'observer des effets substantiels sur l'emploi. D’autre part, cette expérimentation a été conçue en dehors du cadre des expériences aléatoires contrôlées, sans définition ex-ante d’un contrefactuel ni contrôle des composantes de l’accompagnement à évaluer. Pour ces raisons, certaines analyses n’ont pas pu être menées, comme l’identification des actions d’accompagnement ayant favorisé le retour à l’emploi.
 
@@ -2777,7 +2616,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ### RSA. L'enjeu n'est donc pas seulement d'améliorer à la marge les outils d'évaluations disponibles, mais de se donner les conditions d'une évaluation ambitieuse d'une politique d'accompagnement ambitieuse.
 
 <!-- p. 138 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 137 -->
 
 # Références
 
@@ -2820,7 +2658,6 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 ### Cheung, M., Egebark, J., Forslund, A., Laun, L., Rödin, M., & Vikström, J. (2023). Does Job Search Assistance Reduce Unemployment? Evidence on Displacement Effects and Mechanisms. Journal of Labor Economics.
 
 <!-- p. 139 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 138 -->
 
 ### Crépon, B., Duflo, E., Gurgan, M., Rathelot, R., & Zamora, P. (2013). Do Labor Market Policies have Displacement Effects ? Evidence from a Clustered Randomized Experiment. The Quaterly Journal of Economics.
 
@@ -2857,7 +2694,6 @@ Kwon, S., & Roth, J. (2024). Testing Mechanisms. Récupéré sur https
 ### Lalive, R., Landais, C., & Zweimüller, J. (2015). Market externalities of large unemployment insurance extension programs. American Economic Review, 3564–96.
 
 <!-- p. 140 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 139 -->
 
 ### Le Barbanchon, T., Schmieder, J. F., & Weber, A. (2024). Job Search, Unemployment Insurance, and Active Labor Market Policies. National Bureau of Economic Research. Working Paper No. 32720.
 
@@ -2888,7 +2724,6 @@ Kwon, S., & Roth, J. (2024). Testing Mechanisms. Récupéré sur https
 ### Journal of Applied Psychology, 674 - 713.
 
 <!-- p. 141 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 140 -->
 
 # Annexes
 
@@ -2915,7 +2750,6 @@ Kwon, S., & Roth, J. (2024). Testing Mechanisms. Récupéré sur https
 ##### 63 Ces cas concernent 2,3 % des bénéficiaires du RSA traités entre mars 2023 et juin 2024.
 
 <!-- p. 142 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 141 -->
 
 ### fonction de leur département de résidence à leur mois d’entrée dans l’expérimentation64.
 
@@ -2934,16 +2768,13 @@ Kwon, S., & Roth, J. (2024). Testing Mechanisms. Récupéré sur https
 65 Pour les bénéficiaires du RSA effectivement entrés dans le traitement mais dont ni la géolocalisation, ni le département de résidence renseigné par la CAF ne correspondent à un territoire d’expérimentation, on ne les assigne pas à une zone d’expérimentation, cependant on définit arbitrairement leur département de résidence à l’Aisne (02) afin de pouvoir estimer un effet fixe département pour ces individus.
 
 <!-- p. 143 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 142 -->
 
 ## Annexe 2 : statistiques descriptives complémentaires
 
 ### Tableau A.1 — Déterminants de l'entrée dans l'expérimentation : comparaison des cohortes d’entrants précoces et plus tardives aux bénéficiaires non traités aux mêmes mois.
 
-#### Variable dépendante : probabilité d'entrer en traitement à un mois donné
-
 <!-- tableau id=p143-t148 pages=143 -->
-Variable dépendante : probabilité d'entrer en traitement à un mois donné
+- **Titre** : Variable dépendante : probabilité d'entrer en traitement à un mois donné
 
 | Variable › Âge (en années) › Homme › Personne seule | Panel (a) : mars 2023 à juin 2023 › Modèle (1) › -0.0002*** (0.0000) › 0.0029 (0.0017) › 0.0080*** (0.0022) | Panel (a) : mars 2023 à juin 2023 › Modèle (2) › 0.0002* (0.0001) › -0.0009 (0.0015) › 0.0005 (0.0018) | Panel (b) : mars 2024 à juin 2024 › Modèle (1) › 0.0001 (0.0001) › -0.0013 (0.0019) › 0.0070** (0.0024) | Panel (b) : mars 2024 à juin 2024 › Modèle (2) › 0.0003*** (0.0001) › -0.0039* (0.0019) › -0.0008 (0.0023) |
 | --- | --- | --- | --- | --- |
@@ -2958,11 +2789,10 @@ Variable dépendante : probabilité d'entrer en traitement à un mois donné
 | R² | 0.151 | 0.211 | 0.065 | 0.082 |
 | R² ajusté | 0.145 | 0.204 | 0.061 | 0.079 |
 | RMSE | 0.17 | 0.17 | 0.24 | 0.24 |
+
+- **Champ** : Bénéficiaires du RSA résidant dans une zone d’expérimentation entre mars 2023 et juin 2023 (panel a), et entre mars 2024 et juin 2024, hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
+- **Note** : Ce tableau rapporte les effets marginaux moyens issus d'une estimation logit de la probabilité d'entrer dans l'expérimentation à un mois donné. Le groupe de référence pour chaque mois est constitué des bénéficiaires du RSA de la même zone et au même mois n'ayant jamais intégré l’expérimentation. Les erreurs-types indiquées entre parenthèses sont clusterisées au niveau individuel.
 <!-- /tableau -->
-
-Champ : Bénéficiaires du RSA résidant dans une zone d’expérimentation entre mars 2023 et juin 2023 (panel a), et entre mars 2024 et juin 2024, hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
-
-Note : Ce tableau rapporte les effets marginaux moyens issus d'une estimation logit de la probabilité d'entrer dans l'expérimentation à un mois donné. Le groupe de référence pour chaque mois est constitué des bénéficiaires du RSA de la même zone et au même mois n'ayant jamais intégré l’expérimentation. Les erreurs-types indiquées entre parenthèses sont clusterisées au niveau individuel.
 
 Significativité des coefficients : *** p<0.01, ** p<0.05, * p<0.1. Effets fixes zone × mois inclus dans tous les modèles. Le panel (a) compare le profil des premières cohortes d’entrants (mars-juin 2023) aux bénéficiaires du RSA aux mêmes mois. Le panel (b) compare le profil des cohortes d’entrants plus tardives (mars-juin 2024) aux bénéficiaires du RSA aux mêmes mois. Le modèle (1) inclut uniquement les variables de contrôle socio-démographiques. Le modèle (2) inclut l’ensemble des variables de contrôle.
 
@@ -2971,7 +2801,6 @@ Lecture : Ce tableau permet d'identifier si les variables expliquant l'entrée d
 Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 
 <!-- p. 144 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 143 -->
 
 ## Annexe 3 : stratégie de matching pour les estimations ATT
 
@@ -3006,16 +2835,13 @@ Source : MiDAS Vague 6. Données d’accompagnement de France Travail.
 ### À l’inverse, le matching par distance de Mahalanobis repose de manière équilibrée sur l’ensemble des caractéristiques observées incluses, en intégrant simultanément chaque variable dans le calcul de la distance. Il évite ainsi qu’une seule variable très prédictive, comme le lieu de résidence, ne domine entièrement l’appariement au détriment des autres dimensions individuelles pertinentes.
 
 <!-- p. 145 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 144 -->
 
 ### Annexe 3.2 : Statistiques descriptives post-matching
 
 ### Tableau A.2 – Tests de balancing
 
-#### Variable dépendante : probabilité d'entrer en traitement à un mois donné
-
 <!-- tableau id=p145-t155 pages=145 -->
-Variable dépendante : probabilité d'entrer en traitement à un mois donné
+- **Titre** : Variable dépendante : probabilité d'entrer en traitement à un mois donné
 
 | Variable Traités | Variable Traités | Variable Traités |
 | --- | --- | --- |
@@ -3025,7 +2851,6 @@ Variable dépendante : probabilité d'entrer en traitement à un mois donné
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 145 -->
 
 <!-- tableau id=p146-t072 pages=146 -->
 | Montant d’allocation adulte handicapé perçu (euros) › Suivi par France Travail › Caractéristiques territoriales | Mois m−1 › Mois m−12 Mois m−9 Mois m−6 Mois m−3 Mois m−1 › Part d'inscrits à France Travail le mois précédent (%) Part en suivi intensif à France Travail le mois précédent (%) › Densité de population (hab/km²) Taux de chômage (%) Part de diplômés BAC ou plus (%) | 0.000057 (0.000032) › -0.000034 (0.000067) -0.000018 (0.000073) -0.000001 (0.000057) 0.000012 (0.000050) 0.000008 (0.000036) › 0.000700 (0.004851) -0.000224 (0.005434) › 0.000165*** (0.000004) -0.008005*** (0.000682) -0.049386*** (0.002361) |
@@ -3034,14 +2859,12 @@ Variable dépendante : probabilité d'entrer en traitement à un mois donné
 |  | R² | 0.030 |
 |  | R² ajusté | 0.029 |
 |  | RMSE | 0.49 |
+
+- **Note** : Erreurs-types entre parenthèses. *** p<0.01, ** p<0.05, * p<0.1.
+- **Source** : MiDAS Vague 6 ; Recensement INSEE 2020 ; tables de correspondance INSEE entre codes communes, zones d’emploi et codes postaux.
 <!-- /tableau -->
 
-Notes : Erreurs-types entre parenthèses. *** p<0.01, ** p<0.05, * p<0.1.
-
-Source : MiDAS Vague 6 ; Recensement INSEE 2020 ; tables de correspondance INSEE entre codes communes, zones d’emploi et codes postaux.
-
 <!-- p. 147 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 146 -->
 
 ## Annexe 4 : Résultats complémentaires
 
@@ -3100,7 +2923,6 @@ Source : MiDAS Vague 6 ; Recensement INSEE 2020 ; tables de correspondance INSEE
 ### Nous n'utilisons cette méthode qu'à horizon 0, ce qui permet de contourner le deuxième problème évoqué en Section 2.2, à savoir le risque que certains bénéficiaires du RSA non traités des zones d'expérimentation, sélectionnés comme contrôles, intègrent ensuite le traitement au cours des périodes suivantes. En effet, à horizon 0, la mesure est réalisée au moment même de la constitution des groupes, de sorte qu'aucun basculement vers le traitement n'a encore pu se produire.
 
 <!-- p. 148 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 147 -->
 
 ### Ces résultats sont présentés dans le Graphique A.1 ci-dessous, où la courbe bleu clair représente les effets de bord en termes d’accompagnement sur les bénéficiaires du RSA non traités des zones d’expérimentation, et la courbe bleu foncé montre l’effet net du traitement sur les bénéficiaires du RSA traités par rapport à ceux des zones de contrôle. Le graphique confirme les tendances décrites dans la Section 3.1.4 : après la mise en œuvre de l’expérimentation, les bénéficiaires du RSA non traités des zones d’expérimentation semblent faire face à une diminution du nombre d’entretiens avec France Travail, mais celle-ci est limitée.
 
@@ -3117,7 +2939,6 @@ Champ : Bénéficiaires du RSA qui résident dans des territoires d’expérimen
 Notes : Cette figure présente les coefficients estimés par la spécification A1 sur les pratiques d’accompagnement par France Travail des bénéficiaires du RSA non-participants à l’expérimentation et suivis par France Travail des zones pilotes. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la première période de mise en œuvre de l’expérimentation dans chaque territoire pilote. Lecture : Cinq mois après l’entrée du territoire dans l’expérimentation, les bénéficiaires du RSA traités ont environ 0,8 entretien supplémentaire avec un conseiller de France Travail que les bénéficiaires du RSA non traités des zones d’expérimentation, et les bénéficiaires du RSA non traités des zones d’expérimentation n’ont en moyenne pas plus d’entretiens que les bénéficiaires du RSA des territoires de contrôle. Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 149 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 148 -->
 
 ### Au niveau de la zone d’expérimentation - Indemnisables à l’assurance chômage
 
@@ -3134,7 +2955,6 @@ Notes : Cette figure présente les coefficients estimés par la spécification 4
 Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 150 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 149 -->
 
 ### Au niveau de la zone d’emploi - Bénéficiaires du RSA
 
@@ -3149,7 +2969,6 @@ Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 Champ : Bénéficiaires du RSA résidant dans la partie des zones d’emploi complémentaire de la zone d’expérimentation Notes : Cette figure présente les coefficients estimés par la spécification 4 sur la probabilité d’être accompagné par France Travail des bénéficiaires du RSA des zones d’emploi contenant un territoire d’expérimentation. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la première période de mise en œuvre de l’expérimentation dans chaque territoire pilote. Lecture : Parmi les bénéficiaires du RSA qui résident dans la partie de la zone d’emploi complémentaire de la zone d’expérimentation au moment de l’intégration de cette zone dans l’expérimentation, la probabilité d’être accompagné par France Travail n’est pas significativement différente de celle des zones d’emploi de contrôle Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 151 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 150 -->
 
 ### Graphique A.4 – Effet de résider dans une zone d'emploi qui contient une zone
 
@@ -3160,7 +2979,6 @@ Champ : Bénéficiaires du RSA résidant dans la partie des zones d’emploi com
 Champ : Bénéficiaires du RSA résidant dans les zones d’emploi contenant une zone d’expérimentation au moment de l’intégration de cette zone dans l’expérimentation et accompagnés par France Travail. Notes : Cette figure présente les coefficients estimés par la spécification 4 sur les pratiques d’accompagnement des bénéficiaires du RSA résidant dans une zone d’emploi contenant un territoire d’expérimentation. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la première période de mise en œuvre de l’expérimentation dans chaque territoire pilote. Lecture : Pour les bénéficiaires du RSA résidant dans une zone d’emploi contenant un territoire d’expérimentation et accompagnés par France Travail, le nombre moyen d’entretiens n’est pas significativement différent de celui des bénéficiaires du RSA des zones d’emploi de contrôle. Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 152 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 151 -->
 
 ### Graphique A.5 – Effet de résider dans une zone d'emploi qui contient une zone
 
@@ -3169,7 +2987,6 @@ Champ : Bénéficiaires du RSA résidant dans les zones d’emploi contenant une
 Champ : Bénéficiaires du RSA résidant dans les zones d’emploi contenant une zone d’expérimentation au moment de l’intégration de cette zone dans l’expérimentation. Notes : Cette figure présente les coefficients estimés par la spécification 4 sur la probabilité d’être inscrit et accompagné par France Travail à 6 mois des bénéficiaires du RSA résidant dans une zone d’emploi contenant un territoire d’expérimentation. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la première période de mise en œuvre de l’expérimentation dans chaque territoire pilote. Lecture : Pour les bénéficiaires du RSA résidant dans une zone d’emploi contenant un territoire d’expérimentation, la probabilité d’être inscrit et accompagné par France Travail à horizon 6 mois n’est pas significativement différente de celle des bénéficiaires du RSA des zones d’emploi de contrôle. Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 153 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 152 -->
 
 ### Graphique A.6 – Effet de résider dans une zone d'emploi qui contient une zone
 
@@ -3182,7 +2999,6 @@ Champ : Bénéficiaires du RSA résidant dans les zones d’emploi contenant une
 Champ : Bénéficiaires du RSA résidant dans les zones d’emploi contenant une zone d’expérimentation au moment de l’intégration de cette zone dans l’expérimentation et accompagnés par France Travail. Notes : Cette figure présente les coefficients estimés par la spécification 4 (section 2.3) sur les pratiques d’accompagnement à six mois des bénéficiaires du RSA résidant dans une zone d’emploi contenant un territoire d’expérimentation. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la première période de mise en œuvre de l’expérimentation dans chaque territoire pilote. Lecture : Pour les bénéficiaires du RSA résidant dans une zone d’emploi contenant un territoire d’expérimentation et accompagnés par France Travail, le nombre moyen d’entretiens à horizon six mois n’est pas significativement différent de celui des bénéficiaires du RSA des zones d’emploi de contrôle. Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 154 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 153 -->
 
 ### Au niveau de la zone d’emploi - Indemnisables à l’assurance chômage
 
@@ -3199,7 +3015,6 @@ Champ : Indemnisables à l’assurance chômage résidant dans les zones d’emp
 Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 155 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 154 -->
 
 ### Graphique A.8 – Effet de résider dans une zone d’emploi qui contient une zone
 
@@ -3214,7 +3029,6 @@ Champ : Indemnisables à l’assurance chômage résidant dans les zones d’emp
 Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 
 <!-- p. 156 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 155 -->
 
 ### Résultats sur l’emploi salarié
 
@@ -3229,7 +3043,6 @@ Source : MiDAS Vague 6, données d’accompagnement de France Travail.
 Notes : Cette figure présente les coefficients estimés par la spécification 5 sur la probabilité de retour à l’emploi à 6 mois des indemnisables à l’assurance chômage. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la première période de mise en œuvre de l’expérimentation dans chaque territoire pilote. Lecture : Les coefficients pré-expérimentation sont significativement différents de 0. Les résultats ne sont pas interprétables. Champ : Indemnisables à l’assurance chômage résidant en zone d’expérimentation Source : MiDAS Vague 6
 
 <!-- p. 157 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 156 -->
 
 ### Résultats sur l’emploi aidé
 
@@ -3250,7 +3063,6 @@ Champ : Indemnisables à l’assurance chômage
 Source : MiDAS Vague 6
 
 <!-- p. 158 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 157 -->
 
 ### Au niveau de la zone d'emploi - Indemnisables à l’assurance chômage
 
@@ -3271,7 +3083,6 @@ Champ : Indemnisables à l’assurance chômage
 Source : MiDAS Vague 6
 
 <!-- p. 159 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 158 -->
 
 ### Annexe 4.2 : Résultats sur les flux de sortie du RSA
 
@@ -3280,7 +3091,6 @@ Source : MiDAS Vague 6
 Lecture : 3 mois après leur entrée dans l’expérimentation, les zones d’emploi des territoires d’expérimentation n’ont pas un flux de sortie du RSA le mois suivant significativement différent des zones d’emploi des territoires de contrôle. Champ : Bénéficiaires du RSA qui résident dans des zones d’emploi des territoires d’expérimentation ou de contrôle. Source : MiDAS Vague 6
 
 <!-- p. 160 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 159 -->
 
 ### Annexe 4.3 : Tests de robustesse
 
@@ -3295,7 +3105,6 @@ Lecture : 3 mois après leur entrée dans l’expérimentation, les zones d’em
 Notes : Cette figure présente les coefficients estimés par la spécification 4 sur la probabilité d'occuper un emploi aidé des bénéficiaires du RSA traités des zones pilotes, hors territoire d’expérimentation de La Réunion. Les barres d’erreur délimitent les intervalles de confiance à 95 %. La ligne verticale en pointillés correspond à la période d’entrée dans l’expérimentation de chaque bénéficiaire du RSA traité. Lecture : Six mois après leur entrée en expérimentation, l’accompagnement rénové accroît le taux de présence en insertion par l’activité économique (IAE) de 1 point de pourcentage par rapport à leurs homologues du groupe de contrôle. Champ : Bénéficiaires du RSA entrés en expérimentation et contrôles appariés, hors résidents de la zone d’expérimentation de La Réunion. Source : MiDAS Vague 6
 
 <!-- p. 161 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 160 -->
 
 ### Annexe 4.4 : Synthèse des effets ITT et ATT sur la probabilité d’être en emploi salarié durable
 
@@ -3316,7 +3125,6 @@ Champ : ITT : Bénéficiaires du RSA qui résident dans des territoires d’exp�
 Source : MiDAS Vague 6
 
 <!-- p. 162 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 161 -->
 
 ## Annexe 5 : Rôle des conseillers
 
@@ -3337,7 +3145,6 @@ Source : MiDAS Vague 6
 69 Sur un épisode de chômage donné, nous considérons que le conseiller référent est celui qui réalise le plus grand nombre d’entretiens, même espacés de plusieurs mois. Un demandeur d’emploi pouvant avoir des entretiens avec des conseillers différents au cours d’un même mois, on ne prend pas en compte les conseillers qui n’apparaissent qu’une seule fois.
 
 <!-- p. 163 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 162 -->
 
 ### Les données mobilisées présentant de nombreuses limites et ayant nécessité plusieurs retraitements, les résultats de cette analyse sur le rôle des conseillers dans l’expérimentation de l’accompagnement rénové doivent être considérés avec précaution. À cet égard, cette partie ne prétend pas prendre en compte l’ensemble des sources possibles de sélection liées au rôle des conseillers dans l’expérimentation.
 
@@ -3390,16 +3197,13 @@ Source : MiDAS Vague 6
 ##### 70 Les résultats sont robustes aux différentes dates post-expérimentation testées. Dans ce qui suit, nous présentons les résultats estimés au mois de décembre 2023.
 
 <!-- p. 164 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 163 -->
 
 ### entrant dans l’expérimentation, au sein d’une zone z à une date donnée t. Il nous indique si les conseillers les plus performants d’une zone ont été affectés à l’expérimentation. Ce modèle est estimé pour chaque valeur ajoutée relative à une variable d’intérêt (retour à l’emploi, entretiens, formations, immersions en entreprise, mises en relation avec des entreprises).
 
 ### Les résultats du modèle sont présentés dans le Tableau A.4. Les conseillers accompagnant des entrants dans l’expérimentation ont en moyenne une contribution au retour à l’emploi et aux activités d’accompagnement similaire à celle des conseillers d’une même zone et ne participant pas à l’expérimentation. Cela suggère que les conseillers affectés à l’expérimentation ne sont pas plus performants en moyenne que les autres. Là encore, ces résultats sont à interpréter avec précaution puisque les conseillers qui prennent part à l’expérimentation ont pu être peu auparavant recrutés ou réaffectés à une nouvelle agence, auquel cas leur contribution est estimée sur une faible profondeur temporelle.
 
-### Tableau A.4 : Effet de participer à l’expérimentation sur la contribution moyenne du conseiller référent à chaque variable d’intérêt
-
 <!-- tableau id=p164-t314 pages=164 -->
-Tableau A.4 : Effet de participer à l’expérimentation sur la contribution moyenne du conseiller référent à chaque variable d’intérêt
+- **Titre** : Tableau A.4 : Effet de participer à l’expérimentation sur la contribution moyenne du conseiller référent à chaque variable d’intérêt
 
 |  | Contribution du conseiller | Écart-type | P-value | Observations |
 | --- | --- | --- | --- | --- |
@@ -3431,7 +3235,6 @@ Tableau A.4 : Effet de participer à l’expérimentation sur la contribution mo
 ### ATT de la section 2.2 (équation (3)) et en introduisant en variable de contrôle la valeur ajoutée du conseiller j qui accompagne le bénéficiaire à partir de son entrée dans l’expérimentation (c’est-à-dire le premier conseiller d’expérimentation de chaque bénéficiaire), notée 𝜃𝜃෠𝑗𝑗(𝑖𝑖) × 1{𝑡𝑡≥
 
 <!-- p. 165 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 164 -->
 
 ### 𝑡𝑡0}71 . On estime donc le modèle suivant :
 
@@ -3466,7 +3269,6 @@ Tableau A.4 : Effet de participer à l’expérimentation sur la contribution mo
 71 Pour chaque bénéficiaire du RSA contrôle, qui par définition n’entre pas dans l’expérimentation, on considère la valeur ajoutée de son conseiller référent au mois d’entrée dans l’expérimentation du bénéficiaire du RSA traité auquel il est associé. D’après le chapitre 4 de de Chaisemartin et D’Haultfoeuille (2026), le paramètre 𝛾𝛾𝑙𝑙 peut être biaisé dès lors que l’effet du traitement est hétérogène et corrélé à la valeur ajoutée du conseiller. Plutôt que d’estimer un effet conditionnel du traitement, ces analyses exploratoires visent ainsi à vérifier que la prise en compte de la contribution des conseillers ne modifie pas l’effet du traitement estimé.
 
 <!-- p. 166 -->
-<!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 165 -->
 
 ### Graphique A.14 – Comparaison des effets moyen du traitement pour les participants à l’expérimentation (ATT), avec ou sans prise en compte du rôle des conseillers
 

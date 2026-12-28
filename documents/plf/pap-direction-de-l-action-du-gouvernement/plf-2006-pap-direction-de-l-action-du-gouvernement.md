@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -102,18 +101,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Direction de l’action du Gouvernement -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Direction de l’action du Gouvernement -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | Ministre intéressé | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- |
@@ -124,12 +119,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Direction de l’action du Gouvernement -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -152,12 +144,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Direction de l’action du Gouvernement -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -182,7 +171,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 9 -->
 
 # Programme 129 :
 
@@ -190,16 +178,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -217,10 +202,8 @@ Autorisations d’engagement
 | Totaux |  | 181.002.499 | 147.987.555 | 51.786.780 | 16.461.217 | 397.238.051 | 279.800 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t508 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -240,14 +223,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -265,10 +245,8 @@ Autorisations d’engagement
 | Totaux | 179.772.175 | 148.693.762 | 44.849.051 | 18.913.717 | 392.228.705 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t437 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -288,12 +266,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -320,14 +295,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -371,7 +343,6 @@ Action n°11 (4,79%)
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 14 -->
 
 ### Présentation du programme
 
@@ -441,7 +412,6 @@ Le programme est composé des actions suivantes.
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 15 -->
 
 ### Présentation des actions
 
@@ -511,7 +481,6 @@ Le rôle du secrétariat général à la Défense nationale est orienté autour 
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 16 -->
 
 - transmissions gouvernementales : il organise les moyens de commandement et de liaison nécessaires au Gouvernement en matière de Défense et en fait assurer le fonctionnement ;
 
@@ -585,7 +554,6 @@ Les missions du conseil d’orientation des retraites sont les suivantes :
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 17 -->
 
 - décrire les évolutions et perspectives financières des régimes de retraite ;
 
@@ -653,7 +621,6 @@ La commission d’accès aux documents administratifs a pour mission :
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 18 -->
 
 - de veiller au respect de la liberté d’accès aux documents administratifs ;
 
@@ -703,7 +670,6 @@ Le conseil supérieur de l’audiovisuel a pour missions :
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 19 -->
 
 - de veiller à la qualité et à la diversité des programmes, au développement de la production et de la création
 
@@ -775,7 +741,6 @@ Le Cerc, conformément au décret n° 2000-302 du 7 avril 2000 portant création
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 20 -->
 
 Le Cerc établit un rapport de synthèse périodique, portant sur les évolutions dans le domaine de l’emploi, des revenus et de la cohésion sociale, et des rapports particuliers relatifs à des thèmes entrant dans son domaine de compétence. Les rapports particuliers sont réalisés à l’initiative du conseil ou à la demande du Premier ministre. Le Conseil économique et social peut adresser des propositions d’études au Premier ministre afin que celui-ci en saisisse le Cerc.
 
@@ -793,10 +758,8 @@ Ce programme regroupe également des fonctions de gestion des moyens inscrites d
 
 Cet objectif vise à mesurer la performance du Service d’Information du Gouvernement.
 
-###### Indicateur n° 1 : Visibilité des campagnes de communication gouvernementales
-
 <!-- tableau id=p020-t524 pages=20 -->
-Indicateur n° 1 : Visibilité des campagnes de communication gouvernementales
+- **Titre** : Indicateur n° 1 : Visibilité des campagnes de communication gouvernementales
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -817,7 +780,6 @@ Sources des données : enquêtes quantitatives auprès d’un échantillon natio
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 21 -->
 
 ###### Objectif n° 2 (du point de vue du contribuable) : Faciliter l’accès des usagers à l’information administrative à moindre coût.
 
@@ -839,10 +801,8 @@ En conséquence, il a été choisi de retenir un indicateur de coût par consult
 
 Le même type d’indicateur a été retenu pour le service téléphonique « Allô 3939 » (indicateur n° 2). L’augmentation du coût unitaire du renseignement administratif sur « Allô 3939 » prévue en 2005 est due aux frais importants de modernisation du service et de raccordement de nouvelles plates-formes ministérielles.
 
-###### Indicateur n° 1 : Coût unitaire du renseignement administratif disponible sur "service-public.fr"
-
 <!-- tableau id=p021-t442 pages=21 -->
-Indicateur n° 1 : Coût unitaire du renseignement administratif disponible sur "service-public.fr"
+- **Titre** : Indicateur n° 1 : Coût unitaire du renseignement administratif disponible sur "service-public.fr"
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -867,12 +827,9 @@ Ces dépenses, dont la seule progression prévue aura lieu en 2007 (+ 200 000 �
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 22 -->
-
-###### Indicateur n° 2 : Coût unitaire du renseignement administratif sur "Allô 3939"
 
 <!-- tableau id=p022-t097 pages=22 -->
-Indicateur n° 2 : Coût unitaire du renseignement administratif sur "Allô 3939"
+- **Titre** : Indicateur n° 2 : Coût unitaire du renseignement administratif sur "Allô 3939"
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -923,12 +880,9 @@ L’indicateur « nombre total de visites satisfaites » est calculé selon les 
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 23 -->
-
-###### Indicateur n° 1 : Pourcentage de visiteurs satisfaits du portail "Service-public.fr" - Nombre de "visites satisfaites" sur le portail "Service-public.fr"
 
 <!-- tableau id=p023-t107 pages=23 -->
-Indicateur n° 1 : Pourcentage de visiteurs satisfaits du portail "Service-public.fr" - Nombre de "visites satisfaites" sur le portail "Service-public.fr"
+- **Titre** : Indicateur n° 1 : Pourcentage de visiteurs satisfaits du portail "Service-public.fr" - Nombre de "visites satisfaites" sur le portail "Service-public.fr"
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -943,10 +897,8 @@ Précisions méthodologiques sur l’indicateur « nombre total de visites satis
 
 -c’est également un indicateur de qualité, à travers le coefficient de satisfaction des usagers mesuré globalement par l’enquête d’opinion.
 
-###### Indicateur n° 2 : Indicateur de qualité de service du renseignement administratif par téléphone
-
 <!-- tableau id=p023-t343 pages=23 -->
-Indicateur n° 2 : Indicateur de qualité de service du renseignement administratif par téléphone
+- **Titre** : Indicateur n° 2 : Indicateur de qualité de service du renseignement administratif par téléphone
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -961,10 +913,8 @@ Cet indicateur est en construction. Les premières données, relatives à l’an
 
 L’indicateur porte sur le nombre total d’exemplaires d’ouvrages et de périodiques nouveaux vendus en une année civile par la Documentation française, rapporté au nombre de nouveautés éditées cette même année, ce dénominateur permettant de contourner le biais, classique dans l’édition, d’un gonflement des ventes par le seul moyen de l’augmentation du nombre de titres.
 
-###### Indicateur n° 1 : Diffusion commerciale des nouveaux ouvrages édités par la Documentation française
-
 <!-- tableau id=p023-t610 pages=23 -->
-Indicateur n° 1 : Diffusion commerciale des nouveaux ouvrages édités par la Documentation française
+- **Titre** : Indicateur n° 1 : Diffusion commerciale des nouveaux ouvrages édités par la Documentation française
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -977,7 +927,6 @@ L’indicateur est calculé selon les modalités suivantes :
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 24 -->
 
 ###### Nombre total des nouveaux titres d’ouvrages et périodiques édités par la DDF cette même année n
 
@@ -1017,10 +966,8 @@ Ainsi, selon l’évolution d’une année sur l’autre de la valeur de l’ind
 
 En vue d’apprécier l’efficience de la gestion assurée par la DSAF, trois indicateurs visent à mesurer la performance des fonctions transversales assurées par cette direction :
 
-###### Indicateur n° 1 : Economies réalisées par la globalisation des achats
-
 <!-- tableau id=p024-t661 pages=24 -->
-Indicateur n° 1 : Economies réalisées par la globalisation des achats
+- **Titre** : Indicateur n° 1 : Economies réalisées par la globalisation des achats
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,7 +978,6 @@ Indicateur n° 1 : Economies réalisées par la globalisation des achats
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 25 -->
 
 Cet indicateur vise à mesurer la réduction du coût des achats qui sera générée par la globalisation des achats et la professionnalisation de la fonction achat.
 
@@ -1055,10 +1001,8 @@ La valorisation des gains induits par la globalisation des achats suppose de met
 
 La cible de résultat est fixée pour 2008.
 
-###### Indicateur n° 2 : Dépenses immobilières par m²
-
 <!-- tableau id=p025-t395 pages=25 -->
-Indicateur n° 2 : Dépenses immobilières par m²
+- **Titre** : Indicateur n° 2 : Dépenses immobilières par m²
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1095,16 +1039,13 @@ A cette fin, la gestion des travaux doit être articulée autour de trois object
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 26 -->
 
 - le strict respect de la frontière entre les dépenses du titre 5 et celles du titre 3 ;
 
 - la mutualisation des travaux au sein du périmètre des services du Premier ministre dans un souci de rationalisation et d'économies.
 
-###### Indicateur n° 3 : Effectifs gérés (en nombre d’agents) par gestionnaire de ressources humaines
-
 <!-- tableau id=p026-t165 pages=26 -->
-Indicateur n° 3 : Effectifs gérés (en nombre d’agents) par gestionnaire de ressources humaines
+- **Titre** : Indicateur n° 3 : Effectifs gérés (en nombre d’agents) par gestionnaire de ressources humaines
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1125,16 +1066,13 @@ Cet indicateur d’efficience doit être interprété avec prudence, s’agissan
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 27 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p027-t240 pages=27 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1156,10 +1094,8 @@ Cet indicateur d’efficience doit être interprété avec prudence, s’agissan
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p027-t566 pages=27 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1170,12 +1106,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Contractuels |  | 1.003 | 982 | -21 | 56.120.697 |
 | Total |  | 2.920 | 2.954 | \+34 | 130.380.528 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 28 -->
 
 ##### Éléments sur les effets de structure
 
@@ -1225,7 +1160,6 @@ Vingt créations d'emplois en équivalent temps plein travaillé sont présenté
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 29 -->
 
 - trois et demi, à la direction générale de l'administration et de la fonction publique pour les grands projets interministériels dont elle est chargée, notamment la construction d'un système d'information interministériel sur les ressources humaines ;
 
@@ -1241,10 +1175,8 @@ Ces créations d'emplois représentent un coût, charges comprises, de près de 
 
 Mesures catégorielles Les mesures catégorielles s'élèvent à 2,8 M€, dont 1,5 M€ de revalorisation des indemnités pour les services sous l'autorité directe du Secrétaire général du Gouvernement (dont les cinq grandes directions ou services d'administration centrale) et 0,8 M€ pour une mesure de même type au SGDN.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p029-t352 pages=29 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -1274,7 +1206,6 @@ S'agissant de la répartition des effectifs de catégorie A, B et C et à l'exce
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 30 -->
 
 S'agissant du Secrétariat général du gouvernement et des cabinets ministériels, la proportion relativement forte d'agents de catégorie C, environ 50 % de l'effectif, tient à l'importance des personnels de secrétariat et de services nécessaires au fonctionnement, au quotidien, de la coordination interministérielle et de la préparation matérielle du Conseil des ministres (convocation des réunions interministérielles, mise en forme des nombreux comptes-rendus et des textes passant en Conseil des ministres, notamment).
 
@@ -1335,11 +1266,9 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 31 -->
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 32 -->
 
 <!-- tableau id=p032-t078 pages=32 -->
 | 1) (NT=non titulaire) | A+ | SOCLE 2005 en ETPT | SOCLE 2005 en ETPT › A | SOCLE 2005 en ETPT › B | SOCLE 2005 en ETPT › C | SOCLE 2005 en ETPT › NT sur emplois | SOCLE 2005 en ETPT › NT sur crédits | SOCLE 2005 en ETPT › Vacat aires | Total 2005 |
@@ -1350,7 +1279,6 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 33 -->
 
 <!-- tableau id=p033-t080 pages=33 -->
 | 2) (NT=non titulaire) | A+ | PLAFOND 2006 en ETPT | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › Vacat aires | Total 2006 |
@@ -1385,7 +1313,6 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 34 -->
 
 <!-- tableau id=p034-t078 pages=34 -->
 | 2) (NT=non titulaire) administratifs | A+ | PLAFOND 2006 en ETPT | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › Vacat aires | Total 2006 |
@@ -1413,7 +1340,6 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 35 -->
 
 ##### Autres éléments
 
@@ -1421,14 +1347,14 @@ Pour l’accomplissement des missions qui comportent une dimension d'expertise i
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 36 -->
 
 ### Ventilation des crédits par destination et titre
 
 Programme 1 : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-<!-- tableau id=p036-t196 pages=36 unite="(en M€)" -->
-AUTORISATIONS D'ENGAGEMENT  (AE)
+<!-- tableau id=p036-t196 pages=36 -->
+- **Titre** : AUTORISATIONS D'ENGAGEMENT  (AE)
+- **Unité** : (en M€)
 
 | Intitulé | Autorisations d'engagement (AE) › titre 2 | Autorisations d'engagement (AE) › titre 3 | Autorisations d'engagement (AE) › titre 5 | Autorisations d'engagement (AE) › titre 6 | Autorisations d'engagement (AE) › total |
 | --- | --- | --- | --- | --- | --- |
@@ -1480,12 +1406,12 @@ Le CAS Pensions, qui n'est pas compris dans le titre 2 du tableau précédent, s
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 37 -->
 
 Programme 1 : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-<!-- tableau id=p037-t150 pages=37 unite="(en M€)" -->
-CREDITS DE PAIEMENT  (CP)
+<!-- tableau id=p037-t150 pages=37 -->
+- **Titre** : CREDITS DE PAIEMENT  (CP)
+- **Unité** : (en M€)
 
 | Intitulé | Crédits de paiement (CP) › titre 2 | Crédits de paiement (CP) › titre 3 | Crédits de paiement (CP) › titre 5 | Crédits de paiement (CP) › titre 6 | Crédits de paiement (CP) › total |
 | --- | --- | --- | --- | --- | --- |
@@ -1537,16 +1463,13 @@ Le CAS Pensions, qui n'est pas compris dans le titre 2 du tableau précédent, s
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 38 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Coordination du travail gouvernemental
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p038-t179 pages=38 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1598,7 +1521,6 @@ De manière générale, la mise en place des CP s’effectue selon l’échéanc
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 39 -->
 
 <!-- tableau id=p039-t083 pages=39 -->
 | N | N-1 | N-2 |
@@ -1637,10 +1559,8 @@ Les AE pour 2006 se répartissent ainsi :
 
 ##### Action n° 02 : Coordination de la sécurité et de la défense
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p039-t511 pages=39 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1656,7 +1576,6 @@ Le personnel du Centre de transmissions gouvernemental (180 agents) ne rentre pa
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 40 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1690,7 +1609,6 @@ Pour le SGDN :
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 41 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1734,7 +1652,6 @@ Il a aussi pour vocation à contribuer à l’expansion de l’information et de
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 42 -->
 
 Les ressources propres de l’Ifri sont constitués principalement de cotisations et de dons, plutôt stables, ainsi que de financement de travaux de recherche, en légère régression.
 
@@ -1762,10 +1679,8 @@ En 2006, l’IRIS souhaite multiplier ses actions et développer son activité a
 
 ##### Action n° 03 : Coordination de la politique européenne
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p042-t484 pages=42 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1775,10 +1690,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 04 : Coordination sectorielle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p042-t605 pages=42 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1788,10 +1701,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 05 : Information administrative
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p042-t726 pages=42 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1801,7 +1712,6 @@ Crédits demandés pour 2006
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 43 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1810,7 +1720,7 @@ Crédits demandés pour 2006
 ###### 1. Direction de la documentation française (DDF)
 
 <!-- tableau id=p043-t239 pages=43 -->
-Les crédits de dépenses de fonctionnement de la DDF s’élèvent à 3,59 M€, hors compte de commerce. Cette demande de crédits se décompose comme suit :
+- **Titre** : Les crédits de dépenses de fonctionnement de la DDF s’élèvent à 3,59 M€, hors compte de commerce. Cette demande de crédits se décompose comme suit :
 
 |  |  |
 | --- | --- |
@@ -1846,7 +1756,6 @@ Les crédits de dépenses de fonctionnement de la DDF s’élèvent à 3,59 M€
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 44 -->
 
 - 667 000 € de dépenses liées au développement et à l’hébergement des sites internet, dont le portail de l’administration Service-Public.fr, divisés par 32,8 millions de visiteurs par an, soit 0,02 € par visite/visiteur.
 
@@ -1880,10 +1789,8 @@ Les crédits de dépenses d’investissement s’élèvent à  1,24 M€ en AE  
 
 ##### Action n° 06 : Instances indépendantes
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p044-t652 pages=44 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1893,7 +1800,6 @@ Crédits demandés pour 2006
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 45 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1909,10 +1815,8 @@ Ils sont répartis entre deux autorités administratives indépendantes de la fa
 
 ##### Action n° 07 : Médiateur
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p045-t308 pages=45 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1922,10 +1826,9 @@ Crédits demandés pour 2006
 
 ##### Justification des éléments de la dépense par nature
 
-##### DÉPENSES DE FONCTIONNEMENT
-
-<!-- tableau id=p045-t455 pages=45 unite="(en M€)" -->
-DÉPENSES DE FONCTIONNEMENT
+<!-- tableau id=p045-t455 pages=45 -->
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
+- **Unité** : (en M€)
 
 | Dépenses d'immobilier et frais liés aux locaux | 2004 | 2005 | 2006 | en €/agent |
 | --- | --- | --- | --- | --- |
@@ -1949,7 +1852,6 @@ Prise en compte du réseau existant (302 délégations) et de la montée en puis
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 46 -->
 
 <!-- tableau id=p046-t078 pages=46 -->
 | Fonctionnement courant | 2004 | 2005 (*) | 2006 | en €/agent |
@@ -1962,10 +1864,9 @@ Prise en compte du réseau existant (302 délégations) et de la montée en puis
 
 Une réelle démarche  de maîtrise des crédits de fonctionnement courant, malgré l’importance des coûts liés aux études sur le développement et à l’extension du réseau de compétences (ressources humaines et matérielles), et de la maintenance des outils informatiques. (*) mise en place en 2005 d’outils de communication de nature à mobiliser l’ensemble du réseau et du siège, notamment sous forme de convention annuelle sera reconduite.
 
-##### DÉPENSES D’INVESTISSEMENT
-
-<!-- tableau id=p046-t307 pages=46 unite="(en M€)" -->
-DÉPENSES D’INVESTISSEMENT
+<!-- tableau id=p046-t307 pages=46 -->
+- **Titre** : DÉPENSES D’INVESTISSEMENT
+- **Unité** : (en M€)
 
 | INVESTISSEMENT | 2004 | 2005 | AE 2006 | CP 2006 |
 | --- | --- | --- | --- | --- |
@@ -1978,10 +1879,8 @@ DÉPENSES D’INVESTISSEMENT
 
 ##### Action n° 08 : Défense et protection des libertés
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p046-t503 pages=46 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2005,14 +1904,11 @@ Ils sont répartis entre trois autorités administratives indépendantes de la f
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 47 -->
 
 ##### Action n° 09 : Conseil supérieur de l’audiovisuel
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p047-t147 pages=47 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2056,7 +1952,6 @@ Ces dépenses se répartissent en 3 types de dépenses :
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 48 -->
 
 - les dépenses immobilières et frais liés à l’entretien des locaux pour un montant de 6 004 000 € et représentant 32% des crédits de fonctionnement. Le CSA loue 8 832 m2 de bureaux dont 1 845 m2 pour les 16 comités techniques radiophoniques et 6 987 m² situés à Paris ;
 
@@ -2064,10 +1959,8 @@ Ces dépenses se répartissent en 3 types de dépenses :
 
 ##### Action n° 10 : Soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p048-t221 pages=48 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2106,7 +1999,7 @@ Ces dépenses recouvrent le fonctionnement des services soutenus par la directio
 - Ces dépenses comprennent également les crédits pour réparations civiles et frais de justice (0,07 M€).
 
 <!-- tableau id=p048-t633 pages=48 -->
-Le tableau joint détaille ces dépenses par nature et les rapporte aux effectifs.
+- **Titre** : Le tableau joint détaille ces dépenses par nature et les rapporte aux effectifs.
 
 | 1/ | Fonctionnement courant | AE 2006 | CP 2006 | Effectif moyen | Dépense › / effectifs | Budgétisation › AE - CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2120,7 +2013,6 @@ Le tableau joint détaille ces dépenses par nature et les rapporte aux effectif
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 49 -->
 
 <!-- tableau id=p049-t088 pages=49 -->
 | 4/ | Automobiles |  |  |  |
@@ -2148,10 +2040,8 @@ Cette unité regroupe les crédits d’investissement destinés à couvrir le sc
 
 ##### Action n° 11 : Stratégie et prospective
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p049-t510 pages=49 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2179,7 +2069,6 @@ Conseil d’orientation pour l’emploi le rattache aux services du Commissariat
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 50 -->
 
 - le transfert des crédits pour MAD remboursables sur le titre III.
 
@@ -2217,12 +2106,9 @@ Le Protocole d’ethnologie des organisations souscrit avec la Maison des Scienc
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 51 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p051-t125 pages=51 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2230,23 +2116,19 @@ Le Protocole d’ethnologie des organisations souscrit avec la Maison des Scienc
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 40.164.343 n.d.** |  |  |
 |  | Total pour le programme |  | n.d.** |  | 396.518.051 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 52 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p052-t241 pages=52 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2255,10 +2137,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 4.214.536 | 4.214.536 | 6.153.830 | 6.153.830 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p052-t409 pages=52 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2271,10 +2151,8 @@ Commentaires : observations sur les emplois, justification des variations emploi
 
 Le tableau ci-dessus ne présente que les seuls emplois payés directement par l’Institut des hautes études de défense nationale (IHEDN). Il faut cependant noter que l’Institut supporte sur son budget la masse salariale d’agents mis à disposition dont il rembourse le coût aux ministères, principalement le ministère de la défense. En 2005, 63 agents sont ainsi mis à disposition contre remboursement à l’IHEDN.
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p052-t602 pages=52 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -2284,7 +2162,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 53 -->
 
 ### Présentation des principaux opérateurs
 
@@ -2304,7 +2181,6 @@ Recevoir les Instituts et Collèges étrangers en vue de les informer sur la pol
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 54 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2360,12 +2236,9 @@ AMENAGEMENT DU TERRITOIRE
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 55 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p055-t135 pages=55 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2428,7 +2301,6 @@ Pour ces actions, la DSAF assure la fonction de soutien dans les domaines suivan
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
-<!-- pied-page: 56 -->
 
 - fournies à d’autres programmes. Par ailleurs, une partie des crédits a vocation à être ventilée sur d’autres programmes au titre des moyens que le programme « Coordination du travail gouvernemental » gère à leur profit. Programme « Fonction publique ». Le périmètre des crédits à ventiler est le suivant :
 
@@ -2478,7 +2350,6 @@ La méthode de ventilation sur le programme « Fonction publique » peut être c
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 57 -->
 
 # Programme 148 :
 
@@ -2486,16 +2357,13 @@ La méthode de ventilation sur le programme « Fonction publique » peut être c
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 58 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p058-t244 pages=58 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2504,10 +2372,8 @@ Autorisations d’engagement
 | Totaux |  | 133.754.718 | 2.000.000 | 2.650.031 | 138.404.749 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p058-t366 pages=58 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2518,14 +2384,11 @@ Crédits de paiement
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 59 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p059-t174 pages=59 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2534,10 +2397,8 @@ Autorisations d’engagement
 | Totaux | 125.533.311 | 0 | 3.757.811 | 129.291.122 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p059-t296 pages=59 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2548,12 +2409,9 @@ Crédits de paiement
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 60 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p060-t131 pages=60 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2571,14 +2429,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 61 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p061-t222 pages=61 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2595,7 +2450,6 @@ Action n°02 (49,01%)
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 62 -->
 
 ### Présentation du programme
 
@@ -2641,7 +2495,6 @@ L’action sociale interministérielle consiste en des prestations facultatives 
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 63 -->
 
 La DGAFP a engagé une réflexion visant à déconcentrer les prestations de nature collective au niveau des préfets de région. Cette déconcentration doit permettre d’assurer une meilleure gestion des crédits d’action sociale et de mieux répondre aux besoins qui s’expriment localement. Cette réflexion sera conduite dans le cadre du CIAS.
 
@@ -2679,7 +2532,6 @@ En ce qui concerne l'action sociale, le ministère souhaite conduire deux projet
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 64 -->
 
 - d'autre part, il souhaite accompagner, dans le cadre d’une convention qui vient d’être renégociée avec la Mutualité Fonction publique, la gestion des prestations d’action sociale interministérielle en s'assurant que le coût de gestion facturé par ce prestataire est bien maîtrisé.
 
@@ -2687,10 +2539,8 @@ En ce qui concerne l'action sociale, le ministère souhaite conduire deux projet
 
 La DGAFP a notamment pour mission d’assurer, en liaison avec l’observatoire de l’emploi public, la transparence sur l’emploi public.
 
-###### Indicateur n° 1 : Transparence de l’emploi public pour les administrations de l’Etat.
-
 <!-- tableau id=p064-t242 pages=64 -->
-Indicateur n° 1 : Transparence de l’emploi public pour les administrations de l’Etat.
+- **Titre** : Indicateur n° 1 : Transparence de l’emploi public pour les administrations de l’Etat.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2735,16 +2585,13 @@ La déconcentration permet tout à la fois de responsabiliser les gestionnaires 
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 65 -->
 
 Dans cette perspective, une réflexion a été engagée pour simplifier la déconcentration et définir les moyens permettant de la relancer de manière effective. Ainsi, il est proposé de procéder à une déconcentration progressive des actes de gestion soumis à Commission Administrative Paritaire (CAP). Ces actes ont vocation à être davantage déconcentrés à l’avenir.
 
 Il est donc nécessaire de favoriser la constitution de CAP locales. Pour y parvenir, il pourrait tout d’abord être envisagé d’ouvrir explicitement la possibilité de créer des CAP locales communes à plusieurs corps lorsque l’effectif d’un ou de chacun des corps considérés est supérieur à 50 au niveau national. Enfin, il apparaît envisageable d’engager une réflexion sur les actes actuellement soumis à CAP susceptibles de ne plus l’être de droit à l’avenir, ce qui permettrait de les déconcentrer plus facilement.
 
-###### Indicateur n° 1 : Pourcentage d’agents dont plus de la moitié des actes de gestion soumis à CAP sont déconcentrés
-
 <!-- tableau id=p065-t206 pages=65 -->
-Indicateur n° 1 : Pourcentage d’agents dont plus de la moitié des actes de gestion soumis à CAP sont déconcentrés
+- **Titre** : Indicateur n° 1 : Pourcentage d’agents dont plus de la moitié des actes de gestion soumis à CAP sont déconcentrés
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2767,10 +2614,8 @@ Dans le cadre de la mise en place d’une gestion stratégique de l’encadremen
 
 Cette expérimentation est étendue à tous les directeurs des ministères expérimentateurs à partir du 1er juillet 2005. Puis elle concernera à partir du 1er janvier 2006 tous les directeurs de l’ensemble des ministères. Une extension d’un dispositif équivalent à partir de 2007 pourrait englober les chefs de services déconcentrés, les chefs de service et les sous-directeurs.
 
-###### Indicateur n° 1 : Nombre de cadres concernés par le dispositif de rémunération à la performance
-
 <!-- tableau id=p065-t644 pages=65 -->
-Indicateur n° 1 : Nombre de cadres concernés par le dispositif de rémunération à la performance
+- **Titre** : Indicateur n° 1 : Nombre de cadres concernés par le dispositif de rémunération à la performance
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2783,16 +2628,13 @@ Indicateur n° 1 : Nombre de cadres concernés par le dispositif de rémunérati
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 66 -->
 
 ###### Objectif n° 4 (du point de vue du contribuable) : Optimiser la formation initiale des fonctionnaires.
 
 La DGAFP verse une subvention de fonctionnement à l’ENA et aux IRA qui permet notamment à ces établissements publics d’assurer la formation initiale de certains agents de catégorie A, notamment les administrateurs civils et les attachés. La DGAFP souhaite donc suivre l’évolution du coût de formation d’un élève. L’évolution de l’indicateur relatif aux IRA sera étudiée en liaison avec l’objectif qualitatif n° 5 (améliorer la formation délivrée dans les IRA).
 
-###### Indicateur n° 1 : Dépenses consacrées à la formation initiale dans les IRA.
-
 <!-- tableau id=p066-t226 pages=66 -->
-Indicateur n° 1 : Dépenses consacrées à la formation initiale dans les IRA.
+- **Titre** : Indicateur n° 1 : Dépenses consacrées à la formation initiale dans les IRA.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2805,10 +2647,8 @@ Indicateur n° 1 : Dépenses consacrées à la formation initiale dans les IRA.
 
 La DGAFP, en liaison avec les IRA, a défini en 2004 une méthode de comptabilité analytique, commune aux cinq IRA, permettant de dégager un coût complet par élève. La méthode consiste à identifier, à partir du compte financier des établissements, les charges directement imputables aux deux missions essentielles des IRA (la formation initiale et la formation continue) et à ventiler les charges indirectes au prorata de la répartition primaire des charges.
 
-###### Indicateur n° 2 : Dépenses consacrées à la formation initiale à l’ENA
-
 <!-- tableau id=p066-t420 pages=66 -->
-Indicateur n° 2 : Dépenses consacrées à la formation initiale à l’ENA
+- **Titre** : Indicateur n° 2 : Dépenses consacrées à la formation initiale à l’ENA
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2825,10 +2665,8 @@ Les données pour les années 2006 et cible ne sont pas actuellement disponibles
 
 La DGAFP souhaite disposer d’outils qui lui permettent d’apprécier la qualité de la formation assurée par les IRA. Elle fera donc réaliser une enquête auprès des anciens élèves et des employeurs. Cet indicateur de qualité de la formation sera testé avec les IRA avant d’être étendu, le cas échéant, à l’ENA.
 
-###### Indicateur n° 1 : Enquête annuelle externe auprès des administrations et des anciens élèves des IRA.
-
 <!-- tableau id=p066-t660 pages=66 -->
-Indicateur n° 1 : Enquête annuelle externe auprès des administrations et des anciens élèves des IRA.
+- **Titre** : Indicateur n° 1 : Enquête annuelle externe auprès des administrations et des anciens élèves des IRA.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2837,7 +2675,6 @@ Indicateur n° 1 : Enquête annuelle externe auprès des administrations et des 
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 67 -->
 
 ###### Précisions méthodologiques :
 
@@ -2851,10 +2688,8 @@ Ces enquêtes ont été effectuées auprès de deux instituts en 2004 (IRA de Ba
 
 Entre le moment où l’administration lance un concours de recrutement et le moment où les nouveaux recrutés sont affectés dans leur service s’écoule une période dont la durée peut paraître relativement élevée. La mise en place de nouvelles modalités d’organisation des concours, éventuellement à un niveau interrégional, permet d’envisager de réduire ce délai. La durée de la formation dans les IRA restera par ailleurs inchangée.
 
-###### Indicateur n° 1 : Délai entre l’inscription au concours et le début de la formation.
-
 <!-- tableau id=p067-t306 pages=67 -->
-Indicateur n° 1 : Délai entre l’inscription au concours et le début de la formation.
+- **Titre** : Indicateur n° 1 : Délai entre l’inscription au concours et le début de la formation.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2875,10 +2710,8 @@ Ce suivi fait l’objet d’une analyse différente selon que les actions sont o
 
 Le nombre annuel de journées de formation organisées en 2003 était de 140 au niveau central et de 33 921 au niveau déconcentré. Il était prévu qu’en 2004 soient organisées au niveau central 700 journées de formation et 34 000 au niveau déconcentré.
 
-###### Indicateur n° 1 : Actions organisées au niveau déconcentré : dépense moyenne d’un jour stagiaire.
-
 <!-- tableau id=p067-t645 pages=67 -->
-Indicateur n° 1 : Actions organisées au niveau déconcentré : dépense moyenne d’un jour stagiaire.
+- **Titre** : Indicateur n° 1 : Actions organisées au niveau déconcentré : dépense moyenne d’un jour stagiaire.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2887,12 +2720,9 @@ Indicateur n° 1 : Actions organisées au niveau déconcentré : dépense moyenn
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 68 -->
-
-###### Indicateur n° 2 : Actions organisées au niveau central : dépense moyenne d’un jour stagiaire.
 
 <!-- tableau id=p068-t097 pages=68 -->
-Indicateur n° 2 : Actions organisées au niveau central : dépense moyenne d’un jour stagiaire.
+- **Titre** : Indicateur n° 2 : Actions organisées au niveau central : dépense moyenne d’un jour stagiaire.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2917,10 +2747,8 @@ L’objectif fixé de 60 € par jour stagiaire au niveau déconcentré pour les
 
 Cette action, lancée en 2004 et qui devrait s’achever en 2007, vise à déconcentrer aux préfets de région les opérations de rénovation des restaurants inter-administratifs (ria) et les programmes de réservation des logements destinés aux fonctionnaires (5 % préfectoral). Dès 2006, une première expérimentation de cette déconcentration devrait se dérouler en région Centre pour la restauration et en région Ile de France pour le logement.
 
-###### Indicateur n° 1 : Part des crédits d’action sociale gérée par les préfets de région.
-
 <!-- tableau id=p068-t454 pages=68 -->
-Indicateur n° 1 : Part des crédits d’action sociale gérée par les préfets de région.
+- **Titre** : Indicateur n° 1 : Part des crédits d’action sociale gérée par les préfets de région.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2943,12 +2771,9 @@ La DGAFP fait appel à un prestataire extérieur, la mutualité fonction publiqu
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 69 -->
-
-###### Indicateur n° 1 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
 
 <!-- tableau id=p069-t097 pages=69 -->
-Indicateur n° 1 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
+- **Titre** : Indicateur n° 1 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2967,16 +2792,13 @@ Le coût de gestion correspond à la rémunération de MFP Services. Le pourcent
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 70 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p070-t240 pages=70 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2989,10 +2811,8 @@ Le coût de gestion correspond à la rémunération de MFP Services. Le pourcent
 
 ##### Action n° 01 : Formation des fonctionnaires
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p070-t452 pages=70 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3022,7 +2842,6 @@ Les IRA assureront la formation initiale des agents de catégorie A (formation d
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 71 -->
 
 - importante réforme de déconcentration de l’organisation des concours au niveau des cinq IRA. Cette réforme qui sera mise en œuvre à compter de 2006 s’accompagnera du transfert dans les IRA de 10 emplois de catégorie B et C du ministère en charge de l’éducation nationale dont 5 de catégorie B à compter du 1er janvier 2006 et de 5 catégorie C à compter du 1er septembre 2006, soit l’équivalent de 7 ETPT au titre de l’année 2006 pour un montant de 220 627 €. Elle sera donc réalisée à « coût nul » pour l’Etat ;
 
@@ -3068,14 +2887,11 @@ Le montant des subventions aux organisations syndicales a été fixé par arrêt
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 72 -->
 
 ##### Action n° 02 : Action sociale interministérielle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p072-t147 pages=72 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3113,7 +2929,6 @@ La dotation en LFI 2005 est de 1 829 388 € , en LFI 2006 de 1 899 563 €. La 
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 73 -->
 
 ###### Logement
 
@@ -3147,14 +2962,14 @@ Considérant que la politique de restauration est un volet important de la polit
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 74 -->
 
 ### Ventilation des crédits par destination et titre
 
 Programme 2 : FONCTION PUBLIQUE
 
-<!-- tableau id=p074-t196 pages=74 unite="(en M€)" -->
-AUTORISATIONS D'ENGAGEMENT  (AE)
+<!-- tableau id=p074-t196 pages=74 -->
+- **Titre** : AUTORISATIONS D'ENGAGEMENT  (AE)
+- **Unité** : (en M€)
 
 | Intitulé | Autorisations d'engagement (AE) › titre 2 | Autorisations d'engagement (AE) › titre 3 | Autorisations d'engagement (AE) › titre 5 | Autorisations d'engagement (AE) › titre 6 | Autorisations d'engagement (AE) › total |
 | --- | --- | --- | --- | --- | --- |
@@ -3177,8 +2992,9 @@ AUTORISATIONS D'ENGAGEMENT  (AE)
 
 Programme 2 : FONCTION PUBLIQUE
 
-<!-- tableau id=p074-t488 pages=74 unite="(en M€)" -->
-CREDITS DE PAIEMENT  (CP)
+<!-- tableau id=p074-t488 pages=74 -->
+- **Titre** : CREDITS DE PAIEMENT  (CP)
+- **Unité** : (en M€)
 
 | Intitulé | Crédits de paiement (CP) › titre 2 | Crédits de paiement (CP) › titre 3 | Crédits de paiement (CP) › titre 5 | Crédits de paiement (CP) › titre 6 | Crédits de paiement (CP) › total |
 | --- | --- | --- | --- | --- | --- |
@@ -3201,12 +3017,9 @@ CREDITS DE PAIEMENT  (CP)
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 75 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p075-t147 pages=75 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3214,23 +3027,19 @@ CREDITS DE PAIEMENT  (CP)
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |
 |  | Total pour le programme |  | n.d.** |  | 138.404.749 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 76 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p076-t241 pages=76 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3239,10 +3048,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 63.714.010 | 63.714.010 | 63.420.627 | 63.420.627 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p076-t409 pages=76 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3251,10 +3058,8 @@ Consolidation des emplois
 | Total général |  | 1.467 | 1.510 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p076-t592 pages=76 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -3265,7 +3070,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 77 -->
 
 ### Présentation des principaux opérateurs
 
@@ -3299,10 +3103,8 @@ L’ENA est un EPA, doté de l'autonomie financière, placé sous la tutelle du 
 
 L’ENA est un service du Premier ministre, dont la DGAFP assure la tutelle. Elle contribue à la formation initiale et continue des fonctionnaires et à la mise en œuvre d’une politique dynamique de formation, telle que définie par le ministre de la fonction publique. A ce titre, elle permet notamment au ministère de la fonction publique d’atteindre les objectifs relatifs à l’action Formation des fonctionnaires qui sont fixés dans le programme Fonction publique de la mission Direction de l’action du Gouvernement.
 
-#### Financements de l’État
-
 <!-- tableau id=p077-t720 pages=77-78 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense |  | LFI 2005 › Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3312,7 +3114,6 @@ Financements de l’État
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 78 -->
 
 En 2004, l’Ecole a reçu une subvention (ouverture en LFR de 7,5 M€) correspondant au transfert de l’ENA à Strasbourg au 1er janvier 2005, intégrant des dépenses d’investissement pour 3,2 M€ et une subvention pour l’adossement du CEES pour 1,58 M€.
 
@@ -3320,7 +3121,9 @@ En 2006, l’autorisation d'engagement correspond à une subvention arrêtée à
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p078-t264 pages=78 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p078-t264 pages=78 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -3332,7 +3135,9 @@ Budget prévisionnel 2005
 
 Le budget est constitué d’un budget général et d’un budget annexe, le CEES. Les ressources propres sont relatives aux prestations délivrées par l'école en formation permanente et coopération internationale.
 
-<!-- tableau id=p078-t385 pages=78 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p078-t385 pages=78 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Formation initiale | 14 449 | 2 671 | 0 | 17 121 |
@@ -3351,12 +3156,9 @@ Sur la base des données ci-dessus, le coût d’un élève en formation initial
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 79 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p079-t102 pages=79 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -3393,7 +3195,6 @@ Nature des liens avec les IRA : La tutelle des IRA est exercée par la direction
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 80 -->
 
 Parallèlement, les IRA ont mené une démarche conduisant à la présentation à leur conseil d’administration respectif d’un projet d’établissement.
 
@@ -3411,10 +3212,8 @@ Parmi ceux-ci, peuvent être cités les objectifs suivants :
 
 - la réduction des délais de recrutement des agents formés dans les IRA.
 
-#### Financements de l’État
-
 <!-- tableau id=p080-t289 pages=80 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -3428,7 +3227,9 @@ La justification du niveau de l’enveloppe de crédits demandés en PLF 2006 fi
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p080-t481 pages=80 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p080-t481 pages=80 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -3440,7 +3241,9 @@ Budget prévisionnel 2005
 
 Il convient de relever que la subvention allouée par l’État représente 95 % des ressources des opérateurs que sont les IRA. Leurs ressources propres sont pour l’essentiel issues des prestations de service en matière de formation continue.
 
-<!-- tableau id=p080-t608 pages=80 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p080-t608 pages=80 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Formation initiale | 23.247 | 2.231 |  | 25.478 |
@@ -3453,16 +3256,13 @@ La répartition par nature des dépenses des opérateurs a été effectuée à p
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 81 -->
 
 Les dépenses ont été ventilées par destination à partir des éléments de comptabilité analytique des IRA. Par convention, les dépenses non directement imputables de manière primaire sur les destinations « formation initiale » ou « formation continue » ont été affectées à une destination « soutien ». Tel est le cas, en particulier, pour la totalité des dépenses d’investissement.
 
 Les charges de personnels représentent 85 % des dépenses des opérateurs. Il convient de noter que 75 % des charges de personnel permettent d’assurer la prise en charge de la rémunération des élèves attachés en formation au sein des établissements. La rémunération des personnels des IRA (19 %), quelle que soit leur situation statutaire, et celle des intervenants et jurys (6%) constituent le solde des charges de personnels.
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p081-t212 pages=81 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3475,7 +3275,6 @@ Les IRA assurent la rémunération de l’ensemble des personnels qui y sont en 
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 82 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3507,12 +3306,9 @@ Action sociale interministérielle
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
-<!-- pied-page: 83 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p083-t146 pages=83 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |

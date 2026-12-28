@@ -28,7 +28,7 @@ Sébastien Lecornu
 premier ministre
 
 <!-- tableau id=p001-t005 feuille="01_1_Sébastien Lecornu" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Effectifs physiques
 <!-- /tableau -->
 
 <!-- tableau id=p001-t033 feuille="01_1_Sébastien Lecornu" plage=A33:M52 -->
-Cabinet militaire
+- **Titre** : Cabinet militaire
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ Sébastien Lecornu
 premier ministre
 
 <!-- tableau id=p002-t005 feuille="01_2_Sébastien Lecornu" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -85,7 +85,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p002-t031 feuille="01_2_Sébastien Lecornu" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 6 300 000 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 6 300 000 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 6 300 000 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ Laurent Panifous
 ministre délégué auprès du premier ministre chargé des relations avec le parlement
 
 <!-- tableau id=p003-t005 feuille="02_1_Laurent Panifous" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -132,7 +132,7 @@ Laurent Panifous
 ministre délégué auprès du premier ministre chargé des relations avec le parlement
 
 <!-- tableau id=p004-t005 feuille="02_2_Laurent Panifous" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -142,7 +142,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p004-t031 feuille="02_2_Laurent Panifous" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 450 000 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 450 000 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -162,7 +162,7 @@ Aurore Bergé
 ministre déléguée auprès du premier ministre chargée de l'égalité entre les femmes et les hommes et de la lutte contre les discriminations
 
 <!-- tableau id=p005-t005 feuille="03_1_Aurore Bergé" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ Aurore Bergé
 ministre déléguée auprès du premier ministre chargée de l'égalité entre les femmes et les hommes et de la lutte contre les discriminations
 
 <!-- tableau id=p006-t005 feuille="03_2_Aurore Bergé" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -199,7 +199,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p006-t031 feuille="03_2_Aurore Bergé" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 350 000 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -219,7 +219,7 @@ Maud Brégeon
 ministre déléguée porte-parole du gouvernement auprés du premier ministre et ministre déléguée chargée de l'energie auprès du ministre de l'economie et de la souveraineté industrielle énergétique et numérique
 
 <!-- tableau id=p007-t005 feuille="04_1_Maud Brégeon" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -246,7 +246,7 @@ Maud Brégeon
 ministre déléguée porte-parole du gouvernement auprés du premier ministre et ministre déléguée chargée de l'energie auprès du ministre de l'economie et de la souveraineté industrielle énergétique et numérique
 
 <!-- tableau id=p008-t005 feuille="04_2_Maud Brégeon" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -256,7 +256,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p008-t031 feuille="04_2_Maud Brégeon" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 350 000 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -276,7 +276,7 @@ Indemnité pour sujétions particulières
 ministre de l'éducation nationale
 
 <!-- tableau id=p009-t005 feuille="05_1_Édouard Geffray" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -303,7 +303,7 @@ Effectifs physiques
 ministre de l'éducation nationale
 
 <!-- tableau id=p010-t005 feuille="05_2_Édouard Geffray" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,7 +313,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p010-t031 feuille="05_2_Édouard Geffray" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 890 128 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 890 128 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 956 380 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -333,7 +333,7 @@ Philippe Baptiste
 ministre de l'enseignement supérieur de la recherche et de l'espace
 
 <!-- tableau id=p011-t005 feuille="06_1_Philippe Baptiste" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -360,7 +360,7 @@ Philippe Baptiste
 ministre de l'enseignement supérieur de la recherche et de l'espace
 
 <!-- tableau id=p012-t005 feuille="06_2_Philippe Baptiste" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -370,7 +370,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p012-t031 feuille="06_2_Philippe Baptiste" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 662 488 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 662 488 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 711 795 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -390,7 +390,7 @@ Naïma Moutchou
 ministre des outre-mer
 
 <!-- tableau id=p013-t005 feuille="07_1_Naïma Moutchou" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,7 +417,7 @@ Naïma Moutchou
 ministre des outre-mer
 
 <!-- tableau id=p014-t005 feuille="07_2_Naïma Moutchou" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -427,7 +427,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p014-t031 feuille="07_2_Naïma Moutchou" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 582 228 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 582 228 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 625 270 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -447,7 +447,7 @@ Gérald Darmanin
 garde des sceaux ministre de la justice
 
 <!-- tableau id=p015-t005 feuille="08_1_Gérald Darmanin" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -474,7 +474,7 @@ Gérald Darmanin
 garde des sceaux ministre de la justice
 
 <!-- tableau id=p016-t005 feuille="08_2_Gérald Darmanin" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -484,7 +484,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p016-t031 feuille="08_2_Gérald Darmanin" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 1 218 841 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 1 218 841 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 1 234 881 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -504,7 +504,7 @@ Laurent Nunès
 ministre de l'intérieur
 
 <!-- tableau id=p017-t005 feuille="09_1_Laurent Nunès" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -531,7 +531,7 @@ Laurent Nunès
 ministre de l'intérieur
 
 <!-- tableau id=p018-t005 feuille="09_2_Laurent Nunès" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -541,7 +541,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p018-t031 feuille="09_2_Laurent Nunès" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 1 508 893 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 1 508 893 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 1 485 401 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -561,7 +561,7 @@ Jean-Pierre Farandou
 ministre du travail et des solidarités
 
 <!-- tableau id=p019-t005 feuille="10_1_Jean-Pierre Farandou" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +588,7 @@ Jean-Pierre Farandou
 ministre du travail et des solidarités
 
 <!-- tableau id=p020-t005 feuille="10_2_Jean-Pierre Farandou" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -598,7 +598,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p020-t031 feuille="10_2_Jean-Pierre Farandou" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 762 520 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 762 520 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 722 760 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -618,7 +618,7 @@ Stéphanie Rist
 ministre de la santé des familles de l'autonomie et des personnes handicapées
 
 <!-- tableau id=p021-t005 feuille="11_1_Stéphanie Rist" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -645,7 +645,7 @@ Stéphanie Rist
 ministre de la santé des familles de l'autonomie et des personnes handicapées
 
 <!-- tableau id=p022-t005 feuille="11_2_Stéphanie Rist" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,7 +655,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p022-t031 feuille="11_2_Stéphanie Rist" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 710 380 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 710 380 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 623 520 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -675,7 +675,7 @@ Camille Galliard-Minier
 ministre déléguée auprès de la ministre de la santé des familles de l'autonomie et des personnes handicapées chargée de l'autonomie et des personnes handicapées
 
 <!-- tableau id=p023-t005 feuille="12_1_Camille Galliard-Minier" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -702,7 +702,7 @@ Camille Galliard-Minier
 ministre déléguée auprès de la ministre de la santé des familles de l'autonomie et des personnes handicapées chargée de l'autonomie et des personnes handicapées
 
 <!-- tableau id=p024-t005 feuille="12_2_Camille Galliard-Minier" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -712,7 +712,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p024-t031 feuille="12_2_Camille Galliard-Minier" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 418 260 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 418 260 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 381 320 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -732,7 +732,7 @@ Roland Lescure
 ministre de l'économie des finances et de la souveraineté industrielle énergétique et numérique
 
 <!-- tableau id=p025-t005 feuille="13_1_Roland Lescure" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -759,7 +759,7 @@ Roland Lescure
 ministre de l'économie des finances et de la souveraineté industrielle énergétique et numérique
 
 <!-- tableau id=p026-t005 feuille="13_2_Roland Lescure" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -769,7 +769,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p026-t031 feuille="13_2_Roland Lescure" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 544 962 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 544 962 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 589 304 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -789,7 +789,7 @@ David Amiel
 ministre de l'action et des comptes publics
 
 <!-- tableau id=p027-t005 feuille="14_1_David Amiel" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -816,7 +816,7 @@ David Amiel
 ministre de l'action et des comptes publics
 
 <!-- tableau id=p028-t005 feuille="14_2_David Amiel" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -826,7 +826,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p028-t031 feuille="14_2_David Amiel" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 478 022 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 478 022 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 572 524 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -846,7 +846,7 @@ Anne Le Henanff
 ministre déléguée auprès du ministre de l'économie des finances et de la souveraineté industrielle énergétique et numérique chargée de l'intelligence artificielle et du numérique
 
 <!-- tableau id=p029-t005 feuille="15_1_Anne Le Henanff" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -873,7 +873,7 @@ Anne Le Henanff
 ministre déléguée auprès du ministre de l'économie des finances et de la souveraineté industrielle énergétique et numérique chargée de l'intelligence artificielle et du numérique
 
 <!-- tableau id=p030-t005 feuille="15_2_Anne Le Henanff" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,7 +883,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p030-t031 feuille="15_2_Anne Le Henanff" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 266 991 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 266 991 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 248 173 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -903,7 +903,7 @@ Catherine Vautrin
 ministre des armées et des anciens combattants
 
 <!-- tableau id=p031-t005 feuille="16_1_Catherine Vautrin" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -924,7 +924,7 @@ Effectifs physiques
 <!-- /tableau -->
 
 <!-- tableau id=p031-t033 feuille="16_1_Catherine Vautrin" plage=A33:M52 -->
-Cabinet militaire
+- **Titre** : Cabinet militaire
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -950,7 +950,7 @@ Catherine Vautrin
 ministre des armées et des anciens combattants
 
 <!-- tableau id=p032-t005 feuille="16_2_Catherine Vautrin" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -960,7 +960,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p032-t031 feuille="16_2_Catherine Vautrin" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 1 190 000 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 1 190 000 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 1 316 000 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -980,7 +980,7 @@ Alice Rufo
 ministre déléguée auprès de la ministre des armées et des anciens combattants
 
 <!-- tableau id=p033-t005 feuille="17_1_Alice Rufo" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1007,7 +1007,7 @@ Alice Rufo
 ministre déléguée auprès de la ministre des armées et des anciens combattants
 
 <!-- tableau id=p034-t005 feuille="17_2_Alice Rufo" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1017,7 +1017,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p034-t031 feuille="17_2_Alice Rufo" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 254 352 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 254 352 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 230 000 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1037,7 +1037,7 @@ Catherine Pégard
 ministre de la culture
 
 <!-- tableau id=p035-t005 feuille="18_1_Catherine Pégard" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,7 +1064,7 @@ Catherine Pégard
 ministre de la culture
 
 <!-- tableau id=p036-t005 feuille="18_2_Catherine Pégard" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1074,7 +1074,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p036-t031 feuille="18_2_Catherine Pégard" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 655 558 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 655 558 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 692 179 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1094,7 +1094,7 @@ Françoise Gatel
 ministre de l'aménagement du territoire et de la décentralisation
 
 <!-- tableau id=p037-t005 feuille="19_1_Françoise Gatel" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,7 +1121,7 @@ Françoise Gatel
 ministre de l'aménagement du territoire et de la décentralisation
 
 <!-- tableau id=p038-t005 feuille="19_2_Françoise Gatel" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1131,7 +1131,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p038-t031 feuille="19_2_Françoise Gatel" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 480 898 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 480 898 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 687 608 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1151,7 +1151,7 @@ Philippe Tabarot
 ministre des transports
 
 <!-- tableau id=p039-t005 feuille="20_1_Philippe Tabarot" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,7 +1178,7 @@ Philippe Tabarot
 ministre des transports
 
 <!-- tableau id=p040-t005 feuille="20_2_Philippe Tabarot" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1188,7 +1188,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p040-t031 feuille="20_2_Philippe Tabarot" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 523 866 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 523 866 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 556 760 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1208,7 +1208,7 @@ Michel Fournier
 ministre délégué auprès de la ministre de l'aménagement du territoire et de la décentralisation chargé de la ruralité
 
 <!-- tableau id=p041-t005 feuille="21_1_Michel Fournier" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1235,7 +1235,7 @@ Michel Fournier
 ministre délégué auprès de la ministre de l'aménagement du territoire et de la décentralisation chargé de la ruralité
 
 <!-- tableau id=p042-t005 feuille="21_2_Michel Fournier" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,7 +1245,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p042-t031 feuille="21_2_Michel Fournier" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 378 850 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 378 850 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 433 030 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1265,7 +1265,7 @@ Jean-Noël BARROT
 ministre de l'europe et des affaires étrangères
 
 <!-- tableau id=p043-t005 feuille="22_1_Jean-Noël BARROT" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1292,7 +1292,7 @@ Jean-Noël BARROT
 ministre de l'europe et des affaires étrangères
 
 <!-- tableau id=p044-t005 feuille="22_2_Jean-Noël BARROT" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1302,7 +1302,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p044-t031 feuille="22_2_Jean-Noël BARROT" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 1 229 122 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 1 229 122 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 1 169 336 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1322,7 +1322,7 @@ Benjamin HADDAD
 ministre délégué chargé de l'europe
 
 <!-- tableau id=p045-t005 feuille="23_1_Benjamin HADDAD" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,7 +1349,7 @@ Benjamin HADDAD
 ministre délégué chargé de l'europe
 
 <!-- tableau id=p046-t005 feuille="23_2_Benjamin HADDAD" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1359,7 +1359,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p046-t031 feuille="23_2_Benjamin HADDAD" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 440 192 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 440 192 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 394 544 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1379,7 +1379,7 @@ Nicolas Forissier
 ministre délégué auprès du ministre de l'europe et des affaires étrangères chargé du commerce extérieur et de l'attractivité
 
 <!-- tableau id=p047-t005 feuille="24_1_Nicolas Forissier" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1406,7 +1406,7 @@ Nicolas Forissier
 ministre délégué auprès du ministre de l'europe et des affaires étrangères chargé du commerce extérieur et de l'attractivité
 
 <!-- tableau id=p048-t005 feuille="24_2_Nicolas Forissier" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1416,7 +1416,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p048-t031 feuille="24_2_Nicolas Forissier" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 376 518 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 376 518 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 426 720 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1436,7 +1436,7 @@ Indemnité pour sujétions particulières
 ministre déléguée auprès du ministre de l'europe et des affaires étrangères chargée de la francophonie des partenariats internationaux et des français de l'étranger
 
 <!-- tableau id=p049-t005 feuille="25_1_Éléonore Caroit" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1463,7 +1463,7 @@ Effectifs physiques
 ministre déléguée auprès du ministre de l'europe et des affaires étrangères chargée de la francophonie des partenariats internationaux et des français de l'étranger
 
 <!-- tableau id=p050-t005 feuille="25_2_Éléonore Caroit" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1473,7 +1473,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p050-t031 feuille="25_2_Éléonore Caroit" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 503 368 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 503 368 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 455 682 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1493,7 +1493,7 @@ Monique Barbut
 ministre de la transition écologique de la biodiversité et des négociations internationales sur le climat et la nature
 
 <!-- tableau id=p051-t005 feuille="26_1_Monique Barbut" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1520,7 +1520,7 @@ Monique Barbut
 ministre de la transition écologique de la biodiversité et des négociations internationales sur le climat et la nature
 
 <!-- tableau id=p052-t005 feuille="26_2_Monique Barbut" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1530,7 +1530,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p052-t031 feuille="26_2_Monique Barbut" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 500 402 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 500 402 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 719 430 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1550,7 +1550,7 @@ Annie Genevard
 ministre de l'agriculture de l'agro-alimentaire et de la souveraineté alimentaire
 
 <!-- tableau id=p053-t005 feuille="27_1_Annie Genevard" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1577,7 +1577,7 @@ Annie Genevard
 ministre de l'agriculture de l'agro-alimentaire et de la souveraineté alimentaire
 
 <!-- tableau id=p054-t005 feuille="27_2_Annie Genevard" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1587,7 +1587,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p054-t031 feuille="27_2_Annie Genevard" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 580 076 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 580 076 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 649 092 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1607,7 +1607,7 @@ Marina Ferrari
 ministre des sports de la jeunesse et de la vie associative
 
 <!-- tableau id=p055-t005 feuille="28_1_Marina Ferrari" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1634,7 +1634,7 @@ Marina Ferrari
 ministre des sports de la jeunesse et de la vie associative
 
 <!-- tableau id=p056-t005 feuille="28_2_Marina Ferrari" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1644,7 +1644,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p056-t031 feuille="28_2_Marina Ferrari" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 623 432 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 623 432 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 517 420 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1664,7 +1664,7 @@ Jean-Didier Berger
 ministre délégué auprès du ministre de l'intérieur
 
 <!-- tableau id=p057-t005 feuille="29_1_Jean-Didier Berger" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1691,7 +1691,7 @@ Jean-Didier Berger
 ministre délégué auprès du ministre de l'intérieur
 
 <!-- tableau id=p058-t005 feuille="29_2_Jean-Didier Berger" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1701,7 +1701,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p058-t031 feuille="29_2_Jean-Didier Berger" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 260 442 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 260 442 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1721,7 +1721,7 @@ Marie-Pierre Vedrenne
 ministre déléguée auprès du ministre de l'intérieur chargée de la citoyenneté
 
 <!-- tableau id=p059-t005 feuille="30_1_Marie-Pierre Vedrenne" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1748,7 +1748,7 @@ Marie-Pierre Vedrenne
 ministre déléguée auprès du ministre de l'intérieur chargée de la citoyenneté
 
 <!-- tableau id=p060-t005 feuille="30_2_Marie-Pierre Vedrenne" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,7 +1758,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p060-t031 feuille="30_2_Marie-Pierre Vedrenne" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 216 598 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 216 598 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1778,7 +1778,7 @@ Sabrina Roubache
 ministre déléguée auprès du ministre du travail et des solidarités et du ministre de l'éducation nationale chargée de l'enseignement et de la formation professionnels et de l'apprentissage
 
 <!-- tableau id=p061-t005 feuille="31_1_Sabrina Roubache" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1805,7 +1805,7 @@ Sabrina Roubache
 ministre déléguée auprès du ministre du travail et des solidarités et du ministre de l'éducation nationale chargée de l'enseignement et de la formation professionnels et de l'apprentissage
 
 <!-- tableau id=p062-t005 feuille="31_2_Sabrina Roubache" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1815,7 +1815,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p062-t031 feuille="31_2_Sabrina Roubache" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 484 620 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 484 620 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1835,7 +1835,7 @@ Sébastien Martin
 ministre délégué auprès du ministre de l'économie des finances et de la souveraineté industrielle énergétique et numérique chargé de l'industrie
 
 <!-- tableau id=p063-t005 feuille="32_1_Sébastien Martin" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1862,7 +1862,7 @@ Sébastien Martin
 ministre délégué auprès du ministre de l'économie des finances et de la souveraineté industrielle énergétique et numérique chargé de l'industrie
 
 <!-- tableau id=p064-t005 feuille="32_2_Sébastien Martin" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1872,7 +1872,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p064-t031 feuille="32_2_Sébastien Martin" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 304 971 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 304 971 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1892,7 +1892,7 @@ Serge Papin
 ministre des petites et moyennes entreprises du commerce de l'artisanat du tourisme et du pouvoir d'achat
 
 <!-- tableau id=p065-t005 feuille="33_1_Serge Papin" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1919,7 +1919,7 @@ Serge Papin
 ministre des petites et moyennes entreprises du commerce de l'artisanat du tourisme et du pouvoir d'achat
 
 <!-- tableau id=p066-t005 feuille="33_2_Serge Papin" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1929,7 +1929,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p066-t031 feuille="33_2_Serge Papin" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 401 607 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 401 607 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -1949,7 +1949,7 @@ Vincent Jeanbrun
 ministre de la ville et du logement
 
 <!-- tableau id=p067-t005 feuille="34_1_Vincent Jeanbrun" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1976,7 +1976,7 @@ Vincent Jeanbrun
 ministre de la ville et du logement
 
 <!-- tableau id=p068-t005 feuille="34_2_Vincent Jeanbrun" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1986,7 +1986,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p068-t031 feuille="34_2_Vincent Jeanbrun" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 431 370 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 431 370 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 511 032 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -2006,7 +2006,7 @@ Catherine Chabaud
 ministre déléguée auprès de la ministre de la transition écologique de la biodiversité et des négociations internationales sur le climat et la nature chargée de la mer et de la pêche
 
 <!-- tableau id=p069-t005 feuille="35_1_Catherine Chabaud" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2033,7 +2033,7 @@ Catherine Chabaud
 ministre déléguée auprès de la ministre de la transition écologique de la biodiversité et des négociations internationales sur le climat et la nature chargée de la mer et de la pêche
 
 <!-- tableau id=p070-t005 feuille="35_2_Catherine Chabaud" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2043,7 +2043,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p070-t031 feuille="35_2_Catherine Chabaud" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 383 648 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 383 648 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |
@@ -2063,7 +2063,7 @@ Mathieu Lefèvre
 ministre délégué auprès de la ministre de la transition écologique de la biodiversité et des négociations internationales sur le climat et la nature chargé de la transition écologique
 
 <!-- tableau id=p071-t005 feuille="36_1_Mathieu Lefèvre" plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2026 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2026 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2026 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2026 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2026 › Total › Hommes | Effectif physique au 1er juillet 2026 › Total › Femmes | Effectif physique au 1er juillet 2026 › Total 2026 | 1er juillet 2025 › Total › Hommes | 1er juillet 2025 › Total › Femmes | 1er juillet 2025 › Total 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2090,7 +2090,7 @@ Mathieu Lefèvre
 ministre délégué auprès de la ministre de la transition écologique de la biodiversité et des négociations internationales sur le climat et la nature chargé de la transition écologique
 
 <!-- tableau id=p072-t005 feuille="36_2_Mathieu Lefèvre" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Fonctionnaires affectés › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels issus de l'administration › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Personnels recrutés sur contrat › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Moyenne des 3 rémunérations maximales | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Rémunération moyenne | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › personnels mis à disposition › Montant brut annuel | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Effectif | Année 2026 (sur la base des effectifs au 1er juillet 2026) › Total › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels issus de l'administration › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Personnels recrutés sur contrat › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › personnels mis à disposition › Montant brut annuel | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Moyenne des 3 rémunérations maximales | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Rémunération moyenne | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Effectif | Année 2025 (sur la base des effectifs au 1er juillet 2025) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2100,7 +2100,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p072-t031 feuille="36_2_Mathieu Lefèvre" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2026 › Dotation annuelle › 410 238 › Consommation du 1er janvier au 1er juillet 2026 | 2026 › Dotation annuelle › 410 238 › Consommation prévisionnelle 2026 | 2025 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2025 |
 | --- | --- | --- | --- |

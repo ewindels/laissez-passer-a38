@@ -32,7 +32,6 @@ errata: []
 ##### Avril 2021
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Sommaire
 
@@ -66,7 +65,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 <!-- sommaire -->
   - C - La traçabilité insuffisante des recettes liées aux investissements d’avenir — p. 87
@@ -99,7 +97,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -116,7 +113,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Procédures et méthodes
 
@@ -136,7 +132,6 @@ Ces travaux et leurs suites sont réalisés par les six chambres que comprend la
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Trois principes fondamentaux gouvernent l’organisation et l’activité
 
@@ -153,7 +148,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 Le projet de rapport soumis à la chambre du conseil a été préparé par une formation interchambres présidée par M. Charpy, président de chambre, et composée de MM. Barbé, Guibert, Viola, Laboureix, Mme Périn, M. Rolland, Mme Fontaine, M. Chailland, Mme Soussia, M. Giannesini, Mme de Mazières, conseillers maîtres, et M. Guéné, conseiller maître en service extraordinaire. M. Ferriol, avocat général, représentait la procureure générale.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -176,7 +170,6 @@ Ces 65 analyses sont consultables sur le site internet de la Cour des comptes : 
 Le rapport de la Cour des comptes sur le budget de l’État est accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Il est également diffusé par La Documentation française.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Délibéré
 
@@ -190,7 +183,6 @@ Ont participé au délibéré : M. Moscovici, Premier président, MM. Morin, And
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Ont été entendus :
 
@@ -207,7 +199,6 @@ M. Thornary, secrétaire général, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 7 avril 2021.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Synthèse
 
@@ -225,7 +216,6 @@ S’agissant des aides aux entreprises, l’État est également intervenu en ap
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Enfin, l’État a apporté des aides financières aux collectivités territoriales, afin de compenser leurs pertes de recettes fiscales. Il a également contribué au financement du plan de soutien mis en place par l’Union européenne.
 
@@ -242,7 +232,6 @@ Du fait du coût budgétaire de la crise, le déficit de l’État a considérab
 L’augmentation du déficit budgétaire par rapport à la prévision initiale (84,9 Md€) est toutefois inférieure à l’incidence de la crise (92,7 Md€), quelques évènements ayant joué favorablement sur le solde de l’État : une moindre charge de la dette (2,4 Md€), des encaissements exceptionnels de recettes non fiscales (3,7 Md€), le rattachement de fonds de concours pour un montant particulièrement élevé (+5,9 Md€ par rapport à la prévision initiale).
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 SYNTHÈSE
 
@@ -266,7 +255,6 @@ Les interventions de l’État en réponse à la crise sanitaire ont été port�
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 - la prévision de solde des comptes spéciaux, quasi nulle en loi de finances initiale, a été progressivement dégradée jusqu’à ‑ 9,9 Md€ dans la quatrième loi de finances rectificative.
 
@@ -281,7 +269,6 @@ Les importants reports de crédits sur l’année 2021 qui résultent de la sous
 En ce qui concerne les recettes fiscales, l’exécution se situe légèrement au-dessus de la prévision de la dernière loi de finances rectificatives (+ 6,7 Md€), mais l’écart est beaucoup plus élevé avec celle de la troisième loi de finances rectificative (+ 28,8 Md€). Sans méconnaître le contexte d’incertitude qui a prévalu tout au long de l’année, ces aléas dans les prévisions de recettes fiscales renforcent l’intérêt d’une expertise complémentaire de celle du Gouvernement qui permette un examen ex ante du réalisme des prévisions de recettes et de dépenses des administrations publiques dans les lois financières annuelles.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 SYNTHÈSE
 
@@ -305,7 +292,6 @@ Comme l’an dernier, la Cour a étendu son analyse des dépenses, au-delà du s
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Cet ensemble compte les budgets annexes et les comptes spéciaux, dont les dépenses représentent 19,6 Md€ en 2020 (après déduction des doubles comptes), en légère baisse par rapport à 2019 à la suite de la suppression de deux comptes spéciaux. Ils ne bénéficient pas d’un examen parlementaire aussi approfondi que le budget général, et le pilotage de leurs dépenses n’est que partiel.
 
@@ -318,7 +304,6 @@ Enfin, les ressources et les dépenses des fonds sans personnalité juridique, v
 Au terme de son analyse, la Cour formule plusieurs recommandations. Pour l’année 2020, la Cour s’est attachée à réduire le nombre des recommandations (5 contre 10 l’année dernière) et à renvoyer plus largement à celles figurant dans les notes d’exécution budgétaire et au rapport sur la réforme du cadre organique et de la gouvernance des finances publiques.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Récapitulatif des recommandations2
 
@@ -335,7 +320,6 @@ Au terme de son analyse, la Cour formule plusieurs recommandations. Pour l’ann
 [^2]: 2 Toutes les recommandations s’adressent au ministre de l’économie, des finances et de la relance.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Introduction
 
@@ -351,7 +335,6 @@ Une analyse détaillée de l’exécution budgétaire en 2020 est présentée da
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Le premier chapitre analyse les résultats de l’année. Il examine l’évolution du solde budgétaire et de ses grandes composantes, recettes et dépenses du budget général, budgets annexes et comptes spéciaux. Il propose une évaluation du coût budgétaire de la crise en 2020. Conséquence du niveau élevé du déficit budgétaire, la dette de l’État progresse fortement en 2020, ce qui augmentera significativement les besoins de financement au cours des 10 prochaines années.
 
@@ -364,7 +347,6 @@ Le quatrième chapitre examine, au-delà des crédits du budget général, les a
 Ces développements conduisent la Cour à formuler au cours du rapport cinq recommandations.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Chapitre I
 
@@ -374,12 +356,9 @@ Le déficit budgétaire de l’État s’est élevé à 178,0 Md€ en 2020. Sa 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
-
-###### Tableau n° 1 : formation du solde budgétaire 20205 (en Md€)
 
 <!-- tableau id=p024-t198 pages=24 -->
-Tableau n° 1 : formation du solde budgétaire 20205 (en Md€)
+- **Titre** : Tableau n° 1 : formation du solde budgétaire 20205 (en Md€)
 
 |  | Exéc. 2019 | LFI 2020 | LFR1 2020 | LFR2 2020 | LFR3 2020 | LFR4 2020 | Exéc. 2020 | Écart exéc. - LFI 2020 | Écart exéc. 2020 - 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -403,14 +382,13 @@ Tableau n° 1 : formation du solde budgétaire 20205 (en Md€)
 | Solde comptes d'opérations monétaires | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | -0,1 | -0,1 |
 | Solde comptes spéciaux (l) | 4,1 | -0,1 | -2,6 | -4,7 | -7,1 | -9,9 | -5,4 | -5,4 | -9,5 |
 | Solde général (j + k + l) | -92,7 | -93,1 | -109,0 | -185,5 | -225,1 | -223,3 | -178,0 | -84,9 | -85,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget R & D : remboursements et dégrèvements ; PSR : prélèvements sur recettes Dans ce tableau, comme dans le reste du rapport, une totalisation peut légèrement différer de l’addition de ses composantes, du fait d’arrondis.
+- **Source** : Cour des comptes – données direction du budget R & D : remboursements et dégrèvements ; PSR : prélèvements sur recettes Dans ce tableau, comme dans le reste du rapport, une totalisation peut légèrement différer de l’addition de ses composantes, du fait d’arrondis.
+<!-- /tableau -->
 
 [^5]: 5 La présentation de ce tableau est modifiée sur un point par rapport aux rapports précédents : les fonds de concours sont inclus dans les recettes, alors qu’ils étaient déduits des dépenses précédemment.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -434,7 +412,6 @@ En 2019, deux évènements avaient contribué à dégrader temporairement le sol
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Plutôt que de contribuer à réduire le déficit budgétaire, cette augmentation des recettes était toutefois en grande partie utilisée pour financer de nouvelles baisses d’impôts, accroître les dépenses du budget général (+ 6,5 Md€ selon la loi de finances initiale pour 2020, malgré une baisse de la charge de la dette de 1,9 Md€), financer un transfert de TVA aux régimes de sécurité sociale, et prendre en charge l’augmentation attendue du coût des contentieux fiscaux et la dégradation du solde des comptes spéciaux.
 
@@ -447,7 +424,6 @@ En réponse à la crise sanitaire, le Gouvernement a imposé dès le mois de mar
 [^7]: 7 Les créances de CICE acquises par les entreprises jusqu’en 2018 se traduiront par des paiements pour l’État, pour un montant décroissant, jusqu’en 2024. Les allègements de charges sociales, qui ont remplacé le CICE à compter de 2019, ont un coût immédiat pour l’État. 8 Dont 5,1 Md€ au titre d’un mois supplémentaire d’encaissements du PAS, 11,1 Md€ en raison de la réduction du coût du CICE et 5,9 Md€ d’effet « retour » de la transformation du CICE en allégements de cotisations sociales, dont le renforcement induit une augmentation des assiettes de l’impôt sur le revenu et l’impôt sur les sociétés.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -473,7 +449,6 @@ Dans son projet de loi, le Gouvernement prévoyait une diminution du PIB de 1,0 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 10,7 Md€, et le solde des comptes spéciaux de 2,5 Md€11, ces révisions étant partiellement compensées par l’augmentation des recettes non fiscales de 3,5 Md€12.
 
@@ -490,7 +465,6 @@ Les crédits du budget général étaient au total augmentés de 38 Md€, princ
 [^11]: 11 Dont 2 Md€ pour le compte d’affectation spéciale Participations financières de l’État en raison de la suspension du projet de privatisation d’Aéroports de Paris, et d’une première avance de 0,5 Md€ accordée au budget annexe Contrôle et exploitation aériens. 12 Cette hausse résultait de l’enregistrement du produit de la convention judiciaire d’intérêt public signée par Airbus et d’amendes prononcées par l’Autorité de la concurrence.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -512,7 +486,6 @@ Des plans d’aides sectoriels ont été mis en place, au bénéfice notamment d
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Des aides aux collectivités territoriales ont également été prévues, visant à compenser les pertes de recettes fiscales. Quatre nouveaux prélèvements sur recettes exceptionnels ont mis été en place, à destination respectivement des collectivités du bloc communal, des régions d’outre-mer, de la collectivité de Corse et des collectivités d’outre-mer. Les montants versés devaient compenser les pertes sur un panier de recettes constatées en 2020 par rapport à la moyenne sur la période 2017-2019. Par ailleurs, un nouveau programme du compte de concours financiers Avances aux collectivités territoriales a été créé pour permettre le versement d’avances (à hauteur de 2 Md€ en 2020) aux départements dont la situation financière était fragilisée par la perte de recettes de droits de mutation à titre onéreux (DMTO) en 2020. Ces avances seront remboursables par prélèvements de douzième de fiscalité sur une période de trois ans à compter du moment où la recette de DMTO aura dépassé son niveau de 2019.
 
@@ -527,7 +500,6 @@ Dans le contexte de l’instauration d’un second confinement à compter du 29 
 [^16]: 16 Haut conseil des finances publiques, Avis n° HCFP-2020-4 relatif au troisième projet de loi de finances rectificative pour 2020, 8 juin 2020. 17 Dont -2,0 Md€ sur le compte de concours financiers Avances aux collectivités territoriales.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -543,7 +515,6 @@ Au total, les ouvertures de crédits sur le budget général s’élevaient à 1
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Dans ce projet de quatrième loi de finances rectificative, la prévision d’évolution du PIB en 2020 était de ‑ 11 %, comme dans la troisième loi de finances rectificative19. La prévision de recettes a été toutefois nettement réévaluée, à hauteur de 23,2 Md€, dont 22,0 Md€ pour les recettes fiscales20. Cette amélioration faisait plus que compenser les ouvertures de crédits (18,7 Md€) et la nouvelle dégradation du solde des comptes spéciaux21 (‑2,7 Md€). Le déficit du budget de l’État était ainsi légèrement revu à la baisse, de 1,8 Md€.
 
@@ -560,16 +531,13 @@ Au total, la prévision de déficit a été accrue de 130,1 Md€ par rapport à
 [^19]: 19 Entre ces deux textes, la prévision d’évolution du PIB en 2020 avait été ramenée à ‑ 10 % dans le projet de loi de finances pour 2021 présenté le 28 septembre 2020. 20 Dont 16,9 Md€ sur le seul impôt sur les sociétés. 21 Du fait notamment d’avances au profit d’Île-de-France Mobilités (1,2 Md€), des autres autorités organisatrices de la mobilité (0,8 Md€) et du budget annexe Contrôle et exploitation aériens (0,2 Md€).
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
 33
 
-###### Tableau n° 2 : solde budgétaire de l’État dans la loi de finances initiale et les quatre lois de finances rectificatives de 2020 (Md€)
-
 <!-- tableau id=p033-t210 pages=33 -->
-Tableau n° 2 : solde budgétaire de l’État dans la loi de finances initiale et les quatre lois de finances rectificatives de 2020 (Md€)
+- **Titre** : Tableau n° 2 : solde budgétaire de l’État dans la loi de finances initiale et les quatre lois de finances rectificatives de 2020 (Md€)
 
 |  | LFI 2020 | LFR1 2020 | LFR2 2020 | LFR3 2020 | LFR4 2020 | Écart LFR4 - LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -584,9 +552,9 @@ Tableau n° 2 : solde budgétaire de l’État dans la loi de finances initiale 
 | Solde des budgets annexes | 0,0 | 0,0 | -0,2 | -0,2 | -0,1 | -0,1 |
 | Solde comptes spéciaux | -0,1 | -2,6 | -4,7 | -7,1 | -9,9 | -9,8 |
 | Solde général | -93,1 | -109,0 | -185,5 | -225,1 | -223,3 | -130,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes - données direction du budget PSR : prélèvements sur recettes
+- **Source** : Cour des comptes - données direction du budget PSR : prélèvements sur recettes
+<!-- /tableau -->
 
 ##### 3 - Un déficit constaté très supérieur aux niveaux observés lors de la crise de 2008
 
@@ -598,7 +566,6 @@ Après avoir lentement régressé entre les années 2010 et 2017, le déficit bu
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Graphique n° 1 : solde budgétaire de l’État 2007-2020 (Md€)
 
@@ -611,7 +578,6 @@ Si l’ampleur de l’augmentation du déficit est comparable en 2009 et en 2020
 Source : lois de règlement de 2008 à 2019 ; données direction du budget pour 2020 BG : budget général ; BA : budgets annexes ; CS : comptes spéciaux Note : le graphique montre l’effet de chaque composante sur la variation du solde budgétaire ; une augmentation des recettes a un effet positif sur le solde ; c’est l’inverse pour les dépenses, un effet positif sur le solde résulte de leur diminution.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -623,10 +589,8 @@ Le déficit budgétaire de l’État constaté en 2020 s’élève à 178,0 Md�
 
 Le déficit budgétaire est toutefois en retrait de 45,3 Md€ par rapport à la prévision de la quatrième loi de finances rectificative. Les dépenses du budget général sont inférieures de 29,8 Md€, les ouvertures de crédits sur la mission Plan d’urgence face à la crise sanitaire ayant été très supérieures à la réalité des besoins de l’exercice. Les recettes fiscales atteignent un niveau légèrement supérieur à la prévision de la quatrième loi de finances rectificative (+ 6,7 Md€). Selon l’estimation publiée par l’Insee à la fin du mois de février 202123, le recul du PIB en 2020 aurait été moins prononcé (- 8,2 %) que prévu dans la quatrième loi de finances rectificative (‑ 11 %).
 
-###### Tableau n° 3 : solde budgétaire de l’État dans la loi de finances initiale et en exécution en 2020 (Md€)
-
 <!-- tableau id=p035-t443 pages=35 -->
-Tableau n° 3 : solde budgétaire de l’État dans la loi de finances initiale et en exécution en 2020 (Md€)
+- **Titre** : Tableau n° 3 : solde budgétaire de l’État dans la loi de finances initiale et en exécution en 2020 (Md€)
 
 |  | LFI 2020 | LFR4 2020 | Exécution 2020 | Écart exécution - LFI | Écart exécution - LFR4 |
 | --- | --- | --- | --- | --- | --- |
@@ -641,15 +605,14 @@ Tableau n° 3 : solde budgétaire de l’État dans la loi de finances initiale 
 | Solde des budgets annexes | 0,0 | -0,1 | 0,1 | 0,1 | 0,2 |
 | Solde comptes spéciaux | -0,1 | -9,9 | -5,4 | -5,4 | 4,4 |
 | Solde général | -93,1 | -223,3 | -178,0 | -84,9 | 45,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes - données direction du budget PSR : prélèvements sur recettes
+- **Source** : Cour des comptes - données direction du budget PSR : prélèvements sur recettes
+<!-- /tableau -->
 
 [^22]: 22 Le montant des recettes en exécution bénéficie d’une forte augmentation des fonds de concours par rapport à la prévision initiale (+ 5,9 Md€), notamment du fait d’un rattachement intervenu en fin d’année, d’un montant de 4 Md€. Or la dépense correspondant à ce fonds de concours n’a pas été réalisée en 2020. Ce décalage temporel induit une amélioration artificielle du solde budgétaire de l’État en 2020, qui aura pour contrepartie une dégradation du solde budgétaire de 2021 à 2023, années au cours desquelles il est prévu de dépenser ces crédits (cf. infra). 23 Insee, Informations rapides n° 051, 26 février 2021.
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ##### 4 - Le résultat de l’État en comptabilité nationale et en comptabilité générale
 
@@ -664,7 +627,6 @@ Les « corrections en droits constatés » améliorent le solde en comptabilité
 24 La comptabilité en droits constatés prend en compte une opération lorsqu’intervient son fait générateur, indépendamment du moment où interviennent les encaissements ou les décaissements. 25 La reprise par l’État d’une partie de la dette de SNCF Réseau, pour 25 Md€ en 2020, est comptabilisée en dépense en comptabilité nationale. À l’inverse, l’enregistrement des charges d’intérêts en droits constatés améliore le solde de 10,6 Md€. 26 L’enregistrement des dépenses de crédit d’impôt pour la compétitivité et l’emploi au moment de la reconnaissance de la créance par l’administration, et non au moment de son utilisation par les entreprises, améliore le résultat en comptabilité nationale de 6,5 Md€ par rapport au solde budgétaire. Par ailleurs, les dépenses ou recettes de contentieux ne sont enregistrées en comptabilité nationale qu’au moment de l’épuisement des voies de recours, ce qui conduit à ces écarts en recettes et en dépenses entre les deux comptabilités. S’agissant des dépenses de crise dont le décaissement se fait avec un décalage dans le temps, leur coût en 2020 est plus élevé en comptabilité nationale : + 4,5 Md€ pour les aides versées par le fonds de solidarité, + 4,0 Md€ pour les compensations des exonérations de cotisations sociales, et + 0,6 Md€ pour les allocations d’activité partielle.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -686,16 +648,13 @@ Le résultat de l’État en 2020 en comptabilité générale (qui fait l’obje
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 #### B - Des recettes du budget général nettement inférieures à la prévision initiale
 
 En 2020, les recettes du budget général (y compris fonds de concours) se sont élevées à 217,0 Md€, un niveau inférieur de 33,7 Md€ à la prévision de la loi de finances initiale, et en retrait de 22,2 Md€ par rapport à 2019. La crise sanitaire a pesé sur les recettes fiscales et non fiscales, et s’est traduite par une hausse des prélèvements sur recettes. Hors effets de la crise, les recettes ont bénéficié de quelques recouvrements exceptionnels, notamment en termes de versements de fonds de concours et d’amendes, mais en sens inverse ont pâti d’une hausse significative du coût des contentieux fiscaux.
 
-###### Tableau n° 4 : les recettes du budget général de l’État en 2020 (Md€)
-
 <!-- tableau id=p038-t351 pages=38 -->
-Tableau n° 4 : les recettes du budget général de l’État en 2020 (Md€)
+- **Titre** : Tableau n° 4 : les recettes du budget général de l’État en 2020 (Md€)
 
 |  | Exéc. 2019 | LFI 2020 | Exéc. 2020 | Écart exéc. - LFI 2020 | Écart exéc. 2020 - 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -706,9 +665,9 @@ Tableau n° 4 : les recettes du budget général de l’État en 2020 (Md€)
 | PSR au profit des collectivités territoriales | -40,9 | -41,2 | -42,0 | -0,8 | -1,1 |
 | Fonds de concours et att. de produits | 5,8 | 6,0 | 12,0 | 5,9 | 6,2 |
 | Recettes nettes, après PSR, y compris fonds de concours et attributions de produits | 239,2 | 250,7 | 217,0 | -33,7 | -22,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes - données direction du budget
+- **Source** : Cour des comptes - données direction du budget
+<!-- /tableau -->
 
 ##### 1 - Des recettes fiscales qui ont fortement reculé avec la crise
 
@@ -717,7 +676,6 @@ Les recettes fiscales de l’État en 2020 se sont élevées à 256,0 Md€ en 2
 Au cours de l’année, du fait du ralentissement de l’activité économique, les prévisions de recettes fiscales ont été sensiblement modifiées : elles ont été révisées à la baisse dans les trois premières lois de finances rectificatives, jusqu’à 65,8 Md€ en deçà de la prévision initiale (‑ 22,5 %), la moitié de cette baisse portant sur l’impôt sur les sociétés. Les prévisions ont ensuite été revues à la hausse dans la quatrième loi de finances rectificative (+ 22,0 Md€ par rapport à la loi précédente), l’exécution se situant finalement légèrement au-dessus de cette dernière prévision (+ 6,7 Md€).
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -733,7 +691,6 @@ L’évolution des recettes fiscales au cours de l’année 2020 a été marqué
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Sous l’effet de la conjoncture économique, les recettes fiscales ont connu une baisse « spontanée » (c’est-à-dire hors effets des mesures nouvelles) de 8,2 %, soit 1,3 fois plus rapide que le PIB. Cette élasticité est légèrement supérieure à l’élasticité moyenne des recettes fiscales nettes au PIB depuis 2001 (1,03). Cette évolution d’ensemble masque toutefois des disparités fortes entre impôts : certains ont été particulièrement sensibles à la crise, comme l’impôt sur les sociétés (avec notamment un 5ème acompte très inférieur à son niveau de 2019) et la TICPE (sous l’effet des restrictions de circulation) ; la TVA a connu une évolution spontanée proche de celle du PIB ; à l’inverse l’impôt sur le revenu a été peu affecté par la crise, notamment du fait des mesures de soutien au revenu des ménages.
 
@@ -750,7 +707,6 @@ Cette apparente stabilité masque en réalité des évolutions de sens contraire
 [^32]: 32 cf. Cour des comptes, Note d’analyse de l’exécution budgétaire des recettes fiscales en 2020, avril 2021, disponible sur www.ccomptes.fr. 33 cf. Cour des comptes, Note d’analyse de l’exécution budgétaire des recettes non fiscales, avril 2021, disponible sur www.ccomptes.fr.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -774,7 +730,6 @@ Dans le contexte de crise, quatre lois de finances rectificatives ont été vot�
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ##### 1 - Une augmentation considérable des dépenses
 
@@ -791,7 +746,6 @@ Source : Cour des comptes (données Chorus). L’exécution 2019 est présentée
 [^37]: 37 Ce total recouvre les quatre programmes de la mission : le financement du dispositif exceptionnel d’activité partielle (17,8 Md€) ; le fonds de solidarité pour les entreprises, d’abord au bénéfice des plus petites d’entre elles (11,8 Md€) ; des prises de participations financières de l’État dans quelques entreprises (8,2 Md€) ; la compensation à la sécurité sociale d’allègements de prélèvements pour les entreprises touchées par la crise sanitaire (3,9 Md€).
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -813,7 +767,6 @@ En exécution, la consommation de crédits sur le budget général (hors fonds d
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 En dépit d’une accélération de 50,4 % de la consommation de crédits en décembre 2020 par rapport au même mois de 2019 et de 2018, la sous-exécution des crédits de la LFR de fin de gestion représente 8,3 % des dépenses nettes du budget général. Sans méconnaître les incertitudes liées à la situation sanitaire de l’automne, la budgétisation associée à la quatrième LFR publiée un mois avant la fin de l’exécution, dont l’ampleur ne peut se justifier par le seul motif de prudence, était peu réaliste.
 
@@ -828,7 +781,6 @@ Pour les « dépenses pilotables » qui recouvrent principalement les crédits d
 [^39]: 39 Les exercices 2010 et 2013 sont exclus du calcul en raison de leur sur-exécution. 40 Les crédits non consommés en 2020 auraient été annulés en loi de règlement. 41 Chiffre à périmètre 2020. La LPFP pour 2018-2022 avait fixé l’objectif de dépenses totales de l’État pour 2020 à 438,7 Md€, à périmètre 2018. 42 Chiffre à champ constant. La LPFP prévoyait, à champ courant, que la « norme de dépenses pilotables de l’État et ne peut dépasser […] 260,5 milliards d'euros en 2020 ». Cette trajectoire est corrigée des mesures de périmètre.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -846,16 +798,13 @@ LPFP : loi de programmation des finances publiques de janvier 2018. LFI : loi de
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 #### D - Une forte dégradation du solde des comptes spéciaux
 
 Si le solde des budgets annexes en 2020 est resté proche de l’équilibre prévu en loi de finances initiale, celui des comptes spéciaux s’est fortement dégradé (‑ 5,4 Md€).
 
-###### Tableau n° 5 : solde des budgets annexes et des comptes spéciaux
-
 <!-- tableau id=p046-t273 pages=46 -->
-Tableau n° 5 : solde des budgets annexes et des comptes spéciaux
+- **Titre** : Tableau n° 5 : solde des budgets annexes et des comptes spéciaux
 
 |  | Exéc. 2019 | LFI 2020 | LFR1 2020 | LFR2 2020 | LFR3 2020 | LFR4 2020 | Exéc. 2020 | Écart exéc. - LFI 2020 | Écart exéc 2020 - 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -865,9 +814,9 @@ Tableau n° 5 : solde des budgets annexes et des comptes spéciaux
 | Solde des comptes de commerce | 0,0 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 |
 | Solde comptes d'opérations monétaires | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | -0,1 | -0,1 |
 | Solde comptes spéciaux | 4,1 | -0,1 | -2,6 | -4,7 | -7,1 | -9,9 | -5,4 | -5,4 | -9,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget
+- **Source** : Cour des comptes – données direction du budget
+<!-- /tableau -->
 
 Ces écarts sont en grande partie attribuables à la crise.
 
@@ -876,7 +825,6 @@ S’agissant des comptes d’affectation spéciale, le compte Participations fin
 [^43]: 43 La loi de finances initiale supposait un versement de 7 Md€ au fonds pour l’innovation et l’industrie.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -902,12 +850,9 @@ Les évaluations de l’incidence de la crise sanitaire sur les différentes com
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
-
-###### Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde budgétaire de l’État en 2020 (Md€)
 
 <!-- tableau id=p048-t210 pages=48 -->
-Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde budgétaire de l’État en 2020 (Md€)
+- **Titre** : Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde budgétaire de l’État en 2020 (Md€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -925,9 +870,9 @@ Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde b
 | Solde des budgets annexes |  | 0,0 |
 | Solde des comptes spéciaux |  | -5,7 |
 | Solde budgétaire de l’État |  | -92,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’évaluation du coût de la crise à 92,7 Md€ est supérieure de près de 8 Md€ à la dégradation de 84,9 Md€ du solde budgétaire par rapport à la loi de finances initiale car certaines opérations ont amélioré le solde par rapport à la prévision initiale : l’encaissement de fonds de concours pour 5,9 Md€ de plus que prévu45, des encaissements de recettes non fiscales exceptionnelles (+3,7 Md€46), une économie sur la charge de la dette (2,4 Md€). En sens inverse, le coût des contentieux sur les recettes fiscales a excédé de 4,7 Md€ la prévision retenue en LFI.
 
@@ -936,7 +881,6 @@ L’incidence de la crise de 2020 sur le solde budgétaire (92,7 Md€) est plus
 [^44]: 44 Ce montant net se décompense en 12,2 Md€ de dépenses supplémentaires et 4,3 Md€ d’économies spontanées résultant du contexte sanitaire. Voir chapitre III. 45 Dont 4,1 Md€ en provenance de la SNCF (programme 203 - Infrastructures et services de transports), 0,9 Md€ des régions et des compagnies d’assurance pour le fonds de solidarité (programme 357 - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire), 0,7 Md€ de Santé publique France pour l’achat de masques (programme 204 - Prévention, sécurité sanitaire et offre de soins). 46 Il s’agit de la convention judiciaire d’intérêt public (CJIP) conclue début 2020 avec Airbus (+2,1 Md€) et des décisions rendues en 2019 par l’Autorité de la concurrence (+1,6 Md€). 47 Cour des comptes, Résultats et gestion budgétaire de l’État exercice 2009, mai 2010 disponible sur www.ccomptes.fr. 48 Par ailleurs, les dépenses supplémentaires du budget général comptent pour 54 % dans l’incidence de la crise, et la dégradation du solde des comptes spéciaux pour 6 %.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -962,7 +906,6 @@ Le besoin de financement de l’État s’est situé en 2020 à un niveau except
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Graphique n° 7 : besoin de financement de l’État (en Md€)
 
@@ -971,16 +914,13 @@ Source : Cour des comptes – données Agence France Trésor Nota bene : la pré
 En 2020, près de 57 % de ce besoin de financement découle de la nécessité de financer le déficit courant, le solde s’expliquant par le remboursement de titres arrivés à échéance. Cette situation est sensiblement différente de celle qui prévalait en 2019, quand le besoin de financement ne découlait de la nécessité de financer le déficit qu’à hauteur de 40 %.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
 51
 
-###### Tableau n° 7 : tableau de financement de l’État
-
 <!-- tableau id=p051-t200 pages=51 -->
-Tableau n° 7 : tableau de financement de l’État
+- **Titre** : Tableau n° 7 : tableau de financement de l’État
 
 |  | Exécution 2018 | Exécution 2019 | LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -997,9 +937,9 @@ Tableau n° 7 : tableau de financement de l’État
 | Autres ressources de trésorerie | 1 | 0,8 | 3,5 | -0,3 |
 | Contribution du solde du compte du Trésor (1) | -11,1 | -5,7 | 3,6 | -63,4 |
 | Total | 191,9 | 220,5 | 236,6 | 309,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données Agence France Trésor Nota bene : (1) un signe négatif traduit une hausse de la trésorerie de l’État.
+- **Source** : Cour des comptes – données Agence France Trésor Nota bene : (1) un signe négatif traduit une hausse de la trésorerie de l’État.
+<!-- /tableau -->
 
 En exécution, le besoin de financement a été nettement plus élevé (de 85 Md€) que prévu en LFI, principalement en raison d’un déficit budgétaire beaucoup plus important qu’attendu initialement (178,1 Md€ contre 93,1 Md€ prévu en LFI).
 
@@ -1007,7 +947,6 @@ En cours d’année 2020, les ressources de financement ont en conséquence dû 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Le surcroît de besoin de financement a également été financé par une forte émission de titres d’État de court terme : l’encours prévu de bons du Trésor à taux fixe (BTF)49 devait augmenter de 82,9 Md€ en LFR 2 (contre une hausse de 10 Md€ envisagée en LFI). L’augmentation a été révisée à la baisse en LFR 4 à 54,7 Md€ du fait de ressources de financement plus élevées que prévu en provenance de la variation des dépôts des correspondants et des autres ressources de trésorerie.
 
@@ -1024,7 +963,6 @@ Par ailleurs, comme chaque année, l’Agence France Trésor (AFT) a procédé �
 [^49]: 49 Les bons du Trésor à taux fixe et à intérêt précompté (BTF) sont des titres assimilables du Trésor à court terme, de maturité initiale inférieure ou égale à un an (source : site internet de l’AFT).
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1042,7 +980,6 @@ Source : Cour des Comptes à partir de données de l’Agence France Trésor Lec
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Une durée de vie moyenne de la dette en augmentation au cours des cinq dernières années
 
@@ -1057,7 +994,6 @@ La durée de vie de la dette française (8,2 ans) est supérieure à celle obser
 En 2020, la part de la dette de l’État détenue par les non-résidents a diminué. En 2019, la réduction du programme d’achats nets de la BCE (Quantitative Easing) mis en œuvre par les banques centrales nationales dans le cadre de l’Eurosystème, puis son arrêt fin 2018 avant sa reprise en novembre 2019, conjugués au maintien d’une demande soutenue et variée de la part d’investisseurs internationaux, avaient contribué au relèvement
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1075,7 +1011,6 @@ Enfin, le déficit budgétaire a excédé de 287,1 Md€ (12,5 points de PIB) le
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Graphique n° 11 : solde budgétaire et solde budgétaire stabilisant le poids de la dette dans le PIB (Md€)
 
@@ -1090,7 +1025,6 @@ En 2020, l’AFT a poursuivi ses émissions d’obligations vertes auxquelles el
 [^53]: 53 Source : Bloomberg.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1110,7 +1044,6 @@ En raison de la baisse tendancielle des taux d’intérêt au cours des dernièr
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 En 2020, 30,9 Md€ de primes et 0,2 Md€ de décotes ont ainsi été enregistrés à l’émission de titres de moyen-long terme, pour un total net reçu de 30,7 Md€. Le nouveau recul des taux d’intérêt survenu en 2020 est à l’origine de la remontée des primes à l’émission.
 
@@ -1120,10 +1053,8 @@ Sur les souches anciennes réémises, le montant de primes nettes de décotes s�
 
 Sur les titres indexés, enfin, le volume des primes nettes des décotes s’est établi à 2,4 Md€, un niveau proche de celui observé en 2019.
 
-###### Tableau n° 8 : répartition des titres émis
-
 <!-- tableau id=p058-t467 pages=58 -->
-Tableau n° 8 : répartition des titres émis
+- **Titre** : Tableau n° 8 : répartition des titres émis
 
 |  | Titres de référence › Volume émis (Md€) | Titres de référence › Écart de taux | Souches anciennes › Volume émis (Md€) | Souches anciennes › Écart de taux | Titres indexés › Volume émis (Md€) | Titres indexés › Écart de taux |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1131,14 +1062,13 @@ Tableau n° 8 : répartition des titres émis
 | 2018 | 148,7 | 0,06% | 54,3 | 1,41% | 22,4 | 1,39% |
 | 2019 | 173,3 | 0,37% | 55,0 | 2,05% | 17,3 | 1,41% |
 | 2020 | 158,6 | 0,36% | 110,8 | 1,77% | 20,1 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes – données Agence France Trésor
+- **Source** : Cour des comptes – données Agence France Trésor
+<!-- /tableau -->
 
 [^57]: 57 Les émissions de référence sont celles réalisées à partir de souches nominales qui sont les dernières créées sur une des maturités de référence (2 ans, 5 ans, 10 ans, 15 ans, 20 ans, 30 ans et 50 ans).
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1146,18 +1076,16 @@ LES RÉSULTATS DE L’ANNÉE
 
 De nouveau, le niveau de primes, nettes des décotes, sur les émissions et rachats a été très supérieur au montant inscrit dans le tableau de financement de la loi de finances initiale (30,7 Md€ contre 3 Md€). Cette prévision est toutefois délicate étant donné sa sensibilité à l’environnement de taux et aux caractéristiques des titres émis (taux de coupon et maturité).
 
-###### Tableau n° 9 : primes nettes des décotes (Md€)
-
 <!-- tableau id=p059-t278 pages=59 -->
-Tableau n° 9 : primes nettes des décotes (Md€)
+- **Titre** : Tableau n° 9 : primes nettes des décotes (Md€)
 
 |  | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
 | LFI | 4,0 | 3,0 | 3,0 | 3,0 |
 | Exécution | 9,6 | 10,8 | 19,9 | 30,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données Agence France Trésor
+- **Source** : Cour des comptes – données Agence France Trésor
+<!-- /tableau -->
 
 ###### La dette publique au sens du Traité de Maastricht58
 
@@ -1169,7 +1097,6 @@ Les primes et décotes résultent de l’attention accordée par l’AFT à la l
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Le montant des primes et décotes représente, pour la seule année 2020, 1,3 point de PIB. À la fin 2020, l’ensemble des primes reçues par l’État depuis 2015 diminue l’encours de la dette publique d’environ 3,2 points de PIB.
 
@@ -1186,7 +1113,6 @@ Source : Cour des comptes – données Agence France Trésor
 La charge d’intérêts a de nouveau fortement diminué entre 2019 et 2020, passant de 39,1 Md€ à 34,3 Md€ (-4,8 Md€). Cette diminution est essentiellement liée à la poursuite de la baisse des taux d’intérêt (-2,7 Md€)
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1208,7 +1134,6 @@ La charge totale de gestion de la dette et de la trésorerie, portée par la mis
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ##### 2 - Une sensibilité accrue en cas de remontée des taux d’intérêt
 
@@ -1221,7 +1146,6 @@ Source : PAP du programme 117 – Charge de la dette et trésorerie de l’État
 [^60]: 60 Les rachats, par ailleurs nécessaires pour lisser les tombées d’échéances de souches de volume important, sont susceptibles d’accélérer légèrement l’effet affiché d’une hausse des taux sur la charge d’intérêts. 61 La charge d’intérêts au sens de Maastricht diffère de la charge budgétaire sur la comptabilisation des intérêts versés (les charges sont enregistrées en continu et non au moment de leur décaissement), celle des primes et décotes qui font l’objet d’un étalement sur la durée de vie du titre quand la comptabilité budgétaire n’enregistre aucune écriture et, enfin, celle la charge d’indexation du capital des titres indexés.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1241,7 +1165,6 @@ En lien avec la diminution du PIB en 2020, les recettes fiscales ont connu une �
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Au-delà de la forte augmentation résultant de la crise, les dépenses ont connu une évolution dynamique en 2020. Les plafonds prévus par la loi de programmation des finances publiques sur les périmètres des normes de dépenses (dépenses pilotables, objectif de dépenses totales de l’État) ont été nettement dépassés. Les ouvertures de crédits des lois de finances rectificatives ont excédé les dépenses effectives dans des proportions très élevées (+31,6 Md€), ce qui donne lieu à des reports de crédits sur 2021 d’un montant inédit et en contradiction avec le principe d’annualité budgétaire.
 
@@ -1254,7 +1177,6 @@ En conséquence la Cour formule la recommandation suivante :
 \1. Conformément au principe d’annualité budgétaire, n’ouvrir en lois de finances initiale et rectificative que les crédits nécessaires à l’exercice en cours et, sauf exception dûment justifiée, se conformer strictement à la règle de plafonnement des reports de crédits à 3 % des crédits ouverts (article 15 de la LOLF) (recommandation nouvelle).
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Chapitre II
 
@@ -1262,10 +1184,8 @@ En conséquence la Cour formule la recommandation suivante :
 
 Les recettes du budget général de l’État en 2020 se sont établies à 217,0 Md€. Elles sont constituées des recettes fiscales de l’État, nettes des remboursements et dégrèvements (256,0 Md€) et des recettes non fiscales (14,8 Md€). Sont déduits de ces recettes les prélèvements sur recettes au profit de l’Union européenne (23,7 Md€) et au profit des collectivités territoriales (42,0 Md€). Enfin, les fonds de concours et attributions de produits accroissent les recettes de l’État d’un montant particulièrement élevé en 2020 (12,0 Md€).
 
-###### Tableau n° 10 : recettes du budget général de l’État en 2020 (Md€)
-
 <!-- tableau id=p065-t446 pages=65 -->
-Tableau n° 10 : recettes du budget général de l’État en 2020 (Md€)
+- **Titre** : Tableau n° 10 : recettes du budget général de l’État en 2020 (Md€)
 
 |  | Exéc. 2019 | LFI 2020 | Exéc. 2020 | Écart exéc. - LFI 2020 | Écart exéc. 2020 - 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1279,13 +1199,12 @@ Tableau n° 10 : recettes du budget général de l’État en 2020 (Md€)
 | PSR au profit des collectivités territoriales | -40,9 | -41,2 | -42,0 | -0,8 | -1,1 |
 | Fonds de concours et att. de produits | 5,8 | 6,0 | 12,0 | 5,9 | 6,2 |
 | Recettes nettes, après PSR, y compris fonds de concours et attributions de produits | 239,2 | 250,7 | 217,0 | -33,7 | -22,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget
+- **Source** : Cour des comptes – données direction du budget
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les recettes du budget général de l’État en 2020 sont en retrait de 33,7 Md€ par rapport à la prévision de la loi de finances initiale. Cet écart résulte de recettes fiscales moins élevées qu’attendu et d’un accroissement des prélèvements sur recettes. Ces évolutions, qui s’expliquent pour l’essentiel par la crise sanitaire, ont été partiellement compensées par des fonds de concours plus élevés que prévu.
 
@@ -1308,7 +1227,6 @@ Source : Cour des comptes – données direction du budget
 Les recettes fiscales nettes des remboursements et dégrèvements se sont fortement contractées en 2020 (256,0 Md€ après 281,3 Md€ en 2019) en raison de la crise sanitaire. En dépit de ce repli, elles sont restées sensiblement au-dessus du niveau atteint en 2009.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1326,14 +1244,11 @@ Les recettes fiscales nettes se calculent en déduisant des recettes fiscales br
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 La TVA est restée en 2020 la première ressource fiscale de l’État (44,5 %), bien qu’en forte baisse en raison de la crise sanitaire et de transferts successifs aux autres sous-secteurs des administrations publiques. Il faut remonter au début des années 2000 pour retrouver un niveau de TVA encaissé par l’État aussi faible.
 
-###### Tableau n° 11 : recettes fiscales nettes de l’État en 2020 (Md€)
-
 <!-- tableau id=p068-t271 pages=68 -->
-Tableau n° 11 : recettes fiscales nettes de l’État en 2020 (Md€)
+- **Titre** : Tableau n° 11 : recettes fiscales nettes de l’État en 2020 (Md€)
 
 |  | Montant | Part |
 | --- | --- | --- |
@@ -1343,9 +1258,9 @@ Tableau n° 11 : recettes fiscales nettes de l’État en 2020 (Md€)
 | Taxe sur la valeur ajoutée | 113,8 | 44,5% |
 | Autres | 25,0 | 9,8% |
 | Total | 256,0 | 100,0% |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Les quatre lois de finances rectificatives votées en 2020 ont conduit à revoir très sensiblement les évaluations de recettes fiscales (A) qui ont finalement reculé spontanément plus vite que le PIB (B). Les différents impôts ont réagi de manière différente face à la crise (C) tandis que les restitutions à la suite de contentieux fiscaux ont pesé sur les recettes fiscales nettes (D).
 
@@ -1358,7 +1273,6 @@ Les prévisions de recettes fiscales ont été revues dans de fortes proportions
 La moins-value de recettes fiscales par rapport à la LFI a atteint 37,0 Md€ et le recul par rapport à 2019 s’est élevé à 25,3 Md€.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1376,7 +1290,6 @@ Sans méconnaître le contexte d’incertitude qui a prévalu tout au long de l�
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 S’il apparaît très élevé (37,0 Md€, soit 12,6 %), l’écart entre la loi de finances initiale et l’exécution est toutefois inférieur à celui relevé lors de la dernière récession en 2009 (45,1 Md€, soit 17,4 %) alors que le PIB a davantage reculé en 2020 (- 6,1 % en valeur contre - 2,8 %).
 
@@ -1391,7 +1304,6 @@ Dans un contexte de crise qui a fragilisé les entreprises, l’État est interv
 [^64]: 64 Cour des comptes, Rapport public thématique, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, novembre 2020, 159 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1413,7 +1325,6 @@ Les remboursements anticipés de crédits de TVA et d’impôt sur les société
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 #### B - Un repli spontané des recettes fiscales plus rapide que celui du PIB mais moins fort qu’en 2009
 
@@ -1428,16 +1339,13 @@ Source : ministère de l’économie, des finances et de la relance
 [^66]: 66 Dans sa note d’analyse de l’exécution budgétaire des recettes fiscales en 2020, la Cour note que des informations nouvelles sur la décomposition de l’évolution des recettes fiscales au cours de l’année révolue sont disponibles dans le projet de loi de règlement pour l’année 2019. Elle considère toutefois que les informations concernant les mesures nouvelles devraient être détaillées au niveau de chacune d’elles. 67 Les dégrèvements portant sur des impôts locaux donnent lieu à une compensation par l’État des pertes de recettes des collectivités territoriales. Cette compensation est l’un des éléments déduits des recettes fiscales brutes lors du calcul des recettes fiscales nettes.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 73
 
-###### Tableau n° 12 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes (Md€)
-
 <!-- tableau id=p073-t210 pages=73 -->
-Tableau n° 12 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes (Md€)
+- **Titre** : Tableau n° 12 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -1461,13 +1369,12 @@ Tableau n° 12 : mesures nouvelles et de transfert dans le champ des recettes fi
 | ›› | Divers | Contentieux de série | -3,2 |
 | › | Autres |  | 0,0 |
 |  | Total |  | -2,4 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 En neutralisant ces mesures nouvelles, les recettes fiscales nettes se seraient repliées « spontanément68 » de 8,2 %, soit 1,3 fois plus vite que le PIB. L’élasticité des recettes fiscales nettes au PIB est beaucoup plus faible en 2020 qu’en 2009 (3,4), dernière année de recul du PIB. Cela s’explique par un recul spontané de l’IS moins rapide, et une progression spontanée de l’IR alors qu’il avait reculé en 2009.
 
@@ -1486,7 +1393,6 @@ Si l’impôt sur les sociétés (IS) a progressé de 2,9 Md€ en 2020 pour s�
 [^68]: 68 L’évolution spontanée des recettes fiscales désigne la part de leur évolution qui n’est pas liée à des mesures nouvelles ou de périmètre. L’élasticité se définit comme le rapport du taux de croissance spontanée au taux de croissance du PIB en valeur.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1504,7 +1410,6 @@ La forte baisse de l’encaissement du cinquième acompte, réservé aux grandes
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Graphique n° 23 : montant du cinquième acompte brut de l’IS (Md€)
 
@@ -1517,7 +1422,6 @@ Les encaissements de TICPE, assise sur les volumes de consommation, ont été é
 Cette forte contraction des recettes de TICPE résulte de la conjugaison d’un recul très élevé des encaissements (- 14,6 %) et d’une baisse spontanée bien moins forte des remboursements (- 4,2 %). En particulier, les encaissements des mois de mars et avril ont fortement chuté (respectivement - 53,1 % et - 44,8 % par rapport au même mois de 2019) en raison des mesures strictes de confinement, le repli étant également sensible au dernier trimestre également affecté par des restrictions de déplacement.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1537,7 +1441,6 @@ Première recette fiscale de l’État, la TVA s’est établie à 113,8 Md€69
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 La baisse du produit de TVA nette est la conséquence de la réduction des encaissements (- 3,5 %) et de la hausse des remboursements de crédits (+ 5,6 %).
 
@@ -1556,7 +1459,6 @@ Dans le même temps, la hausse des remboursements de crédits de TVA s’expliqu
 [^70]: 70 Ce chiffre, ainsi que ceux qui suivent, est calculé en variation par rapport au même mois de l’année précédente.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1568,10 +1470,8 @@ LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 D’autres produits fiscaux ont été pénalisés par la crise sanitaire. Les retenues à la source brutes sur les revenus distribués à des non-résidents et à des résidents sur des produits de source étrangère ont reculé en 2020 en raison de la chute, entre 2019 et 2020, des dividendes versés. Les recettes brutes des taxes intérieures sur les consommations finales d’électricité et de gaz naturel ainsi que celles assises sur le produit des jeux ont diminué en raison de la baisse de l’activité due à la pandémie.
 
-###### Tableau n° 13 : autres recettes fiscales brutes touchées par la crise sanitaire
-
 <!-- tableau id=p079-t415 pages=79 -->
-Tableau n° 13 : autres recettes fiscales brutes touchées par la crise sanitaire
+- **Titre** : Tableau n° 13 : autres recettes fiscales brutes touchées par la crise sanitaire
 
 | Libellé | 2019 | 2020 | Évolution › En Md€ | Évolution › En % |
 | --- | --- | --- | --- | --- |
@@ -1581,13 +1481,12 @@ Tableau n° 13 : autres recettes fiscales brutes touchées par la crise sanitair
 | Taxe intérieure sur la consommation finale d'électricité (TICFE) | 7,8 | 7,4 | -0,5 | -6,2 % |
 | Produits des jeux exploités par La Française des jeux (hors paris sportifs) | 2,6 | 2,1 | -0,5 | -19,0 % |
 | Prélèvements sur le produit des jeux dans les casinos | 0,8 | 0,5 | -0,3 | -40,3 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ##### 4 - Une bonne résistance de l’impôt sur le revenu et des impôts assis sur le capital
 
@@ -1597,10 +1496,8 @@ En neutralisant les mesures nouvelles, l’impôt sur le revenu progresse toujou
 
 Pour leur part, les impôts assis sur le capital n’ont pas significativement réagi à la crise.
 
-###### Tableau n° 14 : produit des impôts non affectés par la crise sanitaire
-
 <!-- tableau id=p080-t501 pages=80 -->
-Tableau n° 14 : produit des impôts non affectés par la crise sanitaire
+- **Titre** : Tableau n° 14 : produit des impôts non affectés par la crise sanitaire
 
 |  | 2019 | 2020 | Évolution › Md€ | Évolution › % |
 | --- | --- | --- | --- | --- |
@@ -1608,14 +1505,13 @@ Tableau n° 14 : produit des impôts non affectés par la crise sanitaire
 | Prélèvement de solidarité | 10,6 | 10,8 | 0,1 | 1,2 % |
 | Droits de donation | 3,0 | 2,5 | -0,5 | -17,0 % |
 | Droits de succession | 12,3 | 12,6 | 0,3 | 2,5 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 L’impôt sur la fortune immobilière, assis sur la valeur des biens immobiliers des assujettis au 1er janvier 2020 n’a, ainsi, que peu varié. Les droits de succession, assis sur la valeur du capital transmis, ont progressé de 0,3 Md€ sous l’effet de deux évolutions contraires : la réforme des crédits de paiement accordés par l’État a réduit de 0,3 Md€ les montants
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1639,7 +1535,6 @@ Après avoir nettement diminué au début de la décennie 2010, les recettes non
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Graphique n° 26 : évolution des recettes non fiscales de l’État
 
@@ -1649,10 +1544,8 @@ Source : Cour des comptes
 
 Si le montant global des recettes non fiscales en 2020 est très proche de celui prévu en loi de finances initiale (LFI), le détail de l’exécution fait apparaître d’importants écarts à la prévision initiale, résultant largement des effets de la crise sanitaire.
 
-###### Tableau n° 15 : comparaison des prévisions de recettes non fiscales des différentes lois de finances et de l’exécution pour 2020
-
 <!-- tableau id=p082-t539 pages=82 -->
-Tableau n° 15 : comparaison des prévisions de recettes non fiscales des différentes lois de finances et de l’exécution pour 2020
+- **Titre** : Tableau n° 15 : comparaison des prévisions de recettes non fiscales des différentes lois de finances et de l’exécution pour 2020
 
 | En Md€ | LFI 2020 | LFR 1 (mars 2020) | LFR 2 (avril 2020) | LFR 3 (juillet 2020) | LFR 4 (nov. 2020) | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1663,12 +1556,11 @@ Tableau n° 15 : comparaison des prévisions de recettes non fiscales des diffé
 | › Remboursements et intérêts des prêts, avances et autres immobilisations financières | 1,2 | 1,2 | 1,2 | 1,2 | 0,5 | 0,4 |
 | › Amendes, sanctions, pénalités et frais de poursuite | 1,6 | 5,4 | 5,4 | 5,4 | 6,0 | 5,0 |
 | › Divers | 2,3 | 2,4 | 2,0 | 1,7 | 2,0 | 1,7 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1696,7 +1588,6 @@ Enfin, le changement d’imputation comptable du reversement à l’État d’un
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 #### B - Un niveau stable de recettes non fiscales qui masque des variations importantes
 
@@ -1709,7 +1600,6 @@ Source : Cour des comptes, à partir de Chorus
 Ainsi les dividendes, en baisse de plus de 20 %, ont été particulièrement affectés par la crise sanitaire et, pour la première fois depuis 2016, ils ne constituent plus la première catégorie de recettes non fiscales. Cette baisse a été en partie compensée par la forte progression du produit des amendes (+3 Md€).
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1729,7 +1619,6 @@ La Banque de France et la Caisse des dépôts et consignations (CDC) sont, respe
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 La Banque de France a payé à l’État un dividende de 3,6 Md€75, montant supérieur à celui versé en 2019 (3,3 Md€) et à ce qui était prévu en LFI (2,2 Md€). Cette hausse résulte, notamment, de la modification de la clef de répartition76 du résultat entre l’État et la Banque de France.
 
@@ -1748,7 +1637,6 @@ Cela a eu une incidence significative sur les recettes non fiscales dans la mesu
 [^75]: 75 Dont 0,1 Md€ transférés au compte d’affectation spéciale (CAS) Participation de la France au désendettement de la Grèce. 76 Elle était auparavant de 70 % pour l’État et de 30 % pour la Banque de France afin que celle-ci puisse abonder son fonds de réserve des retraites et atteindre un montant équivalent à celui de ses engagements de retraite. L’objectif fixé ayant été rempli, l’État bénéficie désormais de 90 % du résultat de la Banque. Cf. séance du 19 juin 2020 du conseil général de la Banque de France. 77 Il en va de même en comptabilité générale. Cf. Cour des comptes, Acte de certification des comptes de l’État – Exercice 2019, avril 2020, § 127. 78 À l’exception d’un acompte de 0,3 Md€ sur les dividendes au titre des résultats de 2018, payé en numéraire en décembre 2018. 79 EDF, Communiqué de presse sur les résultats financiers annuels de 2020, 18 février 2021.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1772,7 +1660,6 @@ Il est attendu de la mise en œuvre des programmes d’investissements d’aveni
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les données d’exécution de ces retours financiers sont publiées depuis le PLF 2015 dans le document d’information (« jaune ») relatif aux investissements d’avenir. Il s’agit toutefois des retours enregistrés chez les opérateurs concernés (133 M€ en 2020, 649 M€ depuis 2011) et non par l’État auquel ces derniers, qui agissent en tant qu’intermédiaires, les reversent ensuite.
 
@@ -1793,7 +1680,6 @@ Enfin, le programme 203 - Infrastructures et services de transports de la missio
 [^82]: 82 La Cour formule une recommandation à ce sujet dans la note d’analyse de l’exécution budgétaire des recettes non fiscales en 2020.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1817,7 +1703,6 @@ Le budget de l’UE a subi tout au long de l’année des ajustements quasiment 
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les moyens mis en œuvre par l’UE en réponse à la pandémie expliquent en fait l’essentiel de l’écart de 2,2 Md€ constaté entre la prévision initiale de PSR-UE et son exécution.
 
@@ -1834,7 +1719,6 @@ Sur longue période, l’exercice 2020 s’inscrit dans une tendance à la hauss
 Source : Cour des comptes
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1856,7 +1740,6 @@ Ce plan est couvert par une capacité d’emprunt sur les marchés de capitaux c
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 La décision ressources propres (DRP) 2021-202784, adoptée le même jour que le plan, dispose que le remboursement des fonds empruntés est financé par le budget de l’Union. Afin de garantir que celle-ci sera toujours en mesure de remplir ses obligations juridiques à l’égard de tiers, des règles spéciales autorisent la Commission européenne à appeler en dernier ressort les États membres à mettre provisoirement à disposition des liquidités correspondantes. Cette décision prévoit par ailleurs que si un État membre n’honore pas à temps un appel, la Commission est autorisée de manière provisoire à effectuer des appels supplémentaires auprès d’autres États membres. La nature et la portée financière de l’engagement de la France afin de garantir que l’Union puisse remplir ses obligations de remboursement d’emprunts ainsi que son traitement budgétaire et comptable au regard de la loi organique relative aux lois de finances appellent une clarification.
 
@@ -1867,7 +1750,6 @@ Le règlement définitif de la sortie du Royaume-Uni ne remet pas en cause le ca
 [^84]: 84 Décision (UE, Euratom) 2020/2053 du Conseil du 14 décembre 2020 relative au système des ressources propres de l’Union européenne et abrogeant la décision 2014/335 (UE, Euratom), approuvée par la loi n° 2021-127 du 8 février 2021. 85 Le relèvement des frais de collecte favorise les États membres, comme l’Allemagne, les Pays-Bas et la Belgique, qui sont les principaux points d’entrée sur le territoire de l’Union des importations en provenance de pays tiers, alors que la France n’est un point d’entrée que pour 8 % d’entre elles. La perte nette qui en résultera pour le budget européen devra être compensée par les contributions nationales, ce qui pénalise la France compte tenu de sa quote-part dans le budget européen.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1889,7 +1771,6 @@ La hausse observée en 2020 résulte à nouveau de la croissance des dépenses d
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les mesures exceptionnelles de soutien aux collectivités ont également contribué à la hausse des dépenses en 2020 (+ 0,6 Md€). En effet, la crise sanitaire a conduit à la mise en place de plusieurs dispositifs de soutien aux collectivités territoriales. La troisième loi de finances rectificative du 30 juillet 2020 (LFR 3) a ainsi créé quatre PSR exceptionnels à destination respectivement des collectivités du bloc communal, des régions d’outre-mer, de la collectivité de Corse et des collectivités d’outre-mer.
 
@@ -1908,7 +1789,6 @@ Les transferts financiers de l’État à destination des collectivités territo
 [^86]: 86 Article 74 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. Le montant prévisionnel reste modéré, avec une avance estimée à 80 M€ en 2021 et 80 M€ en 2022. La principale perte de recette attendue porte sur la cotisation sur la valeur ajoutée des entreprises (CVAE) et devrait être compensée par le rebond des autres recettes fiscales.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1924,7 +1804,6 @@ Source : Cour des comptes
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ##### 3 - Une fragmentation des transferts financiers aux collectivités préjudiciable à la lisibilité d’ensemble de ces financements
 
@@ -1939,7 +1818,6 @@ Sans attendre cette modification de la loi organique relative aux lois de financ
 [^87]: 87 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance. La Documentation française, novembre 2020, 159 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1959,7 +1837,6 @@ Les recettes non fiscales se sont établies à 14,8 Md€ en 2020, un niveau pro
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Le prélèvement sur recettes au profit de l’Union européenne s’est élevé à 23,7 Md€, soit 2,2 Md€ au-dessus de la prévision initiale. Cet écart correspond à une augmentation du financement de l’Union européenne pour ses mesures d’intervention en réponse à la crise sanitaire.
 
@@ -1970,7 +1847,6 @@ S’agissant de la détermination des recettes nettes de l’État, la Cour main
 \2. Comptabiliser les remboursements et dégrèvements d’impôts locaux en dépenses budgétaires de l’État (recommandation reformulée)
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Chapitre III
 
@@ -1988,14 +1864,11 @@ Source : Cour des comptes. L’exercice 2019 est indiqué à périmètre constan
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Cette forte augmentation du niveau global de dépenses s’explique principalement par les mesures de soutien mises en œuvre au cours de la crise sanitaire dans le cadre de quatre lois de finances rectificatives. Les dépenses s’établissent ainsi à un niveau supérieur de 44,1 Md€ à la loi de finances initiale pour 2020, qui prévoyait une hausse des dépenses de 3,7 Md€ à champ constant par rapport à la loi de finances initiale pour 2019.
 
-###### Tableau n° 16 : dépenses nettes du budget général (Md€)
-
 <!-- tableau id=p100-t279 pages=100 -->
-Tableau n° 16 : dépenses nettes du budget général (Md€)
+- **Titre** : Tableau n° 16 : dépenses nettes du budget général (Md€)
 
 | En Md€ | Exec. 2019 | 2019 format 2020 | Exec. 2020 | 2019-2020 › en Md€ | 2019-2020 › en % | 2019-2020 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2010,9 +1883,9 @@ Tableau n° 16 : dépenses nettes du budget général (Md€)
 | Total | 336,1 | 337,4 | 389,7 | 52,3 |  | 15,5 % |
 | dont fonds de concours et att. de produits | 5,8 | 5,8 | 7,990 | 2,1 |  | 36,5 % |
 | Total hors fonds de concours et att. de produits | 330,3 | 331,6 | 381,8 | 50,2 | 15,1 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : direction du budget)
+- **Source** : Cour des comptes (données : direction du budget)
+<!-- /tableau -->
 
 L’ensemble des dépenses, incluant en particulier celles financées par fonds de concours et attributions de produits, s’établit à 389,7 Md€ en 2020 (+ 15,5 %). La forte augmentation des transferts au profit des ménages et des entreprises (titre 6), ainsi que des dépenses de fonctionnement (titre 3), est notamment due aux dépenses nettes résultant de la crise (estimées à 49,7 Md€), principalement portées par la mission Plan d'urgence face à la crise sanitaire (41,8 Md€).
 
@@ -2021,7 +1894,6 @@ Les dépenses sans lien avec la crise, que l’on peut qualifier de « hors cris
 [^90]: 90 Le montant de fonds de concours et d’attributions de produits ici retenu exclut l’opération singulière de soutien financier au groupe SNCF (4,05 Md€). L’opération et la méthode de calcul sont décrites par l’Annexe n° 11 :. 91 Cette moindre dépense recouvre une économie de 4,5 Md€ sur la charge de la dette de l’État, en partie compensée par une charge de 0,4 Md€ liée à la reprise de dette de SNCF Réseau.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2041,7 +1913,6 @@ Source : Cour des comptes (données direction du budget) Note de lecture : taux 
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 La hausse de l’ensemble des dépenses est avant tout portée par les dépenses d’urgence décidées dans le contexte de crise sanitaire (A). Les dépenses ordinaires poursuivent néanmoins leur hausse à un rythme relativement soutenu, ce qui se traduit par des dépenses « pilotables » excédant la programmation pluriannuelle, même en neutralisant les effets de la crise (B).
 
@@ -2058,7 +1929,6 @@ Source : Cour des comptes
 [^92]: 92 Il est rendu compte de cette démarche dans les notes d’exécution budgétaire.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2074,10 +1944,8 @@ La crise sanitaire liée à l’épidémie de covid 19 a conduit le Gouvernement
 
 La mission comportait à sa création deux programmes destinés à financer le dispositif exceptionnel d’activité partielle (programme 356) et le fonds de solidarité à destination des entreprises (programme 357). Deux programmes complémentaires de soutien aux entreprises ont été par la suite institués : le programme 358 visant à financer les prises de participation exceptionnelles de l’État (deuxième LFR) et le programme 360 créé pour compenser les exonérations exceptionnelles de cotisations sociales accordées à certaines entreprises touchées par la crise (troisième LFR).
 
-###### Tableau n° 17 : crédits ouverts et exécutés de la mission Plan d’urgence face à la crise sanitaire (en CP et Md€ en 2020)
-
 <!-- tableau id=p103-t457 pages=103 -->
-Tableau n° 17 : crédits ouverts et exécutés de la mission Plan d’urgence face à la crise sanitaire (en CP et Md€ en 2020)
+- **Titre** : Tableau n° 17 : crédits ouverts et exécutés de la mission Plan d’urgence face à la crise sanitaire (en CP et Md€ en 2020)
 
 | Mission : Plan d'urgence face à la crise sanitaire | Crédits ouverts en 2020 | Crédits consommés en 2020 |
 | --- | --- | --- |
@@ -2086,15 +1954,14 @@ Tableau n° 17 : crédits ouverts et exécutés de la mission Plan d’urgence f
 | Programme 358 " Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire" | 20,0 | 8,3 |
 | Programme 360 " Compensation à la sécurité sociale des allègements de de prélèvements pour les entreprises touchées par la crise sanitaire" | 8,2 | 3,9 |
 | Total | 69,6 | 41,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir de données Chorus
+- **Source** : Cour des comptes, à partir de données Chorus
+<!-- /tableau -->
 
 [^93]: 93 La mission est maintenue par la loi de finances pour 2021.
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les dépenses de la mission se sont établies à 41,8 Md€. Elles correspondent pour 33,5 Md€ à des dépenses d’intervention liées au fonds de solidarité, aux exonérations de cotisations et aux dépenses d’activité partielle. La mission comporte également des crédits de fonctionnement du programme 358, destinés à abonder le compte d’affectation spéciale Participations financières de l’État94 (ces dépenses sont donc in fine des opérations financières).
 
@@ -2109,7 +1976,6 @@ Source : Cour des comptes, à partir de données Chorus P 356 : Prise en charge 
 [^94]: 94 En application de l’article 21 de la loi organique relative aux lois de finances pour 2006, l’intégralité des prises de participation de l’État doit être inscrite sur le compte d’affectation spéciale Participations financières de l’État.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2133,7 +1999,6 @@ Toutes périodes confondues, la consommation totale de crédits du dispositif s�
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les importantes ouvertures de crédits dans les lois de finances rectificatives ont accompagné la montée en charge des dispositifs. Au total, les quatre LFR de l’année ont ouvert 69,6 Md€ de crédits sur la mission, dont 60 % ont été réellement consommés en cours d’année. À titre d’illustration, la mise en place très rapide du dispositif d’activité partielle s’est accompagnée d’une ouverture totale de 22,6 Md€ de crédits, pour 17,8 Md€ consommés.
 
@@ -2152,7 +2017,6 @@ En 2020, le programme 358 « Renforcement exceptionnel des participations financ
 [^96]: 96 Ces opérations sont examinées dans la note d’analyse de l’exécution budgétaire du compte d’affectation spéciale Participations financières de l’État en 2020, disponible sur www.ccomptes.fr. 97 Ce fonds, dont la gestion a été confiée à la société ACE Management et qui s’est vu nommé Ace Aéro Partenaires, doit atteindre une taille totale de 630 M€ à l’issue de sa première levée de fonds, soit 150 M€ de fonds apportés par l’État, 50 M€ par Bpifrance, et 430 M€ par des grands industriels donneurs d’ordres de la filière et Tikehau Capital.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2170,10 +2034,8 @@ des missions du budget général
 
 Selon l’estimation réalisée par la Cour, le surcroît total de dépenses liées à la crise portées par les missions budgétaires – hors la mission Plan d’urgence – s’établit à 12,2 Md€. Les trois quarts de ces coûts supplémentaires sont portés par six missions.
 
-###### Tableau n° 18 : estimation des principales dépenses supplémentaires de crise en 2020 (crédits de paiement, en Md€)
-
 <!-- tableau id=p107-t430 pages=107 -->
-Tableau n° 18 : estimation des principales dépenses supplémentaires de crise en 2020 (crédits de paiement, en Md€)
+- **Titre** : Tableau n° 18 : estimation des principales dépenses supplémentaires de crise en 2020 (crédits de paiement, en Md€)
 
 | Missions | Dépenses de crise estimées | Exécution totale en 2020 | Part des dépenses de crise |
 | --- | --- | --- | --- |
@@ -2183,15 +2045,14 @@ Tableau n° 18 : estimation des principales dépenses supplémentaires de crise 
 | Défense | 1,1 | 46,7 | 2,3 % |
 | Écologie, développement et mobilité durable | 1,0 | 16,7 | 5,8 % |
 | Économie | 0,8 | 2,9 | 27,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des notes d’exécution budgétaires. Données Chorus pour l’exécution en 2020
+- **Source** : Cour des comptes, à partir des notes d’exécution budgétaires. Données Chorus pour l’exécution en 2020
+<!-- /tableau -->
 
 [^98]: 98 En application des dispositions combinées des articles L.131-7 et LO. 111-3 du code de la sécurité sociale, toute mesure d’abattement, d’exonération ou de réduction de cotisations ou de contributions sociales donne lieu à compensation intégrale aux régimes concernés par le budget de l'État pendant toute la durée de son application, à moins qu’une loi de financement de la sécurité sociale déroge à cette obligation. En l’espèce, la LFSS pour 2021 n’a pas prévu de dérogation.
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 La mission Solidarité, insertion et égalité des chances porte 2,4 Md€ de crédits de crise, tenant principalement à l’aide exceptionnelle de solidarité (2 Md€, voir ci-dessous). Par ailleurs, les dépenses liées à la crise sont également portées par la mission Cohésion des territoires (2 Md€), en raison notamment d’une contribution majorée au fonds national d'aide au logement (Fnal, 1,6 Md€) du fait du report de la réforme du calcul des aides personnelles au logement99, de la baisse du produit des cotisations employeurs au Fnal et de la hausse des allocations générée par l'impact social de la crise.
 
@@ -2210,7 +2071,6 @@ La mission Travail et emploi (1,5 Md€) inclut notamment les moyens alloués à
 [^99]: 99 Le coût du report du 1er avril 2020 au 1er janvier 2021 est imputé à la crise sanitaire. En revanche, le report de la réforme entre le 1er janvier 2020 et le 31 mars 2020 n’est pas attribué à la crise, car il était prévu avant son déclenchement. 100 Décret n° 2020-519 du 5 mai 2020 portant attribution d’une aide exceptionnelle de solidarité liée à l’urgence sanitaire aux ménages les plus précaires.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2236,7 +2096,6 @@ Pour 2021, les crédits ouverts au titre de cette mission s’élèvent à 22 Md
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 b) De moindres dépenses spontanées liées au contexte de crise
 
@@ -2253,7 +2112,6 @@ Des économies de constatation sont également relevées sur la mission Travail 
 De moindres dépenses liées au contexte de crise ont également été constatées dans la mission Écologie, développement et mobilité durables, en raison notamment du ralentissement du traitement administratif des projets d’investissement routiers (- 0,3 Md€). Pour la mission Investissements d’avenir, le redéploiement d’une partie des crédits destinés initialement au soutien des sociétés universitaires de recherche ainsi qu’aux concours d’innovation a permis une économie de 0,3 Md€. Enfin, la réduction des heures supplémentaires ainsi que l’annulation ou le report d’examens ont conduit à une moindre dépense de 0,3 Md€ pour la mission Enseignement scolaire.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2265,10 +2123,8 @@ LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 Une fois neutralisé le coût net associé aux mesures de crise, la hausse des dépenses nettes entre 2019 et 2020 peut être estimée à 6,7 Md€. Ces augmentations concernent 18 missions du budget général, dont cinq enregistrent une hausse supérieure à 1 Md€.
 
-###### Tableau n° 19 : estimation des principales augmentations de dépenses hors crise en 2020 (crédits de paiement, en Md€, à champ courant)
-
 <!-- tableau id=p111-t343 pages=111 -->
-Tableau n° 19 : estimation des principales augmentations de dépenses hors crise en 2020 (crédits de paiement, en Md€, à champ courant)
+- **Titre** : Tableau n° 19 : estimation des principales augmentations de dépenses hors crise en 2020 (crédits de paiement, en Md€, à champ courant)
 
 | Missions | Exécution 2019 | Exécution 2020 | Hausse des dépenses | Surcroît de dépenses hors crise |
 | --- | --- | --- | --- | --- |
@@ -2277,9 +2133,9 @@ Tableau n° 19 : estimation des principales augmentations de dépenses hors cris
 | Écologie, développement et mobilité durables | 14,6 | 16,7 | 2,1 | 1,5 |
 | Enseignement scolaire | 72,7 | 74,0 | 1,3 | 1,3 |
 | Investissements d’avenir | 0,9 | 2,0 | 1,1 | 1,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des notes d’exécution budgétaires. Données Chorus pour les exécutions en 2019 en 2020, exprimées à champ constant
+- **Source** : Cour des comptes, à partir des notes d’exécution budgétaires. Données Chorus pour les exécutions en 2019 en 2020, exprimées à champ constant
+<!-- /tableau -->
 
 Hors dépenses de crise, l’augmentation des dépenses de la mission Solidarité, insertion et égalité des chances (+ 1,3 Md€) est notamment expliquée par le dynamisme de l’allocation aux adultes handicapés (+ 0,9 Md€) et la hausse spontanée des dépenses au titre de la prime d’activité (+ 0,3 Md€).
 
@@ -2289,7 +2145,6 @@ Les dépenses de la mission Écologie, développement et mobilités durables con
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Par ailleurs, la mission la mission Enseignement scolaire enregistre une hausse (+ 1,3 Md€), principalement portée par les dépenses de personnel (+ 0,9 Md€), et la mission Investissements d’avenir (+ 1,3 Md€ hors crise) poursuit sa montée en charge (voir infra).
 
@@ -2302,16 +2157,13 @@ Sur le périmètre de l’Odete, l’objectif de dépenses fixé par la LFI 2020
 Les « dépenses pilotables », au périmètre plus étroit que l’Odete, recouvrent principalement les dépenses nettes du budget général de l’État à l’exception des charges de la dette, des dépenses de la mission Investissements d’avenir et des contributions au compte d’affectation spéciale Pensions. Les dépenses relevant de la mission Plan d’urgence face à la crise sanitaire sont hors de son champ.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 113
 
-###### Tableau n° 20 : exécution 2020 des dépenses sous norme
-
 <!-- tableau id=p113-t198 pages=113 -->
-Tableau n° 20 : exécution 2020 des dépenses sous norme
+- **Titre** : Tableau n° 20 : exécution 2020 des dépenses sous norme
 
 | en Md€ | Exéc. 2019 | Exéc. 2019 (format 2020) | LFI 2020 | Exéc. 2020 | Écarts › LFI 2020 / exéc. 2019 | Écarts › Exéc. 2020 / LFI 2020 | Écarts › Exéc. 2020 / exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2328,9 +2180,9 @@ Tableau n° 20 : exécution 2020 des dépenses sous norme
 | Prélèvements sur recettes | 66,2 | 66,2 | 67,2 | 69,7 | 1,0 | 2,5 | 3,5 |
 | Comptes spéciaux inclus dans l'objectif | 4,7 | 3,0 | 2,1 | 2,0 | - 0,9 | - 0,1 | - 1,0 |
 | Objectif de dépenses totales de l'État (Odete) | 431,3 | 440,1 | 447,4 | 490,5 | 7,3 | 43,1 | 50,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données direction du budget) Note : les montants sont exprimés hors fonds de concours et attributions de produits, et à périmètre constant.
+- **Source** : Cour des comptes (données direction du budget) Note : les montants sont exprimés hors fonds de concours et attributions de produits, et à périmètre constant.
+<!-- /tableau -->
 
 L’objectif de « dépenses pilotables » fixé en LFI pour 2020 était de 279,4 Md€. Il a été dépassé de 6,4 Md€ en raison notamment de mesures d’urgence et de soutien102. Ces mesures n’expliquent néanmoins pas la totalité de la hausse des dépenses pilotables, qui s’établissent en 2020 à 285,8 Md€, contre
 
@@ -2338,7 +2190,6 @@ L’objectif de « dépenses pilotables » fixé en LFI pour 2020 était de 279,
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 272,5 Md€ en 2019 à champ constant (+ 13,4 Md€). Moins de la moitié de cette hausse est effectivement imputable aux mesures d’urgence décidées en cours d’année puisque la LFI pour 2020 prévoyait déjà une hausse soutenue des dépenses pilotables par rapport à 2019 (+ 7 Md€, soit + 2,6 %).
 
@@ -2351,7 +2202,6 @@ Source : Cour des comptes. Les données sont fournies à champ constant 2020
 [^103]: 103 La LPFP prévoyait, à champ constant de 2018, que la « norme de dépenses pilotables de l’État […] ne peut dépasser, en euros courants, 257,9 milliards d'euros en 2018, 259,5 milliards d'euros en 2019, 260,5 milliards d'euros en 2020 ». Pour se placer à champ constant de 2020, cette trajectoire est corrigée des changements de périmètre intervenus en 2019 et 2020, au total + 9,9 Md€.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2371,7 +2221,6 @@ La hausse des dépenses du budget général (y compris fonds de concours et attr
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Graphique n° 40 : évolution des dépenses du budget général (Md€, (y compris fonds de concours et attributions de produits)
 
@@ -2388,7 +2237,6 @@ Hors du champ de cette mission, les dépenses d’intervention augmentent de 9,9
 [^106]: 106 Cour des comptes, Le budget de l’État en 2019 (résultats et gestion), avril 2020, La Documentation française. Document disponible sur www.ccomptes.fr.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2398,10 +2246,8 @@ La progression des dépenses d’intervention de la mission Solidarité, inserti
 
 Les dépenses d’intervention de la mission Écologie, développement et mobilités durables sont notamment soutenues par deux changements de périmètre prévus en LFI pour 2020 et représentant environ 2 Md€. Le premier est lié à la mise en place de « MaPrimeRénov’ », en substitution du crédit d’impôt pour la transition énergétique (0,4 Md€). Le second tient à la suppression du compte d’affectation spéciale Aide à l’acquisition de véhicules propres qui a conduit à une rebudgétisation des crédits à hauteur de 0,8 Md€. Au-delà de ces mesures de périmètre, la crise sanitaire a conduit à la hausse des transferts aux entreprises (+ 0,3 Md€), ainsi qu’à l’Afitf (+ 0,3 Md€) pour compenser, notamment, la baisse de recettes liée à la crise.
 
-###### Tableau n° 21 : dépenses d’intervention de quatre missions (Md€)
-
 <!-- tableau id=p117-t378 pages=117 -->
-Tableau n° 21 : dépenses d’intervention de quatre missions (Md€)
+- **Titre** : Tableau n° 21 : dépenses d’intervention de quatre missions (Md€)
 
 | Missions (en CP et en M€) | 2019 | 2020 | évolution (M€) | évolution (%) |
 | --- | --- | --- | --- | --- |
@@ -2409,9 +2255,9 @@ Tableau n° 21 : dépenses d’intervention de quatre missions (Md€)
 | Écologie, développement et mobilité durables | 8 227 | 9 795 | 1 568 | 19,1 % |
 | Économie | 353 | 1 135 | 782 | 221,5 % |
 | Médias, livre et industries culturelles | 290 | 752 | 462 | 159,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données Chorus)
+- **Source** : Cour des comptes (données Chorus)
+<!-- /tableau -->
 
 Par ailleurs, deux autres missions ont connu une augmentation des dépenses d’intervention particulièrement prononcée. Le fort dynamisme des dépenses de la mission Économie (+ 0,8 Md€) s’explique pour moitié par des dépenses liées à la crise sanitaire, notamment dans le cadre du plan de relance (0,4 Md€). La montée en charge du Plan France Très haut débit (+ 0,2 Md€ par rapport à 2019) contribue également à la hausse.
 
@@ -2419,7 +2265,6 @@ Pour la mission Médias, livre et industries culturelles (+ 0,5 Md€), la crise
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Inversement, quatre missions budgétaires107 ont enregistré une légère baisse des dépenses d’intervention, d’un montant cumulé de - 0,3 Md€. Cette diminution, en très net retrait par rapport aux évolutions constatées en 2019 (- 1,1 Md€) et 2018 (- 2,5 Md€)108, n’a pas permis de compenser les fortes augmentations observées sur les autres missions.
 
@@ -2436,7 +2281,6 @@ L’exercice 2020 est marqué par une nouvelle hausse des effectifs. La LFI pour
 [^107]: 107 Il s’agit des missions Action et transformation publiques (- 14 M€, soit - 63,1 %), Agriculture, alimentation, forêts et affaires rurales (- 67 M€, soit - 6,0 %), Outre-mer (- 83 M€, soit - 3,9 %), et Anciens combattants, mémoire et liens avec la nation (- 111 M€, soit - 5,1 %). 108 Les données utilisées pour 2019 et 2018 correspondent, respectivement, aux totaux des deux et trois missions aux plus fortes baisses de dépenses d’intervention constatées d’une année sur l’autre. 109 Comme pour les précédents rapports sur le budget de l’État, le périmètre retenu pour l’analyse de la masse salariale est celui des ministères et exclut les budgets annexes. 110 Contre plus du tiers lors des exercices précédents : la baisse de la part des dépenses de personnel s’explique par les dépenses supplémentaires liées à la crise sanitaire.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2450,7 +2294,6 @@ En exécution, 2 801 emplois ont été créés en 2020, soit 2 602 de plus que l
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ##### 2 - Une masse salariale hors CAS Pensions en progression
 
@@ -2463,7 +2306,6 @@ Source : direction du budget – retraitement Cour des comptes
 [^111]: 111 L’écart entre les périmètres courant et constant s’explique par des mesures de transfert et de périmètre. Il s’est essentiellement creusé entre 2008 et 2011, du fait des transferts de personnels en lien avec la mise en œuvre de la loi sur l’autonomie des universités (2009 à 2011) et des mesures de décentralisation, qui correspondent pour l’essentiel à la décentralisation des personnels techniciens, ouvriers et de service (TOS) vers les collectivités territoriales (2008 et 2009).
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2483,7 +2325,6 @@ Le reste de l’évolution de la masse salariale en 2020 s’explique par des me
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Graphique n° 43 : facteurs d’évolution de la masse salariale de l’État, au périmètre de l’année précédente
 
@@ -2498,7 +2339,6 @@ Entre 2015 et 2017, la progression de la masse salariale s’est accélérée, s
 La progression de la masse salariale a ensuite ralenti en 2018. Cet exercice a toutefois été marqué par l’importance de plusieurs mesures, parmi lesquelles figure notamment la création au 1er janvier 2018 d’une indemnité compensatrice de la hausse de CSG, ainsi que par l’effet « année pleine » des recrutements et des mesures salariales intervenus courant 2017.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2520,7 +2360,6 @@ En 2020, les effectifs du ministère de l’éducation nationale sont repartis �
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 La masse salariale du ministère de l’éducation nationale a augmenté de 16,0 % entre 2012 et 2020. Cette progression tient en partie à l’augmentation des effectifs entre 2012 et 2017 (+ 46 292 ETP en 5 ans), mais également aux mesures salariales, notamment la mise en place du protocole PPCR.
 
@@ -2535,7 +2374,6 @@ b) Ministères de l’intérieur et de la justice
 En 2020, les créations de postes ont à nouveau contribué significativement à l’accroissement de la masse salariale des ministères de l’intérieur et de la justice.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2553,7 +2391,6 @@ Au ministère de l’intérieur, les créations nettes d’emplois en 2020 ont �
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les créations nettes d’emplois de la mission Justice ont atteint 2 419 ETP, soit 999 emplois de plus que prévu en LFI pour 2020. Cet écart s’explique principalement par la création en fin d’année de 950 emplois supplémentaires au titre de la « justice de proximité », à la suite des annonces gouvernementales et, dans une moindre mesure, par une nette diminution des flux sortants de surveillants pénitentiaires par rapport aux années précédentes.
 
@@ -2572,7 +2409,6 @@ Les dépenses de personnel (hors CAS Pensions) des ministères économiques et f
 [^115]: 115 Ce protocole prévoyait une revalorisation de l'allocation complémentaire de fonction (branche opérations commerciales), de l'indemnité de risque (branche surveillance) ainsi qu'une augmentation de la rémunération des heures de nuit et du travail effectué les dimanches et jours fériés.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2588,7 +2424,6 @@ Le CAS Pensions retrace l’ensemble des recettes et des dépenses des régimes 
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Le rythme de progression des contributions au CAS Pensions versées en fonction de la masse salariale atteint 1,0 % en 2020, en ralentissement par rapport à 2019 (+ 1,4 %). Cette évolution tient notamment à la croissance de la masse salariale de l’État par rapport à 2019, ainsi qu’à l’évolution de la répartition des effectifs entre titulaires et contractuels et entre catégories.
 
@@ -2605,7 +2440,6 @@ Hors masse salariale et dépenses d’intervention, les autres dépenses du budg
 Source : Cour des comptes (données Chorus)
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2631,14 +2465,11 @@ De même, le titre 3 du budget général comprend également les subventions pou
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les autres facteurs explicatifs de la hausse des dépenses de fonctionnement varient en fonction de leur nature. En isolant les dépenses liées à la mission Plan d’urgence face à la crise sanitaire, les dépenses de fonctionnement « courant » de l’État hors personnel (catégorie 31) augmentent de 2,4 Md€ en 2020.
 
-###### Tableau n° 22 : dépenses de fonctionnement de cinq missions (crédits de paiement, M€)
-
 <!-- tableau id=p130-t271 pages=130 -->
-Tableau n° 22 : dépenses de fonctionnement de cinq missions (crédits de paiement, M€)
+- **Titre** : Tableau n° 22 : dépenses de fonctionnement de cinq missions (crédits de paiement, M€)
 
 | Missions (en CP et en M€) | 2019 | 2020 | Variation (M€) | Variation (%) |
 | --- | --- | --- | --- | --- |
@@ -2647,16 +2478,15 @@ Tableau n° 22 : dépenses de fonctionnement de cinq missions (crédits de paiem
 | Défense | 14 098 | 14 586 | 488 | 3,5 % |
 | Écologie, développement et mobilité durables | 2 260 | 2 699 | 439 | 19,4 % |
 | Direction de l'action du Gouvernement | 669 | 340 | - 328 | - 49,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données Chorus)
+- **Source** : Cour des comptes (données Chorus)
+<!-- /tableau -->
 
 Sur ce périmètre du fonctionnement « courant » de l’État, la montée en charge en 2020 de la mission Investissements d’avenir116 se traduit par une hausse de dépenses de fonctionnement de 0,7 Md€. Le dynamisme des dépenses de fonctionnement est également soutenu par les missions Défense (+ 0,5 Md€) et Écologie, développement et mobilité durables (+ 0,4 Md€), cette dernière finançant notamment le versement intégral à EDF des crédits liés à la fermeture de la centrale nucléaire de Fessenheim117.
 
 [^116]: 116 Le calendrier de lancement des appels à projet du troisième programme d’investissements d’avenir (PIA) a rejoint le rythme initialement prévu en 2018 (2,0 Md€ par an), induisant une hausse des dépenses de fonctionnement. 117 Ce versement est intervenu en tenant compte d’une recommandation formulée par la Cour dans le rapport L’arrêt et le démantèlement des installations nucléaires, publié en mars 2020.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2682,7 +2512,6 @@ Les évolutions de la consommation de crédits de fonctionnement des missions Ad
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les crédits notamment destinés aux opérateurs (catégorie 32) sont en légère augmentation (+ 0,7 Md€). Cette évolution est notamment portée par la mission Recherche et enseignement supérieur (+ 0,3 Md€), sous l’effet de la création de places dans l’enseignement supérieur dans le cadre du « plan étudiants », ainsi que du soutien financier exceptionnel apporté au réseau des œuvres universitaires et scolaires.
 
@@ -2701,7 +2530,6 @@ Ce retour à une gestion budgétaire plus proche des objectifs initiaux de la mi
 [^121]: 121 Les dépenses d’investissement s’élevaient à 15,7 Md€ en 2014, avant de baisser en 2015 à 11,7 Md€, en raison de moindres dotations aux PIA. En 2016 et 2017, les dépenses étaient de 11,0 et 11,1 Md€ avant de démarrer un cycle de hausse en 2018. 122 Cf. note d’exécution budgétaire de la mission Investissements d’avenir.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2715,10 +2543,8 @@ La hausse des dépenses d’investissement en 2020 s’explique principalement p
 
 Toutefois, la sous-consommation des crédits d’investissement par rapport à la budgétisation demeure. Seules 59,1 % des autorisations d’engagement votées en LFI sont effectivement consommées (17,1 Md€ sur 28,9 Md€), tandis que 84,0 % des crédits de paiement sont effectivement exécutés (13,6 Md€ contre 16,2 Md€).
 
-###### Tableau n° 23 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (crédits de paiement, M€)
-
 <!-- tableau id=p133-t398 pages=133 -->
-Tableau n° 23 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (crédits de paiement, M€)
+- **Titre** : Tableau n° 23 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (crédits de paiement, M€)
 
 | Mission | PLF 20201 | Exécution 2020 | Écart (en M€) | Écart (en %) |
 | --- | --- | --- | --- | --- |
@@ -2726,9 +2552,9 @@ Tableau n° 23 : missions dont les dépenses d’investissement ont été signif
 | Écologie, développement et mobilités durables | 1 382 | 1 063 | - 319 | - 23,1 % |
 | Justice | 774 | 508 | - 266 | - 34,4 % |
 | Action et transformation publiques | 239 | 39 | - 200 | - 83,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : LFI 2020 et Chorus, y compris fonds de concours et attributions de produits) 1 Les données prises en compte dans ce tableau incluent les fonds de concours et les attributions de produits tels qu’estimés dans les projets annuels de performances.
+- **Source** : Cour des comptes (données : LFI 2020 et Chorus, y compris fonds de concours et attributions de produits) 1 Les données prises en compte dans ce tableau incluent les fonds de concours et les attributions de produits tels qu’estimés dans les projets annuels de performances.
+<!-- /tableau -->
 
 Ces écarts à la prévision concernent d’une année sur l’autre les mêmes missions budgétaires dans des proportions comparables. Ainsi, en 2020, les crédits d’investissement de la mission Défense sont sous-consommés à hauteur de - 12,0 % (- 1,5 Md€), majoritairement redéployés vers des dépenses de fonctionnement au sein d’une même opération stratégique.
 
@@ -2736,7 +2562,6 @@ S’agissant de la mission Écologie, développement et mobilités durables, la 
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les missions Justice et Action et transformation publiques, en dépit de progressions (modestes) d’un exercice à l’autre (+ 53 M€ et + 31 M€), maintiennent en 2020 un niveau de sous-consommation des crédits très élevé : 34,4 % pour la mission Justice (33 % en 2019) ; 83,7 % s’agissant de la mission Action et transformation publiques (95 % en 2019) dont les retards de mise en œuvre persistent depuis 2018.
 
@@ -2751,7 +2576,6 @@ La sous-consommation régulièrement observée des crédits d’investissement a
 [^123]: 123 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, rapport public thématique, novembre 2020, La Documentation française. Document disponible sur www.ccomptes.fr.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2773,7 +2597,6 @@ Les dépenses nettes du budget général (hors fonds de concours et attributions
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Dans un contexte de fortes incertitudes126, les ouvertures successives de crédits au cours de l’exécution 2020 présentent un caractère exceptionnel. Ainsi, entre 2007 et 2019, le solde des crédits ouverts et annulés en cours d’exécution par les lois de finances rectificative a oscillé entre - 4,4 Md€ en 2014 et + 33,6 Md€ en 2010, année exceptionnelle puisqu’elle porte l’ouverture de crédits en cours d’année pour le premier programme d’investissements d’avenir (35 Md€), dont les financements ont ensuite été répartis sur plusieurs années.
 
@@ -2784,7 +2607,6 @@ Source : Cour des comptes
 [^126]: 126 Voir par exemple l’avis n°HCFP-2020-4 relatif au troisième projet de loi de finances rectificative pour 2020.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2806,7 +2628,6 @@ Source : Cour des comptes (données Chorus)
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les crédits non consommés se concentrent principalement sur la mission Plan d’urgence face à la crise sanitaire où ils s’élèvent à 28,7 Md€, soit 90,8 % du total.
 
@@ -2816,10 +2637,8 @@ Les sous-consommations de crédits s’établissent à 0,7 Md€ et à 0,3 Md€
 
 La mission Écologie, développement et mobilités durables présente également un écart de consommation de 0,3 Md€ avec la dernière ouverture de crédits, soit 2,4 % de moins que prévu. Les sous-consommations se sont notamment concentrées sur les dispositifs de prime à la conversion (0,1 Md€), du chèque énergie (0,1 Md€) ainsi que de la prime de rénovation énergétique (0,1 Md€).
 
-###### Tableau n° 24 : missions dont l’exécution s’écarte le plus de la dernière LFR (crédits de paiement, M€)
-
 <!-- tableau id=p138-t447 pages=138 -->
-Tableau n° 24 : missions dont l’exécution s’écarte le plus de la dernière LFR (crédits de paiement, M€)
+- **Titre** : Tableau n° 24 : missions dont l’exécution s’écarte le plus de la dernière LFR (crédits de paiement, M€)
 
 | Missions - exécution inférieure à la dernière LFR (en M€) | LFR 4 2020 | Exécution 2020 | Écart (M€) | Écart (% LFR 4) |
 | --- | --- | --- | --- | --- |
@@ -2833,14 +2652,13 @@ Tableau n° 24 : missions dont l’exécution s’écarte le plus de la dernièr
 | › Médias, livre et industries | 1 072 | 1 140 |  | 6,3 % |
 | › culturelles |  |  | 68 |  |
 | › Culture | 3 027 | 3 093 | 66 | 2,2 % |
-<!-- /tableau -->
 
-Source : Chorus, hors fonds de concours et attributions de produit. Note de lecture : missions du budget général dont l'écart de l'exécution à la 4ème LFR est le plus élevé en sous-exécution (signe négatif).
+- **Source** : Chorus, hors fonds de concours et attributions de produit. Note de lecture : missions du budget général dont l'écart de l'exécution à la 4ème LFR est le plus élevé en sous-exécution (signe négatif).
+<!-- /tableau -->
 
 [^129]: 129 Cour des comptes, note d’exécution budgétaire de la mission Travail et emploi en 2020, disponible sur www.ccomptes.fr.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2866,19 +2684,16 @@ Une partie des crédits mis en réserve provient également des gels supplément
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
-
-###### Graphique n° 51 : mise en réserve (CP, budget général hors titre 2, en Md€)
 
 <!-- tableau id=p140-t222 pages=140 -->
-Graphique n° 51 : mise en réserve (CP, budget général hors titre 2, en Md€)
+- **Titre** : Graphique n° 51 : mise en réserve (CP, budget général hors titre 2, en Md€)
 
 |  |
 | --- |
 | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 |
-<!-- /tableau -->
 
-Source : données direction du budget, calculs Cour des comptes
+- **Source** : données direction du budget, calculs Cour des comptes
+<!-- /tableau -->
 
 La réserve de précaution a donné lieu à 3,3 Md€ de dégels pour consommation et à 2,7 Md€ d’annulation. Ces montants sont de niveaux équivalents à ceux observés en 2019 (respectivement 3,6 Md€ et 2,4 Md€), ce qui tend à confirmer l’amélioration de la gestion des risques budgétaires.
 
@@ -2887,7 +2702,6 @@ La réserve de précaution a donné lieu à 3,3 Md€ de dégels pour consommati
 Source : direction du budget – retraitement Cour des comptes
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2909,7 +2723,6 @@ Source : Cour des comptes
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Cinq décrets de répartition ont été pris pour répondre aux besoins les plus urgents. Ainsi, par décret du 17 avril 2020, une première répartition de crédits est intervenue en abondant le programme 357 « Fonds de solidarité pour les entreprises suite à la crise sanitaire » à hauteur de 0,1 Md€. Par la suite, des crédits de la dotation ont été utilisés pour un total de 0,5 Md€, au profit de quatre missions : Économie ; Culture ; Médias, livres et industrie culturelle et Sport, jeunesse et vie associative134. En fin de gestion, la 4ème LFR a procédé à l’annulation de crédits à hauteur de 1,0 Md€ ; parallèlement un montant correspondant de crédits a été alloué à la mission Solidarité, insertion et égalité des chances.
 
@@ -2928,23 +2741,20 @@ Les reports de crédits sur les fonds de concours et attributions de produits so
 [^134]: 134 L’ouverture de crédits au profit de cette dernière mission (0,1 Md€) apparaît néanmoins discutable, dans la mesure où le décret de répartition est intervenu le 27 novembre, à trois jours de l’adoption de la dernière LFR, alors que le besoin était identifié dès septembre 2020. 135 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, rapport publique thématique, La Documentation française, novembre 2020, disponible sur www.ccomptes.fr.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 143
 
-###### Graphique n° 54 : reports de crédits depuis 2010 (en Md€, hors fonds de concours et attributions de produits)
-
 <!-- tableau id=p143-t221 pages=143 -->
-Graphique n° 54 : reports de crédits depuis 2010 (en Md€, hors fonds de concours et attributions de produits)
+- **Titre** : Graphique n° 54 : reports de crédits depuis 2010 (en Md€, hors fonds de concours et attributions de produits)
 
 |  |  |
 | --- | --- |
 | en | € |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces reports concernent 29 missions. Si la mission Plan d’urgence face à la crise sanitaire concentre près de 93 % des reports, les autres missions enregistrent 2,0 Md€ de reports, soit plus de 2 fois plus que l’an dernier (0,8 Md€). Ces mouvements réglementaires de grande ampleur ont été autorisés en loi de finances pour 2021 (article 102) par le déplafonnement des reports de crédits136 sur 21 missions.
 
@@ -2952,7 +2762,6 @@ Ces reports concernent 29 missions. Si la mission Plan d’urgence face à la cr
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Après une diminution et une stabilisation du montant des reports de 2017 à 2020, il convient de souligner l’augmentation particulièrement forte des reports des crédits fin 2020. Si la crise sanitaire s’accompagne de fortes incertitudes, elle n’est pas de nature à justifier de tels montants de reports de crédits pour l’année 2021, pour laquelle l’ouverture de crédits par la voie législative était, comme chaque année, possible. Ainsi, il aurait été possible de ne pas reporter les crédits excédentaires pour l’exercice 2020, tandis que les crédits nécessaires en 2021 auraient dû être ouverts en loi de finances initiale. En effet, des amendements du Gouvernement portant des ouvertures significatives de crédits auraient pu être présentés en cours de débat parlementaire sur le PLF pour 2021 jusqu’au 15 décembre 2020137.
 
@@ -2969,7 +2778,6 @@ La hausse, constante depuis 2012, du niveau de ces engagements non soldés s’e
 [^137]: 137 Le Gouvernement a ainsi demandé une ouverture de crédits de 5,6 Md€ pour le fonds de solidarité par un amendement déposé le 12 décembre 2020. 138 La valeur constitutionnelle de ce principe a été reconnue par le Conseil constitutionnel dans sa décision n° 2001-448 DC du 25 juillet 2001. 139 À l’exception de 2018, où les restes à payer se sont stabilisés par rapport à 2017, à hauteur de 110 Md€ (Cour des comptes, Rapport sur le budget de l’État en 2018, mai 2019, La Documentation française, disponible sur www.ccomptes.fr).
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2987,7 +2795,6 @@ En sens inverse, les restes à payer de la mission Investissements d’avenir (-
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les restes à payer ne constituent pas un ensemble homogène. Il convient de distinguer, parmi ces engagements, ceux qui sont susceptibles d’être soldés à court terme (moins d’un an) de ceux qui ne sont exigibles qu’à plus long terme.
 
@@ -3006,7 +2813,6 @@ Les restes à payer sont donc constitués en grande majorité (91,3 %) d’engag
 L’exercice 2020 s’est conclu par une hausse de 15,5 % des dépenses budgétaires par rapport à 2019, portant celles-ci à 389,7 Md€ (y compris fonds de concours et attributions de produits). Au-delà de leur portée temporaire, les mesures conjoncturelles risquent de se traduire par une augmentation structurelle des dépenses. Ainsi, en neutralisant la mission Plan d’urgence face à la crise et les économies de charge de la dette, les crédits consommés en 2020 ont augmenté de 4,9 % par rapport à 2019.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3024,7 +2830,6 @@ Une telle évolution introduit le risque d’un « effet cliquet »141, c’est-
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -3043,7 +2848,6 @@ La majeure partie de ces crédits non consommés a été reportée sur l’anné
 Au total, en tenant compte de ces crédits reportés, l’augmentation des dépenses du budget de l’État entre 2018 et 2021 pourrait s’établir à 90,5 Md€ (+ 27,8 %). La Cour souligne qu’un tel dynamisme s’accompagne d’un risque d’« effet cliquet », c’est-à-dire que les dépenses se maintiennent à un niveau durablement plus élevé qu’avant-crise, pesant ainsi sur la trajectoire de solde et de dette publics.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Chapitre IV
 
@@ -3061,7 +2865,6 @@ En outre, les moyens consacrés par l’État à la conduite de politiques publi
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Schéma n° 1 : les moyens de l’État au service des politiques publiques
 
@@ -3074,16 +2877,13 @@ Ainsi, l’analyse du seul budget général ne suffit pas à apprécier l’évo
 [^146]: 146 Source : PLF pour 2021.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
 151
 
-###### Tableau n° 25 : synthèse des moyens de l’État pour la mise en œuvre des politiques publiques (Md€, à champ courant)
-
 <!-- tableau id=p151-t213 pages=151 -->
-Tableau n° 25 : synthèse des moyens de l’État pour la mise en œuvre des politiques publiques (Md€, à champ courant)
+- **Titre** : Tableau n° 25 : synthèse des moyens de l’État pour la mise en œuvre des politiques publiques (Md€, à champ courant)
 
 |  | 2010 | 2019 | 2020 | Variation › 2019/2020 › M€ | Variation › 2019/2020 › % | Variation › 2010/2020 › M€ | Variation › 2010/2020 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3096,9 +2896,9 @@ Tableau n° 25 : synthèse des moyens de l’État pour la mise en œuvre des po
 | dont impôts et taxes affectés | 32,7 | 39,8 | 40,3 | 0,5 | 1,3 % | 7,6 | 23,2 % |
 | dont FSPJ | nd | nd | nd | nd | nd | nd | nd |
 | Total des moyens de l'État (hors FSPJ) | 427,3 | 497,1 | 538,7 | 41,6 | 8,4 % | 111,4 | 26,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données direction du budget) 1 Afin d’éviter les doubles comptes et de ne pas comptabiliser les simples transferts d’impôts ou des opérations n’ayant aucune incidence sur le budget ou la trésorerie de l’État, des comptes ont été exclus du champ : Pensions, Avances aux collectivités territoriales, Avances à divers services de l’État ou organismes chargés d’un service public, Participation de la France au désendettement de la Grèce, Participations financières de l’État, Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire, Exploitations industrielles des ateliers aéronautiques de l’État et Opérations avec le Fonds monétaire international. 2 Chiffres du PLF pour 2021. 3 Taxes affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale, selon la méthode du Conseil des prélèvements obligatoires (2018, voir Annexe n° 6 :). Chiffres du PLF pour 2021. 4 FSPJ : fonds sans personnalité juridique.
+- **Source** : Cour des comptes (données direction du budget) 1 Afin d’éviter les doubles comptes et de ne pas comptabiliser les simples transferts d’impôts ou des opérations n’ayant aucune incidence sur le budget ou la trésorerie de l’État, des comptes ont été exclus du champ : Pensions, Avances aux collectivités territoriales, Avances à divers services de l’État ou organismes chargés d’un service public, Participation de la France au désendettement de la Grèce, Participations financières de l’État, Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire, Exploitations industrielles des ateliers aéronautiques de l’État et Opérations avec le Fonds monétaire international. 2 Chiffres du PLF pour 2021. 3 Taxes affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale, selon la méthode du Conseil des prélèvements obligatoires (2018, voir Annexe n° 6 :). Chiffres du PLF pour 2021. 4 FSPJ : fonds sans personnalité juridique.
+<!-- /tableau -->
 
 En 2020 et à champ courant, les moyens budgétaires apparaissent plus dynamiques que les « autres moyens » de l’action de l’État en raison des mesures d’urgence prises durant la crise sanitaire (+ 14,4 % contre une baisse de 7,0 % pour les autres moyens). Cette tendance est vérifiée à long terme, puisque les moyens budgétaires ont progressé de 35,6 % contre 16,9 % pour les « autres moyens » entre 2010 et 2020.
 
@@ -3110,7 +2910,6 @@ Cette situation a conduit la Cour, dans son récent rapport relatif à la réfor
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Schéma n° 2 : moyens financiers associés à la mission Économie en 2020 (en Md€)
 
@@ -3119,7 +2918,6 @@ Source : Cour des comptes
 Les budgets annexes et les comptes spéciaux représentent des enjeux financiers significatifs, justifiant que leur rationalisation soit poursuivie (I). Parallèlement, la simplification de la fiscalité que l’État affecte à des opérateurs ou à d’autres organismes doit être approfondie (II). Les dépenses fiscales, à l’évaluation et au pilotage insuffisants, devraient être mieux suivies et systématiquement évaluées pour freiner leur dynamisme (III). Enfin, une revue d’ensemble des fonds sans personnalité juridique devrait être effectuée, compte tenu de leur opacité (IV).
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3139,12 +2937,9 @@ Les budgets annexes et comptes spéciaux représentent un enjeu financier signif
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
-
-###### Tableau n° 26 : dépenses des budgets annexes et des comptes spéciaux en 2020 (Md€)
 
 <!-- tableau id=p154-t210 pages=154 -->
-Tableau n° 26 : dépenses des budgets annexes et des comptes spéciaux en 2020 (Md€)
+- **Titre** : Tableau n° 26 : dépenses des budgets annexes et des comptes spéciaux en 2020 (Md€)
 
 |  | LFI 2019 | Exéc. 2019 Exéc. | LFI 2020 | Exéc. 2020 2020 | Écart exéc. 2019/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -3157,16 +2952,15 @@ Tableau n° 26 : dépenses des budgets annexes et des comptes spéciaux en 2020 
 | Total comptes d'opérations monétaires | 0,2 | 0,1 | 0,2 | 0,2 | 100,0 % |
 | TOTAL COMPTES SPECIAUX | 20,0 | 19,5 | 17,4 | 17,4 | - 10,8 % |
 | TOTAL GÉNÉRAL | 22,3 | 21,8 | 19,7 | 19,6 | - 10,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : LFI 2019 et direction du budget, champ constant) Note : Des écarts sont susceptibles d’apparaître en raison des règles d’arrondis. 1 Hors comptes Pensions, Participations financières de l’État et Participation de la France au désendettement de la Grèce. 2 Hors comptes Avances aux collectivités territoriales et Avances à divers services de l’État et organismes chargés d’un service public. 3 Hors comptes Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire et Exploitations industrielles des ateliers aéronautiques de l'État.
+- **Source** : Cour des comptes (données : LFI 2019 et direction du budget, champ constant) Note : Des écarts sont susceptibles d’apparaître en raison des règles d’arrondis. 1 Hors comptes Pensions, Participations financières de l’État et Participation de la France au désendettement de la Grèce. 2 Hors comptes Avances aux collectivités territoriales et Avances à divers services de l’État et organismes chargés d’un service public. 3 Hors comptes Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire et Exploitations industrielles des ateliers aéronautiques de l'État.
+<!-- /tableau -->
 
 Si les deux budgets annexes existants ont été maintenus en 2020, la composition des comptes spéciaux a été modifiée. En effet, conformément aux recommandations de la Cour, deux comptes d’affectation spéciale150 ont été supprimés et leurs moyens rebudgétisés. Avec neuf comptes d’affectation spéciale, six comptes de concours financiers, dix comptes de commerce et trois comptes d’opérations monétaires, le nombre de budgets annexes et comptes spéciaux reste toutefois élevé, puisqu’il est de 30, contre 37 en 2005.
 
 [^150]: 150 Les comptes d’affectation spéciale Financement national du développement et de la modernisation de l’apprentissage et Aides à l’acquisition de véhicules propres ont été supprimés par la LFI 2020.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3184,7 +2978,6 @@ L’exécution 2020 prolonge les progrès réalisés en 2019 en termes de pilota
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Graphique n° 58 : dépenses des budgets annexes et des comptes spéciaux sous normes en 2020 (en Md€)
 
@@ -3199,7 +2992,6 @@ La LOLF prévoit des souplesses de gestion dans le fonctionnement et le suivi de
 [^154]: 154 Les dépenses du programme budgétaire 755 « Désendettement de l’État » du compte d’affectation spéciale Contrôle de la circulation et du stationnement routiers, des comptes de concours financiers (sauf Avances à l’audiovisuel public), des comptes de commerce et des comptes d’opérations monétaires ne sont pas couvertes par l’Odete. 155 Il s’agit par exemple de la gestion de la couverture de change et des risques financiers de l’État.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3217,7 +3009,6 @@ Néanmoins, les recommandations de la Cour, formulées dans les NEB pour 2019 ou
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ## II - Un encadrement des taxes affectées à renforcer
 
@@ -3238,7 +3029,6 @@ Le plafonnement instauré depuis 2012160 sur le produit de la fiscalité affect�
 [^160]: 160 Article 46 de la loi de finances initiale pour 2012.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3260,7 +3050,6 @@ La Cour souligne162 que l’État doit se doter d’une capacité à s’assurer
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Les opérateurs de l’État, qui perçoivent 16,8 Md€163 d’impôts et taxes affectés en 2020 (+ 9,3 Md€ par rapport à 2019164), sont principalement concernés par le mécanisme de plafonnement de la fiscalité. Une majorité des impôts et taxes plafonnés (15,3 Md€165 sur 18,5 Md€ au total) leur sont effectivement destinés et ils représentent une part significative de leurs moyens166.
 
@@ -3271,7 +3060,6 @@ Source : Cour des comptes (données en exécution de 2017 à 2019, prévision du
 [^163]: 163 Données du PLF 2021. 164 Sous l’effet de l’intégration de contribution unique à la formation professionnelle et à l’alternance perçue par France compétences. 165 Les impôts et taxes plafonnés incluent notamment des redevances perçues par les agences de l’eau (2,2 Md€), la fraction de TICPE affectée à l’Agence de financement des infrastructures de transport de France (1,2 Md€). 166 Ils correspondent à 29 % des concours financiers versés par l’État en LFI 2020 (l’exécution n’est pas connue – source PLF 2021, annexe « Jaune opérateurs »). 167 La diminution du montant en 2018 s’explique par la suppression de la contribution exceptionnelle de solidarité finançant l’allocation spécifique de solidarité (- 1,3 Md€), la suppression de la fraction de TGAP affectée à l’Ademe (-0,4 Md€) et l’absence de versement de quotas carbone à l’ANAH (-0,3 Md€).
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3293,7 +3081,6 @@ Les propositions169 du Conseil des prélèvements obligatoires visant à mieux e
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ## III - Les dépenses fiscales
 
@@ -3305,24 +3092,21 @@ Sous l’effet de la fin du crédit d’impôt en faveur de la compétitivité e
 
 Le coût des dépenses fiscales a diminué de 10,8 Md€ entre 2019 (99,9 Md€) et 2020 (89,1 Md€ selon le PLF 2021), soit une baisse de 10,8 % en un an à périmètre courant. Le coût estimé des dépenses fiscales s’établit à 4,0 % du PIB en 2020 et représente 36,1 % des recettes fiscales nettes. La quasi-stabilité de ce ratio entre 2019 et 2020 s’explique par la baisse concomitante du montant des dépenses fiscales et des recettes fiscales (en lien avec la crise sanitaire et économique).
 
-###### Tableau n° 27 : coût des dépenses fiscales depuis 2013 à périmètre courant
-
 <!-- tableau id=p162-t531 pages=162 -->
-Tableau n° 27 : coût des dépenses fiscales depuis 2013 à périmètre courant
+- **Titre** : Tableau n° 27 : coût des dépenses fiscales depuis 2013 à périmètre courant
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72,1 | 78,3 | 85,1 | 87,6 | 93,4 | 99,0 | 99,9 | 89,1 |
 | Coût (% PIB) | 3,4 | 3,6 | 3,9 | 3,9 | 4,1 | 4,3 | 4,1 | 4,0 |
 | Coût (% RFN171) | 25,4 | 28,5 | 30,4 | 30,8 | 31,6 | 33,5 | 35,5 | 36,1 |
-<!-- /tableau -->
 
-Source : PIB courant, PLF pour 2014 à 2021 * estimation PLF pour 2021
+- **Source** : PIB courant, PLF pour 2014 à 2021 * estimation PLF pour 2021
+<!-- /tableau -->
 
 [^171]: 171 Recettes fiscales nettes.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3340,7 +3124,6 @@ Source : PLF pour 2020 et 2021 et DLF, retraitement Cour des comptes
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 La baisse de 10,8 Md€ des dépenses fiscales en 2020 est essentiellement due à la transformation du CICE en allègement pérenne de cotisations sociales.
 
@@ -3353,7 +3136,6 @@ Source : PLF 2010 à 2021, retraitement Cour des comptes, en Md€ courants * es
 [^173]: 173 Deux niveaux de décotes ont été appliqués, en fonction de l’impact supposé sur les dépenses fiscales : 25 % (correspondant aux trois mois de confinement pour six dépenses fiscales) ou 9 % (récession alors prévue pour 2020 pour 31 dépenses fiscales).
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3363,10 +3145,8 @@ AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
 Le nombre de dépenses fiscales ayant eu un impact budgétaire en 2020 est estimé à 433 par l’administration, sur 475 dispositifs au total. Le coût des dépenses fiscales est particulièrement concentré : les 15 premiers dispositifs représentent 52,7 % du total estimé pour 2020, en baisse par rapport à 2019 du fait notamment de l’extinction progressive du CICE et de l’impact de la crise sanitaire sur certains dispositifs (taux réduits de TVA notamment).
 
-###### Tableau n° 28 : les 15 principales dépenses fiscales en 2020 (M€)
-
 <!-- tableau id=p165-t324 pages=165 -->
-Tableau n° 28 : les 15 principales dépenses fiscales en 2020 (M€)
+- **Titre** : Tableau n° 28 : les 15 principales dépenses fiscales en 2020 (M€)
 
 | N° DF | Impôt | Dispositif | PLF 2021 |
 | --- | --- | --- | --- |
@@ -3387,13 +3167,12 @@ Tableau n° 28 : les 15 principales dépenses fiscales en 2020 (M€)
 | 800401 | TICPE | Exclusion des DOM du champ TIC carburants […] | 1 595 |
 | 110201 | IR | Réduction d'impôt au titre des dons | 1545 |
 | Total (en M€) |  |  | 46 959 |
-<!-- /tableau -->
 
-Source : PLF pour 2020 et 2021
+- **Source** : PLF pour 2020 et 2021
+<!-- /tableau -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 En 2020, 26 dépenses fiscales sur les 475 recensées étaient d’un montant supérieur à 1 Md€ (contre 25 en 2019). La concentration du coût des dépenses fiscales ne doit pas occulter la multitude de petits dispositifs, dont l’efficacité, la pertinence ou l’impact ne sont pas toujours établis : en 2020, 227 dispositifs représentent ainsi moins de 50 M€, pour un coût cumulé estimé à 2,2 Md€ en PLF pour 2021. Ces dispositifs sont par ailleurs très hétérogènes, notamment en ce qui concerne le nombre de bénéficiaires.
 
@@ -3410,7 +3189,6 @@ La LPFP 2018-2022 rompt avec cette logique : son article 20 fixe aussi un plafon
 Le coût total des dépenses fiscales recensé dans les annexes des projets de loi de finances ne tient pas compte des dispositifs qui, notés « epsilon », ne sont pas supposés excéder 0,5 M€ par an - pour un coût pour les finances publiques non déterminé. Le PLF pour 2021 en identifie 52 pour 2020. Le coût limité de ces dépenses fiscales plaide pour le réexamen de leur bien-fondé lorsqu’elles demeurent inconnues de l’administration pendant toute une LPFP.
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3426,7 +3204,6 @@ Outre les difficultés liées au chiffrage, le nombre de bénéficiaires n’est
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ##### 2 - Une programmation des évaluations à conduire, une efficience des dépenses fiscales mal connue
 
@@ -3439,7 +3216,6 @@ La loi de finances pour 2020 prévoyait toutefois de renforcer l’effort de rat
 Si un certain nombre d’évaluations portant sur des dispositifs à fort enjeu financier ont effectivement été réalisées en 2020, de nombreuses dépenses fiscales restent en dehors du dispositif. Une proportion significative de dépenses fiscales estimées à plus de 1 Md€ n’ont ainsi jamais été évaluées. Les dépenses fiscales en question se concentrent notamment sur les missions Outre-mer, Cohésion des territoires, Économie et Solidarité, insertion et égalité des chances.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3457,7 +3233,6 @@ Le choix des indicateurs de performance peut se révéler mal adapté aux dépen
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Les dépenses fiscales défavorables à l’environnement
 
@@ -3474,7 +3249,6 @@ Ainsi, faute de vision d’ensemble quant à leur impact, une part significative
 [^174]: 174 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, septembre 2016. 175 IGF-CGEDD, Green Budgeting : proposition de méthode pour une budgétisation environnementale, septembre 2019. 176 Conseil des prélèvements obligatoires, La fiscalité environnementale au service de l’urgence climatique, septembre 2019.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3498,7 +3272,6 @@ Les fonds sans personnalité juridique (FSPJ) sont des véhicules financiers con
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Depuis 2017, la Cour souligne que ces fonds contribuent à la fragmentation du pilotage des finances publiques et préconise leur remise en ordre178. La rationalisation du recours aux FSPJ fait partie depuis cette date des objectifs généraux de la préparation des lois de finances.
 
@@ -3509,7 +3282,6 @@ Quelques suppressions de fonds ont été décidées, notamment celle du fonds d�
 [^178]: 178 Cf. Cour des comptes, Le budget de l’État en 2017, résultats et gestion, mai 2018, Le budget de l’État en 2018, résultats et gestion, mai 2019, et Le budget de l’État en 2019, résultats et gestion, avril 2020, et Les finances publiques : pour une réforme du cadre organique et de la gouvernance, Rapport public thématique, novembre 2020, p 113, La Documentation française, disponibles sur www.ccomptes.fr. 179 Article 93 de la loi de finances pour 2020. 180 Les crédits du fonds seront reversés en 2021 au programme 181 - Prévention des risques de la mission Écologie, mobilité et développement durables. 181 Le fonds est rattaché au programme 123 - Conditions de vie outre-mer de la mission Outre-mer. 182 Le fonds est rattaché au programme 144 - Environnement et prospective de la défense de la mission Défense.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3529,7 +3301,6 @@ La Cour 185 appelle la Direction générale des outre-mer (DGOM) à exercer la p
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 #### B - Le fonds pour l’innovation et l’industrie
 
@@ -3544,7 +3315,6 @@ Indépendamment des effets de la crise sanitaire, l’objectif de disposer de re
 [^186]: 186 https://www.gouvernement.fr/le-fonds-pour-l-innovation. 187 Cf. note d’analyse de l’exécution budgétaire du compte d’affectation spéciale Participations financières de l’État. 188 Montant atteint en octobre 2020 suite au versement de 1,9 Md€ consécutif à l’introduction en bourse de FDJ, qui s’est ajouté à une dotation initiale en numéraire de 1,6 Md€.
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3560,7 +3330,6 @@ La programmation du FII a dû être ajustée à la baisse en 2020 du fait de la 
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Depuis 2018, le FII n’a donc engagé que 582,1 M€ et décaissé que 295,9 M€, contre une programmation initiale de 750 M€ sur trois ans, ajustée à 662,4 M€ en 2020. De même qu’en 2019, les objectifs de dépenses de fonds ne sont donc pas atteints en 2020. Par ailleurs, les disponibilités non utilisées s’élèvent à 367 M€ à fin 2020, entraînant une charge financière supplémentaire pour l’État193. La contribution du FII au financement de l’innovation demeure donc marginale et ne présente aucune particularité justifiant le recours à ce dispositif complexe, dont la lenteur génère des charges financières pour l’État.
 
@@ -3571,7 +3340,6 @@ Compte tenu de ces observations, la Cour réitère sa recommandation de suppress
 [^193]: 193 Cette charge peut être estimée à 3,7 M€ en 2018, 7,8 M€ en 2019 et 9,2 M€ en 2020, au taux de 2,5 % et sur la base des excédents au 31 décembre de chaque année. 194 Cour des comptes, Le budget de l’État en 2018, résultats et gestion, mai 2019, p 160 et Cour des comptes, Le budget de l’État en 2019, résultats et gestion, avril 2020, p 160.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À RATIONALISER
 
@@ -3591,7 +3359,6 @@ Enfin, les ressources et les dépenses des fonds sans personnalité juridique, v
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 À l’issue de l’examen des différents moyens autres que les crédits du budget général, la Cour formule les recommandations suivantes :
 
@@ -3602,7 +3369,6 @@ Enfin, les ressources et les dépenses des fonds sans personnalité juridique, v
 \5. Substituer au fonds pour l’innovation et l’industrie un dispositif de soutien à l’innovation inclus dans le budget général (recommandation reconduite).
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Le suivi des recommandations
 
@@ -3614,10 +3380,8 @@ Pour l’année 2020, la Cour s’est attachée à réduire le nombre des recomm
 
 Le suivi porte sur la mise en œuvre des douze recommandations formulées dans le RBDE portant sur 2018, et des dix recommandations formulées dans le RBDE portant sur 2019, dont cinq étaient reconduites du RBDE précédent et deux avaient été reformulées.
 
-###### Tableau n° 29 : suivi des recommandations des RBDE 2018 et 2019
-
 <!-- tableau id=p179-t520 pages=179 -->
-Tableau n° 29 : suivi des recommandations des RBDE 2018 et 2019
+- **Titre** : Tableau n° 29 : suivi des recommandations des RBDE 2018 et 2019
 
 | Recommandations | RBDE 2018 - suivi par le RBDE 2019 | RBDE 2018 - suivi par le présent RBDE 2020 | RBDE 2019 - suivi par le présent RBDE 2020 |
 | --- | --- | --- | --- |
@@ -3628,13 +3392,12 @@ Tableau n° 29 : suivi des recommandations des RBDE 2018 et 2019
 | Refus | 2 | 1 | 0 |
 | Devenues sans objet | 0 | 0 | 0 |
 | Total | 12 | 12 | 10 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ##### 1 - Recommandations relatives à la présentation des lois de finances
 
@@ -3649,7 +3412,6 @@ La recommandation n° 3 du RBDE pour 2018 (non reconduite dans le RBDE 2019) sur
 [^195]: 195 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, rapport public thématique, novembre 2020.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LE SUIVI DES RECOMMANDATIONS
 
@@ -3673,7 +3435,6 @@ La recommandation n° 8 du RBDE pour 2019 (même n° dans le RBDE pour 2018) sur
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ##### 3 - Recommandations relatives aux dépenses
 
@@ -3692,16 +3453,13 @@ Au sein des 66 NEB portant sur l’exercice 2019, 187 recommandations ont été 
 Sur les 187 recommandations formulées sur l’exécution 2019, la Cour a décidé de reconduire ou de reformuler 137 d’entre elles au titre de l’exécution 2020.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 LE SUIVI DES RECOMMANDATIONS
 
 183
 
-###### Tableau n° 30 : suivi des recommandations des NEB pour 2019
-
 <!-- tableau id=p183-t198 pages=183 -->
-Tableau n° 30 : suivi des recommandations des NEB pour 2019
+- **Titre** : Tableau n° 30 : suivi des recommandations des NEB pour 2019
 
 | Recommandations des NEB | Suivi 2020 | (en %) |
 | --- | --- | --- |
@@ -3712,12 +3470,11 @@ Tableau n° 30 : suivi des recommandations des NEB pour 2019
 | Refus | 12 | 6,4 % |
 | Devenues sans objet | 5 | 2,7 % |
 | Total | 187 | 100,0 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Liste des abréviations
 
@@ -3727,7 +3484,6 @@ aux lois de finances
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 <!-- tableau id=p186-t178 pages=186 -->
 | LPFP ................... Loi de programmation des finances publiques |  |
@@ -3751,7 +3507,6 @@ aux lois de finances
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Annexes
 
@@ -3772,7 +3527,6 @@ aux lois de finances
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ### Annexe n° 1 : les subventions exceptionnelles accordées aux communes
 
@@ -3780,10 +3534,8 @@ En application de l’article L. 132‑2 du code des juridictions financières, 
 
 Les articles L. 2335‑2 et D. 2335‑3 du code général des collectivités territoriales (CGCT) prévoient que des subventions exceptionnelles de fonctionnement peuvent être attribuées, par arrêté conjoint des ministres de l’intérieur et de l’économie et des finances, aux communes « dans lesquelles des circonstances anormales entraînent des difficultés particulières ». En 2020, quatre collectivités territoriales ont bénéficié d’une subvention exceptionnelle, dont trois communes et une communauté de communes. L’article L. 2335‑2 du CGCT est en effet applicable aux EPCI à fiscalité propre par renvoi à l’article L. 5211‑36.
 
-###### Tableau n° 31 : communes ayant reçu une subvention exceptionnelle
-
 <!-- tableau id=p188-t437 pages=188 -->
-Tableau n° 31 : communes ayant reçu une subvention exceptionnelle
+- **Titre** : Tableau n° 31 : communes ayant reçu une subvention exceptionnelle
 
 | Collectivité | Département | Montant de la subvention exceptionnelle |
 | --- | --- | --- |
@@ -3792,12 +3544,11 @@ Tableau n° 31 : communes ayant reçu une subvention exceptionnelle
 | ›› Marie-Galante(1) | Guadeloupe | 400 000 € |
 | ›› Longlaville | Meurthe-et-Moselle | 300 000 € |
 | Total |  | 2 000 000 € |
+
+- **Source** : direction générale des collectivités locales (1) Communauté de communes de Marie-Galante
 <!-- /tableau -->
 
-Source : direction générale des collectivités locales (1) Communauté de communes de Marie-Galante
-
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
@@ -3805,10 +3556,8 @@ ANNEXES
 
 ### Annexe n° 2 : les relations financières entre l’État et la protection sociale
 
-###### Tableau n° 32 : recettes fiscales recouvrées par l'État et affectées à la sécurité sociale (montants en droits constatés comptabilisés par les organismes de sécurité sociale)
-
 <!-- tableau id=p189-t259 pages=189 -->
-Tableau n° 32 : recettes fiscales recouvrées par l'État et affectées à la sécurité sociale (montants en droits constatés comptabilisés par les organismes de sécurité sociale)
+- **Titre** : Tableau n° 32 : recettes fiscales recouvrées par l'État et affectées à la sécurité sociale (montants en droits constatés comptabilisés par les organismes de sécurité sociale)
 
 | en M€ | 2019 | 2020 | Évolution 2020-2019 |
 | --- | --- | --- | --- |
@@ -3827,18 +3576,15 @@ Tableau n° 32 : recettes fiscales recouvrées par l'État et affectées à la s
 | TVA nette affectée à la compensation des allègements de cotisations (ACOSS) | 5 079 | 8 457 | 66,5 % |
 | Taxe sur les salaires affectée à la compensation des allègements de cotisations (ACOSS) | 1 410 | - |  |
 | Total général | 79 627 | 81 071 | 1,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la DGFiP ; montants en droits constatés pour les recettes versées à l’ACOSS, données provisoires pour les recettes versées à la MSA (alcools, boissons et huiles), hors CSG et CRDS recouvrés par l'État
+- **Source** : Cour des comptes, d’après les données de la DGFiP ; montants en droits constatés pour les recettes versées à l’ACOSS, données provisoires pour les recettes versées à la MSA (alcools, boissons et huiles), hors CSG et CRDS recouvrés par l'État
+<!-- /tableau -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
-
-###### Tableau n° 33 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
 
 <!-- tableau id=p190-t195 pages=190 -->
-Tableau n° 33 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
+- **Titre** : Tableau n° 33 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
 
 | DISPOSITIFS (en M€) | Coût total de la mesure en 2020 | Coût total de la mesure en 2019 | Variation % | Versements État 2020 au titre de 2020 |
 | --- | --- | --- | --- | --- |
@@ -3859,16 +3605,13 @@ Tableau n° 33 : les principales prestations de sécurité sociale prises en cha
 * Le coût 2020 est celui supporté par les régimes au titre des mesures faisant l’objet d’une compensation. Les versements budgétaires de l’État au titre de 2020 permettent d’apprécier le respect du principe de neutralité en trésorerie fixé par l’art. L. 139-2 du code de la sécurité sociale Source : Cour des comptes à partir de l’état semestriel des relations financières entre l’État et la sécurité sociale au 31 décembre 2020 (champ : tous régimes de base)
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
 191
 
-###### Tableau n° 34 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
-
 <!-- tableau id=p191-t195 pages=191 -->
-Tableau n° 34 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
+- **Titre** : Tableau n° 34 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
 
 | DISPOSITIFS (en M€) | Coût total de la mesure en 2020 | Coût total de la mesure en 2019 | Variation % | Versements État 2020 au titre de 2020 |
 | --- | --- | --- | --- | --- |
@@ -3893,7 +3636,6 @@ Tableau n° 34 : les principales exonérations de cotisations sociales prises en
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ### Annexe n° 3 : les normes de dépenses
 
@@ -3906,7 +3648,6 @@ Les normes de dépenses établies par la loi de programmation des finances publi
 Cette nouvelle définition présente des progrès notables mais continue d’exclure des dépenses pour lesquelles des marges de manœuvre existent, comme les décaissements des opérateurs dans le cadre des PIA.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
@@ -3926,7 +3667,6 @@ Le montant annuel des rattachements de crédits via les procédures de FDC et AD
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Graphique n° 63 : rattachements de fonds de concours et attributions de produits et écarts à la prévision (Md€)
 
@@ -3935,7 +3675,6 @@ Source : lois de finances initiales et de règlement des exercices 2008 à 2017,
 Les dépenses sur FDC et ADP sont plus dynamiques que celles du budget général. Leur part dans la hausse annuelle des dépenses brutes du budget général diminue en 2020 après une période de hausse (5,6 % en 2018, 20,3 % en 2019 et 4,0 % en 2020, cf. graphique infra). Leur part dans le total des dépenses nettes du budget général est ainsi passée de 1,7 % en 2019 à 2,1 % en 2020.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
@@ -3955,7 +3694,6 @@ Cette dynamique, conjuguée à des défauts dans le suivi et l’utilisation des
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ### Annexe n° 5 : les propositions du Conseil des prélèvements obligatoires en matière de fiscalité affectée
 
@@ -3984,7 +3722,6 @@ Proposition n° 7 : Doter l’État de moyens de pilotage infra-annuels des taxe
 Proposition n° 8 : Confier la collecte à l’État ou aux Urssaf, sauf si l’affectataire recouvre des taxes dont les bénéficiaires ne sont pas des bénéficiaires des interventions financées par ces taxes.
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
@@ -4012,12 +3749,9 @@ En 2020, plus de 130 impositions de toutes natures sont affectées à des tiers 
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
-
-### Annexe n° 7 : surcroîts et moindres dépenses par mission du budget général en lien avec la crise (M€)
 
 <!-- tableau id=p198-t224 pages=198 -->
-Annexe n° 7 : surcroîts et moindres dépenses par mission du budget général en lien avec la crise (M€)
+- **Titre** : Annexe n° 7 : surcroîts et moindres dépenses par mission du budget général en lien avec la crise (M€)
 
 | Mission | Dépenses liées à la crise | Moindres dépenses grâce à la crise | Dépenses nettes liées à la crise |
 | --- | --- | --- | --- |
@@ -4052,21 +3786,18 @@ Annexe n° 7 : surcroîts et moindres dépenses par mission du budget général 
 | Travail et emploi | 1 531,0 | 1 074,0 | 457,0 |
 | Total | 54 034,3 | 4 324,5 | 49 709,8 |
 | Total hors mission Plan d'urgence face à la crise sanitaire | 12 214,8 | 4 324,5 | 7 890,3 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
 199
 
-### Annexe n° 8 : décaissements du plan de relance en 2020
-
 <!-- tableau id=p199-t208 pages=199 -->
-Annexe n° 8 : décaissements du plan de relance en 2020
+- **Titre** : Annexe n° 8 : décaissements du plan de relance en 2020
 
 | Vecteur budgétaire | + | Crédits consommés en 2020 (en euros) |
 | --- | --- | --- |
@@ -4093,18 +3824,15 @@ Annexe n° 8 : décaissements du plan de relance en 2020
 |  | Autres administrations que l’État | 530 000 000 |
 | Administrations de sécurité sociale (CNAF) |  | 530 000 000 |
 |  | TOTAL administrations publiques (corrigé) | 4 793 325 287 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir de données de la direction du budget Note 1 : les montants sont exprimés en crédits de paiement. Note 2 : la correction appliquée a trait à l’opération de recapitalisation de la SNCF. Si 4,05 Md€ ont bien été versés par le CAS PFE dans le cadre d’une opération de recapitalisation de la SNCF, celle-ci a ensuite effectué un versement à l’État par voie de fonds de concours pour le même montant sur la mission Écologie, développement et mobilité durables. Les versements réels de cette mission vers SNCF Réseau devraient être exécutés entre 2021 et 2023.
+- **Source** : Cour des comptes, à partir de données de la direction du budget Note 1 : les montants sont exprimés en crédits de paiement. Note 2 : la correction appliquée a trait à l’opération de recapitalisation de la SNCF. Si 4,05 Md€ ont bien été versés par le CAS PFE dans le cadre d’une opération de recapitalisation de la SNCF, celle-ci a ensuite effectué un versement à l’État par voie de fonds de concours pour le même montant sur la mission Écologie, développement et mobilité durables. Les versements réels de cette mission vers SNCF Réseau devraient être exécutés entre 2021 et 2023.
+<!-- /tableau -->
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
-
-### Annexe n° 9 : soldes des budgets annexes et comptes spéciaux en 2020 (M€)
 
 <!-- tableau id=p200-t208 pages=200 -->
-Annexe n° 9 : soldes des budgets annexes et comptes spéciaux en 2020 (M€)
+- **Titre** : Annexe n° 9 : soldes des budgets annexes et comptes spéciaux en 2020 (M€)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -4133,12 +3861,11 @@ Annexe n° 9 : soldes des budgets annexes et comptes spéciaux en 2020 (M€)
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
 <!-- tableau id=p201-t160 pages=201 -->
-201
+- **Titre** : 201
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -4163,7 +3890,6 @@ ANNEXES
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ### Annexe n° 10 : rythme mensuel de décaissement des crédits
 
@@ -4176,7 +3902,6 @@ Source : Cour des comptes (données Chorus)
 L’accélération de la consommation de crédits compte tenu de la crise sanitaire en début d’exercice a ensuite donné lieu à quatre lois de finances rectificatives pour corriger les prévisions et déployer de nouveaux moyens. En fin d’exercice, aux mois de novembre et décembre 2020, les décaissements ont été bien supérieurs à ceux des exécutions 2019 et 2018 aux mêmes mois. La consommation de crédits a ainsi progressé en moyenne de 44,3 % de novembre 2018 et 2019 à novembre 2020, et de 50,4 % de décembre 2018 et 2019 à décembre 2020.
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
@@ -4192,7 +3917,6 @@ Le groupe, recapitalisé par cette opération, a toutefois reversé cette somme 
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### Schéma n° 3 : soutien financier au groupe SNCF
 
@@ -4203,16 +3927,13 @@ Cette opération a une incidence sur la méthode de calcul des dépenses financ�
 Dès lors, les consommations de crédits sur fonds de concours sont estimées à 7,9 Md€ (12,0 – 4,05) et les dépenses du budget général hors fonds de concours et attributions de produit à 381,8 Md€ en 2020.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
 205
 
-### Annexe n° 12 : : suivi des recommandations des RBDE pour 2018 et 2019
-
 <!-- tableau id=p205-t208 pages=205-206 -->
-Annexe n° 12 : : suivi des recommandations des RBDE pour 2018 et 2019
+- **Titre** : Annexe n° 12 : : suivi des recommandations des RBDE pour 2018 et 2019
 
 | Numéro 2019 (n° 2018) › 1 (n° 1 2018) | Recommandation › Sur les résultats › Modifier la présentation du tableau d’équilibre des ressources et des charges dans les lois de finances, en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État, pour la détermination des recettes fiscales nettes (recommandation reconduite). | Appréciation RBDE 2019 du degré de mise en œuvre › Refus | Appréciation RBDE 2020 du degré de mise en œuvre › Non mise en œuvre |
 | --- | --- | --- | --- |
@@ -4233,15 +3954,13 @@ Annexe n° 12 : : suivi des recommandations des RBDE pour 2018 et 2019
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ANNEXES
 
 <!-- tableau id=p207-t160 pages=207 -->
-207
+- **Titre** : 207
 
 |  | maintenue, dans le cadre d’une convention de mandat ; - à défaut, transfert de la mission à un opérateur existant qui la gère sous sa responsabilité et qui intègre les opérations et les ressources affectées dans ses propres budgets, comptes et rapports d’activité, le cas échéant en les individualisant (recommandation reconduite). |  |  |
 | --- | --- | --- | --- |
@@ -4252,12 +3971,10 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 # Réponse conjointe du ministre de l’économie, des finances et de la relance, et du ministre délégué chargé des comptes publics
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 ###### RÉPONSE CONJOINTE DU MINISTRE DE L’ÉCONOMIE,
 
@@ -4277,7 +3994,6 @@ Nous partageons de nombreux constats et appréciations faits par la Cour dans so
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 Ainsi, la Cour confirme pour 2020 1'amélioration de la gestion budgétaire grâce notamment au maintien d'un faible taux de mise en réserve, en particulier sur les dépenses jugées peu modulables, qui participe, comme le souligne la Cour, de l'amélioration de la sincérité des textes budgétaires. Nous tenons à rappeler également que les progrès de gestion, réalisés depuis 2017 et salués par la Cour et les gestionnaires, ont été maintenus et défendus malgré la crise économique : dégels très limités au 1er semestre et presque exclusivement liés à l'urgence immédiate, publication d'une loi de finances rectificative de fin de gestion promulguée dès le 29 novembre sans qu'un décret d'avance ait été nécessaire.
 
@@ -4288,7 +4004,6 @@ Nous partageons également l'appréciation de la Cour qu'il existe un risque d'�
 Si nous partageons très largement les constats de la Cour, nous souhaitons toutefois relever quelques points de divergence.
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 RÉPONSE CONJOINTE DU MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE, ET DU MINISTRE DÉLÉGUÉ CHARGÉ DES COMPTES PUBLICS 213
 
@@ -4300,7 +4015,6 @@ Nous souhaitons nuancer l'appréciation portée par la Cour sur les reports croi
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2020 – avril 2021 -->
 
 S'agissant de l'opération de recapitalisation de la SNCF, nous ne jugeons pas fondé son retraitement pour estimer l'exécution totale du plan de relance. D'une part, il est indéniable que le compte d'affectation spéciale « Participations financières de l'État » a enregistré, en décembre 2020, une dépense de 4,05 Md€ au bénéfice direct de la holding SNCF. D'autre part, cette opération ayant restauré, dès le précédent exercice budgétaire, la capacité du groupe SNCF à sécuriser un plan d'investissement, nous estimons pleinement justifié de la comptabiliser parmi les mesures du plan de relance ayant donné lieu à des dépenses ou des moindres recettes en 2020.
 

@@ -40,10 +40,8 @@ Programme 129 - Coordination du travail gouvernemental
 
 Programme 333 - Moyens mutualisés des administrations déconcentrées
 
-### Programme 401 - Transition numérique de l’Etat et modernisation de l’action publique
-
 <!-- tableau id=p002-t416 pages=2 -->
-Programme 401 - Transition numérique de l’Etat et modernisation de l’action publique
+- **Titre** : Programme 401 - Transition numérique de l’Etat et modernisation de l’action publique
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -94,10 +92,8 @@ Quant aux tendances de la mission, les évolutions de crédits constatées sur l
 
 ### Appréciation d’ensemble
 
-##### Régularité
-
 <!-- tableau id=p004-t348 pages=4 -->
-Régularité
+- **Titre** : Régularité
 
 |  |
 | --- |
@@ -166,10 +162,8 @@ Les crédits exécutés de la mission se montent à 1,16 Md€ en AE (soit une m
 
 ### I - Les dépenses de l’exercice et la gestion des crédits
 
-###### Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
-
 <!-- tableau id=p008-t248 pages=8 -->
-Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
+- **Titre** : Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
 | en M€ | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Programme 333 › AE | Programme 333 › CP | Programme 401 › AE | Programme 401 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -185,9 +179,9 @@ Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de crédits et d
 | Fonds de concours et attributions de produits | 13,82 | 13,82 |  |  | 2,9 | 2,9 |  |  | 16,72 | 16,72 |
 | Total des crédits disponibles | 506,9 | 511,99 | 94,23 | 89,51 | 577,5 | 535,7 | 126 | 126 | 1 304,63 | 1 263,2 |
 | Crédits consommés | 467,02 | 480,12 | 57,74 | 87,23 | 510,4 | 533,6 | 126 | 126 | 1 161,16 | 1 226,95 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 #### A - Une exécution dynamique et proche de la prévision
 
@@ -324,10 +318,8 @@ Pour le programme 401, aucune dépense inhabituelle n’a été effectuée en fi
 
 #### D - Une exécution respectueuse de la trajectoire du budget triennal 2013-2015
 
-###### Tableau n° 2 : Respect du budget triennal 2013-2015
-
 <!-- tableau id=p017-t275 pages=17 -->
-Tableau n° 2 : Respect du budget triennal 2013-2015
+- **Titre** : Tableau n° 2 : Respect du budget triennal 2013-2015
 
 | en M€ | AE › 2013 | AE › 2014 | CP › 2013 | CP › 2014 |
 | --- | --- | --- | --- | --- |
@@ -346,7 +338,7 @@ Tableau n° 2 : Respect du budget triennal 2013-2015
 | › Programme 333* | 425,92 | 409 | 447,76 | 432,3 |
 | Ecart | \+ 169,01 | - 129,72 | - 109,1 | - 36,42 |
 
-* : Montants hors titre 2 Source : DSAF
+- **Note** : * : Montants hors titre 2 Source : DSAF
 <!-- /tableau -->
 
 Le programme 401 n’a pas été pris en compte dans le budget triennal 2013-2015 puisqu’il a été créé pour l’exercice 2014 et n’est pas reconduit en LFI 2015.
@@ -375,10 +367,8 @@ Pour le programme 333, les crédits hors titre 2 ont fait l’objet d’ajusteme
 
 #### A - Une masse salariale maîtrisée et une hausse du plafond d’emploi
 
-###### Tableau n° 3 : Evolution du plafond d’emploi et de son exécution
-
 <!-- tableau id=p019-t352 pages=19 -->
-Tableau n° 3 : Evolution du plafond d’emploi et de son exécution
+- **Titre** : Tableau n° 3 : Evolution du plafond d’emploi et de son exécution
 
 | en ETPT | + | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -391,9 +381,9 @@ Tableau n° 3 : Evolution du plafond d’emploi et de son exécution
 | › Programme 333 | Schéma d'emploi | 4 | -3 | -3 |
 | › | Plafond d'emploi (ETPT) | 838 | 837 | 840 |
 | › | Exécution du plafond d'emploi (ETPT) | 800 | 803 | 807 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Pour le programme 129, le plafond d’emploi s’élève à 2 228 ETPT, soit une hausse de 43 ETPT par rapport à 2013, résultant notamment du transfert de 11 ETPT au titre de la délégation interministérielle à l’intelligence économique et de 12 ETPT au titre des hauts conseils, ainsi que du transfert de 4 ETPT vers la DISIC. Quant à l’exécution, elle est de 2 150 ETPT, soit une sous-consommation de 78 ETPT résultant, essentiellement, de délais dans les remplacements, de temps de vacance important entre les départs et les arrivées de certains agents et dans les retards de recrutement de l’ANSSI. La sous-consommation fut cependant moindre qu’en 2013 (118 ETPT). Pour le schéma d’emploi, il avait été arbitré à + 57 ETP pour 2014. Puis 20 ETP ont été ajoutés en application d’arbitrages complémentaires rendus par le cabinet du Premier ministre en début de gestion concernant, particulièrement, la création de 14 emplois destinés à renforcer la DISIC et la création de 4 emplois pour la mission de simplification auprès du secrétariat général du Gouvernement. Au final, le schéma d’emploi réalisé s’est élevé à 118,1 ETP.
 
@@ -404,10 +394,8 @@ Pour le programme 308, le plafond d’emploi est de 773 ETPT, soit une augmentat
 
 Pour le programme 333, comme en 2013, la réalisation du schéma d’emploi à - 3 ETP a porté sur les emplois hors emplois fonctionnels de directeurs de l’administration territoriale de l’Etat (DATE) puisque la liste de ces derniers est fixée réglementairement et ne peut donc se voir appliquer une partie du schéma d’emploi. L’exécution s’élève à 807 ETPT pour un plafond d’emploi de 840 ETPT. Cette sous-consommation de 33 emplois vacants au 31 décembre 2014 s’explique par les délais incompressibles pour les recrutements sur des emplois de DATE. Mais les vacances étaient de 35 emplois au 1er janvier 2014.
 
-###### Tableau n° 4 : Décomposition de l’évolution de la masse salariale
-
 <!-- tableau id=p020-t553 pages=20 -->
-Tableau n° 4 : Décomposition de l’évolution de la masse salariale
+- **Titre** : Tableau n° 4 : Décomposition de l’évolution de la masse salariale
 
 | en M€ | P. 129 | P. 308 | P. 333 |
 | --- | --- | --- | --- |
@@ -419,9 +407,9 @@ Tableau n° 4 : Décomposition de l’évolution de la masse salariale
 | GVT positif (mesures individuelles) | 1 | 0,34 | 0,59 |
 | Mesures diverses | 0,32 | -0,64 | 2,10 |
 | Exécution 2014 | 173,41 | 54,01 | 101,34 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 21 -->
@@ -439,10 +427,8 @@ Pour le programme 333, les dépenses de personnel se sont élevées à 101,34 M�
 
 #### B - L’objectif de maîtrise des dépenses de fonctionnement
 
-###### Tableau n° 5 : Evolution des dépenses de fonctionnement
-
 <!-- tableau id=p022-t263 pages=22 -->
-Tableau n° 5 : Evolution des dépenses de fonctionnement
+- **Titre** : Tableau n° 5 : Evolution des dépenses de fonctionnement
 
 | en CP et en € | Exéc.2012 | Exéc.2013 | LFI 2014 | Exéc.2014 |
 | --- | --- | --- | --- | --- |
@@ -454,9 +440,9 @@ Tableau n° 5 : Evolution des dépenses de fonctionnement
 | Programme 129 | 186 | 232,5 | 185,6 | 218,2 |
 | Programme 308 | 35,3 | 32,8 | 36,5 | 32,9 |
 | Programme 333 | 424,1 | 423,6 | 429,8 | 421,2 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Tous les programmes de la mission se sont inscrits dans une logique de maîtrise de leurs dépenses de fonctionnement. Celles-ci sont, ainsi, passées, à périmètre constant, de 688,9 M€ en 2013 à 672,3 M€ en 2014, soit une baisse de 2,41 %.
 
@@ -471,18 +457,16 @@ Pour le programme 333, le déploiement de marchés mutualisés, notamment prépa
 
 #### C - Des dépenses d’intervention contenues
 
-###### Tableau n° 6 : Dépenses d’intervention
-
 <!-- tableau id=p023-t604 pages=23 -->
-Tableau n° 6 : Dépenses d’intervention
+- **Titre** : Tableau n° 6 : Dépenses d’intervention
 
 | en M€ de CP | Catégorie | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
 | Programme 129 | Dépenses discrétionnaires | 31,17 | 27,99 | 29,37 |
 | Programme 308 | Dépenses discrétionnaires | 0,07 | 0,04 | 0,02 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les dépenses d’intervention de la mission sont essentiellement des dépenses discrétionnaires, accordées à des associations, des fondations et des instituts de recherche. Elles s’inscrivent dans une logique de reconduction, voire de légère réduction, et leur exécution en 2014 (29,39 M€ en CP) a, dans l’ensemble, été conforme à la programmation (31,36 M€ en CP). Par ailleurs, la programmation et le montant des dépenses d’intervention respectent les conditions fixées par la lettre de cadrage du Premier ministre et les subventions versées au titre de la réserve parlementaire sont conformes aux amendements.
 
@@ -500,10 +484,8 @@ Ces dépenses d’intervention étant essentiellement discrétionnaires, elles n
 
 #### D - Des dépenses d’investissement peu élevées
 
-###### Tableau n° 7 : Evolution des dépenses d’immobilisation
-
 <!-- tableau id=p025-t309 pages=25 -->
-Tableau n° 7 : Evolution des dépenses d’immobilisation
+- **Titre** : Tableau n° 7 : Evolution des dépenses d’immobilisation
 
 | en M€ |  | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 › AE | Exécution 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -517,9 +499,9 @@ Tableau n° 7 : Evolution des dépenses d’immobilisation
 |  | Programme 401 Immobilisations corporelles | - | - | - | - | - | - | - | - |
 | › | Immobilisations incorporelles | - | - | - | - | 150 | 150 | - | - |
 | Total |  | 29,77 | 36,32 | 28,28 | 31,35 | 260,13 | 259,13 | 22,47 | 24,42 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les dépenses d’investissement ont été peu importantes sur l’ensemble de la mission Direction de l’action du Gouvernement. Elles n’ont, en effet, représenté que 22,47 M€ des crédits consommés en AE, soit 1,93 %, et 24,42 M€ des crédits consommés en CP, soit 1,99 %. Elles ont, par ailleurs, représenté 2,68 % des AE consommées hors titre 2 et 2,72 % des CP consommés hors titre 2. En outre, elles apparaissent soutenables. L’exécution a représenté 8,64 % des crédits initiaux en AE et 9,42 % de ces crédits en CP. Cette différence importante s’explique, essentiellement, d’une part par le fait que, sur le programme 401, 150 M€ ont été budgétés en LFI 2015 sur le titre 5 alors que les dépenses ont été exécutées sur le titre 7, d’autre part par le fait que certains programmes d’investissement font l’objet d’une dotation sur le programme 129 mais que les crédits ne sont pas consommés par ce dernier car ils sont transférés en cours d’année vers le ministère de la défense pour des projets interministériels concourant à la défense et à la sécurité nationale (69,1 M€ en AE et 63,7 M€ en CP).
 
@@ -554,10 +536,8 @@ Pour l’ensemble de la mission, seul le programme 129 est concerné par les op�
 
 Deux de ces opérateurs sont sous la tutelle du SGDSN, l’institut des hautes études de la défense nationale (IHEDN) et l’institut national des hautes études de la sécurité et de la justice (INHESJ). Il s’agit d’établissements publics administratifs. Deux autres sont sous la tutelle du responsable du programme 129, l’Ordre de la Légion d’honneur (OLH), personne morale de droit public sui generis, et l’établissement public administratif Conseil national des communes « Compagnon de la Libération » (CNCCL). Les deux derniers sont rattachés à la MILDECA, le centre interministériel de formation antidrogue (CIFAD) et l’observatoire français des drogues et des toxicomanies (OFDT), qui sont des groupements d’intérêt public.
 
-###### Tableau n° 8 : Evolution des dépenses de fonctionnement
-
 <!-- tableau id=p028-t324 pages=28 -->
-Tableau n° 8 : Evolution des dépenses de fonctionnement
+- **Titre** : Tableau n° 8 : Evolution des dépenses de fonctionnement
 
 | en M€ | Exécution 2012 | Exécution 2013 | Prévision 2014 | Evolution |
 | --- | --- | --- | --- | --- |
@@ -568,9 +548,9 @@ Tableau n° 8 : Evolution des dépenses de fonctionnement
 | OFDT | 1,88 | 1,68 | 1,33 | - 29,26 % |
 | CIFAD | 0,44 | 0,45 | 0,41 | - 6,82 % |
 | Total | 15,3 | 16,07 | 18,85 | \+ 23,20 % |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 La hausse des dépenses de fonctionnement des opérateurs est essentiellement le fait de l’OLH en raison de l’augmentation des dépenses pour la maison d’éducation « les Loges » (entretien courant du nouveau bâtiment de 1 000 m² inauguré au mois de septembre 2013, externalisation d’une partie du nettoyage des locaux et de prestations de jardinage comme l’élagage, en compensation d’une diminution de la masse salariale). Cette augmentation a été en partie gagée par une augmentation des ressources propres de l’établissement.
 

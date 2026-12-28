@@ -30,7 +30,6 @@ errata: []
 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 PRINCIPES DE L’AVENANT
 
@@ -57,7 +56,6 @@ Elles s’appliquent aux ruptures conventionnelles intervenant à compter du 1er
 2 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 DURÉES MAXIMALES DE DROIT À COMPTER DU 1ER SEPTEMBRE 2026
 
@@ -66,7 +64,7 @@ DURÉES MAXIMALES DE DROIT À COMPTER DU 1ER SEPTEMBRE 2026
 # Une durée maximale plafonnée à 15 ou 20,5 mois selon l’âge
 
 <!-- tableau id=p003-t218 pages=3 -->
-TABLEAU 1 - DURÉES MAXIMALES D’INDEMNISATION À COMPTER DU 1ER SEPTEMBRE 2026
+- **Titre** : TABLEAU 1 - DURÉES MAXIMALES D’INDEMNISATION À COMPTER DU 1ER SEPTEMBRE 2026
 
 |  | Ouvertures de droit après une rupture conventionnelle | Ouvertures de droit après une rupture conventionnelle | Autres ouvertures de droit | Autres ouvertures de droit |
 | --- | --- | --- | --- | --- |
@@ -75,13 +73,12 @@ TABLEAU 1 - DURÉES MAXIMALES D’INDEMNISATION À COMPTER DU 1ER SEPTEMBRE 2026
 | ›› 55 ans ou 56 ans | 20,5 mois (+2 mois en cas d’allongement*) | 30 mois | 22,5 mois | 30 mois |
 | ››› 57 ans ou plus | 20,5 mois (+6,5 mois en cas d’allongement*) | 30 mois (+6 mois en cas d’allongement*) | 27 mois | 36 mois |
 
-* Voir la description de la mesure d’allongement en diapo 5 A noter : l’avenant ne prévoit pas la possibilité de mobiliser le complément de fin de droit en cas de dégradation de la conjoncture. Les partenaires sociaux ont convenu d’ouvrir une négociation en vue d’adapter les durées maximales en cas de bascule en conjoncture défavorable.
+- **Note** : * Voir la description de la mesure d’allongement en diapo 5 A noter : l’avenant ne prévoit pas la possibilité de mobiliser le complément de fin de droit en cas de dégradation de la conjoncture. Les partenaires sociaux ont convenu d’ouvrir une négociation en vue d’adapter les durées maximales en cas de bascule en conjoncture défavorable.
 <!-- /tableau -->
 
 3 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 ACCOMPAGNEMENT
 
@@ -98,7 +95,6 @@ Comme pour l’ensemble des demandeurs d’emploi inscrit à France Travail, dan
 4 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 ACCOMPAGNEMENT
 
@@ -127,7 +123,6 @@ les éventuelles périodes d’emploi et actions de formation ainsi que les obst
 5 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 MÉTHODOLOGIE
 
@@ -154,7 +149,6 @@ D’où la présentation des résultats à l’aide d’intervalles de confiance
 6 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 LE MICRO-SIMULATEUR TELEMAC
 
@@ -171,7 +165,6 @@ LA SIMULATION AVEC TELEMAC
 7 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 PROFILS CONCERNÉS
 
@@ -188,7 +181,6 @@ S’agissant des seniors, l’impact sur eux dépend du recours  au prolongement
 8 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 PROFILS CONCERNÉS
 
@@ -197,7 +189,7 @@ PROFILS CONCERNÉS
 # Profils concernés (2/2)
 
 <!-- tableau id=p009-t207 pages=9 -->
-TABLEAU 2 - PART DES ENTRANTS A L’ASSURANCE CHÔMAGE IMPACTÉS PAR UNE BAISSE DU NOMBRE DE JOURS D’INDEMNISATION SUR 5 ANS
+- **Titre** : TABLEAU 2 - PART DES ENTRANTS A L’ASSURANCE CHÔMAGE IMPACTÉS PAR UNE BAISSE DU NOMBRE DE JOURS D’INDEMNISATION SUR 5 ANS
 
 |  |  | En % des entrants après une rupture conventionnelle | En % de l’ensemble des entrants |
 | --- | --- | --- | --- |
@@ -206,14 +198,13 @@ TABLEAU 2 - PART DES ENTRANTS A L’ASSURANCE CHÔMAGE IMPACTÉS PAR UNE BAISSE 
 | ›› Sexe | Homme Femme | 47 % à 52 % 45 % à 51 % | 8 % à 9 % 8 % à 9 % |
 | ››› Niveau de diplôme | Inférieur au bac ou manquant Bac Supérieur au bac | 41 % à 51 % 46 % à 52 % 49 % à 53 % | 6 % à 7 % 7 % à 8 % 11 % à 12 % |
 | › 25 % d’allocations journalières (AJ) les plus élevées |  | 51 % à 58 % | 18 % à 20 % |
-<!-- /tableau -->
 
-Source : Unédic, TELEMAC Champ : entrants à l’Assurance chômage, France entière hors Mayotte, hors intermittents du spectacle
+- **Source** : Unédic, TELEMAC Champ : entrants à l’Assurance chômage, France entière hors Mayotte, hors intermittents du spectacle
+<!-- /tableau -->
 
 9 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 IMPACT EX ANTE
 
@@ -234,20 +225,19 @@ Effets de la mesure
 TABLEAU 3 - ESTIMATION DES EFFETS FINANCIERS ET DE LEUR MONTÉE EN CHARGE, HORS EFFETS DE COMPORTEMENT AUTRES QUE LE RECOURS AU
 
 <!-- tableau id=p010-t360 pages=10 -->
-PROLONGEMENT, EN MILLIONS D’EUROS
+- **Titre** : PROLONGEMENT, EN MILLIONS D’EUROS
 
 | Année | 2026 (à compter du 1er septembre) | 2027 | 2028 | 2029 | Régime de croisière |
 | --- | --- | --- | --- | --- | --- |
 | Hypothèse d’aucun prolongement seniors → borne haute (impact maximal) | < 5 M€ | - 50 M€ | - 500 M€ | - 830 M€ | - 900 M€ |
 | › Hypothèse de recours total au prolongement seniors → borne basse (impact minimal) | < 5 M€ | - 50 M€ | - 450 M€ | - 670 M€ | - 730 M€ |
-<!-- /tableau -->
 
-Source : Unédic, TELEMAC Champ : allocataires de l'Assurance chômage, France entière hors Mayotte, hors intermittents du spectacle
+- **Source** : Unédic, TELEMAC Champ : allocataires de l'Assurance chômage, France entière hors Mayotte, hors intermittents du spectacle
+<!-- /tableau -->
 
 10 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 EFFET EMPLOI ?
 

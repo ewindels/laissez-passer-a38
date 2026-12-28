@@ -185,7 +185,7 @@ Enfin, concernant les bibliothèques publiques, l’augmentation de la fréquent
 ### OBJECTIF MMA.1 (P180.2) : Veiller au maintien du pluralisme de la presse
 
 <!-- tableau id=p012-t164 pages=12 -->
-Indicateur P180.2.1 : Diffusion de la presse (du point de vue du citoyen)
+- **Titre** : Indicateur P180.2.1 : Diffusion de la presse (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Indicateur P180.2.1 : Diffusion de la presse (du point de vue du citoyen)
 ### OBJECTIF MMA.2 (P334.1) : Favoriser l'accès du public aux bibliothèques et le développement de la lecture
 
 <!-- tableau id=p012-t368 pages=12 -->
-Indicateur P334.1.1 : Fréquentation des bibliothèques (du point de vue du citoyen)
+- **Titre** : Indicateur P334.1.1 : Fréquentation des bibliothèques (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -351,10 +351,9 @@ Ces écarts s’expliquent essentiellement par l’évolution des ressources bud
 <!-- p. 18 -->
 <!-- entete-page: 18 Médias, livre et industries culturelles Mission ANALYSE DES COÛTS PLR 2017 -->
 
-### DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
-
-<!-- tableau id=p018-t163 pages=18 unite="(en milliers d’euros)" -->
-DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+<!-- tableau id=p018-t163 pages=18 -->
+- **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -369,10 +368,12 @@ DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 | › 334_02 – Industries culturelles | 20 992 |  | \+4 922 | 25 913 | \+23,4 % | 19 428 | \+33,4 % |
 | Total de la Mission | 548 684 |  | \+45 251 | 593 935 | \+8,2 % | 613 169 | -3,1 % |
 
-* (y.c. FDC et ADP)
+- **Note** : * (y.c. FDC et ADP)
 <!-- /tableau -->
 
-<!-- tableau id=p018-t391 pages=18 unite="(en milliers d’euros)" -->
+<!-- tableau id=p018-t391 pages=18 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des dépenses indirectes vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -45 251 |
@@ -388,7 +389,9 @@ La présentation des coûts directs par programme (hors déversements) comparés
 
 La comptabilité patrimoniale est une comptabilité en droits constatés qui reflète la situation patrimoniale de l’État en rattachant les charges et les produits à l’exercice qui les a vus naître, indépendamment de la date de paiement ou d’encaissement (par exemple à travers la comptabilisation de charges à payer). Ces comptes en droits constatés visent également à présenter l’ensemble des engagements de l’État au-delà des flux d’encaissements et de décaissements à travers par exemple la constitution de provisions, d’amortissements, etc. (source : Présentation du Compte Général de l’État). Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 28 février 2018.
 
-<!-- tableau id=p018-t640 pages=18 unite="(en milliers d’euros)" -->
+<!-- tableau id=p018-t640 pages=18 -->
+- **Unité** : (en milliers d’euros)
+
 | Programme | 2017 › Coûts directs (a) | 2017 › Dépenses directes (b) | 2017 › Écart (a) – (b) | 2016 › Coûts directs (c) | 2016 › Dépenses directes (d) | 2016 › Écart (c) – (d) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 180 – Presse et médias | 279 884 | 274 554 | \+5 329 | 231 701 | 231 033 | \+668 |
@@ -525,7 +528,7 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédits
 ### INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p025-t308 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -546,7 +549,7 @@ Source des données  : AFP (Agence France-Presse)
 ### INDICATEUR 1.2 Croissance des charges
 
 <!-- tableau id=p025-t597 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -581,7 +584,7 @@ Concernant l’indicateur 1.2, comme chaque année paire, les charges ont été 
 ### INDICATEUR 2.1 mission Diffusion de la presse
 
 <!-- tableau id=p026-t600 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,7 +611,7 @@ Source des données : Alliance pour les chiffres de la presse et des médias (AC
 ### INDICATEUR 2.2 Nombre de titres d'information politique et générale éligibles aux aides à la presse
 
 <!-- tableau id=p027-t247 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,7 +661,7 @@ Depuis 2017, les avantages consentis aux SPEL d’IPG au sens de l’article 2 d
 ### INDICATEUR 3.1 Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p029-t250 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -675,7 +678,7 @@ Source des données : DGMIC, Deloitte
 ### INDICATEUR 3.2 Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p029-t483 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -700,7 +703,7 @@ Source des données : DGMIC et La Poste
 ### INDICATEUR 3.3 Développement du portage de la presse
 
 <!-- tableau id=p030-t171 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -745,7 +748,7 @@ Le troisième indicateur (3.3) mesure la part des exemplaires portés parmi l’
 ### INDICATEUR 4.1 Contribution des subventions sélectives à l'expression radiophonique locale
 
 <!-- tableau id=p031-t454 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -798,7 +801,7 @@ Le montant consacré aux subventions sélectives correspond au solde des crédit
 ### INDICATEUR 5.1 Part moyenne des ressources des radios locales associatives au sein de leur chiffre d'affaires, hors fonds de soutien à l'expression radiophonique locale
 
 <!-- tableau id=p033-t244 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -824,10 +827,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -848,10 +849,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 | Total des AE consommées |  | 21 890 057 | 259 722 190 | -5 724 | 281 606 523 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t535 pages=34 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -877,10 +876,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t255 pages=35 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -893,10 +890,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 | Total des AE consommées |  | 21 898 547 | 203 531 929 | 387 292 |  | 225 817 768 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t451 pages=35 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -912,10 +907,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- p. 36 -->
 <!-- entete-page: 36 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p036-t237 pages=36 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -939,20 +932,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p037-t274 pages=37 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/11/2017 |  |  |  |  |  | 2 000 000 |  | 2 000 000 |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p037-t382 pages=37 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,20 +950,16 @@ DÉCRETS D'AVANCE
 | Total |  |  |  |  |  | 18 624 127 |  | 20 642 578 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p037-t514 pages=37 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2017 |  | 19 804 726 |  | 13 262 172 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p037-t622 pages=37 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -990,10 +975,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2017 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2017.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p038-t352 pages=38 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p038-t352 pages=38 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2016 | Chiffrage initial pour 2017 | Chiffrage actualisé pour 2017 |
 | --- | --- | --- | --- |
@@ -1011,10 +995,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 <!-- p. 39 -->
 <!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 39 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p039-t147 pages=39 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p039-t147 pages=39 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2016 | Chiffrage initial pour 2017 | Chiffrage actualisé pour 2017 |
 | --- | --- | --- | --- |
@@ -1027,10 +1010,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p040-t224 pages=40 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1072,10 +1053,8 @@ En outre, une autre évolution notable est intervenue en 2017 sur le programme 1
 <!-- p. 41 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 41 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p041-t150 pages=41 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,10 +1090,8 @@ Le reliquat de crédits disponibles sur crédits ouverts, s’élève au terme d
 <!-- p. 42 -->
 <!-- entete-page: 42 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p042-t138 pages=42 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,10 +1117,8 @@ Après une annulation de 14 624 127 € en AE et 16 642 578 € en CP par décre
 <!-- p. 43 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 43 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p043-t161 pages=43 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1154,7 +1129,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p043-t403 pages=43 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1199,7 +1174,7 @@ S’agissant des engagements 2017 et antérieurs non couverts par des paiements 
 Dans le cadre de plusieurs fonds (anciens fonds FDM et SPEL, FSDP), les subventions accordées et engagées au titre de ces aides ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes, conformément aux règles sur les subventions d’investissement. Les opérations de paiement s’étalent donc généralement sur plusieurs années, en fonction du rythme d’investissement des entreprises. Les CP demandés pour la période postérieure à 2017, sur les engagements non couverts au 31/12/2017, correspondent donc aux crédits de paiement prévisionnels nécessaires aux versements aux éditeurs des subventions après réalisation des projets aidés, sur la base d’un échéancier estimatif de paiements. Dans le cadre du nouveau fonds FSEIP, les versements sont effectués en deux fois, la deuxième après remise d’un rapport d’étape par les bénéficiaires, ce qui peut aboutir à des paiements sur deux années consécutives. Le montant total des engagements à couvrir au 31/12/2017 au titre de ces différents fonds, soit 37,06 M€ en AE (correspondant à la somme des montants mentionnés précédemment : 7,13 M€, 5,40 M€, 0,13 M€, 21,84 M€ et 2,56 M€), se répartit comme suit :
 
 <!-- tableau id=p044-t560 pages=44 -->
-FSDP - Engagements antérieurs à 2017 et engagements 2017 à couvrir par des CP (en €)
+- **Titre** : FSDP - Engagements antérieurs à 2017 et engagements 2017 à couvrir par des CP (en €)
 
 | Engagements antérieurs à 2015 | Engagements 2015 | Engagements 2016 | Engagements 2017 | Total des engagements à couvrir |
 | --- | --- | --- | --- | --- |
@@ -1225,10 +1200,8 @@ Le montant estimé des CP 2018 sur engagements non couverts par des paiements au
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Relations financières avec l'AFP
-
 <!-- tableau id=p045-t220 pages=45 -->
-ACTION N° 01 Relations financières avec l'AFP
+- **Titre** : ACTION N° 01 Relations financières avec l'AFP
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1238,10 +1211,8 @@ ACTION N° 01 Relations financières avec l'AFP
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t375 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1252,10 +1223,8 @@ Le cadre de relations rénové entre l’État et l’AFP défini par le contrat
 
 Le montant versé correspond au coût de la prestation achetée par l’État à l’Agence, soit la fourniture en continu de fils d’information pour l’ensemble de l’administration centrale et des services déconcentrés. L’identification des besoins de l’État a fait l’objet d’un travail dans chaque ministère, service par service. La tarification appliquée à ces besoins est identique à celle appliquée par l’Agence à ses autres clients mais un rabais commercial a été appliqué compte tenu de l’importance du contrat pour l’Agence.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p045-t656 pages=45 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1273,10 +1242,8 @@ Les MIG sont les missions assignées par la loi de 1957 à l’Agence, soit une 
 
 La compensation des MIG par l’État était définie dans le COM 2014-2018. Si le montant versé (105 M€) a été conforme en 2015 à la trajectoire arrêtée, il s’en est éloigné en 2016 (107,4 M€ au lieu de 105,8 M€ prévus au COM) suite à une dotation complémentaire de 1,6 M€. En 2017, les difficultés persistantes de l’Agence, notamment en matière de trésorerie, ont justifié, outre une subvention supérieure de 4,6 M€ au montant prévu au COM, le versement en fin d’année 2017 d’une avance de 7 M€ au titre de la compensation des MIG 2018. Afin d’aider l’Agence à équilibrer son budget 2018 dans un contexte de crise continue du secteur des médias, il a été décidé que la moitié de cette avance, soit 3,5 M€, resterait acquise à l’Agence pour 2018.
 
-### ACTION N° 02 Aides à la presse
-
 <!-- tableau id=p046-t335 pages=46 -->
-ACTION N° 02 Aides à la presse
+- **Titre** : ACTION N° 02 Aides à la presse
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1286,10 +1253,8 @@ ACTION N° 02 Aides à la presse
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p046-t491 pages=46 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1298,10 +1263,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement exécutées en 2017, soit 227 275 € en AE et 223 728 € en CP, correspondent aux engagements et aux paiements relatifs au marché des experts qui instruisent les dossiers du FSDP, au marché de contrôle a posteriori des aides du FSDP et de la modernisation sociale, ainsi qu’au marché d’expertise des dossiers de bourses d’émergence et de programmes d’incubation du fonds de soutien à l’émergence et à l’innovation dans la presse.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t661 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1367,7 +1330,7 @@ D’autre part, 13 réseaux de portage, qu’ils soient rattachés à un groupe 
 Le montant total de la dotation pour financer le fonds d’aide au portage de la presse en 2017 s’est établi à 36 M€. Un montant de 35 941 769 € en AE/CP a été finalement consommé au titre de la répartition 2017.
 
 <!-- tableau id=p048-t512 pages=48 -->
-La répartition des crédits par famille de presse pour l’aide au titre de l’année 2017 se décompose comme suit :
+- **Titre** : La répartition des crédits par famille de presse pour l’aide au titre de l’année 2017 se décompose comme suit :
 
 | Famille de presse | montant de l’aide 2017 | part de l’aide versée | nombre de titres (ou réseaux) bénéficiaires | Montant moyen de l’aide en 2017 |
 | --- | --- | --- | --- | --- |
@@ -1627,10 +1590,8 @@ Le montant moyen de l’aide attribuée en 2017 est de 183 348 € ; l’aide al
 <!-- p. 55 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 55 -->
 
-#### Projets aidés en 2017 par nature d’investissements
-
 <!-- tableau id=p055-t163 pages=55 -->
-Projets aidés en 2017 par nature d’investissements
+- **Titre** : Projets aidés en 2017 par nature d’investissements
 
 | Nature des investissements | Nombre de dossiers aidés | Montants accordés | Montant moyen accordé | Part du total accordé |
 | --- | --- | --- | --- | --- |
@@ -1692,10 +1653,8 @@ En exécution 2017, les crédits consommés au titre du FSEIP se sont élevés r
 
 Par ailleurs, trois appels à projets ont été lancés pour les bourses d’émergence, deux pour les programmes d’incubation et un pour les programmes de recherche et développement. Tous les dossiers de candidature seront étudiés en 2018.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p056-t521 pages=56 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1707,10 +1666,8 @@ Il s’agit des avances remboursables du fonds stratégique pour le développeme
 <!-- p. 57 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 57 -->
 
-### ACTION N° 05 Soutien aux médias de proximité
-
 <!-- tableau id=p057-t181 pages=57 -->
-ACTION N° 05 Soutien aux médias de proximité
+- **Titre** : ACTION N° 05 Soutien aux médias de proximité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1720,10 +1677,8 @@ ACTION N° 05 Soutien aux médias de proximité
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p057-t337 pages=57 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1741,10 +1696,8 @@ En 2017, 132 médias ont été soutenus sur les 256 médias candidats. Ainsi, 1 
 <!-- p. 58 -->
 <!-- entete-page: 58 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### ACTION N° 06 Soutien à l'expression radiophonique locale
-
 <!-- tableau id=p058-t181 pages=58 -->
-ACTION N° 06 Soutien à l'expression radiophonique locale
+- **Titre** : ACTION N° 06 Soutien à l'expression radiophonique locale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1773,10 +1726,8 @@ L’origine des recettes des radios est variable :
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t195 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1789,10 +1740,8 @@ Toutefois les dépenses de fonctionnement effectives (7 402 €) sont très inf�
 
 Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’études ou de fournitures courantes. Enfin, la réforme du FSER ouvre la possibilité d’organiser, aux frais de l’administration des contrôles sur pièce ou sur place destinés à vérifier le respect par les radios demandeuses des dispositions régissant le FSER. Les frais afférents à ces contrôles ont également vocation à être pris en charge sur les crédits de fonctionnement du FSER.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t489 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1819,10 +1768,8 @@ Au titre de l’année 2017, en application des arrêtés de barèmes du 8 juin 
 
 La différence entre le montant des aides accordées au titre de 2017, 30 741 237 €, et le montant des crédits consommés, 30 516 545 €, correspond à un décalage de trésorerie hérité du fonctionnement du compte d’affectation spéciale qui finançait le FSER jusqu’au 31 décembre 2008. Il convient de souligner que la gestion stricte des subventions a permis de réduire, puis de contenir ce décalage de trésorerie : ainsi, 3 592 621 € d’aides accordées ont été versées en 2017 au titre de l’année précédente (3 426 329 € en 2016).
 
-### ACTION N° 07 Compagnie internationale de radio et télévision (CIRT)
-
 <!-- tableau id=p060-t254 pages=60 -->
-ACTION N° 07 Compagnie internationale de radio et télévision (CIRT)
+- **Titre** : ACTION N° 07 Compagnie internationale de radio et télévision (CIRT)
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1832,10 +1779,8 @@ ACTION N° 07 Compagnie internationale de radio et télévision (CIRT)
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p060-t410 pages=60 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1953,7 +1898,7 @@ Enfin, une nouvelle aide à l’emploi dans l’édition phonographique, instaur
 ### INDICATEUR 1.1 mission Fréquentation des bibliothèques
 
 <!-- tableau id=p066-t308 pages=66 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1975,7 +1920,7 @@ Sources des données :
 ### INDICATEUR 1.2 Amélioration de l'accès au document écrit
 
 <!-- tableau id=p066-t612 pages=66 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2028,7 +1973,7 @@ Le délai médian de catalogage des monographies entrées par dépôt légal est
 ### INDICATEUR 2.1 Renouvellement de la création éditoriale
 
 <!-- tableau id=p068-t626 pages=68 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2052,7 +1997,7 @@ Sources des données :
 ### INDICATEUR 2.2 Part de marché des librairies indépendantes
 
 <!-- tableau id=p069-t234 pages=69 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2091,10 +2036,8 @@ S’agissant enfin de l’indicateur relatif à la part de marché des librairie
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p071-t255 pages=71 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2109,10 +2052,8 @@ S’agissant enfin de l’indicateur relatif à la part de marché des librairie
 | Total des AE consommées |  | 203 617 870 | 8 714 103 | 38 120 476 | 26 367 680 | 276 820 129 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p071-t470 pages=71 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2132,10 +2073,8 @@ S’agissant enfin de l’indicateur relatif à la part de marché des librairie
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p072-t255 pages=72 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2151,10 +2090,8 @@ S’agissant enfin de l’indicateur relatif à la part de marché des librairie
 | Total des AE consommées |  | 185 191 415 | 500 000 | 47 898 006 | 22 258 266 |  | 255 847 687 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p072-t474 pages=72 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2173,10 +2110,8 @@ S’agissant enfin de l’indicateur relatif à la part de marché des librairie
 <!-- p. 73 -->
 <!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 73 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p073-t237 pages=73 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2199,10 +2134,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p073-t614 pages=73 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2016 | Autorisations d’engagement › Prévues en LFI pour 2017 | Autorisations d’engagement › Ouvertes en 2017 | Crédits de paiement › Ouverts en 2016 | Crédits de paiement › Prévus en LFI pour 2017 | Crédits de paiement › Ouverts en 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2216,10 +2149,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p074-t274 pages=74 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2228,10 +2159,8 @@ DÉCRETS DE TRANSFERT
 | Total |  | 758 813 |  | 758 813 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p074-t405 pages=74 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2240,20 +2169,16 @@ DÉCRETS D'AVANCE
 | Total |  |  |  |  |  | 5 913 777 |  | 5 969 429 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p074-t537 pages=74 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2017 |  | 3 633 989 |  | 4 561 061 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p074-t645 pages=74 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2265,20 +2190,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 75 -->
 <!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 75 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p075-t138 pages=75 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/12/2017 |  |  |  |  |  | 242 892 |  | 242 892 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p075-t246 pages=75 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2294,10 +2215,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2017 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2017.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
-
-<!-- tableau id=p076-t302 pages=76 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+<!-- tableau id=p076-t302 pages=76 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2016 | Chiffrage initial pour 2017 | Chiffrage actualisé pour 2017 |
 | --- | --- | --- | --- |
@@ -2318,10 +2238,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p077-t224 pages=77 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2338,10 +2256,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p077-t456 pages=77 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2389,10 +2305,8 @@ En 2017, 800 000 € en AE et 500 000 € en CP ont déjà fait l’objet d’un
 
 Pour compléter ces montants, la convention initiale prévoit le versement de 300 000 € en CP en 2018.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p078-t490 pages=78 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2410,10 +2324,9 @@ Après une annulation de 1 913 777 € en AE et 1 969 429 € en CP par décret 
 <!-- p. 79 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 79 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p079-t165 pages=79 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p079-t165 pages=79 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2434,10 +2347,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 80 -->
 <!-- entete-page: 80 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p080-t161 pages=80 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -2448,7 +2359,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p080-t403 pages=80 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2523,10 +2434,8 @@ Le montant prévisionnel des CP 2018 sur engagements non couverts au 31/12/2017,
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Livre et lecture
-
 <!-- tableau id=p082-t220 pages=82 -->
-ACTION N° 01 Livre et lecture
+- **Titre** : ACTION N° 01 Livre et lecture
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2536,10 +2445,8 @@ ACTION N° 01 Livre et lecture
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t375 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2576,10 +2483,8 @@ Les dépenses de fonctionnement exécutées en 2017 au titre de l’action 1 « 
 
 Par ailleurs, les dépenses liées au droit de prêt en bibliothèque (8,83 M€), initialement inscrites en dépenses d’intervention, ont été exécutées en dépenses de fonctionnement. Le droit de prêt en bibliothèque constitue l’un des principaux dispositifs de l’action en faveur de l’économie du livre. La loi du 18 juin 2003 relative à la rémunération au titre du prêt en bibliothèque et renforçant la protection sociale des auteurs a mis en place une rémunération des auteurs et des éditeurs pour le prêt de leurs livres en bibliothèque. Cette rémunération est financée par l’État, sur la base d’un forfait par lecteur inscrit, et par les bibliothèques de prêt, sous la forme d’un versement de 6 % du prix des livres achetés par ces dernières. Ce dispositif permet également le financement d’un régime de retraite complémentaire au profit des écrivains et traducteurs, ainsi qu’aux illustrateurs de livres à compter du 1er janvier 2010 (art. 45 de la loi du 12 mai 2009).
 
-### Subventions pour charges de service public (187,7 M€ en AE et en CP)
-
 <!-- tableau id=p083-t250 pages=83 -->
-Subventions pour charges de service public (187,7 M€ en AE et en CP)
+- **Titre** : Subventions pour charges de service public (187,7 M€ en AE et en CP)
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -2595,10 +2500,8 @@ Les crédits dédiés à la subvention pour charges de service public attribuée
 
 Depuis 2004, le Centre national du livre ne perçoit plus de subvention de fonctionnement du ministère de tutelle ; il se distingue en cela des autres opérateurs rattachés à la politique du livre et de la lecture (BnF et Bpi).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p083-t542 pages=83 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2619,7 +2522,7 @@ Le quadrilatère nécessite une rénovation totale, son état actuel ne garantis
 Le projet de rénovation, dont le coût total actualisé est estimé à 233,2 M€ (hors coût de déménagement et de premier équipement), fait l’objet d’un financement interministériel. La participation du ministère de la culture, qui s’élève à 190,6 M€ au total, est financée sur le programme 334 à hauteur de 156,4 M€, et sur le programme 175 (pour la partie MH) à hauteur de 34,2 M€. Le ministère de l’enseignement supérieur et de la recherche contribue également pour 42,7 M€, au titre de la tutelle qu’il exerce sur l'ENC et de celle qu’il partage avec le MCC sur l'INHA.
 
 <!-- tableau id=p084-t226 pages=84 -->
-S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération, compte tenu des montants exécutés en 2017, est le suivant :
+- **Titre** : S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération, compte tenu des montants exécutés en 2017, est le suivant :
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -2629,10 +2532,8 @@ S’agissant plus spécialement du programme 334, l’échéancier actualisé de
 | Total | 156,4 | 156,4 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t352 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2647,7 +2548,7 @@ Les crédits d’intervention, prévus à hauteur de 33,9 M€ en AE=CP en loi d
 Ces crédits sont mobilisés aux niveaux central et déconcentré (respectivement à hauteur de 18,9 M€ et 15 M€ en LFI 2017).
 
 <!-- tableau id=p084-t564 pages=84 -->
-La consommation des crédits d’intervention en 2017 s’est établie à 23,1 M€ en AE et 23,2 M€ en CP, répartis comme suit :
+- **Titre** : La consommation des crédits d’intervention en 2017 s’est établie à 23,1 M€ en AE et 23,2 M€ en CP, répartis comme suit :
 
 | Synthèse des dépenses d’intervention de l’action 01 “ Livre ” | AE | CP |
 | --- | --- | --- |
@@ -2741,10 +2642,8 @@ Les crédits consommés au titre de la sous-action 4 ont principalement permis :
 <!-- p. 87 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 87 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p087-t150 pages=87 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2753,10 +2652,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 Ces crédits correspondent aux subventions d’investissement respectivement versées à la Bibliothèque nationale de France (24,46 M€) et à la Bibliothèque publique d’information (1,9 M€ en AE et 2,54 M€ en CP).
 
-### ACTION N° 02 Industries culturelles
-
 <!-- tableau id=p087-t327 pages=87 -->
-ACTION N° 02 Industries culturelles
+- **Titre** : ACTION N° 02 Industries culturelles
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2766,10 +2663,8 @@ ACTION N° 02 Industries culturelles
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p087-t483 pages=87 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2792,10 +2687,8 @@ Les dépenses de fonctionnement exécutées en 2017 correspondent principalement
 <!-- p. 88 -->
 <!-- entete-page: 88 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p088-t150 pages=88 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2847,10 +2740,9 @@ La HADOPI indemnise par ailleurs les fournisseurs d’accès à Internet, selon 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p089-t233 pages=89 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p089-t233 pages=89 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2016 (RAP) › Autorisations d’engagement | Réalisation 2016 (RAP) › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2860,10 +2752,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Total | 205 779 | 206 779 | 219 024 | 219 720 | 214 362 | 215 002 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p089-t422 pages=89 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p089-t422 pages=89 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -2874,10 +2765,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p089-t593 pages=89 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2016 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2017 (3) › ETPT rémunérés par ce programme (2) | Prévision 2017 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2017 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2017 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2017 › ETPT rémunérés par ce programme (2) | Réalisation 2017 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2894,10 +2783,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 90 -->
 <!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2017 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p090-t150 pages=90 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -2933,10 +2820,9 @@ Dans le domaine de l’enrichissement et du signalement des collections, les tra
 
 En matière de diffusion des collections, de services aux lecteurs et d’accès à la culture, les programmes de numérisation des imprimés, de la presse et des documents spécialisés et les projets conduits avec des opérateurs privés par BnF-Partenariat se sont poursuivis : 21,8 millions de vues numérisées ont été produites. Gallica propose à fin 2017 plus de 5,4 millions de documents indexés dont 4,3 millions accessibles librement à distance, et a enregistré près de 15,8 millions de visites au cours de l’année. Elle constitue un outil majeur de visibilité et de diffusion du patrimoine national, en donnant accès aux documents numérisés de plus de 300 bibliothèques et institutions documentaires partenaires.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p091-t618 pages=91 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p091-t618 pages=91 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 (RAP) › Autorisations d’engagement | Réalisation 2016 (RAP) › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2961,7 +2847,7 @@ La SCSP versée à la BnF en 2017 s’élève à 181 132 589 €. L’écart ave
 (en milliers d’euros)
 
 <!-- tableau id=p092-t254 pages=92 -->
-Compte de résultat
+- **Titre** : Compte de résultat
 
 | Charges | Budget initial 2017 | Compte financier (1) 2017 | Produits | Budget initial 2017 | Compte financier (1) 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -2979,7 +2865,7 @@ Compte de résultat
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p092-t467 pages=92 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3011,8 +2897,9 @@ Pour les dotations en fonds propres, l’écart de 2 M€ entre le montant en re
 
 Avertissement
 
-<!-- tableau id=p093-t246 pages=93 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p093-t246 pages=93 lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3036,10 +2923,9 @@ L’enveloppe de fonctionnement atteint un niveau de consommation supérieur à 
 
 L’enveloppe d’investissement affiche un taux de réalisation inférieur aux deux autres enveloppes. La destination « patrimoine immobilier » concentre l’essentiel des décalages de projets d’investissement, compte tenu de la complexité des chantiers bâtimentaires sur les 7 sites de la Bibliothèque. La destination « patrimoine collection », qui concentre les activités d’acquisitions mais aussi de numérisation ou encore de restauration / conservation, est, elle, bien consommée, tout comme la destination « diffusion / valorisation » (expositions, éditions, manifestations, etc.).
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p093-t646 pages=93 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p093-t646 pages=93 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2017 › AE | Budget initial 2017 › CP | Compte financier 2017 (1) › AE | Compte financier 2017 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -3054,7 +2940,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 94 -->
 <!-- entete-page: 94 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2017 -->
 
-<!-- tableau id=p094-t125 pages=94 unite="(en milliers d’euros)" -->
+<!-- tableau id=p094-t125 pages=94 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2017 | Compte financier 2017 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 213 447 | 215 815 |
@@ -3080,10 +2968,9 @@ Le solde budgétaire de l’année 2017 s’établit à + 6,142 M€ et est sup�
 
 La variation des recettes propres et des recettes fléchées entre le budget initial 2017 et le compte financier 2017 s'explique principalement par le basculement de l'inscription des recettes de l'Agence France Muséums des recettes propres vers les recettes fléchées.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p094-t519 pages=94 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p094-t519 pages=94 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2017 | Compte financier 2017 |
 | --- | --- | --- |
@@ -3101,7 +2988,9 @@ La variation des recettes propres et des recettes fléchées entre le budget ini
 <!-- p. 95 -->
 <!-- entete-page: PLR 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 95 -->
 
-<!-- tableau id=p095-t126 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t126 pages=95 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2017 | Compte financier 2017 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 6 142 |
@@ -3117,10 +3006,9 @@ La variation des recettes propres et des recettes fléchées entre le budget ini
 
 L’excédent budgétaire de l’établissement (+ 6,142 M€) et, corrélativement, son abondement de la trésorerie (+ 5,397 M€) s’explique pour l’essentiel par les raisons susmentionnées : maîtrise des dépenses de fonctionnement, moindre consommation de l’enveloppe d’investissement, versement de subventions complémentaires sur les deux enveloppes.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p095-t418 pages=95 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p095-t418 pages=95 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | Prévision 2017 (2) | Réalisation 2017 |
 | --- | --- | --- | --- |
@@ -3137,7 +3025,7 @@ Le nombre d’équivalents temps plein travaillés (ETPT) – projet Relire et I
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p095-t710 pages=95 -->
-En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2016 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2016 (2) › Crédits consommés | Prévision de consommation en 2017 (2) › Crédits engagés | Prévision de consommation en 2017 (2) › Crédits consommés | Consommation réalisée en 2017 (3) › Crédits engagés | Consommation réalisée en 2017 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3151,7 +3039,7 @@ En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 <!-- entete-page: 96 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p096-t128 pages=96 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2016 (1) | Consommation réalisée cumulée au 31/12/2016 (1) | Prévision de crédits reçus au titre de 2017 (2) | Prévision de consommation en 2017 (2) | Crédits reçus au 31/12/2017 (3) | Consommation réalisée au 31/12/2017 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -3183,10 +3071,9 @@ Dans le cadre des 40 ans du Centre Pompidou, la Bpi a organisé des événements
 
 L’année 2017 a également été marquée par la création du groupement d’intérêt public (GIP) « Cinémathèque du documentaire » destiné à promouvoir le film documentaire dans sa diversité et dont la convention constitutive a été approuvée par arrêté conjoint de la ministre de la culture et du ministre de l’action et des comptes publics le 2 novembre 2017. Dans ce cadre et à partir de 2018, la Bpi, en tant que lieu de diffusion, aura pour mission de mettre en place dans les salles du Centre Pompidou, une programmation de films documentaires à destination de tous les publics avec un volet éducation artistique et culturelle.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p097-t243 pages=97 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p097-t243 pages=97 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 (RAP) › Autorisations d’engagement | Réalisation 2016 (RAP) › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3208,7 +3095,7 @@ L’écart entre la prévision LFI 2017 et la réalisation 2017 correspond à l�
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
 <!-- tableau id=p097-t530 pages=97 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2017 | Compte financier (1) 2017 | Produits | Budget initial 2017 | Compte financier (1) 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -3229,7 +3116,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 98 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p098-t130 pages=98 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3250,8 +3137,9 @@ Le résultat de l’exercice 2017 s’élève à + 274 896 € soit un résultat
 
 Avertissement
 
-<!-- tableau id=p098-t438 pages=98 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p098-t438 pages=98 lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3284,10 +3172,9 @@ La destination « Coopération » est exécutée à hauteur de 329 095 € en AE
 
 La destination « Fonctions support » représente 3 730 817 € en AE et à 3 902 063 € en CP en 2017. Les dépenses de personnel correspondent principalement au coût des rémunérations contractuels permanents recrutés en titre 3 sous plafond de la Bpi et aux œuvres sociales (dont la restauration sociale). Les dépenses de fonctionnement sont constituées de l’ensemble des dépenses administratives nécessaires au bon fonctionnement de l’établissement (charges locatives, formation, fournitures, etc). Les dépenses d’investissement comprennent 363 000 € en AE et 485 000 € en CP reversés à l'OPPIC au titre du projet de rénovation des espaces publics de la bibliothèque.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p099-t420 pages=99 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p099-t420 pages=99 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2017 › AE | Budget initial 2017 › CP | Compte financier 2017 (1) › AE | Compte financier 2017 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -3299,7 +3186,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- tableau id=p099-t547 pages=99 unite="(en milliers d’euros)" -->
+<!-- tableau id=p099-t547 pages=99 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2017 | Compte financier 2017 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 7 223 | 7 156 |
@@ -3328,10 +3217,9 @@ L’exécution 2017 est globalement conforme à la prévision puisqu’en budget
 
 Le solde budgétaire 2017 est à 1 451 075 €. Il résulte principalement de l’écart entre les recettes encaissées au titre du projet de rénovation (1 865 000 €) et les CP reversés à l’OPPIC (485 000 €). L’écart (1 380 000 €) correspond à des crédits fléchés qui seront reversés à l’OPPIC sur les exercices futurs conformément à l’échéancier arrêté par la convention de mandat conclue entre la Bpi et l’OPPIC.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p100-t226 pages=100 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p100-t226 pages=100 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2017 | Compte financier 2017 |
 | --- | --- | --- |
@@ -3347,7 +3235,9 @@ Le solde budgétaire 2017 est à 1 451 075 €. Il résulte principalement de l�
 | Total des besoins | 933 | 1 811 |
 <!-- /tableau -->
 
-<!-- tableau id=p100-t407 pages=100 unite="(en milliers d’euros)" -->
+<!-- tableau id=p100-t407 pages=100 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2017 | Compte financier 2017 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 933 | 1 452 |
@@ -3366,10 +3256,9 @@ L’abondement de la trésorerie s’élève à 1 810 076 € en 2017. Ce montan
 <!-- p. 101 -->
 <!-- entete-page: PLR 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 101 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p101-t148 pages=101 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p101-t148 pages=101 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | Prévision 2017 (2) | Réalisation 2017 |
 | --- | --- | --- | --- |
@@ -3393,10 +3282,9 @@ L’année 2017 est la dernière année de gestion à travers le contrat de perf
 
 En 2017, le Centre national du livre a attribué 24,5 M€ d’aides. Comme les années précédentes, les principaux bénéficiaires du soutien du CNL sont les éditeurs, avec 1005 aides pour un montant total de 5,2 M€. Viennent ensuite le soutien aux bibliothèques avec 5,1 M€, et en particulier à la Bibliothèque nationale de France (4,5 M€), le soutien aux librairies (3,45 M€ en prêts et subventions), le soutien aux auteurs et traducteurs (2,29 M€), le soutien aux organisateurs de manifestations littéraires (2,21 M€) et un appui aux structures d’accompagnement et de valorisations des professionnels de la chaîne du livre (5,38 M€). L’opération « Partir en livre », grande fête du livre pour la jeunesse, a été un succès d’envergure nationale, rassemblant 500 000 personnes autour de quelque 4 000 événements gratuits.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p101-t664 pages=101 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p101-t664 pages=101 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 (RAP) › Autorisations d’engagement | Réalisation 2016 (RAP) › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3413,7 +3301,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
 <!-- tableau id=p102-t154 pages=102 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2017 | Compte financier (1) 2017 | Produits | Budget initial 2017 | Compte financier (1) 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -3431,7 +3319,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p102-t368 pages=102 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3452,8 +3340,9 @@ L’année 2017 a été marquée par une gestion rigoureuse, permettant de rédu
 
 Avertissement
 
-<!-- tableau id=p102-t676 pages=102-103 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p102-t676 pages=102-103 lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3476,10 +3365,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 Les dépenses de personnel ont été moins élevées que budgétées au BI 2017, passant ainsi de 3,83 M€ en AE=CP à 3,53 M€. Les dépenses de fonctionnement ont quant à elles été contenues par des gains achats réalisés au cours de l’exercice. Ceux-ci ont permis une consommation des crédits de fonctionnement réduites par rapport au BI (2,01 M€ en AE et 2,17 M€ en CP contre 2,41 M€ en AE et 2,47 M€ en CP initialement budgétés). Les dépenses d’investissement ont aussi été in fine moins élevées que budgétées au BI 2017, passant ainsi de 725 k€ en AE=CP à 413 k€. Enfin, les dépenses d’intervention s’établissent pour l’exercice 2017 à 22,83 M€ en AE et 22,54 M€ en CP et ont donc été moins élevées que budgétées initialement (22,65 M€ en AE et 23,06 M€ en CP).
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p103-t362 pages=103 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p103-t362 pages=103 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2017 › AE | Budget initial 2017 › CP | Compte financier 2017 (1) › AE | Compte financier 2017 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -3491,7 +3379,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 170 | 170 | 158 | 158 |
 <!-- /tableau -->
 
-<!-- tableau id=p103-t488 pages=103 unite="(en milliers d’euros)" -->
+<!-- tableau id=p103-t488 pages=103 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2017 | Compte financier 2017 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 28 529 | 27 526 |
@@ -3518,10 +3408,9 @@ La consommation totale des crédits a été de 28,78 M€ en AE et 28,65 M€ en
 <!-- p. 104 -->
 <!-- entete-page: 104 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2017 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p104-t150 pages=104 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p104-t150 pages=104 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2017 | Compte financier 2017 |
 | --- | --- | --- |
@@ -3536,7 +3425,9 @@ La consommation totale des crédits a été de 28,78 M€ en AE et 28,65 M€ en
 | Total des besoins | 3 858 | 2 679 |
 <!-- /tableau -->
 
-<!-- tableau id=p104-t332 pages=104 unite="(en milliers d’euros)" -->
+<!-- tableau id=p104-t332 pages=104 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2017 | Compte financier 2017 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -3557,10 +3448,9 @@ En raison de la conjoncture économique, il est difficile d’estimer le nombre 
 <!-- p. 105 -->
 <!-- entete-page: PLR 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 105 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p105-t148 pages=105 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p105-t148 pages=105 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | Prévision 2017 (2) | Réalisation 2017 |
 | --- | --- | --- | --- |
@@ -3595,10 +3485,9 @@ Plusieurs étapes importantes ont été franchies en 2017 dans le sens de la sé
 
 Le projet immobilier du CNC visant à rassembler sur un même site tous ses services parisiens actuellement répartis sur quatre immeubles s’est poursuivi en 2017 avec le lancement de l’ensemble des chantiers de réhabilitation du futur siège de l’établissement, en vue d’une installation des équipes fixée à la fin du mois de mai 2018. Pour mémoire, ce projet (achat et installation) est intégralement financé par le CNC grâce à la réserve immobilière constituée lors des exercices précédents et au produit de la vente des trois immeubles dont le CNC était propriétaire. Il en est attendu, à terme, d’importants gains en termes de coûts de gestion.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p106-t269 pages=106 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p106-t269 pages=106 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 (RAP) › Autorisations d’engagement | Réalisation 2016 (RAP) › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3627,7 +3516,7 @@ Le CNC a par ailleurs reçu des subventions provenant de programmes rattachés �
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
 <!-- tableau id=p107-t154 pages=107 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2017 | Compte financier (1) 2017 | Produits | Budget initial 2017 | Compte financier (1) 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -3645,7 +3534,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p107-t368 pages=107 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3677,8 +3566,9 @@ Le niveau du fonds de roulement au 31/12/2017 (649,2 M€) est en diminution de 
 
 Avertissement
 
-<!-- tableau id=p108-t184 pages=108 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p108-t184 pages=108 lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3704,10 +3594,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 Les engagements réalisés en 2017 sont supérieurs de 31,3 M€ aux autorisations d’engagement ouvertes en BI 2017 du fait principalement des dépenses d’intervention (+31,2 M€) et plus précisément des subventions de soutiens automatiques. Les crédits de paiement ont été sous-consommés à hauteur de 20,5 M€ : cette sous-exécution correspond à un déport de dépenses sur 2018 et tient, pour une très large part, aux dépenses d’investissement, liées notamment au rythme d’avancement des travaux afférents au nouveau siège du CNC boulevard Raspail et des chantiers informatiques. Une clôture de la gestion 2017 plus précoce en raison de la préparation du passage à un logiciel budgétaire et comptable aux normes de la GBCP en janvier 2018 explique également ces sous-consommations.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p108-t599 pages=108 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p108-t599 pages=108 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2017 › AE | Budget initial 2017 › CP | Compte financier 2017 (1) › AE | Compte financier 2017 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -3722,7 +3611,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 109 -->
 <!-- entete-page: PLR 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 109 -->
 
-<!-- tableau id=p109-t125 pages=109 unite="(en milliers d’euros)" -->
+<!-- tableau id=p109-t125 pages=109 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2017 | Compte financier 2017 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 713 240 | 730 087 |
@@ -3746,10 +3637,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 56 741 15 356
 
 Le solde budgétaire enregistré au compte financier 2017 (-15,4 M€) est en amélioration de 41,4 M€ par rapport au déficit prévu en BI 2017 (-56,7 M€). Cela s’explique par des produits perçus plus importants qu’anticipé, notamment grâce à un surcroît de recettes fiscales (principalement en raison d’un rendement de la TSA plus important que prévu) ainsi qu’à des recettes fléchées vers des dispositifs cofinancés enregistrées en cours de gestion et non prévues au moment de la construction du BI 2017. A l’inverse, la consommation des crédits de paiement est inférieure de 20,5 M€ au montant prévu en BI 2017, principalement en raison du déport sur 2018 de dépenses d’investissement liées aux chantiers immobiliers et informatiques.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p109-t493 pages=109 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p109-t493 pages=109 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2017 | Compte financier 2017 |
 | --- | --- | --- |
@@ -3767,7 +3657,9 @@ Le solde budgétaire enregistré au compte financier 2017 (-15,4 M€) est en am
 <!-- p. 110 -->
 <!-- entete-page: 110 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2017 -->
 
-<!-- tableau id=p110-t126 pages=110 unite="(en milliers d’euros)" -->
+<!-- tableau id=p110-t126 pages=110 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2017 | Compte financier 2017 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -3787,10 +3679,9 @@ L’exécution des opérations non budgétaires est proche des prévisions du BI
 
 In fine, l’exécution 2017 se traduit par un prélèvement sur la trésorerie de 49,5 M€, dû au prélèvement de l’État de 30 M€ et, pour une moindre part, à l’utilisation des réserves spécifiques de l’établissement, conformément aux autorisations du budget 2017.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p110-t525 pages=110 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p110-t525 pages=110 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | Prévision 2017 (2) | Réalisation 2017 |
 | --- | --- | --- | --- |
@@ -3837,10 +3728,9 @@ Les activités commerciales autour de la librairie, la boutique, le restaurant, 
 
 La Cinémathèque française dispose d’un contrat d’objectifs et de performance 2016-2018, signé début 2016. Les travaux de renouvellement de ce contrat seront initiés début 2018 pour une entrée en vigueur début 2019. Les documents relatifs au contrôle interne comptable et financier actualisés ainsi que des bilans financiers ont été présentés au conseil d’administration en 2017. En matière immobilière, la Cinémathèque française est attributaire, pour ses activités ouvertes au public et par le biais d’une convention d’occupation, d’un bâtiment sis 51 rue de Bercy. L’établissement travaillera en 2018 à l’élaboration d’un SPSI. Enfin, l’année 2017 a été marquée par la mise en exploitation de trois progiciels destinés à garantir une meilleure gestion des images fixes utilisées par l’institution hors les collections patrimoniales gérées par une base de données ad hoc (Keepeek), de tous les événements organisés dans les espaces (Agora), des projets d’expositions temporaires, notamment dans leurs aspects juridiques (Tiger).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p111-t677 pages=111 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p111-t677 pages=111 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 (RAP) › Autorisations d’engagement | Réalisation 2016 (RAP) › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3854,10 +3744,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention principale de la Cinémathèque française est versée par le Centre national du cinéma et de l’image animée mais l’établissement a également bénéficié en 2017, comme depuis plusieurs années, du soutien financier de la DRAC Île-de-France, à hauteur de 13 k€, pour les enseignements obligatoires et facultatifs du Cinéma auprès de deux lycées de l’académie de Paris.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p112-t224 pages=112 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p112-t224 pages=112 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | Prévision 2017 (2) | Réalisation 2017 |
 | --- | --- | --- | --- |

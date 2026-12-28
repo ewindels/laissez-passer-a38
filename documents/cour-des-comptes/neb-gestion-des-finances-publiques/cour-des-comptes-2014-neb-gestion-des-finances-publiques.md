@@ -47,10 +47,8 @@ errata: []
 
 ### Programme 309 – Entretien des bâtiments de l’Etat
 
-### Programme 148 – Fonction publique
-
 <!-- tableau id=p002-t429 pages=2 -->
-Programme 148 – Fonction publique
+- **Titre** : Programme 148 – Fonction publique
 
 |  | LFI | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -231,7 +229,7 @@ En 2014, l’exécution des dépenses de tous les programmes de la mission GFPRH
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 11 -->
 
 <!-- tableau id=p011-t184 pages=11 -->
-Aperçu général de l’exécution 2014  sur l’ensemble de la mission
+- **Titre** : Aperçu général de l’exécution 2014  sur l’ensemble de la mission
 
 | (M€) | AE | CP |
 | --- | --- | --- |
@@ -246,16 +244,16 @@ Aperçu général de l’exécution 2014  sur l’ensemble de la mission
 | Fonds de concours et att. produits | 59,7 | 59,7 |
 | Total des crédits disponibles | 11 629,0 | 11 400,3 |
 | Crédits consommés | 11 217,6 | 11 263,2 |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers
+- **Source** : Secrétaire général des ministères économiques et financiers
+<!-- /tableau -->
 
 ##### 2 - Des dépenses en diminution par rapport à 2013, malgré une hausse de la masse salariale
 
 La consommation totale des crédits de la mission a été inférieure, en 2014, à celle de l’année 2013, (- 1,1 % en AE et – 1,2 % en CP). Les dépenses de titre 2 ont augmenté entre 2013 et 2014 (+ 0,4 %), tandis que les autres dépenses ont diminué sensiblement (- 6,0 % en AE et – 6,3 % en CP). En 2014, tous les programmes ont vu leur consommation diminuer, aussi bien en AE qu’en CP.
 
 <!-- tableau id=p011-t492 pages=11 -->
-Comparaison entre les exécutions 2013 et 2014 à périmètre constant
+- **Titre** : Comparaison entre les exécutions 2013 et 2014 à périmètre constant
 
 | en M€ | LFI 2013 | Exéc. 2013 | LFI 2014 | Exéc. 2014 | Exé.2014 /LFI 2014 | Exé.2014/ exé. 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -269,9 +267,9 @@ Comparaison entre les exécutions 2013 et 2014 à périmètre constant
 | Hors | 2 716 | 2 656 | 2 601 | 2 489 |  |  |
 | titre 2 |  |  |  |  | -4,3% | -6,3% |
 | Total | 11 625 | 11 396 | 11 426 | 11 263 | -1,4% | -1,2% |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers, retraitement Cour des comptes
+- **Source** : Secrétaire général des ministères économiques et financiers, retraitement Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -335,30 +333,30 @@ Dégel pour besoins de gestion (HT2) Source : secrétariat général
 La totalité des crédits de paiement de la réserve résiduelle en fin d’exercice, soit 95,8 M€, a cependant fait l’objet reports de crédits en 2015.
 
 <!-- tableau id=p014-t413 pages=14 -->
-Réserve de précaution hors titre 2
+- **Titre** : Réserve de précaution hors titre 2
 
 | (en M€) › Réserve initiale Gels complémentaires Total des crédits mis en réserve › Annulations LFR Dégels pour besoin de gestion | AE › 194 46 240 › 156 22 | CP › 178 27 206 › 84 26 |
 | --- | --- | --- |
 | Réserve résiduelle | 62 | 96 |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 ##### 2 - Les mouvements de crédits en cours d’exercice
 
 La mission a fait l’objet d’annulations de crédits en LFR pour 241 M€ en AE et 167 M€ en CP, dont 33,5 M€ en T2.
 
 <!-- tableau id=p014-t583 pages=14 -->
-Annulations de crédits en LFR
+- **Titre** : Annulations de crédits en LFR
 
 | M€ | AE | CP |
 | --- | --- | --- |
 | T2 | 33,5 | 33,5 |
 | HT2 | 207,6 | 133,8 |
 | Total | 241,0 | 167,3 |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 En HT2, les reports, transferts, fonds de concours et attributions de produits sont en phase avec ceux des exercices précédents.
 
@@ -366,7 +364,7 @@ En HT2, les reports, transferts, fonds de concours et attributions de produits s
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 15 -->
 
 <!-- tableau id=p015-t184 pages=15 -->
-Crédits alloués à la mission par voie réglementaire
+- **Titre** : Crédits alloués à la mission par voie réglementaire
 
 | M€ | AE 2013 | AE 2014 | CP 2013 | CP 2014 |
 | --- | --- | --- | --- | --- |
@@ -374,9 +372,9 @@ Crédits alloués à la mission par voie réglementaire
 | Transferts | 8,0 | 1,9 | 11,6 | 3,6 |
 | Virements | 0,0 | 2,9 | 0,0 | 2,9 |
 | Fonds de concours et att. Produits | 39,2 | 59,7 | 43,0 | 59,7 |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 La mission a bénéficié d’un virement de crédit de 2,9 M€ en provenance de la mission Economie (programme 220, INSEE), pour abonder les crédits disponibles du programme 302 au titre des dépenses de personnel.
 
@@ -387,7 +385,7 @@ D’autres virements internes à la mission sont intervenus en cours d’exercic
 L’exécution budgétaire 2014 se caractérise notamment par la mise en place, dans les conditions précisées par une circulaire du directeur du budget en date du 19 septembre 2014, d’une procédure nouvelle de fin de gestion conduisant à fixer pour chaque programme une cible budgétaire explicite d’exécution, assortie de reports garantis de crédits de HT2 en 2015.
 
 <!-- tableau id=p015-t558 pages=15 -->
-Mission GFPRH – cible de fin de gestion (HT2)
+- **Titre** : Mission GFPRH – cible de fin de gestion (HT2)
 
 | M€ | Crédits disponibles › AE | Crédits disponibles › CP | Cible de fin de gestion › AE | Cible de fin de gestion › CP | Exécuté › AE | Exécuté › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -398,9 +396,9 @@ Mission GFPRH – cible de fin de gestion (HT2)
 | 309 | 216,6 | 165,7 | 211,6 | 158,2 | 145,3 | 157,1 |
 | 148 | 205,8 | 201,1 | 198,5 | 198,2 | 169,9 | 196,5 |
 | Total | 2 854,6 | 2 625,9 | 2 727,8 | 2 521,3 | 2 443,1 | 2 488,7 |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -412,7 +410,7 @@ Pour tous les programmes de la mission, l’atterrissage s’est fait en deçà 
 La mise en place de ce dispositif a entraîné une hausse sensible des reports de crédits sur 2015, parmi lesquels des reports garantis en contrepartie du gel de certaines dépenses en 2014.
 
 <!-- tableau id=p016-t334 pages=16 -->
-Mission GFPRH – comparaison des reports en 2014 et 2015 (HT2)
+- **Titre** : Mission GFPRH – comparaison des reports en 2014 et 2015 (HT2)
 
 | M€ | Reports accordés en 2014 au titre de 2013 › AE | Reports accordés en 2014 au titre de 2013 › CP | Crédits non consommés en 2014 › AE | Crédits non consommés en 2014 › CP | Reports accordés en 2015 au titre de 2014 › AE | Reports accordés en 2015 au titre de 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -423,9 +421,9 @@ Mission GFPRH – comparaison des reports en 2014 et 2015 (HT2)
 | 309 | 68,0 | 6,6 | 70,0 | 8,6 | 66,0 | 8,6 |
 | 148 | 8,4 | 3,1 | 34,3 | 4,8 | 34,2 | 4,8 |
 | Total | 177,6 | 95,8 | 379,1 | 137,1 | 261,8 | 137,1 |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 Cette baisse des dépenses en 2014 est toutefois en partie d’apparence et pourra difficilement être renouvelée dans les mêmes conditions en 2015. Concernant le programme 302, le versement à la Caisse des dépôts et consignations de la contribution de l’Etat au régime d’allocation viagère des débitants de tabacs (RAVGDT) au titre du troisième trimestre 2014, qui devait être payé en décembre 2014, a été reporté en 2015 pour un montant de 22,4 M€ en AE et CP. Ce report est autorisé par la convention liant l’Etat et la Caisse des dépôts et consignations. Sauf à entraîner une augmentation des dépenses de cet exercice, il devra être renouvelé en 2015, mais n’aura plus d’incidence à la  baisse sur les dépenses.
 
@@ -452,7 +450,7 @@ Globalement, la consommation des crédits de personnel en 2014 est inférieure a
 <!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t183 pages=18 -->
-Prévisions et exécution du titre 2 de la mission GFPRH
+- **Titre** : Prévisions et exécution du titre 2 de la mission GFPRH
 
 | CP en M€ | + | Prog 156 | Prog 221 | Prog 218 | Prog 302 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -473,9 +471,9 @@ Prévisions et exécution du titre 2 de la mission GFPRH
 | › Ecarts en | de l'exéc. du titre 2 | -0,6% | -6,4%, | -1,7% | \+0,6% | -0,6% |
 | › % par rapport à la LFI | de l'exéc. du CAS | -0,4% | -10,5% | -0,1% | \+0,8% | -0,3% |
 | › | de l'exéc. du hors CAS | -0,7% | -5,6% | -2%, | \+0,5% | -0,7% |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères économiques et financiers.
+- **Source** : secrétariat général des ministères économiques et financiers.
+<!-- /tableau -->
 
 Seul le programme 302 a dépassé le montant des crédits inscrits en LFI au sein du titre 2. Cette situation est récurrente. Elle confirme le caractère non soutenable de la programmation initiale de ce programme qui souffre d’un problème de base, reporté d’année en année. A l’inverse, l’exécution des crédits de titre 2 des autres programmes (156, 221 et 218) a été inférieure à la programmation en LFI, s’agissant tant des besoins de financement hors CAS Pensions que des contributions au CAS Pensions.
 
@@ -504,7 +502,7 @@ Une telle décélération trouve son origine dans le maintien à un niveau modé
 <!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t183 pages=20 -->
-Programmes 156 et 302, mesures catégorielles
+- **Titre** : Programmes 156 et 302, mesures catégorielles
 
 | (M€) | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -521,7 +519,7 @@ La contribution au CAS Pensions est en augmentation en 2014 de 97 M€ (+3,69 %)
 Le plafond d’emplois fixé à la mission au sein du plafond d’emplois ministériel7 est, comme les années précédentes, respecté (131 575 ETPT8 en exécution, contre 134 476 ETPT en LFI 2014). Comme en 2013, l’exécution est inférieure de 2,2 % (soit une sous-exécution supérieure à celle constatée en 2011, 2012 et 2013 (respectivement 1,5 %, 1,7 % et 2,1 % en 2013) au plafond de sorte que celui-ci ne constitue pas une réelle contrainte pour contenir le titre 2, contrairement à la norme de dépense et dans une moindre mesure au schéma d’emplois.
 
 <!-- tableau id=p020-t543 pages=20 -->
-Exécution du plafond d’emplois en 2014
+- **Titre** : Exécution du plafond d’emplois en 2014
 
 | (ETPT) | Autorisé | Exécuté | Ecart | Ecart en % |
 | --- | --- | --- | --- | --- |
@@ -530,9 +528,9 @@ Exécution du plafond d’emplois en 2014
 | programme 218 | 4 825 | 4 767 | 58 | -1,2% |
 | programme 302 | 16 662 | 16 520 | 142 | -0,9% |
 | Total | 134 476 | 131 575 | 2 901 | -2,2% |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 [^7]: 7 Le plafond d’emplois, comme le schéma d’emplois, est un objectif ministériel. Sa répartition par programme et par mission est indicative. 8 Equivalent temps plein travaillé.
 
@@ -544,7 +542,7 @@ Comme en 2013, la DGFIP a apporté, en valeur absolue, la plus forte contributio
 L’arrêt du projet « Opérateur national de paie » explique la forte sous-exécution du programme 221 (13,8% en 2014 contre 9,9% en 2013) : alors que le plafond d’emplois de ce projet avait été estimé à 192 en DPG 2014, l’exécution s’est élevée à 153 ETPT.
 
 <!-- tableau id=p021-t304 pages=21 -->
-Plafond d'emploi, écart relatif au nombre d'ETPT autorisé
+- **Titre** : Plafond d'emploi, écart relatif au nombre d'ETPT autorisé
 
 |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -553,9 +551,9 @@ Plafond d'emploi, écart relatif au nombre d'ETPT autorisé
 | ›› programme 218 | -1,7% | -0,7% | -1,2% |
 | ›› programme 302 | -1,5% | -0,6% | -0,9% |
 | Total | -1,7% | -2,1% | -2,2% |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 ##### 5 - Des objectifs de réductions d’emplois dépassés
 
@@ -567,7 +565,7 @@ La mission a dépassé ses objectifs de réductions d’emplois en 2014. L’éc
 Prévision et réalisation du schéma d’emplois
 
 <!-- tableau id=p022-t194 pages=22 -->
-de la mission en 2014 (ETP)
+- **Titre** : de la mission en 2014 (ETP)
 
 | Programme | Réductions d'emplois LFI | Réductions d'emplois réalisées | Réalisation-Prévision | Réalisation/Prévision |
 | --- | --- | --- | --- | --- |
@@ -576,9 +574,9 @@ de la mission en 2014 (ETP)
 | 218 | -107 | -132 | \+25 | \+23% |
 | 302 | -314 | -344 | \+30 | \+9% |
 | TOTAL | -2424 | -2532 | \+108 | \+4% |
-<!-- /tableau -->
 
-Source : secrétariat général Pour le programme 156, la DGFIP a respecté la cible de suppressions d’emplois fixée à 1 988 ETP en LFI 2014. Dans la mesure où le nombre de départs à la retraite a été beaucoup plus élevé que prévu (+ 607), les primo-recrutements ont été ajustés à la hausse (+ 638), par appel aux listes complémentaires du concours commun de catégorie C dans le corps des agents administratifs des finances publiques. Le taux de non remplacement en 2014 s’établit, pour la DGFIP, à 50,9 % alors qu’en prévision, il était de 60,2 %. Comme en 2013, la DGFIP a principalement recruté des agents d’exécution susceptibles de prendre immédiatement leurs fonctions, sans une formation préalable en école, en faisant l’hypothèse que leur niveau de qualification leur permettrait d’accéder ultérieurement à des grades et responsabilités plus élevés.
+- **Source** : secrétariat général Pour le programme 156, la DGFIP a respecté la cible de suppressions d’emplois fixée à 1 988 ETP en LFI 2014. Dans la mesure où le nombre de départs à la retraite a été beaucoup plus élevé que prévu (+ 607), les primo-recrutements ont été ajustés à la hausse (+ 638), par appel aux listes complémentaires du concours commun de catégorie C dans le corps des agents administratifs des finances publiques. Le taux de non remplacement en 2014 s’établit, pour la DGFIP, à 50,9 % alors qu’en prévision, il était de 60,2 %. Comme en 2013, la DGFIP a principalement recruté des agents d’exécution susceptibles de prendre immédiatement leurs fonctions, sans une formation préalable en école, en faisant l’hypothèse que leur niveau de qualification leur permettrait d’accéder ultérieurement à des grades et responsabilités plus élevés.
+<!-- /tableau -->
 
 Le bilan de l’exécution par le programme 302 de son objectif de suppressions d’emplois traduit des progrès par rapport aux exercices précédents. A cinq ETP près, la suppression d’emplois de l’exercice 2014 de la DGDDI permet, avec le surplus constaté en 2013 de 48 suppressions d’emplois, de compenser la sous-exécution du schéma d’emplois en 2012 (écart de 83 ETP). A l’inverse de la DGFIP, la DGDDI a réduit ses recrutements de 20 % (412 entrées dont 267 primo-recrutements, au lieu de 513 entrées prévues dont 373 primo-recrutements) pour compenser une surévaluation initiale de 6,3% de sa prévision de départs à la retraite sur l’exercice 2014 (518 départs à la retraite réalisés contre 553 prévus).
 
@@ -594,7 +592,7 @@ La diminution des emplois des programmes 218 et 221 est supérieure de 64 % à l
 Comme en 2013, le nombre prévisionnel de départs à la retraite au niveau de la mission a été sous-estimé. Le volume prévisionnel de départs à la retraite pour 2013 a été fixé à un niveau en hausse par rapport à l’exercice 2013 (4 084 ETP contre 3 873 ETP, soit +5,4 % par rapport à l’exécution 2013). Il s’est révélé sensiblement sous-estimé par rapport à l’exécution 2014, avec, comme en 2013, 13,9 % de départs de plus que prévus (4 652 ETP).
 
 <!-- tableau id=p023-t359 pages=23 -->
-Prévisions de départs à la retraite pour la mission GFPRH
+- **Titre** : Prévisions de départs à la retraite pour la mission GFPRH
 
 | (ETP) › PROG | 2013 › PLF | 2013 › Exécution | 2013 › Exe/PLF | 2014 › PLF | 2014 › Exécution | 2014 › Exe /PLF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -603,9 +601,9 @@ Prévisions de départs à la retraite pour la mission GFPRH
 | 218 | 197 | 199 | \+1,0% | 210 | 211 | \+0,5% |
 | 221 | 16 | 10 | -37,5% | 21 | 17 | -19,0% |
 | TOTAL | 3 873 | 4 419 | \+14,1% | 4 084 | 4 652 | \+13,9% |
-<!-- /tableau -->
 
-Source : secrétariat des ministères économique et financier
+- **Source** : secrétariat des ministères économique et financier
+<!-- /tableau -->
 
 Ce constat d’ensemble masque néanmoins de fortes divergences selon les programmes, avec en particulier une forte sous-évaluation du nombre de départs à la retraite à la DGFIP et à l’inverse, une évaluation initiale trop élevée à la DGDDI.
 
@@ -623,7 +621,7 @@ La Cour ne peut que constater, comme en 2013, le manque d’harmonisation dans l
 Départs à la retraite : prévisions et réalisations
 
 <!-- tableau id=p024-t417 pages=24 -->
-pour les programmes 156 et 302
+- **Titre** : pour les programmes 156 et 302
 
 | Prog. | (en ETP) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,9 +631,9 @@ pour les programmes 156 et 302
 | › | Départs en retraite prévus (PAP) | 616 | 603 | 600 | 600 | 660 | 553 |
 | › 302 | Départs en retraite réalisés | 598 | 605 | 676 | 512 | 492 | 518 |
 |  | Réalisation/prév | -2,9% | 0,3% | 12,7% | -14,8% | -25,5% | -6,3% |
-<!-- /tableau -->
 
-Source : PAP et RAP
+- **Source** : PAP et RAP
+<!-- /tableau -->
 
 #### B - Des dépenses de fonctionnement et d’investissement en réduction
 
@@ -647,7 +645,7 @@ En moyenne, sur l’ensemble de la mission, le taux de consommation hors T2 sur 
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 25 -->
 
 <!-- tableau id=p025-t156 pages=25 -->
-Taux de consommation des crédits de HT2 en 2014
+- **Titre** : Taux de consommation des crédits de HT2 en 2014
 
 | M€ | Tx AE | conso/LFI CP | Tx conso/ AE | disponibles CP |
 | --- | --- | --- | --- | --- |
@@ -658,14 +656,14 @@ Taux de consommation des crédits de HT2 en 2014
 | › 309 | 91,5% | 93,1% | 67,1% | 94,8% |
 | › 148 | 84,6% | 95,3% | 82,5% | 97,7% |
 | Total | 86,5% | 95,7% | 85,6% | 94,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dépenses des titres 3 et 5 poursuivent leur diminution. Seul le programme 302 a dépassé, en CP des titres 3 et 5, le montant initialement alloué en LFI.
 
 <!-- tableau id=p025-t374 pages=25 -->
-Exécution 2014 des titres 3 et 5 (à périmètre constant)
+- **Titre** : Exécution 2014 des titres 3 et 5 (à périmètre constant)
 
 |  | Ex. 2012 | Ex. 2013 | Ex. 2014 |
 | --- | --- | --- | --- |
@@ -673,9 +671,9 @@ Exécution 2014 des titres 3 et 5 (à périmètre constant)
 | Variation |  | -6,4% | -3,4% |
 | CP | 2 498,2 | 2 367,6 | 2 239,0 |
 | Variation |  | -5,2% | -5,4% |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 ###### Un tel niveau de sous-exécution appelle plusieurs observations.
 
@@ -704,7 +702,7 @@ On observe une évolution favorable de la proportion des dépenses du programme 
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
 <!-- tableau id=p027-t156 pages=27 -->
-Répartition de la consommation du P309 par actions
+- **Titre** : Répartition de la consommation du P309 par actions
 
 | Répartition de la consommation du P309 par actions (CP) | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -713,16 +711,16 @@ Répartition de la consommation du P309 par actions
 | › Maintenance préventive | 13% | 17% | 16% |
 | › Maintenance corrective | 14% | 17% | 17% |
 | › Travaux lourds - Mise en conformité et remise en état | 67% | 61% | 61% |
-<!-- /tableau -->
 
-Source : service France Domaine, calculs Cour des comptes
+- **Source** : service France Domaine, calculs Cour des comptes
+<!-- /tableau -->
 
 #### C - Un effet significatif de la régulation de fin de gestion sur le montant des dépenses d’intervention
 
 Les dépenses du titre 6 sont principalement concentrées sur le programme 302, au titre du dispositif de secours financiers et des versements au profit des débitants de tabacs.
 
 <!-- tableau id=p027-t392 pages=27 -->
-Dépenses du titre 6
+- **Titre** : Dépenses du titre 6
 
 | Montants en M€ | Autorisations d'engagement › 2012 | Autorisations d'engagement › 2013 | Autorisations d'engagement › 2014 | Crédits de paiement › 2012 | Crédits de paiement › 2013 | Crédits de paiement › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -733,9 +731,9 @@ Dépenses du titre 6
 | Programme 309 | 3,9 | 0,9 | 0,3 | 4,3 | 1,1 | 0,3 |
 | Programme 148 | 21,4 | 12,8 | 12,4 | 23,7 | 13,5 | 13,2 |
 | Mission | 316,2 | 281,9 | 242,5 | 312,9 | 288,7 | 249,5 |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 Suivant une tendance observée depuis plusieurs années, la consommation de ces crédits est en baisse en 2014, de 14 % en AE et CP alors qu’elle n’était en 2013 que de 11 % en AE et 8 % en CP.
 
@@ -751,16 +749,16 @@ Ce report de dépenses sur 2015 constitue l’effet le plus significatif de la m
 Le financement budgétaire des opérateurs est concentré sur le programme 148, par lequel sont notamment financés les cinq instituts régionaux d’administration (IRA) et l’école nationale d’administration (ENA) au titre de la formation initiale et continue interministérielle13. La dépense exécutée à ce titre en 2014 s’élève à 71,9 M€, en augmentation de 6 % par rapport à 2013. En dépit de cette augmentation, les crédits alloués à ces opérateurs ont diminué de 5,3 % entre 2011 et 2014.
 
 <!-- tableau id=p028-t349 pages=28 -->
-Programme 148 – financement des écoles de formation des fonctionnaires
+- **Titre** : Programme 148 – financement des écoles de formation des fonctionnaires
 
 | (en M€) | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENA | 35,6 | 35,6 | 34,1 | 34,1 | 29,6 | 29,5 | 31,7 | 31,7 |
 | IRA | 40,3 | 40,3 | 39,4 | 39,4 | 38,2 | 38,2 | 40,2 | 40,2 |
 | Total | 75,9 | 75,9 | 73,5 | 73,5 | 67,8 | 67,7 | 71,9 | 71,9 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 Le triennal 2023-2015 a fixé un objectif de réduction des effectifs sous plafond des opérateurs de 0,7 % par an. Il a été dépassé par les IRA dont les effectifs sous plafond ont baissé de 1,2 % en 2014 après 0,78 % en 2013. Les effectifs sous plafond de l’ENA en 2014 ne sont pas disponibles.
 
@@ -778,16 +776,16 @@ Les deux dépenses fiscales rattachées à la mission représentent un enjeu bud
 Coût budgétaire des dépenses fiscales rattachées à la mission (évaluations
 
 <!-- tableau id=p029-t224 pages=29 -->
-provisoires pour 2013 et 2014)
+- **Titre** : provisoires pour 2013 et 2014)
 
 | Dépense fiscale | Objectif | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | DF 160302 Déduction forfaitaire de 3 % déclarée par les médecins conventionnés | Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables | 10 | 12 | 12 | 12 |
 | DF110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | Orienter certains contribuables vers les centres de gestion agréés | 34 | 38 | 44 | 49 |
 | TOTAL |  | 44 | 50 | 56 | 61 |
-<!-- /tableau -->
 
-Source : PLF 2015, fascicules Voies et Moyens II
+- **Source** : PLF 2015, fascicules Voies et Moyens II
+<!-- /tableau -->
 
 L’objectif de la dépense fiscale DF160302 est d’« inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables ». Elle demeure en 2015 la seule rattachée à la mission, alors qu’elle relève plutôt du programme 204 – Prévention, sécurité sanitaire et offre de soins de la mission Santé, qui comprend déjà une déduction forfaitaire au titre du groupe III déclarée par les médecins conventionnés (DF 160301), dont l’objectif est également d’« inciter au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables » et qui s’adresse aux mêmes bénéficiaires.
 
@@ -851,7 +849,7 @@ Au total, les objectifs stratégiques de la mission affichés dans le PAP 2014 s
 Les « restes à payer », c’est-à-dire les autorisations d’engagement n’ayant pas encore donné lieu à paiement, demeurent globalement stables par rapport à l’exercice précédent. Ils sont en baisse depuis 2009 au niveau de la mission (– 19 % entre 2009 et 2014).
 
 <!-- tableau id=p032-t359 pages=32 -->
-Evolution des restes à payer entre 2009 et 2014 (M€)
+- **Titre** : Evolution des restes à payer entre 2009 et 2014 (M€)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -864,14 +862,14 @@ Evolution des restes à payer entre 2009 et 2014 (M€)
 | 309 | 132 | 106 | 114 | 103 | 110 | 99 |
 | TOTAL | 1202 | 1106 | 1056 | 1040 | 967 | 977 |
 | Evolution N/N-1 | -2% | -8% | -5% | -2% | -7% | \+1% |
-<!-- /tableau -->
 
-Source : RAP, secrétariat général
+- **Source** : RAP, secrétariat général
+<!-- /tableau -->
 
 Le montant des autorisations d’engagement affectées non engagées a également diminué de 18% entre 2013 et 2014.
 
 <!-- tableau id=p032-t543 pages=32 -->
-Evolution des AE affectées non engagées entre 2013 et 2014 (M€)
+- **Titre** : Evolution des AE affectées non engagées entre 2013 et 2014 (M€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -884,9 +882,9 @@ Evolution des AE affectées non engagées entre 2013 et 2014 (M€)
 | 309 | 63 | 61 |
 | TOTAL | 116 | 95 |
 | Evolution N/N-1 |  | -18% |
-<!-- /tableau -->
 
-Source : RAP, secrétariat général
+- **Source** : RAP, secrétariat général
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 33 -->

@@ -35,7 +35,6 @@ errata: []
 # PRÊTS À DES ÉTATS ÉTRANGERS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -285,10 +284,8 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t254 pages=17 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -297,10 +294,8 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 | Total |  | 400 000 000 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t403 pages=17 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -314,10 +309,8 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -326,10 +319,8 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 | Total |  | 700 000 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t403 pages=18 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -341,10 +332,8 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- p. 19 -->
 <!-- entete-page: PLF 2010 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 19 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -358,10 +347,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -409,7 +396,7 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 ### INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p023-t460 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,10 +420,8 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p024-t221 pages=24 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -447,10 +432,8 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 <!-- p. 25 -->
 <!-- entete-page: PLF 2010 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 25 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t173 pages=25 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -466,7 +449,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 321 000 000 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 1 074 200 357 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le chiffre des autorisations d’engagement sur années antérieures non couvertes par des crédits de paiement au 31 décembre 2008 correspond à la totalité des protocoles signés, il s’agit d’un majorant de ce qui donnera effectivement lieu à crédits de paiement. Certaines offres de financement ne se concrétiseront pas, soit parce que le contrat commercial aura été remporté par des industriels non français, soit parce que l’État receveur aura choisi d’autres formes de financement (y compris banques de développement). De plus, après mise en vigueur du prêt, certaines opérations pourront être abandonnées ou voir leur format réduit. Par ailleurs, il faut noter que la plupart de ces opérations s’étalent pendant plusieurs années ce qui explique l’importance du volant d’autorisations d’engagement non couverts par des crédits de paiement.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le chiffre des autorisations d’engagement sur années antérieures non couvertes par des crédits de paiement au 31 décembre 2008 correspond à la totalité des protocoles signés, il s’agit d’un majorant de ce qui donnera effectivement lieu à crédits de paiement. Certaines offres de financement ne se concrétiseront pas, soit parce que le contrat commercial aura été remporté par des industriels non français, soit parce que l’État receveur aura choisi d’autres formes de financement (y compris banques de développement). De plus, après mise en vigueur du prêt, certaines opérations pourront être abandonnées ou voir leur format réduit. Par ailleurs, il faut noter que la plupart de ces opérations s’étalent pendant plusieurs années ce qui explique l’importance du volant d’autorisations d’engagement non couverts par des crédits de paiement.
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -474,10 +457,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
-
 <!-- tableau id=p026-t219 pages=26 -->
-ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
+- **Titre** : ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -487,10 +468,8 @@ ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents,
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p026-t353 pages=26 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -562,10 +541,8 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t254 pages=31 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -573,10 +550,8 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 | Total |  | 229 000 000 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t411 pages=31 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -589,10 +564,8 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -600,10 +573,8 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 | Total |  | 1 808 960 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t411 pages=32 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -614,10 +585,8 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 <!-- p. 33 -->
 <!-- entete-page: PLF 2010 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 33 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p033-t237 pages=33 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -631,10 +600,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p034-t236 pages=34 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -694,7 +661,7 @@ Ces pays doivent aujourd’hui mener des politiques de réendettement prudentes,
 ### INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers.
 
 <!-- tableau id=p037-t568 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -714,10 +681,8 @@ Source des données : Rapports publics du Fonds monétaire international et de l
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p038-t221 pages=38 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -728,10 +693,8 @@ Source des données : Rapports publics du Fonds monétaire international et de l
 <!-- p. 39 -->
 <!-- entete-page: PLF 2010 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 39 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t173 pages=39 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -747,7 +710,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Case 3 : Les engagements non couverts au 31/12/2008 correspondent à des opérations pour le Congo et la Guinée, engagées à la fin de l’exercice. Celles-ci ont été soldées en gestion 2009, mais ont créé un décalage en termes de besoin de crédits de paiement, auquel il sera mis fin en 2011.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Case 3 : Les engagements non couverts au 31/12/2008 correspondent à des opérations pour le Congo et la Guinée, engagées à la fin de l’exercice. Celles-ci ont été soldées en gestion 2009, mais ont créé un décalage en termes de besoin de crédits de paiement, auquel il sera mis fin en 2011.
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -755,10 +718,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
-
 <!-- tableau id=p040-t219 pages=40 -->
-ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
+- **Titre** : ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -768,10 +729,8 @@ ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p040-t353 pages=40 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -826,10 +785,8 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p045-t254 pages=45 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -837,10 +794,8 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 | Total |  | 375 000 000 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t403 pages=45 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -853,10 +808,8 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t255 pages=46 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -864,10 +817,8 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 | Total |  | 370 000 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t403 pages=46 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -878,10 +829,8 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 <!-- p. 47 -->
 <!-- entete-page: PLF 2010 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 étrangers 47 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p047-t237 pages=47 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -895,10 +844,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p048-t236 pages=48 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -951,10 +898,8 @@ L’AFD utilise la RCS pour financer une partie de ses activités de prêts conc
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p051-t221 pages=51 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -985,7 +930,7 @@ L’AFD utilise la RCS pour financer une partie de ses activités de prêts conc
 |  |  |  |  |  | (11) = (8) - (9) - (10) |
 |  |  |  |  |  | 391 272 259 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La différence entre le total des engagements sur années antérieures non couverts par des paiements au 31/12/2008 indiqué ci-dessus, soit 577 M€, et la valeur indiquée dans le RAP 2008 (soit 676 M€) est liée au fait que l’Agence française de développement actualise régulièrement ses prévisions de consommation de CP au titre du présent programme, la dernière actualisation étant intervenue après la finalisation du RAP 2008. Cette actualisation tient compte en particulier du profil moyen de décaissement des prêts de l’AFD (qui détermine le rythme d’évolution de ses besoins de CP du programme 853) et du taux d’annulation constaté sur les concours octroyés par l’AFD. La valeur de 577 M€ tient compte, ainsi, des engagements antérieurs à 2008 ayant fait l’objet d’annulations – et qui ne donneront donc pas lieu à une consommation de CP.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La différence entre le total des engagements sur années antérieures non couverts par des paiements au 31/12/2008 indiqué ci-dessus, soit 577 M€, et la valeur indiquée dans le RAP 2008 (soit 676 M€) est liée au fait que l’Agence française de développement actualise régulièrement ses prévisions de consommation de CP au titre du présent programme, la dernière actualisation étant intervenue après la finalisation du RAP 2008. Cette actualisation tient compte en particulier du profil moyen de décaissement des prêts de l’AFD (qui détermine le rythme d’évolution de ses besoins de CP du programme 853) et du taux d’annulation constaté sur les concours octroyés par l’AFD. La valeur de 577 M€ tient compte, ainsi, des engagements antérieurs à 2008 ayant fait l’objet d’annulations – et qui ne donneront donc pas lieu à une consommation de CP.
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -993,10 +938,8 @@ L’AFD utilise la RCS pour financer une partie de ses activités de prêts conc
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
-
 <!-- tableau id=p053-t219 pages=53 -->
-ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
+- **Titre** : ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1006,10 +949,8 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p053-t353 pages=53 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

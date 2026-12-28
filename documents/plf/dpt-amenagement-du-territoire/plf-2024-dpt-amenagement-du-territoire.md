@@ -397,7 +397,9 @@ P159 Expertise, information géographique et météorologie
 
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p019-t210 pages=19-21 unite="(en millions d'euros)" -->
+<!-- tableau id=p019-t210 pages=19-21 -->
+- **Unité** : (en millions d'euros)
+
 | Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 110249 | Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux Bénéficiaires 2022 : 3767 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2008 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 tervicies | 39 | 40 | 41 |
@@ -448,7 +450,7 @@ P159 Expertise, information géographique et météorologie
 #### Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p024-t352 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -493,7 +495,7 @@ Entre mi-2021 et mi-2022, le nombre total d’entreprises créées est en baisse
 #### Contribuer à l’information publique relative à l’environnement et au développement durable
 
 <!-- tableau id=p025-t498 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -534,7 +536,7 @@ Le site notre-environnement a été conçu à partir d’une analyse des attente
 #### Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.)
 
 <!-- tableau id=p026-t367 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -592,7 +594,7 @@ Afin de garantir la pleine efficience de ces fonds de revitalisation, l’État 
 #### Mesure de l'effort en faveur des territoires prioritaires (% des crédits)
 
 <!-- tableau id=p030-t623 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -637,7 +639,7 @@ Comme indiqué dans le RAP 2022, la mesure de cet indicateur pour l’année 202
 #### Réduction du temps d'accès des usagers à une maison "France Services" et amélioration du service rendu
 
 <!-- tableau id=p031-t537 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -683,7 +685,7 @@ Ainsi, le deuxième sous-indicateur relatif à l’offre de services permet de m
 #### Proportion des crédits déconcentrés de l'agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p032-t678 pages=32 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -710,7 +712,7 @@ Pour l’ensemble des sous-indicateurs, il est prévu une stabilité (ou une lé
 #### Taux de couverture de la planification urbaine intercommunale
 
 <!-- tableau id=p033-t330 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -789,7 +791,7 @@ Fin 2022, la France comptait 387 PLUi opposables auxquels viennent s’ajouter 4
 #### Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p035-t475 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -834,7 +836,7 @@ Les nouvelles cibles tiennent compte des résultats de 2022 et l’objectif est 
 #### Intérêt socio-économique des opérations
 
 <!-- tableau id=p036-t524 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -896,7 +898,7 @@ Les opérations routières ayant le plus grand intérêt socio-économique avec 
 #### Pourcentage de projets financés par les dotations d'investissement bénéficiant d'un taux de subvention optimisé
 
 <!-- tableau id=p037-t685 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,7 +930,7 @@ En 2024, l’indicateur est étendu à la DSIL, la DPV et la DSID, avec une cibl
 #### PROGRAMME P112 – Impulsion et coordination de la politique d'aménagement du territoire
 
 <!-- tableau id=p040-t209 pages=40 -->
-Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1050,7 +1052,7 @@ Par ailleurs, l’ANCT, opérateur placé sous la tutelle du ministère de la co
 #### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p044-t353 pages=44 -->
-Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1154,7 +1156,7 @@ Les préfets, représentants de l’État, sont également les délégués terri
 #### PROGRAMME P162 – Interventions territoriales de l'État
 
 <!-- tableau id=p047-t378 pages=47 -->
-Mission : Cohésion des territoires Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1217,7 +1219,7 @@ Localement, le secrétariat général pour les affaires régionales (SGAR) est c
 #### PROGRAMME P135 – Urbanisme, territoires et amélioration de l'habitat
 
 <!-- tableau id=p049-t210 pages=49 -->
-Mission : Cohésion des territoires Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1318,7 +1320,7 @@ Il est à noter que le fonds friches peut dorénavant financer la renaturation t
 #### PROGRAMME P119 – Concours financiers aux collectivités territoriales et à leurs groupements
 
 <!-- tableau id=p053-t422 pages=53 -->
-Mission : Relations avec les collectivités territoriales Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Relations avec les collectivités territoriales Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1388,7 +1390,7 @@ Les dossiers présentés au titre de la seconde fraction de la DGD bibliothèque
 #### PROGRAMME P138 – Emploi outre-mer
 
 <!-- tableau id=p056-t559 pages=56 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1486,7 +1488,7 @@ Depuis le 1er janvier 2018, conformément aux termes de l’article 71 de la loi
 #### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p059-t383 pages=59 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1571,7 +1573,7 @@ Deux dispositifs ont été financés au travers des transferts de crédits depui
 #### PROGRAMME P149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
 <!-- tableau id=p062-t190 pages=62 -->
-Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Philippe Duclaud, Directeur général de la performance économique et environnementale des entreprises
+- **Titre** : Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Philippe Duclaud, Directeur général de la performance économique et environnementale des entreprises
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1645,7 +1647,7 @@ Ces actions sont également mises en œuvre par les principaux opérateurs du MA
 #### PROGRAMME P203 – Infrastructures et services de transports
 
 <!-- tableau id=p064-t190 pages=64 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Thierry COQUIL, Directeur général des infrastructures, des transports et des mobilités
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Thierry COQUIL, Directeur général des infrastructures, des transports et des mobilités
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1687,7 +1689,7 @@ Le programme 203 contribue à la politique d’aménagement du territoire pour l
 #### PROGRAMME P113 – Paysages, eau et biodiversité
 
 <!-- tableau id=p065-t522 pages=65 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1864,7 +1866,7 @@ Les agences sont aussi solidaires avec les territoires ultramarins, par une cont
 #### PROGRAMME P181 – Prévention des risques
 
 <!-- tableau id=p072-t249 pages=72 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1939,7 +1941,7 @@ Le suivi de ces thématiques est dévolu à la délégation au développement du
 #### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p075-t210 pages=75 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1979,7 +1981,7 @@ Cette enveloppe a été modifiée à la suite de la clôture anticipée fin 2018
 Étant donné les ouvertures budgétaires depuis 2015, le taux d’exécution du CPER 2015-2020 en autorisations d’engagement fin 2020, à son terme, est de 90 % (avec 834,66 M€ d’AE mises en place sur le P150), ce qui constitue un effort exemplaire. Le taux de couverture fin 2022 en crédits de paiement des AE ouvertes depuis 2015 sur le programme 150 est de 75 % (628,92 M€ de CP mis en place entre 2015 et 2022).
 
 <!-- tableau id=p076-t399 pages=76 -->
-Le tableau ci-dessous présente les crédits mobilisés de 2015 à 2022 au titre de l’exécution des CPER 2015-2020 :
+- **Titre** : Le tableau ci-dessous présente les crédits mobilisés de 2015 à 2022 au titre de l’exécution des CPER 2015-2020 :
 
 | Crédits mis en place en M€ | P150 › AE | P150 › CP |
 | --- | --- | --- |
@@ -2053,7 +2055,7 @@ La maîtrise d’ouvrage des opérations CPER est assurée de droit par l’Éta
 #### PROGRAMME P231 – Vie étudiante
 
 <!-- tableau id=p078-t706 pages=78 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l'enseignement supérieur et de l'insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l'enseignement supérieur et de l'insertion professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2148,7 +2150,7 @@ Enfin, le MESR finance la fédération nationale des agences d’urbanisme (FNAU
 #### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p082-t210 pages=82 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2212,7 +2214,7 @@ Les projets sont notamment mis en œuvre par des opérateurs publics comme le CN
 #### PROGRAMME P192 – Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- tableau id=p083-t648 pages=83 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2255,7 +2257,7 @@ S’agissant des Pôles de compétitivité, les crédits dédiés à leur pilota
 #### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
 <!-- tableau id=p085-t190 pages=85 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2308,7 +2310,7 @@ Pour la mise en œuvre de ces actions, le programme 142 « Enseignement supéri
 #### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p086-t634 pages=86 -->
-Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2379,7 +2381,7 @@ Les directions (régionales) de l’alimentation, de l’agriculture et de la fo
 #### PROGRAMME P214 – Soutien de la politique de l'éducation nationale
 
 <!-- tableau id=p089-t547 pages=89 -->
-Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2513,7 +2515,7 @@ Le montant total de 2 899 761 € a été versé sous forme de subventions do
 #### PROGRAMME P131 – Création
 
 <!-- tableau id=p093-t190 pages=93 -->
-Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
+- **Titre** : Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2571,7 +2573,7 @@ Les services participant à la mise en œuvre du programme sont :
 #### PROGRAMME P175 – Patrimoines
 
 <!-- tableau id=p095-t274 pages=95 -->
-Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
+- **Titre** : Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2658,7 +2660,7 @@ Plusieurs services et opérateurs contribuent à l’aménagement du territoire�
 #### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p098-t190 pages=98 -->
-Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
+- **Titre** : Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2835,7 +2837,7 @@ L’ensemble des services du ministère de la Culture est donc impliqué dans la
 #### PROGRAMME P219 – Sport
 
 <!-- tableau id=p103-t630 pages=103 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2926,7 +2928,7 @@ Un travail de mise en cohérence des PST issus de ces nouvelles instances de gou
 #### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p106-t332 pages=106 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2969,7 +2971,7 @@ Elle veille à coordonner l’action des services du ministère des Armées pour
 #### PROGRAMME P134 – Développement des entreprises et régulations
 
 <!-- tableau id=p107-t644 pages=107 -->
-Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
+- **Titre** : Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3016,7 +3018,7 @@ Dans ce contexte rénové, la Région devient l’interlocuteur principal du pô
 #### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- tableau id=p109-t190 pages=109 -->
-Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3194,7 +3196,7 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 #### PROGRAMME P343 – Plan France Très haut débit
 
 <!-- tableau id=p114-t291 pages=114 -->
-Mission : Économie Responsable du programme : Thomas COURBE, Directeur général des entreprises
+- **Titre** : Mission : Économie Responsable du programme : Thomas COURBE, Directeur général des entreprises
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3605,7 +3607,7 @@ Ainsi,  254 chefs de projet sont cofinancés par l’Anah.
 <!-- entete-page: PLF 2024 Aménagement du territoire Annexes DPT 131 -->
 
 <!-- tableau id=p131-t174 pages=131 -->
-Annexe 1 : répartition régionale des subventions Anah sur le programme ACV au 31 décembre 2022 depuis le lancement du programme en avril 2018
+- **Titre** : Annexe 1 : répartition régionale des subventions Anah sur le programme ACV au 31 décembre 2022 depuis le lancement du programme en avril 2018
 
 |  | Logements subventionnés | Subventions aides classiques | Nombre de dossiers engagés MPR | Subventions engagées MPR | TOTAL des subventions |
 | --- | --- | --- | --- | --- | --- |
@@ -3627,7 +3629,7 @@ Annexe 1 : répartition régionale des subventions Anah sur le programme ACV au
 <!-- /tableau -->
 
 <!-- tableau id=p131-t479 pages=131 -->
-Annexe 2 : répartition régionale des subventions Anah sur le programme PVD au 31 décembre 2022 depuis le lancement du programme en octobre 2020*
+- **Titre** : Annexe 2 : répartition régionale des subventions Anah sur le programme PVD au 31 décembre 2022 depuis le lancement du programme en octobre 2020*
 
 |  | Logements subventionnés | Subventions aides classiques | Nombre de dossiers engagés MPR | Subventions engagées MPR | TOTAL des subventions |
 | --- | --- | --- | --- | --- | --- |
@@ -3807,7 +3809,7 @@ En 2022, le Cerema a programmé une activité de 17.8 M€ de dotation sur les 
 ##### En 2022, l’ensemble de ces travaux, pour une programmation de dotation de 17.8 M€, se ventile en 9,9 M€ de programmation nationale et 7,9 M€ de programmation régionale, avec la répartition suivante :
 
 <!-- tableau id=p137-t248 pages=137 -->
-En k€
+- **Titre** : En k€
 
 |  |  |
 | --- | --- |
@@ -3999,7 +4001,7 @@ Opérateur
 d’exécution
 
 <!-- tableau id=p141-t405 pages=141 -->
-2015-2022 pour le volet mobilité
+- **Titre** : 2015-2022 pour le volet mobilité
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4178,7 +4180,7 @@ En France, environ 27 milliards d’euros sont alloués pour la période 2014-20
 <!-- entete-page: 148 Aménagement du territoire DPT Annexes PLF 2024 -->
 
 <!-- tableau id=p148-t186 pages=148-150 -->
-PROGRAMMATION ET CERTIFICATION PAR RÉGION FEDER, FSE ET IEJ AU 28 AVRIL 2023
+- **Titre** : PROGRAMMATION ET CERTIFICATION PAR RÉGION FEDER, FSE ET IEJ AU 28 AVRIL 2023
 
 | Région | Programme | Fonds | Maquette UE 2014-2020 | Montant payé par la Commission | % de la maquette payé | Montant UE restant à payer |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4297,7 +4299,7 @@ PROGRAMMATION ET CERTIFICATION PAR RÉGION FEDER, FSE ET IEJ AU 28 AVRIL 2023
 <!-- entete-page: 150 Aménagement du territoire DPT Annexes PLF 2024 -->
 
 <!-- tableau id=p150-t425 pages=150-151 -->
-ENGAGEMENT ET PAIEMENT PAR RÉGION FEADER AU 30 JUIN 2022*
+- **Titre** : ENGAGEMENT ET PAIEMENT PAR RÉGION FEADER AU 30 JUIN 2022*
 
 | Région | Programme de développement rural | Maquette FEADER | % de maquette engagé | % de maquette payé |
 | --- | --- | --- | --- | --- |
@@ -4357,7 +4359,7 @@ L’accord de partenariat entre la Commission européenne et la France a été a
 Cet accord de partenariat inclut également le FEAMPA qui représente 567 millions d’euros de soutien européen au titre de la politique des affaires maritimes et de la pêche.
 
 <!-- tableau id=p152-t393 pages=152 -->
-RÉPARTITION DES CRÉDITS PAR PROGRAMME (ACCORD DE PARTENARIAT 2021-2027)
+- **Titre** : RÉPARTITION DES CRÉDITS PAR PROGRAMME (ACCORD DE PARTENARIAT 2021-2027)
 
 | Programme | Contribution de l’UE | Contribution nationale |
 | --- | --- | --- |
@@ -4384,8 +4386,8 @@ RÉPARTITION DES CRÉDITS PAR PROGRAMME (ACCORD DE PARTENARIAT 2021-2027)
 | FSE+ National Emploi - Inclusion - Jeunesse -Compétences | 4 007 233 748 | 2 925 677 516 |
 | FTJ National Emploi - compétences | 308 985 780 | 145664724 |
 |  | 16 775 047 468 | 12 381 963 570 |
-<!-- /tableau -->
 
-Sources : Accord de partenariat du 8 août 2014
+- **Source** : Accord de partenariat du 8 août 2014
+<!-- /tableau -->
 
 [^1]: [1] Coopération territoriale européenne.

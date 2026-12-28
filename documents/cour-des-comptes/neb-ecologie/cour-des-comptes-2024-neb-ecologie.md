@@ -345,10 +345,8 @@ En 2024, le programme 355 – Charge de la dette de SNCF Réseau reprise par l�
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 1 : évolution des crédits initiaux à périmètre courant/constant entre 2023 et 2024 (en M€)
-
 <!-- tableau id=p016-t150 pages=16 -->
-Tableau n° 1 :  évolution des crédits initiaux à périmètre courant/constant entre 2023 et 2024 (en M€)
+- **Titre** : Tableau n° 1 :  évolution des crédits initiaux à périmètre courant/constant entre 2023 et 2024 (en M€)
 
 | (en M€) | Autorisations d’engagements › LFI 2023 | Autorisations d’engagements › LFI 2024 | Autorisations d’engagements › Evol périmètre courant/con stant | Crédits de paiement › LFI 2023 | Crédits de paiement › LFI 2024 | Crédits de paiement › Evol périmètre courant/con stant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -369,9 +367,9 @@ Tableau n° 1 :  évolution des crédits initiaux à périmètre courant/constan
 | Total Mission | 38 974,65 | 24 103,11 | -38,16% | 37 490,08 | 21 618,03 | -42,34 % |
 | dont HT2 | 36 162,77 | 21 214,98 | -41,33% | 34 678,20 | 18 729,89 | -45,99 % |
 | dont T2 | 2 811,88 | 2 888,14 | 2,71% | 2 811,88 | 2 888,14 | 2,71 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le programme 345 et les éléments de crédits de titre 2 et d’emplois des programmes 181 et 217 ont reçu un avis favorable du contrôleur budgétaire et comptable ministériel (CBCM), reflet d’une programmation jugée soutenable.
 
@@ -438,10 +436,8 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 
 montant total des mises en réserve s’est élevé à 5,3 % en AE et en CP. Comme en 2023, ces taux de mise en réserve sont très supérieurs aux taux appliqués de 2018 à 2022.
 
-###### Tableau n° 2 : montant et taux de mise en réserve initiale par rapport aux crédits de LFI (2017-2024)
-
 <!-- tableau id=p019-t187 pages=19 -->
-Tableau n° 2 :  montant et taux de mise en réserve initiale par rapport aux crédits de LFI (2017-2024)
+- **Titre** : Tableau n° 2 :  montant et taux de mise en réserve initiale par rapport aux crédits de LFI (2017-2024)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -454,9 +450,9 @@ Tableau n° 2 :  montant et taux de mise en réserve initiale par rapport aux cr
 | 2019 en % | 2,9 % | 2,8 % | 0,5 % |
 | 2018 en % | 2,7 % | 2,7 % | 0,5 % |
 | 2017 en % | 11,1 % | 11,1 % | 0,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Au cours de l’exercice 2024, la constitution de la mise en réserve s’est effectuée en plusieurs temps :
 
@@ -515,10 +511,8 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 
 La mission EDMD a fait l’objet d’annulations de crédits massives dès le début de l’exercice 2024. Le décret du 21 février 2024 a en effet annulé 2,1 Md€ d’AE et 2,2 Md€ de CP, ciblant principalement le programme 174 (0,95 Md€ d’AE et 1,30 Md€ de CP) et les programmes 203 et 380 dans une moindre mesure.
 
-###### Tableau n° 3 : annulations de crédits par le décret du 21 février 2024
-
 <!-- tableau id=p021-t261 pages=21 -->
-Tableau n° 3 : annulations de crédits par le décret du 21 février 2024
+- **Titre** : Tableau n° 3 : annulations de crédits par le décret du 21 février 2024
 
 |  | Annulation (en M€) › AE | Annulation (en M€) › CP | AE | Taux d'annulation/LFI › (en %) › AE | Taux d'annulation/LFI › (en %) › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -532,9 +526,9 @@ Tableau n° 3 : annulations de crédits par le décret du 21 février 2024
 | P345 | -196,50 | 0,00 |  | -3,55% | 0,00% |
 | P380 | -500,00 | -430,00 |  | -20,01% | -38,26% |
 | Total | -2 138,5 | -2 221,7 |  | -8,87% | -10,28% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En fin d’exercice, la loi du 6 décembre 2024 de fin de gestion pour 2024 a entraîné des annulations nettes de crédits. Six des neuf programmes de la mission sont concernés, pour un total de 0,95 Md€ en AE et 0,34 Md€ en CP. Les programmes 345 et 380 concentrent la majorité des crédits annulés en AE :
 
@@ -549,10 +543,8 @@ Les autres annulations de crédits s’expliquent par différents ajustements6 :
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 4 : annulations et ouvertures par programme en loi de finances de fin de gestion pour 2024 (LFG)
-
 <!-- tableau id=p022-t149 pages=22 -->
-Tableau n° 4 :  annulations et ouvertures par programme en loi de finances de fin de gestion pour 2024 (LFG)
+- **Titre** : Tableau n° 4 :  annulations et ouvertures par programme en loi de finances de fin de gestion pour 2024 (LFG)
 
 | En M€ et en % | Annulation ou ouverture LFFG votée (en M€) › AE | Annulation ou ouverture LFFG votée (en M€) › CP | Taux d'annulation ou d'ouverture/LFI (en %) › AE | Taux d'annulation ou d'ouverture/LFI (en %) › CP |
 | --- | --- | --- | --- | --- |
@@ -566,9 +558,9 @@ Tableau n° 4 :  annulations et ouvertures par programme en loi de finances de f
 | P345 | -470,37 | 0,00 | -8,49% | 0,00% |
 | P380 | -400,00 | -65,00 | -16,01% | -5,78% |
 | Total | -897,0 | -86,8 | -3,72% | -0,40% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La loi de fin de gestion pour 2024 a par ailleurs ouvert des crédits sur la mission EDMD pour un montant total de 50,16 M€ en AE et 251,42 M€ en CP (cf. Tableau n° 4 :), principalement concentrés sur le programme 203. Ils traduisent un rééquilibrage de la répartition de l’annulation conduite en février entre la dotation du programme et le budget de l’AFIT France.
 
@@ -792,10 +784,8 @@ Source : Cour des comptes, d’après Chorus
 
 Les dépenses d’intervention en CP sont surtout allouées aux entreprises (72 %), suivies par les transferts aux ménages (19 %) et aux collectivités dans une moindre mesure.
 
-###### Tableau n° 5 : répartition des dépenses d’intervention 2024 de la mission par catégorie
-
 <!-- tableau id=p026-t426 pages=26 -->
-Tableau n° 5 :  répartition des dépenses d’intervention 2024 de la mission par catégorie
+- **Titre** : Tableau n° 5 :  répartition des dépenses d’intervention 2024 de la mission par catégorie
 
 |  | AE › En M€ | AE › En % | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- |
@@ -810,9 +800,9 @@ Tableau n° 5 :  répartition des dépenses d’intervention 2024 de la mission 
 | Dont P. 203 | 809,70 | 4 % | 281,02 | 2 % |
 | Transferts aux autres collectivités | 697,16 | 4 % | 645,81 | 4 % |
 | Total | 19 142,43 | 100 % | 17 187,76 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus. *Cette catégorie recouvre des transferts qui peuvent in fine bénéficier aux ménages, comme c’est le cas des mesures de protection des consommateurs portées par le P. 345.
+- **Source** : Cour des comptes, d’après Chorus. *Cette catégorie recouvre des transferts qui peuvent in fine bénéficier aux ménages, comme c’est le cas des mesures de protection des consommateurs portées par le P. 345.
+<!-- /tableau -->
 
 En 2024, les dépenses d’intervention destinées aux entreprises s’élèvent à 12,3 Md€ en CP et sont principalement portées par les programmes 203 (6,2 Md€) et 345 (5,7 Md€). En raison de la suppression des boucliers individuels gaz et électricité sur le programme 345 fin janvier 2024 et à la baisse du prix de l’énergie, celles-ci baissent drastiquement, passant de 20,2 Md€ en 2023 à 5,7 Md€ en 2024. En conséquence, la part relative des dépenses
 
@@ -834,18 +824,16 @@ Enfin, le montant des transferts aux autres collectivités, qui s’élève à 6
 
 Le titre 2 représente 11,9 % des CP consommés de la mission et augmente de 2,7 % par rapport à 2023. Les dépenses de personnel sont portées par deux des neuf programmes de la mission : le programme support 217 – Conduite et pilotage des politiques de l’écologie du développement et de la mobilité durables et, dans une moindre mesure, le programme 181 – Prévention des risques, uniquement pour les emplois de l’Autorité de sûreté nucléaire (ASN).
 
-###### Tableau n° 6 : évolution 2021-2024 des crédits de personnel et des emplois de la mission
-
 <!-- tableau id=p027-t563 pages=27 -->
-Tableau n° 6 :  évolution 2021-2024 des crédits de personnel et des emplois de la mission
+- **Titre** : Tableau n° 6 :  évolution 2021-2024 des crédits de personnel et des emplois de la mission
 
 |  | Exéc. 2021 | Exéc. 2022 | Exéc. 2023 | LFI – LFG 2024 | Exéc. 2024 | % évol. 2023-2024 | % réal. LFI-LFG |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 en M€ | 2 688,90 | 2 802,52 | 2 802,01 | 2 896,91 | 2 876,78 | 2,67 % | 99,31 % |
 | Emplois (en ETPT) | 36 289 | 35 332 | 35 162 | 35 401 | 35 092 | -0,22 % | 99,13 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données ministère. Le montant de T2 tient compte des mouvements de fongibilité asymétrique en 2022 Note : Les emplois indiqués en LFI-LFG comprennent les transferts.
+- **Source** : Cour des comptes d’après Chorus et données ministère. Le montant de T2 tient compte des mouvements de fongibilité asymétrique en 2022 Note : Les emplois indiqués en LFI-LFG comprennent les transferts.
+<!-- /tableau -->
 
 Le plafond d’emplois de la mission s’établit à 35 640 ETPT, auquel sont retranchés des transferts en gestion à hauteur de 59,4 ETPT, soit un plafond en gestion de 35 400,6 ETPT. Il a été exécuté à hauteur de 35 092 ETPT, soit 99,1 %, niveau équivalent à celui de 2023 et 2022, mais plus faible qu’en 2021 (99,6 %).
 
@@ -903,10 +891,8 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 
 29
 
-###### Tableau n° 7 : évolution du plafond d’emplois entre 2018 et 2024
-
 <!-- tableau id=p029-t134 pages=29 -->
-Tableau n° 7 :  évolution du plafond d’emplois entre 2018 et 2024
+- **Titre** : Tableau n° 7 :  évolution du plafond d’emplois entre 2018 et 2024
 
 | en ETPT | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 2023/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -914,16 +900,14 @@ Tableau n° 7 :  évolution du plafond d’emplois entre 2018 et 2024
 | Transferts prévus en gestion | 242 | 30 | 1 146 | 235 | 32 | -21 | -59 | -38 |
 | Exécution du plafond d'emplois | 40 250 | 38 865 | 38 350 | 36 289 | 35 332 | 35 162 | 35 092 | -71 |
 | Écart entre plafond et exécution | -320 | -538 | -151 | -149 | -349 | -216 | -309 | -53 |
-<!-- /tableau -->
 
-Source : ministère Note : Les plafonds d’emplois résultent de la LFI 2024, des LFR/LFG 2018 à 2023.
+- **Source** : ministère Note : Les plafonds d’emplois résultent de la LFI 2024, des LFR/LFG 2018 à 2023.
+<!-- /tableau -->
 
 L’écart entre le plafond d’emplois et son exécution est de - 309 ETPT, soit un taux de vacance sous plafond de - 0,88 %, dont - 280 ETPT (- 1,63 % de taux de vacance sous plafond) au titre du programme 217. Ce niveau, supérieur à celui connu en 2023, reste cependant inférieur à celui de 2022.
 
-###### Tableau n° 8 : évolution du schéma d’emplois entre 2018 et 2024
-
 <!-- tableau id=p029-t397 pages=29 -->
-Tableau n° 8 :  évolution du schéma d’emplois entre 2018 et 2024
+- **Titre** : Tableau n° 8 :  évolution du schéma d’emplois entre 2018 et 2024
 
 | Schéma d'emploi en ETP | Exécution 2018 | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 | Exécution 2023 | DPGECP 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,9 +915,9 @@ Tableau n° 8 :  évolution du schéma d’emplois entre 2018 et 2024
 | dont sorties pour retraite | 1 524 | 1 417 | 1 328 | 1387 | 1 284 | 1 242 | 1 198 | 1 049 |
 | Entrées | 2 437 | 2 377 | 2 339 | 2740 | 3 208 | 3 546 | 3 658 | 3 579 |
 | Variation des ETP (entrées moins sorties totales) | -801 | -811 | -775 | -744 | -307 | 65 | 319 | 122 |
-<!-- /tableau -->
 
-Source : ministère Note : DPGECP : document prévisionnel de gestion des crédits et des emplois
+- **Source** : ministère Note : DPGECP : document prévisionnel de gestion des crédits et des emplois
+<!-- /tableau -->
 
 Le schéma d’emplois a, pour sa part, évolué en cours de gestion 2024 : de + 10 ETP en LFI au bénéfice de l’ASN et + 307 ETP pour le programme 217. En programmation initiale, 2 ETP ont été ajoutés au programme 217 en raison du report de la sur-exécution de 2023 limitée à + 2 ETP (au lieu de + 5) en catégorie A pour tenir compte de 3 emplois gagés au profit de l’Ademe. Ce schéma d’emplois positif poursuit le changement de tendance au sein du pôle ministériel observé en 2023. En exécution, le schéma d’emplois est respecté, à 122 ETP, soit une sous-exécution de 197 ETP, bien en deçà de celle enregistrée sur les précédents exercices (sous-exécution de 5 ETP en 2023, sur-exécution de 103 ETP en 2022 et de 24 ETP en 2021). Les flux entrants et sortants sont supérieurs aux niveaux anticipés.
 
@@ -948,10 +932,8 @@ Un des enjeux de l’année était de maîtriser le repyramidage en exécution a
 
 Le repyramidage est supérieur de 133 agents de catégories A à celui prévu en début de gestion, confirmant l’inflexion entamée en 2022.
 
-###### Tableau n° 9 : réalisation du schéma d’emploi par catégorie d’emplois en 2024 (en ETP)
-
 <!-- tableau id=p030-t474 pages=30 -->
-Tableau n° 9 :  réalisation du schéma d’emploi par catégorie d’emplois en 2024 (en ETP)
+- **Titre** : Tableau n° 9 :  réalisation du schéma d’emploi par catégorie d’emplois en 2024 (en ETP)
 
 | Catégories | Schéma d’emploi initial | Schéma d’emploi début gestion | Exécution du schéma | Différence schéma exécuté/ schéma amendé |
 | --- | --- | --- | --- | --- |
@@ -959,9 +941,9 @@ Tableau n° 9 :  réalisation du schéma d’emploi par catégorie d’emplois e
 | B | 83 | 83 | -75 | -158 |
 | C | 0 | 0 | -172 | -172 |
 | Total | 317 | 319 | 122 | -197 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère
+- **Source** : Cour des comptes, d’après ministère
+<!-- /tableau -->
 
 Sur moyenne période (2018-2024), le repyramidage devient visible, en raison des forts repyramidages de 2023 et 2024 par rapport aux années précédentes.  Le repyramidage en A initié en 2022 se poursuit en 2024. La sous-exécution de 197 ETP se décompose comme suit : écart de - 117 ETP au niveau des flux sortants (départs en retraite et autres sorties) et écart de - 80 ETP au niveau des flux entrants (concours, mobilités interministérielles, recrutements externes et autres entrées)10.
 
@@ -973,19 +955,17 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 
 31
 
-###### Tableau n° 10 : écart entre schéma d’emplois initial et exécuté par catégorie d’emplois en ETP (2018-2024)
-
 <!-- tableau id=p031-t147 pages=31 -->
-Tableau n° 10 :  écart entre schéma d’emplois initial et exécuté par catégorie d’emplois en ETP (2018-2024)
+- **Titre** : Tableau n° 10 :  écart entre schéma d’emplois initial et exécuté par catégorie d’emplois en ETP (2018-2024)
 
 | Catégories | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Total 2018-2024 | Total 2022-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | - 144 | 29 | - 117 | - 72 | 22 | 197 | 135 | 50 | 354 |
 | B | 71 | -59 | - 14 | - 44 | - 51 | 19 | -158 | -236 | -190 |
 | C | 118 | 25 | 118 | 151 | - 54 | - 209 | -172 | -23 | -435 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère
+- **Source** : Cour des comptes, d’après ministère
+<!-- /tableau -->
 
 Le transfert de la liquidation de la taxe d’aménagement aux services de la direction générale des finances publiques (DGFIP) s’est poursuivi en 2024. Sur les 376 ETPT à transférer, seuls 87,4 ETPT ont été effectivement transférés, les autres souhaitant rester au ministère.
 
@@ -1049,10 +1029,8 @@ Comme les années précédentes, le programme 203 – Infrastructures et service
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 11 : montant total des charges à payer (CAP) 2021-2024 (en M€)
-
 <!-- tableau id=p034-t136 pages=34 -->
-Tableau n° 11 :  montant total des charges à payer (CAP) 2021-2024 (en M€)
+- **Titre** : Tableau n° 11 :  montant total des charges à payer (CAP) 2021-2024 (en M€)
 
 | En M€ | 2021 | 2022 | 2023 | 2024 | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1066,18 +1044,16 @@ Tableau n° 11 :  montant total des charges à payer (CAP) 2021-2024 (en M€)
 | P 345 | 0,0 | 0,0 | 0,0 | 0,0 | - |
 | P380 | 0,0 |  | 10,1 | 11,0 | 9% |
 | Total | 115,7 | 127,8 | 108,1 | 134,3 | 24% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère. * montants provisoires hors CAP manuelles Note : sur le P. 174, les charges à payer automatiques sont en légère décrue en raison de l’absence de service fait en fin de gestion sur les factures relatives aux frais de gestion du chèque énergie ; sur le P. 181, la baisse du montant des CAP traduit une meilleure anticipation des dates de fin de gestion par les acteurs de la dépense et les fournisseurs ; sur le P. 205, un examen du montant des CAP est en cours, car un montant de 1,3 M€ figure dans la liste des CAP alors que selon le ministère le paiement a déjà été effectué ; sur le P. 217, l’évolution à la hausse de ces CAP est notamment la conséquence d’une certification erronée d’un service fait de 5,0 M€ sur l’ENPC, en cours de régularisation, les CAP devraient in fine s’élever à 5,2 M€.
+- **Source** : Cour des comptes, d’après ministère. * montants provisoires hors CAP manuelles Note : sur le P. 174, les charges à payer automatiques sont en légère décrue en raison de l’absence de service fait en fin de gestion sur les factures relatives aux frais de gestion du chèque énergie ; sur le P. 181, la baisse du montant des CAP traduit une meilleure anticipation des dates de fin de gestion par les acteurs de la dépense et les fournisseurs ; sur le P. 205, un examen du montant des CAP est en cours, car un montant de 1,3 M€ figure dans la liste des CAP alors que selon le ministère le paiement a déjà été effectué ; sur le P. 217, l’évolution à la hausse de ces CAP est notamment la conséquence d’une certification erronée d’un service fait de 5,0 M€ sur l’ENPC, en cours de régularisation, les CAP devraient in fine s’élever à 5,2 M€.
+<!-- /tableau -->
 
 ###### 2 - Des restes à payer toujours élevés
 
 Fin 2024, les restes à payer (RAP) sont estimés à 13,93 Md€, contre 12,26 Md€ fin 2023 (11,19 Md€ fin 2022). Les restes à payer de la mission sont en hausse de 1,7 Md€, ils demeurent élevés, et supérieurs à leur niveau de 2021 (7,12 Md€).
 
-###### Tableau n° 12 : évolution du montant des restes à payer (en M€)
-
 <!-- tableau id=p034-t491 pages=34 -->
-Tableau n° 12 :  évolution du montant des restes à payer (en M€)
+- **Titre** : Tableau n° 12 :  évolution du montant des restes à payer (en M€)
 
 | En M€ | 2023 | 2024 | Evol. 2023-2024 en % | % de la mission | % de la LFI HT2 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1092,9 +1068,9 @@ Tableau n° 12 :  évolution du montant des restes à payer (en M€)
 | P355 | - | - | - | 0% | 0% |
 | P380 | 1 697,8 | 2 718,4 | 60% | 20% | 242% |
 | Total | 12 256,4 | 13 928,0 | 14% | 100% | 74% |
-<!-- /tableau -->
 
-Source : RAP 2023 pour les restes-à-payer à fin 2023 et RAP 2024 2025 pour l'estimation des restes-à-payer à fin 2024 ; Ministère
+- **Source** : RAP 2023 pour les restes-à-payer à fin 2023 et RAP 2024 2025 pour l'estimation des restes-à-payer à fin 2024 ; Ministère
+<!-- /tableau -->
 
 Les restes à payer du programme 203 sont en légère hausse par rapport à 2023. Comme les années précédentes, ils représentent plus de la moitié des restes à payer de la mission et excèdent le montant des CP ouverts en LFI. Ils correspondent essentiellement aux fonds de concours et, en premier lieu, aux investissements financés par l’AFIT France.
 
@@ -1114,19 +1090,17 @@ Enfin, le montant des restes-à-payer du programme 174 progresse encore, de 2,5 
 
 La loi de programmation des finances publiques pour les années 2023 à 2027 (LPFP 2023-2027) projette une diminution des moyens de la mission EDMD au global, de 36,6 Md€ en LFI 2023 à 26,3 Md€ en 2026, mais une augmentation hors programme 345 et indemnité exceptionnelle carburant (dispositif qui s’est éteint en 2024)..
 
-###### Tableau n° 13 : plafonds de crédits de paiements alloués à la mission 2024-2026 inscrits dans la LPFP 2023-2027 (CP, en Md€)
-
 <!-- tableau id=p035-t491 pages=35 -->
-Tableau n° 13 :  plafonds de crédits de paiements alloués à la mission 2024-2026 inscrits dans la LPFP 2023-2027 (CP, en Md€)
+- **Titre** : Tableau n° 13 :  plafonds de crédits de paiements alloués à la mission 2024-2026 inscrits dans la LPFP 2023-2027 (CP, en Md€)
 
 |  | LFI 2023 (format 2023) | LFI 2023 (format 2024) | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
 | Mission EDMD | 36,6 | 35,7 | 20,7 | 25,6 | 26,3 |
 | dont programme 345 « Service public de l'énergie » et indemnité exceptionnelle carburant | 21,7 | 21,7 | 5,5 | 9,8 | 9,9 |
 | hors programme 345 et indemnité exceptionnelle carburant | 14,9 | 14 | 15,2 | 15,8 | 16,4 |
-<!-- /tableau -->
 
-Source : Article 13 de la LPFP 2023-2027
+- **Source** : Article 13 de la LPFP 2023-2027
+<!-- /tableau -->
 
 Le rapport annexé au projet de loi justifie le renforcement des moyens (hors programme 345 et indemnité exceptionnelle carburant) par « les objectifs ambitieux [que s’est fixée la France] en matière de transition énergétique, tant au niveau national qu’au niveau européen avec l’adoption du paquet « Fit for 55 », visant une réduction de 55 % des émissions de gaz à effet de serre d’ici à 2030 ».
 
@@ -1240,10 +1214,8 @@ Ces chiffres, publiés sur le site des données du ministère de l’Économie19
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 14 : impact environnemental des dépenses de la mission EDMD (en CP)
-
 <!-- tableau id=p040-t206 pages=40 -->
-Tableau n° 14 :  impact environnemental des dépenses de la mission EDMD (en CP)
+- **Titre** : Tableau n° 14 :  impact environnemental des dépenses de la mission EDMD (en CP)
 
 | CP, en Md€ | LFI 2023 (mission EDMD) | Exéc. 2023 (mission EDMD) | PLF 2024 (mission EDMD) | LFI 2024 (mission EDMD) | LFI 2024 (budget vert de l’État) | Part de la mission dans l’ensemble du budget vert État – LFI 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1253,9 +1225,9 @@ Tableau n° 14 :  impact environnemental des dépenses de la mission EDMD (en CP
 | Neutre | 9,26 | 9,36 | 4,80 | 3,79 | 432,16 | 0,9 % |
 | Non coté | 0,06 | 0,20 | 0,07 | 0,16 | 88,81 | 0,2 % |
 | Total | 51,45 | 47,26 | 33,48 | 31,16 | 576,14 | 5,4 % |
-<!-- /tableau -->
 
-Source : rapport sur l’impact environnemental du budget de l’État, #PLF 2024 pour la colonne PLF 2024 ; tableur annexé au rapport sur l’impact environnemental du budget de l’État, #PLF 2025, mis en ligne sur le site data.gouv.fr pour les colonnes Exécution 2023 et LFI 2024 ; Retraitement Cour des comptes. Lecture de la dernière colonne : la mission EDMD porte 54,0 % des dépenses jugées défavorables à l’environnement au sein du budget de l’État.
+- **Source** : rapport sur l’impact environnemental du budget de l’État, #PLF 2024 pour la colonne PLF 2024 ; tableur annexé au rapport sur l’impact environnemental du budget de l’État, #PLF 2025, mis en ligne sur le site data.gouv.fr pour les colonnes Exécution 2023 et LFI 2024 ; Retraitement Cour des comptes. Lecture de la dernière colonne : la mission EDMD porte 54,0 % des dépenses jugées défavorables à l’environnement au sein du budget de l’État.
+<!-- /tableau -->
 
 Des évolutions positives sont observées entre la LFI 2023 et la LFI 2024, en cohérence avec les objectifs stratégiques de la mission EDMD tels que définis dans le PAP :
 
@@ -1327,7 +1299,7 @@ Sur le plan méthodologique, la Cour salue, comme en 2023, l’introduction, dan
 ANALYSE DE L’EXECUTION BUDGETAIRE
 
 <!-- tableau id=p043-t069 pages=43 -->
-43
+- **Titre** : 43
 
 |  |
 | --- |
@@ -1389,10 +1361,8 @@ Dès le début de l’exercice 2024, des annulations de crédits ont ciblé MaPr
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 17 : crédits de paiement du budget général de l’État consacrés à MaPrimeRénov’ en 2023 et 2024 (en Md€)
-
 <!-- tableau id=p048-t149 pages=48 -->
-Tableau n° 17 :  crédits de paiement du budget général de l’État consacrés à MaPrimeRénov’ en 2023 et 2024 (en Md€)
+- **Titre** : Tableau n° 17 :  crédits de paiement du budget général de l’État consacrés à MaPrimeRénov’ en 2023 et 2024 (en Md€)
 
 | En Md€ de CP | Ouvertures en LFI 2023 | Solde des crédits ouverts et annulés en 2023 | Exécuté 2023 | Ouvertures en LFI 2024 | Solde des crédits ouverts et annulés en 2024 | Exécuté 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1400,16 +1370,14 @@ Tableau n° 17 :  crédits de paiement du budget général de l’État consacr�
 | Dont 174 | 2,3 | 1,2 | 1,2 | 2,0 | 1,1 | 0,7 |
 | Dont 362 | 0,3 | 0,3 | 0,3 | 0,0 | 0,0 | 0,0 |
 | Dont 135 | 0 | 0 | 0 | 1,2 | 0,4 | 0,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGEC
+- **Source** : Cour des comptes à partir des données de la DGEC
+<!-- /tableau -->
 
 Au regard de l’exécution des aides MaPrimeRénov’, les crédits ouverts en LFI 2024 apparaissent élevés. En 2023, le programme 174 avait déjà connu une forte sous-consommation en CP, entraînant l’annulation de 0,4 Md€ en AE et 1,1 Md€ en CP par la loi de fin de gestion 2023, ainsi qu’un redéploiement de 0,04 Md€ d’AE et de CP vers les aides aux véhicules propres. En 2024, la sous-exécution des crédits ouverts en LFI est encore plus marquée, atteignant 1,2 Md€ en AE et 0,7 Md€ en CP, contre 2,0 Md€ en AE et 1,2 Md€ en CP en 2023. Ces observations sont valables à l’échelle du programme 135 et du budget général de l’État.
 
-###### Tableau n° 18 : consommation des crédits du budget général de l’État au titre des aides MaPrimeRénov’ instruites par l’ANAH (2021-2024), en AE et en CP, en M€
-
 <!-- tableau id=p048-t431 pages=48 -->
-Tableau n° 18 : consommation des crédits du budget général de l’État au titre des aides MaPrimeRénov’ instruites par l’ANAH (2021-2024), en AE et en CP, en M€
+- **Titre** : Tableau n° 18 : consommation des crédits du budget général de l’État au titre des aides MaPrimeRénov’ instruites par l’ANAH (2021-2024), en AE et en CP, en M€
 
 |  | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -1421,9 +1389,9 @@ Tableau n° 18 : consommation des crédits du budget général de l’État au t
 | Dont 174 | 709,9 | 1 283,7 | 1 216,6 | 692,0 |
 | Dont 362 | 550 | 818 | 287,1 | 0,0 |
 | Dont 135 | 0 | 0 | 383,7 | 380,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données de la DGEC
+- **Source** : Cour des comptes à partir de données de la DGEC
+<!-- /tableau -->
 
 La DGEC justifie la programmation des crédits en LFI 2024 par les résultats d’exécution de 2023, les objectifs fixés par la planification écologique38, et l’évolution des barèmes pour la rénovation d’ampleur au 1er janvier 2024. La direction du budget confirme que la programmation initiale était cohérente avec les objectifs fixés par la planification écologique. Elle soulève toutefois des interrogations quant à leur adéquation avec les besoins des ménages, et la capacité de la filière à réaliser ces rénovations.
 
@@ -1654,10 +1622,8 @@ En 2024, en raison d’une forte baisse du prix de l’énergie, la CRE a mis à
 
 Un tel système fonctionnant depuis deux ans avec des dérogations données à la CRE en LFI ne peut perdurer. Aussi, la Cour avait recommandé à la DGEC dans la NEB 202382 d’établir un bilan des modalités de budgétisation et de régularisation des charges de service public de l’énergie dans le PAP du programme 345. Ce bilan, non intégré dans le PAP annexé au PLF 2024, a abouti à la rédaction d’un projet de décret non encore abouti, afin de permettre à la CRE de réestimer durant l’année en cours les charges à payer pour l’année. La recommandation de la NEB 2023 est donc supprimée. Par ailleurs, afin de mieux prévoir les charges de service public de l’énergie et mieux protéger le budget de l’État de la volatilité des prix de gros, la CRE a lancé une consultation publique en octobre 2024 sur la valorisation à terme de l’électricité produite par des installations de l’énergie renouvelable soutenue par l’État. La Cour recommande désormais l’aboutissement de la réforme en cours qui permettrait de modifier le système de calcul des compensations pour charge de service public pour le rendre adapté aux fortes fluctuations des prix de l’énergie.
 
-###### Tableau n° 19 : estimation des charges à compenser en 2024
-
 <!-- tableau id=p061-t446 pages=61 -->
-Tableau n° 19 :  estimation des charges à compenser en 2024
+- **Titre** : Tableau n° 19 :  estimation des charges à compenser en 2024
 
 | En millions d’euros | Délibération sept 2023 | Délibération juil. 2024 | Délibération déc. 2024 | Evolution |
 | --- | --- | --- | --- | --- |
@@ -1670,9 +1636,9 @@ Tableau n° 19 :  estimation des charges à compenser en 2024
 | Frais divers | -0,2 | -23,3 | -23,3 | -23,1 |
 | Mesures exceptionnelles | -11,2 | -3 030,9 | -2 940,4 | - 2 929,2 |
 | Total | 647,0 | 4 195,9 | 4 286,4 | \+3 639,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les délibérations du 13 juillet 2023 amendée par la délibération du 21 septembre 2023, du 11 juillet 2024 et du 5 décembre 2024
+- **Source** : Cour des comptes d’après les délibérations du 13 juillet 2023 amendée par la délibération du 21 septembre 2023, du 11 juillet 2024 et du 5 décembre 2024
+<!-- /tableau -->
 
 [^81]: 81 Sur les 32 opérateurs en situation de charges négatives nettes selon la délibération de la CRE de septembre 2023, 16 passent en situation de charges positives nettes lors de la délibération de juillet 2024, passant ainsi d’un montant total de -566 M€ à un montant de 4 100 M€. 82 Cour des comptes, Analyse de l’exécution budgétaire 2023, EDMD, avril 2024, recommandation n°3.
 
@@ -1779,10 +1745,8 @@ La gestion 2024 du programme 203 « Infrastructures et services de transports »
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### Tableau n° 20 : répartition du schéma d’annulation entre le programme 203 et l’AFIT France
-
 <!-- tableau id=p068-t149 pages=68 -->
-Tableau n° 20 :  répartition du schéma d’annulation entre le programme 203 et l’AFIT France
+- **Titre** : Tableau n° 20 :  répartition du schéma d’annulation entre le programme 203 et l’AFIT France
 
 |  |  |  |
 | --- | --- | --- |
@@ -1806,9 +1770,9 @@ Tableau n° 20 :  répartition du schéma d’annulation entre le programme 203 
 | Total Annulation nette | -95 | -199 |
 | % total annulations | -1,9% | -4,3% |
 | TOTAL IMPACT P203/AFITF | -402 | -505 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données DGITM
+- **Source** : Cour des comptes, d’après données DGITM
+<!-- /tableau -->
 
 Les modifications du budget AFIT France en recettes et en dépenses tenant compte de ces décisions ont été mises en œuvre dans le cadre du budget rectificatif voté en octobre 2024 par son conseil d’administration et qui prévoit :
 
@@ -1857,10 +1821,8 @@ Ces fonds sont en effet à l’origine de la quasi-totalité des AENE104 du P203
 
 Après retraitement des AENE et des opérations pluriannuelles107, la consommation 2024 des fonds de concours s’établit à 92 % en AE et 88 % en CP, soit une sous-exécution de 0,6 Md€ au regard des crédits disponibles. À l’exception des fonds de concours SNCF, elle touche l’ensemble des actions financées par l’AFIT France et les collectivités. Elle découle, selon le R-prog, de retards de signature des CPER associées à des difficultés de contractualisation avec certaines collectivités territoriales dans un contexte de contraction de leurs budgets.
 
-###### Tableau n° 21 : bilan d’exécution des sous-actions « fonds de concours » (CP, en M€)
-
 <!-- tableau id=p071-t378 pages=71-72 -->
-Tableau n° 21 :  bilan d’exécution des sous-actions « fonds de concours » (CP, en M€)
+- **Titre** : Tableau n° 21 :  bilan d’exécution des sous-actions « fonds de concours » (CP, en M€)
 
 | Sous-action | Libellé sous-action | Ressources › Rattache -ment FdC | Ressources › Reports et annulati | Ressources › Total | Exécution › Exécuté | Exécution › Écart | Exécution › % d’exécuti on | Principaux contributeurs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1895,10 +1857,8 @@ Source : DGITM
 
 Cette gestion est marquée, ces dernières années, par la sous-estimation des rattachements de fonds de concours sur le programme 203 notamment liés à la SNCF qui traduit un effort accru de la SNCF pour le réseau ferroviaire.
 
-###### Tableau n° 22 : écart entre prévision et encaissement des fonds de concours et attributions de produits entre 2022 et 2024 (CP, en M€)
-
 <!-- tableau id=p072-t280 pages=72 -->
-Tableau n° 22 : écart entre prévision et encaissement des fonds de concours et attributions de produits entre 2022 et 2024 (CP, en M€)
+- **Titre** : Tableau n° 22 : écart entre prévision et encaissement des fonds de concours et attributions de produits entre 2022 et 2024 (CP, en M€)
 
 | Année | Contributeurs | Prévision | Encaissements | Écart |
 | --- | --- | --- | --- | --- |
@@ -1914,9 +1874,9 @@ Tableau n° 22 : écart entre prévision et encaissement des fonds de concours e
 | 2024 | Collectivités et autres | 332 | 330 | -1 |
 | 2024 | AFITF | 2 625 | 2 537 | -88 |
 | Total 2024 |  | 4 054 | 4 577 | 524 |
-<!-- /tableau -->
 
-Source : DGITM. Champ : fonds de concours et attributions de produits
+- **Source** : DGITM. Champ : fonds de concours et attributions de produits
+<!-- /tableau -->
 
 La Cour recommande d’améliorer la qualité de la prévision des fonds de concours dans le cadre des projets de loi de finances.
 
@@ -1952,10 +1912,8 @@ Le solde de gestion, de 10,8 M€ dont 2,1 M€ hors du CAS Pensions (HCAS), tie
 
 Le montant total des dépenses de personnel HCAS 2024 augmente de 5,3 % par rapport à l’exécution 2023 retraitée et s’élève à 1 957,0 M€ (contre 1 858,4 M€ en 2023). Hors rebasage des dépenses au profil atypique exécutées en 2024, l’augmentation est de 4,4 % par rapport à 2023.
 
-###### Tableau n° 24 : facteurs d'évolution de la masse salariale hors CAS Pensions en 2022 et 2023
-
 <!-- tableau id=p074-t519 pages=74-75 -->
-Tableau n° 24 :  facteurs d'évolution de la masse salariale hors CAS Pensions en 2022 et 2023
+- **Titre** : Tableau n° 24 :  facteurs d'évolution de la masse salariale hors CAS Pensions en 2022 et 2023
 
 | En M€ | 2024 | 2023 |
 | --- | --- | --- |
@@ -2065,10 +2023,8 @@ La part des restes à payer est toutefois importante. Elle représente 76 % du t
 
 En 2024, la DGALN a ainsi développé un outil de suivi des paiements associé à chaque engagement de 2023 et 2024, qui permet de disposer d’une visibilité accrue sur le rythme d’écoulement des CP, à l’échelle du programme et également de chaque mesure le constituant. Ce travail a amené le RPROG à faire évoluer la clé d’écoulement des CP pour qu’elle corresponde mieux à la typologie des projets financés. En 2023, la clé de répartition des CP était de 25 % par an sur 4 ans. Désormais, elle s’étale jusque 2028 a minima et les rythmes d’écoulement ont été modulés.
 
-###### Tableau n° 25 : exécution du fonds vert en 2024 (en M€)
-
 <!-- tableau id=p079-t295 pages=79 -->
-Tableau n° 25 :  exécution du fonds vert en 2024 (en M€)
+- **Titre** : Tableau n° 25 :  exécution du fonds vert en 2024 (en M€)
 
 | Axes | LFI | LFI › AE | LFI | LFI › CP | Ressources disponibles après gel et annulations › AE | Ressources disponibles après gel et annulations | Ressources disponibles après gel et annulations › CP | Exécuté | Exécuté › AE | Exécuté | Exécuté › CP | Mesures | Exécuté › AE | Exécuté | Exécuté › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2103,9 +2059,9 @@ Tableau n° 25 :  exécution du fonds vert en 2024 (en M€)
 | + |  |  |  |  |  |  | Communication | 0,4 | 0,6 |
 | + |  |  |  |  |  |  | Restructuration des locaux d’activité | 20,0 | 12,2 |
 | Total | 2 499 | 1 124 | 1 597 | 638,2 | 1 590 | 570 |  | 1 590 | 570 |
-<!-- /tableau -->
 
-Source : LFI 2024, Exécution Chorus, mise en forme Cour des Comptes
+- **Source** : LFI 2024, Exécution Chorus, mise en forme Cour des Comptes
+<!-- /tableau -->
 
 Les crédits relèvent majoritairement de dépenses d’intervention et notamment du compte 63 (transferts aux collectivités territoriales). En 2024, une part des dépenses a été exécutée sur le compte 32 (subvention pour charges de service public). Cette part est certes largement minoritaire rapportée à l’ensemble des dépenses engagées, mais se maintient à un niveau similaire à 2023 (3 %, contre 4 % en 2023) alors que le ministère avait indiqué l’an dernier qu’il s’agissait d’erreurs d’imputation de crédits transférés aux opérateurs chargés d’assister les services de l’État pour l’instruction des dossiers. Ces erreurs se sont renouvelées en 2024 et la DGALN indique reprendre en 2025 des mesures de communication à destination des services déconcentrés.
 
@@ -2393,7 +2349,7 @@ Les dépenses fiscales de la mission sont principalement portées par trois prog
 0
 
 <!-- tableau id=p097-t584 pages=97 -->
-P. 380 P. 113 P. 159 P. 355 P. 181 P. 217 P. 205 P. 174 P. 203 P. 345
+- **Titre** : P. 380 P. 113 P. 159 P. 355 P. 181 P. 217 P. 205 P. 174 P. 203 P. 345
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2412,10 +2368,8 @@ Six dépenses fiscales concentrent 70 % du montant total des dépenses fiscales 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-###### Tableau n° 26 : les 6 principales dépenses fiscales de la mission EDMD en 2024 (en M€)
-
 <!-- tableau id=p098-t178 pages=98 -->
-Tableau n° 26 :  les 6 principales dépenses fiscales de la mission EDMD en 2024 (en M€)
+- **Titre** : Tableau n° 26 :  les 6 principales dépenses fiscales de la mission EDMD en 2024 (en M€)
 
 | Dépense fiscale | impact env. | 2022 (r.) | 2023 (r.) | 2024 (p.) | 2024 (a.) | 2025 (p.) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2427,9 +2381,9 @@ Tableau n° 26 :  les 6 principales dépenses fiscales de la mission EDMD en 202
 | DF 320119 - Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires | Neutre | 3815 | 5615 | 1100 | 615 | 1375 |
 | Total des 6 principales DF |  | > 6513 | 9098 | > 4102 | 5579 | > 4068 |
 | Total de l’ensemble des DF de la mission |  | > 8073 | 10845 | > 5683 | 8024 | > 5963 |
-<!-- /tableau -->
 
-Source : Voies et Moyens tome 2, annexé aux PLF 2024 et 2025, RAP 2024, traitement Cour des comptes Note : P. : prévision. R. : réalisation. A. : actualisation de la prévision.
+- **Source** : Voies et Moyens tome 2, annexé aux PLF 2024 et 2025, RAP 2024, traitement Cour des comptes Note : P. : prévision. R. : réalisation. A. : actualisation de la prévision.
+<!-- /tableau -->
 
 En programmation et en exécution, les dépenses fiscales de la mission cotées défavorables à l’environnement dépassent largement celles jugées favorables (cf. supra, Tableau n° 15 :et Tableau n° 16 :). En exécution, sur les 69 dépenses fiscales de la mission, 23 ont un impact défavorable sur l’environnement, pour un montant total de 3,26 Md€ ; 28 ont un impact favorable pour un montant total de 1,41 Md€171. Parmi les 6 principales dépenses fiscales de la mission, aucune n’est classée « favorable » et les 2 dépenses fiscales les plus onéreuses sont classées « défavorable », chiffrées à 2,32 Md€ (cf. supra) :
 
@@ -2466,19 +2420,17 @@ Les subventions pour charges de service public (SCSP) représentent 9,0 % des cr
 
 Le principal mode de financement des opérateurs de la mission reste les taxes affectées, pour un montant évalué en 2024 à 7,24 Md€, en croissance par rapport à l’exercice 2023 (+19 %). Ces taxes affectées, au nombre de 17, bénéficient à treize opérateurs rattachés à la mission, et en premier lieu à l’AFIT France (3,65 Md€) et aux six agences de l’eau (2,33 Md€). Les autres établissements concernés sont notamment la Société des grands projets, l’Andra et Voies navigables de France.
 
-###### Tableau n° 27 : financement des opérateurs par la mission EDMD (en Md€)*
-
 <!-- tableau id=p100-t518 pages=100 -->
-Tableau n° 27 :  financement des opérateurs par la mission EDMD (en Md€)*
+- **Titre** : Tableau n° 27 :  financement des opérateurs par la mission EDMD (en Md€)*
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | SCSP depuis la mission EDMD | 1,47 | 1,41 | 1,52 | 1,67 | 1,94 |
 | Taxes affectées | 5,50 | 5,22 | 5,30 | 6,19 | 7,24 |
 | Budget opérateurs | 11,79 | 12,34 | 13,12 | 14,52 | 14,18 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP 2025 pour la SCSP et Tome 1, Voies et moyens, annexé au PLF 2025 pour les taxes affectées, p. 108 et s. – Les montants 2024 relatifs aux taxes affectées et au budget des opérateurs sont prévisionnels. Note : les opérateurs financés par la mission, sans toutefois y être rattachés, sont intégrés dans les montants.
+- **Source** : Cour des comptes d’après PAP 2025 pour la SCSP et Tome 1, Voies et moyens, annexé au PLF 2025 pour les taxes affectées, p. 108 et s. – Les montants 2024 relatifs aux taxes affectées et au budget des opérateurs sont prévisionnels. Note : les opérateurs financés par la mission, sans toutefois y être rattachés, sont intégrés dans les montants.
+<!-- /tableau -->
 
 [^177]: 177 Centre interprofessionnel technique d'études de la pollution atmosphérique. 178 Opérateurs de l'Etat, annexé au PLF 2024 , p. 15. 179 PAP 2025.
 
@@ -2784,10 +2736,8 @@ ANNEXES
 
 111
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p111-t161 pages=111-112 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour |  | Appréciati on par la Cour de la mise en œuvre* | Statut |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2829,7 +2779,7 @@ ANNEXES
 | --- | --- | --- | --- | --- | --- |
 |  | impacts environnementaux et économiques des dépenses fiscales les plus coûteuses rattachées à la mission, et proposer une rationalisation des dépenses non chiffrées ou dont le nombre de bénéficiaires est réduit. (MTE et MACP) |  | dépenses fiscales avec la cotation présentée et justifiée chaque année dans le rapport sur le budget vert, annexé au PLF. Afin d’améliorer l’efficience de la dépense publique et de garantir une meilleure lisibilité pour le Parlement, La Cour recommande de poursuivre l’évaluation des impacts environnementaux et économiques de ces dépenses fiscales. |  |  |
 
-* Mise en œuvre totalement, mise en œuvre partielle, non mise en œuvre, devenue sans objet
+- **Note** : * Mise en œuvre totalement, mise en œuvre partielle, non mise en œuvre, devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 116 -->
@@ -2870,10 +2820,8 @@ Conformément au plan publié par le Secrétariat Général à la Planification 
 
 - d’autre part, un parcours par geste constitué d’aides forfaitaires définies par type de travaux, visant la décarbonation du chauffage, pour accélérer la sortie des énergies fossiles et la structuration des filières professionnelles autour de critères techniques harmonisés.
 
-###### Tableau n° 28 : aides à la rénovation énergétique de l’Anah en 2024
-
 <!-- tableau id=p118-t192 pages=118 -->
-Tableau n° 28 :  aides à la rénovation énergétique de l’Anah en 2024
+- **Titre** : Tableau n° 28 :  aides à la rénovation énergétique de l’Anah en 2024
 
 |  | Évolution du |  | Dispositifs Anah | Public éligible | Instruction |  | Programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2882,18 +2830,16 @@ Tableau n° 28 :  aides à la rénovation énergétique de l’Anah en 2024
 | › Parcours accompagné pour les rénovations d’ampleur |  | MaPrimeRénov’ forfaits « rénovation globale » |  | Ménages aux revenus intermédiaires et supérieurs |  |  |  |
 | › |  | MaPrimeRénov’ Sérénité |  | Ménages aux revenus très modestes & modestes | Délégations locales de l’Anah ou collectivités délégataires | P135 : « Urbanisme, territoires et amélioration de l’habitat » (DHUP) |  |
 | › |  | MaPrimeRénov’ Copropriétés |  | Syndicats de copropriétaires |  |  |  |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 Plusieurs évolutions des aides MaPrimeRénov’ instruites par l’Anah pour le compte de l’État portées par le programme 174 sont intervenues en 2024 :
 
 - D’une part, la mise en place du parcours accompagné « rénovation d’ampleur » des ménages aux revenus intermédiaires et supérieurs pour les dossiers déposés à compter du 1erjanvier 2024 s’est accompagnée de la suppression des forfaits « rénovation globale » et bonus (« sortie de passoire » et « bâtiment basse consommation »).
 
-###### Tableau n° 29 : barème du parcours MaPrimeRénov’ accompagné « rénovation d’ampleur » des ménages aux ressources intermédiaires et supérieurs en vigueur depuis le 1er janvier 2024
-
 <!-- tableau id=p118-t580 pages=118 -->
-Tableau n° 29 :  barème du parcours MaPrimeRénov’ accompagné « rénovation d’ampleur » des ménages aux ressources intermédiaires et supérieurs en vigueur depuis le 1er janvier 2024
+- **Titre** : Tableau n° 29 :  barème du parcours MaPrimeRénov’ accompagné « rénovation d’ampleur » des ménages aux ressources intermédiaires et supérieurs en vigueur depuis le 1er janvier 2024
 
 | Barème en vigueur depuis le 1er janvier 2024 | Plafond de dépense éligible |  | Ménages aux |  | Ménages aux |
 | --- | --- | --- | --- | --- | --- |
@@ -2915,9 +2861,9 @@ ANNEXES
 | --- | --- | --- |
 | Majoration « sortie de passoire énergétique » | \+ 10 % de la dépense éligible | \+ 10 % de la dépense éligible |
 | › Mission d'accompagnement par un opérateur 2 000 € TTC agréé prévue à l'article L. 232-3 du code de l'énergie | 40 % de la dépense éligible | 20 % de la dépense éligible |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 - D’autre part, dans le cadre du parcours par geste :
 
@@ -2966,10 +2912,8 @@ ANNEXES
 
 121
 
-###### Tableau n° 30 : détail des hypothèses de programmation initiale du bonus pour les véhicules neufs en 2024 et en 2023
-
 <!-- tableau id=p121-t150 pages=121 -->
-Tableau n° 30 :  détail des hypothèses de programmation initiale du bonus pour les véhicules neufs en 2024 et en 2023
+- **Titre** : Tableau n° 30 :  détail des hypothèses de programmation initiale du bonus pour les véhicules neufs en 2024 et en 2023
 
 | 2024 | janvier | février | mars | avril | mai | juin | juillet | août | sept. | octobre | nov. | déc. | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3006,9 +2950,9 @@ Tableau n° 30 :  détail des hypothèses de programmation initiale du bonus pou
 | taux // VUL | 7 % | 6 % | 6 % | 7 % | 7 % | 9 % | 7 % | 6 % | 7 % | 9 % | 11 % | 8 % | 7,7 % |
 | Total | 143 410 | 157 067 | 223 150 | 164 716 | 178 285 | 235 255 | 162 188 | 138 451 | 194 216 | 191 691 | 193 077 | 226 311 | 2 207 817 |
 | variation | 0 % | 10 % | 42 % | -26 % | 8 % | 32 % | -31 % | -15 % | 40 % | -1 % | 1 % | 17 % |  |
-<!-- /tableau -->
 
-Source : DGEC Note* : VP signifie véhicules particuliers.
+- **Source** : DGEC Note* : VP signifie véhicules particuliers.
+<!-- /tableau -->
 
 <!-- p. 123 -->
 
@@ -3110,10 +3054,8 @@ Durant le premier semestre, les opérateurs de service public ont absorbé sur l
 
 Les charges négatives recouvrées ou déduites, qui s’élèvent à 2 235 M€ (11 578 M€ en 2023), 2 716 M€ en tenant compte du mois de janvier 2025, sont le résultat d’un traitement individualisé de la situation de chaque opérateur. Elles intègrent les rétablissements de crédits, d’un montant de 679 M€, imputés à l’action 17.01 (mesures à destination des consommateurs d’électricité).
 
-###### Tableau n° 31 : charges négatives versées ou déduites en 2024
-
 <!-- tableau id=p128-t575 pages=128 -->
-Tableau n° 31 :  charges négatives versées ou déduites en 2024
+- **Titre** : Tableau n° 31 :  charges négatives versées ou déduites en 2024
 
 | CSPE 2024 charges négatives (en €) | 2024 | Janv-25 | Total |
 | --- | --- | --- | --- |
@@ -3121,9 +3063,9 @@ Tableau n° 31 :  charges négatives versées ou déduites en 2024
 | dont charges déduites (hors EDF) | -263 652 710 | -23 968 428 | -287 621 139 |
 | dont charges déduites EDF | -1 395 009 259 | -289 219 797 | -1 684 229 056 |
 | Total | -2 234 824 674 | -481 313 882 | -2 716 138 556 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 <!-- p. 129 -->
 
@@ -3168,10 +3110,8 @@ ANNEXES
 
 La CRE a usé de cette faculté à l’occasion de ses délibérations annuelles du 11 juillet et du 5 décembre 2024, qui a procédé à la fois à l’évaluation des charges de services public pour 2025 et à une nouvelle réévaluation des charges de service public pour 2024.
 
-###### Tableau n° 32 : estimation par la CRE des charges à compenser en 2024
-
 <!-- tableau id=p131-t192 pages=131 -->
-Tableau n° 32 :  estimation par la CRE des charges à compenser en 2024
+- **Titre** : Tableau n° 32 :  estimation par la CRE des charges à compenser en 2024
 
 |  | En millions d’euros |  |  | Délibération sept 2023 |  | Délibération juil. 2024 |  | Délibération déc. 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3199,9 +3139,9 @@ Tableau n° 32 :  estimation par la CRE des charges à compenser en 2024
 | › |  | À destination des consommateurs de gaz | 11,2 |  | -25,3 |  | -25,3 |  |
 | › |  | TOTAL | -11,2 |  | -3 030,9 |  | - 2 940,4 |  |
 | Total |  |  |  | 647,0 |  | 4 195,9 |  | 4 286,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les délibérations du 13 juillet 2023 amendée par la délibération du 21 septembre 2023, 11 juillet 2024 et du 5 décembre 2024. Note : les mesures exceptionnelles ne comprennent que celles comprises dans le périmètre des CSPE : boucliers individuels gaz et électricité et amortisseur électricité.
+- **Source** : Cour des comptes d’après les délibérations du 13 juillet 2023 amendée par la délibération du 21 septembre 2023, 11 juillet 2024 et du 5 décembre 2024. Note : les mesures exceptionnelles ne comprennent que celles comprises dans le périmètre des CSPE : boucliers individuels gaz et électricité et amortisseur électricité.
+<!-- /tableau -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
@@ -3230,18 +3170,16 @@ ANNEXES
 
 à 7/12e des charges dues a été effectué en août, suivi d’un versement de 1/12e de septembre 2024 à janvier 2025. Si la même règle avait été appliquée à EDF, le versement d’août aurait dû être de 2 269 M€. En raison des fortes tensions en fin de gestion qui seraient survenues sur le programme par ce versement, les paiements à EDF ont été effectués à partir du mois d’août à hauteur de 454 M€ par mois jusqu’en novembre 2024. En décembre, le solde de trésorerie du programme a été versé à EDF, soit 1 429 M€. Le solde de janvier 2025 est de 672 M€, au lieu de 351 M€ si la règle des 11/12èmes avait été appliquée. Ce système a permis au programme de ne pas nécessiter un abondement de crédits en fin d’année mais fait supporter les retards de paiement par la trésorerie d’EDF.
 
-###### Tableau n° 33 : versements théoriques et effectifs d’EDF en 2024
-
 <!-- tableau id=p133-t275 pages=133 -->
-Tableau n° 33 :  versements théoriques et effectifs d’EDF en 2024
+- **Titre** : Tableau n° 33 :  versements théoriques et effectifs d’EDF en 2024
 
 |  | 2/24 | 3/24 | 4/24 | 5/24 | 6/24 | 7/24 | 8/24 | 9/24 | 10/24 | 11/24 | 12/24 | 1/25 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Versement théorique | 0-1 | 0-1 | 0-2 | 00 | --1 | --1 | 22 269 | 3324 | 3324 | 3324 | 3324 | 3351 |
 | Versement effectif | 00 | 00 | 00 | 00 | 00 | 00 | 4453,8 | 4453,8 | 4453,8 | 4453,8 | 11 429 | 5672 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGEC Note : en janvier 2024, EDF a perçu 227 M€ au titre du solde des CSPE pour 2023.
+- **Source** : Cour des comptes d’après DGEC Note : en janvier 2024, EDF a perçu 227 M€ au titre du solde des CSPE pour 2023.
+<!-- /tableau -->
 
 Durant plusieurs années, la Cour a appelé à la fin de ce calendrier particulier pour adopter un paiement des charges pour l’année N de janvier à décembre N. La situation a évolué avec la capacité donnée à la CRE par dérogation en 2023 et en 2024 de réestimer les charge de service public de l’énergie pour l’année N en cours d’année N. En 2025, un décret annoncé par le ministère en charge de l’énergie devrait donner à la CRE cette faculté de réévaluation de manière pérenne. Il en découle un possible changement conséquent de programmation du programme 345 en cours de gestion, si les réestimations de la CRE en cours d’année diffèrent grandement de celle réalisée durant l’année N-1. Le mécanisme de souplesse actuel fait reposer la soutenabilité du programme 345 sur la trésorerie d’EDF ce qui n’est pas satisfaisant. Aussi, la Cour réitère sa recommandation de payer les charges de service public de l’énergie de janvier à décembre.
 
@@ -3321,10 +3259,8 @@ Source : 5ème rapport du CGCSPE
 
 Dans sa note relative aux contractualisations de l’État engagées en 2023 en métropole continentale, le CGSPE exprime les engagements sous forme de puissance totale des projets désignés lauréats en 2023 et précise le tarif de soutien moyen. Le comité précise que des évolutions sont à prévoir, en raison du taux de chute des projets effectivement réalisés et en raison de la date effective de la mise en service d’une installation.
 
-###### Tableau n° 35 : bilan des contrats de soutien aux énergies renouvelables signés en 2023 en métropole continentale
-
 <!-- tableau id=p137-t543 pages=137 -->
-Tableau n° 35 :   bilan des contrats de soutien aux énergies renouvelables signés en 2023 en métropole continentale
+- **Titre** : Tableau n° 35 :   bilan des contrats de soutien aux énergies renouvelables signés en 2023 en métropole continentale
 
 | Energie renouvelable | Puissance (MW) | Tarif de soutien moyen (€/MWh) |
 | --- | --- | --- |
@@ -3336,9 +3272,9 @@ Tableau n° 35 :   bilan des contrats de soutien aux énergies renouvelables sig
 | Eolien en mer | 1 000 | 44,9 |
 | Hydroélectricité | 13 | 95,5 |
 | Biométhane injecté | 1 043 GWh PCS/an | 153,9 |
-<!-- /tableau -->
 
-Source : CGCSPE, note relative aux contractualisations de l’État engagées en 2023 en métropole continentale note : PV : photovoltaïque, PCS : pouvoir calorifique supérieur
+- **Source** : CGCSPE, note relative aux contractualisations de l’État engagées en 2023 en métropole continentale note : PV : photovoltaïque, PCS : pouvoir calorifique supérieur
+<!-- /tableau -->
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
@@ -3363,10 +3299,8 @@ Initialement financée à hauteur de 425 M€, cette mesure a bénéficié à l�
 
 Nantes. Cette opération a été gérée par des dépenses directes sur le programme 362 - Écologie de la mission « Plan de relance ».
 
-###### Tableau n° 36 : mesures du plan de relance transports (en M€)
-
 <!-- tableau id=p138-t468 pages=138 -->
-Tableau n° 36 :  mesures du plan de relance transports (en M€)
+- **Titre** : Tableau n° 36 :  mesures du plan de relance transports (en M€)
 
 |  | Mesure | Montant |
 | --- | --- | --- |
@@ -3377,9 +3311,9 @@ Tableau n° 36 :  mesures du plan de relance transports (en M€)
 | Modernisation du réseau routier national et renforcement des ponts |  | 310 |
 | Compensation nuisances sonores de l’aéroport de Nantes |  | 6 |
 | Total général |  | 7 235 |
-<!-- /tableau -->
 
-Source : DGITM
+- **Source** : DGITM
+<!-- /tableau -->
 
 Les 4,05 Md€ consacrés à la recapitalisation de SNCF Réseau ont été versés par voie de fonds de concours de la SNCF au P. 203, puis reversés à SNCF réseau entre 2020 et 2023.
 
@@ -3404,10 +3338,8 @@ ANNEXES
 
 ###### A – Les effectifs sous plafond des opérateurs
 
-###### Tableau n° 37 : plafonds d’effectifs des opérateurs de la mission 2017-2024 (LFI+LFR/LFG)
-
 <!-- tableau id=p140-t210 pages=140 -->
-Tableau n° 37 :  plafonds d’effectifs des opérateurs de la mission 2017-2024 (LFI+LFR/LFG)
+- **Titre** : Tableau n° 37 :  plafonds d’effectifs des opérateurs de la mission 2017-2024 (LFI+LFR/LFG)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 2017-2024 | Évolution 2017-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3452,9 +3384,9 @@ ANNEXES
 | › ENPC | 317 | 315 | 313 | 310 | 307 | 307 | 309 | 311 | - 6 | - 2 % |
 | › ENTPE | 165 | 164 | 163 | 160 | 158 | 158 | 171 | 185 | 20 | 12 % |
 | TOTAL Opérateurs EDMD | 20 237 | 19 791 | 19 578 | 19 312 | 19 266 | 19 374 | 19 502 | 19 790 | - 447 | - 2 % |
-<!-- /tableau -->
 
-Source : documents budgétaires. L’AFIT France et Geoderis (GIP) ne sont pas mentionnés dans le tableau, ne bénéficiant pas d’autorisation d’emploi sous plafond.
+- **Source** : documents budgétaires. L’AFIT France et Geoderis (GIP) ne sont pas mentionnés dans le tableau, ne bénéficiant pas d’autorisation d’emploi sous plafond.
+<!-- /tableau -->
 
 ###### B - Opérateur du programme 203 - L’Agence de financement des infrastructures de transport de France (AFIT France)
 

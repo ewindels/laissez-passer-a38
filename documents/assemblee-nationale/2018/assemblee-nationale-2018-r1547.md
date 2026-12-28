@@ -166,7 +166,7 @@ PRIME EXCEPTIONNELLE
 Cinq dispositifs de primes exceptionnelles ont été appliqués depuis 2006, renvoyant à la négociation collective leur mise en œuvre et la définition de leurs principaux paramètres.
 
 <!-- tableau id=p009-t292 pages=9 -->
-LES DISPOSITIFS ANTÉRIEURS DE PRIMES EXCEPTIONNELLES EXONÉRÉES
+- **Titre** : LES DISPOSITIFS ANTÉRIEURS DE PRIMES EXCEPTIONNELLES EXONÉRÉES
 
 | Intitulé | Source | Montant maximum exonéré de cotisations sociales |
 | --- | --- | --- |
@@ -176,7 +176,7 @@ LES DISPOSITIFS ANTÉRIEURS DE PRIMES EXCEPTIONNELLES EXONÉRÉES
 | ›› Bonus exceptionnel outre-mer | Loi du 27 mai 2009 pour le développement économique des outre-mer | 1 500 euros par an et par salarié* (appliqué jusqu’au 31 décembre 2013) |
 | ›› Prime de partage des profits | Loi de financement rectificative de la sécurité sociale pour 2011 | 1 200 euros par an et par salarié** Négociation obligatoire dans les entreprises de plus de 50 salariés ayant augmenté la part de rémunération du capital attribuée aux actionnaires Négociation facultative dans les entreprises de moins de 50 salariés |
 
-* : Exonération sociale à l’exception de la contribution sociale généralisée (CSG) et de la contribution au remboursement de la dette sociale (CRDS). ** : Exonération sociale à l’exception de la CSG, de la CRDS et du forfait social. Source : commission des affaires sociales.
+- **Note** : * : Exonération sociale à l’exception de la contribution sociale généralisée (CSG) et de la contribution au remboursement de la dette sociale (CRDS). ** : Exonération sociale à l’exception de la CSG, de la CRDS et du forfait social. Source : commission des affaires sociales.
 <!-- /tableau -->
 
 Prolongeant l’esprit des dispositifs antérieurs, la nouvelle prime de pouvoir d’achat se distinguera toutefois par l’ampleur de l’exonération sociale et son doublement par une exonération fiscale.
@@ -683,8 +683,9 @@ Le tableau suivant récapitule les fractions déductibles et non déductibles de
 
 FRACTIONS DE CSG DÉDUCTIBLES ET NON DÉDUCTIBLES
 
-<!-- tableau id=p029-t115 pages=29 unite="(en points)" -->
-SELON LES CATÉGORIES DE REVENUS
+<!-- tableau id=p029-t115 pages=29 -->
+- **Titre** : SELON LES CATÉGORIES DE REVENUS
+- **Unité** : (en points)
 
 | Catégories de revenus | CSG déductible | CSG non déductible | Total |
 | --- | --- | --- | --- |
@@ -696,7 +697,7 @@ SELON LES CATÉGORIES DE REVENUS
 | Revenus de remplacement exonérés | 0 | 0 | 0 |
 | Revenus du capital | 6,8 | 2,4 | 9,2* |
 
-* : Taux réduit de 0,7 point par l’article 26 de la LFSS 2019 (cf. infra). Source : commission des affaires sociales.
+- **Note** : * : Taux réduit de 0,7 point par l’article 26 de la LFSS 2019 (cf. infra). Source : commission des affaires sociales.
 <!-- /tableau -->
 
 - Le IV prévoit que la déductibilité à hauteur de 4,2 points s’applique à compter de l’imposition des revenus de l’année 2019, dans la généralité des cas, ou à compter de l’imposition des revenus de l’année 2020 dans le cas particulier de la CSG sur les revenus mentionnés au II bis de l’article L. 136-5 du code de la sécurité sociale.
@@ -808,10 +809,8 @@ La commission des affaires sociales a adopté à l’initiative de M. Boris Vall
 <!-- p. 35 -->
 <!-- entete-page: — 35 — -->
 
-# ANNEXE : TEXTES SUSCEPTIBLES D’ÊTRE MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
-
 <!-- tableau id=p035-t175 pages=35 -->
-ANNEXE : TEXTES SUSCEPTIBLES D’ÊTRE MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
+- **Titre** : ANNEXE : TEXTES SUSCEPTIBLES D’ÊTRE MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
 
 | Projet de loi › Article | Dispositions en vigueur modifiées › Codes et lois | Dispositions en vigueur modifiées › Numéro d'article |
 | --- | --- | --- |

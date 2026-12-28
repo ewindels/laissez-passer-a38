@@ -30,14 +30,13 @@ NOR : ECOE1902865L/Bleue-1
 ### 5 mars 2019
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 ## TABLE DES MATIÈRES
 
 INTRODUCTION GÉNÉRALE ____________________________________________________ 3
 
 <!-- tableau id=p002-t137 pages=2 -->
-Article 1er : Mise en place d’une taxation de certains services numériques fournis par les plus
+- **Titre** : Article 1er : Mise en place d’une taxation de certains services numériques fournis par les plus
 
 | entr | eprises actives dans le domaine numérique _________________________________ 4 |
 | --- | --- |
@@ -62,7 +61,6 @@ Article 2 : Mesure dérogatoire à la trajectoire de baisse du taux normal de l�
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # INTRODUCTION GÉNÉRALE
 
@@ -77,7 +75,6 @@ Le projet du Gouvernement vise précisément, compte tenu de l’urgence et sans
 Par ailleurs, au regard du contexte budgétaire actuel et compte tenu des mesures mises en place pour soutenir le pouvoir d’achat des ménages, il semble nécessaire d’infléchir la trajectoire de la baisse du taux de l’impôt sur les sociétés pour permettre d’accroître le rendement budgétaire de cet impôt en 2019.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 ## Article 1er : Mise en place d’une taxation de certains services numériques fournis par les plus grandes entreprises actives dans le domaine numérique
 
@@ -98,7 +95,6 @@ Ce constat, partagé aux niveaux européen et mondial1, a tout d’abord conduit
 [^2]: 2 Voir en particulier les directives n° 2008/8/CE du Conseil du 12 février 2008 modifiant la directive 2006/112/CE en ce qui concerne le lieu des prestations de services et n° (UE) 2017/2455 du Conseil du 5 décembre 2017 modifiant la directive 2006/112/CE et la directive 2009/132/CE en ce qui concerne certaines obligations en matière de taxe sur la valeur ajoutée applicables aux prestations de services et aux ventes à distance de biens.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 De telles évolutions n’ont toutefois pas pu, pour l’heure, être mises en œuvre en matière de fiscalité directe et plus spécifiquement de taxation des revenus nets (impôt sur les sociétés).
 
@@ -118,7 +114,6 @@ Elle a également activement soutenu la Commission européenne afin d’obtenir 
 [^4]: 4 Proposition de directive du Conseil concernant le système commun de taxe sur les services numériques applicable aux produits tirés de la fourniture de certains services numériques.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 ### 1.1.2 Cadre national
 
@@ -142,7 +137,6 @@ Israël a décidé en 2016 de taxer les services numériques fournis à des util
 De même, l’Inde a instauré en 2016 une taxe dite d’égalisation relative aux services de publicité fournis par des entreprises non établies à des preneurs assujettis indiens (BtoB). La taxe, au taux de 6 %, s’applique aux revenus bruts tirés de la publicité en ligne.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -171,7 +165,6 @@ représente une part croissante de la création de valeur au niveau national.
 À cette fin, il est envisagé la mise en place d’une taxe assise sur le chiffre d’affaires tiré de la fourniture de certains services numériques, inspirée du projet de directive proposé par la Commission européenne le 3 mars 2018. La version la plus large de ce projet, qui incluait non seulement certains revenus de la publicité en ligne, mais également de la vente de données et de l’intermédiation en ligne, est privilégiée, en adaptant certains paramètres afin de tenir compte de l’absence d’harmonisation européenne et de mieux répondre aux enjeux nationaux.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 La taxe ne vise pas la vente de biens ou de services aux consommateurs par internet, mais uniquement les revenus bruts tirés de certains services numériques.
 
@@ -195,7 +188,6 @@ Sont donc retenues deux catégories de services taxables caractérisés par la p
 [^5]: 5 Ces données peuvent être ou non des données personnelles. Le principal modèle de collecte de ces données est celui des moteurs de recherche, généralistes ou spécialisés (y compris les comparateurs), pour lesquels les mots-clefs renseignés sont une information directe sur l’intérêt immédiat du consommateur, qui est valorisable. Le modèle qui croît le plus est celui des réseaux sociaux, reposant sur le principe d’un partage par l’utilisateur d’informations le caractérisant. Enfin, de manière plus générale, le fonctionnement d’internet permet à tout éditeur d’un site internet de recueillir (ou de permettre à des tiers de recueillir) des informations sur le comportement d’un internaute qui consulte son site (cookies, pixels invisibles, …). Les données recueillies séparément sur chaque site peuvent être coordonnées pour suivre le comportement de l’internaute et adapter un contenu publicitaire sur la base de ce comportement.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 La vente à des tiers des données des internautes, qui permet d’améliorer l’efficacité des prestations de ciblage publicitaire, fait partie intégrante du modèle économique de ces prestations de ciblage publicitaire.
 
@@ -223,7 +215,6 @@ Pour cette raison, des règles de rattachement au territoire national plus direc
 - Un service de publicité sera regardé comme fourni en France au cours d’une année donnée si au moins un message publicitaire est affiché, au cours de cette même année, auprès d’un internaute localisé en France, quelles que soient les nationalités respectives de l’acheteur et du vendeur du service de publicité ;
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 - Un service de vente de données d’utilisateurs sera regardé comme fourni en France si cette vente porte sur des données générées ou collectées à partir de l’activité d’au moins un internaute localisé en France ;
 - Un service d’intermédiation permettant de réaliser, au moyen d’une interface numérique, des transactions entre utilisateurs sera regardé comme fourni en France au cours d’une année donnée si au moins l’une des transactions réalisées au cours de cette année implique un utilisateur localisé en France (acheteur ou vendeur) ;
@@ -246,7 +237,6 @@ En cohérence avec cet objet et avec le projet de directive susmentionnée, ne s
 [^7]: 7 Avis de l’Autorité de la concurrence n° 18-A-03 du 6 mars 2018 portant sur l’exploitation des données dans le secteur de la publicité sur internet (par. 224 à 240) - Avis de l’Autorité de la concurrence n° 10-A-29 du 14
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Ces barrières sont liées aux contraintes techniques propres à la collecte et au stockage de données. Comme le rappellent l’Autorité de la concurrence française et l’Autorité de la concurrence allemande, le Bundeskartellamt9, les données peuvent dans certains cas renforcer le pouvoir de marché de certains acteurs, en particulier lorsqu’elles sont rares, difficilement accessibles et faiblement substituables. En outre, la collecte de données peut imposer des coûts fixes importants liés à leur stockage.
 
@@ -265,7 +255,6 @@ décembre 2010 portant sur l’exploitation des données dans le secteur de la p
 [^10]: 10 Au sens où les investissements supplémentaires en capital et en main d’œuvre pour développer le service sont, en moyenne, plus rentables que ceux qui ont d’ores et déjà été réalisés. Dans cette situation, toutes choses égales par ailleurs, deux opérateurs présents sur le marché et proposant un même service n’ont pas la même capacité à capter la valeur générée par l’activité des internautes.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 Les effets de réseau, dits « directs »11, sont générés lorsque la satisfaction tirée d’un service croît à mesure que le nombre d’utilisateurs augmente. Par exemple, dans le cas des réseaux sociaux, l’existence d’une masse critique d’utilisateurs augmente considérablement le bénéfice tiré de l’inscription de nouveaux utilisateurs.
 
@@ -288,7 +277,6 @@ De même que les barrières à l’entrée, ces effets de réseau et leurs cons�
 [^16]: 16 Voir par exemple l’avis susmentionné du 6 mars 2018 de l’Autorité de la concurrence.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 3.4.1.4 Les éléments décrits ci-dessus tendent à expliquer des situations de fort décalage entre des acteurs en position prééminente et de petits acteurs. La situation des acteurs prééminents apparait d’autant plus favorable que les économies d’échelle sont généralement très importantes dans le secteur numérique et peuvent ainsi permettre de générer, selon la stratégie de l’opérateur, de plus fortes marges, d’accroître leurs investissements ou de pratiquer des tarifs peu élevés pour accroître la diffusion de leurs services.
 
@@ -303,7 +291,6 @@ Pour des motifs de simplicité, le respect de ces seuils est apprécié au titre
 [^17]: 17 Décision de la Commission européenne du 27 juin 2017 dans l’affaire Google Search (Shopping) n° AT.39740, point 287. 18 Parmi les vingt premiers outils de suivi et de collecte de données sur des sites tiers, douze sont exploités par Google. Voir Online Tracking : A 1-million-site Measurement and Analysis, S. Englehardt et A. Narayanan, Université de Princeton. 19 http://gs.statcounter.com/search-engine-market-share/all/france
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Afin de traduire de manière cohérente la capacité à intervenir sur les marchés en cause, ces seuils ne sont pas appréciés à l’échelle d’une société unique, mais à l’échelle de l’ensemble du groupe des entreprises mutuellement liées entre elles par une relation de contrôle. Il s’agit en effet de l’échelle pertinente d’appréciation d’une entité économique qui est dégagée par l’analyse concurrentielle20. En outre, il permet d’éviter le phénomène de morcellement de l’activité aux seules fins d’éluder la taxe.
 
@@ -330,7 +317,6 @@ Il résulte de ces choix que ne seront pas imposés lorsqu’ils ne commercialis
 [^23]: 23 Ces services permettent d’analyser la visibilité de la publicité, le contexte dans lequel elle s’insère (afin notamment d’éviter que les marques ne soient associées à des contenus concurrents ou inappropriés) et de repérer l’existence de fraudes (qui constituent un problème endémique de la publicité en ligne).
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 - Les éditeurs des sites et les personnes qui leur fournissent des services publicitaires24 ainsi que les intermédiaires techniques qui ne sont pas en relation directe avec les annonceurs ou les éditeurs25. En effet, sur le plan économique, les revenus de ces acteurs sont imputés sur les sommes versées par les annonceurs ou leurs mandataires et taxés entre les mains des prestataires auxquels ils recourent ;
 - Les annonceurs et les agences médias, qui accompagnent ces derniers dans la définition et la mise en œuvre de leur stratégie de communication et interviennent en tant que mandataire.
@@ -356,7 +342,6 @@ Dès lors qu’un même service fait intervenir une multitude d’internautes po
 [^26]: 26 Un « message publicitaire » correspond à un affichage publicitaire sur l’écran d’un internaute.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 - pour les autres services d’intermédiation : proportion des comptes actifs ouverts depuis la
 
@@ -382,7 +367,6 @@ Comme pour les autres taxes sur le chiffre d’affaires, il est prévu que les m
 [^29]: 29 Pour les assujettis mensualisés relevant du régime général. Des dates spécifiques s’appliquent pour les régimes spéciaux.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 De plus, il est prévu que les personnes non établies dans un État membre de l’Union européenne ou dans tout autre État partie à l'accord sur l’Espace économique européen ayant conclu avec la France une convention qui contient une clause d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales ainsi qu'une convention d'assistance mutuelle en matière de recouvrement de l'impôt désignent un représentant fiscal accrédité par les services des impôts.
 
@@ -405,7 +389,6 @@ L’article 299 définit les services numériques taxés, à savoir la publicit�
 L’article 299 bis fixe les règles de territorialité de la taxe, d’une part, pour les services taxés, et, d’autre part, pour les sommes encaissées en contrepartie de ces services. Ces règles sont fondées sur l’activité des internautes, indépendamment des critères de rattachement géographique afférents à ces sommes, à savoir en principe le lieu de localisation de l’internaute qui visualise la publicité, dont les données sont vendues ou qui utilise le service d’intermédiation.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 L’article 299 ter institue le fait générateur et l’exigibilité de la taxe à l’achèvement de chaque année civile au titre des sommes encaissées au cours de cette période en contrepartie des services taxables fournis en France. Il désigne le redevable comme la personne qui encaissera ces sommes.
 
@@ -435,7 +418,6 @@ Par ailleurs, elle ne fait pas partie du champ des taxes indirectes interdites p
 - Dans la mesure où l’ensemble des éléments de la taxe sont définis de façon à traiter de manière identique des personnes placées dans des situations comparables au regard de l’objectif de l’impôt, la mesure ne présente pas le caractère sélectif d’une aide d’État ou d’une discrimination cachée proscrite par les articles 49 et 56 du traité susmentionné ;
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 - Dès lors qu’elle n’a pas pour objet d’appréhender l’ensemble des opérations économiques réalisées en France, elle n’a pas le caractère d’une taxe sur le chiffre d’affaires assimilable à la taxe sur la valeur ajoutée, au sens de l’article 401 de la directive 2006/112/CE relative au système commun de la taxe sur la valeur ajoutée30 ;
 - A partir du moment où elle ne frappe pas, même indirectement, des produits soumis à accises (produits énergétiques, tabac, alcools), elle est compatible avec le régime général d’accise européen31. En effet, l’intermédiation pour la vente de ces produits fait l’objet d’une exonération expresse32 et les dépenses de publicité afférentes à ces produits ne présentent pas un lien direct et indissociable avec les quantités ou prix de ces derniers33.
@@ -461,7 +443,6 @@ Seules les grandes entreprises du secteur numérique ou les entreprises apparten
 [^33]: 33 Voir CJUE, 4 juin 2015, aff. C-5/14, Kernkraftwerke Lippe-Ems, par. 61 à 65.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Les entreprises taxées sont susceptibles de répercuter une partie de la taxe dans les prix des prestations qu’elles appliquent auprès d’autres entreprises. Une telle répercussion peut notamment être limitée par le souhait des redevables de ne pas dégrader leur compétitivité par rapport à leurs concurrents.
 
@@ -488,10 +469,9 @@ Le rendement au titre de l’année 2019 ainsi obtenu s’élève à environ 400
 [^36]: 36 Les perspectives présentées par plusieurs cabinets spécialisés font état d’une croissance comprise entre 4 % et 13 % pour la publicité en ligne : Magna prévoit une évolution de +13 % pour la publicité numérique en 2019 ; Dentsu Aegis network évalue à +12% la croissances des dépenses publicitaires digital en 2019 ; GoupM retient une variation de +4,3 % pour les investissement publicitaires digitaux en 2019. La taxe porte toutefois spécifiquement sur la publicité en ligne ciblée, le segment de la publicité en ligne qui concentre la totalité de la croissance du secteur, et dont la croissance, de 19 %, a été évaluée à partir des données de l’observatoire du syndicat des régies internet comme la somme de la publicité « search » et du « display programmatique » (réseau sociaux et hors réseau sociaux).
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 <!-- tableau id=p021-t146 pages=21 -->
-La chronique de rendement de la taxe due au titre de chaque année s’établit de la manière suivante (en M€) :
+- **Titre** : La chronique de rendement de la taxe due au titre de chaque année s’établit de la manière suivante (en M€) :
 
 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -511,7 +491,6 @@ La taxe ne frappera pas, sauf dans le cas résiduel des abonnements facturés pa
 Ses impacts indirects sur les prix à la consommation devraient être très limités. En tant qu’elle frappe les services de publicité en ligne, la taxe paraît peu susceptible, dans un contexte où les entreprises établissent leur budget publicitaire au sein d’enveloppes préétablies, d’être répercutée dans les prix aux consommateurs. En tant qu’elle frappe les plateformes de vente de biens ou de services, elle sera susceptible, selon le comportement des acteurs et la situation concurrentielle des différents marchés concernés, d’être partiellement répercutée dans le prix de ces biens ou services, mais uniquement à hauteur d’une fraction de la commission d’intermédiation, qui ne représente elle-même qu’une part limitée de ce prix.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 ### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -540,7 +519,6 @@ Conformément aux textes régissant leur statut, la nouvelle taxe :
 - Sera applicable dans les collectivités relevant de l’article 73 de la Constitution (Guadeloupe, Guyane, Martinique, La Réunion, Mayotte) ; ➢ Ne sera pas applicable dans les autres collectivités ultramarines.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 ## Article 2 : Mesure dérogatoire à la trajectoire de baisse du taux normal de l’impôt sur les sociétés
 
@@ -561,7 +539,6 @@ Le rendement budgétaire de l’impôt sur les sociétés a atteint en 2017 un m
 1.2 L’article 219 du code général des impôts fixe le taux normal de l'impôt sur les sociétés, le taux réduit d’imposition applicable aux petites et moyennes entreprises sous certaines conditions, ainsi que différents taux réduits d’imposition applicables à certains revenus.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Par ailleurs, le 1 de l’article 1668 du code général des impôts prévoit que les entreprises redevables de l'impôt sur les sociétés sont tenues de procéder au versement de quatre acomptes trimestriels provisionnels.
 
@@ -586,7 +563,6 @@ Une première option consisterait à modifier la trajectoire de la baisse du tau
 Une seconde option consisterait à infléchir la trajectoire de la baisse du taux de l'impôt sur les sociétés pour les entreprises redevables réalisant un chiffre d’affaires supérieur ou égal à 250 millions d’euros, en fixant pour 2019 le taux normal de l'impôt sur les sociétés à 33,1/3 % pour la fraction de bénéfice imposable supérieure à 500 000 euros par période de douze mois.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ### 3.2 DESCRIPTION DES AVANTAGES ET INCONVÉNIENTS DES DIFFÉRENTES OPTIONS
 
@@ -615,7 +591,6 @@ La mesure proposée ne concerne que les plus grandes entreprises réalisant un c
 D’après les données disponibles pour les exercices clos en 2017, la mesure proposée devrait concerner moins d’un millier d’entreprises.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 ### 4.2.3 Impacts budgétaires
 

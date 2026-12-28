@@ -128,10 +128,8 @@ Il convient enfin de noter que les critères de classement des subventions suive
 
 Un peu plus de 102 600 versements aux associations au niveau des programmes constituent le périmètre des versements décrit plus haut, qu’il s’agisse de subventions ou d’autres crédits dont notamment les prestations de service. Au total, les versements représentent 10,5 milliards d’euros, soit une moyenne de 102  700 € par versement d’un programme au siège d’une association ou à un de ses établissements. Le montant médian est, quant à lui, égal à 5 900 euros (pour la moitié des versements, le montant est inférieur ou égal à 5 900 euros).
 
-### RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
-
 <!-- tableau id=p008-t463 pages=8 -->
-RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
+- **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
 
 | Type de flux financier | Nombre de versements | Répartition en % | Montant en M€ | Montant en % du total | Montant moyen en € |
 | --- | --- | --- | --- | --- | --- |
@@ -148,10 +146,8 @@ Plus de 70 % des versements aux associations au niveau des programmes sont des 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2023 Effort financier de l’État en faveur des associations Orientations stratégiques 9 -->
 
-### RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
-
 <!-- tableau id=p009-t166 pages=9 -->
-RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
+- **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
 
 | Montant versé | Nombre de versements › Ensemble | Nombre de versements › dont subventions | Répartition en % › Ensemble | En % cumulé › Ensemble | Montant en M€ › Ensemble | Montant en M€ › dont subventions | Montant en % du total › Ensemble | Montant moyen en k€ › Ensemble | Montant moyen en k€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -174,10 +170,8 @@ Près des trois quarts (72,5 %) de l’ensemble des versements aux associations
 <!-- p. 10 -->
 <!-- entete-page: 10 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2023 -->
 
-### RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
-
 <!-- tableau id=p010-t574 pages=10-11 -->
-RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
+- **Titre** : RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
 
 | Missions du budget général | Montant des versements en M€ › Ensemble | Montant des versements en M€ › Subventions | En % du montant total › Ensemble | Nombre de versements › Ensemble | Nombre de versements › Subventions | en % du nombre total › Ensemble | Montant moyen en k€ › Ensemble | Montant moyen en k€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -294,8 +288,9 @@ Par voie de conséquence, les données sectorielles ne sont pas disponibles en l
 
 Les dépenses fiscales relatives aux associations sont celles qui peuvent concerner une association soit comme bénéficiaire de la mesure, soit comme tierce partie pour laquelle le bénéficiaire de la mesure peut bénéficier de la dépense fiscale quand il lui verse des fonds. Les associations ne sont pas forcément exclusivement concernées par les dépenses fiscales de cette liste.
 
-<!-- tableau id=p017-t294 pages=17-20 unite="(en millions d'euros)" -->
-Les informations sont extraites de l’annexe « Évaluation des voies et moyens» (tome 2).
+<!-- tableau id=p017-t294 pages=17-20 -->
+- **Titre** : Les informations sont extraites de l’annexe « Évaluation des voies et moyens» (tome 2).
+- **Unité** : (en millions d'euros)
 
 | Dépense fiscale | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- |
@@ -805,10 +800,8 @@ Les établissements situés dans les collectivités d'outre-mer et à l’étran
 <!-- p. 36 -->
 <!-- entete-page: 36 Effort financier de l’État en faveur des associations Description de la liste des crédits attribués PLF 2023 -->
 
-#### Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
-
 <!-- tableau id=p036-t138 pages=36 -->
-Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
+- **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
 
 | Nom de la colonne | Description du contenu |
 | --- | --- |

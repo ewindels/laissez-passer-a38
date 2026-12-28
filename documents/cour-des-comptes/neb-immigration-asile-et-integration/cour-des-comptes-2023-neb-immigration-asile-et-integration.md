@@ -522,10 +522,8 @@ Source : Cour des comptes
 
 ###### 1 - Les dépenses de fonctionnement (hors subventions pour charge de service public)
 
-###### exécution des dépenses de fonctionnement hors fonds de concours
-
 <!-- tableau id=p027-t172 pages=27 -->
-exécution des dépenses de fonctionnement hors fonds de concours
+- **Titre** : exécution des dépenses de fonctionnement hors fonds de concours
 
 | En CP, en M€ | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- |
@@ -535,9 +533,9 @@ exécution des dépenses de fonctionnement hors fonds de concours
 | Dépenses de fonctionnement de l'Etat (catégorie 31) | 1,1 | 1,4 | 4,1 | 29,3 |
 | Subventions pour charges de service public (catégorie 32) + Corrections CICC fonds européens | 244,1 | 232,2 | 252,3 | 257,0 |
 | Total dépenses de fonctionnement de l'État du programme 104 | 245,1 | 233,6 | 256,4 | 286,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, statistiques du ministère de l’intérieur de janvier 2024
+- **Source** : Cour des comptes, statistiques du ministère de l’intérieur de janvier 2024
+<!-- /tableau -->
 
 Le montant de l’exécution des dépenses de fonctionnement de la mission (catégories 31 et 32) en crédits de paiement (CP) était de 557,4 M€ en 2023 contre 410,8 M€ en 2022, soit une progression de +146,6 M€ (+35,6 %).
 
@@ -575,17 +573,15 @@ En 2023, les dépenses d’investissement des projets et systèmes numériques d
 
 5,6 M€ en CP. Il est lié à de moindres dépenses des programmes France visas et programme « Frontière sécurisée et fluide » (PFSF). Ces dépenses concernaient essentiellement les programmes Anef et France visas (dans une moindre mesure SI Visas) et totalisaient 22,9 M€ en AE et 22,5 M€ en CP. L’exécution en CP a atteint en fin d’exercice 16,9 M€ et 22,9 M€ en AE.
 
-###### exécution des dépenses d’investissement hors fonds de concours
-
 <!-- tableau id=p029-t227 pages=29 -->
-exécution des dépenses d’investissement hors fonds de concours
+- **Titre** : exécution des dépenses d’investissement hors fonds de concours
 
 | En CP, en M€ | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- |
 | Investissements (CP) du programme 303 | 34,05 | 24,83 | 47,15 | 30,35 |
-<!-- /tableau -->
 
-Source : Cour des comptes, statistiques du ministère de l’intérieur de janvier 2024
+- **Source** : Cour des comptes, statistiques du ministère de l’intérieur de janvier 2024
+<!-- /tableau -->
 
 ###### 3 - La prépondérance des dépenses d’intervention
 
@@ -604,10 +600,8 @@ Les dotations réglementées augmentent de 13 % (+55,3 M€) entre 2022 et 2023.
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### évolutions des dépenses d’intervention de la mission
-
 <!-- tableau id=p030-t138 pages=30 -->
-évolutions des dépenses d’intervention de la mission
+- **Titre** : évolutions des dépenses d’intervention de la mission
 
 | En CP, en M€ | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc.2022 | LFI 2023 | Exéc.2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,9 +620,9 @@ Les dotations réglementées augmentent de 13 % (+55,3 M€) entre 2022 et 2023.
 | CADA | 317,2 | 309,3 | 332,8 | 327,7 | 345,9 | 340,3 | 378,3 | 378,3 |
 | Centres provisoires d'hébergement | 81,9 | 79,1 | 81,9 | 78,8 | 81,9 | 85,6 | 110,0 | 102,9 |
 | Total dépenses d'intervention | 399,1 | 388,3 | 414,7 | 406,5 | 427,8 | 425,9 | 488,3 | 481,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, statistiques du ministère de l’intérieur de janvier 2024
+- **Source** : Cour des comptes, statistiques du ministère de l’intérieur de janvier 2024
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
@@ -650,19 +644,17 @@ A noter que cette erreur se retrouve également sur les charges à payer retativ
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### charges à payer par programme (en M€)
-
 <!-- tableau id=p032-t185 pages=32 -->
-charges à payer par programme (en M€)
+- **Titre** : charges à payer par programme (en M€)
 
 | Programme | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
 | 303 | 120 | 23 | 148 |
 | 104 | 2 | 1 | 1 |
 | Total de la mission | 122 | 24 | 149 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEF
+- **Source** : Cour des comptes, données DGEF
+<!-- /tableau -->
 
 #### B - La soutenabilité budgétaire à moyen terme : les restes à payer 2023 et 2024
 
@@ -683,19 +675,17 @@ A ce stade, le montant prévisionnel des restes à payer 2024 de la mission pour
 <!-- p. 33 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
-###### restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p033-t185 pages=33 -->
-restes à payer en fin d’exercice (en M€)
+- **Titre** : restes à payer en fin d’exercice (en M€)
 
 | Programme | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 303 | 155 | 320 | 413 | 310 | 356 | 841 |
 | 104 | 0 | 0 | 2 | 3 | 7 | 47 |
 | Total de la mission | 155 | 320 | 415 | 313 | 363 | 887 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEF
+- **Source** : Cour des comptes, données DGEF
+<!-- /tableau -->
 
 #### C - La programmation des crédits en PLF 2024 : une nouvelle impasse sur le financement de la crise des déplacés d’Ukraine
 
@@ -754,10 +744,8 @@ Comme depuis 2020, l’Afghanistan a représenté en 2023, le premier pays de pr
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### évolution 2022/2023 des 10 premiers pays pour la demande d’asile en guichet unique des demandeurs d’asile
-
 <!-- tableau id=p038-t199 pages=38 -->
-évolution 2022/2023 des 10 premiers pays pour la demande d’asile en guichet unique des demandeurs d’asile
+- **Titre** : évolution 2022/2023 des 10 premiers pays pour la demande d’asile en guichet unique des demandeurs d’asile
 
 | Nationalité | 2023 | Évolution 2022/2023 |
 | --- | --- | --- |
@@ -772,9 +760,9 @@ Comme depuis 2020, l’Afghanistan a représenté en 2023, le premier pays de pr
 | Russe | 4 164 | 62% |
 | Sri Lankaise | 3 566 | 79% |
 | Part des 10 nationalités | 58,50% | -2,1 pts |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur, site internet
+- **Source** : ministère de l’intérieur, site internet
+<!-- /tableau -->
 
 L’éloignement des personnes sous procédure Dublin a concerné moins de personnes qu’en 2022. Ainsi, 2 730 personnes en 2023 (contre 3 391 en 2022) ont effectivement quitté le territoire pour l’État membre responsable de leur demande. Ce chiffre ne comprend pas les demandeurs transférés après une interpellation ni l’ensemble des mineurs transférés avec leur famille.
 
@@ -792,10 +780,8 @@ LES POLITIQUES PUBLIQUES
 
 39
 
-###### évolution de la demande d’asile et de l’attribution de la protection internationale
-
 <!-- tableau id=p039-t151 pages=39 -->
-évolution de la demande d’asile et de l’attribution de la protection internationale
+- **Titre** : évolution de la demande d’asile et de l’attribution de la protection internationale
 
 |  | 2020 | 2021 | 2022 | 2023 données prov | Évolution 2022/2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -806,9 +792,9 @@ LES POLITIQUES PUBLIQUES
 | Décisions CNDA hors mineurs accompagnants | 42 025 | 68 403 | 67 142 | 66 358 | -1,2% |
 | Attribution de l'asile par la CNDA hors mineurs accompagnants | 10 254 | 15 112 | 14 457 | 13 606 | -5,9% |
 | Total attribution de l'asile hors mineurs accompagnants | 31 120 | 51 031 | 53 342 | 58 085 | 8,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les statistiques du ministère de l’intérieur de janvier 2024
+- **Source** : Cour des comptes, d’après les statistiques du ministère de l’intérieur de janvier 2024
+<!-- /tableau -->
 
 Si l’Office n’a pas atteint la cible de 160 000 décisions prévue en LFI 2023, il est néanmoins parvenu à augmenter légèrement son activité décisionnelle. Contrairement à 2022, l’Ofpra n’a pas amélioré l’état de son stock de demandes à traiter. Face à l’augmentation du nombre de demandes d’asile, ce dernier est passé de 49 491 en début d’année, à 53 370 au 31 décembre 2023. Le stock a vieilli en 2023, en passant de 3,1 mois d’âge moyen à la fin décembre 2022, à 3,5 mois l’année d’après.
 
@@ -907,10 +893,8 @@ Le programme 177 a financé l’accès au logement des BPT ainsi que les opérat
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### évolution des dispositifs d’hébergement entre 2022 et 2023
-
 <!-- tableau id=p044-t138 pages=44 -->
-évolution des dispositifs d’hébergement entre 2022 et 2023
+- **Titre** : évolution des dispositifs d’hébergement entre 2022 et 2023
 
 | Dispositif et public concerné › Centre d’accueil et d’examen des situations (CAES) |  | Nombre total de places ouvertes en 2022 › 4 091 places sur le P. 303 › 500 places | 5 825 places sur le P. 303 | Nombre total de places ouvertes en 2023 › 5 825 places sur le P. 303 | 26,95 € hors IDF / 33,95 € en IDF | Coût cible à la journée en 2023 › 26,95 € hors IDF / 33,95 € en IDF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -924,9 +908,9 @@ Le programme 177 a financé l’accès au logement des BPT ainsi que les opérat
 | › |  | 1 051 sur le P. 303 |  |  |  |  |
 | › |  | 1 000 sur le P. 363 |  |  |  |  |
 | ›› Dispositifs d'hébergement des BPT (hors DNA) | 20 000 places au 31/12/2022 |  | 13 187 places au 31/12/2023 (P. 303) |  |  | 30,20 € |
-<!-- /tableau -->
 
-Source : statistiques de la DGEF
+- **Source** : statistiques de la DGEF
+<!-- /tableau -->
 
 <!-- p. 45 -->
 
@@ -934,10 +918,8 @@ LES POLITIQUES PUBLIQUES
 
 45
 
-###### occupation des places d’hébergement de la mission en 2023
-
 <!-- tableau id=p045-t138 pages=45 -->
-occupation des places d’hébergement de la mission en 2023
+- **Titre** : occupation des places d’hébergement de la mission en 2023
 
 |  | Places occupées | Taux d'occupatio n | BPI en présence indue | Taux de présence indue des BPI | Déboutés en présence indue | Taux de présence indue des déboutés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -947,9 +929,9 @@ occupation des places d’hébergement de la mission en 2023
 | PRAHDA | 5 351 | 98,7 % | 283 | 5,5 % | 233 | 4,5 % |
 | CPH | 10 655 | 97,6 % | s/o | s/o | s/o | s/o |
 | TOTAL | 112 726 | 97,4 % | 10 629 | 12,1% | 5 860 | 6,5 % |
-<!-- /tableau -->
 
-Source : Ofii, au 31 décembre 2023
+- **Source** : Ofii, au 31 décembre 2023
+<!-- /tableau -->
 
 #### E - L’orientation vers l’hébergement d’urgence de droit commun
 
@@ -1090,10 +1072,8 @@ LES POLITIQUES PUBLIQUES
 
 51
 
-###### évolution des dépenses du programme 104 (en M€)
-
 <!-- tableau id=p051-t138 pages=51 -->
-évolution des dépenses du programme 104 (en M€)
+- **Titre** : évolution des dépenses du programme 104 (en M€)
 
 | en M€ | Exécution › 2021 › AE | Exécution › 2021 › CP | Exécution › 2022 › AE | Exécution › 2022 › CP | LFI 2023 › 2023 › AE | LFI 2023 › 2023 › CP | Exécution 2023 › 2023 › AE | Exécution 2023 › 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1105,9 +1085,9 @@ LES POLITIQUES PUBLIQUES
 | Actions d'intégration en faveur des réfugiés | 61,22 | 61,19 | 53,04 | 52,92 | 11,91 | 11,91 | 44,75 | 44,74 |
 | Actions spécifiques d'intégration des réfugiés |  |  | 20,35 | 16,06 | 68,48 | 68,48 | 77,62 | 37,70 |
 | Total | 443,11 | 442,25 | 482,23 | 478,25 | 543,09 | 543,15 | 576,38 | 536,14 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les données du ministère de l’intérieur
+<!-- /tableau -->
 
 #### B - La lente montée en charge du programme Agir
 
@@ -1185,10 +1165,8 @@ La mission bénéficie de crédits du Fonds européen Asile, immigration et int�
 
 Le tableau ci-dessous détaille l’exécution 2023 des fonds européens rattachés à la mission par fonds de concours.
 
-###### gestion des fonds de concours 2023 pour les programmes 104 et 303 (en M€)
-
 <!-- tableau id=p054-t511 pages=54 -->
-gestion des fonds de concours 2023 pour les programmes 104 et 303 (en M€)
+- **Titre** : gestion des fonds de concours 2023 pour les programmes 104 et 303 (en M€)
 
 | Fonds de concours (M€) | 2022 Mission IAI › AE | 2022 Mission IAI › CP | 2023 Mission IAI › AE | 2023 Mission IAI › CP | Écart 2023-2022 › AE | Écart 2023-2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1219,9 +1197,9 @@ LES POLITIQUES PUBLIQUES
 | dt fonds européens (Fami, FSI) | 61,6 | 64 | 77,6 | 72,2 | 16 | 8,2 |
 | dt REM | - | - | - | - | - | - |
 | Reports vers N+1 (ou "reports sortants") |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses du ministère de l’intérieur
+- **Source** : Cour des comptes à partir des réponses du ministère de l’intérieur
+<!-- /tableau -->
 
 La programmation de la mission pour l’année 2023 était de 179,4 M€.
 
@@ -1262,19 +1240,17 @@ Deux opérateurs sont rattachés à la mission :
 
 Pour le financement de leurs dépenses de personnel et de fonctionnement, l’Ofpra et l’Ofii perçoivent une subvention de l’État pour charges de service public.
 
-###### les subventions pour charges de service public de l’Ofpra et l’Ofii
-
 <!-- tableau id=p057-t562 pages=57 -->
-les subventions pour charges de service public de l’Ofpra et l’Ofii
+- **Titre** : les subventions pour charges de service public de l’Ofpra et l’Ofii
 
 | Focus sur la SCSP | LFI 2022 | Mouvements 2022 (DA, LFR1, PLFR2) | Exéc.2022 | LFI 2023 | Mouvements 2023 | Exéc. 2023 (Prov) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OFPRA (303) (à compter de 2023 y/c SCI) | 93,2 | 0,6 | 92,3 | 103,5 | 0 | 99,1 |
 | OFII (104) | 244,1 |  | 221,7 | 252,30 | 20,63 | 256,97 |
 | Total | 337,3 | 0,6 | 314,0 | 355,8 | 20,6 | 356,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les données du ministère de l’intérieur
+<!-- /tableau -->
 
 Pour le programme 303, l’Ofpra a connu plusieurs notifications de crédits pour l’exercice 2023.
 
@@ -1333,10 +1309,8 @@ Ainsi, un total de 290 M€ a été versé à l’Ofii sur l’ensemble de ces a
 
 En 2023, l’Ofii a bénéficié de 24,6 M€ en provenance du programme 104 et de fonds européens à travers les fonds Fami. 388,6 M€ ont été également transférés du programme 303 à l’Ofii au titre de la prise en charge de l’allocation pour demandeur d’asile dont 5,17 M€ au titre des frais de gestion de cette allocation. La gestion de l’Ada est assurée par l’Ofii et son versement aux bénéficiaires par l’Agence de service et de paiement (ASP).
 
-###### évolution du financement apporté à l’Ofii par le budget de l’État (en M€)
-
 <!-- tableau id=p059-t516 pages=59-60 -->
-évolution du financement apporté à l’Ofii par le budget de l’État (en M€)
+- **Titre** : évolution du financement apporté à l’Ofii par le budget de l’État (en M€)
 
 |  | CP en M€ | Exécution 2020 | Exécution 2021 | Exécution 2022 | LFI | 2023 | 2023 › Exécution | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1351,7 +1325,7 @@ En 2023, l’Ofii a bénéficié de 24,6 M€ en provenance du programme 104 et 
 | autres * |  |  |  | 0,5 |  |  | 24,6 |  |
 | Total |  | 696,02 | 634,58 | 744,85 |  | 591,90 | 743,4 | 551,60 |
 
-* : Le remboursement à l’Ofii des transports en train des demandeurs d’asile aux pôles régionaux (PRD) s’inscrit désormais au titre de la SCSP. Les autres transferts correspondent au versement du solde d’une subvention cofinancée au titre du Fami. Source : rapport annuel de performance et projet annuel de performance
+- **Note** : * : Le remboursement à l’Ofii des transports en train des demandeurs d’asile aux pôles régionaux (PRD) s’inscrit désormais au titre de la SCSP. Les autres transferts correspondent au versement du solde d’une subvention cofinancée au titre du Fami. Source : rapport annuel de performance et projet annuel de performance
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -1394,19 +1368,17 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’IMMIGRATION, DE L’A
 
 En LFI 2023, les effectifs de l’Ofpra s’élèvent à 1 011 ETPT soit + 8 ETPT par rapport à la LFI 2022. Selon les données provisoires de l’établissement, le plafond d’emplois a été exécuté à hauteur de 1 001 ETPT, soit –10 ETPT par rapport au plafond d’emplois notifié. L’écart entre la LFI et l’exécution s’explique notamment par des difficultés à recruter des officiers de protection.
 
-###### évolution des plafond et schéma d’emplois de l’Ofpra
-
 <!-- tableau id=p061-t259 pages=61 -->
-évolution des plafond et schéma d’emplois de l’Ofpra
+- **Titre** : évolution des plafond et schéma d’emplois de l’Ofpra
 
 | en ETPT | 2020 | 2021 | 2022 | 2023 (source : donnée provisoire du compte financier non validée par le CA) | Évolution 2023/2022 |
 | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois opérateurs | 1 005 | 1 003 | 1 003 | 1 011 | 1 % |
 | Exécution du plafond d'emplois opérateurs | 910 | 995 | 990 | 1 001 | 1,1 % |
 | Écart (plafond - exécution) | -95 | -8 | -13 | -10 | -23 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les réponses du ministère de l’intérieur
+<!-- /tableau -->
 
 Pendant plusieurs années, l’Ofpra a bénéficié de création de postes en nombre conséquent (principalement +115 en LFI 2016, +140 en LFI 2017 ; +200 en LFI 2020 dont 150 emplois d’officiers de protection dédiés à l’instruction des demandes d’asile et 50 emplois pour les services d’appui à l’instruction et de soutien,).
 
@@ -1417,19 +1389,17 @@ En LFI 2024, le niveau des ETPT progresse de + 25 ETPT pour atteindre 1 036 afin
 
 ###### 2 - L’Office français de l’immigration et de l’intégration
 
-###### évolution des plafond et schéma d’emplois de l’Ofii
-
 <!-- tableau id=p062-t172 pages=62 -->
-évolution des plafond et schéma d’emplois de l’Ofii
+- **Titre** : évolution des plafond et schéma d’emplois de l’Ofii
 
 | en ETPT | 2020 | 2021 | 2022 | 2023 | Évolution 2023/2022 |
 | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois opérateurs | 1 168 | 1 168 | 1 208 | 1 217 | 1 % |
 | Exécution du plafond d'emplois opérateurs | 1 143,7 | 1 156,6 | 1 200 | 1 202 | 0 % |
 | Écart (plafond - exécution) | -24 | -11 | -8 | -15 | 88 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les réponses du ministère de l’intérieur
+<!-- /tableau -->
 
 Le plafond d’emplois de l’Ofii s’élève à 1 196 ETPT en LFI 2023 soit + 9 ETPT par rapport à la LFI 2022. Les 9 emplois supplémentaires pour 2023 sont dédiés au recrutement de personnels infirmiers qui sont intervenus dans la cadre de la procédure « étrangers malades » pour l’extension de l’expérimentation du rendez-vous santé (RVS).
 
@@ -1545,10 +1515,8 @@ ANNEXES
 
 67
 
-##### Annexe n° 2 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p067-t143 pages=67 -->
-Annexe n° 2 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

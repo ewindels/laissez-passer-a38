@@ -437,7 +437,7 @@ pour l’apprentissage versée par le compte d’affectation spéciale « Financ
 L’effort financier de l’État doit aussi être mesuré au regard des dépenses fiscales auxquelles il consent en faveur de la formation professionnelle.
 
 <!-- tableau id=p015-t642 pages=15 -->
-Le tableau ci-dessous retrace le montant estimé des dépenses fiscales qui concourent aux politiques de formation professionnelle :
+- **Titre** : Le tableau ci-dessous retrace le montant estimé des dépenses fiscales qui concourent aux politiques de formation professionnelle :
 
 | en M€ | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 |
 | --- | --- | --- | --- |
@@ -552,7 +552,7 @@ Par ailleurs, l’État a mis en place plusieurs dispositifs d’aides à destin
 - la prime à l’apprentissage et l’aide au recrutement d’un apprenti supplémentaire. Ces deux aides sont versées par les conseils régionaux, avec compensation par l’État à hauteur de 1 000 € par apprenti, sous forme d’affectation de ressource fiscale.
 
 <!-- tableau id=p018-t494 pages=18 -->
-La ressource régionale pour l’apprentissage et l’ensemble de ces aides représentent un total de financement de 4,2 Md€ par an en moyenne sur 2016-2018.
+- **Titre** : La ressource régionale pour l’apprentissage et l’ensemble de ces aides représentent un total de financement de 4,2 Md€ par an en moyenne sur 2016-2018.
 
 |  | Bénéficiaires finaux | Exécution 2016 | LFI 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- |
@@ -630,7 +630,7 @@ Enfin, la dépense des fonctions publiques d’État, territoriale et hospitali�
 ##### Tableau 1. Dépense globale par financeur final (y compris investissement)
 
 <!-- tableau id=p021-t394 pages=21 -->
-En millions d’euros (M€)
+- **Titre** : En millions d’euros (M€)
 
 | Entreprises (hors dépenses directes) › Régions |  | 2014 › 7 992 4 500 3 748 116 2 135 1 865 270 1 362 | 2015 › 7 677 4 647 3 483 113 2 104 1 872 232 1 403 | 30,8 18,7 14,0 0,5 8,4 7,5 0,9 5,6 | Structure › 2015 › (en %) › 30,8 18,7 14,0 0,5 8,4 7,5 0,9 5,6 | -3,9 3,3 -7,1 -2,8 -1,5 0,4 -14,4 3,0 | Évolution › 2015 / 2014 › (en %) › -3,9 3,3 -7,1 -2,8 -1,5 0,4 -14,4 3,0 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -642,9 +642,9 @@ En millions d’euros (M€)
 | TOTAL (hors fonctions publiques pour leurs propres agents) |  | 19 853 | 19 427 |  | 78,0 |  | -2,1 |
 | Fonctions publiques pour leurs propres agents |  | 5 481 | 5 469 |  | 22,0 |  | -0,2 |
 | TOTAL (y compris fonctions publiques pour leurs propres agents) |  | 25 334 | 24 896 |  | 100,0 |  | -1,7 |
-<!-- /tableau -->
 
-Lecture : en 2015, les entreprises (hormis leurs dépenses directes) dépensent globalement 7 677 millions d'euros (7,7 milliards d'euros) pour la formation professionnelle continue et l'apprentissage. Champ : France entière Source : Dares
+- **Lecture** : en 2015, les entreprises (hormis leurs dépenses directes) dépensent globalement 7 677 millions d'euros (7,7 milliards d'euros) pour la formation professionnelle continue et l'apprentissage. Champ : France entière Source : Dares
+<!-- /tableau -->
 
 #### 1.2. La dépense des entreprises, hors dépenses directes, est en retrait
 
@@ -676,7 +676,7 @@ La dépense pour les dispositifs ciblés sur les jeunes représente 30,6% de la 
 ##### Tableau 2. Dépense des entreprises, des organismes collecteurs et du fonds paritaire de sécurisation des parcours professionnels (FPSPP)
 
 <!-- tableau id=p022-t391 pages=22 -->
-En millions d’euros (M€)
+- **Titre** : En millions d’euros (M€)
 
 |  |  |  | Montant des dépenses en 2014 |  | Montant des dépenses en 2015 |  | Structure › 2015 › (en %) |  | Évolution › 2015 / 2014 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -697,11 +697,9 @@ En millions d’euros (M€)
 | Investissement |  |  | 50 |  | 57 |  | 0,7 |  | 15,1 |
 | Total entreprises, organismes collecteurs et FPSPP |  |  | 7 992 |  | 7 677 |  | 100,0 |  | -3,9 |
 
-* contrats de sécurisation professionnelle (CSP) et préparation opérationnelle à l’emploi (POE).
-
-Champ : France entière.
-
-Source : Dares.
+- **Note** : * contrats de sécurisation professionnelle (CSP) et préparation opérationnelle à l’emploi (POE).
+- **Champ** : France entière.
+- **Source** : Dares.
 <!-- /tableau -->
 
 [^5]: 5 Les montants consacrés soit pratiquement le même montant pour la POE collective alors que ceux consacrés à la POE individuelle diminuent (30,8 M€ en 2014 à 29,0 M€ en 2015). 6 Le FPSPP a versé 121,4 M€ au titre du CPF dont 75,2 M€ à Pôle Emploi et 46,2 M€ aux régions.
@@ -723,10 +721,8 @@ En revanche, comme en 2014, les financements des stages de formation suivis par 
 
 De même, les dépenses relatives aux stages de formation à destination des personnes de plus de 26 ans en recherche d’emploi (plus d’un quart des dépenses des Régions) augmentent de 22,4 %. Cette forte progression en 2015 provient notamment de la poursuite du mouvement de décentralisation des dépenses de formation des publics fragiles vers les Régions. Ainsi, en vertu de la loi du 5 mars 2014, les Régions héritent-elles de la rémunération des stagiaires des Centres de Rééducation Professionnelle (en faveur des personnes handicapées) et de la pleine responsabilité de l’organisation de la formation des détenus. Contrairement aux jeunes, la progression des rémunérations des personnes en recherche d’emploi entrant en formation professionnelle (hors formations sanitaires et sociales) est inférieure à celle des frais pédagogiques10 (+21,0 % contre +23,1 %).
 
-##### Tableau 3. Dépense des conseils régionaux par public bénéficiaire
-
 <!-- tableau id=p023-t441 pages=23 -->
-Tableau 3. Dépense des conseils régionaux par public bénéficiaire
+- **Titre** : Tableau 3. Dépense des conseils régionaux par public bénéficiaire
 
 | En millions d’euros (M€) |  | Montant des › dépenses en | Montant des › dépenses en | Montant des › dépenses en 2015 | Montant des › dépenses en 2015 | En millions d’euros (M€) › Structure › 2015 | En millions d’euros (M€) › Évolution › 2015 / 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -752,9 +748,8 @@ Tableau 3. Dépense des conseils régionaux par public bénéficiaire
 | Pour les agents du secteur public |  |  | 93 |  | 108 | 2,3 | 15,2 |
 | Total Régions avec secteur public |  |  | 4 593 |  | 4 755 | 100,0 | 3,5 |
 
-Champ : France entière.
-
-Source : Dares.
+- **Champ** : France entière.
+- **Source** : Dares.
 <!-- /tableau -->
 
 [^9]: 9 Il s’agit de deux aides versées par les régions aux employeurs embauchant un apprenti. Leur montant est d’au moins 1 000 euros par an et par apprenti. La « prime à l’apprentissage », versée par chaque année de cycle, concerne les entreprises de moins de 11 salariés concluant des contrats d’apprentissage. La « prime à l’apprentissage pour le premier ou nouvel apprenti » concerne les entreprises employant jusqu’à 249 salariés et n’est versée qu’une seule année. Les deux dispositifs se cumulent pour les entreprises de moins de 11 salariés. Mis en place le 1er janvier 2014, ils s’inscrivent dans la continuité de l’indemnité compensatrice forfaitaire, supprimée fin 2013, qui était versée quelle que soit la taille de l’entreprise et par chaque année de cycle. A ces deux aides s’ajoutent d’autres aides destinés aux employeurs comme, par exemple, la formation des maîtres d’apprentissage. 10 Pour les dispositifs ciblés sur les jeunes et les personnes en recherche d’emploi, le montant des coûts pédagogiques des stages de formation financés par les Régions est net des financements du FPSPP vers les Régions au titre des heures acquises CPF et de l’abondement exceptionnel de 100 heures, soit 46,2 M€.
@@ -774,10 +769,8 @@ Enfin, en 2015, la dépense de l’État en faveur des actifs occupés du secteu
 
 Outre son intervention directe dans la formation continue, l’État a également transféré des crédits en direction des Régions, notamment dans le cadre du transfert de compétences en application de la loi du 5 mars 2014 et des entreprises13 (cf. encadré 3, tableau B).
 
-##### Tableau 4. Dépense de l’État par public bénéficiaire
-
 <!-- tableau id=p024-t423 pages=24 -->
-Tableau 4. Dépense de l’État par public bénéficiaire
+- **Titre** : Tableau 4. Dépense de l’État par public bénéficiaire
 
 | En millions d’euros (M€) |  | Montant des dépenses en 2014 | Montant des dépenses en 2014 | En millions d’euros (M€) › Montant des dépenses en 2015 | En millions d’euros (M€) › Montant des dépenses en 2015 | En millions d’euros (M€) › Structure › 2015 › (en %) | En millions d’euros (M€) › Structure › 2015 › (en %) | En millions d’euros (M€) › Évolution › 2015 / 2014 › (en %) | En millions d’euros (M€) › Évolution › 2015 / 2014 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -808,7 +801,7 @@ Tableau 4. Dépense de l’État par public bénéficiaire
 <!-- entete-page: PLF 2018 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 25 -->
 
 <!-- tableau id=p025-t133 pages=25 -->
-En millions d’euros (M€)
+- **Titre** : En millions d’euros (M€)
 
 |  | Montant des dépenses en › 2014 | Montant des dépenses en › 2015 | Structure 2015 › (en %) | Évolution 2015 / 2014 › (en %) |
 | --- | --- | --- | --- | --- |
@@ -844,7 +837,7 @@ En 2015, les dépenses de fonctionnement en faveur des agents hospitaliers conti
 ##### Tableau 5. Dépense des fonctions publiques pour leurs agents
 
 <!-- tableau id=p026-t140 pages=26 -->
-En millions d’euros (M€)
+- **Titre** : En millions d’euros (M€)
 
 |  | 2014* | 2015* | Structure en 2015 › (en %) | Évolution 2015 / 2014 › (en %) |
 | --- | --- | --- | --- | --- |
@@ -858,7 +851,7 @@ En millions d’euros (M€)
 | des agents de la FPH | 362 | 382 | 20,3 | 5,5 |
 | Dont total frais de fonctionnement du secteur public (hors militaires) | 1 895 | 1 880 | 100,0 | -0,8 |
 
-* Données partiellement estimées pour la formation des militaires
+- **Note** : * Données partiellement estimées pour la formation des militaires
 <!-- /tableau -->
 
 #### 1.6. Les dépenses de Pôle emploi et de l’Unédic sont stables
@@ -894,7 +887,7 @@ Dans un contexte de hausse du chômage, l’effort de formation en faveur des pe
 ##### Tableau 6. Dépense globale par public bénéficiaire
 
 <!-- tableau id=p028-t133 pages=28 -->
-En millions d’euros (M€)
+- **Titre** : En millions d’euros (M€)
 
 |  | 2014 | 2015 | Structure en 2015 › (en %) | Évolution 2015/2014 › (en %) |
 | --- | --- | --- | --- | --- |
@@ -908,13 +901,13 @@ En millions d’euros (M€)
 | Investissement*** | 326 | 336 | 1,3 | 3,0 |
 | TOTAL | 25 334 | 24 896 | 100,0 | -1,7 |
 
-* Une partie des dépenses bénéficiant aux jeunes sont classées avec les actifs occupés (plan de formation,...) ou les personnes en recherche d’emploi (jeunes bénéficiant de l’Aref, ...). ** Hors investissement. *** Y compris l'investissement pour les agents du secteur public. Champ : France entière. Source : Dares.
+- **Note** : * Une partie des dépenses bénéficiant aux jeunes sont classées avec les actifs occupés (plan de formation,...) ou les personnes en recherche d’emploi (jeunes bénéficiant de l’Aref, ...). ** Hors investissement. *** Y compris l'investissement pour les agents du secteur public. Champ : France entière. Source : Dares.
 <!-- /tableau -->
 
 ##### Tableau 7. Dépense des financeurs finaux par public bénéficiaire en 2015
 
 <!-- tableau id=p028-t370 pages=28 -->
-En milliards d’euros (Md€)
+- **Titre** : En milliards d’euros (Md€)
 
 |  | Apprentis | Dispositifs ciblés sur les jeunes | Dispositifs ciblés sur les jeunes | Dispositifs ciblés sur les jeunes › Jeunes en insertion | Personnes en recherche d’emploi | Actifs occupés du privé | Agents publics | Total | Répartition (en %) › Dispositifs ciblés sur les jeunes | Répartition (en %) › Personnes en recherche d’emploi | Répartition (en %) › Actifs occupés du privé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,13 +921,10 @@ En milliards d’euros (Md€)
 | Total |  | 5,61 |  | 2,20 | 4,91 | 6,70 | 5,47 | 24,90 | 100,0 | 100,0 | 100,0 |
 | pour les personnes en recherche d’emploi et 4,45 Md€ pour la formation continue des salariés du secteur privé (hors dépenses directes). |  |  |  |  |  |  |  |  |  |  |  |
 
-Note : dans ce tableau, l’investissement est ventilé par public, d’où de légers écarts par rapport aux tableaux précédents.
-
-Lecture : en 2015, les entreprises ont dépensé 1,28 Md€ pour les apprentis, 1,13 Md€ pour les jeunes en insertion professionnelle (alternance..), 0,82 Md€
-
-Champ : France entière.
-
-Source : Dares.
+- **Note** : dans ce tableau, l’investissement est ventilé par public, d’où de légers écarts par rapport aux tableaux précédents.
+- **Lecture** : en 2015, les entreprises ont dépensé 1,28 Md€ pour les apprentis, 1,13 Md€ pour les jeunes en insertion professionnelle (alternance..), 0,82 Md€
+- **Champ** : France entière.
+- **Source** : Dares.
 <!-- /tableau -->
 
 ##### Pour en savoir plus
@@ -1069,10 +1059,8 @@ Ces dépenses correspondent au montant de la taxe d’apprentissage assise sur l
 
 Le fonds social européen (FSE) intervient en complément de financements nationaux, régionaux, publics ou privés, dans un but de cohésion économique et sociale entre les différentes régions de l’Union européenne. (tableau B). À ce titre, il peut être sollicité pour cofinancer des actions de formation professionnelle. Les financements servant exclusivement à la formation sont parfois difficiles à isoler, car le champ d’action du FSE inclut d’autres types de dépenses. Les contributions comptabilisées ici ne prennent en compte que celles au titre des programmes PON FSE (Programme Opérationnel National) et du PO IEJ (Programme Opérationnel Initiative Emploi des Jeunes).
 
-##### Tableau B : Transferts entre financeurs en 2015
-
 <!-- tableau id=p031-t662 pages=31 -->
-Tableau B : Transferts entre financeurs en 2015
+- **Titre** : Tableau B : Transferts entre financeurs en 2015
 
 | Vers De | État | Régions | Entreprises | Organismes paritaires collecteurs agréés | Organismes collecteurs de la taxe d'apprentissage | ons d’euros (M€) › Autres publics (associations, CT, …) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1081,7 +1069,7 @@ Tableau B : Transferts entre financeurs en 2015
 | Entreprises / FPSPP |  |  |  | 6 849 | 2 910 |  |
 | Fonds social européen | 113 | 14 | 3 | 175 |  | 111 |
 
-Champ : France entière. Sources : budget exécuté et rapport annuel de performance (RAP) de la mission « travail et emploi », Enquête Dares auprès des Conseils Régionaux, etats statistiques et financiers des organismes paritaires collecteurs agréés, annexe au projet de loi de finances « formation professionnelle », DGEFP - Sous-direction Europe et International, Direction générale des collectivités locales.
+- **Champ** : France entière. Sources : budget exécuté et rapport annuel de performance (RAP) de la mission « travail et emploi », Enquête Dares auprès des Conseils Régionaux, etats statistiques et financiers des organismes paritaires collecteurs agréés, annexe au projet de loi de finances « formation professionnelle », DGEFP - Sous-direction Europe et International, Direction générale des collectivités locales.
 <!-- /tableau -->
 
 (1) Les deux premières tailles d’entreprises sont modifiées en 2016 et deviennent respectivement « moins de 11 salariés » et de « 11 à 49 salariés ».
@@ -1170,7 +1158,7 @@ Les chiffres de l'année 2015 sont susceptibles d'être révisés à la marge lo
 En 2016, les Régions (hors Guadeloupe et Guyane) ont consacré 5,53 Md€ à la formation professionnelle, à l’apprentissage et à l’accueil, l’information et l’orientation, soit une hausse de 1 % par rapport à 2015 (évolution à champ constant, i.e. hors Guadeloupe et Guyane).
 
 <!-- tableau id=p034-t266 pages=34 -->
-Dépenses des Régions consacrées à la formation professionnelle, à l'apprentissage, et à l'orientation en 2016 (en milliers d’euros)
+- **Titre** : Dépenses des Régions consacrées à la formation professionnelle, à l'apprentissage, et à l'orientation en 2016 (en milliers d’euros)
 
 |  | Formation professionnelle continue | Apprentissage | Accueil, information, orientation et accompagnement | Formations sanitaires et sociales | Etudes et évaluation | Dépenses totales |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1194,9 +1182,9 @@ Dépenses des Régions consacrées à la formation professionnelle, à l'apprent
 | Martinique | 13 087 | 10 232 | 2 732 | 6 406 | 0 | 32 457 |
 | Mayotte | 4 125 | 1 241 | 784 | 1 232 | 0 | 7 382 |
 | Total France entière (hors Guadeloupe et Guyane) | 2 279 872 | 1 963 348 | 165 226 | 1 116 840 | 5 225 | 5 530 511 |
-<!-- /tableau -->
 
-Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane nd : non disponible
+- **Source** : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane nd : non disponible
+<!-- /tableau -->
 
 Les dépenses de formation professionnelle continue (hors Guadeloupe et Guyane) constituent en 2016 le poste de dépenses le plus important (41,2 %), et davantage encore suite à la loi du 5 mars 2014, qui confie aux Régions la prise en charge de publics spécifiques (personnes sous main de justice, personnes en situation d’illettrisme, etc.). Les dépenses consacrées à l’apprentissage représentent aussi une part très importante des dépenses (35,5 %). Les dépenses pour les établissements de formations sanitaires, sociales et artistiques occupent également une part importante (20,2 %) dans les dépenses de formation depuis la décentralisation de ces formations en 2005. Les dépenses affectées à l’accueil, l’information et l’orientation concernent surtout – pour plus de la moitié – les subventions liées à l’activité des missions locales.
 
@@ -1204,7 +1192,7 @@ Les dépenses de formation professionnelle continue (hors Guadeloupe et Guyane) 
 <!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 35 -->
 
 <!-- tableau id=p035-t132 pages=35 -->
-Evolution de la structure des dépenses de formation des Régions : 2007-2016 (en %)
+- **Titre** : Evolution de la structure des dépenses de formation des Régions : 2007-2016 (en %)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,14 +1202,14 @@ Evolution de la structure des dépenses de formation des Régions : 2007-2016 (e
 | Dépenses des établissements de formations sanitaires, sociales et artistiques | 17,4 | 19,7 | 18,9 | 18,3 | 19,2 | 19,5 | 19,7 | 20,5 | 19,7 | 20,2 |
 | Dépenses des études et de l'évaluation | - | - | - | - | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |
 | Total | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+- **Source** : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+<!-- /tableau -->
 
 La structure des dépenses consacrées à la formation professionnelle varie assez fortement d’une région à l’autre. La part des dépenses relevant de la formation professionnelle continue varie, entre 31,4 % (Hauts-de-France) et 60,9 % (Corse). Celle relevant de l’apprentissage oscille sur le même champ entre 16,8 % (Mayotte) et 49,9% (Hauts de France). Les Régions métropolitaines consacrent jusqu’à 4,0 % (Provence-Alpes-Côte-d'Azur) aux dépenses d’accueil, d’information, d’orientation et d’accompagnement. La part des dépenses consacrée aux établissements de formations sanitaires et sociales représente jusqu’à 26,1 % (PACA). Enfin, les Régions consacrent en moyenne 0,1 % de leurs dépenses aux études et à l’évaluation.
 
 <!-- tableau id=p035-t423 pages=35 -->
-Structure des dépenses de la formation professionnelle par Région en 2016 (en %)
+- **Titre** : Structure des dépenses de la formation professionnelle par Région en 2016 (en %)
 
 |  | Part des dépenses de FPC dans les dépenses totales | Part des dépenses d'apprentissage dans les dépenses totales | Part des dépenses "Accueil, information, orientation et accompagnement" dans les dépenses totales | Part des dépenses de formations sanitaires et sociales dans les dépenses totales | Part des dépenses d'études et de l'évaluation dans les dépenses totales | Dépenses totales |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,9 +1233,9 @@ Structure des dépenses de la formation professionnelle par Région en 2016 (en 
 | Martinique | 40,3 | 31,5 | 8,4 | 19,7 | 0,0 | 100,0 |
 | Mayotte | 55,9 | 16,8 | 10,6 | 16,7 | 0,0 | 100,0 |
 | Total France entière (Hors Guadeloupe et Guyane) | 41,2 | 35,5 | 3,0 | 20,2 | 0,1 | 100,0 |
-<!-- /tableau -->
 
-Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+- **Source** : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
@@ -1257,7 +1245,7 @@ Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière 
 En 2016, les Conseils régionaux (hors Guadeloupe et Guyane) ont dépensé 2,28 milliards d’euros pour la formation professionnelle continue. 64,9 % de ce montant ont été affectés aux coûts pédagogiques et 33,6 % à la rémunération des stagiaires.
 
 <!-- tableau id=p036-t212 pages=36 -->
-Répartition des dépenses des Régions pour la formation professionnelle continue en 2016 (en %)
+- **Titre** : Répartition des dépenses des Régions pour la formation professionnelle continue en 2016 (en %)
 
 | Années d'exercice | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1266,16 +1254,16 @@ Répartition des dépenses des Régions pour la formation professionnelle contin
 | Part consacrée à l'équipement | 1,2 | 1,5 | 0,8 | 0,7 | 0,4 | 0,6 | 0,6 | 0,5 | 0,4 | 0,3 |
 | Part consacrée à d'autres dépenses" (frais de gestion ASP…) | 2,2 | 2,8 | 2,0 | 3,1 | 2,0 | 2,1 | 2,1 | 1,6 | 1,2 | 1,2 |
 | Total des dépenses de formation professionnelle continue | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+- **Source** : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+<!-- /tableau -->
 
 En 2016, plus de 90 % des dépenses de fonctionnement de la formation professionnelle continue sont tournées vers les personnes sans emploi. Les Régions consacrent spécifiquement aux actifs occupés 2,7 % de leurs dépenses totales. En outre, 5,9 % des dépenses de fonctionnement de la formation professionnelle concernent des actions de formation qui ne s’adressent pas à un public spécifique et qui accueillent aussi bien des personnes sans emploi que des actifs occupés. Enfin, les Régions consacrent 0,9 % de leurs dépenses à la formation des détenus.
 
 En 2016, la plus grande partie des financements destinés aux stages pour les personnes sans emploi (85,4 %) concerne des formations pré-qualifiantes, certifiantes ou de professionnalisation. 14,6 % des dépenses de fonctionnement en faveur des personnes sans emploi sont consacrées à l’insertion sociale et professionnelle (actions de remobilisation pour les jeunes, par exemple). L’appui des politiques publiques dans les entreprises représente 49,4 % des dépenses de formation en faveur des actifs occupés, largement devant la participation au congé individuel de formation (5,2 %).
 
 <!-- tableau id=p036-t524 pages=36 -->
-Dépenses de fonctionnement de la formation professionnelle par objectif en 2016 (en milliers d’euros)
+- **Titre** : Dépenses de fonctionnement de la formation professionnelle par objectif en 2016 (en milliers d’euros)
 
 | Objectifs | Dépenses | % |
 | --- | --- | --- |
@@ -1291,9 +1279,9 @@ Dépenses de fonctionnement de la formation professionnelle par objectif en 2016
 | Autres formations | 4 756 | 5,4 |
 | Dépenses de formations pour les détenus | 12 729 | 0,9 |
 | Total | 1 479 498 | 100,0 |
-<!-- /tableau -->
 
-Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+- **Source** : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 37 -->
@@ -1303,7 +1291,7 @@ Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière 
 En 2016, 68,8 % des dépenses des Régions (hors Guadeloupe) pour l’apprentissage sont des dépenses de fonctionnement des CFA, ce qui inclut l’amélioration de la qualité pédagogique ainsi que le pré-apprentissage et les dispositifs assimilés. Les primes versées aux employeurs d’apprentis (dont la prime pour l’apprentissage) et les aides aux apprentis (dont l’aide au transport, hébergement, restauration) représentent 21,3 % du budget apprentissage. Les dépenses d’investissement des CFA comptent pour 9,3 % de ce budget et le développement de l’apprentissage pour 0,6 %.
 
 <!-- tableau id=p037-t255 pages=37 -->
-Dépenses d'apprentissage en 2016 (en milliers d'euros)
+- **Titre** : Dépenses d'apprentissage en 2016 (en milliers d'euros)
 
 |  | Total | dont dépenses de fonctionnement | dont financement d'aides | dont dépenses d'investissement des CFA | dont dépenses pour le développement de l'apprentissage |
 | --- | --- | --- | --- | --- | --- |
@@ -1328,9 +1316,9 @@ Dépenses d'apprentissage en 2016 (en milliers d'euros)
 | Mayotte | 1 241 | 1 241 | 0 | 0 | 0 |
 | Total France entière (hors Guadeloupe) | 1 963 348 | 1 350 466 | 418 736 | 182 986 | 11 160 |
 | Structure | 100% | 68,8% | 21,3% | 9,3% | 0,6% |
-<!-- /tableau -->
 
-Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe.
+- **Source** : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe.
+<!-- /tableau -->
 
 ##### 1.1.4. Les dépenses des Régions pour les établissements sanitaires, sociaux et artistiques
 
@@ -1340,7 +1328,7 @@ En 2016, 80,4 % des dépenses pour les établissements de formations sanitaires,
 <!-- entete-page: 38 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p038-t141 pages=38 -->
-Dépenses des Régions en faveur des établissements de formations sanitaires, sociales et artistiques en 2016 (en milliers d’euros)
+- **Titre** : Dépenses des Régions en faveur des établissements de formations sanitaires, sociales et artistiques en 2016 (en milliers d’euros)
 
 |  | Total | Formations sanitaires | Formations sociales | Formations artistiques | Formations CREPS |
 | --- | --- | --- | --- | --- | --- |
@@ -1365,9 +1353,9 @@ Dépenses des Régions en faveur des établissements de formations sanitaires, s
 | Mayotte | 1 232 | 346 | 886 | 0 | 0 |
 | Total France entière (hors Guadeloupe et Guyane) | 1 116 840 | 897 888 | 214 299 | 2 988 | 1 665 |
 | Structure | 100% | 80,4% | 19,2% | 0,3% | 0,1% |
-<!-- /tableau -->
 
-Source : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+- **Source** : Enquête annuelle auprès des Régions, Dares. Champ : France entière hors Guadeloupe et Guyane
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 39 -->
@@ -1387,7 +1375,7 @@ Le taux de participation financière19 des entreprises de 10 salariés et plus �
 Le taux d’accès à la formation qui avait enregistré un tassement de son évolution au cours des années précédentes repart à la hausse et dépasse pour la première fois les 43 % en 2014 pour une durée moyenne qui se maintient à son niveau le plus bas de 27 heures de formation par an.
 
 <!-- tableau id=p039-t460 pages=39 -->
-La participation des entreprises de 10 salariés et plus
+- **Titre** : La participation des entreprises de 10 salariés et plus
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1401,9 +1389,9 @@ La participation des entreprises de 10 salariés et plus
 | Taux d'accès à la formation (%) | 41,8 | 41,7 | 42,5 | 42,9 | 42,4 | 43,5 |
 | Durée moyenne par stagiaire (heure) | 28,4 | 28 | 28,5 | 28,6 | 27,1 | 27,1 |
 | Dépense par stagiaire (en euros) | 1 981 | 2 000 | 2 047 | 2 070 | 2 064 | 2 074 |
-<!-- /tableau -->
 
-Source : Exploitation des déclarations fiscales des employeurs n° 2483, Céreq. *1,05 pour les entreprises de 10 à 19 salariés / **hors CIF, alternance et contrats de professionnalisation
+- **Source** : Exploitation des déclarations fiscales des employeurs n° 2483, Céreq. *1,05 pour les entreprises de 10 à 19 salariés / **hors CIF, alternance et contrats de professionnalisation
+<!-- /tableau -->
 
 ##### Nouveau redressement des données issues des déclarations 2483
 
@@ -1436,7 +1424,7 @@ Note : A partir de 2005 les données font l’objet d’une nouvelle méthode de
 En 2014, la hausse du volume des dépenses transitant par les OPCA cesse. Les versements aux OPCA diminuent ainsi de 1 % en euros courants par rapport à 2013 après une hausse de 3,7 % entre 2012 et 2013 et de 4,1 % entre 2011 et 2012. Ce sont les versements au titre du plan de formation qui diminuent le plus (-3,7 %). Symétriquement, on observe une forte augmentation des dépenses de formation interne (+7,8 %) et externe (+8%). Au total, les dépenses de formation augmentent de 2,7 % entre 2013 et 2014. Constituant toujours la majorité de la dépense globale, la part représentée par les versements aux OPCA repasse sous la barre des 50 % pour atteindre 48,3 % en 2014. Plus les entreprises sont de petites tailles, plus cette part est importante. Elle correspond ainsi à 80,4 % des dépenses des entreprises de 10 à 49, pour ne représenter que 37,3 % de celles des entreprises de 250 salariés et plus. Au caractère plus externalisé de la fonction formation dans les petites entreprises s’ajoute un effet de volume des dépenses, qui est beaucoup plus près du seuil minimal pour les petites entreprises. Le poids important des versements aux OPCA pour les petites entreprises (dont certaines ne sont d’ailleurs pas formatrices) traduit ainsi le caractère libératoire de ces versements. Ce processus d’internalisation des dépenses au titre du plan de formation peut préfigurer une recomposition de la structure des dépenses dans le cadre de la mise en œuvre de la réforme de 2014 du financement de la formation professionnelle continue par les entreprises. Cette réforme est entrée en vigueur le 1er janvier 2015. La part consacrée à la rémunération des stagiaires reste un poste important représentant 23,6 % de la dépense. En revanche le niveau très bas du montant des allocations de formation traduit la faiblesse du nombre de formations se déroulant hors temps de travail.
 
 <!-- tableau id=p041-t386 pages=41 -->
-Répartition des dépenses déductibles en 2013 et 2014 (en millions euros)
+- **Titre** : Répartition des dépenses déductibles en 2013 et 2014 (en millions euros)
 
 | Dépenses de formation interne ( % ) › Dépenses externes (conventions et factures) ( % ) › Rémunération des stagiaires ( % ) | 2013 › Ensemble › 1 120 (9,5%) › 1 773 (15,0%) › 2 711 (22,9%) | 2014 › 10 – 49 salariés › 28 (1,6%) › 163 (9,5%) › 99 (5,8%) | 2014 › 50 - 249 salariés › 50 (2,5%) › 301 (15,1%) › 255 (12,8%) | 2014 › 250 salariés et plus › 1 129 (13,4%) › 1 451 (17,2%) › 2 508 (29,7%) | 2014 › Ensemble › 1 207 (9,9%) › 1 915 (15,8%) › 2 862 (23,6%) |
 | --- | --- | --- | --- | --- | --- |
@@ -1450,9 +1438,9 @@ Répartition des dépenses déductibles en 2013 et 2014 (en millions euros)
 | Total général des dépenses déclarées | 11 818 (100,0%) | 1 706 (100,0%) | 1 997 (100,0%) | 8 438 (100,0%) | 12 141 (100,0%) |
 | Subventions publiques perçues | 88 | 16 | 17 | 62 | 95 |
 | Total des dépenses effectivement consenties | 11 730 | 1 690 | 1 980 | 8 376 | 12 046 |
-<!-- /tableau -->
 
-Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. Il est rappelé qu’il est difficile de rapprocher les déclarations des entreprises et celles des OPCA, qui correspondent à des sources statistiques différentes.
+- **Source** : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. Il est rappelé qu’il est difficile de rapprocher les déclarations des entreprises et celles des OPCA, qui correspondent à des sources statistiques différentes.
+<!-- /tableau -->
 
 (1) Allocation versée aux salariés dans le cadre de formations hors temps de travail.
 
@@ -1468,7 +1456,7 @@ Le poids des très grandes entreprises a un fort impact sur les données d’ens
 Source : Exploitation des déclarations fiscales des employeurs n°24-83, Céreq.
 
 <!-- tableau id=p042-t569 pages=42 -->
-Données générales selon la taille de l’entreprise 2014
+- **Titre** : Données générales selon la taille de l’entreprise 2014
 
 |  | 10 à 19 salariés | 20 à 49 salariés | 50 à 249 salariés | 250 à 499 salariés | 500 à 1999 salariés | 2000 salariés et plus | Ensemble des entreprises d'au moins 10 salariés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1481,9 +1469,9 @@ Données générales selon la taille de l’entreprise 2014
 | Nombre de salariés | 1 356 209 | 2 037 530 | 2 679 539 | 1 717 616 | 2 192 220 | 3 354 343 | 13 337 458 |
 | Nombre de stagiaires*(unité) | 212 358 | 527 988 | 1 098 009 | 857 325 | 1 214 166 | 1 897 840 | 5 807 686 |
 | Pourcentage de salariés ayant suivi un stage* | 15,6 | 25,9 | 41,1 | 49,8 | 55,5 | 55,9 | 43,5 |
-<!-- /tableau -->
 
-Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. * hors CIF, contrats de qualification et contrats de professionnalisation
+- **Source** : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. * hors CIF, contrats de qualification et contrats de professionnalisation
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 43 -->
@@ -1493,7 +1481,7 @@ Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Cére
 Les taux de participation financière continuent de varier fortement d’un secteur à l’autre. On trouve ainsi des secteurs qui enregistrent un taux de participation financière et un taux d’accès nettement supérieurs à la moyenne nationale respectivement de 2,67 % et 43,5 % en 2014. Notons que le degré de concentration peut pour partie expliquer les variations sectorielles observées. Le secteur production et distribution d'électricité, de gaz, de vapeur et d'air conditionné se distingue par des taux de participation très élevés (7,5 %) quelle que soit la taille de l’entreprise. A l'inverse, le secteur de l'hébergement et de la restauration enregistre le taux de participation financière le plus faible (1,5 %) reflétant la part prépondérante des petites structures dans ce secteur.
 
 <!-- tableau id=p043-t271 pages=43 -->
-Données selon le secteur d’activité (Na 38), entreprises de plus de 10 salariés en 2014
+- **Titre** : Données selon le secteur d’activité (Na 38), entreprises de plus de 10 salariés en 2014
 
 | Secteurs (NAF rev.2) | Salariés en % du total 2014 | Rappel Taux de participation financière 2013 | Taux de participation financière 2014 | Taux d'accès 2014 |
 | --- | --- | --- | --- | --- |
@@ -1534,9 +1522,9 @@ Données selon le secteur d’activité (Na 38), entreprises de plus de 10 salar
 | AZ Agriculture, sylviculture et pêche | 0,6% | 1,82 | 1,91 | 33,3 |
 | IZ Hébergement et restauration | 3,7% | 1,55 | 1,55 | 24,8 |
 | Tous secteurs | 100,0% | 2,64 | 2,67 | 43,7 |
-<!-- /tableau -->
 
-Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq.
+- **Source** : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq.
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
@@ -1569,7 +1557,7 @@ Données provisoires 2016 - Source DGEFP-SDPFC
 Activité 2016 des organismes collecteurs paritaires agréés sur la collecte légale
 
 <!-- tableau id=p045-t413 pages=45 -->
-(Source : ESF 2016)
+- **Titre** : (Source : ESF 2016)
 
 | Sections | Plan 50 à moins de 300 | Plan 11 à 49 | Plan < 11 | Professionnalisation | CPF | CIF-CDI | CIF-CDD |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1646,7 +1634,7 @@ Pour l‘année 2016, les 20 OPCA ont reçu 819 M€ destinés au financement du
 ##### Evolution
 
 <!-- tableau id=p047-t545 pages=47 -->
-En millions €
+- **Titre** : En millions €
 
 |  | 2013 | 2014 | 2015 | 2016 | Evolution 2016/2015 en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1674,7 +1662,7 @@ Si seuls les OPCA assurent désormais le rôle de collecteur, les modalités de 
 ##### L’évolution de l’activité
 
 <!-- tableau id=p048-t218 pages=48 -->
-En millions €
+- **Titre** : En millions €
 
 |  | 2013 | 2014 | 2015 | 2016 | Evolution 2016/2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1699,7 +1687,7 @@ L’année 2015 a vu la mise en œuvre du compte personnel de formation (CPF). P
 Comme indiqué supra, l’année 2015 se distingue également par la première année de séparation comptable des ressources issues des accords collectifs. En effet, si ces contributions supplémentaires de branche étaient auparavant directement comptabilisées dans les sections financières du plan de formation et de la professionnalisation, celles-ci font désormais l’objet d’une section financière particulière et sont mutualisées dès réception.
 
 <!-- tableau id=p048-t620 pages=48 -->
-En millions €
+- **Titre** : En millions €
 
 |  | 2015 | 2016 | Evolution 2016/2015 |
 | --- | --- | --- | --- |
@@ -1724,7 +1712,7 @@ De même, font l’objet d’un suivi comptable distinct les contributions libre
 Au titre de l’année 2016, les OPCA ont collecté plus de 1 305 M€ de contributions volontaires pour 903 M€ de dépenses, ce qui traduit l’intérêt des entreprises dans la formation de leurs salariés. Il conviendra d’observer toutefois si cette tendance perdure au cours des années suivantes.
 
 <!-- tableau id=p049-t224 pages=49 -->
-En millions €
+- **Titre** : En millions €
 
 |  | 2015 | 2016 | Evolution 2016/2015 |
 | --- | --- | --- | --- |
@@ -1744,7 +1732,7 @@ Le foQGVSDULWDLUHGHVpFXULVDWLRQGHVSDUFRXUVSURIHVVLRQQHOV)3633DpWpғ DJUppғ OHPD
 ##### Les principales évolutions des missions du FPSPP issues de la loi du 5 mars 2014
 
 <!-- tableau id=p049-t539 pages=49 -->
-La loi du 5 mars 2014 a stabilisé les ressources du FPSPP en fixant désormais un taux fixe appliqué à la masse salariale et déterminée par la loi de la manière suivante :
+- **Titre** : La loi du 5 mars 2014 a stabilisé les ressources du FPSPP en fixant désormais un taux fixe appliqué à la masse salariale et déterminée par la loi de la manière suivante :
 
 | Contribution FPSPP | Entreprise de 1 à 9 salariés | Entreprises de 10 à 49 salariés | Entreprises de 50 à 299 salariés | Entreprises de plus de 300 salariés |
 | --- | --- | --- | --- | --- |
@@ -1785,13 +1773,13 @@ A la suite de la publication de la loi du 5 mars 2014 portant réforme de la for
 Au cours des exercices 2012 à 2017, l’activité du fonds paritaire, détaillée dans chacune des annexes financières, a été consacrée aux différentes phases de mise en œuvre des appels à projets (préparation, publication, instruction, contrôle et paiement), à l’instruction des opérations de péréquation des OPCA et des OPACIF ainsi qu’à celles des conventions avec Pôle Emploi ou les conseils régionaux (depuis 2015).
 
 <!-- tableau id=p050-t542 pages=50 -->
-Par ailleurs, ces annexes financières prévoient pour la mise en œuvre de certains des appels à projets une participation du fonds social européen qui s’établit comme suit :
+- **Titre** : Par ailleurs, ces annexes financières prévoient pour la mise en œuvre de certains des appels à projets une participation du fonds social européen qui s’établit comme suit :
 
 | Années | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de participation du FSE | 78,6 M€ | 75 M€, puis 85 M€ * | 70 M€ | 44 M€. | 40 M€ | 40 M€ |
 
-* Suite à l’avenant du 18 juillet 2013 qui fait passer la dotation de 75M€ à 85M€.
+- **Note** : * Suite à l’avenant du 18 juillet 2013 qui fait passer la dotation de 75M€ à 85M€.
 <!-- /tableau -->
 
 ##### Le déroulement des appels à projet
@@ -1911,7 +1899,7 @@ La collecte moyenne d’un organisme s’établit à 67,55 millions d’euros. L
 Collecte 2016 de la taxe d’apprentissage assise sur les salaires 2015
 
 <!-- tableau id=p054-t385 pages=54 -->
-En milliers d’euros
+- **Titre** : En milliers d’euros
 
 | Collecteurs | Collecte 2015 Nombre de Montant collecté collecteurs | Collecte 2015 Nombre de Montant collecté collecteurs › Nombre de collecteurs | Collecte 2016 › Montant collecté | Collecte 2016 › Nombre de collecteurs |
 | --- | --- | --- | --- | --- |
@@ -1921,9 +1909,9 @@ En milliers d’euros
 | Collecteurs nationaux |  |  |  |  |
 |  | 2 909 638 | 117 | 2 972 363 | 46 |
 | Total Général |  |  |  |  |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Sur le montant total collecté de 2 972,36 millions d’euros, 52% des fonds relèvent de la fraction régionale, 27,2 % de la fraction “ Quota ” et 20,8 % de la fraction “ Hors-quota ”. Ces pourcentages, différents des fractions mentionnées plus haut (51 % pour la fraction régionale, 26 % pour le Quota et 23 % pour le Hors-quota) s’expliquent notamment par les déductions pouvant intervenir en exonération de la taxe d’apprentissage. Il en résulte qu’il ne peut être constaté une parfaite corrélation entre les pourcentages précités et les différentes fractions de la taxe d’apprentissage.
 
@@ -1932,7 +1920,7 @@ Sur le montant total des fonds collectés, 9,82 % des fonds n’ont pas fait l�
 Ventilation du « Quota » au titre de la collecte 2016 de la taxe d’apprentissage
 
 <!-- tableau id=p054-t644 pages=54 -->
-En milliers d’euros
+- **Titre** : En milliers d’euros
 
 | Collecteurs | Concours financiers obligatoires | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -1942,9 +1930,9 @@ En milliers d’euros
 | + | 267 176 |  |  | 527 826 |
 | Total Général |  | 230 673 | 156 222 |  |
 | + | 421 851 |  |  | 808 746 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 55 -->
@@ -1952,16 +1940,16 @@ Source : DGEFP
 Ventilation du « Hors Quota » au titre de la collecte 2016 de la taxe d’apprentissage
 
 <!-- tableau id=p055-t138 pages=55 -->
-En milliers d’euros
+- **Titre** : En milliers d’euros
 
 | Collecteurs | Versements pré-affectés | Versements non affectés | TOTAL |
 | --- | --- | --- | --- |
 | Collecteurs régionaux | 177 670 | 37 682 | 215 352 |
 | Collecteurs nationaux | 305 646 | 97 931 | 403 577 |
 | Total Général | 483 316 | 135 613 | 618 929 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ##### La répartition
 
@@ -1972,7 +1960,7 @@ Sur la fraction « Hors-quota », les fonds non affectés mobilisés pour les ac
 Ventilation du « Quota » au titre de la répartition 2016 de la taxe d’apprentissage
 
 <!-- tableau id=p055-t383 pages=55 -->
-En milliers d’euros
+- **Titre** : En milliers d’euros
 
 | Collecteurs | Concours financiers obligatoires | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -1982,23 +1970,23 @@ En milliers d’euros
 | + |  |  |  | 518 084 |
 | Total Général | 416 949 | 222 702 | 153 397 |  |
 | + |  |  |  | 793 048 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Ventilation du « Hors Quota » au titre de la répartition 2016 de la taxe d’apprentissage
 
 <!-- tableau id=p055-t526 pages=55 -->
-En milliers d’euros
+- **Titre** : En milliers d’euros
 
 | Collecteurs | Versements pré-affectés | Versements non affectés | Actions de promotion | TOTAL |
 | --- | --- | --- | --- | --- |
 | Collecteurs régionaux | 174 491 | 35 873 | 0 | 210 364 |
 | Collecteurs nationaux | 301 601 | 77 466 | 16 433 | 395 500 |
 | Total Général | 476 092 | 113 339 | 16 433 | 605 864 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ##### 2.3.4. La collecte et la répartition de la contribution supplémentaire à l’apprentissage
 
@@ -2007,16 +1995,16 @@ En 2016, la CSA a été versée par près de 4 500 entreprises pour un montant g
 Ventilation de la CSA au titre de la collecte 2016
 
 <!-- tableau id=p055-t691 pages=55 -->
-En milliers d’euros
+- **Titre** : En milliers d’euros
 
 | Collecteurs | Versements pré-affectés | Versements non affectés | TOTAL |
 | --- | --- | --- | --- |
 | Collecteurs régionaux | 89 979 | 8 107 | 98 086 |
 | Collecteurs nationaux | 150 412 | 18 553 | 168 965 |
 | Total Général | 240 391 | 26 660 | 267 051 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
@@ -2034,10 +2022,8 @@ En 2016, 1,265 Md€ a été versé au titre de l’AREF hors cotisations social
 
 ## 3. Les employeurs publics pour leurs agents
 
-#### 3.1. Les agents de l’État
-
 <!-- tableau id=p057-t178 pages=57 -->
-3.1. Les agents de l’État
+- **Titre** : 3.1. Les agents de l’État
 
 |  |
 | --- |
@@ -2072,10 +2058,9 @@ La formation professionnelle regroupe les actions de formation continue, les pr�
 <!-- p. 58 -->
 <!-- entete-page: 58 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
-##### Évolution des dépenses de formation statutaire et professionnelle entre 2014 et 2015
-
-<!-- tableau id=p058-t150 pages=58 unite="(en millions d'euros)" -->
-Évolution des dépenses de formation statutaire et professionnelle entre 2014 et 2015
+<!-- tableau id=p058-t150 pages=58 -->
+- **Titre** : Évolution des dépenses de formation statutaire et professionnelle entre 2014 et 2015
+- **Unité** : (en millions d'euros)
 
 |  | Formation statutaire › Dépenses (en millions d'euros) | Formation statutaire › Part des dépenses de formation dans la masse salariale(1) (en %) | Formation professionnelle › Dépenses (en millions d'euros) | Formation professionnelle › Part des dépenses de formation dans la masse salariale(1) (en %) | Ensemble › Dépenses (en millions d'euros) | Ensemble › Part des dépenses de formation dans la masse salariale(1) (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2091,12 +2076,12 @@ La formation professionnelle regroupe les actions de formation continue, les pr�
 | › 2014 | 1080 | 1,9 | 1958 | 3,5 | 3 038 | 5,4 |
 | › 2015 | 1080 | 1,9 | 1901 | 3,3 | 2 981 | 5,1 |
 | › Évolution 2015/2014 (en %) | 0,02 |  | -2,9 |  | -1,9 |  |
+
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Les masses salariales sont des données de la Direction du Budget.
 <!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Les masses salariales sont des données de la Direction du Budget.
-
 <!-- tableau id=p058-t384 pages=58 -->
-Décomposition des dépenses de formation professionnelle en 2014 et 2015 (en millions d'euros)
+- **Titre** : Décomposition des dépenses de formation professionnelle en 2014 et 2015 (en millions d'euros)
 
 |  | Dépenses hors rémunération des stagiaires | Dépenses hors rémunération des stagiaires | Dépenses hors rémunération des stagiaires | Dépenses hors rémunération des stagiaires | Dépenses de rémunération des stagiaires | Dépenses de rémunération des stagiaires | Dépenses de rémunération des stagiaires | Dépenses de rémunération des stagiaires | Ensemble des dépenses de formation professionnelle | Ensemble des dépenses de formation professionnelle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2105,12 +2090,12 @@ Décomposition des dépenses de formation professionnelle en 2014 et 2015 (en mi
 | Tous ministères hors enseignement | 313 | 35 | 298 | 34 | 570 | 65 | 576 | 66 | 884 | 874 |
 | Ministères de l'enseignement | 267 | 25 | 267 | 26 | 808 | 75 | 760 | 74 | 1 075 | 1 027 |
 | Tous ministères | 580 | 30 | 565 | 30 | 1 378 | 70 | 1 336 | 70 | 1 958 | 1 901 |
+
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés.
 <!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés.
-
 <!-- tableau id=p058-t546 pages=58 -->
-Part des dépenses de formation statutaire et professionnelle dans la masse salariale(1), hors ministères de l'enseignement, de 2005 à 2015 (en %)
+- **Titre** : Part des dépenses de formation statutaire et professionnelle dans la masse salariale(1), hors ministères de l'enseignement, de 2005 à 2015 (en %)
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012(*) | 2013(*) | 2014(*) | 2015(*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2126,24 +2111,24 @@ Part des dépenses de formation statutaire et professionnelle dans la masse sala
 | › Rémunération des stagiaires | 4,9 | 5,1 | 4,9 | 4,9 | 4,9 | 4,5 | 4,5 | 4,7 | 5,0 | 5,1 | 5,4 |
 | › Hors rémunération des stagiaires | 2,8 | 2,8 | 2,9 | 2,9 | 2,8 | 2,7 | 2,6 | 2,2 | 2,5 | 2,5 | 2,4 |
 | Total | 7,7 | 7,9 | 7,8 | 7,8 | 7,7 | 7,3 | 7,1 | 6,9 | 7,5 | 7,6 | 7,8 |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l’enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Les masses salariales sont des données de la Direction du Budget. (2) Les concepts de formation ne se recoupent pas entre 2005 et 2015 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008. (*) Pour les données 2012 à 2015, l’estimation du traitement des stagiaires (une composante de la rémunération des stagiaires) s’appuie sur des barèmes de rémunération individualisés estimés pour chaque catégorie hiérarchique et pour chaque ministère alors que la méthode d’estimation retenue antérieurement reposait sur des barèmes moyens appliqués à l’ensemble des ministères. Les dépenses de formation de 2012 à 2015 ne sont donc pas directement comparables avec les données antérieures du fait de ces changements méthodologiques.
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l’enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Les masses salariales sont des données de la Direction du Budget. (2) Les concepts de formation ne se recoupent pas entre 2005 et 2015 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008. (*) Pour les données 2012 à 2015, l’estimation du traitement des stagiaires (une composante de la rémunération des stagiaires) s’appuie sur des barèmes de rémunération individualisés estimés pour chaque catégorie hiérarchique et pour chaque ministère alors que la méthode d’estimation retenue antérieurement reposait sur des barèmes moyens appliqués à l’ensemble des ministères. Les dépenses de formation de 2012 à 2015 ne sont donc pas directement comparables avec les données antérieures du fait de ces changements méthodologiques.
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 59 -->
 
 <!-- tableau id=p059-t158 pages=59 -->
-Dépenses de formation statutaire et professionnelle(1), hors ministères de l’enseignement, de 2005 à 2015 (en Md€)
+- **Titre** : Dépenses de formation statutaire et professionnelle(1), hors ministères de l’enseignement, de 2005 à 2015 (en Md€)
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012(*) | 2013(*) | 2014(*) | 2015(*) | Évolution 2015/2014 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formation initiale/statutaire(1) | 0,75 | 0,78 | 0,80 | 0,80 | 0,75 | 0,73 | 0,65 | 0,70 | 0,84 | 0,84 | 0,89 | 5,7 |
 | Formation continue/professionnelle(1) | 0,91 | 0,94 | 0,99 | 0,91 | 0,91 | 0,86 | 0,84 | 0,91 | 0,88 | 0,88 | 0,87 | -1,1 |
 | Ensemble | 1,67 | 1,73 | 1,79 | 1,71 | 1,66 | 1,59 | 1,49 | 1,60 | 1,72 | 1,73 | 1,77 | 2,3 |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l’enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Les concepts de formation ne se recoupent pas entre 2005 et 2015 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008. (*) Pour les données 2012 à 2015, l’estimation du traitement des stagiaires (une composante de la rémunération des stagiaires) s’appuie sur des barèmes de rémunération individualisés estimés pour chaque catégorie hiérarchique et pour chaque ministère alors que la méthode d’estimation retenue antérieurement reposait sur des barèmes moyens appliqués à l’ensemble des ministères. Les dépenses de formation de 2012 à 2015 ne sont donc pas directement comparables avec les données antérieures du fait de ces changements méthodologiques.
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l’enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Les concepts de formation ne se recoupent pas entre 2005 et 2015 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008. (*) Pour les données 2012 à 2015, l’estimation du traitement des stagiaires (une composante de la rémunération des stagiaires) s’appuie sur des barèmes de rémunération individualisés estimés pour chaque catégorie hiérarchique et pour chaque ministère alors que la méthode d’estimation retenue antérieurement reposait sur des barèmes moyens appliqués à l’ensemble des ministères. Les dépenses de formation de 2012 à 2015 ne sont donc pas directement comparables avec les données antérieures du fait de ces changements méthodologiques.
+<!-- /tableau -->
 
 #### 3.2. Les agents territoriaux
 
@@ -2189,14 +2174,14 @@ Dépenses directes et indirectes de formation  du CNFPT de 2010 à
 2010 2011 2012 2013 2014* 2015* 2016 *
 
 <!-- tableau id=p060-t554 pages=60 -->
-* Hors dépenses de relevant pas de l’année d’activité
+- **Titre** : * Hors dépenses de relevant pas de l’année d’activité
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses directes et indirectes de formation du CNFPT | 318,3 M€ | 339,6 M€ | 317,2 M€ | 330,7 M€ | 328,3 M€ | 345,5 M€ | 352,9 M€ |
-<!-- /tableau -->
 
-Source : compte financier du CNFPT 2010 à 2016, retraitement CNFPT.
+- **Source** : compte financier du CNFPT 2010 à 2016, retraitement CNFPT.
+<!-- /tableau -->
 
 En matière de recettes hors cotisation, le conseil d’administration du CNFPT dans sa séance du 5 novembre 2014 a réduit significativement le périmètre des formations dites « payantes » organisées avec une participation financière des employeurs. C’est un acte de solidarité que le CNFPT a réalisé ainsi à l’égard des collectivités dans l’effort financier qui leur est aujourd’hui demandé du fait de la baisse de leurs dotations.
 
@@ -2439,7 +2424,7 @@ Dans le cadre d’Erasmus+, sont élaborés des outils favorisant la constructio
 (Source : bilan provisoire 2017 GIP Erasmus + à Bordeaux)
 
 <!-- tableau id=p068-t229 pages=68 -->
-Mobilité secteur formation professionnelle
+- **Titre** : Mobilité secteur formation professionnelle
 
 | Public | Nombre de projets, nombre de bénéficiaires | Montant de subvention accordé |
 | --- | --- | --- |
@@ -2447,7 +2432,7 @@ Mobilité secteur formation professionnelle
 <!-- /tableau -->
 
 <!-- tableau id=p068-t377 pages=68 -->
-Partenariats stratégiques secteur formation professionnelle
+- **Titre** : Partenariats stratégiques secteur formation professionnelle
 
 | Nombre de candidatures | Enveloppe budgétaire |
 | --- | --- |
@@ -2455,7 +2440,7 @@ Partenariats stratégiques secteur formation professionnelle
 <!-- /tableau -->
 
 <!-- tableau id=p068-t465 pages=68 -->
-Mobilité secteur adultes
+- **Titre** : Mobilité secteur adultes
 
 | Public | Nombre de projets, nombre de bénéficiaires | Montant de subvention accordé |
 | --- | --- | --- |
@@ -2463,7 +2448,7 @@ Mobilité secteur adultes
 <!-- /tableau -->
 
 <!-- tableau id=p068-t622 pages=68 -->
-Partenariats stratégiques pour les adultes
+- **Titre** : Partenariats stratégiques pour les adultes
 
 | Nombre de candidatures | Enveloppe budgétaire |
 | --- | --- |
@@ -2512,7 +2497,7 @@ L’augmentation des entrées dans le secteur privé en 2016 repose sur les emba
 Le secteur public recrute plus souvent des jeunes filles (51 % contre 34 % dans le privé). Les apprentis recrutés dans le secteur public sont aussi plus âgés et plus qualifiés que dans le secteur privé (Tableau 5). 32 % des apprentis embauchés dans le secteur public ont plus de 22 ans contre 18 % des apprentis du secteur privé. Seuls 14 % des nouveaux apprentis n’ont aucun diplôme ni titre professionnel (32 % dans le privé) et 31 % sont diplômés de l’enseignement supérieur (20 % dans le privé). La hausse des recrutements concerne d’ailleurs principalement des apprentis majeurs préparant un diplôme du supérieur.
 
 <!-- tableau id=p071-t192 pages=71 -->
-Les bénéficiaires des nouveaux contrats d'apprentissage En %
+- **Titre** : Les bénéficiaires des nouveaux contrats d'apprentissage En %
 
 |  | Secteur Privé(1) › 2015 | Secteur Privé(1) › 2016 | Secteur Privé(1) › Évolution des nouveaux contrats 2015/2016 | Secteur Public (2) › 2016 | Secteur Public (2) › Évolution des nouveaux contrats 2015/2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2553,7 +2538,7 @@ Les bénéficiaires des nouveaux contrats d'apprentissage En %
 | › Demandeur d'emploi | 5,5 | 5,2 | -4,6 | 9,7 | -0,6 |
 | › Autres | 8,4 | 8,3 | -0,2 | 14,6 | 0,4 |
 
-(1) Les répartitions sont estimées sur la base d'environ 95 % des contrats enregistrés (2) Apprentissage dans le secteur public non industriel et commercial Note de lecture : en 2016, 65,6% des apprentis du secteur privé sont des hommes. Leur nombre a augmenté de 0,7 % par rapport à 2015. Champ : France entière Source : Dares, base de données issue du système Ari@ne de gestion informatisée des contrats d'apprentissage et tableau de bord des politiques de l’emploi et de la formation professionnelle
+- **Note** : (1) Les répartitions sont estimées sur la base d'environ 95 % des contrats enregistrés (2) Apprentissage dans le secteur public non industriel et commercial Note de lecture : en 2016, 65,6% des apprentis du secteur privé sont des hommes. Leur nombre a augmenté de 0,7 % par rapport à 2015. Champ : France entière Source : Dares, base de données issue du système Ari@ne de gestion informatisée des contrats d'apprentissage et tableau de bord des politiques de l’emploi et de la formation professionnelle
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -2562,7 +2547,7 @@ Les bénéficiaires des nouveaux contrats d'apprentissage En %
 ##### Les employeurs utilisateurs des contrats d'apprentissage dans le secteur privé*
 
 <!-- tableau id=p072-t141 pages=72 -->
-En %
+- **Titre** : En %
 
 |  | 2015 | 2016 | Évolution des nouveaux contrats 2015/2016 |
 | --- | --- | --- | --- |
@@ -2628,7 +2613,7 @@ Source : Dares-base de données issu du système Extrapro de gestion informatis�
 <!-- entete-page: 74 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p074-t126 pages=74 -->
-Les bénéficiaires de contrats de professionnalisation
+- **Titre** : Les bénéficiaires de contrats de professionnalisation
 
 |  | 2015 › Total des embauches | 2015 › dont jeunes de moins de 26 ans | 2016 › Total des embauches | 2016 › dont jeunes de moins de 26 ans | Evolution des embauches 2015/2016 (en %) › Total des embauches | Evolution des embauches 2015/2016 (en %) › dont jeunes de moins de 26 ans |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2669,14 +2654,14 @@ Les bénéficiaires de contrats de professionnalisation
 | › Qualification reconnue dans les classifications d'une convention collective nationale non inscrit |  |  |  |  |  |  |
 | › au RNCP. | 17,1 | 14,7 | 14,2 | 12,4 | -12,8 | -11,9 |
 
-(1) Situation déclarée par le bénéficiaire. (2) Contrats d'apprentissage et de professionnalisation. Lecture : en 2016, 51 % des contrats de professionnalisation sont signés par des hommes soit 4,5 % de plus qu'en 2015. Champ : France entière. Source : Dares- base de données issue du système Extrapro de gestion informatisée des contrats de professionnalisation, remontées OPCA
+- **Note** : (1) Situation déclarée par le bénéficiaire. (2) Contrats d'apprentissage et de professionnalisation. Lecture : en 2016, 51 % des contrats de professionnalisation sont signés par des hommes soit 4,5 % de plus qu'en 2015. Champ : France entière. Source : Dares- base de données issue du système Extrapro de gestion informatisée des contrats de professionnalisation, remontées OPCA
 <!-- /tableau -->
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 75 -->
 
 <!-- tableau id=p075-t114 pages=75 -->
-Les employeurs utlisateurs des contrats de professionnalisation
+- **Titre** : Les employeurs utlisateurs des contrats de professionnalisation
 
 |  | 2015 › Total | 2015 › dont jeunes de moins de 26 ans | 2016 › Total | 2016 › dont jeunes de moins de 26 ans | Evolution des embauches 2015/2016 (en %) › Total | Evolution des embauches 2015/2016 (en %) › dont jeunes de moins de 26 ans |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2708,7 +2693,7 @@ Les employeurs utlisateurs des contrats de professionnalisation
 | › De 200 à 250 salariés | 2,6 | 2,5 | 2,6 | 2,5 | 7,5 | -3,9 |
 | › Plus de 250 salariés | 33,0 | 31,1 | 31,5 | 29,9 | 0,2 | -7,8 |
 
-(1) Nomenclature agrégée fondée sur la NAF rév.2 : dans le tertiaire, le soutien aux entreprises couvre les secteurs des activités scientifiques et techniques et de services administratifs et de soutien. Lecture : en 2016, 0,6 % des embauches en contrat de professionnalisation sont dans le secteur agricole soit une baisse de 14,4% par rapport à 2015. Champ : France entière. Source : Dares- base de données issue du système Extrapro de gestion informatisée des contrats de professionnalisation, remontées OPCA.
+- **Note** : (1) Nomenclature agrégée fondée sur la NAF rév.2 : dans le tertiaire, le soutien aux entreprises couvre les secteurs des activités scientifiques et techniques et de services administratifs et de soutien. Lecture : en 2016, 0,6 % des embauches en contrat de professionnalisation sont dans le secteur agricole soit une baisse de 14,4% par rapport à 2015. Champ : France entière. Source : Dares- base de données issue du système Extrapro de gestion informatisée des contrats de professionnalisation, remontées OPCA.
 <!-- /tableau -->
 
 ##### 3. Les sources
@@ -2725,7 +2710,7 @@ Pour les contrats de professionnalisation, le décompte des nouveaux contrats en
 En 2016, 205 230 jeunes de moins de 26 ans ont bénéficié d’une formation commandée par les Conseils régionaux. Ils représentent 35,6 % des effectifs des stages commandés par les Régions et leur part est supérieure à 42 % en Ile de France, en Pays de la Loire, en Martinique, à La Réunion et à Mayotte.
 
 <!-- tableau id=p076-t224 pages=76 -->
-Entrées en formation, ensemble et jeunes de moins de 26 ans, commandées par les Conseils régionaux en 2016
+- **Titre** : Entrées en formation, ensemble et jeunes de moins de 26 ans, commandées par les Conseils régionaux en 2016
 
 |  | Ensemble des entrées en formation | dont jeunes de moins de 26 ans (effectifs) | dont jeunes de moins de 26 ans (en %) |
 | --- | --- | --- | --- |
@@ -2749,11 +2734,10 @@ Entrées en formation, ensemble et jeunes de moins de 26 ans, commandées par le
 | Martinique | 5 331 | 2 610 | 49,0 % |
 | Mayotte | 962 | 665 | 69,1 % |
 | Total France entière | 576 243 | 205 237 | 35,6 % |
+
+- **Source** : Base BREST données 2016, Dares.
+- **Champ** : France entière.
 <!-- /tableau -->
-
-Source : Base BREST données 2016, Dares.
-
-Champ : France entière.
 
 ##### Jeunes entrés en formation et rémunérés ou pris en charge au titre de la protection sociale dans le cadre des formations commandées par les Conseils régionaux en 2016
 
@@ -2763,7 +2747,7 @@ En 2016, 261 940 stagiaires ont suivi une formation commandée et financée par 
 <!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 77 -->
 
 <!-- tableau id=p077-t141 pages=77 -->
-Entrées en formation commandées et rémunérées (ou avec prise en charge de la protection sociale) par les Conseils régionaux, Ensemble et jeunes de moins de 26 ans en 2016
+- **Titre** : Entrées en formation commandées et rémunérées (ou avec prise en charge de la protection sociale) par les Conseils régionaux, Ensemble et jeunes de moins de 26 ans en 2016
 
 |  | Ensemble des entrées commandées et rémunérées par les Conseils Régionaux | dont jeunes de moins de 26 ans (effectifs) | dont jeunes de moins de 26 ans (en %) |
 | --- | --- | --- | --- |
@@ -2787,9 +2771,9 @@ Entrées en formation commandées et rémunérées (ou avec prise en charge de l
 | Martinique | 19 | 10 | 52,6 % |
 | Mayotte | 909 | 638 | 70,2 % |
 | Total France entière | 261 940 | 131 699 | 50,3 % |
-<!-- /tableau -->
 
-Source : Base BREST 2016, Dares. Champ : France entière.
+- **Source** : Base BREST 2016, Dares. Champ : France entière.
+<!-- /tableau -->
 
 ##### 1.1.3. L’accueil et l’orientation des jeunes en difficulté
 
@@ -2818,10 +2802,8 @@ Parmi les 426 291 jeunes accueillis pour la première fois par les missions loca
 
 Parmi les 402 765 jeunes sortis d’un parcours contractualisé d’accompagnement national25, 39,6 % étaient en emploi et 12,3 % en formation.
 
-##### Tableau 1 : l’accueil des jeunes dans le réseau des missions locales entre 2006 et 2016
-
 <!-- tableau id=p078-t206 pages=78 -->
-Tableau 1 : l’accueil des jeunes dans le réseau des missions locales entre 2006 et 2016
+- **Titre** : Tableau 1 : l’accueil des jeunes dans le réseau des missions locales entre 2006 et 2016
 
 |  | 2006 | 2010 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2830,9 +2812,9 @@ Tableau 1 : l’accueil des jeunes dans le réseau des missions locales entre 20
 | Dont mineurs (en %) | 17 | 15 | 16 | 15 | 15 | 15 | 16 |
 | Jeunes en contact avec le réseau (2) | 1 214 000 | 1 323 000 | 1 385 000 | 1 446 000 | 1 446 000 | 1 404 000 | 1 370 000 |
 | Dont jeunes reçus en entretien(3) | 1 018 000 | 1 137 000 | 1 165 000 | 1 238 000 | 1 258 000 | 1 206 000 | 1 182 000 |
-<!-- /tableau -->
 
-Champ : Jeunes ayant un contact (entretien individuel, information collective, atelier, visite…) avec le réseau des ML / PAIO. Sources : Parcours 3 pour les années 2005 à 2014, I-Milo pour les années 2015 et 2016  - Traitement Dares NB : Les jeunes qui changent de mission locale sont comptés plusieurs fois. En 2016, 0,8 % des premiers accueils dans une mission locale n’étaient pas des premiers accueils à l’échelle de l’ensemble du réseau.
+- **Champ** : Jeunes ayant un contact (entretien individuel, information collective, atelier, visite…) avec le réseau des ML / PAIO. Sources : Parcours 3 pour les années 2005 à 2014, I-Milo pour les années 2015 et 2016 - Traitement Dares NB : Les jeunes qui changent de mission locale sont comptés plusieurs fois. En 2016, 0,8 % des premiers accueils dans une mission locale n’étaient pas des premiers accueils à l’échelle de l’ensemble du réseau.
+<!-- /tableau -->
 
 (1) Jusqu’en 2014, le premier accueil prenait la forme d’un premier entretien individuel dans une mission locale ou PAIO. Depuis 2015, le premier accueil recouvre le premier entretien individuel, ou des ateliers ou des informations collectives. (2) Contact : entretiens, visites, e-mails, téléphone et sms à l’initiative du jeune, médiation, entretien par un partenaire. (3) Entretien : entretien individuel, information collective ou atelier.
 
@@ -2853,10 +2835,8 @@ Aussi, depuis le 1er janvier 2017, le PACEA, qui s’inscrit dans le cadre du co
 
 Chaque phase fait l’objet, en amont, d’objectifs et d’un plan d’action défini avec le jeune, et à son terme d’une évaluation en vue de mesurer l’atteinte des objectifs et la progression du jeune vers l’accès à l’emploi et à l’autonomie. Un jeune intégrant un PACEA peut se voir accorder, en fonction de sa situation et de ses besoins pendant le parcours, le bénéfice d’une allocation ne pouvant excéder 480,02 euros par mois et 1 440,06 euros par an27. Elle est versée pendant les périodes durant lesquelles le bénéficiaire ne perçoit ni une rémunération au titre d'un emploi ou d'un stage, ni une autre allocation.
 
-##### Tableau 2 : jeunes en CIVIS entre 2005 et 2016
-
 <!-- tableau id=p079-t217 pages=79 -->
-Tableau 2 : jeunes en CIVIS entre 2005 et 2016
+- **Titre** : Tableau 2 : jeunes en CIVIS entre 2005 et 2016
 
 |  | 2005 | 2006 | 2010 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2865,9 +2845,9 @@ Tableau 2 : jeunes en CIVIS entre 2005 et 2016
 | Sorties du CIVIS | 3 500 | 153 000 | 270 100 | 250 700 | 255 800 | 244 600 | 219 800 | 161 100 |
 | dont sorties vers l’emploi durable (en %) | 54,9 | 23,1 | 19,2 | 19,8 | 23,3 | 23,2 | 22,4 | 22,1 |
 | Jeunes en Civis au 31/12 | 118 100 | 220 200 | 258 600 | 202 600 | 195 300 | 188 000 | 149 900 | 82 200 |
-<!-- /tableau -->
 
-Champ : Jeunes en CIVIS (y compris PADE). Les entrées en CIVIS correspondent aux premières entrées en CIVIS, aux renouvellements de CIVIS et aux entrées en PADE. Sources : Parcours 3 pour les années 2005 à 2014, I-Milo pour les années 2015 et 2016- Traitement Dares.
+- **Champ** : Jeunes en CIVIS (y compris PADE). Les entrées en CIVIS correspondent aux premières entrées en CIVIS, aux renouvellements de CIVIS et aux entrées en PADE. Sources : Parcours 3 pour les années 2005 à 2014, I-Milo pour les années 2015 et 2016- Traitement Dares.
+<!-- /tableau -->
 
 ##### 1.1.3.3. La Garantie jeunes, démarche expérimentale en voie de généralisation
 
@@ -2906,19 +2886,17 @@ Au 30 juin 2017, les jeunes entrés en accompagnement (44.5 % de femmes et 55.3 
 
 Par ailleurs, ce public n’était initialement pas connu de la mission locale pour 20,4% d’entre eux.
 
-##### Tableau 3 : Jeunes en Garantie jeunes entre 2013 et 2016.
-
 <!-- tableau id=p080-t493 pages=80 -->
-Tableau 3 : Jeunes en Garantie jeunes entre 2013 et 2016.
+- **Titre** : Tableau 3 : Jeunes en Garantie jeunes entre 2013 et 2016.
 
 |  | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
 | Jeunes entrés en GJ | 400 | 8 300 | 34 500 | 54 700 |
 | Sorties de GJ | 0 | 1 000 | 9 400 | 36 900 |
 | Jeunes en GJ au 31/12 | 400 | 7 600 | 32 500 | 50300 |
-<!-- /tableau -->
 
-Champ : jeunes en Garantie jeunes  de 2013 à 2016. Sources : Parcours 3 pour les années 2013 à 2014, I-Milo pour les années 2015 et 2016- Traitement Dares.
+- **Champ** : jeunes en Garantie jeunes de 2013 à 2016. Sources : Parcours 3 pour les années 2013 à 2014, I-Milo pour les années 2015 et 2016- Traitement Dares.
+<!-- /tableau -->
 
 ##### c. Eléments de bilan et de financement
 
@@ -2953,10 +2931,8 @@ Les E2C sont créées à l’initiative des conseils régionaux et des acteurs d
 
 Les écoles sont fédérées à l’échelon national par l’association Réseau des E2C en France. Elles s’engagent à respecter les principes de la Charte du réseau et sont soumises à une procédure de labellisation qui garantit la qualité de l’offre de services des écoles et l’homogénéité de leur fonctionnement. Le label E2C est décerné après audit de l’AFNOR et avis d’une commission nationale de labellisation.
 
-##### b. Bilan de l’activité et des résultats
-
 <!-- tableau id=p081-t618 pages=81 -->
-b. Bilan de l’activité et des résultats
+- **Titre** : b. Bilan de l’activité et des résultats
 
 | Bilan des E2C | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
@@ -3011,7 +2987,7 @@ Les résultats sont en progression avec 52 % de sorties positives en 2016 (soit 
 En 2016, l’âge moyen des bénéficiaires est de 19,5 ans. L’EPIDE accueille 26 % de femmes. 29 % des jeunes sont issus des quartiers prioritaires de la politique de la ville et 74 % des jeunes accueillis n’ont pas de niveau V validé.
 
 <!-- tableau id=p083-t288 pages=83 -->
-Tableau – Evolution des indicateurs de performance du nouveau COP (résultats des années 2014, 2015, 2016 et objectifs de l’année 2017)
+- **Titre** : Tableau – Evolution des indicateurs de performance du nouveau COP (résultats des années 2014, 2015, 2016 et objectifs de l’année 2017)
 
 | Orientations stratégiques | Indicateurs de performance | Résultats 2014 | Résultats 2015 | Résultats fin 2016 | Cibles 2016 | Cibles 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3026,7 +3002,7 @@ Tableau – Evolution des indicateurs de performance du nouveau COP (résultats 
 | ›››››› | Coût moyen du volontaire intégré | 24,40 k€ | 25,5 k€ | 24.56 k€ | 22,50 k€ | 22,00 k€ |
 | ››››› | Coût moyen de la place installée | 37,70 k€ | 36,2 k€ | 32.45 k€ | 33,82 k€ | 33,75 k€ |
 
-* 52% à périmètre constant par rapport à 2014 (2% de sorties dynamiques emploi)
+- **Note** : * 52% à périmètre constant par rapport à 2014 (2% de sorties dynamiques emploi)
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -3035,7 +3011,7 @@ Tableau – Evolution des indicateurs de performance du nouveau COP (résultats 
 ##### c. Moyens humains et financiers
 
 <!-- tableau id=p084-t168 pages=84 -->
-Le financement de l’EPIDE est essentiellement assuré par l’État (ministère en charge de l’emploi et ministère en charge de la ville) et par un cofinancement FSE.
+- **Titre** : Le financement de l’EPIDE est essentiellement assuré par l’État (ministère en charge de l’emploi et ministère en charge de la ville) et par un cofinancement FSE.
 
 |  |  | LFI | Subvention complémentaire | Total versé | Total Tutelles hors FSE | FSE programmé | Total tutelles avec FSE |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3055,10 +3031,10 @@ Le financement de l’EPIDE est essentiellement assuré par l’État (ministèr
 | › | DGEFP | 57 690 894 |  | 57 690 894 | 84 739 894 | 6 264 827 | 91 004 721 |
 | › 2017 (p) | CGET | 27 049 000 |  | 27 049 000 |  |  |  |
 
+- **Note** : Les montants FSE correspondent à ceux inscrits en budget initial (montant attendu au titre de l’année considérée).
+
 *En 2012, le SGCIV a versé 2M€ complémentaires au titre des VJ mais a annulé 1,6M€ sur les crédits de sa SCSP. ** En 2013, 1M€ du ministère de la justice dûs au titre des VJ ont été transférés sur le P102 ***Montant des subventions complémentaires voté en BR n°1 2016 (p) : montants prévisionnels
 <!-- /tableau -->
-
-NB : Les montants FSE correspondent à ceux inscrits en budget initial (montant attendu au titre de l’année considérée).
 
 En 2016, le budget total est de 82,27 millions d’euros reposant sur une subvention État à 89 % (73,77 millions d’euros) répartie entre le ministère chargé de l’Emploi (2/3) et le ministère chargé de la Ville (1/3). Il bénéficie, par ailleurs, de cofinancements du Fonds social européen (50 millions d’euros pour la durée de la programmation 2014 – 2020 dont 8,5 millions d’euros en 2016).
 
@@ -3106,10 +3082,8 @@ Il convient enfin de signaler que la problématique de l’accueil des jeunes r�
 
 ##### 1.2.1 Le plan de formation
 
-##### x L’accès des salariés à la formation dans les entreprises de 10 salariés et plus
-
 <!-- tableau id=p086-t186 pages=86 -->
-x L’accès des salariés à la formation dans les entreprises de 10 salariés et plus
+- **Titre** : x L’accès des salariés à la formation dans les entreprises de 10 salariés et plus
 
 |  |
 | --- |
@@ -3126,9 +3100,9 @@ Le pourcentage de salariés des entreprises de 10 salariés et plus ayant partic
 | Nombre de salariés (unité) | 13 160 674 | 13 161 879 | 13 247 156 | 13 283 285 | 13 417 316 | 13 337 458 |
 | Nombre de stagiaires ** (unité) : | 5 504 647 | 5 493 276 | 5 636 006 | 5 700 367 | 5 682 264 | 5 807 686 |
 | Nombre d'heures de stage** (en millions) : | 156 | 154 | 161 | 163 | 154 | 157 |
-<!-- /tableau -->
 
-Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. **hors CIF, alternance et contrats de professionnalisation.
+- **Source** : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. **hors CIF, alternance et contrats de professionnalisation.
+<!-- /tableau -->
 
 ##### Taux d’accès par sexe et par taille d’entreprise
 
@@ -3142,7 +3116,7 @@ Les chances d’accès selon le sexe varient toujours avec la taille des entrepr
 <!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 87 -->
 
 <!-- tableau id=p087-t132 pages=87 -->
-Répartition des stagiaires et taux d’accès à la formation par sexe et taille d'entreprises en 2014
+- **Titre** : Répartition des stagiaires et taux d’accès à la formation par sexe et taille d'entreprises en 2014
 
 |  | 10 à 19 salariés | 20 à 49 salariés | 50 à 249 salariés | 250 à 499 salariés | 500 à 1 999 salariés | 2 000 salariés et plus | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3151,9 +3125,9 @@ Répartition des stagiaires et taux d’accès à la formation par sexe et taill
 | Femmes (%) | 44,9 | 41,5 | 41,3 | 43,2 | 45,0 | 39,1 | 41,8 |
 | Taux d’accès à la formation des femmes | 16,5 | 24,3 | 36,7 | 46,0 | 51,9 | 49,6 | 40,0 |
 | Taux d’accès à la formation H et F | 15,7 | 25,9 | 41,0 | 49,9 | 55,4 | 56,6 | 43,5 |
-<!-- /tableau -->
 
-Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. Taux d’accès : nombre de stagiaires / nombre de salariés
+- **Source** : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. Taux d’accès : nombre de stagiaires / nombre de salariés
+<!-- /tableau -->
 
 ##### Taux d’accès par catégorie socioprofessionnelle
 
@@ -3262,7 +3236,7 @@ Avec 31 667 demandes de financement acceptées en 2016 (contre 28 387 en 2015), 
 Le nombre de prises en charge de congés de bilan de compétences augmente en 2016 de près de 19 %. Le nombre de prises en charge de congés de validation des acquis de l’expérience diminue de 13 %.
 
 <!-- tableau id=p091-t587 pages=91 -->
-Le nombre de Formation Hors temps de Travail (FHTT) augmente également en 2016 de près de 20 %, passant de 4 816 demandes acceptées en 2015 à 5 755 en 2016.
+- **Titre** : Le nombre de Formation Hors temps de Travail (FHTT) augmente également en 2016 de près de 20 %, passant de 4 816 demandes acceptées en 2015 à 5 755 en 2016.
 
 |  | Nombre de demandes déposées en 2016 | Nombre de demandes instruites et présentées en commission | Nombre de demandes acceptées en 2016 | % demandes acceptées/demandes instruites |
 | --- | --- | --- | --- | --- |
@@ -3280,7 +3254,7 @@ Les formations en CIF sont généralement de longue durée (32,8 % ont une duré
 <!-- entete-page: 92 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p092-t130 pages=92 -->
-CIF-CDI : durée de la formation en 2016
+- **Titre** : CIF-CDI : durée de la formation en 2016
 
 | Durée | Moins de 40 h | de 40 à 199 h | de 200 à 499 h | de 500 à 799 h | de 800 à 1 199 h | 1 200 h et plus | non répartis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3294,7 +3268,7 @@ Données provisoires 2016. Source ESF – exploitation DGEFP
 Majoritairement, les bénéficiaires d'un CIF-CDI sont des employés (à 59,7 %) ; ils sont âgés de 25 à 34 ans pour 36,7 % d’entre eux et de 35 à 44 ans pour 38,5 % également. 58 % d'entre eux sont issus d'entreprises de moins de 200 salariés et 14 % d’entreprises de plus de 2000 salariés. Ce sont des hommes dans 48 % des cas.
 
 <!-- tableau id=p092-t340 pages=92 -->
-CIF-CDI : catégorie socioprofessionnelle (CSP) selon le dispositif en 2016
+- **Titre** : CIF-CDI : catégorie socioprofessionnelle (CSP) selon le dispositif en 2016
 
 | CSP È | Nombre de bénéficiaires | 2016 Durée moyenne d’un CIF | Rappel 2015 Durée moyenne d’un CIF |
 | --- | --- | --- | --- |
@@ -3317,7 +3291,7 @@ Les différents dispositifs financés au profit d'anciens titulaires de CDD sont
 <!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 93 -->
 
 <!-- tableau id=p093-t130 pages=93 -->
-CIF-CDD : nombre de demandes par dispositif en 2016
+- **Titre** : CIF-CDD : nombre de demandes par dispositif en 2016
 
 |  | Nombre de demandes déposées en 2016 | Nombre de demandes instruites et présentées en commission | Nombre de demandes acceptées en 2016 | % demandes acceptées/demandes instruites |
 | --- | --- | --- | --- | --- |
@@ -3338,7 +3312,7 @@ Les formations suivies dans le cadre du CIF-CDD sont généralement de longue du
 Majoritairement, les bénéficiaires d'un CIF-CDD sont des employés (à 74 %), sont âgés de 25 à 34 ans à 44 % et 54,4% sont des femmes.
 
 <!-- tableau id=p093-t440 pages=93 -->
-CIF-CDD : catégorie socioprofessionnelle (CSP) selon le dispositif en 2016
+- **Titre** : CIF-CDD : catégorie socioprofessionnelle (CSP) selon le dispositif en 2016
 
 | CSP È › Ouvriers % › Employés % | Nombre de bénéficiaires › 1406 15,5% › 6 699 74% | Durée moyenne d’un CIF 2016 › 696 h › 857 h | Rappel Durée moyenne d’un CIF 2015 › 660 h › 793 h |
 | --- | --- | --- | --- |
@@ -3434,10 +3408,8 @@ Dans l’ensemble des ministères, le nombre annuel moyen de jours de formation 
 
 Hors ministères de l’enseignement (Éducation nationale et Enseignement supérieur et recherche), le nombre moyen de jours de formation (statutaire et professionnelle – voir définition infra) en 2015 est de 8,0 jours (7,9 jours en 2014).
 
-##### Évolution de la formation statutaire et professionnelle entre 2014 et 2015
-
 <!-- tableau id=p098-t328 pages=98 -->
-Évolution de la formation statutaire et professionnelle entre 2014 et 2015
+- **Titre** : Évolution de la formation statutaire et professionnelle entre 2014 et 2015
 
 |  | Formation statutaire › Effectifs en formation(1) (en milliers) | Formation statutaire › Nombre de jours de formation(2) (en milliers) | Formation statutaire › Nombre moyen de jours de formation par agent(3) | Formation professionnelle › Effectifs en formation(1) (en milliers) | Formation professionnelle › Nombre de jours de formation(2) (en milliers) | Formation professionnelle › Nombre moyen de jours de formation par agent(3) | Ensemble › Effectifs en formation(1) (en milliers) | Ensemble › Nombre de jours de formation(2) (en milliers) | Ensemble › Nombre moyen de jours de formation par agent(3) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3453,9 +3425,9 @@ Hors ministères de l’enseignement (Éducation nationale et Enseignement supé
 | › 2014 | 586,4 | 3 993,7 | 2,4 | 2 592,4 | 4 994,3 | 3,1 | 3 178,9 | 8 987,9 | 5,5 |
 | › 2015 | 563,6 | 3 887,3 | 2,4 | 2 511,2 | 4 845,1 | 3,0 | 3 074,9 | 8 732,4 | 5,4 |
 | › Évolution 2015/2014 (en %) | 4,0 | 2,7 |  | 3,2 | 3,1 |  | 3,4 | 2,9 |  |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Un même agent est compté autant de fois qu'il a suivi de formations. (2) Nombre de jours-agents. (3) Nombre moyen de jours de formation par agent : indicateur calculé en rapportant le nombre de jours de formation aux effectifs en fonction.
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Un même agent est compté autant de fois qu'il a suivi de formations. (2) Nombre de jours-agents. (3) Nombre moyen de jours de formation par agent : indicateur calculé en rapportant le nombre de jours de formation aux effectifs en fonction.
+<!-- /tableau -->
 
 ##### La formation statutaire
 
@@ -3471,16 +3443,16 @@ La formation statutaire des agents de l'État regroupe la formation obligatoire 
 Hors ministères de l’enseignement, le nombre moyen de jours de formation statutaire atteint 4,7 jours en 2015.
 
 <!-- tableau id=p099-t166 pages=99 -->
-Évolution de la formation initiale/statutaire(1) hors ministères de l'enseignement de 2005 à 2015
+- **Titre** : Évolution de la formation initiale/statutaire(1) hors ministères de l'enseignement de 2005 à 2015
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | effectif en formation (en milliers) | 43,4 | 46,1 | 42,5 | 50,0 | 52,4(2) | 394,9(2) | 394,9 | 0,0 | 433,5 | 419,1 | 403,1 |
 | nombre de jours de formation (en milliers) | 3 539,5 | 3 687,0 | 3 462,3 | 3 458,3 | 3118,5(2) | 2931,2(2) | 2 649,6 | 0,0 | 2 752,4 | 2 952,7 | 2 980,2 |
 | nombre moyen de jours par agent | 4,5 | 4,7 | 4,5 | 4,6 | 4,3 | 4,1 | 3,9 | 3,4 | 4,2 | 4,6 | 4,7 |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l'enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Les concepts de formation ne se recoupent pas entre 2005 et 2015 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008. (2) A partir de 2010, le ministère de l’Intérieur a modifié le périmètre de la formation statutaire en incluant les sessions de formation au tir qui relevaient auparavant de la formation professionnelle. Les données à partir de 2010 sur les effectifs physiques en formation et sur le nombre de jours de formation pour la formation statutaire d’une part, pour la formation professionnelle d’autre part, ne peuvent donc être comparées avec les données des années antérieures.
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l'enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. (1) Les concepts de formation ne se recoupent pas entre 2005 et 2015 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008. (2) A partir de 2010, le ministère de l’Intérieur a modifié le périmètre de la formation statutaire en incluant les sessions de formation au tir qui relevaient auparavant de la formation professionnelle. Les données à partir de 2010 sur les effectifs physiques en formation et sur le nombre de jours de formation pour la formation statutaire d’une part, pour la formation professionnelle d’autre part, ne peuvent donc être comparées avec les données des années antérieures.
+<!-- /tableau -->
 
 ##### La formation professionnelle
 
@@ -3489,7 +3461,7 @@ La formation professionnelle regroupe les actions de formation continue, les pr�
 En 2015, hors ministères de l’enseignement, le nombre moyen de jours de formation professionnelle par agent est de 3,3 jours. Les agents de catégorie A et B bénéficient respectivement de 3,9 et de 3,8 jours de formation professionnelle par an. Les agents de catégorie C bénéficient de 2,3 jours.
 
 <!-- tableau id=p099-t491 pages=99 -->
-Nombre moyen de jours de formation professionnelle par catégorie d'agents
+- **Titre** : Nombre moyen de jours de formation professionnelle par catégorie d'agents
 
 |  | Catégorie A | Catégorie B | Catégorie C et Ouvriers d'État | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -3502,9 +3474,9 @@ Nombre moyen de jours de formation professionnelle par catégorie d'agents
 | Tous ministères |  |  |  |  |
 | › 2014 | 3,1 | 3,6 | 2,4 | 3,1 |
 | › 2015 | 2,9 | 3,9 | 2,4 | 3,0 |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés.
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés.
+<!-- /tableau -->
 
 La durée moyenne des actions de formation professionnelle, hors ministères de l’enseignement, est plus élevée pour les agents de catégorie A : elle atteint 2,3 jours en 2015 contre 1,8 pour les agents des catégories B et C. La durée moyenne des actions de formation professionnelle apparaît moins élevée que la durée moyenne de formation par agent car un agent suit en moyenne plus d’un formation par an.
 
@@ -3514,14 +3486,14 @@ Au ministère des Affaires étrangères, elle est plus importante (7,2 jours) qu
 <!-- entete-page: 100 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p100-t140 pages=100 -->
-Évolution de la formation continue/professionnelle(1) hors ministères de l’enseignement de 2005 à 2015
+- **Titre** : Évolution de la formation continue/professionnelle(1) hors ministères de l’enseignement de 2005 à 2015
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | effectif en formation (en milliers) nombre de jours de formation (en milliers) nombre moyen de jours par agent | 1 583,5 2 974,5 3,8 | 1 508,3 2 990,0 3,8 | 1 469,4 2 810,7 3,7 | 1 433,7 2 731,5 3,6 | 1 388,2(2) 2 655,8(2) 3,7 | 1 043,3(2) 2 360,5(2) 3,3 | 1 082,8 2 264,5 3,4 | 1 153,2 2 342,3 3,5 | 1 118,3 2 135,5 3,2 | 1 154,6 2 072,5 3,2 | 1 055,9 2 063,5 3,3 |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l'enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés.
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l'enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés.
+<!-- /tableau -->
 
 (1) Les concepts de formation ne se recoupent pas entre 2005 et 2015 : continue avant 2008 ; professionnelle à partir de 2008. (2) A partir de 2010, le ministère de l’Intérieur a modifié le périmètre de la formation statutaire en incluant les sessions de formation au tir qui relevaient auparavant de la formation professionnelle. Les données à partir de 2010 sur les effectifs physiques en formation et sur le nombre de jours de formation pour la formation statutaire d’une part, pour la formation professionnelle d’autre part, ne peuvent donc être comparées avec les données des années antérieures.
 
@@ -3530,7 +3502,7 @@ Hors ministères de l’enseignement, les formations spécifiques aux missions d
 Les agents de catégorie B et C recourent davantage que les A aux formations spécifiques aux missions de chaque ministère : ces formations constituent respectivement 61,1 % et 46,9 % de leur volume de formation continue en 2015 contre 41,6 % pour les A. En dehors de ce type d’actions, les cadres bénéficient plus fréquemment de formations liées au management et à l’environnement professionnel, tandis que les catégories B et C suivent davantage des formations en informatique et bureautique.
 
 <!-- tableau id=p100-t453 pages=100 -->
-Formation continue par domaine de formation, hors ministères de l'enseignement, selon la catégorie hiérarchique en 2015 (en % de nombre de jours)
+- **Titre** : Formation continue par domaine de formation, hors ministères de l'enseignement, selon la catégorie hiérarchique en 2015 (en % de nombre de jours)
 
 |  | Formations spécifiques aux missions des ministères | Informatique et bureautique | Management | Environnement professionnel | Langues | Hygiène Santé et Sécurité au Travail | Ressources Humaines | Communication et services aux usagers | Techniques juridiques | Economie, finance et gestion | Politiques publiques nationales | Achats publics | Parcours individualisé de formation et de reconversion, de développement personnel à visée professionnelle | Autre domaine de formation | Ensemble Formation continue |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3538,9 +3510,9 @@ Formation continue par domaine de formation, hors ministères de l'enseignement,
 | Catégorie B | 61,1 | 10,4 | 3,4 | 4,2 | 2,9 | 3,1 | 2,1 | 2,5 | 3,4 | 1,5 | 1,8 | 1,3 | 1,4 | 1,1 | 100,0 |
 | Catégorie C et Ouvriers d'État | 46,9 | 9,8 | 1,6 | 5,7 | 5,5 | 8,3 | 5,3 | 4,0 | 2,0 | 3,3 | 1,0 | 2,1 | 2,7 | 1,7 | 100,0 |
 | Total | 51,3 | 9,7 | 5,9 | 5,6 | 5,4 | 4,8 | 3,1 | 2,8 | 2,6 | 2,2 | 2,1 | 1,7 | 1,6 | 1,1 | 100,0 |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l'enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés.
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle), hors ministères de l'enseignement. Pour les ministères de la Culture et de la Justice, les EPA sont intégrés.
+<!-- /tableau -->
 
 Hors ministères de l’enseignement, le nombre de jours de formation qui permet de se préparer à un concours ou à un examen professionnel (280 452) est en baisse en 2015 (-6 %). Il représente néanmoins 14 % de l’ensemble des jours de formation professionnelle en 2015.
 
@@ -3564,16 +3536,16 @@ Sur la formation statutaire, les données communiquées pour les années scolair
 Sur la formation professionnelle des enseignants, en revanche, il n’a pas été possible à ce stade d’estimer les statistiques pour les années civiles à partir des résultats fournis dans le cadre de l’enquête. La DGAFP continue donc de publier des indicateurs sur la formation professionnelle des agents des ministères de l’enseignement en se basant sur la même méthode d’estimation que les années antérieures. Ainsi, à partir d’informations transmises par la DGESCO (nombre de stagiaires, nombre de semaines stagiaires et les dépenses hors rémunération des stagiaires), la DGAFP procède à l’estimation du nombre de stagiaires et du nombre de jours stagiaires par sexe, par catégorie hiérarchique et par type de formation (formation continue, préparation aux examens et concours). L’estimation du traitement des stagiaires repose sur le nombre de jours stagiaires estimé.
 
 <!-- tableau id=p101-t368 pages=101 -->
-Évolution de la formation au sein des ministères de l'enseignement de 2005 à 2015
+- **Titre** : Évolution de la formation au sein des ministères de l'enseignement de 2005 à 2015
 
 |  | 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 |
 | --- | --- |
 | Formation initiale/statutaire(1) effectif en formation (en milliers) nombre de jours de formation (en milliers) nombre moyen de jours par agent | 67,7 61,7 56,2 54,7 48,5 43,6 186,0 198,8 167,4 160,6 7 680,8 7 208,9 6 340,2 6 234,1 5 715,2 4 907,2 1 011,9 1 075,1 1 040,9 907,1 6,9 6,5 5,8 6,0 5,7 4,9 1,0 1,1 1,0 0,9 |
 | › Formation continue/professionnelle(1) effectif en formation (en milliers) nombre de jours de formation (en milliers) nombre moyen de jours par agent | 1 048,7 1 063,5 1 011,9 1 034,6 1 199,0 1 203,0 1 269,0 1 363,0 1 476,8 1 437,8 1 455,4 3 241,7 3 164,3 3 534,8 3 738,7 3 998,4 3 886,1 3 885,2 3 761,3 2 995,0 2 921,8 2 781,6 2,9 2,8 3,2 3,6 4,0 3,9 3,7 3,7 3,0 2,9 2,8 |
 | › Ensemble des formations effectif en formation (en milliers) nombre de jours de formation (en milliers) nombre moyen de jours par agent | 1 116,4 1 125,2 1 068,0 1 089,3 1 247,4 1 246,5 1 549,0 1 675,6 1 605,2 1 615,9 10 922,5 10 373,2 9 875,0 9 972,8 9 713,6 8 793,2 4 773,3 4 070,1 3 962,7 3 688,7 9,8 9,3 9,0 9,6 9,7 8,8 4,7 4,1 4,0 3,7 |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères de l’enseignement (hors EPA sous tutelle). (1) Les concepts de formation ne se recoupent pas entre 2005 et 2015 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008.
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères de l’enseignement (hors EPA sous tutelle). (1) Les concepts de formation ne se recoupent pas entre 2005 et 2015 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008.
+<!-- /tableau -->
 
 Les statistiques sur la formation statutaire aux ministères de l’enseignement en 2012 sont à comparer avec prudence avec les années antérieures du fait des changements de méthode pour estimer la formation statutaire des enseignants.
 
@@ -3593,7 +3565,7 @@ Cette baisse s’expliquerait par une prise en compte plus stricte des règles d
 En 2015, les ministères économiques et financiers sont en tête des ministères où le DIF est utilisé : 2 066 agents formés en 2015 (pour 6 572 jours de formation). Le ministère de l’Intérieur vient en seconde position avec 1 178 agents formés (pour 3 249 jours de formation).
 
 <!-- tableau id=p102-t228 pages=102 -->
-Effectifs en formation et nombre de jours de formation dans le cadre du droit individuel à la formation (DIF) selon le ministère entre 2011 et 2015
+- **Titre** : Effectifs en formation et nombre de jours de formation dans le cadre du droit individuel à la formation (DIF) selon le ministère entre 2011 et 2015
 
 |  | 2011 › Effectifs en formation | 2011 › Nombre de jours de formation | 2012 › Effectifs en formation | 2012 › Nombre de jours de formation | 2013 › Effectifs en formation | 2013 › Nombre de jours de formation | 2014 › Effectifs en formation | 2014 › Nombre de jours de formation | 2015 › Effectifs en formation | 2015 › Nombre de jours de formation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3610,9 +3582,9 @@ Effectifs en formation et nombre de jours de formation dans le cadre du droit in
 | Ensemble hors enseignement et Intérieur | 5 404 | 15 051 | 5 398 | 15 631 | 7 229 | 19 392 | 5 694 | 18 121 | 4 610 | 15 748 |
 | Enseignement(4) | 169 | 471 | 178 | 428 | 247 | 673 | 673 | 1 285 | 681 | 1 222 |
 | Total y compris enseignement mais hors Intérieur | 5 573 | 15 522 | 5 576 | 16 060 | 7 476 | 20 065 | 6 367 | 19 406 | 5 291 | 16 970 |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. Note : l'appellation des ministères renvoie à la nomenclature d'exécution de la loi de finances initiale de l'année. (1) En 2013, 2014 et 2015, il n’y a pas eu de demande de DIF. (2) Avant 2013, les données du DIF n’ont pas été transmises. (3) Pour 2012, les données sur la formation des agents du ministère de la Santé ne sont pas disponibles, elles ont été estimées. (4) Personnels de l’administration centrale. Pour l'année 2015, les données sont estimées.
+- **Source** : Enquêtes annuelles Formation, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, les EPA sont intégrés. Note : l'appellation des ministères renvoie à la nomenclature d'exécution de la loi de finances initiale de l'année. (1) En 2013, 2014 et 2015, il n’y a pas eu de demande de DIF. (2) Avant 2013, les données du DIF n’ont pas été transmises. (3) Pour 2012, les données sur la formation des agents du ministère de la Santé ne sont pas disponibles, elles ont été estimées. (4) Personnels de l’administration centrale. Pour l'année 2015, les données sont estimées.
+<!-- /tableau -->
 
 ##### 1.3.4. Les agents territoriaux
 
@@ -3691,7 +3663,7 @@ En 2016, l’activité en jour/formation/stagiaire (JFS) s’est élevée à 2 5
 <!-- entete-page: 104 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p104-t129 pages=104 -->
-Evolution du nombre de jours de formation (JF) de 2008 à 2016
+- **Titre** : Evolution du nombre de jours de formation (JF) de 2008 à 2016
 
 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3699,14 +3671,14 @@ Evolution du nombre de jours de formation (JF) de 2008 à 2016
 <!-- /tableau -->
 
 <!-- tableau id=p104-t193 pages=104 -->
-Evolution du nombre de jours formation stagiaires (JFS) de 2008 à 2016
+- **Titre** : Evolution du nombre de jours formation stagiaires (JFS) de 2008 à 2016
 
 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 972 289 | 2 154 429 | 2 335 404 | 2 545 646 | 2 314 947 | 2 427 205 | 2 464 310 | 2 601 691 | 2 576 304 |
-<!-- /tableau -->
 
-Source : rapports d’activité du CNFPT
+- **Source** : rapports d’activité du CNFPT
+<!-- /tableau -->
 
 ##### L’activité a été portée par la poursuite de l’augmentation des formations de professionnalisation et de perfectionnement des agents des collectivités. Ces dernières ont connu une progression annuelle de +1,9 % mesurée en JFS par rapport à 2015.
 
@@ -3728,7 +3700,7 @@ Pour rappel, les formations initiales concernent :
 -la formation initiale des policiers municipaux (83 198 JFS en 2016) - la formation initiale des élèves de catégorie A+ de l’Institut national des études territoriales (INET à Strasbourg) : une cinquantaine d’élèves administrateurs par promotion en formation 18 mois, une vingtaine d’élèves ingénieurs terrioriaux par promotion en formation 12 mois, 9 conservateurs du patrimoine et 16 conservateurs de bibliothèque.
 
 <!-- tableau id=p105-t308 pages=105 -->
-Évolution des JFS par objectifs de formation stagiaires entre 2008 et 2016
+- **Titre** : Évolution des JFS par objectifs de formation stagiaires entre 2008 et 2016
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3739,14 +3711,14 @@ Pour rappel, les formations initiales concernent :
 | Formation continue obligatoire | 30 262 | 38 050 | 28 845 | 33 143 | 37 212 | 33 867 | 36 021 | 30 807 | 32 695 |
 | Préparation aux concours et examens | 488 991 | 500 161 | 497 496 | 579 023 | 391 319 | 470 578 | 398 386 | 406 214 | 332 714 |
 | TOTAL | 1 972 289 | 2 154 429 | 2 335 404 | 2 545 646 | 2 314 947 | 2 427 205 | 2 464 310 | 2 601 691 | 2 576 304 |
-<!-- /tableau -->
 
-Source : rapports d’activité du CNFPT
+- **Source** : rapports d’activité du CNFPT
+<!-- /tableau -->
 
 Ces évolutions règlementaires se sont traduites dans la répartition des stagiaires accueillis par dispositif de formation réalisé par le CNFPT. En outre, le nombre total de stagiaires ayant fréquenté une action de formation de l’établissement est passé de 718 534 stagiaires à 1 020 964 en 2016.
 
 <!-- tableau id=p105-t554 pages=105 -->
-Évolution du nombre des stagiaires présents par nature de formation entre 2008 et 2016
+- **Titre** : Évolution du nombre des stagiaires présents par nature de formation entre 2008 et 2016
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3756,9 +3728,9 @@ Ces évolutions règlementaires se sont traduites dans la répartition des stagi
 | Formation continue obligatoire | 7 688 | 9 628 | 8 620 | 9 860 | 11 804 | 10 943 | 11 330 | 10 591 | 10 973 |
 | Prépa aux concours et examens | 144 196 | 139 753 | 150 773 | 161 665 | 130 228 | 157 463 | 132 324 | 139 148 | 129 148 |
 | TOTAL | 718 534 | 789 792 | 864 168 | 949 816 | 888 445 | 944 852 | 958 882 | 1 019 883 | 1 020 964 |
-<!-- /tableau -->
 
-Source : rapports d’activité du CNFPT
+- **Source** : rapports d’activité du CNFPT
+<!-- /tableau -->
 
 Plus globalement, on constate que l’accès à l’offre de formation du CNFPT est cohérent avec la répartition des agents par type de collectivités. Ainsi, en 2016, les communes et les centres communaux d’action sociale (CCAS) représentent 59,1 % dans l’activité en JFS du CNFPT alors même que les communes et les CCAS représentent 61,3 % des effectifs de la fonction publique territoriale (au 31 décembre 2014).
 
@@ -3766,7 +3738,7 @@ Plus globalement, on constate que l’accès à l’offre de formation du CNFPT 
 <!-- entete-page: 106 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p106-t129 pages=106 -->
-Répartition de l’activité de formation par type de collectivité en JFS pour l'année 2016
+- **Titre** : Répartition de l’activité de formation par type de collectivité en JFS pour l'année 2016
 
 |  | 2016 | Part dans l'activité du CNFPT | Poids des effectifs FPT au 31/12/2014* |
 | --- | --- | --- | --- |
@@ -3783,16 +3755,16 @@ Répartition de l’activité de formation par type de collectivité en JFS pour
 | SDIS | 59 605 | 2,3% | 2,7% |
 | Autre | 117 032 | 4,5% | 1,3% |
 | TOTAL | 2 576 304 | 100,0% | 100,0% |
-<!-- /tableau -->
 
-Source : rapport d’activité du CNFPT 2016, INSEE, données SIASP au 31 décembre 2014, retraitement CNFPT, Observatoire de l'emploi, des métiers et des compétences de la FPT. * hors emplois aidés
+- **Source** : rapport d’activité du CNFPT 2016, INSEE, données SIASP au 31 décembre 2014, retraitement CNFPT, Observatoire de l'emploi, des métiers et des compétences de la FPT. * hors emplois aidés
+<!-- /tableau -->
 
 Du point de vue des trois catégories A, B et C, le passage, en 2008 (suite à la loi du 19 février 2007), de la formation initiale à la formation d'intégration a entraîné une baisse du niveau de l'activité du CNFPT en direction des agents de catégorie A et B.
 
 A l'inverse, la création de la formation d'intégration pour les agents de catégorie C a fait fortement progresser l'activité au profit de cette catégorie (qui représente plus de 70 % des effectifs de la FPT) pour atteindre 65,6 % de l’activité du CNFPT en 2016 tous types d’actions confondus.
 
 <!-- tableau id=p106-t533 pages=106 -->
-Répartition de l’activité de formation par catégorie en JFS
+- **Titre** : Répartition de l’activité de formation par catégorie en JFS
 
 |  | 2016 | Part dans l'activité du CNFPT › Global | Part dans l'activité du CNFPT › Hors autre | Poids des effectifs FPT au 31/12/2014 hors autre* |
 | --- | --- | --- | --- | --- |
@@ -3801,9 +3773,9 @@ Répartition de l’activité de formation par catégorie en JFS
 | C | 1 529 637 | 59,4% | 65,6% | 76,6% |
 | Autre | 245 598 | 9,5% |  |  |
 | TOTAL | 2 576 304 | 100,0% | 100,0% | 100,0% |
-<!-- /tableau -->
 
-Source : rapport d’activité du CNFPT 2016, INSEE, données SIASP au 31 décembre 2014, Retraitement CNFPT, Observatoire de l'emploi, des métiers et des compétences de la FPT * hors emplois aidés
+- **Source** : rapport d’activité du CNFPT 2016, INSEE, données SIASP au 31 décembre 2014, Retraitement CNFPT, Observatoire de l'emploi, des métiers et des compétences de la FPT * hors emplois aidés
+<!-- /tableau -->
 
 Enfin, le CNFPT veille à une répartition équilibrée de son activité en direction des agents des différentes filières de la FPT : c’est le cas pour l’ensemble des filières sauf pour la filière technique (en dépit de la hausse de 31,4 % sur la période 2008 / 2016 de son activité en direction de cette filière) et sauf pour la filière police municipale qui est astreinte à des obligations règlementaires plus fortes en matière de formation professionnelle initiale et continue.
 
@@ -3811,7 +3783,7 @@ Enfin, le CNFPT veille à une répartition équilibrée de son activité en dire
 <!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 107 -->
 
 <!-- tableau id=p107-t129 pages=107 -->
-Répartition de l’activité de formation par filière (titulaires) en JFS pour l’année 2016
+- **Titre** : Répartition de l’activité de formation par filière (titulaires) en JFS pour l’année 2016
 
 |  | 2016 | Part dans l'activité du CNFPT | Poids des effectifs FPT au 31/12/2014* |
 | --- | --- | --- | --- |
@@ -3826,9 +3798,9 @@ Répartition de l’activité de formation par filière (titulaires) en JFS pour
 | Police | 161 530 | 8,5% | 1,5% |
 | Sapeurs-pompiers | 32 442 | 1,7% | 2,8% |
 | TOTAL | 1 891 608 | 100,0% | 100% |
-<!-- /tableau -->
 
-Source : rapport d’activité du CNFPT 2016, INSEE, données SIASP au 31 décembre 2014, Retraitement CNFPT, Observatoire de l'emploi, des métiers et des compétences de la FPT
+- **Source** : rapport d’activité du CNFPT 2016, INSEE, données SIASP au 31 décembre 2014, Retraitement CNFPT, Observatoire de l'emploi, des métiers et des compétences de la FPT
+<!-- /tableau -->
 
 * hors emplois aidés
 
@@ -3850,7 +3822,7 @@ La totalité des établissements relevant de la FPH doit obligatoirement cotiser
 ##### Chiffres clés concernant la formation des agents relevant de la fonction publique hospitalière en 2016
 
 <!-- tableau id=p108-t150 pages=108 -->
-(Source : rapport d’activité 2016 de l’ANFH complété des données de l’Assistance Publique-Hôpitaux de Paris)
+- **Titre** : (Source : rapport d’activité 2016 de l’ANFH complété des données de l’Assistance Publique-Hôpitaux de Paris)
 
 |  |  |  | AP-HP 2016 |
 | --- | --- | --- | --- |
@@ -3892,7 +3864,7 @@ Les données présentées concernent 96,2 % des établissements de la FPH qui ad
 Avec un total de plus de 25,9 millions d’heures en 2016, le volume d’heures de formation est en légère diminution contrairement au nombre total de départs en formation, reflétant une réduction de la durée moyenne des formations.
 
 <!-- tableau id=p108-t724 pages=108 -->
-La répartition des départs par catégorie statutaire en 2016 est la suivante :
+- **Titre** : La répartition des départs par catégorie statutaire en 2016 est la suivante :
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -3918,7 +3890,7 @@ Les données recueillies concernent tous les établissements et les agents relev
 Les études promotionnelles permettent d’accéder à 29 diplômes et certificats du secteur sanitaire, social et médico-social (liste fixée par arrêté du ministère en charge de la santé). Elles sont principalement financées sur l’enveloppe du Fonds mutualisé pour les études promotionnelles pour lequel tous les établissements cotisent obligatoirement auprès de l’ANFH à hauteur de 0.6 % de leur masse salariale. Elles peuvent notamment faire l’objet d’un financement partiel ou total sur l’enveloppe plan de formation des établissements ou les fonds mutualisés de l’ANFH. Par ailleurs, l’enveloppe CFP en principe orientée vers les projets personnels de reconversion professionnelle peut exceptionnellement être utilisée pour financer des études promotionnelles. Enfin, l’ANFH mobilise, dans le cadre de partenariats, des fonds auprès de plusieurs organismes (ex : CNSA, FIPHFP, ARS, Conseils régionaux, DIRECCTE),…). En 2016, 17 344 études promotionnelles ont été financées par l’ANFH (tous fonds confondus) [incluant les EP financées sur des fonds mutualisés pour des agents de l’AP-HP]. 775 EP ont été financées sur des fonds AP-HP.
 
 <!-- tableau id=p109-t515 pages=109 -->
-Contribution de chaque fonds au financement des études promotionnelles :
+- **Titre** : Contribution de chaque fonds au financement des études promotionnelles :
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -3931,7 +3903,7 @@ Contribution de chaque fonds au financement des études promotionnelles :
 En 2016, à l’instar des années précédentes,75 % des financements ANFH accordés au titre des EP sont concentrés sur 3 diplômes : en premier lieu le diplôme d’État d’infirmier (39 % des départs), en second lieu le diplôme d’État d’aide-soignant (19 % des départs) et en 3e lieu, le diplôme de cadre de santé (12 % des départs). 63 % des nouveaux dossiers ont été accordés à des agents de catégorie C.
 
 <!-- tableau id=p109-t657 pages=109 -->
-La répartition pour l’AP-HP est la suivante :
+- **Titre** : La répartition pour l’AP-HP est la suivante :
 
 |  |  |  |
 | --- | --- | --- |
@@ -3956,7 +3928,7 @@ Ils versent une contribution à la formation professionnelle et peuvent en retou
 L’article L.6331-48, modifié par la loi n° 2012-958 du 16 août 2012 - art. 38 et par la loi n° 2014-626 du 18 juin 2014 – art. 25, a instauré une contribution pour les auto-entrepreneurs et augmenté les taux de contributions minimales des non-salariés adhérents de l’AGEFICE, du FIF PL et du FAF PM. Par ailleurs, le statut des auto-entrepreneurs, qui ne prévoyait initialement aucune contribution pour la formation professionnelle prévoit désormais qu’ils en sont redevables en contrepartie de l’exonération de la CFE (Cotisation Foncière des Entreprises) pendant leurs trois premières années d’activité. Cette augmentation du taux de contribution et l’instauration de la contribution pour les auto-entrepreneurs a amené à augmenter les ressources de ces FAF d’environ 75 %.
 
 <!-- tableau id=p110-t460 pages=110 -->
-Le tableau suivant permet d’apprécier l’activité des FAF. Ces informations sont issues des états statistiques et financiers au titre de l’année 2016.
+- **Titre** : Le tableau suivant permet d’apprécier l’activité des FAF. Ces informations sont issues des états statistiques et financiers au titre de l’année 2016.
 
 | Nom des organismes collecteurs | AFDAS Artistes Auteurs | AGEFICE | AGEFOS-PME (Pêche et cultures marines) | FAF PM | FIF PL | VIVEA |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4019,7 +3991,7 @@ En 2016, 94 % des personnes en recherche d’emploi qui suivent un stage de form
 <!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 113 -->
 
 <!-- tableau id=p113-t153 pages=113 -->
-Caractéristiques des personnes en recherche d’emploi entrées en formation en 2015 et en 2016
+- **Titre** : Caractéristiques des personnes en recherche d’emploi entrées en formation en 2015 et en 2016
 
 | Caractéristiques des personnes en recherche d’emploi entrées en formation | 2015 | 2016 |
 | --- | --- | --- |
@@ -4045,9 +4017,9 @@ Caractéristiques des personnes en recherche d’emploi entrées en formation en
 | 12 mois et plus | 4 % | 4 % |
 | en moyenne (en mois) | 4,4 | 3,8 |
 | Total | 100% | 100% |
-<!-- /tableau -->
 
-Champ : personnes en recherche d’emploi ayant débuté un stage en 2015 ou en 2016. Sources : Afpa, ASP, Pôle emploi, régions Auvergne, Bretagne, Guadeloupe, Guyane, Haute-Normandie, Martinique, Pays-de-la-Loire, Picardie et Poitou-Charentes - Traitement Dares (Brest).
+- **Champ** : personnes en recherche d’emploi ayant débuté un stage en 2015 ou en 2016. Sources : Afpa, ASP, Pôle emploi, régions Auvergne, Bretagne, Guadeloupe, Guyane, Haute-Normandie, Martinique, Pays-de-la-Loire, Picardie et Poitou-Charentes - Traitement Dares (Brest).
+<!-- /tableau -->
 
 <!-- p. 114 -->
 
@@ -4098,7 +4070,7 @@ Formation professionnelle
 En 2016, 576 243 stagiaires ont bénéficié d’une formation commandée par les Conseils régionaux. Parmi ces formations, 261 940 ont également été rémunérées (ou prises en charge pour la protection sociale) par les Conseils régionaux. Plus précisément, 84,1 % de ces formations proviennent de la rémunération Livre III et  15,9 % sont pris en charge dans le cadre de la protection sociale.
 
 <!-- tableau id=p115-t236 pages=115 -->
-Formations commandées et rémunérées (ou avec prise en charge de la protection sociale) par les Conseils régionaux en 2016
+- **Titre** : Formations commandées et rémunérées (ou avec prise en charge de la protection sociale) par les Conseils régionaux en 2016
 
 |  | Ensemble des entrées commandées et rémunérées par les Conseils Régionaux | Rémunération Livre III | Protection sociale |
 | --- | --- | --- | --- |
@@ -4122,9 +4094,9 @@ Formations commandées et rémunérées (ou avec prise en charge de la protectio
 | Martinique | 19 | 94,7 % | 5,3 % |
 | Mayotte | 909 | 99,9 % | 0,1 % |
 | Total France entière | 261 940 | 84,1 % | 15,9 % |
-<!-- /tableau -->
 
-Source : Base BREST 2016, Dares. Champ : France entière.
+- **Source** : Base BREST 2016, Dares. Champ : France entière.
+<!-- /tableau -->
 
 ##### x Les actions de Pôle emploi
 
@@ -4182,7 +4154,7 @@ Les actions de formations conventionnées (AFC) achetées par Pôle Emploi visen
 - Formation dite « professionnalisante», visant à donner les compétences et techniques qui permettent au stagiaire d’être opérationnel sur un poste précis, en intégrant notamment, les compétences sociales transverses à la plupart des métiers et/ou les habilitations, certificats, etc. rendus obligatoires pour l’exercice de certains métiers. Les actions de formation conventionnées présentent des périodes en centre de formation et des périodes de stage en entreprise, ces dernières étant obligatoires pour les formations certifiantes. Sauf dérogation, les périodes de stage en entreprise ne peuvent excéder 30 % de la durée totale de la formation. Une phase d’évaluation de la formation pourra inclure des bilans intermédiaires pour faire le point sur les acquis des stagiaires et mettre en œuvre, le cas échéant, le soutien pédagogique nécessaire. Le suivi du devenir des stagiaires sera assuré par le prestataire à 3 mois et à 6 mois après la fin de la formation. Les marchés AFC 2014 arriveront à échéance courant 2018.
 
 <!-- tableau id=p118-t266 pages=118 -->
-Tableau 1 : Formations financées par Pôle emploi
+- **Titre** : Tableau 1 : Formations financées par Pôle emploi
 
 |  | 2013 › Valeur | 2013 › % | 2014 › Valeur | 2014 › % | 2015 › Valeur | 2015 › % | 2016 › Valeur | 2016 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4244,7 +4216,7 @@ Source : Pôle emploi
 <!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 119 -->
 
 <!-- tableau id=p119-t144 pages=119 -->
-Tableau 2 : Formations suivies par les demandeurs d’emploi (tous financeurs)*
+- **Titre** : Tableau 2 : Formations suivies par les demandeurs d’emploi (tous financeurs)*
 
 |  | 2013 › Nombre | 2013 › % | 2014 › Nombre | 2014 › % | 2015 › Nombre | 2015 › % | 2016 › Nombre | 2016 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4260,10 +4232,9 @@ Tableau 2 : Formations suivies par les demandeurs d’emploi (tous financeurs)*
 | Autres | 3 642 | 1% | 4 982 | 1% | 8 448 | 2% | 14 286 | 2% |
 | Financeur non connu* |  |  |  |  | 79 113 |  | 27 300 |  |
 
-* Financeur non connu : correspond aux entrées en formation non tracées dans le SI Pôle emploi par une AES (attestation d'entrée en formation), mais identifiées à partir du changement de catégorie du demandeur d'emploi. Donnée disponible depuis 2015 seulement
+- **Note** : * Financeur non connu : correspond aux entrées en formation non tracées dans le SI Pôle emploi par une AES (attestation d'entrée en formation), mais identifiées à partir du changement de catégorie du demandeur d'emploi. Donnée disponible depuis 2015 seulement
+- **Source** : Pôle emploi
 <!-- /tableau -->
-
-Source : Pôle emploi
 
 ##### 1.5.3. La rémunération pendant la formation
 
@@ -4291,7 +4262,7 @@ En 2011, le Gouvernement et le FPSPP ont décidé de créer un nouveau dispositi
 Pôle emploi a versé 180 M€ aux bénéficiaires de la R2F en 2016 au titre des formations prescrites.
 
 <!-- tableau id=p120-t155 pages=120 -->
-Effectifs des bénéficiaires de la R2F
+- **Titre** : Effectifs des bénéficiaires de la R2F
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4357,7 +4328,7 @@ Ainsi globalement, en 2016, 62 125 actions de formation ont été financées, so
 Les données chiffrées ci-dessus, autres que celles relevant de l’Agefiph, ont été fournies par l’ASP. Elles permettent de recenser les formations pour lesquelles les personnes handicapées ont bénéficié d’une rémunération, gérée par l’ASP. Ces données ne sont donc pas exhaustives, des actions de formation ayant pu être réalisées par ailleurs, notamment par exemple au profit de bénéficiaires du programme Compétences-clés géré par la région, de personnes handicapées non rémunérées pour suivre leur formation, de personnes handicapées salariées ou encore dans le cadre de dispositifs de droit commun au sein desquels la qualité de travailleur handicapé des bénéficiaires n’est pas tracée.
 
 <!-- tableau id=p121-t642 pages=121 -->
-Données formation des publics spécifiques
+- **Titre** : Données formation des publics spécifiques
 
 |  | 2015 › Actions de formation | 2015 › Budget (M€) | 2016 › Actions de formation | 2016 › Budget (M€) | Taux d’évolution 2015-2016 › Actions | Taux d’évolution 2015-2016 › Budget |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4525,7 +4496,7 @@ Un effort de rationalisation du nombre de fiches, en particulier dans le domaine
 Le RNCP est aussi depuis 2010, le support du cadre national de référence français pour l’Union Européenne. Par conséquent, la CNCP est en charge d’un dispositif national qui fait référence dans le domaine de la certification professionnelle et de la formation tout au long de la vie.
 
 <!-- tableau id=p128-t498 pages=128 -->
-État des lieux en décembre 2016 fiches actives et inactives (source CNCP)
+- **Titre** : État des lieux en décembre 2016 fiches actives et inactives (source CNCP)
 
 |  | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -4591,7 +4562,7 @@ En 2016, l’Éducation nationale reste le principal certificateur avec environ 
 En 2016, le nombre de candidats présentés à un titre du ministère en charge de l’emploi a diminué de 28 % par rapport à 2015. Cependant le nombre de candidats recevables a augmenté de 38 %, une augmentation qui fait suite à la mise en œuvre de l’expérimentation 10 000 VAE initiée dans le cadre du plan d’urgence pour l’emploi. Compte tenu du temps nécessaire à la préparation du dossier de VAE et à l’organisation des sessions de jury, cette augmentation devrait se traduire par une augmentation du nombre de candidats présentés en 2017. Au ministère en charge de l’emploi, le taux de réussite totale est légèrement plus élevé en 2016 (73 %) qu’en 2015 (72 %).
 
 <!-- tableau id=p130-t445 pages=130 -->
-Candidats à la VAE dans les différents ministères
+- **Titre** : Candidats à la VAE dans les différents ministères
 
 | Candidats à la VAE dans les différents ministères certificateurs | Nombre de candidats recevables › 2015 | Nombre de candidats recevables › 2016 | Nombre de candidats recevables › ǻ 2015/2016 | Nombre de candidats recevables › ǻ 2010/2016 | Nombres de candidats présentés › 2015 | Nombres de candidats présentés › 2016 | Nombres de candidats présentés › ǻ 2015/2016 | Nombres de candidats présentés › ǻ 2010/2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4606,9 +4577,9 @@ Candidats à la VAE dans les différents ministères
 | Ministère de l'écologie | 250 | 106 | -58% | -13% | 82 | 277 | 238% | 279% |
 | Ensemble des ministères certificateurs, hors ministère de la culture | 60 001 | 57 231 | -5% | -13% | 41 415 | 38 809 | -6% | 279% |
 | Ensemble des ministères certificateurs, hors ministères de la culture, de l'agriculture et de l'enseignement supérieur et de la recherche | 52 545 | 51 079 | -3% | -11% | 36 968 | 34 853 | -6% | -25% |
-<!-- /tableau -->
 
-Source : ministères certificateurs – traitement Dares
+- **Source** : ministères certificateurs – traitement Dares
+<!-- /tableau -->
 
 (1) Les données du ministère de l'enseignement supérieur et de la recherche sont provisoires pour 2016. (2) Les données de l'année 2016 du ministère de l’agriculture ne prennent en compte que les candidats aux diplômes de l’enseignement technique. Les données des diplômes d’enseignement supérieur ne sont pas encore disponibles. Les évolutions entre 2015 et 2016, et entre 2010 et 2016 doivent être interprétées avec prudence. Lorsqu'on ne prend en compte que les candidats aux diplômes de l’enseignement technique, le nombre de candidats recevables en 2015 est de 767, et le nombre de candidats présentés de 347. (3) En 2015 la méthode de calcul du nombre de certifications complètes délivrées au ministère de l’emploi a changé. En effet, les centres AFPA utilisant désormais le même système d’information que les autres centres agréés (Valce), seule cette source est utilisée. L'évolution entre 2010 et 2016 doit être interprétée avec prudence. (4) Les données du ministère de la jeunesse et des sports ne sont pas disponibles pour 2010. (5) Les données du ministère de la culture ne sont plus disponibles depuis 2014.
 
@@ -4616,7 +4587,7 @@ Source : ministères certificateurs – traitement Dares
 <!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 131 -->
 
 <!-- tableau id=p131-t128 pages=131 -->
-Nombre de certifications complètes délivrées
+- **Titre** : Nombre de certifications complètes délivrées
 
 | Année | Ministère de l’éducation nationale (CAP au BTS) | Ministère de l'enseignement supérieur et de la recherche | Ministère de l’agriculture (2) | Ministère chargé de la santé et des affaires sociales | Ministère chargé de l'emploi (3) | Ministère de la jeunesse et des sports | Ministère de la défense | Ministère de la culture (4) | Ministère de l'écologie | Ensemble des ministères certificateurs, hors ministère de la culture | Ensemble des ministères certificateurs, hors ministères de la culture, de l'agriculture et de l'enseignement supérieur et de la recherche |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4634,9 +4605,9 @@ Nombre de certifications complètes délivrées
 | › 2014 | 13 400 | 2 591 | 348 | 5 273 | 3 567 | 432 | 90 | ND | 27 | 25 728 | 22 789 |
 | › 2015 | 13 153 | 2 589 | 285 | 4 965 | 3 063 | 474 | 89 | ND | 24 | 24 642 | 21 768 |
 | 2016 | 12 836 | 2 556 | 246 | 4 890 | 2 224 | 489 | 114 | ND | 22 | 23 377 | 20 575 |
-<!-- /tableau -->
 
-Source : ministères certificateurs – traitement Dares
+- **Source** : ministères certificateurs – traitement Dares
+<!-- /tableau -->
 
 (1) Les données du ministère de l'enseignement supérieur et de la recherche sont provisoires pour 2016.
 
@@ -4721,7 +4692,7 @@ Les organismes considérés comme des organismes de formation continue sont ceux
 <!-- entete-page: 136 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2018 -->
 
 <!-- tableau id=p136-t146 pages=136 -->
-Tableau 1 : Les organismes de formation et leur chiffre d’affaires en 2014
+- **Titre** : Tableau 1 : Les organismes de formation et leur chiffre d’affaires en 2014
 
 |  | Organismes › (en nombre) | Évolution 2014/2013 › (en %) | Chiffres d’affaires (1) › (en millions d’euros) | Évolution 2014/2013 › (en %) |
 | --- | --- | --- | --- | --- |
@@ -4740,21 +4711,21 @@ Graphique 1 : Prestataires et chiffre d’affaires de 1999 à 2014
 Source : Bilans pédagogiques et financiers ; traitement Dares.
 
 <!-- tableau id=p136-t620 pages=136 -->
-Tableau 2 : Répartition des produits composant le chiffre d’affaires selon leur origine en 2014 (en %)
+- **Titre** : Tableau 2 : Répartition des produits composant le chiffre d’affaires selon leur origine en 2014 (en %)
 
 | Origine des produits reçus | Entreprises | Organismes collecteurs | Pouvoirs publics pour leurs agents | Pouvoirs publics pour d'autres publics | Particuliers | Autres organismes de formation | Autres produits | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part | 37,9 | 18,4 | 6,1 | 19,4 | 6,9 | 4,9 | 6,5 | 100,0 |
 | Évolution 2014 / 2013 | 3,3 | 0,9 | 3,0 | 4,9 | 1,6 | 4,9 | -1,9 | 2,7 |
-<!-- /tableau -->
 
-Note : Données provisoires Source : Bilans pédagogiques et financiers ; traitement Dares.
+- **Note** : Données provisoires Source : Bilans pédagogiques et financiers ; traitement Dares.
+<!-- /tableau -->
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2018 LES ORGANISMES DE FORMATION Formation professionnelle 137 -->
 
 <!-- tableau id=p137-t132 pages=137 -->
-Tableau 3 : Nombre de stagiaires et heures-stagiaires en 201339
+- **Titre** : Tableau 3 : Nombre de stagiaires et heures-stagiaires en 201339
 
 |  | Nombre de stagiaires › (en milliers) | Évolution 2013/2012 › (en %) | Nombre d'heures-stagiaires › (en milliers) | Évolution 2013/2012 › (en %) |
 | --- | --- | --- | --- | --- |
@@ -4764,9 +4735,9 @@ Tableau 3 : Nombre de stagiaires et heures-stagiaires en 201339
 | › Privé à but non lucratif | 24,4 | -2,1 | 22,2 | 0,9 |
 | › Formateurs individuels | 7,4 | 7,5 | 6,5 | 3,4 |
 | › Public et parapublic | 13,7 | 1,5 | 26,1 | -2,5 |
-<!-- /tableau -->
 
-Source : Bilans pédagogiques et financiers ; traitement Dares
+- **Source** : Bilans pédagogiques et financiers ; traitement Dares
+<!-- /tableau -->
 
 Graphique 2 : Stagiaires et durée moyenne de formation de 1999 à 2013
 
@@ -4825,7 +4796,7 @@ Le coût de revient [1] moyen d’une heure de formation (hors formation à dist
 Tableau relatif au coût de revient de l’heure
 
 <!-- tableau id=p139-t707 pages=139 -->
-de formation en 2015 et 2016
+- **Titre** : de formation en 2015 et 2016
 
 | Années 2015-2016 Nombre de jours | Jours 2015 2016 | Jours 2015 2016 | Variation 2016/2015 |
 | --- | --- | --- | --- |
@@ -4870,7 +4841,7 @@ Cette perte d'activité enregistrée en 2015 vient à rebours des premiers effet
 Les flux financiers en provenance de commanditaires privés ont reculé partout, sauf dans les académies de Corse, de Martinique et de Guyane qui connaissent à l'inverse une forte diminution de leurs financements publics. Ceux en provenance de commanditaires publics progressent en revanche dans une dizaine d'académies, notamment celles de la Réunion, Versailles, Limoges, Bordeaux et Paris. Parmi elles, Bordeaux et Paris sont les deux seules académies à enregistrer une croissance globale de leurs résultats financiers en 2015 (+4 et +8 %) avec une activité qui reste, de manière atypique, alimentée principalement par des fonds privés (pour 33 et 41 % contre 24 et 33 % en 2014). À l’opposé, les financements publics représentent au moins 75 % du financement de l’activité des Greta à Poitiers, Mayotte ou dans l’académie de Nancy-Metz et jusqu’à 85 % en Guadeloupe.
 
 <!-- tableau id=p141-t324 pages=141 -->
-Répartition du chiffre d'affaires (CA) par académie selon l'origine du financement en 2015, en milliers d'euros.
+- **Titre** : Répartition du chiffre d'affaires (CA) par académie selon l'origine du financement en 2015, en milliers d'euros.
 
 |  | CA fonds publics | CA fonds privés | Total CA | % fonds publics | % CA total | CA hors GIP FCIP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5034,7 +5005,7 @@ Enfin, l’activité de contrôle génère une activité de traitement du conten
 Les contrôles administratifs et financiers ont pour objet de s’assurer que les fonds reçus par les différents acteurs de la formation professionnelle et de l’apprentissage ont bien été versés à cette fin ou bien utilisés.
 
 <!-- tableau id=p147-t232 pages=147 -->
-Dans ce cadre, 1 523 contrôles ont été engagés en 2016. Ils se répartissent comme suit :
+- **Titre** : Dans ce cadre, 1 523 contrôles ont été engagés en 2016. Ils se répartissent comme suit :
 
 | Contrôle de la formation professionnelle Organismes contrôlés Nombre de contrôles Périmètre financier (en M€) | Contrôle de la formation professionnelle Organismes contrôlés Nombre de contrôles Périmètre financier (en M€) | Contrôle de la formation professionnelle Organismes contrôlés Nombre de contrôles Périmètre financier (en M€) |
 | --- | --- | --- |
@@ -5043,9 +5014,9 @@ Dans ce cadre, 1 523 contrôles ont été engagés en 2016. Ils se répartissent
 | Centre de formation d’apprentis | 20 | 7,54 M € |
 | Autres | 5 | 119,30 M € |
 | Total FPC | 1 523 | 362,28 M € |
-<!-- /tableau -->
 
-Source : Système d’information des services régionaux de contrôle.
+- **Source** : Système d’information des services régionaux de contrôle.
+<!-- /tableau -->
 
 Les contrôles terminés en 2016 ont donné lieu à 231 décisions préfectorales prononçant des corrections financières pour un montant total de 6,56 M€.
 
@@ -5122,7 +5093,7 @@ Conformément à l’article 1609 quinvicies du code général des impôts, la c
 | ›› | de 2 % à 3 % | 0,10 % | 0,052 % |
 | ›› | de 3 % à 5 % | 0,05 % | 0,026 % |
 
-* L’entreprise dont l'effectif annuel moyen des salariés sous contrat de professionnalisation ou contrat d’apprentissage est supérieur ou égal à 3 % de son effectif annuel moyen peut être exonérée de la CSA si cet effectif a progressé d’au moins 10 % par rapport à l'année précédente ou si cet effectif a progressé et si elle relève d’une branche couverte par un accord prévoyant une progression d'au moins 10 % du nombre de salariés sous contrat de professionnalisation ou d’apprentissage (hors VIE et CIFRE).
+- **Note** : * L’entreprise dont l'effectif annuel moyen des salariés sous contrat de professionnalisation ou contrat d’apprentissage est supérieur ou égal à 3 % de son effectif annuel moyen peut être exonérée de la CSA si cet effectif a progressé d’au moins 10 % par rapport à l'année précédente ou si cet effectif a progressé et si elle relève d’une branche couverte par un accord prévoyant une progression d'au moins 10 % du nombre de salariés sous contrat de professionnalisation ou d’apprentissage (hors VIE et CIFRE).
 <!-- /tableau -->
 
 La CSA a pour but principal d’inciter les employeurs de plus 250 salariés à embaucher des alternants. Le versement de cette cotisation permet aux entreprises qui n’atteignent pas le quota d’alternants requis, au regard de leur taille, de participer au financement des centres de formation d’apprentis et aux sections d’apprentissage.
@@ -5140,16 +5111,16 @@ Aussi, la progression de la collecte au cours des années 2014, 2015 et 2016 sou
 <!-- /tableau -->
 
 <!-- tableau id=p150-t681 pages=150 -->
-L’activité de contrôle de la CSA sur 3 ans est la suivante :
+- **Titre** : L’activité de contrôle de la CSA sur 3 ans est la suivante :
 
 | Contrôles engagés | Nombre de dossiers | Assiette contrôlée en € |
 | --- | --- | --- |
 | 2014 | 373 | 23 017 174 |
 | 2015 | 376 | 14 499 895 |
 | 2016 | 269 | 14 044 021 |
-<!-- /tableau -->
 
-Source : Système d’information des services régionaux de contrôle
+- **Source** : Système d’information des services régionaux de contrôle
+<!-- /tableau -->
 
 Les contrôles terminés en 2016 ont donné lieu à 48 décisions préfectorales de versement au comptable public pour un montant total de 963 763 euros.
 

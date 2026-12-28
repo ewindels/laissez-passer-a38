@@ -27,10 +27,8 @@ A compter du PLF 2024, les coûts indiqués dans le tome II des Voies et Moyens 
 
 Le présent tableur présente, lui, les diminutions de recettes de TVA "Toutes administrations publiques", c’est-à-dire avant prise en compte des transferts aux collectivités territoriales et à la Sécurité sociale.
 
-# DF et MP coût TVA
-
 <!-- tableau id=p002-t002 feuille="DF et MP coût TVA" plage=A2:F50 -->
-DF et MP coût TVA
+- **Titre** : DF et MP coût TVA
 
 |  | N° | Intitulé | Coût toutes APU (en M€) › 2023 | Coût toutes APU (en M€) › 2024 | Coût toutes APU (en M€) › 2025 |
 | --- | --- | --- | --- | --- | --- |

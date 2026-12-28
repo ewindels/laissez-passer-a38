@@ -213,19 +213,17 @@ Cette baisse des crédits de la LFI pour 2016 était projetée en dépit d’une
 
 Cette évaluation pour 2016 reposait sur une baisse anticipée des remboursements et dégrèvements d’impôts d’État par rapport au montant révisé pour 2015 (- 2,91 Md€ par rapport à ce qui était alors prévu en exécution pour 2015), tandis qu’une légère augmentation des remboursements et dégrèvements d’impôts locaux (programme 201) était prévue (+ 0,29 Md€).
 
-###### Tableau n° 1 : Consommations de crédits prévues pour 2015 et 2016, par programme de la mission (CP, en Md€)
-
 <!-- tableau id=p013-t508 pages=13 -->
-Tableau n° 1 : Consommations de crédits prévues pour 2015 et 2016, par programme de la mission (CP, en Md€)
+- **Titre** : Tableau n° 1 : Consommations de crédits prévues pour 2015 et 2016, par programme de la mission (CP, en Md€)
 
 |  | Crédits pour 2015 (LFI 2015) | Montant révisé pour 2015 (PLF 2016) | Crédits pour 2016 (LFI 2016) |
 | --- | --- | --- | --- |
 | P. 200 | 87,83 | 91,10 | 88,19 |
 | P. 201 | 11,65 | 11,68 | 11,97 |
 | Mission | 99,48 | 102,78 | 100,16 |
-<!-- /tableau -->
 
-Source : Lois de finances pour 2015 et 2016 ; projet annuel de performances « Remboursements et dégrèvements » annexé au PLF pour 2016
+- **Source** : Lois de finances pour 2015 et 2016 ; projet annuel de performances « Remboursements et dégrèvements » annexé au PLF pour 2016
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -245,10 +243,8 @@ La LFI pour 2016 a ouvert 88,19 Md€ de crédits sur le programme 200. Cette pr
 <!-- p. 15 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 15 -->
 
-###### Tableau n° 2 : Consommation de crédits prévue pour 2015 et 2016 dans la LFI pour 2016 - programme 200 (CP, en Md€)
-
 <!-- tableau id=p015-t212 pages=15 -->
-Tableau n° 2 : Consommation de crédits prévue pour 2015 et 2016 dans la LFI pour 2016 - programme 200 (CP, en Md€)
+- **Titre** : Tableau n° 2 : Consommation de crédits prévue pour 2015 et 2016 dans la LFI pour 2016 - programme 200 (CP, en Md€)
 
 | Sous-action | Intitulé | Montant révisé pour 2015 (PLF 2016) | Crédits pour 2016 (LFI 2016) |
 | --- | --- | --- | --- |
@@ -277,9 +273,9 @@ Tableau n° 2 : Consommation de crédits prévue pour 2015 et 2016 dans la LFI p
 | › 13-08 | Dations en paiement, intérêts moratoires, remises de débet | 0,60 | 0,64 |
 | Total action 13 |  | 11,75 | 12,13 |
 | Total Prog. 200 |  | 91,10 | 88,19 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -301,10 +297,8 @@ Cette prévision de dépense, en augmentation par rapport à l’exécution anti
 <!-- p. 17 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 17 -->
 
-###### Tableau n° 3 : Consommation de crédits prévue pour 2015 et 2016 dans la LFI pour 2016 pour le programme 201 (CP en Md€)
-
 <!-- tableau id=p017-t218 pages=17 -->
-Tableau n° 3 : Consommation de crédits prévue pour 2015 et 2016 dans la LFI pour 2016 pour le programme 201 (CP en Md€)
+- **Titre** : Tableau n° 3 : Consommation de crédits prévue pour 2015 et 2016 dans la LFI pour 2016 pour le programme 201 (CP en Md€)
 
 | Sous-action | Intitulé | Montant révisé pour 2015 (PLF 2016) | Crédits pour 2016 (LFI 2016) |
 | --- | --- | --- | --- |
@@ -313,9 +307,9 @@ Tableau n° 3 : Consommation de crédits prévue pour 2015 et 2016 dans la LFI p
 | 201-03 | Taxe d’habitation | 3,79 | 3,97 |
 | 201-04 | Admissions en non-valeur d’impôts locaux | 0,48 | 0,48 |
 | Total |  | 11,68 | 11,97 |
-<!-- /tableau -->
 
-Source : DGFIP – Cour des comptes
+- **Source** : DGFIP – Cour des comptes
+<!-- /tableau -->
 
 ### 1.2 La gestion des crédits
 
@@ -328,10 +322,8 @@ La LFR a augmenté les crédits évaluatifs de 4,59 Md€ sur la mission pour en
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Dépenses de la mission Remboursements et dégrèvements en 2016 (Md€, CP)
-
 <!-- tableau id=p018-t206 pages=18 -->
-Tableau n° 4 : Dépenses de la mission Remboursements et dégrèvements en 2016 (Md€, CP)
+- **Titre** : Tableau n° 4 : Dépenses de la mission Remboursements et dégrèvements en 2016 (Md€, CP)
 
 | Crédits de paiement (en Md€) | P. 200 | P. 201 | Mission |
 | --- | --- | --- | --- |
@@ -341,9 +333,9 @@ Tableau n° 4 : Dépenses de la mission Remboursements et dégrèvements en 2016
 | 4. Crédits consommés | 90,62 | 12,71 | 103,33 |
 | Écart Exécution - LFI (4) - (1) | \+2,42 | \+0,74 | \+3,16 |
 | Écart Exécution - LFR (4) - (3) | -1,88 | \+0,45 | -1,43 |
-<!-- /tableau -->
 
-Source : Cour des comptes – extractions Chorus 01/02/17
+- **Source** : Cour des comptes – extractions Chorus 01/02/17
+<!-- /tableau -->
 
 Les dépenses du programme 200 – Remboursements et dégrèvements d’impôts d’État ont dépassé de 2,42 Md€ les plafonds de crédits de la LFI pour 2016, mais sont inférieures de -1,88 Md€ aux crédits ouverts en LFR.
 
@@ -392,10 +384,8 @@ Le système d’information ne permet en revanche pas de connaître avec exactit
 <!-- p. 21 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 21 -->
 
-###### Tableau n° 5 : Crédits ouverts et exécutés sur le programme 200 en 2016 (en Md€, CP)
-
 <!-- tableau id=p021-t206 pages=21 -->
-Tableau n° 5 : Crédits ouverts et exécutés sur le programme 200 en 2016 (en Md€, CP)
+- **Titre** : Tableau n° 5 : Crédits ouverts et exécutés sur le programme 200 en 2016 (en Md€, CP)
 
 | Sous-action | Intitulé | LFI 2016 | LFR 2016 | Exécution 2016 | Écart à la LFI 2016 | Écart à la LFR 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -421,9 +411,9 @@ Tableau n° 5 : Crédits ouverts et exécutés sur le programme 200 en 2016 (en 
 | 200-13-08 | DA/IM | 0,64 | 0,51 | 0,48 | -0,15 | -0,03 |
 | Total 200-13 |  | 12,13 | 11,71 | 10,71 | -1,42 | -1,00 |
 | Total P. 200 |  | 88,19 | 92,50 | 90,62 | \+2,42 | -1,88 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 À l’inverse, l’exécution de l’action 200-13 « Remboursements et dégrèvements liés à la gestion des produits de l’État » est inférieure à la prévision faite en LFI (-1 Md€).
 
@@ -432,10 +422,8 @@ Ceci s’explique essentiellement par le coût moindre qu’anticipé en LFI des
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Coût des contentieux communautaires en 2016 (en Md€)
-
 <!-- tableau id=p022-t206 pages=22 -->
-Tableau n° 6 : Coût des contentieux communautaires en 2016 (en Md€)
+- **Titre** : Tableau n° 6 : Coût des contentieux communautaires en 2016 (en Md€)
 
 | 1.2.2 Co ntentieux | 1.2.3 FI 2016 | 1.2.4 E xécution 2016 | 1.2.5 cart à la LFI |
 | --- | --- | --- | --- |
@@ -444,9 +432,9 @@ Tableau n° 6 : Coût des contentieux communautaires en 2016 (en Md€)
 | › 1.2.14 De Ruyter** | 1.2.15 ,20 | 1.2.16 0 ,07 | 1.2.17 0,13 |
 | › 1.2.18 ST ERIA | 1.2.19 ,34 | 1.2.20 0 ,33 | 1.2.21 0,01 |
 | › 1.2.22 Dé penses totales | 1.2.23 ,62 | 1.2.24 1 ,15 | 1.2.25 0,47 |
-<!-- /tableau -->
 
-Source : direction du budget *la LFI prévoyait des recettes d’un montant de 0,78 Md€ et des dépenses de 0,11Md€, soit un coût total de -0,67 Md€ ** il convient d’ajouter à ce chiffre une dépense au profit de la Sécurité sociale (de 0,2 Md€ en LFI 2016 et de 0,11 Md€ en exécution 2016)
+- **Source** : direction du budget *la LFI prévoyait des recettes d’un montant de 0,78 Md€ et des dépenses de 0,11Md€, soit un coût total de -0,67 Md€ ** il convient d’ajouter à ce chiffre une dépense au profit de la Sécurité sociale (de 0,2 Md€ en LFI 2016 et de 0,11 Md€ en exécution 2016)
+<!-- /tableau -->
 
 En outre, les admissions en non-valeur (sous-action 200-13-07) sont inférieures en exécution à ce qui avait été prévu en LFI (- 0,2 Md€).
 
@@ -463,10 +451,8 @@ L’écart par rapport à la prévision de la LFI s’explique par un montant pl
 
 Enfin, les remboursements et dégrèvements au titre de l’action 201-03 « Taxe d’habitation » sont en ligne avec les prévisions établies en LFI, à 4 Md€.
 
-###### Tableau n° 7 : Dépenses du programme 201 en prévision et en exécution (en Md€)
-
 <!-- tableau id=p023-t346 pages=23 -->
-Tableau n° 7 : Dépenses du programme 201 en prévision et en exécution (en Md€)
+- **Titre** : Tableau n° 7 : Dépenses du programme 201 en prévision et en exécution (en Md€)
 
 | Action | Intitulé | LFI 2016 | LFR 2016 | Exécution 2016 | Écart à la LFI 2016 | Écart à la LFR 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -475,9 +461,9 @@ Tableau n° 7 : Dépenses du programme 201 en prévision et en exécution (en Md
 | 201-03 | TH | 3,97 | 4,01 | 3,98 | \+0,01 | -0,03 |
 | 201-04 | ANV | 0,48 | 0,53 | 0,53 | \+0,05 | -0,0 |
 |  | Total | 11,97 | 12,26 | 12,71 | \+0,74 | \+0,45 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 ### 1.3 L’évolution de la dépense
 
@@ -496,10 +482,8 @@ Cette diminution s’explique pour 2,25 Md€ par les deux postes suivants :
 
 - admissions en non-valeur : l’exécution 2016, à 2,06 Md€, revient à un niveau proche des montants d’ANV constatés en 2013, après deux années à des niveaux élevés (2,51 Md€ en 2015 et 2,3 Md€ en 2014).
 
-###### Tableau n° 8 : Évolution des dépenses du programme 200 entre 2015 et 2016
-
 <!-- tableau id=p024-t326 pages=24 -->
-Tableau n° 8 : Évolution des dépenses du programme 200 entre 2015 et 2016
+- **Titre** : Tableau n° 8 : Évolution des dépenses du programme 200 entre 2015 et 2016
 
 | Sous-action | Intitulé | Exécution 2015 | Exécution 2016 | Variation 2016/2015 |
 | --- | --- | --- | --- | --- |
@@ -525,9 +509,9 @@ Tableau n° 8 : Évolution des dépenses du programme 200 entre 2015 et 2016
 | 200-13-08 | DA/IM | 0,49 | 0,48 | -0,01 |
 | Total 200-13 |  | 11,28 | 10,71 | -0,57 |
 | Total |  | 91,51 | 90,62 | -0,89 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 À l’exclusion de ces deux postes de dépenses, l’exécution du programme aurait enregistré une hausse de +1,37 Md€ par rapport à 2015. Cette augmentation est essentiellement liée :
 
@@ -572,10 +556,8 @@ Aucune décision juridictionnelle n'étant encore intervenue, ce contentieux n'a
 <!-- p. 27 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 27 -->
 
-###### Tableau n° 9 : Imputations et restitutions de CICE et de CIR entre 2015 et 2016 (Md€)
-
 <!-- tableau id=p027-t206 pages=27 -->
-Tableau n° 9 : Imputations et restitutions de CICE et de CIR entre 2015 et 2016 (Md€)
+- **Titre** : Tableau n° 9 : Imputations et restitutions de CICE et de CIR entre 2015 et 2016 (Md€)
 
 |  | Exécution 2015 | Exécution 2016 | Écart |
 | --- | --- | --- | --- |
@@ -585,18 +567,16 @@ Tableau n° 9 : Imputations et restitutions de CICE et de CIR entre 2015 et 2016
 | Imputations | 1,7 | 1,9 | \+0,2 |
 | Restitutions | 3,3 | 3,8 | \+0,5 |
 | CIR | 5,0 | 5,7 | \+0,7 |
-<!-- /tableau -->
 
-Source : DGFIP - chiffres provisoires
+- **Source** : DGFIP - chiffres provisoires
+<!-- /tableau -->
 
 ##### 1.3.2 Programme 201 – Remboursements et dégrèvements d’impôts locaux
 
 Les dépenses du programme 201 ont augmenté de 1,03 Md€ entre 2015 et 2016 (+ 8,8 %).
 
-###### Tableau n° 10 : Évolution des dépenses du programme 201 entre 2015 et 2016 (en Md€)
-
 <!-- tableau id=p027-t426 pages=27 -->
-Tableau n° 10 :  Évolution des dépenses du programme 201 entre 2015 et 2016 (en Md€)
+- **Titre** : Tableau n° 10 :  Évolution des dépenses du programme 201 entre 2015 et 2016 (en Md€)
 
 |  |  | Exécution 2015 | Exécution 2016 | Variation 2015/2016 |
 | --- | --- | --- | --- | --- |
@@ -605,9 +585,9 @@ Tableau n° 10 :  Évolution des dépenses du programme 201 entre 2015 et 2016 (
 | 201-03 | TH | 3,80 | 3,98 | \+0,18 |
 | 201-04 | ANV | 0,58 | 0,53 | -0,05 |
 |  | Total | 11,68 | 12,71 | \+1,03 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 À titre liminaire et concernant le détail des dépenses au sein des actions, la comptabilité budgétaire ne permet pas de détailler de manière exhaustive la dépense globale, qui est reconstituée, à partir de données extra-comptables. Ainsi, l’administration souligne l’importance de considérer davantage les coûts détaillés comme des ordres de grandeur que comme une comptabilité exacte.
 
@@ -622,10 +602,8 @@ S’agissant de l’action 201-01 – TP-CET, les dépenses en 2016 sont en haus
 
 Ces évolutions sont cohérentes avec le moindre dynamisme observé du bénéfice fiscal des entreprises.
 
-###### Tableau n° 11 : Évolution des dépenses relatives à l’action n°1 « Taxe professionnelle – Contribution économique territoriale » entre 2011 et 2016 (en M€)
-
 <!-- tableau id=p028-t327 pages=28 -->
-Tableau n° 11 : Évolution des dépenses relatives à l’action n°1 « Taxe professionnelle – Contribution économique territoriale » entre 2011 et 2016 (en M€)
+- **Titre** : Tableau n° 11 : Évolution des dépenses relatives à l’action n°1 « Taxe professionnelle – Contribution économique territoriale » entre 2011 et 2016 (en M€)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -639,19 +617,17 @@ Tableau n° 11 : Évolution des dépenses relatives à l’action n°1 « Taxe p
 | Reliquidation de la CVAE |  |  | 50 | 106 |  |  |
 | Mesure auto-entrepreneurs |  |  | 0 | 16 |  |  |
 | Total Action n°1 du P201 | 6 743 | 6 829 | 6 868 | 6 480 | 6 307 | 6 725 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 L’augmentation de 50 % des dépenses de l’action 201-02 relative aux taxes foncières (+ 485 M€) entre 2015 et 2016 résulte principalement de la hausse des remboursements contentieux et gracieux (+ 275 M€). L’importante augmentation des dégrèvements sur la TFPNB (174 M€ en 2016, contre 6 M€ en 2015) est due aux dégrèvements pour pertes de récoltes ou de bétail, suite aux inondations survenues en mai et juin 2016 et à la mise en place du Pacte de consolidation et de refinancement des exploitations agricoles.
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 29 -->
 
-###### Tableau n° 12 : Évolution des dépenses relatives à l’action n°2 « Taxes foncières » (en M€)
-
 <!-- tableau id=p029-t206 pages=29 -->
-Tableau n° 12 : Évolution des dépenses relatives à l’action n°2 « Taxes foncières » (en M€)
+- **Titre** : Tableau n° 12 : Évolution des dépenses relatives à l’action n°2 « Taxes foncières » (en M€)
 
 |  | 2014 | 2015 | 2016 | Variation 2014/2016 |
 | --- | --- | --- | --- | --- |
@@ -660,16 +636,14 @@ Tableau n° 12 : Évolution des dépenses relatives à l’action n°2 « Taxes 
 | TFPNB | 27 | 15 | 182 | \+574% |
 | Dégrèvements de TF pour cotisation inférieure à 12 € | 12 | 12 | 12 | 0% |
 | Total Action n°2 du P201 | 985 | 990 | 1 475 | \+50% |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 L’augmentation des dépenses au titre de l’action 201-03 relative à la taxe d’habitation est principalement liée à la hausse des contentieux et des recours gracieux. Cette évolution s’explique également par le rétablissement en LFI pour 2016 de l’exonération de taxe d’habitation pour les foyers modestes, étant précisé que celle-ci s’opère par dégrèvement pour les impositions relatives à 2015.
 
-###### Tableau n° 13 : Évolution des dépenses relatives à l’action n°3 « Taxes d’habitation » (en M €)
-
 <!-- tableau id=p029-t435 pages=29 -->
-Tableau n° 13 : Évolution des dépenses relatives à l’action n°3 « Taxes d’habitation » (en M €)
+- **Titre** : Tableau n° 13 : Évolution des dépenses relatives à l’action n°3 « Taxes d’habitation » (en M €)
 
 |  | 2014 | 2015 | 2016 | Variation 2014/2016 |
 | --- | --- | --- | --- | --- |
@@ -677,16 +651,14 @@ Tableau n° 13 : Évolution des dépenses relatives à l’action n°3 « Taxes 
 | Contentieux et gracieux | 548 | 526 | 855 | \+56% |
 | Dégrèvements | 102 | 118 | 127 | \+25% |
 | Total Action n°3 du P201 | 3 556 | 3 797 | 3 978 | \+12% |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Enfin, les admissions en non-valeur diminuent par rapport à 2015, sans pour autant retrouver le niveau des exercices précédents (+10 % par rapport à 2014).
 
-###### Tableau n° 14 : Évolution des dépenses relatives à l’action n°4 « Admissions en non-valeur d’impôts locaux » (en M€)
-
 <!-- tableau id=p029-t598 pages=29 -->
-Tableau n° 14 : Évolution des dépenses relatives à l’action n°4 « Admissions en non-valeur d’impôts locaux » (en M€)
+- **Titre** : Tableau n° 14 : Évolution des dépenses relatives à l’action n°4 « Admissions en non-valeur d’impôts locaux » (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -696,7 +668,7 @@ Tableau n° 14 : Évolution des dépenses relatives à l’action n°4 « Admiss
 | Autres ANV * | 82 | 104 | 136 | 154 | 149 |
 | Total des ANV | 435 | 445 | 481 | 582 | 531 |
 
-* Ces admissions en non-valeur concernent des impôts auto-liquidés, notamment la CVAE Source : DGFIP
+- **Note** : * Ces admissions en non-valeur concernent des impôts auto-liquidés, notamment la CVAE Source : DGFIP
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -708,10 +680,8 @@ L’analyse de la soutenabilité de la mission Remboursements et dégrèvements 
 
 Néanmoins, il convient de relever que la montée en charge du CICE se poursuivra après 2016 et se traduira par une augmentation des dépenses de la mission pendant plusieurs années (cf. annexe n°2). La mécanique du CICE entraînera une hausse significative de la dépense budgétaire à partir de 2017, année au cours de laquelle les entreprises autres que les PME10 pourront pour la première fois demander la restitution des créances qu’elles n’auront pas pu imputer sur leurs impôts11.
 
-###### Tableau n° 15 : Stock de créances CICE depuis l’exercice budgétaire 2014 (en Md€)
-
 <!-- tableau id=p030-t408 pages=30 -->
-Tableau n° 15 : Stock de créances CICE depuis l’exercice budgétaire 2014 (en Md€)
+- **Titre** : Tableau n° 15 : Stock de créances CICE depuis l’exercice budgétaire 2014 (en Md€)
 
 | Créances au titre de l’année... | Exercice 2014 | Exercice 2015 | Exercice 2016 |
 | --- | --- | --- | --- |
@@ -733,19 +703,17 @@ Le stock de créances s’élève ainsi en 2016 à 17,11 Md€ au titre du CICE.
 
 Au-delà, l’augmentation prévue par la LFI pour 2017 du taux du CICE, de 6 % à 7 % en France métropolitaine et de 7,5 % à 9 % en Outre-mer, ceci à compter des rémunérations versées à partir du 1er janvier 2017, amplifiera le mouvement sur les dépenses de la mission au moins jusqu’en 2020 (cf. tableau ci-après).
 
-###### Tableau n° 16 : Chronique du coût budgétaire prévisionnel du CICE (en Md€)
-
 <!-- tableau id=p031-t281 pages=31 -->
-Tableau n° 16 :  Chronique du coût budgétaire prévisionnel du CICE (en Md€)
+- **Titre** : Tableau n° 16 :  Chronique du coût budgétaire prévisionnel du CICE (en Md€)
 
 |  | 2015* | 2016* | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | CICE budgétaire | -12,4 | -12,6 | -15,8 | -20,6 | -21,4 | -22,2 |
 | dont IS | -11,6 | -11,7 | -14,9 | -19,6 | -20,3 | -21,1 |
 | dont IR | -0,8 | -0,9 | -0,9 | -1,1 | -1,1 | -1,2 |
-<!-- /tableau -->
 
-Sources : estimations DGFIP. * Les coûts prévisionnels pour les années 2015 et 2016 correspondent aux dépenses fiscales associées au PLF 2017. Au 31 décembre 2016, l’estimation provisoire du coût de la dépense fiscale 2016, réévaluée sur la base des montants comptabilisés et des déclarations connues par la DGFIP, est de 12,2 Md€, ce montant n’étant pas encore définitif.
+- **Source** : estimations DGFIP. * Les coûts prévisionnels pour les années 2015 et 2016 correspondent aux dépenses fiscales associées au PLF 2017. Au 31 décembre 2016, l’estimation provisoire du coût de la dépense fiscale 2016, réévaluée sur la base des montants comptabilisés et des déclarations connues par la DGFIP, est de 12,2 Md€, ce montant n’étant pas encore définitif.
+<!-- /tableau -->
 
 La hausse du taux du CICE conduirait à un ressaut de l’ordre de 5 Md€ en 2018 sur les crédits de la mission Remboursements et dégrèvements, qui progresseraient ensuite d’environ 0,8 Md€ par an. Cette évolution constitue, par son ampleur, un risque en terme de soutenabilité sur la mission.
 
@@ -758,10 +726,8 @@ La hausse du taux du CICE conduirait à un ressaut de l’ordre de 5 Md€ en 20
 
 Les dépenses de la mission Remboursements et dégrèvements sont classées dans deux titres de dépenses : 97 % d’entre elles sont classées dans les dépenses d’intervention (titre 6). Les autres dépenses, uniquement sur le programme 200 (impôts d’État), sont rattachées aux dépenses de fonctionnement (titre 3) : il s’agit notamment des admissions en non-valeur, des intérêts moratoires et des remises de débet.
 
-###### Tableau n° 17 : Dépenses de la mission par titres en 2016 (CP, en Md€)
-
 <!-- tableau id=p032-t405 pages=32 -->
-Tableau n° 17 : Dépenses de la mission par titres en 2016 (CP, en Md€)
+- **Titre** : Tableau n° 17 : Dépenses de la mission par titres en 2016 (CP, en Md€)
 
 |  | Titre de dépenses | Consommation de CP | Ventilation par titres |
 | --- | --- | --- | --- |
@@ -773,9 +739,9 @@ Tableau n° 17 : Dépenses de la mission par titres en 2016 (CP, en Md€)
 | › Mission | Total | 103,33 |  |
 |  | Titre 3 | 3,05 | 2,95 % |
 |  | Titre 6 | 100,28 | 97,05 % |
-<!-- /tableau -->
 
-Source : Cour des comptes – données Chorus, extraction du 01/02/2017
+- **Source** : Cour des comptes – données Chorus, extraction du 01/02/2017
+<!-- /tableau -->
 
 Ce classement conduit à augmenter artificiellement le montant des dépenses d’intervention de l’État (titre 6). Ainsi, en exécution 2016, le montant des dépenses d’intervention dans le budget général est de 184,1 Md€. Il inclut 100,3 Md€ (soit 54 %) de dépenses de la mission Remboursements et dégrèvements, dont 66,9 Md€ (36 %) pour les seules dépenses qui relèvent de la mécanique de l’impôt au titre du programme 200.
 
@@ -852,9 +818,9 @@ L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et 
 | INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôt sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours | 88,3 % | 88,5 % | 88,9% | 80 % |
 | › INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours | 55,9 j | 57,4 j | 58,0 j | 60 j |
 | ›› INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois | 97,6 % | 97,5 % | 97,3% | 96,6 % |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Enfin, le seul indicateur du programme 201, le « taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux » couvre 30 % du contentieux traité. Il est en légère augmentation, à 98,1 % en 2016 après 97,9 % en 2015. Ce résultat est supérieur à la cible pour 2016, fixée à 96,8 %.
 
@@ -862,9 +828,9 @@ Enfin, le seul indicateur du programme 201, le « taux net de réclamations cont
 | Programme 201 | 2014 | 2015 | 2016 | Cible 2016 |  |
 | --- | --- | --- | --- | --- | --- |
 | INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois | 97,4 % | 97,9 % | 98,1% |  | 96,8 % |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
@@ -958,10 +924,8 @@ Au titre de la gestion 2016, la Cour reconduit les six recommandations formulée
 
 ##### Annexe n° 1 : Nomenclature des programmes 200 et 201
 
-###### Tableau n° 18 : Nomenclature du programme 200
-
 <!-- tableau id=p043-t219 pages=43 -->
-Tableau n° 18 : Nomenclature du programme 200
+- **Titre** : Tableau n° 18 : Nomenclature du programme 200
 
 | Action 11 - mécanique de l'impôt | Action 11 - mécanique de l'impôt | Action 11 - mécanique de l'impôt |
 | --- | --- | --- |

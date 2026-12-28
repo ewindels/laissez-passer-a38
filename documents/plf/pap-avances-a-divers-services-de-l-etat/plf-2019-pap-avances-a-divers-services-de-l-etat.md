@@ -169,7 +169,7 @@ L’indicateur donne le nombre d’avances ayant donné lieu à :
 L’objectif reste le strict respect des règles de durée pour toutes les avances accordées.
 
 <!-- tableau id=p010-t189 pages=10 -->
-Indicateur MZB.1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l'Etat (du point de vue du contribuable)
+- **Titre** : Indicateur MZB.1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l'Etat (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -187,7 +187,7 @@ Source des données : Direction générale du Trésor.
 Le PAP 2019 prévoit une dérogation à la règle de neutralité budgétaire en 2019en raison d’éléments relatifs au refus des Laboratoires Servier d’indemniser des victimes dans deux dossiers. Dans ce contexte, le montant de crédits ouverts sur le programme 825 de 15 M€ a finalement été reconduit en 2019 dans l’hypothèse où les refus du laboratoire devraient nécessiter un portage de trésorerie par les avances.
 
 <!-- tableau id=p010-t475 pages=10 -->
-Indicateur MZB.1.2 : Respect des conditions de durée des avances du Trésor (du point de vue du contribuable)
+- **Titre** : Indicateur MZB.1.2 : Respect des conditions de durée des avances du Trésor (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -366,10 +366,8 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t260 pages=19 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -377,10 +375,8 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 | Total | 11 000 000 000 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t402 pages=19 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -393,10 +389,8 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t259 pages=20 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -404,10 +398,8 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 | Total | 16 000 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t402 pages=20 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -418,10 +410,8 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2019 Avances à l'Agence de services et de paiement, au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 21 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p021-t237 pages=21 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -435,10 +425,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p022-t224 pages=22 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -451,20 +439,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p023-t191 pages=23 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 1 987 184 663 |  | 16 000 000 000 | 16 000 000 000 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p023-t304 pages=23 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2019 |  | CP 2020 |  | CP 2021 |  | CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -476,10 +460,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 Totaux 11 000 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p023-t527 pages=23 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -495,10 +477,8 @@ Les engagements sur les exercices 2016 et 2017 non couverts par des paiements au
 
 ACTION N° 01 100,0 %
 
-### Avances au titre du préfinancement des aides communautaires de la politique agricole commune
-
 <!-- tableau id=p024-t222 pages=24 -->
-Avances au titre du préfinancement des aides communautaires de la politique agricole commune
+- **Titre** : Avances au titre du préfinancement des aides communautaires de la politique agricole commune
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -510,10 +490,8 @@ Le montant de crédits ouverts pour l’exercice 2019 pour le préfinancement de
 
 En 2019, ce schéma se reproduira, mais dans une moindre mesure par rapport à 2018.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p024-t488 pages=24 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -586,10 +564,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t260 pages=28 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -597,10 +573,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 | Total | 268 800 000 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t394 pages=28 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -613,10 +587,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t259 pages=29 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -624,10 +596,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 | Total | 476 300 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t394 pages=29 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -638,10 +608,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- p. 30 -->
 <!-- entete-page: 30 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p030-t237 pages=30 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -655,10 +623,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p031-t224 pages=31 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -671,20 +637,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p032-t191 pages=32 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 87 924 346 |  | 476 300 000 | 476 300 000 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p032-t308 pages=32 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -695,10 +657,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 268 800 000 |  |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p032-t527 pages=32 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -714,10 +674,8 @@ Les engagements sur les exercices 2016 et 2017 non couverts par des paiements au
 
 ACTION N° 01 100,0 %
 
-### Avances à des organismes distincts de l'État et gérant des services publics
-
 <!-- tableau id=p033-t222 pages=33 -->
-Avances à des organismes distincts de l'État et gérant des services publics
+- **Titre** : Avances à des organismes distincts de l'État et gérant des services publics
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -727,10 +685,8 @@ Avances à des organismes distincts de l'État et gérant des services publics
 
 Ainsi qu’exposé dans la présentation stratégique du présent programme, les crédits inscrits sur cette action sont soit destinés à faire face à des situations d’urgence, soit destinés au financement d’organismes publics entrant dans le champ de l’article 24 de la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t409 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -802,10 +758,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t260 pages=37 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -813,10 +767,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 | Total | 59 712 861 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t394 pages=37 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -829,10 +781,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t259 pages=38 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -840,10 +790,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 | Total | 87 240 638 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t394 pages=38 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -854,10 +802,8 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- p. 39 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 39 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p039-t237 pages=39 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -871,10 +817,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p040-t224 pages=40 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -887,10 +831,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p041-t187 pages=41 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -935,10 +877,8 @@ au-delà de 2021 sur AE nouvelles en 2019
 
 Totaux 59 712 861
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p041-t527 pages=41 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -954,10 +894,8 @@ Les engagements sur les exercices 2016 et 2017 non couverts par des paiements au
 
 ACTION N° 01 100,0 %
 
-### Avances au budget annexe « Contrôle et exploitation aériens »
-
 <!-- tableau id=p042-t222 pages=42 -->
-Avances au budget annexe « Contrôle et exploitation aériens »
+- **Titre** : Avances au budget annexe « Contrôle et exploitation aériens »
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -971,10 +909,8 @@ Le montant de crédits ouverts en 2019 s’établit à 59,7 M€.
 
 Le BACEA poursuit depuis 2015 une trajectoire de désendettement, qui se traduit par une diminution du stock d’avances. Ainsi, les crédits ouverts en 2019 au titre de l’avance s’inscrivent en baisse par rapport au montant voté en 2018 (87,2 M€) et en 2017 (102,6 M€).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p042-t453 pages=42 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1034,10 +970,8 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p045-t260 pages=45 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -1045,10 +979,8 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 | Total | 15 000 000 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t394 pages=45 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -1061,10 +993,8 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t259 pages=46 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -1072,10 +1002,8 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 | Total | 15 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t394 pages=46 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -1086,10 +1014,8 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 <!-- p. 47 -->
 <!-- entete-page: PLF 2019 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 47 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p047-t237 pages=47 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1103,10 +1029,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p048-t224 pages=48 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1119,10 +1043,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p049-t187 pages=49 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1167,10 +1089,8 @@ au-delà de 2021 sur AE nouvelles en 2019
 
 Totaux 15 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p049-t527 pages=49 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -1184,10 +1104,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 01 100,0 %
 
-### Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex
-
 <!-- tableau id=p050-t222 pages=50 -->
-Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex
+- **Titre** : Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1197,10 +1115,8 @@ Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex
 
 Le montant inscrit correspond au plafond prudentiel permettant de financer les besoins de trésorerie de l’ONIAM dans l’éventualité où il assurerait l’indemnisation des victimes du Benfluorex. En 2019, le montant de crédits ouverts s’établit à 15 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t397 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |

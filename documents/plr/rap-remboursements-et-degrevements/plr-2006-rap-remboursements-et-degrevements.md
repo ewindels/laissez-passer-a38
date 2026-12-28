@@ -177,10 +177,8 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’Et
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p013-t254 pages=13-14 -->
-2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -235,10 +233,8 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’Et
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t255 pages=15-17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -319,10 +315,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 19 -->
 <!-- entete-page: PLR 2006 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 19 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -339,10 +333,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p019-t523 pages=19 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -356,10 +348,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p020-t274 pages=20 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -371,10 +361,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -433,10 +421,8 @@ ACTION n° 05 : Autres produits directs indirects et divers
 
 Commentaires techniques : **Jusqu’en 2005 l’indicateur ne concerne que les remboursements de TVA ; il est étendu à partir de 2006 aux restitutions d’IS. Exprimé en taux, cet indicateur mesure le pourcentage d’entreprises ayant obtenu le remboursement d’un crédit de TVA, et à compter de 2006, d’une restitution d’impôt sur les sociétés dans les trente jours qui suivent le dépôt de leur demande auprès de leur service des impôts, hors délai bancaire. Il comprend au numérateur le nombre de demandes déposées dans l’année ayant donné lieu à admission totale ou partielle remboursées dans un délai inférieur ou égal à 30 jours et au dénominateur le nombre total de demandes déposées dans l’année ayant donné lieu à une admission totale ou partielle remboursées. Enfin, il est précisé que les demandes admises totalement ou partiellement représentent 95% du total des demandes, quelque soit le délai de traitement. Le délai de traitement des 5% de cas qui se concluent par un rejet ne peut répondre au même objectif en raison des anomalies et des complexités que ces cas présentent. Les données inscrites dans les colonnes « Réalisation » du tableau ci-dessus sont définitives. Sources des données : Les résultats de l’indicateur seront collectés à partir des applications informatiques de la DGI et de la DGCP.
 
-## INDICATEUR 1.2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
-
 <!-- tableau id=p023-t546 pages=23 -->
-INDICATEUR 1.2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
+- **Titre** : INDICATEUR 1.2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -454,10 +440,8 @@ Les réalisations des indicateurs de performance du programme de la mission « R
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p025-t252 pages=25-26 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -500,7 +484,7 @@ LOI DE FINANCES INITIALE
 <!-- entete-page: 26 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p026-t468 pages=26 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -509,10 +493,8 @@ LOI DE FINANCES INITIALE
 | Totaux |  | 59 733 744 000 | 59 733 744 000 |  | 59 733 744 000 | 59 733 744 000 |
 <!-- /tableau -->
 
-## CONSOMMATION
-
 <!-- tableau id=p026-t620 pages=26-28 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -582,10 +564,8 @@ CONSOMMATION
 <!-- p. 30 -->
 <!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t170 pages=30 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -616,10 +596,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Prime pour l’emploi
-
 <!-- tableau id=p031-t204 pages=31 -->
-ACTION n° 01 : Prime pour l’emploi
+- **Titre** : ACTION n° 01 : Prime pour l’emploi
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -629,10 +607,8 @@ ACTION n° 01 : Prime pour l’emploi
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t355 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -650,10 +626,8 @@ En 2006, la consommation de crédit de cette action se monte à 2.682.600.214 �
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t724 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -674,10 +648,8 @@ En 2006, la consommation de crédit de cette action s’élève à 2.177.781.129
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p032-t349 pages=32 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -695,10 +667,8 @@ La consommation de crédit de cette action au titre de l’exercice 2006 se mont
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p032-t704 pages=32 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -719,20 +689,16 @@ L’autorisation d’engagement inscrite en LFI pour 2006 s’élevait à 36.935
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p033-t373 pages=33 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 2 484 655 005 |  | 2 484 655 005 |
 <!-- /tableau -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p033-t477 pages=33 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -783,10 +749,8 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t254 pages=37 -->
-2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -810,10 +774,8 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t255 pages=38 -->
-2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -846,10 +808,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 40 -->
 <!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p040-t237 pages=40 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -865,10 +825,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p040-t500 pages=40 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -882,10 +840,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p041-t274 pages=41 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -897,10 +853,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p042-t236 pages=42 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -950,7 +904,7 @@ ACTION n° 04 : Admission en non valeur d’impôts locaux
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 95,1 | 96,1 | * 95 | 94* | 96,3* | * 95 |
 
-*   hors effets du contentieux de la redevance audiovisuelle collectée sur les avis de taxe d’habitation à partir de 2005. Commentaires techniques : Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contentieuses, en matière de taxe d’habitation, traitées dans le délai d’un mois. Il comprend au numérateur le nombre de réclamations contentieuses traitées dans le délai d’un mois et au dénominateur le nombre de réclamations traitées sur l’année. Les valeurs des cibles et prévisions figurant dans le PAP 2006 étaient des chiffres provisoires, antérieurs à l’élaboration du contrat de performance 2006-2008 de la DGI. A partir du PAP 2007, ce sont les valeurs des cibles de ce contrat de performance qui sont utilisées. Les résultats de l’indicateur seront collectés à partir des applications informatiques des services concernés. ANALYSE DES RÉSULTATS
+- **Note** : * hors effets du contentieux de la redevance audiovisuelle collectée sur les avis de taxe d’habitation à partir de 2005. Commentaires techniques : Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contentieuses, en matière de taxe d’habitation, traitées dans le délai d’un mois. Il comprend au numérateur le nombre de réclamations contentieuses traitées dans le délai d’un mois et au dénominateur le nombre de réclamations traitées sur l’année. Les valeurs des cibles et prévisions figurant dans le PAP 2006 étaient des chiffres provisoires, antérieurs à l’élaboration du contrat de performance 2006-2008 de la DGI. A partir du PAP 2007, ce sont les valeurs des cibles de ce contrat de performance qui sont utilisées. Les résultats de l’indicateur seront collectés à partir des applications informatiques des services concernés. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
 Les réalisations de l’indicateur de performance du programme « Remboursements et dégrèvements d’impôts locaux » est supérieure au niveau cible inscrit dans le projet annuel de performance (PAP). Le résultat excellent de cet indicateur relatif aux réclamations contentieuses de taxe d’habitation est lié à une accélération du rythme de traitement des demandes par les services. Le nombre des nouvelles affaires augmente en 2006, tant sur le plan gracieux (plus de 920 000 affaires d’impôt sur le revenu et de taxe d’habitation, soit + 11,6 %), que sur le plan contentieux (3,8 millions d’affaires de d’impôt sur le revenu et de taxe d’habitation, soit + 7,5 %). Le nombre de réclamations relatives à la taxe d’habitation connaît une nouvelle hausse en 2006 (+ 7,0%), proche de celle de 2005 (+ 7,3%). Malgré l’augmentation des réclamations reçues, la bonne réactivité des services permet d’améliorer encore les délais de réponse aux contribuables. Le niveau élevé de traitement des réclamations permet de faire face à ce flux. En 2006, le taux des réclamations contentieuses traitées dans le délai d’un mois pour la taxe d’habitation est de 96,3% contre 96,1 % en 2005. Pour cet indicateur, la cible et prévision provisoire fournies dans le cadre du PLF 2006 ont été révisées dans le cadre des travaux d’élaboration du plan de performance 2006-2008 de la DGI. Les objectifs raisonnables ont été fixés pour les trois années et doivent être maintenus, malgré le bon score atteint en 2006 grâce à la mobilisation des services d'assiette et de contentieux, ce pour plusieurs raisons. Notamment, il existe un pourcentage incompressible de dossiers complexes qui ne peuvent et ne doivent pas être traités dans un délai bref. Enfin, il reste des marges d'amélioration en matière de bon enregistrement des demandes contentieuses. .
@@ -962,10 +916,8 @@ Les réalisations de l’indicateur de performance du programme « Remboursement
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p045-t252 pages=45 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -977,7 +929,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p045-t435 pages=45 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -986,10 +938,8 @@ LOI DE FINANCES INITIALE
 | Totaux |  | 12 844 000 000 | 12 844 000 000 |  | 12 844 000 000 | 12 844 000 000 |
 <!-- /tableau -->
 
-## CONSOMMATION
-
 <!-- tableau id=p045-t586 pages=45 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1011,10 +961,8 @@ Pour l’ensemble des taxes locales, il convient de préciser que le montant des
 <!-- p. 47 -->
 <!-- entete-page: PLR 2006 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p047-t173 pages=47 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1042,7 +990,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 ## ACTION n° 01 : Taxe professionnelle
 
 <!-- tableau id=p048-t216 pages=48 -->
-Prévision Réalisation
+- **Titre** : Prévision Réalisation
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1053,10 +1001,8 @@ Prévision Réalisation
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t355 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1075,10 +1021,8 @@ L’autorisation d’engagement inscrite dans la LFI pour 2006 s’élevait à 9
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t686 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1092,10 +1036,8 @@ L’autorisation d’engagement inscrite en LFI pour 2006 se montait à 540.000.
 <!-- p. 49 -->
 <!-- entete-page: PLR 2006 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 49 -->
 
-## ACTION n° 03 : Taxe d’habitation
-
 <!-- tableau id=p049-t160 pages=49 -->
-ACTION n° 03 : Taxe d’habitation
+- **Titre** : ACTION n° 03 : Taxe d’habitation
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1105,10 +1047,8 @@ ACTION n° 03 : Taxe d’habitation
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p049-t312 pages=49 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1119,7 +1059,7 @@ DÉPENSES D’INTERVENTION
 L’autorisation d’engagement inscrite en LFI s’élevait à 2.800.000.000 €. La consommation de crédit constatée au cours de l’exercice 2006 se monte à 2.965.638.495 €. L’écart entre les montants attendus et les montants exécutés est faible et n’appelle pas de commentaires particuliers. ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 <!-- tableau id=p049-t480 pages=49 -->
-Prévision Réalisation
+- **Titre** : Prévision Réalisation
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1130,10 +1070,8 @@ Prévision Réalisation
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p049-t619 pages=49 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

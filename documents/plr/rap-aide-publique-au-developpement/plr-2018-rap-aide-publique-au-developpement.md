@@ -101,10 +101,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### AIDE PUBLIQUE AU DÉVELOPPEMENT
-
 <!-- tableau id=p007-t331 pages=7 -->
-AIDE PUBLIQUE AU DÉVELOPPEMENT
+- **Titre** : AIDE PUBLIQUE AU DÉVELOPPEMENT
 
 |  |  |
 | --- | --- |
@@ -193,7 +191,7 @@ Par ailleurs, en 2018, l’Agence française de développement (AFD) a bénéfic
 ### OBJECTIF MAD.1 (P209.3) : Renforcer les partenariats, mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
 <!-- tableau id=p011-t636 pages=11 -->
-Indicateur P209.3.2 : Concentration des subventions (du point de vue du citoyen)
+- **Titre** : Indicateur P209.3.2 : Concentration des subventions (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -352,10 +350,8 @@ En complément de ces contributions destinées à financer l’activité des ins
 
 La France s’assure ainsi d’une réelle complémentarité entre son action bilatérale et multilatérale, dans son rôle d’actionnaire, de financeur et de partenaire dans la mise en œuvre de projets conjoints. Il s’agit à la fois d’agir sur la définition des priorités et des stratégies au sein des institutions multilatérales, d’accroître la visibilité et la portée de notre aide bilatérale et de toucher des secteurs ou des pays difficilement accessibles pour un bailleur intervenant seul. En tant que gouverneur des Banques multilatérales de développement (BMD), le ministre de l’Économie et des Finances est particulièrement impliqué dans la mise en œuvre de cette articulation.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p017-t446 pages=17 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -376,7 +372,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p018-t320 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,7 +416,7 @@ La part des ressources subventionnées consacrées aux pays les moins avancés (
 ### INDICATEUR 2.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'État
 
 <!-- tableau id=p019-t263 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -440,7 +436,7 @@ La ressource de marché seule permet de financer des prêts à conditions de mar
 ### INDICATEUR 2.2 Capacité de l'AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p019-t661 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -482,10 +478,8 @@ En 2018, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -502,10 +496,8 @@ En 2018, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 | Total des AE consommées |  | 4 184 973 | 1 059 874 809 | 35 964 727 | 1 100 024 509 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t489 pages=21 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -527,10 +519,8 @@ En 2018, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -544,10 +534,8 @@ En 2018, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 | Total des AE consommées |  | 5 677 023 | 335 228 398 | 1 813 177 371 |  | 2 154 082 792 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t451 pages=22 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -564,10 +552,8 @@ En 2018, le taux de satisfaction (part des projets de la Banque mondiale jugés 
 <!-- p. 23 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 23 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -591,40 +577,32 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p024-t274 pages=24 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  |  |  | 640 372 |  | 640 372 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p024-t383 pages=24 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/03/2018 |  | 60 730 000 |  | 60 650 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p024-t491 pages=24 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  | 423 787 983 |  |  |  |  |  | 4 016 082 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p024-t600 pages=24 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -640,10 +618,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2018 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2018.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p025-t352 pages=25 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p025-t352 pages=25 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -660,10 +637,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p026-t224 pages=26 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -682,10 +657,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p026-t479 pages=26 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -694,10 +667,8 @@ PASSAGE DU PLF À LA LFI
 | LFI |  | 840 500 721 | 840 500 721 |  | 961 413 997 | 961 413 997 |
 <!-- /tableau -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p026-t601 pages=26 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -711,10 +682,8 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 <!-- p. 27 -->
 <!-- entete-page: PLR 2018 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 27 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p027-t161 pages=27 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -725,7 +694,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p027-t403 pages=27 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -753,8 +722,9 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 Compte-tenu des engagements pluriannuels du programme 110 (fonds multilatéraux, bonifications pour les prêts aux États étrangers de l’Agence française de développement), le montant annuel des crédits de paiement (CP) n’est jamais égal au montant annuel des autorisations d’engagement (AE). Les paiements s’étalent sur plusieurs années, ce qui explique les besoins de CP relatifs à des AE antérieures à l’année considérée.
 
-<!-- tableau id=p028-t243 pages=28-29 unite="(en millions d’euros)" -->
-Prévision de couverture sur les prochains exercices des engagements à couvrir au 31 décembre 2018
+<!-- tableau id=p028-t243 pages=28-29 -->
+- **Titre** : Prévision de couverture sur les prochains exercices des engagements à couvrir au 31 décembre 2018
+- **Unité** : (en millions d’euros)
 
 | en M€ | AE restant à couvrir au 31/12/2018 | CP 2019 | CP 2020 | CP 2021 | CP 2022 | CP au-delà de 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -807,10 +777,8 @@ Prévision de couverture sur les prochains exercices des engagements à couvrir 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Aide économique et financière multilatérale
-
 <!-- tableau id=p030-t220 pages=30 -->
-ACTION N° 01 Aide économique et financière multilatérale
+- **Titre** : ACTION N° 01 Aide économique et financière multilatérale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -820,10 +788,8 @@ ACTION N° 01 Aide économique et financière multilatérale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p030-t375 pages=30 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -832,10 +798,8 @@ DÉPENSES D’INTERVENTION
 
 ### 1 - PARTICIPATION AU GROUPE DE LA BANQUE MONDIALE ET AU FONDS MONÉTAIRE INTERNATIONAL
 
-#### Fonds fiduciaire Lutte anti-blanchiment/Lutte anti-terrorisme (LAB/LAT)
-
 <!-- tableau id=p030-t501 pages=30 -->
-Fonds fiduciaire Lutte anti-blanchiment/Lutte anti-terrorisme (LAB/LAT)
+- **Titre** : Fonds fiduciaire Lutte anti-blanchiment/Lutte anti-terrorisme (LAB/LAT)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -846,7 +810,7 @@ Fonds fiduciaire Lutte anti-blanchiment/Lutte anti-terrorisme (LAB/LAT)
 Après un premier engagement en 2008, la France a décidé en 2014 de renouveler sa participation au financement d’un fonds fiduciaire dédié à la lutte contre le blanchiment de capitaux et le financement du terrorisme (LAB/LAT), créé par le FMI (Fonds monétaire international). Ce fonds finance les évaluations des dispositifs nationaux LAB/LAT effectuées par le FMI, ainsi que ses missions d’assistance technique en faveur des pays émergents qui rencontrent des difficultés à se conformer aux standards du Groupe d’action financière (GAFI). Un engagement portant sur un montant total de 1 000 000 $ (757 576 €) a été réalisé en 2014, couvrant des décaissements de 200 000 $ (environ 151 515 €) par an entre 2014 et 2018, complété en 2015 pour tenir compte des fluctuations du taux de change, par un engagement de 148 000 €. En raison de la variation du taux de change, l’exécution s’est révélée légèrement inférieure en 2018 à la prévision 2018. L’engagement juridique réalisé en dollars a généré un retrait d’autorisation d’engagement (AE) de 20 000 €.
 
 <!-- tableau id=p030-t705 pages=30 -->
-Fonds fiduciaires de la Banque Mondiale : Territoires Palestiniens (opération non prévue en loi de finances initiale)
+- **Titre** : Fonds fiduciaires de la Banque Mondiale : Territoires Palestiniens (opération non prévue en loi de finances initiale)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -862,7 +826,7 @@ Depuis la conférence internationale des donateurs pour l’État palestinien or
 Près de 206 M€ d’aide budgétaire ont ainsi été versés par la France, par différents canaux, entre 2008 et 2017, dont près de 58 M€ pris en charge par le ministère de l’Economie et des Finances. Dans la continuité de ces opérations,  il a été décidé que la France contribue au PRDP-TF à hauteur de 8 M€ supplémentaires en 2018 à partir du programme 110.
 
 <!-- tableau id=p031-t229 pages=31 -->
-Fonds pour les pays les moins avancés (PMA) (Opération non prévue en loi de finances initiale)
+- **Titre** : Fonds pour les pays les moins avancés (PMA) (Opération non prévue en loi de finances initiale)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -877,7 +841,7 @@ Le Fonds pour les pays les moins avancés (Fonds PMA ou Least Developed Countrie
 La contribution de 7,5 M€ accordée au Fonds PMA pour 2018 a été financé via le programme 110 à hauteur de 6,74 M€ et via les taxes affectées au Fonds de solidarité pour le développement (FSD) à hauteur de 0,76 M€.
 
 <!-- tableau id=p031-t494 pages=31 -->
-Fonds d’Adaptation (Opération non prévue en loi de finances initiale)
+- **Titre** : Fonds d’Adaptation (Opération non prévue en loi de finances initiale)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -906,10 +870,8 @@ COOPÉRATION TECHNIQUE
 
 Le FMI a mis en place neuf centres régionaux d'assistance technique, dont les Centres d'assistance technique du Moyen-Orient (METAC) et d’Afrique (AFRITAC), afin d’aider les pays en développement à renforcer leurs moyens humains et institutionnels pour concevoir et mettre en œuvre des politiques favorisant la croissance et le recul de la pauvreté. Ces centres organisent par ailleurs des formations à l'intention des fonctionnaires des pays membres par l'intermédiaire d'un réseau de six centres régionaux de formation.
 
-#### Middle East Regional Technical Assistance Center (METAC)
-
 <!-- tableau id=p032-t251 pages=32 -->
-Middle East Regional Technical Assistance Center (METAC)
+- **Titre** : Middle East Regional Technical Assistance Center (METAC)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -919,10 +881,8 @@ Middle East Regional Technical Assistance Center (METAC)
 
 Le Middle East Regional Technical Assistance Center (METAC) est le centre d’assistance technique du FMI aux pays du Moyen-Orient, situé à Beyrouth, dont l’installation a été fortement soutenue par la France en 2004. Il intervient de - puis sa création en Afghanistan, Egypte, Irak, Jordanie, Liban, Libye, Palestine, Soudan, Syrie et Yémen. Dans le cadre de sa phase en cours (2016-2021), ses activités ont été étendues à l'Algérie, au Maroc, à la Tunisie et à Djibouti. Les crédits de paiement (CP) sont déterminés par l’engagement pris par la France lors de la reconstitution en 2016, soit 2 000 000 M€ d’AE et 400 000 € de CP par an étalés sur la période 2016-2020.
 
-#### Africa Regional Technical Assistance Center (AFRITAC) Ouest et Centre
-
 <!-- tableau id=p032-t402 pages=32 -->
-Africa Regional Technical Assistance Center (AFRITAC) Ouest et Centre
+- **Titre** : Africa Regional Technical Assistance Center (AFRITAC) Ouest et Centre
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -934,10 +894,8 @@ La France soutient, depuis leur création, deux centres d’assistance technique
 
 ENVIRONNEMENT
 
-#### Fonds pour l’environnement mondial (FEM)
-
 <!-- tableau id=p032-t596 pages=32 -->
-Fonds pour l’environnement mondial (FEM)
+- **Titre** : Fonds pour l’environnement mondial (FEM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -952,10 +910,8 @@ La septième reconstitution, pour la période 2019-2022, s’est terminée en av
 <!-- p. 33 -->
 <!-- entete-page: PLR 2018 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
-#### Fonds multilatéral pour le protocole de Montréal (FMPM)
-
 <!-- tableau id=p033-t132 pages=33 -->
-Fonds multilatéral pour le protocole de Montréal (FMPM)
+- **Titre** : Fonds multilatéral pour le protocole de Montréal (FMPM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -965,10 +921,8 @@ Fonds multilatéral pour le protocole de Montréal (FMPM)
 
 Créé en 1987, le Fonds multilatéral pour le protocole de Montréal (FMPM) relatif à la réduction des substances qui appauvrissent la couche d’ozone a démarré ses activités en 1991. Son principal objectif est d’aider les pays en développement éligibles à se conformer à des mesures de contrôle de réduction du niveau des substances qui appauvrissent la couche d'ozone. La dixième reconstitution du FMPM a été conclue fin 2017 pour la période 2018-2020. La France, quatrième bailleur du Fonds après les États-Unis, le Japon et l’Allemagne, doit contribuer pour un montant global de 34,04 M€ pour la période. Les autorisations d’engagement correspondantes ont été consommées en 2018. L’exécution 2018 en crédits de paiement, soit 11,35 M€, correspond au versement de la première annuité de cet engagement. Les deux tranches suivantes seront du même montant.L’écart entre les montants prévus et les montants effectivement consommés en 2018 est lié au montant de la reconstitution qui a été décidé en novembre 2017, alors que les crédits avaient déjà été demandés.
 
-#### Fonds pour la sécurisation de la centrale de Tchernobyl ( Nuclear Safety Account - NSA)
-
 <!-- tableau id=p033-t348 pages=33 -->
-Fonds pour la sécurisation de la centrale de Tchernobyl ( Nuclear Safety Account - NSA)
+- **Titre** : Fonds pour la sécurisation de la centrale de Tchernobyl ( Nuclear Safety Account - NSA)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -980,10 +934,8 @@ La conférence de reconstitution du fonds finançant les travaux de sécurisatio
 
 AIDE AU COMMERCE – APPUI AU SECTEUR PRIVÉ
 
-#### Participation au Facility for Investment climate Advisory Services (FIAS), programme d’appui à l’amélioration du secteur privé en Afrique
-
 <!-- tableau id=p033-t553 pages=33 -->
-Participation au Facility for Investment climate Advisory Services (FIAS), programme d’appui à l’amélioration du secteur privé en Afrique
+- **Titre** : Participation au Facility for Investment climate Advisory Services (FIAS), programme d’appui à l’amélioration du secteur privé en Afrique
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1000,10 +952,8 @@ La France soutient, via sa contribution à la Facility for Investment climate Ad
 
 La France s’est engagée à soutenir l’intégration des pays en développement dans le système du commerce internatio - nal. Elle s’appuie à cette fin sur deux fonds multilatéraux :
 
-#### Fonds de Doha
-
 <!-- tableau id=p034-t180 pages=34 -->
-Fonds de Doha
+- **Titre** : Fonds de Doha
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1013,10 +963,8 @@ Fonds de Doha
 
 Le Fonds global d’affectation spéciale du programme de Doha pour le développement (FGASPDD) dit « Fonds de Doha » a été créé en 2001. Il est administré par l’Organisation mondiale du commerce (OMC) et financé par des contributions multilatérales volontaires. Le fonds finance des programmes d’assistance technique et des actions de formation pour les pays en développement (PED) et les pays les moins avancés (PMA). 60 % de la contribution française sont consacrés à un programme de formation permettant à des fonctionnaires de PMA de suivre une formation aux négociations commerciales à l’OMC pendant plusieurs mois. L’objectif est de permettre aux pays bénéficiaires d’améliorer leur capacité institutionnelle et humaine pour répondre aux problématiques de politique commerciale et faciliter leur participation accrue au système commercial multilatéral et aux négociations à l’OMC. La France a renouvelé sa contribution à hauteur de 4,5 M€ pour la période 2018-2020. L’exécution de 1,5 M€ en crédits de paiement en 2018 correspond au paiement de la première tranche de cette convention.
 
-#### Fonds Cadre intégré renforcé (CIR) pour les pays les moins avancés (PMA)
-
 <!-- tableau id=p034-t379 pages=34 -->
-Fonds Cadre intégré renforcé (CIR) pour les pays les moins avancés (PMA)
+- **Titre** : Fonds Cadre intégré renforcé (CIR) pour les pays les moins avancés (PMA)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1026,10 +974,8 @@ Fonds Cadre intégré renforcé (CIR) pour les pays les moins avancés (PMA)
 
 Contrairement au fonds de Doha, le fonds Cadre intégré renforcé (CIR), créé en 1997, est exclusivement dédié aux pays les moins avancés (PMA) et vise à financer des projets d’aide au commerce. Le cadre intégré est une initiative internationale par laquelle la Banque mondiale, le Centre du commerce international (CCI), la Conférence des Nations unies sur le commerce et le développement (CNUCED), le Fonds monétaire international (FMI), l'Organisation mondiale du commerce (OMC) et le Programme des Nations unies pour le développement (PNUD) joignent leurs efforts à ceux des donateurs et des PMA pour répondre aux besoins de ces derniers en matière de développement du commerce. Il a pour objectif d’aider les PMA à intégrer leur politique commerciale dans leur stratégie de développement national. Pour accroître la prévisibilité de son aide, la France a renouvelé son engagement en 2018 pour les trois années 2018-2020, à hauteur de 1,5 M€. L’exécution de 0,5 M€ en crédits de paiement en 2018 correspond au versement de la première tranche de cet engagement triennal.
 
-#### Juridictions non coopératives (JNC)
-
 <!-- tableau id=p034-t590 pages=34 -->
-Juridictions non coopératives (JNC)
+- **Titre** : Juridictions non coopératives (JNC)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1044,10 +990,8 @@ La ligne du programme relative à la lutte contre les juridictions non-coopérat
 
 ### SANTÉ
 
-#### L’ International Finance Facility for Immunisation (IFFIm)
-
 <!-- tableau id=p035-t154 pages=35 -->
-L’ International Finance Facility for Immunisation (IFFIm)
+- **Titre** : L’ International Finance Facility for Immunisation (IFFIm)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1059,10 +1003,8 @@ La facilité financière internationale pour la vaccination(IFFIm) est une initi
 
 ### 3 - BONIFICATIONS DES PRÊTS À DES INSTITUTIONS ET FONDS INTERNATIONAUX
 
-#### FMI - Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRPC)
-
 <!-- tableau id=p035-t556 pages=35 -->
-FMI - Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRPC)
+- **Titre** : FMI - Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRPC)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1075,10 +1017,8 @@ Le Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FR
 <!-- p. 36 -->
 <!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-#### Bonifications pour le prêt au Clean Technology Fund - Initiative de lutte contre le changement climatique
-
 <!-- tableau id=p036-t134 pages=36 -->
-Bonifications pour le prêt au Clean Technology Fund - Initiative de lutte contre le changement climatique
+- **Titre** : Bonifications pour le prêt au Clean Technology Fund - Initiative de lutte contre le changement climatique
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1100,7 +1040,7 @@ Lors du sommet du G8 de juillet 2008, les chefs d’État et de gouvernement ont
 La France a décidé, en complément de sa contribution en dons au Fonds vert pour le climat, d’accorder à ce dernier un prêt très concessionnel, porté par l’AFD, de 285 M€ sur 25 ans, dont 5 ans de grâce, à taux nul. Il est financé, à l’instar du prêt au CTF, par des bonifications portées par le programme 110, pour un coût réel s’élevant à 61,4 M€. En 2015, le coût de bonification du taux d’intérêt du prêt a été estimé à 115 M€ et un engagement a été réalisé pour ce montant. Le coût de bonification a été arrêté lorsque l’AFD a effectué la couverture du risque de taux. Dans ces conditions, un désengagement d’AE a été réalisé pour 53,18 M€, différence entre le montant estimatif des coûts de bonifications et le montant réel. En 2018, la première échéance de bonification du prêt a été décaissée pour 4,37 M€. Le prêt ayant été octroyé en fin d’année 2017, le montant de l’échéance 2018 n’était pas connu lors du dépôt du PLF d’où la différence entre le montant budgété et l’exécution.
 
 <!-- tableau id=p036-t561 pages=36 -->
-Bonifications pour le prêt au Fonds international de développement agricole (FIDA) (opération non prévue en loi de fi-nances initiale)
+- **Titre** : Bonifications pour le prêt au Fonds international de développement agricole (FIDA) (opération non prévue en loi de fi-nances initiale)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1116,7 +1056,7 @@ La France contribue au Fonds international de développement agricole (FIDA), do
 Les crédits de bonification commenceront à être consommés en 2019.
 
 <!-- tableau id=p037-t161 pages=37 -->
-Bonifications pour le prêt à l’Association internationale de développement (AID) (opération non prévue en loi de fi-nances initiale)
+- **Titre** : Bonifications pour le prêt à l’Association internationale de développement (AID) (opération non prévue en loi de fi-nances initiale)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1132,10 +1072,8 @@ Ce prêt concessionnel est porté par l’AFD pour 800 M€ sur 40 ans, dont 10 
 
 Un engagement de 500 M€ a été réalisé sur le programme 110 après ouverture d’AE en Loi de finances rectificatives pour 2018 pour un montant de 423,79 M€. Les crédits de bonification commenceront à être consommés en 2019.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p037-t482 pages=37 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1144,10 +1082,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### 1 - PARTICIPATION AU GROUPE DE LA BANQUE MONDIALE ET AU FONDS MONÉTAIRE INTERNATIONAL
 
-#### Association internationale de développement (AID)
-
 <!-- tableau id=p037-t595 pages=37 -->
-Association internationale de développement (AID)
+- **Titre** : Association internationale de développement (AID)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1170,10 +1106,8 @@ La France s’est engagée en décembre 2017 à verser à l’AID un montant glo
 
 ### 2 - PARTICIPATION AU GROUPE DES BANQUES RÉGIONALES
 
-#### Fonds africain de développement (FAD)
-
 <!-- tableau id=p038-t383 pages=38 -->
-Fonds africain de développement (FAD)
+- **Titre** : Fonds africain de développement (FAD)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1196,10 +1130,8 @@ La France s’est engagée à contribuer à hauteur de 445 M€ (via un don de 3
 <!-- p. 39 -->
 <!-- entete-page: PLR 2018 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
-#### Fonds asiatique de développement (FAsD)
-
 <!-- tableau id=p039-t132 pages=39 -->
-Fonds asiatique de développement (FAsD)
+- **Titre** : Fonds asiatique de développement (FAsD)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1213,10 +1145,8 @@ Le Fonds asiatique de développement (FAsD) est le guichet en dons de la Banque 
 
 AGRICULTURE ET DÉVELOPPEMENT RURAL
 
-#### Fonds international de développement agricole (FIDA)
-
 <!-- tableau id=p039-t354 pages=39 -->
-Fonds international de développement agricole (FIDA)
+- **Titre** : Fonds international de développement agricole (FIDA)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1226,10 +1156,8 @@ Fonds international de développement agricole (FIDA)
 
 Le FIDA constitue pour la France l’un des principaux piliers de la lutte contre l’insécurité alimentaire, notamment grâce à la priorité qu’il porte aux interventions en Afrique subsaharienne (45 % des financements) ainsi qu’à l’attention accordée au climat (thématique qui sera intégrée dans 100 % des projets). La contribution française est restée stable en euros sur les trois dernières reconstitutions (FIDA-8 à FIDA-10, soit la période 2010-2018) à hauteur de 35 M€ par triennal. Les crédits de paiement de 11,6 M€ en 2018 correspondent à la troisième et dernière tranche de la contribution française à la dixième reconstitution du FIDA (35 M€ sur la période 2016-2018). Concernant les AE, 50 M€ étaient prévus pour la onzième reconstitution du FIDA mais la France s’est engagé à apporter une contribution en dons de 46,6 MUSD soit 35,96 M€ ainsi qu’un prêt de 50 M€ à des conditions très favorables. Le coût de bonification de ce prêt est pris en charge par l’État et est estimé à 27 M€ (voir Bonifications pour le prêt au Fonds international de développement agricole (FIDA)).
 
-### ACTION N° 02 Aide économique et financière bilatérale
-
 <!-- tableau id=p039-t598 pages=39 -->
-ACTION N° 02 Aide économique et financière bilatérale
+- **Titre** : ACTION N° 02 Aide économique et financière bilatérale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1239,10 +1167,8 @@ ACTION N° 02 Aide économique et financière bilatérale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p039-t740 pages=39 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1254,10 +1180,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### 1- INTERVENTIONS D’AIDE BILATÉRALE RELEVANT DE L’AGENCE FRANÇAISE DE DÉVELOPPEMENT (AFD)
 
-#### Rémunération de l'Agence française de développement (AFD)
-
 <!-- tableau id=p040-t154 pages=40 -->
-Rémunération de l'Agence française de développement (AFD)
+- **Titre** : Rémunération de l'Agence française de développement (AFD)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1271,10 +1195,8 @@ La présente ligne couvre la rémunération de l’Agence française de dévelop
 
 La sous-exécution de cette ligne en 2018 résulte principalement du financement des Aides budgétaires globales (ABG) portées en 2018 par la part de la taxe sur les transactions financières affectées à l’AFD et non par le programme 110.
 
-#### Évaluation des opérations relevant de l'aide au développement
-
 <!-- tableau id=p040-t423 pages=40 -->
-Évaluation des opérations relevant de l'aide au développement
+- **Titre** : Évaluation des opérations relevant de l'aide au développement
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1293,10 +1215,8 @@ En 2018, les crédits ont été exécutés à hauteur de 0,227 M€ en AE et 0,3
 
 ### 2 - GESTION DES OPÉRATIONS DES PRÊTS DU TRÉSOR CONCESSIONNELS & NON CONCESSIONNELS ET DES DONS AUX ÉTATS ÉTRANGERS
 
-#### Rémunération de la gestion des outils d’aide-projet
-
 <!-- tableau id=p041-t166 pages=41 -->
-Rémunération de la gestion des outils d’aide-projet
+- **Titre** : Rémunération de la gestion des outils d’aide-projet
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1306,10 +1226,8 @@ Rémunération de la gestion des outils d’aide-projet
 
 La direction des activités institutionnelles de Natixis (Natixis-DAI) reçoit une rémunération au titre de l’activité de ges - tion des prêts du Trésor concessionnels ou non concessionnels (prêts directs) et des dons aux États étrangers (Fonds d’étude et d’aide au secteur privé), mission qu’elle s’est vue confier, au nom et pour le compte de l’État français. Les montants inscrits en exécution correspondent quasi-exclusivement au versement du montant fixe annuel (2,5 M€ en AE=CP) servi à Natixis-DAI conformément à la convention-cadre signée le 10 mai 2017 et applicable jusqu’au 31 dé - cembre 2019. En effet, compte tenu du contexte politique international, la gestion spécifique des outils d’aide-projet en Iran n’a fait l’objet d’aucune dépense en 2018
 
-#### Évaluation préalable et appui au montage des projets
-
 <!-- tableau id=p041-t321 pages=41 -->
-Évaluation préalable et appui au montage des projets
+- **Titre** : Évaluation préalable et appui au montage des projets
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1319,10 +1237,8 @@ La direction des activités institutionnelles de Natixis (Natixis-DAI) reçoit u
 
 Les crédits concernés par cette ligne servent principalement à rémunérer les missions d'expertise réalisées par des ex - perts indépendants dans le cadre de l’évaluation préalable des dossiers soumis au comité interministériel d'examen des projets pour un financement au titre des prêts du Trésor concessionnels ou non concessionnels ou de certains dons du Fonds d’étude et d’aide au secteur privé. En 2018, même si un nombre assez faible de prêts a été finalement attribué, beaucoup de dossiers ont été instruits, dont certains déboucheront début 2019. Ces instructions diverses ont, pour la plupart, nécessité des expertises. Le coût individuel des évaluations préliminaires qui sont décidées traduit toujours le souci de réaliser au plus juste prix des opérations indispensables à une prise de décision éclairée. En outre, certaines évaluations sont parfois réalisées à cheval sur deux exercices budgétaires ; ainsi, les écarts entre la prévision et l’exécution (tant en consommation d’AE que de CP) peuvent résulter du fait que l’exécution du contrat des prestataires s’effectue en plusieurs tranches, en fonction de l’avancement de leurs travaux, et donc avec décalage par rapport à l’exercice au cours duquel les AE ont été engagées.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p041-t573 pages=41 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1333,10 +1249,8 @@ DÉPENSES D’INTERVENTION
 
 ### 1 - INTERVENTIONS D’AIDE BILATÉRALE RELEVANT DE L’AGENCE FRANÇAISE DE DÉVELOPPEMENT (AFD)
 
-#### Bonifications des prêts en Outre-mer
-
 <!-- tableau id=p041-t711 pages=41 -->
-Bonifications des prêts en Outre-mer
+- **Titre** : Bonifications des prêts en Outre-mer
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1351,10 +1265,8 @@ L’intervention de l’AFD outre-mer se fait essentiellement par le biais de pr
 
 Depuis l’exercice 2010, les AE ont été intégralement transférées au programme 123 « Conditions de vie Outre-mer » du ministère chargé de l’Outre-mer, de même que les CP, à l’exception de ceux qui sont appelés sur des AE engagées les années antérieures à 2010. La consommation 2018 de 7,81 M€ de CP correspond pour la totalité à des engage-ments antérieurs à 2010. Les bonifications au titre d’un prêt donné sont versées à l’AFD tout au long de la période d’amortissement de ce prêt. La différence entre le montant prévu en LFI et le montant réellement exécuté s’explique par des ajustements de calendrier de remboursement des dispositifs considérés.
 
-#### Bonifications de prêts dans les États étrangers
-
 <!-- tableau id=p042-t252 pages=42 -->
-Bonifications de prêts dans les États étrangers
+- **Titre** : Bonifications de prêts dans les États étrangers
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1364,10 +1276,8 @@ Bonifications de prêts dans les États étrangers
 
 Les bonifications de taux d’intérêt versées par l'État français à l’Agence française de développement permettent d’abaisser les taux de sortie proposés par l’AFD aux bénéficiaires de ses prêts dans les États étrangers. Le niveau de bonification consenti dépend du niveau de développement du pays considéré, du niveau de son endettement et, le cas échéant, du type de projet financé. La bonification est versée par l’État français tout au long de la durée de remboursement par l’État étranger du prêt considéré et est calculée sur la base de la charge d’intérêts. Ainsi la demande d’AE d’une année donnée se traduit par un besoin de CP étalé sur les 15 à 20 années suivantes (durée moyenne des prêts), selon une courbe en cloche culminant sept années environ après le décaissement du prêt. Le besoin de CP d’une année donnée résulte donc essentiellement des engagements pris les années antérieures et n’est lié que marginalement aux engagements de l’année en cours. Ces crédits contribuent au financement des activités de prêt de l’AFD. S’agissant de la répartition géographique de cet effort budgétaire, le Comité interministériel de la coopération internationale et du développement (CICID) du 8 février 2018 et le Contrat d’objectifs et de moyens (COM) de l’AFD pour la période 2017-2019 réaffirment l’objectif de concentration géographique des ressources budgétaires consacrées à notre politique d’aide publique au développement, à travers la définition d’un système dit de « partenariats différenciés ». Il consiste à ajuster les modalités d’intervention de l’AFD (et, s’agissant des prêts, leurs conditions financières et donc le niveau de bonification consommé) en fonction des caractéristiques et des besoins des pays bénéficiaires. S’agissant de l’activité de prêt, cet objectif conduit à réserver les outils de prêt les plus concessionnels (consommant le plus de bonifications) à un groupe de pays pauvres prioritaires, principalement situés en Afrique subsaharienne francophone conformément à nos partenariats différenciés. L’AFD est autorisée à intervenir dans des pays émergents (Chine, Inde, Indonésie, Philippines, Brésil, Mexique, Colombie, etc.) uniquement sous forme de prêts faiblement voire, pour les grands pays émergents non bonifiés. L’exécution totale 2018 s’élève à 367 M€ en AE et 165,2 M€ en CP. Pour les CP,la consommation est inférieure au moment ouvert en LFI en raison d’une remontée des taux plus progressive qu’anticipé et, dans une moindre mesure, de moindres décaissements des prêts bonifiés.
 
-#### Fonds français pour l’environnement mondial (FFEM)
-
 <!-- tableau id=p042-t623 pages=42 -->
-Fonds français pour l’environnement mondial (FFEM)
+- **Titre** : Fonds français pour l’environnement mondial (FFEM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1380,10 +1290,8 @@ Le Fonds français pour l’environnement mondial est un fonds public bilatéral
 <!-- p. 43 -->
 <!-- entete-page: PLR 2018 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
-#### Aides budgétaires globales (ABG)
-
 <!-- tableau id=p043-t132 pages=43 -->
-Aides budgétaires globales (ABG)
+- **Titre** : Aides budgétaires globales (ABG)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1397,10 +1305,8 @@ A noter qu’un retrait d’engagement de 20 M€ a été réalisé suite à la 
 
 ### 2 - COOPÉRATION TECHNIQUE ET INGÉNIERIE
 
-#### Fonds d’étude et d’aide au secteur privé (FASEP)
-
 <!-- tableau id=p043-t358 pages=43 -->
-Fonds d’étude et d’aide au secteur privé (FASEP)
+- **Titre** : Fonds d’étude et d’aide au secteur privé (FASEP)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1414,10 +1320,8 @@ Les CP d’une année ne sont que marginalement liés aux AE de l’année en co
 
 Les montants inscrits en exécution en AE intègrent des retraits d’engagements réalisés en cours d’année à hauteur de 1,75 M€.
 
-#### Dotation « Expertise France »
-
 <!-- tableau id=p043-t677 pages=43 -->
-Dotation « Expertise France »
+- **Titre** : Dotation « Expertise France »
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1432,10 +1336,8 @@ L’Agence française d’expertise technique internationale, dite « Expertise 
 
 S’agissant de la dotation à Expertise France au titre de l’année 2018, les crédits exécutés correspondent à la prévision avec la subvention initiale de 3,85 M€ et la subvention de transformation 2018 de 0,4 M€ qui correspond à la part de la DG Trésor prévue par le Contrat d’objectifs et de moyens (COM) de l’établissement, d’un montant global d’1 M€ à ré-partir entre trois ministères.
 
-#### Programme de renforcement des capacités commerciales (PRCC)
-
 <!-- tableau id=p044-t252 pages=44 -->
-Programme de renforcement des capacités commerciales (PRCC)
+- **Titre** : Programme de renforcement des capacités commerciales (PRCC)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1447,10 +1349,8 @@ La France s’est engagée à soutenir le renforcement des capacités commercial
 
 En 2018, deux versements de 1,5 M€ et 1,26 M€ ont été effectués au titre des PRCC 3 et PRCC 4. Ce report des cré-dits de paiement s’explique par des temps de décaissements plus longs qu’anticipé sur certains projets PRCC. Le solde de la prévision LFI à savoir 1,74 M€ a été financé via la part de la taxe sur les transactions financières affectées à l’AFD.
 
-### ACTION N° 03 Traitement de la dette des pays pauvres
-
 <!-- tableau id=p044-t532 pages=44 -->
-ACTION N° 03 Traitement de la dette des pays pauvres
+- **Titre** : ACTION N° 03 Traitement de la dette des pays pauvres
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1460,10 +1360,8 @@ ACTION N° 03 Traitement de la dette des pays pauvres
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p044-t688 pages=44 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1477,10 +1375,8 @@ DÉPENSES D’INTERVENTION
 
 ### COMPENSATION DES ANNULATIONS DE LA DETTE BILATÉRALE
 
-#### Indemnisation de l’Agence française de développement (AFD) au titre du traitement de la dette (notamment Dakar I et II) et indemnisation Club de Paris
-
 <!-- tableau id=p045-t193 pages=45 -->
-Indemnisation de l’Agence française de développement (AFD) au titre du traitement de la dette (notamment Dakar I et II) et indemnisation Club de Paris
+- **Titre** : Indemnisation de l’Agence française de développement (AFD) au titre du traitement de la dette (notamment Dakar I et II) et indemnisation Club de Paris
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1492,10 +1388,8 @@ Les accords de Dakar I et II, ainsi que ceux de la Conférence de Paris, prévoi
 
 -6,27 M€ au titre de l’accord Dakar I. Les pays bénéficiaires sont le Bénin, le Burundi, la République Centrafri - caine, les Comores, Djibouti, la Guinée, Madagascar, le Mali, la Mauritanie, le Niger, le Sénégal et le Tchad ; - 23,09 M€ au titre de l’accord Dakar II. Les pays bénéficiaires sont le Bénin, le Burkina-Faso, la République Centrafricaine, les Comores, la Côte d’Ivoire, la Guinée Équatoriale, le Mali, le Niger, le Sénégal, le Tchad et le Togo ; - 0,001 M€ au titre de la Conférence de Paris (Haïti uniquement). Il inclut par ailleurs l’indemnisation de l’AFD au titre des annulations de dettes multilatérales intervenues en Club de Paris (pays pauvres très endettés - PPTE) concerne en 2018 la Mauritanie à hauteur de 0,17 M€ en CP au titre de l’ac-cord bilatéral du 26 mai 2003. Le montant total de ces traitements de dette s’établit donc à 29,54 M€ en CP uniquement.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p045-t555 pages=45 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1504,10 +1398,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### COMPENSATION DES ANNULATIONS DE LA DETTE MULTILATÉRALE
 
-#### Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers l’Association in-ternationale de développement
-
 <!-- tableau id=p045-t693 pages=45 -->
-Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers l’Association in-ternationale de développement
+- **Titre** : Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers l’Association in-ternationale de développement
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1522,10 +1414,8 @@ Compensation des annulations de la dette multilatérale des pays pauvres très e
 
 Pour mémoire, afin d’avoir une meilleure visibilité de sa capacité d’engagement, l’AID a demandé à ses bailleurs de s’engager sur une période glissante sur les montants correspondant à cette compensation d’annulation de dette. Ainsi, à ce jour, le montant total d’AE engagées sur cette ligne depuis 2007 s’élève à 1 196,2 M€ (ce montant est actualisé tous les trois ans au moment de la reconstitution de l’AID), le dernier engagement a eu lieu en 2017 à hauteur de 292,51 M€ pour couvrir les engagements de la France vis-à-vis de l’AID au titre de l’Initiative d’allègement de la dette multilatérale (IADM) jusqu’en 2028 (période glissante de dix ans, en lien avec la dix-huitième reconstitution de l’AID). Le montant de CP pour l’année 2018 s’est élevé à 48,91 M€ et correspond au douzième versement de la France.
 
-#### Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds afri-cain de développement
-
 <!-- tableau id=p046-t239 pages=46 -->
-Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds afri-cain de développement
+- **Titre** : Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds afri-cain de développement
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1647,7 +1537,7 @@ En 2018, le gouvernement a pris l'engagement de consacrer d’ici à 2022, 500 M
 ### INDICATEUR 1.1 Lutter contre la pauvreté et réduire les inégalités
 
 <!-- tableau id=p052-t308 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1720,7 +1610,7 @@ L’AFD fait également partie d’un projet, octroyé en 2018, sur la budgétis
 ### INDICATEUR 2.1 Promouvoir l'Agenda du développement durable
 
 <!-- tableau id=p054-t386 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1769,7 +1659,7 @@ Depuis 2017, le financement de la contribution française au Fonds mondial de lu
 ### INDICATEUR 3.1 Renforcer les partenariats
 
 <!-- tableau id=p056-t245 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1795,7 +1685,7 @@ Evolution du périmètre : les organisations de la société civile sont défini
 ### INDICATEUR 3.2 mission Concentration des subventions
 
 <!-- tableau id=p056-t649 pages=56 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1838,10 +1728,8 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux di
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1862,10 +1750,8 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux di
 | Total des AE consommées |  | 163 765 233 | 7 491 230 | 1 630 027 572 | 2 101 | 1 801 286 136 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t539 pages=58 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1891,10 +1777,8 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux di
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,10 +1796,8 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux di
 | Total des AE consommées |  | 177 265 501 | 27 814 621 | 1 323 975 935 |  | 1 529 056 057 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t496 pages=59 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1936,10 +1818,8 @@ La part des subventions dans les États étrangers consacrée par l’AFD aux di
 <!-- p. 60 -->
 <!-- entete-page: 60 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p060-t237 pages=60 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1965,10 +1845,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p060-t643 pages=60 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1982,10 +1860,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p061-t274 pages=61 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1994,30 +1870,24 @@ DÉCRETS DE VIREMENT
 | Total |  | 277 808 |  | 277 808 | 3 300 000 |  | 3 300 000 |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p061-t406 pages=61 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/03/2018 |  | 686 567 |  | 735 347 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p061-t514 pages=61 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2018 |  | 1 389 650 |  | 2 414 781 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p061-t622 pages=61 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2032,20 +1902,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 62 -->
 <!-- entete-page: 62 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p062-t138 pages=62 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 | 6 602 180 |  | 6 602 180 |  |  | 36 778 954 |  | 33 316 605 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p062-t246 pages=62 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2057,10 +1923,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p063-t224 pages=63 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2083,10 +1947,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p063-t552 pages=63 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2132,10 +1994,8 @@ Quatre fonds de concours ont été abondés en AE & CP sur le programme 209 :
 
 - N°1-2-00008 : contributions de tiers au profit de l’aide d’urgence aux victimes de catastrophes naturelles et de conflits à l’étranger : 221 948 € (dont 221 360 € de reports) - N°1-2-00263 : contributions des collectivités territoriales au profit de l’aide d’urgence aux victimes de catastrophes naturelles et de crises humanitaires à l’étranger : 493 987 € (dont 393 987 € de reports) - N°1-2-00543 : Investissement d'avenir : transition numérique de l'État et modernisation de l'action publique : 83 110 € - N°1-2-00391 : contribution de tiers métropolitains à l’action extérieure des collectivités locales : 71 220 € en AE et 120 000 € en CP, l’intégralité de ces crédits étant issu de reports de l’année 2017.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p064-t618 pages=64 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2161,10 +2021,9 @@ Une partie de la réserve de précaution a fait l‘objet d’un dégel en fin d
 
 L’ensemble des crédits de titre 2 mis en réserve (0,7 M€ de crédits hors CAS Pensions et 0,1 M€ de crédits CAS Pensions) ont été dégelés en fin de gestion pour assurer les opérations de paye.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p065-t272 pages=65 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p065-t272 pages=65 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2017 1 | Réalisation 2017 2 | LFI + LFR 2018 3 | Transferts de gestion 2018 4 | Réalisation 2018 5 | Écart à LFI + LFR 2018 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2175,7 +2034,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 | Total |  | 1 708 | 1 595 |  | 1 586 | -9 |
 <!-- /tableau -->
 
-<!-- tableau id=p065-t409 pages=65 unite="(en ETPT)" -->
+<!-- tableau id=p065-t409 pages=65 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2018 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2017 sur 2018 (9) | dont impact du schéma d’emplois 2018 sur 2018 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale |  |  | \+6 | -16 | -3 | -13 |
@@ -2214,10 +2075,9 @@ Par catégorie LOLF, l’exécution 2018 s’établit comme suit :
 
 La consommation du programme 209 s’établit au total à 1 586 ETPT pour un plafond de 1 595 ETPT en LFI (soit 99,4 % du plafond voté en LFI).
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p066-t413 pages=66 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p066-t413 pages=66 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2273,10 +2133,8 @@ AMB/Ambassadeur de France, MP/ministre plénipotentiaire, EF/emploi fonctionnel,
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p068-t176 pages=68 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2018 |
 | --- | --- | --- | --- |
@@ -2291,10 +2149,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 Il n’est pas possible de répartir de façon prévisionnelle les personnels relevant de la catégorie G3 « CDD et volontaires internationaux » et ceux de la catégorie G4 « militaires » entre administration centrale et services à l’étranger. Ils sont donc inscrits par défaut dans la rubrique « Autres » en LFI.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p068-t395 pages=68 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -2313,10 +2169,8 @@ La Direction générale de l’Administration accueille la majorité des apprent
 <!-- p. 69 -->
 <!-- entete-page: PLR 2018 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 69 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p069-t138 pages=69 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2017 | Prévision LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -2341,10 +2195,9 @@ Les montants de la catégorie 23 "prestations sociales et allocations diverses" 
 
 Cette catégorie intègre notamment le versement de l'allocation de retour à l'emploi versée à 259 contractuels pour un montant de 2,5 M€ sur le programme 185.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p069-t463 pages=69 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p069-t463 pages=69 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -2406,10 +2259,8 @@ La ligne « Autres variations des dépenses de personnel » regroupe les autres 
 
 - la dépense supplémentaire de 0,8 M€ sur le programme 209 liée à la mise en place d'une indemnité compensant la hausse de la CSG mise en œuvre au 1er janvier 2018 (impact de 6 M€ sur le périmètre ministériel).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p070-t672 pages=70 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2435,10 +2286,8 @@ Pour la catégorie d'emploi G4 des militaires, outre les effets de change et de 
 
 Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS pensions), il convient de préciser que les régimes sur lesquels reposent les charges patronales hors CAS évoluent sensiblement selon les législations et organismes locaux. Les coûts d'entrée sont en augmentation en raison du recrutement d'agents de droit local sur des postes davantage qualifiés et à la transformation de postes de G2 en postes G5.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p071-t532 pages=71 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2456,10 +2305,9 @@ En 2018, l’enveloppe de 2,4 M€ dédiée aux mesures catégorielles a fait l�
 <!-- p. 72 -->
 <!-- entete-page: 72 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p072-t165 pages=72 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p072-t165 pages=72 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2472,10 +2320,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 73 -->
 <!-- entete-page: PLR 2018 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 73 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p073-t161 pages=73 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -2486,7 +2332,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p073-t403 pages=73 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2519,10 +2365,8 @@ Le solde des engagements ouverts non couverts par des paiements au 31 décembre 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 02 Coopération bilatérale
-
 <!-- tableau id=p075-t220 pages=75 -->
-ACTION N° 02 Coopération bilatérale
+- **Titre** : ACTION N° 02 Coopération bilatérale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2531,7 +2375,7 @@ ACTION N° 02 Coopération bilatérale
 <!-- /tableau -->
 
 <!-- tableau id=p075-t333 pages=75 -->
-Les corrections d’imputation budgétaire sont présentées synthétiquement dans le tableau suivant :
+- **Titre** : Les corrections d’imputation budgétaire sont présentées synthétiquement dans le tableau suivant :
 
 | ACTION 2 | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2541,10 +2385,8 @@ Les corrections d’imputation budgétaire sont présentées synthétiquement da
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p075-t478 pages=75 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2553,10 +2395,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement de l’action n° 2 concernent essentiellement de l’appui logistique aux projets de coopération. La rémunération de l'AFD, qui relève d'une dépense d'intervention et avait été comptabilisée par erreur dans le projet annuel de performances présenté pour le PLF 2018 dans cette catégorie de dépenses, a été retranchée du montant total des dépenses de fonctionnement (les explications relatives à ce dispositif sont données dans la partie «Dépenses d’intervention » de l’action 2).
 
-### Appui logistique aux projets de coopération (seules dépenses de fonctionnement après retraitement)
-
 <!-- tableau id=p075-t663 pages=75 -->
-Appui logistique aux projets de coopération (seules dépenses de fonctionnement après retraitement)
+- **Titre** : Appui logistique aux projets de coopération (seules dépenses de fonctionnement après retraitement)
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2577,10 +2417,8 @@ A titre d’exemple, le SCAC de l’ambassade de France à Pékin a mobilisé un
 
 - Deux importantes manifestations en matière de coopération juridique ont été organisées en mai et octobre 2018 : les 3es et les 4es Rencontres Franco-Chinoises du Droit et de la Justice (RFCDJ). Les dépenses d'interprétariat, de communication et de documentation, ainsi que celles ayant trait aux déplacements des délégations française et chinoise, ont été prises en charge sur les crédits d'appui logistique.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t419 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2591,7 +2429,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p076-t555 pages=76 -->
-Les corrections d’imputation budgétaire sont présentées synthétiquement dans le tableau suivant :
+- **Titre** : Les corrections d’imputation budgétaire sont présentées synthétiquement dans le tableau suivant :
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation corrigée | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation corrigée |
 | --- | --- | --- | --- | --- |
@@ -2612,10 +2450,8 @@ Par ailleurs, la frontière est parfois poreuse entre les crédits de certaines 
 
 #### TRANSFERT AUX MENAGES
 
-### Bourses
-
 <!-- tableau id=p077-t179 pages=77 -->
-Bourses
+- **Titre** : Bourses
 
 |  | LFI 2018 | Consommation 2018 (données Chorus) | Consommation 2018 (corrigée) |
 | --- | --- | --- | --- |
@@ -2633,10 +2469,8 @@ Ces crédits sont versés à l’opérateur de mobilité Campus France pour la m
 
 Le nombre de bénéficiaires en 2018 est de 905 (dont 783 bourses de stage et 122 bourses d'études) et la durée moyenne d’une bourse de 2,45 mois (2 mois pour les bourses de stage, 5,2 mois pour les bourses d'études).
 
-### Échanges d'expertise
-
 <!-- tableau id=p077-t427 pages=77 -->
-Échanges d'expertise
+- **Titre** : Échanges d'expertise
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2654,10 +2488,8 @@ Ces coûts moyens doivent toutefois être considérés avec précaution compte t
 
 #### TRANSFERT AUX ENTREPRISES
 
-### Agence française d’expertise technique internationale – Expertise France
-
 <!-- tableau id=p077-t694 pages=77 -->
-Agence française d’expertise technique internationale – Expertise France
+- **Titre** : Agence française d’expertise technique internationale – Expertise France
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2682,10 +2514,8 @@ La stratégie engagée en 2014 visant une montée en puissance (volume des contr
 
 Pour autant, comme d’autres opérateurs européens mettant en œuvre des projets sur financement multilatéral, EF peine à trouver un équilibre financier, du fait notamment du niveau de rémunération des contrats communautaires passés avec les opérateurs en gestion déléguée (de l’ordre de 7 % alors que le taux d’équilibre pour EF est supérieur à 13 %). Malgré un soutien renforcé du MEAE qui a permis de maintenir la subvention d’équilibre de l’opérateur à 2 M€ (contre 1 M€ selon le COM) et de réabonder le fonds de cofinancement à hauteur de 1 M€,  le résultat d’Expertise France est en deçà de la trajectoire du COM avec un déficit après subvention de -2,5 M€ qui porte les réserves de l’établissement à 5 M€ au 31 décembre 2018. Le modèle économique de l’opérateur sera révisé dans le cadre de l’élaboration d’un nouveau COM portant sur la période 2020-2022, dans le contexte du  rapprochement en cours d'EF avec le groupe AFD.
 
-### Canal France International
-
 <!-- tableau id=p078-t697 pages=78 -->
-Canal France International
+- **Titre** : Canal France International
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2731,10 +2561,8 @@ CFI a également accompagné des médias indépendants de sept pays d'Asie du Su
 <!-- p. 80 -->
 <!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### Rémunération de l’AFD
-
 <!-- tableau id=p080-t140 pages=80 -->
-Rémunération de l’AFD
+- **Titre** : Rémunération de l’AFD
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2752,10 +2580,8 @@ Ce montant correspond :
 
 #### TRANSFERT AUX COLLECTIVITES TERRITORIALES
 
-### Coopération décentralisée
-
 <!-- tableau id=p080-t444 pages=80 -->
-Coopération décentralisée
+- **Titre** : Coopération décentralisée
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2769,10 +2595,8 @@ Les AAP permettent d’orienter les priorités sectorielles des projets présent
 
 La totalité des crédits consommés au titre de la coopération décentralisée s’élève à 8,2 M€ en AE et 8,4 M€ en CP. Sur ces crédits, 6,7 M€ ont été délégués dans les préfectures, 0,408 M€ ont transité par les postes diplomatiques, 1,2 M€ ont été alloués à des associations de collectivités territoriales et/ou d'associations de services aux collectivités territoriales.
 
-#### Crédits délégués aux préfectures:
-
 <!-- tableau id=p080-t683 pages=80-81 -->
-Crédits délégués aux préfectures:
+- **Titre** : Crédits délégués aux préfectures:
 
 | Région | Montant en euro |
 | --- | --- |
@@ -2811,10 +2635,8 @@ La Communauté d’agglomération de La Rochelle et la ville de Campeche/Gestion
 
 #### TRANSFERT AUX AUTRES COLLECTIVITES
 
-### Dotations pour opération aux établissements à autonomie financière
-
 <!-- tableau id=p081-t580 pages=81 -->
-Dotations pour opération aux établissements à autonomie financière
+- **Titre** : Dotations pour opération aux établissements à autonomie financière
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2843,10 +2665,8 @@ Cette enveloppe a eu pour objet, en 2018, le financement de plusieurs projets d�
 
 4) Le financement du projet « Création d’un espace de santé sexuelle et reproductive à destination des populations vulnérables de la wilaya d’Annaba », porté par l’Association AnisS (Annaba).
 
-### Autres crédits d’intervention des directions et des postes
-
 <!-- tableau id=p082-t343 pages=82 -->
-Autres crédits d’intervention des directions et des postes
+- **Titre** : Autres crédits d’intervention des directions et des postes
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2877,10 +2697,8 @@ A titre d'exemple, le SCAC d'Addis Abeba en Éthiopie a financé en 2018 plusieu
 
 Autre exemple, en Algérie, le dispositif PROFAS C+, co-financé à parité par la France et l’Algérie, a notamment permis de financer un projet pluriannuel d’appui à l’Agence Nationale des Greffes associant l’Agence de la biomédecine, l’Agence Nationale des Greffes algérienne et le ministère de la Santé algérien. Ce projet, qui a débuté en 2016 et s’est achevé en 2018, a permis notamment de contribuer à la refonte de la loi sanitaire, à la mise en place du registre national des refus,  des comités des donneurs vivants, et des conditions d’autorisation des établissements de santé pour les prélèvements et les greffes et à la participation de 14 établissement à 244 greffes rénales, 352 greffes de la cornée, 3 greffes du foie. C’est un projet fédérateur et innovant, qui touche à l’organisation sanitaire, qui a mobilisé des échanges institutionnels et d’expertise bien au-delà du financement du projet. En centrale, les « autres crédits d'intervention d'intervention » permettent de soutenir, en mobilisant une large palette d'enveloppes de subventions, des initiatives diversifiées au service des priorités de la politique française de développement. A titre d'exemple la Direction du Développement durable a ainsi soutenu en 2018 pour un montant de 15.000 € le comité français de l'UICN afin d'assurer le lancement et l'animation d’un réseau d’experts francophones pour la liste verte des aires protégées de l’UICN. La Liste verte des aires protégées et conservées de l’UICN est un nouveau standard qui vise à encourager des aires protégées équitables, efficacement gérées et intégrant le genre, et contribuant au développement durable des sociétés et des territoires notamment dans un contexte de changement climatique. Lancée officiellement en 2014 à l’occasion du Congrès mondial des parcs, elle est appelée à devenir une référence mondiale pour l’ensemble de la communauté de la conservation de la nature. Aujourd’hui, plus de vingt pays sont engagés à des degrés divers dans cette initiative, parmi lesquels huit sont francophones (Algérie, Bénin, Côte d’Ivoire, France, Liban, Maroc, Suisse, Tunisie). Dans le domaine de la lutte contre la mortalité maternelle, néonatale et infantile, la Direction du Développement durable a également versé, conformément à la priorité affichée par le président de la République de lutter contre les fragilités et les vulnérabilités dans la zone du Sahel, une subvention pour montant de 10 M€ au fonds français Muskoka, qui œuvre au renforcement des systèmes de santé de 10 pays francophones d'Afrique de l'Ouest et du centrale.
 
-### Dons projets (AFD, ONG, FSP et FSPI)
-
 <!-- tableau id=p083-t494 pages=83 -->
-Dons projets (AFD, ONG, FSP et FSPI)
+- **Titre** : Dons projets (AFD, ONG, FSP et FSPI)
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2932,10 +2750,8 @@ Les FSPI sont un outil de financement qui complète efficacement la palette des 
 
 L'ensemble de ces projets ont été mis en œuvre pour l'essentiel dans des pays du continent africain et en Haïti, qui constituent la géographie prioritaire de l'action publique française en faveur du développement.
 
-#### Les 5 premiers pays bénéficiaires du FSPI totalisent 2,76 M€ des crédits de paiement :
-
 <!-- tableau id=p085-t730 pages=85 -->
-Les 5 premiers pays bénéficiaires du FSPI totalisent 2,76 M€ des crédits de paiement :
+- **Titre** : Les 5 premiers pays bénéficiaires du FSPI totalisent 2,76 M€ des crédits de paiement :
 
 |  |  |
 | --- | --- |
@@ -2971,10 +2787,8 @@ Sans impact de la clôture de ces EJ et des erreurs d'imputation, le montant con
 
 TCHAD 671 584 € BURKINA FASO 473 632 € BENIN 393 653 € GHANA 388 824 € MALI 365 307 €
 
-### Contrats de désendettement et de développement (C2D)
-
 <!-- tableau id=p086-t645 pages=86 -->
-Contrats de désendettement et de développement (C2D)
+- **Titre** : Contrats de désendettement et de développement (C2D)
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -2987,10 +2801,8 @@ Les crédits budgétaires versés à l’Agence française de développement au 
 <!-- p. 87 -->
 <!-- entete-page: PLR 2018 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 87 -->
 
-#### Répartition des C2D en 2018:
-
 <!-- tableau id=p087-t145 pages=87 -->
-Répartition des C2D en 2018:
+- **Titre** : Répartition des C2D en 2018:
 
 | Pays › C2D - instructions passées | Prévision PAP 2018 › AFD | Prévision PAP 2018 › État | Réalisation 2018 › AFD | Réalisation 2018 › État |
 | --- | --- | --- | --- | --- |
@@ -3005,10 +2817,8 @@ Répartition des C2D en 2018:
 | Total des parts AFD + État | 371,69 |  | 313,84 |  |
 <!-- /tableau -->
 
-### Aide budgétaire post-conflit et sortie de crise
-
 <!-- tableau id=p087-t362 pages=87 -->
-Aide budgétaire post-conflit et sortie de crise
+- **Titre** : Aide budgétaire post-conflit et sortie de crise
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -3020,10 +2830,8 @@ La programmation des aides budgétaires 2018 a été réalisée en fonction des 
 
 Après redéploiements, cette brique comprend un seul versement de 8 M€  au titre de l'appui à l'Autorité Palestinienne.
 
-### Fonds d’urgence humanitaire
-
 <!-- tableau id=p087-t559 pages=87 -->
-Fonds d’urgence humanitaire
+- **Titre** : Fonds d’urgence humanitaire
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -3041,7 +2849,7 @@ Le Fonds d’urgence humanitaire finance en 2018 des actions dans le domaine de 
 <!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p088-t152 pages=88 -->
-Le montant total des dépenses prévues par le CDCS (crédits Syrie inclus) s’est élevé en 2018 à 86,6 M€ réparties comme suit :
+- **Titre** : Le montant total des dépenses prévues par le CDCS (crédits Syrie inclus) s’est élevé en 2018 à 86,6 M€ réparties comme suit :
 
 |  |  |
 | --- | --- |
@@ -3157,10 +2965,8 @@ Conformément à la revue stratégique Sahel, la stabilisation a pour objectif d
 
 La mission a poursuivi son soutien aux ONG travaillant au Bangladesh en faveur des réfugiés Rohingyas, principalement à Cox Bazar où sévit aujourd’hui l'une des crises les plus complexes à laquelle est confrontée la communauté internationale. Ce soutien s’est notamment exprimé par le financement de quatre ONG dans le cadre d’actions favorisant l’accès à des services en eau et assainissement, à l’électricité et aux soins médicaux primaires et chirurgicaux pour les populations accueillies dans les camps.
 
-### Aide alimentaire
-
 <!-- tableau id=p090-t505 pages=90 -->
-Aide alimentaire
+- **Titre** : Aide alimentaire
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -3181,10 +2987,8 @@ Enfin, le soutien à un programme gouvernemental d'appui aux cantines scolaires 
 
 Du point de vue des organisations récipiendaires de l’aide française, le premier opérateur partenaire reste le Programme alimentaire mondial (PAM) avec 17,4 M€. Viennent ensuite les autres organisations internationales à hauteur de 24,22 % (Comité international de la Croix Rouge : 2,8 M€, UNRWA : 2,35 M€, FAO : 2,6 M€ et UNICEF : 0,4 M€), puis les ONG à hauteur de 21,75 % (7,3 M€) et la coopération bilatérale avec Haïti, 2,09 % (0,7 M€).
 
-### Volontariat
-
 <!-- tableau id=p091-t357 pages=91 -->
-Volontariat
+- **Titre** : Volontariat
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -3245,10 +3049,8 @@ Ce nouveau cadre conforte entre autres le rôle des Espaces volontariats, au nom
 
 Par ailleurs, le MEAE aide l'Agence du service civique, opérateur du ministère en charge de la Jeunesse, à promouvoir et développer les missions de service civique à l’étranger. Le rôle concret du ministère est cependant limité à l’instruction des demandes de missions, en collaboration avec France Volontaires, ainsi qu’à la communication des informations sécuritaires adéquates. En 2017, 1 549 missions ont été pourvues dans 101 pays, sur un total de 91 737 pourvues au total. Le service civique à l’international représente donc encore seulement 2,5 % des missions de service civique.
 
-### Fonds Pacifique
-
 <!-- tableau id=p092-t610 pages=92 -->
-Fonds Pacifique
+- **Titre** : Fonds Pacifique
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -3279,10 +3081,8 @@ Plus de la moitié des projets ont répondu aux trois priorités fixées pour 20
 
 - Projets concernant la sécurité sanitaire (lutte contre les maladies endémiques, non transmissibles ou dues à des vecteurs infectieux) ou la sécurité alimentaire (gestion des ressources halieutiques,..) : 10 projets subventionnés relèvent de cette priorité, avec un total de 302 000 € de subventions.
 
-### Réserves parlementaires
-
 <!-- tableau id=p093-t362 pages=93 -->
-Réserves parlementaires
+- **Titre** : Réserves parlementaires
 
 |  | LFI 2018 | Consommation 2018 |
 | --- | --- | --- |
@@ -3292,20 +3092,16 @@ Réserves parlementaires
 
 Un montant de 54 359 € qui avait été obtenu en report de crédits a été utilisé dans le cadre du dispositif des réserves parlementaires.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p093-t488 pages=93 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Prêts et avances |  | 2 101 |  | 2 101 |
 <!-- /tableau -->
 
-### ACTION N° 05 Coopération multilatérale
-
 <!-- tableau id=p093-t627 pages=93 -->
-ACTION N° 05 Coopération multilatérale
+- **Titre** : ACTION N° 05 Coopération multilatérale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3320,20 +3116,16 @@ Le montant de la dotation des crédits consacrés aux fonds multilatéraux a ét
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p094-t182 pages=94 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 350 000 | 339 592 | 6 063 261 | 6 122 579 |
 <!-- /tableau -->
 
-### Loyer de la Maison de la Francophonie
-
 <!-- tableau id=p094-t280 pages=94 -->
-Loyer de la Maison de la Francophonie
+- **Titre** : Loyer de la Maison de la Francophonie
 
 |  | LFI 2018 | Consommation 2018 |
 | --- | --- | --- |
@@ -3345,10 +3137,8 @@ Les dépenses consacrées à la Maison de la Francophonie en 2018 se sont élev�
 
 La mise à disposition de la Maison de la Francophonie a fait l'objet d'une convention signée entre l’État et l'Organisation internationale de la Francophonie (OIF) qui arrivera à échéance le 31 mars 2020. Un nouveau contrat de location devra être signé pour une nouvelle période de 10 ans (Art 2.2 du bail) à compter de l'année prochaine.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p094-t460 pages=94 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3358,10 +3148,8 @@ DÉPENSES D’INTERVENTION
 
 TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
-### Contributions volontaires aux Nations Unies
-
 <!-- tableau id=p094-t607 pages=94 -->
-Contributions volontaires aux Nations Unies
+- **Titre** : Contributions volontaires aux Nations Unies
 
 |  | LFI 2018 | Consommation 2018 |
 | --- | --- | --- |
@@ -3381,7 +3169,7 @@ S'agissant de nos contributions au titre des engagements présidentiels, pour r�
 S'agissant des contributions de base au fonctionnement d'organisations humanitaires et de développement,elles ont été maintenues  pour l’essentiel à leur niveau de de 2017 (UNICEF, UNRWA, BCAH, OMS, ONUSIDA…). Il convient de noter par ailleurs, des appuis limités à des fonds fiduciaires sur des sujets sensibles et en soutien à des initiatives phares (ONU abus sexuels, UNESCO, etc.). Nous avons également soutenu l'initiative lancée par le Président de la république à l'Assemblée générale des Nations unies en 2017, en faveur d'un Pacte Mondial pour l'Environnement.
 
 <!-- tableau id=p095-t290 pages=95 -->
-Ci-dessous la liste exhaustive des contributions classées par agences :
+- **Titre** : Ci-dessous la liste exhaustive des contributions classées par agences :
 
 | Agences | Montant en € en AE = CP | % | dont engagements présidentiels |
 | --- | --- | --- | --- |
@@ -3409,10 +3197,8 @@ Ci-dessous la liste exhaustive des contributions classées par agences :
 | Total | 79 176 619 | 100 % | 32 916 294 |
 <!-- /tableau -->
 
-### Autres contributions volontaires
-
 <!-- tableau id=p095-t629 pages=95 -->
-Autres contributions volontaires
+- **Titre** : Autres contributions volontaires
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -3445,10 +3231,8 @@ Par ailleurs, des dépenses multilatérales relatives au climat ont également �
 
 - 0,5 M€ pour le Programme des Nations unies pour l'environnement - 1 M€ en faveur de la CNUCC - Convention-cadre des Nations unies sur les changements climatiques.
 
-### Contributions à la Francophonie
-
 <!-- tableau id=p096-t544 pages=96 -->
-Contributions à la Francophonie
+- **Titre** : Contributions à la Francophonie
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -3493,10 +3277,8 @@ Le ministère a également poursuivi son appui à l’Association Internationale
 
 Une subvention de 10 000 €  a également été versée à la Fédération internationale des professeurs de français (FIPF) par la DGM, expliquant ainsi une exécution des crédits d'un montant de 45 057 535 € en AE=CP.
 
-### Jeunes experts associés et fonds fiduciaires
-
 <!-- tableau id=p097-t654 pages=97 -->
-Jeunes experts associés et fonds fiduciaires
+- **Titre** : Jeunes experts associés et fonds fiduciaires
 
 |  | LFI 2018 | Consommation 2018 (corrigée) |
 | --- | --- | --- |
@@ -3526,10 +3308,8 @@ La contribution aux fonds fiduciaires de développement permet par ailleurs de p
 <!-- p. 99 -->
 <!-- entete-page: PLR 2018 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 99 -->
 
-### ACTION N° 07 Coopération communautaire
-
 <!-- tableau id=p099-t162 pages=99 -->
-ACTION N° 07 Coopération communautaire
+- **Titre** : ACTION N° 07 Coopération communautaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3539,10 +3319,8 @@ ACTION N° 07 Coopération communautaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p099-t318 pages=99 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3623,10 +3401,8 @@ Par ailleurs, les modalités de financement et mécanismes de mise en œuvre du 
 
 - L'attribution de ressources additionnelles en cas de diminution brutale des recettes d’exportation des pays ACP, dans le cadre du mécanisme d’absorption des chocs.
 
-### ACTION N° 08 Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
-
 <!-- tableau id=p101-t470 pages=101 -->
-ACTION N° 08 Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
+- **Titre** : ACTION N° 08 Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3634,20 +3410,16 @@ ACTION N° 08 Dépenses de personnels concourant au programme "Solidarité à l'
 | Crédits de paiement | 164 313 981 | 0 | 164 313 981 | 163 589 609 | 738 935 | 164 328 544 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p101-t581 pages=101 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 4 831 |  | 4 831 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p101-t690 pages=101 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3657,10 +3429,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 102 -->
 <!-- entete-page: 102 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ACTION N° 09 Actions de co-développement
-
 <!-- tableau id=p102-t162 pages=102 -->
-ACTION N° 09 Actions de co-développement
+- **Titre** : ACTION N° 09 Actions de co-développement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3670,20 +3440,16 @@ ACTION N° 09 Actions de co-développement
 
 Aucune dépense n'a été effectuée sur cette ligne ; il s'agit d'erreurs d'imputation qui ont été retraitées.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p102-t299 pages=102 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 645 |  | 645 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p102-t395 pages=102 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

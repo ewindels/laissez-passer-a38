@@ -35,7 +35,6 @@ errata: []
 Version du 02/10/2008 à 12:35:33
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -344,7 +343,7 @@ La dotation de l’État qui est versée au Sénat au titre de sa mission instit
 <!-- entete-page: PLF 2009 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 <!-- tableau id=p025-t139 pages=25 -->
-Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
+- **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
 
 |  | Exécuté 2007 | Budget 2008 | Budget 2009 | Variation 2009 / 2008 › en valeur absolue | Variation 2009 / 2008 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -459,7 +458,7 @@ Pour 2009, la dotation annuelle de la société a été arrêtée à la somme de
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p030-t165 pages=30 -->
-Le tableau suivant récapitule les crédits demandés pour 2009 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2009 par l'Assemblée nationale et le Sénat :
 
 |  | Réalisation 2007 | Dotation 2008 | Dotation 2009 | Variation 2009 / 2008 › en valeur absolue | Variation 2009 / 2008 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -514,10 +513,8 @@ Les crédits exceptionnels portent sur :
 
 1) les travaux, annoncés dès 2008, de restructuration des 4ème et 5ème niveaux pour 3 M€. Le projet architectural et technique a été établi par l’architecte en chef des monuments historiques, en charge du Palais-Royal, Monsieur Alain-Charles Perrot. 2) La rénovation pour 2,25 M€ des locaux, escalier et entrée du 8, rue de Montpensier, propriété du Conseil constitutionnel depuis 1975, restitués à l’Institution par Madame la Ministre de la Culture à compter de la rentrée 2008. 3) La prise en compte pour 180 000 € des commémorations du cinquantenaire de l’Institution dont un colloque « Archives du Conseil constitutionnel », un colloque « 50 ans de jurisprudence », une journée Timbre du premier jour et diverses réunions officielles en 2009.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2009 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p034-t526 pages=34 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2009 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2009 ENTRE LES CINQ ACTIONS
 
 |  | Action | Prévision 2009 |
 | --- | --- | --- |
@@ -539,10 +536,8 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2009 ENTRE LES CINQ ACTIONS
 <!-- p. 38 -->
 <!-- entete-page: 38 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2009 -->
 
-### Prévisions budgétaires pour l’année 2009
-
 <!-- tableau id=p038-t144 pages=38 -->
-Prévisions budgétaires pour l’année 2009
+- **Titre** : Prévisions budgétaires pour l’année 2009
 
 |  | Prévisions |
 | --- | --- |

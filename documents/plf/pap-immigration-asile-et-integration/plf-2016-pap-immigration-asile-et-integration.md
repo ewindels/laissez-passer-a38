@@ -137,7 +137,7 @@ C’est l’un des objectifs de la loi de réforme du droit d’asile n°2015-92
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p009-t240 pages=9 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2015 au format du PLF 2016 | LPFP 2016 au format du PLF 2016 | PLF 2016 | LPFP 2017 au format du PLF 2016 |
 | --- | --- | --- | --- | --- |
@@ -171,7 +171,7 @@ pour pouvoir s’insérer dans les meilleures conditions en France. Simultanéme
 ### Indicateur P303.2.1 : Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p010-t510 pages=10 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -186,7 +186,7 @@ pour pouvoir s’insérer dans les meilleures conditions en France. Simultanéme
 ### Indicateur P104.1.1 : Efficience de la formation linguistique
 
 <!-- tableau id=p010-t686 pages=10 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -269,7 +269,9 @@ Comme le montre l’histogramme ci-dessus, les actions 01 « Circulation des ét
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p015-t297 pages=15 unite="(en milliers d’euros)" -->
+<!-- tableau id=p015-t297 pages=15 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P303 – Immigration et asile | 668 222 | 0 | \+39 453 | 707 675 | \+5,9 % |
@@ -286,7 +288,9 @@ Comme le montre l’histogramme ci-dessus, les actions 01 « Circulation des ét
 | Total de la Mission | 760 518 | 0 | \+56 862 | 817 380 | \+7,5 % |
 <!-- /tableau -->
 
-<!-- tableau id=p015-t536 pages=15 unite="(en milliers d’euros)" -->
+<!-- tableau id=p015-t536 pages=15 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -56 862 |
@@ -424,7 +428,7 @@ Dans le cadre de la loi du 29 juillet 2015, qui réforme le droit de l’asile, 
 ### INDICATEUR 1.1 Part des demandeurs d'asile et autres personnes autorisées hébergées
 
 <!-- tableau id=p021-t623 pages=21 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -467,7 +471,7 @@ L’utilisation des leviers mentionnés ci-dessus devrait permettre une amélior
 ### INDICATEUR 1.2 Part des places de CADA occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- tableau id=p022-t492 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -514,7 +518,7 @@ Le ministère a signé le 3 septembre 2013, avec l'OFPRA, un contrat d’objecti
 ### INDICATEUR 2.1 Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p023-t515 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -562,7 +566,7 @@ La directive 2008/115/CE dite directive « Retour » fixe comme principe, pour l
 ### INDICATEUR 3.1 Nombre de mesures de reconduites à la frontière exécutées
 
 <!-- tableau id=p024-t724 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,10 +600,8 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t255 pages=26 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -610,10 +612,8 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 | Total | 130 362 812 | 3 000 000 | 499 900 000 | 633 262 812 | 35 543 495 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t421 pages=26 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -629,10 +629,8 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p027-t255 pages=27 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -643,10 +641,8 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 | Total | 115 925 140 | 3 479 000 | 464 438 068 | 583 842 208 | 23 251 740 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t420 pages=27 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -660,10 +656,8 @@ La prévision 2015 est actualisée à 40 %, contre 42 initialement, du fait de l
 <!-- p. 28 -->
 <!-- entete-page: 28 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p028-t237 pages=28 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -687,10 +681,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t224 pages=29 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -701,10 +693,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 633 262 812 | 633 262 812 |  | 632 678 730 | 632 678 730 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p029-t430 pages=29 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p029-t430 pages=29 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -721,20 +712,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p030-t191 pages=30 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 38 192 313 |  | 611 628 811 | 626 157 906 | 23 663 218 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p030-t345 pages=30 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -746,10 +733,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 668 222 225 | 24 247 300 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p030-t564 pages=30 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -765,10 +750,8 @@ Les AE non couvertes par des paiements au 31 décembre de l’année, 23,7 M€ 
 
 ACTION N° 01 0,1 %
 
-### Circulation des étrangers et politique des visas
-
 <!-- tableau id=p031-t222 pages=31 -->
-Circulation des étrangers et politique des visas
+- **Titre** : Circulation des étrangers et politique des visas
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -786,10 +769,8 @@ L’enjeu majeur de cette action consiste en la mise en place de dispositifs vis
 
 Les dépenses de fonctionnement de la sous-direction des visas sont transférées, à compter du 1 er janvier 2016, sur le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t544 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -809,10 +790,8 @@ Les dépenses de fonctionnement concernent l’achat et le renouvellement des st
 
 ACTION N° 02 84,2 %
 
-### Garantie de l'exercice du droit d'asile
-
 <!-- tableau id=p032-t164 pages=32 -->
-Garantie de l'exercice du droit d'asile
+- **Titre** : Garantie de l'exercice du droit d'asile
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -830,10 +809,8 @@ En 2016, l’enjeu principal porte sur la réduction du stock de demandes en cou
 
 Une prestation financière est également versée aux demandeurs d’asile : l’allocation pour demandeur d’asile (ADA), mise en place en substitution de l’allocation temporaire d’attente à compter du 1er novembre 2015. L’objectif associé à la création de l’ADA est de répondre, conformément aux dispositions de la directive « Accueil » du 26 juin 2013, aux besoins élémentaires de subsistance des demandeurs d’asile en cours de procédure. Pourront également bénéficier de cette allocation les demandeurs d’asile placés en procédure accélérée jusqu’à la décision de la CNDA, ainsi que ceux qui font l’objet d’une procédure de transfert dans le cadre du règlement Dublin. L’ADA sera gérée par l’OFII dès le 1er novembre 2015.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t661 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -953,10 +930,8 @@ La prévision 2016 de rattachement de crédits du FAMI en 2015 s’élève à 16
 
 ACTION N° 03 12,1 %
 
-### Lutte contre l'immigration irrégulière
-
 <!-- tableau id=p036-t407 pages=36 -->
-Lutte contre l'immigration irrégulière
+- **Titre** : Lutte contre l'immigration irrégulière
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -973,10 +948,8 @@ Elle intègre une dimension sociale et humanitaire au travers des actions condui
 <!-- p. 37 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 37 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t151 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1084,10 +1057,8 @@ La prévision de rattachement de crédits du FSI estimée à 560 250 € en AE e
 
 ACTION N° 04 3,6 %
 
-### Soutien
-
 <!-- tableau id=p040-t259 pages=40 -->
-Soutien
+- **Titre** : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1103,10 +1074,8 @@ Cette action regroupe les moyens nécessaires à la mutualisation et au pilotage
 
 À compter du 1er janvier 2016, une partie des dépenses de fonctionnement sont transférées sur le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p040-t525 pages=40 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1305,10 +1274,9 @@ Par ailleurs, la prévision de crédits FAMI et FSI dédiés à l’assistance t
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p044-t210 pages=44 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p044-t210 pages=44 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1323,7 +1291,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 <!-- tableau id=p044-t426 pages=44 -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1332,35 +1300,28 @@ DE FILE
 | Total ETP |  | 468 |  |  |  |  |  |  |  |  |  |  |
 | Total ETPT |  | 463 |  |  | 0 | 525 |  | 0 |  | 545 |  |  |
 
-(1)  La réalisation 2014 reprend la présentation du RAP 2014.
-
-(2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
+- **Note** : (1) La réalisation 2014 reprend la présentation du RAP 2014.
+- **Note** : (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 <!-- /tableau -->
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p044-t645 pages=44 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2014 (1) | LFI 2015 (3) | PLF 2016 |
 | --- | --- | --- | --- |
 | OFPRA - Office français de protection des réfugiés et apatrides | 17 | 18 | 18 |
 | Total ETPT (2) | 17 | 18 | 18 |
 
-(1)  La réalisation 2014 reprend la présentation du RAP 2014.
-
-(2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
-
-(3)  La LFI 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
+- **Note** : (1) La réalisation 2014 reprend la présentation du RAP 2014.
+- **Note** : (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
+- **Note** : (3) La LFI 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 <!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2016 OPÉRATEURS Immigration et asile Programme n° 303 45 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p045-t150 pages=45 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1462,10 +1423,9 @@ Afin de permettre à l’OFPRA de réduire à 3 mois les délais d’instruction
 
 Le PLF 2016 prévoit un nouveau renfort d’effectifs de 20 ETPT. Cette mesure s’inscrit dans le cadre du plan « répondre aux défis des migrations : respecter les droits – faire respecter le droit » dit « plan migrants ». Elle a pour objet de résorber les goulots d’étranglement observés au niveau de l’enregistrement et de la numérisation des demandes d’asile, de la commande des prestations d’interprétariat, du traitement administratif et de la notification des décisions ainsi que de la reconstitution du premier état civil. La subvention de l’Etat prévue au PLF 2016, qui permettra notamment la prise en charge et l’installation de ces agents, s’établit à 47,4 M€.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p048-t394 pages=48 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p048-t394 pages=48 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1478,7 +1438,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p048-t562 pages=48 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1498,7 +1458,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2016 OPÉRATEURS Immigration et asile Programme n° 303 49 -->
 
 <!-- tableau id=p049-t130 pages=49 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1515,8 +1475,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p049-t370 pages=49 unite="(En milliers d’euros)" -->
-Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p049-t370 pages=49 -->
+- **Titre** : Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1524,10 +1485,8 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 | Total | 32 174 | 13 865 |  | 839 | 46 878 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p049-t469 pages=49 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -1622,7 +1581,7 @@ Près d’un tiers des 110 000 étrangers primo-arrivants signataires de l’act
 ### INDICATEUR 1.1 Efficience de la formation linguistique
 
 <!-- tableau id=p054-t577 pages=54 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1662,7 +1621,7 @@ Or, cette inversion ajoutée à l’augmentation des stocks due à l’augmentat
 ### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p055-t660 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,10 +1658,8 @@ La généralisation des plateformes d’instruction des dossiers, initiée en av
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t255 pages=57 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1714,10 +1671,8 @@ La généralisation des plateformes d’instruction des dossiers, initiée en av
 | Total | 15 848 558 | 54 520 900 | 70 369 458 | 22 072 666 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t458 pages=57 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1734,10 +1689,8 @@ La généralisation des plateformes d’instruction des dossiers, initiée en av
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -1748,10 +1701,8 @@ La généralisation des plateformes d’instruction des dossiers, initiée en av
 | Total | 11 577 893 | 46 436 626 | 58 014 519 | 13 572 675 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t420 pages=58 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -1765,10 +1716,8 @@ La généralisation des plateformes d’instruction des dossiers, initiée en av
 <!-- p. 59 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 59 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p059-t237 pages=59 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1796,10 +1745,9 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p060-t352 pages=60 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p060-t352 pages=60 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1816,10 +1764,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p061-t224 pages=61 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1831,10 +1777,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total |  | 70 369 458 | 70 369 458 |  | 70 223 543 | 70 223 543 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p061-t459 pages=61 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p061-t459 pages=61 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -1852,20 +1797,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p062-t191 pages=62 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 4 025 052 |  | 67 376 384 | 68 199 150 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p062-t345 pages=62 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -1877,10 +1818,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 92 296 209 | 145 915 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p062-t564 pages=62 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -1896,10 +1835,8 @@ Fin 2016, 146 k€ d’AE ouvertes en 2016 pour couvrir la période 2016-2017 da
 
 ACTION N° 11 20,8 %
 
-### Accueil des étrangers primo arrivants
-
 <!-- tableau id=p063-t222 pages=63 -->
-Accueil des étrangers primo arrivants
+- **Titre** : Accueil des étrangers primo arrivants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1911,10 +1848,8 @@ L’action 11 porte la subvention pour charge de service public (SCSP) destinée
 
 La réforme de la politique d’accueil et d’intégration des étrangers primo-arrivants entend renforcer la qualité du service public de l’accueil. La création d’un parcours d’intégration républicaine inscrira l’accueil des étrangers dans une durée propre à renforcer les chances d’intégration dans la société française et dans une approche plus individualisée des besoins. Un entretien d’accueil approfondi par les services de l’OFII permettra d’établir un diagnostic personnalisé. Celui-ci donnera lieu à la prescription de formations obligatoires et à une orientation vers les services publics de proximité en fonction des besoins. Ce parcours a pour objectif d’accompagner les étrangers vers un niveau de langue supérieur (A2) en articulant cette progression nécessaire à leur intégration avec la délivrance des titres de séjour.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t484 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1952,10 +1887,8 @@ La prévision 2016 de rattachement de crédits FAMI s’élève à 3,1 M€ pour
 
 ACTION N° 12 35,1 %
 
-### Actions d'accompagnement des étrangers en situation régulière
-
 <!-- tableau id=p064-t511 pages=64 -->
-Actions d'accompagnement des étrangers en situation régulière
+- **Titre** : Actions d'accompagnement des étrangers en situation régulière
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1974,10 +1907,8 @@ Par l’action 12, l’État garantit la déclinaison territoriale de la politiq
 <!-- p. 65 -->
 <!-- entete-page: PLF 2016 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 65 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t151 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2020,10 +1951,8 @@ La prévision 2016 de rattachement de crédits du FAMI s’élève à 7,6 M€ a
 
 ACTION N° 14 1,7 %
 
-### Accès à la nationalité française
-
 <!-- tableau id=p066-t177 pages=66 -->
-Accès à la nationalité française
+- **Titre** : Accès à la nationalité française
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2041,10 +1970,8 @@ Deux catégories d’usagers sont concernées par cette action :
 
 Au côté de la sous-direction de l’accès à la nationalité, la mise en œuvre de l’action mobilise les services préfectoraux, les consulats ainsi que le service d’état civil du ministère des affaires étrangères.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t504 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2064,10 +1991,8 @@ Du fait de sa localisation depuis 1987 à Rezé, près de Nantes, la sous-direct
 
 ACTION N° 15 29,2 %
 
-### Accompagnement des réfugiés
-
 <!-- tableau id=p067-t177 pages=67 -->
-Accompagnement des réfugiés
+- **Titre** : Accompagnement des réfugiés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2077,10 +2002,8 @@ Accompagnement des réfugiés
 
 L’action 15 soutient l’accès au logement et à l’emploi des réfugiés et des bénéficiaires de protection internationales qui ont besoin d’un accompagnement spécifique afin de faciliter leur parcours d’intégration dans la société française. Elle finance à titre principal des centres provisoires d’hébergement des réfugiés (CPH) et des actions d’aides et d’accompagnement.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t342 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2142,10 +2065,8 @@ La prévision 2016 de rattachement de crédits FAMI s’élève à 4,7 M€ pour
 
 ACTION N° 16 13,1 %
 
-### Accompagnement du plan de traitement des foyers de travailleurs migrants
-
 <!-- tableau id=p069-t164 pages=69 -->
-Accompagnement du plan de traitement des foyers de travailleurs migrants
+- **Titre** : Accompagnement du plan de traitement des foyers de travailleurs migrants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2157,10 +2078,8 @@ Le Gouvernement a réaffirmé comme prioritaire la poursuite du plan de traiteme
 
 Le programme 104 soutient et cofinance les projets des gestionnaires inscrits dans les orientations du plan de traitement des foyers de travailleurs migrants (PTFTM) qui contribuent à l’amélioration des conditions de vie et de logement des résidents de ces logements – foyers, en particulier, des résidents immigrés vieillissants et isolés.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t379 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2185,10 +2104,9 @@ L’appui du programme 104 à cette politique en 2016 se décline de la manière
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p070-t194 pages=70 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p070-t194 pages=70 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2200,10 +2118,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p070-t395 pages=70 lignes=ETP|ETPT -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2219,10 +2135,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 L’OFII bénéficie d’un renfort d’effectifs de 40 ETPT, principalement affectés sur la promotion des aides au retour et à la réinsertion.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p070-t613 pages=70 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2319,10 +2233,9 @@ L’Office poursuit la mise en œuvre des objectifs définis par la circulaire d
 
 Les activités de l’OFII sont financées en majeure partie par des ressources fiscales que l’établissement perçoit pour l’exercice de ses missions. Depuis la LFI pour 2012, le montant des taxes perçues par l’OFII a été plafonné. Ce plafond est maintenu à 140 M€ en 2016. En outre, ces ressources sont complétées par une subvention pour charges de service public versée par le programme 104 à hauteur de 14,6 M€ en PLF 2016, en hausse de 4,2 M€ par rapport à la LFI 2015 dans le cadre du plan « Migrants ». L’établissement perçoit également des crédits européens issus des fonds « Réfugiés, Intégration et Retour » relevant de la programmation 2007-2013 mais aussi désormais du fonds « Asile, Migration, Intégration » (FAMI) relevant de la programmation 2014-2020.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p073-t636 pages=73 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p073-t636 pages=73 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2340,7 +2253,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p074-t154 pages=74 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2357,7 +2270,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p074-t342 pages=74 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2385,7 +2298,8 @@ La totalité des fonds de concours dont bénéficie l’OFII est inscrit à son 
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-<!-- tableau id=p075-t180 pages=75 unite="(En milliers d’euros)" -->
+<!-- tableau id=p075-t180 pages=75 -->
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2398,10 +2312,8 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 | Total | 50 250 | 19 491 | 83 095 | 7 626 | 160 462 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p075-t341 pages=75 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |

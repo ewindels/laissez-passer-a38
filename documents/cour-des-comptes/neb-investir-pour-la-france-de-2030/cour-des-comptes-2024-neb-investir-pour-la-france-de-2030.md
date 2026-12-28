@@ -374,10 +374,8 @@ Le SGPI propose de revoir le contenu de l’article 179 qui est calibré pour un
 
 #### A - Une année 2024 marquée par la contribution de la mission à l’effort de redressement des finances publiques
 
-###### Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
-
 <!-- tableau id=p021-t245 pages=21 -->
-Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
+- **Titre** : Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
 
 |  | AE | AE | AE | AE | AE | AE | CP | CP | CP | CP | CP | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,9 +391,9 @@ Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
 | Exécution (crédits consommés) | - | - | -90 | 347 | 395 | 652 | 241 | 83 | -77 | 4 643 | 1 380 | 6 271 |
 | dont rétablissements de crédits | - | - | -186 | - | -114 | -300 | - | - | -186 | - | -114 | -300 |
 | Taux de consommation en % | - | - | 100 | 14 | 100 | 24 | 100 | 100 | 100 | 99 | 100 | 99,60 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après réponse du SGPI
+- **Source** : Cour des comptes d’après réponse du SGPI
+<!-- /tableau -->
 
 Au cours de l’exercice 2024, le montant total des crédits ouverts s’élève à 2,71 Md€ en AE et 6,27 Md€ en CP après transferts, annulations de crédits et redéploiements de reliquat.
 
@@ -600,10 +598,8 @@ Créé en loi de finances initiale pour 2017, le PIA 3 est dans une phase de mis
 <!-- p. 27 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
-###### Tableau n° 2 : avancement cumulé des programmes du PIA 3 au 31 décembre 2024 (en Md€)
-
 <!-- tableau id=p027-t130 pages=27 -->
-Tableau n° 2 :  avancement cumulé des programmes du PIA 3 au 31 décembre 2024 (en Md€)
+- **Titre** : Tableau n° 2 :  avancement cumulé des programmes du PIA 3 au 31 décembre 2024 (en Md€)
 
 | Programme | Enveloppe | Engagements | Décaissements |
 | --- | --- | --- | --- |
@@ -611,9 +607,9 @@ Tableau n° 2 :  avancement cumulé des programmes du PIA 3 au 31 décembre 2024
 | 422 - Valorisation de la recherche | 3,69 | 3,13 | 2,42 |
 | 423 - Accélération de la modernisation des entreprises | 4,46 | 3,68 | 2,36 |
 | Total | 10,52 | 9,03 | 6,02 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI Note : enveloppe = crédits disponibles y compris transferts, annulations, redéploiements ; engagement = montant affecté à un lauréat ; décaissement = mise à disposition du financement par l’opérateur au bénéficiaire selon un échéancier.
+- **Source** : Cour des comptes d’après données du SGPI Note : enveloppe = crédits disponibles y compris transferts, annulations, redéploiements ; engagement = montant affecté à un lauréat ; décaissement = mise à disposition du financement par l’opérateur au bénéficiaire selon un échéancier.
+<!-- /tableau -->
 
 Le programme 421 – Soutien des progrès de l’enseignement supérieur et de la recherche, le plus « amont » du PIA 3, finance principalement les acteurs de la formation et de la recherche.
 
@@ -625,19 +621,17 @@ Le programme 423 - Accélération de la modernisation des entreprises constitue 
 
 Les programmes 424 et 425 couvrent une enveloppe de 50,41 Md€ au 31 décembre 2024, correspondant aux crédits d’AE ouverts en LFI hors intérêts des dotations non consommables et fonds d’innovation. 66 % ont fait l’objet d’un engagement des opérateurs aux bénéficiaires finaux et les décaissements représentent 19 % de l’enveloppe.
 
-###### Tableau n° 3 : avancement cumulé des programmes du plan France 2030 au 31 décembre 2024 (en Md€)
-
 <!-- tableau id=p027-t585 pages=27 -->
-Tableau n° 3 :  avancement cumulé des programmes du plan France 2030 au 31 décembre 2024 (en Md€)
+- **Titre** : Tableau n° 3 :  avancement cumulé des programmes du plan France 2030 au 31 décembre 2024 (en Md€)
 
 | Programme | Enveloppe* | Engagements | Décaissements |
 | --- | --- | --- | --- |
 | 424 – Financement des investissements stratégiques | 40,43 | 26,56 | 7,00 |
 | 425 – Financement structurel des écosystèmes d'innovation | 9,98 | 8,37 | 2,70 |
 | Total | 50,41 | 34,93 | 9,70 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI Note : données au 31 décembre 2024 pour le montant de l’enveloppe est celui de la mission France 2030, hors intérêts de la dotation non consommables et du fonds pour l’innovation et l’industrie, le montant de l’engagement financier et les décaissements. *Le montant de l’enveloppe correspond aux crédits d’AE ouverts en LFI y compris mouvements budgétaires et hors intérêts.
+- **Source** : Cour des comptes d’après données du SGPI Note : données au 31 décembre 2024 pour le montant de l’enveloppe est celui de la mission France 2030, hors intérêts de la dotation non consommables et du fonds pour l’innovation et l’industrie, le montant de l’engagement financier et les décaissements. *Le montant de l’enveloppe correspond aux crédits d’AE ouverts en LFI y compris mouvements budgétaires et hors intérêts.
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
@@ -714,10 +708,8 @@ Pour le plan France 2030, il n’y a pas eu d’ouvertures sur le titre 7 (avanc
 
 Sur les 50,84 Md€ d’AE ouverts et cumulés en LFI hors transferts et redéploiements, l’État a placé au total 6,50 Md€ en fonds propres dans des projets innovants, représentant une part plus importante en montant, bien que la proportion soit moins marquée, que le PIA 3.
 
-###### Tableau n° 4 : répartition par titre des modes de financement des crédits en AE ouvertes en LFI par les différents plans d’investissement (PIA 3 et plan France 2030) rattachés à la mission (en Md€)
-
 <!-- tableau id=p030-t411 pages=30 -->
-Tableau n° 4 : répartition par titre des modes de financement des crédits en AE ouvertes en LFI par les différents plans d’investissement (PIA 3 et plan France 2030) rattachés à la mission (en Md€)
+- **Titre** : Tableau n° 4 : répartition par titre des modes de financement des crédits en AE ouvertes en LFI par les différents plans d’investissement (PIA 3 et plan France 2030) rattachés à la mission (en Md€)
 
 |  | Année d’ouverture des AE | Subventions et dotations décennales (titre 6) | Prêts et avances remboursables (titre 7) | Prises de participation (CAS PFE) | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -744,9 +736,9 @@ Tableau n° 4 : répartition par titre des modes de financement des crédits en 
 | % | 87,21 % | 0,00 % | 12,79 % | 100,00 % |
 | Total au 31/12/2024 | 49,37 | 0,95 | 10,50 | 60,84 |
 |  | 81,18 % | 1,56 % | 17,26 % | 100,00 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des programmes annuels de performance de la mission Investir pour la France de 2030 et du SGPI. Le total des AE ouvertes en LFI hors transferts et redéploiements du plan France 2030 est de 50,84 Md€.
+- **Source** : Cour des comptes d’après les données des programmes annuels de performance de la mission Investir pour la France de 2030 et du SGPI. Le total des AE ouvertes en LFI hors transferts et redéploiements du plan France 2030 est de 50,84 Md€.
+<!-- /tableau -->
 
 Le principe de la fongibilité entre titres permet aux comités de pilotage ministériel de décider, lors du versement aux bénéficiaires finaux par les opérateurs, de financer sous forme d’avance remboursable des crédits initialement ouverts en subvention (titre 6).
 
@@ -773,10 +765,8 @@ Les prises de participation ont la particularité dès lors que ces opérations 
 
 Malgré une baisse de ces crédits non-maastrichtiens en LFI 2024 (12,53 % des CP ouverts, soit une baisse de 20 points par rapport à 2023 : cf. tableau n° 5), ce moyen de financement représente près d’un tiers des CP ouverts en LFI depuis 2018.
 
-###### Tableau n° 5 : crédits de paiement ouverts en LFI pour le PIA 3 et le plan France 2030 (en Md€ et en %) selon leur répartition entre crédits entrant ou non dans le déficit public
-
 <!-- tableau id=p032-t491 pages=32-33 -->
-Tableau n° 5 :  crédits de paiement ouverts en LFI pour le PIA 3 et le plan France 2030 (en Md€ et en %) selon leur répartition entre crédits entrant ou non dans le déficit public
+- **Titre** : Tableau n° 5 :  crédits de paiement ouverts en LFI pour le PIA 3 et le plan France 2030 (en Md€ et en %) selon leur répartition entre crédits entrant ou non dans le déficit public
 
 | Année | Total des CP ouverts en LFI hors transferts (Md€) | Dont crédits maastrichtiens › en Md€ | Dont crédits maastrichtiens › en % | Dont crédits non maastrichtiens › en Md€ | Dont crédits non maastrichtiens › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -824,10 +814,8 @@ La chronique des CP de 2018 à 2024 montre que 27,15 Md€ sont exécutés au 31
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 6 : exécution des CP et décaissements par année de 2018 à 2024 (en Md€)
-
 <!-- tableau id=p034-t116 pages=34 -->
-Tableau n° 6 :  exécution des CP et décaissements par année de 2018 à 2024 (en Md€)
+- **Titre** : Tableau n° 6 :  exécution des CP et décaissements par année de 2018 à 2024 (en Md€)
 
 | Programme | 2018 à 2020 | 2021 | 2022 | 2023 | 2024 | Total cumulé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -840,18 +828,16 @@ Tableau n° 6 :  exécution des CP et décaissements par année de 2018 à 2024 
 | Total PIA 3 + plan France 2030 |  |  |  |  |  |  |
 | › CP exécutés | 4,16 | 3,82 | 6,90 | 5,99 | 6,27 | 27,15 |
 | › Décaissements | 1,19 | 1,29 | 2,36 | 4,34 | 6,55 | 15,73 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI Note : Absence de données de 2018 à 2020 pour le plan France 2030 car le PIA est mis en œuvre à partir de 2021. Sur le PIA 3, des CP exécutés et des décaissements à partir de 2018.
+- **Source** : Cour des comptes d’après données SGPI Note : Absence de données de 2018 à 2020 pour le plan France 2030 car le PIA est mis en œuvre à partir de 2021. Sur le PIA 3, des CP exécutés et des décaissements à partir de 2018.
+<!-- /tableau -->
 
 Si les AE sont toutes ouvertes l’année de lancement d’un nouveau programme d’investissements, elles sont engagées sur plusieurs années avec des reports. L’ouverture des crédits de paiement est lissée sur la durée du programme, en fonction des besoins et de l’avancée des projets. Le montant des AE votées en LFI des programmes 424 et 425, 50,83 Md€, est supérieur aux AE consommées, 48,35 Md€. L’écart s’explique par les mouvements budgétaires annuels que sont les transferts, virements, annulations et reports.
 
 Près de 32 Md€ de CP restent à exécuter sur tous les programmes sur la période 2025 et années suivantes (cf. tableau n° 7). C’est le programme 424 - Financement des investissements stratégiques qui porte l’essentiel des CP prévisionnels, de l’ordre de 25 Md€, soit 80 % des CP restant à exécuter sur l’ensemble des programmes du PIA 3 et du plan France 2030. Au titre du PIA 3, bien que les trois programmes 421, 422 et 423 nécessitent encore l’ouverture de CP, c’est le programme 421 - Soutien des progrès de l’enseignement et de la recherche du PIA 3 qui ouvrira la majorité des crédits de manière relativement stable jusqu’à 2027 (environ 220 M€ par an).
 
-###### Tableau n° 7 : échéancier prévisionnel des CP 2025 et suivants des programmes du PIA 3 et du plan France 2030 (en Md€)
-
 <!-- tableau id=p034-t601 pages=34 -->
-Tableau n° 7 :  échéancier prévisionnel des CP 2025 et suivants des programmes du PIA 3 et du plan France 2030 (en Md€)
+- **Titre** : Tableau n° 7 :  échéancier prévisionnel des CP 2025 et suivants des programmes du PIA 3 et du plan France 2030 (en Md€)
 
 | Programme | CP 2025 | CP 2026 | CP 2027 | CP au-delà de 2027 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -862,9 +848,9 @@ Tableau n° 7 :  échéancier prévisionnel des CP 2025 et suivants des programm
 | 425 | 0,78 | 0,55 | 0,16 | 3,05 | 4,54 |
 | Total | 5,61 | 6,65 | 7,28 | 12,03 | 31,56 |
 | dont 424+425 | 5,05 | 6,24 | 7,02 | 11,55 | 29,86 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
@@ -991,17 +977,15 @@ Pour respecter ces objectifs, un cadre d’évaluation a été mis en place à p
 
 Les indicateurs de performance qui constituent les indicateurs socles (ou génériques) du plan France 2030 sont au nombre de 25. Les impacts sont classés en cinq grandes catégories : innovation, développement économique, capital humain, rayonnement scientifique, transition écologique, autonomie stratégique et mixité.
 
-###### Tableau n° 8 : KPI transition écologique et environnementale
-
 <!-- tableau id=p039-t365 pages=39 -->
-Tableau n° 8 : KPI transition écologique et environnementale
+- **Titre** : Tableau n° 8 : KPI transition écologique et environnementale
 
 |  | Dimensions d’impacts |  | Libellé de l’indicateur |
 | --- | --- | --- | --- |
 | Transition écologique et environnementale |  | KPI 18 : Axe atténuation climatique (note -2, -1, 0, +1 ou +2) KPI 18a : Climat via réduction des GES KPI 18b : Production ajoutée d’électricité ou de chaleur renouvelable KPI 18c : Efficacité énergétique via réductions des consommations (kWh/an) KPI 19 : Axe adaptation climatique (note -2, -1, 0, +1 ou +2) KPI 19a : Résilience face aux risques environnementaux (justificatif littéral) KPI 20 : Axe Lutte contre les pollutions (note -2, -1, 0, +1 ou +2) KPI 20a : Pollution de l’air (note -2, -1, 0, +1, +2) KPI 20b : Pollution de l’eau (note -2, -1, 0, +1, +2) KPI 21 : Axe gestion des ressources en eau et marines (note : -2, -1, 0, +1 ou +2) KPI 21a : Réduction de la consommation d'eau (m3/an) KPI 22 : Axe transition vers une économie circulaire (déchets, autres) KPI 22a : Diminution de consommations des ressources (tonnes évitées/an) KPI 22b : Diminution et/ou recyclage des déchets (tonnes évitées/an) KPI 23 : Axe protection et restauration de la biodiversité (note -2, -1, 0, +1 ou +2) |  |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -1065,9 +1049,9 @@ Les leviers 3 (formation), 6 (ESRI) et 7 (Régionalisé) ne sont pas pris en com
 |  |  |  |  |  |  |  | 28% | 27% |  |  |  |
 |  |  |  |  |  |  |  |  |  | 19% | 13% |  |
 |  |  |  |  |  |  |  |  |  |  |  | 9% |
-<!-- /tableau -->
 
-Source : données SGPI
+- **Source** : données SGPI
+<!-- /tableau -->
 
 #### C - Selon le SGPI, des CP ayant un impact environnemental favorables proches des objectifs fixés
 
@@ -1075,39 +1059,35 @@ Cette année une attention particulière a été apportée à la cotation des fo
 
 Dans le cas des fonds, sont qualifiées comme « greentech » les entreprises dans lesquelles sont prises des participations quand leur secteur d’activité principal est l’un des suivants : construction durable, nouvelles énergies, industrie verte, protection des écosystèmes & transition environnementale, agriculture et agroalimentaire, mobilité propre. À partir de la liste des entreprises greentech et du montant des participations par entreprise, a été calculé un pourcentage moyen de participation favorable à l’environnement sur chacun des fonds.
 
-###### Tableau n° 9 : cotation des fonds (en %)
-
 <!-- tableau id=p041-t646 pages=41 -->
-Tableau n° 9 :  cotation des fonds (en %)
+- **Titre** : Tableau n° 9 :  cotation des fonds (en %)
 
 |  | Action | Fonds propre | Pourcentage favorable |
 | --- | --- | --- | --- |
 | Bpifrance | 424.5 French Tech Sou 424.5 SPI 2 424.5 Ecotech 2 | veraineté 2 + recharge | 31 % |
+
+- **Source** : SGPI
 
 51 %
 
 100 %
 <!-- /tableau -->
 
-Source : SGPI
-
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
 Pour les fonds de fonds, la cotation s’est faite au niveau des fonds soutenus à partir de deux informations : la classification SFDR38 du fonds, en particulier s’il est considéré comme relevant de l’article 939, et les secteurs d’activités des entreprises, dans lesquels ces fonds investissent.
 
-###### Tableau n° 10 : cotation des fonds de fonds (en %)
-
 <!-- tableau id=p042-t184 pages=42 -->
-Tableau n° 10 :  cotation des fonds de fonds (en %)
+- **Titre** : Tableau n° 10 :  cotation des fonds de fonds (en %)
 
 |  | Action | Fonds de fonds | Pourcentage favorable |
 | --- | --- | --- | --- |
 | Bpifrance | 424.5 | FNVI | 45 % |
 | › | 425.3 | Multicap croissance 4 | 20 % |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 S’agissant du suivi des impacts environnementaux, la grille d’impacts qui a été mise en place pour mesurer l’impact des projets au moment de leur candidature (ex-ante), sera également appliquée en suivi, à mi-parcours des projets. Elle sera mise à jour enfin au moment de la clôture des projets.
 
@@ -1115,10 +1095,8 @@ Pour l’exercice de cotation des CP prévisionnels 2025 de France 2030, le pér
 
 À partir des cotations obtenues au niveau de chacun des dispositifs et de l’appartenance de ces dispositifs à une action budgétaire pour un opérateur donné, ont pu être déterminées les cotations sur les CP prévisionnels de 2025 de France 2030 d’un montant total de 5,15 Md€ auxquels s’ajoutent des CP restant sur le PIA 3 pour un montant total de CP 2025 de 5,8 Md€41.
 
-###### Tableau n° 11 : évolution des CP prévisionnels 2023-2025 de la mission Investir pour la France de 2030 (en M€ et en %)
-
 <!-- tableau id=p042-t515 pages=42-43 -->
-Tableau n° 11 :  évolution des CP prévisionnels 2023-2025 de la mission Investir pour la France de 2030 (en M€ et en %)
+- **Titre** : Tableau n° 11 :  évolution des CP prévisionnels 2023-2025 de la mission Investir pour la France de 2030 (en M€ et en %)
 
 |  |  | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1209,7 +1187,7 @@ Parmi les bénéficiaires figurent des fonds sans personnalité juridique (FSPJ)
 Quinze FSPJ fonds sont actuellement utilisés pour mettre en œuvre certaines actions de la mission (cf. tableau n° 12).
 
 <!-- tableau id=p047-t482 pages=47 -->
-Tableau n° 12 : enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
+- **Titre** : Tableau n° 12 : enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
 
 | Programme Nom | AE | CP | Engagé (au T3) | Décaissé (T4) |
 | --- | --- | --- | --- | --- |
@@ -1245,9 +1223,9 @@ COUR DES COMPTES
 |  | Fonds métaux critiques CDC | 505 | 505 |  | 505 | 0 |
 |  | Fonds Scale Up BPI | 1 000 | 1 000 |  | 1 000 | 59 |
 |  | Entrepreneurs du vivant CDC | 395 | 200 |  | 395 | 4 |
-<!-- /tableau -->
 
-Source : « jaune » investir pour la France de 2030 complétée de données fournies par le SGPI
+- **Source** : « jaune » investir pour la France de 2030 complétée de données fournies par le SGPI
+<!-- /tableau -->
 
 Un fonds de fonds, Entrepreneur du vivant, a été créé en 2024, encadré par la convention du 12 avril 2024 avec la Caisse des dépôts et consignations. Doté de 395 M€, il a pour objectif d’exercer un effet de levier pour accélérer la transition vers l’agroécologie des exploitations et des filières agricoles. La première tranche de souscription a été libérée à l’automne 2024.
 
@@ -1292,10 +1270,8 @@ Le montant total cumulé sur la période 2011-2023 pour l’ensemble des retours
 
 En 2024, les retours financiers présentés dans le rapport relatif aux investissements d’avenir annexé au PLF 2025 pour l’ensemble des PIA et du plan France 2030 sont en hausse (cf. tableau n°12). Il faut également noter l’apparition des premiers retours du plan France 2030 et un relatif rapprochement des retours exécutés avec les retours prévisionnels. Pourtant, de nombreux défauts subsistent dans l’information sur les retours financiers (voir supra).
 
-###### Tableau n° 13 : retours financiers réalisés et prévisionnels par nature pour tous les PIA et France 2030 (en M€)
-
 <!-- tableau id=p050-t408 pages=50 -->
-Tableau n° 13 : retours financiers réalisés et prévisionnels par nature pour tous les PIA et France 2030 (en M€)
+- **Titre** : Tableau n° 13 : retours financiers réalisés et prévisionnels par nature pour tous les PIA et France 2030 (en M€)
 
 | Type de retour | Nature des retours | Retours réalisés › 2010 - › 2023 | 2024 | Retours prévisionnels | Retours prévisionnels › 2025 | Retours prévisionnels › 2026 | Retours prévisionnels › 2027 | Retours prévisionnels › À partir de 2028 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1303,9 +1279,9 @@ Tableau n° 13 : retours financiers réalisés et prévisionnels par nature pour
 | Aides d’État | Avances remboursables, redevances | 878 |  | 275,6 | 311,6 | 999* | 1 032** | 1095,4*** | 4591,6 |
 | Fonds propres | Dividendes et produits assimilés (cessions liquidation) | 1 033,8 |  | 132,1 | - | - | - | - | 1165,9 |
 | Total | Total | 4 308,8 |  | 521,8 | 522,9 | 1024,9 | 1056,7 | 1182,2 | 8 617,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du rapport investir pour la France de 2030 annexé au PLF 2024 * Période 2026-2028 **Période 2029-2031 ***Après 2032.
+- **Source** : Cour des comptes d’après les données du rapport investir pour la France de 2030 annexé au PLF 2024 * Période 2026-2028 **Période 2029-2031 ***Après 2032.
+<!-- /tableau -->
 
 ### III - L’analyse de la performance et du suivi budgétaire
 
@@ -1489,10 +1465,8 @@ et lutte contre le blanchiment des capitaux et le financement du terrorisme : «
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p060-t132 pages=60-61 -->
-Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1509,10 +1483,8 @@ Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Annexe n° 2 : programmation financière prévisionnelle avec réserve et engagements auprès des bénéficiaires finaux, par objectifs et leviers au 31 décembre 2023 et 2024 (en Md€)
-
 <!-- tableau id=p062-t168 pages=62 -->
-Annexe n° 2 : programmation financière prévisionnelle avec réserve et engagements auprès des bénéficiaires finaux, par objectifs et leviers au 31 décembre 2023 et 2024 (en Md€)
+- **Titre** : Annexe n° 2 : programmation financière prévisionnelle avec réserve et engagements auprès des bénéficiaires finaux, par objectifs et leviers au 31 décembre 2023 et 2024 (en Md€)
 
 |  | Ventilation par objectifs et leviers France 2030 en Md€ | Ventilation par objectifs et leviers France 2030 en Md€ | Programmation 2023 › Enveloppe au 31 décembre 2023 | Programmation 2023 › Engagement auprès des bénéficiaires finaux au 31 décembre 2023 | Programmation 2024 › Enveloppe au 31 décembre 2024 | Programmation 2024 › Engagement auprès des bénéficiaires finaux au 31 décembre 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1536,17 +1508,15 @@ Annexe n° 2 : programmation financière prévisionnelle avec réserve et engage
 | Frais de gestion |  |  | 1,10 | 0,00 | 1,10 | 0,17 |
 | Evaluation |  |  | 0,05 | 0,00 | 0,05 | 0,00 |
 | Total |  |  | 53,10 | 29,93 | 53,10 | 37,65 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI.
+- **Source** : Cour des comptes d’après données du SGPI.
+<!-- /tableau -->
 
 <!-- p. 63 -->
 <!-- entete-page: ANNEXES 63 -->
 
-##### Annexe n° 3 : enveloppe de la programmation pluriannuelle, hors réserve, au 31 décembre 2024 (en Md€)
-
 <!-- tableau id=p063-t152 pages=63 -->
-Annexe n° 3 : enveloppe de la programmation pluriannuelle, hors réserve, au 31 décembre 2024 (en Md€)
+- **Titre** : Annexe n° 3 : enveloppe de la programmation pluriannuelle, hors réserve, au 31 décembre 2024 (en Md€)
 
 | Programme | Mission Investir pour la France 2030 en Md€ | Enveloppe pluriannuelle totale France 2030 au 31 décembre 2023 | Mouvement 2024 | Enveloppe pluriannuelle totale France 2030 au 31 décembre 2024 |
 | --- | --- | --- | --- | --- |
@@ -1566,17 +1536,15 @@ Annexe n° 3 : enveloppe de la programmation pluriannuelle, hors réserve, au 31
 | › | Intérêts des dotations non consommables (iDNC) | 3,00 | 0,00 | 3,00 |
 |  | Intérêts du fonds pour l'innovation et l'industrie (iFII) - constatés 21-22** | 0,20 | 0,00 | 0,20 |
 | Total France 2030 |  | 53,72 | - 1,08 | 52,64 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI Notes : *y compris transferts et annulation de crédits ; ** les 199 M€ d'iFII ne sont pas des décaissements mais un complément de financement de la dotation de l'action de Bpifrance.
+- **Source** : Cour des comptes d’après données du SGPI Notes : *y compris transferts et annulation de crédits ; ** les 199 M€ d'iFII ne sont pas des décaissements mais un complément de financement de la dotation de l'action de Bpifrance.
+<!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-##### Annexe n° 4 : flux budgétaire par opérateur et par programme au 31 décembre 2024 (en Md€)
-
 <!-- tableau id=p064-t161 pages=64 -->
-Annexe n° 4 : flux budgétaire par opérateur et par programme au 31 décembre 2024 (en Md€)
+- **Titre** : Annexe n° 4 : flux budgétaire par opérateur et par programme au 31 décembre 2024 (en Md€)
 
 | Programme | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › Ademe › AE | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › Ademe › CP | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › ANR › AE | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › ANR › CP | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › Bpifrance › AE | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › Bpifrance › CP | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › CDC › AE | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › CDC › CP | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › Autres (État) › AE | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › Autres (État) › CP | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › Total › AE | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › Total › CP | Cycle budgétaire - AE/CP consommés au 31/12/2024 (État-opérateurs) › Reste à répartir en AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1594,9 +1562,9 @@ Annexe n° 4 : flux budgétaire par opérateur et par programme au 31 décembre 
 | Sous-total |  |  |  |  |  | 12,0 |  |  |  |  |  |  |  |
 |  | 8,40 | 1,71 | 8,67 | 2,85 | 26,68 |  | 3,49 | 2,15 | 1,10 | 0,42 | 48,35 | 19,22 | 2,06 |
 | Mission IF30* |  |  |  |  |  | 9 |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI Note : L’exécution nette est bien de 19,06 dans les tableurs représentatifs de Chorus et l’exécution brute telle que retracée dans ce tableau est de 19,215 Md€ dans la mesure où les redéploiements (+ 45 M€ sur le 424.5 et + 114 M€ sur le 425.3) est venue augmenter l’enveloppe totale de l’opérateur (même si neutralisée par des rétablissements de crédits en exécution Chorus). L’écart entre les deux données correspond aux redéploiements.
+- **Source** : Cour des comptes d’après données du SGPI Note : L’exécution nette est bien de 19,06 dans les tableurs représentatifs de Chorus et l’exécution brute telle que retracée dans ce tableau est de 19,215 Md€ dans la mesure où les redéploiements (+ 45 M€ sur le 424.5 et + 114 M€ sur le 425.3) est venue augmenter l’enveloppe totale de l’opérateur (même si neutralisée par des rétablissements de crédits en exécution Chorus). L’écart entre les deux données correspond aux redéploiements.
+<!-- /tableau -->
 
 <!-- p. 65 -->
 
@@ -1604,10 +1572,8 @@ ANNEXES
 
 65
 
-##### Annexe n° 5 : flux extra-budgétaire par opérateur et par programme au 31 décembre 2024 (en Md€)
-
 <!-- tableau id=p065-t161 pages=65 -->
-Annexe n° 5 : flux extra-budgétaire par opérateur et par programme au 31 décembre 2024 (en Md€)
+- **Titre** : Annexe n° 5 : flux extra-budgétaire par opérateur et par programme au 31 décembre 2024 (en Md€)
 
 | Plan France 2030 | Ademe › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Ademe › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › ANR › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › ANR › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Bpifrance+ CNES › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Bpifrance+ CNES › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › CDC › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › CDC › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Autres (État) › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Autres (État) › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Total › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Total › Reste à engage r | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Total › D |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1633,6 +1599,6 @@ Annexe n° 5 : flux extra-budgétaire par opérateur et par programme au 31 déc
 | (iFII) - constatés |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 21-22 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Total France 2030 |  | 3,03 | 0,38 | 9,32 | 4,44 | 21,49 | 6,45 | 2,57 | 0,61 | 1,11 | 0,42 | 37,53 | 16,08 | 12,30 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI Note :/ E = engagement et D = décaissement ; les 199 M€ d'iFII ne sont pas des décaissements mais un complément de financement de la dotation de l'action de Bpifrance.
+- **Source** : Cour des comptes d’après données du SGPI Note :/ E = engagement et D = décaissement ; les 199 M€ d'iFII ne sont pas des décaissements mais un complément de financement de la dotation de l'action de Bpifrance.
+<!-- /tableau -->

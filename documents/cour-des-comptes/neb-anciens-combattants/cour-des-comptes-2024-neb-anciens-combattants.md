@@ -166,10 +166,8 @@ Les dépenses discrétionnaires augmentent de 16,5 M€ pour atteindre 118,3 M�
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### évolution des prévisions de dépenses d’intervention de la mission en LFI (en €)
-
 <!-- tableau id=p014-t147 pages=14 -->
-évolution des prévisions de dépenses d’intervention de la mission en LFI (en €)
+- **Titre** : évolution des prévisions de dépenses d’intervention de la mission en LFI (en €)
 
 |  | LFI 2023 | LFI 2024 | Evol LFI 2023/2024 |
 | --- | --- | --- | --- |
@@ -201,9 +199,9 @@ Les dépenses discrétionnaires augmentent de 16,5 M€ pour atteindre 118,3 M�
 | Dépenses discrétionnaires | 101 786 689 | 118 310 000 | 16,23% |
 | Total des dépenses d'intervention | 1 810 915 341 | 1 784 890 556 | -1,44% |
 | Total mission | 1 930 871 498 | 1 927 457 459 | -0,18% |
-<!-- /tableau -->
 
-Source : Cour des comptes. Le tableau présente l’évolution des dépenses d’intervention (titre 6) qui constituent la majorité des dépenses budgétaires de la mission (92,6 % des crédits budgétaires en LFI 2024).
+- **Source** : Cour des comptes. Le tableau présente l’évolution des dépenses d’intervention (titre 6) qui constituent la majorité des dépenses budgétaires de la mission (92,6 % des crédits budgétaires en LFI 2024).
+<!-- /tableau -->
 
 Les dépenses en faveur de la jeunesse (15-25 ans) portées par l’action 8 « liens armées-jeunesse » du programme 169 à travers l’organisation de la journée défense et citoyenneté (JDC), la mise en œuvre du plan Ambitions armées jeunesse (AAJ) et le SMV s’établissent à 26,1 M€ en CP, hors fonds de concours en LFI, le ministère des armées n’ayant pas été en mesure de communiquer les dépenses effectivement exécutées. L’augmentation est de 1,56 M€ en CP par rapport à 2023 et s’explique par l’inflation qui affecte les frais de fonctionnement (restauration en particulier) de la JDC.
 
@@ -369,17 +367,15 @@ En 2024, 2025 et 2026, les plafonds de crédits alloués à la mission, hors con
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### les plafonds de crédits alloués à la mission de 2023 à 2026
-
 <!-- tableau id=p022-t138 pages=22 -->
-les plafonds de crédits alloués à la mission de 2023 à 2026
+- **Titre** : les plafonds de crédits alloués à la mission de 2023 à 2026
 
 | Crédits de paiement (en Md€) | Loi de finances pour 2023 (format 2023) | Loi de finances pour 2023 (format 2024) | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
 | Anciens combattants, mémoire et liens avec la Nation | 1,9 | 1,9 | 1,9 | 1,8 | 1,7 |
-<!-- /tableau -->
 
-Source : Légifrance – extraction LPFP
+- **Source** : Légifrance – extraction LPFP
+<!-- /tableau -->
 
 Avec une cible pour l’annuité 2024 fixée par la loi de programmation à 1,9 Md€ et une consommation réalisée en gestion légèrement supérieure à 1,96 Md€ (incluant les ressources externes, tels que les fonds de concours ou les reports de crédits ainsi que les crédits ouverts en gestion), l’exécution 2024 marque une rupture dans la baisse structurelle des crédits budgétaires de la mission liée à la diminution naturelle de la population concernée par les deux plus importants dispositifs d’intervention que sont la pension militaire d’invalidité et l’allocation de reconnaissance du combattant.
 
@@ -430,10 +426,8 @@ Le programme 158 « Indemnisation des victimes des persécutions antisémites et
 
 Le programme a également bénéficié de 2,14 M€ de reports de crédits de 2023 vers 2024 et d’un report de crédits sur 2025 de 2,6 M€. Enfin, 9,6 M€ ont été annulés dont 7,06 M€ par décret n° 2024-124 du 21 février 2024 portant annulation de crédits et 2,53 M€ par la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024.
 
-###### exécution 2024 du programme 158
-
 <!-- tableau id=p025-t499 pages=25 -->
-exécution 2024 du programme 158
+- **Titre** : exécution 2024 du programme 158
 
 |  | Montant (M€) |  |
 | --- | --- | --- |
@@ -443,9 +437,9 @@ exécution 2024 du programme 158
 | Annulation de crédits (décret d’annulation et Loi de finances de fin de gestion 2024) |  | -9,6 |
 | Report de crédits sur 2024 |  | 0 |
 | Exécution |  | 76,9 |
-<!-- /tableau -->
 
-Source : secrétariat général du gouvernement
+- **Source** : secrétariat général du gouvernement
+<!-- /tableau -->
 
 Ce programme rassemble trois dispositifs d’indemnisation en faveur de victimes ou de leurs ayants droit :
 
@@ -503,10 +497,8 @@ Il est à noter enfin la création d’une activité nouvelle « droit à répar
 
 Le tableau ci-après retrace les montants de la LFI du programme 169 ainsi que la consommation des crédits budgétaires au 31 décembre 2024, selon la nouvelle maquette du programme.
 
-###### consommation des crédits du programme 169 par action (en €)
-
 <!-- tableau id=p028-t208 pages=28 -->
-consommation des crédits du programme 169 par action (en €)
+- **Titre** : consommation des crédits du programme 169 par action (en €)
 
 |  | LFI 2024 › AE | LFI 2024 › CP | Consommation au 31/12/2024 › AE | Consommation au 31/12/2024 › CP |
 | --- | --- | --- | --- | --- |
@@ -516,9 +508,9 @@ consommation des crédits du programme 169 par action (en €)
 | › 07 - Action en faveur des rapatriés | 112 202 301 | 112 202 301 | 109 694 301 | 109 694 301 |
 | › 08 - Lien armées-jeunesse | 26 085 874 | 26 085 874 | *36 949 900 | *34 848 622 |
 | › 09 - Politique de mémoire | 42 429 366 | 42 429 366 | 33 754 332 | 33 693 979 |
-<!-- /tableau -->
 
-Source : données ministère des armées et Chorus
+- **Source** : données ministère des armées et Chorus
+<!-- /tableau -->
 
 Le programme 169 d’un montant de 1 839,3 M€ de crédits budgétaires en LFI est prépondérant au sein de la mission (95,4 % des crédits). Les crédits d’intervention (titre 6) constituent 92,3 % des ressources du programme. Ils s’élèvent à 1 698,7 M€, dont 93 % sont alloués à des dépenses de guichet (1 580,3 M€), le solde étant consacré aux dépenses discrétionnaires (118,3 M€). Les crédits de fonctionnement (titre 3) de 131,2 M€ et ceux imputés au titre 5 (investissement) pour 9,4 M€, représentent respectivement 7,1% et 0,5 % des ressources.
 
@@ -544,10 +536,8 @@ Au cours de l’exercice 2024, le programme a bénéficié de ressources supplé
 
 Le taux global d’exécution du programme 169 est de 102, 3 % par rapport à la LFI, et de 98,8 % une fois pris en compte des reports de crédits de 2023 vers 2024 et de 2024 vers 2025, les fonds de concours ainsi que les crédits ouverts par la loi de finances de fin de gestion 2024.
 
-###### exécution 2024 du programme 169
-
 <!-- tableau id=p029-t356 pages=29 -->
-exécution 2024 du programme 169
+- **Titre** : exécution 2024 du programme 169
 
 |  | Montant (M€) |
 | --- | --- |
@@ -559,9 +549,9 @@ exécution 2024 du programme 169
 | Economies discrétionnaires | -15,8 |
 | Reports de crédits de 2024 vers 2025 | -23,3 |
 | Exécution 2024 | 1 882,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données extraction Chorus et données transmises par le ministère des armées
+- **Source** : Cour des comptes d’après données extraction Chorus et données transmises par le ministère des armées
+<!-- /tableau -->
 
 #### C - La situation du programme 743 « Pensions militaires d’invalidité et des victimes de guerre et autres pensions »
 
@@ -572,19 +562,17 @@ Pour procéder au paiement de l’allocation de reconnaissance du combattant et 
 
 Le solde cumulé du programme 743 au 31 décembre 2024 est excédentaire à hauteur de 6,2 M€, soit une diminution de 0,46 M€ par rapport au solde cumulé au 31 décembre 2023.
 
-###### situation du CAS Pensions – Programme 743 (M€)
-
 <!-- tableau id=p030-t185 pages=30 -->
-situation du CAS Pensions – Programme 743 (M€)
+- **Titre** : situation du CAS Pensions – Programme 743 (M€)
 
 | Solde cumulé du CAS Pensions en M€ au titre du P743 | 31/12/2019 | 31/12/2020 | 31/12/2021 | 31/12/2022 | 31/12/2023 | 31/12/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pension militaire d'invalidité | 4,81 | 5,48 | 10,59 | 12,56 | 2,91 | 3,05 |
 | Allocation de reconnaissance du combattant (Retraite du combattant jusqu’en 2023) | 0,61 | -0,80 | 4,75 | 4,98 | 3,74 | 3,14 |
 | Total P743 | 5,42 | 4,68 | 15,34 | 17,54 | 6,64 | 6,18 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 #### D - La situation de la dette viagère et des autres dispositifs sociaux
 
@@ -711,10 +699,8 @@ Source : Cour des comptes
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
-
 <!-- tableau id=p036-t151 pages=36 -->
-les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
+- **Titre** : les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
 
 | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Prog. | Prévision 2025 (M€) | Nombre de ménages bénéficiaires | Création | Dernière modification | Échéance | Catégorie | Fiabilité du réalisé | Méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -730,9 +716,9 @@ les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémo
 |  | Finalité : aider la famille des victimes d’opérations militaires ou d’actes de terrorisme |  |  |  |  |  |  |  |  |  |
 | 520302 | Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.) | 169 | ε | Non déterminé | 1949 | 2000 | Non bornée | Droits d'enregistrement et de timbre (réduction de droits) | Ordre de grandeur | Reconstitution de base taxable à partir de données autres que fiscales |
 |  | Finalité : aider les anciens combattants |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : PLF 2023, voies et moyens tome 2
+- **Source** : PLF 2023, voies et moyens tome 2
+<!-- /tableau -->
 
 <!-- p. 37 -->
 
@@ -753,10 +739,8 @@ La mise en œuvre des dispositifs de la mission Anciens combattants, mémoire et
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### ressources et dépenses des opérateurs (données budgétaires, en M€)
-
 <!-- tableau id=p038-t138 pages=38 -->
-ressources et dépenses des opérateurs (données budgétaires, en M€)
+- **Titre** : ressources et dépenses des opérateurs (données budgétaires, en M€)
 
 |  |  |
 | --- | --- |
@@ -765,9 +749,9 @@ ressources et dépenses des opérateurs (données budgétaires, en M€)
 | › Dont subvention pour charges de service 62,6 public (SCSP) | 14,2 1,8 |
 | ›› Dépenses 221,1 | 48 2,3 |
 | › Dont personnel (titre 2) 49,4 | 30,6 1 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 Pour 2024, le montant total des subventions pour charges de service public (SCSP) qui leur a été alloué s’élève à 78,7 M€, en légère hausse (+4,7 M€) par rapport à 2023, et concerne principalement la SCSP de l’ONAC-VG et dans une moindre mesure celle de l’INI.
 
@@ -779,18 +763,16 @@ L’augmentation de 2,35 M€ de la SCSP versée à l’ONAC-VG est expliquée p
 
 S’agissant du schéma d’emplois de l’ONAC-VG, le contrat d’objectifs et de performance (COP) 2020-2025, adopté en juillet 2020, prévoyait une réduction des effectifs de l’établissement de 114 ETPT sous plafond sur la période, pour atteindre la cible finale de 764 ETPT.
 
-###### trajectoire des effectifs prévue au COP 2020-2025 de l’ONAC-VG pour les annuités 2022, 2023 et 2024
-
 <!-- tableau id=p038-t608 pages=38 -->
-trajectoire des effectifs prévue au COP 2020-2025 de l’ONAC-VG pour les annuités 2022, 2023 et 2024
+- **Titre** : trajectoire des effectifs prévue au COP 2020-2025 de l’ONAC-VG pour les annuités 2022, 2023 et 2024
 
 | ETPT | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
 | Plafond d’emplois au titre de la LFI fixé par le COP | 787 | 775 | 766 |
 | Plafond d’emplois fixé par la LFI | 778 | 775 | 779 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 <!-- p. 39 -->
 
@@ -806,10 +788,8 @@ Ceci est le résultat comptable de plusieurs facteurs. Outre l’augmentation de
 
 Pour financer ces deux dispositifs et notamment le DAR, l’office a utilisé en 2024 la trésorerie pour un montant de 11,5 M€. Cette situation permet ainsi de ramener la trésorerie de l’opérateur à un niveau plus bas mais suffisant pour assurer le fonctionnement de l’établissement. Ainsi, sur la période 2022-2024, le montant de la trésorerie de l’ONAC-VG a connu une importante diminution en passant de 60,2 M€ à 29,3 M€. Enfin, le fonds de roulement de l’opérateur observe une diminution entre 2023 et 2024, passant de 29,5 M€ à 19 M€ en fin de gestion 2024.
 
-###### ONAC-VG – Évolution, de 2022 à 2024, des principaux agrégats financiers (en M€)
-
 <!-- tableau id=p039-t464 pages=39 -->
-ONAC-VG – Évolution, de 2022 à 2024, des principaux agrégats financiers (en M€)
+- **Titre** : ONAC-VG – Évolution, de 2022 à 2024, des principaux agrégats financiers (en M€)
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -823,9 +803,9 @@ ONAC-VG – Évolution, de 2022 à 2024, des principaux agrégats financiers (en
 | › Trésorerie | 60,2 | 40,9 | 29,3 |
 | › Prélèvement sur trésorerie |  | 19,31 | 11,5 |
 | › Abondement sur trésorerie | 35,1 |  |  |
-<!-- /tableau -->
 
-Source : ministère des armées, compte financier de l’ONAC-VG
+- **Source** : ministère des armées, compte financier de l’ONAC-VG
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -834,17 +814,15 @@ Source : ministère des armées, compte financier de l’ONAC-VG
 
 La trajectoire des effectifs de l’établissement est inscrite au COP 2022-2026 de l’INI signé le 23 février 2022. Les effectifs de l’établissement sont prévus à 410 ETPT sur cette période et le plafond fixé en LFI 2024 s’établit à 410 ETPT, en conformité avec le plafond d’emploi des effectifs inscrit dans le COP 2022-2026.
 
-###### trajectoire des effectifs inscrits au COP 2022-2026 de l’INI
-
 <!-- tableau id=p040-t247 pages=40 -->
-trajectoire des effectifs inscrits au COP 2022-2026 de l’INI
+- **Titre** : trajectoire des effectifs inscrits au COP 2022-2026 de l’INI
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
 | Effectifs à temps plein sous plafond | 410 | 410 | 410 | 410 | 410 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 Les prévisions d’effectifs de l’INI au 31 décembre 2024 s’élèvent à 380 ETPT sous plafond, soit 30 ETPT de moins par rapport au plafond d’emplois de la LFI 2024. Comme en 2023, cet écart s’explique par les difficultés récurrentes rencontrées par l’établissement pour le recrutement des personnels paramédicaux (personnel aide-soignant et infirmier). Cette situation, comme cela avait été mentionné l’année passée, justifie que l’INI entreprenne une politique de ressources humaines ambitieuse pour renforcer son attractivité et la fidélisation de ses agents.
 

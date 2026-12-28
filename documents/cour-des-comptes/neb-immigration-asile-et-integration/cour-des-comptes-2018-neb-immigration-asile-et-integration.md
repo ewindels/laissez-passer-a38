@@ -247,10 +247,8 @@ Pour l’ensemble de la mission, la comparaison entre la programmation initiale 
 <!-- p. 17 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 17 -->
 
-##### Tableau n° 1 : Programmation de la Mission IAI
-
 <!-- tableau id=p017-t217 pages=17 -->
-Tableau n° 1 :  Programmation de la Mission IAI
+- **Titre** : Tableau n° 1 :  Programmation de la Mission IAI
 
 | En M€ (hors fonds de concours) | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | Écart LFI 2017/LFI 2018 › AE | Écart LFI 2017/LFI 2018 › CP | Ecart Exécution 2017 /LFI 2018 › AE | Ecart Exécution 2017 /LFI 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -266,9 +264,9 @@ Tableau n° 1 :  Programmation de la Mission IAI
 | Action 14 - Naturalisation et accès à la nationalité | 0,9 | 1,0 | 0,8 | 1,0 | 1,1 | 1,0 | 13% | 2% | 28% | 5% |
 | Action 15 - Action d'intégration des réfugiés | 26,7 | 26,7 | 25,6 | 25,6 | 43,2 | 43,2 | 61% | 61% | 69% | 69% |
 | Action 16 - Accompagnement du plan de traitement des foyers de travailleurs | 8,5 | 8,5 | 4,8 | 4,8 | 8,5 | 8,5 | 0% | 0% | 79% | 79% |
-<!-- /tableau -->
 
-Source : NEB 2017 et DGEF février 2019
+- **Source** : NEB 2017 et DGEF février 2019
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -288,10 +286,8 @@ La programmation initiale de la mission Immigration, Asile et Intégration a con
 
 ### 1.2 La gestion des crédits et sa régularité
 
-##### Tableau n° 2 : Mouvements de crédits de la mission IAI
-
 <!-- tableau id=p019-t224 pages=19 -->
-Tableau n° 2 :  Mouvements de crédits de la mission IAI
+- **Titre** : Tableau n° 2 :  Mouvements de crédits de la mission IAI
 
 | En M€ | Programme 303 › AE | Programme 303 › CP | Programme 104 › AE | Programme 104 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -310,9 +306,9 @@ Tableau n° 2 :  Mouvements de crédits de la mission IAI
 | Crédits disponibles | 1 238,55 | 1 277,53 | 323,63 | 323,97 | 1 562,31 | 1 601,64 |
 | Crédits consommés | 1 221,10 | 1 251,88 | 302,99 | 303,04 | 1 524,09 | 1 554,92 |
 | Solde | 17,46 | 25,66 | 20,63 | 20,93 | 38,22 | 46,72 |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -325,10 +321,8 @@ Pour le programme 303, la totalité de la réserve de précaution a été dégel
 
 Pour le programme 104, la loi de finances rectificative du 10 décembre 2018 a annulé la réserve au profit de l’action 02 du programme 303, afin également de financer les dépenses d’ADA.
 
-##### Tableau n° 3 : Évolution de la réserve de précaution
-
 <!-- tableau id=p020-t396 pages=20 -->
-Tableau n° 3 :  Évolution de la réserve de précaution
+- **Titre** : Tableau n° 3 :  Évolution de la réserve de précaution
 
 | en M€ | Programme 303 › AE | Programme 303 › CP | Programme 104 › AE | Programme 104 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -340,9 +334,9 @@ Tableau n° 3 :  Évolution de la réserve de précaution
 | Solde | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | › % d'annulation | 100% | 100% | 100% | 100% | 100% | 100% |
 | % de restitution | 100% | 100% | 100% | 100% | 100% | 100% |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 Si la hausse non anticipée de la demande d’asile peut constituer un aléa de gestion justifiant la levée de la réserve, le caractère chronique de cette sous-évaluation relativise la portée de cette justification avancée par l’administration.
 
@@ -395,10 +389,8 @@ En 2018, le montant des fonds de concours programmés a augmenté significativem
 <!-- p. 23 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 23 -->
 
-##### Tableau n° 4 : Évolution de la ressource issue des fonds de concours
-
 <!-- tableau id=p023-t190 pages=23 -->
-Tableau n° 4 : Évolution de la ressource issue des fonds de concours
+- **Titre** : Tableau n° 4 : Évolution de la ressource issue des fonds de concours
 
 | En M€ | Programmation initiale17 | Programmation initiale17 | Programmation initiale revue18 | Programmation initiale revue18 | Exécution19 | Exécution19 › FDC rattachés au cours de l'exercice | Exécution19 › FDC rattachés au cours de l'exercice | Exécution19 › FDC exécutés au cours de l'exercice | Exécution19 › FDC exécutés au cours de l'exercice |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -406,9 +398,9 @@ Tableau n° 4 : Évolution de la ressource issue des fonds de concours
 | Programme 104 | 41,1 | 41,1 | 89,3 | 89,5 |  | 54,6 | 54,8 | 34,1 | 33,9 |
 | Programme 303 | 41,0 | 41,0 | 62,8 | 72,3 |  | 61,4 | 70,9 | 50,9 | 53,8 |
 | Total mission | 82,1 | 82,1 | 152,1 | 161,8 |  | 116,0 | 125,7 | 85,0 | 87,7 |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 Il s’avère difficile de suivre l’emploi et la destination de ces fonds ainsi que les différences entre les montants attendus dans la programmation initiale, les crédits effectivement rattachés durant l’exercice et les crédits exécutés.
 
@@ -444,10 +436,8 @@ L’exécution de la mission Immigration, Asile et Intégration conduit à une s
 
 Un fort dépassement sur le programme 303 (+ 10 % en AE et + 9 % en CP hors fonds de concours) est relevé, compensé par une sous-exécution du programme 104 (- 5% en AE et - 4% en CP). Ces écarts résultent principalement de la sur-exécution de la dépense d’ADA.
 
-##### Tableau n° 5 : Mission IAI - LFI et exécution 2018 (en M€)
-
 <!-- tableau id=p025-t412 pages=25 -->
-Tableau n° 5 :  Mission IAI - LFI et exécution 2018 (en M€)
+- **Titre** : Tableau n° 5 :  Mission IAI - LFI et exécution 2018 (en M€)
 
 | En M€ | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Ecart LFI/Exécution › AE | Ecart LFI/Exécution › CP | Ecart LFI/Exécution › AE | Ecart LFI/Exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,9 +447,9 @@ Tableau n° 5 :  Mission IAI - LFI et exécution 2018 (en M€)
 | Mission IAI (HFDC) | 1 350,1 | 1 380,8 | 1 439,1 | 1 467,2 | 7% | 6% | 89,01 | 86,37 |
 | P303 (HFDC) | 1 068,3 | 1 099,1 | 1 170,2 | 1 198,1 | 10% | 9% | 101,82 | 98,98 |
 | P104 (HFDC) | 281,7 | 281,7 | 268,9 | 269,1 | -5% | -4% | -12,81 | -12,61 |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 [^20]: 20 Les fonds de concours intégrés en LFI correspondent à l’ensemble des fonds de concours et reports de fonds de concours rattachés à la mission au cours de l’exercice. En exécution, les dépenses issues des fonds de concours effectivement liquidées sont recensées. Cette précision vaut pour l’ensemble des données budgétaires « LFI 2018 » présentées dans les tableaux n°5 à n°15.
 
@@ -477,10 +467,8 @@ Analysée par titre de dépenses, la mission se caractérise par le poids de la 
 
 L’exécution du programme 303 conduit à un dépassement de 101,8 M€ en AE et 99 M€ en CP, hors fonds de concours. Ce dépassement est légèrement inférieur après intégration des fonds de concours. Cette sur-exécution est essentiellement attribuable à l’action 02, « Garantie de l’exercice du droit d’asile » (+ 103 M€ en AE et + 101 M€ en CP).
 
-##### Tableau n° 6 : Programme 303 – LFI et Exécution 2018 (en M€)
-
 <!-- tableau id=p027-t302 pages=27 -->
-Tableau n° 6 : Programme 303 – LFI et Exécution 2018 (en  M€)
+- **Titre** : Tableau n° 6 : Programme 303 – LFI et Exécution 2018 (en  M€)
 
 | En M€ | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Écart en euro › AE | Écart en euro › CP | Écart en % › AE | Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,10 +478,8 @@ Tableau n° 6 : Programme 303 – LFI et Exécution 2018 (en  M€)
 
 ###### 1.3.1.1 Action 01 « Circulation des étrangers et politique des visas »
 
-##### Tableau n° 7 : Action 01 - LFI et Exécution 2018 (en M€)
-
 <!-- tableau id=p027-t439 pages=27 -->
-Tableau n° 7 :  Action 01 - LFI et Exécution 2018 (en M€)
+- **Titre** : Tableau n° 7 :  Action 01 - LFI et Exécution 2018 (en M€)
 
 | En M€ | + | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en € › AE | Exécution 2018 › Écart en € › CP | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,9 +487,9 @@ Tableau n° 7 :  Action 01 - LFI et Exécution 2018 (en M€)
 | Action 1 | politiques des visas | 0,5 |  | 0,0 | 0,0 |  | - 0,5 | -99% |  |
 | Action 1 (HFDC) | Circulation des étrangers et politiques des visas | 0,5 | 0,5 | 0,0 | 0,0 | - 0,5 | - 0,5 | -99% | -99% |
 | UB1 | Fonctionnement administration des visas | 0,5 | 0,5 | 0,0 | 0,0 | - 0,5 | - 0,5 | -99% | -99% |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 La sous-exécution de l’action 01 (titre 3) résulte de l’absence de signature d’un avenant à la convention de délégation de gestion du parc informatique du système d’information lié à la procédure des visas (système d’information entre la DGEF et le Ministère de l’Europe et des Affaires Étrangères).
 
@@ -512,10 +498,8 @@ La sous-exécution de l’action 01 (titre 3) résulte de l’absence de signatu
 
 ###### 1.3.1.2 Action 02 « Garantie de l’exercice du droit d’asile »
 
-##### Tableau n° 8 : Action 02 - LFI et Exécution 2018 (en M€)
-
 <!-- tableau id=p028-t221 pages=28 -->
-Tableau n° 8 :  Action 02 - LFI et Exécution 2018 (en M€)
+- **Titre** : Tableau n° 8 :  Action 02 - LFI et Exécution 2018 (en M€)
 
 | En M€ › Action 2 | En M€ › Garantie de l'exercice du droit | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -528,9 +512,9 @@ Tableau n° 8 :  Action 02 - LFI et Exécution 2018 (en M€)
 | UB7 | OFPRA | 69,9 | 69,9 | 67,9 | 67,9 | - 2,0 | - 2,0 | -3% | -3% |
 | UB14 | Aides aux communes pour places d'hébergement d’urgence | - | - | 0,0 | 0,0 | 0,0 | 0,0 | n.a. | n.a. |
 | FDC | FDC Action 02 | 21,9 | 27,2 | 21,9 | 23,5 | 0 | -3,7 | - | -14% |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 L’action 02 du programme 303 concentre 86% des crédits programmés en loi de finances initiale et 89 % des crédits exécutés. En son sein les dépenses d’ADA représentent 28 % des crédits programmés et 35 % des crédits exécutés.
 
@@ -554,10 +538,8 @@ La sous-exécution des autres UB de l’action 02 résulte pour l’essentiel de
 
 ###### 1.3.1.3 Action 03 – « Lutte contre l’immigration irrégulière »
 
-##### Tableau n° 9 : Action 03 - LFI et Exécution 2018 (en M€)
-
 <!-- tableau id=p030-t222 pages=30 -->
-Tableau n° 9 :  Action 03 - LFI et Exécution 2018 (en M€)
+- **Titre** : Tableau n° 9 :  Action 03 - LFI et Exécution 2018 (en M€)
 
 | En M€ | + | LFI 201818 | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en euro | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -569,9 +551,9 @@ Tableau n° 9 :  Action 03 - LFI et Exécution 2018 (en M€)
 | UB11 | Prise en charge sanitaire des personnes en CRA |  | 8,1 | 8,1 | 10,8 | 10,8 |  | 2,7 | 2,7 |  | 34% | 34% |
 | UB12 | Eloignement |  | 30,7 | 30,7 | 22,5 | 22,0 |  | -8,2 | -8,7 |  | -27% | -28% |
 | FDC | FDC Action 03 |  | 29,4 | 29,4 | 21,9 | 21,9 |  | -7,5 | -7,5 |  | -26% | -26% |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 L’action 03, « Lutte contre l’immigration irrégulière », connaît une sur-exécution de 0,6 M€ en AE et 3,6 M€ en CP (hors fonds de concours). Par UB, cet écart résulte principalement des facteurs suivants :
 
@@ -586,10 +568,8 @@ Les ressources issues des fonds de concours rattachés à l’action 03 sont sou
 
 ###### 1.3.1.4 Action 04 – « Soutien »
 
-##### Tableau n° 10 : Action 04 - LFI et Exécution 2018 (en M€)
-
 <!-- tableau id=p031-t412 pages=31 -->
-Tableau n° 10 :  Action 04 - LFI et Exécution 2018 (en M€)
+- **Titre** : Tableau n° 10 :  Action 04 - LFI et Exécution 2018 (en M€)
 
 | En M€ | + |  | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Écart en € | Exécution 2018 › AE | Exécution 2018 › Écart en € | Exécution 2018 › Écart en € › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -600,9 +580,9 @@ Tableau n° 10 :  Action 04 - LFI et Exécution 2018 (en M€)
 |  |  | Systèmes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | UB13 |  | d’information | 30,0 |  | 30,0 | 28,9 |  | 31,5 |  | - 1,1 |  | 1,5 |  | -4% |  | 5% |
 | FDC | FDC Action 04 |  | 10,1 | 14,3 |  | 7,3 | 8,4 |  | - 2,8 |  | - 5,9 |  | -28% |  | -41% |  |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 La sous-exécution en AE (1,63 M€) et la sur-exécution en CP (+ 1,2 M€), hors fonds de concours, résulte pour l’essentiel de l’avancement différencié des projets informatiques associés au programme.
 
@@ -611,10 +591,8 @@ La sous-exécution en AE (1,63 M€) et la sur-exécution en CP (+ 1,2 M€), ho
 
 ###### 1.3.1.5 Par titre de dépenses, une sur-exécution des dépenses d’intervention correspondant à l’ADA
 
-##### Tableau n° 11 : Programme 303 - LFI et Exécution 2018 (en M€ hors fonds de concours)
-
 <!-- tableau id=p032-t247 pages=32 -->
-Tableau n° 11 :  Programme 303 - LFI et Exécution 2018 (en M€ hors fonds de concours)
+- **Titre** : Tableau n° 11 :  Programme 303 - LFI et Exécution 2018 (en M€ hors fonds de concours)
 
 | Titre | LFI 2018 › AE | LFI 2018 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Evolution › AE | Evolution › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -622,27 +600,25 @@ Tableau n° 11 :  Programme 303 - LFI et Exécution 2018 (en M€ hors fonds de 
 | 5 | 15,6 | 14,3 | 14,6 | 13,3 | -0,95 | -1,00 | -6% | -7% |
 | 6 | 896,2 | 928,6 | 1004,8 | 1035,8 | 108,56 | 107,13 | 12% | 12% |
 | Total | 1068,3 | 1099,1 | 1170,2 | 1198,1 | 101,82 | 98,98 | 10% | 9% |
-<!-- /tableau -->
 
-Source :DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 L’analyse de l’exécution du programme 303, par titre de dépenses et hors fonds de concours, confirme la prépondérance de la dépense d’intervention (ATA/ADA et dépenses d’hébergement) et sa responsabilité dans la sur-exécution du programme.
 
 #### 1.3.2 Un programme 104 sous-exécuté et mobilisé au bénéfice du programme 303
 
-##### Tableau n° 12 : – Programme 104 - LFI et Exécution 2018 (en M€)
-
 <!-- tableau id=p032-t487 pages=32 -->
-Tableau n° 12 : – Programme 104 - LFI et Exécution 2018 (en M€)
+- **Titre** : Tableau n° 12 : – Programme 104 - LFI et Exécution 2018 (en M€)
 
 | En M€ | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P104 | 336,4 | 336,5 | 303,0 | 303,0 | - 33,4 | - 33,5 | -10% |  | -10% |
 | P104 |  |  |  |  |  |  |  |  | - |
 | (HFDC) | 281,7 | 281,7 | 268,9 | 269,1 | - 12,8 | - 12,6 |  | -4,5% | 4,5% |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 Le programme 104 est sous-exécuté à hauteur de 12,8 M€ en AE et 12,6 M€ en CP. Cette sous-exécution est aggravée après intégration des fonds de concours et s’établit à 33,4 M€ en AE et 33,5 M€ en CP. La sous-exécution hors fonds de concours a pour raison principale la mobilisation de crédits au bénéfice du programme 303 afin de couvrir les dépassements d’ADA. La sous-exécution de dépenses issues des fonds de concours résulte de difficultés spécifiques liées à l’insuffisance de demandes de paiements des opérateurs des dispositifs d’intégration et d’accompagnement des étrangers.
 
@@ -651,10 +627,8 @@ Le programme 104 est sous-exécuté à hauteur de 12,8 M€ en AE et 12,6 M€ e
 
 ###### 1.3.2.1 Action 11 – « Actions nationales d'accueil des étrangers primo-arrivants et de formation linguistique »
 
-##### Tableau n° 13 : Action 11 - LFI et Exécution 2018 (en M€)
-
 <!-- tableau id=p033-t271 pages=33 -->
-Tableau n° 13 :  Action 11 - LFI et Exécution 2018 (en M€)
+- **Titre** : Tableau n° 13 :  Action 11 - LFI et Exécution 2018 (en M€)
 
 | En M€ | + | LFI 201818 › AE | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 › CP |  | AE | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % › AE |  | Exécution 2018 › Écart en % › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -662,9 +636,9 @@ Tableau n° 13 :  Action 11 - LFI et Exécution 2018 (en M€)
 | Action 11 (HFDC) | Actions nationales d'accueil des étrangers primo-arrivants et de formation linguistique | 190,5 | 190,5 | 184,1 | 184,1 |  | - 6,4 |  | - 6,4 | -3% |  | -3% |  |
 | UB1 | OFII (titre 3 + titre 6) | 190,5 | 190,5 | 184,1 |  | 184,1 |  | - 6,4 | - 6,4 |  | -3% |  | -3% |
 | FDC | FDC Action 11 | 7,3 | 7,3 | 6,6 |  | 6,6 |  | - 0,7 | - 0,7 |  | -10% |  | -10% |
-<!-- /tableau -->
 
-Source : DGEF février 2019
+- **Source** : DGEF février 2019
+<!-- /tableau -->
 
 L’action 11, hors fonds de concours, a été légèrement sous-exécutée. L’écart correspond pour l’essentiel aux crédits mis en réserve, annulés en loi de finances rectificative et redéployés au bénéfice du programme 303.
 
@@ -675,10 +649,8 @@ Cette action finance la subvention pour charges de service public de l’OFII (1
 
 ###### 1.3.2.2 Action 15 – « Action d’intégration des réfugiés »
 
-##### Tableau n° 14 : Action 15 - LFI et Exécution 2018 (en M€)
-
 <!-- tableau id=p034-t222 pages=34 -->
-Tableau n° 14 :  Action 15 - LFI et Exécution 2018 (en M€)
+- **Titre** : Tableau n° 14 :  Action 15 - LFI et Exécution 2018 (en M€)
 
 | En M€ | En M€ | En M€ | En M€ › Action d'intégration | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Exécution 2018 | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -690,9 +662,9 @@ Tableau n° 14 :  Action 15 - LFI et Exécution 2018 (en M€)
 |  |  |  | Activités spécifiques d'intégration des |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | UB6 |  | réfugiés | 8,3 |  | 8,3 | 9,0 |  | 9,0 |  | 0,7 |  | 0,7 |  | 8% |  | 8% |
 | › FDC |  | FDC Action 15 |  | 33,8 | 33,9 |  | 17,6 | 17,6 |  | - 16,2 |  | - 16,4 |  | -48% |  | -48% |  |
-<!-- /tableau -->
 
-Source : DGEF février 2019
+- **Source** : DGEF février 2019
+<!-- /tableau -->
 
 L’action 15 présente le niveau de sous-exécution le plus important du programme 104 (-25% en AE et en CP en y intégrant les fonds de concours). Cette situation résulte de l’annulation de crédits opérés par le décret n°2018-929 du 29 octobre 2018 portant virement de crédits (-2,3 M€ en AE et en CP) à laquelle s’est ajoutée l’annulation des crédits gelés (- 0,55 M€ en AE et en CP).
 
@@ -705,10 +677,8 @@ L’action 15 a également le niveau le plus important de sous-exécution des re
 
 ###### 1.3.2.3 Les autres actions du programme 104
 
-##### Tableau n° 15 : Action 12, 14 et 16 - LFI et Exécution 2018 (en M€)
-
 <!-- tableau id=p035-t222 pages=35 -->
-Tableau n° 15 :  Action 12, 14 et 16 - LFI et Exécution 2018 (en M€)
+- **Titre** : Tableau n° 15 :  Action 12, 14 et 16 - LFI et Exécution 2018 (en M€)
 
 | En M€ | + | LFI 201818 › AE | LFI 201818 | LFI 201818 › CP | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | Exécution 2018 | Exécution 2018 › Écart en euro › AE | Exécution 2018 › Écart en euro | Exécution 2018 › Écart en euro › CP | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › AE | Exécution 2018 › Écart en % | Exécution 2018 › Écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,9 +688,9 @@ Tableau n° 15 :  Action 12, 14 et 16 - LFI et Exécution 2018 (en M€)
 | Action 14 (HFDC) | Naturalisation et accès à la nationalité | 1,1 | 1,0 |  | 1,0 | 1,0 |  | - 0,1 |  | - 0,0 |  | -3% |  | -1% |  |
 | Action 16 | Accompagnement du plan de traitement des foyers de travailleurs | 8,5 | 8,5 |  | 7,9 | 7,9 |  | - 0,7 |  | - 0,7 |  | -8% |  | -8% |  |
 | Action 16 (HFDC) | Accompagnement du plan de traitement des foyers de travailleurs | 8,5 | 8,5 |  | 7,9 | 7,9 |  | - 0,7 |  | - 0,7 |  | -8% |  | -8% |  |
-<!-- /tableau -->
 
-Source : DGEF février 2019
+- **Source** : DGEF février 2019
+<!-- /tableau -->
 
 L’action 12, hors fonds de concours, présente une légère sous-exécution (- 2,7 M€ en AE et -2,5 M€ en CP) due à l’annulation de crédits (0,6 M€ en AE et en CP) opérée par le décret de virement au bénéfice du programme 303 ainsi qu’à l’annulation des crédits gelés par la loi de finances rectificative pour 2018.
 
@@ -820,18 +790,16 @@ Source : DGEF février 2019
 
 Au 31 décembre 2018, les « restes à payer »24 s’élèvent à 145 M€ pour le programme 303 et 0,4 M€ pour le programme 104.
 
-##### Tableau n° 16 : Mission IAI – Engagements non couverts par des paiements
-
 <!-- tableau id=p038-t311 pages=38 -->
-Tableau n° 16 :  Mission IAI – Engagements non couverts par des paiements
+- **Titre** : Tableau n° 16 :  Mission IAI – Engagements non couverts par des paiements
 
 | En M€ | Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP de couverture 2019 | CP de couverture au-delà de 2019 |
 | --- | --- | --- | --- |
 | P303 | 154,9 | 42,8 | 112,1 |
 | P104 | 0,7 | 0,5 | 0,2 |
-<!-- /tableau -->
 
-Source : DGEF février 2019
+- **Source** : DGEF février 2019
+<!-- /tableau -->
 
 Pour le programme 303, l’échéancier des CP à couvrir porte sur :
 
@@ -854,10 +822,8 @@ Aux « restes à payer » et AENE devraient s’ajouter, au regard de la sous-ex
 
 #### 1.4.2 Un dépassement en exécution du plafond fixé par la LPFP 2018-2022 et un risque d’insoutenabilité budgétaire à moyen terme
 
-##### Tableau n° 17 : Mission IAI – LPFP 2018-2022 et exécution 2018 (en M€)
-
 <!-- tableau id=p039-t262 pages=39 -->
-Tableau n° 17 :  Mission IAI – LPFP 2018-2022 et exécution 2018 (en M€)
+- **Titre** : Tableau n° 17 :  Mission IAI – LPFP 2018-2022 et exécution 2018 (en M€)
 
 | En CP (M€) | 2018 |
 | --- | --- |
@@ -868,9 +834,9 @@ Tableau n° 17 :  Mission IAI – LPFP 2018-2022 et exécution 2018 (en M€)
 | Fonds de concours et attribution de produits (d) | 87,70 |
 | Exécution 2018 hors fonds de concours et pensions (c-d-e) | 1467,20 |
 | Écart Exécution-LPFP | \+86,40 |
-<!-- /tableau -->
 
-Source : DGEF février 2019
+- **Source** : DGEF février 2019
+<!-- /tableau -->
 
 Les plafonds de l’année 2018 coïncidant avec ceux présentés dans le cadre de la LFI 2018, l’exécution de la mission Immigration, Asile et Intégration conduit à un dépassement du plafond de la LPFP de 86,4 M€.
 
@@ -914,10 +880,8 @@ Or les crédits initialement inscrits en LFI sur ces deux postes de dépenses on
 
 Le tableau ci-après retrace les dépenses relatives à l’ADA et au logement des demandeurs depuis 2012.
 
-##### Tableau n° 18 : Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile (en CP, en M€)
-
 <!-- tableau id=p041-t422 pages=41 -->
-Tableau n° 18 :  Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile (en CP, en M€)
+- **Titre** : Tableau n° 18 :  Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile (en CP, en M€)
 
 | en M€ › Année | HU › LFI | HU › Exécution | CADA › LFI | CADA › Exécution | ATA › LFI | ATA › Exécution | ADA › LFI | ADA › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,9 +892,9 @@ Tableau n° 18 :  Les dépenses d’hébergement et de prise en charge financiè
 | 2016 | 111,5 | 139,2 | 265 | 237,7 | 0 | 30 | 148,8 | 316,1 |
 | › 2017 | 171,4 | 268, 9 (*) | 280 | 273,7 | 0 | 177,3 | 220 | 348,8 |
 | 2018 | 300,3 | 302,8 (*) | 295,8 | 286,5 | 0 | 9,9 | 317,7 | 424,2 |
-<!-- /tableau -->
 
-Source : DGEF, février 2019 (*) inclus les fonds de concours
+- **Source** : DGEF, février 2019 (*) inclus les fonds de concours
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -939,10 +903,8 @@ Source : DGEF, février 2019 (*) inclus les fonds de concours
 
 #### 2.1.1 La hausse continue de la demande d’asile depuis 2008
 
-##### Tableau n° 19 : L’augmentation de la demande d’asile enregistrée à l’OFPRA (inclus premières demandes et réexamens)26
-
 <!-- tableau id=p042-t282 pages=42 -->
-Tableau n° 19 : L’augmentation de la demande d’asile enregistrée à l’OFPRA (inclus premières demandes et réexamens)26
+- **Titre** : Tableau n° 19 : L’augmentation de la demande d’asile enregistrée à l’OFPRA (inclus premières demandes et réexamens)26
 
 | Année | Nb de premières demandes d’asile | Évolution par rapport à l’année précédente |
 | --- | --- | --- |
@@ -957,9 +919,9 @@ Tableau n° 19 : L’augmentation de la demande d’asile enregistrée à l’OF
 | 2016 | 85 725 | \+6,5% |
 | 2017 | 100 755 | \+17,0% |
 | 2018 | 122 743 | \+21,8% |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 L’augmentation de près de 188 % de la demande d’asile entre 2008 et 2018, soit une croissance annuelle moyenne de 11,6%, a eu des conséquences sur les dispositifs de prise en charge des demandeurs.
 
@@ -978,10 +940,8 @@ Comme l’indique le tableau présenté ci-dessous, 122 743 dossiers de demandes
 
 La hausse des demandes à l’OFPRA est légèrement plus importante qu’en 2017 (+ 17 % par rapport à 2016) et s’approche de l’augmentation « record » connue en 2015 par rapport à 2014, qui était de 22 %.
 
-##### Tableau n° 20 : Les demandes d’asile enregistrées à l’OFPRA
-
 <!-- tableau id=p043-t462 pages=43 -->
-Tableau n° 20 : Les demandes d’asile enregistrées à l’OFPRA
+- **Titre** : Tableau n° 20 : Les demandes d’asile enregistrées à l’OFPRA
 
 |  | 2015 | 2016 | 2017 | 2018 (provisoire) | Évolution 2018-2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -990,9 +950,9 @@ Tableau n° 20 : Les demandes d’asile enregistrées à l’OFPRA
 | Total des premières demandes | 74 468 | 77 886 | 93 320 | 113 322 | \+ 21.4 % |
 | Réexamens | 5 607 | 7 355 | 7 525 | 9 421 | \+ 25.2 % |
 | Total des demandes | 80 075 | 85 726 | 100 755 | 122 743 | \+ 21.8 % |
-<!-- /tableau -->
 
-Source : DGEF, janvier 2019
+- **Source** : DGEF, janvier 2019
+<!-- /tableau -->
 
 ###### Les demandes déposées dans les guichets uniques pour demandeurs d’asile
 
@@ -1007,10 +967,8 @@ En l’occurrence, le nombre de demandes déposées dans les GUDA a progressé d
 
 Au total pour 2018, le système informatique asile, créé par la loi du 29 juillet 2015, indique les données suivantes au 31 décembre 2018 s’agissant des premières demandes.
 
-##### Tableau n° 21 : Premières demandes enregistrées dans le SI asile au 31/12/2018 (hors réexamens)
-
 <!-- tableau id=p044-t418 pages=44 -->
-Tableau n° 21 :  Premières demandes enregistrées dans le SI asile au 31/12/2018 (hors réexamens)
+- **Titre** : Tableau n° 21 :  Premières demandes enregistrées dans le SI asile au 31/12/2018 (hors réexamens)
 
 | Type de procédure | Profil des demandeurs d’asile | 2018 |
 | --- | --- | --- |
@@ -1026,9 +984,9 @@ Tableau n° 21 :  Premières demandes enregistrées dans le SI asile au 31/12/20
 |  | Majeurs | 109 770 |
 | Total demandes | Mineurs accompagnants | 19 180 |
 |  | Total | 128 890 |
-<!-- /tableau -->
 
-Source : SI asile
+- **Source** : SI asile
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 45 -->
@@ -1130,10 +1088,8 @@ Les CAES ont été créés dans le cadre de l’instruction du 4 décembre 2017 
 
 #### 2.3.1 L’augmentation des dépenses liées au versement de l’ADA
 
-##### Tableau n° 22 : Les dotations initiales inscrites en LFI pour l’ATA/ADA
-
 <!-- tableau id=p050-t296 pages=50 -->
-Tableau n° 22 : Les dotations initiales inscrites en LFI pour l’ATA/ADA
+- **Titre** : Tableau n° 22 : Les dotations initiales inscrites en LFI pour l’ATA/ADA
 
 | En M€ | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2018/2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1239,10 +1195,8 @@ L’augmentation du plafond d’emplois des deux opérateurs cache une grande di
 
 275 % alors que l’augmentation du schéma d’emploi n’a été que de 20,24 %.
 
-##### Tableau n° 23 : Les plafonds d’emplois prévus et exécutés par les opérateurs
-
 <!-- tableau id=p055-t245 pages=55 -->
-Tableau n° 23 : Les plafonds d’emplois prévus et exécutés par les opérateurs
+- **Titre** : Tableau n° 23 : Les plafonds d’emplois prévus et exécutés par les opérateurs
 
 | OFII en ETPT | 2015 | 2016 | 2017 | 2018 | OFPRA en ETPT | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1250,9 +1204,9 @@ Tableau n° 23 : Les plafonds d’emplois prévus et exécutés par les opérate
 | Plafond |  |  | 1024 | 1080, | Plafond d'emplois exécuté | 518 | 620 | 773 | 781,9 |
 | d'emplois | 799 | 919 |  |  |  |  |  |  |  |
 | exécuté |  |  |  | 5 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : DGEF, février 2019
+- **Source** : DGEF, février 2019
+<!-- /tableau -->
 
 #### 3.1.2 Les méthodes de travail
 
@@ -1415,10 +1369,8 @@ Le délai médian est de 112 jours en 2018 selon l’OFPRA contre 145 en 2017. I
 
 En ce qui concerne le délai théorique, il s’est dégradé, passant de 4 mois et 2 jours (4,1 mois) à 5 mois et 14 jours (5,5 mois).
 
-##### Tableau n° 24 : Évolution des délais moyens, des délais médians et des délais théoriques
-
 <!-- tableau id=p062-t245 pages=62 -->
-Tableau n° 24 :  Évolution des délais moyens, des délais médians et des délais théoriques
+- **Titre** : Tableau n° 24 :  Évolution des délais moyens, des délais médians et des délais théoriques
 
 | (en jour) | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -1439,10 +1391,8 @@ Le traitement des flux entrants a entraîné une reconstitution du stock des dem
 <!-- p. 63 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 63 -->
 
-##### Tableau n° 25 : Principaux indicateurs relatifs au stock
-
 <!-- tableau id=p063-t194 pages=63 -->
-Tableau n° 25 : Principaux indicateurs relatifs au stock
+- **Titre** : Tableau n° 25 : Principaux indicateurs relatifs au stock
 
 |  | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -1450,27 +1400,25 @@ Tableau n° 25 : Principaux indicateurs relatifs au stock
 | Age moyen du stock | 128 jours (4,2 mois) | 159,5 jours (5,3 mois) | 114 jours (3,7 mois) | 117,7 jours (3,8 mois) |
 | Age médian du stock | 77 jours | 117 jours | 76 jours | 85 jours |
 | Part des dossiers de plus d’un an | 8,2 % | 8,8 % | 4,8 % | 3,1 % |
-<!-- /tableau -->
 
-Source : DGEF, OFPRA, mars 2019
+- **Source** : DGEF, OFPRA, mars 2019
+<!-- /tableau -->
 
 La performance globale de l’office s’est améliorée en termes de décisions rendues (Cf. tableau ci-dessus).
 
 En 2018, l’OFPRA a traité la quasi-totalité des flux 2018. L’office a atteint sur ce point l’objectif qui lui a été fixé dans le cadre de son contrat d’objectifs et de performance 2016-2018 dans un contexte d’augmentation continue du nombre de dossiers déposés.
 
-##### Tableau n° 26 : Nombre de décisions rendues par an et dossiers en cours d’instruction
-
 <!-- tableau id=p063-t485 pages=63 -->
-Tableau n° 26 :  Nombre de décisions rendues par an et dossiers en cours d’instruction
+- **Titre** : Tableau n° 26 :  Nombre de décisions rendues par an et dossiers en cours d’instruction
 
 |  | 2015 | 2016 | 2017 | 2018 | 2018/2018 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de décision prises | 80 014 | 89 919 | 115 094 | 122 000 | 52,5 % |
 | Dossiers en cours d’instruction au 31/12/ | 32 288 | 35 300 | 30 296 | 42 528 | 31,7 % |
 | Flux de l’année | 80 075 | 85 576 | 100 755 | 123 625 | 53 % |
-<!-- /tableau -->
 
-Source : DGEF et OFPRA, mars 2019
+- **Source** : DGEF et OFPRA, mars 2019
+<!-- /tableau -->
 
 Les délais de traitement n’atteignent pas, en 2018, les objectifs fixés par le Gouvernement (trois mois puis deux mois). Selon la DGEF, le délai d’instruction devrait continuer à se réduire en 2019, pour tenir l’objectif de deux mois.
 
@@ -1535,10 +1483,8 @@ Ces moyennes cachent néanmoins de fortes disparités géographiques et temporel
 
 MISSION IMMIGRATION, ASILE ET INTEGRATION 67
 
-#### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p067-t202 pages=67 -->
-Annexe n° 1 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 1 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | °N° | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* | Commentaire de suivi |
 | --- | --- | --- | --- | --- |
@@ -1547,7 +1493,7 @@ Annexe n° 1 :  Suivi des recommandations formulées au titre de l’exécution 
 | 3 | (DGEF) : Afin de réduire les délais d’examen de la situation des demandeurs d’asile et le coût de ces procédures, accélérer l’enregistrement des demandeurs et renforcer l’échange de communication entre les « guichets uniques » et l’OFPRA .en amont de la procédure d’instruction. | Totalement mise en œuvre | Mise en œuvre incomplète | Dans l’attente des résultats d’une enquête en cours d’instruction par la Cour des compte et dédiée à la question spécifique du délai de traitement de la demande d’asile, cette recommandation est suspendue. |
 | 4** | (DGEF, DEPAFI, direction du budget) : Poursuivre l’apurement de la dette auprès de Pôle emploi sans attendre l’extinction des droits acquis des bénéficiaires de l’ATA résiduelle. | Totalement mise en œuvre | Mise en œuvre en cours | Compte tenu du caractère marginal de la dette d’ATA due à Pôle emploi (4,2M€) et des engagements pris par la DGEF et portés à la connaissance de la Cour dans le cadre de l’instruction de la NEB 2018, cette recommandation est supprimée. |
 
-* Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet ** Recommandation figurant parmi les 50 recommandations du référé 2017-2207 relatif aux recommandations des notes d’exécution budgétaire.
+- **Note** : * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet ** Recommandation figurant parmi les 50 recommandations du référé 2017-2207 relatif aux recommandations des notes d’exécution budgétaire.
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -1596,7 +1542,7 @@ Annexe n° 3 : Indicateurs de performance du programme 104
 | Améliorer l'efficacité du traitement des dossiers de naturalisation | 2,1 | Efficacité de la procédure d'instruction d'un dossier de naturalisation | Délai d'instruction des décisions positives | Modification de l'indicateur en 2018 |  |  |  |  |  | 355 | Modification |  |  | de l'indicateu 315 | r en 2018(*) 365 | 296 | 325 |
 | + |  |  | Délai d'instruction des décisions négatives |  |  |  |  |  |  | 190 |  |  |  | 184 | 193 | 168 | 190 |
 
-* Des reconstitutions partielles des indicateurs ont pu être réalisées par la DGEF
+- **Note** : * Des reconstitutions partielles des indicateurs ont pu être réalisées par la DGEF
 <!-- /tableau -->
 
 <!-- p. 70 -->
@@ -1605,10 +1551,8 @@ Annexe n° 3 : Indicateurs de performance du programme 104
 
 COUR DES COMPTES
 
-#### Annexe n° 4 : Les subventions pour charges de service public des opérateurs de la mission
-
 <!-- tableau id=p070-t221 pages=70 -->
-Annexe n° 4 :  Les subventions pour charges de service public des opérateurs de la mission
+- **Titre** : Annexe n° 4 :  Les subventions pour charges de service public des opérateurs de la mission
 
 |  | LFI 2013 | Exec. 2013 | LFI 2014 | Exec. 2014 | LFI 2015 | Exec. 2015 | LFI 2016 | Exec. 2016 | LFI 2017 | Exec. 2017 | LFI 2018 | Exec. 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

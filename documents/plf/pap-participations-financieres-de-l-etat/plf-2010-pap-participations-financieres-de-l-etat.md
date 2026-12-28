@@ -35,7 +35,6 @@ errata: []
 # PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -268,10 +267,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t254 pages=17 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -283,10 +280,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 | Total |  | 100 000 000 | 900 000 000 | 1 000 000 000 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t489 pages=17 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -303,10 +298,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -318,10 +311,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 | Total |  | 100 000 000 | 900 000 000 | 1 000 000 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t489 pages=18 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -336,10 +327,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- p. 19 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 19 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -355,10 +344,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -506,7 +493,7 @@ En termes financiers, la variable clef pour un investisseur est l’évolution d
 ### INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés
 
 <!-- tableau id=p025-t148 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -524,7 +511,7 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rentabilité opérationnelle des capitaux employés | na | na |  | 30,9% | 1,1% | 3,9% | 5,2% | 9,4% | 27,4% | 20,6% | 15,3% | 15,5% | -21,2% | 4,3% | 13,1% | 19,2% |
 
-* 2008 hors GDF Suez : il s'agit des comptes combinés 2008 retraités de l'effet de la mise en équivalence de GDF Suez au 31 décembre 2008 i.e. comptes combinés sans prise en compte de la participation de l'Etat dans Gaz de France sur les six premiers mois en 2008 ni de la participation de l'Etat dans GDF Suez sur les six derniers mois de 2008. ** 2007 retraité hors Gaz de France : il s'agit des comptes combinés 2007 publiés dans le rapport sur l'Etat actionnaire 2008 retraités de différentes corrections opérées sur les bilans d'ouverture des entités (reclassements, changements de méthode comptable et passage aux IFRS) - ces retraitements sont détaillés dans la note 1.4 en annexe aux comptes combinés 2008 - et retraités de l'impact de Gaz de France de manière rétroactive au 1er janvier 2007 i.e. sans prise compte de la participation de l'Etat dans Gaz de France sur 2007. *** 2007 retraité : il s'agit des comptes combinés 2007 publiés dans le rapport sur l'Etat actionnaire 2008 retraités de différentes corrections opérées sur les bilans d'ouverture des entités (reclassements, changements de méthode comptable et passage aux IFRS). Guide méthodologique sur les indicateurs sectoriels - Périmètre des secteurs analysés : l’analyse sectorielle présentée ci-dessus porte sur les principaux secteurs d’activité du périmètre. Les secteurs sont définis comme suit : Défense : Entités comptabilisées par intégration globale : DCI, DCNS, GIAT/Nexter, SNPE, Sogeade, Sogepa, TSA – Entités comptabilisées par mise en équivalence : Thales (27,57%), EADS (15,2%), Safran (39,26%). Infrastructures de Transport : Entités comptabilisées par intégration globale : ADP, Aéroports de province (Bordeaux, Lyon, Nice et Toulouse), ATMB, SFTRF, Grands Ports Maritimes du Havre, de Rouen, de Bordeaux, de Nantes, de Dunkerque, de Marseille, RFF. Opérateurs de Transport : Entités comptabilisées par intégration globale : SNCF, RATP – Entités comptabilisées par mise en équivalence : Air France KLM (15,96%). Energie : Entités comptabilisées par intégration globale : Areva, EDF, Gaz de France (6 premiers mois de 2008) – Entités comptabilisées par mise en équivalence : GDF Suez (6 derniers mois de 2008 – 35,66%). Médias : Entités comptabilisées par intégration globale : Arte, France Télévisions, RFI, Radio France, AEF. Services : Entité comptabilisée par intégration globale : La Poste – Entités comptabilisées par mise en équivalence : France Télécom (26,75%).
+- **Note** : * 2008 hors GDF Suez : il s'agit des comptes combinés 2008 retraités de l'effet de la mise en équivalence de GDF Suez au 31 décembre 2008 i.e. comptes combinés sans prise en compte de la participation de l'Etat dans Gaz de France sur les six premiers mois en 2008 ni de la participation de l'Etat dans GDF Suez sur les six derniers mois de 2008. ** 2007 retraité hors Gaz de France : il s'agit des comptes combinés 2007 publiés dans le rapport sur l'Etat actionnaire 2008 retraités de différentes corrections opérées sur les bilans d'ouverture des entités (reclassements, changements de méthode comptable et passage aux IFRS) - ces retraitements sont détaillés dans la note 1.4 en annexe aux comptes combinés 2008 - et retraités de l'impact de Gaz de France de manière rétroactive au 1er janvier 2007 i.e. sans prise compte de la participation de l'Etat dans Gaz de France sur 2007. *** 2007 retraité : il s'agit des comptes combinés 2007 publiés dans le rapport sur l'Etat actionnaire 2008 retraités de différentes corrections opérées sur les bilans d'ouverture des entités (reclassements, changements de méthode comptable et passage aux IFRS). Guide méthodologique sur les indicateurs sectoriels - Périmètre des secteurs analysés : l’analyse sectorielle présentée ci-dessus porte sur les principaux secteurs d’activité du périmètre. Les secteurs sont définis comme suit : Défense : Entités comptabilisées par intégration globale : DCI, DCNS, GIAT/Nexter, SNPE, Sogeade, Sogepa, TSA – Entités comptabilisées par mise en équivalence : Thales (27,57%), EADS (15,2%), Safran (39,26%). Infrastructures de Transport : Entités comptabilisées par intégration globale : ADP, Aéroports de province (Bordeaux, Lyon, Nice et Toulouse), ATMB, SFTRF, Grands Ports Maritimes du Havre, de Rouen, de Bordeaux, de Nantes, de Dunkerque, de Marseille, RFF. Opérateurs de Transport : Entités comptabilisées par intégration globale : SNCF, RATP – Entités comptabilisées par mise en équivalence : Air France KLM (15,96%). Energie : Entités comptabilisées par intégration globale : Areva, EDF, Gaz de France (6 premiers mois de 2008) – Entités comptabilisées par mise en équivalence : GDF Suez (6 derniers mois de 2008 – 35,66%). Médias : Entités comptabilisées par intégration globale : Arte, France Télévisions, RFI, Radio France, AEF. Services : Entité comptabilisée par intégration globale : La Poste – Entités comptabilisées par mise en équivalence : France Télécom (26,75%).
 <!-- /tableau -->
 
 - Impact des éliminations des flux inter-secteurs et inter-entreprises : du fait des éliminations des flux inter-secteurs, les agrégats présentés ne reprennent pas les chiffres présentés dans les notes annexes aux comptes combinés 2008 (ces derniers reflétant la contribution de chaque secteur à l’agrégat combiné). Par exemple, le contributif du secteur « Infrastructure de transport » sur le chiffre d’affaires combiné 2008 est de 3 964 M€ alors que pour ce secteur seul, le chiffre d’affaires 2008 est de 6 991 M€. Cet écart provient de l’élimination des opérations entre RFF et la SNCF dans les comptes combinés. Pour ces raisons, l’addition de ces données sectorielles ne conduit pas à la donnée combinée.
@@ -541,7 +528,7 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 ### INDICATEUR 1.2 : Rentabilité financière des capitaux propres
 
 <!-- tableau id=p026-t235 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -561,7 +548,7 @@ Explication sur la construction de l’indicateur : le résultat net et les capi
 ### INDICATEUR 1.3 : Marge opérationnelle
 
 <!-- tableau id=p026-t638 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -578,7 +565,7 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 <!-- entete-page: PLF 2010 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 27 -->
 
 <!-- tableau id=p027-t143 pages=27 -->
-Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre (cf. guide méthodologique supra).
+- **Titre** : Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre (cf. guide méthodologique supra).
 
 |  | Défense › 2008 | Défense › 2007 retraité *** | 2008 | Infrastructures de transport | Infrastructures de transport › 2008 hors impact RFF | Infrastructures de transport › 2007 retraité *** | Opérateurs de transport › 2008 | Opérateurs de transport › 2007 retraité *** | Énergie › 2008 | Énergie › 2008 hors GDF Suez* | Énergie › 2007 retraité hors Gaz de France ** | Énergie › 2007 retraité *** | Médias › 2008 | Médias › 2007 retraité *** | Services › 2008 | Services › 2007 retraité *** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +575,7 @@ Le tableau ci-après présente les évolutions de ce ratio selon les principaux 
 ### INDICATEUR 1.4 : Soutenabilité de l’endettement
 
 <!-- tableau id=p027-t304 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,7 +600,7 @@ La prévision actualisée 2009 correspond aux données issues des comptes combin
 ### INDICATEUR 1.5 : Distribution de dividendes
 
 <!-- tableau id=p028-t148 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Exercice comptable (1) | Unité | 2007 Réalisation › 2006 | 2008 Réalisation › 2007 | 2009 Prévision PAP 2009 › 2008 | 2009 Prévision actualisée › 2008 | 2010 Prévision › 2009 | 2010 Cible › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -646,7 +633,7 @@ Le succès des opérations de cessions résulte également de l’intérêt qu�
 ### INDICATEUR 2.1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
 
 <!-- tableau id=p029-t454 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -682,7 +669,7 @@ Source des données : Avis publiés par la Commission des participations et des 
 ### INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
 <!-- tableau id=p030-t230 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -709,10 +696,8 @@ Source des données : contrats d’études préalables aux placements et contrat
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p031-t221 pages=31 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -726,10 +711,8 @@ Source des données : contrats d’études préalables aux placements et contrat
 <!-- p. 32 -->
 <!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t173 pages=32 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -745,7 +728,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. (3) Ce montant correspond à deux opérations initiées au premier semestre 2008 et qui ont été réglées en 2009.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. (3) Ce montant correspond à deux opérations initiées au premier semestre 2008 et qui ont été réglées en 2009.
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -753,10 +736,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
-
 <!-- tableau id=p033-t219 pages=33 -->
-ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
+- **Titre** : ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -766,10 +747,8 @@ ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p033-t356 pages=33 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -791,10 +770,8 @@ Les 3,686 Md€ seront maintenus sur le CAS PFE et reportés d’une année sur 
 <!-- p. 34 -->
 <!-- entete-page: 34 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-### ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
-
 <!-- tableau id=p034-t177 pages=34 -->
-ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
+- **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -807,7 +784,7 @@ ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 <!-- tableau id=p034-t426 pages=34 -->
-Pour 2010, aucune opération relevant de cette action n’est envisagée. ACTION n° 04 : Autres investissements financiers de nature patrimoniale
+- **Titre** : Pour 2010, aucune opération relevant de cette action n’est envisagée. ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -817,10 +794,8 @@ Pour 2010, aucune opération relevant de cette action n’est envisagée. ACTION
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p034-t563 pages=34 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -838,10 +813,8 @@ Le montant d’AE/CP est donné à titre indicatif, dans la mesure où les appel
 <!-- p. 35 -->
 <!-- entete-page: PLF 2010 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
-### ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
-
 <!-- tableau id=p035-t202 pages=35 -->
-ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
+- **Titre** : ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -851,10 +824,8 @@ ACTION n° 05 : Prestations de services : commissions bancaires, frais juridique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p035-t341 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -899,10 +870,8 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 
 Les dépenses prévues au compte d’affectation spéciale se répartissent, à hauteur des disponibilités du compte résultant des cessions de participations financières, entre les opérations en capital du programme n°731 et le désendettement de l’État et d’établissements publics de l’État inscrit au présent programme.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p038-t422 pages=38 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -918,10 +887,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t254 pages=39 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -929,10 +896,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 4 000 000 000 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t387 pages=39 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -945,10 +910,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -956,10 +919,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 4 000 000 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t387 pages=40 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -970,10 +931,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 41 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 41 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p041-t237 pages=41 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -987,10 +946,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p042-t236 pages=42 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1044,7 +1001,7 @@ Les deux indicateurs permettent de mesurer la contribution des dotations du prog
 ### INDICATEUR 1.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État
 
 <!-- tableau id=p045-t496 pages=45 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2014 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,7 +1021,7 @@ Source des données : passif du bilan des entités (organismes divers d’admini
 ### INDICATEUR 1.2 : Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- tableau id=p046-t166 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,10 +1047,8 @@ Source des données : Bloomberg, Consensus Forecast et AFT. Pour information com
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p047-t221 pages=47 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,10 +1059,8 @@ Source des données : Bloomberg, Consensus Forecast et AFT. Pour information com
 <!-- p. 48 -->
 <!-- entete-page: 48 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t173 pages=48 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1123,7 +1076,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 49 -->
@@ -1131,10 +1084,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
-
 <!-- tableau id=p049-t207 pages=49 -->
-ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
+- **Titre** : ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1144,10 +1095,8 @@ ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p049-t344 pages=49 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

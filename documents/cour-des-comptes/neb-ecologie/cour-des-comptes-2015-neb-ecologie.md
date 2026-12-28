@@ -615,10 +615,8 @@ Avec 7,2 Md€ de dépenses (hors fonds de concours de l’AFITF reversés au bu
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant (2014-2015)
-
 <!-- tableau id=p024-t206 pages=24 -->
-Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant (2014-2015)
+- **Titre** : Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant (2014-2015)
 
 |  | Autorisations d'engagement › LFI 2014 | Autorisations d'engagement › LFI 2015 | Autorisations d'engagement › Evol. périmètre courant | Autorisations d'engagement › Evol. périmètre constant | Crédits de paiement › LFI 2014 | Crédits de paiement › LFI 2015 | Crédits de paiement › Evol. périmètre courant | Crédits de paiement › Evol. périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -638,9 +636,9 @@ Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à p�
 | - dont HT2 | 6 247,7 | 5 807,5 | -7,0% | -4,8% | 5 775,8 | 5 254,5 | -9,0% | -3,2% |
 | - dont T2 | 2 033,1 | 2 034,3 | \+0,1% | \+0,1% | 2 033,1 | 2 034,3 | \+0,1% | \+0,1% |
 | - dont HT2 hors P203 | 2 613,0 | 2 607,3 | -0,2% | -7,4% | 2 113,2 | 2 030,6 | -3,9% | -3,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes. Les principaux retraitements opérés pour disposer d’une structure constante sont les suivants : subvention du programme 203 à l’AFITF (334 M€ en AE-CP en LFI 2014) ; projet immobilier à la Défense (429 M€ en AE en LFI 2014 ; 584 M€ en AE en LFI 2015). Les programmes d’investissements d’avenir de la LFI 2014 sont hors champ d’analyse. Les montants de LFI sont indiqués à périmètre courant.
+- **Source** : Cour des comptes. Les principaux retraitements opérés pour disposer d’une structure constante sont les suivants : subvention du programme 203 à l’AFITF (334 M€ en AE-CP en LFI 2014) ; projet immobilier à la Défense (429 M€ en AE en LFI 2014 ; 584 M€ en AE en LFI 2015). Les programmes d’investissements d’avenir de la LFI 2014 sont hors champ d’analyse. Les montants de LFI sont indiqués à périmètre courant.
+<!-- /tableau -->
 
 La baisse des crédits initiaux du programme 203 à périmètre constant (-2,8 % en AE et -2,9 % en CP, soit -100 M€ en AE et -104 M€ en CP) est en réalité largement compensée par une augmentation de + 974 M€ en AE et + 450 M€ en CP des prévisions de rattachement de fonds de concours en 2015 par rapport à l’exécution 2014.
 
@@ -707,19 +705,17 @@ En gestion, la régulation a été portée à 450,98 M€ en AE HT2 et à 406,74
 <!-- p. 29 -->
 <!-- entete-page: MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 29 -->
 
-###### Tableau n° 2 : Taux de gels et surgels de la mission EDMD (2013-2015)
-
 <!-- tableau id=p029-t217 pages=29 -->
-Tableau n° 2 :  Taux de gels et surgels de la mission EDMD (2013-2015)
+- **Titre** : Tableau n° 2 :  Taux de gels et surgels de la mission EDMD (2013-2015)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
 | 2015 | 7,77% | 7,74% | 0,72% |
 | 2014 | 7,70% | 7,52% | 0,86% |
 | 2013 | 9,52% | 9,17% | 0,96% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Quatre programmes de la mission ont un taux effectif de gel et de surgel hors titre 2 supérieur à 8 % : 8,5 % pour le programme 174 en AE-CP ; 8,9 % en AE et 9,1 % en CP pour le programme 181 ; 8,4 % en AE-CP pour le programme 203 ; 8,5 % en AE-CP pour le programme 205. En revanche, avec 6,7%, le programme 113 est un moindre contributeur aux gels et surgels de gestion : ces derniers atteignaient 7,4 % en 2014 et 11,8 % en 2013.
 
@@ -764,10 +760,8 @@ Ces annulations représentent globalement un taux d’annulation de 6,0 % en AE 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Volume et taux d’annulations de gestion par programmes en 2015
-
 <!-- tableau id=p032-t206 pages=32 -->
-Tableau n° 3 :  Volume et taux d’annulations de gestion par programmes en 2015
+- **Titre** : Tableau n° 3 :  Volume et taux d’annulations de gestion par programmes en 2015
 
 | Programme | Annulations de gestion HT2 (en M€) › AE | Annulations de gestion HT2 (en M€) › CP | Taux d'annulation / LFI HT2 › AE | Taux d'annulation / LFI HT2 › CP | Taux d'annulation / crédit ouverts HT2 › AE | Taux d'annulation / crédit ouverts HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -780,9 +774,9 @@ Tableau n° 3 :  Volume et taux d’annulations de gestion par programmes en 201
 | 174 | -48,44 | -48,73 | 9,0% | 9,0% | 6,5% | 6,5% |
 | 217 | -43,75 | -20,69 | 4,2% | 4,0% | 4,3% | 4,1% |
 | Total Mission EDMD | -463,64 | -439,16 | 8,0% | 8,4% | 5,6% | 6,0% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 En volume, le programme 203 contribue à plus des deux tiers des annulations hors titre 2 (-304,29 M€ en AE et -306,18 M€ en CP), mais son taux d’annulation demeure inférieur à celui d’autres programmes de la mission en crédits ouverts, en particulier les programmes 113, 181 et 174.
 
@@ -971,18 +965,16 @@ Ces redéploiements n’étant pas conformes au régime juridique de droit commu
 
 ## 2 Les grandes composantes de la dépense
 
-#### 2.1 La masse salariale et la gestion des emplois
-
 <!-- tableau id=p043-t249 pages=43 -->
-2.1 La masse salariale et la gestion des emplois
+- **Titre** : 2.1 La masse salariale et la gestion des emplois
 
 |  | Titre 2 (en M€) | Emplois (en ETPT) |
 | --- | --- | --- |
 | LFI 2015 | 2 034,30 | 31 642 |
 | Exécution | 2 856,08 | 43 561 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 À l’exception de ceux de l’Autorité de sûreté nucléaire (ASN), rattachés au programme 181 – Prévention des risques, les emplois et la masse salariale de la mission EDMD sont inscrits dans le programme 217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables. Ce dernier supporte également les personnels œuvrant pour le programme 190 – Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables, la Commission nationale du débat public et l’Autorité de contrôle des nuisances aéroportuaires, ainsi que certains agents mis à disposition des collectivités territoriales ou œuvrant dans les domaines du transport aérien et de la sécurité routière.
 
@@ -1072,10 +1064,8 @@ Ce procédé est à nouveau constaté en exécution 2015. Son emploi est d’aut
 
 La Cour s’interroge donc à nouveau sur l’impact que cette mesure, discordante avec les besoins annoncés en personnels qualifiés, peut avoir sur la gestion des ressources humaines conduite par les deux ministères.
 
-###### Tableau n° 4 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emploi 2015 révisé (en ETP).
-
 <!-- tableau id=p047-t399 pages=47 -->
-Tableau n° 4 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emploi 2015 révisé (en ETP).
+- **Titre** : Tableau n° 4 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emploi 2015 révisé (en ETP).
 
 | Catégories | Schéma d’emploi | Exécution du schéma | Différence |
 | --- | --- | --- | --- |
@@ -1084,9 +1074,9 @@ Tableau n° 4 : Modification de la structure des emplois de la mission EDMD apr�
 | C | -567 | -442 | 125 |
 | OPA | 0 | -16 | -16 |
 | TOTAL | -808 | -828 | -20 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après chiffres communiqués par le MEEM.
+- **Source** : Cour des comptes, d’après chiffres communiqués par le MEEM.
+<!-- /tableau -->
 
 2.1.2.2 La décomposition de l’évolution de la masse salariale en 2015.
 
@@ -1111,10 +1101,8 @@ Les impacts conjugués de la décentralisation (- 2 124 ETPT dont 1 907 ouvriers
 
 La consommation s’élève à 43 561 ETPT, soit une sous-exécution du plafond d’emplois de - 873 ETPT. Une partie de cette sous-consommation (183 ETPT) est liée à un retard de prise en compte, dans la LFI, des départs des agents dans les services transférés.
 
-###### Tableau n° 5 : Évolution de la marge sous plafond (au périmètre EDMD et ETLV)
-
 <!-- tableau id=p048-t528 pages=48 -->
-Tableau n° 5 : Évolution de la marge sous plafond (au périmètre EDMD et ETLV)
+- **Titre** : Tableau n° 5 : Évolution de la marge sous plafond (au périmètre EDMD et ETLV)
 
 | En ETPT | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -1123,9 +1111,9 @@ Tableau n° 5 : Évolution de la marge sous plafond (au périmètre EDMD et ETLV
 | Correction technique 2014 |  |  | -271 |  |
 | Exécution plafond d'emploi | 58 813 | 51 536 | 46 732 | 43 561 |
 | Marge sous plafond | -736 | -838 | -935 | - 873* |
-<!-- /tableau -->
 
-Source : ministère.
+- **Source** : ministère.
+<!-- /tableau -->
 
 * L’écart de 873 ETPT entre le plafond d’emplois voté et celui exécuté tient également compte du gel de 10 ETPT pour le renfort de la SGP.
 
@@ -1159,9 +1147,9 @@ Tableau n° 6 :  Détail de la consommation du plafond d’emplois par politique
 | Action 25 : CNDP | 7 |  |  | 10 | 3 |
 | Action 26 : ACNUSA | 12 |  |  | 13 | 1 |
 | Total | 31 267 | 12 802 | -10 | 43 199 | -860 |
-<!-- /tableau -->
 
-Source : ministère
+- **Source** : ministère
+<!-- /tableau -->
 
 2.1.3.2 Une réduction des effectifs réels au-delà de la cible fixée.
 
@@ -1201,18 +1189,16 @@ Enfin, le préfet de Guadeloupe n’a pas utilisé la procédure de mandatement 
 
 Le défaut de recouvrement d’une recette dont le fondement est établi est susceptible d’engager la responsabilité des acteurs défaillants au regard des articles 11 et 19 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP).
 
-#### 2.2 Les autres dépenses de fonctionnement
-
 <!-- tableau id=p051-t412 pages=51 -->
-2.2 Les autres dépenses de fonctionnement
+- **Titre** : 2.2 Les autres dépenses de fonctionnement
 
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2015 | 1 318,54 | 798,73 |
 | Exécution 2015 | 1 071,01 | 1 108,76 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CHORUS. N.B : Ces montants ne portent que sur la catégorie 31.
+- **Source** : Cour des comptes d’après CHORUS. N.B : Ces montants ne portent que sur la catégorie 31.
+<!-- /tableau -->
 
 À périmètre courant, les dépenses de fonctionnement autres que les subventions pour charges de service public36 (catégorie 31) de la mission exécutées en 2015 s’élèvent à 1 071,01 M€ en AE et à 1 108,76 M€ en CP. En 2014, la consommation était de 747,32 M€ en AE et de 689,55 M€ en CP. Il y a donc une hausse des engagements de 43,3 % et des paiements de 60,8 % par rapport à 2014.
 
@@ -1269,18 +1255,16 @@ Or, plusieurs événements sont venus peser sur l’exécution 2015 du programme
 
 Par conséquent, le programme 217 a obtenu le dégel de 33,12 M€ en AE41 et de 14,30 M€ en CP afin notamment de supporter ces coûts.
 
-#### 2.3 Les dépenses d’intervention
-
 <!-- tableau id=p054-t570 pages=54 -->
-2.3 Les dépenses d’intervention
+- **Titre** : 2.3 Les dépenses d’intervention
 
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2015 | 3 477,55 | 3 437,16 |
 | Exécution 2015 | 3 711,71 | 3 758,87 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Exécution 2015 retraitée du redéploiement PIA de 160 M€ sur le programme 181.
+- **Source** : Cour des comptes. Exécution 2015 retraitée du redéploiement PIA de 160 M€ sur le programme 181.
+<!-- /tableau -->
 
 [^39]: 39 Le contrat du crédit-bail a finalement été conclu le 30 juin 2015. 40 L’engagement du crédit-bail a été accompagné du désengagement de 537,46 M€ d’AE correspondants au bail civil de cette tour, qui ont vocation à être annulés. 41 3,12 M€ dès le mois de juin et 30 M€ en fin d’année.
 
@@ -1314,19 +1298,17 @@ Par rapport à 2014, l’évolution des dépenses d’intervention de ce program
 
 Le financement par l’État des mesures foncières décidées dans le cadre des PPRT a ainsi évolué de la manière suivante :
 
-###### Tableau n° 7 : Programmation et exécution des dépenses de titre 6 pour les mesures foncières des PPRT
-
 <!-- tableau id=p056-t552 pages=56 -->
-Tableau n° 7 : Programmation et exécution des dépenses de titre 6 pour les mesures foncières des PPRT
+- **Titre** : Tableau n° 7 : Programmation et exécution des dépenses de titre 6 pour les mesures foncières des PPRT
 
 | Évolution PPRT 2011-2015 | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP | 2015 › AE | 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI (en M€) | 91,3 | 22,4 | 128,7 | 23,7 | 123,6 | 34,0 | 180,0 | 41,5 | 93,6 | 34,6 |
 | Exécution (en M€) | 37,0 | 6,5 | 1,8 | 13,7 | 10,3 | 14,4 | 45,1 | 10,2 | 25,9 | 14,8 |
 | % exécution/LFI | 41% | 29% | 1% | 58% | 8% | 42% | 25% | 25% | 28% | 43% |
-<!-- /tableau -->
 
-Source : Cour des Comptes d'après CHORUS et CBCM
+- **Source** : Cour des Comptes d'après CHORUS et CBCM
+<!-- /tableau -->
 
 Dans la mesure où la réalisation des PPRT s’inscrit dans le cadre d’engagements pluriannuels dont le coût pour l’État est estimé à 460 M€, cette évolution engendre des reports sur les exercices futurs et soulève une question de soutenabilité budgétaire à moyen terme. Le ministère prévoit ainsi, sur la base d’une approbation de 100 % des PPRT d’ici la fin 2017, des pics d’AE sur la période 2016-2018, les CP continuant à s’étaler ensuite sur 6 à 7 ans. Or des crédits initialement programmés pour les PPRT ont été redéployés et ont contribué, en 2015 comme au cours des exercices précédents, aux mesures d’annulation et à certaines dépenses imprévues (mesures d’urgence dans le cadre d’inondations, contentieux par exemple).
 
@@ -1356,7 +1338,7 @@ La subvention attribuée à RFF – SNCF Réseau au titre de l’utilisation des
 ###### Tableau n° 8 : Évolution des concours à SNCF Réseau (ex-RFF)
 
 <!-- tableau id=p059-t216 pages=59 -->
-entre 2011 et 2015
+- **Titre** : entre 2011 et 2015
 
 | Évolution concours à SNCF › 2011-2015 | 2011 › AE=CP | 2012 › AE=CP | 2013 › AE=CP | 2014 › AE=CP | 2015 › AE=CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1371,9 +1353,9 @@ entre 2011 et 2015
 | Subvention SNCF trains de fret | 576,43 | 62,98 | 0,00 | 136,27 | 0,00 |
 | Subvention opérateurs fret |  | 257,14 | 137,12 | 0,00 | 37,32 |
 | % Exécution/LFI | 94,20% | 92,02% | 88,56% | 89,78% | 89,82% |
-<!-- /tableau -->
 
-Sources : LFI, CHORUS et MEEM.
+- **Source** : LFI, CHORUS et MEEM.
+<!-- /tableau -->
 
 Les dépenses de compensation des tarifs sociaux de la SNCF continuent de baisser, à hauteur de 23,3 % soit une dépense de 21,4 M€, sans qu’il ne soit possible de déterminer si cette baisse est corrélée à l’incidence même de ces tarifs.
 
@@ -1403,18 +1385,16 @@ Les subventions aux AASQA44 et au LCSQA45 dans le cadre de la lutte contre la po
 
 Enfin, la loi de finances rectificative pour 2015 crée à compter de 2016, dans le cadre de la budgétisation de la contribution au service public de l’électricité (CSPE), le programme 345 – Service public de l’énergie, doté de 2 Md€. Il a vocation à financer les charges du service public de l’électricité ne relevant pas directement de la politique de transition énergétique (tarifs sociaux, chèque énergie, péréquation territoriale, cogénération et budget du médiateur national de l’énergie).
 
-#### 2.4 Les dépenses d’investissement
-
 <!-- tableau id=p061-t501 pages=61 -->
-2.4 Les dépenses d’investissement
+- **Titre** : 2.4 Les dépenses d’investissement
 
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2015 | 189,34 | 195,77 |
 | Exécution 2015 retraitée | 1 399,98 | 1 064,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Exécution 2015 retraitée en AE de l’annulation de 817,4 M€ de titre 5 liée à l’indemnisation Écomouv’.
+- **Source** : Cour des comptes. Exécution 2015 retraitée en AE de l’annulation de 817,4 M€ de titre 5 liée à l’indemnisation Écomouv’.
+<!-- /tableau -->
 
 Programmées en LFI à hauteur de 189,34 M€ en AE et 195,77 M€ en CP – en légère hausse par rapport à 2014 –, les dépenses d’investissement (titre 5) de la mission atteignent près de 1,4 Md€ en AE et 1,1 Md€ en CP, en forte hausse par rapport à 2014, en particulier en AE (+535 M€ après retraitement) en raison de la hausse de près de 1 Md€ des fonds de concours en AE en provenance de l’AFITF (1,21 Md€ en 2015, pour 0,26 Md€ en 2014).
 
@@ -1546,10 +1526,8 @@ Les conditions financières de la résiliation du contrat ont été précisées 
 
 Au total, la résiliation du contrat de partenariat engendre un coût direct de près de 967,6 M€, dont 10 M€ au titre d’engagements connexes d’urgence et de sauvegarde (frais de défaisance des infrastructures reprises par l’État), sans contrepartie pour l’État.
 
-###### Tableau n° 9 : Coûts de sortie du PPP Écomouv’ engagés en 2015 (en M€)
-
 <!-- tableau id=p068-t393 pages=68 -->
-Tableau n° 9 :  Coûts de sortie du PPP Écomouv’ engagés en 2015 (en M€)
+- **Titre** : Tableau n° 9 :  Coûts de sortie du PPP Écomouv’ engagés en 2015 (en M€)
 
 |  | Postes de coûts |  | Bénéficiaire | Montant (en M€) |
 | --- | --- | --- | --- | --- |
@@ -1564,9 +1542,9 @@ Tableau n° 9 :  Coûts de sortie du PPP Écomouv’ engagés en 2015 (en M€)
 | Dailly post 2015 |  | Crédit agricole Corporate and Investment Bank & Caisse des dépôts et consignations (DFE) |  | 439,77 |
 | Engagements d'urgence et de sauvegarde |  | État (DGITM) |  | 10,00 |
 | TOTAL coûts de sortie |  |  |  | 967,61 |
-<!-- /tableau -->
 
-Source : Ministère et AFITF.
+- **Source** : Ministère et AFITF.
+<!-- /tableau -->
 
 Au titre de 2015, le programme 203 a versé 529,45 M€ intégralement financés par l’AFITF par voie de fonds de concours, tandis que le paiement des 438,16 M€ résiduels est échelonné entre 2016 et
 
@@ -1577,10 +1555,8 @@ Au titre de 2015, le programme 203 a versé 529,45 M€ intégralement financés
 
 2024, suivant le calendrier initial d’appel de la dette cédée (dette bancaire - pool bancaire CACIB - et dette sur fonds d’épargne - Caisse des dépôts et consignations -).
 
-###### Tableau n° 10 : Chronique des paiements des coûts de sortie conventionnels du PPP Écomouv’
-
 <!-- tableau id=p069-t268 pages=69 -->
-Tableau n° 10 : Chronique des paiements des coûts de sortie conventionnels du PPP Écomouv’
+- **Titre** : Tableau n° 10 : Chronique des paiements des coûts de sortie conventionnels du PPP Écomouv’
 
 |  | Paiements (en M€) |
 | --- | --- |
@@ -1595,9 +1571,9 @@ Tableau n° 10 : Chronique des paiements des coûts de sortie conventionnels du 
 | 2023 | 50,04 |
 | 2024 | 49,87 |
 | Total | 967,61 |
-<!-- /tableau -->
 
-Source : Ministère.
+- **Source** : Ministère.
+<!-- /tableau -->
 
 ###### 2.4.4.2 Des coûts de sortie qui risquent d’être majorés de 252 M€, pour dépasser 1,2 Md€
 
@@ -1686,10 +1662,8 @@ b. Des concessions allongées de 2,5 ans en moyenne
 
 En contrepartie des travaux réalisés et en complément des sur-péages concédés, les sociétés concessionnaires bénéficient d’un allongement de la durée des concessions. Cet allongement s’ajoute à celui déjà obtenu dans le cadre de la mise en œuvre du « Paquet vert » autoroutier en 2009. Dans le cadre de l’appréciation de la compatibilité de l’aide d’État et la conformité aux règles des marchés publics (limitation des avenants à 50 % du montant de la concession initiale), la Commission européenne a retenu comme date de la « concession initiale » le 31 décembre 1997 et non la date de la signature du contrat de concession.
 
-###### Tableau n° 11 : Le plan de relance autoroutier de 2015
-
 <!-- tableau id=p073-t411 pages=73 -->
-Tableau n° 11 :  Le plan de relance autoroutier de 2015
+- **Titre** : Tableau n° 11 :  Le plan de relance autoroutier de 2015
 
 |  | Investisse ments des SCA (en M€) | Terme de la concession avant PRA | Prolonga-tion de la concession | Terme de la concession après PRA | Contribu-tion à l'AFITF 2016-2018 (en M€) | Contribu-tion à l'AFITF après 2019 (en M€2015) | Soulte à l'État (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1701,9 +1675,9 @@ Tableau n° 11 :  Le plan de relance autoroutier de 2015
 | ESCOTA | 607 | 2027 | 4 ans et 2 mois | 2032 | 23,4 | 55,7 | 162,9 |
 | ASF | 803 | 2033 | 2 ans et 4 mois | 2036 | 102,0 | 242,7 |  |
 | Total | 3 270 |  |  |  | 300,0 | 735,8 | 162,9 |
-<!-- /tableau -->
 
-Sources : Avenants aux contrats de concession, Commission européenne, AFITF.
+- **Source** : Avenants aux contrats de concession, Commission européenne, AFITF.
+<!-- /tableau -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
@@ -1760,10 +1734,8 @@ La mission subventionne également onze autres opérateurs de l’État à des t
 
 Les financements sur crédits budgétaires en provenance des programmes de la mission représentent 1,39 Md€ en exécution (1,49 Md€ en LFI). À ces derniers se rajoutent 5,4 Md€ de recettes affectées (5,5 Md€ prévus au PLF 2015).
 
-###### Tableau n° 12 : Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
-
 <!-- tableau id=p076-t419 pages=76 -->
-Tableau n° 12 :  Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
+- **Titre** : Tableau n° 12 :  Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
 
 | En M€ | LFI › 2014 | Exe. › 2014 | LFI › 2015 | Exe. › 2015 |
 | --- | --- | --- | --- | --- |
@@ -1774,9 +1746,9 @@ Tableau n° 12 :  Évolution des ressources des opérateurs principaux de la mis
 | Total (1) | 5674 | 6153,7 | 6596,9 | 6299,9 |
 | Impact SGP – Taxes affectées |  |  | 552 | 507 |
 | Total (2) | 6201 | 6642,6 | 7017,6 | 6803,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données du MEEM.
+- **Source** : Cour des comptes, d’après données du MEEM.
+<!-- /tableau -->
 
 D’autres financements viennent compléter ces ressources, mais seul leur montant inscrit dans les budgets initiaux des opérateurs est, à ce jour, disponible. Ils comprennent 99,8 M€ de subventions en provenance de programmes en-dehors du périmètre de la mission EDMD, et 1,21 Md€ de ressources propres, dont une part non déterminée est constituée par des reprises sur provisions.
 
@@ -1825,10 +1797,8 @@ Financée exclusivement par le produit de taxes et impositions, ses ressources s
 <!-- p. 79 -->
 <!-- entete-page: MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 79 -->
 
-###### Tableau n° 13 : Ressources et dépenses de la SGP
-
 <!-- tableau id=p079-t205 pages=79 -->
-Tableau n° 13 :  Ressources et dépenses de la SGP
+- **Titre** : Tableau n° 13 :  Ressources et dépenses de la SGP
 
 | En M€ | 2011 | 2012 | 2013 | 2014 | 2015* |
 | --- | --- | --- | --- | --- | --- |
@@ -1845,10 +1815,8 @@ Tableau n° 13 :  Ressources et dépenses de la SGP
 
 À périmètre constant de 201357, les moyens alloués aux opérateurs continuent leur progression, là encore sous le seul effet de l’affectation à l’AFITF du produit issu de l’augmentation du taux de la TICPE.
 
-###### Tableau n° 14 : Évolution des ressources des opérateurs à périmètre constant de 2013
-
 <!-- tableau id=p079-t419 pages=79 -->
-Tableau n° 14 :  Évolution des ressources des opérateurs à périmètre constant de 2013
+- **Titre** : Tableau n° 14 :  Évolution des ressources des opérateurs à périmètre constant de 2013
 
 | En M€ | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -1857,9 +1825,9 @@ Tableau n° 14 :  Évolution des ressources des opérateurs à périmètre const
 | Dotations en fonds propres | 7,7 | 2,3 | 1,1 |
 | Ressources affectées | 3 799,6 | 3 886,0 | 4 903,0 |
 | Total | 5 691,7 | 5 795,5 | 6 073,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données du MEEM.
+- **Source** : Cour des comptes, d’après données du MEEM.
+<!-- /tableau -->
 
 ###### 2.5.1.3 Un pilotage des ressources affectées peu contraignant en 2015
 
@@ -1997,10 +1965,8 @@ Source : PLF 2016.
 <!-- p. 85 -->
 <!-- entete-page: MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 85 -->
 
-###### Tableau n° 15 : Variation 2014-2015 des dépenses des opérateurs financés par des ressources affectées
-
 <!-- tableau id=p085-t217 pages=85 -->
-Tableau n° 15 :  Variation 2014-2015 des dépenses des opérateurs financés par des ressources affectées
+- **Titre** : Tableau n° 15 :  Variation 2014-2015 des dépenses des opérateurs financés par des ressources affectées
 
 |  | (en M€) |  | Invest. | Fonct. | Interv. | Pers. |  | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2015,9 +1981,9 @@ Tableau n° 15 :  Variation 2014-2015 des dépenses des opérateurs financés pa
 | SGP |  |  | \+ 275,8 | \+ 22,2 | \+ 221,2 | \+ 4,6 |  | \+ 524 |
 | VNF |  | - 20,4 |  | \+ 2,1 | 0 | \+ 3,8 | - 14,4 |  |
 | TOTAL |  |  | 263,56 | 55,71 | 869,23 | 35,71 |  | 1 224,23 |
-<!-- /tableau -->
 
-Source : PLF 2016.
+- **Source** : PLF 2016.
+<!-- /tableau -->
 
 Ces sept opérateurs mis à part, seule la hausse des dépenses de l’AFITF (fonds de concours destiné au paiement du contentieux lié à l’abandon de l’écotaxe poids-lourd), de la SGP (hausse des effectifs, phases préparatoires aux travaux du Grand Paris) et, dans une moindre mesure, de l’ANDRA (« avancement du projet CIGEO » et « financements relatifs aux investissements d’avenir ») peuvent être directement interprétées.
 
@@ -2676,10 +2642,8 @@ Le programme 203 concentre la majeure partie des charges à payer automatiques a
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
 
-###### Tableau n° 16 : Montant des charges à payer
-
 <!-- tableau id=p114-t194 pages=114 -->
-Tableau n° 16 :  Montant des charges à payer
+- **Titre** : Tableau n° 16 :  Montant des charges à payer
 
 | Programme / Titre | Montant estimé 2015 (en M€) | % estimé sur la mission | Montant 2014 (en M€) |
 | --- | --- | --- | --- |
@@ -2692,18 +2656,16 @@ Tableau n° 16 :  Montant des charges à payer
 | 205 | 1,55 | 1,51% | 2,16 |
 | 217 | 7,54 | 7,33% | 7,08 |
 | Total mission | 100,27 |  | 99,41 |
-<!-- /tableau -->
 
-Source : MEEM d’après AIFE.
+- **Source** : MEEM d’après AIFE.
+<!-- /tableau -->
 
 ###### 3.2.2 Une réduction globale du volume des restes à payer liée à une fin de gestion favorable
 
 En fin de gestion 2015, les restes à payer (RAP) atteignent 5,38 Md€ contre 5,92 Md€ en 2014. Ils représentent un peu moins d’une année de crédits de LFI hors titre 2. Le programme 203 – Infrastructures et services de transports- totalise 4,09 Md€, soit 1,27 fois la LFI du programme et le programme 217 enregistre 0,93 Md€ de RAP.
 
-###### Tableau n° 17 : Montant des restes à payer 2015 par programme
-
 <!-- tableau id=p114-t516 pages=114 -->
-Tableau n° 17 :  Montant des restes à payer 2015 par programme
+- **Titre** : Tableau n° 17 :  Montant des restes à payer 2015 par programme
 
 | Programme | Montant des RAP › (en M€) |
 | --- | --- |
@@ -2716,9 +2678,9 @@ Tableau n° 17 :  Montant des restes à payer 2015 par programme
 | 205 | 92,42 |
 | 217 | 931,15 |
 | Total mission | 5 384,14 |
-<!-- /tableau -->
 
-Source : Cour des comptes, Chorus.
+- **Source** : Cour des comptes, Chorus.
+<!-- /tableau -->
 
 La baisse enregistrée en 2015 résulte d’une fin de gestion plutôt favorable. Le montant modéré des annulations a ainsi permis notamment aux programmes 113 et 205 de diminuer fortement les restes à payer par rapport à 2014 (respectivement -16 et -13%). Néanmoins, le fort volume de restes à payer s’explique par la nature pluriannuelle des opérations conduites par les programmes de la mission, en particulier d’investissements, voire d’interventions.
 
@@ -2740,10 +2702,8 @@ Alors que la génération 2007-2013 avait exclu le mode routier des CPER (les pr
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
 
-###### Tableau n° 18 : Répartition des engagements des CPER 2015- 2020 (part relevant du programme 203 et de l’AFITF)
-
 <!-- tableau id=p116-t206 pages=116 -->
-Tableau n° 18 : Répartition des engagements des CPER 2015- 2020 (part relevant du programme 203 et de l’AFITF)
+- **Titre** : Tableau n° 18 : Répartition des engagements des CPER 2015- 2020 (part relevant du programme 203 et de l’AFITF)
 
 | En M€ | Routier | Ferroviaire | Fluvial | Portuaire | Transports collectifs | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2751,9 +2711,9 @@ Tableau n° 18 : Répartition des engagements des CPER 2015- 2020 (part relevant
 | CPIER Seine | 0,0 | 51,4 | 0,0 | 90,3 | 0,0 | 141,7 |
 | CPIER Rhône | 0,0 | 0,0 | 0,0 | 14,2 | 0,0 | 14,2 |
 | Total | 3 075,2 | 2 013,7 | 2,4 | 359,8 | 1 390,2 | 6 841,3 |
-<!-- /tableau -->
 
-Source : Ministère.
+- **Source** : Ministère.
+<!-- /tableau -->
 
 Hors routes, le niveau d’engagement de cette nouvelle génération est supérieur aux engagements pris par l’État dans le cadre du CPER 2007-2013 de l’ordre de 500 M€. L’engagement prévisionnel en matière d’infrastructures routières est en revanche inférieur à l’enveloppe programmée au titre des PDMI 2009-2014, mais les engagements cumulés de ces derniers sont demeurés très inférieurs aux prévisions.
 
@@ -3006,10 +2966,8 @@ Enfin, la Cour formule deux nouvelles recommandations :
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
 
-###### Annexe n° 1 : Les dépenses de personnel
-
 <!-- tableau id=p128-t219 pages=128 -->
-Annexe n° 1 :  Les dépenses de personnel
+- **Titre** : Annexe n° 1 :  Les dépenses de personnel
 
 | En € | Mission EDMD | Variation 2014-2015 | Variati on en % |
 | --- | --- | --- | --- |
@@ -3026,17 +2984,15 @@ Annexe n° 1 :  Les dépenses de personnel
 | Montants de CP facturés | - 63 | -63 |  |
 | Mises en réserve pour régulation | 164 068 | 164 068 |  |
 | Crédits disponibles | 22 871 293 | -6 354 673 | -21,7% |
-<!-- /tableau -->
 
-Source : Chorus.
+- **Source** : Chorus.
+<!-- /tableau -->
 
 <!-- p. 129 -->
 <!-- entete-page: MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 129 -->
 
-###### Annexe n° 2 : Les autres dépenses de fonctionnement
-
 <!-- tableau id=p129-t230 pages=129 -->
-Annexe n° 2 :  Les autres dépenses de fonctionnement
+- **Titre** : Annexe n° 2 :  Les autres dépenses de fonctionnement
 
 |  | Évolution des AE T31 en € | Exécution › 2013 | Exécution › 2014 | LFI 2015 | Exécution › 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3066,17 +3022,15 @@ Annexe n° 2 :  Les autres dépenses de fonctionnement
 | 174 - Énergie, climat et après-mines |  | 4 531 100 | 4 144 241 | 6 027 275 | 5 480 550 |
 | 217 - Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de la mer |  | 259 890 371 | 226 807 731 | 223 473 512 | 212 554 489 |
 | Total mission |  | 748 159 771 | 689 629 180 | 798 731 506 | 1 108 759 051 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CHORUS.
+- **Source** : Cour des comptes, d’après données CHORUS.
+<!-- /tableau -->
 
 <!-- p. 131 -->
 <!-- entete-page: MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 131 -->
 
-###### Annexe n° 3 : Les dépenses d’intervention (en M€)
-
 <!-- tableau id=p131-t213 pages=131 -->
-Annexe n° 3 : Les dépenses d’intervention (en M€)
+- **Titre** : Annexe n° 3 : Les dépenses d’intervention (en M€)
 
 | En M€ programme | Programmation et exécution du titre 6 par programme en M€ › AE › Ouvertures LFI | Programmation et exécution du titre 6 par programme en M€ › AE › FDC et ADP attendus en 2015 | Programmation et exécution du titre 6 par programme en M€ › AE › Exécution 2015 | Programmation et exécution du titre 6 par programme en M€ › AE › Exécution / LFI + FDC | Programmation et exécution du titre 6 par programme en M€ › CP › Ouvertures LFI | Programmation et exécution du titre 6 par programme en M€ › CP › FDC et ADP attendus en 2015 | Programmation et exécution du titre 6 par programme en M€ › CP › Exécution 2015 | Programmation et exécution du titre 6 par programme en M€ › CP › Exécution / LFI + FDC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3089,15 +3043,15 @@ Annexe n° 3 : Les dépenses d’intervention (en M€)
 | › 174 | 515,95 |  | 716,85 | 138,94% | 519,14 |  | 723,80 | 139,42% |
 | › 217 | 16,43 |  | 16,43 | 115,30% | 18,94 |  | 18,98 | 115,53% |
 | Total mission | 3 477,55 | 472,08 | 3 551,71 | 89,93% | 3 437,16 | 957,82 | 3 598,87 | 92,06% |
-<!-- /tableau -->
 
-Sources : LFI, CHORUS, MEEM
+- **Source** : LFI, CHORUS, MEEM
+<!-- /tableau -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
 
 <!-- tableau id=p132-t202 pages=132 -->
-LFI 2015 - dépenses d'intervention
+- **Titre** : LFI 2015 - dépenses d'intervention
 
 | En M€ › Programme | Transfert ménages › AE | Transfert ménages › CP | Transfert entreprises › AE | Transfert entreprises › CP | Transfert collectivités territoriales › AE | Transfert collectivités territoriales › CP | Transfert autres collectivités › AE | Transfert autres collectivités › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3110,9 +3064,9 @@ LFI 2015 - dépenses d'intervention
 | 174 | 471,34 | 471,34 | 18,80 | 21,90 |  |  | 25,82 | 25,90 | 515,95 | 519,14 |
 | 217 | 0,04 | 0,04 | 0,20 | 0,20 | 0,53 | 0,53 | 15,66 | 15,66 | 16,43 | 16,43 |
 | TOTAL | 473,94 | 473,94 | 2 754,88 | 2 776,63 | 116,80 | 55,22 | 131,93 | 131,37 | 3 477,55 | 3 437,16 |
-<!-- /tableau -->
 
-Sources : LFI
+- **Source** : LFI
+<!-- /tableau -->
 
 <!-- p. 133 -->
 <!-- entete-page: MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 133 -->
@@ -3123,10 +3077,8 @@ Sources : LFI
 
 134
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p134-t176 pages=134 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 | en M€ | 2012 › AE | 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | 2013 › AE | 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | 2014 › AE | 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | 2015 (*) › AE | 2015 (*) › CP | Evol 2014-2015 › AE | Evol 2014-2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3265,10 +3217,8 @@ COUR DES COMPTES
 
 ###### Les ressources des opérateurs
 
-###### 1 – Ressources globales
-
 <!-- tableau id=p140-t254 pages=140 -->
-1 – Ressources globales
+- **Titre** : 1 – Ressources globales
 
 | En M€ | LFI 2014 | Exe. 2014 | LFI 2015 | Exe. 2015 | Var. |
 | --- | --- | --- | --- | --- | --- |
@@ -3277,17 +3227,15 @@ COUR DES COMPTES
 | Dotations en fonds propres | 2,3 | 2,3 | 1,5 | 1,1 | -53% |
 | Taxes affectées | 4 273,4 | 4 375 | 5529 | 5410 | 24% |
 | Total | 6 147,2 | 6 516,7 | 7 019,5 | 6 806,9 | 4% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 <!-- p. 141 -->
 <!-- entete-page: MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 141 -->
 
-###### 2 – Ressources affectées et plafonnées par l’article 46 de la LFI 2012
-
 <!-- tableau id=p141-t221 pages=141 -->
-2 – Ressources affectées et plafonnées par l’article 46 de la LFI 2012
+- **Titre** : 2 – Ressources affectées et plafonnées par l’article 46 de la LFI 2012
 
 | En M€ | 2014 › Art 46 | 2014 › LFI | 2014 › Exe. | 2015 › Art 46 | 2015 › LFI | 2015 › Exe. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3300,17 +3248,15 @@ Source : Cour des comptes.
 | VNF | 142,6 | 142,6 | 142,87 | 139,74 | 140 | 148 |
 | SGP | 527 | 527 | 489 | 552 | 552 | 507 |
 | TOTAL | 1900,1 | 1926,3 | 1873,3 | 1916,5 | 1916,7 | 1877,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
 
-###### 3 – Ressources affectées et non plafonnées
-
 <!-- tableau id=p142-t211 pages=142 -->
-3 – Ressources affectées et non plafonnées
+- **Titre** : 3 – Ressources affectées et non plafonnées
 
 | En M€ | LFI | 2014 | 2014 › Exe. | LFI | 2015 | 2015 › Exe. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3320,6 +3266,6 @@ Source : Cour des comptes.
 | ONEMA |  | 41 | 41 |  | 41 | 41 |
 | ONEMA (redevance des agences de l’eau) |  | 145 | 130 |  | 145 | 137 |
 | TOTAL |  | 2 391 | 2 501 |  | 3 612 | 3 531 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->

@@ -140,10 +140,8 @@ Source : DGT N.B. : Hypothèses de croissance potentielle de la LPFP 2012-2017, 
 <!-- p. 11 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS 11 -->
 
-##### Les facteurs expliquant la diminution du déficit structurel et du déficit nominal en 2013 (en % du PIB)
-
 <!-- tableau id=p011-t136 pages=11 -->
-Les facteurs expliquant la diminution du déficit structurel et du déficit nominal en 2013 (en % du PIB)
+- **Titre** : Les facteurs expliquant la diminution du déficit structurel et du déficit nominal en 2013 (en % du PIB)
 
 |  | Solde structurel | Solde nominal |
 | --- | --- | --- |
@@ -183,10 +181,8 @@ Les recettes du budget général (nettes des remboursements et dégrèvements et
 
 Si la nette amélioration des finances publiques en 2013 n’est pas contestable, elle ressort, en revanche, à un niveau moins important que celui par la loi de programmation des finances publiques pour les années 2012 à 2017. Le déficit structurel évalué pour 2013 est ainsi supérieur de plus de 0,5 % du PIB à la prévision de la loi de programmation, conduisant au constat d’un écart dit « important » au sens de l’article 23 de la loi organique du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques. L’écart entre la prévision de déficit structurel de la loi de programmation, fixée à 1,6 % du PIB, et sa réalisation, à 3,1 % du PIB, s’explique en grande partie par des facteurs qui ne dépendent pas de l’action des pouvoirs publics mais qui ont néanmoins une incidence sur le solde structurel. En premier lieu, le déficit structurel de 2013 est dégradé, par rapport à la prévision, de 0,6 % du PIB en raison de l’effet base de 2012. En deuxième lieu, la dynamique spontanée des recettes publiques a été moindre que celle du PIB, conduisant à une dégradation du solde structurel par rapport à la prévision de 0,5 % du PIB. Au total, l’élasticité des prélèvements obligatoires à la croissance ressort à 0,2 alors qu’elle est de l’ordre de 1 en régime de croisière. Enfin, la révision à la baisse du déflateur du PIB, sur lequel est fondé le calcul de l’effort structurel en dépense, vient dégrader le solde public structurel de 0,5 % du PIB par rapport à la prévision, en dépit d’une croissance de la dépense en valeur de seulement 2 %, contre 2,6 % prévu en loi de programmation. Au final, seule une part de 0,15 % du PIB de l’écart entre la prévision et la réalisation du solde structurel peut être directement mise en lien avec un moindre impact des mesures adoptées par le Gouvernement et la majorité. Cette part s’explique par un moindre rendement de certaines mesures en recettes, en particulier la taxe de risque systémique sur les banques et la taxe sur les transactions financières. Le tableau suivant récapitule les différents facteurs expliquant l’écart entre la prévision de solde structurel fixée en loi de programmation des finances publiques et sa réalisation pour 2013.
 
-##### Les raisons expliquant les écarts entre prévision et réalisation du solde structurel (en % du PIB)
-
 <!-- tableau id=p013-t533 pages=13 -->
-Les raisons expliquant les écarts entre prévision et réalisation du solde structurel (en % du PIB)
+- **Titre** : Les raisons expliquant les écarts entre prévision et réalisation du solde structurel (en % du PIB)
 
 |  |  |
 | --- | --- |
@@ -363,10 +359,9 @@ Le programme « Augmentation de capital de la BEI » a été créé en loi de fi
 | SOLDE DES OPÉRATIONS DE L'EXERCICE (III = II - I) |  |  |  |  | -59 564 | -94 547 | -83 662 |
 <!-- /tableau -->
 
-##### BILAN 2013
-
-<!-- tableau id=p019-t311 pages=19 unite="(En millions €)" -->
-BILAN 2013
+<!-- tableau id=p019-t311 pages=19 -->
+- **Titre** : BILAN 2013
+- **Unité** : (En millions €)
 
 | ACTIF | 2013 | 2012 retraité | 2011 retraité |
 | --- | --- | --- | --- |
@@ -387,10 +382,9 @@ BILAN 2013
 | SITUATION NETTE (III = I - II) | -937 715 | -891 592 | -806 249 |
 <!-- /tableau -->
 
-##### PRINCIPAUX ENGAGEMENTS HORS BILAN 2013
-
-<!-- tableau id=p019-t636 pages=19 unite="(En millions €)" -->
-PRINCIPAUX ENGAGEMENTS HORS BILAN 2013
+<!-- tableau id=p019-t636 pages=19 -->
+- **Titre** : PRINCIPAUX ENGAGEMENTS HORS BILAN 2013
+- **Unité** : (En millions €)
 
 |  | 2013 | 2012 retraité | 2011 retraité |
 | --- | --- | --- | --- |
@@ -408,10 +402,9 @@ PRINCIPAUX ENGAGEMENTS HORS BILAN 2013
 
 #### 5. ÉLÉMENTS DE SYNTHÈSE SUR LES FINANCES PUBLIQUES
 
-##### LA COUVERTURE DES DÉPENSES PAR LES RECETTES
-
-<!-- tableau id=p020-t161 pages=20 unite="(En milliards €)" -->
-LA COUVERTURE DES DÉPENSES PAR LES RECETTES
+<!-- tableau id=p020-t161 pages=20 -->
+- **Titre** : LA COUVERTURE DES DÉPENSES PAR LES RECETTES
+- **Unité** : (En milliards €)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -424,20 +417,18 @@ LA COUVERTURE DES DÉPENSES PAR LES RECETTES
 
 (2) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-##### L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
-
-<!-- tableau id=p020-t315 pages=20 unite="(En milliards €)" -->
-L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+<!-- tableau id=p020-t315 pages=20 -->
+- **Titre** : L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+- **Unité** : (En milliards €)
 
 | Solde d'exécution des lois de finances | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 |  | - 138,0 | - 148,8 | - 90,7 | - 87,2 | - 74,9 |
 <!-- /tableau -->
 
-##### L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
-
-<!-- tableau id=p020-t417 pages=20 unite="(En milliards €)" -->
-L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+<!-- tableau id=p020-t417 pages=20 -->
+- **Titre** : L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+- **Unité** : (En milliards €)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -446,18 +437,17 @@ L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
 
 (1) Les données sont retraitées des changements comptables en application de la norme14 du référentiel des normes comptables de l’Etat.
 
-##### L’ÉVOLUTION DU DÉFICIT DES AMINISTRATIONS PUBLIQUES
-
-<!-- tableau id=p020-t527 pages=20 unite="(En milliards €)" -->
-L’ÉVOLUTION DU DÉFICIT DES AMINISTRATIONS PUBLIQUES
+<!-- tableau id=p020-t527 pages=20 -->
+- **Titre** : L’ÉVOLUTION DU DÉFICIT DES AMINISTRATIONS PUBLIQUES
+- **Unité** : (En milliards €)
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Déficit des administrations publiques | 135,7 | 103,1 | 99,5 | 87,9 |
 | Déficit public en pourcentage du PIB total | 7,0 | 5,2 | 4,9 | 4,3 |
-<!-- /tableau -->
 
-Source : Insee, notification du 31 mars 2014 mise à jour des changements de périmètre intégrés le 15 mai 2014 ; selon les principes du système européen des comptes 1995
+- **Source** : Insee, notification du 31 mars 2014 mise à jour des changements de périmètre intégrés le 15 mai 2014 ; selon les principes du système européen des comptes 1995
+<!-- /tableau -->
 
 ##### L’ÉVOLUTION DE LA DETTE (1) DES AMINISTRATIONS PUBLIQUES
 
@@ -668,10 +658,8 @@ Le tableau des pages suivantes suit récapitule les modifications apportées aux
 <!-- p. 28 -->
 <!-- entete-page: 28 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-##### MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
-
 <!-- tableau id=p028-t137 pages=28 -->
-MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
+- **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
 
 |  | Prévisions des lois de finances initiale et rectificatives | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1134,7 +1122,9 @@ Le solde structurel et le solde effectif de l’ensemble des administrations pub
 
 1
 
-<!-- tableau id=p047-t280 pages=47 unite="(En points de produit intérieur brut)" -->
+<!-- tableau id=p047-t280 pages=47 -->
+- **Unité** : (En points de produit intérieur brut)
+
 |  |  | Exécution 2013 | Soldes prévus par la loi de programmation des finances publiques | Ecart avec les soldes prévus par la loi de programmation des finances publiques |
 | --- | --- | --- | --- | --- |
 | Solde structurel (1) |  | -3,1 | -1,6 | -1,5 |
@@ -1154,10 +1144,8 @@ L’ajustement structurel, qui correspond à la variation du solde structurel, e
 
 Concernant l’Etat, le besoin de financement de 3,3% du PIB correspond à un solde de - 67,6 milliards € au sens de la comptabilité nationale, qui est cohérent avec un solde budgétaire de - 74,9 milliards € du fait d’un traitement différent de certaines opérations dans les deux comptabilités. Le passage du solde budgétaire au besoin de financement pour l’année 2013 est le suivant :
 
-##### Passage du solde d’exécution des lois de finances au déficit de l’Etat (en Md€)
-
 <!-- tableau id=p048-t542 pages=48 -->
-Passage du solde d’exécution des lois de finances au déficit de l’Etat (en Md€)
+- **Titre** : Passage du solde d’exécution des lois de finances au déficit de l’Etat (en Md€)
 
 |  |  |
 | --- | --- |
@@ -1186,8 +1174,9 @@ I – Le résultat budgétaire de l’État en 2013, hors opérations avec le Fo
 
 2
 
-<!-- tableau id=p049-t240 pages=49 unite="(en euros)" -->
-mentionnées dans le tableau ci-après :
+<!-- tableau id=p049-t240 pages=49 -->
+- **Titre** : mentionnées dans le tableau ci-après :
+- **Unité** : (en euros)
 
 |  | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- |
@@ -1286,7 +1275,7 @@ I. – Le compte de résultat de l’exercice 2013 est approuvé tel que présen
 Charges nettes
 
 <!-- tableau id=p053-t223 pages=53 -->
-2
+- **Titre** : 2
 
 | En millions € |  | 2013 |
 | --- | --- | --- |
@@ -1334,7 +1323,7 @@ Charges nettes
 <!-- entete-page: 54 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2013 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p054-t133 pages=54 -->
-Produits régaliens nets
+- **Titre** : Produits régaliens nets
 
 | En millions € | 2013 |
 | --- | --- |
@@ -1352,11 +1341,11 @@ Produits régaliens nets
 | TOTAL RESSOURCES PROPRES DU BUDGET DE L'UNION EUROPEENNE BASEES SUR LE REVENU NATIONAL BRUT ET LA TAXE SUR LA VALEUR AJOUTEE (XV) | -21 874 |
 | TOTAL DES PRODUITS REGALIENS NETS (XVI = XIII + XIV- XV) | 280 135 |
 
-* le terme de TIPP (taxe intérieure sur les produits pétroliers) a été remplacé par la taxe intérieure de consommation sur les produits énergétiques
+- **Note** : * le terme de TIPP (taxe intérieure sur les produits pétroliers) a été remplacé par la taxe intérieure de consommation sur les produits énergétiques
 <!-- /tableau -->
 
 <!-- tableau id=p054-t395 pages=54 -->
-Solde des opérations de l’exercice
+- **Titre** : Solde des opérations de l’exercice
 
 | En millions € | 2013 |
 | --- | --- |
@@ -1757,7 +1746,7 @@ La présente loi contient des données relatives aux autorisations d'engagement 
 I. Le montant des autorisations d’engagement consommées sur les budgets annexes au titre de l’année 2013 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p067-t224 pages=67 -->
-1
+- **Titre** : 1
 
 | Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations ' dautorisations ' dengagement non engagées et non |
 | --- | --- | --- | --- |
@@ -2022,7 +2011,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2014 sont arrêtés, à la date du 31 décembre 2013, aux sommes ci-après :
 
 <!-- tableau id=p074-t367 pages=74 -->
-5
+- **Titre** : 5
 
 | Désignation des comptes spéciaux | Soldes au 31 décembre 2013 (en euros) › Débiteurs | Soldes au 31 décembre 2013 (en euros) › Créditeurs |
 | --- | --- | --- |

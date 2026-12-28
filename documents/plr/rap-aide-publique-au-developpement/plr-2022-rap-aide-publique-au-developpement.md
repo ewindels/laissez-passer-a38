@@ -223,10 +223,8 @@ La France a renforcé son soutien aux pays les moins avancés, parmi les plus vu
 <!-- p. 11 -->
 <!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Aide publique au développement Mission 11 -->
 
-##### FONDS DE SOLIDARITÉ POUR LE DÉVELOPPEMENT
-
 <!-- tableau id=p011-t142 pages=11 -->
-FONDS DE SOLIDARITÉ POUR LE DÉVELOPPEMENT
+- **Titre** : FONDS DE SOLIDARITÉ POUR LE DÉVELOPPEMENT
 
 |  | LFI 2022 › Recettes | LFI 2022 › Dépenses | Exécution 2022 › Recettes | Exécution 2022 › Dépenses | Prévision 2023 › Recettes | Prévision 2023 › Dépenses |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -246,7 +244,7 @@ S’agissant du MEAE, les contributions au FSD se sont élevées en 2022 à 430,
 Au 31 décembre 2022, le solde du FSD est de 22,3 M€, du fait de l’inutilisation à ce stade de la recette TSBA évoquée supra.
 
 <!-- tableau id=p011-t559 pages=11-12 -->
-Recettes et dépenses du Fonds de solidarité pour le développement (FSD), 2022 :
+- **Titre** : Recettes et dépenses du Fonds de solidarité pour le développement (FSD), 2022 :
 
 | En M€ | LFI 2022 | Réalisé 2022 | Prévisionnel 2023 |
 | --- | --- | --- | --- |
@@ -279,10 +277,8 @@ Recettes et dépenses du Fonds de solidarité pour le développement (FSD), 2022
 
 ##### OBJECTIF 1 : Renforcer l'évaluation et la redevabilité de l'action en matière de développement
 
-##### Indicateur 1.1 : Efficience de l'aide bilatérale
-
 <!-- tableau id=p012-t342 pages=12 -->
-Indicateur 1.1 : Efficience de l'aide bilatérale
+- **Titre** : Indicateur 1.1 : Efficience de l'aide bilatérale
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -336,7 +332,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 6 646 529 021 | 5 143 487 104 | 1 458 |
 | Total Exécution | 6 071 591 915 | 5 080 198 934 | 1 486 |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -508,7 +504,7 @@ S’agissant des priorités thématiques et notamment la lutte contre le changem
 #### 1.1 – Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p021-t328 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -527,7 +523,7 @@ Le calcul de l’indicateur intègre les dons et comptabilise l’élément de c
 #### 1.2 – Part, dans le coût pour l'Etat des prêts mis en œuvre par l'AFD, des coûts des prêts à destination des priorités géographiques du CICID
 
 <!-- tableau id=p021-t553 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -566,7 +562,7 @@ Aussi le coût-État calculé pour une année donnée (à partir des montants de
 #### 1.3 – Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID
 
 <!-- tableau id=p022-t334 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -587,7 +583,7 @@ L’indicateur « Climat » est ciblé sur la priorité thématique pour laque
 #### 1.4 – Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID
 
 <!-- tableau id=p022-t581 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -648,7 +644,7 @@ En 2022, cette cible a été atteinte et même largement dépassée (70 % sur l
 #### 2.1 – Effet de levier de l'activité de prêts de l'AFD
 
 <!-- tableau id=p025-t232 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -686,7 +682,7 @@ Aussi le coût-État calculé pour une année donnée (à partir des montants de
 #### 2.2 – Capacité des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p025-t724 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -713,7 +709,7 @@ Les variations à la hausse ou la baisse de ces sous-indicateurs doivent être i
 #### 2.3 – Frais de gestion du programme 110
 
 <!-- tableau id=p026-t394 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -764,10 +760,8 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p028-t250 pages=28 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -784,10 +778,8 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 | Total des AE consommées |  | 13 218 107 | 1 272 046 733 | 1 526 360 000 | 2 811 624 841 |  |
 <!-- /tableau -->
 
-##### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t481 pages=28 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -809,10 +801,8 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p029-t189 pages=29 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -824,10 +814,8 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 | Total des AE consommées 5 741 623 1 126 194 255 85 599 659 |  |  |  |  |  | 1 217 535 537 |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t380 pages=29 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -844,10 +832,8 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 <!-- p. 30 -->
 <!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p030-t152 pages=30 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2021 | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Consommées* en 2022 | Crédits de paiement › Consommés* en 2021 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Consommés* en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -863,15 +849,13 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | -33 286 046 |  |  | -11 527 496 |  |
 | Total* | 1 217 535 537 | 3 180 425 954 | 2 811 624 841 | 1 453 192 586 | 1 850 507 680 | 1 801 715 074 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p030-t539 pages=30 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -879,10 +863,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 51 069 493 |  | 14 817 071 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p030-t667 pages=30 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -893,10 +875,8 @@ DÉCRETS DE TRANSFERT
 <!-- p. 31 -->
 <!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Aide économique et financière au développement Programme n° 110 31 -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p031-t136 pages=31 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -904,10 +884,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 82 648 689 |  | 24 637 717 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p031-t264 pages=31 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,10 +906,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p031-t630 pages=31 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p031-t630 pages=31 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2021 | Chiffrage initial 2022 | Chiffrage actualisé 2022 |
 | --- | --- | --- | --- |
@@ -946,10 +923,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p032-t245 pages=32 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -965,13 +940,11 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total des crédits consommés |  | 0 | 2 811 624 841 | 2 811 624 841 | 0 | 1 801 715 074 | 1 801 715 074 |
 | Crédits ouverts - crédits consommés |  |  | \+368 801 113 | \+368 801 113 |  | \+48 792 606 | \+48 792 606 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p032-t519 pages=32 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -999,10 +972,8 @@ En 2022, deux transferts et un virement en gestion ont permis au programme 110 d
 
 L’arrêté du 17 mars 2022 portant report de crédits a abondé les crédits du programme à hauteur de 51  069 493 en AE et 14 817 071 en CP au titre des reports généraux.
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p033-t276 pages=33 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1015,10 +986,8 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 <!-- p. 34 -->
 <!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p034-t164 pages=34 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2022 |  | CP 2022 |
 | --- | --- | --- | --- |
@@ -1028,10 +997,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2022 (E4 = E1 – E2 – E3) | 368 801 113 | dont CP consommés en 2022 sur engagements 2022 (P4) | 172 570 962 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p034-t407 pages=34 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,10 +1031,8 @@ Note : l’écart avec le montant indiqué ci-dessus (9 696,3 M€) s’expli
 
 ### Justification par action
 
-#### ACTION 01 – Aide économique et financière multilatérale
-
 <!-- tableau id=p037-t213 pages=37 -->
-ACTION 01 – Aide économique et financière multilatérale
+- **Titre** : ACTION 01 – Aide économique et financière multilatérale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,10 +1040,8 @@ ACTION 01 – Aide économique et financière multilatérale
 | multilatérale |  | 1 753 382 609 | 1 753 382 609 |  | 1 243 996 129 | 1 243 996 129 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t384 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1372,10 +1335,8 @@ La France a annoncé en février 2021 lors de la dernière réunion de la 12 e 
 
 Les dépenses de fonctionnement comptabilisées sur l’action 1 multilatérale du programme 110 pour 0,2 M€ en CP concernent la rémunération de l’Agence française de développement (AFD) et relèvent des opérations de bonifications pour les prêts réalisés par l’Agence française de développement (AFD) au Fonds pour les technologies propres (CTF – 83 k€), au Fonds international de développement agricole (FIDA – 5 k€), à l’Association internationale de développement (AID – 80 k€) et au Fonds vert pour le climat (28,9 k€).
 
-#### ACTION 02 – Aide économique et financière bilatérale
-
 <!-- tableau id=p048-t494 pages=48 -->
-ACTION 02 – Aide économique et financière bilatérale
+- **Titre** : ACTION 02 – Aide économique et financière bilatérale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1383,10 +1344,8 @@ ACTION 02 – Aide économique et financière bilatérale
 | bilatérale |  | 977 462 232 | 977 462 232 |  | 448 365 224 | 448 365 224 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t655 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1584,10 +1543,8 @@ Le FFEM est un fonds public bilatéral créé en 1994 par le gouvernement franç
 
 Le FFEM a été reconstitué lors de la loi de finances 2019 pour la période 2019-2022 à hauteur de 120  M€ d’AE. La consommation de CP en 2022 de 24,9 M€ en CP est inférieure à la prévision (30 M€) du fait d’un décalage dans le calendrier de décaissements des projets.
 
-#### ACTION 03 – Traitement de la dette des pays pauvres
-
 <!-- tableau id=p055-t341 pages=55 -->
-ACTION 03 – Traitement de la dette des pays pauvres
+- **Titre** : ACTION 03 – Traitement de la dette des pays pauvres
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1595,10 +1552,8 @@ ACTION 03 – Traitement de la dette des pays pauvres
 | pauvres |  | 80 780 000 | 80 780 000 |  | 109 353 721 | 109 353 721 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t512 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1658,10 +1613,8 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p059-t263 pages=59 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1674,10 +1627,8 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 | Total des AE consommées | 190 000 000 | 0 | 190 000 000 |  |
 <!-- /tableau -->
 
-##### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t451 pages=59 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1695,10 +1646,8 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p060-t189 pages=60 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1708,10 +1657,8 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 | Total des AE consommées 1 420 000 000 0 |  |  |  | 1 420 000 000 |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p060-t336 pages=60 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Titre 3 Titre 7 Dépenses de Dépenses fonctionnement d’opérations financières Prévision LFI 2021 Consommation 2021 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- |
@@ -1719,10 +1666,8 @@ La dotation de l’Agence transite par le compte d’affectation spéciale « P
 
 01 – Renforcement des fonds propres de l'Agence française de 1 453 000 000 1 453 000 000 1 453 000 000
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p060-t495 pages=60 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2021 | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Consommées* en 2022 | Crédits de paiement › Consommés* en 2021 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Consommés* en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1733,7 +1678,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 190 000 000 |  |  | 190 000 000 |  |
 | Total* | 1 420 000 000 | 190 000 000 | 190 000 000 | 1 420 000 000 | 190 000 000 | 190 000 000 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -1743,10 +1688,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p061-t258 pages=61 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,13 +1701,11 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total des crédits consommés | 0 | 190 000 000 | 190 000 000 | 0 | 190 000 000 | 190 000 000 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p061-t488 pages=61 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1776,10 +1717,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 62 -->
 <!-- entete-page: 62 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Justification au premier euro PLR 2022 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p062-t164 pages=62 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2022 |  | CP 2022 |
 | --- | --- | --- | --- |
@@ -1789,10 +1728,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2022 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2022 sur engagements 2022 (P4) | 190 000 000 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p062-t407 pages=62 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1816,10 +1753,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Renforcement des fonds propres de l'Agence française de développement
-
 <!-- tableau id=p063-t197 pages=63 -->
-ACTION 01 – Renforcement des fonds propres de l'Agence française de développement
+- **Titre** : ACTION 01 – Renforcement des fonds propres de l'Agence française de développement
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1833,10 +1768,8 @@ L’intégralité de cette dotation en capital a été portée par le compte d�
 
 Parallèlement, le montant de RCS déjà décaissé vers l’AFD ayant vocation à être converti (190 M€) a été remboursé sur le compte de concours financiers « Prêts à des États étrangers », de sorte que la conversion de RCS a été neutre budgétairement en 2022.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t560 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1977,7 +1910,7 @@ La transparence de la politique de développement est un enjeu majeur pour la Fr
 #### 1.1 – Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID
 
 <!-- tableau id=p070-t334 pages=70 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2040,7 +1973,7 @@ Dans le cadre de l’exercice annuel de déclaration des données d’APD auprè
 #### 1.2 – Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
 <!-- tableau id=p071-t268 pages=71 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2086,7 +2019,7 @@ Périmètre  : contributions multilatérales sur le P209 (hors FED) et FSD.
 #### 1.3 – Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- tableau id=p071-t679 pages=71 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2192,7 +2125,7 @@ La loi de programmation affirme que la priorité géographique de la politique d
 #### 2.1 – Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p075-t404 pages=75 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2220,7 +2153,7 @@ Cet indicateur est calculé en année N sur la base des décaissements de l’an
 #### 2.2 – Evolution de l'APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p075-t732 pages=75 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2261,7 +2194,7 @@ L’APD transitant par les collectivités territoriales françaises
 #### 2.3 – Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne
 
 <!-- tableau id=p076-t446 pages=76 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2361,7 +2294,7 @@ La cible de 134 M€ se fondant principalement sur la trajectoire du fonds de s
 #### 3.1 – Part des versements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p079-t421 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2451,7 +2384,7 @@ Nonobstant l’échéance programmée de l’instrument du FED, la superposition
 #### 4.1 – Part de la rémunération sur les projets gérés par l'AFD
 
 <!-- tableau id=p082-t512 pages=82 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2473,7 +2406,7 @@ Périmètre  : P209 et taxes affectées
 #### 4.2 – Frais de gestion du programme 209
 
 <!-- tableau id=p082-t727 pages=82 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2544,10 +2477,8 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p085-t263 pages=85 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2566,10 +2497,8 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 | Total des AE consommées |  | 150 255 317 | 16 040 470 | 2 903 671 288 | 3 069 967 075 |  |
 <!-- /tableau -->
 
-##### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p085-t515 pages=85 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2593,10 +2522,8 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p086-t189 pages=86 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2612,10 +2539,8 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 | Total des AE consommées 147 257 629 22 501 616 2 812 839 965 |  |  |  |  |  | 2 982 599 209 |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p086-t401 pages=86 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2631,10 +2556,8 @@ En 2022, la part des versements du FED pour couvrir les frais de gestion s’él
 | Total des CP consommés 147 257 629 26 348 050 2 521 020 223 |  |  |  |  |  | 2 694 625 901 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p086-t685 pages=86-87 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2021 | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Consommées* en 2022 | Crédits de paiement › Consommés* en 2021 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Consommés* en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2654,16 +2577,14 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+58 218 700 |  |  | \+49 988 808 |  |
 | Total* | 2 982 599 209 | 3 276 103 067 | 3 069 967 075 | 2 694 625 901 | 3 102 979 424 | 3 088 483 861 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Solidarité à l'égard des pays en développement Programme n° 209 87 -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p087-t385 pages=87 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Prévues en LFI pour 2022 | Autorisations d'engagement › Ouvertes en 2022 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Prévus en LFI pour 2022 | Crédits de paiement › Ouverts en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2674,10 +2595,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p087-t635 pages=87-88 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2699,10 +2618,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 <!-- p. 88 -->
 <!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
-##### ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
-
 <!-- tableau id=p088-t268 pages=88 -->
-ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
+- **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2710,10 +2627,8 @@ ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
 | Total | 73 346 |  | 73 346 |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p088-t396 pages=88 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2721,10 +2636,8 @@ ARRÊTÉS DE REPORT DE FDC
 | Total |  | 277 840 |  | 291 505 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p088-t524 pages=88 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2732,10 +2645,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 173 512 |  | 1 362 158 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p088-t652 pages=88 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2747,10 +2658,8 @@ DÉCRETS DE TRANSFERT
 <!-- p. 89 -->
 <!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Solidarité à l'égard des pays en développement Programme n° 209 89 -->
 
-##### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p089-t136 pages=89 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2759,10 +2668,8 @@ DÉCRETS DE VIREMENT
 | Total |  |  |  |  |  | 492 832 |  | 492 832 |
 <!-- /tableau -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p089-t277 pages=89 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2770,10 +2677,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 31 485 455 |  | 22 719 919 |  |  |  |  |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p089-t405 pages=89 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2787,10 +2692,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p090-t258 pages=90 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2808,13 +2711,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 150 255 317 | 2 919 711 758 | 3 069 967 075 | 150 255 317 | 2 938 228 544 | 3 088 483 861 |
 | Crédits ouverts - crédits consommés |  | \+7 496 199 | \+198 639 793 | \+206 135 992 | \+7 496 199 | \+6 999 364 | \+14 495 564 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p090-t561 pages=90 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2903,10 +2804,8 @@ Cinq fonds de concours ont été abondés sur le programme 209 pour un total de 
 
 - 7 720 € en AE = CP au titre des contributions de tiers étrangers au profit de l’aide d’urgence aux victimes de catastrophes naturelles et de conflits à l’étranger et autres aides d’urgence (1-3-00108).
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p092-t546 pages=92 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2931,10 +2830,9 @@ Le programme 209 n’a été impacté par aucun mouvement de fongibilité asymé
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p093-t328 pages=93 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p093-t328 pages=93 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2021 (1) | Réalisation 2021 (2) | LFI + LFR 2022 (3) | Transferts de gestion 2022 (4) | Réalisation 2022 (5) | Écart à LFI + LFR 2022 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2945,7 +2843,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | 0,00 | 1 502,73 | 1 458,00 | 0,00 | 1 486,46 | \+28,46 |
 <!-- /tableau -->
 
-<!-- tableau id=p093-t495 pages=93 unite="(en ETPT)" -->
+<!-- tableau id=p093-t495 pages=93 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2022 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2021 sur 2022 | dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1101 – Titulaires et CDI en administration centrale | 0,00 | 0,00 | \+0,01 | \+5,24 | \+2,90 | \+2,34 |
@@ -2962,10 +2862,9 @@ L’effectif rémunéré par le programme 209 est composé à 82,98 % d’agent
 <!-- p. 94 -->
 <!-- entete-page: 94 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p094-t149 pages=94 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p094-t149 pages=94 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2978,10 +2877,9 @@ L’effectif rémunéré par le programme 209 est composé à 82,98 % d’agent
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p094-t394 pages=94 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p094-t394 pages=94 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | dont extension en année pleine du schéma d'emplois 2021 sur 2022 | dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2991,7 +2889,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 1 458,00 | 1 486,46 | 0,00 | 0,00 | 0,00 | -16,27 | \+32,99 | -49,26 |
 <!-- /tableau -->
 
-<!-- tableau id=p094-t524 pages=94 unite="(en ETP)" -->
+<!-- tableau id=p094-t524 pages=94 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois Prévision PAP | ETP au 31/12/2022 Réalisation |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 166,43 |
@@ -3007,10 +2907,8 @@ Il n’est pas possible de répartir de façon prévisionnelle les personnels re
 <!-- p. 95 -->
 <!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 95 -->
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p095-t136 pages=95 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -3019,10 +2917,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Transferts en gestion |  | 0,00 |
 <!-- /tableau -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p095-t293 pages=95 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2021-2022 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -3031,10 +2927,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Au 31 décembre 2022, le MEAE accueillait 80 apprentis dont 6 sur le programme 209 et 74 sur le programme 105.
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p095-t450 pages=95 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2021 | Prévision LFI 2022 | Exécution 2022 |
 | --- | --- | --- | --- |
@@ -3066,10 +2960,9 @@ Le montant des allocations de retour à l’emploi versées en 2022 est de 1,8 
 <!-- p. 96 -->
 <!-- entete-page: 96 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p096-t149 pages=96 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p096-t149 pages=96 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -3117,10 +3010,8 @@ Le GVT positif (ou effet de carrière) du programme 209 est évalué à +1,27 M
 
 Enfin, la ligne « Autres » de la rubrique « Autres variations des dépenses de personnel » représente l’ajustement nécessaire au titre de l’écart entre l’effet réel de l’inflation sur les rémunérations des personnels expatriés et agents de droit local rémunérés à l’étranger sur les crédits du programme et le montant de sa provision en PLF.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p097-t202 pages=97 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3136,10 +3027,8 @@ La revalorisation au 1er juillet 2022 du point d’indice sur les rémunératio
 
 Les coûts globaux des agents de droit local (ADL - catégorie G5) sont calculés au prorata des plafonds d’emplois exécutés, sur l’ensemble des crédits 2022, hors prestations sociales et hors indemnités de fin de fonctions.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p097-t470 pages=97 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2022 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3163,10 +3052,8 @@ En outre, compte tenu de la date de parution au Journal officiel de la décision
 <!-- p. 99 -->
 <!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 99 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p099-t164 pages=99 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2022 |  | CP 2022 |
 | --- | --- | --- | --- |
@@ -3176,10 +3063,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2022 (E4 = E1 – E2 – E3) | 198 639 793 | dont CP consommés en 2022 sur engagements 2022 (P4) | 2 047 858 254 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p099-t407 pages=99 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3203,10 +3088,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 02 – Coopération bilatérale
-
 <!-- tableau id=p100-t213 pages=100 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Coopération bilatérale
+- **Titre** : ACTION 02 – Coopération bilatérale
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3214,10 +3097,8 @@ ACTION 02 – Coopération bilatérale
 | + | Réalisation |  | 1 438 053 528 | 1 438 053 528 |  | 1 478 894 416 | 1 478 894 416 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p100-t384 pages=100 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3233,10 +3114,8 @@ ACTION 02 – Coopération bilatérale
 
 ###### Dépenses de fonctionnement
 
-##### Appui logistique aux projets de coopération
-
 <!-- tableau id=p100-t616 pages=100 -->
-Appui logistique aux projets de coopération
+- **Titre** : Appui logistique aux projets de coopération
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3255,10 +3134,8 @@ Ces crédits permettent notamment d’appuyer le travail d’experts techniques 
 
 ###### Transfert aux ménages
 
-##### Bourses
-
 <!-- tableau id=p101-t258 pages=101 -->
-Bourses
+- **Titre** : Bourses
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3278,10 +3155,8 @@ Un nouveau programme a été mis en place en 2022, en complément des bourses oc
 
 La sous-consommation observée en 2022 tient à la nouveauté du programme. En effet, l’année scolaire ne débutant qu’en septembre, seuls quatre mois ont été financés sur l’enveloppe de l’année précédente. 2023 devrait marquer une augmentation significative de la consommation de ces nouvelles bourses, compte tenu de la forte demande de financement pour ces formations.
 
-##### Échanges d’expertise
-
 <!-- tableau id=p101-t661 pages=101 -->
-Échanges d’expertise
+- **Titre** : Échanges d’expertise
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3300,10 +3175,8 @@ Une baisse importante du nombre de bénéficiaires a été constatée depuis 202
 
 ###### Transfert aux entreprises
 
-##### Expertise France
-
 <!-- tableau id=p102-t284 pages=102 -->
-Expertise France
+- **Titre** : Expertise France
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3340,10 +3213,8 @@ La commande publique du MEAE a porté sur la gestion d’ETI avec une première 
 
 Enfin, la convention-cadre, signée le 30 juin 2021 entre Expertise France et le MEAE, a permis de formaliser les dispositions concernant les modalités de la commande publique relative à la gestion d’ETI, de projets et de programmes et a ainsi contribué à renforcer l’efficacité de l’action extérieure de la France dans le champ du développement.
 
-##### Canal France International
-
 <!-- tableau id=p103-t436 pages=103 -->
-Canal France International
+- **Titre** : Canal France International
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3393,10 +3264,8 @@ L’année 2022 a vu la poursuite de la mise en œuvre de projets majeurs comme�
 <!-- p. 105 -->
 <!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 105 -->
 
-##### CIRAD
-
 <!-- tableau id=p105-t140 pages=105 -->
-CIRAD
+- **Titre** : CIRAD
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3433,10 +3302,8 @@ Un point d’étape de cette première année de projet est attendu pour fin fé
 <!-- p. 106 -->
 <!-- entete-page: 106 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLR 2022 -->
 
-##### Institut Pasteur
-
 <!-- tableau id=p106-t140 pages=106 -->
-Institut Pasteur
+- **Titre** : Institut Pasteur
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3452,10 +3319,8 @@ Le texte signé par le directeur général de la mondialisation et le DG de l’
 
 En 2022, la totalité de la subvention à hauteur de 1,92 M€ attribuée à l’Institut Pasteur (IP) a été consommée au bénéfice de la consolidation de projets et d’actions mis en œuvre, en priorité dans les pays en développement (Cambodge, Laos, Cameroun, Sénégal, Guinée, Madagascar) où des instituts membres du Réseau Pasteur sont présents, suivant les orientations énoncées dans l’accord-cadre précité. Un complément de 500  000 € de l’IP a été nécessaire pour la mise en œuvre de ces projets.
 
-##### Rémunération de l’AFD
-
 <!-- tableau id=p106-t506 pages=106 -->
-Rémunération de l’AFD
+- **Titre** : Rémunération de l’AFD
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3466,7 +3331,7 @@ Rémunération de l’AFD
 À la suite de la hausse des moyens alloués à l’Agence française de développement (AFD) en 2019, le MEAE a anticipé des économies d’échelle sur les frais de gestion de l’Agence et a souhaité une évolution de leur calcul. Des nouvelles modalités de rémunération ont ainsi été arrêtées entre le MEAE et l’Agence.
 
 <!-- tableau id=p106-t658 pages=106 -->
-Ces modalités ont été intégrées à la nouvelle convention cadre signée en 2021. La rémunération est désormais différenciée suivant les volumes et les types de projets, selon les modalités suivantes :
+- **Titre** : Ces modalités ont été intégrées à la nouvelle convention cadre signée en 2021. La rémunération est désormais différenciée suivant les volumes et les types de projets, selon les modalités suivantes :
 
 | Indice de production (en M€) | < 400 | Barème de rémunération › 400 - 800 | > 800 |
 | --- | --- | --- | --- |
@@ -3494,10 +3359,8 @@ Ce montant comprend en 2022 plusieurs composantes :
 
 ###### Transfert aux collectivités territoriales
 
-##### Coopération décentralisée
-
 <!-- tableau id=p107-t342 pages=107 -->
-Coopération décentralisée
+- **Titre** : Coopération décentralisée
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3522,10 +3385,8 @@ En phase avec l’effort de solidarité et de soutien à l’encontre des pays f
 
 ###### Transferts aux autres collectivités
 
-##### Dotations pour opération aux établissements à autonomie financière
-
 <!-- tableau id=p108-t182 pages=108 -->
-Dotations pour opération aux établissements à autonomie financière
+- **Titre** : Dotations pour opération aux établissements à autonomie financière
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3541,10 +3402,8 @@ Les dotations pour opérations, allouées aux EAF, leur permettent d’activer d
 
 - 4 000 € pour financer les projets de l’Académie française de médecine (Mexique).
 
-##### Autres crédits d’intervention des directions et des postes
-
 <!-- tableau id=p108-t389 pages=108 -->
-Autres crédits d’intervention des directions et des postes
+- **Titre** : Autres crédits d’intervention des directions et des postes
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3566,10 +3425,8 @@ Ces crédits permettent aux directions sectorielles de l’administration centra
 
 - projet Jeunesse en Méditerranée avec la direction de la coopération internationale du Gouvernement de la Principauté de Monaco à hauteur de 140 k€.
 
-##### Aide-projet (don-projet et don-ONG de l’AFD)
-
 <!-- tableau id=p108-t747 pages=108 -->
-Aide-projet (don-projet et don-ONG de l’AFD)
+- **Titre** : Aide-projet (don-projet et don-ONG de l’AFD)
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3581,7 +3438,7 @@ Aide-projet (don-projet et don-ONG de l’AFD)
 <!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 109 -->
 
 <!-- tableau id=p109-t166 pages=109 -->
-En 2022, l’exécution au niveau de l’Aide-projet AFD s’est établie à hauteur de 806,7 M€ en AE et 850,9 M€ en CP et se détaille comme suit :
+- **Titre** : En 2022, l’exécution au niveau de l’Aide-projet AFD s’est établie à hauteur de 806,7 M€ en AE et 850,9 M€ en CP et se détaille comme suit :
 
 |  |  | Don-projet › AE | Don-projet › CP | Don ONG › AE | Don ONG › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -3674,10 +3531,8 @@ L’année 2022 a été marquée par une hausse des montants moyens des projets 
 
 - soutien à hauteur de 2 M€ au groupe de recherche et développement rural afin de contribuer à rendre des territoires dynamiques et résilients aux chocs socio politico climatiques.
 
-##### Projets en matière de sécurité
-
 <!-- tableau id=p112-t628 pages=112 -->
-Projets en matière de sécurité
+- **Titre** : Projets en matière de sécurité
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3702,10 +3557,8 @@ Concrètement, en 2022, dans le domaine de la sécurité intérieure un effort d
 
 Dans le domaine de la protection civile, onze projets d’un montant légèrement supérieur à 1,2  M€ ont participé au renforcement des capacités de réaction en cas de catastrophe ou d’incendie et de secours. L’enveloppe dédiée visait deux objectifs principaux : d’une part prévenir et gérer les crises affectant la sécurité des populations (appui à la stabilisation) et d’autre part contribuer à la préservation de l’environnement et à la lutte contre les effets du réchauffement climatique.
 
-##### Fonds de solidarité pour les projets innovants (FSPI)
-
 <!-- tableau id=p113-t442 pages=113 -->
-Fonds de solidarité pour les projets innovants (FSPI)
+- **Titre** : Fonds de solidarité pour les projets innovants (FSPI)
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3767,10 +3620,8 @@ Tchad : projet « Désinfox » : 950 000 €. Ce projet vise à contribuer
 
 - renforcer la citoyenneté numérique de 40 jeunes afin qu’ils puissent jouer un rôle de vigie de la désinformation et de la mésinformation sur les réseaux sociaux.
 
-##### Contrats de désendettement et de développement (C2D)
-
 <!-- tableau id=p115-t336 pages=115 -->
-Contrats de désendettement et de développement (C2D)
+- **Titre** : Contrats de désendettement et de développement (C2D)
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3802,10 +3653,8 @@ Les écarts constatés entre la prévision 2022 et la réalisation 2022 sont pri
 | Total des parts AFD + État | 497,27 |  | 504,55 |  |
 <!-- /tableau -->
 
-##### Aide budgétaire post-conflit et sortie de crise
-
 <!-- tableau id=p116-t308 pages=116 -->
-Aide budgétaire post-conflit et sortie de crise
+- **Titre** : Aide budgétaire post-conflit et sortie de crise
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3817,10 +3666,8 @@ Cette enveloppe a intégralement été dédiée à l’appui à l’Autorité pa
 
 Comme en 2021, ce versement a été effectué via la mécanisme PEGASE mis en œuvre par l’Union européenne.
 
-##### Fonds d’urgence humanitaire (FUH)
-
 <!-- tableau id=p116-t460 pages=116 -->
-Fonds d’urgence humanitaire (FUH)
+- **Titre** : Fonds d’urgence humanitaire (FUH)
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -3944,7 +3791,7 @@ Montants cumulés
 octroyés
 
 <!-- tableau id=p119-t730 pages=119-120 -->
-projets
+- **Titre** : projets
 
 |  | Prise en compte des enjeux de : |  |  |
 | --- | --- | --- | --- |
@@ -3978,10 +3825,8 @@ Au total, hors coûts RH, près de 700 k€ ont été mobilisés par le pôle c
 
 En conclusion, il est important de souligner durant l’année écoulée le rôle central qu’a continué à jouer le CDCS dans l’animation d’un dialogue permanent avec ses principaux partenaires humanitaires, notamment au travers des réunions régulières du Groupe de concertation humanitaire, ceci en lien étroit avec les autres directions du MEAE concernées (NUOI, DGM) mais également l’AFD (concernant la question des vulnérabilités et des crises). Le CDCS s’est mobilisé également dans le cadre de la PFUE et de la présidence du COHAFA consacré aux enjeux humanitaires et alimentaires. Puis le premier Forum humanitaire européen a été co-organisé sous PFUE avec la DG ECHO et a permis de promouvoir les engagements humanitaires de la France formulés en 2020 lors de la Conférence nationale humanitaire par le Président de la République (protection des humanitaires, climat, genre, renforcement des moyens dédiés à la réponse aux crises…). En 2023, le CDCS pilotera la révision de stratégie humanitaire de la France qui devrait ensuite être présentée au cours de la prochaine Conférence nationale humanitaire (dont la date reste à confirmer d’ici la fin de l’année).
 
-##### Aide alimentaire
-
 <!-- tableau id=p120-t700 pages=120 -->
-Aide alimentaire
+- **Titre** : Aide alimentaire
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -4048,10 +3893,8 @@ Le premier opérateur de l’AAP reste le PAM, avec 85,05 M€ en 2022 — dont
 
 La trajectoire budgétaire en augmentation de l’aide alimentaire programmée s’accompagne enfin d’exigences accrues en matière de redevabilité. À cet égard, l’exercice 2022, particulièrement riche, a vu le cabinet Technopolis mettre en œuvre l’évaluation stratégique de l’instrument AAP, en cours de finalisation (une réunion publique de restitution est prévue au printemps). Par ailleurs, une évaluation a été commandée cet automne à un consultant indépendant (le cabinet ITAR, qui a débuté ses travaux), visant à : i) dresser un bilan consolidé ex post de la mise en œuvre de 27 projets d’ONG, tous mis en œuvre entre 2020 et 2022 ; ii) développer des recommandations pratiques pour accompagner la mise en place d’un dispositif de capitalisation, de suivi et de redevabilité renforcé, adapté au dispositif de l’AAP. Les travaux menés par le cabinet ITAR seront donc complémentaires de ceux menés par le cabinet Technopolis.
 
-##### Volontariat
-
 <!-- tableau id=p123-t558 pages=123 -->
-Volontariat
+- **Titre** : Volontariat
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -4093,10 +3936,8 @@ Enfin, les financements du MEAE et de l’AFD consacrés entre 2015 et 2020 à l
 <!-- p. 125 -->
 <!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 125 -->
 
-##### Fonds Pacifique
-
 <!-- tableau id=p125-t140 pages=125 -->
-Fonds Pacifique
+- **Titre** : Fonds Pacifique
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -4139,10 +3980,8 @@ En 2022, la France a versé environ la moitié de cette contribution (70  000 
 
 \2. Une partie des subventions pour les projets retenus à la suite du premier comité directeur (224  k€) est versée par l’AFD, délégataire d’une partie des crédits du Fonds Pacifique, à partir de reliquats de l’exercice antérieur.
 
-#### ACTION 05 – Coopération multilatérale
-
 <!-- tableau id=p126-t268 pages=126 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 05 – Coopération multilatérale
+- **Titre** : ACTION 05 – Coopération multilatérale
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4150,10 +3989,8 @@ ACTION 05 – Coopération multilatérale
 | + | Réalisation |  | 993 351 910 | 993 351 910 |  | 971 027 808 | 971 027 808 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p126-t439 pages=126 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4167,10 +4004,8 @@ ACTION 05 – Coopération multilatérale
 
 Dépenses de fonctionnement
 
-##### Loyer de la maison de la Francophonie
-
 <!-- tableau id=p126-t658 pages=126 -->
-Loyer de la maison de la Francophonie
+- **Titre** : Loyer de la maison de la Francophonie
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (exécution redressée) |
 | --- | --- | --- | --- |
@@ -4193,10 +4028,8 @@ En 2022, la consommation des crédits a été légèrement inférieure à la dot
 
 Dépenses d’intervention
 
-##### Contributions volontaires aux Nations unies
-
 <!-- tableau id=p127-t388 pages=127 -->
-Contributions volontaires aux Nations unies
+- **Titre** : Contributions volontaires aux Nations unies
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -4250,7 +4083,7 @@ La France a versé des contributions volontaires pour un montant total de 9,8 M
 La France a également poursuivi sa politique d’appui aux organisations internationales implantées en France, dont une contribution à l’établissement de l’Académie de Santé de l’OMS à Lyon (2 M€).
 
 <!-- tableau id=p128-t700 pages=128-129 -->
-Ci-dessous la liste exhaustive des contributions classées par agences :
+- **Titre** : Ci-dessous la liste exhaustive des contributions classées par agences :
 
 | Agences | Montant en € en AE = CP | Poids CVNU | dont engagements fléchés |
 | --- | --- | --- | --- |
@@ -4287,10 +4120,8 @@ Ci-dessous la liste exhaustive des contributions classées par agences :
 <!-- p. 129 -->
 <!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 129 -->
 
-##### Autres contributions volontaires
-
 <!-- tableau id=p129-t453 pages=129 -->
-Autres contributions volontaires
+- **Titre** : Autres contributions volontaires
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -4620,10 +4451,8 @@ En 2022, les crédits des autres contributions volontaires ont également permi
 
 - Organisation mondiale de la santé animale (OIE) : 80 000 €.
 
-##### Francophonie
-
 <!-- tableau id=p139-t730 pages=139 -->
-Francophonie
+- **Titre** : Francophonie
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -4683,10 +4512,8 @@ L’évaluation stratégique externe de la contribution française à l’AUF, l
 | Total des contributions | 54 859 641 | 100 % |
 <!-- /tableau -->
 
-##### Jeunes experts associés - Fonds fiduciaires
-
 <!-- tableau id=p141-t681 pages=141 -->
-Jeunes experts associés - Fonds fiduciaires
+- **Titre** : Jeunes experts associés - Fonds fiduciaires
 
 |  | LFI 2022 | Consommation 2022 (données Chorus) | Consommation 2022 (corrigée) |
 | --- | --- | --- | --- |
@@ -4725,10 +4552,8 @@ Ces jeunes professionnels sont placés dans une agence susceptible de les recrut
 
 Le MEAE finance des postes de Volontaires des Nations unies (VNU), spécialistes et jeunes. En 2022, deux nouveaux postes de VNU Jeunes généralistes ont été financés sur le P209 pour une durée d’un an, reflétant nos priorités géographiques et sectorielles : sécuritaire alimentaire en République démocratique du Congo (PAM) ; analyse des financements publics-privés en Côte d’Ivoire (équipe du résident coordonnateur). Huit nouveaux postes de VNU Spécialistes ont également été financés pour une durée de deux ans : biodiversité au Gabon (PNUD), développement agricole en République démocratique du Congo (FIDA), alimentation scolaire au Sri Lanka (PAM), adaptation au changement climatique au Laos (PNUD), réduction des risques de catastrophes/dimension genre au Bangladesh (ONU Femmes), développement de partenariats au Liban (PNUD), soutien pour la culture en Palestine (UNESCO) et migration en Côte d’Ivoire (OIM).
 
-#### ACTION 07 – Coopération communautaire
-
 <!-- tableau id=p142-t689 pages=142 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 07 – Coopération communautaire
+- **Titre** : ACTION 07 – Coopération communautaire
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4739,10 +4564,8 @@ ACTION 07 – Coopération communautaire
 <!-- p. 143 -->
 <!-- entete-page: PLR 2022 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 143 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p143-t152 pages=143 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4768,10 +4591,8 @@ Il est à noter que certains reliquats ont exceptionnellement été réengagés 
 
 #### ACTION
 
-#### 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
-
 <!-- tableau id=p144-t174 pages=144 -->
-08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
+- **Titre** : 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4779,10 +4600,8 @@ Il est à noter que certains reliquats ont exceptionnellement été réengagés 
 | concourant au programme "Solidarité à l'égard des pays en développement" | 150 255 317 |  | 150 255 317 | 150 255 317 |  | 150 255 317 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p144-t353 pages=144 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4800,10 +4619,8 @@ Les dépenses de personnel du P209 font l’objet d’une analyse supra, dans la
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p145-t208 pages=145-146 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement | Prévision LFI 2022 › Autorisations d'engagement | Prévision LFI 2022 › Crédits de paiement | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4929,10 +4746,8 @@ Ces actions de coopération et de développement ne seront pas comptabilisées e
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p150-t263 pages=150 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -4944,10 +4759,8 @@ Ces actions de coopération et de développement ne seront pas comptabilisées e
 | Total des AE consommées |  | 0 |  |
 <!-- /tableau -->
 
-##### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p150-t451 pages=150 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -4964,37 +4777,31 @@ Ces actions de coopération et de développement ne seront pas comptabilisées e
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p151-t189 pages=151 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 › 01 – Restitution des "biens mal acquis" › Total des AE prévues en LFI | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP › 0 0 0 › 0 0 |
 | --- | --- | --- |
 | Total des AE consommées |  | 0 |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p151-t336 pages=151 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 › 01 – Restitution des "biens mal acquis" › Total des CP prévus en LFI | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP › 0 0 0 › 0 0 |
 | --- | --- | --- |
 | Total des CP consommés |  | 0 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p151-t545 pages=151 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2021 | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Consommées* en 2022 | Crédits de paiement › Consommés* en 2021 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Consommés* en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total hors FdC et AdP |  | 0 |  |  | 0 |  |
 | Total* | 0 | 0 | 0 | 0 | 0 | 0 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 152 -->
@@ -5004,10 +4811,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p152-t258 pages=152 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5019,13 +4824,11 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total des crédits consommés |  | 0 | 0 | 0 | 0 | 0 | 0 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p152-t488 pages=152 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5041,10 +4844,8 @@ Il n’y a pas eu de modification de maquette du programme 370 en 2022.
 <!-- p. 153 -->
 <!-- entete-page: PLR 2022 Justification au premier euro Restitution des "biens mal acquis" Programme n° 370 153 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p153-t164 pages=153 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2022 |  | CP 2022 |
 | --- | --- | --- | --- |
@@ -5054,10 +4855,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2022 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2022 sur engagements 2022 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p153-t407 pages=153 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5081,10 +4880,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Restitution des "biens mal acquis"
-
 <!-- tableau id=p154-t213 pages=154 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Restitution des "biens mal acquis"
+- **Titre** : ACTION 01 – Restitution des "biens mal acquis"
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |

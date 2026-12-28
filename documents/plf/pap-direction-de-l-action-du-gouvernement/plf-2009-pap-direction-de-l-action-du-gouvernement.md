@@ -37,7 +37,6 @@ errata: []
 Version du 29/09/2008 à 17:20:42
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -148,7 +147,7 @@ La DSAF met en place une plate-forme de gestion commune avec d’autres services
 Avertissement
 
 <!-- tableau id=p010-t272 pages=10 -->
-La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
+- **Titre** : La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
 
 | Mission / Programme | + | PLF 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -309,10 +308,8 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -328,10 +325,8 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 | Totaux |  | 127 378 000 | 195 908 000 | 45 359 001 | 31 124 982 | 399 769 983 | 3 374 446 |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t512 pages=18 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -352,10 +347,8 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -371,10 +364,8 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 | Totaux |  | 122 473 979 | 164 810 996 | 64 663 498 | 38 311 712 | 390 260 185 | 2 740 000 |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t505 pages=19 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,10 +384,8 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme �
 <!-- p. 20 -->
 <!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 retraitée | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 retraitée | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -429,10 +418,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2009 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. L'impact des dispositions fiscales de ce dernier sur les recettes 2009 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p021-t342 pages=21 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p021-t342 pages=21 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -450,10 +438,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p022-t236 pages=22 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -723,7 +709,7 @@ Dans l’exercice de sa mission de coordination interministérielle, le secréta
 #### INDICATEUR 1.1 : Taux d’exécution des lois promulguées depuis le début de la législature
 
 <!-- tableau id=p031-t598 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -740,7 +726,7 @@ Sur la base des lois de la 13ème législature publiées jusqu’au 31 décembre
 #### INDICATEUR 1.2 : Taux d’exécution des lois promulguées au cours de la dernière session parlementaire
 
 <!-- tableau id=p032-t193 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -754,7 +740,7 @@ Cet objectif vise à mesurer la performance du service d’information du Gouver
 #### INDICATEUR 2.1 : Taux de pénétration des sites gouvernementaux au sein de la population internaute française
 
 <!-- tableau id=p032-t684 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -773,7 +759,7 @@ En vue de promouvoir l’efficience de gestion sur l’ensemble du périmètre d
 #### INDICATEUR 3.1 : Economies réalisées par la rationalisation des achats
 
 <!-- tableau id=p033-t437 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -793,7 +779,7 @@ Précisions méthodologiques : Sources des données : Les données sont fournies
 #### INDICATEUR 3.2 : Dépenses immobilières d’investissement et d’exploitation par m²
 
 <!-- tableau id=p033-t703 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -823,7 +809,7 @@ Précisions méthodologiques : Sources des données : Les données sont fournies
 #### INDICATEUR 3.3 : Ratio d’efficience de la fonction RH
 
 <!-- tableau id=p034-t390 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -842,7 +828,7 @@ Les drogues restent aujourd’hui un problème majeur de société qui touche di
 #### INDICATEUR 4.1 : Mise en oeuvre des objectifs du plan gouvernemental
 
 <!-- tableau id=p035-t495 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,7 +858,7 @@ La transversalité de cet objectif stratégique a été renforcée. Le centre d�
 #### INDICATEUR 5.1 : Taux des publications présentées dans les délais fixés
 
 <!-- tableau id=p036-t425 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -884,7 +870,7 @@ Précisions méthodologiques : Sources des données : Le suivi des publications 
 #### INDICATEUR 5.2 : Diffusion électronique des travaux du CAS et des organismes rattachés
 
 <!-- tableau id=p036-t640 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -904,7 +890,7 @@ Le Secrétariat général de la défense nationale (SGDN) assure la coordination
 #### INDICATEUR 6.1 : Maturité globale en sécurité des systèmes d’information de l’Etat
 
 <!-- tableau id=p037-t479 pages=37 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -921,7 +907,7 @@ Les ordres nationaux de la Légion d’Honneur et de la Libération contribuent 
 #### INDICATEUR 7.1 : Efficience de la gestion des décorations par la Grande Chancellerie
 
 <!-- tableau id=p038-t266 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -945,7 +931,7 @@ Précisions méthodologiques Sources des données : Les données sont fournies p
 #### INDICATEUR 7.2 : Transmission de la mémoire de la Libération
 
 <!-- tableau id=p038-t598 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -959,10 +945,8 @@ Précisions méthodologiques Sources des données : Les données sont fournies p
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p039-t221 pages=39 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -978,10 +962,8 @@ Précisions méthodologiques Sources des données : Les données sont fournies p
 | Totaux |  | 127 378 000 | 272 391 983 | 399 769 983 | 127 378 000 | 265 791 983 | 393 169 983 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p039-t495 pages=39 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Demandés pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1010,7 +992,7 @@ Les dépenses de personnels du programme 129 s’élèvent à 127 378 000 € :
 <!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p040-t160 pages=40 -->
-Le programme comprend 1912 ETPT dont 1295 agents titulaires et 617 agents contractuels. Les titulaires représentent 67,73 % de l’effectif total et sont répartis comme suit :
+- **Titre** : Le programme comprend 1912 ETPT dont 1295 agents titulaires et 617 agents contractuels. Les titulaires représentent 67,73 % de l’effectif total et sont répartis comme suit :
 
 | Catégorie | A+ | A | B | C | Contractuels |
 | --- | --- | --- | --- | --- | --- |
@@ -1019,7 +1001,7 @@ Le programme comprend 1912 ETPT dont 1295 agents titulaires et 617 agents contra
 <!-- /tableau -->
 
 <!-- tableau id=p040-t260 pages=40 -->
-Les contractuels représentent, tous niveaux confondus, 32,27 % de l’effectif total. Ancienneté moyenne dans la catégorie :
+- **Titre** : Les contractuels représentent, tous niveaux confondus, 32,27 % de l’effectif total. Ancienneté moyenne dans la catégorie :
 
 | A+ | A | B | C | Contractuels |
 | --- | --- | --- | --- | --- |
@@ -1045,10 +1027,8 @@ Hypothèses de sorties : (Les chiffres ci-dessous ne tiennent pas compte des rec
 <!-- p. 41 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 41 -->
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p041-t163 pages=41 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1126,10 +1106,8 @@ L’effectif comporte une forte majorité de titulaires (67,73%). S’écarte de
 <!-- p. 43 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 43 -->
 
-#### Ventilation des crédits par catégorie de dépenses – Plafond 2009
-
 <!-- tableau id=p043-t152 pages=43 -->
-Ventilation des crédits par catégorie de dépenses – Plafond 2009
+- **Titre** : Ventilation des crédits par catégorie de dépenses – Plafond 2009
 
 | Programme 129 : Coordination du travail gouvernemental | LFI 2008 | PLF 2009 › Titre 2 | PLF 2009 › Catégorie 21 | PLF 2009 › Catégorie 22 | PLF 2009 › Dont CAS pensions civils et ATI | PLF 2009 › Dont CAS pensions militaires | PLF 2009 › Catégorie 23 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1212,8 +1190,9 @@ Action sociale du ministère : Le montant global de l’action sociale intermini
 
 PAP 2009  /  Programme : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-<!-- tableau id=p045-t397 pages=45 unite="(en €uros)" -->
-AUTORISATIONS D'ENGAGEMENT  (AE)
+<!-- tableau id=p045-t397 pages=45 -->
+- **Titre** : AUTORISATIONS D'ENGAGEMENT  (AE)
+- **Unité** : (en €uros)
 
 | Intitulé | Autorisations d'engagement (AE) › titre 2 | Autorisations d'engagement (AE) › titre 3 | Autorisations d'engagement (AE) › titre 5 | Autorisations d'engagement (AE) › titre 6 | Autorisations d'engagement (AE) › total |
 | --- | --- | --- | --- | --- | --- |
@@ -1254,8 +1233,9 @@ AUTORISATIONS D'ENGAGEMENT  (AE)
 
 PAP 2009  /  Programme : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
-<!-- tableau id=p046-t159 pages=46 unite="(en €uros)" -->
-CREDITS DE PAIEMENT  (CP)
+<!-- tableau id=p046-t159 pages=46 -->
+- **Titre** : CREDITS DE PAIEMENT  (CP)
+- **Unité** : (en €uros)
 
 | Intitulé | Crédits de paiement (CP) › titre 2 | Crédits de paiement (CP) › titre 3 | Crédits de paiement (CP) › titre 5 | Crédits de paiement (CP) › titre 6 | Crédits de paiement (CP) › total |
 | --- | --- | --- | --- | --- | --- |
@@ -1294,10 +1274,8 @@ CREDITS DE PAIEMENT  (CP)
 <!-- p. 47 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p047-t173 pages=47 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1313,7 +1291,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 11 724 079 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 17 116 679 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1321,10 +1299,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Coordination du travail gouvernemental
-
 <!-- tableau id=p048-t207 pages=48 -->
-ACTION n° 01 : Coordination du travail gouvernemental
+- **Titre** : ACTION n° 01 : Coordination du travail gouvernemental
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1346,10 +1322,8 @@ Dans le cadre du non remplacement d’un départ sur deux à la retraite, 1 ETPT
 
 - Contractuels : 145. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p048-t618 pages=48 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1371,10 +1345,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 - le développement du recours à la diffusion d’information par l’image en ligne, et la création d’un portail vidéo d’information gouvernementale. Ces deux projets auront évidemment une dimension interministérielle affirmée, et constitueront l’occasion de rechercher une rationalisation des initiatives dans les domaines qu’ils concernent, en concertation avec les départements ministériels. Ils ne font évidemment pas obstacle à la poursuite et au développement des projets actifs ou en cours de réalisation du service, comme le portail Internet du Gouvernement ou le lancement du site d’information sur les risques prévu par le Livre blanc sur la défense et la sécurité nationale. 4 – Enfin, 0,5 M€ seront affectés aux dépenses d’ordre logistique du service, au premier rang desquels continuent de figurer les revues et panoramas de presse.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p049-t619 pages=49 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1386,10 +1358,8 @@ Les crédits d’intervention sont destinés aux subventions aux fondations et a
 <!-- p. 50 -->
 <!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-#### ACTION n° 02 : Coordination de la sécurité et de la défense
-
 <!-- tableau id=p050-t151 pages=50 -->
-ACTION n° 02 : Coordination de la sécurité et de la défense
+- **Titre** : ACTION n° 02 : Coordination de la sécurité et de la défense
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1407,10 +1377,8 @@ Agence centrale des achats Délégués aux préfets dans les quartiers sensibles
 
 Prise en charge d’un ETPT de catégorie A par la direction des services administratifs et financiers du premier Ministre. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t474 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1453,10 +1421,8 @@ La subvention pour charges de service public destinée à l’Institut des haute
 
 Les crédits destinés au financement d’actions liées à la sécurité extérieure et intérieure de l’État s’élèvent à 48 899 692 € et concernent principalement la Direction générale de la sécurité extérieure (DGSE). Les crédits du Groupement interministériel de contrôle (GIC) couvrent principalement des dépenses de personnel et de fonctionnement courant de l’organisme, ainsi que la rémunération des prestations fournies par les opérateurs de téléphonie mobile. Seules les dépenses à caractère sensible du GIC sont financées sur fonds spéciaux.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p051-t659 pages=51 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1473,10 +1439,8 @@ Secrétariat général de la défense nationale (SGDN) : Le budget d’investiss
 
 -la recherche et le développement dans la prévention des risques nucléaires, radiologiques, biologiques et chimiques ; - les transmissions et réseaux sécurisés ; - la sécurité des systèmes d’information ; - l’intelligence économique. 3 981 141 € en AE et 2 545 874 € en CP permettront de financer l’acquisition de matériels spécifiques ainsi que la recherche et le développement dans le domaine de la prévention des risques nucléaires, radiologiques, biologiques et chimiques. 7 692 545 € en AE et 10 065 807 € en CP seront consacrés aux transmissions et réseaux sécurisés. L’importance de ce montant s’explique par la poursuite de deux projets fondamentaux, SIMS et ISIS. Le projet SIMS, lancé en 2005, correspond au renouvellement de la passerelle de messagerie du Centre de transmissions gouvernemental. Le projet ISIS correspond à la conception et au déploiement dans l’ensemble des ministères d’un intranet sécurisé et dédié. Au delà de ces deux projets, la poursuite de plusieurs opérations liées notamment au réseau Rimbaud est prévue. En 2009, le centre de transmissions gouvernemental procédera à l’acquisition de nouveaux matériels permettant l’amélioration des transmissions. 2 750 000 € en AE et 1 502 390 € en CP sont prévus pour des opérations liées à la sécurité des systèmes d’information. Une partie sera consacrée à la réalisation d’études. Une autre partie sera consacrée à l’acquisition de matériels spécifiques nécessaires à la direction centrale de la sécurité des systèmes d’information dans le cadre de son activité. 80 000 € (AE=CP) sont destinés à l’acquisition de matériels dans le domaine de l’intelligence économique. 1 450 000 € en AE et 2 494 000 € en CP seront consacrés à un programme de rénovation des locaux du SGDN et l’acquisition de matériels informatiques et de télécommunications. 23 300 000 € en AE et 18 700 000 € en CP seront consacrés à la poursuite de projets interministériels dont le développement de produits de sécurité informatique qui profitera à l’ensemble des systèmes d’information gouvernementaux.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p052-t628 pages=52 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1489,10 +1453,8 @@ Il est prévu un versement de 0,5 M€ en AE et CP au titre de l’année 2009 p
 <!-- p. 53 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
-#### ACTION n° 03 : Coordination de la politique européenne
-
 <!-- tableau id=p053-t164 pages=53 -->
-ACTION n° 03 : Coordination de la politique européenne
+- **Titre** : ACTION n° 03 : Coordination de la politique européenne
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1504,10 +1466,8 @@ ACTION n° 03 : Coordination de la politique européenne
 
 En 2009, l’action 03 « coordination de la politique européenne » comprend 150 ETPT soit 6 ETPT de moins qu’en 2008, du fait de la fin de la Présidence française de l’Union européenne. L’ancienneté de la population est sensiblement identique à celle du programme à l’exception des agents de catégorie C dont la population très stable se traduit par un allongement de l’ancienneté. Les projections de sorties sont particulièrement significatives chez les agents contractuels. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t444 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1567,10 +1527,8 @@ L’action n°4 Coordination sectorielle ne comprend pas de crédits de fonction
 <!-- p. 55 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
-#### ACTION n° 10 : Soutien
-
 <!-- tableau id=p055-t151 pages=55 -->
-ACTION n° 10 : Soutien
+- **Titre** : ACTION n° 10 : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1592,10 +1550,8 @@ Dans le cadre du non remplacement d’un départ sur deux à la retraite, 7 ETPT
 
 - Contractuels : 109. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t524 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1626,10 +1582,8 @@ Les crédits prévus sont destinés à couvrir les dépenses suivantes :
 | TOTAL | 4 236 280 | 3 744 520 |
 <!-- /tableau -->
 
-#### - le petit investissement
-
 <!-- tableau id=p056-t357 pages=56 -->
-\-  le petit investissement
+- **Titre** : -  le petit investissement
 
 |  | AE 2009 | CP 2009 |
 | --- | --- | --- |
@@ -1665,7 +1619,7 @@ Les dépenses d’exploitation - qui comprennent le nettoyage, la maintenance, l
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 57 -->
 
 <!-- tableau id=p057-t156 pages=57 -->
--les loyers budgétaires : 11 794 732 € en AE et en CP. Ces loyers concernent 11 immeubles domaniaux situés :
+- **Titre** : -les loyers budgétaires : 11 794 732 € en AE et en CP. Ces loyers concernent 11 immeubles domaniaux situés :
 
 | Adresse (PARIS 07) | superficie bâtie (m²) | valeur vénale | loyers budgétaires |
 | --- | --- | --- | --- |
@@ -1745,10 +1699,8 @@ Les axes prioritaires qui constitueront le plan de formation 2009 sont les suiva
 
 - les réparations civiles et frais de justice : 200 000 € (AE et CP) - les personnels mis à disposition par des opérateurs de l’État : 200 000 € (AE et CP)
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p058-t694 pages=58 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1819,10 +1771,8 @@ Les ETPT se ventilent de la manière suivante entre catégories :
 
 - Contractuels 149. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p060-t284 pages=60 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1854,10 +1804,8 @@ Les crédits de fonctionnement du Centre d’analyse stratégique et des organis
 
 - les autres frais de fonctionnement ordinaire s’élèvent à 0,64 M€. Une dotation de 2,89 M€ est destinée à couvrir les dépenses immobilières. Les services du Centre d’analyse stratégique ainsi que ceux du Conseil de l’emploi, des revenus et de la cohésion sociale, ceux du Conseil d’orientation des retraites, et ceux du Conseil d’orientation pour l’emploi occupent deux bâtiments dans le septième arrondissement de Paris : l’Hôtel de Martignac (2 410 m² de surface utile brute) et l’immeuble situé au 113, rue de Grenelle (2 105 m²). Le Conseil d’analyse économique et le Conseil d’analyse de la société occupent des locaux dans l’immeuble 66 rue de Bellechasse Paris 7ème. La mutualisation des moyens de ces organismes avec ceux du Centre implique à terme un regroupement dans les locaux occupés par le Centre. Un service du Centre d’analyse stratégique, le Centre d’études prospectives et d’informations internationales (CEPII), est locataire de 1 190 m² de superficie utile dans le quinzième arrondissement de Paris. Le loyer annuel s’élève à 0,38 M€, auquel il convient d’ajouter les autres charges immobilières (0,15 M€). Les loyers budgétaires s’élèvent à 2,20 M€ et concernent les immeubles du 16, rue de Martignac, du 113, rue de Grenelle, du 140, rue du Chevaleret (Paris XIIIe) et du 3, boulevard de la Tour Maubourg (Paris VIIe) ; les locaux de l’immeuble la Tour Maubourg ont été cédés en juin 2008. Les dépenses d’entretien immobilier s’élèvent à 0,16 M€. Les dépenses informatiques et de télécommunications (0,75 M€) sont consacrées à l’acquisition de matériels, périphériques et consommables (0,20 M€), à l’acquisition et la maintenance logicielle (0,19 M€), à la téléphonie (0,20 M€) et aux autres dépenses informatiques (0,16 M€).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t441 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1896,10 +1844,8 @@ L'IRIS est un des principaux animateurs du débat stratégique en France et s'at
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t738 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1920,10 +1866,8 @@ Il est prévu une subvention pour charges de service public à la Grande Chancel
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t353 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1956,10 +1900,8 @@ Dans le cadre du non remplacement d’un départ sur deux à la retraite, 1 ETPT
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p064-t184 pages=64 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1975,10 +1917,8 @@ Les dépenses de fonctionnement de la MILDT concernent trois composantes : les c
 
 - Subventions pour charges de service public : 3 918 000 euros Ces subventions financent deux GIP, opérateurs du programme pour cette action. Il s’agit de l’Observatoire Français des Drogues et Toxicomanies (OFDT) qui assure la fonction d’observation des drogues et de diffusion des données et du Centre Interministériel de Formation Anti Drogue (CIFAD) situé à Fort de France qui permet par des formations de pointe la diffusion des pratiques de lutte contre le trafic dans une zone prioritaire. Les crédits alloués à ces deux GIP (soit 3 400 000 euros pour l’OFDT et 518 000 euros pour le CIFAD) assurent le paiement des charges de personnel et de fonctionnement de ces établissements leur permettant de mener à bien les activités qui participent à la mise en œuvre globale du plan gouvernemental.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p064-t733 pages=64 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1990,10 +1930,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Ces crédits permettent le financement d’un certain nombre d’outils innovants utiles aux ministères dans le cadre de leurs actions de lutte contre la drogue, présentés et validés en comité permanent.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t192 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2011,10 +1949,8 @@ Ces crédits d’intervention permettent la mise en œuvre, tant au niveau centr
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p066-t221 pages=66 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2029,7 +1965,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p066-t427 pages=66 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2040,15 +1976,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 527 | 527 |
 | dont hors plafond d'emplois opérateurs |  | 1 | 1 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
 <!-- /tableau -->
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p066-t648 pages=66-67 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2083,10 +2017,9 @@ L’Ordre de la Libération, deuxième ordre national après celui de la Légion
 <!-- p. 69 -->
 <!-- entete-page: PLF 2009 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 69 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p069-t144 pages=69 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p069-t144 pages=69 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2098,7 +2031,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p069-t297 pages=69 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2113,7 +2046,7 @@ Compte de résultat (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p069-t474 pages=69 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2130,7 +2063,7 @@ Tableau de financement abrégé (En milliers d’euros)
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
 <!-- tableau id=p069-t678 pages=69 -->
-Dépenses 2008 de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2140,10 +2073,8 @@ Dépenses 2008 de l’opérateur (En milliers d’euros)
 <!-- p. 70 -->
 <!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2009 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p070-t137 pages=70 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2151,15 +2082,14 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Emplois (ETP) rémunérés par l'opérateur |  | 13 | 13 |
 | dont emplois sous plafond opérateurs |  | 13 | 13 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. CIFAD - CENTRE INTERMINISTÉRIEL DE FORMATION ANTI DROGUE
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. CIFAD - CENTRE INTERMINISTÉRIEL DE FORMATION ANTI DROGUE
 <!-- /tableau -->
 
 Le Centre interministériel de formation antidrogue (CIFAD) est un GIP crée en 2003, placé sous l’autorité de la MILDT et rassemblant les ministères concernés par la lutte contre le trafic ainsi que le ministère de la santé. Il offre des formations de pointe concernant notamment la surveillance du fret, des passagers, le blanchiment des capitaux et l’application des conventions internationales. Ces formations sont destinées aux services répressifs français en poste dans les Départements français d’Amérique et aux personnels des services répressifs des pays de la zone d’Amérique centrale et d’Amérique du sud.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p070-t404 pages=70 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p070-t404 pages=70 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2171,7 +2101,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p070-t565 pages=70 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2188,10 +2118,8 @@ Compte de résultat (En milliers d’euros)
 <!-- p. 71 -->
 <!-- entete-page: PLF 2009 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 71 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p071-t137 pages=71 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2200,7 +2128,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Autres emplois (ETPT) en fonction dans l’opérateur | 13 | 13 | 12 |
 | dont emplois rémunérés par l'État par les autres programmes de rattachement | 13 | 13 | 12 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Le GIP CIFAD a l’ensemble de ses effectifs mis à disposition par les ministères membres du GIP. GRANDE CHANCELLERIE DE LA LÉGION D’HONNEUR
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Le GIP CIFAD a l’ensemble de ses effectifs mis à disposition par les ministères membres du GIP. GRANDE CHANCELLERIE DE LA LÉGION D’HONNEUR
 <!-- /tableau -->
 
 L'Ordre de la Légion d'honneur, personne morale de droit public sui generis, bénéficie de la qualité d'opérateur de l'État, rattaché à compter du 1er janvier 2008 au programme 129 « coordination du travail gouvernemental » de la mission « direction de l'action du gouvernement », au sein de l'action n°13.
@@ -2209,10 +2137,9 @@ L'Ordre de la Légion d'honneur, personne morale de droit public sui generis, b�
 
 L'Ordre de la Légion d'honneur, composé de la grande chancellerie chargée de la gestion des ordres nationaux (Légion d'honneur, médaille militaire et ordre national du Mérite), du musée consacré à l'histoire des ordres et des décorations et des maisons d'éducation instituées pour assurer l'éducation des filles, petites-filles et arrière-petites-filles des membres des ordres nationaux ainsi que des filles et petites-filles de légionnaires étrangers, est placé sous l'autorité du grand chancelier, nommé par le Président de la République, Grand maître de l'Ordre.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p071-t525 pages=71 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p071-t525 pages=71 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2229,7 +2156,7 @@ Pour 2008, la différence de 200 000 € entre la dotation de crédits en autori
 #### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p072-t155 pages=72 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2244,7 +2171,7 @@ Compte de résultat (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p072-t332 pages=72 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2263,17 +2190,15 @@ Ressources (exécution 2007) : régularisation d'un montant de 515 412,04 € co
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
 <!-- tableau id=p072-t613 pages=72 -->
-Dépenses 2008 de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 18 060 | 4 510 |  | 1 468 | 24 038 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p072-t699 pages=72 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2281,7 +2206,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Emplois (ETP) rémunérés par l'opérateur |  | 410 | 410 |
 | dont emplois sous plafond opérateurs |  | 410 | 410 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
 <!-- /tableau -->
 
 <!-- p. 73 -->
@@ -2317,10 +2242,9 @@ L’institut des hautes études de défense nationale a pour mission de :
 
 - l’autonomie en matière de personnel et de logistique : un taux d’autonomie en matière de personnel (nombre d’ETPT transférés (rémunérés)/nombre d’ETPT total) et un taux d’autonomie en matière de logistique (dépenses propres IHEDN/dépenses propres IHEDN + soutien gratuit).
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p073-t549 pages=73 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p073-t549 pages=73 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2337,7 +2261,7 @@ La ressource 2009 (6 504 K€) correspond à la dotation 2008 (6 440 K€) abond
 #### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p074-t155 pages=74 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2362,7 +2286,7 @@ Le budget prévisionnel 2008 par rapport à l’exécution 2007 prévoit une aug
 - des ressources propres d’un montant de 1 465 K€ (+243 K€ par rapport à l’exécution 2007) s’expliquant par l’augmentation des produits de la vente de prestations de service conformément au contrat d’objectifs et de moyens pour tenir compte notamment de l’augmentation des sessions internationales (lettre de cadrage avec le ministère des affaires étrangères et européennes) ainsi que par l’augmentation des produits financiers (revenus des valeurs mobilières de placement). En 2008, l’Institut a prévu d’augmenter le nombre d’auditeurs/jours (+3,69% de 22 180 à 23 000) et de poursuivre son effort sur l’excellence des formations dispensées (conférenciers, documentation et environnement pédagogique).
 
 <!-- tableau id=p074-t559 pages=74 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2384,7 +2308,7 @@ Le prélèvement prévisionnel au fonds de roulement s’établit à 86 K€ en 
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
 <!-- tableau id=p075-t183 pages=75 -->
-Dépenses 2008 de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2393,10 +2317,8 @@ Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 L’imputation des dépenses de l’IHEDN rentre dans le cadre de la mission « direction de l’action du gouvernement », du programme « coordination du travail gouvernemental » et de l’action « coordination de la sécurité de la défense ». Afin de remplir sa mission, l’IHEDN reçoit une subvention pour charges de service public dont la totalité est inscrite au titre 3 au sens de l’article 5 de la LOLF pour une seule destination.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p075-t340 pages=75 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2406,7 +2328,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Autres emplois (ETPT) en fonction dans l’opérateur | 4 | 4 | 2 |
 | dont emplois rémunérés par l'État par les autres programmes de rattachement | 4 | 4 | 2 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Dans le budget prévisionnel 2008, il est prévu 75 ETP, auxquels, pour comprendre la construction du plafond 2009, il faut retirer 2 postes (2 x 53 K€ = 106 K€) et rajouter le transfert d’un poste (catégorie A estimé à 70 K€) provenant du ministère de la Défense, ce qui correspond à 74 emplois rémunérés par l’opérateur. De plus, 2 autres emplois sont en fonction dans l’opérateur et rémunérés par l’État par d’autres programmes (ministère de l’intérieur et ministère des affaires étrangères et européennes). OFDT - OBSERVATOIRE FRANÇAIS DES DROGUES ET DES TOXICOMANIES
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Dans le budget prévisionnel 2008, il est prévu 75 ETP, auxquels, pour comprendre la construction du plafond 2009, il faut retirer 2 postes (2 x 53 K€ = 106 K€) et rajouter le transfert d’un poste (catégorie A estimé à 70 K€) provenant du ministère de la Défense, ce qui correspond à 74 emplois rémunérés par l’opérateur. De plus, 2 autres emplois sont en fonction dans l’opérateur et rémunérés par l’État par d’autres programmes (ministère de l’intérieur et ministère des affaires étrangères et européennes). OFDT - OBSERVATOIRE FRANÇAIS DES DROGUES ET DES TOXICOMANIES
 <!-- /tableau -->
 
 L’Observatoire Français des Drogues et Toxicomanies OFDT est un groupement public interministériel crée en octobre 1995. Placé sous l’autorité de la MILDT, il rassemble les ministères concernés par la lutte contre les drogues et les toxicomanies. Il assure pour l’ensemble de ces ministères la fonction d’observation des phénomènes de consommation de drogues et de diffusion des données nécessaires à la mise en œuvre de la politique publique inscrite dans le plan gouvernemental. Il assure notamment la publication régulière d’un état complet de la situation des drogues en France (Tendances) ainsi que des enquêtes périodiques sur les consommations (Baromètre santé, EROPP, ESCAPAD, ESPAD). Il réalise chaque année des études spécifiques à la demande de la MILDT et des ministères. Le GIP est également chargé de la définition et de la collecte des indicateurs de mise en œuvre des actions du plan ainsi que de son évaluation finale. Au niveau européen, l’OFDT est pour la France le point focal du réseau REITOX (réseau européen d’information sur les drogues et les toxicomanies) mis en place par l’OEDT (Observatoire européen des drogues et toxicomanies).
@@ -2414,10 +2336,9 @@ L’Observatoire Français des Drogues et Toxicomanies OFDT est un groupement pu
 <!-- p. 76 -->
 <!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2009 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p076-t144 pages=76 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p076-t144 pages=76 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2429,7 +2350,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p076-t305 pages=76 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2444,7 +2365,7 @@ Compte de résultat (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p076-t483 pages=76 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois › Insuffisance d'autofinancement | Exécution 2007 | Budget prévisionnel 2008 | Ressources › Capacité d'autofinancement | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2455,10 +2376,8 @@ Tableau de financement abrégé (En milliers d’euros)
 | Apport au fonds de roulement |  | 300 | Prélèvement sur le fonds de roulement |  |  |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p076-t641 pages=76 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2469,7 +2388,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Autres emplois (ETPT) en fonction dans l’opérateur | 1 | 1 | 1 |
 | dont emplois rémunérés par l'État par les autres programmes de rattachement | 1 | 1 | 1 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Pour 2009, la LFI autorise 30 emplois sous plafond pour l’opérateur OFDT (+ 1 ETP par rapport à 2008 au titre du COJER) et 2 emplois hors plafond dont 1 emploi correspondant à une mise à disposition par le ministère de l’économie de l’industrie et de l’emploi – direction de l’INSEE (poste de directeur de l’OFDT) et 1 emploi rémunéré sur la subvention versée par l’OEDT (observatoire européen des drogues et toxicomanies).
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Pour 2009, la LFI autorise 30 emplois sous plafond pour l’opérateur OFDT (+ 1 ETP par rapport à 2008 au titre du COJER) et 2 emplois hors plafond dont 1 emploi correspondant à une mise à disposition par le ministère de l’économie de l’industrie et de l’emploi – direction de l’INSEE (poste de directeur de l’OFDT) et 1 emploi rémunéré sur la subvention versée par l’OEDT (observatoire européen des drogues et toxicomanies).
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2594,10 +2513,8 @@ ENTRETIEN DES BATIMENTS DE L’ETAT FONCTION PUBLIQUE
 <!-- p. 78 -->
 <!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2009 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p078-t171 pages=78 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2780,10 +2697,8 @@ Ce choix, conforme à l’esprit de la LOLF, faisait également suite aux recomm
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p086-t254 pages=86 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -2793,10 +2708,8 @@ Ce choix, conforme à l’esprit de la LOLF, faisait également suite aux recomm
 | Totaux |  |  |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p086-t429 pages=86 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -2811,10 +2724,8 @@ Ce choix, conforme à l’esprit de la LOLF, faisait également suite aux recomm
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p087-t255 pages=87 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
@@ -2824,10 +2735,8 @@ Ce choix, conforme à l’esprit de la LOLF, faisait également suite aux recomm
 | Totaux |  | 188 588 878 |  |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p087-t429 pages=87 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
@@ -2840,10 +2749,8 @@ Ce choix, conforme à l’esprit de la LOLF, faisait également suite aux recomm
 <!-- p. 88 -->
 <!-- entete-page: 88 Présidence française de l’Union européenne Programme n° 306 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p088-t237 pages=88 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2857,10 +2764,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p089-t236 pages=89 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2894,10 +2799,8 @@ ACTION n° 03 : Activités interministérielles ("Biens collectifs")
 
 #### PRÉSENTATION DES ACTIONS
 
-#### ACTION n° 01 Activités obligatoires et traditionnelles de la Présidence
-
 <!-- tableau id=p091-t194 pages=91 -->
-ACTION n° 01 Activités obligatoires et traditionnelles de la Présidence
+- **Titre** : ACTION n° 01 Activités obligatoires et traditionnelles de la Présidence
 
 |  |
 | --- |
@@ -2912,10 +2815,8 @@ Il s’agit de dépenses interministérielles correspondant à des « biens coll
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p092-t221 pages=92 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2934,10 +2835,8 @@ Le programme 306 étant un programme de soutien, il ne comporte que des dépense
 <!-- p. 93 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 93 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p093-t173 pages=93 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2953,7 +2852,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -2961,10 +2860,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Activités obligatoires et traditionnelles de la Présidence
-
 <!-- tableau id=p094-t204 pages=94 -->
-ACTION n° 01 : Activités obligatoires et traditionnelles de la Présidence
+- **Titre** : ACTION n° 01 : Activités obligatoires et traditionnelles de la Présidence
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2973,10 +2870,8 @@ ACTION n° 01 : Activités obligatoires et traditionnelles de la Présidence
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p094-t343 pages=94 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2998,10 +2893,8 @@ Les dépenses correspondant à cette action représentent : a) le coût des mani
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p095-t479 pages=95 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3013,10 +2906,8 @@ Il s’agit de : a) manifestations ou événements correspondant à des initiati
 <!-- p. 96 -->
 <!-- entete-page: 96 Présidence française de l’Union européenne Programme n° 306 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-#### ACTION n° 03 : Activités interministérielles ("Biens collectifs")
-
 <!-- tableau id=p096-t160 pages=96 -->
-ACTION n° 03 : Activités interministérielles ("Biens collectifs")
+- **Titre** : ACTION n° 03 : Activités interministérielles ("Biens collectifs")
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3025,10 +2916,8 @@ ACTION n° 03 : Activités interministérielles ("Biens collectifs")
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p096-t299 pages=96 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3109,10 +2998,8 @@ OBJECTIF 4 Améliorer la communication sur les principes de la loi informatique 
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p101-t254 pages=101 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3132,10 +3019,8 @@ OBJECTIF 4 Améliorer la communication sur les principes de la loi informatique 
 | Totaux |  | 43 642 000 | 48 664 135 | 280 000 | 92 586 135 | 764 444 |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p101-t519 pages=101 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3160,10 +3045,8 @@ OBJECTIF 4 Améliorer la communication sur les principes de la loi informatique 
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p102-t255 pages=102 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3177,10 +3060,8 @@ OBJECTIF 4 Améliorer la communication sur les principes de la loi informatique 
 | Totaux |  | 40 776 839 | 33 045 979 | 282 478 | 74 105 296 | 690 000 |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p102-t472 pages=102 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3197,10 +3078,8 @@ OBJECTIF 4 Améliorer la communication sur les principes de la loi informatique 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 308 Protection des droits et libertés 103 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p103-t237 pages=103 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 retraitée | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 retraitée | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3224,10 +3103,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p104-t236 pages=104 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3410,7 +3287,7 @@ La défense et la protection des droits et des libertés fondamentales constitue
 #### INDICATEUR 1.1 : Nombre de réclamations traitées par an et par un ETP d’agent traitant de la HALDE
 
 <!-- tableau id=p110-t570 pages=110 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3427,7 +3304,7 @@ Précisions méthodologiques : Sources de données : Les données sont fournies 
 #### INDICATEUR 1.2 : Délai moyen d’instruction des dossiers
 
 <!-- tableau id=p111-t164 pages=111 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3445,7 +3322,7 @@ L’accès au droit, la pédagogie du droit, la reconnaissance des droits, l’a
 #### INDICATEUR 2.1 : Délai moyen d’instruction des dossiers
 
 <!-- tableau id=p112-t144 pages=112 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3461,7 +3338,7 @@ L’année 2005 a été marquée par le lancement de la télévision numérique 
 #### INDICATEUR 3.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire métropolitain
 
 <!-- tableau id=p112-t642 pages=112 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3482,7 +3359,7 @@ La Commission nationale de l’informatique et des libertés (CNIL), autorité a
 #### INDICATEUR 4.1 : Pourcentage de citoyens qui s’estiment suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant
 
 <!-- tableau id=p113-t407 pages=113 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3496,10 +3373,8 @@ Précisions méthodologiques : Source de données : Les données sont fournies p
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p114-t221 pages=114 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3513,10 +3388,8 @@ Précisions méthodologiques : Source de données : Les données sont fournies p
 | Totaux |  | 43 642 000 | 48 944 135 | 92 586 135 | 43 642 000 | 34 844 135 | 78 486 135 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p114-t470 pages=114 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Demandés pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3547,10 +3420,8 @@ Le programme « Protection des droits et libertés » comprend 636 ETPT dont 590
 | Part de l’effectif total | 10,62% | 49,97% | 17,49% | 14,69% | 7,23% |
 <!-- /tableau -->
 
-#### Ancienneté moyenne dans la catégorie :
-
 <!-- tableau id=p115-t277 pages=115 -->
-Ancienneté moyenne dans la catégorie :
+- **Titre** : Ancienneté moyenne dans la catégorie :
 
 | A+ | A | B | C | Contractuels |
 | --- | --- | --- | --- | --- |
@@ -3574,10 +3445,8 @@ Hypothèses de sorties : (Les chiffres ci-dessous ne tiennent pas compte des rec
 <!-- p. 116 -->
 <!-- entete-page: 116 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p116-t137 pages=116 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3619,10 +3488,8 @@ L’effectif comporte une forte majorité de titulaires (92,77 %). Dans les serv
 
 La répartition par catégorie de titulaires fait ressortir un taux de catégories A+ et A supérieur à la moitié de l’effectif (60,59 %). La proportion particulièrement forte de catégories A+ et A observée pour le Contrôleur général des lieux de privation de liberté, le Médiateur de la République, le Conseil supérieur de l’audiovisuel, la Commission nationale informatique et libertés et la Haute autorité de lutte contre les discriminations et pour l’égalité est due à leur activité de régulation et de médiation, fortement porteuse pour les catégories supérieures de la fonction publique. A l'inverse, présentent un fort taux de catégorie C les actions 06 "Autres autorités indépendantes" et 07 "Sécurité et protection des libertés", dont la majorité des effectifs est composée de personnel de soutien, les autres membres étant rémunérés sur des collaborations. Enfin, la forte proportion des contractuels du Médiateur est liée aux compétences extrêmement ciblées en rapport avec l’objet des études qui lui sont confiées.
 
-#### Ventilation des emplois et des crédits – Plafond 2009
-
 <!-- tableau id=p117-t276 pages=117 -->
-Ventilation des emplois et des crédits – Plafond 2009
+- **Titre** : Ventilation des emplois et des crédits – Plafond 2009
 
 | Intitulé | Nombre d'ETPT | Catégories d'emplois › A+ | Catégories d'emplois › A | Catégories d'emplois › B | Catégories d'emplois › C | Catégories d'emplois › Total titulaires | Catégories d'emplois › Contractuels |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3698,7 +3565,7 @@ FNAL : Le montant de la cotisation employeur au Fonds national d'aide au logemen
 #### Prestations sociales prises en charge par l’État :
 
 <!-- tableau id=p119-t167 pages=119 -->
-Le montant global des prestations sociales relatives au programme « Protection des droits et libertés » s’élève à 313 641 €. Ces prestations se répartissent comme suit :
+- **Titre** : Le montant global des prestations sociales relatives au programme « Protection des droits et libertés » s’élève à 313 641 €. Ces prestations se répartissent comme suit :
 
 | Nature de la prestation | Nombre de bénéficiaires | Coûts |
 | --- | --- | --- |
@@ -3713,7 +3580,7 @@ Le montant global des prestations sociales relatives au programme « Protection 
 Ces prestations sont calculées sur la base de la moyenne observée les années précédentes. Action sociale interministérielle :
 
 <!-- tableau id=p119-t352 pages=119 -->
-Le montant global de l’action sociale interministérielle programme « Protection des droits et libertés » s’élève à 7 200 €, réparti comme suit :
+- **Titre** : Le montant global de l’action sociale interministérielle programme « Protection des droits et libertés » s’élève à 7 200 €, réparti comme suit :
 
 | Nature de la prestation | Nombre de bénéficiaires | Coûts |
 | --- | --- | --- |
@@ -3732,8 +3599,9 @@ Ces prestations sont également calculées sur la base de la moyenne observée l
 
 PAP 2009  /  Programme : PROTECTION DES DROITS ET LIBERTES
 
-<!-- tableau id=p120-t180 pages=120 unite="(en M€)" -->
-AUTORISATIONS D'ENGAGEMENT  (AE)
+<!-- tableau id=p120-t180 pages=120 -->
+- **Titre** : AUTORISATIONS D'ENGAGEMENT  (AE)
+- **Unité** : (en M€)
 
 | Intitulé | Autorisations d'engagement (AE) › titre 2 | Autorisations d'engagement (AE) › titre 3 | Autorisations d'engagement (AE) › titre 5 | Autorisations d'engagement (AE) › titre 6 | Autorisations d'engagement (AE) › total |
 | --- | --- | --- | --- | --- | --- |
@@ -3761,8 +3629,9 @@ AUTORISATIONS D'ENGAGEMENT  (AE)
 
 PAP 2009  /  Programme : PROTECTION DES DROITS ET LIBERTES
 
-<!-- tableau id=p120-t514 pages=120 unite="(en M€)" -->
-CREDITS DE PAIEMENT  (CP)
+<!-- tableau id=p120-t514 pages=120 -->
+- **Titre** : CREDITS DE PAIEMENT  (CP)
+- **Unité** : (en M€)
 
 | Intitulé | Crédits de paiement (CP) › titre 2 | Crédits de paiement (CP) › titre 3 | Crédits de paiement (CP) › titre 5 | Crédits de paiement (CP) › titre 6 | Crédits de paiement (CP) › total |
 | --- | --- | --- | --- | --- | --- |
@@ -3791,10 +3660,8 @@ CREDITS DE PAIEMENT  (CP)
 <!-- p. 121 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 121 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p121-t173 pages=121 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3810,7 +3677,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 7 100 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les CP demandés sur AE antérieures à 2009 se décomposent comme suit :
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les CP demandés sur AE antérieures à 2009 se décomposent comme suit :
 <!-- /tableau -->
 
 - HALDE : 646 171 € - CSA : 599 965 € - CNIL : 113 584 € L’estimation des CP 2010 sur engagements non couverts au 31/12/2009 correspond au paiement du loyer du CSA, la totalité des AE étant engagée en 2009 pour les loyers 2009-2011. Il en est de même s’agissant de l’estimation des CP 2011 sur engagements non couverts au 31/12/2010.
@@ -3820,10 +3687,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Médiateur de la République
-
 <!-- tableau id=p122-t207 pages=122 -->
-ACTION n° 01 : Médiateur de la République
+- **Titre** : ACTION n° 01 : Médiateur de la République
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3837,10 +3702,8 @@ Le Médiateur de la République bénéficie pour l’année 2009 de 92 ETPT vent
 
 - A+ : 3 - A : 28 - B : 7 - C : 17 - Contractuels : 37 A ces 92 ETPT correspond une dotation de 5 690 000 euros. Cette dotation assure également le remboursement des personnels mis à disposition (1/3 de l’effectif) ainsi que le paiement du régime indemnitaire de l’institution. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p122-t531 pages=122 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3862,10 +3725,8 @@ Les crédits de fonctionnement courant de l’action représentent 25% du hors t
 <!-- p. 123 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 123 -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p123-t154 pages=123 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3883,10 +3744,8 @@ DÉPENSES D’INVESTISSEMENT
 | Total Titre 5 | 150 000 |
 <!-- /tableau -->
 
-#### ACTION n° 02 : Commission nationale de l’informatique et des libertés
-
 <!-- tableau id=p123-t384 pages=123 -->
-ACTION n° 02 : Commission nationale de l’informatique et des libertés
+- **Titre** : ACTION n° 02 : Commission nationale de l’informatique et des libertés
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3897,7 +3756,7 @@ ACTION n° 02 : Commission nationale de l’informatique et des libertés
 #### EFFECTIFS
 
 <!-- tableau id=p123-t524 pages=123 -->
-La commission nationale de l’informatique et des libertés (CNIL) comprend en 2009, 126 équivalents temps plein travaillés (ETPT) répartis comme suit :
+- **Titre** : La commission nationale de l’informatique et des libertés (CNIL) comprend en 2009, 126 équivalents temps plein travaillés (ETPT) répartis comme suit :
 
 | Catégorie | ETPT |
 | --- | --- |
@@ -3914,20 +3773,16 @@ Avec la mise en œuvre de la directive européenne de 1995 (95 / 46), la CNIL do
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p124-t184 pages=124 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 4 800 000 | 4 800 000 |
 <!-- /tableau -->
 
-#### Répartition des principaux postes de dépenses de fonctionnement :
-
 <!-- tableau id=p124-t270 pages=124 -->
-Répartition des principaux postes de dépenses de fonctionnement :
+- **Titre** : Répartition des principaux postes de dépenses de fonctionnement :
 
 | Postes | Montant (AE = CP) | % |
 | --- | --- | --- |
@@ -3956,10 +3811,8 @@ En 2009, la CNIL renforcera ses opérations en phase avec le développement impo
 <!-- p. 125 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 125 -->
 
-#### ACTION n° 03 : Conseil supérieur de l’audiovisuel
-
 <!-- tableau id=p125-t151 pages=125 -->
-ACTION n° 03 : Conseil supérieur de l’audiovisuel
+- **Titre** : ACTION n° 03 : Conseil supérieur de l’audiovisuel
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3974,7 +3827,7 @@ ACTION n° 03 : Conseil supérieur de l’audiovisuel
 - A+ 7 ans - A 12 ans - B 16 ans - C 13 ans 2 – Coût indiciaire et indemnitaire (+10%) non chargé
 
 <!-- tableau id=p125-t378 pages=125 -->
-(Valeur du point au 01/01/2008 = 54,8474 €)
+- **Titre** : (Valeur du point au 01/01/2008 = 54,8474 €)
 
 |  | Indice moyen | Coût |
 | --- | --- | --- |
@@ -3984,10 +3837,8 @@ ACTION n° 03 : Conseil supérieur de l’audiovisuel
 | - C | 386 | 23 288 € |
 <!-- /tableau -->
 
-#### 3 - Poids des catégories
-
 <!-- tableau id=p125-t496 pages=125 -->
-3 - Poids des catégories
+- **Titre** : 3 - Poids des catégories
 
 |  |  |
 | --- | --- |
@@ -4008,10 +3859,8 @@ Le GVT positif s’élève à +1%.
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p125-t725 pages=125 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4033,10 +3882,8 @@ Les crédits de fonctionnement prévus pour le CSA dans le projet de loi de fina
 
 - à hauteur de 2,75 M€ aux dépenses d’études, de traduction des programmes diffusés en langues étrangères relevant de la compétence de la France et aux dépenses de fonctionnement courant (action sociale, achats de mobiliers, achats de matériels, affranchissement, documentation, formation, impressions, missions, télécommunications, …).
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p126-t369 pages=126 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4061,10 +3908,8 @@ Le plafond d’emplois de la Haute autorité de lutte contre les discriminations
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p127-t180 pages=127 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4084,10 +3929,8 @@ Les crédits de fonctionnement demandés en 2009 doivent permettre à la HALDE d
 <!-- p. 128 -->
 <!-- entete-page: 128 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-#### ACTION n° 05 : Contrôleur général des lieux de privation de liberté
-
 <!-- tableau id=p128-t151 pages=128 -->
-ACTION n° 05 : Contrôleur général des lieux de privation de liberté
+- **Titre** : ACTION n° 05 : Contrôleur général des lieux de privation de liberté
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4099,10 +3942,8 @@ ACTION n° 05 : Contrôleur général des lieux de privation de liberté
 
 Pour mener à bien sa mission, le Contrôleur général a souhaité recruter des contrôleurs et collaborateurs expérimentés. Ainsi, douze contrôleurs à temps plein ont été recrutés en 2008 aux côtés du Contrôleur général et de son adjoint : deux médecins, deux magistrats, un commissaire de police, un officier de gendarmerie, deux personnels des services pénitentiaires, un directeur de services d’insertion et de probation, deux membres d’associations et un directeur d’établissement hospitalier à la retraite. L’enveloppe provisionnée pour la rémunération annuelle des contrôleurs (y compris le Contrôleur général) s’élève à 1 684 032 € (cotisations sociales incluses) à laquelle s’ajoutent 327 322 € de CAS « pensions ». Des contrôleurs à temps partiel viennent compléter, en tant que de besoin, les équipes à temps plein. Recrutés au sein des personnels retraités ou exerçant par ailleurs une activité professionnelle, ils seront rémunérés à travers des vacations, couvrant la mission de contrôle, sa préparation et la rédaction du rapport. L’objectif de trois missions par mois pour chaque contrôleur occasionnel conduit à estimer l’enveloppe nécessaire à leur rémunération à 150 000 € (sur la base d’une indemnité par mission de 500 € pour trois missions par mois sur onze mois). S’agissant des personnels administratifs, deux agents de catégorie A ont été recrutés, l’un pour assurer les tâches de gestion budgétaire et informatique, l’autre celles de gestion administrative et documentaire, ainsi qu’un agent de catégorie B pour prendre en charge les tâches de secrétariat. Un fonctionnaire de catégorie B doit être recruté en 2009 en appui face à l’augmentation certaine des saisines du CGLPL. L’enveloppe prévisionnelle nécessaire à leur rémunération s’établit à 320 648 € (cotisations sociales incluses) à laquelle s’ajoutent 57 998 euros de CAS « pensions ». Par ailleurs, une enveloppe de 10 000 € doit permettre un renfort ponctuel sur des tâches de secrétariat, le cas échéant par recours à des stagiaires, défrayés à cette fin. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p128-t638 pages=128 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4116,10 +3957,8 @@ Les dépenses de fonctionnement sont composées pour partie des frais de mission
 
 Les autres frais de fonctionnement sont principalement composés du loyer et charges générées par la location de locaux adaptés à la mission du CGLPL mais aussi par les frais de maintenance et de nettoyage de ces locaux auxquels s’ajoutent les frais courants (fournitures de bureau et informatique, téléphonie, impression et frais postaux). Le montant des autres frais de fonctionnement est estimé à 222 294 euros.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p129-t216 pages=129 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4157,10 +3996,8 @@ Les 5 ETPT de la CNCDH sont répartis de la façon suivante :
 
 A : 1 C : 2 Contractuels  : 2 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p130-t258 pages=130 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4199,10 +4036,8 @@ A+ : 3 C : 8 Contractuels  : 3 - Commission nationale de contrôle des intercept
 
 A+ : 1 C : 3 Contractuels  : 3 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p131-t491 pages=131 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4275,10 +4110,8 @@ Sécurité et protection des libertés
 <!-- p. 133 -->
 <!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 133 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p133-t171 pages=133 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

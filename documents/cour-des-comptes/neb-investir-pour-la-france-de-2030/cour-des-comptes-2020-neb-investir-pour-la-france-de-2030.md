@@ -48,10 +48,8 @@ Source : données Chorus
 
 ### Synthèse
 
-###### Les chiffres clés de la mission au 1er janvier 2021
-
 <!-- tableau id=p003-t230 pages=3 -->
-Les chiffres clés de la mission au 1er janvier 2021
+- **Titre** : Les chiffres clés de la mission au 1er janvier 2021
 
 |  | PIA 3 | PIA 1 et 2 (*) |
 | --- | --- | --- |
@@ -146,10 +144,8 @@ Au titre de l’exercice 2020, la Cour peut donc reconduire la conclusion selon 
 
 9
 
-###### Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p009-t210 pages=9 -->
-Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -159,7 +155,7 @@ Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution 
 <!-- p. 10 -->
 
 <!-- tableau id=p010-t166 pages=10 -->
-10
+- **Titre** : 10
 
 |  |  | L’année 2020 a été riche en enjeux pour le SGPI avec les mesures prises en réponse à la crise sanitaire, d’une part, ainsi que la construction puis la négociation budgétaire du PIA 4 dans le cadre du plan de relance, d’autre part. En raison de ces priorités et des contraintes organisationnelles qui en découlent, le SGPI s'emploiera à formaliser ces avancées dans le guide de procédure en 2021. |  |
 | --- | --- | --- | --- |
@@ -194,10 +190,8 @@ Recommandation n° 4 : (2021, SGPI en liaison avec la direction du budget) : Pro
 <!-- p. 14 -->
 <!-- entete-page: 14 -->
 
-### Sommaire
-
 <!-- tableau id=p014-t215 pages=14 -->
-Sommaire
+- **Titre** : Sommaire
 
 |  | Introduction ....................................................................... 15 |
 | --- | --- |
@@ -474,10 +468,8 @@ Parallèlement, un redéploiement de 100 M€ de CP uniquement en fonds propres 
 <!-- p. 28 -->
 <!-- entete-page: 28 -->
 
-###### Tableau n° 2 : Redéploiements nets en LFR 2020 au titre du PIA 3
-
 <!-- tableau id=p028-t183 pages=28 -->
-Tableau n° 2 : Redéploiements nets en LFR 2020 au titre du PIA 3
+- **Titre** : Tableau n° 2 : Redéploiements nets en LFR 2020 au titre du PIA 3
 
 | Mission "Investissements d'avenir" › Programme | LFR 3 › Ouvertures › AE | LFR 3 › Ouvertures › CP | LFR 3 › Annulations › AE | LFR 3 › Annulations › CP | LFR 4 › Ouvertures › AE | LFR 4 › Ouvertures › CP | LFR 4 › Annulations › AE | LFR 4 › Annulations › CP | LR3 + LR4 › TOTAL › AE | LR3 + LR4 › TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -485,9 +477,9 @@ Tableau n° 2 : Redéploiements nets en LFR 2020 au titre du PIA 3
 | 422 - Valorisation de la recherche | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 423- Accélération de la modernisation des entreprises | 150 | 0 | 0 | 0 |  | 100 | 15 | 15 | 135 | 85 |
 | Total | 150 | 0 | 150 | 0 | 15 | 115 | 15 | 115 | 0 | 0 |
-<!-- /tableau -->
 
-Source : SGPI, retraitement Cour des comptes
+- **Source** : SGPI, retraitement Cour des comptes
+<!-- /tableau -->
 
 Il est à noter, à côté de ces redéploiements effectués par LFR entre programmes du PIA 3, qu’un redéploiement a également été effectué au sein du programme 422. Ainsi, un montant de 18,9 M€ de reliquats a été constaté sur l’action du PIA 1 « ASTRID35 » lors de la clôture des comptes, montant qui a été redéployé vers l’action « Nucléaire de demain » du programme 422. Ces crédits étant de même nature (subventions) et ayant la même finalité, ce mouvement interne au programme 422 a été réalisé hors LFR.
 
@@ -585,10 +577,8 @@ Source : Cour des comptes d’après la LFI, des données issues de Chorus et du
 <!-- p. 34 -->
 <!-- entete-page: 34 -->
 
-###### Tableau n° 3 : Des crédits ouverts à l’exécution en 2020 en AE (en M€)
-
 <!-- tableau id=p034-t182 pages=34 -->
-Tableau n° 3 : Des crédits ouverts à l’exécution en 2020 en AE (en M€)
+- **Titre** : Tableau n° 3 : Des crédits ouverts à l’exécution en 2020 en AE (en M€)
 
 | Autorisations d'engagement (en M€) | P. 421 | P. 422 | P. 423 | Total mission |
 | --- | --- | --- | --- | --- |
@@ -598,19 +588,17 @@ Tableau n° 3 : Des crédits ouverts à l’exécution en 2020 en AE (en M€)
 | Fonds de concours et att | 0,00 | 0,00 | 0,00 | 0,00 |
 | Total des crédits disponibles ( = LFI + LFR + mouv. de crédits + fonds de | 67,00 | 0,00 | 135,00 | 202,00 |
 | Total des crédits consom | 67,00 | 0,00 | 135,00 | 202,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI.
+- **Source** : Cour des comptes d’après des données du SGPI.
+<!-- /tableau -->
 
 Au 31 décembre 2020, les crédits ouverts en AE en LFI 2017 pour 10Md€ ont été consommés à hauteur de 9,753Md€ (soit un taux de consommation de 97,53 %). 202 M€ d’AE, résultant d’un report de 232 M€ minorés du transfert de 30 M€ évoqué supra ont été consommés au titre de la mission au termes d’importants mouvements entre les programmes comme l’illustre le tableau ci-avant.
 
 <!-- p. 35 -->
 <!-- entete-page: 35 -->
 
-###### Tableau n° 4 : Des crédits ouverts à l’exécution en 2020 en CP (en M€)
-
 <!-- tableau id=p035-t194 pages=35 -->
-Tableau n° 4 : Des crédits ouverts à l’exécution en 2020 en CP (en M€)
+- **Titre** : Tableau n° 4 : Des crédits ouverts à l’exécution en 2020 en CP (en M€)
 
 | Crédits de paiements (En M€) | P. 421 | P. 422 | P. 423 | Total mission |
 | --- | --- | --- | --- | --- |
@@ -626,9 +614,9 @@ Tableau n° 4 : Des crédits ouverts à l’exécution en 2020 en CP (en M€)
 | Fonds de concours et att | 0,00 | 0,00 | 0,00 | 0,00 |
 | Crédits disponibles ( = LFI + LFR + mouv. de crédits + fonds de concours) | 302,00 | 620,33 | 1 105,00 | 2 027,33 |
 | Crédits consommés | 302,00 | 620,33 | 1 105,00 | 2 027,33 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du SGPI
+- **Source** : Cour des comptes d’après les données du SGPI
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 -->
@@ -1054,10 +1042,8 @@ Les tableaux ci-après rappellent le nombre d’actions et les moyens dévolus �
 <!-- p. 61 -->
 <!-- entete-page: 61 -->
 
-###### Tableau n° 5 : Répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs du PIA 3 en 2021
-
 <!-- tableau id=p061-t196 pages=61 -->
-Tableau n° 5 : Répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs du PIA 3 en 2021
+- **Titre** : Tableau n° 5 : Répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs du PIA 3 en 2021
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1065,14 +1051,12 @@ Tableau n° 5 : Répartition des enveloppes de crédits (AE en M€) par program
 | 422 - Valorisation de la recherche (8 actions) | 1 193,6 | 650,0 | 1 090,7 | 825,0 | 3 759,3 |
 | 423 - Accélération de la modernisation des entreprises (9 actions) | 821,7 | 3 109,8 | 0,0 | 101,0 | 4 032,5 |
 | Total mission | 2 702,3 | 3 759,8 | 3 110,7 | 926,0 | 10 498,8 |
+
+- **Source** : Cour des comptes d’après des données du SGPI
 <!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI
-
-###### Tableau n° 6 : Répartition des actions et des crédits entre les mêmes « opérateurs » au titre des PIA précédents
-
 <!-- tableau id=p061-t375 pages=61 -->
-Tableau n° 6 : Répartition des actions et des crédits entre les mêmes « opérateurs » au titre des PIA précédents
+- **Titre** : Tableau n° 6 : Répartition des actions et des crédits entre les mêmes « opérateurs » au titre des PIA précédents
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1081,11 +1065,10 @@ Tableau n° 6 : Répartition des actions et des crédits entre les mêmes « op�
 | Répartition | 13,7 % | 18,3 % | 60,9 % | 7,1 % | 100,0 % |
 | dont crédits « maastrichtiens » en M€ | 2 870,3 | 3 364,5 | 4 717,4 | 2 026,2 | 12 978,4 |
 | Part des crédits « maastrichtiens » | 54,46 % | 47,56 % | 20,07 % | 74,04 % | 33,64 % |
+
+- **Source** : Cour des comptes d’après des données du SGPI.
+- **Note** : (*) une même action du PIA pouvant être mise en œuvre par plusieurs « opérateurs », le total des actions affiché par opérateur (29) est supérieur au nombre d’actions des programmes 421, 422 et 423 (21).
 <!-- /tableau -->
-
-Source : Cour des comptes d’après des données du SGPI.
-
-Note : (*) une même action du PIA pouvant être mise en œuvre par plusieurs « opérateurs », le total des actions affiché par opérateur (29) est supérieur au nombre d’actions des programmes 421, 422 et 423 (21).
 
 <!-- p. 62 -->
 <!-- entete-page: 62 -->
@@ -1240,10 +1223,8 @@ Ces difficultés se traduisent non seulement par un défaut d’information de l
 <!-- p. 70 -->
 <!-- entete-page: 70 -->
 
-###### Tableau n° 7 : Retours financiers par nature : réalisation et prévision
-
 <!-- tableau id=p070-t240 pages=70 -->
-Tableau n° 7 : Retours financiers par nature : réalisation et prévision
+- **Titre** : Tableau n° 7 : Retours financiers par nature : réalisation et prévision
 
 | Natures de retours | Retours réalisés › 2011 - 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1255,9 +1236,9 @@ Tableau n° 7 : Retours financiers par nature : réalisation et prévision
 | Remboursement avances | 293,3 | 172,3 | 174, 3 | 213,9 | 267,4 | 2 504,7 | 3 625,9 |
 | Remboursement du principal (b) | 333,9 | 687,9 | 682,2 | 356,4 | 712,4 | 2 607,5 | 5 380,3 |
 | Retours budgétaires (a +b) | 850,0 | 821,1 | 743,1 | 406,4 | 765,8 | 2 717,8 | 6 304,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le jaune budgétaire 2021
+- **Source** : Cour des comptes, d’après le jaune budgétaire 2021
+<!-- /tableau -->
 
 En prenant en compte des hypothèses raisonnables de sinistralité pour les avances remboursables et de performance des fonds d’investissement pour les trois PIA, la Cour avait estimé au titre du précédent exercice des retours financiers totaux (y compris fonds d’investissements), de l’ordre de 11 à 12 Md€ sur la période 2017-2033.
 
@@ -1453,10 +1434,8 @@ Source : SGPI
 <!-- p. 84 -->
 <!-- entete-page: 84 -->
 
-##### Annexe n° 4 : Evolution des enveloppes des actions PIA 3 au 31 décembre 2020
-
 <!-- tableau id=p084-t205 pages=84 -->
-Annexe n° 4 : Evolution des enveloppes des actions PIA 3 au 31 décembre 2020
+- **Titre** : Annexe n° 4 : Evolution des enveloppes des actions PIA 3 au 31 décembre 2020
 
 | Mission Investissements d'avenir Opérateur LFI 2017 Au 30/06/2019 Au 30/06/2020 Au 31/12/2020 |  |
 | --- | --- |
@@ -1500,9 +1479,9 @@ Annexe n° 4 : Evolution des enveloppes des actions PIA 3 au 31 décembre 2020
 | Grands défis / 700 700 500 | 650 |
 | Sous-total - programme 423 4 100 3 884 3 879 | 4 033 |
 | Total de la Mission "Investissements d'avenir" 10 000 10 034 10 491 | 10 499 |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 <!-- p. 85 -->
 <!-- entete-page: 85 -->
@@ -1534,10 +1513,8 @@ Source : LFI pour 2020
 <!-- p. 86 -->
 <!-- entete-page: 86 -->
 
-##### Annexe n° 6 : Ecart budgétisation/consommation 2020 par programme et action (CP en M€)
-
 <!-- tableau id=p086-t205 pages=86-87 -->
-Annexe n° 6 : Ecart budgétisation/consommation 2020 par programme et action (CP en M€)
+- **Titre** : Annexe n° 6 : Ecart budgétisation/consommation 2020 par programme et action (CP en M€)
 
 | Numéro et intitulé du programme et de l’action | CP LFI 2020 | CP 2020 consommés |
 | --- | --- | --- |
@@ -1581,10 +1558,8 @@ Sources : PAP 2021 et données Chorus.
 
 Le contenu et les modalités de financement retenues pour les différentes actions des programmes de la mission sont présentés dans les trois tableaux suivants.
 
-###### 1. Présentation synthétique des sept actions du P. 421
-
 <!-- tableau id=p088-t299 pages=88 -->
-\1. Présentation synthétique des sept actions du P. 421
+- **Titre** : 1. Présentation synthétique des sept actions du P. 421
 
 | Action › 1 - Nouveaux cursus à l'université (ANR, 250 M€) | Contenu › L'action « Nouveaux cursus à l'université » est encadrée par la convention du 14 février 2017 entre l’État et l'Agence nationale de la recherche. Elle a pour objectif d’inciter les universités, les écoles et les regroupements d’établissements à innover en diversifiant leur offre de formation pour répondre aux enjeux auxquels est confronté le système français d’enseignement supérieur : | Modalités de financement | Dotations décennales (250 M€) Subventions : |
 | --- | --- | --- | --- |
@@ -1627,10 +1602,8 @@ de financement le montant des subventions a été revu à 337 M€ en subvention
 
 Source : Cour des comptes d’après les projets annuels de performance (PAP) du programme 421
 
-###### 2. Présentation synthétique des actions du P. 422
-
 <!-- tableau id=p091-t346 pages=91-94 -->
-\2. Présentation synthétique des actions du P. 422
+- **Titre** : 2. Présentation synthétique des actions du P. 422
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -1651,10 +1624,8 @@ Source : Cour des comptes d’après les projets annuels de performance (PAP) du
 
 Source : Cour des comptes d’après les projets annuels de performance (PAP) du programme 422.
 
-###### Présentation synthétique des neuf actions du P. 423
-
 <!-- tableau id=p095-t208 pages=95-98 -->
-Présentation synthétique des neuf actions du P. 423
+- **Titre** : Présentation synthétique des neuf actions du P. 423
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -1877,10 +1848,8 @@ Source : Cour des comptes d’après données Chorus
 <!-- p. 111 -->
 <!-- entete-page: 111 -->
 
-##### Annexe n° 13 : État d’avancement des appels à projets du PIA 3 sur la période 2017-2020 (source : SGPI)
-
 <!-- tableau id=p111-t205 pages=111-115 -->
-Annexe n° 13 : État d’avancement des appels à projets du PIA 3 sur la période 2017-2020 (source : SGPI)
+- **Titre** : Annexe n° 13 : État d’avancement des appels à projets du PIA 3 sur la période 2017-2020 (source : SGPI)
 
 | STATUT | ACTION | TYPE | PROCEDURE | OBJET | Date publication JO | Date fin procédure | Nombre dossiers soumis | Nombre dossiers sélectionnés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2076,7 +2045,7 @@ Annexe n° 13 : État d’avancement des appels à projets du PIA 3 sur la péri
 ###### Redéploiement en LFR 3
 
 <!-- tableau id=p135-t234 pages=135 -->
-1/ Redéploiements PIA
+- **Titre** : 1/ Redéploiements PIA
 
 | Décisions | Actions contributrices | PIA | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programme | N° EJ | Actions cibles | PIA | Opérateur "receveur " | Nature de crédits | Montant redéployé (M€) | N° de programme | N° EJ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2099,7 +2068,7 @@ Retrait d'engagement (AE)
 AE antérieures à 2019 Retrait d'AE sur le 423 (art 160 du GBCP) Arrêté de dérogation de la DB Ouverture des AE en LFR III 2020 sur 423 (AM du GVT)
 
 <!-- tableau id=p135-t296 pages=135 -->
-56,5 M€ en sub 28,5 M€ en AR ==> Subventions
+- **Titre** : 56,5 M€ en sub 28,5 M€ en AR ==> Subventions
 
 |  |
 | --- |
@@ -2114,7 +2083,7 @@ AE antérieures à 2019 Retrait d'AE sur le 423 (art 160 du GBCP) Arrêté de d�
 ###### Redéploiement en LFR4
 
 <!-- tableau id=p136-t185 pages=136 -->
-1/ Redéploiements PIA 1&2 > actions PIA  3 (rétablissement de crédits sur la mission IA) MAJ CSPF 30/11/2020
+- **Titre** : 1/ Redéploiements PIA 1&2 > actions PIA  3 (rétablissement de crédits sur la mission IA) MAJ CSPF 30/11/2020
 
 |  |
 | --- |
@@ -2215,7 +2184,7 @@ Les dispositions relatives aux frais de gestion des fonds d’investissement dir
 ##### Annexe n° 16 : La maquette de performance des programmes 421, 422 et 423
 
 <!-- tableau id=p139-t216 pages=139 -->
-Mission Investissements d'avenir - Programmes 421,422 et 423 : Résultats des modifications effectuées en conférence performance 2020 avec la DB
+- **Titre** : Mission Investissements d'avenir - Programmes 421,422 et 423 : Résultats des modifications effectuées en conférence performance 2020 avec la DB
 
 |  |
 | --- |
@@ -2224,9 +2193,9 @@ Mission Investissements d'avenir - Programmes 421,422 et 423 : Résultats des mo
 | › 1.1.1 Part des établissements scolaires et des écoles qui Chiffres CDC + études de la DEPP pour le nombre total d'établissements collaborent avec des établissements d’enseignement supérieur et % Développer Part des établissements scolaires et écoles laboratoires de recherche 1 l'innovation Maintien 1.1 /écoles impliqués dans des projets pédagogique collaboratifs Chiffres CDC + études de la DEPP 1.1.2 Part des établissements scolaires et des écoles qui % pour le nombre total collaborent avec des entreprises ou des associations d'établissements et écoles 2.1.1 Evolution du rang moyen des 10 universités françaises les mieux classées fin 2010 en fonction du nombre de leurs Nombre (rang) Evolution des établissements publications les plus citées. d’enseignement supérieur français Leiden et HCERES Maintien 2.1 les mieux classés dans le (pôle ESR du SGPI) classement de l’Université de 421 2.1.2 Part des étudiants diplômés en France par l’une des 200 Leiden Soutien des progrès de % Intégrer et soutenir la premières universités mondiales (selon le classement de Leiden) l'enseignement et de la recherche et 2 recherche l'enseignement supérieur Evolution de la part de la Part des publications issues des IDEX-ISITE dans les 10 % de Leiden et HCERES Maintien 2.2 production scientifique issue des %o publications mondiales les plus citées (pôle ESR du SGPI) IDEX et ISITE Ouvrir les Part des cofinancements dans la établissements à de 3 Maintien 3.1 gestion des équipements Part des cofinancements dans le financement total % SISE : reporting, hors DNC nouveaux modes de structurants soutenus par le PIA gestion |
 | › Moyenne des taux de couverture des dépenses totales des SATT ANR  sur la base des plans % Modification Capacité des Sociétés par leurs recettes propres d'affaires des SATT Fusion de l'ancien 1.1 et d’accélération du transfert de 1.2 en un seul indicateur 1.1 technologies (SATT) à générer pour les SATT leurs ressources propres et de la Part des brevets déposés par les SATT dans l’ensemble des ANR Faciliter l'appropriation propriété intellectuelle % 1 brevets déposés en France INPI pour le nb de brevets de l'innovation 422 Capacité à faire travailler les Valorisation de la Moyenne du nombre de partenaires par projet d'innovation acteurs de l'innovation Création 1.2. Nombre CDC recherche territoriale territoriale ensemble Soutenir les investissements dans Modification du périmètre Taux de réussite commerciale le parc industriel couvert par l'indicateur Part d’avances remboursables remboursées par rapport aux ADEME des actions concourant à la 2 concourant au élargi à l'action 2.1 % avances remboursables versées aux porteurs de projets SGPI avec fichiers ROI et reporting performance environnementale renforcement de la Transports et mobilité performance durable environnementale |
 | Création SGPI - SISE Part des entreprises soutenues par le PIA dans le Suppression du taux de Données annuelles publiées par le Qualité du soutien à l'innovation 1.1 % programme French Tech 120 pérennité des entreprises site du programme "French Tech soutenues 120" (incluant les Next40) Accélérer la 1 croissance des PME et des ETI Investissement en capital Montant des investissements en capital innovation par rapport au France Invest - AFIC rapport 423 Maintien 1.2 % innovation en proportion du PIB PIB (en prix courants) d'activité sur le K investissement Accélération de la modernisation des entreprises Evolution du nombre de Soutenir la partenaires privés impliqués dans Taux de croissance du nombre de partenaires privés impliqués 2 modernisation des Maintien 2.1. % Bpifrance des projets d’innovation dans des projets d’innovation collaborative (PSPC) entreprises collaborative (PSPC) |
-<!-- /tableau -->
 
-Source : SGPI.
+- **Source** : SGPI.
+<!-- /tableau -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 -->
@@ -2236,7 +2205,7 @@ Source : SGPI.
 Mission Investissement d'avenir (cf. Q 10 et 19)
 
 <!-- tableau id=p140-t249 pages=140 -->
-Ces tableaux sont  à compléter conformément aux indications fournies par la question N°10 du questionnaire en pièce jointe Tableau 1 : Dépenses supplémentaires
+- **Titre** : Ces tableaux sont  à compléter conformément aux indications fournies par la question N°10 du questionnaire en pièce jointe Tableau 1 : Dépenses supplémentaires
 
 |  |
 | --- |
@@ -2249,7 +2218,7 @@ Ces tableaux sont  à compléter conformément aux indications fournies par la q
 <!-- /tableau -->
 
 <!-- tableau id=p140-t409 pages=140 -->
-Tableau 2 : Moindres dépenses
+- **Titre** : Tableau 2 : Moindres dépenses
 
 |  |  |  |
 | --- | --- | --- |

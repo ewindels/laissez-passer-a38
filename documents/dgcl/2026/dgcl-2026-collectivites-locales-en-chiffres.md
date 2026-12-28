@@ -87,7 +87,6 @@ Des informations complémentaires sont disponibles sur le portail des collectivi
 
 <!-- p. 6 -->
 <!-- entete-page: ﻿ Sommaire -->
-<!-- pied-page: 4 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 ### 1
 
@@ -128,7 +127,6 @@ Des informations complémentaires sont disponibles sur le portail des collectivi
 
 <!-- p. 7 -->
 <!-- entete-page: Sommaire ﻿ -->
-<!-- pied-page: LES COLLECTIVITÉS LOCALES EN CHIFFRES 2025 5 -->
 
 <!-- sommaire -->
   - 4-2b Les comptes des communes de 10 000 habitants et plus — p. 48
@@ -167,7 +165,6 @@ Des informations complémentaires sont disponibles sur le portail des collectivi
 
 <!-- p. 8 -->
 <!-- entete-page: ﻿ Sommaire -->
-<!-- pied-page: 6 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 ### 8
 
@@ -216,7 +213,6 @@ Des informations complémentaires sont disponibles sur le portail des collectivi
 
 <!-- p. 10 -->
 <!-- entete-page: 1 Les chiffres clés des collectivités locales -->
-<!-- pied-page: 8 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 #### SYNTHÈSE
 
@@ -238,7 +234,6 @@ Toutefois, derrière cette situation d’ensemble, de fortes disparités existen
 
 <!-- p. 11 -->
 <!-- entete-page: Les chiffres clés des collectivités locales 1-1 -->
-<!-- pied-page: 1 – Les chiffres clés des collectivités locales (a) Métropoles y compris la métropole de Lyon. 9 -->
 
 #### 68,4 millions d’habitants en France au 1er janvier 2026, répartis dans 18 régions, 101 départements et 34 875 communes.
 
@@ -346,7 +341,6 @@ CU : communautés urbaines ; CA : communautés d’agglomération ; CC : 
 
 <!-- p. 12 -->
 <!-- entete-page: 1-2 Les chiffres clés des finances locales -->
-<!-- pied-page: 10 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Taux de croissance annuels des principaux agrégats comptables
 
@@ -383,7 +377,7 @@ En 2025, les dépenses de fonctionnement des collectivités locales ont augment�
 Source : DGCL - Données DGFIP, comptes de gestion - budgets principaux.
 
 <!-- tableau id=p012-t374 pages=12 -->
-Les finances des collectivités locales en 2025 ▶  Voir fiches 4-1 à 4-6
+- **Titre** : Les finances des collectivités locales en 2025 ▶  Voir fiches 4-1 à 4-6
 
 | Dépenses de fonctionnement Niveau (en milliards d’euros) Évolution | Bloc communal | Dépar tements › 66,6 + 1,2 % | Régions | Ensemble › 209,5 + 1,4 % |
 | --- | --- | --- | --- | --- |
@@ -413,7 +407,6 @@ Source : DGCL - Données DGFIP, comptes de gestion - budgets principaux.
 
 <!-- p. 13 -->
 <!-- entete-page: Les chiffres clés de la fiscalité locale 1-3 -->
-<!-- pied-page: 1 – Les chiffres clés des collectivités locales 11 -->
 
 Produits des principales recettes fiscales
 
@@ -473,7 +466,6 @@ Source : DGCL. Données DGFiP, REI et comptes de gestion - budgets principaux et
 
 <!-- p. 14 -->
 <!-- entete-page: 1-4 Les chiffres clés des transferts de l’État aux collectivités -->
-<!-- pied-page: 12 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Montants des transferts
 
@@ -563,7 +555,6 @@ Source : PLF 2025.
 
 <!-- p. 15 -->
 <!-- entete-page: de la fonction publique territoriale 1-5 Les chiffres clés -->
-<!-- pied-page: 1 – Les chiffres clés des collectivités locales Source : DGCL. Données : Insee, SIASP. 13 -->
 
 Taux de croissance annuel des effectifs de la FPT
 
@@ -736,7 +727,6 @@ Catégorie C Indéterminée Catégorie A Catégorie B
 
 <!-- p. 18 -->
 <!-- entete-page: 2 Les collectivités locales et leur population -->
-<!-- pied-page: 16 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 #### PRÉSENTATION
 
@@ -762,7 +752,6 @@ Entre janvier 2025 et janvier 2026, la baisse du nombre de syndicats s’est pou
 
 <!-- p. 19 -->
 <!-- entete-page: Les collectivités locales et leur population 2 -->
-<!-- pied-page: 2 – Les collectivités locales et leur population 17 -->
 
 #### DÉFINITIONS
 
@@ -806,7 +795,6 @@ Les établissements publics de coopération intercommunale (EPCI) désignent les
 
 <!-- p. 20 -->
 <!-- entete-page: 2 Les collectivités locales et leur population -->
-<!-- pied-page: 18 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 - La communauté d’agglomération (CA) Créée par la loi du 12 juillet 1999 et modifiée par la loi du 16 décembre 2010, la communauté d’agglomération est un EPCI à fiscalité propre regroupant plusieurs communes formant, à la date de sa création, un ensemble de plus de 50 000 habitants d’un seul tenant et sans enclave, autour d’une ou plusieurs com­ munes-centre de plus de 15 000 habitants (des dérogations existent pour ces deux seuils démographiques).
 
@@ -840,7 +828,6 @@ Les établissements publics de coopération intercommunale (EPCI) désignent les
 
 <!-- p. 21 -->
 <!-- entete-page: Les collectivités locales et leur population 2 -->
-<!-- pied-page: 2 – Les collectivités locales et leur population 19 -->
 
 Les autres COM ainsi que la Nouvelle-Calédonie procèdent, par dérogation (article 157), à des recensements généraux de la popu­ lation tous les cinq ans. Pour Mayotte, le dernier recensement général a eu lieu en 2017, sous la forme d’une enquête exhaustive dans toutes les communes. À la suite de la loi no 2017–256 du 28 février 2017 relative à l’égalité réelle outre-mer, Mayotte intègre progressivement le même protocole de collecte annuelle que les autres départements français.
 
@@ -854,10 +841,9 @@ Les autres COM ainsi que la Nouvelle-Calédonie procèdent, par dérogation (art
 
 <!-- p. 22 -->
 <!-- entete-page: 2-1 Le découpage administratif de la République et sa population -->
-<!-- pied-page: 20 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p022-t094 pages=22 -->
-Le découpage administratif de la République (en nombre)
+- **Titre** : Le découpage administratif de la République (en nombre)
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -875,16 +861,16 @@ Le découpage administratif de la République (en nombre)
 |  | 13 |  | 13 |  | 13 |
 |  | 5 |  | 5 |  | 5 |
 |  | 8 |  | 8 |  | 8 |
-<!-- /tableau -->
 
-Source : Insee, Code officiel géographique.
+- **Source** : Insee, Code officiel géographique.
+<!-- /tableau -->
 
 (a) Saint-Pierre-et-Miquelon (2 communes) ; Saint-Barthélemy ; Saint-Martin ; Polynésie française (48 communes). Nouvelle-Calédonie (33 communes). Wallis-et-
 
 Futuna (Territoire, découpé en trois circonscriptions territoriales). Terres australes et antarctiques françaises (TAAF, sans population), découpées en cinq districts. Île de Clipperton (sans population), rattachée directement au gouvernement.
 
 <!-- tableau id=p022-t411 pages=22 -->
-Population municipale (en nombre d’habitants)
+- **Titre** : Population municipale (en nombre d’habitants)
 
 | Au 1er janvier | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -899,16 +885,15 @@ Population municipale (en nombre d’habitants)
 |  | 11 558 |  | 11 151 |  | 11 151 |
 |  | 271 407 |  | 271 407 |  | 264 596 |
 | Ensemble République française | 67 852 556 | 68 025 738 | 68 273 728 | 68 626 312 | 68 952 941 |
-<!-- /tableau -->
 
-Source : Insee, Recensement de la population. Population municipale en vigueur en année N (millésimée année N - 3)
+- **Source** : Insee, Recensement de la population. Population municipale en vigueur en année N (millésimée année N - 3)
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: Le nombre de collectivités territoriales 2-2 -->
-<!-- pied-page: 2 – Les collectivités locales et leur population 21 -->
 
 <!-- tableau id=p023-t094 pages=23 -->
-Les collectivités territoriales en France métropolitaine et dans les départements d’outre-mer (en nombre de collectivités)
+- **Titre** : Les collectivités territoriales en France métropolitaine et dans les départements d’outre-mer (en nombre de collectivités)
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -932,18 +917,17 @@ Les collectivités territoriales en France métropolitaine et dans les départem
 | Groupements de communes | 10 136 | 10 031 | 9 883 | 9 576 | 9 365 |
 | Groupements de communes à fiscalité propre Syndicats | 1 254 | 1 254 8 777 | 1 254 | 1 254 8 322 | 1 252 |
 | + | 8 882 |  | 8 629 |  | 8 113 |
-<!-- /tableau -->
 
-Source : Insee, Code officiel géographique ; DGCL, Banatic.
+- **Source** : Insee, Code officiel géographique ; DGCL, Banatic.
+<!-- /tableau -->
 
 (a) Le passage en 2021 de 96 à 95 conseils départementaux est lié à la création de la Collectivité européenne d’Alsace, département de droit commun, par le décret n° 2019-142 du 27 février 2019 portant regroupement des départements du Bas-Rhin et du Haut-Rhin.
 
 <!-- p. 24 -->
 <!-- entete-page: 2-3a Les communes par taille -->
-<!-- pied-page: 22 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p024-t095 pages=24 -->
-Nombre de communes et population municipale au 1er janvier 2026, selon la taille des communes
+- **Titre** : Nombre de communes et population municipale au 1er janvier 2026, selon la taille des communes
 
 | Taille des communes | France métropolitaine › Nombre de Population communes municipale | France métropolitaine › Nombre de Population communes municipale | DOM › Nombre de Population communes municipale | DOM › Nombre de Population communes municipale | France métropolitaine + DOM › Nombre de Population communes municipale | France métropolitaine + DOM › Nombre de Population communes municipale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -974,20 +958,18 @@ Nombre de communes et population municipale au 1er janvier 2026, selon la taille
 | 200 000 à 299 999 habitants | 4 | 1 030 898 | 0 | 0 | 4 | 1 030 898 |
 | 300 000 habitants et plus | 7 | 5 019 475 | 0 | 0 | 7 | 5 019 475 |
 | Total | 34 746 | 66 165 815 | 129 | 2 184 983 | 34 875 | 68 350 798 |
+
+- **Source** : Insee, Recensement de la population. Population municipale en vigueur en 2026 (millésimée 2023)
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
-
-Source : Insee, Recensement de la population. Population municipale en vigueur en 2026 (millésimée 2023)
-
-Champ : France métropolitaine + DOM.
 
 Le département de Mayotte a été recensé en 2017.
 
 <!-- p. 25 -->
 <!-- entete-page: Les communes par taille 2-3b -->
-<!-- pied-page: 2 – Les collectivités locales et leur population 23 -->
 
 <!-- tableau id=p025-t095 pages=25 -->
-Répartition (en % et en % cumulés) du nombre de communes et de la population municipale au 1er janvier 2026, selon la taille des communes
+- **Titre** : Répartition (en % et en % cumulés) du nombre de communes et de la population municipale au 1er janvier 2026, selon la taille des communes
 
 | Nombre de Population Taille des communes communes en % | Nombre de Population Taille des communes communes en % | Nombre de Population Taille des communes communes en % | Nombre de Population Taille des communes communes en % cumulés | Nombre de Population Taille des communes communes en % cumulés | Nombre de Population Taille des communes communes en % cumulés |
 | --- | --- | --- | --- | --- | --- |
@@ -1018,11 +1000,10 @@ Répartition (en % et en % cumulés) du nombre de communes et de la population m
 | ›› 200 000 à 299 999 habitants | 0,0 % | 1,5 % | Moins de 300 000 habitants 100,0 % 92,7 % |  |  |
 | ›› 300 000 habitants et plus | 0,0 % | 7,3 % |  |  |  |
 | Total | 100,0 % | 100,0 % | Toutes tailles confondues 100,0 % 100,0 % |  |  |
+
+- **Source** : Insee, Recensement de la population.
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
-
-Source : Insee, Recensement de la population.
-
-Champ : France métropolitaine + DOM.
 
 Le département de Mayotte a été recensé en 2017.
 
@@ -1058,7 +1039,6 @@ Lecture : les communes de moins de 3 000 habitants regroupent 89,2 % des commune
 
 <!-- p. 26 -->
 <!-- entete-page: 2-4 Les communes de plus de 100 000 habitants -->
-<!-- pied-page: 24 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Les communes de plus de 100 000 habitants (en nombre d’habitants)
 
@@ -1077,7 +1057,7 @@ sur 6 ans 2020
 (millésimée 2023)
 
 <!-- tableau id=p026-t143 pages=26 -->
-1 Paris (75) 2 187 526 2 103 778 - 3,8 %
+- **Titre** : 1 Paris (75) 2 187 526 2 103 778 - 3,8 %
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1122,18 +1102,16 @@ sur 6 ans 2020
 | › 40 | Argenteuil (95) | 110 210 | 106 130 | - 3,7 % |
 | 41 Mulhouse (68) 109 443 104 978 - 4,1 % |  |  |  |  |
 | › 42 | Nancy (54) | 104 286 | 103 671 | - 0,6 % |
+
+- **Source** : Insee, Recensement de la population.
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
-
-Source : Insee, Recensement de la population.
-
-Champ : France métropolitaine + DOM.
 
 <!-- p. 27 -->
 <!-- entete-page: de collectivités territoriales 2-5a Les groupements -->
-<!-- pied-page: 2 – Les collectivités locales et leur population 25 -->
 
 <!-- tableau id=p027-t085 pages=27 -->
-Nombre de groupements de communes à fiscalité propre
+- **Titre** : Nombre de groupements de communes à fiscalité propre
 
 | Au 1er janvier | 2022 | 2023 | 2024 | 2025 | 2026 | Variation 2026-2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1149,16 +1127,15 @@ Nombre de groupements de communes à fiscalité propre
 | EPCI à fiscalité professionnelle unique : Nombre de groupements Nombre de communes regroupées(a) |  | 1 090 30 329 |  | 1 094 30 418 |  | \+ 2 + 31 |
 |  | 1 084 |  | 1 093 |  | 1 096 |  |
 |  | 30 231 |  | 30 446 |  | 30 449 |  |
+
+- **Source** : DGCL, Banatic ; Insee, Recensements de la population.
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
-
-Sources : DGCL, Banatic ; Insee, Recensements de la population.
-
-Champ : France métropolitaine + DOM.
 
 (a) Y compris les communes de la métropole de Lyon.
 
 <!-- tableau id=p027-t302 pages=27 -->
-Population(a) regroupée dans des groupements à fiscalité propre
+- **Titre** : Population(a) regroupée dans des groupements à fiscalité propre
 
 | Au 1er janvier › Métropoles Communauté urbaines (CU) Communautés d’agglomération (CA) Communautés de communes (CC) | 2022 › 18 273 350 3 138 765 23 777 483 21 867 973 | 2023 › 18 331 597 3 146 023 23 835 713 21 898 670 | 2024 › 18 420 395 3 157 842 24 081 689 21 776 996 | 2025 › 18 522 621 3 175 191 24 293 546 21 776 752 | Évolution 2026 2026/2025 › 18 631 120 3 190 068 24 481 368 21 795 879 | Évolution 2026 2026/2025 › \+ 0,6 % + 0,5 % + 0,8 % + 0,1 % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1167,16 +1144,15 @@ Population(a) regroupée dans des groupements à fiscalité propre
 | Population totale regroupée | 68 485 633 | 68 644 693 | 68 876 903 | 69 217 228 | 69 550 396 | \+ 0,5 % |
 | Population totale des communes isolées | 6 460 | 6 509 | 6 557 | 6 612 | 6 604 | - 0,1 % |
 | Population regroupée des EPCI à FPU | 65 733 519 | 65 994 743 | 66 486 964 | 66 834 214 | 67 197 711 | \+ 0,5 % |
+
+- **Source** : DGCL, Banatic ; Insee, Recensements de la population.
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
-
-Sources : DGCL, Banatic ; Insee, Recensements de la population.
-
-Champ : France métropolitaine + DOM.
 
 (a) Population totale, en vigueur au 1er janvier de chaque année, des communes composant les groupements.
 
 <!-- tableau id=p027-t487 pages=27 -->
-Nombre de syndicats(a)
+- **Titre** : Nombre de syndicats(a)
 
 | Au 1er janvier | 2022 | 2023 | 2024 | 2025 | 2026 | Variation 2026-2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1187,17 +1163,15 @@ Nombre de syndicats(a)
 |  | 25 |  | 25 |  | 23 |  |
 |  | 124 |  | 122 |  | 121 |  |
 | Total | 8 882 | 8 777 | 8 629 | 8 322 | 8 113 | - 209 |
+
+- **Source** : DGCL, Banatic.
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
-
-Source : DGCL, Banatic.
-
-Champ : France métropolitaine + DOM.
 
 (a) Y compris syndicats en arrêt de compétence.
 
 <!-- p. 28 -->
 <!-- entete-page: 2-5b Les groupements de collectivités territoriales -->
-<!-- pied-page: 26 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 L’intercommunalité à fiscalité propre au 1er janvier 2026
 
@@ -1211,10 +1185,9 @@ Fond de carte : © IGN - 2023. Tous droits réservés.
 
 <!-- p. 29 -->
 <!-- entete-page: Les groupements de communes à fiscalité propre par taille 2-6 -->
-<!-- pied-page: 2 – Les collectivités locales et leur population 27 -->
 
 <!-- tableau id=p029-t095 pages=29 -->
-Répartition des groupements de communes à fiscalité propre par taille démographique au 1er janvier 2026
+- **Titre** : Répartition des groupements de communes à fiscalité propre par taille démographique au 1er janvier 2026
 
 | En nombre de groupements comportant(a) : | Métropoles | CU | CA | CC › FPU FA | CC › FPU FA | EPCI à FP › Total dont FPU | EPCI à FP › Total dont FPU |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1228,11 +1201,10 @@ Répartition des groupements de communes à fiscalité propre par taille démogr
 | Total | 21 | 14 | 230 | 830 | 157 | 1 252 | 1 095 |
 | Nombre total de communes regroupées | 911 | 659 | 7 608 | 21 213 | 4 422 | 34 871(b) 30 449(b) |  |
 | Population totale (en millions d’habitants)(a) | 18,6 | 3,2 | 24,5 | 19,4 | 2,4 | 69,6(b) | 67,2(b) |
+
+- **Source** : DGCL, Banatic ; Insee, Recensement de la population.
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
-
-Source : DGCL, Banatic ; Insee, Recensement de la population.
-
-Champ : France métropolitaine + DOM.
 
 CU : communauté urbaine ; CA : communauté d’agglomération ; CC : communauté de communes ; FPU : fiscalité professionnelle unique ; FA : fiscalité additionnelle.
 
@@ -1243,7 +1215,7 @@ CU : communauté urbaine ; CA : communauté d’agglomération ; CC : communaut�
 EPCI à fiscalité propre car elle en exerce les compétences.
 
 <!-- tableau id=p029-t343 pages=29 -->
-Population moyenne par nature juridique (en nombre moyen d’habitants)
+- **Titre** : Population moyenne par nature juridique (en nombre moyen d’habitants)
 
 | Au 1er janvier | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -1253,14 +1225,13 @@ Population moyenne par nature juridique (en nombre moyen d’habitants)
 |  | 870 160 |  | 877 162 |  | 887 196 |
 | Métropole de Lyon | 1 428 062 | 1 432 690 | 1 439 981 | 1 449 118 | 1 451 961 |
 | Ensemble | 54 570 | 54 697 | 54 882 | 55 153 | 55 507 |
+
+- **Source** : DGCL, Banatic ; Insee, Recensement de la population.
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
 
-Source : DGCL, Banatic ; Insee, Recensement de la population.
-
-Champ : France métropolitaine + DOM.
-
 <!-- tableau id=p029-t496 pages=29 -->
-Population moyenne par nature juridique (en nombre moyen d’habitants)
+- **Titre** : Population moyenne par nature juridique (en nombre moyen d’habitants)
 
 | Au 1er janvier | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -1271,15 +1242,13 @@ Population moyenne par nature juridique (en nombre moyen d’habitants)
 |  | 611 266 |  | 550 160 |  | 549 890 |
 |  | 86 137 |  | 85 439 |  | 86 099 |
 | Ensemble | 81 445 | 84 239 | 83 998 | 75 577 | 76 705 |
+
+- **Source** : DGCL, Banatic ; Insee, Recensement de la population.
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
-
-Source : DGCL, Banatic ; Insee, Recensement de la population.
-
-Champ : France métropolitaine + DOM.
 
 <!-- p. 30 -->
 <!-- entete-page: 2-7a Les principaux groupements de communes à fiscalité propre -->
-<!-- pied-page: 28 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Les 21 métropoles au 1er janvier 2026
 
@@ -1298,7 +1267,7 @@ totale(a)
 tement
 
 <!-- tableau id=p030-t123 pages=30 -->
-75 Métropole du Grand Paris 130 7 190 408
+- **Titre** : 75 Métropole du Grand Paris 130 7 190 408
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1323,9 +1292,9 @@ tement
 | › 57 | Metz Métropole | 46 | 236 399 |
 | 29 Brest Métropole 8 219 395 |  |  |  |
 |  | Total | 911 | 18 631 120 |
-<!-- /tableau -->
 
-Source : DGCL, Banatic ; Insee, Recensement de la population.
+- **Source** : DGCL, Banatic ; Insee, Recensement de la population.
+<!-- /tableau -->
 
 (a) Population totale en vigueur en 2026 (millésimée 2023).
 
@@ -1348,7 +1317,7 @@ totale(a)
 tement
 
 <!-- tableau id=p030-t446 pages=30 -->
-78 CU Grand Paris Seine et Oise 73 442 427
+- **Titre** : 78 CU Grand Paris Seine et Oise 73 442 427
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1366,15 +1335,14 @@ tement
 | 71 CU Le Creusot Montceau-les-Mines 34 91 868 |  |  |  |
 | › 61 | CU d'Alençon | 31 | 56 863 |
 |  | Total | 659 | 3 190 068 |
-<!-- /tableau -->
 
-Source : DGCL, Banatic ; Insee, Recensement de la population.
+- **Source** : DGCL, Banatic ; Insee, Recensement de la population.
+<!-- /tableau -->
 
 (a) Population totale en vigueur en 2026 (millésimée 2023).
 
 <!-- p. 31 -->
 <!-- entete-page: de communes à fiscalité propre 2-7b Les principaux groupements -->
-<!-- pied-page: 2 – Les collectivités locales et leur population 29 -->
 
 Les 97 communautés d’agglomération de plus de 100 000 habitants au 1er janvier 2026
 
@@ -1393,7 +1361,7 @@ totale(a)
 tement
 
 <!-- tableau id=p031-t123 pages=31 -->
-95 CA Roissy Pays de France 42 369 572
+- **Titre** : 95 CA Roissy Pays de France 42 369 572
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1450,7 +1418,6 @@ tement
 
 <!-- p. 32 -->
 <!-- entete-page: 2-7b Les principaux groupements de communes à fiscalité propre -->
-<!-- pied-page: 30 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 N° du
 
@@ -1465,7 +1432,7 @@ de communes
 totale(a)
 
 <!-- tableau id=p032-t101 pages=32 -->
-tement
+- **Titre** : tement
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1528,7 +1495,6 @@ Champ : France.
 
 <!-- p. 33 -->
 <!-- entete-page: de communes à fiscalité propre Les principaux groupements 2-7c -->
-<!-- pied-page: 2 – Les collectivités locales et leur population 31 -->
 
 Les 41 communautés de communes de plus de 50 000 habitants au 1er janvier 2026
 
@@ -1551,7 +1517,7 @@ totale(a)
 tement
 
 <!-- tableau id=p033-t123 pages=33 -->
-38 CC Le Grésivaudan FPU 43 107 361
+- **Titre** : 38 CC Le Grésivaudan FPU 43 107 361
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1625,7 +1591,6 @@ Champ : France.
 
 <!-- p. 36 -->
 <!-- entete-page: 3 Les finances des administrations publiques locales -->
-<!-- pied-page: 34 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 #### PRÉSENTATION
 
@@ -1649,7 +1614,6 @@ Les données détaillées sont disponibles sur le site de l’Insee : www.inse
 
 <!-- p. 37 -->
 <!-- entete-page: Les finances des administrations publiques locales 3 -->
-<!-- pied-page: 3 – Les finances des administrations publiques locales 35 -->
 
 #### DÉFINITIONS
 
@@ -1687,10 +1651,9 @@ Les données détaillées sont disponibles sur le site de l’Insee : www.inse
 
 <!-- p. 38 -->
 <!-- entete-page: 3-1 Les administrations publiques locales dans les comptes de la Nation -->
-<!-- pied-page: 36 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p038-t094 pages=38 -->
-Les administrations publiques locales dans les comptes de la Nation (en milliards d’euros)
+- **Titre** : Les administrations publiques locales dans les comptes de la Nation (en milliards d’euros)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1698,12 +1661,12 @@ Les administrations publiques locales dans les comptes de la Nation (en milliard
 |  | 2 508,1 |  | 2 833,8 |  | 2 991,1 |
 |  | 52,6 |  | 63,6 |  | 70,7 |
 |  | 589,0 |  | 651,9 |  | 663,6 |
+
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 <!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
-
 <!-- tableau id=p038-t210 pages=38 -->
-Les comptes des administrations publiques en 2025 (en milliards d’euros)
+- **Titre** : Les comptes des administrations publiques en 2025 (en milliards d’euros)
 
 |  | Administrations publiques centrales | Administrations publiques locales | Administrations de sécurité sociale | Ensemble des administrations publiques(a) |
 | --- | --- | --- | --- | --- |
@@ -1713,14 +1676,14 @@ Les comptes des administrations publiques en 2025 (en milliards d’euros)
 |  | 50,7 |  | 10,8 |  |
 |  | 17,9 |  | 20,2 |  |
 |  | 235,2 |  | 105,6 |  |
-<!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+<!-- /tableau -->
 
 (a) Les transferts au sein d’un même secteur sont consolidés ; ainsi la somme des dépenses des sous-secteurs est supérieure à celles des APU dans leur ensemble.
 
 <!-- tableau id=p038-t371 pages=38 -->
-Les dépenses des administrations publiques locales parmi les dépenses publiques (en milliards d’euros)
+- **Titre** : Les dépenses des administrations publiques locales parmi les dépenses publiques (en milliards d’euros)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1730,9 +1693,9 @@ Les dépenses des administrations publiques locales parmi les dépenses publique
 |  | 253,4 |  | 286,7 |  | 304,2 |
 |  | 685,9 |  | 735,3 |  | 803,3 |
 | Ensemble des administrations publiques(a) | 1 491,4 | 1 550,7 | 1 608,5 | 1 672,6 | 1 714,2 |
-<!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+<!-- /tableau -->
 
 (a) Les transferts au sein d’un même secteur sont consolidés ; ainsi la somme des dépenses des sous-secteurs est supérieure à celles des APU dans leur ensemble.
 
@@ -1764,10 +1727,9 @@ Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 
 <!-- p. 39 -->
 <!-- entete-page: Les comptes des administrations publiques locales 3-2 -->
-<!-- pied-page: 3 – Les finances des administrations publiques locales 37 -->
 
 <!-- tableau id=p039-t094 pages=39 -->
-Les comptes des administrations publiques locales (en milliards d’euros)
+- **Titre** : Les comptes des administrations publiques locales (en milliards d’euros)
 
 | DÉPENSES(a) Dépenses de fonctionnement Consommations intermédiaires (P2) Rémunération des salariés (D1) Autres dépenses(b) Intérêts versés (D41) Prestations et autres transferts Prestations sociales autres que transferts sociaux en nature (D62) Transferts sociaux en nature de biens et services marchands (D632) Subventions versées (D3) Transferts courants (D7) Transferts en capital à payer (D9p hors D995p) Acquisitions moins cessions d’actifs non financiers Formation brute de capital fixe (P51g) Autres acquisitions moins cessions d’actifs non financiers (P52, P53, NP) | 2021 | 2022 › 147,6 56,5 88,4 2,7 2,4 85,7 15,8 13,4 15,8 27,6 13,1 59,3 56,7 2,5 | 2023 | 2024 › 159,3 61,2 95,3 2,9 7,4 92,4 17,2 13,8 16,5 29,6 15,2 71,4 68,4 3,0 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1803,9 +1765,9 @@ Les comptes des administrations publiques locales (en milliards d’euros)
 | Total des recettes Total des recettes hors éléments imputés(c) | 278,6 | 293,8 291,7 | 305,8 | 312,7 310,4 | 319,9 |
 |  | 276,7 |  | 303,6 |  | 317,6 |
 | Capacité (+) ou besoin (-) de financement (B9NF) | - 0,9 | - 1,1 | - 9,9 | - 17,8 | - 15,6 |
-<!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+<!-- /tableau -->
 
 Les intitulés sont suivis de la codification correspondante dans la nomenclature SEC2010.
 
@@ -1819,10 +1781,9 @@ Les intitulés sont suivis de la codification correspondante dans la nomenclatur
 
 <!-- p. 40 -->
 <!-- entete-page: 3-3 La formation brute de capital fixe des administrations publiques -->
-<!-- pied-page: 38 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p040-t094 pages=40 -->
-Formation brute de capital fixe des administrations publiques (en milliards d’euros)
+- **Titre** : Formation brute de capital fixe des administrations publiques (en milliards d’euros)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1838,12 +1799,12 @@ Formation brute de capital fixe des administrations publiques (en milliards d’
 |  | 5,4 |  | 6,6 |  | 7,9 |
 |  | 8,4 |  | 9,8 |  | 10,8 |
 | Ensemble des administrations publiques | 102,2 | 110,3 | 119,7 | 127,0 | 132,2 |
+
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 <!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
-
 <!-- tableau id=p040-t296 pages=40 -->
-Taux de croissance annuels de la formation brute de capital fixe des administrations publiques (en %)
+- **Titre** : Taux de croissance annuels de la formation brute de capital fixe des administrations publiques (en %)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1859,9 +1820,9 @@ Taux de croissance annuels de la formation brute de capital fixe des administrat
 |  | \+ 8,9 |  | \+ 17,6 |  | \+ 6,8 |
 |  | \+ 6,8 |  | \+ 17,3 |  | \+ 9,1 |
 | Ensemble des administrations publiques | \+ 6,1 | \+ 8,0 | \+ 8,5 | \+ 6,1 | \+ 4,1 |
-<!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+<!-- /tableau -->
 
 Taux de croissance annuel de la formation brute de capital fixe des administrations publiques locales (en %)
 
@@ -1883,10 +1844,9 @@ Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 
 <!-- p. 41 -->
 <!-- entete-page: Les capacités ou besoins de financement des administrations publiques 3-4 -->
-<!-- pied-page: 3 – Les finances des administrations publiques locales 39 -->
 
 <!-- tableau id=p041-t094 pages=41 -->
-Capacités (+) ou besoins (-) de financement des administrations publiques (en milliards d’euros)
+- **Titre** : Capacités (+) ou besoins (-) de financement des administrations publiques (en milliards d’euros)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1897,12 +1857,12 @@ Capacités (+) ou besoins (-) de financement des administrations publiques (en m
 |  | \+ 4,5 |  | - 5,5 |  | - 9,3 |
 |  | - 19,7 |  | \+ 11,8 |  | - 6,7 |
 | Ensemble des administrations publiques | - 165,1 | - 125,9 | - 151,9 | - 169,1 | - 152,5 |
+
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 <!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
-
 <!-- tableau id=p041-t250 pages=41 -->
-Capacités (+) ou besoins (-) de financement des administrations publiques (en % du PIB)
+- **Titre** : Capacités (+) ou besoins (-) de financement des administrations publiques (en % du PIB)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1913,9 +1873,9 @@ Capacités (+) ou besoins (-) de financement des administrations publiques (en %
 |  | \+ 0,2 |  | - 0,2 |  | - 0,3 |
 |  | - 0,8 |  | \+ 0,4 |  | - 0,2 |
 | Ensemble des administrations publiques | - 6,6 | - 4,7 | - 5,4 | - 5,8 | - 5,1 |
-<!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020.
+<!-- /tableau -->
 
 Capacités (+) ou besoins (-) de financement des administrations publiques (en % du PIB)
 
@@ -1954,10 +1914,9 @@ Source : DGCL. Données : Insee, Comptes nationaux - Base 2020.
 
 <!-- p. 42 -->
 <!-- entete-page: 3-5 Les dépenses des administrations publiques par fonction -->
-<!-- pied-page: 40 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p042-t096 pages=42 -->
-Les dépenses(a) des administrations publiques en 2024 (en milliards d’euros)
+- **Titre** : Les dépenses(a) des administrations publiques en 2024 (en milliards d’euros)
 
 |  | Administrations › publiques › centrales | Administrations › publiques › locales | Administrations › de sécurité sociale | Ensemble des administrations publiques(b) |
 | --- | --- | --- | --- | --- |
@@ -1972,16 +1931,16 @@ Les dépenses(a) des administrations publiques en 2024 (en milliards d’euros)
 | Loisirs, culture et culte | 13,8 | 30,0 | – | 43,1 |
 | Enseignement | 106,1 | 46,0 | – | 148,6 |
 | Protection sociale | 143,5 | 59,4 | 519,4 | 693,0 |
-<!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020 (à la différence des autres parties de ce chapitre, les dépenses 2025 par fonction des APU ne seront disponibles qu’en décembre 2026).
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020 (à la différence des autres parties de ce chapitre, les dépenses 2025 par fonction des APU ne seront disponibles qu’en décembre 2026).
+<!-- /tableau -->
 
 (a) Il s’agit des dépenses consolidées : les flux internes aux sous-secteurs et entre sous-secteurs ne sont pas comptés dans les dépenses.
 
 (b) Montants neutralisés des flux entre administrations. Par exemple, la dotation globale de fonctionnement (DGF) versée par l’État aux collectivités locales figure conven­ tionnellement dans les « services généraux des administrations publiques ».
 
 <!-- tableau id=p042-t334 pages=42 -->
-Poids relatif des dépenses par fonction en 2024 (en %)
+- **Titre** : Poids relatif des dépenses par fonction en 2024 (en %)
 
 |  | Administrations › publiques › centrales | Administrations › publiques › locales | Administrations › de sécurité sociale | Ensemble des administrations publiques |
 | --- | --- | --- | --- | --- |
@@ -1996,9 +1955,9 @@ Poids relatif des dépenses par fonction en 2024 (en %)
 | Loisirs, culture et culte | 2,1 | 9,1 | – | 2,6 |
 | Enseignement | 15,8 | 14,0 | – | 8,9 |
 | Protection sociale | 21,4 | 18,0 | 66,7 | 41,5 |
-<!-- /tableau -->
 
-Source : DGCL. Données : Insee, Comptes nationaux - Base 2020 (à la différence des autres parties de ce chapitre, les dépenses 2025 par fonction des APU ne seront disponibles qu’en décembre 2026).
+- **Source** : DGCL. Données : Insee, Comptes nationaux - Base 2020 (à la différence des autres parties de ce chapitre, les dépenses 2025 par fonction des APU ne seront disponibles qu’en décembre 2026).
+<!-- /tableau -->
 
 <!-- p. 43 -->
 
@@ -2033,7 +1992,6 @@ Source : DGCL. Données : Insee, Comptes nationaux - Base 2020 (à la différen
 
 <!-- p. 44 -->
 <!-- entete-page: 4 Les finances des co llectivités locale -->
-<!-- pied-page: 42 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 #### PRÉSENTATION
 
@@ -2051,7 +2009,6 @@ En termes fonctionnels (finalité de la dépense), les dépenses liées à l’a
 
 <!-- p. 45 -->
 <!-- entete-page: Les finances des co llectivités locale 4 -->
-<!-- pied-page: 4 – Les finances des collectivités locales 43 -->
 
 #### POUR EN SAVOIR PLUS
 
@@ -2097,7 +2054,6 @@ Population « municipale », « comptée à part », « totale », e
 
 <!-- p. 46 -->
 <!-- entete-page: 4 Les finances des co llectivités locale -->
-<!-- pied-page: 44 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 - majoration en fonction du nombre de résidences secondaires :
 
@@ -2117,12 +2073,11 @@ la population totale issue du recensement est forfaitairement majorée d’un ha
 
 <!-- p. 47 -->
 <!-- entete-page: et de leurs groupements à fiscalité propre 4-1 Les comptes des collectivités territoriales -->
-<!-- pied-page: 4 – Les finances des collectivités locales 45 -->
 
 Les comptes des collectivités territoriales et de leurs groupements à fiscalité propre(a) - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p047-t102 pages=47 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 (b) | 2024 | 2025/ 2024 (b) | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2176,12 +2131,11 @@ Montants non consolidés entre les différents niveaux de collectivités ; la 
 
 <!-- p. 48 -->
 <!-- entete-page: 4-2 Les comptes des communes -->
-<!-- pied-page: 46 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Les comptes des communes - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p048-t102 pages=48 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 (a) | 2024 | 2025/ 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2243,12 +2197,11 @@ Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montant
 
 <!-- p. 49 -->
 <!-- entete-page: Les comptes des communes 4-2a -->
-<!-- pied-page: 4 – Les finances des collectivités locales 47 -->
 
 Les comptes des communes de moins de 10 000 habitants - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p049-t102 pages=49 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 | 2024 | 2025/ 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2303,12 +2256,11 @@ Variations calculées à champ constant, c’est-à-dire sur les communes ayant 
 
 <!-- p. 50 -->
 <!-- entete-page: 4-2b Les comptes des communes -->
-<!-- pied-page: 48 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Les comptes des communes de 10 000 habitants et plus - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p050-t102 pages=50 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 | 2024 | 2025/ 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2372,12 +2324,11 @@ Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montant
 
 <!-- p. 51 -->
 <!-- entete-page: de communes à fiscalité propre 4-3 Les comptes des groupements -->
-<!-- pied-page: 4 – Les finances des collectivités locales 49 -->
 
 Les comptes des groupements de communes à fiscalité propre(a) - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p051-t102 pages=51 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 | 2024 | 2025/ 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2440,12 +2391,11 @@ Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montant
 
 <!-- p. 52 -->
 <!-- entete-page: 4-4 Les comptes du secteur communal -->
-<!-- pied-page: 50 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Les comptes des communes et de leurs groupements à fiscalité propre(a) - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p052-t102 pages=52 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 | 2024 | 2025/ 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2510,12 +2460,11 @@ Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montant
 
 <!-- p. 53 -->
 <!-- entete-page: Les comptes des départements 4-5 -->
-<!-- pied-page: 4 – Les finances des collectivités locales 51 -->
 
 Les comptes des départements(a) - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p053-t102 pages=53 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 (b) | 2023 | 2024/ 2023 | 2024 | 2025/ 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2581,12 +2530,11 @@ Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montant
 
 <!-- p. 54 -->
 <!-- entete-page: 4-6 Les comptes des régions et des CTU -->
-<!-- pied-page: 52 Source : DGCL - Données DGFIP, comptes de gestion ; budgets principaux. Montants en opérations réelles calculés hors gestion active de la dette. LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Les comptes des régions et des collectivités territoriales uniques (CTU) (a) - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p054-t102 pages=54 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 (b) | 2024 | 2025/ 2024 (b) | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2651,10 +2599,9 @@ Valeurs provisoires
 
 <!-- p. 55 -->
 <!-- entete-page: Les ratios financiers obligatoires du secteur communal 4-7a -->
-<!-- pied-page: 4 – Les finances des collectivités locales 53 -->
 
 <!-- tableau id=p055-t094 pages=55 -->
-Ratios financiers des communes par strate de population en 2025
+- **Titre** : Ratios financiers des communes par strate de population en 2025
 
 |  | Ratio 1 €/h | Ratio 2 €/h | Ratio 2 bis €/h | Ratio 3 €/h | Ratio 4 €/h | Ratio 5 €/h | Ratio 6 €/h | Ratio 7 % | Ratio 9 % | Ratio 10 % | Ratio 11 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2667,12 +2614,12 @@ Ratios financiers des communes par strate de population en 2025
 | + | 1 068 |  | 764 |  | 450 |  | 162 |  | 89,0 |  | 58,5 |
 | + | 900 |  | 600 |  | 429 |  | 166 |  | 88,6 |  | 58,9 |
 |  | 1 368 |  | 990 |  | 411 |  | 206 |  | 93,1 |  | 67,7 |
+
+- **Source** : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
 <!-- /tableau -->
 
-Source : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
-
 <!-- tableau id=p055-t276 pages=55 -->
-Les montants sont calculés hors gestion active de la dette.
+- **Titre** : Les montants sont calculés hors gestion active de la dette.
 
 | Communes en France métropolitaine | Ratio 1 €/h | Ratio 2 €/h | Ratio 2 bis €/h | Ratio 3 €/h | Ratio 4 €/h | Ratio 5 €/h | Ratio 6 €/h | Ratio 7 % | Ratio 9 % | Ratio 10 % | Ratio 11 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2687,9 +2634,9 @@ Les montants sont calculés hors gestion active de la dette.
 |  | 1 385 |  | 1 012 |  | 429 |  | 204 |  | 93,4 |  | 63,6 |
 |  | 1 516 |  | 1 114 |  | 468 |  | 225 |  | 94,1 |  | 78,3 |
 |  | 1 356 |  | 956 |  | 329 |  | 224 |  | 94,0 |  | 74,0 |
-<!-- /tableau -->
 
-Source : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
+- **Source** : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
+<!-- /tableau -->
 
 Les montants sont calculés hors gestion active de la dette.
 
@@ -2753,10 +2700,9 @@ Champ : France métropolitaine.
 
 <!-- p. 56 -->
 <!-- entete-page: 4-7b Les ratios financiers obligatoires du secteur communal -->
-<!-- pied-page: 54 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p056-t094 pages=56 -->
-Ratios financiers des communes en 2025 selon le type de communes et leur population
+- **Titre** : Ratios financiers des communes en 2025 selon le type de communes et leur population
 
 | (France métropolitaine) | Nombre de communes | Ratio 1 €/h DGF | Ratio 2 €/h DGF | Ratio 2 bis €/h DGF | Ratio 3 €/h DGF | Ratio 4 €/h DGF | Ratio 5 €/h DGF | Ratio 6 €/h DGF | Ratio 7 % | Ratio 9 % | Ratio 10 % | Ratio 11 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2797,9 +2743,9 @@ Ratios financiers des communes en 2025 selon le type de communes et leur populat
 |  | 453 |  | 651 |  | 1 397 |  | 763 |  | 60,1 |  | 28,6 |  |
 |  | 312 |  | 786 |  | 1 562 |  | 967 |  | 61,4 |  | 26,1 |  |
 |  | 118 |  | 862 |  | 1 890 |  | 1 759 |  | 53,4 |  | 20,9 |  |
-<!-- /tableau -->
 
-Source : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
+- **Source** : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
+<!-- /tableau -->
 
 Hors gestion active de la dette.
 
@@ -2807,10 +2753,9 @@ Champ : France métropolitaine.
 
 <!-- p. 57 -->
 <!-- entete-page: Les ratios financiers obligatoires du secteur communal 4-7c -->
-<!-- pied-page: 4 – Les finances des collectivités locales 55 -->
 
 <!-- tableau id=p057-t094 pages=57 -->
-Ratios financiers des groupements de communes à fiscalité propre en 2025 (a)
+- **Titre** : Ratios financiers des groupements de communes à fiscalité propre en 2025 (a)
 
 |  | Ratio 1 €/h | Ratio 2 €/h | Ratio 2 bis €/h | Ratio 3 €/h | Ratio 4 €/h | Ratio 5 €/h | Ratio 6 €/h | Ratio 7 % | Ratio 9 % | Ratio 10 % | Ratio 11 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2822,14 +2767,14 @@ Ratios financiers des groupements de communes à fiscalité propre en 2025 (a)
 | + | 476 |  | 37 |  | 135 |  | 84 |  | 89,4 |  | 69,3 |
 | + | 403 |  | 59 |  | 116 |  | 52 |  | 86,3 |  | 41,5 |
 |  | 400 |  | 144 |  | 103 |  | 48 |  | 88,7 |  | 31,8 |
-<!-- /tableau -->
 
-Source : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
+- **Source** : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
+<!-- /tableau -->
 
 Hors gestion active de la dette.
 
 <!-- tableau id=p057-t300 pages=57 -->
-(a) Hors métropole de Lyon, mais y compris métropole du grand Paris (MGP) et établissements publics territoriaux (EPT) de la MGP.
+- **Titre** : (a) Hors métropole de Lyon, mais y compris métropole du grand Paris (MGP) et établissements publics territoriaux (EPT) de la MGP.
 
 | Groupements de communes à fiscalité propre(a) (France) | Ratio 1 €/h | Ratio 2 €/h | Ratio 2 bis €/h | Ratio 3 €/h | Ratio 4 €/h | Ratio 5 €/h | Ratio 6 €/h | Ratio 7 % | Ratio 9 % | Ratio 10 % | Ratio 11 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2839,9 +2784,9 @@ Hors gestion active de la dette.
 |  | 450 |  | 53 |  | 125 |  | 72 |  | 87,9 |  | 52,1 |
 |  | 511 |  | 54 |  | 161 |  | 90 |  | 89,1 |  | 82,0 |
 |  | 466 |  | -24 |  | 221 |  | 135 |  | 90,0 |  | 128,3 |
-<!-- /tableau -->
 
-Source : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
+- **Source** : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
+<!-- /tableau -->
 
 Hors gestion active de la dette.
 
@@ -2902,10 +2847,9 @@ Hors gestion active de la dette.
 
 <!-- p. 58 -->
 <!-- entete-page: 4-8 Les ratios financiers obligatoires des départements et des régions -->
-<!-- pied-page: 56 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p058-t094 pages=58 -->
-Ratios financiers des conseils départementaux par strate de population en 2025
+- **Titre** : Ratios financiers des conseils départementaux par strate de population en 2025
 
 |  | Ratio 1 €/h | Ratio 2 €/h | Ratio 2 bis €/h | Ratio 3 €/h | Ratio 4 €/h | Ratio 5 €/h | Ratio 6 €/h | Ratio 7 % | Ratio 9 % | Ratio 10 % | Ratio 11 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2917,16 +2861,15 @@ Ratios financiers des conseils départementaux par strate de population en 2025
 | + | 1 110 |  | 54 |  | 128 |  | 157 |  | 94,8 |  | 42,4 |
 | + | 963 |  | 40 |  | 104 |  | 119 |  | 94,1 |  | 39,7 |
 |  | 1 009 |  | 65 |  | 103 |  | 94 |  | 97,3 |  | 56,0 |
+
+- **Source** : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
+- **Champ** : France y compris Mayotte et Collectivité européenne d’Alsace. Hors métropole de Lyon et Ville de Paris (comptées avec le secteur communal).
 <!-- /tableau -->
-
-Source : DGCL - Donnée DGFIP, comptes de gestion, budgets principaux - opérations réelles ; Insee (population totale en 2025 - année de référence 2022).
-
-Champ : France y compris Mayotte et Collectivité européenne d’Alsace. Hors métropole de Lyon et Ville de Paris (comptées avec le secteur communal).
 
 Hors gestion active de la dette.
 
 <!-- tableau id=p058-t284 pages=58 -->
-Ratios financiers des conseils régionaux et des collectivités territoriales uniques (CTU) en 2025
+- **Titre** : Ratios financiers des conseils régionaux et des collectivités territoriales uniques (CTU) en 2025
 
 |  | Ratio 1 €/h | Ratio 2 €/h | Ratio 2 bis €/h | Ratio 3 €/h | Ratio 4 €/h | Ratio 5 €/h | Ratio 6 €/h | Ratio 7 % | Ratio 9 % | Ratio 10 % | Ratio 11 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2965,12 +2908,11 @@ Hors gestion active de la dette.
 
 <!-- p. 59 -->
 <!-- entete-page: Les comptes des syndicats 4-9 -->
-<!-- pied-page: 4 – Les finances des collectivités locales 57 -->
 
 Les comptes des syndicats (a) - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p059-t102 pages=59 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 | 2024 | 2025/ 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3024,12 +2966,11 @@ Valeurs provisoires
 
 <!-- p. 60 -->
 <!-- entete-page: 4-10 Les comptes des collectivités locales y compris les syndicats -->
-<!-- pied-page: 58 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Les comptes des collectivités locales y compris syndicats (a) - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p060-t102 pages=60 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets principaux | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 (b) | 2024 | 2025/ 2024 (b) | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3083,12 +3024,11 @@ Valeurs provisoires
 
 <!-- p. 61 -->
 <!-- entete-page: Les budgets annexes 4-11 -->
-<!-- pied-page: 4 – Les finances des collectivités locales 59 -->
 
 Ensemble des collectivités locales (y compris syndicats) (a) - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p061-t102 pages=61 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Budgets annexes | 2022 | 2023 / 2022 | 2023 | 2024 / 2023 | 2024 | 2025 / 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3144,12 +3084,11 @@ Source : DGCL. Données DGFiP, comptes de gestion ; budgets annexes, y compris l
 
 <!-- p. 62 -->
 <!-- entete-page: 4-12a Les comptes consolidés des collectivités locales et leur décomposition -->
-<!-- pied-page: 60 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Consolidation de l’ensemble des collectivités (y compris syndicats) (a) - Opérations réelles (en milliards d’euros)
 
 <!-- tableau id=p062-t102 pages=62 -->
-Valeurs provisoires
+- **Titre** : Valeurs provisoires
 
 | Comptes et niveaux consolidés | 2022 | 2023/ 2022 | 2023 | 2024/ 2023 | 2024 | 2025/ 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3203,10 +3142,9 @@ Source : DGCL. Données DGFiP, comptes de gestion ; budgets principaux et annexe
 
 <!-- p. 63 -->
 <!-- entete-page: Les comptes consolidés des collectivités locales et leur décomposition par région 4-12b -->
-<!-- pied-page: 4 – Les finances des collectivités locales 61 -->
 
 <!-- tableau id=p063-t094 pages=63 -->
-Consolidation de l’ensemble des collectivités (y compris syndicats) (a) par région
+- **Titre** : Consolidation de l’ensemble des collectivités (y compris syndicats) (a) par région
 
 | 2025 | Dépenses de fonctionnement › Montants en € / habitant | Recettes de fonctionneent › Montants en € / habitant | Épargne brute › Montants en € / habitant | Dépenses d’investissement (hors remboursement de dette) › Montants en € / habitant | Recettes d’investissement (hors emprunts) › Montants en € / habitant | Dette au 31/12 › Montants en € / habitant | Besoin (+) ou capacité (-) de financement (en € / hab. DGF) › Soldes et ratios comptables | Taux d’épargne brute (EB / RF) › Soldes et ratios comptables | Délai de désendettement (Dette / EB) › Soldes et ratios comptables |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3261,10 +3199,9 @@ Source : DGCL. Données DGFiP, comptes de gestion ; budgets principaux et annexe
 
 <!-- p. 64 -->
 <!-- entete-page: 4-13a Ventilation fonctionnelle des dépenses des communes -->
-<!-- pied-page: 62 Source : DGCL. Données DGFIP, comptes de gestion ; budgets principaux - opérations réelles. LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p064-t094 pages=64 -->
-Communes de 3 500 habitants ou plus (en millions d’euros)
+- **Titre** : Communes de 3 500 habitants ou plus (en millions d’euros)
 
 | 2025 | Fonction­ nement (hors charges fi.) | Investis­ sement (hors remb.) | Total | en € / habitant (a) | Part dans le budget | Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3338,10 +3275,9 @@ La Ville de Paris est considérée comme une commune.
 
 <!-- p. 65 -->
 <!-- entete-page: Ventilation fonctionnelle des dépenses des groupements de communes à FP 4-13b -->
-<!-- pied-page: Source : DGCL. Données DGFIP, comptes de gestion ; budgets principaux - opérations réelles. 4 – Les finances des collectivités locales 63 -->
 
 <!-- tableau id=p065-t094 pages=65 -->
-GFP ayant au moins une commune de 3 500 habitants ou plus (en millions d’euros)
+- **Titre** : GFP ayant au moins une commune de 3 500 habitants ou plus (en millions d’euros)
 
 | 2025 | Fonction­ nement (hors charges fi.) | Investis­ sement (hors remb.) | Total | en € / habitant (a) | Part dans le budget | Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3416,10 +3352,9 @@ Champ : GFP ayant au moins une commune de 3 500 habitants ou plus. La métropole
 
 <!-- p. 66 -->
 <!-- entete-page: 4-13c Ventilation fonctionnelle des dépenses des départements -->
-<!-- pied-page: 64 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p066-t094 pages=66 -->
-Départements (en millions d’euros)
+- **Titre** : Départements (en millions d’euros)
 
 | 2025 | Fonction­ nement (hors charges fi.) | Investis­ sement (hors remb.) | Total | en € / habitant (a) | Part dans le budget | Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3494,10 +3429,9 @@ Source : DGCL. Données DGFIP, comptes de gestion ; budgets principaux.
 
 <!-- p. 67 -->
 <!-- entete-page: Ventilation fonctionnelle des dépenses des régions et des CTU 4-13d -->
-<!-- pied-page: 4 – Les finances des collectivités locales 65 -->
 
 <!-- tableau id=p067-t094 pages=67 -->
-Régions et CTU (en millions d’euros)
+- **Titre** : Régions et CTU (en millions d’euros)
 
 | 2025 | Fonction­ nement (hors charges fi.) | Investis­ sement (hors remb.) | Total | en € / habitant (a) | Part dans le budget | Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3566,10 +3500,9 @@ Source : DGCL. Données DGFIP, comptes de gestion ; budgets principaux.
 
 <!-- p. 68 -->
 <!-- entete-page: 4-13e Ventilation fonctionnelle des dépenses des CT et de leurs groupements à FP -->
-<!-- pied-page: 66 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p068-t094 pages=68 -->
-Collectivités territoriales et leurs groupements à fiscalité propre (en millions d’euros)
+- **Titre** : Collectivités territoriales et leurs groupements à fiscalité propre (en millions d’euros)
 
 | 2025 | Fonction­ nement (hors charges fi.) | Investis­ sement (hors remb.) | Total | Part dans le budget | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -3617,16 +3550,16 @@ Collectivités territoriales et leurs groupements à fiscalité propre (en milli
 | TOTAL | 184 957 | 59 163 | 244 120 | 100,0 % | \+ 0,5 % |
 | Charges financières (fonctionnement) | 4 023 | 0 | 1 853 |  | - 53,8 % |
 | Communes et GFP hors champ | 18 667 | 9 315 | 27 982 |  | \+ 57,5 % |
-<!-- /tableau -->
 
-Source : DGCL. Données DGFIP, comptes de gestion ; budgets principaux.
+- **Source** : DGCL. Données DGFIP, comptes de gestion ; budgets principaux.
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: Ventilation fonctionnelle des dépenses des budgets annexes et des syndicats 4-13f -->
-<!-- pied-page: 4 – Les finances des collectivités locales 67 -->
 
-<!-- tableau id=p069-t094 pages=69 unite="(en millions d’euros)" -->
-Budgets annexes (a)
+<!-- tableau id=p069-t094 pages=69 -->
+- **Titre** : Budgets annexes (a)
+- **Unité** : (en millions d’euros)
 
 | 2025 | Fonction­ nement (hors charges fi.) | Investis­ sement (hors remb.) | Total | Part dans le budget | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -3652,8 +3585,9 @@ Budgets annexes (a)
 
 Source : DGCL. Données DGFiP ; comptes de gestion.
 
-<!-- tableau id=p069-t359 pages=69 unite="(en millions d’euros)" -->
-Syndicats (a)
+<!-- tableau id=p069-t359 pages=69 -->
+- **Titre** : Syndicats (a)
+- **Unité** : (en millions d’euros)
 
 | 2025 | Fonction­ nement (hors charges fi.) | Investis­ sement (hors remb.) | Total | Part dans le budget | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -3701,7 +3635,6 @@ Source : DGCL. Données DGFiP ; comptes de gestion.
 
 <!-- p. 72 -->
 <!-- entete-page: 5 La fiscalité local -->
-<!-- pied-page: 70 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 #### PRÉSENTATION
 
@@ -3725,7 +3658,6 @@ Aux impôts directs s’ajoutent d’autres taxes locales, dont les plus importa
 
 <!-- p. 73 -->
 <!-- entete-page: La fiscalité local 5 -->
-<!-- pied-page: 5 – La fiscalité locale 71 -->
 
 #### DÉFINITIONS
 
@@ -3765,7 +3697,6 @@ Autres taxes locales
 
 <!-- p. 74 -->
 <!-- entete-page: 5 La fiscalité local -->
-<!-- pied-page: 72 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Autres impôts et taxes
 
@@ -3797,7 +3728,6 @@ Taux d’imposition
 
 <!-- p. 75 -->
 <!-- entete-page: Vue d’ensemble de la fiscalité locale 5-1 -->
-<!-- pied-page: 5 – La fiscalité locale 73 -->
 
 Impôts et taxes perçus par les collectivités locales (en millions d’euros)
 
@@ -3816,7 +3746,7 @@ et CTU
 2025
 
 <!-- tableau id=p075-t116 pages=75 -->
-2025/2024
+- **Titre** : 2025/2024
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3837,10 +3767,10 @@ Source : DGCL. Données DGFiP, REI pour les impôts locaux et comptes de gestion
 
 <!-- p. 76 -->
 <!-- entete-page: 5-2 Les recettes de la fiscalité locale -->
-<!-- pied-page: 74 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
-<!-- tableau id=p076-t094 pages=76 unite="(en millions d’euros)" -->
-Les recettes de la fiscalité locale(a)
+<!-- tableau id=p076-t094 pages=76 -->
+- **Titre** : Les recettes de la fiscalité locale(a)
+- **Unité** : (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3898,10 +3828,10 @@ Les recettes de la fiscalité locale(a)
 
 <!-- p. 77 -->
 <!-- entete-page: Bases nettes et taux moyens d’imposition 5-3 -->
-<!-- pied-page: 5 – La fiscalité locale 75 -->
 
-<!-- tableau id=p077-t094 pages=77 unite="(en millions d’euros)" -->
-Les bases nettes(a)
+<!-- tableau id=p077-t094 pages=77 -->
+- **Titre** : Les bases nettes(a)
+- **Unité** : (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3942,10 +3872,10 @@ Les bases nettes(a)
 
 <!-- p. 78 -->
 <!-- entete-page: 5-3 Bases nettes et taux moyens d’imposition -->
-<!-- pied-page: 76 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
-<!-- tableau id=p078-t094 pages=78 unite="(en %)" -->
-Les taux moyens d’imposition (a)
+<!-- tableau id=p078-t094 pages=78 -->
+- **Titre** : Les taux moyens d’imposition (a)
+- **Unité** : (en %)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3982,7 +3912,7 @@ Les taux moyens d’imposition (a)
 Pour chaque type de collectivité, les taux moyens des taxes dites « ménages » sont calculés en divisant la somme des produits réellement perçus par la somme de leurs bases. Les produits réellement perçus intègrent les « gains et pertes », les lissages depuis 2017, et les produits des taxes additionnelles ou des majorations. Pour le secteur communal et l’ensemble des collectivités, les taux moyens sont calculés en rapportant l’ensemble des produits aux bases communales. Pour la CFE, la base du secteur communal est la somme des bases communales et intercommunales en FPU, en ZAE et en ZDE. (a) La métropole de Lyon et les EPT de la métropole du grand Paris (MGP) sont, par convention statistique, intégralement assimilés aux GFP. (b) Y compris majoration des résidences secondaires. À partir de 2021, taux moyen de la TH sur les résidences secondaires ; tous types de locaux pour les autres années. (c) À partir de 2021, la part départementale de la TFPB est incluse dans le produit communal pour le calcul du taux moyen. (d) Y compris la taxe additionnelle au foncier non bâti. (e) Y compris la part incitative. Source : DGCL. Données DGFIP, REI.
 
 <!-- tableau id=p078-t493 pages=78 -->
-Tableau annexe : bases (en euros)
+- **Titre** : Tableau annexe : bases (en euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3993,7 +3923,7 @@ Tableau annexe : bases (en euros)
 <!-- /tableau -->
 
 <!-- tableau id=p078-t569 pages=78 -->
-Tableau annexe : taux moyens (en %)
+- **Titre** : Tableau annexe : taux moyens (en %)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4003,16 +3933,15 @@ Tableau annexe : taux moyens (en %)
 | + | 24,67 |  | 24,19 |  | 26,04 |  | 27,12 |
 | Taxe sur le FnB, Communes hors taxe additionnelle Secteur communal | 42,11 | 42,14 49,75 | 42,26 | 42,34 50,41 | 42,76 | 42,89 56,05 | 42,99 |
 | + | 49,69 |  | 50,11 |  | 55,76 |  | 56,75 |
-<!-- /tableau -->
 
-Source : DGCL. Données DGFIP, REI.
+- **Source** : DGCL. Données DGFIP, REI.
+<!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: des taxes en 2025 : effet base et effet taux Décomposition de l’évolution des produits 5-4 -->
-<!-- pied-page: 5 – La fiscalité locale 77 -->
 
 <!-- tableau id=p079-t094 pages=79 -->
-Décomposition de l’évolution des produits des taxes en 2025 : effet base et effet taux (en %)
+- **Titre** : Décomposition de l’évolution des produits des taxes en 2025 : effet base et effet taux (en %)
 
 | Collectivités selon le type de fiscalité (y compris les syndicats à contributions fiscalisées) | Évolution du produit | Effet base* | Effet taux* |
 | --- | --- | --- | --- |
@@ -4058,15 +3987,14 @@ Décomposition de l’évolution des produits des taxes en 2025 : effet base et 
 |  | \+ 4,3 | \+ 4,3 | \+ 0,0 |
 | Taxe d’enlèvement des ordures ménagères Secteur communal (TEOM)(c) | \+ 3,2 | \+ 2,7 | \+ 0,5 |
 
-* Lorsqu’un groupement instaure une taxe qui n’existait pas l’année précédente, cette instauration est intégralement comptée dans l’effet taux. On considère que la base préexistait, mais qu’elle était affectée d’un taux nul. Cela explique les écarts entre l’évolution des bases dans le tableau 5.3 et l’effet base ici. À noter que l’effet base et l’effet taux sont des facteurs multiplicatifs et non additif. Ainsi pour la THLV des EPCI, on a 1,396 × 1,209 = 1,6877 et non pas 39,6 % + 20,9 % = évolution du produit. FA : fiscalité additionnelle ; FPU : fiscalité professionnelle unique. (a) Y compris majoration sur les résidences secondaires. (b) Y compris taxe additionnelle. (c) Y compris la part incitative. Source : DGCL. Données DGFIP, REI.
+- **Note** : * Lorsqu’un groupement instaure une taxe qui n’existait pas l’année précédente, cette instauration est intégralement comptée dans l’effet taux. On considère que la base préexistait, mais qu’elle était affectée d’un taux nul. Cela explique les écarts entre l’évolution des bases dans le tableau 5.3 et l’effet base ici. À noter que l’effet base et l’effet taux sont des facteurs multiplicatifs et non additif. Ainsi pour la THLV des EPCI, on a 1,396 × 1,209 = 1,6877 et non pas 39,6 % + 20,9 % = évolution du produit. FA : fiscalité additionnelle ; FPU : fiscalité professionnelle unique. (a) Y compris majoration sur les résidences secondaires. (b) Y compris taxe additionnelle. (c) Y compris la part incitative. Source : DGCL. Données DGFIP, REI.
 <!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 5-5 Les contributions de l’État à la fiscalité directe locale -->
-<!-- pied-page: 78 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p080-t094 pages=80 -->
-Compensations et dégrèvements législatifs au titre de la fiscalité directe locale (en millions d’euros)
+- **Titre** : Compensations et dégrèvements législatifs au titre de la fiscalité directe locale (en millions d’euros)
 
 | Compensations (1) Taxe d’habitation Taxe sur le foncier bâti Taxe sur le foncier non bâti Impôts économiques Total | 2019 | 2020 › 1 964 142 117 240 2 463 | 2021 | 2022 › 19 2 208 117 1 995 4 338 | 2023 | 2024 › 50 2 503 114 2 196 4 863 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4092,7 +4020,7 @@ n. d. : non disponible.
 Source : DGCL. Données DGFIP.
 
 <!-- tableau id=p080-t355 pages=80 -->
-Recettes (produits perçus et compensations) au titre de la fiscalité directe locale (en millions d’euros)
+- **Titre** : Recettes (produits perçus et compensations) au titre de la fiscalité directe locale (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4103,12 +4031,12 @@ Recettes (produits perçus et compensations) au titre de la fiscalité directe l
 | TEOM TASA et GEMAPI | 7 012 | 7 137 284 | 7 432 | 7 918 457 | 8 990 | 8 990 623 | 9 226 |
 | + | 270 |  | 352 |  | 623 |  | 665 |
 | Total fiscalité directe locale | 98 022 | 100 303 | 69 017 | 71 970 | 72 274 | 72 592 | 73 789 |
+
+- **Source** : DGCL. Données DGFIP.
 <!-- /tableau -->
 
-Source : DGCL. Données DGFIP.
-
 <!-- tableau id=p080-t512 pages=80 -->
-Part des recettes (a) prises en charge par l’État au titre de la fiscalité directe locale (en %)
+- **Titre** : Part des recettes (a) prises en charge par l’État au titre de la fiscalité directe locale (en %)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4125,7 +4053,6 @@ Source : DGCL. Données DGFIP.
 
 <!-- p. 81 -->
 <!-- entete-page: Redevances et recettes tarifaires 5-6 -->
-<!-- pied-page: 5 – La fiscalité locale 79 -->
 
 Principales redevances et recettes tarifaires en 2025 (en millions d’euros)
 
@@ -4146,7 +4073,7 @@ et CTU
 2025/2024
 
 <!-- tableau id=p081-t126 pages=81 -->
-Ventes de produits finis
+- **Titre** : Ventes de produits finis
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4207,7 +4134,6 @@ Présentations - Définitions 82
 
 <!-- p. 84 -->
 <!-- entete-page: 6 Les concours financiers de l’Éta -->
-<!-- pied-page: 82 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 #### PRÉSENTATION
 
@@ -4229,7 +4155,6 @@ Consulter l’espace dédié aux dotations sur le site www.collectivites-locales
 
 <!-- p. 85 -->
 <!-- entete-page: Les concours financiers de l’Éta 6 -->
-<!-- pied-page: 6 – Les concours financiers de l’État 83 -->
 
 #### DÉFINITIONS
 
@@ -4271,10 +4196,9 @@ Les transferts de compétences opérés depuis 1984 ont donné lieu à un transf
 
 <!-- p. 86 -->
 <!-- entete-page: 6-1 Transferts financiers de l’État aux collectivités locales -->
-<!-- pied-page: 84 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p086-t094 pages=86 -->
-Les transferts financiers de l’État aux collectivités locales (autorisations d’engagement en millions d’euros)
+- **Titre** : Les transferts financiers de l’État aux collectivités locales (autorisations d’engagement en millions d’euros)
 
 |  | LFI 2022 | LFI 2023 | LFI 2024 | LFI 2025 | LFI 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -4314,18 +4238,17 @@ Les transferts financiers de l’État aux collectivités locales (autorisations
 | Ressources des régions au titre de la réforme de la formation professionnelle Ressources des régions au titre de l’apprentissage | 702 | 632 157 | 1 114 | 1 114 157 | 1 192 |
 | + | 157 |  | 157 |  | 157 |
 | V - TICPE-DRONISEP | 8 | 8 | 8 | 8 | 8 |
-<!-- /tableau -->
 
-Source : Direction du budget ; loi de finances initiales pour 1 a) et 1 b) et projets de loi de finances pour le reste.
+- **Source** : Direction du budget ; loi de finances initiales pour 1 a) et 1 b) et projets de loi de finances pour le reste.
+<!-- /tableau -->
 
 Pour le détail des parties III et IV, voir la version en ligne
 
 <!-- p. 87 -->
 <!-- entete-page: aux collectivités locales exécutés Transferts financiers de l’État 6-2 -->
-<!-- pied-page: 6 – Les concours financiers de l’État 85 -->
 
 <!-- tableau id=p087-t094 pages=87 -->
-Les transferts financiers exécutés (autorisations d’engagement en millions d’euros)
+- **Titre** : Les transferts financiers exécutés (autorisations d’engagement en millions d’euros)
 
 |  | Exécution 2022 | Exécution 2023 | Exécution 2024 | Taux d’exé­ cution 2022 | Taux d’exé­ cution 2023 | Taux d’exé­ cution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4364,18 +4287,17 @@ Les transferts financiers exécutés (autorisations d’engagement en millions d
 | IV - Financement de la formation professionnelle et de l’apprentissage | 876 | 785 | 1 271 | 99,2 % | 98,5 % | 100,0 % |
 | Ressources des régions au titre de la réforme de la formation professionnelle Ressources des régions au titre de l’apprentissage | 700 | 628 157 | 1 114 | 99,7 % 100,0 % | 99,4 % | 100,0 % 100,0 % |
 | + | 157 |  | 157 |  | 100,0 % |  |
-<!-- /tableau -->
 
-Source : Direction du budget ; projets de loi de finances.
+- **Source** : Direction du budget ; projets de loi de finances.
+<!-- /tableau -->
 
 Pour le détail des parties III et IV, voir la version en ligne
 
 <!-- p. 88 -->
 <!-- entete-page: 6-3 Les dotations, subventions de fonctionnement, compensation d’exonérations et dégrèvements -->
-<!-- pied-page: 86 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p088-t094 pages=88 -->
-Dotations et subventions de fonctionnement (autorisations d’engagement en millions d’euros, votés en loi de finances initiale)
+- **Titre** : Dotations et subventions de fonctionnement (autorisations d’engagement en millions d’euros, votés en loi de finances initiale)
 
 |  | LFI 2022 | LFI 2023 | LFI 2024 | LFI 2025 | LFI 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -4397,7 +4319,7 @@ Dotations et subventions de fonctionnement (autorisations d’engagement en mill
 Source : Direction du budget ; projets de loi de finances.
 
 <!-- tableau id=p088-t314 pages=88 -->
-Compensations d’exonérations et de dégrèvements législatifs (autorisations d’engagement en millions d’euros, votés en loi de finances initiale)
+- **Titre** : Compensations d’exonérations et de dégrèvements législatifs (autorisations d’engagement en millions d’euros, votés en loi de finances initiale)
 
 |  | LFI 2022 | LFI 2023 | LFI 2024 | LFI 2025 | LFI 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -4415,16 +4337,15 @@ Compensations d’exonérations et de dégrèvements législatifs (autorisations
 |  | - |  | 0 |  | 0 |
 |  | - |  | 0 |  | 0 |
 | Total | 8 108 | 8 324 | 8 486 | 8 320 | 7 597 |
-<!-- /tableau -->
 
-Source : Direction du budget ; projets de loi de finances.
+- **Source** : Direction du budget ; projets de loi de finances.
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: compensation d’exonérations et dégrèvements Les dotations, subventions de fonctionnement, 6-3 -->
-<!-- pied-page: 6 – Les concours financiers de l’État 87 -->
 
 <!-- tableau id=p089-t085 pages=89 -->
-Répartition de la DGF
+- **Titre** : Répartition de la DGF
 
 |  | DGF 2025 (en millions d’euros) | DGF 2026 (en millions d’euros) Évolution 2026/2025 | en valeur | en % |
 | --- | --- | --- | --- | --- |
@@ -4444,9 +4365,9 @@ Répartition de la DGF
 | + | 2 643 |  | - 2 |  |
 | + | 596 |  | \+ 3 |  |
 | + | 967 |  | \+ 7 |  |
-<!-- /tableau -->
 
-Source : Direction du budget ; projets de loi de finances.
+- **Source** : Direction du budget ; projets de loi de finances.
+<!-- /tableau -->
 
 <!-- p. 91 -->
 
@@ -4462,7 +4383,6 @@ Présentation - Définitions 90
 
 <!-- p. 92 -->
 <!-- entete-page: 7 Les élus locaux -->
-<!-- pied-page: 90 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 #### PRÉSENTATION
 
@@ -4486,7 +4406,6 @@ La décomposition par région des statistiques est disponible en ligne sur le si
 
 <!-- p. 93 -->
 <!-- entete-page: Les élus locaux 7 -->
-<!-- pied-page: 7 – Les élus locaux 91 -->
 
 #### DÉFINITIONS
 
@@ -4502,7 +4421,6 @@ Les données sont recueillies et produites au ministère de l’Intérieur par l
 
 <!-- p. 94 -->
 <!-- entete-page: 7-1 Structure par âge et par catégories socioprofessionnelle des élus locaux -->
-<!-- pied-page: 92 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Nombre d’élus locaux en 2026 et répartition par âge(a)
 
@@ -4515,7 +4433,7 @@ Mandats Effectifs pourvus
 40 ans de 40 à 59 ans
 
 <!-- tableau id=p094-t124 pages=94 -->
-60 ans et plus Ensemble
+- **Titre** : 60 ans et plus Ensemble
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4575,20 +4493,18 @@ taires
 ou plus
 
 <!-- tableau id=p094-t459 pages=94 -->
-Agriculteurs exploitants 6,6 3,5 3,7 5,2 6,8 10,5 0,6
+- **Titre** : Agriculteurs exploitants 6,6 3,5 3,7 5,2 6,8 10,5 0,6
 
 | Artisans, commerçants et chefs d’entreprises Cadres et professions intellectuelles supérieures Professions intermédiaires Employés Ouvriers Retraités Autres sans activité professionnelle | 7,2 23,7 17,5 13,0 5,4 23,4 3,2 | 9,6 48,6 10,2 5,3 0,6 14,8 7,5 | 6,1 37,0 12,2 4,9 0,5 28,1 7,5 | 7,7 31,0 14,0 8,1 1,9 28,7 3,4 | 7,2 22,7 17,9 13,6 5,8 22,4 3,6 | 7,3 23,1 11,3 6,3 2,6 36,3 2,7 | 3,5 10,6 13,7 14,2 10,9 } 46,1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+
+- **Source** : DGCL. Données : ministère de l’Intérieur, bureau des élections et des études politiques (répertoire national des élus, juin 2026) ; Insee, enquête Emploi 2020.
+- **Champ** : France métropolitaine + DOM.
 <!-- /tableau -->
-
-Source : DGCL. Données : ministère de l’Intérieur, bureau des élections et des études politiques (répertoire national des élus, juin 2026) ; Insee, enquête Emploi 2020.
-
-Champ : France métropolitaine + DOM.
 
 <!-- p. 95 -->
 <!-- entete-page: Part des femmes parmi les élus locaux 7-2 -->
-<!-- pied-page: 7 – Les élus locaux 93 -->
 
 Part des femmes parmi les élus locaux en 2026, selon l’âge(a)
 
@@ -4611,7 +4527,7 @@ De 55 à 59 ans
 De 60 à 64 ans
 
 <!-- tableau id=p095-t133 pages=95 -->
-65 ans ou plus
+- **Titre** : 65 ans ou plus
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4660,7 +4576,7 @@ De 55 à 59 ans
 De 60 à 64 ans
 
 <!-- tableau id=p095-t467 pages=95 -->
-Maires 22,8 21,8 28,9 26,8 26,3 23,0 19,9
+- **Titre** : Maires 22,8 21,8 28,9 26,8 26,3 23,0 19,9
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4709,7 +4625,6 @@ Champ : France métropolitaine + DOM.
 
 <!-- p. 98 -->
 <!-- entete-page: 8 La fonction publique territoriale -->
-<!-- pied-page: 96 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 #### PRÉSENTATION
 
@@ -4735,7 +4650,6 @@ Les dernières élections professionnelles dans la fonction publique ont eu lieu
 
 <!-- p. 99 -->
 <!-- entete-page: La fonction publique territoriale 8 -->
-<!-- pied-page: 8 – La fonction publique territoriale 97 -->
 
 #### POUR EN SAVOIR PLUS
 
@@ -4773,7 +4687,6 @@ L’Insee a ainsi changé la notion d’emploi principal dans ses publica­ tion
 
 <!-- p. 100 -->
 <!-- entete-page: 8 La fonction publique territoriale -->
-<!-- pied-page: 98 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 - La métropole de Lyon Elle a été créée au 1er janvier 2015. Elle reprend les compétences de la communauté urbaine (CU) de Lyon et exerce de plus sur son territoire les compétences d’un conseil départemental. Bien que son statut soit unique, ses effectifs ont été comptabilisés avec ceux des EPCI à fiscalité propre.
 
@@ -4797,10 +4710,9 @@ La loi dispose que chaque cadre d’emplois est régi par un statut particulier,
 
 <!-- p. 101 -->
 <!-- entete-page: dans les collectivités locales Les effectifs totaux 8-1 -->
-<!-- pied-page: 8 – La fonction publique territoriale 99 -->
 
 <!-- tableau id=p101-t094 pages=101 -->
-Effectifs et volumes de travail par type d’emploi (en milliers)
+- **Titre** : Effectifs et volumes de travail par type d’emploi (en milliers)
 
 |  | Emplois au 31 décembre › 2022 | Emplois au 31 décembre › 2023 (chaînage 2023) | Emplois au 31 décembre › 2023 (chaînage 2024) | Emplois au 31 décembre › Évolution 2024 2022-2023 |  | Emplois au 31 décembre › Évolution 2023-2024 | Volume de travail en équivalent temps plein (EQTP) › 2022 | Volume de travail en équivalent temps plein (EQTP) › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein (EQTP) › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein (EQTP) › Évolution 2024 2022-2023 |  | Volume de travail en équivalent temps plein (EQTP) › Évolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4821,7 +4733,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL .
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 
 <!-- tableau id=p101-t277 pages=101 -->
-Part des femmes des effectifs et volumes de travail par type d’emploi (en %)
+- **Titre** : Part des femmes des effectifs et volumes de travail par type d’emploi (en %)
 
 |  | Emplois au 31 décembre › 2022 | Emplois au 31 décembre › 2023 (chaînage 2023) | Emplois au 31 décembre › 2023 (chaînage 2024) | Emplois au 31 décembre › 2024 | Volume de travail en équivalent temps plein (EQTP) › 2022 | Volume de travail en équivalent temps plein (EQTP) › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein (EQTP) › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein (EQTP) › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4843,10 +4755,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 102 -->
 <!-- entete-page: 8-2a Les effectifs par statut et catégorie hiérarchique -->
-<!-- pied-page: 100 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p102-t094 pages=102 -->
-Effectifs et volumes de travail par statut et catégorie hiérarchique (en milliers)
+- **Titre** : Effectifs et volumes de travail par statut et catégorie hiérarchique (en milliers)
 
 |  | Effectifs au 31 décembre › 2022 | Effectifs au 31 décembre › 2023 (chaînage 2023) | Effectifs au 31 décembre › 2023 (chaînage 2024) | Effectifs au 31 décembre › 2024 | Effectifs au 31 décembre › Évolution 2022-2023 | Effectifs au 31 décembre › Évolution 2023-2024 | Volume de travail en équivalent temps plein › 2022 | Volume de travail en équivalent temps plein › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein › 2024 | Volume de travail en équivalent temps plein › Évolution 2022-2023 | Volume de travail en équivalent temps plein › Évolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4875,7 +4786,7 @@ Effectifs et volumes de travail par statut et catégorie hiérarchique (en milli
 (a) Collaborateurs de cabinet, ouvriers d’État, agents en parcours d’accès aux carrières territoriales (PACT), médecins hospitaliers. Source : Siasp, Insee. Traitement DGCL-DESL . Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 
 <!-- tableau id=p102-t389 pages=102 -->
-Part des femmes des effectifs et volumes de travail par statut et catégorie hiérarchique (en %)
+- **Titre** : Part des femmes des effectifs et volumes de travail par statut et catégorie hiérarchique (en %)
 
 |  | Effectifs au 31 décembre › 2022 | Effectifs au 31 décembre › 2023 (chaînage 2023) | Effectifs au 31 décembre › 2023 (chaînage 2024) | Effectifs au 31 décembre › 2024 | Volume de travail en équivalent temps plein › 2022 | Volume de travail en équivalent temps plein › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4905,10 +4816,9 @@ Part des femmes des effectifs et volumes de travail par statut et catégorie hi�
 
 <!-- p. 103 -->
 <!-- entete-page: et catégorie hiérarchique Les effectifs par statut 8-2b -->
-<!-- pied-page: 8 – La fonction publique territoriale 101 -->
 
 <!-- tableau id=p103-t104 pages=103 -->
-Effectifs des emplois permanents(a) par statut et catégorie hiérarchique selon la durée et le sexe, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs des emplois permanents(a) par statut et catégorie hiérarchique selon la durée et le sexe, au 31 décembre 2024 (en milliers)
 
 |  | Temps plein › Femmes | Temps plein › Hommes | Temps plein › Part des femmes | Temps partiel › Femmes | Temps partiel › Hommes | Temps partiel › Part des femmes | Temps non complet › Femmes | Temps non complet › Hommes | Temps non complet › Part des femmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4938,7 +4848,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL .
 Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p103-t399 pages=103 -->
-Effectifs des contractuels par statut et catégorie hiérarchique selon le type de contrat et le sexe, au 31 décembre 2024 (en milliers
+- **Titre** : Effectifs des contractuels par statut et catégorie hiérarchique selon le type de contrat et le sexe, au 31 décembre 2024 (en milliers
 
 |  | CDD › Femmes | CDD › Hommes | CDD › Part des femmes | CDI › Femmes | CDI › Hommes | CDI › Part des femmes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4949,18 +4859,16 @@ Effectifs des contractuels par statut et catégorie hiérarchique selon le type 
 |  | 198,3 |  | 67,7 % |  | 15,1 |  |
 |  | 165,7 |  | 67,9 % |  | 10,5 |  |
 |  | 21,6 |  | 66,5 % |  | 2,0 |  |
+
+- **Source** : Siasp, Insee. Traitement DGCL-DESL .
+- **Champ** : contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGCL-DESL .
-
-Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- p. 104 -->
 <!-- entete-page: 8-2c Les effectifs par statut et catégorie hiérarchique -->
-<!-- pied-page: 102 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p104-t094 pages=104 -->
-Effectifs par statut et catégorie hiérarchique selon le type de collectivité, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs par statut et catégorie hiérarchique selon le type de collectivité, au 31 décembre 2024 (en milliers)
 
 |  | Communes › moins de 2 000 hab. | Communes › de 2 000 à 39 999 hab. | Communes › plus de 40 000 hab. | CCAS et CIAS | EPCI à FP | Syndicats mixtes, SIVU et SIVOM(a) | Dépar­ tements | SDIS | Régions(b) | Autres(c) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4993,7 +4901,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p104-t390 pages=104 -->
-Part des femmes des effectifs par statut et catégorie hiérarchique selon le type de collectivité, au 31 décembre 2024 (en milliers)
+- **Titre** : Part des femmes des effectifs par statut et catégorie hiérarchique selon le type de collectivité, au 31 décembre 2024 (en milliers)
 
 |  | Communes › moins de 2 000 hab. | Communes › de 2 000 à 39 999 hab. | Communes › plus de 40 000 hab. | CCAS et CIAS | EPCI à FP | Syndicats mixtes, SIVU et SIVOM(a) | Dépar­ tements | SDIS | Régions(b) | Autres(c) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5029,10 +4937,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 105 -->
 <!-- entete-page: Les effectifs des collectivités locales par filière 8-3a -->
-<!-- pied-page: 8 – La fonction publique territoriale 103 -->
 
 <!-- tableau id=p105-t094 pages=105 -->
-Effectifs et volumes de travail des emplois permanents(a) des collectivités locales par filière (en milliers)
+- **Titre** : Effectifs et volumes de travail des emplois permanents(a) des collectivités locales par filière (en milliers)
 
 |  | Effectifs au 31 décembre › 2022 | Effectifs au 31 décembre › 2023 (chaînage 2023) | Effectifs au 31 décembre › 2023 (chaînage 2024) | Effectifs au 31 décembre › 2024 | Effectifs au 31 décembre › Évolution 2022-2023 | Effectifs au 31 décembre › Évolution 2023-2024 | Volume de travail en équivalent temps plein › 2022 | Volume de travail en équivalent temps plein › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein › 2024 | Volume de travail en équivalent temps plein › Évolution 2022-2023 | Volume de travail en équivalent temps plein › Évolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5061,7 +4968,7 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 EQTP concernent les agents sur toute l’année.
 
 <!-- tableau id=p105-t360 pages=105 -->
-Part des femmes des effectifs et volumes de travail des emplois permanents(a) des collectivités locales par filière (en %)
+- **Titre** : Part des femmes des effectifs et volumes de travail des emplois permanents(a) des collectivités locales par filière (en %)
 
 |  | Effectifs au 31 décembre › 2022 | Effectifs au 31 décembre › 2023 (chaînage 2023) | Effectifs au 31 décembre › 2023 (chaînage 2024) | Effectifs au 31 décembre › 2024 | Volume de travail en équivalent temps plein › 2022 | Volume de travail en équivalent temps plein › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5091,10 +4998,9 @@ EQTP concernent les agents sur toute l’année.
 
 <!-- p. 106 -->
 <!-- entete-page: 8-3b Les effectifs des collectivités locales par filière -->
-<!-- pied-page: 104 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p106-t104 pages=106 -->
-Effectifs des fonctionnaires par filière selon le sexe et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs des fonctionnaires par filière selon le sexe et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
 
 |  | Femmes › dont cat. A | Femmes › dont cat. A+ | Femmes › dont cat. B | Femmes › dont cat. C | Femmes › dont cat. C1 | Hommes › dont cat. A | Hommes › dont cat. A+ | Hommes › dont cat. B | Hommes › dont cat. B | Hommes › dont cat. C1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5121,7 +5027,7 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 EQTP concernent les agents sur toute l’année.
 
 <!-- tableau id=p106-t350 pages=106 -->
-Effectifs des contractuels par filière selon le sexe et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs des contractuels par filière selon le sexe et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
 
 |  | Femmes › dont cat. A | Femmes › dont cat. A+ | Femmes › dont cat. B | Femmes › dont cat. C | Femmes › dont cat. C1 | Hommes › dont cat. A | Hommes › dont cat. A+ | Hommes › dont cat. B | Hommes › dont cat. B | Hommes › dont cat. C1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5149,10 +5055,9 @@ EQTP concernent les agents sur toute l’année.
 
 <!-- p. 107 -->
 <!-- entete-page: Les effectifs des collectivités locales par filière 8-3b -->
-<!-- pied-page: 8 – La fonction publique territoriale 105 -->
 
 <!-- tableau id=p107-t104 pages=107 -->
-Effectifs des emplois permanents(a) par filière selon le statut et le type de durée, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs des emplois permanents(a) par filière selon le statut et le type de durée, au 31 décembre 2024 (en milliers)
 
 |  | Fonctionnaires › Femmes › Temps plein | Fonctionnaires › Femmes › Temps partiel | Fonctionnaires › Femmes › Temps non complet | Fonctionnaires › Hommes › Temps plein | Fonctionnaires › Hommes › Temps partiel | Fonctionnaires › Hommes › Temps non complet | Contractuels › Femmes › CDD | Contractuels › Femmes › CDI | Contractuels › Hommes › CDD | Contractuels › Hommes › CDI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5182,10 +5087,9 @@ EQTP concernent les agents sur toute l’année.
 
 <!-- p. 108 -->
 <!-- entete-page: 8-3c Les effectifs des collectivités locales par filière -->
-<!-- pied-page: 106 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p108-t094 pages=108 -->
-Effectifs des fonctionnaires par filière selon le type de collectivité, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs des fonctionnaires par filière selon le type de collectivité, au 31 décembre 2024 (en milliers)
 
 |  | Communes › moins de 2 000 habitants | Communes › de 2 000 à 39 999 habitants | Communes › plus de 40 000 habitants | CCAS et CIAS | EPCI à FP | Syndicats mixtes, SIVU et SIVOM(a) | Dépar­ tements | SDIS | Régions(b) | Autres(c) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5216,7 +5120,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : fonctionnaires de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p108-t363 pages=108 -->
-Effectifs des contractuels par filière selon le type de collectivité, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs des contractuels par filière selon le type de collectivité, au 31 décembre 2024 (en milliers)
 
 |  | Communes › moins de 2 000 habitants | Communes › de 2 000 à 39 999 habitants | Communes › plus de 40 000 habitants | CCAS et CIAS | EPCI à FP | Syndicats mixtes, SIVU et SIVOM(a) | Dépar­ tements | SDIS | Régions(b) | Autres(c) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5248,10 +5152,9 @@ Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’out
 
 <!-- p. 109 -->
 <!-- entete-page: de collectivités locales Les effectifs par type 8-4a -->
-<!-- pied-page: 8 – La fonction publique territoriale 107 -->
 
 <!-- tableau id=p109-t104 pages=109 -->
-Effectifs et volumes de travail des emplois permanents(a) des collectivités locales par type de collectivité locale (en milliers)
+- **Titre** : Effectifs et volumes de travail des emplois permanents(a) des collectivités locales par type de collectivité locale (en milliers)
 
 |  | Emplois au 31 décembre › 2022 | Emplois au 31 décembre › 2023 (chaînage 2023) | Emplois au 31 décembre › 2023 (chaînage 2024) | Emplois au 31 décembre › 2024 | Emplois au 31 décembre › Évolution 2022-2023 | Emplois au 31 décembre › Évolution 2023-2024 | Volume de travail en équivalent temps plein › 2022 | Volume de travail en équivalent temps plein › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein › 2024 | Volume de travail en équivalent temps plein › Évolution 2022-2023 | Volume de travail en équivalent temps plein › Évolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5288,10 +5191,9 @@ Effectifs et volumes de travail des emplois permanents(a) des collectivités loc
 
 <!-- p. 110 -->
 <!-- entete-page: 8-4b Les effectifs par type de collectivités locales -->
-<!-- pied-page: 108 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p110-t104 pages=110 -->
-Part des femmes des effectifs et volumes de travail des emplois permanents(a) des collectivités locales par type de collectivité locale (en milliers)
+- **Titre** : Part des femmes des effectifs et volumes de travail des emplois permanents(a) des collectivités locales par type de collectivité locale (en milliers)
 
 |  | Emplois au 31 décembre › 2022 | Emplois au 31 décembre › 2023 (chaînage 2023) | Emplois au 31 décembre › 2023 (chaînage 2024) | Emplois au 31 décembre › 2024 | Volume de travail en équivalent temps plein › 2022 | Volume de travail en équivalent temps plein › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5328,10 +5230,9 @@ Part des femmes des effectifs et volumes de travail des emplois permanents(a) de
 
 <!-- p. 111 -->
 <!-- entete-page: de collectivités locales Les effectifs par type 8-4c -->
-<!-- pied-page: 8 – La fonction publique territoriale 109 -->
 
 <!-- tableau id=p111-t094 pages=111 -->
-Effectifs par type de collectivité selon le statut et le sexe, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs par type de collectivité selon le statut et le sexe, au 31 décembre 2024 (en milliers)
 
 |  | Nombre de collecti-vités | Nombre moyen d’agent | Fonctionnaires › Femmes | Fonctionnaires › Hommes | Contractuels › Femmes | Contractuels › Hommes | Autres statuts(a) › Femmes | Autres statuts(a) › Hommes | Contrats aidés › Femmes | Contrats aidés › Hommes | Total › Femmes | Total › Hommes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5368,10 +5269,9 @@ Effectifs par type de collectivité selon le statut et le sexe, au 31 décembre 
 
 <!-- p. 112 -->
 <!-- entete-page: 8-4d Les effectifs par type de collectivités locales -->
-<!-- pied-page: 110 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p112-t094 pages=112 -->
-Effectifs par type de collectivité selon le statut et le type de contrat, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs par type de collectivité selon le statut et le type de contrat, au 31 décembre 2024 (en milliers)
 
 |  | Fonctionnaires › Temps plein | Fonctionnaires › Temps partiel | Fonctionnaires › Temps non complet | Contractuels › CDD | Contractuels › CDI | Autres statuts › Apprenti | Autres statuts › ASMA(a) | Autres statuts › Autres(b) | Contrats aidés | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5408,10 +5308,9 @@ Effectifs par type de collectivité selon le statut et le type de contrat, au 31
 
 <!-- p. 113 -->
 <!-- entete-page: Les mouvements de personnel dans les collectivités locales 8-5 -->
-<!-- pied-page: 8 – La fonction publique territoriale 111 -->
 
 <!-- tableau id=p113-t094 pages=113 -->
-Les mouvements de personnel par type de collectivité entre 2023 et 2024 (en milliers)
+- **Titre** : Les mouvements de personnel par type de collectivité entre 2023 et 2024 (en milliers)
 
 |  | Effectifs au 31/12/2023 (1) | Entrées dans la FPT (2) | Sorties de la FPT (3) | Effet des changements de type de collectivité(a) (4) | Effectifs au 31/12/2024 = (1) + (2) + (3) + (4) |
 | --- | --- | --- | --- | --- | --- |
@@ -5443,7 +5342,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre 2022 et/ou 2023.
 
 <!-- tableau id=p113-t356 pages=113 -->
-Les mouvements de personnel par statut entre 2023 et 2024 (en milliers)
+- **Titre** : Les mouvements de personnel par statut entre 2023 et 2024 (en milliers)
 
 |  | Effectifs au 31/12/2023 (1) | Entrées dans la FPT (2) | Sorties de la FPT (3) | Effet des changements de type de collectivité(a) (4) | Effectifs au 31/12/2024 = (1) + (2) + (3) + (4) |
 | --- | --- | --- | --- | --- | --- |
@@ -5466,10 +5365,9 @@ EQTP concernent les agents sur toute l’année.
 
 <!-- p. 114 -->
 <!-- entete-page: 8-6a Les salaires dans les collectivités locales -->
-<!-- pied-page: 112 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p114-t086 pages=114 -->
-Salaires nets mensuels moyens en équivalent temps plein en 2024
+- **Titre** : Salaires nets mensuels moyens en équivalent temps plein en 2024
 
 |  | Effectifs en équivalent temps plein annualisés › Volume total (en milliers) | Effectifs en équivalent temps plein annualisés › Répartition (en %) | Salaires nets moyens (en euros) | Évolution des salaires nets moyens en euros en euros courants constants (en %) (en %) |
 | --- | --- | --- | --- | --- |
@@ -5497,7 +5395,7 @@ Salaires nets mensuels moyens en équivalent temps plein en 2024
 (a) principalement les collaborateurs de cabinet. Source : SIASP, Insee. Traitement DGCL-DESL. Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi non annexe, hors apprenti et hors assistante maternelle.
 
 <!-- tableau id=p114-t375 pages=114 -->
-Rémunérations nettes mensuelles moyennes des personnes en place en équivalent temps plein en 2024
+- **Titre** : Rémunérations nettes mensuelles moyennes des personnes en place en équivalent temps plein en 2024
 
 |  | Effectifs en équivalent temps plein annualisés(a) › Volume total (en milliers) | Effectifs en équivalent temps plein annualisés(a) › Répartition (en %) | RMPP(b) nette moyenne 2024 (en euros) | Évolution de la RMPP nette moyenne › en euros courants (en %) | Évolution de la RMPP nette moyenne › en euros constants (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -5526,10 +5424,9 @@ Rémunérations nettes mensuelles moyennes des personnes en place en équivalent
 
 <!-- p. 115 -->
 <!-- entete-page: Les salaires dans les collectivités locales 8-6b -->
-<!-- pied-page: 8 – La fonction publique territoriale 113 -->
 
 <!-- tableau id=p115-t094 pages=115 -->
-Salaires nets mensuels moyens en équivalent temps plein des fonctionnaires par filière en 2024 (en milliers)
+- **Titre** : Salaires nets mensuels moyens en équivalent temps plein des fonctionnaires par filière en 2024 (en milliers)
 
 |  | Femmes › Total | Femmes › dont cat. A | Femmes › dont cat. A+ | Femmes › dont cat. B | Femmes › dont cat. C | Femmes › dont cat. C1 | Hommes › Total | Hommes › dont cat. A | Hommes › dont cat. A+ | Hommes › dont cat. B | Hommes › dont cat. C | Hommes › dont cat. C1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5553,7 +5450,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL .
 Champ : fonctionnaires de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi non annexe.
 
 <!-- tableau id=p115-t326 pages=115 -->
-Salaires nets mensuels moyens en équivalent temps plein des contractuels par filière en 2024 (en milliers)
+- **Titre** : Salaires nets mensuels moyens en équivalent temps plein des contractuels par filière en 2024 (en milliers)
 
 |  | Femmes › Total | Femmes › dont cat. A | Femmes › dont cat. A+ | Femmes › dont cat. B | Femmes › dont cat. C | Femmes › dont cat. C1 | Hommes › Total | Hommes › dont cat. A | Hommes › dont cat. A+ | Hommes › dont cat. B | Hommes › dont cat. C | Hommes › dont cat. C1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5578,10 +5475,9 @@ Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’out
 
 <!-- p. 116 -->
 <!-- entete-page: 8-6c Les salaires dans les collectivités locales -->
-<!-- pied-page: 114 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p116-t094 pages=116 -->
-Part de primes des fonctionnaires par filière en 2024 (en % du salaire brut)
+- **Titre** : Part de primes des fonctionnaires par filière en 2024 (en % du salaire brut)
 
 |  | Femmes › Total | Femmes › dont cat. A | Femmes › dont cat. A+ | Femmes › dont cat. B | Femmes › dont cat. C | Femmes › dont cat. C1 | Hommes › Total | Hommes › dont cat. A | Hommes › dont cat. A+ | Hommes › dont cat. B | Hommes › dont cat. C | Hommes › dont cat. C1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5605,7 +5501,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL .
 Champ : fonctionnaires de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi non annexe.
 
 <!-- tableau id=p116-t326 pages=116 -->
-Part de primes des contractuels par filière en 2024 (en % du salaire brut)
+- **Titre** : Part de primes des contractuels par filière en 2024 (en % du salaire brut)
 
 |  | Femmes › Total | Femmes › dont cat. A | Femmes › dont cat. A+ | Femmes › dont cat. B | Femmes › dont cat. C | Femmes › dont cat. C1 | Hommes › Total | Hommes › dont cat. A | Hommes › dont cat. A+ | Hommes › dont cat. B | Hommes › dont cat. C | Hommes › dont cat. C1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5630,10 +5526,9 @@ Champ : contractuels de la FPT en France (hors Mayotte et collectivités d’out
 
 <!-- p. 117 -->
 <!-- entete-page: Les effectifs des collectivités locales par âge 8-7a -->
-<!-- pied-page: 8 – La fonction publique territoriale 115 -->
 
 <!-- tableau id=p117-t094 pages=117 -->
-Effectifs et volume de travail des collectivités locales par âge (en milliers)
+- **Titre** : Effectifs et volume de travail des collectivités locales par âge (en milliers)
 
 |  | Effectifs au 31 décembre › 2022 | Effectifs au 31 décembre › 2023 (chaînage 2023) | Effectifs au 31 décembre › 2023 (chaînage 2024) | Effectifs au 31 décembre › 2024 | Effectifs au 31 décembre › Évolution 2022-2023 | Effectifs au 31 décembre › Évolution 2023-2024 | Volume de travail en équivalent temps plein › 2022 | Volume de travail en équivalent temps plein › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein › 2024 | Volume de travail en équivalent temps plein › Évolution 2022-2023 | Volume de travail en équivalent temps plein › Évolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5645,11 +5540,10 @@ Effectifs et volume de travail des collectivités locales par âge (en milliers)
 |  | 338,8 |  | 338,8 |  | - 0,3 % |  | 321,4 |  | 326,0 |  | - 0,3 % |  |
 |  | 196,3 |  | 216,1 |  | \+ 8,2 % |  | 203,9 |  | 222,7 |  | \+ 5,7 % |  |
 | Total | 2 015,9 | 2 034,0 | 2 053,8 | 2 059,9 | \+ 0,9 % | \+ 0,3 % | 1 896,2 | 1 905,1 | 1 972,8 | 1 984,4 | \+ 0,5 % | \+ 0,6 % |
+
+- **Source** : Siasp, Insee. Traitement DGCL-DESL .
+- **Champ** : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGCL-DESL .
-
-Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 
 Pyramides des âges en 2014 et 2024
 
@@ -5681,10 +5575,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 118 -->
 <!-- entete-page: 8-7b Les effectifs des collectivités locales par âge -->
-<!-- pied-page: 116 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p118-t094 pages=118 -->
-Effectifs par âge selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs par âge selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
 
 |  | Moins de 25 ans | De 25 à 29 ans | De 30 à 39 ans | De 40 à 49 ans | De 50 à 54 ans | De 55 à 59 ans | De 60 ans et plus | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5714,7 +5607,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p118-t388 pages=118 -->
-Part des femmes des effectifs par âge selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en %)
+- **Titre** : Part des femmes des effectifs par âge selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en %)
 
 |  | Moins de 25 ans | De 25 à 29 ans | De 30 à 39 ans | De 40 à 49 ans | De 50 à 54 ans | De 55 à 59 ans | De 60 ans et plus | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5747,10 +5640,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 119 -->
 <!-- entete-page: Les effectifs des collectivités locales par âge 8-7c -->
-<!-- pied-page: 8 – La fonction publique territoriale 117 -->
 
 <!-- tableau id=p119-t094 pages=119 -->
-Effectifs des emplois permanents(a) par filière, selon l’âge, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs des emplois permanents(a) par filière, selon l’âge, au 31 décembre 2024 (en milliers)
 
 |  | Moins de 25 ans | De 25 à 29 ans | De 30 à 39 ans | De 40 à 49 ans | De 50 à 57 ans | De 58 à 62 ans | De 63 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5777,7 +5669,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p119-t323 pages=119 -->
-Part des femmes des emplois permanents(a) par filière, selon l’âge, au 31 décembre 2024 (en %)
+- **Titre** : Part des femmes des emplois permanents(a) par filière, selon l’âge, au 31 décembre 2024 (en %)
 
 |  | Moins de 25 ans | De 25 à 29 ans | De 30 à 39 ans | De 40 à 49 ans | De 50 à 57 ans | De 58 à 62 ans | De 63 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5807,10 +5699,9 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 
 <!-- p. 120 -->
 <!-- entete-page: 8-7c Les effectifs des collectivités locales par âge -->
-<!-- pied-page: 118 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p120-t094 pages=120 -->
-Répartition des emplois permanents(a) par filière, selon l’âge, au 31 décembre 2024 (en %)
+- **Titre** : Répartition des emplois permanents(a) par filière, selon l’âge, au 31 décembre 2024 (en %)
 
 |  | Moins de 25 ans | De 25 à 29 ans | De 30 à 39 ans | De 40 à 49 ans | De 50 à 57 ans | De 58 à 62 ans | De 63 ans et plus | Total | Dont 50 ans et plus | Dont 60 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5838,10 +5729,9 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 
 <!-- p. 121 -->
 <!-- entete-page: Les effectifs des collectivités locales par âge 8-7d -->
-<!-- pied-page: 8 – La fonction publique territoriale 119 -->
 
 <!-- tableau id=p121-t094 pages=121 -->
-Effectifs des emplois permanents(a) par type de collectivité, selon l’âge, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs des emplois permanents(a) par type de collectivité, selon l’âge, au 31 décembre 2024 (en milliers)
 
 |  | Moins de 25 ans | De 25 à 29 ans | De 30 à 39 ans | De 40 à 49 ans | De 50 à 54 ans | De 55 à 59 ans | De 60 ans et plus | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5891,10 +5781,9 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 
 <!-- p. 122 -->
 <!-- entete-page: 8-8a L’emploi dans les collectivités locales selon le nombre d’agents employés -->
-<!-- pied-page: 120 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p122-t094 pages=122 -->
-Répartition des collectivités locales par type de collectivité selon leur taille, au 31 décembre 2024 (en milliers)
+- **Titre** : Répartition des collectivités locales par type de collectivité selon leur taille, au 31 décembre 2024 (en milliers)
 
 |  | Aucun agent non annexe(a) | Agent non annexe mais non principal(b) | Emplois principaux › de 1 à 4 agents | Emplois principaux › de 5 à 9 agents | Emplois principaux › de 10 à 19 agents | Emplois principaux › de 20 à 49 agents | Emplois principaux › de 50 à 99 agents | Emplois principaux › de 100 à 249 agents | Emplois principaux › de 250 à 349 agents | Emplois principaux › de 350 à 999 agents | Emplois principaux › 1 000 agents et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5949,10 +5838,9 @@ Champ : collectivités locales de la FPT en France (hors Mayotte et collectivit�
 
 <!-- p. 123 -->
 <!-- entete-page: L’emploi dans les collectivités locales selon le nombre d’agents employés 8-8b -->
-<!-- pied-page: 8 – La fonction publique territoriale 121 -->
 
 <!-- tableau id=p123-t094 pages=123 -->
-Effectifs par taille des collectivités selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs par taille des collectivités selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en milliers)
 
 |  | Fonctionnaires › A | Fonctionnaires › B | Fonctionnaires › C | Fonctionnaires › I | Contractuels › A | Contractuels › B | Contractuels › C | Contractuels › I | Apprenti | ASMA(a) | Autres(b) | Contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5977,7 +5865,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p123-t292 pages=123 -->
-Part des femmes des effectifs par âge selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en %)
+- **Titre** : Part des femmes des effectifs par âge selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en %)
 
 |  | Fonctionnaires › A | Fonctionnaires › B | Fonctionnaires › C | Fonctionnaires › I | Contractuels › A | Contractuels › B | Contractuels › C | Contractuels › I | Apprenti | ASMA(a) | Autres(b) | Contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6004,7 +5892,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p123-t498 pages=123 -->
-Répartition des effectifs par taille des collectivités selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en %)
+- **Titre** : Répartition des effectifs par taille des collectivités selon le statut et la catégorie hiérarchique, au 31 décembre 2024 (en %)
 
 |  | Fonctionnaires › A | Fonctionnaires › B | Fonctionnaires › C | Fonctionnaires › I | Contractuels › A | Contractuels › B | Contractuels › C | Contractuels › I | Apprenti | ASMA(a) | Autres(b) | Contrats aidés | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6030,10 +5918,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 124 -->
 <!-- entete-page: 8-9 Les collectivités locales selon le nombre d’habitants -->
-<!-- pied-page: 122 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p124-t104 pages=124 -->
-Répartition des collectivités locales ayant des emplois principaux par type de collectivité selon le nombre d’habitants, au 31 décembre 2024 (en milliers)
+- **Titre** : Répartition des collectivités locales ayant des emplois principaux par type de collectivité selon le nombre d’habitants, au 31 décembre 2024 (en milliers)
 
 |  | De De De De 1 000 De 2 000 De 5 000 De 10 000 De 40 000 De 80 000 1 000 000 Moins de De 500 à 150 000 300 000 500 000 à à 1 999 à 4 999 à 9 999 à 39 999 à 79 999 à 149 999 hab. 500 hab. 999 hab. à 299 999 à 499 999 1 999 999 hab. hab. hab. hab. hab. hab. et plus hab. hab. hab. |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6057,7 +5944,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : collectivités locales de la FPT en France (hors Mayotte et collectivités d’outre-mer) ayant au moins un agent en emploi principal au 31 décembre.
 
 <!-- tableau id=p124-t386 pages=124 -->
-Répartition des collectivités locales sans emploi principal(a) par type de collectivité selon le nombre d’habitants, au 31 décembre 2024 (en milliers)
+- **Titre** : Répartition des collectivités locales sans emploi principal(a) par type de collectivité selon le nombre d’habitants, au 31 décembre 2024 (en milliers)
 
 |  | Moins de 100 hab. | de 100 à 199 hab. | de 200 à 499 hab. | de 500 à 999 hab. | de 1 000 à 1 999 hab. | de 2 000 à 3 499 hab. | de 3 500 à 4 999 hab. | 5 000 hab. et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6081,10 +5968,9 @@ Champ : collectivités locales de la FPT en France (hors Mayotte et collectivit�
 
 <!-- p. 125 -->
 <!-- entete-page: Les effectifs des collectivités locales par région 8-10a -->
-<!-- pied-page: 8 – La fonction publique territoriale 123 -->
 
 <!-- tableau id=p125-t094 pages=125 -->
-Effectifs et volume de travail des collectivités locales par région (en milliers)
+- **Titre** : Effectifs et volume de travail des collectivités locales par région (en milliers)
 
 |  | Effectifs au 31 décembre › 2022 | Effectifs au 31 décembre › 2023 (chaînage 2023) | Effectifs au 31 décembre › 2023 (chaînage 2024) | Effectifs au 31 décembre › 2024 | Effectifs au 31 décembre › Évolution 2022-2023 | Effectifs au 31 décembre › Évolution 2023-2024 | Volume de travail en équivalent temps plein › 2022 | Volume de travail en équivalent temps plein › 2023 (chaînage 2023) | Volume de travail en équivalent temps plein › 2023 (chaînage 2024) | Volume de travail en équivalent temps plein › 2024 | Volume de travail en équivalent temps plein › Évolution 2022-2023 | Volume de travail en équivalent temps plein › Évolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6108,11 +5994,10 @@ Effectifs et volume de travail des collectivités locales par région (en millie
 | + | 38,6 |  | 39,5 |  | \+ 1,9 % |  | 36,5 |  | 37,0 |  | - 1,2 % |  |
 | Régions d’outre-mer | 80,2 | 81,4 | 81,7 | 81,1 | \+ 1,6 % | - 0,7 % | 76,3 | 76,6 | 78,0 | 78,1 | \+ 0,5 % | \+ 0,1 % |
 | France | 2 015,9 | 2 034,0 | 2 053,8 | 2 059,9 | \+ 0,9 % | \+ 0,3 % | 1 896,2 | 1 905,1 | 1 972,8 | 1 984,4 | \+ 0,5 % | \+ 0,6 % |
+
+- **Source** : Siasp, Insee. Traitement DGCL-DESL.
+- **Champ** : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGCL-DESL.
-
-Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre, les volumes de travail en EQTP concernent les agents sur toute l’année.
 
 Taux d’administration régional en 2024 (en EQTP(a) pour 1 000 habitants ; en %)
 
@@ -6138,10 +6023,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 126 -->
 <!-- entete-page: 8-10b Les effectifs des collectivités locales par région -->
-<!-- pied-page: 124 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p126-t094 pages=126 -->
-Effectifs par région selon le statut, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs par région selon le statut, au 31 décembre 2024 (en milliers)
 
 |  | Fonctionnaires › cat. A | Fonctionnaires › dont cat. A+ | Fonctionnaires › cat. B | Fonctionnaires › cat. C | Fonctionnaires › dont cat. C1 | Fonctionnaires › indéter­ miné | Contractuels › CDD | Contractuels › CDI | Autres statuts(a) | Contrats aidés | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6174,7 +6058,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p126-t385 pages=126 -->
-Part des femmes des effectifs par région selon le statut, au 31 décembre 2024 (en %)
+- **Titre** : Part des femmes des effectifs par région selon le statut, au 31 décembre 2024 (en %)
 
 |  | Fonctionnaires › cat. A | Fonctionnaires › dont cat. A+ | Fonctionnaires › cat. B | Fonctionnaires › cat. C | Fonctionnaires › dont cat. C1 | Fonctionnaires › indéter­ miné | Contractuels › CDD | Contractuels › CDI | Autres statuts(a) | Contrats aidés | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6210,10 +6094,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 127 -->
 <!-- entete-page: Les effectifs des collectivités locales par région 8-10b -->
-<!-- pied-page: 8 – La fonction publique territoriale 125 -->
 
 <!-- tableau id=p127-t094 pages=127 -->
-Répartition des effectifs par région selon le statut, au 31 décembre 2024 (en %)
+- **Titre** : Répartition des effectifs par région selon le statut, au 31 décembre 2024 (en %)
 
 |  | Fonctionnaires › cat. A | Fonctionnaires › dont cat. A+ | Fonctionnaires › cat. B | Fonctionnaires › cat. C | Fonctionnaires › dont cat. C1 | Fonctionnaires › indéter­ miné | Contractuels › CDD | Contractuels › CDI | Autres statuts(a) | Contrats aidés | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6247,10 +6130,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 128 -->
 <!-- entete-page: 8-10c Les effectifs des collectivités locales par région -->
-<!-- pied-page: 126 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p128-t094 pages=128 -->
-Effectifs des emplois permanents(a) par région selon la filière, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs des emplois permanents(a) par région selon la filière, au 31 décembre 2024 (en milliers)
 
 |  | Adminis­ trative | Technique | Culturelle | Sportive | Sociale | Médico-sociale | Médico-technique | Police munici­ pale | Incendie et secours | Animation | Autres cas(b) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6285,7 +6167,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p128-t394 pages=128 -->
-Répartition des effectifs des emplois permanents(a) par région selon la filière, au 31 décembre 2024 (en %)
+- **Titre** : Répartition des effectifs des emplois permanents(a) par région selon la filière, au 31 décembre 2024 (en %)
 
 |  | Adminis­ trative | Technique | Culturelle | Sportive | Sociale | Médico-sociale | Médico-technique | Police munici­ pale | Incendie et secours | Animation | Autres cas(b) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6321,10 +6203,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 129 -->
 <!-- entete-page: Les effectifs des collectivités locales par région 8-10d -->
-<!-- pied-page: 8 – La fonction publique territoriale 127 -->
 
 <!-- tableau id=p129-t094 pages=129 -->
-Effectifs par région selon le type de collectivité, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs par région selon le type de collectivité, au 31 décembre 2024 (en milliers)
 
 |  | Communes › moins de 2 000 habitants | Communes › de 2 000 à 39 999 habitants | Communes › plus de 40 000 habitants | CCAS et CIAS | EPCI à FP | Syndicats mixtes, SIVU et SIVOM(a) | Dépar­ tements | SDIS | Régions(b) | Autres(c) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6361,7 +6242,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p129-t393 pages=129 -->
-Effectifs par région selon le type de collectivité, au 31 décembre 2024 (en milliers)
+- **Titre** : Effectifs par région selon le type de collectivité, au 31 décembre 2024 (en milliers)
 
 |  | Communes › moins de 2 000 habitants | Communes › de 2 000 à 39 999 habitants | Communes › plus de 40 000 habitants | CCAS et CIAS | EPCI à FP | Syndicats mixtes, SIVU et SIVOM(a) | Dépar­ tements | SDIS | Régions(b) | Autres(c) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6399,10 +6280,9 @@ Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer
 
 <!-- p. 130 -->
 <!-- entete-page: 8-11 La fonction publique territoriale au sein de la fonction publique -->
-<!-- pied-page: 128 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 <!-- tableau id=p130-t094 pages=130 -->
-Effectifs dans les trois versants de la fonction publique, par statut (en milliers)
+- **Titre** : Effectifs dans les trois versants de la fonction publique, par statut (en milliers)
 
 |  | Effectifs au 31 décembre › 2022 | Effectifs au 31 décembre › 2023 (chaînage 2023) | Effectifs au 31 décembre › 2023 (chaînage 2024) | Effectifs au 31 décembre › 2024 | Évolution › Évolution 2022-2023 | Évolution › Évolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6435,7 +6315,7 @@ Source : Siasp, Insee. Traitement DGCL-DESL.
 Champ : agents de la FPT en France (hors Mayotte et collectivités d’outre-mer) en emploi principal au 31 décembre.
 
 <!-- tableau id=p130-t367 pages=130 -->
-Profil des emplois permanents(a) dans les trois versants de la fonction publique (parts en % ; âge moyen en années)
+- **Titre** : Profil des emplois permanents(a) dans les trois versants de la fonction publique (parts en % ; âge moyen en années)
 
 | Fonction publique territoriale Part des agents de catégorie A Part des agents de catégorie B Part des agents de catégorie C Part des agents de catégorie indéterminée Part des femmes Part des temps partiels(b) Âge moyen | 2022 | 2023 (chaînage 2023) › 13,2 % 15,2 % 69,9 % 1,6 % 61,1 % 21,4 % 45,8 | 2023 (chaînage 2024) | 2024 › 13,5 % 15,6 % 69,0 % 1,9 % 61,0 % 19,5 % 45,8 |
 | --- | --- | --- | --- | --- |
@@ -6474,10 +6354,9 @@ Champ : fonctionnaires et contractuels de la FPT en France (hors Mayotte et coll
 
 <!-- p. 131 -->
 <!-- entete-page: dans la fonction publique territoriale 8-12 Les élections professionnelles -->
-<!-- pied-page: 8 – La fonction publique territoriale 129 -->
 
 <!-- tableau id=p131-t085 pages=131 -->
-Résultats des élections professionnelles dans la fonction publique territoriale
+- **Titre** : Résultats des élections professionnelles dans la fonction publique territoriale
 
 |  | Comités techniques 4 décembre 2014 › Nombre | Comités techniques 4 décembre 2014 › % | Comités techniques 6 décembre 2018 › Nombre | Comités techniques 6 décembre 2018 › % | Comités techniques 8 décembre 2022 › Nombre | Comités techniques 8 décembre 2022 › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6548,7 +6427,6 @@ Présentation - Définitions 132
 
 <!-- p. 134 -->
 <!-- entete-page: 9 Éléments de contexte -->
-<!-- pied-page: 132 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 #### PRÉSENTATION
 
@@ -6572,7 +6450,6 @@ Pour la liste des unités administratives locales (UAL), voir : http://ec.europ
 
 <!-- p. 135 -->
 <!-- entete-page: Éléments de contexte 9 -->
-<!-- pied-page: 9 – Éléments de contexte 133 -->
 
 #### DÉFINITIONS
 
@@ -6598,7 +6475,6 @@ La dette publique est définie (dans le Traité de Maastricht) comme la dette br
 
 <!-- p. 136 -->
 <!-- entete-page: 9-1 Le contexte européen -->
-<!-- pied-page: 134 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Données économiques, territoriales et démographiques
 
@@ -6635,7 +6511,7 @@ d’habitants
 2025 Rang 2025 2025 2025 2025 2025
 
 <!-- tableau id=p136-t150 pages=136 -->
-Allemagne 115 6 16 38 400 10 957 83,6
+- **Titre** : Allemagne 115 6 16 38 400 10 957 83,6
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6676,7 +6552,6 @@ Source : DGCL. Données Eurostat. Valeurs provisoires.
 
 <!-- p. 137 -->
 <!-- entete-page: Le contexte européen 9-1 -->
-<!-- pied-page: 9 – Éléments de contexte 135 -->
 
 Données des finances publiques 2025 (en % du PIB)
 
@@ -6723,7 +6598,7 @@ du PIB
 (en %)
 
 <!-- tableau id=p137-t151 pages=137 -->
-Allemagne 23,8 48,2 1,4 62,1 19,7 31,0
+- **Titre** : Allemagne 23,8 48,2 1,4 62,1 19,7 31,0
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6762,7 +6637,6 @@ Source : Eurostat ; valeurs mises à jour le 26 juin 2026.
 
 <!-- p. 138 -->
 <!-- entete-page: 9-2 Le contexte régional -->
-<!-- pied-page: 136 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Caractéristiques physiques et démographiques
 
@@ -6825,7 +6699,7 @@ habitants(a)
 Insee)(b)
 
 <!-- tableau id=p138-t172 pages=138 -->
-Auvergne-Rhône-Alpes 8 205 557 + 0,5 69 711 118 4 025 42,2 65,8
+- **Titre** : Auvergne-Rhône-Alpes 8 205 557 + 0,5 69 711 118 4 025 42,2 65,8
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6860,7 +6734,6 @@ Source : DGCL. Données Insee.
 
 <!-- p. 139 -->
 <!-- entete-page: Le contexte régional 9-2 -->
-<!-- pied-page: 9 – Éléments de contexte 137 -->
 
 Caractéristiques démographiques et économiques
 
@@ -6907,7 +6780,7 @@ emploi
 (en %)
 
 <!-- tableau id=p139-t145 pages=139 -->
-Auvergne-Rhône-Alpes 22,7 27,9 77,0 7,0 346 405 41 949 92 972
+- **Titre** : Auvergne-Rhône-Alpes 22,7 27,9 77,0 7,0 346 405 41 949 92 972
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6948,7 +6821,6 @@ Source : DGCL. Données Insee.
 
 <!-- p. 140 -->
 <!-- entete-page: 9-3a Le contexte départemental -->
-<!-- pied-page: 138 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Caractéristiques physiques, démographiques et sociales
 
@@ -6981,7 +6853,7 @@ peu et très peu denses
 Insee)(b)
 
 <!-- tableau id=p140-t160 pages=140 -->
-01 Ain 679 344 5 762 118 391 323 23,3
+- **Titre** : 01 Ain 679 344 5 762 118 391 323 23,3
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7046,7 +6918,6 @@ Source : DGCL. Données Insee.
 
 <!-- p. 141 -->
 <!-- entete-page: Le contexte départemental 9-3a -->
-<!-- pied-page: 9 – Éléments de contexte 139 -->
 
 Caractéristiques physiques, démographiques et sociales
 
@@ -7079,7 +6950,7 @@ peu et très peu denses
 Insee)(b)
 
 <!-- tableau id=p141-t160 pages=141 -->
-53 Mayenne 305 468 5 175 59 240 230 25,8
+- **Titre** : 53 Mayenne 305 468 5 175 59 240 230 25,8
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7144,7 +7015,6 @@ Source : DGCL. Données Insee.
 
 <!-- p. 142 -->
 <!-- entete-page: 9-3b Le contexte départemental -->
-<!-- pied-page: 140 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
 Caractéristiques physiques, démographiques et sociales
 
@@ -7173,7 +7043,7 @@ du RSA(c)
 (en km)(d)
 
 <!-- tableau id=p142-t130 pages=142 -->
-01 Ain 61,9 9,6 6,0 8 190 4 453 6,6
+- **Titre** : 01 Ain 61,9 9,6 6,0 8 190 4 453 6,6
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7242,7 +7112,6 @@ Source : DGCL. Données Insee, Drees.
 
 <!-- p. 143 -->
 <!-- entete-page: Le contexte départemental 9-3b -->
-<!-- pied-page: 9 – Éléments de contexte 141 -->
 
 Caractéristiques physiques, démographiques et sociales
 
@@ -7271,7 +7140,7 @@ du RSA(c)
 (en km)(d)
 
 <!-- tableau id=p143-t129 pages=143 -->
-53 Mayenne 59,1 12,3 5,7 3 760 3 675 12,0
+- **Titre** : 53 Mayenne 59,1 12,3 5,7 3 760 3 675 12,0
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |

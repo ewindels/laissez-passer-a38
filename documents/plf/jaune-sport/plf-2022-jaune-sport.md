@@ -30,7 +30,6 @@ errata: []
 # PUBLIC DANS LE DOMAINE DU SPORT
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Ministère de l’éducation nationale, de la jeunesse et des sports
 
@@ -47,7 +46,6 @@ L'EPS est une discipline d’enseignement qui s’adresse à tous les élèves. 
 La pratique des activités sportives est organisée sur les trois cycles de l’école, de la petite section au CM2. C’est le professeur des écoles de la classe qui enseigne l’EPS, au même titre que les autres disciplines. À l’école maternelle, les activités physiques et d’expression sont définies dans le domaine d’activité « agir et s’exprimer avec son corps ». L’EPS en tant que domaine disciplinaire est introduite à l’école élémentaire dès le cycle 2, pour un horaire annualisé de 108 heures. La fréquence et la durée des séances sont des éléments déterminants pour assurer la qualité des apprentissages. Tout en répondant au besoin et au plaisir de l’enfant de se mouvoir, l’éducation physique et sportive lui permet de développer le sens de l’effort et de la persévérance. Elle permet aux élèves d’apprendre à mieux se connaître et à mieux connaître les autres et contribue ainsi à leur éducation à la santé et à la sécurité, par des prises de risques contrôlées. En les faisant accéder à des valeurs morales et sociales, telles que le respect de règles, le respect de soi-même et d’autrui, elle éduque les élèves à la responsabilité et à l’autonomie.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 Selon les moyens humains et techniques disponibles, on peut mettre en œuvre : - pour la réalisation de performances mesurées : activités athlétiques, natation ; - pour l'adaptation à différents environnements : activités d’orientation, d’escalade, de roule et de glisse, et selon les ressources locales, activités nautiques, équitation, ski, etc. - pour les activités d'opposition individuelle ou collective : jeux de lutte, de raquettes, jeux collectifs (traditionnels ou sportifs) ; - pour les activités à visée artistique, esthétique ou expressive : danse, activités gymniques, des arts du cirque selon les possibilités, etc. Les savoirs sportifs fondamentaux « savoir nager » et « savoir rouler à vélo » sont deux dispositifs distincts, positionnés à des stades différents du développement de l’enfant. Le déploiement de ces deux dispositifs nécessite l’engagement fort et conjoint des acteurs de l’école et du sport au niveau académique, départemental et local, en s’appuyant sur les collectivités locales et en partenariat avec le secteur associatif.
 
@@ -56,7 +54,6 @@ Selon les moyens humains et techniques disponibles, on peut mettre en œuvre : -
 Tous les collégiens et lycéens suivent un enseignement obligatoire d’éducation physique et sportive (EPS) hebdomadaire, animé par un professeur d’EPS spécialiste. Il est de 4 heures en classe de sixième, 3 heures dans les autres niveaux de classe du collège (soit 468 heures sur le cursus) et entre 2 et 3 heures par semaine dans les lycées généraux, technologiques et professionnels (soit environ 214 heures sur le cursus). Le projet pédagogique EPS du collège ou du lycée opérationnalise le programme national et définit les enjeux de formation pour les élèves dans le contexte précis de l’établissement : caractéristiques des élèves, effets éducatifs recherchés, offre de formation, etc. Il intègre l’enseignement obligatoire, l’association sportive et les enseignements non obligatoires. L’EPS participe à l’acquisition de la plupart des compétences du socle commun de connaissance, de compétences et de culture, en offrant aux élèves un lieu d’expériences concrètes. Les activités supports de l’EPS sont nombreuses. Un équilibre et une diversification des activités sont recherchés ; les activités supports doivent dès que possible, et obligatoirement au baccalauréat, relever de plusieurs compétences propres à l’EPS. Au collège, une attention particulière porte sur le « savoir-nager », la maîtrise du milieu aquatique à acquérir, et sa validation par tous dans le cadre du socle commun. Ouverture de la spécialité « éducation physique, pratiques et culture sportives » au lycée général L’arrêté du 17 février 2021 a créé l'enseignement de spécialité et de l’épreuve terminale de spécialité « Éducation physique, pratiques et culture sportives » (EPPCS) au sein de la voie générale. Ouvert aux lycéens de la voie générale dès la classe de première à la rentrée 2021, puis en classe de terminale à la rentrée 2022, le nouvel enseignement de spécialité offre des perspectives de parcours d’études dans l’enseignement supérieur et d’insertion professionnelle dans de nombreux secteurs tels que les métiers de la santé et du bien-être, l’enseignement, l’entraînement, la gestion, la communication, le secteur événementiel, la recherche et la sécurité. Ce nouvel enseignement de spécialité dépasse le champ strict de la pratique sportive, et intègrera, en plus des enseignements en éducation physique et sportive, d’autres champs disciplinaires (sciences, humanités…), en associant des apports pratiques et des contenus théoriques.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 94 établissements proposent cet enseignement à la rentrée scolaire en classe de première. A l’approche des Jeux olympiques et paralympiques de 2024, la création de ce nouvel enseignement de spécialité s’inscrit dans la réflexion engagée pour répondre aux enjeux d’employabilité et de diversification des métiers dans un secteur en pleine évolution 2. Le sport scolaire En complément des enseignements d’EPS, le sport scolaire offre aux élèves volontaires la possibilité de pratiquer des activités physiques et sportives dans le cadre de l’association sportive de leur école ou de leur établissement. Les fédérations sportives scolaires animent ce réseau d’associations et organisent des rencontres et des compétitions. Ces associations sportives scolaires sont au carrefour des enseignements obligatoires et des pratiques sportives au sein des clubs. Comme pour toute autre association sportive, le fonctionnement des associations sportives scolaires repose sur l’adhésion volontaire des élèves. Une fois adhérents, après la prise d’une licence, les élèves peuvent bénéficier des activités sportives et participer à la vie de l’association dans un but d’éducation à la citoyenneté et à la responsabilité. Les activités proposées par l’A.S. sont complémentaires des enseignements d’EPS, dont elles constituent le prolongement. Les A.S. sont regroupées dans des fédérations sportives scolaires, qui organisent des rencontres ou des compétitions entre les écoles et les établissements scolaires de l’échelle locale à l’échelle internationale :
 
@@ -75,7 +72,6 @@ Dans le 1er degré, la création d’une association sportive n’est pas obliga
 Dans le second degré, l’existence d’une association sportive est une obligation légale. Le chef d’établissement en est le président de droit et les enseignants d’EPS en assurent l’animation sur leur temps de service (les obligations réglementaires de service –ORS- des professeurs d’EPS sont de 20 heures hebdomadaires dont 3 heures consacrées à l’association sportive de l’établissement). L’association sportive est administrée par un comité directeur présidé par le chef d’établissement. Il veille aussi à l’affiliation obligatoire de l’A.S. à l’U.N.S.S. et à la prise de licence de tous les participants. L’animateur, enseignant d’EPS, est un acteur essentiel du dynamisme de l’association sportive scolaire. Du point de vue pédagogique, il élabore et met en œuvre le projet d’A.S., organise les apprentissages et encadre les rencontres et compétitions sportives. Du point de vue administratif, il participe au bon fonctionnement de l’association par des actions de communication, la recherche de financements, la préparation des instances et la réponse aux sollicitations des services de l’U.N.S.S.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 ## 3. Les sections sportives scolaires et les sections d’excellence sportive
 
@@ -92,7 +88,6 @@ Le label « Génération 2024 » a été créé pour reconnaitre ou encourager l
 -développer des projets structurants avec les clubs sportifs du territoire ; - participer aux événements promotionnels olympiques et paralympiques et aux trois temps forts qui rythment l’année scolaire :
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 -la Journée nationale du sport scolaire (JNSS) organisée peu après la rentrée scolaire en septembre ; - la Semaine Olympique et Paralympique (SOP) fin janvier-début février ; - la Journée olympique le 23 juin de chaque année en souvenir de la fondation des Jeux Olympiques modernes par le baron Pierre de Coubertin. - aménager les parcours des sportifs de haut niveau ; - ouvrir par convention les équipements sportifs des établissements aux clubs locaux. À ce jour, le nombre total de labels est de 5 213 dont 5 015 pour les écoles et établissements scolaires du MENJS (2902 écoles, 1 509 collèges et 604 lycées), représentant près de 1,4 millions d’élèves. Un effort est porté sur les publics prioritaires, point d’attention du plan héritage, avec un taux de labellisation de 14,4% en REP/REP+, représentant 713 écoles et collèges labellisés, et de 18,4% dans les cités éducatives représentant 172 écoles et collèges labellisés.
 
@@ -103,14 +98,12 @@ Le ministère souhaite impulser une nouvelle dynamique sportive à l’école pr
 - 30 minutes d’activité physique quotidienne à l’école Le MENJS s’engage, en collaboration avec Paris 2024, pour que chaque élève bénéficie, à l’école élémentaire, d’au moins 30 minutes d’activité physique quotidienne, en complément de l’EPS. Cette initiative, expérimentée en 2020 et lancée en janvier 2021, s’inscrit dans le cadre de la démarche « École promotrice de santé », qui fédère les actions éducatives et les projets pédagogiques de promotion de la santé dans le projet d’école, ainsi que dans la Stratégie nationale sport-santé 2019– 2024 (SNSS). Le dispositif 30’ d’activité physique quotidienne est complémentaire de l’EPS et du sport scolaire. Il a donc vocation, sur la base du volontariat des écoles, à être mis en place tous les jours où l’EPS obligatoire et le sport scolaire optionnel n’ont pas lieu, afin que pas une seule journée ne puisse se dérouler sans que les enfants soient actifs. Son intérêt est essentiellement de réduire les méfaits de la sédentarité, même s’il peut aussi contribuer à donner le goût du sport. Le MENJS développe ce dispositif en partenariat avec le COJO Paris 2024. Les formes de mise en œuvre des 30’ d’activité physique quotidienne sont volontairement très souples et très diverses. Les enseignants ont toute liberté pour inventer les modalités les plus adaptées aux conditions locales. La cour de récréation, le gymnase, les abords de l’école, voire la salle de classe sont autant d’espaces envisageables. Le dispositif peut avoir lieu en une fois ou être, au contraire, fractionné dans la journée. Il peut être placé à des moments très différents, le matin comme l’après-midi. Le contenu de ces séquences est laissé à l’initiative des enseignants, mais la simplicité doit rester le maitre-mot. Une tenue sportive n’est d’ailleurs pas nécessaire. De nombreuses ressources existent déjà pour aider les enseignants ou intervenants. Le dispositif se déroule sur le temps scolaire et demeure évidemment sous la responsabilité des seuls enseignants, même lorsque des intervenants extérieurs sont présents pour l’animer. Les 30’ d’activité physique quotidienne peuvent en effet être l’occasion d’activer de riches partenariats avec le mouvement sportif ou les collectivités locales. Les 30’ d’activité physique quotidienne font partie des mesures prises pour renforcer la place du sport à l’école élémentaire. Pour suivre et encourager le déploiement de ce dispositif 30’APQ, un réseau de référents départementaux a été constitué avec l’aide des recteurs d’académie et DASEN, les SDEJS contribuent à son déploiement. Début mars 2021, plus de 1 100 écoles avaient déclaré s’être engagées dans ce dispositif.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 - Aisance aquatique Le Savoir nager est une priorité gouvernementale. A l’issue du cycle 3 ou au plus tard à la sortie du collège, tous les élèves devraient être en possession de l’attestation du savoir nager. L’introduction de l’aisance aquatique, initiée en 2019 suite aux trop nombreuses noyades de jeunes enfants durant l’été 2018, vise à sécuriser les enfants en milieu aquatique le plus tôt possible. Elle s’adresse aux enfants de 4 à 6 ans. L’objectif est de leur apprendre à rentrer et sortir de l’eau, s’immerger, construire un nouvel équilibre et à traverser un bassin de 10m pour rejoindre le bord. C’est un préalable à l’apprentissage de la natation telle que codifiée. L’acquisition de l’aisance aquatique s’organise dans le temps scolaire (dans le cadre de l’EPS ou avec une organisation type classe bleue), après l’école ou pendant les vacances (organisation type stage bleu), lors de cycles d’apprentissage condensés dans le temps, directement en grande profondeur, et sans dispositif d’aide à la flottaison qui viendrait se substituer à une compétence développée par l’enfant. En 2021, près de 40 000 attestations d’aisance aquatique ont été délivrées. Cette attestation indique qu’un enfant a suivi une séquence d’enseignement de l’aisance aquatique.
 
 - Apprentissage du vélo à l’école avec le dispositif « Savoir rouler à vélo » Mesure de création partenariale et interministérielle prise dans le cadre du comité interministériel à la sécurité routière en janvier 2018, c’est aussi un axe majeur du plan vélo et mobilités actives présenté par le Premier ministre en septembre 2018. Le savoir rouler à vélo (SRAV) vise le développement de la pratique du vélo en toute sécurité avec l’objectif à terme, que tous les enfants entrant au collège en septembre 2024, maîtrisent la pratique du vélo de manière autonome dans des conditions réelles de circulation, à des fins de mobilité. Ce programme vise les enfants de 6 à 11 ans. Il comporte trois blocs (savoir pédaler, savoir circuler, savoir rouler à vélo) représentant 10 heures de formation par enfant, 15 heures pour une classe. Une attestation est délivrée à l’issue de la validation des trois blocs. Les partenaires du SRAV proposent des intervenants bénévoles ou professionnels qualifiés et des formations à l’attention des ETAPS, des animateurs jeunesse, des professeurs des écoles. L’instruction interministérielle N° DS/DS3A/DGESCO/DSR/DGITM/2020/48 du 2 juillet 2020 relative à l'organisation du déploiement territorial du programme interministériel « Savoir Rouler à Vélo » organise un pilotage départemental avec l’identification d’un réfèrent SRAV. L’arrêté du 26 avril 2021 relatif aux programmes dans le cadre du dispositif des certificats d'économies d'énergie (CEE) crée le programme CEE « Génération vélo ». Ce dispositif, actuellement en phase d’organisation, permettra, à partir de la rentrée de septembre 2021, d’obtenir des financements d’intervenants ou de formation d’intervenants.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ## c. Les élèves sportifs de haut niveau
 
@@ -121,7 +114,6 @@ La réussite des sportifs et sportives de haut niveau repose sur la mise en œuv
 Des conventions viennent renforcer le partenariat entre le ministère et les fédérations sportives, le monde scolaire et le monde sportif. Ces conventions visent à renforcer la place du sport dans le milieu scolaire par la mise en place d’actions qui concourent à l’éducation, à la réussite et à l’épanouissement des élèves en lien avec les enjeux sociétaux, qui sont pris en compte dans les différents programmes ministériels : - veiller à la bonne transmission des valeurs du sport et de l’Olympisme ; - favoriser l’accès de toutes et tous à la pratique sportive ; - assurer l’égalité filles-garçons dans la pratique sportive ; - promouvoir une pratique sportive vectrice de santé et de bien-être ; - lutter contre le harcèlement scolaire ; - encourager l’engagement associatif et la responsabilisation des jeunes. Les conventions signées par le MENJS, le MS, l’USEP, l’UNSS avec des fédérations sportives (35 conventions signées à ce jour) permettent de développer des actions éducatives, culturelles et sportives de qualité en direction du public scolaire du premier et/ou du second degré. Pour l’année scolaire 2021-2022, plusieurs actions sont proposées, parmi lesquelles l’opération FOOT à l’école destinée aux élèves de primaire, et l’opération « planète ovale » avec le rugby pour les élèves du second degré.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 L’action du ministère de l’éducation nationale en matière de pratique sportive est prise en charge essentiellement par des dépenses de titre 2 pour les rémunérations des professeurs et par des dépenses de hors-titre 2 pour les subventions aux associations sportives. Les programmes 140, 141 et 230 de la mission « enseignement scolaire » participent tous les trois à ce financement.
 
@@ -148,7 +140,6 @@ Programmes 219 et 350
 Le programme « Sport » s’inscrit dans le contexte exceptionnel et mobilisateur de l’organisation par la France des Jeux olympiques et paralympiques à Paris en 2024. Les enjeux de ce projet olympique sont en particulier déclinés dans trois champs : celui du haut niveau et de la haute performance afin de rapporter un nombre accru de médailles, celui de l’éthique et de l’intégrité sportives, d’autant plus important dans cette période, et enfin celui du développement sur l’ensemble du territoire des pratiques physiques et sportives. Le secteur sportif a été particulièrement touché par la crise sanitaire Au-delà des dispositifs transversaux dont ses acteurs ont pu bénéficier (activité partielle, fonds de solidarité, etc.), le Gouvernement a également pris en compte l’effet de la crise sanitaire sur l’écosystème sportif par la mise en place de diverses mesures d’aides spécifiques (déploiement du Pass’Sport dès 2021 et qui se poursuivra en 2022, dispositif de compensation des pertes de billetterie des clubs professionnels, fonds de soutien aux associations sportives via l’Agence nationale du sport). Cette crise a également démontré que le sport est un levier fort permettant aux populations les mieux disposées de surmonter ses effets alors qu’il a été constaté la prévalence chez les victimes de la Covid-19 de pathologies associées à la sédentarité (obésité, maladies cardio-vasculaires). L’année 2022 sera celle de la consolidation des réformes engagées depuis 2019 qui ont débouché sur une nouvelle organisation institutionnelle du sport, déclinée autour de l’Agence nationale du sport d’une part et d’un recentrage du ministère des sports sur ses missions essentielles de stratégie d’autre part. Après plusieurs mois de concertation avec l’ensemble des acteurs du sport et trois mois de préfiguration du GIP, l’Agence nationale du sport (ANS) a été créée le 20 avril 2019 et confortée dans ses missions par la publication de la loi n°2019-812 du 1er août 2019. Dorénavant, aux termes de l’article L 112-10 du code du sport, l’ANS est « chargée de développer l'accès à la pratique sportive pour toutes et tous et de favoriser le sport de haut niveau et la haute performance sportive, en particulier dans les disciplines olympiques et paralympiques », et d’apporter « son concours aux projets et aux acteurs, notamment les fédérations sportives, les collectivités territoriales et leurs groupements, contribuant au développement de l'accès à la pratique sportive, au sport de haut niveau et à la haute performance sportive ». 2022 sera donc la quatrième année de fonctionnement de ce nouvel opérateur du sport, dont les moyens financiers attribués par le P219 seront stabilisés par rapport à 2021. L’ANS bénéficie également de crédits en provenance des programmes de la mission « relance » créée en 2021, pour renforcer les actions de soutien à la reprise économique. Cette évolution de l’organisation de la gouvernance du sport permet au ministère des sports de centrer son action sur les missions essentielles de stratégie, de régulation, de règlementation et de contrôle, notamment éthique. Cela s’est concrétisé par une réorganisation de la Direction des Sports qui a été mise en œuvre à compter du 1er janvier 2020. Cette refondation institutionnelle des politiques sportives permet de mener à bien cinq orientations majeures :
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 - l’amélioration de la performance du sport de haut niveau dans la perspective notamment de l’accueil des Jeux olympiques et paralympiques de 2024, en mettant à disposition des sportifs médaillables un environnement (recherche, data sciences, équipements adaptés…) et un ensemble de services (entraineurs de haut niveau, coach mental, préparateur physique, aides financières personnalisées…) leur permettant, ainsi qu’à leur fédération, de bénéficier d’un cadre propice à la haute performance sportive ;
 - le développement des pratiques sportives pour tous, partout, tout au long de la vie autour d’un objectif de trois millions de pratiquants supplémentaires, en intervenant en particulier sur les territoires carencés (politique de la ville et zones de revitalisation rurale) ou au profit de publics ciblés (femmes, personnes handicapées, salariés …) ;
@@ -156,7 +147,6 @@ Le programme « Sport » s’inscrit dans le contexte exceptionnel et mobilisate
 - la promotion de l’intégrité dans le sport au niveau national, européen et international et le renforcement du rayonnement de la France ;
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 - l’accroissement de la contribution de la filière économique du sport à la richesse nationale et le développement de l’emploi. En 2022, le développement de la pratique d’une activité physique et sportive poursuit la dynamique engagée depuis 3 ans et se renforce autour de 4 objectifs prioritaires :
 
@@ -175,11 +165,12 @@ Le programme « Sport » s’inscrit dans le contexte exceptionnel et mobilisate
 - la contribution de la Filière économique du sport à la richesse nationale et au développement de l’emploi, en prenant appui sur la récente création d’un groupement d’intérêt économique par les acteurs économiques de la filière, ainsi que sur la feuille de route du comité stratégique de filière, sera renforcée. Il s’agit de favoriser l’émergence de nouveaux modèles économiques, l’accélération de la transformation numérique des chaînes de valeur du sport, le développement du sport tech, l’amélioration de l’offre d’équipements sportifs par la valorisation des équipements démonstrateurs et innovants. Le déploiement des « clubs du sport à l’export » sera poursuivi avec Business France, de même que l’offre d’expertise technique avec l’opérateur Expertise France.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 ii. Les emplois et les dépenses de personnel. Depuis 2019, le ministère chargé des sports prend en charge les RCS des conseillers techniques sportifs antérieurement rémunérés sur le programme 124, programme support des ministères sociaux. Pour 2022, le plafond d’emplois est fixé à 1 442 ETPT et les crédits de masse salariale à119,7 M€ dont 82,56 M€ HCAS. La ventilation des ETPT entre l’administration centrale et les services déconcentrés est la suivante :
 
-<!-- tableau id=p013-t200 pages=13 unite="(en ETPT)" -->
+<!-- tableau id=p013-t200 pages=13 -->
+- **Unité** : (en ETPT)
+
 |  |  |
 | --- | --- |
 | Service | 2 |
@@ -193,7 +184,7 @@ ii. Les emplois et les dépenses de personnel. Depuis 2019, le ministère charg�
 <!-- /tableau -->
 
 <!-- tableau id=p013-t417 pages=13 -->
-iii. Les autres crédits Le montant total du PLF 2022 est fixé à 432,6 M€ en AE et 427,9 M€ en CP.
+- **Titre** : iii. Les autres crédits Le montant total du PLF 2022 est fixé à 432,6 M€ en AE et 427,9 M€ en CP.
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Hors titre 2 | Crédits de paiement › Hors titre 2 |
 | --- | --- | --- |
@@ -209,7 +200,6 @@ La dépense s’exécutera selon quatre axes :
 Promotion du sport pour le plus grand nombre : cet objectif vise à accroître la pratique d’activités physiques et sportives, tout particulièrement au sein des clubs, en renforçant la dimension éducative et le rôle du sport en matière d’insertion et de cohésion sociale. Il vise à promouvoir le sport pour le plus grand nombre, au niveau national et au niveau local (objectif de 3 millions de pratiquants supplémentaires d’ici 2022). Il s’appuie sur les financements de l’action 1, mais aussi de l’action 4 du programme « Sport » (« promotion des métiers du sport »), sur des moyens en personnel et, depuis 2021, en fonctionnement du programme 214 « support » du ministère de l'éducation nationale, de la jeunesse et des sports ainsi que sur les ressources extra-budgétaires de l'ANS (produit de trois taxes affectées). Le nouveau dispositif Pass’sport, doté d’une enveloppe de 100 M€ en LFR 2021 est reconduit en PLF 2022. Pour le reste, les crédits de cette action serviront principalement à couvrir les charges du Musée national du sport (MNS), à rembourser le coût de la compensation, auprès de l’agence centrale des organismes de sécurité sociale (ACOSS), des exonérations de charges sociales accordées au titre des rémunérations des arbitres et juges sportifs, et à conduire des actions internationales, centrées sur le développement du sport et de ses valeurs éducatives et sociales, par le biais de programmes de coopération sportive bilatérale et des forums internationaux.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 - Développement du sport de haut niveau : une grande partie de ces crédits est destinée à l’ANS afin de promouvoir la haute performance, le sport de haut niveau, et pour couvrir ses dépenses de fonctionnement courant. En outre, dans le cadre d'un nouveau volet « optimisation de la performance », l'Agence est appelée à développer des programmes d'accompagnement transverses à destination des fédérations, de leurs sportifs et de leurs entraîneurs, permettant d'aller chercher un avantage concurrentiel pour progresser durablement et contribuer de manière significative au tableau des médailles, lors des grandes échéances olympiques et paralympiques, mondiales ou européennes. Le champ du sport de haut niveau repose sur des critères bien établis qui sont : la reconnaissance du caractère de haut niveau des disciplines sportives ; les compétitions de référence ; la liste des sportifs de haut niveau ; les Projets de performance fédéraux (PPF). Pour le reste, plus de 40 M€ sont destinés à l’INSEP afin de couvrir le partenariat public-privé (PPP) au titre du loyer d’exploitation versé au prestataire chargé de la rénovation (la société Sport Partenariat : gros entretien, renouvellement et maintenance pour la totalité des bâtiments livrés en 2010, gestion des services (hôtellerie/nettoyage, gardiennage/sécurité incendie, restauration, déchets, espaces verts), à couvrir les charges de service public de cet opérateur et financer les dépenses d’entretien propriétaire. Le reste des crédits couvre principalement les subventions versées aux centres de ressources, d’expertise et de performance sportives ((CREPS : 65 M€, dont 56 M€ de masse salariale et 9 M€ de fonctionnement), la subvention versée aux organismes nationaux (CNOSF et CPSF : 11 M€) et les subventions pour l'organisation des grands événements sportifs internationaux (GESI : 9,9 M€ en AE et 5,7 M€ en CP).
 
@@ -218,7 +208,6 @@ Promotion du sport pour le plus grand nombre : cet objectif vise à accroître l
 - Promotion des métiers du sport : sur cet axe, les crédits financeront principalement la subvention pour charges de service public (19 M€ dont 17 M€ au titre des dépenses de personnel) de trois écoles (l’Institut français du cheval et de l’équitation (IFCE), l’École nationale des sports de montagne (ENSM) et l’École nationale de voile et des sports nautiques (ENVSN)). Le reste des crédits sert notamment au financement du dispositif SESAME afin d’accompagner 1 000 nouveaux jeunes dans le champ du sport et de l'animation (hors Plan de relance). Ce dispositif constitue un transfert aux autres collectivités.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 iv. Les dépenses fiscales Le ministère des sports ne dispose pas des données primaires lui permettant de faire des évaluations incontestables des dispositifs. Le ministère des sports et le ministère des finances échangent des informations (nombre de bénéficiaires estimé, efficacité de la dépense, opportunité de créer ou de supprimer une dépense) lors des conférences fiscales organisées sous l’égide de direction de la législation fiscale (DLF). A l’issue de la dernière réunion, en mai 2021, les informations suivantes peuvent être communiquées en matière d’évaluation et de suivi :
 
@@ -233,7 +222,6 @@ iv. Les dépenses fiscales Le ministère des sports ne dispose pas des données 
 LFR pour 2014, codifiée au 3e paragraphe de l'article 1655 septies du Code général des impôts. Les compétitions pouvant bénéficier des exonérations fiscales mentionnées aux paragraphes I et II sont celles dont la décision d'attribution à la France est intervenue avant le 31 décembre 2017. Par ailleurs, le décret n° 2015-910 du 23 juillet 2015 a été modifié le 9 avril 2018 par le décret n° 2018-260 afin d'intégrer à la liste des bénéficiaires les organisateurs de la Coupe du
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 Monde Féminine des moins de 20 ans 2018 ainsi que de la Coupe du Monde de Rugby 2023. Le ministère des sports dispose des évaluations ex post réalisées pour chaque GESI, dont voici les principaux résultats : ✔ Pour l’Euro 2016 de football, le manque à gagner fiscal avait été estimé à 65,1 M€ correspondant à une exonération d’impôts sur les sociétés de l’ordre de 60 M€ ainsi qu’une exonération de CVAE de l’ordre de 4,1 M€ et de taxes assises sur les salaires de l’ordre de 0,6 M€ (cf. rapport de la Cour des comptes sur les soutiens publics à l’Euro 2016 en France). ✔ Concernant l'exercice 2017, la dépense fiscale liée à l’organisation du championnat du monde de handball masculin est évaluée à 265 k€ (240 k€ concernant l’impôt sur les sociétés et 25 k€ concernant la cotisation sur la valeur ajoutée des entreprises). La dépense fiscale liée à l’organisation du championnat du monde de hockey sur glace est quant à elle évaluée à 0. ✔ Concernant l'exercice 2018, l'organisation de la Ryder Cup, inscrite dans le décret n° 2015-
 
@@ -246,7 +234,6 @@ GESI en raison de l’épidémie de COVID-19 devrait avoir pour conséquence l�
 Les crédits du programme (environ 180 M€) subventionnent principalement l’ANS (135 M€ auxquels il convient de rajouter 180 M€ de taxes affectées), l’INSEP (25 M€), les écoles (ENSM / ENVSN / IFCE : 20 M€) et le musée national du sport (3 M€). Le plafond d'emplois des opérateurs est fixé en 2021 à 559 ETPT et 555 ETPT pour 2022, la majorité au bénéfice des écoles et de l’INSEP. L’ANS (groupement d’intérêt public – GIP) a pour mission de développer l'accès à la pratique sportive pour toutes et tous et de favoriser le sport de haut niveau et la haute performance sportive, en particulier dans les disciplines olympiques et paralympiques. Ses missions ont été confortées par la publication de la loi n°2019-812 du 1er août 2019 relative à la création de l'Agence nationale du sport et à diverses dispositions relatives à l'organisation des jeux olympiques et paralympiques de 2024 et sa convention constitutive a été adoptée le 8 octobre 2019.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 Tous les membres de ce GIP participent, par leurs représentants, aux décisions de l’assemblée générale et du conseil d’administration du groupement, en étant répartis au sein de l’un des quatre collèges du GIP :
 
@@ -259,7 +246,6 @@ Tous les membres de ce GIP participent, par leurs représentants, aux décisions
 - Assurer, en liaison avec les fédérations sportives, l’accompagnement et le suivi des sportifs de haut niveau : il s’attache à proposer les conditions de la réussite de leur double projet, sportif et scolaire ou professionnel ; 21 pôles France implantés dans l’établissement regroupent près de 810 sportifs de haut niveau. ➢ Favoriser la diffusion de connaissances et de bonnes pratiques en matière de performance sportive et animer le réseau national de centres d’entraînement et de formation de haut niveau maillant le territoire français (CREPS, Écoles nationales, Centre national des sports de défense (CNSD). ➢ Assurer le rôle d’opérateur principal de l’État en matière de formation et d’accompagnement des cadres de haut niveau. À ce titre, il développe et déploie l’offre de formation et de certification en cohérence avec les projets de performance fédéraux. ➢ Proposer des cursus de formations débouchant sur l’obtention de titres propres ou la délivrance de diplômes nationaux relevant du ministre chargé des sports ou du ministre chargé de l’enseignement supérieur. ➢ Développer la recherche scientifique, technologique et numérique appliquée à la performance sportive. Pour ce faire, l’INSEP bénéficie de deux laboratoires de recherche.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 - Mener des actions en matière de relations internationales et de coopération visant à promouvoir et à développer l’échange d’expertise et de savoir-faire en matière de performance sportive. Le Musée national du sport (MNS). Le Musée national du sport (MNS), établissement public administratif, a pour missions :
 
@@ -278,7 +264,6 @@ o 16 M€ pour les équipements structurants et de proximité de niveau local do
 de Performance Sportive (CREPS), équipements sportifs structurants prévoyant l’accueil d’un grand événement sportif international attribué à la France, équipements sportifs nécessaires aux structures relevant du Programme d’Excellence des Projets de Performance Fédéraux, matériels lourds nécessaires à la pratique sportive (bateaux, aéronefs, etc.) ou relevant des plans nationaux d’optimisation de la performance sportive.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 -Financement de travaux de rénovation énergétique d’équipements sportifs.
 
@@ -301,7 +286,6 @@ Dans le cadre du Comité interministériel à la ville (CIV) du 29 janvier 2021,
 Ce plan a pour objectif d’amplifier le soutien aux territoires comptant des QPV par le financement de projets de construction et de rénovation d’équipements sportifs. 30 millions d’euros supplémentaires ont été attribués à l’Agence nationale du Sport par la loi de finances rectificative du 19 juillet 2021, destinés à financer ces équipements sportifs.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 L’action de l’Agence nationale du Sport s’inscrit dans le cadre d’un travail partenarial mené avec l’Agence Nationale pour la Rénovation Urbaine (ANRU) et l’Agence Nationale de la Cohésion des Territoires (ANCT), en raison de leur connaissance approfondie de la situation de ces quartiers particulièrement fragilisés que sont les QPV et de leur soutien aux collectivités dans l’accompagnement de la mise en œuvre de leurs projets de rénovation urbaine notamment au titre des contrats de ville. Dans ce cadre, l’ANRU accompagnera également l’amplification des projets de renouvellement urbain des quartiers éligibles au NPNRU, conformément aux orientations fixées par son Conseil d’administration suite au CIV, par un financement complémentaire à celui mobilisé par l’Agence nationale du Sport ou par le financement d’autres équipements sportifs à réaliser au-delà de l’échéance de cet appel à projets.
 
@@ -332,7 +316,6 @@ Ce plan vise à :
 II-La dotation de soutien à l’investissement local (DSIL) permet de financer les grandes priorités d’investissement des communes ou de leurs groupements. L’enveloppe annuelle s’élève à 570 M€. La DSIL soutient également la réalisation d’opérations visant au développement des territoires ruraux inscrites dans un contrat de ruralité signé entre l’État et les groupements de communes. Les équipements sportifs sont éligibles à la DSIL. Toutes les communes et tous les établissements publics de coopération intercommunale (EPCI) à fiscalité propre, de métropole et des régions d’outre-mer, y compris Mayotte, ainsi que les pôles d’équilibre territoriaux et ruraux (PETR) peuvent percevoir la DSIL. De manière dérogatoire, lorsque la subvention s’inscrit dans le cadre d’un contrat signé entre l’une des collectivités éligibles et le représentant de l’État, les maîtres d’ouvrage désignés par le contrat peuvent être bénéficiaires de la subvention.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 En 2020, 33,02 M€ de la DSIL ont été consacrés au financement de travaux concernant des équipements sportifs avec un taux moyen de subvention de 19,61 %.
 
@@ -353,7 +336,6 @@ Une dotation rénovation thermique de 950 M€, composée d’une première enve
 Depuis la désignation de Paris comme ville hôte des jeux olympiques et paralympiques (JOP) de 2024 le 13 septembre 2017 à Lima par le Comité international olympique (CIO), leur organisation repose principalement sur deux structures créées dès décembre 2017 et dont le fonctionnement est effectif depuis le début de l’année 2018. La première est le Comité d’organisation des Jeux olympiques et paralympiques (COJO), qui a pour rôle principal de planifier, d’organiser et de livrer les Jeux ainsi que de financer les dépenses organisationnelles et toutes les installations provisoires. Le COJO est une association loi 1901 dont la dénomination officielle est « Paris 2024 ».
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 La seconde structure est la Société de livraison des ouvrages olympiques (SOLIDEO), établissement public industriel et commercial placé sous la tutelle de l’État1, qui a pour mission de livrer les équipements pérennes nécessaires à l’organisation des Jeux, puis de les reconfigurer pour l’usage du grand public après ces compétitions. Le soutien et l’accompagnement de l’État à ces deux organes reste principalement assuré par un délégué interministériel aux Jeux olympiques et paralympiques (DIJOP), qui anime et coordonne, avec l’aide de son équipe, les activités des administrations de l’État et des structures concourant à l’organisation des JOP 2024, en liaison avec les préfets concernés et les collectivités territoriales intéressées. Après une année 2018 marquée par la création effective du COJO et de la SOLIDEO ainsi que par l’esquisse des grands axes de leur action, l’année 2019 a été celle de la montée en puissance de ces deux institutions en termes de moyens humains et financiers, de la clarification de leur stratégie et du début de son déploiement. 2020 a été l’année de la stabilisation de la cartographie des sites, celle de la révision des maquettes budgétaires du COJO et de la SOLIDEO ainsi que celle de l’attribution de nombreux marchés de travaux et celle du lancement des premiers chantiers. Tout au long de l’année 2021 ont débuté les travaux concernant de nombreux ouvrages olympiques, certains d’entre eux, temporaires et même pérennes ayant déjà été livrés ou ayant vocation à l’être au cours des prochains mois. 2022 sera l’année au cours de laquelle tous les chantiers auront été engagés et tous les partenariats pour configurer les sites sportifs en vue de la livraison des Jeux de 2024 auront été signés.
 
@@ -374,7 +356,6 @@ En 2020, la SOLIDEO a tenu six conseils d’administration, qui se sont déroul�
 [^1]: 1 La SOLIDEO est placée sous la tutelle de trois administrations relevant de ministères différents : la direction de l’habitat, de l’urbanisme et des paysages (DHUP – ministère de la cohésion des territoires et des relations avec les collectivités territoriales), la direction des sports (ministère de l’éducation nationale, de la jeunesse et des sports, ministère chargé des sports) et la direction du budget (ministère de l’économie, des finances et de la relance).
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 - approbation d’un nouveau tableau financier2 de la SOLIDEO, qui augmente très faiblement, de 8 millions d’euros, par rapport au projet de juin 2018, passant de 1,378 à 1,386 milliards d’euros (voir infra)
 
@@ -397,7 +378,6 @@ Deux autres CA sont programmés avant la fin de l’année 2021.
 [^2]: 2 Montant des contributions publiques accordées à l’établissement au cours de la période (2018-2025).
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 ## 1.1.2 Performance de l’établissement en matière de respect des échéances
 
@@ -430,7 +410,6 @@ Ces éléments de contexte expliquent l’écart entre les cibles initiales et l
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Ces chiffres ne traduisent toutefois en aucun cas un risque sur la capacité de l’établissement à livrer l’ensemble des ouvrages olympiques et paralympiques dans les délais requis.
 
@@ -455,7 +434,6 @@ Par ailleurs, en application de la Charte pour l’emploi et le développement t
 [^3]: 3 Le projet de construction du centre aquatique du Pont de Bondy à Noisy-le-Sec est remplacé par une opération de rénovation de la piscine Maurice Thorez à Montreuil, dont les travaux seront achevés au plus tard en mai 2024
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 ## 1.1.3 Performance de l’établissement en matière de respect des coûts
 
@@ -466,7 +444,7 @@ La SOLIDEO a mis en place une architecture complète de pilotage et de suivi de 
 - une alerte du conseil d’administration qui peut prendre des mesures correctrices au cas où elles n’auraient pas pu l’être aux deux niveaux précédents À compter de 2022, un nouvel indicateur de suivi budgétaire sera mis en place.
 
 <!-- tableau id=p026-t298 pages=26 -->
-Il comporte deux sous-indicateurs, dont les formulations exactes et les cibles sont mentionnés dans le tableau ci-dessous :
+- **Titre** : Il comporte deux sous-indicateurs, dont les formulations exactes et les cibles sont mentionnés dans le tableau ci-dessous :
 
 | Indicateur : Nombre d’ouvrages financés par le programme 350 dont l’équilibre budgétaire est préservé | Cible 2022 |
 | --- | --- |
@@ -491,7 +469,6 @@ Il convient de préciser que deux dépenses ont été sorties du tableau financi
 -Centres de préparation aux Jeux désormais pris en charge par le budget de l’Agence nationale du sport et donc par le programme 219 « Sport » à hauteur de 20 M€ ;
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 -indemnisation du consortium du Stade de France des pertes causées par la fermeture du stade en raison des travaux pour les JOP 2024, relevant désormais d’une autre action du Programme 350, à hauteur de 3,3 M€.
 
@@ -502,7 +479,7 @@ Cette évolution était prévue par le protocole financier du 14 juin 2018 qui a
 Le tableau financier de la SOLIDEO en euros courants intégrant l’indexation donne ainsi un budget global de 1,553 Mds €, dont 1,044 Mds € à la charge de l’État, soit 167 M€ d’hypothèse d’indexation, dont 111M€ à la charge de l’État.
 
 <!-- tableau id=p027-t337 pages=27 -->
-Les financements par ouvrage figurent dans ce tableau :
+- **Titre** : Les financements par ouvrage figurent dans ce tableau :
 
 | Financement Ouvrages Maître d'ouvrage SOLIDEO | Financement Ouvrages Maître d'ouvrage SOLIDEO | Financement Ouvrages Maître d'ouvrage SOLIDEO | Etat | Région Île-de-France | Ville de Paris | Métropole du Grand Paris | Département des Hauts-de-Seine | Départment de Seine-Saint-Denis | Département des Yvelines | EPT Plaine Commune | EPT Paris Terres d'Envol | Dugny | Le Bourget | CASQY | Marseille | Réserve déjà utilisée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -571,7 +548,6 @@ Les financements par ouvrage figurent dans ce tableau :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 À noter que le coût d’objectif de chaque opération comporte :
 
@@ -594,10 +570,8 @@ Les financements par ouvrage figurent dans ce tableau :
 
 Le tableau suivant présente le total des contributions de chaque financeur au budget de l’établissement ainsi que son cadencement prévisionnel entre 2018 à 2025.
 
-## Contributions publiques prévisionnelles au budget de la SOLIDEO par acteur et par an
-
 <!-- tableau id=p028-t543 pages=28 -->
-Contributions publiques prévisionnelles au budget de la SOLIDEO par acteur et par an
+- **Titre** : Contributions publiques prévisionnelles au budget de la SOLIDEO par acteur et par an
 
 | Financeurs (en milliers d'€) | 2018 | 2019 | 2020 | 2021 | 2022 | 2023-2025 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -621,7 +595,6 @@ Contributions publiques prévisionnelles au budget de la SOLIDEO par acteur et p
 [^4]: 4 Le plafond d’emplois 2022 de l’opérateur sera ajusté pour tenir compte des décisions prises en cours de gestion 2021.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 Il convient de préciser que les dépenses de l’établissement connaitront un pic en 2022, du fait d’une activité simultanée de la quasi-totalité des chantiers de travaux, dont la moitié sera lancée avant la fin de l’année 2021. En 2023, la plupart des ouvrages seront livrés, les derniers le seront à la fin du printemps 2024.
 
@@ -646,7 +619,6 @@ Ainsi, la part relative des acquisitions foncières dans le budget de la SOLIDEO
 Dans le même temps, en sens inverse, la part des financements consacrés aux études et aux travaux dans les dépenses de l’établissement n’a cessé d’augmenter, progressant de 6,3 % du total des dépenses en 2018 (2,3 M€), à 32,7 % en 2019 (30,1 M€), à 39,7 % en 2020 (86,6 M€), à 83,8 % (260,7 M€) en 2021, puis à 85,5 % (415,5 M€) en 2022.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 ## 2. Le soutien public en faveur des équipements olympiques hors budget de la SOLIDEO : une catégorie très diversifiée et des moyens en progression
 
@@ -665,7 +637,6 @@ Au cours de ces trois dernières années, des besoins nouveaux ont fait apparaî
 - la part du financement de la rénovation ou de la modernisation des sites d’entraînement restant à la charge des collectivités maîtres d’ouvrage ; le financement de ces équipements, répertoriés dans le dossier de candidature et au nombre de 51, bénéficiera d’un soutien de la SOLIDEO pour 16 d’entre eux, dont seulement 5 pour une prise en charge totale (Grande nef de l’Ile des Vannes et complexe sportif de l’Ile des Vannes à L’Ile-Saint-Denis, piscine de Marville, gymnase Pablo Neruda à Saint-Ouen et gymnase du Bourget), les 11 autres étant également cofinancés par les maîtres d’ouvrage, une commune le plus souvent (voir tableau infra).
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 ## 2.1.2 Liste des ouvrages concernés et chiffrage
 
@@ -680,19 +651,16 @@ Au titre de la première catégorie (équipements de compétition), on trouve pa
 - l’enfouissement des lignes à haute tension dans le secteur du Village olympique et paralympique (Saint-Denis, L’Ile-Saint-Denis et Villeneuve-la-Garenne) : pour la réalisation de cet ouvrage, justifié par des motifs de sécurité pour les athlètes et des futurs habitants du quartier, la part du financement prise en charge par la SOLIDEO (intégralement apportée par l’État), ne représente qu’environ un tiers de la dépense ; RTE (Réseau de Transport d’Électricité, maitre d’ouvrage) pour 27,786 M €, la MGP pour 18,125 M € et la commune de Villeneuve-la-Garenne pour 13,448 M€, sont les autres financeurs du projet (décision validée au CA du 28 novembre 2019) ;
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 - la construction d’une base avancée de la préfecture de police au Village olympique et paralympique (Saint-Denis) : il s’agit d’un équipement qui participe à la sûreté et la sécurité durant les Jeux mais également lors de la phase d’héritage, puisque le bâtiment sera pérenne ; il consiste en un centre de secours pour la brigade des sapeurs-pompiers de Paris (BSPP) visant à assurer la sécurité du Village, puis du futur quartier d’habitation, et un établissement flottant pour la brigade fluviale et les plongeurs de la BSPP ; le financement de l’équipement, est pris en charge par la SOLIDEO pour 10,997 M€ et par l’État hors budget de la SOLIDEO (transfert de la maîtrise d’ouvrage à la préfecture de police) pour un montant de 5,665 M€. Dans la catégorie des équipements scolaires ou de transport à construire ou à reconstruire au sein des ZAC du Village olympique et paralympique et du Cluster des médias, on peut recenser le lycée Marcel Cachin et les groupes scolaires de Saint-Ouen et de Saint-Denis dans le secteur du Village olympique et paralympique, ainsi que celui du Bourget et la passerelle reliant cette commune à Dugny au-dessus de l’A1 dans celui du Cluster des médias. Enfin, la quatrième catégorie d’équipements connaissant un financement public mixte (SOLIDEO et hors SOLIDEO) concerne les sites d’entrainement nécessitant des travaux de construction ou de rénovation. Au nombre de 51, ils sont répertoriés dans le dossier de candidature de Paris 2024 et ont vocation à permettre aux athlètes de se préparer aux épreuves olympiques et paralympiques au cours des semaines voire des jours précédant leur épreuve. C’est la raison pour laquelle les sites d’entrainement sont localisés à proximité des sites de compétition, soit en Ile-de-France pour la totalité d’entre eux, sauf un qui concerne la voile, à Marseille. Sur les 16 sites d’entrainement bénéficiant d’un soutien de la SOLIDEO, 11 d’entre eux sont situés en Seine-Saint-Denis, 4 à Paris et un dans les Hauts-de-Seine. Il reste que 24 des 62 ouvrages sous la maîtrise d’ouvrage ou la supervision de la SOLIDEO bénéficient également de crédits publics hors budget de l’établissement. Ils proviennent d’au moins 14 financeurs différents, dont 8 ne sont pas contributeurs aux ressources de l’établissement : l’EPT Est Ensemble, les villes d’Aulnay-sous-Bois, Aubervilliers, Saint-Denis, Saint-Ouen, Colombes et Villeneuve-la-Garenne ainsi que RTE, opérateur de l’État. Dans tous les cas, il s’agit d’ouvrages dont la construction ou la rénovation n’aurait pas eu lieu sans l’accueil des Jeux olympiques et paralympiques de 2024, du moins pas avant cette date.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 ## 2.2 Les centres de préparation aux Jeux (CPJ)
 
 Naguère appelés « bases arrières » ou « bases avancées », les CPJ sont des centres d’entrainement ayant vocation à accueillir, après les Jeux de Tokyo, des stages de préparation d’athlètes de haut niveau, principalement issus de délégations étrangères, en vue de l’échéance des Jeux de 2024. Ces projets, consistant en une offre d’équipements sportifs de haut niveau, couplée à une offre d’hébergement, de restauration et de soins dans une relative unité de lieu, sont généralement portées par une collectivité territoriale, le plus souvent par une commune ou une communauté d’agglomération. Le cahier des charges des CPJ et la plateforme d’inscription ont été accessibles en ligne entre juin et novembre 2019. Les candidatures retenues sur la base d’une instruction, réalisée entre février et juillet 2020 conjointement par le COJO, les fédérations sportives et les services déconcentrés du ministère chargé des sports, ont donné lieu à la labellisation, le 5 octobre 2020 par le COJO, de 620 CPJ qui couvrent la quasi-totalité des départements métropolitains et d’outre-mer. Un catalogue répertoriant l’ensemble de ces centres a été adressé dès le premier trimestre de cette année à toutes les fédérations internationales et aux comités nationaux olympiques et paralympiques étrangers. Afin de financer des travaux de modernisation ou l’achat de matériel en faveur de la haute performance sportive au sein des CPJ, l’Agence nationale du sport a été dotée d’une enveloppe de 20 M€ pour 2021 et 2022. 14 M€ ont été affectés en 2021 sur le budget de l’Agence nationale du sport (ANS) pour contribuer au financement de 42 projets sur l’ensemble du territoire, portés par une collectivité territoriale (dans la grande majorité des cas) ou par un CREPS. Au moins un CPJ a été financé dans chaque région métropolitaine (sauf la Corse, qui n’avait déposé aucun dossier), et dans trois régions ultramarines. Le choix de ces 42 projets a été effectué par un comité de pilotage réunissant l’ANS, le COJO, la SOLIDEO, la DIJOP, la direction des sports et une DRAJES) le 9 juin 2021. Les dossiers avaient été instruits par l’ANS sur la base d’une grille de notation privilégiant les critères sportifs mais tenant également compte de critères « complémentaires », dont la carence territoriale en équipements sportifs et l’exemplarité environnementale de l’équipement. 74 dossiers ont été analysés par l’Agence, dont 70 ont été jugés recevables. Le total des subventions demandées à l’ANS (dans la limite de 50 % du coût total) représentait 29,7 M€. Le total des investissements envisagés sur ces 70 équipements sportifs était toutefois bien supérieur, de l’ordre de 140 M€.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 La plupart du temps, les plans de financement font intervenir, outre le porteur de projet, logiquement le principal financeur (dans 43 cas une commune, dans 17 autres une intercommunalité, dans 3 un Département et dans les 7 derniers une Région), la plupart des autres échelons territoriaux, mais aussi à une échelle résiduelle des fonds d’État (DETR, DSIL, FNADT, ANRU, etc…), des programmes européens (Leader, notamment) et le mouvement sportif. Le total de 140 M€ se répartit de la façon suivante :
 
@@ -713,7 +681,6 @@ La plupart du temps, les plans de financement font intervenir, outre le porteur 
 Après confirmation des contributions de l’ensemble des co-financeurs des CPJ sur les deux appels à projet et répartition des crédits additionnels de 6 M€ de l’ANS pour compléter le financement des travaux sur les CPJ, les financements publics relatifs aux CPJ auront vocation à être retracés à partir de l’an prochain.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 ## 3. Le soutien au COJO : un financement public désormais effectif
 
@@ -736,7 +703,6 @@ Ce tableau synthétique appelle les quelques précisions suivantes.
 S’agissant de la stratégie d’engagement des collectivités territoriales et du mouvement sportif, celle-ci s’incarne dans le dispositif intitulé « Terre de Jeux », lancé en juin 2019.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Les candidatures en vue de l’obtention du label s’effectuent via une plateforme électronique. L’attribution du label est conditionnée à l’obligation de respecter au moins 9 critères :
 
@@ -757,7 +723,6 @@ Enfin, la fin de l’année 2020 a été marquée par l’approbation du schéma
 Elle précise les conditions de recrutement, les droits, les devoirs, les garanties offertes et les catégories de missions qui seront confiées aux quelques 40 000 à 45 000 volontaires nécessaires à l’organisation des JOP 2024. L’État veillera à ce qu’une part non négligeable de ces recrutements, qui commenceront au début de l’année 2023, s’effectue auprès de personnes en situation de handicap et de résidents non franciliens.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 ## 3.1.2 Héritage et durabilité
 
@@ -786,7 +751,6 @@ Cette ambition ne se limite pas aux Jeux paralympiques et poursuit trois objecti
 - création d’un comité de l’excellence environnementale pour suivre la mise en œuvre de la stratégie environnementale du COJO Paris 2024, formuler des recommandations et émettre des avis sur des projets précis du comité d’organisation en matière d’excellence environnementale
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 - validation de la charte des Volontaires : ce document élaboré en étroite collaboration entre le COJO Paris 2024 et les services de l’État, conformément aux dispositions de l’article 8 de la loi relative aux Jeux olympiques et paralympiques du 26 mars 2018, précise de manière claire et détaillée les droits, les devoirs, les garanties, les catégories d’activités et les conditions d’exercice des missions qui pourront être confiées aux quelques 35 000 à 40 000 volontaires bénévoles, dont le recrutement à partir de 2023 et l’activité pendant les Jeux doivent s’opérer dans un cadre juridique sécurisé
 - validation des principes directeurs du relais de la flamme : ambition de traverser un maximum de départements y compris Outre-Mer, en privilégiant les bassins de population importants, de garantir la parité et l’inclusion des personnes en situation de handicap parmi les relayeurs, valorisation du patrimoine français, des sites emblématiques et des cultures locales
@@ -812,7 +776,6 @@ En outre, le COJO a également d’ores et déjà conclu un accord de partenaria
 Trois ans avant les Jeux de Paris 2024, le COJO annonce avoir déjà rempli 56 % de son objectif de levée de fonds auprès de partenaires privés dits « domestiques » (par distinction avec les partenaires du Comité International Olympique, dits « TOP » dont les contributions sont comptabilisées avec la subvention du CIO).
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 Cette proportion est tout à fait analogue à celle qu’avait enregistrée le comité d’organisation des Jeux de Londres 2012 trois ans avant l’événement.
 
@@ -823,7 +786,7 @@ En dépit de la crise sanitaire actuelle et de ses conséquences économiques, l
 Le COJO a conduit tout au long de l’automne 2020 un exercice de révision approfondi de son budget pluriannuel poste par poste, en lien étroit avec son comité d’audit, la DIJOP, la direction du Budget et le ministère de l’Intérieur.
 
 <!-- tableau id=p039-t291 pages=39 -->
-La synthèse de ce nouveau budget, par comparaison avec le budget initial qui datait de la période de candidature, est présentée dans le tableau ci-dessous.
+- **Titre** : La synthèse de ce nouveau budget, par comparaison avec le budget initial qui datait de la période de candidature, est présentée dans le tableau ci-dessous.
 
 |  |  |  |
 | --- | --- | --- |
@@ -859,7 +822,6 @@ Ce budget reste équilibré en recettes et en dépenses, ne progressant que de 2
 En recettes, un effort supplémentaire des partenaires dits « TOP » (The Olympic Programme) du CIO ainsi qu’une prévision à la hausse des recettes de billetterie liée à l’augmentation de la jauge de spectateurs pour certains sports (rugby à 7 désormais au Stade de France et non plus à Jean Bouin, handball au Stade Pierre Mauroy à Lille au lieu du Parc des Expositions de la Porte de Versailles) permettent de dégager une centaine de millions d’euros supplémentaires.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 D’autres marges de manœuvre proviennent d’un effort d’économies sur certaines dépenses, en particulier celles relatives aux sites et infrastructures grâce à l’optimisation du concept (cf. 2.) pour plus de 100 millions d’euros ainsi que d’une rationalisation des coûts opéré dans un certain nombre d’autres directions du COJO pour près de 100 millions d’euros (notamment celles de la marque, des événements et de la créativité avec une réduction des dépenses sur les cérémonies et les célébrations, celle de la communication ou encore celle des relations internationales).
 
@@ -884,7 +846,6 @@ Chacune de ces deux collectivités territoriales a adopté en 2020 une délibér
 L’État, quant à lui, a fait le choix de ne pas subventionner le COJO en 2021 et de concentrer le soutien financier qu’il lui accordera sur les exercices 2022 à 2024. Une première tranche est prévue au PLF 2022. Elle est fixée à 25 M€.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 En outre, l’article 200 de la LFI pour 2021 a permis d’étendre sa garantie auprès du CIO pour faciliter la signature de l’accord sur le remboursement des avances sur droits de diffusion télévisuelle, condition sine qua non du versement anticipé par le CIO (avant les Jeux de 2024) d’une subvention au COJO. Le montant total, fixé par le contrat de Ville hôte, des versements du CIO au COJO s’élèvera à 855 M $, dont une part significative a été versée dès l’année 2021.
 
@@ -909,12 +870,9 @@ Il intègre à ce stade :
 (i) Les financements publics prévus au bénéfice du COJO (100 M€) ; (ii) Les financements publics prévus au bénéfice de la SOLIDEO (1 553 M€) ; (iii) Des financements publics complémentaires (enveloppe non exhaustive – voir ci-après -, le périmètre retenu donne une évaluation de 455 M€, très majoritairement portés par les collectivités locales).
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
-
-## Investissements publics liés à l’organisation des JOP 2024
 
 <!-- tableau id=p042-t096 pages=42 -->
-Investissements publics liés à l’organisation des JOP 2024
+- **Titre** : Investissements publics liés à l’organisation des JOP 2024
 
 | Financeurs (en milliers d'€) | COJO | SOLIDEO | Autres investissements | Total |
 | --- | --- | --- | --- | --- |
@@ -952,7 +910,6 @@ Investissements publics liés à l’organisation des JOP 2024
 - Les dépenses liées aux Centres de préparation aux Jeux (CPJ) – voir supra
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 ### Sur cette dimension des investissements publics hors budgets COJO et SOLIDEO, le tableau intègre à ce stade des dépenses qui sont pour l’essentiel des dépenses des collectivités et qui englobent :
 
@@ -963,7 +920,6 @@ Investissements publics liés à l’organisation des JOP 2024
 [^5]: 5 Ce chiffre est un plafond dans la mesure où il présuppose que l’ensemble de ces études seront conduites par des prestataires externes. Or, certaines d’entre elles seront réalisées par les services d’études et de statistiques des ministères concernés, dans le cadre de leur programme de travail habituel.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 ### L’héritage des JOP 2024
 
@@ -990,7 +946,6 @@ L’accroissement de la capacité de traitement des échantillons doit permettre
 [^6]: 6 Ce laboratoire deviendra juridiquement indépendant de l’AFLD à compter du 1er janvier 2022.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 Sur le coût total de l’opération mentionné supra à 13,3 M€ TTC, il convient de noter que 0,5 M€ seront financés par l’AFLD sur sa subvention et ne nécessitent donc pas de crédits supplémentaires de l’État.
 
@@ -1017,7 +972,6 @@ Le principal manque à gagner pour l’État correspond à l’exonération de l
 Concernant la taxe sur les salaires, il convient de noter qu’elle est due par les employeurs établis en France qui ne sont pas redevables de la TVA. Or, le comité d’organisation des Jeux olympiques et paralympiques est soumis aux impôts commerciaux et n’est donc pas redevable de la taxe sur les salaires.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 Les pertes de recettes pour les collectivités territoriales résultent essentiellement de l’exonération des impôts et taxes suivantes :
 
@@ -1045,16 +999,13 @@ La dépense fiscale correspondant à l’exonération de la retenue à la source
 L’article 128 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 dispose : « L’organisme désigné comme fournisseur officiel des services de chronométrage et de pointage pour les Jeux olympiques et paralympiques de Paris de 2024 n’est pas redevable des impositions mentionnées aux a, b et d du 1° du I de l’article 1655 septies du code général des impôts au titre des rémunérations perçues du comité d’organisation des Jeux olympiques et paralympiques en contrepartie des services de chronométrage et de pointage fournis dans le cadre de ces compétitions. »
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 Cette dérogation fiscale accordée au chronométreur officiel des Jeux permet à la France de respecter ses engagements auprès du CIO découlant de la lette de garantie (G 2.12) adressée par le Premier ministre au président du CIO le 3 août 2016, elle-même rédigée sur la base des stipulations de l’article 22 du contrat de ville hôte.
 
 La dépense fiscale correspondante pour l’État est très difficilement chiffrable. Un travail visant à aboutir à une estimation précise et fiable est en cours. Toutefois, eu égard au chiffre d’affaires et aux marges prédictibles du chronométreur officiel à l’occasion des JOP 2024 et compte tenu du taux de l’impôt sur les sociétés prévu à partir de 2022 (25 %), on peut estimer à ce stade le coût de l’exonération fiscale à environ 4 M€.
 
-## À titre d’illustration, la ventilation des crédits de paiement 2021 (LFI) et 2022 (PLF) sur les Programmes 219 et 350 a été la suivante :
-
 <!-- tableau id=p047-t333 pages=47 -->
-À titre d’illustration, la ventilation des crédits de paiement 2021 (LFI) et 2022 (PLF) sur les Programmes 219 et 350 a été la suivante :
+- **Titre** : À titre d’illustration, la ventilation des crédits de paiement 2021 (LFI) et 2022 (PLF) sur les Programmes 219 et 350 a été la suivante :
 
 |  |  | LFI 2021 › T2 HT2 | LFI 2021 › T2 HT2 | Total |
 | --- | --- | --- | --- | --- |
@@ -1090,7 +1041,6 @@ La dépense fiscale correspondante pour l’État est très difficilement chiffr
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 # MINISTERE DES ARMEES
 
@@ -1126,7 +1076,6 @@ Focus sur le sport dans le milieu associatif et l’économie sociale et solidai
 - environ 5 000 postes financés par ANS (hors postes en apprentissage).
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 Dans le domaine de l’économie sociale et solidaire (ESS) qui représente 10% du PIB français, il faut noter que 222 000 établissements travaillent dans le secteur du sport et emploient environ 2 400 000 salariés. Ainsi, l’économie sociale et solidaire représente 14 % de l’emploi salarié dans le secteur privé (soit plus d’un emploi sur huit dans le secteur privé). 87 % de ces établissements sont des structures modestes et ont moins de 20 salariés. Ces entités s’appuient également sur 22 000 000 de bénévoles. 85% de ces entités sont des associations. En réponse à la crise sanitaire, le dispositif "UrgencESS" a été instauré par le secrétariat d’État à l’Économie sociale, solidaire et responsable. Il s’agit d’un fonds d’urgence doté de 30 millions d’euros, pour les petites associations employeuses et les autres structures de l’ESS de moins de 10 salariés, mis en place dès janvier 2021. Cela leur a permis d’obtenir une subvention comprise entre 5000 € et 8000 €, ainsi qu’un accompagnement et un diagnostic dédié, afin de les aider à traverser cette crise qui met à mal leur trésorerie. 15 748 demandes ont été reçues entre janvier et le 31 juillet 2021, date de fermeture du site permettant de formuler la demande d’aide. Au 31 août 2021, 28 683 000 € de subventions été confirmées. Parmi les structures bénéficiaires, 24 % appartiennent au champ d’activité du secteur « sport », domaine d’activité le plus représenté devant celui de la culture (20 %).
 
@@ -1141,7 +1090,6 @@ L’appel à projets « Sport de très haute performance » est un Programme Pri
 - D-day : ce projet visera l’optimisation des programmes et charges d’entrainement et son adaptation aux individus/athlètes dans leur environnement/cadre de vie. Ce projet, porté par Laurent Bosquet, directeur du Laboratoire MOVE* associe l’université de Poitiers, le CNRS, l’IRBA ainsi que la fédération de natation. Il a reçu une dotation de 1 375 765 €.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 - FULGUR : ce projet vise à une planification individualisée de la charge d’entraînement adaptée aux propriétés musculaires pour réduire l’incidence des blessures en sprint. Ce projet et coordonné par l’INSEP et est multidisciplinaire (Athlétisme, rugby, sports de glace). Ce projet a reçu une dotation de 1 890 906 €.
 
@@ -1158,7 +1106,6 @@ L’appel à projets « Sport de très haute performance » est un Programme Pri
 L'impact financier, économique et social de la crise sanitaire est sans précédent et les différentes mesures destinées à maîtriser le risque pandémique (arrêt puis reprise progressive et adaptée des différentes activités et évènements sportifs, jauge évènementielle, distanciation physique, huis clos, reports et annulations) continuent de peser lourdement sur tous les secteurs d'activité du sport. Dès mi-avril 2020, la perte de valeur pour l'ensemble de la filière avait été estimée à 19,4 Mds€, soit 25 % de son chiffre d'affaires annuel. S'agissant en particulier du sport professionnel, de premiers travaux partiels ont permis d'évaluer un impact économique de la Covid-19 sur les clubs membres de l'Association nationale des ligues de sport professionnel (ANLSP) de 1,455 Md€ sur les saisons 2019-2020 et 2020-2021. De la même manière, pour les 180 000 associations sportives, les pertes ont été estimées à environ 30 % de leur budget. À la rentrée 2020, la période de réinscription dans les clubs sportifs avait été fortement impactée entrainant une baisse d'environ 30 % de licenciés. Le deuxième confinement d'octobre est venu renforcer la brutalité de l'impact dans le champ sportif.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 Une appréciation évolutive et actualisée des conséquences de la crise sanitaire est encore nécessaire au regard de la situation épidémiologique actuelle et de la mise à jour des estimations de cet impact économique. À titre d'exemple le spectacle sportif, notamment des championnats professionnels, a été soumis à des limitations d'accueil du public jusqu'au 29 juin 2021. Ainsi, la direction des sports vient d'engager au mois de septembre 2021, dans le contexte sans doute davantage favorable des semaines et mois à venir menant à une sortie de la présente crise, un travail d'évaluation détaillé de l'impact de la crise Covid-19 sur l'écosystème sport, dans toutes ses composantes, sous l'égide de l'Observatoire de l'économie du sport (OES). Ce travail, en partenariat avec l'Observatoire du Groupe BPCE, donnera notamment lieu à une restitution lors du 4e colloque de l'OES, courant décembre. L’évolution de la situation, notamment en matière de prise de licence, est également suivie de près. C'est avec cette préoccupation que le ministère chargé des sports avec ses partenaires, le Comité national olympique et sportif français, le Comité paralympique et sportif français, l'Agence nationale du Sport (ANS) et le mouvement sportif dans son ensemble ont lancé début septembre 2020 une campagne de soutien à l'activité intitulée « EnVie de sport ». Le déploiement de la campagne de vaccination et le respect des mesures barrières avec la déclinaison de protocoles sanitaires dans chaque discipline sportive devraient désormais permettre, dans l'hypothèse d'une nouvelle dégradation de la situation sanitaire nationale, de ne pas restreindre les activités sportives, garantissant une continuité économique et un faible impact. Cette rentrée 2021 est ainsi placée sous le signe de la vigilance, mais doit être envisagée, au-delà de l'optimisme, avec réalisme. Dans cette dynamique renforcée par le rayonnement des Jeux Olympiques et Paralympique de Tokyo, une nouvelle campagne de communication a été initiée, pilotée par le ministère chargé des sports et portée par le Gouvernement. Cette campagne intitulée « C'est trop bon de faire du sport », a débuté le vendredi 13 août 2021 par une vague de spots à la radio. Elle se poursuit depuis le 16 août 2021 à la télévision et en présence digitale comme en affichage urbain, partout en France. Cette campagne, dont la bande-son est « I will survive », met en scène le sport du quotidien sous l'angle du plaisir et de la légèreté. Cette campagne associée au dispositif gouvernemental du Pass'Sport entend assurer une reprise importance de l'activité sportive dans les clubs limitant les impacts à venir pour 2022. Ainsi, le Gouvernement a mis en place des dispositifs de soutien économique inédits pour accompagner l’économie française dans la crise. Le sport fait partie des secteurs les plus impactés. En complément des aides de droit commun, des dispositifs de sauvegarde sectoriels et un plan de relance ad hoc ont été mis en place pour soutenir les acteurs du sport.
 
@@ -1167,7 +1114,6 @@ Le bilan des aides actuelles se décline de la manière suivante :
 -Prise en charge par l'État des indemnités de chômage partiel : 1,32 Mds € (source ASP-DGEFP-Dares – Extraction du SI APART du 18 août 2021, s'arrêtant aux données du 17 août 2021, traitements Dares ; période : mars 2020 – juillet 2021) ; - Versements au titre des Prêts Garantis par l'État : 2,16 Mds € (estimation DS d'après sources bancaires ; période courant jusqu'au 3/9/2021) ; - Versements au titre du Fonds national de solidarité (hors aide visant à compenser les coûts fixes non couverts et aide en faveur des gestionnaires publics et privés des remontées mécaniques) :
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 2,24 Mds € (source DGFIP, données au 2/9/2021 ; période : mars 2020 – août 2021) ; - Versements au titre de l'aide visant à compenser les coûts fixes non couverts : 74,7 M€ (source DGFIP ; période courant jusqu'au 2/9/2021) ; - Versements au titre de l'aide en faveur des exploitants des remontées mécaniques : 598 M€ (source DGFIP ; période courant jusqu'au 2/9/2021) ; - Montant des cotisations et contributions patronales URSSAF et AGIRRC-ARRCO exonérées : 600 M€ (source Ministère des Solidarités et de la Santé ; périodes : mars-juin 2020 et octobre 2020 – mai 2021) ; - Versements au titre de la compensation des pertes de recettes d'exploitation (billetterie et restauration) : 102 M€ (source DS ; période : juillet-décembre 2020) et 96 M€ au titre de la prolongation du dispositif en 2021 (source DS : janvier-juin 2021 – montant estimatif à ce jour) - Soutien spécifique aux centres équestres et aux poney-clubs : 20,7 M€ (source IFCE) ; - Soutien spécifique aux écoles de ski : montant estimé à 30-35 M€ à ce jour ; - Exonérations de fiscalité ou de loyers et de redevances d’occupation du domaine public : non estimé à ce jour ; - Versements additionnels aux clubs sportifs professionnels par les collectivités locales au titre de la mesure temporaire de relèvement des plafonds de subventions et d'achats de prestations : 5,4 M€ (estimation DS d'après sources ligues professionnelles).
 
@@ -1183,7 +1129,6 @@ Ce fonds, dont les crédits proviennent pour une part de 8 M€ du budget de l'A
 - Pour faire face aux pertes de recettes d'exploitation des clubs professionnels (billetterie, vente de nourriture et de boissons) liées à l'arrêt des compétitions du fait de la crise sanitaire, un dispositif de compensation de pertes d'exploitation a été mis en place par l'État sur le programme 219 « Sport ». 107 M€ en AE=CP ont ainsi été ouverts par décret n° 2020-1472 du 27 novembre 2020 afin de compenser partiellement ces pertes sur la période du 10 juillet au 31 décembre 2020. Le dispositif ne démarrant qu'en 2021, l’intégralité des crédits a été reporté sur la gestion 2021. La persistance de la pandémie n'ayant pas permis, au début de l'année 2021, la reprise sans conditions d'accès des activités d'organisation de compétitions et de manifestations sportives, le Gouvernement a prolongé, par le décret n° 2021-1108 du 23 août 2021, ce dispositif de compensation des pertes de recettes des organisateurs de compétitions et manifestations sportives pour la période du 1er janvier au 29 juin 2021 (99,75 M€ financés pas transfert).
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 - Le dispositif « Pass'sport » qui doit permettre la reprise du sport par les jeunes, a donné lieu à une ouverture de 100 M€ en la loi de finances rectificative n°2021-953.
 - Le plan de relance prévoit par ailleurs une enveloppe globale de 122 M€ sur 2021-2022 consacrée au soutien au monde sportif.
@@ -1206,10 +1151,8 @@ Enfin, 1 M€ est piloté directement par la direction des sports au titre de la
 
 L’ensemble des données concaténées ci-dessous sont issues du » Poids économique du sport » édité par l’institut national de la jeunesse et de l’éduction populaire (INJEP), sur la base de données fournies par la direction générale des finances publiques (DGFiP).
 
-## A. Les dépenses en faveur du sport des administrations publiques locales
-
 <!-- tableau id=p053-t533 pages=53 -->
-A. Les dépenses en faveur du sport des administrations publiques locales
+- **Titre** : A. Les dépenses en faveur du sport des administrations publiques locales
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1226,12 +1169,9 @@ A. Les dépenses en faveur du sport des administrations publiques locales
 En milliards d'euros Source: Poids économique du sport – Édition 2021, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
-
-## B. L’évolution des dépenses en faveur du sport des administrations publiques locales
 
 <!-- tableau id=p054-t100 pages=54 -->
-B. L’évolution des dépenses en faveur du sport des administrations publiques locales
+- **Titre** : B. L’évolution des dépenses en faveur du sport des administrations publiques locales
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1240,10 +1180,8 @@ B. L’évolution des dépenses en faveur du sport des administrations publiques
 
 Évolution annuelle en % Source: Poids économique du sport – Édition 2021, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 
-## C. Les dépenses en faveur du sport des communes
-
 <!-- tableau id=p054-t307 pages=54 -->
-C. Les dépenses en faveur du sport des communes
+- **Titre** : C. Les dépenses en faveur du sport des communes
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1259,10 +1197,8 @@ C. Les dépenses en faveur du sport des communes
 
 En milliards d'euros Source: Poids économique du sport – Édition 2021, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 
-## D. L’évolution des dépenses en faveur du sport des communes
-
 <!-- tableau id=p054-t567 pages=54 -->
-D. L’évolution des dépenses en faveur du sport des communes
+- **Titre** : D. L’évolution des dépenses en faveur du sport des communes
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1276,12 +1212,9 @@ Source: Poids économique du sport – Édition 2021, INJEP-MEDES, à partir des
 (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
-
-## E. Dépenses en faveur du sport des régions et départements à prix courants
 
 <!-- tableau id=p055-t100 pages=55 -->
-E. Dépenses en faveur du sport des régions et départements à prix courants
+- **Titre** : E. Dépenses en faveur du sport des régions et départements à prix courants
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1297,10 +1230,8 @@ E. Dépenses en faveur du sport des régions et départements à prix courants
 
 En milliards d'euros Source: Poids économique du sport – Édition 2021, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 
-## F. Évolution des dépenses en faveur du sport des régions et départements
-
 <!-- tableau id=p055-t343 pages=55 -->
-F. Évolution des dépenses en faveur du sport des régions et départements
+- **Titre** : F. Évolution des dépenses en faveur du sport des régions et départements
 
 | Rémunération des salariés (D1) Consommations intermédiaires (P2) Transferts courants (D7) (*) Transferts en capital (D9) (*) Acquisition nette d'actifs non financiers (P5+NP) Autres dépenses (1)(*) | 2014 | 2015 ns ns ns ns ns ns | 2016 ns ns ns ns ns ns | 2017 ns ns ns ns ns ns | 2018 ns ns ns ns ns ns | 2019 ns ns ns ns ns ns |
 | --- | --- | --- | --- | --- | --- | --- |

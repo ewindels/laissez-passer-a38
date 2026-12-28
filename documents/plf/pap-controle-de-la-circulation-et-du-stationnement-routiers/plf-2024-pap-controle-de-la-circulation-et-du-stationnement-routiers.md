@@ -517,7 +517,7 @@ Les crédits du programme permettront, essentiellement en 2023 et 2024, de pours
 #### 1.1 – Évolution des vitesses moyennes
 
 <!-- tableau id=p019-t345 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -554,7 +554,7 @@ Le facteur « vitesse excessive ou inadaptée aux circonstances » intervient 
 #### 1.2 – Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention
 
 <!-- tableau id=p020-t450 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -606,7 +606,7 @@ Il convient de noter que le décalage de ces envois est sans incidence sur les d
 #### 1.3 – Disponibilité des radars
 
 <!-- tableau id=p021-t540 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -630,10 +630,8 @@ Pour 2024 et les années suivantes, la cible de disponibilité des radars reste 
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t265 pages=22 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -649,10 +647,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 264 890 000 | 74 750 000 | 339 640 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p022-t465 pages=22 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -671,10 +667,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 23 -->
 <!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p023-t227 pages=23 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -692,10 +686,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 339 640 000 |  | 339 640 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p023-t520 pages=23 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -722,10 +714,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p024-t261 pages=24 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -738,10 +728,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p024-t521 pages=24 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -775,7 +763,7 @@ La modernisation du système d’information de l’éducation routière et du p
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p025-t456 pages=25 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2021 et années précédentes › AE | 2021 et années précédentes › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2024 Prévision › AE | 2024 Prévision › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -785,7 +773,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p025-t579 pages=25 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -798,20 +786,16 @@ Coût détaillé par nature (en millions d'euros)
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p026-t212 pages=26 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 191 048 573 | 0 | 339 950 000 | 369 119 096 | 191 226 554 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p026-t327 pages=26 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2023 | CP 2024 › CP demandés sur AE antérieures à 2024 CP PLF CP FdC et AdP | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2024 | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2024 | CP au-delà de 2026 › Estimation des CP au-delà de 2026 sur AE antérieures à 2024 |
 | --- | --- | --- | --- | --- |
@@ -823,10 +807,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 339 640 000 | 76 580 000 | 49 300 000 | 65 346 554 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p026-t557 pages=26 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -842,10 +824,8 @@ Les restes à payer concernent principalement les dépenses de maintenance, de d
 
 #### ACTION (59,3 %)
 
-#### 01 – Dispositifs de contrôle
-
 <!-- tableau id=p027-t215 pages=27 -->
-01 – Dispositifs de contrôle
+- **Titre** : 01 – Dispositifs de contrôle
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -892,10 +872,8 @@ La dotation prévue pour 2024 doit permettre de financer les dépenses liées :
 
 - au pilotage des dispositifs de contrôle : suivi du bon déroulement des déploiements et de la maintenance des dispositifs de contrôle.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t323 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -923,7 +901,7 @@ Ce poste permet d’assurer :
 - l’externalisation de la conduite des véhicules contenant les radars mobiles (déploiement progressif par région).
 
 <!-- tableau id=p028-t630 pages=28 -->
-Ces dépenses sont exécutées sur le titre 3 (dépenses de fonctionnement) et se répartissent comme suit :
+- **Titre** : Ces dépenses sont exécutées sur le titre 3 (dépenses de fonctionnement) et se répartissent comme suit :
 
 | (en M€) | AE | CP |
 | --- | --- | --- |
@@ -950,7 +928,7 @@ Le parc de radars autonomes sera porté à 800 équipements fin 2024. Ces matér
 Le développement du système d’information sera poursuivi en 2024 afin de permettre l’optimisation des multiples déplacements des radars déplaçables et d’optimiser la définition des missions des voitures radars à conduite externalisée.
 
 <!-- tableau id=p029-t401 pages=29 -->
-Ces dépenses sont exécutées sur le titre 5 (dépenses d’investissement) et se répartissent comme suit :
+- **Titre** : Ces dépenses sont exécutées sur le titre 5 (dépenses d’investissement) et se répartissent comme suit :
 
 | (en M€) | AE | CP |
 | --- | --- | --- |
@@ -977,7 +955,7 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 <!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p030-t142 pages=30 -->
-Ces dépenses sont exécutées sur le titre 3 (dépenses de fonctionnement) et se répartissent comme suit :
+- **Titre** : Ces dépenses sont exécutées sur le titre 3 (dépenses de fonctionnement) et se répartissent comme suit :
 
 | (en M€) | AE | CP |
 | --- | --- | --- |
@@ -992,10 +970,8 @@ Ces dépenses sont exécutées sur le titre 3 (dépenses de fonctionnement) et 
 
 #### ACTION (26,4 %)
 
-#### 02 – Centre national de traitement
-
 <!-- tableau id=p030-t344 pages=30 -->
-02 – Centre national de traitement
+- **Titre** : 02 – Centre national de traitement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1005,10 +981,8 @@ Ces dépenses sont exécutées sur le titre 3 (dépenses de fonctionnement) et 
 
 Cette action porte l’ensemble des crédits consacrés au traitement des messages d’infractions constatées par un dispositif de contrôle automatisé et à leur transformation en avis de contravention. Ces crédits sont versés à l’Agence nationale de traitement automatisé des infractions (ANTAI) au travers d’une subvention pour charges de service public (au titre de ses dépenses de personnel et de fonctionnement) et d’une subvention pour charges d’investissement (pour financer ses dépenses d’investissement).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t549 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1044,10 +1018,8 @@ La subvention pour charges d’investissement de 15 M€ permettra à l’ANTAI
 
 #### ACTION (1,8 %)
 
-#### 03 – Soutien au programme
-
 <!-- tableau id=p031-t397 pages=31 -->
-03 – Soutien au programme
+- **Titre** : 03 – Soutien au programme
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1057,10 +1029,8 @@ La subvention pour charges d’investissement de 15 M€ permettra à l’ANTAI
 
 Cette action porte les crédits de fonctionnement des structures dédiées au pilotage du projet de contrôle automatisé, de communication ainsi que les frais de fonctionnement de la Trésorerie du contrôle automatisé.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t564 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1096,10 +1066,8 @@ Ces dépenses concernent :
 
 #### ACTION (12,5 %)
 
-#### 04 – Système d'information Education routière et permis de conduire
-
 <!-- tableau id=p032-t374 pages=32 -->
-04 – Système d'information Education routière et permis de conduire
+- **Titre** : 04 – Système d'information Education routière et permis de conduire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1128,10 +1096,8 @@ En 2024, les crédits de cette action ont pour objet de financer :
 <!-- p. 33 -->
 <!-- entete-page: PLF 2024 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 33 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t175 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1178,10 +1144,8 @@ La modernisation et le fonctionnement de l’écosystème de l’éducation rout
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p035-t206 pages=35 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1277,7 +1241,7 @@ Cet indicateur permet de mesurer la performance de traitement de la chaîne auto
 #### 1.1 – Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention
 
 <!-- tableau id=p040-t412 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1314,10 +1278,8 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p042-t265 pages=42 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1327,10 +1289,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 25 200 000 | 1 000 000 | 0 | 26 200 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p042-t401 pages=42 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1343,10 +1303,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 43 -->
 <!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Présentation des crédits et des dépenses fiscales stationnement routiers Programme n° 753 43 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p043-t227 pages=43 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1364,10 +1322,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 26 200 000 |  | 26 200 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p043-t558 pages=43 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1390,10 +1346,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p044-t261 pages=44 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,20 +1362,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p045-t298 pages=45 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | 0 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | 26 200 000 | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | 26 200 000 | Évaluation des engagements non couverts par des paiements au 31/12/2023 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p045-t412 pages=45 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2024 |  | CP 2025 |  | CP 2026 |  | CP au-delà de 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1433,10 +1383,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 Totaux 26 200 000 0 0 0
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p045-t645 pages=45 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -1450,10 +1398,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (100,0 %)
 
-#### 01 – Déploiement du procès-verbal électronique
-
 <!-- tableau id=p046-t215 pages=46 -->
-01 – Déploiement du procès-verbal électronique
+- **Titre** : 01 – Déploiement du procès-verbal électronique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1463,10 +1409,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 Les crédits du programme 753 sont versés dans leur intégralité à l’Agence nationale de traitement automatisé des infractions (ANTAI), créée par le décret n° 2011-348 du 29 mars 2011 modifié, sous la forme d’une dotation dont le montant prévu pour 2024 est de 26,2 M€. Ces crédits sont destinés au financement des dépenses de l’Agence générées par le traitement des messages d’infraction et des avis de contravention dressés par voie électronique.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t422 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1507,10 +1451,8 @@ En 2024, l’ANTAI bénéficiera au total d’un financement de l’État de 115
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p048-t206 pages=48 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1531,10 +1473,8 @@ Cette dotation est versée pour partie sous la forme d’une subvention pour cha
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p048-t566 pages=48 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2023 › ETPT rémunérés par d’autres programmes (1) | LFI 2023 › ETPT rémunérés par ce programme (1) | LFI 2023 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2023 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2023 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2023 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2024 › ETPT rémunérés par d’autres programmes (1) | PLF 2024 › ETPT rémunérés par ce programme (1) | PLF 2024 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2024 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2024 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1547,10 +1487,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 49 -->
 <!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 49 -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p049-t140 pages=49 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -1686,10 +1624,9 @@ L’Agence poursuivra également le développement et l’exploitation des trait
 
 Dans le cadre du plan de relance – volet « mise à niveau numérique de l’État et des territoires », l’ANTAI a bénéficié d’une subvention de 500 000 € pour le financement du projet « consulter et suivre son dossier d’infraction routière » qui est référencée parmi les démarches en ligne de l’Observatoire de la qualité des démarches essentielles.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p053-t609 pages=53 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p053-t609 pages=53 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1715,7 +1652,9 @@ Le PLF 2024 prend en compte les subventions apportées par les programmes 751 (8
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p054-t310 pages=54 unite="(en ETPT)" -->
+<!-- tableau id=p054-t310 pages=54 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 66 | 74 |
@@ -1774,10 +1713,8 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p057-t265 pages=57 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1787,10 +1724,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 666 844 266 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p057-t401 pages=57 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1803,10 +1738,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 58 -->
 <!-- entete-page: 58 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p058-t227 pages=58 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1820,10 +1753,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 666 844 266 |  | 666 844 266 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p058-t483 pages=58 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1842,10 +1773,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p059-t261 pages=59 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1860,20 +1789,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p060-t300 pages=60 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 1 097 236 583 | 1 097 236 583 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p060-t415 pages=60 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2023 | CP 2024 › CP demandés sur AE antérieures à 2024 CP PLF CP FdC et AdP | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2024 | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2024 | CP au-delà de 2026 › Estimation des CP au-delà de 2026 sur AE antérieures à 2024 |
 | --- | --- | --- | --- | --- |
@@ -1885,10 +1810,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 666 844 266 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p060-t645 pages=60 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -1902,10 +1825,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (100,0 %)
 
-#### 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
-
 <!-- tableau id=p061-t229 pages=61 -->
-01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
+- **Titre** : 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1925,10 +1846,8 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 
 1le montant de 71 m€ correspond aux 170 m€ reversés en application du b) du 2° du b du i de l’article 49 de la loi n° 2005-1719 du 30 novembre 2005 de finances pour 2006, minorés de 99 m€ représentant la compensation de la perte nette de recettes de l’État constatée en application du vi de l’article 63 de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p061-t654 pages=61 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1971,10 +1890,8 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p065-t265 pages=65 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1984,10 +1901,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 627 390 199 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p065-t401 pages=65 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2000,10 +1915,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 66 -->
 <!-- entete-page: 66 Désendettement de l'État Programme n° 755 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p066-t227 pages=66 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2017,10 +1930,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 627 390 199 |  | 627 390 199 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p066-t483 pages=66 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2039,10 +1950,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p067-t261 pages=67 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2057,10 +1966,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p068-t300 pages=68 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -2076,10 +1983,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 627 390 199 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p068-t645 pages=68 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -2093,10 +1998,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (100,0 %)
 
-#### 01 – Désendettement de l'État
-
 <!-- tableau id=p069-t215 pages=69 -->
-01 – Désendettement de l'État
+- **Titre** : 01 – Désendettement de l'État
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2110,10 +2013,8 @@ La prévision de recettes pour 2024 a été effectuée sur la base des données 
 
 Par ailleurs, ce versement intègre une fraction du produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et de sanction qui compense la perte de recettes pour l’État à la suite de la mise en œuvre de la décentralisation du stationnement payant en application de la loi du 27 janvier 2014 de modernisation de l’action publique territoriales et d’affirmation des métropoles.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t518 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

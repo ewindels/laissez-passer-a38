@@ -24,7 +24,7 @@ errata: []
 # Sommaire
 
 <!-- tableau id=p001-t003 feuille=Sommaire plage=A3:B5 -->
-Minima sociaux : données nationales par dispositif
+- **Titre** : Minima sociaux : données nationales par dispositif
 
 |  |  |
 | --- | --- |
@@ -36,7 +36,7 @@ Minima sociaux : données nationales par dispositif
 # Tableau 1
 
 <!-- tableau id=p002-t003 feuille="Tableau 1" plage=B3:AO16 -->
-Tableau 1 Nombre d'allocataires au 31 décembre de chaque année par dispositif - France métropolitaine
+- **Titre** : Tableau 1 Nombre d'allocataires au 31 décembre de chaque année par dispositif - France métropolitaine
 
 |  | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2009 (8) | 2010 (9) | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2016 (12) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ Sources : CNAM ; Système national des données de santé (SNDS) ; CNAF ; MSA ; 
 # Tableau 2
 
 <!-- tableau id=p003-t003 feuille="Tableau 2" plage=B3:AF18 -->
-Tableau 2 Nombre d'allocataires au 31 décembre de chaque année par dispositif - France
+- **Titre** : Tableau 2 Nombre d'allocataires au 31 décembre de chaque année par dispositif - France
 
 |  | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2009 (8) | 2010 (9) | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2016 (12) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -148,7 +148,7 @@ Sources : CNAM ; Système national des données de santé (SNDS) ; CNAF ; MSA ; 
 # Tableau 3
 
 <!-- tableau id=p004-t003 feuille="Tableau 3" plage=B3:U8 -->
-Tableau 3 Nombre de personnes couvertes par des minima sociaux au 31 décembre de chaque année depuis 2009
+- **Titre** : Tableau 3 Nombre de personnes couvertes par des minima sociaux au 31 décembre de chaque année depuis 2009
 
 |  | 2009 | 2010 (2) | 2011 (3) | 2012 (4) | 2013 | 2014 | 2015 | 2016 | 2017 | 2016 (5) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

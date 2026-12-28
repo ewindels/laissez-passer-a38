@@ -367,7 +367,7 @@ Etat (nombre de bons de commande) Etablissements publics (nombre de bons de comm
 ### Consommation des crédits
 
 <!-- tableau id=p013-t522 pages=13 -->
-Tableaux présentant les consommations en autorisations d’engagement (AE) et en crédits de paiement (CP) depuis 2021 :
+- **Titre** : Tableaux présentant les consommations en autorisations d’engagement (AE) et en crédits de paiement (CP) depuis 2021 :
 
 | Consommation | AE 2021 AE 2022 | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -381,10 +381,8 @@ Le montant des engagements 2024 a augmenté de 31 % par rapport à 2023, mais di
 <!-- p. 14 -->
 <!-- entete-page: 12 Recours aux conseils extérieurs PLF -->
 
-### Répartition des engagements par ministère
-
 <!-- tableau id=p014-t164 pages=14 -->
-Répartition des engagements par ministère
+- **Titre** : Répartition des engagements par ministère
 
 | Ministères (format LFI 2023) | 2023 | Ministères (format LFI 2024) | 2024 |
 | --- | --- | --- | --- |
@@ -409,10 +407,8 @@ Répartition des engagements par ministère
 | TOTAL | 73 441 766 € | TOTAL | 96 115 562 € |
 <!-- /tableau -->
 
-### Répartition des engagements par mission du budget de l’État
-
 <!-- tableau id=p014-t674 pages=14-16 -->
-Répartition des engagements par mission du budget de l’État
+- **Titre** : Répartition des engagements par mission du budget de l’État
 
 | Mission | AE 2021 | AE 2022 | AE 2023 | AE 2024 |
 | --- | --- | --- | --- | --- |
@@ -456,7 +452,7 @@ Répartition des engagements par mission du budget de l’État
 <!-- entete-page: 14 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p016-t419 pages=16-17 -->
-En 2024, les missions ”Écologie, développement et mobilité durables” (25,1 %) et ”Défense” (24,7 %) représentent à elles seules près de la moitié des dépenses constatées.
+- **Titre** : En 2024, les missions ”Écologie, développement et mobilité durables” (25,1 %) et ”Défense” (24,7 %) représentent à elles seules près de la moitié des dépenses constatées.
 
 | Mission | Nombre d’engagements 2021 | Nombre d’engagements 2022 | Nombre d’engagements 2023 | Nombre d’engagements 2024 |
 | --- | --- | --- | --- | --- |
@@ -504,10 +500,8 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- p. 18 -->
 <!-- entete-page: 16 Recours aux conseils extérieurs PLF -->
 
-### Part des dépenses dans le total des crédits alloués à la mission
-
 <!-- tableau id=p018-t162 pages=18-20 -->
-Part des dépenses dans le total des crédits alloués à la mission
+- **Titre** : Part des dépenses dans le total des crédits alloués à la mission
 
 | Missions | AE consommées › 2023 | AE ouvertes en LFI 2023 | Part › 2023 | AE consommées › 2024 | AE ouvertes en LFI 2024 | Part › 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -565,10 +559,8 @@ Part des dépenses dans le total des crédits alloués à la mission
 <!-- p. 20 -->
 <!-- entete-page: 18 Recours aux conseils extérieurs PLF -->
 
-### Part des dépenses dans le total des crédits alloués au programme
-
 <!-- tableau id=p020-t453 pages=20 -->
-Part des dépenses dans le total des crédits alloués au programme
+- **Titre** : Part des dépenses dans le total des crédits alloués au programme
 
 | Programmes | AE consommées 2023 Ministère de | AE ouvertes en LFI 2023 l’agriculture et de la | Part 2023 souveraineté | AE consommées 2024 alimentaire | AE ouvertes en LFI 2024 | Part 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -834,7 +826,7 @@ En 2024, l’État a passé commande de prestations de conseils en stratégie et
 <!-- /tableau -->
 
 <!-- tableau id=p031-t337 pages=31-32 -->
-UNION DES GROUPEMENTS D’ACHATS PUBLICS (UGAP) a fait l’objet de 84 commandes pour un montant total de 5,4 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : UNION DES GROUPEMENTS D’ACHATS PUBLICS (UGAP) a fait l’objet de 84 commandes pour un montant total de 5,4 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -884,7 +876,7 @@ UNION DES GROUPEMENTS D’ACHATS PUBLICS (UGAP) a fait l’objet de 84 commandes
 <!-- entete-page: PLF Recours aux conseils extérieurs 31 -->
 
 <!-- tableau id=p033-t141 pages=33 -->
-Le tableau ci-dessous apporte des précisions sur les prestataires des commandes passées en 2024 auprès de l’Union des groupements d’achats publics (UGAP), supérieures à 100 000 € :
+- **Titre** : Le tableau ci-dessous apporte des précisions sur les prestataires des commandes passées en 2024 auprès de l’Union des groupements d’achats publics (UGAP), supérieures à 100 000 € :
 
 | Ministère bénéficiaire Numéro d'engagement Montant engagé Numéro Devis UGAP Date Devis UGAP Numéro de Marché Objet du marché Titulaire du marché SIREN du titulaire 162 109,70 € 40077570 18/10/2023 616782 Prestations de transfert d'entreprises (déménagement) SARL ORGANIDEM 422500660 164 332,26 € 40129521 13/12/2023 415592 Marchés de prestations intellectuelles (stratégie) PRICE WATERHOUSE COOPERS ADVISORY 338112733 124 201,72 € 40183922 21/02/2024 415592 Marchés de prestations intellectuelles (stratégie) PRICE WATERHOUSE COOPERS ADVISORY 338112733 199 434,78 € 40195720 04/03/2024 415592 Marchés de prestations intellectuelles (stratégie) PRICE WATERHOUSE COOPERS ADVISORY 338112733 132 216,54 € 40197809 06/03/2024 617525 Prestations Intellectuelles Informatiques (AMOA) CAPGEMINI TECHNOLOGY SERVICES 479766842 279 268,03 € 40243540 23/04/2024 415594 Marchés de prestations intellectuelles (Finances) GRANT THORNTON 632013843 114 114,42 € 40244466 23/04/2024 415592 Marchés de prestations intellectuelles (stratégie) PRICE WATERHOUSE COOPERS ADVISORY 338112733 149 273,16 € 40255910 13/05/2024 415593 Marchés de prestations intellectuelles (organisation-RH) EUROGROUP CONSULTING 323912998 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -924,7 +916,7 @@ Cette initiative s’inscrit pleinement dans la stratégie d’achat sur ce segm
 <!-- /tableau -->
 
 <!-- tableau id=p033-t708 pages=33-34 -->
-CAPGEMINI CONSULTING a fait l’objet de 29 commandes pour un montant total de 4,9 M€, répartis de la manière suivante :
+- **Titre** : CAPGEMINI CONSULTING a fait l’objet de 29 commandes pour un montant total de 4,9 M€, répartis de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -944,10 +936,8 @@ CAPGEMINI CONSULTING a fait l’objet de 29 commandes pour un montant total de 4
 <!-- p. 34 -->
 <!-- entete-page: 32 Recours aux conseils extérieurs PLF -->
 
-#### 3) DELOITTE CONSEIL
-
 <!-- tableau id=p034-t382 pages=34 -->
-3) DELOITTE CONSEIL
+- **Titre** : 3) DELOITTE CONSEIL
 
 |  |  |
 | --- | --- |
@@ -957,7 +947,7 @@ CAPGEMINI CONSULTING a fait l’objet de 29 commandes pour un montant total de 4
 <!-- /tableau -->
 
 <!-- tableau id=p034-t453 pages=34 -->
-DELOITTE CONSEIL a fait l’objet de 4 commandes pour un montant total de 4,7 M€, répartis comme suit :
+- **Titre** : DELOITTE CONSEIL a fait l’objet de 4 commandes pour un montant total de 4,7 M€, répartis comme suit :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -971,10 +961,8 @@ DELOITTE CONSEIL a fait l’objet de 4 commandes pour un montant total de 4,7 M�
 | TOTAL |  | 4 709 582 € |
 <!-- /tableau -->
 
-#### 4) SOPRA STERIA GROUP
-
 <!-- tableau id=p034-t722 pages=34 -->
-4) SOPRA STERIA GROUP
+- **Titre** : 4) SOPRA STERIA GROUP
 
 |  |  |
 | --- | --- |
@@ -987,7 +975,7 @@ DELOITTE CONSEIL a fait l’objet de 4 commandes pour un montant total de 4,7 M�
 <!-- entete-page: PLF Recours aux conseils extérieurs 33 -->
 
 <!-- tableau id=p035-t133 pages=35 -->
-SOPRA STERIA GROUP a fait l’objet de 8 commandes pour un montant total de 4,4 M€, répartis comme suit :
+- **Titre** : SOPRA STERIA GROUP a fait l’objet de 8 commandes pour un montant total de 4,4 M€, répartis comme suit :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -999,10 +987,8 @@ SOPRA STERIA GROUP a fait l’objet de 8 commandes pour un montant total de 4,4 
 | TOTAL |  | 4 379 861 € |
 <!-- /tableau -->
 
-#### 5) BEARINGPOINT FRANCE SAS
-
 <!-- tableau id=p035-t351 pages=35 -->
-5) BEARINGPOINT FRANCE SAS
+- **Titre** : 5) BEARINGPOINT FRANCE SAS
 
 |  |  |
 | --- | --- |
@@ -1012,7 +998,7 @@ SOPRA STERIA GROUP a fait l’objet de 8 commandes pour un montant total de 4,4 
 <!-- /tableau -->
 
 <!-- tableau id=p035-t422 pages=35 -->
-BEARINGPOINT FRANCE SAS a fait l’objet de 7 commandes pour un montant total de 2,7 M€ :
+- **Titre** : BEARINGPOINT FRANCE SAS a fait l’objet de 7 commandes pour un montant total de 2,7 M€ :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1025,10 +1011,8 @@ BEARINGPOINT FRANCE SAS a fait l’objet de 7 commandes pour un montant total de
 | TOTAL |  | 2 738 835 € |
 <!-- /tableau -->
 
-#### 6) CLIFFORD CHANCE EUROPE LLP
-
 <!-- tableau id=p035-t663 pages=35 -->
-6) CLIFFORD CHANCE EUROPE LLP
+- **Titre** : 6) CLIFFORD CHANCE EUROPE LLP
 
 |  |  |
 | --- | --- |
@@ -1038,7 +1022,7 @@ BEARINGPOINT FRANCE SAS a fait l’objet de 7 commandes pour un montant total de
 <!-- /tableau -->
 
 <!-- tableau id=p035-t734 pages=35 -->
-CLIFFORD CHANCE EUROPE LLP a fait l’objet de 11 commandes pour un montant total de 1,9 M€ :
+- **Titre** : CLIFFORD CHANCE EUROPE LLP a fait l’objet de 11 commandes pour un montant total de 1,9 M€ :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1049,10 +1033,8 @@ CLIFFORD CHANCE EUROPE LLP a fait l’objet de 11 commandes pour un montant tota
 <!-- p. 36 -->
 <!-- entete-page: 34 Recours aux conseils extérieurs PLF -->
 
-#### 7) ERNST ET YOUNG ADVISORY
-
 <!-- tableau id=p036-t145 pages=36 -->
-7) ERNST ET YOUNG ADVISORY
+- **Titre** : 7) ERNST ET YOUNG ADVISORY
 
 |  |  |
 | --- | --- |
@@ -1062,7 +1044,7 @@ CLIFFORD CHANCE EUROPE LLP a fait l’objet de 11 commandes pour un montant tota
 <!-- /tableau -->
 
 <!-- tableau id=p036-t216 pages=36 -->
-ERNST ET YOUNG ADVISORY a fait l’objet de 23 commandes pour un montant total de 1,9 M€ :
+- **Titre** : ERNST ET YOUNG ADVISORY a fait l’objet de 23 commandes pour un montant total de 1,9 M€ :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1092,10 +1074,8 @@ ERNST ET YOUNG ADVISORY a fait l’objet de 23 commandes pour un montant total d
 <!-- p. 37 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 35 -->
 
-#### 8) ECLECTIC EXPERIENCE
-
 <!-- tableau id=p037-t132 pages=37 -->
-8) ECLECTIC EXPERIENCE
+- **Titre** : 8) ECLECTIC EXPERIENCE
 
 |  |  |
 | --- | --- |
@@ -1105,7 +1085,7 @@ ERNST ET YOUNG ADVISORY a fait l’objet de 23 commandes pour un montant total d
 <!-- /tableau -->
 
 <!-- tableau id=p037-t203 pages=37 -->
-ECLECTIC EXPERIENCE a fait l’objet de 53 commandes pour un montant total de 1,7 M€ :
+- **Titre** : ECLECTIC EXPERIENCE a fait l’objet de 53 commandes pour un montant total de 1,7 M€ :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1113,10 +1093,8 @@ ECLECTIC EXPERIENCE a fait l’objet de 53 commandes pour un montant total de 1,
 | › dont : | Prestation de conseil métier | 1 684 412 € |
 <!-- /tableau -->
 
-#### 9) FORVIS MAZARS SAS
-
 <!-- tableau id=p037-t312 pages=37 -->
-9) FORVIS MAZARS SAS
+- **Titre** : 9) FORVIS MAZARS SAS
 
 |  |  |
 | --- | --- |
@@ -1126,7 +1104,7 @@ ECLECTIC EXPERIENCE a fait l’objet de 53 commandes pour un montant total de 1,
 <!-- /tableau -->
 
 <!-- tableau id=p037-t395 pages=37 -->
-FORVIS MAZARS SAS a fait l’objet de 5 commandes pour un montant total de 1,7 M€ :
+- **Titre** : FORVIS MAZARS SAS a fait l’objet de 5 commandes pour un montant total de 1,7 M€ :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1137,10 +1115,8 @@ FORVIS MAZARS SAS a fait l’objet de 5 commandes pour un montant total de 1,7 M
 | TOTAL |  | 1 667 791 € |
 <!-- /tableau -->
 
-#### 10) ACCENTURE
-
 <!-- tableau id=p037-t582 pages=37 -->
-10) ACCENTURE
+- **Titre** : 10) ACCENTURE
 
 |  |  |
 | --- | --- |
@@ -1150,7 +1126,7 @@ FORVIS MAZARS SAS a fait l’objet de 5 commandes pour un montant total de 1,7 M
 <!-- /tableau -->
 
 <!-- tableau id=p037-t652 pages=37 -->
-ACCENTURE a fait l’objet de 3 commandes pour un montant total de 1,6 M€, répartis de la manière suivante :
+- **Titre** : ACCENTURE a fait l’objet de 3 commandes pour un montant total de 1,6 M€, répartis de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1167,7 +1143,7 @@ ACCENTURE a fait l’objet de 3 commandes pour un montant total de 1,6 M€, ré
 #### 11) PRESTATAIRE ANONYMISÉ
 
 <!-- tableau id=p038-t195 pages=38 -->
-Le ministère des armées a fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. 12) CABINET CLEMENT ET ASSOCIES
+- **Titre** : Le ministère des armées a fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport. 12) CABINET CLEMENT ET ASSOCIES
 
 |  |  |
 | --- | --- |
@@ -1177,7 +1153,7 @@ Le ministère des armées a fait valoir que le détail de ces informations néce
 <!-- /tableau -->
 
 <!-- tableau id=p038-t266 pages=38 -->
-CABINET CLEMENT ET ASSOCIES a fait l’objet d’une commande pour un montant total de 1,3 M :
+- **Titre** : CABINET CLEMENT ET ASSOCIES a fait l’objet d’une commande pour un montant total de 1,3 M :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1185,10 +1161,8 @@ CABINET CLEMENT ET ASSOCIES a fait l’objet d’une commande pour un montant to
 | › dont : | Conseil et expertise juridique | 1 264 860 € |
 <!-- /tableau -->
 
-#### 13) NEXTENDIS
-
 <!-- tableau id=p038-t377 pages=38 -->
-13) NEXTENDIS
+- **Titre** : 13) NEXTENDIS
 
 |  |  |
 | --- | --- |
@@ -1198,7 +1172,7 @@ CABINET CLEMENT ET ASSOCIES a fait l’objet d’une commande pour un montant to
 <!-- /tableau -->
 
 <!-- tableau id=p038-t448 pages=38 -->
-NEXTENDIS a fait l’objet de 4 commandes pour un montant total de 1,2 M€ :
+- **Titre** : NEXTENDIS a fait l’objet de 4 commandes pour un montant total de 1,2 M€ :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1206,10 +1180,8 @@ NEXTENDIS a fait l’objet de 4 commandes pour un montant total de 1,2 M€ :
 | › dont : | Etude technique métier, y compris RetD | 1 187 535 € |
 <!-- /tableau -->
 
-#### 14) IXO
-
 <!-- tableau id=p038-t559 pages=38 -->
-14) IXO
+- **Titre** : 14) IXO
 
 |  |  |
 | --- | --- |
@@ -1219,7 +1191,7 @@ NEXTENDIS a fait l’objet de 4 commandes pour un montant total de 1,2 M€ :
 <!-- /tableau -->
 
 <!-- tableau id=p038-t630 pages=38 -->
-IXO a fait l’objet de 2 commandes pour un montant total de 1,2 M€ :
+- **Titre** : IXO a fait l’objet de 2 commandes pour un montant total de 1,2 M€ :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1227,10 +1199,8 @@ IXO a fait l’objet de 2 commandes pour un montant total de 1,2 M€ :
 | › dont : | Etude technique métier, y compris RetD | 1 187 135 € |
 <!-- /tableau -->
 
-#### 15) EUROGROUP CONSULTING FRANCE
-
 <!-- tableau id=p038-t743 pages=38 -->
-15) EUROGROUP CONSULTING FRANCE
+- **Titre** : 15) EUROGROUP CONSULTING FRANCE
 
 |  |  |
 | --- | --- |
@@ -1243,7 +1213,7 @@ IXO a fait l’objet de 2 commandes pour un montant total de 1,2 M€ :
 <!-- entete-page: PLF Recours aux conseils extérieurs 37 -->
 
 <!-- tableau id=p039-t145 pages=39 -->
-EUROGROUP CONSULTING FRANCE a fait l’objet de 12 commandes pour un montant total de 1,2 M€, répartis de la manière suivante :
+- **Titre** : EUROGROUP CONSULTING FRANCE a fait l’objet de 12 commandes pour un montant total de 1,2 M€, répartis de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1272,7 +1242,7 @@ Le ministère des armées a fait valoir que le détail de ces informations néce
 <!-- /tableau -->
 
 <!-- tableau id=p039-t604 pages=39 -->
-SOCIÉTÉ D’ÉTUDES GÉNÉRALES POUR L’AMÉNAGEMENT DU TERRITOIRE (SEGAT) a fait l’objet de 59 commandes pour un montant total de 1,0 M€, répartis de la manière suivante :
+- **Titre** : SOCIÉTÉ D’ÉTUDES GÉNÉRALES POUR L’AMÉNAGEMENT DU TERRITOIRE (SEGAT) a fait l’objet de 59 commandes pour un montant total de 1,0 M€, répartis de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1281,10 +1251,8 @@ SOCIÉTÉ D’ÉTUDES GÉNÉRALES POUR L’AMÉNAGEMENT DU TERRITOIRE (SEGAT) a 
 | ›› dont : | Prestation de conseil métier | 32 705 € |
 <!-- /tableau -->
 
-#### 18) CHAPSVISION
-
 <!-- tableau id=p039-t745 pages=39 -->
-18) CHAPSVISION
+- **Titre** : 18) CHAPSVISION
 
 |  |  |
 | --- | --- |
@@ -1297,7 +1265,7 @@ SOCIÉTÉ D’ÉTUDES GÉNÉRALES POUR L’AMÉNAGEMENT DU TERRITOIRE (SEGAT) a 
 <!-- entete-page: 38 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p040-t133 pages=40 -->
-CHAPSVISION a fait l’objet de 2 commandes pour un montant total de 1,0 M€ :
+- **Titre** : CHAPSVISION a fait l’objet de 2 commandes pour un montant total de 1,0 M€ :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1305,10 +1273,8 @@ CHAPSVISION a fait l’objet de 2 commandes pour un montant total de 1,0 M€ :
 | › dont : | Prestation de conseil métier | 1 000 000 € |
 <!-- /tableau -->
 
-#### 19) EGIS VILLES ET TRANSPORTS
-
 <!-- tableau id=p040-t252 pages=40 -->
-19) EGIS VILLES ET TRANSPORTS
+- **Titre** : 19) EGIS VILLES ET TRANSPORTS
 
 |  |  |
 | --- | --- |
@@ -1318,7 +1284,7 @@ CHAPSVISION a fait l’objet de 2 commandes pour un montant total de 1,0 M€ :
 <!-- /tableau -->
 
 <!-- tableau id=p040-t323 pages=40 -->
-EGIS VILLES ET TRANSPORTS a fait l’objet de 2 commandes pour un montant total de 1,0 M€ :
+- **Titre** : EGIS VILLES ET TRANSPORTS a fait l’objet de 2 commandes pour un montant total de 1,0 M€ :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1326,10 +1292,8 @@ EGIS VILLES ET TRANSPORTS a fait l’objet de 2 commandes pour un montant total 
 | › dont : | Prestation de conseil métier | 991 179 € |
 <!-- /tableau -->
 
-#### 20) VIVERIS TECHNOLOGIES
-
 <!-- tableau id=p040-t443 pages=40 -->
-20) VIVERIS TECHNOLOGIES
+- **Titre** : 20) VIVERIS TECHNOLOGIES
 
 |  |  |
 | --- | --- |
@@ -1339,7 +1303,7 @@ EGIS VILLES ET TRANSPORTS a fait l’objet de 2 commandes pour un montant total 
 <!-- /tableau -->
 
 <!-- tableau id=p040-t527 pages=40 -->
-VIVERIS TECHNOLOGIES a fait l’objet de 4 commandes pour un montant total de 0,9 M€, répartis de la manière suivante :
+- **Titre** : VIVERIS TECHNOLOGIES a fait l’objet de 4 commandes pour un montant total de 0,9 M€, répartis de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1389,10 +1353,8 @@ Le choix de recourir à des conseils extérieurs prend en compte la plus-value d
 
 ### 2.1.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p043-t171 pages=43 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements (1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -1402,10 +1364,8 @@ Consommation des crédits
 
 (1) Le niveau des retraitements opérés en 2024 représente 67 % des engagements bruts contre 88 % en 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p043-t292 pages=43 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -1417,10 +1377,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  | 343 027 € | 1 289 871 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p043-t484 pages=43 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -1440,10 +1398,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 81 % des prestations de conseil engagées par le ministère de l’Agriculture et de la Souveraineté alimentaire en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p044-t178 pages=44 -->
-Les 10 commandes suivantes représentent 81 % des prestations de conseil engagées par le ministère de l’Agriculture et de la Souveraineté alimentaire en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 81 % des prestations de conseil engagées par le ministère de l’Agriculture et de la Souveraineté alimentaire en 2024 sur le périmètre de suivi.
 
 | CONSEILS ET EVALUATION IMMOBILIERES SIREN n° 490442266 Numéro de commande 1406091949 | CONSEILS ET EVALUATION IMMOBILIERES SIREN n° 490442266 Numéro de commande 1406091949 |
 | --- | --- |
@@ -1653,10 +1609,8 @@ Les missions de l’AMC sont articulées avec le Contrôle général des Armées
 
 ### 2.2.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p049-t562 pages=49 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -1666,10 +1620,8 @@ Consommation des crédits
 
 (1) Le niveau des retraitements opérés en 2024 représente 28 % des engagements bruts contre 8 % en 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p049-t679 pages=49-50 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -1686,10 +1638,8 @@ Détail des AE consommées par programme budgétaire
 <!-- p. 50 -->
 <!-- entete-page: 48 Recours aux conseils extérieurs PLF -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p050-t218 pages=50 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -1706,10 +1656,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 46 % des prestations de conseil engagées par le ministère des Armées en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p050-t504 pages=50 -->
-Les 10 commandes suivantes représentent 46 % des prestations de conseil engagées par le ministère des Armées en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 46 % des prestations de conseil engagées par le ministère des Armées en 2024 sur le périmètre de suivi.
 
 |  | DELOITTE CONSEIL SIREN n° 401948245 |
 | --- | --- |
@@ -1859,10 +1807,8 @@ L’IGAC est par ailleurs membre observateur de droit de l’instance décisionn
 
 ### 2.3.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p054-t172 pages=54 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -1872,10 +1818,8 @@ Consommation des crédits
 
 (1) Le niveau des retraitements opérés en 2024 représente 3 % des engagements bruts contre 6 % en 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p054-t300 pages=54 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -1888,10 +1832,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  | 3 139 297 € | 4 438 192 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p054-t506 pages=54 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -1911,10 +1853,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 33 % des prestations de conseil engagées par le ministère de la Culture en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p055-t178 pages=55 -->
-Les 10 commandes suivantes représentent 33 % des prestations de conseil engagées par le ministère de la Culture en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 33 % des prestations de conseil engagées par le ministère de la Culture en 2024 sur le périmètre de suivi.
 
 | OLIVER WYMAN SNC SIREN n°344962246 Numéro de commande 1406561207 | OLIVER WYMAN SNC SIREN n°344962246 Numéro de commande 1406561207 |
 | --- | --- |
@@ -2116,10 +2056,8 @@ Cette démarche s’inscrit dans une trajectoire confirmée par le projet de loi
 
 ### 2.4.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p060-t317 pages=60 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -2131,10 +2069,8 @@ Consommation des crédits
 
 (1) Le niveau des retraitements opérés en 2024 représente 66 % des engagements bruts contre 58 % en 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p060-t473 pages=60 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | MEFSIN : programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -2158,10 +2094,8 @@ Détail des AE consommées par programme budgétaire
 <!-- p. 61 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 59 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p061-t138 pages=61 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | MEFSIN : natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -2192,10 +2126,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 43 % des prestations de conseil engagées par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p061-t615 pages=61 -->
-Les 10 commandes suivantes représentent 43 % des prestations de conseil engagées par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 43 % des prestations de conseil engagées par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique en 2024 sur le périmètre de suivi.
 
 | ORANGE BUSINESS SERVICES SIREN n° 345039416 Numéro de commande 1200093982 | ORANGE BUSINESS SERVICES SIREN n° 345039416 Numéro de commande 1200093982 |
 | --- | --- |
@@ -2318,10 +2250,8 @@ Les 10 commandes suivantes représentent 43 % des prestations de conseil engagé
 <!-- p. 65 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 63 -->
 
-### Les 10 commandes suivantes représentent 68 % des prestations de conseil engagées par le ministère de la transformation et de la fonction publiques en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p065-t149 pages=65 -->
-Les 10 commandes suivantes représentent 68 % des prestations de conseil engagées par le ministère de la transformation et de la fonction publiques en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 68 % des prestations de conseil engagées par le ministère de la transformation et de la fonction publiques en 2024 sur le périmètre de suivi.
 
 | HERDIA SIREN n° 438556649 Numéro de commande 1512714253 | HERDIA SIREN n° 438556649 Numéro de commande 1512714253 |
 | --- | --- |
@@ -2475,10 +2405,8 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 
 ### 2.5.4) Détail des dépenses de conseil extérieur réalisées par le ministère :
 
-### Consommation des crédits
-
 <!-- tableau id=p070-t249 pages=70 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -2492,10 +2420,8 @@ Consommation des crédits
 
 (1) Le niveau des retraitements opérés en 2024 représente 51 % des engagements bruts contre 43 % en 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p070-t441 pages=70 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes MENJ | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -2521,10 +2447,8 @@ Détail des AE consommées par programme budgétaire
 <!-- p. 71 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 69 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p071-t142 pages=71 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 |  | MENJ, MSJOP et MESR : natures d’achat | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -2541,10 +2465,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 64 % des prestations de conseil engagées par le ministère de l’éducation nationale et de la jeunesse en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p071-t425 pages=71 -->
-Les 10 commandes suivantes représentent 64 % des prestations de conseil engagées par le ministère de l’éducation nationale et de la jeunesse en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 64 % des prestations de conseil engagées par le ministère de l’éducation nationale et de la jeunesse en 2024 sur le périmètre de suivi.
 
 | EUROGROUP CONSULTING FRANCE SIREN n°323912998 Numéro de commande 1406460922 | EUROGROUP CONSULTING FRANCE SIREN n°323912998 Numéro de commande 1406460922 |
 | --- | --- |
@@ -2664,10 +2586,8 @@ Les 10 commandes suivantes représentent 64 % des prestations de conseil engagé
 | Date de fin d’exécution | 28.03.2025 |
 <!-- /tableau -->
 
-### Les commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère des sports et des Jeux olympiques et paralympiques en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p074-t548 pages=74 -->
-Les commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère des sports et des Jeux olympiques et paralympiques en 2024 sur le périmètre de suivi.
+- **Titre** : Les commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère des sports et des Jeux olympiques et paralympiques en 2024 sur le périmètre de suivi.
 
 | CAPGEMINI CONSULTING SIREN n°479766800 Numéro de commande 1406584898 | CAPGEMINI CONSULTING SIREN n°479766800 Numéro de commande 1406584898 |
 | --- | --- |
@@ -2787,10 +2707,8 @@ Les commandes suivantes représentent l’intégralité des prestations de conse
 | Date de fin d’exécution | 21.06.2024 |
 <!-- /tableau -->
 
-### Les commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère de l’enseignement supérieur et de la recherche en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p077-t541 pages=77 -->
-Les commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère de l’enseignement supérieur et de la recherche en 2024 sur le périmètre de suivi.
+- **Titre** : Les commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère de l’enseignement supérieur et de la recherche en 2024 sur le périmètre de suivi.
 
 | OYAT SIREN n° 907715775 Numéro de commande 1512622610 | OYAT SIREN n° 907715775 Numéro de commande 1512622610 |
 | --- | --- |
@@ -2882,10 +2800,8 @@ A noter que le dispositif mis en place depuis le 20/04/2022 a eu pour conséquen
 
 ### 2.6.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p080-t622 pages=80 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -2898,10 +2814,8 @@ Consommation des crédits
 <!-- p. 81 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 79 -->
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p081-t142 pages=81 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 |  | Programmes | Programmes | AE 2023 |  | AE 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -2911,10 +2825,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  |  | 879 521 € |  | 291 973 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p081-t297 pages=81 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -2931,10 +2843,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 88 % des prestations de conseil engagées par le ministère de l’Europe et des affaires étrangères en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p081-t588 pages=81 -->
-Les 10 commandes suivantes représentent 88 % des prestations de conseil engagées par le ministère de l’Europe et des affaires étrangères en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 88 % des prestations de conseil engagées par le ministère de l’Europe et des affaires étrangères en 2024 sur le périmètre de suivi.
 
 | OLIVER WYMAN SNC SIREN n° 344962246 Numéro de commande 1512500963 | OLIVER WYMAN SNC SIREN n° 344962246 Numéro de commande 1512500963 |
 | --- | --- |
@@ -3104,10 +3014,8 @@ Il est également précisé que les missions externalisées ont vocation à term
 
 ### 2.7.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p086-t386 pages=86 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -3117,10 +3025,8 @@ Consommation des crédits
 
 (1) Le niveau des retraitements opérés en 2024 représente 54 % des engagements bruts contre 74 % en 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p086-t509 pages=86 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -3142,10 +3048,8 @@ Détail des AE consommées par programme budgétaire
 <!-- p. 87 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 85 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p087-t142 pages=87 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -3162,10 +3066,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 58 % des prestations de conseil engagées par le ministère de l’Intérieur en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p087-t417 pages=87 -->
-Les 10 commandes suivantes représentent 58 % des prestations de conseil engagées par le ministère de l’Intérieur en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 58 % des prestations de conseil engagées par le ministère de l’Intérieur en 2024 sur le périmètre de suivi.
 
 | SOPRA STERIA GROUP SIREN n°326820065 Numéro de commande 1406644680 | SOPRA STERIA GROUP SIREN n°326820065 Numéro de commande 1406644680 |
 | --- | --- |
@@ -3285,10 +3187,8 @@ Les 10 commandes suivantes représentent 58 % des prestations de conseil engagé
 <!-- p. 90 -->
 <!-- entete-page: 88 Recours aux conseils extérieurs PLF -->
 
-### Les 10 commandes suivantes représentent 95 % des prestations de conseil engagées par le ministère des Outre-mer en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p090-t176 pages=90 -->
-Les 10 commandes suivantes représentent 95 % des prestations de conseil engagées par le ministère des Outre-mer en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 95 % des prestations de conseil engagées par le ministère des Outre-mer en 2024 sur le périmètre de suivi.
 
 | ACESTE-CNAM SIREN n°352594857 Numéro de commande 1000157271 | ACESTE-CNAM SIREN n°352594857 Numéro de commande 1000157271 |
 | --- | --- |
@@ -3453,10 +3353,8 @@ Cependant, pour l’essentiel, les besoins exprimés de commandes de prestations
 
 ### 2.8.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p094-t477 pages=94 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -3466,10 +3364,8 @@ Consommation des crédits
 
 (1) Le niveau des retraitements opérés en 2024 représente 18 % des engagements bruts contre 1 % en 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p094-t600 pages=94 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -3483,10 +3379,8 @@ Détail des AE consommées par programme budgétaire
 <!-- p. 95 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 93 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p095-t143 pages=95 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -3503,10 +3397,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 79 % des prestations de conseil engagées par le ministère de la Justice en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p095-t438 pages=95 -->
-Les 10 commandes suivantes représentent 79 % des prestations de conseil engagées par le ministère de la Justice en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 79 % des prestations de conseil engagées par le ministère de la Justice en 2024 sur le périmètre de suivi.
 
 | DE GAULLE FLEURANCE & ASSOCIES SIREN n°439534835 Numéro de commande 1406660037 | DE GAULLE FLEURANCE & ASSOCIES SIREN n°439534835 Numéro de commande 1406660037 |
 | --- | --- |
@@ -3687,10 +3579,8 @@ Cette équipe de consultants internes est actuellement mobilisée pour accompagn
 
 ### 2.9.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p099-t318 pages=99 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -3700,10 +3590,8 @@ Consommation des crédits
 
 (1) Le niveau des retraitements opérés en 2024 représente 34 % des engagements bruts contre 30 % en 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p099-t443 pages=99 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -3720,10 +3608,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  | 3 420 621 € | 3 299 007 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p099-t721 pages=99-100 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -3743,10 +3629,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 51 % des prestations de conseil engagées par les services du Premier ministre en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p100-t333 pages=100 -->
-Les 10 commandes suivantes représentent 51 % des prestations de conseil engagées par les services du Premier ministre en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 51 % des prestations de conseil engagées par les services du Premier ministre en 2024 sur le périmètre de suivi.
 
 | EUROGROUP CONSULTING FRANCE SIREN n° 323912998 Numéro de commande 1406508184 | EUROGROUP CONSULTING FRANCE SIREN n° 323912998 Numéro de commande 1406508184 |
 | --- | --- |
@@ -3921,10 +3805,8 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 
 ### 2.10.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p105-t464 pages=105 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -3943,7 +3825,7 @@ Consommation des crédits
 #### Programme Santé et Prévention AE 2023 AE 2024
 
 <!-- tableau id=p105-t707 pages=105-106 -->
-204 Prévention, sécurité sanitaire et offre de soins 65 185 € 204 160 €
+- **Titre** : 204 Prévention, sécurité sanitaire et offre de soins 65 185 € 204 160 €
 
 | Programmes Travail, Plein Emploi et insertion | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -3966,10 +3848,8 @@ Consommation des crédits
 | TOTAL |  | 3 936 177 € | 6 093 816 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p106-t318 pages=106 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -3986,10 +3866,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 5 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère de la santé et de la prévention en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p106-t596 pages=106 -->
-Les 5 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère de la santé et de la prévention en 2024 sur le périmètre de suivi.
+- **Titre** : Les 5 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère de la santé et de la prévention en 2024 sur le périmètre de suivi.
 
 | UNION DES GROUPEMENTS D’ACHATS PUBLICS (UGAP) SIREN n° 776056467 Numéro de commande 1512662304 | UNION DES GROUPEMENTS D’ACHATS PUBLICS (UGAP) SIREN n° 776056467 Numéro de commande 1512662304 |
 | --- | --- |
@@ -4051,10 +3929,8 @@ Les 5 commandes suivantes représentent l’intégralité des prestations de con
 | Date de fin d’exécution | 31.12.2024 |
 <!-- /tableau -->
 
-### Les 10 commandes suivantes représentent 62 % des prestations de conseil engagées par le ministère des solidarités, de l’autonomie et des personnes handicapées en 2024 sur le périmètre de suivi.
-
 <!-- tableau id=p108-t375 pages=108 -->
-Les 10 commandes suivantes représentent 62 % des prestations de conseil engagées par le ministère des solidarités, de l’autonomie et des personnes handicapées en 2024 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 62 % des prestations de conseil engagées par le ministère des solidarités, de l’autonomie et des personnes handicapées en 2024 sur le périmètre de suivi.
 
 | FORVIS MAZARS SAS SIREN n° 377505565 Numéro de commande 1406450265 | FORVIS MAZARS SAS SIREN n° 377505565 Numéro de commande 1406450265 |
 | --- | --- |
@@ -4337,10 +4213,8 @@ Les directions générales doivent également mettre en place une capitalisation
 
 ### 2.11.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p116-t495 pages=116 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -4350,10 +4224,8 @@ Consommation des crédits
 
 (1) Le niveau des retraitements opérés en 2024 représente 39 % des engagements bruts contre 52 % en 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p116-t648 pages=116-117 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -4375,10 +4247,8 @@ Détail des AE consommées par programme budgétaire
 <!-- p. 117 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 115 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p117-t282 pages=117 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2023 | AE 2024 |
 | --- | --- | --- | --- |
@@ -4395,10 +4265,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2024
 
-### Les 10 commandes suivantes représentent 20 % des prestations de conseil engagées par le ministère de la transition écologique et des collectivités territoriales en 2024 selon l’architecture gouvernementale de l’époque.
-
 <!-- tableau id=p117-t579 pages=117 -->
-Les 10 commandes suivantes représentent 20 % des prestations de conseil engagées par le ministère de la transition écologique et des collectivités territoriales en 2024 selon l’architecture gouvernementale de l’époque.
+- **Titre** : Les 10 commandes suivantes représentent 20 % des prestations de conseil engagées par le ministère de la transition écologique et des collectivités territoriales en 2024 selon l’architecture gouvernementale de l’époque.
 
 | IXO SIREN n°902137074 Numéro de commande 1406439888 | IXO SIREN n°902137074 Numéro de commande 1406439888 |
 | --- | --- |
@@ -4521,10 +4389,8 @@ Les 10 commandes suivantes représentent 20 % des prestations de conseil engagé
 <!-- p. 121 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 119 -->
 
-### Les 10 commandes suivantes représentent 77 % des prestations de conseil engagées par le ministère de la transition énergétique en 2024 selon l’architecture gouvernementale de l’époque.
-
 <!-- tableau id=p121-t149 pages=121 -->
-Les 10 commandes suivantes représentent 77 % des prestations de conseil engagées par le ministère de la transition énergétique en 2024 selon l’architecture gouvernementale de l’époque.
+- **Titre** : Les 10 commandes suivantes représentent 77 % des prestations de conseil engagées par le ministère de la transition énergétique en 2024 selon l’architecture gouvernementale de l’époque.
 
 | ORRICK HERRINGTON ET SUTCLIFFE (EUROPE) SIREN n°808676316 Numéro de commande 1406641730 | ORRICK HERRINGTON ET SUTCLIFFE (EUROPE) SIREN n°808676316 Numéro de commande 1406641730 |
 | --- | --- |

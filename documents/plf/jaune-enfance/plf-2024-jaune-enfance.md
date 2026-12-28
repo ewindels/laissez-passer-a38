@@ -29,7 +29,6 @@ errata: []
 # 2024
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -68,7 +67,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
     - 2.8.1 Programme 151 « Français à l'étranger et affaires consulaires » — p. 77
@@ -97,7 +95,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 ## Avant-propos
 
@@ -110,12 +107,10 @@ Ce premier jaune budgétaire s’inscrit dans une logique d’exhaustivité et a
 La politique en faveur de l’enfance revêt une dimension à la fois interministérielle et décentralisée, intrinsèquement nécessaire en vue de répondre au mieux aux besoins de ce public spécifique que constituent les enfants âgés de 0 à 18 ans. Le présent document recense donc, par entité, les dépenses de l’État, de l’Assurance maladie, des collectivités territoriales et de leurs différents opérateurs, dans le cadre des politiques en faveur de l’enfance. Il met en exergue une vision consolidée des actions menées et leurs différentes sources de financement.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Eu égard à la multiplicité des acteurs contribuant au financement des politiques en faveur de l’enfance au sens large, le périmètre des acteurs sollicités pourra être amené à évoluer et être complété au fil des exercices budgétaires. Cette année, la structuration des dépenses est présentée selon une nomenclature par programme et par opérateur, qui recense l’ensemble des crédits engagés dans le cadre de la politique de l’enfance et de la protection de l’enfance. Ce document s’articule également autour d’une typologie qui distingue spécifiquement, parmi les financements dédiés à l’enfance au sens large, le financement d’actions à destination des enfants dits vulnérables afin de pouvoir mettre en lumière l’effort financier fourni à destination des enfants ayant des besoins renforcés.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ## 2. Financements de l’État
 
@@ -136,7 +131,6 @@ La politique des 1 000 premiers jours est portée par les nombreux acteurs de la
 - Et enfin, le Sac des 1 000 premiers jours, à destination des parents d’enfants nés dans les maternités situées dans les quartiers prioritaires de la politique de la ville ou dans les zones de revitalisation rurale. Il contient 6 objets incontournables du quotidien pour les premières semaines ou les premiers mois de l’enfant et ont pour objectif la sensibilisation des parents aux grands enjeux de la santé, notamment environnementale, et de la parentalité. Ils sont accompagnés du Livret de nos 1000 premiers jours, du guide Pas à pas, mon enfant mange comme un grand de Santé publique France et du carnet de bienvenue dans la parentalité. En 2022, 33,9 M€ en AE et 24,4 M€ en CP ont été consacrés à l’élaboration et à l’acheminement de ces sacs dans les maternités situées dans les quartiers prioritaires de la politique de la ville ou dans les zones de revitalisation rurale, ce qui représente 221 126 sacs livrés à 257 maternités. Ce dispositif est en cours d’évaluation pour l’année 2023.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ##### Les autres actions de prévention
 
@@ -159,7 +153,6 @@ Le P304 subventionne également des actions de prévention conduites par des ass
 Les dépenses détaillées infra s’ajoutent aux dépenses globales relatives à la politique de l’enfance, indiquées ci-dessus. Le programme 304 finance plusieurs plans d’action en faveur des mineurs vulnérables. Il s’agit notamment :
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 − du plan de lutte contre les différentes formes de violences faites aux enfants (prostitution, violences dont violences sexuelles, etc.), − de la protection des enfants confiée à l’aide sociale à l’enfance et celle des mineurs non accompagnés, − d’actions à destination des familles dans le cadre de la lutte contre la pauvreté (cantine à 1€, petit-déjeuner à l’école), − de la formation des professionnels dans le cadre du plan « ambition enfance égalité ». La lutte contre toutes les formes de violences faites aux enfants
 
@@ -170,7 +163,6 @@ Les dépenses détaillées infra s’ajoutent aux dépenses globales relatives �
 - Les dispositifs nationaux La protection de l’enfance en danger s’appuie sur plusieurs dispositifs au niveau national, dont le principal est le Groupement d’intérêt public « Enfance en danger » (GIPED) devenu au 1er janvier 2023 le GIP « France enfance protégée » (GIP FEP). Au 1er janvier 2024, le GIP deviendra opérateur de l’État. Celui-ci assure la gestion du service national d’accueil téléphonique de l’enfance en danger (SNATED) ainsi que de l’observatoire national de la protection de l’enfance (ONPE). Le numéro d’appel 119 « Allo Enfance en Danger » géré par le SNATED peut être composé gratuitement, 24h/24 et 7j/7 depuis n’importe quel téléphone, fixe, mobile ou cabine téléphonique, en France métropolitaine et dans les DOM et COM : Guadeloupe, Guyane, Martinique, Réunion, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon. Depuis 2021, un tchat dédié aux moins de 21 ans a été mis en service, les horaires de couverture ayant été élargis en 2022. Ce sont 37 217 sollicitations, tout canaux confondus, qui ont été traitées en 2022. L’ONPE vise pour sa part à améliorer l’état des connaissances françaises en matière de protection de l’enfance (recensement des pratiques de prévention et de dépistage, recueil et analyse des données et des études concernant la protection de l’enfance, etc.) ainsi que la connaissance des phénomènes de mise en danger des mineurs. Le financement du GIPED est assuré à parité par l’État et par les départements et représente pour 2,6 M€ en 2022. Pour l’année 2023, année de création du GIP FEP, un montant de 4,8 M€ en AE et CP a été inscrit en LFI 2023 pour ce GIP.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 ##### L’amélioration de la situation des enfants protégés
 
@@ -183,7 +175,6 @@ Le programme 304 finance des actions visant à améliorer la situation des enfan
 − La mise à l'abri, l'évaluation et l'orientation des personnes se présentant comme MNA ; − La prise en charge partielle des dépenses supplémentaires engagées par les départements au titre de l’aide sociale à l’enfance pour la prise en charge des jeunes reconnus MNA ; − Le fonds de concours 1-1-00307 (FAMI-104) pour les mineurs en Grèce suite à l’engagement de l’État français à accueillir 500 mineurs dans le cadre d’un programme de relocalisation piloté par l’Union européenne. Au total, cela représente 39,5 M€ en AE et 33,5 M€ en CP (bug CHORUS ayant empêché la mise en paiement de 6 M€ destinés à l’ASP).
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 La lutte contre les inégalités initiée par la Stratégie nationale de lutte contre la pauvreté Le premier engagement de la stratégie nationale de lutte contre la pauvreté est « l’égalité des chances dès les premiers pas pour rompre la reproduction de la pauvreté ». Afin de renforcer la qualité de l’accueil dans les EAJE1, le plan « Ambition enfance-égalité » avait pour objectif de former 600 000 professionnels de la petite enfance sur 3 ans. En 2022, cela représente 9,8 M€ mobilisés par le programme 304 aussi bien pour le financement des OPCO que pour la déclinaison territoriale de ce plan. En complément, un AMI2 « Accueil pour tous » a été lancé en 2022 pour financer sur 10 territoires des solutions d’accueil innovantes plus particulièrement tournées vers les familles en situation de pauvreté (soit 2,4 M€ en AE et CP). Le deuxième engagement de la stratégie nationale de lutte contre la pauvreté est de « garantir au quotidien les droits fondamentaux des enfants ». Afin de réduire les privations au quotidien, le programme 304 finance une tarification sociale des cantines pour les établissements situés en QPV ou ZRR à hauteur de 29,2 M€ en AE = CP ainsi que la mise en œuvre d’une offre ciblée sur certains établissements (REP +, REP mais aussi QPV, ZRR) pour l’accès de tous à un petit-déjeuner équilibré. Le programme 304 a donc transféré 29,2 M€ en AE et CP au programme P 230 – vie de l’élève – pour le financement de ces derniers. Dépenses relatives aux mineurs vulnérables :
 
@@ -192,7 +183,6 @@ La lutte contre les inégalités initiée par la Stratégie nationale de lutte c
 ##### 2 Appel à manifestation d’intérêt
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 <!-- tableau id=p012-t069 pages=12 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -217,7 +207,6 @@ La lutte contre les inégalités initiée par la Stratégie nationale de lutte c
 Le programme 157 finance la politique conduite par l’État en faveur des personnes handicapées, et notamment des enfants en situation de handicap. Si les divers dispositifs évoqués comptent parmi leurs bénéficiaires des personnes liées à la thématique enfance, il n’est pas possible de retracer au sein du programme 157 la part des actions portant spécifiquement sur cette thématique.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 L’un des objectifs du programme est de permettre aux personnes handicapées, et donc notamment les enfants en situation de handicap, de choisir librement leur mode de vie en leur facilitant l’accès au droit commun et en leur offrant des dispositifs adaptés à leurs besoins évalués de façon individualisée. Cette politique répond aux principes affirmés par la loi du 11 février 2005 pour l’Égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Elle repose sur deux piliers répondant aux deux facteurs caractérisant le handicap :
 
@@ -239,7 +228,6 @@ L’un des objectifs du programme est de permettre aux personnes handicapées, e
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 ##### 2.1.3 Programme 137 « Egalite entre les femmes et les hommes »
 
@@ -252,7 +240,6 @@ Les inégalités et les violences à l’encontre des femmes résultent de rappo
 - Les Espaces vie affective, relationnelle et sexuelle (EVARS, anciennement EICCF) – 4 M€ L’éducation à la vie affective, relationnelle et sexuelle est également un facteur clé de l’égalité entre les filles et les garçons et vise à informer les jeunes sur leur corps et leurs droits, ainsi qu’à favoriser le respect de soi, d'autrui et l'acceptation des différences. Le dispositif des EICCF-EVARS recouvre des services de premier accueil et d’orientation vers des acteurs spécialisés, portés par des associations, qui informent et accompagnent les personnes dans leur vie affective, relationnelle et sexuelle. Ce sont des lieux d’information, d’écoute, de sensibilisation et de prévention en la matière. Ces structures ne pratiquent pas d’acte médical. Leurs interventions sont individuelles et collectives et répondent à deux grandes missions :
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 − Information des personnes sur l’accès aux droits en la matière et contribution au renforcement de l’estime de soi et au respect de l’autre. Les thématiques d’information portent sur : la contraception, l’interruption volontaire de grossesse (IVG, entretien préalable), la prévention des infections sexuellement transmissibles (IST), l’égalité entre les femmes et les hommes, les violences sexistes et sexuelles, l’éducation à la sexualité en milieu scolaire ou hors milieu scolaire, le respect des orientations sexuelles, des identités de genre, des personnes intersexuées, le respect de l’intimité des personnes âgées, en situation de handicap et de toutes les personnes vulnérables ; − Accompagnement des personnes confrontées à des difficultés ou à des interrogations dans ce domaine (désir ou non-désir d’enfants, souhaits d’adoption ou procréation médicalement assistée (PMA), crise conjugale et familiale, situation de dérive sectaire ou radicale et emprise mentale). Le dispositif des EVARS a été réformé par décret n° 2018-169 du 7 mars 2018 sur les aspects de gouvernance locale et nationale, de mode de financement, d’actualisation des missions, de dénomination d’usage. Son financement est assuré depuis 2018 par le programme 137 à la suite d’un transfert de crédits du programme 304 (« Inclusion sociale et protection des personnes »). À ce jour, il existe 150 EVARS et une dizaine de nouvelles structures sont en cours de préfiguration sur le territoire métropolitain et ultramarin. Il s’agit d’améliorer le maillage territorial en créant des EVARS dans les départements non pourvus et d’améliorer leur visibilité auprès du grand public. Les crédits alloués aux EVARS sur le P. 137 sont de 4 millions d’euros en 2023.
 
@@ -263,7 +250,6 @@ La Convention interministérielle pour l’égalité entre les filles et les gar
 − Piloter la politique d’égalité au plus près des élèves, étudiantes et étudiants ; − Former l’ensemble des personnels à l’égalité ; − Transmettre aux jeunes une culture de l’égalité et du respect mutuel ; − Lutter contre les violences sexistes et sexuelles ; − S’orienter vers une plus grande mixité des filières de formation. Cette convention nationale fait l’objet de déclinaisons régionales, pilotées par les réseaux déconcentrés des DRDFE (directrices et directeurs régionaux aux droits des femmes et à l’égalité femmes-hommes) et des référentes et référents académiques au niveau régional. À ce jour, 8 régions ont décliné la convention, les autres sont en cours. Dans ce cadre, le programme 137 permet de soutenir financièrement des associations d’envergure nationale (SDFE) mais aussi territoriale (via le réseau des DRDFE-DDDFE) qui interviennent auprès des publics scolaires, notamment :
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 − Des projets et initiatives portant sur la déconstruction des stéréotypes sexistes et la valorisation de rôles modèles, tels que des concours éducatifs comme #ZéroCliché (CLEMI), « Buzzons contre le sexisme » (v-idéaux), des dispositifs éducatifs de Femmes et cinéma ; des plateformes numériques pédagogiques comme Genrimages (Centre audiovisuel Simone de Beauvoir) ou Matilda ; − Des actions portant sur la mixité des métiers, la diffusion de la culture de l’égalité et l’orientation des filles dans des filières fortement occupées par des hommes, notamment dans les métiers techniques et scientifiques (Becomtech), les métiers du numérique (Femmes@numérique, Prologin) ; − Des projets visant à promouvoir la culture entrepreneuriale et la réussite au féminin en milieu scolaire (Rêv’elles, Social Builder) ; − Des actions de sensibilisation à l’égalité filles-garçons et la lutte contre
 
@@ -274,7 +260,6 @@ les stéréotypes de genre dans les établissements scolaires avec l’associati
 Le sujet de la précarité menstruelle a émergé dans le débat public sous l’impulsion de la société civile et de parlementaires. En 2019, la sénatrice Patricia Schillinger avait ainsi recommandé dans son rapport de mission gouvernementale, intitulé « Précarité menstruelle : changeons les règles », d'expérimenter la gratuité des protections périodiques pour lutter contre le fléau de la précarité menstruelle.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 - Des actions de lutte contre la précarité menstruelle – 300 000€ Depuis 2020, le ministère délégué chargé de l'égalité entre les femmes et les hommes et de la Lutte contre les discriminations finance des expérimentations dans différents établissements scolaires visant à sensibiliser les élèves en mettant à leur disposition des protections périodiques gratuites et en menant des actions de sensibilisation sur la santé menstruelle et la santé sexuelle (traitant notamment des sujets égalité filles-garçons, contraception, pathologies associées aux règles ou encore consentement). Cette expérimentation a démarré dans les Hauts-de-France en 2020, menée par le ministère de l’Éducation nationale (sur subventions du ministère chargé de l’Égalité) dans des collèges et lycées de l’académie de Lille. Elle a ensuite été déployée les années suivantes, par les déléguées départementales aux droits des femmes (DDFE), en partenariat avec les conseils départementaux et le ministère de l’Éducation nationale dans des collèges de 5 départements : Seine-Saint-Denis, Landes, Ardennes, Alpes-Maritimes et La Réunion (uniquement en 2021-2022 pour ce dernier territoire). Pour l’année scolaire 2023-2024, l’enveloppe est reconduite à l’identique, à hauteur de 300 000€ :
 
@@ -287,7 +272,6 @@ Trois ans après le début de cette expérimentation, le ministère délégué c
 − Parfaire la connaissance sur le dispositif et en dresser un bilan complet en identifier les facteurs de succès et les leviers d’amélioration ; − Mesurer l’impact social des actions, notamment sur l’absentéisme scolaire, la levée des tabous et la lutte contre les stéréotypes sexistes, la connaissance de son corps et de la santé sexuelle et reproductive, l’impact sur la prévention et la prise en charge des pathologies gynécologiques ; − Recenser, analyser et diffuser les bonnes pratiques et recommandations (outils et méthodes de déploiement). Dépenses relatives aux mineurs vulnérables : Non disponibles.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 2.1.4 Programme 129 « Coordination du travail gouvernemental », action 15 « mission interministérielle de lutte contre les drogues et les conduites addictives » Placé sous la responsabilité de la Secrétaire Générale du Gouvernement, le programme 129 « Coordination du travail gouvernemental » rassemble des entités diverses rattachées à la Première Ministre. Au sein de ce programme, l’action 15 regroupe les crédits permettant d’impulser et de coordonner les actions de l'État en matière de lutte contre les drogues et les conduites addictives. La question des drogues constitue un problème de société majeur et complexe qui génère des dommages importants, sanitaires et sociaux, tant pour l’usager que pour la collectivité dans son ensemble. La coordination interministérielle est réalisée par la Mission Interministérielle de Lutte contre les Drogues et les Conduites Addictives (MILDECA), notamment à travers la stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027.
 
@@ -304,12 +288,9 @@ La stratégie interministérielle de mobilisation contre les conduites addictive
 - Le repérage des conduites addictives à mettre en œuvre dans les différents milieux de vie : en milieu scolaire mais également dans le cadre des activités de loisirs et sportives ; La MILDECA développe, en partenariat étroit avec le ministère de la santé et de la prévention, le ministère de l’Éducation nationale et de la jeunesse et le ministère de l’agriculture et de la souveraineté alimentaire (enseignement agricole), une politique ambitieuse de prévention qui se traduit par le financement d’actions coordonnées au niveau national ou menées localement sous l’égide des chefs de projet MILDECA (les directeurs de cabinet des préfets). Les chefs de projet MILDECA disposent de 75% des crédits LFI ouverts à la MILDECA, pour mettre en œuvre sur leur territoire une politique de prévention des conduites addictives qui soit adaptée aux spécificités locales.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
-
-##### Dépenses relatives à la politique de l'enfance :
 
 <!-- tableau id=p019-t096 pages=19 -->
-Dépenses relatives à la politique de l'enfance :
+- **Titre** : Dépenses relatives à la politique de l'enfance :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -328,12 +309,9 @@ Les dépenses détaillées infra sont comprises dans celles relatives à la prot
 La politique d’hébergement et d’accès au logement des personnes sans abri ou mal logées, soutenue par le programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables », vise à permettre l’accès au logement tout en garantissant une réponse aux situations d’urgence qui soit la plus adaptée aux besoins. Le programme finance ainsi un parc d’hébergement à hauteur d’environ 200 000 places, un parc de logement adapté, dont l’intermédiation locative dans le parc locatif privé (75 000 places en 2022), et diverses mesures d’accompagnement social pour les personnes sans domicile ou en situation précaire au regard du logement.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
-
-##### Dépenses relatives à la politique de l'enfance :
 
 <!-- tableau id=p020-t096 pages=20 -->
-Dépenses relatives à la politique de l'enfance :
+- **Titre** : Dépenses relatives à la politique de l'enfance :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -355,7 +333,6 @@ Les dépenses détaillées infra constituent un sous-ensemble du total des dépe
 - Favoriser l’accès au logement et l’insertion des familles, notamment en sécurisant et facilitant leur accès au logement locatif privé abordable grâce au mécanisme d’intermédiation locative. On peut estimer qu’environ 20 000 enfants sont logés avec ce dispositif (soit un coût de 43 M€ spécifiquement pour le financement de ces places occupées par des mineurs).
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 - Accélérer la résorption des bidonvilles par l’insertion globale, améliorer et sécuriser les conditions de vie en bidonvilles et faciliter la scolarisation des enfants. Sur ce dernier point, depuis la rentrée 2020, des actions de médiation scolaire sont déployées dans 16 départements. Les 40 médiateurs ont permis en 2022 une meilleure prise en charge des situations relevant de la protection de l’enfance (mendicité, mariages précoces…), de même qu’une baisse de 80% des refus d’inscription en mairie et une adhésion croissante des familles à un projet d’insertion plus global. Depuis 2020, 3 200 enfants sont scolarisés durablement chaque année contre 1 430 en 2019, et plus de 2800 d’entre eux bénéficient d’un accompagnement individualisé. Le renfort de cette action, et son extension aux enfants de familles de la communauté des gens du voyage et aux enfants hébergés à l’hôtel, sont prévus dans le Pacte des Solidarités à partir de 2024. En 2022, la dépense ciblant directement ou indirectement les enfants sur ces différentes actions s’élevait à 8,3 M€.
 
@@ -374,7 +351,6 @@ Les dépenses détaillées infra constituent un sous-ensemble du total des dépe
 L’article 71-1 de la Constitution, issu de la loi constitutionnelle n° 2008-724 du 23 juillet 2008, a créé l’institution du Défenseur des droits en vue d’apporter un fondement constitutionnel à la mission de protection des droits et des libertés. Depuis le 1er mai 2011, l’institution regroupe les missions de quatre anciennes autorités, à savoir le Médiateur de la République, la Haute autorité de lutte contre les discriminations et pour l’égalité, le Défenseur des enfants et la Commission nationale de déontologie de la sécurité.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 Dans le cadre de ses missions, l’institution du Défenseur des droits est ainsi chargée de défendre et de promouvoir l'intérêt supérieur et les droits de l'enfant consacrés par la loi ou par un engagement international régulièrement ratifié ou approuvé par la France. Pour cela, la Défenseure des droits Claire Hédon, est assistée par un Défenseur des enfants, Eric Delemar, vice-président du collège chargé de la défense et de la promotion des droits de l'enfant. L’institution est compétente pour examiner les situations :
 
@@ -385,7 +361,6 @@ Dans le cadre de ses missions, l’institution du Défenseur des droits est ains
 − Adoption et recueil des enfants (par exemple, enfants adoptés bloqués dans leur pays d'origine, car ils n'ont pas de visa de sortie) ; − Justice chargée d'appliquer les sanctions découlant du code pénal ; − Mineurs étrangers (enfants placés avec leurs parents en centre de rétention administrative, accès à la scolarité de certains enfants...) ; − Protection de l'enfance (faire appel par exemple à l'aide sociale à l'enfance) ; − Santé et handicap (prise en charge médicale des enfants handicapés…) ; − Éducation (petite enfance, scolarité, périscolaire). Lorsque l’institution du Défenseur des droits intervient en matière de défense et de promotion des droits de l'enfant, la Défenseure consulte, sur toute question nouvelle, le collège chargé de la défense et de la promotion des droits de l'enfant qu'elle préside et dont la vice-présidence est assurée par le Défenseur des enfants. Enfin, chaque année, est présenté au Président de la République, au président de l'Assemblée nationale et au président du Sénat un rapport consacré aux droits de l'enfant à l'occasion de la journée internationale des droits de l'enfant (20 novembre). Ce rapport insiste sur une thématique particulière tous les ans. À l’échelle l’internationale l’institution du Défenseur des droits publie à chaque examen périodique de la France devant le Comité des droits de l’enfant un rapport à l’attention du Comité des droits de l’enfant de l’Organisation des Nations Unies, sur la mise en œuvre de la Convention internationale des droits de l’enfant (CIDE).
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Ce rapport s’appuie sur un dispositif inédit de suivi de la mise en œuvre des observations finales du Comité, créé au lendemain du précédent examen périodique, et qui comporte trois niveaux :
 
@@ -396,12 +371,10 @@ Ce rapport s’appuie sur un dispositif inédit de suivi de la mise en œuvre de
 − du Conseil d’orientation de la Miviludes, − du Haut Conseil de Famille de l’Enfance et de l’Age – HCFEA, − du Conseil National de la Protection de l’enfance – CNPE, − du Comité d'experts du jeune public de l’ARCOM, − de la Commission de classification des œuvres cinématographiques du CNC,
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 − de la Commission de surveillance et de contrôle des publications destinées à l'enfance et à l'adolescence – CSCPJ. Au-delà, les actions, projets et travaux relatifs à l’enfance au sens large et aux mineurs les plus vulnérables plus particulièrement sont mis en œuvre au sein de l’institution par deux canaux principaux : le pôle Défense des droits de l’enfant de la direction Protection des droits – affaires judiciaires et, également, la direction de la promotion de l’égalité et de l’accès aux droits. Le pôle Défense des droits de l’enfant est composé d’une cheffe de pôle, de 10 juristes, d’1 assistante et de 2 stagiaires. Il est le principal acteur de l’instruction des dossiers de réclamations intéressant les droits de l’enfant. À titre d’exemple, il a traité en 2022, 1 023 dossiers sur les 3 586 reçus par l’institution en matière de défense des droits de l’enfant, ce qui marque une très forte augmentation depuis 2014. Le reste est traité par les délégués territoriaux répartis sur l’ensemble du territoire, ou la direction Protection des droits – Relation avec les usagers de l’institution. Principalement en charge de l’instruction des saisines portant sur une atteinte aux droits d’un enfant, il est compétent pour tous les mineurs de moins de 18 ans présents sur le territoire français, les mineurs français en situation de détresse à l’étranger ainsi que les jeunes jusqu’à 21 ans pris en charge en protection de l’enfance ou par la protection judiciaire et de la jeunesse. Il couvre l’ensemble des droits de l’enfant, tels que définis notamment par la Convention internationale des droits de l’enfant (CIDE). Dans ces différents domaines, il examine les dossiers par rapport au respect des droits de l’enfant et de la prise en considération de son intérêt supérieur, par les différents acteurs qu’ils soient publics (toutes les administrations), privés exerçant une mission de service public (les établissements d’enseignement privé par exemple) ou privés (entreprises, associations, dans le cadre des activités de loisirs notamment). Les juristes du pôle Défense des droits de l’enfant sont ainsi amenés, comme peut le faire un délégué, à traiter les situations par des règlements amiables. Il s’agit alors soit de tenter d’infléchir une position qui n’est pas conforme aux droits de l’enfant ou ne prend pas en compte son intérêt supérieur ; soit de rétablir une communication interrompue entre famille/service ou les services entre eux ; soit encore de remettre de l’information et orienter. Le pôle procède également à des instructions formelles qui peuvent aboutir à la prise d’une décision de la Défenseure des droits portant recommandations (individuelles et/ou générales) ou observations en justice (40 en 2022). Il a dans ce cadre de nombreux contacts avec les familles parfois simplement pour remettre de l’information, orienter, expliquer une situation ou une procédure. Il participe également à des travaux de l’institution sortant du champ de l’instruction des réclamations individuelles ou collectives, participant ainsi aux travaux d’élaboration du rapport annuel dédié aux droits de l’enfant publié chaque 20 novembre. Il élabore également d’autres rapports ponctuels, tels que ceux rédigés dans le cadre de l’examen par le comité des droits de l’enfant de l’ONU du respect de la CIDE par la France. Il participe également à la préparation des éléments nécessaires aux avis, auditions, déplacements et interventions diverses, au suivi de certaines études menées par l’institution, à la formation interne des délégués et des JADE (Jeunes Ambassadeurs des Droits, voir en infra), à la participation à des commissions du Conseil national de la protection de l’enfance (CNPE), et à des groupes de travail (tel que le groupe d’appui de la CNAPE). Parallèlement et en complément de son activité d’instruction des saisines, l’institution du Défenseur des droits conduit des actions de promotion en matière de droits de l’enfant. Prévue à l’article 4 de la loi organique n°2011-333 du 29 mars 2011, cette action est conduite par la direction de la promotion de l’égalité et de l’accès aux droits (PEAD) et, notamment en son sein, par le pôle Jeunesse, formations et prospectives. En sus de chargés de mission de la DPEAD qui sont susceptibles de traiter de droits de l’enfant dans leurs missions (par ex. logement des familles et enfants pauvres, droits des mineurs transsexuels), 5 agents affectés aux questions de promotion des droits de l’enfant sont notamment chargés :
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 - D’organiser les réunions biannuelles du comité d’entente protection de l’enfance. Il s’agit d’une instance de dialogue regroupant un vingtaine d’associations ou collectifs d’associations (AEDE, CNAPE, COFRADE, DEI France, Droit d’enfance, Enfance et Partage, FAS, Fédération Nationale des ADEPAPE, Fondation pour l’Enfance, Groupe SOS, SOS Villages d’Enfants, UNAF, UNICEF, UNIOPSS, Dominique ATTIAS, Avocate, Vice-Bâtonnière de l'Ordre des Avocats à la Cour de Paris, Voix De l’Enfant, AFMJF, Solidarité laïque, UNAFORIS) actifs dans le domaine de la protection de l’enfance et des droits de l’enfant, avec pour objectifs d’identifier les problématiques émergentes, de nourrir les actions de l’institution, et de faire remonter des pratiques de terrain qui, compte tenu du domaine du comité, concernent pour l’essentiel les enfants vulnérables.
 
@@ -410,7 +383,6 @@ Ce rapport s’appuie sur un dispositif inédit de suivi de la mise en œuvre de
 - D’animer le programme Educadroit.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 Il s’agit d’un programme éducatif visant à sensibiliser les enfants et les jeunes au(x) droit(s). Articulé autour de onze thèmes clés : « C’est quoi le droit ? », « Qui crée le droit ? », « les droits et le monde numérique » etc., ce programme vise à aider les enfants et les jeunes à la compréhension des grandes règles de droit dans un langage non académique. Le site Educadroit.fr propose deux parcours pédagogiques destinés aux 6-11 ans et aux plus de 12 ans sous forme de vidéos pour les plus jeunes et d’une exposition pour les plus âgés ; un centre de ressources recensant plus de deux cents outils pédagogiques ; un répertoire d’intervenants permettant à toute personne de solliciter l’intervention d’un professionnel du droit ou de l’accès au(x) droit(s) ; un espace dédié à la formation présentant un manuel pédagogique et des modules de formation en ligne. Cette année, 50 prêts de l’exposition auront ainsi permis de promouvoir les droits de l’enfant en milieu scolaire, périscolaire ou à l’occasion d’événements ad-hoc. Près de 40 sessions de sensibilisation au programme ont également été réalisées.
 
@@ -419,7 +391,6 @@ Il s’agit d’un programme éducatif visant à sensibiliser les enfants et les
 - De coordonner la rédaction des deux rapports du Défenseur des droits à l’attention du Comité des droits de l’enfant de l’Organisation des Nations Unies, sur la mise en œuvre de la Convention internationale des droits de l’enfant (CIDE), au titre du sixième examen périodique de la France. 98 recommandations y sont mises au jour. Enfin, conformément aux dispositions de l’article 36 de la loi organique du 29 mars 2011, le Défenseur des droits publie chaque année un rapport consacré aux droits de l'enfant à l'occasion de la journée internationale des droits de l'enfant. Consacré cette année 2022-2023 à la vie privée des enfants, le rapport promeut 33 recommandations qui ont donné lieu à une présentation publique le 17 novembre dernier devant plus de 300 personnes. Si ces dernières concernent tous les enfants qui sont, par essence, des êtres vulnérables, certaines d’entre elles s’adressent à des enfants affectés de vulnérabilités particulières : ceux qui sont atteints de handicap, ceux qui sont malades ou hospitalisés, mal logés, confiés à l’aide sociale à l’enfance ou à la protection judiciaire de la jeunesse, ou ceux qui sont privés de liberté ainsi que tous ceux qui subissent la précarité. Pour mener l’ensemble de ses actions, projets et travaux, l’institution peut aussi s’appuyer sur un certain nombre de délégués référents enfants, répartis sur l’ensemble du territoire et au nombre d’une quarantaine. Pour mémoire, les délégués de la Défenseure sont des bénévoles assurant des permanences et venant au soutien des personnes les plus fragiles et exposées, dont les enfants donc. S’ils ne font pas partie des personnels de l’institution à proprement parler, leur implication permet de les valoriser à 6 ETPT. Ainsi, ce sont actuellement près de 27 ETP qui sont consacrés à la mise en œuvre des missions de l’institution en faveur des enfants. Dépenses relatives à la politique de l'enfance :
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 <!-- tableau id=p027-t196 pages=27 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -450,7 +421,6 @@ Les dépenses détaillées infra constituent l’ensemble des dépenses relative
 [^4]: 4 Décret n° 2017-634 du 25 avril 2017 modifiant le décret n° 2008-689 du 9 juillet 2008 relatif à l'organisation du ministère de la Justice.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 Elle garantit et assure, directement ou par les associations qu’elle habilite et finance, d’une part, la prise en charge des mineurs et jeunes majeurs qui lui sont confiés par les magistrats et, d’autre part, une aide aux décisions de l’autorité judiciaire en matière civile et pénale. Elle contrôle et évalue l’ensemble des structures publiques et associatives accueillant les mineurs sous mandat judiciaire. Les moyens alloués à la DPJJ sont employés dans le souci d’une amélioration continue de la qualité de l’action menée en veillant notamment à l’insertion sociale des jeunes confiés par l’autorité judiciaire. La DPJJ dispose, au 1er juin 2023, de 1 232 établissements, services et lieux de vie et d’accueil1
 
@@ -461,14 +431,12 @@ Elle garantit et assure, directement ou par les associations qu’elle habilite 
 [^5]: 5 Note d’orientation du 30 septembre 2014 complétée par les notes la déclinant. 6 Note du 22 septembre 2016 dite note « organisation territoriale ».
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 De plus, la DPJJ s’est impliquée dans le plan de lutte contre les violences faites aux enfants 2020-2022, et pilote pour le ministère de la Justice le futur plan de lutte contre les violences et les maltraitances faites aux enfants 2023-2027. Elle se mobilise également dans le cadre de la stratégie de lutte contre la prostitution des mineurs. La DPJJ inscrit par ailleurs pleinement son action dans le cadre du comité interministériel à l’enfance et œuvre pour concrétiser ses objectifs. La DPJJ contribue également aux travaux relevant du secrétariat d’État chargé de l’Enfance En matière de santé, les enfants et jeunes majeurs suivis par la PJJ constituent une population particulièrement vulnérable. Les négligences et les maltraitances subies dans l’enfance (violences physiques, sexuelles et/ou psychologiques, conjugales, négligences lourdes…) ont un impact sur la santé tout au long de la vie, en particulier sur la santé mentale et les conduites à risque (addictions, mises en danger, comportements sexuels à risque, hétéro-agressivité ...). Pour apporter des réponses adaptées et individualisées, la DPJJ, la direction générale de la cohésion sociale (DGCS) et la direction générale de l’offre de soins proposent un cahier des charges accompagnant la création d’internat socio-éducatif médicalisé pour adolescents (ISEMA) et permet de développer des prises en charge coordonnées, éducatives, pédagogiques et soignantes. Par ailleurs, depuis 2013, une démarche volontariste « PJJ promotrice de santé » vise à améliorer la santé globale des jeunes pris en charge en agissant sur les déterminants de santé accessibles. Enfin en termes de santé, la DPJJ est investie dans l’élaboration de la feuille de route intersectorielle 2023-2027 pour le développement des compétences psychosociales chez les enfants et les jeunes sous protection (ASE/PJJ). Elle participe à l’expérimentation pilotée par la DGCS dite « santé protégée » qui vise à renforcer le parcours en santé des jeunes, en organisant la réalisation d’un bilan de santé pour les 7-18 ans bénéficiaires d’une mesure d’une protection de l’enfance. Afin de conduire cette expérimentation, un ETP infirmier a été recruté par la DTPJJ pour assurer la coordination et le suivi au niveau PJJ en Loire-Atlantique. La DPJJ accompagne également les mineurs non accompagnés (MNA) qui exigent une protection particulière au titre de la protection de l’enfance. À ce sujet, la PJJ développe des dispositifs innovants afin de répondre aux enjeux de la prise en charge des MNA, par exemple :
 
 − Le tribunal judiciaire de Bordeaux témoigne d’une véritable mobilisation de l’institution judiciaire dans la gestion du contentieux des MNA suivis au pénal, en lien avec les partenaires du département. Des réunions régulières se tiennent au sein de la juridiction avec tous les acteurs du pénal (direction départementale de la sécurité publique, tribunal judiciaire et protection judiciaire de la jeunesse) ; − L’institut Don Bosco (Bordeaux), qui bénéficie de la double habilitation civile et pénale, a ouvert un lieu d’hébergement spécialisé pour les MNA au pénal ; − Un service territorial de milieu ouvert dédié à la prise en charge des MNA a été créé à Paris ; − La direction territoriale de la PJJ de Paris et l'unité fonctionnelle d'addictologie de l’hôpital Robert Debré ont signé une convention le 12 janvier 2021 relative aux soins des MNA. Près de 200 d’entre eux y sont suivis ; − Un dispositif d’évaluation de la minorité et de l’isolement des MNA au pénal dans le cadre d’une collaboration entre la PJJ et le conseil départemental est en cours d’expérimentation (DT Nord). Un éducateur de la PJJ, formé aux problématiques des MNA délinquants est associé à toutes les missions du service du conseil départemental et intervient pour procéder aux évaluations minorité-isolement des MNA mis en cause dans des procédures pénales ;
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 − La DT Rhône/Ain/Métropole de Lyon travaille sur un projet de maraudes par une équipe pluridisciplinaire qui sera mis en place mi-octobre afin de repérer ces adolescents en errance et les conduire vers une prise en charge adaptée ; − La réalisation d’un guide européen sur la prise en charge et la protection des MNA a été pilotée par la DPJJ et financée par la commission européenne. Enfin, la DPJJ accompagne et renforce la formation des professionnels pour améliorer la prise en charge des enfants. Elle a notamment développé un partenariat avec « Idéal Connaissances » qui organise des sessions de formation et propose des plateformes numériques d’échanges entre professionnels en protection de l’enfance (Club Ase, Réseau outre-mer jeunesse enfance famille). Dépenses relatives aux mineurs vulnérables :
 
@@ -493,7 +461,6 @@ Le programme « Justice judiciaire », dont le responsable est le directeur des 
 La fonction de juge des enfants est confiée à un ou plusieurs magistrats du tribunal judiciaire auxquels est donnée compétence en matière d'assistance éducative (article L. 252-2 du code de l’organisation judiciaire), en matière d'organisation ou de prolongation d'une action de protection judiciaire à l'égard des mineurs émancipés ou des majeurs âgés de vingt et un ans ou moins (article L. 252-3 du code de l’organisation judiciaire), ainsi que pour toute mesure judiciaire d’aide à la gestion du budget familial (article L. 252-4 du code de l’organisation judiciaire). En matière pénale, le juge des enfants connaît, dans les conditions définies par l'ordonnance n° 45-174 du 2 février 1945 relative à l'enfance délinquante, des délits et des contraventions de cinquième classe commis par les mineurs (article L. 252-5 du code de l’organisation judiciaire). Dans ce cas, le juge des enfants statue par jugement rendu en chambre du conseil et ne peut prononcer que les mesures prévues à l’article 8 de l’ordonnance précitée. Seuls les mineurs âgés de moins de seize ans qui encourent une peine inférieure à sept ans peuvent être jugés ainsi. Sous réserve de l’application des articles 524 à 530-1 du code de procédure pénale, les contraventions de police des quatre premières classes commises par les mineurs, sont déférées au tribunal de police. En cas de condamnation prononcée par une juridiction spécialisée pour mineurs, le juge des enfants exerce les fonctions dévolues au juge de l’application des peines par le code pénal et le code de procédure pénale, jusqu’à ce que le mineur condamné ait atteint l’âge de vingt et un ans (article 20-9 de l’ordonnance du 2 février 1945). La compétence territoriale du juge des enfants est celle du tribunal pour enfants.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 ##### Le tribunal pour enfants
 
@@ -506,7 +473,6 @@ Le jugement des crimes dont les auteurs sont des mineurs âgés de plus de 16 an
 - En ce qui concerne les moyens humains, il convient de préciser que l’affectation fonctionnelle précise des magistrats du parquet, des conseillers de cours d’appel chargés de la protection de l’enfance et des fonctionnaires de greffe est fonction de l’organisation interne de chaque juridiction.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 ##### Les magistrats
 
@@ -517,7 +483,6 @@ Au cours des 10 dernières années, le nombre des emplois localisés de magistra
 S’agissant des personnels de greffe, l’évaluation du nombre d’emplois utiles au fonctionnement des services s’apprécie lors des dialogues de gestion au vu des besoins exprimés par les chefs de cours et des indicateurs d’activité analysés par l’administration centrale. Une localisation annuelle des emplois est alors élaborée par juridiction et par catégorie de personnels (A, B et C). Il appartient aux chefs de cours, chefs de juridictions et aux directeurs de greffes, en fonction des moyens dont ils disposent, de déterminer la répartition des fonctionnaires entre les services du tribunal judiciaire ou de la cour d’appel. Le recensement général des missions exercées par les fonctionnaires des greffes par l’intermédiaire du Référentiel des métiers et compétences des greffes peut être effectué à partir de l’outil RMCG, sur la base du déclaratif effectué par les directeurs de greffe. A la date du 24 août 2023, le taux de renseignement au national de l’ensemble des juridictions de l’ordre judiciaire de 89,15 % permet d’estimer les ressources humaines affectées à la justice des mineurs (TPE-tribunal pour enfants et AE-assistance éducative) à 855 ETP, en augmentation de 3,9 % par rapport à l’année 2021. Ces ETP se répartissent en 440 ETP sur l’action civile (assistance éducative par le juge pour enfants et chambre des appels mineurs) et 415 ETP sur l’action pénale (matière pénale traitée devant le TPE et chambre des appels mineurs).
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 Le volume des ETP consacrés à cette activité en cour d’appel représente 3,98 % du total des effectifs affectés à la justice des mineurs, et celui dans les tribunaux judiciaires 96,02 % du total des effectifs affectés à la justice des mineurs.
 
@@ -537,7 +502,6 @@ Le volume des ETP consacrés à cette activité en cour d’appel représente 3,
 Précisions méthodologiques : L'évaluation des moyens budgétaires engagés est réalisée à partir de la part de l'activité consacrée aux mineurs dans l'ensemble de l'activité civile et pénale des juridictions. Les chiffres sont extraits notamment du document « les chiffres clés pour la justice 2022 ». Ainsi, en ce qui concerne l'activité civile, est prise en compte la part des mesures prononcées en faveur des mineurs par rapport au volume global des affaires traitées devant l'ensemble des juridictions civiles. Pour l'activité pénale, les moyens sont calculés en fonction de la part des affaires traitées concernant les mineurs par rapport au volume global d'affaires traitées au parquet et de la part des mineurs jugés par rapport au nombre global de décisions rendues devant les juridictions pénales.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 ##### 2.2.3 Programme 107 « Administration pénitentiaire »
 
@@ -552,7 +516,6 @@ L’administration pénitentiaire est pleinement engagée en faveur de la prése
 Pour accueillir au mieux les familles et notamment les enfants dans les établissements pénitentiaires, il a été mis à disposition plusieurs outils à l’égard des professionnels et des familles. D’une part, un guide de l’accueil des enfants en visite aux parloirs a été édité et diffusé dans l’ensemble des établissements pénitentiaires. Ce guide qui s’accompagne d’une bande dessinée et d’affiches à destination des plus jeunes, a plusieurs objectifs : informer les personnels pénitentiaires sur les besoins des enfants visiteurs, valoriser et harmoniser les bonnes pratiques locales tout en élaborant des préconisations. Diverses commandes ont été passées par l’administration pénitentiaire afin de redistribuer aisément ces documents à l’ensemble des établissements pénitentiaires, selon les besoins. Le coût total de l’opération est d’environ 15 000 euros. D’autre part, un jeu créé spécialement à destination des enfants des personnes détenues, a été distribué à l’ensemble des établissements pénitentiaires. Ce jeu dit « du petit loir » constitue ainsi un support ludique favorisant la communication parent/enfant lors des parloirs. Ainsi, 1 000 jeux ont été commandés par la direction de l’administration pénitentiaire permettant de doter chaque établissement pénitentiaire de cinq jeux. Le coût total de l’opération est de 39 600 euros. Enfin, la DAP participe actuellement à des travaux avec la direction de la protection judiciaire de la jeunesse (DPJJ) et l’union nationale des fédérations régionales des associations de maisons d'accueil de familles et proches de personnes détenues (UFRAMA), association mobilisée auprès des familles de détenus, dans la perspective de créer une bande dessinée, à l’attention des jeunes enfants d’une fratrie concernée par l’incarcération. Elle a pour but d’expliquer l’incarcération d’un aîné, les aider à mettre des mots sur cette situation, évitant ainsi les mensonges ou les non-dits. Des groupes de travail avec des mineurs incarcérés en établissement pénitentiaires pour mineur (EPM) ont été mis en place afin de recueillir leur parole.  Ce projet est financé par l’UFRAMA grâce à diverses subventions. La DAP y contribue à hauteur de 5 000 euros.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 ##### Le soutien financier à nos partenaires
 
@@ -563,7 +526,6 @@ L’exercice de la parentalité doit être encouragé dans l’intérêt de l’
 Au sein des établissements pénitentiaires français, une femme détenue peut vivre avec son enfant en très bas âge, dans des locaux spécialement aménagés. 81 cellules mères enfants sont ainsi réparties dans 32 établissements pénitentiaires. Au 1er avril 2023, 24 femmes détenues étaient enceintes et 14 enfants vivaient en détention auprès de leur mère. Les modalités d’accueil des enfants en détention sont définies au sein de la circulaire du 16 août 1999 : cette circulaire a été récemment actualisée et le nouveau cadre juridique sera prochainement publié. En plaçant au cœur de ces travaux l’intérêt supérieur de l’enfant, tout en prenant en compte les contraintes inhérentes à la détention, la nouvelle circulaire vise à apporter un grand nombre d’améliorations qualitatives, basées notamment sur les bonnes pratiques constatées dans les établissements. Afin de soutenir la publication prochaine de cette circulaire, l’appel à projets « Maternité en détention » a été lancé. Il a pour objectif de développer l’offre d’activités à destination des enfants vivant avec leur mère en détention mais également d’accompagner ces mères ou femmes enceintes détenues dans l’exercice de leur parentalité. L’enveloppe prévue est de 30 000€. Action 3 : Établissements pénitentiaires pour mineurs (EPM)
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 - Sensibilisation à la santé menstruelle pour les mineures détenues.
 
@@ -579,7 +541,6 @@ Depuis juillet 2023, la DAP finance à hauteur de 18 000 euros l’association R
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 ## 2.3 Ministère de l’Éducation nationale et de la Jeunesse
 
@@ -600,7 +561,6 @@ Plusieurs articles du code de l’éducation précisent les modalités d’appli
 − au sein des classes, des séances d'information et de sensibilisation sur l'enfance en danger, et notamment sur les violences intrafamiliales à caractère sexuel, sont prévues dans l'emploi du temps des élèves ( l'article L. 542-3 du code de l'éducation) ; − un parcours de santé est prévu pour les élèves, constitué d’actions de prévention et d'information, de visites médicales et de dépistage obligatoires (article L.541-1 du code de l'éducation). Des visites médicales ont notamment pour objet de prévenir et détecter les enfants impactés dans leur développement par des carences éducatives et de soins ainsi que les maltraitances. Ces visites médicales doivent également permettre de détecter les cas d’enfants victimes de harcèlement scolaire (article L. 542-2 du code de l'éducation) ; − des formations relevant de la protection de l’enfance sont organisées au bénéfice de l’ensemble des professionnels de l’éducation, offrant une meilleure connaissance des dispositifs de prise en charge ainsi qu’une sensibilisation au repérage des signaux d’alerte (article D. 542-1 du code l’éducation).
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 ##### Les acteurs impliqués
 
@@ -619,12 +579,10 @@ Les enseignants, personnels administratifs, de santé, et de direction participe
 Afin de lutter contre le harcèlement et le cyber harcèlement, le MENJ a déployé le programme de lutte contre le harcèlement à l’école (pHARE). Après une phase d’expérimentation dans six académies (2019-2021), le dispositif a été généralisé à toutes les académies lors de la rentrée scolaire 2021 :
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 − les écoles et les établissements peuvent constituer une équipe pluri-catégorielle formée à la prise en charge spécifique du harcèlement ou mettre en place un atelier de sensibilisation pour les familles et les parents ; − les collèges doivent entre autres se doter d’élèves ambassadeurs « non au harcèlement » ; − un plan de formation et d’accompagnement est proposé à l’ensemble des personnels éducatifs ; − des ressources et des guides, notamment sur le site « non au harcèlement ! » sont accessibles aux personnels, élèves et familles ; − deux numéros d’alerte gratuits, le 3020 (harcèlement) et le 3018 (cyberharcèlement) sont à disposition des élèves et des familles. Ils permettent d’améliorer la coordination ainsi que la réactivité des acteurs de terrain. Dès la rentrée scolaire 2023, la communication de ces numéros sera systématisée à chaque rentrée scolaire dans les carnets de correspondance et autres supports numériques. Afin de prendre en charge les situations de harcèlement dans les établissements, au moins 3 référents harcèlement ont été déployés par département. Ils prennent connaissance des signalements, entrent en contact avec le signalant, en informent le chef d’établissement et l’inspecteur de l’éducation nationale (IEN) et assurent le suivi du traitement des cas de harcèlement. Les deux référents académiques harcèlement supervisent le suivi du traitement des cas et coordonnent l’action des référents départementaux. Ils sont par ailleurs les interlocuteurs privilégiés du MENJ pour assurer le déploiement et le suivi du dispositif. A compter de la rentrée 2023, un référent harcèlement rattaché auprès du chef d’établissement sera nommé dans chaque établissement. La formation des personnels éducatifs est au cœur du dispositif de lutte contre le harcèlement et le cyberharcèlement. Des modules de formation visent notamment à comprendre et repérer le harcèlement scolaire, à mettre en place des techniques de prévention et à prendre en charge les situations de harcèlement. Dépenses relatives à la politique de l'enfance (hors titre 2) :
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 <!-- tableau id=p040-t069 pages=40 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -658,7 +616,6 @@ Afin de lutter contre le harcèlement et le cyber harcèlement, le MENJ a déplo
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 ##### II. Contribution à la politique en faveur des mineurs vulnérables
 
@@ -677,7 +634,6 @@ Les élèves allophones nouvellement arrivés en France (EANA) sont inscrits dan
 Les enfants issus de familles itinérantes et de voyageurs sont, comme tous les autres enfants de 3 à 16 ans présents sur le territoire national, quelle que soit leur nationalité, soumis à l’obligation d’instruction et d’assiduité scolaire et à l’obligation de formation entre 16 et 18 ans. Ils ont droit à une scolarisation et à une scolarité dans les mêmes conditions que les autres élèves, quelles que soient la durée et les modalités du stationnement et de l’habitat. L’inclusion dans la classe ordinaire constitue la modalité principale de scolarisation. Ces élèves peuvent également, le cas échéant, être pris en charge dans le cadre d’unités pédagogiques spécifiques
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 (UPS). Les enfants en situation de grande itinérance peuvent bénéficier d’un enseignement à distance avec le centre national d’enseignement à distance (CNED). Une école qui prend en compte les disparités sociales entre élèves
 
@@ -694,7 +650,6 @@ Des enveloppes de fonds sociaux sont versées aux établissements pour apporter 
 ##### Dépenses relatives aux mineurs vulnérables :
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 <!-- tableau id=p043-t069 pages=43 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -730,7 +685,6 @@ Comme dans l’enseignement public, la contribution de l’enseignement privé s
 − Action 02 « enseignement élémentaire » ; − Action 03 « enseignement au collège » ; − Action 04 « enseignement général et technologique en lycée » ; − Action 05 « enseignement professionnel sous statut scolaire » ; − Action 07 « dispositifs spécifiques de scolarisation » ; − Action 08 « actions sociales en faveur des élèves ».
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 Les principaux champs d’actions en termes de politique de l’enfance sont les suivants :
 
@@ -743,7 +697,6 @@ Les principaux champs d’actions en termes de politique de l’enfance sont les
 Parmi ces différentes actions, il convient de distinguer celles qui concourent spécifiquement à la politique en faveur des mineurs vulnérables que sont la séance annuelle d’information et de sensibilisation sur l’enfance maltraitée et les aides apportées à des élèves identifiés par leurs besoins particuliers. En 2022, 203,5 M€ de crédits de rémunération ont été dédiés à la mise en œuvre de ces dispositifs. En 2023, il est prévu d’en consacrer 201,6 M€. Cette contribution porte essentiellement sur des crédits du titre 2 du programme. Dépenses relatives à la politique de l'enfance (hors titre 2)  :
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 <!-- tableau id=p045-t069 pages=45 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -760,10 +713,8 @@ Parmi ces différentes actions, il convient de distinguer celles qui concourent 
 | + | 362 | 283 | 561 | 561 | 736 | 736 |
 <!-- /tableau -->
 
-##### Dépenses relatives aux mineurs vulnérables :
-
 <!-- tableau id=p045-t390 pages=45 -->
-Dépenses relatives aux mineurs vulnérables :
+- **Titre** : Dépenses relatives aux mineurs vulnérables :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -783,7 +734,6 @@ Dépenses relatives aux mineurs vulnérables :
 Le programme 214 « Soutien de la politique de l’éducation nationale » porte les ressources nécessaires aux fonctions support du ministère de l’Éducation nationale et de la jeunesse (MENJ), du ministère de l’enseignement supérieur et de la recherche (MESR) et du ministère des sports et des jeux Olympiques et Paralympiques (MSJOP) pour mettre en œuvre les politiques publiques relevant des missions interministérielles de l’enseignement scolaire (MIES) et de la recherche et de l’enseignement supérieur (MIRES) et de la mission sport, jeunesse et vie associative (MSJVA). Les ressources du programme 214 ont pour finalité d’améliorer les résultats du système éducatif français (métropole et outre-mer) au service de la réussite de tous et de l’excellence de chacun des élèves.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 ##### I. Contribution à la politique de l’enfance
 
@@ -805,7 +755,6 @@ Le programme 214 contribue à la politique de l’enfance à travers plusieurs a
 - Prestations ministérielles d’aide à l’enfance et aux études (2,76 M€ en T2) Ces prestations font partie des actions sociales à initiative académique (ASIA) mises en place au niveau académique, et financées par le ministère. Au-delà des objectifs nationaux assignés, la politique d’action sociale doit également répondre aux besoins spécifiques locaux. Elles s’inscrivent parmi les 6 champs d’intervention définis dans la circulaire ministérielle n°07-121 du 23 juillet 2007 relative aux prestations d’action sociale ministérielles individuelles : accueil/information/conseil, enfances et études, vacances culture et loisirs, environnement privé et professionnel, logement et restauration.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 - Subvention à l’association les Fauvettes (2,9 M€ en HT2) Le ministère verse une subvention annuelle à l’association Les Fauvettes pour l’organisation d’activités de loisirs, de séjours culturels, linguistiques et sportifs destinés aux enfants des personnels. Cette subvention permet de développer en commun la qualité éducative et ludique de loisirs adaptés aux besoins et attentes des jeunes ; et de pratiquer une réduction financière des tarifs pour séjours d’enfants. Ces crédits ont permis l’accueil de 3 161 enfants en 2022.
 
@@ -834,7 +783,6 @@ Les modalités de la participation financière de l’État à ces dépenses dan
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 ##### II. Contribution à la politique en faveur des mineurs vulnérables
 
@@ -860,7 +808,6 @@ o Prestations interministérielles enfants handicapés (13,17 M€) Ces prestati
 Le programme 219 « Sport » relève du ministère du sport et des jeux olympiques et paralympiques (MSJOP). Placé sous la responsabilité de la directrice des sports, le programme 219 contribue au développement du sport dans toutes ses composantes : « une France qui rayonne », « une France qui bouge », « une France intègre », « une France en bonne santé ». La poursuite de ces objectifs est réalisée dans des conditions de sécurité et d’encadrement permettant le respect de l’intégrité des personnes et des valeurs éthiques, valeurs qui élèvent le sport au rang d’outil d’éducation et d’insertion sociale.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 ##### I. Contribution à la politique de l’enfance
 
@@ -881,7 +828,6 @@ L’instauration de 30 minutes d’activité physique quotidienne à l’école,
 - Depuis le 9 janvier 2018, le Comité Interministériel à la sécurité routière (CISR) a adopté une mesure visant à « accompagner le développement de la pratique du vélo en toute sécurité » : Savoir rouler à vélo (SRAV). Ce dispositif, porté par la direction des sports et destiné aux enfants de 6 à 11 ans, vise à promouvoir les bons comportements à adopter sur la route pour les enfants dans tous les temps de vie et éducatifs. L’harmonisation et la consolidation du SRAV avec les dispositifs éventuellement préexistants doivent permettre à tous les jeunes de bénéficier des apprentissages nécessaires à une réelle autonomie à vélo pour l’entrée au collège. Le déploiement du SRAV a été réaffirmé par la Première ministre en septembre 2022 lors de l’annonce du deuxième plan vélo pour 2023-2027, avec l’objectif de former annuellement à terme, en 2027, l’entièreté d’une classe d’âge au SRAV, soit 850 000 enfants par an. Pour 2023, les engagements financiers, outre les moyens alloués aux fédérations sur cette mesure, s’élèvent à 540 000 € : une enveloppe de 40 000 € prévue au PLF 2023 et un abondement de 500 000 €, financé sur les reports de crédits 2022, destiné au soutien du dispositif SRAV au sein de la région Provence-Alpes-Côte-d’Azur, région test pour identifier les leviers de massification du dispositif. Les crédits alloués au cours des exercices budgétaires précédents ont permis d’atteindre les objectifs fixés à fin 2022, soit 200 000 enfants formés au SRAV depuis 2019. En 2023, il est attendu que 200 000 enfants soient formés au SRAV en une seule et même année. En 2024, et dans une logique de montée en puissance progressive jusqu’à 2027, il sera attendu un objectif plus élevé qu’en 2023 ;
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 - Le dispositif de prévention des noyades des enfants. Les résultats de l’enquête « SPF
 
@@ -894,12 +840,9 @@ Par ailleurs, l’Agence nationale du sport (ANS) finance sur son propre budget 
 − l’aisance aquatique pour les enfants de 4 à 6 ans à hauteur d’1,5 M€ par an ; − savoir nager pour les enfants de 8 à 12 ans à hauteur d’1,5 M€ par an.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
-
-##### Dépenses relatives à la politique de l'enfance :
 
 <!-- tableau id=p051-t096 pages=51 -->
-Dépenses relatives à la politique de l'enfance :
+- **Titre** : Dépenses relatives à la politique de l'enfance :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -932,19 +875,16 @@ Le CEJ s’adresse aux jeunes âgés de 16 à 25 ans révolus, ou 29 ans révolu
 Par ailleurs, des appels à projets ont été déployés sur l’ensemble du territoire afin de repérer, remobiliser puis accompagner dans le cadre d’un CEJ les jeunes les plus éloignés du service public de l’emploi, en mettant plus particulièrement l’accent sur la levée des difficultés à l’insertion tenant à des problématiques de santé, de mobilité et de logement.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
-
-##### Dépenses relatives à la politique de l'enfance :
 
 <!-- tableau id=p052-t116 pages=52 -->
-Dépenses relatives à la politique de l'enfance :
+- **Titre** : Dépenses relatives à la politique de l'enfance :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Contrat d'engagement jeune | 160 248 255 | 138 474 699 | 158 333 801 | 158 333 801 | 143 948 450 | 143 707 157 |
-<!-- /tableau -->
 
-Note : Ces chiffres sont une estimation fondée sur le nombre de CEJ contractualisés par des mineurs sur le périmètre des dépenses en faveur des missions locales et la sous-action « Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi » du P102
+- **Note** : Ces chiffres sont une estimation fondée sur le nombre de CEJ contractualisés par des mineurs sur le périmètre des dépenses en faveur des missions locales et la sous-action « Dispositifs mis en œuvre pour l'emploi des jeunes par le service public de l'emploi » du P102
+<!-- /tableau -->
 
 ##### II. Contribution à la politique en faveur des mineurs vulnérables
 
@@ -960,10 +900,8 @@ Ce programme de 13 semaines est centré sur la mobilisation du jeune, la découv
 
 Pour les jeunes ayant achevé leur parcours, le taux de sorties positives ou dynamiques est de l’ordre de 66% : il s’agit principalement d’un retour en formation (scolaire, qualifiante, préqualifiante) ou de l’inscription dans un parcours d’accompagnement socio-professionnel type contrat d’engagement jeune, EPIDE ou École de la 2e Chance.
 
-##### Dépenses relatives aux mineurs vulnérables :
-
 <!-- tableau id=p052-t606 pages=52 -->
-Dépenses relatives aux mineurs vulnérables :
+- **Titre** : Dépenses relatives aux mineurs vulnérables :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -972,7 +910,6 @@ Dépenses relatives aux mineurs vulnérables :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 ## 2.6 Ministère de la Santé et de la Prévention
 
@@ -987,7 +924,6 @@ Corriger les inégalités et garantir pour tous les meilleures chances face à l
 Les actions menées en direction des enfants et des jeunes s’intègrent dans différents plans, programmes et feuilles de route, dont le programme national de lutte contre le tabac, la stratégie interministérielle de mobilisation contre les conduites addictives, la feuille de route de la santé mentale et de la psychiatrie, le plan national nutrition santé, la stratégie nationale sport-santé et la feuille de route de la stratégie nationale de santé sexuelle, ou bien encore le plan santé des étudiants. Par ailleurs, les assises de la pédiatrie et de l’enfant vont dégager des actions prioritaires à mettre en place touchant cette population. Au-delà des crédits ONDAM consacrés à cette politique, le programme 204 contribue au financement d’actions visant à renforcer la prévention au bénéfice de cette population. Des crédits sont ainsi mobilisés pour soutenir l’établissement public SUPAGRO et le réseau d’éducation pour la santé RESEDA, lequel développe des activités d’éducation à la santé auprès de jeunes en établissements scolaires agricoles. Des financements sont également prévus pour soutenir les actions en direction des jeunes résidant dans les lieux d’hébergement du mouvement Habitat Jeunes. Par ailleurs, des crédits permettent de soutenir des actions visant à améliorer la prévention des troubles sensoriels et des apprentissages, d’améliorer et de promouvoir la qualité de l’accueil et de la prise en charge des enfants malades en milieu intra et extra hospitalier, par la création, l’édition et la diffusion d’outils destinés aux enfants, aux familles, aux équipes soignantes et à toutes personnes concernées par la prise en charge de l’enfant. Des financements sont également mobilisés pour soutenir des associations nationales œuvrant à l’information du public et des professionnels pour favoriser le repérage des situations de violence, améliorer la prise en charge et le suivi des cas et organiser la prévention, y compris dans le champ de la prévention des mutilations sexuelles féminines, dans le cadre du plan national d’action visant à éradiquer les mutilations sexuelles féminines. Enfin, le programme 204 soutient des études visant à améliorer la connaissance de la santé de cette population, à l’exemple du soutien à l’étude santé des jeunes sous protection judiciaire de la jeunesse, pilotée par le ministère de la justice. Au-delà de ces crédits, un certain nombre de partenariats associatifs, dans les champs de la santé mentale, de la santé sexuelle ou bien encore de la prévention des addictions contribue à cette politique, sans qu’il soit toujours possible d’identifier la part budgétaire consacrée spécifiquement à cette population. Dépenses relatives aux mineurs vulnérables :
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 <!-- tableau id=p054-t563 pages=54 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -1003,14 +939,12 @@ Les actions menées en direction des enfants et des jeunes s’intègrent dans d
 - Pédopsychiatrie L’objectif de dépenses de l’Assurance maladie correspondant aux activités de psychiatrie était de 9,2 milliards d'euros en 2020 (arrêté du 27 février 2020 fixant pour l'année 2020 l'objectif des dépenses d'Assurance maladie mentionné à l'article L. 174-1-1 du code de la sécurité sociale) et de 12,14 milliards d'euros en 2023 (arrêté du 28 mars 2023 fixant pour l'année 2023 l'objectif de dépenses d'assurance maladie afférent aux activités de psychiatrie), soit une augmentation de près de 32 % en 3 ans. De manière plus spécifique sur la psychiatrie de l’enfant et de l’adolescent, il convient de souligner que la Cour des Comptes a publié un rapport relatif à la pédopsychiatrie, réalisé à la demande de la présidente de la commission des affaires sociales de l’Assemblée nationale. Dans ce cadre, la Cour a auditionné près de 280 personnes dont l’ensemble des Agences régionales de santé (ARS) et un questionnaire leur a également été adressé. En France, on peut estimer qu’environ 1,6 million d’enfants et adolescents souffrent d’un trouble psychique et l’épidémie de COVID-19 a eu pour effet une augmentation importante des troubles psychiques chez les enfants à partir de 10 ans et chez les adolescents (notamment une augmentation des idées suicidaires, troubles anxieux et dépressifs). Le rapport pointe une diversité des troubles et une multiplicité des facteurs de risque complexifiant la réponse à apporter et une difficulté à estimer la sévérité des troubles. En effet, les troubles mentaux rencontrés chez les enfants et les adolescents sont divers, ils se distinguent par leur caractère non stabilisé, développemental et évolutif, par l’importance des facteurs de risques sociaux, économiques et familiaux et par la fréquence élevée des comorbidités. Dans ce contexte, et dès 2019, un rattrapage financier global sur la psychiatrie de l’enfant et de l’adolescent a été amorcé et poursuivi chaque année :
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 − En opérant un rééquilibrage global des moyens financiers dévolus à la psychiatrie depuis 2018 : +50 M€ en 2018, +80 M€ en 2019, +110 M€ en 2020 et à nouveau +110 M€ en 2021. Ces crédits pérennes ont pu bénéficier à la pédopsychiatrie dans les territoires, selon les orientations stratégiques des Agences régionales de santé. − En mobilisant dès 2022, suite aux annonces issues des Assises nationales de la santé mentale et de la psychiatrie qui se sont tenues fin septembre 2021, des crédits pérennes supplémentaires à un niveau historique, dont une partie concerne spécifiquement la santé mentale des jeunes et la pédopsychiatrie, au regard des effets de la crise sanitaire :
 
 -Renforcement des maisons des adolescents (MDA). Ce sont des lieux ressources sur la santé et le bien être des jeunes, et leur rôle a été mis en exergue par la crise sanitaire : +10,5 M€ sur 2022-2023 ; - Développement de l’accueil familial thérapeutique (AFT) : cette modalité offre une prise en charge adaptée dans un milieu familial et en restant suivi par une équipe de psychiatrie : + 5M€ en2023 ; - Renforcement des CMP de l'enfant et de l'adolescent (CMPEA) : principal acteur de la psychiatrie de secteur et de la prise en charge de proximité, ces structures font face depuis plusieurs années à une demande de soins croissante et à des délais d’attente qui s’allongent : +8M€ par an pendant 3 ans (2022 à 2024) afin de faciliter les premiers rendez-vous par un personnel non médical et ainsi réduire les délais d’attente. - Renforcement des moyens dédiés à la prise en charge du psychotraumatisme, particulièrement pour la prise en charge des mineurs victimes de violences qui constitue une priorité gouvernementale : +3,5 M€ sur 2022-2023. Depuis 2019, un appel à projets national annuel portant spécifiquement sur la psychiatrie de l'enfant et de l'adolescent pour le renforcement de l’offre dans les territoires les plus sous dotés au regard des besoins a été mis en place : +20 M€ en 2019, +20 M€ en 2020, +30 M€ en 2021, +20 M€ en 2022, ces crédits étant également pérennes. Devant le succès renouvelé chaque année de cet appel à projets et l’ampleur des besoins remontés, une enveloppe de 25 M€ de crédits pérennes a été identifiée pour 2023 (+5M€ par rapport à 22). Après quatre années de pilotage national du dispositif, il est pertinent de donner la main aux ARS pour la répartition de ces crédits, l’appréciation des besoins et des réponses proposées dans un contexte territorial.  Les ARS pourront ainsi accompagner directement les projets pertinents et l’allocation de ressources financières gagnera en réactivité. Les crédits ont été délégués dans le cadre de la première circulaire budgétaire des établissements de santé 2023. Toutefois, le ministère de la santé et de la prévention est bien conscient des difficultés qui persistent dans le secteur de la psychiatrie. Bien que le taux de suicide soit en baisse tendancielle depuis 20 ans, le suicide représente en France encore près de 9 000 décès et 200 000 tentatives de suicide par an. Le suicide représente la deuixième cause de mortalité chez les 15-24 ans après les accidents de la route et est responsable de la mort de près de 400 adolescents par an en France (464 décès par suicide chez les moins de 25 ans en 2020 : 349 hommes, 115 femmes - source CépiDc). La prévention du suicide est donc un enjeu majeur de santé publique. C’est une priorité pour le ministère de la santé et de la prévention qui l’a inscrite dans l’action 6 de la Feuille de route santé mentale et psychiatrie de 2018 et dans l’instruction du 6 juillet 2022 actualisant la stratégie nationale de prévention du suicide. L’objectif de cette stratégie consiste à mettre en œuvre de façon coordonnée dans les territoires un ensemble d’actions intégrées de prévention du suicide : maintien du contact avec les personnes ayant fait une tentative de suicide via le déploiement du dispositif VigilanS, formation d’intervenants en prévention du suicide, accès au numéro national de prévention du suicide (3114) etc. De manière plus globale, la prévention en santé mentale auprès des enfants et des adolescents constitue l'une des priorités du ministère de la santé et de la prévention. Afin de libérer la parole en matière de santé mentale et lutter contre la stigmatisation des troubles psychiques, Santé publique France a lancé en 2021 puis reconduit en 2022 une campagne de communication et d’information pour les jeunes de 11-17 ans (#JEnParleA). Une action d’affichage a également été organisée au printemps 2022 au sein des établissements d’enseignement, en partenariat avec l’éducation nationale et l’enseignement agricole. Par ailleurs, le déploiement du secourisme en santé mentale, notamment en milieu étudiant, conçu sur le modèle des gestes qui sauvent, permet de repérer une personne en détresse psychologique et de l’orienter le cas échéant vers des ressources adaptées. Enfin, la stratégie multisectorielle de développement des compétences psychosociales chez les enfants et les jeunes 2022-2037 publiée en août 2022 et signée par neuf directions d’administration centrale appartenant à huit ministères différents (dont l’Education Nationale) fixe un objectif générationnel : que les enfants nés en 2037 appartiennent à la première génération à grandir dans un environnement continu de soutien au développement des compétences psycho-sociales. Elle définit pour les 15 prochaines années un cadre commun à tous les secteurs, incluant les étapes et les moyens à mobiliser, et prévoit une déclinaison opérationnelle au travers de feuilles de routes pour chaque secteur par période de 5 ans (à paraître en 2023).
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 Dépenses relatives à la politique de l'enfance : Cf. dépenses Assurance maladie.
 
@@ -1023,7 +957,6 @@ La DGOS pilote le financement de mesures liées à l’enfance en danger via l�
 -40 000 enfants grandissent à l’hôtel dont environ 26 000 en région francilienne. La durée moyenne de séjour d’un enfant hébergé est 2,64 ans en Île-de-France et certains d’entre eux font toute leur scolarité en étant hébergé à l’hôtel. Chaque jour, 5 enfants en moyenne naissent à l’hôtel en Île-de-France. - 7 000 enfants vivent avec leurs familles dans des squats et des bidonvilles. Parmi eux, 70% n’ont jamais été à l’école, ont une scolarité discontinue ou sont en décrochage scolaire. - Plus de 80% des 40 000 enfants issus de familles itinérantes ne sont pas scolarisés en établissements, avec des conséquences dramatiques en termes d’illettrisme et pour leur insertion future Ces situations nuisent à leur développement et à leur santé physique et mentale. En effet, le lien est avéré entre vulnérabilité sociale et dégradation de la santé / retard de prise en charge des enfants. Ainsi, plus un enfant est en situation de vulnérabilité sociale et plus le retard vaccinal, plus le risque d’asthme, les troubles de santé mentale et de développement sont importants. Cet état de santé dégradé augmente la vulnérabilité globale de ces enfants, leurs difficultés et risques d’échec scolaire et accroît les risques de dépression, d’anxiété et gestes suicidaires.
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 Pour faciliter l’accès aux soins des personnes en situation de précarité, des permanences d’accès aux soins de santé hospitalières PASS existent sur l’ensemble du territoire (sauf à Mayotte à ce jour). Il s’agit d’un service qui assure, à l’hôpital, une prise en charge coordonnée : médicale, sociale, infirmière et qui accompagne les personnes dans un parcours de santé. Une PASS accueille tout patient :
 
@@ -1034,7 +967,6 @@ Pour faciliter l’accès aux soins des personnes en situation de précarité, d
 - Enfance en danger Conformément aux engagements du plan de lutte contre les violences faites aux enfants 2020-2022 et de l’instruction du 3 novembre 2021 relative aux parcours de soins des enfants victimes de violences, les unités pédiatriques d’accueil enfants en danger (UAPED) ont été déployées sur l’ensemble du territoire, avec un accompagnement financier correspondant à une UAPED par département à ce stade. Les UAPED regroupent, dans un centre hospitalier, des ressources soignantes spécialisées en santé de l’enfant et de l’adolescent (pédiatrie, urgences pédiatriques, pédopsychiatrie) et une salle d’audition adaptée. L’objectif poursuivi dans le futur plan de lutte contre les violences faites aux enfants 2023-2027 est désormais d’une unité par juridiction, soit 164. À ce jour 145 UAPED sont ouvertes ou en projet. L’État a ainsi mobilisé en 2022 plus de 16M€ (ONDAM-FIR et P304 piloté par la DGCS), auxquels viennent s’ajouter des moyens nouveaux à hauteur de 3,36M€ pour 2023 afin d’accompagner la création de 21 nouvelles unités ainsi que 3,04 millions d’euros dédiés aux renforts des moyens pour les territoires les plus denses (soit un total de 6,4 millions d’euros). L’instruction du 3 novembre 2021 précitée prévoit également le déploiement des nouvelles équipes pédiatriques référentes enfance en danger (EPRRED). Ces EPRRED sont notamment chargées d’animer le réseau des UAPED et de proposer une offre de recours et d’expertise pour les situations les plus complexes : elles doivent ainsi pouvoir proposer, pour les mineurs qui le nécessitent, une coordination du parcours de soins, avec si besoin une prise en charge et un suivi dans le temps du mineur, en relais notamment d’UAPED. Dans l’objectif de déployer deux EPRRED par région, 1,9M € ont été délégués en 2021, 1,15M € en 2022, et 1,35M € en 2023 (ONDAM-ES). A ce jour, 19 EPRRED sont lancées ou en projet sur le territoire. Par ailleurs, conformément à la circulaire du 12 avril 2022 relative au protocole-type de prise en charge des enfants présents lors d’un féminicide ou homicide au sein du couple, ces protocoles sont en cours de déploiement sur l’ensemble du territoire national, l’objectif poursuivi étant un protocole par région pour la fin 2023 et deux protocoles par région pour la fin 2024. L’intérêt de ce protocole est d’organiser une hospitalisation de l’enfant victime dans un service de pédiatrie dans le cadre d’un protocole de soins conjointement défini entre services de pédiatrie et de pédopsychiatrie. Il prévoit ainsi une prise en charge systématique et immédiate pour les enfants témoins présents sur le lieu des faits. L’instruction recommande également cette prise en charge pour les enfants absents de la scène de crime, l’application du dispositif étant alors laissée à l’appréciation du procureur de la République qui pourra le déclencher à tout moment. À ce jour, 39 protocoles sont signés ou en cours de signatures. Des crédits à hauteur totale de 2, 340 M€ (ONDAM-ES) sont attribués de manière pérenne en 2023.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 - Mineurs de retour de zones d’opérations de groupement terroriste L’instruction du 23 février 2018 relative à la prise en charge des mineurs à leur retour de zone d'opérations de groupements terroristes (notamment la zone irako-syrienne) définit les modalités de prise en charge et d’accompagnement adaptées à la situation des mineurs de retour de zones d’opérations de groupements terroristes intégrant le bilan somatique et médico-psychologique le suivi le cas échéant. Plusieurs mineurs ont été pris en charge et poursuivent désormais un suivi spécifique dans leur région d’habitation. Des mineurs continuent par ailleurs d’arriver de zones de conflit, principalement en Île-de-France, où ils bénéficient d’un bilan médico-psychologique et d’une initiation de prise en charge. 555K € non reconductibles ont été délégués en 2022, et 555K € non reconductibles sont délégués en 2023 (ONDAM-ES). Ces crédits correspondent aux bilans et aux suivis médico-psychologiques au long cours de ces mineurs.
 
@@ -1043,12 +975,10 @@ Pour faciliter l’accès aux soins des personnes en situation de précarité, d
 [^7]: 7 Loi n° 2021-502 du 21 avril 2021 visant à améliorer le système de santé par la confiance et la simplification, décret n° 2022-1679 du 27 décembre 2022 relatif aux missions et au cadre de l’intervention du référent handicap dans le parcours du patient en établissement de santé, instruction du 1er juin 2023 relative au référent handicap en établissement de santé
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 Ce référent handicap a pour mission de faciliter le parcours du patient en situation de handicap, notamment en anticipant la venue du patient, assurant le lien avec les professionnels de l’hôpital, apportant son aide lors d’une consultation, d’un examen ou d’une hospitalisation, et en gérant les demandes spécifiques. Un financement de 1,5 M € a été délégué en ONDAM ES en 2023, pour l’amorçage de cette mesure Cela s’inscrit une démarche globale d’amélioration de la qualité, dans la continuité de la réalisation et diffusion du guide HAS relatif à l’accueil et l’accompagnement des personnes en situation de handicap et de l’inscription dans la certification des établissements de critères relatifs à l’accompagnement des personnes en situation de handicap. En complément, une offre dédiée et spécifiquement adaptée aux personnes en situation de handicap se déploie sur le territoire. Une soixantaine de dispositifs de consultations dédiées aux personnes en situation de handicap dans l’ensemble des régions sont d’ores et déjà installées et opérationnels. Ils permettent de proposer une réponse adaptée aux personnes en situation de handicap en échec de soins en milieu ordinaire. Ils sont conçus dans une logique inclusive et de subsidiarité : ils n’ont ainsi pas vocation à se substituer aux soins de premier recours en milieu ordinaire pour l’ensemble de personnes en situation de handicap mais à constituer une offre complémentaire pour certaines situations complexes pour lesquelles l’offre de soins courants généralistes ou spécialistes ordinaires est difficilement mobilisable. Le soutien et le déploiement de ces consultations dédiées a été considérée comme prioritaire lors des Comités Interministériels du Handicap de 2019, 2020 et 2021. Ils s’inscrivent également dans la Stratégie nationale pour l’autisme au sein des TND (2018-2022), ainsi que dans la Feuille de route santé mentale et psychiatrie, et ont été réaffirmés dans le cadre du Ségur de la santé (mesure 30 - pilier 4 « Améliorer l'accès au soin des personnes en situation de handicap ») et de la Conférence Nationale du Handicap d’avril 2023. En 2022, 4 M€ ont été délégués en ONDAM ES FIR pour renforcer la mise en place dans les régions de dispositifs de consultations dédiées aux personnes en situation de handicap et assurer la consolidation de ce réseau au niveau territorial. Il s’agit de renforcer l’activité mais aussi de prendre en compte la mission de « ressource » exercée par ces dispositifs auprès des acteurs de santé du territoire, et confirmée dans le cadre de la crise COVID. En 2021, 1 M € a été délégué dans le cadre de la MIG pour le renfort et développement du réseau de la vingtaine d’unité d’accueil et de soins pour sourds, dispositifs de consultations en langue des signes (LSF). Plus spécifiquement dans le domaine des troubles du neurodéveloppement, dans le cadre de la stratégie nationale autisme-TND 2018-2022, l’accompagnement des enfants en situation de handicap dès le plus jeune âge, a été intensifié avec notamment une accélération du repérage et du diagnostic précoce grâce à la mise en place des plateformes de coordination et d’orientation (PCO). Ces plateformes s’adressent aux enfants de 0 à 6 ans, ce qui représente aujourd’hui plus de 40 000 enfants. Ces plateformes s’étendent progressivement aux enfants de 7 à 12 ans. Entre 2018 et 20222, 6,25 M € ont été délégués en ONDAM ES pour la création et le développement de ces plateformes de coordination et d’orientation.
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 Dépenses relatives aux mineurs vulnérables : Cf. dépenses Assurance maladie
 
@@ -1065,7 +995,7 @@ Sur l’exercice 2022, les dépenses au titre de la politique de l’enfance à 
 − S’agissant des dispositifs du chèque emploi service universel (CESU) du ministère de l’intérieur et des outre-mer, complémentaire du CESU interministériel, les dépenses se sont élevées à 1,19 M€ pour permettre aux agents de financer leurs frais de garde d’enfants. Ce sont ainsi 1 838 carnets CESU 0-12 ans, dédiés aux familles monoparentales et 3 529 carnets CESU 6–12 ans, dédiés aux couples qui ont été délivrés.
 
 <!-- tableau id=p061-t607 pages=61 -->
-− L’arbre de Noël, financé à hauteur de 1,91 M€ a bénéficié à 69 224 enfants de policiers. Dépenses relatives à la politique de l'enfance :
+- **Titre** : − L’arbre de Noël, financé à hauteur de 1,91 M€ a bénéficié à 69 224 enfants de policiers. Dépenses relatives à la politique de l'enfance :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1077,7 +1007,6 @@ Sur l’exercice 2022, les dépenses au titre de la politique de l’enfance à 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 ##### II. Contribution à la politique en faveur des mineurs vulnérables
 
@@ -1090,12 +1019,10 @@ La lutte contre les violences dans la sphère familiale, notamment les violences
 - Les salles « Mélanie » ont été spécialement conçues pour faciliter la parole des très jeunes victimes dans un environnement le plus sécurisant possible. L’audition se déroule dans une pièce aménagée avec du mobilier et une décoration adaptés tandis que les systèmes d’enregistrement vidéo et sonore sont en déport dans une salle adjacente afin que cela ne perturbe pas l’enfant et permette à d’autres enquêteurs de suivre l’entretien, sans qu’une présence trop nombreuse auprès de l’enfant ne le perturbe. Grâce à l’enregistrement audiovisuel des propos de l’enfant, celui-ci n’a pas à répéter à de multiples reprises une relation de faits traumatisants. Cela permet également de fixer par l’image des comportements révélateurs sur la véracité des propos et l’ampleur du traumatisme, de déceler les éléments non verbalisés par le mineur victime (attitude, silence, gestuelle) et de les mémoriser pour la suite de la procédure. À ce jour, 60 salles sont à disposition des enquêteurs spécialisés des groupes de protection de la famille dans les services de police, 4 salles en cours de finalisation et 3 en projet. En 2022, 62 264 faits de violence à l’encontre d’enfants ont été enregistrés par les services de police, soit une hausse de +10% par rapport à 2021. L’augmentation des faits au sein de la cellule familiale est toutefois moins forte en 2022 (+4%) qu’en 2021 (+23%). Le nombre de mineurs victimes est en baisse en ce qui concerne les atteintes « cyber » (-9%) et les violences sexuelles (–12%). Par ailleurs, sur l’année 2022, 23 075 signalements d’atteintes aux mineurs ont été portés à la connaissance de la plateforme d’harmonisation, d’analyse, de recoupement et d’orientation des signalements (PHAROS), soit 13% de l’ensemble des signalements reçus au cours de l’année. Ainsi, la plateforme a effectué 73 925 demandes de retrait adressées aux hébergeurs de contenus (-38% par rapport à 2021), 343 demandes de blocage auprès des fournisseurs d’accès à l’internet français (-17%), 3 201 demandes de déréférencement adressées aux éditeurs de moteurs de recherches et 2 441 116 connexions ont été bloquées (-34%). Deux offices centraux sont acteurs de la lutte contre l’exploitation sexuelle des mineurs. L’OCRVP, évoqué précédemment, regroupe 18 enquêteurs chargés de la lutte contre la pédocriminalité commise en ligne. Ces policiers mettent notamment en œuvre l’enquête sous pseudonyme pour identifier des pédocriminels très actifs. En 2022, ils ont identifié plus de 120 000 connexions sur les réseaux d’échanges de fichiers pédocriminels et initié plus de 270 enquêtes. L’OCRVP est le point de contact national et international des services spécialisés et des organismes internationaux de police Europol et Interpol. L’office central pour la répression de la traite des êtres humains (OCRTEH) est le service référent de la lutte contre l’exploitation sexuelle des mineurs. Point de contact d’Europol et d’Interpol dans son champ de compétence, il est composé de 21 enquêteurs. En 2022, il a eu à connaître de 192 affaires de proxénétisme de mineurs. 211 victimes ont été identifiées. 469 auteurs de proxénétisme de cité, première forme de traite à des fins d’exploitation sexuelle, ont été interpellés. 58 d’entre eux étaient mineurs. Le décret n°2023-829 du 29 août 2023 crée l’Office mineurs (OFMIN) rattaché à la direction nationale de la police judiciaire. En réponse à la hausse des atteintes faites aux mineurs, ce nouvel office central de police judiciaire vise à améliorer l’efficacité du traitement judiciaire de ces violences. Il sera compétent en matière de lutte contre les infractions commises à l’encontre de mineurs, notamment en matière de lutte contre les viols et les agressions sexuelles, y compris incestueux, et leurs tentatives, commis sur un mineur, les homicides, tentatives d’homicides et autres violences graves contre l’intégrité physique ou psychique, commis sur un mineur, les faits de harcèlement et de cyberharcèlement scolaires, ainsi que pour toutes formes d’exploitation des mineurs. En 2022, 8 900 policiers ont été formés en matière de violences faites aux enfants. Ces enseignements abordent à la fois l’appréhension des situations concrètes (accueil, prise en charge, intervention, fugue), le recueil de la parole des mineurs victimes et les règles spécifiques en matière de procédure pénale. Les policiers des groupes de protection de la famille (GPF) spécialisés dans la prise en compte des victimes de violences intrafamiliales et sexuelles, bénéficient d’une formation particulière constituée de huit modules. Cinq sont consacrés spécifiquement aux mineurs :
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 − L’audition de l’enfant victime (aspects psychologiques et techniques) ; − Le protocole du NICHD ; − Le syndrome du bébé secoué ; − Les auteurs d’infractions sexuelles sur mineurs ; − Les violences conjugales (les enfants témoins/victimes de violences conjugales). Enfin, trois directions départementales de la sécurité publique expérimentent depuis peu la présence d’un chien lors de l’audition d’une victime. Il s’agit d’un dispositif d’accompagnement par un chien d’assistance judiciaire mis à disposition par une association. La présence de l’animal instaure un climat de confiance et apaise l’état émotionnel de la victime, ce qui permet de verbaliser plus facilement son vécu traumatique. Cette assistance peut intervenir à chaque stade et tout au long de la procédure pénale.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 Dépenses relatives aux mineurs vulnérables : En raison des délais contraints, les dépenses globales en faveur des mineurs vulnérables ne peuvent, à date, être valorisées. Elles le seront dans le PLF 2025. 2.7.2 Programme 152 « Gendarmerie nationale »
 
@@ -1116,7 +1043,6 @@ En milieu scolaire, la gendarmerie met spécifiquement en œuvre le dispositif S
 Au regard de l’importance des questions liées aux usages numériques et aux cyberviolences, ces dernières font l’objet d’actions de prévention dédiées (hors permis internet, 54 085 élèves de primaire et 178 637 élèves du secondaire ont été sensibilisés aux risques numériques en 2022). Concernant les dispositifs « permis internet » et « permis piéton », ils sont mis en place au niveau national et à destination des élèves du primaire. Ces deux outils sont constitués d’un matériel pédagogique remis par le gendarme à l’enseignant notamment des livrets explicatifs et des « diplômes » à destination des élèves.
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 - Le permis internet : diffusé par la fondation AXA-prévention, son contenu est élaboré en lien avec la Gendarmerie nationale. Destiné aux élèves de CM2, il est dispensé sur plusieurs séances et a pour objectif l’adoption des bons comportements en matière d’usage numérique. Une nouvelle version est à la disposition des forces de sécurité mais également des communes. Les nouvelles pratiques telles que l’usage des réseaux sociaux, l’exposition de la vie privée et les jeux en ligne y sont abordées. Près de trois millions de permis (143 024 élèves en 2022 dont 6 710 interventions menées) ont été distribués par les forces de sécurité intérieure depuis sa création en décembre 2013.
 
@@ -1137,7 +1063,6 @@ En partenariat avec l’Éducation nationale, la Gendarmerie accompagne les adol
 - Stages de 3e : possibilité de les réaliser en gendarmerie.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 - Les classes défense et sécurité globales (CDSG) : parrainage d’une classe par une unité de Gendarmerie pour découvrir l’institution et renforcer le lien armée-nation (30 classes parrainées en 2022).
 
@@ -1157,7 +1082,6 @@ En partenariat avec l’Éducation nationale, la Gendarmerie accompagne les adol
 - Les violences intrafamiliales (VIF) Le terme de violences intrafamiliales englobe à la fois les violences au sein du couple, envers les aînés mais aussi envers les mineurs. La gendarmerie a depuis quelques années renforcé ses dispositifs de formation de lutte contre les VIF. Aussi, depuis 2019, les élèves-gendarmes reçoivent une formation initiale spécifique relative à la prise en compte, l’accueil, l’orientation et l’accompagnement des personnes victimes de violences intrafamiliales. Les nouveaux outils d’évaluation du danger ont été intégrés dans le contenu des formations des élèves. En 2022, 3 388 élèves-gendarmes ont ainsi été formés. En unité, la formation continue des militaires pilotée par l’officier adjoint prévention de la délinquance (OAP), a été renforcée depuis février 2020. Au-delà des actions de formation menées en partenariat avec les associations locales d’aide aux victimes et en lien avec les Parquets compétents, un programme uniformisé de formation spécifique sur la prise en compte des VIF est désormais dispensé. Cette formation continue comprend un enseignement à distance préalable de 25 minutes suivi d’un module en présentiel de 8 heures. Un recyclage est prévu tous les cinq ans. Au global ce sont près de 37 800 militaires qui ont d’ores et déjà bénéficié de cette formation, dont 7 694 militaires supplémentaires en 2022. Un troisième niveau de formation a été créé, avec la mise en place d’un stage d’expertise des mécanismes des violences intrafamiliales. D’une durée de cinq jours, il permet aux stagiaires d’appréhender les différents contextes de ces violences et d’identifier les différents types de maltraitance. Ce stage permet aussi l’acquisition de connaissances approfondies sur les mécanismes de violences, de parfaire sa maîtrise de l’évaluation du danger et d’encourager la participation à des actions partenariales de prévention. 476 militaires ont été formés depuis la mise en place de cette formation, dont 219 en 2022.
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 - Les auditions de mineurs Les auditions de mineurs, qu’ils soient victimes ou suspects, sont particulièrement complexes à mener pour les militaires puisque cela implique différentes problématiques de suggestibilité, de développement et d’impressionnabilité. C’est pourquoi une formation d’une durée de 10 jours est mise en œuvre au sein de la gendarmerie. Cette formation permet aux militaires d’appréhender à la fois le cadre juridique et procédural lié aux mineurs, mais aussi de découvrir les techniques d’entretien spécifique et surtout de mieux comprendre la psychologie du mineur. Au global, la gendarmerie compte 2 019 militaires formés aux auditions de mineurs, dont 210 en 2022. Afin de sensibiliser un plus grand nombre d’unités sur les auditions de mineurs, les militaires ayant suivi la formation initiale de 10 jours peuvent aussi devenir des formateurs relais. Dans ce cadre ceux-ci doivent suivre une formation complémentaire de 5 jours leur permettant de s’approprier l’ensemble des outils pédagogique dans l’optique d’en dispenser les fondements. En 2022, 60 formateurs relais ont ainsi formés. À noter qu’actuellement la gendarmerie a déployé à titre expérimental dans les unités d’Outre-mer un enseignement à distance (EAD) sur les auditions de mineurs. Cet EAD se place entre le niveau de sensibilisation et la formation d’auditions de mineurs.
 
@@ -1166,16 +1090,13 @@ En partenariat avec l’Éducation nationale, la Gendarmerie accompagne les adol
 Les mineurs vulnérables bénéficient d’une prise en compte et d’un suivi adaptés grâce à la montée en puissance des MPF. De plus, dans chaque département, le réseau des CTP (correspondants territoriaux de prévention de la délinquance) contribue à mieux lutter contre les violences commises au préjudice des personnes vulnérables ou perpétrées dans un cadre intrafamilial. 2 300 militaires apportent ainsi une expertise dans la gestion des interventions au sein des familles et leur traitement judiciaire. La Gendarmerie bénéficie également du concours de 260 intervenants sociaux en gendarmerie (ISG). Les mineurs victimes sont auditionnés dans des salles « MELANIE » par des enquêteurs spécialement formés au recueil de la parole de l’enfant. Ces salles permettent d’associer les trois impératifs de la prise en compte du mineur victime que sont le respect du droit, la libération de la parole et la protection psychique de l’enfant. Dans les secteurs ne disposant pas de salle d’audition, des kits Mélanie (équipement d’enregistrement vidéo) sont déployés. A ce jour, il existe 361 dispositifs Mélanie (salles et/ou kits) en zone gendarmerie. 58 111 auditions de mineurs victimes ont été réalisées en 2022. Concernant la pédocriminalité, la gendarmerie adopte une approche offensive en s’appuyant sur l’expertise du Commandement de la Gendarmerie dans le Cyberespace (ComCyberGend) et sa division des opérations (C3N). Des unités spécialisées (PRISM et GRAM), et un réseau d’enquêteurs du ComCyberGend (dont 406 Enquêteurs Sous Pseudonyme) sont capables de conduire des actions « coup de poing » (opérations type « HORUS ») afin d’identifier les auteurs.
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 Pour les besoins des enquêtes, la gendarmerie administre également la base CALIOPE au sein du CNAIP (Centre National d’Analyse des Images de Pédopornographie). Elle participe également à un réseau international facilitant les recoupements et les expertises croisées (base ISCE – International Child Sexual Exploitation – et VIDTF – Victim Identification Task Force).
 
 En termes d’appui numérique, le portail de signalement des violences et d’accompagnement des victimes (PNAV) permet à tout internaute de discuter directement avec un policier ou un gendarme 24h/24 et 7j/7. La plateforme gendarmerie est mise en œuvre par la brigade numérique à Rennes. Elle invite les victimes à déposer plainte et facilite leur prise en charge au sein des unités territoriales. Cet outil a été complété par le lancement, en 2022, de la nouvelle application Ma Sécurité qui permet une mise en relation directe, par téléphone ou tchat, avec un gendarme, en même temps qu’elle propose des fiches de conseils aux usagers et victimes. Une page est spécifiquement dédiée à la jeunesse.
 
-##### Dépenses relatives aux mineurs vulnérables :
-
 <!-- tableau id=p068-t291 pages=68 -->
-Dépenses relatives aux mineurs vulnérables :
+- **Titre** : Dépenses relatives aux mineurs vulnérables :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1192,12 +1113,10 @@ Le ministère délégué chargé des Outre-mer coordonne, sous l’autorité du 
 Les actions 2, 3, 4, 6 et 8 du programme 123 décrites ci-dessous contribuent à la politique de l’enfance au sens large. L’action 02 « Aménagement du territoire » vise à contribuer au développement économique et social des territoires ultramarins en aidant financièrement les projets d’investissements structurants portés par les collectivités territoriales d’outre-mer au moyen, principalement, des contrats de projets et des contrats de développement. Les contrats de convergence et de transformation (CCT), signés en juillet 2019 ont remplacé les anciens contrats de plan État-région avec un périmètre de contractualisation élargi. Les CCT ont été conclus pour une durée de quatre ans avec une prolongation d’une année. Ils recouvrent l’ensemble des départements et territoires d’outre-mer et financent notamment des actions en matière de politique de l’enfance avec 1,74 M€ en AE et 2,77 M€ en CP exécutés à ce titre en 2022. Ainsi, 12 projets destinés à la politique de l’enfance ont été financés en 2022 grâce aux CCT comme celui en faveur de l’extension de l’école de Téari en Nouvelle-Calédonie avec 0,58 M€ d’AE et 0,17 M€ de CP exécutés. L’action 03 « Continuité territoriale » a pour objectif de faciliter les déplacements entre les collectivités d’outre-mer et la métropole pour les populations ultramarines, à travers le fonds de continuité territoriale et le fonds d’échanges éducatifs, culturels et sportifs (FEBECS) des DOM. Le FEBECS participe à la prise en charge financière des dépenses liées aux transports pour les scolaires, sportifs et artistes dans le cadre de leur participation à une manifestation ou compétition dans la zone régionale ou en métropole. Ce fonds a pour objectif prioritaire de soutenir les déplacements des jeunes de moins de 30 ans résidents des DROM et, depuis 2020, des COM du Pacifique. Le FEBECS a contribué à la politique de l’enfance en 2022 à hauteur de 0,63 M€ en AE et 0,64 M€ en CP en finançant notamment : − le déplacement de 17 jeunes néo-calédoniens, du collège Raymond Vauthier, pour leur participation à une « mobilité classe européenne » en Australie ; − le déplacement de 32 jeunes guadeloupéens, du Lycée des droits de l’homme, à La Dominique, pour un séjour pédagogique d’immersion linguistique. De plus, l’aide à la continuité territoriale (ACT) piloté par L’agence de l’outre-mer pour la mobilité (LADOM), concourt au financement d’une partie des titres de transport entre la collectivité de résidence outre-mer et le territoire métropolitain et dans les deux sens pour les personnes rendant une dernière visite à un proche ou se rendant à ses obsèques. 14 467 mineurs ultramarins en ont été bénéficiaires en 2022.
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 Enfin, depuis juillet 2021, un dispositif spécifique de l’ACT a été mis en place en faveur des jeunes espoirs sportifs résidents en outre-mer. Il s’agit d’une aide forfaitaire attribuée, sous condition, en remboursement d’un déplacement justifié par leur activité au départ de l’outre-mer et à destination de l’hexagone. En 2022, 21 aides ont été délivrées à ce titre.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 L’action 04 « Sanitaire, social, culture, jeunesse et sports » regroupe plusieurs interventions, d’une part dans le domaine sanitaire et social et d’autre part, en matière culturelle, sportive et en faveur de la jeunesse. Elle vise à améliorer la cohésion sociale et à favoriser l’égalité des chances outre-mer. Les crédits, qui n’ont pas vocation à se substituer aux crédits de droit commun, visent à accompagner des projets qui répondent aux priorités du ministère chargé des Outre-mer. Des projets relatifs à l’enfance ont été financés en 2022 à hauteur de 1,47 M€ en AE et à 0,07 M€ en CP. En plus des actions en faveur des enfants vulnérables décrites au II, citons le projet suivant :
 
@@ -1206,7 +1125,6 @@ L’action 04 « Sanitaire, social, culture, jeunesse et sports » regroupe plus
 − subvention en faveur de la construction et l’équipement scolaire en Guyane : 16,52 M€ en AE et 4,63 M€ en CP exécutés en 2022 ; − dotation spéciale de construction et d’équipement des lycées et des collèges en Guyane : 45,26 M€ en AE et 24,98 M€ exécutés en 2022 ; − dotation spéciale de construction et d’équipement des établissements scolaires à Mayotte : 13,84 M€ en AE et 6,92 M€ exécutés en 2022 ; − dotation globale de construction et d’équipement des collèges en Nouvelle-Calédonie : 11,27 M€ en AE=CP. L’action 08 « Fonds exceptionnel d’investissement » a pour objectif d’apporter une aide financière de l’État aux personnes publiques qui réalisent dans les départements et collectivités d’outre-mer des investissements portant sur des équipements publics collectifs, lorsque ces investissements participent de manière déterminante au développement économique, social, environnemental et énergétique local en complément des opérations arrêtées dans le cadre des contrats de projets et de développement. Certains des projets mis en œuvre grâce au FEI concernent directement la politique de l’enfance à hauteur de 19,59 M€ en AE et 2,98 M€ en CP en 2022 notamment pour le financement des constructions scolaires pour 13,44 M€ d’AE à Mayotte. Dépenses relatives à la politique de l'enfance du programme 123 :
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 <!-- tableau id=p071-t166 pages=71 -->
 | Programme 123 | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -1226,7 +1144,6 @@ Les dépenses détaillées infra constituent un sous-ensemble du total des dépe
 − lutter contre les violences faites aux enfants, − garantir l’égalité des chances, − agir pour le développement et l’avenir de tous les enfants. Dans le cadre de la mise en œuvre de la politique de l’enfance, les actions 02, 04, 08 du programme 123 contribuent de façon plus spécifique à la politique en faveur des mineurs vulnérables. L’action 02 « Aménagement du territoire » a financé des projets concernant les mineurs vulnérables à hauteur de 0,72 M€ en AE et 0,62 M€ en CP en 2022 notamment l’accueil de mineurs en perte de repères au foyer de Néméara en Nouvelle-Calédonie (0,13 M€ en AE et 0,04 M€ en CP). L’action 04 « Sanitaire, social, culture, jeunesse et sports » a financé en 2022 des projets relatifs aux mineurs vulnérables à hauteur de 1,45 M€ en AE et 0,05 M€ en CP de la façon suivante :
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 - Colosse aux pieds d'argile : 20 k€ en AE et CP L’association Colosse aux pieds d’argile a pour missions la prévention et sensibilisation aux risques de violences sexuelles en milieu sportif et éducatif ainsi que la formation des professionnels encadrant les enfants. Depuis plusieurs années, ils interviennent dans les DROM et les COM. En 2022, 10 jours d'intervention du 15 au 25 novembre portés par 3 intervenants de l'association permettant de réaliser 54 interventions, soit la sensibilisation de 2 400 collégiens et lycéens et la formation/sensibilisation de 350 adultes en Guyane.
 
@@ -1237,7 +1154,6 @@ Les dépenses détaillées infra constituent un sous-ensemble du total des dépe
 - Sas Idéal Connaissances : 18 k€ en AE et CP Le réseau mis en place permet d’accompagner et de favoriser le développement ainsi que la mutualisation des connaissances, pratiques, savoir-faire et retours d'expériences entre l'ensemble des acteurs de l'Aide Sociale à l'Enfance et des politiques jeunesse ultramarins (agents des services déconcentrés de l'État, agents des collectivités d'Outre-Mer, acteurs associatifs,...) à travers l'animation du réseau « protection de l’enfant » créé en 2019, avec le soutien notamment de la DGCS, dans le prolongement du club Aide Sociale à l'Enfance (ASE). Les politiques jeunesse, l’action et la prévention auprès des plus jeunes sont au cœur des préoccupations quotidiennes des départements auxquels les lois de décentralisation ont en outre confié la mission de protection de l’enfance. Afin de mutualiser au quotidien leurs expériences et d’accroître l’efficacité de leurs actions, idealCO a créé en 2007 le Club ASE puis en 2019 le Réseau Outre-Mer Enfance Jeunesse Famille (ROMEJF). Il a co-organisé fin 2022 les «
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 Rencontres territoriales de la protection de l’enfance Outre-mer » à La Réunion qui ont rassemblé près de 450 participants de l’hexagone et d’outre-mer. La préfecture de Mayotte a par ailleurs bénéficié d’une enveloppe exceptionnelle de 1,4 M€ engagés en 2022 à destination de trois projets associatifs notamment pour financer une action de médiation et d’insertion auprès de jeunes en errance et une action de réunification familiale volontaire pour des mineurs non accompagnés. L’action 08 « Fonds exceptionnel d’investissement » a contribué à la politique en faveur des mineurs vulnérables à hauteur de 0,13 M€ en AE en 2022 en finançant le projet « Amélioration de l’infrastructure d’accueil de la MILCEM-Antenne du Lamentin » en Martinique. La MILCEM assure l'accompagnement socio professionnel des jeunes de 16 à 25 ans qui résident sur ces communes. Dépenses relatives aux mineurs vulnérables du programme 123 :
 
@@ -1261,7 +1177,6 @@ Le ministère délégué chargé des Outre-mer coordonne, sous l’autorité du 
 L’action 2 « Aide à l’insertion et qualification professionnelle » finance des crédits dédiés à la formation professionnelle des jeunes ultramarins. L’accompagnement en matière d’insertion professionnelle est assuré par le Service militaire adapté (SMA) et l’Agence de l’outre-mer pour la mobilité (LADOM).
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 Le SMA constitue un dispositif militaire d’insertion socio-professionnelle au profit des jeunes femmes et hommes, de 16 à 25 ans, éloignés de l’emploi et résidant dans les outre-mer. Sa mission prioritaire vise à développer l’employabilité de près de 6 000 jeunes volontaires par an en leur faisant acquérir des compétences professionnelles, des compétences sociales tout en leur offrant un accompagnement socio-éducatif complet, sous le régime de l’internat. Ainsi, le SMA assure la délicate adéquation entre l’accomplissement personnel des jeunes volontaires et les besoins des entreprises d’outre-mer et de l’hexagone. Cette formation globale, d’une durée moyenne de 10 mois, repose sur les règles de vie et de discipline militaires, renforcées par un accompagnement socio-éducatif permanent et un suivi individualisé de chaque volontaire. Dans ce domaine, la lutte pour sortir les jeunes de l’illettrisme (43% d’illettrés en 2022) est une absolue priorité. Dans ce cadre, le SMA met en place depuis 2021 le programme des volontaires jeunes cadets (VJC). Ce dispositif s’adresse aux mineurs de 16 révolus à 18 ans en situation de décrochage scolaire. Les actions mises en œuvre par le SMA en faveur de la politique de l’enfance se sont élevées en 2022 à 0,84 M€ en AE=CP et sont destinées pour leur totalité aux mineurs vulnérables (dispositif complet présenté au point II.). LADOM, unique opérateur du ministère des outre-mer, a pour mission première de favoriser l’inclusion dans l’emploi des jeunes ultramarins. À ce titre, elle facilite, organise et accompagne des projets de formation qualifiante en mobilité dans une perspective d’intégration du marché du travail au profit des jeunes ultramarins. La formation professionnelle en mobilité est un vecteur important du développement économique et social des collectivités et départements d’outre-mer. LADOM participe à la mise en œuvre de cette politique à travers l’octroi d’un passeport mobilité formation professionnelle (PMFP). Ce passeport regroupe une allocation d’installation, une allocation mensuelle et des frais pédagogiques. Concernant l’enfance, le PMFP prévoit un accompagnement spécifique des jeunes mineurs, notamment dans le cadre d’une alternance en mobilité qui peut se dérouler :
 
@@ -1270,7 +1185,6 @@ Le SMA constitue un dispositif militaire d’insertion socio-professionnelle au 
 ##### Dépenses relatives à la politique de l'enfance :
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 <!-- tableau id=p075-t069 pages=75 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -1287,7 +1201,6 @@ Les dépenses détaillées infra constituent un sous-ensemble du total des dépe
 − de remobiliser les volontaires vers un projet scolaire ou professionnel consolidé ; − de développer les compétences sociales de ses participants, sur le plan individuel et collectif ; − d’éveiller et d’étoffer les valeurs de civisme et de citoyenneté ; − de découvrir le monde professionnel et les unités du SMA. La réalisation d’activités militaires, citoyennes et de remobilisation vers l’emploi doit conduire à cet objectif.
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 Le cadre militaire est un atout majeur pour le développement personnel d’un jeune parfois en manque de repères. Il permet le développement d’un certain nombre de qualités comme l’exemplarité, l’esprit d’équipe, le goût de l’effort, la rigueur et la discipline. Ces atouts, développés par l’encadrement militaire à travers une pédagogie immersive, permettent de réapprendre à vivre ensemble en découvrant l’altérité. Véritable école de l’action, ce parcours forge le sens de l’engagement et du service. L’apprentissage de la vie en société par l’aventure et la découverte de l’autonomie se poursuit tout au long de ce cursus grâce à des sorties hors des murs du régiment, propices aux activités civiques. La formation citoyenne permet la compréhension des institutions et des enjeux locaux. La finalité de l’acquisition de ces qualités demeure la responsabilisation et le gain en maturité du volontaire. Les VJC reçoivent une formation comportementale qui conduit à deux finalités :
 
@@ -1306,7 +1219,6 @@ Le cadre militaire est un atout majeur pour le développement personnel d’un j
 - Les dépenses afférentes à ce programme couvrent les domaines suivants : l’alimentation, l’hébergement, le transport, l’habillement (trousseau dédié : polo, casquette, baskets, pantalon de treillis), certaines activités spécifiques (2 à 3 intervenants, 3 à 4 visites…). Dépenses relatives aux mineurs vulnérables :
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 <!-- tableau id=p077-t069 pages=77 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -1332,7 +1244,6 @@ Le programme « Français à l'étranger et affaires consulaires » a pour objet
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 ##### II. Contribution à la politique en faveur des mineurs vulnérables
 
@@ -1345,7 +1256,6 @@ Les dépenses détaillées infra sont identiques à celles relatives à la polit
 Depuis sa création en 2018, l’enveloppe allouée aux élèves à besoin éducatif particulier permet de venir en aide aux boursiers de l'AEFE qui, du fait de leur handicap, ont besoin d'un accompagnement afin de suivre leur scolarité dans de bonnes conditions (accompagnant(e) à la scolarité d'un élève en situation de handicap : ASESH).
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 Dans un souci de promotion de l’éducation inclusive, la prise en charge a été étendue, depuis la rentrée 2021 à tous les élèves de nationalité française, scolarisés dans un établissement du réseau de l’AEFE, sans conditions de ressources, et titulaires d’une carte d’invalidité dont le taux d’incapacité atteint ou dépasse 50 %. L’ajustement pérenne de l’enveloppe de 1,3 à 2 M€ est programmé en 2024 pour garantir une aide aux 400 élèves éligibles. 249 élèves ont déjà pu bénéficier de cette aide. Dépenses relatives aux mineurs vulnérables : 2.8.2 Programme 185 « Diplomatie culturelle et d'influence », Au sein de la mission « Action extérieure de l’État », le programme 185 regroupe les crédits qui financent l’ensemble des politiques en matière de coopération internationale (culturelle, linguistique, universitaire, scientifique et en matière d’enjeux globaux). À ce titre, le programme 185 finance le réseau d’enseignement français à l’étranger et promeut l’apprentissage du français. C’est donc à travers le prisme éducatif que le P185 contribue à la politique de l’enfance.
 
@@ -1354,7 +1264,6 @@ Dans un souci de promotion de l’éducation inclusive, la prise en charge a ét
 La subvention pour charges de service public (SCSP) à l’Agence pour l’enseignement français à l’étranger (AEFE) Par nature, les activités de l’Agence pour l’enseignement français à l’étranger (AEFE) relèvent de la politique de l’enfance. En effet, l’AEFE est l’opérateur en charge de l’enseignement français à l’étranger et cible donc essentiellement des publics mineurs.  La SCSP qui lui est allouée s’élève à 454 928 726 € en LFI 2023. Le réseau d’enseignement français à l’étranger scolarise 378 280 élèves dont 258 685 élèves étrangers accueillis dans 138 pays au sein de 552 établissements scolaires français homologués par le ministère de l’Éducation nationale et de la Jeunesse à la rentrée 2021-2022. La promotion de la langue française est un axe majeur de notre politique éducative à l’international et constitue un vecteur d’influence important. Le soutien à l’éducation et à la langue française voulu par le Président de la République dès 2018 par le biais d’« une ambition pour le français », grand plan à horizon 2030 pour la langue française et le plurilinguisme, structure et oriente la coopération bilatérale de la France à l’international dans les domaines éducatifs et linguistiques. L’objectif de dispenser un enseignement de qualité, inclusif et bilingue s’inscrit dans une logique d’influence ainsi que dans la politique de l’enfance. À cet égard, en sus de la scolarisation directe d’élèves, l’AEFE mène des actions visant à étendre l’offre éducative des pays partenaires à travers la formation des enseignants via une notre expertise pédagogique et éducative, d’une part, et à travers des actions de labélisation (ex. LabelFrancEducation) qui attestent d’un certain niveau d’exigence pour les établissements bilingues. Par ce biais, la France contribue à diffuser un enseignement de qualité à l’international. Dépenses relatives à la politique de l'enfance :
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 <!-- tableau id=p080-t069 pages=80 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -1376,12 +1285,9 @@ Le programme 209 « Solidarité à l’égard des pays en développement » part
 - Le Fonds de Solidarité pour les Projets Innovants (FSPI/PISCCA) Ce fonds répond aux orientations de l’Aide publique au développement française fixées par le CICID de 2018 dont 3 thématiques peuvent être associées à l’enfance (Santé et en particulier santé sexuelle et reproductive, éducation et autres services sociaux et culturels). Le FSPI ne vise cependant pas directement l’enfance mais dispose d’une cible prioritaire sur la jeunesse.
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
-
-##### Dépenses relatives à la politique de l'enfance :
 
 <!-- tableau id=p081-t096 pages=81 -->
-Dépenses relatives à la politique de l'enfance :
+- **Titre** : Dépenses relatives à la politique de l'enfance :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1407,7 +1313,6 @@ o Vaccination Concernant la lutte contre les épidémies, la France est le 6e co
 - Réduction des inégalités de genre et droits et santé sexuels et reproductifs (DSSR) La France promeut activement l’égalité entre les filles et les garçons, et lutte contre les discriminations et les violences sexuelles fondées sur le genre auxquelles les filles sont particulièrement exposées, notamment en contexte de crises. La stratégie internationale de la France en matière de DSSR reconnait les spécificités et les besoins des jeunesses, ainsi que la nécessité d’agir au plus tôt en plaçant au cœur des préoccupations les besoins des jeunes, des adolescents et des adolescentes.
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 - Éducation En tant que 2e bailleur mondial sur le secteur de l’éducation, la France est fortement mobilisée pour améliorer l’accès universel à une éducation de qualité, équitable et inclusive. La France s’engage à assurer le droit à l’éducation en contexte de développement et de crise, et à réduire les inégalités scolaires multidimensionnelles (socio-économiques, géographiques, fondées sur le genre et le handicap, etc.) en portant une attention particulière aux enfants les plus vulnérables ainsi qu’aux filles et adolescentes. La France contribue également au Partenariat mondial pour l’éducation (PME), fonds multilatéral dédié au financement de l’éducation de base (primaire et secondaire) dans plus de 80 pays en développement.
 
@@ -1422,12 +1327,9 @@ L’UNICEF développe également d’autres programmes au moyen de l’enveloppe
 Enfin, l’OIF (Organisation internationale de la francophonie) contribue aux programmes d’enregistrement des faits d’état civil à destination des mineurs sans état civil.
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
-
-##### Dépenses relatives aux mineurs vulnérables :
 
 <!-- tableau id=p083-t096 pages=83 -->
-Dépenses relatives aux mineurs vulnérables :
+- **Titre** : Dépenses relatives aux mineurs vulnérables :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1447,7 +1349,6 @@ Le programme « Transmission des savoirs et démocratisation de la culture » re
 Généraliser l’éducation artistique et culturelle des enfants et des jeunes en France signifie le développement de politiques émancipatrices permettant de les accompagner vers l’autonomie de leur pratique culturelle, grâce à des actions fortes comme les actions d’éveil artistique dès la petite enfance et les actions en direction des enfants et des jeunes mineurs. Plus qu’un programme ou un dispositif, la généralisation de l’éducation artistique et culturelle constitue donc un objectif transversal prioritaire, à l’atteinte duquel concourent l’ensemble des politiques du ministère et tout le travail partenarial qui mobilise les services de l'Etat, les collectivités territoriales, les acteurs artistiques, culturels, éducatifs et associatifs, pour ancrer solidement les démarches d’EAC dans les territoires et sur tous les temps de vie des enfants et des jeunes.
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 L’éducation artistique et culturelle mobilise des crédits à hauteur de 107,50 M€ en administration centrale comme déconcentrée, dont :
 
@@ -1462,7 +1363,6 @@ Globalement, au-delà des enjeux de développement de la pratique artistique, le
 - EAC en temps scolaire La présence des arts et de la culture à l’école joue un rôle fondamental. Le parcours scolaire est un dénominateur commun pour la très large majorité d’une classe d’âge, et l’éducation artistique et culturelle sur le temps scolaire est un enjeu structurant. Le co-pilotage de la politique nationale d’EAC par les ministères en charge de la culture et de l’éducation nationale favorise une évolution des pratiques pédagogiques et éducatives, intégrant des partenariats solides entre enseignants, artistes et acteurs culturels mais aussi en veillant à une meilleure articulation des arts et de la culture avec l’ensemble du parcours de l’élève et de ses apprentissages, notamment à travers l’apport des pratiques collectives qu’elles soient musicales, théâtrales, etc. Les résidences d’artistes en milieu scolaire sont favorisées et permettent de diversifier les modalités d’action auprès des élèves, qu’elles visent spécifiquement le milieu scolaire, ou qu’il s’agisse du rayonnement de résidences de territoires, déployées dans le cadre de projets culturels de territoires, qui rayonnent sur le temps scolaire. Certains dispositifs nationaux ont donné une forte impulsion à ce développement, comme Création en cours (près 600 résidences en particulier en milieu rural, périurbain et en outre-mer) Le partenariat entre les deux ministères a permis d’élargir le champ des actions d’EAC dans de nombreuses disciplines. Les institutions culturelles et les établissements scolaires ont su se rapprocher autour de grandes opérations nationales comme « La classe, l’œuvre », dans le cadre de la Nuit des musées ou « Levez les yeux » autour du patrimoine de proximité. Les dispositifs animés en partenariat avec le Centre national du cinéma et de l’image animée (CNC), permettent désormais à 2,5 millions d’écoliers, collégiens, lycéens et apprentis d’aller au cinéma chaque année. Le plan « chorales » a, quant à lui, permis de développer les pratiques artistiques collectives à l’école. Enfin, le ministère de l’Éducation nationale et de la Jeunesse et le ministère de la Culture mettent en œuvre conjointement 4 enseignements artistiques, de spécialité ou optionnels le cas échéant, au lycée : Théâtre, Danse, Arts du Cirque et Cinéma.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 - EAC Hors temps scolaire Au-delà du temps scolaire, auxquels une minorité d’enfants ne peuvent accéder, chaque enfant, chaque jeune, sur son temps de loisirs, en famille, avec des amis, doit avoir des opportunités de pratiques artistiques ou culturelles, qui soient autant d’occasions de découvrir, rencontrer, partager, comprendre…L’articulation de dispositifs nationaux ayant un effet d’entraînement avec des stratégies de contractualisation territoriale portées par les DRAC, et permettant de déployer des projets partenariaux mobilisant toute la diversité des acteurs au plus près des réalités locales. A ce titre : Le dispositif Demos avec 41 orchestres en activité en 2022 soit 4000 bénéficiaires par an propose un apprentissage musical fondé sur des techniques collectives et participatives depuis plus de 10 ans L’opération C’est mon Patrimoine offre, tous les ans, en dehors du temps scolaire, à environ 50 000 jeunes de 6 à 18 ans l’occasion de découvrir et s’approprier la diversité des patrimoines de proximité. Ce dispositif est piloté par le ministère de la Culture et l’Agence nationale de la cohésion des territoires.
 
@@ -1471,7 +1371,6 @@ Globalement, au-delà des enjeux de développement de la pratique artistique, le
 - Pratique amateur L’accès aux arts et à la culture s’articule avec les objectifs de participation et de valorisation culturelle notamment à travers le soutien aux pratiques amateurs des jeunes, au soutien octroyé à une centaine de conservatoires municipaux classés par l’Etat ainsi qu’aux aides nationales en faveur des grandes fédérations d’éducation populaire qui proposent des cours, et des activités extra-scolaire. Enfin, le programme Été culturel du ministère de la Culture favorise la participation des enfants et des jeunes à la vie culturelle. Une attention particulière est portée aux territoires prioritaires. 40% des projets soutenus par les DRAC/DAC/MAC/DCJS ciblaient des enfants (0-12 ans) et 32% des jeunes (13-25 ans).
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 - Pass Culture Le pass Culture reste en 2024 un enjeu prioritaire qui mobilise le programme 361 à hauteur de 210,5 M€ pour son fonctionnement le volet individuel du dispositif. Si le Pass Culture est aujourd’hui largement utilisé par les jeunes, il s’agit désormais de faire évoluer l’outil pour mieux répondre encore aux objectifs de diversification des pratiques culturelles des jeunes. Dans cette perspective, il faut veiller à :
 
@@ -1486,7 +1385,6 @@ Ces actions ont pour objectif de favoriser un accès équitable à la culture no
 Premières Pages est un dispositif de labellisation et d’accompagnement financier de territoires pour leurs actions en faveur de l’accès au livre et à la lecture des tout-petits (0-3 ans) et de leurs familles. Garantir l’accès au livre et à la lecture pour tous dès le plus jeune âge constitue un moyen déterminant de prévention de l’illettrisme et d’accompagnement de l’inclusion sociale en conjuguant développement culturel et cohésion territoriale. Premières Pages contribue à la politique nationale de lecture publique pour répondre à ces enjeux. Il a permis de soutenir des actions aussi différentes que les livres de naissance, les partenariats entre les bibliothèques et les services de protection maternelle et infantile (PMI) ou les crèches, la formation des professionnels de la petite enfance ou les manifestations culturelles autour de la littérature de jeunesse, des auteurs et des illustrateurs. En 2022, ce dispositif a été déployé dans 65 territoires, principalement des départements, et 7 nouveaux territoires (dont 4 départements) l’intégreront en 2023.
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 La stratégie pour la lecture dans les territoires va renforcer des dispositifs existants pour élargir le lectorat à tous les âges de la vie. Dans ce cadre, le déploiement de Premières Pages à l’ensemble des départements est l’objectif de la fin de la mandature.
 
@@ -1511,7 +1409,6 @@ Des crédits supplémentaires ont été attribués à l’association Le Labo de
 ##### o Dispositif national « Lecture loisir » pour les 7-12 ans (1,2 M€ au PLF 2024)
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 Le ministère de la Culture propose la création d’un nouveau dispositif national « Lecture loisir » pour soutenir des collectivités (communes, intercommunalités) qui nouent des partenariats entre leurs bibliothèques (d’école ou municipales) et leurs services communaux chargés de l'accueil de loisirs périscolaire et extrascolaire. Ce dispositif vise à encourager ou à soutenir des activités autour du livre dans le périscolaire (après l’école) et l’extrascolaire (pendant les vacances scolaires), temps de vie qui concernent de nombreux enfants, dont les parents travaillent. De nombreuses formes d’actions pourraient être soutenues : lectures ; ateliers d’écriture ; création de livres, imprimés ou numériques. Il permettrait également de renforcer la formation des animateurs à la littérature de jeunesse et à la médiation du livre auprès des enfants. Dans le cadre de la stratégie pour la lecture dans les territoires, 1,2 M€ sera consacré à ce dispositif en 2024. Dépenses relatives à la politique de l'enfance :
 
@@ -1528,7 +1425,6 @@ Le ministère de la Culture propose la création d’un nouveau dispositif natio
 L’accès et la participation à la vie culturelle des enfants et des jeunes les plus vulnérables est au cœur de l’action portée par le ministère de la Culture. Cet engagement est mis en œuvre au travers de partenariats avec les autres ministères ou services interministériels (Solidarités, Éducation nationale et Jeunesse, Santé, Justice, etc.) et en collaboration avec les collectivités territoriales mais aussi avec de très nombreux acteurs associatifs, notamment de l’éducation populaire et de la solidarité. Il s’agit ainsi de lever les freins que pourraient générer des situations aussi variées que le handicap, la maladie, la grande précarité, le placement sous-main de justice, en affirmant l’enjeu propre de la culture en matière d’émancipation et de construction de lien social et en promouvant le bénéfice de la culture pour le développement et le bien-être des enfants et des jeunes. L'éveil et l'éducation artistiques et culturels engendrent des expériences positives qui participent pleinement du vivre ensemble et permettent aux enfants, dès la naissance, de prendre conscience de leurs droits. Le ministère de la Culture veille au respect des différences et à la lutte contre les discriminations liées au genre, à l'état de santé, à l'origine ethnique ou sociale, à la langue, à la religion, aux opinions et à la nationalité de l'enfant. Il veille également à la diversification des représentations et à la lutte contre les stéréotypes.
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 - Action en direction des jeunes sous protection judiciaire Les enjeux de renforcement de l'accès à la culture des personnes placées sous main de justice, mineures et majeures, sont inscrits dans le Protocole interministériel national Culture /Justice renouvelé en mars 2022. Dans ce cadre, il est recommandé que les actions artistiques et culturelle mises en place dans les structures du ministère de la Justice s'intègrent au sein de véritables parcours exigeants, de qualité et mobilisant des artistes et des professionnels de la culture. Concernant les mineurs sous main de justice, la participation aux différentes composantes de la vie culturelle permet de limiter les effets désocialisant de l'incarcération ou du placement en structures de la PJJ et peut aussi être un vecteur de prévention de la récidive et de la réitération. Par ailleurs, une attention particulière est portée, dans ce protocole, à la question de la formation initiale et continue de l’ensemble des acteurs mobilisés sur le développement de la participation à la vie culturelle des publics placés sous-main de justice. Ce protocole national se décline, en région, sous la forme de conventions signées entre les DRAC et les services déconcentrés du ministère de la Justice (DISP – directions interrégionales des services pénitentiaires – et DIRPJJ – directions interrégionales de la protection judiciaire de la jeunesse). S’agissant des jeunes placés sous main de justice, une mobilisation de plus en plus forte sur des dispositifs à destination des mineurs suivis par la PJJ : 600 000€ pour le soutien d'interventions artistiques dans les structures et établissements de la protection judiciaire de la jeunesse (PJJ) et à des manifestations nationales Culture/PJJ.
 
@@ -1537,7 +1433,6 @@ L’accès et la participation à la vie culturelle des enfants et des jeunes le
 − En effet, il développe une stratégie partenariale en lien avec les ministères concernés (Santé et prévention ; Solidarité et familles) qui se traduit par une convention nationale interministérielle. Par ailleurs, le ministère de la Culture soutient des associations œuvrant sur le champ de la santé, des associations de personnes en situation de handicap pour mettre en pratique les objectifs de la politique Culture/Santé, médico-social et handicap. − Ainsi, chaque année, des subventions sont attribuées à ces acteurs associatifs (400k€ sur le P. 361) qui développent des projets d’envergure nationale à destination des publics (Ciné-ma différence, Accès Culture, Musique et handicap, MESH, Cemaforre, etc.).  Une attention particulière est portée aux dispositifs innovants qui peuvent se décliner et se dupliquer. En partenariat avec la Fédération interrégionale du livre et de la lecture (FILL) le ministère de la Culture a également développé des outils pour encourager le développement de projets autour du livre et de la lecture en établissements de santé et médico-sociaux. − Par ailleurs, dans le cadre du programme 361 du ministère de la Culture, un fonds d’accessibilité doté à hauteur d’1 million d’euros est consacré à des aides pour les structures culturelles qui en font la demande et visant à soutenir des outils d’accessibilité des œuvres et des programmations culturelles des établissements. Cette accessibilité universelle est également au bénéfice des enfants et des jeunes. − En région, des Actions interministérielles sur les champs de la Santé, du médico-social et du handicap sont soutenues par les DRAC dans le cadre de partenariats noués avec les ARS (Agences régionales de Santé). Une enveloppe de 560k€ sur le P. 361 a été programmée pour soutenir ces projets. − Enfin, le ministère est attentif à la mise en accessibilité du pass Culture et à la valorisation des offres accessibles.
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 - Action en direction des jeunes en situation de grande pauvreté et précarité Grâce au soutien du ministère de la Culture, les têtes de réseaux des principales associations nationales de solidarité et d’éducation populaire développent des programmes visant à renforcer la participation à la vie culturelle de tous et notamment des personnes les plus démunies et notamment des personnes mal logées et sans-abri. Ces partenariats font l’objet de conventions pluriannuelles d’objectifs (CPO) résignées en 2022 pour la période 22-25 et dotées à hauteur de 1,7 M€. Ces CPO ont permis de renforcer la prise en considération, dans les politiques culturelles, de toutes les situations sociales spécifiques ou d’urgence (réinsertion, exclusion, grande pauvreté, immigration, racisme, Gens du Voyage). Grâce au soutien du ministère de la culture, ces associations ont mis en œuvre des actions nationales innovantes et structurantes autour des arts et de la culture, notamment en direction de la jeunesse. Les principaux axes de soutien de ces CPO sont :
 
@@ -1555,7 +1450,6 @@ L’accès et la participation à la vie culturelle des enfants et des jeunes le
 Le programme 131 a pour objet de soutenir la diversité et le renouvellement de la création, ainsi que sa diffusion auprès des publics les plus larges. Ce soutien apporté à la richesse de la création et à son accès au public constitue un véritable enjeu démocratique. Il est un élément important de cohésion sociale et vise l’épanouissement de chaque individu. L’action du ministère de la Culture en matière de soutien à la création repose sur une offre publique, dans le cadre d’une intervention directe, déléguée, autonome ou partenariale. Le périmètre du programme 131 couvre les interventions du ministère dans les champs du spectacle vivant et des arts plastiques. I. Contribution à la politique de l’enfance
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 C’est sous l’angle de l’accueil du public scolaire qui constitue une part importante de l’effort des établissements de spectacle vivant et des arts visuels pour renouveler le public et sensibiliser les jeunes spectateurs et visiteurs qu’est quantifiée la contribution du programme 131 à la politique de l’enfance. Le périmètre ainsi retenu comprend les crédits d’intervention versés :
 
@@ -1576,7 +1470,6 @@ Les données globales de fréquentation concernant ce type de public, pour l’a
 − rendre accessible et faire mieux comprendre à tous les publics le patrimoine sous toutes ses formes ; − sauvegarder, protéger, étudier, mettre en valeur et enrichir ce patrimoine ; − améliorer le cadre de vie, non seulement en favorisant la protection et la mise en valeur des espaces de grande qualité patrimoniale (secteurs sauvegardés, abords de monuments historiques, etc.) mais, plus généralement, en encourageant la qualité architecturale sur l'ensemble du territoire ; − développer des synergies avec les différents acteurs des politiques culturelles et tout particulièrement sur les partenariats entre l’État et les collectivités territoriales. Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiques destinées à constituer, préserver, enrichir et mettre en valeur le patrimoine muséal, monumental, archéologique, archivistique et immatériel ainsi que l’architecture et à assurer la diffusion de ces patrimoines auprès du public le plus large.
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 ##### I. Contribution à la politique de l’enfance
 
@@ -1603,7 +1496,6 @@ petits MO » développé par le musée d’Orsay)…
 équipes pédagogiques des établissements scolaires ;
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 ##### − les actions de sensibilisation et de médiation des établissements de la culture, comme
 
@@ -1648,7 +1540,6 @@ Le programme 224 « Soutien aux politiques culturelles du ministère de la cultu
 Réservation de places en crèches pour les agents du ministère : mesure de 0,3 M€ en PLF 2024 Cette mesure s’inscrit dans le cadre du protocole égalité femmes-hommes, par lequel le ministère s’est engagé à mettre en place plusieurs dispositifs d'organisation du travail visant à une meilleure articulation entre vie professionnelle et vie personnelle. Il s’est notamment engagé à accompagner la parentalité des agentes et des agents. Ce dispositif représenterait une mesure sociale forte et pourrait être un des éléments de réponse aux enjeux d’attractivité du ministère. Dépenses relatives à la politique de l'enfance :
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 <!-- tableau id=p094-t069 pages=94 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -1674,7 +1565,6 @@ L’esprit qui anime l’enseignement agricole dans la formation de ces jeunes r
 - À travers un travail d’animation, contribuer à insuffler auprès des acteurs des territoires les actions de développement et les innovations nécessaires pour relever le défi des transitions, notamment les transitions agro-écologique et climatique, et le défi du renouvellement des générations en agriculture.
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 La majorité de la contribution financière de l’enseignement agricole technique dans le champ du Jaune Enfance relève de l’enseignement secondaire dispensé dans ses établissements publics et privés, dont les crédits sont estimés à 1,3 milliard d’euros en 2023 et 1,4 milliard d’euros en 2024. Dans ce cadre, les élèves de l’enseignement agricole bénéficient de taux de réussite aux examens favorables (84% de réussite en moyenne à la session de juin 2023) et de très bon taux d’insertion professionnelle, avec par exemple un taux d’insertion des élèves issus du bac professionnel à 7 mois de 60% et de 87% à 3 ans.
 
@@ -1691,7 +1581,6 @@ Enfin, la DGER mettra en service au dernier trimestre 2023 une plateforme numér
 Dépenses relatives à la politique de l'enfance : Note : la répartition du T2 (actions 1 et 2) pour 2024 non connu à ce stade.
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 <!-- tableau id=p096-t069 pages=96 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -1717,16 +1606,13 @@ Le ministère chargé de l’agriculture porte également une attention particul
 La DGER veille également à l’accompagnement des jeunes LGBT+. Des sessions de formation et des appuis aux établissements sont mis en place. Au cours de l’année scolaire 2022-2023, la DGER a proposé aux établissements de l’enseignement agricole un appel à projet intitulé « Tous égaux, on parie ?! » sur la lutte contre les stéréotypes et les discriminations envers les personnes LGBT+. Il s’agissait de donner la parole aux jeunes en leur permettant de mettre en place des projets éducatifs et de créer, à partir d’œuvres littéraires abordant les thématiques liées à l’identité de genre et à l’orientation sexuelle, un projet photo ou un podcast visant à favoriser l’égalité et à lever les stéréotypes envers les personnes LGBT+. Les apprenants retenus dans le cadre de cet appel à projet ont pu présenter leurs actions lors d’un regroupement le 16 mai 2023 devant les autres jeunes impliqués et des personnalités telles que la déléguée interministérielle à la lutte contre le racisme, l’antisémitisme et la haine anti-LGBT (DILCRAH) et Sandra Forgues, championne olympique de canoë kayak.
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 Les élèves de l’enseignement technique agricole dont les ressources familiales sont durablement ou temporairement insuffisantes bénéficient des bourses sur critères sociaux, en complément de primes attribuées selon les niveaux de scolarité et des bourses au mérite. Les crédits dédiés aux bourses sur critères sociaux sont estimés à 47,7 M€ en 2023 et 44,8 M€ pour 2024. À la rentrée scolaire 2023, le ministère chargé de l’agriculture mettra également en œuvre le dispositif décidé par le Gouvernement visant à servir une allocation aux élèves de la voie professionnelle durant leurs périodes de formation en entreprise.
 
 En complément, les élèves peuvent bénéficier du fonds social lycéen qui a vocation à faciliter la poursuite des études dans l’enseignement agricole pour les élèves, boursiers ou non boursiers, qui connaissent des difficultés financières ponctuelles et exceptionnelles. Il s’inscrit dans l’objectif de promotion sociale de l’enseignement agricole et vient compléter le dispositif des bourses sur critères sociaux. Il contribue ainsi à défendre les valeurs d’égalité et de fraternité de la République en favorisant la mixité sociale et l’égalité des chances. L’enseignement technique agricole a dédié 1,7 M€ au fonds social lycéen en LFI 2023 et PLF 2024 (AE et CP).
 
-##### Dépenses relatives aux mineurs vulnérables :
-
 <!-- tableau id=p097-t330 pages=97 -->
-Dépenses relatives aux mineurs vulnérables :
+- **Titre** : Dépenses relatives aux mineurs vulnérables :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,7 +1631,6 @@ Le programme 169 « Reconnaissance et réparation en faveur du monde combattant,
 Le ministère des Armées met en place de nombreux dispositifs en faveur du renforcement du lien armées-jeunesse, contribuant aux politiques de l’enfance, financés notamment par l’action 8 du programme 169. Concernant plus spécialement les mineurs, l’action du ministère s’incarne principalement à travers le plan « Ambition armées jeunesse » (PAAJ), la journée défense et citoyenneté (JDC) et plus globalement, par le concours de sa direction du service national et de la jeunesse (DSNJ) à la promotion de la citoyenneté, vecteur d’intégration républicaine.
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 - Le plan « Ambition armées jeunesse » Annoncé en 2021, le PAAJ incarne la politique proactive du ministère en faveur de l’intégration, de la cohésion et de l’apprentissage, notamment auprès des jeunes des quartiers urbains défavorisés, en réarticulant et renforçant les dispositifs mis en œuvre par le Ministère au profit des jeunes à partir de 13 ans, en un seul et même parcours, dans le cadre du plan gouvernemental « 1 jeune – 1 solution » et de la montée en puissance du Service national universel (SNU), sous la coordination et l’animation de la DSNJ. Ce plan vise ainsi à :
 
@@ -1754,19 +1639,15 @@ Le ministère des Armées met en place de nombreux dispositifs en faveur du renf
 - La journée défense et citoyenneté Organisée par la DSNJ, obligatoire et universelle pour tous les jeunes Français et Françaises âgés de 16 à 25 ans, la JDC réunit chaque année, dans le cadre du parcours de citoyenneté, l’ensemble d’une classe d’âge (près de 800 000 jeunes) afin de les sensibiliser aux enjeux de défense et de sécurité. Grâce aux partenariats interministériels, la JDC se présente comme un dispositif ouvert sur l’extérieur, prenant en compte l’évolution des besoins sociétaux : évaluation des acquis fondamentaux de la langue française, lutte contre le décrochage scolaire et l’illettrisme, insertion professionnelle, information sur l’obligation de formation et, depuis 2016, la sécurité routière avec la mise en place d’un module spécifique. Ce dispositif contribue ainsi à la lutte contre le décrochage scolaire, les centres du service national et de la jeunesse orientant les jeunes en difficulté repérés lors de la JDC vers les plates-formes de décrochage et les différents dispositifs d’insertion grâce aux tests d’évaluation des apprentissages fondamentaux de la langue française menés à l’occasion de la JDC, au profit de de la direction de l’évaluation, de la prospective et de la performance (DEPP) du ministère de l’Éducation nationale et de la Jeunesse. En 2022, 11% de l’ensemble des jeunes étaient en difficulté de lecture (contre 9,5 % en 2020 mais 12,1 % en 2019).
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 La JDC concourt également à la promotion des différentes formes d’engagement, notamment du service civique. Concernant ce dispositif, 10,5% de l’ensemble des jeunes ont manifesté un intérêt pour celui-ci en 2022. La JDC permet aussi d’identifier les jeunes ayant manifesté un intérêt pour les métiers de la défense et de les accompagner en communiquant leurs références aux services concernés. De même, la DSNJ transmet notamment aux directions des ressources humaines des armées les références des jeunes souhaitant disposer d’une information complémentaire sur la réserve opérationnelle, dans le cadre de la création de la garde nationale. En 2022, 8,5% de l’ensemble des jeunes ont ainsi manifesté un intérêt pour la réserve.
 
 - Promotion de la citoyenneté : vecteur d’intégration républicaine Par ses actions, à travers notamment sa sous-direction des politiques en faveur de la jeunesse (SDPJ), chargée du Plan égalité des chances et de la promotion d’actions citoyennes, la DSNJ contribue à la promotion de la citoyenneté, facteur de prévention de la délinquance, tout au long de la JDC à travers des modules consacrés à l’accès aux droits, à la sensibilisation routière et à la réussite scolaire. Ainsi, depuis janvier 2016, la JDC comporte un module « information jeunesse citoyenne 1 » présentant des dispositifs d’insertion (établissements pour l’insertion dans l’emploi – EPIDE, etc.) et d’information notamment sur l’obligation de formation, sur les mesures en faveur de l’emploi des jeunes, sur l’accès au droit, à la santé, au logement. Le module de sensibilisation à la sécurité routière est quant à lui articulé autour de deux thématiques : la perception des risques routiers et les différents modes d’apprentissage de la conduite, avec une information sur les aides publiques au financement du permis de conduire de catégorie B (dont aide au financement, sous conditions, en tant que réservistes de la Garde nationale, formation délivrée aux volontaires du SMV). Ces dispositifs contribuent ainsi non seulement à la sécurité routière mais aussi à favoriser l’employabilité des jeunes, notamment ceux issus des quartiers concernés en leur donnant les moyens d’être plus mobiles. Par ailleurs, résidant ou non en quartier prioritaire de la politique de la ville (QPV), près de 28 000 « décrocheurs » (sans diplôme scolaire ou professionnel, sans formation et sans emploi) reçus en entretien en 2022 au cours de la JDC ont été orientés vers les EPIDE. Si la prévention de la délinquance contribue à la promotion de la citoyenneté, cette dernière passe également par la transmission des valeurs de la République à la jeunesse, notamment par le développement du service civique, dispositif présenté aux jeunes lors de la JDC. Dans ce cadre, un accord-cadre passé entre les directions de la protection judiciaire et de la jeunesse (DPJJ) et de l’administration pénitentiaire (DAP) du ministère de la Justice et la DSNJ, portant sur l’organisation de la JDC pour les publics relevant de la justice et les mineurs sous protection judiciaire, a été signé le 7 juin 2011 et toujours renouvelé depuis cette date (dernier renouvellement le 22 juin 2021). Ce partenariat a pour objectif de sensibiliser les jeunes concernés au respect des obligations du service national et de favoriser l’organisation des JDC au profit des mineurs et des jeunes majeurs au sein des établissements pénitentiaires. Depuis février 2023, trois conventions signées entre le ministère des Armées et celui de la Justice, complètent ce dispositif en favorisant l’accès au SMV de jeunes suivis par la protection judiciaire de la jeunesse qu’ils résident ou non en QPV.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
-
-##### Dépenses relatives à la politique de l'enfance :
 
 <!-- tableau id=p100-t096 pages=100 -->
-Dépenses relatives à la politique de l'enfance :
+- **Titre** : Dépenses relatives à la politique de l'enfance :
 
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1784,7 +1665,6 @@ Troisième étape du « parcours de citoyenneté », la JDC s’impose à tous l
 Le programme 178 « Préparation et emploi des forces » vise à satisfaire aux exigences d’emploi et de préparation des forces définies par les contrats opérationnels, eux-mêmes déclinés des ambitions de la revue stratégique de Défense et de sécurité nationale et de la loi de programmation militaire. Il constitue en ce sens l’aboutissement et le cœur de la mission « Défense ». Organisé de façon à pouvoir assurer simultanément la conduite des opérations et la préparation des forces dans un cadre organique cohérent, le programme 178 est placé sous la responsabilité du chef d’état-major des armées (CEMA) au titre de ses attributions en matière de commandement des opérations militaires, de préparation et de mise en condition d’emploi des armées, de leur soutien, de la définition de leur format d’ensemble et de leur cohérence capacitaire.
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 ##### I. Contribution à la politique de l’enfance
 
@@ -1804,7 +1684,6 @@ La contribution du P178 aux politiques de l’enfance se traduit par les moyens 
 Au sein de la mission « Défense », le programme 212 « Soutien de la politique de la défense », placé sous la responsabilité du secrétaire général pour l’administration (SGA), rassemble les fonctions transverses de direction et de soutien mutualisé au profit de l’ensemble des organismes du ministère des armées.
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 ##### I. Contribution à la politique de l’enfance
 
@@ -1813,7 +1692,6 @@ Concernant la contribution du ministère des Armées aux politiques de l’enfan
 − des élèves officiers ou élèves ingénieurs des huit Grandes écoles de la Défense exercent, à travers le dispositif des « Cordées de la réussite », du tutorat au profit de lycéens méritants, destinés à accroître leur confiance en soi et leur donner l’ambition de poursuivre des études supérieures ; − le dispositif « Cadets de la défense » accueille des élèves de 3e au sein d’unités militaires, en partenariat avec des collèges environnants, hors temps scolaire, afin de faire découvrir les métiers des armées, d’initier à l’éthique militaire et aux activités citoyennes –  la pratique d’activités éducatives, ludiques, sportives, collectives est faite en uniforme mais sans caractère militaire ; − les classes de défense et de sécurité globales (CDSG) en partenariat étroit au niveau local, entre un établissement scolaire en réseau éducation prioritaire REP le plus souvent, et une unité militaire opérationnelle marraine ; les élèves suivent les évènements et la vie de l’unité par le biais de correspondances électroniques. Support concret utilisé pour l’acquisition de connaissances, interdisciplinaires en raison du concept « défense et sécurité globales », les apprentissages améliorent la motivation et le comportement des jeunes, sensibilisés à la résilience et à la défense (territoire, populations, environnement, économie, patrimoine) ; − les préparations militaires d’initiation ou de perfectionnement (PMI/PMP) offrent aux jeunes de 16 à 30 ans, une première expérience militaire et une formation ; mixité sociale, parité, effort collectif et dépassement de soi sont valorisés, favorisant l’insertion professionnelle et sociale ; − l’offre de stages, très large et désormais en ligne (www.stages.defense.gouv.fr), au sein du ministère, permet d’accueillir des jeunes, de la classe de 3e pour la découverte de l’institution, aux stages pour les BAC+7, sous convention dans le cadre des études, d’une durée d’une semaine à six mois, ou encore sous forme de contrats armées-jeunesse (CAJ) pour une première expérience professionnelle ; − le réseau des réservistes locaux à la jeunesse et la citoyenneté (RLJC), bénévoles du service public ayant le statut de réserviste citoyen, acteurs de terrain au quotidien et animateurs issus des quartiers sensibles ou actifs en leur sein qui conduisent des actions mémorielles et communiquent sur les différentes possibilités offertes par le ministère des armées, relais et acteurs du lien armées-jeunesse ; − par l’ouverture sociale des six lycées de la Défense, le ministère des Armées offre à des lycéens boursiers méritants (360 places réservées – groupe III) des conditions favorables pour poursuivre leur parcours scolaire ; en outre, six classes préparatoires à l’enseignement supérieur (CPES, 120 places), passerelle entre la terminale et les classes préparatoires, accueillent des étudiants éligibles aux bourses de l’enseignement supérieur, leur permettant d’acquérir les prérequis nécessaires pour réussir l’accès aux Grandes écoles de la Défense ;
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 − mise en place depuis 2019 des « Escadrille Air-Jeunesse » (EAJ) qui rassemblent des jeunes de 12 à 25 ans autour d’une passion et d’une motivation commune (l’aéronautique), incarnée par le port de tenues identitaires, leur permettant, les mercredis, samedis et pendant les vacances scolaires, de participer à des activités culturelles et sportives et de préparer le brevet d’initiation aéronautique (BIA). La contribution du programme 212 se traduit principalement par les moyens humains (équivalent à environ 32 M€ de titre 2) engagés par les armées, directions et services au titre de la mise en place de l’animation et de l’encadrement des dispositifs relatifs au PAAJ, et à l’organisation de la JDC, pilotés par la DSNJ relevant du secrétariat général pour l’administration (le dispositif JDC est développé au programme 169). Par arrêté du 5 mai 2017, afin de renforcer la visibilité et la coordination des actions du Ministère au profit des jeunes, les attributions de la direction du service national (DSN) ont ainsi été élargies au pilotage d’ensemble des actions jeunesse (JDC, mise en œuvre du plan « égalité des chances » et animation du réseau armée jeunesse), devenant la DSNJ. Le soutien apporté aux élèves des lycées de la Défense est assuré par l’Institut de gestion sociale des armées (IGESA), hors remboursement des bourses à l'Éducation nationale. Sont ainsi pris en charge :
 
@@ -1828,7 +1706,6 @@ Le programme contribue également aux politiques de l’enfance, via l’IGeSA, 
 Le programme contribue également aux politiques de l’enfance à travers les lycées de la défense et l’apprentissage. Les lycées de la défense sont des établissements d'enseignement relevant du ministre de la défense, qui en fixe la liste et précise, par arrêté, l'armée et les autorités de tutelle dont ils dépendent (article R425-1 du code de l’éducation). Les lycées de la défense sont commandés par des officiers supérieurs en activité, chefs d'établissement, qui exercent leur autorité sur l'ensemble de l'établissement.
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 Le commandant du lycée est assisté par au moins un membre du corps des personnels de direction d'établissement d'enseignement ou de formation, de première classe ou de seconde classe, pour les questions relatives à l'enseignement (article R425-3 du code de l’éducation). La population scolaire est composées d’élèves enfants de militaires, d’élèves enfants d’agents civils du ministère ou d’autres ministères, ainsi que d’élèves boursiers sans lien avec le ministère des Armées. Les enfants admis au titre de l'aide à la famille doivent acquitter les frais de trousseau et de pension dont le montant est fixé chaque année par arrêté du ministre de la défense (article R425-17 du code de l’éducation) ; les familles dont la situation le justifie peuvent bénéficier de remises totales ou partielles du montant des frais de trousseau et de pension (article R425-18 du code de l’éducation). Le soutien commun des lycées de la défense est assuré par les bases de défense dont ils relèvent à partir de crédits positionnés sur le programme 178. Objectif principal : les six lycées de la défense (Prytanée national militaire de La Flèche, Lycée militaire Charles-de-Gaulle de Saint-Cyr l’École, Lycée militaire d'Aix-en-Provence, Lycée militaire d'Autun, Lycée naval de Brest, École des pupilles de l'air de Grenoble) accueillent au total près de 4 500 élèves de la 6e (LM d’Autun et EPA) aux classes préparatoires aux grandes écoles et aux brevets de technicien supérieur. Jusqu’au Lycée, l’offre répond d’abord à une aide aux familles ; ensuite, à une aide au recrutement pour le ministère des Armées. Objectif secondaire de mobilité sociale : les lycées de la défense contribuent aux objectifs d’égalité des chances et d’ouverture sociale du plan ambition armées–jeunesse avec 300 places réservées à des lycéens boursiers méritants et avec 6 classes préparatoires à l’enseignement supérieur (CPES). Dispositif en faveur de l’égalité des chances, les CPES s’adressent aux jeunes bacheliers, en priorité boursiers, désireux de passer les concours des grandes écoles civiles ou militaires. Au ministère des Armées, proposé par cinq lycées de la défense, ce dispositif offre à ces bacheliers une expérience formatrice et des conditions idéales pour réussir des études (classes à effectif réduit et un accompagnement personnalisé, gratuité de l’enseignement et de l’hébergement en internat, perception d’une solde au titre de l’aide au recrutement) en échange d’un engagement à préparer et à passer au moins un concours des grandes écoles de la défense. Six CPES, à dominante scientifique (Brest, La Flèche, Grenoble, Aix-en-Provence), économique (Autun) et/ou littéraire (Aix-en-Provence) sont proposées. La sélection des candidatures, accessible via le site Parcoursup, est réalisée sur dossier, une priorité étant accordée aux boursiers.
 
@@ -1837,7 +1714,6 @@ Le commandant du lycée est assisté par au moins un membre du corps des personn
 Pour les jeunes de 16 à 29 ans révolus, le contrat d'apprentissage permet de suivre une formation, obtenir un diplôme, et acquérir des compétences professionnelles par l'exercice d'un métier, ceci tout en percevant une rémunération. Pour le ministère des Armées, ce dispositif a pour objectif principal de contribuer à sa mission sociale en accompagnant les jeunes vers l’accès à une première expérience professionnelle, puis un premier emploi. Cet objectif se double désormais d’une volonté d’en faire également un atout de rayonnement au service de l’attractivité du Ministère afin de recruter et fidéliser des jeunes.
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 Le ministère des Armées recrute des apprentis dans plus de 32 familles professionnelles et à tous les niveaux de diplôme. Aussi, tous les jeunes préparant un diplôme par la voie de l’apprentissage sont éligibles, d’autant que le maillage territorial ministériel conduit à proposer des postes sur tout le territoire national. Toutefois, il convient de noter qu’aux fins de faire de la politique d’apprentissage une politique de recrutement pérenne, le ministère des Armées privilégie le recrutement d’apprentis dans des métiers en tension à fort enjeu de recrutement. Le taux de recrutement est estimé à 20% des apprentis en fin d’apprentissage à l’issue de leur contrat. Ce chiffre n’inclut pas ceux qui peuvent être recrutés à l’issue d’un premier emploi ou encore ceux qui peuvent être recrutés sous statut militaire. Dépenses relatives à la politique de l'enfance :
 
@@ -1851,7 +1727,6 @@ Le ministère des Armées recrute des apprentis dans plus de 32 familles profess
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 ## 3. Financements de la sécurité sociale 3.1 Assurance maladie (CNAM, MSA et régimes spéciaux) I. Contribution à la politique de l’enfance
 
@@ -1862,7 +1737,6 @@ L'Assurance Maladie a pour mission de préserver la santé de chacun, qu'il s'ag
 − les hospitalisations séjour MCO secteur public et privé , − les hospitalisations liste en sus MCO secteur public et privé, − les actes et consultations externes MCO secteur public,
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 − les hospitalisations en psychiatrie secteur public et privé, − les hospitalisations en SSR secteur public et privé, − les hospitalisations en HAD secteur public et privé, Parmi les prestations en espèces les remboursements concernent :
 
@@ -1871,12 +1745,9 @@ L'Assurance Maladie a pour mission de préserver la santé de chacun, qu'il s'ag
 Des expérimentations relatives au dépistage en milieu scolaire des troubles visuels, du langage et de la communication ont été lancées en 2021. Ces actions sont menées par des orthophonistes et orthoptistes spécifiquement formés et ayant contractualisé avec l’Assurance maladie. Pour l’année scolaire 2022-2023 ces actions sont menées dans quatre départements : Haute Garonne, Hauts-de-Seine, Seine-Saint-Denis, Vendée. Pour le dépistage des troubles visuels, 1 866 enfants sont ciblés par ces actions et pour le dépistage des troubles du langage et de la communication 1 726 enfants sont ciblés. Par ailleurs, une expérimentation relative au dépistage des troubles du rachis en milieu scolaire a été lancée en 2021 auprès des enfants scolarisés en classe de CM1. Cette action est menée par des masseurs-kinésithérapeutes spécifiquement formés et ayant contractualisé avec l’Assurance maladie. Ce programme représente un budget de 100 000 euros en 2022.
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
-
-##### Remboursements relatifs à la politique de l'enfance :
 
 <!-- tableau id=p108-t227 pages=108 -->
-Remboursements relatifs à la politique de l'enfance :
+- **Titre** : Remboursements relatifs à la politique de l'enfance :
 
 | Actions | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -1887,7 +1758,7 @@ Remboursements relatifs à la politique de l'enfance :
 <!-- /tableau -->
 
 <!-- tableau id=p108-t362 pages=108 -->
-Sources : Données de la cartographie – Snds – France entière – Tous régimes.
+- **Titre** : Sources : Données de la cartographie – Snds – France entière – Tous régimes.
 
 | Age du bénéficiaire | Effectif | Total soins de ville remboursés | Total hospitalisations (tous secteurs) remboursées | Total prestations en espèces remboursées | Total des dépenses remboursées |
 | --- | --- | --- | --- | --- | --- |
@@ -1910,12 +1781,11 @@ Sources : Données de la cartographie – Snds – France entière – Tous rég
 | 16 | 809 776 | 436 732 776 | 331 676 622 | 2 355 263 | 770 764 661 |
 | 17 | 804 299 | 403 327 066 | 351 546 941 | 5 727 927 | 760 601 935 |
 | Total des 0-17 | 14 121 318 | 6 486 316 281 | 5 340 180 672 | 8 387 854 | 11 834 884 806 |
+
+- **Source** : Données de la cartographie – Snds – France entière – Tous régimes, 2021. 3.2 Caisse nationale des allocations familiales (CNAF)
 <!-- /tableau -->
 
-Sources : Données de la cartographie – Snds – France entière – Tous régimes, 2021. 3.2 Caisse nationale des allocations familiales (CNAF)
-
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 La branche Famille est l’une des six composantes du régime général de la Sécurité Sociale, avec la Maladie, les Risques professionnels, la Vieillesse, le Recouvrement et récemment l’Autonomie. Elle constitue un des principaux acteurs de la politique familiale française qui mobilise entre 2,7% et 4,7% du PIB selon la définition retenue, un des taux les plus importants au monde. 33,1 millions de personnes bénéficient des prestations versées par les CAF, soit près d’un habitant sur deux en France. En 2023, une Convention d’objectifs et de gestion (COG) volontariste en termes de moyens accordés à la politique publique a été signée pour la période 2023-2027. Le Fonds national d’action sociale bénéficiera à cet égard de près de 7 Md€ de crédits supplémentaires sur la période. La branche Famille couvre trois grands domaines prioritaires :
 
@@ -1930,7 +1800,6 @@ Les prestations familiales sont versées aux familles résidant légalement en F
 − pour l’ensemble des parents qui ont au moins un enfant (dans les Dom) ou deux enfants (en Métropole), sont versées des allocations familiales (leur montant est modulé en fonction des revenus) ;
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 − pour les parents d’enfants de moins de 3 ans : une prestation d’accueil du jeune enfant (PAJE) vise à les aider s’ils interrompent leur activité professionnelle ou travaillent à temps partiel, réduisent leur activité professionnelle ou pour financer un mode d’accueil pour leur enfant ; − pour les parents qui ont de faibles revenus et au moins trois enfants est versée une aide particulière (le complément familial) ; − des aides spécifiques sont versées aux parents d’enfants porteurs de handicap ou gravement malades ; − d’autres prestations ont des objectifs plus ciblés : l’allocation de rentrée scolaire (versée une fois par an pour aider les parents avec les plus faibles revenus à faire face aux dépenses de scolarité) ou l’allocation de soutien familial versée notamment aux parents isolés qui ne perçoivent pas de pension alimentaire de la part de l’autre parent. L’Allocation d'éducation de l'enfant handicapé (AEEH)
 
@@ -1947,7 +1816,6 @@ D’autre part, les CAF versent aux parents en situation d’isolement et sans c
 Enfin, la branche Famille a lancé en 2021 son premier parcours usager pour les parents séparés qui concerne plus de 400 000 familles par an. Ce parcours vise à faciliter la vie des personnes séparées par le versement d’aides financières adaptées, un accompagnement individuel par des travailleurs sociaux et l’orientation des parents vers les partenaires locaux (médiation familiale et espaces de rencontres enfants-parents notamment) pour faciliter le maintien des liens avec leurs enfants. Une attention toute particulière est portée aux victimes de violences intrafamiliales.
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 ##### La politique d’accueil des jeunes enfants
 
@@ -1962,7 +1830,6 @@ Avec sa politique d’action sociale, à laquelle elle consacre près de 6 milli
 − des activités de loisirs pendant les temps libres et les vacances des enfants et des jeunes : 500 000 places supplémentaires d’accueils de loisirs ont été financées par la branche Famille entre 2018 et 2022 ; − des actions d’accompagnement des parents (lieux d’accueil enfants-parents, médiation familiale, accompagnement à la scolarité, rencontres avec d’autres parents, etc.) ; − des actions et équipements contribuant à la vie sociale locale (centres sociaux, animation en milieu rural, etc.) ;
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 − L’accompagnement social de familles en difficulté (soutien des associations d’aide au foyer, travailleurs sociaux des CAF, etc.) ; − des aides aux familles en matière de logement (prévention des expulsions, aides en cas d’impayés de loyers, aide à la qualité du logement, etc.).
 
@@ -1988,7 +1855,6 @@ En charge de la gestion de la branche de sécurité sociale dédiée au soutien 
 − veiller à l'équilibre financier de la 5e branche dont elle établit les comptes. Elle est notamment chargée de la gestion du risque ; − piloter et assurer l’animation et la coordination des acteurs participant à leur mise en œuvre des politiques de soutien à l’autonomie des personnes âgées et des personnes handicapées ; − participer au financement des aides en faveur des personnes âgées dépendantes et des personnes handicapées ; − contribuer à l'information des personnes âgées, des personnes handicapées et de leurs proches aidants ;
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 − contribuer à la recherche et à l'innovation dans le champ du soutien à l'autonomie des personnes âgées et des personnes handicapées ; − contribuer à la réflexion prospective sur les politiques de l'autonomie ; − contribuer à l'attractivité des métiers participant à l'accompagnement et au soutien à l'autonomie des personnes âgées et des personnes handicapées. À ce titre, la CNSA est donc à la fois une « caisse » chargée de répartir les moyens financiers de la sécurité sociale, et une « agence » d’appui technique pour les territoires et les deux régulateurs territoriaux de l’offre de la branche autonomie : le Conseil départemental, chef de file des politiques de l’autonomie, et l’Agence régionale de santé. C’est dans ce cadre qu’elle gère notamment l’objectif global de dépenses, objectif national de dépenses, fixé par le législateur dans le cadre de l’adoption de la loi de financement de la sécurité sociale, à destination des structures à destination des personnes fragilisées par l’âge ou par le handicap, en tout ou partie médicalisés. Dans le champ de l’enfance handicapée, ce sont ainsi environ 7,4 Md€ alloués par la branche autonomie aux ESSMS à destination des enfants handicapés (Source : SIDOBA tarification, 2022).
 
@@ -1999,7 +1865,6 @@ Concernant spécifiquement l’enfance handicapée au cours des dernières anné
 − le repérage et l’accompagnement précoce, avec le développement des Plateformes de Coordination et d’Orientation 0-6 ans puis 7-12 ans, en particulier dans le champ de l’autisme et des troubles du neuro-développement, ainsi que le renforcement des CAMSP et des CMPP ; − le soutien à la scolarisation, avec le développement des équipes mobiles d’appui à la scolarisation placées en soutien au milieu ordinaire, les unités d’enseignement maternel et élémentaire et dispositifs d’autorégulation, et le renforcement des unités d’enseignement et de SESSAD pour des publics présentant un besoin d’accompagnement plus important (polyhandicap, par exemple) ; − la prévention des départs en Belgique et l’accompagnement au retour des enfants auparavant accompagnés par des ESSMS belges, en particulier dans les trois régions qui sont les plus concernées : l’Île-de-France, le Hauts-de-France et le Grand-Est ; − enfin, le développement d’une contractualisation tripartite entre l’État, le département et l’ARS pour favoriser l’émergence de dispositifs croisés entre l’aide sociale à l’enfance et le champ du handicap, une part significative des enfants de l’ASE présentant par ailleurs un handicap. Une part importante des crédits alloués l’a été dans le cadre de stratégies plus larges comprenant un volet dédié à l’enfance handicapée (par exemple : Stratégie Nationale pour l’Autisme au sein des troubles du neuro-développement), tandis que d’autres enveloppes (non reprises dans le tableau joint) ont pu conduire à déployer ou à renforcer des solutions dédiées au soutien à la scolarisation sans être centrées sur cet objet particulier (ex : stratégie de déconfinement). Dans le cadre de la Stratégie nationale de prévention et de protection de l’enfance 2020-2022, l’objectif global de dépenses a porté le financement d’actions pour renforcer l’accès à la prévention en santé de tous les enfants, améliorer la situation des enfants protégés (340 000 mineurs environ), et produire une meilleure convergence des réponses à leurs besoins dans les territoires. La majorité des actions prévues reposait sur la mise en place de contrats locaux tripartites préfet, ARS et départements qui concernent trente départements dès 2020 et déployées progressivement pour couvrir l’ensemble du territoire sur trois années, pour un montant total alloué à fin 2022 de 49 M€. Les crédits de l’objectif global de dépenses (15 M€ en 2020, puis 15 M€ en 2021 et 19 M€ en 2022) ont été mobilisés pour développer, dans le cadre de ces contrats, des dispositifs d’intervention souples, portés en fonctionnement par des ESMS, et adaptés aux besoins des enfants et des jeunes qui relèvent simultanément d’un accompagnement au titre du handicap et de l’aide sociale à l’enfance (ASE), dans le respect des compétences de chaque acteur. Ces crédits pouvaient également être mobilisés pour financer ou cofinancer, dans le cadre du quatrième engagement de la Stratégie, et dans la mesure où ils relevaient du champ de compétences des ARS, des dispositifs « passerelles » ou d’accompagnement global des jeunes majeurs en situation de handicap qui sortent de l’ASE. Dépenses relatives aux mineurs vulnérables (en million d’euros) :
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
 
 <!-- tableau id=p114-t360 pages=114 -->
 | Actions | Exécution 2022 › AE | Exécution 2022 › CP | PLFSS 2023 › AE | PLFSS 2023 › CP | PLFSS 2024 › AE | PLFSS 2024 › CP |
@@ -2010,14 +1875,13 @@ Concernant spécifiquement l’enfance handicapée au cours des dernières anné
 | Unités d'enseignement maternel et élémentaire (2020 à 2023) | 52,20 | 59,30 | 72,70 | 59,70 | 0,00 | 60,98 |
 | Plateformes de coordination et d'orientation, CAMSP et CMPP | 34,90 | 18,02 | 73,30 | 25,42 | 0,00 | 26,62 |
 | Total | 200,70 | 165,72 | 236,00 | 180,62 | 0,00 | 209,60 |
-<!-- /tableau -->
 
-Note : les données présentées sont cumulées (i.e. 2023 vient se cumuler avec 2022). 4. Financements des collectivités territoriales
+- **Note** : les données présentées sont cumulées (i.e. 2023 vient se cumuler avec 2022). 4. Financements des collectivités territoriales
+<!-- /tableau -->
 
 ##### I. Contribution à la politique en faveur des mineurs vulnérables
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
 
 La politique d’aide sociale à l’enfance est principalement confiée aux conseils départementaux dont les services de l’ASE sont chargées de trois grandes catégories de missions. Tout d’abord, les services de l’ASE ont un rôle de sensibilisation et d’information des personnes pouvant être en contact avec des mineurs en danger ou en risque de l’être. Les services de l’ASE développent des actions à portée préventive auprès des mineurs et de leurs familles. Enfin, l’ASE doit pourvoir aux besoins matériels, éducatifs et psychologiques des mineurs qui leur sont confiés. Différentes prestations d’aide sociale à l’enfance sont donc orientées à ces fins.
 
@@ -2034,7 +1898,6 @@ Les dépenses d’ASE, tout comme le nombre de bénéficiaires, n’ont cessé d
 [^9]: 9 Par convention, les départements désignent ici les conseils départementaux et les collectivités à statut particulier, hors Mayotte (la collectivité de Corse, la métropole de Lyon, la Ville de Paris et les collectivités territoriales uniques de Guyane et de Martinique).
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 de 1,0 % en euros constants, c’est à dire en tenant compte de l’inflation10. Cette hausse est essentiellement portée par celle des dépenses d’accueil à l’ASE, et plus particulièrement parmi elles les placements à l’ASE par le juge, alors que les dépenses consacrées aux allocations et à la prévention spécialisée ont tendance à décroître depuis 2010. De plus, l’importante augmentation d’accueils de mineurs non accompagnés (MNA), notamment entre 2016 et 2019, explique également la progression des dépenses. De même, la progression est également soutenue par le maintien de la prise en charge des jeunes majeurs en 2020, pour lesquels des mesures spécifiques ont été mises en place dans le contexte de la crise sanitaire, conjugué à l’incitation à la prolongation des prises en charge après la majorité dans le cadre de la stratégie nationale de lutte contre la pauvreté dès 2019. Les dépenses d’accueil à l’ASE atteignent 7,4 milliards d’euros en 2021 après une augmentation de 2,6 % en euros courants, soit de 1 % en euros constants, alors que le nombre moyen de bénéficiaires progresse de +1,9 %. Depuis 2015, et à l’exception de l’année 2020, la hausse du nombre de bénéficiaires est supérieure à celle des dépenses. En moyenne, les dépenses ont augmenté de 2,2 % en euros constants par an (3,3 % en euros courants), lorsque le nombre moyen de bénéficiaires croissait de 3,7 %. Cette évolution peut s’expliquer par l’évolution des publics accueillis, et des modalités de prise en charge. En particulier, les MNA, majoritairement âgées de 16 ou 17 ans, et les jeunes majeurs sont a priori pris en charge dans des modes d’accueil moins onéreux car demandant un taux d’encadrement plus faible. Enfin, 3,7 milliards ont été consacrés en 2021 aux frais de personnels, aux services communs et à d’autres interventions sociales, soit une augmentation de 1,2% en un an en euros courants. Cette augmentation s’explique par la revalorisation des salariés des services d’aide et d’accompagnement à domicile privés à but non lucratif et la mise en place d’aides exceptionnelles ou de modifications dans les autres interventions sociales (tels que les secours d’urgence) en lien avec le contexte sanitaire et social.
 
@@ -2045,7 +1908,6 @@ Au niveau national, 1,2% des enfants et jeunes de moins de 21 ans bénéficient 
 [^10]: 10 Les évolutions en euros constants sont déflatées de l’indice général des prix à la consommation de l’ensemble des ménages de la France entière. En 2021, cet indice a augmenté de 1,6 % en moyenne annuelle.
 
 <!-- p. 117 -->
-<!-- pied-page: 117 -->
 
 <!-- tableau id=p117-t138 pages=117 -->
 |  |  | 2019 |  | 2020 |  | 2021 |
@@ -2061,12 +1923,11 @@ Au niveau national, 1,2% des enfants et jeunes de moins de 21 ans bénéficient 
 | Autres dépenses | 710 237 |  | 657 457 |  | 697 791 |  |
 | (participations, subventions et autres) |  |  |  |  |  |  |
 | Dépenses nettes : |  | 8 310 582 |  | 8 590 745 |  | 8 759 986 |
+
+- **Note** : Sont identifiées ici les dépenses des conseils départementaux et des collectivités à statut particulier, hors Mayotte (la collectivité de Corse, la métropole de Lyon, la Ville de Paris et les collectivités territoriales uniques de Guyane et de Martinique). Les dépenses dites brutes sont les dépenses inscrites aux comptes administratifs des collectivités, avant déduction des recouvrements auprès d'autres collectivités territoriales, des remboursements de participations et de prestations, ou d'éventuelles récupérations auprès des bénéficiaires ou de leurs obligés alimentaires. Les dépenses nettes sont les dépenses après déduction des récupérations, remboursements et recouvrements. 1. Les placements hors familles d'accueil regroupent tous les frais d'hébergement en établissements de l'ASE : maisons d'enfants à caractère social, foyers de l'enfance, pouponnières, logements-foyers, mais aussi en foyers de jeunes travailleurs ou encore d'autres frais d'hébergement. 2. Les autres frais liés aux placements regroupent essentiellement les frais liés à l'accueil de jour, à l'internat scolaire mais aussi les frais d'hospitalisation et le placement chez des tiers dignes de confiance.
 <!-- /tableau -->
 
-Notes : Sont identifiées ici les dépenses des conseils départementaux et des collectivités à statut particulier, hors Mayotte (la collectivité de Corse, la métropole de Lyon, la Ville de Paris et les collectivités territoriales uniques de Guyane et de Martinique). Les dépenses dites brutes sont les dépenses inscrites aux comptes administratifs des collectivités, avant déduction des recouvrements auprès d'autres collectivités territoriales, des remboursements de participations et de prestations, ou d'éventuelles récupérations auprès des bénéficiaires ou de leurs obligés alimentaires. Les dépenses nettes sont les dépenses après déduction des récupérations, remboursements et recouvrements. 1. Les placements hors familles d'accueil regroupent tous les frais d'hébergement en établissements de l'ASE : maisons d'enfants à caractère social, foyers de l'enfance, pouponnières, logements-foyers, mais aussi en foyers de jeunes travailleurs ou encore d'autres frais d'hébergement. 2. Les autres frais liés aux placements regroupent essentiellement les frais liés à l'accueil de jour, à l'internat scolaire mais aussi les frais d'hospitalisation et le placement chez des tiers dignes de confiance.
-
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
 
 ## 5. Synthèse
 
@@ -2097,7 +1958,6 @@ Notes : Sont identifiées ici les dépenses des conseils départementaux et des 
 #### Ministère de la Culture
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
 
 <!-- tableau id=p119-t069 pages=119 -->
 | Ministères financeurs | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -2121,7 +1981,6 @@ Notes : Sont identifiées ici les dépenses des conseils départementaux et des 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 ##### II. Contribution à la politique en faveur des mineurs vulnérables
 
@@ -2138,7 +1997,6 @@ Ministère de l'Éducation nationale et de la Jeunesse Ministère du Travail, du
 ### Ministère de l'Agriculture et de la Souveraineté alimentaire
 
 <!-- p. 121 -->
-<!-- pied-page: 121 -->
 
 <!-- tableau id=p121-t069 pages=121 -->
 | Ministères financeurs | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
@@ -2156,7 +2014,6 @@ Ministère de l'Éducation nationale et de la Jeunesse Ministère du Travail, du
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- pied-page: 122 -->
 
 ## 5.2 Contributions de la sécurité sociale à la politique de l’enfance et en faveur des mineurs vulnérables
 
@@ -2177,7 +2034,6 @@ Ministère de l'Éducation nationale et de la Jeunesse Ministère du Travail, du
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- pied-page: 123 -->
 
 ## 5.3 Contributions des collectivités territoriales en faveur des mineurs vulnérables
 
@@ -2207,7 +2063,6 @@ Ministère de l'Éducation nationale et de la Jeunesse Ministère du Travail, du
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- pied-page: 124 -->
 
 ## 5.4 Synthèse globale I. Synthèse des financements relatifs à la politique de l’enfance
 
@@ -2228,7 +2083,6 @@ Dépenses de l’ASE (2021)
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- pied-page: 125 -->
 
 ##### II. Synthèse des financements relatifs aux mineurs vulnérables
 

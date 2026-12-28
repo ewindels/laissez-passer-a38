@@ -189,7 +189,7 @@ Ces enjeux nécessiteront des efforts accrus de décloisonnement disciplinaire, 
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p010-t266 pages=10 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2015 au format du PLF 2016 | LPFP 2016 au format du PLF 2016 | PLF 2016 | LPFP 2017 au format du PLF 2016 |
 | --- | --- | --- | --- | --- |
@@ -210,7 +210,7 @@ Le périmètre de l’indicateur bibliométrique (2.1) a été enrichi : il incl
 ### Indicateur MRA.1.1 : Pourcentage d'insertion professionnelle des jeunes diplômés (enquête Génération triennale)
 
 <!-- tableau id=p010-t582 pages=10 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -238,7 +238,7 @@ Les prochains résultats fournis seront ceux de l’enquête 2016 portant sur la
 ### Indicateur P150.1.1 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
 <!-- tableau id=p011-t330 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -252,7 +252,7 @@ La présence de la science française au meilleur niveau international se manife
 ### Indicateur MRA.2.1 : Production scientifique des opérateurs de la mission
 
 <!-- tableau id=p011-t718 pages=11-12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -274,7 +274,7 @@ Les cibles proposées prennent en compte le fait que la recherche scientifique e
 ### Indicateur MRA.2.2 : Performances bibliométriques des périmètres scientifiques portant les défis de la stratégie nationale de recherche (SNR)
 
 <!-- tableau id=p012-t644 pages=12-13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -312,7 +312,7 @@ L’observation de l’évolution de la position de la France par défi n’est 
 | Une ambition spatiale pour l’Europe | % | * |  |  |  |  |  |  |
 | Liberté et sécurité de l’Europe, de ses citoyens et de ses résidents | % | 18,9 | 21,0 | 21,6 | 21,8 | 21,2 | 22 | 22 |
 
-*  Défi « Une ambition spatiale pour l’Europe » : en l’absence d’indicateurs comparables, se référer au programme 193 Mode de calcul : un périmètre de journaux est sélectionné pour chaque défi dans la base Web of Science, qui fait référence au niveau international, pour refléter les dynamiques de la recherche internationale la plus représentative du cœur d'activités dans chaque discipline. La base choisie contient des journaux à diffusion internationale pour des travaux de recherche fondamentale, appliquée et translationnelle. Les journaux sélectionnés avec l'appui des experts du MESR sont ceux qui sont affiliés aux spécialités scientifiques et susceptibles, par leur thème, d'alimenter en connaissances nouvelles les acteurs qui portent le défi. Ils permettent de calculer la place et la position de la France dans la recherche internationale intéressant chaque défi, pour un périmètre défini. Pour chaque défi, il s’agit d’observer le potentiel de participation des laboratoires français aux recherches susceptibles d'irriguer le défi en connaissances nouvelles. Un même journal peut être sélectionné comme susceptible d'apporter des connaissances utiles à plusieurs défis, ce qui signifie que les périmètres retenus pour décrire les défis sont partiellement recouvrants et que les indicateurs qui les décrivent ne peuvent être directement additionnés ou divisés. De plus, il s'agit d'indicateurs hétérogènes, les biais de couverture pouvant être variables d'une discipline à l'autre. Aussi, même si les indicateurs sont normalisés pour la dimension disciplinaire et ramenés à un même espace de référence, leur valeur absolue doit être considérée avec une grande prudence : c'est l'évolution des indicateurs qui constitue le signal le plus important pour apprécier la place de la France dans les recherches les plus visibles au niveau international. Sources des données : Thomson Reuters-Web of Science, indicateurs OST
+- **Note** : * Défi « Une ambition spatiale pour l’Europe » : en l’absence d’indicateurs comparables, se référer au programme 193 Mode de calcul : un périmètre de journaux est sélectionné pour chaque défi dans la base Web of Science, qui fait référence au niveau international, pour refléter les dynamiques de la recherche internationale la plus représentative du cœur d'activités dans chaque discipline. La base choisie contient des journaux à diffusion internationale pour des travaux de recherche fondamentale, appliquée et translationnelle. Les journaux sélectionnés avec l'appui des experts du MESR sont ceux qui sont affiliés aux spécialités scientifiques et susceptibles, par leur thème, d'alimenter en connaissances nouvelles les acteurs qui portent le défi. Ils permettent de calculer la place et la position de la France dans la recherche internationale intéressant chaque défi, pour un périmètre défini. Pour chaque défi, il s’agit d’observer le potentiel de participation des laboratoires français aux recherches susceptibles d'irriguer le défi en connaissances nouvelles. Un même journal peut être sélectionné comme susceptible d'apporter des connaissances utiles à plusieurs défis, ce qui signifie que les périmètres retenus pour décrire les défis sont partiellement recouvrants et que les indicateurs qui les décrivent ne peuvent être directement additionnés ou divisés. De plus, il s'agit d'indicateurs hétérogènes, les biais de couverture pouvant être variables d'une discipline à l'autre. Aussi, même si les indicateurs sont normalisés pour la dimension disciplinaire et ramenés à un même espace de référence, leur valeur absolue doit être considérée avec une grande prudence : c'est l'évolution des indicateurs qui constitue le signal le plus important pour apprécier la place de la France dans les recherches les plus visibles au niveau international. Sources des données : Thomson Reuters-Web of Science, indicateurs OST
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -346,7 +346,7 @@ L’indicateur proposé mesure la participation aux projets sélectionnés par l
 ### Indicateur MRA.3.1 : Taux de présence des opérateurs de la mission dans les projets financés par le PCRD de l'Union européenne
 
 <!-- tableau id=p015-t450 pages=15 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,7 +376,7 @@ La stratégie Europe 2020 succède à la stratégie de Lisbonne dont l’objecti
 ### Indicateur MRA.4.1 : Evolution de la part des dépenses intérieures de R&D des entreprises (DIRDE) dans la dépense intérieure de R&D (DIRD)
 
 <!-- tableau id=p016-t462 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -580,7 +580,9 @@ Outre les déversements internes aux programmes du MESR, les actions de politiqu
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p025-t369 pages=25-26 unite="(en milliers d’euros)" -->
+<!-- tableau id=p025-t369 pages=25-26 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P150 – Formations supérieures et recherche universitaire | 12 831 919 | 0 | \+2 368 287 | 15 200 206 | \+18,5 % |
@@ -649,7 +651,9 @@ Outre les déversements internes aux programmes du MESR, les actions de politiqu
 <!-- p. 27 -->
 <!-- entete-page: PLF 2016 Recherche et enseignement supérieur ANALYSE DES COÛTS Mission 27 -->
 
-<!-- tableau id=p027-t123 pages=27 unite="(en milliers d’euros)" -->
+<!-- tableau id=p027-t123 pages=27 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -2 892 400 |
@@ -749,10 +753,8 @@ Le nouveau dialogue contractuel expérimenté à l’occasion de la vague C (201
 
 Le recentrage du dispositif de performance est en effet le gage de la cohérence nécessaire entre la stratégie définie au niveau du programme et sa mise en œuvre intégralement déléguée aux établissements. Recentrée sur les objectifs majeurs de la politique nationale, appréciée sur un nombre plus réduit d’indicateurs, la stratégie de performance du programme est désormais largement relayée au niveau de ses opérateurs à travers le contrat mais aussi à travers un modèle d’allocation des moyens gage de transparence et d’équité. Le nouveau modèle d’allocation (MODAL) validé par les écoles d’ingénieurs fera l’objet d’évolutions pour répondre aux attentes formulées par la communauté universitaire afin de concilier dans les meilleures conditions une logique d’activité avec celle de la performance. C’est ainsi que la moitié au moins des indicateurs du programme sont actuellement déclinés, c’est-à-dire repris à l’identique ou adaptés, au niveau opérationnel au sein des universités. La contractualisation de site ne pourra que renforcer encore cette adéquation.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p034-t302 pages=34 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -810,7 +812,7 @@ La rapidité des évolutions scientifiques et technologiques, la fréquence des 
 ### INDICATEUR 1.1 Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
 <!-- tableau id=p036-t442 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -847,7 +849,7 @@ Afin de favoriser l’obtention d’un diplôme de l’enseignement supérieur e
 ### INDICATEUR 1.2 Insertion professionnelle des diplômés en formation initiale
 
 <!-- tableau id=p037-t366 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -890,7 +892,7 @@ Les cibles 2017 sont fixées en cohérence avec l’ambition d’améliorer les 
 ### INDICATEUR 1.3 Formation continue
 
 <!-- tableau id=p038-t751 pages=38-39 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -917,7 +919,7 @@ A l’intérieur du périmètre couvert par le 2e sous-indicateur, le 3e sous-in
 Toutes les données relatives aux diplômés de formation continue proviennent des services de formation continue des établissements via l’enquête relative au « Bilan des actions de formation continue par les établissements publics d’enseignement supérieur ». Cette enquête, qui couvre un champ beaucoup plus large, n’est lancée qu’en mai n+1, en sorte que la valeur de l’indicateur pour l’année n n’est disponible qu’au RAP de l’année n+1 Les données relatives à la VAE proviennent des responsables de la VAE, en universités et au CNAM, dispositif inscrit au livre IX du code du travail. La valeur de l’indicateur pour l’année n n’est disponible pour analyse qu’au RAP de l’année n+1. Les valeurs de réalisation 2014 des deux premiers sous indicateurs seront renseignées au RAP 2015.
 
 <!-- tableau id=p039-t488 pages=39 -->
-Historique des valeurs de l’indicateur :
+- **Titre** : Historique des valeurs de l’indicateur :
 
 | Formation tout au long de la vie | Réalisation 2006 | Réalisation 2007 | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 | Réalisation 2012 | Réalisation 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -950,7 +952,7 @@ L’amélioration des conditions d’orientation, d’accueil et de réussite de
 ### INDICATEUR 2.1 Jeunes sortant de l’enseignement supérieur sans diplôme post-bac
 
 <!-- tableau id=p041-t294 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -978,7 +980,7 @@ L'échantillon de sortants ayant interrompu leurs études dans l’enseignement 
 <!-- /tableau -->
 
 <!-- tableau id=p041-t701 pages=41 -->
-Historique des valeurs de l’indicateur
+- **Titre** : Historique des valeurs de l’indicateur
 
 |  | unité | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -995,7 +997,7 @@ La cible 2017 anticipe les effets positifs de l’accompagnement et de l’orien
 ### INDICATEUR 2.2 Mesures de la réussite étudiante
 
 <!-- tableau id=p042-t325 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1025,7 +1027,7 @@ Concernant les sous indicateurs relatifs à la réussite en DUT, en Licence et e
 Commentaires
 
 <!-- tableau id=p043-t260 pages=43 -->
-Historique des valeurs de l’indicateur
+- **Titre** : Historique des valeurs de l’indicateur
 
 |  | unité | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1103,7 +1105,7 @@ Afin de prendre en compte les modalités introduites par la loi « ESR », le no
 ### INDICATEUR 3.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p045-t451 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1127,7 +1129,7 @@ Limites et biais connus : En raison des travaux d'amélioration de l'indicateur,
 Commentaires Pour interpréter les résultats de la mesure, il convient de souligner la spécificité française : alors que dans les autres pays de l’Union Européenne et du monde, la recherche se fait essentiellement, voire uniquement dans les universités, en France, la recherche se fait dans les universités et les organismes de recherche. Les citations qui sont faites aux publications de ces opérateurs par d'autres publications sont considérées comme une indication fiable de l'intérêt qu'ont eu les publications des opérateurs sur les travaux de leurs collègues chercheurs. Il s'agit donc d'une mesure précieuse, qui permet de qualifier la production scientifique d'un acteur en mesurant l' «utilité scientifique», au niveau international, des connaissances produites. L'indice d'impact est largement reconnu comme un indicateur essentiel pour évaluer la performance de la recherche. En effet la mesure d’une part de la production doit être complétée par un indicateur d'impact de la qualité de cette production, sauf à induire une dérive productiviste de la part des chercheurs. Cette année, les changements méthodologiques introduits ont rendu l'analyse délicate. Les résultats provisoires 2014 indiquent que les publications de référence internationale des opérateurs du programme dans les domaines des sciences de la matière et de la vie ont représenté 18,9 % de la production de l'ensemble France / Allemagne / Royaume-Uni, 8,4 % de la production scientifique européenne et 2,4 % de la production scientifique mondiale.
 
 <!-- tableau id=p046-t477 pages=46 -->
-Historique des valeurs de l’indicateur
+- **Titre** : Historique des valeurs de l’indicateur
 
 |  | Résultat Résultat Résultat Résultat 2005 2006 2007 2008 | Résultat Résultat Résultat Résultat 2005 2006 2007 2008 | Résultat 2009 | Résultat 2010 | Résultat 2011 | Résultat 2012 | Résultat 2013 | Résultat 2014 provisoire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,7 +1179,7 @@ La production de connaissances par les opérateurs de recherche du programme doi
 ### INDICATEUR 4.1 Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p048-t245 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1189,7 +1191,7 @@ Précisions méthodologiques
 Source des données : enquête auprès des organismes et services publics, centres hospitaliers universitaires, centres de lutte contre le cancer (CHU-CLCC), associations, RGU (ressources globales des universités) - MENESR/ DGESIP-DGRI/sous-direction des systèmes d’information et des études statistiques - SD-SIES Mode de calcul : Cet indicateur retrace le montant de recette nette générée par les redevances sur titre de propriété intellectuelle. Il est calculé à partir d’enquêtes menées auprès des institutions concernées, car il impose de séparer précisément, dans les comptes des opérateurs, les ressources de recherche des ressources d’enseignement. Les délais de collecte et de traitement par le service statistique national compétent font que la valeur de l’année n n’est disponible pour analyse qu'au RAP N+2. Limites et biais connus En raison du changement de la méthodologie d'enquête pour le secteur public en 2010, les fichiers de diffusion des données sont légèrement modifiés par rapport aux versions antérieures. Les valeurs 2010 et 2011 de l’indicateur, fournies au moment du PAP 2014, n'étaient exactement pas dans le périmètre du programme 150, mais dans un périmètre plus large. Les valeurs 2010 et 2011 ont donc été recalculées pour fournir un historique cohérent avec le champ de l’indicateur. Pour certains organismes, les redevances sur brevets et logiciels ne sont pas affectées aux ressources provenant des activités de recherche.
 
 <!-- tableau id=p048-t507 pages=48 -->
-Historique des valeurs de l’indicateur
+- **Titre** : Historique des valeurs de l’indicateur
 
 |  | unité de mesur e | Réalisé 2006 | Réalisé 2007 | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1211,7 +1213,7 @@ La cible 2017 est fixée par rapport aux derniers résultats antérieurs disponi
 ### INDICATEUR 4.2 Montant des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p049-t600 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1266,7 +1268,7 @@ L’accueil d’enseignants-chercheurs étrangers est à la fois une condition e
 ### INDICATEUR 5.1 Part des étudiants étrangers inscrits en Master et en Doctorat sur l'ensemble des étudiants de ces mêmes formations
 
 <!-- tableau id=p051-t623 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1290,7 +1292,7 @@ Limites et biais connus : Pour mieux cerner la population des étudiants étrang
 Historique des valeurs de l’indicateur
 
 <!-- tableau id=p052-t254 pages=52 -->
-Part des étudiants étrangers inscrits en Master et en Doctorat (non titulaires du baccalauréat en France) sur l’ensemble des inscrits de ces mêmes formations
+- **Titre** : Part des étudiants étrangers inscrits en Master et en Doctorat (non titulaires du baccalauréat en France) sur l’ensemble des inscrits de ces mêmes formations
 
 |  | Réalisé 2007 | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1315,7 +1317,7 @@ Les cibles 2017 sont fixées, en cohérence avec la tendance observée, pour con
 ### INDICATEUR 5.2 Proportion d'étrangers dans les recrutements d'enseignants-chercheurs
 
 <!-- tableau id=p052-t646 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1344,7 +1346,7 @@ L’indicateur, tel qu’il est construit, ne renseigne pas sur les parcours ant
 Historique des valeurs de l’indicateur
 
 <!-- tableau id=p053-t264 pages=53 -->
-1- Part d'enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année
+- **Titre** : 1- Part d'enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1354,7 +1356,7 @@ Historique des valeurs de l’indicateur
 <!-- /tableau -->
 
 <!-- tableau id=p053-t349 pages=53 -->
-2- Historique des donnés primaires – Effectifs et part des enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année
+- **Titre** : 2- Historique des donnés primaires – Effectifs et part des enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1376,7 +1378,7 @@ La cible 2017 est fixée pour traduire par des recrutements statutaires permanen
 ### INDICATEUR 5.3 Coopération internationale
 
 <!-- tableau id=p053-t627 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1405,7 +1407,7 @@ Commentaires : L’arrêté ministériel du 6 janvier 2005 a permis d’assoupli
 <!-- /tableau -->
 
 <!-- tableau id=p054-t570 pages=54 -->
-Historique des valeurs du second sous-indicateur et des données de référence : Pour mémoire, l'historique des valeurs avant la modification du champ de l'indicateur
+- **Titre** : Historique des valeurs du second sous-indicateur et des données de référence : Pour mémoire, l'historique des valeurs avant la modification du champ de l'indicateur
 
 |  | Résultat 2006 | Résultat 2007 | Résultat 2008 | Résultat 2009 | Résultat 2010 | Résultat 2011 | Résultat 2012 | Résultat 2013 (provisoire) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1428,7 +1430,7 @@ Pour renforcer cette coopération, les dispositifs de simplification des formali
 ### INDICATEUR 5.4 Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l'Union Européenne
 
 <!-- tableau id=p055-t267 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1460,7 +1462,7 @@ Historique des valeurs de l’indicateur
 Participation
 
 <!-- tableau id=p056-t216 pages=56 -->
-actualisation 2010 actualisation 2011 actualisation 2012 actualisation 2013 bilan consolidé 2014
+- **Titre** : actualisation 2010 actualisation 2011 actualisation 2012 actualisation 2013 bilan consolidé 2014
 
 |  |
 | --- |
@@ -1482,7 +1484,7 @@ actualisation 2010 actualisation 2011 actualisation 2012 actualisation 2013 bila
 Coordination
 
 <!-- tableau id=p056-t458 pages=56 -->
-actualisation 2010 actualisation 2011 actualisation 2012 actualisation 2013 bilan consolidé 2014
+- **Titre** : actualisation 2010 actualisation 2011 actualisation 2012 actualisation 2013 bilan consolidé 2014
 
 |  |
 | --- |
@@ -1519,7 +1521,7 @@ Améliorer l’efficience des opérateurs constitue l’un des axes stratégique
 ### INDICATEUR 6.1 Part des mentions à faibles effectifs (L et M)
 
 <!-- tableau id=p057-t726 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1566,7 +1568,7 @@ Les cibles 2017 sont fixées dans le cadre des nomenclatures de formation en vig
 ### INDICATEUR 6.2 Accès aux services et ressources documentaires de l'ESR
 
 <!-- tableau id=p059-t171 pages=59 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1589,7 +1591,7 @@ Mode de calcul : Pour le premier sous-indicateur, lenombre d’entrées annuelle
 <!-- /tableau -->
 
 <!-- tableau id=p059-t611 pages=59 -->
-Sous-indicateur 2 : « Mesure des usages virtuels des bibliothèques »
+- **Titre** : Sous-indicateur 2 : « Mesure des usages virtuels des bibliothèques »
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Cible 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1615,7 +1617,7 @@ Les politiques menées par les services documentaires en faveur d’une amélior
 ### INDICATEUR 6.3 Qualité de la gestion immobilière
 
 <!-- tableau id=p060-t365 pages=60 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,10 +1651,8 @@ L’optimisation de la gestion immobilière des établissements est également e
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t255 pages=62 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1668,10 +1668,8 @@ L’optimisation de la gestion immobilière des établissements est également e
 | Total | 494 433 080 | 11 945 762 509 | 45 276 000 | 104 067 438 | 317 214 002 | 12 906 753 029 | 15 000 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t506 pages=62 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1692,10 +1690,8 @@ L’optimisation de la gestion immobilière des établissements est également e
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1714,10 +1710,8 @@ L’optimisation de la gestion immobilière des établissements est également e
 <!-- p. 64 -->
 <!-- entete-page: 64 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t256 pages=64 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1736,10 +1730,8 @@ L’optimisation de la gestion immobilière des établissements est également e
 <!-- p. 65 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p065-t237 pages=65 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1770,10 +1762,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p066-t352 pages=66 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p066-t352 pages=66 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1793,10 +1784,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p067-t224 pages=67 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1858,10 +1847,8 @@ Le modèle d’allocation a pour mission d’éclairer la décision politique d�
 
 Depuis 2009, le modèle dit SYMPA (système de répartition des moyens à la performance et à l'activité) permet de répartir les crédits de fonctionnement et les emplois entre les établissements, selon des critères d’activité et de performance. Ce système de répartition nécessitait d’être révisé au regard de l’évolution du paysage de l’enseignement supérieur et de la recherche, en particulier la modification des modalités d’évaluation de la recherche, le passage aux responsabilités et compétences élargies d’une grande partie des établissements et l’évolution des priorités des politiques publiques, portées par la loi du 22 juillet 2013. Le projet de rénovation du modèle d’allocation des moyens a été lancé par la Ministre de l’enseignement supérieur et de la recherche en mars 2013, afin de l’adapter à ces nouveaux enjeux et à la disparition des indicateurs fournis par l’AERES (produisants, cotation des unités). L’objectif était d’aboutir à un modèle plus équitable et efficace ; dans un contexte d’opérateurs autonomes, il s’agissait également d’inciter les établissements à déployer leurs stratégies et leurs engagements contractuels, en cohérence avec la stratégie nationale. Dans ce cadre, un comité de pilotage avec la CDEFI (conférence des directeurs des écoles françaises d’ingénieurs), la CPU (conférence des présidents d’université) et les directions du ministère (DAF, DGRH, DGRI) a été mis en place entre avril 2013 et octobre 2014. Le projet a fait l’objet de travaux substantiels, menés en large concertation avec les différents représentants du CNESER et a abouti à un nouveau modèle d’allocation pour les écoles d’ingénieurs, baptisé MODAL, mis en œuvre au 1er janvier 2015. S’agissant des universités, le dialogue et la réflexion doivent toutefois se poursuivre afin d’aboutir à un modèle partagé par tous les acteurs. MODAL, comme SYMPA, répartit les moyens votés en loi de finance en fonction d’indicateurs d’activité (tableaux ci-dessous) et de performance en matière de formation et de recherche, en lien avec les objectifs de politiques publiques : accroître la diplomation, dont le doctorat, la formation continue, l’apprentissage, ainsi que favoriser le développement de la recherche de haut niveau et la participation aux programmes de recherche européens.
 
-### Indicateurs utilisés dans MODAL
-
 <!-- tableau id=p069-t422 pages=69 -->
-Indicateurs utilisés dans MODAL
+- **Titre** : Indicateurs utilisés dans MODAL
 
 |  | Enseignement | Enseignement | Enseignement | Recherche | Recherche | Recherche |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1869,10 +1856,8 @@ Indicateurs utilisés dans MODAL
 | › Incitation | Indicateur n°3 Nombre de diplômés pondérés | Indicateur n°4 Taux d’atteinte en apprentissage | Indicateur n°5 Taux d’atteinte en formation continue | Indicateur n°6 Nombre de thèses soutenues | Indicateur n°7 Taux d’atteinte en membres de l’IUF | Indicateur n°8 Taux d’atteinte en contribution au PCRD |
 <!-- /tableau -->
 
-### Décomposition des crédits par enveloppe pour les écoles d’ingénieurs (en valeurs relatives et absolues)
-
 <!-- tableau id=p069-t593 pages=69 -->
-Décomposition des crédits par enveloppe pour les écoles d’ingénieurs (en valeurs relatives et absolues)
+- **Titre** : Décomposition des crédits par enveloppe pour les écoles d’ingénieurs (en valeurs relatives et absolues)
 
 | Crédits du modèle (757 M€) dont 289 617 918 € à l’activité et à l’incitation › Enseignement |  | Recherche |  |
 | --- | --- | --- | --- |
@@ -1894,10 +1879,8 @@ Décomposition des crédits par enveloppe pour les écoles d’ingénieurs (en v
 
 Les moyens votés en loi de finances, en crédits et en emplois, sont répartis en enveloppes nationales, correspondant chacune à l’un de ces indicateurs (80% pour les deux enveloppes d’activité et 20% pour les 6 enveloppes de performance). Ces enveloppes sont partagées entre les établissements en fonction de leur poids relatif dans l’indicateur. La somme des enveloppes constitue la dotation théorique, directement comparable à la dotation réelle notifiée l’année précédente. Le calibrage des enveloppes et des pondérations inscrites dans MODAL a été établi au plus près de SYMPA. MODAL présente une plus grande lisibilité ; il compare les 36 écoles sur l’ensemble des moyens récurrents alloués. Alors que SYMPA n’incluait ni la masse salariale des titulaires, ni les emplois de non titulaires, MODAL prend en compte l’intégralité de la masse salariale ainsi que la totalité du plafond d’emplois notifié. Néanmoins, dans le but de tenir compte des déterminants propres de la masse salariale ainsi que de la différenciation historique entre établissements, 70% de la masse salariale a été neutralisé. Par ailleurs, dans une optique de cohérence et de soutenabilité budgétaire, les emplois sont déduits de la masse salariale totale en prenant en compte les différences de coûts salariaux moyens entre établissements. L’ensemble des acteurs ont fait part de leur attachement à une allocation des moyens qui soit fonction de critères objectivables, objectif poursuivi par MODAL. Ceci rejoint la volonté du ministère de garantir une équité nationale en termes d’allocation des moyens qui prenne en compte les évolutions en fonction de critères explicites et objectifs. La transparence et la lisibilité des principes et des critères retenus sont également des conditions indispensables à sa mise en œuvre. C’est pourquoi une enquête dite de « partage des données » aura lieu en octobre, afin de communiquer aux établissements l’ensemble des données. Par ailleurs, les résultats du modèle pour chacun des établissements ont été présentés au CNESER budgétaire en 2014 et en 2015. Depuis 2014, le modèle d’allocation des moyens est essentiellement utilisé pour allouer 65% des 5.000 créations d’emplois sur le quinquennat 2013-2017. Ces créations d’emplois consacrées au rééquilibrage des dotations ont été réparties selon les résultats du modèle SYMPA en 2013 et en 2014. En 2015, pour les écoles d’ingénieurs, les 32 nouveaux emplois ont été distribués selon les résultats de MODAL. S’agissant des universités et dans l’attente d’un modèle rénové, 459 nouveaux emplois à la convergence ont été répartis à partir des résultats du modèle SYMPA 2014 partiellement actualisé. Le modèle d’allocation est donc un outil d’aide à la décision afin de positionner les établissements en termes de ressources par rapport à leurs missions, la formation des étudiants et la recherche notamment. Dans un contexte d’autonomie, le pilotage par la performance, par le contrat et par le modèle, apparaît essentiel. Il reste un levier puissant d’incitation pour les établissements, en plus d’un outil permettant d’objectiver leur situation au regard des autres établissements mais également, le cas échéant, au regard de leur situation financière.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p070-t535 pages=70 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2015 | Emplois (ETPT) › Effet des mesures de périmètre pour 2016 | Emplois (ETPT) › Effet des mesures de transfert pour 2016 | Emplois (ETPT) › Effet des corrections techniques pour 2016 | Emplois (ETPT) › Impact des schémas d’emplois pour 2016 | Emplois (ETPT) › dont extension en année pleine des schémas d'emplois 2015 sur 2016 | Emplois (ETPT) › dont impact des schémas d'emplois 2016 sur 2016 | Emplois (ETPT) › Plafond demandé pour 2016 | Crédits › Demandés pour 2016 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1916,10 +1899,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 <!-- p. 71 -->
 <!-- entete-page: PLF 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 71 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p071-t150 pages=71 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p071-t150 pages=71 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1941,10 +1923,8 @@ Le plafond varie de -1 327 ETPT. Cette évolution est principalement imputable �
 
 À titre prévisionnel, le schéma d’emplois inscrit au PLF 2016 sur le programme 150 ne porte pas, à ce stade, sur le titre 2 mais sur les emplois rémunérés par les opérateurs ayant accédé aux responsabilités et compétences élargies (RCE). Ce schéma d’emplois prévoit, pour la quatrième année consécutive, 1 000 créations d’emplois au profit des opérateurs du programme.
 
-### Mesures de transferts au sein du programme, entre programmes et entre missions
-
 <!-- tableau id=p071-t525 pages=71 -->
-Mesures de transferts au sein du programme, entre programmes et entre missions
+- **Titre** : Mesures de transferts au sein du programme, entre programmes et entre missions
 
 | Catégorie d’emplois | SE 2015 | Transfert RCE | OST | Agrosup |
 | --- | --- | --- | --- | --- |
@@ -1982,10 +1962,8 @@ Les entrées correspondent principalement au remplacement des agents partant à 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p073-t162 pages=73 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2015 ETPT | PLF 2016 ETPT |
 | --- | --- | --- |
@@ -2000,10 +1978,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 La rubrique « autres » regroupe des structures rattachées à l’administration centrale n’ayant pas la qualité d’opérateurs : HCERES, Bureau des longitudes, Académie de médecine et Institut de France. La variation constatée sur cet item (+28 ETPT) correspond à la reprise des personnels de l’OST par le HCERES. La variation constatée sur les opérateurs correspond principalement au transfert entre titres liée aux établissements ayant accédé aux RCE 2015.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p073-t397 pages=73 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -2018,10 +1994,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 7 945 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p073-t583 pages=73 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -2036,10 +2010,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 74 -->
 <!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p074-t142 pages=74 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
 | --- | --- |
@@ -2101,10 +2073,8 @@ Un transfert de +0,25 M€ hors CAS Pensions est réalisé, en provenance du pro
 
 Les crédits du titre 2 du programme diminuent, à périmètre constant, hors mesures de transferts et de périmètre, de 0,14 M€ dont 0,10 M€ hors CAS Pensions.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p075-t364 pages=75 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -2125,10 +2095,8 @@ Aucune variation significative des taux de charges n’étant à prévoir en 201
 
 L’élaboration du PLF 2016 est fondée sur une hypothèse de GVT solde à 0, le GVT positif étant compensé par l’effet des entrées et sorties.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p075-t688 pages=75 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -2155,10 +2123,8 @@ Les montants prévisionnels des cotisations employeur s’élèvent à :
 
 - 1,20 M€ pour le fonds national d’aide au logement.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p076-t316 pages=76 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2016 |
 | --- | --- | --- |
@@ -2206,10 +2172,8 @@ Le projet comprend la démolition des bâtiments existants et la construction en
 
 Les redevances sont financées par le biais de crédits budgétaires depuis la livraison de la 1ère tranche de travaux intervenue en juillet 2011 et celle de la 2ème tranche au printemps 2013.
 
-### Programmation 2008-2016 (en millions d’euros)
-
 <!-- tableau id=p077-t298 pages=77 -->
-Programmation 2008-2016 (en millions d’euros)
+- **Titre** : Programmation 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2253,10 +2217,8 @@ Le projet a consisté en la construction d’un bâtiment de 14 000 m² destiné
 
 La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement des redevances à partir de cette date.
 
-### Programmation 2008-2016(en millions d’euros)
-
 <!-- tableau id=p078-t232 pages=78 -->
-Programmation 2008-2016(en millions d’euros)
+- **Titre** : Programmation 2008-2016(en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2276,7 +2238,9 @@ Le contrat de partenariat portant sur la rénovation, l’exploitation et la mai
 
 La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture en 2008 et a imposé une profonde rénovation avec la conception et la réalisation d’un ensemble de cinq biozones. Le contrat, d’un montant de 136 M€ HT, est principalement financé par les ressources issues de l’exploitation du parc, l’État étant intervenu pour un montant forfaitaire de 30 M€, soldé en 2013. Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
-<!-- tableau id=p078-t543 pages=78 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p078-t543 pages=78 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 30 | 0 |  | 0 | 0 | 0 | 30 |
@@ -2306,10 +2270,8 @@ Des crédits d’ingénierie (travaux d’assistance) et de procédure (indemnit
 
 Plusieurs phases de travaux sont prévues avec des mises en service s’étalant de mars 2015 à septembre 2016. La mise à disposition de locaux intervenue en mars 2015 implique le paiement de redevances à partir de cette date.
 
-### Programmation 2008-2016 (en millions d’euros)
-
 <!-- tableau id=p079-t280 pages=79 -->
-Programmation 2008-2016 (en millions d’euros)
+- **Titre** : Programmation 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2333,10 +2295,8 @@ L’AE mise en place par l’État lors de la signature du contrat s’élève �
 
 La mise à disposition de locaux, intervenue entre mai et juin 2015, implique le paiement de redevances à partir du 2ème trimestre 2015.
 
-### Programmation 2008-2016 (en millions d’euros)
-
 <!-- tableau id=p079-t654 pages=79 -->
-Programmation 2008-2016 (en millions d’euros)
+- **Titre** : Programmation 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2363,10 +2323,8 @@ Le montant global de l’investissement s’élève à 16 M€ HT dont 3 M€ pr
 
 Les frais de procédure engagés en 2012 ont été intégralement payés en 2013, soit 0,5 M€ en CP.
 
-### Programmation 2008-2016 (en millions d’euros)
-
 <!-- tableau id=p080-t297 pages=80 -->
-Programmation 2008-2016 (en millions d’euros)
+- **Titre** : Programmation 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2388,10 +2346,8 @@ Le projet UEB C@mpus vise à permettre le partage, entre tous les établissement
 
 L’État ne finance sur le programme 150 que le volet immobilier du contrat. Le montant d’investissement correspondant s’élève à 36,1 M€. Ce montant augmenté du dédit a été couvert par une AE de 41,06 M€ ouverte en 2013.
 
-### Programmation 2008-2016 (en millions d’euros)
-
 <!-- tableau id=p080-t654 pages=80 -->
-Programmation 2008-2016 (en millions d’euros)
+- **Titre** : Programmation 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2418,10 +2374,8 @@ Le projet s’accompagne d’une optimisation du patrimoine immobilier avec la p
 
 Le montant global de l’investissement s’élève à 53,2 M€ HT. Après prise en compte d’une subvention d’investissement de 12 M€ des collectivités territoriales et du dédit, la part à la charge de l’État a été couverte par une AE de 51,8 M€ ouverte en 2013. A cette AE s’ajoutent les frais de procédure, qui ont été engagés et payés en 2013 à hauteur de 1,3 M€.
 
-### Programmation 2008-2016 (en millions d’euros)
-
 <!-- tableau id=p081-t334 pages=81 -->
-Programmation 2008-2016 (en millions d’euros)
+- **Titre** : Programmation 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2443,10 +2397,8 @@ Le coût global de l’investissement s’élève à 32,55 M€ HT dont 31,41 M�
 
 La mise en service est prévue en septembre 2017.
 
-### Programmation 2008-2016 (en millions d’euros)
-
 <!-- tableau id=p081-t690 pages=81 -->
-Programmation 2008-2016 (en millions d’euros)
+- **Titre** : Programmation 2008-2016 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2476,7 +2428,7 @@ Ces trois derniers contrats PPP sur financement budgétaire, dont les procédure
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p082-t381 pages=82 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2486,7 +2438,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p082-t488 pages=82 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2525,10 +2477,9 @@ Partant du constat que le besoin immobilier universitaire n’était plus la cr�
 
 - Déployer une politique de site - Soutenir un financement national équilibré de l’ESR en matière immobilière - Soutenir des projets économiquement soutenables sur le long terme A ce stade d’avancement des négociations des CPER 2015-2020, l’enveloppe contractualisée par l’Etat pour l’enseignement supérieur s’élève à 990,25 M€ pour les programmes 150 et 231 (auxquels s’ajoutent les contrats concernant la Polynésie française et la Nouvelle-Calédonie pour un montant de 8 M€). Environ 9 % (898,6 M€) de ces crédits relèvent du programme 150 pour des opérations immobilières universitaires, le reste (91,65 M€) relevant du programme 231 pour des opérations concernant le logement étudiant. Les montants inscrits au titre de la génération de CPER 2015-2020 sont présentés dans le cadre du PAP sous réserve des modifications éventuelles qui pourraient intervenir dans le cadre de la finalisation du processus de contractualisation (signature des derniers contrats, avenants, harmonisation des enveloppes). L’enveloppe d’AE disponible pour 2015 (120 M€) permettra d’atteindre un taux d’exécution de 13 % en fin d’année. Pour cette première année d’exécution, la couverture en CP des AE ouvertes sur le P150 est de 10 % (11,99 M€). Pour l’année 2016, les CPER 2015-2020 représenteront 150,92 M€ en AE et de 29,98 M€ en CP sur le programme 150.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p083-t634 pages=83-84 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p083-t634 pages=83-84 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -2571,20 +2522,16 @@ La somme des subventions pour charges de service public inscrites au projet de l
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p085-t187 pages=85 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 1 061 229 113 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 12 281 521 857 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 12 291 632 492 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 1 043 799 622 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p085-t341 pages=85 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2596,10 +2543,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 12 337 486 211 154 590 400 129 780 000 849 262 960
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p085-t564 pages=85 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -2622,10 +2567,8 @@ Pour les CPER (contrats de plan État-régions 2007-2014 y compris les AE ouvert
 
 ACTION N° 01 22,7 %
 
-### Formation initiale et continue du baccalauréat à la licence
-
 <!-- tableau id=p087-t222 pages=87 -->
-Formation initiale et continue du baccalauréat à la licence
+- **Titre** : Formation initiale et continue du baccalauréat à la licence
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2641,10 +2584,8 @@ Le premier cycle de l’enseignement supérieur compte plus de 1 200 000 étudia
 
 - favoriser la formation continue tout au long de la vie. L’amélioration de la réussite des étudiants dans le premier cycle constitue la priorité du programme 150 dans les années à venir.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p087-t500 pages=87 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2672,10 +2613,8 @@ Les crédits prévus au titre des subventions pour charges de service public pou
 
 ACTION N° 02 18,5 %
 
-### Formation initiale et continue de niveau master
-
 <!-- tableau id=p088-t235 pages=88 -->
-Formation initiale et continue de niveau master
+- **Titre** : Formation initiale et continue de niveau master
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2685,10 +2624,8 @@ Formation initiale et continue de niveau master
 
 Le cursus master assure la formation des cadres supérieurs nécessaires au développement social, économique, scientifique et culturel du pays, en leur dispensant à la fois un enseignement scientifique de haut niveau et une spécialisation professionnelle. Il se traduit par une offre de formation étroitement liée aux mondes de la recherche et de l’entreprise. Qu’elles soient assurées dans les universités ou dans des écoles supérieures, les formations de niveau master se caractérisent ainsi par un adossement à la recherche, une longue période de stage et l’ouverture à l’international qui suppose la maîtrise d’au moins une langue étrangère.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p088-t437 pages=88 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2720,10 +2657,8 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 
 ACTION N° 03 2,7 %
 
-### Formation initiale et continue de niveau doctorat
-
 <!-- tableau id=p089-t220 pages=89 -->
-Formation initiale et continue de niveau doctorat
+- **Titre** : Formation initiale et continue de niveau doctorat
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2733,10 +2668,8 @@ Formation initiale et continue de niveau doctorat
 
 Le cursus doctoral forme des spécialistes et des chercheurs de haut niveau qui rejoignent le service public d’enseignement supérieur et de recherche, les administrations et, de plus en plus, les entreprises. Cette formation repose sur des écoles doctorales accréditées et qui s’insèrent dans des sites et des réseaux d’excellence. La France comptait, en 2014-2015, 75 500 doctorants dont 60 700 inscrits à l'université, pour plus de 14 000 thèses soutenues en 2014. Un grand nombre de doctorants bénéficient d’un contrat doctoral qui constitue un contrat de travail et permet à son titulaire de mener à bien sa recherche dans de bonnes conditions. La qualité scientifique de l’offre de formation est garantie par un processus d’accréditation qui vérifie, après évaluation du Haut conseil de l’évaluation de la recherche et de l’enseignement (HCERES) et dans le cadre du contrat pluriannuel de site, la qualité des équipes et de l’encadrement des doctorants.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p089-t446 pages=89 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2780,10 +2713,8 @@ Ces crédits sont destinés notamment à l’association Bernard Gregory (ABG In
 
 ACTION N° 04 0,6 %
 
-### Établissements d'enseignement privés
-
 <!-- tableau id=p090-t486 pages=90 -->
-Établissements d'enseignement privés
+- **Titre** : Établissements d'enseignement privés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2806,10 +2737,8 @@ Le ministère de l’éducation nationale, de l’enseignement supérieur et de 
 
 660 du 22 juillet 2013. À terme, seuls les établissements privés bénéficiant de cette qualification, qui répondent ainsi aux missions de service public de l’enseignement supérieur et obéissent aux règles de non lucrativité et d’indépendance de gestion, signeront un contrat avec le MENESR et bénéficieront des moyens relevant de l’action 4 du programme 150.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p091-t213 pages=91 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2849,10 +2778,8 @@ Pour l’année 2015, les crédits affectés aux établissements d’enseignemen
 
 ACTION N° 05 3,3 %
 
-### Bibliothèques et documentation
-
 <!-- tableau id=p092-t164 pages=92 -->
-Bibliothèques et documentation
+- **Titre** : Bibliothèques et documentation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2862,10 +2789,8 @@ Bibliothèques et documentation
 
 Les politiques documentaires font partie des stratégies de formation et de recherche des établissements et prennent place dans le processus de contractualisation. Parallèlement, le ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche (MENESR) accompagne les actions qui visent à améliorer les conditions d’accueil des étudiants dans les bibliothèques, par exemple au travers d’horaires d’ouverture élargis. Il pilote et anime le réseau de bibliothèques de référence (CADIST,centres d'acquisition et de diffusion de l'information scientifique et technique) dans un cadre national de coordination nommé Collex (« Collections d’excellences »), en concertation avec l’Alliance nationale des sciences humaines et sociales (Alliance Athena), dont l’offre documentaire est destinée aux chercheurs. Il organise la formation initiale des cadres des bibliothèques à travers l’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), et, en lien avec cette école, les réseaux de la formation continue des professionnels des bibliothèques et de l’information scientifique et technique (CRFCB, centres régionaux de formation aux carrières des bibliothèques, et URFIST, unitésrégionales de formation à l'information scientifique et technique). Il soutient le développement des services et des outils mutualisés en s’appuyant sur des opérateurs nationaux comme le Centre technique du livre de l’enseignement supérieur (CTLES) en matière de conservation, ou sur l’Agence bibliographique de l’enseignement supérieur (ABES), pour le signalement des collections et, dans le domaine des ressources électroniques, le portage des groupements de commande et la négociation des licences nationales. Dans le cadre de la bibliothèque scientifique numérique (BSN), le MENESR continue, à la suite de la politique amorcée en 2012, à favoriser la mutualisation des achats de ressources documentaires numériques, et à en faciliter l’accès.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p092-t485 pages=92 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2949,10 +2874,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 ACTION N° 13 0,8 %
 
-### Diffusion des savoirs et musées
-
 <!-- tableau id=p094-t539 pages=94 -->
-Diffusion des savoirs et musées
+- **Titre** : Diffusion des savoirs et musées
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2969,10 +2892,8 @@ Cette action comprend essentiellement des moyens consacrés :
 <!-- p. 95 -->
 <!-- entete-page: PLF 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 95 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t151 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3020,10 +2941,8 @@ Les crédits ouverts au titre des dépenses d’intervention, d’un montant de 
 
 ACTION N° 14 10,1 %
 
-### Immobilier
-
 <!-- tableau id=p096-t249 pages=96 -->
-Immobilier
+- **Titre** : Immobilier
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3042,10 +2961,8 @@ Cette stratégie est déclinée au niveau des sites et des établissements par l
 <!-- p. 97 -->
 <!-- entete-page: PLF 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 97 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p097-t151 pages=97 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3075,10 +2992,8 @@ Les crédits immobiliers sont imputés selon des modalités destinées à assure
 
 - au financement de constructions et/ou réhabilitations réalisées dans le cadre des CPER ou hors CPER et dont la maîtrise d’ouvrage est confiée à un opérateur ou une collectivité territoriale, · aux subventions de premier équipement versées aux établissements bénéficiaires d’une opération de construction et/ou réhabilitation, quel qu’en soit son maître d’ouvrage, · au financement de la part « investissement » des contrats de partenariat public-privé (PPP) dont le pouvoir adjudicateur est un opérateur. La dépense globale hors titre 2 de l’action Immobilier s’élève à 1 255,96 M€ en autorisations d’engagement (AE) et 1 141,92 M€ en crédits de paiement (CP) dont la ventilation par titre et par type d’opérations est présentée dans un tableau récapitulatif ci-après.
 
-### Ventilation de la dépense immobilière [en M€]
-
 <!-- tableau id=p097-t650 pages=97-98 -->
-Ventilation de la dépense immobilière [en M€]
+- **Titre** : Ventilation de la dépense immobilière [en M€]
 
 |  | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Opérations financières › AE | Opérations financières › CP | TOTAL PLF 2016 › AE | TOTAL PLF 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3158,10 +3073,8 @@ L’EPAURIF assurera, en 2016, essentiellement le parachèvement des dernières 
 
 ACTION N° 15 11,7 %
 
-### Pilotage et support du programme
-
 <!-- tableau id=p101-t308 pages=101 -->
-Pilotage et support du programme
+- **Titre** : Pilotage et support du programme
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3181,10 +3094,8 @@ Cette action comprend essentiellement les moyens consacrés :
 
 - au développement des technologies de l’information et de la communication au service des établissements.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p101-t550 pages=101 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3246,10 +3157,8 @@ Il s’agit principalement du financement au titre du protocole d’accord sur l
 
 ACTION N° 17 29,6 %
 
-### Recherche
-
 <!-- tableau id=p103-t310 pages=103 -->
-Recherche
+- **Titre** : Recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3269,10 +3178,8 @@ Les crédits destinés à la recherche universitaire sont alloués aux opérateu
 
 - l’alliance nationale des humanités, sciences humaines et sciences sociales (ATHENA) Les alliances ont vocation à améliorer la coordination entre les acteurs d'un même champ de recherche, et à bâtir une réflexion prospective de long terme. Elles ont pour objectifs d'accroître la performance, la visibilité, le rayonnement international et de valoriser la recherche française. Pour cela, elles favorisent les partenariats de recherche et les synergies entre les acteurs publics (organismes, universités et écoles) et privés du secteur, conçoivent des programmes thématiques de recherche et développement cohérents avec la stratégie nationale de recherche, participent à la construction de l'espace européen de la recherche et à la coordination des efforts de recherche publique à l'international. Elles participent également à l'élaboration de la programmation de l'Agence nationale de la recherche (ANR). A ces alliances s’ajoute une thématique liée à la recherche interdisciplinaire et transversale, parce que les problèmes et les nouvelles connaissances apparaissent le plus souvent aux interfaces entre disciplines étant donné la nature de plus en plus complexe des objets scientifiques. Cette action concernait, en 2014, 2 205 unités de recherche rassemblant 63 982 enseignants chercheurs et chercheurs et 20 974 autres personnels. 52 % de ces unités de recherche étaient associées à un organisme de recherche. En outre 278 écoles doctorales ont accueilli 75 606 doctorants.
 
-### La déclinaison selon la nomenclature des alliances est la suivante :
-
 <!-- tableau id=p103-t678 pages=103 -->
-La déclinaison selon la nomenclature des alliances est la suivante :
+- **Titre** : La déclinaison selon la nomenclature des alliances est la suivante :
 
 |  | Unités de recherche | % associé à un organisme de recherche | Enseignants chercheurs et chercheurs | IATOS (ingénieur, administratif, technique, ouvrier de services)et ITA (ingénieurs, techniciens et administratif) | Écoles doctorales | Doctorants |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3287,10 +3194,8 @@ La déclinaison selon la nomenclature des alliances est la suivante :
 <!-- p. 104 -->
 <!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p104-t182 pages=104 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3309,7 +3214,7 @@ Les crédits ouverts au PLF au titre des dépenses de fonctionnement autres que 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- tableau id=p104-t409 pages=104 -->
-La subvention pour charges de service public se décline de la manière suivante (en euros) :
+- **Titre** : La subvention pour charges de service public se décline de la manière suivante (en euros) :
 
 |  |  |  |
 | --- | --- | --- |
@@ -3335,10 +3240,9 @@ Les crédits prévus au PLF 2016 au titre des subventions pour charges de servic
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p105-t210 pages=105 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p105-t210 pages=105 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3386,8 +3290,8 @@ Au total, les ressources en provenance du programme 150 représentent 70,1 % des
 
 ### DE FILE
 
-<!-- tableau id=p107-t580 pages=107-108 lignes="ETP|ETPT" -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+<!-- tableau id=p107-t580 pages=107-108 lignes=ETP|ETPT -->
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3440,10 +3344,8 @@ La prévision des ETPT hors-plafond (25 277 ETPT) est en légère hausse (+2%) p
 <!-- p. 109 -->
 <!-- entete-page: PLF 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 109 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p109-t150 pages=109 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -3565,7 +3467,7 @@ Afin de leur permettre d’assurer l’ensemble de leurs missions, compétences 
 | 2011 | 9830445S | NOUVELLE-CALEDONIE | 22 907 184 | 22 907 184 | 208 | 28 868 782 | 444 033 | 27 535 573 | 1 765 240 | 129 | 2618 |
 | 2013 | 9840349G | POLYNESIE FRANCAISE | 23 539 737 | 23 539 737 | 199 | 27 828 455 | 280 324 | 26 530 838 | 1 671 817 | 142 | 3415 |
 
-* les données en italique ont été collectées dans le cadre de l’enquête « PAP 2016 ».
+- **Note** : * les données en italique ont été collectées dans le cadre de l’enquête « PAP 2016 ».
 <!-- /tableau -->
 
 Précision méthodologique sur le tableau ci-dessus
@@ -3591,10 +3493,9 @@ Fonds de roulement en nombre de jours de fonctionnement Le fonds de roulement ex
 
 Nombre total d’étudiants inscrits Les données sur les inscrits 2013 proviennent des systèmes d'informations de la direction de l’évaluation, de la prospective et de la performance (DEPP) et de la sous-direction des systèmes d’information et des études statistiques (SIES) du MENESR. 1) Système d’information SISE : enquêtes menées par la SIES auprès des universités, des écoles d'ingénieurs, des établissements d'enseignement supérieur non rattachés aux universités 2) Données sur les STS et CPGE collectées par  la DEPP (scolarité) 3) Enquêtes spécifiques aux ministères en charge de l’agriculture, de la santé, des affaires sociales et de la culture
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p113-t508 pages=113 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p113-t508 pages=113 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3612,7 +3513,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p114-t168 pages=114 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3629,7 +3530,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p114-t354 pages=114 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3648,8 +3549,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p114-t582 pages=114-115 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p114-t582 pages=114-115 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3676,10 +3578,8 @@ dépréciations d’actifs.
 <!-- p. 115 -->
 <!-- entete-page: PLF 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 115 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p115-t322 pages=115 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3775,15 +3675,14 @@ Les écoles d’ingénieurs EPSCP peuvent demander à bénéficier des responsab
 | 2010 | 0601223D | UT COMPIEGNE | 44 810 328 | 44 810 328 | 619 | 69 697 490 | 11 748 107 | 69 010 265 | 17 014 646 | 87 | 4 053 |
 | 2009 | 0101060Y | UT TROYES | 22 238 121 | 22 238 121 | 293 | 35 182 150 | 1 969 186 | 34 812 386 | 3 215 054 | 71 | 2 550 |
 
-* les données en italique ont été collectées dans le cadre de l’enquête « PAP 2016 ».
+- **Note** : * les données en italique ont été collectées dans le cadre de l’enquête « PAP 2016 ».
 <!-- /tableau -->
 
 Précision méthodologique sur le tableau ci-dessus : cf. partie « Universités et assimilés ».
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p117-t478 pages=117 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p117-t478 pages=117 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3806,7 +3705,7 @@ Cette évolution explique également pour partie la progression des dépenses de
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p118-t168 pages=118 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3823,7 +3722,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p118-t354 pages=118 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3842,8 +3741,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p118-t582 pages=118-119 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p118-t582 pages=118-119 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3870,10 +3770,8 @@ dépréciations d’actifs.
 <!-- p. 119 -->
 <!-- entete-page: PLF 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 119 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p119-t322 pages=119 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3962,10 +3860,9 @@ La tutelle de ces établissements est assurée dans la majeure partie des cas di
 <!-- p. 121 -->
 <!-- entete-page: PLF 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 121 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p121-t158 pages=121 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p121-t158 pages=121 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3989,7 +3886,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p121-t484 pages=121 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4006,7 +3903,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p121-t672 pages=121 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4028,8 +3925,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p122-t206 pages=122 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p122-t206 pages=122 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4054,10 +3952,8 @@ dépréciations d’actifs.
 | Total | 749 213 | 341 718 |  | 110 488 | 1 201 419 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p122-t598 pages=122 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4127,10 +4023,9 @@ On distingue, en outre, parmi les établissements de cette catégorie d’opéra
 
 -L’Agence de développement universitaire Drôme-Ardèche (ADUDA) a été créée par arrêté en 1994 pour 7 ans, a été prorogée à 2 reprises pour la même durée et arrivera à échéance le 30 avril 2015. Ce GIP est constitué de 7 membres : le département de la Drôme, le département de l’Ardèche, la ville de Valence, l’université Grenoble I, l’université Grenoble II, l’université Grenoble III et l’institut polytechnique de Grenoble. Il a pour objet le développement de l’enseignement supérieur et de la recherche en Drôme Ardèche et notamment sur le pôle valentinois. Le GIP est soumis aux règles comptables des EPIC et dispose d’un agent comptable. Ses ressources proviennent essentiellement des contributions des membres. Le commissaire du gouvernement du GIP est le recteur de l’académie de Grenoble. La gestion de ce GIP a été déconcentrée à ce recteur.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p124-t652 pages=124 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p124-t652 pages=124 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4147,7 +4042,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p125-t168 pages=125 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4164,7 +4059,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p125-t354 pages=125 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4183,8 +4078,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p125-t582 pages=125 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p125-t582 pages=125 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4204,10 +4100,8 @@ dépréciations d’actifs.
 <!-- p. 126 -->
 <!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p126-t138 pages=126 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4243,10 +4137,9 @@ Le ministère alloue à l’EPAURIF les crédits de fonctionnement et d’invest
 <!-- p. 127 -->
 <!-- entete-page: PLF 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 127 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p127-t172 pages=127 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p127-t172 pages=127 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4259,7 +4152,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p127-t347 pages=127 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4276,7 +4169,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p127-t534 pages=127 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4295,8 +4188,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p127-t760 pages=127 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p127-t760 pages=127 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4307,10 +4201,8 @@ dépréciations d’actifs.
 <!-- p. 128 -->
 <!-- entete-page: 128 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p128-t164 pages=128 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4331,10 +4223,9 @@ La loi fixe le principe d’une coordination territoriale de la politique de for
 
 Université fédérale de Toulouse Midi-Pyrénées, Sorbonne Universités, Université confédérale Léonard de Vinci, Lille Nord de France et HESAM Université. Un dernier texte devrait être publié d’ici la fin de l’année : l’Université Bretagne Loire. Les COMUE ont la qualité d’opérateurs de l’État depuis le 1er janvier 2015. Aucune COMUE ne dispose à ce jour des responsabilités et compétences élargies. Pour en bénéficier chaque établissement doit en faire la demande, par délibération de son conseil d’administration approuvée par arrêté conjoint du ministre chargé du budget et du ministre chargé de l’enseignement supérieur. La COMUE Lille Nord de France pourrait être la première COMUE à passer aux RCE, dans le courant de l’année 2016. La tutelle, au travers du contrôle budgétaire et de légalité, est assurée par le recteur chancelier du siège de la COMUE.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p129-t336 pages=129 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p129-t336 pages=129 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4350,7 +4241,7 @@ La création des Comue ayant été progressive, au cours de l’année 2015, les
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p129-t574 pages=129 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4368,10 +4259,8 @@ Compte de résultat (en milliers d’euros)
 <!-- p. 130 -->
 <!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p130-t138 pages=130 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4481,7 +4370,7 @@ Permettre la réussite de tous les étudiants, quelle que soit la situation de l
 ### INDICATEUR 1.1 Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p136-t526 pages=136 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4530,7 +4419,7 @@ La loi ESR du 22 juillet 2013 a introduit de nouvelles dispositions dans le Code
 ### INDICATEUR 1.2 Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p137-t755 pages=137-138 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4559,7 +4448,7 @@ La réforme des aides directes, mise en œuvre à partir de la rentrée 2013, a 
 ### INDICATEUR 1.3 Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
 <!-- tableau id=p138-t615 pages=138 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4590,7 +4479,7 @@ Plusieurs facteurs d’explication sont possibles : la proportion de sorties du 
 ### INDICATEUR 1.4 Pourcentage d'étudiants boursiers en Classes Préparatoires aux Grandes Ecoles
 
 <!-- tableau id=p139-t384 pages=139 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4637,7 +4526,7 @@ Depuis quelques années, dans le domaine de la restauration, le réseau des œuv
 ### INDICATEUR 2.1 Couverture des besoins en logements pour les étudiants boursiers
 
 <!-- tableau id=p140-t724 pages=140 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4668,7 +4557,7 @@ Le développement du logement étudiant est une priorité en matière de vie ét
 ### INDICATEUR 2.2 Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p141-t643 pages=141 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4694,7 +4583,7 @@ Les efforts qualitatifs sur le logement et la restauration universitaires seront
 ### INDICATEUR 2.3 Taux de couverture des dépenses d'hébergement et de restauration par des ressources propres
 
 <!-- tableau id=p142-t267 pages=142 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4767,7 +4656,7 @@ Les programmes prioritaires de prévention et d’éducation à la santé (dans 
 ### INDICATEUR 3.1 Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel
 
 <!-- tableau id=p144-t171 pages=144 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4803,10 +4692,8 @@ L’augmentation du nombre de centre de santé et la généralisation des consul
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p145-t255 pages=145 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4817,10 +4704,8 @@ L’augmentation du nombre de centre de santé et la généralisation des consul
 | Total | 324 020 873 | 20 500 000 | 2 101 902 421 | 95 220 167 | 2 541 643 461 | 2 500 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p145-t428 pages=145 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4836,10 +4721,8 @@ L’augmentation du nombre de centre de santé et la généralisation des consul
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p146-t255 pages=146 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4850,10 +4733,8 @@ L’augmentation du nombre de centre de santé et la généralisation des consul
 | Total | 326 662 788 | 20 500 000 | 2 063 289 318 | 95 220 167 | 2 505 672 273 | 4 500 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p146-t427 pages=146 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4867,10 +4748,8 @@ L’augmentation du nombre de centre de santé et la généralisation des consul
 <!-- p. 147 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 147 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p147-t237 pages=147 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -4899,10 +4778,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p148-t352 pages=148 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p148-t352 pages=148 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -4919,10 +4797,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- p. 149 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 149 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p149-t147 pages=149 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p149-t147 pages=149 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -4937,10 +4814,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p150-t224 pages=150 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4954,7 +4829,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p150-t465 pages=150 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4963,7 +4838,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p150-t560 pages=150 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4996,10 +4871,9 @@ Partant du constat que le besoin immobilier universitaire n’était plus la cr�
 
 À ce stade d’avancement des négociations des CPER 2015-2020, l’enveloppe contractualisée par l’État pour l’enseignement supérieur s’élève à 990,25 M€ pour les programmes 150 et 231 (auxquels s’ajoutent les contrats concernant la Polynésie française et la Nouvelle-Calédonie pour un montant de 8 M€). Environ 9 % (91,65 M€) de ces crédits relèvent du programme 231 pour des opérations concernant le logement étudiant, le reste (898,61 M€) relevant du programme 150 pour des opérations immobilières universitaires. L’enveloppe d’AE disponible pour 2015 (20 M€) permettra d’atteindre un taux d’exécution de 22 % en fin d’année. Pour cette première année d’exécution, la couverture en CP des AE ouvertes sur le programme 231 est de 25 % (5,13 M€). Pour l’année 2016, les CPER 2015-2020 représenteront 20,5 M€ en AE et de 15,38 M€ en CP sur le programme 231. NB : Les montants inscrits au titre de la génération de CPER 2015-2020 sont présentés dans le cadre du PAP sous réserve des modifications éventuelles qui pourraient intervenir dans le cadre de la finalisation du processus de contractualisation (signature des derniers contrats, avenants, harmonisation des enveloppes).
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p151-t356 pages=151 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p151-t356 pages=151 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -5019,29 +4893,25 @@ SUBVENTIONS AUX OPÉRATEURS
 | Total des subventions pour charges de service public | 297 816 | 297 816 |
 | Total des dotations en fonds propres | 95 220 | 45 220 |
 | Total des transferts | 48 780 | 48 780 |
-<!-- /tableau -->
 
-NB : outre le réseau des œuvres universitaires et scolaires (opérateurs rattachés à titre principal au programme 231), les crédits inscrits au programme en titre 3 (catégorie 32) financent également les écoles et formations d’ingénieurs, les universités ainsi que les autres opérateurs de l’enseignement supérieur, au titre du volet vie étudiante des contrats pluriannuels signés par ces établissements avec l’État. À cet égard, certains dispositifs exécutés en catégorie 32 ne peuvent donner lieu à une répartition entre type d’opérateurs dès le projet annuel de performance, à l’instar des crédits versés aux établissements d’enseignement supérieur au titre des mesures d’accompagnement pour les étudiants handicapés (7 M€) et du financement de la mise en accessibilité des locaux (16 M€).
+- **Note** : outre le réseau des œuvres universitaires et scolaires (opérateurs rattachés à titre principal au programme 231), les crédits inscrits au programme en titre 3 (catégorie 32) financent également les écoles et formations d’ingénieurs, les universités ainsi que les autres opérateurs de l’enseignement supérieur, au titre du volet vie étudiante des contrats pluriannuels signés par ces établissements avec l’État. À cet égard, certains dispositifs exécutés en catégorie 32 ne peuvent donner lieu à une répartition entre type d’opérateurs dès le projet annuel de performance, à l’instar des crédits versés aux établissements d’enseignement supérieur au titre des mesures d’accompagnement pour les étudiants handicapés (7 M€) et du financement de la mise en accessibilité des locaux (16 M€).
+<!-- /tableau -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p152-t191 pages=152 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 28 467 785 |  | 2 505 649 477 | 2 515 818 836 | 18 298 426 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p152-t345 pages=152 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -5053,10 +4923,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 2 489 218 461 | 65 375 000 | 7 848 426 |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p152-t564 pages=152 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -5078,10 +4946,8 @@ NB : Les montants inscrits au titre de la génération de CPER 2015-2020 sont pr
 
 ACTION N° 01 83,2 %
 
-### Aides directes
-
 <!-- tableau id=p153-t222 pages=153 -->
-Aides directes
+- **Titre** : Aides directes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -5099,10 +4965,8 @@ Le dispositif d’aides sociales en faveur des étudiants a fait l’objet d’u
 
 - d’aides spécifiques (ex Fonds national d’aide d’urgence) : les étudiants peuvent, en cas de difficultés graves, bénéficier d’une aide spécifique attribuée par un interlocuteur unique, les centres régionaux des œuvres universitaires et scolaires (CROUS). Ce dispositif national, géré par les CROUS selon des critères identiques sur tout le territoire, répond à la fois aux étudiants qui rencontrent ponctuellement de graves difficultés financières, et à ceux qui doivent faire face à des difficultés pérennes, comme la rupture familiale ou une situation d’indépendance avérée.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p153-t684 pages=153 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5203,10 +5067,8 @@ Il est prévu, au titre du remboursement de prêts d’honneur, le rattachement 
 
 ACTION N° 02 10,8 %
 
-### Aides indirectes
-
 <!-- tableau id=p156-t476 pages=156 -->
-Aides indirectes
+- **Titre** : Aides indirectes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -5223,10 +5085,8 @@ Cette action concerne essentiellement le logement étudiant et la restauration u
 <!-- p. 157 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 157 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p157-t151 pages=157 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5288,10 +5148,8 @@ Dans le cadre du contrat de projet État-régions, il est prévu le rattachement
 
 ACTION N° 03 2,4 %
 
-### Santé des étudiants et activités associatives, culturelles et sportives
-
 <!-- tableau id=p158-t435 pages=158 -->
-Santé des étudiants et activités associatives, culturelles et sportives
+- **Titre** : Santé des étudiants et activités associatives, culturelles et sportives
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -5306,10 +5164,8 @@ La santé des étudiants constitue une dimension importante de l’intégration 
 
 Par ailleurs, le temps des études doit être aussi celui du développement personnel. Ainsi, il est important d’aider les étudiants à devenir acteurs de la vie culturelle universitaire en accompagnant notamment leurs projets artistiques. Des établissements ont créé des services culturels chargés à la fois de proposer des activités culturelles et artistiques sur le site même de l’université, mais aussi de faciliter l’accès aux institutions culturelles locales grâce à une politique de partenariat. La circulaire du 23 juillet 2015 relative à la mise en œuvre d’une période de césure au cours des formations relevant de l’enseignement supérieur, offre aux étudiants qui le souhaitent la possibilité de réaliser une période de césure pendant leur parcours tout en conservant leur statut d’étudiant, pendant une période pouvant aller de 6 mois à un an afin de vivre une expérience personnelle, professionnelle ou d’engagement, en France ou à l’étranger. Elle contribue à la maturation des choix d’orientation, au développement personnel, à l’acquisition de compétences nouvelles. Enfin, les établissements d’enseignement supérieur sont dotés de services d’activités physiques et sportives ainsi que d’associations sportives qui offrent une palette d’activités collectives ou individuelles et encouragent les étudiants à la pratique sportive de loisir ou de compétition.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p159-t362 pages=159 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5387,10 +5243,8 @@ Le montant des transferts aux autres acteurs de cette action s’élève à 8,25
 
 ACTION N° 04 3,6 %
 
-### Pilotage et animation du programme
-
 <!-- tableau id=p161-t434 pages=161 -->
-Pilotage et animation du programme
+- **Titre** : Pilotage et animation du programme
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -5411,10 +5265,8 @@ Le prochain contrat d’objectifs et de performance (2016-2020) de l’opérateu
 <!-- p. 162 -->
 <!-- entete-page: 162 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p162-t151 pages=162 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5442,10 +5294,9 @@ Cette enveloppe de 2,63 M€ inscrite en dotations en fonds propres pour le CNOU
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p163-t210 pages=163 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p163-t210 pages=163 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5463,10 +5314,8 @@ Les subventions pour charges de service public retracées ci-dessus sont celles 
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p163-t598 pages=163 -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT › Réseau des oeuvres universitaires et scolaires | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond › 11 896 12 028 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond › 88 47 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés › 88 47 | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5480,10 +5329,8 @@ DE FILE
 <!-- p. 164 -->
 <!-- entete-page: 164 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2016 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p164-t150 pages=164 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -5575,10 +5422,9 @@ Le taux de couverture des dépenses par les ressources propres devrait atteindre
 
 En ce qui concerne les investissements, le réseau des œuvres oriente sa politique vers la construction de nouvelles structures au plus près des étudiants, la réhabilitation des structures existantes et les projets de mise aux normes et de modernisation de l’outil de production.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p167-t208 pages=167 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p167-t208 pages=167 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5598,14 +5444,14 @@ FINANCEMENT DE L’ÉTAT
 | 224 / Transmission des savoirs et démocratisation de la culture | 28 465 | 28 450 |  |  |  |  |
 | › Transferts | 28 465 | 28 450 |  |  |  |  |
 | Total | 450 270 | 449 369 | 419 799 | 419 799 | 418 969 | 368 969 |
-<!-- /tableau -->
 
-NB : en complément des subventions pour charges de service public du MENESR (programme 231), le réseau des œuvres universitaires et scolaires a bénéficié en 2015 d’autres subventions pour charges de service public en provenance d’autres ministères, notamment le ministère de la culture (29,66 M€), le MENESR au titre du programme 214 « Soutien de la politique de l'éducation nationale » (26,04 M€), le ministère du travail (1 M€).
+- **Note** : en complément des subventions pour charges de service public du MENESR (programme 231), le réseau des œuvres universitaires et scolaires a bénéficié en 2015 d’autres subventions pour charges de service public en provenance d’autres ministères, notamment le ministère de la culture (29,66 M€), le MENESR au titre du programme 214 « Soutien de la politique de l'éducation nationale » (26,04 M€), le ministère du travail (1 M€).
+<!-- /tableau -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p167-t606 pages=167 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -5625,7 +5471,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 168 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p168-t130 pages=168 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -5756,8 +5602,9 @@ Les autres ressources se composent comme suit :
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p170-t756 pages=170-171 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p170-t756 pages=170-171 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5931,7 +5778,7 @@ CROUS : les CROUS consacrent 7,95 M€ aux dépenses d’investissement dont la 
 - 0,02 M€ pour le remboursement de dépôts de garantie.
 
 <!-- tableau id=p174-t649 pages=174-175 -->
-Les dépenses d’investissement globales prévues à hauteur de 203,37 M€ sont financées comme suit :
+- **Titre** : Les dépenses d’investissement globales prévues à hauteur de 203,37 M€ sont financées comme suit :
 
 |  |  |
 | --- | --- |
@@ -5949,10 +5796,8 @@ Les dépenses d’investissement globales prévues à hauteur de 203,37 M€ son
 
 L’apport des CROUS dans le financement des investissements est d’environ 19,58 % (hors dépôts de garantie).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p175-t302 pages=175 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -6070,7 +5915,7 @@ La présence de la science française au meilleur niveau international se manife
 ### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p181-t529 pages=181 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6107,7 +5952,7 @@ Les opérateurs de recherche du programme 172 produisent des connaissances qui p
 ### INDICATEUR 2.1 Part des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p183-t556 pages=183 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6131,7 +5976,7 @@ La valeur de cet indicateur subit ces dernières années une baisse sensible qui
 ### INDICATEUR 2.2 Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p184-t480 pages=184 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6153,7 +5998,7 @@ La part des contrats de recherche passés avec des entreprises dans les ressourc
 ### INDICATEUR 2.3 Mesures de l'impact du crédit d'impôt recherche (CIR)
 
 <!-- tableau id=p185-t422 pages=185 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Dépenses de R&D privée supplémentaires par euro de crédit d'impôt recherche | Unité ratio | 2013 Réalisation › >=1 | 2014 Réalisation › >=1 | 2015 Prévision PAP 2015 › >=1 | 2015 Prévision actualisée › >=1 | 2016 Prévision › >=1 | 2017 Cible › >=1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6226,7 +6071,7 @@ Le troisième indicateur (3.3) élargit l’observation au-delà des opérateurs
 ### INDICATEUR 3.1 Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne
 
 <!-- tableau id=p188-t271 pages=188 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6259,7 +6104,7 @@ Pendant la période couvrant le 7èmePCRD (2007-2013), la participation des opé
 ### INDICATEUR 3.2 Part du PCRD attribuée à des équipes françaises
 
 <!-- tableau id=p189-t488 pages=189 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6285,7 +6130,7 @@ Cependant, en cette période de transition vers Horizon 2020, porteuse de nombre
 ### INDICATEUR 3.3 Part des articles co-publiés avec un pays membre de l'Union européenne (UE 28) dans les articles des opérateurs du programme
 
 <!-- tableau id=p190-t220 pages=190 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6320,7 +6165,7 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 ### INDICATEUR 4.1 Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires
 
 <!-- tableau id=p191-t479 pages=191 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6348,7 +6193,7 @@ Des mesures en faveur de l'attractivité sont inscrites dans le projet de loi re
 ### INDICATEUR 4.2 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- tableau id=p192-t254 pages=192 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6376,10 +6221,8 @@ La progression de l’indicateur traduit la politique de partenariat avec les pa
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p193-t255 pages=193 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6400,10 +6243,8 @@ La progression de l’indicateur traduit la politique de partenariat avec les pa
 <!-- p. 194 -->
 <!-- entete-page: 194 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p194-t256 pages=194 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6426,10 +6267,8 @@ La progression de l’indicateur traduit la politique de partenariat avec les pa
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p195-t255 pages=195 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -6450,10 +6289,8 @@ La progression de l’indicateur traduit la politique de partenariat avec les pa
 <!-- p. 196 -->
 <!-- entete-page: 196 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p196-t256 pages=196 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -6474,10 +6311,8 @@ La progression de l’indicateur traduit la politique de partenariat avec les pa
 <!-- p. 197 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 197 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p197-t237 pages=197 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -6502,10 +6337,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p198-t352 pages=198 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p198-t352 pages=198 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -6523,10 +6357,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p199-t224 pages=199 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6554,7 +6386,7 @@ La France est membre de plusieurs organisations scientifiques internationales, d
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p200-t164 pages=200 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6563,7 +6395,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p200-t258 pages=200 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6604,10 +6436,9 @@ Le montant prévu au titre des CPER intègre les contrats de développement des 
 
 Tous les CPER n’étant pas signés au moment de la rédaction du PAP, le montant engagé par les organismes de recherche au titre des opérations de recherche n’est pas déterminé à ce jour.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p201-t231 pages=201-202 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p201-t231 pages=201-202 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -6663,20 +6494,16 @@ Note : une partie des crédits ouverts sur l’action 1 du programme 172 est ins
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p203-t187 pages=203 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 715 479 057 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 6 265 125 852 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 6 373 649 118 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 542 191 261 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p203-t341 pages=203 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6686,10 +6513,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 6 268 930 968 125 353 731 97 824 871 314 368 191
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p203-t564 pages=203 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -6705,10 +6530,8 @@ Sur le programme 172, sont concernés par des restes à payer fin 2015 les trans
 
 ACTION N° 01 2,4 %
 
-### Pilotage et animation
-
 <!-- tableau id=p204-t222 pages=204 -->
-Pilotage et animation
+- **Titre** : Pilotage et animation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -6729,10 +6552,8 @@ Le ministère contribue à ces différentes missions par le financement de diver
 <!-- p. 205 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 205 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p205-t151 pages=205 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6885,10 +6706,8 @@ Les dispositifs de CST financés par le MESR sont les suivants :
 
 ACTION N° 02 9,3 %
 
-### Agence nationale de la recherche
-
 <!-- tableau id=p208-t702 pages=208 -->
-Agence nationale de la recherche
+- **Titre** : Agence nationale de la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -6901,10 +6720,8 @@ L’Agence nationale de la recherche (ANR) oriente son action vers les établiss
 <!-- p. 209 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 209 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p209-t373 pages=209 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6921,10 +6738,8 @@ L’ANR fait l’objet d’une présentation spécifique dans le volet « opéra
 
 ACTION N° 11 1,0 %
 
-### Recherches interdisciplinaires et transversales
-
 <!-- tableau id=p209-t598 pages=209 -->
-Recherches interdisciplinaires et transversales
+- **Titre** : Recherches interdisciplinaires et transversales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -6937,10 +6752,8 @@ La démarche scientifique porte en soi le besoin de croisements et d’interacti
 <!-- p. 210 -->
 <!-- entete-page: 210 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p210-t151 pages=210 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6957,10 +6770,8 @@ Les opérateurs du programme bénéficiaires d’une subvention pour charges de 
 
 ACTION N° 12 2,4 %
 
-### Diffusion, valorisation et transfert des connaissances et des technologies
-
 <!-- tableau id=p210-t359 pages=210 -->
-Diffusion, valorisation et transfert des connaissances et des technologies
+- **Titre** : Diffusion, valorisation et transfert des connaissances et des technologies
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -6970,10 +6781,8 @@ Diffusion, valorisation et transfert des connaissances et des technologies
 
 L’internationalisation de la recherche accélérée notamment par les dispositifs numériques de diffusion des publications scientifiques, ainsi que le besoin de mesure des résultats de la science, confèrent à l’IST un rôle stratégique. La place prise par les publications scientifiques dans le système d’évaluation de la recherche, l’accélération des phénomènes de transfert des connaissances, l’explosion des coûts d’accès aux revues et la nécessité d’une coordination entre opérateurs ont incité le MENESR à mettre en place en 2011 un outil de pilotage partagé de l’ensemble des problématiques de l’IST en France : la Bibliothèque scientifique numérique (BSN) (voir supra). Dans le cadre de ce dispositif, le MENESR et ses opérateurs poursuivent une politique de mutualisation d’actions en IST, avec le même objectif d’offrir aux chercheurs une information scientifique et technique toujours aussi fiable mais plus complète, mieux partagée, pérenne et à des coûts mieux maîtrisés, contribuant ainsi à produire une meilleure science. Ainsi, plusieurs actions majeures ont été ou sont en cours de réalisation. La plus emblématique est le marché d’abonnements aux revues Elsevier sous la forme d’une licence nationale sur 5 années (2013-2018) qui offre de multiples avantages et innovations : égalité d’accès aux résultats de la recherche à tous les chercheurs en France, meilleur ratio coûts/efficacité, prise en compte de l’ « open access », équité accrue dans la répartition des contributions entre les établissements bénéficiaires. Le financement de la part mutualisée de ce marché est positionné sur l’action 1 du programme à partir de 2016.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p210-t670 pages=210 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6995,10 +6804,8 @@ Les opérateurs du programme bénéficiaires d’une subvention pour charges de 
 
 ACTION N° 13 3,7 %
 
-### Grandes infrastructures de recherche
-
 <!-- tableau id=p211-t276 pages=211 -->
-Grandes infrastructures de recherche
+- **Titre** : Grandes infrastructures de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -7013,10 +6820,8 @@ La DGRI est chargée de la déclinaison de la politique gouvernementale dans le 
 <!-- p. 212 -->
 <!-- entete-page: 212 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p212-t164 pages=212 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7034,7 +6839,7 @@ Dépenses de fonctionnement : subventions pour charges de service public (titre 
 Bien que partie intégrante des subventions pour charges de service public des opérateurs du programme, les crédits destinés aux très grandes infrastructures de recherches (TGIR) font l’objet d’un pilotage et d’un suivi particuliers (voir supra).
 
 <!-- tableau id=p212-t434 pages=212-213 -->
-La part des subventions pour charges de service public des opérateurs du programme destinée au financement des TGIR, et relevant de ce fait de l’action 13, est explicitée dans le tableau qui suit :
+- **Titre** : La part des subventions pour charges de service public des opérateurs du programme destinée au financement des TGIR, et relevant de ce fait de l’action 13, est explicitée dans le tableau qui suit :
 
 |  |  |
 | --- | --- |
@@ -7106,10 +6911,8 @@ Les financements de GENCI pour l’année 2016 sont prévus à 30,000 M€. Ses 
 
 ACTION N° 14 12,5 %
 
-### Moyens généraux et d'appui à la recherche
-
 <!-- tableau id=p214-t224 pages=214 -->
-Moyens généraux et d'appui à la recherche
+- **Titre** : Moyens généraux et d'appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -7121,10 +6924,8 @@ Cette action concerne les moyens que les opérateurs de recherche doivent admini
 
 Cette action représente les coûts indirects qui ne sont pas a priori imputables à un domaine de recherche particulier.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p214-t403 pages=214 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7141,10 +6942,8 @@ Les opérateurs du programme bénéficiaires d’une subvention pour charges de 
 
 ACTION N° 15 19,4 %
 
-### Recherches scientifiques et technologiques en sciences de la vie et de la santé
-
 <!-- tableau id=p214-t715 pages=214 -->
-Recherches scientifiques et technologiques en sciences de la vie et de la santé
+- **Titre** : Recherches scientifiques et technologiques en sciences de la vie et de la santé
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -7157,10 +6956,8 @@ Face aux perspectives ouvertes par le décryptage des génomes et à l’enjeu m
 <!-- p. 215 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 215 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p215-t445 pages=215 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7241,10 +7038,8 @@ Le budget consolidé de l’Institut Curie (hôpital, services institutionnels, 
 
 ACTION N° 16 15,7 %
 
-### Recherches scientifiques et technologiques en sciences et techniques de l'information
-
 <!-- tableau id=p217-t598 pages=217 -->
-Recherches scientifiques et technologiques en sciences et techniques de l'information
+- **Titre** : Recherches scientifiques et technologiques en sciences et techniques de l'information
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -7261,10 +7056,8 @@ L’alliance ALLISTENE (sciences et technologies du numérique) est un lieu de c
 
 Les principaux opérateurs de cette action sont le CNRS, l’INRIA et le CEA.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p218-t289 pages=218 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7295,10 +7088,8 @@ Centre de l’UNESCO, le CIMPA est une association internationale créée à Nic
 
 ACTION N° 17 9,6 %
 
-### Recherches scientifiques et technologiques dans le domaine de l'énergie
-
 <!-- tableau id=p218-t711 pages=218 -->
-Recherches scientifiques et technologiques dans le domaine de l'énergie
+- **Titre** : Recherches scientifiques et technologiques dans le domaine de l'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -7311,10 +7102,8 @@ Cette action a pour objectifs tout autant le développement des connaissances su
 <!-- p. 219 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 219 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p219-t482 pages=219 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7362,10 +7151,8 @@ Au niveau européen, l’ESRF est complémentaire des autres sources nationales 
 
 ACTION N° 18 17,5 %
 
-### Recherches scientifiques et technologiques dans le domaine de l'environnement
-
 <!-- tableau id=p220-t669 pages=220 -->
-Recherches scientifiques et technologiques dans le domaine de l'environnement
+- **Titre** : Recherches scientifiques et technologiques dans le domaine de l'environnement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -7390,10 +7177,8 @@ Cette action inclut également les programmes et infrastructures de recherche ai
 
 Ces enjeux sont principalement liés aux instrumentations de pointe comme celles portées par l’Observatoire européen austral (European Southern Observatory – ESO ; organisation internationale) dont le futur projet phare est le très grand télescope à construire au Chili, l’E-ELT (European Extremely Large Telescope). Elle repose également sur d’autres très grandes infrastructures de recherche nationales ou bi-latérales pour toutes les observations en astronomie et astrophysique. Le principal opérateur est le CNRS.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p221-t680 pages=221 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7427,10 +7212,8 @@ Le CEPMMT (European Centre for Medium-Range Weather Forecasts, ou ECMWF) est une
 
 ACTION N° 19 6,5 %
 
-### Recherches scientifiques et technologiques en sciences humaines et sciences sociales
-
 <!-- tableau id=p222-t618 pages=222 -->
-Recherches scientifiques et technologiques en sciences humaines et sciences sociales
+- **Titre** : Recherches scientifiques et technologiques en sciences humaines et sciences sociales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -7443,10 +7226,8 @@ Les sciences humaines et sociales (SHS) sont indispensables pour comprendre les 
 <!-- p. 223 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 223 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p223-t249 pages=223 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7468,10 +7249,9 @@ Dotation allouée à une association Centre pour la recherche économique et ses
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p224-t210 pages=224 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p224-t210 pages=224 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7479,18 +7259,16 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Dotations en fonds propres | 1 571 | 1 571 |  |  |
 | Transferts | 637 154 | 642 034 | 664 395 | 669 275 |
 | Total | 5 876 303 | 5 881 183 | 5 847 052 | 5 851 932 |
-<!-- /tableau -->
 
-Note : une partie des crédits ouverts sur l’action 1 du programme 172 est inscrite en subventions pour charges de service public mais ne peut toutefois être rattachée en totalité à des opérateurs précis au stade du projet de loi de finances. Ceci est lié à l’impossibilité de savoir à l’avance à quels opérateurs ces crédits, qui correspondent à de nombreuses subventions ponctuelles, seront effectivement versés. Pour cette raison, il existe un écart entre la somme des subventions pour charges de service public versées par le programme 172 et les montants recensés dans le tableau des financementsdes opérateurs présenté dans la justification au premier euro.
+- **Note** : une partie des crédits ouverts sur l’action 1 du programme 172 est inscrite en subventions pour charges de service public mais ne peut toutefois être rattachée en totalité à des opérateurs précis au stade du projet de loi de finances. Ceci est lié à l’impossibilité de savoir à l’avance à quels opérateurs ces crédits, qui correspondent à de nombreuses subventions ponctuelles, seront effectivement versés. Pour cette raison, il existe un écart entre la somme des subventions pour charges de service public versées par le programme 172 et les montants recensés dans le tableau des financementsdes opérateurs présenté dans la justification au premier euro.
+<!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p224-t499 pages=224-225 lignes=ETP|ETPT -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7536,10 +7314,8 @@ DE FILE
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p225-t474 pages=225 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -7585,10 +7361,9 @@ L’Académie compte 298 membres dont 133 émérites au 1er janvier 2015.
 
 En 2014, elle a publié un rapport sur la « Renaissance de l’industrie ». De plus, il faut signaler le lancement de l’émission « Future » sur la chaîne de télévision Arte, dont l’Académie des technologies est coproductrice.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p226-t555 pages=226 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p226-t555 pages=226 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7607,7 +7382,7 @@ Relevant de l’action 1 « Pilotage et animation » du programme, la subvention
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p227-t168 pages=227 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -7624,7 +7399,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p227-t354 pages=227 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -7658,8 +7433,9 @@ Les dépenses d’investissement, d’un montant de 0,070 M€ (- 0,075 M€) so
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p228-t194 pages=228 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p228-t194 pages=228 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7671,10 +7447,8 @@ dépréciations d’actifs.
 | Total | 507 | 1 025 |  | 70 | 1 602 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p228-t342 pages=228 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7720,10 +7494,9 @@ L’ANR est également l’opérateur en charge du programme « Écosystèmes d�
 
 Au total, l’ANR a donc vocation à assurer la gestion de 26,6  milliards d’euros issus des deux vagues de PIA et de la partie « participations financières de l’État » relative au plan Campus.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p229-t458 pages=229 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p229-t458 pages=229 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7746,7 +7519,7 @@ Par ailleurs, la dotation d’intervention de l’agence est stable en autorisat
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p230-t168 pages=230 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -7763,7 +7536,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p230-t354 pages=230 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -7787,8 +7560,9 @@ Les dépenses du budget de gestion correspondant aux trois enveloppes de personn
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p231-t194 pages=231 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p231-t194 pages=231 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7802,10 +7576,8 @@ dépréciations d’actifs.
 
 Avertissement méthodologique : ce tableau ne retrace pas les dépenses de l’opérateur par destination ; il reflète le niveau prévisionnel des nouveaux engagements sur appel à projet dans le cadre du plan d’action 2015, et leur ventilation par grande composante thématique d’intervention de l’ANR.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p231-t387 pages=231 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7825,7 +7597,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p231-t612 pages=231 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits consommés | Prévision de consommation en 2015 (2) › Crédits engagés | Prévision de consommation en 2015 (2) › Crédits consommés | Prévision de consommation en 2016 (3) › Crédits engagés | Prévision de consommation en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7840,7 +7612,7 @@ En tant qu’opérateur intermédiaire (en milliers d’euros)
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
 <!-- tableau id=p232-t148 pages=232 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2014 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits consommés | Prévision de consommation en 2015 (2) › Crédits engagés | Prévision de consommation en 2015 (2) › Crédits consommés | Prévision de consommation en 2016 (3) › Crédits engagés | Prévision de consommation en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7882,10 +7654,9 @@ Afin de remplir ses missions de service public et d’appui technique, le BRGM d
 <!-- p. 233 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 233 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p233-t456 pages=233 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p233-t456 pages=233 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7909,7 +7680,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p234-t168 pages=234 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -7926,7 +7697,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p234-t354 pages=234 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -7969,8 +7740,9 @@ Le montant de la subvention pour charges de service public au titre du programme
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p236-t278 pages=236 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p236-t278 pages=236 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7984,10 +7756,8 @@ dépréciations d’actifs.
 | Total | 68 140 | 69 839 | 0 | 7 570 | 145 549 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p236-t460 pages=236 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8007,7 +7777,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p236-t685 pages=236 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -8052,10 +7822,9 @@ Dans le cadre des lois de programmation militaire, la direction des applications
 
 Dans le cadre de la mise en place des communautés d’université et établissement (COMUE) instituées par la loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, le CEA est membre fondateur de la COMUE « Université Paris Saclay » et partenaire renforcé de la COMUE « Université Grenoble-Alpes ». Le CEA est membre fondateur de quatre alliances nationales de recherche dans les domaines de l’énergie (ANCRE dont l'administrateur général du CEA a été président de 2011 à 2013), des sciences de la vie et de la santé (AVIESAN), des sciences et techniques numériques (ALLISTENE) et des sciences de l’environnement (ALLENVI). Il a également rejoint l’alliance thématique des sciences humaines et sociales (ATHENA) en juillet 2014.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p238-t370 pages=238 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p238-t370 pages=238 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8076,7 +7845,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p238-t659 pages=238 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -8096,7 +7865,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 239 -->
 
 <!-- tableau id=p239-t156 pages=239 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -8189,8 +7958,9 @@ Le plafond d’emplois proposé au PLF 2016 est stable au regard de celui de 201
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p241-t614 pages=241 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p241-t614 pages=241 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8210,10 +7980,8 @@ dépréciations d’actifs.
 <!-- p. 242 -->
 <!-- entete-page: 242 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p242-t138 pages=242 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8231,7 +7999,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p242-t338 pages=242 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -8245,7 +8013,7 @@ Ces chiffres sont repris des RAP 2014. (2)  Prévision du montant des crédits e
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
 <!-- tableau id=p242-t485 pages=242 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -8273,10 +8041,9 @@ L’activité de l’établissement s’articule désormais autour de 4 axes for
 
 Cette vision se trouve déclinée dans le contrat d’objectifs et de performance 2014-2018 et dans le document d’orientation scientifique intitulé « Objectifs de stratégie scientifique et partenariale» (OSSP), respectivement approuvés par le conseil d’administration (CA) du CIRAD réuni le 15 avril et le 26 juin 2014. L’établissement compte 34 unités de recherche, dont 23 unités mixtes, rattachées à trois départements scientifiques (« systèmes biologiques » ; « performances des systèmes de production et de transformation tropicaux » ; « environnements et sociétés »). A partir de 12 délégations en France métropolitaine, dans l’Outre-mer français et à l’étranger, l’organisme mène des activités de coopération avec plus de 90 pays (Afrique et Océan indien, Amérique du Sud et Caraïbes, Asie et Pacifique Sud). Le CIRAD a défini sa stratégie géopartenariale en s’appuyant sur des dispositifs de recherche et d’enseignement en partenariats. L'Outre-mer français représente une part importante de son activité, le Centre contribuant au développement économique par l'appui à l'agriculture locale et la conduite d’activités scientifiques à vocation internationale dans l’ensemble des DROM-COM (Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie française et Réunion). La recherche d’une collaboration plus étroite entre le CIRAD et l’INRA, élargie à quatre établissements d’enseignement supérieur (Montpellier SupAgro, École nationale vétérinaire de Toulouse, Agro-Campus Ouest et Agro-ParisTech) s’est traduite par la mise en place, en mai 2009, d’un consortium national pour l'agriculture, l'alimentation, la santé animale et l'environnement : Agreenium. Le consortium, qui a pour mission de renforcer les capacités d’action de la recherche et de la formation agronomique française au niveau international, a été remplacé par l’Institut agronomique, vétérinaire et forestier de France (IAVFF) le 31 mars 2015. L’adhésion du CIRAD au nouvel institut, qui poursuit l’ambition d’Agreenium, a été approuvée par son conseil d’administration le même jour. Dans le cadre de la mise en place des communautés d’universités et établissements (COMUE) créées par la loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, le CIRAD a choisi de devenir partenaire de la COMUE « Languedoc-Roussillon Université ». Le CIRAD est membre fondateur d’ALLENVI, Alliance nationale de recherche pour l’environnement créée en 2010, et membre associé de l’Alliance nationale de coordination de la recherche pour l’énergie (ANCRE).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p243-t556 pages=243 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p243-t556 pages=243 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8297,7 +8064,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p244-t168 pages=244 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -8314,7 +8081,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p244-t354 pages=244 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -8368,8 +8135,9 @@ Le plafond d’emplois proposé au PLF 2016 est maintenu à 1 779 ETPT.
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p245-t436 pages=245 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p245-t436 pages=245 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8381,10 +8149,8 @@ dépréciations d’actifs.
 | Total | 128 250 | 57 267 |  | 6 513 | 192 030 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p245-t593 pages=245 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8407,7 +8173,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p246-t176 pages=246 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -8441,10 +8207,9 @@ Fondé en 1939, le Centre national de la recherche scientifique est un établiss
 <!-- p. 247 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 247 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p247-t409 pages=247 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p247-t409 pages=247 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8458,10 +8223,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 2 569 526 | 2 442 230 | 2 597 563 | 2 597 563 | 2 563 086 | 2 563 086 |
 <!-- /tableau -->
 
-### BUDGET INITIAL 2015 DE L’EPST
-
-<!-- tableau id=p247-t638 pages=247-248 unite="(en milliers d’euros)" -->
-BUDGET INITIAL 2015 DE L’EPST
+<!-- tableau id=p247-t638 pages=247-248 -->
+- **Titre** : BUDGET INITIAL 2015 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- |
@@ -8484,8 +8248,9 @@ BUDGET INITIAL 2015 DE L’EPST
 <!-- p. 248 -->
 <!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2016 -->
 
-<!-- tableau id=p248-t256 pages=248 unite="(en milliers d’euros)" -->
-(1) voté
+<!-- tableau id=p248-t256 pages=248 -->
+- **Titre** : (1) voté
+- **Unité** : (en milliers d’euros)
 
 | Recettes | Compte financier 2014 (1) | Budget inital 2015 |
 | --- | --- | --- |
@@ -8525,8 +8290,9 @@ Le plafond d’emplois proposé au PLF 2016 est maintenu à hauteur de 28 624 ET
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p249-t518 pages=249 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p249-t518 pages=249 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8537,10 +8303,8 @@ dépréciations d’actifs.
 | Total | 2 374 240 | 820 519 | 0 | 33 732 | 3 228 491 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p249-t654 pages=249 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8561,7 +8325,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p250-t176 pages=250 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -8576,10 +8340,9 @@ Ces chiffres sont repris des RAP 2014. (2)  Prévision du montant des crédits e
 
 Genopole est un groupement d’intérêt public (GIP) constitué à compter du 20 février 2002 pour une période de douze ans. A compter du 20 février 2014, la convention constitutive de ce GIP a été prorogée pour une nouvelle période de 12 ans. Le GIP a célébré officiellement ses 15 années d’existence le 21 janvier 2015. La nouvelle convention constitutive associe désormais les douze membres suivants : l’État, représenté par le ministère de l’enseignement supérieur et de la recherche, la région Ile-de-France, le département de l’Essonne, la communauté d’agglomération d’Evry Centre Essonne, la ville d’Evry, l’université d’Evry – Val d’Essonne, l’université Paris Sud XI, le Commissariat à l’énergie atomique et aux énergies alternatives (CEA), l’Institut national de la santé et de la recherche médicale (INSERM), l’association française contre les myopathies – Téléthon, le Centre hospitalier sud-francilien et la société d’économie mixte Genopole. Genopole constitue un pôle de recherche et de développement économique, industriel et technologique dans le domaine des sciences biologiques, en particulier de la génomique et des biotechnologiques, fédérant les différents sites de recherche en génomique, génétique et sciences connexes de la région Ile-de-France et susceptible d’intervenir sur l’ensemble du territoire national. Parc d’innovation centré sur les sciences du génome, Genopole rassemble en un même lieu 2 240 personnes, réparties au sein de 20 laboratoires académiques, de 20 plates-formes mais aussi de 81 entreprises dont Genopole a soutenu la création, le développement ou l’implantation sur le site. En dix ans, Genopole est devenu le premier bioparc français tourné aujourd’hui vers la médecine moléculaire et cellulaire et les applications industrielles des technologies des sciences du vivant dont celles issues des sciences du génome et cela dans de très nombreux domaines d’application. Afin de soutenir le développement du bioparc, Genopole a créé le 27 avril 2013 le fonds de dotation « Fondagen » pour soutenir les activités scientifiques et industrielles de recherche dans le domaine des sciences du génome.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p250-t693 pages=250 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p250-t693 pages=250 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8594,7 +8357,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p251-t168 pages=251 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -8611,7 +8374,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p251-t354 pages=251 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois › Insuffisance d'autofinancement | Compte financier 2014 (1) | Budget initial 2015 | Ressources › Capacité d'autofinancement | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -8703,8 +8466,9 @@ Le plafond d’emplois proposé au PLF 2016 est reconduit à hauteur de 50 ETPT.
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p253-t194 pages=253 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p253-t194 pages=253 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8724,10 +8488,8 @@ dépréciations d’actifs.
 | Total | 4 427 | 7 011 | 0 | 5 600 | 17 038 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p253-t442 pages=253 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8745,7 +8507,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p253-t643 pages=253 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -8786,10 +8548,9 @@ Le plan stratégique de l’IFREMER, intitulé « Contribution à une stratégie
 
 L’année 2014 a vu la signature, avec les ministères de tutelle, du nouveau contrat d’objectif et de performance 2014-2017, qui permet de fixer les attentes, les ambitions de recherche et les missions dévolues à l’IFREMER. La première année d’exécution confirme la pertinence des objectifs fixés par le COP en vigueur. Globalement, l’Institut se situe dans la trajectoire d’atteinte des objectifs.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p255-t246 pages=255 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p255-t246 pages=255 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8810,7 +8571,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p255-t544 pages=255 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -8830,7 +8591,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p256-t130 pages=256 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -8891,8 +8652,9 @@ Le montant de la subvention pour charges de service public au titre du programme
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p257-t386 pages=257 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p257-t386 pages=257 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8903,10 +8665,8 @@ dépréciations d’actifs.
 | Total | 109 663 | 73 137 |  | 13 597 | 196 397 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p257-t521 pages=257 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8924,7 +8684,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p257-t722 pages=257 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -8956,10 +8716,9 @@ L’IHEST s’appuie sur les travaux de ces cycles pour participer à l’animat
 
 - développer les partenariats, renforcer l’image et la visibilité internationale de l’IHEST - faire vivre la communauté des anciens auditeurs et renforcer le sentiment d’appartenance à cette communauté.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p258-t550 pages=258 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p258-t550 pages=258 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8976,7 +8735,7 @@ La subvention pour charges de service public, de 1,547 M€ avant mise en réser
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p259-t168 pages=259 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -8993,7 +8752,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p259-t354 pages=259 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -9017,8 +8776,9 @@ Le budget initial de l’Institut inscrit des produits à hauteur de 2,115 M€ 
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p260-t194 pages=260 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p260-t194 pages=260 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9027,10 +8787,8 @@ dépréciations d’actifs.
 | Total | 943 | 1 237 |  | 8 | 2 188 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p260-t304 pages=260 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -9051,10 +8809,9 @@ Régi par le décret n° 86-382 du 12 mars 1986, l’Institut national d’étud
 
 Entretenant une relation privilégiée avec les organismes nationaux et internationaux de statistique, certaines de ces relations étant formalisées par des accords-cadres ou des conventions, l’INED participe à plus de 150 projets ou réseaux de recherche à travers le monde, en partenariat avec des centres de recherche, des universités, des organisations intergouvernementales, des associations. Il participe ainsi chaque année aux travaux des Nations-Unies et de ses agences ainsi qu’à ceux de l’Organisation mondiale de la santé. Le développement de ses partenariats, européens et internationaux, se concrétise par l’intégration plus importante du nombre d’experts étrangers au sein de ses instances (conseil scientifique, commission d’évaluation) et un recrutement plus international de ses chercheurs. Le réseau d’accueil doctoral qui s’est mis en place dans le cadre du labex IPOPS « Individus, populations, sociétés » est aussi une marque de l’internationalisation et de cette politique d’ouverture de l’INED. Par ailleurs, dans le cadre de la mise en place des communautés d’université et établissement (COMUE) instituées par la loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, l’INED est membre des communautés d’universités et établissements « Université Sorbonne Paris Cité » et « HeSam université ».
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p261-t344 pages=261 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p261-t344 pages=261 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9063,10 +8820,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 16 720 | 16 720 | 16 826 | 16 826 | 16 826 | 16 826 |
 <!-- /tableau -->
 
-### BUDGET INITIAL 2015 DE L’EPST
-
-<!-- tableau id=p261-t499 pages=261 unite="(en milliers d’euros)" -->
-BUDGET INITIAL 2015 DE L’EPST
+<!-- tableau id=p261-t499 pages=261 -->
+- **Titre** : BUDGET INITIAL 2015 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- |
@@ -9191,8 +8947,9 @@ Le plafond d’emplois proposé au PLF 2016 est fixé à 208 ETPT.
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p264-t194 pages=264 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p264-t194 pages=264 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9203,10 +8960,8 @@ dépréciations d’actifs.
 | Total | 15 881 | 5 419 | 0 | 0 | 21 300 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p264-t329 pages=264 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -9226,7 +8981,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p264-t554 pages=264 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -9244,10 +8999,9 @@ L’INRA est un établissement public à caractère scientifique et technologiqu
 <!-- p. 265 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 265 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p265-t638 pages=265 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p265-t638 pages=265 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9263,10 +9017,9 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 266 -->
 <!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2016 -->
 
-### BUDGET INITIAL 2015 DE L’EPST
-
-<!-- tableau id=p266-t173 pages=266 unite="(en milliers d’euros)" -->
-BUDGET INITIAL 2015 DE L’EPST
+<!-- tableau id=p266-t173 pages=266 -->
+- **Titre** : BUDGET INITIAL 2015 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- |
@@ -9287,7 +9040,7 @@ BUDGET INITIAL 2015 DE L’EPST
 <!-- /tableau -->
 
 <!-- tableau id=p266-t405 pages=266 -->
-(1) voté
+- **Titre** : (1) voté
 
 | Recettes | Compte financier 2014 (1) | (en milliers d’euros) Budget inital 2015 |
 | --- | --- | --- |
@@ -9370,8 +9123,9 @@ Le montant de la subvention pour charges de service public au titre du programme
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p268-t510 pages=268 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p268-t510 pages=268 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9382,10 +9136,8 @@ dépréciations d’actifs.
 | Total | 626 628 | 218 271 | 0 | 31 411 | 876 310 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p268-t646 pages=268 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -9408,7 +9160,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p269-t176 pages=269 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -9440,10 +9192,9 @@ La politique scientifique de l’institut est déclinée à moyen terme dans le 
 <!-- p. 270 -->
 <!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2016 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p270-t195 pages=270 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p270-t195 pages=270 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9452,10 +9203,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 168 275 | 168 275 | 169 615 | 169 615 | 170 184 | 170 184 |
 <!-- /tableau -->
 
-### BUDGET INITIAL 2015 DE L’EPST
-
-<!-- tableau id=p270-t351 pages=270 unite="(en milliers d’euros)" -->
-BUDGET INITIAL 2015 DE L’EPST
+<!-- tableau id=p270-t351 pages=270 -->
+- **Titre** : BUDGET INITIAL 2015 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- |
@@ -9476,7 +9226,7 @@ BUDGET INITIAL 2015 DE L’EPST
 <!-- /tableau -->
 
 <!-- tableau id=p270-t583 pages=270 -->
-(1) voté
+- **Titre** : (1) voté
 
 | Recettes | Compte financier 2014 (1) | (en milliers d’euros) Budget inital 2015 |
 | --- | --- | --- |
@@ -9553,8 +9303,9 @@ Le plafond d’emplois proposé au PLF 2016 est de 1793 ETPT.
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p272-t359 pages=272 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p272-t359 pages=272 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9565,10 +9316,8 @@ dépréciations d’actifs.
 | Total | 167 989 | 49 651 |  | 11 924 | 229 564 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p272-t495 pages=272 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -9588,7 +9337,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p272-t720 pages=272 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -9611,10 +9360,9 @@ Créé en 1964, l’INSERM est un établissement public à caractère scientifiq
 
 L'ANRS (Agence nationale de recherche sur le sida et les hépatites virales), agence interne de l’Inserm depuis 2012, coordonne le projet Equipex « Hepather », large cohorte de patients traités pour une hépatite B ou C. Elle est également partenaire et principal soutien du Labex « Vaccine Research Institute » (VRI) et contribue au projet « IDMIT », infrastructure nationale en biologie-santé pour la modélisation des maladies infectieuses. Ces trois projets d'avenir relèvent directement des priorités de l'agence dans les domaines de la prévention du VIH et de la recherche translationnelle pour le traitement des hépatites virales.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p274-t232 pages=274 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p274-t232 pages=274 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9627,10 +9375,9 @@ Votée à 619,228 M€ en LFI 2015, la subvention récurrente versée au titre d
 
 Le plafond d’emplois proposé au PLF 2016 est stable au regard de celui de 2015 (6 242 ETPT).
 
-### BUDGET INITIAL 2015 DE L’EPST
-
-<!-- tableau id=p274-t440 pages=274 unite="(en milliers d’euros)" -->
-BUDGET INITIAL 2015 DE L’EPST
+<!-- tableau id=p274-t440 pages=274 -->
+- **Titre** : BUDGET INITIAL 2015 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- |
@@ -9650,8 +9397,9 @@ BUDGET INITIAL 2015 DE L’EPST
 | Total des dépenses | 885 266 | 910 305 |
 <!-- /tableau -->
 
-<!-- tableau id=p274-t681 pages=274 unite="(en milliers d’euros)" -->
-(1) voté
+<!-- tableau id=p274-t681 pages=274 -->
+- **Titre** : (1) voté
+- **Unité** : (en milliers d’euros)
 
 | Recettes | Compte financier 2014 (1) | Budget inital 2015 |
 | --- | --- | --- |
@@ -9710,8 +9458,9 @@ Les opérations d’investissements programmées sont ramenées à 9,350 M€ en
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p276-t406 pages=276 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p276-t406 pages=276 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9722,10 +9471,8 @@ dépréciations d’actifs.
 | Total | 535 220 | 365 735 | 0 | 9 350 | 910 305 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p276-t542 pages=276 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -9746,7 +9493,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p277-t176 pages=277 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -9766,10 +9513,9 @@ A la demande du ministère chargé de la recherche, une structure de gestion coo
 <!-- p. 278 -->
 <!-- entete-page: 278 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2016 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p278-t158 pages=278 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p278-t158 pages=278 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9781,7 +9527,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p278-t322 pages=278 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -9798,7 +9544,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p278-t508 pages=278 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -9860,8 +9606,9 @@ Le plafond d’emplois  proposé au PLF 2016 est maintenu à hauteur de 15 ETPT.
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p279-t620 pages=279 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p279-t620 pages=279 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9878,10 +9625,8 @@ dépréciations d’actifs.
 <!-- p. 280 -->
 <!-- entete-page: 280 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p280-t138 pages=280 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -9901,7 +9646,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p280-t362 pages=280 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -9921,10 +9666,9 @@ L’Institut de recherche pour le développement (IRD) est un établissement pub
 
 Enfin, l’IRD est membre des alliances AVIESAN sur les sciences de la vie et de la santé et ANCRE sur la recherche pour l’énergie, créées en 2009, et membre fondateur de l’Alliance pour l’environnement (ALLENVI). Depuis la fin de l’année 2013, l’IRD fait également partie de l’Alliance de recherche en sciences humaines et sociales, ATHENA. L’IRD est également impliqué dans la mise en place des communautés d’université et établissement (COMUE) instituées par la loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche (déjà membre fondateur de trois COMUE en 2014 et membres associés de deux autres, l’IRD adhère en juillet 2015 à « Université Bretagne Loire »). Les travaux en vue du renouvellement de son contrat d’objectifs seront engagés au cours du second semestre 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p281-t282 pages=281 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p281-t282 pages=281 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9938,10 +9682,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 202 773 | 203 149 | 205 081 | 205 081 | 204 591 | 204 591 |
 <!-- /tableau -->
 
-### BUDGET INITIAL 2015 DE L’EPST
-
-<!-- tableau id=p281-t520 pages=281 unite="(en milliers d’euros)" -->
-BUDGET INITIAL 2015 DE L’EPST
+<!-- tableau id=p281-t520 pages=281 -->
+- **Titre** : BUDGET INITIAL 2015 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- |
@@ -9999,8 +9742,9 @@ Le plafond d’emplois proposé au PLF 2016 est reconduit à hauteur de 2 120 ET
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p283-t194 pages=283 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p283-t194 pages=283 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10011,10 +9755,8 @@ dépréciations d’actifs.
 | Total | 167 454 | 59 381 | 0 | 4 110 | 230 945 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p283-t329 pages=283 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -10032,7 +9774,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p283-t530 pages=283 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits consommés | Prévision de consommation en 2015 (2) › Crédits engagés | Prévision de consommation en 2015 (2) › Crédits consommés | Prévision de consommation en 2016 (3) › Crédits engagés | Prévision de consommation en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10042,7 +9784,7 @@ En tant qu’opérateur intermédiaire (en milliers d’euros)
 (1)  Sur la base des conventions d’attribution signées du commissariat général à l’investissement (CGI). (2)  Reprise des données figurant du RAP 2014. (3)  Prévision de consommation de l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- tableau id=p283-t636 pages=283 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -10060,10 +9802,9 @@ Ces chiffres sont repris des RAP 2014. (2)  Prévision du montant des crédits e
 
 L’Institut national de recherche en sciences et technologies pour l’environnement et l’agriculture (IRSTEA), créé par le décret n° 2012-209 du 13 février 2012, est un établissement public à caractère scientifique et technologique placé sous la tutelle des ministères chargés de la recherche et de l’agriculture. Organisme de recherche finalisée, l’institut assure également des missions d’expertise et d’appui aux politiques publiques. Ses principaux domaines d'intervention sont la gestion des ressources naturelles et des risques associés, le développement territorial, plus particulièrement les eaux de surface, les systèmes écologiques aquatiques et terrestres, les territoires à dominante rurale, montagnards et péri-urbains, ainsi que les technologies pour l’eau, les déchets, les agro-systèmes et la sûreté des aliments. L’établissement compte actuellement 18 unités de recherche propres, 5 unités mixtes de recherche (UMR) et une équipe de recherche technologique (ERT) réparties sur 9 centres métropolitains (Aix-en-Provence, Antony, Bordeaux, Clermont-Ferrand, Grenoble, Lyon, Montpellier, Nogent-sur-Vernisson et Rennes) et une antenne à la Martinique. Il compte 1 219 chercheurs, ingénieurs, doctorants et post-doctorants et 385 personnels administratifs et techniciens. L’établissement participe, depuis février 2010, en qualité de membre fondateur, à ALLENVI (Alliance pour l'environnement), dont l’objet est de contribuer à faire de la France l'un des acteurs de référence des sciences et technologies de l'environnement et de l'alimentation au sein de l'espace européen de la recherche. Il participe également depuis 2001 au réseau PEER, composé de 7 centres de recherche environnementale en Europe, visant à développer une stratégie scientifique commune autour de l'objectif d'une durabilité écologique. Via le réseau Carnot et son alliance Carnot Environnement en développement, l’établissement noue également de nombreux partenariats économiques. Dans le cadre de son contrat d’objectif et de performance 2014-2018, l’IRSTEA s’est engagé à mobiliser les ressources et les compétences autour des défis et des enjeux de société (transition écologique, agro-écologique et énergétique), à développer l’innovation et le transfert vers les acteurs de l’économie et des politiques publiques, à structurer les partenariats scientifiques et technologiques, à tous les niveaux (régions, France, Europe, International) et à renforcer sa notoriété et moderniser sa gestion.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p284-t577 pages=284 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p284-t577 pages=284 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10083,10 +9824,9 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 285 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 285 -->
 
-### BUDGET INITIAL 2015 DE L’EPST
-
-<!-- tableau id=p285-t160 pages=285 unite="(en milliers d’euros)" -->
-BUDGET INITIAL 2015 DE L’EPST
+<!-- tableau id=p285-t160 pages=285 -->
+- **Titre** : BUDGET INITIAL 2015 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- |
@@ -10107,7 +9847,7 @@ BUDGET INITIAL 2015 DE L’EPST
 <!-- /tableau -->
 
 <!-- tableau id=p285-t392 pages=285 -->
-(1) voté
+- **Titre** : (1) voté
 
 | Recettes | Compte financier 2014 (1) | (en milliers d’euros) Budget inital 2015 |
 | --- | --- | --- |
@@ -10160,8 +9900,9 @@ Le plafond d’emplois proposé au PLF 2016 est reconduit au même niveau qu’e
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p287-t295 pages=287 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p287-t295 pages=287 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10172,10 +9913,8 @@ dépréciations d’actifs.
 | Total | 84 748 | 24 340 | 0 | 4 252 | 113 340 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p287-t431 pages=287 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -10193,7 +9932,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p287-t631 pages=287 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -10237,10 +9976,8 @@ Le programme « Recherche spatiale » a pour finalité d’assurer à la France 
 
 L’année 2016 verra la mise en œuvre des décisions prises lors de la réunion du conseil de l’ESA les 1er et 2 décembre 2014, notamment sur Ariane 6. Cette décision est structurante pour l’industrie européenne des lanceurs, dans un contexte de compétition internationale accrue, notamment avec les États-Unis. En 2016 se tiendra un nouveau Conseil de l’ESA au niveau ministériel, qui devra décider l’engagement à terminaison d’Ariane 6. Les programmes engagés dans le cadre de l’ESA et du programme des investissements d’avenir relatifs à la nouvelle génération de satellites de télécommunications devant utiliser une propulsion toute électrique continueront. Un de leurs objectifs est de renforcer l’industrie française face à ses concurrents essentiellement transatlantiques. Ainsi, un effort particulier sera fourni pour que l’industrie française reste fortement présente sur le marché commercial (lanceurs et satellites de communication), afin de consolider son modèle économique qui ne saurait reposer uniquement sur le marché institutionnel européen, relativement faible. Par ailleurs, cette même année 2016 verra la montée en puissance des programmes financés par l’Union européenne, Copernicus et Galileo. La science sera toujours à l’honneur avec notamment les lancements de Pharao, Microscope, InSight, Exomars 2016.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p291-t406 pages=291 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -10276,7 +10013,7 @@ Les techniques spatiales contribuent de manière essentielle aux progrès de la 
 ### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p292-t489 pages=292 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10306,7 +10043,7 @@ Sous-indicateurs « Part de la production scientifique » Cet indicateur offre u
 ### INDICATEUR 1.2 Chiffre d'affaires à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années
 
 <!-- tableau id=p293-t479 pages=293 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10335,7 +10072,7 @@ L’accès à l’espace est un élément essentiel à toute politique spatiale 
 ### INDICATEUR 2.1 Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
 <!-- tableau id=p294-t334 pages=294 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10357,7 +10094,7 @@ Le marché connaît des évolutions potentiellement majeures avec la propulsion 
 ### INDICATEUR 2.2 Coût moyen du lancement de satellites par le lanceur Ariane 5
 
 <!-- tableau id=p294-t665 pages=294 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10390,7 +10127,7 @@ L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est a
 ### INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p295-t424 pages=295 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10417,7 +10154,7 @@ Un des buts fondamentaux de la recherche spatiale est de préparer la mise en pl
 ### INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p296-t334 pages=296 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10440,7 +10177,7 @@ Un programme spatial complet doit associer nos partenaires européens, en partic
 ### INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p296-t729 pages=296-297 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10467,10 +10204,8 @@ Les prévisions sont basées sur la programmation du CNES et sur une extrapolati
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p298-t255 pages=298 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10484,10 +10219,8 @@ Les prévisions sont basées sur la programmation du CNES et sur une extrapolati
 | Total | 575 008 352 | 866 711 538 | 1 441 719 890 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p298-t523 pages=298 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10506,10 +10239,8 @@ Les prévisions sont basées sur la programmation du CNES et sur une extrapolati
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p299-t255 pages=299 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -10523,10 +10254,8 @@ Les prévisions sont basées sur la programmation du CNES et sur une extrapolati
 | Total | 575 104 706 | 859 396 792 | 1 434 501 498 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p299-t522 pages=299 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -10543,10 +10272,8 @@ Les prévisions sont basées sur la programmation du CNES et sur une extrapolati
 <!-- p. 300 -->
 <!-- entete-page: 300 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p300-t237 pages=300 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -10562,10 +10289,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p301-t224 pages=301 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10596,10 +10321,9 @@ Le Conseil ministériel de l’ESA, réuni à Luxembourg début décembre 2014, 
 
 La France contribue aux programmes de satellites météorologiques développés par EUMETSAT et participe à des opérations d’investissement lourdes, partagées entre l’ensemble des trente États membres et de l’État coopérant. EUMETSAT est principalement financée par les contributions versées par ses États membres, calculées proportionnellement au revenu national brut (RNB) des différents États. Hors programmes optionnels, le budget prévisionnel 2016 d’EUMETSAT s’établit à 547,142 M€. L’augmentation sensible de ce budget par rapport à 2015 (371,9 M€) est liée à la montée en puissance de deux programmes phares d'EUMETSAT, à savoir Météosat Troisième Génération (MTG) et EPS-SG (EUMETSAT polar system-second generation). La contribution française au fonctionnement de l’organisation représente 14,4 % du total des contributions des États membres, hors programmes optionnels.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p302-t314 pages=302 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p302-t314 pages=302 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -10619,10 +10343,8 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p303-t187 pages=303 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10667,10 +10389,8 @@ au-delà de 2018 sur AE nouvelles en 2016
 
 Totaux 1 441 719 890
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p303-t560 pages=303 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10684,10 +10404,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 ACTION N° 01 12,7 %
 
-### Développement de la technologie spatiale au service de la science
-
 <!-- tableau id=p304-t222 pages=304 -->
-Développement de la technologie spatiale au service de la science
+- **Titre** : Développement de la technologie spatiale au service de la science
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10701,10 +10419,8 @@ Les programmes financièrement les plus importants (par exemple, les missions as
 
 En complément, le CNES mène des programmes nationaux ou en coopération bilatérale (par exemple, le satellite « Corot »), généralement basés sur des micro- ou des mini-satellites.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p304-t510 pages=304 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10730,10 +10446,8 @@ Les dépenses d’intervention (111,259 M€) correspondent à la part de contri
 
 ACTION N° 02 19,3 %
 
-### Développement de la technologie spatiale au service de l'observation de la terre
-
 <!-- tableau id=p305-t164 pages=305 -->
-Développement de la technologie spatiale au service de l'observation de la terre
+- **Titre** : Développement de la technologie spatiale au service de l'observation de la terre
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10743,10 +10457,8 @@ Développement de la technologie spatiale au service de l'observation de la terr
 
 L’objet de cette action est de contribuer à l’avancement des connaissances scientifiques et de pré parer, développer et tester des outils spatiaux destinés à des utilisations au service des politiques nationales et européennes. C’est ainsi qu’ont été initiées les filières de satellites météorologiques (avant leur transfert sous la responsabilité d'Eumetsat), de satellites « Spot » ou « Pléiades » d’observation optique, ou encore de satellites d’océanographie « Jason ». Les activités concernées peuvent être menées dans le cadre d’un programme facultatif de l’ESA ou dans un cadre national ou bilatéral. Ce second cas est historiquement plus fréquent que pour l’action n° 1. Le programme européen « Copernicus » de surveillance mondiale pour l’environnement et la sécurité, mené conjointement par l’Agence spatiale européenne et l’Union européenne, marque l’implication croissante de cette dernière dans ce domaine. En effet, en application du Traité de Lisbonne qui confère à l'Union Européenne une compétence pour le domaine spatial, celle-ci devrait accroître son rôle dans les prochaines années.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p305-t429 pages=305 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10772,10 +10484,8 @@ Les dépenses d’intervention (112,083 M€) correspondent à la part de contri
 
 ACTION N° 03 8,2 %
 
-### Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
-
 <!-- tableau id=p306-t176 pages=306 -->
-Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
+- **Titre** : Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10785,10 +10495,8 @@ Développement de la technologie spatiale au service de la recherche en sciences
 
 Cette action concerne les programmes spatiaux de télécommunications et de navigation-localisation-synchronisation. Elle permet de préparer, développer et tester des technologies et des systèmes spatiaux destinés à des utilisations opérationnelles. Les domaines en question possèdent un caractère dual très affirmé, c’est-à-dire que les travaux de recherche menés dans ce cadre peuvent trouver des applications tant civiles que militaires. L’effort technologique entrepris permet également de renforcer la position de l’industrie française sur un des rares marchés spatiaux commerciaux viables aujourd’hui, à savoir celui des télécommunications. Les activités de télécommunications peuvent être conduites sous l’égide de l’ESA ou au niveau national : la principale activité en cours est le développement de la future plate-forme « Neosat-bus », cœur de gamme de l’industrie spatiale européenne. Le programme européen « Galiléo » de navigation-localisation-synchronisation, mené initialement conjointement par l’ESA et l’Union européenne, marque l’implication de cette dernière dans ce domaine. Depuis 2007, le programme « Galiléo » est ainsi intégralement financé par l’Union européenne.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p306-t492 pages=306 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10814,10 +10522,8 @@ Les dépenses d’intervention (89,007 M€) correspondent à la part de contrib
 
 ACTION N° 04 35,6 %
 
-### Maîtrise de l'accès à l'espace
-
 <!-- tableau id=p307-t164 pages=307 -->
-Maîtrise de l'accès à l'espace
+- **Titre** : Maîtrise de l'accès à l'espace
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10831,10 +10537,8 @@ Cette action concerne les programmes de lanceurs spatiaux et des infrastructures
 
 - maintenir l'attractivité commerciale du lanceur Ariane 5 dans l'intervalle.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p307-t479 pages=307 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10860,10 +10564,8 @@ Les dépenses d’intervention (378,281 M€) correspondent à la part de contri
 
 ACTION N° 05 15,4 %
 
-### Maîtrise des technologies orbitales et de l'innovation technologique
-
 <!-- tableau id=p308-t164 pages=308 -->
-Maîtrise des technologies orbitales et de l'innovation technologique
+- **Titre** : Maîtrise des technologies orbitales et de l'innovation technologique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10881,10 +10583,8 @@ Cette action concerne :
 
 Hormis la station spatiale internationale, qui est un programme international auquel la France contribue au travers de l’ESA, les travaux sont menés essentiellement dans un cadre national.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p308-t406 pages=308 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10907,10 +10607,8 @@ Les dépenses d’intervention (107,139 M€) correspondent à la part de contri
 
 ACTION N° 06 5,8 %
 
-### Moyens généraux et d'appui à la recherche
-
 <!-- tableau id=p308-t731 pages=308 -->
-Moyens généraux et d'appui à la recherche
+- **Titre** : Moyens généraux et d'appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10923,10 +10621,8 @@ Moyens généraux et d'appui à la recherche
 
 Cette action porte sur le fonctionnement général du CNES et les investissements associés.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p309-t177 pages=309 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10949,10 +10645,8 @@ Les dépenses d’intervention (26,373 M€) correspondent à la part de contrib
 
 ACTION N° 07 3,0 %
 
-### Développement des satellites de météorologie
-
 <!-- tableau id=p309-t502 pages=309 -->
-Développement des satellites de météorologie
+- **Titre** : Développement des satellites de météorologie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10962,10 +10656,8 @@ Développement des satellites de météorologie
 
 Cette action concerne la contribution française aux programmes de satellites météorologiques développés par l’Organisation européenne pour l'exploitation des satellites météorologiques (EUMETSAT), au sein de laquelle Météo-France représente la France. Ces opérations d’investissement lourdes sont ainsi partagées entre l’ensemble des membres d'Eumetsat. Les moyens mis en place sont coordonnés à l’échelle mondiale, principalement avec nos partenaires américains et japonais, ce qui permet d’avoir accès aux données recueillies par leurs satellites.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p309-t679 pages=309 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10983,10 +10675,9 @@ Les dépenses d’intervention (42,569 M€) correspondent à la part de la cont
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p310-t210 pages=310 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p310-t210 pages=310 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11002,10 +10693,8 @@ Outre les crédits alloués au CNES sous forme de subvention pour charges de ser
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p310-t454 pages=310 lignes=ETP|ETPT -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11017,10 +10706,8 @@ DE FILE
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p310-t620 pages=310 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -11069,10 +10756,9 @@ Le Centre national d’études spatiales (CNES) est un établissement public à 
 
 - en 2014, tous lanceurs confondus (Ariane 5, Soyouz et Vega), Arianespace a procédé à 11 lancements, ce qui représente 23 satellites mis en orbite à partir de la base spatiale guyanaise. Ce rythme devrait se poursuivre en 2016 et jusqu'en 2020 (entrée progressive en service d'Ariane 6), grâce aux améliorations de performance financées sur Ariane 5, nécessaires pour continuer à apparier des satellites dont masse et dimensions ne cessent de croître.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p312-t370 pages=312 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p312-t370 pages=312 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11098,7 +10784,7 @@ Parallèlement, un financement est apporté au titre de la contribution françai
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p313-t168 pages=313 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11115,7 +10801,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p313-t354 pages=313 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11195,8 +10881,9 @@ Les dépenses programmées au titre du PIA s’élèvent à 201,688 M€ (dont 6
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p314-t726 pages=314-315 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p314-t726 pages=314-315 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11219,10 +10906,8 @@ dépréciations d’actifs.
 
 La présentation des dépenses par destination s’appuie sur les données du PMT, qui s’articule autour des axes déclinés ci-dessous, avec des ajustements qui en assurent la cohérence avec le budget initial : alors que les prévisions de dépenses du PMT se font sur la base de dotations prévisionnelles exonérées de réserve, la présentation des dépenses par destination tient compte de la mise en réserve ; les dépenses non anticipées au PMT mais intégrées au budget initial sont prises en compte (pour 4 M€ en l’occurrence). La décomposition des enveloppes par destination est cohérente avec la présentation du budget initial et le compte de résultat prévisionnel : les dépenses de personnel correspondent au compte 64 seul, les investissements aux imputations directes en classe 2 et le fonctionnement aux autres comptes de classe 6. On peut toutefois noter qu’une partie des dépenses de fonctionnement correspond à des activités menées dans le cadre de projets et de programmes qui donnent lieu à des investissements.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p315-t436 pages=315 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11240,7 +10925,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p315-t636 pages=315 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits consommés | Prévision de consommation en 2015 (2) › Crédits engagés | Prévision de consommation en 2015 (2) › Crédits consommés | Prévision de consommation en 2016 (3) › Crédits engagés | Prévision de consommation en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11253,7 +10938,7 @@ En tant qu’opérateur intermédiaire (en milliers d’euros)
 <!-- entete-page: 316 Recherche spatiale Programme n° 193 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p316-t126 pages=316 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -11269,7 +10954,7 @@ Le CNES a reçu, en 2010, 500 M€ en tant qu’opérateur intermédiaire du PIA
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
 <!-- tableau id=p316-t322 pages=316 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2014 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits consommés | Prévision de consommation en 2015 (2) › Crédits engagés | Prévision de consommation en 2015 (2) › Crédits consommés | Prévision de consommation en 2016 (3) › Crédits engagés | Prévision de consommation en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11279,7 +10964,7 @@ En tant qu’opérateur intermédiaire (en milliers d’euros)
 (1)  Reprise des données figurant au RAP 2014. (2)  Prévision du montant des crédits engagés / consommés par l’opérateur en 2015 (entre le 01/01/2015 et le 31/12/2015). (3)  Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- tableau id=p316-t424 pages=316 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -11362,10 +11047,8 @@ L’action 10 « Recherche dans le domaine de l’énergie » est mise en œuvre
 
 Les opérateurs du programme sont des établissements publics, agences de moyens (ANSéS) d’une part et organismes de recherche et d’expertise d’autre part. Trois d’entre eux sont rattachés à titre principal au programme 190 : deux établissements publics à caractère industriel et commercial (IFPEN et IRSN) et un établissement public à caractère scientifique et technologique (IFSTTAR). Les autres opérateurs bénéficiant de subventions issues du programme 190 sont rattachés à titre principal à d’autres programmes : le CEA au programme 172, l’ANSéS au programme 206 et l’INERIS au programme 181. La DRI participe toutefois à l’élaboration de leur contrat d’objectifs fixant leurs priorités de recherche et le cadre de suivi de l’activité par objectifs et indicateurs.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p320-t556 pages=320 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -11407,7 +11090,7 @@ L’objectif n° 1 porte à la fois sur l’excellence de la recherche, qui trad
 ### INDICATEUR 1.1 Production scientifique des instituts de recherche du programme
 
 <!-- tableau id=p322-t588 pages=322 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11432,7 +11115,7 @@ L’IFSTTAR a adapté sa politique éditoriale en conservant des publications de
 ### INDICATEUR 1.2 Reconnaissance scientifique des instituts de recherche du programme
 
 <!-- tableau id=p323-t391 pages=323 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11459,7 +11142,7 @@ Cet indicateur est harmonisé avec les autres programmes de la mission « Recher
 ### INDICATEUR 1.3 Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p324-t171 pages=324 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11481,7 +11164,7 @@ La progression de cet indicateur à l’horizon 2017 résulte de la hausse prév
 ### INDICATEUR 1.4 Part des financements européens dans les ressources totales de recherche des instituts de recherche
 
 <!-- tableau id=p324-t468 pages=324 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11518,7 +11201,7 @@ L’unique indicateur de cet objectif mesure le niveau de prise en compte par le
 ### INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p325-t594 pages=325-326 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11590,7 +11273,7 @@ L’indicateur porte sur la maîtrise du déroulement de certains grands projets
 ### INDICATEUR 3.1 Maîtrise du déroulement de certains grands projets du CEA
 
 <!-- tableau id=p328-t304 pages=328 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11624,7 +11307,7 @@ Le degré d’atteinte de cet objectif est mesuré par un indicateur portant sur
 ### INDICATEUR 4.1 Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP EN
 
 <!-- tableau id=p329-t232 pages=329 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11664,7 +11347,7 @@ Il convient de s’assurer que l’IRSN maintienne un haut niveau d’expertise 
 ### INDICATEUR 5.1 Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté)
 
 <!-- tableau id=p330-t410 pages=330 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11686,10 +11369,8 @@ L’évolution de cet indicateur permet d’apprécier le renforcement du dialog
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p331-t255 pages=331-332 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11730,10 +11411,8 @@ L’évolution de cet indicateur permet d’apprécier le renforcement du dialog
 <!-- p. 333 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 333 -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p333-t256 pages=333-334 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11776,10 +11455,8 @@ L’évolution de cet indicateur permet d’apprécier le renforcement du dialog
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p335-t255 pages=335-336 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11820,10 +11497,8 @@ L’évolution de cet indicateur permet d’apprécier le renforcement du dialog
 <!-- p. 337 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 337 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p337-t256 pages=337-338 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11864,10 +11539,8 @@ L’évolution de cet indicateur permet d’apprécier le renforcement du dialog
 <!-- p. 339 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 339 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p339-t237 pages=339 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -11890,10 +11563,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p340-t224 pages=340-341 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11931,10 +11602,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 341 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 341 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p341-t316 pages=341 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p341-t316 pages=341 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -11965,20 +11635,16 @@ Un écart de 15,4 M€ est constaté entre la partie opérateurs et la justifica
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p342-t191 pages=342 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 546 539 094 |  | 1 623 786 276 | 1 632 253 755 | 507 316 830 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p342-t345 pages=342 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -11990,10 +11656,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 1 683 789 176 | 80 383 134 | 80 383 134 | 100 550 562 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p342-t564 pages=342 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -12011,10 +11675,8 @@ Les restes à payer de l’action 14 concernent les subventions de soutien à la
 
 ACTION N° 10 44,8 %
 
-### Recherche dans le domaine de l'énergie
-
 <!-- tableau id=p343-t222 pages=343 -->
-Recherche dans le domaine de l'énergie
+- **Titre** : Recherche dans le domaine de l'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -12024,10 +11686,8 @@ Recherche dans le domaine de l'énergie
 
 Cette action a pour principal objectif de financer les activités de recherche du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) et celles d’IFP Énergies nouvelles (IFPEN). Elles portent sur cinq domaines principaux : (1) nucléaire civil, (2) efficacité énergétique et environnementale, compétitivité de l'industrie et développement d'éco-filières, support technologique aux petites et moyennes entreprises (PME) innovantes et formation, (3) nouvelles technologies de l’énergie, (4) reprise des sources radioactives usagées et (5) alerte aux tsunamis. En ce qui concerne IFP Énergies nouvelles (IFPEN), les montants indiqués tiennent compte d’une mesure exceptionnelle et non reconductible de mobilisation de la trésorerie de l'IFPEN à hauteur de 7 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p343-t436 pages=343 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12083,7 +11743,7 @@ Ces deux axes de recherche sont proches de l’autofinancement par l'industrie, 
 - Partage des connaissances scientifiques et techniques et diffusion de la culture scientifique auprès du plus grand nombre et en particulier auprès des jeunes.
 
 <!-- tableau id=p345-t349 pages=345 -->
-Le tableau ci-après regroupe les dépenses et les recettes qui concernent les différentes activités de ce domaine :
+- **Titre** : Le tableau ci-après regroupe les dépenses et les recettes qui concernent les différentes activités de ce domaine :
 
 | Bloc Mature hydrocarbures / Formation / Divers | Dotation 2016 (M€) (1) | ETP (2) | Frais de personnel (3) | Fonctionnement | dont Investissement (4) |
 | --- | --- | --- | --- | --- | --- |
@@ -12233,10 +11893,8 @@ Le programme 190 réunit en 2016 les moyens de financement par l’État du cent
 
 ACTION N° 11 12,9 %
 
-### Recherche dans le domaine des risques
-
 <!-- tableau id=p349-t164 pages=349 -->
-Recherche dans le domaine des risques
+- **Titre** : Recherche dans le domaine des risques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -12246,10 +11904,8 @@ Recherche dans le domaine des risques
 
 Cette action a pour but de développer la connaissance des risques industriels tels que le rayonnement ionisant ou les substances toxiques, par les travaux de recherche de l’Institut de radioprotection et de sûreté nucléaire (IRSN) et de l’Institut national de l’environnement industriel et des risques (INERIS). Les résultats obtenus permettent d’optimiser les systèmes de prévention des risques, et de renforcer la qualité des activités d’expertise de ces deux organismes, en appui aux pouvoirs publics.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p349-t341 pages=349 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12390,10 +12046,8 @@ Enfin, pour ce qui concerne l’application par la France des traités internati
 
 ACTION N° 12 7,2 %
 
-### Recherche dans le domaine des transports, de la construction et de l'aménagement
-
 <!-- tableau id=p353-t409 pages=353 -->
-Recherche dans le domaine des transports, de la construction et de l'aménagement
+- **Titre** : Recherche dans le domaine des transports, de la construction et de l'aménagement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -12407,10 +12061,8 @@ Cette action correspond au soutien financier de l’État aux activités de rech
 
 - le Centre scientifique et technique du bâtiment (CSTB). Dans leurs champs de compétences couvrant les domaines des transports, de la construction et de l’aménagement, les programmes de recherche des deux établissements mettent l’accent sur la prévention du changement climatique et l’adaptation à ses effets ainsi que sur la mise en œuvre de la transition énergétique et de la transition écologique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p353-t626 pages=353 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12453,10 +12105,8 @@ Afin de répondre aux grands enjeux sociétaux réaffirmés notamment dans la fe
 
 ACTION N° 13 0,1 %
 
-### Recherche partenariale dans le développement et l'aménagement durable
-
 <!-- tableau id=p355-t164 pages=355 -->
-Recherche partenariale dans le développement et l'aménagement durable
+- **Titre** : Recherche partenariale dans le développement et l'aménagement durable
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -12466,10 +12116,8 @@ Recherche partenariale dans le développement et l'aménagement durable
 
 Cette action a pour but de favoriser la recherche dans le développement et la mobilité durables par les actions incitatives de recherche menées par le MEDDE. Elle finance également l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (ANSES), qui lance des appels à projets dans le cadre du programme environnement – santé – travail.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p355-t329 pages=355 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12493,10 +12141,8 @@ Ces programmes ont eu pour but jusqu'en 2014 d’éclairer, par le biais d'actio
 
 ACTION N° 14 5,3 %
 
-### Recherche et développement dans le domaine de l'aéronautique civile
-
 <!-- tableau id=p356-t318 pages=356 -->
-Recherche et développement dans le domaine de l'aéronautique civile
+- **Titre** : Recherche et développement dans le domaine de l'aéronautique civile
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -12521,10 +12167,8 @@ Il s’agit d‘accélérer la maturation des technologies de rupture favorables
 <!-- p. 357 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 357 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p357-t201 pages=357 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12571,10 +12215,8 @@ En outre, les crédits du programme d'investissements d’avenir financent le pr
 
 ACTION N° 15 29,8 %
 
-### Charges nucléaires de long terme des installations du CEA
-
 <!-- tableau id=p358-t592 pages=358 -->
-Charges nucléaires de long terme des installations du CEA
+- **Titre** : Charges nucléaires de long terme des installations du CEA
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -12587,10 +12229,8 @@ L'action 15 « Charges nucléaires de long terme des installations du CEA » est
 <!-- p. 359 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 359 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p359-t151 pages=359 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12608,10 +12248,9 @@ Dans le cadre de la mise en œuvre de l'article 20 de la loi n° 2006-739 du 28 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p360-t210 pages=360 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p360-t210 pages=360 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -12625,10 +12264,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p360-t426 pages=360 -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT › IFPEN - Institut français du pétrole et des énergies nouvelles | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond › 1 832 1 842 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond › 1 1 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés › 1 1 | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12649,10 +12286,8 @@ DE FILE
 <!-- p. 361 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 361 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p361-t150 pages=361 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -12676,10 +12311,8 @@ Rappel du schéma d’emplois 2016 en ETP (10) -67
 
 ### ADEME - Agence de l'environnement et de la maîtrise de l'énergie
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p362-t247 pages=362 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -12700,10 +12333,8 @@ L'ordonnance n°2010-18 du 7 janvier et le décret n°2010-719 du 28 juin 2010 r
 <!-- p. 363 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 363 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p363-t141 pages=363 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -12726,10 +12357,8 @@ Le CEA met directement en œuvre l’objectif 3 du présent programme, à savoir
 
 La présentation exhaustive du CEA est exposée dans son programme chef de file, le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur ».
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p363-t569 pages=363 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT |  | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -12737,9 +12366,8 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | › - sous plafond | 11 326 |  | 11 326 | 16 160 | 16 160 |
 | › - hors plafond | 1 926 |  | 1 946 | 1 963 | 1 976 |
 
-(2) LFI ou LFR le cas échéant.
-
-** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (172 Recherches scientifiques et technologiques pluridisciplinaires).
+- **Note** : (2) LFI ou LFR le cas échéant.
+- **Note** : ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (172 Recherches scientifiques et technologiques pluridisciplinaires).
 <!-- /tableau -->
 
 <!-- p. 364 -->
@@ -12765,10 +12393,9 @@ Par ses innovations, IFPEN favorise le développement économique des filières 
 
 IFPEN dépose près de 200 nouveaux brevets chaque année dont 50 % portent sur les « nouvelles technologies de l'énergie». IFPEN se place parmi les 13 premiers déposants au plan national et au premier rang des organismes de recherche publics rapporté à leurs effectifs.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p364-t579 pages=364 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p364-t579 pages=364 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12785,7 +12412,7 @@ Le montant de la subvention pour charges de service public prévu par le PLF 201
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p365-t168 pages=365 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -12802,7 +12429,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p365-t354 pages=365 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -12822,7 +12449,7 @@ Dans le compte de résultat :
 - les dépenses de personnel correspondent à la masse salariale, - les dépenses de fonctionnement correspondent principalement aux frais de fonctionnement directement imputés sur projets, aux frais de personnel détaché, de Plan Épargne Groupe, de taxe sur les salaires et de contribution économique territoriale, aux charges externes à immobiliser, aux dotations nettes et aux amortissements.
 
 <!-- tableau id=p365-t594 pages=365 -->
-Dans le tableau ci-dessous, l'ensemble des charges se rapportant au personnel est précisé comme suit :
+- **Titre** : Dans le tableau ci-dessous, l'ensemble des charges se rapportant au personnel est précisé comme suit :
 
 | Dépenses (milliers euros) | Exécution 2014 | Budget prévisionnel 2015 |
 | --- | --- | --- |
@@ -12849,8 +12476,9 @@ Le montant du fonds de roulement de l’établissement affiché ci-dessous tient
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p366-t484 pages=366 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p366-t484 pages=366 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12871,10 +12499,8 @@ dépréciations d’actifs.
 <!-- p. 367 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 367 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p367-t138 pages=367 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -12899,7 +12525,7 @@ Par ailleurs, la réalisation 2014 a fait l’objet d’une erreur de saisie au 
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p367-t460 pages=367 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -12945,10 +12571,9 @@ L’IFSTTAR a travaillé en 2015 sur l’organisation de ses fonctions support a
 
 L’IFSTTAR dispose également d’un schéma pluriannuel immobilier pour l’exercice 2016 ciblé sur la planification des maintenances immobilières.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p368-t525 pages=368 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p368-t525 pages=368 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12970,10 +12595,9 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 369 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 369 -->
 
-### BUDGET INITIAL 2015 DE L’EPST
-
-<!-- tableau id=p369-t147 pages=369 unite="(en milliers d’euros)" -->
-BUDGET INITIAL 2015 DE L’EPST
+<!-- tableau id=p369-t147 pages=369 -->
+- **Titre** : BUDGET INITIAL 2015 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- |
@@ -12994,7 +12618,7 @@ BUDGET INITIAL 2015 DE L’EPST
 <!-- /tableau -->
 
 <!-- tableau id=p369-t379 pages=369 -->
-(1) voté
+- **Titre** : (1) voté
 
 | Recettes | Compte financier 2014 (1) | (en milliers d’euros) Budget inital 2015 |
 | --- | --- | --- |
@@ -13046,8 +12670,9 @@ De la même manière, les premiers versements d’avance des projets élus au fi
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p370-t622 pages=370 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p370-t622 pages=370 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -13064,10 +12689,8 @@ dépréciations d’actifs.
 <!-- p. 371 -->
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 371 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p371-t150 pages=371 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -13088,7 +12711,7 @@ L’IFSTTAR inscrit sa politique des ressources humaines dans l’objectif gén�
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p371-t387 pages=371 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -13154,10 +12777,8 @@ Les modalités de pilotage de l'INERIS se fondent sur :
 
 - un Comité d’audit budgétaire et comptable.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p372-t481 pages=372 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -13209,10 +12830,9 @@ Par ailleurs, l’IRSN a lancé en 2015, un projet destiné à renforcer le pilo
 <!-- p. 374 -->
 <!-- entete-page: 374 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLF 2016 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p374-t158 pages=374 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p374-t158 pages=374 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13236,7 +12856,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p374-t524 pages=374 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -13256,7 +12876,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 375 -->
 
 <!-- tableau id=p375-t130 pages=375 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -13287,8 +12907,9 @@ Le tableau ci-dessus est réalisé pour l’année 2015 sur la base du budget in
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p375-t606 pages=375 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p375-t606 pages=375 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -13306,10 +12927,8 @@ dépréciations d’actifs.
 <!-- p. 376 -->
 <!-- entete-page: 376 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLF 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p376-t138 pages=376 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -13330,7 +12949,7 @@ Le plafond d’emplois 2016 de l’IRSN tient compte d’un transfert de 7 ETPT 
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p376-t362 pages=376 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -13439,10 +13058,8 @@ Les quatre objectifs de performance retenus dans le cadre du programme assurent 
 
 -le développement de l’innovation qui est recherché par la poursuite de l’objectif n° 3 « Contribuer au développement des entreprises technologiquement innovantes ».
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p380-t645 pages=380 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -13488,7 +13105,7 @@ Enfin, les investissements d’avenir ont été mobilisés dès 2013 pour souten
 ### INDICATEUR 1.1 Impact de la politique des pôles de compétitivité sur les entreprises et les territoires
 
 <!-- tableau id=p382-t467 pages=382 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13539,7 +13156,7 @@ L’évaluation des partenariats et des retombées industrielles fournit une mes
 ### INDICATEUR 2.1 Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche
 
 <!-- tableau id=p383-t594 pages=383 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13586,7 +13203,7 @@ L’effet de la prise en compte du GENES sur les indicateurs 2.1 n’est pas mes
 ### INDICATEUR 2.2 Bibliométrie des écoles
 
 <!-- tableau id=p385-t171 pages=385 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13610,7 +13227,7 @@ L’innovation et l’intégration de nouvelles technologies dans les produits e
 ### INDICATEUR 3.1 Écart entre la croissance des entreprises aidées par Bpifrance Financement et celle des entreprises comparables
 
 <!-- tableau id=p385-t612 pages=385 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13643,7 +13260,7 @@ Une analyse approfondie des résultats de cet indicateur montre sa très grande 
 ### INDICATEUR 3.2 Taux de pérennité à trois ans des entreprises technologiques aidées par les écoles
 
 <!-- tableau id=p386-t382 pages=386 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13678,7 +13295,7 @@ La capacité des écoles du programme à développer leurs ressources propres, e
 ### INDICATEUR 4.1 Coût unitaire de formation par étudiant
 
 <!-- tableau id=p387-t270 pages=387 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13706,7 +13323,7 @@ La cible est fixée de façon à assurer une décroissance maîtrisée des coût
 ### INDICATEUR 4.2 Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
 <!-- tableau id=p387-t643 pages=387 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13737,7 +13354,7 @@ Indicateur 4.2.3 : la proportion des docteurs formés par les écoles et qui son
 ### INDICATEUR 4.3 Ratio ressources propres sur ressources totales des écoles
 
 <!-- tableau id=p388-t437 pages=388 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13763,10 +13380,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p389-t255 pages=389 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13776,10 +13391,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 | Total | 104 803 002 | 222 933 101 | 451 781 917 | 12 415 000 | 791 933 020 | 98 210 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p389-t431 pages=389 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13794,10 +13407,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p390-t255 pages=390 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -13807,10 +13418,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 | Total | 103 653 816 | 224 154 303 | 502 070 371 | 829 878 490 | 98 210 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p390-t424 pages=390 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -13823,10 +13432,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 <!-- p. 391 -->
 <!-- entete-page: PLF 2016 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 391 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p391-t237 pages=391 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -13856,10 +13463,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
-
-<!-- tableau id=p392-t352 pages=392-393 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
+<!-- tableau id=p392-t352 pages=392-393 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -13894,10 +13500,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p394-t224 pages=394 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13919,10 +13523,8 @@ Au PLF 2016, l’évolution observable par rapport au PLF 2015 est le rattacheme
 
 Au sein de l’action 1 du programme 192 deux nouvelles activités ont été créées pour le financement des opérations liées à Saclay : GENES Investissement (au sein du BOP CGEN) et IMT investissement (au sein du BOP CIET).
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p394-t611 pages=394 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2015 | Emplois (ETPT) › Effet des mesures de périmètre pour 2016 | Emplois (ETPT) › Effet des mesures de transfert pour 2016 | Emplois (ETPT) › Effet des corrections techniques pour 2016 | Emplois (ETPT) › Impact des schémas d’emplois pour 2016 | Emplois (ETPT) › dont extension en année pleine des schémas d'emplois 2015 sur 2016 | Emplois (ETPT) › dont impact des schémas d'emplois 2016 sur 2016 | Emplois (ETPT) › Plafond demandé pour 2016 | Crédits › Demandés pour 2016 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13947,10 +13549,9 @@ Dans les Écoles des mines, les emplois sont majoritairement occupés par des ag
 
 Le plafond d’emplois a été construit sur : - la suppression en 2016 de -3 ETP, soit +3 ETPT compte tenu de dates moyennes de sorties globalement plus tardives que les entrées, ce qui se compensera dans l’extension en année pleine sur 2017 ; - un effet année pleine sur 2016 des suppressions figurant dans le PAP 2015 (-3 ETP).Celui-ci s’établit à -2 ETPT ; - une correction technique de -11 ETPT (-3 ETPT pour les écoles des mines et -8 ETPT pour le GENES) visant à ajuster le plafond d’emplois 2016 au regard de la consommation constatée en 2014.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p395-t308 pages=395 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p395-t308 pages=395 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13965,10 +13566,8 @@ Pour l’année 2016, l’évolution de la structure des emplois est marquée pa
 
 L’évolution des effectifs est retracée dans les tableaux ci-après :
 
-#### Hypothèses de sorties
-
 <!-- tableau id=p395-t546 pages=395 -->
-Hypothèses de sorties
+- **Titre** : Hypothèses de sorties
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -13991,10 +13590,8 @@ Toutes catégories confondues, la date moyenne de départ se situe :
 
 -fin juin pour les Écoles des mines ; - fin août pour le GENES.
 
-#### Hypothèses d’entrées
-
 <!-- tableau id=p396-t194 pages=396 -->
-Hypothèses d’entrées
+- **Titre** : Hypothèses d’entrées
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -14013,10 +13610,8 @@ La date moyenne d’entrée est estimée comme intervenant pour les agents de to
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p396-t442 pages=396 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2015 ETPT | PLF 2016 ETPT |
 | --- | --- | --- |
@@ -14031,10 +13626,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 L’ensemble des emplois sont portés par les établissements publics d’enseignement supérieur et de recherche sous tutelle du ministère de l’économie, de l’industrie et du numérique.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p396-t627 pages=396 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -14099,10 +13692,8 @@ La même équipe RH s’occupe de l’ensemble de la gestion des agents rémuné
 <!-- p. 398 -->
 <!-- entete-page: 398 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p398-t150 pages=398 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -14114,10 +13705,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Total Titre 2 (hors CAS pensions) | 74 910 899 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p398-t301 pages=398 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
 | --- | --- |
@@ -14156,10 +13745,8 @@ La ligne « autres » de la rubrique « Autres variations des dépenses de perso
 <!-- p. 399 -->
 <!-- entete-page: PLF 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 399 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p399-t136 pages=399 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -14181,10 +13768,8 @@ Le PLF 2016 a été construit avec l’hypothèse d’une valeur du point foncti
 
 Par ailleurs, la mise en œuvre du dispositif de garantie individuelle du pouvoir d’achat (GIPA) prévue par le décret n°2008-539 du 6 juin 2008 devrait s’élever à 177 700 €.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p399-t446 pages=399 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2016 | Coût 2016 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14205,10 +13790,8 @@ Un glissement vieillesse technicité (GVT) négatif de – 429 753 € est prév
 <!-- p. 400 -->
 <!-- entete-page: 400 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p400-t150 pages=400 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -14228,10 +13811,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale (CAS
 
 Aucune contribution n’est versée au titre de la subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE).
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p400-t418 pages=400 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2016 |
 | --- | --- | --- |
@@ -14258,7 +13839,7 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p401-t164 pages=401 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14268,7 +13849,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p401-t269 pages=401 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2016 | CP sur engagements à couvrir après 2016 |
 | --- | --- |
@@ -14279,10 +13860,9 @@ L’Institut Mines-Télécom et les écoles des mines sont inscrits dans tous le
 
 Les montants inscrits au titre de la génération de CPER 2015-2020 sont présentés dans le cadre du PAP sous réserve des modifications éventuelles qui pourraient intervenir dans le cadre de la finalisation du processus de contractualisation (signature des derniers contrats, avenants, harmonisation des enveloppes).
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p401-t463 pages=401 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p401-t463 pages=401 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -14314,20 +13894,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p402-t191 pages=402 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 995 153 651 |  | 808 056 507 | 862 120 946 | 793 874 804 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p402-t345 pages=402 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -14339,10 +13915,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 840 390 055 | 207 258 271 | 209 352 016 | 322 214 480 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p402-t564 pages=402 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -14358,10 +13932,8 @@ Les engagements sur années antérieures non couverts par des paiements au 31/12
 
 ACTION N° 01 40,6 %
 
-### Organismes de formation supérieure et de recherche
-
 <!-- tableau id=p404-t222 pages=404 -->
-Organismes de formation supérieure et de recherche
+- **Titre** : Organismes de formation supérieure et de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -14392,10 +13964,8 @@ Enfin, les écoles sont également impliquées dans la constitution des nouvelle
 
 (IDEX), instituts de recherche technologique (IRT), instituts d’excellence en énergies décarbonées (IEED), laboratoires d’excellence (LABEX) du programme d’investissements d’avenir, notamment dans le cadre du projet de campus de Paris-Saclay.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p405-t206 pages=405 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14409,7 +13979,7 @@ Enfin, les écoles sont également impliquées dans la constitution des nouvelle
 <!-- /tableau -->
 
 <!-- tableau id=p405-t385 pages=405 -->
-Les dépenses de fonctionnement regroupent les subventions pour charges de service public versées aux écoles du programme, soit 199 M€ (AE=CP) en 2016, ventilés de la manière suivante :
+- **Titre** : Les dépenses de fonctionnement regroupent les subventions pour charges de service public versées aux écoles du programme, soit 199 M€ (AE=CP) en 2016, ventilés de la manière suivante :
 
 | Opérateurs | AE=CP |
 | --- | --- |
@@ -14438,10 +14008,8 @@ Les dotations en fonds propres sont destinées en 2016 à couvrir la participati
 
 ACTION N° 02 43,6 %
 
-### Soutien et diffusion de l'innovation technologique
-
 <!-- tableau id=p406-t195 pages=406 -->
-Soutien et diffusion de l'innovation technologique
+- **Titre** : Soutien et diffusion de l'innovation technologique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -14484,10 +14052,8 @@ Les droits de propriété industrielle faisant l’objet d’une cession ou d’
 
 La mesure a bénéficié à 200 entreprises en 2013, pour un coût évalué à 400 M€ en 2014 (dépense fiscale 320 139).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p407-t242 pages=407 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14568,10 +14134,8 @@ Cette action est mise en œuvre par la DGE dans le cadre de deux dispositifs :
 
 Un fonds de concours a par ailleurs été créé en 2015 et rattaché au programme 192 pour le financement du volet « programme national » du dispositif de soutien à la nanotechnologie Nano2017 (cf.infra).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p409-t248 pages=409 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14641,7 +14205,7 @@ Les crédits de paiement demandés au titre de la politique des pôles de compé
 Sont par ailleurs prévus 1,9 M€ de crédits de paiement pour honorer des restes à payer du plan de relance – volet numérique.
 
 <!-- tableau id=p411-t179 pages=411 -->
-PAIEMENTS PREVISIONNELS 2016
+- **Titre** : PAIEMENTS PREVISIONNELS 2016
 
 | ANNEES D'ENGAGEMENTS | Antérieurs à 2014 | 2014 | 2015 | 2016 | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -14656,10 +14220,9 @@ PAIEMENTS PREVISIONNELS 2016
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p412-t210 pages=412 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p412-t210 pages=412 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14677,10 +14240,8 @@ Ce programme contribue également au financement de l’École nationale supéri
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p412-t516 pages=412 lignes=ETP|ETPT -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14707,10 +14268,8 @@ Sur le budget propre du GENES, si le nombre d’ETPT sous plafond reste stable, 
 
 Pour le LNE, compte tenu de sa situation financière actuelle, les effectifs hors plafond resteront stables en 2016.
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p413-t246 pages=413 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2014 (1) | LFI 2015 (3) | PLF 2016 |
 | --- | --- | --- | --- |
@@ -14720,10 +14279,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p413-t395 pages=413 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -14807,10 +14364,9 @@ Les écoles des mines favorisent également la création d'entreprises, soit par
 <!-- p. 416 -->
 <!-- entete-page: 416 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2016 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p416-t158 pages=416 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p416-t158 pages=416 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14823,7 +14379,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p416-t334 pages=416 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -14840,7 +14396,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p416-t521 pages=416 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -14859,8 +14415,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p416-t748 pages=416 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p416-t748 pages=416 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -14871,10 +14428,8 @@ dépréciations d’actifs.
 <!-- p. 417 -->
 <!-- entete-page: PLF 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 417 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p417-t150 pages=417 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -14896,7 +14451,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p417-t398 pages=417 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -14924,7 +14479,7 @@ Les 6 écoles des mines participent à de nombreux projets dans le cadre des inv
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
 <!-- tableau id=p417-t660 pages=417 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -14969,10 +14524,9 @@ Le centre de formation continue en économie et statistique du GENES a plus de 5
 
 Une convention d’objectifs et de performance pluriannuelle portant sur la période 2017 -2021 sera négociée en 2016 en parallèle de l’élaboration du prochain triennal. Les grandes orientations stratégiques de l’établissement sont actuellement : - le développement du centre d’accès sécurisé distant aux données (CASD) qui passe par un accroissement de la diversité et du volume de données mises à disposition, ainsi que par la participation au projet Big Data TERALAB ; - l’implantation, à l’horizon 2016, de l'ENSAE ParisTech et des laboratoires parisiens du CREST sur le campus de Paris Saclay : l'ENSAE ParisTech est membre de la fondation de coopération scientifique (FCS) Paris-Saclay, porteur de l'IDEX lauréat en 2012 des investissements d’avenir ; - le renforcement des investissements dans les technologies de la formation (classes virtuelles, MOOCS) et la diffusion d’une offre de formation inter-entreprises en Europe, notamment au travers du programme European Statistical Training Program (ESTP), pour le centre de formation continue du GENES ; - la poursuite du développement de l'ENSAI, en cherchant à accroître sa visibilité et sa notoriété, du niveau local, en développant les partenariats avec les grandes écoles et les universités de la métropole rennaise, jusqu’au niveau international, en développant les coopérations avec les écoles et les universités étrangères, notamment africaines.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p419-t606 pages=419 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p419-t606 pages=419 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14991,7 +14545,7 @@ L’évolution prévue des crédits entre la LFI 2015 et le PLF 2016 s’expliqu
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p420-t168 pages=420 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -15008,7 +14562,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p420-t354 pages=420 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -15029,8 +14583,9 @@ Les grandes tendances du budget s’inscrivent dans la continuité par rapport a
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p420-t660 pages=420 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p420-t660 pages=420 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15041,10 +14596,8 @@ dépréciations d’actifs.
 <!-- p. 421 -->
 <!-- entete-page: PLF 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 421 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p421-t138 pages=421 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -15067,7 +14620,7 @@ Sur le budget propre de l’opérateur, si le nombre d’ETPT sous plafond reste
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p421-t450 pages=421 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -15092,7 +14645,7 @@ Le GENES est impliqué dans trois programmes d’investissements d’avenir de l
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
 <!-- tableau id=p422-t148 pages=422 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -15151,10 +14704,9 @@ Sur le plan immobilier, on notera également que la Maison de l’Innovation des
 <!-- p. 424 -->
 <!-- entete-page: 424 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2016 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p424-t194 pages=424 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p424-t194 pages=424 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15168,7 +14720,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p424-t382 pages=424 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -15185,7 +14737,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p424-t569 pages=424 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -15209,8 +14761,9 @@ Pour mémoire, la ligne au sein du budget initial 2015 « autres subventions d�
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p425-t194 pages=425 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p425-t194 pages=425 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15218,10 +14771,8 @@ dépréciations d’actifs.
 | Total | 117 377 | 36 293 | 1 672 | 24 490 | 179 832 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p425-t292 pages=425 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -15242,7 +14793,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p425-t528 pages=425 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -15261,7 +14812,7 @@ L’Institut Mines-Télécom contribue à de nombreux projets dans le cadre des 
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
 <!-- tableau id=p426-t148 pages=426 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -15305,10 +14856,9 @@ La stratégie de développement immobilier du LNE est particulièrement suivie p
 
 Une actualisation du SPSI du LNE devrait avoir lieu courant 2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p427-t650 pages=427 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p427-t650 pages=427 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15333,7 +14883,7 @@ Les dépenses d’intervention (4 419 k€) ne figurent plus dans le compte de r
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p428-t276 pages=428 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -15350,7 +14900,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p428-t463 pages=428 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -15369,8 +14919,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p428-t690 pages=428 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p428-t690 pages=428 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15381,10 +14932,8 @@ dépréciations d’actifs.
 <!-- p. 429 -->
 <!-- entete-page: PLF 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 429 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p429-t138 pages=429 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -15462,7 +15011,7 @@ Il s’agit, dans le cadre d’une concertation et d’une coopération du minis
 ### INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p433-t415 pages=433 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15484,10 +15033,8 @@ Le plan à moyen terme (PMT) du CNES, structuré en deux parties (duale à carac
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p434-t255 pages=434 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -15498,10 +15045,8 @@ Le plan à moyen terme (PMT) du CNES, structuré en deux parties (duale à carac
 | Total | 27 318 031 | 152 756 714 | 180 074 745 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p434-t460 pages=434 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -15517,10 +15062,8 @@ Le plan à moyen terme (PMT) du CNES, structuré en deux parties (duale à carac
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p435-t255 pages=435 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -15531,10 +15074,8 @@ Le plan à moyen terme (PMT) du CNES, structuré en deux parties (duale à carac
 | Total | 33 318 031 | 158 756 714 | 192 074 745 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p435-t460 pages=435 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -15548,10 +15089,8 @@ Le plan à moyen terme (PMT) du CNES, structuré en deux parties (duale à carac
 <!-- p. 436 -->
 <!-- entete-page: 436 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p436-t237 pages=436 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -15567,10 +15106,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p437-t224 pages=437 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15582,7 +15119,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- /tableau -->
 
 <!-- tableau id=p437-t460 pages=437 -->
-En M€ (AE=CP)
+- **Titre** : En M€ (AE=CP)
 
 |  | Recherche duale / Sciences du vivant | Recherche duale / Inf ormation Communication | Recherche duale / Aérospatial | Recherche duale / R&D duaux (1) | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15597,7 +15134,7 @@ Les crédits de la contribution du budget de la défense au CEA et au CNES sont 
 Le programme interministériel de R&D NRBC-E (nucléaire, radiologique, biologique et chimique - explosif) est un programme de recherche dont la gouvernance repose sur un comité de pilotage interministériel présidé par le secrétariat général de la défense et de la sécurité nationale (SGDSN) et une cellule exécutive associant la DGA et le CEA.
 
 <!-- tableau id=p437-t707 pages=437 -->
-ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
+- **Titre** : ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
 | Opérations stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15615,10 +15152,9 @@ Les crédits en engagements et en paiements du programme 191 ouverts par le proj
 
 Les montants prévisionnels de versements pour 2015 ont été portés à 193,32 M€, suite au transfert, par décret n° 2015-867 du 15 juillet 2015, de 1,25 M€ du programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » vers le programme 191 pour le financement d’une partie des contrats de recherche passés par le CEA en vue de développer la prochaine génération de supercalculateurs.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p438-t320 pages=438 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p438-t320 pages=438 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -15637,10 +15173,8 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p439-t187 pages=439 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15685,10 +15219,8 @@ au-delà de 2018 sur AE nouvelles en 2016
 
 Totaux 180 074 745
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p439-t560 pages=439 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15702,10 +15234,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 ACTION N° 01 4,2 %
 
-### Recherche duale en sciences du vivant
-
 <!-- tableau id=p440-t222 pages=440 -->
-Recherche duale en sciences du vivant
+- **Titre** : Recherche duale en sciences du vivant
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -15731,10 +15261,8 @@ Pour le volet NRBC-E (4,2 M€), l’effort de recherche portera sur les dévelo
 
 ### SYNTHESE DE L’ACTION
 
-### TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
-
 <!-- tableau id=p440-t669 pages=440 -->
-TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | ' › Unité dœuvre | Volume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15757,10 +15285,8 @@ TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 |  | Somme Eng. 19,44 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p441-t253 pages=441 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15771,10 +15297,8 @@ TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 
 ACTION N° 02 3,5 %
 
-### Recherche duale en sciences et techniques de l'information et de la communication
-
 <!-- tableau id=p441-t399 pages=441 -->
-Recherche duale en sciences et techniques de l'information et de la communication
+- **Titre** : Recherche duale en sciences et techniques de l'information et de la communication
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -15807,10 +15331,8 @@ Cybersécurité En 2016, les efforts de recherche en cybersécurité seront foca
 
 ### SYNTHESE DE L’ACTION
 
-### TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENTS (EN M€)
-
 <!-- tableau id=p442-t218 pages=442 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENTS (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENTS (EN M€)
 
 | Ni veau | D i ti escrp on | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | U itéd' n œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15818,10 +15340,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENTS (EN M€)
 |  | Total | 6 299 000 | 6 299 000 |  |  |  |
 <!-- /tableau -->
 
-### ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2 (EN M€)
-
 <!-- tableau id=p442-t326 pages=442 -->
-ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2 (EN M€)
+- **Titre** : ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2 (EN M€)
 
 | ACT | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15832,10 +15352,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENTS (EN M€)
 |  | Somme Eng. 11,06 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p442-t497 pages=442 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15846,10 +15364,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENTS (EN M€)
 
 ACTION N° 03 84,8 %
 
-### Recherche duale dans le domaine aérospatial
-
 <!-- tableau id=p442-t642 pages=442 -->
-Recherche duale dans le domaine aérospatial
+- **Titre** : Recherche duale dans le domaine aérospatial
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -15899,10 +15415,8 @@ Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans l
 
 ### SYNTHESE DE L’ACTION
 
-### TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
-
 <!-- tableau id=p444-t292 pages=444 -->
-TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 
 | Ni veau | D i ti escrp on | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | U itéd' n œuv re | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15914,10 +15428,8 @@ La dotation versée au Centre national d’études spatiales (CNES) permet de fi
 
 Ces projets, qui impliquent la recherche et le développement de satellites, sont par nature pluriannuels. Leur financement est suivi dans le cadre des documents présentés au conseil d’administration du CNES, notamment le plan moyen terme.
 
-### ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2 (EN M€)
-
 <!-- tableau id=p444-t465 pages=444 -->
-ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2 (EN M€)
+- **Titre** : ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2 (EN M€)
 
 | ACT | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15928,10 +15440,8 @@ Ces projets, qui impliquent la recherche et le développement de satellites, son
 |  | Somme Eng. 311,51 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p444-t604 pages=444 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15941,7 +15451,7 @@ Ces projets, qui impliquent la recherche et le développement de satellites, son
 <!-- /tableau -->
 
 <!-- tableau id=p444-t746 pages=444 -->
-7,4 %
+- **Titre** : 7,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -15970,10 +15480,8 @@ Pour le volet NRBC-E, les priorités de recherche concerneront la poursuite du d
 
 ### SYNTHESE DE L’ACTION
 
-### TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CREDITS DE PAIEMENT (EN M€)
-
 <!-- tableau id=p445-t566 pages=445 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CREDITS DE PAIEMENT (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CREDITS DE PAIEMENT (EN M€)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | ' › Unité dœuvre | Volume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15986,10 +15494,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CREDITS DE PAIEMENT (EN M€)
 <!-- p. 446 -->
 <!-- entete-page: 446 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p446-t151 pages=446 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16003,10 +15509,9 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CREDITS DE PAIEMENT (EN M€)
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p447-t210 pages=447 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p447-t210 pages=447 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -16039,10 +15544,8 @@ Le CEA contribue à l’objectif et à l’indicateur de performance associé, a
 
 La subvention de charges pour service public attribuée au CEA pour 2016 s’élève à 27,3 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p448-t525 pages=448 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -16082,10 +15585,8 @@ Le CNES contribue à l’objectif et à l’indicateur de performance associé, 
 
 La dotation en fonds propres attribuée au CNES pour 2016 s’élève à 152,8 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p449-t567 pages=449 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -16151,10 +15652,8 @@ Le ministère s’attachera également à soutenir le développement de l’inte
 
 L’action du ministère permettra également de continuer à construire et à soutenir des pôles d'excellence scientifique en lien étroit avec des unités mixtes de recherche et des réseaux de partenaires français. Cette dynamique est aujourd’hui renforcée par des projets « Equipex » et « Labex » du Programme Investissements d’Avenir (PIA) du MENESR, dans lesquels les équipes du ministère sont impliquées.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p453-t488 pages=453 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -16186,7 +15685,7 @@ L'établissement public du Palais de la Découverte et de la Cité des sciences 
 ### INDICATEUR 1.1 Évolution du nombre annuel de visiteurs physiques et virtuels d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p454-t477 pages=454 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16212,7 +15711,7 @@ En 2014, la fréquentation des sites Internet d'Universcience a connu une baisse
 ### INDICATEUR 1.2 Taux de satisfaction des visiteurs d'Universcience
 
 <!-- tableau id=p455-t241 pages=455 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16239,7 +15738,7 @@ Le ministère de la Culture et de la Communication s'engage à développer le ta
 ### INDICATEUR 2.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p456-t330 pages=456 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16263,10 +15762,8 @@ La prévision 2015 initialement prévue à 22,4 % a été actualisée à 22 % de
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p457-t255 pages=457 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16275,10 +15772,8 @@ La prévision 2015 initialement prévue à 22,4 % a été actualisée à 22 % de
 | Total | 100 726 802 | 353 125 | 4 232 636 | 17 815 892 | 123 128 455 | 658 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p457-t394 pages=457 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16292,10 +15787,8 @@ La prévision 2015 initialement prévue à 22,4 % a été actualisée à 22 % de
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p458-t255 pages=458 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16304,10 +15797,8 @@ La prévision 2015 initialement prévue à 22,4 % a été actualisée à 22 % de
 | Total | 100 688 045 | 353 125 | 4 326 136 | 12 030 892 | 117 398 198 | 80 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p458-t394 pages=458 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16319,10 +15810,8 @@ La prévision 2015 initialement prévue à 22,4 % a été actualisée à 22 % de
 <!-- p. 459 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 459 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p459-t237 pages=459 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -16347,10 +15836,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p460-t224 pages=460 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16359,10 +15846,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 123 128 455 | 123 128 455 |  | 123 144 698 | 123 144 698 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p460-t381 pages=460 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p460-t381 pages=460 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -16391,20 +15877,16 @@ Le programme 186 subventionne également l’institut national d’histoire de l
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p461-t187 pages=461 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 3 416 359 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 113 400 603 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 112 886 911 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 3 930 051 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p461-t341 pages=461 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16416,10 +15898,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 123 802 698 3 913 808 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p461-t564 pages=461 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -16437,10 +15917,8 @@ La prévision de consommation des CP en 2016 sur AE engagées antérieurement s�
 
 ACTION N° 01 7,2 %
 
-### Recherche culturelle
-
 <!-- tableau id=p462-t222 pages=462 -->
-Recherche culturelle
+- **Titre** : Recherche culturelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -16466,10 +15944,8 @@ Cette action porte également les recherches transversales aux domaines de comp�
 <!-- p. 464 -->
 <!-- entete-page: 464 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p464-t151 pages=464 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16614,10 +16090,8 @@ Les crédits prévus dans le cadre des appels à projet concernant les écoles n
 
 ACTION N° 03 92,8 %
 
-### Culture scientifique et technique
-
 <!-- tableau id=p468-t554 pages=468 -->
-Culture scientifique et technique
+- **Titre** : Culture scientifique et technique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -16640,10 +16114,8 @@ L’Établissement public du Palais de la Découverte et de la Cité des science
 
 - concourir à la recherche scientifique et en diffuser les résultats dans les domaines de l’histoire des sciences et des techniques, de la muséologie, des rapports entre science et société et entre science et art.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p469-t299 pages=469 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16683,10 +16155,9 @@ Le détail de l’activité de l’établissement public Universcience est prés
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p470-t210 pages=470 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p470-t210 pages=470 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -16706,10 +16177,8 @@ Par ailleurs, le programme subventionne également le CNRS ainsi que les écoles
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p470-t565 pages=470 -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT › Universcience | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond › 1 097 1 059 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond › 8 9 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés › 1 1 | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16723,10 +16192,8 @@ DE FILE
 <!-- p. 471 -->
 <!-- entete-page: PLF 2016 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 471 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p471-t150 pages=471 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -16799,10 +16266,8 @@ Les ressources propres prévisionnelles de l’établissement s’élèvent à 2
 
 En matière d’investissement (hors investissements d’avenir), Universcience maintient un niveau de dépenses très soutenu en 2015 (20,4 M€) dont 16,7 M€ sur l'entretien, la mise en sécurité et la réhabilitation des deux bâtiments (13,9 M€ de dépenses bâtimentaires courantes et 2,8 M€ en investissement lourd), 1,2 M€ sur les dépenses informatiques et 2,6 M€ sur l'offre culturelle. Par ailleurs, les investissements d’avenir précités s’élèveront à 0,7 M€ en 2015.
 
-### Indicateurs BI 2015
-
 <!-- tableau id=p473-t706 pages=473 -->
-Indicateurs BI 2015
+- **Titre** : Indicateurs BI 2015
 
 | Indicateurs | BI 2015 |
 | --- | --- |
@@ -16823,10 +16288,9 @@ Aux urgences bâtimentaires d’ores et déjà identifiées, s’ajoutent les tr
 
 Par ailleurs, les études de programmation technique, fonctionnelle et économique relatives à la grande réhabilitation de la Cité des sciences et de l’industrie seront poursuivies en 2016. En 2014 et 2015, 2,5 M€ d’AE avaient déjà été ouvertes pour lancer les premiers diagnostics de l’OPPIC. D’autres études complémentaires doivent venir compléter cette première étape sur 2016 et 2017. Ces études porteront essentiellement sur la structure du bâtiment et en particulier sur le clos et le couvert, plusieurs façades vitrées montrant aujourd’hui des signes de déformation et même d’affaissement. D’importants travaux devront ensuite être engagés à l’horizon 2018. Les études qui seront conduites entre 2015 et 2017 sont essentielles pour estimer précisément le coût de ces travaux et identifier les urgences à traiter. Parallèlement, la préparation de la restauration du Palais de la découverte dans le cadre du schéma directeur de rénovation du Grand-Palais, encore à l’étude, se poursuivra en lien avec la RMN-GP.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p474-t325 pages=474 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p474-t325 pages=474 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16843,7 +16307,7 @@ La dotation en fonds propres relative aux investissements s’élève à 16,5 M�
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p474-t604 pages=474 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -16863,7 +16327,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2016 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 475 -->
 
 <!-- tableau id=p475-t130 pages=475 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -16890,8 +16354,9 @@ A noter qu’en RAP 2014, les dons et legs avaient été comptabilisés dans l�
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p475-t475 pages=475 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p475-t475 pages=475 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -16899,10 +16364,8 @@ dépréciations d’actifs.
 | Total | 69 174 | 51 407 |  | 21 113 | 141 694 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p475-t573 pages=475 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -16926,7 +16389,7 @@ Le plafond d'emplois de l'opérateur passe de 1 093 ETPT en LFI 2015 à 1 061 ET
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p476-t176 pages=476 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Prévision de crédits à recevoir au titre de 2016 (3) | Prévision de consommation en 2016 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -16996,10 +16459,8 @@ Le projet d’implantation des 4 sites franciliens d’AgroParistech et de l’I
 
 Enfin, d’autres actions concourant notamment à la réalisation de l’objectif n°2 du programme, relatif à l’organisation des formations dans des conditions optimales de coût et de qualité de service, seront mises en place, visant à poursuivre la modernisation du pilotage des établissements d’enseignement supérieur, en développant le contrôle interne et la comptabilité analytique, et en poursuivant la contractualisation d’objectifs et de performance, dans le cadre de la mise en œuvre du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique ( décret GBCP ) à compter du 1er janvier 2016.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p479-t634 pages=479 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -17027,7 +16488,7 @@ L’efficacité socio-économique de l’enseignement supérieur agricole et vé
 ### INDICATEUR 1.1 Taux d’insertion des diplômés
 
 <!-- tableau id=p480-t368 pages=480 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17061,7 +16522,7 @@ Le niveau d’atteinte de cet objectif est mesuré au travers du coût unitaire 
 ### INDICATEUR 2.1 Coût unitaire de formation par étudiant pour l'Etat (cursus de référence)
 
 <!-- tableau id=p481-t294 pages=481 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17088,7 +16549,7 @@ Le but est de maintenir une part suffisante de l’activité en faveur de l’ap
 ### INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques
 
 <!-- tableau id=p482-t171 pages=482 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17112,10 +16573,8 @@ L’indicateur a connu par le passé des évolutions de plusieurs points d’une
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p483-t255 pages=483 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17124,10 +16583,8 @@ L’indicateur a connu par le passé des évolutions de plusieurs points d’une
 | Total | 205 271 337 | 65 899 084 | 46 295 499 | 16 490 000 | 333 955 920 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p483-t403 pages=483 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17141,10 +16598,8 @@ L’indicateur a connu par le passé des évolutions de plusieurs points d’une
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p484-t255 pages=484 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17153,10 +16608,8 @@ L’indicateur a connu par le passé des évolutions de plusieurs points d’une
 | Total | 200 654 435 | 65 992 519 | 46 755 222 | 19 540 000 | 332 942 176 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p484-t402 pages=484 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17168,10 +16621,8 @@ L’indicateur a connu par le passé des évolutions de plusieurs points d’une
 <!-- p. 485 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 485 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p485-t237 pages=485 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -17199,10 +16650,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p486-t352 pages=486 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p486-t352 pages=486 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -17210,10 +16660,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Coût total des dépenses fiscales20 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p486-t526 pages=486 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p486-t526 pages=486 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -17230,10 +16679,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p487-t224 pages=487 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17242,10 +16689,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | Total | 205 271 337 | 128 684 583 | 333 955 920 | 205 271 337 | 127 934 583 | 333 205 920 |
 <!-- /tableau -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p487-t392 pages=487 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2015 | Emplois (ETPT) › Effet des mesures de périmètre pour 2016 | Emplois (ETPT) › Effet des mesures de transfert pour 2016 | Emplois (ETPT) › Effet des corrections techniques pour 2016 | Emplois (ETPT) › Impact des schémas d’emplois pour 2016 | Emplois (ETPT) › dont extension en année pleine des schémas d'emplois 2015 sur 2016 | Emplois (ETPT) › dont impact des schémas d'emplois 2016 sur 2016 | Emplois (ETPT) › Plafond demandé pour 2016 | Crédits › Demandés pour 2016 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17266,10 +16711,9 @@ Le plafond d’emplois du programme 142 augmente de +49 ETPT en raison de deux t
 
 - +29 ETPT occupés par des personnels non-enseignants affectés au sein de l'école AgroSup Dijon qui étaient jusqu'à présent payés par le ministère de l’enseignement supérieur et de la recherche.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p487-t689 pages=487 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p487-t689 pages=487 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17294,10 +16738,8 @@ Compte tenu du schéma d'emplois, 183 entrées sont prévues. Le nombre de primo
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p488-t348 pages=488 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2015 ETPT | PLF 2016 ETPT |
 | --- | --- | --- |
@@ -17312,10 +16754,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les 2 744 ETPT inscrits dans la catégorie des « opérateurs rattachés » correspondent aux personnels en poste dans les  établissements d’enseignement supérieur agricole et de recherche. Les 24 ETPT imputés dans la catégorie « Autres » sont également affectés dans ces établissements, sans être imputés dans leurs dotations (au titre des emplois de chefs de projet ou de doctorants).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p488-t557 pages=488 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -17324,10 +16764,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 2 768 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p488-t680 pages=488 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -17342,10 +16780,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 489 -->
 <!-- entete-page: PLF 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 489 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p489-t142 pages=489 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
 | --- | --- |
@@ -17393,10 +16829,8 @@ Les dépenses de personnel du programme 142, hors contributions au CAS pensions,
 
 - au rebasage des dépenses de CET pour+0,2 M€.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p489-t671 pages=489 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -17416,10 +16850,8 @@ COÛTS ENTRÉE-SORTIE
 
 Le PLF 2016 est construit avec une hypothèse de valeur du point d’indice de la fonction publique de 55,5635 €, stable par rapport à 2014. Le coût prévisionnel de mise en œuvre du dispositif de garantie individuelle du pouvoir d’achat (GIPA) prévu par le décret n° 2008-539 du 6 juin 2008 modifié s’élève sur ce programme à 0,1 M€.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p490-t222 pages=490 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2016 | Coût 2016 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17444,10 +16876,8 @@ Les mesures catégorielles sont gérées suivant des orientations ministérielle
 
 Le glissement vieillesse-technicité (GVT) solde est estimé à +0,45 % en 2015, soit 0,6 M€, dont +2,5 M€ de GVT positif (+1,88 %) et -1,9 M€ de GVT négatif (-1,43 %).
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p490-t564 pages=490 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -17462,10 +16892,8 @@ Il est prévu une contribution au Fonds national d’aide au logement (FNAL) de 
 <!-- p. 491 -->
 <!-- entete-page: PLF 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 491 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p491-t150 pages=491 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2016 |
 | --- | --- | --- |
@@ -17493,7 +16921,7 @@ Les crédits afférents à l'action sociale ministérielle sont rattachés au pr
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p491-t528 pages=491 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17503,7 +16931,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p491-t643 pages=491 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17513,7 +16941,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p491-t756 pages=491 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2016 | CP sur engagements à couvrir après 2016 |
 | --- | --- |
@@ -17525,10 +16953,9 @@ Total des crédits de paiement pour ce programme
 
 Les montants inscrits au titre de la génération de CPER 2015-2020 sont présentés dans le cadre du PAP sous réserve des modifications éventuelles qui pourraient intervenir dans le cadre de la finalisation du processus de contractualisation (signature des derniers contrats, avenants, harmonisation des enveloppes).
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p492-t218 pages=492 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p492-t218 pages=492 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -17554,20 +16981,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p493-t187 pages=493 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 6 760 391 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 214 847 741 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 122 787 741 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 10 260 391 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p493-t341 pages=493 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17577,10 +17000,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 127 934 583 6 520 045 1 246 654 3 243 692
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p493-t564 pages=493 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -17614,10 +17035,8 @@ Le solde des engagements non couverts par des paiements au 31/12/2015 se déclin
 
 L’action 1 « Enseignement supérieur » comporte quatre objets : l’enseignement supérieur public, la formation initiale des agents de l’État, l’enseignement supérieur sous contrat et les aides aux étudiants.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p494-t376 pages=494 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17691,10 +17110,8 @@ En 2015 a débuté un nouveau CPER. Les arbitrages sont majoritairement achevés
 
 ACTION N° 02 10,6 %
 
-### Recherche, développement et transfert de technologie
-
 <!-- tableau id=p496-t543 pages=496 -->
-Recherche, développement et transfert de technologie
+- **Titre** : Recherche, développement et transfert de technologie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -17704,10 +17121,8 @@ Recherche, développement et transfert de technologie
 
 Cette action se partage entre l’appui à la recherche, d’une part, les aides au transfert de technologie et au développement agricole, d’autre part.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p496-t710 pages=496 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17759,10 +17174,9 @@ La dotation destinée au soutien de BpiFrance est désormais portée par le prog
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p499-t210 pages=499 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p499-t210 pages=499 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -17778,10 +17192,8 @@ Le programme 142 finance également l’INRA et l’IRSTEA dont il n’est pas c
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p499-t426 pages=499 lignes=ETP|ETPT -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17795,10 +17207,8 @@ DE FILE
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p499-t620 pages=499 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -17824,10 +17234,9 @@ Rappel du schéma d’emplois 2016 en ETP (10)
 
 L’Association de coordination technique agricole (ACTA) et l’Association de coordination technique des industries agroalimentaires (ACTIA), associations loi 1901, sont les « structures nationales de coordination » des réseaux d’instituts et de centres techniques, agricoles pour la première et agroalimentaires pour la seconde. Elles jouent un rôle fondamental d’interface entre la recherche publique d’amont et les professionnels (agriculteurs et industriels), indispensable pour l’innovation. Elles sélectionnent, soutiennent et évaluent des projets de recherche appliquée. Elles assurent la cohérence des projets financés et leur adéquation avec les orientations stratégiques pluriannuelles retenues. Le ministère souhaite renforcer le rôle d’animation de ces structures. L’ACTA et l’ACTIA sont rattachées à l’action « Recherche, développement et transfert de technologies » qui regroupe le financement d’opérations venant en appui aux politiques publiques du ministère (formation à et par la recherche, aide à la décision publique, appui aux secteurs économiques) d’une part, visant à renforcer les interactions et les échanges entre la formation, la recherche et le développement dans les domaines de l’agriculture, de l’alimentation et du développement des territoires ruraux d’autre part. Le conseil d’administration de l’ACTA comprend un contrôleur général économique et financier (nommé par le ministre en charge de l’économie et du budget) et un représentant de l’État (nommé par le ministre chargé de l’agriculture). Les ministères chargés de l’agriculture, de la recherche et de l’environnement sont représentés dans le conseil d’orientation scientifique et technique (COST) qui définit, dans le cadre du plan d’orientation scientifique et technique quinquennal, les thèmes et orientations prioritaires. Les deux contrats d’objectifs (un pour chacune des deux associations) ont été renouvelés et signés avec l’ACTA fin 2013 et avec l’ACTIA début 2014, pour la période 2014-2020. Le ministère souhaite rationaliser les réseaux existants, renforcer l’excellence de la recherche effectuée dans les instituts et centres techniques et développer leurs liens avec la recherche et la formation. À cet effet, en application de la loi n°2006-11 du 5 janvier 2006 d’orientation agricole, le ministère a élaboré une procédure de qualification des instituts et centres techniques et promeut de nouvelles formes de partenariat avec les organismes de recherche et d’enseignement supérieur (unité mixte technologique et réseau mixte technologique).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p500-t610 pages=500 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p500-t610 pages=500 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17851,7 +17260,7 @@ Il existe des écarts entre les financements attribués à l'ACTA et l'ACTIA par
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p501-t316 pages=501 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -17868,7 +17277,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p501-t504 pages=501 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -17889,8 +17298,9 @@ S’agissant du compte de résultat, certaines données ne peuvent pas être ren
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p501-t744 pages=501 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p501-t744 pages=501 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17901,10 +17311,8 @@ dépréciations d’actifs.
 <!-- p. 502 -->
 <!-- entete-page: 502 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p502-t150 pages=502 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -17920,10 +17328,8 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 L’IRSTEA fait l’objet d’une présentation détaillée au sein du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » (chef de file).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p502-t408 pages=502 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -17949,10 +17355,9 @@ Les établissements d’enseignement supérieur agricole publics, énumérés à
 
 - Six établissements régis par le code rural et de la pêche maritime : 7° L’École nationale vétérinaire d'Alfort ; 8° L’École nationale vétérinaire de Toulouse ; 9° L’École nationale supérieure de paysage de Versailles ; 10° L’École nationale de formation agronomique de Toulouse-Auzeville ; 11° L’École nationale supérieure des sciences agronomiques de Bordeaux Aquitaine (Bordeaux Sciences Agro) ; 12° L’École nationale du génie de l’eau et de l’environnement de Strasbourg. Les établissements publics d’enseignement supérieur sont principalement financés par l’action 01 « enseignement supérieur » du programme 142. Cette action permet de soutenir leur fonctionnement ainsi que leurs investissements. Par ailleurs les établissements bénéficient de subventions destinées à favoriser la formation des étudiants par la recherche : ces financements sont attribués à des unités de recherche, soit relevant en propre des établissements, soit associées avec des organismes de recherche, formant ainsi des unités mixtes de recherche (UMR) ; ces subventions sont inscrites sur l’action 2, « développement et transfert de technologie ».
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p503-t490 pages=503 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p503-t490 pages=503 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17983,7 +17388,7 @@ Le tableau « financement de l’Etat » appelle les précisions suivantes :
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p504-t256 pages=504 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -18000,7 +17405,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p504-t444 pages=504 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -18026,8 +17431,9 @@ Concernant le tableau de financement abrégé, les budgets initiaux des établis
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p505-t258 pages=505 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p505-t258 pages=505 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18057,10 +17463,8 @@ Le PLF 2016 intègre 20 créations d’emploi et le transfert de 29 agents des b
 
 L’INRA fait l’objet d’une présentation détaillée au sein du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » (chef de file).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p506-t228 pages=506 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |

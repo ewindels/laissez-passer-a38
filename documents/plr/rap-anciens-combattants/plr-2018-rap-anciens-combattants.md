@@ -150,7 +150,7 @@ L’année 2018 a enfin rendu pleinement opérationnel le service militaire volo
 ### OBJECTIF MMB.1 (P167.1) : Sensibiliser chaque classe d'âge à l'esprit de défense par une JDC de qualité et pour un coût maîtrisé
 
 <!-- tableau id=p009-t526 pages=9 -->
-Indicateur P167.1.1 : Taux de satisfaction de l'"usager" de la JDC (du point de vue de l'usager)
+- **Titre** : Indicateur P167.1.1 : Taux de satisfaction de l'"usager" de la JDC (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ Indicateur P167.1.1 : Taux de satisfaction de l'"usager" de la JDC (du point de 
 ### OBJECTIF MMB.2 (P169.1) : Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles
 
 <!-- tableau id=p009-t689 pages=9 -->
-Indicateur P169.1.1 : Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité (du point de vue de l'usager)
+- **Titre** : Indicateur P169.1.1 : Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,7 +384,7 @@ Afin de mieux partager avec la jeunesse, la Commission Armées-Jeunesse dévelop
 ### INDICATEUR 1.1 mission Taux de satisfaction de l'"usager" de la JDC
 
 <!-- tableau id=p018-t320 pages=18 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -405,7 +405,7 @@ Sous-indicateur 1.1.2 « Impact de la JDC sur l’image de la défense et des ar
 ### INDICATEUR 1.2 Coût moyen par participant
 
 <!-- tableau id=p018-t690 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -465,10 +465,8 @@ En 2018, la mise en œuvre de la comptabilité analytique a permis d'affiner sig
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -483,10 +481,8 @@ En 2018, la mise en œuvre de la comptabilité analytique a permis d'affiner sig
 | Total des AE consommées |  | 17 580 798 | 118 903 | 22 576 869 | 625 000 | 40 901 570 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t470 pages=21 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,10 +502,8 @@ En 2018, la mise en œuvre de la comptabilité analytique a permis d'affiner sig
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -521,10 +515,8 @@ En 2018, la mise en œuvre de la comptabilité analytique a permis d'affiner sig
 | Total des AE consommées |  | 17 575 093 | 7 112 | 18 639 724 |  | 36 221 929 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t421 pages=22 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -539,10 +531,8 @@ En 2018, la mise en œuvre de la comptabilité analytique a permis d'affiner sig
 <!-- p. 23 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Liens entre la Nation et son armée Programme n° 167 23 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -563,10 +553,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p023-t588 pages=23 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -580,30 +568,24 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p024-t274 pages=24 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 05/03/2018 |  | 55 465 |  | 55 465 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p024-t383 pages=24 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2018 |  |  |  | 1 027 770 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p024-t491 pages=24 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -611,10 +593,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 56 902 | 0 | 56 902 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p024-t610 pages=24 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -624,10 +604,8 @@ LOIS DE FINANCES RECTIFICATIVES
 <!-- p. 25 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Liens entre la Nation et son armée Programme n° 167 25 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p025-t138 pages=25 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,10 +617,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p026-t224 pages=26 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -662,10 +638,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- p. 27 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 27 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p027-t437 pages=27 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -691,10 +665,8 @@ Les rattachements de fonds de concours (0,6 M€ en AE et en CP) proviennent de 
 <!-- p. 28 -->
 <!-- entete-page: 28 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p028-t151 pages=28 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -707,10 +679,9 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 La loi de finances rectificative n°2018-1104 du 10 décembre 2018 a annulé 1,3 M€ en AE et CP sur la réserve de précaution du programme.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p028-t360 pages=28 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p028-t360 pages=28 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -736,10 +707,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 29 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 29 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p029-t161 pages=29 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -750,7 +719,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p029-t403 pages=29 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -783,10 +752,8 @@ N.B : les engagements non couverts par des paiements au 31/12/2018 (R6) comprenn
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Journée défense et citoyenneté
-
 <!-- tableau id=p031-t220 pages=31 -->
-ACTION N° 01 Journée défense et citoyenneté
+- **Titre** : ACTION N° 01 Journée défense et citoyenneté
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -859,10 +826,8 @@ L’écart entre la consommation et la prévision s’élève à - 0,36 M€ en 
 
 L’écart entre la consommation et la prévision s’élève à +0,69 M€ en AE et - 0,72 M€ en CP. Il est plus précisément de +1,04 M€ en AE et +0,72 M€ en CP pour l’activité « Transport des jeunes », ainsi que -0,35 M€ en AE et -1,44 M€ en CP pour l’activité « Alimentation ». La surconsommation de l’activité « Transport des jeunes » est notamment due à des paiements tardifs des lettres chèques des mois d’octobre, novembre et décembre 2017. Quant à l’activité « Alimentation », la différence s’explique pour l’essentiel par le nombre de jeunes ayant participé à la JDC, moins important que prévu au PAP 2018.
 
-### SYNTHESE ACTION 01
-
 <!-- tableau id=p032-t427 pages=32 -->
-SYNTHESE ACTION 01
+- **Titre** : SYNTHESE ACTION 01
 
 | Niveau | Description | AE › Prévision LFI | AE › Prévision FdC/ADP du PLF | AE › Engagement hors TF | AE › Ecart Utilisation / Prévision LFI | CP › Prévision LFI | CP › Prévision FdC/ADP du PLF | CP › Consommation | CP › Ecart Consommation / Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,10 +837,8 @@ SYNTHESE ACTION 01
 
 ### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2
 
-### (EN M€)
-
 <!-- tableau id=p032-t590 pages=32 -->
-(EN M€)
+- **Titre** : (EN M€)
 
 | Niveau | OS | PLF/PLR | Engagements › Eng restant à payer à fin 2017 | Engagements › Eng 2018 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › > 2020 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -884,10 +847,8 @@ SYNTHESE ACTION 01
 | Ecarts (PLR-PLF) |  |  | 0,30 | 0,36 | -1,10 | 0,92 | -0,05 | 0,90 | 0,66 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p032-t730 pages=32 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -897,20 +858,16 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 33 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 33 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p033-t151 pages=33 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités |  | 30 000 |  | 30 000 |
 <!-- /tableau -->
 
-### ACTION N° 02 Politique de mémoire
-
 <!-- tableau id=p033-t289 pages=33 -->
-ACTION N° 02 Politique de mémoire
+- **Titre** : ACTION N° 02 Politique de mémoire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -929,7 +886,7 @@ Les actions de mémoire recouvrent l’organisation des cérémonies liées à l
 Le budget des subventions et transferts permet d’apporter un soutien à des acteurs publics ou privés (établissements publics, collectivités territoriales, associations, fondations, etc.) pour la réalisation de projets mémoriels de toute nature : manifestations commémoratives et éducatives, représentations théâtrales, expositions, création ou rénovation d’espaces mémoriels.
 
 <!-- tableau id=p033-t608 pages=33 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Nive au | Descriptio n | AE › LFI | AE › * | AE › Engagements hors TF | AE › Écart Utilisation / Prévisions | CP › LFI | CP › * | CP › Consommation | CP › Écart Consommatio n / Prévisions | Volu me | Unité d'œuv re | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -938,7 +895,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 | OB | Subventio ns et transferts | 10 896 938 | 0 | 11 117 875 | 220 937 | 10 896 938 | 0 | 11 115 851 | 218 913 | 853 | Nb événe ments | 13 031 |
 | Total |  | 13 436 938 | 0 | 12 324 903 | -1 112 035 | 13 436 938 | 0 | 12 411 623 | -1 025 315 |  |  |  |
 
-* Prévision FDC/ADP du PAP
+- **Note** : * Prévision FDC/ADP du PAP
 <!-- /tableau -->
 
 L’OS « Mémoire » présente une sous-consommation de 1,1 M€ en AE (soit -8,2 % par rapport à la LFI) et de 1,03 M€ en CP (soit -7,6 % par rapport à la LFI).
@@ -984,7 +941,7 @@ Les subventions versées en 2018 ont également financé 763 projets mémoriels 
 L’opération stratégique « sépultures de guerre et lieux de mémoire » finance l’entretien, la valorisation et la rénovation des sépultures de guerre et des hauts lieux de la mémoire nationale. Elle soutient également le tourisme de mémoire.
 
 <!-- tableau id=p035-t205 pages=35 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Nivea u | Description | AE › LFI | AE › * | AE › Engagement s hors TF | AE › Écart Utilisation / Prévisions | CP › LFI | CP › * | CP › Consommati on | CP › Écart Consomm ation / Prévision s | Volume | Unité d'œuvr e | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -993,7 +950,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 | OB | Subvention s et transferts | 12 160 000 | 53 817 | 12 743 607 | 529 790 | 12 160 000 | 53 817 | 12 793 607 | 579 790 | 850 000 | Nb sépult ures | 15 |
 | Total |  | 14 620 000 | 53 817 | 14 191 452 | -482 365 | 14 620 000 | 53 817 | 14 459 590 | -214 227 |  |  |  |
 
-* Prévision FDC/ADP du PAP
+- **Note** : * Prévision FDC/ADP du PAP
 <!-- /tableau -->
 
 L’OS « sépultures de guerre et lieux de mémoire » présente une sous-consommation de 0,48 M€ en AE (soit -3,3 % par rapport à la LFI) et de 0,21 M€ en CP (soit -1,5 % par rapport à la LFI).
@@ -1026,7 +983,7 @@ En 2018, près de 300 monuments aux morts communaux et départementaux de la gue
 Enfin, dans le cadre de la promotion du tourisme de mémoire, un soutien financier a été apporté à divers projets de rénovation ou de création de lieux mémoriels conduits par des associations ou des collectivités territoriales : gare de Bobigny, fort de Queuleu, musée de la Résistance de Champigny-sur-Marne, musée du général Leclerc de Hauteclocque et de la Libération, musée Jean Moulin à Paris, musée du Débarquement à Arromanches-les-Bains, musée de la Résistance de Mussy-sur-Seine, Fort des Dunes de Leffrinckoucke et musée de la Clairière de l’Armistice à Compiègne.
 
 <!-- tableau id=p036-t315 pages=36 -->
-La répartition des fonds de concours, des attributions de produits réalisés et des ressources exceptionnelles est la suivante :
+- **Titre** : La répartition des fonds de concours, des attributions de produits réalisés et des ressources exceptionnelles est la suivante :
 
 | Niveau | OS | Prévision LFI | Consommation | Ecart Consommation / Prévisions |
 | --- | --- | --- | --- | --- |
@@ -1036,10 +993,8 @@ La répartition des fonds de concours, des attributions de produits réalisés e
 
 Le montant de l'indemnité annuelle due par le Gouvernement belge aux autorités françaises pour l’entretien des tombes militaires belges en France perçu en 2018 au titre de 2017 est de 55 465 €. Le montant est légèrement supérieur à celui prévu en LFI, qui reposait sur la reconduction du montant perçu l’année précédente ; le montant exact à percevoir n’étant connu qu’en cours de gestion.
 
-### SYNTHESE ACTION 02
-
 <!-- tableau id=p036-t475 pages=36 -->
-SYNTHESE ACTION 02
+- **Titre** : SYNTHESE ACTION 02
 
 | Niveau | Description | AE › Prévision LFI | AE › Prévisio n FdC/AD P du PLF | AE › Engagement hors TF | AE › Écart Utilisation / Prévision LFI | CP › Prévision LFI | CP › Prévision FdC/ADP du PLF | CP › Consommation | CP › Écart Consommation / Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +1006,8 @@ SYNTHESE ACTION 02
 
 ### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2
 
-### (EN M€)
-
 <!-- tableau id=p036-t665 pages=36 -->
-(EN M€)
+- **Titre** : (EN M€)
 
 | Niveau | OS | PLF/PLR | Engagements › Eng restant à payer à fin 2017 | Engagements › Eng 2018 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › > 2020 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,10 +1021,8 @@ SYNTHESE ACTION 02
 <!-- p. 37 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 37 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p037-t151 pages=37 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1079,20 +1030,16 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | 675 500 |  | 675 500 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p037-t272 pages=37 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État |  | 118 903 |  | 62 793 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p037-t381 pages=37 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1101,10 +1048,8 @@ DÉPENSES D’INTERVENTION
 | FDC et ADP prévus | 53 817 |  | 53 817 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p037-t515 pages=37 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1194,7 +1139,7 @@ En cohérence avec le montant de la subvention pour charge de service public (SC
 ### INDICATEUR 1.1 mission Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité
 
 <!-- tableau id=p042-t308 pages=42 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1226,7 +1171,7 @@ L’action de la SDP s’est portée sur l’augmentation de la production afin 
 ### INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p043-t220 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1252,7 +1197,7 @@ La cible fixée au PAP 2018, en termes de dossiers de soins traités par agent, 
 ### INDICATEUR 3.1 Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p043-t660 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1285,7 +1230,7 @@ Le résultat est en hausse significative par rapport à 2017 sous l'effet conjug
 ### INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p044-t525 pages=44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1322,10 +1267,8 @@ Cette diminution est liée notamment aux facteurs suivants :
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t232 pages=46 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1370,10 +1313,8 @@ Cette diminution est liée notamment aux facteurs suivants :
 <!-- p. 47 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 47 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t233 pages=47 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1420,10 +1361,8 @@ Cette diminution est liée notamment aux facteurs suivants :
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t232 pages=48 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1464,10 +1403,8 @@ Cette diminution est liée notamment aux facteurs suivants :
 <!-- p. 49 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 49 -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p049-t233 pages=49 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1508,10 +1445,8 @@ Cette diminution est liée notamment aux facteurs suivants :
 <!-- p. 50 -->
 <!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p050-t237 pages=50 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1531,10 +1466,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p050-t566 pages=50 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1548,20 +1481,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p051-t250 pages=51 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2018 |  | 102 814 |  | 102 814 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p051-t359 pages=51 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1571,20 +1500,16 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 | Total | 0 | 118 470 | 0 | 118 470 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p051-t502 pages=51 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  |  |  | 21 224 627 |  | 21 224 627 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p051-t610 pages=51 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1600,10 +1525,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2018 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2018.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p052-t352 pages=52-53 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p052-t352 pages=52-53 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -1634,10 +1558,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p054-t224 pages=54 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1684,10 +1606,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 <!-- p. 56 -->
 <!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p056-t380 pages=56 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1715,10 +1635,8 @@ Les rattachements d’attributions de produits (0,1 M€ en AE et en CP) provien
 <!-- p. 57 -->
 <!-- entete-page: PLR 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 57 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p057-t151 pages=57 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1731,10 +1649,9 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 La loi de finances rectificative n°2018-1104 du 10 décembre 2018 a annulé 21,2 M€ en AE et CP sur la réserve de précaution du programme.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p057-t360 pages=57 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p057-t360 pages=57 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1757,10 +1674,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 58 -->
 <!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p058-t161 pages=58 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1771,7 +1686,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p058-t403 pages=58 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1797,10 +1712,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Administration de la dette viagère
-
 <!-- tableau id=p059-t220 pages=59 -->
-ACTION N° 01 Administration de la dette viagère
+- **Titre** : ACTION N° 01 Administration de la dette viagère
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1819,7 +1732,7 @@ L'arrêté du 5 novembre 2018 a porté rétroactivement le point PMI à 14,42 �
 La sous-action 10 recouvre les dépenses relatives au paiement des pensions militaires d’invalidité des victimes de guerre (PMIVG). Ces crédits sont reversés au compte d’affectation spéciale (CAS) « Pensions » dont le programme 743 assure le règlement des pensions par l’intermédiaire des centres régionaux des pensions et de la trésorerie générale pour l’étranger.
 
 <!-- tableau id=p059-t579 pages=59 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Nivea u | Description | AE › LFI | AE › Prév ision FDC /AD P du PAP | AE › Engagements hors TF | AE › Ecart Utilisation / Prévisions | CP › LFI | CP › Prévi sion FDC/ ADP du PAP | CP › Consommatio n | CP › Ecart Consomm ation / Prévisions | Volume | Unité d'œuv re | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1837,10 +1750,8 @@ Des pensions ont été versées par le CAS à hauteur de 1 064,8 M€ en 2018, s
 
 Le nombre de bénéficiaires prévisionnel s'établit à  206 676 au 31 décembre 2018. Le coût moyen unitaire par personne, sur la base de l’effectif moyen prévisionnel de 2018 (211 586) et de la consommation du CAS « Pensions », est de 5 033 €, en diminution de 0,81 % par rapport à 2017.
 
-### Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de guerre
-
 <!-- tableau id=p060-t287 pages=60 -->
-Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de guerre
+- **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de guerre
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1872,10 +1783,8 @@ La sous-action 11 recouvre les dépenses relatives au paiement de la retraite du
 <!-- p. 61 -->
 <!-- entete-page: PLR 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 61 -->
 
-#### Autorisations d’engagement et crédits de paiement (en €)
-
 <!-- tableau id=p061-t127 pages=61 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE › LFI | AE › Prévisi on FDC/A DP du PAP | AE › Engagements hors TF | AE › Ecart Utilisation / Prévisions | CP › LFI | CP › Prévi sion FDC/ ADP du PAP | CP › Consommati on | CP › Ecart Consomm ation / Prévisions | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1886,10 +1795,8 @@ Autorisations d’engagement et crédits de paiement (en €)
 
 Les dépenses exécutées correspondent aux dotations versées au CAS « Pensions », programme 743, sur lequel est imputé le paiement des retraites du combattant. Le montant du versement 2018 effectué par le programme 169 au programme 743, s’élève à 738,4 M€. En 2018, 733,3 M€ ont été versés par le CAS « Pensions », en baisse de 11,7 M€ par rapport à la dépense de 2017 (745 M€). Les effectifs réels au 31 décembre 2018 s’élèvent à 940 071 soit un écart de -1,58 %avec la prévision initiale. Le coût unitaire moyen par personne, sur la base de l’effectif moyen 2018 (970 311) et de la dépense du CAS « Pensions », est de 756 €, en diminution de -0,3 % par rapport à la prévision initiale (758 €). L’impact de la baisse tendancielle des effectifs a été plus important que celui de la revalorisation de la valeur du point PMI.
 
-### Évolution des effectifs et des crédits consacrés à la retraite du combattant
-
 <!-- tableau id=p061-t415 pages=61 -->
-Évolution des effectifs et des crédits consacrés à la retraite du combattant
+- **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de retraite du combattant au 31 décembre* (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1906,10 +1813,8 @@ Les dépenses exécutées correspondent aux dotations versées au CAS « Pension
 
 (1) Les crédits consommés correspondent à la dépense enregistrée sur le programme 743 du « CAS Pensions ». (2) Source : Ministère de l’économie et des finances – Services des Retraites de l’État. (3) Ce ratio est obtenu en divisant les crédits consommés par l’effectif moyen de l’année * Pour les années 2015 à 2017, le Service de retraite de l’État a réévalué les effectifs de bénéficiaires de la retraite du combattant
 
-### SYNTHESE ACTION 01
-
 <!-- tableau id=p061-t689 pages=61 -->
-SYNTHESE ACTION 01
+- **Titre** : SYNTHESE ACTION 01
 
 | Niveau | Description | AE CP › Prévision LFI (1) | AE CP › Prévision FdC/ADP du PLF (2) | AE CP › Engagement hors TF (3 | AE CP › Ecart Utilisation / Prévision LFI ((4) = (3) - (1) - (2) | AE CP › Prévision LFI (1) | AE CP › Prévision FdC/ADP du PLF (2) | AE CP › Consommation (3) | AE CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1920,10 +1825,8 @@ SYNTHESE ACTION 01
 <!-- p. 62 -->
 <!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2 (EN M€)
-
 <!-- tableau id=p062-t163 pages=62 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2    (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2    (EN M€)
 
 | Niveau | Description | PLF/PLR | Engagements › Eng restant à payer à fin 2017 | Engagements › Eng 2018 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › > 2020 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1933,20 +1836,16 @@ SYNTHESE ACTION 01
 | › | Ecarts (PLR-PLF) 0 |  |  | -10,11 | -10,11 | 0 | 0 | 0 | -10,11 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p062-t290 pages=62 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux ménages | 1 817 743 717 | 1 807 788 960 | 1 817 743 717 | 1 807 788 960 |
 <!-- /tableau -->
 
-### ACTION N° 02 Gestion des droits liés aux pensions militaires d'invalidité
-
 <!-- tableau id=p062-t429 pages=62 -->
-ACTION N° 02 Gestion des droits liés aux pensions militaires d'invalidité
+- **Titre** : ACTION N° 02 Gestion des droits liés aux pensions militaires d'invalidité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1968,7 +1867,7 @@ La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces
 <!-- entete-page: PLR 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 63 -->
 
 <!-- tableau id=p063-t140 pages=63 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Nivea u | Description | AE › LFI | AE › Prévisio n FDC/A DP du PAP | AE › Engageme nts hors TF | AE › Ecart Utilisation / Prévisions | CP › LFI | CP › Prévisio n FDC/AD P du PAP | CP › Consomma tion | CP › Ecart Consomm ation / Prévisions | Volum e | Unité d'œu vre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1989,10 +1888,8 @@ Les dépenses d’intervention en soins médicaux gratuits sont partagées entre
 
 L’écart constaté de -1,7 M€ par rapport à la prévision initiale résulte à la fois d’une diminution du coût moyen annuel par bénéficiaire et de la poursuite de la baisse tendancielle du nombre de bénéficiaires.
 
-### Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits et au suivi sanitaire des anciens militaires (hors frais de gestion de la CNMSS)
-
 <!-- tableau id=p063-t694 pages=63-64 -->
-Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits et au suivi sanitaire des anciens militaires (hors frais de gestion de la CNMSS)
+- **Titre** : Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits et au suivi sanitaire des anciens militaires (hors frais de gestion de la CNMSS)
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés | Évolution crédits consommés par rapport à N-1 (en %) | Effectif au 31 décembre n-1 bénéficiaires actifs | Évolution effectifs (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2006,7 +1903,7 @@ Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits 
 | 2017 | 31 600 000 | -5,7 % | 28 966 095 | -9,1 % | 54 620 | -4,0 % |
 | 2018* | 28 700 000 | -9,2 % | 27 038 508 | -6,7 % | 51 941 | -4,9 % |
 
-* Dépenses CHORUS nettes y compris rétablissements de crédits.
+- **Note** : * Dépenses CHORUS nettes y compris rétablissements de crédits.
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -2019,7 +1916,7 @@ Pour l'appareillage également, les dépenses d’intervention sont partagées e
 Evolution des crédits consacrés à l'appareillage des mutilés (la dépense CERAH est incluse dans les crédits consommés
 
 <!-- tableau id=p064-t393 pages=64 -->
-jusqu'en 2010)
+- **Titre** : jusqu'en 2010)
 
 | Année | LFI | Evolution % | Crédits consommés | Evolution % |
 | --- | --- | --- | --- | --- |
@@ -2060,7 +1957,7 @@ Pas de mouvement sur la dotation budgétaire.
 Les réductions accordées par la SNCF représentent 50 % ou 75 % des tarifs de transport du réseau. Les bénéficiaires potentiels, pensionnés au titre de l’Afrique du Nord, victimes civiles de guerre, réformés pensionnés hors guerre, doivent être pensionnés à 25 % au moins et être titulaires d'une carte d'invalidité délivrée par l'ONAC-VG.
 
 <!-- tableau id=p065-t468 pages=65 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE › LFI | AE › Prévisio n FDC/A DP du PAP | AE › Engagement s hors TF | AE › Ecart Utilisation / Prévisions | CP › LFI | CP › Prévisi on FDC/A DP du PAP | CP › Consommati on | CP › Ecart Consom mation / Prévision s | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2070,10 +1967,8 @@ Autorisations d’engagement et crédits de paiement (en €)
 
 La dépense relative au remboursement des réductions accordées par la SNCF aux invalides pensionnés a diminué de 8,6 % par rapport à 2017. Cette dépense évolue selon la fréquentation du réseau par les bénéficiaires et en fonction des tarifs SNCF. Le coût moyen en 2018 s’établit à 53 €.
 
-### Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
-
 <!-- tableau id=p065-t668 pages=65-66 -->
-Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
+- **Titre** : Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
 
 | Année | LFI | Evolution % | Crédits consommés | Evolution % | Effectif au 31 décembre N-1 Bénéficiaires actifs | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2100,7 +1995,7 @@ Evolution des effectifs et des crédits consacrés au remboursement des réducti
 La sous-action 23 à vocation à financer la section « Invalides de guerre » du régime général de l’assurance maladie ouverte en faveur des pensionnés qui ne détiennent pas déjà la qualité d’assuré social, pour couvrir les affections dont ils sont atteints et qui ne relèvent pas d’une prise en charge par les soins médicaux gratuits ou au titre de l’appareillage.
 
 <!-- tableau id=p066-t434 pages=66 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE › LFI | AE › Prévi sion FDC/ ADP du PAP | AE › Engagement s hors TF | AE › Ecart Utilisation / Prévisions | CP › LFI | CP › Prévi sion FDC/ ADP du PAP | CP › Consommatio n | CP › Ecart Consom mation / Prévision s | Volu me | Unité d'œu vre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2110,10 +2005,8 @@ Autorisations d’engagement et crédits de paiement (en €)
 
 Pour 2018, la dépense constatée s’élève à 82 M€. Elle prend en compte un apurement 2017 de 3,7 M€, qui vient en déduction de la facturation 2018 de la CNAMTS (85,8 M€). En 2018, le dispositif a bénéficié à un effectif moyen de 7 342 assurés pensionnés de guerre et le coût moyen par bénéficiaire s’établit à 11 681 €.
 
-### Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
-
 <!-- tableau id=p066-t647 pages=66-67 -->
-Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
+- **Titre** : Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
 
 | Année | LFI | Evolution % | Dépenses d'exercice (1) | Evolution % | Dépenses exécutées | Evolution % | Effectifs (N-1) | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2133,20 +2026,16 @@ Evolution des effectifs et des crédits consacrés au remboursement des prestati
 
 (1) Les dépenses d’exercice reprennent les dépenses N-1 facturées en année N par la CNAMTS. (2) Correction des effectifs bénéficiaires 2015 et 2016 par la CNAMTS lors du lancement de son nouveau programme d’extraction de données (suite à la détection d’une anomalie sur le nombre de bénéficiaires exporté).
 
-### SYNTHESE ACTION 02
-
 <!-- tableau id=p067-t352 pages=67 -->
-SYNTHESE ACTION 02
+- **Titre** : SYNTHESE ACTION 02
 
 | Nivea u | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectat ion sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissanc e et réparation | 136 000 000 | 230 000 | 0 | 135 415 061 | -814 939 | 136 000 000 | 230 000 | 135 422 301 | -807 699 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2 (EN M€)
-
 <!-- tableau id=p067-t470 pages=67 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2  (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2  (EN M€)
 
 | Niveau | Description | PLF/PLR | Engagements › Eng restant à payer à fin 2017 | Engagements › Eng 2018 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › > 2020 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2155,10 +2044,8 @@ SYNTHESE ACTION 02
 | Ecarts (PLR-PLF) |  |  | 0,01 | -0,81 | -0,81 | 0 | 0 | 0 | -0,81 |
 <!-- /tableau -->
 
-### SUIVI DES FONDS DE CONCOURS ET ADP
-
 <!-- tableau id=p067-t583 pages=67 -->
-SUIVI DES FONDS DE CONCOURS ET ADP
+- **Titre** : SUIVI DES FONDS DE CONCOURS ET ADP
 
 | Niveau | OS | Prévision LFI | Consommation | Ecart Consommation / Prévisions |
 | --- | --- | --- | --- | --- |
@@ -2171,20 +2058,16 @@ Les fonds de concours sont des attributions de produits et ressources exceptionn
 <!-- p. 68 -->
 <!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p068-t151 pages=68 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 6 100 000 | 5 785 765 | 6 100 000 | 5 785 765 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p068-t260 pages=68 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2192,10 +2075,8 @@ DÉPENSES D’INTERVENTION
 | FDC et ADP prévus | 230 000 |  | 230 000 |  |
 <!-- /tableau -->
 
-### ACTION N° 03 Solidarité
-
 <!-- tableau id=p068-t410 pages=68 -->
-ACTION N° 03 Solidarité
+- **Titre** : ACTION N° 03 Solidarité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2219,7 +2100,7 @@ Cette sous-action permet le financement des majorations légales et spécifiques
 <!-- entete-page: PLR 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 69 -->
 
 <!-- tableau id=p069-t140 pages=69 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE › LFI | AE › Prév ision FDC /AD P du PAP | AE › Engagement s hors TF | AE › Ecart Utilisation / Prévisions | CP › LFI | CP › Prévi sion FDC/ ADP du PAP | CP › Consommation | CP › Ecart Consommat ion / Prévisions | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2234,7 +2115,7 @@ Sur la dépense d’exercice, le coût moyen par bénéficiaire s’établit à 
 Evolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes
 
 <!-- tableau id=p069-t388 pages=69 -->
-des anciens combattants et victimes de guerre
+- **Titre** : des anciens combattants et victimes de guerre
 
 | Année | LFI | Evolution % | Dépenses d'exercice * | Evolution % | Dépenses exécutées | Evolution % | Effectifs (N-1) | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2249,7 +2130,7 @@ des anciens combattants et victimes de guerre
 | 2017 | 252 000 000 | -3,7 % | 244 668 945 | -2,3 % | 244 668 945 | 1,3 % | 353 031 | -2,7 % |
 | 2018 | 247 400 000 | -1,8 % | 237 024 674 | -3,1 % | 237 024 674 | -3,1 % | 340 918 | -3,4 % |
 
-* Les dépenses d’exercice correspondent aux dépenses de l’année N-1 facturées en année N par les sociétés mutualistes NB : 928 057 € de frais de gestion facturés en 2012 ont été payés en 2013.
+- **Note** : * Les dépenses d’exercice correspondent aux dépenses de l’année N-1 facturées en année N par les sociétés mutualistes NB : 928 057 € de frais de gestion facturés en 2012 ont été payés en 2013.
 <!-- /tableau -->
 
 ### SOUS-ACTION 32 : SUBVENTIONS AUX ASSOCIATIONS ET ŒUVRES DIVERSES
@@ -2266,7 +2147,7 @@ Cette sous-action retrace le financement des subventions de fonctionnement vers�
 <!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p070-t140 pages=70 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE › LFI (1) | AE › Prévis ion FDC/ ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Ecart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévisi on FDC/A DP du PAP (2) | CP › Consommation (3) | CP › Ecart Consomma tion / Prévisions (4) = (3) - (1) -(2) | Volume | Unité d'œuv re | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2310,7 +2191,7 @@ Les crédits de la sous-action financent le dispositif de prise en charge par l�
 <!-- entete-page: PLR 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 71 -->
 
 <!-- tableau id=p071-t140 pages=71 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Nivea u | Description | AE › Prévisi on LFI (1) | AE › Prévisio n FdC/AD P du PLF (2) | AE › Engagemen t hors TF (3) | AE › Ecart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévisio n FdC/AD P du PLF (2) | CP › Consommation (3) | CP › Ecart Consomm ation / Prévision LFI (4) = (3) - (1) - (2) | Volu me | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2337,7 +2218,7 @@ Les crédits d’action sociale financent :
 - les subventions destinées à couvrir les dépenses d’action sociale en faveur de ressortissants de l’étranger.
 
 <!-- tableau id=p071-t552 pages=71 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Nivea u | Description | AE › Prévision LFI (1) | AE › Prévisi on FdC/A DP du PLF (2) | AE › Engagemen t hors TF (3) | AE › Ecart Utilisatio n / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévisio n FdC/AD P du PLF (2) | CP › Consommation (3) | CP › Ecart Consomm ation / Prévision LFI (4) = (3) - (1) - (2) | Volum e | Unité d'œu vre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2381,7 +2262,7 @@ La non-levée de la réserve de précaution a réduit de 603 525 € la subventi
 L’ONAC-VG perçoit une subvention pour charges de service public (SCSP) afin de couvrir ses charges de masse salariale et de fonctionnement courant de sa direction générale, de l’ensemble de ses services départementaux, de ses services des collectivités d’outre-mer et du Maghreb, ainsi que de ses pôles d’entretien des sépultures de guerre et des hauts lieux de la mémoire nationale.
 
 <!-- tableau id=p072-t575 pages=72 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévisi on FdC/A DP du PLF (2) | AE › Engageme nt hors TF (3) | AE › Ecart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévis ion FdC/A DP du PLF (2) | CP › Consommati on (3) | CP › Ecart Consomma tion / Prévision LFI (4) = (3) - (1) - (2) | Volu me | Unité d'œuv re | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2402,7 +2283,7 @@ L’ONAC-VG a perçu, en 2018, l’intégralité du montant de sa subvention pou
 Cette sous-action finance la subvention pour charge de service public allouée à l’institution nationale des invalides (INI).
 
 <!-- tableau id=p073-t227 pages=73 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE › LFI (1) | AE › Prévi sion FDC/ ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Ecart Utilisa tion / Prévis ions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévis ion FDC/ ADP du PAP (2) | CP › Consommatio n (3) | CP › Ecart Consom mation / Prévision s (4) = (3) - (1) -(2) | Volume | Unité d'œuv re | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2432,20 +2313,16 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération - 
 <!-- p. 74 -->
 <!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SYNTHESE ACTION 03
-
 <!-- tableau id=p074-t136 pages=74 -->
-SYNTHESE ACTION 03
+- **Titre** : SYNTHESE ACTION 03
 
 | Niveau | Description | AE › Prévision LFI (1) | AE › Prévi sion FdC/ ADP du PLF (2) | AE › Affectati on sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévi sion FdC/ ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommati on / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 345 560 945 | 0 | 0 | 336 272 853 | -9 288 092 | 346 360 945 |  | 337 141 452 | -9 219 493 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2 (EN M€)
-
 <!-- tableau id=p074-t274 pages=74 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2    (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2    (EN M€)
 
 | Niveau | Description | PLF/PLR | Engagements › Eng restant à payer à fin 2017 | Engagements › Eng 2018 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › > 2020 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2454,20 +2331,16 @@ SYNTHESE ACTION 03
 | Ecarts (PLR-PLF) |  |  | 0,07 | -9,29 | -9,22 | 2,70 | 1,50 | -4,20 | -9,22 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p074-t406 pages=74 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public | 71 450 945 | 71 147 421 | 71 450 945 | 71 147 420 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t515 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2475,10 +2348,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 260 000 | 1 698 758 | 260 000 | 1 768 358 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p074-t637 pages=74 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2488,10 +2359,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- p. 75 -->
 <!-- entete-page: PLR 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 75 -->
 
-### ACTION N° 07 Actions en faveur des rapatriés
-
 <!-- tableau id=p075-t162 pages=75 -->
-ACTION N° 07 Actions en faveur des rapatriés
+- **Titre** : ACTION N° 07 Actions en faveur des rapatriés
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2514,7 +2383,7 @@ Ces aides se composent :
 L’ONAC-VG prend en charge l’instruction et le paiement de l’ensemble de ces prestations depuis 2015. Celles-ci sont financées par deux subventions, l’une versée par le programme 743 (CAS « Pensions ») alimenté à partir des crédits du programme 169, qui couvre les dépenses d’allocations, et l’autre, versée directement par le programme 169, qui finance les autres soutiens.
 
 <!-- tableau id=p075-t575 pages=75 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Nivea u | Description | AE › Prévision LFI | AE › Prévisi on FdC/A DP du PLF | AE › Engageme nt hors TF | AE › Ecart Utilisation / Prévision LFI | CP › Prévision LFI | CP › Prév ision FdC /AD P du PLF | CP › Consommati on | CP › Ecart Consomm ation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2545,10 +2414,8 @@ L’ONAC-VG a perçu l’intégralité de la subvention de 2 200 000 € prévue
 
 - s’agissant des rapatriés, une dépense au titre des secours exceptionnels (désendettement de personnes réinstallées dans une profession non salariée)de 241 957 € (contre 168 719 € en 2017).
 
-### SYNTHESE ACTION 07
-
 <!-- tableau id=p076-t314 pages=76 -->
-SYNTHESE ACTION 07
+- **Titre** : SYNTHESE ACTION 07
 
 | Niveau | Description | AE › Prévision LFI | AE › Prévision FdC/ADP du PLF | AE › Engagement hors TF | AE › Écart Utilisation / Prévision LFI | CP › Prévision LFI | CP › Prévision FdC/ADP du PLF | CP › Consommation | CP › Écart Consommation / Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2557,10 +2424,8 @@ SYNTHESE ACTION 07
 | Total |  | 17 570 000 | 0 | 19 400 000 | 1 830 000 | 17 570 000 | 0 | 19 400 000 | 1 830 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2 (EN M€)
-
 <!-- tableau id=p076-t441 pages=76 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2  (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2  (EN M€)
 
 | Niveau | Description | PLF/PLR | Engagements › Eng restant à payer à fin 2017 | Engagements › Eng 2018 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › > 2020 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2569,10 +2434,8 @@ SYNTHESE ACTION 07
 | Ecarts (PLR-PLF) |  |  | 0 | 1,83 | 1,83 | 0 | 0 | 0 | 1,83 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t591 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2585,10 +2448,9 @@ DÉPENSES D’INTERVENTION
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p077-t233 pages=77 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p077-t233 pages=77 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2600,10 +2462,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p077-t449 pages=77 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2018 (3) › ETPT rémunérés par ce programme (2) | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2018 › ETPT rémunérés par ce programme (2) | Réalisation 2018 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2018 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2018 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2618,10 +2478,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 78 -->
 <!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2018 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p078-t138 pages=78 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -2661,10 +2519,9 @@ En matière de gouvernance de l'établissement, le comité de pilotage (COPIL) s
 
 Dans la continuité des actions engagées, afin d’améliorer la gestion quotidienne de l’établissement, la participation des services cliniques et médicotechniques de l’INI a été sollicitée dans le processus de maîtrise de la chaîne de la dépense. Cette acculturation progressive a permis une meilleure collaboration des services médicaux dans l’expression des besoins attendus, tous secteurs confondus.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p079-t600 pages=79 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p079-t600 pages=79 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2683,7 +2540,7 @@ Le montant de la subvention pour charges de service public (SCSP) versée par le
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
 <!-- tableau id=p080-t232 pages=80 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -2701,7 +2558,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p080-t445 pages=80 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2729,8 +2586,9 @@ Ce résultat financier positif traduit une maîtrise de la gestion en 2018. La t
 
 Avertissement
 
-<!-- tableau id=p081-t184 pages=81 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p081-t184 pages=81 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2760,10 +2618,9 @@ Les dépenses  relatives aux études et formations (0,87 M€ en CP) ont été c
 
 L'évolution des dépenses de personnel (25,9 M€) est maîtrisée grâce aux efforts consentis par l'INI dans le domaine de la dégressivité des effectifs.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p081-t621 pages=81 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p081-t621 pages=81 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -2778,7 +2635,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 82 -->
 <!-- entete-page: 82 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2018 -->
 
-<!-- tableau id=p082-t126 pages=82 unite="(en milliers d’euros)" -->
+<!-- tableau id=p082-t126 pages=82 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 34 444 | 34 661 |
@@ -2806,10 +2665,9 @@ Les dépenses de personnel (25,9 M€ en CP) représentent la plus grande part d
 
 S’agissant des recettes en 2018, leur montant s’élève à 36,3 M€, dont 1,7 M€ de recettes fléchées. Il est supérieur à celui de l’exercice 2017 (34,3 M€) du fait notamment de la progression des recettes propres de l’établissement liée aux activités du centre d’études et de recherche sur l’appareillage des handicapés (CERAH).
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p082-t510 pages=82 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p082-t510 pages=82 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -2827,7 +2685,9 @@ S’agissant des recettes en 2018, leur montant s’élève à 36,3 M€, dont 1
 <!-- p. 83 -->
 <!-- entete-page: PLR 2018 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 83 -->
 
-<!-- tableau id=p083-t126 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t126 pages=83 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 117 |
@@ -2843,10 +2703,9 @@ S’agissant des recettes en 2018, leur montant s’élève à 36,3 M€, dont 1
 
 Au 31 décembre 2018, le solde budgétaire constaté de l’établissement est excédentaire à hauteur de 0,12 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p083-t368 pages=83 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p083-t368 pages=83 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -2880,10 +2739,9 @@ Par ailleurs, l’année 2018 s’est caractérisée sur le plan budgétaire par
 
 -l’apurement des comptes suite au déploiement d’un nouveau système d’information comptable et financier. Cela a permis de procéder au rattachement d’une grande partie de ses opérations en dépenses et en recettes sur la gestion 2018. Cette régularisation a permis d’améliorer le solde budgétaire prévisionnel avec le rattachement de recettes sur l’exercice 2018.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p084-t261 pages=84 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p084-t261 pages=84 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2916,7 +2774,7 @@ La différence entre les montants figurant dans le tableau « Financement de l�
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
 <!-- tableau id=p085-t181 pages=85 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -2934,7 +2792,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p085-t394 pages=85 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2955,8 +2813,9 @@ La capacité d’autofinancement est négative, à hauteur de 0,7 M€ (insuffis
 
 Avertissement
 
-<!-- tableau id=p085-t687 pages=85-86 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p085-t687 pages=85-86 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2989,10 +2848,9 @@ Les principaux postes de dépense en 2018 sont :
 
 -le coût des dépenses de soutien (dont masse salariale, patrimoine, informatique, gestion des ressources humaines, achat ….) s’élève à 21 M€ en AE et 19,3 M€ en CP soit 19 % des dépenses.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p086-t466 pages=86 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p086-t466 pages=86 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -3004,7 +2862,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 13 644 | 13 644 | 12 955 | 12 955 |
 <!-- /tableau -->
 
-<!-- tableau id=p086-t592 pages=86 unite="(en milliers d’euros)" -->
+<!-- tableau id=p086-t592 pages=86 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 59 739 | 60 954 |
@@ -3031,10 +2891,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 7 599
 
 Le montant total des dépenses de l’Office pour l’année 2018 s’élève à 110,68 M€ en autorisations d’engagement (AE) et 102,94 M€ en crédits de paiement (CP). L'ONAC-VG n'a pas bénéficié de la levée de la réserve de précaution, sa subvention pour charges de service public s'élève à 57,4 M€. Les dépenses de personnel  (53,4 M€ en CP) sont en baisse par rapport aux prévisions. La programmation de l'Office s'améliore dans ce domaine grâce à la mise en place d'un nouvel outil SIRH qui facilite la gestion de la masse salariale. Les dépenses de fonctionnement d'un montant de 23,9 M€, fléchées pour la rénovation des sépultures de guerre, sont en deçà des prévisions budgétaires du dernier budget rectificatif pour les engagements (-2,39 en AE) du fait de la non réalisation du projet de rénovation de la nécropole de la Doua. En recettes, le montant total perçus par l’Office en 2018 s’élève à 103,60 M€. Le montant des recettes globalisées est supérieur de 3,3 M€ à la prévision du dernier budget rectificatif. Cette variation résulte du versement d'une subvention complémentaire en fin d'année pour des travaux d'entretien et de rénovation.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p087-t339 pages=87 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p087-t339 pages=87 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -3049,7 +2908,9 @@ Le montant total des dépenses de l’Office pour l’année 2018 s’élève à
 | Total des besoins | 123 223 | 113 009 |
 <!-- /tableau -->
 
-<!-- tableau id=p087-t520 pages=87 unite="(en milliers d’euros)" -->
+<!-- tableau id=p087-t520 pages=87 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 652 |
@@ -3070,10 +2931,9 @@ Les dépenses relatives aux indemnisations des victimes de la barbarie nazie pen
 <!-- p. 88 -->
 <!-- entete-page: 88 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2018 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p088-t162 pages=88 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p088-t162 pages=88 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -3094,10 +2954,9 @@ Depuis le décret du 13 avril 2017, la tutelle de l’Ordre de la Libération es
 
 Au cours de l'exercice 2018, le site internet de l'établissement a été intégralement refait (110 k€) et la première grande exposition du musée de l'Ordre, dédiée aux époux Hackin,a été réalisée (200 k€).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p088-t642 pages=88 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p088-t642 pages=88 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3118,7 +2977,7 @@ L’Ordre de la Libération-CNCCL a bénéficié d’une mesure en gestion 2018 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
 <!-- tableau id=p089-t231 pages=89 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -3136,7 +2995,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p089-t444 pages=89 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3162,8 +3021,9 @@ Les investissements réalisés, courant 2018, par l'établissement (348 k€) so
 
 Avertissement
 
-<!-- tableau id=p090-t184 pages=90 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p090-t184 pages=90 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3193,10 +3053,9 @@ Les fonctions supports consomment :
 
 - 33 % du montant des dépenses d'investissement.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p090-t475 pages=90 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p090-t475 pages=90 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -3208,7 +3067,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 0 | 0 | 73 | 73 |
 <!-- /tableau -->
 
-<!-- tableau id=p090-t602 pages=90 unite="(en milliers d’euros)" -->
+<!-- tableau id=p090-t602 pages=90 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 1 570 | 1 735 |
@@ -3235,10 +3096,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 451
 
 Le solde budgétaire 2018 est excédentaire de 30 k €. Le montant total des dépenses en crédits de paiement s’élève à 1 865 k€, en baisse de 155 k€ par rapport au budget initial 2018. Cette évolution résulte d’une sous-exécution des dépenses de personnel (-56 k€), de fonctionnement courant (-32 k€) et d’investissement (-67 k€). La diminution des dépenses d’investissement s'explique, notamment, par le décalage sur 2019, des travaux relatifs à l'aménagement du parterre situé devant le bâtiment de l'Ordre de la Libération. Le montant total des recettes (1 895 k€) enregistre une augmentation de 325 k€ par rapport à la prévision initiale (1 570 k€). Cette hausse est la conséquence d’une augmentation du montant de la SCSP (+320 k€), du financement en provenance des communes « Compagnons de la Libération » (+4 k€) et d'une augmentation des recettes propres (+1 k€).
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p091-t313 pages=91 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p091-t313 pages=91 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -3253,7 +3113,9 @@ Le solde budgétaire 2018 est excédentaire de 30 k €. Le montant total des d�
 | Total des besoins | 451 | 30 |
 <!-- /tableau -->
 
-<!-- tableau id=p091-t494 pages=91 unite="(en milliers d’euros)" -->
+<!-- tableau id=p091-t494 pages=91 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 30 |
@@ -3272,10 +3134,9 @@ L’exercice 2018 présente un solde budgétaire et un abondement sur la trésor
 <!-- p. 92 -->
 <!-- entete-page: 92 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2018 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p092-t149 pages=92 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p092-t149 pages=92 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -3340,7 +3201,7 @@ L’objectif prioritaire demeure de régler les dossiers avec un profond souci d
 ### INDICATEUR 1.1 Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p095-t332 pages=95 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3392,10 +3253,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p097-t255 pages=97 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3410,10 +3269,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 | Total des AE consommées |  | 1 622 654 | 511 835 | 93 713 000 | 95 847 489 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t486 pages=97 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3433,10 +3290,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p098-t255 pages=98 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3448,10 +3303,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 | Total des AE consommées |  | 1 624 656 | 666 741 | 91 706 000 |  | 93 997 397 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p098-t448 pages=98 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3466,10 +3319,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- p. 99 -->
 <!-- entete-page: PLR 2018 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 99 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p099-t237 pages=99 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3493,20 +3344,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p100-t250 pages=100 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2018 |  | 1 886 240 |  | 1 886 240 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p100-t359 pages=100 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3522,10 +3369,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2018 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2018.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p101-t352 pages=101 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p101-t352 pages=101 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -3542,10 +3388,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p102-t224 pages=102 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3560,8 +3404,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | Crédits ouverts - crédits consommés |  | \+127 327 | \+6 703 606 | \+6 830 933 | \+127 327 | \+6 651 669 | \+6 778 996 |
 <!-- /tableau -->
 
-<!-- tableau id=p102-t470 pages=102 unite="(en euros)" -->
-(*) hors FDC et ADP pour les montants de la LFI
+<!-- tableau id=p102-t470 pages=102 -->
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI
+- **Unité** : (en euros)
 
 | Intitulé | Autorisations d'engagement (AE) › titre 2 | Autorisations d'engagement (AE) › titre 3 | Autorisations d'engagement (AE) › titre 6 | Autorisations d'engagement (AE) › total |
 | --- | --- | --- | --- | --- |
@@ -3573,7 +3418,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 |  |  | 94 224 835 |  |  |
 <!-- /tableau -->
 
-<!-- tableau id=p102-t627 pages=102 unite="(en euros)" -->
+<!-- tableau id=p102-t627 pages=102 -->
+- **Unité** : (en euros)
+
 | Intitulé | Crédits de paiement (CP) › titre 2 | Crédits de paiement (CP) › titre 3 | Crédits de paiement (CP) › titre 6 | Crédits de paiement (CP) › total |
 | --- | --- | --- | --- | --- |
 | Action 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'occupation | 1 622 654 | 302 404 | 42 884 000 | 44 809 058 |
@@ -3587,10 +3434,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 <!-- p. 103 -->
 <!-- entete-page: PLR 2018 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 103 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p103-t151 pages=103 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3613,10 +3458,8 @@ Ainsi, les montants de la LFI 2018 s'élèvent à 1 749 981 € en AE et en CP p
 
 Les crédits du programme 158 ouverts en loi de finances initiale pour 2018 ont été abondés par l'ouverture de 1 886 240 € en AE et en CP par voie d'arrêté de reports.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p103-t472 pages=103 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3642,10 +3485,9 @@ Aucune mesure de fongibilité asymétrique n'a été mise en place sur la gestio
 <!-- p. 104 -->
 <!-- entete-page: 104 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p104-t157 pages=104 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p104-t157 pages=104 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2017 1 | Réalisation 2017 2 | LFI + LFR 2018 3 | Transferts de gestion 2018 4 | Réalisation 2018 5 | Écart à LFI + LFR 2018 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3656,7 +3498,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 | Total |  | 22 | 23 |  | 24 | \+1 |
 <!-- /tableau -->
 
-<!-- tableau id=p104-t294 pages=104 unite="(en ETPT)" -->
+<!-- tableau id=p104-t294 pages=104 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2018 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2017 sur 2018 (9) | dont impact du schéma d’emplois 2018 sur 2018 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A |  |  | \+3 | -4 | -3 | -1 |
@@ -3670,10 +3514,9 @@ Le plafond d’emplois a été consommé à hauteur de 24 ETPT, pour un plafond 
 
 Cette consommation tient compte de 4 ETPT correspondant aux personnels de droit local de l'antenne de la CIVS à Berlin.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p104-t546 pages=104 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p104-t546 pages=104 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3688,10 +3531,8 @@ Cette consommation tient compte de 4 ETPT correspondant aux personnels de droit 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p105-t176 pages=105 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2018 |
 | --- | --- | --- | --- |
@@ -3704,10 +3545,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 23 | 24 | 23 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p105-t340 pages=105 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -3717,10 +3556,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 L'ensemble des emplois du programme 158 est regroupé sur l'action 01 et correspond au plafond alloué à la CIVS pour l'accomplissement de ses missions.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p105-t498 pages=105 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2017 | Prévision LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -3756,10 +3593,9 @@ Pour une dotation en LFI de 1 749 981 €, les crédits de titre 2 ont été con
 
 Aucun versement d'allocations chômage n'a été réalisé en 2018 sur le programme 158.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p106-t193 pages=106 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p106-t193 pages=106 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -3813,10 +3649,8 @@ S’agissant des principaux facteurs d’évolution de la masse salariale, le d�
 <!-- p. 107 -->
 <!-- entete-page: PLR 2018 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 107 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p107-t136 pages=107 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3826,10 +3660,8 @@ COÛTS ENTRÉE-SORTIE
 | Contractuels |  | 41 575 |  |  | 29 898 |  |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p107-t268 pages=107 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3842,10 +3674,9 @@ MESURES CATÉGORIELLES
 
 Le montant des mesures catégorielles exécuté en 2018 représente 2 650 € et concerne le surcoût des mesures indemnitaires suite au passage au régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) à hauteur de 1 500 € et le GRAF des attachés à hauteur de 1 150 €.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p107-t489 pages=107 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p107-t489 pages=107 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3875,10 +3706,8 @@ Au titre de cette mission, l’ONAC-VG reçoit des services du Premier ministre 
 <!-- p. 109 -->
 <!-- entete-page: PLR 2018 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 109 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p109-t161 pages=109 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -3889,7 +3718,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p109-t403 pages=109 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3928,10 +3757,8 @@ L'ensemble des restes à payer au 31 décembre 2018 devrait être couvert en 201
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
-
 <!-- tableau id=p111-t232 pages=111 -->
-ACTION N° 01 Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
+- **Titre** : ACTION N° 01 Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3941,10 +3768,8 @@ ACTION N° 01 Indemnisation des orphelins de la déportation et des victimes de 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p111-t387 pages=111 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3959,10 +3784,8 @@ Ces dépenses correspondent :
 
 L'écart entre les AE et les CP correspond à des retraits d'engagements juridiques basculés.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p111-t627 pages=111 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4027,10 +3850,8 @@ La consommation en 2018 est inférieure de 3 M€ en AE et CP par rapport à la 
 
 - la prévision s'effectue également à partir de tables de mortalité statistiques dont la fiabilité est par définition relative.
 
-### ACTION N° 02 Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
-
 <!-- tableau id=p113-t437 pages=113 -->
-ACTION N° 02 Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
+- **Titre** : ACTION N° 02 Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4040,10 +3861,8 @@ ACTION N° 02 Indemnisation des victimes d'actes de barbarie durant la seconde g
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t593 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4052,10 +3871,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement portées par l'action 02 « Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale » correspondent aux frais de gestion versés à l'ONAC-VG au titre du dispositif d'indemnisation des victimes d'actes de barbarie. Elles se sont élevées à 261 368 € en AE et CP pour l'exercice 2018.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p113-t739 pages=113 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

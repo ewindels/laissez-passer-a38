@@ -167,10 +167,8 @@ La LFI 2018 prévoit 3 316 M€ en AE (- 119 M€ par rapport à la LFI 2017) et
 
 Une fois neutralisées les cotisations AMEXA, la hausse entre LFI 2017 et LFI 2018 est de 509 M€ en CP ; la diminution de la LFI 2018 par rapport à l’exécution 2017 s’élève à 760 M€ en CP.
 
-###### Tableau n° 1 : Tableau de passage de la LFI 2017 à la LFI 2018
-
 <!-- tableau id=p011-t533 pages=11 -->
-Tableau n° 1 : Tableau de passage de la LFI 2017 à la LFI 2018
+- **Titre** : Tableau n° 1 : Tableau de passage de la LFI 2017 à la LFI 2018
 
 | en M€ (CP) | LFI 2017 | Mesures de périmètre et de transfert * | Tendanciel | Mesures nouvelles | LFI 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -179,9 +177,9 @@ Tableau n° 1 : Tableau de passage de la LFI 2017 à la LFI 2018
 | HT2 | 2 522,6 | -132,2 | 141,5 | 10,9 | 2 542,8 |
 | Total mission hors CAS pensions | 3 152,6 | -140,8 | 155,2 | 16,5 | 3 183,5 |
 | Total mission | 3397,8 | -144,9 | 155,6 | 20,5 | 3429,1 |
-<!-- /tableau -->
 
-Source : MAA *solde des changements de périmètre et des rebudgétisations (cf. infra, 1.1.2)
+- **Source** : MAA *solde des changements de périmètre et des rebudgétisations (cf. infra, 1.1.2)
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -201,10 +199,8 @@ S’agissant du programme 149, qui avait fait l’objet en 2016 et 2017 d’ouve
 
 Le programme 206 voit ses crédits portés à 237,3 M€ en AE et 235,3 M€ en CP, en augmentation de +12% par rapport à la LFI 2017. Cette hausse de crédits de 25 M€ porte en particulier sur les actions de prévention et gestion des risques liés à la production végétale (+21%), aux denrées alimentaires (+25%) et aux maladies animales (+10%, dont 5 M€ au titre du règlement du contentieux des retraites vétérinaires).
 
-###### Tableau n° 2 : Exécution des crédits de la mission en 2018 (M€, T2 inclus)
-
 <!-- tableau id=p013-t314 pages=13 -->
-Tableau n° 2 : Exécution des crédits de la mission en 2018 (M€, T2 inclus)
+- **Titre** : Tableau n° 2 : Exécution des crédits de la mission en 2018 (M€, T2 inclus)
 
 | En M€ (T2 inclus) | Programme 149 › AE | Programme 149 › CP | Programme 206 › AE | Programme 206 › CP | Programme 215 › AE | Programme 215 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -227,9 +223,9 @@ Tableau n° 2 : Exécution des crédits de la mission en 2018 (M€, T2 inclus)
 | › Annulation de crédits gelés ( d ) | 13,5 | 14,7 | 6,0 | 5,9 | 3,5 | 3,7 | 23,0 | 24,3 |
 | Crédits disponibles | 2 103,7 | 2 270,1 | 535,1 | 538,7 | 642,0 | 645,9 | 3 280,8 | 3 454,8 |
 | Crédits consommés | 1 565,4 | 2 244,0 | 550,8 | 552,4 | 639,6 | 645,8 | 2 755,8 | 3 442,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, MAA
+- **Source** : Cour des comptes, MAA
+<!-- /tableau -->
 
 ##### 1.1.3 Des sous-budgétisations en forte diminution
 
@@ -294,10 +290,8 @@ S’agissant du programme 149, qui porte près de 90% de la réserve hors T2 de 
 
 En revanche, la mise en réserve initiale a été totalement annulée pour les programmes 206 et 215.
 
-###### Tableau n° 3 : Gestion de la réserve de précaution (HT2)
-
 <!-- tableau id=p018-t247 pages=18 -->
-Tableau n° 3 : Gestion de la réserve de précaution (HT2)
+- **Titre** : Tableau n° 3 : Gestion de la réserve de précaution (HT2)
 
 | en M€ (HT2) | Prog. 149 › AE | Prog. 149 › CP | Prog. 206 › AE | Prog. 206 › CP | Prog. 215 › AE | Prog. 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -305,9 +299,9 @@ Tableau n° 3 : Gestion de la réserve de précaution (HT2)
 | Crédits surgelés | 0,0 | 0,0 | 0,0 | 0,0 | 1,1 | 1,1 | 1,1 | 1,1 |
 | Crédits annulés | 13,5 | 14,7 | 6,0 | 5,9 | 3,5 | 3,7 | 23 | 24,3 |
 | Crédits restitués | 42,7 | 44,8 | 0,0 | 0,0 | 0,0 | 0,0 | 42,7 | 44,8 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 ### 1.3 L’évolution de la dépense et de ses composantes
 
@@ -422,10 +416,8 @@ Les autres dépenses de fonctionnement reculent en exécution 2018 par rapport �
 
 A l’inverse, les dépenses du programme 215 augmentent de 10,4 % en AE et de 6% en CP (82,2 M€) par rapport à l’exécution 2017. Cette hausse repose principalement sur des coûts liés à des évènements ponctuels (élections professionnelles, notification d’un marché d’électricité pour deux ans) et au rattrapage d’une sous-consommation en 2017 de crédits de projets informatiques.
 
-###### Tableau n° 4 : Autres dépenses de fonctionnement, hors SCSP et refus d’apurement (M€, CP)
-
 <!-- tableau id=p025-t455 pages=25 -->
-Tableau n° 4 :  Autres dépenses de fonctionnement, hors SCSP et refus d’apurement (M€, CP)
+- **Titre** : Tableau n° 4 :  Autres dépenses de fonctionnement, hors SCSP et refus d’apurement (M€, CP)
 
 | Programme | Exécution 2017 › AE | Exécution 2017 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Variation 2018/2017 › AE | Variation 2018/2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -433,9 +425,9 @@ Tableau n° 4 :  Autres dépenses de fonctionnement, hors SCSP et refus d’apur
 | 206 | 139,2 | 135,9 | 105,2 | 105,8 | -24% | -22% |
 | 215 | 69,5 | 76,9 | 77,6 | 82,2 | 12% | 7% |
 | Total | 228,1 | 231,8 | 207,2 | 212,4 | -9% | -8% |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 Les dépenses d’investissement de la mission représentent un montant de crédits réduit, à 7,8 M€ en AE et 8,3 M€ en CP et sont inscrites au programme 215. Les principaux projets portent sur le parc immobilier de l’administration centrale comme des services déconcentrés. En matière de systèmes d’information, la modernisation des infrastructures techniques de l’administration centrale fait l’objet d’un financement dans le cadre du programme d’investissements d’avenir.
 
@@ -463,10 +455,8 @@ Les restes à payer en fin d’exercice diminuent fortement sur le programme 149
 <!-- p. 27 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES 27 -->
 
-###### Tableau n° 5 : État des restes à payer au 31/12
-
 <!-- tableau id=p027-t205 pages=27 -->
-Tableau n° 5 : État des restes à payer au 31/12
+- **Titre** : Tableau n° 5 : État des restes à payer au 31/12
 
 | (en M€) | 2014 | 2015 | 2016 | 2017 | 2018 | Évolution › 2017 / 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -474,9 +464,9 @@ Tableau n° 5 : État des restes à payer au 31/12
 | Prog 206 | 42,7 | 44,5 | 50,3 | 59 | 57,6 | -3% |
 | Prog 215 | 64,6 | 57 | 54,2 | 53,8 | 47,3 | -11% |
 | Total mission hors CAS | 1 723,8 | 1 819,2 | 1 970,9 | 1 950,3 | 1284,4 | -34% |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 Sur le programme 206, les restes à payer incluent des crédits spécifiques liés à la gestion de foyers de maladies animales n’ayant pas pu être délégués fin 2018, des factures de laboratoire, des conventions pluriannuelles et des prestations engagées en fin de gestion.
 
@@ -508,10 +498,8 @@ S’agissant du 2e pilier, les MAEC et les aides à l’agriculture biologique o
 <!-- p. 29 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES 29 -->
 
-###### Tableau n° 6 : Moyens supplémentaires consacrés au plan FEAGA et à l’accompagnement de la nouvelle PAC (2014-2018, M€ et ETPT)
-
 <!-- tableau id=p029-t256 pages=29 -->
-Tableau n° 6 : Moyens supplémentaires consacrés au plan FEAGA et à l’accompagnement de la nouvelle PAC (2014-2018, M€ et ETPT)
+- **Titre** : Tableau n° 6 : Moyens supplémentaires consacrés au plan FEAGA et à l’accompagnement de la nouvelle PAC (2014-2018, M€ et ETPT)
 
 | Prog | Nature de la dépense | 2014 | 2015 | 2016 | 2017 | 2018 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -521,9 +509,9 @@ Tableau n° 6 : Moyens supplémentaires consacrés au plan FEAGA et à l’accom
 | › 215 | ETPT supplémentaires exécutés | 344 | 394 | 445 | 525 | 285 | N/A |
 |  | Masse salariale (M€) | 8.9 | 10,2 | 11,5 | 13,6 | 7,4 | 51,7 |
 | Total crédits (M€) |  | 10,4 | 46,2 | 25,5 | 21 | 34,8 | 138 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 ##### 2.1.2 Un recul des refus d’apurement qui reste à confirmer (programme 149)
 
@@ -659,10 +647,8 @@ La suppression de ce dispositif était prévue dans le PLF et le PLFSS
 
 Les 33 dépenses fiscales rattachées à la mission (toutes au programme 149) et qui ont une incidence fiscale en 2018 représentent un coût total estimé à 2 899 M€, en hausse de 4%. Ce montant doit toutefois être relativisé. Comme la Cour le signalait déjà en 2016 et 2017, le rattachement de certaines dépenses à la mission est en effet discutable. Le taux réduit de Taxe intérieure de consommation sur les produits énergétiques (TICPE) pour l’usage de gazole non routier, notamment, est rattaché cette année encore à la mission AAFAR alors qu’il profite principalement au secteur du BTP : la part revenant au secteur agricole est estimée à 42% seulement du total de cette dépense fiscale, soit 850 M€ sur 2023 M€ en 201815. Une part non évaluée des 141 M€ d’exonération d’impôt sur les sociétés applicable aux coopératives16 relève également d’autres secteurs (coopératives artisanales, maritimes ou de transport). Dans les analyses qui suivent, seule la part liée au taux réduit de TICPE est donc prise en compte. 26 dépenses sont non bornées dans le temps ; sept s’éteindront d’ici à 2023 si elles ne sont pas reconduites.
 
-###### Tableau n° 7 : Évolution des dépenses fiscales depuis 2014
-
 <!-- tableau id=p039-t511 pages=39 -->
-Tableau n° 7 :  Évolution des dépenses fiscales depuis 2014
+- **Titre** : Tableau n° 7 :  Évolution des dépenses fiscales depuis 2014
 
 | Exercice | Nombre de dispositifs | Montant total (en M€) |
 | --- | --- | --- |
@@ -671,9 +657,9 @@ Tableau n° 7 :  Évolution des dépenses fiscales depuis 2014
 | 2016 | 37 | 2 770 |
 | 2017 | 36 | 2776 |
 | 2018 | 33 | 2899 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 [^15]: 15 Prévue dans le projet de loi de finances 2019, la suppression de cet avantage pour les usagers ne relevant pas du secteur agricole a été annulée au cours des débats, et la question du rattachement de cette dépense demeure non résolue. 16 Cet avantage se justifie par leurs obligations spécifiques (règle de l'exclusivisme, fonctionnement démocratique, caractère non partageable des réserves ...).
 
@@ -738,17 +724,15 @@ Source : Cour des comptes, PLF 2019
 
 Les ressources des principaux opérateurs paraissent globalement maîtrisées en 2018. Les subventions sont notifiées nettes de la mise en réserve réglementaire, à laquelle s’est ajouté cette année une mise en réserve interne complémentaire de 5%, mobilisée pour les besoins des opérateurs du programme apparus en cours d’exercice (cf. supra). Le montant de subventions, stable à 528,4 M€ en LFI, présente une exécution à 552 M€, en hausse de 8,4% (4,6% une fois neutralisée une subvention de 19 M€ versée en fin d’exercice à l’ASP et portant sur des dépenses de 2019). Cette hausse porte principalement sur l’ONF, dont la situation financière fragile a nécessité le versement de la subvention d’équilibre de 12,5 M€ en 201820. L’ASP présente quant à elle une hausse globale de 7%, mais qui masque un recul de 10 M€ de la subvention pour charge de service public (SCSP) au profit d’un effort accru en subvention d’investissement (+17,8 M€) motivé par les besoins importants de développement des systèmes d’information de l’opérateur.
 
-###### Tableau n° 8 : Concours budgétaires de la mission AAFAR à ses opérateurs (CP)
-
 <!-- tableau id=p044-t433 pages=44 -->
-Tableau n° 8 :  Concours budgétaires de la mission AAFAR à ses opérateurs (CP)
+- **Titre** : Tableau n° 8 :  Concours budgétaires de la mission AAFAR à ses opérateurs (CP)
 
 | En M€ | LFI 2016 | Exécution 2016 | LFI 2017 | Exécution 2017 | LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | SCSP, dotations en capital et subventions d'investissement | 529,8 | 507,3 | 528,0 | 509,4 | 528,4 | 552 |
-<!-- /tableau -->
 
-Source : Cour des comptes, MAA
+- **Source** : Cour des comptes, MAA
+<!-- /tableau -->
 
 Parmi les quatre principaux opérateurs, l’ONF se distingue par la part prépondérante des ressources propres tirées de l’exploitation agricole et des conventions avec d’autres financeurs, qui représente 75% des ressources de l’opérateur et l’expose à un risque important en cas de dégradation des conditions du marché du bois. Les trois autres grands opérateurs reçoivent entre 83% (ASP) et 94% (FranceAgriMer) de leurs ressources de l’État. Les crédits rattachés de la mission AAFAR (subventions, dotations, dépenses fléchées et dépenses fiscales) représentent elles seules entre 50% (FranceAgriMer) et 67% (ANSES) des ressources de ces opérateurs.
 
@@ -759,17 +743,15 @@ Parmi les quatre principaux opérateurs, l’ONF se distingue par la part prépo
 
 Selon les prévisions d’exécution, les taxes affectées, qui représentent une part conséquente des ressources des opérateurs de la mission, génèreraient 84,2 M€ de recettes (70 M€ après reversement à l’État), la hausse de 5,8% reposant principalement sur les taxes affectées à l’Anses (+4,6 M€).
 
-###### Tableau n° 9 : Taxes affectées aux opérateurs de la mission en 2018
-
 <!-- tableau id=p045-t280 pages=45 -->
-Tableau n° 9 :  Taxes affectées aux opérateurs de la mission en 2018
+- **Titre** : Tableau n° 9 :  Taxes affectées aux opérateurs de la mission en 2018
 
 | En M€ | Exécution 2016 | Revers. État 2016 | exécution 2017 | Revers. État 2017 | prévision exécution 2018 | Revers. État 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taxes affectées | 67,5 | 1,7 | 79,6 | 14,5 | 84,2 | 14,2 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 Ces taxes ont fait l’objet en 2018 d’une revue dans le cadre de la réforme de la fiscalité agricole (cf. supra, 3.1). Elle a conduit à la suppression à compter de 2019, de la taxe sur les produits de la pêche maritime au profit de FranceAgriMer, les crédits correspondants étant désormais intégrés aux dépenses d’intervention du programme 149. Une rebudgétisation de la taxe additionnelle à l'imposition forfaitaire des entreprises de réseaux des stations radio (TA-IFER) affectée à l’Anses a également été votée en LFI 2019.
 
@@ -777,34 +759,30 @@ Ces taxes ont fait l’objet en 2018 d’une revue dans le cadre de la réforme 
 
 Les opérateurs contribuent à l’effort de maîtrise de la masse salariale par un schéma d’emploi global de -95 ETP, et une réalisation à 13 935 ETPT, très inférieure au plafond de 14 340 ETPT défini en LFI. Certains opérateurs ne saturent pas leur plafond d’emploi voté, tels que l’ONF (sous-exécution de -44 ETPT en 2017) et l’ASP (- 18 ETPT).
 
-###### Tableau n° 10 : Plafond et schéma d’emploi des opérateurs de la mission
-
 <!-- tableau id=p045-t595 pages=45 -->
-Tableau n° 10 : Plafond et schéma d’emploi des opérateurs de la mission
+- **Titre** : Tableau n° 10 : Plafond et schéma d’emploi des opérateurs de la mission
 
 | En M€ | Réalisé 2016 (ETPT) | LFI 2017 (ETPT) | Schéma d’emploi 2017 (ETP) | Réalisé 2017 (ETPT) | LFI 2018 (ETPT) | Schéma d’emploi 2018 (ETP) | Réalisé 2018 (ETPT) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond / schéma d’emploi | 14 502 | 14 439 | -125 | 14 360 | 14 340 | -95 | 13 935 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
 La masse salariale diminue de 8 M€ (soit -1%) entre les BI 2017 et 2018. Ce montant serait selon les prévisions respecté en exécution, l’impact du schéma d’emplois compensant l’augmentation liée au GVT positif.
 
-###### Tableau n° 11 : Masse salariale des opérateurs de la mission
-
 <!-- tableau id=p046-t269 pages=46 -->
-Tableau n° 11 : Masse salariale des opérateurs de la mission
+- **Titre** : Tableau n° 11 : Masse salariale des opérateurs de la mission
 
 | En M€ | BI 2016 | Exécution 2016 | BI 2017 | Exécution 2017 | BI 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Masse salariale totale | 922,3 | 903,5 | 917,5 | 910,4 | 909,4 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 ##### 3.2.3 Un pilotage étroit
 
@@ -885,10 +863,8 @@ Si la démarche de performance fait l’objet d’une discussion spécifique dan
 
 52 COUR DES COMPTES
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p052-t214 pages=52 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 › 1** › 2** | Recommandation formulée au sein de la note d’exécution budgétaire 2017 inscrire en loi de finances initiale les décisions de refus d’apurement connues au moment de son élaboration (recommandation réitérée) procéder à un nouveau rebasage du dispositif TO-DE (recommandation réitérée). | Réponse de l’administration › Cette recommandation est prise en compte depuis 2018, année de mise en place d'une provision pour aléas de 300 M€, destinée à couvrir les aléas économiques, climatiques ou sanitaires ainsi que les apurements communautaires. Cette dotation a été calibrée pour couvrir a minima les refus d'apurement connus qui seront dus au cours de l'exercice budgétaire. Au titre du PLF 2019, le montant de la provision pour aléas s'élève à 200 M€. › Le dispositif TO-DE est supprimé depuis fin 2018. La LFI 2019 prévoit les crédits permettant de régler les derniers mois de l'exercice 2018 ainsi que le plateau d’exonération totale à 1,2 SMIC rétabli pour les années 2019 et 2020 (voté en PLFSS 2019 pour accompagner la suppression du dispositif). | Appréciation par la Cour du degré de mise en œuvre* › Totalement mis en œuvre |
 | --- | --- | --- | --- |
@@ -900,7 +876,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES
 
 <!-- tableau id=p053-t176 pages=53 -->
-53
+- **Titre** : 53
 
 | 4** | la simplicité et à la fiabilité des paiements des aides de la PAC. adopter une programmation budgétaire qui n’anticipe pas la levée de la réserve de précaution (recommandation réitérée). | œuvre commune (même outil informatique, instruction et contrôles liés). Les données prises en compte dans le calcul de l'indicateur intègrent les frais financiers engendrés par le délai entre la date de versement des aides aux agriculteurs et celle de leur remboursement par le budget européen. › Le ministère a établi en février 2019 un document de répartition actualisé des crédits et des emplois qui anticipe l'absence d'une levée de la réserve de précaution. | Mise en œuvre incomplète |
 | --- | --- | --- | --- |
@@ -914,10 +890,8 @@ MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-##### Annexe n° 3 : Changements de périmètre et mouvements en gestion 2018-2019
-
 <!-- tableau id=p054-t229 pages=54 -->
-Annexe n° 3 :  Changements de périmètre et mouvements en gestion 2018-2019
+- **Titre** : Annexe n° 3 :  Changements de périmètre et mouvements en gestion 2018-2019
 
 |  | Nature | Origine | Origine | Arrivée | Arrivée | Montant | Montant › AE | Montant | Montant › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -965,25 +939,21 @@ Les organismes payeurs font l’avance des dépenses. Les dépenses réalisées 
 
 Pour compenser cette correction, le ministère de l’agriculture met des crédits supplémentaires, résultant d’un redéploiement de ses crédits, d’un abondement du programme 149 en loi de finances rectificative ou d’une combinaison des deux, à la disposition de l’agence France Trésor.
 
-###### Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2017 (en M€)
-
 <!-- tableau id=p056-t436 pages=56 -->
-Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2017 (en M€)
+- **Titre** : Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2017 (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant du refus d’apurement | 123,2 | 172,4 | 37,6 | 78,1 | 46,1 | 429,3 | 812,4 | 357,6 | 721,1 | 177.8 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES 57 -->
 
-###### Décisions imputées sur le budget 2017
-
 <!-- tableau id=p057-t205 pages=57 -->
-Décisions imputées sur le budget 2017
+- **Titre** : Décisions imputées sur le budget 2017
 
 | Décision ad hoc | Fonds | Mesure | Exercice(s) d’origine | Type d'anomalie | Type de correction | Montant › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1041,17 +1011,15 @@ Décisions imputées sur le budget 2017
 | ›› Frais financiers |  |  |  |  |  | 1,1 |
 | Total imputé sur l’exercice 2017 |  |  |  |  |  |  |
 |  |  |  |  |  |  | 721,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-###### Décisions imputées sur le budget 2018
-
 <!-- tableau id=p058-t206 pages=58 -->
-Décisions imputées sur le budget 2018
+- **Titre** : Décisions imputées sur le budget 2018
 
 | Décision ad hoc | Fonds | Mesure › Actions de | Exercice(s) d’origine | Type d'anomalie › Déficiences du | Type de correction | Montant › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1084,10 +1052,8 @@ Décisions imputées sur le budget 2018
 |  |  |  |  |  |  | 177,8 |
 <!-- /tableau -->
 
-###### Décisions restant à financer sur le budget 2019
-
 <!-- tableau id=p058-t486 pages=58 -->
-Décisions restant à financer sur le budget 2019
+- **Titre** : Décisions restant à financer sur le budget 2019
 
 | Décision ad hoc | Fonds | Mesure | Exercice(s) d’origine | Type d'anomalie › Déficiences du | Type de correction › Forfaitaire | Montant › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1118,10 +1084,8 @@ Décisions restant à financer sur le budget 2019
 <!-- p. 59 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES 59 -->
 
-##### Annexe n° 5 : Actions financées en 2018 et 2019 par la mission AAFAR dans le cadre du grand plan d’investissement (M€)
-
 <!-- tableau id=p059-t241 pages=59 -->
-Annexe n° 5 : Actions financées en 2018 et 2019 par la mission AAFAR dans le cadre du grand plan d’investissement (M€)
+- **Titre** : Annexe n° 5 : Actions financées en 2018 et 2019 par la mission AAFAR dans le cadre du grand plan d’investissement (M€)
 
 | M€ › Action | 2018 › Crédits budgétés en LFI 2018 (M€ - AE) | 2018 › Redéploiement 2018 | 2019 › Crédits budgétés en LFI 2019 (M€ - AE) |
 | --- | --- | --- | --- |
@@ -1138,6 +1102,6 @@ Annexe n° 5 : Actions financées en 2018 et 2019 par la mission AAFAR dans le c
 | Fonds de prêts scieries |  | 8 | 1 |
 | Appel à manifestation d'intérêt - secteur forestier | 0 | 0 | 2 |
 | Total | 145,4 | 21 | 197,3 |
-<!-- /tableau -->
 
-Source : MAA, CBCM
+- **Source** : MAA, CBCM
+<!-- /tableau -->

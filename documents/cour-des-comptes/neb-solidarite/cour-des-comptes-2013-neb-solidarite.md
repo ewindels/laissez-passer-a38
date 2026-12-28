@@ -181,10 +181,8 @@ territoires, logement et ville. Il intervient également en appui d’autres mis
 
 La mission Solidarité, insertion et égalité des chances représente 13 400,60 M€ en autorisations d’engagement (AE) et 13 403,44 M€ en crédits de paiement (CP). Le poids respectif des différents programmes est retracé dans le tableau suivant :
 
-#### Les programmes de la mission Solidarité, insertion et égalité des chances (LFI 2013 en M€)
-
 <!-- tableau id=p009-t338 pages=9 -->
-Les programmes de la mission Solidarité, insertion et égalité des chances (LFI 2013 en M€)
+- **Titre** : Les programmes de la mission Solidarité, insertion et égalité des chances (LFI 2013 en M€)
 
 | Programme | AE | CP | en % |
 | --- | --- | --- | --- |
@@ -194,9 +192,9 @@ Les programmes de la mission Solidarité, insertion et égalité des chances (LF
 | 137 | 23,46 | 23,46 | 0,2 % |
 | 124 | 1 557,93 | 1 560,78 | 11,6 % |
 | Total | 13 400,60 | 13 403,44 | 100 % |
-<!-- /tableau -->
 
-Source: Cour des comptes, d’après la LFI pour 2013
+- **Source** : Cour des comptes, d’après la LFI pour 2013
+<!-- /tableau -->
 
 ### C - Une forte concentration sur un nombre restreint de dispositifs d’intervention
 
@@ -229,10 +227,8 @@ La situation de 2013 est marquée par un ralentissement de rythme par rapport à
 
 MISSION INTERMINISTERIELLE SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 11
 
-#### Crédits initiaux, mouvements de crédits et crédits consommés et écarts par rapport à la LFI (en M€)
-
 <!-- tableau id=p011-t173 pages=11 -->
-Crédits initiaux, mouvements de crédits et crédits consommés et écarts par rapport à la LFI (en M€)
+- **Titre** : Crédits initiaux, mouvements de crédits et crédits consommés et écarts par rapport à la LFI (en M€)
 
 | Programmes | LFI › AE | LFI › CP | LFR › AE | LFR › CP | Mouvements de crédits a › AE | Mouvements de crédits a › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -415,10 +411,8 @@ En gestion toutefois, les estimations du montant de la subvention d’équilibre
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-#### Financement du FNSA en 2013
-
 <!-- tableau id=p020-t221 pages=20 -->
-Financement du FNSA en 2013
+- **Titre** : Financement du FNSA en 2013
 
 | (en M€) | EPRD initial (29 janvier) | Nouvelle prévision (sept.) | EPRD révisé (26 nov.) | Exécution 2013 |
 | --- | --- | --- | --- | --- |
@@ -527,10 +521,8 @@ La mission finance plusieurs autres dispositifs d’intervention, d’une moindr
 <!-- p. 25 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 25 -->
 
-#### Dépenses d’intervention (CP en M€) en 2013 et pourcentage par rapport aux dotations totales du programme ou de la mission
-
 <!-- tableau id=p025-t202 pages=25 -->
-Dépenses d’intervention (CP en M€) en 2013 et pourcentage par rapport aux dotations totales du programme ou de la mission
+- **Titre** : Dépenses d’intervention (CP en M€) en 2013 et pourcentage par rapport aux dotations totales du programme ou de la mission
 
 | Programme | LFI | Exécution | Principaux dispositifs |
 | --- | --- | --- | --- |
@@ -540,9 +532,9 @@ Dépenses d’intervention (CP en M€) en 2013 et pourcentage par rapport aux d
 | ›› 137 | 22,88 (97,5 %) | 19,63 (84,6 %) | Divers : formations, information, associations |
 | ›› 124 | 13,62 (0,9 %) | 14,35 (1,0 %) | Action internationale ; valorisation des acquis |
 | TOTAL | 11 852,37 (88,4 %) | 11 916,19 (88,8 %) |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, sur la base des données du ministère
+- **Source** : Cour des comptes, sur la base des données du ministère
+<!-- /tableau -->
 
 En exécution, les dépenses d’intervention (11,87 Md€ en AE et 11,92 Md€ en CP) représentent 88,8 % du total des dépenses de la mission, soit un taux légèrement supérieur (+ 0,4 point) à celui des crédits de titre 6 au sein des dotations de la LFI (88,4 %).
 
@@ -555,10 +547,8 @@ Les dépenses d’intervention ont progressé globalement de 9,8 % entre 2011 (1
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-#### Evolution des dépenses d’intervention
-
 <!-- tableau id=p026-t190 pages=26 -->
-Evolution des dépenses d’intervention
+- **Titre** : Evolution des dépenses d’intervention
 
 | (en M€) | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -674,19 +664,17 @@ Le tableau suivant retrace l’évolution des subventions aux opérateurs rattac
 <!-- p. 31 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 31 -->
 
-#### Evolution des subventions aux opérateurs (en M€)
-
 <!-- tableau id=p031-t190 pages=31 -->
-Evolution des subventions aux opérateurs (en M€)
+- **Titre** : Evolution des subventions aux opérateurs (en M€)
 
 |  | 2011 › Exécution | 2012 › LFI | 2012 › Exécution | 2013 › LFI | 2013 › Exécution |
 | --- | --- | --- | --- | --- | --- |
 | ARS | 571,51 | 561,18 | 566,07 | 591,13 | 584,49 |
 | AFA | 2,11 | 2,69 | 2,48 | 3,06 | 2,98 |
 | TOTAL | 573,62 | 563,87 | 568,55 | 594,19 | 587,47 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La multiplicité des sources de financement en personnel, fonctionnement et intervention (plusieurs missions du budget général, établissements publics, hôpitaux, assurance maladie) ne permet pas d’appréhender la gestion des ARS à partir de l’analyse des versements imputés sur la mission Solidarité, insertion et égalité des chances.
 
@@ -740,19 +728,17 @@ La Cour a également constaté la déconnexion des mesures par rapport aux objec
 
 L’incidence financière des 31 dépenses fiscales rattachées à titre principal36 à la mission est retracée dans le tableau suivant.
 
-#### Montant (en M€) et poids des dépenses fiscales
-
 <!-- tableau id=p033-t516 pages=33 -->
-Montant (en M€) et poids des dépenses fiscales
+- **Titre** : Montant (en M€) et poids des dépenses fiscales
 
 | (en M€) | 2012 › État | 2012 › Mission | 2012 › en % | 2013 › État | 2013 › Mission | 2013 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | PLF 2012 | 65 929 | 12 489 | 18,9 % | - | - | - |
 | PLF 2013 | 70 915 | 13 097 | 18,5 % | 70 769 | 13 003 | 18,4 % |
 | PLF 2014 | 72 191 | 13 235 | 18,3 % | 72 016 | 13 163 | 18,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, sur la base des PAP 2012 à 2014
+- **Source** : Cour des comptes, sur la base des PAP 2012 à 2014
+<!-- /tableau -->
 
 [^35]: 35 Cour des comptes, Rapport public annuel 2014 (pp. 291-335). 36 Sont également rattachées à la mission, à titre subsidiaire, 17 dépenses fiscales sur impôts d’Etat, pour un coût de 12,2 Md€.
 

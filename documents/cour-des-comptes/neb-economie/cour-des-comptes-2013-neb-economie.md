@@ -208,10 +208,8 @@ Ce programme regroupe les dépenses de personnel liées aux fonctions d’état-
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
-##### Tableau n°1 : Exécution des crédits en 2013 avec les PIA
-
 <!-- tableau id=p012-t241 pages=12 -->
-Tableau n°1 : Exécution des crédits en 2013 avec les PIA
+- **Titre** : Tableau n°1 : Exécution des crédits en 2013 avec les PIA
 
 | Autorisations d'engagements | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- |
@@ -244,9 +242,9 @@ Tableau n°1 : Exécution des crédits en 2013 avec les PIA
 | Fonds de concours et att. produits | 0,19 | 16,26 | 1,47 | 17,92 |
 | Total des crédits disponibles | 1 426,00 | 468,67 | 497,29 | 2 391,96 |
 | Crédits consommés | 1 262,93 | 458,83 | 488,93 | 2 210,69 |
-<!-- /tableau -->
 
-Source : CBCM (non retraitement des PIA)
+- **Source** : CBCM (non retraitement des PIA)
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: MISSION ECONOMIE 13 -->
@@ -255,10 +253,8 @@ Ces tableaux retracent l’ensemble des mouvements opérés au cours de l’ann�
 
 ### A - Hors PIA et à périmètre constant, une exécution des crédits de la mission inférieure à la LFI et en diminution par rapport à 2012
 
-##### Tableau 2 : Évolution de la programmation et de l’exécution des crédits entre 2012 et 2013 à périmètre constant et hors PIA
-
 <!-- tableau id=p013-t381 pages=13 -->
-Tableau 2 : Évolution de la programmation et de l’exécution des crédits entre 2012 et 2013 à périmètre constant et hors PIA
+- **Titre** : Tableau 2 : Évolution de la programmation et de l’exécution des crédits entre 2012 et 2013 à périmètre constant et hors PIA
 
 | Autorisations d'engagement (en M€) | LFI | Évolution par rapport à 2012 (%) | Crédits disponibles | Évolution par rapport à 2012 (%) | Crédits consommés | Évolution par rapport à 2012 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -271,9 +267,9 @@ Tableau 2 : Évolution de la programmation et de l’exécution des crédits ent
 | Programme 220 | 454,85 | 2,79 | 468,67 | 1,12 | 458,83 | 1,33 |
 | Programme 305 | 508,65 | 0,70 | 497,29 | -2,24 | 488,93 | -2,91 |
 | Mission | 1801,13 | -0,60 | 1791,97 | -1,90 | 1743,69 | -3,13 |
-<!-- /tableau -->
 
-Source : Cour des comptes et CBCM : comparaison à périmètre constant et en neutralisant l’impact des PIA pour le programme 1344.
+- **Source** : Cour des comptes et CBCM : comparaison à périmètre constant et en neutralisant l’impact des PIA pour le programme 1344.
+<!-- /tableau -->
 
 [^4]: 4 Pour 2012 : ajout des crédits du programme Tourisme, retrait des crédits relatifs à l’aide au transport de presse et à la DGEFP, réintégration dans la consommation des rétablissements de crédits PIA et retrait des dépenses intervenues au titre des PIA ; pour 2013 : retrait des dépenses intervenues au titre des PIA ;
 
@@ -343,10 +339,8 @@ c) Pour le programme 220, la programmation initiale des crédits demeure diffici
 
 La mise en réserve initiale de la mission s’est élevée à 4,65 M€ en AE=CP pour le T2 et à 46,8 M€ en AE et 47 M€ en CP pour le HT2, soit à 0,5 % des crédits LFI en T2 et à 5,5 % des crédits LFI en HT2 compte tenu de la pondération appliquée aux opérateurs. Cette réserve a été complétée dès le début d’année par un surgel à hauteur de 36,4 M€ sur le HT2 (3 % des crédits ouverts en LFI).
 
-##### Tableau n° 3 : Composition et utilisation de la réserve de précaution (surgel inclus)
-
 <!-- tableau id=p017-t388 pages=17 -->
-Tableau n° 3 : Composition et utilisation de la réserve de précaution (surgel inclus)
+- **Titre** : Tableau n° 3 : Composition et utilisation de la réserve de précaution (surgel inclus)
 
 |  | Réserve de précaution (M€) › T2 | Réserve de précaution (M€) › HT2 AE | Réserve de précaution (M€) › HT2 CP | Réserve de précaution (M€) › surgel HT2 | Réserve de précaution (M€) › total HT2 CP | Dégel (M€ et % par rapport à la réserve) › T2 | Dégel (M€ et % par rapport à la réserve) › % | Dégel (M€ et % par rapport à la réserve) › HT2 AE | Dégel (M€ et % par rapport à la réserve) › % | Dégel (M€ et % par rapport à la réserve) › HT2 CP | Dégel (M€ et % par rapport à la réserve) › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -354,9 +348,9 @@ Tableau n° 3 : Composition et utilisation de la réserve de précaution (surgel
 | Programme 220 | 1,9 | 4,6 | 4,6 | 1,8 | 6,4 | 1,9 | 100 | 1,4 | 22 | 1,4 | 22 |
 | Programme 305 | 0,75 | 21,5 | 21,5 | 12,8 | 34,3 | 0,75 | 100 | 22,1 | 64,2 | 22,1 | 64,2 |
 | Mission | 4,65 | 46,7 | 47 | 36,4 | 83,4 | 4,65 | 100 | 40,9 | 49,04 | 40,9 | 49,04 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses aux questionnaires des responsables de programme.
+- **Source** : Cour des comptes à partir des réponses aux questionnaires des responsables de programme.
+<!-- /tableau -->
 
 La totalité de la réserve de T2 a été annulée au profit d’autres programmes dans le cadre du décret d’avance du 28 novembre 2013. Sur le HT2, 40,9 M€ ont été dégelés pour couvrir des besoins de financement de la mission, soit 80 % de la réserve initiale de précaution et moins de la moitié des crédits mis en réserve, surgel inclus :
 
@@ -596,10 +590,8 @@ Aucune réponse n’a été apportée par l’administration sur ce point lors d
 <!-- p. 29 -->
 <!-- entete-page: MISSION ECONOMIE 29 -->
 
-##### Tableau n°4 : Évolution des schémas d’emploi de la mission en programmation et en exécution entre 2011 et 2013 (en ETP)
-
 <!-- tableau id=p029-t203 pages=29 -->
-Tableau n°4 : Évolution des schémas d’emploi de la mission en programmation et en exécution entre 2011 et 2013 (en ETP)
+- **Titre** : Tableau n°4 : Évolution des schémas d’emploi de la mission en programmation et en exécution entre 2011 et 2013 (en ETP)
 
 |  | LFI 2011 | Exé.2011 | LFI 2012 | Exé.2012 | LFI 2013 | Exé.2013 | LFI 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,9 +599,9 @@ Tableau n°4 : Évolution des schémas d’emploi de la mission en programmation
 | Programme 220 | -89 | -190 | -71 | -92 | -81 | -87 | -90 |
 | Programme 305 | -50 | -50 | -27 | -39 | -29 | -29 | -28 |
 | Mission | -273 | -407 | -239 | -260 | -150 | -190 | -140 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des PAP et RAP. À périmètre courant (y compris DGEFP sur le programme 134).
+- **Source** : Cour des comptes à partir des PAP et RAP. À périmètre courant (y compris DGEFP sur le programme 134).
+<!-- /tableau -->
 
 a) Le plafond d’emploi du programme 134 (5 256 ETPT) est en diminution de 1,8 % par rapport à 2012 (5 352 ETPT, soit - 95 ETPT)17. Il est respecté en exécution (5 117 ETPT).
 
@@ -675,10 +667,8 @@ Les crédits de titre 2 de la mission s’élèvent à 699,9 M€ hors crédits 
 <!-- p. 33 -->
 <!-- entete-page: MISSION ECONOMIE 33 -->
 
-##### Tableau n°5 : Évolution des crédits de titre 2 entre 2012 et 2013
-
 <!-- tableau id=p033-t203 pages=33 -->
-Tableau n°5 : Évolution des crédits de titre 2 entre 2012 et 2013
+- **Titre** : Tableau n°5 : Évolution des crédits de titre 2 entre 2012 et 2013
 
 |  | LFI 2013 › T2 Hors CAS | LFI 2013 › T2 CAS | LFI 2012 retraitée › T2 Hors CAS | LFI 2012 retraitée › T2 CAS | Évolution (%) › T2 Hors CAS | Évolution (%) › T2 CAS | Exécution 2013 › T2 Hors CAS | Exécution 2013 › T2 CAS | Exécution 2012 retraitée › T2 Hors CAS | Exécution 2012 retraitée › T2 CAS | Évolution (%) › T2 Hors CAS | Évolution (%) › T2 CAS |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -686,9 +676,9 @@ Tableau n°5 : Évolution des crédits de titre 2 entre 2012 et 2013
 | Programme 220 | 279,82 | 104,45 | 275 | 99,36 | 1,75 | 5,12 | 275,53 | 99,71 | 273,18 | 96,51 | 0,86 | 3,32 |
 | Programme 305 | 124,40 | 27,38 | 122,94 | 25,55 | 1,18 | 7,16 | 120,85 | 25,39 | 122,78 | 24,78 | -1,57 | 2,46 |
 | Mission | 699,89 | 244,14 | 686,27 | 231,21 | 1,98 | 7,50 | 681,81 | 230,2 | 688,16 | 228,23 | -0,92 | 2,78 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du RAP 2012 et des réponses aux questionnaires. A périmètre constant (hors DGEFP).
+- **Source** : Cour des comptes à partir du RAP 2012 et des réponses aux questionnaires. A périmètre constant (hors DGEFP).
+<!-- /tableau -->
 
 Pour la première fois depuis quatre ans, aucun crédit supplémentaire n’a été ouvert en cours d’année pour le financement des dépenses de personnel des programmes de la mission Économie. Au contraire, le décret d’avance du 28 novembre 2013 a annulé 4,5 M€ de crédits de masse salariale, soit 0,64 % des AE et CP de titre 2 hors CAS Pensions ouverts par la LFI 2013, essentiellement issus de crédits mis en réserve en début de gestion et devenus sans emploi: 2,5 M€ sur le programme 134, 1 M€ sur le programme 220 et 1 M€ sur le programme 305.
 
@@ -1113,10 +1103,8 @@ Recommandation n°2 : intensifier et accélérer les efforts de rationalisation 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-##### Annexe 3 : Dépenses fiscales de la mission évaluées comme inefficaces ou inefficientes dans le rapport sur les aides aux entreprises de la MAP
-
 <!-- tableau id=p058-t234 pages=58-59 -->
-Annexe 3 : Dépenses fiscales de la mission évaluées comme inefficaces ou inefficientes dans le rapport sur les aides aux entreprises de la MAP
+- **Titre** : Annexe 3 : Dépenses fiscales de la mission évaluées comme inefficaces ou inefficientes dans le rapport sur les aides aux entreprises de la MAP
 
 | Objet | Coût estimé – PAP 2013 (M€) |
 | --- | --- |

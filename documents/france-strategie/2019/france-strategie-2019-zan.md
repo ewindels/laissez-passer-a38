@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: et au ministre chargé de la Ville et du logement -->
 
 ## RaPPoRT
 
@@ -41,7 +40,6 @@ Objectif « Zéro artificialisation nette» : quels leviers pour protéger les s
 ### JUILLET 2019
 
 <!-- p. 5 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 3 JUILLET 2019 -->
 
 # SOMMAIRE
 
@@ -74,7 +72,6 @@ Objectif « Zéro artificialisation nette» : quels leviers pour protéger les s
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 5 JUILLET 2019 -->
 
 # SYNTHÈSE
 
@@ -90,7 +87,6 @@ Ces trois sources offrent logiquement des images assez différentes, qu’il s�
 
 <!-- p. 8 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 6 JUILLET 2019 -->
 
 - L’artificialisation des sols est, sur une longue période, nettement plus rapide que la croissance de la population, et le ralentissement observé ces dernières années semble largement expliqué par le cycle de la construction.
 
@@ -105,7 +101,6 @@ Les recommandations pour ralentir l’artificialisation et se rapprocher de l’
 - L’artificialisation résiduelle devra s’accompagner d’opérations de renaturation pour atteindre le ZAN. En théorie, il faudrait fixer une cible d’artificialisation brute, pour laquelle le coût d’une réduction supplémentaire de l’artificialisation serait équivalent au coût de renaturations supplémentaires. Cela suppose d’améliorer la connaissance, aujourd’hui quasi nulle, sur les coûts et les gisements de renaturation, via des appels à projet et le cas échéant par la mise en place d’un marché de droits à artificialiser.
 
 <!-- p. 9 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 7 JUILLET 2019 -->
 
 # INTRODUCTION
 
@@ -118,7 +113,6 @@ Pour répondre à ces questions, il est d’abord essentiel de cerner précisém
 L’atteinte du ZAN requiert ainsi de combiner réduction de l’artificialisation et renaturation des terres artificialisées. L’utilisation d’un modèle économétrique développé par le Commissariat général au développement durable permet d’esquisser plusieurs trajectoires d’évolution des stocks de terres artificialisées cadastrées en fonction de la densification des logements existants et de l’importance de la rénovation urbaine. Cet exercice de modélisation est essentiel pour évaluer le rythme de réduction souhaitable du flux de terres artificialisées pour tendre vers le ZAN et les efforts à fournir pour atteindre cet objectif en considérant la possibilité de renaturer le reliquat de terres artificialisées.
 
 <!-- p. 11 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 9 JUILLET 2019 -->
 
 # UN OBJET MAL CARACTÉRISÉ
 
@@ -132,10 +126,9 @@ Cette définition est naturellement imparfaite, puisqu’elle revient à comptab
 
 <!-- p. 12 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 10 JUILLET 2019 -->
 
 <!-- tableau id=p012-t126 pages=12 -->
-Tableau 1 – Typologie des impacts sur l’environnement de l’artificialisation des sols
+- **Titre** : Tableau 1 – Typologie des impacts sur l’environnement de l’artificialisation des sols
 
 | Type de sol artificialisé ou anthroposol | + | Transformé | Reconstitué ou reconstruit | Ouvert | Scellé ou imperméabilisé |
 | --- | --- | --- | --- | --- | --- |
@@ -149,13 +142,12 @@ Tableau 1 – Typologie des impacts sur l’environnement de l’artificialisati
 | ›››› | Microclimat | Capacité de limitation des hausses de température proportionnée à la densité et au type de végétation |  |  | Impact sur le microclimat urbain avec le risque d’apparition d’ICU |
 | ›››› | Pollution de l’air | Absorption superficielle des particules fines par certains types de végétaux, notamment les arbres |  |  | Absorption quasi nulle des particules polluantes |
 | ››› | Pollutions sonores | Capacité relative d’absorption des ondes sonores par les sols, en fonction de la rugosité des sols |  |  | Forte réverbération des sons |
-<!-- /tableau -->
 
-Source : France Stratégie, d’après Béchet B., Le Bissonnais Y. et Ruas A. (coord.) (2017), « Sols artificialisés et processus d’artificialisation des sols : déterminants, impacts et leviers d’action », synthèse du rapport d’expertise scientifique collective, INRA, Paris
+- **Source** : France Stratégie, d’après Béchet B., Le Bissonnais Y. et Ruas A. (coord.) (2017), « Sols artificialisés et processus d’artificialisation des sols : déterminants, impacts et leviers d’action », synthèse du rapport d’expertise scientifique collective, INRA, Paris
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: Un objet mal caractérisé -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 11 JUILLET 2019 -->
 
 Trois principales sources de données sont disponibles pour mesurer l’artificialisation (voir encadré) :
 
@@ -179,7 +171,6 @@ La base de données CORINE Land Cover repose sur l’interprétation d’images 
 
 <!-- p. 14 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 12 JUILLET 2019 -->
 
 Teruti-Lucas
 
@@ -191,7 +182,6 @@ Teruti-Lucas est une enquête par sondage aréolaire1 à deux niveaux de tirage 
 
 <!-- p. 15 -->
 <!-- entete-page: Un objet mal caractérisé -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 13 JUILLET 2019 -->
 
 Une grille systématique, régulière et carrée de maille 3 km sur 3 km sert de base au tirage d’échantillon. Chaque intersection détermine un segment, soit une portion de territoire carrée de 1,5 km de côté (225 ha). L’objectif de l’enquête nationale annuelle est de visiter les points d’une partie des segments de l’échantillon, tirés au sort. Après retraitement statistique, les résultats observés sur les points d’un segment sont extrapolés pour estimer l’occupation des sols à l’échelle du territoire. Un point Teruti-Lucas représente ainsi approximativement 94 ha pour Paris, les Hauts-de-Seine, la Seine-Saint-Denis, le Val-de-Marne et le Territoire-de-Belfort ; 178 ha pour les autres départements métropolitains de 2006 à 2014 et 349 ha en 2005 ; 40 ha pour la Guadeloupe, la Martinique et la Réunion.
 
@@ -203,7 +193,6 @@ Les fichiers fonciers sont une base fiscale, fondée sur les déclarations des p
 
 <!-- p. 16 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 14 JUILLET 2019 -->
 
 Ne s’appuyant pas sur les mêmes méthodes d’analyse, notamment en termes de résolution spatiale et de nomenclatures de terres comptabilisées, ces sources sont à l’origine de chiffrages variés des processus d’artificialisation, avec des rythmes compris entre 16 000 et 61 200 ha par an selon les sources et les périodes d’études (voir tableau 2 page suivante).
 
@@ -221,12 +210,11 @@ Dans la suite du rapport, pour la partie descriptive, nous aurons tout de même 
 
 <!-- p. 17 -->
 <!-- entete-page: Un objet mal caractérisé -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 15 JUILLET 2019 -->
 
 Tableau 2 – Principales sources de données d’évaluation
 
 <!-- tableau id=p017-t140 pages=17 -->
-de l’artificialisation des terres en France
+- **Titre** : de l’artificialisation des terres en France
 
 |  | CORINE Land Cover | Teruti-Lucas | Fichiers fonciers |
 | --- | --- | --- | --- |
@@ -236,14 +224,13 @@ de l’artificialisation des terres en France
 | ››› Fréquence | Tous les six ans depuis 1990 | Annuel depuis 1982 |  |
 | ››› Surface totale artificialisée | 3 millions ha en 2012, soit 5,5 % du territoire métropolitain | 5,1 millions ha en 2014, soit 9,3 % du territoire métropolitain |  |
 | ››› Augmentation des surfaces artificialisées | 12 200 ha / an de 1990 à 2000 33 000 ha / an pour la période 2000 -2006 16 000 ha / an pour 2006-2012 | 61 200 ha / an entre 2006 et 2014 |  |
-<!-- /tableau -->
 
-Source : France Stratégie
+- **Source** : France Stratégie
+<!-- /tableau -->
 
 [^1]: 1 Voir Agreste (2009), Méthodologie Teruti-Lucas. L’utilisation du territoire en 2009, Agreste, Chiffres et données agriculture, n° 213.
 
 <!-- p. 19 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 17 JUILLET 2019 -->
 
 # UNE DYNAMIQUE TRÈS HÉTÉROGÈNE
 
@@ -261,7 +248,6 @@ Quand on rapporte les surfaces artificialisées aux populations des principaux �
 
 <!-- p. 20 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 18 JUILLET 2019 -->
 
 Figure 1 – Répartition des terres en France métropolitaine en 2012
 
@@ -272,7 +258,7 @@ Source : Agence européenne de l’environnement, 2017
 Tableau 3 – Taux d’artificialisation moyens pondérés par la population
 
 <!-- tableau id=p020-t516 pages=20 -->
-de quelques États membres de l’Union européenne
+- **Titre** : de quelques États membres de l’Union européenne
 
 | État européen | Superficie totale en km2 | Taux d’artificialisation d’après CORINE Land Cover | Population en millions Eurostat 2018 | Densité moyenne de population habitants/km2 | Surface artificialisée moyenne en km2 pour 100 000 habitants |
 | --- | --- | --- | --- | --- | --- |
@@ -282,13 +268,12 @@ de quelques États membres de l’Union européenne
 | Pays-Bas | 37 354 | 13,4 % | 17,1 | 459 | 29 |
 | Espagne | 510 000 | 2,7 % | 46,7 | 91 | 30 |
 | Italie | 301 336 | 5,3 % | 60,5 | 201 | 26 |
-<!-- /tableau -->
 
-Source : France Stratégie, d’après les données de l’Agence européenne de l’environnement
+- **Source** : France Stratégie, d’après les données de l’Agence européenne de l’environnement
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: Une dynamique très hétérogène sur le territoire -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 19 JUILLET 2019 -->
 
 ### 2. Une artificialisation plus rapide que la croissance de la population
 
@@ -306,7 +291,6 @@ Source : France Stratégie, d’après les données Teruti-Lucas, Sitadel et des
 
 <!-- p. 22 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 20 JUILLET 2019 -->
 
 Cette dynamique est à rapprocher du cycle de la construction : les permis de construire sont passés de 30,1 millions de m2 en 2002 à 48,2 millions en 2006, avant de retomber à 38,1 millions en 2008 puis 35,3 millions en moyenne sur 2011-2015 avant de remonter progressivement au-dessus de 36,3 millions en 2018 (base de données Sitadel, SDES-MTES). Le lien entre artificialisation et surfaces construites n’est toutefois pas direct, et ce pour deux raisons (voir encadré ci-dessous) :
 
@@ -330,7 +314,6 @@ Dans le cas d’une commune type comportant : en année n, trois parcelles cadas
 
 <!-- p. 23 -->
 <!-- entete-page: Une dynamique très hétérogène sur le territoire -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 21 JUILLET 2019 -->
 
 Le taux de construction en renouvellement urbain R correspond à la proportion de surface construite sur des parcelles déjà artificialisées :
 
@@ -350,7 +333,6 @@ Cette densité moyenne estimée par le Cerema à partir des données des fichier
 
 <!-- p. 24 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 22 JUILLET 2019 -->
 
 ### 3. Une artificialisation inégalement répartie sur le territoire
 
@@ -366,7 +348,6 @@ La dynamique de croissance de l’artificialisation est très inégalement répa
 
 <!-- p. 25 -->
 <!-- entete-page: Une dynamique très hétérogène sur le territoire -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 23 JUILLET 2019 -->
 
 Figure 32 – Variation entre 2006 et 2015 du taux de consommation d’ENAF
 
@@ -376,7 +357,6 @@ Source : d’après les fichiers fonciers de la DGFip (Cerema, 2017)
 
 <!-- p. 26 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 24 JUILLET 2019 -->
 
 ### 4. Les infrastructures de transport et l’habitat individuel, premiers responsables
 
@@ -392,12 +372,11 @@ Cette artificialisation dite « de masse » est notamment observée en zone litt
 
 <!-- p. 27 -->
 <!-- entete-page: Une dynamique très hétérogène sur le territoire -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 25 JUILLET 2019 -->
 
 Tableau 4 – Répartition des surfaces artificialisées en 2014
 
 <!-- tableau id=p027-t140 pages=27 -->
-selon le type d’occupation des sols
+- **Titre** : selon le type d’occupation des sols
 
 |  |  | Total des surfaces artificialisées (en ha) | Part du secteur dans le total des surfaces artificialisées | Part du secteur dans le total des surfaces artificialisées | Volumes construits (en ha) | Sols revêtus ou stabilisés (en ha) | Sols enherbés ou nus artificialisés (en ha) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -415,12 +394,11 @@ selon le type d’occupation des sols
 | Habitat |  | 2 136 326 | 41,9 % |  | 561 432 | 428 667 | 1 146 227 |
 | Autres usages |  | 27 187 | 0,5 % |  | 9 710 | 17 477 | 0 |
 | Ensemble |  | 5 104 272 | 100 % |  | 922 986 | 2 456 103 | 1 725 183 |
+
+- **Source** : données issues des extractions de l’enquête Teruti-Lucas portant sur un échantillon de 309 080 points et croisant occupation et utilisation des sols
 <!-- /tableau -->
 
-Source : données issues des extractions de l’enquête Teruti-Lucas portant sur un échantillon de 309 080 points et croisant occupation et utilisation des sols
-
 <!-- p. 29 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 27 JUILLET 2019 -->
 
 # UNE MULTITUDE D’ACTEURS
 
@@ -436,7 +414,6 @@ Les pouvoirs publics mobilisent également un cadre fiscal particulièrement tou
 
 <!-- p. 30 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 28 JUILLET 2019 -->
 
 Les effets des dispositifs de soutien à la construction
 
@@ -452,7 +429,6 @@ En moyenne, dans ces agglomérations en zone tendue, le taux d’artificialisati
 
 <!-- p. 31 -->
 <!-- entete-page: Une multitude d’acteurs concernés… en théorie -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 29 JUILLET 2019 -->
 
 ### 2. Les entreprises, incitées à s’installer en périphérie des pôles urbains
 
@@ -466,12 +442,10 @@ Le choix pour les aménageurs et promoteurs de construire en milieu périurbain 
 
 <!-- p. 32 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 30 JUILLET 2019 -->
 
 L’étalement urbain est soutenu par l’évolution des demandes et besoins des ménages. La périurbanisation ne doit plus être lue uniquement comme un choix « par défaut » pour des ménages ne pouvant accéder à la centralité urbaine pour des raisons économiques. C’est aussi un choix positif, reposant sur la recherche d’un habitat individuel plus récent et d’un contact accru avec la nature. La réduction tendancielle du coût des navettes domicile-travail ou domicile-école contribue à l’accélération de l’étalement urbain. La diffusion de la voiture individuelle contribue également au desserrement des villes. Ce desserrement peut accélérer le mitage des territoires, qui résulte de la multiplication des projets de petite taille, notamment d’habitations construites diffusément par les particuliers.
 
 <!-- p. 33 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 31 JUILLET 2019 -->
 
 # DEUX DÉTERMINANTS À RÉGULER
 
@@ -489,12 +463,10 @@ La sous-exploitation des logements privés ou tertiaires contribue à la demande
 
 <!-- p. 34 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 32 JUILLET 2019 -->
 
 La vacance des locaux tertiaires est pour sa part liée à l’inadéquation entre l’offre et la demande. Elle s’explique également de manière structurelle, du fait de la rotation du parc immobilier et de l’influence du marché, notamment pour ce qui relève de la spéculation appliquée aux bureaux. Le prix de l’immobilier commercial connaît en effet une hausse constante en France, quel que soit le secteur concerné, depuis vingt ans.
 
 <!-- p. 35 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 33 JUILLET 2019 -->
 
 # LA RENATURATION, UN ÉLÉMENT
 
@@ -510,7 +482,6 @@ La renaturation peut être définie comme l’ensemble des processus permettant 
 
 <!-- p. 36 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 34 JUILLET 2019 -->
 
 Renaturer un sol artificialisé nécessite, chronologiquement : une déconstruction ; une dépollution ; une désimperméabilisation ; la construction de technosols indispensables à la végétalisation ; enfin, une reconnexion fonctionnelle aux écosystèmes naturels environnants. Une renaturation partielle des milieux urbains peut permettre de réduire certains impacts négatifs de l’artificialisation, comme les îlots de chaleur. Les coûts des différentes étapes sont difficiles à évaluer, notamment parce qu’ils dépendent de l’importance de la transformation initiale des sols. Très peu de projets de renaturation ont été identifiés à ce jour. La quantification des gisements de terres renaturables et des coûts des différents processus de renaturation sont de ce fait délicats.
 
@@ -524,12 +495,11 @@ Le recensement des terrains renaturables est également un enjeu important. Aujo
 
 <!-- p. 37 -->
 <!-- entete-page: Un net ralentissement de l’artificialisation -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 35 JUILLET 2019 -->
 
 est possible à brève échéance
 
 <!-- tableau id=p037-t131 pages=37 -->
-Tableau 1 – Éléments de chiffrage des coûts de renaturation
+- **Titre** : Tableau 1 – Éléments de chiffrage des coûts de renaturation
 
 | Étape du processus | Coût moyen |
 | --- | --- |
@@ -538,15 +508,12 @@ Tableau 1 – Éléments de chiffrage des coûts de renaturation
 | › Désimperméabilisation | 60 à 270 €/m2 |
 | › Construction de technosols | 33 à 55 €/m² ** |
 
-* Ministère de l’Économie, de l’Industrie et de l’Emploi (2010), Guide relatif à la prise en compte du coût global dans les marchés publics de maîtrise d’œuvre et de travaux, mai.
-
-** Il faut 3,34 à 3,42 tonnes d’anthroposol pour construire un mètre carré de sol. À partir des coûts pour une tonne d’anthroposol, nous estimons ensuite les coûts par unité de surface. Nous estimons un coût de 33 à 57 €/m² en fonction de la ville considérée et de l’hypothèse retenue.
+- **Note** : * Ministère de l’Économie, de l’Industrie et de l’Emploi (2010), Guide relatif à la prise en compte du coût global dans les marchés publics de maîtrise d’œuvre et de travaux, mai.
+- **Note** : ** Il faut 3,34 à 3,42 tonnes d’anthroposol pour construire un mètre carré de sol. À partir des coûts pour une tonne d’anthroposol, nous estimons ensuite les coûts par unité de surface. Nous estimons un coût de 33 à 57 €/m² en fonction de la ville considérée et de l’hypothèse retenue.
+- **Source** : France Stratégie
 <!-- /tableau -->
 
-Source : France Stratégie
-
 <!-- p. 39 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 37 JUILLET 2019 -->
 
 # UN NET RALENTISSEMENT
 
@@ -578,7 +545,6 @@ Tout d’abord, la surface construite commencée totale (SCtot)1 moyenne par com
 
 <!-- p. 40 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 38 JUILLET 2019 -->
 
 - l’appartenance à une zone de montagne,
 
@@ -618,7 +584,6 @@ Nous utilisons ensuite cette modélisation pour projeter la surface totale de pl
 
 <!-- p. 41 -->
 <!-- entete-page: Un net ralentissement de l’artificialisation -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 39 JUILLET 2019 -->
 
 tendance observée sur la période 2007-2016 est prolongée. Enfin, les variables DGF (dotation globale de fonctionnement) par habitant et prix des terres sont maintenues constantes aux valeurs observées en 2015. Cette évaluation conduit à estimer la surface commencée à 56,3 millions de mètres carrés en 2030 et 63,9 millions de mètres carrés en 2050.
 
@@ -634,10 +599,9 @@ Ces différents éléments de modélisation ne permettent pas d’évaluer l’a
 
 <!-- p. 42 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 40 JUILLET 2019 -->
 
 <!-- tableau id=p042-t126 pages=42 -->
-Tableau 2 – Synthèse des sorties de la modélisation
+- **Titre** : Tableau 2 – Synthèse des sorties de la modélisation
 
 | Scénarios | Cible de taux de renouvellement urbain en 2030 | Cible de densité de construction en 2030 | Taux de vacance des logements à l’échelle nationale | Multiplication du prix des terres libres par rapport à 2016 | Consommation ENAF 2025 (hors pertes liées aux infrastructures)* (en ha) | Consommation ENAF 2030 (hors pertes liées aux infrastructures)* (en ha) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -647,10 +611,9 @@ Tableau 2 – Synthèse des sorties de la modélisation
 | Densification forte / renchérissement des terres libres | 0,6 | 0,4 | 8 % | x3 | 7 400 | 4 700 |
 | Densification forte / renchérissement des terres libres / réduction de la vacance | 0,6 | 0,4 | 6 % | x5 | 6 200 | 3 700 |
 
-* Selon Teruti-Lucas, les infrastructures représentent 30 % des terres artificialisées (en stock).
+- **Note** : * Selon Teruti-Lucas, les infrastructures représentent 30 % des terres artificialisées (en stock).
+- **Source** : France Stratégie
 <!-- /tableau -->
-
-Source : France Stratégie
 
 Concrètement, augmenter la densité des constructions de 0,16 à 0,3 revient par exemple à rehausser d’un étage les nouvelles constructions de plain-pied afin de doubler la surface de plancher. L’effet d’une augmentation du taux de renouvellement urbain sur la densité de construction des zones déjà artificialisées est relativement faible. Ainsi, l’augmentation progressive de ce taux de 0,43 à 0,60 en 2030 n’aurait pas d’effet sur la densité moyenne de construction sur les zones déjà artificialisées par rapport au scénario tendanciel à horizon 2030. À horizon 2050, le maintien d’un taux de renouvellement urbain à 0,6 entraînerait une hausse de 0,1 point de la densité de construction sur les zones déjà artificialisées (à 0,18 contre 0,17 dans le scénario tendanciel).
 
@@ -662,7 +625,6 @@ Aujourd’hui, la densité de construction pour le bâti existant varie en moyen
 
 <!-- p. 43 -->
 <!-- entete-page: Un net ralentissement de l’artificialisation -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 41 JUILLET 2019 -->
 
 la-Bretèche (Yvelines) à 0,75 pour des ensembles d’habitats collectifs à La Courneuve (Seine-Saint-Denis) jusqu’à 4 pour des immeubles haussmaniens du cœur de Paris.
 
@@ -676,7 +638,6 @@ Des hypothèses complémentaires ont été testées dans cet exercice de modéli
 
 <!-- p. 44 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 42 JUILLET 2019 -->
 
 Figure 4 – Typologie des formes urbaines en fonction du taux de densité observé
 
@@ -685,7 +646,6 @@ Source : Institut d’aménagement et d’urbanisme de la région Île-de-France
 Cet exercice de modélisation constitue une première approche imparfaite, à approfondir. Il montre néanmoins qu’en jouant sur la densification de l’habitat, il semble possible de réduire la consommation d’ENAF jusqu’à atteindre un niveau minimal de surfaces artificialisées inférieur à 1 200 hectares par an en 2050. Ce niveau résiduel d’artificialisation pourrait être « compensé » par la renaturation de terres anthropisées, sous réserve du développement d’un modèle économique adapté. La mise en œuvre combinée d’autres leviers – renchérissement du foncier non bâti, limitation de la sous-occupation du parc immobilier actuel – permettrait en théorie d’atteindre cet objectif plus rapidement, c’est-à-dire de tendre vers le zéro artificialisation nette à partir de 2030. Pour respecter cette trajectoire, plusieurs recommandations devraient cependant être mises en œuvre.
 
 <!-- p. 45 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 43 JUILLET 2019 -->
 
 # PRINCIPALES CONCLUSIONS ET
 
@@ -699,7 +659,6 @@ Une comparaison avec les pays européens souligne la disparité des cadres de lu
 
 <!-- p. 46 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 44 JUILLET 2019 -->
 
 Lutte contre l’artificialisation : l’exemple suisse1
 
@@ -723,7 +682,6 @@ Les communes élaborent des plans d’affectation du sol, approuvés par les can
 
 <!-- p. 47 -->
 <!-- entete-page: Principales conclusions -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 45 JUILLET 2019 -->
 
 minimale ou refuser certaines constructions en zone agricole s’ils ne les considèrent pas nécessaires.
 
@@ -741,7 +699,6 @@ La mise en place d’un observatoire de l’artificialisation des sols en vue d�
 
 <!-- p. 48 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 46 JUILLET 2019 -->
 
 ##### CHEF DE FILE PRESSENTI Observatoire de l’artificialisation des sols
 
@@ -765,7 +722,6 @@ CALENDRIER PRÉVISIONNEL
 
 <!-- p. 49 -->
 <!-- entete-page: Principales conclusions -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 47 JUILLET 2019 -->
 
 ### 3. Pour favoriser la densification, la rénovation et le recyclage urbains, des outils réglementaires ou fiscaux sont possibles
 
@@ -795,7 +751,6 @@ La mise en cohérence des instruments de planification implique de disposer d’
 
 <!-- p. 50 -->
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 48 JUILLET 2019 -->
 
 - à l’échelle nationale, mise en place d’un conseil national de lutte contre l’artificialisation des terres, chargé du suivi transversal de l’ensemble des mesures mises en place, auquel serait rattaché l’observatoire de l’artificialisation des sols.
 
@@ -813,7 +768,6 @@ Afin d’atteindre le ZAN, il pourrait être pertinent de conditionner l’artif
 
 <!-- p. 51 -->
 <!-- entete-page: Principales conclusions -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 49 JUILLET 2019 -->
 
 dispositif présenterait l’avantage de décentraliser les connaissances des coûts de renaturation. Sa mise en place rencontre deux obstacles. En l’état, le coût de la renaturation est a priori trop élevé pour que l’offre puisse rencontrer la demande sur ce marché. Contrairement par exemple aux émissions de CO2, l’artificialisation n’est pas un processus binaire, et il ne serait pas forcément judicieux de mettre le même prix pour tout type d’artificialisation (parking ou parc), et pour n’importe quel territoire ;
 
@@ -830,7 +784,6 @@ CALENDRIER PRÉVISIONNEL
 - Inscription au projet de loi de finances en 2021 ou 2022
 
 <!-- p. 52 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 51 JUILLET 2019 -->
 
 Directeur de la publication Gilles de Margerie, commissaire général Directeur de la rédaction Cédric Audenis, commissaire général adjoint Secrétaires de rédaction Olivier de Broca, Valérie Senné Contact presse Matthias Le Fur 01 42 75 61 37, matthias.lefur@strategie.gouv.fr
 

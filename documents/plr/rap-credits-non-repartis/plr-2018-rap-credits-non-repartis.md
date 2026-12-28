@@ -130,10 +130,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p011-t255 pages=11 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- |
@@ -145,10 +143,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 | Total des AE consommées |  |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p011-t443 pages=11 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- |
@@ -165,10 +161,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p012-t255 pages=12 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Total y.c. FDC et ADP |
 | --- | --- | --- |
@@ -177,10 +171,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 | Total des AE consommées |  |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p012-t398 pages=12 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Total y.c. FDC et ADP |
 | --- | --- | --- |
@@ -192,10 +184,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 <!-- p. 13 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p013-t237 pages=13 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -214,10 +204,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p014-t224 pages=14 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -235,10 +223,8 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 
 La loi de finances pour 2018 ne comportait pas de crédits inscrits sur cette dotation. En effet, les crédits destinés à la rémunération des agents de l'État en 2018 ont été intégralement répartis entre les missions et programmes supportant des crédits de masse salariale.
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p014-t557 pages=14 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -280,10 +266,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- |
@@ -295,10 +279,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 | Total des AE consommées |  |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t443 pages=17 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- |
@@ -315,10 +297,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- |
@@ -327,10 +307,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 | Total des AE consommées |  |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t398 pages=18 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- |
@@ -342,10 +320,8 @@ Ce programme, créé en application de l'article 7 de la loi organique relative 
 <!-- p. 19 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -364,10 +340,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
-
 <!-- tableau id=p020-t274 pages=20 -->
-DÉCRETS POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
+- **Titre** : DÉCRETS POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -379,10 +353,8 @@ DÉCRETS POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 | Total |  |  |  |  |  | 113 348 380 |  | 113 348 380 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p020-t441 pages=20 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -394,10 +366,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p021-t224 pages=21 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -425,10 +395,8 @@ Par ailleurs, deux autres opérations de répartition de crédits ont été réa
 
 - le décret n° 2018-1241 du 26 décembre 2018 portant ouverture et annulation de crédits a ouvert 100 M€ en AE et CP sur le programme 336 « Dotation en capital du Mécanisme européen de stabilité », de la mission « Engagements financiers de l’État ». Ces crédits sont destinés à la rétrocession, par la France, des intérêts négatifs perçus en 2018 sur la fraction du capital du Mécanisme européen de stabilité (MES) placée à la Banque de France.
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p021-t662 pages=21 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |

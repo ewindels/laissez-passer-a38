@@ -996,7 +996,7 @@ Dans ce cadre, la mission de contre-ingérence de la DRSD repose sur deux activi
 #### 1.1 – Taux d'avis émis dans les délais prescrits
 
 <!-- tableau id=p033-t465 pages=33 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,7 +1035,7 @@ Afin de répondre à l’augmentation constante des demandes de contrôles (prim
 #### 1.2 – Taux d’inspection des sites dans les délais prescrits
 
 <!-- tableau id=p034-t230 pages=34 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1082,7 +1082,7 @@ Son choix correspond à l’articulation entre trois moyens d’action compléme
 #### 2.1 – Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p035-t191 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1117,7 +1117,7 @@ Le contrôle des transferts des biens et des technologies sensibles est un enjeu
 #### 3.1 – Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p036-t191 pages=36 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1145,7 +1145,7 @@ Les priorités de la LPM 2024-2030 et de son actualisation visent en particulier
 #### 4.1 – Taux de réalisation des études
 
 <!-- tableau id=p036-t678 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1176,7 +1176,7 @@ La prévision fixée pour 2027 (80 %) prend en compte le fait que les études am
 #### 4.2 – Taux de progression des études
 
 <!-- tableau id=p037-t387 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1211,7 +1211,7 @@ Le ministère des armées, en concertation et en coopération avec le CNES et le
 #### 5.1 – Taux de réalisation des programmes de recherche civile répondant à des besoins de la défense
 
 <!-- tableau id=p038-t348 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,10 +1241,8 @@ La cible de l’indicateur pour 2027 (85 %) traduit la démarche volontariste du
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p039-t267 pages=39 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1275,10 +1273,8 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- p. 40 -->
 <!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p040-t136 pages=40 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1309,10 +1305,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 41 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p041-t236 pages=41 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1337,10 +1331,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 <!-- p. 42 -->
 <!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p042-t152 pages=42 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1373,10 +1365,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p043-t254 pages=43 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1397,7 +1387,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 <!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t393 pages=44 -->
-Synthèse - répartition des crédits par OS et par titre (en M€)
+- **Titre** : Synthèse - répartition des crédits par OS et par titre (en M€)
 
 | Opérations stratégiques | Répartition des crédits par OS - AE 2027 › AE Titre 3 | Répartition des crédits par OS - AE 2027 › AE Titre 5 | Répartition des crédits par OS - AE 2027 › AE Titre 6 | Répartition des crédits par OS - AE 2027 › AE Titre 7 | Répartition des crédits par OS - AE 2027 › Total AE |
 | --- | --- | --- | --- | --- | --- |
@@ -1426,7 +1416,7 @@ Synthèse - répartition des crédits par OS et par titre (en M€)
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t154 pages=45 -->
-Échéancier des paiements associés aux engagements par opération stratégique (en M€)
+- **Titre** : Échéancier des paiements associés aux engagements par opération stratégique (en M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 |
 | --- | --- | --- | --- |
@@ -1488,7 +1478,7 @@ Tableau des autorisations d’engagement sur TF (en M€)
 <!-- /tableau -->
 
 <!-- tableau id=p046-t210 pages=46 -->
-Tableau des FdC-AdP
+- **Titre** : Tableau des FdC-AdP
 
 | OS |  | Prévisions crédits 2027 (AE=CP) |
 | --- | --- | --- |
@@ -1499,10 +1489,8 @@ Tableau des FdC-AdP
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p046-t435 pages=46 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1519,7 +1507,7 @@ TRANSFERTS EN CRÉDITS
 ##### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p047-t246 pages=47 -->
-Génération 2015-2020
+- **Titre** : Génération 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement réalisées en 2015-2020 | Crédits de paiement réalisés au 31/12/2026 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -1528,7 +1516,7 @@ Génération 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p047-t375 pages=47 -->
-Génération 2021-2027
+- **Titre** : Génération 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement engagées au 31/12/2026 | Crédits de paiement réalisés au 31/12/2026 | Autorisations d'engagement demandées pour 2027 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1544,20 +1532,16 @@ Génération 2021-2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p048-t198 pages=48 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 3 563 598 648 | 0 | 3 017 036 006 | 2 229 206 675 | 3 860 489 514 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p048-t314 pages=48 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -1580,10 +1564,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 #### ACTION (25,8 %)
 
-#### 03 – Recherche et exploitation du renseignement intéressant la sécurité de la France
-
 <!-- tableau id=p049-t213 pages=49 -->
-03 – Recherche et exploitation du renseignement intéressant la sécurité de la France
+- **Titre** : 03 – Recherche et exploitation du renseignement intéressant la sécurité de la France
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1626,7 +1608,7 @@ L’OS AOP englobe le périmètre des crédits de fonctionnement liés à l’al
 L’OS FAS supporte les dépenses de fonctionnement courant liées aux soutiens des personnels (frais de formation, d’habillement, de documentation, d’équipement informatique, etc.) et des structures (dépenses afférentes au fonctionnement des bâtiments tertiaires, dont une partie de l’électricité, et des installations techniques, frais d’entretien et de conservation du domaine, de télécommunications non opérationnelles, etc.). Par ailleurs, elle couvre certaines dépenses spécifiques au ministère comme les frais de changement de résidence.
 
 <!-- tableau id=p050-t465 pages=50 -->
-\2. Aspects financiers : 2.1 - Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : 2.1 - Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévision de crédits 2027 › AE | Prévision de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -1665,7 +1647,7 @@ Dans une logique de maîtrise des dépenses de fonctionnement, les crédits de l
 L’OS « Renseignement » reflète la programmation des investissements et des dépenses opérationnelles de la DGSE, et regroupe à ce titre l’ensemble des dépenses de « cœur de métier », ainsi que la part des dépenses d’électricité nécessaires au fonctionnement des centres de données du Service. Elle porte également les dépenses liées au nouveau siège.
 
 <!-- tableau id=p051-t387 pages=51 -->
-\2. Aspects financiers : 2.1 - Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : 2.1 - Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2027 › AE HTF | Prévision de crédits 2027 › AE affectées sur TF | Prévision de crédits 2027 › Total AE | Prévision de crédits 2027 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1692,7 +1674,7 @@ En CP, la ressource s’élève à 664,5 M€, soit une augmentation de 38 % (+1
 <!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t140 pages=52 -->
-Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Description | AEANE fin 2026 | AE affectés sur TF 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -1742,7 +1724,7 @@ Les dépenses de fonctionnement sont réparties entre deux opérations stratégi
 L’OS FAS supporte les dépenses de fonctionnement courant directement liées à l’activité spécifique de la DRSD. Elle rassemble les crédits de formation, les crédits de communication et les dépenses de fonctionnement du site de la direction centrale. 2. Aspects financiers :
 
 <!-- tableau id=p053-t372 pages=53 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits › AE | Prévisions de crédits › CP |
 | --- | --- | --- | --- |
@@ -1783,7 +1765,7 @@ La devise de la DRSD « renseigner pour protéger » traduit le caractère dual 
 ##### 2. Aspects financiers :
 
 <!-- tableau id=p054-t167 pages=54 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits › AE | Prévisions de crédits › CP |
 | --- | --- | --- | --- |
@@ -1812,7 +1794,7 @@ OB – Systèmes d’information et de communication En 2027, la DRSD continuera
 L’évolution des crédits dédiés à cette OB par rapport à la LFI 2026 (+1,9 M€ en AE soit +11 % et +3,1 M€ en CP soit +20 %) est liée au calendrier d’engagement et de paiement des acquisitions, des opérations de renouvellement et de MCO des projets de systèmes d’information concernés.
 
 <!-- tableau id=p054-t740 pages=54 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par activité est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par activité est la suivante :
 
 | Niveau | Description | Prévisions crédits 2027 (AE=CP) |
 | --- | --- | --- |
@@ -1825,10 +1807,8 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 
 ##### SYNTHÈSE ACTION 3 (M€)
 
-##### SYNTHÈSE PAR OS ET PAR TITRE (en M€)
-
 <!-- tableau id=p055-t149 pages=55 -->
-SYNTHÈSE PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHÈSE PAR OS ET PAR TITRE (en M€)
 
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1838,10 +1818,8 @@ SYNTHÈSE PAR OS ET PAR TITRE (en M€)
 | Total | 318,72 | 405,65 | 0,32 | - | 724,69 | 282,48 | 479,90 | 0,32 | - | 762,70 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p055-t285 pages=55 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1857,10 +1835,8 @@ SYNTHÈSE PAR OS ET PAR TITRE (en M€)
 | Total | 1 197,98 | 651,61 | 617,68 | 688,11 | 760,21 | 504,55 | 325,56 | 188,84 | 2 467,27 |
 <!-- /tableau -->
 
-##### TABLEAU DES FDC-ADP (€)
-
 <!-- tableau id=p055-t567 pages=55 -->
-TABLEAU DES FDC-ADP (€)
+- **Titre** : TABLEAU DES FDC-ADP (€)
 
 | Niveau | Description | AE | CP |
 | --- | --- | --- | --- |
@@ -1873,10 +1849,8 @@ TABLEAU DES FDC-ADP (€)
 
 #### ACTION (70,8 %)
 
-#### 07 – Prospective de défense
-
 <!-- tableau id=p056-t172 pages=56 -->
-07 – Prospective de défense
+- **Titre** : 07 – Prospective de défense
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1929,7 +1903,7 @@ Dans le cadre du soutien apporté par le ministère des armées et des anciens c
 ##### 2. Aspects financiers :
 
 <!-- tableau id=p057-t542 pages=57 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -1991,7 +1965,7 @@ Pour 2027, les études porteront prioritairement sur le domaine de l’alerte av
 \1. Description : La part de la sous-action n° 0144-07-02 retracée dans l’opération stratégique « Dissuasion » concerne les EOTO liées aux capacités de mise en œuvre de la dissuasion nucléaire.
 
 <!-- tableau id=p059-t491 pages=59 -->
-\2. Aspects financiers : 2.1 – Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : 2.1 – Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -2006,7 +1980,7 @@ Pour 2027, les études porteront prioritairement sur le domaine de l’alerte av
 La part de la sous-action n° 0144-07-02 supportée par l’opération stratégique « Prospective et préparation de l’avenir » concerne les EOTO hors dissuasion.
 
 <!-- tableau id=p059-t707 pages=59 -->
-\2. Aspects financiers : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -2111,7 +2085,7 @@ Ce domaine regroupe l’ensemble des actions relatives, d’une part à la matur
 - développer et consolider les PME jugées stratégiques pour la défense (DEFINVEST). 2. Aspects financiers :
 
 <!-- tableau id=p062-t730 pages=62-63 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -2197,7 +2171,7 @@ Les crédits de l’opération stratégique « Dissuasion » couvrent les étude
 ##### 2. Aspects financiers :
 
 <!-- tableau id=p065-t154 pages=65 -->
-2.1 – Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -2230,7 +2204,7 @@ Cette sous-action concerne les subventions versées aux opérateurs de l’État
 \1. Description : L’opération stratégique « Fonctionnement et activités spécifiques » comprend les subventions pour l’ONERA, les écoles sous tutelles de la DGA, l’Institut polytechnique de Paris et l’Institut franco-allemand de recherches de Saint-Louis (ISL).
 
 <!-- tableau id=p065-t618 pages=65 -->
-\2. Aspects financiers : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -2307,7 +2281,7 @@ La sous-action est nouvelle et reprend une partie du périmètre du programme 19
 L’opération stratégique « Recherche duale » comprend des subventions pour le CNES et le CEA.
 
 <!-- tableau id=p067-t670 pages=67 -->
-\2. Aspects financiers : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2026 › AE | Prévisions de crédits 2026 › CP |
 | --- | --- | --- | --- |
@@ -2367,10 +2341,8 @@ Les subventions versées au CEA au titre de ces projets s’élèvent à 10,3 M�
 
 ##### SYNTHÈSE ACTION 7
 
-##### SYNTHÈSE PAR OS ET PAR TITRE
-
 <!-- tableau id=p069-t259 pages=69 -->
-SYNTHÈSE PAR OS ET PAR TITRE
+- **Titre** : SYNTHÈSE PAR OS ET PAR TITRE
 
 | Opérations | AE (M€) › AE Titre 3 | AE (M€) › AE Titre 5 | AE (M€) › AE | AE (M€) › AE Titre | AE (M€) › Total AE | CP (M€) › CP | CP (M€) › CP Titre | CP (M€) › CP | CP (M€) › CP Titre | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2382,10 +2354,8 @@ SYNTHÈSE PAR OS ET PAR TITRE
 | Total | 1 759,65 | 89,08 | 141,83 | - | 1 990,57 | 1 550,06 | 89,08 | 133,91 | - | 1 773,05 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
-
 <!-- tableau id=p069-t410 pages=69 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2409,10 +2379,8 @@ SYNTHÈSE PAR OS ET PAR TITRE
 
 #### ACTION (3,5 %)
 
-#### 08 – Relations internationales et diplomatie de défense
-
 <!-- tableau id=p070-t172 pages=70 -->
-08 – Relations internationales et diplomatie de défense
+- **Titre** : 08 – Relations internationales et diplomatie de défense
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2450,7 +2418,7 @@ L’OS couvre également les dépenses du réseau diplomatique exécutées en ad
 ##### 2. Aspects financiers :
 
 <!-- tableau id=p071-t167 pages=71 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -2499,10 +2467,8 @@ S’agissant de l’Agence européenne de défense, après une année 2026 qui p
 | Total | 4,50 | - | 92,97 | - | 97,46 | 4,59 | - | 92,87 | - | 97,46 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
-
 <!-- tableau id=p072-t245 pages=72 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2521,10 +2487,8 @@ S’agissant de l’Agence européenne de défense, après une année 2026 qui p
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p073-t199 pages=73 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2554,10 +2518,8 @@ Les subventions pour charges de service public (SCSP) de l’ONERA et de l’IPP
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p074-t180 pages=74 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2571,10 +2533,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p074-t434 pages=74 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2641,10 +2601,9 @@ Dans la continuité de la fusion, l’ENSTA poursuivra en 2027 les travaux relat
 <!-- p. 77 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p077-t151 pages=77 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p077-t151 pages=77 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2664,7 +2623,9 @@ La subvention pour charges de service public (SCSP) de l’ENSTA est en baisse p
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p077-t485 pages=77 unite="(en ETPT)" -->
+<!-- tableau id=p077-t485 pages=77 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 538 | 540 |
@@ -2717,10 +2678,9 @@ En 2026, l’IP Paris a travaillé en lien avec ses deux ministères de tutelle 
 
 L’année 2027 sera marquée par la réalisation des projets lauréats dans le cadre de France 2030. Parallèlement, l’IP Paris prévoit de passer du statut d’établissement public expérimental à celui de grand établissement, actant ainsi l’entrée dans une nouvelle phase de développement qui sera marquée par la mise en œuvre du COP 2027-2031.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p079-t347 pages=79 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p079-t347 pages=79 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2755,7 +2715,9 @@ La SCSP versée par le ministère des armées et des anciens combattants est sta
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p080-t172 pages=80 unite="(en ETPT)" -->
+<!-- tableau id=p080-t172 pages=80 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 105 | 97 |
@@ -2802,10 +2764,9 @@ L’année 2027 est une période charnière assurant la transition entre la conc
 <!-- p. 82 -->
 <!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p082-t151 pages=82 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p082-t151 pages=82 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2830,7 +2791,9 @@ La subvention pour charges de service public (SCSP) de l’ISAE est en baisse pa
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p082-t555 pages=82 unite="(en ETPT)" -->
+<!-- tableau id=p082-t555 pages=82 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 637 | 670 |
@@ -2868,10 +2831,9 @@ L’année 2027 sera marquée par la construction de deux bâtiments techniques 
 
 L’ONERA participe pleinement au plan de relance de l’aéronautique civile qui alloue d’importants moyens financiers à la R&D pour préparer la prochaine rupture technologique. Ainsi l’ONERA poursuit ses recherches sur la réduction de la consommation en carburant, l’électrification des appareils et la transition vers la « décarbonation » de l’industrie aéronautique. L’ONERA continue d’investir dans la mise à niveau de ses plateformes d’essais dans le domaine de l’aérodynamique et de la propulsion.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p083-t664 pages=83-84 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p083-t664 pages=83-84 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2896,7 +2858,9 @@ La subvention pour charges d’investissement (SCI) financera majoritairement le
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p084-t366 pages=84 unite="(en ETPT)" -->
+<!-- tableau id=p084-t366 pages=84 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 110 | 2 158 |
@@ -2945,10 +2909,9 @@ Concernant le programme pluriannuel d’investissement immobilier, la restructur
 
 Enfin, plusieurs projets sont lancés dans le cadre de la modernisation des systèmes d’information (SI) : le changement de SI de scolarité et le développement d’un SI de gestion des contrats.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p086-t358 pages=86 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p086-t358 pages=86 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2976,7 +2939,9 @@ La subvention pour charges de service public (SCSP) de l’École polytechnique 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p087-t172 pages=87 unite="(en ETPT)" -->
+<!-- tableau id=p087-t172 pages=87 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 3 308 | 3 311 |
@@ -3107,7 +3072,7 @@ Face à des compétiteurs de plus en plus décomplexés, voire agressifs, la mul
 #### 1.1 – États-majors tactiques
 
 <!-- tableau id=p093-t647 pages=93 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3169,7 +3134,7 @@ Composante aérienne (4 EM) Par EM tactique apte, l’Armée de l’air et de l�
 #### 1.2 – Exercices impliquant les états-majors
 
 <!-- tableau id=p095-t241 pages=95 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3209,7 +3174,7 @@ Les cibles retenues tiennent compte des aléas de planification afin de garantir
 #### 1.3 – Volume de personnel militaire déployé
 
 <!-- tableau id=p096-t332 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3242,7 +3207,7 @@ La définition d’un objectif de personnel militaire déployé est par essence 
 #### 1.4 – Efficacité du prépositionnement des forces
 
 <!-- tableau id=p097-t178 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3285,7 +3250,7 @@ Enfin, la recherche d’une meilleure communication sur les activités de format
 #### 1.5 – Signalements stratégiques
 
 <!-- tableau id=p098-t268 pages=98 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3349,7 +3314,7 @@ Menée avec nos partenaires, la préparation opérationnelle des forces conditio
 #### 2.1 – Entrainements du domaine spatial
 
 <!-- tableau id=p099-t646 pages=99 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3380,7 +3345,7 @@ La cible de cet indicateur est fixée à 95 %, ce qui permet d’atteindre le ni
 #### 2.2 – Entrainement du domaine Cyber
 
 <!-- tableau id=p100-t401 pages=100 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3421,7 +3386,7 @@ Il est nécessaire de prendre en compte trois impératifs : l’excellence opér
 #### 3.1 – Coût de la fonction maintien en condition opérationnelle par milieu
 
 <!-- tableau id=p101-t449 pages=101 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3482,7 +3447,7 @@ La maîtrise du coût à l’heure de vol dans la durée est assurée par la pol
 #### 3.2 – Coût de la fonction « restauration-hébergement »
 
 <!-- tableau id=p102-t676 pages=102 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3515,7 +3480,7 @@ Voulue par le législateur à travers la loi ÉGALIM de 2018, l’amélioration 
 #### 3.3 – Soutien du SSA aux opérations
 
 <!-- tableau id=p103-t429 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3548,7 +3513,7 @@ Bien que le soutien des activités à risque reste une priorité des établissem
 #### 3.4 – Améliorer le soutien du combattant
 
 <!-- tableau id=p104-t178 pages=104 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3576,7 +3541,7 @@ La trajectoire présentée lors des exercices précédents se maintient avec un 
 #### 3.5 – Soutien des opérations par le commissariat au numérique de défense
 
 <!-- tableau id=p104-t549 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3627,7 +3592,7 @@ La constitution de ce socle comporte plusieurs défis majeurs. Le premier est li
 #### 4.1 – Réserve opérationnelle
 
 <!-- tableau id=p106-t191 pages=106 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3660,7 +3625,7 @@ Cela se traduit sur la période 27-29 par l’augmentation du taux d’activité
 #### 4.2 – Verdissement du parc des véhicules du ministère
 
 <!-- tableau id=p107-t178 pages=107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3692,10 +3657,8 @@ La politique du ministère des armées est de répondre à la circulaire du 9 ju
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p108-t267 pages=108-109 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3805,10 +3768,8 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- p. 110 -->
 <!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p110-t136 pages=110-111 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3918,10 +3879,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 112 -->
 <!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p112-t236 pages=112 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3946,10 +3905,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 <!-- p. 113 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p113-t152 pages=113 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3996,10 +3953,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2027, le montant pris en compte dans le total 2027 correspond au dernier chiffrage connu (montant 2026 ou 2025) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p114-t427 pages=114 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p114-t427 pages=114 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -4015,10 +3971,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p115-t254 pages=115-116 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4100,7 +4054,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 <!-- tableau id=p119-t113 pages=119 -->
-Répartition des crédits par OS - CP 2027
+- **Titre** : Répartition des crédits par OS - CP 2027
 
 | Opérations stratégiques | CP Titre 3 | CP Titre 5 | CP Titre 6 | CP Titre 7 | Total6 |
 | --- | --- | --- | --- | --- | --- |
@@ -4119,7 +4073,7 @@ Répartition des crédits par OS - CP 2027
 <!-- /tableau -->
 
 <!-- tableau id=p119-t461 pages=119-120 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 |
 | --- | --- | --- | --- |
@@ -4204,7 +4158,7 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 <!-- tableau id=p121-t154 pages=121 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
 
 | Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Total AE affectées sur TF | Engagements 2027 sur TF |
 | --- | --- | --- | --- | --- |
@@ -4216,7 +4170,7 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
 <!-- /tableau -->
 
 <!-- tableau id=p121-t287 pages=121 -->
-TABLEAU DES FdC-AdP (EN €)
+- **Titre** : TABLEAU DES FdC-AdP (EN €)
 
 | OS | Prévisions crédits 2027 (AE=CP) |
 | --- | --- |
@@ -4234,10 +4188,8 @@ TABLEAU DES FdC-AdP (EN €)
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p121-t558 pages=121 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4251,10 +4203,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 122 -->
 <!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p122-t136 pages=122 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -4271,7 +4221,7 @@ TRANSFERTS EN ETPT
 ##### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p123-t249 pages=123 -->
-Génération 2015-2020
+- **Titre** : Génération 2015-2020
 
 | Action / Opérateur | Rappel | Autorisations | Crédits | Crédits | CP sur |
 | --- | --- | --- | --- | --- | --- |
@@ -4281,7 +4231,7 @@ Génération 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p123-t337 pages=123 -->
-Génération 2021-2027
+- **Titre** : Génération 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement engagées au 31/12/2026 | Crédits de paiement réalisés au 31/12/2026 | Autorisations d'engagement demandées pour 2027 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4294,20 +4244,16 @@ Génération 2021-2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p124-t198 pages=124 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 33 592 577 987 | 0 | 18 783 222 263 | 16 254 389 398 | 33 787 757 213 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p124-t314 pages=124 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -4330,10 +4276,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 #### ACTION (5,0 %)
 
-#### 01 – Planification des moyens et conduite des opérations
-
 <!-- tableau id=p125-t213 pages=125 -->
-01 – Planification des moyens et conduite des opérations
+- **Titre** : 01 – Planification des moyens et conduite des opérations
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4466,10 +4410,8 @@ Les crédits de l’OS AOP financent principalement les dépenses de préparatio
 
 Les crédits de l’OS FAS financent les contributions de la France à l’OTAN (structures de commandement intégré, agences, programme d’investissement) hors opérations extérieures, certaines subventions versées à l’UE, la communication et les relations publiques des organismes interarmées et des postes permanents à l’étranger opérationnels et les formations réalisées par la Direction de l’enseignement militaire supérieur (DEMS) ou effectuées au profit des personnels de l’EMA et des organismes interarmées.
 
-##### 2. Aspects financiers
-
 <!-- tableau id=p127-t498 pages=127 -->
-\2. Aspects financiers
+- **Titre** : 2. Aspects financiers
 
 | OB OS | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- |
@@ -4652,10 +4594,8 @@ L’OB « soutien des ressources humaines » regroupe les dépenses liées aux f
 
 Les crédits de l’opération stratégique « Renseignement d’intérêt militaire » sont destinés à financer l’acquisition et l’entretien des matériels spécifiques pour le renseignement d’intérêt militaire.
 
-##### 2. Aspects financiers
-
 <!-- tableau id=p131-t634 pages=131 -->
-\2. Aspects financiers
+- **Titre** : 2. Aspects financiers
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -4774,10 +4714,8 @@ L’augmentation est principalement due au transfert depuis la sous-action 01-10
 
 Les crédits de l’opération stratégique « Renseignement » (OS RENS) sont destinés à financer l’acquisition et l’entretien des systèmes spécifiques dédiés au numérique pour le renseignement d’intérêt militaire.
 
-##### 2. Aspects financiers
-
 <!-- tableau id=p134-t505 pages=134 -->
-\2. Aspects financiers
+- **Titre** : 2. Aspects financiers
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -4794,10 +4732,8 @@ La ressource dédiée à l’OS RENS pour la partie numérique de défense est d
 
 ##### SYNTHESE ACTION 01
 
-##### SYNTHESE PAR OS ET PAR TITRE
-
 <!-- tableau id=p135-t164 pages=135 -->
-SYNTHESE PAR OS ET PAR TITRE
+- **Titre** : SYNTHESE PAR OS ET PAR TITRE
 
 | TBF1t Opérations stratégiques | AE (M€) › AE Titre 3 | AE (M€) › AE Titre 5 | AE (M€) › AE Titre 6 | AE (M€) › AE Titre 7 | AE (M€) › Total AE | CP (M€) › CP Titre 3 | CP (M€) › CP Titre 5 | CP (M€) › CP Titre 6 | CP (M€) › CP Titre 7 | CP (M€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4810,10 +4746,8 @@ SYNTHESE PAR OS ET PAR TITRE
 | Total | 317,19 | 116,67 | 514,32 | - | 948,18 | 308,05 | 97,53 | 514,21 | - | 919,80 |
 <!-- /tableau -->
 
-##### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
-
 <!-- tableau id=p135-t369 pages=135 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4843,10 +4777,8 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN
 
 #### ACTION (20,2 %)
 
-#### 02 – Préparation des forces terrestres
-
 <!-- tableau id=p136-t172 pages=136 -->
-02 – Préparation des forces terrestres
+- **Titre** : 02 – Préparation des forces terrestres
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4898,7 +4830,7 @@ Les dépenses de fonctionnement du programme sont réparties entre deux opérati
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t181 pages=137 -->
-\2. Aspects financiers : Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -4935,10 +4867,8 @@ L’OS AOP se décline en deux sous-ensembles :
 <!-- p. 138 -->
 <!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
-###### Carburants opérationnels :
-
 <!-- tableau id=p138-t140 pages=138 -->
-Carburants opérationnels :
+- **Titre** : Carburants opérationnels :
 
 | Carburants opérationnels | Volume (m³) | Hypothèse de tarif de cession retenue (€/m³) | Dotation (€) |
 | --- | --- | --- | --- |
@@ -4961,7 +4891,7 @@ L’OS FAS connaît une tendance légèrement haussière en 2026 (6 %) sous l’
 Il est néanmoins à noter que les efforts initiés dès 2026 en matière de maîtrise des dépenses de fonctionnement (qui ont ciblé pour l’essentiel les domaines de la formation, la communication, la représentation et les subventions internationales) ont permis d’absorber une part substantielle des variations décrites ci-dessus.
 
 <!-- tableau id=p138-t494 pages=138 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OS | OB | Prévisions crédits 2027 (AE=CP) |
 | --- | --- | --- |
@@ -4986,7 +4916,7 @@ Les dépenses d’EPM sont différenciées en fonction des milieux d’emploi de
 ##### 2- Aspects financiers
 
 <!-- tableau id=p139-t167 pages=139 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2027 › AE HTF | Prévision de crédits 2027 › AE affectées sur TF | Prévision de crédits 2027 › Total AE | Prévision de crédits 2027 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -5045,7 +4975,7 @@ La ressource en CP est stable comparativement à la LFI 2026. Celle-ci permet de
 Le niveau d’AE diminue significativement (-70,3 %) suite à la notification en 2026 de marchés pluriannuels de soutien des tracteurs sous-marin et des propulseurs sous-marin de 3e génération équipant les plongeurs de l’armée de Terre.
 
 <!-- tableau id=p140-t299 pages=140 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OB | Prévisions crédits 2027 (AE=CP) |
 | --- | --- |
@@ -5078,7 +5008,7 @@ Les équipements d’accompagnement et de cohérence regroupent :
 ##### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p141-t167 pages=141 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Nivea u | Description | Prévision de crédits 2027 › AE HTF | Prévision de crédits 2027 › AE affectées sur TF | Prévision de crédits 2027 › Total AE | Prévision de crédits 2027 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -5096,7 +5026,7 @@ Au titre de la subsidiarité, 19,4 M€ en AE et en CP sont alloués à l’acqu
 L’effort sur les munitions nécessaires à l’entraînement se maintient en 2027.
 
 <!-- tableau id=p141-t484 pages=141 -->
-À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OP | Prévisions crédits 2027 (AE=CP) |
 | --- | --- |
@@ -5116,7 +5046,7 @@ Cette opération stratégique a vocation à réaliser les infrastructures spéci
 ##### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p142-t167 pages=142 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5130,7 +5060,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- tableau id=p142-t373 pages=142 -->
-Autorisations d’engagement affectées sur tranches fonctionnelles
+- **Titre** : Autorisations d’engagement affectées sur tranches fonctionnelles
 
 | Nivea u › OB | Description › Préparation opérationnelle des fonctions de cdt et rens › Préparation opérationnelle du milieu aéro | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagement s 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -5164,10 +5094,8 @@ Les AE augmentent de +64,5 % afin :
 
 ##### SYNTHESE ACTION 2
 
-##### AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT PAR OPERATION STRATEGIQUE (EN M€)
-
 <!-- tableau id=p143-t240 pages=143 -->
-AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT PAR OPERATION STRATEGIQUE (EN M€)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT PAR OPERATION STRATEGIQUE (EN M€)
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5179,10 +5107,8 @@ AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT PAR OPERATION STRATEGIQUE (E
 | Total | 3 266,63 | 522,45 | 6,12 | - | 3 795,20 | 2 471,09 | 368,22 | 6,00 | - | 2 845,31 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p143-t438 pages=143 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégique s | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5207,10 +5133,8 @@ AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT PAR OPERATION STRATEGIQUE (E
 <!-- p. 144 -->
 <!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
-##### AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p144-t149 pages=144 -->
-AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- |
@@ -5220,10 +5144,8 @@ AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
 | Total | 56,15 | - | 56,15 | 5,92 |
 <!-- /tableau -->
 
-##### TABLEAU DES FDC ET DES ADP (EN €)
-
 <!-- tableau id=p144-t292 pages=144 -->
-TABLEAU DES FDC ET DES ADP (EN €)
+- **Titre** : TABLEAU DES FDC ET DES ADP (EN €)
 
 | OS | Prévisions crédits 2027 (AE=CP) |
 | --- | --- |
@@ -5237,10 +5159,8 @@ TABLEAU DES FDC ET DES ADP (EN €)
 
 #### ACTION (22,9 %)
 
-#### 03 – Préparation des forces navales
-
 <!-- tableau id=p144-t609 pages=144 -->
-03 – Préparation des forces navales
+- **Titre** : 03 – Préparation des forces navales
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5326,7 +5246,7 @@ L’OS FAS regroupe les ressources nécessaires à la gestion et à la formation
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 <!-- tableau id=p147-t140 pages=147 -->
-Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5384,7 +5304,7 @@ OS FAS
 La ressource progresse sensiblement, à hauteur de 13 % en AE et de 7 % en CP. Outre la couverture de l’inflation, cette hausse permet de financer les besoins liés au Service national volontaire ainsi que l’augmentation des coûts de formation des pilotes aux États-Unis. Cette hausse est limitée par un effort significatif de réduction de 30 % environ des dépenses de communications et relations publiques.
 
 <!-- tableau id=p148-t351 pages=148 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OS | OB | Prévisions crédits 2027 (AE=CP) |
 | --- | --- | --- |
@@ -5417,7 +5337,7 @@ Les opérations d’entretien des infrastructures concourant à la dissuasion so
 2- Aspects financiers
 
 <!-- tableau id=p149-t167 pages=149 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5427,7 +5347,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- tableau id=p149-t288 pages=149 -->
-Autorisations d’engagement affectées sur tranches fonctionnelles (en €)
+- **Titre** : Autorisations d’engagement affectées sur tranches fonctionnelles (en €)
 
 | Niveau | Description | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -5447,7 +5367,7 @@ L’opération stratégique « EPM » regroupe les ressources destinées aux op�
 ###### 2- Aspects financiers
 
 <!-- tableau id=p149-t609 pages=149 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2027 › AE | Prévision de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5472,7 +5392,7 @@ Pour l’OB « EPM flotte navale », les ressources diminuent de 44 % en AE et d
 À l’inverse, les ressources de l’OB « EPM des flottes de l’aéronautique navale » progressent de 124 % en AE et 19 % en CP. Les AE permettront d’engager un important contrat pluriannuel de 10 ans relatif au MCO de la flotte AVSIMAR et de renouveler le contrat d’entretien des cellules de NH 90. En CP, l’augmentation des ressources permettra d’accroître l’activité aéronautique et de renforcer les objectifs d’entraînement, conformément aux orientations de l’actualisation de la LPM. Elle contribuera également à absorber l’augmentation des coûts de soutien des flottes vieillissantes, en particulier celle des ATL2.
 
 <!-- tableau id=p150-t449 pages=150 -->
-À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante (en €) :
+- **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante (en €) :
 
 | OB | Prévisions crédits 2027 (AE=CP) |
 | --- | --- |
@@ -5488,7 +5408,7 @@ OPÉRATION STRATÉGIQUE : EAC (ÉQUIPEMENTS D’ACCOMPAGNEMENT)
 L’opération stratégique « EAC » regroupe l’ensemble des ressources destinées à l’acquisition et au suivi des petits équipements ou véhicules spécialisés des forces, et au recomplètement des stocks de munitions consommés. 2- Aspects financiers
 
 <!-- tableau id=p150-t654 pages=150 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5507,7 +5427,7 @@ La Marine poursuit le renouvellement des équipements des commandos marine ainsi
 En 2027, les ressources diminuent sensiblement en AE (-5 %), mais progressent nettement en CP (+27 %). En AE, l’année 2026 a été marquée par un pic principalement lié à l’effort de recomplètement des stocks de munitions (obus, bombes et munitions de petits calibres). Cet effort en AE n’est plus nécessaire en 2027. A contrario, les crédits de paiement augmentent en 2027 pour couvrir les factures liées aux livraisons de ces matériels. À cette dynamique s’ajoute la programmation de crédits consacrés à la subsidiarité capacitaire, introduite par l’actualisation de la LPM et principalement portée par cette OS.
 
 <!-- tableau id=p151-t322 pages=151 -->
-À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opérations budgétaires est la suivante (en €) :
+- **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opérations budgétaires est la suivante (en €) :
 
 | OB | Prévisions crédits 2027- (AE=CP) |
 | --- | --- |
@@ -5522,7 +5442,7 @@ OPÉRATION STRATÉGIQUE : INFRA (INFRASTRUCTURES)
 Les crédits de l’OS INFRA financent la construction, l’adaptation et la maintenance lourde des infrastructures dites « technico-opérationnelles » de la Marine nationale en métropole, hors dissuasion nucléaire (les infrastructures de dissuasion étant intégrées dans l’OS DIS). 2- Aspects financiers
 
 <!-- tableau id=p151-t539 pages=151 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5535,7 +5455,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- tableau id=p151-t701 pages=151 -->
-Autorisations d’engagement affectées sur tranches fonctionnelles
+- **Titre** : Autorisations d’engagement affectées sur tranches fonctionnelles
 
 | Niveau | Description | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -5560,7 +5480,7 @@ COÛTS SYNTHÉTIQUES
 SYNTHÈSE ACTION 3
 
 <!-- tableau id=p152-t391 pages=152 -->
-AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total AE | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5574,7 +5494,7 @@ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT PAR OPÉRATION STRATÉGIQUE
 <!-- /tableau -->
 
 <!-- tableau id=p152-t588 pages=152-153 -->
-ÉCHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégiques | AE (en euros) › RàP à fin 2025 | AE (en euros) › Eng 2026 | AE (en euros) › Eng 2027 | CP (en euros) › 2026 | CP (en euros) › 2027 | CP (en euros) › 2028 | CP (en euros) › 2029 | CP (en euros) › >2029 | CP (en euros) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5603,7 +5523,7 @@ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT PAR OPÉRATION STRATÉGIQUE
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t251 pages=153 -->
-AUTORISATIONS D’ENGAGEMENT AFFECTÉES SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTÉES SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | TBF2 Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- |
@@ -5614,10 +5534,8 @@ AUTORISATIONS D’ENGAGEMENT AFFECTÉES SUR TRANCHES FONCTIONNELLES (EN M€)
 
 #### ACTION (22,5 %)
 
-#### 04 – Préparation des forces aériennes
-
 <!-- tableau id=p153-t513 pages=153 -->
-04 – Préparation des forces aériennes
+- **Titre** : 04 – Préparation des forces aériennes
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5684,7 +5602,7 @@ Les dépenses de fonctionnement du programme sont réparties entre deux opérati
 ##### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p155-t194 pages=155 -->
-Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5765,7 +5683,7 @@ Cette OS est stable par rapport aux niveaux des crédits de 2026. À titre indic
 Le périmètre de l’opération stratégique « Dissuasion » regroupe les ressources destinées au maintien en condition opérationnelle (MCO) des équipements des forces aériennes stratégiques. 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p156-t606 pages=156 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5796,7 +5714,7 @@ L’opération stratégique « EPM » regroupe les ressources destinées aux op�
 ##### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p157-t297 pages=157 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5825,7 +5743,7 @@ L’augmentation des crédits de paiement (+20 %) par rapport à 2026 est caract
 L’OB « EPM Munitions aériennes » est consacrée à l’entretien des emports, des munitions aériennes, des missiles air/air et sol/air ainsi que des systèmes sol-air. L’augmentation significative des engagements de cette OB est liée au marché de soutien des systèmes de défense sol-air de moyenne portée terrestre (SAMPT).
 
 <!-- tableau id=p157-t701 pages=157 -->
-À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante (en €) :
+- **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante (en €) :
 
 | OB | Prévisions crédits 2027 (AE=CP) |
 | --- | --- |
@@ -5843,7 +5761,7 @@ L’OB « EPM Munitions aériennes » est consacrée à l’entretien des emport
 L’opération stratégique « EAC » regroupe l’ensemble des ressources destinées à l’acquisition et au suivi des petits équipements ou véhicules spécialisés des forces, ainsi qu’au complétement des stocks de munitions consommés. 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p158-t270 pages=158 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5880,7 +5798,7 @@ L’opération stratégique « INFRA » regroupe les ressources destinées à la
 ##### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p159-t154 pages=159 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -5892,7 +5810,7 @@ Autorisations d’engagement et crédits de paiement (en €) :
 <!-- /tableau -->
 
 <!-- tableau id=p159-t308 pages=159 -->
-Autorisations d’engagement affectées sur tranches fonctionnelles (en €)
+- **Titre** : Autorisations d’engagement affectées sur tranches fonctionnelles (en €)
 
 | Niveau | Description | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -5912,10 +5830,8 @@ Par ailleurs, des transferts de crédits sont opérés depuis les OB « Prépara
 
 ##### SYNTHÈSE ACTION 4
 
-##### AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p159-t683 pages=159-160 -->
-AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | TBF1t Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total AE | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5931,10 +5847,8 @@ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT PAR OPÉRATION STRATÉGIQUE
 <!-- p. 160 -->
 <!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p160-t219 pages=160 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | TBF3 | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Engagements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5960,10 +5874,8 @@ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT PAR OPÉRATION STRATÉGIQUE
 | Total | 13 326,33 | 4 684,99 | 4 350,98 | 4 705,55 | 4 369,94 | 2 754,74 | 2 108,19 | 8 423,89 | 22 362,30 |
 <!-- /tableau -->
 
-##### AUTORISATIONS D’ENGAGEMENT AFFECTÉES SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p160-t622 pages=160 -->
-AUTORISATIONS D’ENGAGEMENT AFFECTÉES SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTÉES SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | TBF2 Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- |
@@ -5975,10 +5887,8 @@ AUTORISATIONS D’ENGAGEMENT AFFECTÉES SUR TRANCHES FONCTIONNELLES (EN M€)
 <!-- p. 161 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
-##### TABLEAU DES FDC-ADP (EN €)
-
 <!-- tableau id=p161-t149 pages=161 -->
-TABLEAU DES FDC-ADP (EN €)
+- **Titre** : TABLEAU DES FDC-ADP (EN €)
 
 | TBF1n OS | Prévisions crédits 2027 (AE=CP) |
 | --- | --- |
@@ -5992,10 +5902,8 @@ TABLEAU DES FDC-ADP (EN €)
 
 #### ACTION (19,5 %)
 
-#### 05 – Logistique et soutien interarmées
-
 <!-- tableau id=p161-t527 pages=161 -->
-05 – Logistique et soutien interarmées
+- **Titre** : 05 – Logistique et soutien interarmées
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -6064,7 +5972,7 @@ L’opération stratégique « Infrastructures de défense » comprend les créd
 ##### 2. Aspects financiers :
 
 <!-- tableau id=p163-t192 pages=163 -->
-Tableau des autorisations d’engagement et des crédits de paiement (en €) :
+- **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €) :
 
 | OS | OB | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6074,10 +5982,8 @@ Tableau des autorisations d’engagement et des crédits de paiement (en €) :
 | Total |  | 51 571 783 | 89 589 330 |
 <!-- /tableau -->
 
-##### AE affectées sur tranches fonctionnelles (TF) en € :
-
 <!-- tableau id=p163-t305 pages=163 -->
-AE affectées sur tranches fonctionnelles (TF) en € :
+- **Titre** : AE affectées sur tranches fonctionnelles (TF) en € :
 
 | Nivea u | Description › Préparation | AEANE fin 2026 | AE affectées sur TF 2027 | Total AE | Engagement s 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -6134,7 +6040,7 @@ Les crédits de cette opération stratégique permettent de financer :
 ##### 2. Aspects financiers :
 
 <!-- tableau id=p164-t526 pages=164 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6187,7 +6093,7 @@ La fonction « numérique de santé » assurera la conception ou le déploiement
 <!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t167 pages=166 -->
-\2. Aspects financiers : Tableau des autorisations d’engagement et des crédits de paiement (en €) :
+- **Titre** : 2. Aspects financiers : Tableau des autorisations d’engagement et des crédits de paiement (en €) :
 
 | OS | OB | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6203,7 +6109,7 @@ Les dépenses de l’agrégat fonctionnement se concentrent uniquement sur l’O
 \1. Description : Les crédits de l’OS FAS permettent de garantir l’acquisition et le renouvellement des matériels informatiques non « métiers » concourant à la mise en œuvre des SI de santé.
 
 <!-- tableau id=p166-t486 pages=166 -->
-\2. Aspects financiers : Tableau des autorisations d’engagement et des crédits de paiement (en €) :
+- **Titre** : 2. Aspects financiers : Tableau des autorisations d’engagement et des crédits de paiement (en €) :
 
 | OS | OB | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6292,7 +6198,7 @@ Les dépenses de fonctionnement du programme sont réparties entre deux opérati
 L’OS FAS regroupe les activités « support » du fonctionnement des établissements du SSA, tant au profit du personnel que des structures. 2. Aspects financiers :
 
 <!-- tableau id=p169-t400 pages=169 -->
-Tableau des autorisations d’engagement et des crédits de paiement (crédits budgétaires et attributions de produits, en €) :
+- **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (crédits budgétaires et attributions de produits, en €) :
 
 | OS | OB | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6335,7 +6241,7 @@ Les ressources consacrées à cette OS sont relativement stables par rapport à 
 Les ressources consacrées à cette OS s’élèvent à 44,7 M€ en AE (-30,9 M€) et 60,2 M€ en CP (+2,5 M€). La diminution des AE est principalement portée par l’OB « énergies : gaz et électricité » (-28,7 M€) du fait de l’engagement en 2026 des dépenses d’énergies non opérationnelles pour la période 2027-2028. En CP, l’augmentation est portée par l’OB « énergies : gaz et électricité » (+1,5 M€) et par l’OB « soutien courant des structures » (+1,4 M€). Elle est liée aux travaux directement réalisés par les établissements ainsi qu’aux consommations de fluides (gaz et électricité).
 
 <!-- tableau id=p170-t283 pages=170 -->
-Pour mémoire, les ressources extrabudgétaires attendues (173,3 M€), en complément des ressources budgétaires, sont les suivantes pour ces deux OS :
+- **Titre** : Pour mémoire, les ressources extrabudgétaires attendues (173,3 M€), en complément des ressources budgétaires, sont les suivantes pour ces deux OS :
 
 | OS | OB | Prévisions RNF 2027 (AE = CP) |
 | --- | --- | --- |
@@ -6372,7 +6278,7 @@ Cette opération stratégique, composée d’une seule opération budgétaire, s
 ##### 2. Aspects financiers
 
 <!-- tableau id=p171-t311 pages=171 -->
-Tableau des autorisations d’engagement et des crédits de paiement (en €) :
+- **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €) :
 
 | OS | OB | Prévisions crédits 2027 › AE | Prévisions crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6415,7 +6321,7 @@ Les crédits relevant de l’OS FAS sont destinés à financer les dépenses d�
 ##### 2. Aspects financiers :
 
 <!-- tableau id=p172-t450 pages=172 -->
-Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6469,7 +6375,7 @@ L’OS FAS a pour but de couvrir les dépenses liées :
 - le transfert, à compter du PLF 2027, de 4 M€ (en AE/CP) vers le programme 212 « Soutien de la politique de la défense » pour le fonctionnement courant des entités du SGA.
 
 <!-- tableau id=p173-t500 pages=173 -->
-À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus est la suivante :
+- **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus est la suivante :
 
 | OS | OP | Prévisions crédits (AE=CP) |
 | --- | --- | --- |
@@ -6500,7 +6406,7 @@ Il s’agit principalement d’attributions de produits relatives au rembourseme
 Cette OS recouvre les crédits destinés au maintien en condition (MeC) de l’infrastructure des formations et unités rattachées aux bases de défense. 2. Aspects financiers
 
 <!-- tableau id=p174-t284 pages=174 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6563,7 +6469,7 @@ Les dépenses de l’OS AOP permettent de financer les besoins générés dans l
 ##### 2. Aspects financiers :
 
 <!-- tableau id=p175-t558 pages=175-176 -->
-Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6609,7 +6515,7 @@ Les crédits de cette opération stratégique permettent de financer l’entreti
 ##### 2. Aspects financiers
 
 <!-- tableau id=p176-t661 pages=176 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- |
@@ -6699,7 +6605,7 @@ L’augmentation de cette OB par rapport à la LFI 2026 permet de rétablir la p
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 <!-- tableau id=p179-t201 pages=179 -->
-À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante (en €) :
+- **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante (en €) :
 
 | OS | OP | Prévisions crédits (AE=CP) |
 | --- | --- | --- |
@@ -6719,7 +6625,7 @@ Cette opération stratégique regroupe l’intégralité des dépenses de la sou
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p179-t494 pages=179 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Prévisions de crédits 2027 › Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6743,7 +6649,7 @@ Cette opération stratégique regroupe l’intégralité des dépenses de la sou
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p180-t181 pages=180 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6829,7 +6735,7 @@ En 2027, les dépenses de fonctionnement augmentent de 4,9 % en AE et 4,6 % en C
 ##### 2. Aspects financiers
 
 <!-- tableau id=p182-t404 pages=182 -->
-Tableau des autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6860,7 +6766,7 @@ L’augmentation de la ressource en AE et CP de 7,1 % concerne principalement l�
 Une diminution globale de 4,0 % en AE et 5,6 % en CP est observée. Elle s’explique principalement par la démarche vertueuse de maîtrise des dépenses de fonctionnement du ministère, et notamment sur les dépenses de communication et de relations publiques.
 
 <!-- tableau id=p183-t232 pages=183 -->
-À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OS | OP | Prévisions crédits (AE=CP) |
 | --- | --- | --- |
@@ -6881,7 +6787,7 @@ L’OS EPP recouvre les dépenses relatives à l’habillement du personnel mili
 ##### 2- Aspects financiers
 
 <!-- tableau id=p183-t548 pages=183 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6900,7 +6806,7 @@ Les ressources relatives à l’EPP connaissent une hausse en AE de 54,4 % par r
 <!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p184-t166 pages=184 -->
-À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OS | OP | Prévisions crédits (AE=CP) |
 | --- | --- | --- |
@@ -6920,7 +6826,7 @@ L’OS EAC recouvre à titre principal les dépenses relatives à l’acquisitio
 ##### 2- Aspects financiers
 
 <!-- tableau id=p184-t533 pages=184 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -6982,7 +6888,7 @@ En ce qui concerne la sous-action 05-89, les dotations affectées à l’OS INFR
 Les investissements capacitaires, qu’ils concernent les opérations érigées en programmes d’infrastructure ou celles qui ne le sont pas, sont rattachés à des opérations budgétaires dites « de milieu ». Pour la sous-action 05-89, il s’agit des opérations budgétaires « Préparation opérationnelle du milieu aéroportuaire » et « Préparation opérationnelle des fonctions de commandement et de renseignement ». L’opération budgétaire « Réalisation des infrastructures des bases de défense » finance également de tels investissements. 2. Aspects financiers :
 
 <!-- tableau id=p186-t244 pages=186 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -7021,10 +6927,8 @@ En 2027, plusieurs opérations sont programmées, parmi lesquelles figurent : En
 
 ##### SYNTHESE ACTION 05
 
-##### SYNTHÈSE PAR OS ET PAR TITRE
-
 <!-- tableau id=p187-t164 pages=187 -->
-SYNTHÈSE PAR OS ET PAR TITRE
+- **Titre** : SYNTHÈSE PAR OS ET PAR TITRE
 
 | Opérations stratégiques | AE (M€) › AE Titre 3 | AE (M€) › AE Titre 5 | AE (M€) › AE Titre 6 | AE (M€) › AE Titre 7 | AE (M€) › Total AE | CP (M€) › CP Titre 3 | CP (M€) › CP Titre 5 | CP (M€) › CP Titre 6 | CP (M€) › CP Titre 7 | CP (M€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7037,10 +6941,8 @@ SYNTHÈSE PAR OS ET PAR TITRE
 | Total | 3 091,44 | 575,89 | 0,32 | - | 3 667,65 | 2 694,12 | 608,53 | 0,32 | - | 3 302,97 |
 <!-- /tableau -->
 
-##### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
-
 <!-- tableau id=p187-t342 pages=187 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7068,10 +6970,8 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN
 <!-- p. 188 -->
 <!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
-##### TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p188-t287 pages=188 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- |
@@ -7081,7 +6981,7 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
 <!-- /tableau -->
 
 <!-- tableau id=p188-t402 pages=188 -->
-TABLEAU DES FdC-AdP (EN €)
+- **Titre** : TABLEAU DES FdC-AdP (EN €)
 
 | OS |  | Prévisions crédits 2027 (AE=CP) |
 | --- | --- | --- |
@@ -7097,10 +6997,8 @@ TABLEAU DES FdC-AdP (EN €)
 
 #### ACTION (4,8 %)
 
-#### 06 – Surcoûts liés aux engagements opérationnels
-
 <!-- tableau id=p189-t172 pages=189 -->
-06 – Surcoûts liés aux engagements opérationnels
+- **Titre** : 06 – Surcoûts liés aux engagements opérationnels
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -7158,7 +7056,7 @@ Le transport maritime stratégique est essentiellement réalisé par l’affrèt
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p190-t459 pages=190 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | TBF1r Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -7186,7 +7084,7 @@ OB « Télécommunications » Les crédits alloués aux télécommunications per
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p191-t181 pages=191 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | TBF1r Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -7204,7 +7102,7 @@ Les crédits de cette opération stratégique couvrent l’ensemble des dépense
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p191-t423 pages=191 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | TBF1r Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -7218,7 +7116,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 SYNTHÈSE ACTION 06
 
 <!-- tableau id=p191-t617 pages=191 -->
-SYNTHÈSE PAR OS ET PAR TITRE
+- **Titre** : SYNTHÈSE PAR OS ET PAR TITRE
 
 | TBF1t Opérations | AE M(€) › AE Titre 3 | AE M(€) › AE Titre | AE M(€) › AE Titre | AE M(€) › AE | AE M(€) | CP M(€) | CP M(€) › CP | CP M(€) › CP Titre | CP M(€) › CP | CP M(€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7232,10 +7130,8 @@ SYNTHÈSE PAR OS ET PAR TITRE
 <!-- p. 192 -->
 <!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p192-t164 pages=192 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7253,10 +7149,8 @@ SYNTHÈSE PAR OS ET PAR TITRE
 
 #### ACTION (5,1 %)
 
-#### 08 – Numérique de défense
-
 <!-- tableau id=p192-t497 pages=192 -->
-08 – Numérique de défense
+- **Titre** : 08 – Numérique de défense
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -7391,10 +7285,8 @@ Les dépenses de fonctionnement du programme sont réparties entre deux opérati
 
 Les crédits de l’OS AOP visent à assurer la disponibilité des SIC du ministère et se composent pour une large part de crédits de déplacement des personnels. Les crédits de l’OS FAS doivent permettre de garantir la disponibilité du matériel informatique des entités du ministère des Armées et des Anciens combattants. L’essentiel des crédits de cette OS financent les dépenses de soutien des ressources humaines et de fonctionnement courant.
 
-##### 2. Aspects financiers :
-
 <!-- tableau id=p195-t439 pages=195 -->
-\2. Aspects financiers :
+- **Titre** : 2. Aspects financiers :
 
 | OS | OB | AE | CP |
 | --- | --- | --- | --- |
@@ -7429,10 +7321,8 @@ L’OS FAS enregistre une augmentation de +226 % en AE (+8,1 M€) et de +227 % 
 
 Les crédits liés à cette opération stratégique permettent au CND d’investir pour mettre à disposition du ministère des Armées et des Anciens combattants, des réseaux de télécommunication adaptés aux besoins de ses forces et d’accompagner les investissements SIC liés à la réforme globale du ministère.
 
-##### 2. Aspects financiers :
-
 <!-- tableau id=p196-t323 pages=196 -->
-\2. Aspects financiers :
+- **Titre** : 2. Aspects financiers :
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -7460,7 +7350,7 @@ De plus, l’ambition du CND est de garantir au ministère des Armées et des An
 ##### OPÉRATION STRATÉGIQUE : EPM (ENTRETIEN PROGRAMMÉ DES MATÉRIELS)
 
 <!-- tableau id=p197-t229 pages=197 -->
-\1. Description : Cette opération stratégique permet le maintien en condition opérationnelle (MCO) des SIC et de leur environnement, placés sous la responsabilité du CND. 2. Aspects financiers :
+- **Titre** : 1. Description : Cette opération stratégique permet le maintien en condition opérationnelle (MCO) des SIC et de leur environnement, placés sous la responsabilité du CND. 2. Aspects financiers :
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -7519,10 +7409,8 @@ Au titre de l’exercice budgétaire 2027, l’action du CND sera consacrée à 
 
 \1. Description : Cette opération stratégique permet la réalisation d’infrastructures opérationnelles ou de garnison.
 
-##### 2. Aspects financiers :
-
 <!-- tableau id=p198-t373 pages=198 -->
-\2. Aspects financiers :
+- **Titre** : 2. Aspects financiers :
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -7536,10 +7424,8 @@ Le niveau de CP traduit les paiements à venir sur les programmes sécurité pro
 
 ##### SYNTHÈSE ACTION 8
 
-##### SYNTHÈSE PAR OS ET PAR TITRE
-
 <!-- tableau id=p198-t582 pages=198 -->
-SYNTHÈSE PAR OS ET PAR TITRE
+- **Titre** : SYNTHÈSE PAR OS ET PAR TITRE
 
 | Opérations stratégiques | AE M(€) › AE Titre 3 | AE M(€) › AE Titre 5 | AE M(€) › AE Titre 6 | AE M(€) › AE Titre 7 | AE M(€) › Total AE | CP M(€) › CP Titre 3 | CP M(€) › CP Titre 5 | CP M(€) › CP Titre 6 | CP M(€) › CP Titre 7 | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7554,10 +7440,8 @@ SYNTHÈSE PAR OS ET PAR TITRE
 <!-- p. 199 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p199-t149 pages=199 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7579,10 +7463,8 @@ SYNTHÈSE PAR OS ET PAR TITRE
 | Total | 656,96 | 925,07 | 1108,69 | 896,75 | 1 041,49 | 495,34 | 224,88 | 32,25 | 2690,72 |
 <!-- /tableau -->
 
-##### TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p199-t451 pages=199 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | Opérations stratégiques | AEAN E fin 2026 | AE affectées 2027 | Total AE total AE affectées sur TF | Engagements 2027 |
 | --- | --- | --- | --- | --- |
@@ -7596,10 +7478,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p200-t199 pages=200 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7620,10 +7500,8 @@ La subvention pour charges de services publics (SCSP) de l’École de l’air e
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p200-t558 pages=200 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7637,10 +7515,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 201 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 201 -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p201-t151 pages=201 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -7691,10 +7567,9 @@ L’EAE a atteint un niveau de maturité et de compétence qui lui permet de con
 <!-- p. 203 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p203-t178 pages=203 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p203-t178 pages=203 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7714,7 +7589,9 @@ La SCSP 2027 de l’EAE reste stable par rapport à la LFI 2026. La SCI 2027 fin
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p203-t492 pages=203 unite="(en ETPT)" -->
+<!-- tableau id=p203-t492 pages=203 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 319 | 325 |
@@ -7752,10 +7629,9 @@ Compte-tenu de l’embasement de l’École navale, sa contribution au plan de r
 <!-- p. 205 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p205-t151 pages=205 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p205-t151 pages=205 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7775,7 +7651,9 @@ La hausse de la SCSP correspond à l’intégration des transferts de 2 ETPT en 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p205-t489 pages=205 unite="(en ETPT)" -->
+<!-- tableau id=p205-t489 pages=205 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 412 | 412 |
@@ -7904,7 +7782,7 @@ Cet objectif s’inscrit à l’appui de la réalisation du contrat opérationne
 #### 1.1 – Taux de reclassement du personnel militaire
 
 <!-- tableau id=p211-t554 pages=211 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7961,7 +7839,7 @@ Les cibles retenues pour la période 2027-2029 traduisent ainsi une ambition ré
 #### 1.2 – Taux de renouvellement des emplois primo-contractuels - Armées
 
 <!-- tableau id=p213-t178 pages=213 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8144,7 +8022,7 @@ Enfin, pour le MINARM, la politique achat doit avant tout garantir l’efficacit
 #### 2.4 – Suivi des achats socialement et écologiquement responsables
 
 <!-- tableau id=p217-t292 pages=217 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8194,7 +8072,7 @@ Dans ce contexte, le MINARM reste pleinement engagé en matière d’achats éco
 #### 2.5 – Efficience de la maintenance du site de Balard
 
 <!-- tableau id=p218-t472 pages=218 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8225,7 +8103,7 @@ Le ministère des armées inscrit les politiques d’égalité femmes-hommes au 
 #### 3.1 – Index égalité professionnelle au sein du ministère des armées
 
 <!-- tableau id=p219-t308 pages=219 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8288,10 +8166,8 @@ Des facteurs conjoncturels tels que le déclin démographique peuvent néanmoins
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p221-t267 pages=221-224 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8452,10 +8328,8 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- p. 224 -->
 <!-- entete-page: 224 PLF – PAP – Budget général / Budget annexe -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p224-t296 pages=224-227 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8617,10 +8491,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 228 -->
 <!-- entete-page: 228 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p228-t236 pages=228 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -8649,10 +8521,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 <!-- p. 229 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 229 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p229-t152 pages=229 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -8711,10 +8581,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2027, le montant pris en compte dans le total 2027 correspond au dernier chiffrage connu (montant 2026 ou 2025); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p230-t427 pages=230 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p230-t427 pages=230 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -8731,10 +8600,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p231-t254 pages=231-233 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8827,7 +8694,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- entete-page: 234 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p234-t270 pages=234 -->
-SYNTHÉSE - REPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHÉSE - REPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
 
 | TBF1t Opérations stratégiques | Répartition des crédits par OS - AE 2027 › AE Titre 3 | Répartition des crédits par OS - AE 2027 › AE Titre 5 | Répartition des crédits par OS - AE 2027 › AE Titre 6 | Répartition des crédits par OS - AE 2027 › AE Titre 7 | Répartition des crédits par OS - AE 2027 › Total | Répartition des crédits par OS - CP 2027 › CP Titre 3 | Répartition des crédits par OS - CP 2027 › CP Titre 5 | Répartition des crédits par OS - CP 2027 › CP Titre 6 | Répartition des crédits par OS - CP 2027 › CP Titre 7 | Répartition des crédits par OS - CP 2027 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8839,7 +8706,7 @@ SYNTHÉSE - REPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
 <!-- /tableau -->
 
 <!-- tableau id=p234-t475 pages=234 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8862,7 +8729,7 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 235 -->
 
 <!-- tableau id=p235-t127 pages=235 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
 
 | TBF2 Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Total AE total AE affectées sur TF | Engagements 2027 sur TF |
 | --- | --- | --- | --- | --- |
@@ -8875,10 +8742,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p235-t332 pages=235 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8904,10 +8769,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 236 -->
 <!-- entete-page: 236 PLF – PAP – Budget général / Budget annexe -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p236-t136 pages=236 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -8928,10 +8791,9 @@ TRANSFERTS EN ETPT
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p236-t513 pages=236 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p236-t513 pages=236 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des mesures de périmètre pour 2027 (2) | Effet des mesures de transfert pour 2027 (3) | Effet des corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2026 sur 2027 | dont impact des schémas d'emplois 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8968,10 +8830,8 @@ Le plafond demandé pour 2027 s’élève à 277 877 ETPT, en hausse de +5 598 E
 
 - Quatrièmement, l’abattement de -1928 ETP au titre de l’article 12 de la LPFP 2023-2027, intégré dans la colonne des « corrections techniques ».
 
-##### RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR CATÉGORIE D’EMPLOI
-
 <!-- tableau id=p237-t530 pages=237 -->
-RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR CATÉGORIE D’EMPLOI
+- **Titre** : RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR CATÉGORIE D’EMPLOI
 
 | Catégorie d’emplois | Effectifs exprimés en ETPT › Plafond d’emplois 2027 | Effectifs exprimés en ETPT › dont SIAé | Effectifs exprimés en ETPT › dont Présidence de la République |
 | --- | --- | --- | --- |
@@ -8994,10 +8854,8 @@ RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR CATÉGORIE D’EMPLOI
 <!-- p. 238 -->
 <!-- entete-page: 238 PLF – PAP – Budget général / Budget annexe -->
 
-##### RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR BOP
-
 <!-- tableau id=p238-t128 pages=238 -->
-RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR BOP
+- **Titre** : RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR BOP
 
 | Catégorie d’emplois | Effectifs exprimés en ETPT |
 | --- | --- |
@@ -9014,7 +8872,7 @@ RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR BOP
 | Autre personnel militaire (Contrôle général des armées, Affaires pénales militaires, gendarmes non-spécialisés et de la sûreté des armements nucléaires) | 574,92 |
 | TOTAL | 277 877,45 |
 
-* Le BOP « Personnel civil de la Défense » n’inclut pas les populations suivantes :
+- **Note** : * Le BOP « Personnel civil de la Défense » n’inclut pas les populations suivantes :
 <!-- /tableau -->
 
 - le personnel civil paramédical, rattaché au Service de santé des armées ;
@@ -9025,10 +8883,9 @@ RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR BOP
 
 - le personnel civil employé à la Direction générale de la sécurité extérieure.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p238-t451 pages=238 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p238-t451 pages=238 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9061,10 +8918,9 @@ Le schéma d’emplois des catégories dans le périmètre de la programmation m
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p239-t219 pages=239 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p239-t219 pages=239 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2026 | PLF 2027 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois 2026 sur 2027 | dont impact du schéma d'emplois 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9075,7 +8931,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 272 279,09 | 277 877,45 | -30,00 | 0,00 | 4 277,66 | \+1 350,70 | \+1 003,70 | \+347,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p239-t366 pages=239 unite="(en ETP)" -->
+<!-- tableau id=p239-t366 pages=239 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2027 |
 | --- | --- | --- |
 | Administration centrale | -250,00 | 14 644,00 |
@@ -9094,10 +8952,8 @@ Pour mémoire, les effectifs permanents des opérateurs ne sont compris ni dans 
 <!-- p. 240 -->
 <!-- entete-page: 240 PLF – PAP – Budget général / Budget annexe -->
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p240-t298 pages=240-242 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -9188,10 +9044,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Le projet annuel de performance 2026 est enrichi d’une nouvelle sous-action 67-09 « Direction de l’expertise nucléaire de défense et de sécurité ».
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p242-t379 pages=242 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2026-2027 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -9200,10 +9054,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 L’objectif d’accueil d’apprentis civils est fixé pour l’année scolaire 2026-2027 à 2 851 apprentis. Le PLF 2027 prévoit 24,56 M€ en CP destinés à couvrir les coûts de formation des apprentis.
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p242-t569 pages=242 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2026 | PLF 2027 |
 | --- | --- | --- |
@@ -9228,7 +9080,7 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 243 -->
 
 <!-- tableau id=p243-t155 pages=243 -->
-RÉFÉRENTIEL D’OPÉRATIONS BUDGÉTAIRES
+- **Titre** : RÉFÉRENTIEL D’OPÉRATIONS BUDGÉTAIRES
 
 | OPÉRATION STRATÉGIQUE (OS) | OPÉRATION › PROGRAMMÉE (OP) | OPÉRATION BUDGÉTAIRE (OB) | LFI 2026 | PAP 2027 |
 | --- | --- | --- | --- | --- |
@@ -9259,10 +9111,9 @@ La baisse des dépenses de réservistes est la conséquence de la prise en compt
 <!-- p. 244 -->
 <!-- entete-page: 244 PLF – PAP – Budget général / Budget annexe -->
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p244-t156 pages=244 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p244-t156 pages=244 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -9306,10 +9157,8 @@ Ces lignes contiennent également les dépenses liées à l’outre-mer et l’�
 <!-- p. 245 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 245 -->
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p245-t136 pages=245 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9333,10 +9182,8 @@ Ces coûts estimés sont réalisés à partir des derniers coûts constatés aux
 <!-- p. 246 -->
 <!-- entete-page: 246 PLF – PAP – Budget général / Budget annexe -->
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p246-t151 pages=246 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2027 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9389,10 +9236,8 @@ Les mesures catégorielles nouvelles en 2027 concernent :
 
 - l’application du taux PRODEF de l’ISAO aux sections de protection et d’intervention (SPI) de l’armée de Terre pour 0,04 M€ en 2027 (0,08 M€ en année pleine).
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p247-t307 pages=247 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -9443,10 +9288,8 @@ Dans le cadre du suivi des opérations d’infrastructure du SID, le projet COSM
 | › Zone fonctionnelle principale | Ressources immobilières |
 <!-- /tableau -->
 
-##### COÛT ET DUREE DU PROJET
-
 <!-- tableau id=p248-t607 pages=248 -->
-COÛT ET DUREE DU PROJET
+- **Titre** : COÛT ET DUREE DU PROJET
 
 | Coût détaillé par nature | Coût détaillé par nature › 2024 et années précédentes en cumul › AE | Coût détaillé par nature › 2024 et années précédentes en cumul › CP | 2025 exécution › AE | 2025 exécution › CP | 2026 prévision › AE | 2026 prévision › CP | 2027 prévision › AE | 2027 prévision › CP | 2028 et années suivantes en cumul › AE | 2028 et années suivantes en cumul › CP | (en millions d’euros) › Total › AE | (en millions d’euros) › Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9456,7 +9299,7 @@ COÛT ET DUREE DU PROJET
 <!-- /tableau -->
 
 <!-- tableau id=p248-t743 pages=248 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9474,7 +9317,7 @@ Les informations budgétaires et calendaires restituées au titre du PAP 2027 pr
 ##### GAINS DU PROJET
 
 <!-- tableau id=p249-t242 pages=249 -->
-Évaluation des gains quantitatifs en cible
+- **Titre** : Évaluation des gains quantitatifs en cible
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9515,10 +9358,8 @@ Le projet DEFENSE+ renforce la dynamique d’attractivité orientée vers la jeu
 <!-- p. 250 -->
 <!-- entete-page: 250 PLF – PAP – Budget général / Budget annexe -->
 
-##### COÛT ET DUREE DU PROJET
-
 <!-- tableau id=p250-t177 pages=250 -->
-COÛT ET DUREE DU PROJET
+- **Titre** : COÛT ET DUREE DU PROJET
 
 | Coût détaillé par nature | Coût détaillé par nature › 2024 et années précédentes en cumul › AE | Coût détaillé par nature › 2024 et années précédentes en cumul › CP | 2025 exécution › AE | 2025 exécution › CP | 2026 prévision › AE | 2026 prévision › CP | 2027 prévision › AE | 2027 prévision › CP | 2028 et années suivantes en cumul › AE | 2028 et années suivantes en cumul › CP | (en millions d’euros) › Total › AE | (en millions d’euros) › Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9528,7 +9369,7 @@ COÛT ET DUREE DU PROJET
 <!-- /tableau -->
 
 <!-- tableau id=p250-t313 pages=250 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9543,7 +9384,7 @@ Le marché de réalisation de ce projet n’étant pas encore notifié, les info
 ##### GAINS DU PROJET
 
 <!-- tableau id=p250-t498 pages=250 -->
-Évaluation des gains quantitatifs en cible
+- **Titre** : Évaluation des gains quantitatifs en cible
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9581,7 +9422,7 @@ Dans le cadre d’une stratégie de transformation numérique et centrée sur la
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p251-t296 pages=251 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2024 et années précédentes › AE | 2024 et années précédentes › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 Prévision › AE | 2027 Prévision › CP | 2028 et années suivantes › AE | 2028 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9591,7 +9432,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p251-t419 pages=251 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -9604,7 +9445,7 @@ Le projet a été officiellement lancé en avril 2024 et est entré en suivi au 
 ##### GAINS DU PROJET
 
 <!-- tableau id=p251-t617 pages=251 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9628,10 +9469,8 @@ Les gains annuels totaux et le délai de retour sont issus de l’analyse de la 
 
 Le délai de retour sur investissement a été rectifié à la hausse lors des échanges avec la DINUM dans le cadre des revues de PANORAMA.
 
-##### CORAIL
-
 <!-- tableau id=p252-t259 pages=252 -->
-CORAIL
+- **Titre** : CORAIL
 
 |  |  |
 | --- | --- |
@@ -9643,7 +9482,7 @@ CORAIL
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p252-t349 pages=252 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2024 et années précédentes › AE | 2024 et années précédentes › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 Prévision › AE | 2027 Prévision › CP | 2028 et années suivantes › AE | 2028 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9652,10 +9491,8 @@ Coût détaillé par nature (en millions d'euros)
 | Total | 5,58 | 0,00 | 2,68 | 0,00 | 3,59 | 0,00 | 3,02 | 0,00 | 1,91 | 0,00 | 16,78 | 0,00 |
 <!-- /tableau -->
 
-##### OCTAVE
-
 <!-- tableau id=p252-t563 pages=252 -->
-OCTAVE
+- **Titre** : OCTAVE
 
 | Année de lancement du projet | 2021 |
 | --- | --- |
@@ -9666,7 +9503,7 @@ OCTAVE
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p252-t652 pages=252 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2024 et années précédentes › AE | 2024 et années précédentes › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 Prévision › AE | 2027 Prévision › CP | 2028 et années suivantes › AE | 2028 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9706,7 +9543,7 @@ Le projet OPERHA a fait l’objet de deux ensembles ayant obtenu les avis confor
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p253-t523 pages=253 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2024 et années précédentes › AE | 2024 et années précédentes › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 Prévision › AE | 2027 Prévision › CP | 2028 et années suivantes › AE | 2028 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9716,7 +9553,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p253-t647 pages=253 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -9732,7 +9569,7 @@ Le projet OPERHA a été lancé en 2021, la fin du déploiement est estimée à 
 ##### GAINS DU PROJET
 
 <!-- tableau id=p254-t152 pages=254 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9782,7 +9619,7 @@ Le développement de ROC_PR35 doit permettre également d’appuyer les efforts 
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p255-t152 pages=255 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2024 et années précédentes › AE | 2024 et années précédentes › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 Prévision › AE | 2027 Prévision › CP | 2028 et années suivantes › AE | 2028 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9792,7 +9629,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p255-t276 pages=255 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -9807,7 +9644,7 @@ Le marché de réalisation de ce projet a été notifié en juin 2024. Parallèl
 ##### GAINS DU PROJET
 
 <!-- tableau id=p255-t524 pages=255 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9843,7 +9680,7 @@ Il doit faciliter le pilotage par la mise en œuvre d’un outillage automatisé
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p256-t362 pages=256 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2024 et années précédentes › AE | 2024 et années précédentes › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 Prévision › AE | 2027 Prévision › CP | 2028 et années suivantes › AE | 2028 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9853,7 +9690,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p256-t486 pages=256 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -9868,7 +9705,7 @@ La complexité de la solution a entrainé un retard dans le déploiement de sa 1
 ##### GAINS DU PROJET
 
 <!-- tableau id=p256-t710 pages=256 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9888,10 +9725,8 @@ Les gains annuels totaux et le délai de retour sont issus de l’analyse de la 
 
 - de gains de productivité, via un suivi des stocks en temps réel.
 
-##### SPARTA
-
 <!-- tableau id=p257-t286 pages=257 -->
-SPARTA
+- **Titre** : SPARTA
 
 | Année de lancement du projet | 2018 |
 | --- | --- |
@@ -9902,7 +9737,7 @@ SPARTA
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p257-t376 pages=257 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2024 et années précédentes › AE | 2024 et années précédentes › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 Prévision › AE | 2027 Prévision › CP | 2028 et années suivantes › AE | 2028 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9914,7 +9749,7 @@ Coût détaillé par nature (en millions d'euros)
 ##### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p257-t608 pages=257 -->
-Génération 2015-2020
+- **Titre** : Génération 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement réalisées en 2015-2020 | Crédits de paiement réalisés au 31/12/2026 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -9923,7 +9758,7 @@ Génération 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p257-t736 pages=257 -->
-Génération 2021-2027
+- **Titre** : Génération 2021-2027
 
 | Action / Opérateur | Rappel | Autorisations | Crédits | Autorisations | Crédits | CP sur |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9937,10 +9772,8 @@ Génération 2021-2027
 
 ##### GRANDS PROJETS TRANSVERSAUX
 
-##### PPP « BALARD »
-
 <!-- tableau id=p258-t232 pages=258 lignes=AE|CP -->
-PPP « BALARD »
+- **Titre** : PPP « BALARD »
 
 |  |  | 2024 et années précédentes | 2025 | 2026 | 2027 | 2028 | 2029 et années suivantes | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10014,20 +9847,16 @@ Sur le plan financier, afin d’assurer le contrôle du capital de l’opérateu
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p260-t198 pages=260 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 4 363 367 150 | 0 | 1 995 327 297 | 1 776 783 021 | 4 513 065 332 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p260-t314 pages=260 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -10050,10 +9879,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 #### ACTION (7,4 %)
 
-#### 04 – Politique immobilière
-
 <!-- tableau id=p261-t213 pages=261 -->
-04 – Politique immobilière
+- **Titre** : 04 – Politique immobilière
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10097,7 +9924,7 @@ L’OS FAS comprend les opérations budgétaires (OB) consacrées aux crédits m
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p262-t257 pages=262 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -10141,7 +9968,7 @@ L’opération stratégique « Infrastructures de défense » comprend les créd
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p263-t620 pages=263 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE HTF | Prévisions de crédits 2027 › AE affectées sur TF | Prévisions de crédits 2027 › Total AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -10169,10 +9996,8 @@ L’OB « Maintenir et soutenir les sites » porte les opérations de GER (gros 
 
 L’OB « Soutenir les familles » retrace les dépenses liées aux infrastructures de l’action sociale des armées (ASA), l’entretien et la construction de logements domaniaux outre-mer et à l’étranger, les conventions de réservation auprès des bailleurs sociaux et enfin le contrat ambition logement (CAL). L’augmentation en AE (+53,8 M€) et en CP (+23,5 M€) entre la LFI 2026 et le PLF 2027 résulte de la prise en compte des premières conclusions de la première revue quinquennale du CAL qui font apparaître un besoin complémentaire pour les révisions de prix et de conventions de réservation.
 
-##### TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p264-t576 pages=264 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | Niveau | Description | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -10181,10 +10006,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 
 ##### COÛTS SYNTHÉTIQUES
 
-##### SYNTHÈSE ACTION 4 (M€)
-
 <!-- tableau id=p264-t696 pages=264 -->
-SYNTHÈSE ACTION 4 (M€)
+- **Titre** : SYNTHÈSE ACTION 4 (M€)
 
 | Opérations stratégiques | AE M(€) › AE Titre 3 | AE M(€) › AE Titre 5 | AE M(€) › AE Titre 6 | AE M(€) › AE Titre 7 | AE M(€) › Total AE | CP M(€) › CP Titre 3 | CP M(€) › CP Titre 5 | CP M(€) › CP Titre 6 | CP M(€) › CP Titre 7 | CP M(€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10196,10 +10019,8 @@ SYNTHÈSE ACTION 4 (M€)
 <!-- p. 265 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 265 -->
 
-##### TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p265-t136 pages=265 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 
 | Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- |
@@ -10207,10 +10028,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 | Total | - | 975,00 | 975,00 | 241,47 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN €)
-
 <!-- tableau id=p265-t243 pages=265 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN €)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN €)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10225,10 +10044,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 
 #### ACTION (1,0 %)
 
-#### 05 – Systèmes d'information, d'administration et de gestion
-
 <!-- tableau id=p265-t487 pages=265 -->
-05 – Systèmes d'information, d'administration et de gestion
+- **Titre** : 05 – Systèmes d'information, d'administration et de gestion
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10278,7 +10095,7 @@ L’opération stratégique « Équipements d’accompagnement et de cohérence 
 ##### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p266-t518 pages=266-267 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -10354,10 +10171,8 @@ Ces activités regroupent pour l’essentiel des opérations qui sont en phase d
 
 ##### SYNTHÈSE ACTION 5
 
-##### SYNTHÈSE PAR OS ET PAR TITRE (EN €)
-
 <!-- tableau id=p268-t456 pages=268 -->
-SYNTHÈSE PAR OS ET PAR TITRE (EN €)
+- **Titre** : SYNTHÈSE PAR OS ET PAR TITRE (EN €)
 
 | Opérations stratégiques | AE M(€) › Titre 3 | AE M(€) › Titre 5 | AE M(€) › Titre 6 | AE M(€) › Titre 7 | AE M(€) › Total AE | CP M(€) › Titre 3 | CP M(€) › Titre 5 | CP M(€) › Titre 6 | CP M(€) › Titre 7 | CP M(€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10365,10 +10180,8 @@ SYNTHÈSE PAR OS ET PAR TITRE (EN €)
 | Total | 158,89 | 122,94 | - | - | 281,83 | 111,07 | 67,59 | - | - | 178,66 |
 <!-- /tableau -->
 
-##### TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN €)
-
 <!-- tableau id=p268-t585 pages=268 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN €)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN €)
 
 | Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- |
@@ -10376,10 +10189,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN €)
 | Total | 39,16 | 88,67 | 127,84 | 15,71 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p268-t692 pages=268 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10394,10 +10205,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN €)
 
 #### ACTION (0,8 %)
 
-#### 06 – Politiques des ressources humaines
-
 <!-- tableau id=p269-t237 pages=269 -->
-06 – Politiques des ressources humaines
+- **Titre** : 06 – Politiques des ressources humaines
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10465,7 +10274,7 @@ La dotation allouée à Défense mobilité au titre du PLF 2027 finance la mise 
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p270-t514 pages=270 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -10655,7 +10464,7 @@ Ces crédits recouvrent essentiellement le financement des actions liées aux :
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p274-t680 pages=274 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -10681,10 +10490,8 @@ Cette OB couvre le financement du plan d’attractivité mis en place par la DRH
 
 Une enveloppe budgétaire dédiée à ce plan est allouée au service à compétence nationale (SCN) des ressources humaines civiles (SRHC) depuis 2024. Elle est stable par rapport à la LFI 2026.
 
-##### SYNTHÈSE ACTION 6
-
 <!-- tableau id=p275-t399 pages=275 -->
-SYNTHÈSE ACTION 6
+- **Titre** : SYNTHÈSE ACTION 6
 
 | Opérations stratégiques | AE M(€) › AE Titre 3 | AE M(€) › AE Titre 5 | AE M(€) › AE Titre 6 | AE M(€) › AE Titre 7 | AE M(€) › Total AE | CP M(€) › CP Titre 3 | CP M(€) › CP Titre 5 | CP M(€) › CP Titre 6 | CP M(€) › CP Titre 7 | CP M(€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10692,10 +10499,8 @@ SYNTHÈSE ACTION 6
 | Total | 230,25 | - | - | - | 230,25 | 227,03 | - | - | - | 227,03 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p275-t528 pages=275 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10710,10 +10515,8 @@ SYNTHÈSE ACTION 6
 
 #### ACTION (0,2 %)
 
-#### 08 – Politique culturelle et éducative
-
 <!-- tableau id=p276-t172 pages=276 -->
-08 – Politique culturelle et éducative
+- **Titre** : 08 – Politique culturelle et éducative
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10772,7 +10575,7 @@ Les principales mesures de l’année concernent :
 Les dépenses de l’OS FAS comprennent les subventions pour charges de service public (SCSP), les subventions pour charges d’investissement (SCI) attribuées aux musées nationaux (musée de l’Armée, musée national de la Marine, musée de l’Air et de l’Espace) et les dépenses de fonctionnement et d’intervention destinées à la politique de valorisation du patrimoine des armées. 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p277-t593 pages=277 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -10834,7 +10637,7 @@ Les dépenses de l’OS FAS comprennent :
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p279-t219 pages=279 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -10861,10 +10664,8 @@ La dotation 2027 du SHD de 5,4 M€ est stable par rapport à la LFI 2026 (5,3 M
 
 - de valorisation des archives conservées (numérisation, traitement scientifique, publication d’ouvrages, utilisation des fonds dans le cadre d’exposition). Les crédits de l’OB « Fonctionnement courant » permettent principalement d’accompagner la réorganisation du SHD et de mettre en œuvre des opérations à destination des agents dans ce cadre.
 
-##### SYNTHÈSE ACTION 8
-
 <!-- tableau id=p279-t635 pages=279 -->
-SYNTHÈSE ACTION 8
+- **Titre** : SYNTHÈSE ACTION 8
 
 | Opérations stratégiques | AE M(€) › Titre 3 | AE M(€) › Titre 5 | AE M(€) › Titre 6 | AE M(€) › Titre 7 | AE M(€) › Total | CP M(€) › Titre 3 | CP M(€) › Titre 5 | CP M(€) › Titre 6 | CP M(€) › Titre 7 | CP M(€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10875,10 +10676,8 @@ SYNTHÈSE ACTION 8
 <!-- p. 280 -->
 <!-- entete-page: 280 PLF – PAP – Budget général / Budget annexe -->
 
-##### ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
-
 <!-- tableau id=p280-t191 pages=280 -->
-ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
+- **Titre** : ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10890,10 +10689,8 @@ SYNTHÈSE ACTION 8
 
 #### ACTION (0,0 %)
 
-#### 10 – Restructurations
-
 <!-- tableau id=p280-t386 pages=280 -->
-10 – Restructurations
+- **Titre** : 10 – Restructurations
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10940,7 +10737,7 @@ L’annuité 2027 verra se poursuivre l’écoulement du reste à payer au titre
 L’opération stratégique (OS) « Fonctionnement et activités spécifiques » (FAS) comprend les crédits relatifs aux volets social et économique de l’accompagnement des restructurations. Les formations liées aux restructurations dépendent du nombre de réorganisations intervenues au sein du ministère des Armées, ainsi que du volume d’agents concernés qui peuvent bénéficier de ces formations. 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p281-t594 pages=281 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Détail | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -10967,7 +10764,7 @@ Ces aides sont délivrées par le réseau social et payées par l’IGeSA, relai
 L’OB « Accompagnement des restructurations » comprend les crédits relatifs à l’accompagnement économique correspondant aux subventions du FRED. Comme en LFI 2026, les crédits programmés en AE restent à 0 € et diminuent de 1,3 M€ en CP pour atteindre 4,4 M€. L’extinction des contrats vivants via les derniers engagements réalisés en 2025 sur le CRSD de Polynésie explique l’absence d’AE sur cette annuité budgétaire. L’évolution à la baisse des CP correspond à la fluctuation des prévisions de paiement sur les contrats faisant encore l’objet de paiements.
 
 <!-- tableau id=p282-t400 pages=282 -->
-Le tableau ci-dessous présente la situation des 64 contrats au 1er août 2026.
+- **Titre** : Le tableau ci-dessous présente la situation des 64 contrats au 1er août 2026.
 
 | Unité : M€ | LPM 2008-2014 | LPM 2014-2019 |  |
 | --- | --- | --- | --- |
@@ -10995,7 +10792,7 @@ Ces crédits permettent le financement des opérations de mise en œuvre du plan
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p283-t322 pages=283 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Détail | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -11009,10 +10806,8 @@ Ces crédits financeront des prestations intellectuelles (estimations, conseil j
 
 coûts synthétiques
 
-##### SYNTHÈSE ACTION 10
-
 <!-- tableau id=p283-t591 pages=283 -->
-SYNTHÈSE ACTION 10
+- **Titre** : SYNTHÈSE ACTION 10
 
 | Opérations stratégiques | AE M(€) › AE Titre 3 | AE M(€) › AE Titre 5 | AE M(€) › AE Titre 6 | AE M(€) › AE Titre 7 | AE M(€) › Total AE | CP M(€) › CP Titre 3 | CP M(€) › CP Titre 5 | CP M(€) › CP Titre 6 | CP M(€) › CP Titre 7 | CP M(€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11024,10 +10819,8 @@ SYNTHÈSE ACTION 10
 <!-- p. 284 -->
 <!-- entete-page: 284 PLF – PAP – Budget général / Budget annexe -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p284-t136 pages=284 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11042,10 +10835,8 @@ SYNTHÈSE ACTION 10
 
 #### ACTION (1,5 %)
 
-#### 11 – Pilotage, soutien et communication
-
 <!-- tableau id=p284-t380 pages=284 -->
-11 – Pilotage, soutien et communication
+- **Titre** : 11 – Pilotage, soutien et communication
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11087,7 +10878,7 @@ Les dépenses de fonctionnement regroupent les crédits liés aux engagements co
 ##### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p285-t323 pages=285 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -11148,7 +10939,7 @@ L’OB « Compensatrice ferroviaire » porte la dépense relative à l’indemni
 L’opération stratégique « Dissuasion » comprend les crédits de la subvention pour charges de service public versés au Commissariat à l’énergie atomique et au énergies alternatives (CEA) au titre de l’appui technique apporté par la direction de l’expertise nucléaire de défense (DEND) au délégué à la sûreté nucléaire et à la radioprotection pour les installations et activités intéressant la défense (DSND). 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p287-t336 pages=287 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2026 › AE | Prévisions de crédits 2026 › CP |
 | --- | --- | --- | --- |
@@ -11160,10 +10951,8 @@ L’OB « Subventions de fonctionnement » s’élève à 4,5 M€ au PLF 2027.�
 
 coûts synthétiques
 
-##### SYNTHÈSE ACTION 11
-
 <!-- tableau id=p287-t501 pages=287 -->
-SYNTHÈSE ACTION 11
+- **Titre** : SYNTHÈSE ACTION 11
 
 | Opérations stratégiques | AE M(€) › AE Titre 3 | AE M(€) › AE Titre 5 | AE M(€) › AE Titre 6 | AE M(€) › AE Titre 7 | AE M(€) › Total AE | CP M(€) › CP Titre 3 | CP M(€) › CP Titre 5 | CP M(€) › CP Titre 6 | CP M(€) › CP Titre 7 | CP M(€) › Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11172,10 +10961,8 @@ SYNTHÈSE ACTION 11
 | Total | 384,04 | 33,24 | - | - | 417,28 | 376,20 | 40,44 | 0,09 | - | 416,73 |
 <!-- /tableau -->
 
-##### ÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p287-t630 pages=287 -->
-ÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11193,10 +10980,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (2,8 %)
 
-#### 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
-
 <!-- tableau id=p288-t198 pages=288 -->
-50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
+- **Titre** : 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11210,10 +10995,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (0,1 %)
 
-#### 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
-
 <!-- tableau id=p288-t479 pages=288 -->
-51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
+- **Titre** : 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11230,10 +11013,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (0,4 %)
 
-#### 52 – Relations internationales
-
 <!-- tableau id=p289-t172 pages=289 -->
-52 – Relations internationales
+- **Titre** : 52 – Relations internationales
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11247,10 +11028,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (9,1 %)
 
-#### 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
-
 <!-- tableau id=p289-t452 pages=289 -->
-53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
+- **Titre** : 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11267,10 +11046,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (3,9 %)
 
-#### 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p290-t186 pages=290 -->
-54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11284,10 +11061,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (30,7 %)
 
-#### 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p290-t516 pages=290 -->
-55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11304,10 +11079,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (11,1 %)
 
-#### 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p291-t186 pages=291 -->
-56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11321,10 +11094,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (10,7 %)
 
-#### 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p291-t466 pages=291 -->
-57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11341,10 +11112,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (11,0 %)
 
-#### 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p292-t186 pages=292 -->
-58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11358,10 +11127,8 @@ SYNTHÈSE ACTION 11
 
 #### ACTION (1,1 %)
 
-#### 59 – Surcoûts liés aux engagements opérationnels - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p292-t512 pages=292 -->
-59 – Surcoûts liés aux engagements opérationnels - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : 59 – Surcoûts liés aux engagements opérationnels - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11377,10 +11144,8 @@ Total 300 000 000 300 000 000 0 0
 
 #### ACTION (2,3 %)
 
-#### 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
-
 <!-- tableau id=p293-t172 pages=293 -->
-60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
+- **Titre** : 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11394,10 +11159,8 @@ Total 300 000 000 300 000 000 0 0
 
 #### ACTION (1,1 %)
 
-#### 61 – Action sociale, chômage et pensions
-
 <!-- tableau id=p293-t414 pages=293 -->
-61 – Action sociale, chômage et pensions
+- **Titre** : 61 – Action sociale, chômage et pensions
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11413,10 +11176,8 @@ Total 300 000 000 300 000 000 0 0
 
 #### ACTION (0,2 %)
 
-#### 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
-
 <!-- tableau id=p294-t186 pages=294 -->
-62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
+- **Titre** : 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11430,10 +11191,8 @@ Total 300 000 000 300 000 000 0 0
 
 #### ACTION (0,1 %)
 
-#### 63 – Restructurations - RH
-
 <!-- tableau id=p294-t427 pages=294 -->
-63 – Restructurations - RH
+- **Titre** : 63 – Restructurations - RH
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11446,10 +11205,8 @@ Total 300 000 000 300 000 000 0 0
 
 #### ACTION (1,5 %)
 
-#### 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
-
 <!-- tableau id=p294-t680 pages=294 -->
-64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
+- **Titre** : 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11466,10 +11223,8 @@ Total 300 000 000 300 000 000 0 0
 
 #### ACTION (0,5 %)
 
-#### 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant"
-
 <!-- tableau id=p295-t288 pages=295 -->
-65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant"
+- **Titre** : 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11483,10 +11238,8 @@ Total 300 000 000 300 000 000 0 0
 
 #### ACTION (0,2 %)
 
-#### 66 – Rayonnement et contribution extérieure
-
 <!-- tableau id=p295-t530 pages=295 -->
-66 – Rayonnement et contribution extérieure
+- **Titre** : 66 – Rayonnement et contribution extérieure
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11503,10 +11256,8 @@ Total 300 000 000 300 000 000 0 0
 
 #### ACTION (2,3 %)
 
-#### 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
-
 <!-- tableau id=p296-t186 pages=296 -->
-67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
+- **Titre** : 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -11523,10 +11274,8 @@ Total 300 000 000 300 000 000 0 0
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p297-t199 pages=297 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11565,10 +11314,8 @@ La SCSP du SHOM est stable en 2027. La SCI évolue (+4,7 M€ en AE et +0,3 M€
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p298-t244 pages=298 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11582,10 +11329,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p298-t498 pages=298 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -11654,10 +11399,9 @@ L’année 2027 sera marquée par :
 
 L’établissement ne bénéficie pas de financement au titre du plan de relance pour l’année 2027.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p300-t271 pages=300 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p300-t271 pages=300 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11684,7 +11428,9 @@ La subvention pour charges de service public (SCSP) reste stable par rapport à 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p301-t172 pages=301 unite="(en ETPT)" -->
+<!-- tableau id=p301-t172 pages=301 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 263 | 263 |
@@ -11716,10 +11462,9 @@ L’année 2027 sera consacrée à la poursuite de son programme de performance 
 
 Le musée ne bénéficie pas de financement au titre du plan de relance pour l’année 2027.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p302-t192 pages=302 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p302-t192 pages=302 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11741,7 +11486,9 @@ La subvention pour charges d’investissement (SCI) du musée de l’air et de l
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p302-t555 pages=302 unite="(en ETPT)" -->
+<!-- tableau id=p302-t555 pages=302 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 111 | 111 |
@@ -11771,10 +11518,9 @@ L’année 2027 sera consacrée au lancement des travaux d’extension des rése
 
 Le musée ne bénéficie pas de financement au titre du plan de relance pour l’année 2027.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p303-t557 pages=303 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p303-t557 pages=303 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11797,7 +11543,9 @@ Le montant de la subvention pour charges de service public (SCSP) est constant p
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p304-t240 pages=304 unite="(en ETPT)" -->
+<!-- tableau id=p304-t240 pages=304 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 178 | 178 |
@@ -11832,10 +11580,9 @@ L’année 2027 sera consacrée à la poursuite du renforcement de la sûreté-s
 
 Le musée ne bénéficie pas de financement au titre du plan de relance pour l’année 2027.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p305-t298 pages=305 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p305-t298 pages=305 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11858,7 +11605,9 @@ Le montant de la subvention pour charges de service public (SCSP) du musée nati
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p306-t172 pages=306 unite="(en ETPT)" -->
+<!-- tableau id=p306-t172 pages=306 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 132 | 127 |
@@ -11904,10 +11653,9 @@ L’établissement poursuit par ailleurs son programme d’investissement en inf
 
 L’établissement ne bénéficie pas de financement au titre du plan de relance pour l’année 2027.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p307-t506 pages=307 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p307-t506 pages=307 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11935,7 +11683,9 @@ La subvention pour charges de service public (SCSP) du SHOM au PLF 2027 est cons
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p308-t214 pages=308 unite="(en ETPT)" -->
+<!-- tableau id=p308-t214 pages=308 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 575 | 580 |
@@ -12033,7 +11783,7 @@ L’objectif reflète l’une des missions principales du programme 146, dédié
 #### 1.1 – Taux de réalisation des opérations d’armement
 
 <!-- tableau id=p313-t493 pages=313 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12075,7 +11825,7 @@ Les cibles sont ambitieuses mais accessibles car elles ont déjà été ponctuel
 #### 1.2 – Evolution annuelle moyenne des délais de réalisation des opérations d'armement principales
 
 <!-- tableau id=p314-t630 pages=314 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12100,7 +11850,7 @@ Le programme 146 conserve l’objectif relatif à l’évolution des délais de 
 #### 1.3 – Taux de progression du lancement des nouveaux programmes en coopération
 
 <!-- tableau id=p315-t303 pages=315 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12133,7 +11883,7 @@ L’objectif d’efficience maximale de la dépense d’équipement des forces m
 #### 2.1 – Efficience du processus de paiement
 
 <!-- tableau id=p316-t191 pages=316 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12155,7 +11905,7 @@ La trajectoire budgétaire inscrite dans la loi de programmation militaire 2024-
 #### 2.2 – Evolution annuelle moyenne des devis des opérations d'armement principales
 
 <!-- tableau id=p316-t506 pages=316 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12181,10 +11931,8 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxim
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p318-t267 pages=318-321 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12367,10 +12115,8 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- p. 321 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 321 -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p321-t310 pages=321-324 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12556,10 +12302,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 325 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 325 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p325-t236 pages=325 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -12581,10 +12325,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 30 274 770 730 | 45 000 000 | 32 404 068 881 | 45 000 000 |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p325-t587 pages=325-326 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -12616,10 +12358,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p327-t254 pages=327-330 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12740,7 +12480,7 @@ Répartition des crédits par OS - AE 2027 Répartition des crédits par OS - CP
 <!-- /tableau -->
 
 <!-- tableau id=p331-t294 pages=331 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12776,7 +12516,7 @@ Répartition des crédits par OS - AE 2027 Répartition des crédits par OS - CP
 <!-- entete-page: 332 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p332-t140 pages=332 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
 
 | Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Total AE total AE affectées sur TF | Engagement 2027 sur TF | AEANE 2027 | Évolution AEANE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12789,7 +12529,7 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
 <!-- /tableau -->
 
 <!-- tableau id=p332-t295 pages=332 -->
-TABLEAU DES FdC-AdP (EN €)
+- **Titre** : TABLEAU DES FdC-AdP (EN €)
 
 | OS | Prévisions crédits 2027 AE | Prévisions crédits 2027 CP |
 | --- | --- | --- |
@@ -12811,20 +12551,16 @@ TABLEAU DES FdC-AdP (EN €)
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p333-t296 pages=333 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 75 926 790 163 | 0 | 89 891 037 976 | 23 132 955 012 | 91 611 498 376 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p333-t413 pages=333 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -12845,10 +12581,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 #### ACTION (15,4 %)
 
-#### 06 – Dissuasion
-
 <!-- tableau id=p334-t213 pages=334 -->
-06 – Dissuasion
+- **Titre** : 06 – Dissuasion
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -12894,7 +12628,7 @@ III - Aspects industriels et commerciaux
 Maître d’œuvre industriel du programme missile : ArianeGroup. Sur le plan industriel, ce programme a des liens avec l’activité lanceurs spatiaux civils de la famille Ariane, ces derniers étant aussi fabriqués par ArianeGroup.
 
 <!-- tableau id=p335-t261 pages=335 -->
-IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -12910,7 +12644,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 <!-- /tableau -->
 
 <!-- tableau id=p335-t481 pages=335 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opération s | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12923,7 +12657,7 @@ Dans sa logique incrémentale, le programme M51 prévoit que les lots livrés fa
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p335-t660 pages=335 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12932,7 +12666,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p335-t738 pages=335 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -12978,7 +12712,7 @@ Le programme « Adaptation M51 des SNLE » a consisté à adapter les sous-marin
 - l’adaptation au M51 du centre d’entraînement des forces sous-marines.
 
 <!-- tableau id=p336-t591 pages=336 -->
-II - Cible
+- **Titre** : II - Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -12995,7 +12729,7 @@ La maîtrise d’œuvre est assurée par Naval Group avec comme principal sous-t
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p337-t167 pages=337 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13009,7 +12743,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p337-t352 pages=337 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13021,7 +12755,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p337-t476 pages=337 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13030,7 +12764,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p337-t568 pages=337 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagement 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -13039,7 +12773,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p337-t660 pages=337 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13064,7 +12798,7 @@ V – ASPECTS FINANCIERS
 Cette sous-action concerne la rénovation à mi-vie du missile ASMPA, dont la réalisation a été lancée en 2016 et dont la mise en service opérationnel a été prononcée fin 2023. La livraison des missiles rénovés se poursuit.
 
 <!-- tableau id=p338-t298 pages=338 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -13078,7 +12812,7 @@ Le maître d’œuvre industriel est MBDA France. Les principaux sous-traitants 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p338-t492 pages=338 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13089,7 +12823,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p338-t636 pages=338 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13100,7 +12834,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p338-t755 pages=338 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13112,7 +12846,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 339 -->
 
 <!-- tableau id=p339-t181 pages=339 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -13121,7 +12855,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p339-t286 pages=339 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13156,7 +12890,7 @@ Les travaux sont confiés à la direction des applications militaires du CEA (CE
 III – ASPECTS FINANCIERS
 
 <!-- tableau id=p340-t167 pages=340 -->
-3.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 3.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13246,7 +12980,7 @@ Pour le domaine de la composante océanique, les industriels concernés sont pri
 Pour les infrastructures dédiées à la composante aéroportée, les travaux sont réalisés sous maîtrise d’ouvrage du service d’infrastructure de la défense (SID). IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p341-t539 pages=341 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13266,7 +13000,7 @@ Les échéanciers sont classifiés
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p342-t167 pages=342 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13278,7 +13012,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p342-t300 pages=342 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -13288,7 +13022,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p342-t406 pages=342 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13346,7 +13080,7 @@ Pour l’ASMPA, les travaux sont réalisés sous maîtrise d’œuvre MBDA Franc
 Pour les transports spéciaux, les travaux sont réalisés sous maîtrise d’œuvre des fournisseurs des véhicules, dont INEO Défense (groupe Bouygues).
 
 <!-- tableau id=p343-t618 pages=343 -->
-III – ASPECTS FINANCIERS 3.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : III – ASPECTS FINANCIERS 3.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13356,7 +13090,7 @@ III – ASPECTS FINANCIERS 3.1 - Autorisations d’engagement et crédits de pai
 <!-- /tableau -->
 
 <!-- tableau id=p343-t724 pages=343 -->
-3.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 3.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -13368,7 +13102,7 @@ III – ASPECTS FINANCIERS 3.1 - Autorisations d’engagement et crédits de pai
 <!-- entete-page: 344 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p344-t140 pages=344 -->
-3.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 3.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13426,7 +13160,7 @@ Les travaux relevant des techniques nucléaires sont confiés à la direction de
 Les travaux liés aux infrastructures sont confiés au Service d’Infrastructure de la Défense (SID). Le directeur technique du réseau est le CND.
 
 <!-- tableau id=p345-t220 pages=345 -->
-III - CALENDRIER - DATES CLÉS
+- **Titre** : III - CALENDRIER - DATES CLÉS
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13444,7 +13178,7 @@ III - CALENDRIER - DATES CLÉS
 <!-- /tableau -->
 
 <!-- tableau id=p345-t516 pages=345 -->
-IV – ASPECTS FINANCIERS 4.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : IV – ASPECTS FINANCIERS 4.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13467,7 +13201,7 @@ Les affectations prévues en 2027 couvrent la poursuite de la phase de préparat
 <!-- entete-page: 346 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p346-t140 pages=346 -->
-4.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 4.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13504,7 +13238,7 @@ La sous-action regroupe les travaux et opérations visant à renouveler les sous
 Le programme SNLE 3G, classe L’Invincible, vise à remplacer les quatre SNLE type « Le Triomphant » au-delà de l’horizon 2035. Le nouveau SNLE sera conçu pour pouvoir embarquer les incréments futurs du missile M51 et répondre à l’évolution à venir de la menace, en particulier en matière de discrétion.
 
 <!-- tableau id=p346-t686 pages=346 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériel s | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -13519,7 +13253,7 @@ III - Aspects industriels et commerciaux
 Les principaux industriels concernés sont Naval Group et TechnicAtome.
 
 <!-- tableau id=p347-t208 pages=347 -->
-IV - CALENDRIER - DATES CLÉS
+- **Titre** : IV - CALENDRIER - DATES CLÉS
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13531,7 +13265,7 @@ IV - CALENDRIER - DATES CLÉS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p347-t370 pages=347 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13540,7 +13274,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p347-t462 pages=347 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -13549,7 +13283,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p347-t554 pages=347 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13567,10 +13301,8 @@ Les engagements prévus en 2027 couvrent la poursuite des travaux de réalisatio
 
 #### ACTION (7,4 %)
 
-#### 07 – Commandement et maîtrise de l'information
-
 <!-- tableau id=p348-t172 pages=348 -->
-07 – Commandement et maîtrise de l'information
+- **Titre** : 07 – Commandement et maîtrise de l'information
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -13599,7 +13331,7 @@ Les activités réalisées au titre du PEM « Cloud Projetable » visent à four
 Pour accélérer la fourniture d’une première capacité aux armées et obtenir rapidement un retour d’expérience, les éléments fournis prendront dans un premier temps la forme d’extensions aux modules projetables SIA. Par la suite, le PEM « Cloud Projetable » portera la définition et l’approvisionnement de clouds de combat dont l’objectif est de porter la numérisation au plus près des capteurs et effecteurs.
 
 <!-- tableau id=p348-t736 pages=348 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -13618,7 +13350,7 @@ Afin de bénéficier des feuilles de route industrielles civiles, il est visé l
 IV – CALENDRIER – DATES CLÉS – ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p349-t389 pages=349 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13633,11 +13365,11 @@ Suite à la priorisation des besoins, un 1er incrément ayant la forme d’une e
 | Équipements « augmentation matériels » | Commandes | 1 lot | 1 lot | 1 lot | 3 lots | 6 lots* |
 | › | Livraisons |  | 1 lot | 2 lot | 3 lots | 6 lots* |
 
-* le jalon de commande indiqué correspond aux premières commandes d’équipements et le jalon de livraison à la dernière livraison d’équipements. Les lots sont désormais annuels et leur contenu exact est figé en comité de pilotage de l’opération conformément aux principes de délégations actés.
+- **Note** : * le jalon de commande indiqué correspond aux premières commandes d’équipements et le jalon de livraison à la dernière livraison d’équipements. Les lots sont désormais annuels et leur contenu exact est figé en comité de pilotage de l’opération conformément aux principes de délégations actés.
 <!-- /tableau -->
 
 <!-- tableau id=p349-t703 pages=349 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13658,7 +13390,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p350-t206 pages=350 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13726,7 +13458,7 @@ II – Cible
 <!-- entete-page: 352 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p352-t146 pages=352 -->
-Étape 3
+- **Titre** : Étape 3
 
 | Matériels › Contrôles locaux d’aérodromes (CLA) Étape 4 phase 2 Matériels | Initiale › 31 Initiale | Actuelle › 26 Actuelle | Raison de la modification › Mis en cohérence avec les décisions de la LPM 2014-2019 Raison de la modification |
 | --- | --- | --- | --- |
@@ -13737,7 +13469,7 @@ II – Cible
 <!-- /tableau -->
 
 <!-- tableau id=p352-t295 pages=352 -->
-Étape 5 incrément 22
+- **Titre** : Étape 5 incrément 22
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -13754,7 +13486,7 @@ Maîtrise d’œuvre système SCCOA : Thales (radars, systèmes de surveillance,
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p352-t552 pages=352 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13764,7 +13496,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p352-t649 pages=352-353 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13801,7 +13533,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 353 -->
 
 <!-- tableau id=p353-t305 pages=353 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13814,7 +13546,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p353-t489 pages=353 -->
-L’affectation portera sur des adaptations diverses des installations liées au dispositif d’armement SCCOA. 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : L’affectation portera sur des adaptations diverses des installations liées au dispositif d’armement SCCOA. 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -13827,7 +13559,7 @@ L’affectation portera sur des adaptations diverses des installations liées au
 <!-- /tableau -->
 
 <!-- tableau id=p353-t660 pages=353-354 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13901,7 +13633,7 @@ Cette sous-action comprend également :
 - les travaux de traitement des obsolescences urgentes dont les travaux urgents de rénovation de la capacité appui-feu ATLAS et de maintien de la capacité de commandement avec SICS v1.
 
 <!-- tableau id=p355-t245 pages=355 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels › Brigades Interarmes (BIA) numérisées › Nouveaux kits de numérisation et | Initiale › 5 (incluant 1 496 kits) | Actuelle › 5 (incluant 1 342 kits) | Raison de la modification › Mise en cohérence avec les décisions de la LPM 2014-2019. › Lancement de l’incrément 2 de C-NUMTACT en juillet 2021. La cible |
 | --- | --- | --- | --- |
@@ -13918,7 +13650,7 @@ II – Cible
 Dans cette sous action interviennent la plupart des industriels français du domaine des SIC terre : Thales SIX GTS, Airbus DS, Safran Électronics & Defence, Cap Gemini, Miccavionics Defense Systems, Éviden (ATOS), NEXTER Systems et ARQUUS.
 
 <!-- tableau id=p355-t594 pages=355 -->
-IV – CALENDRIER – DATES CLÉS – ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLÉS – ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13934,7 +13666,7 @@ Le lancement de l’incrément 3 a pu être anticipé fin 2024.
 <!-- entete-page: 356 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p356-t140 pages=356 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13958,7 +13690,7 @@ Le calendrier des livraisons a été réaménagé compte tenu notamment d’une 
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p356-t438 pages=356 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13968,7 +13700,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p356-t543 pages=356 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -13978,7 +13710,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p356-t649 pages=356 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14014,7 +13746,7 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’opération GEODE 4D vise à renforcer les capacités d’élaboration des données géographiques et les capacités d’exploitation combinée des différentes données d’environnement géophysique (géographie, hydrographie, océanographie et météorologie : GHOM). Elle inclut le développement d’un système d’information (SI) d’environnement géophysique et la production de données géographiques.
 
 <!-- tableau id=p357-t482 pages=357 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14028,7 +13760,7 @@ La réalisation du cœur du système d’environnement géophysique GEODE 4D (SI
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p357-t707 pages=357 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14043,7 +13775,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- entete-page: 358 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p358-t181 pages=358 -->
-Le lancement de l’étape 2 est décalé en 2027, la feuille de route et la consolidation des besoins n’étant pas finalisées. 4.2 - Échéancier commandes-livraisons
+- **Titre** : Le lancement de l’étape 2 est décalé en 2027, la feuille de route et la consolidation des besoins n’étant pas finalisées. 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14052,7 +13784,7 @@ Le lancement de l’étape 2 est décalé en 2027, la feuille de route et la con
 <!-- /tableau -->
 
 <!-- tableau id=p358-t305 pages=358 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14061,7 +13793,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p358-t411 pages=358 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -14070,7 +13802,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p358-t503 pages=358 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14119,7 +13851,7 @@ Elle intègre des évolutions des capacités d’expérimentation de bout en bou
 Décidée par la LPM 2024-2030, cette opération a pour objet l’acquisition de capacités de petits drones et de munitions télé-opérées, dans une approche incrémentale permettant d’exploiter les améliorations technologiques à cycles courts.
 
 <!-- tableau id=p359-t664 pages=359 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14162,7 +13894,7 @@ Simulation massive : l’organisation industrielle sera connue lors du lancement
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p361-t167 pages=361 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Références initiales | Actuelles |
 | --- | --- | --- | --- |
@@ -14176,7 +13908,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p361-t387 pages=361 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14225,7 +13957,7 @@ Une affectation est prévue en 2027 pour le PEM Drones de contact correspondant 
 <!-- /tableau -->
 
 <!-- tableau id=p362-t419 pages=362 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14299,7 +14031,7 @@ Environnement SIA L’activité « environnement SIA » (pour le périmètre com
 <!-- entete-page: 364 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p364-t140 pages=364 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Livrables | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14313,7 +14045,7 @@ La cible du programme ARCADIA C2 sera définie au moment de son lancement en ré
 La majorité des travaux logiciels sont assurées par un groupement industriel (cotraitance SOPRA-STERIA et THALES).
 
 <!-- tableau id=p364-t378 pages=364 -->
-IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14325,7 +14057,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 <!-- /tableau -->
 
 <!-- tableau id=p364-t511 pages=364 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2025 | 2025 | 2026 | Après 2026 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14339,7 +14071,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p364-t649 pages=364 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14355,7 +14087,7 @@ Les autorisations d’engagement (hors TF) permettent de couvrir le maintien en 
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 365 -->
 
 <!-- tableau id=p365-t140 pages=365 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -14364,7 +14096,7 @@ Les autorisations d’engagement (hors TF) permettent de couvrir le maintien en 
 <!-- /tableau -->
 
 <!-- tableau id=p365-t232 pages=365 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14415,7 +14147,7 @@ Elle s’appuie sur certains objets à devis :
 - ACACIA (chiffreur de message) et Crocus Haut Débit (chiffreur IP) lancés en 2026. L’activité CYBER Environnement a été lancée en 2024 pour assurer le pilotage en flux des objets visant à construire la capacité CYBER dans les domaines de cyberprotection et de lutte informatique. Cyber Environnement porte également la réalisation des capacités transverses telle que l’entraînement.
 
 <!-- tableau id=p366-t286 pages=366 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14430,7 +14162,7 @@ L’acquisition de moyens techniques pour la lutte informatique défensive (MTLI
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p366-t528 pages=366 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14438,7 +14170,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p366-t599 pages=366 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14456,7 +14188,7 @@ Les chiffreurs IP correspondent aux objets à devis ORCHIS et CROCUS. L’avance
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p367-t167 pages=367 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14470,7 +14202,7 @@ V – ASPECTS FINANCIERS
 L’affectation correspond au lancement des objets à devis 2027, soit de nouvelles capacités dans le domaine du chiffre (chiffrement de messages et chiffreurs IP haut débit). Les engagements hors tranche fonctionnelle sur AOA correspondent aux opérations de maintien en condition opérationnelle et d’évolution du système de chiffrement ACID. Les engagements hors tranche fonctionnelle sur l’opération CYBER correspondent aux objets à flux.
 
 <!-- tableau id=p367-t378 pages=367 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -14479,7 +14211,7 @@ L’affectation correspond au lancement des objets à devis 2027, soit de nouvel
 <!-- /tableau -->
 
 <!-- tableau id=p367-t470 pages=367 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14525,7 +14257,7 @@ Le deuxième incrément de GESA a été lancé en novembre 2024 pour la réalisa
 L’opération Liaisons de données tactiques (LDT) lancée en préparation en 2025 vise à assurer la cohérence d’ensemble des LDT, incluant la participation française au projet européen MIDS (multifunctional information distribution system) et le lancement d’un nouveau programme en coopération avec les USA. Le lancement en réalisation du premier incrément est prévu en 2027.
 
 <!-- tableau id=p368-t598 pages=368 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14550,7 +14282,7 @@ Dans le cadre de la ligne à flux LDT, le MCO et la maîtrise technique du MIDS 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p369-t260 pages=369 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14561,7 +14293,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le calendrier du PEM LDT sera défini à son lancement en réalisation.
 
 <!-- tableau id=p369-t389 pages=369 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14577,7 +14309,7 @@ Le calendrier du PEM LDT sera défini à son lancement en réalisation.
 L’échéancier commandes-livraisons du PEM LDT sera défini à son lancement en réalisation.
 
 <!-- tableau id=p369-t595 pages=369 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14593,7 +14325,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- entete-page: 370 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p370-t140 pages=370 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -14603,7 +14335,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p370-t254 pages=370 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14651,7 +14383,7 @@ Cette étape a aussi augmenté les capacités des communications aéroterrestres
 L’opération « Programme intégration CONTACT » (PIC) a pour enjeu l’intégration des équipements du programme CONTACT sur des véhicules non SCORPION de l’armée de terre de deux brigades interarmes. L’enjeu est de permettre aux unités terrestres, agissant au sein des groupements tactiques interarmes SCORPION équipés nativement de CONTACT, de bénéficier des capacités de communication sans rupture d’interopérabilité. Du fait des évolutions de la feuille de route CONTACT, le lancement de l’incrément 3 du programme PIC a été reporté en 2026.
 
 <!-- tableau id=p371-t570 pages=371 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | + | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- |
@@ -14680,7 +14412,7 @@ L’opération PIC est conduite par les maîtres d’œuvre industriels des véh
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p372-t274 pages=372 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14697,7 +14429,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le calendrier de l’incrément 3 du programme intégration CONTACT sera défini lors du lancement en réalisation.
 
 <!-- tableau id=p372-t540 pages=372 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14735,7 +14467,7 @@ Les échéanciers des commandes et livraisons de l’incrément 3 du PEM PIC ser
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p373-t377 pages=373 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14745,7 +14477,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p373-t482 pages=373 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -14755,7 +14487,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p373-t588 pages=373 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14810,7 +14542,7 @@ Le programme CELESTE a été lancé en phase de préparation en 2019. L’incré
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 375 -->
 
 <!-- tableau id=p375-t140 pages=375 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14832,7 +14564,7 @@ Pour l’incrément 0, la réalisation du système a été confiée à la socié
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p375-t502 pages=375 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14853,7 +14585,7 @@ L’incrément 0 du programme CELESTE prévoit la réalisation d’un premier sy
 4.2 - Échéancier commandes-livraisons
 
 <!-- tableau id=p376-t181 pages=376 -->
-La cible du système CERES a été atteinte. L’échéancier de commande/livraison de CELESTE est le suivant :
+- **Titre** : La cible du système CERES a été atteinte. L’échéancier de commande/livraison de CELESTE est le suivant :
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14866,7 +14598,7 @@ La cible du système CERES a été atteinte. L’échéancier de commande/livrai
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p376-t337 pages=376 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14878,7 +14610,7 @@ V – ASPECTS FINANCIERS
 L’affectation sur CELESTE en 2027 couvre les besoins en capteurs complémentaires qui feront l’objet de l’incrément 2.
 
 <!-- tableau id=p376-t482 pages=376 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -14888,7 +14620,7 @@ L’affectation sur CELESTE en 2027 couvre les besoins en capteurs complémentai
 <!-- /tableau -->
 
 <!-- tableau id=p376-t588 pages=376 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14935,7 +14667,7 @@ Enfin, le maintien en condition opérationnelle des moyens SATCOM comprend le ma
 <!-- entete-page: 378 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p378-t127 pages=378 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels › SYRACUSE IV segment spatial | Initiale › 2 satellites* | Actuelle › 2 satellites | Raison de la modification › Ajout d’un 3e satellite en LPM 2019-2025 Suppression du 3e satellite en LPM 2024-2030 : adaptation de la cible au besoin |
 | --- | --- | --- | --- |
@@ -14959,7 +14691,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Tous les jalons précédents étant franchis, le calendrier de l’opération SYRACUSE IV sera complété après le lancement des incréments ultérieurs.
 
 <!-- tableau id=p378-t547 pages=378 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14980,7 +14712,7 @@ L’échéancier de la commande NEXUS, exprimé en semestre, correspond à un ab
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p379-t167 pages=379 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14993,7 +14725,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p379-t314 pages=379 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -15006,7 +14738,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p379-t461 pages=379 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15073,7 +14805,7 @@ Le programme IRIS a été lancé en préparation en 2019. Le lancement en réali
 Les autres opérations couvrent notamment l’ensemble des activités connexes au domaine de l’observation satellitaire, telles que le MCO des segments utilisateurs.
 
 <!-- tableau id=p380-t744 pages=380 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15101,7 +14833,7 @@ L’organisation industrielle pour la réalisation des satellites optiques et du
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p381-t369 pages=381 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15119,7 +14851,7 @@ Le décalage du lancement de la mise en orbite de CSO-3 est lié au changement d
 Le calendrier du programme IRIS sera défini au moment de son lancement en réalisation.
 
 <!-- tableau id=p381-t588 pages=381 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15138,7 +14870,7 @@ L’échéancier commandes-livraisons du programme IRIS sera défini au lancemen
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p382-t167 pages=382 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15150,7 +14882,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p382-t309 pages=382 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -15161,7 +14893,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p382-t450 pages=382 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15210,7 +14942,7 @@ L’incrément 2 est découpé en deux sous-incréments. L’incrément 2.1, lan
 <!-- entete-page: 384 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p384-t140 pages=384 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15234,7 +14966,7 @@ L’organisation industrielle des incréments ultérieurs du programme sera déf
 IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p384-t501 pages=384 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15254,7 +14986,7 @@ Le lancement en réalisation de l’incrément 2.1 a été effectué en octobre 
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 385 -->
 
 <!-- tableau id=p385-t140 pages=385 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15278,7 +15010,7 @@ Le lancement en réalisation de l’incrément 2.1 a été effectué en octobre 
 Les échéanciers des incréments ultérieurs du programme seront définis à leur lancement en réalisation.
 
 <!-- tableau id=p385-t428 pages=385 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15288,7 +15020,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p385-t561 pages=385 -->
-L’affectation 2027 couvre les besoins associés à l’incrément 3. 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : L’affectation 2027 couvre les besoins associés à l’incrément 3. 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagement 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -15297,7 +15029,7 @@ L’affectation 2027 couvre les besoins associés à l’incrément 3. 5.2 – T
 <!-- /tableau -->
 
 <!-- tableau id=p385-t653 pages=385 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | RàP à fin 2025 | Engagements › Eng 2026 | Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15333,7 +15065,7 @@ L’opération OMEGA (opération de modernisation des équipements GNSS (global 
 L’incrément 3 concerne notamment les récepteurs terrestres de classe 2 et 3 ainsi qu’un système d’information permettant la gestion des récepteurs.
 
 <!-- tableau id=p386-t521 pages=386 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15366,7 +15098,7 @@ Premier prototype de récepteur bi-constellation 2027 juillet 2023
 Lancement du troisième incrément de réalisation 2027 -
 
 <!-- tableau id=p387-t311 pages=387 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15379,7 +15111,7 @@ Le décalage des commandes des récepteurs utilisant les services ouverts GPS et
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p387-t476 pages=387 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15390,7 +15122,7 @@ V – ASPECTS FINANCIERS
 L’affectation prévue en 2027 couvre les besoins associés à l’incrément 3.
 
 <!-- tableau id=p387-t603 pages=387 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -15402,7 +15134,7 @@ L’affectation prévue en 2027 couvre les besoins associés à l’incrément 3
 <!-- entete-page: 388 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p388-t140 pages=388 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15437,7 +15169,7 @@ Divers PEM Contient notamment les activités MELCHIOR (stations déployables en 
 II – Cible
 
 <!-- tableau id=p389-t154 pages=389 -->
-La cible de l’incrément 0 de l’opération RADIO HF FUTURE lancé en 2025 est la suivante :
+- **Titre** : La cible de l’incrément 0 de l’opération RADIO HF FUTURE lancé en 2025 est la suivante :
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15455,7 +15187,7 @@ Divers PEM : Le maître d’œuvre industriel de l’opération MELCHIOR est Tha
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p389-t421 pages=389 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations › Radio HF Future | Évènements › Lancement de la réalisation incrément 0 | Dates › 2025 | Références initiales › 2024 |
 | --- | --- | --- | --- |
@@ -15467,7 +15199,7 @@ Le lancement en réalisation de l’incrément 1 de Radio HF Future a été déc
 ###### 4.2 - Échéancier commandes-livraisons
 
 <!-- tableau id=p389-t584 pages=389 -->
-L’échéancier de l’incrément 0 de l’opération RADIO HF FUTURE lancé en 2025 est le suivant :
+- **Titre** : L’échéancier de l’incrément 0 de l’opération RADIO HF FUTURE lancé en 2025 est le suivant :
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15479,7 +15211,7 @@ L’échéancier de l’incrément 0 de l’opération RADIO HF FUTURE lancé en
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p389-t708 pages=389 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15492,7 +15224,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: 390 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p390-t140 pages=390 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -15502,7 +15234,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p390-t246 pages=390 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15538,7 +15270,7 @@ L’acquisition de ces aéronefs a pour objectif de disposer d’une capacité c
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 391 -->
 
 <!-- tableau id=p391-t140 pages=391 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15552,7 +15284,7 @@ Le contrat de réalisation a été confié à Sabena Technics et Thales Defence 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER
 
 <!-- tableau id=p391-t344 pages=391 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15562,7 +15294,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER
 <!-- /tableau -->
 
 <!-- tableau id=p391-t456 pages=391 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15577,7 +15309,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p391-t607 pages=391 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15586,7 +15318,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p391-t699 pages=391 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -15598,7 +15330,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: 392 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p392-t140 pages=392 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15624,7 +15356,7 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE CUGE (capacité universelle 
 Cette opération vise à remplacer les capacités en renseignement d’origine électromagnétique (ROEM) aéroportées en remplacement des Transall Gabriel, retirés du service en 2022. Chaque système ARCHANGE (Avions de Renseignement d’origine électromagnétique à CHArge utile de Nouvelle GEnération) est constitué d’un segment aéroporté et d’un segment sol. Cette capacité est complétée par un système de formation et d’entraînement.
 
 <!-- tableau id=p392-t619 pages=392 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15641,7 +15373,7 @@ Le marché de réalisation a été confié à un groupement industriel constitu�
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p393-t167 pages=393 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15650,7 +15382,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p393-t251 pages=393 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15659,7 +15391,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p393-t389 pages=393 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15668,7 +15400,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p393-t495 pages=393 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -15677,7 +15409,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p393-t586 pages=393 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15716,7 +15448,7 @@ Cette capacité vise à répondre rapidement au besoin de systèmes de drones MA
 L’objectif principal de l’opération est de disposer à l’horizon 2030 d’une capacité de drones MALE pouvant être employée de manière souveraine et sans contraintes sur les zones d’intérêt pour effectuer des missions de type ISTAR (Intelligence, Surveillance, Target Acquisition and Reconnaissance) et de neutralisation d’objectifs militaires. Le MALE Européen a ainsi vocation à succéder progressivement au MALE REAPER. Cette opération est menée en coopération avec l’Allemagne, l’Italie et l’Espagne, par l’intermédiaire de l’organisation conjointe de coopération en matière d’armement (OCCAr). Cette opération couvre également le développement d’une solution souveraine (MALE de théâtre).
 
 <!-- tableau id=p394-t690 pages=394 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15742,7 +15474,7 @@ MALE REAPER : L’acquisition de drones MALE Reaper est réalisée selon la proc
 MALE EUROPEEN : Le maître d’œuvre du système de drones MALE européen est Airbus Defence & Space GmbH (Airbus Allemagne), qui est le titulaire du contrat de réalisation passé par l’OCCAr au nom de la France, l’Allemagne, l’Italie et l’Espagne. IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p395-t433 pages=395 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15758,7 +15490,7 @@ MALE EUROPEEN : Le maître d’œuvre du système de drones MALE européen est A
 Concernant le MALE européen, les tensions industrielles au sein du consortium génèrent des retards sur les jalons de développement, repoussant ainsi à ce stade la date pressentie de première livraison au-delà de 2035 justifiant notamment la décision d’abandon du programme.
 
 <!-- tableau id=p395-t637 pages=395 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15783,7 +15515,7 @@ Le programme SDT étudie la possibilité d’acquérir d’autres systèmes pour
 Le besoin militaire de la capacité MALE de théâtre a été réorienté pour saisir l’opportunité liée à l’émergence d’une filière de drones de théâtre de moindre coût.
 
 <!-- tableau id=p396-t220 pages=396 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15797,7 +15529,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p396-t397 pages=396 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -15810,7 +15542,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p396-t560 pages=396 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15869,7 +15601,7 @@ Afin d’accueillir les aéronefs E-2D Advanced HAWKEYE à l’horizon fin 2027,
 <!-- entete-page: 398 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p398-t140 pages=398 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15892,7 +15624,7 @@ L’étape 1 de l’opération d’infrastructure concernant le bâtiment qui ac
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p398-t603 pages=398 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations › HAWKEYE : Mise à niveau | Événements › Commande de la rénovation ESM › Commande de la mise à niveau OACI de l’avionique a minima | Dates › 2012 novembre 2015 | Références initiales › 2012 novembre 2015 |
 | --- | --- | --- | --- |
@@ -15906,7 +15638,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 399 -->
 
 <!-- tableau id=p399-t140 pages=399 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15929,7 +15661,7 @@ Le décalage en 2027 de la dernière mise à niveau E-2C est dû à la replanifi
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p399-t441 pages=399 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15940,7 +15672,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p399-t582 pages=399 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -15951,7 +15683,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p399-t717 pages=399-400 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16021,7 +15753,7 @@ La cible de l’opération ROEM stratégique est confidentielle.
 ###### ROEM TACTIQUE
 
 <!-- tableau id=p401-t208 pages=401 -->
-La cible du 1er incrément phase B du système interarmées ROEM tactique, lancé en 2020, est la suivante :
+- **Titre** : La cible du 1er incrément phase B du système interarmées ROEM tactique, lancé en 2020, est la suivante :
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -16054,7 +15786,7 @@ La maîtrise d’œuvre du système tactique de ROEM interarmées est confiée �
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p401-t563 pages=401 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations › ROEM stratégique | Événements › Lancement en réalisation du 6e incrément | Dates juillet 2023 | Références initiales › 2023 |
 | --- | --- | --- | --- |
@@ -16064,7 +15796,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p401-t682 pages=401 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16081,7 +15813,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p402-t167 pages=402 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16095,7 +15827,7 @@ V – ASPECTS FINANCIERS
 L’affectation prévue pour le ROEM stratégique couvre le renouvellement d’un capteur.
 
 <!-- tableau id=p402-t327 pages=402 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -16105,7 +15837,7 @@ L’affectation prévue pour le ROEM stratégique couvre le renouvellement d’u
 <!-- /tableau -->
 
 <!-- tableau id=p402-t433 pages=402 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16168,7 +15900,7 @@ Les E-3F devront être retirés du service au plus tard en 2035. L’activité v
 <!-- entete-page: 404 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p404-t140 pages=404 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification › L’opération SDCA rénovation avionique n’a plus de cible du fait |
 | --- | --- | --- | --- |
@@ -16186,7 +15918,7 @@ SDCA interopérabilité/LDD : Pour la phase 1, le maître d’œuvre industriel 
 SDCA Remplacement Saab est le maître d’œuvre industriel pour la livraison des 2 premiers systèmes GlobalEye.
 
 <!-- tableau id=p404-t469 pages=404 -->
-IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16220,7 +15952,7 @@ L’échéancier de l’opération SDCA remplacement correspond à celui qui a �
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p405-t238 pages=405 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16231,7 +15963,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p405-t365 pages=405 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -16242,7 +15974,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p405-t493 pages=405 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16300,7 +16032,7 @@ Réno SAIM : Les travaux de réalisation des évolutions SAIM, ainsi que les tra
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p407-t167 pages=407 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations › Réno SAIM – incrément 3 | Événements › Lancement de la réalisation | Dates décembre 2026 | Références initiales décembre 2025 |
 | --- | --- | --- | --- |
@@ -16316,7 +16048,7 @@ L’échéancier de l’incrément 3 sera défini lors de son lancement en réal
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p407-t372 pages=407 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16330,7 +16062,7 @@ V – ASPECTS FINANCIERS
 L’affectation prévue en 2027 concerne la réalisation de l’incrément précurseur d’EDIM.
 
 <!-- tableau id=p407-t540 pages=407 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 | AEANE fin 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16342,7 +16074,7 @@ L’affectation prévue en 2027 concerne la réalisation de l’incrément préc
 <!-- /tableau -->
 
 <!-- tableau id=p407-t681 pages=407-408 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16393,7 +16125,7 @@ L’incrément 3 d’ASTRIDE, lancé en réalisation en 2022, vise le parachève
 RIFAN a pour objet le déploiement de réseaux intranet à bord des bâtiments de combat de la Marine nationale. La première étape de RIFAN, achevée, a interconnecté les plates-formes par l’intermédiaire des moyens satellites et radio HF existants à bord des bâtiments. Dans la deuxième étape, les capacités de dessertes internes à chaque plate-forme sont accrues et les moyens radios de la gamme V/UHF sont rénovés, permettant d’améliorer les capacités d’échanges tactiques. La desserte informatique à bord des bâtiments permet de véhiculer des informations jusqu’aux niveaux de classification « Secret - spécial France » et « Secret OTAN ». L’administration de la totalité du réseau et des moyens de sécurité est possible depuis la métropole. Un incrément RIFAN 2.1 a été lancé fin 2018 afin de garantir la capacité à assurer le MCO/MCS de RIFAN 2 jusqu’en 2026. L’étape 3, lancée en réalisation en 2024, vise à traiter les obsolescences du système RIFAN 2 et à lancer l’adaptation du réseau IP de la marine nationale aux besoins du combat collaboratif.
 
 <!-- tableau id=p409-t308 pages=409 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification › A la suite du RETEX SJO25, la décision a été prise de ne pas poursuivre la réalisation |
 | --- | --- | --- | --- |
@@ -16423,7 +16155,7 @@ L’étape 3 de RIFAN a été attribuée à un groupement constitué d’Airbus 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p410-t167 pages=410 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16438,7 +16170,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p410-t341 pages=410 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16464,7 +16196,7 @@ Pour les raisons détaillées au §II, les commandes de stations ASTRIDE 2026 so
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p410-t666 pages=410 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16478,7 +16210,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 411 -->
 
 <!-- tableau id=p411-t140 pages=411 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -16489,7 +16221,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p411-t268 pages=411 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16516,10 +16248,8 @@ Les principaux engagements prévus en 2027 couvrent, outre le maintien en condit
 
 #### ACTION (6,3 %)
 
-#### 08 – Projection - mobilité - soutien
-
 <!-- tableau id=p411-t648 pages=411 -->
-08 – Projection - mobilité - soutien
+- **Titre** : 08 – Projection - mobilité - soutien
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -16590,7 +16320,7 @@ La Malaisie (4 avions), le Kazakhstan (2 avions) et l’Indonésie (2 avions) se
 Le Global Deal A400M signé fin 2024, a permis de préserver la chaîne de production A400M jusqu’à mi-2028 en portant la cible à 37 avions pour la France (conformément aux orientations de la LPM 2024-2030), de finaliser le standard de développement de l’A400M et de lancer des premières mises à niveau capacitaires. En 2025, la France et l’Espagne ont décidé d’anticiper la livraison d’A400M supplémentaires : 3 sur 2028 pour l’Espagne et 4 sur 2028-2029 pour la France, permettant ainsi d’assurer le maintien de la ligne de production jusqu’à la fin de l’année 2028.
 
 <!-- tableau id=p413-t588 pages=413 -->
-IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16612,7 +16342,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 (**) Nouvelle date contractuelle pour la livraison des derniers avions français suite au Contract Amendment 288 signé en octobre 2024 dans le cadre du Global Deal A400M.
 
 <!-- tableau id=p414-t180 pages=414 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16627,7 +16357,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 | ›› Infra A400M – Sous opérations 9 et 10 | Commandes | 2 |  |  |  | 2 |
 | › | Livraisons |  | 1 | 1 |  | 2 |
 
-* La LPM 2024-2030 prévoit un parc d’au moins 35 aéronefs en 2030. Le Global Deal A400M a monté la cible à au moins 37 avions à livrer d’ici fin 2028. Suite à la signature de la letter of intent 2025 lors du salon du Bourget, la cible a été fixée à 41 avions d’ici 2029.
+- **Note** : * La LPM 2024-2030 prévoit un parc d’au moins 35 aéronefs en 2030. Le Global Deal A400M a monté la cible à au moins 37 avions à livrer d’ici fin 2028. Suite à la signature de la letter of intent 2025 lors du salon du Bourget, la cible a été fixée à 41 avions d’ici 2029.
 <!-- /tableau -->
 
 Le lancement en réalisation des sous-opérations 9 et 10 de l’étape 2 du programme d’infrastructures A400M a été validé fin 2024. La livraison de la sous-opération n° 9 a été effectuée en janvier 2026. La livraison de la sous-opération n° 10 est prévue en 2027.
@@ -16635,7 +16365,7 @@ Le lancement en réalisation des sous-opérations 9 et 10 de l’étape 2 du pro
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p414-t498 pages=414 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16649,7 +16379,7 @@ Pour le programme d’armement A400M : Une affectation complémentaire est prév
 Pour le programme d’infrastructure A400M : Une affectation est prévue en 2027 pour l’étape 3 à Évreux.
 
 <!-- tableau id=p414-t697 pages=414 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -16662,7 +16392,7 @@ Pour le programme d’infrastructure A400M : Une affectation est prévue en 2027
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 415 -->
 
 <!-- tableau id=p415-t140 pages=415 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16714,7 +16444,7 @@ L’objectif de cette opération vise à poursuivre la modernisation des capacit
 Avion de transport d’assaut du segment médian (ATASM) L’objectif de cette opération est de renouveler les flottes d’avions tactiques Casa CN-235.
 
 <!-- tableau id=p416-t403 pages=416 -->
-II – Cibles
+- **Titre** : II – Cibles
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -16746,7 +16476,7 @@ Les moyens du centre de formation et d’entraînement de l’unité binationale
 L’opération MEDEVAC s’appuie essentiellement sur les vecteurs contractuels existants des programmes d’aéronefs. Cette organisation permet d’assurer que la maîtrise d’œuvre industrielle soit confiée à l’industriel concepteur de l’aéronef. Les industriels concernés sont Airbus pour les kits A400M, et NHI pour les kits NH90. IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p417-t272 pages=417 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16761,7 +16491,7 @@ L’opération MEDEVAC s’appuie essentiellement sur les vecteurs contractuels 
 <!-- /tableau -->
 
 <!-- tableau id=p417-t496 pages=417 -->
-La cible et le calendrier de l’opération MEDEVAC sera complété lors des lancements en phase de réalisation des incréments ultérieurs. 4.2 - Échéancier commandes-livraisons
+- **Titre** : La cible et le calendrier de l’opération MEDEVAC sera complété lors des lancements en phase de réalisation des incréments ultérieurs. 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16791,7 +16521,7 @@ L’échéancier commandes-livraisons de l’opération MEDEVAC sera complété 
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p418-t167 pages=418 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16809,7 +16539,7 @@ V – ASPECTS FINANCIERS
 L’affectation sur l’opération MEDEVAC correspond à l’acquisition de kits supplémentaires.
 
 <!-- tableau id=p418-t382 pages=418 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagement 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -16823,7 +16553,7 @@ L’affectation sur l’opération MEDEVAC correspond à l’acquisition de kits
 <!-- /tableau -->
 
 <!-- tableau id=p418-t543 pages=418-419 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16879,7 +16609,7 @@ Deux gammes de véhicules sont prévues :
 - une gamme plus lourde (> 5,5 t) de véhicules protégés (VLTP P) destinés à l’entraînement et à l’engagement sur les théâtres d’opérations extérieures non stabilisés. Cette gamme comprend un segment de VLTP protégé haut, identique au véhicule blindé multirôle léger (VBMR léger - SERVAL) pour équiper les unités de combat et d’appui au contact de l’environnement de SCORPION, et un segment VLTP protégé bas pour équiper les unités des armées actuellement sur des véhicules non protégés. Ces deux gammes de véhicules auront chacune une version sanitaire (VLTP NP SAN et VLTP P SAN).
 
 <!-- tableau id=p419-t671 pages=419 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels › VLTP NP | Initiale | Actuelle | Raison de la modification › L’actualisation de la LPM 2014-2019 a décidé d’augmenter la cible de VLTP |
 | --- | --- | --- | --- |
@@ -16902,7 +16632,7 @@ Le maître d’œuvre du VLTP NP commandement-liaison est Arquus. Le maître d�
 Le maître d’œuvre du VLTP protégé segment haut (SERVAL Appui SCORPION) est le groupement momentané d’entreprises (GME), constitué par KNDS France et KNDS Mobility (Texelis a scindé ses activités défense et civil dans deux nouvelles entreprises au 1er janvier 2026 ; la branche porteuse des activités défense, Texelis Défense, est devenue une filiale de KNDS France au 1e avril 2026, sous le nom de KNDS Mobility).
 
 <!-- tableau id=p420-t339 pages=420 -->
-IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16913,7 +16643,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 <!-- /tableau -->
 
 <!-- tableau id=p420-t459 pages=420 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16930,7 +16660,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 L’échéancier du VLTP P segment bas sera défini au lancement en réalisation. V – ASPECTS FINANCIERS
 
 <!-- tableau id=p420-t638 pages=420 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16942,7 +16672,7 @@ L’échéancier du VLTP P segment bas sera défini au lancement en réalisation
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 421 -->
 
 <!-- tableau id=p421-t140 pages=421 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagement 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -16951,7 +16681,7 @@ L’échéancier du VLTP P segment bas sera défini au lancement en réalisation
 <!-- /tableau -->
 
 <!-- tableau id=p421-t240 pages=421 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16986,7 +16716,7 @@ Le programme d’infrastructure Accueil HIL vise à mettre à disposition les in
 <!-- entete-page: 422 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p422-t167 pages=422 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17003,7 +16733,7 @@ III - Aspects industriels et commerciaux
 La maîtrise d’œuvre du programme HIL est assurée pour le développement, la réalisation et le soutien par Airbus Helicopters.
 
 <!-- tableau id=p422-t433 pages=422 -->
-IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17016,7 +16746,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 Le calendrier des incréments ultérieurs de l’opération INFRA HIL sera défini lors de leur lancement en réalisation.
 
 <!-- tableau id=p422-t595 pages=422 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17039,7 +16769,7 @@ L’échéancier commandes-livraisons des incréments ultérieurs de l’opérat
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p423-t167 pages=423 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17049,7 +16779,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p423-t273 pages=423 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagement 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -17059,7 +16789,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p423-t392 pages=423 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17115,7 +16845,7 @@ Cette rénovation confère aux Cougar une vingtaine d’années de potentiel d�
 II – ASPECTS FINANCIERS
 
 <!-- tableau id=p424-t498 pages=424 -->
-2.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 2.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | Engagement HTF | Total AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17124,7 +16854,7 @@ II – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p424-t590 pages=424 -->
-2.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 2.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -17133,7 +16863,7 @@ II – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p424-t682 pages=424 -->
-2.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 2.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17168,7 +16898,7 @@ Il se décline en deux versions principales, le NFH (NATO Frigate Helicopter) et
 Le lancement du développement sur la version TTH du premier incrément du standard dit « Forces Spéciales », visant notamment à offrir des capacités accrues de pénétration et d’interopérabilité, a été approuvé en avril 2020. Infrastructure HNG
 
 <!-- tableau id=p425-t624 pages=425 -->
-L’opération « Infrastructure HNG » vise à réaliser l’infrastructure d’accueil des hélicoptères TIGRE et CAÏMAN pour les régiments de l’aviation légère de l’armée de terre qui en sont dotés. II – Cible
+- **Titre** : L’opération « Infrastructure HNG » vise à réaliser l’infrastructure d’accueil des hélicoptères TIGRE et CAÏMAN pour les régiments de l’aviation légère de l’armée de terre qui en sont dotés. II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17186,7 +16916,7 @@ Le programme NH 90 est réalisé sous l’égide de l’organisation OTAN NAHEMO
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p426-t167 pages=426 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations › NH90 | Événements › Lancement du développement du programme › Livraison du 1er NFH Français › Livraison du 1er TTH Français › Commande de 34 TTH | Dates juillet 1992 avril 2010 décembre 2011 mai 2013 | Références initiales › 1992 › 2005 › 2011 › 2012 |
 | --- | --- | --- | --- |
@@ -17195,7 +16925,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p426-t319 pages=426 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17218,7 +16948,7 @@ L’annulation de la commande d’un bâtiment en 2026 conduit à l’abandon de
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p426-t594 pages=426 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17228,7 +16958,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p426-t700 pages=426 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -17241,7 +16971,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 427 -->
 
 <!-- tableau id=p427-t140 pages=427 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17299,7 +17029,7 @@ Les autres opérations permettent :
 - d’acquérir des équipements de servitude spécifiquement militaires (groupes électrogènes projetables, stations de traitement de l’eau pour les unités déployées en opérations).
 
 <!-- tableau id=p428-t220 pages=428 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17317,7 +17047,7 @@ La cible du PEM EGC sera définie à son lancement en réalisation. III –Aspec
 La maîtrise d’œuvre du marché d’acquisition de l’incrément 1 est confié au groupement momentané d’entreprises composé par CNIM Systèmes Industriel, CEFA et SOFRAME. IV – CALENDRIER – DATES CLÉS –ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p428-t499 pages=428 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17326,7 +17056,7 @@ La maîtrise d’œuvre du marché d’acquisition de l’incrément 1 est confi
 <!-- /tableau -->
 
 <!-- tableau id=p428-t599 pages=428 -->
-4.2 –Échéancier commandes-livraisons
+- **Titre** : 4.2 –Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17342,7 +17072,7 @@ L’échéancier des commandes-livraisons de EGC sera défini lors de son lancem
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p429-t167 pages=429 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17356,7 +17086,7 @@ V – ASPECTS FINANCIERS
 Une affectation est prévue fin 2027 sur EGC pour le lancement en réalisation de l’opération.
 
 <!-- tableau id=p429-t327 pages=429 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -17368,7 +17098,7 @@ Une affectation est prévue fin 2027 sur EGC pour le lancement en réalisation d
 <!-- /tableau -->
 
 <!-- tableau id=p429-t460 pages=429 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17420,7 +17150,7 @@ III - Aspects industriels et commerciaux
 La ministre des Armées a annoncé le 9 juin 2020 l’acquisition de 8 CARACAL pour anticiper le remplacement des Puma vieillissants de l’armée de l’Air et de l’Espace dans le cadre du plan de soutien à l’industrie aéronautique consécutif à la crise COVID19. La maîtrise d’œuvre est assurée par Airbus Helicopters. IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p430-t563 pages=430 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17429,7 +17159,7 @@ La ministre des Armées a annoncé le 9 juin 2020 l’acquisition de 8 CARACAL p
 <!-- /tableau -->
 
 <!-- tableau id=p430-t647 pages=430 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17444,7 +17174,7 @@ La ministre des Armées a annoncé le 9 juin 2020 l’acquisition de 8 CARACAL p
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p431-t167 pages=431 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17453,7 +17183,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p431-t267 pages=431 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -17462,7 +17192,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p431-t367 pages=431 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17509,7 +17239,7 @@ Une approche incrémentale est prévue pour s’adapter à l’évolution du bes
 - Incrément 2.2 portant sur l’acquisition des PLGC, ainsi que de Porteurs Polyvalent de l’Avant (PPAV) et de Porteurs Polyvalent Benne du Génie (PPBG) Les autres besoins seront pris en compte dans le cadre des incréments ultérieurs.
 
 <!-- tableau id=p432-t325 pages=432 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17535,7 +17265,7 @@ L’organisation industrielle des incréments futurs sera déterminée lors des 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p433-t167 pages=433 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17552,7 +17282,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le calendrier des incréments futurs du programme FTLT sera affiné lors de leur lancement en réalisation.
 
 <!-- tableau id=p433-t395 pages=433 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17581,7 +17311,7 @@ L’échéancier prend en compte une optimisation vis-à-vis des contraintes tec
 Pour les incréments ultérieurs, l’échéancier des commandes-livraisons sera défini lors du lancement en réalisation de chaque incrément. V – ASPECTS FINANCIERS
 
 <!-- tableau id=p433-t734 pages=433 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17594,7 +17324,7 @@ Pour les incréments ultérieurs, l’échéancier des commandes-livraisons sera
 <!-- entete-page: 434 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p434-t154 pages=434 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -17604,7 +17334,7 @@ Pour les incréments ultérieurs, l’échéancier des commandes-livraisons sera
 <!-- /tableau -->
 
 <!-- tableau id=p434-t260 pages=434 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17668,7 +17398,7 @@ Pour les autres opérations :
 L’opération ATEF vise à répondre au besoin de l’armée de l’Air et de l’Espace et de la Marine nationale pour le renouvellement des moyens de formation (avions et simulateurs) de l’École d’aviation de transport située sur la base aérienne d’Avord. Elle doit permettre le remplacement des avions Xingu, utilisés pour la spécialisation transport des pilotes et dont le retrait de service est prévu à l’horizon 2029-2030, ainsi que les travaux d’infrastructure directement nécessaires à la formation des stagiaires.
 
 <!-- tableau id=p435-t597 pages=435 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | + | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- | --- |
@@ -17685,7 +17415,7 @@ II – Cible
 | › | Systèmes de préparation de mission (SPM) | 14 | 14 |  |
 | › | Systèmes de restitution de mission (SPM) | 8 | 8 |  |
 
-* Full Mission Simulator ** Part Task Trainer La cible de l’opération d’armement ATEF sera définie lors de son lancement en réalisation.
+- **Note** : * Full Mission Simulator ** Part Task Trainer La cible de l’opération d’armement ATEF sera définie lors de son lancement en réalisation.
 <!-- /tableau -->
 
 <!-- p. 436 -->
@@ -17702,7 +17432,7 @@ La société Babcock International France est titulaire du marché MENTOR étape
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p436-t458 pages=436 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17721,7 +17451,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le nombre et l’échéancier des commandes et des livraisons de l’opération ATEF sera défini lors du lancement en réalisation.
 
 <!-- tableau id=p436-t715 pages=436-437 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17752,7 +17482,7 @@ Le nombre et l’échéancier des commandes et des livraisons de l’opération 
 Le nombre et l’échéancier des commandes et des livraisons de l’opération ATEF sera défini lors du lancement en réalisation.
 
 <!-- tableau id=p437-t385 pages=437 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17767,7 +17497,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 L’affectation correspond au lancement en réalisation d’ATEF.
 
 <!-- tableau id=p437-t559 pages=437 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -17778,7 +17508,7 @@ L’affectation correspond au lancement en réalisation d’ATEF.
 <!-- /tableau -->
 
 <!-- tableau id=p437-t678 pages=437-438 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17840,7 +17570,7 @@ Un ensemble n° 3 est en préparation pour couvrir les besoins liés à l’accu
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 439 -->
 
 <!-- tableau id=p439-t140 pages=439 -->
-II –Cible
+- **Titre** : II –Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17854,7 +17584,7 @@ L’industriel retenu pour la réalisation des MRTT est Airbus Defence and Space
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p439-t352 pages=439 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17867,7 +17597,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p439-t557 pages=439 -->
-Le calendrier de l’ensemble 3 concernant le centre de maintenance n° 3 sera défini lors de son lancement en réalisation. 4.2 - Échéancier commandes-livraisons
+- **Titre** : Le calendrier de l’ensemble 3 concernant le centre de maintenance n° 3 sera défini lors de son lancement en réalisation. 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17895,7 +17625,7 @@ L’échéancier des commandes-livraisons de l’ensemble 3 concernant le centre
 <!-- entete-page: 440 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p440-t181 pages=440 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17909,7 +17639,7 @@ L’affectation pour le PEM MRTT est prévue pour le renforcement de la capacit�
 L’affectation pour le PI INFRA MRTT est prévue pour le tunnel sous la voie de circulation n° 5.
 
 <!-- tableau id=p440-t366 pages=440 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -17919,7 +17649,7 @@ L’affectation pour le PI INFRA MRTT est prévue pour le tunnel sous la voie de
 <!-- /tableau -->
 
 <!-- tableau id=p440-t472 pages=440 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17959,7 +17689,7 @@ Cette opération a pour objectif de fournir à la Marine nationale les moyens na
 - le soutien initial associé. Ces bâtiments sont désignés BRF - bâtiments ravitailleurs de forces.
 
 <!-- tableau id=p441-t481 pages=441 -->
-II –Cible
+- **Titre** : II –Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17976,7 +17706,7 @@ Le contrat Flotte logistique a été notifié par l’Organisation conjointe de 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p442-t167 pages=442 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17991,7 +17721,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p442-t382 pages=442 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18003,7 +17733,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p442-t506 pages=442 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18012,7 +17742,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p442-t612 pages=442 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -18024,7 +17754,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 443 -->
 
 <!-- tableau id=p443-t154 pages=443 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18045,10 +17775,8 @@ Les principaux engagements prévus en 2027 couvrent des hausses économiques ain
 
 #### ACTION (66,9 %)
 
-#### 09 – Engagement et combat
-
 <!-- tableau id=p443-t439 pages=443 -->
-09 – Engagement et combat
+- **Titre** : 09 – Engagement et combat
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -18092,7 +17820,7 @@ La société MBDA assure la maîtrise d’œuvre pour le développement et la pr
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p444-t604 pages=444 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -18112,7 +17840,7 @@ Le calendrier associé à la commande des nouvelles munitions sera défini lors 
 L’ensemble des commandes et livraisons de la cible initiale ont été réalisées avant 2024. L’échéancier associé à la commande des nouvelles munitions sera défini lors de son lancement.
 
 <!-- tableau id=p445-t248 pages=445 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18122,7 +17850,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p445-t362 pages=445 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -18131,7 +17859,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p445-t454 pages=445 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18184,7 +17912,7 @@ La sous-action comprend également un volet infrastructure : L’objectif de ce 
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 447 -->
 
 <!-- tableau id=p447-t140 pages=447 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -18200,7 +17928,7 @@ L’architecture industrielle du programme est confiée à Dassault Aviation. La
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p447-t402 pages=447 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations › RAFALE | Événements › Premier vol avion de série › MSO flottille 12F › Inauguration du premier escadron Air à Saint-Dizier › Qualification du standard F3 | Dates › 1998 (air) -1999 (marine) juin 2004 juin 2006 juillet 2008 | Références initiales |
 | --- | --- | --- | --- |
@@ -18217,7 +17945,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p447-t653 pages=447 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18239,7 +17967,7 @@ La LPM 2024-2030 prévoit un parc Rafale (Air + Marine) de 178 avions à fin 203
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p448-t247 pages=448 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18281,7 +18009,7 @@ Les affectations prévues en 2027 sont les suivantes :
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 449 -->
 
 <!-- tableau id=p449-t140 pages=449 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18378,10 +18106,8 @@ CHORUS : Le programme CHORUS s’inscrit dans le contexte d’économie de guerr
 
 - l’acquisition de munitions.
 
-##### II – CIBLE
-
 <!-- tableau id=p451-t404 pages=451 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -18433,7 +18159,7 @@ L’organisation industrielle sera définie lors du lancement en réalisation de
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p452-t341 pages=452 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -18473,7 +18199,7 @@ La phase de réalisation de l’incrément 0 de l’opération FMC a été lanc�
 Le programme CHORUS a été lancé en décembre 2025. Le programme MBT sera lancé courant 2026.
 
 <!-- tableau id=p453-t301 pages=453 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18516,7 +18242,7 @@ Une accélération des commandes et livraisons des lanceurs et roquettes Success
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p454-t248 pages=454 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18540,7 +18266,7 @@ L’affectation pour AASM est associée à la commande du second lot de munition
 Une affectation est prévue pour le lancement du deuxième incrément de l’opération AASF. Une affectation est prévue pour la production supplémentaire d’un lot de munitions au titre de l’opération. Une affectation est prévue pour la phase de préparation du programme MBT en 2027, avant lancement en réalisation prévue en 2028. Une affectation est prévue pour le lancement en réalisation de l’incrément 0 FMC en 2027.
 
 <!-- tableau id=p454-t600 pages=454 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -18562,7 +18288,7 @@ Une affectation est prévue pour le lancement du deuxième incrément de l’op�
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 455 -->
 
 <!-- tableau id=p455-t154 pages=455 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18685,7 +18411,7 @@ L’échéancier commandes-livraisons sera défini lors du lancement en réalisa
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p457-t605 pages=457 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18696,7 +18422,7 @@ V – ASPECTS FINANCIERS
 L’affectation du PEM SCAF en 2027 correspond au lancement de la seconde phase des travaux de démonstration, devant notamment mettre en vol le prototype du NGF.
 
 <!-- tableau id=p457-t737 pages=457 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -18708,7 +18434,7 @@ L’affectation du PEM SCAF en 2027 correspond au lancement de la seconde phase 
 <!-- entete-page: 458 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p458-t154 pages=458 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18749,7 +18475,7 @@ Autres PEM L’opération « autre PEM » présente notamment le maintien des ca
 Les autres opérations comprennent notamment les travaux du réexamen de sûreté des chaufferies nucléaires K15 du porte-avions Charles de Gaulle ainsi que des installations du navire nécessaires au fonctionnement des chaufferies nucléaires.
 
 <!-- tableau id=p459-t192 pages=459 -->
-II –Cible
+- **Titre** : II –Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -18768,7 +18494,7 @@ Porte-Avions NG (PA NG) ; L’organisation industrielle repose sur une société
 Infra accueil PA NG : La stratégie d’acquisition a été présentée fin 2024. L’acquisition se fera sur la base d’un contrat de conception-réalisation sous forme d’un accord cadre, passé en application du livre 5 du code de la commande publique. La consultation des 3 groupements d’entreprises admis à concourir a été lancée le 30 juin 2025.
 
 <!-- tableau id=p459-t523 pages=459 -->
-IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -18782,7 +18508,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendri
 <!-- /tableau -->
 
 <!-- tableau id=p459-t676 pages=459 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18801,7 +18527,7 @@ Pour l’opération Infra PANG, l’échéancier de commandes-livraisons sera d�
 <!-- entete-page: 460 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p460-t181 pages=460 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18816,7 +18542,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 L’affectation sur l’activité Infrastructure PANG prévue en 2027 vise à couvrir le lancement en réalisation.
 
 <!-- tableau id=p460-t363 pages=460 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -18828,7 +18554,7 @@ L’affectation sur l’activité Infrastructure PANG prévue en 2027 vise à co
 <!-- /tableau -->
 
 <!-- tableau id=p460-t504 pages=460 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18889,7 +18615,7 @@ Pour prendre en compte les menaces EEI (engins explosifs improvisés) rencontré
 L’opération d’armement « Véhicule Blindé de Combat d’Infanterie » a été close en 2022.
 
 <!-- tableau id=p461-t746 pages=461 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -18907,7 +18633,7 @@ La maîtrise d’œuvre est assurée par un groupement momentané d’entreprise
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p462-t274 pages=462 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -18921,7 +18647,7 @@ V – ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €) Sans objet
 
 <!-- tableau id=p462-t455 pages=462 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -18930,7 +18656,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p462-t555 pages=462 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18964,7 +18690,7 @@ En novembre 2020, la ministre des Armées et des Anciens combattants a décidé 
 La sous-action comprend également une activité « Hélicoptère de combat du futur » visant au renouvellement des capacités d’hélicoptères d’attaque, successeur du Tigre à l’horizon 2040+. Elle prévoit en particulier d’analyser le besoin futur de capacités d’attaque pour l’aérocombat à cet horizon et d’en définir les concepts d’architectures capacitaires.
 
 <!-- tableau id=p463-t584 pages=463 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -18987,7 +18713,7 @@ Le maître d’œuvre industriel est Airbus Helicopters Tiger GmbH.
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p464-t208 pages=464 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19003,7 +18729,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le calendrier du programme « Hélicoptère de combat du futur » sera défini lors de son lancement en réalisation.
 
 <!-- tableau id=p464-t408 pages=464 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19019,7 +18745,7 @@ Le décalage des livraisons de rétrofits est lié à des retards de la part de 
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p464-t574 pages=464 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19029,7 +18755,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p464-t679 pages=464 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagement 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -19041,7 +18767,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 465 -->
 
 <!-- tableau id=p465-t140 pages=465 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19072,7 +18798,7 @@ La torpille F21 est destinée à détruire ou à neutraliser des bâtiments de s
 Le programme ARTEMIS comprend l’acquisition de torpilles de combat F21, le système de soutien associé, les moyens d’essai et l’intégration à bord des SNLE type « Le Triomphant » et des SNA type « Rubis » et « Suffren ».
 
 <!-- tableau id=p465-t620 pages=465 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -19091,7 +18817,7 @@ La maîtrise d’œuvre d’ensemble du système d’armes dont notamment l’in
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p466-t194 pages=466 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19101,7 +18827,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p466-t294 pages=466 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19114,7 +18840,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Les livraisons prévues après 2027 seront des livraisons au standard MK2 de la F21. V – ASPECTS FINANCIERS
 
 <!-- tableau id=p466-t496 pages=466 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19123,7 +18849,7 @@ Les livraisons prévues après 2027 seront des livraisons au standard MK2 de la 
 <!-- /tableau -->
 
 <!-- tableau id=p466-t588 pages=466 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -19132,7 +18858,7 @@ Les livraisons prévues après 2027 seront des livraisons au standard MK2 de la 
 <!-- /tableau -->
 
 <!-- tableau id=p466-t680 pages=466 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19178,7 +18904,7 @@ La phase de montée en maturité menée conjointement avec le Royaume-Uni, doit 
 <!-- entete-page: 468 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p468-t140 pages=468 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -19201,7 +18927,7 @@ L’organisation industrielle sera définie lors du lancement en réalisation. D
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p468-t541 pages=468 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19225,7 +18951,7 @@ Les calendriers de l’opération FMAN seront définis lors du lancement en réa
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 469 -->
 
 <!-- tableau id=p469-t140 pages=469 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19240,7 +18966,7 @@ La cible est exprimée en fonction de la quantité de lots de livraison. Les éc
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p469-t345 pages=469 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19252,7 +18978,7 @@ V – ASPECTS FINANCIERS
 L’affectation 2027 FMAN correspond au lancement en réalisation du programme.
 
 <!-- tableau id=p469-t478 pages=469 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -19262,7 +18988,7 @@ L’affectation 2027 FMAN correspond au lancement en réalisation du programme.
 <!-- /tableau -->
 
 <!-- tableau id=p469-t583 pages=469 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19310,7 +19036,7 @@ L’objectif de ce programme est de réaliser les infrastructures nécessaires a
 - mise en place du réseau d’approvisionnement gazole des lignes de stationnement Castigneau (les quais eux-mêmes étant déjà livrés et opérationnels).
 
 <!-- tableau id=p470-t718 pages=470 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -19333,7 +19059,7 @@ Infra FREMM Les groupements d’entreprises de travaux impliqués sont des acteu
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p471-t394 pages=471 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19346,7 +19072,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p471-t564 pages=471 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19359,7 +19085,7 @@ La commande du quai Dupuy de Lôme Sud ainsi que celle de l’alimentation en ga
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p471-t727 pages=471 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19372,7 +19098,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: 472 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p472-t140 pages=472 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -19382,7 +19108,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p472-t246 pages=472 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19426,7 +19152,7 @@ Le programme d’infrastructure Accueil et Soutien des SNA Barracuda (ASB) consi
 - Phase 3 : acquisition de la capacité d’entretien majeur pour les SNA de type Suffren à Toulon intégrant la refonte et l’adaptation de l’installation nucléaire de base secrète (INBS) Missiessy à Toulon.
 
 <!-- tableau id=p473-t285 pages=473 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -19455,7 +19181,7 @@ La phase 3 est scindée en deux ensembles : la mise au niveau du bassin Missiess
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p474-t154 pages=474 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19473,7 +19199,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p474-t419 pages=474 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19488,7 +19214,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p474-t622 pages=474 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19504,7 +19230,7 @@ L’affectation 2027 porte sur la constitution d’une capacité pérenne pyrote
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 475 -->
 
 <!-- tableau id=p475-t140 pages=475 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -19514,7 +19240,7 @@ L’affectation 2027 porte sur la constitution d’une capacité pérenne pyrote
 <!-- /tableau -->
 
 <!-- tableau id=p475-t254 pages=475 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19583,7 +19309,7 @@ Autres opérations : Cette sous-action comprend également au titre des autres o
 - maintien des capacités des systèmes de direction de combat.
 
 <!-- tableau id=p476-t535 pages=476 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -19613,7 +19339,7 @@ Robots terrestres Concernant les robots terrestres, l’organisation industriell
 IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p477-t287 pages=477 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19628,7 +19354,7 @@ La LPM 2024-2030 a décidé de ne pas intégrer le missile ANL sur le premier st
 Concernant la robotisation du combat terrestre, le calendrier sera défini lors du lancement en réalisation de chaque incrément.
 
 <!-- tableau id=p477-t485 pages=477 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19647,7 +19373,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: 478 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p478-t154 pages=478 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19665,7 +19391,7 @@ V – ASPECTS FINANCIERS
 L’affectation en 2027 sur l’activité Robots Terrestre couvre l’affectation du premier incrément Robots terrestres. L’affectation en 2027 sur l’activité Drones Navals couvre l’affectation du premier incrément Drones Navals.
 
 <!-- tableau id=p478-t382 pages=478 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -19682,7 +19408,7 @@ L’affectation en 2027 sur l’activité Robots Terrestre couvre l’affectatio
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 479 -->
 
 <!-- tableau id=p479-t140 pages=479 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19761,7 +19487,7 @@ La première étape de ce programme concerne 40 formations de l’armée de Terr
 L’ensemble 1 de l’étape 2NG a été lancé en 2026 et concerne 5 sites.
 
 <!-- tableau id=p481-t245 pages=481 -->
-Les cibles des ensembles 2 et 3 de l’étape 2NG ainsi que des étapes ultérieures seront définies à leur lancement en réalisation. II - CIBLE
+- **Titre** : Les cibles des ensembles 2 et 3 de l’étape 2NG ainsi que des étapes ultérieures seront définies à leur lancement en réalisation. II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification › Mise en cohérence avec les |
 | --- | --- | --- | --- |
@@ -19775,7 +19501,7 @@ Les cibles des ensembles 2 et 3 de l’étape 2NG ainsi que des étapes ultérie
 |  |  |  | Mise en cohérence avec le |
 | Infra SCORPION ** | 37 | 42 | lancement en réalisation de l’ensemble 1 de l’étape 2NG |
 
-* Cette cible correspond uniquement à la partie SCORPION de SERVAL, complétée par ailleurs du SERVAL VLTP-P. ** L’unité de compte de la cible infrastructure SCORPION est le site. La cible totale de l’étape 1 du programme d’infrastructure SCORPION est de 37 sites. La cible de l’ensemble 1 de l’étape 2NG est de 5 sites supplémentaires.
+- **Note** : * Cette cible correspond uniquement à la partie SCORPION de SERVAL, complétée par ailleurs du SERVAL VLTP-P. ** L’unité de compte de la cible infrastructure SCORPION est le site. La cible totale de l’étape 1 du programme d’infrastructure SCORPION est de 37 sites. La cible de l’ensemble 1 de l’étape 2NG est de 5 sites supplémentaires.
 <!-- /tableau -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
@@ -19796,7 +19522,7 @@ La maîtrise d’œuvre des opérations d’infrastructure est majoritairement e
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p482-t167 pages=482 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19815,7 +19541,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p482-t453 pages=482 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19848,7 +19574,7 @@ La version initiale de SICS a été livrée en 2020. Les prochains développemen
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 483 -->
 
 <!-- tableau id=p483-t181 pages=483 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19864,7 +19590,7 @@ Concernant le programme SCORPION, l’affectation prévue en 2027 permettra de c
 Concernant le programme d’infrastructures SCORPION, l’affectation prévue en 2027 permettra de couvrir le lancement en réalisation de l’ensemble 2 de son étape 2NG. Une affectation est prévue en 2027 sur VBAE pour le lancement en réalisation de l’opération.
 
 <!-- tableau id=p483-t393 pages=483 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -19876,7 +19602,7 @@ Concernant le programme d’infrastructures SCORPION, l’affectation prévue en
 <!-- /tableau -->
 
 <!-- tableau id=p483-t526 pages=483 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19922,7 +19648,7 @@ Le programme Mirage 2000D Rénovation à mi-vie vise à prolonger une partie de 
 Les autres opérations de la sous-action comprennent le suivi en service des Mirage 2000 et des équipements mis en œuvre par ces avions. La sous-action comprend également les activités visant à garantir la navigabilité des aéronefs et l’acquisition ou l’adaptation de moyens et matériels associés (armements, équipements de mission, simulateurs, moyens de restitution, équipements spéciaux pour le personnel navigant).
 
 <!-- tableau id=p484-t558 pages=484 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification › L’actualisation de la LPM 2024-2030 porte le |
 | --- | --- | --- | --- |
@@ -19939,7 +19665,7 @@ Le maître d’œuvre industriel retenu pour la rénovation des M2000D est la so
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p485-t167 pages=485 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19950,7 +19676,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p485-t305 pages=485 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19962,7 +19688,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p485-t430 pages=485 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19972,7 +19698,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p485-t549 pages=485 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -19982,7 +19708,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p485-t655 pages=485 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20049,7 +19775,7 @@ Ce PEM décidé par la LPM 2024-2030 et initialement prévu d’être lancé en 
 Divers PEM EC725 CARACAL, hélicoptère de manœuvre dernière génération, clos depuis 2015, dernière description présentée au RAP 2018.
 
 <!-- tableau id=p487-t541 pages=487 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels › VFS : Véhicule Léger Forces | Initiale | Actuelle | Raison de la modification › Réduction de cible du fait de |
 | --- | --- | --- | --- |
@@ -20098,7 +19824,7 @@ Le montage industriel pour le premier incrément de la rénovation à mi-vie VBC
 IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p489-t167 pages=489 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20130,7 +19856,7 @@ L’extension de l’incrément 1 du PEM « SNA démantèlement » a été lanc�
 <!-- entete-page: 490 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p490-t140 pages=490 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20168,7 +19894,7 @@ L’échéancier de commande livraison du premier incrément de RMV VBCI sera d�
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p490-t633 pages=490 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20191,7 +19917,7 @@ L’affectation prévue en 2027 pour l’opération SNA Évolutions couvre les b
 L’affectation prévue en 2027 pour l’opération de rénovation à mi-vie VBCI couvre les premiers engagements pour le lancement de la rénovation à mi-vie des VBCI.
 
 <!-- tableau id=p491-t206 pages=491 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -20207,7 +19933,7 @@ L’affectation prévue en 2027 pour l’opération de rénovation à mi-vie VBC
 <!-- /tableau -->
 
 <!-- tableau id=p491-t394 pages=491 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20298,7 +20024,7 @@ Sans objet
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€) Sans objet
 
 <!-- tableau id=p493-t579 pages=493 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20327,7 +20053,7 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE MAST-F
 Le programme missile air-sol tactique futur (MAST-F) est destiné à acquérir, au profit des hélicoptères de combat TIGRE rénovés et des drones MALE européen, une capacité de neutralisation de combattants, de cibles blindées et d’infrastructures, de jour comme de nuit.
 
 <!-- tableau id=p494-t378 pages=494 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -20364,7 +20090,7 @@ Livraisons 2 lots 2 lots
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p495-t181 pages=495 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20373,7 +20099,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p495-t286 pages=495 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -20382,7 +20108,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p495-t378 pages=495 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20419,7 +20145,7 @@ Infrastructure SLAMF Le programme d’infrastructure « Accueil du système de l
 L’étape 2, actuellement en phase de préparation, se concentre principalement sur Toulon.
 
 <!-- tableau id=p496-t386 pages=496 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -20449,7 +20175,7 @@ Les technologies mises en jeu sont principalement portées par Thales DMS pour l
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p497-t167 pages=497 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20496,7 +20222,7 @@ Les échéanciers des incréments ultérieurs de l’étape 2 du programme SLAMF
 <!-- entete-page: 498 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p498-t181 pages=498 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20508,7 +20234,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 L’affectation 2027 porte sur les besoins ultérieurs de l’étape 2.
 
 <!-- tableau id=p498-t327 pages=498 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -20518,7 +20244,7 @@ L’affectation 2027 porte sur les besoins ultérieurs de l’étape 2.
 <!-- /tableau -->
 
 <!-- tableau id=p498-t468 pages=498 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20554,13 +20280,13 @@ L’ATL2 est un avion assurant essentiellement les missions de patrouille mariti
 PATMAR futur L’opération PATMAR futur vise à renouveler les capacités actuellement constituées d’aéronefs de patrouille maritime de type « Atlantique 2 ». L’opération d’armement est actuellement en phase de préparation.
 
 <!-- tableau id=p499-t443 pages=499 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
 | ATL2 Rénovation* | 15 | 18** | Mise en cohérence avec la LPM 2019 – 2025 |
 
-* L’opération ATL2 Rénovation concerne 22 appareils. Initialement, 15 appareils à rénover et 7 traitements d’obsolescence. La LPM 2019-2025 a porté le nombre de rénovations à 18 pour 4 traitements d’obsolescence. **En 2020, il a été décidé d’abandonner les travaux de traitement d’obsolescence des 4 appareils non rénovés.
+- **Note** : * L’opération ATL2 Rénovation concerne 22 appareils. Initialement, 15 appareils à rénover et 7 traitements d’obsolescence. La LPM 2019-2025 a porté le nombre de rénovations à 18 pour 4 traitements d’obsolescence. **En 2020, il a été décidé d’abandonner les travaux de traitement d’obsolescence des 4 appareils non rénovés.
 <!-- /tableau -->
 
 La cible de l’opération PATMAR futur sera déterminée au lancement en réalisation de l’opération.
@@ -20577,7 +20303,7 @@ Les aspects industriels et commerciaux seront déterminés au lancement en réal
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p500-t167 pages=500 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20586,7 +20312,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p500-t254 pages=500 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20600,7 +20326,7 @@ L’échéancier de commandes/livraisons de l’opération PATMAR futur sera aff
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p500-t392 pages=500 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20612,7 +20338,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p500-t533 pages=500 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -20623,7 +20349,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p500-t652 pages=500-501 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20667,7 +20393,7 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le système de missile moyenne portée (MMP) est destiné à équiper les unités de combat au contact, certaines unités navales et les forces spéciales débarquées et à les doter d’une capacité de neutralisation de combattants, de cibles blindées et de petites embarcations, de jour comme de nuit jusqu’à 4 000 mètres au minimum. Le système est entré en service opérationnel en 2024. Il remplace notamment le missile de combat terrestre MILAN, qui était en service de 1974 à 2024. L’anti-char courte portée (ACCP) est destiné à équiper les groupes appui des sections de combat d’infanterie ainsi que les forces spéciales des trois armées et la force de protection air de l’armée de l’Air et de l’Espace. Il est servi par un combattant débarqué et doit permettre de faire face à la menace des chars modernes avec une portée d’au moins 700 mètres.
 
 <!-- tableau id=p501-t642 pages=501 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification › Mise en cohérence avec les |
 | --- | --- | --- | --- |
@@ -20685,7 +20411,7 @@ Le maître d’œuvre industriel du MMP est MBDA. Le maître d’œuvre industri
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p502-t167 pages=502 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20698,7 +20424,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p502-t336 pages=502 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20713,7 +20439,7 @@ Les munitions MMP sont livrées en lots chaque année. À la suite de la décisi
 Les munitions ACCP sont livrées en lots. Le premier lot est prévu d’être livré en 2026 pour permettre le lancement de la qualification des matériels, le second lot prévoit quant à lui des livraisons annuelles entre 2028 et 2030. Le premier lot de livraison partielle est reporté après 2027 car la commande, initialement prévue en 2025, a été reportée en 2026. Un délai minimum de 24 mois entre commande et livraison est en effet requis. V – ASPECTS FINANCIERS
 
 <!-- tableau id=p502-t603 pages=502 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20723,7 +20449,7 @@ Les munitions ACCP sont livrées en lots. Le premier lot est prévu d’être li
 <!-- /tableau -->
 
 <!-- tableau id=p502-t708 pages=502 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -20736,7 +20462,7 @@ Les munitions ACCP sont livrées en lots. Le premier lot est prévu d’être li
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 503 -->
 
 <!-- tableau id=p503-t140 pages=503 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20767,7 +20493,7 @@ Pour le volet ACCP, les principaux engagements en 2027 couvrent des hausses éco
 Le programme FTI (frégates de taille intermédiaire) vise à acquérir 5 frégates de défense et d’intervention (FDI), en complément des 2 frégates de défense aérienne de type Horizon (FDA) et des 8 FREMM, pour atteindre le format des 15 frégates de premier rang. Les FDI sont des frégates de combat polyvalentes, capables de contribuer à l’ensemble des fonctions stratégiques de la défense. Elles disposent des attributs fondamentaux des frégates de premier rang : aptitude à durer et combattre en haute mer, autodéfense dans tous les milieux et niveaux de survivabilité et d’interopérabilité suffisants pour participer aux missions de coercition.
 
 <!-- tableau id=p503-t709 pages=503 -->
-Le périmètre de l’opération comprend entre autres, le développement, la qualification et la production de 5 navires dans un premier standard et l’acquisition du système de soutien associé. II – CIBLE
+- **Titre** : Le périmètre de l’opération comprend entre autres, le développement, la qualification et la production de 5 navires dans un premier standard et l’acquisition du système de soutien associé. II – CIBLE
 
 | Matériel s | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -20784,7 +20510,7 @@ Les principaux industriels concernés sont Naval Group et Thales.
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p504-t235 pages=504 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20796,7 +20522,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le calendrier des livraisons des frégates a évolué conformément aux décisions prises en LPM 2024-2030.
 
 <!-- tableau id=p504-t364 pages=504 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opération s | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20807,7 +20533,7 @@ Le calendrier des livraisons des frégates a évolué conformément aux décisio
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p504-t491 pages=504 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20816,7 +20542,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p504-t583 pages=504 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -20825,7 +20551,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p504-t675 pages=504 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20851,10 +20577,8 @@ Les principaux engagements prévus en 2027 couvrent :
 
 #### ACTION (2,3 %)
 
-#### 10 – Protection et sauvegarde
-
 <!-- tableau id=p505-t278 pages=505 -->
-10 – Protection et sauvegarde
+- **Titre** : 10 – Protection et sauvegarde
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -20890,7 +20614,7 @@ Le site d’élimination de chargements d’objets identifiés anciens (SECOIA) 
 <!-- entete-page: 506 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p506-t140 pages=506 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -20906,7 +20630,7 @@ Le maître d’œuvre industriel retenu pour la réalisation de l’installation
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p506-t365 pages=506 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20916,7 +20640,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p506-t471 pages=506 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20932,7 +20656,7 @@ L’échéancier ci-dessus ne couvre que les livraisons des matériels physiques
 Le renouvellement des véhicules de transports de munitions étant commandé en 2026, la livraison des 6 camions est attendue d’ici à 2030. V – ASPECTS FINANCIERS
 
 <!-- tableau id=p506-t716 pages=506 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20944,7 +20668,7 @@ Le renouvellement des véhicules de transports de munitions étant commandé en 
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 507 -->
 
 <!-- tableau id=p507-t140 pages=507 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -20953,7 +20677,7 @@ Le renouvellement des véhicules de transports de munitions étant commandé en 
 <!-- /tableau -->
 
 <!-- tableau id=p507-t240 pages=507 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20990,7 +20714,7 @@ L’activité « patrouilleur futur » prévoit le remplacement de la composante
 - des patrouilleurs hauturiers (PH, ex PO - patrouilleurs océaniques) destinés à renouveler la capacité d’action hauturière affectée aux missions de soutien à la Dissuasion, d’escorte de navires civils ou de bâtiments militaires faiblement armés, d’appréciation autonome de situation dans nos zones de souveraineté ou d’intérêts, de sauvegarde maritime et d’évacuation de ressortissants. L’étape 1, lancée en réalisation en 2023, correspond à la commande de 7 navires.
 
 <!-- tableau id=p508-t282 pages=508 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -21016,7 +20740,7 @@ L’organisation industrielle retenue pour les patrouilleurs hauturiers (PH, ex-
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p509-t167 pages=509 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21035,7 +20759,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p509-t399 pages=509 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21050,13 +20774,13 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 | › Patrouilleur hauturier – étape 1 | Commandes | 7 |  |  |  | 7 |
 |  | Livraisons |  |  | 1 | 6 | 7 |
 
-* dont 1 acquis sur AOA L’échéancier de commande livraison de deux patrouilleurs hauturiers complémentaires et d’un patrouilleur côtier de gendarmerie sera défini lors du lancement en réalisation de l’étape 2 des patrouilleurs hauturiers.
+- **Note** : * dont 1 acquis sur AOA L’échéancier de commande livraison de deux patrouilleurs hauturiers complémentaires et d’un patrouilleur côtier de gendarmerie sera défini lors du lancement en réalisation de l’étape 2 des patrouilleurs hauturiers.
 <!-- /tableau -->
 
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p509-t687 pages=509 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21070,7 +20794,7 @@ L’affectation en 2027 vise à couvrir la commande anticipée des PH n° 8 et n
 <!-- entete-page: 510 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p510-t140 pages=510 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -21079,7 +20803,7 @@ L’affectation en 2027 vise à couvrir la commande anticipée des PH n° 8 et n
 <!-- /tableau -->
 
 <!-- tableau id=p510-t232 pages=510 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21120,7 +20844,7 @@ La rénovation à mi-vie du missile permettra de traiter la nécessaire régén�
 L’opération « Successeur MICA » doit permettre de consolider la capacité d’interception, de combat rapproché et d’autodéfense des avions de combat de l’armée de l’Air et de l’Espace et de la Marine nationale face aux menaces aériennes actuelles et futures. Elle comprend le développement et la production d’un missile de combat nouvelle génération, le MICA NG, destiné à équiper les Rafale à partir du standard F3-R en complément du missile d’interception à domaine élargi MIDE, ainsi que la remotorisation d’une partie du parc des MICA actuels au profit des Rafale et des Mirage 2000 (D et -5) assurant la transition avec le MICA NG.
 
 <!-- tableau id=p511-t270 pages=511 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels › Successeur MICA (missile de combat NG) › Successeur MICA (missile de | Initiale › 2 lots | Actuelle › 3 lots | Raison de la modification › Mise en cohérence avec les décisions de la LPM 2024-2030 › Mise en cohérence avec |
 | --- | --- | --- | --- |
@@ -21145,7 +20869,7 @@ MIDE : Le programme est mené en coopération avec l’Allemagne, l’Italie, la
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p512-t167 pages=512 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations › Successeur MICA | Évènements › Lancement du stade de réalisation › Commande complémentaire de MICA NG › Livraison du premier missile MICA rénové › Commande complémentaire de MICA rénovés | Dates août 2018 mars 2021 septembre 2022 décembre 2024 | Références initiales décembre 2017 › 2021 › 2022 décembre 2024 |
 | --- | --- | --- | --- |
@@ -21160,7 +20884,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le jalon de lancement de la phase de réalisation de MIDE RMV en 2026 était conditionné à des apports de coopération internationale. Les travaux de préparation ayant montré que cette hypothèse ne permettrait pas d’atteindre l’objectif opérationnel, ce dernier sera assuré par le lancement imminent de l’opération COMETE.
 
 <!-- tableau id=p512-t488 pages=512 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations › MIDE › Missile de combat NG | C/L › Commande s › Livraisons › Commande s › Livraisons | Avant 2026 › 3 lots › 2 lots | 2026 › 1 lot | 2027 | Après 2027 › 1 lot › 3 lots › 1 lot › 3 lots | Cible totale › 5 lots › 3 lots |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21180,7 +20904,7 @@ Le jalon de lancement de la phase de réalisation de MIDE RMV en 2026 était con
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p513-t167 pages=513 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21195,7 +20919,7 @@ V – ASPECTS FINANCIERS
 L’affectation prévue pour MIDE en 2027 correspond à un traitement d’obsolescences.
 
 <!-- tableau id=p513-t349 pages=513 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -21208,7 +20932,7 @@ L’affectation prévue pour MIDE en 2027 correspond à un traitement d’obsole
 <!-- /tableau -->
 
 <!-- tableau id=p513-t490 pages=513 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21261,7 +20985,7 @@ L’activité AVSIMAR comprend en outre l’opération simplifiée SURMAR, en co
 Infrastructure AVSIMAR : L’objectif de cette opération est de réaliser les infrastructures d’accueil des avions AVSIMAR sur les bases de Lann-Bihoué / Lorient (étape 1), ainsi que Nouméa et Tahiti (étape 2).
 
 <!-- tableau id=p514-t602 pages=514 -->
-II – Cible
+- **Titre** : II – Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -21283,7 +21007,7 @@ Pour l’étape 1, un marché de CCAEM (conception construction aménagement ent
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p515-t285 pages=515 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21297,7 +21021,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p515-t482 pages=515 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21311,7 +21035,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p515-t634 pages=515 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21324,7 +21048,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: 516 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p516-t140 pages=516 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -21334,7 +21058,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p516-t262 pages=516 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21390,7 +21114,7 @@ Le lancement d’un programme MFM infrastructures est prévu en 2026 afin d’ac
 Au titre des autres opérations d’armement, la sous-action comprend également l’acquisition de petits bâtiments divers pour la Marine Nationale (patrouilleurs de gendarmerie, vedettes de surveillance, chalands de transport et navires de servitude, etc.). Au titre des autres PEM, la sous-action comprend l’opération Bâtiment de soutien et d’assistance hauturier (BSAH) ainsi que l’opération Corvette Hauturière (CH).
 
 <!-- tableau id=p517-t509 pages=517 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -21413,7 +21137,7 @@ CH Le titulaire du marché de réalisation sera connu lors du passage en phase d
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p518-t154 pages=518 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21425,7 +21149,7 @@ Le calendrier du programme CHOF sera défini lors de son lancement en réalisati
 Le calendrier du programme CH sera défini lors de son lancement en réalisation. Le calendrier de l’incrément 1 du programme MFM sera défini lors de son lancement en réalisation.
 
 <!-- tableau id=p518-t321 pages=518 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21446,7 +21170,7 @@ L’échéancier de commandes-livraisons du programme CHOF sera défini lors de 
 V – ASPECTSFINANCIERS
 
 <!-- tableau id=p518-t571 pages=518 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21458,7 +21182,7 @@ V – ASPECTSFINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p518-t704 pages=518 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -21473,7 +21197,7 @@ V – ASPECTSFINANCIERS
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 519 -->
 
 <!-- tableau id=p519-t154 pages=519 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21534,7 +21258,7 @@ L’activité budgétaire SAMP/T NG comprend :
 L’objectif de ce programme, lancé en 2011 et dont les travaux sont achevés, était de réaliser les infrastructures d’accueil des escadrons de défense sol-air des bases aériennes pour l’accueil du SAMP/T.
 
 <!-- tableau id=p520-t390 pages=520 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -21555,7 +21279,7 @@ Les versions navales des missiles mis en œuvre avec le système PAAMS, équipan
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p521-t167 pages=521 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21568,7 +21292,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p521-t346 pages=521 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations › Missiles ASTER 30 B1 navals › Missiles ASTER 15 navals | C/L › Commandes › Livraisons › Commandes › Livraisons | Avant 2026 › Lots de missiles | 2026 › Lots de missiles | 2027 › Lots de missiles | Après 2027 › Lots de missiles | Cible totale › / |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21583,7 +21307,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p521-t585 pages=521 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21594,7 +21318,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p521-t704 pages=521 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagement 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -21608,7 +21332,7 @@ V – ASPECTS FINANCIERS
 <!-- entete-page: 522 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p522-t127 pages=522 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21694,7 +21418,7 @@ L’opération dénommée « Munitions petit calibre » (MPC) a pour but la prod
 <!-- entete-page: 524 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p524-t140 pages=524 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -21762,7 +21486,7 @@ Le maîtrise d’œuvre est attribuée au groupement constitué du mandataire FN
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p526-t167 pages=526 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations › CINABRE | Événements › Identification biologique :Livraison initiale pour test › Identification biologique :Livraison coupe du monde de rugby › Identification biologique :Livraison JO › AMM CMM 1 | Dates mars 2022 juin 2023 › Juin 2024 › 2028 | Références initiales › 2022 › 2023 › 2024 › 2023 |
 | --- | --- | --- | --- |
@@ -21781,7 +21505,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 (*) Le lancement en réalisation de RMV FDA a été anticipé de 2 ans suite aux décisions de la LPM 2024-2030 En ce qui concerne les autorisations de mise sur le marché (AMM) des contre-mesures médicales (CMM) du PEM CINABRE, les retards sont dus à des aléas techniques et règlementaires.
 
 <!-- tableau id=p526-t525 pages=526-527 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21837,7 +21561,7 @@ Pour CINABRE, en ce qui concerne les lots de cartouches pour masque, la livraiso
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p527-t552 pages=527 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21857,7 +21581,7 @@ Une affectation est prévue sur CINABRE en 2027 pour le lancement d’un nouvel 
 <!-- entete-page: 528 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p528-t140 pages=528 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -21871,7 +21595,7 @@ Une affectation est prévue sur CINABRE en 2027 pour le lancement d’un nouvel 
 <!-- /tableau -->
 
 <!-- tableau id=p528-t301 pages=528 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21947,7 +21671,7 @@ Le calendrier et l’échéancier du programme seront définis lors de leur lanc
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p530-t167 pages=530 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21958,7 +21682,7 @@ V – ASPECTS FINANCIERS
 Une affectation est prévue en 2027 pour le lancement en réalisation du PEM Ballastières.
 
 <!-- tableau id=p530-t308 pages=530 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -21967,7 +21691,7 @@ Une affectation est prévue en 2027 pour le lancement en réalisation du PEM Bal
 <!-- /tableau -->
 
 <!-- tableau id=p530-t408 pages=530 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22002,7 +21726,7 @@ L’incrément 1 renforce substantiellement les moyens de lutte anti-drones dans
 Lancé en réalisation par anticipation de l’incrément 2, l’incrément 2.1 répond à une urgence opérationnelle pour l’acquisition rapide de 3 effecteurs laser 2kW, de 3 systèmes de leurrage GNSS, de prestations de soutien et de mise en service. L’incrément 2.2, lancé fin 2024, vise à accélérer la disponibilité d’une capacité de LAD en mobilité, à massifier et à optimiser les capacités existantes et à poursuivre les expérimentations sur les nouveaux effecteurs. Il comprend notamment l’acquisition de 100 fusils brouilleurs, de 9 systèmes PARADE, de 48 capacités LAD sur Serval (dont 24 au titre du réarmement). Les futurs incréments permettront d’augmenter les capacités de protection et mettront l’accent sur la LAD en mobilité avec la poursuite de la montée en puissance de nouveaux effecteurs, en particulier à énergie dirigée.
 
 <!-- tableau id=p531-t440 pages=531 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -22039,7 +21763,7 @@ L’incrément 2.2 s’appuie sur le groupement Thales LAS - CS Group pour PARAD
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p532-t259 pages=532 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -22050,7 +21774,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p532-t370 pages=532 -->
-4.2 - Échéancier commandes-livraisons
+- **Titre** : 4.2 - Échéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22071,11 +21795,11 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 | ›› Systèmes de leurrage GNSS | Commandes | 3 |  |  |  | 3 |
 | ››› | Livraisons | 3 |  |  |  | 3 |
 
-* La commande des moyens LAD Marine est décalée en 2026 du fait de l’évolution de la menace qui nécessite d’être prise en compte dans le besoin opérationnel. V – ASPECTS FINANCIERS
+- **Note** : * La commande des moyens LAD Marine est décalée en 2026 du fait de l’évolution de la menace qui nécessite d’être prise en compte dans le besoin opérationnel. V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p532-t671 pages=532 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22087,7 +21811,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 533 -->
 
 <!-- tableau id=p533-t140 pages=533 -->
-5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -22096,7 +21820,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p533-t234 pages=533 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22111,10 +21835,8 @@ Les principaux engagements 2027 correspondent à des évolutions sur les systèm
 
 #### ACTION (1,4 %)
 
-#### 11 – Préparation et conduite des opérations d'armement
-
 <!-- tableau id=p533-t491 pages=533 -->
-11 – Préparation et conduite des opérations d'armement
+- **Titre** : 11 – Préparation et conduite des opérations d'armement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -22147,10 +21869,8 @@ L’OS AOP recouvre les dépenses d’activité de la DGA, notamment les dépens
 
 L’OS « dépenses hors dotation budgétaire » (DHDB) recouvre les dépenses réalisées pour fournir à un client public ou privé externe au ministère une prestation d’expertise ou d’essais. Elle est entièrement financée par des fonds de concours et attributions de produits.
 
-##### Autorisations d’engagement et crédits de paiement année 2027 (en €)
-
 <!-- tableau id=p534-t514 pages=534 -->
-Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22174,10 +21894,8 @@ Par rapport à la LFI 2026, les autorisations d’engagements sont en baisse de 
 
 A la différence de l’année dernière, le coût de fonctionnement du budget administratif de l’Organisme Conjoint de Coopération en matière d’Armement (OCCAr) et le coût de fonctionnement de l’Agence Ministérielle de l’Intelligence Artificielle de Défense (AMIAD) ne sont plus imputés sur l’OS FAS.
 
-##### Tableau des engagements et des paiements (en M€)
-
 <!-- tableau id=p535-t206 pages=535 -->
-Tableau des engagements et des paiements (en M€)
+- **Titre** : Tableau des engagements et des paiements (en M€)
 
 | Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22216,7 +21934,7 @@ Tableau des engagements et des paiements (en M€)
 <!-- /tableau -->
 
 <!-- tableau id=p535-t736 pages=535-536 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OS | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
 | --- | --- | --- | --- |
@@ -22285,7 +22003,7 @@ Les travaux d’entretien et de mises aux normes, qui représentent des opérati
 III – ASPECTS FINANCIERS
 
 <!-- tableau id=p537-t507 pages=537 -->
-3.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 3.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22309,7 +22027,7 @@ III – ASPECTS FINANCIERS
 <!-- entete-page: 538 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p538-t140 pages=538 -->
-3.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 3.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -22318,7 +22036,7 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p538-t254 pages=538 -->
-3.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 3.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22395,10 +22113,8 @@ Les principaux engagements prévus en 2027 couvrent :
 
 - le maintien en condition opérationnelle, l’adaptation capacitaire et la mise aux normes des moyens d’essais de la DGA, dont le remplacement d’un 3e avion PC7 obsolescent au profit des moyens aériens de DGA Essais en vol.
 
-#### ACTION 12 – Parts étrangères et programmes civils
-
 <!-- tableau id=p539-t641 pages=539 -->
-ACTION 12 – Parts étrangères et programmes civils
+- **Titre** : ACTION 12 – Parts étrangères et programmes civils
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -22445,10 +22161,8 @@ De par sa nature, cette sous action n’est pas dotée en LFI.
 <!-- p. 541 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 541 -->
 
-#### ACTION 13 – Soutien à l’effort de défense de pays tiers
-
 <!-- tableau id=p541-t167 pages=541 -->
-ACTION 13 – Soutien à l’effort de défense de pays tiers
+- **Titre** : ACTION 13 – Soutien à l’effort de défense de pays tiers
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -22502,10 +22216,8 @@ Un fonds de concours spécifique a été créé afin d’isoler ces dépenses.
 
 #### ACTION (0,3 %)
 
-#### 14 – Acquisitions d’équipements militaires par subsidiarité par les armées
-
 <!-- tableau id=p542-t470 pages=542 -->
-14 – Acquisitions d’équipements militaires par subsidiarité par les armées
+- **Titre** : 14 – Acquisitions d’équipements militaires par subsidiarité par les armées
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -22537,7 +22249,7 @@ Sans objet.
 ##### III – ASPECTS FINANCIERS
 
 <!-- tableau id=p543-t424 pages=543 -->
-3.1 – Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 3.1 – Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22548,7 +22260,7 @@ Sans objet.
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- tableau id=p543-t592 pages=543 -->
-Sans objet 5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : Sans objet 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22577,7 +22289,7 @@ Sans objet.
 ##### III – ASPECTS FINANCIERS
 
 <!-- tableau id=p544-t370 pages=544 -->
-3.1 – Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 3.1 – Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22590,7 +22302,7 @@ Sans objet.
 Sans objet
 
 <!-- tableau id=p544-t537 pages=544 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22619,7 +22331,7 @@ Sans objet
 ##### III – ASPECTS FINANCIERS
 
 <!-- tableau id=p545-t265 pages=545 -->
-3.1 – Autorisations d’engagement et crédits de paiement année 2027 (en €)
+- **Titre** : 3.1 – Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22630,7 +22342,7 @@ Sans objet
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- tableau id=p545-t425 pages=545 -->
-Sans objet 5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : Sans objet 5.3 – Tableau des engagements et des paiements (en M€)
 
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22646,10 +22358,8 @@ Sans objet 5.3 – Tableau des engagements et des paiements (en M€)
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p546-t203 pages=546 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 |  | LFI 2026 | LFI 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- |
@@ -22658,10 +22368,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p546-t366 pages=546 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22671,10 +22379,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p546-t541 pages=546 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |

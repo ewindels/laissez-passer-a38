@@ -550,10 +550,8 @@ En 2023, l’APE a intégré deux indicateurs RSE dans son Rapport annuel de per
 
 En 2023, l’APE va travailler à l’automati-sation de la collecte des données extra-financières des entreprises, pour enrichir le tableau de bord RSE sur des indicateurs clés (alignés sur la CSRD2). Ceux-ci permet-tront de développer la visibilité sur la maturité RSE des entreprises et de fixer des objectifs à moyen terme avec les priorités RSE de l’APE et faire évoluer les pratiques.
 
-###### - environnement : nombre d’entreprises réalisant un bilan carbone complet.
-
 <!-- tableau id=p023-t378 pages=23 -->
-\- environnement : nombre d’entreprises réalisant un bilan carbone complet.
+- **Titre** : - environnement : nombre d’entreprises réalisant un bilan carbone complet.
 
 | Thématique Environnement | Indicateur Entreprises réalisant un bilan GES complet | Périmètre Entreprises APE (suivi RSE) | 2021 41 % | 2022 (En %) 55 % |
 | --- | --- | --- | --- | --- |
@@ -835,10 +833,8 @@ cotée depuis le 8 juin 2023). Il prend en compte la performance des cours de bo
 
 ###### ** TSR : Taux de rendement actionnarial total (« TSR ») du portefeuille coté entre le 30/06/2022 et le 30/06/2023, hors EDF (la société n’étant plus
 
-###### Figure 4. Taille du portefeuille coté et performance globale au 30 juin 2023
-
 <!-- tableau id=p030-t390 pages=30 -->
-Figure  4. Taille du portefeuille coté et performance globale au 30 juin 2023
+- **Titre** : Figure  4. Taille du portefeuille coté et performance globale au 30 juin 2023
 
 |  |  | 30 juin 2023 % de détention par l’État | 30 juin 2023 % des droits de vote théoriques détenus par l’État | 30 juin 2023 Valeur de participa-tion (M€) | juin 2022 - juin 2023 › Variation du titre en % | juin 2022 - juin 2023 Variation en % du benchmark sectoriel européen | 2023 Variation du titre en % | 2022 Variation en % du benchmark sectoriel européen*** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -857,16 +853,14 @@ Figure  4. Taille du portefeuille coté et performance globale au 30 juin 2023
 | TÉLÉCOM | Orange | 13,39% | 21,03% | 3 812 | (4,62%) | (14,34%) | (1,40%) | (17,65%) |
 | SERVICE | FDJ | 20,46% | 27,09% | 1 408 | \+9,15% | \+43,19% | (3,49%) | (15,05%) |
 
-* Hors EDF. ** Une part des actions Thales (26,1 % du capital de la société au 30 juin 2023) a servi à la constitution du fonds pour l’innovation et l’industrie (« FII ») doté initialement de 10 Md€. L’intégralité des titres constitutifs de cette dotation ont été repris postérieurement à la clôture de l’exercice clôt le 30 juin 2023, en date du 5 septembre 2023. *** Les indices sectoriels pris en référence sont : le Stoxx Europe 600 Industrial Goods & Services (ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thalès), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
+- **Note** : * Hors EDF. ** Une part des actions Thales (26,1 % du capital de la société au 30 juin 2023) a servi à la constitution du fonds pour l’innovation et l’industrie (« FII ») doté initialement de 10 Md€. L’intégralité des titres constitutifs de cette dotation ont été repris postérieurement à la clôture de l’exercice clôt le 30 juin 2023, en date du 5 septembre 2023. *** Les indices sectoriels pris en référence sont : le Stoxx Europe 600 Industrial Goods & Services (ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thalès), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
 <!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: Panorama général 31 -->
 
-###### Figure 5. Composition sectorielle du portefeuille coté
-
 <!-- tableau id=p031-t134 pages=31 -->
-Figure  5. Composition sectorielle du portefeuille coté
+- **Titre** : Figure  5. Composition sectorielle du portefeuille coté
 
 | DATES 30 juin 2023 | PORTEFEUILLE COTÉ APE 100% | AÉRONAUTIQUE DÉFENSE 51,6% | ÉNERGIE ET NUCLÉAIRE 18,8% | TRANSPORT AÉRIEN ET INFRASTRUC-TURES 15,7% | TÉLÉCOM 7,6% | AUTOMOBILE 3,4% | SERVICES FINANCIERS 2,8% |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -906,10 +900,8 @@ Le soutien de long terme de l’État actionnaire a été particulièrement util
 <!-- p. 33 -->
 <!-- entete-page: Panorama général 33 -->
 
-###### Figure 6. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE (au 30 juin 2022)
-
 <!-- tableau id=p033-t147 pages=33 -->
-Figure  6. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE (au 30 juin 2022)
+- **Titre** : Figure  6. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE (au 30 juin 2022)
 
 | SNCF | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Standard & Poors Global Ratings Notation de Nombre de Notation de crédit sans crans de crédit finale soutien soutien BBB-6 AA- | Notation de crédit sans soutien A3 | Moody’s Nombre de crans de soutien 3 | Notation de crédit finale Aa3 | Notation de crédit sans soutien A- | Fitch Ratings Nombre de crans de soutien 3 | Notation de crédit finale AA- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,10 +1027,8 @@ Le secteur des matières premières a également connu une performance décevant
 
 Le total des dividendes en numéraire perçus par l’État sur le périmètre coté s’établit à 0,8 Md€, en hausse de 26 %, semblable au rythme de croissance des dividendes payés par les entreprises du CAC 40 (56,5 M€, en hausse de 24 %).
 
-###### Figure 8. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
-
 <!-- tableau id=p035-t580 pages=35 -->
-Figure  8. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
+- **Titre** : Figure  8. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
 
 | Numéraire |  | 2012 3,2 | 2013 4,2 | 2014 4,1 | 2015 3,0 | 2016 1,8 | 2017 1,5 | 2018 1,8 | 2019 2020 1,7 0,3 | 2021 0,9 | 2022 1,4 | TOTAL 23,9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1205,10 +1195,8 @@ Le 1er janvier 2022, l’État a repris un montant de 10 Md€ de dettes, en va
 
 ##### Données chiffrées des comptes combinés de l’État actionnaire
 
-###### Figure 11. Compte de résultat
-
 <!-- tableau id=p041-t184 pages=41 -->
-Figure  11. Compte de résultat
+- **Titre** : Figure  11. Compte de résultat
 
 |  | 31/12/2020 | 31/12/2020 pro forma | 31/12/2021 | 31/12/2021 pro forma | 31/12/2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1231,10 +1219,8 @@ Au 31 décembre 2022, le chiffre d’affaires a augmenté de 66,9 Md€ par rap
 
 favorable sur le chiffre d’affaires d’EDF et à la poursuite de la reprise de l’activité consécutive à une année 2021 encore marquée par la pandémie notamment dans le secteur des transports.
 
-###### Figure 12. Chiffre d’affaires
-
 <!-- tableau id=p041-t478 pages=41 -->
-Figure  12. Chiffre d’affaires
+- **Titre** : Figure  12. Chiffre d’affaires
 
 |  | 31/12/2020 | 31/12/2021 | 31/12/2022 |
 | --- | --- | --- | --- |
@@ -1326,10 +1312,8 @@ Le résultat financier est en dégradation de 4,5 Md€ sur l’exercice 2022, 
 
 Les investissements d’EDF se sont élevés à 21,2 Md€ (20,0 Md€ en 2021). Ils ont concerné principalement (i) le secteur France – Production et Commercialisation pour 5,7 Md€, avec en premier lieu les investissements sur le parc nucléaire en exploitation, essentiellement dans le cadre du programme Grand Carénage, et intégrant des travaux relatifs au phénomène de corrosion sous contrainte, les investissements au titre de Flamanville 3, ainsi que ceux relatifs à la production hydraulique ; (ii) le secteur France – Activités régulées pour 4,7 Md€, essentiellement dans les raccordements clients et producteurs, ainsi que dans le renouvellement du réseau, la qualité de la desserte et la modernisation du réseau ; (iii) le secteur Royaume-Uni pour 4,5 Md€, concernant principalement les investissements réalisés pour le projet Hinkley Point C, dont les travaux d’aménagement mécanique, électrique et calorifique (MEH) sur le dôme ainsi que la fabrication de la cuve du réacteur de la tranche 1 sont terminés et (iv) le secteur EDF Renouvelables pour 1,8 Md€ avec une légère baisse des capacités mises en construction, en éolien et en solaire principalement en Amérique du Nord.
 
-###### Figure 13. SNCF : résultat financier
-
 <!-- tableau id=p042-t461 pages=42 -->
-Figure  13. SNCF : résultat financier
+- **Titre** : Figure  13. SNCF : résultat financier
 
 |  | 31/12/2020 pro forma | 31/12/2021 | 31/12/2022 |
 | --- | --- | --- | --- |
@@ -3057,10 +3041,8 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 
 ## Annexe 1 Participations directes de l’État
 
-###### (en M€)
-
 <!-- tableau id=p098-t168 pages=98-99 -->
-(en M€)
+- **Titre** : (en M€)
 
 | Entreprises | % détenu par l’État fin 2022 | Chiffre d’affaires | Marge opérationnelle (EBE) | Résultat net part du groupe | Capitaux propres part du groupe | Dettes financières nettes | Capacité d’autofinancement | Dividendes versés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3577,7 +3559,6 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 
 <!-- p. 115 -->
 <!-- entete-page: Annexes 115 -->
-<!-- pied-page: 23 novembre 2022. -->
 
 ## Annexe 3 Rémunérations 2022 des dirigeants des entreprises cotées
 
@@ -3638,10 +3619,8 @@ Le levier de la société (endettement net / EBITDA de 0,3x à fin 2022) lui per
 <!-- p. 118 -->
 <!-- entete-page: 118 Rapport d’activité 2022 – 2023 de l’APE -->
 
-## Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2023
-
 <!-- tableau id=p118-t229 pages=118 -->
-Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2023
+- **Titre** : Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2023
 
 | Entreprises Aéroports de Paris (ADP) | Prénom Augustin | Nom De Romanet | Fonction PDG | Rémunération attribuée en 2023 Part variable (montant Total Fixe maximal (montant maximal) versé en 2024) 350 000 100 000 450 000 | Rémunération attribuée en 2023 Part variable (montant Total Fixe maximal (montant maximal) versé en 2024) 350 000 100 000 450 000 | Rémunération attribuée en 2023 Part variable (montant Total Fixe maximal (montant maximal) versé en 2024) 350 000 100 000 450 000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3794,10 +3773,8 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 
 - intégralité de la participation de SNPE à Giat Nexter pour
 
-###### 3 M€ (décembre)
-
 <!-- tableau id=p120-t438 pages=120 -->
-3 M€ (décembre)
+- **Titre** : 3 M€ (décembre)
 
 |  |
 | --- |
@@ -3903,9 +3880,8 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 | › |  | – Augmentation de capital de France Télévisions pour 31,5 M€ (juin 2023) |
 |  |  | – Augmentation de capital de l’Imprimerie Nationale pour 50 M€ (juin 2023) |
 
-* Opérations jusqu’au 30 juin 2023 (à l’exception des opérations de rachat des titres EDF et des frais associés comptabilisés jusqu’au 7 juillet 2023).
-
-** À ces montants s’ajoute l’ensemble des frais (frais de centralisation, frais de courtage, frais d’exécution) à hauteur de 4,87 M€.
+- **Note** : * Opérations jusqu’au 30 juin 2023 (à l’exception des opérations de rachat des titres EDF et des frais associés comptabilisés jusqu’au 7 juillet 2023).
+- **Note** : ** À ces montants s’ajoute l’ensemble des frais (frais de centralisation, frais de courtage, frais d’exécution) à hauteur de 4,87 M€.
 <!-- /tableau -->
 
 <!-- p. 123 -->
@@ -3916,10 +3892,8 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 
 ## Annexe 6 Recettes et emplois du CAS PFE
 
-##### Recettes
-
 <!-- tableau id=p124-t243 pages=124 -->
-Recettes
+- **Titre** : Recettes
 
 | Année | Produits de cessions, par l'État, de titres, parts ou droits de sociétés détenus directement ou indirectement | Reversement de dotations en capital et de produits de réduction de capital ou de liquidation | Remboursement des avances d'actionnaires et créances assimilé | Remboursements de créances liées à d'au-tres investissements, de l'État de nature patrimoniale | Versement du budget général | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3942,10 +3916,8 @@ Recettes
 <!-- p. 125 -->
 <!-- entete-page: Annexes 125 -->
 
-##### Emplois
-
 <!-- tableau id=p125-t139 pages=125 -->
-Emplois
+- **Titre** : Emplois
 
 | Année | Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Achats ou souscriptions de titres, parts ou droits de société | Autres investissements financiers de nature patrimoniale | Prestations de services : Commissions bancaires frais juridiques et frais liés aux opérations | Versements au profit du Mécanisme européen de stabilité | Désendette-ment de l’État ou d’établisse-ments publics de l’État | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4008,10 +3980,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ##### Parité dans les conseils d’administration ou de surveillance des entreprises périmètre de l’APE après les AG 2023
 
-###### (Hors administrateurs salariés et censeurs – 65 entreprises)
-
 <!-- tableau id=p126-t277 pages=126 -->
-(Hors administrateurs salariés et censeurs – 65 entreprises)
+- **Titre** : (Hors administrateurs salariés et censeurs – 65 entreprises)
 
 |  | Taux de féminisation des administrateurs |
 | --- | --- |
@@ -4026,10 +3996,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ##### Parité dans les conseils d’administration ou de surveillance des entreprises cotées du périmètre de l’APE après les AG 2023 (10 entreprises)
 
-###### (Hors administrateurs représentant les salariés et censeurs)
-
 <!-- tableau id=p126-t443 pages=126 -->
-(Hors administrateurs représentant les salariés et censeurs)
+- **Titre** : (Hors administrateurs représentant les salariés et censeurs)
 
 | Entreprises Représentants de l'État (RE/AE) | Taux de féminisation des administrateurs 48 % | Nombre d’administrateurs (hors RS) 27 | Nombre de femmes 13 |
 | --- | --- | --- | --- |
@@ -4057,10 +4025,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ##### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 2023 (49 entreprises)
 
-###### (Hors administrateurs salariés et censeurs)
-
 <!-- tableau id=p127-t179 pages=127 -->
-(Hors administrateurs salariés et censeurs)
+- **Titre** : (Hors administrateurs salariés et censeurs)
 
 |  | Taux de féminisation des administrateurs | Collège parité | Nombre de femmes |
 | --- | --- | --- | --- |

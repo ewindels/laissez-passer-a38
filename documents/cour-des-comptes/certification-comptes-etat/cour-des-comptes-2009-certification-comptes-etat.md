@@ -28,7 +28,6 @@ errata: []
 # EXERCICE 2009
 
 <!-- p. 2 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 #### Table des matières
 
@@ -54,7 +53,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 COUR DES COMPTES II
 
@@ -73,7 +71,6 @@ COUR DES COMPTES II
 L’acte de certification a été délibéré par la formation interchambres « Exécution du budget et comptes de l’Etat » sous la présidence de M.Babusiaux, président de chambre, en présence de M. Alventosa, conseiller maître, rapporteur général, M. Houri, conseiller maître, contre-rapporteur de l’acte de certification, Mmes Briguet, Seyvet, Vergnet, MM. Dahan, Gauron, Lefas, Lefebvre, Mayaud, Monier, de Mourgues, Piolé, Thérond, Vermeulen, conseillers maîtres, membres de la formation interchambres, et de M. Vallernaud, avocat général.
 
 <!-- p. 4 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 DÉLIBÉRÉ III
 
@@ -96,7 +93,6 @@ Madame Mayenobe, secrétaire général, assurait le secrétariat de la chambre d
 Fait à la Cour, le 25 mai 2010.
 
 <!-- p. 5 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 INTRODUCTION 1
 
@@ -116,7 +112,6 @@ L’enjeu principal est aujourd’hui la réussite du déploiement du progiciel 
 
 <!-- p. 6 -->
 <!-- entete-page: 2 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Le compte général de l’Etat
 
@@ -131,7 +126,6 @@ La responsabilité de la tenue et de l’établissement des comptes de l’Etat 
 Le compte général de l’Etat de 2009 a été arrêté par le directeur général des finances publiques le 4 mai 2010 et a fait l’objet d’une attestation par le ministre du budget, des comptes publics et de la réforme de l’Etat le 12 mai 2010. Il est joint au projet de loi portant règlement définitif du budget de 2009, avec le présent acte de certification.
 
 <!-- p. 7 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 INTRODUCTION 3
 
@@ -151,14 +145,12 @@ caractérisée si un élément indépendant de la volonté du certificateur l’
 
 <!-- p. 8 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 L’intensité et la multiplicité combinées des désaccords, des incertitudes et des limitations orientent le jugement professionnel de la Cour pour arrêter, au terme d’une procédure collégiale et contradictoire, sa position en chambre du conseil entre certification sans réserve, certification avec réserves, impossibilité de certifier ou encore refus de certifier.
 
 Au terme des vérifications dont elle rend compte à la fin du présent acte, la Cour estime avoir collecté les éléments probants nécessaires pour fonder sa position sur les comptes de l’exercice 2009.
 
 <!-- p. 9 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 POSITION DE LA COUR SUR LES COMPTES DE L'ETAT DE 2009 5
 
@@ -192,7 +184,6 @@ passifs, les immobilisations non ventilées et les cofinancements d’immobilisa
 
 <!-- p. 10 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Réserves formulées sur les comptes de 2009
 
@@ -213,7 +204,6 @@ Réserve n°6 : des incertitudes et limitations affectent encore les produits r�
 Réserve n°7 : le recensement et la valorisation du patrimoine immobilier de l’Etat et les procédures d’inventaire qui lui sont applicables demeurent affectés d’incertitudes.
 
 <!-- p. 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 POSITION DE LA COUR SUR LES COMPTES DE L'ETAT DE 2009 7
 
@@ -223,7 +213,6 @@ Réserve n°9 : quoique d’importants sujets de désaccords aient été résolu
 
 <!-- p. 12 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 9 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ## II - Motivations détaillées de la position
 
@@ -241,7 +230,6 @@ Réserve n°9 : quoique d’importants sujets de désaccords aient été résolu
 
 <!-- p. 13 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 2 - Les autres immobilisations financières
 
@@ -261,7 +249,6 @@ La participation de l’Etat au FMI
 
 <!-- p. 14 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Les patrimoines affectés
 
@@ -281,7 +268,6 @@ La participation de l’Etat dans la Banque de France
 
 <!-- p. 15 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 3 - Les concessions de service public
 
@@ -299,7 +285,6 @@ La participation de l’Etat dans la Banque de France
 
 <!-- p. 16 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \25. Elle prend acte de l’engagement de l’administration de mener, au cours de l’exercice 2010, une analyse permettant de caractériser le contrôle de l’Etat sur ces différents ouvrages.
 
@@ -323,7 +308,6 @@ Les immobilisations non ventilées (réserve n°8 sur les comptes de 2008)
 
 <!-- p. 17 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Les cofinancements d’immobilisations (réserve n°8 sur les comptes de 2008)
 
@@ -335,7 +319,6 @@ Les cofinancements d’immobilisations (réserve n°8 sur les comptes de 2008)
 
 <!-- p. 18 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 15 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ### C - Réserves substantielles sur les comptes de l’Etat de 2009
 
@@ -362,7 +345,6 @@ Les cofinancements d’immobilisations (réserve n°8 sur les comptes de 2008)
 
 <!-- p. 19 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \42. La faiblesse des liens entre applications limite la possibilité de corroborer les données comptables.
 
@@ -376,7 +358,6 @@ Les cofinancements d’immobilisations (réserve n°8 sur les comptes de 2008)
 
 <!-- p. 20 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 17 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 L’inadaptation des applications à la tenue de la comptabilité générale
 
@@ -394,7 +375,6 @@ L’inadaptation des applications à la tenue de la comptabilité générale
 
 <!-- p. 21 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \53. L’absence d’une comptabilité auxiliaire exploitable ne permet pas à la Cour de corroborer les montants inscrits dans les comptes ni de se prononcer sur l’exhaustivité des charges à payer et des autres dettes non financières de l’Etat, qui présentent un solde de 14 Md€ au 31 décembre 2009.
 
@@ -412,7 +392,6 @@ L’inadaptation des applications à la tenue de la comptabilité générale
 
 <!-- p. 22 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 19 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \60. Il en résulte une limitation dans l’étendue des vérifications et une incertitude sur la fiabilité du processus d’élaboration de l’information financière en annexe.
 
@@ -426,7 +405,6 @@ L’inadaptation des applications à la tenue de la comptabilité générale
 
 <!-- p. 23 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 L’insuffisance des outils de contrôle mis à la disposition du certificateur
 
@@ -448,7 +426,6 @@ Les retards et incertitudes liés à la conception des nouveaux systèmes
 
 <!-- p. 24 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 21 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \72. Dans un nombre trop important de cas, la constatation par les gestionnaires d’une obligation juridique dès sa naissance n’est pas garantie dans Chorus. Cette carence dans la tenue des engagements de l’Etat vis-à-vis des tiers ne permet ni de fiabiliser ni d’automatiser les processus de déversement des produits à recevoir et des charges à payer dans la comptabilité générale.
 
@@ -462,7 +439,6 @@ Les retards et incertitudes liés à la conception des nouveaux systèmes
 
 <!-- p. 25 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 23 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 2 - Les dispositifs ministériels de contrôle interne et d’audit interne
 
@@ -484,7 +460,6 @@ Le contrôle interne ministériel
 
 <!-- p. 26 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \84. La première étape de cette démarche, documentaire et organisationnelle, n’a toutefois pas été franchie par l’ensemble des services gestionnaires.
 
@@ -502,7 +477,6 @@ Le contrôle interne ministériel
 
 <!-- p. 27 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 25 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \91. Le franchissement d’un nouveau stade de maturité dans l’organisation du contrôle interne ne se traduit pas encore, dans un nombre suffisant de ministères, par la mise en œuvre d’outils permettant d’apprécier l’effectivité des dispositifs existants.
 
@@ -522,7 +496,6 @@ Le contrôle interne ministériel
 
 <!-- p. 28 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \99. Les principales d’entre elles concernent les programmes Aide à l’accès au logement (833 M€), Mémoire, reconnaissance et répartition en faveur du monde combattant (481 M€), Recherche spatiale (326 M€), Accompagnement des mutations économiques et développement de l’emploi (557 M€), Handicap et dépendance (820 M€), Emploi outre-mer (221 M€) et Enseignement privé du premier et du second degré (204 M€).
 
@@ -542,7 +515,6 @@ L’audit interne ministériel
 
 <!-- p. 29 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 27 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \106. Le MEEDDM a de son côté poursuivi le développement de sa capacité d’audit comptable et financier, autour du conseil général de l’environnement et du développement durable
 
@@ -562,7 +534,6 @@ L’audit interne ministériel
 
 <!-- p. 30 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 29 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 3 - Le recensement et la valorisation des opérateurs
 
@@ -584,7 +555,6 @@ Le recensement des opérateurs
 
 <!-- p. 31 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \120. Le « stock » des opérateurs immobilisés dans les comptes de l’Etat n’a toujours pas été fiabilisé.
 
@@ -608,7 +578,6 @@ La valorisation des opérateurs
 
 <!-- p. 32 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 31 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \128. Une majorité d’opérateurs ne respectent toujours pas les instructions comptables applicables aux actifs.
 
@@ -626,7 +595,6 @@ La valorisation des opérateurs
 
 <!-- p. 33 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \134. La correcte retranscription des engagements respectifs pris par l’Etat et les opérateurs dans le cadre des dispositifs d’intervention dits « non transparents » n’est pas assurée.
 
@@ -644,7 +612,6 @@ La valorisation des opérateurs
 
 <!-- p. 34 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 33 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \141. La Cour n’est toujours pas en mesure de se prononcer sur la fiabilité du processus de « réconciliation » de dettes et créances réciproques entre l’Etat et ses opérateurs.
 
@@ -664,7 +631,6 @@ La valorisation des opérateurs
 
 <!-- p. 35 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \149. En 2009, 18 universités ayant accédé aux responsabilités et compétences élargies et 3 établissements publics au titre de la loi de sécurité financière du 1er août 2003 (Météo-France pour des comptes consolidés, IFREMER et ANRU) ont, pour la première fois, fait certifier leurs comptes par un commissaire aux comptes. Au 31 décembre 2009, les opérateurs soumis à cette procédure représentent près de 40% de la valeur d’équivalence globale.
 
@@ -672,7 +638,6 @@ La valorisation des opérateurs
 
 <!-- p. 36 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 35 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 4 - Les charges et les passifs d’intervention
 
@@ -690,7 +655,6 @@ Les incertitudes sur les dispositifs d’intervention non audités
 
 <!-- p. 37 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Les engagements de l’Etat vis-à-vis de Réseau Ferré de France (RFF)
 
@@ -712,7 +676,6 @@ Les engagements de l’Etat vis-à-vis de Réseau Ferré de France (RFF)
 
 <!-- p. 38 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 37 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \164. Le montant de cette sortie de ressources peut être estimé de manière fiable jusqu’en 2011.
 
@@ -730,7 +693,6 @@ Les engagements de l’Etat au titre du fonds de compensation pour la TVA (FCTVA
 
 <!-- p. 39 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \170. L’obligation de l’Etat naît dès la réalisation par les collectivités des dépenses éligibles.
 
@@ -752,7 +714,6 @@ Les engagements de l’Etat au titre du fonds de compensation pour la TVA (FCTVA
 
 <!-- p. 40 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 39 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \178. La sortie de ressources liée à cet engagement est probable et sans contrepartie équivalente attendue.
 
@@ -778,7 +739,6 @@ Les engagements de l’Etat au titre de l’allocation adultes handicapés (AAH)
 
 <!-- p. 41 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \188. Son attribution est subordonnée d’une part au constat d’une incapacité par la Commission des droits et de l’autonomie des personnes handicapées (CDAPH) et d’autre part à la vérification de conditions administratives par les caisses de sécurité sociale. Seule la condition de ressources est révisée annuellement.
 
@@ -800,7 +760,6 @@ Les engagements de l’Etat au titre de l’allocation adultes handicapés (AAH)
 
 <!-- p. 42 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 41 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \197. La sortie de ressource peut être évaluée avec une fiabilité suffisante sur la durée de l’engagement de l’Etat.
 
@@ -820,7 +779,6 @@ Les engagements de l’Etat au titre des aides au logement
 
 <!-- p. 43 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \204. L’Etat est engagé à l’égard des bénéficiaires tout au long de la période sur laquelle les conditions d’attribution sont réunies.
 
@@ -840,7 +798,6 @@ Les engagements de l’Etat au titre des aides au logement
 
 <!-- p. 44 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 43 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \212. Quoique l’horizon temporel de cet engagement soit légèrement plus élevé que dans le cas de l’AAH, les évolutions du nombre de bénéficiaires et de l’allocation moyenne versée sont relativement modérées d’une année sur l’autre.
 
@@ -860,7 +817,6 @@ L’absence d’intégration du FNAL et du FNSA dans les comptes de l’Etat
 
 <!-- p. 45 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \219. L’opposition de l’administration à l’intégration du FNAL dans les comptes de l’Etat constitue, en revanche, un désaccord.
 
@@ -880,7 +836,6 @@ Les exonérations de cotisations sur les heures supplémentaires
 
 <!-- p. 46 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 45 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 LOLF. Son évolution est tributaire de celle du dispositif législatif.
 
@@ -898,7 +853,6 @@ Les contrats de désendettement et de développement
 
 <!-- p. 47 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 L’information financière présentée en annexe des comptes
 
@@ -912,7 +866,6 @@ L’information financière présentée en annexe des comptes
 
 <!-- p. 48 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 47 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 5 - Les actifs du ministère de la défense
 
@@ -932,7 +885,6 @@ des stocks. 238. Au 31 décembre 2009, de nombreuses difficultés subsistent cep
 
 <!-- p. 49 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Un environnement comptable qui demeure difficilement auditable
 
@@ -960,7 +912,6 @@ budgétaires d’investissement de l’année et des entrées d’immobilisation
 
 <!-- p. 50 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 49 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \241. Certaines immobilisations en service figurent en comptabilité pour des montants non justifiés très significatifs.
 
@@ -980,7 +931,6 @@ Un périmètre de recensement insuffisamment exhaustif
 
 <!-- p. 51 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \248. Cette décision a eu pour effet de réduire les immobilisations du ministère de la défense de 2,7 Md€ en valeur brute (2,2 Md€ en valeur nette), reclassés en charges, auxquels s’ajoute une partie non déterminée d’immobilisations reclassées en stocks.
 
@@ -1000,7 +950,6 @@ Un périmètre de recensement insuffisamment exhaustif
 
 <!-- p. 52 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 51 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Une valorisation des actifs affectée de nombreuses anomalies
 
@@ -1020,7 +969,6 @@ Une valorisation des actifs affectée de nombreuses anomalies
 
 <!-- p. 53 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \263. La politique de dépréciation des immobilisations et des stocks est mise en œuvre de manière incomplète et hétérogène.
 
@@ -1028,7 +976,6 @@ Une valorisation des actifs affectée de nombreuses anomalies
 
 <!-- p. 54 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 53 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 6 - Les produits régaliens
 
@@ -1050,7 +997,6 @@ Un risque inhérent élevé
 
 <!-- p. 55 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 L’insuffisance des contrôles
 
@@ -1070,7 +1016,6 @@ L’insuffisance des justifications
 
 <!-- p. 56 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 55 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \278. La documentation relative aux méthodes de valorisation des agrégats les plus significatifs constitue une avancée certaine. Mais elle ne suffit pas pour valider les écritures manuelles, si elle n’est pas accompagnée de pièces justificatives s’appuyant sur un contrôle formalisé et reposant sur des données de gestion qui soient auditables. En l’occurrence, le résumé général des rôles n’a été communiqué à la Cour qu’après l’achèvement des missions finales, ce qui en a interdit l’exploitation pour la mission de certification. En outre, la Cour n’a toujours pas accès aux données unitaires anonymisées relatives aux particuliers imposables. Ces données sont pourtant à l’origine des écritures comptables.
 
@@ -1084,7 +1029,6 @@ L’insuffisance des justifications
 
 <!-- p. 57 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 L’insuffisance de l’analyse et du recensement des flux
 
@@ -1104,7 +1048,6 @@ L’information financière présentée en annexe des comptes
 
 <!-- p. 58 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 57 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \289. Toutefois, les modalités du recensement manuel de ces informations ne garantissent pas l’exhaustivité des données reprises dans le tableau figurant en annexe.
 
@@ -1114,7 +1057,6 @@ L’information financière présentée en annexe des comptes
 
 <!-- p. 59 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 59 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 7 - Le patrimoine immobilier de l’Etat
 
@@ -1138,7 +1080,6 @@ Le recensement du patrimoine
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \300. L’insuffisante fiabilité de la notion de contrôle des biens recensés dans le module RE-FX et des restitutions dont elle fait l’objet ne permet pas à la Cour de s’assurer de la correcte retranscription dans les comptes de l’Etat des seuls actifs appelés à y figurer.
 
@@ -1158,7 +1099,6 @@ La valorisation du patrimoine
 
 <!-- p. 61 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 61 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \307. Les vérifications de la Cour ont été limitées par l’insuffisance du lien unissant les objets valorisés dans le module RE-FX et les immobilisations auxquelles ils correspondent dans le module FI-AA.
 
@@ -1174,7 +1114,6 @@ La valorisation du patrimoine
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Les autres procédures d’inventaires
 
@@ -1190,7 +1129,6 @@ Les autres procédures d’inventaires
 
 <!-- p. 63 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 63 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 8 - La caisse d’amortissement de la dette sociale
 
@@ -1214,7 +1152,6 @@ Les autres procédures d’inventaires
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \327. Enfin, l’Etat détient un pouvoir de contrôle sur la CADES en vertu de dispositions explicites. En effet, l’établissement public est placé sous sa tutelle. Son programme d’émission d’emprunts est décidé par le conseil d’administration et est soumis à l’approbation du ministre chargé de l’économie et des finances. L’intervention de la CADES sur les marchés est à la fois disjointe de celle de l’Etat et coordonnée avec ses propres émissions.
 
@@ -1234,7 +1171,6 @@ Les autres procédures d’inventaires
 
 <!-- p. 65 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 65 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Européenne) et la Caisse des dépôts et consignations (dont la nature est très différente de celle de la CADES).
 
@@ -1256,20 +1192,16 @@ Européenne) et la Caisse des dépôts et consignations (dont la nature est trè
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \343. Les décisions permettant à la Cour de constater que la CADES ne réunit plus les critères justifiant de son classement parmi les entités contrôlées n’ont pas été prises à ce stade.
 
 <!-- p. 67 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 67 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ### D - Autres réserves sur les comptes de l’Etat de 2009
 
-##### 9 - Les autres immobilisations et stocks des ministères civils
-
 <!-- tableau id=p067-t246 pages=67 -->
-9 -  Les autres immobilisations et stocks des ministères civils
+- **Titre** : 9 -  Les autres immobilisations et stocks des ministères civils
 
 |  |
 | --- |
@@ -1283,7 +1215,6 @@ Européenne) et la Caisse des dépôts et consignations (dont la nature est trè
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \349. Les numéros d’inventaire des biens recensés ne sont pas uniques au plan national et peuvent changer d’une année à l’autre, ce qui rend impossible leur utilisation à des fins de contrôle, en particulier pour vérifier la reprise des données antérieures.
 
@@ -1305,7 +1236,6 @@ Européenne) et la Caisse des dépôts et consignations (dont la nature est trè
 
 <!-- p. 69 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 69 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \358. La Cour n’a pas été en mesure de rapprocher les données de la base CISIS des données comptables. Les écarts significatifs qui ont été constatés n’ont pas été justifiés.
 
@@ -1325,7 +1255,6 @@ Les actifs du budget annexe de l’aviation civile
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 Les logiciels produits en interne
 
@@ -1348,7 +1277,6 @@ Les logiciels produits en interne
 \373. Les conditions dans lesquelles ont été immobilisées les dépenses de personnel liées à ces projets ne permettent pas de conclure à l’exhaustivité et à la correcte valorisation des actifs correspondants.
 
 <!-- p. 71 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 COMPTE RENDU DES VERIFICATIONS 71
 
@@ -1366,7 +1294,6 @@ COMPTE RENDU DES VERIFICATIONS 71
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ##### 1 - Les vérifications intermédiaires sur les comptes de l’Etat de 2009
 
@@ -1387,7 +1314,6 @@ Le contenu des missions intermédiaires
 \385. En ce qui concerne les relations avec la sécurité sociale, les vérifications effectuées auprès du ministère du budget, des comptes publics et de la réforme de l’Etat ont porté sur les impôts et taxes affectés et les procédures d’inventaires comptables. L’examen du contrôle interne des opérations gérées par des organismes de sécurité sociale pour le compte de l’Etat, traduites dans les charges de transfert
 
 <!-- p. 73 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 COMPTE RENDU DES VERIFICATIONS 73
 
@@ -1405,7 +1331,6 @@ Incidence des vérifications en missions intermédiaires
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 − 15 rapports de synthèse de mission intermédiaire par sous-cycle
 
@@ -1432,7 +1357,6 @@ Le contenu des missions finales
 \395. Des analyses informatisées des données issues de la comptabilité générale ont été conduites sur la totalité des comptes de gestion des 153 postes comptables centralisateurs. L’objectif de ces travaux est de collecter des éléments probants permettant d'obtenir une assurance raisonnable quant à la qualité et à l'intégrité de l'information issue de l'application CGL.
 
 <!-- p. 75 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 COMPTE RENDU DES VERIFICATIONS 75
 
@@ -1447,7 +1371,7 @@ Incidence des vérifications en missions finales
 \399. Au terme des vérifications finales sur les comptes de l’Etat de 2009, 187 observations d’audit – comprenant 107 demandes de modification du compte général de l’Etat – ont été formulées, soit 96 de moins que sur les comptes de l’exercice précédent.
 
 <!-- tableau id=p075-t494 pages=75 -->
-\400. L’incidence des 60 demandes de modifications qui ont fait l’objet d’une prise en compte satisfaisante par le producteur des comptes est la suivante :
+- **Titre** : 400. L’incidence des 60 demandes de modifications qui ont fait l’objet d’une prise en compte satisfaisante par le producteur des comptes est la suivante :
 
 | En Md€ | Sens des écritures corrigées › Amélioration | Sens des écritures corrigées › Dégradation | Net |
 | --- | --- | --- | --- |
@@ -1460,10 +1384,9 @@ Incidence des vérifications en missions finales
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 <!-- tableau id=p076-t203 pages=76 -->
-\401. L’incidence des 43 demandes de modifications qui font l’objet d’un désaccord avec le producteur des comptes est la suivante :
+- **Titre** : 401. L’incidence des 43 demandes de modifications qui font l’objet d’un désaccord avec le producteur des comptes est la suivante :
 
 | En Md€ | Modifications demandées | Modifications comptabilisées |
 | --- | --- | --- |
@@ -1479,7 +1402,6 @@ Incidence des vérifications en missions finales
 \403. Le rapport en vue de la certification (introduction, motivations détaillées de la position, compte rendu des vérifications opérées) a été contredit avec tous les ministères pour la ou les parties les concernant et a donné lieu à audition des secrétaires généraux et directeurs d’administration centrale principalement concernés le 3 mai 2010 devant la formation interchambres « exécution du budget et comptes de l’Etat ».
 
 <!-- p. 77 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ANNEXE : ETATS FINANCIERS DE L’ETAT DE 2009 77
 
@@ -1493,17 +1415,15 @@ Le jeu complet des états financiers composant le compte général de l’Etat, 
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 \404. Le bilan au 31 décembre 2009.
 
 <!-- p. 79 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ANNEXE : ETATS FINANCIERS DE L’ETAT DE 2009 79
 
 <!-- tableau id=p079-t192 pages=79 -->
-\405. Le compte de résultat de 2009 : Tableau des charges nettes.
+- **Titre** : 405. Le compte de résultat de 2009 : Tableau des charges nettes.
 
 | En millions € | + |  | 2009 | 2008 (*) | 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -1542,10 +1462,9 @@ ANNEXE : ETATS FINANCIERS DE L’ETAT DE 2009 79
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 <!-- tableau id=p080-t222 pages=80 -->
-\406. Le compte de résultat de 2009 : Tableau des produits régaliens nets et solde des opérations de l’exercice.
+- **Titre** : 406. Le compte de résultat de 2009 : Tableau des produits régaliens nets et solde des opérations de l’exercice.
 
 | En millions € | 2009 | 2008 (*) | 2007 |
 | --- | --- | --- | --- |
@@ -1584,12 +1503,11 @@ Ressources propres de l'Union européenne basées sur le revenu national brut et
 PRODUITS REGALIENS NETS  (XVI) SOLDE DES OPERATIONS DE L'EXERCICE (XVI - XII)
 
 <!-- p. 81 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ANNEXE : ETATS FINANCIERS DE L’ETAT DE 2009 81
 
 <!-- tableau id=p081-t204 pages=81 -->
-\407. Le tableau des flux de trésorerie de 2009
+- **Titre** : 407. Le tableau des flux de trésorerie de 2009
 
 | En millions d'€ | 2009 | 2008 retraité (*) | 2007 |
 | --- | --- | --- | --- |
@@ -1640,7 +1558,6 @@ ANNEXE : ETATS FINANCIERS DE L’ETAT DE 2009 81
 (*) Chiffres retraités conformément aux règles de présentation de l'information comparatives développées dans la note 2.4 Informations comparatives retraitées
 
 <!-- p. 82 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 COUR DES COMPTES 83
 
@@ -1688,7 +1605,6 @@ La certification des comptes de l’Etat – Exercice 2006 (mai 2007)
 
 <!-- p. 83 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 ###### * Rapport de certification des comptes du régime général de sécurité sociale :
 
@@ -1729,7 +1645,6 @@ Les concours publics aux établissements de crédit : premiers constats, premiè
 Les communes et l’école de la République (décembre 2008)
 
 <!-- p. 84 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’État exercice 2009 – mai 2010 -->
 
 COUR DES COMPTES 85
 

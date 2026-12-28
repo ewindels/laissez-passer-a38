@@ -530,8 +530,9 @@ favoriser la recherche et l’innovation
 
 Dans le cadre de ce contrôle, le rapporteur spécial s’intéresse toutefois tout particulièrement aux dépenses fiscales donnant lieu à des restitutions. Pour mémoire, en France, les 5 principales dépenses fiscales donnant lieu à des restitutions étaient les suivantes en 2024 :
 
-<!-- tableau id=p029-t258 pages=29 unite="(en milliards d’euros)" -->
-Principales dépenses fiscales donnant lieu à des restitutions en 2024
+<!-- tableau id=p029-t258 pages=29 -->
+- **Titre** : Principales dépenses fiscales donnant lieu à des restitutions en 2024
+- **Unité** : (en milliards d’euros)
 
 | Impôt |  | Part restituée | Part imputée | Total |
 | --- | --- | --- | --- | --- |
@@ -540,9 +541,9 @@ Principales dépenses fiscales donnant lieu à des restitutions en 2024
 | TICPE | Remboursement d’une fraction de taxe sur le gazole utilisé par certains véhicules routiers | 1,1 | nc | nc |
 | TICPE | Remboursements partiels en faveur des agriculteurs | 0,5 | nc | nc |
 | › IR | CI Frais de de garde jeunes enfants | 0,4 | 1,3 | 1,7 |
-<!-- /tableau -->
 
-Source : commission des finances d’après la direction générale des finances publiques
+- **Source** : commission des finances d’après la direction générale des finances publiques
+<!-- /tableau -->
 
 Les analyses des services économiques des principales capitales européennes laissent apparaître un recours disparate, mais globalement limité, à de tels dispositifs.
 
@@ -1092,7 +1093,7 @@ Le service économique à Berlin insiste toutefois sur le fait, qu’au-delà de
 L’impact budgétaire de ces mesures a été évalué comme suit par le gouvernement, et permet de mesurer l’importance de la mesure d’amortissement dégressif pour l’investissement, qui, si elle est limitée dans le temps, voit néanmoins son coût annuel dépasser celui du CIR français, avec un coût supérieur à 12 milliards d’euros en 2028 :
 
 <!-- tableau id=p058-t367 pages=58 -->
-Coût du paquet fiscal de 2025
+- **Titre** : Coût du paquet fiscal de 2025
 
 | En Md€ (écart aux recettes à législation constante) | 2025 | 2026 | 2027 | 2028 | 2029 |
 | --- | --- | --- | --- | --- | --- |
@@ -1100,9 +1101,9 @@ Coût du paquet fiscal de 2025
 | Amortissement dégressif sur les investissements | - 0,2 | - 2,2 | - 7,3 | - 12, 3 | - 9,7 |
 | Amortissement sur les voitures électriques | - 0,5 | - 1,8 | - 2,1 | 0,1 | 2,7 |
 | Diminution du taux d’impôt sur les sociétés*1 | - | - | - | - 4,1 | - 9,5 |
-<!-- /tableau -->
 
-Source : SER de Berlin, d’après le projet de texte du gouvernement.
+- **Source** : SER de Berlin, d’après le projet de texte du gouvernement.
+<!-- /tableau -->
 
 Le paquet fiscal traduit les engagements pris dans le contrat de coalition pour soutenir rapidement l’économie, constituant un « plan d’action immédiat pour l’investissement » (Investititonssofortprogramm) en faveur du site de production allemand. Ce paquet entré en vigueur à l’été 2025 est souvent appelé « Wachstumsbooster » (accélérateur de croissance).
 
@@ -1144,7 +1145,7 @@ Les travailleurs indépendants qui consacrent au moins 500 heures par exercice f
 <!-- entete-page: - 61 - -->
 
 <!-- tableau id=p061-t119 pages=61 -->
-Comparaison entre le WBSO et le CIR
+- **Titre** : Comparaison entre le WBSO et le CIR
 
 |  | WBSO – Pays-Bas | CIR – France |
 | --- | --- | --- |
@@ -1157,9 +1158,9 @@ Comparaison entre le WBSO et le CIR
 | ›› Bénéficiaires individuels | Oui, sous forme de déduction forfaitaire | Non |
 | ›› Versement de l’avantage | Réduction immédiate des sommes reversées au titre des salaires | Imputation sur l’impôt puis remboursement selon les règles applicables |
 | ›› Budgétisation et coût | Budgété à hauteur de 1,8 milliard d’euros en 2026 | Dépense fiscale évaluée à 8,0 milliards d’euros en 2026 |
-<!-- /tableau -->
 
-Source : Commission des finances d’après le SER de la Haye.
+- **Source** : Commission des finances d’après le SER de la Haye.
+<!-- /tableau -->
 
 b) En Espagne, un dispositif moins coûteux mais plus incitatif
 
@@ -1169,7 +1170,7 @@ Le service économique de Madrid précise que « plusieurs dispositions fiscales
 <!-- entete-page: - 62 - -->
 
 <!-- tableau id=p062-t119 pages=62 -->
-Comparaison entre le CIR et plusieurs dépenses fiscales s’en approchant
+- **Titre** : Comparaison entre le CIR et plusieurs dépenses fiscales s’en approchant
 
 | Fondement › Nature › Taux principal | Espagne – R&D › Article 35 de la loi 27/2014 › Déduction de l’impôt sur les sociétés › 25 % des dépenses de R&D | Espagne – revenus de PI › Article 23 de la loi 27/2014 › Réduction des revenus imposables › Réduction pouvant atteindre 60 % des revenus concernés | France – CIR › Article 244 quater B du CGI › Crédit d’impôt › 30 % jusqu’à 100 M€ de dépenses |
 | --- | --- | --- | --- |
@@ -1181,9 +1182,9 @@ Comparaison entre le CIR et plusieurs dépenses fiscales s’en approchant
 | ›› Évaluation | AIReF1 : 1 € d’avantage → 1,5 € de R&D supplémentaire | — | — |
 | ››› Limite identifiée | Plafonds réduisant l’utilisation immédiate et l’attractivité (25 % du montant brut de l’impôt ; 50 % sous conditions) | — | Coût budgétaire élevé |
 | ››› Coût | 672 millions d’euro en 2023 pour R&D+i | 60,4 millions d’euro en 2021 | 7,8 milliards d’euro en 2024 |
-<!-- /tableau -->
 
-Source : Commission des finances d’après le SER de Madrid.
+- **Source** : Commission des finances d’après le SER de Madrid.
+<!-- /tableau -->
 
 Le dispositif de déduction espagnole au titre des activités de recherche et développement semble faire preuve de son efficacité, avec un effet de levier d’1,5x, là où le CIR français est plus proche de 1x (cf. ci-après).
 
@@ -1216,7 +1217,7 @@ L’originalité du dispositif italien tient à son périmètre. À côté de la
 La différence est également importante concernant la liquidité du dispositif. Alors que le CIR français peut, dans certaines situations, notamment pour les PME, faire l’objet d’un remboursement immédiat, le crédit italien est utilisé par compensation avec des dettes fiscales ou sociales1.
 
 <!-- tableau id=p064-t301 pages=64 -->
-Comparaison entre le CIR et plusieurs dépenses fiscales s’en approchant
+- **Titre** : Comparaison entre le CIR et plusieurs dépenses fiscales s’en approchant
 
 |  | France – CIR | Italie – crédit R&D | Italie – innovation / design |
 | --- | --- | --- | --- |
@@ -1226,9 +1227,9 @@ Comparaison entre le CIR et plusieurs dépenses fiscales s’en approchant
 | ››› Plafond | 100 M€ de dépenses au taux de 30 % | 5 M€ de crédit | 2 M€ de crédit selon les catégories |
 | ››› Dépenses éligibles | Personnel, dépenses de fonctionnement, amortissements, sous-traitance, etc. | Personnel, instruments de laboratoire, contrats de recherche, brevets | Selon la catégorie d’activité |
 | ››› Coût / utilisation | 7,8 Md€ en 2024 | 920 M€ de crédits déclarés pour R&D, transition écologique et innovation technologique |  |
-<!-- /tableau -->
 
-Source : Commission des finances d’après le SER de Rome.
+- **Source** : Commission des finances d’après le SER de Rome.
+<!-- /tableau -->
 
 Le dispositif italien n’est pas sans rappeler le crédit d’impôt collection français (CIC), souvent appelé « CIR textile-habillement-cuir », codifié à l’article 244 quater B du code général des impôts, et dont le coût modeste est compris dans celui du CIR et estimé à 50 millions d’euros.
 
@@ -1974,7 +1975,7 @@ La commission a adopté les recommandations du rapporteur spécial et a autoris�
 # TABLEAU DE MISE EN OEUVRE ET DE SUIVI
 
 <!-- tableau id=p107-t200 pages=107-109 -->
-L’ensemble des recommandations du rapport est adressé au Gouvernement.
+- **Titre** : L’ensemble des recommandations du rapport est adressé au Gouvernement.
 
 | N° de la proposition | Proposition | Calendrier prévisionnel | Support |
 | --- | --- | --- | --- |

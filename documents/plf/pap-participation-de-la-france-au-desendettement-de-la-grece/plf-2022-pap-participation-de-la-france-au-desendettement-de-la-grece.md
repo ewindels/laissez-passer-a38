@@ -267,10 +267,8 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p017-t262 pages=17 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -279,10 +277,8 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 | Total | 0 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t421 pages=17 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -296,10 +292,8 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p018-t263 pages=18 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -307,10 +301,8 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 | Total | 0 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t392 pages=18 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -321,10 +313,8 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 <!-- p. 19 -->
 <!-- entete-page: PLF 2022 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 19 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p019-t226 pages=19 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -340,10 +330,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p020-t286 pages=20 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -359,20 +347,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p021-t318 pages=21 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 342 070 000 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 0 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 243 170 000 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 98 900 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p021-t434 pages=21 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,10 +368,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 98 900 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p021-t669 pages=21 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -412,10 +394,8 @@ Au regard du nouvel échéancier de paiement communiqué en annexe aux lettres d
 
 ### ACTION %
 
-### 01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre
-
 <!-- tableau id=p023-t254 pages=23 -->
-01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre
+- **Titre** : 01 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -429,10 +409,8 @@ En 2022, il n’est pas nécessaire de procéder à une ouverture de crédits de
 
 ### ACTION %
 
-### 02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP
-
 <!-- tableau id=p023-t469 pages=23 -->
-02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP
+- **Titre** : 02 – Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -444,10 +422,8 @@ L’action 02 de ce programme concerne la mise en œuvre de la restitution à la
 
 En 2020, 480,6 M€ d’autorisations d’engagement ont été ouvertes pour permettre de couvrir les besoins jusqu’en 2022. Les crédits de paiement sont ouverts annuellement en fonction des besoins, soit 98,9 M€ en 2022.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p023-t682 pages=23 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -492,10 +468,8 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p027-t262 pages=27 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -503,10 +477,8 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 | Total | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t376 pages=27 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -519,30 +491,24 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p028-t263 pages=28 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
-
-### 2021 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p028-t363 pages=28 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p028-t534 pages=28 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -556,10 +522,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p029-t286 pages=29 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -574,20 +538,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p030-t318 pages=30 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 0 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 0 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p030-t434 pages=30 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,10 +559,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 0 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p030-t669 pages=30 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -616,10 +574,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION %
 
-### 01 – Rétrocessions de trop-perçus à la Banque de France
-
 <!-- tableau id=p031-t242 pages=31 -->
-01 – Rétrocessions de trop-perçus à la Banque de France
+- **Titre** : 01 – Rétrocessions de trop-perçus à la Banque de France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |

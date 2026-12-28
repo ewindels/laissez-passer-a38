@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 3 -->
 
 ## Le mot du Premier président
 
@@ -41,7 +40,6 @@ La première partie du présent rapport a été établie sur la base des retours
 La deuxième partie, qui ne figurait pas dans la précédente édition, répond au souci des juridictions financières d’enrichir l’exercice en offrant des éléments d’analyse plus qualitatifs sur notre impact. À ce titre, elle rend compte des résultats de onze enquêtes que la Cour a réalisées en 2022 pour examiner les mesures prises à la suite de précédents contrôles ayant porté sur des organismes ou dispositifs aussi divers que le service des retraites de l’État, l’aval du cycle du combustible nucléaire, le Mobilier national, l’allocation aux adultes handicapés (AAH), l’Ordre des médecins ou encore la tarification des accidents du travail et des maladies professionnelles.
 
 <!-- p. 2 -->
-<!-- pied-page: 4 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Ces analyses confirment que nos travaux contribuent effectivement à l’amélioration des politiques et de la gestion publiques. Elles montrent aussi que les juridictions financières peuvent encore progresser dans la formulation de leurs recommandations.
 
@@ -52,14 +50,12 @@ Le suivi des recommandations formulées par les juridictions financières leur p
 Enfin, une troisième partie présente, conformément à l'article L. 143-9 du code des juridictions financières un bilan des poursuites engagées à l’encontre des personnes justiciables de la Cour des comptes et des transmissions adressées à l'autorité judiciaire.
 
 <!-- p. 3 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 5 -->
 
 ##### Art. 15 – La société a le droit de demander compte à tout agent public de son administration.
 
 ###### Déclaration des Droits de l’Homme et du Citoyen du 26 août 1789
 
 <!-- p. 5 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 7 -->
 
 ## La Cour des comptes Qu’a-t’elle suivi en 2022 ?
 
@@ -120,7 +116,6 @@ Compétences économiques et financières de l’État, financement de l’écon
 ###### et intégration, cohésion sociale et solidarité, générosité publique
 
 <!-- p. 6 -->
-<!-- pied-page: 8 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ## Combien de CRTC ? Qu’ont-elles suivi en 2022 ?
 
@@ -259,7 +254,6 @@ Nouméa
 29
 
 <!-- p. 7 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 9 -->
 
 ## Sommaire
 
@@ -298,7 +292,6 @@ Nouméa
 ###### D - Le suivi des recommandations contribue à diffuser une culture de la régularité et de la maîtrise des risques  35 1 - Le suivi réalisé par les CRTC incite les collectivités à mener à leur terme des réformes sensibles 36 2 - Les rappels au droit contribuent à la responsabilisation des gestionnaires publics locaux 37
 
 <!-- p. 8 -->
-<!-- pied-page: 10 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### E - Le suivi des recommandations contribue à la qualité de service et au bon fonctionnement des équipements publics locaux 38
 
@@ -347,7 +340,6 @@ Nouméa
 ###### 4 - La préservation et la valorisation du patrimoine national 73
 
 <!-- p. 9 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 11 -->
 
 ##### Le conseil national des activités privées de sécurité (CNAPS) 75
 
@@ -402,7 +394,6 @@ Nouméa
 ###### 3 - Les transmissions adressées à l’autorité judiciaire 113
 
 <!-- p. 10 -->
-<!-- pied-page: 12 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 #### Réponses des administrations, organismes et personnes concernés
 
@@ -441,7 +432,6 @@ Nouméa
 # Formulation et suivi des recommandations des juridictions financières
 
 <!-- p. 13 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 15 -->
 
 ## Le cadre général de formulation et de suivi des recommandations
 
@@ -486,7 +476,6 @@ Source : Cour des comptes
 1  À l’exception des travaux contentieux et de ceux relevant de la certification des comptes de l’État et du régime général de la sécurité sociale, pour lesquels des procédures spécifiques sont définies. 2  La Cour des comptes comporte sept chambres, une chambre spécialisée dans le contentieux et six chambres « thématiques », ayant chacune un domaine de compétences. Elles peuvent travailler soit séparément, soit ensemble si le sujet examiné est transversal. Lorsque l’enquête comporte à la fois un volet « État » et un volet « collectivités territoriales », la Cour et les chambres régionales et territoriales des comptes travaillent ensemble pour la réaliser et délibérer sur le rapport.
 
 <!-- p. 14 -->
-<!-- pied-page: 16 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### Benoît Malbrancke
 
@@ -509,7 +498,6 @@ Les recommandations constituent une des pierres angulaires des travaux des jurid
 L’élaboration des recommandations fait l’objet d’une attention particulière et de nombreux échanges avec les administrations contrôlées, car il s’agit d’une spécificité des juridictions financières et d’un levier important pour la mise en œuvre de nos conclusions. À l’issue de l’instruction, durant laquelle les rapporteurs se forgent une opinion et élaborent des projets de recommandations sur la base de leurs entretiens, déplacements et contrôles, les principales conclusions sont évoquées durant un entretien de fin de contrôle avec les administrations concernées, qui est l’occasion de présenter chacune des recommandations envisagées pour s’assurer de leur pertinence et de leur bonne compréhension. Une fois les observations provisoires adoptées par un délibéré collégial, les projets de recommandations sont adressés aux administrations contrôlées, qui ont un mois pour faire leurs remarques et peuvent être auditionnées à leur demande ou à celle de la Cour. Toutes les réponses sont analysées et examinées lors d’un second délibéré collégial, qui peut décider d’ajouter, de retirer ou de modifier des recommandations sur la base des éléments qui ont été apportés. Cette procédure garantit que les recommandations correspondent précisément à l’objectif défini par la Cour et qu’elles sont à la fois réalistes et bien comprises par ceux qui vont les mettre en œuvre.
 
 <!-- p. 15 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 17 -->
 
 Les constats et recommandations sont contredits : ils sont adressés aux responsables des administrations ou organismes concernés qui peuvent ainsi faire part de toutes leurs observations. Ils ne sont définitifs qu’après prise en compte de ces observations et, s’il y a lieu, audition de ces mêmes responsables.
 
@@ -534,7 +522,6 @@ Pour les CRTC, la loi du 7 août 2015 portant nouvelle organisation territoriale
 3  Certains rapports ne sont pas publiés, notamment lorsqu’ils comportent des observations constituant des secrets protégés par la loi (secret des affaires, secret de la défense, secret médical…).
 
 <!-- p. 16 -->
-<!-- pied-page: 18 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### Compétences de contrôle respectives de la Cour des comptes et des CRTC
 
@@ -597,7 +584,6 @@ Source : Cour des comptes
 - Norme professionnelle III-97 : « La Cour et les chambres régionales et territoriales des comptes informent annuellement le public du suivi de leurs recommandations »
 
 <!-- p. 17 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 19 -->
 
 Le suivi des recommandations, défini par la norme 39 de l’ISSAI-ESS-300 de l’Organisation internationale des Institutions supérieures de contrôle (ISC) des finances publiques (INTOSAI), est un sujet
 
@@ -624,7 +610,6 @@ fréquemment débattu dans le cadre de la coopération internationale entre ISC 
 De plus, lorsqu’un contrôle ou une enquête portant sur un organisme ou une politique publique déjà examiné quelques années auparavant est ouvert, le suivi des recommandations qui avaient alors été formulées est systématiquement effectué, de façon à apprécier leur degré de mise en œuvre.
 
 <!-- p. 18 -->
-<!-- pied-page: 20 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ### E - Comment se mesure la mise en œuvre des recommandations ?
 
@@ -655,7 +640,6 @@ Le taux global de mise en œuvre des recommandations par les organismes contrôl
 La baisse de la proportion de « recommandations complètement suivies d’effet  » et la hausse symétrique de celle des recommandations dont la mise en œuvre est partielle est l’illustration d’une temporalité de mise en œuvre assez différente selon la nature de la recommandation.
 
 <!-- p. 19 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 21 -->
 
 ###### Évolution globale du degré de mise en œuvre des recommandations de la Cour et des CRTC au cours des cinq dernières campagnes de suivi
 
@@ -700,7 +684,6 @@ En effet, il permet de mesurer l’appropriation de nos recommandations par les 
 ###### Enfin le suivi des recommandations donne sens aux travaux des équipes. Il nourrit les échanges en offrant autant de recul que de perspectives, et alimente les débats internes sur la programmation, clef de voûte de notre organisation.
 
 <!-- p. 21 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 23 -->
 
 ## Le suivi de la mise en oeuvre des recommandations de la Cour des comptes
 
@@ -742,20 +725,17 @@ La proportion de recommandations complètement ou partiellement mises en œuvre 
 
 La tendance sur quatre ans est une baisse sensible de la part des recommandations complètement ou partiellement mises en œuvre, celles des recommandations non mises en œuvre étant passées de 20 % en 2018 à 34 % en 2022.
 
-###### Nombre de recommandations de la Cour suivies au cours des cinq dernières années
-
 <!-- tableau id=p021-t675 pages=21 -->
-Nombre de recommandations de la Cour suivies au cours des cinq dernières années
+- **Titre** : Nombre de recommandations de la Cour suivies au cours des cinq dernières années
 
 | Millésime des rapports et recommandations › Campagne de suivi | 2015 › 2018 | 2016 › 2019 | 2017 › 2020 | 2018 › 2021 | 2019 › 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de recom­mandations suivies | 553 | 626 | 411 | 399 | 520 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 22 -->
-<!-- pied-page: 24 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### Évolution du degré de mise en œuvre des recommandations de la Cour au cours des cinq dernières campagnes de suivi (2018 à 2022)
 
@@ -802,7 +782,6 @@ Dans la plupart des cas, un même rapport de la Cour comporte des recommandation
 Les recommandations relatives à la gestion des organismes contrôlés sont celles qui visent à des améliorations d’ordre opérationnel (organisation interne, budget, ressources humaines, achats, immobilier, systèmes d’information etc.).
 
 <!-- p. 23 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 25 -->
 
 ###### a) Un exemple en matière de gestion budgétaire : la réforme engagée du réseau des trains Intercités
 
@@ -825,7 +804,6 @@ La direction générale du travail a depuis fait part d’avancées significativ
 Les efforts doivent toutefois se poursuivre en ce qui concerne le ciblage des risques par l’instauration d’un système de cotation, l’application effective du nouveau régime de sanctions et le partage des données entre les services de contrôle nationaux et européens. À titre d’illustration, la France traite encore trop lentement les demandes d’informations de ses homologues européens avec un délai moyen de traitement des saisines certes réduit à 46 jours en 2021 (contre 138 jours en 2020). Cet effort demeure insuffisant pour se conformer à la norme européenne de 25 jours et même pour se rapprocher des délais observés il y a quelques années (30 jours en 2015, 42 jours en 2016, 34 jours en 2017).
 
 <!-- p. 24 -->
-<!-- pied-page: 26 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### 2 - Les recommandations de politique publique
 
@@ -848,7 +826,6 @@ Les travaux de la Cour ont montré que le modèle économique de la filière ét
 Elle a tout d’abord recommandé de moderniser le cadre d’activité de l’EFS, pénalisé par des dépenses de personnels en hausse et un déficit de productivité. Cette modernisation devait impliquer un pilotage national resserré des 13 établissements régionaux, dont les pratiques se caractérisaient par une grande hétérogénéité de leurs pratiques, un recours plus généralisé aux outils numériques et à l’automatisation pour moderniser les activités de collecte, contrôle et distribution des produits, et un réexamen des qualifications des personnels de santé présents lors des collectes. Cette recommandation est en cours de mise en œuvre, des mesures de pilotage (gestion du stock de produits à l’échelle nationale) et de numérisation (prise de rendez-vous en ligne) ayant été inscrites dans le contrat d’objectifs et de performance 2019-2022. Un décret est en cours de rédaction pour revoir les qualifications requises pour encadrer une collecte.
 
 <!-- p. 25 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 27 -->
 
 Enfin, la Cour recommandait plusieurs actions afin de conforter la filière française de médicaments issus du plasma. Pour inciter aux dons de plasma par aphérèse, technique plus efficace mais plus contraignante pour les donneurs, elle préconisait d’indemniser systématiquement ces derniers et de relever leur plafond d’indemnisation. Les autorités administratives ont indiqué que cette mesure était à l’étude, notamment dans le cadre du « plan plasma » en cours. La Cour a également recommandé de mener un désengagement du LFB de ses activités
 
@@ -893,7 +870,6 @@ Le graphique ci-dessus montre que, contrairement à l’année précédente, le 
 généralement plus complexes à mettre en œuvre. Elles concernent en effet plus souvent plusieurs acteurs publics et peuvent concerner des mesures multiples. Elles ont aussi souvent une dimension politique plus marquée.
 
 <!-- p. 27 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 29 -->
 
 ## Le suivi de la mise en œuvre des recommandations des chambres régionales et territoriales des comptes
 
@@ -911,17 +887,15 @@ L’article 73 quinquies de la loi du 21 février 2022 relative à la différenc
 
 Les documents établis par chaque CRTC et présentés aux conférences territoriales de l’action publique (CTAP)4 n’appellent pas, en principe, le lancement de nouvelles enquêtes. Toutefois des éclaircissements ou compléments sont sollicités, le cas échéant, pour préciser certains points et améliorer la qualité du suivi.
 
-###### Élaboration de la synthèse du suivi des recommandations des CRTC
-
 <!-- tableau id=p027-t552 pages=27 -->
-Élaboration de la synthèse du suivi des recommandations des CRTC
+- **Titre** : Élaboration de la synthèse du suivi des recommandations des CRTC
 
 | Année N - 2 | Année N - 1 | 1er trimestre année N |
 | --- | --- | --- |
 | Communication du rapport d’observations définitives de la chambre | Présentation par l’exécutif du rapport de suivi à l’assemblée délibérante | Synthèse par la chambre présentée devant la CTAP et transmission à la Cour des comptes pour la synthèse nationale |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Dans certains cas, des recommandations des CRTC peuvent être mises en œuvre au cours de l’instruction. Elles ne font alors pas l’objet du suivi
 
@@ -930,7 +904,6 @@ Source : Cour des comptes
 4  Dans chaque région est instituée une CTAP (art. L. 1111-9-1 du CGCT), qui peut débattre et rendre des avis sur tous les sujets relatifs à l’exercice de compétences et à la conduite de politiques publiques nécessitant une coordination ou une délégation de compétences entre les collectivités territoriales et leurs groupements.
 
 <!-- p. 28 -->
-<!-- pied-page: 30 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ### B - Quels sont les principaux constats révélés par le suivi des recommandations des CRTC en 2022 ?
 
@@ -944,10 +917,8 @@ Les collectivités territoriales concernées ont, pour la plupart d’entre elle
 
 De plus le volume de recommandations suivies est supérieur de 18 % à celui de la campagne précédente. La qualité du suivi n’a donc pas pâti d’un taux de transmission plus faible qu’en 2021.
 
-###### Rapports de suivi transmis dans le cadre de la loi NOTRé
-
 <!-- tableau id=p028-t586 pages=28 -->
-Rapports de suivi transmis dans le cadre de la loi NOTRé
+- **Titre** : Rapports de suivi transmis dans le cadre de la loi NOTRé
 
 | Millésime des observations définitives Campagne de suivi Rapports d’observation défi­ nitives suivis par les CRTC | 2017-2018 2019 348 | 2018-2019 2020 454 | 2020 2021 2021 2022 263 349 | 2020 2021 2021 2022 263 349 |
 | --- | --- | --- | --- | --- |
@@ -955,9 +926,9 @@ Rapports de suivi transmis dans le cadre de la loi NOTRé
 | % de transmission | 95 % | 72 % | 94 % | 88 % |
 | › Recommandations effectivement suivies (b) | 2 182 | 2 366 | 1 627 | 1 990 |
 | › Nombre moyen de recom­ Nombre moyen de recom­ mandations par rapport (b/a) | 6,6 | 7,3 | 6,6 | 6,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’absence de rapport de suivi élaboré par une collectivité locale ou un EPCI demeure donc une situation exceptionnelle. Une simple relance suffit parfois à régulariser la situation. Pour justifier qu’aucun rapport de suivi n’ait été communiqué, les ordonnateurs invoquent le plus souvent des délais de mise en œuvre trop brefs ou des difficultés opérationnelles faisant obstacle aux actions correctrices envisagées. Mais ils prennent malgré tout l’engagement de satisfaire cette obligation ultérieurement.
 
@@ -968,7 +939,6 @@ En l’absence de prescriptions particulières quant à leur forme et à leur co
 Il peut arriver que les justifications soient relativement sommaires. Les CRTC invitent alors les collectivités et les établissements publics de coopération intercommunale intéressés à leur faire connaître les mesures qui ont été adoptées. Ces demandes de clarification sont généralement honorées. Les précisions apportées permettent le plus souvent de lever les interrogations et de clarifier le degré de mise en œuvre des recommandations.
 
 <!-- p. 29 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 31 -->
 
 Les exécutifs locaux veillent dans la plupart des cas à ce que le rapport de suivi soit présenté à l’organe délibérant avant de le communiquer aux CRTC. Il peut arriver qu’il le soit au-delà du délai d’un an prévu par l’article L. 243-9 du code des juridictions financières, mais ces situations sont minoritaires. Les ordonnateurs peuvent être amenés à invoquer, dans ces hypothèses, le manque de temps ou de moyens pour la réalisation des actions correctrices.
 
@@ -1007,7 +977,6 @@ Les blocages sont dus pour une autre part à des facteurs d’inertie. La non mi
 L’absence de mise en œuvre des recommandations découle, dans certains cas, d’une opposition plus ou moins explicite aux pistes opérationnelles proposées (contestation de l’appréciation de la chambre, hésitation à engager des crédits budgétaires sur une longue période, sensibilité locale, etc.).
 
 <!-- p. 30 -->
-<!-- pied-page: 32 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 La CRC Normandie mentionne le cas d’un département relevant de son ressort qui conteste les préconisations formulées. Cette collectivité a ainsi indiqué ne pouvoir donner suite à l’observation relative à la méconnaissance de l’article L. 213‑1 du code de l’éducation relatif à l’obligation d’adopter une programmation pluriannuelle des investis­ sements pour les collèges et, plus largement, à la recommandation de mettre en place une program­ mation pluri­annuelle, au motif des incertitudes que la politique de l’État ferait peser sur les finances départementales. Elle a également refusé de « se désengager des organismes et cesser de subventionner des associations dont l’objet est étranger aux compétences départementales », dans la mesure où l’appréciation par la chambre lui paraît contestable.
 
@@ -1031,9 +1000,9 @@ Les rappels au droit représentent 59 % des recom­ mandations ayant fait l’o
 | › | 718 |
 | › 1 451 1 296 1 121 | 1 220 909 |
 | 2017 2016 2018 - - - 2018 2017 2019 Performance de la gestion | 2020 2021 Rappel au droit |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les recommandations suivies par les CRTC font également l’objet d’un classement fonctionnel. Elles sont réparties entre différents domaines de gestion : ressources humaines, comptabilité, achats, gouvernance interne, situation financière, situation patrimoniale et relations avec les tiers.
 
@@ -1074,7 +1043,6 @@ Relations avec les tiers
 Source : Cour des comptes
 
 <!-- p. 31 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 33 -->
 
 ### C - Le suivi des recommandations des CRTC permet d’améliorer la qualité de la dépense et de moderniser la gestion publique locale
 
@@ -1099,7 +1067,6 @@ La CRC Occitanie mentionne à cet égard le cas du transfert de la compétence r
 La même CRC cite également le refus opposé par la communauté de communes du Limouxin de bénéficier du transfert d’équipements communaux dont le rayonnement dépasse le seul territoire de la commune centre et répond aux besoins de l’ensemble du territoire intercommunal. L’ordonnateur de la collectivité a indiqué qu’en
 
 <!-- p. 32 -->
-<!-- pied-page: 34 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### l’occurrence, les équipements cités par la chambre (piscine, musées, gymnases…) relevaient exclusivement de la commune de Limoux.
 
@@ -1124,7 +1091,6 @@ Le suivi des CRTC contribue à un meilleur pilotage des ressources humaines ou d
 Ainsi, sur la recommandation de la CRC Centre-Val de Loire, la commune de Joué-lès-Tours a commencé à se doter d’un système d’information des ressources humaines. La communauté de communes Avallon-Vézelay-Morvan a mis en place de nouveaux outils de gestion tels que des autorisations de programme, un vote par opérations, un plan pluriannuel d’investissement suite au contrôle de la CRC Bourgogne-Franche-Comté. Sa ville centre, la commune d’Avallon, a mis en œuvre totalement les six recommandations formulées par la chambre pour améliorer son pilotage budgétaire et financier. Elle s’est ainsi donné les moyens de restaurer sa capacité d’autofinancement avant de lancer tout nouveau projet d’investissement.
 
 <!-- p. 33 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 35 -->
 
 La CRC Hauts-de-France souligne également le rôle moteur des juridictions financières pour vérifier la soutenabilité des programmes d’investissement et inciter à développer des outils pluriannuels à cet effet. La chambre avait recommandé à la commune de Saint-Quentin (Aisne) d’« améliorer l’information du conseil municipal en présentant le programme pluriannuel d’investissement, lors du débat d’orientation budgétaire et à l’occasion des délibérations spécifiques sur les autorisations de programme et crédits de paiement ». Le rapport de suivi montre que cette recommandation a été mise en œuvre avec une information renforcée et ajustée.
 
@@ -1145,7 +1111,6 @@ Les juridictions financières demeurent vigilantes sur ces effets de rebond et s
 À l’occasion de leurs contrôles, les CRTC peuvent être amenées à constater des irrégularités concernant notamment la gestion des personnels des collectivités, leurs achats ou les conditions de tarification de leurs services. Des rappels au droit sont formulés à cette occasion. Leur suivi permet de vérifier si les régularisations demandées ont été mises en œuvre.
 
 <!-- p. 34 -->
-<!-- pied-page: 36 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### Nicolas Péhau
 
@@ -1168,7 +1133,6 @@ La CRC Auvergne-Rhône-Alpes a suivi la mise en œuvre de quatorze recommandatio
 Les évolutions accompagnées par les CRTC peuvent aussi porter sur des éléments structurants de la GRH, comme les dispositifs de suivi du temps de travail et des heures supplémentaires, les procédures de recrutement, la formation ou les modalités de gestion des congés et des autorisations d’absence. La CRC de La Réunion a consacré deux rapports à la gestion des ressources humaines de la région et du département de La Réunion. Outre l’uniformisation des régimes indemnitaires avec la mise en place du RIFSEEP et le respect de la durée annuelle légale du temps de travail de 1 607 heures, ces travaux et le suivi des recommandations correspondantes accompagnent la mise en place d’un système automatisé de contrôle du temps de travail, l’abrogation de divers dispositifs illégaux en faveur du personnel (attribution de primes sans fondement légal ou octroi de congés au-delà de ce qui est prévu pour les fonctionnaires de l’État en vertu du principe de parité), la mise à jour des tableaux des emplois ainsi qu’une meilleure sécurisation des procédures de recrutement.
 
 <!-- p. 35 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 37 -->
 
 ###### 2 - Les rappels au droit contribuent à la responsabilisation des gestionnaires publics locaux
 
@@ -1185,7 +1149,6 @@ De manière générale, les rappels au droit participent à la diffusion de bonn
 La CRC Île-de-France a également apporté une attention toute particulière à la mise en œuvre de dispositifs de contrôle interne. Dans le suivi des recommandations formulées à l’attention de la communauté d’agglomération Paris-Vallée de la Marne et du département du Val-d’Oise, elle a relevé les démarches engagées à cet effet. La communauté d’agglomération a adopté, même s’il reste général, un règlement budgétaire et financier afin d’évaluer et de limiter les risques liés au processus budgétaire et comptable et recruté un second contrôleur de gestion. Le département a concentré son action sur ses satellites et ses organismes associés en lançant une campagne d’audit et une cartographie des risques sur un de ses budgets annexes, en contrôlant plus d’une centaine d’établissements médico-sociaux et en renforçant ses procédures comptables (dématérialisation, signature électronique, etc.).
 
 <!-- p. 36 -->
-<!-- pied-page: 38 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 La CRC Île-de-France a également invité la région Île-de-France à mettre en place des déclarations d’intérêts et des mesures de contrôle interne pour les agents susceptibles d’être décisionnaires dans le processus d’achat. Celle-ci considère toutefois que son système de management anticorruption est suffisant, notamment suite à la désignation d’un référent déontologue et à la diffusion d’une charte de déontologie ainsi que de fiches de procédure pour les lanceurs d’alertes.
 
@@ -1206,7 +1169,6 @@ Les recommandations en matière d’amélioration de l’offre de services numé
 La CRC Occitanie a formulé une recommandation appelant la commune de Lavaur à consolider la sécurité de son système d’information. Cette démarche implique de définir une architecture informatique qui couvre les zones de risques identifiées. Celles-ci concernent notamment la gestion des droits d’accès aux différentes applications métier, la formalisation de plans de continuité et de reprise d’activités ainsi que la prévention contre les cyberattaques. Cette recommandation, requérant l’élaboration de documents stratégiques et l’intervention de divers acteurs, est en cours de mise en œuvre.
 
 <!-- p. 37 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 39 -->
 
 ###### Les recommandations formulées dans le cadre d’enquête régionales sont aussi un vecteur d’amélioration de la qualité des services publics.
 
@@ -1229,7 +1191,6 @@ La Cour des comptes et dix chambres régionales des comptes se sont associées p
 Ces travaux communs des juridictions financières ont permis de dresser un état des lieux contrasté des politiques conduites pour réduire et traiter les déchets ménagers et assimilés (DMA), dix ans après le précédent rapport thématique sur le sujet. Il ressort de l’enquête nationale que les résultats se situent en-deçà des ambitions. Alors que la France s’est donné un objectif de réduction de DMA de - 15 % à l’horizon 2030 par rapport à 2010, leur volume annuel par habitant ne diminue pas. Celui-ci s’est établi à 583 kg par habitant en 2019, soit un niveau relativement proche de 2011 (590 kg par habitant).
 
 <!-- p. 38 -->
-<!-- pied-page: 40 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### Diminution de la masse de déchets ménagers et assimilés par habitant en France
 
@@ -1288,7 +1249,6 @@ En ce qui concerne le dispositif opérationnel, l’enquête a révélé des lac
 Source : Cour des comptes
 
 <!-- p. 39 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 41 -->
 
 Le changement de paradigme introduit par l’évolution des normes applicables aurait dû conduire les acteurs à privilégier des actions de prévention, à encourager les réparations et les réemplois et à favoriser les comportements de tri à la source. Or les collectivités territoriales ne consacrent qu’environ 1 % du coût total du service public de gestion des déchets (SPGD) à la prévention. Ce ratio évolue peu depuis 2015. Les comportements de tri sont insuffisamment encouragés, notamment par le recours à une part incitative de la taxe ou de la redevance d’enlèvement des ordures ménagères. Celle-ci devait concerner 15 millions d’habitants en 2020 d’après les objectifs prévus au code de l’environnement (art. L.  541-1). Elle n’atteint aujourd’hui que six millions de personnes.
 
@@ -1425,7 +1385,6 @@ Source : Cour des comptes à partir des données Eurostat
 ###### autoriser les collectivités territoriales volontaires à confier aux éco-organismes chargés des emballages la vente des produits issus du tri.
 
 <!-- p. 40 -->
-<!-- pied-page: 42 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Chaque rapport adressé aux organismes locaux contrôlés déclinait ces différentes recommandations en fonction de leurs circonstances particulières et de leurs choix de gestion propres. Un an après la réalisation de l’enquête, les chambres régionales des comptes ont réalisé le suivi des 110 recommandations adressées aux collectivités concernées. Ces recommandations peuvent être regroupées en quatre catégories :
 
@@ -1460,7 +1419,6 @@ Les mesures participant à la transformation des cycles de collecte et de traite
 En dépit du faible degré de mise en œuvre des recommandations un an après les travaux des CRTC, l’enquête a constitué pour certaines collectivités l’opportunité de revoir leur stratégie et d’engager des transformations profondes de leur action. En Corse, trois des quatre EPCI contrôlés, dont l’agglomération bastiaise, la seconde de l’île, ont élaboré un plan local de prévention des déchets ménagers et assimilés.
 
 <!-- p. 41 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 43 -->
 
 Un important travail de réorganisation des tournées et des services de collecte pour trois établissements publics de coopération intercommunale a permis de mieux répondre aux besoins de l’usager, en réallouant les moyens disponibles vers les territoires les plus producteurs de déchets. La communauté de communes (CC) du Cap Corse a couplé son étude d’optimisation avec un programme de modernisation de ses équipements et la construction d’un centre technique à Luri. La réorganisation des tournées de collecte, notamment à la CC de Fium’Orbu Castellu, a permis de sécuriser les conditions de travail des agents. La communauté d’agglomération de Bastia a mis en place une redevance spéciale à destination de 32 établissements en 2022 et identifié 355 établissements pouvant y être assujettis. La CC du Cap Corse a ajusté la redevance due par les professionnels. La CC du centre Corse a sécurisé ses modalités d’enlèvement des déchets issus du tri.
 
@@ -1505,7 +1463,6 @@ routier (1,1 M de km)
 Source : Cour des comptes
 
 <!-- p. 42 -->
-<!-- pied-page: 44 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Le réseau routier non concédé est formé par un ensemble d’environ 1,1 million de km de routes dont la plus grande partie est gérée par les collectivités territoriales. À la suite de plusieurs vagues de décentralisation, le réseau national est devenu résiduel et ne représente plus que 1,1 % du linéaire national (hors autoroutes concédées). Les communes assurent l’entretien et la gestion de 700 000 km et les départements, d’environ 380 000 km. Ce processus de décentralisation a vocation à se poursuivre. La loi relative à la différenciation, à la décentralisation, à la déconcentration et à la simplification de l’action publique locale (« 3DS »), prévoit ainsi un nouveau cycle de transfert de parties substantielles du réseau routier national. Sa mise en œuvre laisse la plus grande place à la négociation entre les collectivités locales et l’État ou entre collectivités.
 
@@ -1548,7 +1505,6 @@ De même le département d’Indre-et-Loire a entamé le bilan des campagnes d�
 Les mesures plus structurantes sont généralement retardées ou écartées. Les explications fournies au sujet de l’absence de mise en œuvre des recommandations tiennent le plus souvent à la complexité technique des mesures à mettre en œuvre ou à leur sensibilité.
 
 <!-- p. 43 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 45 -->
 
 Tel est le cas pour la métropole de Lyon. Dans le rapport de suivi communiqué à la CRC Auvergne-Rhône-Alpes, cette collectivité a indiqué qu’elle n’entendait pas donner suite à la recommandation de la chambre. Celle-ci avait recommandé à la Métropole de Lyon d’élaborer une stratégie tarifaire formalisée pour le péage du boulevard périphérique Nord de Lyon, tenant compte notamment des objectifs du plan de déplacements urbains (performance – comptabilité). Plusieurs mesures tarifaires allant dans le sens de la recommandation avaient été envisagées, telles que la mise en place d’une tarification écologique systématique, d’un abonnement dit social, d’une modulation temporelle distinguant heures creuses et heures pleines, d’un tarif dégressif incitant au co-voiturage et enfin d’une modulation tarifaire, en fonction du caractère polluant de chaque type de véhicule.
 
@@ -1573,7 +1529,6 @@ Deux observations sur les trois formulées par la CRC Provence-Alpes-Côte d’A
 # de 11 enquêtes de suivi approfondi des recommandations
 
 <!-- p. 47 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 49 -->
 
 ## Le service des retraites de l’État
 
@@ -1600,7 +1555,6 @@ Alors que la mission du service des retraites de l’État était auparavant con
 5  Contrôle portant sur les exercices 2009 à 2014, observations définitives non publiées, novembre 2015. 6  Contrôle portant sur les exercices 2015 à 2021. 7  La liquidation est l’opération consistant à calculer les droits à la retraite.
 
 <!-- p. 48 -->
-<!-- pied-page: 50 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Cette recommandation n’a pas été mise en œuvre. Dans son contrôle réalisé en 2022, la Cour a constaté qu’aucun ministère n’avait été représenté à haut niveau durant les neuf réunions du CCS tenues entre 2015 et 2019, dernière année de fonctionnement du comité8.
 
@@ -1627,7 +1581,6 @@ Cette recommandation a été suivie d’effet. Le site info-retraite.fr a été 
 8  La seule exception concerne les ministères de l’éducation nationale, de l’enseignement supérieur, de la recherche et de l’innovation, dont la directrice des affaires financières était présente lors de la réunion du CCS de juin 2019.
 
 <!-- p. 49 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 51 -->
 
 demande de retraite en ligne depuis 2019. Celle-ci est ensuite transmise à tous les régimes concernés avec l’ensemble des pièces et documents fournis par l’assuré. Chaque régime est responsable du traitement du dossier pour les droits et périodes qui le concernent.
 
@@ -1654,7 +1607,6 @@ Conformément à cette recommandation, une seconde vague de regroupements a ét�
 Au terme d’une troisième vague, au 1er janvier 2023, le nombre de centres en activité a enfin été réduit à six, dont trois comportent un site principal et un site secondaire (soit neuf implantations au total) :
 
 <!-- p. 50 -->
-<!-- pied-page: 52 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### Nantes, avec un site à Châteaubriand actif depuis 2022 ;
 
@@ -1677,7 +1629,6 @@ Le réseau des CGR est complété depuis 2018 par des centres service retraite (
 Les recommandations formulées en 2015 par la Cour ont globalement été suivies. Quatre d’entre elles ont ainsi été mises en œuvre, au moins partiellement, contribuant à achever au plan technique et organisationnel la réforme engagée en 2007-2009 et à améliorer la performance du SRE. Pour autant, des redéploiements d’effectifs restent à opérer parmi les principaux employeurs de l’État. En revanche, la connaissance et la transparence des coûts de gestion du régime n’ont que marginalement progressé et restent des enjeux à traiter
 
 <!-- p. 51 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 53 -->
 
 ## IN Groupe
 
@@ -1712,7 +1663,6 @@ Les activités du groupe ont été progressivement transformées à partir de la
 9  Cour des comptes, IN Groupe, les transformations de l’Imprimerie nationale, référé du 7 juin 2022.
 
 <!-- p. 52 -->
-<!-- pied-page: 54 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Dans ce contexte de transformations, la nécessité de renforcer le pilotage du groupe avait conduit la Cour à formuler deux recommandations portant, d’une part, sur le seuil d’examen des offres par les instances du conseil d’administration et, d’autre part, sur le contrôle interne.
 
@@ -1737,7 +1687,6 @@ Pour faire face à la fois à l’augmentation de l’activité, à la réorient
 Dans ce contexte, la progression des dépenses de personnel avait fait l’objet d’une attention particulière de la Cour, qui recommandait d’en maîtriser l’évolution en ne dépassant pas l’inflation pour les augmentations générales de salaires et en développant les éléments individuels et variables de rémunération.
 
 <!-- p. 53 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 55 -->
 
 Sur ce dernier aspect, le groupe s’est doté de plusieurs instruments d’individualisation salariale avec notamment des primes sur objectifs annuels et des parts variables pluriannuelles pour les cadres ainsi que des primes liées à l’activité pour les non-cadres.
 
@@ -1762,7 +1711,6 @@ La loi confie à IN Groupe le monopole de la production pour l’État des titre
 10  Le chiffre d’affaires du groupe est par exemple passé de 209 M€ en 2015 à 427 M€ en 2020. 11  L’agence nationale des titres sécurisés (ANTS), dont la tutelle est assurée par le ministère de l’intérieur, est le principal client d’IN Groupe.
 
 <!-- p. 54 -->
-<!-- pied-page: 56 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 La nécessité de réguler ce monopole et les prix pratiqués, dans le respect des intérêts de l’État, avait conduit la Cour à formuler trois recommandations en 2015 à destination d’IN Groupe et des administrations clientes ou pouvant intervenir dans les choix stratégiques.
 
@@ -1779,7 +1727,6 @@ Les neuf recommandations formulées par la Cour en 2015 ont été largement suiv
 Le référé adressé aux ministres en 2022 souligne ces progrès et appelle leur attention sur deux nouveaux enjeux : le réexamen des critères d’application du monopole légal d’IN Groupe afin d’en clarifier le périmètre et la nécessité de préciser la stratégie de développement du groupe en lien avec le réexamen de la participation de l’État actionnaire à son capital.
 
 <!-- p. 55 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 57 -->
 
 ## L’aval du cycle du combustible nucléaire
 
@@ -1916,7 +1863,6 @@ Note : les flux indiqués correspondent aux flux de l’année 2017. Les flèch
 12  Bilan électrique 2021 - Une production d’électricité assurée à plus de 92% par des sources n’émettant pas de gaz à effet de serre | RTE (rte-france.com). 13  Qui ne retraitent pas leurs combustibles usés mais les entreposent directement, en attendant de les stocker. 14  L’aval du cycle du combustible nucléaire : les matières et les déchets radioactifs, de la sortie du réacteur au stockage, Cour des comptes, juillet 2019.
 
 <!-- p. 56 -->
-<!-- pied-page: 58 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### Plusieurs acteurs sont impliqués dans la gestion des matières et déchets radioactifs :
 
@@ -1945,7 +1891,6 @@ Ces constats ont conduit la Cour à formuler dix recommandations, qui peuvent ê
 15  Le combustible MOX valorise le plutonium issu du retraitement des combustibles usés. 16  Une utilisation moins importante de MOX entraînerait une capacité de traitement des combustibles usés plus faible, sauf à accroître le stock de plutonium séparé français. Il en résulterait à court terme un problème de capacité d’entreposage des combustibles usés et à long terme un problème d’exutoire pour ces mêmes combustibles.
 
 <!-- p. 57 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 59 -->
 
 Depuis la publication du rapport de la Cour, plusieurs évolutions significatives sont intervenues. Le cadre général de la programmation énergétique a tout d’abord été rénové par la loi énergie-climat de 201917. Une stratégie française sur l’énergie et le climat (SFEC) sera établie par la loi de programmation quinquennale sur l’énergie et le climat, dont l’adoption est prévue en 2023. Cette loi sera elle-même déclinée par l’actualisation, au premier semestre 2024, de la stratégie nationale bas carbone, du plan national d’adaptation au changement climatique et de la PPE.
 
@@ -1970,7 +1915,6 @@ Plusieurs travaux prospectifs sont par ailleurs réalisés pour appuyer les exer
 17  Loi n°2019-1147 du 8 novembre 2019. 18  Préalablement, une contre-expertise indépendante de l’évaluation socio-économique du projet a été conduite par le secrétariat général pour l’investissement (SGPI). 19  La quatrième édition du plan portant sur les années 2016-2018. 20  Décision PNGMDR (ecologie.gouv.fr). 21  Plan national de gestion des matières et des déchets radioactifs (PNGMDR) 2022-2026 - Consultations publiques (developpement-durable. gouv.fr). 22  Journal officiel de la République française - N° 286 du 10 décembre 2022 (legifrance.gouv.fr). Le décret est accompagné de l’arrêté du 9 décembre 2022 pris en application du décret n° 2022-1547 du 9 décembre 2022 prévu par l’article L. 542-1-2 du code de l’environnement et établissant les prescriptions du plan national de gestion des matières et des déchets radioactifs. 23  Ce dernier est réalisé par les exploitants à la demande de l’ASN, pour vérifier la cohérence globale des choix industriels faits en matière de gestion du combustible qui pourraient avoir des conséquences sur la sûreté.
 
 <!-- p. 58 -->
-<!-- pied-page: 60 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Une mise en cohérence entre les scénarios de la PPE et ceux du dossier « impact cycle » a été demandée par l’ASN, dès son avis n° 2018-AV‑0316 du 18 octobre 2018 relatif à la cohérence du cycle du combustible nucléaire en France. Par ailleurs, le cinquième PNGMDR contient une action spécifique sur ce sujet (POL.2)  : «  définir des scénarios dimensionnants, destinés à être utilisés pour l’ensemble des exercices prospectifs menés autour des matières et déchets radioactifs, et ayant vocation à s’assurer de la résilience de la politique de gestion de ces substances à des évolutions possibles de la politique énergétique ». Quatre scénarios prévoyant un chemin commun jusqu’en 2035 ont ainsi été définis dans le plan.
 
@@ -1993,7 +1937,6 @@ Par ailleurs, le projet de stockage géologique profond Cigéo repose sur des in
 24  Qui intègrent différentes hypothèses en termes de production électronucléaire, de type de réacteurs déployés dans le futur parc, de retraitement des combustibles usés et de requalification (au moins partielle) de ces combustibles usés et de l’uranium, en déchets, à terminaison.
 
 <!-- p. 59 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 61 -->
 
 L’Andra remettra un dossier de mise à jour de l’évaluation des coûts à l’horizon 2025-2026, dans le cadre du processus d’autorisation de création du projet25. Le dossier intègrera cette fois des estimations du coût de stockage de l’inventaire de réserve de Cigéo, qui constitue un inventaire «  enveloppe  » de toutes les substances qui pourraient un jour nécessiter leur stockage dans Cigéo (par exemple le MOX usé). Les estimations de coûts proposeront ainsi le chiffrage de certains scénarios en lien avec ceux de l’inventaire national.
 
@@ -2016,7 +1959,6 @@ Or la Cour a relevé qu’en l’état des propositions d’EDF en matière de g
 25  La demande d’autorisation a été déposée le 16 janvier 2023 et son instruction devrait durer au moins trois ans. 26  L’ASN estime ainsi que la valorisation d’une matière radioactive peut être considérée comme plausible si l’existence d’une filière industrielle d’utilisation de cette matière est réaliste à un horizon d’une trentaine d’années, et si cette valorisation porte sur des volumes cohérents avec les stocks de matière détenus et prévisibles. L’ASN précise que, pour toute perspective plus lointaine, il est nécessaire d’anticiper les besoins d’entreposage dans des conditions sûres, et la gestion possible de la substance radioactive en tant que déchet. En tout état de cause, l’absence de perspective d’utilisation à l’horizon d’une centaine d’années doit conduire à requalifier la substance en déchet. 27  Cf. actions MAT.1 MAT.2 et MAT.3 du projet de PNGMDR. 28  Cf. actions MAT.1 et MAT.3 du PNGDMR : https://www.ecologie.gouv.fr/sites/default/files/PNGMDR_2022.pdf d’une éventuelle requalification en déchets, elle a préconisé de « refléter la perspective industrielle réelle de valorisation des matières radioactives dans la constitution des provisions et actifs dédiés », en vue du stockage éventuel d’une partie du stock d’URT non valorisable. Cette recommandation fait écho à la situation des combustibles usés MOX et URE, qui ont également un statut de matières, mais qui ont fait l’objet d’un traitement comptable prudentiel par EDF : l’entreposage et le stockage de ces substances ont été provisionnés et sont couverts par des actifs dédiés, comme si elles étaient des déchets. La DGEC considère toutefois qu’en l’absence de requalification du stock d’URT (ou
 
 <!-- p. 60 -->
-<!-- pied-page: 62 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 d’une partie de celui-ci) de matières en déchets, elle n’est pas fondée à demander la mise en œuvre des dispositions législatives régissant le mécanisme de sécurisation du financement des charges nucléaires.
 
@@ -2025,7 +1967,6 @@ d’une partie de celui-ci) de matières en déchets, elle n’est pas fondée �
 Le bilan du suivi de ce rapport public thématique fait donc apparaître que de nombreuses évolutions ont eu lieu pour répondre aux recommandations de la Cour (c’est le cas de cinq recommandations sur les sept étudiées), mais que la question du cadre de sécurisation de la gestion des matières n’a pas fait l’objet d’avancées significatives depuis 2019.
 
 <!-- p. 61 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 63 -->
 
 ## L’Université de Lille
 
@@ -2048,7 +1989,6 @@ La fonction immobilière a été profondément réorganisée : l’université 
 29  Rapport public annuel 2019, Tome I, « La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir », pp. 395-413. 30  Les effectifs étudiants de « l’université de Lille » ont fortement progressé, passant de 67 116 en 2018/2019 à 75 341 en 2021/2022, soit une augmentation de 12,25 % en 3 ans. 31  Courrier du Préfet de la région Hauts-de-France du 8 mars 2022.
 
 <!-- p. 62 -->
-<!-- pied-page: 64 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Un document formalisant la politique du numérique de l’université présenté au conseil d’administration en novembre 2020 est en cours de révision. Il nécessitera une actualisation permettant de suivre sa mise en œuvre et son élargissement au nouveau périmètre de l’Établissement public expérimental (EPE). Des chantiers numériques importants sont en cours de déploiement, notamment un outil commun de gestion des salles, un « datacenter » ainsi qu’un logiciel de suivi des projets de recherche et de leur financement. L’EPE envisage par ailleurs la nomination d’un délégué à la protection des données unique à l’établissement.
 
@@ -2096,7 +2036,6 @@ Pour mieux préparer l’Université de Lille à son nécessaire redressement, l
 32  Personnels des bibliothèques, ingénieurs, administratifs, techniques, sociaux et de santé.
 
 <!-- p. 63 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 65 -->
 
 l’éducation pour mettre en place un dispositif de redressement financier ne reposant pas sur le seul résultat comptable ; intégrer une présentation du fonds de roulement mobilisable aux programmes pluriannuels d’investissement soumis au vote des organes délibérants  ; prévoir et communiquer au conseil d’administration un avis écrit et motivé du recteur, prenant en compte l’avis du contrôleur budgétaire en région, sur les budgets et comptes financiers qui lui sont soumis dans le cadre du contrôle budgétaire »33.
 
@@ -2119,7 +2058,6 @@ D’autre part, la situation financière est tendue dans le domaine immobilier 
 33  Les articles à modifier sont les articles R. 719-104, R. 719-109, R. 719-67 et R. 719-65. 34  Le surcoût énergétique 2021-2022 global est estimé à 9,79 M€. L’université a bénéficié d’une subvention compensatoire de 3,085 M€ notifiée par le ministère le 16 novembre 2022. 35  Source : prévisions du BR2 actualisées par l’université le 21 novembre 2022. 36  5,3 M€ dont 0,8 M€ de mesures nationales non compensées, 3,4 M€ liés au glissement-vieillesse-technicité (GVT) et 1,1 M€ de mesures de revalorisation indemnitaire et l’indemnisation des jours de CET - Source : orientations budgétaires 2023. 37  Cf. tableau n°4 - Annexe 1 – évolution des ressources propres 2018-2022. 38  Mesures et expertise, colloques, vente de publications. 39  Source : SPSI 2021-2025, page 20. 40  En appliquant un ratio de montant de travaux (1,250 € HT travaux/m² SHON) à l’ensemble des bâtiments de l’université jugés peu ou pas satisfaisants techniquement. Source : SPSI 2021-2025, page 21.
 
 <!-- p. 64 -->
-<!-- pied-page: 66 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 planifié sur la période 2021-2025 pour un montant de 41,4 M€41 est essentiellement autofinancé et ne paraît pas pouvoir être réalisé (la dépense exécutée sur 2021-2022 étant de 4,5 M€ seulement). La dépense de GER inférieure à 6 €/m2 sur la période 2018-202142 reste faible, en deçà du niveau préconisé par la direction de l’immobilier de l’État, et ne permet ni de restaurer le bâti ancien ni d’assurer la conservation en bon état du patrimoine. Face à la dégradation irréversible des biens, l’Université de Lille ne semble pas avoir les moyens de ses ambitions immobilières. Il s’agit là d’un fort motif d’inquiétude.
 
@@ -2252,7 +2190,6 @@ Source : Cour des comptes - Rapport public annuel 2019
 ###### École d’affaires publiques et de journalisme (fusion prévue en 2019)
 
 <!-- p. 65 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 67 -->
 
 Depuis 2019, le paysage universitaire et administratif a profondément évolué. Les régions Picardie et Nord-Pas-de-Calais ont fusionné en région Hauts-de-France. Deux établissements expérimentaux (EPE)43 ont vu le jour :
 
@@ -2313,7 +2250,6 @@ Source : Cour des comptes - L’université de technologie de Compiègne ne par
 43  Au sens de l’ordonnance n° 2018-1131 du 12 décembre 2018. L’établissement expérimental regroupe ou fusionne des établissements d’enseignement supérieur et de recherche publics et privés, concourant aux missions du service public de l’enseignement supérieur ou de la recherche. Il expérimente de nouveaux modes d’organisation et de fonctionnement.
 
 <!-- p. 66 -->
-<!-- pied-page: 68 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 s’appuie sur quatre piliers d’excellence : transition vers une santé de précision ; innovation au service d’une planète en mutation ; numérique au service de l’humain ; cultures, sociétés et pratiques en mutation.
 
@@ -2326,7 +2262,6 @@ Aux côtés des deux établissements expérimentaux s’est constituée une alli
 La conférence régionale a permis aux cinq universités publiques de la région de redessiner leurs partenariats et le contour de leur territoire propre en concertation et en transparence les unes vis-à-vis des autres. Il est indéniable que des efforts ont été consentis pour redéfinir la carte de l’enseignement supérieur et de la recherche des Hauts-de-France, efforts qui sont à mettre au crédit des acteurs locaux. Ils ont su, à travers la conférence régionale, favoriser la collaboration plutôt que la compétition et faire jouer une forme de subsidiarité qui confie à l’échelon régional les dossiers qui sont le mieux traités en commun. Si la simplification du paysage est manifeste (cf. schéma sur les structures de regroupement d’établissements d’enseignement supérieur dans la région Hauts-de-France), les contours de l’offre de formation devront s’affiner dans la durée.
 
 <!-- p. 67 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 69 -->
 
 ## Le Mobilier national
 
@@ -2349,7 +2284,6 @@ La création de l’établissement s’est traduite par le transfert au Mobilier
 44  Plafond d’emplois (ETPT) autorisé par le projet de loi de finances 2023. 45  Décret n° 2019-544 du 29 mai 2019 portant délégation de pouvoirs en matière de gestion de fonctionnaires relevant du ministre de la culture à certains établissements publics.
 
 <!-- p. 68 -->
-<!-- pied-page: 70 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 La conjonction temporelle qui a vu se combiner la transformation du SCN en établissement public, la nomination d’un nouveau président et vraisemblablement l’écho qu’a rencontré l’insertion de la Cour dans le RPA de 2019 a sans conteste conduit le Mobilier national à renouer avec un dynamisme qui lui faisait défaut et à s’inscrire sur une trajectoire le conduisant à faire évoluer les modalités d’exercice de ses activités.
 
@@ -2372,7 +2306,6 @@ En parallèle, et afin de réduire les espaces de stockage et de réaliser des �
 46  Lettre de mission à Hervé Lemoine, Président du Mobilier national, 12 octobre 2022. 47  Seuls les biens déclassés par l’ancien SCN et restés invendus en décembre 2021 ont fait l’objet d’une nouvelle vente en ligne en septembre 2022, dans l’attente de la création de la commission d’acquisition et de déclassement.
 
 <!-- p. 69 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 71 -->
 
 Ce processus devait s’accélérer dans le futur avec l’organisation prévue de trois ventes annuelles dans les cinq prochaines années. Au regard des enjeux immobiliers de l’établissement et du caractère confidentiel des ventes réalisées depuis 2019, la création de la commission d’acquisition et de déclassement apparaît comme une priorité48 qui pourrait conduire à l’aliénation de près de 30 % des objets n’ayant pas de valeur patrimoniale.
 
@@ -2397,7 +2330,6 @@ La pratique de la perruque a été interdite dans le règlement intérieur du no
 48  Par ailleurs, annoncée au printemps 2020 pendant le premier confinement, une grande vente aux enchères publiques devait avoir lieu pendant les Journées du Patrimoine 2020, ses bénéfices devant financer la Fondation Hôpitaux de Paris-Hôpitaux de France. Cette vente a dû être reportée en raison du contexte sanitaire et est désormais programmée au second semestre 2023 dans la Galerie des Gobelins. Elle devrait permettre de financer des projets de design réalisés par de jeunes créateurs et tournés vers l’amélioration de l’accueil en milieu hospitalier, au profit finalement des hôpitaux publics. 49  https://encheres-domaine.gouv.fr/ 50  Lettre de mission à Hervé Lemoine, Président du Mobilier national, 12 octobre 2022. 51  Ces restaurations externalisées ainsi que d’autres réalisées récemment par les ateliers du Mobilier national sont mises en valeur dans le cadre de l’exposition Le Chic, Arts décoratifs et mobilier de 1930 à 1960 présentée avenue des Gobelins d’octobre 2022 à janvier 2023.
 
 <!-- p. 70 -->
-<!-- pied-page: 72 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### 3 - La remobilisation des équipes
 
@@ -2432,7 +2364,6 @@ Chaise de la salle de lecture de la Bibliothèque nationale de France prototypé
 52  Le Mobilier national vient de nouer des partenariats portant sur le prototypage de plusieurs séries : banquettes du futur site Camus du ministère de la culture, chaises de lecture du site Richelieu de la Bibliothèque Nationale (Cf illustration), bornes d’accueil des maisons France services cofinancées par les ministères de la cohésion sociale et de la culture, chariots des personnels soignants en EHPAD grâce à un concours lancé avec la Caisse nationale de solidarité pour l’autonomie (CNSA).
 
 <!-- p. 71 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 73 -->
 
 ###### par le bornage des horaires décalés mis en place pendant la crise sanitaire et par le renforcement du contrôle des entrées et sorties sur le site.
 
@@ -2465,7 +2396,6 @@ Au regard des difficultés de gestion engendrées, l’établissement public ét
 53  Le cabinet Garum Conseil a été missionné pour « une analyse des dysfonctionnements et des recommandations de réforme du circuit de l’ameublement et de la restauration du Mobilier national » facturée 32 100 € de juin à octobre 2020. Parmi les volets de la mission figure l’enjeu de réforme du système de facturation.
 
 <!-- p. 73 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 75 -->
 
 ## Le conseil national des activités privées de sécurité (CNAPS)
 
@@ -2486,7 +2416,6 @@ Une autre recommandation, visant à « approfondir le champ et les modalités d
 54  Selon les termes du Rapport sur le contrôle des entreprises de sécurité privée produit par l’IGA, l’IGPN et l’IGGN en mai 2010 sous la direction d’Yvan Blot, inspecteur général de l’administration. Ce rapport a constitué le cadre de la création du CNAPS en tant qu’établissement public. 55  Cour des comptes, Les activités privées de sécurité : une contribution croissante à la sécurité publique, une régulation insuffisante, rapport public annuel, février 2018.
 
 <!-- p. 74 -->
-<!-- pied-page: 76 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 la République, et en modifiant la réglementation afin d’attraire les donneurs d’ordre à une procédure disciplinaire », a été très partiellement suivie d’effet. Depuis lors, en effet, le nombre de signalements aux procureurs de la République a certes progressé, passant de 34 en 2019 à 62 en 2022, mais la mission de contrôle du CNAPS reste entravée par la faiblesse de ses effectifs de contrôleurs.
 
@@ -2507,7 +2436,6 @@ L’examen des demandes de titres et de cartes professionnels est au cœur de l�
 56  Ordonnance n° 2022-448 du 30 mars 2022 relative aux modalités d’organisation, de fonctionnement et d’exercice des missions du Conseil national des activités privées de sécurité, prise sur habilitation de l’article 38 de la loi n° 2021-646 du 25 mai 2021 pour une sécurité globale préservant les libertés.
 
 <!-- p. 75 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 77 -->
 
 →elle ne s’appuie pas sur une doctrine de moralité définissant les comportements ou les antécédents judiciaires interdisant l’accès à la profession, car contraires « à la probité, à l’honneur et à la dignité » qui, « en toute circonstance », doivent guider les actions des acteurs privés de la sécurité57. Toutefois, les récentes instructions du directeur concernant l’examen des demandes de cartes professionnelles peuvent servir de base pour établir une telle doctrine, en liaison avec la profession ;
 
@@ -2534,7 +2462,6 @@ Le renouvellement de ce système d’information doit garantir la préservation 
 Deux facteurs limitent l’accomplissement par le CNAPS de sa mission de contrôle. D’une part, il emploie seulement 53 contrôleurs, effectif très réduit au regard du nombre de titulaires de cartes (300 000), d’entreprises majeures (plus de 5 000) et de microentreprises ou autoentrepreneurs intervenant dans le secteur des activités privées de sécurité (près de 8 000). D’autre part, le CNAPS
 
 <!-- p. 76 -->
-<!-- pied-page: 78 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### ne délivre pas de carte professionnelle sécurisée, dont le port faciliterait les contrôles par les autres services de l’État, notamment les forces de l’ordre.
 
@@ -2557,7 +2484,6 @@ Les débats parlementaires qui ont conduit à l’adoption de la loi du 25 mai 2
 Le ministère de l’intérieur semble aujourd’hui s’orienter dans une autre direction, consistant à confier le suivi du continuum de sécurité à une nouvelle «  direction des partenariats de sécurité », qui sera notamment chargée d’assurer la concertation avec l’ensemble des acteurs en s’appuyant sur une commission consultative regroupant tous les représentants du secteur privé de la sécurité. L’une des premières tâches de cette nouvelle direction devrait être de déterminer une doctrine d’emploi des agents privés de sécurité, définissant le partage de compétence avec les services de l’État, au premier rang desquels la police et la gendarmerie nationales, et permettant une meilleure coordination sur le terrain avec les autres acteurs du continuum de sécurité, notamment lors de grands évènements.
 
 <!-- p. 77 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 79 -->
 
 Dans ce nouveau cadre, le CNAPS ne jouera qu’un rôle très second en apportant des avis dans son seul domaine de compétence, c’est-à-dire la délivrance des titres professionnels et le contrôle des agents et des sociétés de sécurité. Confier cette seule mission de police à un établissement public distinct de l’État fait dorénavant du CNAPS un acteur singulier dans le paysage administratif. Dans ce nouveau contexte, une redéfinition de la place du CNAPS, entre le
 
@@ -2576,7 +2502,6 @@ Cet ensemble de constatations a conduit la Cour à réitérer quatre des recomma
 4.  reformulée  : Délivrer les autorisations d’exercer une activité privée de sécurité sous la forme d’une carte professionnelle sécurisée, ou recourir à toute autre solution alternative permettant de rendre le contrôle des agents privés de sécurité plus efficaces (CNAPS).
 
 <!-- p. 79 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 81 -->
 
 ## La politique des lanceurs spatiaux
 
@@ -2597,7 +2522,6 @@ Cette recommandation a reçu un bon accueil auprès des ministères en charge de
 Le maintien d’une telle position, peu conforme aux règles budgétaires, est susceptible de poser des problèmes de financement comparables à ceux qui avaient conduit dans le passé à la constitution d’un arriéré de paiement auprès de l’Agence spatiale européenne. La politique spatiale suppose des investissements lourds sur plusieurs années. Les pouvoirs publics ont l’intention de renforcer l’investissement budgétaire dans ce domaine, comme en témoigne l’annonce faite par la Première ministre en septembre 2022 de consacrer une enveloppe de 9 Md€ à la politique spatiale au cours des trois prochaines années, ce qui représente des moyens budgétaires en croissance de 15 % par rapport aux trois années précédentes. En conséquence, dans les observations définitives concluant son contrôle du programme Ariane 6, la Cour a maintenu son analyse et a reformulé ainsi sa recommandation : « Rendre compte, dans le PAP et le RAP du programme 193, de l’état précis d’avancement du programme Ariane 6, à travers un échéancier présentant les AE (qui devraient correspondre aux montants souscrits) et les CP (paiements effectifs annuels effectués à l’Agence spatiale européenne) ».
 
 <!-- p. 80 -->
-<!-- pied-page: 82 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### 2 - Un programme Ariane 6 en difficulté
 
@@ -2612,7 +2536,6 @@ Pressentant ces difficultés, la Cour des comptes avait formulé dans le RPA de 
 La Cour recommandait par ailleurs de « chercher à impliquer davantage les partenaires européens et l’Union européenne elle-même » dans le programme Ariane 6 et son financement. La dernière réunion au niveau ministériel du conseil d’administration de l’Agence spatiale européenne de décembre 2022 a permis d’acter la poursuite du programme Ariane 6. Mais, si la part relative de la contibution de la France aux programmes de lanceurs de l’ESA a diminué depuis la conférence ministérielle de novembre 2022, l’essentiel de l’effort budgétaire est resté à sa charge du fait de la règle du retour géographique, tandis que ses principaux partenaires ont obtenu des avancées en contrepartie pour le lanceur Vega, développé par l’Italie, et pour les technologies des lanceurs en orbite basse, souhaitées par l’Allemagne. L’Union européenne, malgré une ligne budgétaire conséquente consacrée à la politique spatiale, est restée à l’écart des programmes de lanceurs spatiaux, pourtant essentiels pour garantir à l’Europe un accès souverain à l’espace.
 
 <!-- p. 81 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 83 -->
 
 ###### 3 - Une gestion du Centre spatial guyanais à améliorer
 
@@ -2623,7 +2546,6 @@ Afin de mieux valoriser les atouts du Centre spatial guyanais, la Cour avait for
 La Cour avait par ailleurs recommandé de « recentrer le port spatial sur son cœur de métier, en laissant à l’État la responsabilité du pilotage et de la gestion des projets de développement de la Guyane soutenus financièrement par le CNES ». S’il est en effet légitime que l’activité économique engendrée par le Centre spatial guyanais bénéficie au développement économique et social du territoire, la responsabilité de la mise en œuvre de ces politiques doit demeurer avant tout une responsabilité de l’État et des collectivités locales. Le CNES doit, quant à lui, se concentrer sur l’activité opérationnelle du Centre spatial guyanais, qui est aujourd’hui confronté à de nombreux défis avec la réduction de la cadence des tirs et l’arrivée prochaine d’Ariane 6. Cette recommandation n’a pas été suivie d’effet.
 
 <!-- p. 83 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 85 -->
 
 ## L’agence de l'outre-mer pour la mobilité (LADOM)
 
@@ -2648,7 +2570,6 @@ Les effets de la crise sanitaire et, plus fondamentalement, l’existence de pri
 58  Via le passeport mobilité formation professionnelle (PMFP) comprenant choix et prescription de formation, attribution d’aides au transport, des allocations diverses, accueil à l’aéroport, recherche de logement et accompagnement à l’insertion post-formation. 59  Via les dispositifs passeport mobilité études (PME), passeport pour la mobilité en stage professionnel (PMSP) et Cadres d’avenir Mayotte, comprenant essentiellement des aides pécuniaires.
 
 <!-- p. 84 -->
-<!-- pied-page: 86 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 C’est ainsi seulement en 2021 que Ladom s’est engagée dans ce rapprochement, inscrit dans son contrat d’objectifs et de performance (Cop60), puis dans l’accord-cadre national conclu avec Pôle emploi, respectivement signés en mai et septembre 2021. La direction de Ladom s’est alors employée à faire partager ces objectifs aux personnels de l’agence, malgré de fortes réticences de ces derniers. Elle a vainement tenté de trouver une alternative au transfert à Pôle emploi des prescriptions de formation professionnelle qu’elle proposait aux demandeurs d’emploi bénéficiaires de ses services et qui constituait la majeure partie de son activité61 Ce rapprochement ne figurant pas dans les priorités de Pôle emploi, il n’y a pas eu de réflexion conjointe entre la nécessaire refonte des applicatifs de Ladom (gestion et métiers) et leur interconnexion avec les systèmes d’information de Pôle emploi.
 
@@ -2665,7 +2586,6 @@ Ladom n’est en effet intervenue ces dernières années que pour un nombre réd
 60  Contrat d’objectifs et de performance 2021-2023 signé le 17 mai 2021. 61  Réponse de la ministre des outre-mer du 28 février 2019 au référé de la Cour : « Elle reviendrait à séparer les deux activités de Ladom [mobilité et formation], qui serait alors réduite à l’aide à la mobilité ».
 
 <!-- p. 85 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 87 -->
 
 Ces tendances, déjà perceptibles au cours des années passées, ont été renforcées en 2022 par une accélération, marquée dans les outre-mer, des entrées en formation à distance permises par le dispositif « 100 % Foad »62 lancé par Pôle emploi lors du premier confinement sanitaire de 2020. En outre, l’ouverture du compte personnel de formation a eu pour effet d’accroître l’offre de formation locale d’environ 50 % entre 2019 et 202163. Aucun de ces parcours ne nécessite de recourir à l’offre de Ladom. En parallèle, plus de 3 000 demandeurs d’emploi ultramarins ont rejoint des formations en métropole sans recourir aux services de l’agence, qui n’est intervenue que pour moins de 1 700 d’entre eux. D’autres voies d’accès à la formation existent donc désormais, qui concurrencent Ladom dans son offre traditionnelle.
 
@@ -2682,7 +2602,6 @@ Cette situation conduit l’agence à accélérer sa réflexion sur l’ajusteme
 62  La Foad est « une « formation ouverte et/ou à distance » correspondant à un dispositif souple de formation organisé en fonction de besoins individuels ou collectifs (individus, entreprises, territoires). Elle comporte des apprentissages individualisés et l’accès à des ressources et compétences locales ou à distance. » (cf. circulaire DGEFP n° 2001-22 du 20 juillet 2001). 63  De 35 870 à 53 540 formations réalisées (source : Pôle emploi-25 octobre 2022). 64  Institut de formation aux carrières administratives, sanitaires et sociales, établissement public situé à Dieppe, également placé sous la tutelle du ministère des outre-mer. 65  Centre de formation du Service militaire adapté de Périgueux (116 actions de formation prévues en 2022) et Institut de formation aux carrières administratives sanitaires et sociales (256 actions en 2022).
 
 <!-- p. 87 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 89 -->
 
 ## L’allocation aux adultes handicapés
 
@@ -2701,7 +2620,6 @@ La Cour formulait pour y remédier une série de neuf recommandations visant, d�
 66  En 2020, le RSA était perçu par 2,1 M d’allocataires représentant une dépense de 12,7 Md€ ; l’AAH était perçue par 1,2 M d’allocataires représentant une dépense de 11,2 Md€. 67  Drees, Minima sociaux et prestations sociales, 2022. 68  Une par département. 69  Cour des comptes, L’allocation aux adultes handicapés (AAH), rapport public thématique, 2019.
 
 <!-- p. 88 -->
-<!-- pied-page: 90 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### Le circuit de décisions de l’AAH
 
@@ -2742,7 +2660,6 @@ Une partie de l’augmentation des coûts s’explique par la hausse tendanciell
 70  Ce qui consiste à ne plus prendre en compte les ressources du conjoint dans le calcul du montant de l’allocation.
 
 <!-- p. 89 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 91 -->
 
 c’est‑à-dire de personnes reconnues comme ayant un taux d’invalidité de plus de 80 %, est resté stable voire diminue légèrement (autour de 636 300 en 2021). En revanche, celui des bénéficiaires de l’AAH-2, ayant un taux d’invalidité entre 50 et 79 % et subissant une restriction substantielle et durable pour l’accès à l’emploi (RSDAE), progresse encore, quoique moins rapidement depuis 2018. Les allocataires concernés étaient ainsi 615 400 en 2021, contre 551 700 en 2018.
 
@@ -2767,7 +2684,6 @@ Les quelques mesures prises à ce stade (augmentation au 1er avril 2022 du tarif
 71  La direction de la recherche, des études, de l’évaluation et des statistiques (Drees) annonce pouvoir mener des travaux sur les disparités départementales en exploitant les données de l’enquête Vie quotidienne et santé (VQS) de 2021. 72  Elle précise que, depuis novembre 2022, tous les agents des MDPH ont accès en ligne aux premières sessions de formations dispensées au printemps, et que les formations ont porté sur des cas pratiques sur la RSDAE et la fixation du taux d’incapacité.
 
 <!-- p. 90 -->
-<!-- pied-page: 92 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Au regard d’une dépense de 11,9 Md€ en 2022, de surcroît très dynamique, et des différences non justifiées de prise en charge des demandes d’un département à l’autre, l’argument des moyens insuffisants des MDPH, mis en avant par l’État pour justifier sa relative inaction, n’est pas recevable. La direction générale de la cohésion sociale évoque l’idée de réserver les contre-visites médicales et les entretiens d’employabilité avec les demandeurs (que la Cour avait recommandé d’instaurer de manière systématique) aux cas les plus complexes, où des informations supplémentaires seraient nécessaires pour statuer sur la demande. Cette piste de solution ne peut toutefois être envisagée qu’à la condition que ces situations complexes soient définies de manière harmonisée. Les pistes de travail et des expérimentations évoquées par les administrations concernées pour harmoniser l’évaluation des situations sont encore à un stade préliminaire.
 
@@ -2820,7 +2736,6 @@ Au niveau local, l’État, pourtant financeur unique de l’AAH, est toujours p
 Source : direction du budget, issu de : Cour des comptes, rapport public thématique sur l’allocation aux adultes handicapés, 2019
 
 <!-- p. 91 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 93 -->
 
 Au-delà du manque de pilotage, l’AAH est toujours une prestation très peu contrôlée, comme le soulevait la Cour en 2019 qui recommandait de systématiser le contrôle interne dans les MDPH et de créer une mission nationale de contrôle compétente sur le plan médical. Des actions visant à déployer le contrôle interne ont été favorisées par la CNSA depuis 2019, notamment dans le cadre de son appui aux MDPH en difficulté. Toutefois, 45 % seulement des MDPH ont fait état en 2021 de l’existence d’un contrôle interne formalisé. Afin d’étendre cet accompagnement à toutes les MDPH, la convention d’objectifs et de gestion 2022-2026 prévoit la création d’une « mission d’appui et d’évaluation de la qualité ». Le calendrier de mise en œuvre de cette mission ainsi que son périmètre ne sont toutefois pas encore arrêtés, même si le recrutement d’une demi-douzaine d’experts est désormais envisagé. De plus, aucune mission nationale de contrôle externe compétente sur le plan médical n’est envisagée. Les seuls contrôles réalisés sur l’AAH demeurent ceux des CAF et caisses locales de la MSA, qui interviennent uniquement en aval des décisions afin de vérifier les conditions de ressources.
 
@@ -2835,7 +2750,6 @@ Au-delà des ajustements envisagés, l’évolution récente de l’AAH pose dé
 En tout état de cause, la perspective d’un nouvel agenda de discussion des questions liées au handicap (conférence nationale du handicap en 2023), à présent que la question de la « déconjugalisation », qui figeait les positions, a été tranchée, doit être l’occasion de rouvrir le chantier d’une attribution à bon droit de l’AAH dans toutes ses dimensions, incluant celle d’une amélioration de l’accompagnement des personnes handicapées dans l’accès aux droits et à leur meilleure insertion dans la société.
 
 <!-- p. 93 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 95 -->
 
 ## L’ordre des médecins
 
@@ -2860,7 +2774,6 @@ Les trois dernières années ont été marquées par une nette professionnalisat
 La trésorerie dont il était recommandé de la gérer au niveau national et d’utiliser ses excédents pour baisser la cotisation (335 euros par an), est certes désormais gérée au niveau national mais selon des règles internes et avec des objectifs très particuliers. L’objectif que s’est fixé l’ordre de disposer de 12 ou 10 mois d’activité sous forme de réserves de trésorerie dans chaque conseil correspond, selon le Conseil national, au besoin de pouvoir faire face à des dépenses imprévues. Un tel objectif, difficilement
 
 <!-- p. 94 -->
-<!-- pied-page: 96 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### justifiable pour une structure aux ressources aussi prévisibles que des cotisations obligatoires, illustre la faiblesse des procédures de contrôle de gestion.
 
@@ -2879,7 +2792,6 @@ Certaines recommandations sont restées sans effet mais ne font cependant pas l�
 73  Les élus des conseils de l’ordre perçoivent soit des indemnités de fonction (président, secrétaire général, parfois membres du bureau), soit des indemnités de présence (présence aux conseils, aux formations juridictionnelles, etc.). S’y ajoutent des indemnités de déplacement quand leur lieu de résidence ne coïncide pas avec le lieu de l’activité menée pour le compte de l’ordre. 74  Les indemnités de fonction vont de 104 000 à 36 0000 € annuels au Conseil national. Les indemnités de présence sont fixées à 483 € par jour. Les remboursements de frais sont de 215 € maximum par nuitée avec petit déjeuner, 35 € par repas, les trajets en train sont pris en charge en première classe. Des dépassements sont possibles. 75  Cette commission a été prévue par la loi en 2000, ses missions étendues à l’ensemble des conseils de l’ordre des médecins en 2009 et sa composition précisée en 2017. Depuis le contrôle de la Cour en 2019, des personnalités externes y siègent. 76  Le ministre chargé de la santé, le représentant de l’État dans le département, le directeur général de l’agence régionale de santé, le procureur de la République, le conseil national ou le conseil départemental de l’ordre au tableau duquel le praticien est inscrit, etc.
 
 <!-- p. 95 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 97 -->
 
 radiation ou de suspension d’exercice prononcées par l’ordre ne sont toujours pas affichées sur son site internet alors qu’il en va de l’information et de la sécurité des patients. Elles continuent à faire l’objet d’un mode d’affichage désuet sur des panneaux consultables dans les locaux du Conseil national, alors même que ce dernier a recruté deux personnes pour tenir à jour la liste des praticiens concernés et la transmettre à nos partenaires européens dans le cadre des obligations liées à la sécurité des patients.
 
@@ -2900,7 +2812,6 @@ Le rapport de 2019 avait conclu que des évolutions de la gouvernance de l’ord
 77  En vertu de l’ordonnance n° 2021-961 du 19 juillet 2021. 78  https://www.legifrance.gouv.fr/eli/decret/2020/10/2/2020-1215/jo/texte
 
 <!-- p. 96 -->
-<!-- pied-page: 98 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Le fait que les cotisations des médecins soient désormais entièrement comptabilisées au niveau national et l’existence de comptes combinés de l’ordre se sont traduits par une gouvernance plus stratégique, exercée davantage par le Conseil national et moins dispersée au niveau des conseils départementaux et régionaux. Le rééquilibrage, encore timide, des moyens entre départements en témoigne et devrait permettre de mieux répondre aux défis des territoires manquant de médecins que les anciennes règles pénalisaient sur le plan financier. Pour aller au bout de ce processus, il reste encore à donner à l’ordre des médecins une personnalité juridique unique tel que le recommandait le rapport de 2019. L’exercice de combinaison des comptes montre tout l’intérêt qu’elle représenterait pour une bonne gestion de l’ordre.
 
@@ -2912,10 +2823,8 @@ La limitation à deux mandats successifs au sein d’une même instance pour les
 
 S’agissant enfin de la gestion des conflits d’intérêt et des contrats des élus, les recommandations de 2019 ont eu des suites directes. Les déclarations d’intérêt des élus nationaux sont maintenant publiées sur le site internet du Conseil national et le règlement intérieur de l’ordre prévoit qu’il en va de même au niveau départemental et régional. Les secrétaires généraux des conseils ont pour mission de vérifier l’existence de ces déclarations sur l’honneur, sans toutefois contrôler la véracité des informations fournies. Le règlement intérieur de l’ordre prévoit désormais que les contrats des élus ne peuvent être examinés par le conseil auquel ils appartiennent ; les contrats avec l’industrie sont systématiquement examinés au Conseil national, une commission des contrats composée notamment d’un avocat et d’un membre du Conseil d’État se chargeant du dossier lorsqu’un élu national est concerné.
 
-###### État de la mise en œuvre des recommandations de 2019 relatives à l’ordre des médecins
-
 <!-- tableau id=p096-t586 pages=96 -->
-État de la mise en œuvre des recommandations de 2019 relatives à l’ordre des médecins
+- **Titre** : État de la mise en œuvre des recommandations de 2019 relatives à l’ordre des médecins
 
 |  | Mise en œuvre | Partiellement mise en œuvre | Non mise en œuvre |
 | --- | --- | --- | --- |
@@ -2927,14 +2836,13 @@ S’agissant enfin de la gestion des conflits d’intérêt et des contrats des 
 | › Recommandations sur la gestion | 25 % | 75 % | 0 % |
 | ›› Recommandations sur les missions | 0 % | 40 % | 60 % |
 | › Recommandations sur la gouvernance | 0 % | 75 % | 25 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 79  Des sièges sont également réservés aux ministères de la santé (2), de la justice, du travail et de la défense avec une présence variable des membres ainsi désignés.
 
 <!-- p. 97 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 99 -->
 
 ###### Les progrès à poursuivre
 
@@ -2985,7 +2893,6 @@ Des conseils désormais paritaires entre les hommes et les femmes (contre 9 % de
 tant aux médecins qu’aux patients, les avancées sont plus timides et les modifications du code de la santé publique recommandées dans le rapport ne sont pas encore intervenues, certes dans un contexte sanitaire inédit. Enfin, même si toutes les recommandations relatives à la gouvernance ne sont pas satisfaites (les patients ou leurs associations n’étant en particulier toujours pas représentés dans les conseils), la gouvernance a évolué de manière significative dans le sens d’une gestion stratégique et globale qui faisait défaut, appelant ainsi à poursuivre l’effort de modernisation engagé.
 
 <!-- p. 99 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 101 -->
 
 ## La tarification des accidents du travail et des maladies professionnelles
 
@@ -3006,7 +2913,6 @@ Avec les paramètres retenus pour 2022, le taux brut notifié aux établissement
 80  Cour des comptes, Ralfss 2018, chapitre VIII, p. 281-317, octobre 2018. 81  Cf. Convention d’objectifs et de gestion 2018-2022 de l’Assurance maladie – Risques professionnels (orientations des partenaires sociaux). 82  Les taux sont fixés par arrêté après délibération de la commission des accidents du travail et des maladies professionnelles (CAT/MP) sur la base de décrets (en particulier articles D. 242-6-6, D. 242-6-8, D. 242-6-11, D. 242-6-18 à D. 242-23, D.242-34 et D. 242-35 du code de la sécurité sociale). 83  Charges de gestion administrative de la branche, 50% des transferts à la branche maladie pour sous-déclaration des AT-MP, frais de rééducation professionnelle, prestations non-prises en compte dans le taux brut. 84  Autre moitié des transferts à la branche maladie, transferts aux autres régimes, fonds amiante, prestations du compte spécial des maladies professionnelles, majoration des rentes des accidents du travail. 85  Certaines majorations sont additives, d’autres multiplicatives. Au total, la formule de calcul de la tarification est la suivante : Taux net = (taux brut + M1) x (1+M2) + M3 + M4. 86  Les taux applicables aux majorations sont de 0,17% (M1), 58% (M2), 0,30% (M3) et 0,02% (M4). 87  Correspondant au poids des quatre majorations. 88  Entendue comme le taux brut et la majoration M2.
 
 <!-- p. 100 -->
-<!-- pied-page: 102 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 quant à elle, a augmenté (passant de 55 % en 2005 à 74 % en 2022)89. Toutefois, cette augmentation, en apparence importante, est pour l’essentiel due à l’évolution de la majoration M2, et non à celle des taux bruts propres à la situation des employeurs. Les taux de cotisation ont permis d’assurer l’équilibre de la branche et de consolider sa situation financière.
 
@@ -3020,10 +2926,8 @@ Les cinq autres recommandations visaient à prévenir les maladies et accidents 
 
 Entre 2017 et 2021, les journées d’incapacités temporaires, les incapacités permanentes reconnues et le nombre total de décès (1127 en 2017, 1164 en 2021) ont augmenté. La fréquence des seuls accidents du travail s’établit à 3,01% en 2021 (soit un peu plus de 600 000 accidents déclarés sur l’année pour un peu plus de 20 millions de salariés). Ce ratio est en baisse par rapport à 2017 mais il se situe largement au-dessus de la moyenne européenne, que ce soit pour les accidents mortels ou pour les accidents non-mortels92.
 
-###### Sinistralité au travail pour le régime général (2017‑2021)
-
 <!-- tableau id=p100-t448 pages=100 -->
-Sinistralité au travail pour le régime général (2017‑2021)
+- **Titre** : Sinistralité au travail pour le régime général (2017‑2021)
 
 |  | 2017 | 2021 | Évolution |
 | --- | --- | --- | --- |
@@ -3042,14 +2946,13 @@ Sinistralité au travail pour le régime général (2017‑2021)
 | › Journées d'incapacité temporaire | 11 019 653 | 14 104 594 | 28,0% |
 | › Nouvelles incapacités permanentes | 24 008 | 25 142 | 4,7% |
 | › Décès | 336 | 279 | -17,0% |
-<!-- /tableau -->
 
-Sources : données Rapport de gestion AM - Risques professionnels pour 2021 ; calculs Cour des comptes
+- **Source** : données Rapport de gestion AM - Risques professionnels pour 2021 ; calculs Cour des comptes
+<!-- /tableau -->
 
 89  La convention prévoit le calcul de deux indicateurs et des objectifs associés. L’indicateur dit « part mutualisée » de la tarification doit être inférieur à 65 %. L’autre indicateur dit « part variable » doit être supérieur à 55 %. Il importe de préciser que ces deux indicateurs sont calculés de manière indépendante, à partir de formules distinctes. Ils ne sont pas complémentaires et ne s’additionnent donc pas. 90  La quote-part des cotisations AT-MP dans ces allègements a été maintenue à 0,20% et les allègements généraux ne peuvent s’appliquer au-delà de la part du taux de cotisation AT-MP d’une entreprise sans sinistre. 91  Cour des comptes, La politique de prévention en santé, rapport public thématique, décembre 2021. 92  Source : Eurostat, novembre 2022, données pour l’année 2020, accidents du travail non mortels, taux d’incidence.
 
 <!-- p. 101 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 103 -->
 
 La Cour recommandait de fixer les  taux de cotisation par entreprise et non plus par établissement ou section d’établissements (recomman­ dation 28). Ce mode de calcul, utilisé en Allemagne, permet de responsabiliser l’entreprise au niveau adéquat93. Cette recommandation, pourtant essentielle pour l’équité et la lisibilité du mécanisme de tarification et pour le recul des pratiques d’optimisation, n’a pas été mise en œuvre. Elle est soutenue à la fois par la direction de la sécurité sociale du ministère en charge de la santé et par la direction des risques professionnels de l’assurance maladie94. Cependant, à l’occasion de consultations en 2019, le Medef et la CPME se sont déclarés « totalement opposés » au taux unique pour une entreprise. Plus généralement, l’instance paritaire, présidée par le Medef, qui exerce les compétences dévolues à  la Cnam pour la gestion de la branche AT/MP, n’a pas soutenu la mise en œuvre des recommandations de la Cour.
 
@@ -3070,7 +2973,6 @@ Tout d’abord, les dérogations aux règles générales pour certains secteurs 
 93  L’Allemagne met aussi en œuvre un système de bonus/malus qui récompense ou sanctionne les sinistralités atypiques. Enfin, les médecins du travail perçoivent une bonification lorsqu’ils détectent une maladie professionnelle. 94  Le mécanisme est déjà appliqué dans le Haut-Rhin, le Bas-Rhin et la Moselle qui disposent d’un régime dérogatoire. 95  Le mécanisme repose sur une pénalité pouvant aller jusqu’à 10 % pour les entreprises ayant au moins un accident du travail successivement sur trois ans. Les démarches de prévention sont récompensées par des aides.
 
 <!-- p. 102 -->
-<!-- pied-page: 104 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Les « groupements de risques », qui rassemblent des secteurs très divers et permettent de ce fait à certains établissements de bénéficier d’une tarification favorable, sont inchangés et continuent de générer des effets d’aubaine. Des taux collectifs systématiques restent applicables dans des secteurs ayant une sinistralité élevée, tel celui de l’action médico-sociale (Ehpad)96. Il en résulte des écarts de tarification importants entre le secteur privé et le secteur public, pour lequel cette option n’est pas ouverte. Ces taux collectifs empêchent en outre de récompenser les organisations du travail protectrices des salariés.
 
@@ -3086,10 +2988,8 @@ Les mécanismes d’écrêtements pratiqués et la part prépondérante de la mu
 
 Les écarts en termes de fréquences d’accidents du travail vont de 1 à 6 selon les comités techniques nationaux (de 0,80 % pour les activités de service I à 4,77 % pour le BPT) tandis que ceux en termes de taux de cotisation ne vont que de 1 à 4 (de 1,03 % à 4,26 % selon les taux moyens notifiés en 2021).
 
-###### Fréquence des accidents du travail par comité technique national en 2021
-
 <!-- tableau id=p102-t486 pages=102 -->
-Fréquence des accidents du travail par comité technique national en 2021
+- **Titre** : Fréquence des accidents du travail par comité technique national en 2021
 
 |  | Accidents du Travail (premier versement) | Salariés (activité ou chômage partiel) | Fréquence Accidents du travail |
 | --- | --- | --- | --- |
@@ -3103,19 +3003,16 @@ Fréquence des accidents du travail par comité technique national en 2021
 | H : Activités de services I | 35 795 | 4 497 622 | 0,80 % |
 | I : Activités de services II | 177 972 | 3 912 248 | 4,55 % |
 | Total et moyenne | 604 565 | 20 063 697 | 3,01 % |
-<!-- /tableau -->
 
-Source : données Rapport de gestion AM – Risques professionnels 2021, p.126 ; calculs Cour des comptes Note de lecture : en bleu, les secteurs (par comité technique national) pour lesquels la fréquence est au-dessus de la moyenne.
+- **Source** : données Rapport de gestion AM – Risques professionnels 2021, p.126 ; calculs Cour des comptes Note de lecture : en bleu, les secteurs (par comité technique national) pour lesquels la fréquence est au-dessus de la moyenne.
+<!-- /tableau -->
 
 96  La Cour y a consacré un chapitre du Ralfss 2022 (Cf. chapitre « Les enjeux de la maîtrise des risques professionnels dans les établissements et services pour personnes âgées et personnes en situation de handicap »). 97  L’employeur peut se voir délié de cette obligation s’il apporte la preuve qu’il n’a pas exposé le salarié au risque à l’origine de la maladie professionnelle. Comme le note la direction de la sécurité sociale, cette situation favorise les grandes entreprises, souvent plus à même d’apporter de tels éléments probants.
 
 <!-- p. 103 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 105 -->
-
-###### Répartition des recettes et dépenses en fonction de la taille de l’entreprise en 2021
 
 <!-- tableau id=p103-t091 pages=103 -->
-Répartition des recettes et dépenses en fonction de la taille de l’entreprise en 2021
+- **Titre** : Répartition des recettes et dépenses en fonction de la taille de l’entreprise en 2021
 
 |  | Part des dépenses | Part des cotisations | Diféf rentiel | Valeur (diféf rentiel de dépenses en M€) |
 | --- | --- | --- | --- | --- |
@@ -3124,9 +3021,9 @@ Répartition des recettes et dépenses en fonction de la taille de l’entrepris
 | Entreprises en tarifci ation collective (moins de 20 salarié | s) 24,4 % | 30,2 % | \+ 5,8 points | 784 |
 | Entreprises en tarification collective systématique98 | 13,3 % | 17,2 % | \+ 3,9 points | 527 |
 | Total | 100,0 % | 100,0 % | 0 | 0 |
-<!-- /tableau -->
 
-Source : données Rapport de gestion AM – Risques professionnels 2021 ; différentiel en valeur, Cour des comptes
+- **Source** : données Rapport de gestion AM – Risques professionnels 2021 ; différentiel en valeur, Cour des comptes
+<!-- /tableau -->
 
 ###### b) Une tarification pénalisante pour les PME et les ETI
 
@@ -3231,7 +3128,6 @@ Certaines recommandations formulées en 2018 ont été mises en œuvre. Cependan
 # judiciaire
 
 <!-- p. 107 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 109 -->
 
 L’article L.143-9 du code des juridictions financières dispose, dans sa version issue de l’ordonnance du 23 mars 202299, que le rapport sur les suites données aux observations et recommandations des juridictions financières dresse également, à compter du 1er janvier 2023, le bilan des poursuites engagées à l’encontre des personnes justiciables de la Cour des comptes et des transmissions adressées à l’autorité judiciaire.
 
@@ -3282,12 +3178,9 @@ en jugeant le compte, la Cour des comptes et les chambres régionales et territo
 99  Ordonnance n° 2022-408 du 22 mars 2022 relative au régime de responsabilité financière des gestionnaires publics. 100  À la suite de la réforme de 2011, les manquements sans préjudice financier (manquements « formels ») étaient sanctionnés par l’obligation de s’acquitter d’une somme déterminée par le juge sous un plafond légal, forme d’amende civile.
 
 <!-- p. 108 -->
-<!-- pied-page: 110 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
-
-###### Schéma simplifié de l’organisation juridictionnelle
 
 <!-- tableau id=p108-t093 pages=108 -->
-Schéma simplifié de l’organisation juridictionnelle
+- **Titre** : Schéma simplifié de l’organisation juridictionnelle
 
 |  |
 | --- |
@@ -3337,7 +3230,6 @@ Sur le fond, le régime est de nature répressive. Il repose sur la mise en œuv
 101  Entendue comme l’activité juridictionnelle des juridictions financières.
 
 <!-- p. 109 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 111 -->
 
 La RFGP vise donc à faire respecter, dans le cadre d’une justice financière spécialisée, l’ordre public financier, c’est-à-dire l’ensemble des règles chargées de protéger spécifiquement l’utilisation de l’argent public, consacré à des dépenses d’intérêt général. Si des manquements à la probité constitutifs de délits sont constatés, le juge pénal reste bien évidemment compétent. Mais la justice financière a un objet différent et complémentaire : elle sanctionne des fautes graves commises par des gestionnaires publics, sans que ces fautes soient forcément constitutives d’un délit.
 
@@ -3370,7 +3262,6 @@ Ces signalements ont vocation à permettre d’affiner la programmation de futur
 102  Cour de discipline budgétaire et financière, rapport annuel 2023, accessible sur www.ccomptes.fr. 103  Accessible sur www.ccomptes, onglet plateformes citoyennes.
 
 <!-- p. 110 -->
-<!-- pied-page: 112 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### général près la Cour des comptes, de l’ouverture d’une instruction devant la chambre contentieuse de la Cour des comptes.
 
@@ -3427,7 +3318,6 @@ Source : Parquet général près la Cour des comptes
 0 30 60 90 120 150
 
 <!-- p. 111 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 113 -->
 
 ###### 3 - Les transmissions adressées à l’autorité judiciaire
 
@@ -3435,23 +3325,19 @@ Sur le fondement des articles L. 111-1 du code des juridictions financières pou
 
 ###### Le nombre de ces transmissions pénales est relativement stable en moyenne sur les trois dernières années.
 
-###### Pour la Cour des comptes :
-
 <!-- tableau id=p111-t345 pages=111 -->
-Pour la Cour des comptes :
+- **Titre** : Pour la Cour des comptes :
 
 | Année Nombre de transmissions 2020 3 | Année Nombre de transmissions 2020 3 |
 | --- | --- |
 | 2021 | 3 |
 | 2022 | 2 |
+
+- **Source** : Parquet général près la Cour des comptes
 <!-- /tableau -->
 
-Source : Parquet général près la Cour des comptes
-
-###### Pour les CRTC :
-
 <!-- tableau id=p111-t441 pages=111 -->
-Pour les CRTC :
+- **Titre** : Pour les CRTC :
 
 | CRTC Auvergne, Rhône-Alpes | 2020 2 | 2021 5 | 2022 7 |
 | --- | --- | --- | --- |
@@ -3472,9 +3358,9 @@ Pour les CRTC :
 | Hauts de France |  | 3 | 1 |
 | Centre Val de Loire | 3 | 1 |  |
 | Total général | 35 | 45 | 33 |
-<!-- /tableau -->
 
-Source : Parquet général près la Cour des comptes
+- **Source** : Parquet général près la Cour des comptes
+<!-- /tableau -->
 
 ###### Nature des organismes concernés par les signalements
 
@@ -3509,7 +3395,6 @@ Toujours d’après cette étude, les qualifications pénales les plus courammen
 104  Étant précisé, qu’une transmission pénale adressée à l’autorité judiciaire peut viser plusieurs qualifications.
 
 <!-- p. 112 -->
-<!-- pied-page: 114 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### Distribution des qualifications pénales dans les transmissions effectuées par les juridictions financières
 
@@ -3606,7 +3491,6 @@ Source : Ministère de la justice et Parquet général près la Cour des compte
 # concernés
 
 <!-- p. 115 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 117 -->
 
 ## Le service des retraites de l’État
 
@@ -3615,7 +3499,6 @@ Source : Ministère de la justice et Parquet général près la Cour des compte
 ###### Réponse du Ministre de l'économie, des finances et de la souveraineté industrielle et numérique........................118
 
 <!-- p. 116 -->
-<!-- pied-page: 118 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### Réponse du ministre de l'économie, des finances
 
@@ -3626,7 +3509,6 @@ Ce projet de chapitre n’appelle pas d’observations autres que celles déjà 
 formulées par la Cour ont été globalement suivies par la DGFiP et que les modalités de mise en œuvre de la recommandation portant sur la connaissance des coûts de gestion du régime sont à l’étude.
 
 <!-- p. 117 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 119 -->
 
 ## In Groupe
 
@@ -3641,7 +3523,6 @@ formulées par la Cour ont été globalement suivies par la DGFiP et que les mod
 ###### Monsieur le ministre de l’intérieur et des outre-mer
 
 <!-- p. 118 -->
-<!-- pied-page: 120 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### Réponse du président-directeur général de in groupe
 
@@ -3652,7 +3533,6 @@ Nous tenons tout d’abord à saluer la qualité des observations retenues dans 
 ###### Le projet, cité en objet, n’appelle pas de commentaires particuliers en dehors de ceux que nous vous avons déjà communiqués le 30 janvier dernier.
 
 <!-- p. 119 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 121 -->
 
 ## L’aval du cycle du combustible nucléaire
 
@@ -3667,7 +3547,6 @@ Nous tenons tout d’abord à saluer la qualité des observations retenues dans 
 ###### Monsieur le directeur général de l’Agence nationale pour la gestion des déchets radioactifs (ANDRA)
 
 <!-- p. 120 -->
-<!-- pied-page: 122 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### Réponse du ministre de la transition écologique et de la cohésion des territoires
 
@@ -3686,14 +3565,12 @@ S'agissant des efforts d'amélioration des données nécessaires à la prise de 
 Concernant la prise en compte par les pouvoirs publics des incertitudes sur les perspectives de valorisation de certaines matières radioactives, je considère que les actions MAT.I et MAT.3 du PNGMDR répondent à la recommandation n°  4 du rapport de 2019 en introduisant l'obligation pour les exploitants de transmettre au ministère chargé de l'énergie des plans de valorisation, dont le contenu est précisé dans le PNGMDR et les articles 5 et 7 de l'arrêté du 9 décembre 2022 pris en application du décret n° 2022-1547 du 9 décembre 2022 prévu par l'article L. 542-1-2 du code de l'environnement et établissant les prescriptions du plan national de gestion des matières et des déchets radioactifs. Comme le prévoit l'action MAT.I du PNGMDR, les pouvoirs publics apprécieront leur niveau de précision et instruiront des questions listées dans le PNGMDR, lesquelles permettront notamment de couvrir les enjeux de recherche et de développement, les enjeux industriels, les enjeux de politique énergétique et les enjeux environnementaux. Comme le prévoit l'article 5 de l'arrêté du 9 décembre 2022 susmentionné, le ministère chargé de l'énergie saisira I'ASN pour avis, pour ce qui relève de ses compétences, sur ces plans de valorisation. La qualification des matières radioactives sera évaluée à chaque nouveau PNGMDR, sur la base des plans de valorisation transmis, des avis de I'ASN et de I'ASND et des conclusions de l'instruction menée par le ministère chargé de l'énergie. L'instruction pourra conduire à la requalification d'une matière en déchet mais réciproquement permettre de qualifier à nouveau en matière un déchet.
 
 <!-- p. 121 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 123 -->
 
 En parallèle, les actions MAT.2 et MAT.3 prévoient de soutenir la recherche pour la valorisation des matières radioactives et de poursuivre l'étude des enjeux de gestion des matières radioactives en cas de requalification comme déchet radioactif.
 
 Le dispositif de sécurisation du financement des charges nucléaires de long terme vise à sécuriser les charges de démantèlement et les charges de gestion des combustibles usés et des déchets radioactifs, conformément à la loi, laquelle est cohérente avec les directives européennes dans ce domaine. Afin de maintenir la cohérence de ce dispositif, je considère que la mise en œuvre de la recommandation n° 5 du rapport de 2019 portant sur l'application de ce dispositif à des matières telles que l'uranium appauvri, l'uranium de retraitement ou le plutonium n'est à envisager qu'en cas d'une éventuelle évolution de la qualification de ces substances, dans les conditions précisées au paragraphe précédent. En tout état de cause, comme vous l'indiquez, en cohérence avec son objet, ce dispositif permet de sécuriser le financement de la gestion des combustibles usés (MOX, URE, etc.) et des déchets radioactifs, dont ceux issus du retraitement des autres combustibles usés lorsqu'un scénario de retraitement peut être l'hypothèse retenue au niveau comptable.
 
 <!-- p. 122 -->
-<!-- pied-page: 124 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ## L’Université de Lille
 
@@ -3704,7 +3581,6 @@ Le dispositif de sécurisation du financement des charges nucléaires de long te
 ###### Réponse du président de l’université de Lille............................125
 
 <!-- p. 123 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 125 -->
 
 ##### Réponse de la ministre de l’enseignement supérieur et de la recherche
 
@@ -3729,7 +3605,6 @@ depuis 2018 dans le cadre du plan de redressement de l'Université. Ces efforts 
 Le relevé d'observations provisoires constate néanmoins certaines faiblesses structurelles de l'Université de Lille. La Cour notait déjà, dans son rapport annuel de 2019, l'insuffisance de l'accompagnement financier par l'État de ce qui a constitué la fusion universitaire la plus ambitieuse des années 2010, sur fond de sous-dotation historique du site lillois en matière d'enseignement supérieur et de recherche. La crise énergétique actuelle révèle plus particulièrement la vulnérabilité de l'Université de Lille en matière immobilière, face un patrimoine vétuste et en décalage croissant par rapport aux besoins de l'enseignement et de la recherche au XXle siècle.
 
 <!-- p. 124 -->
-<!-- pied-page: 126 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Je porte, depuis le 1er janvier 2022, une ambition forte pour répondre à cette urgence patrimoniale, qui passe par un engagement financier et humain renforcé, une stratégie rénovée et un dialogue constant sur cet enjeu avec les tutelles publiques et les collectivités.
 
@@ -3740,7 +3615,6 @@ Hauts‑de-France Universités. C'est dans ce cadre que nous souhaitons nous att
 La parution du présent rapport sera l'occasion, pour la Présidence et la Direction générale des services de l'Université, de poursuivre des efforts structurels, dans un contexte significativement dégradé par la crise énergétique. J'associerai, par conséquent, les instances de l'Université à la réflexion sur les conclusions à tirer de ce rapport de suivi, dans un souci de transparence et de bon gouvernement de l'établissement.
 
 <!-- p. 125 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 127 -->
 
 ## Le Mobilier national
 
@@ -3751,7 +3625,6 @@ La parution du présent rapport sera l'occasion, pour la Présidence et la Direc
 ###### Réponse du président de l’Établissement public – Mobilier national............................................................................129
 
 <!-- p. 126 -->
-<!-- pied-page: 128 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### Réponse de la ministre de la culture
 
@@ -3774,7 +3647,6 @@ Enfin, une campagne de restauration de meubles et d'objets décoratifs des anné
 Cette ambition se retrouve dans l'engagement que le Gouvernement prend autour des métiers d'art. Il s'agit d'un secteur stratégique aussi bien pour notre économie que pour notre vie culturelle et notre patrimoine. Les rapprochements entre le Mobilier national et la Cité de la Céramique - Sèvres et Limoges permettront de mobiliser les manufactures nationales dans cette dynamique.
 
 <!-- p. 127 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 129 -->
 
 ##### Réponse du président de l’établissement public – mobilier national
 
@@ -3785,7 +3657,6 @@ Après réception de votre lettre du 6 avril 2023, j'ai l'honneur de porter à v
 Mobilier national et de la Cité de la céramique — Sèvres et Limoges est sans lien avec tout projet de relocalisation, qui n'est pas envisagé à l'heure actuelle pour aucune des deux institutions et ne pourrait nullement se traduire, en toute hypothèse, par un déménagement des services et ateliers qui les constituent.
 
 <!-- p. 128 -->
-<!-- pied-page: 130 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ## Le conseil national des activités privées de sécurité (CNAPS)
 
@@ -3798,7 +3669,6 @@ Mobilier national et de la Cité de la céramique — Sèvres et Limoges est sa
 ###### Monsieur le ministre de l’intérieur et des outre-mer
 
 <!-- p. 129 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 131 -->
 
 ## La politique des lanceurs spatiaux
 
@@ -3811,7 +3681,6 @@ Mobilier national et de la Cité de la céramique — Sèvres et Limoges est sa
 ###### Monsieur le président-directeur général du Centre national d’études spatiales
 
 <!-- p. 130 -->
-<!-- pied-page: 132 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### Réponse de la première ministre
 
@@ -3830,7 +3699,6 @@ Par ailleurs, la Cour rappelle sa recommandation, réitérée et reformulée à 
 →d'une part, il est à noter que cette recom­ mandation a bien été prise en compte tout récemment, et pour la première fois, puisque le rapport annuel de performances du programme 193 pour 2022 comporte un échéancier permettant de rapprocher la contribution totale de la France, pour chaque composante du programme Ariane 6, des versements annuels effectifs ;
 
 <!-- p. 131 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 133 -->
 
 →d'autre part, il convient de souligner qu'une programmation pluriannuelle, qui distinguerait chaque année au moment du projet de loi de finances un montant de nouveaux engagements et les versements autorisés pour l'année en cours, n'est pas forcément adaptée compte tenu des modalités de financement d'une organisation internationale de cette envergure. L'ESA gère de très nombreux projets, pour lesquels les rythmes de décaissements ne sont pas homogènes et dont la prévisibilité est limitée. Le montant des contributions annuelles est ainsi déterminé en cohérence avec les engagements pluriannuels de la France au moment des conseils au niveau ministériel.
 
@@ -3847,7 +3715,6 @@ La recommandation visant à « impliquer davantage les partenaires européens e
 Concernant la gestion du Centre spatial guyanais (CSG), la Cour recommandait dès 2019 de proposer « un ambitieux plan de modernisation du port spatial de l'Europe » et regrette que l'essentiel des coûts du CSG soit supporté par la France. Il convient de rappeler que le Conseil ministériel de l'ESA de novembre 2022 à Paris a décidé un important soutien au port spatial de l'Europe et à sa modernisation. La contribution de 593 millions d'euros pour 2023-2027 dédiée au CSG (en hausse de 15 % par rapport à la période précédente) comprend ainsi près de 70 millions d'euros consacrés à l'amélioration de sa flexibilité opérationnelle, à l'atteinte de la neutralité carbone et à la conduite de sa transformation numérique. Ce montant s'ajoute aux 140 millions d'euros dédiés à la rénovation des moyens clés de l'ensemble de soutien au lancement du CSG décidés en 2019 au Conseil ministériel de Séville. Ces investissements continus témoignent de la volonté des États membres de l'ESA de conforter la place centrale du CSG au sein de la politique spatiale européenne et de donner les moyens à la base de rester au meilleur niveau mondial en étant attractive, rentable et polyvalente, dans un contexte de plus en plus concurrentiel.
 
 <!-- p. 132 -->
-<!-- pied-page: 134 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ## L’agence de l'outre-mer pour la mobilité (LADOM)
 
@@ -3860,7 +3727,6 @@ Concernant la gestion du Centre spatial guyanais (CSG), la Cour recommandait dè
 ###### Réponse du directeur général de Pôle emploi...........................139
 
 <!-- p. 133 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 135 -->
 
 ##### Réponse de la première ministre
 
@@ -3899,7 +3765,6 @@ Néanmoins, les constats émis par la Cour doivent être nuancés sur l'ampleur 
 ###### 675 PMFP sur les mesures additionnelles, soit une augmentation de 4 % sur un an.
 
 <!-- p. 134 -->
-<!-- pied-page: 136 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Par ailleurs, les résultats suivants, constatés par LADOM en 2022, permettent de nuancer les appréciations portées sur le déclin de l'activité globale de l'opérateur :
 
@@ -3938,7 +3803,6 @@ Conformément aux objectifs fixés par le Président de la République, je suis 
 Les réflexions en cours relatives au projet « LADOM 2024 » intègrent le rapprochement de l'Agence avec le délégué interministériel à l'égalité des chances des Français des Outre-mer et à la visibilité. Tout élargissement des missions de LADOM s'accompagnera d'une exigence renforcée ries autorités de tutelle sur la gestion de l'Agence, dont la gestion financière, comptable et des ressources humaines doit faire l'objet d'une vigilance particulière.
 
 <!-- p. 135 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 137 -->
 
 ##### Réponse du directeur général de l’agence de l’outre-mer pour la mobilité
 
@@ -3967,7 +3831,6 @@ Ce transfert fait l'objet d'une période transitoire jusqu'au 31 décembre 2023 
 En ce qui concerne la complémentarité des systèmes d'information, ce sujet doit être appréhendé en lien avec la mise en place d'Agora par l'État – plateforme nationale ayant pour objectif de partager les données relatives au suivi des actions de formation et aux parcours de formation et de disposer d'une vue consolidée de ces données nationalement. L'ensemble des financeurs de la formation professionnelle sont concernés par cette démarche. À travers Agora, l'État a ainsi pris l'initiative d'initier la construction de l'interopérabilité des systèmes d'information des financeurs de la formation professionnelle. Cette plateforme ouverte doit permettre d'organiser, en temps réel, les échanges entre les différents systèmes d'information, permettant à chaque acteur, de répondre à ses propres besoins, et permettant collectivement de renforcer le suivi et la mesure d'impact des actions déployées. LADOM mène actuellement les travaux techniques lui permettant de s'accrocher à Agora.
 
 <!-- p. 136 -->
-<!-- pied-page: 138 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 D'autre part, il convient de préciser que la convention de gestion passée entre LADOM et Pôle emploi en déclinaison de l'accord cadre permet de définir le modèle économique du rapprochement. Cette convention prévoit le versement d'une contribution forfaitaire par LADOM à Pôle emploi – ce versement contribuera au financement de dépenses de formation (coûts pédagogiques et rémunérations) supportées par Pôle emploi dans le cadre du partenariat. La convention de gestion ne prévoit ainsi pas de proratisation entre la contribution versée par LADOM et le nombre d'actions de formation financées par Pôle emploi.
 
@@ -3998,7 +3861,6 @@ Nous pourrions ajouter, les formations médicales et paramédicales, les formati
 Cette accroche semble reposer sur la non application immédiate de la recommandation de la Cour en 2019. Il est certain que la réflexion portée alors ne pouvait aboutir rapidement. En effet dès 2020 la crise sanitaire à considérablement ralentit les échanges. Toutefois la traduction de ce rapprochement signé en septembre 2021, ne laisse cependant pas apparaitre une volonté délibérée « de trouver des alternatives ».
 
 <!-- p. 137 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 139 -->
 
 Les chiffres repris dans ce même paragraphe s'ils sont justes ne laissent pas apparaitre l'analyse comparée avec la période de pandémie comprenant une obligation vaccinale contestée dans les territoires ultramarins, qui a rendu impossible, puis difficile l'arrivée en France Hexagonale surtout pour les formations sanitaires.
 
@@ -4033,7 +3895,6 @@ En revanche, la Cour ne peut légitimement soutenir que ce sujet ne figurait pas
 En outre, contrairement à l’affirmation de la Cour selon laquelle l’outil aurait été mis au point en octobre 2022, Ouiform est pleinement opérationnel et accessible à l’ensemble des départements et régions d’outre-mer concernés depuis août 2022, le déploiement ayant été progressif à compter de février 2022 (l’outil a, ainsi, été déployé à Mayotte le 22 février 2022, en Guyane le 6 mars 2022, en Martinique le 14 mars 2022, à la Réunion le 7 avril 2022 et en Guadeloupe le 11 août 2022). Depuis ces mises en services, les 37 conseillers LADOM habilités peuvent positionner les personnes sur des formations collectives en métropole.
 
 <!-- p. 138 -->
-<!-- pied-page: 140 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Je souligne, enfin, que cet outil de prescription ap­ porte une grande partie des réponses attendues en termes de fluidité et de traçabilité des parcours de formation des demandeurs d’emploi : le conseiller peut ainsi être directement connecté à l’ensemble du catalogue de formation ainsi qu’à l’applicatif de Pôle emploi pour positionner le demandeur d’emploi sur une formation. Il donne ainsi pleinement satisfaction. Au-delà, la mise en patrimoine commun des diffé­ rents outils et applicatifs de Pôle emploi au bénéfice d’autres acteurs dans leur relation aux usagers est l’un des axes de travail majeurs de Pôle emploi ces dernières années et a démontré tout son intérêt tant pour les usagers que les partenaires. On ne saurait donc relativiser cette démarche s’agissant de l’accès à Ouiform par LADOM, comme tend à le faire la Cour.
 
@@ -4054,7 +3915,6 @@ En outre, cette transformation n’a pas été seulement technique, l’impact h
 Malgré le constat mitigé que fait la Cour quant au suivi de ses recommandations concernant les points évoqués, j’aimerais souligner combien Pôle emploi a, depuis le début des travaux en mars 2020, mobilisé l’ensemble de ses expertises pour accompagner LADOM dans l'appropriation de l'écosystème de la formation (processus métier, financements, SI, RGPD) et combien les équipes de Pôle emploi ont œuvré en vue de créer les synergies nécessaires avec l’Agence.
 
 <!-- p. 139 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 141 -->
 
 ## L’allocation aux adultes handicapés
 
@@ -4075,7 +3935,6 @@ Malgré le constat mitigé que fait la Cour quant au suivi de ses recommandation
 ###### Monsieur le ministre de l’économie, des finances et de la souveraineté industrielle et numérique
 
 <!-- p. 140 -->
-<!-- pied-page: 142 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### Réponse du ministre des solidarités, de l’autonomie et des personnes handicapées
 
@@ -4098,7 +3957,6 @@ Vous l'évoquez, la DREES conduit actuellement des travaux sur les disparités d
 ###### Les recommandations du rapport thématique de 2019 auxquelles vous faites référence appellent les observations suivantes.
 
 <!-- p. 141 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 143 -->
 
 S'agissant de l’établissement du certificat médical joint au dossier de demande auprès de la MDPI-I, il nous apparaitrait plus réaliste, plutôt que de prévoir une contre-visite médicale obligatoire pour toute première demande ainsi que le préconise la Cour, d'envisager cette contre-visite pour les cas complexes, dont les critères devront en effet faire l'objet d'un travail de définition, ainsi qu'y invite la Cour, et en cas de certificat médical lacunaire, tout en expérimentant des actions d'aide et de conseil des médecins dans le remplissage du certificat médical. Ces actions, qui font partie de la feuille de route AAH viendront compléter et s'appuyer sur l'augmentation au 1er avril 2022 du tarif de la consultation d'établissement du certificat médical du dossier envoyé à la MDPH, dont nous pensons qu'elle peut contribuer à améliorer la qualité des certificats médicaux. La feuille de route AAH propose également un suivi des médecins prescripteurs, à l'exemple de ce qui se fait du côté de l'Assurance maladie afin d'identifier les pratiques relatives aux certificats médicaux transmis aux MDPH et de repérer d'éventuelles dérives.
 
@@ -4111,7 +3969,6 @@ Au-delà et afin de donner des pouvoirs accrus à cette mission, conformément �
 S'agissant de la révision du guide-barème, nous partageons avec la Cour l'analyse selon laquelle l'approche de ce dernier est très « médico-centrée » et tient de ce fait imparfaitement compte des évolutions importantes de ces dernières années, en matière tant de compensation sur le lieu de travail que d'accessibilité de ce dernier.
 
 <!-- p. 142 -->
-<!-- pied-page: 144 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 C’est la raison pour laquelle l'engagement de mener un travail de révision de ce guide, qui figure dans la convention d'objectifs et de gestion de la CNSA 2022-2026, a été réaffirmé par le Président de la République lors  de la Conférence nationale du handicap qui s'est réunie le 26 avril dernier. Nous partageons également l'objectif évoqué par la Cour de restaurer la cohérence du guide-barème.
 
@@ -4124,7 +3981,6 @@ L'évaluation individualisée de la RSDAE peut également appeler des compétenc
 Pour conclure, nous adhérons à la nécessité d'un pilotage renforcé de I’AAH dans un double objectif d'équité territoriale et d'attribution à bon droit. L'amélioration de la connaissance et de la compréhension des déterminants de l'attribution de I'AAH, le déploiement de la mission d'audit et de contrôle de la CNSA et d'une gestion du risque dans les MDPH ainsi que les actions de fiabilisation du volet médical du dossier de demande et la mobilisation de l'expertise du service public de l'emploi pour évaluer l'employabilité, chantiers dans lesquels j'ai demandé à mes services et à la CNSA de s'engager pleinement, doivent y contribuer.
 
 <!-- p. 143 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 145 -->
 
 ##### Réponse de la directrice de la caisse nationale de solidarité pour l’autonomie
 
@@ -4149,7 +4005,6 @@ Le comité stratégique SI MDPH du 13 décembre 2022 a permis de faire un bilan 
 Au-delà, afin d’améliorer davantage l’ergonomie du SI MDPH, et notamment du module d’évaluation, une brique nationale SI unique sera mise en production sous la forme d’un pilote dès la fin de l’année 2023, et déployée courant 2024 dans les MDPH.  Cette brique nationale prend appui sur les dispositions de l’article 35 de la LFSS pour 2023 dont le décret d’application est en cours de formalisation.
 
 <!-- p. 144 -->
-<!-- pied-page: 146 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 S’agissant du renseignement des besoins, pathologies et déficiences, le processus d’amélioration, est en progression. Pour les données de l’année 2022, le taux est supérieur à 75 % pour 33 MDPH (à comparer à 20 MDPH sur une situation observée dans le cadre des échanges avec la Cour en août 2022).
 
@@ -4168,7 +4023,6 @@ Il convient de souligner que lors de l’examen de la proposition de loi pour b�
 Telles sont les observations qu’appelle le projet de chapitre portant sur l’allocation aux adultes handicapés destinée à figurer dans le prochain rapport annuel de suivi des recommandations des juridictions financière.
 
 <!-- p. 145 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 147 -->
 
 ## L’ordre des médecins
 
@@ -4181,7 +4035,6 @@ Telles sont les observations qu’appelle le projet de chapitre portant sur l’
 ###### Monsieur le ministre de la santé et de la prévention
 
 <!-- p. 146 -->
-<!-- pied-page: 148 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### Réponse du président du conseil national de l’ordre des médecins
 
@@ -4220,7 +4073,6 @@ Les décisions prises par la juridiction ordinale sont rendues publiques, confor
 La parution des sanctions prises par la juridiction, par exemple, comme le suggère la cour, sur le site du conseil national, n’est en revanche prévu par aucun texte. S’agissant d’une sanction accessoire, seule une réforme législative, qui n’incombe pas à l’Ordre, de l’article L. 4124-6 du code de la santé publique pourrait ajouter celle-ci.
 
 <!-- p. 147 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 149 -->
 
 ## La tarification des accidents du travail et des maladies professionnelles
 
@@ -4231,7 +4083,6 @@ La parution des sanctions prises par la juridiction, par exemple, comme le sugg�
 ###### Réponse du directeur général de la caisse nationale d’assurance maladie (CNAM).......................................................150
 
 <!-- p. 148 -->
-<!-- pied-page: 150 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### Réponse du ministre de la santé et de la prévention
 
@@ -4264,7 +4115,6 @@ La Caisse Nationale continue de porter les recommandations de la Cour de 201 8 a
 ###### En complément, j'attire l'attention de la Cour sur les précisions que je souhaite apporter sur trois points particuliers.
 
 <!-- p. 149 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 151 -->
 
 Premièrement, s'agissant de la gravité croissante des sinistres, si la Cour mentionne que « la dynamique des dépenses de la branche depuis 2017 est le reflet d'une situation elle-même dynamique en termes non pas de fréquence, mais de gravité des sinistres », il faut distinguer la gravité « temporaire » (les arrêts de travail) de la gravité « permanente » (les incapacités permanentes).
 
@@ -4283,7 +4133,6 @@ Troisièmement, la Cour mentionne que les groupements de risques qui « rassemb
 # Références aux travaux cités
 
 <!-- p. 153 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 155 -->
 
 ## Rapports cités dans la 1ère partie
 
@@ -4310,7 +4159,6 @@ Troisièmement, la Cour mentionne que les groupements de risques qui « rassemb
 ###### La prévention, la collecte et le traitement des déchets ménagers, Rapport public thématique, septembre 2022
 
 <!-- p. 154 -->
-<!-- pied-page: 156 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ## Rapports cités dans la 2ème partie : chapitres de suivi
 

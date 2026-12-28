@@ -217,10 +217,8 @@ L’effort observé depuis plusieurs années, qui se traduit par une baisse tend
 
 Cet indicateur est décliné, par ailleurs, sur le périmètre d’une douzaine de programmes du budget général.
 
-### Indicateur 1.1 : Rendement d'occupation des surfaces
-
 <!-- tableau id=p011-t450 pages=11 -->
-Indicateur 1.1 : Rendement d'occupation des surfaces
+- **Titre** : Indicateur 1.1 : Rendement d'occupation des surfaces
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -394,10 +392,8 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p021-t262 pages=21 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2021 |
 | --- | --- |
@@ -405,10 +401,8 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 | Total | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t376 pages=21 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2021 |
 | --- | --- |
@@ -418,20 +412,16 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p021-t598 pages=21 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t697 pages=21 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
@@ -447,10 +437,8 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p022-t326 pages=22 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- |
@@ -555,7 +543,7 @@ Le point de départ de l'indicateur est la date de remise au Domaine, à partir 
 ### INDICATEUR 1.1 – Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- tableau id=p028-t608 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -590,10 +578,8 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p030-t262 pages=30 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -604,10 +590,8 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 | Total | 91 000 000 | 180 700 000 | 13 300 000 | 0 | 285 000 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t444 pages=30 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -623,10 +607,8 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p031-t263 pages=31 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -637,10 +619,8 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 | Total | 103 000 000 | 241 000 000 | 6 000 000 | 78 000 000 | 428 000 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t444 pages=31 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -654,10 +634,8 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 <!-- p. 32 -->
 <!-- entete-page: 32 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p032-t226 pages=32 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -679,10 +657,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p033-t286 pages=33 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -712,10 +688,8 @@ La décomposition par action permet de ventiler l’utilisation des crédits du 
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p034-t301 pages=34 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -756,10 +730,8 @@ Comme indiqué supra, il n’y aura ni engagement ni paiement de dépenses sur l
 
 ### ACTION 50,9 %
 
-### 11 – Opérations structurantes et cessions
-
 <!-- tableau id=p036-t242 pages=36 -->
-11 – Opérations structurantes et cessions
+- **Titre** : 11 – Opérations structurantes et cessions
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -800,10 +772,8 @@ Pour mesurer et limiter les impacts de la crise, la DIE poursuit son accompagnem
 
 Les principales opérations à financer en AE sur l'action 11 en 2021 sont notamment : la cité du renseignement pour le ministère de l'intérieur (18,5 M€), les travaux structurants du ministère de l'économie, des finances et de la relance (Bercy 8,8 M€), les opérations de la Gendarmerie nationale (7,8 M€), les travaux structurants et de construction à Créteil par la région Île-de-France (5,2 M€).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t266 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -835,10 +805,8 @@ Elles concernent principalement :
 
 ### ACTION 6,6 %
 
-### 12 – Contrôles règlementaires, audits, expertises et diagnostics
-
 <!-- tableau id=p038-t164 pages=38 -->
-12 – Contrôles règlementaires, audits, expertises et diagnostics
+- **Titre** : 12 – Contrôles règlementaires, audits, expertises et diagnostics
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -869,10 +837,8 @@ Les audits, expertises et diagnostics peuvent être financés sur le programme d
 <!-- p. 39 -->
 <!-- entete-page: PLF 2021 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 39 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t150 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -893,10 +859,8 @@ Le taux s’élève à 13,4% si l’on retient uniquement l’enveloppe du progr
 
 ### ACTION 14,4 %
 
-### 13 – Maintenance à la charge du propriétaire
-
 <!-- tableau id=p039-t500 pages=39 -->
-13 – Maintenance à la charge du propriétaire
+- **Titre** : 13 – Maintenance à la charge du propriétaire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -921,10 +885,8 @@ Le taux s'élève à 29,3 % de l’enveloppe dédiée à l'entretien du proprié
 <!-- p. 40 -->
 <!-- entete-page: 40 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p040-t150 pages=40 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -945,10 +907,8 @@ Relèvent principalement de l'investissement (7 % de l'action 13), les dépenses
 
 ### ACTION 28,2 %
 
-### 14 – Gros entretien, réhabilitation, mise en conformité et remise en état
-
 <!-- tableau id=p040-t514 pages=40 -->
-14 – Gros entretien, réhabilitation, mise en conformité et remise en état
+- **Titre** : 14 – Gros entretien, réhabilitation, mise en conformité et remise en état
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -979,10 +939,8 @@ Des crédits seront également consacrés en 2021 au financement du programme d�
 
 Pour l’année 2021, 28,2 % de l'enveloppe totale du programme seront consacrés aux dépenses de gros entretien et de renouvellement. Le taux s'élève à 57,4 % de l’enveloppe dédiée à l'entretien lourd du propriétaire (c'est-à-dire hors action n° 11).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p041-t444 pages=41 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1027,10 +985,9 @@ Une décision a été signée au titre de 2019 par la responsable du programme 7
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p043-t240 pages=43 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p043-t240 pages=43 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1048,10 +1005,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p043-t557 pages=43 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

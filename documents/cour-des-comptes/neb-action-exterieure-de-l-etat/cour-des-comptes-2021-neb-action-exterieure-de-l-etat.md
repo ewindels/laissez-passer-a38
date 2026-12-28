@@ -162,10 +162,8 @@ Le budget de la mission connaît une hausse à périmètre courant de 2,04% en C
 <!-- p. 9 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 9 -->
 
-###### Tableau n° 1 : les masses budgétaires de la mission (M€)
-
 <!-- tableau id=p009-t191 pages=9 -->
-Tableau n° 1 : les masses budgétaires de la mission (M€)
+- **Titre** : Tableau n° 1 : les masses budgétaires de la mission (M€)
 
 | Programmes | LFI AE | LFI CP |
 | --- | --- | --- |
@@ -695,29 +693,25 @@ Les crédits de titre 2 votés en loi de finances initiale pour 2021 pour la mis
 
 Au 31 décembre 2021, le MEAE a consommé 98,42 % des crédits de titre 2 disponibles. Ainsi, l’exécution 2021 des 3 programmes de la mission « Action extérieure de l’État est de 969,7 M€ de crédits de titre 2 dont 151,46 M€ de crédits CAS « Pensions ».
 
-###### tableau n°1: exécution des crédits de titre 2
-
 <!-- tableau id=p037-t340 pages=37 -->
-tableau n°1: exécution des crédits de titre 2
+- **Titre** : tableau n°1: exécution des crédits de titre 2
 
 | En M€ › MISSION AEE | Programme 105 › AE | Programme 105 › CP | Programme 151 › AE | Programme 151 › CP | Programme 185 › AE | Programme 185 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 687 171 047 | 687 171 047 | 236 786 471 | 236 786 471 | 73 044 639 | 73 044 639 | 997 002 157 | 997 002 157 |
 | Crédits disponibles | 687 652 960 | 687 652 960 | 228 597 955 | 228 597 955 | 68 739 642 | 68 739 642 | 984 990 558 | 984 990 558 |
 | Crédits consommés | 679 427 218 | 679 427 218 | 223 416 617 | 223 416 617 | 66 855 503 | 66 855 503 | 969 699 338 | 969 699 338 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 La mission laisse un solde de fin de gestion de 13,7 M€. Ce reliquat résulte notamment des facteurs de sous-consommation liés à la crise sanitaire, notamment des prises de fonction retardées dans les postes à l’étranger à l’occasion des mouvements de personnels centrale-postes, dans le contexte de la pandémie mondiale. Les prises de fonction retardées à l’étranger ont entraîné une sous-consommation des crédits IRE, dont les montants nominaux étaient déjà réduits du fait de l’appréciation de l’euro.
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### tableau n°2: facteurs d’évolution de la masse salariale
-
 <!-- tableau id=p038-t178 pages=38 -->
-tableau n°2: facteurs d’évolution de la masse salariale
+- **Titre** : tableau n°2: facteurs d’évolution de la masse salariale
 
 | Facteurs d'évolution de la masse salariale hors CAS Pensions de 2020 à 2021 | en M€ |
 | --- | --- |
@@ -733,9 +727,9 @@ tableau n°2: facteurs d’évolution de la masse salariale
 | Rebasages de dépenses au profil atypique | 1,59 |
 | Autres variations de dépenses | -22,74 |
 | Dépenses de personnel 2021 | 819,03 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Par rapport au socle de la masse salariale 2020, de 829,21 M€, 0,08M€ de crédits de titre 2 au titre de l'indemnité dite de garantie individuelle de pouvoir d'achat (décret n° 2008-539 du 6 juin 2008) ont été versés en 2021.
 
@@ -752,18 +746,16 @@ La répartition de l’enveloppe de mesures catégorielles pour 2021 a évolué 
 <!-- p. 39 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 39 -->
 
-###### tableau n°3: Plafond d’emplois et exécution (en ETPT pour la mission)
-
 <!-- tableau id=p039-t249 pages=39 -->
-tableau n°3: Plafond d’emplois et exécution (en ETPT pour la mission)
+- **Titre** : tableau n°3: Plafond d’emplois et exécution (en ETPT pour la mission)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d’emplois de la mission (LFI+ LFR + mouvements en gestion) | 12 046 | 12 016 | 11 888 | 12 115 | 12 088 | 12 125 |
 | Emplois de la mission exécutés | 11 902 | 11 920 | 11 851 | 12 076 | 12 018 | 12 080 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le plafond d’emplois de la mission Action extérieure de l’État, prévu en LFI et LFR à 12 125 ETPT, s’établit in fine à 12 080 ETPT en 2021 contre 12 018 ETPT réalisés en 2020, soit une hausse de 62 ETPT après une baisse de 58 ETPT en 2020 par rapport à 2019. L’exécution du programme 105 aboutit à une augmentation de 88 ETPT, celle du programme 185 de 2 ETPT, tandis que celle du programme 151 affiche une diminution de 28 ETPT.
 
@@ -811,10 +803,8 @@ Conformément à la lettre plafond, le MEAE a procédé en gestion aux recruteme
 
 Les crédits inscrits en LFI 2021 au titre des dépenses de fonctionnement (852,4 M€) sont en hausse de 2,2 % par rapport à ceux figurant en LFI 2020 (834,1 M€). En exécution, cependant, les dépenses sont en baisse de 104,1 M€ (-11 %). Cette diminution tient surtout au programme 185 (-100,3 M€), au programme 105 (-8,1 M€), tandis que le programme 151 voit ses dépenses augmenter de 4,3 M€.
 
-###### tableau n°5: Crédits du titre 3
-
 <!-- tableau id=p041-t578 pages=41 -->
-tableau n°5: Crédits du titre 3
+- **Titre** : tableau n°5: Crédits du titre 3
 
 | En M€ |  | AE | CP |
 | --- | --- | --- | --- |
@@ -837,9 +827,9 @@ tableau n°5: Crédits du titre 3
 | Variation | -100,04 | -100,30 |
 | Total mission 2020 | 940,46 | 943,97 |
 | Total mission 2021 | 843,97 | 839,88 |
-<!-- /tableau -->
 
-Source : Données AEBE au 28-01-22
+- **Source** : Données AEBE au 28-01-22
+<!-- /tableau -->
 
 Sur le programme 105, la dotation pour les moyens des postes à l’étranger (crédits de fonctionnement) demeure stable, passant de 99,7 M€ en LFI 2020 à 100,8 M€ en LFI 2021. Des économies ont été dégagées sur :
 
@@ -887,19 +877,17 @@ En LFI 2021, le titre 6 de la mission représente 1000,2 M€ en AE=CP soit une 
 
 Sur l’ensemble de la mission, les dépenses d’intervention ont été exécutées à hauteur de 998 M€, soit une diminution de 3,9 % par rapport à l’exécution 2020. Les dépenses d’intervention ont représenté 42,8 % des dépenses du programme 105 ; 32,2 % du programme 151 et 15,9 % du programme 185.
 
-###### tableau n°6: dépenses d’intervention
-
 <!-- tableau id=p044-t315 pages=44 -->
-tableau n°6: dépenses d’intervention
+- **Titre** : tableau n°6: dépenses d’intervention
 
 | En CP, en M€ | Exéc. 2020 | LFI 2021 | Exéc. 2021 |
 | --- | --- | --- | --- |
 | Dépenses de guichet | 0,0 | 0,0 | 0,0 |
 | Dépenses discrétionnaires | 1 038,86 | 1 000,20 | 998,19 |
 | Total des dépenses d'intervention | 1 038,86 | 1 000,20 | 998,19 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 S’agissant du programme 105, les dépenses d’intervention se sont établies à 774,1 M€ en 2021, en augmentation de +2,2% par rapport à 2020. Elles sont majoritairement composées des contributions internationales et des opérations de maintien de la paix (96%), des crédits d’intervention pour la coopération de sécurité et de défense (4%), et dans une moindre mesure des crédits d’intervention pour la coordination de l’action diplomatique (subvention des cabinets et du CAPS, crédits CNEMA, etc.).
 
@@ -967,18 +955,16 @@ Les crédits d’investissement inscrits en LFI 2021 augmentent de 63,3 % en AE 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### tableau n°7: Dépenses d’investissement de la mission AEE
-
 <!-- tableau id=p048-t173 pages=48 -->
-tableau n°7: Dépenses d’investissement de la mission AEE
+- **Titre** : tableau n°7: Dépenses d’investissement de la mission AEE
 
 | En CP, en M€ | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- |
 | Investissements (AE) | 48,73 | 37,25 | 79,56 | 44,49 |
 | Investissements (CP) | 48,73 | 38,15 | 79,36 | 55,15 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 ##### Les dépenses immobilières
 
@@ -1114,10 +1100,8 @@ Les 6,3 M€ sont constitués majoritairement de factures non encore réceptionn
 
 Les engagements non couverts par des paiements s’élèvent à 123 M€. L’échéancier de paiement actualisé au 10 janvier 2022 se décompose comme suit :
 
-###### tableau n°8: Échéancier des restes à payer
-
 <!-- tableau id=p054-t534 pages=54 -->
-tableau n°8: Échéancier des restes à payer
+- **Titre** : tableau n°8: Échéancier des restes à payer
 
 |  | Engagements non couverts par des paiements au 31/12/2021 | CP 2022 sur engagements antérieurs à 2022 | CP 2023 sur engagements antérieurs à 2022 | CP 2024 et au-delà sur engagements antérieurs à 2022 |
 | --- | --- | --- | --- | --- |
@@ -1125,9 +1109,9 @@ tableau n°8: Échéancier des restes à payer
 | › Programme 151 | 3 317 981 € | 2 772 801 € | 445 179 € | 100 000 € |
 | ›› Programme 185 | 330 106 € | 196 440 € | 133 666 € | - € |
 | Total | 123 060 746 € | 51 793 981 € | 16 312 740 € | 54 954 025 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 55 -->
@@ -1374,10 +1358,8 @@ Néant
 
 68 COUR DES COMPTES
 
-### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p068-t223 pages=68 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1387,7 +1369,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 <!-- p. 69 -->
 
 <!-- tableau id=p069-t178 pages=69 -->
-MISSION ACTION EXTÉRIEURE DE L’ÉTAT 69
+- **Titre** : MISSION ACTION EXTÉRIEURE DE L’ÉTAT 69
 
 | réhabilitation de l'aile des Archives, le MEAE estime en avoir renforcé la gouvernance en 2020 | ministère et l’effectivité de son plan de cessions. |
 | --- | --- |
@@ -1418,12 +1400,11 @@ d’alimenter le CAS à un niveau suffisant pour soutenir la politique immobili�
 Le MEAE s’est engagé à mettre à jour ou créer les schémas pluriannuels de stratégie immobilière ( SPSI) : le projet structurant Quai d’Orsay 21 fait partie de la remise à jour du SPSI France. Plusieurs pays « à réseau » font également l’objet de la mise en place d’un SPSI afin de d’optimiser avec les moyens à disposition la présence des différents acteurs du MEAE sur place (ambassade, consulats, instituts français, opérateurs de la diplomatie culturelle, économique et éducative).
 
 <!-- p. 73 -->
-<!-- pied-page: 13, rue Cambon ◼ 75100 PARIS CEDEX 01 ◼ T +33 1 42 98 95 00 ◼ www.ccomptes.fr -->
 
 ### Annexe n° 3 : Exécution de la mission
 
 <!-- tableau id=p073-t196 pages=73 -->
-1- Exécution générale de la mission
+- **Titre** : 1- Exécution générale de la mission
 
 | Mission AEE 2021 | N° de programme ou de dotation | N° de programme ou de dotation | N° de programme ou de dotation | N° de programme ou de dotation | N° de programme ou de dotation | N° de programme ou de dotation | Total Mission AEE | Total Mission AEE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,15 +1435,15 @@ Le MEAE s’est engagé à mettre à jour ou créer les schémas pluriannuels de
 | › | 27,56 | 27,56 | 0,42 | 0,42 | 0,65 | 0,65 | 28,63 | 28,63 |
 | › (*) hors reports vers 2022 |  |  |  |  |  |  |  |  |
 | Taux de consommation | 95,5% | 96,9% | 96,1% | 95,5% | 99,6% | 99,5% | 96,5% | 97,4% |
-<!-- /tableau -->
 
-Source : Données MEAE, CDBE et AEBE au 09-02-20222, présentation Cour
+- **Source** : Données MEAE, CDBE et AEBE au 09-02-20222, présentation Cour
+<!-- /tableau -->
 
 <!-- p. 74 -->
 <!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
 <!-- tableau id=p074-t106 pages=74 -->
-Exécution par titre
+- **Titre** : Exécution par titre
 
 | Mission AEE 2021 › En M€ | Mission AEE 2021 | T2 › AE | T2 › CP | T3 › AE | T3 › CP | T5 › AE | T5 › CP | T6 › AE | T6 › CP | T7 › AE | T7 › CP | TOTAL › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1480,12 +1461,12 @@ Exécution par titre
 |  | Variation % | -3,8% | -3,8% | -15,9% | -16,0% |  |  | -5,4% | -5,4% | -100,0% |  | -6,7% | -6,7% |
 | Total mission 2020 |  | 980,68 | 980,68 | 940,46 | 943,97 | 33,96 | 35,51 | 1036,95 | 1038,86 | 0,24 | 0,27 | 2934,01 | 2941,00 |
 | Total mission 2021 |  | 969,70 | 969,70 | 843,97 | 839,88 | 45,62 | 56,05 | 997,65 | 998,21 | 0,41 | 0,41 | 2857,35 | 2864,25 |
+
+- **Source** : Données MEAE et AEBE au 09-02-22, présentation Cour
 <!-- /tableau -->
 
-Source : Données MEAE et AEBE au 09-02-22, présentation Cour
-
 <!-- tableau id=p074-t502 pages=74 -->
-Exécution par action et sous-action en hors titre 2
+- **Titre** : Exécution par action et sous-action en hors titre 2
 
 | Mission AEE 2021 › En M€ | Exécuté 2020 › AE | Exécuté 2020 › CP | Exécuté 2021 › AE | Exécuté 2021 › CP | Evolution exécution › AE | Evolution exécution › CP | Evolution exécution en % › AE | Evolution exécution en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1554,12 +1535,12 @@ Exécution par action et sous-action en hors titre 2
 | 04 Enseignement supérieur et recherche | 76,13 | 76,13 | 71,48 | 71,48 | -4,66 | -4,65 | -6,1% | -6,1% |
 | 05 AEFE | 454,57 | 454,57 | 423,95 | 423,95 | -30,62 | -30,62 | -6,7% | -6,7% |
 | 07 Diplomatie économique et développement du tourisme | 41,90 | 41,90 | 33,62 | 33,62 | -8,28 | -8,28 | -19,8% | -19,8% |
+
+- **Source** : Données MEAE, AEBE au 09-02-20222, présentation Cour
 <!-- /tableau -->
 
-Source : Données MEAE, AEBE au 09-02-20222, présentation Cour
-
 <!-- tableau id=p076-t368 pages=76 -->
-4- Taux d’exécution des crédits disponibles
+- **Titre** : 4- Taux d’exécution des crédits disponibles
 
 | M€ | + | Gestion 2020 › Crédits disponibles | Gestion 2020 › Crédits consommés | Gestion 2020 › Conso/crédits disponibles. | Gestion 2021 › Crédits disponibles | Gestion 2021 › Crédits consommés | Gestion 2021 › Conso/crédits disponibles. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1571,9 +1552,9 @@ Source : Données MEAE, AEBE au 09-02-20222, présentation Cour
 | › P 185 | CP | 764,9 | 757,6 | 99,1% | 710,04 | 706,60 | 99,5 % |
 | Total mission | AE | 3 003,7 | 2 934,0 | 97,7% | 2 959,63 | 2 857,35 | 96,5% |
 |  | CP | 2 990,3 | 2 941,0 | 98,3% | 2 941,39 | 2 864,25 | 97,4% |
-<!-- /tableau -->
 
-Source : Données MEAE, CDBE, AEBE et crédits ouverts et consommés au 09-02-20222, présentation Cour
+- **Source** : Données MEAE, CDBE, AEBE et crédits ouverts et consommés au 09-02-20222, présentation Cour
+<!-- /tableau -->
 
 4
 
@@ -1597,7 +1578,7 @@ Les participations diverses aux dépenses du centre de crise et de soutien sur l
 -La valorisation du patrimoine immatériel du MEAE à l'étranger (451 K€) ; - Le produit provenant de la rémunération des prestations du Collèges des hautes études de l’institut diplomatique (289 K€) ; - La participation volontaire d’organismes extérieurs aux projets menés à l’étranger par les postes diplomatiques (213 K€) ; - Les contributions au financement des dépenses de représentation des postes à l'étranger (200 K€) ;
 
 <!-- tableau id=p077-t579 pages=77 -->
-La liste des fonds de concours et attributions de produits figure ci-après :
+- **Titre** : La liste des fonds de concours et attributions de produits figure ci-après :
 
 | Programme | Numéro | LIBELLE FDC › Participation de la Commission européenne aux | Titre | Taux de restitution |
 | --- | --- | --- | --- | --- |
@@ -1702,10 +1683,8 @@ Pour le T2, trois virements d’un montant total de 8 970 000 € en AE et CP on
 <!-- p. 81 -->
 <!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
-##### Transferts entrants (T2) :
-
 <!-- tableau id=p081-t115 pages=81 -->
-Transferts entrants (T2) :
+- **Titre** : Transferts entrants (T2) :
 
 | prog. sortant | minist ère | prog. entrant | ministère | objet | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1714,10 +1693,8 @@ Transferts entrants (T2) :
 | › | s |  |  |  | 913 | 913 |
 <!-- /tableau -->
 
-##### Transferts entrants (HT2) :
-
 <!-- tableau id=p081-t245 pages=81 -->
-Transferts entrants (HT2) :
+- **Titre** : Transferts entrants (HT2) :
 
 |  | prog. sortant |  | ministère |  | prog. entrant |  | ministère |  | objet |  | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1757,10 +1734,8 @@ Transferts entrants (HT2) :
 | Armées | 144 | 105 | Affaires étrangères | Contribution de l'Etat au Forum de Paris sur la paix 2021 | 150 000 | 150 000 |
 <!-- /tableau -->
 
-##### Transfert sortants (HT2) :
-
 <!-- tableau id=p082-t220 pages=82 -->
-Transfert sortants (HT2) :
+- **Titre** : Transfert sortants (HT2) :
 
 | prog. sortant | ministère | prog. entrant | ministère | objet | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1770,10 +1745,8 @@ Transfert sortants (HT2) :
 | 105 | Affaires étrangères | 104 | Intérieur | Participation du MEAE à l’accueil des afghans rapatriés en France | -1 000 000 | -1 000 000 |
 <!-- /tableau -->
 
-##### Crédits annulés et ouverts en LFR :
-
 <!-- tableau id=p082-t491 pages=82 -->
-Crédits annulés et ouverts en LFR :
+- **Titre** : Crédits annulés et ouverts en LFR :
 
 | Programme | Sources | AE ouvertes | CP ouverts | AE annulées | CP annulés |
 | --- | --- | --- | --- | --- | --- |
@@ -1803,10 +1776,8 @@ Source : MEAE.
 <!-- p. 84 -->
 <!-- entete-page: Document non public réservé à la liste des destinataires arrêtée par la Cour des comptes -->
 
-### Annexe n° 6 : Contributions NUOI environnement 2020-2022
-
 <!-- tableau id=p084-t127 pages=84 -->
-Annexe n° 6 : Contributions NUOI environnement 2020-2022
+- **Titre** : Annexe n° 6 : Contributions NUOI environnement 2020-2022
 
 |  |  | LFI 2020 | Exécution 2020 (1) | LFI 2021 | PLF 2022 (2) |
 | --- | --- | --- | --- | --- | --- |
@@ -1854,7 +1825,7 @@ Annexe n° 6 : Contributions NUOI environnement 2020-2022
 |  | P.105 (hors OMP) | € | € | € | 144 € |
 | Part des dépenses environnement |  | 4,38% | 4,36% | 4,22% | 4,33% |
 
-(1) Données produites sous réserve de vérification des imputations dans le cadre des travaux sur le RAP
+- **Note** : (1) Données produites sous réserve de vérification des imputations dans le cadre des travaux sur le RAP
 <!-- /tableau -->
 
 13

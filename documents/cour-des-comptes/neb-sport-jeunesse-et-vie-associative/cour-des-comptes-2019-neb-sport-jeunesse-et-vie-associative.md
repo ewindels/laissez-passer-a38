@@ -163,10 +163,8 @@ Les crédits de la mission sont majoritairement constitués de dépenses d’int
 
 ### 1.1.1 Les crédits de paiement
 
-##### Tableau n° 1 : Évolution des CP entre les LFI 2018 et 2019 (en €)
-
 <!-- tableau id=p012-t309 pages=12 -->
-Tableau n° 1 : Évolution des CP entre les LFI 2018 et 2019 (en €)
+- **Titre** : Tableau n° 1 : Évolution des CP entre les LFI 2018 et 2019 (en €)
 
 | Mission | LFI 2018 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | Economies | LFI 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -174,9 +172,9 @@ Tableau n° 1 : Évolution des CP entre les LFI 2018 et 2019 (en €)
 | Programme 219 | 347 221 476 | 0 | -35 990 667 | 40 000 000 | -39 000 000 | 312 230 809 |
 | Programme 350 | 48 000 000 | 0 | 17 250 000 | 0 | 0 | 65 250 000 |
 | Total | 959 091 401 | -2 003 882 | 33 719 706 | 40 000 000 | -41 066 958 | 989 740 267 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 1.1.1.1 Les changements de périmètre
 
@@ -253,10 +251,8 @@ Le programme 350 – Jeux olympiques et paralympiques 2024 a une structuration e
 
 ## 1.2 La gestion des crédits et sa régularité
 
-##### Tableau n° 2 : Des crédits initiaux aux crédits consommés (en €)
-
 <!-- tableau id=p017-t230 pages=17 -->
-Tableau n° 2 : Des crédits initiaux aux crédits consommés (en €)
+- **Titre** : Tableau n° 2 : Des crédits initiaux aux crédits consommés (en €)
 
 | Mission | Programme 163 AE CP | Programme 163 AE CP | Programme 219 AE CP | Programme 219 AE CP | Programme 350 AE CP | Programme 350 AE CP | Total mission AE CP | Total mission AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -278,9 +274,9 @@ Tableau n° 2 : Des crédits initiaux aux crédits consommés (en €)
 | Annulation de crédits gelés ( d ) | 0 | 0 | 9 022 988 | 8 665 267 | 960 000 | 960 000 | 9 982 988 | 9 625 267 |
 | Crédits disponibles | 630 421 417 | 631 899 939 | 308 359 456 | 302 890 742 | 237 040 000 | 65 250 000 | 1 175 820 873 | 1 000 040 681 |
 | Crédits consommés | 629 875 364 | 631 039 313 | 302 197 214 | 301 962 161 | 237 040 000 | 65 250 000 | 1 169 112 578 | 998 251 474 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -384,10 +380,8 @@ Pour le programme 219 – Sport, les principaux redéploiements intervenus ont �
 
 ### 1.2.5 L’analyse de l’évolution de la dépense et de son exécution
 
-##### Tableau n° 3 : Crédits initiaux, consommés et non consommés (en M€)
-
 <!-- tableau id=p023-t290 pages=23 -->
-Tableau n° 3 : Crédits initiaux, consommés et non consommés (en M€)
+- **Titre** : Tableau n° 3 : Crédits initiaux, consommés et non consommés (en M€)
 
 | Mission LFI | Programme AE 612 259 458 | 163 CP 612 259 458 | Programme AE 324 154 844 | 219 CP 312 230 809 | Programme AE 238 000 000 | 350 CP 65 250 000 | Total AE 1 174 414 302 | mission CP 989 740 267 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -395,9 +389,9 @@ Tableau n° 3 : Crédits initiaux, consommés et non consommés (en M€)
 | Crédits consommés | 629 875 364 | 631 039 313 | 302 197 214 | 301 962 161 | 237 040 000 | 65 250 000 | 1 169 112 578 | 998 251 474 |
 | Crédits non consommés par rapport à la LFI | -17 615 906 | -18 779 855 | 21 957 630 | 10 268 648 | 960 000 | 0 | 5 301 724 | -8 511 207 |
 | Crédits non consommés par rapport aux crédits disponibles | 546 053 | 860 626 | 6 162 242 | 928 581 | 0 | 0 | 6 708 295 | 1 789 207 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG et CBCM
+- **Source** : Cour des comptes à partir des données RPROG et CBCM
+<!-- /tableau -->
 
 ### 1.2.6 L’exécution des crédits de la mission
 
@@ -504,10 +498,8 @@ Ces dépenses représentent 19,4 M€ en CP en 2019, soit 1,9 % des crédits con
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Tableau n° 4 : Évolution des dépenses de fonctionnement (en M€)
-
 <!-- tableau id=p030-t194 pages=30 -->
-Tableau n° 4 : Évolution des dépenses de fonctionnement (en M€)
+- **Titre** : Tableau n° 4 : Évolution des dépenses de fonctionnement (en M€)
 
 | Mission | 2014 | 2015 | 2016 | 2017 | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -515,9 +507,9 @@ Tableau n° 4 : Évolution des dépenses de fonctionnement (en M€)
 | Programme 219 | 15 | 14,9 | 16,6 | 14,5 | 16,5 | 15,0 | 16,1 | 15,5 |
 | Programme 350 |  |  |  |  |  |  |  |  |
 | Total | 17,4 | 18,1 | 21,9 | 20,3 | 18,6 | 22,2 | 18,2 | 19,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG
+- **Source** : Cour des comptes à partir des données RPROG
+<!-- /tableau -->
 
 Les dépenses de fonctionnement du programme 163 – Jeunesse et vie associative sont en baisse de 47 % entre 2018 et 2019, soit - 3,4 M€, notamment sous l’effet :
 
@@ -542,10 +534,8 @@ Les dépenses d’intervention représentent 398 M€ en 2018 dont 113,3 M€ po
 
 Ces dernières années, les dépenses d’intervention connaissent une hausse régulière qui s’explique par la création du programme 350, la montée en charge continue de l’agence du service civique, le transfert de dispositifs du CNDS vers le programme 219 en 2018.
 
-##### Tableau n° 5 : Évolution des dépenses d'intervention (en M€)
-
 <!-- tableau id=p031-t294 pages=31 -->
-Tableau n° 5 : Évolution des dépenses d'intervention (en M€)
+- **Titre** : Tableau n° 5 : Évolution des dépenses d'intervention (en M€)
 
 | Mission | 2014 | 2015 | 2016 | 2017 | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -562,9 +552,9 @@ Tableau n° 5 : Évolution des dépenses d'intervention (en M€)
 | dont programme 219 | 1,2 | 0,1 | 3,4 | 0,0 | 1,5 | 1,5 | 0,0 | 0,0 |
 | dont programme 350 |  |  |  |  | 0,0 | 0,0 | 0,0 | 0,0 |
 | Total | 182,8 | 199,2 | 270,5 | 271,0 | 441,9 | 353,6 | 417,5 | 398,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG
+- **Source** : Cour des comptes à partir des données RPROG
+<!-- /tableau -->
 
 Les dépenses d’intervention du programme 163 – Jeunesse et vie associative progressent de 109,2 M€ en 2018 à 113,3 M€ en 2019. Elles relèvent de dépenses discrétionnaires sujettes à de fortes contraintes à l’exemple des sommes versées au FONJEP (30,9 M€) et des conventions internationales (15,7 M€). Par ailleurs, le FDVA 2 – « Fonctionnement Innovation » (ex-réserve parlementaire) est distribué par des commission locales (25,5 M€). Ces dépenses représentent les deux tiers des dépenses d’intervention exécutées en 2019. Les autres dépenses correspondent au soutien associatif (6 M€) et à des politiques partenariales (12,3 M€), au FDVA 1 (7,4 M€) pour la formation de bénévoles, à l’information jeunesse (6,5 M€) et à la préfiguration du SNU (2,3 M€).
 
@@ -595,7 +585,7 @@ Les programme 163 – Jeunesse et vie associative et 350 – Jeux olympiques et 
 ##### Tableau n° 6 : Dépenses d’investissement et d’opérations financières
 
 <!-- tableau id=p033-t210 pages=33 -->
-Source : Cour des comptes à partir des données RPROG
+- **Titre** : Source : Cour des comptes à partir des données RPROG
 
 | Mission | 2014 › AE | 2014 › CP | 2015 › AE | 2015 › CP | 2016 › AE | 2016 › CP | 2017 › AE | 2017 › CP | 2017 › AE | 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | Exéc. 2018 › AE | Exéc. 2018 › CP | LFI 2019 › AE | LFI 2019 › CP | Exéc. 2019 › AE | Exéc. 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -624,10 +614,8 @@ Concernant le programme 219 – Sport, la demande de report de crédits non cons
 
 ### 1.4.2 Les restes à payer et les AE non engagées (AENE)
 
-##### Tableau n° 7 : Montant des restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p034-t382 pages=34 -->
-Tableau n° 7 : Montant des restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 7 : Montant des restes à payer en fin d’exercice (en M€)
 
 | Mission | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -635,14 +623,12 @@ Tableau n° 7 : Montant des restes à payer en fin d’exercice (en M€)
 | Programme 219 | 51,30 | 49,22 | 63,80 | 55,82 |
 | Programme 350 |  |  | 10,00 | 181,79 |
 | Total | 52,60 | 50,87 | 75,95 | 238,50 |
+
+- **Source** : Cour des comptes à partir des données RPROG
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG
-
-##### Tableau n° 8 : Montant des AE non engagées (en €)
-
 <!-- tableau id=p034-t499 pages=34 -->
-Tableau n° 8 : Montant des AE non engagées (en €)
+- **Titre** : Tableau n° 8 : Montant des AE non engagées (en €)
 
 | Mission | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -650,9 +636,9 @@ Tableau n° 8 : Montant des AE non engagées (en €)
 | Programme 219 | 2 234 183 | 2 626 | 2 953 | 2 020 |
 | Programme 350 | 0 | 0 | 0 | 0 |
 | Total | 2 234 183 | 2 626 | 2 953 | 2 020 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG
+- **Source** : Cour des comptes à partir des données RPROG
+<!-- /tableau -->
 
 S’agissant du programme 163 – Jeunesse et vie associative, le montant des restes à payer s’élève à 0,89 M€ dont 0,5 M€ pour le Compte engagement citoyen, 0,18 M€ au titre de l’INJEP.
 
@@ -967,10 +953,8 @@ La LFI 2020 a fixé le montant de subvention de la SOLIDEO à 129,25 M€. Le mo
 <!-- p. 53 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 53 -->
 
-##### Tableau n° 9 : Évolution des dépenses de fonctionnement (en M€)
-
 <!-- tableau id=p053-t194 pages=53 -->
-Tableau n° 9 : Évolution des dépenses de fonctionnement (en M€)
+- **Titre** : Tableau n° 9 : Évolution des dépenses de fonctionnement (en M€)
 
 | Tous opérateurs de la mission | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,10 +1019,8 @@ Malgré les recommandations formulées et réitérées de la Cour cet enjeu maje
 
 Ces quatre dernières années, le coût total des dépenses fiscales s’est stabilisé autour de 2 900 M€. En 2019, le coût estimé des dépenses fiscales de la mission est de 2 908 M€, soit une hausse de 1 %. Cette relative stabilité ne doit néanmoins pas masquer une hausse de près de 75% des dépenses fiscales de la mission sur la décennie. En 2010, elles s’élevaient à 1 668 M€.
 
-##### Tableau n° 10 : Évolution des dépenses fiscales sur la décennie
-
 <!-- tableau id=p057-t314 pages=57 -->
-Tableau n° 10 : Évolution des dépenses fiscales sur la décennie
+- **Titre** : Tableau n° 10 : Évolution des dépenses fiscales sur la décennie
 
 |  |  | programme | Dépenses fiscales rattachées au 163 |  | Dépenses fiscales rattachées au |  | Dépenses fiscales |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1055,9 +1037,9 @@ Tableau n° 10 : Évolution des dépenses fiscales sur la décennie
 | › 2020 | 2018 | 11 | 2 770 | 6 | 112 | 17 | 2 882 |
 | ›› 2020 | 2019 (prévisionnel) | 11 | 2 794 | 6 | 114 | 17 | 2 908 |
 | › Evolution sur la décennie |  | -2 | 1 142 | 4 | 98 | 2 | 1 240 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DLF, Tome II du Voies et moyens
+- **Source** : Cour des comptes d’après DLF, Tome II du Voies et moyens
+<!-- /tableau -->
 
 Si la dynamique du programme 219 – Sport a été plus marquée que celle du programme 163 – Jeunesse et vie associative avec une multiplication de la dépense par six pour le premier et par 70 % pour le second, le programme 163 concentre l’essentiel des dépenses fiscales de la mission, soit 96 %.
 
@@ -1180,10 +1162,8 @@ En prenant en compte les taxes affectées et les différentes catégories de sub
 
 Les subventions pour charges de service public (titre 32, hors taxes affectées) représentent 565,30 M€, soit 56,6 % du total des dépenses de la mission (contre 52,3 % en 2018). Elles ont augmenté de 15,5 % par rapport à l’exécution 2018 compte tenu de la hausse de la SCSP à destination de l’ASC et de la prise en compte de la SOLIDEO comme nouvel opérateur.
 
-##### Tableau n° 11 : Financement des opérateurs (en M€)
-
 <!-- tableau id=p064-t373 pages=64 -->
-Tableau n° 11 : Financement des opérateurs (en M€)
+- **Titre** : Tableau n° 11 : Financement des opérateurs (en M€)
 
 | Mission | 2014 | 2015 | 2016 | 2017 | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1194,11 +1174,10 @@ Tableau n° 11 : Financement des opérateurs (en M€)
 | Taxes affectées | 272,20 | 270,00 | 264,25 | 297,00 | 133,44 | 133,00 | 140,00 | 140,59 |
 | Dotation en fonds propres | 0,00 | 0,00 | 0,00 | 0,00 | 0,10 | 68,71 | 0,00 | 0,00 |
 | Total général | 507,20 | 544,13 | 630,94 | 777,68 | 621,31 | 690,87 | 689,10 | 705,89 |
+
+- **Note** : ce périmètre ne comprend pas les 40 M€ versés par le programme 219 – Sport à l’agence nationale du sport car elle n’était pas considérée comme un opérateur en 2019. Ces crédits apparaissent en dépense d’intervention (cf. 1.4.3.).
+- **Source** : Cour des comptes d’après données RPROG
 <!-- /tableau -->
-
-Note : ce périmètre ne comprend pas les 40 M€ versés par le programme 219 – Sport à l’agence nationale du sport car elle n’était pas considérée comme un opérateur en 2019. Ces crédits apparaissent en dépense d’intervention (cf. 1.4.3.).
-
-Source : Cour des comptes d’après données RPROG
 
 ### 3.2.2 La mise en réserve appliquée aux subventions
 
@@ -1236,10 +1215,8 @@ L’augmentation de 4,25 % au titre de la masse salariale résulte d’une part,
 
 La baisse de 20,5 % au titre du fonctionnement hors masse salariale concerne notamment le « débasage » de 1,5 M€ opérée sur la SCSP de l’INSEP au bénéfice du contrat PPP INSEP pour les travaux d’aménagement du bâtiment hébergeant le service restauration (1,26 M€) et au titre de l’impact loyer L2-L3 (0,25 M€) du démarrage de la nouvelle prestation restauration (période de septembre à décembre 2019).
 
-##### Tableau n° 12 : Subventions pour charges de service public – Programme 219 Sport (M€)
-
 <!-- tableau id=p066-t342 pages=66 -->
-Tableau n° 12 : Subventions pour charges de service public – Programme 219 Sport (M€)
+- **Titre** : Tableau n° 12 : Subventions pour charges de service public – Programme 219 Sport (M€)
 
 | OPERATEURS | SCSP | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Evolution entre 2014 et 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1277,10 +1254,8 @@ En 2019, cette taxe affectée a rapporté 140,6 M€ dont 43,7 M€ au profit du
 
 ### 3.2.5 L’évolution des plafonds d’emplois
 
-##### Tableau n° 13 : Emplois des opérateurs sous plafond (ETP)
-
 <!-- tableau id=p067-t344 pages=67 -->
-Tableau n° 13 : Emplois des opérateurs sous plafond (ETP)
+- **Titre** : Tableau n° 13 : Emplois des opérateurs sous plafond (ETP)
 
 | Tous opérateurs de la mission | 2014 | 2015 | 2016 | 2017 | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1288,9 +1263,9 @@ Tableau n° 13 : Emplois des opérateurs sous plafond (ETP)
 | Programme 219 | 524,8 | 521,7 | 524,8 | 521,7 | 529,0 | 506,0 | 534,0 | 515,0 |
 | Progrmme 350 |  |  |  |  |  |  | 70,0 | 56,8 |
 | Total | 578,8 | 584,7 | 570,8 | 572,3 | 580,0 | 555,0 | 657,0 | 625,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données des RPROG
+- **Source** : Cour des comptes d’après données des RPROG
+<!-- /tableau -->
 
 Pour le programme 163 – Jeunesse et vie associative, les effectifs sous plafond de l’agence du service civique ont été augmentés de 5 ETP entre 2016 et 2017 pour se stabiliser en 2018 à 51 ETP. En PLF 2019, une correction technique est intervenue (+ 2 ETP) qui prend en compte la modification des conditions de participation au GIP du Commissariat général à l'égalité des territoires (CGET). Ensuite, le budget rectificatif n°1 pour 2019 présenté au vote du conseil d’administration a augmenté le plafond d’emploi de l’ASC de 0,75 ETPT : cette augmentation a fait suite à l’arrivée de la Présidente de l’ASC le 1er avril 2019, dont l’emploi est désormais décompté sous plafond, ce qui n’était pas le cas auparavant.
 
@@ -1356,10 +1331,8 @@ https://www.ccomptes.fr/fr/publications/limpact-pour-lÉtat-du-projet-de-constru
 
 72 COUR DES COMPTES
 
-### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p072-t194 pages=72 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | n° Reco 2018 | Libellé recommandation | Réponse de l'administration | Observations de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -1391,13 +1364,13 @@ MISSION SPORT, JEUNESSE           ET VIE ASSOCIATIVE 73
 <!-- p. 75 -->
 
 <!-- tableau id=p075-t177 pages=75 -->
-MISSION SPORT, JEUNESSE           ET VIE ASSOCIATIVE 75
+- **Titre** : MISSION SPORT, JEUNESSE           ET VIE ASSOCIATIVE 75
 
 | 5* (46 réf) | (direction des sports, DJEPVA) (reformulée) : Procéder à l’évaluation des dépenses fiscales rattachées aujourd’hui à la mission par un suivi régulier entre les responsables de programme et la direction de la législation fiscale afin d’améliorer la connaissance des déterminants de la dépense. | DJEPVA : L’évaluation chaque année par cinquième des dépenses fiscales est censée être pilotée par la direction de la législation fiscale (DLF). En 2013 et 2014, elle a organisé des conférences fiscales avec la DJEPVA. Ces conférences avaient pour objet la revue des dépenses fiscales sur la base d’évaluations produites par les corps de contrôle, le comité d’évaluation des dépenses fiscales et des niches sociales en 2011. En 2018, pour la construction du PLF 2019, la DLF n’a toujours pas jugé nécessaire de reconduire ce dispositif, pour le programme jeunesse et vie associative. Une réunion, portant sur des initiatives pouvant permettre de soutenir les associations, s'est toutefois tenue en juin 2019 mais elle n’a pas dégagé de pistes de travail. | La DJEPVA reconnait d'elle-même, tout en imputant la responsabilité à la DLF, que cette recommandation n'a pas été mise en œuvre. Elle a toutefois précisé lors de l'instruction que si elle disposait de bases de données fiscales elle pourrait conduire des étudies avec l'INJEP, sur le mécénat par exemple. Le cas échéant, la DJEPVA précise qu'elle aurait besoin d'un poste (profil administrateur de l'INSEE) pour conduire ce travail. | Non mise en œuvre |
 | --- | --- | --- | --- | --- |
 |  |  | DS : Le ministère des sports et le ministère des finances échangent des informations (nombre de bénéficiaires estimé, efficacité de la dépense, opportunité de créer ou de supprimer une dépense) lors des conférences fiscales organisées sous l’égide de direction de la législation fiscale (DLF). La dernière conférence fiscale, en mai 2019, a permis de partager plusieurs informations en matière d’évaluation et de suivi. | La réunion organisée en mai 2019 témoigne d'un progrès dans la prise en compte de cette recommandation plusieurs fois réitérée de la Cour. Toutefois, le compte-rendu de cette conférence fiscale, transmis à la Cour, montre que cette réunion avait comme principal objet de proposer de nouvelles mesures de dépenses fiscales. Aucune suppression ou rationalisation de dépenses fiscales n'a été proposée. S'il est précisé que la DS est volontaire pour contribuer à une évaluation précise des dépenses fiscales, aucune initiative n'a été engagée depuis permettant de considérer la mise en oeuvre de la recommandation. | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 ** recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017

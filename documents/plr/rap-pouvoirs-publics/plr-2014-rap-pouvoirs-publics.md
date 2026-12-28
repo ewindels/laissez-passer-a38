@@ -164,7 +164,7 @@ Les charges et les produits 2014 sont retracés dans le tableau ci-dessous. Comm
 ### DESCRIPTION DES CHARGES
 
 <!-- tableau id=p011-t192 pages=11 -->
-La structure des charges par grandes catégories de dépenses est la suivante :
+- **Titre** : La structure des charges par grandes catégories de dépenses est la suivante :
 
 |  |  |
 | --- | --- |
@@ -444,10 +444,8 @@ Action I - Contrôle des normes 4 271 996,10 € Action II – Élections 199 83
 
 ### ANALYSE DES DÉPENSES PAR ACTION
 
-### Action I : Contrôle des normes
-
 <!-- tableau id=p022-t394 pages=22 -->
-Action I : Contrôle des normes
+- **Titre** : Action I : Contrôle des normes
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -456,10 +454,8 @@ Action I : Contrôle des normes
 
 La dépense est conforme à la prévision budgétaire (-0,45 %).
 
-### Action II : Élections
-
 <!-- tableau id=p022-t483 pages=22 -->
-Action II : Élections
+- **Titre** : Action II : Élections
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -468,10 +464,8 @@ Action II : Élections
 
 Les dépenses sont inférieures aux prévisions (-3,9 %), qui s’explique par l’absence d’élection soumise au Conseil Constitutionnel.
 
-### Action III : Relations extérieures
-
 <!-- tableau id=p022-t584 pages=22 -->
-Action III : Relations extérieures
+- **Titre** : Action III : Relations extérieures
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -480,10 +474,8 @@ Action III : Relations extérieures
 
 Les dépenses consacrées aux relations extérieures sont inférieures au budget alloué (-4,19 %), malgré la reprise de l’activité.
 
-### Action IV : Entretien et travaux
-
 <!-- tableau id=p022-t684 pages=22 -->
-Action IV : Entretien et travaux
+- **Titre** : Action IV : Entretien et travaux
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -495,10 +487,8 @@ Les dépenses s’imputent sur les crédits ouverts au budget 2014 ou reportés 
 <!-- p. 23 -->
 <!-- entete-page: PLR 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 23 -->
 
-### Action V : Frais généraux
-
 <!-- tableau id=p023-t132 pages=23 -->
-Action V : Frais généraux
+- **Titre** : Action V : Frais généraux
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -511,10 +501,8 @@ Les frais généraux restent maîtrisés, malgré un dépassement de la dotation
 
 Le solde budgétaire de 2014 est excédentaire de 1 020 774,52 € du fait pour l’essentiel au non engagement des travaux prévus pour l’entresol.
 
-### DÉPENSES 2014 – RÉPARTITION EN ACTIONS
-
 <!-- tableau id=p023-t323 pages=23 -->
-DÉPENSES 2014 – RÉPARTITION EN ACTIONS
+- **Titre** : DÉPENSES 2014 – RÉPARTITION EN ACTIONS
 
 | Actions | Membres › Dotation | Membres › Dépense | Personnels › Dotation | Personnels › Dépense | Fonctionnement › Dotation | Fonctionnement › Dépense | Totaux › Dotation | Totaux › Dépense |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -565,7 +553,7 @@ Les économies réalisées sur les frais de fonctionnement (20 000 € + 47 315,
 L'exécution budgétaire 2014 s'est effectuée sans aléa.
 
 <!-- tableau id=p026-t545 pages=26 -->
-Comparatif prévisions / dépenses réelles courantes sur l'année 2014
+- **Titre** : Comparatif prévisions / dépenses réelles courantes sur l'année 2014
 
 | Rubrique | Prévisions | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -578,7 +566,7 @@ Comparatif prévisions / dépenses réelles courantes sur l'année 2014
 <!-- /tableau -->
 
 <!-- tableau id=p026-t682 pages=26 -->
-Reversement de la Cour de justice de la République sur l'exercice budgétaire 2014
+- **Titre** : Reversement de la Cour de justice de la République sur l'exercice budgétaire 2014
 
 | Rubrique | Montants |
 | --- | --- |

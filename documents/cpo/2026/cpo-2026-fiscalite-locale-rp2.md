@@ -113,7 +113,6 @@ INTRODUCTION ...................................................................
 
 <!-- p. 5 -->
 <!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
-<!-- pied-page: - 5 - -->
 
 # SYNTHÈSE
 
@@ -132,7 +131,6 @@ Cette fiscalité n’est locale que par destination, non par nature. Elle se pr�
 [^1]: 1 En 2026, les recettes fiscales nettes collectées par la DGFiP se répartissent entre l’État (57 %), les collectivités territoriales (26 %) et les administrations de sécurité sociale (17 %). 2 En doctrinal fiscale, l’impôt réel frappe une matière imposable en elle-même — bien, revenu ou opération — indépendamment de la situation personnelle du contribuable, sans considération de ses charges ou facultés contributives. À l’inverse, un impôt personnel est établi en tenant compte de la personne du contribuable, notamment de sa situation familiale et de l’ensemble de ses capacités contributives, afin d’adapter la charge fiscale à ses facultés réelles.
 
 <!-- p. 6 -->
-<!-- pied-page: - 6 - -->
 
 -En dernier lieu, les rapporteurs relèvent que les deux dimensions de l’équité fiscale ne s’inscrivent pas nécessairement dans une dynamique convergente, mais peuvent, au contraire, entrer en tension. L’équité dite verticale, en ce qu’elle commande une imposition proportionnée aux facultés contributives, suppose des assiettes étroitement corrélées aux revenus ou aux bénéfices. À l’inverse, l’équité horizontale, entendue comme une répartition équilibrée de la charge fiscale entre les territoires, requiert des bases d’imposition plus uniformément distribuées. Or, ces deux exigences se heurtent à la nature même des assiettes disponibles. Celles qui traduisent le mieux les capacités contributives — revenus fiscaux — présentent une concentration géographique marquée, reflet des inégalités de développement et d’activité. À l’inverse, les assiettes foncières, aujourd’hui prédominantes dans la fiscalité locale, offrent une assise plus homogène, mais au prix d’un affaiblissement du lien avec les facultés réelles.
 
@@ -141,7 +139,6 @@ Cette fiscalité n’est locale que par destination, non par nature. Elle se pr�
 Sur le fondement de ces observations, plusieurs hypothèses d’évolution de la fiscalité locale peuvent être dégagées, appréciées à l’aune d’un cahier des charges, dont l’objet est de mesurer leur portée au regard de l’exigence d’équité, tant entre les contribuables qu’entre les collectivités locales elles-mêmes :
 
 <!-- p. 7 -->
-<!-- pied-page: - 7 - -->
 
 -Dans cette perspective, une première orientation consisterait à rapprocher l’impôt local des facultés contributives, par une refonte substantielle de l’assiette foncière. À cette réforme pourrait s’adjoindre une révision des modalités de partage des impositions nationales, afin d’en assurer une distribution plus conforme aux besoins réels ;
 
@@ -153,7 +150,6 @@ Sur le fondement de ces observations, plusieurs hypothèses d’évolution de la
 
 <!-- p. 8 -->
 <!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
-<!-- pied-page: - 8 - -->
 
 # LISTE DES CONSTATS
 
@@ -170,7 +166,6 @@ Sur le fondement de ces observations, plusieurs hypothèses d’évolution de la
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: - 9 - -->
 
 <!-- sommaire -->
 - Constat n° 11. — La suppression de la taxe d’habitation sur les résidences principales a fortement réduit l’impôt local payé par les ménages. En 2023, cet allègement représente 22,1 Md€ en euros courants par rapport à 2017. Cependant, d’autres impôts locaux ont évolué en parallèle, notamment les taxes foncières et la taxe d’habitation sur les résidences secondaires. Lorsque l’on regarde ces impôts ensemble, la baisse globale s’élève à 15,6 Md€ en euros courants — p. 85
@@ -181,7 +176,6 @@ Sur le fondement de ces observations, plusieurs hypothèses d’évolution de la
 
 <!-- p. 10 -->
 <!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
-<!-- pied-page: - 10 - -->
 
 # LISTE DES PROPOSITIONS
 
@@ -197,7 +191,6 @@ Sur le fondement de ces observations, plusieurs hypothèses d’évolution de la
 
 <!-- p. 11 -->
 <!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
-<!-- pied-page: - 11 - -->
 
 # INTRODUCTION
 
@@ -208,7 +201,6 @@ La fiscalité locale n’intègre pas, par construction, une logique d’équit�
 [^3]: 3 A titre d’exemple, la taxe pour frais de chambres de commerce et d’industrie (CGI, art. 1600 à 1600 A) est constituée de deux contributions : une taxe additionnelle à la cotisation foncière des entreprises et une taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises. 4 Les organismes divers d’administration locale (ODAL) incluent principalement les établissements publics locaux (CCAS, CIAS, caisses des écoles, SDIS), les établissements d’enseignement secondaire hors masse salariale des enseignants, les associations culturelles ou récréatives majoritairement financées par les collectivités territoriales, ainsi que les chambres consulaires (commerce, agriculture, métiers). 5 Il résulte des principes constitutionnels que la fixation du taux des impositions par les collectivités locales constitue, par nature, un aménagement à la règle générale selon laquelle cette compétence appartient au législateur. 6 L’équité, du latin aequitas, conjugue les idées d’égalité et de justice. Appliquée au domaine fiscal, elle renvoie à l’exigence d’une répartition juste et proportionnée des contributions. Nous faisons nôtre, dans les développements qui suivent, la catégorisation traditionnellement opérée par le Conseil des prélèvements obligatoires. Un impôt juste ou équitable doit ainsi « satisfaire à deux principes d’équité : l’équité verticale et l’équité horizontale » GILBERT (G.), « Équité fiscale », in PHILIP (L.) (dir.), Dictionnaire encyclopédique de finances publiques, Economica, t. I, 1991, p. 749.
 
 <!-- p. 12 -->
-<!-- pied-page: - 12 - -->
 
 L’équité, tant entre contribuables qu’entre collectivités, demeure ainsi imparfaitement assurée. L’impôt local devrait servir simultanément deux finalités aussi légitimes que divergentes : assurer, d’une part, une répartition équitable de la charge fiscale entre les contribuables, selon leur capacité contributive ; et d’autre part, une répartition équitable du produit de l’impôt entre les collectivités, selon la diversité de leurs charges et de leurs ressources. Le présent rapport abordera le régime de la fiscalité locale, non comme un problème de théorie du droit ou de l’État, mais comme un problème de législation. Il s’attachera à démontrer que la fiscalité locale impose au législateur une double exigence : répartir équitablement la charge entre les contribuables et les ressources entre les collectivités, en conciliant la préservation des droits établis avec la réduction des disparités territoriales. Il mettra à l’étude différents scénarios d’évolution du financement local, dans la perspective d’un renforcement de l’équité, tant verticale qu’horizontale.
 
@@ -223,7 +215,6 @@ Enfin, quelles voies de conciliation entre équité fiscale et efficacité terri
 [^7]: 7 VERLEY (P.), « Equité, efficacité, incidence économique de la fiscalité du XIXème siècle », in L’impôt en France aux XIXe et XXe siècles, Institut de la gestion publique et du développement économique, Comité pour l’histoire économique et financière de la France, 2006, p. 57
 
 <!-- p. 13 -->
-<!-- pied-page: - 13 - -->
 
 Le présent rapport démontre que le partage inégal de la recette fiscale entre collectivités, quoiqu’inhérent à l’émiettement administratif du cadre du prélèvement de l’impôt, nuit à l’allocation optimale de la ressource publique et appelle, par solidarité nationale, des fonds péréquateurs. Il montre également que la répartition de la charge de la fiscalité directe locale ne s’opère plus qu’au niveau du bloc communal, et repose sur un nombre désormais restreint de redevables, avec une prise en compte marginale de leurs facultés contributives. Enfin, il met à l’étude les voies et moyens ou scénarios d’évolution qui seraient de nature à renforcer l'équité, tant verticale qu’horizontale, de la fiscalité locale.
 
@@ -239,7 +230,6 @@ Entre ces deux pôles, plusieurs situations intermédiaires peuvent être identi
 
 <!-- p. 14 -->
 <!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
-<!-- pied-page: - 14 - -->
 
 ## 1. Depuis 20 ans, les inégalités de recettes fiscales entre territoires demeurent significatives, mais leur ampleur varie selon les strates de collectivités
 
@@ -262,7 +252,6 @@ Principaux critères mis en œuvre pour les mécanismes de péréquation, le pot
 [^8]: 8 Les recettes de fonctionnement regroupent les produits de la fiscalité directe locale, les impositions indirectes, les dotations de l’État, ainsi que les produits d’exploitation du domaine et les produits financiers.
 
 <!-- p. 15 -->
-<!-- pied-page: - 15 - -->
 
 <!-- tableau id=p015-t265 pages=15 -->
 | Communes | 2007 | 2025 |
@@ -273,19 +262,16 @@ Principaux critères mis en œuvre pour les mécanismes de péréquation, le pot
 | › Quartile 1 (en €) (I) | 302,9 | 609,57 |
 | › Quartile 3 (en €) (II) | 541,3 | 929,54 |
 | › Rapport interquartile (II/I) | 1,8 | 1,52 |
-<!-- /tableau -->
 
-Source : DGCL ; calcul des rapporteurs.
+- **Source** : DGCL ; calcul des rapporteurs.
+<!-- /tableau -->
 
 [^9]: 9 Le premier quartile correspond au niveau en dessous duquel se situent les 25 % de régions les moins dotées, tandis que le troisième quartile correspond au niveau en dessous duquel se situent 75 % des régions, ou, autrement dit, au seuil d’entrée parmi les 25 % de régions les mieux dotées. L’écart entre ces deux seuils permet donc de mesurer l’écart entre le bas et le haut de la distribution, sans être excessivement influencé par les situations extrêmes. 10 Précision méthodologique : les données de potentiel fiscal/habitant s’appuient uniquement ici sur les quatre taxes de fiscalité directe locale sur lesquelles les communes ont un pouvoir de taux (c’est-à-dire en 2025 : les taxes foncières sur les propriétés bâties et non bâties, la taxe d’habitation sur les résidences secondaires et la taxe d’habitation sur les logements vacants, la cotisation foncière des entreprises).
 
 <!-- p. 16 -->
-<!-- pied-page: - 16 - -->
-
-### Tableau 2 – Evolution du potentiel fiscal par habitant 11entre 2020 et 2025 (Métropole et Outre-mer)
 
 <!-- tableau id=p016-t120 pages=16 -->
-Tableau 2 – Evolution du potentiel fiscal par habitant 11entre 2020 et 2025 (Métropole et Outre-mer)
+- **Titre** : Tableau 2 – Evolution du potentiel fiscal par habitant 11entre 2020 et 2025 (Métropole et Outre-mer)
 
 | Communes | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -296,14 +282,13 @@ Tableau 2 – Evolution du potentiel fiscal par habitant 11entre 2020 et 2025 (M
 | › Médiane (Q2) | 577,48 | 590,18 | 595,06 | 630,58 | 696,06 | 732,84 |
 | › Quartile 3 (en €) (II) | 751,47 | 767,26 | 771,57 | 812,14 | 887,17 | 928,84 |
 | › Rapport interquartile (II/I) | 1,61 | 1,60 | 1,59 | 1,57 | 1,54 | 1,53 |
-<!-- /tableau -->
 
-Source : données DGCL ; calcul des rapporteurs. Le graphique suivant montre par ailleurs que les communes dont le potentiel fiscal est le plus faible sont celles qui ont connu les plus fortes hausses de potentiel entre 2020 et 2025.
+- **Source** : données DGCL ; calcul des rapporteurs. Le graphique suivant montre par ailleurs que les communes dont le potentiel fiscal est le plus faible sont celles qui ont connu les plus fortes hausses de potentiel entre 2020 et 2025.
+<!-- /tableau -->
 
 [^11]: 11 Précision méthodologique : les données de potentiel fiscal/habitant s’appuient ici sur les quatre taxes de fiscalité directe locale (taxes foncières sur les propriétés bâties et non bâties, la taxe d’habitation sur les résidences secondaires et la taxe d’habitation sur les logements vacants).
 
 <!-- p. 17 -->
-<!-- pied-page: - 17 - -->
 
 ### Graphique 1– Evolution du potentiel fiscal par habitant des communes entre 2020 et 2025
 
@@ -326,12 +311,9 @@ Source : données DGCL ; calcul des rapporteurs. Le graphique suivant montre par
 Précision méthodologique : l’axe en ordonnée reflète le pourcentage d’augmentation du potentiel fiscal tandis que l’abscisse représente le potentiel fiscal en 2020. Champ : ensemble des communes (dont Outre-mer). Source : données DGCL ; calcul des rapporteurs. Entre 2020 et 2025, et en incluant l’outre-mer, le potentiel financier par habitant suit une évolution comparable, quoique légèrement moins dynamique. Sa moyenne passe de 764 € à 924 € (+21 %) et sa médiane de 680 € à 833 € (+23 %). Le premier quartile progresse de 574 € à 713 € (+24 %), contre 842 € à 1 010 € pour le troisième quartile (+20 %). Là encore, la dispersion relative se réduit : l’écart-type passe de 533 € à 580 €, mais son poids dans la moyenne diminue de 70 % à 63 % ; le rapport interquartile recule de 1,47 à 1,42.
 
 <!-- p. 18 -->
-<!-- pied-page: - 18 - -->
-
-### Tableau 3 –Evolution du potentiel financier par habitant entre 2020 et 2025 (Métropole et Outre-mer)
 
 <!-- tableau id=p018-t108 pages=18 -->
-Tableau 3 –Evolution du potentiel financier par habitant entre 2020 et 2025 (Métropole et Outre-mer)
+- **Titre** : Tableau 3 –Evolution du potentiel financier par habitant entre 2020 et 2025 (Métropole et Outre-mer)
 
 | Communes | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -342,9 +324,9 @@ Tableau 3 –Evolution du potentiel financier par habitant entre 2020 et 2025 (M
 | Médiane (Q2) | 680,39 | 692,15 | 696,28 | 731,41 | 796,45 | 832,95 |
 | Quartile 3 (en €) (II) | 841,52 | 853,71 | 855,23 | 892,75 | 968,44 | 1009,94 |
 | Rapport interquartile (II/I) | 1,47 | 1,45 | 1,45 | 1,43 | 1,42 | 1,42 |
-<!-- /tableau -->
 
-Source : données DGCL ; calcul des rapporteurs. Pour autant, l’évolution du nombre de communes situées en deçà des principaux seuils de potentiel financier – c’est-à-dire le potentiel fiscal majoré des principales dotations forfaitaires ou de compensation libres d’emploi –révèle que la progression moyenne du potentiel fiscal ne s’est pas traduite par une amélioration homogène de la situation relative des communes. Ces données suggèrent ainsi un élargissement du nombre de communes relativement moins dotées, y compris dans les situations les plus éloignées de la moyenne. L’évolution observée fait ainsi apparaître moins un simple décalage autour de la moyenne qu’un décrochage relatif d’une part croissante des communes.
+- **Source** : données DGCL ; calcul des rapporteurs. Pour autant, l’évolution du nombre de communes situées en deçà des principaux seuils de potentiel financier – c’est-à-dire le potentiel fiscal majoré des principales dotations forfaitaires ou de compensation libres d’emploi –révèle que la progression moyenne du potentiel fiscal ne s’est pas traduite par une amélioration homogène de la situation relative des communes. Ces données suggèrent ainsi un élargissement du nombre de communes relativement moins dotées, y compris dans les situations les plus éloignées de la moyenne. L’évolution observée fait ainsi apparaître moins un simple décalage autour de la moyenne qu’un décrochage relatif d’une part croissante des communes.
+<!-- /tableau -->
 
 ### Graphique 2 – Evolution du nombre de communes en deçà des seuils de potentiel financier entre 2007 et 2025
 
@@ -389,7 +371,6 @@ Source : données DGCL ; calcul des rapporteurs.
 [^60]: 60 % du potentiel financier moyen
 
 <!-- p. 19 -->
-<!-- pied-page: - 19 - -->
 
 Enfin, l’études des données fournies par la DGCL révèle par ailleurs que la corrélation entre évolution de population et évolution du potentiel financier par habitant n’est pas établie. Entre 2020 et 2025, la population augmente ou se stabilise dans 51 % des communes, mais le potentiel financier par habitant progresse dans 84 % d’entre elles. Près de quatre communes sur dix voient leur potentiel financier par habitant progresser alors même qu’elles perdent des habitants. 45,6 % des communes cumulent hausse de population et hausse du potentiel financier par habitant : 38,6 % d’entre elles combinent au contraire baisse de population et hausse du potentiel financier par habitant ; seules 5,7 % communes gagnent des habitants tout en voyant leur potentiel financier par habitant reculer ; enfin 10,1 % cumulent baisse démographique et recul du potentiel financier. Dans une large part du territoire, l’augmentation du potentiel financier par habitant intervient alors que le nombre de jeunes recule et que la population âgée progresse. Quatre communes sur dix (40%) cumulent les deux mouvements — moins de jeunes, plus de personnes âgées — et, dans plus de huit cas sur dix (84%), leur potentiel financier par habitant augmente malgré tout.
 
@@ -422,7 +403,6 @@ Champ : ensemble des communes (dont Outre-mer). Source : données DGCL ; calcul 
 Entre 2020 et 2025, le potentiel fiscal par habitant des communes de moins de 200 habitants progresse de 36,5 %, contre 12,6 % pour les communes de 100 000 habitants et plus. L’analyse par sous-catégorie, à la figure suivante, révèle en effet que, sur la période 2020-2025, toutes les strates de communes enregistrent une progression de leur potentiel fiscal et financier par habitant, mais que la hausse est particulièrement marquée dans les plus petites communes.
 
 <!-- p. 20 -->
-<!-- pied-page: - 20 - -->
 
 ### Graphique 4 – Evolution des potentiels fiscaux et financiers par habitant selon les catégories de communes entre 2020 et 2025
 
@@ -507,12 +487,9 @@ Champ : ensemble des communes (dont outre-mer). Lecture : La méthode retenue co
 Entre 2020 et 2025, le potentiel fiscal progresse fortement à tous les niveaux du bloc communal et la dispersion relative recule, sous l’effet d’une progression plus rapide des collectivités initialement les moins dotées. Le mouvement est plus marqué au niveau des établissements publics de coopération intercommunale (EPCI) qu’au niveau du bloc communal, où les écarts restent plus contenus et la hiérarchie plus stable. Au niveau des intercommunalités, le potentiel fiscal moyen passe de 295 € à 354 € par habitant, soit une hausse de 20 % entre 2020 et 2025. Cette progression est largement diffusée : 90 % des EPCI enregistrent une hausse de leur potentiel fiscal. Cette hausse est plus rapide dans le bas de la distribution : le premier quartile progresse de 26 %, contre 18 % pour le troisième quartile.  L’écart-type augmente en valeur absolue, de 150 € à 166 €, mais moins vite que la moyenne. La dispersion relative recule ainsi de 51 % à 47 %, tandis que le rapport interquartile diminue de 1,89 à 1,77.
 
 <!-- p. 21 -->
-<!-- pied-page: - 21 - -->
-
-### Tableau 4 – Evolution du potentiel fiscal par habitant des intercommunalités entre 2020 et 2025 (Métropole et outre-mer)
 
 <!-- tableau id=p021-t205 pages=21 -->
-Tableau 4 – Evolution du potentiel fiscal par habitant des intercommunalités entre 2020 et 2025 (Métropole et outre-mer)
+- **Titre** : Tableau 4 – Evolution du potentiel fiscal par habitant des intercommunalités entre 2020 et 2025 (Métropole et outre-mer)
 
 | EPCI | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -523,16 +500,15 @@ Tableau 4 – Evolution du potentiel fiscal par habitant des intercommunalités 
 | Médiane (Q2) | 265,48 | 272,38 | 273,09 | 290,66 | 313,86 | 324,48 |
 | Quartile 3 (en €) (II) | 358,66 | 364,92 | 369,6 | 389,2 | 416,76 | 426,14 |
 | Rapport interquartile (II/I) | 1,9 | 1,87 | 1,85 | 1,8 | 1,76 | 1,77 |
-<!-- /tableau -->
 
-Source : données DGCL ; calcul des rapporteurs.
+- **Source** : données DGCL ; calcul des rapporteurs.
+<!-- /tableau -->
 
 1.1.3. En 2025, le potentiel fiscal communal reste toutefois marqué par des écarts significatifs — jusqu’à 1 à 730 en métropole — tandis que la grande majorité des communes demeure sous le seuil de 1 000 € par habitant A l’instar des constats effectués par les travaux du CPO en 2010, l’écart de potentiel de richesse par habitant varie toujours considérablement pour les communes : l’écart entre la première commune au potentiel fiscal par habitant non nul et celle au plus fort potentiel fiscal varie environ de 1 à 730 (un à 2 000 en incluant les communes des départements et régions d’outre-mer) et de 1 à 1 000 si l’on tient compte du potentiel financier par habitant. Pour cette strate, cette extrême variation s’explique par la présence sur certains territoires d’établissements industriels exceptionnels (sites accueillant des installations nucléaires ou des zones aéroportuaires notamment). Ainsi, seules 5 communes disposent d’un potentiel financier et fiscal s’échelonnant de 20 K€ à environ 54 K€ qui correspond au montant maximal de ce potentiel par habitant. En neutralisant les deux valeurs extrêmes et sur le seul territoire métropolitain12, l’écart de potentiel fiscal se réduit de à un à 260 pour le potentiel fiscal par habitant. L’écart interquartile montre que le rapport entre le quart des communes les plus pauvres et le quart des communes les plus riches reste significatif, soit 1,4 pour le potentiel financier et 1,5 pour le potentiel fiscal, et près d’un tiers des communes sont en deçà de 60 % du potentiel financier moyen par habitant.
 
 [^12]: 12 La commune de Paluel pour la valeur la plus haute et la commune de l’Ile de Sein pour la valeur la plus basse.
 
 <!-- p. 22 -->
-<!-- pied-page: - 22 - -->
 
 ### Tableau 5 – Dispersion du potentiel fiscal et du potentiel financier du bloc communal en 2025
 
@@ -552,19 +528,15 @@ Tableau 5 – Dispersion du potentiel fiscal et du potentiel financier du bloc c
 | › Quartile 2 (en €) = Médiane | 732,8 | 324,5 | 832,9 |
 | › Quartile 3 (en €) b | 928,8 | 426,1 | 1009,9 |
 | › Rapport interquartile (b/a) | 1,5 | 1,8 | 1,4 |
+
+- **Champ** : départements et régions d’outre-mer inclus.
+- **Source** : DGCL. Cette inégale répartition du potentiel fiscal se traduit mécaniquement par une hétérogénéité dans la répartition du produit de l’impôt local direct, avec des écarts types importants. Pour les communes, l’écart-type est particulièrement significatif s’agissant de la fiscalité pesant sur les entreprises. En 2025, pour les communes, le produit total s’établit à 487,2 € par habitant en moyenne, pour une médiane de 403,1 € et un rapport interquartile de 1,7 ; la composante ménages en constitue l’essentiel (474 € en moyenne, 397,6 € de médiane). La fiscalité économique communale apparaît, en revanche, extrêmement concentrée : son produit moyen n’est que de 13,3 € par habitant, mais son écart-type atteint 255,7 €, soit 1 923,3 % rapporté à la moyenne, tandis que les trois quartiles sont nuls, ce qui signifie qu’au moins 75 % des communes n’en perçoivent aucun produit. Les EPCI présentent une dispersion également sensible, mais plus contenue sur le total (302,2 € en moyenne, 282 € de médiane, rapport interquartile de 1,8). Au total, les écarts observés tiennent moins au produit des ménages qu’à la très forte concentration territoriale de la fiscalité acquittée par les entreprises.
 <!-- /tableau -->
 
-Champ : départements et régions d’outre-mer inclus.
-
-Source : DGCL. Cette inégale répartition du potentiel fiscal se traduit mécaniquement par une hétérogénéité dans la répartition du produit de l’impôt local direct, avec des écarts types importants. Pour les communes, l’écart-type est particulièrement significatif s’agissant de la fiscalité pesant sur les entreprises. En 2025, pour les communes, le produit total s’établit à 487,2 € par habitant en moyenne, pour une médiane de 403,1 € et un rapport interquartile de 1,7 ; la composante ménages en constitue l’essentiel (474 € en moyenne, 397,6 € de médiane). La fiscalité économique communale apparaît, en revanche, extrêmement concentrée : son produit moyen n’est que de 13,3 € par habitant, mais son écart-type atteint 255,7 €, soit 1 923,3 % rapporté à la moyenne, tandis que les trois quartiles sont nuls, ce qui signifie qu’au moins 75 % des communes n’en perçoivent aucun produit. Les EPCI présentent une dispersion également sensible, mais plus contenue sur le total (302,2 € en moyenne, 282 € de médiane, rapport interquartile de 1,8). Au total, les écarts observés tiennent moins au produit des ménages qu’à la très forte concentration territoriale de la fiscalité acquittée par les entreprises.
-
 <!-- p. 23 -->
-<!-- pied-page: - 23 - -->
-
-### Tableau 6 – Dispersion des recettes de la fiscalité directe locale – 2025
 
 <!-- tableau id=p023-t104 pages=23 -->
-Tableau 6 – Dispersion des recettes de la fiscalité directe locale – 2025
+- **Titre** : Tableau 6 – Dispersion des recettes de la fiscalité directe locale – 2025
 
 | Strate et assujettis | Ménages | Commune › Entreprise | Total | Ménages | EPCI › Entreprise | EPCI › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -588,12 +560,9 @@ En premier lieu, la hausse du potentiel fiscal départemental (métropole) par h
 [^13]: 13 Cour des Comptes, Rapport public annuel 2026.
 
 <!-- p. 24 -->
-<!-- pied-page: - 24 - -->
-
-### Tableau 7 – Evolution du potentiel fiscal par habitant entre 2007 et 2025 (hors outre-mer)
 
 <!-- tableau id=p024-t155 pages=24 -->
-Tableau 7 – Evolution du potentiel fiscal par habitant entre 2007 et 2025 (hors outre-mer)
+- **Titre** : Tableau 7 – Evolution du potentiel fiscal par habitant entre 2007 et 2025 (hors outre-mer)
 
 | Départements | 2007 | 2025 |
 | --- | --- | --- |
@@ -603,14 +572,12 @@ Tableau 7 – Evolution du potentiel fiscal par habitant entre 2007 et 2025 (hor
 | Quartile 1 (en €) (I) | 395,1 | 518,96 |
 | Quartile 3 (en €) (II) | 487,9 | 607,83 |
 | Rapport interquartile (II/I) | 1,20 | 1,17 |
+
+- **Source** : DGCL ; calcul des rapporteurs. Le potentiel fiscal par habitant des départements (métropolitains et ultramarins) progresse également entre 2020 et 2024 : la moyenne passe de 480 à 561 €, soit une hausse d’environ 13 %. La hausse est régulière de 2020 à 2023, plus modérée en 2024, puis le niveau se stabilise en 2025, avec une moyenne de 560 €. Les écarts entre départements se réduisent légèrement : l’écart-type rapporté à la moyenne passe de 24,20 % en 2020 à 22,10 % en 2025, et le rapport interquartile recule de 1,21 à 1,18. Tableau 8 – Evolution du potentiel fiscal par habitant entre 2020 et 2025
 <!-- /tableau -->
 
-Source : DGCL ; calcul des rapporteurs. Le potentiel fiscal par habitant des départements (métropolitains et ultramarins) progresse également entre 2020 et 2024 : la moyenne passe de 480 à 561 €, soit une hausse d’environ 13 %. La hausse est régulière de 2020 à 2023, plus modérée en 2024, puis le niveau se stabilise en 2025, avec une moyenne de 560 €. Les écarts entre départements se réduisent légèrement : l’écart-type rapporté à la moyenne passe de 24,20 % en 2020 à 22,10 % en 2025, et le rapport interquartile recule de 1,21 à 1,18. Tableau 8 – Evolution du potentiel fiscal par habitant entre 2020 et 2025
-
-### (Métropole et outre-mer)
-
 <!-- tableau id=p024-t475 pages=24 -->
-(Métropole et outre-mer)
+- **Titre** : (Métropole et outre-mer)
 
 | Départements | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -621,19 +588,15 @@ Source : DGCL ; calcul des rapporteurs. Le potentiel fiscal par habitant des dé
 | Médiane (Q2) | 463,13 | 480,03 | 498,35 | 534,64 | 549,39 | 562,7 |
 | Quartile 3 (en €) (II) | 520,9 | 530,35 | 547,5 | 587,16 | 601,83 | 605,75 |
 | Rapport interquartile (II/I) | 1,21 | 1,20 | 1,19 | 1,19 | 1,18 | 1,18 |
+
+- **Champ** : départements et régions d’outre-mer inclus.
+- **Source** : DGCL. Entre 2020 et 2024 et tous départements confondus (métropole et outre-mer), le potentiel financier par habitant des départements (métropolitains et ultramarins) augmente nettement : la moyenne passe de 480 € à 561 €, soit une hausse d’environ 17 %. La progression est régulière jusqu’en 2023, puis ralentit en 2024 et se stabilise en 2025, avec une moyenne quasiment inchangée à 561 €. Les écarts entre départements se réduisent légèrement : l’écart-type rapporté à la moyenne passe de 16,77 % en 2020 à 16,07 % en 2025, et le rapport interquartile recule de 1,14 % à 1,13 %.
 <!-- /tableau -->
 
-Champ : départements et régions d’outre-mer inclus.
-
-Source : DGCL. Entre 2020 et 2024 et tous départements confondus (métropole et outre-mer), le potentiel financier par habitant des départements (métropolitains et ultramarins) augmente nettement : la moyenne passe de 480 € à 561 €, soit une hausse d’environ 17 %. La progression est régulière jusqu’en 2023, puis ralentit en 2024 et se stabilise en 2025, avec une moyenne quasiment inchangée à 561 €. Les écarts entre départements se réduisent légèrement : l’écart-type rapporté à la moyenne passe de 16,77 % en 2020 à 16,07 % en 2025, et le rapport interquartile recule de 1,14 % à 1,13 %.
-
 <!-- p. 25 -->
-<!-- pied-page: - 25 - -->
-
-### Tableau 9 – Evolution du potentiel financier par habitant entre 2020 et 2025 (Métropole et outre-mer)
 
 <!-- tableau id=p025-t145 pages=25 -->
-Tableau 9 – Evolution du potentiel financier par habitant entre 2020 et 2025 (Métropole et outre-mer)
+- **Titre** : Tableau 9 – Evolution du potentiel financier par habitant entre 2020 et 2025 (Métropole et outre-mer)
 
 | Départements | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -644,12 +607,11 @@ Tableau 9 – Evolution du potentiel financier par habitant entre 2020 et 2025 (
 | Médiane (Q2) | 571,38 | 584,94 | 600,9 | 635,45 | 648,76 | 650,83 |
 | Quartile 3 (en €) (II) | 611,36 | 622,75 | 639,52 | 673,27 | 689,68 | 692,6 |
 | Rapport interquartile (II/I) | 1,14 | 1,15 | 1,15 | 1,14 | 1,14 | 1,13 |
+
+- **Source** : données DGCL ; calcul des rapporteurs. Pour autant et comme pour les communes, l’évolution du nombre de départements métropolitains situés en deçà des principaux seuils de potentiel financier masque le décrochage de certains territoires et invite à nuancer le constat d’un resserrement global des écarts. Si les indicateurs de dispersion du potentiel fiscal suggèrent un rapprochement relatif entre départements depuis 2007, le graphique montre qu’un nombre plus élevé d’entre eux demeure sous la moyenne nationale. Les départements situés sous 95 % du potentiel financier moyen par habitant passent ainsi de 40 à 47, et ceux sous 90 % de 20 à 27. Surtout, des situations plus marquées apparaissent en 2025 : 9 départements se situent sous le seuil de 80 %, 3 sous celui de 70 % et 2 sous celui de 60 %, alors qu’aucun département n’était concerné par ces seuils en 2007.
 <!-- /tableau -->
 
-Source : données DGCL ; calcul des rapporteurs. Pour autant et comme pour les communes, l’évolution du nombre de départements métropolitains situés en deçà des principaux seuils de potentiel financier masque le décrochage de certains territoires et invite à nuancer le constat d’un resserrement global des écarts. Si les indicateurs de dispersion du potentiel fiscal suggèrent un rapprochement relatif entre départements depuis 2007, le graphique montre qu’un nombre plus élevé d’entre eux demeure sous la moyenne nationale. Les départements situés sous 95 % du potentiel financier moyen par habitant passent ainsi de 40 à 47, et ceux sous 90 % de 20 à 27. Surtout, des situations plus marquées apparaissent en 2025 : 9 départements se situent sous le seuil de 80 %, 3 sous celui de 70 % et 2 sous celui de 60 %, alors qu’aucun département n’était concerné par ces seuils en 2007.
-
 <!-- p. 26 -->
-<!-- pied-page: - 26 - -->
 
 ### Graphique 5 – Evolution du nombre de départements en deçà des seuils de potentiel financier entre 2007 et 2025
 
@@ -696,12 +658,9 @@ Source : DGCL ; calcul des rapporteurs.
 1.2.2. En 2025, en incluant l’outre-mer, l’écart de potentiel fiscal par habitant varie encore pour les départements de 1 à 20 (1 à 1,8 en métropole) et de 1 à 10 pour le potentiel financier (1 à 2,1 en métropole) En 2025, l’analyse des valeurs extrêmes met en évidence des écarts encore marqués entre départements. Le rapport entre le département le moins doté et le département le plus doté s’établit à environ 1 à 20 pour le potentiel fiscal par habitant et à 1 à 10 pour le potentiel financier. Ces écarts sont fortement tirés par le cas particulier de Mayotte, qui présente les niveaux les plus faibles, et de Paris, qui présente les niveaux les plus élevés. Lorsque l’analyse est limitée aux seuls départements métropolitains, les écarts apparaissent toutefois plus contenus pour le potentiel fiscal, avec un rapport d’environ 1 à 1,8 entre la Lozère et Paris. Ils demeurent toutefois plus marqués pour le potentiel financier, avec un rapport d’environ 1 à 3 entre ces mêmes départements. Les écarts-types s’avèrent par ailleurs moindre que pour le bloc communal ; rapporté à la moyenne, l’écart-type est de 16,07 % pour le potentiel financier des départements (22,10 % pour le potentiel fiscal) alors qu’il est de 62,72 % pour le potentiel financier des communes (71,19 % pour le potentiel fiscal des communes). Ils n’en demeurent pas moins significatifs et résultent principalement de la dispersion des produits de droits de mutation à titre onéreux (DMTO), qui font l’objet de développements spécifiques infra. Sur le périmètre métropolitain, la comparaison entre potentiel fiscal et potentiel financier des départements fait apparaître un niveau moyen plus élevé mais une dispersion plus limitée du potentiel financier. Le potentiel financier moyen atteint 663,18 € par habitant, contre 576,48 € pour le potentiel fiscal, mais ses écarts sont plus resserrés : l’écart-type est de 84,41 € contre 102,41 € pour le potentiel fiscal, et l’écart-type rapporté à la moyenne s’établit à 12,73 %, contre 17,76 %. Les indicateurs de distribution confirment ce constat : le rapport interquartile est de 1,14 pour le potentiel financier, contre 1,17 pour le potentiel fiscal.
 
 <!-- p. 27 -->
-<!-- pied-page: - 27 - -->
-
-### Tableau 10 – Dispersion du potentiel fiscal et du potentiel financier des départements en euros par habitant en 2025 (métropole)
 
 <!-- tableau id=p027-t107 pages=27 -->
-Tableau 10 – Dispersion du potentiel fiscal et du potentiel financier des départements en euros par habitant en 2025 (métropole)
+- **Titre** : Tableau 10 – Dispersion du potentiel fiscal et du potentiel financier des départements en euros par habitant en 2025 (métropole)
 
 |  |  | Potentiel fiscal |  | Potentiel financier |
 | --- | --- | --- | --- | --- |
@@ -712,14 +671,12 @@ Tableau 10 – Dispersion du potentiel fiscal et du potentiel financier des dép
 | Médiane (Q2) |  | 564,94 |  | 651,26 |
 | Quartile 3 (en €) b |  | 607,83 |  | 696,05 |
 | Rapport interquartile (b/a) | 1,17 |  | 1,14 |  |
+
+- **Source** : DGCL ; calcul des rapporteurs. En 2025, les recettes de fiscalité directe locale des départements sont très inégalement réparties lorsqu’on les rapporte au nombre d’habitants. Toutefois, l’étude de la dispersion du produit de la fiscalité directe locale se révèle moins riche d’enseignements que pour le bloc communal, dès lors que les départements ne perçoivent plus que de l’IFER au titre de la fiscalité directe locale, le produit de la taxe foncière pour cette strate étant désormais dévolu aux communes en compensation de la suppression de la taxe d’habitation. Ainsi, si l’écart type rapporté à la moyenne est significatif (92,60 %), cette disparité doit être mise en balance avec le poids relatif de cette fiscalité.
 <!-- /tableau -->
 
-Source : DGCL ; calcul des rapporteurs. En 2025, les recettes de fiscalité directe locale des départements sont très inégalement réparties lorsqu’on les rapporte au nombre d’habitants. Toutefois, l’étude de la dispersion du produit de la fiscalité directe locale se révèle moins riche d’enseignements que pour le bloc communal, dès lors que les départements ne perçoivent plus que de l’IFER au titre de la fiscalité directe locale, le produit de la taxe foncière pour cette strate étant désormais dévolu aux communes en compensation de la suppression de la taxe d’habitation. Ainsi, si l’écart type rapporté à la moyenne est significatif (92,60 %), cette disparité doit être mise en balance avec le poids relatif de cette fiscalité.
-
-### Tableau 11 – Dispersion des recettes de la fiscalité directe locale pour les départements en 2025
-
 <!-- tableau id=p027-t471 pages=27 -->
-Tableau 11 – Dispersion des recettes de la fiscalité directe locale pour les départements en 2025
+- **Titre** : Tableau 11 – Dispersion des recettes de la fiscalité directe locale pour les départements en 2025
 
 | Moyenne (en €) | 6,9 6,4 92,60% 2,9 4,3 9,3 3,2 |
 | --- | --- |
@@ -736,7 +693,6 @@ Source DGFiP, REI 2024. Ressources prises en compte : IFER au titre de la fiscal
 [^14]: 14 Cour des Comptes, rapport public annuel 2026
 
 <!-- p. 28 -->
-<!-- pied-page: - 28 - -->
 
 ### Figure 1 – Répartition du revenu fiscal de référence et du potentiel financier par département en euros par habitant (2025)
 
@@ -749,7 +705,6 @@ Source : données DGCL ; calcul des rapporteurs.
 Les mécanismes de péréquation ne tiennent pas compte du potentiel fiscal ou financier pour les régions, de sorte qu’il ne constitue pas un indicateur disponible pour mesurer les inégalités de richesse pour cette strate. L’étude de la répartition du produit de la fiscalité directe locale n’apporte par ailleurs que peu d’enseignements, dès lors que les régions ne perçoivent plus de fiscalité professionnelle, depuis la suppression de la taxe professionnelle puis du produit local de CVAE, ni de taxe foncière. Le produit de la fiscalité directe locale est donc désormais réduit au seul produit de l’IFER et à la taxe additionnelle spéciale annuelle perçue au seul profit de la région Ile-de-France (TASA) et destinée à financer les investissements nécessaires aux transports en commun. En dynamique, la comparaison de la répartition des RRF des régions par habitant entre 2015 et 2025 permet d’apprécier l’évolution de la dispersion de ces ressources au cours de la dernière décennie.
 
 <!-- p. 29 -->
-<!-- pied-page: - 29 - -->
 
 Sur le périmètre retenu15, les RRF progressent de 22 Md€ en 2016 à 28,9 Md€ en 2025, soit une hausse de 7 Md€ et de +31,7 % soit 8 % en moyenne. La trajectoire demeure heurtée : après une forte montée jusqu’en 2019 (26,5 Md€), l’exercice 2020 marque une rupture nette lors de la crise sanitaire (-7,7 %), avant une reconstitution continue des recettes jusqu’en 2025. En analyse par habitant, la progression est également significative, la moyenne pondérée passant d’environ 317 € à 405 € par habitant, soit +88 € sur la période, avec des niveaux par habitant nettement supérieurs en Guadeloupe (829 €/hab. en 2025) et à La Réunion (742 €/hab.) par rapport aux régions métropolitaines, dont les valeurs s’échelonnent de 323 €/hab. en Île-de-France à 48 €/hab. dans le Grand Est.
 
@@ -762,7 +717,6 @@ Si l’examen de la dispersion de la fiscalité directe locale des régions appo
 [^15]: 15 Pour les besoins de l’analyse, les collectivités territoriales uniques (CTU) ont été exclues du champ (Martinique et Guyane), leurs niveaux de ressources par habitant apparaissant anormalement élevés en raison de l’exercice de compétences départementales. La Corse a également été écartée, compte tenu de son changement de statut intervenu en 2018.
 
 <!-- p. 30 -->
-<!-- pied-page: - 30 - -->
 
 ### Figure 2 – Dispersion de l’indice de ressources rapporté au nombre d’habitants (2025)
 
@@ -775,7 +729,6 @@ Enfin, comme le montre le dernier rapport public annuel de la Cour des comptes16
 [^16]: 16 Cour des comptes, Rapport public annuel 2026. 17 CPO, La fiscalité locale, 2010, p. 48.
 
 <!-- p. 31 -->
-<!-- pied-page: - 31 - -->
 
 ## 2. Indépendamment des choix de gestion des collectivités locales, la persistance de ces inégalités procède, depuis 2010, de la combinaison de facteurs structurels et de dynamiques émergentes
 
@@ -792,7 +745,6 @@ Les recettes de la fiscalité locale représentent, en 2024, près de 173 Md€,
 Les recettes de la fiscalité locale recouvrent : - l’ensemble des impôts directs locaux (taxe foncière sur les propriétés bâties – TFPB –,  cotisation foncière des entreprises – CFE –, taxe d’habitation sur les résidences secondaires – THRS –, taxe d’habitation sur les logements vacants – THLV –, taxe sur les propriétés non bâties – TFPNB –, impositions forfaitaires des entreprises de réseaux – IFER –, taxe sur les surfaces commerciales – TASCOM –, taxe d’enlèvement des ordures ménagères – TEOM –, taxe pour la gestion des milieux aquatiques et la prévention des inondations – GEMAPI –,  et taxe additionnelle spéciale annuelle au profit de la région Île-de-France – TASA), qui bénéficient majoritairement au bloc communal ; - les autres impôts locaux et taxes perçus par ces collectivités, dont les DMTO pour les départements ; - enfin, la fiscalité nationale partagée : taxe intérieure de consommation sur les produits énergétiques (TICPE, pour les départements et les régions) et taxe spéciale sur les conventions d’assurance (TSCA, pour les départements) pour financer les transferts de compétence, fractions de taxe sur la valeur ajoutée (TVA) en remplacement de la suppression du produit local de cotisation sur la valeur ajoutée des entreprises (CVAE, pour les trois niveaux de collectivités) et de la THRP (pour les EPCI et les départements).
 
 <!-- p. 32 -->
-<!-- pied-page: - 32 - -->
 
 ### Graphique 6 – Recettes fiscales18 en 2024 par strate de collectivité et groupements à fiscalité propre (2024)
 
@@ -844,14 +796,12 @@ Source : rapport OFGL 2025, Annexe 8 ; calcul des rapporteurs. Plusieurs facteur
 [^18]: 18 Impôts et taxes de la section de fonctionnement – A ces montants s’ajoutent 1,2 Md€ au titre des impôts et taxes de la section d’investissement, dont 951 M€ au titre de la taxe d’aménagement. 19 La part de TVA versée aux départements en compensation de la suppression de la CVAE intègre par ailleurs le solde de la moyenne du montant total prélevé et versé en 2020, 2021 et 2022 au titre du fonds national de péréquation qui existait pour les départements. Ce fait majeur dans la structuration du panier de ressources locale fait également l’objet de développements particuliers prévus infra.
 
 <!-- p. 33 -->
-<!-- pied-page: - 33 - -->
 
 -le degré de « touristicité », mesuré par la part des résidences secondaires, apparaît comme le facteur prépondérant (37,7 % à 44,9 % selon qu’il s’agisse des recettes ou des dépenses, tant de fonctionnement que d’investissement) ; - la progression de l’habitat collectif, caractéristique des espaces urbains, s’accompagne d’un renforcement des niveaux de ressources et de dépenses, traduisant l’effet d’une densité accrue sur les équilibres financiers (une baisse d’un point de la part des maisons individuelles, au profit des logements collectifs, correspond à une augmentation de +16,7€/hab. des recettes et de +12,9 €/hab. des dépenses de fonctionnement) ; - l’attractivité économique de la commune influe également significativement sur ses recettes, en particulier celles de fonctionnement, dont elle explique une part non négligeable des écarts (14,9) ; - le degré d’intégration intercommunale, mesuré par le coefficient d’intégration fiscale. %) : s’il n’explique qu’une fraction plus limitée des disparités (2,3 % à 5 % des disparités financières entre communes), il est associé à des dépenses et recettes plus faibles pour les communes ; - d’autres facteurs, d’ordre structurel, exercent enfin une influence déterminante : la population, le caractère rural ou encore l’inscription en zone de montagne ou littorale, constituent autant d’éléments susceptibles de peser sur les finances communales.
 
 [^20]: 20 DGCL, Les finances des communes en 2024, Statistiques et finances locales (tableaux), p. 14. 21 Insee, Tableau de bord de l’économie française, Finances publiques. Hors strate atypique des communes de moins de 100 habitants (1 536 €), les recettes par habitant atteignent leur point bas dans les communes de 200 à 2 000 habitants (933 à 948 €), puis progressent régulièrement avec la taille pour atteindre 1 963 € dans les communes de 100 000 habitants et plus. La dispersion observée, de 933 € à 1 963 € par habitant, met ainsi en évidence une concentration des ressources de fonctionnement au bénéfice des communes les plus peuplées. 22 Bis – Bulletin d’information statistique n°204 – Novembre 2025 - DESL (DGCL).
 
 <!-- p. 34 -->
-<!-- pied-page: - 34 - -->
 
 2.1.2. Cette inégale répartition du potentiel fiscal ou financier soulève un double problème d’efficacité et d’équité En premier lieu, les disparités de potentiel fiscal entre collectivités soulèvent une difficulté d’efficacité : les collectivités les mieux dotées pourront faire de la surqualité ou thésauriser, tandis que les autres auront plus de difficultés à s’ajuster aux besoins réels des populations ou à tenir compte des préférences exprimées par les contribuables locaux. En second lieu, elles soulèvent une difficulté d’équité : ces écarts remettent en cause la capacité à garantir à chaque citoyen, indépendamment de son lieu de résidence, l’accès à un niveau comparable de services publics pour une même pression fiscale.
 
@@ -874,7 +824,6 @@ Le rapport d’information déposé en 2025 par la commission des finances de l�
 [^23]: 23 Rapport d’information à l’Assemblée nationale présenté par Madame Marina Ferrari et M. Emmanuel Mandon, rapporteurs spéciaux – mai 2025.
 
 <!-- p. 35 -->
-<!-- pied-page: - 35 - -->
 
 #### 2.1.3. L’hétérogénéité de la pression fiscale contribue à renforcer les disparités territoriales existantes
 
@@ -883,7 +832,6 @@ La pression fiscale, saisie notamment à travers le taux d’effort fiscal24, r�
 [^24]: 24 Le critère de l’effort fiscal vise à apprécier la pression fiscale supportée par les ménages d’une commune, au regard du degré de mobilisation de ses bases de fiscalité ménages. Il ne constitue pas un indicateur destiné à porter une appréciation qualitative sur les choix de gestion fiscale des collectivités. Il permet, en revanche, d’objectiver les marges de manœuvre dont dispose une commune pour mobiliser des ressources fiscales supplémentaires. 25 Bulletin d’information statistique n° 133, Taxe sur le foncier bâti : quelles disparités entre collectivités ?, mars 2019. 26 Olivier Meslin, Étude des propriétés redistributives de la taxe foncière sur les propriétés bâties, novembre 2023.
 
 <!-- p. 36 -->
-<!-- pied-page: - 36 - -->
 
 ### Graphique 7 – Dispersion entre l’effort fiscal et le potentiel financier par habitant en 2025
 
@@ -922,7 +870,6 @@ Ces droits de mutation sont des taxes prélevées sur tous les transferts de pro
 [^27]: 27 Indre, Morbihan et Mayotte. 28 Depuis 2016, la loi fixe un taux plafond à 4,5 % contre 3,8 % auparavant. En 2024, tous les départements ont adopté ce taux maximal de 4,5 %, à l’exception de l’Indre, du Morbihan et de Mayotte où le taux est resté à 3,8 %.
 
 <!-- p. 37 -->
-<!-- pied-page: - 37 - -->
 
 ### Figure 3 – Répartition des DMTO en euros par habitants (2024) [à gauche] et répartition des dépenses sociales des départements (2024) [à droite]
 
@@ -931,7 +878,6 @@ Ces droits de mutation sont des taxes prélevées sur tous les transferts de pro
 Source : DGCL ; calcul rapporteurs En troisième lieu, l’évolution des DMTO révèle des dynamiques territoriales contrastées, où les tendances récentes s’inscrivent dans le prolongement de mouvements de plus long terme. Les DMTO ont ainsi, au cours des dernières années, , produit un « effet d’accordéon » sur les recettes départementales : après une phase d’expansion exceptionnelle en 2021 (14,4 Md€) et 2022 (14,6 Md€), le retournement du marché immobilier a entraîné une contraction tout aussi rapide du produit, ramené à 9,9 Md€ en 2024, soit une baisse de 1,5 Md€ sur un an (-13,5 %) et de 6,3 Md€ par rapport à
 
 <!-- p. 38 -->
-<!-- pied-page: - 38 - -->
 
 2022 (-32,5 %)29. Ce repli est quasi généralisé : 94 départements enregistrent ainsi une baisse de leur produit en 2024. La période 2021-2024 illustre ainsi de manière particulièrement nette le caractère cyclique et instable de cette ressource : les départements qui bénéficiaient encore récemment d’une progression soutenue de leurs recettes sont désormais confrontés à un ajustement brutal. Si, comme le relève la Cour des comptes, leur niveau demeure en 2024 supérieur à celui de 2014 (+47,2 % en valeur, +22,9 % en euros constants)30, cette appréciation de long terme ne doit pas masquer leur instabilité infra-cyclique, qui accentue la vulnérabilité financière des départements lorsque la phase haute du cycle se referme. À cette volatilité s’ajoute une exposition très inégale des départements au cycle immobilier. Sur la période 2012-2022, les départements de l’ouest, des façades atlantique et méditerranéenne, ainsi que certains territoires de l’est, enregistrent les hausses les plus soutenues, souvent supérieures à 140 %. Ces espaces, déjà caractérisés en 2012 par des niveaux élevés de DMTO par habitant — à l’instar de Paris —, ont vu se renforcer leur position, traduisant l’attractivité persistante de leurs marchés immobiliers. À l’inverse, une large partie du quart nord-est du territoire — hors certains pôles spécifiques — se distingue par une croissance plus contenue. Ainsi se dessine une géographie des DMTO qui, loin de s’homogénéiser, tend à prolonger, voire à accentuer, les hiérarchies territoriales issues des dynamiques immobilières.
 
@@ -946,14 +892,12 @@ Selon une étude du département statistique de la DGCL31, la répartition des D
 [^32]: 32 Au 1er janvier 2026, Mayotte compte officiellement 323 153 habitants. La population a augmenté de 26 % par rapport au recensement de 2017. La densité de population dépasse 920 habitants/km², ce qui en fait le département français le plus densément peuplé hors Île-de-France. Le taux de fécondité s'élève à environ 3,58 enfants par femme (et frôlait les 5 enfants ces dernières années), soit le taux le plus élevé de tous les départements français. Mayotte est le département le plus jeune de France. Plus de la moitié de la population a moins de 20 ans.
 
 <!-- p. 39 -->
-<!-- pied-page: - 39 - -->
 
 2.3. La dynamique d’accroissement des inégalités procède aussi des réformes fiscales mises en place depuis 2010 qui ont conduit au partage de la TVA nationale sur la base de critères allocatifs figés, générateurs, à terme, de nouvelles inégalités Dans la mesure où les composantes de fiscalité nationale attribuées en contrepartie de transferts de compétences (telles que l’ex-TICPE ou la TSCA) relèvent juridiquement d’un « droit à compensation » (DAC) et ne peuvent évoluer qu’à proportion des charges transférées, le présent rapport concentrera son analyse sur les fractions de TVA, dont les règles d’allocation, pour leur part, pourraient faire l’objet de propositions d’aménagements.
 
 #### 2.3.1. La fiscalité nationale partagée, en substitution de recettes fiscales antérieurement perçues par les collectivités, se matérialise
 
 <!-- p. 40 -->
-<!-- pied-page: - 40 - -->
 
 principalement par des transferts de TVA fondés sur une logique d’allocation historique Depuis 2010, les ressources des collectivités ont connu un mouvement de fiscalisation d’un type nouveau, procédant moins de l’exercice d’un pouvoir fiscal propre que du transfert, à leur profit, de fractions d’impositions nationales. Cette quote-part de fiscalité d’État, ainsi déléguée, tend désormais à occuper une place prépondérante au regard de la fiscalité directe locale traditionnelle, dont elle altère la portée relative. A la lecture des opérations réelles des budgets principaux, c’est-à-dire les transferts monétaires effectifs (hors budgets annexes) synthétisés chaque année par l’observatoire des finances et de la gestion publique locales (OFGL), la progression est très marquée : entre 2010 et 2024, la totalité de la fiscalité affectée aux collectivités locales (y compris la fiscalité nationale partagée) passe de 109 Md€ à 164 Md€, le bloc communal de 56 à 88 Md€, les départements de 40 à 51 Md€, et les régions de 12 à 25 Md€.
 
@@ -983,7 +927,6 @@ Périmètre : opérations réelles des budgets principaux. Source : OFGL ; calcu
 Dans l’ensemble, la part des impôts et taxes affectés dans les recettes réelles de fonctionnement progresse de 61 % à 69 %. Le phénomène est modéré pour le bloc communal (58 % à 64 %), déjà élevé et désormais presque stabilisé pour les départements (67 % à 72 %), mais devient notable pour les régions, où cette part augmente de 57 % à 82 %.
 
 <!-- p. 41 -->
-<!-- pied-page: - 41 - -->
 
 ### Graphique 9 – Evolution en pourcentage des recettes réelles de fonctionnement des impôts et taxes affectées aux collectivités locales entre 2010 et 2024 (Md€)
 
@@ -1024,7 +967,6 @@ Périmètre : opérations réelles des budgets principaux. Source : OFGL ; calcu
 33https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Guide%20statistique%20de%20la%20FDL/2024/1_%20Fiscalit%C3%A9%20directe.pdf
 
 <!-- p. 42 -->
-<!-- pied-page: - 42 - -->
 
 ### Graphique 10 – Evolution de la fiscalité nationale partagée entre 2010 et 2024 (Md€)
 
@@ -1069,7 +1011,6 @@ L’article 72-2 de la Constitution ne garantit qu’une compensation à leur co
 [^34]: 34 CC, 27 décembre 2019, n° 2019-796 DC, Loi de finances pour 2020, à propos du schéma de compensation de la suppression de la taxe d’habitation sur les résidences principales : « Aucune exigence constitutionnelle n’impose que la suppression ou la réduction d’une recette fiscale perçue par des collectivités territoriales soit compensée par l’allocation d’un montant de recettes comparable ».
 
 <!-- p. 43 -->
-<!-- pied-page: - 43 - -->
 
 Plusieurs éléments structurants peuvent être relevés. Tout d’abord, le transfert de 52 Md€ de TVA depuis 2023 (soit 25 % de la TVA nationale), toutes strates confondues et d’après divers motifs, est le fait majeur depuis le dernier rapport du CPO consacré à la fiscalité locale. A de rares exceptions près, ces fractions de TVA sont réparties homothétiquement aux pertes de recettes initialement constatées. Graphique 11 – Répartition du produit total de la fiscalité des collectivités locales en
 
@@ -1132,7 +1073,6 @@ Source : DGCL, OFGL ; calcul rapporteurs. Un tel mode de répartition ignore, po
 [^35]: 35 Par exemple, Cour des comptes, Le financement des collectivités territoriales : des scénarios d’évolution, octobre 2022, 159 p.
 
 <!-- p. 44 -->
-<!-- pied-page: - 44 - -->
 
 ### Graphique 12 –-Evolution des fractions de TVA affectées aux collectivités par strate et par origine (Md€)
 
@@ -1197,7 +1137,6 @@ La répartition de la TVA est inégale entre les différentes strates de collect
 [^36]: 36 1959 - The Theory of Public Finance.
 
 <!-- p. 45 -->
-<!-- pied-page: - 45 - -->
 
 ### Figure 4 –-TVA affectée en remplacement du foncier bâti départemental sur nombre d’habitants en 2024
 
@@ -1206,7 +1145,6 @@ Source : Insee et DGFIP, calculs rapporteurs. Sur la période 2021-2024, si la d
 [^37]: 37 Cour des comptes, L’évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l’impôt, janvier 2025, 178 p.
 
 <!-- p. 46 -->
-<!-- pied-page: - 46 - -->
 
 ### Figure 5 – Différentiels de hausse par habitant de la TVA affectée en remplacement du foncier bâti départemental entre 2021 et 2024
 
@@ -1217,7 +1155,6 @@ Lecture : cette analyse vise à apprécier la cohérence entre l’évolution de
 [^38]: 38 Voir infra au 3.2
 
 <!-- p. 47 -->
-<!-- pied-page: - 47 - -->
 
 #### 2.3.2. La contribution des collectivités au redressement des comptes publics par ce levier des recettes apparaît moins prévisible qu’une contractualisation volontariste fondée sur la maîtrise de la dépense
 
@@ -1226,7 +1163,6 @@ La dynamique des recettes fiscales affectées aux collectivités doit être coh�
 [^39]: 39 Institué par l’article 186 de la loi de finances pour 2025, le mécanisme de lissage conjoncturel des recettes fiscales des collectivités territoriales (DILICO) tend à organiser la mise en réserve, à hauteur de 1Md€, d’une fraction des recettes fiscales perçues au titre de l’exercice 2025 par les communes, leurs EPCI, ainsi que par les départements et les régions. L’article 196 de la loi de finances pour 2026 le reconduit à hauteur de 740 M€, avec toutefois une exonération des communes.
 
 <!-- p. 48 -->
-<!-- pied-page: - 48 - -->
 
 ### Encadré 5 – Les limites des contrats de Cahors
 
@@ -1235,7 +1171,6 @@ Dans ses rapports successifs consacrés aux finances publiques locales, la Cour 
 [^40]: 40 Cour des comptes, Rapport sur la situation financière et la gestion des collectivités territoriales et de leurs établissements, fascicule 2, septembre 2019.
 
 <!-- p. 49 -->
-<!-- pied-page: - 49 - -->
 
 ### 3. L’insuffisance des volumes mobilisés et le ciblage imparfait des mécanismes de péréquation, par ailleurs multiples et hétérogènes, limitent leur capacité à réduire significativement les écarts de richesse
 
@@ -1252,12 +1187,9 @@ La péréquation s’appuie sur deux types de mécanismes :
 [^41]: 41 Sans interférer dans les choix de gestion qui relèvent de la liberté d’administration des collectivités, la péréquation, objectif consacré par la révision constitutionnelle du 28 mars 202341, vise à « atténuer les disparités de ressources et de charges entre les collectivités locales, par une redistribution des ressources en fonction d’indicateurs physiques et financiers »41. 42 Guy Gilbert et Alain Guengant, « Évaluation de la performance péréquatrice des concours financiers de l’État aux communes », économie et statistique, n° 373, 2004, 28 p. 43 Guy Gilbert et Alain Guengant, « Indicateurs de performance de la péréquation entre collectivités territoriales : actualisation 2002-2006 ».
 
 <!-- p. 50 -->
-<!-- pied-page: - 50 - -->
-
-### Tableau 12 – Les différents dispositifs de péréquation en 2025
 
 <!-- tableau id=p050-t106 pages=50 -->
-Tableau 12 – Les différents dispositifs de péréquation en 2025
+- **Titre** : Tableau 12 – Les différents dispositifs de péréquation en 2025
 
 | Type de péréquation | Régions | Départements | EPCI à fiscalité propre | Communes |
 | --- | --- | --- | --- | --- |
@@ -1269,17 +1201,16 @@ Tableau 12 – Les différents dispositifs de péréquation en 2025
 | ›››› Péréquation horizontale | Fonds de solidarité régional | Fonds national de péréquation des DMTO des départements | Fonds national de péréquation des ressources intercommunales et communales (FPIC) | Fonds de solidarité des communes de la région Ile-de-France (FSRIF) |
 | ››››› |  |  |  | Fonds national de péréquation des ressources intercommunales et communales (FPIC) |
 | ›››› |  | Fonds de solidarité des départements de la région d'Ile-de-France (FSDRIF) |  | Fonds de péréquation départemental des taxes additionnelles aux droits d'enregistrement |
+
+- **Source** : rapporteurs. En tenant compte des deux modalités de péréquation, verticale et horizontale, ce sont plus de 14,2 Md€ au total qui sont redistribués en 2025, dont 10,4 Md€ au titre de la péréquation verticale (soit 73 %) et 3,8 Md€ au titre de la péréquation horizontale (26,3 %). Le tableau suivant récapitule l’évolution des différents dispositifs mobilisés sur les cinq dernières années et leur poids financier pour chacune des catégories de collectivités. Il en ressort que si les montants consacrés à la péréquation verticale sont en augmentation continue depuis 2021 (+15 %), ceux relatifs à la péréquation horizontale ne progressent plus, voire diminuent, depuis 2024. Entre 2021 et 2025, la péréquation verticale augmente de façon continue, de 9 Md€ à 10,4 Md€ (+1,4 Md€, soit +15,5 %). La part de la péréquation verticale passe ainsi de 69 % à 73 %. Par ailleurs, l’effort de péréquation revêt une ampleur relative selon les strates puisqu’il représente en 2025, tous outils confondus, 76 % du total des montants qui y sont consacrés pour le bloc communal, 24 % pour les départements et seulement 0,2 % pour les régions. Enfin, selon la Cour des comptes dans son rapport public annuel (2026), ces montants ne représentent en moyenne qu’une part limitée des recettes de fonctionnement en 2024 — 6,3 % pour les communes et intercommunalités, 4,9 % pour les départements et 0,1 % pour les régions — au regard de recettes fiscales locales et de transferts financiers de l’État inégalement répartis.
 <!-- /tableau -->
 
-Source : rapporteurs. En tenant compte des deux modalités de péréquation, verticale et horizontale, ce sont plus de 14,2 Md€ au total qui sont redistribués en 2025, dont 10,4 Md€ au titre de la péréquation verticale (soit 73 %) et 3,8 Md€ au titre de la péréquation horizontale (26,3 %). Le tableau suivant récapitule l’évolution des différents dispositifs mobilisés sur les cinq dernières années et leur poids financier pour chacune des catégories de collectivités. Il en ressort que si les montants consacrés à la péréquation verticale sont en augmentation continue depuis 2021 (+15 %), ceux relatifs à la péréquation horizontale ne progressent plus, voire diminuent, depuis 2024. Entre 2021 et 2025, la péréquation verticale augmente de façon continue, de 9 Md€ à 10,4 Md€ (+1,4 Md€, soit +15,5 %). La part de la péréquation verticale passe ainsi de 69 % à 73 %. Par ailleurs, l’effort de péréquation revêt une ampleur relative selon les strates puisqu’il représente en 2025, tous outils confondus, 76 % du total des montants qui y sont consacrés pour le bloc communal, 24 % pour les départements et seulement 0,2 % pour les régions. Enfin, selon la Cour des comptes dans son rapport public annuel (2026), ces montants ne représentent en moyenne qu’une part limitée des recettes de fonctionnement en 2024 — 6,3 % pour les communes et intercommunalités, 4,9 % pour les départements et 0,1 % pour les régions — au regard de recettes fiscales locales et de transferts financiers de l’État inégalement répartis.
-
 <!-- p. 51 -->
-<!-- pied-page: - 51 - -->
 
 ### Tableau 13 – Dispositifs existants et leur part respective dans la péréquation (2021- 2025)
 
 <!-- tableau id=p051-t160 pages=51 -->
-En millions d'euros 2021 2022 2023 2024 2025
+- **Titre** : En millions d'euros 2021 2022 2023 2024 2025
 
 | En millions d’euros | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1304,9 +1235,9 @@ En millions d'euros 2021 2022 2023 2024 2025
 | Fonds de péréquation départemental des taxes additionnelles aux droits d'enregistrement | 905 | 1 177 | 1 174 | 902 | 902 |
 | Total péréquation horizontale | 4 018 | 4 541 | 4 573 | 4 227 | 3 858 |
 | Total | 13 050 | 13 831 | 14227 | 14390 | 14284 |
-<!-- /tableau -->
 
-Source : données DGCL ; calcul des rapporteurs.
+- **Source** : données DGCL ; calcul des rapporteurs.
+<!-- /tableau -->
 
 #### 3.1.2. La péréquation verticale s’appuie principalement sur la dotation globale de fonctionnement, dont elle constitue une part croissante (9,9 Md€ soit 34,6 %)
 
@@ -1315,17 +1246,14 @@ La péréquation verticale est une sous-composante des transferts financiers de 
 [^44]: 44 En 2025, les concours financiers de l’État en faveur des collectivités regroupent : les prélèvements sur recettes (PSR) pour 45,2 Md€, dont la dotation globale de fonctionnement (DGF) qui s’élève à hauteur de 27,3Md€ ; les dotations budgétaires de la mission « Relations avec les collectivités territoriales » (RCT) pour 3,9 Md€ ; la fraction de TVA transférée aux régions à compter de 2018 pour 5,3 Md€ en remplacement de l’ancienne DGF des régions ; depuis 2021, la fraction complémentaire de TVA versée aux départements les plus fragiles en application des articles 16 et 20 de la loi de finances initiale pour 2020.
 
 <!-- p. 52 -->
-<!-- pied-page: - 52 - -->
 
 -la compensation individualisée de la suppression de ressources fiscales (telles que la taxe sur les salaires) ; - une logique forfaitaire de soutien face à des charges générales de fonctionnement ; - des objectifs de péréquation, visant à corriger les inégalités de ressources et de charges entre collectivités. S’agissant du bloc communal, la dotation forfaitaire des communes et la dotation de compensation des EPCI à fiscalité propre correspondent aux deux premières mécaniques (compensation individualisée et logique forfaitaire de soutien). Les dotations de solidarité rurale (DSR) et urbaine (DSU), la dotation d’aménagement des communes d’outre-mer (DACOM), la dotation nationale de péréquation (DNP) et la dotation d’intercommunalité pour les EPCI répondent à l’objectif de péréquation. La DGF des départements adopte une architecture similaire, avec une dotation forfaitaire et une dotation de compensation, versées selon des critères historiques, et une dotation de péréquation attribuée, sous conditions, aux départements urbains (la dotation de péréquation urbaine) et aux départements plutôt ruraux ou moins urbanisés (la dotation de fonctionnement minimale). Depuis 2018, la DGF des régions est pour sa part remplacée par une fraction de TVA. D’après les données de la DGCL, la part de la DGF consacrée à la péréquation (toutes catégories de collectivités confondues) a substantiellement augmenté ses dernières années. Elle est passée de 4,5 Md€ en 2004 (12,3 % de la DGF) à 9,9 Md€ en 2026 (36 % de la DGF). La part des dotations de péréquation progresse en effet continûment au sein de la DGF, au détriment des dotations non péréquatrices : entre 2018 et 2026, elle est ainsi passée de 38,2 % à 49,9 % pour les communes, de 22,9 % à 31,3 % pour les intercommunalités et de 17,3 % à 19 % pour les départements. La croissance de la part péréquatrice de la DGF doit être mise en regard de la forte baisse accusée par la DGF à partir de 2014 où elle passe de 40 Md€ à 26,6 Md,€ son niveau le plus bas en 2022. Le poids croissant des dotations de péréquation s’explique par l’effet conjugué de l’augmentation globale de l’enveloppe consacrée à la DGF intervenue entre 2023 et 2025 et d’un écrêtement progressif des parts figées ou semi-figées de la DGF au profit des dotations péréquatrices.
 
 <!-- p. 53 -->
-<!-- pied-page: - 53 - -->
 
 ### Graphique 13 – Evolution de la part de la péréquation dans la DGF (incluant la DACOM) depuis 2019 en M€
 
 <!-- p. 54 -->
-<!-- pied-page: - 54 - -->
 
 Source : données DGCL ; calcul des rapporteurs.
 
@@ -1342,7 +1270,6 @@ Si la DGF constitue, dans sa part péréquatrice, le principal instrument de pé
 [^45]: 45 Les FDPTP sont d’anciens mécanismes de péréquation de la taxe professionnelle, dont les montants ont été figés lors de la réforme de cet impôt et qui sont désormais versés par l’Etat aux départements. Chaque conseil départemental décide de la répartition de l’enveloppe entre les communes et EPCI considérés comme défavorisés en fonction de critères légaux liés à leur potentiel fiscal ou l’importance de leurs charges, qui peuvent être adaptés localement. Fixée en 2025 à 214 M€, cette enveloppe constitue, au même titre que les dotations de compensation de réforme de la taxe professionnelle (DCRTP), une variable d’ajustement susceptible d’être mobilisée par le législateur pour garantir la maîtrise de la trajectoire des dépenses de l’Etat, comme cela a été le cas avec les LFI 2024 et 2025. 59 départements sont encore bénéficiaires en 2025 de cette enveloppe budgétaire, dont la minoration est répartie entre les différents départements au prorata de leurs recettes réelles de fonctionnement. 46 Articles 16 (3 du E du V et 1° du 4 du E) et 208 de la loi de finances pour 2020. La fraction TVA transférée est divisée en deux parts. Une première part, d’un montant fixe de 250 M€, répartie chaque année sur la base de critères de ressources et de charges entre les départements les plus fragiles. Sont éligibles au versement de cette fraction les départements dont le montant des DMTO par habitant est inférieur à la moyenne des départements et dont le taux de pauvreté est supérieur à 12%. Cette fraction est ensuite répartie en fonction de la proportion de bénéficiaires des allocations individuelles de solidarité (RSA, APA, PCH) et du revenu par habitant. En 2024, 67 départements ont perçu une attribution au titre de cette fraction de TVA. Une seconde part, correspondant à la dynamique du montant de la fraction de TVA, est affectée chaque année à un fonds de sauvegarde des départements, qui vise à compenser la dégradation de quelques situations départementales, en prenant en considération, outre un critère financier, un critère de fragilité sociale reflétant le tissu sociétal et l’exposition de ce département aux dépenses sociales. Ce fonds, libéré en 2024, a bénéficié à 14 départements pour un montant total de 100 M€, dont la moitié a résulté d’un abondement exceptionnel par l’Etat.
 
 <!-- p. 55 -->
-<!-- pied-page: - 55 - -->
 
 #### 3.1.3. La péréquation horizontale, qui représente moins d’un tiers de l’effort consacré à la péréquation soit 3,7 %, peine à monter en puissance
 
@@ -1357,7 +1284,6 @@ En Île-de-France, la péréquation interne est désormais à l’arrêt : le Fo
 Créé en 2014 et d'un montant de 60M€, le FSDRIF est un dispositif de péréquation propre aux départements d'Ile-de-France, destiné à réduire les écarts de richesses au sein de la région : même les départements « pauvres » d'IDF sont souvent relativement « riches » par rapport à la moyenne nationale et bénéficient donc peu, voire pas du tout, des mécanismes nationaux. Le fonds s'appuie sur le principe d'un indice synthétique composé d'indicateurs de ressources (pfi) et de charges (revenus, APL, allocataires du RSA). En 2025, et comme chaque année, l’identité des contributeurs (Paris, Yvelines, et Hauts-de-Seine) et des bénéficiaires (tous les autres) ne change pas. Paris demeure le principal contributeur (prélèvement plafonné à la moitié du fonds soit 30 M€) tandis que le prélèvement des Yvelines diminue de 10,4 % et celui des Hauts-de-Seine augmente sous l’effet de l’augmentation du revenu par habitant plus rapide que celui des Yvelines et de la décrue plus rapide de la proportion de bénéficiaires des APL et du RSA. S’agissant des bénéficiaires, les équilibres sont maintenus par rapport à 2024 avec le département de la Seine-Saint-Denis comme premier bénéficiaire (32,9 M€), la Seine-et-Marne et le Val d’Oise en position intermédiaire (respectivement 7,8 M€ et 12, 8 M€) et l’Essonne et le Val-de-Marne parmi les moins bénéficiaires (respectivement 2,8 M€ et 3,7 M€). Source : DGCL
 
 <!-- p. 56 -->
-<!-- pied-page: - 56 - -->
 
 Si le poids de la péréquation horizontale a crû ces dernières années jusqu’en 2023, sous l’effet de la redistribution des DMTO en particulier (cf. graphique infra), l’ensemble de ces dispositifs ne représentent toujours qu’une part minoritaire de l’effort global consacré à la péréquation. Après une montée en puissance de 4 à 4,6 Md€ entre 2021 et 2023, l’effort recule à 4,1 Md€ en 2024, puis à 3,7 Md€ en 2025 (cf. tableau supra). Sur l’ensemble de la période, elle baisse donc de 284 M€ par rapport à 2021, et surtout de 839 M€ par rapport à son point haut de 2023. Sa part dans la péréquation totale se contracte de 31,5 % à 27,2 %. Dans son rapport d’information (2025) sur les fractures territoriales et la péréquation, la commission des finances de l’Assemblée nationale souligne à cet égard les « défis d’acceptabilité de la péréquation horizontale, qui revient en effet à redistribuer les ressources des collectivités les plus aisées vers les moins aisées, suscitant des tensions entre collectivités prélevées et bénéficiaires », lesquels peuvent expliquer le niveau faible des montants de péréquation horizontale en France. Dans la même logique, le rapport souligne qu'au sein de l'OCDE, la majorité des Etats mettent en œuvre des dispositifs de péréquation essentiellement verticaux, « probablement en raison d’une acceptabilité moindre de la péréquation horizontale ». Dans le cadre du rapport annuel de la Cour des comptes (2026), la réponse de la ministre de la décentralisation et de l'aménagement du territoire sur la nécessité de renforcer la péréquation horizontale souligne la réticence des associations d’élus47. Cette réticence de principe est accentuée par la critique croissante de la prédominance d’indicateurs contestés tels que le potentiel fiscal, considéré comme obsolète au regard des évolutions récentes de la fiscalité locale, au détriment d’indicateurs de charges.
 
@@ -1366,24 +1292,20 @@ Si le poids de la péréquation horizontale a crû ces dernières années jusqu�
 [^47]: 47 « Cette question a fait l'objet de discussions lors de groupes de travail organisés dans le cadre de la conférence financière des territoires, durant lesquels les représentants des associations d'élus ont manifesté leur prévention à l'égard de ces outils, tout particulièrement dans un contexte de participation des collectivités à l'effort de redressement des finances publiques. »
 
 <!-- p. 57 -->
-<!-- pied-page: - 57 - -->
 
 Le revenu par habitant fait l’objet d’une prise en compte variable. Alors qu’il est mobilisé à titre d’indicateur de charges pour l’ensemble des mécanismes horizontaux, seuls la DSU pour les communes et la DPU pour les départements en tiennent compte.
 
-### Tableau 14 – Indicateurs de ressources et de charges mis en œuvre pour la péréquation verticale et horizontale
-
 <!-- tableau id=p057-t158 pages=57 -->
-Tableau 14 – Indicateurs de ressources et de charges mis en œuvre pour la péréquation verticale et horizontale
+- **Titre** : Tableau 14 – Indicateurs de ressources et de charges mis en œuvre pour la péréquation verticale et horizontale
 
 | Dotations | Critères de ressources | Critères de charges |
 | --- | --- | --- |
 | DSR – fraction « bourg centre » DSR – fraction « péréquation » DSR – fraction « cible » DSU DNP part « principale » DNP « part majoration » Dotation d’intercommunalité DPU DFM FPIC FSRIF FSDRIF FNPDMTO (trois enveloppes distinctes correspondant à l’ancien FSD, l’ancien fonds DMTO et l’ancien FSD) FSR | Péréquation verticale Potentiel financier par habitant et effort fiscal Potentiel financier par habitant et effort fiscal, potentiel financier superficiaire Potentiel financier par habitant et effort fiscal, potentiel financier superficiaire Potentiel financier par habitant Potentiel financier par habitant Potentiel financier par habitant Potentiel financier par habitant et coefficient d’intégration fiscale Potentiel financier par habitant Potentiel financier par habitant Péréquation horizontale Effort fiscal agrégé, potentiel financier agrégé, ressources fiscales agrégées, potentiel financier des communes Potentiel financier Potentiel financier, recettes réelles de fonctionnement Bases et produits de DMTO, potentiel financier Indice de ressources défini à l’article L. 4332-9 du CGCT | Enfants de 3 à 16 ans et longueur de voirie Enfants de 3 à 16 ans et longueur de voirie Revenu par habitant, bénéficiaires d’aide au logement, bénéficiaires du RSA Revenu par habitant et coefficient d’intégration fiscale Revenu par habitant, bénéficiaires d’aide au logement, logements sociaux Longueur de voirie Population, revenu, éligibilité à la DSU (dotation prenant en compte divers critères de charges) Population, logements sociaux, revenu Population, bénéficiaires du RSA, bénéficiaires des APL, revenu Population, revenu, taux de pauvreté, superficie, densité, reste à charge au titre des allocations individuelles de solidarité (RSA, APA, et PCH) Population, revenu, personnes âgées de 15 à 18 ans, densité |
+
+- **Source** : DGCL. Sur la période récente, le potentiel fiscal et financier a été modernisé afin, d’une part, d’adapter cet indicateur au nouveau panier des ressources fiscales des collectivités à l’issue des différentes réformes de la fiscalité locale (prise en compte des fractions de TVA versées en compensation de fiscalités supprimées) et, d’autre part, d’améliorer sa capacité à refléter la richesse potentielle des collectivités en y intégrant de nouvelles ressources libres d’emploi (DMTO communaux, taxe locale sur la publicité extérieure, taxe sur les pylônes, etc.). Dans le même temps, le calcul de l’effort fiscal a été simplifié, en le recentrant sur les impôts levés par les communes et sur lesquels elles disposent d’un pouvoir de taux. Toutefois, cet indicateur fait l’objet de critiques de certaines associations d’élus car il désinciterait à l’intégration fiscale. De leur côté, les indicateurs de charges restent à ce jour disparates et globalement peu usités en raison des difficultés à définir des bases solides et partagées.
 <!-- /tableau -->
 
-Source : DGCL. Sur la période récente, le potentiel fiscal et financier a été modernisé afin, d’une part, d’adapter cet indicateur au nouveau panier des ressources fiscales des collectivités à l’issue des différentes réformes de la fiscalité locale (prise en compte des fractions de TVA versées en compensation de fiscalités supprimées) et, d’autre part, d’améliorer sa capacité à refléter la richesse potentielle des collectivités en y intégrant de nouvelles ressources libres d’emploi (DMTO communaux, taxe locale sur la publicité extérieure, taxe sur les pylônes, etc.). Dans le même temps, le calcul de l’effort fiscal a été simplifié, en le recentrant sur les impôts levés par les communes et sur lesquels elles disposent d’un pouvoir de taux. Toutefois, cet indicateur fait l’objet de critiques de certaines associations d’élus car il désinciterait à l’intégration fiscale. De leur côté, les indicateurs de charges restent à ce jour disparates et globalement peu usités en raison des difficultés à définir des bases solides et partagées.
-
 <!-- p. 58 -->
-<!-- pied-page: - 58 - -->
 
 Constat n° 4. — Le système de péréquation, d’ampleur variable selon les catégories de collectivités locales, demeure structurellement dominé par les transferts verticaux, tandis que la péréquation horizontale ne progresse plus. Si la part des dotations péréquatrices dans la DGF augmente sensiblement, surtout pour le bloc communal, celle-ci reste dominée par des parts figées ou semi-figées, fondées sur des critères historiques. La péréquation mobilise par ailleurs de nombreux indicateurs de ressources et de charges dont la nature et le poids varient selon les dispositifs.
 
@@ -1396,7 +1318,6 @@ Entre 2021 et 2025, les mécanismes de péréquation verticale connaissent une n
 [^48]: 48 Marie-Laure Breuillé, Laura Delmas, Camille Grivault & Julie Le Gallo, « Evaluating Fiscal Equalization in France : Redistributive Performance, Cost-Efficiency, and Needs Alignment », juin 2026.
 
 <!-- p. 59 -->
-<!-- pied-page: - 59 - -->
 
 ### Graphique 14 – Évolution des dotations communales en niveau et par habitant (2016-2025)
 
@@ -1409,7 +1330,6 @@ Source : Marie-Laure Breuillé, Laura Delmas, Camille Grivault & Julie Le Gallo,
 in France : Redistributive Performance, Cost-Efficiency, and Needs Alignment », juin 2026. Cette progression ne doit toutefois pas masquer la permanence d’une architecture dominée par des instruments dont la finalité première n’est pas la péréquation. Au niveau communal, la dotation forfaitaire représente encore 50,1 % de l’enveloppe municipale en 2026. Au niveau intercommunal, la dotation d’intercommunalité représente encore près de 70 % de la DGF pour cette catégorie. En d’autres termes, le système de soutien financier aux collectivités locales continue d’être structuré, pour une part prédominante, par des flux hérités de réformes antérieures, notamment fiscales. Pour le bloc communal, la péréquation horizontale ne progresse plus. Premier mécanisme de péréquation à l’échelle intercommunale, le FPIC est progressivement monté en puissance pour atteindre 1 Md€ en 2016, montant maintenu depuis. Cette stabilité, gage de visibilité pour les collectivités locales, ne permet pas cependant d’atteindre l’objectif initial du législateur d’un fonds de péréquation redistribuant 2 % des recettes fiscales agrégées du bloc communal : le FPIC n’en représente plus que 1,20 % en 2025, contre 1,67 % en 2016. Par ailleurs, l’originalité du dispositif réside dans les marges de manœuvre offertes au territoire pour organiser la solidarité en son sein, Or, cette disposition est faiblement utilisée et la répartition du poids des contributeurs tend ainsi à cristalliser les situations locales. En 2024, et s’agissant du prélèvement, 72 % des ensembles intercommunaux ont conservé la répartition de droit commun, 26 % ont opté pour une répartition libre et 2 % pour une répartition dérogatoire encadrée à la majorité des deux tiers. Les ordres de grandeur s’avèrent similaires pour le reversement : 71 % ont conservé la répartition de droit commun, tandis que 21 % optaient pour une répartition libre et 8 % pour une répartition dérogatoire encadrée49. Sur le territoire intercommunal, différents mécanismes viennent compléter ce dispositif de péréquation horizontale, en permettant aux acteurs locaux d’ajuster la répartition des richesses aux charges respectives des EPCI et de leurs communes. Ainsi en est-il des attributions de compensation, qui peuvent faire l’objet de révisions dans des conditions encadrées par le législateur, ou encore du pacte financier et fiscal et de la dotation de solidarité communautaire (DSC), qui revêt un caractère obligatoire ou facultatif selon le type d’EPCI concerné50.
 
 <!-- p. 60 -->
-<!-- pied-page: - 60 - -->
 
 #### 3.2.2. Sur le plan de l’efficacité redistributive, les dotations ciblées et les fonds horizontaux sont les mécanismes verticaux les plus efficients
 
@@ -1418,7 +1338,6 @@ La documentation budgétaire annexée au projet de loi de finances permet de mes
 [^49]: 49 Rapport 2025 du Gouvernement au Parlement relatif au Fonds national de péréquation des ressources intercommunales et communales (FPIC). 50 La dotation de solidarité communautaire est un dispositif de péréquation fiscale entre les EPCI et leurs communes, prévu par l’article L. 5211-28-4 du CGCT, qui vise à corriger les inégalités de ressources en fonction de critères légaux (population, potentiel financier et revenu par habitant) et de critères décidés localement. La LFI 2025 a assoupli le dispositif en accordant aux élus une liberté accrue dans la répartition de l’enveloppe, dont le montant était déjà décidé librement par le conseil communautaire.
 
 <!-- p. 61 -->
-<!-- pied-page: - 61 - -->
 
 ### Encadré 8 – Le coefficient de Gini
 
@@ -1435,14 +1354,11 @@ Le coefficient de Gini, élaboré par le statisticien italien Corrado Gini, cons
 Source : DGCL.
 
 <!-- p. 62 -->
-<!-- pied-page: - 62 - -->
 
 Il en ressort que depuis 2023 et après péréquation verticale, l’indice de Gini diminue chaque année avec une prévision de réalisation actualisée pour 2025 à hauteur de -7,6 % pour les communes en 2025 et -5,7 % pour les intercommunalités. Le nombre de communes dont le potentiel financier par habitant cesse d’être inférieur à 75 % de la moyenne de la strate a par ailleurs régulièrement augmenté entre 2019 (9,47 %) et 2023 (10,2 %). Plus précisément, le tableau suivant – issu des travaux précités d’avril 2026 menés par Marie-Laure Breuillé, Laura Delmas, Camille Grivault et Julie Le Gallo – met en évidence l’effet redistributif de chaque dispositif de péréquation verticale et horizontale pour le bloc communal51.
 
-### Tableau 16 – Variation du coefficient de Gini pondéré par la population à la suite de l’allocation des dotations et coût implicite correspondant
-
 <!-- tableau id=p062-t252 pages=62 -->
-Tableau 16 – Variation du coefficient de Gini pondéré par la population à la suite de l’allocation des dotations et coût implicite correspondant
+- **Titre** : Tableau 16 – Variation du coefficient de Gini pondéré par la population à la suite de l’allocation des dotations et coût implicite correspondant
 
 | Année | Dotation | Md€ | Gini avant dotation | Gini après dotation | Variation | Coût implicite (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1462,16 +1378,15 @@ Tableau 16 – Variation du coefficient de Gini pondéré par la population à l
 | › 2025 | DI/IG | 1,76 | 0,207 | 0,197 | -4,98 | 1708 |
 | › 2016 | FPIC/EFIM | 0,95 | 0,317 | 0,301 | -5,13 | 581 |
 | 2025 | FPIC/EFIM | 0,94 | 0,207 | 0,197 | -4,92 | 922 |
-<!-- /tableau -->
 
-Source : Marie-Laure Breuillé, Laura Delmas, Camille Grivault & Julie Le Gallo, « Evaluating Fiscal Equalization in France : Redistributive Performance, Cost-Efficiency, and Needs Alignment », juin 2026.
+- **Source** : Marie-Laure Breuillé, Laura Delmas, Camille Grivault & Julie Le Gallo, « Evaluating Fiscal Equalization in France : Redistributive Performance, Cost-Efficiency, and Needs Alignment », juin 2026.
+<!-- /tableau -->
 
 . Il ressort de l’étude plusieurs constats. En premier lieu, la dotation forfaitaire contribue indirectement à réduire les inégalités, mais à un coût très élevé. L’analyse en termes de performance redistributive conduit à distinguer clairement l’ampleur budgétaire d’un instrument et son rendement propre en matière de réduction des inégalités. La part forfaitaire de la DGF, dont la vocation n’est pas péréquatrice mais héritée notamment d’une logique de soutien aux collectivités tenant compte de la population et de dispositifs de compensation de fiscalités supprimées, en fournit l’illustration la plus nette. En 2025, elle réduit le coefficient de Gini52 communal de 0,222 à 0,197 (cf. Tableau 16), soit une baisse de 11 %. Ce résultat est important en valeur absolue ; il tient toutefois d’abord à la masse des crédits mobilisés. Son coût implicite atteint en effet 2 583 M€ pour une baisse de 0,01 du Gini, soit le niveau le plus élevé parmi les instruments étudiés. Selon l’étude, la dotation forfaitaire jouerait indirectement un rôle redistributif par son volume. Dans une logique d’évaluation, ce constat invite à ne pas confondre effet d’échelle et efficacité redistributive intrinsèque. D’après les analyses supra, la dotation de compensation a quant à elle un effet clairement contre-péréquateur car elle augmente même le coefficient de Gini intercommunal de 0,207 à 0,219, soit une hausse de 5,75 %. L’effet était déjà négatif en 2016 (+3,45 %). Cette situation procède directement de sa logique d’attribution, fondée sur des références historiques et non sur les écarts actuels de potentiel fiscal. En second lieu, les dotations ciblées présentent un meilleur rendement redistributif. Les dotations explicitement péréquatrices obtiennent, à enveloppe plus limitée, des résultats sensiblement plus favorables. La DSR réduit ainsi le coefficient de Gini de 0,208 à 0,183 en 2025, soit -12 %, ce qui en fait l’instrument le plus puissant au niveau communal ; son coût implicite demeure limité à 887 M€ pour une baisse de 0,01 du Gini. La DSU obtient également une réduction significative (-7,5 %), mais avec un coût implicite plus élevé, de 2 020 M€. Quant à la DNP, son effet apparaît sensiblement plus modeste (-2,47 %). Contrairement à la DSU et à la DSR, la DNP repose sur des critères exclusivement fondés sur les ressources des communes, sans prise en compte de leurs charges. Selon la Cour des comptes53, son faible pouvoir discriminant apparaît nettement : parmi les 21 443 communes bénéficiaires en 2025, seules 137 ne perçoivent ni la DSR, ni la DSU, ni l’une et l’autre. Dans ces conditions, son maintien comme dotation autonome apparaît peu justifié et son intégration à la DSR et à la DSU paraît souhaitable. Le rapport d’information déposé en mai 202554 par la commission des finances de l’économie générale et du contrôle budgétaire sur les fractures territoriales et la péréquation souligne également l’efficience contrastée des différents dispositifs. De manière générale, les rapporteurs spéciaux regrettent que les dispositifs les plus efficients soient rarement ceux dont les montants sont les plus élevés, ou ceux qui affichent la plus forte croissance depuis quelques années. Selon le rapport précité, les augmentations de la DSR « cible », qui ne représentent dernièrement que 10 % de la croissance de la DSR mais dont l’efficience serait 53 fois supérieure à celle de la part « bourg centre », apparaissent ainsi particulièrement faibles en dépit d’une efficience supérieure. L’ensemble de ces résultats aboutit à une hiérarchisation claire au sein des dotations de l’État :
 
 [^51]: 51 Précision méthodologique : la méthodologie retenue par l‘étude repose sur la capacité fiscale définie comme la somme des recettes qui seraient obtenues si les collectivités appliquaient les taux nationaux moyens aux quatre taxes locales principales (TFPB, TFPNB, TH, CFE). L’effet égalisateur d’une dotation est la différence entre le Gini avant et le Gini après dotation : Réduction d’inégalité = Gini avant péréquation– Gini après péréquation.
 
 <!-- p. 63 -->
-<!-- pied-page: - 63 - -->
 
 -la DSR apparaît comme l’outil le plus performant du point de vue de l’intensité redistributive ; - la DSU conserve un rôle important, mais à un coût plus élevé ; - la DNP demeure, en pratique, un instrument secondaire. Le défaut de sélectivité de la péréquation opérée via la DSR apparaît toutefois manifeste, constat récemment confirmé par une étude de la Cour des comptes55 :
 
@@ -1480,7 +1395,6 @@ Source : Marie-Laure Breuillé, Laura Delmas, Camille Grivault & Julie Le Gallo,
 [^53]: 53 Cour des comptes, Rapport public annuel 2026, p. 483. 54 Rapport d’information déposé par la commission des finances, de l’économie générale et du contrôle budgétaire sur les fractures territoriales et la péréquation présenté par Marina Ferrari et Emmanuel Mandon (mai 2025)
 
 <!-- p. 64 -->
-<!-- pied-page: - 64 - -->
 
 Les mécanismes horizontaux sont, quant à eux,  très intensément redistributifs malgré leur faible poids budgétaire. Ils se distinguent par une forte intensité redistributive rapportée à la masse financière redistribuée. Le FSRIF réduit le coefficient de Gini de 8,89 % en 2025, avec un coût implicite de seulement 182 M€ par baisse de 0,01 du Gini (pour les communes de la région d'Ile-de-France). Le FPIC réduit quant à lui le « Gini intercommunal » de 4,92 %, pour un coût implicite de 922 M€. Ces résultats montrent que les mécanismes horizontaux, bien que marginaux au regard des masses financières globales, constituent des instruments particulièrement efficients. Constat n° 5. — Pour le bloc communal, les dotations non péréquatrices présentent une faible efficience redistributive voire des effets clairement contre-péréquateurs Les dotations ciblées, en particulier la DSR et la DSU, offrent à l’inverse unmeilleur rendement redistributif. Les mécanismes horizontauxprésentent, malgré leur poids limité, l’intensité redistributive la plus élevée.
 
@@ -1493,12 +1407,9 @@ Les travaux menés par Marie-Laure Breuillé, Laura Delmas, Camille Grivault et 
 [^56]: 56 Marie-Laure Breuillé, Laura Delmas, Camille Grivault & Julie Le Gallo, « Evaluating Fiscal Equalization in France : Redistributive Performance, Cost-Efficiency, and Needs Alignment », juin 2026.
 
 <!-- p. 65 -->
-<!-- pied-page: - 65 - -->
-
-### Tableau 17 – Coefficient de Gini par catégorie fondé sur le potentiel fiscal en 2025
 
 <!-- tableau id=p065-t112 pages=65 -->
-Tableau 17 – Coefficient de Gini par catégorie fondé sur le potentiel fiscal en 2025
+- **Titre** : Tableau 17 – Coefficient de Gini par catégorie fondé sur le potentiel fiscal en 2025
 
 | Groupe | Nb. communes Population Potentiel fiscal par hab. | Gini |
 | --- | --- | --- |
@@ -1509,7 +1420,7 @@ Tableau 17 – Coefficient de Gini par catégorie fondé sur le potentiel fiscal
 | › 5 : Espaces ruraux vieillissants | 7 495 3 106 824 760 | 0,16 |
 | › 6 : Espaces ruraux touristiques | 2 502 3 007 659 1210 | 0,23 |
 
-Source : « Evaluating Fiscal Equalization in France : Redistributive Performance, Cost-Efficiency, and Needs Alignment », juin 2026.
+- **Source** : « Evaluating Fiscal Equalization in France : Redistributive Performance, Cost-Efficiency, and Needs Alignment », juin 2026.
 <!-- /tableau -->
 
 L’étude met en exergue le fait que la DSR est la seule dotation à produire une correction d’ampleur à la fois sur les inégalités entre groupes (-14,2 %) et sur les inégalités internes (-5,4 %). À l’inverse, la DSU présente un profil redistributif asymétrique : si elle réduit nettement les disparités au sein des groupes (-8,3 %), elle accroît fortement les écarts entre catégories (+13,8 %). Les autres instruments ont une portée plus modérée. La dotation forfaitaire réduirait fortement les inégalités internes (-14,7 %), mais n’exerce qu’un effet limité sur les écarts entre groupes (-3,1 %). La DNP présente un effet redistributif faible mais cohérent, avec une légère réduction des deux composantes de l’inégalité. Enfin, le FSRIF confirme sa logique de correction ciblée au sein de l’espace francilien : il réduit fortement les disparités internes (-10,4 %), mais au prix d’une légère hausse des écarts entre groupes (+2,4 %). Il résulte de ces constats qu’il existe une tension réelle entre deux objectifs : corriger les inégalités au sein des catégories les plus exposées et réduire les écarts entre ces mêmes catégories. En somme, la péréquation corrige davantage les écarts au sein des catégories de territoires que les déséquilibres entre ces catégories. Par ailleurs, les dotations ne corrigent pas indistinctement les inégalités mais les réduisent là où leur ciblage les conduit à intervenir. La figure suivante montre que la part forfaitaire de la DGF, bien que sa vocation ne soit pas « égalisatrice », demeure l’instrument le plus transversal : son effet est net dans presque toutes les catégories de communes, avec une intensité particulière dans les territoires ruraux vieillissants. La DSR présente, quant à elle, une forte efficacité redistributive selon une logique beaucoup plus ciblée : elle corrige principalement les écarts internes des communes rurales, des petites villes fragiles et du périurbain éloigné, avec un impact quasi nul dans les villes-centres. On notera, avec la Cour des comptes57, que les critères de répartition des trois fractions de la DSR ne prennent pas en compte le revenu des habitants, alors même que celui-ci conditionne la capacité des communes rurales — où la part de propriétaires occupants est élevée — à mobiliser le levier de la taxe foncière. À l’inverse, la DSU est d’une extrême concentration : elle réduit massivement les inégalités au sein des communes urbaines les plus polarisées, sans effet significatif hors de cet univers. Le FSRIF obéit à une logique comparable, quoique plus resserrée et d’ampleur plus limitée. L’effet de la DNP, enfin, est perceptible dans l’ensemble des catégories, sans toutefois produire de correction marquée dans aucune.
@@ -1517,7 +1428,6 @@ L’étude met en exergue le fait que la DSR est la seule dotation à produire u
 [^57]: 57 Cour des comptes, Rapport public annuel 2026, p. 483.
 
 <!-- p. 66 -->
-<!-- pied-page: - 66 - -->
 
 ### Graphique 16 – Variation du coefficient de Gini du potentiel fiscal par habitant après dotations municipales en 2025
 
@@ -1528,23 +1438,19 @@ Source : « Evaluating Fiscal Equalization in France : Redistributive Performanc
 [^58]: 58 La décomposition de Shapley-LMG consiste à tester toutes les façons possibles d’ajouter les variables dans un modèle et à mesurer, à chaque fois, combien chacune apporte à l’explication. Ensuite, on attribue à chaque variable la moyenne de ses contributions, ce qui donne une répartition juste et indépendante de l’ordre.
 
 <!-- p. 67 -->
-<!-- pied-page: - 67 - -->
-
-### Tableau 18 – Importance relative des déterminants pour les dépenses de fonctionnement et la DGF
 
 <!-- tableau id=p067-t123 pages=67 -->
-Tableau 18 – Importance relative des déterminants pour les dépenses de fonctionnement et la DGF
+- **Titre** : Tableau 18 – Importance relative des déterminants pour les dépenses de fonctionnement et la DGF
 
 | Dépenses de Variable fonctionnement (en %) Niveau de service et 8,3 d’équipements du centre Population 2,49 Indice de Gini de la distribution de 0,41 la population municipale Distance moyenne entre 2 0,51 habitants Superficie 2,83 Emplois par habitant 3,98 Capacité d’hébergement 11,84 touristique Part des +65 ans 4,74 Part des étudiants 0,66 Croissance de la population 1,72 Part des diplômés du supérieur 0,24 Part du logement social 4,88 Part des étrangers 2,46 Part des logements construits 0,72 avant 1945 Altitude 8,01 Potentiel fiscal 10,35 | DGF (en %) 1,79 1,75 0,7 1,6 2,33 5,82 7,38 3,32 0,84 0,34 2,53 0,8 0,42 5,57 3,58 18,91 |
 | --- | --- |
-<!-- /tableau -->
 
-Source : « Evaluating Fiscal Equalization in France : Redistributive Performance, Cost-Efficiency, and Needs Alignment », juin 2026. D’après ces mêmes travaux, une augmentation d’une unité de potentiel fiscal, soit 100 € par habitant, est associée à une hausse de 1,1 % des dépenses de fonctionnement, tandis qu’elle se traduit, dans le même temps, par une diminution de 3,9 % des dotations de type DGF. De manière générale, la question de la dépendance des communes, notamment les plus rurales, aux mécanismes de péréquation mérite d’être soulignée. D’après une étude récente de l’OFGL59, l’analyse croisée des contributions et des bénéfices de la péréquation avec la grille communale de densité de l’INSEE met en évidence une géographie contrastée de la dépendance à ces mécanismes : très élevée dans les communes les plus rurales, elle décroît dans les bourgs ruraux puis davantage encore dans les petites villes ; à l’inverse, les centres urbains présentent des situations hétérogènes, les communes les plus denses concentrant à la fois les principaux contributeurs — au premier rang desquels Paris — et des collectivités fortement dépendantes, ces contrastes étant en partie liés aux spécificités de l’Île-de-France et à la prise en compte du Fonds de solidarité des communes de la région Île-de-France. S’agissant enfin des intercommunalités, d’après la Cour des comptes60 la péréquation ne réduit que marginalement leurs inégalités : si les écarts de potentiel financier se resserrent au sein de chaque strate, ils demeurent élevés, allant encore, pour les 80 % d’ensembles situés autour de la médiane nationale, de 1,9 à 1,2 après péréquation (contre 2,3 à 1,3 avant) ; les écarts restent plus marqués encore pour l’ensemble des intercommunalités, de 9 à 1,3 après péréquation (contre 12 à 1,5 avant), et seraient plus importants encore à l’échelle des communes composant ces ensembles ; en outre, ces disparités, loin de refléter des différences objectivables de charges, tendent le plus souvent à s’y superposer. La Cour relève que pour les communautés de communes de moins de 10 000 habitants, la péréquation ne réduit que partiellement les écarts de potentiel financier : l’écart maximal entre les 40 % situées au-dessus et les 40 % situées en-deçà de la médiane nationale passe de 1 à 2,3 avant péréquation à 1 à 1,9 après péréquation ; de même, l’écart entre la communauté la plus dotée et la moins dotée se resserre de 1 à 12 avant péréquation à 1 à 9 après péréquation. Constat n° 6. — Si la péréquation contribue effectivement à la réduction des inégalités, les disparités territoriales demeurent marquées et les instruments de péréquation n’en corrigent que partiellement les effets. Principalement fondée sur la correction des potentiels fiscaux plutôt que sur la prise en compte des charges réelles, la péréquation « à la française » produit des résultats contrastés à l’instar de la diversité des inégalités qu’elle vient corriger.
+- **Source** : « Evaluating Fiscal Equalization in France : Redistributive Performance, Cost-Efficiency, and Needs Alignment », juin 2026. D’après ces mêmes travaux, une augmentation d’une unité de potentiel fiscal, soit 100 € par habitant, est associée à une hausse de 1,1 % des dépenses de fonctionnement, tandis qu’elle se traduit, dans le même temps, par une diminution de 3,9 % des dotations de type DGF. De manière générale, la question de la dépendance des communes, notamment les plus rurales, aux mécanismes de péréquation mérite d’être soulignée. D’après une étude récente de l’OFGL59, l’analyse croisée des contributions et des bénéfices de la péréquation avec la grille communale de densité de l’INSEE met en évidence une géographie contrastée de la dépendance à ces mécanismes : très élevée dans les communes les plus rurales, elle décroît dans les bourgs ruraux puis davantage encore dans les petites villes ; à l’inverse, les centres urbains présentent des situations hétérogènes, les communes les plus denses concentrant à la fois les principaux contributeurs — au premier rang desquels Paris — et des collectivités fortement dépendantes, ces contrastes étant en partie liés aux spécificités de l’Île-de-France et à la prise en compte du Fonds de solidarité des communes de la région Île-de-France. S’agissant enfin des intercommunalités, d’après la Cour des comptes60 la péréquation ne réduit que marginalement leurs inégalités : si les écarts de potentiel financier se resserrent au sein de chaque strate, ils demeurent élevés, allant encore, pour les 80 % d’ensembles situés autour de la médiane nationale, de 1,9 à 1,2 après péréquation (contre 2,3 à 1,3 avant) ; les écarts restent plus marqués encore pour l’ensemble des intercommunalités, de 9 à 1,3 après péréquation (contre 12 à 1,5 avant), et seraient plus importants encore à l’échelle des communes composant ces ensembles ; en outre, ces disparités, loin de refléter des différences objectivables de charges, tendent le plus souvent à s’y superposer. La Cour relève que pour les communautés de communes de moins de 10 000 habitants, la péréquation ne réduit que partiellement les écarts de potentiel financier : l’écart maximal entre les 40 % situées au-dessus et les 40 % situées en-deçà de la médiane nationale passe de 1 à 2,3 avant péréquation à 1 à 1,9 après péréquation ; de même, l’écart entre la communauté la plus dotée et la moins dotée se resserre de 1 à 12 avant péréquation à 1 à 9 après péréquation. Constat n° 6. — Si la péréquation contribue effectivement à la réduction des inégalités, les disparités territoriales demeurent marquées et les instruments de péréquation n’en corrigent que partiellement les effets. Principalement fondée sur la correction des potentiels fiscaux plutôt que sur la prise en compte des charges réelles, la péréquation « à la française » produit des résultats contrastés à l’instar de la diversité des inégalités qu’elle vient corriger.
+<!-- /tableau -->
 
 [^59]: 59 OFGL, Etat des lieux de la péréquation dans les finances du bloc communal, Juillet 2025, 44 p. 60 Cour des comptes, Rapport public annuel 2026, p. 487.
 
 <!-- p. 68 -->
-<!-- pied-page: - 68 - -->
 
 #### 3.2.4 Les parts forfaitaires et compensatoires de la DGF perpétuent des écarts historiques désormais peu justifiés, que la seule montée en puissance de la péréquation ne suffit plus à résorber
 
@@ -1555,12 +1461,10 @@ En premier lieu, les composantes forfaitaires et de compensation de la DGF conti
 La dotation forfaitaire des communes présente une vocation universelle, sa répartition reposant principalement sur la population. Ce choix traduit l’idée selon laquelle la population constitue le déterminant principal des charges supportées par les collectivités. Toutefois, ce principe n’a jamais pleinement prévalu, la dotation demeurant fortement marquée par un objectif de stabilité. La réforme de 2016, en simplifiant l’architecture de la dotation forfaitaire des communes autour du seul critère démographique, a en réalité accentué un phénomène de sédimentation. L’agrégation des anciennes composantes – dotation de base, dotation de superficie et complément de garantie – a conduit à reconduire les niveaux historiques de dotation, de sorte que le principal déterminant des attributions demeure aujourd’hui le montant perçu l’année précédente. Cette évolution illustre la tension structurelle entre simplicité, stabilité et équité, cette dernière apparaissant largement subordonnée aux deux premières. Par ailleurs, la prise en compte des charges de centralité repose sur une approximation statistique, censée refléter les coûts supplémentaires supportés par les communes les plus peuplées, mais elle ne repose pas sur une mesure directe des besoins de dépenses. Les tentatives visant à définir un indicateur plus précis, fondé sur un panier de services par strate démographique, n’ont pas permis d’aboutir à une solution opérationnelle et consensuelle.
 
 <!-- p. 69 -->
-<!-- pied-page: - 69 - -->
 
 En second lieu, la progression des dotations de péréquation, à enveloppe globale constante, s’est traduite mécaniquement par un financement interne au bloc communal. Celui-ci a reposé sur une diminution corrélative des composantes forfaitaires et de compensation au moyen d’un dispositif d’écrêtement réparti en fonction du potentiel fiscal par habitant et principalement supporté par les plus grandes communes : entre 2017 et 2023, la dotation forfaitaire des communes a ainsi diminué de 621 M€ (-8 %), tandis que la dotation de compensation des EPCI à fiscalité propre a reculé de 505 M€ (-10 %). D’après les données transmises par la DGCL, la poursuite de la trajectoire actuelle conduit à faire peser des charges de financement croissantes sur près de la moitié des communes, dont les attributions de DGF diminuent de manière récurrente, au profit d’un nombre plus restreint de collectivités bénéficiaires de dotations en progression. Cette dynamique se traduit par une concentration accrue des hausses de crédits sur certains dispositifs ciblés — notamment la DSU (environ 800 communes éligibles) et les fractions « cible » ou « bourg-centre » de la DSR (10 640 communes éligibles) —, accentuant ainsi les effets redistributifs internes à enveloppe constante. La DGF fait ainsi l’objet de critiques récurrentes de la part des collectivités, qui soulignent à la fois la complexité de ses règles de répartition et l’existence d’écarts d’attribution difficilement explicables entre collectivités pourtant comparables. Elles traduisent ainsi une tension entre deux objectifs difficilement conciliables : d’une part, la compensation de pertes de ressources fiscales anciennes, dont la pertinence s’est estompée avec le temps ; d’autre part, le financement équitable des charges de fonctionnement auxquelles est confronté l’ensemble des communes et des EPCI à fiscalité propre. En définitive, la DGF n’est pas une dotation mécaniquement croissante ou décroissante avec la population ; elle reflète davantage un empilement de règles, de garanties et d’héritages historiques qu’un barème lisible de péréquation.
 
 <!-- p. 70 -->
-<!-- pied-page: - 70 - -->
 
 ### Graphique 17 – Répartition de la DGF par habitant par taille de communes (2025)
 
@@ -1647,7 +1551,6 @@ C’est dans ce contexte que le Président de la République a appelé en novemb
 [^61]: 61 Cour des comptes, Rapport public annuel 2026, p. 485
 
 <!-- p. 71 -->
-<!-- pied-page: - 71 - -->
 
 ### Encadré 10 – Les travaux du CFL sur la réforme de la DGF
 
@@ -1664,7 +1567,6 @@ Dans un rapport sur la décentralisation remis au Président de la République e
 [^62]: 62 La loi prévoit en effet que la CFL a notamment « pour mission de fournir au Gouvernement et au Parlement les analyses nécessaires à l’élaboration des dispositions du projet de loi de finances intéressant les collectivités locales » (article L1211-4 du CGCT).L’élaboration de réformes sur la base des travaux des groupes de travail du CFL a été éprouvé a plusieurs reprises ces dernières années, par exemple pour la réforme des indicateurs financiers (2020-2022), la réforme de la péréquation outre-mer (2019) ou encore la réforme des dotations de péréquation (DSU, dotation d’intercommunalité). 63 Rapport de Madame la députée Pirès-Beaune, Pour une dotation globale de fonctionnement équitable et transparente : Osons la réforme (2015). 64 Cour des Comptes, La dotation globale de fonctionnement, octobre 2024. 65 Cour des Comptes, Rapport public annuel 2026, p. 492.
 
 <!-- p. 72 -->
-<!-- pied-page: - 72 - -->
 
 Constat n° 7. — Toute réforme de la DGF se heurte à deux enjeux étroitement liés : d’une part, la soutenabilité du financement de la montée en charge de la péréquation verticale ; d’autre part, le déficit de lisibilité et d’équité des composantes forfaitaires du bloc communal, caractérisées par leur rigidité et leur érosion continue.
 
@@ -1674,34 +1576,29 @@ Constat n° 7. — Toute réforme de la DGF se heurte à deux enjeux étroitemen
 
 D’après la documentation budgétaire issue du projet annuel de performances annexé au projet de loi de finances pour 2026, les mécanismes de péréquation verticale et horizontale contribuent effectivement à la réduction des inégalités dans une proportion supérieure à celle des communes. Pour la péréquation verticale et en dépit du rythme de progression plus lent de la part péréquatrice de la DGF pour les départements, le coefficient de Gini a diminué ainsi de plus de 20 % au cours des trois dernières années avec une cible de réduction de 21,9 % en 2026. Si l’on y ajoute la péréquation horizontale, la diminution de l’indice de Gini est de l’ordre de 40 %.
 
-### Tableau 19 – Evolution de l’indice de Gini mesurant l’effet de la péréquation verticale et horizontale sur la réduction des écarts de richesse pour les départements
-
 <!-- tableau id=p072-t448 pages=72 -->
-Tableau 19 – Evolution de l’indice de Gini mesurant l’effet de la péréquation verticale et horizontale sur la réduction des écarts de richesse pour les départements
+- **Titre** : Tableau 19 – Evolution de l’indice de Gini mesurant l’effet de la péréquation verticale et horizontale sur la réduction des écarts de richesse pour les départements
 
 | Niveau Indicateur | + | 2023 réalisé | 2024 réalisé | 2025 prévision | 2026 cible |
 | --- | --- | --- | --- | --- | --- |
 | Départements | ↓ Gini après péréquation verticale | –20,9 % | –20,5 % | –21,9 % | –21,9 % |
 | › Départements | ↓ Gini vert.+ horiz. | –43,6 % | –41,7 % | –39,3 % | –40 % |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Selon la même source (PAP 2023 à 2025), le nombre de départements dont le potentiel financier par habitant cesse d’être inférieur à 90 % de la moyenne nationale après péréquation se stabilise à 12 départements depuis 2020 alors que ce nombre est de 27 avant péréquation. Ce constat mérite cependant d’être nuancé. En premier lieu, d’après la Cour des comptes66, le potentiel financier ignore certaines recettes fiscales, telles que les fractions de taxe spéciale sur les conventions d’assurance et de droits d’accises sur les énergies et la dotation générale de décentralisation (DGD) compensant des transferts de compétence (respectivement 5,1 Md€, 5,2 Md€ et 0,4 Md€ en 2024). En second lieu, la Cour des comptes souligne qu’après péréquation, l’écart maximal de potentiel financier entre départements métropolitains s’accroît, le rapport maximal passant de 1 à 1,7 avant péréquation à 1 à 2,1 après péréquation (de Maine-et-Loire à Lozère). Pour les 80 % de départements les plus proches de la médiane nationale, cet écart évolue également, de 1 à 1,4 avant péréquation à 1 à 1,6 après péréquation. En effet, les niveaux de potentiel financier par habitant restent imparfaitement corrélés à des déterminants majeurs de charges, tels que le niveau de revenu ou le nombre de bénéficiaires des dispositifs sociaux départementaux. En dernier lieu, la Cour des Comptes relève la prise en compte insuffisante des charges de dépense sociale. En fonction de leur profil urbain, les départements perçoivent, soit une dotation de péréquation urbaine, soit une dotation de fonctionnement minimale, ces deux mécanismes étant exclusifs l’un de l’autre. D’après la Cour67, les critères de répartition de la dotation de fonctionnement minimale des départements « non urbains » ignorent, outre le revenu, la principale charge de ces collectivités — les dépenses sociales — sur lesquelles leurs marges de manœuvre sont limitées ; à l’inverse, la dotation de péréquation urbaine ne les appréhende que de manière approximative, alors même qu’elles représentaient en moyenne 54 % des charges de fonctionnement en 2024, et jusqu’à 69 % en incluant les charges indirectes. Dans ce contexte, le recours à des critères différenciés selon une catégorisation « urbaine » ou « non urbaine » apparaît source d’inégalités, au regard tant de l’uniformité des compétences départementales que du poids des populations résidant dans des espaces ruraux périurbains (environ 20 %).
 
 [^66]: 66 Rapport public annuel 2026, page 484.
 
 <!-- p. 73 -->
-<!-- pied-page: - 73 - -->
 
 #### 3.3.2. Le FNP DMTO réduit les écarts de recettes de moitié
 
 Au niveau départemental, la mise en place du FNDMTO apparaît comme le mécanisme de péréquation le plus abouti, en dépit de certaines limites. Sous l’effet de l’augmentation des DMTO et de réformes successives, il a atteint près de 2 Md€ en 2024 et 1,5 Md€ en 2025 avec près de 30 % de départements contributeurs et 70 % de départements bénéficiaires.
 
-### Tableau 20 – Répartition au titre de l’année 2025 du FNPDMTO
-
 <!-- tableau id=p073-t458 pages=73 -->
-Tableau 20 – Répartition au titre de l’année 2025 du FNPDMTO
+- **Titre** : Tableau 20 – Répartition au titre de l’année 2025 du FNPDMTO
 
 | Indicateur › Total des recettes DMTO › Prélèvement total | Répartition 2024 › 12,89 Mds € › 1,64 Mds € | Répartition 2025 › 11,1 Mds € › 1,52 Mds € |
 | --- | --- | --- |
@@ -1711,9 +1608,9 @@ Tableau 20 – Répartition au titre de l’année 2025 du FNPDMTO
 | › Montant total du fonds distribué | 1,9 Md € | 1,52 Md€ |
 | › Nombre de contributeurs nets | 29 | 31 |
 | › Nombre de bénéficiaires nets | 71 | 69 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 ### Encadré 11 – Le fonds national de péréquation des DMTO
 
@@ -1722,7 +1619,6 @@ Ce fonds fusionne les prélèvements assis sur les DMTO perçus par les conseils
 [^67]: 67 Cour des comptes, Rapport public annuel 2026, p. 483.
 
 <!-- p. 74 -->
-<!-- pied-page: - 74 - -->
 
 \2019. Ce fonds est alimenté par deux prélèvements : le premier prélèvement est égal à 0,34 % du montant de l’assiette des DMTO perçu par le département l’année précédente. Le second prélèvement est d’un montant fixe de 750 M€, auquel contribuent les départements dont le montant par habitant de l’assiette des DMTO perçus l’année précédant la répartition est supérieure à 0,75 fois la moyenne nationale. A l’instar du fonds de sauvegarde, le fonctionnement de ce fonds repose en partie sur une logique de mise en réserve des montants prélevés, qui peut être mobilisée sur décision du CFL en cas de situation financière fortement dégradée, comme cela a été le cas en 2024. Le mécanisme de péréquation de la CVAE des départements, d’un montant d’une moindre ampleur, a quant à lui été supprimé consécutivement à la disparition du produit local de cet impôt de production, ce qui conduit ainsi à interroger les limites de la péréquation de la catégorie des départements soumis à une forte cyclicité de leurs recettes en fonction de la conjoncture économique et plus particulièrement immobilière. D’après la Cour des comptes68, grâce à cette réforme du FNPDMTO, les dispositifs de péréquation horizontale représentent désormais une part croissante des recettes de fonctionnement des départements (2,7 % en 2024, contre 1,9 % en 2018). Cette progression demeure toutefois limitée et ne corrige encore qu’imparfaitement les disparités de recettes. D’après la Cour des comptes69, bien que réduit de moitié par le FNPDMTO, l’écart entre les recettes de DMTO par habitant du département le moins favorisé, la Saône-et-Loire, et du plus favorisé, Paris, demeure élevé, passant de 1 à 6 avant péréquation à 1 à 3 après péréquation.
 
@@ -1733,7 +1629,6 @@ Les départements bénéficient par ailleurs de deux autres dispositifs de pér�
 [^68]: 68 Rapport public annuel 2026, p. 482. 69 Rapport public annuel 2026, p. 490. 70 Article L. 223-11 du code de la sécurité sociale, version en vigueur jusqu’au 28 février 2025.
 
 <!-- p. 75 -->
-<!-- pied-page: - 75 - -->
 
 ### 3.4. Pour les régions, la présence d’un dispositif unique de péréquation horizontale, de faible amplitude, ne contribue qu’à l’amélioration du potentiel financier de la Corse
 
@@ -1748,7 +1643,6 @@ L’évolution défavorable de la dynamique de la DGF, dans le cadre de la contr
 [^71]: 71 Article L223-12 du code de la sécurité sociale, version en vigueur jusqu’au 28 février 2025. 72 Cour des comptes, Renforcer la péréquation pour réduire les inégalités de ressources entre les collectivités territoriales, Rapport public annuel, 2026. 73 Cour des comptes, Renforcer la péréquation pour réduire les inégalités de ressources entre les collectivités territoriales, Rapport public annuel, 2026, p. 487. 74 D’anciens dispositifs de péréquation, au premier rang desquels la dotation de péréquation de la DGF des régions et le fonds national de péréquation des ressources régionales, ont été intégrés au produit de TVA attribué aux régions, en compensation de la suppression de leurs parts de DGF et de CVAE. 75 Cour des comptes, Rapport annuel sur les finances publiques locales, fascicule 2, septembre 2025. 76 Cour des comptes, Rapport public annuel 2026, p. 484. 77 Loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral.
 
 <!-- p. 76 -->
-<!-- pied-page: - 76 - -->
 
 ## 4. La répartition de la charge de la fiscalité directe locale repose sur un nombre désormais plus restreint de redevables
 
@@ -1761,7 +1655,6 @@ La question de l’équité entre les redevables de la fiscalité directe locale
 La structure du panier de ressources de l’ensemble des collectivités locales pour 2024 se compose de 29 % de fiscalité relevant des ménages (taxes foncières — parts ménages —, taxe d’habitation et taxe d’enlèvement des ordures ménagères), de 27 % de fiscalité économique (taxes foncières — parts entreprises —, cotisation foncière des entreprises, imposition forfaitaire sur les entreprises de réseaux et taxe sur les surfaces commerciales), de 43 % provenant de la fraction de TVA et de 1 % correspondant à l’abondement de l’État au titre du mécanisme de coefficient correcteur. La fiscalité dite « ménages » (TFPB, TFNB, TEOM « part ménages » et THRS) est exclusivement perçue par le bloc communal78. D’après la DGFIP, elle poursuit sa dynamique en 2024, son produit passant de 33,2 Md€ en 2023 à 35,3 Md€, soit une augmentation de 2,1 Md€ (+ 6,2 %). La taxe foncière sur les propriétés bâties en constitue de loin la part la plus importante (23,5 M€). En 2024, le produit de la taxe foncière s’élève à 55,3 Md€, dont 53,3 Md€ reviennent aux collectivités locales. D’après les statistiques de la DGFIP, la taxe foncière sur les propriétés bâties (TFPB) constitue l’essentiel de ce rendement : acquittée par près de 33 millions de propriétaires, elle représente 53,6 Md€. Les particuliers en sont les principaux contributeurs, tant par leur nombre — environ 31 millions — que par le montant acquitté, soit 33,8 Md€. Les locaux d’habitation supportent en moyenne une charge de 12,5 € par m², correspondant à une imposition moyenne de 1 082 € par contribuable. La taxe foncière sur les propriétés non bâties (TFPNB) demeure d’un poids plus limité : elle s’élève à 1,7 Md€, répartis entre 17 millions de propriétaires. Le prélèvement moyen s’établit à 25 € par subdivision fiscale et à 102 € par propriétaire ou usufruitier. Les montants dus au titre de la taxe d’habitation sur les résidences secondaires (THRS) atteignent 3,2 Md€, en 2024. L’imposition moyenne s’établit autour de 1 000 € par local, les appartements supportant en moyenne une charge supérieure d’environ 200 € à celle des maisons. En l’état du droit en vigueur, seules la taxe de séjour, la taxe de balayage et la taxe d’enlèvement des ordures ménagères sont à la charge de l’occupant, quel que soit son statut de propriétaire ou locataire, les deux dernières étant des charges récupérables. En outre, la taxe d’habitation sur les résidences secondaires est due par toute personne qui dispose ou jouit d’un local meublé affecté à l’habitation autrement qu’à titre principal. Plus le nombre des contribuables se rétrécit, plus le levier fiscal des collectivités, partant leur capacité de modulation budgétaire, se trouve contraint. Alors qu’en 2017 les locataires acquittaient environ 5 Md€ au titre de la taxe d’habitation sur leur résidence principale et 0,3 Md€ pour leur résidence secondaire, ils ne sont plus, depuis 2023, redevables que de la seule taxation des résidences secondaires, pour un montant d’environ 0,8 Md€. Les propriétaires supportent, pour leur part, une charge de 36,3 Md€ au titre de la fiscalité directe locale résiduelle contre 40,2 Md€ en 2017. Il n’a toutefois pas été possible d’isoler, à partir des données transmises par la DGFIP, les multipropriétaires.
 
 <!-- p. 77 -->
-<!-- pied-page: - 77 - -->
 
 ### Graphique 18 – Evolution de la fiscalité des locataires et des propriétaires (Md€)
 
@@ -1840,7 +1733,6 @@ Fiscalité des propriétaires
 Source : Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique - DGFiP, données statistiques ; calcul des rapporteurs. Périmètre : THRP, THLV, TEOM, TFPB, TFPNB. En 2017, la fiscalité directe locale reposait à la fois sur la détention et l’occupation, sur un grand nombre de contribuables et plusieurs impôts importants, en particulier la taxe foncière et la taxe d’habitation sur les résidences principales. Le système était donc plus large dans son assiette et plus réparti entre les contribuables. La TFPB constituait déjà le premier impôt local, avec 29,8 millions de redevables, un impôt moyen de 828 € et un produit de 24, 7 Md€, soit 54,3 % du total. La THRP représentait toutefois encore un pilier majeur du système : avec 25,3 millions de redevables et 17,2 Md€ de produit, elle pesait 37,8 % du rendement total. La THRS demeurait plus ciblée (3,7 millions de redevables), mais avec un impôt moyen déjà élevé (695 €) pour un produit de 2,6 Md€ ; la TFPNB, à l’inverse, conservait un poids budgétaire marginal (1 Md€, soit 2,3 % du total) et un niveau moyen d’imposition très faible (73 €).
 
 <!-- p. 78 -->
-<!-- pied-page: - 78 - -->
 
 ### Graphique 19 – Fiscalité locale des particuliers en 2017 (nombre de redevables en milliers)
 
@@ -1891,7 +1783,6 @@ Nombre de personnes redevables Impôt net moyen (€) Total de l'impôt (en M€
 Source : Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique - DGFiP, données statistiques ; calcul des rapporteurs. En 2024, la fiscalité directe locale concerne moins de contribuables, mais elle pèse davantage sur ceux qui restent imposés, surtout via la taxe foncière. Le système est donc devenu plus concentré et plus fortement centré sur les propriétaires. La TFPB devient très largement dominante : avec 31 millions de redevables, un impôt moyen de 1 090 € et un produit de 33 794 M€, elle représente désormais 87 % du total. La THRS prend une place plus visible qu’en 2017, avec 3,4 millions de redevables, un impôt moyen de 1 125 € et un produit de 3 888 M€, soit 10 % du total. La TFPNB reste marginale, avec 1 259 M€, soit 3,2 % du produit d’ensemble.
 
 <!-- p. 79 -->
-<!-- pied-page: - 79 - -->
 
 ### Graphique 20 – Fiscalité locale des particuliers en 2024 (nombre de redevables en milliers)
 
@@ -1934,7 +1825,6 @@ Source : Ministère de l'Économie, des Finances et de la Souveraineté industri
 [^79]: 79 En 2017, selon les données de la DGCL (voir, Les collectivités locales en chiffres 2025), sur un produit total de taxe d’habitation de 22,2 Md€ destiné aux collectivités, une fraction de 5,3 Md€ relevait de la prise en charge par l’État, au titre des exonérations compensées et des dégrèvements législatifs. Il en résultait un taux d’intervention de l’État de l’ordre de 24 %. La mission Richard-Bur de 2018 précise qu’en 2017 18 % des ménages étaient d’ores et déjà dégrevés pour un montant de 3,7 Md€ pris en charge par l’État.
 
 <!-- p. 80 -->
-<!-- pied-page: - 80 - -->
 
 #### 4.1.2. La réforme de la taxe d’habitation ne semble pas avoir provoqué, en moyenne, de rattrapage objectivable sur les taux de taxe foncière sur les propriétés bâties
 
@@ -1987,7 +1877,6 @@ Effet valorisation Effet volume Effet taux Total
 Source : DGFIP ; calcul des rapporteurs.
 
 <!-- p. 81 -->
-<!-- pied-page: - 81 - -->
 
 Dans une étude conduite en 2023 par l’Institut des Politiques Publiques80, dont les résultats ont été pondérés au regard du nombre de foyers fiscaux, il apparaît également que la réforme n’a pas, en moyenne, provoqué d’élévation importante des taux de taxe foncière sur les propriétés bâties. Certes, une inflexion modérée est observable en 2022, prolongée en 2023 ; mais cette variation demeure d’ampleur contenue. La suppression de la THRP ne paraît pas avoir constitué un facteur explicatif déterminant dans l’évolution des taux de TFPB81. Ce diagnostic se trouve corroboré par un rapport récent de la Cour des comptes82. Les données publiées annuellement par la DGFIP confirment, en effet, que l’évolution des taux sur la période 2021-2025 s’inscrit dans une trajectoire très comparable à celle observée antérieurement (cf. graphiques infra). Seule la taxe d’habitation afférente aux résidences secondaires et aux logements vacants fait figure d’exception, son taux ayant été gelé jusqu’en 2022.
 
@@ -2040,7 +1929,6 @@ Source : Ministère de l'Économie, des Finances et de la Souveraineté industri
 [^80]: 80 Laurent Bach, Antoine Bozio, Paul Dutronc-Postel, Etienne Fize, Arthur Guillouzouic, Clément Malgouyres, Rapport Institut des politiques publiques n° 48, Évaluation de la réforme de la taxe d’habitation, décembre 2023, 165 p. 81 « On ne détecte pas de modification significative des taux de fiscalité locale depuis l’introduction de la réforme lorsque l’on compare les communes plus ou moins affectées », rapport IPP, Opus citatum, décembre 2023, p. 6. 82 Cour des comptes, L'évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l'impôt, janvier 2025, p. 103.
 
 <!-- p. 82 -->
-<!-- pied-page: - 82 - -->
 
 ### Graphique 23 – Taux de reconduction de 2023 à 2025 des taux intercommunaux votés
 
@@ -2091,7 +1979,6 @@ La réforme de la THRP a d’abord concerné, entre 2018 et 2020, les 80 % de fo
 [^83]: 83 Cour des comptes, L'évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l'impôt, janvier 2025, p. 104. 84 A. Bozio, S. Duchesne, E. Fize, B. Garbinti, L. Josseran, Institut des politiques publiques, Taxe foncière, novembre 2026 85 Ils sont accessibles au lien suivant : https://www.impots.gouv.fr/ouverture-des-donnees-publiques-de-la-dgfip
 
 <!-- p. 83 -->
-<!-- pied-page: - 83 - -->
 
 ### Figure 6 – Répartition par région du montant moyen économisé par les foyers concernés par la suppression complète de la THRP en 2023
 
@@ -2100,7 +1987,6 @@ Source : DGFIP ; calcul des rapporteurs.
 En parallèle, la période 2017-2024 se caractérise notamment par une hausse générale mais inégalement répartie du montant moyen de TFPB. Toutes les régions sont concernées, avec une progression moyenne de 21 %, mais les écarts de dynamique demeurent considérables. En effet, les évolutions régionales s’échelonnent de +13 % dans les Hauts-de-France à +38 % en Corse, soit une amplitude de 25 points. Huit régions sur treize enregistrent, sur la période, une hausse d’au moins 20 %, parmi lesquelles l’Île-de-France (+26 %), la Provence-Alpes-Côte d’Azur (+24 %), la Bretagne (+23 %).
 
 <!-- p. 84 -->
-<!-- pied-page: - 84 - -->
 
 ### Figure 7 – Evolution du montant moyen de TFPB pour les foyers concernés
 
@@ -2129,7 +2015,6 @@ Source : Cour des comptes, d’après les données de l’Insee et de la DGFIP.
 [^86]: 86 Cour des comptes, L'évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l'impôt, janvier 2025.
 
 <!-- p. 85 -->
-<!-- pied-page: - 85 - -->
 
 Constat n° 11. — La suppression de la taxe d’habitation sur les résidences principales a fortement réduit l’impôt local payé par les ménages. En 2023, cet allègement représente 22,1 Md€ en euros courants par rapport à 2017. Cependant, d’autres impôts locaux ont évolué en parallèle, notamment les taxes foncières et la taxe d’habitation sur les résidences secondaires. Lorsque l’on regarde ces impôts ensemble, la baisse globale s’élève à 15,6 Md€ en euros constants.
 
@@ -2146,12 +2031,10 @@ Les impôts directs locaux sont assis en totalité (TFBP, TFPNB, THRS) ou en par
 [^87]: 87 Une hausse de la taxe foncière en 2024 entraînée par l’indexation sur l’inflation, DGFiP statistiques n°34, mai 2025. 88 Lorsque la valeur locative de l’immeuble s’avère trop modeste pour fonder une imposition d’une consistance suffisante, le législateur a prévu qu’une cotisation minimum demeure exigible. Dans cette hypothèse, l’assiette de CFE cesse de se référer au bien occupé pour se régler sur un autre critère, plus directement révélateur de la faculté contributive de l’entreprise : le chiffre d’affaires réalisé au cours de la période de douze mois correspondant à l’exercice clos en N-2. Toutefois, ce mécanisme n’est pas uniforme. Dans chaque tranche de chiffre d’affaires, la « base minimum de CFE » et le taux applicable varient d’une commune à l’autre, en fonction des délibérations locales.
 
 <!-- p. 86 -->
-<!-- pied-page: - 86 - -->
 
 [^89]: 89 O. Meslin, Étude des propriétés redistributives de la taxe foncière sur les propriétés bâties, Insee, 2023. 90 CPO, Pour une fiscalité du logement plus cohérente, décembre 2023. 91 Cour des comptes, Les taxes foncières, février 2023.
 
 <!-- p. 87 -->
-<!-- pied-page: - 87 - -->
 
 ### Figure 8 – Ratio moyen entre assiettes foncières et valeurs de marché, par commune
 
@@ -2162,7 +2045,6 @@ Ensuite, le taux d’imposition92 – indicateur permettant d’analyser le mont
 [^92]: 92 Le taux d’imposition est défini comme le ratio entre la taxe foncière due sur des logements et la valeur de marché de ces logements.
 
 <!-- p. 88 -->
-<!-- pied-page: - 88 - -->
 
 ### Figure 9 – Rapport entre la taxe foncière due et la valeur de marché de ces logements, par commune, en 2017
 
@@ -2173,7 +2055,6 @@ Note : Le taux d’imposition est défini comme le ratio entre la taxe foncière
 [^93]: 93 Insee, Les ménages au patrimoine immobilier le plus élevé paient relativement moins de taxe foncière que les ménages les moins dotés, Insee Analyses, décembre 2023. L’étude, fondée sur des données de l’Insee, éclaire le rendement et la portée redistributive de la taxe foncière sur les propriétés bâties en 2017. Elle embrasse l’ensemble du patrimoine immobilier résidentiel des ménages français (près de 36 millions de biens), pour un produit net avoisinant 18,7 Md€. Un peu plus de la moitié des ménages (56,4 %) se trouvent imposés, acquittant en moyenne un millier d’euros par an.
 
 <!-- p. 89 -->
-<!-- pied-page: - 89 - -->
 
 Paris en 2023. Ainsi, plus la valeur du patrimoine croît, plus le poids relatif de la taxe décroît. Les grands propriétaires supportent proportionnellement deux fois moins de charges que la moyenne, et quatre fois moins que les plus petits. La TFPB peut ainsi dépasser 4 % du revenu disponible pour les 20 % des propriétaires les plus modestes, tandis qu'elle s’élève à 2,5 % pour les ménages médians et environ 1,5 % pour les ménages appartenant aux 1 % les plus aisés. Il est toutefois à noter que la régressivité d’ensemble de la taxe foncière est particulièrement liée à la situation très spécifique de la région parisienne. En effet, si la fiscalité foncière de la région parisienne était similaire à celle du reste du pays, la taxe foncière serait proche d’un impôt proportionnel sur le patrimoine immobilier pour les 40 % des ménages ayant les patrimoines immobiliers bruts les plus élevés. Constat n° 12. — La taxe foncière se singularise par son caractère régressif, rapportée au patrimoine des ménages, en raison de l’obsolescence des valeurs locatives cadastrales – plus la valeur de marché d’un logement est élevée, plus l’assiette de la taxe foncière due sur ce logement est faible en moyenne au regard de sa valeur de marché.
 
@@ -2188,7 +2069,6 @@ Ces évolutions de taux locaux se sont accompagnées d’une baisse des prix imm
 [^94]: 94 A. Bozio, S. Duchesne, E. Fize, B. Garbinti, L. Josseran, Institut des politiques publiques, Taxe foncière, novembre 2026
 
 <!-- p. 90 -->
-<!-- pied-page: - 90 - -->
 
 L’étude de l’IPP s’est également intéressée à un cas de « choc fiscal localisé », constitué par la forte augmentation du taux de taxe foncière à Paris entre 2022 et 2023. Cette hausse, de +7,1 points, correspond à une progression de 52 % du taux communal. À la suite de cette augmentation de taux, aucun effet identifiable sur l’évolution des prix immobiliers n’a été mis en évidence. L’interprétation de ce résultat doit tenir compte du contexte de marché. En 2020, le nombre de transactions à Paris représentait environ 80 % de son niveau de 2022, contre près de 90 % en proche banlieue. La hausse du taux parisien est ainsi intervenue dans un environnement immobilier déjà dégradé, marqué par la remontée des taux directeurs, la contraction du volume des transactions et le recul des prix. Constat n° 14. —La forte hausse du taux de taxe foncière à Paris entre 2022 et 2023 (+52%) ne fait pas apparaître d’effet identifiable sur l’évolution des prix immobiliers.
 
@@ -2203,7 +2083,6 @@ Les difficultés d’équité attachées aux impôts locaux ne constituent nulle
 La taxation foncière est un compromis entre ce que l’on voudrait mesurer (les facultés) et ce que l’on sait mesurer (les valeurs). La qualité d’une assiette foncière résulte ainsi d’un équilibre entre trois exigences : celle qui commande de mesurer ce qu’il est légitime de vouloir atteindre, à savoir les facultés contributives ; celle qui impose de s’en tenir à ce que l’observation permet réellement de saisir, c’est-à-dire les valeurs effectivement constatables ; celle qui préside à la finalité même de la réforme : renforcer l’assentiment à l’impôt. Les développements suivants sont fondés sur des analyses de la littérature décrites en annexe. Le système fiscal de la décentralisation semble inséparable de l’impôt foncier. En effet, ce choix reposerait sur trois considérations majeures :
 
 <!-- p. 91 -->
-<!-- pied-page: - 91 - -->
 
 -l’impôt foncier est théoriquement le moins distorsif des impôts ; - l’assiette de l’impôt foncier n’est pas affectée simultanément par les fluctuations du PIB, contrairement aux autres grandes catégories de recettes fiscales ; - l’exigence d’équité est également présente et deux techniques peuvent être mobilisées pour mesurer les facultés contributives :
 
@@ -2225,7 +2104,6 @@ La plupart des auteurs constatent toutefois que la taxe foncière, telle qu’el
 [^95]: 95 CPO, Pour une fiscalité du logement plus cohérente, Rapport, Paris, 2023, 96 BELL (M. E.) et al., « The Role of the Property Tax in Local Finance », World Bank, Policy Note, 2010, 28 p.
 
 <!-- p. 92 -->
-<!-- pied-page: - 92 - -->
 
 -La première commande un processus lourd consistant à remettre à jour l’ensemble des caractéristiques physiques des locaux, à revisiter leur classement selon leur confort, à redessiner le périmètre des secteurs locatifs, enfin à refonder les tarifs de référence ainsi que les modalités de leurs actualisations. Cette démarche, dont l’aboutissement est régulièrement différé, se révèle coûteuse. - Une seconde logique propose une rupture assumée avec le cadastre fiscal napoléonien : il s’agirait non plus de retenir une valeur administrée, mais d’évaluer l’immeuble selon sa valeur marchande. Cette approche s’inscrit dans la théorie de la capitalisation fiscale selon laquelle le propriétaire bénéficie des aménités urbaines ou rurales et des services publics qui confèrent à son bien une rente incorporée dans la valeur de marché. C’est, en substance, le théorème d’Henry George : les dépenses publiques créent des rentes additionnelles que la collectivité est fondée à taxer en retour. Dans cette perspective, il deviendrait inutile de connaître le détail du local : son évaluation s’opérerait globalement à partir des données du marché immobilier, selon une périodicité fixée, soit par l’administration, soit sur déclaration du propriétaire.
 
@@ -2234,21 +2112,18 @@ La plupart des auteurs constatent toutefois que la taxe foncière, telle qu’el
 Le passage à la valeur de marché conduirait à multiplier en moyenne par 57 le montant total des bases d’imposition, avec des écarts particulièrement marqués dans les espaces ruraux périurbains. En effet, sur la base des simulations conduites par les services de la DGFIP pour le CPO, la redistribution des bases d’imposition entre communes a été appréciée. De cette analyse ressortent plusieurs enseignements structurants. En premier lieu, la valeur de marché du parc de logements représente environ 57 fois le montant total des valeurs locatives cadastrales, ce qui met en évidence une forte sous-évaluation de ces dernières. Selon les données de l’Inspection générale des finances (IGF), la valeur de marché des logements en métropole s’élève à 6 981 Md€, contre 123 Md€ pour les valeurs locatives (soit 1,8 %). Cet écart massif met en évidence la sous-évaluation structurelle des bases actuelles et confirme leur déconnexion marquée des réalités économiques.
 
 <!-- p. 93 -->
-<!-- pied-page: - 93 - -->
 
 ### Encadré 13 – Méthodologie retenue pour l’étude des effets redistributifs de la substitution de valeurs vénales aux valeurs locatives
 
 La DGFIP a examiné les effets qu’il serait permis d’attendre d’une réforme de l’assiette de la taxe foncière, suivant deux méthodes distinctes : - La première consiste à recourir à des valeurs vénales déterminées à l’échelon des IRIS (Îlots regroupés pour l'information statistique)97, selon la méthode suggérée par l’IGF et au moyen de la base statistique du CEREMA98, afin d’apprécier les effets redistributifs susceptibles d’en résulter ; - La seconde repose sur l’utilisation de valeurs locatives de marché, établies à partir des données foncières issues de la base GMBI. Si cette dernière est incomplète, elle n’en constitue pas moins, dans les délais impartis, la source la plus exploitable, une reprise intégrale des données relatives aux revenus fonciers appelant un retraitement dont la lourdeur excéderait les contraintes du calendrier. En second lieu, les zones littorales et frontalières, ainsi que de nombreuses espaces ruraux et périurbains, apparaissent parmi les espaces les plus fortement sous-évalués par les valeurs locatives. La carte ci-dessous permet de visualiser, commune par commune, l’écart au ratio moyen national (de 57). Elle met en évidence que la sous-évaluation des valeurs locatives n’est pas uniformément répartie sur le territoire métropolitain ; elle révèle une géographie différenciée de l’obsolescence cadastrale.
 
 <!-- p. 94 -->
-<!-- pied-page: - 94 - -->
 
 ### Figure 10 – Redistribution entre communes des bases d’imposition entre valeur locative castrale et valeur vénale des biens
 
 Lecture : La carte indique, en pourcentage, si une commune se situe au-dessus ou au-dessous de la moyenne nationale (ratio de 57). Lorsqu’une commune présente un ratio supérieur à 57, cela signifie que ses valeurs locatives sont relativement faibles par rapport aux prix de marché des logements : la sous-évaluation y est donc plus marquée. À l’inverse, un ratio inférieur à 57 traduit un écart moins important entre valeurs vénales et valeurs locatives. Source : Direction générale des finances publiques (DGFIP) sur la base des données de l’Inspection générale des finances (IGF). En troisième lieu, l’analyse par type d’aire urbaine confirme que la sous-évaluation des valeurs locatives est plus marquée dans les communes rurales périurbaines. Dans ces dernières, la valeur de marché des logements y représente en moyenne environ 61 fois le montant des valeurs locatives ; la valeur médiane est proche, à 59 fois. À l’inverse, dans les communes urbaines denses, la valeur de marché y représente en moyenne 51 fois le montant des valeurs locatives, avec une médiane de 49 fois. Les communes urbaines intermédiaires et les communes rurales non périurbaines se situent dans une position intermédiaire. Dans les premières, la valeur de marché représente en moyenne 56 fois les valeurs locatives ; dans les secondes, environ 55 fois. Ces niveaux sont donc proches de la moyenne nationale, qui s’établit à 57 fois. Au total, en neutralisant l’effet de la réforme sur les recettes des communes, celle-ci induirait un transfert de l’ordre de 2,2 Md€ entre contribuables gagnants et perdants, pour un produit communal global d’environ 23 Md€. D’après les résultats de l’étude, au total, 13 millions de propriétaires verraient leur cotisation augmenter, pour une hausse moyenne de 161 €, tandis que 17 millions bénéficieraient d’une baisse moyenne de 130 €. Les gagnants seraient donc légèrement plus nombreux, mais les hausses seraient, en moyenne, plus marquées que les baisses. La réforme produirait ainsi un effet redistributif mais concentré : les variations les plus fortes concernent une minorité de contribuables, tandis qu’une large part des propriétaires connaîtrait des évolutions modérées. Près de 6 millions de propriétaires seraient affectés par une variation inférieure à 5 % en valeur relative, à la hausse comme à la baisse. Toutefois, la substitution des valeurs vénales aux valeurs locatives ne bouleverse pas la répartition globale de l’effort contributif par niveau de RFR. Enfin, la réforme introduit également une redistribution selon l’âge du parc, au détriment relatif des constructions les plus anciennes. Les biens construits avant-guerre apparaissent davantage exposés à des hausses de cotisations, avec une dispersion plus marquée que les logements édifiés après-guerre. Ce résultat traduit un effet de rattrapage : les valeurs locatives cadastrales des logements anciens semblent, en moyenne, plus déconnectées de leur valeur de marché que celles du parc plus récent. La réforme tendrait ainsi à rehausser plus fortement la contribution des biens anciens, en particulier lorsque leur localisation ou leurs caractéristiques patrimoniales se traduisent aujourd’hui par une valeur vénale élevée. En conséquence, la mise en place de régimes transitoires apparaît indispensable afin de contenir les effets de ressaut pour les contribuables les plus exposés. Une option complémentaire pourrait consister à plafonner, pour les logements les plus valorisés, la valeur vénale retenue dans l’assiette taxable — par exemple au-delà d’un seuil de 10 000 €/m². Un tel mécanisme permettrait de préserver une forme de proportionnalité entre la contribution demandée et le coût raisonnablement imputable des services publics locaux.
 
 <!-- p. 95 -->
-<!-- pied-page: - 95 - -->
 
 ### Encadré 14 – La question de l’assiette et du plafonnement d’un impôt sur le capital
 
@@ -2257,7 +2132,6 @@ Sur le plan juridique, en cas d’imposition de la valeur vénale du bien, se po
 [^99]: 99 Il n’est pas inutile de rappeler ici le raisonnement classique formulé par Maurice Allais en faveur d’un prélèvement assis sur le capital plutôt que sur les revenus qu’il produit. En choisissant de taxer la simple détention, une position foncièrement neutre serait adoptée à l’égard des usages auxquels le propriétaire peut affecter ses biens. L’investisseur demeure ainsi en permanence conduit à interroger la meilleure allocation possible de chaque élément de son patrimoine immobilier : doit-il le louer, le céder, l’améliorer, voire le faire disparaître lorsque son maintien n’est plus économiquement justifié ? Voir, ALLAIS (M.), L’impôt sur le capital et la réforme monétaire, Editions Hermann, 1997, 367 p. 100 Décision n°2010-44 QPC du 29 septembre 2010. 101 A cet égard, le commentaire aux Cahiers de la décision du 9 août 2012 indique qu’en « évoquant un barème tel que celui en vigueur avant l’année 2012, le Conseil constitutionnel ne préjuge pas du barème à partir duquel un dispositif de plafonnement s’imposerait. » 102 Le Conseil constitutionnel a admis, dans sa décision n° 2011-638 DC du 28 juillet 2011 relative à la LFR pour 2011, qu’un taux de 0,5 % puisse être appliqué en l’absence de tout mécanisme de plafonnement. En revanche, un taux de 1,8 % n’a été jugé conforme à la Constitution, dans la décision n° 2012-662 DC du 29 décembre 2012 relative à la LFI pour 2013, qu’à la condition expresse d’être assorti d’un dispositif de plafonnement. 103 Dès les années 1970, Maurice Allais envisage l’instauration d’un prélèvement annuel assis sur la valeur de l’ensemble des biens physiques durables — terres, immeubles et équipements situés en France — à l’exclusion des créances, actions et obligations, afin d’éviter toute forme de double imposition dans un contexte où le taux d’inflation serait voisin du taux de l’impôt. Ce prélèvement serait dû indépendamment de la qualité du détenteur des biens, l’État demeurant seul exonéré, et son taux serait fixé autour de 2 %. ALLAIS (M.), L’impôt sur le capital et la réforme monétaire, Editions Hermann, 1997, 367 p.
 
 <!-- p. 96 -->
-<!-- pied-page: - 96 - -->
 
 ### 5.2. L’institution d’un nouvel impôt résidentiel pour l’occupant ou l’extension du champ de la fiscalité partagée
 
@@ -2268,28 +2142,24 @@ Si la fiscalité locale n’a pas, par nature, vocation à se voir assigner une 
 [^104]: 104 Selon l’économie générale du dispositif imaginé par ses auteurs, la base imposable serait constituée par la valeur du patrimoine immobilier net de l’endettement y afférent, après application d’un abattement forfaitaire de 50 000 € sur la résidence principale. Cette assiette donnerait lieu à une imposition au taux de 1 % jusqu’au seuil actuellement retenu pour l’IFI, fixé à 1,3 million d’euros, puis de 1,5 % pour la fraction excédentaire. Les ressources ainsi dégagées seraient ensuite réparties entre l’État et les collectivités, par l’entremise d’un mécanisme de péréquation. Voir, BERRARD (G.), TRANNOY (A.), « Un impôt immobilier tout en un : rendement, progressivité et rentabilité », Revue de l’OFCE, 2019, p. 177-224. 105 CPO, Corriger les principales distorsions de l’imposition du patrimoine, décembre 2025, p. 178, 226 p. 106 WASMER (E.), TRANNOY (A.), La grande réforme fiscale foncière, Institut des politiques publiques, 2023. Voir également, TRANNOY (A.), « Taxation foncière redistributive : une fondation macroéconomique du georgisme », Revue française d’économie, vol. 33, n° 1, 2018, p. 181-218
 
 <!-- p. 97 -->
-<!-- pied-page: - 97 - -->
 
 ### Encadré 15 – La réforme avortée de la taxe départementale sur le revenu
 
 L’article 56 de la loi n° 90-669 du 30 juillet 1990 relative à la révision des valeurs cadastrales avait institué une taxe départementale sur le revenu, issu d'un amendement parlementaire déposé en première lecture par le groupe socialiste devant l'Assemblée nationale, dont le dispositif avait été validé par le Conseil constitutionnel (décision n° 90-277 DC du 25 juillet 1990). Cette taxe, assise sur les revenus pris en compte pour le calcul de l’impôt sur le revenu et dont le taux devait être voté chaque année par les conseils généraux, n’a toutefois jamais été appliquée. La loi du 16 juillet 1992 en a suspendu l’entrée en vigueur. Dans son rapport de 2010 sur la fiscalité locale, le CPO a mis en évidence plusieurs difficultés expliquant cet abandon : l’ampleur des transferts de charges entre contribuables et territoires, l’élargissement significatif du nombre de contribuables locaux (environ trois millions supplémentaires selon les simulations de l’époque), la forte variabilité d’une assiette fondée sur le revenu pour les collectivités territoriales, ainsi que les risques de concurrence fiscale et de mobilité résidentielle des ménages les plus aisés. Toutefois, un tel dispositif de modulation appellerait au moins deux séries d’interrogations juridiques. D’une part, le juge constitutionnel pourrait-il être conduit à refuser à un impôt additionnel, assis sur le revenu national, le qualificatif même d’« impôt local » ? Une démonstration aisée permettrait toutefois d’établir que le mécanisme envisagé ne saurait être assimilé à l’impôt sur le revenu. Il pourrait s’agir, par exemple, lors, d’un prélèvement juridiquement distinct, qui, sans se confondre avec celui-ci, en reprendrait, pour les besoins de son assiette ou de son calcul, tout ou partie des éléments constitutifs. D’autre part, ne comporterait-il pas le risque de méconnaître non seulement le principe d’égalité devant l’impôt, mais encore celui d’égalité devant les charges publiques ? La modulation territoriale pourrait, en première analyse, introduire une hétérogénéité de traitement entre contribuables placés, au regard de la loi fiscale, dans des situations comparables. À défaut d’un mécanisme d’égalisation, deux foyers de même revenu supporteraient des charges différentes selon leur domicile fiscal, ce qui heurterait la lisibilité de l’impôt sur le revenu, dont la progressivité est pensée à l’échelle de la Nation. La localisation géographique d’une matière imposable aussi étroitement liée à une logique de progressivité, combinée avec la reconnaissance aux collectivités d’un pouvoir autonome de taux et d’assiette, introduirait une divergence manifeste avec la nature même de l’impôt sur le revenu. Le risque serait alors de méconnaître non seulement le principe d’égalité devant l’impôt, mais aussi celui d’égalité devant les charges publiques. Il convient, enfin, de s’interroger sur l’échelle pertinente de la taxation et, par voie de conséquence, sur la strate territoriale appelée à en être affectataire. L’échelon communal doit, à cet égard, être écarté ; demeurent alors à considérer les niveaux départemental et régional, dont l’examen s’impose. La modulation locale de l’impôt sur le revenu semble se heurter à une série d’obstacles. Une fraction substantielle des foyers serait non assujettie et, parmi les assujettis, l’effort se concentrerait sur un nombre réduit de contribuables. Paris compte presque autant de foyers fiscaux que le Nord (cf. chiffres infra), mais son IR net annuel moyen à payer est environ cinq fois plus élevé. Le même effet apparaît avec les Hauts-de-Seine ou les Yvelines, très au-dessus de la plupart des autres départements. L’examen de la répartition départementale des foyers fiscaux redevables de l’impôt sur le revenu et du montant net acquitté fait ainsi apparaître une géographie territoriale de la capacité contributive. En 2023, sur un total de 40,9 millions de foyers imposables pour un produit net de 82,7 Md€, l’impôt se concentre avec une intensité particulière dans les espaces métropolitains les plus dynamiques. La prééminence de Paris est à cet égard remarquable : avec 1,489 millions de foyers fiscaux, le département fournit à lui seul près de 11,6 Md€. Cette polarisation se prolonge dans les départements franciliens les plus favorisés, tels que les Hauts-de-Seine, où 965 000 foyers acquittent plus de 6,1 Md€, ou encore les Yvelines, dont 828 000 contribuables versent près de 3,8 Md€. À distance de ce noyau se situent les grandes métropoles régionales — le Rhône, les Bouches-du-Rhône ou la Gironde — qui constituent des pôles contributifs secondaires, reflet de leur dynamisme économique. À l’inverse, dans de nombreux départements ruraux ou faiblement urbanisés, tels que la Creuse ou la Lozère, le produit fiscal demeure modeste, révélant une base économique plus étroite et des revenus moyens plus faibles. Sur la carte suivante, un indice mesure, en base 100, la contribution d’un département à l’impôt sur le revenu, rapportée à son poids démographique : il permet d’identifier les territoires qui contribuent plus ou moins que leur part dans la population nationale. La quasi-totalité des départements présentent un indice inférieur à 100, tandis qu’un nombre restreint de territoires tire fortement la moyenne nationale vers le haut. Le phénomène est particulièrement marqué à Paris, dont l’indice atteint 458, puis dans les départements franciliens les plus favorisés, notamment les Hauts-de-Seine (309) et les Yvelines (210). À l’opposé, plusieurs départements métropolitains ruraux ou moins favorisés affichent une contribution relative faible, notamment la Creuse (37), l’Ariège et la Lozère (43), l’Aveyron (46), la Haute-Loire (47), le Cantal (48) ou les Hautes-Pyrénées (49).
 
 <!-- p. 98 -->
-<!-- pied-page: - 98 - -->
 
 ### Figure 11 – Indice de contribution à l’impôt sur le revenu rapporté au poids démographique
 
 Source : Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique – DGFiP et INSEE (données démographiques) ; calcul rapporteurs. Lecture : Un indice de 100 signifie que le département contribue à l’IR dans les mêmes proportions que son poids dans la population nationale. Un indice supérieur à 100 indique une contribution fiscale plus forte que son poids démographique. Un indice inférieur à 100 indique une contribution fiscale plus faible que son poids démographique. L’examen de la répartition régionale de l’impôt sur le revenu confirme, à une échelle plus large, les contrastes observés au niveau départemental, mettant en avant des concentrations territoriales. L’Île-de-France regroupe environ 19 % des redevables ici recensés, mais, si l’on rapporte ce nombre à son montant moyen d’impôt, elle représente près de 38 % de la charge totale estimée. Elle se distingue très nettement des autres régions avec un montant moyen de 4000 €, contre 1400 à 2100 € ailleurs. En outre, dans toutes les régions, le premier décile acquitte un montant nul ou négatif. À l’inverse, le dernier décile supporte des montants très élevés : de 10,5 k€ à 16,0 k€ dans la plupart des régions, et 28,9 k€ en Île-de-France. Autrement dit, le bas de la distribution ne contribue pratiquement pas à l’impôt, tandis que le haut de la distribution en porte l’essentiel.
 
 <!-- p. 99 -->
-<!-- pied-page: - 99 - -->
 
 ### Figure 12 – Répartition par région du montant moyen de l’impôt et montant du décile 10 du RFR (en milliers d’euros)
 
 Source : Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique- DGFiP. Données issues de la 6ème émission des revenus 2023 ; calcul rapporteurs. Une telle situation appellerait nécessairement la mise en œuvre d’une péréquation financière d’ampleur, destinée à en corriger les effets. Mais cette péréquation, par son intensité même, viendrait neutraliser l’intérêt même d’une imposition additionnelle locale — tel pourrait être le cas, par exemple, d’une taxation départementale adossée à l’impôt sur le revenu. De même, l’étroitesse de certaines bases locales contraindrait mécaniquement à des relèvements de taux d’une ampleur notable afin d’assurer un rendement significatif ; toutefois, d’un point de vue strictement technique, rien ne ferait obstacle à ce que l’État réduise l’IR ou la TVA, diminue corrélativement la fraction d’impôt national attribuée aux régions, et ouvre à celles-ci la possibilité de lever un impôt régional sur le revenu. Par ailleurs, la logique même de l’IR — impôt par essence personnel et progressif — serait difficilement conciliable avec une dévolution de taux à des collectivités en concurrence fiscale. Les territoires les mieux dotés pourraient baisser leur surtaxe pour attirer des ménages à hauts revenus, tandis que les autres seraient conduits à la relever pour équilibrer leur budget : l’inégalité territoriale en serait accrue. À cette difficulté s’ajoute la volatilité de l’assiette de l’impôt sur le revenu, étroitement liée aux cycles économiques et à l’évolution des revenus. Si une part de cet impôt était territorialisée, les recettes locales pourraient manquer de prévisibilité et perdre le caractère de stabilité financière (croissance faible en bas de cycle, croissance très forte en haut de cycle) traditionnellement attendu de la fiscalité locale, quand bien même cette exigence se trouverait déjà mise en défaut par les impositions transférées aux départements et aux régions, dont le rendement suit, lui aussi, les variations du cycle économique. Du reste, le transfert d’un impôt de nature progressive, dont le produit connaît une croissance tendanciellement supérieure à celle du produit intérieur brut, apparaît peu opportun dans un contexte où l’État assume actuellement, en première ligne, la gestion des crises ainsi que la charge du redressement des finances publiques.
 
 <!-- p. 100 -->
-<!-- pied-page: - 100 - -->
 
 Au total, l’introduction d’une possibilité de modulation de l’impôt sur le revenu (IR) au niveau local apparaît peu pertinente.
 
@@ -2302,7 +2172,6 @@ L’hypothèse d’un partage de la CSG a été évoquée pour la première fois
 [^107]: 107 https://www.vie-publique.fr/files/rapport/pdf/004001812.pdf 108 Eric Woerth, Décentralisation : Le temps de la confiance, rapport au Président de la République, mai 2024, p. 64.
 
 <!-- p. 101 -->
-<!-- pied-page: - 101 - -->
 
 ### Encadré 16 – La possibilité juridique d’une affectation de contribution sociale généralisée
 
@@ -2313,7 +2182,6 @@ Aucun principe, non plus qu’aucune règle de valeur constitutionnelle ou organ
 [^109]: 109 CC, 18 juillet 2001, n° 2001-447 DC, Loi relative à la prise en charge de la perte d'autonomie des personnes âgées et à l'allocation personnalisée d'autonomie. 110 Pour chacun de ces options, la part départementale de la CSG pourrait être isolée au sein d’un budget annexe, permettant d’affecter explicitement les ressources correspondantes et d’organiser la contraction des recettes et des dépenses, en lien avec une réflexion sur les charges et les coûts pertinents pour la péréquation.
 
 <!-- p. 102 -->
-<!-- pied-page: - 102 - -->
 
 L’instauration d’un plafond serait inévitable ; mais l’expérience des DMTO ou de la taxe sur les cartes grises (TCIV) montre que de tels plafonds tendent à être rapidement atteints, limitant en pratique la portée de l’autonomie ainsi reconnue. - En troisième lieu, pourrait être envisagée la création ex nihilo d’une contribution locale synthétisant les propriétés de la CSG — assiette large, taux proportionnel — et que l’on qualifierait, par commodité, de « CSG locale ». Une telle voie supposerait toutefois une recomposition d’ensemble de l’architecture des prélèvements obligatoires, dont les effets excéderaient la seule question du financement départemental. En dehors des interrogations juridiques susceptibles d’affleurer111, la capacité de ce transfert à résoudre les difficultés structurelles des finances départementales doit être appréciée avec prudence. D’une part, si le produit de la CSG, adossé notamment à la masse salariale, paraît offrir une évolution moins heurtée que celle des DMTO, il ne saurait être regardé comme apportant, à lui seul, une réponse complète à l’effet de ciseaux affectant les finances départementales. Son rendement demeure en effet sensible à la conjoncture économique, tandis que les allocations individuelles de solidarité obéissent à une dynamique propre, souvent plus rigide et potentiellement contracyclique. La substitution d’une fraction de CSG aux DMTO pourrait ainsi atténuer le décalage entre ressources et charges, sans garantir sa résorption durable.
 
@@ -2322,7 +2190,6 @@ La territorialisation de la CSG ou, plus largement, de son assiette se heurterai
 [^111]: 111 Deux points peuvent retenir plus particulièrement notre attention. D’une part, l’existence d’un éventuel déséquilibre dans l’économie générale du couple IR/CSG, dès lors que des affectataires tiers disposeraient de la faculté de majorer le produit de la CSG, ce qui conduirait à une imposition « globale » des revenus — notamment du travail — présentant un degré de progressivité amoindri. D’autre part, la transformation de la CSG en un impôt à « double commande », assorti de centimes additionnels départementaux, serait susceptible d’entraîner une rupture du principe d’égalité devant les charges publiques en créant des disparités manifestes entre redevables, dès lors que ces contributions n’auraient plus pour finalité commune la mise en œuvre du « principe de solidarité nationale ».
 
 <!-- p. 103 -->
-<!-- pied-page: - 103 - -->
 
 ### Figure 13 – Répartition du produit de la CSG assise sur les revenus d’activités au regard des dépenses d’aide sociale (2024)
 
@@ -2331,7 +2198,6 @@ Source : DREES, enquête Aide sociale, 2024 ; calcul rapporteurs.
 Le transfert d’un point de CSG aux départements ne corrigerait pas les inégalités territoriales. Dans 62 départements sur 92, un point de CSG couvrirait moins de 20 % des dépenses sociales. Autrement dit, dans les deux tiers du pays, cette recette ne financerait même pas un euro sur cinq de dépense sociale. Et dans 31 départements, elle couvrirait moins de 15 %. À l’autre extrémité, seuls quelques territoires très favorisés sortiraient véritablement gagnants du mécanisme. Paris recevrait 1 094 M€, soit 74 % de ses dépenses sociales couvertes., les Hauts-de-Seine, 680 M€, soit 75 %. À l’inverse, le Nord ne couvrirait que 16 %, le Pas-de-Calais 12 %, l’Aisne 10 %, l’Aude 8 %, les Ardennes 9 %, le Gard 11 %. En définitive, la territorialisation d’un prélèvement universel ne supprimerait pas la difficulté : elle la déplacerait, et peut-être même l’aggraverait. Si la CSG suit les revenus, elle reflètera nécessairement leur inégale répartition territoriale. Or les besoins sociaux, loin de se distribuer selon la même géographie, obéissent souvent à une logique inverse. Certains départements pourraient ainsi subir une double peine : une assiette de CSG relativement étroite, parce que le tissu économique y est plus fragile, et des charges sociales élevées, parce que les besoins de solidarité y sont plus intenses. Le temps passant, cet écart pourrait encore se creuser sous l’effet cumulé du vieillissement de la population et de l’appauvrissement relatif de certaines bases économiques locales.
 
 <!-- p. 104 -->
-<!-- pied-page: - 104 - -->
 
 ### Figure 14 – Simulation de l’incidence du transfert d’un point de CSG (2024)
 
@@ -2340,7 +2206,6 @@ Source : DREES, enquête Aide sociale, 2024 ; calcul des rapporteurs. Une telle 
 [^112]: 112 Source : https://www.cnsa.fr/sites/default/files/2025-06/PUB-CNSA_CC25-ACCESS.pdf 113 La loi de financement de la sécurité sociale (LFSS) pour 2026 procède à une majoration de 1,4 point de la CSG sur les revenus, par l’instauration d’une « contribution financière pour l’autonomie » spécifiquement affectée à la branche correspondante de la Sécurité sociale. Le taux de droit commun de la CSG se trouve ainsi porté de 9,2% à 10,6 %, tandis que le niveau global des prélèvements sociaux s’établit désormais à 18,6 %, contre 17,2 % auparavant ; le maintien, à titre dérogatoire, du taux de 9,2 % n’en atténue que marginalement la portée. Dans le même mouvement, le prélèvement forfaitaire unique — ou « flat tax » — se trouve mécaniquement relevé : composé de 12,8 % au titre de l’impôt sur le revenu et de 18,6 % de prélèvements sociaux, il atteint désormais 31,4 %, contre 30 % antérieurement. On rappellera, pour mémoire, que la contribution pour le remboursement de la dette sociale (CRDS) demeure fixée à 0,5 %, tandis que le prélèvement de solidarité (PS) s’élève à 7,5 %.
 
 <!-- p. 105 -->
-<!-- pied-page: - 105 - -->
 
 ### Encadré 17 – Le versement mobilité, l’exemple d’un prélèvement patronal territorialisé assis sur la masse salariale
 
@@ -2358,7 +2223,6 @@ L’hypothèse d’un prélèvement patronal territorialisé assis sur la masse 
 À la suite de la suppression de la taxe d’habitation sur les résidences principales, le débat public a vu émerger diverses propositions tendant à l’instauration d’un impôt local à vocation universelle, fondé sur la qualité de résident. Si le rapport Richard-Bur de
 
 <!-- p. 106 -->
-<!-- pied-page: - 106 - -->
 
 2018114 comme le rapport Woerth de 2024 écartent cette hypothèse, le premier lui consacre un développement chiffré, dont les principaux enseignements sont repris dans l’encadré suivant.
 
@@ -2375,7 +2239,6 @@ Afin d’assurer la neutralité de cette contribution nouvelle, il était envisa
 [^114]: 114 Alain Richard, Richard Bur, Rapport sur la refonte de la fiscalité locale, mai 2018, p. 153. 115 F. Rebsamen, « Pour une contribution locale universelle », Le Monde, 5 février 2020, p. 27. Voir également, Ouest-France, Entretien du 26 avril 2025. 116 Commission des finances, de l'économie générale et du contrôle budgétaire, Audition de MM. David Lisnard, président et André Laignel, vice-président de l’Association des Maires de France et des présidents d’intercommunalité (AMF), 13 mars 2024, Compte rendu de réunion. 117 Assemblée nationale, Question écrite n° 2105, publication de la réponse au Journal Officiel du 15 avril 2025, p. 2739.
 
 <!-- p. 107 -->
-<!-- pied-page: - 107 - -->
 
 ### o En premier lieu, une assiette forfaitaire : elle consisterait à définir un fait
 
@@ -2396,7 +2259,6 @@ avantages de chaque assiette : au foncier, l’ancrage ; au revenu, l’équité
 -comment prévenir l’empilement de plusieurs pouvoirs de taux concurrents sur le foncier bâti dans l’hypothèse où un tel scénario serait envisagé ? La cohérence de l’édifice fiscal rend préférable de limiter le nombre d’autorités habilitées à moduler les taux, afin d’éviter les superpositions et les conflits de compétences.
 
 <!-- p. 108 -->
-<!-- pied-page: - 108 - -->
 
 Au terme de la présente étude, trois orientations semblent pouvoir être esquissées. La première approche consisterait à instituer une capitation forfaitaire universelle, d’un montant limité et conçue, autant que possible, sans charge nette supplémentaire pour les ménages. Cette capitation pourrait être assortie d’une modulation familiale. La modulation serait uniformisée au niveau national, tout en laissant aux collectivités la faculté d’appliquer un coefficient additionnel. Le recours au forfait ne conduirait toutefois pas nécessairement à une imposition uniforme. Une modulation progressive l’éloignerait ainsi du modèle de la poll tax britannique. Cette option permettrait de recréer une relation fiscale directe entre la collectivité et les ménages, indépendamment de la consommation effective des services publics. S’agissant de la capitation forfaitaire, force est de constater que cette technique d’imposition s’est, pour l’essentiel, effacée des systèmes fiscaux contemporains ; elle n’y subsiste plus qu’à titre résiduel, après avoir, au surplus, rencontré dans plusieurs États européens des fortunes diverses. Au plan académique, elle fait l’objet de critiques convergentes.
 
@@ -2413,7 +2275,6 @@ Une seconde approche consisterait à rétablir la taxation des résidences princ
 L’hypothèse d’une refacturation de la taxe foncière sur les propriétés bâties au preneur procède d’une idée simple : reconnaître au propriétaire la faculté de transférer, par le jeu du contrat, la charge effective d’une partie de l’imposition au locataire.
 
 <!-- p. 109 -->
-<!-- pied-page: - 109 - -->
 
 Une telle technique est utilisée dans le régime de la Council Tax au Royaume-Uni, de l’Arnona en Israël, de l’ancienne taxe d'habitation sur les résidences principales en France (ainsi que les locaux commerciaux assujettis à la TFPB ou les baux ruraux à la TFPNB), ou encore de la Grundsteuer, susceptible d’être incluse dans les charges locatives en Allemagne, au Danemark et en Autriche. Dans ces systèmes, la dissociation juridique entre le redevable légal et le débiteur économique de l’impôt s’opère sans difficulté majeure.
 
@@ -2430,7 +2291,6 @@ Proposition n° 3. — Si l’hypothèse de l’instauration d’un impôt rési
 Indépendamment de la question de savoir si le financement des compétences sociales décentralisées aux départements, par essence rigides et d’inspiration nationale, doit être ou non assuré par des transferts de prélèvements obligatoires, il importe de considérer conjointement les deux déséquilibres structurels qui affectent les DMTO : d’une part, leur sensibilité aiguë aux fluctuations conjoncturelles ; d’autre part, la profonde disparité de leur répartition territoriale. Trois voies pourraient, dès lors, être envisagées.
 
 <!-- p. 110 -->
-<!-- pied-page: - 110 - -->
 
 La première, plus ambitieuse, consisterait à affecter aux départements une quote-part de X % du produit net d’un panier d’impositions nationales — TVA, TICPE, DMTO et TSCA — et cette masse serait ensuite répartie entre affectataires selon une clé légale fondée sur des assiettes territorialisées à déterminer118 dans la limite d’un plancher correspondant aux droits à compensation dus à chaque département. Dès lors que la loi affecte aux départements une fraction d’impositions identifiées et que la répartition entre eux est elle-même fixée par une clé légale adossée à des éléments territorialisés, le dispositif demeure rattaché au produit d’impositions de toutes natures et peut continuer à relever de la catégorie des ressources propres au sens de l’article L.O. 1114-2 du CGCT, conformément à la jurisprudence relative à l’article 72-2 de la Constitution et à sa mise en œuvre organique. Une seconde méthode, plus ciblée, s’organiserait en deux temps : d’une part, la moitié du produit des DMTO perçu par chaque département serait mutualisée et redistribuée dans le cadre d’un mécanisme national de péréquation reposant sur des critères objectivés de ressources et de charges ; d’autre part, la dynamique résiduelle, demeurant territorialisée, ferait l’objet d’un lissage fondé sur une moyenne triennale glissante, afin d’en atténuer la volatilité. La péréquation devra toutefois demeurer partielle afin que le dispositif conserve un ancrage identifiable dans une ressource fiscalement localisée, conformément à la lecture combinée de l’article 72-2, de la loi organique et de la jurisprudence sur la qualification des ressources propres. Dans le cas contraire où la mutualisation absorberait l’essentiel du produit, le lien avec l’assiette locale deviendrait trop ténu. Enfin, une troisième voie, plus radicale dans son principe mais plus simple dans sa mise en œuvre, consisterait à procéder à une recentralisation des DMTO, dans la limite des planchers organiques d’autonomie financière. En 2023, les départements disposaient de 54,9 Md€ de ressources propres sur un total de 74,1 Md€, soit un ratio de 74,1 %, alors même que le plancher organique de référence s’établit à 58,6 %, laissant apparaître, à périmètre constant, une marge d’environ 11,5 Md€. Une telle recentralisation pourrait être compensée par l’attribution d’une dotation indexée, répartie selon des critères objectifs de ressources et de charges. Ainsi, ces trois options pourraient être étudiées, chacune selon une logique distincte. La première repose sur une conciliation entre nationalisation de la masse et territorialisation de la répartition. La deuxième procède d’une correction des déséquilibres d’un impôt localement assis mais excessivement instable. La troisième assume une clarification : lorsque la ressource fiscale ne remplit plus correctement sa fonction, il peut être préférable de lui substituer un mécanisme budgétaire explicite. Proposition n° 4. —.  Engager une réforme d’ensemble du financement des compétences sociales départementales, afin de corriger les déséquilibres structurels des droits de mutation à titre onéreux (DMTO), marqués à la fois par une forte volatilité conjoncturelle et par une répartition territoriale inégale.
 
@@ -2439,14 +2299,12 @@ La première, plus ambitieuse, consisterait à affecter aux départements une qu
 [^118]: 118 Au moyen d’indices légaux plutôt que par la seule comptabilité d’encaissement ; par exemple, un indice de consommation territorial, en s’inspirant du modèle espagnol. La loi espagnole n° 22/2009 du 18 décembre 2009 retient une logique de territorialisation synthétique des impôts partagés. S’agissant de la TVA, l’article 35 fixe le principe de la cession de 50 % du rendement aux communautés autonomes de régime commun et prévoit sa répartition selon un indice de consommation « territorial », certifié par l'Institut national de la statistique (cf. Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias.)
 
 <!-- p. 111 -->
-<!-- pied-page: - 111 - -->
 
 Le renforcement des parts péréquatrices de la DGF fait l’objet de propositions récurrentes depuis de nombreuses années, compte tenu de l’importance des dotations historiques figées ou semi-figées, nonobstant leur diminution progressive au profit des dotations péréquatrices. En outre, l’abondement des parts péréquatrices s’effectue par écrêtement de la part forfaitaire, ce qui est susceptible de poser désormais un enjeu d’équité. En effet, cet écrêtement n’affecte pas les collectivités dont la DGF a déjà été réduite à zéro telle que la Ville de Paris et d’autres collectivités de l’ouest parisien, se reportant par conséquent sur les autres collectivités bénéficiaires. Parmi les pistes d’évolution envisagées par la Cour des comptes dans son rapport sur la DGF en 2024119, figure le remplacement intégral des dotations forfaitaires des communes et des départements et de la dotation de compensation des intercommunalités par les dotations de péréquation. Toutefois, cette piste conduirait à recentrer uniquement la DGF sur un mécanisme de péréquation. Or la DGF vise à permettre aux collectivités de pouvoir faire face aux dépenses qu’elles supportent, à la fois pour la mise en œuvre des missions relevant du champ de leurs compétences décentralisées mais également dans les missions qu’elles réalisent pour le compte de l’Etat. A cet égard, la proposition formulée par la Cour des comptes, dans son rapport de 2024 et réitérée en 2026120, visant à la création d’une DGF à deux étages avec une dotation cible présentant le caractère d’une dotation universelle, et des dotations péréquatrices plus ciblées, s’avère plus intéressante. Une telle dotation cible, versée en fonction d’un seuil minimal de richesse à atteindre - défini par exemple en référence au moins à la moyenne ou à la médiane nationale du potentiel financier pour les communes et départements ou fiscal pour les EPCI, hors DGF - permettrait en effet de maintenir le lien entre l’Etat et les collectivités dans une ressource libre d’emploi. S’agissant de la part péréquatrice de la DGF, la Cour des comptes préconise dans ses rapports précités de 2024 et 2026, et selon un scénario ambitieux, de la refondre également intégralement en concentrant son éligibilité sur quelques critères définis en fonction des caractéristiques de la population (revenu par habitant notamment) et des territoires (densité de population) ainsi que, pour les départements, des charges assumées (bénéficiaires des prestations d’aide sociale, nombre de collégiens, longueur de voierie). Suivant un scénario minimal et sans bouleverser l’architecture actuelle de la part péréquatrice de la DGF, la réforme de la part péréquatrice devrait conduire - à tout le moins - à différents ajustements permettant d’en renforcer l’efficacité. La réforme de la DNP, dont la suppression est préconisée par la Cour des comptes en raison de son manque de lisibilité et de sa faible efficacité, pourrait conduire à en réaffecter les montants au sein de la fraction « cible » de la DSR ou de la DSU. Une réforme de la fraction « péréquation » de la DSR pourrait dans le même temps être engagée au profit de la dotation cible de la DSR. Ces ajustements conduiraient alors à une meilleure lisibilité de la péréquation à condition qu’elle soit préalablement augmentée, pour en assurer le financement, via un abondement ou un gage adossé aux variables d’ajustement du bloc communal en vue d’en favoriser l’acceptabilité. Enfin, chaque année, il peut être constaté qu’aucune intercommunalité n’a choisi de percevoir, en lieu et place des communes qui en sont membres, les montants dont elles bénéficient au titre de la DGF et de répartir la DGF à son niveau selon des modalités dérogatoires. Ce constat pourrait conduire à relancer les réflexions sur la mise en place d’une DGF « locale » calculée au niveau intercommunal, ainsi que le préconisait déjà le rapport de la députée Christine Pirès-Beaune121, afin de mieux prendre en compte la réalité des territoires et de tendre à une répartition plus efficace de la ressource entre les communes membres d’un EPCI. Toutefois, cette proposition ne fait pas l’unanimité au sein des associations d’élus. Dans son rapport sur la dotation globale de fonctionnement, la Cour des comptes relevait à cet égard qu’« Intercommunalités de France et France urbaine y sont favorables, mais l’AMF y est hostile. »122 Deux pistes alternatives peuvent alors être explorées. Une première piste consisterait à assouplir les règles d’unanimité ou de majorité requises pour le recours à un tel dispositif. Toutefois, il convient de ne pas contrevenir aux principes de libre administration et de non tutelle d’une collectivité sur une autre. La seconde piste pourrait consister en une bonification de la DGF en vue d’inciter financièrement à la mutualisation des dotations au niveau des intercommunalités et de favoriser une répartition de ces dotations au sein des ensembles intercommunaux au plus près des particularités et des besoins des territoires, ainsi que le préconise la Cour des comptes dans son même rapport de 2024. De manière générale, un travail de sensibilisation des nouveaux exécutifs locaux sur ces dispositifs dérogatoires pourrait être mené.
 
 [^119]: 119 Cour des comptes, La dotation globale de fonctionnement, octobre 2024 ; L’évolution de la répartition des impôts locaux entre entreprises et ménages et de la (dé)territorialisation de l’impôt op. cit. ; Rapport annuel sur les finances publiques locales, fascicule 2, octobre 2025. 120 Cour des comptes, Rapport public annuel, 2026
 
 <!-- p. 112 -->
-<!-- pied-page: - 112 - -->
 
 ### Encadré 21 – Les pistes de réforme des indicateurs financiers
 
@@ -2455,7 +2313,6 @@ Plusieurs limites affectent les indicateurs utilisés pour le calcul des dotatio
 [^121]: 121 Rapport de Madame la députée Pirès-Beaune, Pour une dotation globale de fonctionnement équitable et transparente : Osons la réforme, 2015. 122 Rapport de la Cour des comptes sur la DGF, 2024, page 132.
 
 <!-- p. 113 -->
-<!-- pied-page: - 113 - -->
 
 #### 5.3.3. Les volumes de certains mécanismes péréquateurs pourraient être significativement relevés afin de renforcer leur efficacité redistributive
 
@@ -2464,7 +2321,6 @@ Le relèvement des plafonds de la péréquation horizontale pourrait constituer 
 [^123]: 123 Montant calculé à partir des RFA 2022 utilisées pour la répartition du FPIC 2024. 124 Rapport d'information n° 73, Pour un fonds de péréquation des ressources intercommunales et communales plus proche des réalités locales, déposé le 20 octobre 2021
 
 <!-- p. 114 -->
-<!-- pied-page: - 114 - -->
 
 En second lieu, la convergence des mécanismes de péréquation sur l’intégralité des recettes perçues mérite d’être soulevée. En effet, il convient de rappeler que préexistait un fonds national de péréquation de la CVAE des départements (60 M€ par an), par la suite supprimé avec la perte de cette fiscalité. Par conséquent, la mise en œuvre d’un mécanisme sur la fraction de TVA dont bénéficient les départements pourrait constituer une étape préalable importante à la mise en place d’un mécanisme global de solidarité péréquateur pour les départements afin de corriger les inégalités territoriales. Suivant le même raisonnement et conformément aux recommandations formulées par la Cour des Comptes dans son rapport public annuel de 2026125, l’unique dispositif de péréquation régional (le FSR) mériterait d’être renforcé pour en faire bénéficier des régions moins favorisées que la Corse, telle que l’Occitanie par exemple, seule région selon la Cour à cumuler un potentiel financier et un revenu moyen par habitant inférieurs aux médianes nationales. Cette piste peut à cet égard être appréhendée comme une alternative à la solution d’une répartition péréquatrice des fractions de TVA versées actuellement aux régions selon des critères historiques (cf. infra). Proposition n° 6 —.  AAbonder les mécanismes de péréquation horizontale, notamment le FPIC et le FSR, afin d’en accroître l’effet redistributif.
 
@@ -2475,14 +2331,12 @@ Une fois posés les constats relatifs aux difficultés d’allocation de la ress
 [^125]: 125 Cour des comptes, rapport public annuel 2026, p. 493.
 
 <!-- p. 115 -->
-<!-- pied-page: - 115 - -->
 
 ### Encadré 22 – La TVA au cœur de la péréquation financière allemande
 
 [^126]: 126 Cour des comptes, La dotation globale de fonctionnement, octobre 2024 ; L’évolution de la répartition des impôts locaux entre entreprises et ménages et de la (dé)territorialisation de l’impôt op. cit. ; Rapport annuel sur les finances publiques locales, fascicule 2, octobre 2025.
 
 <!-- p. 116 -->
-<!-- pied-page: - 116 - -->
 
 L’organisation administrative allemande se distingue profondément du modèle français. Les trois échelons que sont le Bund, les Länder et les Gemeinden reposent sur une autonomie de rang constitutionnel (voir, articles 106 et 107 de la Loi fondamentale) qui en fixe les principes directeurs, en déterminant les règles générales de répartition de cette ressource entre les différents niveaux de l’organisation fédérale., notamment sur les plans budgétaire et financier, et en garantissant aux entités fédérées une indépendance fonctionnelle à l’égard du pouvoir central. À côté des impositions propres à chaque niveau existent des impôts dits « communs », dont le produit est réparti en fonction des besoins respectifs des différents échelons. Cette répartition peut être opérée de manière forfaitaire — à l’instar de l’impôt sur le revenu — ou selon un mécanisme de péréquation. Celui-ci procède à la fois d’une logique verticale, entre les trois niveaux d’administration, et horizontale, entre les seize Länder, en organisant un rééquilibrage entre les entités les mieux dotées et celles qui le sont moins, le Bund pouvant, en outre, intervenir par l’octroi de ressources complémentaires. Seul impôt « commun » dont la répartition est directement soumise aux règles de la péréquation, la TVA affectée au secteur local est répartie, pour les trois quarts, entre les Länder selon un critère démographique, fondé sur le nombre d’habitants. Le solde est, quant à lui, orienté vers les Länder dont la capacité financière se situe en deçà de la moyenne nationale, afin d’opérer un premier nivellement des ressources. Au terme de ce mécanisme, il est entendu qu’aucun Land ne doit présenter une capacité financière par habitant inférieure à 92 % de la moyenne constatée pour l’ensemble des Länder. Selon le CPO127 en 2021, cinq Länder percevaient, avant péréquation, une part de TVA inférieure à leur niveau de ressources théorique, tandis que onze d’entre eux relevaient de la catégorie des Länder
 
@@ -2500,19 +2354,16 @@ Les grandes réformes de la fiscalité locale ont été conçues sous une contra
 [^127]: 127 CPO, La comparaison internationale des systèmes de taxe sur la valeur ajoutée (TVA), novembre 2022, 118 p.
 
 <!-- p. 117 -->
-<!-- pied-page: - 117 - -->
 
 Dans un premier registre, à l’occasion de la suppression de la taxe professionnelle et de la création de la contribution économique territoriale (CET), le législateur a entendu garantir la préservation des ressources des collectivités locales. L’article 78 de la loi de finances pour 2010 a, à cette fin, institué un double mécanisme : d’une part, une dotation de compensation de la réforme de la taxe professionnelle (DCRTP) ; d’autre part, un fonds national de garantie individuelle des ressources (FNGIR). La DCRTP vise à assurer un niveau minimum de ressources pour chaque catégorie de collectivités. Son rôle était d’assurer que la suppression de l’ancien impôt ne se traduise pas, pour les collectivités concernées, par un effondrement immédiat de leurs ressources. Elle a donc été conçue comme un correctif destiné à compléter les recettes nouvelles lorsque celles-ci ne suffisaient pas à retrouver le niveau antérieur. D’une manière générale, il convient de constater que le montant des dotations compensant la suppression de la taxe professionnelle en 2011 (3,5 Md€ en 2024) a été faiblement réduit (- 47M€ en 2024 après – 15 M€ en 2023 et - 50 M€ en 2022) mais que ces dernières années cette minoration est plus substantielle (-487 M€ en 2025 et -527 M€ en 2026). Or la répartition de cet effort, assise sur les recettes réelles de fonctionnement, conduit à une extinction progressive de la contribution des collectivités les plus favorisées, faute de stocks résiduels à minorer. L’effort budgétaire, ainsi canalisé par ce vecteur, perd son caractère universel et concentre la charge sur un nombre décroissant d’acteurs. Le FNGIR vise à garantir aux collectivités perdantes une compensation intégrale des effets de la réforme. Son objet était d’assurer que les collectivités qui tiraient un avantage de la réforme reversent une part de ce gain afin de compenser celles qui, au contraire, subissaient une perte. Or ce calcul a été effectué une fois pour toutes, à partir d’une situation historique (l’exercice 2010), puis reconduit dans le temps (depuis 2011). Ainsi, une commune peut continuer à être prélevée au titre d’un niveau de richesse constaté il y a de nombreuses années, alors même que sa base économique a entre-temps décliné, parfois fortement. Le dispositif, qui devait neutraliser à enveloppe fermée la bascule d’un panier de ressources à un autre, cesse alors de correspondre à la réalité contributive des territoires. Ont alors été juxtaposés au mécanisme principal des dispositifs de soutien ciblés : prise en charge dégressive des pertes de fiscalité économique et, depuis 2021, appui budgétaire au bénéfice des collectivités dont le prélèvement FNGIR excède 2 % des recettes réelles de fonctionnement et qui ont perdu plus de 70 % de leurs bases de CFE ; près de 300 communes, principalement rurales, en bénéficient chaque année128. Dans un second registre, le coefficient correcteur, mis en place à l’occasion de la suppression de la taxe d’habitation sur les résidences principales, répond à la même philosophie de neutralité, mais selon une technique différente. La disparition de la THRP a été assortie, dès 2021, du transfert au profit des communes de la part départementale de la TFPB. Cette substitution de ressources, dont le législateur a entendu préserver l’équilibre, s’est accompagnée de l’instauration d’un coefficient correcteur (« Coco ») destiné à compenser, pour chaque commune, les excédents ou les déficits résultant du nouveau partage fiscal. Toutefois, l’architecture ainsi conçue révèle, à l’échelle nationale, une discordance structurelle : les prélèvements opérés sur les communes bénéficiant d’une surcompensation — qui atteignent 3,7 Md€ en 2025 — demeurent insuffisants pour couvrir les besoins de compensation des communes déficitaires, évalués la même année à 4,5 Md€. Pour assurer la neutralité financière d’ensemble, l’État intervient au moyen d’un abondement spécifique, prélevé sur une fraction des frais de gestion des impositions locales. Cet abondement de l’État, loin de demeurer marginal, s’inscrit dans une trajectoire nettement ascendante : de 581 M€ en 2021, il atteint 769 M€ en 2025, soit une progression proche de 24 %. Cette dynamique tient, d’une part, à l’évolution des modalités de calcul de la perte de THRP et, d’autre part, à la croissance démographique des communes sous-compensées129. En tout état de cause, ces dispositifs ne sont plus seulement anciens ; ils sont devenus inadaptés à leur objet. Leur faiblesse est de compenser encore, selon des clefs anciennes, des situations qui ne sont plus les mêmes. Une voie de réforme consisterait donc moins à corriger marginalement leurs effets les plus visibles qu’à assumer leur dépassement : extinction progressive des flux, redéploiement vers des outils fondés sur des critères contemporains, et cantonnement des aides exceptionnelles à des dispositifs temporaires, lisibles et explicitement calibrés. Proposition n° 8. — Engager une réflexion sur l’extinction progressive des dispositifs de compensation historique que constituent le FNGIR, la DCRTP et, à terme, le coefficient correcteur, dès lors qu’ils prolongent dans le temps des équilibres fiscaux anciens de moins en moins cohérents avec les charges et les ressources des collectivités locales.
 
 [^128]: 128 JO Sénat, Question écrite n°04887 – 17ème législature, Mise à jour du mode de calcul du fonds national de garantie individuelle des ressources.
 
 <!-- p. 118 -->
-<!-- pied-page: - 118 - -->
 
 [^129]: 129 Parmi les 34 939 communes, 50 % sont surcompensées, 30 % sous-compensées et 20 % neutres, sans flux financier. Cette distribution est structurellement pérenne : les coefficients correcteurs, fixés une fois pour toutes, ne sont pas révisés.
 
 <!-- p. 119 -->
-<!-- pied-page: - 119 - -->
 
 # CONCLUSION
 

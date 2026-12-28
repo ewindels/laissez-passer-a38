@@ -35,7 +35,6 @@ errata: []
 # SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -155,17 +154,18 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » du budget pluriannuel votés dans la loi n°2010-1645 de programmation des finances publiques pour la période 2011 à 2014 du 28 décembre 2010 (LPFP), en intégrant les conséquences du débat parlementaire sur le PLF 2011, ainsi que l’actualisation des transferts et mesures de périmètre pris en compte dans la LPFP.
 
-<!-- tableau id=p011-t424 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t424 pages=11 -->
+- **Unité** : (en millions d’euros)
+
 |  | LFI 2011 hors CAS Pensions | LPFP 2012 hors CAS Pensions | LPFP 2013 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 12 169 | 12 593 | 12 987 |
 | Plafond des crédits de paiement | 12 163 | 12 585 | 13 001 |
 <!-- /tableau -->
 
-#### 2012 / PLAFONDS DE LA MISSION
-
-<!-- tableau id=p011-t548 pages=11 unite="(en millions d’euros)" -->
-2012 / PLAFONDS DE LA MISSION
+<!-- tableau id=p011-t548 pages=11 -->
+- **Titre** : 2012 / PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | LPFP 2012 hors CAS Pensions | PLF 2012 au format LPFP (1) hors CAS Pensions | PLF 2012 (2) hors CAS Pensions | PLF 2012 |
 | --- | --- | --- | --- | --- |
@@ -217,10 +217,8 @@ Bien que ne couvrant pas la totalité des actions financées par la mission soli
 
 #### OBJECTIF : Améliorer l’accès à l’emploi et l’autonomie financière des bénéficiaires du RSA
 
-#### Indicateur 304-1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité au cours de l’année
-
 <!-- tableau id=p013-t332 pages=13 -->
-Indicateur 304-1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité au cours de l’année
+- **Titre** : Indicateur 304-1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité au cours de l’année
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 304) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -229,10 +227,8 @@ Indicateur 304-1.1 : Part des foyers allocataires du RSA sans emploi dont au moi
 
 #### OBJECTIF : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
 
-#### Indicateur 106-3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
-
 <!-- tableau id=p013-t469 pages=13 -->
-Indicateur 106-3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
+- **Titre** : Indicateur 106-3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 106) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -245,10 +241,8 @@ Indicateur 106-3.2 : Coût moyen par département des mesures de protection exer
 
 #### OBJECTIF : Accroître l’effectivité et la qualité des décisions prises au sein des MDPH
 
-#### Indicateur 157-1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
-
 <!-- tableau id=p013-t686 pages=13 -->
-Indicateur 157-1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
+- **Titre** : Indicateur 157-1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 157) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -449,10 +443,8 @@ Le programme « Lutte contre la pauvreté : revenu de solidarité active et exp�
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t254 pages=22 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -461,10 +453,8 @@ Le programme « Lutte contre la pauvreté : revenu de solidarité active et exp�
 | Total |  | 160 000 | 534 840 000 | 535 000 000 |  |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t400 pages=22 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -478,10 +468,8 @@ Le programme « Lutte contre la pauvreté : revenu de solidarité active et exp�
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -490,10 +478,8 @@ Le programme « Lutte contre la pauvreté : revenu de solidarité active et exp�
 | Total |  | 230 000 | 691 742 164 | 691 972 164 |  |
 <!-- /tableau -->
 
-#### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t401 pages=23 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -505,10 +491,8 @@ Le programme « Lutte contre la pauvreté : revenu de solidarité active et exp�
 <!-- p. 24 -->
 <!-- entete-page: 24 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p024-t237 pages=24 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -529,10 +513,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p025-t342 pages=25 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p025-t342 pages=25 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -555,10 +538,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p026-t236 pages=26 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -658,7 +639,7 @@ Le RSA est entré en vigueur sur l’ensemble du territoire métropolitain depui
 Le RSA s’appuie sur un barème unique garantissant aux personnes reprenant ou exerçant une activité dont les revenus sont limités une augmentation durable de leur revenu global. Le RSA complète ainsi les ressources du foyer pour les porter à un niveau de ressources garanti, qui dépend de deux facteurs : la situation familiale du foyer du bénéficiaire, d’une part, et ses ressources d’autre part. Les revenus d’activité ne viennent pas en déduction de la prestation de solidarité mais peuvent se cumuler à hauteur de 62% avec cette dernière. En outre, pour maximiser l’incitation financière à la reprise d’activité, les revenus professionnels se cumulent à 100% avec la prestation les trois premiers mois de la reprise d’emploi.
 
 <!-- tableau id=p030-t439 pages=30 -->
-Le tableau ci-après synthétise les paramètres du RSA généralisé :
+- **Titre** : Le tableau ci-après synthétise les paramètres du RSA généralisé :
 
 | Barème du RSA › Points de sortie du RSA | abattement de 38% des revenus d’activités (cumul à 62%) › En proportion par rapport au SMIC | abattement de 38% des revenus d’activités (cumul à 62%) › Personne seule sans enfant | abattement de 38% des revenus d’activités (cumul à 62%) › Couple avec deux enfants |
 | --- | --- | --- | --- |
@@ -725,7 +706,7 @@ Choix de la cible : l’un des objectifs de l’expérimentation du RSA était d
 #### INDICATEUR 1.2 : Part des foyers bénéficiaires du RSA en emploi dont les revenus sont supérieurs à 150% du montant forfaitaire
 
 <!-- tableau id=p033-t160 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,7 +720,7 @@ Les cibles 2011 - 2013 sont orientées à la hausse. Le phénomène de « non-re
 #### INDICATEUR 1.3 : Taux de sortie du RSA pour dépassement de ressources
 
 <!-- tableau id=p033-t386 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,10 +736,8 @@ Le nombre de sorties est comptabilisé par trimestre et une moyenne sur l’ann�
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p034-t221 pages=34 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -770,10 +749,8 @@ Le nombre de sorties est comptabilisé par trimestre et une moyenne sur l’ann�
 <!-- p. 35 -->
 <!-- entete-page: PLF 2012 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 35 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t173 pages=35 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -799,9 +776,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 0 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 491 071 |
 | + |  | 491 071 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. (3) : les 2,6 M€ d'engagements sur années antérieures non couverts par des paiements au 31 décembre 2010 correspondent à des restes à payer qui seront couverts en gestion 2011.
 
@@ -810,10 +787,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Revenu de solidarité active
-
 <!-- tableau id=p036-t207 pages=36 -->
-ACTION n° 01 : Revenu de solidarité active
+- **Titre** : ACTION n° 01 : Revenu de solidarité active
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -823,10 +798,8 @@ ACTION n° 01 : Revenu de solidarité active
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p036-t343 pages=36 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -950,10 +923,8 @@ La subvention État inscrite au programme 304 vient compléter les recettes de l
 <!-- p. 40 -->
 <!-- entete-page: 40 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### ACTION n° 02 : Expérimentation sociale et autres expériences en matière sociale et d’économie sociale
-
 <!-- tableau id=p040-t151 pages=40 -->
-ACTION n° 02 : Expérimentation sociale et autres expériences en matière sociale et d’économie sociale
+- **Titre** : ACTION n° 02 : Expérimentation sociale et autres expériences en matière sociale et d’économie sociale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -963,10 +934,8 @@ ACTION n° 02 : Expérimentation sociale et autres expériences en matière soci
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p040-t290 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -977,10 +946,8 @@ Les crédits de fonctionnement s’élèvent à 0,16 M€ (en AE = CP).
 
 Ils concernent les frais de fonctionnement du réseau des correspondants régionaux de l'économie sociale et solidaire. La dotation de 0,16 M€ est allouée à la couverture de leurs frais de déplacement, d’animation et de communication.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p040-t438 pages=40 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1053,10 +1020,8 @@ Expérimentation sociale et autres expériences en matière sociale et d'économ
 
 Expérimentation sociale et autres expériences en matière sociale et d'économie sociale
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p042-t602 pages=42 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1154,10 +1119,8 @@ L’expression de la solidarité nationale envers les familles vulnérables pren
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p047-t254 pages=47 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1167,10 +1130,8 @@ L’expression de la solidarité nationale envers les familles vulnérables pren
 | Total |  | 2 789 609 | 229 910 271 | 232 699 880 |  |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t421 pages=47 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1185,10 +1146,8 @@ L’expression de la solidarité nationale envers les familles vulnérables pren
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t255 pages=48 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1198,10 +1157,8 @@ L’expression de la solidarité nationale envers les familles vulnérables pren
 | Total |  | 3 354 002 | 239 235 875 | 242 589 877 |  |
 <!-- /tableau -->
 
-#### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p048-t421 pages=48 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1214,10 +1171,8 @@ L’expression de la solidarité nationale envers les familles vulnérables pren
 <!-- p. 49 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 49 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p049-t237 pages=49 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -1239,10 +1194,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (11)
-
-<!-- tableau id=p050-t342 pages=50-51 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
+<!-- tableau id=p050-t342 pages=50-51 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -1321,10 +1275,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
 <!-- p. 51 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 51 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p051-t612 pages=51-52 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p051-t612 pages=51-52 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -1376,10 +1329,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p053-t236 pages=53 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1513,7 +1464,7 @@ Pour l’adoption internationale, l’objectif poursuivi est d’augmenter le no
 #### INDICATEUR 1.1 : Proportion d’adoptions internationales réalisées par l’intermédiaire de l’Agence française de l’adoption
 
 <!-- tableau id=p059-t463 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1532,7 +1483,7 @@ L’objectif vise à développer la prévention et le repérage des risques auxq
 #### INDICATEUR 2.1 : Taux d’appels traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les enfants (SNATED) et suites données par les Conseils généraux
 
 <!-- tableau id=p060-t160 pages=60 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1551,7 +1502,7 @@ Cet objectif vise, d’une part, à freiner la progression des mesures de protec
 #### INDICATEUR 3.1 : Taux de sortie des mesures de protection judiciaire
 
 <!-- tableau id=p060-t674 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1591,10 +1542,8 @@ Cet indicateur porte sur l’adaptation des moyens qui sont alloués aux service
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p062-t221 pages=62 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1607,10 +1556,8 @@ Cet indicateur porte sur l’adaptation des moyens qui sont alloués aux service
 <!-- p. 63 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 63 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t173 pages=63 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1636,9 +1583,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 0 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 638 950 |
 | + |  | 638 950 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant indiqué en (11) résulte d’un calcul automatique et n’est pas significatif en gestion. Les crédits de ce programme sont gérés en AE=CP. Les éventuels restes à payer font l’objet d’un traitement en gestion N+1. Les AE issues de gestions antérieures devenues obsolètes sont annulées et ne génèreront plus de besoins en CP.
 
@@ -1647,10 +1594,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Accompagnement des familles dans leur rôle de parents
-
 <!-- tableau id=p064-t207 pages=64 -->
-ACTION n° 01 : Accompagnement des familles dans leur rôle de parents
+- **Titre** : ACTION n° 01 : Accompagnement des familles dans leur rôle de parents
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1660,10 +1605,8 @@ ACTION n° 01 : Accompagnement des familles dans leur rôle de parents
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t346 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1689,7 +1632,7 @@ La contribution de l’État représente environ 15% du financement public des R
 #### DÉPENSES D’INTERVENTION
 
 <!-- tableau id=p065-t462 pages=65 -->
-Cette action est maintenue uniquement pour traiter d’éventuels restes à payer d’API. ACTION n° 03 : Protection des enfants et des familles
+- **Titre** : Cette action est maintenue uniquement pour traiter d’éventuels restes à payer d’API. ACTION n° 03 : Protection des enfants et des familles
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1699,10 +1642,8 @@ Cette action est maintenue uniquement pour traiter d’éventuels restes à paye
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p065-t601 pages=65 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1715,10 +1656,8 @@ Les crédits inscrits permettent de verser une subvention à l’agence françai
 <!-- p. 66 -->
 <!-- entete-page: 66 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p066-t154 pages=66 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1792,7 +1731,7 @@ Financements publics (DGF) = (a) -(b) 494,2 514,0 524,5 4,0% 2,1%
 dont organismes de sécurité sociale 300,5 318,3 326,2 5,9% 2,5% dont État (programme 106) 193,7 195,7 198,3 1,1% 1,3%
 
 <!-- tableau id=p068-t261 pages=68 -->
-(*) participation des personnes, reprises des excédents et de provisions
+- **Titre** : (*) participation des personnes, reprises des excédents et de provisions
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1820,10 +1759,8 @@ dont organismes de sécurité sociale 300,5 318,3 326,2 5,9% 2,5% dont État (pr
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p069-t221 pages=69 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1835,10 +1772,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Pour 2011, le niveau de subvention de l’AFA a finalement été fixé à 2 254 002 € dans la programmation budgétaire initiale du programme pour tenir compte de l’engagement pris par la ministre au Parlement lors du débat du PLF 2011 de redéployer 1 M€ en faveur des dépenses interventions de l’action 1 « Accompagnement des familles dans leur rôle de parents ». Ces crédits correspondent à la subvention versée à l’agence française de l’adoption (AFA) pour un montant de 2,69 M€. CONSOLIDATION DES EMPLOIS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p069-t523 pages=69 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1874,10 +1809,9 @@ L’AFA est un GIP qui associe l’État et les départements ainsi que des pers
 
 - une mission d’intermédiaire pour l’adoption de mineurs étrangers de moins de 15 ans. Dans le cadre de ses missions, elle a pour objectif de sécuriser les procédures d’adoption et l’accompagnement des futurs adoptants dans l’intérêt des enfants à adopter. Pour mener à bien cet objectif, elle prend appui sur des correspondants dans les départements et dans les pays d’origine où elle intervient.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p071-t362 pages=71 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p071-t362 pages=71 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1889,7 +1823,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p071-t515 pages=71 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1909,7 +1843,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 72 Actions en faveur des familles vulnérables Programme n° 106 OPÉRATEURS PLF 2012 -->
 
 <!-- tableau id=p072-t131 pages=72 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1923,10 +1857,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 (1) voté Le BP 2011 a été voté fin 2010 avant l’élaboration de la programmation budgétaire initiale pour 2011, c’est pourquoi il ne tient pas compte du montant de subvention qui sera effectivement versé à l’AFA suite à la PBI 2011.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p072-t327 pages=72 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -1984,10 +1916,8 @@ Protection des enfants et des familles
 
 Protection des enfants et des familles
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p073-t588 pages=73 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2088,10 +2018,8 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 <!-- p. 80 -->
 <!-- entete-page: 80 Handicap et dépendance Programme n° 157 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p080-t150 pages=80 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2113,10 +2041,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p081-t254 pages=81 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2129,10 +2055,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 200 000 | 10 483 134 198 | 10 483 334 198 |  |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p081-t467 pages=81 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2150,10 +2074,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p082-t255 pages=82 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2166,10 +2088,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 15 800 000 | 9 872 210 998 | 9 888 010 998 |  |
 <!-- /tableau -->
 
-#### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p082-t467 pages=82 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2185,10 +2105,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 83 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 83 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p083-t237 pages=83 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -2210,10 +2128,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (15)
-
-<!-- tableau id=p084-t342 pages=84-86 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
+<!-- tableau id=p084-t342 pages=84-86 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -2309,10 +2226,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
 <!-- p. 86 -->
 <!-- entete-page: 86 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (4)
-
-<!-- tableau id=p086-t369 pages=86 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
+<!-- tableau id=p086-t369 pages=86 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -2344,10 +2260,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- p. 87 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 87 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (8)
-
-<!-- tableau id=p087-t137 pages=87 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (8)
+<!-- tableau id=p087-t137 pages=87 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (8)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -2399,7 +2314,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (8)
 <!-- p. 88 -->
 <!-- entete-page: 88 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-<!-- tableau id=p088-t124 pages=88 unite="(En millions d’euros)" -->
+<!-- tableau id=p088-t124 pages=88 -->
+- **Unité** : (En millions d’euros)
+
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage pour 2010 | Chiffrage pour 2011 | Chiffrage pour 2012 |
 | --- | --- | --- | --- |
 | Coût total des dépenses fiscales | 3 695 | 3 762 | 3 790 |
@@ -2410,10 +2327,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (8)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p089-t236 pages=89 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2720,7 +2635,7 @@ Sous-indicateur 157.1.1.3 Le sous-indicateur a été modifié pour faire appara�
 #### INDICATEUR 1.2 : Qualité des décisions de la commission des droits et de l’autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p100-t293 pages=100 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 | Taux d’accord sur décision de renouvellement d’AAH - art. L.821.1 › Taux d’accord sur décision de renouvellement d’AAH - art. L.821.2 | Unité › % | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2761,7 +2676,7 @@ L’insertion professionnelle des personnes handicapées est un élément fondam
 #### INDICATEUR 2.1 : Part des travailleurs handicapés (en ESAT) concernés par une formation ou par une mise en emploi en milieu ordinaire
 
 <!-- tableau id=p101-t312 pages=101 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2799,7 +2714,7 @@ L’indicateur 3. 1 « Part des allocataires de l’AAH percevant une rémunéra
 #### INDICATEUR 3.1 : Part des allocataires de l’AAH percevant une rémunération d’activité
 
 <!-- tableau id=p102-t349 pages=102 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2831,7 +2746,7 @@ La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse d
 #### INDICATEUR 4.1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- tableau id=p103-t448 pages=103 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2851,10 +2766,8 @@ Limites/biais : différents facteurs (appréciation exacte de la volumétrie et 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p104-t221 pages=104 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2872,7 +2785,7 @@ Limites/biais : différents facteurs (appréciation exacte de la volumétrie et 
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p104-t498 pages=104 -->
-Crédits de paiement de la génération CPER 2000-2006
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006
 
 | Action | CP demandés pour 2012 | CP sur engagements à couvrir après 2012 |
 | --- | --- | --- |
@@ -2882,7 +2795,7 @@ Crédits de paiement de la génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p104-t593 pages=104 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2011 | CP réalisés au 31/12/2011 | AE demandées pour 2012 | CP demandés pour 2012 | CP sur engage-ments à couvrir après 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2892,7 +2805,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p104-t696 pages=104 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2012 | CP sur engagements à couvrir après 2012 |  |
 | --- | --- | --- |
@@ -2909,10 +2822,8 @@ Sur les 210 M€ initialement prévus au titre des CPER 2007-2013, 165 M€ ont 
 <!-- p. 106 -->
 <!-- entete-page: 106 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p106-t173 pages=106 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2938,9 +2849,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 21 700 000 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 11 826 590 |
 | + |  | 11 826 590 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. (8) : Ce montant est une estimation des AE restant à couvrir par des CP. Ces besoins sont afférents aux opérations pluriannuelles des différents contrats de plan et aux subventions d'investissement au titre des personnes handicapées ou âgées.
 
@@ -2949,10 +2860,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Évaluation et orientation personnalisée des personnes handicapées
-
 <!-- tableau id=p107-t207 pages=107 -->
-ACTION n° 01 : Évaluation et orientation personnalisée des personnes handicapées
+- **Titre** : ACTION n° 01 : Évaluation et orientation personnalisée des personnes handicapées
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2962,10 +2871,8 @@ ACTION n° 01 : Évaluation et orientation personnalisée des personnes handicap
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p107-t346 pages=107 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2981,10 +2888,8 @@ Les crédits demandés au titre de l’action 01 concernent les participations d
 <!-- p. 108 -->
 <!-- entete-page: 108 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### ACTION n° 02 : Incitation à l’activité professionnelle
-
 <!-- tableau id=p108-t151 pages=108 -->
-ACTION n° 02 : Incitation à l’activité professionnelle
+- **Titre** : ACTION n° 02 : Incitation à l’activité professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2994,10 +2899,8 @@ ACTION n° 02 : Incitation à l’activité professionnelle
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p108-t290 pages=108 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3035,7 +2938,7 @@ En ce qui concerne les 118 211 places déjà installées, la dotation intègre :
 En effet, la politique initiée en 2009 visant à assurer une meilleure allocation des ressources aux ESAT par l’adoption d’un dispositif de plafonnement des tarifs sera poursuivie en 2012. La fixation de tarifs plafonds vise à améliorer l’équité dans la répartition des financements des ESAT, en tenant compte de la diversité des situations que connaissent les ESAT et qui peuvent être très variables selon la nature et les degrés de handicap de la population accueillie (infirmes moteur cérébraux, traumatisés crâniens, autistes, handicapés physiques). Ces tarifs, et plus globalement les modalités de tarification des ESAT, seront réexaminés en 2012 à la lumière des résultats d’une enquête nationale relative au coût des ESMS, initiée dans le cadre du plan de modernisation et de développement des missions médico-sociales et économiques des ESAT lancé en 2011.
 
 <!-- tableau id=p109-t367 pages=109 -->
-Du fait de l’ensemble de ces paramètres, le coût moyen d'une place s'élèvera à 11 964 € en 2012.
+- **Titre** : Du fait de l’ensemble de ces paramètres, le coût moyen d'une place s'élèvera à 11 964 € en 2012.
 
 | Déterminants de dépenses 2008 | 2009 2010 | 2011 2012 |
 | --- | --- | --- |
@@ -3066,10 +2969,8 @@ Les crédits 2012 s'élèvent à 1 213,5 M€. Ils intègrent :
 <!-- p. 110 -->
 <!-- entete-page: 110 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### ACTION n° 03 : Ressources d’existence
-
 <!-- tableau id=p110-t173 pages=110 -->
-ACTION n° 03 : Ressources d’existence
+- **Titre** : ACTION n° 03 : Ressources d’existence
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3078,10 +2979,8 @@ ACTION n° 03 : Ressources d’existence
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p110-t312 pages=110 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3120,9 +3019,9 @@ En effet, selon la DREES, le nombre d'allocataires pourrait varier entre 937 700
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de bénéficiaires (tous régimes – France entière) Source : DREES | 809 000 | 831 700 | 861 614 | 892 000 | 922 000 | 944 800 |
 | Montant mensuel de l'AAH | 621,27€ au 31/12 | 628,10€ au 1/1 652,60€ au 1/9 | 666,96€ au 1/4 681,63€ au 1/9 | 696,63€ au 1/4 711,95€ au 1/9 | 727,61€ au 1/4 743,62€ au 1/9 | 759,98€ au 1/4 776,59€ au 1/9 |
-<!-- /tableau -->
 
-Source : DREES Le nombre de bénéficiaires de l’AAH au titre de l’article L.821-2 CSS (taux incapacité compris en 50% et 80%) augmente sensiblement. En outre, il existe de fortes disparités pour les taux d’attribution d’AAH entre les départements. Ces deux caractéristiques ont conduit le Gouvernement à initier des travaux visant à mieux objectiver les modalités d’attribution de l’allocation afin d’harmoniser les pratiques entre départements et de rapprocher les taux d’évolution des bénéficiaires de l’AAH ayant un taux d’incapacité supérieur à 80% et ceux ayant un taux d’incapacité compris entre 50% et 80%.
+- **Source** : DREES Le nombre de bénéficiaires de l’AAH au titre de l’article L.821-2 CSS (taux incapacité compris en 50% et 80%) augmente sensiblement. En outre, il existe de fortes disparités pour les taux d’attribution d’AAH entre les départements. Ces deux caractéristiques ont conduit le Gouvernement à initier des travaux visant à mieux objectiver les modalités d’attribution de l’allocation afin d’harmoniser les pratiques entre départements et de rapprocher les taux d’évolution des bénéficiaires de l’AAH ayant un taux d’incapacité supérieur à 80% et ceux ayant un taux d’incapacité compris entre 50% et 80%.
+<!-- /tableau -->
 
 Il s’agit tout d’abord, de la publication du décret relatif aux modalités d’appréciation de la restriction substantielle et durable d’accès à l'emploi (RSDAE) le 18 août 2011. Cette restriction est une condition supplémentaire d’attribution de l’AAH, prévue par la loi, en sus d’un taux d’incapacité permanente compris entre 50 et 80%. Ce texte vise à harmoniser les pratiques des CDAPH quant à l’attribution et au renouvellement de l’AAH, en limitant sensiblement les risques de divergence d’interprétation de cette notion, jusqu’ici particulièrement délicate à appréhender. Il s’agit ensuite d’une circulaire d’application de ce décret et d’outils méthodologiques ainsi que des formations qui seront diffusés et dispensées à l’ensemble des services déconcentrés et des équipes pluridisciplinaires à compter du second semestre 2011. L’ensemble de ces actions devrait rapprocher les taux d’évolution des deux grandes catégories de bénéficiaires de l’AAH. Enfin, l’impact positif de ces initiatives gouvernementales sera confortée par l’obligation de réexamen biannuel systématique de l’éligibilité à l’allocation. Afin d’améliorer l’efficience de l’allocation, les mesures suivantes initiées en 2011 seront par ailleurs poursuivies :
 
@@ -3181,10 +3080,8 @@ Au total, en considérant d’une part l’évolution des effectifs, et d’autr
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p113-t685 pages=113 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3211,10 +3108,8 @@ Cette subvention est stable par rapport à 2011. Elle permettra de couvrir l’o
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p114-t633 pages=114 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3241,10 +3136,8 @@ Ce dispositif comporte une plate-forme nationale d’accueil téléphonique à l
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p115-t462 pages=115 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3253,10 +3146,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Un montant de 0,2 M€ est inscrit au titre des frais de justice du programme. Il convient de noter que les contentieux visant à obtenir la condamnation de l’État pour défaut de scolarisation d’enfants handicapés sont en hausse.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p115-t587 pages=115 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3281,10 +3172,8 @@ Les CIS ont une vocation générale d’information sur les problèmes liés à 
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p117-t221 pages=117 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3355,10 +3244,8 @@ Pilotage du programme
 
 Pilotage du programme
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p118-t640 pages=118 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3460,10 +3347,8 @@ Au titre du pilotage de cette politique, le service des droits des femmes et de 
 <!-- p. 124 -->
 <!-- entete-page: 124 Égalité entre les hommes et les femmes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p124-t163 pages=124 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -3482,10 +3367,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p125-t254 pages=125 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -3497,10 +3380,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 675 494 | 19 426 703 | 20 102 197 |  |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p125-t453 pages=125 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -3517,10 +3398,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p126-t255 pages=126 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3532,10 +3411,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 778 099 | 20 383 536 | 21 161 635 |  |
 <!-- /tableau -->
 
-#### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p126-t446 pages=126 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3550,10 +3427,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 127 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 137 Égalité entre les hommes et les femmes 127 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p127-t237 pages=127 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -3576,10 +3451,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p128-t342 pages=128 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p128-t342 pages=128 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -3613,10 +3487,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p129-t236 pages=129 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3846,7 +3718,7 @@ La mixité au sein des filières de formation initiale scientifique et technique
 #### INDICATEUR 1.1 : Part des filles, au niveau national, parmi les élèves des terminales des filières scientifiques et technologiques (séries S et STI) dans les lycées. Indicateur associé : nombre de candidatures au Prix de la vocation scientifique et technique des filles
 
 <!-- tableau id=p138-t172 pages=138 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3862,7 +3734,7 @@ Source des données : ministère des Solidarités et de la Cohésion sociale / D
 #### INDICATEUR 1.2 : Proportion de dispositifs pour l’égalité hommes - femmes mis en place dans le monde de l’entreprise
 
 <!-- tableau id=p138-t465 pages=138 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3885,7 +3757,7 @@ L’objectif contribue à la politique transversale relative à l’inclusion so
 #### INDICATEUR 2.1 : Taux de réponse des permanences téléphoniques nationales
 
 <!-- tableau id=p139-t546 pages=139 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3903,7 +3775,7 @@ Source des données : associations concernées Explication sur la construction d
 #### INDICATEUR 2.2 : Pourcentage de centres dont le coût par personne accueillie est supérieur de 60% au coût moyen des centres
 
 <!-- tableau id=p140-t160 pages=140 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3919,10 +3791,8 @@ Source des données : CNIDFF / CIDFF Cet indicateur est en cours de reconfigurat
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p141-t221 pages=141 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3935,10 +3805,8 @@ Source des données : CNIDFF / CIDFF Cet indicateur est en cours de reconfigurat
 <!-- p. 142 -->
 <!-- entete-page: 142 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p142-t173 pages=142 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3962,9 +3830,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2014 sur engagements non couverts au 31/12/2012 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 245 684 |
 | + |  | 245 684 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant indiqué en (11) résulte d’un calcul automatique et n’est pas significatif en gestion. Les crédits de ce programme sont gérés en AE=CP. Les éventuels restes à payer font l’objet d’un traitement en gestion N+1. Les AE issues de gestions antérieures devenues obsolètes sont annulées et ne génèreront plus de besoins en CP.
 
@@ -3973,10 +3841,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 11 : Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale
-
 <!-- tableau id=p143-t219 pages=143 -->
-ACTION n° 11 : Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale
+- **Titre** : ACTION n° 11 : Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3986,10 +3852,8 @@ ACTION n° 11 : Egalité entre les femmes et les hommes dans la vie professionne
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p143-t358 pages=143 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4039,10 +3903,8 @@ L’ensemble de ces actions est conduit par des associations qui sont subvention
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p144-t737 pages=144 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4094,10 +3956,8 @@ Enfin, aux niveaux tant national et local, 350 autres associations délivrent un
 | Total |  |  | 14,48 |
 <!-- /tableau -->
 
-#### ACTION n° 13 : Soutien du programme égalité entre les hommes et les femmes
-
 <!-- tableau id=p146-t385 pages=146 -->
-ACTION n° 13 : Soutien du programme égalité entre les hommes et les femmes
+- **Titre** : ACTION n° 13 : Soutien du programme égalité entre les hommes et les femmes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4107,10 +3967,8 @@ ACTION n° 13 : Soutien du programme égalité entre les hommes et les femmes
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p146-t524 pages=146 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4199,10 +4057,8 @@ DÉCONCENTRÉES
 <!-- p. 148 -->
 <!-- entete-page: 148 Égalité entre les hommes et les femmes Programme n° 137 ANALYSE DES COÛTS PLF 2012 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p148-t171 pages=148 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4333,10 +4189,8 @@ En matière de dépenses immobilières, les ministères sociaux s’inscrivent p
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p154-t230 pages=154 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4366,10 +4220,8 @@ En matière de dépenses immobilières, les ministères sociaux s’inscrivent p
 <!-- p. 155 -->
 <!-- entete-page: PLF 2012 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 124 155 -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p155-t232 pages=155 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4401,10 +4253,8 @@ En matière de dépenses immobilières, les ministères sociaux s’inscrivent p
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p156-t255 pages=156 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4434,10 +4284,8 @@ En matière de dépenses immobilières, les ministères sociaux s’inscrivent p
 <!-- p. 157 -->
 <!-- entete-page: PLF 2012 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 124 157 -->
 
-#### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p157-t254 pages=157 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4467,10 +4315,8 @@ En matière de dépenses immobilières, les ministères sociaux s’inscrivent p
 <!-- p. 158 -->
 <!-- entete-page: 158 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p158-t237 pages=158 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -4495,10 +4341,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p159-t236 pages=159 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4773,7 +4617,7 @@ Le ratio d’efficience bureautique mesure le coût bureautique moyen par poste.
 #### INDICATEUR 2.2 : Indice d’évolution des dépenses de fonctionnement courant (hors loyers et charges immobilières)
 
 <!-- tableau id=p168-t375 pages=168 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4874,7 +4718,7 @@ Par voie de conséquence, estimer trois ans à l'avance le dépassement moyen du
 #### INDICATEUR 3.2 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- tableau id=p171-t189 pages=171 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4896,7 +4740,7 @@ L'indicateur associé à cet objectif se propose de mesurer, dans les DRJSCS et 
 #### INDICATEUR 4.1 : Qualité du dispositif de Contrôle Interne dans les structures territoriales
 
 <!-- tableau id=p171-t652 pages=171 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4918,10 +4762,8 @@ Jusqu’en 2010, la mesure de la qualité du dispositif de contrôle interne rep
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p173-t221 pages=173 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4951,10 +4793,8 @@ Jusqu’en 2010, la mesure de la qualité du dispositif de contrôle interne rep
 <!-- p. 174 -->
 <!-- entete-page: 174 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p174-t143 pages=174 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -4980,10 +4820,9 @@ Le montant des crédits demandés pour 2012, Hors CAS Pensions, s’élève à 5
 | Prestations sociales et allocations diverses | 7 110 555 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p174-t498 pages=174 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p174-t498 pages=174 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5031,10 +4870,8 @@ Chorus ;
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p176-t162 pages=176 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -5049,10 +4886,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les agents affectés en services déconcentrés représentent ainsi 67 % de l’effectif total. Les effectifs inscrits dans la catégorie « autres » correspondent aux élèves en formation initiale à l’Ecole des Hautes Etudes en Santé Publique (EHESP) Au moment de l’élaboration du PLF, la répartition des emplois entre l’échelon régional et l’échelon départemental n’est pas connue. Celle-ci est effectuée par le responsable régional dans le cadre du dialogue de gestion avec les préfets de département et sous l’égide des préfets de région, au moment de l’élaboration du budget opérationnel de programme.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p176-t381 pages=176 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -5087,10 +4922,8 @@ Le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du 
 
 Les indicateurs de gestion de la GRH sont détaillés au sein de la rubrique « performance », objectif 1 indicateur 1.1.
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p177-t371 pages=177 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -5114,10 +4947,8 @@ Les indicateurs de gestion de la GRH sont détaillés au sein de la rubrique « 
 
 A noter que la rubrique « autres variations de rémunérations » englobe notamment les mesures d’accompagnement des restructurations et l’indemnisation des comptes épargne-temps (CET).
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p177-t655 pages=177 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -5137,10 +4968,8 @@ COÛTS ENTRÉE-SORTIE
 
 A noter que dans le tableau « Éléments salariaux », les économies (10,02M€) sont celles permises par la mise en œuvre du schéma d’emploi des ministères sociaux hors opérateurs ARS alors que le montant des mesures catégorielles (8,89 M€) intègre celles versées aux agents de l’État affectés en ARS. Ceci se justifie par la nécessité d’octroyer, s’agissant d’agents affectés dans des corps identiques, les mesures catégorielles décidées en cours d’exercice de manière homogène.
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p178-t245 pages=178 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5164,10 +4993,8 @@ Par ailleurs, l’impact des réformes RGPP et Réate (création des nouvelles d
 
 Le GVT positif (ou effet de carrière) est estimé à 1,5 % en 2012, ce qui représente une progression de la masse salariale de 10,2 M€ (pour la masse salariale hors CAS pensions du programme). Le GVT solde s’établit à 2,3 M€ (hors CAS pensions) après prise en compte d’un GVT négatif lié à l’effet des entrées et des sorties à effectif constant.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p178-t674 pages=178 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -5184,10 +5011,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant de la cotisation employeur à la Caisse nationale des allocations familiales pour les personnels titulaires et non titulaires (taux de 5,4 %) est de 17,4 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 1,7 M€. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 195,9  M€.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p179-t214 pages=179 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -5211,10 +5036,8 @@ Le coût des prestations et allocations versées par l’État est pour 2012 de 
 
 Enfin les autres prestations directement versées par l’État (y compris le capital décès) sont estimées à 1,8 M€.
 
-#### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p179-t494 pages=179 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -5253,7 +5076,7 @@ Ces prestations sont attribuées dans les mêmes conditions de ressources que le
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p180-t570 pages=180 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2011 | CP réalisés au 31/12/2011 | AE demandées pour 2012 | CP demandés pour 2012 | CP sur engage-ments à couvrir après 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5262,7 +5085,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p180-t661 pages=180 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2012 | CP sur engagements à couvrir après 2012 |  |
 | --- | --- | --- |
@@ -5274,10 +5097,8 @@ Les contrats de projets État régions de ce programme concernent l’observatio
 <!-- p. 181 -->
 <!-- entete-page: PLF 2012 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 181 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p181-t173 pages=181 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -5303,9 +5124,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 36 733 472 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 80 634 123 |
 | + |  | 80 634 123 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements restant à couvrir concernent principalement les sommes dues au titre de baux immobiliers (représentant trois quart des engagements non couverts au 31/12/2012). Le solde est constitué de montants restant à devoir au titre de marchés de prestations pluriannuelles et statistiques.
 
@@ -5335,10 +5156,8 @@ Le montant de 150 911 541 € inscrit à la case 3 correspond aux engagements su
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Fonctions de pilotage et de contrôle
-
 <!-- tableau id=p183-t207 pages=183 -->
-ACTION n° 01 : Fonctions de pilotage et de contrôle
+- **Titre** : ACTION n° 01 : Fonctions de pilotage et de contrôle
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5350,10 +5169,8 @@ ACTION n° 01 : Fonctions de pilotage et de contrôle
 
 Les effectifs ainsi que les dépenses de personnel relevant de cette action sont justifiés au niveau du programme. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p183-t415 pages=183 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5363,10 +5180,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses inscrites à l’action 1 concernent les actions de communication, la coopération internationale et la modernisation des services. La répartition des crédits entre ces postes est justifiée ci-dessous. Cette action intègre également, à hauteur de 321 949 € le fonctionnement de l’inspection générale des affaires sociales.
 
-#### CRÉDITS DE COMMUNICATION
-
 <!-- tableau id=p183-t577 pages=183 -->
-CRÉDITS DE COMMUNICATION
+- **Titre** : CRÉDITS DE COMMUNICATION
 
 |  |  |
 | --- | --- |
@@ -5385,10 +5200,8 @@ Sont également prévues les actions de communication liées aux violences sexue
 
 Ces dépenses  liées aux campagnes et à l’actualité représentent environ 32 % du total. 3 – Les dépenses liées à l’organisation de colloques, conférences ou à la participation à des salons. Ces dépenses représentent environ 23 % du total
 
-#### CRÉDITS DE COOPÉRATION INTERNATIONALE
-
 <!-- tableau id=p184-t303 pages=184 -->
-CRÉDITS DE COOPÉRATION INTERNATIONALE
+- **Titre** : CRÉDITS DE COOPÉRATION INTERNATIONALE
 
 |  |  |
 | --- | --- |
@@ -5400,10 +5213,8 @@ Les crédits de coopération européenne et internationale se répartissent de l
 
 \1. les dépenses de traduction, 2. les frais d'organisation de rencontres européennes et internationales (réunions, colloques, séminaires et conférences). Les frais correspondant à l'organisation de ces rencontres sont en règle générale constitués d'achat de services d'interprétariat, de restauration alimentaire, de location d'espaces, de transport, de constitution de dossiers pour les participants, etc. 3. les dépenses de fonctionnement des conseillers aux affaires sociales (CAS) auprès des ambassades de France à l’étranger. Une subvention pour charges de service public est versée au groupement d'intérêt public dénommé « Ensemble pour une solidarité thérapeutique hospitalière en réseau » (GIP ESTHER), outil essentiel de la contribution de la France au renforcement des capacités locales en matière de lutte contre le VIH/SIDA et ses co-infections dans certains pays en voie de développement. Cette subvention s’élève pour l’année 2012 à 3,7 M€ en AE = CP. Le mandat du GIP est de développer des actions dans tout pays ayant besoin de renforcer sa stratégie de lutte contre la pandémie du sida avec une priorité donnée aux pays à indice de développement humain faible ou moyen. Le GIP favorise et coordonne la mise en œuvre et le suivi de l’intervention d’établissements hospitaliers français auprès d’établissements de santé d’une vingtaine de pays partenaires. Le GIP favorise également le soutien des ONG des pays partenaires afin d’assurer une prise en charge globale des patients vivant avec le VIH/SIDA.
 
-#### MODERNISATION DES SERVICES
-
 <!-- tableau id=p184-t656 pages=184 -->
-MODERNISATION DES SERVICES
+- **Titre** : MODERNISATION DES SERVICES
 
 |  |  |
 | --- | --- |
@@ -5416,10 +5227,8 @@ Les services du ministère sont appelés à recourir régulièrement à des pres
 <!-- p. 185 -->
 <!-- entete-page: PLF 2012 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 185 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p185-t154 pages=185 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5439,10 +5248,8 @@ Les crédits d’intervention de l’action 1 couvrent les financements de coop�
 
 Les effectifs ainsi que les dépenses de personnel relevant de cette action sont justifiés au niveau du programme. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p185-t568 pages=185 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5487,10 +5294,8 @@ L’informatique liée aux opérations de statistiques représentera environ 18%
 <!-- p. 187 -->
 <!-- entete-page: PLF 2012 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 187 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p187-t167 pages=187 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5509,7 +5314,7 @@ Les dépenses d’intervention relatives aux études et statistiques (2,35 M€)
 #### EFFECTIFS
 
 <!-- tableau id=p187-t618 pages=187 -->
-Les effectifs ainsi que les dépenses de personnel relevant de cette action sont justifiés au niveau du programme. ACTION n° 04 : Gestion des politiques sanitaires
+- **Titre** : Les effectifs ainsi que les dépenses de personnel relevant de cette action sont justifiés au niveau du programme. ACTION n° 04 : Gestion des politiques sanitaires
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5524,10 +5329,8 @@ Les effectifs ainsi que les dépenses de personnel relevant de cette action sont
 <!-- p. 188 -->
 <!-- entete-page: 188 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### ACTION n° 05 : Pilotage de la sécurité sociale et de l’offre de soins
-
 <!-- tableau id=p188-t151 pages=188 -->
-ACTION n° 05 : Pilotage de la sécurité sociale et de l’offre de soins
+- **Titre** : ACTION n° 05 : Pilotage de la sécurité sociale et de l’offre de soins
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5539,10 +5342,8 @@ ACTION n° 05 : Pilotage de la sécurité sociale et de l’offre de soins
 
 Les effectifs ainsi que les dépenses de personnel relevant de cette action sont justifiés au niveau du programme. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p188-t355 pages=188 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5573,10 +5374,8 @@ Les effectifs ainsi que les dépenses de personnel relevant de cette action sont
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p189-t197 pages=189 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5591,10 +5390,8 @@ Les crédits de fonctionnement inscrits sur l’action 6 sont destinés à couvr
 
 Pour mémoire, le fonctionnement des directions départementales interministérielles (DDCS et DDCSPP) ainsi que les dépenses immobilières des services régionaux (DRJSCS) sont inscrits sur le programme 333 « Moyens mutualisés des administrations déconcentrées » placé sous la responsabilité des services du Premier ministre.
 
-#### DÉPENSES DE FONCTIONNEMENT DES SERVICES
-
 <!-- tableau id=p189-t432 pages=189 -->
-DÉPENSES DE FONCTIONNEMENT DES SERVICES
+- **Titre** : DÉPENSES DE FONCTIONNEMENT DES SERVICES
 
 | Poste de dépense | Sous thème | AE en € | CP en € |
 | --- | --- | --- | --- |
@@ -5608,10 +5405,8 @@ Ces dépenses correspondent à l’achat de matériel et fournitures de bureau, 
 <!-- p. 190 -->
 <!-- entete-page: 190 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### DÉPENSES IMMOBILIÈRES
-
 <!-- tableau id=p190-t252 pages=190 -->
-DÉPENSES IMMOBILIÈRES
+- **Titre** : DÉPENSES IMMOBILIÈRES
 
 |  |  |
 | --- | --- |
@@ -5640,7 +5435,7 @@ Après cette phase de forte restructuration qui a permis d’obtenir des baisses
 - les loyers privés et charges locatives concernant les sites parisiens de l’administration centrale (Montparnasse, av.
 
 <!-- tableau id=p190-t672 pages=190 -->
-de France, St-Denis) et également les DOM pour une partie de leurs sites.
+- **Titre** : de France, St-Denis) et également les DOM pour une partie de leurs sites.
 
 | Poste de dépense | AE en € | CP en € |
 | --- | --- | --- |
@@ -5667,10 +5462,8 @@ Sont inscrites à l’action 6 l’ensemble des dépenses d’exploitation et d�
 | Total | 20 317 591 | 20 317 591 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INFORMATIQUE
-
 <!-- tableau id=p191-t276 pages=191 -->
-DÉPENSES D’INFORMATIQUE
+- **Titre** : DÉPENSES D’INFORMATIQUE
 
 |  |  |
 | --- | --- |
@@ -5679,7 +5472,7 @@ DÉPENSES D’INFORMATIQUE
 <!-- /tableau -->
 
 <!-- tableau id=p191-t345 pages=191 -->
-Les crédits informatiques s’élèvent à 23 209 539 € (AE = CP). Ils se répartissent ainsi :
+- **Titre** : Les crédits informatiques s’élèvent à 23 209 539 € (AE = CP). Ils se répartissent ainsi :
 
 | Dépenses informatiques | AE en € | CP en € |
 | --- | --- | --- |
@@ -5720,10 +5513,8 @@ ADER, services de messagerie, services bureautiques, accès distants, téléphon
 
 - la réalisation des projets identifiés et priorisés par les maitrises d'ouvrage métier. Les projets informatiques sont très variés du fait du champ couvert par les ministères sociaux et des besoins de pilotage en gestion des politiques publiques.
 
-#### AUTRES DÉPENSES
-
 <!-- tableau id=p192-t204 pages=192 -->
-AUTRES DÉPENSES
+- **Titre** : AUTRES DÉPENSES
 
 | Autres dépenses | AE en € | CP en € |
 | --- | --- | --- |
@@ -5756,10 +5547,8 @@ L’École nationale des hautes études en santé publique (EHESP), opérateur d
 <!-- p. 193 -->
 <!-- entete-page: PLF 2012 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 193 -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p193-t167 pages=193 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5768,10 +5557,8 @@ DÉPENSES D’INVESTISSEMENT
 
 24 M€ d’AE sont inscrits en 2012 sur le programme 124 pour le financement de la tranche 4 des travaux de rénovation du site domanial de l’administration centrale situé avenue Duquesne. Cette tranche marque la fin des travaux annoncée  pour 2013.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p193-t303 pages=193 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5800,10 +5587,8 @@ Les effectifs ainsi que les dépenses de personnel relevant de cette action sont
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p194-t197 pages=194 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5824,7 +5609,7 @@ Les agences régionales de santé (ARS), instituées par la loi n° 2009-879 du 
 #### EFFECTIFS
 
 <!-- tableau id=p194-t653 pages=194 -->
-Les effectifs ainsi que les dépenses de personnel relevant de cette action sont justifiés au niveau du programme. ACTION n° 09 : Gestion des politiques de la jeunesse et de la vie associative
+- **Titre** : Les effectifs ainsi que les dépenses de personnel relevant de cette action sont justifiés au niveau du programme. ACTION n° 09 : Gestion des politiques de la jeunesse et de la vie associative
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5841,10 +5626,8 @@ Les effectifs ainsi que les dépenses de personnel relevant de cette action sont
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p195-t221 pages=195 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5862,10 +5645,8 @@ Les crédits alloués aux opérateurs pour 2012 comprennent :
 
 Par ailleurs, 4,88 M€ sont transférés à l’agence de services et de paiement (ASP) ainsi qu’à l’École des Hautes Études en Santé Publique (EHESP) au titre de la Validation des acquis de l’expérience (VAE). CONSOLIDATION DES EMPLOIS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p195-t518 pages=195 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5892,10 +5673,9 @@ Le champ d’intervention des ARS est large. Celles-ci ont en effet ont pour mis
 
 - la régulation de l’offre de santé dans toutes ses dimensions (secteurs ambulatoire, médico-social et hospitalier) afin de mieux répondre aux besoins de la population et de garantir l’efficacité du système de santé. Les agences régionales de santé contribuent au respect de l’objectif national des dépenses d’assurance maladie. Les ressources des agences sont constituées par une subvention de l’État inscrite à l’action n° 7 du programme 124 et aux actions n° 18 et 19 du programme 204, par des contributions des régimes obligatoires d’assurance maladie déterminées par la loi de financement de la sécurité sociale et par une contribution de la caisse nationale de solidarité pour l’autonomie au titre des actions concernant les prises en charge et accompagnements en direction des personnes âgées ou handicapées. Le personnel des ARS est diversifié ; il rassemble des fonctionnaires, des contractuels de droit public et des agents de droit privé régis par les conventions collectives applicables au personnel des organismes de sécurité sociale.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p196-t581 pages=196 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p196-t581 pages=196 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5924,7 +5704,7 @@ Le montant inscrit pour 2012 à l’action n° 7 pour le financement des ARS s�
 #### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p197-t366 pages=197 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -5941,7 +5721,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p197-t556 pages=197 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -5958,10 +5738,8 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- p. 198 -->
 <!-- entete-page: 198 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLF 2012 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p198-t150 pages=198 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -6284,10 +6062,8 @@ MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES
 <!-- p. 201 -->
 <!-- entete-page: PLF 2012 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative ANALYSE DES COÛTS Programme n° 124 201 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p201-t169 pages=201 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

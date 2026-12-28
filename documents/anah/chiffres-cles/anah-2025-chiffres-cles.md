@@ -48,14 +48,13 @@ d’aides distribuées dont 86 % allouées à des ménages aux revenus modestes 
 
 <!-- p. 2 -->
 <!-- entete-page: L’ANAH AU SERVICE DES PARTICULIERS -->
-<!-- pied-page: à 2,1 M € d’aides aux collectivités. -->
 
 ## INTERVENTION EN COPROPRIÉTÉS
 
 #### En 2025, 82 135 logements rénovés 789,1 M € d’aides (+ 46 % vs 2024) 626 583 copropriétés immatriculées.
 
 <!-- tableau id=p002-t123 pages=2 -->
-Depuis 2020, 260 653 logements rénovés, dont 172 151 rénovations énergétiques.
+- **Titre** : Depuis 2020, 260 653 logements rénovés, dont 172 151 rénovations énergétiques.
 
 | → dont 58 101 logements MaPrimeRénov’ Copropriétés Nombre de logements Montants des aides (en M €) Aide moyenne par logement (en €) | Copropriétés en difcfi ulté | Copropriétés fragiles | Autres copropriétés * | Accessibilité TOTAL de l’immeuble | Accessibilité TOTAL de l’immeuble |
 | --- | --- | --- | --- | --- | --- |
@@ -63,11 +62,11 @@ Depuis 2020, 260 653 logements rénovés, dont 172 151 rénovations énergétiqu
 |  | 272,4 | 262,5 | 254,1 | 0,12 | 789,1 |
 |  | 9 405 | 11 921 | 8 299 | 228 | - |
 
-* Seulement en rénovation énergétique
+- **Note** : * Seulement en rénovation énergétique
 <!-- /tableau -->
 
 <!-- tableau id=p002-t271 pages=2 -->
-Bilan Plan Initiative Copropriétés depuis 2018
+- **Titre** : Bilan Plan Initiative Copropriétés depuis 2018
 
 | PRÉVENIR LA DÉGRADATION DES COPROPRIÉTÉS FRAGILES | Dispositifs de veille | Opérations de prévention | Rénovation énergétique |
 | --- | --- | --- | --- |
@@ -82,7 +81,7 @@ Bilan Plan Initiative Copropriétés depuis 2018
 #### En 2025, 18 338 logements rénovés
 
 <!-- tableau id=p002-t526 pages=2 -->
-Depuis 2020, 88 623 logements rénovés et sortis de l’indignité.
+- **Titre** : Depuis 2020, 88 623 logements rénovés et sortis de l’indignité.
 
 | → dont 4 541 rénovations d’ampleur | Propriétaires occupants | Propriétaires bailleurs | Copropriétaires | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -101,7 +100,7 @@ Depuis 2020, 88 623 logements rénovés et sortis de l’indignité.
 #### En 2025, 307 731 logements rénovés 3 ,81 Mds € d’aides (+ 16 % vs 2024)
 
 <!-- tableau id=p003-t141 pages=3 -->
-Depuis 2020, 2 793 245 logements rénovés, dont 459 223 rénovations d’ampleur.
+- **Titre** : Depuis 2020, 2 793 245 logements rénovés, dont 459 223 rénovations d’ampleur.
 
 |  |  |  |  | Propriétaires occupants | Propriétaires bailleurs | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -119,7 +118,7 @@ Depuis 2020, 2 793 245 logements rénovés, dont 459 223 rénovations d’ampleu
 | TOTAL TOUTES RÉNOVATIONS |  | Nombre de logements |  |  |  | 307 731 |
 | › ÉNERGÉTIQUES |  | Montants des aides (en M €) |  |  |  | 3 812,5 |
 
-* Y compris les rénovations énergétiques financées par Ma Prime Logement Décent et Loc’Avantages
+- **Note** : * Y compris les rénovations énergétiques financées par Ma Prime Logement Décent et Loc’Avantages
 <!-- /tableau -->
 
 59 708 logements ont gagné un saut de 3 classes énergétiques ou plus après travaux
@@ -131,7 +130,7 @@ Depuis 2020, 2 793 245 logements rénovés, dont 459 223 rénovations d’ampleu
 NIVEAU DE REVENUS DES MÉNAGES AIDÉS
 
 <!-- tableau id=p003-t552 pages=3 -->
-DES PROJETS AMBITIEUX ET MIEUX SOLVABILISÉS
+- **Titre** : DES PROJETS AMBITIEUX ET MIEUX SOLVABILISÉS
 
 |  | EN 2024 | EN 2025 |
 | --- | --- | --- |
@@ -160,14 +159,13 @@ Revenus très modestes
 
 <!-- p. 4 -->
 <!-- entete-page: L’ANAH AU SERVICE DES PARTICULIERS -->
-<!-- pied-page: (229 M € d’aides), dont 7 178 rénovations énergétiques d’ampleur. -->
 
 ## ADAPTATION À LA PERTE D’AUTONOMIE
 
 #### En 2025, 36 740 logements adaptés 219,9 M € d’aides (+6 % vs 2024)
 
 <!-- tableau id=p004-t121 pages=4 -->
-Depuis 2020, 174 335 logements adaptés.
+- **Titre** : Depuis 2020, 174 335 logements adaptés.
 
 |  | Maintien à domicile | Situation de handicap | Accessibilité de l’immeuble | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -207,7 +205,7 @@ Plus de 90 ans 70-79 ans
 #### En 2025, 3 255 logements rénovés et conventionnés
 
 <!-- tableau id=p004-t505 pages=4 -->
-79,2 M € d’aides (+2,6 % vs 2024) 3 278 logements conventionnés sans travaux. Depuis 2020, 49 671 logements conventionnés, dont 24 875 rénovés.
+- **Titre** : 79,2 M € d’aides (+2,6 % vs 2024) 3 278 logements conventionnés sans travaux. Depuis 2020, 49 671 logements conventionnés, dont 24 875 rénovés.
 
 |  | Loc 1 (loyer intermédiaire) | Loc 2 (loyer social) | Loc 3 (loyer très social) | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -215,7 +213,7 @@ Plus de 90 ans 70-79 ans
 | Montants des aides (en M €) | 40,1 | 28,6 | 10,5 | 79,2 |
 | Conventions signées sans travaux ** | 1 130 | 1 980 | 168 | 3 278 |
 
-* Intentions de conventionnements (la signature de la convention intervient après la réalisation des travaux)  ** Comptabilisées au 05/01/26
+- **Note** : * Intentions de conventionnements (la signature de la convention intervient après la réalisation des travaux) ** Comptabilisées au 05/01/26
 <!-- /tableau -->
 
 Au total, 14 429 logements du parc locatif privé ont été rénovés
@@ -281,10 +279,8 @@ Depuis 2017
 
 * Y compris avec MaPrimeRénov’
 
-### L’ANAH DANS LES RÉGIONS
-
 <!-- tableau id=p005-t512 pages=5 -->
-L’ANAH DANS LES RÉGIONS
+- **Titre** : L’ANAH DANS LES RÉGIONS
 
 |  | POUR LES AIDES À LA PIERRE | POUR LES AIDES NATIONALES | TOTAL TOUTES AIDES CONFONDUES |
 | --- | --- | --- | --- |

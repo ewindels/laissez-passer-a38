@@ -354,10 +354,8 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p019-t262 pages=19 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -368,10 +366,8 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 | Total | 6 000 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t476 pages=19 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -387,10 +383,8 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p020-t263 pages=20 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -398,10 +392,8 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 | Total | 6 000 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t388 pages=20 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -412,10 +404,8 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- p. 21 -->
 <!-- entete-page: PLF 2021 Avances aux collectivités et établissements publics et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 21 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p021-t226 pages=21 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -431,10 +421,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p022-t286 pages=22 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -452,20 +440,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p023-t318 pages=23 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 6 000 000 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 6 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p023-t434 pages=23 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,10 +461,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 6 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p023-t669 pages=23 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -494,10 +476,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 ### ACTION 100,0 %
 
-### 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales
-
 <!-- tableau id=p024-t242 pages=24 -->
-01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales
+- **Titre** : 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -511,10 +491,8 @@ Conformément aux conditions fixées à l'article R.2337-1 du CGCT, les collecti
 
 Ces avances peuvent être accordées, selon leur montant, soit par le préfet soit par autorisation du ministre de l’économie, des finances et de la relance.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p024-t525 pages=24 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -536,10 +514,8 @@ Le taux d'intérêt des avances est généralement le taux moyen des emprunts d�
 
 ### ACTION 0,0 %
 
-### 02 – Avances de l'article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l'article L. 2337-2 du code général des collectivités territoriales
-
 <!-- tableau id=p025-t176 pages=25 -->
-02 – Avances de l'article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l'article L. 2337-2 du code général des collectivités territoriales
+- **Titre** : 02 – Avances de l'article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l'article L. 2337-2 du code général des collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -557,10 +533,8 @@ Aucun crédit n’est ouvert en 2021 au titre de cette action.
 
 ### ACTION 0,0 %
 
-### 03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
-
 <!-- tableau id=p025-t488 pages=25 -->
-03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
+- **Titre** : 03 – Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -576,10 +550,8 @@ Aucun crédit n’est ouvert en 2021 au titre de cette action.
 
 ### ACTION 0,0 %
 
-### 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
-
 <!-- tableau id=p025-t748 pages=25 -->
-04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
+- **Titre** : 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -651,7 +623,7 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 ### INDICATEUR 1.1 – Taux de versement des avances aux collectivités sur contributions directes locales
 
 <!-- tableau id=p029-t304 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,7 +651,7 @@ Le dernier taux observé était supérieur à 94% pour 2019, l'objectif pour 202
 ### INDICATEUR 2.1 – Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- tableau id=p029-t720 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,10 +690,8 @@ L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p031-t262 pages=31 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -732,10 +702,8 @@ L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de 
 | Total | 111 513 358 752 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t532 pages=31 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -751,10 +719,8 @@ L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de 
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p032-t263 pages=32 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -765,10 +731,8 @@ L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de 
 | Total | 112 989 601 014 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t533 pages=32 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -782,10 +746,8 @@ L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2021 Avances sur le montant des impositions revenant aux régions départements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES communes établissements et divers organismes Programme n° 833 33 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p033-t226 pages=33 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -801,10 +763,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p034-t286 pages=34 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -822,20 +782,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p035-t287 pages=35 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 715 772 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 112 989 601 014 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 112 989 601 014 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p035-t403 pages=35 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -847,10 +803,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 111 513 358 752 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p035-t638 pages=35 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -864,10 +818,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 ### ACTION 93,6 %
 
-### 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
-
 <!-- tableau id=p036-t254 pages=36 -->
-01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
+- **Titre** : 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -895,10 +847,8 @@ Ces prélèvements, représentant un montant global de 6,8 Md€, sont sans inci
 
 Une description des principaux prélèvements sur fiscalité est présentée au sein du jaune budgétaire « Transferts financiers de l’État aux collectivités territoriales » annexé au projet de loi de finances pour 2021.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t671 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -928,10 +878,8 @@ Le montant prévu à l’action 1 est la traduction de l’ensemble de ces diver
 
 ### ACTION 4,8 %
 
-### 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques
-
 <!-- tableau id=p037-t478 pages=37 -->
-02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques
+- **Titre** : 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -939,10 +887,8 @@ Le montant prévu à l’action 1 est la traduction de l’ensemble de ces diver
 | Crédits de paiement | 0 | 5 403 304 188 | 5 403 304 188 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t593 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -968,10 +914,8 @@ Le montant des crédits à verser au titre de cette action devrait s’élever d
 
 ### ACTION 1,0 %
 
-### 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties
-
 <!-- tableau id=p038-t300 pages=38 -->
-03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties
+- **Titre** : 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -979,10 +923,8 @@ Le montant des crédits à verser au titre de cette action devrait s’élever d
 | Crédits de paiement | 0 | 1 066 849 591 | 1 066 849 591 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t415 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -999,10 +941,8 @@ Ces nouvelles ressources sont réparties entre départements en fonction de crit
 
 ### ACTION 0,6 %
 
-### 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
-
 <!-- tableau id=p038-t730 pages=38 -->
-04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
+- **Titre** : 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1013,10 +953,8 @@ Ces nouvelles ressources sont réparties entre départements en fonction de crit
 <!-- p. 39 -->
 <!-- entete-page: PLF 2021 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 39 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t150 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1108,7 +1046,7 @@ Permettre aux départements et collectivités concernées de faire face à la ba
 ### INDICATEUR 1.1 – Taux de consommation des crédits au 31/12/2020 et au 30/06/2021
 
 <!-- tableau id=p043-t601 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1129,7 +1067,7 @@ Cet objectif vise à mettre à disposition des départements les fonds des avanc
 ### INDICATEUR 1.2 – Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- tableau id=p044-t175 pages=44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1155,10 +1093,8 @@ Cet objectif a pour but de suivre le calendrier de remboursement, par les dépar
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p045-t262 pages=45 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -1166,10 +1102,8 @@ Cet objectif a pour but de suivre le calendrier de remboursement, par les dépar
 | Total | 700 000 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t395 pages=45 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -1179,20 +1113,16 @@ Cet objectif a pour but de suivre le calendrier de remboursement, par les dépar
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p045-t637 pages=45 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t736 pages=45 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
@@ -1202,10 +1132,8 @@ Cet objectif a pour but de suivre le calendrier de remboursement, par les dépar
 <!-- p. 46 -->
 <!-- entete-page: 46 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 Programme n° 834 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p046-t226 pages=46 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1221,10 +1149,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p047-t286 pages=47 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1239,10 +1165,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p048-t290 pages=48 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- |
@@ -1268,10 +1192,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 ### ACTION 100,0 %
 
-### 01 – Permettre aux départements de faire face à la baisse momentanée de leurs recettes de DMTO
-
 <!-- tableau id=p049-t254 pages=49 -->
-01 – Permettre aux départements de faire face à la baisse momentanée de leurs recettes de DMTO
+- **Titre** : 01 – Permettre aux départements de faire face à la baisse momentanée de leurs recettes de DMTO
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1279,10 +1201,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 | Crédits de paiement | 0 | 700 000 000 | 700 000 000 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p049-t369 pages=49 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

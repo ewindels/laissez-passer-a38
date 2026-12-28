@@ -35,7 +35,6 @@ errata: []
 # CONSEIL ET CONTRÔLE DE L’ÉTAT
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -152,17 +151,18 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » du budget pluriannuel votés dans la loi n°2010-1645 de programmation des finances publiques pour la période 2011 à 2014 du 28 décembre 2010 (LPFP), en intégrant les conséquences du débat parlementaire sur le PLF 2011, ainsi que l’actualisation des transferts et mesures de périmètre pris en compte dans la LPFP.
 
-<!-- tableau id=p009-t368 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t368 pages=9 -->
+- **Unité** : (en millions d’euros)
+
 |  | LFI 2011 hors CAS Pensions | LPFP 2012 hors CAS Pensions | LPFP 2013 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 498 | 466 | 507 |
 | Plafond des crédits de paiement | 472 | 474 | 478 |
 <!-- /tableau -->
 
-### 2012 / PLAFONDS DE LA MISSION
-
-<!-- tableau id=p009-t492 pages=9 unite="(en millions d’euros)" -->
-2012 / PLAFONDS DE LA MISSION
+<!-- tableau id=p009-t492 pages=9 -->
+- **Titre** : 2012 / PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | LPFP 2012 hors CAS Pensions | PLF 2012 au format LPFP (1) hors CAS Pensions | PLF 2012 (2) hors CAS Pensions | PLF 2012 |
 | --- | --- | --- | --- | --- |
@@ -237,10 +237,8 @@ L'indicateur 2.2 – « Suivi par les juridictions financières des effets des t
 
 ### OBJECTIF : Réduire les délais de jugement
 
-### Indicateur 165-1.1 : Délai prévisible moyen de jugement des affaires en stock
-
 <!-- tableau id=p012-t492 pages=12 -->
-Indicateur 165-1.1 : Délai prévisible moyen de jugement des affaires en stock
+- **Titre** : Indicateur 165-1.1 : Délai prévisible moyen de jugement des affaires en stock
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 165) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -252,10 +250,8 @@ Indicateur 165-1.1 : Délai prévisible moyen de jugement des affaires en stock
 
 ### OBJECTIF : Associer les principales organisations de la société civile à l’élaboration de la politique économique et sociale de la Nation
 
-### Indicateur 126-1.3 : Relations avec le Parlement
-
 <!-- tableau id=p012-t669 pages=12 -->
-Indicateur 126-1.3 : Relations avec le Parlement
+- **Titre** : Indicateur 126-1.3 : Relations avec le Parlement
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 126) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -269,10 +265,8 @@ Indicateur 126-1.3 : Relations avec le Parlement
 
 ### OBJECTIF : Contribuer à la performance de la gestion publique
 
-### Indicateur 164-2.2 : Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics
-
 <!-- tableau id=p013-t188 pages=13 -->
-Indicateur 164-2.2 : Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics
+- **Titre** : Indicateur 164-2.2 : Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 164) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -428,10 +422,8 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t254 pages=20 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -445,10 +437,8 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 | Total |  | 284 999 711 | 50 719 040 | 9 217 806 | 344 936 557 | 272 867 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t495 pages=20 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -467,10 +457,8 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -484,10 +472,8 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 | Total |  | 275 947 207 | 61 031 899 | 10 930 671 | 350 000 | 348 259 777 | 272 867 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t496 pages=21 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -504,10 +490,8 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 <!-- p. 22 -->
 <!-- entete-page: 22 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p022-t237 pages=22 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -533,10 +517,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p023-t236 pages=23 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -726,7 +708,7 @@ Devant le Conseil d’État, une baisse significative du nombre des entrées (�
 ### INDICATEUR 1.2 : Délai moyen constaté pour les affaires ordinaires
 
 <!-- tableau id=p031-t148 pages=31 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -749,7 +731,7 @@ Pour le Conseil d’État, malgré la charge de travail supplémentaire importan
 ### INDICATEUR 1.3 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans au Conseil d’Etat, dans les cours administratives d’appel et dans les tribunaux administratifs et depuis plus d’un an à la Cour nationale du droit d’asile
 
 <!-- tableau id=p031-t624 pages=31 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -771,7 +753,7 @@ Mode de calcul : Pour chaque niveau de juridiction, le nombre d’affaires en st
 ### INDICATEUR 1.4 : Délai moyen de l’instance pour les affaires en cassation devant le Conseil d’Etat
 
 <!-- tableau id=p032-t417 pages=32 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -796,7 +778,7 @@ L'effort de productivité demandé à la juridiction administrative ne doit pas 
 ### INDICATEUR 2.1 : Taux d’annulation des décisions juridictionnelles
 
 <!-- tableau id=p033-t148 pages=33 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -825,7 +807,7 @@ Afin de mesurer les efforts des membres du Conseil d’État et des magistrats d
 ### INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’État, par magistrat des tribunaux administratifs et des cours administratives d’appel, ou par rapporteur de la Cour nationale du droit d’asile
 
 <!-- tableau id=p033-t710 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -853,7 +835,7 @@ Ces prévisions tiennent compte de la charge de travail induite par les question
 ### INDICATEUR 3.2 : Nombre d’affaires réglées par agent de greffe
 
 <!-- tableau id=p034-t466 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,7 +865,7 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 ### INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d’Etat
 
 <!-- tableau id=p035-t455 pages=35 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -906,10 +888,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p036-t221 pages=36 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -923,10 +903,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 | Total |  | 284 999 711 | 59 936 846 | 344 936 557 | 284 999 711 | 64 413 636 | 349 413 347 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p036-t474 pages=36 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -960,10 +938,9 @@ Le plafond d’emplois du programme est porté à 3 614 ETPT, avant transferts, 
 | Prestations sociales et allocations diverses | 1 621 656 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p037-t236 pages=37 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p037-t236 pages=37 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -977,10 +954,8 @@ Le plafond d’emplois du programme est porté à 3 614 ETPT, avant transferts, 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p037-t429 pages=37 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -995,10 +970,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les tribunaux administratifs, les cours administratives d’appel et la cour nationale du droit d’asile n’ayant pas de ressort départemental ou régional, leurs effectifs ont été inscrits dans la rubrique « Autres ». Les emplois répartis en « Administration centrale » correspondent aux membres et agents du Conseil d’État inscrits dans les actions 1, 4, 5 et 6. Le reste du plafond d’emplois est inscrit dans la rubrique « Autres ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p037-t639 pages=37 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1061,10 +1034,8 @@ Action n° 07 - Cour nationale du droit d’asile
 <!-- p. 39 -->
 <!-- entete-page: PLF 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p039-t150 pages=39 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés (ETP) | Ratios gestionnaires / effectifs gérés (ETP) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -1077,7 +1048,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- /tableau -->
 
 <!-- tableau id=p039-t298 pages=39 -->
-Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
+- **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 | intégralement gérés | partiellement gérés (agents en détachement, en MAD) (1) | gérés pour un autre ministère | gérés pour des organismes autres que les ministères | gérés pour le ministère (CLD, CFA) (2) |
 | --- | --- | --- | --- | --- |
@@ -1086,10 +1057,8 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA) Les effectifs intégralement gérés correspondent aux effectifs inclus dans le plafond d’emplois, hors personnels en détachement et mis à déposition ainsi qu’aux agents de greffe dont la gestion est assurée conjointement par le Conseil d’État et le ministère de l’intérieur.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p039-t451 pages=39 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -1117,7 +1086,7 @@ Les facteurs d’évolution de la masse salariale qui figurent dans le tableau c
 <!-- entete-page: 40 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p040-t139 pages=40 -->
-Pour 2012, les coûts moyens prévisionnels chargés (hors CAS) par catégories d’emplois sont les suivants :
+- **Titre** : Pour 2012, les coûts moyens prévisionnels chargés (hors CAS) par catégories d’emplois sont les suivants :
 
 | Catégorie d’emploi | Répartition des emplois | Coût moyen chargé (hors CAS et hors catégorie 23) |
 | --- | --- | --- |
@@ -1128,10 +1097,8 @@ Pour 2012, les coûts moyens prévisionnels chargés (hors CAS) par catégories 
 | Catégorie C administratifs et techniques | 31% | 30 879 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p040-t290 pages=40 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1148,10 +1115,8 @@ COÛTS ENTRÉE-SORTIE
 
 Le PLF 2012 a été construit avec l’hypothèse d’une valeur du point fonction publique de 55,5635 € au 1er janvier 2012. Les coûts liés à la garantie individuelle du pouvoir d’achat sont, pour 2012, de 50 000 €.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p040-t578 pages=40 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,10 +1142,8 @@ Les principales mesures catégorielles se décomposent comme suit :
 
 Le « glissement vieillesse technicité » positif prévu en 2012 est estimé à 3,1 M€ pour l’ensemble des membres et des personnels du Conseil d’État, des cours administratives d’appel, des tribunaux administratifs et de la Cour nationale du droit d’asile.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p041-t262 pages=41 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -1198,10 +1161,8 @@ Le montant de la cotisation employeur au Fonds national d'aide au logement est d
 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 75,1 M€ au titre des personnels civils (taux de 68,92% dont 0,33% pour les allocations temporaires d'invalidité, soit 0,23 M€).
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p041-t489 pages=41 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -1215,10 +1176,8 @@ PRESTATIONS SOCIALES
 | Total |  | 1 621 656 |
 <!-- /tableau -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p041-t662 pages=41 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1238,10 +1197,8 @@ Les crédits de l’action sociale en faveur des membres et des agents du Consei
 
 En revanche, le programme « Conseil d’État et autres juridictions administratives » ne comprend pas les crédits de l’action sociale en faveur des agents de greffe des tribunaux administratifs et des cours administratives d’appel, qui relèvent statutairement du ministère de l’intérieur. Les dotations relatives à cette action sont, pour l’instant encore, inscrites au budget du ministère de l’intérieur. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p042-t309 pages=42 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1261,10 +1218,8 @@ INDICATEURS IMMOBILIERS
 
 Y compris les crédits d’entretien lourd financés sur le BOP ministériel du CAS « gestion du patrimoine immobilier de l’Etat ».
 
-### RATIO D’EFFICIENCE BUREAUTIQUE
-
 <!-- tableau id=p042-t593 pages=42 -->
-RATIO D’EFFICIENCE BUREAUTIQUE
+- **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
 
 | Ratio d’efficience bureautique | Réalisation 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -1277,10 +1232,8 @@ Le ratio important constaté en 2010 est justifié par l’achat en fin de gesti
 <!-- p. 43 -->
 <!-- entete-page: PLF 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p043-t173 pages=43 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1306,9 +1259,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 13 850 778 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 80 333 342 |
 | + |  | 80 333 342 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant prévisionnel des engagements non soldés au 31/12/2012 pourrait s’élever à 117,67 M€. Il correspond :
 
@@ -1321,10 +1274,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Fonction juridictionnelle : Conseil d’État
-
 <!-- tableau id=p044-t204 pages=44 -->
-ACTION n° 01 : Fonction juridictionnelle : Conseil d’État
+- **Titre** : ACTION n° 01 : Fonction juridictionnelle : Conseil d’État
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1347,10 +1298,8 @@ La fonction juridictionnelle du Conseil d’État retrace l’ensemble de l’ac
 
 La fonction juridictionnelle des cours administratives d’appel retrace l’ensemble de l’activité contentieuse des 8 cours administratives d’appel. En 2010, elles ont enregistré, en données brutes, 27 774 affaires et en ont traité 28 783. En 2012, 593 ETPT seront affectés à cette fonction, soit 334 agents de greffe, 255 magistrats et 4 membres du Conseil d’État (les 8 présidents des cours administratives d’appel participent à la fonction juridictionnelle pour moitié de leur temps et à la fonction soutien imputée en action 6 pour l’autre moitié). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p044-t674 pages=44 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1379,7 +1328,7 @@ L’ensemble des dépenses de fonctionnement courant des cours administratives d
 ### DÉPENSES LIÉES A L’IMMOBILIER
 
 <!-- tableau id=p045-t295 pages=45 -->
-L’ensemble des dépenses immobilières des cours administratives d’appel est affecté à leur fonction juridictionnelle.
+- **Titre** : L’ensemble des dépenses immobilières des cours administratives d’appel est affecté à leur fonction juridictionnelle.
 
 | Dépenses immobilières des CAA | AE 2012 | CP 2012 | Surface utile en m² | Coût / unité |
 | --- | --- | --- | --- | --- |
@@ -1390,10 +1339,8 @@ L’ensemble des dépenses immobilières des cours administratives d’appel est
 | Total | 4, 05 | 3, 98 |  |  |
 <!-- /tableau -->
 
-### ACTION n° 03 : Fonction juridictionnelle : Tribunaux administratifs
-
 <!-- tableau id=p045-t459 pages=45 -->
-ACTION n° 03 : Fonction juridictionnelle : Tribunaux administratifs
+- **Titre** : ACTION n° 03 : Fonction juridictionnelle : Tribunaux administratifs
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1405,10 +1352,8 @@ ACTION n° 03 : Fonction juridictionnelle : Tribunaux administratifs
 
 La fonction juridictionnelle des tribunaux administratifs retrace l’ensemble de l’activité contentieuse des 42 tribunaux administratifs. En 2010, ces juridictions ont été saisies de 183 283 affaires et en ont traité 194 020 en données brutes. En 2012, 1 698 ETPT seront affectés à cette fonction, soit 777 magistrats et 921 agents de greffe. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t688 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1421,7 +1366,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
 <!-- tableau id=p046-t177 pages=46 -->
-L’ensemble des dépenses de fonctionnement courant des tribunaux administratifs est affecté à leur fonction juridictionnelle.
+- **Titre** : L’ensemble des dépenses de fonctionnement courant des tribunaux administratifs est affecté à leur fonction juridictionnelle.
 
 |  | AE 2012 | CP 2012 | Effectifs en ETPT | Coût / unité |
 | --- | --- | --- | --- | --- |
@@ -1437,7 +1382,7 @@ L’ensemble des dépenses de fonctionnement courant des tribunaux administratif
 ### DÉPENSES LIÉES A L’IMMOBILIER
 
 <!-- tableau id=p046-t377 pages=46 -->
-L’ensemble des dépenses immobilières des tribunaux administratifs est affecté à leur fonction juridictionnelle.
+- **Titre** : L’ensemble des dépenses immobilières des tribunaux administratifs est affecté à leur fonction juridictionnelle.
 
 | Dépenses immobilières des TA | AE 2011 | CP 2011 | Surface utile en m² | Coût / unité |
 | --- | --- | --- | --- | --- |
@@ -1450,10 +1395,8 @@ L’ensemble des dépenses immobilières des tribunaux administratifs est affect
 
 Deux mesures de périmètre viennent impacter la dotation 2012 des tribunaux administratifs en matière de dépenses liées à l’immobilier. En effet, l’intégration du tribunal administratif de Rouen, et du tribunal administratif d’Orléans dans le périmètre des loyers budgétaires, donne lieu à une compensation financière de respectivement 500 000 € et de 257 100 € en AE et en CP.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p046-t585 pages=46 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1473,10 +1416,8 @@ Les dépenses d’investissement affectées à la fonction juridictionnelle des 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
-### ACTION n° 04 : Fonction consultative
-
 <!-- tableau id=p047-t147 pages=47 -->
-ACTION n° 04 : Fonction consultative
+- **Titre** : ACTION n° 04 : Fonction consultative
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1517,7 +1458,7 @@ Parmi ces 30 ETPT de magistrats, 10 sont plus particulièrement affectés aux ch
 - les magistrats et agents de greffe des tribunaux administratifs qui assurent la désignation des commissaires- enquêteurs et la taxation de leurs frais. En 2012, 12 ETPT de magistrats et 37 ETPT d’agents de greffe sont affectés à cette activité.
 
 <!-- tableau id=p048-t422 pages=48 -->
-Seuls les crédits de rémunération de ces personnels sont affectés à cette action. ACTION n° 06 : Soutien
+- **Titre** : Seuls les crédits de rémunération de ces personnels sont affectés à cette action. ACTION n° 06 : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1532,10 +1473,8 @@ En 2012, 580 ETPT seront affectés à cette action, soit 250 agents et 12 membre
 <!-- p. 49 -->
 <!-- entete-page: PLF 2012 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 49 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p049-t355 pages=49 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1557,7 +1496,7 @@ Les dépenses de frais de justice en matière administrative sont essentiellemen
 <!-- /tableau -->
 
 <!-- tableau id=p049-t622 pages=49 -->
-Ces frais de justice se répartissent sur les trois niveaux de juridiction de la manière suivante :
+- **Titre** : Ces frais de justice se répartissent sur les trois niveaux de juridiction de la manière suivante :
 
 | Niveau de juridiction › Conseil d’État | AE=CP 2012 en M€ › 0, 30 |
 | --- | --- |
@@ -1596,7 +1535,7 @@ Les dépenses de fonctionnement courant affectées à la fonction soutien sont l
 ### DÉPENSES LIÉES A L’IMMOBILIER
 
 <!-- tableau id=p050-t674 pages=50 -->
-Les dépenses immobilières du Conseil d’État sont affectées à la fonction soutien et seront reventilées ultérieurement.
+- **Titre** : Les dépenses immobilières du Conseil d’État sont affectées à la fonction soutien et seront reventilées ultérieurement.
 
 |  | AE 2012 en M€ | CP 2012 en M€ | Surface utile en m² | Coût/unité |
 | --- | --- | --- | --- | --- |
@@ -1622,10 +1561,8 @@ Les dépenses d’informatique (6,64 M€ en AE et 5,41 M€ en CP) sont entièr
 | Total | 6, 64 | 5, 41 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p051-t348 pages=51 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1659,10 +1596,8 @@ Les dépenses d’investissement affectées à l’action soutien regroupent les
 <!-- p. 52 -->
 <!-- entete-page: 52 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 07 : Cour nationale du droit d’asile
-
 <!-- tableau id=p052-t151 pages=52 -->
-ACTION n° 07 : Cour nationale du droit d’asile
+- **Titre** : ACTION n° 07 : Cour nationale du droit d’asile
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1674,10 +1609,8 @@ ACTION n° 07 : Cour nationale du droit d’asile
 
 En 2012, 318 ETPT sont affectés directement à cette action, dont 1 membre au titre de la présidence de la Cour nationale du droit d’asile, étant considéré que pour la moitié de son temps le président est affecté à la fonction soutien, 20 magistrats administratifs qui occupent des postes de présidents permanents de formation de jugement et 297 agents. Cette fonction retrace l’activité de la Cour nationale du droit d’asile. Elle regroupe l’ensemble des crédits de rémunération des personnels affectés à la Cour ainsi que les crédits de fonctionnement courant et d’investissement immobilier. Les crédits relatifs aux frais de justice (frais postaux et interprétariat) et à l’informatique sont inscrits sur l’action « soutien ». Cette action bénéficie en 2012 du transfert en provenance du programme 303 de 28 ETPT et de 1,9 M€ en titre 2, destinés à renforcés la CNDA dans le cadre de la mise en œuvre d’un plan d’action qui vise à faire atteindre à cette juridiction l’objectif d’un délai prévisible moyen de jugement de 6 mois avant la fin de l’année 2012. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p052-t475 pages=52 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1700,7 +1633,7 @@ L’ensemble des dépenses de fonctionnement de la Cour nationale du droit d’a
 ### DÉPENSES LIÉES A L’IMMOBILIER
 
 <!-- tableau id=p053-t200 pages=53 -->
-Les dépenses immobilières de la Cour nationale du droit d’asile sont affectées à l’action « Cour nationale du droit d’asile ».
+- **Titre** : Les dépenses immobilières de la Cour nationale du droit d’asile sont affectées à l’action « Cour nationale du droit d’asile ».
 
 |  | AE 2012 | CP 2012 | Surface utile en m² | Coût/unité |
 | --- | --- | --- | --- | --- |
@@ -1779,10 +1712,8 @@ Cour nationale du droit d’asile
 <!-- p. 55 -->
 <!-- entete-page: PLF 2012 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 55 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p055-t168 pages=55 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1932,10 +1863,8 @@ La révision constitutionnelle et le renouvellement important des membres, à ha
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t254 pages=62 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1945,10 +1874,8 @@ La révision constitutionnelle et le renouvellement important des membres, à ha
 | Total |  | 31 011 200 | 5 364 875 | 1 050 000 | 37 426 075 | 1 100 000 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t405 pages=62 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1963,10 +1890,8 @@ La révision constitutionnelle et le renouvellement important des membres, à ha
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1976,10 +1901,8 @@ La révision constitutionnelle et le renouvellement important des membres, à ha
 | Total |  | 30 797 421 | 5 605 000 | 1 050 000 | 50 000 | 37 502 421 |  |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t405 pages=63 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1992,10 +1915,8 @@ La révision constitutionnelle et le renouvellement important des membres, à ha
 <!-- p. 64 -->
 <!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p064-t237 pages=64 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -2019,10 +1940,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p065-t236 pages=65 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2122,7 +2041,7 @@ Le Conseil économique, social et environnemental contribue ainsi à l’élabor
 ### INDICATEUR 1.1 : Avis rendus au gouvernement
 
 <!-- tableau id=p070-t426 pages=70 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2138,7 +2057,7 @@ Les valeurs 2011, 2012 et 2013 sont en forte progression s’agissant des saisin
 ### INDICATEUR 1.2 : Etre un lieu d’échange et de dialogue
 
 <!-- tableau id=p070-t602 pages=70 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2174,7 +2093,7 @@ Le premier sous-indicateur reprend : le nombre d’auditions de membres du CESE 
 ### INDICATEUR 1.4 : Relations avec la société civile
 
 <!-- tableau id=p071-t359 pages=71 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2189,7 +2108,7 @@ Le droit de pétition s’exerce sur la base de 500 000 signatures collectées p
 ### INDICATEUR 1.5 : Diffusion des avis du CESE et mention dans la presse de l’institution et de ses travaux
 
 <!-- tableau id=p071-t562 pages=71 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2209,7 +2128,7 @@ Le lancement du nouveau site Internet sera réalisé au second semestre 2011. De
 ### INDICATEUR 1.6 : Suites données aux travaux du CESE par les décideurs publics
 
 <!-- tableau id=p072-t148 pages=72 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2225,7 +2144,7 @@ Il s’agit tout à la fois de répondre dans les délais aux demandes d’avis 
 ### INDICATEUR 2.1 : Délai d’émission des avis sur auto-saisine
 
 <!-- tableau id=p072-t547 pages=72 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2240,7 +2159,7 @@ La priorité absolue est donnée aux saisines gouvernementales et parlementaires
 ### INDICATEUR 2.2 : Assiduité aux réunions
 
 <!-- tableau id=p072-t747 pages=72 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2258,7 +2177,7 @@ Les membres signent une feuille de présence à chaque réunion. Un taux d’abs
 ### INDICATEUR 2.3 : Fonctionnement
 
 <!-- tableau id=p073-t211 pages=73 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2274,7 +2193,7 @@ Les dépenses de fonctionnement stricto sensu correspondent aux crédits du titr
 ### INDICATEUR 2.4 : Gestion environnementale de l’institution
 
 <!-- tableau id=p073-t461 pages=73 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2290,7 +2209,7 @@ Cet indicateur a été introduit dans le PAP 2012. Bilan Carbonne : 95% des donn
 ### INDICATEUR 2.5 : Echanges d’expériences avec les institutions étrangères
 
 <!-- tableau id=p073-t656 pages=73 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2306,10 +2225,8 @@ Le sous indicateur est nouveau pour le PAP 2012. Recensement interne des saisies
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p074-t221 pages=74 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2319,10 +2236,8 @@ Le sous indicateur est nouveau pour le PAP 2012. Recensement interne des saisies
 | Total |  | 31 011 200 | 6 414 875 | 37 426 075 | 31 011 200 | 6 414 875 | 37 426 075 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p074-t384 pages=74 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -2374,10 +2289,9 @@ Pour 2011, le financement budgétaire de la Caisse de retraites est prévu pour 
 | Prestations sociales et allocations diverses | 164 000 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p075-t316 pages=75 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p075-t316 pages=75 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2397,10 +2311,8 @@ Pour 2012, les départs en retraite seront a priori les suivants : un agent de c
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p075-t630 pages=75 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -2416,10 +2328,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- p. 76 -->
 <!-- entete-page: 76 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p076-t135 pages=76 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2429,10 +2339,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 162 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p076-t256 pages=76 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -2454,10 +2362,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 28,5 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p076-t521 pages=76 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -2466,10 +2372,8 @@ COÛTS ENTRÉE-SORTIE
 
 (1) y compris charges sociales hors CAS Pensions. La faiblesse des flux d’entrée et de sortie engendre des variations de coûts moyens pouvant être significatives d’une année à l’autre.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p076-t660 pages=76 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -2484,10 +2388,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 <!-- p. 77 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 77 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p077-t150 pages=77 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -2501,10 +2403,8 @@ PRESTATIONS SOCIALES
 | Total |  | 164 000 |
 <!-- /tableau -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p077-t323 pages=77 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2519,10 +2419,8 @@ ACTION SOCIALE – HORS TITRE 2
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p077-t526 pages=77 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale |
 | --- | --- | --- | --- | --- | --- |
@@ -2542,7 +2440,7 @@ INDICATEURS IMMOBILIERS
 |  | 12 | Coût des travaux structurants | € | AE | ND |
 |  |  |  |  | CP | ND |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État".
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État".
 <!-- /tableau -->
 
 ND : Données non disponibles à ce jour. Le ratio surface utile nette pas poste de travail est supérieur aux normes de France domaine compte-tenu de la spécificité du bâtiment historique du Palais d’Iéna qui va faire l’objet de travaux au cours de l’année 2012.
@@ -2550,10 +2448,8 @@ ND : Données non disponibles à ce jour. Le ratio surface utile nette pas poste
 <!-- p. 78 -->
 <!-- entete-page: 78 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### RATIO D’EFFICIENCE BUREAUTIQUE
-
 <!-- tableau id=p078-t167 pages=78 -->
-RATIO D’EFFICIENCE BUREAUTIQUE
+- **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
 
 |  | Réalisation 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -2566,10 +2462,8 @@ Entre 2010 et 2011, l’augmentation du nombre de postes correspond au renouvell
 <!-- p. 79 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 79 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p079-t173 pages=79 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2593,9 +2487,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2014 sur engagements non couverts au 31/12/2012 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 0 |
 | + |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
@@ -2604,10 +2498,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Représentation des activités économiques et sociales
-
 <!-- tableau id=p080-t207 pages=80 -->
-ACTION n° 01 : Représentation des activités économiques et sociales
+- **Titre** : ACTION n° 01 : Représentation des activités économiques et sociales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2621,10 +2513,8 @@ Les crédits de titre 2 affectés à cette action, à hauteur de 23 640 268 €,
 
 - 12 322 504 € d’indemnités des membres, - 6 263 288 € au titre du financement de la Caisse de retraite, - 5 054 476 € au titre de la rémunération de 43 personnels correspondant à 13 administrateurs, 12 administrateurs adjoints, 6 agents de catégorie B, 10 agents de catégorie C et 2 personnels non-titulaires. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p080-t479 pages=80 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2642,10 +2532,8 @@ Chaque action comprend désormais la part de dépenses de fonctionnement qui lui
 <!-- p. 81 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 81 -->
 
-### ACTION n° 02 : Fonctionnement de l’institution
-
 <!-- tableau id=p081-t151 pages=81 -->
-ACTION n° 02 : Fonctionnement de l’institution
+- **Titre** : ACTION n° 02 : Fonctionnement de l’institution
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2657,10 +2545,8 @@ ACTION n° 02 : Fonctionnement de l’institution
 
 L’action 02, fixée à 5 759 913 €, est constituée uniquement de la rémunération prévisionnelle de 90 personnels, correspondant à 3 administrateurs, 7 administrateurs adjoints, 15 agents de catégorie B, 57 agents de catégorie C et 8 agents contractuels. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p081-t379 pages=81 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2671,10 +2557,8 @@ Les crédits de fonctionnement prévus sont de 3 000 000 €. Le montant est en 
 
 - achats non stockés et fournitures (dont pièces de rechange, eau, gaz, électricité, papier.) : de l’ordre de 1 M€, - charges externes (dont entretien des bâtiments, entretien des matériels, colloques, abonnements et achats de livres…) : de l’ordre de 1 M€, - formation (y compris formation informatique) : de l’ordre de 0,1 M€, - frais postaux et de télécommunications : de l’ordre de 0,3 M€, - divers autres charges (dont gardiennage, nettoyage des locaux) : de l’ordre de 0,6 M€.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p081-t612 pages=81 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2686,10 +2570,8 @@ Les crédits demandés sont de 1 050 000 € destinés à la réfection de l’h
 <!-- p. 82 -->
 <!-- entete-page: 82 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 03 : Communication et international
-
 <!-- tableau id=p082-t151 pages=82 -->
-ACTION n° 03 : Communication et international
+- **Titre** : ACTION n° 03 : Communication et international
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2701,10 +2583,8 @@ ACTION n° 03 : Communication et international
 
 Les crédits de personnels de l’action 3 sont fixés à hauteur de 1 611 019 € au titre de la rémunération de 29 personnels, correspondant à 2 administrateurs adjoints, 2 agents de catégorie B, 18 agents de catégorie C et 7 agents contractuels. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t395 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2754,10 +2634,8 @@ L’objectif assigné pour 2012, au titre de la performance de la gestion publiq
 
 Les moyens prévus pour l’année 2012 s’inscrivent dans le cadre assigné par la programmation triennale 2011-2013 et doivent permettre, à périmètre constant, aux juridictions financières d’assurer l’exercice de leurs missions actuelles.
 
-### Ces moyens n’incluent pas les conséquences budgétaires qui découleraient de l’adoption du projet de loi portant réforme des juridictions financières. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p086-t656 pages=86 -->
-Ces moyens n’incluent pas les conséquences budgétaires qui découleraient de l’adoption du projet de loi portant réforme des juridictions financières. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : Ces moyens n’incluent pas les conséquences budgétaires qui découleraient de l’adoption du projet de loi portant réforme des juridictions financières. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2789,10 +2667,8 @@ Ces moyens n’incluent pas les conséquences budgétaires qui découleraient de
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p088-t254 pages=88 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2803,10 +2679,8 @@ Ces moyens n’incluent pas les conséquences budgétaires qui découleraient de
 | Total |  | 186 201 628 | 27 459 281 | 455 000 | 50 000 | 214 165 909 | 582 000 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t442 pages=88 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2822,10 +2696,8 @@ Ces moyens n’incluent pas les conséquences budgétaires qui découleraient de
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p089-t255 pages=89 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2836,10 +2708,8 @@ Ces moyens n’incluent pas les conséquences budgétaires qui découleraient de
 | Total |  | 181 405 829 | 46 029 812 | 1 980 000 | 375 000 | 229 790 641 | 550 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t442 pages=89 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2853,10 +2723,8 @@ Ces moyens n’incluent pas les conséquences budgétaires qui découleraient de
 <!-- p. 90 -->
 <!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p090-t237 pages=90 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -2881,10 +2749,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p091-t236 pages=91 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2998,7 +2864,7 @@ Le contrôle de la régularité est essentiel pour garantir la qualité du servi
 ### INDICATEUR 1.1 : Proportion de la masse financière jugée ou certifiée
 
 <!-- tableau id=p095-t470 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3022,7 +2888,7 @@ Par ailleurs, la mesure de l’appréciation de la qualité de la gestion publiq
 ### INDICATEUR 2.1 : Proportion des entités contrôlées dans l’année par rapport à l’ensemble du champ de contrôle des juridictions financières
 
 <!-- tableau id=p096-t600 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3060,7 +2926,7 @@ Cour et CRTC : Le taux est constitué par le rapport entre la somme des recomman
 ### INDICATEUR 2.3 : Contribution des juridictions financières au débat public
 
 <!-- tableau id=p097-t391 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3091,7 +2957,7 @@ Pour les années 2011 et 2012, la cible de l’indicateur 3.2 est maintenue.
 ### INDICATEUR 3.1 : Activité consacrée aux missions de conseil et d’expertise (hors "58-2")
 
 <!-- tableau id=p098-t148 pages=98 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3106,7 +2972,7 @@ Le taux est constitué par le ratio : nombre de jours de contrôle en équivalen
 ### INDICATEUR 3.2 : Réalisation des travaux dans les délais
 
 <!-- tableau id=p098-t426 pages=98 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3130,7 +2996,7 @@ De même, la fonction soutien est impactée en 2011 par le déploiement de l’a
 ### INDICATEUR 4.1 : Poids de la masse salariale de la fonction soutien par rapport à la masse salariale globale des juridictions financières
 
 <!-- tableau id=p099-t160 pages=99 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3146,10 +3012,8 @@ L’indicateur est constitué du rapport : masse salariale de la fonction soutie
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p100-t221 pages=100 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3160,10 +3024,8 @@ L’indicateur est constitué du rapport : masse salariale de la fonction soutie
 | Total |  | 186 201 628 | 27 964 281 | 214 165 909 | 186 201 628 | 28 374 840 | 214 576 468 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p100-t421 pages=100 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -3184,10 +3046,9 @@ DÉPENSES DE PERSONNEL
 
 AE = CP
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p100-t690 pages=100 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p100-t690 pages=100 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3316,10 +3177,8 @@ Pour les magistrats et rapporteurs, les modes de recrutements privilégiés deme
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p103-t374 pages=103 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -3334,10 +3193,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les agents de la Cour des Comptes sont positionnés sur la ligne « Administration centrale ». Les agents CRTC sont placés sur la ligne « services régionaux ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p103-t598 pages=103 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3351,10 +3208,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 104 -->
 <!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### Ventilation des ETPT rémunérés par action
-
 <!-- tableau id=p104-t143 pages=104 -->
-Ventilation des ETPT rémunérés par action
+- **Titre** : Ventilation des ETPT rémunérés par action
 
 |  | ETPT | Coûts salariaux en M€ (*) | Salaires (hors charges employeurs) en M€(*) |
 | --- | --- | --- | --- |
@@ -3364,7 +3219,7 @@ Ventilation des ETPT rémunérés par action
 | Action n° 4 | 386 | 24,670 | 19,140 |
 | Total | 1 840 | 184,861 | 142,839 |
 
-* Ces crédits ne comprennent pas les prestations sociales et  les allocations facultatives. Le coût des salaires toutes charges comprises (hors prestations sociales et allocations facultatives) est de 184,861 M€ en 2012. Le contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique constitue la mission majeure des juridictions financières avec plus de 47,1 % des emplois et 57,3 % de la masse salariale. Le contrôle externe et indépendant des comptes publics représente 26,6% des emplois et 23,7 % de la masse salariale, tandis que les moyens en personnel alloués à la fonction de soutien correspondent à 21 % des emplois et environ 13,4 % de la masse salariale. Enfin, l'action conseil et expertise représente un peu plus de 5,3 % des emplois et 5,6 % de la masse salariale.
+- **Note** : * Ces crédits ne comprennent pas les prestations sociales et les allocations facultatives. Le coût des salaires toutes charges comprises (hors prestations sociales et allocations facultatives) est de 184,861 M€ en 2012. Le contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique constitue la mission majeure des juridictions financières avec plus de 47,1 % des emplois et 57,3 % de la masse salariale. Le contrôle externe et indépendant des comptes publics représente 26,6% des emplois et 23,7 % de la masse salariale, tandis que les moyens en personnel alloués à la fonction de soutien correspondent à 21 % des emplois et environ 13,4 % de la masse salariale. Enfin, l'action conseil et expertise représente un peu plus de 5,3 % des emplois et 5,6 % de la masse salariale.
 <!-- /tableau -->
 
 ### Répartition des ETPT par action en 2012
@@ -3406,10 +3261,8 @@ Action 4 : Soutien aux activités des juridictions financières
 <!-- p. 105 -->
 <!-- entete-page: PLF 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 105 -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p105-t150 pages=105 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -3423,10 +3276,8 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 La rubrique « administrant et gérant » intègre les agents chargés de la paie et des retraites. L’indicateur ne prend pas en compte un tiers des magistrats de la Cour, qui exercent des fonctions hors juridictions et ne sont pas comptabilisés dans le plafond d’emplois, mais qui nécessitent cependant des actes de gestion.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p105-t419 pages=105 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -3450,10 +3301,8 @@ La rubrique « administrant et gérant » intègre les agents chargés de la pai
 
 Au lieu de « Mesures bas salaires », lire « Compte épargne-temps »
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p105-t696 pages=105 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -3474,10 +3323,8 @@ Les coûts d’entrée et de sortie mentionnés ci-dessus peuvent connaître des
 
 Le PLF 2012 est construit avec une valeur du point de la fonction publique de 55,5635 € au 1er janvier 2012. Il intègre un montant de 0,13 M€ au titre de l’incidence financière de la mise en œuvre des mesures liées à la garantie individuelle du pouvoir d’achat et un montant de 0,17 M€ au titre du Compte Epargne Temps.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p106-t310 pages=106 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3492,10 +3339,8 @@ Le coût total des mesures catégorielles, s’élève à 0,50 M€ pour l’inc
 
 Globalement, le GVT positif de l’ensemble des personnels des juridictions financières s’élève à 2,21 %. Le GVT des personnels administratifs et techniques des juridictions financières est pour les catégories A de 2,67 %, pour les catégories B de 1,56 % et pour les catégories C de 2,15 %. Pour les agents de la catégorie A+, principalement les magistrats de la Cour des comptes et des chambres régionales et territoriales des comptes, le GVT positif est de 2,25 %.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p106-t628 pages=106 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -3514,10 +3359,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires (taux 5,4 %) est de l’ordre de 3,70 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de l’ordre de 0,35 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p107-t227 pages=107 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -3533,10 +3376,8 @@ PRESTATIONS SOCIALES
 
 Les crédits consacrés aux prestations et allocations sociales sont estimés à 1,34 M€ dont près de 40 % concernent le remboursement des trajets domicile-travail.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p107-t438 pages=107 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -3566,10 +3407,8 @@ L’action sociale mise en œuvre dans les juridictions financières couvre plus
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p108-t180 pages=108 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3586,9 +3425,8 @@ INDICATEURS IMMOBILIERS
 | + | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE 16,12 CP 21,60 | AE 1,39 CP 5,68 | AE 6,39 CP 11,02 |
 | + | 12 | Coût des travaux structurants | € | AE CP | AE CP | AE CP |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
-
-** S’agissant des données immobilières SUN et SUN/poste de travail, ces données brutes ne sont pas définitives et sont transmises sous toutes réserves, compte tenu des modifications intervenues dans les prescriptions s’agissant des modalités de recensement des surfaces ainsi que du processus d’actualisation et de fiabilisation en cours.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
+- **Note** : ** S’agissant des données immobilières SUN et SUN/poste de travail, ces données brutes ne sont pas définitives et sont transmises sous toutes réserves, compte tenu des modifications intervenues dans les prescriptions s’agissant des modalités de recensement des surfaces ainsi que du processus d’actualisation et de fiabilisation en cours.
 <!-- /tableau -->
 
 Comme mentionné précédemment, au regard de la spécificité des juridictions financières, il convient, au lieu de « Administration centrale » de lire « Cour des comptes » et au lieu de « Services déconcentrés » de lire « Chambres régionales et territoriales des comptes ».
@@ -3602,10 +3440,8 @@ Le coût de l’entretien lourd (ligne 10) correspond aux prévisions de consomm
 <!-- p. 109 -->
 <!-- entete-page: PLF 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 109 -->
 
-### RATIO D’EFFICIENCE BUREAUTIQUE
-
 <!-- tableau id=p109-t154 pages=109 -->
-RATIO D’EFFICIENCE BUREAUTIQUE
+- **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
 
 | Ratio bureautique | 2010 | 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -3657,10 +3493,8 @@ Le projet de la loi de finances 2012 du programme 164 n’intègre pas l’impac
 <!-- p. 111 -->
 <!-- entete-page: PLF 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 111 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p111-t173 pages=111 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3686,9 +3520,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 1 553 413 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 14 977 403 |
 | + |  | 14 977 403 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le niveau des engagements sur années antérieures non couverts par des paiements au 31/12/2010, soit 5 M€, correspond à 1,4 M€ d'investissements immobiliers, notamment l'opération immobilière "modernisation du bâtiment Saint Honoré" pour 1,13 M€, et 3,6 M€ de dépenses de fonctionnement courant. La prévision du solde des engagements non couverts par des crédits de paiement à la fin de l'année 2012 s'élève à environ 19 M€. Elle s'explique pour une large part par l'inscription en 2011 d'une provision d'autorisations d'engagements de 18 M€ destiné à faire face, le cas échéant, à la budgétisation de contrats de location qui n'incluraient pas de cause unilatérale de résiliation, nécessitant ainsi l'engagement des AE sur l'ensemble de la durée ferme du bail. Au sein de cette provision, il est prévu à ce stade que 8,8 M€ d'AE seront consommées en 2011 pour un contrat de location pluriannuel. 9,2 M€ d'autorisations d'engagements seront ainsi non couvertes par des paiements. Le solde de ce montant correspond à des dépenses de fonctionnement courant et aux opérations d'investissement immobilières qui seront pour l'essentiel achevées à la fin de l'année 2011 et qui n'influeront donc qu'à la marge les années 2013 et 2014.
 
@@ -3697,10 +3531,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Contrôle externe et indépendant des comptes publics
-
 <!-- tableau id=p113-t207 pages=113 -->
-ACTION n° 01 : Contrôle externe et indépendant des comptes publics
+- **Titre** : ACTION n° 01 : Contrôle externe et indépendant des comptes publics
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3720,10 +3552,8 @@ Le contrôle externe et indépendant des comptes publics concerne 490 ETPT  dont
 
 - 89 agents de catégorie C. Les crédits demandés correspondent aux dépenses de personnel, toutes charges incluses (y compris pensions civiles et prestations sociales). Le coût moyen annuel, par ETPT, s’élève à 69 088 € hors charges et à 89 332 € charges incluses. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t518 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3739,10 +3569,8 @@ Les crédits d’investissement du programme sont intégralement affectés à l�
 <!-- p. 114 -->
 <!-- entete-page: 114 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 02 : Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique
-
 <!-- tableau id=p114-t147 pages=114 -->
-ACTION n° 02 : Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique
+- **Titre** : ACTION n° 02 : Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3763,7 +3591,7 @@ Les crédits de fonctionnement du programme étant consacrés aux prestations de
 ### DÉPENSES D’INVESTISSEMENT
 
 <!-- tableau id=p114-t606 pages=114 -->
-Les crédits d’investissement du programme sont intégralement affectés à l’action n° 04. ACTION n° 03 : Conseil et expertise
+- **Titre** : Les crédits d’investissement du programme sont intégralement affectés à l’action n° 04. ACTION n° 03 : Conseil et expertise
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3811,10 +3639,8 @@ L’action « soutien aux activités des juridictions financières » concerne 3
 
 - 190 agents de catégorie C. Les crédits demandés correspondent aux dépenses des personnels de direction et des personnels affectés à la gestion des moyens des juridictions financières charges incluses (y compris pensions civiles et prestations sociales). Le coût moyen annuel, par ETPT, s’élève 49 587 € hors charges et à 63 911 € charges incluses. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p115-t691 pages=115 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3837,15 +3663,13 @@ Il s’agit uniquement des moyens de fonctionnement de l’administration (moyen
 | Ressources humaines | 1,84 | 1,84 | 7,0 % | 7,0 % |
 | Total | 26,06 | 26,14 | 100 % | 100 % |
 
-* y compris les loyers budgétaires.
+- **Note** : * y compris les loyers budgétaires.
 <!-- /tableau -->
 
 Parmi ces dépenses, le poste « dépenses immobilières » représente plus de la moitié des crédits demandés sur le titre 3. Sur ce montant, la dépense prévisionnelle des loyers s’élève à 8,62 M€ (en CP), y compris les loyers budgétaires, et, à 5,97 M€ (en CP), hors loyers budgétaires. Le solde intègre notamment les prévisions de dépenses au titre des fluides soit 1,01 M€, du nettoyage soit 1,36 M€, de l’entretien courant soit 1,58 M€ et du gardiennage soit 0,63 M€. Les dépenses informatiques s’élèvent à 2,88 M€ et seront consacrées à la poursuite de la mise en œuvre de la refonte des outils de contrôle juridictionnel et à l’accompagnement du processus de dématérialisation des comptes publics. A ces prévisions de consommations viennent s’ajouter les dépenses de télécommunication pour 1,11 M€. Les dépenses de logistique concernent pour environ 30%, les transports et déplacements (essentiellement les déplacements effectués par les magistrats dans le cadre de leurs contrôles). Le solde est consacré aux dépenses courantes (fournitures, petit équipement, etc.). Cette dépense regroupe notamment le fonctionnement courant pour 2,937 M€, le petit équipement à hauteur de 0,83 M€ et les déplacements pour 2,233 M€. L’unité de justification « ressources humaines » regroupe essentiellement l’action sociale (0,9 M€) et la formation (0,75 M€). Des recettes, à hauteur de 0,06 M€, sont attendues au titre de la vente de biens mobiliers.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p116-t697 pages=116 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3859,7 +3683,7 @@ L’ensemble des dépenses d’investissement indivises de la Cour des comptes e
 <!-- entete-page: PLF 2012 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 117 -->
 
 <!-- tableau id=p117-t156 pages=117 -->
-La prévision de consommation de ces crédits est la suivante :
+- **Titre** : La prévision de consommation de ces crédits est la suivante :
 
 | Unités de justification | AE en M€ | CP en M€ |
 | --- | --- | --- |
@@ -3876,10 +3700,8 @@ Le budget pluriannuel 2011-2013 du programme n’intégrant pas de grandes opér
 
 - par la poursuite d’opérations lancées en 2011 (0,3 M€ en CP).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p117-t349 pages=117 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3941,10 +3763,8 @@ Soutien aux activités des juridictions financières
 
 Soutien aux activités des juridictions financières
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p118-t613 pages=118 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

@@ -704,10 +704,8 @@ Ainsi, vingt programmes relevant de neuf missions contribuent à ce premier axe 
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
-### P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
-
 <!-- tableau id=p025-t225 pages=25 -->
-P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
+- **Titre** : P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -761,10 +759,8 @@ Le programme 215 contribue financièrement au développement de l’agriculture 
 
 - reconnaître une agriculture qui préserve l’environnement et valorise le paysage polynésien.
 
-### P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
-
 <!-- tableau id=p026-t493 pages=26 -->
-P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
+- **Titre** : P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -786,10 +782,8 @@ S’agissant des prêts bonifiés destinés aux PME, le cœur de cible des inter
 
 Depuis 2010, les nouveaux engagements au titre de la présente ligne relèvent du programme 123 « Conditions de vie Outre-mer ». Seuls les CP correspondant à des engagements antérieurs à 2010 sont couverts par le programme 110. Ainsi la consommation de CP en 2018 s’est établie à 7,8 M€. La prévision d’exécution 2019 s’établit à 6,9 M€ de CP au titre du programme 110. Pour l’exercice 2020, le besoin de CP à ce titre s’établit à 5,7 M€.
 
-### P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
-
 <!-- tableau id=p027-t261 pages=27 -->
-P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
+- **Titre** : P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -873,10 +867,8 @@ L’opérateur pivot en charge de la mise en œuvre de la politique française d
 <!-- p. 30 -->
 <!-- entete-page: 30 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
-### P164 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
-
 <!-- tableau id=p030-t152 pages=30 -->
-P164 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
+- **Titre** : P164 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -934,10 +926,8 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T2,
 
 Au 30/09/2019, les crédits programmés en PLF 2020 n'ont pas été communiqués par le responsable de programme.
 
-### P220 STATISTIQUES ET ÉTUDES ÉCONOMIQUES
-
 <!-- tableau id=p031-t444 pages=31 -->
-P220 STATISTIQUES ET ÉTUDES ÉCONOMIQUES
+- **Titre** : P220 STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -963,10 +953,8 @@ Les dépenses d’interventions (dépenses de titre 6) correspondent à la dotat
 
 Par ailleurs, la loi du 28 février 2017 relative à l'égalité réelle pour l'outre-mer a prévu le déploiement d'un recensement annuel à Mayotte. Pour préparer la mise en place de ce nouveau dispositif prévue en 2020, des renforts en personnels, notamment en cadres A sont mis en place progressivement dès 2019. Cette opération nouvelle va se traduire par une augmentation de la dotation forfaitaire de recensement ainsi que par des dépenses de fonctionnement supplémentaires, notamment du fait de l’installation de l’établissement dans des locaux plus grands pour permettre l’accueil des nouveaux agents.
 
-### P305 STRATÉGIE ÉCONOMIQUE ET FISCALE
-
 <!-- tableau id=p032-t372 pages=32 -->
-P305 STRATÉGIE ÉCONOMIQUE ET FISCALE
+- **Titre** : P305 STRATÉGIE ÉCONOMIQUE ET FISCALE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1005,7 +993,7 @@ Les prestations fournies par l’IEOM sont les suivantes :
 - la responsabilité du traitement automatisé des comptes ouverts en Nouvelle-Calédonie, en Polynésie française et à Wallis-et-Futuna, dans le cadre du « fichier des comptes d’outre-mer » (FICOM) et le contrôle de la multi-détention des livrets A.
 
 <!-- tableau id=p033-t331 pages=33 -->
-En rémunération de ces prestations, les crédits prévus pour 2020 s’élèvent à 5 M€ (en AE et CP). Ces crédits ne sont pas répartis par collectivité ou territoire.
+- **Titre** : En rémunération de ces prestations, les crédits prévus pour 2020 s’élèvent à 5 M€ (en AE et CP). Ces crédits ne sont pas répartis par collectivité ou territoire.
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1036,10 +1024,8 @@ Les dépenses afférentes à ces prêts sont constituées :
 
 Ces dépenses évoluent à la baisse en lien avec le dispositif qui est fermé et en voie d’extinction.
 
-### P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
-
 <!-- tableau id=p034-t235 pages=34 -->
-P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
+- **Titre** : P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1120,10 +1106,8 @@ Parallèlement, un abondement de près de 200 000 € a été réalisé afin d
 
 En 2018, la DGFiP a bénéficié d’une enveloppe de crédits immobiliers spécifique au titre de la transformation de son réseau. La DRFiP de la Guyane a été concernée par cette mesure au titre du projet de rénovation d’un site implanté à Cayenne.
 
-### P138 EMPLOI OUTRE-MER
-
 <!-- tableau id=p036-t223 pages=36 -->
-P138 EMPLOI OUTRE-MER
+- **Titre** : P138 EMPLOI OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1145,9 +1129,9 @@ Le maintien et la création d’emplois ainsi que l’amélioration de l’emplo
 | › Martinique | 17,7 % | 17,8 % | -0,1 pt |
 | › Mayotte | 35,1 % | 29,6 % | \+5,5 pts |
 | › Hexagone | 9,1 % | 8,7 % | \+0,4 pt |
-<!-- /tableau -->
 
-Source  : enquêtes emploi INSEE en continu 2018 1
+- **Source** : enquêtes emploi INSEE en continu 2018 1
+<!-- /tableau -->
 
 Cette situation impose à l’État de poursuivre son effort en faveur d’une politique équilibrée de développement économique et social des collectivités d’outre-mer dans une perspective de réduction des écarts constatés avec l’Hexagone.
 
@@ -1205,10 +1189,8 @@ Le programme 138 est géré au moyen de trois budgets opérationnels de programm
 
 2Sur l’action 1 du programme 138 sont désormais imputés exclusivement les dispositifs d’allègement et d’exonération de cotisations patronales de sécurité sociale.
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p038-t251 pages=38 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1268,10 +1250,8 @@ Un an après la publication du Livre bleu outre-mer, qui traduit l’ensemble de
 
 Le ministère des outre-mer s’appuie sur l’opérateur Atout France, chargé, d’une part, de la promotion de la destination France et de ses savoir-faire à l’étranger et en France hexagonale et ultramarine, et d’autre part, d’une mission d’expertise en ingénierie afin d’accroître la compétitivité des entreprises touristiques françaises, ainsi que l’attractivité des destinations de la métropole et d’outre-mer.
 
-### P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
 <!-- tableau id=p039-t564 pages=39 -->
-P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
+- **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1340,10 +1320,8 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 
 Plus précisément, les études et les CPER sont respectivement gérés par la direction des stratégies territoriales et la mission « contractualisation et partenariats territoriaux ».
 
-### P102 ACCÈS ET RETOUR À L'EMPLOI
-
 <!-- tableau id=p041-t577 pages=41 -->
-P102 ACCÈS ET RETOUR À L'EMPLOI
+- **Titre** : P102 ACCÈS ET RETOUR À L'EMPLOI
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1465,10 +1443,8 @@ Fin juin 2019, 11 entreprises à but d’emploi ont été créées au total sur 
 <!-- p. 46 -->
 <!-- entete-page: 46 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
-### P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
-
 <!-- tableau id=p046-t152 pages=46 -->
-P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
+- **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1539,10 +1515,8 @@ La transformation du système de formation professionnelle initié par la loi du
 
 Afin de simplifier et rendre plus transparent le système de formation professionnelle, y compris dans la répartition et l’usage des fonds, l’établissement public France compétences a été créé au 1er janvier 2019. C’est un nouvel acteur important dans le système de formation professionnelle. Au-delà de ses missions de répartition des fonds, France compétences est d’abord une autorité de régulation, et un acteur en charge de canaliser la réflexion sur les évolutions des besoins de formation et les comportements des acteurs, notamment des financeurs. Son pouvoir de recommandations a déjà été exercé avec succès pour réduire des écarts constatés dans la fixation des niveaux de prise en charge des contrats d’apprentissage par les branches professionnelles. France compétences a aussi vocation à développer des missions d’observation et d’évaluation, et à contribuer ainsi à la stratégie nationale de développement des compétences.
 
-### P111 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
-
 <!-- tableau id=p048-t589 pages=48 -->
-P111 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
+- **Titre** : P111 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1584,10 +1558,8 @@ Les crédits d'interventions du programme 111 permettent de financer :
 
 - des actions visant à développer le dialogue social de niveau local ou territorial afin de favoriser la négociation collective là où, du fait de la faiblesse des acteurs locaux, le dialogue social éprouve des difficultés à naître.
 
-### P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
-
 <!-- tableau id=p049-t579 pages=49 -->
-P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
+- **Titre** : P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1642,10 +1614,8 @@ Dans le nouveau périmètre du programme 155, aucun investissement structurant n
 
 Il n’y a pas de dispositifs d’intervention en outre-mer inscrits sur le programme 155.
 
-### P775 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
-
 <!-- tableau id=p051-t373 pages=51 -->
-P775 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
+- **Titre** : P775 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1685,10 +1655,8 @@ Chaque année, des crédits du programme 775 sont délégués à FranceAgriMer p
 
 Les crédits du programme 775 sont délégués à FranceAgrimer pour son programme d’assistance technique.
 
-### P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
-
 <!-- tableau id=p052-t415 pages=52 -->
-P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
+- **Titre** : P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1842,10 +1810,8 @@ Les rhums traditionnels des DOM bénéficient d'un dispositif fiscal dérogatoir
 <!-- p. 56 -->
 <!-- entete-page: 56 Outre-mer DPT DÉVELOPPER L’EMPLOI LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER PLF 2020 -->
 
-### P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- tableau id=p056-t152 pages=56 -->
-P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
+- **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1972,10 +1938,8 @@ S’agissant des échanges de marchandises, en 2020, la douane réaffirmera son 
 
 Par ailleurs, des mesures spécifiques à chaque DROM-COM sont mises en œuvre. Ainsi, la DGDDI a accompagné le territoire de la Polynésie comme assistance à la maîtrise d’ouvrage dans le cadre du développement du nouveau système de dédouanement dématérialisé « Fenix ». Ce projet a abouti le 27 juin 2019 après 5 ans de travail. Ainsi, après le lancement de la « Taxation des voyageurs » à l’aéroport en 2017 proposé par la douane, les volets « fret express », fret maritime et aérien sont opérationnels. Ce nouveau logiciel permet de gagner du temps en dématérialisant la déclaration en douane, l’application étant disponible sur Internet. Des simplifications ont été proposées par la douane afin de permettre des opérations de dédouanement plus rapides. La douane a accompagné les opérateurs à travers des formations et des réunions de suivi tout au long du projet.
 
-### P343 PLAN FRANCE TRÈS HAUT DÉBIT
-
 <!-- tableau id=p060-t269 pages=60 -->
-P343 PLAN FRANCE TRÈS HAUT DÉBIT
+- **Titre** : P343 PLAN FRANCE TRÈS HAUT DÉBIT
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2042,10 +2006,8 @@ Sur Saint-Martin, la présence de réseaux très hauts débit et les nombreuses 
 
 L’Agence du Numérique au travers de la Mission Très Haut Débit, pour la mise en œuvre du Plan France Très Haut Débit, et de la Mission France Mobile, pour le diagnostic de couverture mobile, participe activement à ces dispositifs ultramarins. Elle est accompagnée dans ses missions du Service de l’Economie Numérique de la DGE, de l’Autorité de régulation des communications électroniques et des postes et de la Caisse des dépôts et consignations.
 
-### P833 AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
-
 <!-- tableau id=p062-t522 pages=62 -->
-P833 AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
+- **Titre** : P833 AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2082,7 +2044,7 @@ L’action 4, versée par douzième, vise à financer la politique de la formati
 À partir de 2019, la politique sociale du RMI-RSA est re-centralisée en Guyane et à Mayotte.
 
 <!-- tableau id=p063-t336 pages=63 -->
-Pour le Département de Mayotte, l’action 2 comporte une avance exceptionnelle (versée en totalité en janvier)
+- **Titre** : Pour le Département de Mayotte, l’action 2 comporte une avance exceptionnelle (versée en totalité en janvier)
 
 | Composantes (de cette avance) | Référence II article 39 LFI 2012 | Montant-2019 en euro | Modalités de versement |
 | --- | --- | --- | --- |
@@ -2130,7 +2092,7 @@ L’indicateur retenu permet de mesurer l’effet des exonérations de cotisatio
 ### INDICATEUR DPT-929-1360
 
 <!-- tableau id=p064-t498 pages=64 -->
-DPT-Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM (du point de vue du citoyen)
+- **Titre** : DPT-Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2195,7 +2157,7 @@ L’indicateur 2.1 (qui est également indicateur de la mission) mesure l’inse
 ### INDICATEUR DPT-930-1362
 
 <!-- tableau id=p066-t231 pages=66 -->
-DPT-Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
+- **Titre** : DPT-Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,7 +2209,7 @@ Concernant le taux de sorties anticipées (sous-indicateur 2.1.2), la tendance c
 ### INDICATEUR DPT-930-3915
 
 <!-- tableau id=p067-t313 pages=67 -->
-DPT-Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
+- **Titre** : DPT-Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2286,7 +2248,7 @@ Pour 2019 et 2020, les cibles sont donc augmenté à hauteur de 61 % puis 62 %
 ### INDICATEUR DPT-231-3631
 
 <!-- tableau id=p068-t276 pages=68 -->
-DPT-Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat aidé (du point de vue du citoyen)
+- **Titre** : DPT-Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat aidé (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2302,7 +2264,7 @@ DPT-Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat ai
 ### INDICATEUR DPT-232-3651
 
 <!-- tableau id=p068-t529 pages=68 -->
-DPT-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage (du point de vue du citoyen)
+- **Titre** : DPT-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage (du point de vue du citoyen)
 
 | Taux d’insertion dans l’emploi des salariés ayant bénéficié d'un contrat d’apprentissage - Guadeloupe | Unité › % | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2377,7 +2339,7 @@ La part des apprentis préparant un diplôme de niveau IV et V est fixée à 71%
 ### INDICATEUR DPT-232-6211
 
 <!-- tableau id=p070-t206 pages=70 -->
-DPT-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation (par tranche d'âge de : -26 ans, 26-45 ans, +45 ans) (du point de vue du citoyen)
+- **Titre** : DPT-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation (par tranche d'âge de : -26 ans, 26-45 ans, +45 ans) (du point de vue du citoyen)
 
 | Moins de 26 ans - Outre-mer | Unité › % | 2017 Réalisation › Non déterminé | 2018 Réalisation | 2019 Prévision PAP 2019 › Non déterminé | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible › Non déterminé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2496,10 +2458,8 @@ Aussi, contribuent à ce deuxième axe quatorze programmes relevant de 5 mission
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
-### P167 LIENS ENTRE LA NATION ET SON ARMÉE
-
 <!-- tableau id=p072-t710 pages=72 -->
-P167 LIENS ENTRE LA NATION ET SON ARMÉE
+- **Titre** : P167 LIENS ENTRE LA NATION ET SON ARMÉE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2515,10 +2475,8 @@ Le programme 167 « Liens entre la Nation et son armée », sous la responsabili
 
 Il est rattaché à l’axe 2 de la politique transversale outre-mer (« offrir une véritable égalité des chances à la jeunesse outre-mer »), à travers l’organisation de la journée « défense et citoyenneté » et la politique de mémoire mise en œuvre dans les territoires.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
-
 <!-- tableau id=p073-t276 pages=73 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2552,10 +2510,8 @@ Parmi les nombreuses initiatives conçues par les services d’outre-mer figuren
 
 De plus, L’ONAC-VG, y compris en outre-mer, se tourne résolument vers la « nouvelle génération du feu », c’est-à-dire vers les militaires ayant participé aux opérations extérieures (« OPEX ») des dernières décennies. Ressortissants de l’Office, au même titre que les anciens combattants des deux Guerres Mondiales, de l’Indochine et de l’Algérie, ces engagés ou anciens appelés volontaires sont aujourd’hui au cœur du dispositif solidaire et mémoriel de l’ONAC-VG.
 
-### P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
 <!-- tableau id=p074-t361 pages=74 -->
-P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
+- **Titre** : P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2620,10 +2576,8 @@ Cette organisation déconcentrée se retrouve dans chacune des collectivités d�
 
 Cette organisation déconcentrée conduit à la fixation par chaque recteur, vice-recteur et chef de service d’objectifs et de programmes académiques ou locaux propres à la collectivité considérée.
 
-### P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
 <!-- tableau id=p076-t541 pages=76 -->
-P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
+- **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2684,10 +2638,8 @@ Placée sous la responsabilité du directeur général de l’enseignement scola
 
 Cette organisation déconcentrée se retrouve dans chacune des collectivités d’outre-mer (Wallis et Futuna, Saint-Pierre et Miquelon, Saint-Barthélemy et Saint-Martin) dans laquelle chaque vice-recteur ou chef du service de l’éducation met en œuvre sur le territoire considéré les responsabilités que son statut particulier réserve à l’Etat. En Polynésie française et en Nouvelle-Calédonie, au regard de leur statut d’autonomie, l’enseignement scolaire a été transféré aux Pays dans le cadre d’une répartition des compétences entre les autorités locales et le vice-recteur.
 
-### P230 VIE DE L'ÉLÈVE
-
 <!-- tableau id=p078-t501 pages=78 -->
-P230 VIE DE L'ÉLÈVE
+- **Titre** : P230 VIE DE L'ÉLÈVE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2734,10 +2686,8 @@ L’effort significatif effectué ces dernières années en matière de dotation
 
 A la fin 2018, le programme 230 comptait 4 589 ETPT outre-mer.
 
-### P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
-
 <!-- tableau id=p080-t300 pages=80 -->
-P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
+- **Titre** : P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2781,10 +2731,8 @@ La mise en œuvre du programme, placé sous la responsabilité de la directrice 
 
 -aucun opérateur n’est subventionné par le programme 139.
 
-### P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
 <!-- tableau id=p081-t408 pages=81 -->
-P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
+- **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2863,10 +2811,8 @@ L’opération initiale, consistant à restructurer l’implantation principale 
 
 Un nouveau projet de démolition-construction d’un bâtiment sur le site de Tartenson est à l’étude et sera présenté en CNIP en 2020. Parallèlement, une étude sur la valorisation du site Terreville est également conduite.
 
-### P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
-
 <!-- tableau id=p083-t473 pages=83 -->
-P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
+- **Titre** : P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2936,7 +2882,7 @@ Enfin, dans le secteur pacifique, les collectivités d'outre-mer (Polynésie fra
 - dans le privé rythme approprié : 12 établissements scolaires.
 
 <!-- tableau id=p085-t241 pages=85 -->
-Effectifs scolaires à la rentrée 2018
+- **Titre** : Effectifs scolaires à la rentrée 2018
 
 | Région | Public | Privé Temps Plein | Privé à Rythme Approprié | Total DOM-COM |
 | --- | --- | --- | --- | --- |
@@ -2960,7 +2906,7 @@ Effectifs scolaires à la rentrée 2018
 - Apprentis (au 31/12/2017)
 
 <!-- tableau id=p085-t514 pages=85 -->
-(les données 2018 ne sont pas encore disponibles)
+- **Titre** : (les données 2018 ne sont pas encore disponibles)
 
 | Région | Nombre d'apprentis |
 | --- | --- |
@@ -3006,10 +2952,8 @@ Les structures d’enseignement regroupent des établissements publics nationaux
 
 (*) données de l’année scolaire 2017-2018
 
-### P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
 <!-- tableau id=p086-t481 pages=86 -->
-P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
+- **Titre** : P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3075,7 +3019,7 @@ En 2017, 8 emplois nouveaux ont été attribués par le MESRI au CUFR de Mayotte
 Le CUFR de Mayotte effectuera sa première contractualisation en vague E (2020-2024) en prenant en compte le contexte spécifique de son territoire : taux élevé d’étudiants étrangers principalement issus des Comores, développement de la formation et de la recherche, enjeux importants autour de la vie étudiante et de la politique immobilière. Le futur contrat de l’établissement aura pour objectif de conforter l’attractivité et la montée en puissance du CUFR.
 
 <!-- tableau id=p088-t568 pages=88 -->
-D) Actions PIA dans les sites d’Outre-Mer
+- **Titre** : D) Actions PIA dans les sites d’Outre-Mer
 
 | Action | Nom action | Coordinateur | Partenaires |
 | --- | --- | --- | --- |
@@ -3104,10 +3048,8 @@ L'université des Antilles est également partenaire de l'action Géodénergies,
 
 A partir de 2019, les crédits d’investissement mis en place rentrent dans le cadre des contrats de convergence et de transformation qui se substituent aux CPER. Les montants arbitrés pour l’enseignement supérieur correspondent à 4 annuités du CPER 2015-2020. Ils permettront de prendre en charge le financement des opérations inscrites dans le CPER qui n’ont pas été encore lancées et de nouvelles opérations.
 
-### CCT 2019-2022
-
 <!-- tableau id=p089-t365 pages=89 -->
-CCT 2019-2022
+- **Titre** : CCT 2019-2022
 
 | En AE et en M€ | Part Etat CCT (P150 +P231) | Programmation 2019 | Taux d’exécution prévisible fin 2019 |
 | --- | --- | --- | --- |
@@ -3122,10 +3064,8 @@ CCT 2019-2022
 
 Le programme 150 participe à l’investissement en Outre-mer, essentiellement à travers le dispositif de type CPER, contrats de projets Etat-régions 2007-2014, contrat de plan Etat-régions 2015-2020 clôturés de façon anticipée fin 2018 et des contrats de convergence et de transformation (CCT) 2019-2022 en cours de finalisation (cf paragraphe précédent).
 
-### CPER 2007-2014 :
-
 <!-- tableau id=p089-t602 pages=89 -->
-CPER 2007-2014 :
+- **Titre** : CPER 2007-2014 :
 
 | en AE | Part Etat CPER | AE mises en place | Taux d’exécution |
 | --- | --- | --- | --- |
@@ -3135,10 +3075,8 @@ CPER 2007-2014 :
 | ››› Réunion | 27,5 M€ | 20,852 M€ | 75,83 % |
 <!-- /tableau -->
 
-### CPER 2015-2020, clôturés de façon anticipée fin 2018
-
 <!-- tableau id=p089-t726 pages=89-90 -->
-CPER 2015-2020, clôturés de façon anticipée fin 2018
+- **Titre** : CPER 2015-2020, clôturés de façon anticipée fin 2018
 
 | En AE et en M€ | Part Etat du CPER 2015-2020 (P150 +P231) | Total AE mises en place de 2015 à 2018 | Taux d’exécution fin 2018 |
 | --- | --- | --- | --- |
@@ -3153,7 +3091,7 @@ CPER 2015-2020, clôturés de façon anticipée fin 2018
 <!-- entete-page: 90 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
 <!-- tableau id=p090-t206 pages=90 -->
-Par ailleurs dans les contrats Etat-collectivités qui ont été signés en Nouvelle-Calédonie et Polynésie Française, le MESRI participe financièrement sur le programme 150 comme suit :
+- **Titre** : Par ailleurs dans les contrats Etat-collectivités qui ont été signés en Nouvelle-Calédonie et Polynésie Française, le MESRI participe financièrement sur le programme 150 comme suit :
 
 |  | Part Etat au contrat | Total AE P150 mises en place de 2015 à 2018 | Programmation 2019 | Taux d’exécution prévisible fin 2019 |
 | --- | --- | --- | --- | --- |
@@ -3251,10 +3189,8 @@ En 2017-2018, 36 500 étudiants sont inscrits dans l’une des six université
 
 En 2017-2018, le nombre de nouveaux entrants reste stable après une baisse en 2016 (- 5,1 %).
 
-### P231 VIE ÉTUDIANTE
-
 <!-- tableau id=p092-t547 pages=92 -->
-P231 VIE ÉTUDIANTE
+- **Titre** : P231 VIE ÉTUDIANTE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3285,7 +3221,7 @@ Le développement du logement étudiant est une priorité en matière de vie ét
 Le programme 231 participe à l’investissement en Outre-mer, essentiellement à travers le dispositif de type CPER, contrats de projets Etat-régions 2007-2014, contrat de plan Etat-régions 2015-2020 clôturés de façon anticipée fin 2018 et des contrats de convergence et de transformation (CCT) 2019-2022 en cours de finalisation. Il contribue au financement de l’amélioration de l’offre de logement étudiant (construction ou rénovation de cités universitaires CROUS).
 
 <!-- tableau id=p093-t560 pages=93 -->
-Seule l’académie de la Réunion sera concernée par le programme 231 dans le cadre des contrats de convergence 2019-2022 à hauteur de 1,428 M€ dont 0,617 M€ correspondant au solde du CPER 2015-2020.
+- **Titre** : Seule l’académie de la Réunion sera concernée par le programme 231 dans le cadre des contrats de convergence 2019-2022 à hauteur de 1,428 M€ dont 0,617 M€ correspondant au solde du CPER 2015-2020.
 
 |  | CPER 2007-2014 AE/CP mise en place | CPER 2015-2020 montant inscrit | CPER 2015-2020 AE (2016-2019) mises en place | CPER 2015-2020 AE 2019 prévue |
 | --- | --- | --- | --- | --- |
@@ -3324,10 +3260,8 @@ L’attention particulière portée aux étudiants ultramarins primo-arrivants e
 
 Les bourses sont essentiellement gérées par les CROUS. Pour les Antilles et la Guyane, un seul CROUS gère les bourses des étudiants relevant des trois académies de la Guadeloupe, la Martinique et la Guyane : il s’agit du CROUS des Antilles-Guyane implanté à Pointe-à-Pitre, sur le campus de Fouillole. La Réunion dispose d’un CROUS à Sainte-Clotilde. Pour la Nouvelle-Calédonie, la Polynésie et Mayotte, qui ne disposent pas de CROUS, la gestion des bourses est assurée par le vice-rectorat.
 
-### P163 JEUNESSE ET VIE ASSOCIATIVE
-
 <!-- tableau id=p094-t449 pages=94 -->
-P163 JEUNESSE ET VIE ASSOCIATIVE
+- **Titre** : P163 JEUNESSE ET VIE ASSOCIATIVE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3339,7 +3273,7 @@ P163 JEUNESSE ET VIE ASSOCIATIVE
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 <!-- tableau id=p094-t638 pages=94 -->
-Les crédits du programme « Jeunesse et vie associative » mis à disposition des services d’Outre-mer relèvent de l’axe 2 « offrir une véritable égalité des chances à la jeunesse outre-mer ».
+- **Titre** : Les crédits du programme « Jeunesse et vie associative » mis à disposition des services d’Outre-mer relèvent de l’axe 2 « offrir une véritable égalité des chances à la jeunesse outre-mer ».
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3456,10 +3390,8 @@ Agence du service civique
 
 La donnée 2015 prenait uniquement en compte les volontaires dont l’organisme financé se situait sur ces territoires, excluant ainsi une partie des volontaires.
 
-### P219 SPORT
-
 <!-- tableau id=p098-t277 pages=98 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3657,10 +3589,8 @@ En 2018, ce fonds a soutenu 42 projets à hauteur de 1M€ dont 4 bénéficiaire
 
 - COL Tahiti Va'a 2018 (Polynésie Française) pour les championnats du monde de Va'a Sprint (13,5K€).
 
-### Tableau récapitulatif de l’ensemble des dépenses accordées par le P219 Sport et par le CNDS puis l’ANS :
-
 <!-- tableau id=p103-t512 pages=103 -->
-Tableau récapitulatif de l’ensemble des dépenses accordées par le P219 Sport et par le CNDS puis l’ANS :
+- **Titre** : Tableau récapitulatif de l’ensemble des dépenses accordées par le P219 Sport et par le CNDS puis l’ANS :
 
 |  | Exécution 2018 › AE | Exécution 2018 › CP | LFI 2019 › AE | LFI 2019 › CP | PLF 200 › AE | PLF 200 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3786,10 +3716,8 @@ Les prévisions actualisées 2019 se basent, s’agissant des actions en faveur 
 <!-- p. 106 -->
 <!-- entete-page: 106 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p106-t152 pages=106 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3816,10 +3744,8 @@ La finalité du programme 123 « Conditions de vie outre-mer » est d’amél
 
 Ce programme, dont le responsable est le directeur général des outre-mer (DGOM), est réparti en 11 budgets opérationnels de programme (BOP) dont 1 BOP central et 10 BOP territoriaux.
 
-### CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p106-t543 pages=106 -->
-CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programmeou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Créditsde paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Créditsde paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Créditsde paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3949,10 +3875,8 @@ La part consacrée en 2020 aux constructions scolaires ne sera connue qu’au 1e
 
 - Le secteur associatif.
 
-### P138 EMPLOI OUTRE-MER
-
 <!-- tableau id=p109-t504 pages=109 -->
-P138 EMPLOI OUTRE-MER
+- **Titre** : P138 EMPLOI OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3974,9 +3898,9 @@ Le maintien et la création d’emplois ainsi que l’amélioration de l’emplo
 | › Martinique | 41,4 % | 38,4 % | \+3 pts |
 | ›› Mayotte | 53 % | 46,2 % | \+6,8 pts |
 | › Hexagone | 15,9 % | 16,5 % | -0,6 pts |
-<!-- /tableau -->
 
-Source : enquêtes emploi INSEE en continu 2018 1
+- **Source** : enquêtes emploi INSEE en continu 2018 1
+<!-- /tableau -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2020 -->
@@ -4086,10 +4010,8 @@ Le Service de l’inspection du travail et des affaires sociales (SITAS) de Wall
 
 3 Source : Eurostat
 
-### P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
-
 <!-- tableau id=p113-t721 pages=113 -->
-P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
+- **Titre** : P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4139,7 +4061,7 @@ Enfin, en lien avec les universités d’outre-mer, des licences professionnelle
 ### INDICATEUR DPT-963-1419
 
 <!-- tableau id=p115-t355 pages=115 -->
-DPT-Proportion d'élèves entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
+- **Titre** : DPT-Proportion d'élèves entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4187,7 +4109,7 @@ Les réalisations pour l’année 2018 font état d’une diminution générale 
 ### INDICATEUR DPT-968-1428
 
 <!-- tableau id=p116-t346 pages=116 -->
-DPT-Taux de poursuite des nouveaux bacheliers dans l'enseignement supérieur (du point de vue du citoyen)
+- **Titre** : DPT-Taux de poursuite des nouveaux bacheliers dans l'enseignement supérieur (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4328,7 +4250,7 @@ La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'e
 ### INDICATEUR DPT-971-1433
 
 <!-- tableau id=p119-t234 pages=119 -->
-DPT-Proportion des élèves en éducation prioritaire ayant bénéficié d'une visite médicales dans leur 6ème année (du point de vue du citoyen)
+- **Titre** : DPT-Proportion des élèves en éducation prioritaire ayant bénéficié d'une visite médicales dans leur 6ème année (du point de vue du citoyen)
 
 | a) ensemble des élèves | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4377,7 +4299,7 @@ La gouvernance de la politique éducative sociale et de santé, à tous les éch
 ### INDICATEUR DPT-124-259
 
 <!-- tableau id=p120-t321 pages=120 -->
-DPT-Taux de réussite aux examens (du point de vue du citoyen)
+- **Titre** : DPT-Taux de réussite aux examens (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4396,7 +4318,7 @@ DPT-Taux de réussite aux examens (du point de vue du citoyen)
 ### INDICATEUR DPT-978-1449
 
 <!-- tableau id=p120-t583 pages=120 -->
-DPT-Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires (du point de vue du citoyen)
+- **Titre** : DPT-Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4424,7 +4346,7 @@ Institut National de la Jeunesse et de l'Éducation Populaire (INJEP).
 ### INDICATEUR DPT-978-3976
 
 <!-- tableau id=p121-t278 pages=121 -->
-DPT-Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires (du point de vue du citoyen)
+- **Titre** : DPT-Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4584,10 +4506,8 @@ Aussi, contribuent à ce troisième axe vingt programmes relevant de :
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
-### P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
-
 <!-- tableau id=p126-t738 pages=126 -->
-P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
+- **Titre** : P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4634,10 +4554,8 @@ En outre, l’action 7 « Réseau diplomatique » héberge les crédits relati
 
 Le programme 105 comprend les services d’état-major du ministère et les directions dédiées à la conduite d’ensemble de notre diplomatie (directions politiques, géographiques et multilatérales), les services qui ont vocation à soutenir l’action diplomatique (notamment communication et porte-parolat, affaires juridiques, archives, protocole), ainsi que les fonctions de soutien (affaires budgétaires, formation, systèmes d’information, affaires immobilières, logistique diplomatique, sécurité), assurées par la direction générale de l’administration pour le compte commun des quatre programmes placés sous la responsabilité du ministre des affaires étrangères et du développement international.
 
-### P178 PRÉPARATION ET EMPLOI DES FORCES
-
 <!-- tableau id=p128-t268 pages=128 -->
-P178 PRÉPARATION ET EMPLOI DES FORCES
+- **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4724,10 +4642,8 @@ Enfin, la base aérienne 367 – Cayenne-Rochambeau assure principalement la dé
 <!-- p. 131 -->
 <!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 131 DPT -->
 
-### P205 AFFAIRES MARITIMES
-
 <!-- tableau id=p131-t417 pages=131 -->
-P205 AFFAIRES MARITIMES
+- **Titre** : P205 AFFAIRES MARITIMES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4794,10 +4710,8 @@ Par ailleurs, le MTES a créé en septembre 2019 une unité littorale des affair
 
 Le seul opérateur du programme, l’Ecole nationale supérieure  maritime (ENSM), n’est pas concerné par ce DPT
 
-### P181 PRÉVENTION DES RISQUES
-
 <!-- tableau id=p133-t448 pages=133 -->
-P181 PRÉVENTION DES RISQUES
+- **Titre** : P181 PRÉVENTION DES RISQUES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4941,10 +4855,8 @@ Les paiements ont été majoritairement réalisés en 2018.
 
 1 climatisation par l'eau de mer
 
-### P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
-
 <!-- tableau id=p137-t326 pages=137 -->
-P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
+- **Titre** : P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5015,10 +4927,8 @@ Sur le plan économique, les entreprises mahoraises ont pu bénéficier des mêm
 
 La DGDDI a débloqué 300 000 € auprès des directions régionales de la Martinique et de la Guadeloupe pour faire face aux dépenses urgentes causées par le passage de l’ouragan IRMA.
 
-### P303 IMMIGRATION ET ASILE
-
 <!-- tableau id=p139-t438 pages=139 -->
-P303 IMMIGRATION ET ASILE
+- **Titre** : P303 IMMIGRATION ET ASILE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5122,10 +5032,8 @@ Les acteurs participant à ce programme sont :
 
 - des acteurs privés : associations assurant l’accompagnement des demandeurs d’asile ; associations juridiques intervenant dans les centres de rétention administrative de Mayotte, de Guyane, de la Guadeloupe et de La Réunion.
 
-### P166 JUSTICE JUDICIAIRE
-
 <!-- tableau id=p142-t455 pages=142 -->
-P166 JUSTICE JUDICIAIRE
+- **Titre** : P166 JUSTICE JUDICIAIRE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5149,10 +5057,8 @@ Les services judiciaires ont pour mission de rendre la justice, en matière civi
 
 En ce que les juridictions font partie intégrante de la conduite des politiques de prévention et de dissuasion de la délinquance tout en favorisant la réinsertion, le programme 166 « Justice judiciaire » s'inscrit dans le premier axe stratégique du Livre Bleu « territoires à vivre ».
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE OUTRE-MER
-
 <!-- tableau id=p143-t202 pages=143 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE OUTRE-MER
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE OUTRE-MER
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5278,10 +5184,8 @@ La création d’une cité judiciaire à Cayenne s’inscrit dans le cadre de la
 
 La création d’un tribunal de grande instance à Saint-Laurent-du-Maroni s’inscrit dans le cadre de la loi de programmation 2018-2022 et de réforme de la justice et a été confiée à l’APIJ. Initiée à la suite des accords du 21 avril 2017 « Pou lagwiyann dekolé », la création de cette juridiction a fait l’objet d’études foncières en 2017 confiées à l’APIJ qui ont conduit à la sélection d’un terrain sur le site de la crique Margot, pouvant accueillir un TGI et un établissement pénitentiaire de 500 places. Le budget de l’opération est estimé à 50 M€ pour la partie judiciaire. Il a été affecté à ladite opération 0,35 M€ d’AE en 2017, ainsi que 2,15 M€ d'AE en 2018. Il est prévu d’affecter 47,5 M€ d’AE en 2019 et de déléguer 80 K€ de CP en 2019 puis 150 K€ de CP en 2020.
 
-### P107 ADMINISTRATION PÉNITENTIAIRE
-
 <!-- tableau id=p147-t593 pages=147 -->
-P107 ADMINISTRATION PÉNITENTIAIRE
+- **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5360,10 +5264,8 @@ En 2019, les opérations outre-mer sont dotées d’un budget de 28 M€ de CP 
 
 Le budget consacré à la poursuite des opérations menées par l’APIJ et aux opérations de maintenance des établissements menées par les services déconcentrés est estimé pour l’année 2020 à 43,9 M€.
 
-### P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p149-t713 pages=149 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5568,10 +5470,8 @@ Ainsi, en Guadeloupe les consommations de produits toxiques licites et surtout i
 
 Sur la zone océan Indien, des projets de participation aux manifestations nationales se sont réalisés en 2019 à la Réunion et à Mayotte. Ainsi, une équipe de jeunes Mahorais préparés et encadrés par l’UEAJ de Mamoudzou est venue participer au « Parcours du goût »[8] à Cagnes-sur-Mer. L’ambition éducative de ces projets a été accentuée en intégrant une dimension citoyenne, républicaine et humaniste visant à la lutte contre les discriminations par des visites de sites emblématiques comme le Sénat, le mémorial de la Shoah et l’Institut du monde arabe.
 
-### P176 POLICE NATIONALE
-
 <!-- tableau id=p155-t455 pages=155 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5757,10 +5657,8 @@ Les principaux investissements engagés par le programme 176 « Police nationale
 
 - en Nouvelle-Calédonie, des travaux de rénovation à l’hôtel de police de Nouméa ainsi qu’au sein du commissariat de Magenta ont été réalisés au titre du PZMI 2018 à hauteur de 110 k€. En 2019, 78K€ ont été délégués au titre du PZMI. Par ailleurs, l’opération de relogement de la direction régionale de la formation sur le domaine de la caserne Bailly est en cours, les travaux débuteront en février 2020 pour s’achever en mars 2021. Ce relogement permettra d’accueillir la direction régionale de la formation ainsi que la direction de la police aux frontières. L’opération générera une économie de loyer de 250K€/an pour un coût de réalisation de 2,89M€.
 
-### P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p160-t724 pages=160 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5914,10 +5812,8 @@ Non concerné.
 
 1 Accord de Guyane du 21 avril 2017 - Protocole Pou Lagwiyann dekole publie au journal officiel de la République française du 2 mai 2017. ≪ ≫
 
-### P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
-
 <!-- tableau id=p165-t390 pages=165 -->
-P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
+- **Titre** : P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6035,10 +5931,8 @@ L’action 02 « démarches interministérielles et communication » du programm
 
 L’action 03 « éducation routière » du programme 207 met en œuvre une formation continue à la sécurité routière pour l’ensemble des concitoyens. Elle développe notamment des actions locales de sensibilisation scolaires. Elle finance par ailleurs les cellules locales d’éducation routière en charge d’assurer le passage des examens du permis de conduire.
 
-### P161 SÉCURITÉ CIVILE
-
 <!-- tableau id=p168-t221 pages=168 -->
-P161 SÉCURITÉ CIVILE
+- **Titre** : P161 SÉCURITÉ CIVILE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6129,10 +6023,8 @@ Le versement des CP est subordonné à l’avancée réelle des travaux pour tou
 
 Les ForMiSC ont engagé 100 sapeurs sauveteurs à la Réunion dans la lutte anti vectorielle (LAV) suite à l’épidémie de Dengue : 50 du 26/03/19 au 03/05/19 et 50 du 01/05/19 au 04/06/19, à chaque fois répartis de la façon suivante 10 militaires en appui de la préfecture et des sous-préfectures et 40 militaires directement dédiés au traitement LAV.
 
-### P613 SOUTIEN AUX PRESTATIONS DE L'AVIATION CIVILE
-
 <!-- tableau id=p170-t645 pages=170 -->
-P613 SOUTIEN AUX PRESTATIONS DE L'AVIATION CIVILE
+- **Titre** : P613 SOUTIEN AUX PRESTATIONS DE L'AVIATION CIVILE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6186,10 +6078,8 @@ L'ENAC contribue ainsi à la sécurité du transport aérien par la formation pr
 <!-- p. 172 -->
 <!-- entete-page: 172 Outre-mer DPT GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER PLF 2020 -->
 
-### P612 NAVIGATION AÉRIENNE
-
 <!-- tableau id=p172-t152 pages=172 -->
-P612 NAVIGATION AÉRIENNE
+- **Titre** : P612 NAVIGATION AÉRIENNE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6266,10 +6156,8 @@ Au titre de 2019 et 2020 seront poursuivies particulièrement les interventions 
 
 - L’achat des prestations auprès d’opérateurs locaux ou régionaux de calibration des aides radio à la navigation aérienne (ILS et VOR) pour tous les organismes.
 
-### P614 TRANSPORTS AÉRIENS, SURVEILLANCE ET CERTIFICATION
-
 <!-- tableau id=p174-t263 pages=174 -->
-P614 TRANSPORTS AÉRIENS, SURVEILLANCE ET CERTIFICATION
+- **Titre** : P614 TRANSPORTS AÉRIENS, SURVEILLANCE ET CERTIFICATION
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6329,10 +6217,8 @@ S’agissant des investissements de la DSAC, il s’agit essentiellement pour le
 
 - Lancement du projet immobilier pour le regroupement des agents du service d’État de l’aviation civile de Polynésie française en zone nord sur l’aéroport de Faa’a.
 
-### P751 STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
-
 <!-- tableau id=p175-t564 pages=175 -->
-P751 STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
+- **Titre** : P751 STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6360,13 +6246,13 @@ Le déploiement des radars contribue également à la politique de la sécurité
 | La Réunion | 14 | 5 | 14 | 5 | 0 |
 | TOTAL | 63 | 17 | 62 | 17 | 32 tourelle (avec 1 UCA)* |
 
-* UCA (unité de contrôle automatisée)
+- **Note** : * UCA (unité de contrôle automatisée)
 <!-- /tableau -->
 
 Le déploiement des dispositifs de contrôles déplaçables débute en 2019 dans les DROM. L’objectif à fin d’année 2019 est de poser 32 tourelles dont 1 en remplacement d’un radar fixe avec pose d’une UCA (unité de contrôle automatisée). Les dépenses afférentes sont portées budgétairement par le programme 751 « Structures et dispositifs de sécurité routière ». Pour 2018, les moyens budgétaires mobilisés pour le parc de radars fixes et mobiles ont représenté 1 020 563 € TTC répartis de la façon suivante :
 
 <!-- tableau id=p176-t473 pages=176 -->
-Coûts totaux par nature par type d’équipement en 2018 (€ TTC)
+- **Titre** : Coûts totaux par nature par type d’équipement en 2018 (€ TTC)
 
 | Type | Installation (1) | Pilotage (2) | Entretien (3) |
 | --- | --- | --- | --- |
@@ -6416,10 +6302,8 @@ L’action 01 « Dispositifs de contrôle » porte sur les moyens nécessaires a
 <!-- p. 177 -->
 <!-- entete-page: PLF 2020 GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER Outre-mer 177 DPT -->
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p177-t172 pages=177 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6463,10 +6347,8 @@ Le ministère des outre-mer participe également dans ce cadre aux coûts d’ut
 
 Enfin, 43 576 € en AE et 48 786 € en CP ont été dépensés au titre du fonds de secours outre-mer. Ces crédits correspondent au remboursement à la direction générale de la sécurité civile et de la gestion des crises (DGSCGC) pour la cession de bâches à destination des sinistrés de Saint Martin après le passage des ouragans Irma et Maria en septembre 2017 pour un montant de 43 576,20 € en AE/CP et au paiement d’une facture relative à la crise de l’eau à Mayotte en 2017 pour un montant de 5 210 €.
 
-### P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
-
 <!-- tableau id=p178-t271 pages=178 -->
-P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
+- **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6586,7 +6468,7 @@ En termes d’effectifs, la Guadeloupe a bénéficié de 4 ETP supplémentaires 
 ### INDICATEUR DPT-371-6311
 
 <!-- tableau id=p182-t355 pages=182 -->
-DPT-Niveau de préparation aux crises - taux d'exercices de sécurité civile réalisés dans les délais règlementaires sur les sites soumis à PPI (du point de vue du citoyen)
+- **Titre** : DPT-Niveau de préparation aux crises - taux d'exercices de sécurité civile réalisés dans les délais règlementaires sur les sites soumis à PPI (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6634,7 +6516,7 @@ L’objectif cible de 2020 de 80 % est cohérent au regard des résultats obten
 ### INDICATEUR DPT-371-6312
 
 <!-- tableau id=p183-t251 pages=183 -->
-DPT-Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité (du point de vue du citoyen)
+- **Titre** : DPT-Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6686,7 +6568,7 @@ La valeur cible 2020 est fixée à 96 % pour prendre en compte l’objectif de 
 ### INDICATEUR DPT-371-7911
 
 <!-- tableau id=p184-t158 pages=184 -->
-DPT-Taux de préfectures ayant réalisé au moins 4 exercices dans l'année (du point de vue du citoyen)
+- **Titre** : DPT-Taux de préfectures ayant réalisé au moins 4 exercices dans l'année (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6709,7 +6591,7 @@ DPT-Taux de préfectures ayant réalisé au moins 4 exercices dans l'année (du 
 ### INDICATEUR DPT-348-423
 
 <!-- tableau id=p184-t476 pages=184 -->
-DPT-Nombre de communes couvertes par un PPR (du point de vue du citoyen)
+- **Titre** : DPT-Nombre de communes couvertes par un PPR (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6744,7 +6626,7 @@ Source des données : Les préfectures saisissent les dates d’approbation des
 ### INDICATEUR DPT-1571-5420
 
 <!-- tableau id=p185-t261 pages=185 -->
-DPT-Évolution du nombre de crimes, de délits et de victimes en matière d'atteintes volontaires à l'intégrité physique des personnes (AVIP) constatés en zone police (du point de vue du citoyen)
+- **Titre** : DPT-Évolution du nombre de crimes, de délits et de victimes en matière d'atteintes volontaires à l'intégrité physique des personnes (AVIP) constatés en zone police (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6796,7 +6678,7 @@ Si les vols avec violence sont notoirement plus élevés dans ces territoires qu
 ### INDICATEUR DPT-1571-7446
 
 <!-- tableau id=p186-t321 pages=186 -->
-DPT-Évolution du nombre de crimes, de délits et de victimes en matière d'atteintes aux biens (AAB) constatés en zone police (DOM-COM) (du point de vue du citoyen)
+- **Titre** : DPT-Évolution du nombre de crimes, de délits et de victimes en matière d'atteintes aux biens (AAB) constatés en zone police (DOM-COM) (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6850,7 +6732,7 @@ Entre 2017 et 2018, Les vols par effraction ont significativement diminué dans 
 ### INDICATEUR DPT-1571-9133
 
 <!-- tableau id=p187-t348 pages=187 -->
-DPT-Evolution du nombre de crimes et délits, et de victimes, en matière d’atteintes volontaires à l’intégrité physique des personnes (AVIP) constatés en zone Gendarmerie (du point de vue du citoyen)
+- **Titre** : DPT-Evolution du nombre de crimes et délits, et de victimes, en matière d’atteintes volontaires à l’intégrité physique des personnes (AVIP) constatés en zone Gendarmerie (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6861,7 +6743,7 @@ DPT-Evolution du nombre de crimes et délits, et de victimes, en matière d’at
 ### INDICATEUR DPT-1571-9134
 
 <!-- tableau id=p187-t521 pages=187 -->
-DPT-Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone Gendarmerie (du point de vue du citoyen)
+- **Titre** : DPT-Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone Gendarmerie (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6878,7 +6760,7 @@ DPT-Evolution du nombre de crimes et délits en matière d’atteintes aux biens
 ### DPT-Taux d'engagement des effectifs sur le terrain (DOM-COM)
 
 <!-- tableau id=p187-t734 pages=187 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6913,7 +6795,7 @@ Afin de faire progresser taux de présence en dehors des locaux, gage de qualit�
 ### INDICATEUR DPT-2792-7448
 
 <!-- tableau id=p188-t436 pages=188 -->
-DPT-Taux d'élucidation ciblés (du point de vue du citoyen)
+- **Titre** : DPT-Taux d'élucidation ciblés (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6954,7 +6836,7 @@ A l’inverse, un seul des 23 homicides enregistrés en Guyane en 2018 relève d
 ### INDICATEUR DPT-2792-9135
 
 <!-- tableau id=p189-t310 pages=189 -->
-DPT-Lutte contre les filières, l’économie souterraine et les profits illicites (du point de vue du citoyen)
+- **Titre** : DPT-Lutte contre les filières, l’économie souterraine et les profits illicites (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6966,7 +6848,7 @@ DPT-Lutte contre les filières, l’économie souterraine et les profits illicit
 ### INDICATEUR DPT-2792-9136
 
 <!-- tableau id=p189-t482 pages=189 -->
-DPT-Taux d’engagement des effectifs sur le terrain (du point de vue du citoyen)
+- **Titre** : DPT-Taux d’engagement des effectifs sur le terrain (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6976,7 +6858,7 @@ DPT-Taux d’engagement des effectifs sur le terrain (du point de vue du citoyen
 ### INDICATEUR DPT-2792-9137
 
 <!-- tableau id=p189-t610 pages=189 -->
-DPT-Taux d’élucidation ciblés (du point de vue du citoyen)
+- **Titre** : DPT-Taux d’élucidation ciblés (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6991,7 +6873,7 @@ DPT-Taux d’élucidation ciblés (du point de vue du citoyen)
 ### INDICATEUR DPT-2792-9139
 
 <!-- tableau id=p190-t171 pages=190 -->
-DPT-Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
+- **Titre** : DPT-Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7058,7 +6940,7 @@ S’agissant de l’immigration irrégulière, les principaux points de tension 
 ### INDICATEUR DPT-210-7587
 
 <!-- tableau id=p191-t587 pages=191 -->
-DPT-Nombre de tués à trente jours en zone police (DOM) (du point de vue du citoyen)
+- **Titre** : DPT-Nombre de tués à trente jours en zone police (DOM) (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7107,7 +6989,7 @@ Ce défi de santé publique, qui alimente également la délinquance, est partic
 ### INDICATEUR DPT-210-9138
 
 <!-- tableau id=p192-t465 pages=192 -->
-DPT-Nombre de tués en zone Gendarmerie (du point de vue du citoyen)
+- **Titre** : DPT-Nombre de tués en zone Gendarmerie (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7121,7 +7003,7 @@ DPT-Nombre de tués en zone Gendarmerie (du point de vue du citoyen)
 ### INDICATEUR DPT-2812-7525
 
 <!-- tableau id=p192-t654 pages=192 -->
-DPT-Nombre annuel des tués (France métropolitaine et départements d'outre-mer) (du point de vue du citoyen)
+- **Titre** : DPT-Nombre annuel des tués (France métropolitaine et départements d'outre-mer) (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7139,7 +7021,7 @@ DPT-Nombre annuel des tués (France métropolitaine et départements d'outre-mer
 ### INDICATEUR DPT-1551-3487
 
 <!-- tableau id=p193-t251 pages=193 -->
-DPT-Pourcentage de personnes placées sous écrou et condamnées bénéficiant d'un aménagement de peine ou d'une libération sous contrainte (du point de vue du citoyen)
+- **Titre** : DPT-Pourcentage de personnes placées sous écrou et condamnées bénéficiant d'un aménagement de peine ou d'une libération sous contrainte (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7285,10 +7167,8 @@ Aussi, contribuent à ce quatrième axe vingt-huit programmes relevant de :
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
-### 3101 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU TITRE DE LA DOTATION GLOBALE DE FONCTIONNEMENT
-
 <!-- tableau id=p196-t237 pages=196 -->
-3101 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU TITRE DE LA DOTATION GLOBALE DE FONCTIONNEMENT
+- **Titre** : 3101 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU TITRE DE LA DOTATION GLOBALE DE FONCTIONNEMENT
 
 | Numéro et intitulé du prélèvement sur recettes au profit des collectivités locales | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7318,10 +7198,8 @@ Les EPCI ultra-marins bénéficient également d’attributions au titre de la D
 
 Dans les prélèvements sur recettes, il convient également de prendre en compte la dotation particulière relative aux conditions d’exercice des mandats locaux (263 610 € versés aux communes d’outre-mer en 2018), la dotation départementale d’équipement des collèges (DDEC) et la dotation régionale d’équipement scolaire (DRES), transformées en PSR en 2008. Pour les quatre DOM (Guadeloupe, Guyane, Martinique et Réunion), le montant global de ces dotations s’élève en 2018 à 150,28 M€ (montants stables). Ces 4 DOM bénéficient également des crédits du fonds de mobilisation départementale pour l’insertion (FMDI) dont le montant ne sera connu qu’en novembre 2019 (pour information, le montant des crédits versés en 2018 aux 5 DOM s’est élevé à 48,48 M€, et 637 291 € pour Saint-Pierre-et-Miquelon, Saint-Barthélemy et Saint-Martin).
 
-### 3111 FONDS DE MOBILISATION DÉPARTEMENTALE POUR L'INSERTION
-
 <!-- tableau id=p197-t384 pages=197 -->
-3111 FONDS DE MOBILISATION DÉPARTEMENTALE POUR L'INSERTION
+- **Titre** : 3111 FONDS DE MOBILISATION DÉPARTEMENTALE POUR L'INSERTION
 
 | Numéro et intitulé du prélèvement sur recettes au profit des collectivités locales | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7330,10 +7208,8 @@ Dans les prélèvements sur recettes, il convient également de prendre en compt
 
 Au 30/09/2019, les crédits du PLF 2020 n'ont pas été communiqués par le responsable de programme.
 
-### P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
 <!-- tableau id=p197-t540 pages=197 -->
-P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
+- **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7392,20 +7268,16 @@ Aucun investissement structurant n’est envisagé en outre-mer en 2019 et 2020.
 
 En matière d’intervention, l’outre-mer bénéficiera de l’ensemble des crédits du FIPD pour les années 2019 et 2020.
 
-### 3112 DOTATION DÉPARTEMENTALE D'ÉQUIPEMENT DES COLLÈGES
-
 <!-- tableau id=p199-t222 pages=199 -->
-3112 DOTATION DÉPARTEMENTALE D'ÉQUIPEMENT DES COLLÈGES
+- **Titre** : 3112 DOTATION DÉPARTEMENTALE D'ÉQUIPEMENT DES COLLÈGES
 
 | Numéro et intitulé du prélèvement sur recettes au profit des collectivités locales | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3112 – Dotation départementale d'équipement des collèges |  | 35 938 633 |  | 35 938 633 |  | 35 938 633 |
 <!-- /tableau -->
 
-### P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
-
 <!-- tableau id=p199-t364 pages=199 -->
-P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
+- **Titre** : P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7466,10 +7338,8 @@ S’agissant de l’aide publique aux partis et groupements politiques d’outre
 <!-- p. 201 -->
 <!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 201 DPT -->
 
-### P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
-
 <!-- tableau id=p201-t152 pages=201 -->
-P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
+- **Titre** : P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7501,10 +7371,8 @@ Les Outre-mers sont également assujettis à des contraintes phytosanitaires sp�
 
 Conformément aux objectifs du Livre Bleu des Outre-mers, la politique de l'alimentation soutenue par le programme 206 vise à la fois à faire de la restauration collective une priorité pour la structuration des filières et à encourager l'élaboration de projets alimentaires territoriaux (PAT), dont l'objectif est de relocaliser l'agriculture et l'alimentation dans les territoires en soutenant l'installation d'agriculteurs, les circuits courts ou les produits locaux dans les cantines. Par ailleurs, les dispositifs liés à la qualité de l’alimentation sont notamment destinés à sensibiliser des publics spécifiques à une bonne alimentation, en particulier les jeunes au moyen d’une distribution de fruits et de produits laitiers à l'école, en partenariat avec les collectivités locales.
 
-### P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
-
 <!-- tableau id=p202-t409 pages=202 -->
-P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
+- **Titre** : P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7561,10 +7429,8 @@ Le tribunal administratif de Nouvelle-Calédonie est actuellement logé dans des
 
 Le concours des services techniques de l’Etat présents sur place est régulièrement sollicité – Haut-commissariat en Polynésie ou Nouvelle-Calédonie par exemple - mais sans cadre formel, le plus souvent à titre de conseil ou d’aide au diagnostic.
 
-### P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
 <!-- tableau id=p204-t286 pages=204 -->
-P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
+- **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7575,10 +7441,8 @@ Le programme 212 « Soutien de la politique de la défense », sous la respons
 
 Il est rattaché à l’axe 4 de la politique transversale outre-mer (« améliorer les conditions de vie des citoyens outre-mer »), à travers l’action immobilière et sociale du ministère des armées.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
-
 <!-- tableau id=p204-t472 pages=204 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7660,10 +7524,8 @@ Entre 1966 et 1996, des essais nucléaires ont été conduits à Mururoa et Fang
 
 L’objectif du ministère des armées a alors été, en partenariat avec les propriétaires et les services de la collectivité, de privilégier au maximum la reprise des installations existantes. Certaines installations ont été abandonnées après le départ des militaires. Fin 2008, après le démantèlement des anciens ouvrages de l’ancienne direction d’expérimentation nucléaire encore implantés sur les atolls de Pukarua, Reao, Tureia, Taku, Rikitea, l’Etat a décidé de mener la mission de déconstruction à son terme en réalisant le chantier de réhabilitation d’Hao. Le coût de ces travaux de réhabilitation s’élève à 64 M€. Ils constituent la condition d'un développement endogène et durable de l’atoll d’Hao. A ce titre, 1,2 M€ ont été engagés en 2016, puis 1,8 M€ en 2017 et 1,5 M€ en 2018.
 
-### P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
-
 <!-- tableau id=p206-t529 pages=206 -->
-P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
+- **Titre** : P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7807,10 +7669,8 @@ La contribution de l’AFITF à l’amélioration des conditions de vie des cito
 <!-- p. 210 -->
 <!-- entete-page: 210 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
-### P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
-
 <!-- tableau id=p210-t152 pages=210 -->
-P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
+- **Titre** : P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7881,10 +7741,8 @@ Ces axes d’action ont guidé l’élaboration du programme qui met l’accent 
 <!-- p. 212 -->
 <!-- entete-page: 212 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
-### P109 AIDE À L'ACCÈS AU LOGEMENT
-
 <!-- tableau id=p212-t172 pages=212 -->
-P109 AIDE À L'ACCÈS AU LOGEMENT
+- **Titre** : P109 AIDE À L'ACCÈS AU LOGEMENT
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7914,10 +7772,8 @@ Concernant le département de Mayotte, le barème des allocations de logement ap
 <!-- p. 213 -->
 <!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 213 DPT -->
 
-### P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
-
 <!-- tableau id=p213-t152 pages=213 -->
-P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
+- **Titre** : P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8017,10 +7873,8 @@ Par ailleurs, le FUL aura été mobilisé pour permettre la réparation des domm
 <!-- p. 216 -->
 <!-- entete-page: 216 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
-### P147 POLITIQUE DE LA VILLE
-
 <!-- tableau id=p216-t152 pages=216 -->
-P147 POLITIQUE DE LA VILLE
+- **Titre** : P147 POLITIQUE DE LA VILLE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8104,10 +7958,8 @@ Par ailleurs, le dispositif Adultes-relais a été étendu à Mayotte par le dé
 
 Les préfets, représentants de l’Etat, sont également les délégués territoriaux de l’Agence nationale pour la rénovation urbaine (ANRU), qui pilote les programmes de renouvellement urbain. Le programme national de rénovation urbaine (PNRU) a été lancé par la loi du 1er août 2003 de programmation pour la ville et la rénovation urbaine. Le PNRU porte sur 399 conventions pluriannuelles signées entre l’ANRU et les différents porteurs de projet, villes ou EPCI. En Outre-mer, on recense 13 conventions de rénovation urbaine, pour un investissement de 1,465 Md€ de travaux, dont 397 M€ de subvention de l'ANRU. La loi de programmation pour la ville et la cohésion urbaine du 21 février 2014 a lancé le Nouveau programme national de renouvellement urbain (NPNRU). Ce programme concerne 216 quartiers d'intérêt national et 264 quartiers d'intérêt régional. En outre-mer, 34 quartiers prioritaires de la politique de la ville d'intérêt national ont été identifiés pour bénéficier du NPNRU. Les conventions de renouvellement urbain seront signées à partir de 2017 après l’établissement des protocoles de préfiguration précisant l’ambition des projets et constituant la feuille de route du futur projet de renouvellement urbain. Au 31 août 2019, le processus de préfiguration est presque finalisé, avec 99,5 % des 216 quartiers d'intérêt national concerné par un protocole signé ou en cours de signature, et 99,6 % des 264 quartiers d'intérêt régional ayant un protocole signé.
 
-### P104 INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
-
 <!-- tableau id=p218-t532 pages=218 -->
-P104 INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
+- **Titre** : P104 INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8150,10 +8002,8 @@ L’enjeu sur les territoires est d’organiser la complémentarité des actions
 <!-- p. 220 -->
 <!-- entete-page: 220 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
-### P101 ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- tableau id=p220-t152 pages=220 -->
-P101 ACCÈS AU DROIT ET À LA JUSTICE
+- **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8218,10 +8068,8 @@ Entre le passage du cyclone Irma et le 1er août 2019, l'association d'aide aux 
 <!-- p. 222 -->
 <!-- entete-page: 222 Outre-mer DPT AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER PLF 2020 -->
 
-### P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
-
 <!-- tableau id=p222-t152 pages=222 -->
-P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
+- **Titre** : P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8281,10 +8129,8 @@ Les aides sociales aux pêcheurs impactés par la pollution à la chlordécone s
 
 Ces actions ne portent aucun crédit d’investissement.
 
-### P183 PROTECTION MALADIE
-
 <!-- tableau id=p223-t493 pages=223 -->
-P183 PROTECTION MALADIE
+- **Titre** : P183 PROTECTION MALADIE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8355,10 +8201,8 @@ L’AME et les « soins urgents » sont gérés par les caisses générales de
 
 L’AME « humanitaire », les évacuations sanitaires et l’aide médicale des personnes gardées à vue donnent lieu à des délégations de crédits aux directions départementales chargées de la cohésion sociale, pour paiement des dépenses de soins directement aux professionnels et établissements de santé.
 
-### P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- tableau id=p225-t572 pages=225 -->
-P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
+- **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8741,7 +8585,7 @@ Pour le périmètre du ministère des solidarités et de la santé il est possib
 - dépenses de gestion de crise Maria : 0,313 millions d'euros.
 
 <!-- tableau id=p236-t295 pages=236 -->
-Les crédits alloués par le programme 204 ont été à hauteur de 3,667 M€.
+- **Titre** : Les crédits alloués par le programme 204 ont été à hauteur de 3,667 M€.
 
 |  |  |
 | --- | --- |
@@ -8765,10 +8609,8 @@ Les crédits inscrits dans le programme 204 ne sont pas mobilisés en matière d
 <!-- p. 237 -->
 <!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 237 DPT -->
 
-### P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
 <!-- tableau id=p237-t152 pages=237 -->
-P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
+- **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8813,7 +8655,7 @@ Le dispositif a été étendu et adapté à Mayotte au 1er juillet 2016 par l’
 La revalorisation exceptionnelle du bonus individuel de la prime d’activité a été mise en œuvre par le décret n°2016-866 du 29 juin 2016 relatif à la prime d’activité à Mayotte. Le montant maximal du bonus est revalorisé de 90 euros, comme en métropole. Il passe de 35,25 euros à 125,25 euros.
 
 <!-- tableau id=p238-t279 pages=238 -->
-Le montant des dépenses pour l’année 2018 de la prime d’activité à Mayotte s’est élevé à 1,3M€. Le coût estimé pour l’année 2019 est de 1,8M€.
+- **Titre** : Le montant des dépenses pour l’année 2018 de la prime d’activité à Mayotte s’est élevé à 1,3M€. Le coût estimé pour l’année 2019 est de 1,8M€.
 
 |  |  |
 | --- | --- |
@@ -8915,10 +8757,8 @@ Enfin, des crédits de la contractualisation sont réservés à certains territo
 
 - Le renforcement ou la création d’actions de terrain relevant de la prévention spécialisée.
 
-### P157 HANDICAP ET DÉPENDANCE
-
 <!-- tableau id=p241-t745 pages=241 -->
-P157 HANDICAP ET DÉPENDANCE
+- **Titre** : P157 HANDICAP ET DÉPENDANCE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8976,10 +8816,8 @@ Le P157 ne participe pas aux CPER 2014-2020. Cependant, il finance encore actuel
 
 Les dispositifs du P157 ont vocation à intervenir dans l’ensemble des DOM et COM. Ils ne sont cependant pas tous représentés selon leur état d’avancée (dispositif maltraitance par exemple).
 
-### P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
-
 <!-- tableau id=p244-t504 pages=244 -->
-P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
+- **Titre** : P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9377,10 +9215,8 @@ Le programme 137 ne dispose pas de crédits d’investissement.
 <!-- p. 257 -->
 <!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 257 DPT -->
 
-### P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
-
 <!-- tableau id=p257-t164 pages=257 -->
-P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
+- **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9391,10 +9227,8 @@ Le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du 
 
 Dans les territoires, il permet de financer la masse salariale et l’ensemble des moyens de fonctionnement des agences régionales de santé (ARS), ainsi que la masse salariale et une partie du fonctionnement des directions (régionales) (et départementales) de la jeunesse, des sports et de la cohésion sociale (D-R-DJSCS).
 
-### CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE OUTRE-MER
-
 <!-- tableau id=p257-t407 pages=257 -->
-CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE OUTRE-MER
+- **Titre** : CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE OUTRE-MER
 
 | Exécution 2018 LFI 2019 PLF 2020 |  |
 | --- | --- |
@@ -9498,10 +9332,8 @@ La ventilation précise des crédits (T2 et HT2) des services déconcentrés et 
 
 Au 1er janvier 2020, l'agence régionale de santé Océan Indien sera divisée en deux entités distinctes de plein exercice, l'ARS La Réunion et l'ARS Mayotte. La ventilation précise des crédits et des ETPT entre ces deux agences ne sera également disponible qu'à l'automne.
 
-### P345 SERVICE PUBLIC DE L'ÉNERGIE
-
 <!-- tableau id=p259-t634 pages=259 -->
-P345 SERVICE PUBLIC DE L'ÉNERGIE
+- **Titre** : P345 SERVICE PUBLIC DE L'ÉNERGIE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9551,10 +9383,8 @@ Plus précisément, les charges liées à la production d’électricité dans l
 <!-- p. 261 -->
 <!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 261 DPT -->
 
-### P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
-
 <!-- tableau id=p261-t152 pages=261 -->
-P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
+- **Titre** : P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9567,10 +9397,8 @@ Le programme 169 « Reconnaissance et réparation en faveur du monde combattant
 
 Il est rattaché à l’axe 4 de la politique transversale outre-mer (« améliorer les conditions de vie des citoyens outre-mer »), à travers l’action locale de l’Office national des anciens combattants et victimes de guerre (ONAC-VG).
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
-
 <!-- tableau id=p261-t387 pages=261 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9584,10 +9412,8 @@ Ces crédits sont retracés au programme 743 « Pensions militaires d’invalid
 
 Les dépenses du programme 169 retracées dans le tableau ci-dessus correspondent à la politique d’action sociale conduite par l'Office national des anciens combattants et victimes de guerre (ONAC-VG), établissement public sous tutelle du ministère des armées, en faveur des anciens combattants les plus démunis dans les collectivités d’outre-mer. Elles comprennent également les moyens de fonctionnement et la masse salariale des services rattachés à l’ONAC-VG.
 
-### P723 OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
-
 <!-- tableau id=p261-t725 pages=261-262 -->
-P723 OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
+- **Titre** : P723 OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9640,10 +9466,8 @@ Le programme 723 portant en priorité sur des biens dont la propriété appartie
 <!-- p. 263 -->
 <!-- entete-page: PLF 2020 AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER Outre-mer 263 DPT -->
 
-### P793 ÉLECTRIFICATION RURALE
-
 <!-- tableau id=p263-t152 pages=263 -->
-P793 ÉLECTRIFICATION RURALE
+- **Titre** : P793 ÉLECTRIFICATION RURALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9695,10 +9519,8 @@ Vu la force des vents, et la probabilité d’occurrence de tels phénomènes, E
 
 Par ailleurs, un budget complémentaire exceptionnel de 9,2 M€ a d'ores et déjà été sollicité en vue de financer le solde des travaux restants. Il fera l’objet d’un examen au prochain Conseil à l’électrification rurale en vue d'un financement sur le programme 793 en 2019 et 2020.
 
-### P794 OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES
-
 <!-- tableau id=p264-t648 pages=264 -->
-P794 OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES
+- **Titre** : P794 OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9728,10 +9550,8 @@ Les montants de crédits renseignés dans le tableau infra ne relèvent que du t
 
 Le SIDELEC (syndicat intercommunal d'électricité de la Réunion) s'est engagé dans un programme d'électrification du site de Mafate. Ce projet d'envergure, étalé sur environ 3 ans, d'un montant estimé à 20 M€ pour l'installation de générateurs autonomes photovoltaïques et d'environ 3 M€ pour des dispositions de maîtrise de l'énergie, permettra d'assurer une autonomie électrique pour plus de 300 familles réparties sur une dizaine d’îlets. Le CAS «  Financement des aides aux collectivités pour l'électrification rurale » accompagne cette démarche depuis 2019 puis sur les années suivantes via l’octroi de subventions sur le programme 794.
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p265-t575 pages=265 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9762,7 +9582,7 @@ L’offre de logements outre-mer demeure insuffisante au regard des besoins croi
 Ce programme, dont le responsable est le directeur général des outre-mer, est géré au travers de 11  budgets opérationnels de programme (BOP) dont 1 BOP central et 10 BOP territoriaux.
 
 <!-- tableau id=p266-t258 pages=266 -->
-CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9884,10 +9704,8 @@ Ces investissements ont concerné principalement les domaines suivants :
 
 1Accord signé le 17 mars 2017
 
-### P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
 <!-- tableau id=p269-t352 pages=269 -->
-P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
+- **Titre** : P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9928,10 +9746,8 @@ Le programme 217 n’est pas concerné.
 
 Le programme 217 n’est pas concerné par ce dispositif.
 
-### P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
-
 <!-- tableau id=p270-t353 pages=270 -->
-P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
+- **Titre** : P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9979,10 +9795,8 @@ Dans la continuité du PLF 2019, l’action sociale dans les DOM-COM reste une p
 
 En ce qui concerne le soutien socio-culturel, l’enveloppe dédiée aux associations des territoires d’outre-mer s’est élevée en 2018 à 58 500 €. Une légère hausse est programmée en 2019 et 2020 afin de maintenir l’effort d’action sociale à destination des personnels de l’outre-mer. En complément de l'action sociale, l’Association sportive du ministère de la Justice (ASMJ), seule association à statut national du ministère, assurera en 2019, le déploiement du dispositif d’aides aux licences sportives des agents en prenant en charge les surcoûts spécifiques liés à la situation ultramarine des COM.
 
-### P138 EMPLOI OUTRE-MER
-
 <!-- tableau id=p271-t707 pages=271 -->
-P138 EMPLOI OUTRE-MER
+- **Titre** : P138 EMPLOI OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10008,30 +9822,24 @@ Dans une logique de mutualisation et de rationalisation, les dépenses d’infra
 
 2 100 000 € en AE/CP seront consacrés au fonctionnement général des services dans le PLF 2020.
 
-### 3108 DOTATION ÉLU LOCAL
-
 <!-- tableau id=p272-t415 pages=272 -->
-3108 DOTATION ÉLU LOCAL
+- **Titre** : 3108 DOTATION ÉLU LOCAL
 
 | Numéro et intitulé du prélèvement sur recettes au profit des collectivités locales | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3108 – Dotation élu local |  | 255 592 |  | 263 610 |  |  |
 <!-- /tableau -->
 
-### 3113 DOTATION RÉGIONALE D'ÉQUIPEMENT SCOLAIRE
-
 <!-- tableau id=p272-t549 pages=272 -->
-3113 DOTATION RÉGIONALE D'ÉQUIPEMENT SCOLAIRE
+- **Titre** : 3113 DOTATION RÉGIONALE D'ÉQUIPEMENT SCOLAIRE
 
 | Numéro et intitulé du prélèvement sur recettes au profit des collectivités locales | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3113 – Dotation régionale d'équipement scolaire |  | 111 656 516 |  | 111 656 516 |  | 111 656 516 |
 <!-- /tableau -->
 
-### 3118 DOTATION GLOBALE DE CONSTRUCTION ET D'ÉQUIPEMENT SCOLAIRE
-
 <!-- tableau id=p272-t691 pages=272 -->
-3118 DOTATION GLOBALE DE CONSTRUCTION ET D'ÉQUIPEMENT SCOLAIRE
+- **Titre** : 3118 DOTATION GLOBALE DE CONSTRUCTION ET D'ÉQUIPEMENT SCOLAIRE
 
 | Numéro et intitulé du prélèvement sur recettes au profit des collectivités locales | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10054,7 +9862,7 @@ L’indicateur relatif à la « fluidité du parc de logements sociaux », mes
 ### INDICATEUR DPT-943-6997
 
 <!-- tableau id=p273-t486 pages=273 -->
-DPT-Fluidité du parc de logements sociaux (du point de vue du citoyen)
+- **Titre** : DPT-Fluidité du parc de logements sociaux (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10112,7 +9920,7 @@ La prévision est maintenue à 9 % pour 2019.
 ### INDICATEUR DPT-952-7890
 
 <!-- tableau id=p274-t598 pages=274 -->
-DPT-Nombre de logements sortis d'indignité (du point de vue du citoyen)
+- **Titre** : DPT-Nombre de logements sortis d'indignité (du point de vue du citoyen)
 
 | Total national | Unité › Nb | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10166,7 +9974,7 @@ Les études pré opérationnelles ont permis d’identifier des opérations prog
 ### INDICATEUR DPT-1797-8573
 
 <!-- tableau id=p275-t721 pages=275 -->
-DPT-Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
+- **Titre** : DPT-Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10179,7 +9987,7 @@ DPT-Taux de participation au dépistage organisé du cancer colorectal pour les 
 ### INDICATEUR DPT-1797-8574
 
 <!-- tableau id=p276-t171 pages=276 -->
-DPT-Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus (du point de vue du citoyen)
+- **Titre** : DPT-Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10193,7 +10001,7 @@ DPT-Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans e
 ### INDICATEUR DPT-141-5930
 
 <!-- tableau id=p276-t375 pages=276 -->
-DPT-Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché (du point de vue du citoyen)
+- **Titre** : DPT-Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10238,7 +10046,7 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 ### INDICATEUR DPT-1572-3549
 
 <!-- tableau id=p277-t420 pages=277 -->
-DPT-Efficience de la formation linguistique (du point de vue du citoyen)
+- **Titre** : DPT-Efficience de la formation linguistique (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10320,20 +10128,16 @@ Aussi, des prélèvements sur recettes (PSR) et sept programmes relevant de cinq
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
-### 3131 DOTATION DE COMPENSATION LIÉE AU PROCESSUS DE DÉPARTEMENTALISATION DE MAYOTTE
-
 <!-- tableau id=p279-t225 pages=279 -->
-3131 DOTATION DE COMPENSATION LIÉE AU PROCESSUS DE DÉPARTEMENTALISATION DE MAYOTTE
+- **Titre** : 3131 DOTATION DE COMPENSATION LIÉE AU PROCESSUS DE DÉPARTEMENTALISATION DE MAYOTTE
 
 | Numéro et intitulé du prélèvement sur recettes au profit des collectivités locales | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3131 – Dotation de compensation liée au processus de départementalisation de Mayotte |  | 99 000 000 |  | 107 000 000 |  | 107 000 000 |
 <!-- /tableau -->
 
-### P764 SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
-
 <!-- tableau id=p279-t375 pages=279 -->
-P764 SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
+- **Titre** : P764 SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10370,10 +10174,8 @@ La politique du Gouvernement en faveur de la transition énergétique repose sur
 
 Les fournisseurs historiques sont tenus de conclure des contrats d’achat de l’électricité produite à partir d’énergies renouvelables par les installations éligibles à l’obligation d’achat ou lauréates d’un appel d’offres. Ils doivent également conclure des contrats avec les entreprises bénéficiaires du complément de rémunération. Le surcoût résultant de l’application de ces contrats correspond à la différence entre le coût d’achat de l’électricité produite et le coût évité par ces mêmes quantités, ou au montant de la prime dans le cas du complément de rémunération. Cette action vise à compenser les opérateurs de ce surcoût.
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p280-t515 pages=280 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10412,7 +10214,7 @@ Ce programme, dont le responsable est le directeur général des outre-mer, est 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
 <!-- tableau id=p281-t284 pages=281 -->
-Le présent programme se décline en huit actions dont quatre contribuent à la réalisation de l’axe 5 « Favoriser le développement durable des territoires en partenariat avec les collectivités ».
+- **Titre** : Le présent programme se décline en huit actions dont quatre contribuent à la réalisation de l’axe 5 « Favoriser le développement durable des territoires en partenariat avec les collectivités ».
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10465,10 +10267,8 @@ Trois grands objectifs sont assignés à l’Agence française de développement
 
 \3. améliorer la cohésion sociale dans les départements et collectivités d’outre-mer en favorisant le développement des secteurs de la santé, de l'éducation, du logement et de l'aménagement urbain.
 
-### P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
 <!-- tableau id=p282-t670 pages=282 -->
-P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
+- **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10536,20 +10336,16 @@ Plus précisément, les études et les CPER sont respectivement gérés par la d
 <!-- p. 285 -->
 <!-- entete-page: PLF 2020 FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS Outre-mer 285 DPT -->
 
-### 3138 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE LA POLYNÉSIE FRANÇAISE
-
 <!-- tableau id=p285-t152 pages=285 -->
-3138 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE LA POLYNÉSIE FRANÇAISE
+- **Titre** : 3138 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE LA POLYNÉSIE FRANÇAISE
 
 | Numéro et intitulé du prélèvement sur recettes au profit des collectivités locales | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3138 – Prélèvement sur les recettes de l'État au profit de la Polynésie française |  |  |  |  |  | 90 552 000 |
 <!-- /tableau -->
 
-### P113 PAYSAGES, EAU ET BIODIVERSITÉ
-
 <!-- tableau id=p285-t302 pages=285 -->
-P113 PAYSAGES, EAU ET BIODIVERSITÉ
+- **Titre** : P113 PAYSAGES, EAU ET BIODIVERSITÉ
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10641,7 +10437,7 @@ Ces derniers ont vocation à regrouper l'ensemble des engagements partagés entr
 La première période de programmation de ces contrats (qui se substituent aux CPER en outre-mer) doit débuter en 2019 et s'achever à la fin du quinquennat en 2022.
 
 <!-- tableau id=p287-t680 pages=287 -->
-Les crédits du P113 affectés à ces CCT se répartissent comme suit (en M€) :
+- **Titre** : Les crédits du P113 affectés à ces CCT se répartissent comme suit (en M€) :
 
 | Volet 4 – Gestion des ressources énergétiques et environnementale | Guadeloupe | Guadeloupe | Guyane | Guyane | Martinique | Martinique | Réunion | Réunion | Mayotte | Mayotte | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10878,10 +10674,8 @@ Les coûts totaux supportés par l’établissement public en 2017 et 2018 s’�
 
 - Les restes-à-payer devront être apurés en 2019.
 
-### P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
-
 <!-- tableau id=p295-t639 pages=295 -->
-P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
+- **Titre** : P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10955,10 +10749,8 @@ Rattachée au programme 119 depuis le 1er janvier 2015, l’action 6 « Dotatio
 
 L’action n°6 « Dotation générale de décentralisation concours particuliers » regroupe une partie de la participation de l’État à la compensation des charges globales de fonctionnement de plusieurs niveaux de collectivités, en particulier celles résultant d’un transfert, d’une création ou d’une extension de compétences.
 
-### P122 CONCOURS SPÉCIFIQUES ET ADMINISTRATION
-
 <!-- tableau id=p298-t476 pages=298 -->
-P122 CONCOURS SPÉCIFIQUES ET ADMINISTRATION
+- **Titre** : P122 CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11012,7 +10804,7 @@ Cet objectif est transversal à plusieurs actions du programme. L’aménagement
 ### INDICATEUR DPT-944-7016
 
 <!-- tableau id=p300-t441 pages=300 -->
-DPT-Montant de l'investissement généré par un euro de subvention du programme 123 (du point de vue du citoyen)
+- **Titre** : DPT-Montant de l'investissement généré par un euro de subvention du programme 123 (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11169,10 +10961,8 @@ Aussi, quatorze programmes relevant de neuf missions contribuent à ce sixième 
 
 ### PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
-### P776 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
-
 <!-- tableau id=p304-t225 pages=304 -->
-P776 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
+- **Titre** : P776 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11219,10 +11009,8 @@ En 2009, le Comité Interministériel de l’Outre-Mer (CIOM) a décidé de la m
 
 Le CIRAD (Centre de coopération Internationale en Recherche Agronomique pour le Développement), et l'ACTA (Association de Coordination Technique Agricole), jouent le rôle d’opérateurs et de facilitateurs depuis 2011 dans la mise en place opérationnelle et le fonctionnement des RITA.
 
-### P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
-
 <!-- tableau id=p305-t422 pages=305 -->
-P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
+- **Titre** : P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11267,10 +11055,8 @@ D’autre part, deux écoles d’enseignement supérieur agricole, AgroParisTech
 
 - Montpellier SupAgro en Nouvelle Calédonie et à La Réunion.
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p306-t537 pages=306 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11382,20 +11168,16 @@ Les montants engagés pour ces trois actions sont de 7 711 001 € et les montan
 <!-- p. 309 -->
 <!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 309 DPT -->
 
-### P159 EXPERTISE, ÉCONOMIE SOCIALE ET SOLIDAIRE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
-
 <!-- tableau id=p309-t152 pages=309 -->
-P159 EXPERTISE, ÉCONOMIE SOCIALE ET SOLIDAIRE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
+- **Titre** : P159 EXPERTISE, ÉCONOMIE SOCIALE ET SOLIDAIRE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P159 – Expertise, économie sociale et solidaire, information géographique et météorologie | 23 328 761 | 23 331 192 | 22 299 198 | 22 299 198 | 21 918 070 | 21 918 070 |
 <!-- /tableau -->
 
-### CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE OUTRE-MER
-
 <!-- tableau id=p309-t280 pages=309 -->
-CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE OUTRE-MER
+- **Titre** : CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE OUTRE-MER
 
 | P159, Expertise, économie sociale et solidaire, information géographique et météorologie | Exécution 2018 › Autorisation d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisation d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisation d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11569,10 +11351,8 @@ Par ailleurs, les directions interrégionales de Météo-France d’outre-mer so
 
 1 GNSS : Global navigation satellite system
 
-### P131 CRÉATION
-
 <!-- tableau id=p314-t327 pages=314 -->
-P131 CRÉATION
+- **Titre** : P131 CRÉATION
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11639,10 +11419,8 @@ Depuis 2016, la DGCA accorde une attention particulière à la situation des DAC
 
 - enfin, elle a délégué 15 K€ à la MAC Nouvelle Calédonie pour des résidences.
 
-### P175 PATRIMOINES
-
 <!-- tableau id=p316-t324 pages=316 -->
-P175 PATRIMOINES
+- **Titre** : P175 PATRIMOINES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11751,10 +11529,8 @@ S/o= sans objet
 
 Les méthodologies de chiffrage pour les données LFI et PLF ont été révisées en 2015 à l’échelle du ministère de la Culture. Les crédits intègrent désormais les montants de réserve de précaution afin de ne pas tenir compte des éventuels mouvements qui pourraient survenir en gestion (dégel, surgel, annulation etc.).
 
-### P224 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
-
 <!-- tableau id=p320-t453 pages=320 -->
-P224 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
+- **Titre** : P224 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11842,10 +11618,8 @@ Les crédits de personnel de la mission Culture sont positionnés sur le program
 <!-- p. 323 -->
 <!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 323 DPT -->
 
-### P334 LIVRE ET INDUSTRIES CULTURELLES
-
 <!-- tableau id=p323-t152 pages=323 -->
-P334 LIVRE ET INDUSTRIES CULTURELLES
+- **Titre** : P334 LIVRE ET INDUSTRIES CULTURELLES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11865,7 +11639,7 @@ En matière d’industries culturelles (dont les principaux secteurs sont la mus
 Le programme 334 contribue à l’axe 6 de la politique transversale outre-mer « Valoriser les atouts des outre-mer ». Cette contribution intègre les problématiques spécifiques des territoires concernés, qu’il s’agisse de l’accès des publics aux bibliothèques, du développement de la lecture ou encore du soutien à la création dans les différents domaines du livre et des industries culturelles.
 
 <!-- tableau id=p323-t547 pages=323 -->
-En 2018, la répartition territoriale des crédits exécutés sur le programme 334 est la suivante :
+- **Titre** : En 2018, la répartition territoriale des crédits exécutés sur le programme 334 est la suivante :
 
 | Territoire | AE 2018 | CP 2018 |
 | --- | --- | --- |
@@ -11897,10 +11671,8 @@ En 2018, le montant définitif de la part de cette subvention consacrée aux out
 
 La politique en faveur de l’Outre-mer portée par le programme 334 s’effectue à travers l’action des directions des affaires culturelles (DAC) et des collectivités d’Outre-mer (COM) dans les domaines couverts par ce programme.
 
-### P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- tableau id=p324-t416 pages=324 -->
-P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
+- **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11960,10 +11732,8 @@ Cet axe comprend l’organisation de journées dédiées à l’internationalisa
 
 Cet axe est travaillé au travers de la mise en place de séminaires - formations auprès des agences régionales de développement ou collectivités locales, la proposition de plans d’actions pouvant intégrer des démarches de marketing territorial et de campagnes de communication.
 
-### P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
-
 <!-- tableau id=p325-t725 pages=325 -->
-P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
+- **Titre** : P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12164,10 +11934,8 @@ Pour 2019-2020, des opérations de rénovation/modernisation immobilières et de
 <!-- p. 331 -->
 <!-- entete-page: PLF 2020 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 331 DPT -->
 
-### P193 RECHERCHE SPATIALE
-
 <!-- tableau id=p331-t152 pages=331 -->
-P193 RECHERCHE SPATIALE
+- **Titre** : P193 RECHERCHE SPATIALE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12288,7 +12056,7 @@ Le CNES est implanté sur quatre centres : deux sites sur Paris avec l’agence
 ### INDICATEUR DPT-958-1412
 
 <!-- tableau id=p335-t355 pages=335 -->
-DPT-Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques (du point de vue du citoyen)
+- **Titre** : DPT-Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12327,7 +12095,7 @@ Les résultats obtenus sont conformes à la cible que le ministère s’est fix�
 ### INDICATEUR DPT-959-7590
 
 <!-- tableau id=p336-t294 pages=336 -->
-DPT-Effort de conventionnement avec les structures subventionnées (du point de vue du citoyen)
+- **Titre** : DPT-Effort de conventionnement avec les structures subventionnées (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12345,7 +12113,7 @@ DPT-Effort de conventionnement avec les structures subventionnées (du point de 
 ### INDICATEUR DPT-960-1415
 
 <!-- tableau id=p336-t537 pages=336 -->
-DPT-Fréquentation des lieux subventionnés de spectacle vivant et des arts plastiques (du point de vue du citoyen)
+- **Titre** : DPT-Fréquentation des lieux subventionnés de spectacle vivant et des arts plastiques (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12411,7 +12179,9 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour  2018. L'impact des dispositions fiscales de ce dernier sur les recettes 2018 est, pour sa part, présenté dans les tomes I et II de l'annexe «  Évaluation des Voies et Moyens ».
 
-<!-- tableau id=p340-t331 pages=340-341 unite="(En millions d’euros)" -->
+<!-- tableau id=p340-t331 pages=340-341 -->
+- **Unité** : (En millions d’euros)
+
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- | --- |
 | 710102 | Exonération de certains produits et matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la Martinique et de la Réunion Mission et programme : Outre-mer / Emploi outre-mer (P138) Objectif : Aider certains espaces géographiques (Outre-mer) Bénéficiaires 2015 : (nombre non détermine) entreprises Méthode de chiffrage : Reconstitution de base taxable a partir de données autres que fiscales Fiabilité : Ordre de grandeur Création / modification : 1951 / 1969 Fin du fait générateur : dépense fiscale non-bornée Fin d'incidence budgétaire : dépense fiscale non-bornée Réf. CGI : 295-1-5° et 6° | 154 | 167 | 167 | 167 |
@@ -12437,10 +12207,9 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. L'impact des dispositions fiscales de ce dernier sur les recettes 2018 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (15)
-
-<!-- tableau id=p342-t252 pages=342-346 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (15)
+<!-- tableau id=p342-t252 pages=342-346 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (15)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -12465,10 +12234,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (15)
 <!-- p. 346 -->
 <!-- entete-page: 346 Outre-mer DPT ANNEXES PLF 2020 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (5)
-
-<!-- tableau id=p346-t240 pages=346-347 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (5)
+<!-- tableau id=p346-t240 pages=346-347 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (5)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts locaux, prises en charge par l'État, contribuant au programme de manière principale | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -12713,7 +12481,7 @@ A partir du 1er janvier 2019
 <!-- entete-page: 354 Outre-mer DPT ANNEXES PLF 2020 -->
 
 <!-- tableau id=p354-t140 pages=354 -->
-Augmentation des taux d’abattement :
+- **Titre** : Augmentation des taux d’abattement :
 
 |  | Taux en 2018 (anciennes ZFA) › Régime de droit commun | Taux en 2018 (anciennes ZFA) › Régime majoré | Taux à partir de 2018 (ZFA « nouvelle génération ») › Régime de droit commun | Taux à partir de 2018 (ZFA « nouvelle génération ») › Régime majoré |
 | --- | --- | --- | --- | --- |
@@ -13009,7 +12777,7 @@ Le FSID vise à une meilleure répartition des ressources au bénéfice des dép
 - les départements caractérisés par une situation sociale dégradée à laquelle s’ajoutent des recettes de DMTO (droits de mutation à titre onéreux, autrement dit les « frais de notaire » des transactions immobilières) inférieures à la moyenne nationale.
 
 <!-- tableau id=p361-t659 pages=361 -->
-Les cinq DOM sont contributeurs et bénéficiaires, pour un solde net positif.
+- **Titre** : Les cinq DOM sont contributeurs et bénéficiaires, pour un solde net positif.
 
 | Nom département | Attribution nette FSID 2019 |
 | --- | --- |
@@ -13085,10 +12853,8 @@ Dans l’objectif d’amélioration de la qualité de l’accompagnement vers l�
 
 Pour 2019, l’orientation stratégique prioritaire portera sur le renforcement de la coordination avec Pôle Emploi et avec les collectivités territoriales, en particulier l’identification des demandeurs selon les besoins en emploi identifiés par collectivité, la mise en relation entre le candidat et les entreprises au terme du parcours en mobilité
 
-### FINANCEMENT DE L'ÉTAT
-
 <!-- tableau id=p364-t458 pages=364 -->
-FINANCEMENT DE L'ÉTAT
+- **Titre** : FINANCEMENT DE L'ÉTAT
 
 | En Milliers d'euros › Programme intéressé ou nature de la dépense | Réalisation 2018 › Autorisations d’engagemen t | Réalisation 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagemen t | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagemen t | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13115,7 +12881,7 @@ Les fonctionnaires civils et militaires de l'État en poste dans les départemen
 1 - Une rémunération majorée par l’application au traitement d'un coefficient multiplicateur instituée par un ensemble de dispositions législatives (lois du 3 avril 1950 pour les départements d'outre-mer et Saint-Pierre-et-Miquelon et du 30 juin 1950 pour Wallis-et-Futuna, la Polynésie française et la Nouvelle-Calédonie) et réglementaires.
 
 <!-- tableau id=p365-t489 pages=365 -->
-Dans les DOM et dans les COM, en 2018, le coût de ces majorations et indexations de traitement est de  1.191 M€. Le tableau ci-dessous présente  les coefficients multiplicateurs(a) :
+- **Titre** : Dans les DOM et dans les COM, en 2018, le coût de ces majorations et indexations de traitement est de  1.191 M€. Le tableau ci-dessous présente  les coefficients multiplicateurs(a) :
 
 |  |  |  |
 | --- | --- | --- |
@@ -13635,7 +13401,7 @@ La dépense constatée correspond au report de charges destiné au financement d
 En 2018, sur la base des prévisions arrêtées par les organismes de sécurité sociale au 8 octobre 2018 et inscrites dans le schéma de fin de gestion, les versements effectivement réalisés en gestion auprès des organismes de sécurité sociale se sont établis a 1 164 820 975 € en AE/CP, répartis selon les différentes caisses comme suit :
 
 <!-- tableau id=p386-t274 pages=386 -->
-Montants en euros
+- **Titre** : Montants en euros
 
 |  | ACOSS (a) | CCMSA | RSI | ENIM | CPS de SPM (b) | Total des versements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13643,14 +13409,14 @@ Montants en euros
 | Contrat d’accès à l’emploi (CAE champ et hors-champ Exo DOM) | 2 258 663 | - | - | - | - | 2 258 663 |
 | Déduction forfaitaire pour les particuliers employeurs dans les DOM | 19 408 611 |  |  |  |  | 19 408 611 |
 | Total des versements par organisme de sécurité sociale | 1 043 361 596 | 12 036 000 | 95 400 000 | 8 344 717 | 5 678 662 | 1 164 820 975 |
-<!-- /tableau -->
 
-Source : ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 Au titre de l’exercice 2018 les entreprises et effectifs salariés concernés par l’application de ces exonérations s’établissent comme suit :
 
 <!-- tableau id=p386-t532 pages=386 -->
-Montants en euros
+- **Titre** : Montants en euros
 
 |  | Nombre d'entreprises 2018 ciblées et hors cible exonérations spécifiques outre-mer | Nombre d'entreprises 2018 ciblées exonérations spécifiques outre-mer | Effectifs salariés 2018 |
 | --- | --- | --- | --- |

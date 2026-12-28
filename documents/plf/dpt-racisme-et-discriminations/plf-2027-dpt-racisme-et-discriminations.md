@@ -558,7 +558,7 @@ La délégation interministérielle à l’hébergement et à l’accès au loge
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p026-t273 pages=26 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -647,7 +647,7 @@ Enfin, un nouveau réseau de 12 référents SGDSN « Égalité - Diversité - Lu
 ### PROGRAMME P308 – Protection des droits et libertés
 
 <!-- tableau id=p029-t590 pages=29 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -945,7 +945,7 @@ En 2027, l’institution poursuivra sa mission en faveur de la lutte contre les 
 ### PROGRAMME P624 – Pilotage et ressources humaines
 
 <!-- tableau id=p039-t385 pages=39 -->
-Mission : Publications officielles et information administrative Responsable du programme : Véronique LEHIDEUX, Directrice de l'information légale et administrative
+- **Titre** : Mission : Publications officielles et information administrative Responsable du programme : Véronique LEHIDEUX, Directrice de l'information légale et administrative
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1029,7 +1029,7 @@ L’ambassadrice pour les droits de l’Homme participe également aux événeme
 ### PROGRAMME P180 – Presse et médias
 
 <!-- tableau id=p044-t273 pages=44 -->
-Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
+- **Titre** : Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1058,7 +1058,7 @@ Pour 2026, concernant les subventions sélectives du FSER, sans qu’il soit pos
 ### PROGRAMME P175 – Patrimoines
 
 <!-- tableau id=p045-t255 pages=45 -->
-Mission : Culture Responsable du programme : Delphine Christophe, Directrice générale des patrimoines et de l'architecture
+- **Titre** : Mission : Culture Responsable du programme : Delphine Christophe, Directrice générale des patrimoines et de l'architecture
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1168,7 +1168,7 @@ Le service s’est également impliqué dans la mobilisation de la Commission eu
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p049-t349 pages=49 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1212,7 +1212,7 @@ Les préfectures ont disposé de possibilités d’engagement des crédits au pr
 ### PROGRAMME P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- tableau id=p051-t204 pages=51 -->
-Mission : Monde combattant, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
+- **Titre** : Mission : Monde combattant, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1235,7 +1235,7 @@ Les actions réalisées par les Armées et coordonnées par la Direction du serv
 ### PROGRAMME P841 – France Télévisions
 
 <!-- tableau id=p052-t190 pages=52 -->
-Mission : Avances à l'audiovisuel public Responsable du programme : Florence Philbert, Directrice générale des médias et des industries culturelles
+- **Titre** : Mission : Avances à l'audiovisuel public Responsable du programme : Florence Philbert, Directrice générale des médias et des industries culturelles
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1270,7 +1270,7 @@ En 2027, France Télévisions poursuivra ces actions conformément aux obligatio
 ### PROGRAMME P843 – Radio France
 
 <!-- tableau id=p053-t336 pages=53 -->
-Mission : Avances à l'audiovisuel public Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
+- **Titre** : Mission : Avances à l'audiovisuel public Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1305,7 +1305,7 @@ En 2027, Radio France poursuivra ces actions conformément aux obligations qui l
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
 <!-- tableau id=p054-t578 pages=54 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1345,7 +1345,7 @@ Le décret n° 2026-79 du 12 février 2026 relatif à la procédure disciplinair
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p056-t203 pages=56 -->
-Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1403,7 +1403,7 @@ Des enseignements spécifiques de l’enseignement agricole contribuent égaleme
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p058-t370 pages=58 -->
-Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1428,7 +1428,7 @@ En conséquence, le législateur a fait le choix d’aggraver l’ensemble des c
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p059-t203 pages=59 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1465,7 +1465,7 @@ CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 ### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
 <!-- tableau id=p060-t540 pages=60 -->
-Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1608,7 +1608,7 @@ A partir de 2022, l’enquête annuelle de victimation a fait l’objet d’une 
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p069-t273 pages=69 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,7 +1649,7 @@ L’observatoire est présidé par un conseiller d’État, et son comité exéc
 ### PROGRAMME P148 – Fonction publique
 
 <!-- tableau id=p070-t693 pages=70 -->
-Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l’administration et de la fonction publique
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l’administration et de la fonction publique
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1697,7 +1697,7 @@ Au terme des campagnes de testing qui ont été conduites, la fonction publique 
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p072-t203 pages=72 -->
-Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1735,10 +1735,8 @@ En 2025, 8 314 personnes ont été mises en cause dans ces affaires (+1 % par ra
 <!-- p. 73 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
-#### Tableau 1 : Évolution du nombre des personnes mises en cause dans les affaires à caractère raciste orientées par les parquets selon le contentieux[1]
-
 <!-- tableau id=p073-t192 pages=73 -->
-Tableau 1 : Évolution du nombre des personnes mises en cause dans les affaires à caractère raciste orientées par les parquets selon le contentieux[1]
+- **Titre** : Tableau 1 : Évolution du nombre des personnes mises en cause dans les affaires à caractère raciste orientées par les parquets selon le contentieux[1]
 
 | Contentieux | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1748,18 +1746,16 @@ Tableau 1 : Évolution du nombre des personnes mises en cause dans les affaires 
 | Injures, diffamations, provocation à la haine | 2 935 | 3 086 | 3 261 | 3 800 | 3 033 | 2 867 | 3 607 | 3 620 | 0 % |
 | Autres infractions* | 29 | 29 | 24 | 39 | 39 | 35 | 28 | 45 | 61 % |
 | Ensemble | 6 345 | 6 662 | 6 979 | 8 009 | 6 800 | 6 877 | 8 196 | 8 314 | 1 % |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
+<!-- /tableau -->
 
 *Autres infractions : contestations de crimes contre l’humanité, introduction d’objet rappelant une idéologie raciste ou xénophobe dans une enceinte sportive, entraves à l’exercice du culte et atteintes aux lieux de culte.
 
 En 2025, 68 % des réponses pénales se sont traduites par une poursuite devant les juridictions pénales (baisse de 1 point par rapport à 2024, 69 %, tableau 2), et 32 % d’entre elles par une procédure alternative aux poursuites. L’observation des orientations par type de contentieux permet de constater que le taux de réponse pénale peut varier selon la nature des infractions traitées. En 2025, il est de 97 % pour les autres infractions, 89 % en matière d’atteintes aux personnes et 86 % en matière d’atteintes aux biens et d’injures-diffamations. Ce taux est de 80 % pour les discriminations.
 
-#### Tableau 2 : Orientation des personnes mises en cause dans les affaires à caractère raciste, selon le type de contentieux[2]
-
 <!-- tableau id=p073-t525 pages=73 -->
-Tableau 2 : Orientation des personnes mises en cause dans les affaires à caractère raciste, selon le type de contentieux[2]
+- **Titre** : Tableau 2 : Orientation des personnes mises en cause dans les affaires à caractère raciste, selon le type de contentieux[2]
 
 | Année | Orientation | Atteintes aux personnes | Discriminations | Atteintes aux biens | Injures, diffamations, provocation à la haine | Autres infractions* | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1794,10 +1790,8 @@ Moins de 5 condamnations pour une infraction de discrimination à caractère rac
 
 Aucune personne n’a été condamnée pour des atteintes au respect dû aux morts en 2025.
 
-#### Tableau 3 : Infractions délictuelles et contraventionnelles de 5e classe à caractère raciste sanctionnées, par type d’infraction
-
 <!-- tableau id=p074-t517 pages=74 -->
-Tableau 3 : Infractions délictuelles et contraventionnelles de 5e classe à caractère raciste sanctionnées, par type d’infraction
+- **Titre** : Tableau 3 : Infractions délictuelles et contraventionnelles de 5e classe à caractère raciste sanctionnées, par type d’infraction
 
 | Contentieux | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Part en 2025 (%) | Évolution 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1812,9 +1806,9 @@ Tableau 3 : Infractions délictuelles et contraventionnelles de 5e classe à car
 | Entraves à l’exercice du culte et atteintes aux lieux de culte | 29 | 45 | 34 | 42 | 40 | 23 | 26 | 45 | 2 % | 73 % |
 | Autres infractions* | 14 | 14 | 10 | 21 | 9 | 13 | 18 | nc | 2 % | 111 % |
 | Ensemble | 664 | 913 | 980 | 1 414 | 1 280 | 1 561 | 1 914 | 2 086 | 100 % | 9 % |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP *Autres infractions : contestations de crimes contre l’humanité, introduction d’objet rappelant une idéologie raciste ou xénophobe dans une enceinte sportive.
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/BEPP *Autres infractions : contestations de crimes contre l’humanité, introduction d’objet rappelant une idéologie raciste ou xénophobe dans une enceinte sportive.
+<!-- /tableau -->
 
 <!-- p. 75 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
@@ -1841,10 +1835,8 @@ Pour l’ensemble des contentieux, excepté le groupe « Autres infractions », 
 
 Pour les autres infractions, le nombre de condamnations est trop faible pour établir une tendance mais en 2025, le taux d’emprisonnement atteint 86 % et le taux d’emprisonnement ferme 71 %.
 
-#### Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement ferme des infractions délictuelles
-
 <!-- tableau id=p075-t593 pages=75-76 -->
-Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement ferme des infractions délictuelles
+- **Titre** : Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement ferme des infractions délictuelles
 
 | Infractions délictuelles | Année | Condamnation (infraction principale) | Taux de prononcé d’une peine privative de liberté | Taux de prononcé d’une peine privative de liberté ferme |
 | --- | --- | --- | --- | --- |
@@ -1890,7 +1882,7 @@ Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
 <!-- tableau id=p076-t617 pages=76 -->
-Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1919,7 +1911,7 @@ En titre 2, l’accord égalité professionnelle 2024-2026 s’articule autour d
 Cet accord définit des dispositifs opposables sur l’ensemble du périmètre du ministère de la Justice : administration centrale, services déconcentrés, juridictions, établissements publics non dotés de leur propre plan et services à compétence nationale. Il s’applique à l’ensemble des agents contractuels, fonctionnaires et magistrats exerçant leurs fonctions au sein de ce périmètre, ainsi qu’aux stagiaires, élèves, auditeurs et auditrices des écoles du ministère.
 
 <!-- tableau id=p077-t612 pages=77 -->
-Ci-après, le récapitulatif des ETP dédiés à l’égalité et à la diversité :
+- **Titre** : Ci-après, le récapitulatif des ETP dédiés à l’égalité et à la diversité :
 
 | SERVICES/ DIRECTIONS | LIBELLÉS POSTES | Exécution ETP 2025 |
 | --- | --- | --- |
@@ -1957,7 +1949,7 @@ Le bureau de l’égalité professionnelle, de la diversité et de la déontolog
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p078-t605 pages=78 -->
-Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1989,7 +1981,7 @@ Les enquêtes de mesure du « climat scolaire » La construction du bien-vivre e
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p080-t190 pages=80 -->
-Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Aurélie LAPIDUS, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Aurélie LAPIDUS, Secrétaire générale
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2026,7 +2018,7 @@ Les résultats de l’ensemble de ces études et enquêtes ont été présentés
 ### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p081-t424 pages=81 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2036,7 +2028,7 @@ Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Dire
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p081-t620 pages=81 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2135,7 +2127,7 @@ Début de l’année 2026, le ministère de l’Éducation nationale publiait la
 ### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p087-t273 pages=87 -->
-Mission : Culture Responsable du programme : Isabelle CHARDONNIER, Directrice générale de la démocratie culturelle, des enseignements et de la recherche
+- **Titre** : Mission : Culture Responsable du programme : Isabelle CHARDONNIER, Directrice générale de la démocratie culturelle, des enseignements et de la recherche
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2276,7 +2268,7 @@ S’agissant plus particulièrement des territoires ultramarins, le ministère d
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p092-t190 pages=92 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2305,7 +2297,7 @@ La gendarmerie nationale a également créée une application accessible en mobi
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p093-t357 pages=93 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2332,7 +2324,7 @@ Ces missions sont poursuivies en 2026, dans un contexte budgétaire contraint, e
 ### PROGRAMME P148 – Fonction publique
 
 <!-- tableau id=p094-t371 pages=94 -->
-Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l’administration et de la fonction publique
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l’administration et de la fonction publique
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2423,7 +2415,7 @@ Ce marché de formation est composé de 4 lots dont l’un est dédié aux forma
 ### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p097-t190 pages=97 -->
-Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2465,7 +2457,7 @@ En outre, lors de la restitution nationale de l’opération « Talents de Franc
 En 2025, la DGCL a financé plus de 500 actions en lien avec des acteurs locaux et le tissu associatif dans le cadre des politiques valorisées par le DPT « Lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine », pour un montant total engagé de 5 067 331 €. Le programme soutien également des actions portées par la fondation du Camp des Milles. Cette fondation intervient en faveur de la lutte contre les extrémismes, le racisme, l’antisémitisme et toutes les formes de discriminations notamment à travers l’organisation d’ateliers et de journées au Site-mémorial et favorise l’émergence de projets destinés à nourrir une véritable réflexion citoyenne au sein des QPV.
 
 <!-- tableau id=p099-t284 pages=99 -->
-Ces actions se répartissent en trois volets :
+- **Titre** : Ces actions se répartissent en trois volets :
 
 | Dispositifs | Montant engagé |
 | --- | --- |
@@ -2479,7 +2471,7 @@ Ces actions se répartissent en trois volets :
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p099-t517 pages=99 -->
-Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2542,7 +2534,7 @@ Diverses formations proposées par l’ENM sont centrées sur ces thématiques c
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p102-t190 pages=102 -->
-Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2584,7 +2576,7 @@ La PJJ mène également des actions spécifiques en réponse aux décisions judi
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p104-t190 pages=104 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2650,7 +2642,7 @@ Les labels sont en cours de renouvellement en 2026. Le coût de la certification
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p106-t203 pages=106 -->
-Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2714,7 +2706,7 @@ Plusieurs actions fortes ont été menées :
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
 <!-- tableau id=p108-t629 pages=108 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2756,7 +2748,7 @@ Le décret n° 2026-79 du 12 février 2026 relatif à la procédure disciplinair
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p110-t307 pages=110 -->
-Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2800,7 +2792,7 @@ Le dispositif des « Journées républicaines de la jeunesse 75 » s’appuie su
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p112-t190 pages=112 -->
-Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Aurélie LAPIDUS, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Aurélie LAPIDUS, Secrétaire générale
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3019,7 +3011,7 @@ Enfin, l’ASC a organisé des webinaires en direction des structures susceptibl
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p119-t689 pages=119 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3100,7 +3092,7 @@ Tout le travail de diplomatie publique et de formation sur ces sujets sera pours
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p122-t190 pages=122 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3152,7 +3144,7 @@ Le MESRE a renouvelé en 2026 son soutien financier à l’Observatoire national
 ### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p124-t446 pages=124 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Jean-Luc Moullet, Directeur général de la recherche et de l'innovation
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Jean-Luc Moullet, Directeur général de la recherche et de l'innovation
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3187,7 +3179,7 @@ Le soutien à la recherche sur ces enjeux passe également par des partenariats 
 ### PROGRAMME P214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports
 
 <!-- tableau id=p125-t682 pages=125 -->
-Mission : Enseignement scolaire Responsable du programme : Mélanie JODER, Secrétaire générale
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Mélanie JODER, Secrétaire générale
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3307,7 +3299,7 @@ L’ensemble des productions des trois ministères (MEN, MSJVA et MESRE) prennen
 ### PROGRAMME P139 – Enseignement privé du premier et du second degrés
 
 <!-- tableau id=p129-t347 pages=129 -->
-Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3346,7 +3338,7 @@ L’offre de formation proposée aux maîtres par les organismes de formation co
 ### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p130-t542 pages=130 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3375,7 +3367,7 @@ L’histoire et l’enseignement moral et civique (EMC) sont les plus concernés
 ### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p131-t561 pages=131 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3442,7 +3434,7 @@ Dans un contexte de montée continue des actes racistes et antisémites dans la 
 ### PROGRAMME P156 – Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- tableau id=p134-t190 pages=134 -->
-Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Amélie VERDIER, Directrice générale des Finances publiques
+- **Titre** : Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Amélie VERDIER, Directrice générale des Finances publiques
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3502,7 +3494,7 @@ L’année 2027 sera consacrée à l’élaboration d’un plan d’action de la
 ### PROGRAMME P101 – Accès au droit et à la justice
 
 <!-- tableau id=p136-t256 pages=136 -->
-Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3626,7 +3618,7 @@ L’axe 5 présente l’ensemble des actions et programmes qui ont vocation à r
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p144-t273 pages=144 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3651,7 +3643,7 @@ Les discriminations constituent un sujet prioritaire de la doctrine d’engageme
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p145-t190 pages=145 -->
-Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3752,7 +3744,7 @@ Toutefois, il convient de relever que dans le cadre du dispositif Allodiscrim, i
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p149-t331 pages=149 -->
-Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3797,7 +3789,7 @@ La réponse pénale apportée à un auteur repose sur la recherche, par tous les
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p150-t706 pages=150 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3822,7 +3814,7 @@ La Mission Thémis a été créée en 2014 pour prévenir, traiter et sanctionne
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p151-t469 pages=151 -->
-Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3882,7 +3874,7 @@ L’enseignement agricole projette d’élaborer une charte « Safe internat dan
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p153-t475 pages=153 -->
-Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Aurélie LAPIDUS, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Aurélie LAPIDUS, Secrétaire générale
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3924,7 +3916,7 @@ Pour accompagner les victimes : les médecins du travail et les assistantes et a
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p155-t190 pages=155 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4036,7 +4028,7 @@ Les associations et organisations syndicales de salariés jouent également un r
 ### PROGRAMME P148 – Fonction publique
 
 <!-- tableau id=p161-t273 pages=161 -->
-Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l’administration et de la fonction publique
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l’administration et de la fonction publique
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4061,7 +4053,7 @@ L’accord sur l’égalité professionnelle entre les femmes et les hommes de 2
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p162-t190 pages=162 -->
-Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4092,7 +4084,7 @@ En cohérence avec les objectifs du PRADO 2023-2026, et notamment le 13e objecti
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
 <!-- tableau id=p163-t230 pages=163 -->
-Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4133,7 +4125,7 @@ De manière générale, il convient de rappeler que les postes de DED, créés d
 ### PROGRAMME P101 – Accès au droit et à la justice
 
 <!-- tableau id=p164-t556 pages=164 -->
-Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4174,7 +4166,7 @@ L’action 02 est mise en œuvre au niveau central par le versement de crédits 
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p165-t627 pages=165 -->
-Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Aurélie LAPIDUS, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Aurélie LAPIDUS, Secrétaire générale
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4218,7 +4210,7 @@ Pour accompagner les victimes : les médecins du travail et les assistantes et a
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p167-t190 pages=167 -->
-Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4265,7 +4257,7 @@ La lutte contre les discriminations liées aux origines est aussi une des missio
 ### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
 <!-- tableau id=p168-t656 pages=168 -->
-Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4295,7 +4287,7 @@ Les mesures d’accompagnement social et de lutte contre l’exclusion déployé
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p170-t190 pages=170 -->
-Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4342,7 +4334,7 @@ Par ailleurs, le MAASA a renforcé ses partenariats avec le Service national de 
 ### PROGRAMME P215 – Conduite et pilotage des politiques de l'agriculture
 
 <!-- tableau id=p171-t701 pages=171 -->
-Mission : Agriculture et alimentation Responsable du programme : Cécile BIGOT-DEKEYZER, Secrétaire générale
+- **Titre** : Mission : Agriculture et alimentation Responsable du programme : Cécile BIGOT-DEKEYZER, Secrétaire générale
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4378,7 +4370,7 @@ En parallèle, des actions de formation (« diversité et lutte contre les discr
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p173-t230 pages=173 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4442,7 +4434,7 @@ Le coût annuel du marché dépend du nombre d’appels des agents et du nombre 
 ### PROGRAMME P156 – Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- tableau id=p175-t190 pages=175 -->
-Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Amélie VERDIER, Directrice générale des Finances publiques
+- **Titre** : Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Amélie VERDIER, Directrice générale des Finances publiques
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |

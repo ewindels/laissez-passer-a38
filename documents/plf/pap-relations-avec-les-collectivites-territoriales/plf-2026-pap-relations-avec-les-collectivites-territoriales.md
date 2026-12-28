@@ -135,7 +135,7 @@ En 2026, la DSIL, la DETR et la DPV seront fusionnées pour créer une dotation 
 ##### Indicateur 1.1 : Pourcentage des dotations d'investissement concourant à la transition écologique (P119)
 
 <!-- tableau id=p009-t273 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ L’objectif de péréquation des ressources financières des collectivités loc
 <!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p010-t146 pages=10 -->
-INDICATEUR 2.1 : Évolution de l’indice de Gini mesurant l’effet de la péréquation verticale sur la réduction des écarts de richesse (du point de vue du citoyen)
+- **Titre** : INDICATEUR 2.1 : Évolution de l’indice de Gini mesurant l’effet de la péréquation verticale sur la réduction des écarts de richesse (du point de vue du citoyen)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2026 prévision | 2027 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -184,7 +184,7 @@ INDICATEUR 2.1 : Évolution de l’indice de Gini mesurant l’effet de la pér�
 ##### Indicateur 2.1 : Evolution de l'indice de Gini mesurant l'effet de la péréquation verticale sur la réduction des écarts de richesses
 
 <!-- tableau id=p011-t170 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | Indice de Gini des communes avant péréquation › Indice de Gini des communes après péréquation verticale | Unité › Nb | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -223,7 +223,7 @@ Ce nouvel indicateur est particulièrement enrichi en comparaison avec l’indic
 ##### Indicateur 2.2 : Volumes financiers relatifs consacrés à la péréquation verticale
 
 <!-- tableau id=p012-t148 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -250,7 +250,7 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 ##### Indicateur 2.3 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
 <!-- tableau id=p012-t630 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -435,7 +435,7 @@ En 2026, trois indicateurs permettront d’évaluer l’atteinte de cet objectif
 #### 1.1 – Pourcentage de projets financés par les dotations d'investissement bénéficiant d'un taux de subvention optimisé
 
 <!-- tableau id=p021-t204 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -458,7 +458,7 @@ Pour la cible du FIT en 2026, l’indicateur reprend la cible de 85 % des projet
 #### 1.2 – Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p021-t529 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -483,7 +483,7 @@ La cible fixée au FIT en 2026 est supérieure de 6 mois à celle auparavant fix
 #### 1.3 – Effet de levier des dotations de soutien à l'investissement des collectivités territoriales
 
 <!-- tableau id=p022-t178 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -508,10 +508,8 @@ A partir de 2026, cette méthode est conservée pour la DSID et, s’agissant du
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p023-t266 pages=23 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -533,10 +531,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 3 511 126 769 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p023-t528 pages=23 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -561,10 +557,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 24 -->
 <!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p024-t236 pages=24 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -578,10 +572,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 3 711 126 782 |  | 3 481 945 643 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p024-t511 pages=24 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -596,10 +588,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 <!-- p. 25 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
-##### TAXES AFFECTEES NON PLAFONNEES
-
 <!-- tableau id=p025-t236 pages=25 -->
-TAXES AFFECTEES NON PLAFONNEES
+- **Titre** : TAXES AFFECTEES NON PLAFONNEES
 
 | Taxe | Bénéficiaire | Prévision de rendement 2025 | Prévision de rendement 2026 |
 | --- | --- | --- | --- |
@@ -613,10 +603,8 @@ TAXES AFFECTEES NON PLAFONNEES
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p026-t254 pages=26 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -636,10 +624,8 @@ TAXES AFFECTEES NON PLAFONNEES
 
 Un transfert de crédits vers le programme 119 en 2025, à hauteur de  48 423 581 €, s’inscrit dans le cadre de l’accompagnement financier des collectivités du bloc communal pour la mise en œuvre de l’abaissement à trois ans de l’âge à compter duquel l’instruction est désormais obligatoire, prévue par la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance. Ce concours, auparavant porté par le programme budgétaire 230 « Vie de l’élève », est désormais inscrit à l’action n° 2 « Dotation générale de décentralisation des communes », au sein de laquelle une nouvelle sous-action « 119-02-11 » a été créée.
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p026-t714 pages=26-27 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -674,20 +660,16 @@ A l’issue de la compagne de transferts en base pour le PLF 2026, cinq mouvemen
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p028-t296 pages=28 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2025 |
 | --- | --- | --- | --- | --- |
 | 5 698 310 557 | 0 | 3 562 075 522 | 3 604 341 476 | 5 656 044 603 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p028-t413 pages=28 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 CP PLF CP FdC et AdP | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- |
@@ -708,10 +690,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 #### ACTION (46,4 %)
 
-#### 01 – Soutien aux projets des communes et groupements de communes
-
 <!-- tableau id=p029-t213 pages=29 -->
-01 – Soutien aux projets des communes et groupements de communes
+- **Titre** : 01 – Soutien aux projets des communes et groupements de communes
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -759,10 +739,8 @@ La délégation des crédits était cependant conditionnée à la signature d’
 
 #### ACTION (5,4 %)
 
-#### 02 – Dotation générale de décentralisation des communes
-
 <!-- tableau id=p031-t340 pages=31 -->
-02 – Dotation générale de décentralisation des communes
+- **Titre** : 02 – Dotation générale de décentralisation des communes
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -805,10 +783,8 @@ Cette mesure constituant « une extension de compétences ayant pour conséquenc
 
 #### ACTION (6,0 %)
 
-#### 03 – Soutien aux projets des départements et des régions
-
 <!-- tableau id=p032-t519 pages=32 -->
-03 – Soutien aux projets des départements et des régions
+- **Titre** : 03 – Soutien aux projets des départements et des régions
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -827,10 +803,8 @@ Le montant d’AE ouvertes en 2025 est reconduit en 2026 et s’élève à 211,9
 
 #### ACTION (7,6 %)
 
-#### 04 – Dotation générale de décentralisation des départements
-
 <!-- tableau id=p033-t172 pages=33 -->
-04 – Dotation générale de décentralisation des départements
+- **Titre** : 04 – Dotation générale de décentralisation des départements
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -846,10 +820,8 @@ Dans le cadre de la réforme des concours financiers initiée en 2004, la DGD de
 
 #### ACTION (26,7 %)
 
-#### 05 – Dotation générale de décentralisation des régions
-
 <!-- tableau id=p033-t591 pages=33 -->
-05 – Dotation générale de décentralisation des régions
+- **Titre** : 05 – Dotation générale de décentralisation des régions
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -878,10 +850,8 @@ En conséquence, depuis 2024, la DGD des régions comprend désormais :
 
 #### ACTION (7,8 %)
 
-#### 06 – Dotation générale de décentralisation concours particuliers
-
 <!-- tableau id=p034-t494 pages=34 -->
-06 – Dotation générale de décentralisation concours particuliers
+- **Titre** : 06 – Dotation générale de décentralisation concours particuliers
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -945,10 +915,8 @@ Dans la mesure où la taxe GEMAPI présente un fonctionnement analogue aux contr
 
 En 2026, le montant de cette dotation est fixé à 9 656 456 €en AE=CP prenant en compte l’actualisation du besoin de crédits réel déterminé après remontée d’informations de la direction générale des finances publiques (DGFiP).
 
-#### ACTION 09 – Dotation de soutien à l'investissement local exceptionnelle
-
 <!-- tableau id=p036-t706 pages=36 -->
-ACTION 09 – Dotation de soutien à l'investissement local exceptionnelle
+- **Titre** : ACTION 09 – Dotation de soutien à l'investissement local exceptionnelle
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1008,7 +976,7 @@ Depuis le 1er janvier 2016, le fonds de solidarité en faveur des collectivités
 #### 1.1 – Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p041-t456 pages=41 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1034,10 +1002,8 @@ En 2025, les services de l’État ont été pleinement mobilisés pour soutenir
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p043-t266 pages=43 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +1017,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 2 360 751 | 10 138 423 | 237 639 875 | 250 139 049 | 260 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p043-t441 pages=43 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1071,10 +1035,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 44 -->
 <!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p044-t236 pages=44 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1096,10 +1058,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 251 759 354 | 210 000 | 259 346 301 | 210 000 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p044-t575 pages=44 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1126,10 +1086,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p045-t254 pages=45 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1141,10 +1099,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p045-t494 pages=45 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1160,20 +1116,16 @@ TRANSFERTS EN CREDITS
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p046-t296 pages=46 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2025 |
 | --- | --- | --- | --- | --- |
 | 307 471 122 | 0 | 333 228 151 | 473 209 149 | 167 490 124 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p046-t413 pages=46 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 CP PLF CP FdC et AdP | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- |
@@ -1194,10 +1146,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 #### ACTION (34,1 %)
 
-#### 01 – Aides exceptionnelles aux collectivités territoriales
-
 <!-- tableau id=p047-t213 pages=47 -->
-01 – Aides exceptionnelles aux collectivités territoriales
+- **Titre** : 01 – Aides exceptionnelles aux collectivités territoriales
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1240,10 +1190,8 @@ Un fonds de soutien exceptionnel pour l’accompagnement des collectivités (FEA
 
 #### ACTION (5,0 %)
 
-#### 02 – Administration des relations avec les collectivités territoriales
-
 <!-- tableau id=p048-t652 pages=48 -->
-02 – Administration des relations avec les collectivités territoriales
+- **Titre** : 02 – Administration des relations avec les collectivités territoriales
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1285,10 +1233,8 @@ Par ailleurs, 92 200 € en AE et en CP sont fléchés pour des dépenses de mat
 
 #### ACTION (60,9 %)
 
-#### 04 – Dotations Outre-Mer
-
 <!-- tableau id=p050-t303 pages=50 -->
-04 – Dotations Outre-Mer
+- **Titre** : 04 – Dotations Outre-Mer
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1388,7 +1334,7 @@ Ils disposent néanmoins d’un dispositif de mesure de la performance adapté �
 ##### OBJECTIF 1 : GARANTIR UNE GESTION DES DOTATIONS ADAPTEE AUX CONTRAINTES DES COLLECTIVITES LOCALES
 
 <!-- tableau id=p057-t295 pages=57 -->
-INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
+- **Titre** : INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2026 prévision | 2027 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,7 +1354,7 @@ Mode de calcul : Cet indicateur prend en compte les rectifications relatives à 
 La prévision 2026 reste stable et correspond à la cible fixée pour 2025.
 
 <!-- tableau id=p057-t614 pages=57 -->
-INDICATEUR 1.2 : Dates de communication des dotations (du point de vue de l’usager)
+- **Titre** : INDICATEUR 1.2 : Dates de communication des dotations (du point de vue de l’usager)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2026 prévision | 2027 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1472,7 +1418,7 @@ Au sein de la DGF des départements, la péréquation verticale est assurée par
 Le fonds national de péréquation des ressources perçues par les régions (FPRR – 41,2 M€ en 2021), qui poursuivait essentiellement un objectif de régulation de la dynamique des recettes fiscales perçues par les régions depuis 2011 et la réforme de la fiscalité professionnelle, a été mis en extinction à partir de la suppression, en 2021, de la contribution sur la valeur ajoutée perçue par les régions. En conséquence, l’article 194 de la loi de finances initiale pour 2022 a prévu le remplacement du fonds de péréquation des ressources des régions (FPRR) par un nouveau fonds de solidarité dont le montant est assis sur la dynamique de la fiscalité régionale et complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE. Le fonds de solidarité régional (FSR) a redistribué un montant de 26,7 M€ en 2024 et en 2025.
 
 <!-- tableau id=p059-t547 pages=59 -->
-INDICATEUR 2.1 : Volumes financiers consacrés à la péréquation verticale au sein de la DGF mission (du point de vue du citoyen)
+- **Titre** : INDICATEUR 2.1 : Volumes financiers consacrés à la péréquation verticale au sein de la DGF mission (du point de vue du citoyen)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2026 prévision | 2027 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1502,7 +1448,7 @@ La hausse de l’indicateur est liée à la progression des dotations de péréq
 Le comité des finances locales pourra majorer la progression de ces dotations lors de sa séance du début d’année 2026.
 
 <!-- tableau id=p060-t352 pages=60 -->
-INDICATEUR 2.2 : Évolution de l’indice de Gini mesurant l’effet de la péréquation verticale sur la réduction des écarts de richesse mission (du point de vue du citoyen)
+- **Titre** : INDICATEUR 2.2 : Évolution de l’indice de Gini mesurant l’effet de la péréquation verticale sur la réduction des écarts de richesse mission (du point de vue du citoyen)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2026 prévision | 2027 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1543,7 +1489,7 @@ S’agissant du bloc communal, il est attendu une stabilisation de l’indicateu
 S’agissant des indicateurs départementaux, il est attendu une stabilisation de l’indicateur 2026 au niveau de la péréquation verticale, dans la mesure où le PLF 2026 prévoit une hausse de la péréquation départementale au sein de la DGF (DFM et DPU), identique à celle de 2025. En revanche, en matière de péréquation horizontale, une légère baisse de l’indicateur – c’est-à-dire, une plus grande efficacité de la péréquation – peut être envisagée dans l’éventualité d’une reprise des recettes de DMTO, sur lesquelles est indexé la masse du FNPDMTO, principal fonds de péréquation horizontale des départements.
 
 <!-- tableau id=p061-t455 pages=61 -->
-INDICATEUR 2.3 : Volumes financiers relatifs consacrés à la péréquation horizontale mission (du point de vue du citoyen)
+- **Titre** : INDICATEUR 2.3 : Volumes financiers relatifs consacrés à la péréquation horizontale mission (du point de vue du citoyen)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2026 prévision | 2027 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1589,7 +1535,7 @@ Il s’agit de veiller à ce que les groupements à fiscalité propre soient eff
 INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle)
 
 <!-- tableau id=p063-t281 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2026 prévision | 2027 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

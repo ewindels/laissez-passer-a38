@@ -120,10 +120,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 La mission « Relations avec les collectivités territoriales » se compose de quatre programmes qui portent respectivement les crédits de concours financiers aux communes et groupements de communes (programme 119), aux départements (programme 120), aux régions (programme 121) et certains concours spécifiques (programme 122). Elle s’intègre plus globalement dans l’ensemble formé par les transferts financiers qui comprennent également les Prélèvements sur Recettes (PSR). L’État poursuit à travers ses transferts financiers vers les collectivités locales quatre objectifs principaux : celui de leur allouer des ressources en fonction de critères objectifs et rationnels, celui de compenser les charges transférées dans le cadre de la décentralisation ou les pertes de produit fiscal induites par des réformes des impôts locaux, celui d’accompagner l’investissement, notamment, en milieu rural et celui enfin de renforcer la péréquation, dans le cadre d’une intercommunalité plus intégrée et de dotations de péréquation plus efficaces. Ces mécanismes de péréquation, qui constituent une priorité du Gouvernement, sont gérés par les services de l’Etat. Les dispositifs habituels de la péréquation dite « verticale », versés par des prélèvements sur les recettes de l’Etat, continuent de progresser en 2013. Pour les dotations établies pour la compensation des compétences transférées comme, par exemple, les différentes composantes de la dotation générale de décentralisation, l’État ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Pour les crédits d’accompagnement de l’investissement, les modalités d’attribution répondent en revanche à une logique de projet et d’effet de levier. L’objectif est alors de soutenir durablement les projets d’équipement des collectivités territoriales. Enfin, l’État assume une mission d’aide aux collectivités confrontées à des circonstances exceptionnelles. Ces aides, liées le plus souvent à la mise en œuvre de la solidarité nationale, sont susceptibles de bénéficier à tous les niveaux de collectivités : elles sont donc rattachées à un programme transversal (Programme 122 «  Concours spécifiques et administration »).
 
-### ÉVOLUTION DES CRÉDITS POUR 2013-2015
-
 <!-- tableau id=p008-t660 pages=8 -->
-ÉVOLUTION DES CRÉDITS POUR 2013-2015
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2013-2015
 
 |  | LFI 2012 au format 2013 (1) CP | PLF 2013 CP | 2014 CP | 2015 CP |
 | --- | --- | --- | --- | --- |
@@ -149,10 +147,8 @@ Le choix des indicateurs principaux de la mission « Relations avec les collecti
 
 ### OBJECTIF : Promouvoir les projets de développement local
 
-### Indicateur 119-1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
-
 <!-- tableau id=p009-t374 pages=9 -->
-Indicateur 119-1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
+- **Titre** : Indicateur 119-1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 119) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -291,7 +287,7 @@ Sources des données : préfectures. Explications sur la construction de l’ind
 ### INDICATEUR 1.2 : Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p016-t286 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -309,10 +305,8 @@ Sources des données : préfectures. Explications sur la construction de l’ind
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t254 pages=17 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -321,10 +315,8 @@ Sources des données : préfectures. Explications sur la construction de l’ind
 | Total |  | 814 546 689 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t400 pages=17 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -338,10 +330,8 @@ Sources des données : préfectures. Explications sur la construction de l’ind
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -350,10 +340,8 @@ Sources des données : préfectures. Explications sur la construction de l’ind
 | Total |  | 815 281 069 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t401 pages=18 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -365,10 +353,8 @@ Sources des données : préfectures. Explications sur la construction de l’ind
 <!-- p. 19 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 Concours financiers aux communes et groupements de communes 19 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -386,10 +372,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p020-t342 pages=20 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p020-t342 pages=20 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -408,10 +393,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p021-t221 pages=21 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,10 +416,8 @@ Dans le cadre d’un avenant au CPER des Pays de la Loire consacré spécifiquem
 <!-- p. 22 -->
 <!-- entete-page: 22 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p022-t170 pages=22 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -494,7 +475,7 @@ AE nouvelles en 2013
 814 546 689 232 206 195 226 322 868 167 061 214 188 956 412
 
 <!-- tableau id=p022-t481 pages=22 -->
-Totaux 781 578 310 542 334 441 315 965 978 433 209 627
+- **Titre** : Totaux 781 578 310 542 334 441 315 965 978 433 209 627
 
 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2013 demandés sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2014 sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2015 sur AE nouvelles en 2013 / AE 2013 | CP au delà de 2015 sur AE nouvelles en 2013/AE 2013 |
 | --- | --- | --- | --- | --- |
@@ -515,7 +496,7 @@ Les crédits du programme se composent :
 ### ACTION n° 01 Soutien aux projets des communes et groupements de communes
 
 <!-- tableau id=p023-t213 pages=23 -->
-84 %
+- **Titre** : 84 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -527,10 +508,8 @@ Les crédits du programme se composent :
 
 Depuis 2008, l’ensemble des effectifs et des crédits du titre 2 nécessaires pour la gestion de la mission « relations avec les collectivités territoriales » sont regroupés sur l’action n°4 du programme « conduite et pilotage des politiques de l’intérieur » (programme 216) de la mission « Administration générale et territoriale de l’État ». ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p023-t464 pages=23 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -595,10 +574,8 @@ Depuis 2009, l’action 1 du programme 119 comprend, en outre, la « dotation de
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p026-t197 pages=26 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -674,10 +651,8 @@ Le programme « Concours financiers aux départements » regroupe les concours f
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t254 pages=29 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -686,10 +661,8 @@ Le programme « Concours financiers aux départements » regroupe les concours f
 | Total |  | 493 216 156 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t400 pages=29 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -703,10 +676,8 @@ Le programme « Concours financiers aux départements » regroupe les concours f
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t255 pages=30 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -715,10 +686,8 @@ Le programme « Concours financiers aux départements » regroupe les concours f
 | Total |  | 492 859 347 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t401 pages=30 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -730,10 +699,8 @@ Le programme « Concours financiers aux départements » regroupe les concours f
 <!-- p. 31 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 120 Concours financiers aux départements 31 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p031-t237 pages=31 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -747,10 +714,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t221 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -770,10 +735,8 @@ Depuis 2008, l’ensemble des effectifs et des crédits du titre 2 nécessaires 
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p033-t196 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -832,10 +795,8 @@ AE nouvelles en 2013
 
 Totaux 493 216 156 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p033-t500 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -852,7 +813,7 @@ Les crédits de la DGD font l’objet d’une consommation annuelle en AE = CP e
 ### ACTION n° 01 Aides à l’équipement des départements
 
 <!-- tableau id=p034-t213 pages=34 -->
-45,5 %
+- **Titre** : 45,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -862,10 +823,8 @@ Les crédits de la DGD font l’objet d’une consommation annuelle en AE = CP e
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p034-t360 pages=34 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -875,7 +834,7 @@ DÉPENSES D’INTERVENTION
 L'action 01 regroupe les crédits affectés à la dotation globale d’équipement des départements (DGE). La DGE des départements comporte une fraction principale (attribuée par taux de concours, et sur la base des investissements réalisés en matière d’aménagement foncier et de subventions versées par les départements pour des travaux d’équipement rural) et deux majorations, la première au titre des dépenses d’aménagement foncier, la seconde en faveur des départements les plus défavorisés. En 2012, le taux de concours de la DGE des départements est de 22,37 %. Dans le cadre du PLF 2013, le montant de la DGE s’établit à 224 455 969 € en AE et CP, ce qui correspond à la reconduction du montant inscrit en LFI 2012. ACTION n° 02 Dotation générale de décentralisation
 
 <!-- tableau id=p034-t646 pages=34 -->
-54,5 %
+- **Titre** : 54,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -888,10 +847,8 @@ L'action 01 regroupe les crédits affectés à la dotation globale d’équipeme
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p035-t197 pages=35 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -922,10 +879,8 @@ L’action n°02 regroupe l’allocation de DGD attribuée aux départements afi
 
 ### PROGRAMME 121
 
-### CONCOURS FINANCIERS AUX RÉGIONS
-
 <!-- tableau id=p037-t328 pages=37 -->
-CONCOURS FINANCIERS AUX RÉGIONS
+- **Titre** : CONCOURS FINANCIERS AUX RÉGIONS
 
 | MINISTRE CONCERNÉ : MARYLISE LEBRANCHU, MINISTRE DE LA RÉFORME DE L’ÉTAT, DE LA DÉCENTRALISATION ET DE LA FONCTION PUBLIQUE |  |
 | --- | --- |
@@ -954,10 +909,8 @@ Le programme « Concours financiers aux régions » regroupe les crédits de la 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t254 pages=39 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -965,10 +918,8 @@ Le programme « Concours financiers aux régions » regroupe les crédits de la 
 | Total |  | 905 459 683 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t380 pages=39 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -981,10 +932,8 @@ Le programme « Concours financiers aux régions » regroupe les crédits de la 
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -992,10 +941,8 @@ Le programme « Concours financiers aux régions » regroupe les crédits de la 
 | Total |  | 905 446 505 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t380 pages=40 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -1006,10 +953,8 @@ Le programme « Concours financiers aux régions » regroupe les crédits de la 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 121 Concours financiers aux régions 41 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p041-t237 pages=41 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1023,10 +968,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p042-t221 pages=42 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,10 +988,8 @@ Depuis 2008, l’ensemble des effectifs et des crédits du titre 2 nécessaires 
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p043-t196 pages=43 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,10 +1048,8 @@ AE nouvelles en 2013
 
 Totaux 905 459 683
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p043-t500 pages=43 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1124,10 +1063,8 @@ Les crédits de la DGD font l’objet d’une consommation annuelle en AE = CP e
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 02 Dotation générale de décentralisation
-
 <!-- tableau id=p044-t213 pages=44 -->
-ACTION n° 02 Dotation générale de décentralisation
+- **Titre** : ACTION n° 02 Dotation générale de décentralisation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1137,10 +1074,8 @@ ACTION n° 02 Dotation générale de décentralisation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p044-t360 pages=44 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1223,7 +1158,7 @@ La qualité du travail normatif conduit par la DGCL dépend notamment de sa capa
 ### INDICATEUR 1.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL
 
 <!-- tableau id=p050-t405 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,10 +1176,8 @@ Source des données : direction générale des collectivités locales (DGCL). Ce
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t254 pages=51 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1255,10 +1188,8 @@ Source des données : direction générale des collectivités locales (DGCL). Ce
 | Total |  | 812 500 | 1 900 000 | 405 391 078 | 408 103 578 | 88 000 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p051-t434 pages=51 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1274,10 +1205,8 @@ Source des données : direction générale des collectivités locales (DGCL). Ce
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t255 pages=52 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1288,10 +1217,8 @@ Source des données : direction générale des collectivités locales (DGCL). Ce
 | Total |  | 958 000 | 900 000 | 504 197 512 | 506 055 512 | 75 000 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t434 pages=52 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1305,10 +1232,8 @@ Source des données : direction générale des collectivités locales (DGCL). Ce
 <!-- p. 53 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 122 Concours spécifiques et administration 53 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p053-t237 pages=53 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1328,10 +1253,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p054-t221 pages=54 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1364,10 +1287,8 @@ C’est dans le cadre de cette seconde fraction que s’inscrit le financement d
 <!-- p. 56 -->
 <!-- entete-page: 56 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p056-t170 pages=56 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -1426,10 +1347,8 @@ AE nouvelles en 2013
 
 Totaux 429 975 849 12 005 825 2 628 028 356 054 717
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p056-t500 pages=56 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1459,7 +1378,7 @@ Les résultats du présent échéancier sont ainsi structurellement modifiés a 
 ### ACTION n° 01 Aides exceptionnelles aux collectivités territoriales
 
 <!-- tableau id=p058-t213 pages=58 -->
-7,6 %
+- **Titre** : 7,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1469,10 +1388,8 @@ Les résultats du présent échéancier sont ainsi structurellement modifiés a 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t360 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1499,7 +1416,7 @@ L’action n°01 du programme “ concours spécifiques et administration ” po
 Depuis 2009, la mission « relations avec les collectivités territoriales » comprend à l’action 1 du programme 122 une subvention exceptionnelle non pérenne au profit des communes qui sont concernées par la restructuration territoriale des implantations du ministère de la Défense. En 2011, 3,785 M€ en autorisations d’engagement et en crédits de paiement ont été versés au titre de cette subvention. Le montant des crédits nécessaires pour 2013 est estimé à 10 M€ en autorisations d’engagement et en crédits de paiement. En effet, en raison des dissolutions et transferts d’unités intervenus en 2011 et 2012 et de ceux programmés pour les années 2013 à 2015, les restructurations des sites de défense vont affecter de façon croissante les finances des collectivités concernées et conduire à une plus forte sollicitation du dispositif. ACTION n° 02 Administration des relations avec les collectivités territoriales
 
 <!-- tableau id=p059-t472 pages=59 -->
-0,7 %
+- **Titre** : 0,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1511,10 +1428,8 @@ Depuis 2009, la mission « relations avec les collectivités territoriales » co
 
 Depuis le 1er janvier 2008, l’ensemble des effectifs de la DGCL précédemment compris dans le programme “ Concours spécifiques et administration “ figure sur le programme “ Conduite et pilotage des politiques de l’intérieur “ (CPPI) de la mission “ Administration générale et territoriale de l’État “. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t711 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1550,10 +1465,8 @@ Les crédits de titre 3 de l’action “Administration des relations avec les c
 
 - du conseil national des opérations funéraires. Par ailleurs, est rattaché par fonds de concours à la DGCL, le fonctionnement du comité des finances locales (CFL) et de ses formations restreintes, la commission consultative sur l’évaluation des charges (CCEC) et la commission consultative d’évaluation des normes (CCEN), soit un budget de 70 000 € en 2013. 4. La direction générale des collectivités locales a notamment pour mission de diffuser de la documentation, des études et des statistiques portant sur les collectivités locales. La collection statistiques et finances locales, publiée par la DGCL, est composée d’une quinzaine de titres. Il s’agit pour la plupart d’analyses des budgets primitifs et des comptes administratifs des régions, départements, communes et de leurs groupements. Les autres publications viennent compléter l’information des élus locaux sur des thématiques ponctuelles ou des synthèses d’actualité. Ce programme est chiffré, pour 2013, à 90 000 €, et recouvre l’ensemble des coûts de réalisation de ces publications (édition, tirage à plusieurs milliers d’exemplaires et frais de routage).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p060-t644 pages=60 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1572,7 +1485,7 @@ Le module expert de contrôle budgétaire ACTES BUDGETAIRES a été déployé da
 Il a pour objectif de capitaliser sur les expériences de transmission dématérialisée des documents nécessaires au contrôle de légalité (projet ACTES) et aux relations entre ordonnateurs et comptables (programme HELIOS). Avec ce module, les documents budgétaires des collectivités locales pourront être transmis dès janvier 2012 simultanément au comptable (système HELIOS) et sous le même format aux agents en charge du contrôle budgétaire dans les préfectures (système ACTES). Le module expert vise, d’une part à automatiser le contrôle budgétaire (contrôle de l’équilibre budgétaire, contrôles de cohérence), mais également à partir d’un site de stockage (infocentre) des documents budgétaires, à analyser systématiquement et en masse, à partir d’un système de ratios et d’écarts-type d’une année sur l’autre, les grands agrégats et postes d’équilibre des budgets locaux. Ce module permettra aux agents des préfectures et sous-préfectures de se concentrer sur les budgets repérés par ailleurs avec des difficultés et qui réclament une approche individualisée, et sur des tâches requérant des expertises plus approfondies tels que les emprunts. Le projet Actes budgétaires, lancé en 2007, est poursuivi en 2012. Le besoin de crédits en 2013 correspond notamment au lot de maintenance évolutive du marché initial. 2. Le ministère de l’intérieur et le ministère chargé de la décentralisation sont responsables de près de 45 milliards d’euros versés par prélèvement sur recettes (essentiellement la DGF mais aussi les amendes de police, la dotation élu local, la dotation spéciale instituteurs, etc.) dont la répartition est enserrée dans des délais très contraints et obéit à des règles complexes. 40 000 collectivités bénéficient de ces dotations. Le recensement des données nécessaires à la répartition de ces dotations s’effectue dans le cadre du volet « collecte » de « Colbert départemental », qui est déjà généralisé à toutes les préfectures. Le calcul des dotations se fait ensuite sur l’application « Colbert central ». Enfin, la diffusion des données ainsi compactées se fait par le biais du volet « diffusion » de l’application « Colbert départemental ». Le projet "Colbert départemental" vise à assurer une plus grande fiabilité des échanges de données entre les préfectures et la DGCL grâce à un système garantissant l'absence de ruptures dans la chaîne informatique. Il permet également d’assurer la mise à disposition des préfectures, sous un format dématérialisé, de toutes les données de répartition de la DGF. Lancée en mai 2005, la réalisation de « Colbert départemental » est en phase de finalisation. S’agissant de la collecte des données nécessaires à la répartition de la DGF, « Colbert départemental » est désormais opérationnel et a été généralisé à l’ensemble des préfectures. Il permet ainsi aux préfectures de disposer d’un infocentre, contenant les données relatives aux dotations des collectivités de leur département. ACTION n° 03 Dotation générale de décentralisation
 
 <!-- tableau id=p061-t550 pages=61 -->
-54,2 %
+- **Titre** : 54,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1582,10 +1495,8 @@ Il a pour objectif de capitaliser sur les expériences de transmission dématér
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t697 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1623,7 +1534,7 @@ Ce concours a été créé en 2012 afin de compenser le transfert des voies d’
 La DGD est gelée « à compter de 2009 » en vertu de l’article 30 de la LFI 2012. ACTION n° 04 Dotations Outre-Mer
 
 <!-- tableau id=p063-t536 pages=63 -->
-37,5 %
+- **Titre** : 37,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1633,10 +1544,8 @@ La DGD est gelée « à compter de 2009 » en vertu de l’article 30 de la LFI 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p063-t682 pages=63 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1714,10 +1623,8 @@ P216 Conduite et pilotage des politiques de l’intérieur
 
 04- Dotations Outre-mer
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p066-t617 pages=66 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1786,7 +1693,7 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 ### INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p071-t397 pages=71 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1802,7 +1709,7 @@ Cet indicateur prend en compte les rectifications relatives à toutes les compos
 ### INDICATEUR 1.2 : Dates de communication des dotations
 
 <!-- tableau id=p071-t632 pages=71 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1885,7 +1792,7 @@ Parallèlement à ce premier objectif, il s’agit également de veiller à ce q
 ### INDICATEUR 3.1 : Proportion de la population et des communes couvertes par l’intercommunalité
 
 <!-- tableau id=p074-t154 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1898,7 +1805,7 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 ### INDICATEUR 3.2 : Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle)
 
 <!-- tableau id=p074-t318 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,7 +1819,7 @@ Précisions méthodologiques Le coefficient d’intégration fiscale (CIF) perme
 ### INDICATEUR 3.3 : Rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI
 
 <!-- tableau id=p074-t580 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1933,7 +1840,7 @@ Certains sinistres, bien qu’importants pour les collectivités territoriales c
 ### INDICATEUR 1.1 : Délai moyen de traitement des demandes d’indemnisation
 
 <!-- tableau id=p075-t473 pages=75 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

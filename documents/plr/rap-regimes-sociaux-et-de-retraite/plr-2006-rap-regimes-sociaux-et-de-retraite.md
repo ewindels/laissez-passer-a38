@@ -223,10 +223,8 @@ totaux
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p013-t254 pages=13 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -243,10 +241,8 @@ totaux
 | Totaux y.c. FDC et ADP ouverts | 0 | 3 029 086 845 | 3 029 086 845 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p013-t480 pages=13 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -268,10 +264,8 @@ totaux
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t255 pages=14 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -280,10 +274,8 @@ totaux
 | Totaux |  | 3 029 086 845 | 3 029 086 845 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p014-t401 pages=14 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -312,10 +304,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 16 -->
 <!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p016-t237 pages=16 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -329,10 +319,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p016-t475 pages=16 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -346,20 +334,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p017-t274 pages=17 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 1 046 845 |  | 1 046 845 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p017-t369 pages=17 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -371,10 +355,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p018-t236 pages=18 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -421,10 +403,8 @@ ACTION n° 02 : Régimes de retraite des transports terrestres
 
 Commentaires techniques : données fournies par les gestionnaires
 
-## INDICATEUR 1.2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
-
 <!-- tableau id=p020-t457 pages=20 -->
-INDICATEUR 1.2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
+- **Titre** : INDICATEUR 1.2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -442,10 +422,8 @@ La cause majeure de retard dans le premier versement de l’allocation du CFA (i
 
 ## OBJECTIF n° 2 : Compenser le déséquilibre démographique du régime de retraite de la SNCF, avec un objectif d’efficacité de gestion (du point de vue de l’usager et du contribuable)
 
-## INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies.
-
 <!-- tableau id=p021-t199 pages=21 -->
-INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies.
+- **Titre** : INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -456,10 +434,8 @@ INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies.
 
 Commentaires techniques : source SNCF
 
-## INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
-
 <!-- tableau id=p021-t348 pages=21 -->
-INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
+- **Titre** : INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -480,10 +456,8 @@ Commentaires techniques : source SNCF La réalisation 2006 est meilleure que la 
 
 Commentaires techniques : source SNCF
 
-## INDICATEUR 2.4 : Taux de récupération des "indus"
-
 <!-- tableau id=p021-t674 pages=21 -->
-INDICATEUR 2.4 : Taux de récupération des "indus"
+- **Titre** : INDICATEUR 2.4 : Taux de récupération des "indus"
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -499,10 +473,8 @@ Commentaires techniques : source SNCF Les indicateurs relatifs à l’objectif n
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p022-t252 pages=22 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -512,7 +484,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p022-t418 pages=22 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -521,10 +493,8 @@ LOI DE FINANCES INITIALE
 | Totaux | 0 | 3 029 086 845 | 3 029 086 845 | 0 | 3 029 086 845 | 3 029 086 845 |
 <!-- /tableau -->
 
-## CONSOMMATION
-
 <!-- tableau id=p022-t570 pages=22 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -556,7 +526,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p023-t349 pages=23 -->
-3 029 086 845
+- **Titre** : 3 029 086 845
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -608,10 +578,8 @@ sur 2007
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Régimes sociaux des transports terrestres
-
 <!-- tableau id=p024-t204 pages=24 -->
-ACTION n° 01 : Régimes sociaux des transports terrestres
+- **Titre** : ACTION n° 01 : Régimes sociaux des transports terrestres
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -621,10 +589,8 @@ ACTION n° 01 : Régimes sociaux des transports terrestres
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p024-t355 pages=24 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -650,10 +616,8 @@ En ce qui concerne la mise en œuvre fin d’activité propre au secteur routier
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p025-t180 pages=25 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -746,10 +710,8 @@ dans le délai de deux mois.
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t254 pages=30 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -767,10 +729,8 @@ dans le délai de deux mois.
 | Totaux y.c. FDC et ADP ouverts |  | 666 180 000 | 666 180 000 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t484 pages=30 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -793,10 +753,8 @@ dans le délai de deux mois.
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t255 pages=31 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -806,10 +764,8 @@ dans le délai de deux mois.
 | Totaux |  | 658 000 000 | 658 000 000 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t405 pages=31 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -857,10 +813,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 34 -->
 <!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p034-t237 pages=34 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -874,10 +828,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p034-t475 pages=34 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -891,10 +843,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p035-t274 pages=35 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -906,10 +856,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p036-t236 pages=36 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -937,7 +885,7 @@ Le régime de sécurité sociale des marins géré par l’Établissement nation
 - les risques maladie, accident, invalidité (liés ou non à la profession), maternité et décès, assurés par la Caisse générale de prévoyance (régie par le décret du 17 juin 1938 modifié), - le risque vieillesse, assuré par la Caisse de retraites des marins (régie par le code des pensions de retraite des marins). Par ailleurs, l’ENIM développe une action sanitaire et sociale en direction du monde maritime en servant des prestations extralégales aux marins, pensionnés et ayants droit, ainsi qu’en subventionnant des institutions sociales œuvrant dans les domaines de l’amélioration des conditions de vie des gens de mer et de la prévention des risques liés à leur activité. L’ENIM est enfin en charge du recouvrement des cotisations des marins et armateurs. Le régime social des marins est en déficit structurel (37 825 actifs pour 200 836 bénéficiaires, dont 122 301 pensionnés). Comme le régime général et les autres régimes spéciaux, il participe au système national des compensations inter-régimes d’où l’ENIM tire environ 32% de ses ressources. L’État verse à l’ENIM dans le cadre du présent programme une subvention pour charges de service public, relative aux actions 1 « Pensions de retraite des marins » et 3 « Action sanitaire et sociale des marins » (44% de son budget primitif 2006). Une subvention correspondant à la protection maladie maternité (action 2 « Prévoyance des marins ») est par ailleurs versée par le régime général (11%). Indicateurs de contexte :
 
 <!-- tableau id=p037-t514 pages=37 -->
--Rapport marins actifs/pensions servies
+- **Titre** : -Rapport marins actifs/pensions servies
 
 |  | 2000 | 2005 | 2006 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -947,7 +895,7 @@ Le régime de sécurité sociale des marins géré par l’Établissement nation
 <!-- /tableau -->
 
 <!-- tableau id=p037-t610 pages=37 -->
--Situation des effectifs : total bénéficiaires (maladie = pensions)
+- **Titre** : -Situation des effectifs : total bénéficiaires (maladie = pensions)
 
 |  | 2000 | 2005 | 2006 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -956,7 +904,7 @@ Le régime de sécurité sociale des marins géré par l’Établissement nation
 <!-- /tableau -->
 
 <!-- tableau id=p037-t700 pages=37 -->
--Age moyen de départ en retraite 2005 (marins uniquement)
+- **Titre** : -Age moyen de départ en retraite 2005 (marins uniquement)
 
 |  | Homme | Femme * | Total |
 | --- | --- | --- | --- |
@@ -997,10 +945,8 @@ ACTION n° 03 : Action sanitaire et sociale des marins
 
 Commentaires techniques : Le taux de pensions payées est obtenu en extrayant de l’application informatique de gestion des pensions la totalité des pensions liquidées pour la première fois lors de l’année considérée. On mesure l’écart en jours séparant la date d’entrée en jouissance de la date de la concession et on répartit ce délai en deux catégories (délai de traitement inférieur à un mois ou 31 jours, délai de traitement inférieur à deux mois ou 62 jours). Ne sont pris en compte dans ce calcul que les pensions servies en droit direct (les réversions ne sont dans la plupart des cas qu’un changement de bénéficiaire d’une pension déjà liquidée) à des marins résidant en France (les délais de traitement pour des pensionnés résidant à l’étranger pouvant être très variables en fonction des contextes géographique, administratif et juridique des pays de résidence).
 
-## INDICATEUR 1.2 : Délai moyen de traitement d’une feuille de soins " papier "
-
 <!-- tableau id=p039-t473 pages=39 -->
-INDICATEUR 1.2 : Délai moyen de traitement d’une feuille de soins " papier "
+- **Titre** : INDICATEUR 1.2 : Délai moyen de traitement d’une feuille de soins " papier "
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1009,10 +955,8 @@ INDICATEUR 1.2 : Délai moyen de traitement d’une feuille de soins " papier "
 
 Commentaires techniques : Le délai de traitement des FSP est obtenu sur la base des informations fournies par les centres de liquidation des prestations de l’ENIM qui enregistrent les feuilles de soins à leur arrivée et notent la date de leur fin de traitement. Le délai moyen de chaque centre est pondéré par le volume de feuilles qu’il doit traiter, puis les trois délais moyens pondérés sont fondus en un seul délai moyen global
 
-## INDICATEUR 1.3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
-
 <!-- tableau id=p039-t640 pages=39 -->
-INDICATEUR 1.3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
+- **Titre** : INDICATEUR 1.3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,10 +974,8 @@ S’agissant de l’indicateur “pourcentage de pensions payées suivant la dat
 
 ## OBJECTIF n° 2 : Optimiser le taux de recouvrement des cotisations (du point de vue de l’usager et du contribuable)
 
-## INDICATEUR 2.1 : Taux de recouvrement « global ».
-
 <!-- tableau id=p040-t520 pages=40 -->
-INDICATEUR 2.1 : Taux de recouvrement « global ».
+- **Titre** : INDICATEUR 2.1 : Taux de recouvrement « global ».
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1054,10 +996,8 @@ Les difficultés liées aux taux de recouvrement ont conduit en 2007 a réviser 
 
 -Les difficultés du secteur de la pêche qui se traduisent par un nombre important de demandes de délais de paiement (536 en 2004 ; 703 en 2006) - L’intervention de la loi sur le registre international français (loi dite RIF n° 2005-412 du 3 mai 2005) qui, en introduisant une exonération des cotisations patronales pour les navires soumis à la concurrence internationale, a modifié la structure des émissions de l’ENIM dans la mesure où la part des titres à échéance mensuelle décroît au profit des titres à échéance trimestrielle. Une fraction plus importante de ceux-ci ne peut donc pas être recouvrée sur l’exercice (titres de fin d’année). À titre d’information, le taux dit à la date limite de paiement s’établit à 94% en 2006 contre 93% en 2005. L’ENIM pour améliorer son recouvrement a mis en place un certain nombre de mesures : traitement automatisé des chèques, utilisation plus fréquente du retrait de rôles, raccourcissement de la phase amiable... Cependant la situation du secteur de la pêche aura toujours un impact sur les résultats de l’ENIM en matière de recouvrement. OBJECTIF n° 3 : Stabiliser la part des coûts de gestion dans la dépense totale (du point de vue du contribuable)
 
-## INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite.
-
 <!-- tableau id=p041-t488 pages=41 -->
-INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite.
+- **Titre** : INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1066,10 +1006,8 @@ INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite.
 
 Commentaires techniques : L’indicateur est calculé en divisant les coûts de soutien par le nombre total de primo liquidations de l’année en droits propres comme en droits dérivés.
 
-## INDICATEUR 3.2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies professionnelles, action sanitaire et sociale.
-
 <!-- tableau id=p041-t637 pages=41 -->
-INDICATEUR 3.2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies  professionnelles, action sanitaire et sociale.
+- **Titre** : INDICATEUR 3.2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies  professionnelles, action sanitaire et sociale.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,10 +1032,8 @@ Le résultat de l’indicateur « coût unitaire d’une primo liquidation de pe
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p043-t252 pages=43 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1108,7 +1044,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p043-t422 pages=43 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1117,10 +1053,8 @@ LOI DE FINANCES INITIALE
 | Totaux |  | 666 180 000 | 666 180 000 |  | 666 180 000 | 666 180 000 |
 <!-- /tableau -->
 
-## CONSOMMATION
-
 <!-- tableau id=p043-t574 pages=43 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1134,10 +1068,8 @@ CONSOMMATION
 <!-- p. 44 -->
 <!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t170 pages=44 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1168,10 +1100,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p045-t221 pages=45 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1181,10 +1111,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 684 180 000 | 684 180 000 | 658 000 000 | 658 000 000 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p045-t396 pages=45 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -1230,7 +1158,7 @@ Par ailleurs, le budget de l’opérateur en 2006 a été exécuté ainsi : Le r
 <!-- entete-page: PLR 2006 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 47 -->
 
 <!-- tableau id=p047-t164 pages=47 -->
-Présentation sommaire du COMPTE FINANCIER 2006 de l’ENIM
+- **Titre** : Présentation sommaire du COMPTE FINANCIER 2006 de l’ENIM
 
 |  | Budget primitif | Réalisé | Ecart à la prévision |
 | --- | --- | --- | --- |
@@ -1310,10 +1238,8 @@ Action sanitaire et sociale des marins
 
 Action sanitaire et sociale des marins
 
-## VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p048-t674 pages=48 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1341,10 +1267,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 658 000 000 |  | 658 000 000 | -26 180 000 |  |
 <!-- /tableau -->
 
-## DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p049-t403 pages=49 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2006 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2006 après ventilation externe | Écart à la prévision 2006 | Écart à l’exécution 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -1443,10 +1367,8 @@ SEITA)
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t254 pages=55 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -1471,10 +1393,8 @@ SEITA)
 <!-- p. 56 -->
 <!-- entete-page: 56 Régime de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p056-t254 pages=56 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -1501,10 +1421,8 @@ SEITA)
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t255 pages=57 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1518,10 +1436,8 @@ SEITA)
 | Totaux |  | 3 265 814 284 | 802 936 000 | 4 068 750 284 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t507 pages=57 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1560,10 +1476,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 59 -->
 <!-- entete-page: PLR 2006 Régime de retraite des mines, de la SEITA et divers CRÉDITS DU PROGRAMME Programme n° 195 59 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p059-t237 pages=59 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1579,10 +1493,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p059-t502 pages=59 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1596,10 +1508,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p060-t274 pages=60 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1611,10 +1521,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p061-t236 pages=61 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1694,10 +1602,8 @@ Commentaires techniques : Pour des raisons techniques, les modalités de calcul 
 | % à deux mois | % | 89,4 | 95,3 | 96,8 | 95,3 |
 <!-- /tableau -->
 
-## INDICATEUR 1.2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
-
 <!-- tableau id=p064-t541 pages=64 -->
-INDICATEUR 1.2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
+- **Titre** : INDICATEUR 1.2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1707,7 +1613,7 @@ INDICATEUR 1.2 : Pourcentage de pensions payées aux retraités des mines (droit
 <!-- /tableau -->
 
 <!-- tableau id=p064-t664 pages=64 -->
-Commentaires techniques : Les résultats obtenus par l’application de la méthode présentée pour l’indicateur 1.1 sont les suivants :
+- **Titre** : Commentaires techniques : Les résultats obtenus par l’application de la méthode présentée pour l’indicateur 1.1 sont les suivants :
 
 |  | Unité | 2003 Réalisation | 2004 Réalisation | 2005 Réalisation | 2006 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -1719,10 +1625,8 @@ Commentaires techniques : Les résultats obtenus par l’application de la méth
 <!-- p. 65 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régime de retraite des mines, de la SEITA et divers 65 -->
 
-## INDICATEUR 1.3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
-
 <!-- tableau id=p065-t166 pages=65 -->
-INDICATEUR 1.3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
+- **Titre** : INDICATEUR 1.3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1734,10 +1638,8 @@ Commentaires techniques : Source : Association pour la prévoyance collective. A
 
 Au cours de l’année 2006, le système de gestion des retraites des mineurs a été intégré dans le système d’information de la Caisse des dépôts. Cette migration a modifié la chaîne de traitement des dossiers de liquidation et a rendu également plus difficiles les restitutions d’information de l’exercice 2006. Dans ce contexte spécifique de migration informatique, les résultats obtenus, ne portent que sur dix mois et sont un peu inférieurs aux prévisions initiales, notamment en ce qui concerne les délais moyens de paiement relatifs aux droits propres. En outre, il faut souligner que près de 80 % des comptes de cotisants concernent d’anciens salariés des mines poursuivant leur activité professionnelle auprès d’un autre régime de sécurité sociale : le dépôt de leur demande de pension est donc, en pratique, généralement postérieur à la date d’ouverture du droit. S’agissant des droits dérivés, une attention particulière leur a été portée, ce qui se traduit par des résultats proches des prévisions pour les échéances à un mois et à deux mois. Les pensions de réversion constituent en effet 60 % des pensions attribuées et concernent, en principe, les populations les plus modestes du régime. En tout état de cause, après des difficultés techniques rencontrées en 2006, la Caisse des dépôts et consignations, s’est engagée à revenir en 2007, comme l’illustre le PAP associé à la LFI pour 2007, au niveau de performance de 2005 pour l’indicateur 1.1. De plus, comme l’atteste la convention d’objectifs et de gestion conclue entre l’État et la CANSSM, a l’obligation de prévenir toute rupture de revenus des assurés et notamment de développer la pré liquidation. S’agissant du régime de la SEITA, le gestionnaire privilégie systématiquement le traitement des dossiers approchant de la date d’échéance, ce qui explique l’excellence du résultat obtenu. OBJECTIF n° 2 : Optimiser le taux de recouvrement (du point de vue du contribuable)
 
-## INDICATEUR 2.1 : Taux de récupération des indus et trop versés
-
 <!-- tableau id=p065-t650 pages=65 -->
-INDICATEUR 2.1 : Taux de récupération des indus et trop versés
+- **Titre** : INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1754,10 +1656,8 @@ Commentaires techniques : Résultat disponible en fin d’année.
 
 S’agissant de la SEITA, le taux de recouvrement est légèrement supérieur au taux prévu initialement. Pour la Caisse des mines, la migration du système d’information de la CANSSM vers celui de la CDC a modifié les circuits de traitement des données. Elle s’est notamment traduite par un regroupement des données comptables au sein du système central de la CDC qui nécessite l’élaboration d’une nouvelle méthode de construction de l’indicateur. Celui-ci ne sera disponible qu’à fin 2007. OBJECTIF n° 3 : Limiter la part des coûts de gestion dans la dépense totale (du point de vue du contribuable)
 
-## INDICATEUR 3.1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
-
 <!-- tableau id=p066-t324 pages=66 -->
-INDICATEUR 3.1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
+- **Titre** : INDICATEUR 3.1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1767,10 +1667,8 @@ INDICATEUR 3.1 : Coût unitaire d’une primoliquidation de pensions (tous droit
 
 Commentaires techniques : Pour la caisse des mines, la charge de travail d’une liquidation comprend non seulement l’examen des droits au regard de la législation applicable au régime minier mais se fait aussi en application des règles du régime général pour déterminer la prestation la plus favorable. Ainsi qu’il l’a été annoncé dans le cadre du projet annuel de performance à la LFI pour 2007, la CDC ne dispose pas encore d’éléments de comptabilité analytique sur le processus de liquidation et elle compte tirer parti de la phase de montée en charge pour déterminer les cibles et les prévisions avec le plus de précision possible.
 
-## INDICATEUR 3.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
-
 <!-- tableau id=p066-t518 pages=66 -->
-INDICATEUR 3.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
+- **Titre** : INDICATEUR 3.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1781,10 +1679,8 @@ INDICATEUR 3.2 : Rapport entre la rémunération versée par l’Etat et la mass
 
 Commentaires techniques : Source : Comptes de la caisse des mines.
 
-## INDICATEUR 3.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
-
 <!-- tableau id=p066-t696 pages=66 -->
-INDICATEUR 3.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
+- **Titre** : INDICATEUR 3.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1807,10 +1703,8 @@ Le résultat de l’indicateur « coût unitaire d’une primo liquidation des p
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p068-t252 pages=68 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1824,7 +1718,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p068-t525 pages=68 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1836,10 +1730,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 69 -->
 <!-- entete-page: PLR 2006 Régime de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 69 -->
 
-## CONSOMMATION
-
 <!-- tableau id=p069-t131 pages=69 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1862,10 +1754,8 @@ CONSOMMATION
 <!-- p. 70 -->
 <!-- entete-page: 70 Régime de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p070-t170 pages=70 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1896,10 +1786,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
-
 <!-- tableau id=p071-t216 pages=71 -->
-ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
+- **Titre** : ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1909,10 +1797,8 @@ ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome n
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t367 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1930,10 +1816,8 @@ La totalité de la subvention prévue pour l’équilibre de la branche retraite
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t663 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1945,10 +1829,8 @@ La dotation prévue pour l’équilibre financier du régime de retraite de la S
 <!-- p. 72 -->
 <!-- entete-page: 72 Régime de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
-
 <!-- tableau id=p072-t147 pages=72 -->
-ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
+- **Titre** : ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1958,10 +1840,8 @@ ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p072-t299 pages=72 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1969,7 +1849,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p072-t443 pages=72 -->
-Ce régime est en quasi extinction et ne compte pratiquement plus de bénéficiaires. La subvention a été ajustée aux besoins. ACTION n° 04 : Caisse des retraites des régies ferroviaires d’outre-mer
+- **Titre** : Ce régime est en quasi extinction et ne compte pratiquement plus de bénéficiaires. La subvention a été ajustée aux besoins. ACTION n° 04 : Caisse des retraites des régies ferroviaires d’outre-mer
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1979,10 +1859,8 @@ Ce régime est en quasi extinction et ne compte pratiquement plus de bénéficia
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p072-t594 pages=72 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1990,7 +1868,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p072-t726 pages=72 -->
-La subvention a été légèrement ajustée aux besoins, ce régime fermé ayant vu ses effectifs légèrement diminuer. ACTION n° 07 : Versements liés à la liquidation de l’ORTF
+- **Titre** : La subvention a été légèrement ajustée aux besoins, ce régime fermé ayant vu ses effectifs légèrement diminuer. ACTION n° 07 : Versements liés à la liquidation de l’ORTF
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2003,10 +1881,8 @@ La subvention a été légèrement ajustée aux besoins, ce régime fermé ayant
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p073-t193 pages=73 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

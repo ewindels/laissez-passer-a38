@@ -32,10 +32,9 @@ errata: []
 ### SEPTEMBRE 2010
 
 <!-- p. 2 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p002-t173 pages=2 -->
-SOMMAIRE I
+- **Titre** : SOMMAIRE I
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -63,10 +62,9 @@ SOMMAIRE I
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p003-t173 pages=3 -->
-COUR DES COMPTES II
+- **Titre** : COUR DES COMPTES II
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -94,10 +92,9 @@ COUR DES COMPTES II
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p004-t173 pages=4 -->
-SOMMAIRE III
+- **Titre** : SOMMAIRE III
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -127,10 +124,9 @@ SOMMAIRE III
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p005-t173 pages=5 -->
-COUR DES COMPTES IV
+- **Titre** : COUR DES COMPTES IV
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -157,10 +153,9 @@ COUR DES COMPTES IV
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p006-t173 pages=6 -->
-SOMMAIRE V
+- **Titre** : SOMMAIRE V
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -188,10 +183,9 @@ SOMMAIRE V
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p007-t173 pages=7 -->
-COUR DES COMPTES VI
+- **Titre** : COUR DES COMPTES VI
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -221,10 +215,9 @@ COUR DES COMPTES VI
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p008-t173 pages=8 -->
-SOMMAIRE VII
+- **Titre** : SOMMAIRE VII
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -239,7 +232,6 @@ SOMMAIRE VII
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### DÉLIBÉRÉ _____
 
@@ -260,7 +252,6 @@ Madame Mayenobe, secrétaire général, assurait le secrétariat de la chambre d
 F ait à la Cour, le 7 septembre 2010.
 
 <!-- p. 10 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les travaux, dont ce rapport constitue la synthèse,
 
@@ -287,7 +278,6 @@ Ce projet a ensuite été arrêté par le comité du rapport public et des progr
 L’examen des réponses des administrations et organismes a été effectué par la 6ème chambre le 27 août 2010.
 
 <!-- p. 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ________________INTRODUCTION GENERALE _________________
 
@@ -304,14 +294,12 @@ Deux insertions concernent la branche retraite : la première traite des décote
 Dans leur diversité, les travaux de la Cour mettent souvent en évidence l’ampleur des évolutions récentes mais aussi, à chaque fois, la nécessité de réformes complémentaires, indispensables notamment du fait du contexte financier très dégradé. C’est pourquoi la Cour prolonge ses constats par une série de recommandations, dont elle veillera à assurer ultérieurement le suivi.
 
 <!-- p. 12 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 # PREMIERE PARTIE
 
 # LA SITUATION DES COMPTES DE LA SECURITE SOCIALE EN 2009
 
 <!-- p. 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 5
 
@@ -320,7 +308,6 @@ Dans leur diversité, les travaux de la Cour mettent souvent en évidence l’am
 # Les tableaux d’équilibre, l’analyse des comptes et le financement des déficits
 
 <!-- p. 14 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -348,7 +335,6 @@ Cette appréciation porte sur les modalités d’élaboration des tableaux d’�
 
 <!-- p. 15 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 auditeurs indépendants (Cour des comptes s’agissant du régime général et, depuis 20082, commissaires aux comptes pour les autres régimes et organismes).
 
@@ -359,7 +345,7 @@ Objet de l’avis de la Cour, les tableaux d’équilibre présentés ci-dessous
 Régime général
 
 <!-- tableau id=p015-t321 pages=15 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -368,14 +354,14 @@ En Md€
 | Famille | 56,1 | 57,9 | -1,8 |
 | Accidents du travail et maladies professionnelles | 10,4 | 11,1 | -0,7 |
 | Total (après neutralisation des transferts entre branches) | 292,4 | 312,7 | -20,3 |
-<!-- /tableau -->
 
-Source :  Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 Ensemble des régimes obligatoires de base de sécurité sociale
 
 <!-- tableau id=p015-t450 pages=15 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -384,21 +370,21 @@ En Md€
 | Famille | 56,6 | 58,4 | -1,8 |
 | Accidents du travail et maladies professionnelles | 11,8 | 12,4 | -0,6 |
 | Total (après neutralisation des transferts entre branches) | 405,6 | 427,3 | -21,7 |
-<!-- /tableau -->
 
-Source :  Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 Organismes concourant au financement des régimes de base
 
 <!-- tableau id=p015-t579 pages=15 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 13,0 | 16,2 | -3,2 |
-<!-- /tableau -->
 
-Source :  Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 #### C – L’élaboration des tableaux d’équilibre de 2009
 
@@ -407,7 +393,6 @@ Dans ses précédents avis, la Cour avait souligné que le contrôle des donnée
 \2. Article L. 114-8 du code de la sécurité sociale.
 
 <!-- p. 16 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -429,14 +414,13 @@ La DSS estime que les retraitements « en net », sans impact sur les soldes, pe
 
 <!-- p. 17 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### D – La certification des comptes en 2009 : opinions de la Cour et des commissaires aux comptes
 
 A l’exception du régime de retraite des agents de l’Etat et de quatorze régimes de petite taille4, l’ensemble des régimes obligatoires de base de sécurité sociale figurant dans la liste triennale annexée au PLFSS pour 2009, ainsi que le FSV, ont vu leurs comptes pour l’exercice 2009 audités. Le tableau ci-dessous synthétise les conclusions des missions de certification :
 
 <!-- tableau id=p017-t323 pages=17 -->
-La certification des comptes 2009 des régimes et organismes
+- **Titre** : La certification des comptes 2009 des régimes et organismes
 
 |  | Branches du régime général | Autres régimes et organismes5 | Poids relatif (en % des charges totales) |
 | --- | --- | --- | --- |
@@ -444,9 +428,9 @@ La certification des comptes 2009 des régimes et organismes
 | Certification avec réserves | 3 | 2 | 51,3% |
 | Certification sans réserve |  | 14 | 7,4% |
 | Régimes non significatifs ou autres cas | - | 15 | 9,4% |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2009, les comptes de la branche retraite du régime général ont fait l’objet, comme en 2008, d’un refus de certification par la Cour. En revanche, la branche famille a vu pour la première fois ses comptes certifiés, avec des réserves. Les comptes de la branche maladie et ceux de la branche AT-MP demeurent certifiés avec des réserves6.
 
@@ -457,7 +441,6 @@ Par ailleurs, les comptes du régime de retraite de la Banque de France, audité
 \4. Le régime des agents de l’Etat, qui représente 43 Md€ de charges est examiné dans le cadre de la certification des comptes de l’Etat par la Cour. Les régimes de petite taille ne sont pas significatifs (régimes des ports autonomes, des cultes d’Alsace-Moselle, rentes d’accidents du travail du département de Paris…). Par ailleurs, les régimes de retraite de l’Assemblée nationale et du Sénat ne figurent pas dans la liste annexée au PLFSS. 5. Y compris le FSV, dont les comptes sont certifiés sans réserve. 6. Voir rapport de certification des comptes du régime général, exercice 2009.
 
 <!-- p. 18 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -479,7 +462,6 @@ Par ailleurs, la Cour estime que le progrès que constitue la certification des 
 
 <!-- p. 19 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### E – L’avis sur la cohérence des tableaux d’équilibre
 
@@ -500,7 +482,6 @@ En conséquence, la Cour ne peut encore apporter qu’une assurance limitée sur
 Le déficit d’ensemble des régimes obligatoires de base de sécurité sociale et des fonds concourant à leur financement, qui était resté constamment supérieur à 10 Md€ depuis 2003, a plus que doublé en 2009 pour s’établir à 24,9 Md€.
 
 <!-- p. 20 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -511,7 +492,7 @@ ET LE FINANCEMENT DES DEFICITS
 Evolution des résultats des régimes sociaux
 
 <!-- tableau id=p020-t201 pages=20 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -519,9 +500,9 @@ En Md€
 | Autres régimes | -0,2 | 0,4 | 0,0 | 0,9 | 0,4 | 0,5 | -1,4 |
 | Fonds de financement (FSV/ FFIPSA) | -0,9 | -1,4 | -3,4 | -2,6 | -2,1 | -1,8 | -3,2 |
 | Total10 | -12,6 | -14,1 | -14,4 | -10,2 | -11,0 | -11,9 | -24,9 |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le déficit du régime général, audité par la Cour, s’est établi à -20,3 Md€ en 2009, soit un quasi doublement par rapport à 2008. Si l’on y ajoute celui du fonds de solidarité vieillesse, qui finance à titre quasi exclusif l’assurance vieillesse du régime général, il atteint -23,5 Md€.
 
@@ -535,7 +516,6 @@ Comme le montre l’analyse détaillée des produits (voir infra), leur diminuti
 
 <!-- p. 21 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### B – L’évolution des résultats du régime général
 
@@ -546,7 +526,7 @@ Le tableau suivant présente une comparaison entre les résultats de 2009 et ceu
 Résultats du régime général
 
 <!-- tableau id=p021-t307 pages=21 -->
-En M€
+- **Titre** : En M€
 
 |  | Réalisés 2008 | Prévisions initiales 2009 (en LFSS 2009) | Prévisions rectifiées 2009 (en LFSS 2010) | Réalisés 2009 |
 | --- | --- | --- | --- | --- |
@@ -555,9 +535,9 @@ En M€
 | Famille | -342 | -497 | -3 111 | -1 830 |
 | Retraite | -5 636 | -5 289 | -8 203 | -7 233 |
 | Régime général | -10 186 | -10 507 | -23 423 | -20 348 |
-<!-- /tableau -->
 
-Source :  Comptes combinés des branches (exécution), LFSS (prévisions)
+- **Source** : Comptes combinés des branches (exécution), LFSS (prévisions)
+<!-- /tableau -->
 
 L’évolution des résultats par rapport à 2008 traduit une situation très dégradée pour l’ensemble des branches : après un léger redressement en 2008, le déficit de la branche maladie fait plus que doubler, à 10,6 Md€, tandis que les résultats de la branche AT-MP se détériorent d’1 Md€ et deviennent négatifs (-0,7 Md€). Le déficit de la branche famille quintuple, à -1,8 Md€. Enfin, celui de la branche retraite se dégrade de 1,6 Md€, pour s’établir à -7,2 Md€.
 
@@ -568,7 +548,6 @@ La prévision de déficit pour 2009 avait donné lieu à de nombreuses et import
 Porté à 20,1 Md€ dans le rapport à la CCSS de juin 2009 pour tenir compte d’hypothèses économiques devenues défavorables (notamment d’une variation du PIB ramenée de +0,5 % à -3 % et d’une baisse de la
 
 <!-- p. 22 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -587,7 +566,7 @@ Comme le montre le tableau ci-dessous, établi à partir des données comptables
 Les produits du régime général
 
 <!-- tableau id=p022-t366 pages=22 -->
-En M€
+- **Titre** : En M€
 
 |  | 2008 | 2009 | Variation | En % |
 | --- | --- | --- | --- | --- |
@@ -612,15 +591,14 @@ En M€
 | B – PRODUITS DE GESTION COURANTE | 761 | 899 | 138 | 18,2 |
 | C – PRODUITS EXCEPTIONNELS | 522 | 252 | -270 | -51,7 |
 | PRODUITS | 305 549 | 309 056 | 3 507 | 1,1 |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les cotisations sociales (169,9 Md€) ont légèrement progressé (+0,4%) malgré la baisse, jamais égalée, même en période de récession, 13. Après neutralisation des transferts internes au régime général, principalement : assurance vieillesse des parents aux foyers (4,4 Md€ versés par la CNAF à la CNAVTS), transfert de la branche AT-MP à la branche maladie (710 M€) et transferts avec la CNSA (12,0 Md€ inscrits en charges et produits par la CNAMTS).
 
 <!-- p. 23 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 de la masse salariale des employeurs du secteur privé (-1,3 % en moyenne annuelle contre +3,6% en 2008). Cette situation résulte principalement du fait que l’assiette des exonérations a diminué plus fortement que la masse salariale, la récession économique ayant particulièrement pesé sur les emplois peu rémunérés éligibles aux allègements généraux (effet estimé à +0,8 Md€ sur les cotisations).
 
@@ -633,7 +611,6 @@ Les impôts et taxes affectés (31,6 Md€) ont augmenté de 3,9 % en 2009, en r
 [^14]: 14 . Contrats de professionnalisation (restriction du champ d’application), ZRR (suppression de l’exonération spécifique des organismes d’intérêt général) et ZFU (fin de l’exonération à taux plein pour les entreprises implantées depuis plus de cinq ans. 15. La part affectée à la CNAVTS passe de 15 % à 30 % tandis que celle affectée au FSV est réduite de 20 % à 5 %. La part affectée au FRR (65 %) est inchangée.
 
 <!-- p. 24 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -655,14 +632,13 @@ Dans les développements qui suivent, la formation des résultats des branches e
 
 <!-- p. 25 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 a)  La branche maladie
 
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p025-t208 pages=25 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d'équilibre réalisés › 2008 | Tableaux d'équilibre réalisés › 2009 | Variation 2008-2009 › en valeur | Variation 2008-2009 › en % |
 | --- | --- | --- | --- | --- |
@@ -698,7 +674,6 @@ Par ailleurs, les reprises de provisions pour prestations, présentées ici en m
 [^18]: 18 Les comptes de la branche précisent que les dotations aux provisions T2A compta-bilisées au 31 décembre 2008 (qui ont été reprises en 2009) s’élevaient à 5,2 Md€ au titre des charges hospitalières à rattacher à 2008. Les charges effectivement constatées en 2009 à ce titre se sont établies à 5,1 Md€ soit un écart de 0,1 Md€.
 
 <!-- p. 26 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -713,7 +688,7 @@ b)  La branche AT-MP
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p026-t263 pages=26 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d'équilibre réalisés › 2008 | Tableaux d'équilibre réalisés › 2009 | Variation 2008-2009 › en valeur | Variation 2008-2009 › en % |
 | --- | --- | --- | --- | --- |
@@ -722,9 +697,9 @@ En M€
 | Incapacité permanente (rentes, indemnités) | 3 957 | 4 002 | 45 | 1,1 |
 | PRODUITS NETS | 10 770 | 10 423 | -347 | -3,2 |
 | Solde | 241 | -713 | -354 | - |
-<!-- /tableau -->
 
-Source :  Cour des comptes, à partir des données de la DSS
+- **Source** : Cour des comptes, à partir des données de la DSS
+<!-- /tableau -->
 
 Le résultat de la branche s’est détérioré de près d’1 Md€ en 2009, après un résultat légèrement excédentaire en 2008 pour la première fois depuis 2001. Ce dernier résultait essentiellement de la diminution de 1,7 % des prestations d’incapacité temporaire (indemnités journalières et soins, qui représentent 46 % des prestations). En effet, en dépit des redressements effectués par la CNAMTS pour limiter l’effet des sous déclarations, les prestations en établissements avaient baissé de 27,9 % en 2008, en raison de la réduction de la part des séjours déclarés par les hôpitaux au titre des accidents du travail.
 
@@ -734,14 +709,13 @@ Par ailleurs, le transfert financier au bénéfice de la branche maladie pour co
 
 <!-- p. 27 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 c)  La branche retraite
 
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p027-t226 pages=27 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d'équilibre réalisés › 2008 | Tableaux d'équilibre réalisés › 2009 | Variation 2008-2009 › en valeur | Variation 2008-2009 › en % |
 | --- | --- | --- | --- | --- |
@@ -775,7 +749,6 @@ Le nombre moyen de retraités a ainsi progressé de 2,9 %, soit 0,6 point de moi
 L’augmentation des charges relatives aux prestations d’assurance vieillesse et veuvage (+4,9%, à 89,6 Md€) résulte principalement de la croissance de l’effectif moyen (2,9 %), de la revalorisation des pensions
 
 <!-- p. 28 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -792,7 +765,7 @@ d)  La branche famille
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p028-t355 pages=28 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d'équilibre réalisés › 2008 | Tableaux d'équilibre réalisés › 2009 | Variation 2008-2009 › en valeur | Variation 2008-2009 › en % |
 | --- | --- | --- | --- | --- |
@@ -827,7 +800,6 @@ A l’instar de la branche maladie, les produits nets de la branche famille sont
 
 <!-- p. 29 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 travailleurs indépendants. En outre, l’intégration au 1er juillet 2009 de l’allocation parent isolé (API, enregistrée au compte de résultat) dans le revenu de solidarité active (RSA, enregistré en comptes de tiers) s’est accompagnée d’une baisse des charges et des produits de 0,5 Md€20, sans impact sur le solde.
 
@@ -840,7 +812,7 @@ L’évolution d’ensemble des prestations légales (+2,1 %), qui exclut les ai
 Evolution des prestations légales
 
 <!-- tableau id=p029-t493 pages=29 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d'équilibre réalisés › 2008 | Tableaux d'équilibre réalisés › 2009 | Variation 2008-2009 › en valeur | Variation 2008-2009 › en % |
 | --- | --- | --- | --- | --- |
@@ -851,16 +823,15 @@ En M€
 | › Allocations de logement familial | 3 951 | 4 099 | 147,8 | 3,7 |
 | › Allocations en faveur des handicapés | 6 428 | 6 636 | 207,8 | 3,2 |
 | › Frais de tutelle et autres | 305 | 402 | 96,5 | 31,6 |
-<!-- /tableau -->
 
-Source :   Tableau de centralisation des données comptables (CNAF)
+- **Source** : Tableau de centralisation des données comptables (CNAF)
+<!-- /tableau -->
 
 Les allocations en faveur de la famille21 diminuent de 1 % du fait de l’intégration de l’API dans le RSA au 1er juillet 2009. Si l’on exclut cet
 
 \20. Jusqu’alors, l’API était constatée en charges et sa compensation par l’Etat était inscrite en produits. L’API demeure servie dans les DOM. 21. Ce poste comptable comprend principalement les allocations familiales, le com-plément familial, l’allocation de soutien familial, et, jusqu’au 1er juillet 2009, l’API.
 
 <!-- p. 30 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -886,7 +857,6 @@ Parmi les principaux dispositifs d’équilibrage, on distingue :
 
 <!-- p. 31 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 que, depuis 200926, la branche maladie du régime des exploitants agricole, les branches maladie et retraite de la caisse qui gère les prestations des ministres des cultes, la branche maladie du régime des militaires et les branches maladie et AT-MP du régime des marins ; son coût global est stable par rapport à 2008 ; - les subventions d’équilibre de l’Etat, versées à certains régimes de retraite, principalement ceux de la SNCF, des marins, des ouvriers de l’Etat et des mines ; elles s’élèvent à 6,0 Md€ en 2009, contre 6,2 Md€ en 2008 ; - les cotisations d’équilibre des employeurs, qui concernent les régimes d’employeurs non dotés d’une personnalité juridique distincte de ces derniers, notamment l’Etat. Elles représentent 39,7 Md€ en 2009.
 
@@ -901,7 +871,6 @@ Suite à la suppression du FFIPSA, cette dernière doit assurer par elle-même l
 \26. Au titre de 2009, le dispositif d’intégration financière de la branche maladie des exploitants s’est traduit par un léger excédent (43 M€), versé à la CNAMTS. Dans le cadre de la réforme, la CNAMTS s’est vu affecter des impôts et taxes. 27. Voir infra, chapitre X. 28. Son excédent est cependant tendanciellement en baisse : 27 M€ en 2009, contre 320 M€ en 2008 et 465 M€ en 2007.
 
 <!-- p. 32 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -918,7 +887,7 @@ Créé en 1993, le fonds de solidarité vieillesse (FSV) finance des avantages d
 Comptes annuels du fonds de solidarité vieillesse
 
 <!-- tableau id=p032-t440 pages=32 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -932,9 +901,9 @@ En Md€
 | › Prises en charge de cotisations | 8,4 | 8,2 | 7,6 | 7,6 | 8,9 |
 | › Autres | 0,1 | 0,1 | 0,1 | 0,1 | 0,3 |
 | Résultat | -2,0 | -1,3 | 0,2 | 0,8 | -3,2 |
-<!-- /tableau -->
 
-Source :  FSV
+- **Source** : FSV
+<!-- /tableau -->
 
 Après deux exercices excédentaires (0,8 Md€ en 2008, après 0,2 Md€ en 2007), le FSV a de nouveau présenté des résultats très dégradés en 2009, son déficit atteignant -3,2 Md€ en raison de la conjonction de deux facteurs négatifs.
 
@@ -942,7 +911,6 @@ D’une part, la LFSS pour 2009 a sensiblement réduit les recettes du fonds, en
 
 <!-- p. 33 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Par ailleurs, si la prise en charge par la CNAF des majorations de pensions pour enfants (qui constitue un produit pour le FSV) a été portée de 60 % à 70 % en 2009 29, les ressources supplémentaire que cela procure au fonds (0,4 Md€) ont été de fait transférées à la CNAVTS par une modification concomitante de la clé de répartition du prélèvement social de 2 % sur les revenus du capital, défavorable au FSV30. Ces dernières évolutions, au total sans impact sur les ressources du FSV, conduisent ainsi à reporter sur la CNAF une partie du déficit de la CNAVTS : les charges supplémentaires pour la CNAF auront pour contrepartie une augmentation symétrique des produits de la CNAVTS.
 
@@ -961,7 +929,6 @@ En dépit de la reprise par la CADES des déficits cumulés des branches maladie
 \29. Et à 100 % d’ici à 2011. 30. La part affectée au FSV passe de 20 % à 5 % en 2009, celle affectée à la CNAVTS de 15 % à 30 %. La part affectée au FRR (65 %) est inchangée.
 
 <!-- p. 34 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -972,7 +939,7 @@ ET LE FINANCEMENT DES DEFICITS
 Soldes des comptes courants des branches du régime général
 
 <!-- tableau id=p034-t201 pages=34 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 31 décembre 2008 | 31 décembre 2009 | Variation |
 | --- | --- | --- | --- |
@@ -981,9 +948,9 @@ En Md€
 | Retraite | -11,6 | -10,3 | 1,3 |
 | Famille | 2,1 | -0,7 | -2,8 |
 | Situation de trésorerie du régime général | -18,8 | -25,3 | -6,5 |
-<!-- /tableau -->
 
-Source :  ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 Le financement de ces besoins de trésorerie est assuré par l’ACOSS, dans la limite du plafond de « ressources non permanentes » autorisé par la LFSS. Fixé par dérogation à 35 Md€ entre le 1er janvier et le 31 mars 2009 et, au-delà, à 18,9 Md€ par la LFSS pour 2009, ce plafond a été rehaussé par décret à 29 Md€ en juillet 2009.
 
@@ -992,7 +959,7 @@ Au 31 décembre 2009, l’endettement financier net de l’ACOSS s’élevait à
 Endettement financier net de l’ACOSS
 
 <!-- tableau id=p034-t487 pages=34 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 31 décembre 2008 | 31 décembre 2009 | Variation |
 | --- | --- | --- | --- |
@@ -1000,9 +967,9 @@ En Md€
 | Avance de trésorerie (CDC) | 6,3 | 14,7 | 8,4 |
 | Disponibilités | -0,3 | -0,4 | -0,1 |
 | Endettement financier net | 17,2 | 23,9 | 6,7 |
-<!-- /tableau -->
 
-Source :   ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 Si l’on exclut les versements de la CADES (17 Md€, après 10 Md€ fin 2008), la variation de trésorerie de l’ACOSS s’élève à -23,7 Md€ en 2009. L’écart entre cette variation de trésorerie et le déficit du régime général (-20,3 Md€) traduit principalement la reconstitution rapide des dettes du FSV à l’égard de la CNAVTS (voir supra).
 
@@ -1010,7 +977,6 @@ Si l’on exclut les versements de la CADES (17 Md€, après 10 Md€ fin 2008)
 
 <!-- p. 35 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 En l’absence d’un nouveau transfert de déficits à la CADES, le plafond d’emprunt à court terme de l’ACOSS a été porté à 65 Md€ par la LFSS pour 2010. L’ampleur jamais égalée des besoins prévisionnels de financement a conduit à adapter le plan de financement de l’ACOSS pour sécuriser son accès aux liquidités.
 
@@ -1027,7 +993,6 @@ L’ACOSS se trouve de fait placée dans une situation où elle doit financer un
 \32. Une première tranche de 15 Md€, au taux annuel de 1,24 %, a été versée le 1er janvier 2010, et la seconde (5 Md€ au taux de 1,22 %), le 9 mars 2010. 33. La convention porte sur un montant plafonné à 31 Md€ (soit 20 Md€ au titre du prêt et 11 Md€ au titre des avances de trésorerie). Un nouvel avenant prorogeant la convention jusqu’au 31 décembre 2010 est en cours de signature. 34 . Il s’agit principalement de la CNSA et du RSI au titre de son activité de recouvrement de la contribution sociale de solidarité des sociétés (C3S).
 
 <!-- p. 36 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -1059,7 +1024,6 @@ L’ordonnance de 1996 instituant la CADES l’avait créée pour une durée de 
 
 <!-- p. 37 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 dette sociale : le transfert intervenu en 1998 s’est accompagné d’un allongement du terme de cinq ans, puis la loi relative à l’assurance maladie du 13 août 2004 a mis fin à toute durée déterminée, l’existence de la CADES étant acquise jusqu’à « l’extinction des missions » de cette dernière.
 
@@ -1074,7 +1038,6 @@ Dans ce contexte, le gouvernement a proposé, à l’issue des travaux de la com
 [^38]: 38 Cf. étude d’impact accompagnant le projet de loi organique relatif à la gestion de la dette sociale. 39 Cf. exposé des motifs du projet de loi organique précité. 40 Cf. étude d’impact précitée.
 
 <!-- p. 38 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES TABLEAUX D’EQUILIBRE, L’ANALYSE DES COMPTES
 
@@ -1091,7 +1054,7 @@ Ces dettes correspondent aux insuffisances cumulées de crédits budgétaires te
 Evolution des dettes de l’Etat à l’égard de la sécurité sociale
 
 <!-- tableau id=p038-t418 pages=38 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Ensemble des régimes de base | Régime général | Autres régimes |
 | --- | --- | --- | --- |
@@ -1111,13 +1074,12 @@ En Md€
 | › Dettes exigibles au 31 décembre 2009 après mesures de la LFR | 0,8 | 0,6 | 0,2 |
 | › dont dettes (+)/créances (-) au titre de 2009 | -0,1 | -0,2 | 0,1 |
 | › dont dettes au titre des années antérieures à 2009 | 0,9 | 0,8 | 0,1 |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les mesures de la loi de finances rectificative pour 2009 ont réduit de manière importante les besoins de financement des régimes de base de sécurité sociale, en premier lieu ceux du régime général, et dans une moindre mesure ceux du régime agricole. Elles demeurent cependant insuffisantes pour rétablir une situation dans laquelle l’Etat n’aurait plus de dettes, autres que frictionnelles, à leur égard.
 
@@ -1138,7 +1100,6 @@ En outre, elle estime nécessaire que l’Etat rembourse ses dettes résiduelles
 \4. Limiter le recours à l’emprunt par l’ACOSS au financement des besoins infra annuels de trésorerie (recommandation réitérée).
 
 <!-- p. 40 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 33
 
@@ -1147,7 +1108,6 @@ En outre, elle estime nécessaire que l’Etat rembourse ses dettes résiduelles
 # L’objectif national de dépenses d’assurance maladie (ONDAM)
 
 <!-- p. 41 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1173,7 +1133,6 @@ Le graphique ci-dessous montre que l’accroissement important de l’ONDAM, sur
 
 <!-- p. 42 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Dépenses de santé de la sécurité sociale : objectifs de dépenses
 
@@ -1216,7 +1175,6 @@ Pour autant, depuis l’origine, l’ONDAM repose sur une logique encore insuffi
 -d’abord, à définir le niveau de dépenses pour l’année à venir. Il s’agit de la phase de programmation ; - puis à suivre et piloter le niveau des dépenses au cours de l’exercice ; - enfin, une fois l’exercice comptable clos, à effectuer le constat des dépenses pour observer si l’objectif de dépenses fixé a été respecté ou non.
 
 <!-- p. 43 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1248,7 +1206,6 @@ En règle générale, le montant de chacun des sous-objectifs pour l’exercice 
 
 <!-- p. 44 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 -les évolutions tendancielles sont mesurées à partir des dépenses pour la dernière période connue. Il s’agit de déterminer quelle est l’évolution naturelle des dépenses par sous-objectif, c'est-à-dire l’évolution qui aurait lieu si aucune dépense nouvelle ou aucune économie n’était mise en œuvre. Appliquée à la base, l’évolution tendancielle permet ainsi de connaître les prévisions de dépenses pour l’exercice N ; - les dépenses nouvelles et les économies sont ensuite prises en compte pour déterminer le montant de chacun des sous-objectifs.
 
@@ -1263,7 +1220,6 @@ Les travaux réalisés par la Cour ont conduit, pour la phase de détermination 
 \43. La CNSA étant financée par la contribution de l’assurance maladie et par ses ressources propres.
 
 <!-- p. 45 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1285,7 +1241,6 @@ De façon très schématique, il existe deux principaux points de rendez-vous po
 
 <!-- p. 46 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 En dehors de ces deux principaux points de rendez-vous, les prévisions peuvent aussi être actualisées, notamment à partir des informations relatives à la mise en œuvre des mesures d’économie.
 
@@ -1300,7 +1255,6 @@ Il n’existe pas d’enceinte dans laquelle les différentes structures respons
 [^47]: 47 . Suite aux propositions du groupe de travail mentionné supra, un comité de pilotage de l’ONDAM, présidé en alternance par les ministres chargés des comptes et de la santé et le directeur des la sécurité sociale a été créé à l’été 2010 (de telles réunions avaient auparavant été organisées, mais à une fréquence très variable : deux fois en 2006 puis une en 2008 et une en 2009). Un groupe de suivi statistique de l’ONDAM, mis en place dans le même cadre, présidé par le directeur de la sécurité sociale et comprenant les directions concernées (DGOS, DGCS, direction du budget) et l’ensemble des producteurs de données (organismes nationaux de sécurité sociale, ATIH et CNSA) se réunit avec une périodicité mensuelle.
 
 <!-- p. 47 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1320,7 +1274,6 @@ Depuis les modifications législatives de 2004, la procédure d’alerte n’a �
 
 <!-- p. 48 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### D – Le caractère partiel du constat des dépenses dans le champ de l’ONDAM
 
@@ -1333,7 +1286,6 @@ Les travaux réalisés par la Cour ont conduit aux constats suivants :
 [^50]: 50 Le dernier constat de l’ONDAM pour l’année N qui fait l’objet d’une diffusion est celui mentionné dans la LFSS pour l’année N+2. En l’état actuel du dispositif, c’est donc le montant qu’il convient de retenir. 51. Cette observation a pour corolaire une incertitude sur le constat des dépenses dans le champ de l’ONDAM (cf. ci-après).
 
 <!-- p. 49 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1357,7 +1309,6 @@ Source :  Annexe B des LFSS de 2006 à 2010 et, pour les taux d’augmentation, 
 
 <!-- p. 50 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 La forte évolution de ces augmentations montre le caractère factice de ces prévisions.
 
@@ -1384,14 +1335,13 @@ La Cour a établi un tableau recensant les diverses composantes des sous-objecti
 \52. L’écart entre 3,8 % et 3,3 % correspond au dépassement de l’objectif 2008 tel qu’il était prévu en septembre 2008.
 
 <!-- p. 51 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
 45
 
 <!-- tableau id=p051-t184 pages=51 -->
-Composition et montant des sous-objectifs de l’ONDAM en 2009
+- **Titre** : Composition et montant des sous-objectifs de l’ONDAM en 2009
 
 |  | 53 Sous-objectifs et montants |  | Composantes des sous-objectifs |
 | --- | --- | --- | --- |
@@ -1401,9 +1351,9 @@ Composition et montant des sous-objectifs de l’ONDAM en 2009
 | › Dépenses en établissements et services pour personnes âgées (6,2 Md€) |  | contribution de l’assurance maladie aux dépenses en établissements et services pour personnes âgées |  |
 | › Dépenses en établissements et services pour personnes handicapées (7,7 Md€) |  | contribution de l’assurance maladie aux dépenses en établissements et services pour personnes handicapées |  |
 | › Dépenses relatives aux autres modes de prise en charge (0,9 Md€) |  | dotation au FIQCS, dépenses du secteur médico-social hors champ de la CNSA, remboursement au CLEISS des dépenses relatives aux soins des assurés français à l’étranger |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 2 – Le sous-objectif de dépenses de soins de ville
 
@@ -1413,14 +1363,13 @@ Le sous-objectif de dépenses de soins de ville, d’un montant de 73,2 Md€, a
 
 <!-- p. 52 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Ces mesures d’économie peuvent avoir soit un effet direct (mécanique), lorsqu’il s’agit par exemple d’une modification de tarif, soit un effet indirect, lorsqu’il s’agit de modifier les comportements des professionnels de santé. Le montant attendu des mesures à effet direct (935 M€ en 2009) est certain si celles-ci sont mises en œuvre selon le calendrier prévu. Pour les mesures à effet indirect (870 M€ en 2009), le montant attendu ne peut jamais être déterminé avec certitude. Les différentes mesures sont reprises dans le tableau suivant.
 
 Mesures d’économie pour les soins de ville pour l’année 2009
 
 <!-- tableau id=p052-t374 pages=52 -->
-En M€
+- **Titre** : En M€
 
 | Mesure | Montant | Type d’effet |
 | --- | --- | --- |
@@ -1440,12 +1389,11 @@ En M€
 \55. Par exemple les dépenses pour certains dispositifs médicaux pour les personnes âgées hébergées en établissements, soit 155 M€, ne sont plus remboursées en tant que soins de ville (cf. ci-après). 56. Notamment 75 M€ pour la revalorisation des transports sanitaires, 350 M€ pour la revalorisation des tarifs de certains professionnels de santé.
 
 <!-- p. 53 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
 <!-- tableau id=p053-t162 pages=53 -->
-47
+- **Titre** : 47
 
 | Mesure | Montant | Type d’effet |
 | --- | --- | --- |
@@ -1454,9 +1402,9 @@ L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 | Maîtrise médicalisée : 220 M€ attendus pour les prescriptions hors médicaments et 300 M€ pour les médicaments (mise en œuvre notamment par l’UNCAM dans le cadre de la convention nationale liant l’assurance maladie aux syndicats de médecins) | 520 | indirect |
 | Extension en année pleine des mesures d’économie 2008 mises en œuvre en cours d’année 2008 (effet report) | 140 | - |
 | Total | 1 945 | - |
-<!-- /tableau -->
 
-Source :  DSS et annexe 9 du PLFSS pour 2009
+- **Source** : DSS et annexe 9 du PLFSS pour 2009
+<!-- /tableau -->
 
 ##### 3 – Le sous-objectif de dépenses relatives aux établissements de santé tarifés à l’activité
 
@@ -1468,7 +1416,6 @@ Les mesures d’économie portant sur les actes tarifés des établissements hos
 
 <!-- p. 54 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 4 – Le sous-objectif des autres dépenses relatives aux établissements de santé
 
@@ -1487,7 +1434,6 @@ La méthode de détermination des montants de ces deux sous-objectifs fait abstr
 [^57]: 57 Le montant de 18,5 Md€ diffère de celui adopté en LFSS (18,7 Md€) du fait du « transfert de fongibilité », intervenu postérieurement à la LFSS, résultant de la prise en charge en 2009 en tant qu’établissements médicaux-sociaux de certaines unités de soins de longs séjours (USLD) jusque là intégrées au sous-objectif des autres dépenses relatives aux établissements de santé. 58 Le montant de 6,4 Md€ diffère de celui adopté en LFSS (6,2 Md€) du fait du « transfert de fongibilité », relatif aux USLD (cf. note précédente). 59. Programme PATHOS.
 
 <!-- p. 55 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1511,7 +1457,6 @@ Ces hypothèses ont conduit à une prévision de dépenses correspondant à un d
 
 <!-- p. 56 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 La prévision de dépassement ayant été revue à la hausse (500 à 550 M€) par la DSS en août 2009, trois nouvelles mesures d’économie ont été proposées en PLFSS pour 2010 comme mesures modificatives pour 2009 :
 
@@ -1530,7 +1475,7 @@ Constat provisoire des dépenses 2009 dans le champ de l’ONDAM
 réalisé par la CCSS
 
 <!-- tableau id=p056-t540 pages=56 -->
-En Md€
+- **Titre** : En Md€
 
 | Sous-objectifs | Montants des sous-objectifs | Dépenses constatées | Dépassements |
 | --- | --- | --- | --- |
@@ -1542,14 +1487,12 @@ En Md€
 | Etablissements et services pour personnes handicapées | 7,7 | 7,7 | 0,0 |
 | Autres modes de prise en charge | 0,9 | 1,0 | 0,0 |
 | Total | 157,6 | 158,4 | 0,7 |
+
+- **Lecture** : les écarts sur les totaux et les dépassements proviennent des arrondis.
+- **Source** : Rapport de la CCSS du mois de juin 2010
 <!-- /tableau -->
 
-Note de lecture : les écarts sur les totaux et les dépassements proviennent des arrondis.
-
-Source :  Rapport de la CCSS du mois de juin 2010
-
 <!-- p. 57 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1567,14 +1510,13 @@ En tenant compte de ces différents éléments, la Cour a recalculé à partir d
 
 <!-- p. 58 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Constat provisoire des dépenses 2009 dans le champ de l’ONDAM
 
 révisé par la Cour
 
 <!-- tableau id=p058-t202 pages=58 -->
-En Md€
+- **Titre** : En Md€
 
 | Sous-objectifs | Montants sous-objectifs | Dépenses constatées | Dépassements | Taux de dépassement |
 | --- | --- | --- | --- | --- |
@@ -1586,9 +1528,9 @@ En Md€
 | Etablissements et services pour personnes handicapées | 7,73 | 7,73 | 0,00 | 0,00% |
 | Autres modes de prise en charge | 0,93 | 0,86 | -0,07 | -7,53% |
 | Total | 157,49 | 158,20 | 0,71 | 0,45% |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après les TCDC
+- **Source** : Cour des comptes d’après les TCDC
+<!-- /tableau -->
 
 Le constat diffère un peu de celui présenté devant la commission des comptes en raison notamment :
 
@@ -1605,7 +1547,6 @@ Concernant les soins de ville, deux facteurs explicatifs du dépassement de l’
 \61. Si le constat avait porté sur les dépenses correspondant aux soins réalisés non seulement pendant l’exercice, mais aussi pendant les exercices antérieurs, l’incertitude aurait alors été moindre, pour les raisons exposées supra, et il ne serait pas nécessaire de réviser ce montant lors du constat des dépenses pour les exercices suivants.
 
 <!-- p. 59 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1627,12 +1568,11 @@ Il convient pour finir d’examiner comment les dépenses de santé financées p
 
 <!-- p. 60 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Evolution des dépenses de santé financées par la sécurité sociale
 
 <!-- tableau id=p060-t220 pages=60 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Montants des dépenses 2008 | Montants des dépenses 2009 | Taux d’évolution |
 | --- | --- | --- | --- |
@@ -1643,9 +1583,9 @@ En Md€
 | Etablissements et services pour personnes handicapées | 7 378 | 7 727 | \+4,73 % |
 | Autres modes de prise en charge | 879 | 857 | -2,50 % |
 | Total | 152 272 | 158 193 | \+3,89 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après les TCDC 2008 et 2009
+- **Source** : Cour des comptes d’après les TCDC 2008 et 2009
+<!-- /tableau -->
 
 Chacun des grands postes est analysé ci-après.
 
@@ -1656,7 +1596,7 @@ Il s’agit des dépenses liées aux remboursements d’honoraires des professio
 Evolution des dépenses de soins de ville
 
 <!-- tableau id=p060-t488 pages=60 -->
-En M€
+- **Titre** : En M€
 
 |  | Montant des › dépenses 2008 | Montant des › dépenses 2009 | Taux d’évolution |
 | --- | --- | --- | --- |
@@ -1674,14 +1614,13 @@ En M€
 | › Transports | 3 079 | 3 324 | \+7,98 % |
 | Indemnités journalières | 9 137 | 9 586 | \+4,91 % |
 | Total | 70 784 | 73 360 | \+3,64 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après les TCDC 2008 et 2009.
+- **Source** : Cour des comptes d’après les TCDC 2008 et 2009.
+<!-- /tableau -->
 
 Les dépenses de soins de ville ont progressé de 3,64 % en 2009 par rapport à 2008. La progression est plus marquée pour les transports
 
 <!-- p. 61 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1692,7 +1631,7 @@ L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 Les dépenses de transport (3,3 Md€) ont augmenté suite à l’application de l’avenant n°5 à la convention entre l’UNCAM et les transporteurs en ambulances et en véhicules légers. Cet avenant a eu un effet immédiat sur la hausse des tarifs. En revanche, la maîtrise des volumes de transport en ambulances, qui constituait aussi un objectif de l’avenant, n’a pu être observée en 2009, comme le montre le tableau ci-après.
 
 <!-- tableau id=p061-t342 pages=61 -->
-Analyse de l’évolution des dépenses de transport62
+- **Titre** : Analyse de l’évolution des dépenses de transport62
 
 |  | Répartition des dépenses 2009 | Evolution 2009/2008 | dont évolution des volumes | dont évolution des prix | dont évolution du taux de prise en charge |
 | --- | --- | --- | --- | --- | --- |
@@ -1701,9 +1640,9 @@ Analyse de l’évolution des dépenses de transport62
 | › Taxis | 30 % | 8,7 % | 4,9 % | 3,7 % | -0,1 % |
 | ›› Autres | 5 % | nd | nd | nd | nd |
 | Total | 100 % | 7,2 % | 3,0 % | 4,1 % | 0,0 % |
-<!-- /tableau -->
 
-Source :  Commission de suivi des dépenses de santé, CNAMTS, avril 2010
+- **Source** : Commission de suivi des dépenses de santé, CNAMTS, avril 2010
+<!-- /tableau -->
 
 Les dépenses pour les transports en taxi augmentent de 8,7 %, autant sous l’effet des volumes que des tarifs, alors que le dispositif de convention-type des caisses de sécurité sociale avec les entreprises de taxi avait été présenté comme une mesure d’économie avec un rendement attendu de 40 M€ en 2009.
 
@@ -1713,7 +1652,6 @@ Les dépenses de soins infirmiers (4,8 Md€) augmentent de 8,9 %. Si l’avenan
 
 <!-- p. 62 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 assurée63, mais aussi de l’augmentation du nombre d’infirmiers libéraux (+4,3 % par an en moyenne depuis 2005) ;
 
@@ -1734,7 +1672,6 @@ Les dépenses des hôpitaux publics et des cliniques privées, pour leur activit
 \63. L’effet du vieillissement de l’ensemble des assurés est estimé à +1,7 % par an. Le Haut conseil pour l’avenir de l’assurance maladie a récemment publié un avis indiquant que le vieillissement des assurés n’explique qu’à la marge la hausse des dépenses d’assurance maladie. Cependant tel n’est pas le cas pour les soins infirmiers dont bénéficient principalement les personnes âgées (70 % des actes sont opérés sur les plus de 70 ans). 64 . Il faut noter que la Cour des comptes a, dans le cadre de ses travaux de certification des comptes 2009, émis une réserve compte tenu de l’incertitude sur ce poste.
 
 <!-- p. 63 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1745,7 +1682,7 @@ dotations pour les missions d’intérêt général et les aides à la contractu
 Evolution des dépenses des établissements tarifés à l’activité
 
 <!-- tableau id=p063-t232 pages=63 -->
-En M€
+- **Titre** : En M€
 
 |  | Montant des dépenses 200865 | Montant des dépenses 2009 | Taux d’évolution |
 | --- | --- | --- | --- |
@@ -1765,9 +1702,9 @@ En M€
 | Total | 49 358 | 51 382 | \+4,10 % |
 | Total hôpitaux publics | 39 933 | 41 550 | \+4,05 % |
 | Total cliniques privées | 9 425 | 9 833 | \+4,32 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après les TCDC pour les cliniques privés et ATIH pour les hôpitaux publics
+- **Source** : Cour des comptes d’après les TCDC pour les cliniques privés et ATIH pour les hôpitaux publics
+<!-- /tableau -->
 
 La répartition des missions financées par les tarifs et les MIGAC a été modifiée, essentiellement pour les hôpitaux publics, sans toutefois avoir une conséquence directe sur le niveau total des dépenses, qu’il s’agisse des hôpitaux publics ou des cliniques privées. Ainsi, les MIGAC ont été augmentées de 100 M€ pour la prise en charge des patients en situation de précarité et de 633 M€ pour la permanence des soins hospitaliers, en diminuant d’autant les tarifs. Cette modification de répartition explique l’augmentation des MIGAC de 15,84 % pour les hôpitaux publics et le fait que l’augmentation de l’activité tarifée est moindre pour les hôpitaux publics (+1,19 %) que pour les cliniques privées (+3,89 %).
 
@@ -1777,7 +1714,6 @@ On constate ensuite une augmentation des dépenses de 4,10 %, plus importante po
 
 <!-- p. 64 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 -la mise en œuvre de la nouvelle nomenclature des actes dans le cadre de la version V11 de la tarification (cf. supra) le 1er mars 2009 a eu, selon l’ATIH, toutes choses restant égales par ailleurs, un effet de +2,3 % sur le niveau des dépenses correspondant aux GHS, plus prononcé pour les hôpitaux publics (+2,4 %) que pour les cliniques privées (+1,9 %) ; - le niveau d’activité, en nombre de séjours, a plus augmenté pour les hôpitaux (+1,6 %) que pour les cliniques privées (+0,8 %). Néanmoins, l’augmentation du nombre de séjours pour les hôpitaux est pour une part importante due à l’augmentation du nombre de séances, qui représentent un coût plus faible que celui des séjours, lesquels évoluent de moins de 1 %. L’effet de la grippe A (H1N1)v sur l’activité de hôpitaux publics serait de l’ordre de +0,3 % ; - le tarif moyen a augmenté de 0,08 %, ce qui correspond à une diminution de 0,03 % pour les hôpitaux publics (une fois l’effet des transferts de certaines dépenses vers les MIGAC neutralisé) et à une augmentation de 0,5 % pour les cliniques privées.
 
@@ -1790,7 +1726,7 @@ Les autres dépenses relatives aux établissements de santé sont très hétéro
 Evolution des autres dépenses relatives aux établissements de santé
 
 <!-- tableau id=p064-t610 pages=64 -->
-En M€
+- **Titre** : En M€
 
 |  | Montant des dépenses 2008 | Montant des dépenses 2009 | Taux d’évolution |
 | --- | --- | --- | --- |
@@ -1799,12 +1735,11 @@ En M€
 | Dépenses non régulées | 650 | 658 | \+1,1 % |
 | Dotation au FMESPP | 201 | 190 | -5,42 % |
 | Total | 18 350 | 18 600 | \+1,36 % |
+
+- **Source** : Cour des comptes d’après les TCDC
 <!-- /tableau -->
 
-Source :  Cour des comptes d’après les TCDC
-
 <!-- p. 65 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM)
 
@@ -1832,7 +1767,6 @@ Par contre, l’augmentation des dépenses pour les établissements pour personn
 
 <!-- p. 66 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ________________________SYNTHESE _________________________
 
@@ -1857,7 +1791,6 @@ En outre, le pilotage des dépenses médico-sociales est de fait exclu du dispos
 \10. Présenter le constat de l’ONDAM selon les sous-objectifs définis par la LFSS, c'est-à-dire en distinguant pour les établissements de santé les dépenses relatives aux établissements tarifés à l’activité des autres dépenses, dès l’exercice 2010.
 
 <!-- p. 67 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 61
 
@@ -1866,7 +1799,6 @@ En outre, le pilotage des dépenses médico-sociales est de fait exclu du dispos
 # Les compensations inter-régimes
 
 <!-- p. 68 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -1888,7 +1820,6 @@ Ainsi, après une présentation de l’ensemble des transferts entre régimes r�
 
 <!-- p. 69 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### I - Le déséquilibre structurel de certains régimes
 
@@ -1903,7 +1834,7 @@ Evolution des rapports démographiques des principaux régimes
 obligatoires de base d’assurance vieillesse
 
 <!-- tableau id=p069-t370 pages=69 -->
-(effectifs en milliers)
+- **Titre** : (effectifs en milliers)
 
 |  | Cotisants actifs 200771 | Retraités de droits propres 2007 | Rapport démographique 2007 | Rapport démographique 1993 |
 | --- | --- | --- | --- | --- |
@@ -1926,12 +1857,11 @@ obligatoires de base d’assurance vieillesse
 | Personnel de la Banque de France | 14 | 12 | 1,22 | 1,48 |
 | Régime des mines (CANSSM) | 10 | 203 | 0,05 | 0,13 |
 | Ensemble |  |  | 1,34 | 1,46 |
+
+- **Source** : Annexe au PLFSS 2009 pour les données de l’année 2007 et Cour des comptes pour l’année 1993 71 . Effectifs déterminés selon d’autres règles que celles utilisées pour la compensation.
 <!-- /tableau -->
 
-Source :   Annexe au PLFSS 2009 pour les données de l’année 2007 et Cour des comptes pour l’année 1993 71 . Effectifs déterminés selon d’autres règles que celles utilisées pour la compensation.
-
 <!-- p. 70 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -1953,14 +1883,13 @@ La répartition des montants en fonction des mécanismes de transferts est donn�
 
 <!-- p. 71 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Montants et parts relatives pour les différents mécanismes de transfert
 
 entre régimes de retraite et maladie en 2008
 
 <!-- tableau id=p071-t210 pages=71 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Total | Subventions de l’Etat ou affectation d’impôts et taxes |  | Déficits de certains régimes spéciaux pris en charge par le régime général |  | Compensations démographiques |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1968,9 +1897,9 @@ En Md€
 | Charges de transfert pour les régimes de retraite | 9,84 | - | - | 0,51 | 5% | 9,33 | 95% |
 | Produits de transfert pour les régimes maladie | 8,07 | 3,65 | 45% | 1,20 | 15% | 3,22 | 40% |
 | Charges de transfert pour les régimes maladie | 4,56 | - | - | 1,34 | 29% | 3,22 | 71% |
-<!-- /tableau -->
 
-Source :   Tableaux de consolidation des données comptables 2008
+- **Source** : Tableaux de consolidation des données comptables 2008
+<!-- /tableau -->
 
 Les transferts résultant des mécanismes de compensation démographique représentent ainsi une part prépondérante des transferts totaux. Mais, tant en valeur absolue qu’en valeur relative par rapport au total des transferts, les transferts de compensations démographiques sont bien plus importants pour les régimes d’assurance vieillesse (9,33 Md€ représentant 52 % des produits et 95 % des charges de transfert) que pour les régimes d’assurance maladie (3,22 Md€ représentant 40 % des produits et 71 % des charges de transfert).
 
@@ -1981,7 +1910,6 @@ Dans les deux cas, la prise en compte de la solidarité contribue au déficit du
 Pour certains régimes de retraite, les transferts, tous mécanismes confondus, qu’ils soient en provenance des autres régimes ou de l’Etat, représentent une part importante de leurs produits ou charges, comme le montre le tableau qui suit :
 
 <!-- p. 72 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -1990,7 +1918,7 @@ LES COMPENSATIONS INTER-REGIMES
 Part des charges et produits de tous les transferts par rapport aux produits et charges totaux des différents régimes de retraite de base en
 
 <!-- tableau id=p072-t221 pages=72 -->
-2008 (Md€ et %)
+- **Titre** : 2008 (Md€ et %)
 
 |  | Produits hors produits de transfert | Charges hors charges de transfert | Résultat « brut » | Produits de transfert72 | Part des produits de transfert dans le total des produits | Charges de transfert73 | Part des charges de transfert dans le total des charges | Résultat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2010,9 +1938,9 @@ Part des charges et produits de tous les transferts par rapport aux produits et 
 | CNAVTS | 90,69 | 90,87 | -0,18 | 0,02 | 0,0% | 5,48 | 5,7% | -5,64 |
 | Autres régimes | 49,72 | 48,91 | 0,82 | 0,29 | 0,6% | 1,31 | 2,6% | -0,21 |
 | Total | 172,61 | 186,36 | -13,74 | 18,00 | 9,4% | 9,84 | 5,0% | -5,59 |
-<!-- /tableau -->
 
-Source :   Tableaux de consolidation des données comptables 2008
+- **Source** : Tableaux de consolidation des données comptables 2008
+<!-- /tableau -->
 
 Pour les régimes dont le rapport démographique est le plus défavorable, les produits de transfert représentent plus de la moitié des produits : 82,1 % pour les marins (ENIM), 80,7 % pour les mines (CANSSM), 72,4 % pour les ouvriers de l’Etat (FSPOEIE), 69,5 %, pour les ministres des cultes (CAVIMAC), 62,4 % pour la SNCF, 56,4 % pour les exploitants agricoles et 52,9 % pour la RATP.
 
@@ -2024,7 +1952,6 @@ Ces différents transferts rapprochent tous les régimes de l’équilibre, sauf
 
 <!-- p. 73 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### D – Les transferts entre régimes d’assurance maladie
 
@@ -2033,7 +1960,7 @@ Les transferts, tous types confondus, en provenance des autres régimes ou de l�
 Part des charges et produits de transfert par rapport aux produits et charges totaux des différents régimes d’assurance maladie en 2008
 
 <!-- tableau id=p073-t279 pages=73 -->
-(Md€ et %)
+- **Titre** : (Md€ et %)
 
 |  | Produits hors produits de transfert | Charges hors charges de transfert | Résultat « brut » | Produits de transfert74 | Part des produits de transfert dans le total des produits | Charges de transfert75 | Part des charges de transfert dans le total des charges | Résultat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2050,16 +1977,15 @@ Part des charges et produits de transfert par rapport aux produits et charges to
 | CNAMTS | 160,97 | 163,09 | -2,11 | 0,70 | 0,4% | 3,04 | 1,8% | -4,45 |
 | Autres régimes | 3,05 | 3,05 | -0,00 | 0,00 | 0,1% | 0,04 | 1,2% | -0,03 |
 | Total | 185,11 | 192,72 | -7,62 | 8,07 | 4,2% | 4,56 | 2,3% | -4,10 |
-<!-- /tableau -->
 
-Source :   Tableaux de consolidation des données comptables 2008
+- **Source** : Tableaux de consolidation des données comptables 2008
+<!-- /tableau -->
 
 Les transferts représentent, pour les régimes d’assurance maladie dont le rapport démographique est le plus défavorable, plus de la moitié de leurs produits : 68,4 % pour le régime des mines (CANSSM), 58,0 % pour celui des marins (ENIM), 56,1 % pour celui des ministres des cultes (CAVIMAC) et encore 34,4 % pour celui de la SNCF. Les charges de transfert représentent aussi pour certains régimes une proportion importante des charges totales : pour le régime des clercs et employés de notaires (CRPCEN) 20,4 % et celui de la RATP 11,5 %. Ces différents transferts rapprochent tous les régimes de l’équilibre, sauf le régime général (CNAMTS) qui voit en 2008 son déficit porté de 2,11 à 4,45 Md€.
 
 \74. Tous mécanismes de transferts confondus (cf. ci-après). 75. Idem.
 
 <!-- p. 74 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -2083,7 +2009,6 @@ Les transferts de compensation entre régimes d’assurance vieillesse sont calc
 
 <!-- p. 75 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 -la capacité contributive moyenne des cotisants de chacun des régimes, qui sert à pondérer l’effectif de cotisants ; - le montant de la prestation de référence, qui est le niveau moyen de prestation que les transferts de compensation permettraient à chaque régime de servir à ses bénéficiaires de droit propre, sans être en déficit. Le montant de la prestation de référence définit donc le niveau de solidarité entre les régimes. Il est déterminé en retenant la prestation moyenne du régime qui sert les pensions les plus faibles. Cette règle signifie que les transferts de compensation ne financent pas les régimes au-delà de cette prestation minimale et notamment pas les avantages particuliers octroyés par certains régimes à leurs bénéficiaires.
 
@@ -2094,7 +2019,6 @@ La mise en œuvre de ce mécanisme de compensation, appelé compensation génér
 \78. Les transferts sont ensuite répartis entre les régimes de salariés au prorata de la masse salariale des cotisants de chacun de régimes.
 
 <!-- p. 76 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -2156,14 +2080,12 @@ L’analyse détaillée des mécanismes de compensation faite par la Cour condui
 
 <!-- p. 77 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 être connues dans le passé avec une moindre précision que celles relatives à la métropole, ce n’est plus le cas maintenant ; - seuls les retraités de plus de 65 ans sont pris en compte pour les calculs de compensation. Tant que certains régimes maintenaient un âge minimal de 65 ans pour bénéficier de la retraite, ne pas prendre en compte les retraités dont l’âge était compris entre 60 et 65 ans était cohérent. En effet, les mécanismes de compensation ne doivent pas compenser les avantages particuliers de certains régimes (en l’occurrence celui d’avoir la possibilité de prendre sa retraite à 60 ans). Mais une telle règle ne se justifie plus dans la mesure où l’âge minimal pour tous les régimes est, depuis 2006, au plus de 60 ans ; - les capacités contributives des non-salariés ne sont toujours pas prises en compte, alors que celles-ci peuvent être déterminées avec une bien meilleure précision en 2010 qu’en 1974. Mais, de façon exceptionnelle, certains auto-entrepreneurs à faible capacité contri-butive pourraient faire, à compter de 2010, l’objet d’exclusion, alors que, lorsque la capacité contributive de certaines autres catégories de cotisants non-salariés est élevée, il n’en est jamais tenu compte ; - il n’est pas tenu compte des rétablissements de droits et des validations de services en cas de changement de régime, alors que ces transferts s’accompagnent d’un reversement au régime d’accueil des cotisations perçues ; - alors que certains régimes sont intégrés au régime général (régime des salariés agricoles) ou adossés au régime général (régime des industries électriques et gazières), c'est-à-dire solidaires financièrement du régime général, ces régimes continuent à être traités de façon indépendante pour les transferts de compensation ; - il n’est pas non plus tenu compte des durées cotisées par les bénéficiaires, ce qui revient à considérer que deux régimes fonctionnant selon les mêmes règles versent en moyenne à leurs retraités les mêmes prestations, alors que les retraites moyennes peuvent être très différentes du fait des écarts entre les durées cotisées moyennes. Les conséquences de la non-prise en compte des durées cotisées se sont fortement accentuées avec la diminution régulière, dans le régime des salariés agricoles, des durées moyennes d’assu-rance : les salariés agricoles prenant leur retraite en 1974 avaient cotisé en moyenne à ce régime pendant 12,6 ans contre 7,3 ans en 2008, alors que cette durée était stable dans la majorité des autres régimes.
 
 De ce fait, on peut constater que la prestation de référence a significativement diminué en monnaie constante pour l’étage de compensation entre régimes de salariés depuis 1980 et pour l’étage de compensation entre régimes de non-salariés et régimes de salariés depuis 1989, comme le montre le graphique suivant. En effet, pour la compensation entre régimes de salariés, la diminution de la prestation de
 
 <!-- p. 78 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -2217,7 +2139,6 @@ Un mécanisme supplémentaire de compensation a été institué entre régimes s
 
 <!-- p. 79 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Transferts de compensation spécifique entre régimes spéciaux de retraite pour 200881 (régimes contributeurs à gauche– régimes bénéficiaires à droite) en M€
 
@@ -2280,7 +2201,6 @@ Comme pour l’assurance vieillesse, la loi de 1974 a instauré pour l’assuran
 \80. 1 277 M€ en 2001, 1 368 M€ en 2002, 1 378 M€ en 2003, 1 285 M€ en 2004, 1 174 M€ en 2005, 1 040 M€ en 2006, 979 M€ en 2007, 882 M€ en 2008. 81. Données techniques de l’année 2008 utilisées pour les acomptes comptabilisés en 2008 et régularisés en 2009. 82. En 2009, le niveau n’a pas diminué, ce qui a représenté pour l’Etat une économie de l’ordre de 200 M€.
 
 <!-- p. 80 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -2300,7 +2220,6 @@ La mise en œuvre de ce mécanisme de compensation a donné lieu, pour l’anné
 
 <!-- p. 81 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Transferts de compensation généralisée entre régimes
 
@@ -2323,7 +2242,6 @@ En application de ce mécanisme, le régime général prend à sa charge le déf
 \83. Données techniques de l’année 2008 utilisées pour les acomptes comptabilisés en 2008 et régularisés en 2009.
 
 <!-- p. 82 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -2369,14 +2287,13 @@ Ces transferts ne sont pas dans les faits calculés selon les dispositions règl
 
 <!-- p. 83 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Charge indûment supportée par le régime général (CNAMTS) au titre
 
 des compensations bilatérales maladie pour l’année 200886
 
 <!-- tableau id=p083-t212 pages=83 -->
-(M€)
+- **Titre** : (M€)
 
 |  | CSG attribuée au régime et affectée au risque maladie87 | Montant pris en compte pour les calculs de compensation | Ecart : charge indûment supportée par la CNAMTS |
 | --- | --- | --- | --- |
@@ -2386,9 +2303,9 @@ des compensations bilatérales maladie pour l’année 200886
 | CRPCEN | 111,9 | 85,2 | 26,7 |
 | Régime des marins | 76,1 | 40,9 | 35,2 |
 | Total | 1 016,2 | 510,4 | 505,988 |
-<!-- /tableau -->
 
-Source :  Fascicule de compensation 2008 et arrêtés du 15 janvier et du 22 décembre 2008.
+- **Source** : Fascicule de compensation 2008 et arrêtés du 15 janvier et du 22 décembre 2008.
+<!-- /tableau -->
 
 * *   *
 
@@ -2399,7 +2316,6 @@ Il existe en plus des compensations généralisée et bilatérales d’autres tr
 \86. Données techniques de l’année 2008 utilisées pour les acomptes comptabilisés en 2008 et régularisés en 2009. 87. Soit 95,77 % de la CSG attribuée aux régimes. 88. Pour obtenir le montant pris en charge de façon injustifiée par le régime général (470,7 M€), il faut retrancher du montant total (505,9 M€) l’écart relatif au régime des marins (35,2 M€), qui reste in fine à la charge de la CNAMTS, le déficit du régime des marins étant par ailleurs supporté par le régime général. 89. A condition que sa mise en œuvre soit conforme aux dispositions réglementaires.
 
 <!-- p. 84 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -2423,7 +2339,6 @@ La détermination des montants des transferts de compensation nécessite la conn
 
 <!-- p. 85 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Pourtant, malgré un travail entrepris par le secrétariat de la commission de compensation depuis 2001, les règles nécessaires à la détermination de ces paramètres par les régimes n’ont pas toutes encore été suffisamment explicitées ou actualisées. C’est notamment le cas lorsque les paramètres sont déterminés à partir d’estimations qui auraient dû être régulièrement revues et qui ne l’ont pas été.
 
@@ -2440,7 +2355,6 @@ Enfin, certaines règles sont contestables. Il s’agit principalement du dénom
 Ces erreurs ou approximations ont, pour la plupart, des conséquences significatives sur les montants des transferts.
 
 <!-- p. 86 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES COMPENSATIONS INTER-REGIMES
 
@@ -2466,7 +2380,6 @@ Pour l’assurance vieillesse, dont les cotisations et les prestations sont beau
 
 <!-- p. 87 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -2479,7 +2392,6 @@ Pour l’assurance vieillesse, dont les cotisations et les prestations sont beau
 \14. Veiller à la conformité des paramètres utilisés au regard du principe des droits constatés.
 
 <!-- p. 88 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 83
 
@@ -2488,7 +2400,6 @@ Pour l’assurance vieillesse, dont les cotisations et les prestations sont beau
 # Le suivi des recommandations formulées par la Cour sur les niches sociales
 
 <!-- p. 89 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2509,7 +2420,6 @@ Les 156 recommandations des trois derniers rapports92, de 2007 à 2009, ont ains
 \90. A l’instar de nombre d’autres institutions supérieures de contrôle, la Cour a fait de ce paramètre l’un de ses indicateurs de performance. Voir l’insertion consacrée aux « effets des interventions de la Cour : une approche statistique », dans le rapport public annuel de 2009 (deuxième partie, p.1 à 4). 91. Comme la Cour l’a déjà écrit les années précédentes, cette procédure prévue par l’article 4 de la loi de financement de la sécurité sociale pour 2003 est en réalité imparfaitement respectée, puisque le travail préparatoire effectué par l’administration, et dont la Cour a connaissance, n’est pas transmis dans la forme requise au Parlement. 92. Le nombre total de recommandations est de 156 : 46 en 2007 ; 58 en 2008 ; 52 en 2009. Parmi elles, plusieurs orientations, ne sont cependant pas susceptibles d’un suivi précis. 93. Dans cette approche, les recommandations ne sont pas hiérarchisées, alors qu’elles sont d’une importance relative très variable. En outre, l’appréciation portée par la Cour sur les évolutions constatées, peut être en partie subjective (cf. infra).
 
 <!-- p. 90 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 86
 
@@ -2518,7 +2428,7 @@ COUR DES COMPTES
 l’an passé, d’un tiers des recommandations complètement mises en œuvre et d’un autre tiers seulement partiellement.
 
 <!-- tableau id=p090-t244 pages=90 -->
-Suites données aux recommandations des trois précédents rapports
+- **Titre** : Suites données aux recommandations des trois précédents rapports
 
 |  | RALFSS 2007 | RALFSS 2008 | RALFSS 2009 | Total |
 | --- | --- | --- | --- | --- |
@@ -2527,9 +2437,9 @@ Suites données aux recommandations des trois précédents rapports
 | c) Nombre de recommandations suivies | 26 | 19 | 10 | 55 |
 | d) Nombre de recommandations partiellement suivies ou en cours | 13 | 20 | 29 | 62 |
 | e) Indicateur synthétique | 73% | 53% | 47% | 56% |
-<!-- /tableau -->
 
-Note de lecture : b) toutes les recommandations ne donnent pas lieu à examen : les orientations ou les recommandations réitérées en sont ainsi exclues.
+- **Lecture** : b) toutes les recommandations ne donnent pas lieu à examen : les orientations ou les recommandations réitérées en sont ainsi exclues.
+<!-- /tableau -->
 
 e) l’indicateur synthétique valorise pour « 1 » une recommandation suivie de manière complète (c) et pour « 0,5 » une recommandation suivie de manière partielle et/ou en cours de mise en œuvre (d). On rapporte le score au nombre de recommandations examinées (b).
 
@@ -2544,7 +2454,6 @@ Pour autant il convient de mesurer que des recommandations « partiellement suiv
 [^94]: 94 . Une « coupe transversale », consistant à analyser les suites données à de précédentes recommandations de la Cour dans la dernière LFSS, confirme cette appréciation (voir le rapport public annuel de 2009, deuxième partie, pp. 23 à 32).
 
 <!-- p. 91 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2565,7 +2474,6 @@ Les recommandations faites en conclusion de cette première enquête étaient do
 \95. Voir chapitre VI, le système d’information de la branche maladie du régime général. 96. Dans l’insertion consacrée à « l’assiette des prélèvements sociaux finançant le régime général », p.139 à 166. L’année suivante, la Cour est revenue dans le RALFSS de 2008 sur la question des exonérations générales et ciblées (p.54 à 57). L’expression de « niche sociale » n’était pas employée alors. Elle n’est employée ni dans la loi organique sur les LFSS, ni dans la loi de programmation des finances publiques, mais elle est désormais courante et figure dans le programme de stabilité transmis par le Gouvernement à la Commission européenne. 97. Ce montant correspond à la compensation par le budget de l’Etat ou par des ITAF de la plus grande part des pertes de recettes sociales, liée aux exonérations (générales et ciblées).
 
 <!-- p. 92 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 88
 
@@ -2586,7 +2494,6 @@ Le tableau qui suit rend compte des résultats résumés99. Pour actualiser ses 
 \98. 8 % des niches sociales représentent moins de 0,1 % des pertes totales de recettes. Par ailleurs, un quart des dispositifs a un poids financier inférieur à 4 %. Les 11 dispositifs les moins coûteux (hors contrat emploi-solidarité qui est un dispositif résiduel), font apparaître chacun une dépense inférieure à 5 M€, dans les cas extrêmes inférieure à 1 M€. A l’inverse, le poids des exonérations générales approche 30 Md€. 99. Le détail des calculs par mesure est renvoyé dans le tableau annexé.
 
 <!-- p. 93 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2608,12 +2515,11 @@ Quelle que soit la méthode retenue, il convient de souligner en outre qu’une 
 
 <!-- p. 94 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Estimation de l’évolution des pertes de recettes entre 2005 et 2009
 
 <!-- tableau id=p094-t202 pages=94 -->
-En Md€
+- **Titre** : En Md€
 
 | Catégories générales | Types de dispositifs en jeu | Perte de recettes sociales 2009 (A) | Perte de recettes sociales en 2005 (B) | Perte de recettes sociales 2009 (C) | Perte de recettes sociales en 2005 (D) |
 | --- | --- | --- | --- | --- | --- |
@@ -2643,7 +2549,6 @@ L’évaluation qui précède est relative au seul régime général102. Elle de
 \102. Sauf pour les exonérations. Les montants en 2010 comme en 2007 intègrent tous régimes (l’écart avec les données du seul régime général est d’un peu plus d’1 Md€).
 
 <!-- p. 95 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2669,7 +2574,6 @@ Ces progrès demeurent cependant insuffisants, d’abord parce que le nombre de 
 
 <!-- p. 96 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 En outre, ce recensement reste incomplet, pour des catégories entières : pour les régimes autres que le régime général, qui ne font l’objet que d’une évocation sommaire, d’une part ; pour des ITAF, d’autre part, qui ne sont plus décrits dans le tome 2 du fascicule « voies et moyens », annexé à la loi de finances depuis qu’ils ont été transférés au régime général, mais qui pour autant n’ont fait l’objet que d’une analyse sommaire dans les annexes aux PLFSS.
 
@@ -2690,7 +2594,6 @@ Des insuffisances persistantes
 Pour autant, des progrès sont encore indispensables : les taux qui accompagnent cette norme sont implicites, la méthode retenue pour estimer la perte de recettes en sous-estime l’incidence103. En outre, la 103. Le taux pris en considération dans cette annexe n’intègre pas les cotisations retraite plafonnées. Ce choix correspond dans certains cas à l’effet d’élasticité, ou de diminution des bases en cas de hausse des taxes (voir l’encadré méthodologique en fin d’insertion).
 
 <!-- p. 97 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2720,7 +2623,6 @@ Cet enjeu avait été reconnu dès la loi de financement pour 2003 qui avait pr�
 
 <!-- p. 98 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 La loi de programmation des finances publiques (LPFP) de février 2009 (dans ses articles 10 à 12) a reformulé cet objectif d’évaluation des niches, en précisant que les dispositifs nouveaux devraient être réévalués au bout de trois ans et que l’ensemble des dispositifs existants devraient être évalués, quant à eux, d’ici juin 2011.
 
@@ -2737,7 +2639,6 @@ Au-delà de l’évaluation des niches, qui constitue un préalable, la LPFP pr�
 Mais l’effet contraignant est en l’état limité. Selon l’article 10 II de la LPFP, les niches sociales ne devaient pas avoir pour effet de réduire les recettes de base des régimes obligatoires en deçà de 445,4 Md€ pour 2010. Or la prévision associée à la LFSS pour 2010 est de 403,7 Md€. Cela signifie qu’aucune mesure nouvelle de réduction des cotisations n’était possible. Pourtant, la LFSS pour 2010 a bien prévu l’extension de trois dispositifs106, en violation de ce principe. Il est vrai que la portée 106. La réforme du volontariat par la création du service civique, la réforme des exonérations des travailleurs occasionnels et demandeurs d'emploi en agriculture ou l’ouverture du régime de l'auto-entrepreneur aux professions libérales affiliées à la caisse interprofessionnelle de prévoyance et d’assurance vieillesse (CIPAV).
 
 <!-- p. 99 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2757,7 +2658,6 @@ En complément et afin de garantir une transparence accrue des travaux réalisé
 
 <!-- p. 100 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### B – Une réduction nécessaire des niches
 
@@ -2776,7 +2676,6 @@ Certes, les données qui suivent résultent d’une appréciation faite lors de 
 \108. C’est en particulier le cas lorsque les outils statistiques disponibles ne permettent pas, même de manière approchée, d’estimer le coût des mesures.
 
 <!-- p. 101 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2792,7 +2691,6 @@ Source :   Présentation Cour des comptes à partir de données DSS b)  L’effo
 
 <!-- p. 102 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les mesures adoptées par les LFSS 2008, 2009 et 2010 pour supprimer ou réduire plusieurs niches sont restées trop limitées.
 
@@ -2813,7 +2711,6 @@ L’effet global sur les recettes du régime général en est nul, puisque ces p
 \109. Passage de la contribution patronale sur les stock-options de 10 à 14 %, et passage de la contribution du salarié de 2,5 % à 8 %. 110. Mise en place d’une contribution sociale de 14 % pour le bénéficiaire. 111. L’incidence fiscale est de son coté évaluée à 1 Md€.
 
 <!-- p. 103 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2828,7 +2725,7 @@ A nouveau, cependant, il faut souligner que c’est l’analyse globale, du poin
 Evolution de la perte de recettes en raison des exonérations
 
 <!-- tableau id=p103-t286 pages=103 -->
-En M€
+- **Titre** : En M€
 
 |  | Perte de recettes en 2005 | Perte de recettes en 2009 | Evolution |
 | --- | --- | --- | --- |
@@ -2840,9 +2737,9 @@ En M€
 | Réduction bas salaires (« RBS » - Loi de 1995) | -11 | 0 | N/A |
 | RTT Aubry II | 11 | 0 | N/A |
 | Total I | 17 439 | 25 336 | 45% |
-<!-- /tableau -->
 
-Source :   Cour des comptes (à partir de données ACOSS)
+- **Source** : Cour des comptes (à partir de données ACOSS)
+<!-- /tableau -->
 
 ##### 2 – La définition d’une stratégie plus volontariste
 
@@ -2856,7 +2753,6 @@ Acceptable dans une première phase, cette diversité des taux est contestable �
 
 <!-- p. 104 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 b)  Calibrer les avantages en fonction des objectifs prioritaires
 
@@ -2875,7 +2771,6 @@ A titre indicatif, la Cour a estimé l’incidence de plusieurs mesures de rédu
 \112. Voir RALFSS de 2008, p. 57.
 
 <!-- p. 105 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2901,7 +2796,6 @@ Des mesures analogues pourraient également être envisagées pour les autres re
 
 <!-- p. 106 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 c)  La taxation limitée des indemnités de rupture du contrat de travail
 
@@ -2922,7 +2816,6 @@ Au total, malgré des évolutions récentes, la Cour est amenée à réitérer s
 \114. Le gouvernement évalue à 110 M€ en 2011 le rendement d’une telle mesure, mais son estimation repose sur un chiffrage de l’assiette concernée d’environ 600 M€, valeur largement sous-évaluée au vu du nombre de bénéficiaires de retraites chapeau (2 millions selon la fédération française des sociétés d’assurance). L’avant projet de loi relatif à la réforme des retraites a annoncé cependant une hausse des taxes appliquées, pour un montant d’environ 500 M€.
 
 <!-- p. 107 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2938,7 +2831,6 @@ D’autres mesures sont également envisageables avec, cette fois, un effet plus
 
 <!-- p. 108 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### Annexe : Eléments de méthode
 
@@ -2959,7 +2851,6 @@ Le passage d’une assiette (déjà parfois difficile à évaluer) à une estima
 Pour prendre en compte cet effet, le rapport de 2007 proposait une méthode, fondée sur une fourchette :
 
 <!-- p. 109 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 
@@ -2978,10 +2869,9 @@ Le tableau qui suit résume l’effet des diverses approches : les estimations i
 Les deux colonnes suivantes correspondent à deux estimations différentes, faites par la Cour. La colonne centrale (3) correspond au calcul le plus simple, qui est détaillé dans le tableau détaillé, aux deux pages qui suivent. Les pertes de recettes y sont évaluées pour les seuls régimes obligatoires, mais sans élasticité aucune.
 
 <!-- p. 110 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p110-t138 pages=110 -->
-Evaluation des pertes de recettes (comparaison 2005-2009)
+- **Titre** : Evaluation des pertes de recettes (comparaison 2005-2009)
 
 | Dispositif | Pertes brutes de recettes (RALFSS 2007) | Pertes brutes de recettes (Evaluation à périmètre constant 2010) | Pertes brutes de recettes (corrections du RALFSS 2007) | Pertes brutes de recettes (Evaluation affinée 2010) |
 | --- | --- | --- | --- | --- |
@@ -3013,7 +2903,6 @@ Evaluation des pertes de recettes (comparaison 2005-2009)
 106 COUR DES COMPTES
 
 <!-- p. 111 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p111-t136 pages=111 -->
 | Dispositif | Pertes brutes de recettes (RALFSS 2007) | Pertes brutes de recettes (Evaluation à périmètre constant 2010) | Pertes brutes de recettes (corrections du RALFSS 2007) | Pertes brutes de recettes (Evaluation affinée 2010) |
@@ -3043,31 +2932,28 @@ Source :   Cour des comptes
 
 <!-- p. 112 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 La colonne (2) à l’inverse, intègre cette élasticité. Quant aux deux dernières colonnes, elles retracent les pertes de recettes en incluant les diverses autres cotisations complémentaires ou supplémentaires, avec ou sans élasticité.
 
 <!-- tableau id=p112-t249 pages=112 -->
-Evaluations selon l’élasticité (évaluation DSS = base 100)
+- **Titre** : Evaluations selon l’élasticité (évaluation DSS = base 100)
 
 | (1) PLFSS pour 2010 - Taux de cotisations de 22,93% - Taux de CSG-CRDS de 8% | (2) Evaluation basse élasticité maximale - Taux de cotisations de 37,88% - Taux de CSG-CRDS de 8% | (3) Evaluation haute sans élasticité - Taux de cotisations de 37,88% - Taux de CSG-CRDS de 8% | (4) avec taux autres régimes Evaluation basse avec élasticité maximale Méthode Cour des comptes - idem (3) pour les cotisations et CSG-CRDS - 22,75% d’exemption supplémentaire | (5) avec taux autres régimes Evaluation haute sans élasticité Méthode Cour des comptes - Taux de cotisations de 37,88% - Taux de CSG-CRDS de 8% - 22,75% d’exemption supplémentaire |
 | --- | --- | --- | --- | --- |
 | 100 | 102 | 148 | 132 | 222 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Comme on le voit, l’estimation détaillée par la Cour est centrale, par rapport aux diverses méthodes possibles. Quelle que soit la méthode de chiffrage qui sera retenue, à l’avenir, pour les évaluations des futurs PLFSS, il conviendrait qu’elle soit explicitée et que la manière dont elle répond aux diverses contraintes méthodologiques soit mise en évidence. Cette exigence paraît importante pour garantir de nouveaux progrès dans le suivi des niches sociales.
 
 <!-- p. 113 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 # DEUXIEME PARTIE
 
 # LA GESTION DES CAISSES ET DES REGIMES
 
 <!-- p. 114 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 111
 
@@ -3076,7 +2962,6 @@ Comme on le voit, l’estimation détaillée par la Cour est centrale, par rappo
 # Les contrôles de caisses dans le cadre du réseau d’alerte
 
 <!-- p. 115 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 113
 
@@ -3098,10 +2983,9 @@ Si, fin 2009, il y avait encore en métropole 127 CPAM, il n’y en a plus que 1
 
 <!-- p. 116 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p116-t201 pages=116 -->
-Les organismes de sécurité sociale au 31 décembre 2009
+- **Titre** : Les organismes de sécurité sociale au 31 décembre 2009
 
 |  |  |  |  | Organismes de sécurité sociale › Fin › 2008 | Organismes de sécurité sociale | Organismes de sécurité sociale › Fin › 2009 |  | Organismes de regroupement › Fin › 2008 | Organismes de regroupement | Organismes de regroupement › Fin › 2009 |  | Organismes conventionnés › Fin › 2008 | Organismes conventionnés | Organismes conventionnés › Fin › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3127,17 +3011,15 @@ Les organismes de sécurité sociale au 31 décembre 2009
 | › |  | Sous-total | 20 |  | 20 |  | 0 |  | 0 |  | 0 |  | 0 |  |
 | Total général |  |  | Fin 2008 : 754 |  |  |  |  |  | Fin 2009 : 728 |  |  |  |  |  |
 
-* CNAVTS, CNAMTS, CNAF et ACOSS ** Du fait de la création de la caisse commune de sécurité sociale de Lozère, les réseaux maladie, famille et recouvrement ont perdu un organisme. *** 13 UGECAM, 20 centres informatiques, 39 UIOSS, 15 organismes de formation et 11 fédérations de CAF. **** Une caisse par DOM, plus Mayotte et la caisse commune de Lozère. ***** CCMSA, CNRSI et CANSSM (régime des mines).
+- **Note** : * CNAVTS, CNAMTS, CNAF et ACOSS ** Du fait de la création de la caisse commune de sécurité sociale de Lozère, les réseaux maladie, famille et recouvrement ont perdu un organisme. *** 13 UGECAM, 20 centres informatiques, 39 UIOSS, 15 organismes de formation et 11 fédérations de CAF. **** Une caisse par DOM, plus Mayotte et la caisse commune de Lozère. ***** CCMSA, CNRSI et CANSSM (régime des mines).
+- **Source** : DSS et caisses nationales
 <!-- /tableau -->
-
-Source :  DSS et caisses nationales
 
 Le réseau famille, pour sa part, se prépare à n’avoir plus qu’une seule CAF par département à l’exception des Pyrénées atlantiques où vont subsister les CAF de Pau et de Bayonne à l’horizon 2011, mais aucune fusion n’est encore intervenue.
 
 Les regroupements opérés ou à venir sont un préalable à la spécialisation des sites, nécessaire à une amélioration de la qualité du service et de la productivité. L’expérience déjà acquise montre que ces évolutions prennent souvent du temps.
 
 <!-- p. 117 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 115
 
@@ -3159,7 +3041,6 @@ Bien entendu, la pertinence de ces indicateurs doit au préalable faire l’obje
 
 <!-- p. 118 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 a)  Les indicateurs relatifs au contrôle interne
 
@@ -3170,7 +3051,6 @@ Deux de ces indicateurs, toutefois, paraissent plus construits et donc moins sus
 Quant aux indicateurs en principe plus objectifs, ils doivent eux aussi faire l’objet d’un examen critique préalable : le taux de rejet dit « IRIS » des dossiers de prestations mesure la qualité des factures présentées à l’ordonnancement. Mais, en dépit des apparences, il faut considérer comme satisfaisante la réduction moyenne, apparemment 117. A l’inverse, la caisse de MSA Côtes normandes, qui est sans doute, parmi les caisses contrôlées en 2009, celle où le contrôle interne est le plus effectif, a le taux de couverture déclaré le plus mauvais. En effet elle ne déclare couvert un processus que s’il l’est complètement et en routine.
 
 <!-- p. 119 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 117
 
@@ -3188,7 +3068,6 @@ De même, pour les CPAM, un des éléments forts de la notation des organismes e
 
 <!-- p. 120 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Plus généralement, intégrées dans ces indicateurs composites, nombre de données élémentaires supposeraient une définition plus homogène et plus rigoureuse. Ainsi, d’un indicateur qui mesure le temps d’attente aux guichets : à partir de quand la computation commence-t-elle ? D’autres peuvent donner lieu à des opérations « cosmétiques » : le délai de traitement du courrier peut ainsi dépendre de la date d’enregistrement de son arrivée, non de sa date d’arrivée…. Dans la sélection des données issues des systèmes d’informations des caisses nationales, retenues pour construire les « indicateurs de signalement », la Cour s’efforce donc, autant que possible, de recourir à des indicateurs directement issus des systèmes informatiques.
 
@@ -3201,12 +3080,11 @@ En outre, les évolutions de certains des indicateurs paraissent instructives. L
 \118. Pour lesquelles les marges de progrès sont naturellement plus faibles.
 
 <!-- p. 121 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 119
 
 <!-- tableau id=p121-t195 pages=121 -->
-Evolution de certains indicateurs de la branche maladie
+- **Titre** : Evolution de certains indicateurs de la branche maladie
 
 | Année | Taux de rejet IRIS (en %) | globale(en %) Taux de réussite | de génériques prescription Taux de | d'antibiotiques Evolution des prescriptions | Productivité production du pôle | Productivité du pôle support | actif pondéré bénéficiaire Coût par | Absentéisme maladie |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3220,18 +3098,17 @@ Evolution de certains indicateurs de la branche maladie
 <!-- /tableau -->
 
 <!-- tableau id=p121-t607 pages=121 -->
-Evolution de certains indicateurs du réseau MSA
+- **Titre** : Evolution de certains indicateurs du réseau MSA
 
 | Année | référentiel Couvertur contrôle interne e | prestations familiales d'erreurs Taux | recouvrer Taux de restes à | (par unité d'activité) Coût de gestion | Absentéis maladie me |
 | --- | --- | --- | --- | --- | --- |
 | 2005 2006 2007 2008 | 82,70% 82,50% 91,80% 94,70% | 6,09% 7,49% 1,32% | 4,40% 3,36% 3,41% 3,41% | 127,49 € 129,63 € 128,71 € 126,43 € | 4,02% 3,65% 3,54% 3,68% |
-<!-- /tableau -->
 
-Source :   Caisses nationales et ACOSS
+- **Source** : Caisses nationales et ACOSS
+<!-- /tableau -->
 
 <!-- p. 122 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Quelques précisions pour mieux comprendre les tableaux
 
@@ -3254,7 +3131,6 @@ Il y a lieu de noter l’important effort de productivité engagé, en particuli
 Les tableaux qui précèdent sont exprimés en euros courants. Mais si on opère leur conversion en euros constants, on constate ainsi que, en quatre années, le coût du bénéficiaire actif pondéré de la branche maladie a été réduit de 12,5 %. Une réduction des coûts119 peut être constatée dans l’ensemble des réseaux : pour le recouvrement, le coût du cotisant actif (c’est-à-dire qui paie des cotisations) a baissé de 4,7 % ; dans le réseau agricole, celui de l’unité d’activité a diminué de 6,5 %. 119. Sous réserve des résultats relatifs de la branche famille, pour laquelle l’indicateur pertinent a été modifié, suite au changement de calcul de la pondération du nombre d’allocataires.
 
 <!-- p. 123 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 121
 
@@ -3270,7 +3146,6 @@ Dans le réseau du recouvrement, on observe une quasi immobilité des grands ind
 
 <!-- p. 124 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’interlocuteur social unique (ISU)
 
@@ -3289,7 +3164,6 @@ Dans le réseau MSA, le taux de restes à recouvrer n’a pas véritablement var
 Les contrôles effectués en 2009 ont porté, comme en 2008, sur quatre réseaux : la maladie, la famille, le recouvrement et la mutualité sociale agricole, qui concentrent 395 des 443 organismes de base dénombrés dans le tableau supra. On trouvera ci-après quelques enseignements de portée générale relatifs aux fusions, puis une synthèse des principales observations, réseau par réseau.
 
 <!-- p. 125 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 123
 
@@ -3309,7 +3183,6 @@ Dans certains cas, seule une restructuration des fonctions support et de directi
 
 <!-- p. 126 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Il résulte de ces constats que si les concentrations d’organismes (au moins jusqu’à une certaine taille) sont une nécessité, leurs résultats ne peuvent s’améliorer que progressivement et à condition que les changements soient conduits avec esprit de suite. La réussite de ces réorganisations suppose en outre une capacité des directions à négocier, sur la base du volontariat, les mobilités géographiques et professionnelles que nécessite leur mise en œuvre.
 
@@ -3326,7 +3199,6 @@ Topique à cet égard est le cas de la CPAM de Créteil. Un plan d’entreprise 
 Des observations ont porté également sur le déploiement du contrôle interne. L’analyse des taux de rejet montre (alors que ces rejets diminuent au fur et à mesure que progresse la diffusion des feuilles de soins électroniques) que les transmissions de données sous d’autres formats donnent lieu à de multiples erreurs. Or à cet égard, les caisses ne sont pas dépourvues de moyens d’action à l’encontre des professionnels de santé, qu’elles n’utilisent pas toutes.
 
 <!-- p. 127 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 125
 
@@ -3346,7 +3218,6 @@ Les caisses d’allocations familiales doivent intégrer dans leurs bases de don
 
 <!-- p. 128 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 fruits, notamment pour la certification des fichiers d’identification des allocataires.
 
@@ -3359,7 +3230,6 @@ Courant 2009, la presse s’est faite l’écho des difficultés de nombreuses c
 Les contrôles sur place ont permis de vérifier, cependant, que les difficultés avaient commencé bien avant dans les organismes visités. A la CAF de Côte d’Or, l’organisation de secteurs géographiques placés sous la responsabilité de cadres territoriaux, issus en majorité de l’action sociale, ne s’est pas accompagnée de la mise en place d’outils suffisants de suivi de la gestion. A la CAF de Créteil, de même, de multiples erreurs 123. A la CAF d’Angoulême, le technicien le moins performant a un taux de rejet trois fois supérieur à la cible de 10 % et le plus performant, un taux trois fois inférieur à cette même cible ; 50 % de l’effectif des techniciens ont un taux de rejet deux fois supérieur à la cible recherchée. Cette analyse a été effectuée à la demande de la direction par un cabinet externe -démarche qui demeure peu fréquente.
 
 <!-- p. 129 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 127
 
@@ -3379,7 +3249,6 @@ Face à cela, les directions locales prennent des mesures, plus aisément dans l
 
 <!-- p. 130 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 piloter. A la CAF de Créteil, la stratégie d’évolution paraît avoir été délibérément implicite, mais de ce fait même, inconnue du personnel et donc insécurisante (et sans résultat très significatif).
 
@@ -3404,7 +3273,6 @@ Enfin, les autres entreprises peuvent, si elles le veulent, adhérer au disposit
 Mais au-delà, la dégradation conjoncturelle très forte observée dès fin 2008 et qui s’est prolongée en 2009 ne pouvait que se traduire dans le
 
 <!-- p. 131 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES CONTROLES DE CAISSES DANS LE CADRE DU RESEAU D’ALERTE 129
 
@@ -3424,7 +3292,6 @@ La deuxième conclusion a trait à la gestion du recouvrement des prestations fa
 
 <!-- p. 132 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 sorte qu’il existe un risque avéré de constitution de créances prescrites dans trois des quatre organismes contrôlés, en dépit du dispositif informatique fourni par la caisse centrale. Les moyens pour les récupérer existent cependant, grâce en particulier à la compensation entre prestations, désormais autorisée, mais peu utilisée. De même, la procédure de contrainte n’est pas utilisée, même quand les montants la justifient, au profit des procédures devant les tribunaux des affaires de sécurité sociale (TASS) qui sont pourtant plus coûteuses et plus longues127.
 
@@ -3433,7 +3300,6 @@ Enfin, la troisième conclusion concerne l’importante évolution, dans trois d
 \127. La caisse centrale indique que la procédure de contrainte devrait désormais être intégrée à l’outil informatique institutionnel du réseau.
 
 <!-- p. 133 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 131
 
@@ -3442,7 +3308,6 @@ Enfin, la troisième conclusion concerne l’importante évolution, dans trois d
 # Le système d’information de la branche maladie du régime général
 
 <!-- p. 134 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3468,7 +3333,6 @@ La maîtrise d'ouvrage stratégique de l'Etat est d’abord législative et rég
 
 <!-- p. 135 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Or, il est très rare que les études d’impact de ces mesures, quand elles existent, analysent ou garantissent leur faisabilité technique et fixent un calendrier réaliste pour leur mise en œuvre.
 
@@ -3481,7 +3345,6 @@ Ainsi la franchise de 0,50 € sur les médicaments et 21 autres cas de figure s
 La méconnaissance à tous les niveaux de l’Etat des contraintes informatiques provoque ainsi des perturbations dont le coût et les effets, y compris pour les usagers, ne sont pas mesurés. Les études d’impacts devraient intégrer de façon systématique une analyse de ces contraintes techniques.
 
 <!-- p. 136 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3505,7 +3368,6 @@ Sur le fond, la stratégie implicite a été jusqu'à récemment de ne pas accé
 
 <!-- p. 137 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 2 – Un schéma directeur informatique non validé
 
@@ -3522,7 +3384,6 @@ Une flexibilité informatique plus grande appelle des bases de données (dites a
 \130. Seule la COG AT-MP 2009-2012 a été adoptée en temps utile, à l’inverse de la COG 2010-2013 de la branche maladie, encore non signée mi-2010, et sans qu’un SDI cohérent les accompagne.
 
 <!-- p. 138 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3548,7 +3409,6 @@ La facturation des soins appellera la mise en œuvre de 14 millions de factures 
 
 <!-- p. 139 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Le ministère partage le constat de la Cour selon lequel le législateur avait fixé des délais irréalistes, qui ne tenaient compte ni du niveau informatique restant à atteindre par les hôpitaux, ni de la non-disponibilité à l’époque d’outils de consultation des droits, ni encore de la capacité de la CNAMTS à réaliser avec les moyens existants un tel outil.
 
@@ -3565,7 +3425,6 @@ La Cour attire de longue date l’attention sur l’inadaptation des moyens du m
 \131. Le caractère improvisé de la réforme votée en 2003 et les capacités insuffisantes du ministère, en termes de maîtrise d’ouvrage et d’analyse économique, sont d’autant plus à souligner que «les gains potentiels liés à la réforme de la facturation directe elle-même, indépendamment du passage à la T2A, en termes de maîtrise des dépenses d’assurance maladie apparaissent difficiles à cerner. A cet égard, aucun chiffrage n’a été fourni à la mission permettant de cerner ou approcher ce bénéfice même à moyen terme» (IGAS, « Le passage à la facturation directe des établissements de santé », Paris, La Documentation française, décembre 2008, page 43).
 
 <!-- p. 140 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3587,7 +3446,6 @@ Certes, la CNAMTS a progressivement renforcé la coordination entre ses directio
 
 <!-- p. 141 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### II - La conformité aux normes et aux bonnes pratiques
 
@@ -3606,7 +3464,6 @@ La CNAMTS n’a pas mobilisé les ressources humaines ni, jusqu’à récemment,
 \133. La CNAMTS indique ainsi avoir renforcé, depuis le contrôle de la Cour, la coordination des orientations et maîtrises d'ouvrage stratégiques, ainsi que la priorité accordée aux projets aboutissant à des résultats évaluables et significatifs, ou encore l'approche "par les processus" réduisant les circuits inutiles et la ressaisie de données.
 
 <!-- p. 142 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3630,7 +3487,6 @@ La situation serait encore plus tendue si la CNAMTS n'avait pas différé sine d
 
 <!-- p. 143 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Maîtrise d'ouvrage: deux exemples d’informatisation incomplète
 
@@ -3649,7 +3505,6 @@ De tels retards étaient compréhensibles dans les premiers temps de l'informati
 \135. Un problème similaire concerne les masseurs-kinésithérapeutes. Cf. Cour des comptes, rapport de certification des comptes du régime général, exercice 2009, Paris, juin 2010, p. 55.
 
 <!-- p. 144 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3671,7 +3526,6 @@ Mais si, en matière de qualité, certains secteurs du système d’information 
 
 <!-- p. 145 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Maîtrise d’œuvre : cinq exemples de projets à problèmes
 
@@ -3688,7 +3542,6 @@ La qualité des données, d’un volume très considérable, fait de même probl
 \137. Cf. Cour des comptes, Rapport public annuel, tome I, Les systèmes de cartes de l'assurance maladie, pages 247-262, Paris, La Documentation française, février 2010.
 
 <!-- p. 146 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3714,7 +3567,6 @@ S’agissant du contrôle interne de l’informatique, les anciens comités rég
 
 <!-- p. 147 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Des audits nombreux sont désormais conduits au sein des caisses régionales139 et primaires ; leurs rapports, concis, identifient souvent, notamment en matière d’informatique comptable, les écarts entre pratiques et normes. Toutefois, au sein de la DDSI et des CTI, ils ont tardé jusqu’en 2008 à être réalisés et leur suivi a été inégalement assuré (dans une grande CPAM, le responsable informatique n’a même pas été destinataire du rapport). Des comités en cours de mise en place pourront y remédier.
 
@@ -3729,7 +3581,6 @@ La CNAMTS n’a par ailleurs plus de dispositif de sauvegarde externe depuis 200
 \139. Les anciennes CRAM, devenues caisses d'assurance retraite et de la santé au travail (CARSAT).
 
 <!-- p. 148 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3753,7 +3604,6 @@ Nombre d'incidents sont, au demeurant, traités dans le désordre, sans passer p
 
 <!-- p. 149 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Face à ces incohérences persistantes, des audits effectués par la Cour depuis 2006 ont mis en évidence des risques importants de sécurité informatique. La CNAMTS a de son côté constaté en 2009 qu’elle ne remplissait pas intégralement 18 % des objectifs de contrôle ISO 27002, s’agissant de la sécurité physique, des accès, de l’exploitation, des télécommunications, de l’acquisition, du développement et de la maintenance des systèmes, comme de la gestion susvisée des incidents. Les visites sur place par la Cour l’ont illustré, de manière parfois fâcheuse, même si la CNAMTS indique avoir depuis lors pris les mesures nécessaires.
 
@@ -3772,7 +3622,6 @@ L’absence de vision stratégique et le faible poids de la tutelle en ce domain
 Villeneuve d’Ascq (13 agents en 2008), ce qui n'est pas non plus un gage de cohérence, aussi performants que soient les outils de communication entre eux.
 
 <!-- p. 150 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3794,7 +3643,6 @@ En premier lieu, la DDSI comptait 933 agents au 31 décembre 2009 (voir la carte
 
 <!-- p. 151 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Sites de la DDSI au 31 décembre 2009: 933 agents
 
@@ -3865,7 +3713,6 @@ TOULOUSE
 Source :  CNAMTS; les pastilles en couleur indiquent les composantes des directions et départements dispersés entre plusieurs sites.
 
 <!-- p. 152 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3889,7 +3736,6 @@ Les caisses régionales et primaires font, respectivement et à de rares excepti
 
 <!-- p. 153 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 d’objectifs, les mêmes outils et les mêmes tableaux de bord nationaux, mais elles emploient, localement, plus de 1 600 informaticiens (en incluant les 360 précités œuvrant pour la CNAMTS)144. La CPAM des Bouches du Rhône compte ainsi une direction des systèmes d’information de 104 agents, dont 14 figurant parmi les 360 précités, alors que ses missions, identiques à celles des autres caisses, appellent des outils identiques. Certes, la maintenance et la sécurité des quelque 100 000 postes de travail du réseau justifient une partie de ces effectifs. Mais ces agents sont en majorité affectés au développement d’applications locales qui sont soit concurrentes d’outils nationaux, soit répliquées sans être toujours mises en commun.
 
@@ -3906,7 +3752,6 @@ La mobilité géographique est de ce fait très rare: si la DDSI a connu 96 mouv
 [^144]: 144 . 170 informaticiens travaillent par ailleurs dans les services et directions régionales du service médical.
 
 <!-- p. 154 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3926,7 +3771,6 @@ Il revient donc à l’Etat et à la CNAMTS de faire appliquer les recommandatio
 
 <!-- p. 155 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### B – La gestion du parc immobilier
 
@@ -3943,7 +3787,6 @@ Un constat identique de gestion éclatée peut être fait pour le budget. Plusie
 Selon la CNAMTS, la structure budgétaire adoptée pour la COG 2006-2009 était relativement inadaptée et elle n’en a pas suivi la réalisation comptable. Or, malgré l’ampleur des retards et les réductions par la tutelle des demandes budgétaires, la sous-consommation des crédits a été chronique.
 
 <!-- p. 156 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -3956,7 +3799,7 @@ Entre 2006 et 2008, plus de 200 M€ sont restés inutilisés, soit plus du quar
 Taux de consommation des crédits COG, 2006-2009 147
 
 <!-- tableau id=p156-t258 pages=156 -->
-En M€
+- **Titre** : En M€
 
 |  | 2006 › Budget COG | 2006 › Taux de cons. % | 2007 › Budget COG | 2007 › Taux de cons. % | 2008 › Budget COG | 2008 › Taux de cons. % | 2009 › Budget COG | 2009 › Exécu-tion | 2009 › Taux de cons. % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3969,9 +3812,9 @@ En M€
 | Organismes | 69 | 74% | 76 | 45% | 107 | 55% | 83 | 65 | 79% |
 | Investissement | 119 | 64% | 131 | 52% | 158 | 67% | 130 | 132 | 101% |
 | Total | 229 | 74% | 234 | 69% | 258 | 73% | 232 | 225 | 97% |
-<!-- /tableau -->
 
-Source :   CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 Les causes de cette sous-consommation ont été moins des prévisions budgétairement irréalistes que l’incapacité à mener la modernisation des systèmes au rythme prévu et à toujours bien encadrer à cet effet les travaux confiés à l’extérieur. Le suivi de la prochaine COG montrera s'il a été remédié à la contradiction entre les crédits disponibles et les goulots d’étranglement, en ressources humaines, réduisant leur consommation. La masse salariale des personnels informaticiens (plusieurs centaines de M€/an) n'est pas totalisée, ce qui ne permet pas à la tutelle d'avoir une vue complète des dépenses.
 
@@ -3981,7 +3824,6 @@ L'apparente abondance budgétaire a ainsi freiné l'assimilation par l’encadre
 
 <!-- p. 157 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 d’opérer des arbitrages coûts/avantages. Il n’y a guère eu de méthodologie de valorisation des projets d’applications en termes de coûts prévisionnels et d’avantages escomptés.
 
@@ -3998,7 +3840,6 @@ Le ministère indique qu'il conditionnera dorénavant les budgets informatiques 
 \148. L’examen par la Cour de marchés informatiques récents a montré les progrès accomplis, y compris dans le contrôle interne des achats. Mais le manque d’anticipation et l’insuffisance des outils de suivi des marchés ont encore suscité des avenants de prolongation tardifs et un recours excessif aux marchés négociés, ce qui ne garantit pas les meilleurs rapports qualité/prix.
 
 <!-- p. 158 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE SYSTEME D’INFORMATION DE LA BRANCHE MALADIE
 
@@ -4021,7 +3862,6 @@ La volonté d'optimiser tant l'architecture de l'ensemble et ses performances qu
 La mise en œuvre de ces dernières se heurte toutefois à la dispersion de quelque 3 366 informaticiens entre plus de 150 sites et à l’insuffisance,
 
 <!-- p. 159 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 158 LA SECURITE SOCIALE
 
@@ -4050,7 +3890,6 @@ C'est à ce prix que des réformes plus radicales, qui s’imposaient de longue 
 \22. Etablir un tableau de bord rendant compte de la totalité des ressources affectées, à tous niveaux, au système d'information de la branche et un plan unique d'allocation de ces ressources.
 
 <!-- p. 160 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 159
 
@@ -4059,7 +3898,6 @@ C'est à ce prix que des réformes plus radicales, qui s’imposaient de longue 
 # L’absentéisme maladie dans les organismes de sécurité sociale
 
 <!-- p. 161 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4085,7 +3923,6 @@ La durée conventionnelle de travail se situe, dans les organismes de sécurité
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 « fractionnement »149, pour ancienneté ou encore pour enfant à charge explique l’essentiel de cet écart, dont l’effet varie un peu d’une branche à l’autre150, notamment selon l’ancienneté des personnels.
 
@@ -4096,7 +3933,7 @@ La réorganisation des réseaux et la mise en œuvre de fusions d’organismes d
 Nombre moyen de jours accordés au titre des usages locaux dans les
 
 <!-- tableau id=p162-t406 pages=162 -->
-différents réseaux
+- **Titre** : différents réseaux
 
 | Réseau | Moyenne (jours) | Ecart-type153 | Part des OSS ayant déclaré n'avoir pas d'usage local |
 | --- | --- | --- | --- |
@@ -4106,12 +3943,11 @@ différents réseaux
 | Régime général : retraite | 0,44 | 1,25 | 65 % |
 | Régime agricole | 2,85 | 2,27 | 31 % |
 | Régime social des indépendants | 0,32 | 0,85 | 75 % |
+
+- **Source** : Cour des comptes (questionnaire adressé aux organismes) 149. Dont la suppression suppose une modification du code de travail. 150. On obtient ainsi une durée conventionnelle moyenne de 1 548,5 heures en 2007 pour la branche maladie du régime général et l’ACOSS, de 1 553 heures pour la famille, mais de 1 582 heures pour la branche retraite. 151. L’accord signé par la CPAM de Paris mentionne explicitement « qu’il est décidé de transformer en jours ces avantages (divers) locaux collectifs actuellement accordés en heures. Leur nombre est fixé à trois jours » (article 3 de l’accord). 152. Selon l’organisme, « le nombre de sept jours d’usage pour la MSA Grand Sud s’intègre dans une réduction mécanique de 10 % (réalisée par accord Aubry I) d’un temps de travail antérieur lui-même déjà inférieur à 39 heures ». 153. L’écart-type mesure la dispersion d’une population. Plus il est fort et moins la moyenne est représentative.
 <!-- /tableau -->
 
-Source :   Cour des comptes (questionnaire adressé aux organismes) 149. Dont la suppression suppose une modification du code de travail. 150. On obtient ainsi une durée conventionnelle moyenne de 1 548,5 heures en 2007 pour la branche maladie du régime général et l’ACOSS, de 1 553 heures pour la famille, mais de 1 582 heures pour la branche retraite. 151. L’accord signé par la CPAM de Paris mentionne explicitement « qu’il est décidé de transformer en jours ces avantages (divers) locaux collectifs actuellement accordés en heures. Leur nombre est fixé à trois jours » (article 3 de l’accord). 152. Selon l’organisme, « le nombre de sept jours d’usage pour la MSA Grand Sud s’intègre dans une réduction mécanique de 10 % (réalisée par accord Aubry I) d’un temps de travail antérieur lui-même déjà inférieur à 39 heures ». 153. L’écart-type mesure la dispersion d’une population. Plus il est fort et moins la moyenne est représentative.
-
 <!-- p. 163 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4124,15 +3960,15 @@ L’UCANSS classe les absences en neuf motifs, inspirés des dispositions de la 
 Sur ces bases, les données collectées sur les absences toutes branches du régime général étaient en 2006 les suivantes :
 
 <!-- tableau id=p163-t337 pages=163 -->
-Le poids des différents motifs d’absence dans le régime général en 2006
+- **Titre** : Le poids des différents motifs d’absence dans le régime général en 2006
 
 | Motifs | Maladie | Maternité | AT/MP | Mandats syndicaux et électifs | Grèves | Congés hors annuels | Formation | Réunions et autres activités | Congés annuels, maladie et maternité non rémunérés | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Années-hommes | 8 463 | 1 829 | 413 | 951 | 414 | 5 994 | 2 453 | 977 | 3 867 | 25 363 |
 | Part dans les absences | 33,37% | 7,21% | 1,63% | 3,75% | 1,63% | 23,63% | 9,67% | 3,85% | 15,25% | 100% |
-<!-- /tableau -->
 
-Source :   Données UCANSS ; calculs Cour
+- **Source** : Données UCANSS ; calculs Cour
+<!-- /tableau -->
 
 Jusqu’en 2006 l’ensemble de ces données étaient publiées par l’UCANSS mais, depuis cette date, à la demande des caisses nationales, son bilan annuel ne retrace plus que les absences relatives à la maladie, à la maternité, aux accidents du travail, aux grèves et aux mandats syndicaux (cf. rubriques figurant en grisé dans le tableau ci-dessus) en laissant de côté notamment les deux postes importants que sont :
 
@@ -4140,7 +3976,6 @@ Jusqu’en 2006 l’ensemble de ces données étaient publiées par l’UCANSS m
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 La logique qui inspire ces choix est opaque et semble avant tout correspondre à un besoin d’affichage et au souci de réduire le taux d’absentéisme apparent.
 
@@ -4161,7 +3996,6 @@ Si la population française présente ainsi une atypie par rapport à ses voisin
 \154. Quatrième enquête européenne sur les conditions de travail (ESWC) 2007.
 
 <!-- p. 165 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4172,7 +4006,7 @@ En France en effet, des données intéressantes sont fournies par les comités t
 Comparaisons disponibles en matière d’absentéisme selon le critère
 
 <!-- tableau id=p165-t304 pages=165 -->
-institutionnel
+- **Titre** : institutionnel
 
 |  |  |  | Mesures de l'absentéisme |  | Surcroît d’absentéisme OSS |
 | --- | --- | --- | --- | --- | --- |
@@ -4182,9 +4016,9 @@ institutionnel
 | ››› | Ensemble de la population | 5,58 arrêts |  |  |  |
 | ››› 2006 Source HCAAM | Employés de la SS | 5,20 % |  | 79 % |  |
 | ››› | Salariés du secteur privé | 2,90 % |  |  |  |
-<!-- /tableau -->
 
-Source :  ESWC, CNAMTS, HCAAM
+- **Source** : ESWC, CNAMTS, HCAAM
+<!-- /tableau -->
 
 Les écarts, mais aussi les amples variations dans leur mesure, peuvent avoir plusieurs explications :
 
@@ -4194,7 +4028,6 @@ Les écarts, mais aussi les amples variations dans leur mesure, peuvent avoir pl
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 -lorsque les activités sont comparables, les conditions d’âge peuvent être très différentes. Ainsi la part des salariés de 50 à 59 ans est de 52,5 % dans les OSS mais seulement de 35,3 % dans le CTN H.
 
@@ -4215,7 +4048,6 @@ A partir des chiffres publiés par l’UCANSS, il est possible de reconstituer l
 \156. En ne prenant pas en compte les absences maladies non rémunérées ; en le faisant l’écart serait de 26,1 %.
 
 <!-- p. 167 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4224,14 +4056,14 @@ L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 Evolution de l’absentéisme maladie dans le régime général
 
 <!-- tableau id=p167-t201 pages=167 -->
-En %
+- **Titre** : En %
 
 |  | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Absentéisme157 | 5,28 | 5,48 | 5,58 | 5,98 | 6 | 5,76 | 5,82 | 5,52 | 5,35 | 5,18 |
-<!-- /tableau -->
 
-Source :   Données UCANSS, calcul Cour
+- **Source** : Données UCANSS, calcul Cour
+<!-- /tableau -->
 
 En 2006, le niveau de l’absentéisme maladie dans les OSS est peu ou prou revenu à celui de 1997, après une phase de dégradation puis de rétablissement. Si on rapproche son évolution de celle du nombre d’indemnités journalières (IJ) par assuré du régime général sur la même période, on constate, d’une part, que l’augmentation dans les OSS a été à la fois moins forte (avec un accroissement maximal de 15 % contre 40 % pour les IJ) et plus précoce158. Cette évolution n’apparaît donc corrélée ni à la situation économique ni au renforcement des contrôles intervenu fin 2003 mais à d’autres facteurs que la Cour s’est efforcée de déterminer.
 
@@ -4242,7 +4074,7 @@ L’évolution globale de l’absentéisme maladie varie en premier lieu assez f
 Evolution de l’absentéisme maladie par branche et régime
 
 <!-- tableau id=p167-t468 pages=167 -->
-En %
+- **Titre** : En %
 
 |  | 2002 | 2003 | 2004 | 2005 | 2006 | Moyenne |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4253,22 +4085,21 @@ En %
 | Total régime général | 5,8 | 5,8 | 5,5 | 5,4 | 5,2 | 5,5 |
 | Régime agricole | ND | ND | 3,9 | 3,8 | 3,7 |  |
 | Régime social des indépendants | ND | ND | ND | ND | 3,7 |  |
-<!-- /tableau -->
 
-Source :   Caisses nationales
+- **Source** : Caisses nationales
+<!-- /tableau -->
 
 Mais la variation est encore plus importante entre organismes. Alors que leur activité est très comparable, que les conditions 157. Ce taux ne comprend pas l’absentéisme non rémunéré. En effet, depuis 2004 les données publiées l’excluent. Pour les années 1997 à 2003 on a donc corrigé les taux globaux en défalquant la composante non rémunérée. 158. Selon une étude de la CNAMTS de novembre 2006 la pointe d’absentéisme chez l’ensemble des salariés se serait produite en 2003 alors qu’elle a été constatée en 2001 pour les salariés des OSS.
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 d’indemnisation des arrêts maladie sont soit identiques soit très proches, les taux d’absentéisme n’en sont pas moins très variés, comme le montre pour 2007 le tableau qui suit.
 
 Contrairement à ce qui est souvent avancé, il n’y a pas, dans les organismes les plus atteints par l’absentéisme maladie, de surreprésentation des caisses franciliennes (c’est le cas de seulement 3 CAF sur 12 du dernier décile, de 1 CPAM sur 12 et de 0 URSSAF sur 9). Les OSS les moins performants sont situés principalement dans les régions Corse, PACA, Ile-de-France, Champagne Ardennes et Nord-Pas-de-Calais où les taux d’absentéisme sont respectivement de 8,5 %, 6,7 %, 6,5 % et de 6,1 %. Les taux les plus faibles sont observés dans les régions Centre (4,0 %) et Auvergne (4,1 %).
 
 <!-- tableau id=p168-t360 pages=168 -->
-Dispersion des taux d’absentéisme maladie dans les différents réseaux159
+- **Titre** : Dispersion des taux d’absentéisme maladie dans les différents réseaux159
 
 |  | OSS | Moyenne | Ecart-type/Moyenne | Moyenne du premier décile | Moyenne du dernier décile |
 | --- | --- | --- | --- | --- | --- |
@@ -4284,9 +4115,9 @@ Dispersion des taux d’absentéisme maladie dans les différents réseaux159
 | ›› Absentéisme total | RG : retraite | 4,81% | 17,23% | 3,59% | 6,08% |
 | › | Régime agricole | 3,60% | 36,60% | 2,25% | 6,13% |
 | › | Régime social des indépendants | 4,77% | 49,42% | 1,67% | 8,57% |
-<!-- /tableau -->
 
-Source :  Données brutes des caisses nationales ; calculs de la Cour
+- **Source** : Données brutes des caisses nationales ; calculs de la Cour
+<!-- /tableau -->
 
 #### C – Les caractéristiques des arrêts de travail dans les OSS
 
@@ -4295,7 +4126,6 @@ La Cour a recueilli directement auprès des 550 160 OSS les caractéristiques de
 \159. Il s’agit de moyennes simples non pondérées par les effectifs. 160. Sur les 550 OSS contactés, 494 ont répondu aux questionnaires et 453 ont fourni l’ensemble de leurs arrêts de travail.
 
 <!-- p. 169 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4310,7 +4140,7 @@ Mais le facteur sexe, qui est à l’origine d’une variation moyenne de 43 % d
 Rapports de la part des jours perdus et de la part dans les effectifs en
 
 <!-- tableau id=p169-t346 pages=169 -->
-fonction de l’âge et du sexe
+- **Titre** : fonction de l’âge et du sexe
 
 | Age | Hommes (1) | Femmes (2) | Ensemble | Surcroît d’absentéisme féminin (2-1)/1 |
 | --- | --- | --- | --- | --- |
@@ -4321,9 +4151,9 @@ fonction de l’âge et du sexe
 | 55 à 59 ans | 1,26 | 1,65 | 1,54 | 30 % |
 | 60 à 64 ans | 1,86 | 2,93 | 2,53 | 58 % |
 | Tous | 0,75 | 1,08 | 1,00 | 43 % |
-<!-- /tableau -->
 
-Source :   Données caisses, calculs Cour
+- **Source** : Données caisses, calculs Cour
+<!-- /tableau -->
 
 L’absentéisme féminin est surtout supérieur pendant la période de fécondité même si des dispositifs (de congés pour maternité et pour enfants malades) permettent aux femmes de s’absenter pour des motifs liés à leur grossesse ou à la santé de leurs enfants.
 
@@ -4335,10 +4165,9 @@ L’analyse des données confirme que, dans les OSS comme ailleurs, les arrêts 
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p170-t201 pages=170 -->
-Fréquence et durée des arrêts
+- **Titre** : Fréquence et durée des arrêts
 
 | Durée en jours | Part dans le nombre d'arrêts | Part dans le nombre de jours perdus |
 | --- | --- | --- |
@@ -4349,9 +4178,9 @@ Fréquence et durée des arrêts
 | › 60-89 | 1,23% | 8,09% |
 | › 90-179 | 1,08% | 12,38% |
 | › 180 et + | 1,10% | 23,97% |
-<!-- /tableau -->
 
-Source :   Données OSS, calculs Cour des comptes.
+- **Source** : Données OSS, calculs Cour des comptes.
+<!-- /tableau -->
 
 Par ailleurs, le rapprochement entre le premier jour de l’arrêt et sa durée fait apparaître une anomalie. Si l’on examine les arrêts de moins de cinq jours ouvrés (145 000 arrêts et 360 000 jours perdus), on constate en effet que la durée du congé dépend du premier jour d’arrêt. Les durées qui permettent de finir la semaine (cinq jours le lundi, quatre le mardi, trois le mercredi, deux le jeudi, un le vendredi) présentent des pics de fréquence très significatifs. Cet effet est un peu plus marqué dans les OSS : un tiers des arrêts s’y achève le vendredi contre seulement 24 % dans la population générale.
 
@@ -4368,7 +4197,6 @@ Selon l’ancienneté des agents, supérieure ou non à un an, leur rémunérati
 \161. Codes utilisés pour les paiements.
 
 <!-- p. 171 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4379,7 +4207,7 @@ l’absence excède ou n’excède pas un mois), suivis d’un demi-traitement p
 On peut relever le faible nombre de jours perdus au-delà des périodes d’indemnisation à 100 %. Le passage de plein salaire à demi-salaire pour une absence totale ou la suppression de la compensation financière se traduisent par une baisse en effet très significative des occurrences, comme le montre le tableau suivant :
 
 <!-- tableau id=p171-t358 pages=171 -->
-Conditions d’indemnisation et jours perdus
+- **Titre** : Conditions d’indemnisation et jours perdus
 
 | Indemnisation | Part dans les jours perdus |
 | --- | --- |
@@ -4389,9 +4217,9 @@ Conditions d’indemnisation et jours perdus
 | 3 mois à demi-salaire | 0,24 % |
 | mi-temps à demi-salaire | 0,23 % |
 | absence maladie sans solde | 1,30 % |
-<!-- /tableau -->
 
-Source :   Données caisses, calcul Cour des comptes
+- **Source** : Données caisses, calcul Cour des comptes
+<!-- /tableau -->
 
 Ce tableau semble donc confirmer une adéquation presque parfaite entre les conditions d’indemnisation et le nombre de jours perdus. Certes, par l’effet des thérapies les maladies s’atténuent et permettent la reprise du travail au bout d’un certain temps. Mais l’impact du montant de la compensation salariale sur la durée des arrêts apparaît également incontestable lorsque l’on rapporte la durée moyenne des arrêts à la durée de la compensation salariale à laquelle ils permettent de prétendre. Or, il n’y a en effet pas de raison a priori qui puisse justifier que les arrêts courts (inférieurs ou égaux à trois mois) durent plus longtemps lorsque l’on bénéficie de six mois plutôt que de trois mois de salaire plein, après neutralisation du facteur âge162. C’est pourtant le cas :
 
@@ -4399,10 +4227,9 @@ Ce tableau semble donc confirmer une adéquation presque parfaite entre les cond
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p172-t201 pages=172 -->
-Conditions d’indemnisation sur la durée des arrêts sur les 25-44 ans
+- **Titre** : Conditions d’indemnisation sur la durée des arrêts sur les 25-44 ans
 
 | Durée des arrêts | Maintien 6 mois | Poids moyen en jours ouvrés | Maintien 3 mois | Poids moyen en jours ouvrés | Ecart |
 | --- | --- | --- | --- | --- | --- |
@@ -4412,9 +4239,9 @@ Conditions d’indemnisation sur la durée des arrêts sur les 25-44 ans
 | + | 212 | 4,30 | 211 | 3,84 | 12 % |
 | <61 jours | 222 | 3,81 | 221 | 3,30 | 15 % |
 | + | 212 | 7,16 | 211 | 6,21 | 15 % |
-<!-- /tableau -->
 
-Source :   Données caisses, calcul Cour des comptes
+- **Source** : Données caisses, calcul Cour des comptes
+<!-- /tableau -->
 
 Même en ne considérant que les arrêts très courts, le bénéfice d’une meilleure protection accroît ainsi la durée de l’indisponibilité au travail, ce qui constitue une nouvelle confirmation de la réalité des arbitrages travail-loisir et de leur existence dans les OSS.
 
@@ -4427,7 +4254,6 @@ Enfin, la structure des pathologies qui affectent les personnels du régime gén
 \163. Comme les arrêts sont à 60 % non ALD, qu’ils sont 1,3 fois plus long pour les agents bénéficiant de six mois que pour ceux bénéficiant de trois mois, une fois éliminé le facteur âge, l’impact pour le régime général d’un alignement statistique de la durée de compensation intégrale sur le régime des fonctionnaires devrait s’établir autour de 8 500 x 60 % x (0,3/1,3) soit environ 1 150 années-hommes.
 
 <!-- p. 173 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4440,7 +4266,7 @@ Certes, les agents des OSS sont plus âgés et plus féminins en moyenne que ceu
 Taux de dépressions rapportés à la population en arrêt long
 
 <!-- tableau id=p173-t312 pages=173 -->
-En %
+- **Titre** : En %
 
 |  | CTN H › Homme | CTN H › Femme | CTN H › Ensemble | Sécurité sociale › Homme | Sécurité sociale › Femme | Sécurité sociale › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4449,9 +4275,9 @@ En %
 | 35 - 39 ans | 15,8 | 15,3 | 15,4 | 11,3 | 21,7 | 19,9 |
 | 45 - 49 ans | 15,8 | 19,7 | 18,6 | 26,4 | 25,4 | 25,6 |
 | 55 - 59 ans | 14,3 | 18,7 | 17,3 | 19,1 | 25,4 | 24,1 |
-<!-- /tableau -->
 
-Source :  CNAMTS, calcul Cour
+- **Source** : CNAMTS, calcul Cour
+<!-- /tableau -->
 
 Si les agents de la sécurité sociale n’étaient affectés qu’à un niveau égal à celui des salariés du CTN H, l’absentéisme correspondant serait divisé par près de 2,5 165 soit une baisse de 10 % de l’absentéisme maladie total166 ou encore l’équivalent de 850 années-homme pour le régime général.
 
@@ -4463,7 +4289,6 @@ L’analyse des caractéristiques géographiques confirme enfin la spécificité
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 maladies psychiatriques, avec 45,2 % par exemple pour PACA (contre une moyenne nationale de 33,77 %) en matière d’arrêts maladie et 66 %, (à comparer à une moyenne nationale de 51,4 %) en matière d’invalidité.
 
@@ -4480,7 +4305,6 @@ Le régime général pourrait également mettre en œuvre un programme de préve
 \167. Baisse de la libido, insomnie, sentiment de dévalorisation, perte ou augmentation de poids, agitation ou fatigue, pensées suicidaires…
 
 <!-- p. 175 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4504,14 +4328,12 @@ Outre le taux d’absentéisme maladie global 2007, ont donc été inclus dans l
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 2 – Les corrélations mises à jour
 
 La Cour a recherché les corrélations entre les variables à expliquer (les différents taux d’absentéisme) et les variables explicatives qui viennent d’être énumérées en raisonnant, soit globalement, soit par réseau ou catégorie d’organismes.
 
 <!-- p. 177 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4535,7 +4357,6 @@ De cette méthodologie (régression linéaire), on peut déduire pour chaque org
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 A défaut de déterminer chaque année les taux attendus, les caisses nationales devraient donc au minimum retenir l’évolution du taux d’absentéisme comme critère de jugement de l’action des OSS et non le taux lui-même comme elles le font aujourd’hui.
 
@@ -4552,7 +4373,6 @@ La Cour a demandé aux organismes de décrire leurs pratiques en matière de lut
 Un score correspondant à la mise en œuvre de ces actions a ensuite été attribué à chaque OSS : un score de 100% est atteint lorsque
 
 <!-- p. 179 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4563,7 +4383,7 @@ l’organisme a mis en pratique l’ensemble des actions possibles dans leur for
 Scores des différents réseaux en matière d’action contre l’absentéisme
 
 <!-- tableau id=p179-t255 pages=179 -->
-En %
+- **Titre** : En %
 
 |  | Axe analyse-initiation démarche | Axe prévention-conditions de travail | Axe contrôle dissuasion | Scores moyens |
 | --- | --- | --- | --- | --- |
@@ -4573,9 +4393,9 @@ En %
 | RG retraite | 46 | 57 | 48 | 50 |
 | Régime agricole | 41 | 42 | 26 | 36 |
 | Régime social des indépendants | 18 | 15 | 29 | 22 |
-<!-- /tableau -->
 
-Source :   Cour des comptes (questionnaire auprès des caisses)
+- **Source** : Cour des comptes (questionnaire auprès des caisses)
+<!-- /tableau -->
 
 Un certain nombre d’enseignements peuvent en être tirés : l’assurance vieillesse (CRAM devenue CARSAT) obtient un score élevé, sur l’axe prévention des conditions de travail, qui peut être rapproché des responsabilités des CRAM en matière de prévention des risques professionnels ; le faible score de la branche recouvrement (26 %) peut lui être relié à la bonne performance relative qu’elle enregistre en matière d’absentéisme maladie (4,6 %, cf. supra).
 
@@ -4585,7 +4405,6 @@ Un dernier enseignement, cependant, doit être signalé : la mobilisation par un
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 4,59 % en 2007 pour un taux attendu sur la base de la régression linéaire réalisée par la Cour de 3,88 %.
 
@@ -4602,7 +4421,6 @@ Cela s’illustre notamment par la rareté d’objectifs relatifs à l’absent�
 Les mécanismes incitatifs que les caisses nationales ont mis en place sont très réduits. Certes elles centralisent et diffusent des données permettant aux organismes locaux de se positionner les uns par rapport aux autres. En revanche, seule la CNAV avait intégré un objectif de diminution de l’absentéisme maladie rémunéré de courte durée dans ses accords d’intéressements de 2002 à 2007. Toutefois l’intéressement représentant moins de 1 % de la rémunération globale, l’impact de cette mesure ne pouvait qu’être insignifiant.
 
 <!-- p. 181 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ABSENTEISME MALADIE DANS LES ORGANISMES DE SECURITE SOCIALE
 
@@ -4624,7 +4442,6 @@ Celles-ci doivent donc agir de manière plus déterminée : par un effort accru 
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -4639,14 +4456,12 @@ Celles-ci doivent donc agir de manière plus déterminée : par un effort accru 
 \27. Mettre en œuvre une politique de prévention des troubles psychiques dans les OSS.
 
 <!-- p. 183 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 183
 
 # Chapitre VIII La lutte contre la fraude aux prestations sociales dans le régime général
 
 <!-- p. 184 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 185
 
@@ -4662,7 +4477,6 @@ La Cour a entrepris un premier bilan des actions réalisées ou engagées pour l
 
 <!-- p. 185 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### I - Une prise de conscience récente des enjeux
 
@@ -4679,7 +4493,6 @@ Une deuxième étape, plus volontariste, a été engagée dès l’année suivan
 \173. Une réunion du comité national d’octobre 2007 a récapitulé l’ensemble des actions menées.
 
 <!-- p. 186 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 187
 
@@ -4701,7 +4514,6 @@ L’établissement d’un plan pluriannuel devrait être une mission explicite d
 
 <!-- p. 187 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### B – Une évaluation progressivement affinée
 
@@ -4710,22 +4522,21 @@ L’évaluation de l’importance quantitative des fraudes avait été d’embl�
 Montant des fraudes détectées par les trois branches
 
 <!-- tableau id=p187-t393 pages=187 -->
-En M€
+- **Titre** : En M€
 
 | Année | CNAMTS | CNAVTS | CNAF |
 | --- | --- | --- | --- |
 | 2005 | 13 | 1 | 21,5 |
 | 2008 | 160 | 1 | 80 |
-<!-- /tableau -->
 
-Source :   CNAMTS (bilan 2008), CNAVTS, CNAF (pour la CNAMTS, y compris abus, pour la CNAVTS montant des fraudes constatées et non « évitées »)
+- **Source** : CNAMTS (bilan 2008), CNAVTS, CNAF (pour la CNAMTS, y compris abus, pour la CNAVTS montant des fraudes constatées et non « évitées »)
+<!-- /tableau -->
 
 Certes, cette information n’est pas sans intérêt. Elle confirme d’abord l’intuition que les prestations donnent plus ou moins prise aux fraudes selon les branches : la typologie des fraudes potentielles est ainsi moins diversifiée dans la branche retraite, notamment parce qu’elle a structuré son système d’information autour d’un identifiant unique et que les informations utiles au calcul des pensions sont très largement alimentées par des reports directs d’organismes sociaux ou d’employeurs.
 
 Mais la très forte dispersion des résultats des caisses locales, consolidés dans ces résultats, toutes branches confondues, laisse penser que nombre d’organismes n’ont encore qu’une action limitée, et que donc la fraude réelle est bien supérieure. Ainsi dans la branche famille, selon la CNAF, les écarts entre organismes vont de 1 à 20 en 2009 (écarts mesurés sur deux groupes de dix CAF affichant des résultats 176. L’avant dernier alinéa de l’article 2 précise qu’elle « établit un rapport annuel qui fait le bilan des actions réalisées et des résultats obtenus dans la lutte contre la fraude et qui donne des orientations sur la coordination en matière de lutte contre la fraude ».
 
 <!-- p. 188 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 189
 
@@ -4736,7 +4547,7 @@ De plus, ces données sont fondées sur des définitions variables : celles de l
 Pour autant, les données transversales, collectées par la DSS en provenance des caisses locales, paraissent encore plus lacunaires, dans la mesure où toutes les fraudes repérées ne font pas l’objet de transmission177, comme le montre le tableau qui suit.
 
 <!-- tableau id=p188-t342 pages=188 -->
-Fraudes signalées à la tutelle en 2008
+- **Titre** : Fraudes signalées à la tutelle en 2008
 
 | Branches | Nombre | % total | Montant (M€) |
 | --- | --- | --- | --- |
@@ -4744,9 +4555,9 @@ Fraudes signalées à la tutelle en 2008
 | Maladie | 2 269 | 32 | 13,8 |
 | Vieillesse | 186 | 3 | 1 |
 | Autres178 | 132 | 2 | 1 |
-<!-- /tableau -->
 
-Source :  DSS, sauf pour*, source CNAF
+- **Source** : DSS, sauf pour*, source CNAF
+<!-- /tableau -->
 
 C’est pourquoi les évaluations indispensables des fraudes commises, au-delà des seules fraudes détectées, ne peuvent être fondées que sur des méthodes d’examen approfondi à partir d’échantillons significatifs, telles que largement pratiquées à l’étranger.
 
@@ -4758,7 +4569,6 @@ Pour la branche retraite, aucune estimation n’est disponible, même si là aus
 
 <!-- p. 189 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les travaux les plus avancés d’analyse d’échantillons ont été menés dans la branche famille. La CNAF a réalisé en effet, au second semestre 2009, une évaluation des fraudes, à partir d’un échantillon représentatif de plus de 10 000 dossiers. Avec l’inévitable marge d’incertitude179, les travaux réalisés semblent constituer une première base de travail solide qui permet de donner un ordre de grandeur de la fraude totale dans la branche famille, qui atteindrait environ 675 M€ par an, comme le montre le tableau suivant (qui extrapole le taux constaté dans l’échantillon à l’ensemble de la population des allocataires, avec deux bornes soulignant l’incertitude statistique liée à cette projection).
 
@@ -4769,7 +4579,7 @@ Une part importante de ces montants, selon ces mêmes estimations, aurait cepend
 Résultats de l’évaluation par échantillon pour la branche famille
 
 <!-- tableau id=p189-t464 pages=189 -->
-En % et en M€
+- **Titre** : En % et en M€
 
 |  | Moyenne | Borne basse | Borne haute |
 | --- | --- | --- | --- |
@@ -4778,12 +4588,11 @@ En % et en M€
 | Taux révisé avec obstacles à contrôle | 2,15 | 1,86 | 2,43 |
 | Montant estimé y compris obstacles (M€) | 674 | 539,8 | 808,1 |
 | Taux de fraude | 1,16 | 0,93 | 1,39 |
+
+- **Source** : CNAF : données 2009 pour l’évaluation des fraudes 179. Il a fallu estimer la part de fraudeurs parmi les allocataires délibérément absents lors des contrôles sur place. Il a fallu également apprécier, dans des cas litigieux, si l’on devait considérer comme fraudeurs les comportements relevés et pour ce faire recourir à l’avis d’une « commission de qualification ». On peut en outre se demander si ont pu être suffisamment prises en compte des fraudes difficiles à détecter et à quantifier, qui consistent, par exemple à dissimuler des heures de travail, notamment à domicile, afin de ne pas dépasser les seuils de ressources fixés pour l’octroi de certaines prestations. 180. Sous réserve de l’application d’un délai de prescription de deux ans, alors qu’en cas de fraude, c’est un délai plus long, de cinq ans qui devrait être appliqué. L’absence de « qualification » de la fraude induit donc le constat d’un indu réduit, lorsque celle-ci s’est prolongée plusieurs années.
 <!-- /tableau -->
 
-Source :  CNAF : données 2009 pour l’évaluation des fraudes 179. Il a fallu estimer la part de fraudeurs parmi les allocataires délibérément absents lors des contrôles sur place. Il a fallu également apprécier, dans des cas litigieux, si l’on devait considérer comme fraudeurs les comportements relevés et pour ce faire recourir à l’avis d’une « commission de qualification ». On peut en outre se demander si ont pu être suffisamment prises en compte des fraudes difficiles à détecter et à quantifier, qui consistent, par exemple à dissimuler des heures de travail, notamment à domicile, afin de ne pas dépasser les seuils de ressources fixés pour l’octroi de certaines prestations. 180. Sous réserve de l’application d’un délai de prescription de deux ans, alors qu’en cas de fraude, c’est un délai plus long, de cinq ans qui devrait être appliqué. L’absence de « qualification » de la fraude induit donc le constat d’un indu réduit, lorsque celle-ci s’est prolongée plusieurs années.
-
 <!-- p. 190 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 191
 
@@ -4803,7 +4612,6 @@ Pour autant, il doit être possible d’établir un référentiel, qui offre d�
 
 <!-- p. 191 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 circulaire du 16 mars 2010, les comportements qui devaient être présumés frauduleux et donc sanctionnés à ce titre ; c’est le cas d’une omission de déclaration de ressources pendant plus de douze mois. Il restera à vérifier que les caisses locales appliquent ces critères, alors même que leurs pratiques actuelles restent inspirées par une qualification beaucoup plus restrictive, fondée sur les critères retenus par la jurisprudence pénale.
 
@@ -4824,7 +4632,6 @@ La sanction classique de la fraude reste la peine d’amende (correctionnelle). 
 Pour la branche maladie, la loi susvisée de 2004 a prévu une gamme de sanctions : avertissement, mise en garde, mise sous accord préalable, pénalités financières à l’encontre des fraudeurs mais aussi pour sanctionner les abus persistants (les deux notions n’étant pas distinguées dans les multiples cas qui peuvent justifier des pénalités). La loi de financement pour 2009 a assoupli les procédures préalables et renforcé le quantum des sanctions pouvant être prononcées.
 
 <!-- p. 192 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 193
 
@@ -4844,7 +4651,6 @@ On comprend que, selon les documents de synthèse établis par les caisses natio
 
 <!-- p. 193 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Il serait utile en outre qu’un tableau périodique (par exemple annuel) récapitule l’état d’avancement des différents textes d’application encore attendus et signale également les circulaires prises par chaque régime ou chaque branche pour informer les organismes de base et leur préciser les conditions de mise en œuvre. Un tel suivi d’ensemble n’existe pas à l’heure actuelle et la tutelle n’est pas informée de toutes les circulaires (ou « lettres réseau ») que les caisses nationales adressent aux caisses de base pour traduire les dispositions nationales.
 
@@ -4861,7 +4667,6 @@ Un répertoire national des bénéficiaires (RNB) a été constitué par la bran
 \183. La comparaison doit cependant être relativisée : en matière de fraudes aux prestations, on admet une asymétrie dans l’usage des informations. Les données recueillies par les organismes sociaux ne sont pas nécessairement portées à la connaissance des services de l’Etat, notamment pour ce qui concerne le contrôle de la régularité des séjours. 184. Fichier national des comptes bancaires et assimilés.
 
 <!-- p. 194 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 195
 
@@ -4881,7 +4686,6 @@ Ainsi, pour la branche famille, deux croisements sont opérationnels : les donn�
 
 <!-- p. 195 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 revenus liés au RSA, celles relatives à la résidence en France font l’objet d’un échange avec la DGFiP.
 
@@ -4898,7 +4702,6 @@ Au total, comme sur le plan juridique, des progrès évidents et importants ont 
 Ce même document permettrait également de faire un point périodique sur les échanges entre les organismes sociaux et la CNIL. Certes, ceux-ci se sont améliorés, notamment avec la désignation de correspondants dans les différentes branches et d’un référent au sein de la CNIL chargé des dossiers liés à la lutte contre la fraude. Pour autant, des progrès complémentaires paraissent envisageables, avec en particulier la nécessité d’une clarification aussi rapide que possible de la procédure dans laquelle le dossier s’inscrit. Cette question n’est pas neutre : dans
 
 <!-- p. 196 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 197
 
@@ -4918,7 +4721,6 @@ La priorité affichée à la lutte contre la fraude aux prestations s’est trad
 
 <!-- p. 197 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 En outre, chaque caisse nationale s’est dotée d’une structure spécialisée, chargée d’impulser des actions dans son réseau : limitée à une cellule au sein de la CNAVTS et de la CNAF, celle-ci compte plus de 30 agents spécialisés au sein de la CNAMTS.
 
@@ -4935,7 +4737,6 @@ Dans le domaine de la lutte contre les fraudes, les caisses nationales ont acqui
 De ce fait, les actions qu’elles ont déjà menées ont permis de surmonter divers obstacles, que l’on peut qualifier au sens large de culturels, d’ailleurs variables selon les branches, mais qui conduisaient à minimiser l’importance de la lutte contre les fraudes.
 
 <!-- p. 198 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 199
 
@@ -4953,7 +4754,6 @@ Un exemple peut être donné de l'absence de diffusion des « meilleures pratiqu
 
 <!-- p. 199 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### B – Des actions à diversifier pour la prévention des fraudes
 
@@ -4968,7 +4768,6 @@ De même, alors que l’analyse des fraudes détectées a mis en évidence la pa
 \189. Ainsi la CPAM de Nantes avait engagé au début des années 1990 des actions très médiatisées contre les fraudes des professionnels de santé. 190. Même si les efforts de détection accrus ont dans un premier temps pour effet paradoxal de révéler des erreurs jusque là invisibles. Dans un deuxième temps, ces actions doivent permettre de prévenir les erreurs et les fraudes.
 
 <!-- p. 200 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 201
 
@@ -4988,7 +4787,6 @@ Des observations voisines pourraient être faites pour les dépassements pour ex
 
 <!-- p. 201 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 2 – Des organisations hétérogènes et peu efficaces
 
@@ -5007,7 +4805,6 @@ Même accrus, les moyens disponibles pour détecter les fraudes restent lacunair
 Sans être aussi déterminant que la vérification à la source de la régularité des documents, le rapprochement des données statistiques issues des systèmes de gestion des prestations et de celles collectées par
 
 <!-- p. 202 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 203
 
@@ -5027,7 +4824,6 @@ Lorsque la dissuasion et la prévention ont échoué et que l’intention fraudu
 
 <!-- p. 203 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Il est encore tôt pour vérifier les progrès dans la récupération des sommes recouvrées ou la mise en place du système de pénalités administratives (cf. supra). Certains éléments paraissent cependant peu encourageants.
 
@@ -5042,7 +4838,6 @@ Quant aux procédures pénales, les éléments disponibles montrent leur faible 
 \192. Selon les responsables de la CNAVTS, une éventuelle « montée en charge » de cette forme de sanction est possible à partir de 2010, notamment avec le traitement des quelque 10 000 dossiers suspectés de fraudes, dans le cadre des départs pour carrières longues. 193. Le nombre global de pénalités notifiées passe de 1 566 à 2 457 entre 2008 et 2009, soit une hausse de plus de 56%. Cette hausse résulte principalement la politique mise en œuvre par la branche famille, qui a fait le choix de substituer de plus en plus souvent des sanctions administratives à de simples avertissements.
 
 <!-- p. 204 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX PRESTATIONS SOCIALES DANS LE REGIME GENERAL 205
 
@@ -5062,7 +4857,6 @@ Les administrations de tutelle doivent prioritairement achever les chantiers en 
 
 <!-- p. 205 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 -que l’on peut suivre dans toutes les branches l’évolution du taux de fraude estimé et l’impact du déploiement du contrôle interne par des analyses annuelles d’échantillons; - que l’on peut vérifier que la part des fraudes constatées continue de progresser et atteint des niveaux cohérents avec la fraude potentielle (ce n’est pas encore le cas) ; - enfin que la fraude sanctionnée est bien mesurable (ce qui suppose que les indus issus de fraudes soient partout bien distingués) et que les sanctions, à commencer par les pénalités, sont suffisamment appliquées, de manière à devenir plus dissuasives.
 
@@ -5077,7 +4871,6 @@ Les administrations de tutelle doivent prioritairement achever les chantiers en 
 \31. Simplifier les dispositions législatives relatives aux échanges de données entre administrations et organismes sociaux et construire un outil de suivi de la traduction en décrets, en circulaires ou en lettres réseau des dispositions législatives anti-fraudes.
 
 <!-- p. 206 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 207
 
@@ -5086,7 +4879,6 @@ Les administrations de tutelle doivent prioritairement achever les chantiers en 
 # Le fonctionnement des commissions de recours amiable dans les organismes de sécurité sociale
 
 <!-- p. 207 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 209
 
@@ -5106,7 +4898,6 @@ L’enquête de la Cour a permis de constater les défauts de fonctionnement de 
 
 <!-- p. 208 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### I - Le fonctionnement des CRA
 
@@ -5127,12 +4918,11 @@ L’activité des CRA du régime général197 et du RSI pour l’année 2008 est
 \196. La composition des CRA du régime agricole et du RSI répondent à des règles propres à ces régimes, qui ne sont pas détaillées ici. 197. Les décisions de la CRA de la CNAVTS pour l’Ile-de-France ont été réintégrées dans le tableau.
 
 <!-- p. 209 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 211
 
 <!-- tableau id=p209-t195 pages=209 -->
-Nombre total de décisions des CRA - 2008
+- **Titre** : Nombre total de décisions des CRA - 2008
 
 |  | CAF* | CPAM | CRAM et CNAVTS IdF | URSSAF | RSI | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5142,10 +4932,10 @@ Nombre total de décisions des CRA - 2008
 | Autres | 2 046 | 403 | 1 889 | 1 260 | 2 694 | 8 292 |
 | Total | 293 066 | 117 763 | 21 539 | 14 588 | 43 334 | 490 290 |
 
+- **Source** : Cour des comptes, d’après données DSS.
+
 *ne concerne que les prestations familiales
 <!-- /tableau -->
-
-Source :   Cour des comptes, d’après données DSS.
 
 La part des contestations de droits et des remises de dettes varie dans des proportions importantes d’une branche à l’autre : si les contestations de droits représentent 90 % des décisions des CRA des CPAM et 73 % de celles des CRAM (pour les retraites) et de la CNAVTS région Ile-de-France, elles ne représentent que 7 % des décisions des CRA des CAF. Enfin, les remises de majorations de retard représentent environ la moitié des décisions rendues par les CRA des URSSAF.
 
@@ -5159,7 +4949,6 @@ Le délai de traitement des réclamations par les CRA peut être conséquent : d
 
 <!-- p. 210 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Ces délais moyens doivent être interprétés avec précaution, les organismes ne les calculant pas tous de la même manière. En premier lieu, la date de la réclamation peut être difficile à établir lorsque celle-ci est formulée oralement, les textes ne précisant pas la forme que doit prendre la saisine. En second lieu, si le délai s’entend en principe comme la durée s’écoulant entre la réception de la réclamation par l’organisme et la notification de la décision de la CRA, il en va souvent autrement.
 
@@ -5176,7 +4965,6 @@ Dans la mesure où il semble délicat de mettre en cohérence le délai effectif
 \198. Article R. 142-6 du code de la sécurité sociale. 199 Alors que le délai moyen constaté était déjà de 82 jours.
 
 <!-- p. 211 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 213
 
@@ -5196,7 +4984,6 @@ Pour la branche maladie, le traitement des demandes incombe, selon les caisses p
 
 <!-- p. 212 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Pour la branche famille, les CRA traitent en pratique, sauf exception, de l’ensemble des demandes de remise de dettes, même si une part importante des demandes bénéficie d’un examen plus rapide sous forme de « listes ».
 
@@ -5221,7 +5008,6 @@ Au-delà de la question de principe, il est constaté que, faute d’encadrement
 \201. Pour les contestations de droit et les remises de majoration de retard, la question de l’anonymat ne se pose pas dans les mêmes termes.
 
 <!-- p. 213 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 215
 
@@ -5245,7 +5031,6 @@ Il faut à cet égard souligner que l’organisation prévue dans la convention 
 
 <!-- p. 214 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 rajoute un échelon supplémentaire203 et va à l’encontre d’une rationalisa-tion du traitement des dossiers, source d’économies d’échelle.
 
@@ -5256,7 +5041,7 @@ Comme il apparaît dans le tableau ci-après, le nombre de décisions favorables
 Décisions des CRA en matière de contestations de droit
 
 <!-- tableau id=p214-t333 pages=214 -->
-régime général 2008
+- **Titre** : régime général 2008
 
 |  | Contestations de droits | Décisions favorables | % d’accord |
 | --- | --- | --- | --- |
@@ -5265,9 +5050,9 @@ régime général 2008
 | CRAM et CNAVTS IdF | 15 751 | 6 505 | 41 % |
 | URSSAF | 6 570 | 2 262 | 34 % |
 | Total | 149 737 | 43 485 | 29 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### A – Des décisions favorables souvent contraires au droit
 
@@ -5280,7 +5065,6 @@ Même si la réglementation s’impose aux organismes de sécurité sociale et q
 \203. La COG Etat-ACOSS 2010/2013 prévoit la création d’URSSAF régionales et indique que « la représentation départementale des partenaires sociaux participera […] à l’instruction des recours amiables par un avis sur les dossiers du département transmis à la CRA régionale pour délibération ».
 
 <!-- p. 215 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 217
 
@@ -5308,7 +5092,6 @@ Or, le traitement des recours diffère selon les CRA. Sur 27 CAF interrogées au
 
 <!-- p. 216 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 -de 4 à 10 jours pour deux CRA ; - entre 10 jours et un mois, pour sept CRA ; - jusqu’à plus de deux mois pour une CRA.
 
@@ -5339,7 +5122,6 @@ Pour le régime général, il est prévu (article D. 323-2 du code de la sécuri
 \205. Voir le rapport sur la sécurité sociale de septembre 2009, pages 313 et 314.
 
 <!-- p. 217 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 219
 
@@ -5365,7 +5147,6 @@ Il en est résulté qu’entre le moment où cet arrêt a été rendu et celui o
 
 <!-- p. 218 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 b)  Le versement des prestations familiales au titre d’enfants étrangers entrés en France hors du cadre du regroupement familial
 
@@ -5384,7 +5165,6 @@ Comme toute décision des instances dirigeantes des organismes de sécurité soc
 \206. Article L. 512-2 du code de la sécurité sociale, suite à la loi du 19 décembre 2005. 207. Certes, cette décision concernait une affaire relevant d’une version de l’article L. 512-2 avant qu’il ne soit modifié à compter de 2006. De plus, le Conseil constitutionnel avait validé dans sa décision du 15 décembre 2005 sur la LFSS de 2006 la nouvelle rédaction de l’article L. 512-2, pour autant, le considérant précité, par sa généralité, semble écarter pour l’essentiel l’effet de ces nouvelles dispositions.
 
 <!-- p. 219 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 221
 
@@ -5395,7 +5175,7 @@ Ce contrôle de légalité, effectué jusqu’à fin 2009 par les DRASS, devait 
 Activité de la tutelle à l’égard des contestations de droits
 
 <!-- tableau id=p219-t273 pages=219 -->
-régime général 2008
+- **Titre** : régime général 2008
 
 |  | Estimation du nombre annuel d’annulations208 | Estimation du nombre annuel de suspensions | % d’annulations et de suspensions/décisions favorables |
 | --- | --- | --- | --- |
@@ -5404,9 +5184,9 @@ régime général 2008
 | CRAM et CNAVTS IdF | 3 | 6 | 0,1 % |
 | URSSAF | 34 | 9 | 1,9 % |
 | Total | 152 | 36 | 0,4 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Il n’en a rien été comme le montre le très faible nombre d’annulations ou de suspensions recensées (entre 0,4 et 1,9 %), indice d’une tutelle peu effective à l’égard des CRA.
 
@@ -5418,7 +5198,6 @@ La mission nationale de contrôle, créée au début de l’année 2010, a succ�
 
 <!-- p. 220 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### C – Les solutions à mettre en œuvre
 
@@ -5439,7 +5218,6 @@ Des exemples récents montrent la voie à suivre. Ainsi en matière de tickets r
 A l’évidence, le règlement de la situation des enfants étrangers entrés en France hors du cadre du regroupement familial, évoqué ci-dessus, implique également que le législateur ou l’autorité règlementaire
 
 <!-- p. 221 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 223
 
@@ -5461,7 +5239,6 @@ Pour maîtriser ce volume important de demandes, la plupart des caisses accorden
 
 <!-- p. 222 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### A – Des disparités importantes dans l’appréciation des ressources des demandeurs
 
@@ -5482,7 +5259,6 @@ La notion même de précarité donne lieu à des interprétations divergentes en
 Indépendamment du décompte du nombre de parts, deux types de quotients familiaux sont utilisés dans les CAF. Le quotient familial qualifié d’institutionnel, utilisé par la caisse nationale, correspond au rapport entre les revenus et le nombre de personnes du foyer (appréhendé à travers la notion de parts fiscales). Il est utilisé par une minorité de CAF, principalement celles de la région parisienne, mais la pondération variable des parts que ces CAF incluent dans ce quotient rend les 209. Article L 256-4 du code de la sécurité sociale.
 
 <!-- p. 223 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 225
 
@@ -5504,7 +5280,6 @@ Une majorité de caisses s’appuie sur des barèmes plus sophistiqués, proposa
 
 <!-- p. 224 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Dans plusieurs cas, les barèmes visent à adapter le taux de remise de manière à ce qu’il soit fonction de la capacité de remboursement de l’allocataire (CAF de Vannes notamment).
 
@@ -5525,7 +5300,6 @@ Un constat identique doit aussi être fait pour les CAF qui accordent des remise
 \211. En 2006, le revenu médian annuel disponible d’un ménage était de 27 150 €, soit 2 260 € par mois (source : INSEE, Les revenus et le patrimoine des ménages, édition 2009).
 
 <!-- p. 225 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 227
 
@@ -5549,7 +5323,6 @@ Cette condition étant remplie, il y aura lieu aussi de fixer, à des niveaux n�
 
 <!-- p. 226 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 que cette demande émane de l’intéressé ou qu’il y ait eu auto-saisine de la CRA sur le modèle de ce qui existe dans la branche retraite.
 
@@ -5572,7 +5345,6 @@ Le principe d’une application stricte du droit doit être réaffirmé, en cont
 \213. Plus un certain nombre d’indus dont l’origine est précisée : décès, erreur de la CAF…
 
 <!-- p. 227 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LE FONCTIONNEMENT DES COMMISSIONS DE RECOURS AMIABLE DANS LES ORGANISMES DE SECURITE SOCIALE 229
 
@@ -5595,7 +5367,6 @@ De la sorte, l’activité des CRA serait recentrée sur les dossiers à fort en
 \37. Fonder les remises de dette principalement sur le critère de précarité et, dans la branche famille, retenir un seul mode de calcul du quotient familial.
 
 <!-- p. 228 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 231
 
@@ -5604,7 +5375,6 @@ De la sorte, l’activité des CRA serait recentrée sur les dossiers à fort en
 # L’organisation de la protection sociale dans les industries électriques et gazières
 
 <!-- p. 229 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 233
 
@@ -5624,7 +5394,6 @@ L’organisation de la protection sociale dans les IEG repose sur des dispositif
 
 <!-- p. 230 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### A – Les prestations en nature d’assurance maladie - maternité
 
@@ -5653,7 +5422,6 @@ Contrairement à tous les autres régimes de sécurité sociale, le financement 
 En effet, le régime complémentaire a été réformé en 2005 afin de prévenir une obligation pour les entreprises des IEG de provisionner des engagements implicites à l’égard des pensionnés et de leurs ayants droit,
 
 <!-- p. 231 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 235
 
@@ -5675,7 +5443,6 @@ Cette modalité permettrait en outre de remédier à des ruptures d’égalité 
 
 <!-- p. 232 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 2 – L’organisation de la gestion du régime spécial
 
@@ -5696,7 +5463,6 @@ Cependant, l’organisation de la gestion des prestations en nature maladie-mate
 \216. Au sein des institutions sociales du personnel des IEG, les CMCAS gèrent les activités sociales de proximité. Sauf exception (action sociale), ces activités s’apparentent aux activités sociales et culturelles des comités d’entreprise.
 
 <!-- p. 233 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 237
 
@@ -5707,7 +5473,7 @@ S’agissant des prestations du régime spécial de sécurité sociale, le statu
 Quelle que soit l’interprétation à retenir des dispositions statutaires, les conventions entre la CNAMTS, la CPAM 92 et la CAMIEG dessinent une organisation complexe (voir tableau ci-après), dans laquelle la CAMIEG effectue ou concourt aux tâches de gestion des prestations du régime général (RG) et, inversement, la CPAM 92 à celles relatives aux prestations du régime complémentaire des IEG (RC). En particulier, la CAMIEG gère les bénéficiaires des prestations des deux régimes, tandis que la CPAM 92 en assure la liquidation.
 
 <!-- tableau id=p233-t450 pages=233 -->
-Répartition des tâches de gestion CAMIEG / CPAM 92
+- **Titre** : Répartition des tâches de gestion CAMIEG / CPAM 92
 
 |  | Processus |  |  | Régime |  | CAMIEG |  | CPAM 92 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5727,14 +5493,12 @@ Répartition des tâches de gestion CAMIEG / CPAM 92
 | ›› X |  | Mission effectuée par la CPAM 92 pour le compte de la CAMIEG |  |  |  |  |  |  |
 | › | X | Mission effectuée par la CAMIEG pour le compte du régime général |  |  |  |  |  |  |
 
-* La CAMIEG assure l'accueil téléphonique des assurés pour ce qui concerne la gestion de leurs droits. La CPAM assure l'accueil téléphonique des professionnels de santé ainsi que des assurés pour les questions relatives à la liquidation des droits.
+- **Note** : * La CAMIEG assure l'accueil téléphonique des assurés pour ce qui concerne la gestion de leurs droits. La CPAM assure l'accueil téléphonique des professionnels de santé ainsi que des assurés pour les questions relatives à la liquidation des droits.
+- **Source** : Cour des comptes
 <!-- /tableau -->
-
-Source :   Cour des comptes
 
 <!-- p. 234 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Malgré les économies de frais de gestion précédemment évoquées, les charges de fonctionnement du régime spécial demeurent excessives. Certes, elles s’élèvent en 2008 à 3,7 % du montant total des charges de prestations de base et complémentaires, ce qui peut paraître limité. Cependant, 60 % des charges de gestion administrative sont localisées à la CAMIEG alors que le régime complémentaire, qui constitue sa raison d’être, représente seulement 30 % des charges de prestations.
 
@@ -5755,7 +5519,6 @@ Sauf exception 217, les prestations familiales de droit commun (50 M€ en 2009)
 \217. Prime d’accueil au jeune enfant (PAJE) et aides personnelles au logement. 218. Cette délégation a été retirée à La Poste en 2004, puis à l’Etat et à France Telecom en 2005.
 
 <!-- p. 235 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 239
 
@@ -5775,7 +5538,6 @@ L’organisation est également complexe pour les revenus de remplacement, notam
 
 <!-- p. 236 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 1 – Les pensions de retraite
 
@@ -5792,7 +5554,6 @@ Afin de déconsolider une part prépondérante des engagements de retraite des b
 \219. Cette qualité emporte la possibilité d’affecter à la CNIEG des impositions de toute nature, en l’espèce la CTA (voir infra). 220. S’agissant des pensions de réversion, seules sont prises en compte au titre de l’adossement les prestations liquidées au 31 décembre 2004 dont les titulaires remplissent les conditions des régimes de droit commun.
 
 <!-- p. 237 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 241
 
@@ -5818,7 +5579,6 @@ Des modalités distinctes ont été retenues pour l’application de ce principe
 
 <!-- p. 238 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 -les conventions d’adossement avec les régimes complémentaires ARRCO et AGIRC ont pratiqué des abattements sur le montant des droits repris par ces derniers.
 
@@ -5839,7 +5599,6 @@ S’agissant de la protection complémentaire, celle-ci était jusqu’à récem
 \223. Les employeurs s’engagent à consacrer une contribution globale égale a minima à 1 % des rémunérations principales annuelles. Il revient à la négociation collective d’entreprise d’arrêter la contribution patronale et sa répartition et de décider de la compléter par une contribution salariale.
 
 <!-- p. 239 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 243
 
@@ -5865,7 +5624,6 @@ En fonction de leur objet, les cotisations sociales dans les IEG sont assises su
 
 <!-- p. 240 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 -une assiette instaurée en 1996224, qui déroge également, quoique dans une moindre mesure, à l’assiette de droit commun de l’article L. 242-1 du CSS : le statut national du personnel des IEG prévoit son application aux cotisations d’assurance maladie, maternité et d’accidents du travail du régime général recouvrées par les URSSAF ; - l’assiette de droit commun de l’article L 242-1 du CSS : cette assiette est uniquement utilisée pour déterminer les cotisations sociales à la charge des employeurs des IEG dans le cadre de l’adossement aux régimes de droit commun du financement des prestations d’assurance vieillesse du régime spécial des IEG225.
 
@@ -5884,7 +5642,6 @@ Les cotisations famille ne faisant l’objet d’aucun contrôle, aucune juridic
 \224. A la suite de l’annulation par le Conseil d’Etat, pour incompétence de ses auteurs, d’un arrêté de 1960 qui prévoyait l’application de l’assiette du régime spécial. 225. Les cotisations au titre de l’adossement sont établies sur la base de l’assiette du régime spécial des IEG. Cependant, la CNIEG doit aux régimes de droit commun des cotisations d’un montant identique à celui qui résulterait de l’affiliation des assurés des IEG à ces derniers. Afin de retrouver le rendement des cotisations des régimes de droit commun, des taux majorés sont donc appliqués à l’assiette du régime spécial.
 
 <!-- p. 241 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 245
 
@@ -5904,7 +5661,6 @@ Si le taux de cotisation permettant d’assurer la neutralité financière des r
 
 <!-- p. 242 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Or, le montant effectivement versé par les employeurs des IEG au titre des cotisations d’assurance maladie-maternité, des cotisations d’accident du travail et de la contribution de solidarité autonomie s’élève au total à 588 M€ pour cette même année 2008.
 
@@ -5919,7 +5675,6 @@ En définitive, l’existence d’un avantage important en faveur des employeurs
 \228. Jusqu’en 2009, était déclarée une somme forfaitaire portée sur le bulletin de paie des agents, qui correspondait à l’évaluation fiscale de cet avantage en nature. Or, cette évaluation ne tenait pas compte de la consommation réelle des agents et du prix de vente facturé à la clientèle et donc de l’avantage réellement consenti.
 
 <!-- p. 243 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 247
 
@@ -5943,7 +5698,6 @@ Certains employeurs contestent les redressements pour des motifs de procédure. 
 
 <!-- p. 244 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 résultats des contrôles délégués par la CNIEG avaient été demandées à la tutelle, mais ne sont pas intervenues. Les contestations en cours rendent incertaine l’effectivité des redressements notifiés par les URSSAF.
 
@@ -5966,7 +5720,6 @@ La contribution négative de l’adossement aux résultats de la branche retrait
 \231. Ce qui est le cas avec la CTA (voir I. C. 1. supra).
 
 <!-- p. 245 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 249
 
@@ -5974,10 +5727,8 @@ Contribution de l’adossement IEG aux résultats d’exploitation de la
 
 branche retraite du régime général
 
-###### En M€
-
 <!-- tableau id=p245-t212 pages=245 -->
-En M€
+- **Titre** : En M€
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -5991,9 +5742,9 @@ En M€
 | › Equivalents pensions (droits propres) | 23 | 76 | 144 | 211 | 287 |
 | › (2) Total | 1 377 | 1 404 | 1 444 | 1 477 | 1 509 |
 | › (3)=(1)-(2) Contribution aux résultats | -225 | -218 | -247 | -262 | -260 |
-<!-- /tableau -->
 
-Source :   Comptes de la branche retraite
+- **Source** : Comptes de la branche retraite
+<!-- /tableau -->
 
 A fin 2009, le montant cumulé des contributions négatives de l’adossement IEG aux résultats d’exploitation de la branche retraite s’élève à -1 213 M€ (dont -953 M€ à fin 2008). Cette situation contraste avec celle des régimes complémentaires ARRCO et AGIRC, qui dégagent chaque année des soldes positifs de leurs relations financières avec les IEG (667 M€ en cumul à fin 2009).
 
@@ -6009,7 +5760,6 @@ La contribution négative de l’adossement aux résultats de la branche retrait
 
 <!-- p. 246 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 a)  L’évaluation de la soulte
 
@@ -6024,7 +5774,6 @@ S’agissant du régime général, le rapport de charges prévisionnel était d�
 \232. Ces 25 années sont considérées comme la limite temporelle des possibilités de prévision. L’Etat avait d’abord proposé une période de 20 ans, ce qui aurait réduit le montant de la soulte d’environ 1 Md€. 233. Conformément au souhait de l’Etat, le salaire de référence retenu est égal à 100 % du plafond de la sécurité sociale. La CNAVTS avait proposé un taux de 95 %.
 
 <!-- p. 247 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 251
 
@@ -6042,7 +5791,6 @@ En effet, la LFSS pour 2005 a fait du FRR, et non de la branche retraite, le bé
 
 <!-- p. 248 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 au FRR ; or, le déficit prévisionnel de la branche retraite pour 2005 était inférieur à la fraction de la soulte versée au FRR236.
 
@@ -6063,7 +5811,6 @@ De manière spécifique, l’absence de neutralité actuarielle de l’adossemen
 \25. Le déficit effectif s’est établi à -1 881 M€.
 
 <!-- p. 249 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 253
 
@@ -6091,7 +5838,6 @@ Certes, comme le soulignent l’Etat et les employeurs des IEG, la mise en œuvr
 
 <!-- p. 250 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Cependant, comme il a été souligné, la neutralité actuarielle de l’adossement n’est pas assurée pour la branche retraite du régime général en raison d’erreurs initiales de prévision (voir 2. a) supra).
 
@@ -6112,7 +5858,6 @@ A cette fin, la convention d’adossement CNAVTS-CNIEG-ACOSS de 2005 approuvée 
 La LFSS pour 2007 a fourni un fondement juridique approprié au refinancement partiel du FSV par la branche famille. En revanche, la différence de nature entre l’adossement et une intégration financière au
 
 <!-- p. 251 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 255
 
@@ -6136,7 +5881,6 @@ En revanche, il n’existe pas de contrainte juridique à l’équilibre de la s
 
 <!-- p. 252 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 part annuelle de la fraction de 60 % de la soulte versée à la CNAVTS) et, plus encore, de l’incidence de l’évolution de la population (incidence de l’âge de départ en retraite et de l’espérance de vie) et du montant moyen des droits (incidence de la carrière) des nouveaux pensionnés sur les droits spécifiques acquis au 31 décembre 2004 au titre des activités régulées (transport et distribution).
 
@@ -6153,7 +5897,6 @@ A court terme, une augmentation des taux de CTA apparaît inéluctable afin de r
 Cependant, l’augmentation des taux de la CTA devrait s’accompagner d’une clarification, par la CNIEG et les principaux 239. En 2010, la CNIEG est autorisée à emprunter jusqu’à 1,25 Md€ afin de couvrir en cours d’année les besoins de trésorerie liés à ses différents compartiments financiers.
 
 <!-- p. 253 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’ORGANISATION DE LA PROTECTION SOCIALE DANS LES INDUSTRIES ELECTRIQUES ET GAZIERES 257
 
@@ -6171,7 +5914,6 @@ Depuis le début des années 2000, les simplifications qui ont été apportées 
 
 <!-- p. 254 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -6190,14 +5932,12 @@ Depuis le début des années 2000, les simplifications qui ont été apportées 
 \44. Assurer l’équilibre financier de la CNIEG par une augmentation de ses ressources et par une réforme des droits spécifiques.
 
 <!-- p. 255 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 # TROISIEME PARTIE
 
 # LA GESTION DES RISQUES
 
 <!-- p. 256 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 261
 
@@ -6206,7 +5946,6 @@ Depuis le début des années 2000, les simplifications qui ont été apportées 
 # La situation financière des hôpitaux publics
 
 <!-- p. 257 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6224,7 +5963,6 @@ Au-delà des constats relatifs à la situation financière actuelle des hôpitau
 
 <!-- p. 258 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### I - Des difficultés financières concentrées mais mal mesurées
 
@@ -6243,7 +5981,6 @@ Dans le même champ T2A, les EPS déficitaires étaient un peu plus nombreux que
 \244. CHU-CHR, AP-HP et hôpitaux généraux (CHG), en excluant centres hospitaliers psychiatriques, hôpitaux locaux et syndicats interhospitaliers.
 
 <!-- p. 259 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6263,7 +6000,6 @@ Si les établissements déficitaires sont nombreux, l’essentiel du déficit p�
 
 <!-- p. 260 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Havre, Belfort-Montbéliard, Le Mans, le ratio se situe aux alentours de 3 %. Autant de réalités que le chiffre moyen agrégé (environ -1,5 %) ne laissait pas soupçonner.
 
@@ -6278,7 +6014,6 @@ La CAF nette des remboursements d’emprunts est dans bien des sites très insuf
 La conséquence de cette insuffisance a été, pendant la période 2006-2008, une forte montée de l’endettement (l’encours est passé de 13,29 Md€ à 18,96 Md€) et des prélèvements très fréquents sur les fonds de roulement. Dans les CHU, notamment, ces prélèvements ont dû compenser une insuffisance globale de la ressource de 276 M€ par rapport aux emplois (dans les CH, il a fallu prélever 74 M€). Le phénomène a du reste obligé à consacrer une partie des emprunts nouveaux de 2008 à la reconstitution partielle des fonds de roulement.
 
 <!-- p. 261 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6300,7 +6035,6 @@ Mais l’enquête a montré, dans de nombreux hôpitaux, une situation nettement
 
 <!-- p. 262 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Le lien est d’ailleurs souvent clairement établi avec les tensions budgétaires. Le ratio « reports sur charges totales » dépassait 1 % à Senlis, Lannion et Verdun, par exemple, et même 3 % en 2008 au CH Sud-Francilien où les reports de charges ont été massifs. Cette pratique n’a donc pas disparu. Il est impératif que les ministères de tutelle veillent à ce qu’elle ne prospère pas de nouveau dans les années à venir.
 
@@ -6319,7 +6053,6 @@ Le rythme choisi pour les amortissements est parfois très opportuniste et fonct
 \249. RPA 2009, deuxième partie, p. 314.
 
 <!-- p. 263 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6341,12 +6074,11 @@ Sur la partie de l’échantillon concernée, les retraitements aboutissent à u
 
 <!-- p. 264 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les résultats retraités
 
 <!-- tableau id=p264-t201 pages=264 -->
-En M€
+- **Titre** : En M€
 
 | EPS | Résultat comptable | Résultat retraité* |
 | --- | --- | --- |
@@ -6357,10 +6089,10 @@ En M€
 | CH Rodez | \+1,92 | -7,96 |
 | CH de Senlis | - 2,80 | -4,57 |
 
+- **Source** : Contrôles des CRC.
+
 *au sens de l'article D. 6143-40 du CSP
 <!-- /tableau -->
-
-Source :   Contrôles des CRC.
 
 Pour poursuivre le raisonnement et à des fins informatives, un retraitement supplémentaire a été effectué. Il consiste à soustraire du résultat comptable le montant des aides exceptionnelles accordées pour limiter les déficits251. Cette analyse a pu être faite pour l’échantillon de l’enquête et elle aboutit naturellement à une aggravation de tous les constats issus du premier retraitement : le déficit global est alors supérieur de plus des deux tiers au résultat comptable.
 
@@ -6373,7 +6105,6 @@ Deux constats peuvent ainsi être faits même s’il n’est pas possible d’ex
 \251. Pour autant qu’on puisse toujours bien cerner la fonction effective des aides, ce qui n’est pas toujours aisé. Ce travail ne porte plus sur la fiabilité des comptes, mais vise à cerner la performance de l’activité proprement dite des établissements. 252. Il l’est d’autant plus que les excédents comptables officiels sont plus minces et basculent plus aisément dans le négatif sous l’effet d’un retraitement.
 
 <!-- p. 265 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6397,7 +6128,6 @@ Il est cependant délicat d’apprécier l’efficacité globale du dispositif e
 
 <!-- p. 266 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 croissance de l’ONDAM fait l’objet de divers ajustements, « rebasages » et corrections de périmètres. Surtout, la capacité à respecter l’objectif voté est encore incomplète. Comme l’a montré le RALFSS 2009, elle n’a pas été parfaite en 2008 et le dépassement de 2009 sur les hôpitaux est actuellement évalué à 0,9 %. Pour autant, une évolution sensible de la dépense d’assurance maladie ne se traduit pas nécessairement par l’amélioration du résultat des hôpitaux : moins de 60 M€ d’amélioration en 2009 pour un accroissement de la dépense supérieur à 1,5 Md€.
 
@@ -6412,7 +6142,6 @@ Le financement par dotation globale avait permis à beaucoup d’établissements
 Même si la cartographie des résultats est un peu brouillée par divers mécanismes compensatoires (cf. infra), on constate que les hôpitaux historiquement « sur-dotés » constituent l’essentiel des établissements déficitaires. Ils se rencontrent prioritairement dans certaines régions, elles aussi globalement sur-dotées (exemple Provence Alpes Côte d’Azur). Mais les inégalités historiques existent aussi à l’intérieur des régions. Ces EPS sont représentatifs de la difficulté qu’il y
 
 <!-- p. 267 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6434,7 +6163,6 @@ Le déploiement de la T2A dans les établissements pratiquant la MCO s’est fai
 
 <!-- p. 268 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les établissements jadis sur-dotés, censés se préparer à une baisse progressive de leurs recettes, ont ainsi vu en 2008 leurs recettes T2A affectées d’un coefficient supérieur à 1, calculé sur la base de l’activité de 2006255. Le mécanisme inverse s’applique aux établissements jadis sous-dotés. Chaque année, l’ARH puis l’ARS fixera le taux moyen régional de convergence des coefficients de transition, de manière à ce que tous les établissements se voient appliquer les mêmes tarifs en 2012 au plus tard.
 
@@ -6443,7 +6171,7 @@ Ces dispositifs (progressivité de l’application de la T2A puis coefficients d
 Effets de la convergence intra-sectorielle sur les EPS
 
 <!-- tableau id=p268-t348 pages=268 -->
-En M€
+- **Titre** : En M€
 
 |  |  | Effet de la convergence 2009 | Impact de la convergence de 2010 à 2012 |
 | --- | --- | --- | --- |
@@ -6452,16 +6180,15 @@ En M€
 |  | somme des gains | 50,5 | 167,9 |
 | dont CHU/CHR (sauf AP/HP) | somme des pertes | -89,1 | -293,8 |
 | AP-HP | perte | -40,9 | -81,8 |
-<!-- /tableau -->
 
-Source :   Données ATIH
+- **Source** : Données ATIH
+<!-- /tableau -->
 
 La baisse de recettes enregistrée par les hôpitaux sur-dotés signifie que ceux d’entre eux qui sont entrés déficitaires dans la période verront leurs perspectives s’assombrir d’ici 2012 ou, en d’autres termes, qu’ils devront accélérer leur retour à l’équilibre alors même que leur activité peut stagner. L’AP-HM, par exemple, était déficitaire de 58,4 M€ en 2008, malgré un surcroît (ou atténuation de la baisse théorique) de recettes dû à un coefficient de transition de 1,0666 (37 M€). En 2009, le coefficient est passé à 1,0444, ce qui a généré un manque à gagner de plus de 12 M€. Le CHU de Caen, dont la baisse de recettes a été atténuée en 2008 de l’équivalent de la moitié de son déficit final, est dans un cas de figure analogue. A l’AP-HP, l’atténuation a approché 130 M€ car le coefficient de transition établi à 1,053 était le plus fort des CHU-CHR, après Marseille et Pointe-à-Pitre.
 
 \255. Activité majorée de 1,7 % pour tenir compte des évolutions intervenues dans l’intervalle. Ce coefficient a été appliqué aux tarifs de l’exercice 2008 de manière à disposer du même montant de recettes que celui qui aurait été attribué dans le dispositif antérieur.
 
 <!-- p. 269 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6483,7 +6210,6 @@ Ce dernier trait explique en partie les écarts entre établissements : en 2007,
 
 <!-- p. 270 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Un lien apparaît, au cas par cas, entre l’évolution des MIGAC et la situation financière des établissements, alors même qu’une majorité des MIGAC est censée être la rémunération objective de missions impossibles ou difficiles à tarifer dans les GHS. Toutefois, de gros établissements attribuent aux approximations présidant au mode de calcul et d’attribution des MIGAC une part notable de leurs pertes (exemple Lens, Bordeaux, Lons-le-Saunier, Arras, Corbeil). A l’inverse, certains comme Caen en 2007 y ont sans doute gagné.
 
@@ -6502,7 +6228,6 @@ De ce fait, a priori, les CHU devraient être favorisés par la V11 qui valorise
 \258. Cf. RALFSS 2009, chapitre VII, p.173 et suivantes.
 
 <!-- p. 271 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6524,7 +6249,6 @@ L’enquête sur le terrain a confirmé que tous les investissements n’ont pas
 
 <!-- p. 272 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les CHU, s’ils ne sont certes pas tous dans la situation de celui de Nancy, se sont fortement endettés pour financer une politique d’investissement très dynamique. Alors qu’ils concentrent les déficits d’exploitation, malgré une activité soutenue pour beaucoup d’entre eux, ils ne parviennent pas à équilibrer les charges nouvelles résultant de cette stratégie.
 
@@ -6539,7 +6263,6 @@ La vague d’investissement, qui répondait à un réel besoin, paraît cependan
 Le niveau atteint par l’endettement est très préoccupant dans certains CHU importants (Nancy, AP-HM, Nice). Il pourrait le devenir dans d’autres si leurs déficits s’accroissent et s’ils s’endettent encore ; une spirale déficitaire peut rapidement s’amorcer. En tout état de cause, la situation va empirer pour ceux qui vont voir débuter la période de remboursement d’emprunts lourds ou de loyers de baux emphytéotiques
 
 <!-- p. 273 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6557,7 +6280,6 @@ La dette des établissements comprend parfois des emprunts à risques et notamme
 
 <!-- p. 274 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ont encore été contractés en 2009 (à Arras), alors que l’attention avait déjà été publiquement attirée sur les inconvénients de cette pratique261. On peut craindre de vrais sinistres à court ou moyen terme, avec des échéances à taux d’intérêt élevé qui semblent inéluctables. L’expertise suffisante ne paraît pas être disponible dans les EPS ni au sein de leur tutelle.
 
@@ -6572,7 +6294,6 @@ Dans la recherche des causes des écarts, il convient donc d’examiner l’évo
 \261. Notamment dans le rapport public annuel 2009 de la Cour. 262. L’excellente notation accordée à l’opération par une agence ainsi que le taux obtenu du marché laissent entendre que les investisseurs ont, à défaut d’une garantie que l’Etat ne pouvait pas donner sans disposition législative, implicitement considéré que celui-ci ne laisserait pas un EPS faillir à ses engagements.
 
 <!-- p. 275 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6596,7 +6317,6 @@ Or, lorsque l’activité baisse, il est inévitable que les charges ne suivent 
 
 <!-- p. 276 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 b)  Evolution des composantes de l’activité
 
@@ -6611,7 +6331,6 @@ Le recours à l’activité de chirurgie et d’anesthésie ambulatoires était 
 L’enquête a confirmé la hausse continue du recours aux urgences et l’importance du recrutement des patients par cette voie, qui est un facteur de coûts supplémentaires et de perturbation pour l’activité des blocs, mais aussi un signe d’insuffisant ancrage local susceptible d’alimenter l’activité programmée. Le taux moyen d’hospitalisation de patients régionaux aux urgences est de 25 %, mais de 35 % à Arras, par exemple.
 
 <!-- p. 277 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6635,7 +6354,6 @@ Il se pourrait cependant que l’année 2009 marque, si l’on en croit les rés
 
 <!-- p. 278 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 seraient amplifiés par la modernisation des systèmes d’information hospitaliers.
 
@@ -6652,7 +6370,6 @@ D’autre part, après le paiement par l’assurance maladie, il arrive assez so
 La réforme de 2003 instaurant la T2A prévoyait la mise en place en 2006 d’une facturation directe et individuelle à l’assurance maladie, à l’instar du système en vigueur pour les cliniques privées. Cette modernisation serait de nature à résoudre une bonne part des problèmes évoqués ci-dessus. Sa réalisation a été continûment reportée, notamment à
 
 <!-- p. 279 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6676,7 +6393,6 @@ Rapportées aux recettes d’exploitation, elles pèsent de façon croissante à
 
 <!-- p. 280 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les données nationales, notamment celles du comité d’évaluation de la T2A (de septembre 2009) font état d’une évolution des charges de personnel fluctuant entre +3 % et +5 % par an entre 2003 et 2007, évolution plus rapide que celle des produits pour 2007.
 
@@ -6693,7 +6409,6 @@ Certains établissements ont mis en œuvre une politique d’avancement avantage
 Entre 2006 et 2008, la progression des effectifs non médicaux a persisté, bien qu’inférieure à 5 % dans les deux tiers des établissements. Les CDD, en particulier, ont sensiblement augmenté. Il faut dire que
 
 <!-- p. 281 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6717,7 +6432,6 @@ La logique même de la réforme hospitalière, depuis 2003, est fondée sur l’
 
 <!-- p. 282 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 1 – La réactivité des établissements
 
@@ -6732,7 +6446,6 @@ Les ARH avaient la responsabilité, pendant la période sous revue, de suivre la
 Lorsque la situation des EPS s’est dégradée, l’enquête a montré que l’intervention des ARH avait souvent été rapide, notamment pour que soient engagées des procédures de retour à l’équilibre. Face à elles, cependant, elles n’ont pas toujours trouvé des responsables d’établissement très disposés à passer à l’acte et il leur est arrivé de devoir renoncer, au moins temporairement. Il leur est également arrivé, comme avec le CH de Saint-Hilaire du Harcouët, celui du Havre ou celui de Laval, d’avoir elles-mêmes un temps de retard par rapport à la dégradation des comptes.
 
 <!-- p. 283 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6750,7 +6463,6 @@ La DGOS suivait, à la fin de 2009, 238 établissements engagés dans une procé
 
 <!-- p. 284 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 -les résultats sont en général hors de proportion avec les enjeux financiers. Souvent les objectifs des plans et contrats n’ont été que partiellement atteints lorsque la mesure en était possible (malgré des exceptions positives comme Montpellier). Mais même lorsqu’ils l’ont été dans une proportion honorable, comme à Montpellier, cela n’a pas été suffisant, en général, pour permettre aux établissements de poursuivre leur développement sur une base assainie. Il faut d’ailleurs signaler qu’à l’AP-HP le plan dit « Equilibre » s’est soldé en 2007 par un accroissement des effectifs en ETP.
 
@@ -6763,7 +6475,6 @@ Toutes les aides « exceptionnelles » versées ne passent pas par les procédur
 Néanmoins, l’examen au cas par cas révèle un trait commun derrière cette diversité. Ces aides ont pour objet essentiel d’atténuer les tensions budgétaires et de réduire les déficits et pour effet, plus spécifiquement, de compenser la réduction des recettes induite par la mise en œuvre de la T2A ou ses corollaires. Elles œuvrent essentiellement dans le court terme. Mais la T2A et une partie des AC peuvent s’avérer dès lors antithétiques, du moins si la T2A est censée révéler des écarts pour inciter à la réforme. De ce point de vue, la croissance des AC pose question. Pour la DGOS, le phénomène est sous contrôle et n’est que provisoire. On pourrait cependant objecter qu’il ne pourra cesser que si la situation s’améliore suffisamment, ce qui suppose peut-être que la T2A, entre autres, produise tous ses effets de rationalisation. Sur le terrain, en revanche, il n’est pas démontré que tous les établissements aient réalisé que l’assistance n’aurait qu’un temps.
 
 <!-- p. 285 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA SITUATION FINANCIERE DES HOPITAUX PUBLICS
 
@@ -6785,7 +6496,6 @@ La seconde question, que le thème de la résorption du déficit ne permet pas d
 
 <!-- p. 286 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -6800,7 +6510,6 @@ La seconde question, que le thème de la résorption du déficit ne permet pas d
 \48. Renforcer le suivi exercé par les agences régionales de santé sur la situation financière et l’exécution des CREF / PREF des établissements de leur ressort.
 
 <!-- p. 287 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 293
 
@@ -6809,7 +6518,6 @@ La seconde question, que le thème de la résorption du déficit ne permet pas d
 # La politique d’équipement en imagerie médicale
 
 <!-- p. 288 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -6829,7 +6537,6 @@ Or la Cour constate que ce régime d’autorisation ne permet pas de répondre a
 
 <!-- p. 289 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### I - Un régime d’autorisation insuffisant pour répondre aux enjeux de santé publique
 
@@ -6852,7 +6559,6 @@ Une amélioration de la qualité des soins et aussi parfois des économies peuve
 \265. Le terme scanner et le sigle IRM désignent tout à la fois l’équipement et l’acte médical réalisé par son intermédiaire. 266. Jusqu’en 2005, le régime d’autorisation par appareil s’appliquait par exemple aux appareils de dialyse, aux appareils de circulation extra-corporelle ou aux appareils de radiothérapie. Aujourd'hui, outre l’imagerie médicale, seule donne lieu à autorisation d’équipement, selon la procédure prévue à l’article L. 6122-1 du code de la santé publique, l’implantation de caissons hyperbares et des cyclotrons médicaux.
 
 <!-- p. 290 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -6876,7 +6582,6 @@ Corrélativement, le suivi des dépenses d’imagerie médicale réalisé par la
 
 <!-- p. 291 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### B – Des résultats décevants du point de vue sanitaire
 
@@ -6897,7 +6602,6 @@ Le résultat est une implantation en 2008 d’un IRM pour 456 nouveaux cas de ca
 \267. Cf. La mise en œuvre du plan cancer – Cour des comptes juin 2008 sur les équipements financés lors du plan 2003-2007 et sur les retards dans leur mise en œuvre effective.
 
 <!-- p. 292 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -6923,7 +6627,6 @@ A l’Assistance publique-Hôpitaux de Paris, le nombre annuel d’actes d’IRM
 
 <!-- p. 293 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Etant donné les écarts constatés, quelles que soient les données étudiées, un suivi plus systématique de la productivité de chaque appareil devrait être entrepris au niveau régional.
 
@@ -6946,7 +6649,6 @@ b)  L’accident vasculaire cérébral
 L’accident vasculaire cérébral (AVC) est la première cause de handicap acquis de l’adulte et la troisième cause de mortalité en France.
 
 <!-- p. 294 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -6968,7 +6670,6 @@ Aucun outil ne permet actuellement de suivre l’évolution de cet indicateur de
 
 <!-- p. 295 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 2008) que le nombre de machines installées (+25 % sur la même période) et l’accroissement du nombre d’appareils ne se traduit pas forcément par une réduction des délais d’accès.
 
@@ -6989,7 +6690,6 @@ L’ensemble des actes externes des hôpitaux, qui sont répertoriés dans un sy
 \270. Y compris dans le secteur privé des médecins hospitaliers.
 
 <!-- p. 296 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -7019,7 +6719,6 @@ L’assurance maladie applique pour le paiement des forfaits techniques un barè
 
 <!-- p. 297 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 s’élève à 159 €, ce qui correspond à une activité de 8 000 actes par an, 70 % des appareils réalisant entre 4 500 et 8 000 actes par an et 30 % des appareils réalisant plus de 8 000 actes.
 
@@ -7036,7 +6735,6 @@ La marge importante dégagée par les radiologues sur les forfaits techniques d�
 \273. La HAS n’a pas chiffré les coûts pour une activité supérieure car « en raison d’une durée minimale d’examen de l’ordre de 30 minutes, la réalisation de 7 000 examens par an sur une IRM est un maximum qui ne peut être dépassé ».
 
 <!-- p. 298 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -7058,7 +6756,6 @@ En moyenne, un cabinet disposant d’un IRM qui prend en charge près de trois p
 
 <!-- p. 299 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Dès lors, le montant des honoraires, constant quel que soit l’acte réalisé en IRM, devrait faire l’objet d’une différenciation en fonction de la lourdeur et de la durée de l’acte technique réalisé, sous réserve qu’une telle mesure soit accompagnée de contrôles ciblés. Par ailleurs, pour une même indication, les protocoles et donc les durées d’examen peuvent varier d’un radiologue à l’autre. Un mécanisme de financement incitatif aux meilleures pratiques devrait être recherché. Enfin, une baisse du taux horaire devrait conduire à un rapprochement avec les autres spécialités médicales.
 
@@ -7069,7 +6766,6 @@ Le dispositif de tarification rend l’acte d’imagerie en coupe si onéreux po
 De ce fait, le nombre assez restreint d’autorisations délivrées pour les IRM a conduit à privilégier, de façon quasi-exclusive, l’installation d’appareils haut de gamme et polyvalents pouvant être utilisés dans toutes les indications et susceptibles de faire un grand nombre d’actes par an. Ces appareils sont les plus coûteux à l’achat et en fonctionnement.
 
 <!-- p. 300 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -7091,7 +6787,6 @@ Au contraire, si le patient est hospitalisé dans un établissement privé à bu
 
 <!-- p. 301 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Dans le secteur privé, tout acte réalisé est une source de recette, il n’est pris aucun risque de dépassement d’un forfait tout compris. Si on ajoute à cet avantage celui d’une rémunération à l’acte généreusement calculée, il n’est pas illogique que les demandes d’autorisations du secteur libéral se développent, d’autant que le nombre limité des machines installées protège de la concurrence et garantit un volume d’affaires conséquent.
 
@@ -7110,7 +6805,6 @@ Les plateaux techniques permettant une imagerie d’urgence de qualité nécessi
 En effet, la part des radiologues travaillant à l’hôpital public est très variable. S’ils sont 36 % dans le Limousin, ils sont à peine 20 % en
 
 <!-- p. 302 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -7130,7 +6824,6 @@ Ce principe devrait à lui seul être garant de la qualité de la prise en charg
 
 <!-- p. 303 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Le dispositif réglementaire existant permettrait d’exclure du remboursement les actes obsolètes. Or la révision de la nomenclature de 2005 n’a pas été suffisamment accompagnée d’une réflexion sur la pertinence des actes. Dès lors, des actes réputés inutiles par la Haute autorité de santé (HAS) sont remboursés par l’assurance maladie et donc fréquemment pratiqués.
 
@@ -7141,7 +6834,6 @@ Entre 2006 et 2009, à la demande de l’UNCAM, la HAS a également produit un c
 La tarification mériterait donc d’être « remédicalisée ». Des actes inutiles et même nocifs pour les patients exposés aux rayonnements, ne devraient pas représenter une charge pour la collectivité. Tous les cas de non-indications définis par la HAS devraient être déremboursés. Le guide de bon usage des actes d’imagerie, en cours de mise à jour, devrait, dans les indications les plus courantes, permettre de définir les actes médicalement justifiés relevant de la prise en charge par l’assurance maladie. A cette occasion, la CNAMTS étudie l’intégration d’indications précises dans la nomenclature CCAM afin de conditionner la prise en 275. Elaborée dans le cadre de la transposition de la directive EURATOM 97/43 en vue de réduire toute exposition inutile des patients aux rayonnements ionisants. 276. Dans la nomenclature : « radiographies du crâne et/ou du massif facial ».
 
 <!-- p. 304 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -7165,7 +6857,6 @@ La recherche sur la maladie d’Alzheimer est orientée sur les modalités d’u
 
 <!-- p. 305 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 et la prise en charge de ces malades, il est probable que l’on retardera d’autant l’autorisation d’un TEP dans les mêmes indications. La détermination des objectifs quantifiés par appareil orientera donc durablement le développement respectif des différentes techniques.
 
@@ -7182,7 +6873,6 @@ L’essentiel des indications de la TEP concerne la cancérologie. Le plan cance
 \278. Egalement couramment appelés PET-scan.
 
 <!-- p. 306 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -7200,7 +6890,6 @@ Toutefois, il reste à définir plus précisément la place de la téléradiolog
 
 <!-- p. 307 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 services de radiologie voisins pendant les gardes, doit-elle permettre de se dispenser de radiologues dans l’hôpital pour faire fonctionner un scanner ou un appareil d’IRM ? A titre d’exemple, le centre hospitalier de Saint-Amand-Montrond recourt aux services d’une société de téléradiologie située à Monaco pour l’interprétation des scanners. En fonction de la réponse à cette question, le régime des autorisations devra être profondément repensé.
 
@@ -7219,7 +6908,6 @@ L’offre d’imagerie doit donc mieux se structurer entre :
 Une structuration de l’offre supposerait de quantifier les besoins respectifs dans chaque type de plateaux, et notamment de définir de manière indicative les besoins en plateaux de proximité (en ville) dont la densité dépend de la seule initiative des radiologues libéraux.
 
 <!-- p. 308 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LA POLITIQUE D’EQUIPEMENT EN IMAGERIE MEDICALE
 
@@ -7241,7 +6929,6 @@ Une révision des montants des forfaits techniques et des honoraires et la remé
 
 <!-- p. 309 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -7252,7 +6939,6 @@ Une révision des montants des forfaits techniques et des honoraires et la remé
 \50. Assurer au sein de la DGOS une veille technologique et les arbitrages nécessaires en vue de préciser et de mettre à jour à intervalles réguliers les grands axes de la politique d’imagerie afin d’orienter et de coordonner les déclinaisons régionales de la mise en œuvre de cette politique.
 
 <!-- p. 310 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 317
 
@@ -7261,7 +6947,6 @@ Une révision des montants des forfaits techniques et des honoraires et la remé
 # Les soins dentaires
 
 <!-- p. 311 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 319
 
@@ -7283,7 +6968,6 @@ Plus généralement, les enjeux sanitaires paraissent insuffisamment affirmés, 
 
 <!-- p. 312 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### A – L’accès aux soins
 
@@ -7300,7 +6984,6 @@ En 2003, la DREES a étudié plusieurs scenarii de projection démographique282,
 \280. En 2008, 91,5 % des chirurgiens-dentistes actifs exerçaient à titre libéral et 8,5 % à titre salarié. Seuls 4 % des praticiens libéraux ont une activité salariée en parallèle. Malgré une progression du salariat, cette profession de santé reste une de celles où il est le plus limité. 281. Source : Manual of dental practice, 2004 (comité de liaison dentaire de l’UE). 282. Etudes et résultats n° 595, septembre 2007 : La démographie des chirurgiens-dentistes à l’horizon de 2030, un exercice de projection au niveau national.
 
 <!-- p. 313 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 321
 
@@ -7318,7 +7001,6 @@ L’analyse des besoins en soins est difficile et les éléments d’appréciati
 
 <!-- p. 314 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 En sens inverse, l’amélioration de l’état de santé bucco-dentaire de la population287, en particulier des plus jeunes, devrait limiter le recours aux soins dans les années à venir. Le nombre de dents cariées, absentes ou obturées (indice CAO) a fortement reculé chez les enfants de 12 ans, passant de 4,2 en 1987 à 1,9 à la fin des années 1990 puis à 1,2 en 2006288. En outre, une denture plus saine et mieux entretenue pourrait avoir peu à subir les effets du vieillissement et ce, jusqu’à un âge avancé. Enfin, les soins auxquels on doit avoir recours en vieillissant sont plus chers et moins bien remboursés, ce qui en limite la demande.
 
@@ -7331,7 +7013,6 @@ Le « remplacement un pour un » ou la préservation du tissu des cabinets exist
 \287. Cette tendance quasi-générale au sein de l’OCDE est à mettre essentiellement sur le compte de l’amélioration des conditions de vie, de l’hygiène bucco-dentaire, de la fluoration des dentifrices et du sel alimentaire. Pour sa part, la corrélation entre l’indice CAO et la densité de chirurgiens-dentistes paraît faible. 288. « L’état de santé de la population en France », rapport 2007 de l’OCDE.. 289. En 2010, malgré plusieurs augmentations successives, le nombre d’étudiants en 1ère année d’odontologie atteint 108 à Lille-II, pour l’ensemble des régions Nord-Pas-de-Calais et Picardie (5,9 millions d’habitants), soit à peu près autant qu’aux facultés de Nice et Aix-Marseille-II réunies (109), alors que la région PACA compte 4,9 millions d’habitants et se caractérise par une densité en chirurgiens-dentistes plus de deux fois supérieure. 290 . C’est notamment le cas de la région Centre, sous-dotée. Sur 31 centres hospitaliers universitaires et régionaux, 21 possèdent un service d’odontologie dont 15 reliés à des UFR d’odontologie.
 
 <!-- p. 315 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 323
 
@@ -7351,7 +7032,6 @@ La réflexion sur ce sujet devrait intégrer trois autres pans, d’importance i
 
 <!-- p. 316 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 comme la traduction d’un souci de « garantir la forme libérale de l’exercice de la chirurgie dentaire ». Cette dernière est pourtant très largement majoritaire, en dépit de l’existence, par ailleurs, de centres de soins mutualistes et territoriaux. L’engagement pris par l’assurance-maladie, qui n’a d’ailleurs pas eu pour contrepartie des contraintes réelles pour les professionnels, peut apparaître contestable au regard des difficultés d’accès aux soins de certaines catégories de la population en difficulté et/ou dans certaines zones. A tout le moins, l’assurance maladie ne devait pas s’interdire d’optimiser la répartition territoriale de ses centres de soins dentaires sous réserve d’avoir mis en place les conditions d’une gestion financière équilibrée de ces structures ; - les assistant(e)s dentaires : en l’absence en France de la profession d’« hygiéniste » qui existe dans de nombreux Etats étrangers, les assistant(e)s dentaires pourraient voir leur champ d’activités élargi, d’une part, à certains soins parmi les plus simples comme les détartrages, afin que les praticiens puissent se consacrer aux traitements les plus lourds, d’autre part, à des tâches de suivi bucco-dentaire, en particulier dans des institutions : écoles (cf infra), institutions accueillant des personnes handicapées, maisons de retraite, établissements pénitentiaires… Les chirurgiens-dentistes interviendraient dans un second temps, si les cas détectés le nécessitaient.
 
@@ -7364,7 +7044,6 @@ Les inégalités demeurent importantes dans le domaine de la santé bucco-dentai
 [^293]: 293 . Les implants dentaires, en particulier, s’imposent de plus en plus car, contrairement aux bridges, ils permettent d’épargner les dents adjacentes. 294. Questions d’économie de la santé n° 132, IRDES, mai 2008.
 
 <!-- p. 317 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 325
 
@@ -7382,7 +7061,6 @@ Le fonds CMU a commandé au DIES une étude par testing sur ce sujet, basée sur
 
 <!-- p. 318 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 hospitaliers compétents. Un nouveau testing, commandé à l’IRDES par le fonds CMU et réalisé à Paris à la fin de l’année 2008, confirme ces différents constats et met de plus en évidence une corrélation positive entre ce taux de refus et le revenu moyen par habitant selon les arrondissements.
 
@@ -7399,7 +7077,6 @@ La prévention a longtemps relevé pour l’essentiel de la profession dentaire 
 \297. Voir le rapport sur l’évaluation de la loi CMU de juillet 2009. 298. Cf. RALFSS de 2006.
 
 <!-- p. 319 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 327
 
@@ -7417,7 +7094,6 @@ Ceci plaide en faveur d’un examen aussi systématique que possible visant à i
 
 <!-- p. 320 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 être envisagé, au sein des établissements scolaires, en particulier dans ceux qui sont situés dans les zones les plus défavorisées, un examen par des professionnels mobilisés pour la circonstance et dotés de moyens adaptés, plutôt que de simples actions d’information et de sensibilisation.
 
@@ -7436,7 +7112,6 @@ Au 31 décembre 2008, l’assurance maladie employait 293 chirurgiens-dentistes 
 La diminution des cibles et des moyens de contrôle de l’assurance maladie paraît cohérente avec son désengagement financier de ce secteur (cf. infra). Dans une vision essentiellement assurantielle, la légitimité du
 
 <!-- p. 321 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 329
 
@@ -7456,7 +7131,6 @@ La qualité et la sécurité des soins reposent aussi sur les conditions d’emp
 
 <!-- p. 322 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Plusieurs études ont été diligentées sur ce sujet, notamment une enquête nationale réalisée par IPSOS en 2007. Concordant avec des études régionales, elle montre que les pratiques des chirurgiens-dentistes en matière d’hygiène et de stérilisation, si elles se sont améliorées ces dernières années, présentent encore des points faibles301.
 
@@ -7469,7 +7143,6 @@ Comme pour les soins médicaux, la négociation tarifaire est de la compétence 
 \300. Une étude demandée par la DGS à l’institut de veille sanitaire a permis de quantifier certains risques d’infection virale liés aux soins dentaires. L’absence de stérilisation des porte-instruments rotatifs après chaque patient pourrait être notamment à l’origine de 200 cas d’hépatite B par an. Ce total ne s’explique pas par un risque important lors de chaque acte mais par la fréquence de ces soins. 301. 12 % des chirurgiens-dentistes interrogés ne se lavent pas systématiquement les mains entre deux patients ; 11% ne mettent pas de gants ; 13 % ne portent pas de masque ; 17 % des praticiens n’ont pas d’autoclave ; 59 % ne stérilisent pas les turbines et contre-angles ; 70 % ne connaissent pas le guide de la DGS sur ce sujet. 302. Une mission de l’IGAS demandée par la ministre de la santé va s’attacher aux questions du champ et du niveau de leurs compétences et mesurer l’impact juridique et financier d’un changement de statut.
 
 <!-- p. 323 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 331
 
@@ -7486,7 +7159,7 @@ La DREES estime les dépenses totales de soins dentaires sur la base des donnée
 Estimation des dépenses totales de soins dentaires en 2008
 
 <!-- tableau id=p323-t404 pages=323 -->
-En M€
+- **Titre** : En M€
 
 | SNIR (métropole) | 8 212 - honoraires remboursés : 4 015 - dépassements : 4 197 |
 | --- | --- |
@@ -7498,10 +7171,10 @@ En M€
 | Centres de santé | 366 |
 | Dépenses totales | 9 651 |
 
+- **Source** : DREES
+
 *passage de dates de remboursement en dates de soins et autres ajustements
 <!-- /tableau -->
-
-Source :  DREES
 
 Cette estimation soulève toutefois un certain nombre d’interrogations. L’application d’un coefficient de +9,3 %, calculé par comparaison entre les données fiscales et les résultats du SNIR sur la période 1995-1997, rendait compte jusqu’en 2004 d’une partie des honoraires non-remboursables que le SNIR ne retraçait pas.
 
@@ -7509,7 +7182,6 @@ Avant 2004 en effet, selon la CNAMTS, les caisses saisissaient les informations 
 
 <!-- p. 324 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 En conclusion, on peut donc considérer que le SNIR comprenait une grande partie de ces honoraires jusqu’en 2004, mais normalement plus aucun depuis. Comme les précautions n’ont pas été prises pour éviter une rupture de série, les évaluations actuelles les sous-estiment donc, ainsi que le total des dépenses de soins dentaires. Ce coefficient d’ajustement n’est plus adapté par construction, puisqu’il avait pour fonction de prendre en compte une partie, mais non la totalité des actes non-remboursables. En outre, il convient de souligner que la progression, a priori rapide, du nombre d’actes hors nomenclature, notamment du fait de la diffusion des techniques d’implantologie, par ailleurs plus onéreuses304, joue également dans le sens d’une sous-évaluation.
 
@@ -7522,7 +7194,6 @@ Pour 2007, les revenus libéraux des chirurgiens-dentistes, nets de charges prof
 \303. A l’article 7, précisant que le chirurgien-dentiste inscrit la totalité du montant perçu sur la feuille de soins; à l’article 21, spécifiant notamment qu’en cas d'acte hors nomenclature, le chirurgien-dentiste inscrit le montant des honoraires perçus en indiquant "HN" ; à l’article 24 dressant la liste des faits pouvant donner lieu à sanction. 304 . La revue de la MGEN, « Valeurs mutualistes », dans son n° 263 de novembre/décembre 2009 donne une fourchette de prix de 1 200 à 1 500 € pour la pose de l’implant (non remboursée par la sécurité sociale) et de 800 à 1 500 € pour la couronne fixée sur celui-ci (remboursable). 305. En 2006, les charges représentaient 62,6 % de leurs honoraires nets de débours et de rétrocessions, contre 46,7 % pour l’ensemble des médecins. Ce taux de charges augmente puisqu’il n’était que 57,6 % en 1993. Cette augmentation recouvre le renforcement des exigences sanitaires en matière d’hygiène et d’asepsie et la sophistication des techniques. DREES, Etudes et résultats n° 686 d’avril 2009.
 
 <!-- p. 325 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 333
 
@@ -7542,7 +7213,6 @@ Cette nomenclature (NGAP) date de 1972 mais est aujourd’hui toujours en vigueu
 
 <!-- p. 326 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Certains d’entre eux, pourtant devenus d’usage courant, comme on l’a vu, ne sont toujours pas entrés dans la nomenclature et demeurent non-remboursables pour l’essentiel. D’autres, bien que fréquents, n’ont été inscrits à la nomenclature que tardivement, comme les inlays-core ou plus récemment les couronnes entièrement en céramique, dites « céramo-céramiques » (à la suite d’une décision de l’UNCAM de novembre 2009).
 
@@ -7557,7 +7227,6 @@ Par exemple, les chirurgiens-dentistes peuvent requalifier des actes remboursabl
 Selon la convention dentaire de 2006, la mise en place de la classification commune des actes médicaux (CCAM) constituait un objectif à atteindre dans les deux ou trois prochaines années. Elle
 
 <!-- p. 327 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 335
 
@@ -7573,7 +7242,6 @@ En tout état de cause, une nouvelle nomenclature s’impose, plus adaptée, à 
 
 <!-- p. 328 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Naturellement, comme indiqué plus haut, il importe que cette rénovation s’étende au champ des actes non-remboursables. Sur les 333 libellés d’actes techniques contenus dans le référentiel d’odontologie de la CCAM, 123 correspondent à des actes non inscrits à la NGAP. Or ces actes ne sont maintenant plus des exceptions, seulement justifiées par des considérations de confort et d’esthétique, mais souvent des solutions à envisager en première intention.
 
@@ -7590,7 +7258,6 @@ Aux termes de l’article L. 722-1 du code de la sécurité sociale les professi
 Se pose, dés lors, la question des actes non-remboursables, c’est-à-dire essentiellement hors nomenclature. En droit, la question est de savoir
 
 <!-- p. 329 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 337
 
@@ -7604,10 +7271,9 @@ De ce fait, une circulaire conjointe de l’ACOSS et de la CNAMTS du 14 juin 200
 
 <!-- p. 330 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p330-t202 pages=330 -->
-Taux de cotisation d’assurance maladie applicables aux revenus des chirurgiens-dentistes
+- **Titre** : Taux de cotisation d’assurance maladie applicables aux revenus des chirurgiens-dentistes
 
 | Régime des PAMC – revenus tirés d’actes remboursables hors dépassements | Assiette › Régime des PAMC – revenus tirés d’actes remboursables hors dépassements | 9,81% - 9,7%* = 0,11% | Taux › 9,81% - 9,7%* = 0,11% |
 | --- | --- | --- | --- |
@@ -7616,10 +7282,10 @@ Taux de cotisation d’assurance maladie applicables aux revenus des chirurgiens
 | › RSI - en-deçà de 5 plafonds SS (173 100 euros) |  |  | 5,9% |
 | › RSI - au-delà de 5 plafonds SS |  |  | 0% |
 
+- **Source** : Cour des comptes
+
 *taux de prise en charge de ces cotisations par l’assurance maladie dans le cadre du régime des PAMC.
 <!-- /tableau -->
-
-Source :   Cour des comptes
 
 b)   Les conséquences et les solutions envisageables
 
@@ -7632,7 +7298,6 @@ A supposer que, dans certains cas, les praticiens n’omettent pas purement et s
 \308. Cette situation apparaît d’autant plus anormale que certains praticiens choisissent de se spécialiser en implantologie et parodontologie et perçoivent l’essentiel de leurs honoraires au titre d’actes hors nomenclature. Soit ils ne s’acquittent pas de cotisations d’assurance maladie sur ces derniers, soit ils bénéficient d’une prise en charge indue dans des proportions potentiellement importantes.
 
 <!-- p. 331 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 339
 
@@ -7654,7 +7319,6 @@ En premier lieu, cette revalorisation n’a pas privilégié les soins conservat
 
 <!-- p. 332 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 extractions elles-mêmes (+60 %). L’UNOCAM a d’ailleurs vivement critiqué ce choix.
 
@@ -7671,7 +7335,6 @@ Imaginer que la revalorisation des soins conservateurs allait s’accompagner sp
 \310. C’est le cas des inlay-core (ou « faux moignons » qui précèdent fréquemment la pose des couronnes puisqu’ils servent à la reconstitution de la dent nécessaire au scellement de ces couronnes) et des couronnes métalliques (qui représentent 37 % des couronnes).
 
 <!-- p. 333 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 341
 
@@ -7691,10 +7354,9 @@ Pour une couronne cotée SPR50, la lettre-clef valant 2,15 €, le tarif convent
 
 <!-- p. 334 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p334-t190 pages=334 -->
-Tarifs et remboursement des prothèses dentaires: quelques exemples
+- **Titre** : Tarifs et remboursement des prothèses dentaires: quelques exemples
 
 | Prothèse dentaire | Base du remboursement | Taux de remboursement | Montant remboursé | Prix moyen du prothésiste | Prix moyen du praticien |
 | --- | --- | --- | --- | --- | --- |
@@ -7704,9 +7366,9 @@ Tarifs et remboursement des prothèses dentaires: quelques exemples
 | › Appareil dentaire (1 à 3 dents) | 64,50€ | 70% | 45,15€ | x | x |
 | › Appareil dentaire complet (14 dents) | 182,50€ | 70% | 127,75€ | 130 à 230€ | 760 à 1 520€ |
 | › Bridge de trois éléments (deux dents piliers+un élément intermédiaire pour remplacer une dent absente) | 279,50€ | 70% | 195,65€ | 345€ (céramique) | 1 600 à 2 290€ (céramique) |
-<!-- /tableau -->
 
-Source :  note du HCAAM sur les dispositifs médicaux de mai 2008.
+- **Source** : note du HCAAM sur les dispositifs médicaux de mai 2008.
+<!-- /tableau -->
 
 Par-delà ces moyennes, les honoraires afférents aux soins prothétiques sont très variables. Ils dépendent de la qualité des matériaux (céramique ou seulement nickel-chrome et titane) et de la difficulté relative de la tâche, mais aussi de la notoriété du chirurgien-dentiste, du quartier où il exerce, du niveau de revenu du patient (d’où des tarifs élevés à Paris, Nice et quelques autres grandes villes) et, fréquemment, du niveau de couverture que lui assure son assurance maladie complémentaire. Il est presque de règle que le praticien s’informe de celle-ci, de sorte que cette couverture complémentaire contribue de facto à tirer les prix à la hausse et bénéficie en bonne part au prestataire de soins. C’est la raison pour laquelle les organismes complémentaires plaident en faveur d’une plus grande transparence dans la tarification de ces services, mettent en place des plates-formes d’information et s’efforcent parfois par le biais d’accords avec les professionnels de promouvoir des formes de parcours de soins et de tarifs opposables.
 
@@ -7715,7 +7377,6 @@ Par-delà ces moyennes, les honoraires afférents aux soins prothétiques sont t
 Il est fait état depuis un certain nombre d’années d’une augmentation des importations de prothèses. Leur développement s’explique par un différentiel de coût. Ainsi, le prix d’une couronne céramo-métallique facturé par un laboratoire français revient entre 120 € et 140 € contre 40 € à l’importation. Il ne semble pas exister aujourd’hui
 
 <!-- p. 335 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 343
 
@@ -7733,10 +7394,9 @@ Le niveau des prix français est souvent présenté comme élevé. En la matièr
 
 <!-- p. 336 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p336-t190 pages=336 -->
-Prix relatifs de certains soins prothétiques en 1998
+- **Titre** : Prix relatifs de certains soins prothétiques en 1998
 
 |  | Allemagne | France | Danemark | Pays-Bas |
 | --- | --- | --- | --- | --- |
@@ -7744,9 +7404,9 @@ Prix relatifs de certains soins prothétiques en 1998
 | Couronne céramique | 100 | 199 | 178 | 100 |
 | Bridge 3 éléments, métal/résine | 100 | 278 | 264 | 144 |
 | Bridge 3 éléments, céramique/métal | 100 | 177 | 158 | 81 |
-<!-- /tableau -->
 
-Source :  Federaal Kenniscentrum voor de Gezondheidszorg, KCE reports vol. 10 B, 2005
+- **Source** : Federaal Kenniscentrum voor de Gezondheidszorg, KCE reports vol. 10 B, 2005
+<!-- /tableau -->
 
 Dans ce contexte, poser la question du niveau du prix des prothèses dans notre pays en procédant à une comparaison internationale qui ne se limiterait pas aux tarifs conventionnels314 apparaît primordial. Les tarifs de remboursement prévus dans le cas des bénéficiaires de la CMUC pourraient aussi être pris pour référence. Ceux-ci sont en effet censés avoir été calculés sur la base de coûts et de rémunérations jugés normaux et ont connu une augmentation importante en 2006. Aujourd’hui, ces forfaits applicables, deux à trois fois supérieurs aux tarifs conventionnels, n’en restent pas moins sensiblement inférieurs aux prix de marché.
 
@@ -7761,7 +7421,6 @@ Pourtant, une meilleure information ne peut qu’avoir des effets positifs. Un c
 \314. C’est-à-dire à la base de remboursement, comme c’est le cas pour l’étude précédemment citée de la CNAMTS.
 
 <!-- p. 337 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 345
 
@@ -7779,7 +7438,6 @@ La question posée à cet égard consiste donc à savoir s’il convient :
 
 <!-- p. 338 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### E – Quelle nouvelle répartition des responsabilités entre financeurs ?
 
@@ -7794,7 +7452,6 @@ En particulier, les soins prothétiques ne sont pris en charge qu’à hauteur d
 \317. Dans un arrêt de mars 2010, la Cour de Cassation a ainsi rappelé qu’en vertu de l’article L. 112-1 du Code de la mutualité, les mutuelles et leurs unions ne peuvent instaurer de différences dans le niveau des prestations qu’elles servent qu’en fonction des cotisations payées ou de la situation de famille des intéressés. Ceci interdit notamment d’offrir un meilleur remboursement en cas de consultation d’un professionnel ayant adhéré à un protocole. En revanche, il semblerait qu’une telle différenciation ne contrevienne pas au principe d’égalité. 318 . Par ailleurs, la Cour a constaté que les exonérations fiscales et sociales consenties aux contrats collectifs d’entreprise (dont le coût est estimé à quelque 5 Md€) induisent, elles aussi, des inégalités de traitement, entre grandes et petites entreprises et donc entre salariés (cf. RALFSS 2008).
 
 <!-- p. 339 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 347
 
@@ -7810,7 +7467,6 @@ Cette situation explique que les organismes complémentaires s’investissent de
 
 <!-- p. 340 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 2 – La réflexion sur le partage entre assurance maladie obligatoire et complémentaire.
 
@@ -7825,7 +7481,6 @@ Redéfinir le partage des financements et responsabilités sera nécessairement 
 \320. Parmi les hypothèses les plus usuelles d’application possible de ce principe, on peut citer l’optique, le thermalisme ou encore les médicaments remboursés à 35 %.
 
 <!-- p. 341 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES SOINS DENTAIRES 349
 
@@ -7841,7 +7496,6 @@ Une politique globale des soins dentaires fait défaut. Aucune stratégie explic
 
 <!-- p. 342 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -7862,7 +7516,6 @@ Une politique globale des soins dentaires fait défaut. Aucune stratégie explic
 \58. Modifier le code de la mutualité pour rendre possible la différenciation des remboursements par les organismes complémentaires selon que les professionnels consultés font partie ou non des réseaux qu’ils promeuvent.
 
 <!-- p. 343 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 351
 
@@ -7871,7 +7524,6 @@ Une politique globale des soins dentaires fait défaut. Aucune stratégie explic
 # Décotes et surcotes dans les pensions de retraite
 
 <!-- p. 344 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 353
 
@@ -7887,7 +7539,6 @@ Poursuivant son analyse des effets de la réforme des retraites initiée en 2003
 
 <!-- p. 345 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### I - Une réglementation évolutive, aux effets différenciés
 
@@ -7904,7 +7555,6 @@ Deuxièmement, les avantages liés à la poursuite d’une activité étaient mo
 \323. Depuis l’ordonnance n° 82-270 du 26 mars 1982 le « taux plein » peut être obtenu soit par la validation d’une durée d’assurance déterminée, soit par l’atteinte d’un âge donné (65 ans). Pour les assurés du régime général qui ne peuvent prétendre à ce taux, s’applique un coefficient de minoration au calcul de la pension : la décote. Son effet s’ajoute à celui de la diminution du taux de liquidation, qui résulte elle aussi d’une durée d’assurance validée en deçà de la durée entraînant l’obtention du taux plein. 324. Le plus petit des deux résultats est retenu pour le calcul du nombre de trimestres à prendre en compte pour l’application de la décote. 325. De tels départs entraînaient une diminution du taux d’annuité si la durée de service validée ne permettait pas d’atteindre le pourcentage maximum de pension. Mais aucun coefficient d’abattement (« décote ») n’était appliqué.
 
 <!-- p. 346 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 355
 
@@ -7922,7 +7572,6 @@ En 2003, la réforme des décotes et l’institution de surcotes constituaient l
 
 <!-- p. 347 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 décote329 (à terme identique à la limite d’âge du corps, à partir de 2020) ; - la création immédiate d’une surcote, dans tous les régimes330, au taux de 0,75 % par trimestre cotisé au-delà de 60 ans et de la durée d’assurance requise pour l’obtention du taux plein.
 
@@ -7939,14 +7588,13 @@ Deux ans plus tard, l’article 89 de la LFSS pour 2009 augmentait à nouveau le
 \329. L’existence d’un âge d’annulation de la décote dans les régimes de la fonction publique s’explique par l’absence de dispositions permettant l’obtention du pourcentage maximum de pension dans ces régimes du fait de l’âge du fonctionnaire à la radiation des cadres. S’y substitue donc un âge limite d’application de la décote. 330. Dans les régimes de fonctionnaires et les autres régimes spéciaux, la surcote est plafonnée à 20 trimestres, contrairement aux autres régimes. 331. Dans les régimes de professions libérales (CNAVPL, CNBF), le taux de surcote est demeuré inchangé depuis 2004, soit 0,75 % par trimestre.
 
 <!-- p. 348 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 357
 
 Le tableau ci-dessous récapitule les taux applicables et les évolutions observées, à chaque fois motivées par une volonté d’accroître les incitations au prolongement de l’activité professionnelle.
 
 <!-- tableau id=p348-t240 pages=348 -->
-Évolution du taux de surcote par trimestre
+- **Titre** : Évolution du taux de surcote par trimestre
 
 |  | Régime général et régimes alignés › De 1 à 4 trimestres | Régime général et régimes alignés › A partir de 5 trimestres | Régime général et régimes alignés › A partir de 65 ans | Régimes de la fonction publique |
 | --- | --- | --- | --- | --- |
@@ -7954,9 +7602,9 @@ Le tableau ci-dessous récapitule les taux applicables et les évolutions observ
 | › 2004-2006 |  | 0,75 % |  | 0,75 % |
 | › 2007-2008 | 0,75 % | 1 % | 1,25 % | 0,75 % |
 | › Depuis le 1er janvier 2009 |  | 1,25 % |  | 1,25 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes, à partir de la réglementation en vigueur
+- **Source** : Cour des comptes, à partir de la réglementation en vigueur
+<!-- /tableau -->
 
 a)  L’inflexion de 2006
 
@@ -7972,7 +7620,6 @@ Au départ, comme en témoignent les travaux préparatoires que la Cour a pu con
 
 <!-- p. 349 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 données de référence pour ce qui concerne la surcote333. En 2006, la saisine par le Premier ministre du Conseil d’orientation des retraites (COR) quant à l’opportunité d’aménager le barème des surcotes et aux conditions d’articulation d’une telle réforme avec la réglementation applicable à d’autres mécanismes relevant de l’objectif de « libre-choix » a eu pour principal mérite de permettre la réalisation d’études et d’évaluations, faisant en sorte que des arbitrages ont pu être rendus dans des circonstances éclairées.
 
@@ -7985,7 +7632,6 @@ Enfin, même si l’entreprise d’évaluation ex ante est délicate, la tutelle
 [^333]: 333 . La mesure étant inexistante avant 2004, il est par construction difficile d’anticiper précisément les effets de son institution sur les comportements des assurés.
 
 <!-- p. 350 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 359
 
@@ -8003,12 +7649,11 @@ Les écarts de taux moyen de décote entre régimes et surtout de distribution d
 
 <!-- p. 351 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les décotes dans les flux de nouveaux pensionnés 2005-2009 au régime
 
 <!-- tableau id=p351-t202 pages=351 -->
-général et dans la fonction publique de l’Etat
+- **Titre** : général et dans la fonction publique de l’Etat
 
 |  |  | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8037,7 +7682,6 @@ Enfin, des estimations réalisées par la CNAVTS à la demande de la Cour sur le
 \337. Cette proportion s’explique vraisemblablement par le fait que le bénéfice du minimum contributif est conditionné par l’obtention du taux plein.
 
 <!-- p. 352 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 361
 
@@ -8055,14 +7699,13 @@ Les évolutions décrites dans le tableau ci-dessous s’expliquent également n
 
 <!-- p. 353 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 également expliquer une partie de l’augmentation observée entre 2008 et 2009, dans la mesure où le départ en retraite de certains assurés en situation de surcote a pu être anticipé en raison de la dégradation de la situation de l’emploi.
 
 Les surcotes dans les flux de nouveaux pensionnés 2005-2009 au régime
 
 <!-- tableau id=p353-t260 pages=353 -->
-général et dans la fonction publique de l’Etat
+- **Titre** : général et dans la fonction publique de l’Etat
 
 |  |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8075,11 +7718,10 @@ général et dans la fonction publique de l’Etat
 |  | Part de surcotants dans les nouveaux pensionnés de l’année | n.d. | n.d. | 4 % | 5 % | 6 % | 7 % |
 | › FPE - active | Montant mensuel moyen de la surcote | n.d. | n.d.. | 95,8 € | 103,2 € | 117,4 € | 145,1 € |
 | › | Âge moyen à la radiation des cadres | n.d. | n.d. | 61,7 | 61,7 | 61,7 | 61,9 |
+
+- **Lecture** : Les différences de montant moyen de la majoration correspondant à la surcote s’expliquent en partie par les différences de structure entre régimes, les régimes de la fonction publique étant intégrés.
+- **Source** : Cour des comptes, à partir de données CNAVTS et DGFiP (SRE).
 <!-- /tableau -->
-
-Note de lecture : Les différences de montant moyen de la majoration correspondant à la surcote s’expliquent en partie par les différences de structure entre régimes, les régimes de la fonction publique étant intégrés.
-
-Source :  Cour des comptes, à partir de données CNAVTS et DGFiP (SRE).
 
 En 2009, les surcotes appliquées aux nouveaux pensionnés du régime général étaient pour moitié de courte durée (1-4 trimestres) et pour 30 % environ de longue durée (plus de 10 trimestres)339.
 
@@ -8088,7 +7730,6 @@ La distribution des durées prises en compte pour le calcul de la surcote appara
 \339. A l’opposé, celles appliquées aux nouveaux pensionnés de la fonction publique d’Etat étaient pour l’essentiel de courte durée (entre 1 et 8 trimestres). 340. Annexe A au rapport du CAE « Pour des retraites choisies et progressives », 2000, p. 106.
 
 <!-- p. 354 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 363
 
@@ -8186,7 +7827,6 @@ Hormis ce suivi, la réforme des décotes et l’institution de surcotes sont vi
 
 <!-- p. 355 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 existent deux ensembles d’indicateurs, relatifs d’une part à la proportion de liquidations se faisant avec décote, relevant de l’objectif d’« offrir une plus grande liberté de choix quant à l’âge du départ en retraite » et d’autre part à la proportion de liquidations se faisant avec surcote et au gain moyen sur la pension correspondant à l’application des surcotes. Ce deuxième ensemble d’indicateurs contribue au même objectif de libre-choix et est de plus associé à l’objectif d’« accroître l’emploi des salariés âgés ».
 
@@ -8199,7 +7839,6 @@ Ainsi, tant les cibles quantitatives imparties à la surcote que l’optique d�
 La notion de neutralité actuarielle est centrale pour l’analyse de dispositifs tels que les décotes et surcotes 342 . N’ayant pu prendre connaissance de travaux de l’administration qui confronteraient les barèmes actuellement en vigueur à ce principe de neutralité actuarielle, la Cour s’est attachée à réaliser elle-même les études nécessaires, avec le concours d’un cabinet d’actuaires. 342. Ce principe est d’ailleurs sous-jacent à la réforme des décotes de 2003 et à celles ayant affecté les surcotes en 2006 et 2009, même si les textes n’y font pas explicitement référence.
 
 <!-- p. 356 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 365
 
@@ -8225,7 +7864,6 @@ Pour établir une réglementation, la neutralité à laquelle il peut être fait
 
 <!-- p. 357 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 calculée pour l’ensemble des assurés du régime, à partir de l’observation de leurs caractéristiques moyennes.
 
@@ -8240,7 +7878,6 @@ Pour expertiser le barème actuellement applicable pour les décotes et surcotes
 [^344]: 344 . Calculs réalisés sur les flux de pension uniquement, sans intégration du coefficient de proratisation. Postulat d’une structure par sexe correspondant à la moyenne nationale tous âges confondus (48 % d’hommes et 52 % de femmes), neutralisation du possible impact de la prolongation de l’activité sur le revenu de référence pour le calcul de la pension de retraite (ce qui n’est pas toujours le cas et l’est même rarement pour les régimes de la fonction publique), utilisation de la génération 1950 en tant que génération de référence, recours aux tables de mortalité TGH/TGF 05 prévues par le code des assurances (art. A. 335-1) pour le calcul des engagements de retraites, utilisation d’un taux d’actualisation de 2,25 % net, correspondant ici encore à l’application des règles prévues par le code des assurances (art. A. 132-1).
 
 <!-- p. 358 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 367
 
@@ -8263,9 +7900,9 @@ Taux pour une année manquante Note de lecture : Sous les hypothèses précédem
 | 63 ans | -4,7 % | -4,6 % | -4,6 % |  |  |
 | 64 ans | -4,8 % | -4,7 % | -4,7 % | -4,6 % |  |
 | 65 ans | -4,9 % | -4,8 % | -4,8 % | -4,7 % | -4,7% |
-<!-- /tableau -->
 
-Source :  Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 En rapprochant les comportements de liquidation des décotants effectivement observés en 2009 du barème théorique ainsi calculé, il peut être constaté que, pour cette année, les décotants du régime général se trouvaient en moyenne défavorisés par rapport à ce qu’exigerait la neutralité actuarielle, ce au profit de la CNAVTS. A l’inverse, les décotants de la fonction publique étaient avantagés par rapport à ce que requerrait la neutralité actuarielle, au détriment de l’État.
 
@@ -8273,7 +7910,6 @@ Mais dans l’ensemble, le décalage observé entre le barème neutre et le bar�
 
 <!-- p. 359 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 2 – Le barème de surcote
 
@@ -8282,7 +7918,7 @@ Les coefficients de surcote actuariellement neutres varient entre 4,6 et 6,1 % p
 Barème de surcote actuariellement neutre
 
 <!-- tableau id=p359-t320 pages=359 -->
-Taux pour une année supplémentaire
+- **Titre** : Taux pour une année supplémentaire
 
 |  | 4 trimestres | 8 trimestres | 12 trimestres | 16 trimestres | 20 trimestres |
 | --- | --- | --- | --- | --- | --- |
@@ -8292,11 +7928,10 @@ Taux pour une année supplémentaire
 | 63 ans | 4,9 % | 5,1 % | 5,2 % | 5,5 % | 5,7 % |
 | 64 ans | 5,0 % | 5,2 % | 5,4 % | 5,6 % | 5,9 % |
 | 65 ans | 5,2 % | 5,3 % | 5,6 % | 5,8 % | 6,1% |
+
+- **Lecture** : Sous les hypothèses précédemment exposées, pour un départ en retraite à 61 ans, la durée d’assurance requise pour le taux plein étant atteinte à 60 ans et quatre trimestres cotisés ayant été validés dans cet intervalle, un coefficient de surcote actuariellement neutre s’élèverait en moyenne à 4,7 % par an, soit 1,175 % par trimestre.
+- **Source** : Cour des comptes.
 <!-- /tableau -->
-
-Note de lecture : Sous les hypothèses précédemment exposées, pour un départ en retraite à 61 ans, la durée d’assurance requise pour le taux plein étant atteinte à 60 ans et quatre trimestres cotisés ayant été validés dans cet intervalle, un coefficient de surcote actuariellement neutre s’élèverait en moyenne à 4,7 % par an, soit 1,175 % par trimestre.
-
-Source :  Cour des comptes.
 
 En rapprochant les comportements de liquidation des surcotants effectivement observés en 2009 du barème théorique ainsi calculé, il peut être constaté que, pour cette année, les surcotants du régime général se trouvaient en moyenne traités d’une façon conforme à ce qui résulterait de l’application d’un principe de neutralité actuarielle345.
 
@@ -8305,7 +7940,6 @@ Les surcotants de la fonction publique étaient quant à eux là encore favoris�
 \345. Les surcotes s’éloignent de la neutralité actuarielle d’autant plus qu’elles sont courtes ou longues, ce qui est logique avec un barème ne variant pas en fonction de l’âge et de la durée de la surcote. Ainsi, le barème appliqué à des surcotes courtes ou effectuées à des âges jeunes est sur-actuariel, c’est-à-dire qu’il est plus favorable aux assurés que ce qui résulterait de la neutralité actuarielle. A l’inverse, le barème appliqué à des surcotes longues ou effectuées à des âges plus avancés est sous-actuariel.
 
 <!-- p. 360 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 369
 
@@ -8325,7 +7959,6 @@ L’ensemble de ces raisons justifient que le barème applicable aux décotes et
 
 <!-- p. 361 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### III - L’intégration des décotes et surcotes dans le système de retraites
 
@@ -8344,7 +7977,6 @@ La surcote a d’abord été appliquée avant, le cas échéant, que la pension 
 \347. Sur le terrain juridique, le droit au repos et à la santé énoncé au 11ème alinéa du préambule de la constitution de 1946 peut être évoqué. En termes d’analyse économique, méritent d’être mentionnés la nécessité de favoriser le renouvellement des générations sur le marché du travail ou encore l’application de la théorie des contrats implicites, selon laquelle existe une norme implicite d’acceptation par les salariés d’une « sous-rémunération » par rapport à leur productivité en début de carrière, compensée par une « sur-rémunération » en fin de carrière (ce cadre imposant alors que l’employeur puisse mettre un terme à cette dernière période). 348. Depuis le 1er janvier 2010, aucun salarié ne peut plus être mis d’office à la retraite sans son accord avant ses 70 ans (art. L. 1237-5 du code du travail). 349. En application d’une lettre ministérielle du 25 mars 2004, indiquant que la surcote « fait partie de la pension à prendre en compte pour l’appréciation du droit au minimum contributif ».
 
 <!-- p. 362 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 371
 
@@ -8364,7 +7996,6 @@ De nombreux aspects de la réglementation ont pour objet ou pour effet de neutra
 
 <!-- p. 363 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Deux mécanismes contribuant à limiter l’espace d’application de la décote ont cependant plus spécifiquement retenu l’attention de la Cour.
 
@@ -8385,7 +8016,6 @@ Par ailleurs, le bénéfice de ces dispositifs peut entraîner la validation de 
 \352. Cf. RALFSS de 2009, chapitre XI, pp. 312-315. 353. Ainsi, la prise en compte pour le calcul de la retraite de périodes de chômage non-indemnisé dans des conditions plus favorables à partir de 55 ans au moyen de périodes assimilées est subordonnée à la validation de 80 trimestres. De même, l’ouverture de la possibilité de bénéficier d’une dispense de recherche d’emploi dans le cadre de l’indemnisation du chômage était conditionnée à la validation de 160 trimestres jusqu’au 1er janvier 2009.
 
 <!-- p. 364 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 373
 
@@ -8403,7 +8033,6 @@ En 2003, comme dans les séquences ultérieures d’évolution de la réglementa
 
 <!-- p. 365 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 cadre un caractère provisoire, ce qui a eu pour effet que les périodes validées sous ce régime peuvent être retenues au titre de la surcote lors de la liquidation définitive de la pension ; - les réformes du cumul emploi-retraite, ayant d’abord conduit en 2003 puis en 2006 à assouplir la condition de rupture d’activité professionnelle et à augmenter le plafond de revenus au-delà duquel le service de la pension est réduit, avant, en 2009, de créer un régime nouveau de cumul dit « libéralisé », coexistant avec le régime classique. Dans ce régime libéralisé, le service de la pension ne fait l’objet d’aucune limite, en contrepartie d’une obligation de liquidation de l’ensemble des pensions personnelles acquises auprès de tous les régimes de retraite et de la satisfaction de conditions d’âge ou de durée d’assurance358.
 
@@ -8420,7 +8049,6 @@ A partir de données de la CNAVTS et du service des retraites de l’Etat (SRE),
 \358. Celles-ci sont identiques à celles permettant l’obtention du taux plein, tant pour l’âge que pour la durée d’assurance.
 
 <!-- p. 366 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 375
 
@@ -8436,7 +8064,6 @@ Pour les assurés, existe un large éventail de solutions ouvertes, permettant d
 
 <!-- p. 367 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 moins accessibles selon l’état du marché du travail et la disposition des employeurs.
 
@@ -8447,14 +8074,13 @@ L’incidence financière pour les régimes de l’application de ces différent
 \360. La méthode retenue a consisté à rapprocher les sommes actualisées du surcoût viager résultant de l’application de la surcote ou des pensions versées de 60 à 65 ans pour le cumul et la retraite progressive, en soustrayant le cas échéant la somme actualisée des cotisations reçues entre 60 et 65 ans. 361. Le fait qu’il est considéré pour les cas-types examinés que le taux plein est atteint à 60 ans et que les différents dispositifs sont appliqués pendant de longues périodes aboutit en effet à maximiser les coûts.
 
 <!-- p. 368 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 377
 
 Coût inter-temporel de différentes stratégies de prolongation de l’activité
 
 <!-- tableau id=p368-t204 pages=368 -->
-professionnelle pour un régime de retraite de base
+- **Titre** : professionnelle pour un régime de retraite de base
 
 | Cas-type | Scénario | Coût inter-temporel pour le régime (en €) | Bilan inter-temporel (en % de la valeur actuelle probable d’une pension de retraite liquidée au taux plein à 60 ans) |
 | --- | --- | --- | --- |
@@ -8473,17 +8099,15 @@ professionnelle pour un régime de retraite de base
 | › (carrière ascendante de 1 à 2 PSS) Cas 3 | Cumul emploi-retraite à 60 % jusqu’à 65 ans | -54 463 / -72 387 | -16,4 / -21,7 % |
 |  | Cumul emploi-retraite à 100 % jusqu’à 65 ans. | -43 581 / -72 387 | -13,1 / -21,7 % |
 |  | Retraite progressive à 50 % | -37 295 | -9,5 % |
+
+- **Lecture** : Un signe positif correspond à un bénéfice pour le régime en termes de bilan inter-temporel. Un signe négatif correspond à un coût pour le régime en termes de bilan inter-temporel. Les deux valeurs présentées pour le cumul correspondent à la situation où la reprise d’activité se fait au régime servant la pension (première valeur) et hors du régime servant la pension (seconde valeur).
+- **Source** : Cour des comptes
 <!-- /tableau -->
-
-Note de lecture : Un signe positif correspond à un bénéfice pour le régime en termes de bilan inter-temporel. Un signe négatif correspond à un coût pour le régime en termes de bilan inter-temporel. Les deux valeurs présentées pour le cumul correspondent à la situation où la reprise d’activité se fait au régime servant la pension (première valeur) et hors du régime servant la pension (seconde valeur).
-
-Source :  Cour des comptes
 
 Dans l’ensemble, la surcote apparaît comme l’option la moins coûteuse pour les régimes, son coût inter-temporel variant toutefois beaucoup en fonction du profil de fin de carrière de l’assuré. La retraite progressive est toujours associée à des coûts inter-temporels élevés pour le régime, ce qui semble inévitable pour un dispositif permettant à la fois d’améliorer les droits, de bénéficier de la surcote et de disposer simultanément de revenus de pension et d’activité. Enfin, les coûts inter-temporels résultant du bénéfice de cumul emploi-retraite sont d’autant plus élevés pour le régime que la reprise d’activité ne se fait pas au même régime : dans ce dernier cas, le régime ne bénéficie pas d’un surplus de cotisations non génératrices de droits.
 
 <!-- p. 369 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Au final, une certaine concurrence entre dispositifs peut être observée. Elle résulte d’un probable défaut de ciblage de ceux-ci, témoignant d’une volonté d’agir au plus vite sur l’emploi des seniors, en actionnant tous les leviers d’actions disponibles.
 
@@ -8506,7 +8130,6 @@ Dans les régimes de la fonction publique, la durée d’assurance est calculée
 \362. Et ce pour tous les fonctionnaires ayant atteint l’âge d’ouverture des droits à la retraite de leur corps avant le 1er janvier 2008, l’avantage s’étant toutefois réduit au fil des ans.
 
 <!-- p. 370 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 379
 
@@ -8524,7 +8147,6 @@ L’existence de bonifications, propre aux régimes de la fonction publique, per
 
 <!-- p. 371 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 facilement la durée d’assurance à partir de laquelle des périodes d’activité complémentaires sont éligibles à la surcote.
 
@@ -8541,7 +8163,6 @@ La réglementation prévoit la possibilité d’un départ en retraite anticipé
 \365. Compte non tenu des bonifications pour enfants nés avant le 1er janvier 2004. 366 . L’article. L. 24-I-3° du code des pensions civiles et militaires de retraite (CPCMR), prévoit ainsi la possibilité pour les parents de trois enfants qui ont interrompu leur activité au moins deux mois pour chaque enfant et bénéficiant de 15 années de service validés de bénéficier d’une pension de jouissance immédiate. 367. Sixième rapport du COR, « droits familiaux et conjugaux », p. 47 et suivantes.
 
 <!-- p. 372 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 381
 
@@ -8561,7 +8182,6 @@ Certaines catégories de militaires370 bénéficient d’un régime déro-gatoir
 
 <!-- p. 373 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### E – L’asymétrie de réglementation entre régimes de base et régimes complémentaires de salariés
 
@@ -8572,7 +8192,6 @@ Suite à une demande ministérielle expresse 374, les partenaires conventionnels
 \371. La décote est plafonnée à 10 trimestres et la durée d’assurance de référence à retenir pour le nombre de trimestres à prendre en compte est de 70 trimestres pour les sous-officiers et les militaires de rang, 110 trimestres pour les officiers. 372. Leur portée doit toutefois être analysée au regard de la réglementation applicable pour le cumul entre perception d’une pension de retraite et la reprise d’une activité professionnelle, elle aussi dérogatoire. Le cumul échappe en effet à toutes conditions pour les bénéficiaires d’une pension de jouissance immédiate (moins de 25 ans de services) et les militaires partis en retraite à la limite d’âge de leur grade. Parce qu’il ne fait pas l’objet d’un examen par le SRE au titre du plafonnement des revenus cumulés d’activité et de pension, le dénombrement de ces militaires ayant liquidé jeunes et sans décote leur pension, en reprenant ensuite une activité professionnelle, n’a pas été possible. 373. Est pris en compte pour l’application de ces coefficients propres aux régimes complémentaires l’écart le plus faible en trimestres entre 65 ans ou la durée validée et la durée requise pour l’obtention du taux plein dans le régime de base. Selon le GIE AGIRC-ARRCO, les masses annuelles de pensions correspondant à l’inapplication des coefficients d’abattement s’élèveraient à 9,3 Md€. Celles-ci sont toutefois financées par une part spécifique de cotisations. 374 . Lettre ministérielle du 5 octobre 2006 aux partenaires conventionnels gestionnaires des régimes AGIRC et ARRCO.
 
 <!-- p. 374 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 383
 
@@ -8592,7 +8211,6 @@ Dans un contexte mouvant, se caractérisant par la concomitance d’un grand nom
 
 <!-- p. 375 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### A – Les effets incitatifs produits sur les assurés
 
@@ -8609,7 +8227,6 @@ L’exploitation d’une enquête portant sur les intentions de départ à la re
 \376. Ainsi, ni les assurés qui ne sont pas en situation d’emploi au delà de 50 ans (la DARES estimant à 35 % seulement la probabilité de retrouver un emploi entre 50 et 60 ans) ni ceux qui ont validé de faibles durées d’assurance à 55 ans (selon la DREES, de 15 à 20 % des hommes selon les générations ne valident aucun trimestre à partir de 51 ans, cette proportion atteignant 30 % pour les femmes), voire avant 2009, ni ceux dont la carrière entraînerait probablement relèvement de la pension au niveau du MICO, n’ont pu raisonnablement être sensibles à d’éventuels effets incitatifs. 377. Dont notamment le modèle DESTINIE de l’INSEE, alors seul à pouvoir se fonder sur un grand nombre de données individuelles représentatives (mais datant de 1998), tout en comportant un module de simulation de la décision de départ en retraite. 378. Etude CNAVTS n° 2010-024 : La surcote modifie-t-elle les comportements de départ en retraite ? 379. Cf. Perspectives et comportements en matière de retraite, dossiers santé et solidarité, n° 3, juillet-septembre 2006.
 
 <!-- p. 376 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 385
 
@@ -8629,7 +8246,6 @@ L’état encore perfectible de l’information des assurés sur les dispositifs
 
 <!-- p. 377 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 de la mise en œuvre du droit à l’information sur les retraites ne mentionnent qu’incidemment l’existence des différents dispositifs relevant de l’objectif de « libre-choix », dans l’imprimé accompagnant les relevés de situation individuelle ou les estimations indicatives globales.
 
@@ -8646,7 +8262,6 @@ Pour la surcote, son application immédiate, puis le bénéfice sans délais des
 Selon la CNAVTS, dans les premières années de son application, de l’ordre de 7 % des liquidants se trouvaient ainsi dans une situation d’effet d’aubaine. Une étude de la CNAVTS estimait en août 2007 que l’essentiel des cas d’application de la surcote avaient jusqu’ici relevé d’effets d’aubaine. Représentant encore à ce jour près de la moitié des cas d’application de la surcote, leur proportion est cependant appelée à se réduire, compte tenu de l’évolution des durées d’assurance validées à 60 ans et de l’augmentation programmée de la durée d’assurance requise pour le taux plein.
 
 <!-- p. 378 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 387
 
@@ -8664,7 +8279,6 @@ De plus, la Cour souligne que même avec un barème proche de la neutralité act
 
 <!-- p. 379 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Par ailleurs, les modalités retenues dans les régimes de la fonction publique pour l’application des surcotes (immédiate) et la mise en place de décotes (progressive) auront représenté un surcoût -certes transitoire et pouvant apparaître modeste au regard des masses de pension versées382-mais néanmoins évitable, d’au moins 220 M€ sur la période 2006-2009 pour l’État et de 210 M€ environ pour le régime général383 sur la période 2005-2009.
 
@@ -8681,7 +8295,6 @@ Mais l’inscription des barèmes de décote et surcote dans un cadre de neutral
 [^382]: 382 . En 2009, ces surcoûts transitoires représentaient de l’ordre du dixième de pourcent des masses de pension versées, dans chacun des régimes cités. 383 . Compte non tenu des économies transitoires résultant de la diminution progressive du taux de décote. 384 . Les distorsions résultant de l’application d’un barème unique à différents régimes pourraient être compensées par l’ajustement d’autres paramètres de ces régimes, par exemple les taux de cotisation.
 
 <!-- p. 380 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 389
 
@@ -8703,7 +8316,6 @@ A l’inverse, l’espace d’application des décotes pourrait être élargi385
 
 <!-- p. 381 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 autres périodes correspondant à la survenance d’un risque social (60 jours)386 ; - avec des effets financiers sans doute plus sensibles, quoique non mesurés par la Cour, une augmentation de l’âge permettant l’obtention du taux plein, telle que prévue dans le projet de loi portant réforme des retraites, contribuera à élargir l’espace d’application de la décote. Pour l’avenir, cet âge pourrait de plus également évoluer en fonction des gains observés de l’espérance de vie à la retraite.
 
@@ -8716,7 +8328,6 @@ De tels ajustements techniques de la surcote présentent d’indéniables avanta
 \386. A défaut d’un réexamen de l’opportunité de modalités spéciales de prise en compte du chômage non-indemnisé au-delà de 55 ans, par exemple. 387. Cette option permettait de neutraliser les effets anti-redistributifs propres à une surcote versée en rente résultant des inégalités d’espérance de vie fonction du sexe, des effets des carrières ou de l’origine socio-professionnelle. S’y attacherait peut être également un effet incitatif plus marqué, en raison des sommes qui correspondraient au versement en capital (11 000 € en moyenne, d’après les simulations de la DGT).
 
 <!-- p. 382 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 DECOTES ET SURCOTES DANS LES PENSIONS DE RETRAITE 391
 
@@ -8734,7 +8345,6 @@ Mais l’atteinte d’un tel objectif ne résout en rien l’équation financiè
 
 <!-- p. 383 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ___________________RECOMMANDATIONS ____________________
 
@@ -8753,7 +8363,6 @@ Mais l’atteinte d’un tel objectif ne résout en rien l’équation financiè
 \64. Dès que les données seront disponibles, établir un bilan rigoureux de la réforme du cumul emploi-retraite, en l’analysant au regard des autres dispositifs visant à la prolongation de l’activité professionnelle.
 
 <!-- p. 384 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 393
 
@@ -8762,7 +8371,6 @@ Mais l’atteinte d’un tel objectif ne résout en rien l’équation financiè
 # L’invalidité et l’inaptitude dans le régime général
 
 <!-- p. 385 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -8790,7 +8398,6 @@ La définition actuelle de l’invalidité résulte de l’ordonnance du 19 octo
 
 <!-- p. 386 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 a)  Les bénéficiaires
 
@@ -8807,7 +8414,6 @@ La pension versée par le régime général aux invalides de 1ère catégorie, q
 \390. Toutefois, la règlementation n’interdit pas le cumul avec un revenu d’activité professionnelle dans la limite du revenu antérieur. Au bout de six mois de cumul, les caisses procèdent à une comparaison entre les revenus déclarés du pensionné et ceux qu’il percevait au moment de l’entrée en incapacité ayant conduit à l’invalidité. Selon la CNAMTS, en 2005, les suspensions administratives totales représentent 3,5 % des pensions servies (auquel il faut ajouter 2 % de suspensions partielles).
 
 <!-- p. 387 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -8827,7 +8433,6 @@ Par ailleurs, les pensionnés d’invalidité peuvent bénéficier d’un « min
 
 <!-- p. 388 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 âgées (ASPA, ex minimum vieillesse), mais à la différence de l’allocation aux adultes handicapés (AAH), l’ASI est récupérable sur succession. Environ 15 % des pensionnés d’invalidité, soit un peu plus de 88 000 individus au sein du régime général, bénéficient de l’ASI.
 
@@ -8846,7 +8451,6 @@ En pratique, cependant, même s’il peut arriver qu’il y ait des désaccords 
 \393. Les avis d’inaptitude totale à tous les postes de l’entreprise sont très rares : cela ne concerne qu’environ 0,2 % des salariés suivis par la médecine du travail. Cette inaptitude au poste de travail prévue par le code du travail est distincte de l’inaptitude prévue par le CSS qui permet à la personne reconnue inapte par un médecin conseil de liquider sa retraite au taux plein avant 65 ans.
 
 <!-- p. 389 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -8865,21 +8469,20 @@ En termes juridiques, il n’existe donc qu’une catégorie de pension permetta
 La reconnaissance de l’inaptitude bénéficie donc aux personnes reconnues inaptes au travail par un médecin conseil (14 % du stock des retraités), ainsi qu’aux ex-invalides (6 %). En 2008, 72 000 avis d’inaptitude ont été rendus par les médecins conseil.
 
 <!-- tableau id=p389-t580 pages=389 -->
-Catégories de retraite selon la prise en compte du handicap à 60 ans
+- **Titre** : Catégories de retraite selon la prise en compte du handicap à 60 ans
 
 | Situation avant 60 ans | Pension d’invalidité | Allocation aux adultes handicapés (AAH) | Rente d’incapacité Pas de dispositif permanente de prise en (AT-MP) charge |
 | --- | --- | --- | --- |
 | Catégorie de retraite | Pension ex-invalide | Pension d’inaptitude (sauf si l’assuré bénéficiait également d’une pension d’invalidité) | Pension inaptitude si reconnaissance |
 | › Passage devant le médecin conseil | Non | Non | Oui |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après CNAVTS
+- **Source** : Cour des comptes d’après CNAVTS
+<!-- /tableau -->
 
 \394. Ce terme inclut aussi, outre les cas déjà mentionnés ci-dessus, les ex-invalides.
 
 <!-- p. 390 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 b)  L’attribution
 
@@ -8898,7 +8501,6 @@ Aujourd’hui encore, ce sont des dispositifs institutionnels distincts, non coo
 \395. Source : enquête complémentaire à l'enquête Emploi de 2007. Reposant sur la déclaration de 617 individus de 15 à 59 ans bénéficiaires d’une pension d’invalidité, ces données doivent toutefois être interprétées avec précaution.
 
 <!-- p. 391 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -8918,7 +8520,6 @@ L’écart entre les deux régimes a été encore accru par la loi de février 2
 
 <!-- p. 392 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Enfin, la déconnection du montant de l’ASI de celui de l’AAH (qui est revalorisée de 25 % sur cinq ans) rend pour les plus démunis le régime de prise en charge de l’invalidité nettement moins favorable que celui de prise en charge du handicap. En outre, les rares invalides disposant de l’information sur l’intérêt de déposer une demande d’AAH différentielle auprès de la maison départementale des personnes handicapées (MDPH 398 ) doivent accomplir une démarche supplémentaire, auprès d’un nouvel interlocuteur, sans pour autant être sûrs de remplir les critères spécifiques présidant à l’attribution de cette prestation.
 
@@ -8935,7 +8536,6 @@ En moyenne, selon l’OCDE399 6 % de la population en âge de travailler perçoi
 \398. Les MDPH qui assurent l’information, l’évaluation et l’accompagnement de la mise en œuvre des décisions de la CDAPH ont été créées par la loi n° 2005-102 du 11 février 2005 sous forme de groupement d’intérêt public sous présidence des conseils généraux pour l'attribution des prestations spécifiques au handicap. Elles n'assurent ni le financement, ni le versement des prestations. 399. Document de base pour la conférence de mai 2009 : « Maladie, invalidité et travail : garder le cap dans un contexte de ralentissement économique ».
 
 <!-- p. 393 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -8957,7 +8557,6 @@ Pour estimer ce surcoût, il est nécessaire de faire des hypothèses sur ce qu�
 
 <!-- p. 394 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Selon la CNAVTS, avec la première méthode exposée et pour le flux de liquidation de 2008, le surcoût s’élèverait à 3 % des masses de pensions versées pendant toute la période de retraite (dont 2,3 % pour les pensionnés reconnus inaptes et 0,7 % pour les ex-invalides). Pour la DREES, il serait compris entre 3 % et 4,1 % pour la génération 1938. Avec la seconde méthode, le surcoût ne s’établirait qu’à 1,6 % de la masse des pensions versées sur le cycle de vie (dont 1,1 % pour les pensionnés reconnus inaptes et 0,5 % pour les ex-invalides) pour la CNAVTS comme pour la DREES.
 
@@ -8974,7 +8573,6 @@ Les informations présentées ici proviennent d’une exploitation par la CNAVTS
 \401. Cette estimation du coût par an est valide sous l’hypothèse forte que chaque génération de retraités est semblable à la génération 1938.
 
 <!-- p. 395 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -8994,7 +8592,6 @@ Le tableau ci-après présente les résultats d’une récente étude de la CNAV
 
 <!-- p. 396 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 carrière avec des validations importantes de trimestres au titre de l’AVPF suivies par de l’inactivité. Pour les femmes reconnues inaptes, à tout âge, au moins un tiers d’entre elles ne valide aucun type de trimestres cette proportion atteignant 50 % à partir de 50 ans. Ces « années blanches » seraient liées pour les femmes aux soins des enfants, tandis que pour les hommes elles pourraient s’expliquer par des périodes de chômage non indemnisé ou par du travail informel.
 
@@ -9007,7 +8604,6 @@ Note de lecture : parmi les hommes retraités percevant une pension normale, 7 %
 Pour les ex-invalides, les trajectoires sont plus variées que celles des inaptes et se différencient principalement par l’âge d’entrée en invalidité et par la présence ou non de chômage. Les hommes invalides
 
 <!-- p. 397 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9027,14 +8623,13 @@ Ces écarts d’espérance de vie reflètent le mauvais état de santé des ex-i
 
 <!-- p. 398 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 3 – Principales pathologies à l’origine de la mise en invalidité ou de la reconnaissance de l’inaptitude
 
 Comme l’illustre le tableau ci-après, les motifs de mise en invalidité et de reconnaissance de l’inaptitude ne se recoupent pas exactement.
 
 <!-- tableau id=p398-t286 pages=398 -->
-Affection principale à l’origine de la mise en invalidité ou de la reconnaissance de l’inaptitude par les médecins conseil en 2008
+- **Titre** : Affection principale à l’origine de la mise en invalidité ou de la reconnaissance de l’inaptitude par les médecins conseil en 2008
 
 | Principales pathologies | à l’origine de la mise en invalidité | à l’origine de la reconnaissance de l’inaptitude |
 | --- | --- | --- |
@@ -9043,9 +8638,9 @@ Affection principale à l’origine de la mise en invalidité ou de la reconnais
 | › Troubles mentaux | 27 % | 14 % |
 | › Maladies appareil circulatoire | 11 % | 16 % |
 | › Maladie système ostéo-articulaire | 25 % | 31 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes à partir de données Hippocrate (CNAMTS)
+- **Source** : Cour des comptes à partir de données Hippocrate (CNAMTS)
+<!-- /tableau -->
 
 Ainsi, en 2008, les affections psychiatriques et les maladies du système ostéo-articulaire représentent les principales causes médicales à l’origine des mises en invalidité. Ces caractéristiques ne sont d’ailleurs pas propres à la France. Dans la zone OCDE, les maladies mentales et les troubles musculo-squelettiques (TMS) sont devenus les deux principales causes de mise en invalidité.
 
@@ -9060,7 +8655,6 @@ Pour l’inaptitude, les données disponibles à la CNAMTS n’ont pas fait l’
 La pension d’invalidité présente aujourd’hui certaines caractéristiques moins favorables que l’AAH notamment pour les assurés les plus démunis. Depuis 1975, des modalités différentes d’appréciation des ressources sont à l’origine d’inégalités entre bénéficiaires potentiels de l’AAH et de l’ASI. De plus, l’ASI est récupérable sur succession, à la
 
 <!-- p. 399 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9080,7 +8674,6 @@ Même s’il est probable qu’un grand nombre d’invalides ne feront pas valoi
 
 <!-- p. 400 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 complexité de gestion est forte. Pour les bénéficiaires, la lisibilité du dispositif est nulle. De ce fait, si le décrochage de l’AAH et de l’ASI rend financièrement plus difficile la mise en œuvre de la recommandation ancienne de fusionner ces deux minimas sociaux, celle-ci apparaît dans le même temps plus nécessaire sur le terrain de l’équité et de la bonne gestion.
 
@@ -9097,7 +8690,6 @@ Depuis la mise en œuvre de la COG 2006-2009, qui prévoyait le développement d
 Mais de manière générale, il faut bien convenir qu’il est difficile, pour tout citoyen, de comprendre :
 
 <!-- p. 401 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9111,7 +8703,6 @@ En plus de ces très nombreuses difficultés d’accès au droit, la coexistence
 
 <!-- p. 402 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 4 – Les limites de la couverture complémentaire
 
@@ -9130,7 +8721,6 @@ En outre, une importante décision de la Cour de cassation en date du 1er juille
 Le premier dispositif de retraite anticipée pour inaptitude au travail remonte à la loi du 14 mars 1941. Le principe a été repris dans les ordonnances de 1945 : les salariés reconnus inaptes comme les ex-
 
 <!-- p. 403 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9148,7 +8738,6 @@ Ces évolutions ont conduit ce dispositif à bénéficier à des publics de moin
 
 <!-- p. 404 -->
 <!-- entete-page: 414 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### C – Les limites de la majoration pour tierce personne
 
@@ -9165,7 +8754,6 @@ Enfin, l’article L. 355-1 du CSS prévoit que si la nécessité d’une tierce
 Avant comme après 60 ans, les conseils généraux versent des prestations ayant le même objet que la MTP. La prestation de compensation du handicap (PCH) et l’allocation personnalisée d’autonomie (APA) sont accordées en fonction de plans d’aide personnalisés, pris en charge par la collectivité compte tenu des ressour-ces de l’intéressé409. S’agissant de la PCH, l’équipe pluridisciplinaire de la MDPH construit, conformément aux besoins exprimés, un « plan 409. Entre 80 % et 100 % du plan d’aide sont pris en charge pour la PCH et entre 10 % et 100 % pour l’APA.
 
 <!-- p. 405 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9187,7 +8775,6 @@ De manière générale, seulement 54 % des avis d’inaptitude sont rendus aprè
 
 <!-- p. 406 -->
 <!-- entete-page: 416 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Pour l’invalidité, le taux d’avis défavorables relatif aux avis donnés pour admission est en moyenne de 19 %. Il varie en France métropolitaine de 12 % pour la direction régionale du service médical (DRSM) de la région PACA-Corse à 34 % pour celle du Nord-Est, les écarts entre échelons locaux du service médical (ELSM) pouvant être encore plus élevés (54 % d’avis défavorables à Epinal contre 9 % à Rennes).
 
@@ -9198,7 +8785,7 @@ Pour améliorer l’intérêt des comparaisons, la Cour a calculé le nombre d�
 Nombre d’avis rendus en 2008 et de pensions d’invalidité attribuées pour
 
 <!-- tableau id=p406-t385 pages=406 -->
-100 000 personnes assurées âgées de 20 à 59 ans selon les régions
+- **Titre** : 100 000 personnes assurées âgées de 20 à 59 ans selon les régions
 
 |  | Nombre d'avis rendus dans le cadre de l'invalidité pour 100 000 personnes assurées de 20 à 59 ans | Nombre de pensions d'invalidité attribuées pour 100 000 personnes assurées de 20 à 59 ans | Pourcentage d'avis défavorables |
 | --- | --- | --- | --- |
@@ -9228,7 +8815,6 @@ Nombre d’avis rendus en 2008 et de pensions d’invalidité attribuées pour
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9237,7 +8823,7 @@ L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 Un faible taux d’avis défavorable n’est pas toujours corrélé avec un nombre de pensions d’invalidité attribuées supérieur à la moyenne. Les écarts observés entre DRSM vont toutefois de 1 à 2 en métropole, avec 167 pensions attribuées par la DRSM Nord-Est et 341 par la DRSM Languedoc-Roussillon413. En comparant les pratiques des ELSM, les disparités sont encore plus marquées : l’ELSM de Vannes (358) attribue quatre fois plus de pensions d’invalidité que celui d’Epinal (89).
 
 <!-- tableau id=p407-t296 pages=407 -->
-Nombre d’avis rendus en 2008 et de pensions d’inaptitude attribuées pour 100 000 personnes assurées âgées de 60 à 64 ans selon les régions
+- **Titre** : Nombre d’avis rendus en 2008 et de pensions d’inaptitude attribuées pour 100 000 personnes assurées âgées de 60 à 64 ans selon les régions
 
 | 2008 | Nombre d'avis rendus dans le cadre de l'inaptitude pour 100 000 personnes assurées de 60 à 64 ans | Nombre de pensions d'inaptitude attribuées pour 100 000 personnes assurées de 60 à 64 ans | Pourcentage d'avis défavorables |
 | --- | --- | --- | --- |
@@ -9262,9 +8848,9 @@ Nombre d’avis rendus en 2008 et de pensions d’inaptitude attribuées pour 10
 | Guyane | 6 715 | 3 346 | 50% |
 | Guadeloupe | 5 807 | 4 297 | 26% |
 | Réunion | 6 247 | 4 448 | 29% |
-<!-- /tableau -->
 
-Source :  Données Hippocrate, calculs Cour des comptes
+- **Source** : Données Hippocrate, calculs Cour des comptes
+<!-- /tableau -->
 
 Pour l’inaptitude, la Cour a également calculé le nombre d’avis rendus et le nombre de pensions d’inaptitude attribuées rapportés aux assurés susceptibles d’être concernés par le dispositif (les 60-64 ans). Les écarts entre régions vont de 1 à 3 en métropole et de 1 à 5 DOM compris.
 
@@ -9272,7 +8858,6 @@ Pour l’inaptitude, la Cour a également calculé le nombre d’avis rendus et 
 
 <!-- p. 408 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 En 2008, le taux d’avis défavorables relatif aux avis rendus dans le cadre de l’inaptitude (hors attribution de majoration pour tierce personne), qui s’établit en moyenne à 26 %, est compris entre 13 % pour la DRSM de Bretagne et 35 % pour celle d’Ile-de-France.
 
@@ -9289,7 +8874,6 @@ Le fait que les médecins conseil n’aient aucune instruction en matière de re
 \414. Sauf initiative locale : ainsi, la DRSM Languedoc-Roussillon a annexé au mode opératoire régional une proposition de barème pour sept affections fréquemment rencontrées.
 
 <!-- p. 409 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9315,7 +8899,6 @@ Malgré l’existence de deux dispositifs distincts, les frontières entre inval
 
 <!-- p. 410 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 A minima, l’ensemble des textes relatifs à l’invalidité devrait être passé en revue dans l’objectif de rendre le système plus lisible (par l’harmonisation du seuil de taux d’incapacité entre l’entrée en invalidité et la révision, par la suppression de la possibilité de bénéficier pendant des années d’une pension d’invalidité suspendue en cas de reprise d’activité…) et cohérent avec la prise en charge du handicap, des correspondances devant notamment être établies entre les taux d’incapacité relatifs à l’invalidité et au handicap416. De même, quelles que soient les orientations retenues, une coordination systématique devrait être recherchée entre les différents services en charge de l’invalidité et du handicap. Des conventions de partenariat devraient être généralisées entre les réseaux concernés, afin de définir plus précisément le rôle et la responsabilité de chacun des acteurs.
 
@@ -9328,7 +8911,6 @@ L’invalidité et le handicap devraient disposer d’un référentiel commun d�
 \416. Ainsi, il pourrait être proposé que les invalides de 2ème et 3ème catégories soient réputés avoir un taux d’incapacité de 80 % permettant de bénéficier sans nouvelle évaluation des prestations liées au handicap (notamment AAH et carte d’invalidité). 417. Cette réforme qui poursuit l’objectif de garantir la dignité des personnes dans l’incapacité durable ou définitive de travailler et de faire de l’AAH un tremplin vers l’emploi pour les personnes qui souhaitent et peuvent travailler pourrait refondre les deux régimes existant d’AAH qui se distingueraient à l’avenir en fonction de la capacité de travail et non plus comme aujourd’hui en fonction du taux d’incapacité.
 
 <!-- p. 411 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9352,7 +8934,6 @@ Comme indiqué précédemment, avec le décrochage entre ASI et AAH, la fusion d
 
 <!-- p. 412 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 impliquant deux réseaux différents. Les inspections qui ont fait cette recommandation proposent d’ailleurs la suppression de cette allocation au profit d’un différentiel d’AAH, les crédits de l’ASI étant redéployés vers l’AAH au sein du budget de l’Etat (programme 157 « handicap et dépendance »).
 
@@ -9371,7 +8952,6 @@ Cette mesure permettrait de rationaliser le système en supprimant une allocatio
 \419. Cette réforme a également été proposée par le rapport IGAS-IGF de 2003 précité.
 
 <!-- p. 413 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9393,7 +8973,6 @@ Le projet de loi portant réforme des retraites prévoit l’institution d’une
 
 <!-- p. 414 -->
 <!-- entete-page: 424 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 salariés en emploi ou ayant quitté leur emploi depuis peu421 et pourrait concerner 10 000 personnes par an contre 72 000 départs au titre de l’inaptitude (hors ex-invalides).
 
@@ -9408,7 +8987,6 @@ Ainsi, la réforme annoncée de l’AAH constitue l’occasion de mettre en œuv
 \421. A titre d’exemple, les affections chroniques du rachis lombaires provoquées par la manutention manuelle de charges lourdes doivent être déclarées dans un délai de 6 mois après la fin de l’exposition et sous réserve d’une durée d’exposition de 5 ans (cf. tableau n°98 des maladies professionnelles).
 
 <!-- p. 415 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 
@@ -9431,7 +9009,6 @@ L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 \71. Redéfinir les objectifs et la définition de la retraite pour inaptitude en intégrant la notion de pénibilité des activités exercées.
 
 <!-- p. 416 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 427
 
@@ -9440,7 +9017,6 @@ L’INVALIDITE ET L’INAPTITUDE DANS LE REGIME GENERAL
 # Les aides publiques apportées aux familles monoparentales
 
 <!-- p. 417 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9466,7 +9042,6 @@ La définition statistique insiste sur l’absence du logement d’un des deux p
 
 <!-- p. 418 -->
 <!-- entete-page: 430 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les dispositifs publics d’aide aux familles monoparentales (aides fiscales, prestations familiales, minima sociaux), quant à eux, sont généralement ciblés sur les parents isolés. La notion d’isolement, qui diffère d’ailleurs pour l’administration fiscale et pour la branche famille, est toutefois difficile à appréhender. Ces difficultés d’interprétation et de contrôle sont à l’origine d’un taux important de fraude422.
 
@@ -9481,7 +9056,6 @@ La proportion de foyers monoparentaux est très variable sur le territoire. Elle
 \422. Voir Chapitre VII – La lutte contre la fraude aux prestations sociales dans le régime général. 423. INED, Les départements d’Outre mer face aux défis du vieillissement démogra-phique et des migrants, Population et société, n° 460, octobre 2009.
 
 <!-- p. 419 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9511,12 +9085,11 @@ Avant transferts, le revenu initial (revenu d’activité, indemnisations du ch�
 
 <!-- p. 420 -->
 <!-- entete-page: 432 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 revenus médians par unité de consommation suivants (avant impôts et prestations) :
 
 <!-- tableau id=p420-t234 pages=420 -->
-Niveau de vie de référence427 médian
+- **Titre** : Niveau de vie de référence427 médian
 
 |  | Couples | Célibataires |
 | --- | --- | --- |
@@ -9524,11 +9097,10 @@ Niveau de vie de référence427 médian
 | Avec 1 enfant | 20 612 | 12 569 |
 | Avec 2 enfants | 18 692 | 8 762 |
 | Avec 3 enfants ou plus | 13 046 |  |
+
+- **Champ** : personnes appartenant à des ménages ordinaires vivant en métropole dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans.
+- **Source** : PQE famille 2010 (DREES, enquête revenus fiscaux et sociaux 2006 actualisée 2008, modèle INES).
 <!-- /tableau -->
-
-Champ : personnes appartenant à des ménages ordinaires vivant en métropole dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans.
-
-Source :  PQE famille 2010 (DREES, enquête revenus fiscaux et sociaux 2006 actualisée 2008, modèle INES).
 
 Ainsi, le niveau de vie de référence d’un célibataire avec un enfant428 ne représente que 60 % du niveau de vie de référence d’un couple avec un enfant.
 
@@ -9541,7 +9113,6 @@ Les transferts ne sont pas les mêmes pour ces deux catégories de familles : le
 \427. Le revenu de référence est le revenu du ménage net des cotisations sociales, de la CSG, de la CRDS. Le niveau de vie de référence est le revenu de référence divisé par le nombre d’unités de consommation (UC) du ménage : 1 UC pour le 1er adulte, 0,5 pour chaque autre personne de 14 ans ou plus et 0,3 pour les enfants de moins de 14 ans. 428. Les familles monoparentales ont en moyenne moins d’enfants que les couples : 56 % n’ont qu’un seul enfant à charge (contre 39 % des couples avec enfants) et seules 14 % des familles monoparentales ont trois enfants ou plus (contre 20 % des couples avec enfants). 429. Ils augmentent le niveau de vie médian des couples avec un enfant de 2%, celui des couples avec deux enfants de 5 %. Source : PQE famille 2010 (DREES, enquête revenus fiscaux et sociaux 2006 actualisée 2008, modèle INES).
 
 <!-- p. 421 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9556,7 +9127,7 @@ couples avec enfants après transferts
 Au total, après transferts sociaux et fiscaux, les familles monoparentales conservent un revenu médian par unité de consommation inférieur à celui des couples avec enfants, même si ces écarts de niveaux de vie sont réduits. D’après les données du PQE famille 2010, le niveau de vie final médian d’un célibataire avec un enfant représentait 68 % de celui d’un couple avec un enfant.
 
 <!-- tableau id=p421-t428 pages=421 -->
-Niveau de vie final430 médian
+- **Titre** : Niveau de vie final430 médian
 
 |  | Couples | Célibataires |
 | --- | --- | --- |
@@ -9564,11 +9135,10 @@ Niveau de vie final430 médian
 | Avec 1 enfant | 21 003 | 14 244 |
 | Avec 2 enfants | 19 553 | 12 797 |
 | Avec 3 enfants ou plus | 16 088 |  |
+
+- **Champ** : personnes appartenant à des ménages ordinaires vivant en métropole dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans.
+- **Source** : PQE famille 2010 (DREES, enquête revenus fiscaux et sociaux 2006 actualisée 2008, modèle INES).
 <!-- /tableau -->
-
-Champ : personnes appartenant à des ménages ordinaires vivant en métropole dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans.
-
-Source :  PQE famille 2010 (DREES, enquête revenus fiscaux et sociaux 2006 actualisée 2008, modèle INES).
 
 Au final, le taux de pauvreté des enfants de moins de 18 ans vivant dans une famille monoparentale était en 2007 de 38,4 % (28 % pour les foyers avec un seul enfant et 40 % pour les foyers comptant au moins deux enfants), contre 17,9 % pour l’ensemble des moins de 18 ans431. Ce chiffre est stable entre 2005 et 2007.
 
@@ -9576,12 +9146,11 @@ Au final, le taux de pauvreté des enfants de moins de 18 ans vivant dans une fa
 
 <!-- p. 422 -->
 <!-- entete-page: 434 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Une étude récente432 portant sur six pays européens (Allemagne, Espagne, France, Italie, Suède, Royaume-Uni) montre que, dans tous les pays étudiés, le risque de pauvreté des enfants apparaît plus élevé dans les familles monoparentales, même lorsque le parent est en emploi, sauf au Royaume-Uni433. Ce risque est particulièrement élevé lorsque le parent n’est pas en emploi. Mais dans ce dernier cas, c’est en France que l’indice de concentration de la pauvreté434 apparaît le plus élevé (4,8), ce qui montre un risque spécifique pour ces familles et plaide pour un renforcement de la politique d’insertion des familles monoparentales.
 
 <!-- tableau id=p422-t321 pages=422 -->
-Indice de concentration de la pauvreté
+- **Titre** : Indice de concentration de la pauvreté
 
 |  | Allemagne | Espagne | France | Italie | Suède | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9599,7 +9168,6 @@ Au total, les dispositifs publics pourtant conçus pour aider les familles monop
 [^432]: 432 . Ponthieux Sophie, La pauvreté des familles : comparaisons européennes, Politiques sociales et familiales, n°98, décembre 2009. 433. Bilan de dix années de New Deal for Lone Parents (Guillaume Delautre – Revue française des Affaires Sociales 2008-1) : « En 1998, le gouvernement a mis en place un programme volontaire de suivi et d’accompagnement vers l’emploi des parents isolés, le New Deal for Lone Parents (NDLP). Cette politique d’activation s’articule avec un dispositif de crédits d’impôts ciblé sur les bas revenus et s’intègre dans une stratégie globale des politiques sociales centrée sur la pauvreté des enfants. Parti d’une situation particulièrement marquée par le sous-emploi et la pauvreté des ménages monoparentaux en comparaison avec les autres pays européens, le gouvernement a depuis enregistré des résultats substantiels ». 434. L'indice de concentration mesure le rapport entre la proportion d'une catégorie parmi les pauvres et la proportion de cette catégorie dans l'ensemble de la population. Lorsqu'il est supérieur à 1, cela indique que la catégorie est surreprésentée parmi les pauvres (ou que le taux de pauvreté de cette catégorie est supérieur à celui de l'ensemble de la population).
 
 <!-- p. 423 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9625,7 +9193,6 @@ En 2009, le coût de cette dépense fiscale (dépense n° 11 01 10) s’est éle
 
 <!-- p. 424 -->
 <!-- entete-page: 436 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Sur les 1,43 million de ménages potentiellement concernés436 par cette mesure fiscale, moins de la moitié, soit un peu moins de 600 000 ménages, ont véritablement bénéficié d’un allègement d’impôt au titre de cette dépense fiscale. Et parmi ces ménages bénéficiaires, l’avantage fiscal procuré par cette dépense fiscale profite principalement aux foyers fiscaux les plus aisés. Un quart de cette dépense fiscale profite à 10 % de ses bénéficiaires les plus aisés, dont le revenu fiscal de référence est supérieur à 46 471 €437.
 
@@ -9640,7 +9207,6 @@ Comme pour la dépense fiscale n°11 01 10, l’avantage fiscal est concentré s
 [^436]: 436 . Ce nombre de contribuables « bénéficiaires » au sens de la loi de finances comprend les foyers fiscaux qui, bien qu’étant dans le champ du dispositif et bénéficiant à ce titre d’une demi-part supplémentaire, n’en retirent aucun avantage en impôt. Il s’agit des contribuables dont les revenus sont tels qu’ils sont non imposables (avec ou sans la demi-part supplémentaire) ou, plus marginalement, ceux dont l’impôt est rendu nul du fait de réductions d’impôts. 437. Le plafonnement concerne l’avantage en impôt procuré par cette mesure et non le revenu fiscal de référence du contribuable. C’est la raison pour laquelle cet avantage fiscal a bénéficié, en 2009, à un contribuable dont le revenu fiscal de référence était de 17,1 M€. 438. En revanche, la majoration de quotient familial octroyée aux parents isolés n’est pas applicable aux veufs.
 
 <!-- p. 425 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9664,7 +9230,6 @@ Les éléments statistiques présentés ci-dessus nécessiteraient par conséque
 
 <!-- p. 426 -->
 <!-- entete-page: 438 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ils font apparaitre que ces mesures fiscales, dont certaines sont coûteuses, et qui par construction ne bénéficient pas aux ménages monoparentaux non imposables, profitent prioritairement aux ménages monoparentaux les plus aisés. Ces avantages devraient donc être réexaminés et redéployés.
 
@@ -9683,7 +9248,6 @@ Mais on connaît mal les montants de ces pensions. Jusqu’en avril 2010, les ju
 \441. Prioux F, L’évolution démographique récente en France, Population n° 63, 2008. 442. Chaussebourg Laure, Baux Dominique, L’exercice de l’autorité parentale après le divorce ou la séparation des parents non mariés, ministère de la justice, octobre 2007. 443 Une circulaire de la Chancellerie du 12 avril 2010 a diffusé aux magistrats une table de référence, outil d’aide à la décision pour la fixation des pensions alimentaires.
 
 <!-- p. 427 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9709,7 +9273,6 @@ Il existe en fait deux catégories d’allocation de soutien familial :
 
 <!-- p. 428 -->
 <!-- entete-page: 440 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 d’un seul des parents, ceux dont l’autre parent est présumé ou déclaré absent par jugement, ainsi que les enfants dont le parent non gardien est considéré comme « hors d’état » de subvenir à leurs besoins445 (cf. infra) ; - dans tous les autres cas, l’ASF est recouvrable (ASFR): elle est versée en tant qu’avance sur pension alimentaire, à titre provisoire pendant quatre mois. Pour bénéficier du maintien de cette allocation au-delà des quatre premiers mois, le créancier doit engager une action contre le débiteur.
 
@@ -9736,7 +9299,6 @@ En M€ Champ : données tous régimes. Source : CNAF
 \445. S’il appartient en principe aux juges de fixer l’obligation alimentaire, les CAF ont la possibilité de se prononcer sur la situation de « hors d’état », afin d’éviter des demandes intempestives et manifestement non fondées de fixation de pension.
 
 <!-- p. 429 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9758,7 +9320,6 @@ Cette réticence des CAF à exercer une de leurs compétences aboutit à une lon
 
 <!-- p. 430 -->
 <!-- entete-page: 442 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Afin de limiter les saisines des juges aux affaires familiales, le rapport de la commission Guinchard du 27 juin 2008 sur la répartition des contentieux avait préconisé notamment :
 
@@ -9777,7 +9338,6 @@ Une telle réforme pourrait également modifier les règles relatives à l’ASF
 \446. Ces propositions étaient les suivantes : rétroactivité limitée du droit à l’ASF ; limitation de la prise en charge des arriérés à recouvrer, extension à 12 mois de la procédure de paiement direct, abandon des créances anciennes non recouvrables, extension de la notion de « hors d’état », réforme de l’ASF différentielle. 447. Aux termes des articles L. 581-1 et suivants du code de la sécurité sociale.
 
 <!-- p. 431 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9795,7 +9355,6 @@ En complément, une implication plus forte des CAF et de la CNAF dans la gestion
 
 <!-- p. 432 -->
 <!-- entete-page: 444 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 #### C – L’allocation parent isolé
 
@@ -9814,7 +9373,6 @@ Entre 1990 et 2006, le nombre de bénéficiaires de l’API a crû de 40 %, cett
 Le nombre de bénéficiaires de l’API a toutefois ensuite diminué de 8 % entre 2006 et 2008, essentiellement en raison de la mise en place de la mesure de subsidiarité entre l’API et l’ASF (cf. infra).
 
 <!-- p. 433 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9840,7 +9398,6 @@ Si l’allocataire ne demande pas de dispense ou n’effectue pas les démarches
 
 <!-- p. 434 -->
 <!-- entete-page: 446 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 b)  Les effets budgétaires de la réforme
 
@@ -9859,7 +9416,6 @@ Le RSA poursuit deux objectifs : la lutte contre la pauvreté et l’insertion d
 \450. Source : PAP 2008. 451. La limite d’âge est ramenée à 18 ans, sous certaines conditions relatives à l’activité préalable, à partir de septembre 2010.
 
 <!-- p. 435 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9879,7 +9435,6 @@ Le nombre de foyers bénéficiaires du RSA socle majoré s’élevait à 189 000
 
 <!-- p. 436 -->
 <!-- entete-page: 448 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 compte du reliquat d’API, soit +8,4 %). Cette augmentation s’est poursuivie de manière continue, mais avec une ampleur moindre sur les mois de juillet à septembre454 (+4,6 %). Sur cette même période, le RSA socle non majoré n’a progressé que de 3,9 %.
 
@@ -9890,7 +9445,6 @@ D’autres facteurs peuvent également avoir joué, dans des proportions qui ne 
 \454. Données quasi-consolidées dans l’attente des données consolidées qui ne sont constituées qu’environ six semaines après la fin du mois et diffusées trimestrielle-ment. 455. Selon le rapport intermédiaire du comité d’évaluation du RSA remis le 23 décembre 2009, ces facteurs sont également : le relèvement de l’âge de prise en compte des enfants à charge de 20 ans (pour l’API) à 25 ans (pour le RSA majoré), l’exclusion des majorations pour âge des allocations familiales de la base ressource du RSA, ce qui était déjà le cas du RMI, mais pas de l’API et l’application temporaire de règles de gestion simplifiées pour le traitement des dossiers de RSA majoré.
 
 <!-- p. 437 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9918,7 +9472,6 @@ Depuis le 1er janvier 2006, les parents isolés bénéficient d’une majoration
 
 <!-- p. 438 -->
 <!-- entete-page: 450 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 4ème, 5ème ou 6ème catégorie) attribué pour recours à une tierce personne, est à la charge d'un parent isolé.
 
@@ -9943,7 +9496,6 @@ En complément des transferts sociaux, des aides spécifiques à la recherche d�
 \457. Source : CNSA.
 
 <!-- p. 439 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -9965,7 +9517,6 @@ Le nombre d’allocataires ayant recours à l’intéressement a de plus forteme
 
 <!-- p. 440 -->
 <!-- entete-page: 452 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 2 – Le RSA activité
 
@@ -9982,7 +9533,7 @@ Augmentation du revenu disponible suite à la reprise d’un emploi selon
 la configuration familiale (RSA non majoré)
 
 <!-- tableau id=p440-t451 pages=440 -->
-En €/mois
+- **Titre** : En €/mois
 
 | Situation familiale du ménage | + | Reprise d’un emploi à… › …0,25 SMIC › Sans RSA | Reprise d’un emploi à… › …0,25 SMIC › Avec RSA | Reprise d’un emploi à… › …0,5 SMIC › Sans RSA | Reprise d’un emploi à… › …0,5 SMIC › Avec RSA | Reprise d’un emploi à… › …1 SMIC › Sans RSA | Reprise d’un emploi à… › …1 SMIC › Avec RSA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9994,14 +9545,13 @@ En €/mois
 | › Couple inactif puis monoactif | 1 enfant | 0 | 161 | 81 | 322 | 299 | 502 |
 |  | 2 enfants | 0 | 161 | 84 | 322 | 311 | 523 |
 |  | 3 enfants | 0 | 161 | 87 | 322 | 486 | 556 |
-<!-- /tableau -->
 
-Source : maquette PARIS, législation 1er semestre 2009, DGTrésor, Trésor éco « Le revenu de solidarité active : principes de construction et effets attendus », n° 61, juillet 2009.
+- **Source** : maquette PARIS, législation 1er semestre 2009, DGTrésor, Trésor éco « Le revenu de solidarité active : principes de construction et effets attendus », n° 61, juillet 2009.
+<!-- /tableau -->
 
 \460. Source : des chiffrages plus récents et plus complets concernant le gain du retour à l'emploi pour les familles monoparentales, qui distinguaient notamment les gains selon que les enfants ont plus ou moins de 3 ans, ont été produits par la DGTrésor mais ne sont pas reproduits ici car ils ne permettent pas de comparer les différentes situations familiales (couples ou parents isolés).
 
 <!-- p. 441 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -10027,7 +9577,6 @@ Ces obstacles sont nombreux, en particulier pour les familles monoparentales : m
 
 <!-- p. 442 -->
 <!-- entete-page: 454 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Au-delà de la levée de ces obstacles, un accompagnement personnalisé des familles monoparentales peut s’avérer nécessaire. Or, sur l’ensemble de ces points, l’intervention publique est jusqu’à présent restée très limitée.
 
@@ -10042,7 +9591,6 @@ La loi n° 2006-639 du 23 mars 2006 relative au retour à l’emploi et aux droi
 [^461]: 461 . Tomasini M., « L’allocation de parent isolé, profil sociodémographique et insertion professionnelle des allocataires », CNAF Recherches et prévisions, n° 91, mars 2008. 462. DREES, Modes de garde et d’accueil des enfants de moins de six ans en 2007, Etudes et Résultats n° 678, février 2009. Il s’agit du mode de garde principal, c’est-à-dire du mode de garde dans lequel l’enfant passe le temps le plus long sur une période allant du lundi au vendredi, de 9 heures à 19 heures au cours d’une semaine de référence ou de la semaine précédant l’enquête si le dispositif de garde habituelle n’a pas été perturbé par un congé d’un parent ou la maladie d’un enfant. 463. 27 % des enfants de moins de trois ans dont les parents travaillent à temps complet sont gardés principalement par leur père ou leur mère. Cette pratique peut en grande partie s’expliquer par des horaires de travail décalés entre parents (Bressé et al., 2007) ou par la nature de l’activité professionnelle exercée, notamment le travail à domicile ou dans un local attenant au domicile.
 
 <!-- p. 443 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LES AIDES PUBLIQUES APPORTEES AUX FAMILLES MONOPARENTALES
 
@@ -10062,7 +9610,6 @@ L’évaluation de ces dispositifs est prématurée. Il est néanmoins évident 
 
 <!-- p. 444 -->
 <!-- entete-page: 456 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### ________________________SYNTHESE _________________________
 
@@ -10085,7 +9632,6 @@ Une politique de lutte contre la pauvreté nécessiterait également de cibler d
 \75. Engager une réforme de l’ASF afin notamment de définir plus précisément la notion de « hors d’état » et d’expérimenter une ASF différentielle pour les petites pensions.
 
 <!-- p. 445 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 457
 
@@ -10094,7 +9640,6 @@ Une politique de lutte contre la pauvreté nécessiterait également de cibler d
 # Aspects internationaux de la sécurité sociale
 
 <!-- p. 446 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10116,7 +9661,6 @@ Si la part des prestations de sécurité sociale servies dans le cadre des mouve
 
 <!-- p. 447 -->
 <!-- entete-page: 460 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Mais les contextes juridiques, comme les motifs de mobilité, sont en réalité divers, ce qui explique la diversité des institutions qui ont pour mission de répondre à ces besoins.
 
@@ -10135,7 +9679,6 @@ Les règlements européens de sécurité sociale, applicables dans l’espace é
 \466. Une trentaine de conventions bilatérales ont été passées entre la France et notamment des Etats d’Afrique noire, du Maghreb et d’Amérique du Nord (Canada, Etats Unis) ou encore des pays d’Asie comme le Japon et la Corée du Sud. Leur contenu est variable puisque dépendant de la réciprocité que peut offrir le régime du pays cocontractant. 467. Les 27 états membres de l’Union Européenne et l'Islande, le Liechtenstein et la Norvège.
 
 <!-- p. 448 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10159,7 +9702,6 @@ Dans tous les cas, qu’il y ait ou non une convention, si les régimes locaux s
 
 <!-- p. 449 -->
 <!-- entete-page: 462 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 3 – Les cas particuliers des frontaliers et des détachés
 
@@ -10178,7 +9720,6 @@ Ces dernières sont préférées tant que l’état de santé des frontaliers le
 \468. Chaque fois que l’expatrié ne peut pas bénéficier d’un détachement prévu par une convention ou les règlements européens, il doit payer des cotisations à la fois au régime obligatoire local et à la CFE. Mais la CFE ne dispose pas de statistiques sur ses assurés payant une double cotisation.
 
 <!-- p. 450 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10200,7 +9741,6 @@ La formule du détachement conventionnel permet à des entreprises multinational
 
 <!-- p. 451 -->
 <!-- entete-page: 464 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 4 – Un flux important de séjours courts : les étudiants et les touristes
 
@@ -10215,7 +9755,6 @@ S’il s’agit de ressortissants communautaires ayant reçu des soins en France
 L’analyse des données relatives aux remboursements de soins reçus par les bénéficiaires des régimes français ou prodigués à des bénéficiaires des régimes étrangers confirme la dynamique des migrations
 
 <!-- p. 452 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10241,7 +9780,6 @@ Enfin, dans la branche famille, les dossiers internationaux sont l’exception. 
 
 <!-- p. 453 -->
 <!-- entete-page: 466 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 assumant la charge d’enfants restés dans le pays d’origine. Cette aide est désignée sous l’acronyme TIM (traitement informatisé des migrants). - une allocation différentielle (ADI) est versée aux familles résidant en France dont un parent travaille à l’étranger, pour compenser l’écart entre les allocations versées en application du règlement ou de la convention et les prestations familiales du régime français de sécurité sociale, si celles-ci sont plus généreuses471.
 
@@ -10260,7 +9798,6 @@ Pour sa part, la CFE, qui a succédé en vertu de la loi du 13 juillet 1984 à l
 [^471]: 471 . Cette ADI découle du principe selon lequel la résidence en France d’une personne avec des enfants à charge ouvre droit aux prestations familiales.
 
 <!-- p. 454 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10282,7 +9819,6 @@ Comme les dossiers internationaux ne représentent qu’une part limitée voire 
 
 <!-- p. 455 -->
 <!-- entete-page: 468 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### 1 – La branche retraite
 
@@ -10299,7 +9835,6 @@ Les gains qui auraient pu être dégagés par une généralisation et par un moi
 Pour la branche famille, la mutualisation des dossiers internationaux est encore moins avancée puisqu’elle ne devrait être mise en œuvre que dans le courant de 2010. Il s’agit pour elle d’un enjeu secondaire. Plutôt qu’une centralisation sur une CAF unique, la CNAF semble s’orienter vers deux dispositifs différents pour les allocations TIM d’une part et les ADI d’autre part.
 
 <!-- p. 456 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10322,7 +9857,6 @@ Pour la branche maladie, la création récente du CNSE va au-delà de la mutuali
 A la demande des pouvoirs publics la CNAMTS a centralisé au CNSE le traitement de l’ensemble des demandes de remboursement, correspondant à des soins pratiqués à l’étranger sur les bénéficiaires du régime général. Cela se traduit par deux circuits différents décrits dans le schéma ci-après, selon que les assurés ont dû faire ou non l’avance des frais.
 
 <!-- p. 457 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 470
 
@@ -10341,7 +9875,6 @@ Le bilan dressé par le CNSE fait à la fois état d’un accroissement de la pr
 Cependant, il est possible de formuler un certain nombre de remarques sur la démarche suivie et les résultats obtenus. En premier lieu, ni les raisons du choix de la CPAM de Vannes pour loger le CNSE, ni la procédure de sélection suivie n’ont été explicitées par la CNAMTS, malgré les demandes répétées de la Cour. Cette caisse ne représentait à l’origine que 0,58 % des dépenses de soins à l’étranger, c’est-à-dire moins que la moyenne des CPAM (0,78 %). Elle ne pouvait donc faire valoir une compétence particulière dans ce domaine. D’autres CPAM, dont les plus représentatives en matière de remboursements de soins à l’étranger, notamment Paris, Bobigny et Nanterre, avaient du reste fait acte de candidature.
 
 <!-- p. 458 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10362,7 +9895,6 @@ Pour autant, la mobilité des patients reste encore marginale. Elle ne concerne 
 \472. Les deux facteurs principaux étaient pour les Français le troisième et le dernier. Pour ce qui concerne les Européens s’étant déclarés réticents, les principaux facteurs étaient : la distance (86 %), la disponibilité domestique des services (83 %), l’insuffisance de l’information disponible (61 %), la barrière de la langue (49 %) et le coût (47 %). Les deux premiers facteurs étaient les plus importants pour les Français.
 
 <!-- p. 459 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 472
 
@@ -10379,7 +9911,6 @@ La question se pose en outre pour les caisses en termes de contrôle de la réal
 \473. Cf. la création récente de l’hôpital transfrontalier de Puigcerdá.
 
 <!-- p. 460 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10400,7 +9931,6 @@ Les principaux motifs de rejet par les institutions étrangères des créances m
 -le défaut d’indication sur le formulaire de l’organisme étranger auquel est affilié l’assuré : de nombreuses erreurs pourraient être évitées par les CPAM qui ne remplissent pas correctement l’ensemble des données lors de la liquidation, soit par négligence, soit par méconnaissance ; - l’absence de droits de l’assuré, notamment chez les frontaliers qui peuvent changer fréquemment de pays d’emploi et donc de caisse d’affiliation. Les règlements européens prévoient que les caisses des Etats de l’Union doivent notifier aux organismes de liaison étrangers la fermeture des droits, mais elles le font souvent avec retard, voire pas du tout ; - la contestation de l’utilité des soins ou de leur montant par la caisse étrangère est assez rare, mais quand elle existe elle nécessite pour le CLEISS de fournir des justifications dont il ne dispose pas.
 
 <!-- p. 461 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 474
 
@@ -10419,7 +9949,6 @@ Au total, le CLEISS permet aux caisses de se décharger de responsabilités de g
 Une mobilité accrue des personnels entre le CLEISS et les organismes de sécurité sociale permettrait que les relations de travail se renforcent entre leurs agents respectifs et pourrait contribuer au rapprochement recherché entre le CLEISS et la CNAMTS. Depuis 2002, la loi permet justement au CLEISS de disposer de personnels régis par la convention collective de l’UCANSS. Mais cette possibilité n’a été, jusqu’à présent que très peu utilisée, malgré certains efforts du CLEISS.
 
 <!-- p. 462 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10442,7 +9971,6 @@ Pourtant, les règles du régime général ne sont pas toujours strictement appl
 \474. La mission d’expertise et de traduction pour l’ensemble des branches et des régimes de la sécurité sociale pose aussi problème car cette fonction n’est pas actuellement assurée dans des conditions optimales : le délai moyen de réponse aux caisses est de près d’un mois ; le coût de revient moyen de la page de traduction a augmenté dans les dernières années et se situe au-dessus des prix des prestataires externes.
 
 <!-- p. 463 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 476
 
@@ -10465,7 +9993,6 @@ S’agissant des pensionnés, le paiement rétroactif de cotisations d’assuran
 \475. Les entreprises ont en effet le choix entre la procédure du détachement (quand elle est juridiquement possible) qui maintient le salarié au régime général et l’affiliation de leurs salariés expatriés à la CFE. 476. En cas de détachement, la cotisation employeur est de 6 400€ alors que la cotisation pour un expatrié de 35 ans et plus dans une entreprise ayant entre 10 et 99 salariés est de 1 848€.
 
 <!-- p. 464 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10486,7 +10013,6 @@ L’assurance maladie-maternité de la CFE s’adresse à des publics très diff
 Mais l’une des justifications principales de l’existence de la caisse réside dans la préoccupation de donner à des compatriotes installés à l’étranger dont les revenus sont faibles les moyens d’accéder à une couverture sociale. La loi du 17 janvier 2002 a ainsi institué une aide à l’adhésion, par la prise en charge d’une fraction de la cotisation à l’assurance maladie-maternité-invalidité pour les Français dont les ressources de toute nature sont inférieures à la moitié du plafond de la sécurité sociale.
 
 <!-- p. 465 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 478
 
@@ -10507,7 +10033,6 @@ Certes, pour l'assuré qui est affilié simultanément à un régime obligatoire
 \477. Cette règle de non cumul trouve son fondement dans le principe, prévu aux articles 13 et 11 des règlements 1408/71 et 883/04, d'unicité de la législation applicable aux personnes qui circulent dans la zone EEE-Suisse.
 
 <!-- p. 466 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ASPECTS INTERNATIONAUX DE LA SECURITE SOCIALE
 
@@ -10522,7 +10047,6 @@ Mais plus fondamentalement, une réflexion doit être menée sur le périmètre 
 Si la caisse reste un organisme de sécurité sociale en charge d’une mission de service public, ce qui apparaît souhaitable, il faudrait alors renoncer au champ de l’EEE et trouver les moyens d’assurer son équilibre financier. Dans tous les cas, il est nécessaire de renforcer les prérogatives d’une tutelle aujourd’hui théorique par la passation d’une convention d’objectifs et de gestion et l’institution d’un contrôle économique et financier chargé de suivre tant l’équilibre de ses finances que la régularité de ses opérations.
 
 <!-- p. 467 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 480
 
@@ -10547,7 +10071,6 @@ Enfin, il conviendrait de recadrer les missions de la caisse des Français de l�
 \79. Dans les branches retraite et famille accentuer la mutualisation des ressources et des compétences pour la gestion des dossiers internationaux.
 
 <!-- p. 468 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### _________________ CONCLUSION GENERALE __________________
 
@@ -10562,7 +10085,6 @@ Du côté des dépenses, comme les années précédentes, la Cour s’efforce de
 Après avoir analysé ces dernières années l’organisation du tissu hospitalier, les personnels hospitaliers, le fonctionnement de la T2A, l’organisation interne des hôpitaux et leur politique d’investissement, elle conclut cette année sur la situation financière dégradée de nombre d’établissements, alors même que le financement de l’hôpital par
 
 <!-- p. 469 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 482
 
@@ -10581,7 +10103,6 @@ La Cour a également constaté que les relations financières entre la protectio
 La Cour a poursuivi l’examen des effets de la réforme de 2003 sur les retraites en étudiant les mécanismes de décotes et de surcotes qui interviennent dans le calcul des pensions. Elle a constaté qu’ils ont permis de rendre effectif le principe de « libre choix » du moment du départ en
 
 <!-- p. 470 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 CONCLUSION GENERALE
 
@@ -10598,7 +10119,6 @@ Enfin, les constats et recommandations de la Cour visent également à rendre pl
 Rendre plus lisibles les règles de la protection sociale et en garantir une application plus homogène sur le territoire ; rénover des dispositifs anciens pour mieux les mettre au service d’objectifs renouvelés, comme la prévention de la précarité ou le libre choix du départ en retraite ; adapter des droits au contexte financier pour permettre le retour à l’équilibre financier : ces trois impératifs, qui tous impliquent une révision continue des règlementations sociales, ne sont pas antinomiques. Leur combinaison peut, au contraire, faire d’un effort incontournable d’économies l’occasion d’une adaptation indispensable de notre protection sociale.
 
 <!-- p. 471 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ##### A N N E X E : l i ste récapitul ati ve des recommandati ons
 
@@ -10630,7 +10150,6 @@ Rendre plus lisibles les règles de la protection sociale et en garantir une app
 
 <!-- p. 472 -->
 <!-- entete-page: 486 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 \10. Présenter le constat de l’ONDAM selon les sous-objectifs définis par la LFSS, c'est-à-dire en distinguant pour les établissements de santé les dépenses relatives aux établissements tarifés à l’activité des autres dépenses, dès l’exercice 2010.
 
@@ -10659,7 +10178,6 @@ Rendre plus lisibles les règles de la protection sociale et en garantir une app
 \18. Se conformer pleinement aux standards internationaux, dans tous les aspects du système d'information et du contrôle de sa gestion.
 
 <!-- p. 473 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LISTE RECAPITULATIVE DES RECOMMANDATIONS
 
@@ -10693,7 +10211,6 @@ LISTE RECAPITULATIVE DES RECOMMANDATIONS
 
 <!-- p. 474 -->
 <!-- entete-page: 488 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 \30. Généraliser l’analyse de l’ampleur des fraudes, à partir d’échantillons.
 
@@ -10722,7 +10239,6 @@ LISTE RECAPITULATIVE DES RECOMMANDATIONS
 \40. Asseoir sur l’assiette de droit commun du régime général l’ensemble des cotisations et contributions sociales dues par les IEG qui sont recouvrées par les URSSAF, ainsi que les cotisations famille.
 
 <!-- p. 475 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LISTE RECAPITULATIVE DES RECOMMANDATIONS
 
@@ -10754,7 +10270,6 @@ LISTE RECAPITULATIVE DES RECOMMANDATIONS
 
 <!-- p. 476 -->
 <!-- entete-page: 490 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ###### Chapitre XII – La politique d’équipement en imagerie médicale
 
@@ -10783,7 +10298,6 @@ LISTE RECAPITULATIVE DES RECOMMANDATIONS
 \58. Modifier le code de la mutualité pour rendre possible la différenciation des remboursements par les organismes complémentaires selon que les professionnels consultés font partie ou non des réseaux qu’ils promeuvent.
 
 <!-- p. 477 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 LISTE RECAPITULATIVE DES RECOMMANDATIONS
 
@@ -10821,7 +10335,6 @@ LISTE RECAPITULATIVE DES RECOMMANDATIONS
 
 <!-- p. 478 -->
 <!-- entete-page: 492 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 \71. Redéfinir les objectifs et la définition de la retraite pour inaptitude en intégrant la notion de pénibilité des activités exercées.
 
@@ -10846,12 +10359,10 @@ LISTE RECAPITULATIVE DES RECOMMANDATIONS
 \79. Dans les branches retraite et famille accentuer la mutualisation des ressources et des compétences pour la gestion des dossiers internationaux.
 
 <!-- p. 479 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ## RÉPONSES DES MINISTRES
 
 <!-- p. 480 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES MINISTRES 495
 
@@ -10867,7 +10378,6 @@ S'agissant de la nécessité de préserver, dans ce contexte, les ressources de 
 
 <!-- p. 481 -->
 <!-- entete-page: 496 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Nous avons pour l'essentiel la même appréciation que la Cour sur les efforts déjà réalisés et ceux restant à faire dans le recensement, l'estimation financière et l'évaluation des niches. Nous tenons cependant à rappeler que des progrès significatifs sont à observer depuis le rapport de la Cour de septembre 2007, ainsi qu'en atteste l'enrichissement, chaque année, du contenu de l'annexe V au PLFSS retraçant les dispositifs affectant les recettes des organismes de base de la sécurité sociale. Les exonérations font l'objet, dans une large mesure voire intégralement pour celles qui sont compensées par le budget de l'Etat, d'un suivi financier précis par les organismes de sécurité sociale, Les travaux d'analyse sont en revanche plus récents et plus délicats pour les dispositifs ayant une incidence sur l'assiette (exemptions et autres dispositifs d'assiettes forfaitaires ou ad hoc), les données nécessaires n'étant généralement pas fournies par les employeurs dans le cadre de leurs obligations déclaratives. Nous nous attachons néanmoins à améliorer cette connaissance. Par ailleurs, nous partageons l'analyse de la Cour sur l'enjeu majeur que représente la mesure de l'efficacité et de l'efficience de ces dispositifs : seule une évaluation systématique permettrait d'éviter l'intervention concomitante de nombreux dispositifs dont la cohérence et le total des effets ne sont pas toujours vérifiés, Sur ce point, les règles de gouvernance posées par la LPFP 2009-2012 constituent une avancée majeure.
 
@@ -10876,7 +10386,6 @@ Concernant la nécessaire réduction de ces niches sociales, nous ne pouvons que
 Par ailleurs, et ainsi que le souligne le rapport de la Cour, il est à noter que les dettes de l'Etat vis-à-vis des organismes de sécurité sociale ont nettement diminué en 2009, sous l'effet principalement des ouvertures de crédits budgétaires intervenues en loi de finances rectificative. Ce constat témoigne de la poursuite des efforts menés par le Gouvernement pour assainir les relations financières entre les différentes administrations publiques. Nous sommes effectivement attachés à ce que les principes de transparence et de sincérité budgétaire soient pleinement appliqués au cours des exercices de budgétisation. Dans cette perspective, la préparation du PLF pour 2011 a été marquée par l'organisation, en amont du processus d'arbitrage, de réunions entre les administrations et les régimes afin de
 
 <!-- p. 482 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES MINISTRES 497
 
@@ -10894,7 +10403,6 @@ En outre, un comité de pilotage de l'ONDAM, associant les directions et organis
 
 <!-- p. 483 -->
 <!-- entete-page: 498 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Par ailleurs, le PLFSS pour 2011 comportera un élargissement des missions du comité d'alerte prévu à l'article L.  114-4-1 du code de la sécurité sociale. D'une part, ce comité rendra un premier avis sur l'évolution des dépenses d'assurance maladie dès la clôture des comptes de l'exercice précédent. D'autre part, il pourra, avant le dépôt au Parlement du PLFSS, émettre un avis sur l'ONDAM proposé pour l'année à venir, en cas d'erreur manifeste d'appréciation entachant la construction de cet agrégat. Enfin, tel qu'annoncé lors de la deuxième conférence sur les déficits publics, il est prévu l'abaissement progressif du seuil de l'alerte de 0,75 % à 0,5 % de l'objectif d'ici 2012-2013.
 
@@ -10907,7 +10415,6 @@ Quant aux soins dentaires, nous partageons l'analyse de la Cour, selon laquelle 
 En ce qui concerne la situation financière des hôpitaux, nous ne pouvons que souscrire aux recommandations visant à une clarification des règles applicables et à un rappel de celles déjà édictées. En outre, si la politique que nous avons menée a pour effet de mettre les établissements publics sous tension, d'importants gains de productivité restent possibles, Il importe néanmoins que cette tension soit répartie avec équité et discernement. Enfin, dans le cadre d'une approche plus globale de l'offre de soins, l'accent doit être mis sur la performance des établissements de santé.
 
 <!-- p. 484 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES MINISTRES 499
 
@@ -10925,7 +10432,6 @@ S'agissant de la branche famille, la Cour recommande que soient levés les obsta
 
 <!-- p. 485 -->
 <!-- entete-page: 500 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Par ailleurs, nous partageons le souci de la Cour de moderniser les dispositifs relatifs à la prise en charge de l'inaptitude et de l'invalidité. Nous souhaitons toutefois émettre des réserves sur l'opportunité de certaines recommandations visant à rapprocher le traitement des personnes handica-pées et celui des personnes invalides. En particulier, la fusion de l'allocation aux adultes handicapés avec l'allocation supplémentaire d'invalidité, ainsi que la mise en place d'un référentiel commun, soulèvent d'importantes difficultés, qu'il s'agisse par exemple de ne pas alourdir les démarches administratives des assurés ou de maintenir les droits des bénéficiaires de l'allocation supplémentaire d'invalidité. Le coût, entre 200 M€ et 1,7 Md€ selon les scénarii de rapprochement ou de fission de l'ASI et de l'AAH, n'est pas soutenable dans le contexte de nos finances publiques. Il nous apparaît ainsi préférable de progresser dans le sens d'une optimisation des dispositifs d'évaluation de l'invalidité et de l'inaptitude. Cela doit favoriser l'égalité de traitement des demandes entre les régions, par la mise en place de conditions permettant d'harmoniser les décisions de reconnaissance de l'invalidité et de l'inaptitude. Nous souhaitons également travailler au perfectionnement des outils d'intéressement et d'accompagnement au retour à l'emploi.
 
@@ -10936,7 +10442,6 @@ Du point de vue de la gestion et de l'organisation des organismes de sécurité 
 Concernant l'absentéisme observé dans les caisses d'assurance maladie, l'analyse de la Cour n'appelle pas d'appréciation divergente de notre part, même s'il convient de relever, comme cela a été fait d'ailleurs, que l'analyse de l'absentéisme dans le régime général, pour être pertinente, se doit d'être corrigée au regard de la répartition des effectifs par sexe (les trois quart des agents sont des femmes) et par âge (âge moyen de 45 ans). En tout état de cause, le constat dressé milite pour que des actions soient engagées en faveur
 
 <!-- p. 486 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES MINISTRES 501
 
@@ -10948,7 +10453,6 @@ Enfin, la lutte contre la fraude aux prestations sociales constitue une priorit�
 
 <!-- p. 487 -->
 <!-- entete-page: 502 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSE DU MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE
 
@@ -10969,7 +10473,6 @@ Le recours au travail dissimulé a pour effet de provoquer une distorsion des co
 En outre, le champ d’application a été redéfini pour une meilleure articulation et intelligibilité du droit national avec le droit communautaire au regard de la réglementation sur les aides d’Etat. Les différents taux réduits appliqués selon les filières pour le calcul des cotisations d’assurances sociales ont été supprimés. Désormais, l’exonération applicable est identique à tous les secteurs de la production agricole.
 
 <!-- p. 488 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES MINISTRES 503
 
@@ -10985,7 +10488,6 @@ S’agissant du taux d’absentéisme « maladie » les travaux de « benchmarki
 
 <!-- p. 489 -->
 <!-- entete-page: 504 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Comme le souligne la Cour, la mise en place dans l’accord d’intéressement du personnel de la MSA d’un indicateur lié au « présentéisme » est une piste pour réduire l’absentéisme dans les organismes de sécurité sociale.
 
@@ -11000,12 +10502,10 @@ L’examen des décisions de CRA par la MAECOPSA devrait permettre d’améliore
 En outre, la MAECOPSA, qui doit effectuer comme la mission nationale de contrôle du régime général, des contrôles thématiques, va procéder en 2011 à un audit sur les remises de majorations de retard. L’objectif est de définir et recommander la mise en place des procédures formalisées permettant une instruction harmonisée des dossiers. La question des remises de dettes pourra être analysée selon une procédure similaire afin de procéder notamment à l’élaboration d’un barème permettant un traitement plus équitable des demandes. Enfin, cet audit peut être l’occasion d’aligner, ainsi que le recommande la Cour, les pratiques de la MSA sur celles des autres régimes en matière d’anonymat des dossiers.
 
 <!-- p. 490 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ## RÉPONSES DES ORGANISMES
 
 <!-- p. 491 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11035,7 +10535,6 @@ La caisse de caisse de prévoyance et de retraite du personnel de la SNCF contes
 
 <!-- p. 492 -->
 <!-- entete-page: 508 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### DEUXIEME PARTIE – LA GESTION DES CAISSES ET DES RÉGIMES
 
@@ -11054,7 +10553,6 @@ La CNAMTS, pour des raisons historiques et conjoncturelles, n’a pas entrepris 
 Concernant la méthode et la gestion des projets, la CNAMTS partage l’avis de la Cour sur l’intérêt d’intégrer les référentiels de bonnes pratiques dans le processus de développeur d’application et de mise en production (CMMI, ITIL). La Cour fait état de cette orientation et des initiatives prises tout en soulignant leur caractère parfois ponctuel ou incomplet.
 
 <!-- p. 493 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES 509
 
@@ -11072,7 +10570,6 @@ Cette préoccupation a d’ailleurs été intégrée dans les orientations pour 
 
 <!-- p. 494 -->
 <!-- entete-page: 510 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### Chapitre VII L’absentéisme maladie dans les organismes de sécurité sociale
 
@@ -11093,7 +10590,6 @@ REPONSE DE LA CAISSE NATIONALE DES ALLOCATIONS FAMILIALES
 (…) Dans le cadre de la COG 2009/2012 signée avec l’Etat, la CNAF s’est engagée, d’une part, à renforcer son pilotage de la politique ressources humaines de branche, notamment en enrichissant et en fiabilisant le système décisionnel y afférant, d’autre part, à développer son rôle d’employeur socialement responsable, en mettant en œuvre le volet social d’une politique de développement durable.
 
 <!-- p. 495 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11125,7 +10621,6 @@ Les avantages locaux qui n’ont pas été transformés en jours de repos à l�
 
 <!-- p. 496 -->
 <!-- entete-page: 512 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Ils n’obéissent pas au même régime que les avantages locaux collectifs applicables à la CPAM de Paris, dont le caractère général et régulier justifiait leur transformation en jours de repos attribués à l’ensemble du personnel bénéficiaire du protocole d’accord, au titre de la réduction de la durée de travail.
 
@@ -11146,7 +10641,6 @@ S’agissant des appréciations portées sur la mobilisation des caisses nationa
 Concernant les outils et méthodes, qu’il s’agisse de l’action du service médical ou de celle des caisses, le plan de charge est défini annuellement et il
 
 <!-- p. 497 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11174,7 +10668,6 @@ Les aides financières de fait n’ont pas vocation à compenser l’éventuel m
 
 <!-- p. 498 -->
 <!-- entete-page: 514 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSE DE L’URSSAF D’ILLE ET VILAINE
 
@@ -11203,7 +10696,6 @@ A cette fin la CNIEG a transmis à la CNAVTS toutes les données « employeurs �
 Ce contrôle a permis à la CNAVTS de vérifier le montant des cotisations dues par la CNIEG au titre de 2009 (avant régularisations).
 
 <!-- p. 499 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11235,7 +10727,6 @@ Cette solidarité intergénérationnelle doit s’appuyer sur de nouvelles dispo
 
 <!-- p. 500 -->
 <!-- entete-page: 516 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 - Sur l’organisation de la gestion du régime spécial
 
@@ -11262,7 +10753,6 @@ L’ELECTRICITE (UFE)
 La Cour met en évidence les profondes transformations qui sont intervenues dans la protection sociale des industries électriques et gazières (IEG) au cours des dernières années en soulignant la complexité engendrée
 
 <!-- p. 501 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11290,7 +10780,6 @@ II convient de rappeler au préalable que l'adossement repose sur l'application 
 
 <!-- p. 502 -->
 <!-- entete-page: 518 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Ainsi, l'adossement a été mis en œuvre sur la base de comptes individuels par salarié et retraité des IEG pour garantir l'application sur le plan financier des règles des régimes du droit commun en matière de cotisations et de prestations.
 
@@ -11309,7 +10798,6 @@ Sur l'intervention du FSV
 L'article 19 de la loi du 9 août 2004 prévoit notamment que les conventions financières fixent (...) les conditions et les modalités selon lesquelles, en contrepartie, la Caisse nationale d'assurance vieillesse des travailleurs salariés et les institutions mettant en œuvre les régimes de retraite
 
 <!-- p. 503 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11331,7 +10819,6 @@ Au regard des conventions financières conclues en application de la loi du 9 ao
 
 <!-- p. 504 -->
 <!-- entete-page: 520 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Les employeurs contestent l'approche de la Cour pour apprécier la neutralité de l'adossement. En effet, le raisonnement conduit par la Cour sur la comparaison comptable des seuls flux annuels constatés depuis 2005 de cotisations et de prestations est en totale contradiction avec l'approche d'égalisation des rapports de charges sur le long terme validée par toutes les parties prenantes en 2004, y compris les pouvoirs publics. L'équilibre actuariel de l'adossement ne peut s'apprécier qu'à long terme et non sur cinq ans et sa mesure ne peut être réduite à la seule mesure des cotisations apportées par le régime adossé en regard des prestations perçues.
 
@@ -11348,7 +10835,6 @@ Par conséquent, les employeurs de la branche des IEG :
 -contestent l'évaluation de cette prétendue « contribution négative » (plus d'un milliard d'euros sur 2005-2009) du fait de la méthodologie inappropriée retenue par la Cour, - ne partagent pas l'opinion de la Cour sur l'absence de neutralité actuarielle de l'adossement,
 
 <!-- p. 505 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11378,7 +10864,6 @@ C'est pourquoi, la CNIEG ne partage pas l'opinion de la Cour sur « l'absence de
 
 <!-- p. 506 -->
 <!-- entete-page: 522 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 De ce fait, elle conteste la légitimité d'une contribution supplémentaire qui, si elle pesait sur les entreprises des IEG se traduirait, en contradiction avec la loi du 9 août 2004 (art.19), par des contributions supérieures à celles applicables aux entreprises relevant du droit commun du régime général. Si cette contribution pesait sur le consommateur final au travers d'une taxe supplémentaire sur l'énergie, elle serait contraire au principe de neutralité sur le prix global de l'électricité et du gaz naturel sur lequel a été fondée la CTA.
 
@@ -11397,7 +10882,6 @@ Sur le contrat de retour à l’équilibre (CRE) :
 Il est néanmoins indéniable que cet équilibre n'est rendu possible que grâce au soutien financier de 9 M€ accordé à titre non reconductible par le ministère de la santé jusqu'en 2012. Des efforts importants restent donc bien à faire pour financer le plan d'investissement nécessaire au CHRU dans les prochaines années.
 
 <!-- p. 507 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11423,7 +10907,6 @@ Tous les leviers de redressement sont mobilisés : une maitrise sans précédent
 
 <!-- p. 508 -->
 <!-- entete-page: 524 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 L’objectif central du retour à l’équilibre financier d’ici 2013 oriente toute cette stratégie. Son atteinte est la condition pour que l’établissement retrouve des marges de manœuvre et continue à préparer l’avenir. La démarche ambitieuse des HCL est à ce titre fortement appuyée par les pouvoirs publics, qui ont souhaité intégrer les HCL parmi les premiers établissements en France à bénéficier d’un contrat d’amélioration de la performance.
 
@@ -11452,7 +10935,6 @@ Sur l’activité des IRM de l’AP-HP :
 Compte tenu des caractéristiques de l’activité des IRM de l’AP-HP (nature des actes, état des patients…), la direction générale de l’AP-HP a fixé un objectif de production annuelle de 4 000 à 4 500 actes par appareil affecté aux patients adultes. En 2007, 75 % des sites ainsi concernés ont atteint cet objectif. Les écarts de niveau de production par appareil s’expliquent notamment par la spécificité de certaines activités (pédiatrie, patients polyhandicapés), l’installation échelonnée des appareils qui entraine un développement progressif de l’activité, l’immobilisation pour travaux d’amélioration ou de remplacement des équipements ainsi que quelques facteurs organisationnels.
 
 <!-- p. 509 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11476,7 +10958,6 @@ Concernant la politique conventionnelle, l’assurance maladie considère qu’i
 
 <!-- p. 510 -->
 <!-- entete-page: 526 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Ces thèmes seront au centre des travaux de l’UNCAM et des partenaires conventionnels qui commenceront prochainement pour préparer la nouvelle convention, la convention actuelle arrivant à échéance en  juin 2011.  (…)
 
@@ -11497,7 +10978,6 @@ DENTAIRES (UNPPD)
 Le marché de la fabrication de prothèses dentaires réalisées en France représente un chiffre d’affaires de plus de 1,6 Md€, les produits d’importation représentant 30 % « en volume » des prothèses posées en France.
 
 <!-- p. 511 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11517,7 +10997,6 @@ Une solution souhaitable pour l’ensemble de la profession serait l’applicati
 
 <!-- p. 512 -->
 <!-- entete-page: 528 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### Chapitre XIV Les décotes et les surcotes dans les pensions de retraite
 
@@ -11538,7 +11017,6 @@ Il convient de relever que ce mécanisme de « surcote implicite », découlant 
 Dans ces conditions, s'il est vrai de dire que les régimes complémentaires n'ont pas mis en œuvre de mécanisme d'incitation aussi fort que celui qui existe depuis 2009 dans les régimes de base, il apparaît quelque
 
 <!-- p. 513 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11574,7 +11052,6 @@ Concernant l’invalidité et l’inaptitude dans le régime général, la CNAMT
 
 <!-- p. 514 -->
 <!-- entete-page: 530 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 ### Chapitre XVI Les aides publiques apportées aux familles monoparentales
 
@@ -11599,7 +11076,6 @@ La Cour observe que, à plusieurs reprises, le mécanisme des droits d’entrée
 Cette observation est juste, mais il convient de préciser que ces suspensions ont généralement été décidées par le Conseil en accompagnement d’une baisse de cotisations. La baisse de cotisations devant rendre la Caisse plus attractive, il n’aurait pas été cohérent de la mettre en œuvre tout en maintenant l’exigence de cotisations rétroactives. (…) Il n’en reste pas moins que les principaux bénéficiaires de ces suspensions de droits d’entrée ont surtout été des personnes à revenus modestes.
 
 <!-- p. 515 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11625,7 +11101,6 @@ L'assurance maladie partage la conclusion de la cour sur la nécessité d'améli
 
 <!-- p. 516 -->
 <!-- entete-page: 532 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 Sur le développement de la coopération entre la CNAMTS et le CLEISS :
 
@@ -11646,7 +11121,6 @@ Le CLEISS ne se contente pas de mettre en avant la différence entre créances r
 D’un strict point de vue comptable, la CNAMTS est avertie trimestriellement des annulations de créances en application du protocole d’accord entre les deux organismes de 1989. Depuis  une année, nous signalons aussi à la CNAMTS les erreurs de liquidation que font les CPAM par méconnaissance des dispositions en vigueur et la CNAMTS diffuse les instructions, nécessaires à travers Médiam. En outre, ces problèmes sont
 
 <!-- p. 517 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 REPONSES DES ORGANISMES
 
@@ -11663,14 +11137,11 @@ Sur la mobilité des personnels :
 (…) En vue de faciliter les flux entre les organismes de sécurité sociale et le CLEISS, un accord de mobilité a été sollicité auprès du Comex de l’UCANSS. Le recrutement des nouveaux agents à partir du 1er juillet 2010 se fera  soit sous statut fonction publique, soit sous convention collective UCANSS.
 
 <!-- p. 518 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 GLOSSAIRE 535
 
-###### GLOSSAIRE
-
 <!-- tableau id=p518-t191 pages=518-519 -->
-GLOSSAIRE
+- **Titre** : GLOSSAIRE
 
 |  |  |
 | --- | --- |
@@ -11749,13 +11220,11 @@ GLOSSAIRE
 
 <!-- p. 519 -->
 <!-- entete-page: 536 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- p. 520 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p520-t173 pages=520-521 -->
-GLOSSAIRE 537
+- **Titre** : GLOSSAIRE 537
 
 |  |  |
 | --- | --- |
@@ -11837,13 +11306,11 @@ GLOSSAIRE 537
 
 <!-- p. 521 -->
 <!-- entete-page: 538 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- p. 522 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2010 – septembre 2010 -->
 
 <!-- tableau id=p522-t173 pages=522 -->
-GLOSSAIRE 539
+- **Titre** : GLOSSAIRE 539
 
 |  |  |
 | --- | --- |

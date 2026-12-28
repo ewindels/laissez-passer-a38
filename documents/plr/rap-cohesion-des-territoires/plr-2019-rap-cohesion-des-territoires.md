@@ -126,10 +126,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Cohésion des territoires
 
-### MISSION
-
 <!-- tableau id=p007-t348 pages=7 -->
-MISSION
+- **Titre** : MISSION
 
 | COHÉSION DES TERRITOIRES |  |
 | --- | --- |
@@ -250,10 +248,9 @@ Enfin, la mission porte le programme des interventions territoriales de l’Éta
 <!-- p. 12 -->
 <!-- entete-page: 12 Cohésion des territoires Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
-<!-- tableau id=p012-t149 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+<!-- tableau id=p012-t149 pages=12 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Unité** : (en millions d'euros)
 
 | Initiative / Action GPI |  | Prévision | Exécution |
 | --- | --- | --- | --- |
@@ -283,7 +280,7 @@ Au total, les aides du programme Habiter mieux ont généré en 2019 1,7 Md€ d
 ### Indicateur 1.1 : Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc (P109)
 
 <!-- tableau id=p013-t219 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -310,7 +307,7 @@ Au total, les aides du programme Habiter mieux ont généré en 2019 1,7 Md€ d
 ### Indicateur 2.1 : Fluidité du parc de logements sociaux (P135)
 
 <!-- tableau id=p014-t182 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2017 Réalisation › Sans objet | 2018 Réalisation › Sans objet | 2019 Prévision PAP 2019 › Sans objet | 2019 Prévision actualisée › Sans objet | 2019 Réalisation › Sans objet | 2020 Cible PAP 2019 › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -330,7 +327,7 @@ Au total, les aides du programme Habiter mieux ont généré en 2019 1,7 Md€ d
 ### Indicateur 3.1 : Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement (P177)
 
 <!-- tableau id=p014-t498 pages=14 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -343,7 +340,7 @@ Au total, les aides du programme Habiter mieux ont généré en 2019 1,7 Md€ d
 ### Indicateur 4.1 : Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes (P147)
 
 <!-- tableau id=p014-t695 pages=14 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,7 +381,7 @@ A la date de rédaction de ce rapport, les données de 2019 relatives à cet ind
 ### Indicateur 5.1 : Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale (P112)
 
 <!-- tableau id=p016-t182 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -459,7 +456,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 18 229 790 420 | 17 865 530 810 | 291 |
 | Total Exécution | 17 541 777 677 | 17 579 965 506 | 270 |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -766,7 +763,7 @@ Le programme 177 comprend un budget opérationnel de programme (BOP) pour la DGC
 ### INDICATEUR 1.1     mission Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement
 
 <!-- tableau id=p028-t284 pages=28 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -808,7 +805,7 @@ Source des données  : les données synthétisées pour la production de l’in
 ### INDICATEUR 1.2 Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p029-t158 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -841,7 +838,7 @@ Source des données  : Les données sont issues de l'enquête AHI-DGCS.
 ### INDICATEUR 1.3 Proportion de places en logement accompagné par rapport au nombre de places d'hébergement (HI + HS + HU)
 
 <!-- tableau id=p029-t563 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -922,7 +919,7 @@ En effet, on observe qu’un double mouvement minore les effets du plan " logeme
 ### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p032-t208 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,10 +989,8 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p034-t262 pages=34 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1012,10 +1007,8 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 | Total des AE consommées |  | 6 340 080 | 2 085 340 724 | 2 091 680 805 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t494 pages=34 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1037,10 +1030,8 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t189 pages=35 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -1054,10 +1045,8 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 | Total des AE consommées |  | 7 519 390 | 2 067 694 430 |  | 2 075 213 820 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t380 pages=35 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -1091,15 +1080,13 @@ Cependant, cet indicateur devrait évoluer à la hausse au fur et à mesure de l
 | Ouvertures et annulations* hors titre 2 |  | \+223 564 744 |  |  | \+226 838 229 |  |
 | Total* | 2 075 213 820 | 2 096 679 221 | 2 091 680 805 | 2 099 472 593 | 2 118 052 706 | 2 115 724 428 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
-
 <!-- tableau id=p036-t552 pages=36 -->
-ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,10 +1094,8 @@ ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 | Total |  | 4 686 816 |  | 10 468 697 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p036-t680 pages=36 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,10 +1106,8 @@ DÉCRETS DE TRANSFERT
 <!-- p. 37 -->
 <!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 37 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p037-t136 pages=37 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1132,10 +1115,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 180 673 542 |  | 178 165 146 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p037-t264 pages=37 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1159,10 +1140,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
-
-<!-- tableau id=p038-t406 pages=38-39 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
+<!-- tableau id=p038-t406 pages=38-39 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -1187,10 +1167,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p040-t264 pages=40 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1206,13 +1184,11 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 | Total des crédits consommés |  |  | 2 091 680 805 | 2 091 680 805 |  | 2 115 724 428 | 2 115 724 428 |
 | Crédits ouverts - crédits consommés |  |  | \+4 998 416 | \+4 998 416 |  | \+2 328 278 | \+2 328 278 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p040-t537 pages=40 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1252,10 +1228,8 @@ Le programme 177 a bénéficié d’une ouverture de crédits, dans le cadre de 
 
 - du financement des 6 000 places pérennisées à compter du 1er avril (40,8 M€).
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p041-t575 pages=41 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1272,10 +1246,8 @@ Un dégel intégral des crédits mis en réserve a été réalisé le 25 octobre
 <!-- p. 42 -->
 <!-- entete-page: 42 Hébergement parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p042-t157 pages=42 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -1285,10 +1257,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 4 998 416 | dont CP consommés en 2019 sur engagements 2019 (P4) | 2 090 545 772 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p042-t400 pages=42 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1319,10 +1289,8 @@ Le montant des engagements non couverts par des paiements s’élève à 61,67 M
 
 ### Action 11
 
-### Prévention de l'exclusion
-
 <!-- tableau id=p044-t218 pages=44 -->
-Prévention de l'exclusion
+- **Titre** : Prévention de l'exclusion
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1413,10 +1381,8 @@ Les crédits exécutés pour la ligne « Autres actions de prévention de l’e
 <!-- p. 47 -->
 <!-- entete-page: PLR 2019 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 47 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t145 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1435,10 +1401,8 @@ Les montants inscrits en dépenses de fonctionnement pour l’action 11 résulte
 
 ### Action 12
 
-### Hébergement et logement adapté
-
 <!-- tableau id=p047-t446 pages=47 -->
-Hébergement et logement adapté
+- **Titre** : Hébergement et logement adapté
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1622,10 +1586,8 @@ Ainsi, la consommation des crédits se répartit comme suit :
 
 - Autres actions d’accompagnement de l’hébergement et vers le logement mises en œuvre par les services déconcentrés : 20 055 576 €.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p053-t612 pages=53 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1646,10 +1608,8 @@ Les montants inscrits en dépenses de fonctionnement résultent essentiellement 
 
 ### Action 14
 
-### Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
-
 <!-- tableau id=p054-t260 pages=54 -->
-Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
+- **Titre** : Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1704,10 +1664,8 @@ En 2019, 370 000 € étaient inscrits en LFI en AE = CP et les crédits consomm
 
 Les crédits inscrits initialement sur cette ligne, soit 0,26 M€ sont destinés au paiement de frais de justice ou de condamnation en lien avec les actions du programme. Les crédits exécutés s’élèvent à 0,25 M€, légèrement inférieurs à la LFI 2019.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t642 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1732,10 +1690,8 @@ Les dépenses d’intervention sont stables par rapport à l’exécution 2018. 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p057-t203 pages=57 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 | Opérateur financé (Programme chef de file) | Prévision LFI › Autorisations d'engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d'engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1848,7 +1804,7 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 ### INDICATEUR 1.1     mission Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- tableau id=p063-t284 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1917,10 +1873,8 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p065-t262 pages=65 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1937,10 +1891,8 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 | Total des AE consommées |  | 14 069 539 002 | 14 069 539 002 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p065-t494 pages=65 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1962,10 +1914,8 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p066-t189 pages=66 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -1979,10 +1929,8 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 | Total des AE consommées |  | 30 000 | 14 346 180 000 |  | 14 346 210 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p066-t394 pages=66 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -2014,15 +1962,13 @@ Cet écart traduit essentiellement des loyers nettement plus élevés dans le se
 | Ouvertures et annulations* hors titre 2 |  | \+626 987 285 |  |  | \+626 987 285 |  |
 | Total* | 14 346 210 000 | 14 069 539 002 | 14 069 539 002 | 14 346 216 500 | 14 069 539 002 | 14 069 539 002 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p067-t587 pages=67 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2030,10 +1976,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 626 987 285 |  | 626 987 285 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p067-t715 pages=67 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2057,10 +2001,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p068-t406 pages=68 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p068-t406 pages=68 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -2068,10 +2011,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Coût total des dépenses fiscales | 63 | 62 | 60 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p068-t589 pages=68 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p068-t589 pages=68 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -2082,10 +2024,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 69 -->
 <!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 69 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p069-t149 pages=69 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p069-t149 pages=69 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -2100,10 +2041,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p070-t264 pages=70 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2119,13 +2058,11 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | Total des crédits consommés |  |  | 14 069 539 002 | 14 069 539 002 |  | 14 069 539 002 | 14 069 539 002 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p070-t537 pages=70 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,10 +2082,8 @@ L’amendement 1362 a rétabli les crédits de la mission cohésion des territoi
 
 La loi de finances rectificative a majoré les crédits du programme 109 de 626 987 285 € en AE et en CP, avec pour objectif d’assurer l’équilibre du FNAL en 2019, à la suite du report de la mise en œuvre de la réforme "APL en temps réel".
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p071-t245 pages=71 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2161,10 +2096,8 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 <!-- p. 72 -->
 <!-- entete-page: 72 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p072-t157 pages=72 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -2174,10 +2107,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2019 sur engagements 2019 (P4) | 0 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p072-t400 pages=72 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2203,10 +2134,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### Aides personnelles
-
 <!-- tableau id=p073-t218 pages=73 -->
-Aides personnelles
+- **Titre** : Aides personnelles
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2214,10 +2143,8 @@ Aides personnelles
 | Crédits de paiement |  | 13 429 134 317 | 13 429 134 317 |  | 14 058 952 975 | 14 058 952 975 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p073-t361 pages=73 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2282,10 +2209,8 @@ Sur la base des données comptables disponibles en janvier 2020, le niveau de de
 
 ### Action 02
 
-### Information relative au logement et accompagnement des publics en difficulté
-
 <!-- tableau id=p075-t162 pages=75 -->
-Information relative au logement et accompagnement des publics en difficulté
+- **Titre** : Information relative au logement et accompagnement des publics en difficulté
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2293,10 +2218,8 @@ Information relative au logement et accompagnement des publics en difficulté
 | Crédits de paiement |  | 8 317 400 | 8 317 400 |  | 7 982 577 | 7 982 577 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p075-t304 pages=75 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2334,10 +2257,8 @@ Ce soutien financier a permis de soutenir :
 
 ### Action 03
 
-### Sécurisation des risques locatifs
-
 <!-- tableau id=p076-t308 pages=76 -->
-Sécurisation des risques locatifs
+- **Titre** : Sécurisation des risques locatifs
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2345,10 +2266,8 @@ Sécurisation des risques locatifs
 | Crédits de paiement |  | 5 100 000 | 5 100 000 |  | 2 603 450 | 2 603 450 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p076-t451 pages=76 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2526,10 +2445,8 @@ La démarche "Ateliers des Territoires" a ainsi été enrichie avec la mise en p
 
 Par ailleurs, depuis le lancement du label EcoQuartier en 2012, 500 opérations sont engagées dans le label en fin d’année 2019. La 7ème campagne de labellisation menée tout au long de l’année 2019 s’est traduite par 87 nouvelles opérations marquant l’engouement toujours croissant des collectivités pour cette démarche.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p083-t300 pages=83 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2561,7 +2478,7 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1     mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p084-t284 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2017 Réalisation › Sans objet | 2018 Réalisation › Sans objet | 2019 Prévision PAP 2019 › Sans objet | 2019 Prévision actualisée › Sans objet | 2019 Réalisation › Sans objet | 2020 Cible PAP 2019 › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2610,7 +2527,7 @@ A noter que la mise à jour du zonage peut influer sur l’amélioration ou la d
 ### INDICATEUR 1.2 Pourcentage de logements locatifs sociaux financés (en PLUS, PLAI) et agréés (en PLS) par zone
 
 <!-- tableau id=p085-t163 pages=85 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2639,7 +2556,7 @@ A noter que la mise à jour du zonage peut influer sur l’amélioration ou la d
 ### INDICATEUR 1.3 Part des personnes auxquelles une offre de logement adaptée a été faite dans le cadre de la mise en œuvre du droit au logement opposable
 
 <!-- tableau id=p085-t506 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2670,7 +2587,7 @@ Le mode de calcul retenu pour ce sous-indicateur mesure un « flux » et non une
 ### INDICATEUR 1.4 Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain
 
 <!-- tableau id=p086-t187 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2758,7 +2675,7 @@ Il faut noter que certaines réformes des attributions sont encore en cours de d
 ### INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p088-t236 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2804,7 +2721,7 @@ Il est, en outre, à noter que certaines communes déficitaires rencontrent des 
 ### INDICATEUR 3.1 Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
 <!-- tableau id=p089-t346 pages=89 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2867,7 +2784,7 @@ En 2019, l’Anah a enfin contribué à la rénovation de 22 837 logements en co
 ### INDICATEUR 4.1 Pourcentage des bénéficiaires du PTZ+ par catégorie de revenus
 
 <!-- tableau id=p090-t507 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2898,7 +2815,7 @@ En revanche, sur l’année 2019, on constate une baisse de la part des ménages
 ### INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
 <!-- tableau id=p091-t236 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2952,7 +2869,7 @@ Au total, ces dispositifs doivent contribuer à l’objectif de 500 000 rénova
 ### INDICATEUR 6.1 Taux de pénétration de la planification urbaine intercommunale
 
 <!-- tableau id=p092-t364 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3000,7 +2917,7 @@ A noter que suite aux évolutions territoriales, notamment depuis la loi NOTRe q
 ### INDICATEUR 6.2 Développement des pôles urbains d'intérêt national
 
 <!-- tableau id=p093-t163 pages=93 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3088,10 +3005,8 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p095-t262 pages=95 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3115,10 +3030,8 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 | Total des AE consommées |  | 84 030 602 | 3 196 123 | 597 826 253 | 3 000 000 | 688 052 978 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p095-t594 pages=95-96 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3147,10 +3060,8 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p096-t373 pages=96 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3171,10 +3082,8 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 | Total des AE consommées |  | 66 909 131 | 2 139 432 | 624 960 500 |  | 694 009 063 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p096-t650 pages=96-97 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3220,16 +3129,14 @@ La baisse de la production, d'un tiers en moyenne, ne concerne que quatre territ
 | Ouvertures et annulations* hors titre 2 |  | \+857 611 987 |  |  | \+618 708 282 |  |
 | Total* | 694 009 063 | 1 148 782 131 | 688 052 978 | 684 955 061 | 899 878 426 | 644 653 571 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p098-t152 pages=98 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2018 | Autorisations d'engagement › Prévues en LFI pour 2019 | Autorisations d'engagement › Ouvertes en 2019 | Crédits de paiement › Ouverts en 2018 | Crédits de paiement › Prévus en LFI pour 2019 | Crédits de paiement › Ouverts en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3240,10 +3147,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE RATTACHEMENT D'ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p098-t382 pages=98 -->
-ARRÊTÉS DE RATTACHEMENT D'ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE RATTACHEMENT D'ATTRIBUTIONS DE PRODUITS
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3260,10 +3165,8 @@ ARRÊTÉS DE RATTACHEMENT D'ATTRIBUTIONS DE PRODUITS
 | Total |  | 7 533 |  | 7 533 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
-
 <!-- tableau id=p098-t631 pages=98 -->
-ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3281,10 +3184,8 @@ ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
 <!-- p. 99 -->
 <!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 99 -->
 
-### ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
-
 <!-- tableau id=p099-t164 pages=99 -->
-ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3292,10 +3193,8 @@ ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
 | Total |  | 32 523 303 |  | 154 972 282 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE TRANCHES FONCTIONNELLES
-
 <!-- tableau id=p099-t292 pages=99 -->
-ARRÊTÉS DE REPORT DE TRANCHES FONCTIONNELLES
+- **Titre** : ARRÊTÉS DE REPORT DE TRANCHES FONCTIONNELLES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3303,10 +3202,8 @@ ARRÊTÉS DE REPORT DE TRANCHES FONCTIONNELLES
 | Total |  | 600 333 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
-
 <!-- tableau id=p099-t420 pages=99 -->
-ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3314,10 +3211,8 @@ ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 | Total |  | 10 689 764 |  | 8 399 637 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p099-t548 pages=99 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3325,10 +3220,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 371 534 |  | 16 577 684 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p099-t676 pages=99 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3352,10 +3245,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
-
-<!-- tableau id=p100-t406 pages=100-106 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
+<!-- tableau id=p100-t406 pages=100-106 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -3413,10 +3305,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (48)
 <!-- p. 106 -->
 <!-- entete-page: 106 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p106-t568 pages=106 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p106-t568 pages=106 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -3428,10 +3319,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 107 -->
 <!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 107 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p107-t149 pages=107 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p107-t149 pages=107 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -3442,10 +3332,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 | Coût total des dépenses fiscales | 2 094 | 1 006 | 1 257 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p107-t566 pages=107 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p107-t566 pages=107 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -3461,10 +3350,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p108-t264 pages=108 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3487,7 +3374,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | Total des crédits consommés |  |  | 688 052 978 | 688 052 978 |  | 644 653 571 | 644 653 571 |
 | Crédits ouverts - crédits consommés |  |  | \+460 729 153 | \+460 729 153 |  | \+255 224 855 | \+255 224 855 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 Concernant la consommation des crédits du programme, il est à noter que les montants mentionnés dans les tableaux rendent compte de l'exécution issue de la comptabilité budgétaire. Outre la consommation effective de crédits (AE ou CP) durant l’année 2019, ces données prennent en compte les retraits d’engagements juridiques non recyclés. Toute annulation d’un engagement pris par l’État minore d’autant la consommation des AE (ex : l’annulation en 2019 d’un engagement de 2016 d’un montant de 100 000 € minore la consommation en AE de l’année 2019 de 100 000 €). Si le retrait d’engagement est technique (ex : changement de comptable assignataire, rectification d’une erreur d’imputation comptable), un nouvel engagement est entré dans le logiciel comptable et l’opération est neutre d’un point de vue budgétaire (le recyclage compensant le retrait d’engagement). Si l’engagement juridique n’est pas recyclé (ex : une opération de logement social est annulée), l’opération de retrait crée une minoration de la consommation de l’année.
@@ -3499,10 +3386,8 @@ La consommation retraitée du programme 135 est donc de 719 543 320 € en AE et
 <!-- p. 109 -->
 <!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 109 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p109-t136 pages=109 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3521,10 +3406,8 @@ L’amendement n°II-25 a minoré de 2 093 383 € en AE et en CP les crédits 
 
 L’amendement n°1362 a rétabli les crédits de la mission cohésion des territoires en deuxième lecture à l’assemblée nationale, et a majoré de 10 235 559 € en AE et 235 559 e en CP les crédits du programme 135, afin de compenser les impacts du rendez-vous salarial (235 559 € en AE et en CP) et de poursuivre le financement de la rénovation des cités minières du Nord et du Pas-de-Calais, dans le cadre de l’engagement pour le renouveau du bassin minier (10 000 000 € en AE).
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p109-t538 pages=109 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3542,7 +3425,7 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p110-t227 pages=110 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2019 › Autorisations d'engagement | Prévision 2019 › Crédits de paiement | Consommation 2019 › Autorisations d'engagement | Consommation 2019 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3551,7 +3434,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p110-t350 pages=110 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2019 › Autorisations d'engagement | Prévision 2019 › Crédits de paiement | Consommation 2019 › Autorisations d'engagement | Consommation 2019 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3576,10 +3459,8 @@ Les versements réalisés aux EPA hors Île-de-France ont été conformes aux pr
 <!-- p. 111 -->
 <!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 111 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p111-t157 pages=111 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -3589,10 +3470,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 460 009 999 | dont CP consommés en 2019 sur engagements 2019 (P4) | 0 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p111-t400 pages=111 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3625,10 +3504,8 @@ Le montant des restes à payer est structurellement élevé car les paiements s�
 
 ### Action 01
 
-### Construction locative et amélioration du parc
-
 <!-- tableau id=p113-t218 pages=113 -->
-Construction locative et amélioration du parc
+- **Titre** : Construction locative et amélioration du parc
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3636,10 +3513,8 @@ Construction locative et amélioration du parc
 | Crédits de paiement |  | 463 025 698 | 463 025 698 |  | 391 756 554 | 391 756 554 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p113-t361 pages=113 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3701,7 +3576,7 @@ A titre d'information, le nombre de logements sociaux (reconstitution de l’off
 #### Synthèse logement locatif social
 
 <!-- tableau id=p115-t175 pages=115 -->
-Le tableau ci-après recense les réalisations physiques au regard des objectifs physiques initiaux.
+- **Titre** : Le tableau ci-après recense les réalisations physiques au regard des objectifs physiques initiaux.
 
 |  | Réalisation (en nombre de logements financés ou agréés) | Financement constaté Coût budgétaire moyen (€/lgt) |
 | --- | --- | --- |
@@ -3747,10 +3622,8 @@ En outre, ont également financées sur cette enveloppe, à hauteur de 1,5 M€ 
 
 ### Action 02
 
-### Soutien à l'accession à la propriété
-
 <!-- tableau id=p116-t264 pages=116 -->
-Soutien à l'accession à la propriété
+- **Titre** : Soutien à l'accession à la propriété
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3758,10 +3631,8 @@ Soutien à l'accession à la propriété
 | Crédits de paiement |  | 3 994 162 | 3 994 162 |  | 3 874 337 | 3 874 337 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p116-t407 pages=116 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3778,10 +3649,8 @@ Une répartition analytique des coûts de fonctionnement de la SGFGAS est réali
 
 ### Action 03
 
-### Lutte contre l'habitat indigne
-
 <!-- tableau id=p116-t717 pages=116 -->
-Lutte contre l'habitat indigne
+- **Titre** : Lutte contre l'habitat indigne
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3792,10 +3661,8 @@ Lutte contre l'habitat indigne
 <!-- p. 117 -->
 <!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 117 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p117-t145 pages=117 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3834,10 +3701,8 @@ En 2019, le programme 135 a effectué un versement de 7 M€ au profit de l’An
 
 ### Action 04
 
-### Réglementation, politique technique et qualité de la construction
-
 <!-- tableau id=p118-t176 pages=118 -->
-Réglementation, politique technique et qualité de la construction
+- **Titre** : Réglementation, politique technique et qualité de la construction
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3845,10 +3710,8 @@ Réglementation, politique technique et qualité de la construction
 | Crédits de paiement |  | 161 422 968 | 161 422 968 |  | 153 421 271 | 153 421 271 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p118-t318 pages=118 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3933,10 +3796,8 @@ Cette contribution relève du « Grand Plan d’Investissement » et permet de
 
 En complément, 0,47 M€ ont été versés à l’Anah afin de lancer une expérimentation visant à financer intégralement des diagnostics énergétiques pour les ménages les plus modestes.
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p120-t378 pages=120 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Prévisions LFI › Titre 2 | Prévisions LFI › Autres titres | Prévisions LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3948,10 +3809,8 @@ La contribution du programme 135 au Grand plan d’investissement se décompose 
 
 ### Action 05
 
-### Soutien
-
 <!-- tableau id=p120-t599 pages=120 -->
-Soutien
+- **Titre** : Soutien
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3962,10 +3821,8 @@ Soutien
 <!-- p. 121 -->
 <!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 121 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p121-t145 pages=121 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4081,10 +3938,8 @@ Par ailleurs, le Geoportail de l’urbanisme, qui permet un accès dématériali
 
 ### Action 07
 
-### Urbanisme et aménagement
-
 <!-- tableau id=p124-t162 pages=124 -->
-Urbanisme et aménagement
+- **Titre** : Urbanisme et aménagement
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4092,10 +3947,8 @@ Urbanisme et aménagement
 | Crédits de paiement |  | 61 768 520 | 61 768 520 |  | 57 901 858 | 57 901 858 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p124-t304 pages=124 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4317,10 +4170,8 @@ La LFI a doté le programme d’une mesure nouvelle destinée au financement de 
 
 Par ailleurs, en 2019, la LFR a ouvert 20 M€ d’AE complémentaires au Programme 135 afin de permettre le financement du franchissement urbain de Pleyel. Il est également à noter la mobilisation de 2 M€ d’AE et de CP afin de contribuer à la recapitalisation de l’EPA ORSA.
 
-### Exécution 2019 de la brique politique d’aménagement
-
 <!-- tableau id=p130-t463 pages=130-131 -->
-Exécution 2019 de la brique politique d’aménagement
+- **Titre** : Exécution 2019 de la brique politique d’aménagement
 
 |  | Réalisation 2019 (AE) | Réalisation 2019 (CP) |
 | --- | --- | --- |
@@ -4366,10 +4217,8 @@ Exécution 2019 de la brique politique d’aménagement
 
 ### Action 08
 
-### Grand Paris
-
 <!-- tableau id=p131-t417 pages=131 -->
-Grand Paris
+- **Titre** : Grand Paris
 
 |  | Prévision LFI | Prévision LFI | Prévision LFI | Réalisation | Réalisation | Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4378,10 +4227,8 @@ Grand Paris
 | Crédits de paiement |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p131-t563 pages=131 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Autorisations d'engagement | Crédits de paiement |  |
 | --- | --- | --- | --- |
@@ -4393,10 +4240,8 @@ Grand Paris
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p132-t203 pages=132 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 | Opérateur financé (Programme chef de file) | Prévision LFI › Autorisations d'engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d'engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4441,10 +4286,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
-
 <!-- tableau id=p133-t182 pages=133 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
-EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
 | Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4464,13 +4307,11 @@ EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 | + | Prévision 2019 | 0 | 281 | 0 | 0 | 0 | 0 |
 | + | Réalisation 2019 | 0 | 271 | 12 | 0 | 12 | 0 |
 
-* Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
+- **Note** : * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p133-t439 pages=133 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -4484,7 +4325,7 @@ PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 | Abattements techniques | 0 | 0 |
 | Emplois sous plafond 2019 * | 281 | 271 |
 
-* Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
+- **Note** : * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
 
 <!-- tableau id=p133-t622 pages=133 -->
@@ -4493,10 +4334,8 @@ PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 | Schéma d'emplois 2019 en ETP | -4 | 0 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS
-
 <!-- tableau id=p133-t709 pages=133 -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS
 
 |  | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -4539,10 +4378,8 @@ Pour mettre en œuvre les politiques dont elle a la charge, l’Agence s’appui
 
 Les emplois hors plafond de l’Agence sont uniquement des apprentis.
 
-### Capacité d’engagement de l’ANAH en 2019 (crédits d’intervention) :
-
 <!-- tableau id=p135-t235 pages=135 -->
-Capacité d’engagement de l’ANAH en 2019 (crédits d’intervention) :
+- **Titre** : Capacité d’engagement de l’ANAH en 2019 (crédits d’intervention) :
 
 |  | BI 2019 | Engagements 2019 |
 | --- | --- | --- |
@@ -4567,10 +4404,9 @@ Le programme « Habiter Mieux » en faveur de la rénovation énergétique irrig
 <!-- p. 136 -->
 <!-- entete-page: 136 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p136-t149 pages=136 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p136-t149 pages=136 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2018 (RAP) › Autorisations d'engagement | Réalisation 2018 (RAP) › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4583,10 +4419,9 @@ FINANCEMENT DE L'ÉTAT
 
 Avertissement Le compte financier de l’opérateur a été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p136-t390 pages=136 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p136-t390 pages=136 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2019 | Compte financier 2019 * | Produits | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4603,16 +4438,15 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 19 021 | Résultat : perte | 3 973 |  |
 | Total : équilibre du CR | 668 354 | 669 307 | Total : équilibre du CR | 668 354 | 669 307 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 137 -->
 <!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 137 -->
 
-### TABLEAU DE FINANCEMENT ABRÉGÉ
-
-<!-- tableau id=p137-t141 pages=137 unite="(en milliers d'euros)" -->
-TABLEAU DE FINANCEMENT ABRÉGÉ
+<!-- tableau id=p137-t141 pages=137 -->
+- **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2019 | Compte financier 2019 * | Ressources | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4624,15 +4458,14 @@ TABLEAU DE FINANCEMENT ABRÉGÉ
 | Total des emplois | 3 686 | 6 849 | Total des ressources | 1 555 | 20 403 |
 | Augmentation du fonds de roulement |  | 13 554 | Diminution du fonds de roulement | 2 131 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le solde budgétaire déficitaire du budget 2020 est cohérent avec la trajectoire financière de l’Agence qui prévoit un apurement progressif de l’excédent budgétaire constaté fin 2018 suite à la saturation du plafond de recettes de quotas carbone au cours de l’exercice (trésorerie excédentaire de 310,8 M€ fin 2018). Le budget 2020 prend également en compte l’absorption d’une partie des dossiers « Habiter Mieux Agilité » déposés en 2019 mais n’ayant pu être traités avant le 1er janvier 2020.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p137-t432 pages=137 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p137-t432 pages=137 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2019 › AE | Budget initial 2019 › CP | Compte financier 2019 * › AE | Compte financier 2019 * › CP |
 | --- | --- | --- | --- | --- |
@@ -4643,10 +4476,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 896 310 | 664 090 | 993 948 | 634 068 |
 | Dépenses de pensions civiles globales | 869 | 869 | 840 | 840 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p137-t592 pages=137 unite="(en milliers d'euros)" -->
+<!-- tableau id=p137-t592 pages=137 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
 | Recettes globalisées | 654 958 | 664 912 |
@@ -4663,16 +4498,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 30 943 |
 | Solde budgétaire (déficit) (D2 = B – C) | 9 131 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 138 -->
 <!-- entete-page: 138 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p138-t162 pages=138 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p138-t162 pages=138 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4685,13 +4519,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 9 420 | 7 802 | 8 064 | 874 100 | 642 920 | 4 988 | 3 686 | 896 310 | 664 090 |
 | + | Compte financier * | 8 793 | 7 809 | 7 353 | 971 733 | 611 018 | 5 613 | 6 904 | 993 948 | 634 068 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p138-t376 pages=138 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p138-t376 pages=138 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
@@ -4705,10 +4538,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 99 331 | 107 946 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p138-t582 pages=138 unite="(en milliers d'euros)" -->
+<!-- tableau id=p138-t582 pages=138 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 30 943 |
@@ -4721,16 +4556,14 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 90 431 | 58 405 |
 | Total des financements | 99 331 | 107 946 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 139 -->
 <!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 139 -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p139-t136 pages=139 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2018 (1) | Prévision 2019 (2) | Réalisation 2019 |
 | --- | --- | --- | --- |
@@ -4834,10 +4667,9 @@ La CGLLS a accordé sa garantie pour 43 M€ de prêts à 37 organismes en 2019 
 
 - la cotisation ANCOLS : depuis 2015, la CGLLS recouvre la cotisation destinée au financement de l’Agence nationale de contrôle des organismes de logement social (ANCOLS). L’assiette de cette cotisation étant la même que celle de la cotisation perçue par la CGLLS, la Caisse a été chargée d’effectuer, via sa plate-forme de télédéclaration, le recouvrement de la cotisation ANCOLS. Le produit ainsi collecté est versé à l’ANCOLS dans la limite d’un plafond fixé en loi de finances, la somme excédant ce plafond étant versée au budget général de l’État. Cette « cotisation ANCOLS », dont le montant s’est élevé à 11,578 M€, est comptabilisée en compte de tiers par la CGLLS puisqu’elle n’impacte pas le budget de l’établissement qui n’agit que comme prestataire de service à titre gratuit.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p141-t570 pages=141 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p141-t570 pages=141 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 |  | Réalisation 2018 (RAP) | Réalisation 2018 (RAP) | LFI 2019 | LFI 2019 | Réalisation 2019 | Réalisation 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4852,10 +4684,9 @@ FINANCEMENT DE L'ÉTAT
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p142-t213 pages=142 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p142-t213 pages=142 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2019 | Compte financier 2019 * | Produits | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4870,13 +4701,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte |  | 5 758 |
 | Total : équilibre du CR | 762 641 | 705 330 | Total : équilibre du CR | 762 641 | 705 330 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### TABLEAU DE FINANCEMENT ABRÉGÉ
-
-<!-- tableau id=p142-t506 pages=142 unite="(en milliers d'euros)" -->
-TABLEAU DE FINANCEMENT ABRÉGÉ
+<!-- tableau id=p142-t506 pages=142 -->
+- **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2019 | Compte financier 2019 * | Ressources | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4888,7 +4718,7 @@ TABLEAU DE FINANCEMENT ABRÉGÉ
 | Total des emplois | 5 767 | 198 | Total des ressources Diminution du fonds de roulement | 19 854 | 9 067 |
 | Augmentation du fonds de roulement | 14 087 | 8 869 |  |  |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 En 2020, la forte diminution du budget de la CGLLS est liée à une modification du financement du Fonds national des aides à la pierre (FNAP). Ainsi, suite à la signature d'un pacte d'investissement pour la période 2020-2022 entre l'État et les représentants du secteur HLM, la contribution annuelle de la CGLLS au FNAP diminue de 375 M€ à 75 M€.
@@ -4896,10 +4726,9 @@ En 2020, la forte diminution du budget de la CGLLS est liée à une modification
 <!-- p. 143 -->
 <!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 143 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p143-t144 pages=143 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p143-t144 pages=143 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2019 › AE | Budget initial 2019 › CP | Compte financier 2019 * › AE | Compte financier 2019 * › CP |
 | --- | --- | --- | --- | --- |
@@ -4910,10 +4739,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 740 109 | 690 061 | 700 870 | 647 839 |
 | Dépenses de pensions civiles globales | 365 | 365 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p143-t303 pages=143 unite="(en milliers d'euros)" -->
+<!-- tableau id=p143-t303 pages=143 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
 | Recettes globalisées | 706 671 | 647 347 |
@@ -4930,13 +4761,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 16 610 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 492 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p143-t568 pages=143 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p143-t568 pages=143 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4955,16 +4785,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 2 697 | 1 172 | 1 468 | 735 800 | 685 346 | 440 | 550 | 740 109 | 690 061 |
 | + | Compte financier * | 2 551 | 3 480 | 1 311 | 694 659 | 643 730 | 180 | 247 | 700 870 | 647 839 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p144-t164 pages=144 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p144-t164 pages=144 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
@@ -4978,10 +4807,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 14 117 | 1 447 |
 | Total des besoins | 63 668 | 44 146 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p144-t371 pages=144 unite="(en milliers d'euros)" -->
+<!-- tableau id=p144-t371 pages=144 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 16 610 | 0 |
@@ -4994,13 +4825,11 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 0 |
 | Total des financements | 63 668 | 44 146 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p144-t611 pages=144 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2018 (1) | Prévision 2019 (2) | Réalisation 2019 |
 | --- | --- | --- | --- |
@@ -5043,10 +4872,9 @@ En 2019, 101 rapports définitifs ont été adressés aux organismes contrôlés
 
 Parmi ces études, à titre d’illustration, peuvent notamment être citées l’étude sur la PEEC et le financement du logement social, l’étude sur l’efficacité et efficience de l’emploi des ressources de la PEEC agricole, l’étude sur l’adéquation entre l’offre et la demande de logement social en France métropolitaine, celle sur la mobilité interne au sein du parc des OLS ainsi que celle sur les loyers principaux des organismes de logement social à la relocation.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p145-t601 pages=145 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p145-t601 pages=145 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 |  | Réalisation 2018 (RAP) | Réalisation 2018 (RAP) | LFI 2019 | LFI 2019 | Réalisation 2019 | Réalisation 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5061,10 +4889,9 @@ FINANCEMENT DE L'ÉTAT
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p146-t213 pages=146 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p146-t213 pages=146 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont charges de pensions civiles | Budget initial 2019 › 15 567 2 629 | Compte financier 2019 * › 14 482 2 471 | Produits › Subventions de l'État – subventions pour charges de service public – crédits d'intervention( transfert) | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5078,13 +4905,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 2 140 | 79 |
 | Total : équilibre du CR | 20 232 | 18 334 | Total : équilibre du CR | 20 232 | 18 334 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### TABLEAU DE FINANCEMENT ABRÉGÉ
-
-<!-- tableau id=p146-t506 pages=146 unite="(en milliers d'euros)" -->
-TABLEAU DE FINANCEMENT ABRÉGÉ
+<!-- tableau id=p146-t506 pages=146 -->
+- **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2019 | Compte financier 2019 * | Ressources | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5096,7 +4922,7 @@ TABLEAU DE FINANCEMENT ABRÉGÉ
 | Total des emplois Augmentation du fonds de roulement | 1 903 | 521 | Total des ressources | 82 | 357 |
 |  |  |  | Diminution du fonds de roulement | 1 821 | 164 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 ### Charges (compte financier 2019)
@@ -5114,10 +4940,9 @@ Les recettes de l’ANCOLS proviennent principalement du produit de deux taxes a
 
 Les autres produits concernent presque uniquement des reprises sur provisions.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p147-t369 pages=147 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p147-t369 pages=147 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2019 › AE | Budget initial 2019 › CP | Compte financier 2019 * › AE | Compte financier 2019 * › CP |
 | --- | --- | --- | --- | --- |
@@ -5128,10 +4953,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 18 584 | 19 755 | 17 060 | 18 029 |
 | Dépenses de pensions civiles globales | 2 629 | 2 629 | 2 471 | 2 471 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p147-t529 pages=147 unite="(en milliers d'euros)" -->
+<!-- tableau id=p147-t529 pages=147 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
 | Recettes globalisées | 17 804 | 17 875 |
@@ -5148,16 +4975,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 1 951 | 154 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p148-t141 pages=148 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p148-t141 pages=148 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5170,13 +4996,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 15 567 | 2 597 | 3 532 | 0 | 0 | 420 | 656 | 18 584 | 19 755 |
 | + | Compte financier * | 14 437 | 2 318 | 3 024 | 0 | 0 | 305 | 567 | 17 060 | 18 028 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p148-t356 pages=148 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p148-t356 pages=148 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
@@ -5190,10 +5015,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 1 951 | 155 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p148-t562 pages=148 unite="(en milliers d'euros)" -->
+<!-- tableau id=p148-t562 pages=148 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -5206,16 +5033,14 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 1 869 | 73 |
 | Total des financements | 1 951 | 155 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 149 -->
 <!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 149 -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p149-t136 pages=149 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2018 (1) | Prévision 2019 (2) | Réalisation 2019 |
 | --- | --- | --- | --- |
@@ -5272,10 +5097,9 @@ Le FNAP finance trois types d’opérations sur le programme 135 :
 
 Le montant des engagements de financement correspond aux engagements pris par le FNAP dans l’avenant n°4 de la convention État-FNAP, dans lequel le FNAP s’engage à apporter une contribution à l’État de même montant que les autorisations d’engagements pris au titre des nouvelles opérations d’aides à la pierre (AE=CP).
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p150-t614 pages=150 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p150-t614 pages=150 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2018 (RAP) › Autorisations d'engagement | Réalisation 2018 (RAP) › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5291,10 +5115,9 @@ FINANCEMENT DE L'ÉTAT
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p151-t213 pages=151 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p151-t213 pages=151 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont charges de pensions civiles | Budget initial 2019 | Compte financier 2019 * | Produits › Subventions de l'État – subventions pour charges de service public – crédits d'intervention( transfert) | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5305,13 +5128,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 5 423 | 8 925 |
 | Total : équilibre du CR | 467 823 | 467 763 | Total : équilibre du CR | 467 823 | 467 763 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### TABLEAU DE FINANCEMENT ABRÉGÉ
-
-<!-- tableau id=p151-t506 pages=151 unite="(en milliers d'euros)" -->
-TABLEAU DE FINANCEMENT ABRÉGÉ
+<!-- tableau id=p151-t506 pages=151 -->
+- **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2019 | Compte financier 2019 * | Ressources | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5322,7 +5144,7 @@ TABLEAU DE FINANCEMENT ABRÉGÉ
 | Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
 | Total des emplois Augmentation du fonds de roulement | 5 423 | 8 925 | Total des ressources Diminution du fonds de roulement | 5 423 | 8 925 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 La baisse entre 2019 et 2020 de la fiscalité affectée est en miroir de la hausse des autres produits. En effet, suite à la signature d'un pacte d'investissement pour la période 2020-2022 entre l'État et les représentants du secteur HLM, la contribution annuelle de la CGLLS au FNAP (comptabilisée en taxe affectée) diminue de 300 M€. En contrepartie, Action Logement s'est engagé à porter sa contribution de 50 M€ par an à 350 M€ par an (comptabilisé dans les autres produits).
@@ -5330,10 +5152,9 @@ La baisse entre 2019 et 2020 de la fiscalité affectée est en miroir de la haus
 <!-- p. 152 -->
 <!-- entete-page: 152 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLR 2019 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p152-t144 pages=152 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p152-t144 pages=152 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2019 › AE | Budget initial 2019 › CP | Compte financier 2019 * › AE | Compte financier 2019 * › CP |
 | --- | --- | --- | --- | --- |
@@ -5344,10 +5165,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 467 823 | 467 823 | 467 764 | 467 764 |
 | Dépenses de pensions civiles globales | 0 | 0 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p152-t303 pages=152 unite="(en milliers d'euros)" -->
+<!-- tableau id=p152-t303 pages=152 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
 | Recettes globalisées | 434 000 | 431 179 |
@@ -5364,13 +5187,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 5 423 | 8 823 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p152-t568 pages=152 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p152-t568 pages=152 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5385,16 +5207,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 0 | 15 | 15 | 467 808 | 467 808 | 0 | 0 | 467 823 | 467 823 |
 | + | Compte financier * | 0 | 5 | 5 | 467 759 | 467 759 | 0 | 0 | 467 764 | 467 764 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 153 -->
 <!-- entete-page: PLR 2019 Urbanisme territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 153 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p153-t141 pages=153 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p153-t141 pages=153 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
@@ -5408,10 +5229,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 5 423 | 8 823 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p153-t348 pages=153 unite="(en milliers d'euros)" -->
+<!-- tableau id=p153-t348 pages=153 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2019 | Compte financier 2019 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -5424,7 +5247,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 5 423 | 8 184 |
 | Total des financements | 5 423 | 8 823 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 155 -->
@@ -5601,7 +5424,7 @@ Les orientations stratégiques de la politique de défense ont rendu nécessaire
 ### INDICATEUR 1.1     mission Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p162-t284 pages=162 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5621,7 +5444,7 @@ Lecture et pertinence :  L’indicateur est ciblé exclusivement sur deux zonage
 ### INDICATEUR 1.2 Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire
 
 <!-- tableau id=p162-t613 pages=162 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5666,7 +5489,7 @@ Les dossiers correspondant aux engagements de PAT sont hétérogènes d’une an
 ### INDICATEUR 2.1 Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR)
 
 <!-- tableau id=p164-t226 pages=164 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5686,7 +5509,7 @@ Dénominateur : nombre d’emplois directs inscrits dans l’objectif de créati
 ### INDICATEUR 2.2 Réduction du temps d'accès des usagers à une maison de services au public
 
 <!-- tableau id=p164-t463 pages=164 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5739,10 +5562,8 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p166-t262 pages=166 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5759,10 +5580,8 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 | Total des AE consommées |  | 19 379 032 | 16 098 680 | 274 773 | 146 607 509 |  | 182 359 994 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p166-t510 pages=166 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5781,10 +5600,8 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p167-t189 pages=167 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5798,10 +5615,8 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 | Total des AE consommées |  | 20 163 334 | 13 455 618 | 57 521 | 118 197 897 | 300 000 |  | 152 174 370 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p167-t380 pages=167 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5842,16 +5657,14 @@ Pour 2020, l’objectif est d’attirer plus de partenaires dans les MSAP et les
 | Ouvertures et annulations* hors titre 2 |  | \+11 879 136 |  |  | -2 355 666 |  |
 | Total* | 152 174 370 | 211 406 399 | 182 359 994 | 240 410 516 | 238 586 880 | 229 283 371 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p168-t506 pages=168 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2018 | Autorisations d'engagement › Prévues en LFI pour 2019 | Autorisations d'engagement › Ouvertes en 2019 | Crédits de paiement › Ouverts en 2018 | Crédits de paiement › Prévus en LFI pour 2019 | Crédits de paiement › Ouverts en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5865,10 +5678,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE RATTACHEMENT D'ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p169-t189 pages=169 -->
-ARRÊTÉS DE RATTACHEMENT D'ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE RATTACHEMENT D'ATTRIBUTIONS DE PRODUITS
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5876,10 +5687,8 @@ ARRÊTÉS DE RATTACHEMENT D'ATTRIBUTIONS DE PRODUITS
 | Total |  | 5 400 |  | 5 400 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
-
 <!-- tableau id=p169-t317 pages=169 -->
-ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5893,10 +5702,8 @@ ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
 | Total |  | 11 225 522 |  | 11 225 522 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
-
 <!-- tableau id=p169-t526 pages=169 -->
-ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5904,10 +5711,8 @@ ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
 | Total |  | 601 207 |  | 671 030 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
-
 <!-- tableau id=p169-t654 pages=169 -->
-ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5918,10 +5723,8 @@ ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 <!-- p. 170 -->
 <!-- entete-page: 170 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p170-t136 pages=170 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5931,10 +5734,8 @@ DÉCRETS DE TRANSFERT
 | Total |  | 4 434 800 |  | 4 434 800 |  | 2 293 000 |  | 2 293 000 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p170-t290 pages=170 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5942,10 +5743,8 @@ DÉCRETS DE VIREMENT
 | Total | 216 992 |  | 216 992 |  |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p170-t418 pages=170 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5953,10 +5752,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  | 88 625 | 7 350 839 | 88 625 | 23 393 298 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p170-t546 pages=170 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5980,10 +5777,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
-
-<!-- tableau id=p171-t406 pages=171-173 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
+<!-- tableau id=p171-t406 pages=171-173 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -6014,10 +5810,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (18)
 <!-- p. 174 -->
 <!-- entete-page: 174 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
-
-<!-- tableau id=p174-t149 pages=174 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
+<!-- tableau id=p174-t149 pages=174 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -6027,10 +5822,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 | Coût total des dépenses fiscales | 7 | 7 | 7 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
-
-<!-- tableau id=p174-t480 pages=174 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
+<!-- tableau id=p174-t480 pages=174 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -6047,10 +5841,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p175-t264 pages=175 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6066,7 +5858,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | Total des crédits consommés |  | 19 379 032 | 162 980 962 | 182 359 994 | 19 379 032 | 209 904 339 | 229 283 371 |
 | Crédits ouverts - crédits consommés |  | \+681 961 | \+28 364 444 | \+29 046 405 | \+681 961 | \+8 621 548 | \+9 303 509 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 Le tableau ci-dessous présente la consommation des crédits par action et dispositif du programme 112. Il intègre les retraitements techniques nécessaires et présentés dans le cadre de la justification au premier euro par action.
@@ -6107,10 +5899,8 @@ Le tableau ci-dessous présente la consommation des crédits par action et dispo
 <!-- p. 176 -->
 <!-- entete-page: 176 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p176-t418 pages=176 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6175,10 +5965,8 @@ En 2019, les ouvertures de fonds de concours et par voie d’attribution de prod
 <!-- p. 178 -->
 <!-- entete-page: 178 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p178-t136 pages=178 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6194,10 +5982,9 @@ Un surgel de 2 M€ en AE et 4,5 M€ en CP a par ailleurs été appliqué au 
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p178-t492 pages=178 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p178-t492 pages=178 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2018 (1) | Réalisation 2018 (2) | LFI + LFR 2019 (3) | Transferts de gestion 2019 (4) | Réalisation 2019 (5) | Écart à LFI + LFR 2019 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6209,7 +5996,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | \+4 | 267 | 265 | 0 | 251 | -14 |
 <!-- /tableau -->
 
-<!-- tableau id=p178-t664 pages=178 unite="(en ETPT)" -->
+<!-- tableau id=p178-t664 pages=178 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2019 (5-4)-(2-1)-(6+7+8) | dont extension en années pleines des schémas d'emplois 2018 sur 2019 | dont impact du schéma d'emplois 2019 sur 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1534 – Catégorie A + | 0 | 0 | \+2 | -2 | 0 | -2 |
@@ -6235,10 +6024,9 @@ La sous-consommation du plafond d’emplois s’explique par la création de l�
 
 Des corrections techniques (-1 ETPT) sont appliquées pour tenir compte des ajustements opérés dans le décompte par catégorie d'emplois.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p179-t406 pages=179 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p179-t406 pages=179 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6277,10 +6065,8 @@ Au cours de l’année 2019, 67 agents ont rejoint la structure :
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
 <!-- tableau id=p180-t172 pages=180 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2019 |
 | --- | --- | --- | --- |
@@ -6290,10 +6076,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Les effectifs du CGET sont positionnés en administration centrale, même si certains exercent leurs fonctions au sein des commissariats de massifs. Le nombre d’équivalent temps plein présents au 31 décembre 2019 est de 264,5 ETP.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p180-t318 pages=180 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -6302,10 +6086,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Transferts en gestion |  | 0 |
 <!-- /tableau -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p180-t481 pages=180 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -6328,10 +6110,8 @@ Le bureau des ressources humaines et de la masse salariale du CGET intervient à
 <!-- p. 181 -->
 <!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 181 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p181-t174 pages=181 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2018 | Prévision LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- |
@@ -6352,10 +6132,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 La consommation de la masse salariale s’établit pour l’exercice 2019 à 19 379 032 € (17 358 039 € pour les dépenses hors CAS et  2 020 994 € pour les dépenses CAS). Les prestations relatives aux allocations pour perte d’emploi (ARE) ont été versées pour un montant de 264 419  €. Le montant prévisionnel estimé au titre de ces prestations a été dépassé de 18 100 €, correspondant à une facture Pôle emploi relative à 2018 et réglée en 2019.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p181-t480 pages=181-182 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p181-t480 pages=181-182 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -6391,10 +6170,8 @@ La consommation de la masse salariale s’établit pour l’exercice 2019 à 19�
 <!-- p. 182 -->
 <!-- entete-page: 182 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p182-t271 pages=182 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6405,10 +6182,8 @@ COÛTS ENTRÉE-SORTIE
 | 1538 – Contractuels | 47 511 | 61 342 | 49 709 | 34 769 | 44 908 | 36 332 |
 <!-- /tableau -->
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p182-t437 pages=182 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -6434,7 +6209,7 @@ Les crédits hors titre 2 exécutés en 2019 au titre de l’action sociale du C
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p183-t227 pages=183 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2019 › Autorisations d'engagement | Prévision 2019 › Crédits de paiement | Consommation 2019 › Autorisations d'engagement | Consommation 2019 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6444,7 +6219,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p183-t379 pages=183 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2019 › Autorisations d'engagement | Prévision 2019 › Crédits de paiement | Consommation 2019 › Autorisations d'engagement | Consommation 2019 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6454,7 +6229,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p183-t532 pages=183 -->
-Génération CCT 2019-2022
+- **Titre** : Génération CCT 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2019 › Autorisations d'engagement | Prévision 2019 › Crédits de paiement | Consommation 2019 › Autorisations d'engagement | Consommation 2019 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6475,10 +6250,8 @@ Le montant total des CP affectés aux CPER et aux CCT représente près de la mo
 <!-- p. 185 -->
 <!-- entete-page: PLR 2019 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 185 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p185-t157 pages=185 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -6488,10 +6261,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 28 364 444 | dont CP consommés en 2019 sur engagements 2019 (P4) | 70 246 784 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p185-t400 pages=185 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6522,7 +6293,7 @@ En 2019, la consommation totale des crédits de paiement hors titre 2 du program
 ### 1) Consommation sur engagements antérieurs à 2019
 
 <!-- tableau id=p186-t243 pages=186 -->
-La répartition par dispositifs soutenus par le programme 112 a été la suivante :
+- **Titre** : La répartition par dispositifs soutenus par le programme 112 a été la suivante :
 
 | Dispositifs | Consommation en CP | dont couverture des engagements 2019 | dont couverture des engagements pris avant 2019 |
 | --- | --- | --- | --- |
@@ -6559,10 +6330,8 @@ Les principaux postes de dépenses concernés par des restes à payer au 31 déc
 
 ### Action 01
 
-### Attractivité économique et compétitivité des territoires
-
 <!-- tableau id=p187-t218 pages=187 -->
-Attractivité économique et compétitivité des territoires
+- **Titre** : Attractivité économique et compétitivité des territoires
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6584,10 +6353,8 @@ En effet, il convient d’ajouter les clôtures d’engagements juridiques sur d
 
 En conséquence des ajustements précisés ci-dessus, la consommation réellement imputable à l’action 01 s’élève à 57 000 471 € en AE et 58 450 501 € en CP.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p187-t669 pages=187-188 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6738,10 +6505,8 @@ Les crédits affichés sont de 240 000 € en CP. Ces crédits correspondent �
 
 ### Action 02
 
-### Développement solidaire et équilibré des territoires
-
 <!-- tableau id=p193-t162 pages=193 -->
-Développement solidaire et équilibré des territoires
+- **Titre** : Développement solidaire et équilibré des territoires
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6767,10 +6532,8 @@ Ensuite, il convient de corriger les différentes erreurs d’imputation. En eff
 
 En conséquence des ajustements précisés ci-dessus, la consommation réellement imputable à l’action 02 s’élève à 115 574 080 € en AE et 143 436 481 € en CP.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p193-t578 pages=193 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6915,10 +6678,8 @@ Les partenaires du CGET, œuvrant en faveur de l’aménagement du territoire (a
 
 ### Action 04
 
-### Instruments de pilotage et d'étude
-
 <!-- tableau id=p199-t162 pages=199 -->
-Instruments de pilotage et d'étude
+- **Titre** : Instruments de pilotage et d'étude
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6946,10 +6707,8 @@ Afin de retracer la consommation réelle de l’action 04, il convient de préci
 
 En conséquence des ajustements précisés ci-dessus, la consommation réellement imputable à l’action 04 s’élève à 10 758 220 € en AE et 8 017 355 € en CP pour 2019.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p199-t550 pages=199 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7077,10 +6836,8 @@ D’autre part, les dépenses d’intervention de l’action 04 concernent, pour
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p203-t203 pages=203-204 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 | Opérateur financé (Programme chef de file) | Prévision LFI › Autorisations d'engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d'engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7236,7 +6993,7 @@ Par ailleurs, la consolidation de la gouvernance du programme se poursuit avec l
 ### INDICATEUR 1.1 Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes
 
 <!-- tableau id=p208-t272 pages=208 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7273,7 +7030,7 @@ Les résultats 2019 montrent une poursuite de la tendance à la baisse depuis 20
 ### INDICATEUR 2.1 Qualité des équipements structurants de la Corse
 
 <!-- tableau id=p209-t212 pages=209 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7301,7 +7058,7 @@ Les mises en service prévues en 2020 de la traverse de Funtanone (1 minute de g
 ### INDICATEUR 3.1 Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone
 
 <!-- tableau id=p209-t600 pages=209 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7368,7 +7125,7 @@ Les mesures agro-environnementales et climatiques (MAEC) ont fait l’objet d’
 ### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p211-t220 pages=211 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7441,10 +7198,8 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p213-t262 pages=213 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7464,10 +7219,8 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 | Total des AE consommées |  | 3 473 295 | 15 315 | 35 030 732 | 38 519 342 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p213-t537 pages=213 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7493,10 +7246,8 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p214-t189 pages=214 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7514,10 +7265,8 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 | Total des AE consommées |  | 5 906 033 | 100 925 | 43 184 567 |  | 49 191 525 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p214-t423 pages=214 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7557,13 +7306,11 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 | Ouvertures et annulations* hors titre 2 |  | \+33 633 430 |  |  | \+34 102 920 |  |
 | Total* | 49 191 525 | 69 202 875 | 38 519 342 | 55 716 413 | 59 772 365 | 47 417 215 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p215-t510 pages=215 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2018 | Autorisations d'engagement › Prévues en LFI pour 2019 | Autorisations d'engagement › Ouvertes en 2019 | Crédits de paiement › Ouverts en 2018 | Crédits de paiement › Prévus en LFI pour 2019 | Crédits de paiement › Ouverts en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7577,10 +7324,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
-
 <!-- tableau id=p216-t189 pages=216 -->
-ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7591,10 +7336,8 @@ ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
 | Total |  | 20 000 000 |  | 16 900 000 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
-
 <!-- tableau id=p216-t357 pages=216 -->
-ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7602,10 +7345,8 @@ ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
 | Total |  | 8 850 513 |  | 11 653 750 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
-
 <!-- tableau id=p216-t485 pages=216 -->
-ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7613,10 +7354,8 @@ ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 | Total |  |  |  | 819 253 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p216-t613 pages=216 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7629,10 +7368,8 @@ DÉCRETS DE TRANSFERT
 <!-- p. 217 -->
 <!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 217 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p217-t136 pages=217 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7640,10 +7377,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 1 067 083 |  | 770 083 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p217-t264 pages=217 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7657,10 +7392,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p218-t264 pages=218 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7680,7 +7413,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  |  | 38 519 342 | 38 519 342 |  | 47 417 215 | 47 417 215 |
 | Crédits ouverts - crédits consommés |  |  | \+30 683 533 | \+30 683 533 |  | \+12 355 150 | \+12 355 150 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 Le tableau ci-dessus affiche la consommation après déduction des retraits d'engagements juridiques d'années antérieures (-7 366 437,02 € de REJB). En neutralisant ces retraits d'engagements juridiques d'années antérieures, le montant des dépenses effectuées en 2019 sur l’ensemble du programme s’élève à 45 789 347 € en AE et 47 417 215 € en CP.
@@ -7720,10 +7453,8 @@ L’action 09 a bénéficié, en loi de finances initiale, de l’ouverture de 3
 
 Les dépenses de l’action 09 s’élèvent à 3 855 013 € en AE et 2 264 535 € en CP, soit l'intégralité de sa ressource.
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p219-t548 pages=219 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7776,10 +7507,8 @@ Le montant des crédits restés disponibles à la clôture de l'exercice s'élè
 <!-- p. 221 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 221 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p221-t136 pages=221 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7794,10 +7523,8 @@ La réserve de précaution a été intégralement annulée en fin de gestion, en
 <!-- p. 222 -->
 <!-- entete-page: 222 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p222-t157 pages=222 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -7807,10 +7534,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 30 683 533 | dont CP consommés en 2019 sur engagements 2019 (P4) | 10 348 582 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p222-t400 pages=222 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7855,10 +7580,8 @@ Par ailleurs, le montant des AE non affectées non engagées au 31/12/2019 s'él
 
 ### Action 02
 
-### Eau - Agriculture en Bretagne
-
 <!-- tableau id=p224-t218 pages=224 -->
-Eau - Agriculture en Bretagne
+- **Titre** : Eau - Agriculture en Bretagne
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7868,10 +7591,8 @@ Eau - Agriculture en Bretagne
 
 Observation : le montant des autorisations d'engagement consommées en 2019 s'élève à 7 209 774 € sur l'action 02, avant déduction des 186 350 € de retraits d'engagements juridiques bruts (REJB).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p224-t389 pages=224 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7887,10 +7608,8 @@ Observation : le montant des autorisations d'engagement consommées en 2019 s'é
 | Total | 2 285 188 | 7 029 443 | 1 783 340 | 7 455 275 |
 <!-- /tableau -->
 
-### Les dépenses de l’action 02, avant déduction des retraits d'engagements juridiques bruts (REJB) est la suivante :
-
 <!-- tableau id=p224-t607 pages=224 -->
-Les dépenses de l’action 02, avant déduction des retraits d'engagements juridiques bruts (REJB) est la suivante :
+- **Titre** : Les dépenses de l’action 02, avant déduction des retraits d'engagements juridiques bruts (REJB) est la suivante :
 
 | Titre / Catégorie de la LOLf | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7978,10 +7697,8 @@ L’aide financière apportée en 2019 aux collectivités locales pour le ramass
 
 ### Action 04
 
-### Programme exceptionnel d'investissements en faveur de la Corse
-
 <!-- tableau id=p226-t678 pages=226 -->
-Programme exceptionnel d'investissements en faveur de la Corse
+- **Titre** : Programme exceptionnel d'investissements en faveur de la Corse
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7994,10 +7711,8 @@ Observation : le montant des autorisations d'engagement consommées en 2019 s'é
 <!-- p. 227 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 227 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p227-t145 pages=227 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8010,10 +7725,8 @@ Observation : le montant des autorisations d'engagement consommées en 2019 s'é
 | Total | 47 322 897 | 25 399 366 | 37 833 407 | 33 847 380 |
 <!-- /tableau -->
 
-### Les dépenses de l’action 04, avant déduction des retraits d'engagements juridiques bruts (REJB) est la suivante :
-
 <!-- tableau id=p227-t321 pages=227 -->
-Les dépenses de l’action 04, avant déduction des retraits d'engagements juridiques bruts (REJB) est la suivante :
+- **Titre** : Les dépenses de l’action 04, avant déduction des retraits d'engagements juridiques bruts (REJB) est la suivante :
 
 | Titre / Catégorie de la LOLf | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8108,10 +7821,8 @@ Le montant de 256 900 € a été engagé pour la réalisation d'une étude sur
 
 ### Action 06
 
-### Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
-
 <!-- tableau id=p229-t176 pages=229 -->
-Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
+- **Titre** : Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8119,10 +7830,8 @@ Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 | Crédits de paiement |  | 1 594 345 | 1 594 345 |  | 1 546 515 | 1 546 515 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p229-t318 pages=229 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8158,10 +7867,8 @@ Les crédits ont permis de solder les travaux de réfection de la passerelle de 
 
 ### Action 08
 
-### Plan chlordécone en Martinique et en Guadeloupe
-
 <!-- tableau id=p230-t176 pages=230 -->
-Plan chlordécone en Martinique et en Guadeloupe
+- **Titre** : Plan chlordécone en Martinique et en Guadeloupe
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8173,10 +7880,8 @@ Observation :
 
 Le montant des autorisations d'engagement consommées en 2019 s'élève à 2 431 672 € sur l'action 08, avant déduction des 196 152 € de retraits d'engagements juridiques bruts (REJB)
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p230-t358 pages=230 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8193,10 +7898,8 @@ Le montant des autorisations d'engagement consommées en 2019 s'élève à 2 43
 | Total | 1 987 120 | 2 235 521 | 1 981 490 | 2 303 511 |
 <!-- /tableau -->
 
-### Les dépenses de l’action 08, avant déduction des retraits d'engagements juridiques bruts (REJB) est la suivante :
-
 <!-- tableau id=p230-t590 pages=230 -->
-Les dépenses de l’action 08, avant déduction des retraits d'engagements juridiques bruts (REJB) est la suivante :
+- **Titre** : Les dépenses de l’action 08, avant déduction des retraits d'engagements juridiques bruts (REJB) est la suivante :
 
 | Titre / Catégorie de la LOLf | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8253,10 +7956,8 @@ Les crédits consacrés à cet axe concernent les actions 20 et 21 du plan chlor
 
 ### Action 09
 
-### Plan littoral 21
-
 <!-- tableau id=p232-t498 pages=232 -->
-Plan littoral 21
+- **Titre** : Plan littoral 21
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8264,10 +7965,8 @@ Plan littoral 21
 | Crédits de paiement |  | 2 476 863 | 2 476 863 |  | 2 264 535 | 2 264 535 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p232-t641 pages=232 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8304,10 +8003,8 @@ Les actions de remise en État et de valorisation des phares sont poursuivies av
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p234-t203 pages=234 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 | Opérateur financé (Programme chef de file) | Prévision LFI › Autorisations d'engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d'engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8481,10 +8178,8 @@ Depuis la loi du 22 juillet 2019 portant création de l’Agence nationale de co
 
 Par ailleurs, dans le cadre des futurs contrats de cohésion territoriale, l’ANCT souhaite répondre à la demande des collectivités de simplification et d’optimisation de l’offre contractuelle. Il s’agit de rapprocher et de mieux articuler les dispositifs de l’État portés par l’agence et ceux des régions en faveur des territoires.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p239-t528 pages=239 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -8508,7 +8203,7 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p240-t284 pages=240 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8550,7 +8245,7 @@ L’année 2019 présente une légère augmentation de l’écart toutes catégo
 ### INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p241-t232 pages=241 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8595,7 +8290,7 @@ L’écart entre les établissements REP+, situés à moins de 1 000 m d’un qu
 ### INDICATEUR 3.1 mission
 
 <!-- tableau id=p242-t220 pages=242 -->
-Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes (du point de vue de l'usager)
+- **Titre** : Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8637,7 +8332,7 @@ A la date de rédaction de ce rapport, les données de 2019 relatives à cet ind
 ### INDICATEUR 4.1 Suivi de la reconstitution de l'offre de logements locatifs sociaux dans le cadre des programmes de rénovation urbaine
 
 <!-- tableau id=p243-t346 pages=243 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8671,10 +8366,8 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p244-t262 pages=244 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8693,10 +8386,8 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 | Total des AE consommées |  | 1 019 293 | 32 297 060 | 545 415 | 437 763 788 |  | 471 625 556 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p244-t539 pages=244 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8720,10 +8411,8 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p245-t189 pages=245 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8739,10 +8428,8 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 | Total des AE consommées |  | 1 699 144 | 31 646 876 | 1 219 796 | 363 221 673 | 2 374 522 |  | 400 162 011 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p245-t409 pages=245 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8787,13 +8474,11 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 | Ouvertures et annulations* hors titre 2 |  | -18 744 698 |  |  | -13 224 059 |  |
 | Total* | 400 162 011 | 634 180 792 | 471 625 556 | 399 197 643 | 479 701 431 | 473 347 918 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p246-t620 pages=246 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2018 | Autorisations d'engagement › Prévues en LFI pour 2019 | Autorisations d'engagement › Ouvertes en 2019 | Crédits de paiement › Ouverts en 2018 | Crédits de paiement › Prévus en LFI pour 2019 | Crédits de paiement › Ouverts en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8807,10 +8492,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
-
 <!-- tableau id=p247-t189 pages=247 -->
-ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8818,10 +8501,8 @@ ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
 | Total |  | 350 000 |  | 350 000 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
-
 <!-- tableau id=p247-t317 pages=247 -->
-ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8829,10 +8510,8 @@ ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
 | Total |  | 507 |  | 507 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
-
 <!-- tableau id=p247-t445 pages=247 -->
-ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8840,10 +8519,8 @@ ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 | Total |  |  |  | 1 720 639 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p247-t573 pages=247 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8851,10 +8528,8 @@ DÉCRETS DE TRANSFERT
 | Total |  |  |  |  | 15 721 575 |  | 15 721 575 |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p247-t701 pages=247 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8865,10 +8540,8 @@ DÉCRETS DE VIREMENT
 <!-- p. 248 -->
 <!-- entete-page: 248 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p248-t136 pages=248 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8876,10 +8549,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  | 71 025 | 19 095 205 | 71 025 | 15 295 205 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p248-t264 pages=248 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8903,10 +8574,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p249-t406 pages=249 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p249-t406 pages=249 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -8920,10 +8590,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 <!-- p. 250 -->
 <!-- entete-page: 250 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (14)
-
-<!-- tableau id=p250-t149 pages=250-251 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (14)
+<!-- tableau id=p250-t149 pages=250-251 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (14)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -8950,10 +8619,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 252 -->
 <!-- entete-page: 252 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (14)
-
-<!-- tableau id=p252-t149 pages=252-253 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (14)
+<!-- tableau id=p252-t149 pages=252-253 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (14)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -8984,10 +8652,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p254-t264 pages=254 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9005,15 +8671,13 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | Total des crédits consommés |  | 1 019 293 | 470 606 263 | 471 625 556 | 1 019 293 | 472 328 624 | 473 347 918 |
 | Crédits ouverts - crédits consommés |  | \+2 390 117 | \+160 165 119 | \+162 555 236 | \+2 390 117 | \+3 963 397 | \+6 353 513 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 1 872 456
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p254-t587 pages=254 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9027,10 +8691,8 @@ Les crédits du programme 147 ont été minorés de 4 132 165 € en AE et en CP
 <!-- p. 255 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 255 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p255-t136 pages=255 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9046,10 +8708,9 @@ Par ailleurs, une mise en réserve complémentaire de 1 M€ en CP a été appli
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p255-t466 pages=255 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p255-t466 pages=255 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2018 (1) | Réalisation 2018 (2) | LFI + LFR 2019 (3) | Transferts de gestion 2019 (4) | Réalisation 2019 (5) | Écart à LFI + LFR 2019 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9058,7 +8719,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | -269 | 33 | 299 | -273 | 19 | -7 |
 <!-- /tableau -->
 
-<!-- tableau id=p255-t598 pages=255 unite="(en ETPT)" -->
+<!-- tableau id=p255-t598 pages=255 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2019 (5-4)-(2-1)-(6+7+8) | dont extension en années pleines des schémas d'emplois 2018 sur 2019 | dont impact du schéma d'emplois 2019 sur 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1535 – Catégorie A | 0 | 0 | -15 | \+11 | \+11 | 0 |
@@ -9079,10 +8742,9 @@ Les délégués du préfet étant systématiquement mis à disposition par d’a
 
 Le remboursement est forfaitaire (60 000 € pour un agent de catégorie A, 45 000 € pour un agent de catégorie B, CAS inclus). Cependant, la circulaire interministérielle N° CGET/DVCU/2017/114 du 21 avril 2017, relative aux missions, aux conditions d’exercice, aux modalités d’accompagnement et à la gestion administrative des délégués du préfet modifie les modalités de remboursements aux organismes hors État. Ainsi, les nouvelles conventions font l’objet d’un remboursement au coût réel.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p256-t330 pages=256 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p256-t330 pages=256 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9097,10 +8759,8 @@ Elle est inférieure de 7 ETPT par rapport au plafond d'emploi inscrit en LFI 20
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
 <!-- tableau id=p256-t554 pages=256 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2019 |
 | --- | --- | --- | --- |
@@ -9119,10 +8779,8 @@ Le schéma d’emplois fixé pour 2019 était de -8 ETP.
 <!-- p. 257 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 257 -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p257-t136 pages=257 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -9137,10 +8795,8 @@ La consommation totale du plafond d'emplois, après retraitement, s'élève en 2
 
 - 19 ETPT pour remboursement aux organismes
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p257-t313 pages=257 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2018 | Prévision LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- |
@@ -9159,10 +8815,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FdC et AdP prévus en titre 2 |  |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p257-t569 pages=257 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p257-t569 pages=257 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -9190,7 +8845,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 (en millions d'euros)
 
 <!-- tableau id=p258-t157 pages=258 -->
-Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
+- **Titre** : Principaux facteurs d'évolution de la masse salariale hors CAS Pensions
 
 | GVT solde |  |
 | --- | --- |
@@ -9214,10 +8869,8 @@ Le montant de référence est de 3 700 € brut par an pour les délégués du p
 
 L'écart de -0,6 M€ entre l'exécution 2018 et 2019 correspond à la modulation des primes spécifiques de fonction d'une année sur l'autre (taux moyen et nombre de bénéficiaires), ainsi qu'à la suppression de la masse salariale relative aux délégués du Gouvernement compte-tenu de l'arrêt de l'expérimentation.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p258-t498 pages=258 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9228,10 +8881,8 @@ COÛTS ENTRÉE-SORTIE
 <!-- p. 259 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 259 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p259-t157 pages=259 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -9241,10 +8892,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 162 037 576 | dont CP consommés en 2019 sur engagements 2019 (P4) | 470 607 985 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p259-t400 pages=259 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9270,10 +8919,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### Actions territorialisées et Dispositifs spécifiques de la politique de la ville
-
 <!-- tableau id=p260-t218 pages=260 -->
-Actions territorialisées et Dispositifs spécifiques de la politique de la ville
+- **Titre** : Actions territorialisées et Dispositifs spécifiques de la politique de la ville
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9345,10 +8992,8 @@ Ces crédits versés principalement sous forme de subvention permettent ainsi de
 
 S’y ajoutent les crédits du niveau central répertoriés dans l'action 03, qui financent les têtes de réseaux associatives et des actions spécifiques gérées par la direction de la ville et de la cohésion urbaine.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p261-t710 pages=261-262 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9666,10 +9311,8 @@ La subvention a été supérieure de 7,9M€ pour assurer cette montée en puiss
 
 ### Action 02
 
-### Revitalisation économique et emploi
-
 <!-- tableau id=p272-t162 pages=272 -->
-Revitalisation économique et emploi
+- **Titre** : Revitalisation économique et emploi
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9679,10 +9322,8 @@ Revitalisation économique et emploi
 
 L’action 02 « Revitalisation économique et emploi » regroupe la subvention de l’ Établissement public d’insertion de la défense (EPIDe), ainsi que les crédits dédiés à la compensation auprès des régimes de sécurité sociale des exonérations de charges sociales en zones franches urbaines (ZFU). Les dispositifs portés dans le cadre des contrats de ville en faveur du développement économique et de l’insertion professionnelle sont, quant à eux, rattachés à l’action 01 de ce programme.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p272-t366 pages=272 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9724,10 +9365,8 @@ Il s’agit de la dotation en fonds propres accordées à l’EPIDe pour l’ouv
 
 ### Action 03
 
-### Stratégie, ressources et évaluation
-
 <!-- tableau id=p273-t497 pages=273 -->
-Stratégie, ressources et évaluation
+- **Titre** : Stratégie, ressources et évaluation
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9742,10 +9381,8 @@ L’action « stratégie, ressources et évaluation » sert de cadre à l’ense
 <!-- p. 274 -->
 <!-- entete-page: 274 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p274-t145 pages=274 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9800,10 +9437,8 @@ Concernant le titre 6, Transferts aux autres collectivités, le CGET, devenu ANC
 
 ### Action 04
 
-### Rénovation urbaine et amélioration du cadre de vie
-
 <!-- tableau id=p275-t629 pages=275 -->
-Rénovation urbaine et amélioration du cadre de vie
+- **Titre** : Rénovation urbaine et amélioration du cadre de vie
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9814,10 +9449,8 @@ Rénovation urbaine et amélioration du cadre de vie
 <!-- p. 276 -->
 <!-- entete-page: 276 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p276-t145 pages=276 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9836,10 +9469,8 @@ En LFI 2019, 185 M€ en AE ont été votés, correspondant à la contribution d
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p277-t203 pages=277-279 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 | Opérateur financé (Programme chef de file) | Prévision LFI › Autorisations d'engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d'engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |

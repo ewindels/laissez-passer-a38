@@ -121,10 +121,8 @@ L’année 2015 a également vu la poursuite de la progression des admissions en
 
 En sens inverse, le coût des contentieux communautaires a été inférieur de 1,37 Md€ à ce que prévoyait la LFI, et a même légèrement diminué par rapport à 2014 (-0,1 Md€).
 
-##### Appréciation d’ensemble
-
 <!-- tableau id=p005-t519 pages=5 -->
-Appréciation d’ensemble
+- **Titre** : Appréciation d’ensemble
 
 |  |
 | --- |
@@ -253,10 +251,8 @@ Les dépenses de la mission Remboursements et dégrèvements ont représenté 10
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Dépenses de la mission Remboursements et dégrèvements en 2015 (Md€, CP)
-
 <!-- tableau id=p012-t192 pages=12 -->
-Tableau n° 1 : Dépenses de la mission Remboursements et dégrèvements en 2015 (Md€, CP)
+- **Titre** : Tableau n° 1 : Dépenses de la mission Remboursements et dégrèvements en 2015 (Md€, CP)
 
 |  | P. 200 | P. 201 | Mission |
 | --- | --- | --- | --- |
@@ -266,9 +262,9 @@ Tableau n° 1 : Dépenses de la mission Remboursements et dégrèvements en 2015
 | Crédits consommés | 91,51 | 11,68 | 103,19 |
 | Écart (crédits consommés - LFI) | 3,68 | 0,03 | 3,71 |
 | Écart (crédits consommés - crédits disponibles) | 1,79 | -0,40 | 1,40 |
-<!-- /tableau -->
 
-Source : Cour des comptes – extractions Chorus 04/02/16
+- **Source** : Cour des comptes – extractions Chorus 04/02/16
+<!-- /tableau -->
 
 Les dépenses du programme 200 – Remboursements et dégrèvements d’impôts d’État ont dépassé de 3,68 Md€ les plafonds de crédits de la LFI pour 2015 et de 1,79 Md€ ceux de la LFR de fin d’année. Ce dépassement est autorisé par l’article 10 de la LOLF qui prévoit que « les dépenses auxquelles s’appliquent les crédits évaluatifs s’imputent, si nécessaire, au-delà des crédits ouverts ». Le dépassement résulte principalement de la montée en charge du crédit d’impôt pour la compétitivité et l’emploi (CICE) plus rapide que prévu, et dans une moindre mesure des remboursements de crédits de TVA (RCTVA) un peu plus élevés qu’anticipé.
 
@@ -309,10 +305,8 @@ augmenter de manière significative, la nomenclature comptable devrait être ada
 <!-- p. 15 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 15 -->
 
-###### Tableau n° 2 : Consommations de crédits prévues pour 2014 et 2015 dans la LFI 2015 - programme 200 (CP, Md€)
-
 <!-- tableau id=p015-t192 pages=15 -->
-Tableau n° 2 : Consommations de crédits prévues pour 2014 et 2015 dans la LFI 2015 - programme 200 (CP, Md€)
+- **Titre** : Tableau n° 2 : Consommations de crédits prévues pour 2014 et 2015 dans la LFI 2015 - programme 200 (CP, Md€)
 
 |  | Intitulé | Prévision révisée pour 2014 (PLF › 2015) | Prévision pour 2015 (LFI 2015) |
 | --- | --- | --- | --- |
@@ -341,9 +335,9 @@ Tableau n° 2 : Consommations de crédits prévues pour 2014 et 2015 dans la LFI
 | › 13-085 | Dations en paiement, intérêts moratoires, remises de débet | 0,50 | 0,74 |
 | Total action 13 |  | 10,58 | 11,74 |
 | Total Prog. 200 |  | 83,76 | 87,83 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes 4 Les dépenses de l’action politiques publiques relatives à l’impôt sur le revenu devaient légèrement diminuer, malgré la progression du CICE en raison de la diminution du coût du crédit d’impôt sur les intérêts d’emprunt. 5 Cette sous-action regroupe trois dépenses de nature et d’ampleur très différentes, qui mériteraient chacune d’être isolée. En 2015, les dations en paiement se sont élevées à 5 M€, les intérêts moratoires à 353 M€ et les remises de débet à 132 M€.
+- **Source** : DGFIP - Cour des comptes 4 Les dépenses de l’action politiques publiques relatives à l’impôt sur le revenu devaient légèrement diminuer, malgré la progression du CICE en raison de la diminution du coût du crédit d’impôt sur les intérêts d’emprunt. 5 Cette sous-action regroupe trois dépenses de nature et d’ampleur très différentes, qui mériteraient chacune d’être isolée. En 2015, les dations en paiement se sont élevées à 5 M€, les intérêts moratoires à 353 M€ et les remises de débet à 132 M€.
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -352,10 +346,8 @@ Source : DGFIP - Cour des comptes 4 Les dépenses de l’action politiques publi
 
 La prévision des dépenses pour 2015 du programme 201 était très proche de la prévision révisée pour 2014 : 11,65 Md€ en 2015 après 11,60 Md€ en 2014.
 
-###### Tableau n° 3 : Consommations de crédits prévues pour 2014 et 2015 dans la LFI 2015 pour le programme 201 (CP, millions d’euros)
-
 <!-- tableau id=p016-t289 pages=16 -->
-Tableau n° 3 : Consommations de crédits prévues pour 2014 et 2015 dans la LFI 2015 pour le programme 201 (CP, millions d’euros)
+- **Titre** : Tableau n° 3 : Consommations de crédits prévues pour 2014 et 2015 dans la LFI 2015 pour le programme 201 (CP, millions d’euros)
 
 | Action | Intitulé | Prévision révisée pour 2014 (PLF 2015) | Prévision 2015 (LFI 2015) |
 | --- | --- | --- | --- |
@@ -364,9 +356,9 @@ Tableau n° 3 : Consommations de crédits prévues pour 2014 et 2015 dans la LFI
 | 201-03 | Taxe d’habitation | 3,69 | 3,91 |
 | 201-04 | Admissions en non-valeur d’impôts locaux | 0,45 | 0,45 |
 | Total |  | 11,60 | 11,65 |
-<!-- /tableau -->
 
-Source : DGFIP – Cour des comptes
+- **Source** : DGFIP – Cour des comptes
+<!-- /tableau -->
 
 [^6]: 6 L’intitulé complet de cette action est : « Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle ».
 
@@ -420,10 +412,8 @@ Le dépassement de 3,68 Md€ trouve plusieurs explications :
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Crédits ouverts et exécutés sur le programme 200 en 2015 (en M€, CP)
-
 <!-- tableau id=p020-t192 pages=20 -->
-Tableau n° 4 : Crédits ouverts et exécutés sur le programme 200 en 2015 (en M€, CP)
+- **Titre** : Tableau n° 4 : Crédits ouverts et exécutés sur le programme 200 en 2015 (en M€, CP)
 
 | Sous-action | Intitulé | LFI 2015 | LFR 2015 | Exécution 2015 | Écart à la LFI 2015 | Écart à la LFR 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -449,19 +439,17 @@ Tableau n° 4 : Crédits ouverts et exécutés sur le programme 200 en 2015 (en 
 | 200-13-08 | DA/IM | 0,74 | 0,60 | 0,49 | -0,25 | -0,11 |
 | Total 200-13 |  | 11,74 | 11,11 | 11,28 | -0,46 | 0,17 |
 | Total P. 200 |  | 87,83 | 89,72 | 91,51 | 3,68 | 1,79 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 21 -->
 
 En sens inverse, le coût des contentieux communautaires a été inférieur de 1,37 Md€ aux montants prévus par la LFI pour 2015. La prévision de dépenses est rendue difficile par l’incertitude qui entoure le rythme de traitement des dossiers et les décisions des tribunaux. En particulier, s’agissant du contentieux sur le précompte mobilier, aucun versement n’a finalement été effectué en 2015, alors qu’une dépense de 0,35 Md€ était prévue dans la LFI. De même, s’agissant du contentieux OPCVM, la dépense n’a été que de 0,72 Md€ alors que la prévision atteignait 1,75 Md€. Enfin, le nouveau contentieux dit « De Ruyter »12 a coûté 10 M€13 en 2015.
 
-###### Tableau n° 5 : Coût des contentieux communautaires en 2015
-
 <!-- tableau id=p021-t316 pages=21 -->
-Tableau n° 5 : Coût des contentieux communautaires en 2015
+- **Titre** : Tableau n° 5 : Coût des contentieux communautaires en 2015
 
 |  | LFI 2015 | Exécution | Écart à la LFI |
 | --- | --- | --- | --- |
@@ -469,9 +457,9 @@ Tableau n° 5 : Coût des contentieux communautaires en 2015
 | Précompte mobilier | 0,35 | 0,00 | -0,35 |
 | De Ruyter |  | 0,01 | 0,01 |
 | Dépenses totales | 2,10 | 0,73 | -1,37 |
-<!-- /tableau -->
 
-Source : DGFIP – Cour des comptes
+- **Source** : DGFIP – Cour des comptes
+<!-- /tableau -->
 
 Les coûts prévus pour les contentieux dans la LFI 2016 sont au total de 2,40 Md€, dont 1,75 Md€ pour le contentieux OPCVM, 0,1 Md€ pour le contentieux précompte mobilier, 0,2 pour le contentieux « De Ruyter » et 0,3 Md€ pour un nouveau contentieux Stéria.
 
@@ -492,10 +480,8 @@ Les dépenses du programme 200 ont augmenté de 6,88 Md€ entre 2014 et 2015. L
 
 En sens inverse les contentieux communautaires ont coûté un peu moins cher en 2015 (0,73 Md€) qu’en 2014 (0,88 Md€).
 
-###### Tableau n° 6 : Évolution des dépenses du programme 200 entre 2014 et 2015
-
 <!-- tableau id=p022-t352 pages=22 -->
-Tableau n° 6 : Évolution des dépenses du programme 200 entre 2014 et 2015
+- **Titre** : Tableau n° 6 : Évolution des dépenses du programme 200 entre 2014 et 2015
 
 | Sous-action | Intitulé | Exécution 2014 | Exécution 2015 | Variation 2015/2014 |
 | --- | --- | --- | --- | --- |
@@ -521,9 +507,9 @@ Tableau n° 6 : Évolution des dépenses du programme 200 entre 2014 et 2015
 | 200-13-08 | DA/IM | 0,44 | 0,49 | 0,05 |
 | Total 200-13 |  | 10,64 | 11,28 | 0,64 |
 | Total |  | 84,63 | 91,51 | 6,88 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 [^14]: 14 Selon la convention décrite précédemment, la moitié de l’augmentation des sommes imputées sur l’IS.
 
@@ -557,19 +543,17 @@ L’article 426 dispose que « Les comptables secondaires de la direction géné
 
 Aux termes de l’article 428, « Le pouvoir de statuer sur les propositions d'admission en non-valeur appartient au directeur départemental des finances publiques ou au responsable d'un service à compétence nationale. »
 
-###### Tableau n° 7 : Évolution du montant des admissions en non-valeur sur la période 2013-2015 (Md€)
-
 <!-- tableau id=p024-t374 pages=24 -->
-Tableau n° 7 : Évolution du montant des admissions en non-valeur sur la période 2013-2015 (Md€)
+- **Titre** : Tableau n° 7 : Évolution du montant des admissions en non-valeur sur la période 2013-2015 (Md€)
 
 | Md€ | 2013 | 2014 | 2015 | variation 2013-2015 | Taux de croissance 2013-2015 |
 | --- | --- | --- | --- | --- | --- |
 | Total | 2,15 | 2,30 | 2,51 | 0,36 | \+16,7 % |
 | Dont TVA | 1,28 | 1,46 | 1,56 | 0,28 | \+21,9 % |
 | Dont IR | 0,45 | 0,43 | 0,51 | 0,06 | \+12,9 % |
-<!-- /tableau -->
 
-Source : DGFIP – Cour des comptes
+- **Source** : DGFIP – Cour des comptes
+<!-- /tableau -->
 
 ###### 1.2.2 Le programme 201 – Remboursements et dégrèvements d’impôts locaux
 
@@ -599,10 +583,8 @@ Pour les taxes foncières, les dépenses sont également assez proches de la pr�
 
 Enfin, le montant des admissions en non-valeur en 2015 est supérieur de 137 M€ à la prévision de la LFI. D’une part, le montant des admissions en non-valeur en 2014 s’est avéré supérieur de 36 M€ à celui qui était anticipé dans la LFI pour 2015. D’autre part les admissions en non-valeur ont progressé de 101 M€ par rapport à 2014 alors que la LFI supposait leur stabilité en 2015.
 
-###### Tableau n° 8 : Dépenses du programme 201 en prévision et en exécution (Md€)
-
 <!-- tableau id=p026-t310 pages=26 -->
-Tableau n° 8 : Dépenses du programme 201 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 8 : Dépenses du programme 201 en prévision et en exécution (Md€)
 
 | Action | Intitulé | LFI 2015 | LFR 2015 | Exécution 2015 | Écart à la LFI 2015 | Écart à la LFR 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -611,9 +593,9 @@ Tableau n° 8 : Dépenses du programme 201 en prévision et en exécution (Md€
 | 201-03 | TH | 3,91 | 4,10 | 3,80 | -0,11 | -0,30 |
 | 201-04 | ANV | 0,45 | 0,48 | 0,58 | 0,14 | 0,10 |
 |  | Total | 11,65 | 12,07 | 11,68 | 0,03 | -0,40 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 ###### 1.2.2.2 L’évolution des dépenses entre 2014 et 2015
 
@@ -624,10 +606,8 @@ Les dépenses du programme 200 ont peu progressé entre 2014 et 2015, de 0,17 Md
 <!-- p. 27 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 27 -->
 
-###### Tableau n° 9 : Évolution des dépenses du programme 201 entre 2014 et 2015 (Md€)
-
 <!-- tableau id=p027-t192 pages=27 -->
-Tableau n° 9 :  Évolution des dépenses du programme 201 entre 2014 et 2015 (Md€)
+- **Titre** : Tableau n° 9 :  Évolution des dépenses du programme 201 entre 2014 et 2015 (Md€)
 
 |  |  | Exécution 2014 | Exécution 2015 | Variation 2015/2014 |
 | --- | --- | --- | --- | --- |
@@ -636,9 +616,9 @@ Tableau n° 9 :  Évolution des dépenses du programme 201 entre 2014 et 2015 (M
 | 201-03 | TH | 3,56 | 3,80 | 0,24 |
 | 201-04 | ANV | 0,48 | 0,58 | 0,10 |
 |  | Total | 11,50 | 11,68 | 0,17 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 S’agissant de l’action 01 – TP-CET, les dépenses en 2015 sont en très légère baisse par rapport à 2014, de 0,17 Md€. Cette évolution est dans la continuité de l’évolution observée depuis la réforme de la taxe professionnelle et la mise en place de la contribution économique territoriale. Les différentes composantes de cette action ont connu des évolutions à la hausse ou à la baisse, parfois importantes, mais qui se compensent globalement :
 
@@ -653,10 +633,8 @@ S’agissant de l’action 01 – TP-CET, les dépenses en 2015 sont en très l�
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 10 : Évolution des dépenses relatives à l’action « Taxe professionnelle – contribution économique territoriale » entre 2001 et 2015 (Md€)
-
 <!-- tableau id=p028-t204 pages=28 -->
-Tableau n° 10 : Évolution des dépenses relatives à l’action « Taxe professionnelle – contribution économique territoriale » entre 2001 et 2015 (Md€)
+- **Titre** : Tableau n° 10 : Évolution des dépenses relatives à l’action « Taxe professionnelle – contribution économique territoriale » entre 2001 et 2015 (Md€)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -670,18 +648,16 @@ Tableau n° 10 : Évolution des dépenses relatives à l’action « Taxe profes
 | Reliquidation de la CVAE |  |  | 50 | 106 |  |
 | Mesure auto-entrepreneurs |  |  | 0 | 16 |  |
 | Total Action n°1 du P201 | 6 743 | 6 829 | 6 868 | 6 480 | 6 307 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 En ce qui concerne les taxes foncières, la dépense est stable par rapport à 2014. S’agissant de la taxe d’habitation, l’augmentation des dépenses résulte de la perte du bénéfice de l’exonération pour un certain nombre de contribuables (cf. prévision des dépenses du programme 201). Les dispositions de l’article 75 de la LFI pour 2016, qui maintiennent l’exonération de TH ou de TF pour certains contribuables, n’auront de traduction sur la mission qu’en 2016.
 
 Enfin, les admissions en non-valeur sont en augmentation sensible en 2015, de 100 M€, après une hausse de 36 M€ en 2014. Les explications apportées par l’administration sont les mêmes que pour les remboursements et dégrèvements d’impôts d’État (supra).
 
-###### Tableau n° 11 : Admissions en non-valeur - programme 201
-
 <!-- tableau id=p028-t570 pages=28 -->
-Tableau n° 11 : Admissions en non-valeur - programme 201
+- **Titre** : Tableau n° 11 : Admissions en non-valeur - programme 201
 
 |  | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -691,7 +667,7 @@ Tableau n° 11 : Admissions en non-valeur - programme 201
 | Autres ANV * | 82 | 104 | 136 | 154 |
 | Total des ANV | 435 | 445 | 481 | 582 |
 
-* Ces admissions en non-valeur concernent des impôts auto-liquidés, notamment la CVAE
+- **Note** : * Ces admissions en non-valeur concernent des impôts auto-liquidés, notamment la CVAE
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -703,10 +679,8 @@ Tableau n° 11 : Admissions en non-valeur - programme 201
 
 Les dépenses de la mission Remboursements et dégrèvements sont classées dans deux titres de dépenses : 96,6 % d’entre elles sont classées dans les dépenses d’intervention (titre 6) ; les autres dépenses, uniquement sur le programme 200 (impôts d’État), sont rattachées aux dépenses de fonctionnement (titre 3) : il s’agit notamment des admissions en non-valeur, des intérêts moratoires, des remises de débet.
 
-###### Tableau n° 12 : Dépenses de la mission par titres en 2015 (M€ ; CP)
-
 <!-- tableau id=p029-t362 pages=29 -->
-Tableau n° 12 : Dépenses de la mission par titres en 2015 (M€ ; CP)
+- **Titre** : Tableau n° 12 : Dépenses de la mission par titres en 2015 (M€ ; CP)
 
 |  | Titre de dépenses | Consommation de CP (M€) | Ventilation par titres |
 | --- | --- | --- | --- |
@@ -720,7 +694,7 @@ Tableau n° 12 : Dépenses de la mission par titres en 2015 (M€ ; CP)
 |  | Titre 3 | 3,55 | 3,4% |
 |  | Titre 6 | 99,63 | 96,6% |
 
-* une erreur de comptabilisation Source : Cour des comptes – données Chorus
+- **Note** : * une erreur de comptabilisation Source : Cour des comptes – données Chorus
 <!-- /tableau -->
 
 Ce classement augmente artificiellement le montant des dépenses d’intervention de l’État. Ainsi, en exécution 2015, le montant des dépenses d’intervention est de 173,252 Md€. Il inclut 99,63 Md€ (57,5 %) de dépenses de la mission Remboursements et dégrèvements, dont 66,62 Md€ (38,5 %) pour les seules dépenses qui relèvent de la mécanique de l’impôt.
@@ -806,9 +780,9 @@ L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et 
 | INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôt sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours | 90,3 % | 88,3 % | 88,5 % | 80,0 % |
 | INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours | 56,0 | 55,9 | 57,4 | 60,0 |
 | INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois | 97,7 % | 97,6 % | 97,5 % | 96,6 % |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Ces résultats n’appellent pas d’observations particulières. Les indicateurs sont tous supérieurs à leurs cibles. Par ailleurs, il faut trouver un équilibre entre la rapidité du service rendu aux usagers et la qualité du traitement des dossiers, notamment dans une optique de lutte contre la fraude, ce qui invite à ne pas chercher à augmenter inconsidérément le rythme de traitement des demandes des usagers.
 
@@ -821,9 +795,9 @@ Enfin, le seul indicateur concernant le programme 201, le « Taux de réclamatio
 | Programme 201 | 2013 | 2014 | 2015 | cible 2015 |  |
 | --- | --- | --- | --- | --- | --- |
 | INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois | 98,2 % | 97,4 % | 97,9 % |  | 96,8 % |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 #### 3.3 La soutenabilité budgétaire
 
@@ -836,19 +810,17 @@ Il convient toutefois de mentionner que la montée en charge du CICE se poursuiv
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Prévision du coût budgétaire du CICE dans la LFI 2016 (en Md€)
-
 <!-- tableau id=p036-t192 pages=36 -->
-Tableau n° 13 : Prévision du coût budgétaire du CICE dans la LFI 2016 (en Md€)
+- **Titre** : Tableau n° 13 : Prévision du coût budgétaire du CICE dans la LFI 2016 (en Md€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total | -6,4 | -12,5 | -13,0 | -16,5 | -18,6 | -19,6 |
 | IS | -6,1 | -11,8 | -12,3 | -15,7 | -17,8 | -18,8 |
 | IR | -0,3 | -0,7 | -0,7 | -0,7 | -0,8 | -0,8 |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale
+- **Source** : Direction de la législation fiscale
+<!-- /tableau -->
 
 ## 4 Les recommandations de la Cour
 
@@ -882,10 +854,8 @@ L’administration s’oppose à cette recommandation, pour plusieurs raisons :
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Évolution des dépenses du programme 201 après la réforme de la taxe professionnelle (Md€)
-
 <!-- tableau id=p038-t192 pages=38 -->
-Tableau n° 14 : Évolution des dépenses du programme 201 après la réforme de la taxe professionnelle (Md€)
+- **Titre** : Tableau n° 14 : Évolution des dépenses du programme 201 après la réforme de la taxe professionnelle (Md€)
 
 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -953,10 +923,8 @@ Au titre de la gestion 2015, la Cour reconduit six des sept recommandations form
 
 ###### Annexe n° 1 : Nomenclature des programmes 200 et 201
 
-###### Tableau n° 15 : Nomenclature du programme 200
-
 <!-- tableau id=p041-t207 pages=41 -->
-Tableau n° 15 : Nomenclature du programme 200
+- **Titre** : Tableau n° 15 : Nomenclature du programme 200
 
 | Action 11 - mécanique de l'impôt | Action 11 - mécanique de l'impôt | Action 11 - mécanique de l'impôt |
 | --- | --- | --- |
@@ -982,10 +950,8 @@ Tableau n° 15 : Nomenclature du programme 200
 | ›› 200-13-08 | DA/IM | Dations en paiement, intérêts moratoires, remises de débets |
 <!-- /tableau -->
 
-###### Tableau n° 16 : Nomenclature du programme 201
-
 <!-- tableau id=p041-t588 pages=41 -->
-Tableau n° 16 : Nomenclature du programme 201
+- **Titre** : Tableau n° 16 : Nomenclature du programme 201
 
 |  |  |  |
 | --- | --- | --- |

@@ -745,7 +745,7 @@ L’amendement, dont l’exposé sommaire indique qu’il a procédé aux ajuste
 Le tableau ci-dessous présente les différentes options envisagées.
 
 <!-- tableau id=p025-t113 pages=25 -->
-ÉVOLUTION DU MONTANT DE L’ABATTEMENT D’IR AU BÉNÉFICE DES ÉLUS LOCAUX
+- **Titre** : ÉVOLUTION DU MONTANT DE L’ABATTEMENT D’IR AU BÉNÉFICE DES ÉLUS LOCAUX
 
 | Régime | Droit existant | Droit existant | Dispositif adopté par le Sénat en première délibération | Dispositif adopté par le Sénat en première délibération | Dispositif adopté par le Sénat en seconde délibération | Dispositif adopté par le Sénat en seconde délibération |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -753,9 +753,9 @@ Le tableau ci-dessous présente les différentes options envisagées.
 | › Plafond de l’exonération en cas de mandat unique | Montant de l’indemnité versée aux maires des communes de moins de 500 habitants | 658 (soit 7 896 euros par an) | 125 % du montant de l’indemnité versée aux maires des communes de moins de 1 000 habitants | 1 498 (soit 17 976 euros par an) | Montant de l’indemnité versée aux maires des communes de moins de 500 habitants | 658 (soit 7 896 euros par an) |
 | ›› Plafond de l’exonération en cas de cumul des mandats | 1,5 fois le montant de l’indemnité versée aux maires des communes de moins de 500 habitants | 987 (soit 11 844 euros par an) | 125 % du montant de l’indemnité versée aux maires des communes de moins de 1 000 habitants | 1 498 (soit 17 976 euros par an) | 1,5 fois le montant de l’indemnité versée aux maires des communes de moins de 500 habitants | 987 (soit 11 844 euros par an) |
 | ›› Dispositions spécifiques pour les élus locaux des communes de moins de 3 500 habitants, quel que soit le nombre de mandats et sous réserve de la renonciation au remboursement des frais de transport et de séjour. |  |  |  |  | 125 % du montant de l’indemnité versée aux maires des communes de moins de 1 000 habitants | 1 498 (soit 17 976 euros par an) |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -1058,15 +1058,15 @@ Lors des Jeux de Pyeongchang, la France a remporté 35 médailles au total ; ce 
 NOMBRE DE MÉDAILLES FRANÇAISES LORS DES JEUX OLYMPIQUES
 
 <!-- tableau id=p037-t226 pages=37 -->
-ET PARALYMPIQUES DE PYEONGCHANG
+- **Titre** : ET PARALYMPIQUES DE PYEONGCHANG
 
 | Jeux | Nombre de médailles d’or | Nombre de médailles d’argent | Nombre de médailles de bronze | Nombre total de médailles |
 | --- | --- | --- | --- | --- |
 | Jeux olympiques | 5 | 4 | 6 | 15 |
 | Jeux paralympiques | 7 | 8 | 5 | 20 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 - Aux termes de l’arrêté du 13 avril 2018 relatif au versement des primes liées aux performances réalisées par les équipes de France à l’occasion des Jeux olympiques et paralympiques d’hiver organisés en 2018 à Pyeongchang (Corée du Sud), le montant des primes versées est fixé à :
 
@@ -1420,7 +1420,7 @@ Présenté comme un amendement de clarification, cet aménagement du dispositif 
 CONCLUSION DE CONTRATS DE REDYNAMISATION DES SITES DE DÉFENSE
 
 <!-- tableau id=p051-t269 pages=51 -->
-ENTRE 2009 ET 2016
+- **Titre** : ENTRE 2009 ET 2016
 
 | Date de conclusion du CRSD | 2009 | 2010 | 2011 | 2012 | 2013 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1435,7 +1435,7 @@ ENTRE 2009 ET 2016
 | › |  |  | Joigny * |  |  |  |  |
 | › |  |  | Cambrai * |  |  |  |  |
 
-* CRSD clos au 31 août 2018. Source : commission des finances, sur la base des données publiques disponibles.
+- **Note** : * CRSD clos au 31 août 2018. Source : commission des finances, sur la base des données publiques disponibles.
 <!-- /tableau -->
 
 DROIT PROPOSÉ : EXTENSION DU BÉNÉFICE DE LA RÉDUCTION D’IMPÔT
@@ -1443,7 +1443,7 @@ DROIT PROPOSÉ : EXTENSION DU BÉNÉFICE DE LA RÉDUCTION D’IMPÔT
 « PINEL » AUX INVESTISSEMENTS RÉALISÉS ENTRE LE 1ER JANVIER 2018
 
 <!-- tableau id=p051-t490 pages=51 -->
-ET LE 31 DÉCEMBRE 2021
+- **Titre** : ET LE 31 DÉCEMBRE 2021
 
 | Date de réalisation de l’investissement | Date à laquelle le CRSD doit être en vigueur pour rendre l’investissement éligible |
 | --- | --- |
@@ -1451,9 +1451,9 @@ ET LE 31 DÉCEMBRE 2021
 | 2019 | 2011 |
 | 2020 | 2012 |
 | 2021 | 2013 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: — 52 — -->
@@ -1968,7 +1968,7 @@ Les tableaux ci-dessous rappellent les conséquences pour les redevables des mod
 DE SORTIE EN SIFFLET APRÈS INTRODUCTION D’UN DISPOSITIF TRANSITOIRE
 
 <!-- tableau id=p068-t312 pages=68 -->
-PAR L’ARTICLE 5 DE LA LOI DE FINANCES POUR 2018
+- **Titre** : PAR L’ARTICLE 5 DE LA LOI DE FINANCES POUR 2018
 
 | Date d’entrée dans le mécanisme de sortie en sifflet | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1976,17 +1976,18 @@ PAR L’ARTICLE 5 DE LA LOI DE FINANCES POUR 2018
 | 2016 |  | Maintien exonération | Maintien exonération | 1/3 de TH + dégrèvement 100 % | 2/3 de TH + dégrèvement 100 % | Totalité de la TH + dégrèvement 100 % |
 | 2017 |  |  | Maintien exonération | Maintien exonération | 1/3 de TH + dégrèvement 100 % | 2/3 de TH + dégrèvement 100 % |
 | 2018 |  |  |  | Maintien exonération | Maintien exonération | 1/3 de TH + dégrèvement 100 % |
-<!-- /tableau -->
 
-Note de lecture : L’application du dégrèvement au taux de 100 % en 2018 est conditionnée au respect par les redevables des plafonds de RFR prévus à l’article 5 de la loi de finances pour 2018 (soit 27 000 euros pour une personne seule et 43 000 euros pour un couple). Source : commission des finances.
+- **Lecture** : L’application du dégrèvement au taux de 100 % en 2018 est conditionnée au respect par les redevables des plafonds de RFR prévus à l’article 5 de la loi de finances pour 2018 (soit 27 000 euros pour une personne seule et 43 000 euros pour un couple). Source : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: — 69 — -->
 
 ÉVOLUTION ET RÉPARTITION DU COÛT DU DISPOSITIF TRANSITOIRE INTRODUIT
 
-<!-- tableau id=p069-t106 pages=69 unite="(en millions d’euros)" -->
-PAR L’ARTICLE 5 DE LA LOI DE FINANCES POUR 2018
+<!-- tableau id=p069-t106 pages=69 -->
+- **Titre** : PAR L’ARTICLE 5 DE LA LOI DE FINANCES POUR 2018
+- **Unité** : (en millions d’euros)
 
 | Impôt | Collectivité | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -1995,9 +1996,9 @@ PAR L’ARTICLE 5 DE LA LOI DE FINANCES POUR 2018
 |  | Total | 84 | 166 | 161 |
 | Contribution à l’audiovisuel public | État | 50 | 0 | 0 |
 | Total |  | 130 | 166 | 161 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, sur la base des données de la direction de la législation fiscale.
+- **Source** : commission des finances du Sénat, sur la base des données de la direction de la législation fiscale.
+<!-- /tableau -->
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -2026,8 +2027,9 @@ Les pertes de recettes liées au dégrèvement de CAP dont bénéficieront l’e
 
 EFFETS DU PRÉSENT ARTICLE PAR RAPPORT À LA SITUATION
 
-<!-- tableau id=p070-t268 pages=70 unite="(en millions d’euros)" -->
-RÉSULTANT DE LA LOI DE FINANCES POUR 2018
+<!-- tableau id=p070-t268 pages=70 -->
+- **Titre** : RÉSULTANT DE LA LOI DE FINANCES POUR 2018
+- **Unité** : (en millions d’euros)
 
 | Éléments du régime | Dispositif en vigueur | Droit proposé |
 | --- | --- | --- |
@@ -2043,9 +2045,9 @@ RÉSULTANT DE LA LOI DE FINANCES POUR 2018
 | › Compensation de la perte de recettes de TH pour les collectivités territoriales | \+ 143 | \+ 95 |
 | › Compensation de la perte de recettes de TH pour les collectivités territoriales au titre de l’exonération au bénéfice des contribuables qui ne sont pas éligibles au dégrèvement de l’article 5 de la LFI 2018 | – | \+ 15 |
 | › Dégrèvement de CAP | – | \+ 54 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -2060,8 +2062,9 @@ Le tableau ci-dessous, illustre l’impact budgétaire des différents dispositi
 
 COMPARAISON DES DIFFÉRENTS DISPOSITIFS PROPOSÉS PAR RAPPORT À LA SITUATION
 
-<!-- tableau id=p071-t141 pages=71 unite="(en millions d’euros)" -->
-RÉSULTANT DE LA LOI DE FINANCES POUR 2018
+<!-- tableau id=p071-t141 pages=71 -->
+- **Titre** : RÉSULTANT DE LA LOI DE FINANCES POUR 2018
+- **Unité** : (en millions d’euros)
 
 | Éléments du régime | Dispositif en vigueur | Droit proposé (texte Assemblée nationale) | Droit proposé (texte Sénat) |
 | --- | --- | --- | --- |
@@ -2077,9 +2080,9 @@ RÉSULTANT DE LA LOI DE FINANCES POUR 2018
 | › Compensation de la perte de recettes de TH pour les collectivités territoriales | \+ 143 | \+ 95 | – 143 |
 | › Compensation de la perte de recettes de TH pour les collectivités territoriales au titre de l’exonération au bénéfice des contribuables qui ne sont pas éligibles au dégrèvement de l’article 5 de la LFI 2018 | – | \+ 15 | – 23 |
 | › Dégrèvement de CAP | – | \+ 54 | – 54 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -3363,9 +3366,9 @@ Le tableau ci-dessous rappelle, de manière schématique, les différents invest
 | ›› Répartition de l’avantage fiscal | Cinq ans ou dix ans lorsque l’investissement est un logement destiné à l’habitation principale du contribuable. |  |  |
 | ›› Taux de la réduction d’impôt | 18 %. Ce taux peut faire l’objet de majorations : il est ainsi notamment porté à 22 % si des équipements de production d’énergie utilisant une source d’énergie renouvelable sont installés dans le logement (au sens de l’article 18-0 bis de l’annexe IV du CGI) et à 26 % si le logement est situé dans un quartier prioritaire de la politique de la ville. |  | 38 %. (sous réserve du respect des conditions listées à l’article 199 undecies A du CGI) |
 | ›› Plafonnement de l’avantage fiscal | La réduction d’impôt annuelle est soumise au plafonnement des avantages fiscaux prévu à l’article 199 undecies D du CGI. |  |  |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 120 -->
 <!-- entete-page: — 120 — -->
@@ -3430,8 +3433,9 @@ Le tableau ci-dessous indique le taux de la réduction d’impôt applicable sel
 
 TAUX DE LA RÉDUCTION D’IMPÔT POUR LES INVESTISSEMENTS PRODUCTIFS RÉALISÉS
 
-<!-- tableau id=p122-t337 pages=122 unite="(en %)" -->
-DANS LES CONDITIONS PRÉVUES À L’ARTICLE 199 UNDECIES B DU CGI
+<!-- tableau id=p122-t337 pages=122 -->
+- **Titre** : DANS LES CONDITIONS PRÉVUES À L’ARTICLE 199 UNDECIES B DU CGI
+- **Unité** : (en %)
 
 | Taux | Investissements réalisés directement par l’exploitant | Investissements dans cadre de schémas locatifs › Taux de rétrocession de 66 % | Investissements dans cadre de schémas locatifs › Taux de rétrocession de 56 % |
 | --- | --- | --- | --- |
@@ -3441,9 +3445,9 @@ DANS LES CONDITIONS PRÉVUES À L’ARTICLE 199 UNDECIES B DU CGI
 | Taux applicables aux investissements dans le secteur de la production d’énergie renouvelable en Guyane, à Mayotte, à Saint-Pierre-et-Miquelon et dans les îles Wallis et Futuna | 53,55 | 63,42 | 61,77 |
 | Taux applicable aux opérations de rénovation et de réhabilitation d’hôtel, de résidence de tourisme et de village de vacances classés dans les départements d’outre-mer | 53,55 | 63,42 | 61,77 |
 | Taux applicable aux opérations de rénovation et de réhabilitation d’hôtel, de résidence de tourisme et de village de vacances classés à Saint-Martin, en Polynésie française, dans les îles Wallis et Futuna, dans les Terres australes et antarctiques françaises, à Saint-Pierre-et-Miquelon et en Nouvelle-Calédonie | 45,90 | 54,36 | 52,95 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 (1) Les sociétés de participation sont toutefois exclues. (2) 3° du I de l’article 199 undecies B du CGI.
 
@@ -7274,8 +7278,9 @@ La trajectoire carbone en vigueur a été fixée par l’article 16 de la loi de
 <!-- p. 269 -->
 <!-- entete-page: — 269 — -->
 
-<!-- tableau id=p269-t098 pages=269 unite="(en euros par tonne de dioxyde de carbone)" -->
-TRAJECTOIRE DE LA COMPOSANTE CARBONE POUR LA PÉRIODE 2014-2022
+<!-- tableau id=p269-t098 pages=269 -->
+- **Titre** : TRAJECTOIRE DE LA COMPOSANTE CARBONE POUR LA PÉRIODE 2014-2022
+- **Unité** : (en euros par tonne de dioxyde de carbone)
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7287,36 +7292,39 @@ TRAJECTOIRE DE LA COMPOSANTE CARBONE POUR LA PÉRIODE 2014-2022
 
 Cette taxe carbone intègre ensuite les tarifs de TICPE, TICGN et TICC, dont la trajectoire a été modifiée, en conséquence, par la loi de finances pour 2018.
 
-<!-- tableau id=p269-t225 pages=269 unite="(en euros par hectolitre)" -->
-TARIFS DE TICPE SUR LE GAZOLE ET SUR L’ESSENCE
+<!-- tableau id=p269-t225 pages=269 -->
+- **Titre** : TARIFS DE TICPE SUR LE GAZOLE ET SUR L’ESSENCE
+- **Unité** : (en euros par hectolitre)
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SP 95-E 5 et SP 98 | 60,69 | 62,41 | 64,12 | 65,07 | 68,29 | 70,67 | 73,05 | 75,43 | 77,80 |
 | Gazole routier | 42,84 | 46,82 | 49,81 | 53,07 | 59,4 | 64,76 | 70,12 | 75,47 | 78,23 |
+
+- **Source** : article 265 du code des douanes.
 <!-- /tableau -->
 
-Source : article 265 du code des douanes.
-
-<!-- tableau id=p269-t309 pages=269 unite="(en euros par mégawattheure)" -->
-TARIFS DE TICGN SUR LE GAZ
+<!-- tableau id=p269-t309 pages=269 -->
+- **Titre** : TARIFS DE TICGN SUR LE GAZ
+- **Unité** : (en euros par mégawattheure)
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gaz naturel destiné à être utilisé comme combustible | 4,34 | 5,88 | 8,45 | 10,34 | 12,24 | 14,13 | 16,02 |
+
+- **Source** : article 266 quinquies du code des douanes.
 <!-- /tableau -->
 
-Source : article 266 quinquies du code des douanes.
-
-<!-- tableau id=p269-t389 pages=269 unite="(en euros par mégawattheure)" -->
-TARIFS DE TICC SUR LES HOUILLES, LIGNITES ET COKES
+<!-- tableau id=p269-t389 pages=269 -->
+- **Titre** : TARIFS DE TICC SUR LES HOUILLES, LIGNITES ET COKES
+- **Unité** : (en euros par mégawattheure)
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Houilles, lignites et cokes destinés à être utilisés comme combustibles | 7,21 | 9,99 | 14,62 | 18,02 | 21,43 | 24,84 | 28,25 |
-<!-- /tableau -->
 
-Source : article 266 quinquies B du code des douanes.
+- **Source** : article 266 quinquies B du code des douanes.
+<!-- /tableau -->
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -7713,29 +7721,30 @@ La taxe est due par toute entreprise de transport et s’ajoute au prix acquitt�
 CLASSES D’AÉRODROMES OU DE GROUPEMENTS D’AÉRODROMES
 
 <!-- tableau id=p283-t442 pages=283 -->
-(UDT)
+- **Titre** : (UDT)
 
 | Classe | Nombre d’unités de trafic (UDT) de l’aérodrome ou du groupement d’aérodromes |
 | --- | --- |
 | 1 | Supérieur à 20 000 001 |
 | 2 | Supérieur à 5 000 001 mais inférieur à 20 000 000 |
 | 3 | Supérieur à 5 001 mais inférieur à 5 000 000 |
-<!-- /tableau -->
 
-Source : commission des finances à partir de l’article 1609 quatervicies du CGI.
+- **Source** : commission des finances à partir de l’article 1609 quatervicies du CGI.
+<!-- /tableau -->
 
 Selon l’article 1609 quatervicies du CGI, les tarifs de la taxe sont les suivants :
 
-<!-- tableau id=p283-t577 pages=283 unite="(en euros par passager)" -->
-TARIFS DE LA TAXE D’AÉROPORT
+<!-- tableau id=p283-t577 pages=283 -->
+- **Titre** : TARIFS DE LA TAXE D’AÉROPORT
+- **Unité** : (en euros par passager)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Classe | 1 | 2 | 3 |
 | Tarifs | Entre 4,3 et 11,5 | Entre 3,5 et 9,5 | Entre 2,6 et 14 |
-<!-- /tableau -->
 
-Source : article 1609 quatervicies du CGI.
+- **Source** : article 1609 quatervicies du CGI.
+<!-- /tableau -->
 
 <!-- p. 284 -->
 <!-- entete-page: — 284 — -->
@@ -8311,8 +8320,9 @@ En second lieu, le présent article procède à une minoration des variables d�
 
 LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION
 
-<!-- tableau id=p303-t394 pages=303 unite="(en millions d’euros)" -->
-PRÉVUS DANS LA LOI DE FINANCES POUR 2018
+<!-- tableau id=p303-t394 pages=303 -->
+- **Titre** : PRÉVUS DANS LA LOI DE FINANCES POUR 2018
+- **Unité** : (en millions d’euros)
 
 | Périmètre 2018 des variables d’ajustement | + | Montant 2017 | Valeur cible 2018 | Montant de minoration 2018 | Taux de minoration 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -8341,8 +8351,9 @@ Le présent article tel que proposé par le Gouvernement dans le présent projet
 
 - fixe le montant de la DGF à 26 953 millions d’euros pour 2019 (au lieu de 26 960 millions d’euros pour 2018), soit un niveau stable compte tenu des effets de périmètre (recentralisation de compétences sanitaires ou sociales exercées au niveau départemental, neutralisation du fonds d’aide au relogement d’urgence – FARU). Pour rappel, les régions bénéficient en 2019 comme en 2018 d’une fraction de la TVA en lieu et place de leur DGF, pour un montant de 4 287 millions d’euros (au lieu de 4 122 millions d’euros en 2018, soit + 165 millions d’euros) ;
 
-<!-- tableau id=p304-t395 pages=304 unite="(en euros)" -->
-PASSAGE DE LA DGF POUR 2018 À LA DGF POUR 2019
+<!-- tableau id=p304-t395 pages=304 -->
+- **Titre** : PASSAGE DE LA DGF POUR 2018 À LA DGF POUR 2019
+- **Unité** : (en euros)
 
 | Facteurs d’évolution du montant de la DGF | Impacts sur le montant de la DGF |
 | --- | --- |
@@ -8351,9 +8362,9 @@ PASSAGE DE LA DGF POUR 2018 À LA DGF POUR 2019
 | Recentralisation de la compétence RSA de Mayotte | – 5 844 000 |
 | Non-reconduction du FARU | – 1 000 000 |
 | Montant de la DGF pour 2019 | 26 953 048 000 |
-<!-- /tableau -->
 
-Source : évaluation préalable du présent article.
+- **Source** : évaluation préalable du présent article.
+<!-- /tableau -->
 
 - régularise la décision du 26 mars 2018 du ministre de l’action et des comptes publics de ne pas mettre en œuvre le mécanisme de minoration de la DCRTP des EPCI à fiscalité propre en 2018 (environ 107 millions d’euros) ; la minoration est toutefois maintenue pour les communes qui n’étaient pas éligibles à la dotation de solidarité urbaine et de cohésion sociale (DSU) en 2018 (environ 15 millions d’euros) ;
 
@@ -8366,8 +8377,9 @@ Source : évaluation préalable du présent article.
 
 BESOIN DE FINANCEMENT COUVERT PAR LA MINORATION DES VARIABLES
 
-<!-- tableau id=p305-t191 pages=305 unite="(en millions d’euros)" -->
-D’AJUSTEMENT
+<!-- tableau id=p305-t191 pages=305 -->
+- **Titre** : D’AJUSTEMENT
+- **Unité** : (en millions d’euros)
 
 | Facteurs d’évolution du besoin de financement | Impacts sur le besoin de financement |
 | --- | --- |
@@ -8378,14 +8390,15 @@ D’AJUSTEMENT
 | dont dotation calamités publiques | \+ 2 |
 | Évolution des compensations d’exonération | 0 |
 | Somme du besoin de financement | \+ 144 |
-<!-- /tableau -->
 
-Source : évaluation préalable du présent article.
+- **Source** : évaluation préalable du présent article.
+<!-- /tableau -->
 
 LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION
 
-<!-- tableau id=p305-t369 pages=305 unite="(en millions d’euros)" -->
-PRÉVUS DANS LE PLF POUR 2019
+<!-- tableau id=p305-t369 pages=305 -->
+- **Titre** : PRÉVUS DANS LE PLF POUR 2019
+- **Unité** : (en millions d’euros)
 
 | Périmètre 2019 des variables d’ajustement | + | Montant 2018 | Valeur cible 2019 | Montant de minoration 2019 | Taux de minoration 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -8413,8 +8426,9 @@ L’Assemblée nationale a adopté un amendement de la commission des finances (
 
 LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION EN 2018
 
-<!-- tableau id=p306-t300 pages=306 unite="(en millions d’euros)" -->
-À L’ISSUE DU VOTE DE L’ASSEMBLÉE NATIONALE
+<!-- tableau id=p306-t300 pages=306 -->
+- **Titre** : À L’ISSUE DU VOTE DE L’ASSEMBLÉE NATIONALE
+- **Unité** : (en millions d’euros)
 
 | Périmètre 2018 des variables d’ajustement | + | Montant 2017 | Valeur cible 2018 | Montant de minoration 2018 | Taux de minoration 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -8426,9 +8440,9 @@ LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION EN 2018
 | › | DCRTP départements | 1 307 | 1 303 | – 4 | – 0,3 % |
 | › | DCRTP régions | 618 | 579 | – 39 | – 6,3 % |
 | Somme des variables minorées |  |  | 3 920 | – 155 | – |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 (1) Amendement I-2515 de la commission des finances.
 
@@ -8437,8 +8451,9 @@ Source : commission des finances.
 
 LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION EN 2019
 
-<!-- tableau id=p307-t106 pages=307 unite="(en millions d’euros)" -->
-À L’ISSUE DU VOTE DE L’ASSEMBLÉE NATIONALE
+<!-- tableau id=p307-t106 pages=307 -->
+- **Titre** : À L’ISSUE DU VOTE DE L’ASSEMBLÉE NATIONALE
+- **Unité** : (en millions d’euros)
 
 | Périmètre 2019 des variables d’ajustement | + | Montant 2018 | Valeur cible 2019 | Montant de minoration 2019 | Taux de minoration 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -8449,9 +8464,9 @@ LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION EN 2019
 | › | DCRTP départements | 1 303,4 | 1 273,4 | – 30 | – 2,3 % |
 | › | DCRTP régions | 578,8 | 548,8 | – 30 | – 5,2 % |
 | Somme des variables minorées |  |  | 3 761,0 | – 159 | – 3,7 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 L’Assemblée nationale a également adopté trois amendements du Rapporteur général de nature rédactionnelle (1).
 
@@ -8464,8 +8479,9 @@ Le Sénat a adopté un amendement du Gouvernement (2), avec un avis favorable de
 <!-- p. 308 -->
 <!-- entete-page: — 308 — -->
 
-<!-- tableau id=p308-t094 pages=308 unite="(en euros)" -->
-PASSAGE DE LA DGF POUR 2018 À LA DGF POUR 2019
+<!-- tableau id=p308-t094 pages=308 -->
+- **Titre** : PASSAGE DE LA DGF POUR 2018 À LA DGF POUR 2019
+- **Unité** : (en euros)
 
 | Facteurs d’évolution du montant de la DGF | Impacts sur le montant de la DGF |
 | --- | --- |
@@ -8475,16 +8491,17 @@ PASSAGE DE LA DGF POUR 2018 À LA DGF POUR 2019
 | Non-reconduction du FARU | – 1 000 000 |
 | Financement de la dotation « Natura 2000 » | – 5 000 000 |
 | Montant de la DGF pour 2019 | 26 948 048 000 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Il a également adopté un amendement de la commission des finances (1) et deux amendements identiques à ce dernier de Mme Martine Berthet (LR) et de M. Didier Marie (SR) (2), avec un avis défavorable du Gouvernement, visant à supprimer la minoration de 49,1 millions d’euros des ressources des fonds départementaux de péréquation de la taxe professionnelle (FDPTP) prévue par le présent article pour l’année 2019. Pour rappel, l’article 1648 A du CGI dispose que les ressources des FDPTP sont réparties par les conseils départementaux « entre les communes, les établissements publics de coopération intercommunale et les agglomérations nouvelles défavorisés par la faiblesse de leur potentiel fiscal (…) ou par l’importance de leurs charges ».
 
 LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION EN 2019
 
-<!-- tableau id=p308-t377 pages=308 unite="(en millions d’euros)" -->
-À L’ISSUE DU VOTE DU SÉNAT
+<!-- tableau id=p308-t377 pages=308 -->
+- **Titre** : À L’ISSUE DU VOTE DU SÉNAT
+- **Unité** : (en millions d’euros)
 
 | Périmètre 2019 des variables d’ajustement | + | Montant 2018 | Valeur cible 2019 | Montant de minoration 2019 | Taux de minoration 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -8495,9 +8512,9 @@ LE PÉRIMÈTRE DES VARIABLES D’AJUSTEMENT ET LES TAUX DE MINORATION EN 2019
 | › | DCRTP départements | 1 303,4 | 1 273,4 | – 30 | – 2,3 % |
 | › | DCRTP régions | 578,8 | 548,8 | – 30 | – 5,2 % |
 | Somme des variables minorées |  |  | 3 810 | – 110 | – 2,8 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Enfin, le Sénat a adopté deux amendements de Mme Christine Lavarde (LR) relatifs aux modalités de calcul des RRF pour l’application aux communes situées dans le périmètre de la métropole du Grand Paris (MGP) de la répartition entre les collectivités territoriales des minorations des variables d’ajustement en 2019 :
 
@@ -8565,8 +8582,9 @@ L’application depuis plusieurs années du mécanisme des variables d’ajustem
 
 TAUX DE COMPENSATION DES MESURES D’EXONÉRATIONS LÉGISLATIVES
 
-<!-- tableau id=p312-t106 pages=312 unite="(en %)" -->
-PAR LES ALLOCATIONS COMPENSATRICES EN 2016
+<!-- tableau id=p312-t106 pages=312 -->
+- **Titre** : PAR LES ALLOCATIONS COMPENSATRICES EN 2016
+- **Unité** : (en %)
 
 | Catégories de collectivités | Taxe d’habitation | Taxe sur le foncier bâti | Taxe sur le foncier non bâti | Cotisation foncière des entreprises | Cotisation sur la valeur ajoutée des entreprises | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8575,9 +8593,9 @@ PAR LES ALLOCATIONS COMPENSATRICES EN 2016
 | › Départements | – | 17 % | – | – | 75 % | 20 % |
 | ›› Régions | – | – | – | – | 73 % | 73 % |
 | Total | 49 % | 16 % | 63 % | 29 % | 73 % | 39 % |
-<!-- /tableau -->
 
-Note : le taux de compensation est le rapport entre l’allocation compensatrice versée et le montant exonéré. Source : Observatoire des finances et de la gestion publique locales (OFGL), Les finances des collectivités locales en 2018, état des lieux, juillet 2018.
+- **Note** : le taux de compensation est le rapport entre l’allocation compensatrice versée et le montant exonéré. Source : Observatoire des finances et de la gestion publique locales (OFGL), Les finances des collectivités locales en 2018, état des lieux, juillet 2018.
+<!-- /tableau -->
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -8606,7 +8624,7 @@ construits en vue de la création de structures d’hébergement temporaire ou d
 RÈGLES ET TAUX DE COMPENSATION DES EXONÉRATIONS CIBLÉES
 
 <!-- tableau id=p314-t097 pages=314 -->
-PAR LE PRÉSENT ARTICLE
+- **Titre** : PAR LE PRÉSENT ARTICLE
 
 | COMPENSATIONS VERSÉES AU TITRE DE L’EXONÉRATION | COMPENSATIONS VERSÉES AU TITRE DE L’EXONÉRATION | COMPENSATIONS VERSÉES AU TITRE DE L’EXONÉRATION | COMPENSATIONS VERSÉES AU TITRE DE L’EXONÉRATION | MODALITÉS DE CALCUL DE LA COMPENSATION | COLLECTIVITÉS › BÉNÉFICIAIRES | TAUX DE COMPENSATION › 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8636,9 +8654,9 @@ PAR LE PRÉSENT ARTICLE
 | ›› |  |  | Exonération des personnes de condition | Bases exonérées en N – 1 × | Communes et |  |
 | ›› |  |  |  |  |  | 48,8 % |
 | ›› |  |  | modeste | taux 1991 | EPCI |  |
-<!-- /tableau -->
 
-Source : annexe au présent projet de loi de finances, Transferts financiers de l’État aux collectivités territoriales.
+- **Source** : annexe au présent projet de loi de finances, Transferts financiers de l’État aux collectivités territoriales.
+<!-- /tableau -->
 
 II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -8712,8 +8730,9 @@ Le même amendement prévoit d’ajuster au titre de 2018 les montants de compen
 
 AJUSTEMENTS OPÉRÉS POUR 2018 SUR LES COMPENSATIONS VERSÉES SOUS FORME
 
-<!-- tableau id=p318-t318 pages=318 unite="(en euros)" -->
-DE FRACTIONS DU PRODUIT DE TICPE AUX RÉGIONS
+<!-- tableau id=p318-t318 pages=318 -->
+- **Titre** : DE FRACTIONS DU PRODUIT DE TICPE AUX RÉGIONS
+- **Unité** : (en euros)
 
 | Régions | CREPS | Fonds européens | NACRE |
 | --- | --- | --- | --- |
@@ -8731,9 +8750,9 @@ DE FRACTIONS DU PRODUIT DE TICPE AUX RÉGIONS
 | Saint-Martin | – | – | – 219 |
 | Saint-Barthélemy | – | – | 337 |
 | Saint-Pierre-et-Miquelon | – | – | 350 |
-<!-- /tableau -->
 
-Source : amendement I-842 du Gouvernement adopté au Sénat.
+- **Source** : amendement I-842 du Gouvernement adopté au Sénat.
+<!-- /tableau -->
 
 (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 38.
 
@@ -8889,28 +8908,30 @@ La LPFP pour les années 2018 à 2022 prévoit un montant de FCTVA de 5,71 milli
 
 PROGRAMMATION DES CONCOURS FINANCIERS DE L’ÉTAT
 
-<!-- tableau id=p326-t106 pages=326 unite="(en milliards d’euros)" -->
-AUX COLLECTIVITÉS TERRITORIALES
+<!-- tableau id=p326-t106 pages=326 -->
+- **Titre** : AUX COLLECTIVITÉS TERRITORIALES
+- **Unité** : (en milliards d’euros)
 
 | Concours | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Total des concours financiers de l’État aux collectivités territoriales | 48,11 | 48,09 | 48,43 | 48,49 | 48,49 |
 | dont fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) | 5,61 | 5,71 | 5,95 | 5,88 | 5,74 |
-<!-- /tableau -->
 
-Note : les concours financiers de l’enveloppe « normée » regroupent les PSR établis au profit des collectivités territoriales, les crédits du budget général relevant de la mission Relations avec les collectivités territoriales, ainsi que le produit de l’affectation de la TVA aux régions. Source : loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022.
+- **Note** : les concours financiers de l’enveloppe « normée » regroupent les PSR établis au profit des collectivités territoriales, les crédits du budget général relevant de la mission Relations avec les collectivités territoriales, ainsi que le produit de l’affectation de la TVA aux régions. Source : loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022.
+<!-- /tableau -->
 
 Le présent projet de loi de finances a fixé le montant du PSR du FCTVA à 5 649 millions d’euros pour 2019 (1), au lieu de 5 612 millions d’euros pour 2018, soit une légère hausse de 0,7 %.
 
-<!-- tableau id=p326-t308 pages=326 unite="(en millions d’euros)" -->
-ÉVOLUTION DU FCTVA DE 2012 À 2019
+<!-- tableau id=p326-t308 pages=326 -->
+- **Titre** : ÉVOLUTION DU FCTVA DE 2012 À 2019
+- **Unité** : (en millions d’euros)
 
 | Loi de finances initiale | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | PLF 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant du FCTVA | 5 627 | 5 769 | 5 961 | 6 047 | 5 524 | 5 612 | 5 649 |
-<!-- /tableau -->
 
-Source : lois de finances initiales et présent projet de loi de finances.
+- **Source** : lois de finances initiales et présent projet de loi de finances.
+<!-- /tableau -->
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -9052,8 +9073,9 @@ dégressif des valeurs locatives appliqués à Mayotte, mis en place par la seco
 
 - une minoration de 145 millions d’euros de la DCRTP, la DTCE (ou dot²) et la dotation de garantie des reversements des FDPTP (variables d’ajustement).
 
-<!-- tableau id=p332-t168 pages=332 unite="(en milliers d’euros)" -->
-ÉVOLUTIONS DU MONTANT DES PSR EN 2019
+<!-- tableau id=p332-t168 pages=332 -->
+- **Titre** : ÉVOLUTIONS DU MONTANT DES PSR EN 2019
+- **Unité** : (en milliers d’euros)
 
 | Prélèvements sur recettes (PSR) | Montant LFI 2018 | Montant PLF 2019 | Évolution 2018/2019 |
 | --- | --- | --- | --- |
@@ -9078,9 +9100,9 @@ dégressif des valeurs locatives appliqués à Mayotte, mis en place par la seco
 | Compensation des pertes de recettes liées au relèvement du seuil d’assujettissement des entreprises au versement transport | 82 000 | 90 575 | \+ 8 575 |
 | Dotation au profit de la collectivité territoriale de Guyane | 18 000 | 27 000 | \+ 9 000 |
 | Total | 40 346 562 | 40 470 360 | \+ 123 798 |
-<!-- /tableau -->
 
-Source : article 43 de la loi n° 2017-1837 de finances pour 2018 et présent article.
+- **Source** : article 43 de la loi n° 2017-1837 de finances pour 2018 et présent article.
+<!-- /tableau -->
 
 <!-- p. 333 -->
 <!-- entete-page: — 333 — -->
@@ -9097,8 +9119,9 @@ Le Sénat a adopté un amendement de coordination de la commission des finances 
 
 - d’un amendement du Gouvernement à l’article 23 du présent projet de loi de finances (5), adopté avec un avis favorable de la commission des finances du Sénat, visant à assurer le financement de la nouvelle dotation en faveur des communes dont une partie significative du territoire est située en zone « Natura 2000 » en diminuant de 5 millions d’euros le montant de la DGF versée au bloc communal en 2019. En parallèle, un amendement majorera de 5 millions d’euros les crédits du programme 119 de la mission Relations avec les collectivités territoriales.
 
-<!-- tableau id=p333-t403 pages=333 unite="(en milliers d’euros)" -->
-ÉVOLUTIONS DU MONTANT DES PSR EN 2019 À L’ISSUE DU VOTE DU SÉNAT
+<!-- tableau id=p333-t403 pages=333 -->
+- **Titre** : ÉVOLUTIONS DU MONTANT DES PSR EN 2019 À L’ISSUE DU VOTE DU SÉNAT
+- **Unité** : (en milliers d’euros)
 
 | Prélèvements sur recettes (PSR) | Montant LFI 2018 | Montant PLF 2019 | Évolution 2018/2019 |
 | --- | --- | --- | --- |
@@ -9133,9 +9156,9 @@ Le Sénat a adopté un amendement de coordination de la commission des finances 
 | Compensation des pertes de recettes liées au relèvement du seuil d’assujettissement des entreprises au versement transport | 82 000 | 90 575 | \+ 8 575 |
 | Dotation au profit de la collectivité territoriale de Guyane | 18 000 | 27 000 | \+ 9 000 |
 | Total | 40 346 562 | 40 514 483 | \+ 167 921 |
-<!-- /tableau -->
 
-Note : en souligné, les modifications effectuées par le Sénat. Source : article 43 de la loi n° 2017-1837 de finances pour 2018 et présent article.
+- **Note** : en souligné, les modifications effectuées par le Sénat. Source : article 43 de la loi n° 2017-1837 de finances pour 2018 et présent article.
+<!-- /tableau -->
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -9146,8 +9169,9 @@ Le Rapporteur général proposant le rétablissement de la minoration des ressou
 
 ÉVOLUTIONS DU MONTANT DES PSR EN 2019 PROPOSÉES
 
-<!-- tableau id=p335-t106 pages=335 unite="(en milliers d’euros)" -->
-PAR LE RAPPORTEUR GÉNÉRAL
+<!-- tableau id=p335-t106 pages=335 -->
+- **Titre** : PAR LE RAPPORTEUR GÉNÉRAL
+- **Unité** : (en milliers d’euros)
 
 | Prélèvements sur recettes (PSR) | Montant LFI 2018 | Montant PLF 2019 | Évolution 2018/2019 |
 | --- | --- | --- | --- |
@@ -9172,9 +9196,9 @@ PAR LE RAPPORTEUR GÉNÉRAL
 | Compensation des pertes de recettes liées au relèvement du seuil d’assujettissement des entreprises au versement transport | 82 000 | 90 575 | \+ 8 575 |
 | Dotation au profit de la collectivité territoriale de Guyane | 18 000 | 27 000 | \+ 9 000 |
 | Total | 40 346 562 | 40 465 360 | \+ 118 798 |
-<!-- /tableau -->
 
-Note : en souligné, les modifications proposées par le Rapporteur général par rapport au texte issu du Sénat. Source : article 43 de la loi n° 2017-1837 de finances pour 2018 et présent article.
+- **Note** : en souligné, les modifications proposées par le Rapporteur général par rapport au texte issu du Sénat. Source : article 43 de la loi n° 2017-1837 de finances pour 2018 et présent article.
+<!-- /tableau -->
 
 * *     *
 
@@ -9455,8 +9479,9 @@ L’article 29 du présent projet de loi de finances vise à abaisser le plafond
 
 IMPACT DE L’ARTICLE 29 DU PRÉSENT PROJET DE LOI DE FINANCES SUR LES PLAFONDS
 
-<!-- tableau id=p346-t106 pages=346 unite="(en milliers d’euros)" -->
-DE TAXES AFFECTÉES AUX CTI ET CPDE
+<!-- tableau id=p346-t106 pages=346 -->
+- **Titre** : DE TAXES AFFECTÉES AUX CTI ET CPDE
+- **Unité** : (en milliers d’euros)
 
 |  | Référence législative › F de l’article 71 de la loi de finances | Personne affectataire › Centre d’étude et de recherche de | Plafond d’affectatio n actuel | Plafond d’affectatio n proposé | Niveau de la baisse |
 | --- | --- | --- | --- | --- | --- |
@@ -9474,9 +9499,9 @@ DE TAXES AFFECTÉES AUX CTI ET CPDE
 | 8 | rectificative pour 2003 (n° 2003-1312 30 décembre 2003) du | développement cuir, chaussure, maroquinerie (CTC) | 13 250 | 12 430 | – 820 |
 | 9 | G de l’article 71 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 30 décembre 2003) | Institut des corps gras (ITERG) | 709 | 666 | – 43 |
 | Totaux |  |  | 144 409 | 133 969 | – 10 440 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 <!-- p. 347 -->
 <!-- entete-page: — 347 — -->
@@ -9489,8 +9514,9 @@ En première lecture, l’Assemblée nationale a adopté un amendement à l’in
 
 Cela visait à réduire l’écrêtement au profit du budget général de l’État, en abaissant concomitamment à la diminution des plafonds d’affectation le taux desdites taxes.
 
-<!-- tableau id=p347-t277 pages=347 unite="(en pourcentage)" -->
-BAISSES DE TAUX DE TAXES PROPOSÉES PAR LE PRÉSENT ARTICLE
+<!-- tableau id=p347-t277 pages=347 -->
+- **Titre** : BAISSES DE TAUX DE TAXES PROPOSÉES PAR LE PRÉSENT ARTICLE
+- **Unité** : (en pourcentage)
 
 | Taxe › Taxe pour le développement des industries de l’ameublement ainsi que des industries du bois › Taxe pour le développement des industries du cuir, de | Taux actuel › 0,20 0,10 | Taux proposé › 0,18 0,09 (révision possible dans un intervalle compris entre 0,15 et 0,20 pour le 1er et entre 0,05 et 0,10 pour le 2nd) › Révision possible dans un |
 | --- | --- | --- |
@@ -9523,9 +9549,9 @@ BAISSES DE TAUX DE TAXES PROPOSÉES PAR LE PRÉSENT ARTICLE
 | thermoplastiques et thermodurcissables) | supérieure ou égale à 0,01 (part du CA | 0,007 |
 |  | 200 M€) |  |
 | Taxe pour le développement des industries de fabrication du papier, du carton et de la pâte de cellulose | 0,4 ‰ Révision possible dans un intervalle compris entre 0,4 ‰ et 0,6 ‰ | Révision possible dans un intervalle compris entre 0,3 ‰ et 0,6 ‰ |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -9562,8 +9588,9 @@ En recettes, le CAS Radar est alimenté :
 
 AFFECTATION DES AUTRES AMENDES FORFAITAIRES ET DES AMENDES FORFAITAIRES
 
-<!-- tableau id=p349-t446 pages=349 unite="(en millions d’euros)" -->
-MAJORÉES DE LA POLICE DE LA CIRCULATION
+<!-- tableau id=p349-t446 pages=349 -->
+- **Titre** : MAJORÉES DE LA POLICE DE LA CIRCULATION
+- **Unité** : (en millions d’euros)
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018(2) | 2019 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9585,8 +9612,9 @@ Pour 2019, le produit global des amendes de la circulation devrait atteindre 1,8
 
 AFFECTATION DU PRODUIT DES AMENDES FORFAITAIRES ET FORFAITAIRES MAJORÉES
 
-<!-- tableau id=p350-t179 pages=350 unite="(en millions d’euros)" -->
-DE LA POLICE DE LA CIRCULATION POUR 2019
+<!-- tableau id=p350-t179 pages=350 -->
+- **Titre** : DE LA POLICE DE LA CIRCULATION POUR 2019
+- **Unité** : (en millions d’euros)
 
 |  |
 | --- |
@@ -9706,14 +9734,14 @@ DISPOSITIONS RELATIVES AUX DÉPENSES DU CAS TET CONCERNANT
 LA CONTRIBUTION DE L’ÉTAT POUR L’EXPLOITATION DES TET
 
 <!-- tableau id=p354-t106 pages=354 -->
-(en gras souligné, la modification apportée par rapport à l’état du droit)
+- **Titre** : (en gras souligné, la modification apportée par rapport à l’état du droit)
 
 | Version adoptée par l’Assemblée nationale | Version adoptée par le Sénat |
 | --- | --- |
 | Les contributions de l’État liées à l’exploitation des services nationaux de transport de voyageurs conventionnés par l’État, après service fait. | Les contributions de l’État liées à l’exploitation des services nationaux de transport de voyageurs conventionnés par l’État. Celles-ci tiennent compte de l’exécution effective du service. |
-<!-- /tableau -->
 
-Source : a) du 2° du III de l’article 65 de la loi de finances pour 2011, modifié par le présent article.
+- **Source** : a) du 2° du III de l’article 65 de la loi de finances pour 2011, modifié par le présent article.
+<!-- /tableau -->
 
 Selon l’exposé sommaire de l’amendement adopté, la notion de « service fait » introduite par l’Assemblée nationale ne serait pas conforme au règlement n° 1370/2007 du Parlement européen et du Conseil du 23 octobre 2007 relatif aux services publics de transport de voyageurs par chemin de fer et par route (dit règlement « OSP »), dont relève la convention d’exploitation des TET. En effet, cette convention n’est pas un marché public mais relève plutôt du régime des délégations de service public.
 
@@ -9825,8 +9853,9 @@ Le compte d’affectation spéciale Gestion du patrimoine immobilier de l’Éta
 
 EXÉCUTION BUDGÉTAIRE DU CAS GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
-<!-- tableau id=p358-t228 pages=358 unite="(en millions d’euros)" -->
-DEPUIS SA CRÉATION
+<!-- tableau id=p358-t228 pages=358 -->
+- **Titre** : DEPUIS SA CRÉATION
+- **Unité** : (en millions d’euros)
 
 | Années | Recettes › Produits de cession | Recettes › Versement du BG | Recettes › FDC | Recettes › Total | Dépenses › Dépenses immobilières | Dépenses › Contribution au désendettement | Dépenses › Total | Résultat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9844,7 +9873,7 @@ DEPUIS SA CRÉATION
 | 2017 | 425,9* | 3,9 | 4,0 | 433,8 | 517,7 | 0 | 517,7 | – 83,9 |
 | 2006-2017 | 6 596,5 | 309,3 | 56,9 | 6 962,7 | 5 656,2 | 909,6 | 6 565,8 | 397,2 |
 
-* dont 86,3 millions de produits de redevances domaniales Source : lois de règlement du budget et d’approbation des comptes.
+- **Note** : * dont 86,3 millions de produits de redevances domaniales Source : lois de règlement du budget et d’approbation des comptes.
 <!-- /tableau -->
 
 Depuis sa création, le CAS Immobilier a perçu près de 7 milliards d’euros de recettes et permis le financement de 5,65 milliards de dépenses immobilières et de 0,9 milliard d’euros de contributions au désendettement. Il a été excédentaire à hauteur de 397,2 millions d’euros sur la période 2006-2017. Il a, par ailleurs, bénéficié en 2006 – lors de sa création – d’un report de crédits afférents à l’exercice 2005 de 415,2 millions d’euros. Il s’ensuit que le solde créditeur du CAS tel qu’il a été reporté par la loi de règlement du budget pour 2017 (2) s’élève à 812,4 millions d’euros.
@@ -9974,8 +10003,9 @@ Compte tenu des mesures inscrites en projets de loi de finances et de financemen
 <!-- p. 363 -->
 <!-- entete-page: — 363 — -->
 
-<!-- tableau id=p363-t135 pages=363 unite="(en %)" -->
-FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE
+<!-- tableau id=p363-t135 pages=363 -->
+- **Titre** : FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE
+- **Unité** : (en %)
 
 | Année | Affectataire | Fraction | Taux |
 | --- | --- | --- | --- |
@@ -9987,9 +10017,9 @@ FRACTION DE TVA AFFECTÉE AUX ORGANISMES DE SÉCURITÉ SOCIALE
 | 2018 | CNAMTS Agence centrale des organismes de | TVA brute budgétaire | 0,34 |
 |  | sécurité sociale (ACOSS) |  | 5,59 |
 | 2019 | CNAMTS ACOSS | TVA brute budgétaire | 26,36 (23,49) (2,87) |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Le 1° du I du présent article prévoit à l’article L. 131-8 du CSS qu’une fraction de 26,36 % de la TVA brute budgétaire, représentant 46,8 milliards d’euros est affectée :
 
@@ -10041,15 +10071,16 @@ L’article d’équilibre général clôt la première partie de la loi de fina
 
 L’adoption de cet article tend à garantir qu’il ne sera pas porté atteinte, lors de l’examen des dépenses en seconde partie, aux grandes lignes de l’équilibre préalablement défini. Ainsi, la seconde partie du projet de loi de finances ne peut pas être mise en discussion tant que n’a pas été votée et adoptée « la disposition qui arrête en recettes et en dépenses les données générales de l’équilibre » (2).
 
-<!-- tableau id=p365-t433 pages=365 unite="(en millions d’euros)" -->
-SOLDE BUDGÉTAIRE DE L’ÉTAT POUR 2019 PRÉVU PAR LE PROJET DE LOI DE FINANCES
+<!-- tableau id=p365-t433 pages=365 -->
+- **Titre** : SOLDE BUDGÉTAIRE DE L’ÉTAT POUR 2019 PRÉVU PAR LE PROJET DE LOI DE FINANCES
+- **Unité** : (en millions d’euros)
 
 | Projet de loi adopté en conseil des ministres | Projet de loi adopté en première lecture par l’Assemblée nationale | Projet de loi adopté en première lecture par le Sénat |
 | --- | --- | --- |
 | – 98 722 | – 99 066 | – 42 457 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 Le présent projet de loi de finances prévoyait, dans sa version adoptée en conseil des ministres, un déficit budgétaire de 98,7 milliards d’euros pour 2019.
 
@@ -10058,8 +10089,9 @@ Le présent projet de loi de finances prévoyait, dans sa version adoptée en co
 <!-- p. 366 -->
 <!-- entete-page: — 366 — -->
 
-<!-- tableau id=p366-t098 pages=366 unite="(en milliards d’euros)" -->
-BUDGET DE L’ÉTAT POUR 2019 – VERSION INITIALE DU PROJET DE LOI
+<!-- tableau id=p366-t098 pages=366 -->
+- **Titre** : BUDGET DE L’ÉTAT POUR 2019 – VERSION INITIALE DU PROJET DE LOI
+- **Unité** : (en milliards d’euros)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -10082,8 +10114,9 @@ Ceci s’explique essentiellement par une augmentation des recettes de 0,2 milli
 
 BUDGET DE L’ÉTAT POUR 2019 – VERSION DU PROJET DE LOI ADOPTÉE
 
-<!-- tableau id=p366-t411 pages=366 unite="(en milliards d’euros)" -->
-EN PREMIÈRE LECTURE PAR L’ASSEMBLÉE NATIONALE
+<!-- tableau id=p366-t411 pages=366 -->
+- **Titre** : EN PREMIÈRE LECTURE PAR L’ASSEMBLÉE NATIONALE
+- **Unité** : (en milliards d’euros)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -10140,8 +10173,9 @@ Le Sénat a fixé le déficit budgétaire à seulement 42,5 milliards d’euros 
 
 BUDGET DE L’ÉTAT POUR 2019 – VERSION DU PROJET DE LOI ADOPTÉE
 
-<!-- tableau id=p368-t181 pages=368 unite="(en milliards d’euros)" -->
-EN PREMIÈRE LECTURE PAR LE SÉNAT
+<!-- tableau id=p368-t181 pages=368 -->
+- **Titre** : EN PREMIÈRE LECTURE PAR LE SÉNAT
+- **Unité** : (en milliards d’euros)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -10176,7 +10210,7 @@ La baisse des crédits s’explique à hauteur de 54,5 milliards d’euros par l
 MISSIONS REJETÉES PAR LE SÉNAT
 
 <!-- tableau id=p369-t147 pages=369 -->
-(milliards d’euros)
+- **Titre** : (milliards d’euros)
 
 | Mission | Crédits de paiement |
 | --- | --- |
@@ -10189,9 +10223,9 @@ MISSIONS REJETÉES PAR LE SÉNAT
 | Sport, jeunesse et vie associative | 0,99 |
 | Compte d’affectation spéciale Développement agricole et rural | 0,14 |
 | Total | 54,52 |
-<!-- /tableau -->
 
-Source : d’après les délibérations du Sénat.
+- **Source** : d’après les délibérations du Sénat.
+<!-- /tableau -->
 
 Le Sénat a également réduit les crédits de plusieurs missions dont la mission Gestion des finances publiques et des ressources humaines pour 2,46 milliards d’euros.
 
@@ -10233,8 +10267,9 @@ A.  LES AMENDEMENTS ADOPTÉS EN PREMIÈRE DÉLIBÉRATION
 
 En première lecture, l’Assemblée nationale a adopté en première délibération vingt-quatre amendements modifiant les crédits inscrits au budget général de l’État.
 
-<!-- tableau id=p371-t422 pages=371-373 unite="(en millions d’euros)" -->
-AMENDEMENTS ADOPTÉS MODIFIANT LES CRÉDITS DU BUDGET GÉNÉRAL DE L’ÉTAT
+<!-- tableau id=p371-t422 pages=371-373 -->
+- **Titre** : AMENDEMENTS ADOPTÉS MODIFIANT LES CRÉDITS DU BUDGET GÉNÉRAL DE L’ÉTAT
+- **Unité** : (en millions d’euros)
 
 | Mission | AE | CP |
 | --- | --- | --- |
@@ -10339,8 +10374,9 @@ En séance publique, le ministre de l’action et des comptes publics a précis�
 
 AMENDEMENTS ADOPTÉS EN SECONDE DÉLIBÉRATION MODIFIANT LES CRÉDITS
 
-<!-- tableau id=p374-t106 pages=374 unite="(en millions d’euros)" -->
-DU BUDGET GÉNÉRAL DE L’ÉTAT
+<!-- tableau id=p374-t106 pages=374 -->
+- **Titre** : DU BUDGET GÉNÉRAL DE L’ÉTAT
+- **Unité** : (en millions d’euros)
 
 | Missions | AE | CP |
 | --- | --- | --- |
@@ -10372,9 +10408,9 @@ DU BUDGET GÉNÉRAL DE L’ÉTAT
 | Sport, jeunesse et vie associative | – 7,1 | – 7,1 |
 | Travail et emploi | – 30,0 | – 30,0 |
 | Total | – 86,3 | – 101,3 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Au total, les amendements adoptés en seconde délibération à l’Assemblée nationale en première lecture ont eu pour conséquence d’abaisser le niveau des crédits du budget général de l’État de 86,3 millions d’euros en AE et de 101,3 millions d’euros en CP.
 
@@ -10395,16 +10431,17 @@ C.  L’AUGMENTATION MINIME DU NIVEAU GLOBAL DE CRÉDITS
 
 À l’issue des travaux en première lecture à l’Assemblée nationale, les crédits ouverts sur le budget général de l’État sont par rapport au projet de loi de finances initial en augmentation minime de 203 millions d’euros en AE et de 170 millions d’euros en CP.
 
-<!-- tableau id=p375-t324 pages=375 unite="(en millions d’euros)" -->
-CRÉDITS OUVERTS SUR LE BUDGET GÉNÉRAL AU TITRE DE L’EXERCICE 2019
+<!-- tableau id=p375-t324 pages=375 -->
+- **Titre** : CRÉDITS OUVERTS SUR LE BUDGET GÉNÉRAL AU TITRE DE L’EXERCICE 2019
+- **Unité** : (en millions d’euros)
 
 | Crédits | Texte initial du projet de loi de finances | Texte adopté par l’Assemblée nationale en première lecture | Écart |
 | --- | --- | --- | --- |
 | AE | 478 983 | 479 186 | \+ 203 |
 | CP | 464 479 | 464 649 | \+ 170 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -10419,8 +10456,9 @@ En première lecture, le Sénat a rejeté les crédits de quatre missions du bud
 <!-- p. 376 -->
 <!-- entete-page: — 376 — -->
 
-<!-- tableau id=p376-t094 pages=376 unite="(en millions d’euros)" -->
-MISSIONS DONT LES CRÉDITS ONT ÉTÉ REJETÉS AU SÉNAT
+<!-- tableau id=p376-t094 pages=376 -->
+- **Titre** : MISSIONS DONT LES CRÉDITS ONT ÉTÉ REJETÉS AU SÉNAT
+- **Unité** : (en millions d’euros)
 
 | Missions | Vote du Sénat | Dotation budgétaire à l’issue des travaux de l’Assemblée nationale › AE | Dotation budgétaire à l’issue des travaux de l’Assemblée nationale › CP |
 | --- | --- | --- | --- |
@@ -10431,9 +10469,9 @@ MISSIONS DONT LES CRÉDITS ONT ÉTÉ REJETÉS AU SÉNAT
 | Sécurités | Non-adoption des crédits | 20 928 | 20 101 |
 | Sport, jeunesse et vie associative | Rejet des crédits | 1 176 | 992 |
 | Total |  | 54 655 | 53 332 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 B.  L’ADOPTION CONFORME DES CRÉDITS DE DIX MISSIONS DU BUDGET
 
@@ -10441,8 +10479,9 @@ GÉNÉRAL
 
 Le Sénat a adopté conformes les crédits de dix missions du budget général de l’État (c’est-à-dire sans modification tant au niveau des programmes que de la mission), représentant 243 milliards d’euros en AE et 233 milliards d’euros en CP.
 
-<!-- tableau id=p376-t352 pages=376 unite="(en millions d’euros)" -->
-MISSIONS DONT LES CRÉDITS ONT ÉTÉ ADOPTÉS CONFORMES PAR LE SÉNAT
+<!-- tableau id=p376-t352 pages=376 -->
+- **Titre** : MISSIONS DONT LES CRÉDITS ONT ÉTÉ ADOPTÉS CONFORMES PAR LE SÉNAT
+- **Unité** : (en millions d’euros)
 
 | Missions | AE | CP |
 | --- | --- | --- |
@@ -10457,9 +10496,9 @@ MISSIONS DONT LES CRÉDITS ONT ÉTÉ ADOPTÉS CONFORMES PAR LE SÉNAT
 | Régimes sociaux et de retraite | 6 284 | 6 284 |
 | Remboursements et dégrèvements | 135 688 | 135 688 |
 | Total | 242 742 | 232 587 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Hors la mission Remboursements et dégrèvements, le niveau de crédits des missions adoptées conformes au Sénat s’élève à 107 milliards d’euros en AE et 97 milliards d’euros en CP.
 
@@ -10472,8 +10511,9 @@ BUDGET GÉNÉRAL
 
 Le Sénat a adopté soixante-neuf amendements modifiant les crédits des missions du budget général de l’État, ayant un impact soit sur le niveau des crédits de la mission, soit sur la répartition des crédits entre programmes d’une même mission.
 
-<!-- tableau id=p377-t189 pages=377-381 unite="(en millions d’euros)" -->
-AMENDEMENTS ADOPTÉS MODIFIANT LES CRÉDITS DU BUDGET GÉNÉRAL DE L’ÉTAT
+<!-- tableau id=p377-t189 pages=377-381 -->
+- **Titre** : AMENDEMENTS ADOPTÉS MODIFIANT LES CRÉDITS DU BUDGET GÉNÉRAL DE L’ÉTAT
+- **Unité** : (en millions d’euros)
 
 | Mission | AE | CP |
 | --- | --- | --- |
@@ -10702,16 +10742,17 @@ D.  UN NIVEAU GLOBAL DES CRÉDITS ARTIFICIELLEMENT EN BAISSE
 
 À l’issue des travaux du Sénat, les crédits ouverts au titre du budget général de l’État sont en forte baisse de 57 milliards d’euros en AE et 55 milliards d’euros en CP. Cette baisse est artificielle dans la mesure où elle résulte du rejet et de la non-adoption des crédits de six missions.
 
-<!-- tableau id=p382-t291 pages=382 unite="(en millions d’euros)" -->
-CRÉDITS OUVERTS SUR LE BUDGET GÉNÉRAL AU TITRE DE L’EXERCICE 2019
+<!-- tableau id=p382-t291 pages=382 -->
+- **Titre** : CRÉDITS OUVERTS SUR LE BUDGET GÉNÉRAL AU TITRE DE L’EXERCICE 2019
+- **Unité** : (en millions d’euros)
 
 | Crédits | Texte initial du PLF | Texte adopté par l’Assemblée nationale | Texte adopté par le Sénat | Écart |
 | --- | --- | --- | --- | --- |
 | AE | 478 983 | 479 186 | 422 435 | – 56 751 |
 | CP | 464 479 | 464 649 | 409 221 | – 55 428 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -10736,8 +10777,9 @@ B.  DISPOSITIF PROPOSÉ
 
 Le présent article propose de fixer le niveau des crédits des comptes spéciaux à 208,3 milliards d’euros en AE et 208,6 milliards d’euros en CP au titre de l’exercice 2019, soit un niveau en augmentation de 3,6 milliards d’euros en CP par rapport à l’exercice 2018.
 
-<!-- tableau id=p383-t358 pages=383-384 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DES COMPTES SPÉCIAUX
+<!-- tableau id=p383-t358 pages=383-384 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DES COMPTES SPÉCIAUX
+- **Unité** : (en millions d’euros)
 
 | Comptes spéciaux | LFI 2018 › AE | LFI 2018 › CP | PLF 2019 › AE | PLF 2019 › CP | Écart LFI 2018/PLF 2019 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -10808,8 +10850,9 @@ Un amendement à l’initiative de M. Jean-Marc Gabouty (RDSE), en tant que rapp
 
 Ainsi, les crédits des comptes spéciaux modifiés par l’Assemblée nationale et le Sénat sont illustrés dans le tableau suivant.
 
-<!-- tableau id=p386-t135 pages=386 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DES COMPTES SPÉCIAUX
+<!-- tableau id=p386-t135 pages=386 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DES COMPTES SPÉCIAUX
+- **Unité** : (en millions d’euros)
 
 | Comptes spéciaux | PLF 2019 › AE | PLF 2019 › CP | Texte Assemblée nationale › AE | Texte Assemblée nationale › CP | Texte Sénat › AE | Texte Sénat › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10833,9 +10876,9 @@ Ainsi, les crédits des comptes spéciaux modifiés par l’Assemblée nationale
 | CCF Prêts et avances à des particuliers ou à des organismes privés | 50,1 | 325,1 | 50,1 | 325,1 | 50,1 | 325,1 |
 | Sous-total CCF | 127 109,4 | 127 253,4 | 127 109,4 | 127 253,4 | 127 109,4 | 127 253,4 |
 | Total | 208 344,7 | 208 588,1 | 208 634,7 | 208 878,1 | 207 453,7 | 207 697,1 |
-<!-- /tableau -->
 
-Source : loi de finances initiale pour 2018 et présent projet de loi de finances.
+- **Source** : loi de finances initiale pour 2018 et présent projet de loi de finances.
+<!-- /tableau -->
 
 <!-- p. 387 -->
 <!-- entete-page: — 387 — -->
@@ -10884,8 +10927,9 @@ Cet article prévoit qu’« à compter de l’exercice 2019, le plafond des aut
 
 Préalablement, l’article 8 du projet de loi de finances rectificative pour 2018 a corrigé les plafonds d’emplois des ministères et des budgets annexes pour l’exercice 2018, afin de respecter la disposition de la LPFP. Le présent article poursuit le même objectif et ajuste à la baisse les plafonds d’emplois des ministères et des budgets annexes à hauteur de 11 160 équivalents temps plein travaillé (ETPT) par rapport au projet de loi de finances pour 2019.
 
-<!-- tableau id=p390-t286 pages=390 unite="(en équivalents temps plein travaillé – ETPT)" -->
-ÉVOLUTION DES PLAFONDS DES AUTORISATIONS D’EMPLOIS PAR MINISTÈRE
+<!-- tableau id=p390-t286 pages=390 -->
+- **Titre** : ÉVOLUTION DES PLAFONDS DES AUTORISATIONS D’EMPLOIS PAR MINISTÈRE
+- **Unité** : (en équivalents temps plein travaillé – ETPT)
 
 | Ministère | Plafond des autorisations d’emplois prévu LFI 2018 | Plafond des autorisations d’emplois prévu PLF 2019 | Plafond des autorisations d’emplois prévu PLF 2019 Texte Assemblée | Écart PLF 2019 / Texte Assemblée |
 | --- | --- | --- | --- | --- |
@@ -10910,9 +10954,9 @@ Préalablement, l’article 8 du projet de loi de finances rectificative pour 20
 | Publications officielles et information administrative | 704 | 663 | 663 | 0 |
 | Total Budgets annexes | 11 381 | 11 349 | 11 208 | – 141 |
 | Total général | 1 960 333 | 1 964 659 | 1 953 499 | – 11 160 |
-<!-- /tableau -->
 
-Source : loi de finances pour 2018 et présent projet de loi de finances.
+- **Source** : loi de finances pour 2018 et présent projet de loi de finances.
+<!-- /tableau -->
 
 <!-- p. 391 -->
 <!-- entete-page: — 391 — -->
@@ -11888,7 +11932,7 @@ B.  DISPOSITIF PROPOSÉ
 Pour améliorer l’efficience de l’aide fiscale en faveur des jeunes agriculteurs, le présent article réforme l’abattement sur les bénéfices à travers la mise en place d’un barème dégressif comptant trois tranches et présenté dans le tableau suivant.
 
 <!-- tableau id=p426-t500 pages=426 -->
-BARÈME DE L’ABATTEMENT « JEUNES AGRICULTEURS »
+- **Titre** : BARÈME DE L’ABATTEMENT « JEUNES AGRICULTEURS »
 
 | État du droit | Bénéfice (B) (en euros) | 1ère année | 2e année | 3e année | 4e année | 5e année |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11896,9 +11940,9 @@ BARÈME DE L’ABATTEMENT « JEUNES AGRICULTEURS »
 | › Droit proposé | B ≤ 29 276 | 100 % | 50 % | 50 % | 50 % | 50 % |
 | ›› | 29 276 < B ≤ 58 552 | 60 % | 30 % | 30 % | 30 % | 30 % |
 | ›› | 58 552 < B | 0 % | 0 % | 0 % | 0 % | 0 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 427 -->
 <!-- entete-page: — 427 — -->
@@ -12576,8 +12620,9 @@ Dans le cadre de la revue générale conduite par le comité d’évaluation des
 
 CHIFFRAGE DE LA DÉPENSE FISCALE N° 120121 RÉALISÉE PAR LE COMITÉ
 
-<!-- tableau id=p452-t289 pages=452 unite="(en euros)" -->
-D’ÉVALUATION DES DÉPENSES FISCALES ET DES NICHES SOCIALES
+<!-- tableau id=p452-t289 pages=452 -->
+- **Titre** : D’ÉVALUATION DES DÉPENSES FISCALES ET DES NICHES SOCIALES
+- **Unité** : (en euros)
 
 | Année | Coût | Gain moyen par bénéficiaire |
 | --- | --- | --- |
@@ -12659,9 +12704,9 @@ Principe général d’éligibilité des activités agricoles, commerciales, ind
 | › Activités de loisirs, sportives et culturelles | Exception pour celles qui s’intègrent directement et à titre principal à une activité hôtelière ou touristique et qui ne consistent pas en l’exploitation de jeux de hasard et d’argent ainsi qu’aux activités de production et de diffusion audiovisuelles et cinématographiques |
 | › Activités associatives | – |
 | › Activités postales | – |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 - En application des articles 199 undecies B et 95 P du CGI, les investissements productifs réalisés dans le secteur de la navigation de croisière sont, par principe, exclus du bénéfice de la réduction d’impôt, sauf lorsque les investissements concernent des activités organisées sur des navires dont la capacité est inférieure à 50 passagers.
 
@@ -14272,8 +14317,9 @@ La taxe de séjour est établie sur les personnes qui ne sont pas domiciliées d
 
 TARIFS ET TAUX PLANCHER ET PLAFOND DE LA TAXE DE SÉJOUR
 
-<!-- tableau id=p521-t286 pages=521 unite="(en euros)" -->
-PAR CATÉGORIES D’HÉBERGEMENT EN 2019
+<!-- tableau id=p521-t286 pages=521 -->
+- **Titre** : PAR CATÉGORIES D’HÉBERGEMENT EN 2019
+- **Unité** : (en euros)
 
 | Catégories d’hébergement | Tarif / taux plancher | Tarif / taux plafond |
 | --- | --- | --- |
@@ -14286,9 +14332,9 @@ PAR CATÉGORIES D’HÉBERGEMENT EN 2019
 | Terrains de camping et terrains de caravanage classés en 3, 4 et 5 étoiles et tout autre terrain d’hébergement de plein air de caractéristiques équivalentes, emplacements dans des aires de camping-cars et des parcs de stationnement touristiques par tranche de 24 heures. | 0,20 | 0,60 |
 | Terrains de camping et terrains de caravanage classés en 1 et 2 étoiles et tout autre terrain d’hébergement de plein air de caractéristiques équivalentes, ports de plaisance | 0,20 |  |
 | Tous les hébergements en attente de classement ou sans classement à l’exception des hébergements de plein air | 1 % | 5 % |
-<!-- /tableau -->
 
-Note : concernant la taxe de séjour au réel, le tarif s’applique par nuitée et par personne ; le taux s’applique au coût par personne de la nuitée. Source : code général des collectivités territoriales.
+- **Note** : concernant la taxe de séjour au réel, le tarif s’applique par nuitée et par personne ; le taux s’applique au coût par personne de la nuitée. Source : code général des collectivités territoriales.
+<!-- /tableau -->
 
 Enfin, l’article L. 2333-31 du CGCT prévoit plusieurs cas d’exonération de la taxe de séjour au réel : les personnes mineures ; les titulaires d’un contrat de travail saisonnier employés dans la commune ; les personnes bénéficiant d’un hébergement d’urgence ou d’un relogement temporaire ; et les personnes qui occupent des locaux dont le loyer est inférieur à un montant que le conseil municipal détermine. Il est rappelé que les personnes qui sont domiciliées dans la (1) Loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017, article 44.
 
@@ -14451,8 +14497,9 @@ La loi de finances pour 2000 (1) soumet les INB à une taxe annuelle due par l�
 
 IMPOSITIONS FORFAITAIRES ET COEFFICIENTS MULTIPLICATEURS
 
-<!-- tableau id=p530-t366 pages=530 unite="(en euros)" -->
-POUR LA TAXE SUR LES INB
+<!-- tableau id=p530-t366 pages=530 -->
+- **Titre** : POUR LA TAXE SUR LES INB
+- **Unité** : (en euros)
 
 | Catégories d’installation nucléaire de base | Installations n’étant pas à l’arrêt définitif › Montant de l’imposition forfaitaire (en euros) | Installations n’étant pas à l’arrêt définitif › Coefficient multiplicateur | Installation étant à l’arrêt définitif › Montant de l’imposition forfaitaire (en euros) | Installation étant à l’arrêt définitif › Coefficient multiplicateur |
 | --- | --- | --- | --- | --- |
@@ -14475,16 +14522,17 @@ POUR LA TAXE SUR LES INB
 | Installations de traitements d’effluents liquides radioactifs ou de traitement de déchets solides radioactifs ; usines de conversion en hexafluorure d’uranium ; autres usines de préparation et de transformation des substances radioactives | 278 472 | 1 à 4 | 139 236 | 1 à 4 |
 | Installations destinées au stockage définitif de substances radioactives | 2 165 886 | 1 à 3 | 1 082 943 | 1 à 3 |
 | Installations destinées à l’entreposage temporaire de substances radioactives ; accélérateurs de particules et installations destinées à l’irradiation ; laboratoires et autres installations nucléaires de base destinées à l’utilisation de substances radioactives | 24 754 | 1 à 4 | 12 377 | 1 à 4 |
-<!-- /tableau -->
 
-Source : loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, article 43.
+- **Source** : loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, article 43.
+<!-- /tableau -->
 
 La loi de finances pour 2000 a été modifiée par la loi de programme du 28 juin 2006 relative à la gestion durable des matières et déchets radioactifs, qui a créé deux taxes additionnelles à la taxe sur les INB dites respectivement « de recherche » et « d’accompagnement » (1). Ces deux taxes sont également déterminées, selon chaque catégorie d’installations, par application d’un coefficient multiplicateur à une somme forfaitaire.
 
 IMPOSITIONS FORFAITAIRES ET COEFFICIENTS MULTIPLICATEURS POUR LES TAXES
 
-<!-- tableau id=p531-t440 pages=531 unite="(en euros)" -->
-ADDITIONNELLES « DE RECHERCHE » ET « D’ACCOMPAGNEMENT »
+<!-- tableau id=p531-t440 pages=531 -->
+- **Titre** : ADDITIONNELLES « DE RECHERCHE » ET « D’ACCOMPAGNEMENT »
+- **Unité** : (en euros)
 
 | Catégories d’installation nucléaire de base | Montant de l’imposition forfaitaire (en euros) | Coefficient multiplicateur 2019 › Recherche | Coefficient multiplicateur 2019 › Accompagneme nt |
 | --- | --- | --- | --- |
@@ -14492,9 +14540,9 @@ ADDITIONNELLES « DE RECHERCHE » ET « D’ACCOMPAGNEMENT »
 | Réacteurs nucléaires de production d’énergie consacrés à titre principal à la recherche | 250 000 | 0,5 à 6,5 | 3 |
 | Autres réacteurs nucléaires | 250 000 | 0,5 à 6,5 | 3 |
 | Usines de traitement de combustibles nucléaires usés | 280 000 | 0,5 à 6,5 | 2,63 |
-<!-- /tableau -->
 
-Source : loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, article 43.
+- **Source** : loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, article 43.
+<!-- /tableau -->
 
 (1) Loi n° 2006-739 du 28 juin 2006 de programme relative à la gestion durable des matières et déchets radioactifs, article 21.
 
@@ -14507,17 +14555,18 @@ Enfin, la loi de finances pour 2010 (1) a créé une taxe additionnelle sur les 
 
 COEFFICIENTS MULTIPLICATEURS POUR LA TAXE
 
-<!-- tableau id=p532-t307 pages=532 unite="(en euros)" -->
-ADDITIONNELLE « DE STOCKAGE »
+<!-- tableau id=p532-t307 pages=532 -->
+- **Titre** : ADDITIONNELLE « DE STOCKAGE »
+- **Unité** : (en euros)
 
 | Catégories d’installation nucléaire de base | Coefficient multiplicateur |
 | --- | --- |
 | Déchets de très faible activité | 0,05 à 0,5 |
 | › Déchets de faible activité et déchets de moyenne activité à vie courte | 0,5 à 5 |
 | › Déchets de haute activité et moyenne activité à vie longue | 5 à 50 |
-<!-- /tableau -->
 
-Source : loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, article 43.
+- **Source** : loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, article 43.
+<!-- /tableau -->
 
 \2.  L’affectation et la répartition des différentes taxes INB
 
@@ -14621,8 +14670,9 @@ Toutefois, les communes éligibles à la fois à la DSU et au bénéfice du fond
 
 Un tarif réduit est également appliqué pour les bureaux appartenant à la collectivité publique ou aux organismes professionnels ainsi qu’à certaines associations ou certains organismes privés sans but lucratif.
 
-<!-- tableau id=p536-t334 pages=536 unite="(en euros par mètre carré)" -->
-TARIFS DE LA TSBCS AU 1ER JANVIER 2018
+<!-- tableau id=p536-t334 pages=536 -->
+- **Titre** : TARIFS DE LA TSBCS AU 1ER JANVIER 2018
+- **Unité** : (en euros par mètre carré)
 
 | Circonscriptions | Première | Deuxième | Troisième |
 | --- | --- | --- | --- |
@@ -14631,9 +14681,9 @@ TARIFS DE LA TSBCS AU 1ER JANVIER 2018
 | Locaux commerciaux | 7,75 | 4,00 | 2,02 |
 | Locaux de stockage | 4,01 | 2,02 | 1,03 |
 | Surfaces de stationnement annexées | 2,34 | 1,36 | 0,70 |
-<!-- /tableau -->
 
-Source : article 231 ter du CGI.
+- **Source** : article 231 ter du CGI.
+<!-- /tableau -->
 
 Enfin, les tarifs sont actualisés au 1er janvier de chaque année en fonction de l’évolution de l’indice du coût de la construction publié par l’Institut national de la statistique et des études économiques (INSEE).
 
@@ -14648,15 +14698,16 @@ Elle porte en effet sur les mêmes surfaces, à savoir les locaux ou aires de st
 
 Les tarifs sont également fixés en fonction des mêmes zones géographiques que la TSBCS. Ils sont également actualisés au 1er janvier de chaque année en fonction de l’évolution de l’indice du coût de la construction.
 
-<!-- tableau id=p537-t180 pages=537 unite="(en euros par mètre carré)" -->
-TARIFS DE LA TASS AU 1ER JANVIER 2018
+<!-- tableau id=p537-t180 pages=537 -->
+- **Titre** : TARIFS DE LA TASS AU 1ER JANVIER 2018
+- **Unité** : (en euros par mètre carré)
 
 | Circonscriptions | Première | Deuxième | Troisième |
 | --- | --- | --- | --- |
 | Surfaces de stationnement annexées | 4,36 | 2,51 | 1,27 |
-<!-- /tableau -->
 
-Source : article 1599 quater C du CGI.
+- **Source** : article 1599 quater C du CGI.
+<!-- /tableau -->
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -14952,8 +15003,9 @@ Lorsque la valeur locative des biens professionnels sur lesquels est assise la C
 <!-- p. 549 -->
 <!-- entete-page: — 549 — -->
 
-<!-- tableau id=p549-t135 pages=549 unite="(en euros)" -->
-BARÈME DE FIXATION DE LA BASE MINIMUM DE CFE
+<!-- tableau id=p549-t135 pages=549 -->
+- **Titre** : BARÈME DE FIXATION DE LA BASE MINIMUM DE CFE
+- **Unité** : (en euros)
 
 | Montant du chiffre d’affaires ou des recettes | Montant de la base minimum |
 | --- | --- |
@@ -14963,9 +15015,9 @@ BARÈME DE FIXATION DE LA BASE MINIMUM DE CFE
 | › Supérieur à 100 000 euros et inférieur ou égal à 250 000 euros | entre 218 euros et 3 632 euros |
 | › Supérieur à 250 000 euros et inférieur ou égal à 500 000 euros | entre 218 euros et 5 187 euros |
 | › Supérieur à 500 000 euros | entre 218 euros et 6 745 euros |
-<!-- /tableau -->
 
-Source : article 1647 D du CGI.
+- **Source** : article 1647 D du CGI.
+<!-- /tableau -->
 
 Les montants de base minimum fixés par les communes et les EPCI à fiscalité propre sont arrêtés selon les règles de droit commun définies à l’article 1639 A bis du CGI. Ce dernier précise que la délibération doit intervenir au plus tard le 1er octobre de l’année pour être applicable l’année suivante. La délibération est prise par le conseil municipal ou, si la commune est membre d’un EPCI à fiscalité professionnelle unique (FPU), par l’organe délibérant de cet EPCI.
 
@@ -15000,15 +15052,16 @@ A.  ÉTAT DU DROIT
 
 L’IFER s’applique aux installations terrestres de production d’électricité utilisant l’énergie mécanique du vent dont la puissance électrique installée est supérieure ou égale à 100 kilowatts. Elle est due chaque année par l’exploitant de l’installation de production d’électricité au 1er janvier de l’année d’imposition. Le tarif annuel de l’imposition est fixé à 7,47 euros par kilowatt de puissance installée au 1er janvier de l’année d’imposition (article 1519 D du CGI).
 
-<!-- tableau id=p550-t503 pages=550 unite="(en millions d’euros)" -->
-PRODUIT DE L’IFER ÉOLIENNES DE 2013 À 2017
+<!-- tableau id=p550-t503 pages=550 -->
+- **Titre** : PRODUIT DE L’IFER ÉOLIENNES DE 2013 À 2017
+- **Unité** : (en millions d’euros)
 
 | Années | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | IFER éoliennes | 51,54 | 56,35 | 63,66 | 68,71 | 78,40 |
-<!-- /tableau -->
 
-Source : direction générale des collectivités locales (DGCL).
+- **Source** : direction générale des collectivités locales (DGCL).
+<!-- /tableau -->
 
 La répartition du produit de l’IFER éoliennes entre les différents niveaux de collectivités territoriales dépend de l’appartenance ou non de la commune d’implantation à un EPCI et du statut juridique de ce dernier :
 
@@ -15024,14 +15077,14 @@ La répartition du produit de l’IFER éoliennes entre les différents niveaux 
 RÉPARTITION DE L’IFER ÉOLIENNES ENTRE LES COLLECTIVITÉS
 
 <!-- tableau id=p551-t270 pages=551 -->
-TERRITORIALES ET LES EPCI
+- **Titre** : TERRITORIALES ET LES EPCI
 
 | En présence d’une commune isolée | En présence d’un En présence d’un EPCI à fiscalité EPCI à fiscalité professionnelle de additionnelle (FA) zone (FPZ) | En présence d’un En présence d’un EPCI à fiscalité EPCI à fiscalité éolienne unique professionnelle (FEU) unique (FPU) |
 | --- | --- | --- |
 | 20 % Commune 80 % Département | 20 % Commune 50 % EPCI 30 % Département | 70 % EPCI 30 % Département |
-<!-- /tableau -->
 
-Source : Bulletin officiel des finances publiques (BOFiP), Répartition des principaux impôts directs locaux entre les collectivités territoriales et les EPCI à fiscalité propre, BOI-ANNX-000448-20160617, 17 juin 2016 (lien).
+- **Source** : Bulletin officiel des finances publiques (BOFiP), Répartition des principaux impôts directs locaux entre les collectivités territoriales et les EPCI à fiscalité propre, BOI-ANNX-000448-20160617, 17 juin 2016 (lien).
+<!-- /tableau -->
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -15047,14 +15100,14 @@ Il modifie en conséquence les articles 1609 nonies C et 1609 quinquies C du CGI
 RÉPARTITION DE L’IFER ÉOLIENNES ENTRE LES COLLECTIVITÉS TERRITORIALES
 
 <!-- tableau id=p552-t096 pages=552 -->
-ET LES EPCI PRÉVUE PAR LE PRÉSENT ARTICLE
+- **Titre** : ET LES EPCI PRÉVUE PAR LE PRÉSENT ARTICLE
 
 | En présence d’une commune isolée | En présence d’un En présence d’un EPCI à fiscalité EPCI à fiscalité professionnelle de additionnelle (FA) zone (FPZ) | En présence d’un En présence d’un EPCI à fiscalité EPCI à fiscalité éolienne unique professionnelle (FEU) unique (FPU) |
 | --- | --- | --- |
 | 20 % commune 80 % département | 20 % commune 50 % EPCI 30 % département | 20 % commune (sur délibération, la commune peut céder une partie de la fraction communale à l’EPCI) 50 % EPCI 30 % département |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -15092,29 +15145,30 @@ La taxe est due par toute entreprise de transport et s’ajoute au prix acquitt�
 CLASSES D’AÉRODROMES OU DE GROUPEMENTS D’AÉRODROMES
 
 <!-- tableau id=p553-t446 pages=553 -->
-(UDT)
+- **Titre** : (UDT)
 
 | Classe | Nombre d’unités de trafic (UDT) de l’aérodrome ou du groupement d’aérodromes |
 | --- | --- |
 | 1 | Supérieur à 20 000 001 |
 | 2 | Supérieur à 5 000 001 mais inférieur à 20 000 000 |
 | 3 | Supérieur à 5 001 mais inférieur à 5 000 000 |
-<!-- /tableau -->
 
-Source : commission des finances à partir de l’article 1609 quatervicies du CGI.
+- **Source** : commission des finances à partir de l’article 1609 quatervicies du CGI.
+<!-- /tableau -->
 
 Selon l’article 1609 quatervicies du CGI, les tarifs de la taxe sont les suivants :
 
-<!-- tableau id=p553-t581 pages=553 unite="(en euros par passagers)" -->
-TARIFS DE LA TAXE D’AÉROPORT
+<!-- tableau id=p553-t581 pages=553 -->
+- **Titre** : TARIFS DE LA TAXE D’AÉROPORT
+- **Unité** : (en euros par passagers)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Classe | 1 | 2 | 3 |
 | Tarifs | Entre 4,3 et 11,5 | Entre 3,5 et 9,5 | Entre 2,6 et 14 |
-<!-- /tableau -->
 
-Source : article 1609 quatervicies du CGI.
+- **Source** : article 1609 quatervicies du CGI.
+<!-- /tableau -->
 
 <!-- p. 554 -->
 <!-- entete-page: — 554 — -->
@@ -15178,7 +15232,7 @@ Le tableau ci-dessous rappelle les principales modifications apportées au champ
 TABLEAU SYNTHÉTISANT LES MODIFICATIONS APPORTÉES AU DISPOSITIF EN LFI 2018
 
 <!-- tableau id=p556-t134 pages=556 -->
-EN FONCTION DE LA NATURE DES DÉPENSES ET DU CALENDRIER DE LEUR PAIEMENT
+- **Titre** : EN FONCTION DE LA NATURE DES DÉPENSES ET DU CALENDRIER DE LEUR PAIEMENT
 
 | Nature des dépenses › Économies d’énergie › Chaudières au fioul à haute performance | Dépenses payées en › 2017 | Dépenses payées en › 2018 › Dépenses exclues à compter du 1er janvier 2018 (sauf si acceptation |
 | --- | --- | --- |
@@ -15194,9 +15248,9 @@ EN FONCTION DE LA NATURE DES DÉPENSES ET DU CALENDRIER DE LEUR PAIEMENT
 | Droits et frais de raccordement à un réseau de production de chaleur ou de froid, pour la seule part représentative des équipements éligibles au crédit d’impôt | na | 30 % |
 | Autres dépenses | 2017 | 2018 |
 | Audit énergétique | na | 30 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -15365,8 +15419,9 @@ La taxe d’aménagement – qui a succédé en 2012 aux diverses taxes locales 
 
 Son rendement est prévu à près de 1,6 milliard d’euros pour 2019 selon le tome II des Évaluations des voies et moyens annexé au présent projet de loi de finances.
 
-<!-- tableau id=p563-t147 pages=563 unite="(en millions d’euros)" -->
-RENDEMENT DE LA TAXE D’AMÉNAGEMENT
+<!-- tableau id=p563-t147 pages=563 -->
+- **Titre** : RENDEMENT DE LA TAXE D’AMÉNAGEMENT
+- **Unité** : (en millions d’euros)
 
 | Année | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -15374,9 +15429,9 @@ RENDEMENT DE LA TAXE D’AMÉNAGEMENT
 | Départements | 543 | 558 | 575 |
 | Régions | 43 | 44 | 45 |
 | Total | 1 493 | 1 534 | 1 581 |
-<!-- /tableau -->
 
-Source : tome II des Évaluations des voies et moyens.
+- **Source** : tome II des Évaluations des voies et moyens.
+<!-- /tableau -->
 
 Elle doit être versée à l’occasion de la construction, la reconstruction, l’agrandissement de bâtiments et aménagements de toute nature nécessitant une autorisation d’urbanisme. Elle est due par le bénéficiaire de l’autorisation de construire ou d’aménager.
 
@@ -16751,17 +16806,18 @@ La taxe est composée :
 
 - d’un droit fixe, « par ressortissant égal à la somme des droits arrêtés par l’assemblée permanente des chambres de métiers et de l’artisanat ainsi que par la chambre régionale de métiers et de l’artisanat ou par la chambre de métiers et de l’artisanat de région, dans la limite d’un montant maximal fixé dans le tableau suivant en proportion du montant annuel du plafond de la sécurité sociale en vigueur au 1er janvier de l’année d’imposition » ;
 
-<!-- tableau id=p614-t248 pages=614 unite="(en pourcentage)" -->
-DROIT FIXE AU TITRE DE LA TA-CFE
+<!-- tableau id=p614-t248 pages=614 -->
+- **Titre** : DROIT FIXE AU TITRE DE LA TA-CFE
+- **Unité** : (en pourcentage)
 
 | Année | 2011 | 2012 | 2013 | 2014 et années suivantes |
 | --- | --- | --- | --- | --- |
 | Assemblée permanente des chambres de métiers et de l’artisanat | 0,0436 | 0,0425 | 0,0414 | 0,0403 |
 | Chambres régionales de métiers et de l’artisanat ou chambres de métiers et de l’artisanat de région | 0,3112 | 0,3032 | 0,2952 | 0,2872 |
 | Chambre régionale de métiers et de l’artisanat ou chambre de métiers et de l’artisanat de région Grand Est : droit fixe applicable aux ressortissants des départements du Bas-Rhin, du Haut-Rhin et de la Moselle | 0,0274 | 0,0267 | 0,0254 | 0,0247 |
-<!-- /tableau -->
 
-Source : article 1601 du CGI.
+- **Source** : article 1601 du CGI.
+<!-- /tableau -->
 
 - et d’un droit additionnel à la CFE, dont le produit ne peut excéder 60 % du produit du droit fixe revenant aux chambres. Toutefois, les chambres peuvent porter le produit du droit additionnel jusqu’à 90 % du produit du droit fixe, afin de mettre en œuvre des actions ou de réaliser des investissements.
 
@@ -16771,16 +16827,17 @@ L’article 1601-0 A du CGI définit le régime dérogatoire de la taxe pour fra
 
 Les droits correspondants sont calculés en appliquant au montant de leur chiffre d’affaires le taux applicable prévu dans le tableau ci-dessous.
 
-<!-- tableau id=p614-t567 pages=614 unite="(en pourcentage)" -->
-TAXE POUR FRAIS DE CHAMBRE DUE PAR LES MICRO-ENTREPRISES
+<!-- tableau id=p614-t567 pages=614 -->
+- **Titre** : TAXE POUR FRAIS DE CHAMBRE DUE PAR LES MICRO-ENTREPRISES
+- **Unité** : (en pourcentage)
 
 | Activité | Hors Alsace-Moselle | Alsace | Moselle |
 | --- | --- | --- | --- |
 | Prestation de services | 0,48 | 0,65 | 0,83 |
 | Achat-vente | 0,22 | 0,29 | 0,37 |
-<!-- /tableau -->
 
-Source : article 1601-0 A du CGI.
+- **Source** : article 1601-0 A du CGI.
+<!-- /tableau -->
 
 <!-- p. 615 -->
 <!-- entete-page: — 615 — -->
@@ -16791,8 +16848,9 @@ B.  DISPOSITIF PROPOSÉ
 
 À l’initiative de nos collègues Xavier Roseren et Olivia Gregoire (LaREM), avec l’avis favorable de la commission des finances et du Gouvernement, l’Assemblée nationale a adopté un amendement visant à modifier l’article 1601-0 A du CGI. Celui-ci modifie le tableau définissant le taux de la taxe pour frais de chambre, afin de préciser la part de produit affectée à l’APCMA selon le tableau ci-dessous.
 
-<!-- tableau id=p615-t256 pages=615 unite="(en pourcentage)" -->
-TAXE POUR FRAIS DE CHAMBRE DUE PAR LES MICRO-ENTREPRISES
+<!-- tableau id=p615-t256 pages=615 -->
+- **Titre** : TAXE POUR FRAIS DE CHAMBRE DUE PAR LES MICRO-ENTREPRISES
+- **Unité** : (en pourcentage)
 
 | Activité | Hors Alsace-Moselle | Alsace | Moselle |
 | --- | --- | --- | --- |
@@ -16802,9 +16860,9 @@ TAXE POUR FRAIS DE CHAMBRE DUE PAR LES MICRO-ENTREPRISES
 | Achat-vente | 0,22 | 0,29 | 0,37 |
 | – dont à destination de l’Assemblée permanente des chambres de métiers et de l’artisanat | 0,03 | 0,04 | 0,05 |
 | – dont à destination de la chambre régionale de métiers et de l’artisanat ou de la chambre de métiers et de l’artisanat de région | 0,19 | 0,25 | 0,32 |
-<!-- /tableau -->
 
-Source : article 1601-0 A du CGI.
+- **Source** : article 1601-0 A du CGI.
+<!-- /tableau -->
 
 L’exposé sommaire de l’amendement précise qu’il s’agit de financer l’APCMA qui « doit porter d’importants projets communs pour moderniser le réseau (mutualisation informatique, formation, rénovation des prestations de services aux entreprises artisanales, etc.) ».
 
@@ -16845,7 +16903,7 @@ Selon les données de la direction de l’information légale et administrative,
 <!-- entete-page: — 617 — -->
 
 <!-- tableau id=p617-t087 pages=617 -->
-COÛT DE CRÉATION D’UNE ENTREPRISE INDIVIDUELLE (TARIFS EN VIGUEUR EN 2018)
+- **Titre** : COÛT DE CRÉATION D’UNE ENTREPRISE INDIVIDUELLE (TARIFS EN VIGUEUR EN 2018)
 
 | Statut juridique de l’entreprise | Formalité concernée | Coût |
 | --- | --- | --- |
@@ -16860,7 +16918,7 @@ COÛT DE CRÉATION D’UNE ENTREPRISE INDIVIDUELLE (TARIFS EN VIGUEUR EN 2018)
 | ›› SARL - EURL - SNC - Sociétés civiles - Société anonyme (SA) - SAS | Immatriculation au RCS, y compris le dépôt d’actes, si activité commerciale | 39,42 € |
 | ›› SARL - EURL - SNC - Sociétés civiles - Société anonyme (SA) - SAS | Immatriculation au Répertoire des métiers (RM), si activité artisanale | en moyenne 130 € * |
 
-* ces montants varient selon les départements. Source : direction de l’information légale et administrative (lien).
+- **Note** : * ces montants varient selon les départements. Source : direction de l’information légale et administrative (lien).
 <!-- /tableau -->
 
 Les entreprises assujetties à la double immatriculation (répertoire des métiers et RCS) doivent s’acquitter des frais d’immatriculation des deux formalités.
@@ -16917,8 +16975,9 @@ A.  ÉTAT DU DROIT
 
 La certification est obligatoire pour certaines entreprises, en fonction de leur catégorie juridique et en application de seuils portant sur le chiffre d’affaires, le total de bilan et les effectifs. Ces seuils sont indiqués dans le tableau suivant.
 
-<!-- tableau id=p619-t380 pages=619 unite="(en millions d’euros)" -->
-SEUILS DE CERTIFICATION OBLIGATOIRE DES COMPTES
+<!-- tableau id=p619-t380 pages=619 -->
+- **Titre** : SEUILS DE CERTIFICATION OBLIGATOIRE DES COMPTES
+- **Unité** : (en millions d’euros)
 
 | Forme de société | SA/SCA | SARL/SNC/SCS | SAS |
 | --- | --- | --- | --- |
@@ -17524,15 +17583,15 @@ Entre le 1er mars 2017, date d’entrée en vigueur de la loi EROM, et le 31 dé
 Le nombre de victimes indemnisées et les montants des sommes versées depuis la création du CIVEN au titre de la réparation des préjudices apparaissent dans le tableau suivant.
 
 <!-- tableau id=p638-t181 pages=638 -->
-NOMBRE DE VICTIMES INDEMNISÉES ET MONTANT DES INDEMNISATIONS
+- **Titre** : NOMBRE DE VICTIMES INDEMNISÉES ET MONTANT DES INDEMNISATIONS
 
 | Année | Années antérieures | 2015 | 2016 | 2017 | Total |
 | --- | --- | --- | --- | --- | --- |
 | Victimes indemnisées | 17 | 6 | 35 | 63 | 121 |
 | Montant des sommes versées aux victimes (en euros) | 793 251 | 200 969 | 1 434 158 | 4 594 694 | 7 023 072 |
-<!-- /tableau -->
 
-Source : CIVEN, Rapport annuel d’activité, 2017.
+- **Source** : CIVEN, Rapport annuel d’activité, 2017.
+<!-- /tableau -->
 
 Par un amendement du Gouvernement au texte issu de la CMP, l’article 113 de la loi EROM institue une commission composée pour moitié de parlementaires et pour moitié de personnalités qualifiées, ayant pour charge de proposer « les mesures destinées à réserver l’indemnisation aux personnes dont la maladie est causée par les essais nucléaires ». Présidée par Mme Lana Tetuanui (UC), sénatrice de Polynésie, cette commission a rendu son rapport au Premier ministre le 15 novembre 2018 (2).
 
@@ -17651,8 +17710,9 @@ L’article établit les taux dans le tableau reproduit ci-après.
 
 NOUVEAU TARIF DE LA REDEVANCE POUR POLLUTIONS DIFFUSES
 
-<!-- tableau id=p643-t101 pages=643 unite="(en euros par kg)" -->
-(article L. 213-10-8 du code de l’environnement)
+<!-- tableau id=p643-t101 pages=643 -->
+- **Titre** : (article L. 213-10-8 du code de l’environnement)
+- **Unité** : (en euros par kg)
 
 | Substances | Taux |
 | --- | --- |
@@ -17914,8 +17974,9 @@ Le total des droits et contributions versés à l’AMF atteindrait 116 millions
 <!-- p. 653 -->
 <!-- entete-page: — 653 — -->
 
-<!-- tableau id=p653-t098 pages=653 unite="(en millions d’euros)" -->
-RECETTES DE L’AUTORITÉ DES MARCHÉS FINANCIERS
+<!-- tableau id=p653-t098 pages=653 -->
+- **Titre** : RECETTES DE L’AUTORITÉ DES MARCHÉS FINANCIERS
+- **Unité** : (en millions d’euros)
 
 | Recettes | 2017 | 2018 | Prévision 2019 |
 | --- | --- | --- | --- |
@@ -17930,9 +17991,9 @@ RECETTES DE L’AUTORITÉ DES MARCHÉS FINANCIERS
 | › Produits financiers | 0,1 | 0,1 | 0,1 |
 | › Produits divers de gestion courante | 0,7 | 0,4 | 0,5 |
 | Total des produits | 113,8 | 120,0 | 116,0 |
-<!-- /tableau -->
 
-Note : la somme des arrondis peut différer de l’arrondi de la somme. Source : Rapport sur les autorités administratives et publiques indépendantes, annexé au présent projet de loi de finances.
+- **Note** : la somme des arrondis peut différer de l’arrondi de la somme. Source : Rapport sur les autorités administratives et publiques indépendantes, annexé au présent projet de loi de finances.
+<!-- /tableau -->
 
 L’article L. 621-5-3 du CMF détaille le régime des contributions auxquelles sont soumis les différents acteurs financiers.
 
@@ -17951,8 +18012,9 @@ L’AMF perçoit cinq types de contributions sur les opérations et informations
 <!-- p. 654 -->
 <!-- entete-page: — 654 — -->
 
-<!-- tableau id=p654-t098 pages=654 unite="(en millions d’euros)" -->
-LES CONTRIBUTIONS SUR LES OPÉRATIONS ET INFORMATIONS FINANCIÈRES
+<!-- tableau id=p654-t098 pages=654 -->
+- **Titre** : LES CONTRIBUTIONS SUR LES OPÉRATIONS ET INFORMATIONS FINANCIÈRES
+- **Unité** : (en millions d’euros)
 
 | Contributions | 2018 | 2019 |
 | --- | --- | --- |
@@ -17962,16 +18024,17 @@ LES CONTRIBUTIONS SUR LES OPÉRATIONS ET INFORMATIONS FINANCIÈRES
 | Opérations sur titre de créance et bons d’options | 2,2 | 2,3 |
 | Franchissement de seuils, pactes d’actionnaires et dérogations d’offres publiques | 1,2 | 1,3 |
 | Total | 41,7 | 40,5 |
-<!-- /tableau -->
 
-Note : la somme des arrondis peut différer de l’arrondi de la somme. Source : Rapport sur les autorités administratives et publiques indépendantes, annexé au présent projet de loi de finances.
+- **Note** : la somme des arrondis peut différer de l’arrondi de la somme. Source : Rapport sur les autorités administratives et publiques indépendantes, annexé au présent projet de loi de finances.
+<!-- /tableau -->
 
 La contribution sur la capitalisation boursière est due à partir d’un seuil de capitalisation d’un milliard d’euros par les émetteurs français admis sur un marché réglementé de l’EEE et par les émetteurs étrangers admis sur un marché réglementé français. Le montant de la contribution est fixé en fonction de la capitalisation boursière moyenne de l’émetteur.
 
 Cette contribution est soumise à un barème progressif de cinq tranches, auxquelles correspondent un montant compris entre 20 000 et 300 000 euros fixé par décret. L’article D. 621-29-1 du CMF détermine ainsi le montant de la contribution pour chaque tranche de contribution.
 
-<!-- tableau id=p654-t347 pages=654 unite="(en euros)" -->
-BARÈME APPLICABLE POUR LA CONTRIBUTION SUR LA CAPITALISATION BOURSIÈRE
+<!-- tableau id=p654-t347 pages=654 -->
+- **Titre** : BARÈME APPLICABLE POUR LA CONTRIBUTION SUR LA CAPITALISATION BOURSIÈRE
+- **Unité** : (en euros)
 
 | Capitalisation boursière | Contribution forfaitaire |
 | --- | --- |
@@ -17980,9 +18043,9 @@ BARÈME APPLICABLE POUR LA CONTRIBUTION SUR LA CAPITALISATION BOURSIÈRE
 | Entre 5 et 10 milliards | 100 000 |
 | Entre 10 et 20 milliards | 200 000 |
 | Supérieure à 20 milliards | 300 000 |
-<!-- /tableau -->
 
-Source : article D. 621-29-1 du CMF.
+- **Source** : article D. 621-29-1 du CMF.
+<!-- /tableau -->
 
 Les opérations financières autorisées par l’AMF font également l’objet d’un prélèvement. Les procédures d’offre publique d’acquisition, de retrait ou de garantie de cours (1) sont ainsi soumises à deux contributions :
 
@@ -18002,14 +18065,14 @@ Des contributions portent également sur les activités des prestataires de serv
 Les services d’investissement et les services connexes aux services d’investissement sont détaillés aux articles L. 321-1 et L. 321-2 du CMF et regroupent notamment les activités et services présentés dans le tableau ci-dessous.
 
 <!-- tableau id=p655-t236 pages=655 -->
-LES SERVICES D’INVESTISSEMENT
+- **Titre** : LES SERVICES D’INVESTISSEMENT
 
 | Services d’investissement (article L. 321-1 CMF) | Services connexes aux services d’investissement (article L. 321-2 CMF) |
 | --- | --- |
 | Réception et transmission d’ordres pour le compte de tiers Exécution d’ordres pour le compte de tiers Négociation pour compte propre Gestion de portefeuille pour le compte de tiers Conseil en investissement Prise ferme et le placement garanti Placement non garanti Exploitation d’un système multilatéral de négociation | Tenue de compte-conservation d’instruments financiers pour le compte de tiers et les services accessoires Octroi de crédits ou de prêts à un investisseur pour lui permettre d’effectuer une transaction qui porte sur un instrument financier ou sur une unité mentionnée à l’article L. 229-7 du code de l’environnement [quotas d’émission de gaz à effet de serre] ; Fourniture de conseil aux entreprises en matière de structure de capital, de stratégie industrielle et de questions connexes ainsi que la fourniture de conseil et de services en matière de fusions et de rachat d’entreprises |
-<!-- /tableau -->
 
-Source : commission des finances à partir du CMF.
+- **Source** : commission des finances à partir du CMF.
+<!-- /tableau -->
 
 Les PSI sont redevables de contributions différentes selon l’activité qu’ils exercent.
 
@@ -18026,8 +18089,9 @@ les chambres de compensation et les dépositaires centraux d’instruments finan
 <!-- p. 656 -->
 <!-- entete-page: — 656 — -->
 
-<!-- tableau id=p656-t098 pages=656 unite="(en millions d’euros)" -->
-LES CONTRIBUTIONS SUR LES MARCHÉS FINANCIERS
+<!-- tableau id=p656-t098 pages=656 -->
+- **Titre** : LES CONTRIBUTIONS SUR LES MARCHÉS FINANCIERS
+- **Unité** : (en millions d’euros)
 
 | Contribuable | 2018 | 2019 |
 | --- | --- | --- |
@@ -18035,9 +18099,9 @@ LES CONTRIBUTIONS SUR LES MARCHÉS FINANCIERS
 | Grandes banques exerçant une activité de négociation sur instruments financiers pour compte propre | 9,5 | 9,2 |
 | Infrastructures de marché | 1,6 | 1,8 |
 | Total | 24,1 | 21,5 |
-<!-- /tableau -->
 
-Note : la somme des arrondis peut différer de l’arrondi de la somme. Source : Rapport sur les autorités administratives et publiques indépendantes, annexé au présent projet de loi de finances.
+- **Note** : la somme des arrondis peut différer de l’arrondi de la somme. Source : Rapport sur les autorités administratives et publiques indépendantes, annexé au présent projet de loi de finances.
+<!-- /tableau -->
 
 \4.  Les contributions des conseilleurs en investissements financiers et les conseilleurs en investissements participatifs
 
@@ -19652,7 +19716,7 @@ Les critères d’éligibilité au complément de ressources et à la majoration
 <!-- entete-page: — 715 — -->
 
 <!-- tableau id=p715-t087 pages=715 -->
-CRITÈRES D’ÉLIGIBILITÉ
+- **Titre** : CRITÈRES D’ÉLIGIBILITÉ
 
 | Complément de ressources (article L. 821-1-1 CSS) › Présenter un taux d’incapacité supérieur ou égal à | Majoration pour la vie autonome (article L. 821-1-2 CSS) › Présenter un taux d’incapacité supérieur ou égal à |
 | --- | --- |
@@ -19900,16 +19964,17 @@ Le prêt prend la forme de participations de l’État au financement d’entrep
 
 Le montant du prêt varie selon les années : à titre d’exemple, 132 000 euros ont été octroyés à la Nantaise des eaux en 2017, mais 48,5 millions à Arc International en 2015 et 70 millions à Financière La Fayette Turenne en 2016.
 
-<!-- tableau id=p724-t274 pages=724 unite="(en millions d’euros)" -->
-CRÉDITS ADOPTÉS EN LOI DE FINANCES INITIALE ET EXÉCUTÉS
+<!-- tableau id=p724-t274 pages=724 -->
+- **Titre** : CRÉDITS ADOPTÉS EN LOI DE FINANCES INITIALE ET EXÉCUTÉS
+- **Unité** : (en millions d’euros)
 
 | Exercice | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 310 | 200 | 150 | 100 | 100 | 50 |
 | Exécuté | 114,5 | 111,12 | 71 | 0,132 | 91,66 | NA |
-<!-- /tableau -->
 
-Source : Évaluations préalables des articles du présent projet de loi de finances.
+- **Source** : Évaluations préalables des articles du présent projet de loi de finances.
+<!-- /tableau -->
 
 Dans le présent projet de loi de finances, le programme est doté de 50 millions d’euros en AE et CP.
 

@@ -193,7 +193,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 136 558 305 078 | 136 558 305 078 |  |
 | Total Exécution | 132 767 754 275 | 132 765 155 512 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -307,7 +307,7 @@ INDICATEUR 1.1 : Part des demandes de remboursement de crédit de TVA et des res
 #### 1.1 – Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours
 
 <!-- tableau id=p015-t334 pages=15 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -325,7 +325,7 @@ Sources des données : Les résultats de l’indicateur sont collectés à parti
 #### 1.2 – Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p015-t570 pages=15 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -346,7 +346,7 @@ Sources des données : Les résultats de l’indicateur sont collectés à parti
 #### 1.3 – Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- tableau id=p016-t180 pages=16 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -430,10 +430,8 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p019-t263 pages=19-20 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -501,10 +499,8 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- p. 20 -->
 <!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
-##### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t396 pages=20-21 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -574,10 +570,8 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p021-t636 pages=21-22 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -625,10 +619,8 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- p. 23 -->
 <!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 23 -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t178 pages=23-24 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -670,10 +662,8 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- p. 24 -->
 <!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p024-t362 pages=24 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2021 | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Consommées* en 2022 | Crédits de paiement › Consommés* en 2021 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Consommés* en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -691,7 +681,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+5 558 378 808 |  |  | \+5 558 378 808 |  |
 | Total* | 122 281 895 720 | 129 540 319 970 | 125 785 374 523 | 122 287 289 909 | 129 540 319 970 | 125 782 958 735 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -699,10 +689,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p025-t259 pages=25 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -711,10 +699,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 5 558 378 808 |  | 5 558 378 808 |  |  |  |  |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p025-t401 pages=25 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -728,10 +714,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p026-t258 pages=26-27 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -795,16 +779,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 125 785 374 523 | 125 785 374 523 | 0 | 125 782 958 735 | 125 782 958 735 |
 | Crédits ouverts - crédits consommés |  |  | \+3 754 945 447 | \+3 754 945 447 |  | \+3 757 361 235 | \+3 757 361 235 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 27 -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p027-t546 pages=27 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -816,10 +798,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 28 -->
 <!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p028-t164 pages=28 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2022 |  | CP 2022 |
 | --- | --- | --- | --- |
@@ -829,10 +809,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2022 (E4 = E1 – E2 – E3) | 3 754 945 447 | dont CP consommés en 2022 sur engagements 2022 (P4) | 125 782 958 735 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p028-t407 pages=28 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -856,10 +834,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 11 – Remboursements et restitutions liés à la mécanique de l'impôt
-
 <!-- tableau id=p029-t213 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 11 – Remboursements et restitutions liés à la mécanique de l'impôt
+- **Titre** : ACTION 11 – Remboursements et restitutions liés à la mécanique de l'impôt
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -877,10 +853,8 @@ ACTION 11 – Remboursements et restitutions liés à la mécanique de l'impôt
 | + | Réalisation |  | 10 711 366 658 | 10 711 366 658 |  | 10 711 366 658 | 10 711 366 658 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t493 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -951,10 +925,8 @@ La dépense de la sous-action est particulièrement difficile à estimer dans la
 
 L’exécution 2022 s’établit à un niveau in fine assez proche de la prévision de la LFR 2 pour 2022 (10,7  Md€), comme de l’exécution 2021 (10,8 Md€).
 
-#### ACTION 12 – Remboursements et dégrèvements liées à des politiques publiques
-
 <!-- tableau id=p031-t444 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 12 – Remboursements et dégrèvements liées à des politiques publiques
+- **Titre** : ACTION 12 – Remboursements et dégrèvements liées à des politiques publiques
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -985,10 +957,8 @@ ACTION 12 – Remboursements et dégrèvements liées à des politiques publique
 <!-- p. 32 -->
 <!-- entete-page: 32 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t152 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1055,10 +1025,8 @@ Comme pour la sous-action 200-12-02, ces montants concernent la seule part resti
 
 #### SOUS-ACTION
 
-#### 12.04 – Taxe intérieure de consommation sur les produits énergétiques
-
 <!-- tableau id=p033-t424 pages=33 -->
-12.04 – Taxe intérieure de consommation sur les produits énergétiques
+- **Titre** : 12.04 – Taxe intérieure de consommation sur les produits énergétiques
 
 |  |
 | --- |
@@ -1112,10 +1080,8 @@ Cette sous-action a été créée en 2021 pour suivre les dépenses relatives au
 
 En raison de l’élargissement du dispositif en 2022, la dépense de cette sous-action était prévue à 1,1  Md€ en loi de finances initiale pour 2022. La prise en compte progressive du déploiement différé et du faible recours au dispositif a conduit à la révision de cette dépense, établie à 0,3 Md€, et finalement exécutée à ce niveau.
 
-#### ACTION 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État
-
 <!-- tableau id=p035-t344 pages=35 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État
+- **Titre** : ACTION 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1144,10 +1110,8 @@ ACTION 13 – Remboursements et dégrèvements liés à la gestion des produits 
 <!-- p. 36 -->
 <!-- entete-page: 36 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t152 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1319,10 +1283,8 @@ L’exécution de la sous-action est de 0,1 Md€.
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p040-t208 pages=40 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement | Prévision LFI 2022 › Autorisations d'engagement | Prévision LFI 2022 › Crédits de paiement | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1387,7 +1349,7 @@ Les dépenses des autres actions sont marquées par une grande stabilité : les
 #### 1.1 – Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- tableau id=p043-t329 pages=43 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1417,10 +1379,8 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p044-t263 pages=44 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1448,10 +1408,8 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 | Total des AE consommées |  | 275 712 | 6 982 104 039 | 6 982 379 751 |  |
 <!-- /tableau -->
 
-##### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t640 pages=44-45 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1484,10 +1442,8 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p045-t479 pages=45 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -1515,10 +1471,8 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 <!-- p. 46 -->
 <!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t164 pages=46 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -1543,10 +1497,8 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 | Total des CP consommés 6 494 435 8 092 652 203 |  |  |  |  | 8 099 146 638 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p046-t558 pages=46 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2021 | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Consommées* en 2022 | Crédits de paiement › Consommés* en 2021 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Consommés* en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1559,7 +1511,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+391 985 108 |  |  | \+391 985 108 |  |
 | Total* | 8 098 840 340 | 7 017 985 108 | 6 982 379 751 | 8 099 146 638 | 7 017 985 108 | 6 982 196 777 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1567,10 +1519,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p047-t259 pages=47 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1579,10 +1529,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 533 985 108 |  | 533 985 108 |  | 142 000 000 |  | 142 000 000 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p047-t401 pages=47 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1596,10 +1544,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p048-t258 pages=48 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1626,13 +1572,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 6 982 379 751 | 6 982 379 751 | 0 | 6 982 196 777 | 6 982 196 777 |
 | Crédits ouverts - crédits consommés |  |  | \+35 605 357 | \+35 605 357 |  | \+35 788 331 | \+35 788 331 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p048-t695 pages=48 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1644,10 +1588,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 49 -->
 <!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 49 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p049-t164 pages=49 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2022 |  | CP 2022 |
 | --- | --- | --- | --- |
@@ -1657,10 +1599,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2022 (E4 = E1 – E2 – E3) | 35 605 357 | dont CP consommés en 2022 sur engagements 2022 (P4) | 6 982 196 777 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p049-t407 pages=49 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1686,10 +1626,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION
 
-#### 01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle
-
 <!-- tableau id=p050-t226 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle
+- **Titre** : 01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,10 +1637,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 | + | Réalisation |  | 3 933 720 742 | 3 933 720 742 |  | 3 933 547 071 | 3 933 547 071 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t453 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1727,10 +1663,8 @@ La baisse de 0,4 Md€ du PVA traduit la diminution du taux de plafonnement de 
 
 La diminution des restitutions de CVAE, de 0,7 Md€, est un contrecoup de l’exécution 2021. L’augmentation des restitutions de CVAE en 2021 faisait suite à la suppression de la part régionale de CVAE (soit 50  % de la CVAE répartie aux collectivités) à compter de 2021, telle que prévue à l’article 8 de la loi de finances pour 2021. La moitié des encaissements de 2021 relatifs aux millésimes antérieurs à 2021 sont fléchés vers le budget général de l’État, impliquant donc que les restitutions du millésime 2020 soient affectées pour moitié en moindre recettes du compte d’avance aux collectivités territoriales (programme 833) et maintenues pour moitié en dépenses du programme 201. Au contraire, en 2022, les restitutions relatives aux millésimes antérieurs à 2021 affectées au budget général de l’État deviennent très marginales, la majorité ayant été comptabilisée en 2021. Les restitutions inscrites au P201 diminuent en conséquence.
 
-#### ACTION 02 – Taxes foncières
-
 <!-- tableau id=p051-t325 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Taxes foncières
+- **Titre** : ACTION 02 – Taxes foncières
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1740,10 +1674,8 @@ ACTION 02 – Taxes foncières
 | + | Réalisation |  | 1 924 741 406 | 1 924 741 406 |  | 1 924 733 710 | 1 924 733 710 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p051-t506 pages=51 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1762,10 +1694,8 @@ La dépense totale apparaît quasiment stable, à 1,9 Md€ en 2022 comme en 20
 <!-- p. 52 -->
 <!-- entete-page: 52 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLR 2022 -->
 
-#### ACTION 03 – Taxe d'habitation
-
 <!-- tableau id=p052-t161 pages=52 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 03 – Taxe d'habitation
+- **Titre** : ACTION 03 – Taxe d'habitation
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1775,10 +1705,8 @@ ACTION 03 – Taxe d'habitation
 | + | Réalisation |  | 680 817 338 | 680 817 338 |  | 680 816 872 | 680 816 872 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t352 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1802,10 +1730,8 @@ L’action concerne en 2022 les seules dépenses consécutives à des réclamati
 <!-- p. 53 -->
 <!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 53 -->
 
-#### ACTION 04 – Admission en non valeur d'impôts locaux
-
 <!-- tableau id=p053-t161 pages=53 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 04 – Admission en non valeur d'impôts locaux
+- **Titre** : ACTION 04 – Admission en non valeur d'impôts locaux
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1815,10 +1741,8 @@ ACTION 04 – Admission en non valeur d'impôts locaux
 | + | Réalisation |  | 443 100 266 | 443 100 266 |  | 443 099 124 | 443 099 124 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p053-t352 pages=53 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |

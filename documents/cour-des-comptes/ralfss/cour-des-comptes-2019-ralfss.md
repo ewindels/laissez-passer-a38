@@ -30,7 +30,6 @@ errata: []
 ##### Octobre 2019
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Sommaire
 
@@ -63,7 +62,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- sommaire -->
 - Chapitre II Les « niches sociales » : des dispositifs dynamiques et insuffisamment encadrés, une rationalisation à engager — p. 95
@@ -95,7 +93,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -131,7 +128,6 @@ errata: []
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- sommaire -->
 - III - Responsabiliser les prescripteurs, les patients et les transporteurs — p. 272
@@ -164,7 +160,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 7
@@ -192,7 +187,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Procédures et méthodes
 
@@ -209,7 +203,6 @@ La préparation du rapport est assurée, au sein de la Cour, par la chambre char
 Trois principes fondamentaux gouvernent l’organisation et l’activité de la Cour des comptes, ainsi que des chambres régionales et territoriales des comptes et donc aussi bien l’exécution de leurs contrôles et enquêtes que l’élaboration des différents rapports publics : l’indépendance, la contradiction et la collégialité.
 
 <!-- p. 10 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 10 COUR DES COMPTES
 
@@ -232,7 +225,6 @@ Enfin, les projets sont soumis, pour adoption, à la chambre du conseil où siè
 Ne prennent pas part aux délibérations des formations collégiales, quelles qu’elles soient, les magistrats tenus de s’abstenir en raison des fonctions qu’ils exercent ou ont exercées, ou pour tout autre motif déontologique.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PROCÉDURES ET MÉTHODES 11
 
@@ -257,7 +249,6 @@ Le projet de rapport a été examiné et approuvé, les 23 avril, 4 et 11 juin, 
 Les rapports de la Cour des comptes sur l’application des lois de financement de la sécurité sociale, comme ceux relatifs à la certification des comptes du régime général de sécurité sociale, sont accessibles en ligne sur le site Internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par La Documentation française.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Délibéré
 
@@ -282,7 +273,6 @@ M. Lefort, secrétaire général, assurait le secrétariat de la chambre du cons
 Fait à la Cour, le 3 octobre 2019.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Synthèse
 
@@ -299,7 +289,6 @@ Dans ses rapports annuels sur l’application des lois de financement de la séc
 Dans ce rapport, la Cour souligne d’autres leviers à mobiliser afin d’assurer le retour de la sécurité sociale à un équilibre financier durable, qu’il s’agisse du recours aux prestations qui procurent des revenus de remplacement aux revenus d’activité, de l’efficience de notre système de santé, du paiement à bon droit des prestations ou du développement des usages du numérique dans la relation des assurés avec la sécurité sociale.
 
 <!-- p. 16 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 16 COUR DES COMPTES
 
@@ -324,7 +313,6 @@ La loi de financement de la sécurité sociale pour 2019 avait prévu un retour 
 Entre 2020 et 2022, le régime général et le FSV devaient accumuler de manière tendancielle des excédents croissants (près de 11 Md€ à l’horizon 2022), permettant de conjuguer : un équilibre financier pérenne ; la rétrocession à l’État de 5 Md€ de recettes de TVA ; un transfert de 5 Md€ de recettes de CSG à la caisse d’amortissement de la dette sociale
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 SYNTHÈSE 17
 
@@ -345,7 +333,6 @@ En recettes, il faut en particulier prendre en compte le fait que la masse salar
 En dépenses, l’accélération de celles-ci (+2,5 % contre +2,4 % en 2018 et +2,1 % prévu à l’origine pour 2019) dégraderait le solde de 1,4 Md€ par rapport à la prévision. À titre principal, le dépassement de la prévision concerne les retraites. En 2019, les dépenses d’assurance maladie resteront par ailleurs dynamiques : le niveau de l’objectif national de dépenses d’assurance maladie (ONDAM) adopté dans la LFSS 2019 correspond à un taux d’évolution des dépenses (+2,5 %) plus élevé que celui constaté pour 2018 (+2,2 %).
 
 <!-- p. 18 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 18 COUR DES COMPTES
 
@@ -370,7 +357,6 @@ Une nouvelle trajectoire pluriannuelle doit donc être définie afin de permettr
 Deux domaines présentent des enjeux particuliers pour le retour de la sécurité sociale à l’équilibre : les retraites et l’assurance maladie.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 SYNTHÈSE 19
 
@@ -393,7 +379,6 @@ D’après l’annexe 5 au projet de loi de financement de la sécurité sociale
 Cette hausse résulte principalement de l’extension des allègements généraux de cotisations et de la transformation du crédit d’impôt compétitivité emploi en de nouveaux allègements généraux, tandis que le coût des exonérations ciblées en faveur de certains secteurs d’activité, zones géographiques ou publics particuliers n’a pas diminué.
 
 <!-- p. 20 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 20 COUR DES COMPTES
 
@@ -416,7 +401,6 @@ Cet allongement de la durée moyenne des arrêts de travail pour maladie concern
 À cet égard, les mécanismes en vigueur de responsabilisation des assurés (jours de carence) et des employeurs (co-paiement des indemnités jusqu’à 90 jours), les contrôles des assurés par l’assurance maladie et les actions de celle-ci qui visent à inciter les médecins fortement prescripteurs
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 SYNTHÈSE 21
 
@@ -437,7 +421,6 @@ Afin de garantir l’équité de traitement des assurés, l’assurance maladie 
 Les personnes invalides devraient être mieux incitées et accompagnées à demeurer dans l’emploi ou à accroître leur activité quand elles sont en mesure de le faire. Ainsi, les pensions versées aux personnes considérées comme étant en mesure d’exercer une activité professionnelle (soit 161 000 assurés au régime général en 2017), devraient l’être pour une durée limitée, fonction de leur âge et de leur état de santé, et renouvelable. En outre, le plafonnement en vigueur du cumul des pensions et des revenus professionnels en fonction des revenus professionnels précédant immédiatement la mise en invalidité devrait laisser place à une réduction plus progressive des pensions à mesure de l’augmentation des revenus professionnels, afin de ne plus pénaliser les reprises ou hausses d’activité des salariés dont les revenus ou l’activité antérieurs étaient réduits.
 
 <!-- p. 22 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 22 COUR DES COMPTES
 
@@ -462,7 +445,6 @@ Au-delà, les transitions progressives de l’emploi vers la retraite, plutôt q
 Selon les domaines, la maîtrise des dépenses d’assurance maladie suppose une responsabilisation accrue des acteurs du système de santé, des adaptations de l’organisation territoriale de l’offre de soins, des révisions de tarifs en fonction de baisses observables des coûts de revient ou une meilleure prise en compte des techniques médicales les plus efficaces.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 SYNTHÈSE 23
 
@@ -483,7 +465,6 @@ Au-delà, un levier déterminant de maîtrise des dépenses devrait être action
 Pour leur part, la plupart des établissements médico-sociaux prennent en charge sur leur budget les dépenses de transport (plus de 1 Md€ de dépenses en 2017). Tandis que les dépenses de transport du secteur sanitaire ne sont pas toujours justifiées, les financements attribués à celles de transport médico-social apparaissent pour partie insuffisants, au détriment des conditions de transport d’une partie des personnes handicapées. Un rééquilibrage des financements publics du secteur sanitaire vers le secteur médico-social serait ainsi justifié.
 
 <!-- p. 24 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 24 COUR DES COMPTES
 
@@ -506,7 +487,6 @@ Si la France est bien placée au niveau international quant au nombre de greffes
 Afin d’augmenter le nombre de prélèvements, les professionnels de santé devraient être davantage sensibilisés au signalement des sujets sur lesquels ils pourraient être effectués. En outre, les pratiques des équipes de prélèvement dans l’échange avec les proches du défunt devraient être rendues plus homogènes afin de prévenir des oppositions. Par ailleurs, la réalisation des objectifs du plan « greffes » en matière de dons de reins par des personnes vivantes, peu développés dans notre pays, nécessite de sensibiliser plus fortement les proches de personnes affectées par une maladie rénale chronique.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 SYNTHÈSE 25
 
@@ -527,7 +507,6 @@ Les considérations d’efficience ne s’appliquent pas uniquement à l’organ
 À cet égard, le développement de l’administration numérique a profondément transformé les relations des assurés avec les caisses de sécurité sociale. Qu’il s’agisse de demandes de prestations, de déclarations périodiques de ressources, de signalements de changements d’adresse ou
 
 <!-- p. 26 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 26 COUR DES COMPTES
 
@@ -544,7 +523,6 @@ Alors que la sécurité sociale était sur le point de revenir à l’équilibre
 Il convient d’accélérer le retour à l’équilibre de la sécurité sociale, en visant un équilibre structurel, indépendant des effets de la conjoncture économique, qui préserve notre système de protection sociale au bénéfice des générations futures. À cette fin, les efforts de maîtrise des dépenses doivent être amplifiés. En outre, un schéma d’extinction de la partie de la dette sociale aujourd’hui sans perspective de remboursement doit être défini.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 SYNTHÈSE 27
 
@@ -553,14 +531,12 @@ Rendre plus sélectif le recours aux revenus de remplacement versés par l’ass
 C’est dans cette perspective que s’inscrivent les analyses et recommandations qui suivent.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Première partie
 
 ## Assurer un retour pérenne à l’équilibre financier de la sécurité sociale
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre I
 
@@ -573,7 +549,6 @@ C’est dans cette perspective que s’inscrivent les analyses et recommandation
 ## une maîtrise des dépenses à renforcer
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -590,7 +565,6 @@ Ce premier chapitre examine la dégradation de la trajectoire financière pluria
 [^1]: 1 Cour des comptes, La situation financière de la sécurité sociale en 2018 : un solde proche de l’équilibre, des efforts de maîtrise des dépenses à poursuivre. La Documentation française, juin 2019, 60 p., disponible sur www.ccomptes.fr. 2 À la suite du présent chapitre, sont présentés, en application des dispositions de l’article LO. 132-3 du code des juridictions financières, les avis de la Cour sur la cohérence des tableaux d’équilibre et du tableau patrimonial de la sécurité sociale pour l’exercice 2018, qui seront soumis à l’approbation du Parlement dans le PLFSS 2020.
 
 <!-- p. 34 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 34 COUR DES COMPTES
 
@@ -611,7 +585,6 @@ Le déficit des régimes obligatoires de base de la sécurité sociale évoluera
 Source : Cour des comptes, d’après les données du rapport de la CCSS de septembre 2019 et du PLFSS 2020.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -632,7 +605,6 @@ Malgré les limites propres à l’analyse de soldes structurels4 de sous-secteu
 [^3]: 3 Pour des éléments d’analyse plus détaillés, voir Cour des comptes, La situation financière de la sécurité sociale en 2018 : un solde proche de l’équilibre, des efforts de maîtrise des dépenses à poursuivre. La Documentation française, juin 2019, 60 p., disponible sur www.ccomptes.fr. 4 C’est-à-dire de soldes effectifs ajustés des effets du cycle économique et des mesures exceptionnelles et temporaires.
 
 <!-- p. 36 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 36 COUR DES COMPTES
 
@@ -644,10 +616,8 @@ Au lieu d’un léger excédent (0,1 Md€), le solde du régime général et du
 
 D’après les prévisions du PLFSS 2020, le solde du régime général et du FSV s’établirait en effet à -5,4 Md€ en 2019, soit une dégradation de 4,2 Md€ par rapport à 2018 et de 5,5 Md€ par rapport à la prévision de la LFSS 2019 (tableau n° 1).
 
-###### Tableau n° 1 : soldes 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2020, en Md€)
-
 <!-- tableau id=p036-t372 pages=36 -->
-Tableau n° 1 : soldes 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2020, en Md€)
+- **Titre** : Tableau n° 1 : soldes 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2020, en Md€)
 
 |  | 2018 (1) | 2019 LFSS 2019 (2) | 2019 PLFSS 2020 (3) | 2019 Écart à la LFSS (3)-(2) | Variation 2019/2018 (3)-(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -659,9 +629,9 @@ Tableau n° 1 : soldes 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2
 | FSV | -1,8 | -2 | -2,3 | -0,3 | -0,5 |
 | Vieillesse + FSV | -1,6 | -1,4 | -4,3 | -2,9 | -2,7 |
 | RG+FSV | -1,2 | 0,1 | -5,4 | -5,5 | -4,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la LFSS 2019 et du PLFSS 2020.
+- **Source** : Cour des comptes, d’après les données de la LFSS 2019 et du PLFSS 2020.
+<!-- /tableau -->
 
 En 2019, les recettes connaîtraient une faible augmentation (+1,4 % contre +2,5 % dans la LFSS 2019 et après +3,4 % en 2018), nettement inférieure à celle des dépenses, qui s’accélèrent (+2,5 %, après +2,4 % en 2018, contre +2,1 % dans la LFSS 2019).
 
@@ -670,7 +640,6 @@ La dégradation de 5,5 Md€ du solde prévisionnel 2019 dans le PLFSS 2020 par 
 En premier lieu, les mesures de la loi portant mesures d’urgence (MUES, adoptée après la LFSS 2019) du 24 décembre 2018 se sont traduites par 2,7 Md€ de pertes de recettes pour le régime général et le FSV,
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -682,26 +651,23 @@ Indépendamment du coût de ces mesures, les recettes et les dépenses actualis�
 
 Ainsi, les hypothèses économiques pour 2019 retenues dans le PLFSS 20207 sont moins favorables que celles prises en compte lors de l’élaboration de la LFSS 2019. À elle seule, la révision de la prévision de croissance de la masse salariale soumise à cotisations sociales (+3 %8 contre +3,5 %) entraîne 1 Md€ de moindres recettes entre la LFSS 2019 et la prévision actualisée relative à 2019 dans le PLFSS 2020 (tableau n° 2).
 
-###### Tableau n° 2 : principales hypothèses économiques 2018 et 2019
-
 <!-- tableau id=p037-t415 pages=37 -->
-Tableau n° 2 : principales hypothèses économiques 2018 et 2019
+- **Titre** : Tableau n° 2 : principales hypothèses économiques 2018 et 2019
 
 |  | 2018 | 2019 LFSS 2019 | 2019 PLFSS 2020 |
 | --- | --- | --- | --- |
 | Taux d’évolution de la masse salariale en valeur | \+3,5 % | \+3,5 % | \+3,0 % |
 | › Taux d’évolution de l’indice des prix hors tabac | \+1,6 % | \+1,3 % | \+1,0 % |
 | › Taux d’évolution du PIB en volume | \+1,7 % | \+1,7 % | \+1,4 % |
-<!-- /tableau -->
 
-Sources : LFSS 2019, rapport de la CCSS de septembre 2019 et PLFSS 2020.
+- **Source** : LFSS 2019, rapport de la CCSS de septembre 2019 et PLFSS 2020.
+<!-- /tableau -->
 
 De plus, alors que la LFSS 2019 retenait une hausse prévisionnelle des dépenses de 2,1 % en 2019, à champ constant par rapport à 2018, les dépenses augmenteraient de 2,5 % d’après la prévision du PLFSS 2020,
 
 [^5]: 5 Ces deux mesures de perte de recettes font l’objet de dispositions expresses de dérogation au principe de compensation de l’article L. 131-7 du code de la sécurité sociale, pour la première dans le PLFSS 2020, pour la seconde dans la LFSS 2019. 6 Par exemple, dans le cas d’une personne seule, un revenu fiscal de référence inférieur ou égal à 22 579 euros par an. 7 Ces hypothèses sont considérées par le Haut Conseil des finances publiques (HCFP) comme « atteignables » pour la prévision de croissance et « cohérentes avec les informations disponibles » pour les prévisions d’inflation et de masse salariale (cf. avis n°HCFP-2019-3 du 23 septembre 2019 relatif aux projets de lois de finances et de financement de la sécurité sociale pour l’année 2020). 8 La prévision de croissance de la masse salariale totale, y compris la part non soumise à cotisations sociales, est quant à elle de +3,3 %.
 
 <!-- p. 38 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 38 COUR DES COMPTES
 
@@ -711,10 +677,8 @@ contre 2,4 % en 2018. Il en résulte 1,4 Md€ de dépenses supplémentaires par
 
 La LFSS 2019 prévoyait une progression des recettes du régime général et du FSV de 2,5 % en 2019, en recul par rapport à celle de 2018 (+3,4 %). Selon la prévision du PLFSS 2020 pour 2019, l’augmentation des recettes par rapport à 2018 serait nettement plus faible, de 1,4 % (tableau n° 3).
 
-###### Tableau n° 3 : recettes 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2020, en Md€)
-
 <!-- tableau id=p038-t358 pages=38 -->
-Tableau n° 3 : recettes 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2020, en Md€)
+- **Titre** : Tableau n° 3 : recettes 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2020, en Md€)
 
 |  | 2018 (1) | Variation 2018/2017* | 2019 LFSS 2019 | 2019 PLFSS 2020 (2) | Variation 2019/2018 (2)/(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -726,13 +690,12 @@ Tableau n° 3 : recettes 2019 du régime général et du FSV (LFSS 2019 et PLFSS
 | FSV | 17,2 | \+3,6% | 16,5 | 16,6 | -3,7 % |
 | Total RG+FSV | 394,6 | \+3,4 % | 404,4 | 400,2 | \+1,4 % |
 
-* Variation nette de l’intégration en 2018 des produits du régime social des indépendants (RSI) au régime général. Source : Cour des comptes, d’après les données de la LFSS 2019, du rapport de la CCSS de septembre 2019 et du PLFSS 2020.
+- **Note** : * Variation nette de l’intégration en 2018 des produits du régime social des indépendants (RSI) au régime général. Source : Cour des comptes, d’après les données de la LFSS 2019, du rapport de la CCSS de septembre 2019 et du PLFSS 2020.
 <!-- /tableau -->
 
 L’évolution ralentie des recettes traduit trois facteurs d’importance inégale : un montant important de mesures nouvelles négatives parmi lesquelles le coût, non compensé par l’État, des mesures de la loi MUES ; une évolution de la masse salariale moins dynamique que prévu ; un effet légèrement défavorable des changements d’affectation de recettes liés principalement à la transformation du crédit d’impôt pour la compétitivité et l’emploi (CICE) en des allègements généraux de cotisations patronales. Au-delà de son incidence sur le solde du régime général et du FSV, la recomposition des recettes ainsi opérée par la LFSS 2019 soulève d’autres interrogations, qui portent sur la structure même du financement de la protection sociale.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -751,14 +714,11 @@ Pour leur part, les autres mesures nouvelles se traduiraient par un effet positi
 [^9]: 9 Article L. 131-7 du code de la sécurité sociale. 10 Article LO. 111-3 du code de la sécurité sociale.
 
 <!-- p. 40 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 40 COUR DES COMPTES
 
-###### Tableau n° 4 : effet des mesures en recettes hors schéma de compensation sur les produits du régime général et du FSV en 2019 (en Md€)
-
 <!-- tableau id=p040-t192 pages=40 -->
-Tableau n° 4 : effet des mesures en recettes hors schéma de compensation sur les produits du régime général et du FSV en 2019 (en Md€)
+- **Titre** : Tableau n° 4 : effet des mesures en recettes hors schéma de compensation sur les produits du régime général et du FSV en 2019 (en Md€)
 
 |  | Intitulé de la mesure |  | Prévision 2019 |
 | --- | --- | --- | --- |
@@ -781,25 +741,22 @@ Tableau n° 4 : effet des mesures en recettes hors schéma de compensation sur l
 | › Revalorisation des carrières dans la fonction publique (LFI 2019) |  |  | 0,1 |
 | › Autre11 |  |  | 0,2 |
 |  | Total des mesures nouvelles hors schéma de compensation |  | -3,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la LFSS 2019, du rapport de la CCSS de septembre 2019 et du PLFSS 2020.
+- **Source** : Cour des comptes, d’après les données de la LFSS 2019, du rapport de la CCSS de septembre 2019 et du PLFSS 2020.
+<!-- /tableau -->
 
 Compte tenu par ailleurs de l’apparition d’un léger déséquilibre du schéma de compensation (voir 3 – infra), les mesures nouvelles, prises ensemble, dégraderaient le solde du régime général et du FSV de près de 4,5 Md€ par rapport à 2018. Ces pertes expliqueraient l’essentiel de cette dégradation pour les branches maladie et vieillesse et du FSV (tableau n° 5).
 
 [^11]: 11 Il s’agit principalement de la modification du barème de la cotisation subsidiaire maladie (-40 M€), de la création d’une contribution des organismes complémentaires au « forfait médecin traitant » (+70 M€), de l’augmentation des droits de licence des débitants de tabac (+40 M€) et de la modification des taxes sur les boissons sucrées (+55 M€).
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
 41
 
-###### Tableau n° 5 : effet des mesures en recettes sur les produits du régime général et du FSV en 2019 (en Md€)
-
 <!-- tableau id=p041-t222 pages=41 -->
-Tableau n° 5 : effet des mesures en recettes sur les produits du régime général et du FSV en 2019 (en Md€)
+- **Titre** : Tableau n° 5 : effet des mesures en recettes sur les produits du régime général et du FSV en 2019 (en Md€)
 
 |  | Maladie | AT-MP | Vieillesse | Famille | FSV | RG+FSV |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -807,9 +764,9 @@ Tableau n° 5 : effet des mesures en recettes sur les produits du régime géné
 | Mesures nouvelles hors schéma de compensation | -1,4 | 0,0 | -2,1 | 0,1 | -0,6 | -3,9 |
 | Total | -1,7 | 0,0 | -1,6 | -0,4 | -0,6 | -4,5 |
 | Rappel : variation par rapport à 2018 du solde des branches (PLFSS 2020) | -2,3 | 0,5 | -2,2 | 0,4 | -0,5 | -4,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la LFSS 2019, du rapport de la CCSS  de septembre 2019 et du PLFSS 2020.
+- **Source** : Cour des comptes, d’après les données de la LFSS 2019, du rapport de la CCSS de septembre 2019 et du PLFSS 2020.
+<!-- /tableau -->
 
 ##### 2 - Une évolution spontanée des recettes moins favorable que prévu et affectée d’incertitudes
 
@@ -822,7 +779,6 @@ D’autres facteurs d’incertitude affectent le niveau des recettes 2019.
 Ainsi, si l’ACOSS ne prend plus en charge en 2019 la compensation à l’Unédic de la suppression des cotisations salariales d’assurance chômage, elle assure désormais la compensation à l’Unédic et à
 
 <!-- p. 42 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 42 COUR DES COMPTES
 
@@ -845,7 +801,6 @@ En premier lieu, la transformation du crédit d’impôt pour la compétitivité
 En deuxième lieu, la suppression des cotisations salariales d’assurance chômage en 2018 a été mise en œuvre en deux temps, par une baisse du taux de cotisation de 1,45 point au 1er janvier 2018, suivie d’une seconde de 0,95 point au 1er octobre. L’effet en année pleine de cette dernière étape conduirait en 2019 à un surcroît de perte de recettes à
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -866,7 +821,6 @@ Toutefois, dans un arrêt de 2018, la Cour administrative d’appel de Nancy a r
 Dans ces conditions, afin de préserver l’assujettissement aux prélèvements concernés des contribuables par ailleurs affiliés à un régime de sécurité sociale d’un autre État membre de l’Union européenne, la LFSS 2019 a réaffecté à l’État le prélèvement social, le prélèvement de solidarité et la contribution de solidarité pour l’autonomie sur le capital, désormais fusionnés en un prélèvement unique, le prélèvement de solidarité.
 
 <!-- p. 44 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 44 COUR DES COMPTES
 
@@ -887,7 +841,6 @@ Du côté de la sécurité sociale, seront enregistrés sur l’exercice comptab
 [^12]: 12 Les lois financières pour 2019 prévoyaient par ailleurs la compensation en 2019 de l’exonération de cotisations bénéficiant aux travailleurs occasionnels agricoles (TO-DE) par l’affectation d’un montant de TVA (0,4 Md€). Cette modalité de compensation n’étant pas pérenne, cette exonération devant être compensée dès 2020 par des crédits budgétaires, ce montant de TVA n’est pas comptabilisé dans la fraction de 45,8 Md€. 13 Ce montant de 40,7 Md€ correspond aux 30,1 Md€ de TVA nouvellement affectés à la branche maladie en 2019 et à la valeur actualisée de fractions de TVA déjà affectées à la sécurité sociale en 2018 : 0,6 Md€ déjà affectés à la branche maladie et 10,0 Md€ affectés à l’ACOSS pour la compensation de la suppression des cotisations salariales à l’Unédic, réaffectés à la branche maladie en 2019.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -902,14 +855,11 @@ d) Un solde du schéma de compensation en définitive déséquilibré
 Le schéma de compensation de la LFSS 2019 occasionnerait néanmoins une perte de 0,5 Md€ pour le régime général et le FSV en 2019 (tableau n° 6).
 
 <!-- p. 46 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 46 COUR DES COMPTES
 
-###### Tableau n° 6 : schéma de compensation de la LFSS 2019 actualisé des prévisions de la CCSS de septembre 2019, toutes entités ASSO concernées (en Md€)
-
 <!-- tableau id=p046-t196 pages=46 -->
-Tableau n° 6 : schéma de compensation de la LFSS 2019 actualisé des prévisions de la CCSS de septembre 2019, toutes entités ASSO concernées (en Md€)
+- **Titre** : Tableau n° 6 : schéma de compensation de la LFSS 2019 actualisé des prévisions de la CCSS de septembre 2019, toutes entités ASSO concernées (en Md€)
 
 | Intitulé de la mesure | RG | FSV | RG+FSV | ACOSS | Unédic | AGIRC-ARRCO | CNSA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,16 +881,15 @@ Tableau n° 6 : schéma de compensation de la LFSS 2019 actualisé des prévisio
 | › Réaffectation de taxe sur les salaires | -1,4 |  | -1,4 | 1,4 |  |  |  |
 | › Compensation à l’Unédic et l’AGIRC-ARRCO du basculement CICE/exonérations |  |  | 0,0 | -6,5 | 1,1 | 5,4 |  |
 | Bilan du schéma de compensation de la LFSS 2019 | -0,4 | -0,1 | -0,5 | 0,0 | -0,1 | 0,0 | -0,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la LFSS 2019 et du rapport de la CCSS de septembre 2019.
+- **Source** : Cour des comptes, d’après les données de la LFSS 2019 et du rapport de la CCSS de septembre 2019.
+<!-- /tableau -->
 
 ##### 4 - Des interrogations sur la part des cotisations dans les recettes des branches du régime général et des régimes conventionnels
 
 Indépendamment du niveau global des recettes, la recomposition des recettes des administrations de sécurité sociale par la LFSS 2019 conduit à faire évoluer la nature de leur financement. Après le remplacement en 2018 de cotisations salariales par des recettes de CSG, la part des cotisations sociales dans le financement de la sécurité sociale, et plus largement des ASSO, se réduit à nouveau en 2019 (graphique n° 2).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -977,7 +926,6 @@ Cette évolution prolonge, en l’accentuant, le recul continu de la part des co
 Elle affaiblit la cohérence de la nature des recettes affectées aux branches du régime général et aux régimes conventionnels avec celle des prestations servies par ces entités. Certes, depuis 1970, le lien entre le montant des prestations versées et celui des cotisations acquittées s’est atténué. Toutefois, cet effacement de la logique contributive a surtout concerné les branches famille et maladie (à l’exception cependant des indemnités journalières et des pensions d’invalidité), mais moins la
 
 <!-- p. 48 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 48 COUR DES COMPTES
 
@@ -1006,7 +954,6 @@ Source : Cour des comptes, d’après les données des rapports de la CCSS de se
 [^14]: 14 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, chapitre IV Les cotisations sociales : une place prépondérante mais en déclin dans le financement de la sécurité sociale, une cohérence et une lisibilité à rétablir, p. 143-180, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1018,10 +965,8 @@ Le PLFSS 2020 évalue à 405,6 Md€ les dépenses du régime général et du FS
 
 Les dépenses continueraient ainsi à accélérer, après des hausses à périmètre constant de 2,4 % en 2018 et de 2,0 % en 2017. Par rapport à une prévision d’augmentation de 2,1 % contenue dans la LFSS 2019, de fait nettement dépassée, 1,4 Md€ de dépenses supplémentaires pourraient être constatées fin 2019.
 
-###### Tableau n° 7 : dépenses 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2020, en Md€)
-
 <!-- tableau id=p049-t359 pages=49 -->
-Tableau n° 7 : dépenses 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2020, en Md€)
+- **Titre** : Tableau n° 7 : dépenses 2019 du régime général et du FSV (LFSS 2019 et PLFSS 2020, en Md€)
 
 |  | 2018 | Variation 2018/2017* | 2019 LFSS 2019 | 2019 PLFSS 2020 | Variation 2019/2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1033,7 +978,7 @@ Tableau n° 7 : dépenses 2019 du régime général et du FSV (LFSS 2019 et PLFS
 | FSV | 19,0 | -3,0 % | 18,4 | 18,9 | -0,5 % |
 | Total régime général et FSV | 395,8 | \+2,4 % | 404,2 | 405,6 | \+2,5 % |
 
-* Variation nette de l’intégration en 2018 des charges du régime social des indépendants (RSI) au régime général. Source : Cour des comptes, d’après les données de la LFSS 2019, du rapport de la CCSS de septembre 2019 et du PLFSS 2020.
+- **Note** : * Variation nette de l’intégration en 2018 des charges du régime social des indépendants (RSI) au régime général. Source : Cour des comptes, d’après les données de la LFSS 2019, du rapport de la CCSS de septembre 2019 et du PLFSS 2020.
 <!-- /tableau -->
 
 Ce surcroît de dépenses par rapport à la prévision de la LFSS 2019 (soit +1,4 Md€) serait lié à des dépenses plus élevées que prévu au titre des prestations sociales (+0,6 Md€), notamment d’assurance vieillesse, des transferts liés notamment à la compensation démographique généralisée entre régimes de retraite (+0,5 Md€) et des charges de gestion administrative (+0,2 Md€).
@@ -1041,7 +986,6 @@ Ce surcroît de dépenses par rapport à la prévision de la LFSS 2019 (soit +1,
 [^15]: 15 Correspondant à la fois aux champs courant et constant car les mesures de périmètres en dépenses sont marginales en 2019.
 
 <!-- p. 50 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 50 COUR DES COMPTES
 
@@ -1057,10 +1001,8 @@ Les dépenses relevant de l’ONDAM représentent 93 % du total des dépenses de
 
 À l’exception du secteur médico-social, l’ensemble des sous-objectifs votés en LFSS 2019 connaît un taux d’évolution en progression par rapport à 2018.
 
-###### Tableau n° 8 : évolution prévisionnelle de l’ONDAM 2019 globale et par sous-objectif (en Md€)
-
 <!-- tableau id=p050-t570 pages=50 -->
-Tableau n° 8 : évolution prévisionnelle de l’ONDAM 2019 globale et par sous-objectif (en Md€)
+- **Titre** : Tableau n° 8 : évolution prévisionnelle de l’ONDAM 2019 globale et par sous-objectif (en Md€)
 
 |  | Objectif 2018 à périmètre 2019 | Objectif 2019 (LFSS 2019) | Taux d’évolution initial voté ONDAM 2019 (en %) | Taux d’évolution initial voté ONDAM 2018 (en %) |
 | --- | --- | --- | --- | --- |
@@ -1070,12 +1012,11 @@ Tableau n° 8 : évolution prévisionnelle de l’ONDAM 2019 globale et par sous
 | FIR | 3,3 | 3,5 | \+4,8 | \+3,1 |
 | Autres prises en charge | 1,8 | 1,9 | \+6,3 | \+4,3 |
 | Total ONDAM | 195,4 | 200,3 | \+2,5 | \+2,3 |
+
+- **Source** : LFSS 2018 et 2019.
 <!-- /tableau -->
 
-Source : LFSS 2018 et 2019.
-
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1092,7 +1033,6 @@ Le rehaussement de l’ONDAM hospitalier reflète aussi le report de 2018 sur 20
 [^16]: 16 Pourtant, la structure des jours ouvrés exerce un effet favorable en 2019. Selon la direction de la sécurité sociale, l’impact sur l’ONDAM devrait être de -0,2 %, toutes choses égales par ailleurs, alors qu’il avait été de +0,2 % en 2018 (une structure calendaire neutre correspondant à une année telle que l’année 2021, où l’effet de correction des jours ouvrés sera de 0). 17 Accords conventionnels passés avec les masseurs-kinésithérapeutes, les orthophonistes, les orthoptistes, les pharmaciens et les sages-femmes.
 
 <!-- p. 52 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 52 COUR DES COMPTES
 
@@ -1111,7 +1051,6 @@ Les dépenses de prestations qui n’entrent pas dans le champ de l’ONDAM (18,
 [^18]: 18 La liste en sus regroupe les traitements (médicaments et dispositifs coûteux et innovants) financés par l’assurance maladie en sus des séjours hospitaliers.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1134,7 +1073,6 @@ Les autres dépenses de la branche vieillesse (soit 7 Md€) connaîtraient des 
 [^19]: 19 La mesure de réindexation des retraites inférieures à 2 000 € annoncée par le Président de la République le 25 avril dernier prendra effet le 1er janvier 2020.
 
 <!-- p. 54 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 54 COUR DES COMPTES
 
@@ -1157,7 +1095,6 @@ Du fait de la saturation depuis fin 2016 du plafond de reprise de nouveaux défi
 [^20]: 20 Il n’est pas pris en compte la branche AT-MP, dont l’équilibre est assuré sur le moyen terme sans financement externe.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1167,10 +1104,8 @@ Les déficits déjà transférés à la CADES continuent quant à eux à être a
 
 Comme la capacité d’amortissement de la CADES (15,4 Md€ en 2018) est devenue supérieure depuis 2015 aux déficits constatés chaque année, le total de la dette sociale porté par la CADES et l’ACOSS diminue désormais. Dans l’acception ici prise en compte, la dette sociale a ainsi baissé de 13,5 Md€ par rapport à 2017, pour s’établir à 128,9 Md€ fin 2018. En 2019, l’augmentation du déficit du régime général et du FSV par rapport à 2018, telle qu’elle résulte de la prévision du PLFSS 2020, ralentirait cette évolution à la baisse (tableau n° 9).
 
-###### Tableau n° 9 : évolution de la dette sociale (2015-2019, en Md€)
-
 <!-- tableau id=p055-t409 pages=55 -->
-Tableau n° 9 : évolution de la dette sociale (2015-2019, en Md€)
+- **Titre** : Tableau n° 9 : évolution de la dette sociale (2015-2019, en Md€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -1179,11 +1114,10 @@ Tableau n° 9 : évolution de la dette sociale (2015-2019, en Md€)
 | Endettement financier net de l’ACOSS (p.m.) | 31,2 | 20,9 | 27,2 | 21,5 |  |
 | (1)+(2) Dette sociale totale en fin d’année* | 156,4 | 151,2 | 142,4 | 128,9 | 119,3 |
 
-* Hors déficits maintenus au régime de retraite des exploitants agricoles (3,7 Md€) et au régime des mines (0,6 Md€). Note : l’écart en 2018 entre le cumul des déficits non repris par la CADES et l’endettement net de l’ACOSS (soit 2 Md€) s’explique par le solde des dettes et créances vis-à-vis des autres régimes (-2,8 Md€), le solde de trésorerie de la branche AT-MP (+2,4 Md€) et le décalage temporel entre trésorerie et droits constatés pour les autres branches (+2,4 Md€). Source : Cour des comptes d’après les données des rapports de la CCSS et du PLFSS 2020.
+- **Note** : * Hors déficits maintenus au régime de retraite des exploitants agricoles (3,7 Md€) et au régime des mines (0,6 Md€). Note : l’écart en 2018 entre le cumul des déficits non repris par la CADES et l’endettement net de l’ACOSS (soit 2 Md€) s’explique par le solde des dettes et créances vis-à-vis des autres régimes (-2,8 Md€), le solde de trésorerie de la branche AT-MP (+2,4 Md€) et le décalage temporel entre trésorerie et droits constatés pour les autres branches (+2,4 Md€). Source : Cour des comptes d’après les données des rapports de la CCSS et du PLFSS 2020.
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 56 COUR DES COMPTES
 
@@ -1202,7 +1136,6 @@ Un ralentissement des dépenses apparaît ainsi nécessaire afin d’assurer un 
 [^21]: 21 D’autres acceptions de la dette sociale sont parfois utilisées afin de représenter le besoin de financement externe des régimes de sécurité sociale et du FSV : la somme du report à nouveau et du résultat de l’exercice, qui reflète les capitaux propres – négatifs – des branches et du FSV pris dans leur ensemble ; l’endettement financier net, autre acception, qui correspond à la différence entre le passif et l’actif financier et prend en compte, outre les besoins de financement des déficits, les besoins de trésorerie liés aux écarts temporels entre encaissements et décaissements.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1225,14 +1158,11 @@ Enfin, dans le cadre de la rénovation des relations financières entre l’Éta
 [^22]: 22 Ce montant est à rapporter à la fraction de 26 % de TVA affectée à la sécurité sociale en 2019, soit 45,8 Md€.
 
 <!-- p. 58 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 58 COUR DES COMPTES
 
-###### Tableau n° 10 : évolution du solde agrégé du régime général et du FSV de 2019 à 2022 selon la LFSS 2019
-
 <!-- tableau id=p058-t184 pages=58 -->
-Tableau n° 10 : évolution du solde agrégé du régime général et du FSV de 2019 à 2022 selon la LFSS 2019
+- **Titre** : Tableau n° 10 : évolution du solde agrégé du régime général et du FSV de 2019 à 2022 selon la LFSS 2019
 
 |  | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -1241,9 +1171,9 @@ Tableau n° 10 : évolution du solde agrégé du régime général et du FSV de 
 | Taux d’inflation (en %) | 1,3 | 1,4 | 1,8 | 1,8 |
 | Solde du régime général et du FSV (en Md€) | 0,1 | 0,6 | 0,6 | 0,6 |
 | Solde du régime général et du FSV hors transfert de CSG à la CADES et rétrocession de TVA à l’État (en Md€) | 0,1 | 3,6 | 7,6 | 10,6 |
-<!-- /tableau -->
 
-Source : LFSS 2019 et calculs Cour des comptes.
+- **Source** : LFSS 2019 et calculs Cour des comptes.
+<!-- /tableau -->
 
 #### B - La remise en cause de la trajectoire financière de la LFSS 2019 par le PLFSS 2020
 
@@ -1256,7 +1186,6 @@ L’impact des différents facteurs de révision de la trajectoire financière d
 L’application à cette trajectoire du coût des mesures prises ou annoncées depuis l’adoption de la LFSS 2019, conduirait, hors rétrocession de TVA à l’État et transfert de CSG à la CADES, à décaler le retour à l’équilibre à 2020 (voir scénario « MUES + réindexation retraites » du graphique n° 4 ci-après). En effet, l’avancement de l’exonération des heures supplémentaires et la mesure CSG sur les pensions de retraite de la loi MUES auraient un coût pour le régime général et le FSV de 2,7 Md€ en 2019, puis de 1,5 Md€ par an entre 2020 et 2022. De plus, la réindexation intégrale sur l’inflation constatée des retraites inférieures à 2 000 euros, au 1er janvier 2020, représenterait une dépense supplémentaire pour la branche vieillesse de l’ordre de 1,5 Md€ par an à partir de 2020.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1266,10 +1195,8 @@ En outre, l’application des hypothèses de masse salariale du PLFSS 2020 à ce
 
 Enfin, la prise en compte des autres informations disponibles depuis la LFSS 2019, dont un surplus de dépenses de 1,4 Md€ du régime général et du FSV, conduirait à dégrader encore davantage la trajectoire.
 
-###### Graphique n° 4 : trajectoire de solde du régime général et FSV du PLFSS 2020 et facteurs de révision par rapport à la LFSS 2019 (2019-2023 en Md€)*
-
 <!-- tableau id=p059-t354 pages=59 -->
-Graphique n° 4 : trajectoire de solde du régime général et FSV du PLFSS 2020 et facteurs de révision par rapport à la LFSS 2019 (2019-2023 en Md€)*
+- **Titre** : Graphique n° 4 : trajectoire de solde du régime général et FSV du PLFSS 2020 et facteurs de révision par rapport à la LFSS 2019 (2019-2023 en Md€)*
 
 |  |
 | --- |
@@ -1297,7 +1224,6 @@ Révision scénario macroéconomique Trajectoire PLFSS 2020
 Les projets de lois financières pour 2020 tirent les conséquences de ces révisions en revenant sur les rétrocessions de TVA à l’État et les transferts de CSG à la CADES prévus par la LFSS 2019, et en reportant le retour à l’équilibre du régime général et du FSV de 2019 à 2023.
 
 <!-- p. 60 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 60 COUR DES COMPTES
 
@@ -1318,7 +1244,6 @@ Le taux d’évolution annuel moyen des dépenses de médicaments, très inféri
 [^23]: 23 Il convient de noter par ailleurs que l’ONDAM devrait être affecté en 2020 par un effet calendaire défavorable en raison du caractère bissextile de cette année. 24 Négociations conventionnelles avec les médecins, orthophonistes, orthoptistes, masseurs-kinésithérapeutes, infirmiers, sages-femmes, chirurgiens-dentistes, pharmaciens, assistants médicaux. 25 Selon les entreprises du médicaments (LEEM), le taux de croissance annuel moyen du chiffre d’affaires des laboratoires pharmaceutiques aurait été de -0,6 % sur la période 2013-2017, tandis que selon le CEPS, le taux de croissance des ventes de médicaments remboursables aurait progressé en moyenne de 0,2 % par an sur la période 2012-2017.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1361,7 +1286,6 @@ Concernant l’ONDAM médico-social, le ministère chargé de la sécurité soci
 [^26]: 26 En particulier les médicaments anticancéreux (dits « anti-PD1 »), ou encore le recours aux thérapies géniques (ou « CAR-T Cells ») ciblant spécifiquement les cellules cancéreuses dans le traitement de la leucémie par immunothérapie. 27 En particulier, extension de la prise en charge des prothèses valvulaires TACI en cardiologie.
 
 <!-- p. 62 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 62 COUR DES COMPTES
 
@@ -1384,7 +1308,6 @@ Cependant, cette réserve est réduite (0,06 % de l’ONDAM 2019 et 0,13 % du so
 [^28]: 28 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VIII La fixation du prix des médicaments : des résultats significatifs, des enjeux toujours majeurs d’efficience et de soutenabilité, un cadre d’action à fortement rééquilibrer, p. 335-444, La Documentation française, disponible sur www.ccomptes.fr. 29 Accord triennal de maîtrise des dépenses d’assurance maladie 2014-2016, puis 2017-2019.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1409,7 +1332,6 @@ En 2017, le respect de l’ONDAM s’était accompagné d’un quasi-doublement 
 [^30]: 30 Le PLFSS 2020 introduit une clause de sauvegarde pour les dispositifs médicaux, à l’instar du médicament. 31 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, Chapitre II L’objectif national de dépenses d’assurance maladie : une construction et une exécution fragiles, p. 65-100, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 64 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 64 COUR DES COMPTES
 
@@ -1430,7 +1352,6 @@ Ces simulations financières défavorables pourraient rendre nécessaires de nou
 [^32]: 32 Ce champ contient les régimes de base de salariés du secteur privé (CNAV et MSA salariés), les régimes complémentaires des salariés des secteurs privé (AGIRC-ARRCO) et public (IRCANTEC), les régimes des fonctionnaires (État, collectivités locales et hôpitaux), les régimes non-salariés (indépendants et exploitants agricoles) et les régimes spéciaux (CNIEG, SNCF, RATP, Banque de France notamment). 33 Conseil d’orientation des retraites, rapport annuel, juin 2019.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1451,7 +1372,6 @@ En l’absence de mesures nouvelles en recettes, pour que le régime général s
 [^34]: 34 Le solde structurel du régime général et du FSV est évalué à environ -1 Md€ en 2018. Voir Cour des comptes, La situation financière de la sécurité sociale en 2018 : un solde proche de l’équilibre, des efforts de maîtrise des dépenses à poursuivre. La Documentation française, juin 2019, 60 p., disponible sur www.ccomptes.fr. 35 Variation du PIB potentiel, lui-même défini comme le niveau d’activité soutenable, sans tension sur les facteurs de production, notamment sur les prix et sur les salaires.
 
 <!-- p. 66 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 66 COUR DES COMPTES
 
@@ -1474,7 +1394,6 @@ Croissance potentielle Dépenses à champ constant
 Lorsque la croissance de la dépense est supérieure à la croissance potentielle du PIB, le maintien à l’équilibre structurel du régime général et du FSV nécessiterait chaque année des mesures nouvelles venant accroître le niveau des recettes. Compte tenu du niveau atteint par les prélèvements obligatoires, soit 45 % du PIB en 2018, il serait cependant difficile de les augmenter ; dans le projet de loi de finances pour 2020, le Gouvernement affirme d’ailleurs l’objectif d’une baisse du taux de prélèvements obligatoires rapportés au PIB de 45 % à 44,3 % entre 2018 et 2020.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN RETOUR À L’ÉQUILIBRE REPOUSSÉ, UNE MAÎTRISE DES DÉPENSES À RENFORCER
 
@@ -1495,7 +1414,6 @@ Le régime général et le FSV ne bénéficieraient pas en 2019 de recettes auss
 Les dépenses resteraient quant à elles dynamiques en 2019, avec une augmentation de 2,5 % à champ constant, après 2,4 % en 2018, contre 2,1 % dans la LFSS 2019, d’où un surcroît de 1,4 Md€ de dépenses par rapport à la prévision. Les dépenses relatives aux prestations de retraite croîtraient un peu moins rapidement qu’en 2018 (+2,7 % contre +2,9 %), mais plus que prévu dans la LFSS 2019 (+2,2 %). S’agissant des dépenses d’assurance maladie, le taux de progression de l’ONDAM a été fixé à 2,5 %, ce qui marque une accélération par rapport à l’augmentation de 2,2 % constatée pour 2018.
 
 <!-- p. 68 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 68 COUR DES COMPTES
 
@@ -1514,12 +1432,10 @@ La Cour formule ainsi les recommandations suivantes :
 \3. intégrer dans la construction de l’ONDAM un objectif de maîtrise des déficits et de la dette des établissements publics de santé (recommandation réitérée).
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Avis de la Cour sur la cohérence des tableaux d’équilibre et du tableau patrimonial de la sécurité sociale pour l’exercice 2018
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 71
 
@@ -1539,7 +1455,6 @@ Les comptes des entités intégrées aux tableaux d’équilibre et au tableau p
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Sous certaines observations portant sur leur présentation et sur la fiabilité des données comptables qui y sont intégrées, les tableaux soumis à l’avis de la Cour fournissent une représentation cohérente des recettes, des dépenses et du solde (tableaux d’équilibre) et des actifs et passifs (tableau patrimonial) des entités comprises dans leurs champs respectifs.
 
@@ -1556,7 +1471,6 @@ Depuis 2016, conformément à une recommandation de la Cour, l’article 1er de 
 Les tableaux d’équilibre se présentent sous la forme de comptes de résultat retraités et simplifiés comprenant trois agrégats : le « solde », le montant total des « recettes » et le montant total des « dépenses ».
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 73
 
@@ -1578,16 +1492,13 @@ Au titre de l’exercice 2018, les projets de tableaux d’équilibre transmis �
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Le sous-ensemble constitué par le régime général et le FSV a dégagé un déficit de 1,2 Md€, après un déficit de 5,1 Md€ en 2017. Le régime général a enregistré un excédent de 0,5 Md€, contre un déficit de 2,2 Md€ en 2017. Le déficit du FSV est passé de 2,9 Md€ en 2017 à 1,8 Md€ en 2018.
 
 Contrairement aux précédents exercices, le solde du tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale est inférieur à celui du régime général, en raison notamment du déficit de la CNRACL (-0,6 Md€).
 
-###### Tableau n° 11 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale en 2018 (en Md€)
-
 <!-- tableau id=p074-t337 pages=74 -->
-Tableau n° 11 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale en 2018 (en Md€)
+- **Titre** : Tableau n° 11 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale en 2018 (en Md€)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1598,25 +1509,22 @@ Tableau n° 11 : tableau d’équilibre de l’ensemble des régimes obligatoire
 | Toutes branches (hors transferts entre branches) | 498,9 | 498,6 | 0,3 |
 | Fonds de solidarité vieillesse | 17,2 | 19,0 | -1,8 |
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse | 497,7 | 499,1 | -1,4 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 La liste triennale annexée au projet de loi de financement pour 2018 mentionne trente-cinq régimes obligatoires de base de sécurité sociale, dont le détail est récapitulé en annexe. En dehors du régime général, les régimes obligatoires de base comprennent douze régimes d’assurance vieillesse, deux régimes d’assurance maladie, huit régimes d’accidents du travail-maladies professionnelles, trois régimes mixtes d’assurance vieillesse et d’assurance maladie, trois régimes mixtes d’assurance vieillesse et d’accidents du travail-maladies professionnelles ainsi que six régimes mixtes d’assurance maladie, d’assurance vieillesse et d’accidents du travail-maladies professionnelles.
 
 Cette liste n’a pas été mise à jour à la suite de la suppression, à compter du 1er janvier 2018, du régime social des indépendants (RSI) et du régime spécial d’assurance maladie du personnel du Port autonome de Bordeaux, ainsi que de l’intégration des fonds communs des accidents du travail des salariés non agricoles (FCAT) et des salariés agricoles (FCATA) aux branches respectives des accidents du travail et des maladies
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 75
 
 professionnelles du régime général et de la mutualité sociale agricole (MSA) et de la clôture du régime des chemins de fer de l’Hérault à la suite du décès de son dernier bénéficiaire (février 2017).
 
-###### Tableau n° 12 : tableau d’équilibre du régime général de sécurité sociale en 2018 (en Md€)
-
 <!-- tableau id=p075-t266 pages=75 -->
-Tableau n° 12 : tableau d’équilibre du régime général de sécurité sociale en 2018 (en Md€)
+- **Titre** : Tableau n° 12 : tableau d’équilibre du régime général de sécurité sociale en 2018 (en Md€)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1627,21 +1535,19 @@ Tableau n° 12 : tableau d’équilibre du régime général de sécurité socia
 | Toutes branches (hors transferts entre branches) | 394,6 | 394,1 | 0,5 |
 | Fonds de solidarité vieillesse | 17,2 | 19,0 | -1,8 |
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse | 394,5 | 395,8 | -1,2 |
+
+- **Source** : direction de la sécurité sociale.
 <!-- /tableau -->
 
-Source : direction de la sécurité sociale.
-
-###### Tableau n° 13 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (en Md€)
-
 <!-- tableau id=p075-t474 pages=75 -->
-Tableau n° 13 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (en Md€)
+- **Titre** : Tableau n° 13 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (en Md€)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 17,2 | 19,0 | -1,8 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 #### B - Avis de la Cour
 
@@ -1651,7 +1557,6 @@ Conformément aux dispositions de la loi organique relative aux lois de financem
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV, et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes74).
 
@@ -1668,7 +1573,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 [^74]: 74 Sur cette question, voir C- 2 infra.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 77
 
@@ -1700,7 +1604,6 @@ Ainsi, seuls les soldes figurant dans les tableaux d’équilibre correspondent 
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - La fiabilité des données comptables intégrées aux tableaux d’équilibre
 
@@ -1719,14 +1622,11 @@ Le tableau ci-après présente une synthèse des opinions exprimées par les aud
 [^75]: 75 Régimes gérés par la Caisse des dépôts et consignations, à l’exception de la CNRACL, ainsi que le régime de retraite de la Banque de France.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 79
 
-###### Tableau n° 14 : opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2018 des régimes obligatoires de base et du FSV76
-
 <!-- tableau id=p079-t230 pages=79 -->
-Tableau n° 14 : opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2018 des régimes obligatoires de base et du FSV76
+- **Titre** : Tableau n° 14 : opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2018 des régimes obligatoires de base et du FSV76
 
 |  |  | Branches/organismes nationaux du régime général | Autres régimes |  | En % des charges brutes 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1734,15 +1634,14 @@ Tableau n° 14 : opinions exprimées par les auditeurs externes sur les états f
 | › Absence de réserve (régimes sans personnalité morale distincte) |  | - | Régime des pensions des agents de l’État ; régime de retraite de l’Assemblée nationale |  | 9,2 % |
 | ›› Certification avec réserve(s) | Les quatre branches (maladie, AT-MP, vieillesse et famille) et l’activité de recouvrement du régime général |  | Régimes des salariés et des non-salariés agricoles ; Caisse d’assurance vieillesse, invalidité et maladie des cultes ; Caisse nationale d’assurance vieillesse des professions libérales ; Caisse de retraites du personnel de la RATP ; Fonds de solidarité vieillesse |  | 82,2 % |
 | › Régimes à enjeux limités |  | - | Un régime (ex-Seita, en extinction) | Non significatif |  |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 [^76]: 76 Par rapport aux 35 régimes mentionnés dans la liste annexée au projet de loi de financement pour 2018, figurent ici 29 régimes (regroupement en un seul régime - le régime agricole - des régimes des salariés et des non-salariés agricoles ; intégration à compter du 1er janvier 2018 au régime général du régime social des indépendants, du régime spécial d’assurance maladie du personnel du Port autonome de Bordeaux et du fonds commun des accidents du travail ; intégration au régime agricole du fonds commun des accidents du travail agricole ; clôture du régime des chemins de fer de l’Hérault).
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 a) Les positions exprimées par la Cour sur les comptes des branches
 
@@ -1763,7 +1662,6 @@ Dans la branche vieillesse, dans le contexte d’une augmentation du nombre de d
 [^77]: 77 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2018, La Documentation française, mai 2019, 63 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 81
 
@@ -1785,7 +1683,6 @@ Comme les exercices précédents et en l’absence de transmission par l’ACOSS
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En l'absence de contrôles sur les assiettes déclarées par la RATP, qui permettraient de s'assurer de la conformité et de l'exhaustivité des bases servant à l'évaluation des cotisations dues, les commissaires aux comptes de la CRP RATP ont émis une réserve sur les états financiers de la caisse.
 
@@ -1804,7 +1701,6 @@ Selon l’article LO. 111-4 (II-) du code de la sécurité sociale, ce rapport p
 Les règles retenues pour son élaboration et la consistance de ses rubriques sont détaillées à l’annexe 4 au projet de loi de financement de la sécurité sociale, où sont, par ailleurs, justifiés les besoins de trésorerie des régimes et organismes habilités à recourir à l’emprunt.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 83
 
@@ -1816,14 +1712,12 @@ Le tableau patrimonial au 31 décembre 2018 présenté ci-après, qui sera soumi
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Tableau n° 15 : tableau patrimonial au 31 décembre 2018
 
 Source : direction de la sécurité sociale.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 85
 
@@ -1841,7 +1735,6 @@ En 2018, les capitaux propres se sont améliorés de 11,6 Md€, après 12,8 Md�
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre le passif79 et l’actif financiers80, atteint 86,8 Md€ au 31 décembre 2018. Pour la troisième fois depuis la création du tableau patrimonial, en 2009, il connaît une réduction (de 16,1 Md€ par rapport à 2017), sous l’effet combiné de :
 
@@ -1856,7 +1749,6 @@ Conformément aux dispositions de la loi organique du 13 novembre 2010 relative 
 [^79]: 79 Pour l’essentiel, l’endettement social porté par la CADES et par l’ACOSS. 80 Les actifs financiers sont principalement détenus par le FRR (32,6 Md€), le régime de retraites de la Banque de France (11,1 Md€), la CADES (2,7 Md€), la MSA (2,2 Md€) et l’ACOSS (2,1 Md€). 81 L’endettement financier net de l’ACOSS au 31 décembre 2018 correspond au montant de ses dettes financières (23,5 Md€), déduction faite du solde de ses disponibilités au bilan (2,2 Md€). Pour l’essentiel, les dettes financières comprennent des titres émis sur les marchés financiers (23,1 Md€, contre 27,3 Md€ en 2017).
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 87
 
@@ -1872,7 +1764,6 @@ Les rapports d’audit émis par les commissaires aux comptes de la caisse natio
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ensemble des éléments communiqués à la Cour par les commissaires aux comptes de la CNDSSTI fournissent une assurance raisonnable quant à la correcte ventilation des actifs et passifs de la CNDSSTI entre les régimes de base intégrés au tableau patrimonial et ceux des régimes complémentaires qui n’en relèvent pas.
 
@@ -1887,7 +1778,6 @@ Elle formule néanmoins l’observation suivante :
 Par ailleurs, la Cour appelle l’attention sur les cinq éléments suivants, nécessaires à la compréhension des informations procurées par le tableau patrimonial au regard de celles portées dans les états financiers de plusieurs entités majeures de son périmètre :
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 89
 
@@ -1901,7 +1791,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 \4. le conseil général de la Banque de France a décidé le transfert de 4,7 Md€ d’actifs financiers à la Caisse de réserve des employés de la Banque de France (régime de retraite non doté de la personnalité juridique), dont, au 1er janvier 2018, 3,2 Md€ de titres de placement et 0,9 Md€ de trésorerie adossée à la réserve spéciale et, courant 2018, une dotation complémentaire en trésorerie de 0,7 Md€ provenant de l’affectation à la réserve spéciale d’une partie du résultat excédentaire de la Banque de France au titre de 2017. Ces transferts ont été effectués en contrepartie de la constatation d’une dette d’un montant identique (soit 4,7 Md€). Compte tenu de sa nature particulière, ce passif, comptabilisé par la Banque de France en « Dettes auprès des établissements de crédit » a été reclassé en « Autres dettes » dans le tableau patrimonial89 ;
 
@@ -1910,7 +1799,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 [^88]: 88 Dont les missions ont, depuis lors, été confiées au conseil de normalisation des comptes publics (CNoCP). 89 Cf. supra. 90 Ces titres, essentiellement détenus par les autres régimes, sont principalement portés par la CNAVPL (1 Md€), la Banque de France (0,6 Md€) et la MSA (1 Md€). 91 Le plan comptable général (PCG) définit les valeurs de placement comme étant des titres acquis en vue de réaliser un gain à brève échéance (PCG 82, p. I.44), tandis que les titres de participation sont détenus de façon durable et permettent d’exercer une influence sur la société émettrice des titres ou d’en assurer le contrôle (PCG 82, p. I.42).
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 91
 
@@ -1930,7 +1818,6 @@ Enfin, les commissaires aux comptes de la caisse nationale déléguée pour la s
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### ___________ CONCLUSION ET RECOMMANDATION __________
 
@@ -1945,14 +1832,11 @@ La Cour formule, ainsi, la recommandation suivante :
 Comme les années précédentes, les faiblesses constatées dans les dispositifs de contrôle interne et les difficultés d’ordre comptable, relevées par la Cour dans les branches et l’activité du recouvrement du régime général et par les commissaires aux comptes pour certains des autres régimes entrant dans le champ des tableaux d’équilibre et du tableau patrimonial, continuent d’affecter la fiabilité des données comptables intégrées dans ces documents.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2018 93
 
-###### Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche93
-
 <!-- tableau id=p093-t244 pages=93-94 -->
-Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche93
+- **Titre** : Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche93
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT/MP |
 | --- | --- | --- | --- |
@@ -1982,21 +1866,17 @@ Annexe - liste des régimes (hors régime général) intégrés au tableau d’�
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 [^93]: 93 À la suite des évolutions intervenues au 1er janvier 2018.
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Source : Cour des comptes, à partir de la liste des régimes annexée au PLFSS 2018 et après prise en compte des évolutions intervenues en 2018.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre II
 
@@ -2007,7 +1887,6 @@ Source : Cour des comptes, à partir de la liste des régimes annexée au PLFSS 
 ## encadrés, une rationalisation à engager
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 97
 
@@ -2025,7 +1904,6 @@ Malgré de réels progrès, le recensement des « niches sociales » et le chiff
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### I - Une multiplicité de dispositifs aux coûts souvent mal retracés
 
@@ -2040,14 +1918,11 @@ Ces montants correspondent au coût brut des « niches sociales » en fonction d
 [^94]: 94 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2013, chapitre V La maîtrise des niches sociales : un enjeu toujours majeur, p. 143-171, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 99
 
-###### Tableau n° 16 : coût des « niches sociales » d'après le tableau de synthèse de l'annexe 5 au PLFSS 2019 (régimes obligatoires de base de sécurité sociale et FSV, en Md€)
-
 <!-- tableau id=p099-t222 pages=99 -->
-Tableau n° 16 : coût des « niches sociales » d'après le tableau de synthèse de l'annexe 5 au PLFSS 2019 (régimes obligatoires de base de sécurité sociale et FSV, en Md€)
+- **Titre** : Tableau n° 16 : coût des « niches sociales » d'après le tableau de synthèse de l'annexe 5 au PLFSS 2019 (régimes obligatoires de base de sécurité sociale et FSV, en Md€)
 
 | Dispositifs | Annexe publiée | Annexe corrigée d’erreurs matérielles |
 | --- | --- | --- |
@@ -2060,9 +1935,9 @@ Tableau n° 16 : coût des « niches sociales » d'après le tableau de synthès
 | Exonérations ciblées | 7,0 | 6,8 |
 | Exemptions d’assiette | 7,6 | 7,6 |
 | Total | 64,2 | 66,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après la version publiée de l’annexe 5 au PLFSS 2019 et sur la base de corrections transmises par la direction de la sécurité sociale.
+- **Source** : Cour des comptes, d’après la version publiée de l’annexe 5 au PLFSS 2019 et sur la base de corrections transmises par la direction de la sécurité sociale.
+<!-- /tableau -->
 
 Toutefois, le recensement et le chiffrage du coût des dispositifs dérogatoires à l’annexe 5 demeurent incomplets. De plus, le tableau de synthèse ne retrace qu’une partie des coûts chiffrés dans ce document. Sans prétendre à l’exhaustivité, tant ces dispositifs sont nombreux et souvent difficiles à chiffrer, la Cour évalue pour 2019 à plus de 90 Md€ le montant prévisionnel des principales exonérations et exemptions applicables aux recettes des régimes obligatoires de base de sécurité sociale et du FSV, dont 52 Md€ au titre des seuls allègements généraux.
 
@@ -2072,7 +1947,6 @@ Dans les annexes 5 aux PLFSS annuels, la norme de référence retenue pour recen
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 1 - Une norme variable dans le temps et inégalement appliquée, notamment pour les allègements généraux de cotisations
 
@@ -2093,7 +1967,6 @@ Ainsi, les critères de définition de la norme retenus dans les annexes 5 aux P
 L’annexe 5 ne répertorie pas comme « niches sociales » les dispositifs de prise en charge par l’assurance maladie d’une partie des cotisations sociales des praticiens et auxiliaires médicaux conventionnés,
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 101
 
@@ -2115,7 +1988,6 @@ Les « niches » répertoriées à l’annexe 5 au titre des impôts et taxes af
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’annexe 5 devrait chiffrer la totalité des dispositifs répertoriés, en donnant la priorité à ceux non encore chiffrés relatifs à la CSG et aux autres impôts et taxes affectés. Par ailleurs, le coût des réductions de cotisations famille et maladie devrait prendre en compte l’incidence de leur application depuis 2019 aux cotisations dues par les employeurs relevant de certains régimes spéciaux (500 M€).
 
@@ -2128,7 +2000,6 @@ Dans l’annexe 5 aux PLFSS annuels, la perte de recettes liée aux exemptions d
 Lecture : pour un niveau d’assiette assujettie de 1,2 fois le salaire minimum, le coût des exemptions d’assiette des cotisations sociales chiffré dans l’annexe 5 est calculé sur la base d’un taux réduit de cotisation de 16 % et non du taux de droit commun de 38 %. Note : le taux de cotisation de droit commun retenu pour la branche AT-MP correspond à la moyenne nationale du taux net prévue pour 2018 (2,22 %). Source : Cour des comptes.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 103
 
@@ -2148,14 +2019,11 @@ Comme indiqué, le tableau de synthèse de l’annexe 5 au PLFSS 2019 fait état
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Tableau n° 17 : tableau complété du coût total des principales
 
-###### « niches sociales » en 2019 (régimes obligatoires de base de sécurité sociale et FSV, en Md€)
-
 <!-- tableau id=p104-t222 pages=104 -->
-« niches sociales » en 2019 (régimes obligatoires de base de sécurité sociale et FSV, en Md€)
+- **Titre** : « niches sociales » en 2019 (régimes obligatoires de base de sécurité sociale et FSV, en Md€)
 
 |  | Dispositifs |  | Coût estimé |
 | --- | --- | --- | --- |
@@ -2178,16 +2046,15 @@ Comme indiqué, le tableau de synthèse de l’annexe 5 au PLFSS 2019 fait état
 | « Niches » sur les prélèvements sociaux sur le capital |  |  | 2,1 |
 | « Niches » sur les autres impôts et taxes affectés |  |  | 3,6 |
 |  | Coût total complété et rectifié par la Cour |  | 91,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après l’annexe 5 au PLFSS 2019, des éléments des rapports de la CCSS et d’autres éléments communiqués par le ministère chargé de la sécurité sociale.
+- **Source** : Cour des comptes, d’après l’annexe 5 au PLFSS 2019, des éléments des rapports de la CCSS et d’autres éléments communiqués par le ministère chargé de la sécurité sociale.
+<!-- /tableau -->
 
 Ce tableau couvre uniquement les « niches » relatives aux cotisations sociales95 sur les revenus d’activité qui prennent la forme d’exonérations ou d’exclusions d’assiette, à l’exception d’autres dérogations : assiettes forfaitaires au titre des revenus d’activité ; « niches » affectant les prélèvements sociaux sur les revenus de remplacement et du capital, ainsi que les autres impôts et taxes affectés.
 
 [^95]: 95 Ainsi que les pertes de CSG, qui sont comprises dans le coût indiqué au titre des exemptions d’assiette, sans toutefois que cela soit précisé.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 105
 
@@ -2209,7 +2076,6 @@ En revanche, une information sur le coût des « niches sociales » pour les ré
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### II - Un encadrement nettement insuffisant du coût des « niches sociales »
 
@@ -2224,14 +2090,11 @@ Outre l’effet de l’évolution spontanée de l’assiette des prélèvements 
 [^97]: 97 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2013, chapitre V La maîtrise des niches sociales : un enjeu toujours majeur, p. 143-171, La Documentation française, disponible sur www.ccomptes.fr. 98 Hors le coût de la suppression de 2,15 points de cotisations famille des travailleurs indépendants en 2018 (1,5 Md€), considérée comme une évolution du barème à l’annexe 5 au PLFSS 2019. 99 Par construction, les mesures de périmètre entre catégories de dispositifs (notamment entre allègements généraux et exonérations ciblées), qui consistent en le remplacement de certains dispositifs par d’autres, n’ont pas d’incidence sur le coût total des « niches ».
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 107
 
-###### Tableau n° 18 : évolution du coût des exonérations et exemptions de cotisations sociales affectées aux régimes de base couvertes par le tableau de synthèse de l’annexe 5 aux PLFSS (2013-2019, en Md€)
-
 <!-- tableau id=p107-t222 pages=107 -->
-Tableau n° 18 : évolution du coût des exonérations et exemptions de cotisations sociales affectées aux régimes de base couvertes par le tableau de synthèse de l’annexe 5 aux PLFSS (2013-2019, en Md€)
+- **Titre** : Tableau n° 18 : évolution du coût des exonérations et exemptions de cotisations sociales affectées aux régimes de base couvertes par le tableau de synthèse de l’annexe 5 aux PLFSS (2013-2019, en Md€)
 
 | Dispositifs | Mesures nouvelles | Mesures de périmètre | Évolution spontanée | Total |
 | --- | --- | --- | --- | --- |
@@ -2239,9 +2102,9 @@ Tableau n° 18 : évolution du coût des exonérations et exemptions de cotisati
 | Exonérations ciblées | \+1,6 | -1,7 | -0,2 | -0,3 |
 | Exemptions d’assiette | \+0,8 | 0 | \+1,0 | \+1,8 |
 | Total | \+28,6 | 0 | \+4,2 | \+32,8 |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes, d’après les annexes aux PLFSS.
+- **Source** : calculs Cour des comptes, d’après les annexes aux PLFSS.
+<!-- /tableau -->
 
 Par ailleurs, l’élargissement à compter de 2019 des allègements généraux et de certaines exonérations ciblées aux cotisations des régimes conventionnels de retraites complémentaires et d’assurance chômage des salariés a entraîné une augmentation de 7,2 Md€ du coût prévisionnel des « niches sociales ».
 
@@ -2255,7 +2118,6 @@ Au-delà de l’effet de l’évolution spontanée de l’assiette (+3,4 Md€),
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 À titre de comparaison, une seule mesure de réduction du coût des allègements généraux est intervenue depuis 2013 : la prise en compte des temps de pause dans le calcul de l’allègement général dégressif à compter de 2015, pour un montant modeste (200 M€).
 
@@ -2272,7 +2134,6 @@ Sur le champ des exonérations et exemptions de cotisations affectées aux régi
 [^102]: 102 Pour les seuls employeurs éligibles aux allègements généraux. Il s’agit des exonérations de cotisations patronales pour les apprentis, pour les contrats de professionnalisation, pour les contrats d’accompagnement dans l’emploi, pour les associations intermédiaires et pour les ateliers et chantiers d’insertion. 103 Soit une augmentation de 1,5 Md€ du montant affiché des allègements généraux et une diminution concomitante de 1,3 Md€ des exonérations ciblées. 104 Voir supra.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 109
 
@@ -2290,7 +2151,6 @@ Depuis 1994, des dispositions législatives107 posent le principe d’une compen
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 À compter de la loi organique du 2 août 2005 sur les lois de financement de la sécurité sociale, seules des LFSS peuvent autoriser des dérogations à ce principe108.
 
@@ -2301,7 +2161,6 @@ Toutefois, dans le cadre de la rénovation des relations financières entre l’
 [^108]: 108 Ces dispositions sont codifiées à l’article LO. 111-3 du code de la sécurité sociale. 109 Du reste, le socle des allègements généraux avant le pacte de responsabilité, soit plus de 21 Md€, était surcompensé par l’État pour près de 2 Md€ fin 2016. Voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre IV Le pilotage de la trajectoire financière de la sécurité sociale : créer les conditions d’un équilibre durable, p. 163-210, La Documentation française, disponible sur www.ccomptes.fr. 110 Dans l’annexe 5 au PLFSS 2019, les exonérations ciblées non compensées s’élèvent à 1,2 Md€. Sur les 5,6 Md€ destinés à compenser des exonérations ciblées, 2,3 Md€ concernent des exonérations ciblées auparavant non compensées et dont la compensation par la voie de crédits budgétaires à partir de 2017 participe à celle des nouveaux allègements généraux décidés dans le cadre du pacte de responsabilité. 111 Voir le chapitre 1 du présent rapport, La situation et les perspectives financières de la sécurité sociale : un retour à l’équilibre repoussé, une maîtrise des dépenses à renforcer.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 111
 
@@ -2321,7 +2180,6 @@ Les lois de programmation des finances publiques (LPFP) successives ont instaur�
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 a) Une règle de la LPFP 2014-2018 peu suivie et non respectée
 
@@ -2342,7 +2200,6 @@ La LPFP 2018-2022 a instauré un dispositif moins contraignant d’encadrement d
 [^113]: 113 Exclusion des seules mesures nouvelles de renforcement de l’allègement général dégressif, ou bien de l’ensemble des mesures nouvelles à caractère général (dont la baisse de 1,8 point de cotisations famille jusqu’à 3,5 SMIC) ou encore de l’ensemble du coût des allègements généraux (y compris leur évolution spontanée). 114 Les taux de cotisations famille utilisés pour évaluer le coût des exonérations ciblées et des exemptions d’assiette ont intégré la réduction de 1,8 point applicable aux salaires inférieurs à 3,5 SMIC. Cela conduit à réduire le coût différentiel des exonérations ciblées et des exemptions sans affecter celui des « niches » prises dans leur ensemble.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 113
 
@@ -2358,7 +2215,6 @@ Enfin, la vérification du respect de la règle de la LPFP 2018-2022 est dès à
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Des évaluations des « niches » sociales sans effet perceptible sur les choix publics
 
@@ -2377,7 +2233,6 @@ Seuls 12 dispositifs dérogatoires sur les 88 examinés dans ces travaux et figu
 [^116]: 116 Cour des comptes, Référé, Le pilotage et le suivi des allègements généraux de cotisations sociales patronales sur les bas salaires, en tant qu’instruments de la politique de l’emploi, 5 février 2015, 4 p., disponible sur www.ccomptes.fr. 117 Rapport du comité d’évaluation des dépenses fiscales et niches sociales, juin 2011. 118 Rapport IGAS-IGF n° 2015-M-016-01, Revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques, juin 2015.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 115
 
@@ -2397,7 +2252,6 @@ Si depuis l’annexe 5 au PLFSS 2016, il est fait mention des résultats des év
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Par ailleurs, les éléments d’évaluation du rapport du comité d’évaluation de 2011 et de la revue de dépenses de 2015 ne sont pas systématiquement repris dans les fiches par dispositif de l’annexe 5. Ainsi, la fiche relative à l’exemption de l’assiette de CSG pour les compléments parentaux ne fait état d’aucun élément d’évaluation ; le rapport du comité d’évaluation avait pourtant produit une analyse de ses effets redistributifs, qui ne tenait cependant pas compte des changements de comportement liés à l’existence même du dispositif.
 
@@ -2414,7 +2268,6 @@ Or les dispositifs dérogatoires évalués négativement sont rarement révisés
 Outre la présentation incomplète des résultats d’évaluation à l’annexe 5 aux PLFSS annuels, le faible niveau de robustesse des évaluations négatives concourt vraisemblablement à expliquer leur rare prise en compte. En particulier, sur les sept dispositifs supérieurs à 100 M€ évalués négativement par le rapport de 2011, aucun n’avait fait l’objet d’une évaluation par des méthodes statistiques ex post avec contrefactuel.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 117
 
@@ -2434,7 +2287,6 @@ En outre, les erreurs déclaratives des entreprises et de leurs mandataires (exp
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Un ciblage des contrôles sur place qui ne tient pas nécessairement compte des risques liés aux « niches » sociales
 
@@ -2453,7 +2305,6 @@ Afin de favoriser la détection et la régularisation à grande échelle des inc
 [^123]: 123 Les contrôles comptables d’assiette représentaient, en 2016, 62 % du montant total des régularisations, contre 1 % pour les contrôles partiels d’assiette sur pièces. Ces deux types de contrôles se distinguent des actions contre le travail illégal (37 % des régularisations), qui visent davantage la détection d’assiettes non déclarées.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 119
 
@@ -2471,7 +2322,6 @@ Par ailleurs, les procédures de gestion et le dispositif de contrôle interne d
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### III - Clarifier le périmètre des « niches sociales »
 
@@ -2488,7 +2338,6 @@ La multiplicité et l’ampleur des « niches sociales » induisent un décalage
 [^128]: 128 Cas du traitement informatique TDD3 (contrats uniques d’insertion – contrats d’accompagnement dans l’emploi, apprentissage). 129 Pas de contrôle spécifique du traitement par les URSSAF des anomalies liées à l’allègement général dégressif (traitement informatique TD84) et absence de contrôle du traitement des anomalies liées aux jeunes entreprises innovantes (traitement TV65).
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 121
 
@@ -2506,7 +2355,6 @@ Par ailleurs, pour ce qui concerne les allègements proportionnels de cotisation
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En effet, le point de sortie actuel, relativement élevé, des allègements de cotisations maladie et famille peut soulever des interrogations quant à leur efficacité en matière de créations nettes d’emploi et de compétitivité. Si les études portant sur les variations du coût du travail entre 1 et 1,6 fois le SMIC suggèrent généralement un effet positif sur l’emploi133, bien que d’ampleur variable, en revanche, les évaluations portant sur des variations du coût du travail à des niveaux de salaire plus élevés conduisent à des résultats nettement plus contrastés.
 
@@ -2519,7 +2367,6 @@ Sur le plan théorique, si le salaire minimum est fixé à un niveau supérieur 
 [^133]: 133 Pour cet intervalle de rémunération, l’élasticité estimée de l’emploi au coût du travail, soit la variation en pourcentage de l’emploi lorsque le coût du travail augmente de 1 %, oscillerait entre -0,25 et -1,5. Voir L’HORTY, Yannick, MARTIN, Philippe, MAYER, Thierry, Baisses de charges : stop ou encore ?, note du Conseil d’analyse économique n° 49, janvier 2019. 134 TEPP, Les effets du CICE sur l’emploi, les salaires et l’activité des entreprises : approfondissements et extensions pour la période 2013-2015, septembre 2018. 135 LIEPP, Évaluation interdisciplinaire des impacts du CICE en matière d’emplois et de salaires, août 2018.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 123
 
@@ -2565,7 +2412,6 @@ Source : Cour des comptes.
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### B - Encadrer les « niches sociales » en fonction d’une évaluation de leur efficacité
 
@@ -2582,7 +2428,6 @@ Ces évaluations devraient conduire à supprimer ou à fermer l’accès à de n
 [^139]: 139 Soit quatorze dispositifs de plus de 100 M€ en 2017 : prévoyance complémentaire et retraite supplémentaire, déduction forfaitaire spécifique (DFS), titres restaurant, avantages accordés par les comités d’entreprise au titre de leurs activités sociales et culturelles, entreprises implantées dans les départements d’outre-mer, indemnités de rupture du contrat de travail ou de cession forcée des fonctions pour les mandataires sociaux, intéressement, participation, travailleurs occasionnels agricoles, chèque-repas du bénévole, chèques vacances, aide aux créateurs et repreneurs d’entreprise, prise en charge de cotisations des particuliers employeurs par la prestation d’accueil du jeune enfant (PAJE) et taux réduit de taxe sur les salaires pour les départements d’outre-mer.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 125
 
@@ -2598,7 +2443,6 @@ L’avantage procuré par la plupart des dispositifs d’exemptions d’assiette
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 S’agissant des dispositifs d’exonération en fonction du salaire, seuls quelques dispositifs ont fait l’objet d’évaluations robustes (notamment l’aide à domicile employée par une association ou une entreprise auprès de personnes fragiles). Pour les autres, à moins qu’une extinction progressive ne soit programmée (exonérations en faveur des travailleurs occasionnels demandeurs d’emploi - TO-DE - du secteur agricole), la valeur du salaire minimum ou du plafond de la sécurité sociale qui sert de référence au calcul de l’avantage pourrait être gelée à son niveau à fin 2019.
 
@@ -2615,7 +2459,6 @@ La suppression de l’effet d’aubaine supplémentaire apparu lors de l’insta
 [^146]: 146 De manière non limitative, le BTP (certains emplois), le nettoyage, l’aviation marchande, les médias, les visiteurs médicaux, les mannequins et les artistes. Selon l’estimation du ministère chargé de la sécurité sociale, 1,7 million de salariés entreraient dans le champ d’application de la DFS.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 127
 
@@ -2637,7 +2480,6 @@ Le coût des « niches sociales » a fortement augmenté entre 2013 et 2019, sou
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En tout état de cause, la règle de stabilisation du coût des dispositifs dérogatoires à l’assujettissement aux prélèvements sociaux fixée par la LPFP 2014-2019 n’a pas été respectée, y compris dans son interprétation la moins stricte. Le champ d’application incomplet et le caractère moins contraignant de la nouvelle règle définie par la LPFP 2018-2022 risquent de rendre inopérant ce levier d’encadrement.
 
@@ -2656,21 +2498,18 @@ La Cour formule ainsi les recommandations suivantes :
 \7. geler les valeurs de référence du calcul de l’avantage ou du plafond des « niches sociales » supérieures à 100 M€ dont l’efficacité n’a pas été démontrée par une évaluation fondée sur des méthodes statistiques robustes (ministère chargé de la sécurité sociale) ;
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES « NICHES SOCIALES » : DES DISPOSITIFS DYNAMIQUES ET INSUFFISAMMENT ENCADRÉS, UNE RATIONALISATION À ENGAGER 129
 
 \8. fiabiliser l’application des allègements généraux de cotisations par les entreprises en généralisant les contrôles automatisés de cohérence des montants d’exonération déclarés au titre de l’ensemble des salariés (au regard de la somme des montants déclarés par salarié) comme de chacun d’eux (au regard des données individuelles de rémunération et de durée du travail) (ACOSS).
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Deuxième partie
 
 ## Les revenus de remplacement versés par la sécurité sociale : une soutenabilité et une équité à mieux assurer
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES REVENUS DE REMPLACEMENT VERSÉS PAR LA SÉCURITÉ SOCIALE : UNE SOUTENABILITÉ ET UNE ÉQUITÉ À MIEUX ASSURER 133
 
@@ -2688,7 +2527,6 @@ En premier lieu, un nombre significatif d’assurés bénéficient de ces revenu
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En deuxième lieu, le coût de ces dispositifs apparaît particulièrement dynamique sur la période récente, avec un rythme de progression annuelle moyen de près de 4 % entre 2013 et 2017 pour les indemnités journalières et de 5 % entre 2011 et 2017 pour les pensions d’invalidité. De même, le coût de certains dispositifs de départ anticipé en retraite s’est fortement accru, à l’image des départs anticipés pour carrière longue, dont le coût est passé de 1,6 à 6 Md€ entre 2012 et 2016.
 
@@ -2703,7 +2541,6 @@ En troisième lieu, les dispositifs de revenus de remplacement ici examinés se 
 En dernier lieu, les revenus de remplacement sont attribués, calculés et servis dans le cadre de processus de gestion lourds, partiellement dématérialisés et propices à des erreurs en faveur ou au détriment des assurés et à un allongement injustifié de la durée de versement de tout ou partie du montant des prestations. Au-delà d’une nécessaire réflexion sur l’adaptation de ces dispositifs à leur
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES REVENUS DE REMPLACEMENT VERSÉS PAR LA SÉCURITÉ SOCIALE : UNE SOUTENABILITÉ ET UNE ÉQUITÉ À MIEUX ASSURER 135
 
@@ -2720,7 +2557,6 @@ Par ailleurs, l’enjeu de soutenabilité des dépenses de retraite invite à st
 Enfin, l’ampleur des pertes financières que subit l’assurance maladie - du fait d’irrégularités affectant les prestations versées et d’une coordination insuffisante de ses composantes administrative et médicale - appelle une mise à niveau de ses systèmes d’information et procédures de gestion ainsi que des vérifications automatisées systématiques de la cohérence des informations déclarées par les assurés et les employeurs.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre III
 
@@ -2733,7 +2569,6 @@ Enfin, l’ampleur des pertes financières que subit l’assurance maladie - du 
 ## des arrêts de travail
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 139
 
@@ -2751,7 +2586,6 @@ Les dépenses d’indemnités journalières pour maladie sont très dynamiques, 
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### I - Une forte dynamique des dépenses
 
@@ -2768,7 +2602,6 @@ Depuis 2013, les dépenses d’indemnisation des arrêts maladie des régimes de
 [^149]: 149 La dépense courante de santé regroupe les dépenses hors investissement des financeurs publics et privés pour la fonction santé. 150 Les données détaillées du présent chapitre s’appuient sur des extractions du SNDS (système national des données de santé), France entière. 151 Ces données intègrent l’incidence de la sous-déclaration des accidents du travail et, plus encore des maladies professionnelles, qui minorent les dépenses d’indemnités journalières AT-MP et majorent celles pour maladie.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 141
 
@@ -2784,7 +2617,6 @@ Les dépenses d’indemnités journalières pour maladie du régime général so
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Une hausse des dépenses également plus rapide que celle de la masse salariale
 
@@ -2797,7 +2629,6 @@ Source : Cour des comptes, d’après des données de l’Insee, de la DSS et de
 De même, les dépenses d’indemnités journalières pour maladie augmentent plus vite que la masse salariale totale du secteur privé (+2,3 % en moyenne annuelle), sur laquelle étaient assises 61,7 % des ressources du régime général en 2017 (cotisations sociales, CSG sur les revenus d’activité d’origine salariale). Toutes choses égales par ailleurs, la hausse des dépenses liées aux arrêts de travail pour maladie contribue de ce fait à détériorer le solde de l’assurance maladie et à retarder son retour à l’équilibre financier.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 143
 
@@ -2823,7 +2654,6 @@ Comme le montre le graphique ci-après, la part des arrêts les plus courts (moi
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Graphique n° 10 : nombre d’arrêts et dépenses d’indemnisation en fonction de la durée des arrêts maladie (2011 et 2017)
 
@@ -2842,7 +2672,6 @@ Par ailleurs, la hausse globale du nombre et de la durée des arrêts de travail
 Sous l’effet notamment du report de l’âge légal de départ à la retraite par la réforme de 2010, les taux d’emploi des actifs sont passés entre 2011 et 2017 de 63,9 % à 72,4 % pour les 55-59 ans et de 18,6 % à 29,2 % pour les 60-64 ans.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 145
 
@@ -2886,7 +2715,6 @@ De plus, les indemnités versées aux assurés affectés par une pathologie chro
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Une fréquence hétérogène des arrêts selon le secteur d’activité
 
@@ -2897,7 +2725,6 @@ La fréquence des arrêts de travail diffère nettement selon le secteur d’act
 Lecture : en 2016, les salariés du secteur de la santé humaine et de l’action sociale ont en moyenne été arrêtés pendant près de 20 jours pour maladie. Source : Cour des comptes, d’après des données de la CNAM.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 147
 
@@ -2905,10 +2732,8 @@ Pour une part, la corrélation qui peut être observée sur le graphique précé
 
 Dans le sens de cette observation, les pathologies susceptibles d’être activées ou renforcées par les conditions de travail des salariés tiennent une place élevée, voire croissante, dans l’ensemble des dépenses d’indemnités journalières. En 2016, les maladies psychiatriques et traitements psychotropes ont ainsi été à l’origine de 22,9 % de ces dépenses159.
 
-###### Tableau n° 19 : ventilation estimée des dépenses d’indemnités journalières maladie et AT-MP par groupes de pathologies (2012 et 2016)
-
 <!-- tableau id=p147-t354 pages=147 -->
-Tableau n° 19 : ventilation estimée des dépenses d’indemnités journalières maladie et AT-MP par groupes de pathologies (2012 et 2016)
+- **Titre** : Tableau n° 19 : ventilation estimée des dépenses d’indemnités journalières maladie et AT-MP par groupes de pathologies (2012 et 2016)
 
 |  | 2012 | 2016 |
 | --- | --- | --- |
@@ -2925,9 +2750,9 @@ Tableau n° 19 : ventilation estimée des dépenses d’indemnités journalière
 | › Autres pathologies161 | 4,3 % | 4,3 % |
 | › Pathologies non identifiées | 15,3 % | 16,7 % |
 | Total | 100,0 % | 100,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le rapport charges et produits 2018 de la CNAM.
+- **Source** : Cour des comptes, d’après le rapport charges et produits 2018 de la CNAM.
+<!-- /tableau -->
 
 ##### 3 - Des disparités territoriales des arrêts en partie inexpliquées
 
@@ -2937,7 +2762,6 @@ Les indemnités journalières se caractérisent aussi par des disparités territ
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Carte n° 1 : nombre de journées d’arrêts maladie par personne active (2015)
 
@@ -2950,7 +2774,6 @@ En 2015, dernière année pour laquelle les données de population active sont d
 Les limites fonctionnelles des processus et outils de gestion des indemnités journalières accentuent les lourdeurs inhérentes à une réglementation complexe et conduisent l’assurance maladie à verser un montant important de dépenses injustifiées. Pour leur part, les instruments de régulation du volume des arrêts de travail et de la pertinence des prescriptions n’atténuent qu’à la marge la croissance rapide des dépenses.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 149
 
@@ -2968,12 +2791,9 @@ L’assurance maladie applique de son propre chef des mesures de simplification 
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
-
-###### Tableau n° 20 : attribution et montant des indemnités journalières
 
 <!-- tableau id=p150-t199 pages=150 -->
-Tableau n° 20 : attribution et montant des indemnités journalières
+- **Titre** : Tableau n° 20 : attribution et montant des indemnités journalières
 
 |  |  | Maladie |  | Maternité |  | AT-MP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2981,12 +2801,11 @@ Tableau n° 20 : attribution et montant des indemnités journalières
 | › Base de calcul de l’indemnité | Salaire brut des 3 mois précédant l’arrêt ou des 12 mois si activité discontinue |  |  |  | Salaire brut du mois précédant l’arrêt |  |
 | ›› Mode de calcul de l’indemnité | 50 % du salaire brut plafonné à 1,8 SMIC (66,6 % si au moins 3 enfants à charge) |  | Salaire journalier de base dans la limite du plafond de la SS -21 % Application pendant toute la durée de l’interruption (y compris samedis, dimanches et jours fériés) |  | 28 premiers jours : 60 % du salaire journalier de base plafonné à 337,97 € -21 % Jours suivants : 80 % du salaire journalier de base plafonné -21 % |  |
 | ›› Montant maximal journalier (2019) | 45,01 € (60,02 € si au moins 3 enfants à charge) |  | Minimum : 9,53 € Maximum : 87,71 € |  | 0,834 % du plafond annuel de la SS : 202,78 € pour les 28 premiers jours 270,38 € pour les jours suivants |  |
+
+- **Source** : Cour des comptes.
 <!-- /tableau -->
 
-Source : Cour des comptes.
-
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 151
 
@@ -3008,7 +2827,6 @@ La loi du 19 janvier 1978, dite de mensualisation, impose aux employeurs de vers
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Pour bénéficier de cette indemnisation, le salarié doit justifier d’une
 
@@ -3025,7 +2843,6 @@ Le processus administratif et médical des indemnités journalières présente d
 Ces faiblesses pèsent sur les coûts de gestion des indemnités journalières par les services administratifs de l’assurance maladie. Surtout, des erreurs interviennent dans l’attribution et le calcul des indemnités journalières et la durée de versement de certaines indemnités est anormalement élevée, du fait de pratiques de gestion sous-optimales. Pour 2018, la Cour, à partir de données communiquées par la CNAM, évalue le montant agrégé des dépenses injustifiées ou potentiellement évitables à près de 0,8 Md€ par an, dont 300 M€ au titre des erreurs dans l’attribution
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 153
 
@@ -3047,7 +2864,6 @@ Ainsi, le délai moyen de paiement de la première indemnité maladie non subrog
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En 2012, la Cour avait recommandé de développer la subrogation166, qui ne concernait en 2010 qu’un tiers des indemnités payées pour la maladie. Bien que le délai moyen de règlement aux employeurs des indemnités subrogées ait été divisé de plus de moitié (17,5 jours en 2017, contre 42 jours en 2013), la subrogation stagne : en 2016, elle concernait seulement 33,6 % des indemnités maladie (soit 2,6 Md€ ou 37 % de leur montant), 23,7 % des indemnités AT-MP (soit 742 M€) et 28,4 % des indemnités maternité (soit 920 M€). À défaut d’un engagement de l’assurance maladie sur les délais de remboursement, la plupart des employeurs sont réticents à faire l’avance du règlement des indemnités.
 
@@ -3062,7 +2878,6 @@ Bien qu’en progrès, la dématérialisation des avis d’arrêt de travail est
 [^166]: 166 La subrogation consiste en le maintien par l’employeur, pendant la durée de l’arrêt de travail, de tout ou partie du salaire, pour un montant au moins égal à celui des indemnités journalières, ce qui assure la continuité des ressources du salarié. L’assurance maladie verse alors à l’employeur les indemnités dues au salarié. L’employeur est subrogé de plein droit lorsqu’une disposition réglementaire (Alsace Moselle) ou conventionnelle le prévoit ; à défaut le salarié doit donner son accord. 167 Par la voie d’une déclaration événementielle intervenant dans un délai de cinq jours suivant la réception de l’avis d’arrêt de travail.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 155
 
@@ -3080,7 +2895,6 @@ La dématérialisation encore largement inachevée de la liquidation des prestat
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 3 - De fréquentes erreurs dans l’attribution et le calcul des prestations, généralement au détriment de l’assurance maladie
 
@@ -3095,7 +2909,6 @@ Pour leur part, les anomalies susceptibles d’affecter les décisions du servic
 [^169]: 169 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2018, La Documentation française, mai 2019, 63 p., disponible sur www.ccomptes.fr. 170 Ces données correspondent à la valeur centrale de celles comprises, avec un degré d’assurance au plan statistique de 95 %, entre 10 % et 14 % pour la fréquence des erreurs de liquidation et de 434 M€ et 609 M€ pour le montant des erreurs.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 157
 
@@ -3121,7 +2934,6 @@ Ainsi, l’indemnisation continue d’un arrêt de travail est plafonnée à 180
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En 2018, la durée moyenne des temps partiels thérapeutiques (TPT) s’élevait à quatre mois. Cependant, 2 831 TPT accordés dépassaient 12 mois. Ce dispositif, qui peut conduire à majorer d’un an le délai maximal de trois ans pendant lequel l’indemnité journalière est maintenue172, appelle une surveillance particulière. De fait, il crée un droit à l’ouverture d’un arrêt de longue durée, au titre d’une ALD, lorsque l’assuré est placé en TPT au moment où il dépasse 180 jours d’arrêt de travail. Cette situation, qui concernait 10 % des TPT en 2018, donne lieu depuis 2019 à une procédure de signalement avant que la durée du TPT n’atteigne 180 jours. Elle devrait permettre de réduire fortement le nombre de TPT de longue durée injustifiés.
 
@@ -3136,7 +2948,6 @@ Enfin, alors que l'indemnisation des assurés hors ALD est limitée dans le cas 
 [^172]: 172 Article R. 323-3 du code de la sécurité sociale. 173 Article L. 315-2.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 159
 
@@ -3156,7 +2967,6 @@ Les CPAM peuvent détecter le cumul injustifié d’indemnités journalières et
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 S’agissant des assurés cumulant une retraite et un emploi, le service médical de l’assurance maladie ne reçoit pas les informations utiles de la CNAV pour cibler les contrôles, vérifier que les arrêts de travail sont justifiés et s’assurer que les assurés concernés demeurent aptes au travail.
 
@@ -3177,7 +2987,6 @@ Le service médical de l’assurance maladie remet en cause l’arrêt de travai
 [^175]: 175 Selon l'audit de 2015 précité, quelque 290 000 chômeurs avaient présenté en 2014 au moins un arrêt de travail, pour une durée moyenne de 35 jours et un montant d'indemnités journalières de 260 M€. Ces données ne sont pas suivies. 176 Les assurés en arrêt de travail sont par ailleurs soumis à des contrôles que peuvent déclencher les employeurs à leur domicile. En 2016, 150 000 contre-visites ont été effectuées à l’initiative de l’employeur, soit l’équivalent de 2 % des arrêts de l’année. Seule la moitié de ces contre-visites a abouti. Dans les autres cas, l’absence du salarié, compte tenu notamment de l’autorisation de sorties libres par le médecin, ou le refus du salarié de participer à l’entretien de contrôle, ont rendu ce dernier inopérant.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 161
 
@@ -3197,7 +3006,6 @@ Les principaux motifs des fraudes et fautes aux indemnités journalières sont, 
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Une gradation d’actions à l’égard des « gros prescripteurs » d’arrêts de travail dont les effets restent limités
 
@@ -3216,7 +3024,6 @@ Pour les médecins qui dépassent la moyenne régionale de prescription, le serv
 [^177]: 177 Qui délivrent aux médecins une information structurée sur les évolutions réglementaires et les objectifs conventionnels et de gestion de l’assurance maladie. 178 Ces emplois ont été créés respectivement en 2015 et 2018. Ils visent à permettre aux médecins conseils de concentrer leur action sur des tâches à plus forte valeur ajoutée.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 163
 
@@ -3232,21 +3039,18 @@ Selon la CNAM, la campagne 2016-2017 d’actions du service médical auprès des
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
-
-###### Tableau n° 21 : économies permises182 par les MSO et MSAP (en M€)
 
 <!-- tableau id=p164-t194 pages=164 -->
-Tableau n° 21 : économies permises182 par les MSO et MSAP (en M€)
+- **Titre** : Tableau n° 21 : économies permises182 par les MSO et MSAP (en M€)
 
 |  | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 |
 | --- | --- | --- | --- | --- |
 | Nombre de médecins concernés | 375 | 512 | 433 | 86 |
 | Économies réalisées | 49,1 M€ | 72,1 M€ | 56,4 M€ | 13,1 M€ |
 | Montant moyen par médecin et par mois | 8 186 € | 8 804 € | 7 672 € | 8 519 € |
-<!-- /tableau -->
 
-Source : CNAM.
+- **Source** : CNAM.
+<!-- /tableau -->
 
 À partir de cette année, l’assurance maladie entend renforcer les contrôles portant sur la pertinence des prescriptions, en visant à ce titre les arrêts de plus de 180 jours relatifs à des pathologies dont la recommandation cible est inférieure à ce seuil. Si les arrêts de courte durée forment une part limitée des dépenses, leur contrôle constitue néanmoins un enjeu important : la succession d’arrêts courts, mais répétitifs, aboutit en pratique à des arrêts de longue durée.
 
@@ -3261,7 +3065,6 @@ Les arrêts de travail sont une source de désorganisation du travail dans les e
 [^182]: 182 Les économies réalisées sont estimées en calculant la différence entre le nombre d’indemnités théoriquement prescrit (nombre d’indemnités calculé si le rapport du volume d’indemnités prescrit entre les médecins ciblés et les médecins non ciblés était resté le même) et le nombre d’indemnités réellement observé.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 165
 
@@ -3285,7 +3088,6 @@ L’instauration d’une nouvelle incitation financière, au-delà des couvertur
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 À titre d’illustration, un report sur les employeurs de 20 % du coût de l’indemnisation des arrêts de moins de six mois (pour lesquels les indemnités versées à des assurés en ALD représentent uniquement 20 % du montant total des indemnités correspondantes), procurerait à l’assurance maladie une économie de 0,8 Md€, qui pourrait être compensée par une baisse des cotisations dont sont redevables les entreprises.
 
@@ -3302,7 +3104,6 @@ L’instauration d’un jour de carence d’ordre public adresserait aux salari�
 [^184]: 184 En application de l’article L. 2251-1 du code du travail, le caractère d’ordre public peut en effet interdire pour les salariés du secteur privé la prise en charge de cette journée par une mesure conventionnelle. 185 Après avoir été mis en place en 2012, puis retiré en 2014, un délai de carence d’une journée pour les fonctionnaires (de l’État, territoriaux et hospitaliers) a été restauré par la loi de finances pour 2018. Avant prise en compte de ses effets éventuels sur la durée des arrêts de travail, l’économie liée à cette mesure est estimée à 270 M€ pour 2018. 186 À nombre inchangé de jours d’arrêt, cette mesure se traduirait en effet par une économie de 240 M€ de prestations d’indemnités journalières, mais une perte de 350 M€ de cotisations patronales (au titre de la maladie et des autres risques sociaux).
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 167
 
@@ -3324,7 +3125,6 @@ L’instauration par la loi du 24 juillet 2019 relative à l’organisation et �
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Eu égard à l’effet dissuasif insuffisant des dispositifs de MSO et de MSAP en vigueur, le dépassement sans justification suffisante de la durée d’arrêt prévue par les fiches repères devrait par ailleurs conduire l’assurance maladie à réduire la rémunération sur objectif de santé publique versée au praticien sur-prescripteur.
 
@@ -3345,7 +3145,6 @@ Pour les arrêts longs, l’organisation du retour au travail est la condition m
 [^187]: 187 Selon les données de l’enquête IRDES, « Quel est l’impact de la survenue d’un accident du travail sur la santé et le parcours professionnel ? » publiée en 2015, l’employabilité des individus diminue fortement au-delà de la deuxième année d’arrêt de travail lié à un choc de santé (maladie ou accident). Cette difficulté est plus intense pour les femmes et s’accentue pour les deux sexes avec l’âge.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 169
 
@@ -3367,7 +3166,6 @@ Aux Pays-Bas, devant la hausse des arrêts de travail utilisés comme une altern
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### C - Poursuivre la réduction des délais et des dépenses injustifiées ou évitables
 
@@ -3382,7 +3180,6 @@ De manière générale, la COG 2018-2022 prévoit d’utiliser systématiquement
 [^189]: 189 Les CPAM appliquent parfois à tort une période de référence de trois mois ou des critères variables d’appréciation du caractère discontinu ou irrégulier du travail.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 171
 
@@ -3402,7 +3199,6 @@ Sous l’effet de la hausse rapide du nombre et, plus encore, de la durée des a
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Des efforts convergents des médecins prescripteurs, des employeurs de salariés, des salariés et de l’assurance maladie elle-même sont indispensables pour ralentir la hausse des dépenses tout en répondant aux besoins des assurés.
 
@@ -3419,7 +3215,6 @@ La Cour formule ainsi les recommandations suivantes :
 \12. mettre en œuvre un accompagnement plus individualisé dès le premier trimestre d’arrêt pour favoriser le retour au travail, dans tous les cas où un risque d’éloignement durable de l’emploi peut être identifié (ministère chargé de la sécurité sociale, CNAM) ;
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE, UNE NÉCESSAIRE MAÎTRISE DES ARRÊTS DE TRAVAIL 173
 
@@ -3430,7 +3225,6 @@ LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE
 - en exploitant les données déclarées dans la DSN afin de mieux assurer les conditions d’ouverture des droits à indemnisation, la cohérence de ces derniers avec les bases salariales des cotisations déclarées et l’exactitude du calcul des indemnités (ministère chargé de la sécurité sociale, CNAM).
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre IV
 
@@ -3443,7 +3237,6 @@ LES INDEMNITÉS JOURNALIÈRES : DES DÉPENSES CROISSANTES POUR LE RISQUE MALADIE
 ## renforcé des assurés
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 177
 
@@ -3465,7 +3258,6 @@ L’éclatement de la prise en charge du risque d’invalidité entre plusieurs 
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### I - Une prise en charge de l’invalidité marquée par des incohérences
 
@@ -3484,7 +3276,6 @@ La prise en charge de l’invalidité a d’abord été créée pour les agents 
 [^193]: 193 Le premier secours viager fut institué en France pour les marins du roi (1673), avant de s’imposer à l’État pour ses fonctionnaires et autres militaires (1790). 194 L’incapacité partielle et temporaire relève de la branche maladie. 195 Article L. 29 du code des pensions civiles et militaires de retraite.
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 179
 
@@ -3502,7 +3293,6 @@ La prise en charge du risque d’invalidité présente ainsi de fortes disparit�
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Une place significative de l’invalidité dans la protection sociale
 
@@ -3512,10 +3302,8 @@ Tous régimes de base de sécurité sociale confondus, le nombre d’assurés n�
 
 Pour 2017, les dépenses de prestations de l’ensemble des régimes de base avant l’âge légal de la retraite peuvent être estimées à 7,4 Md€ (10 Md€ couvertures complémentaires comprises200). En tenant également compte des pensions servies au-delà de l’âge légal de la retraite, elles dépassaient 11 Md€ pour les régimes de base201 et plus de 13,5 Md€ avec les couvertures complémentaires, soit l’équivalent de 0,6 % du PIB.
 
-###### Tableau n° 22 : répartition des bénéficiaires d’une pension d’invalidité selon leur régime de sécurité sociale (2017)
-
 <!-- tableau id=p180-t431 pages=180 -->
-Tableau n° 22 : répartition des bénéficiaires d’une pension d’invalidité selon leur régime de sécurité sociale (2017)
+- **Titre** : Tableau n° 22 : répartition des bénéficiaires d’une pension d’invalidité selon leur régime de sécurité sociale (2017)
 
 |  | Bénéficiaires (en milliers) | En % | Montant mensuel moyen (en €) | Dépenses annuelles (en M€) | En % |
 | --- | --- | --- | --- | --- | --- |
@@ -3533,7 +3321,6 @@ Tableau n° 22 : répartition des bénéficiaires d’une pension d’invalidit�
 [^199]: 199 Éditions annuelles « Les retraités et les retraites ». Afin de comparer les régimes d’invalidité, la DREES isole les pensions servies jusqu'à l'âge légal de la retraite. Fin 2016, 170 000 fonctionnaires percevaient une pension au-delà de l'âge légal. 200 DREES, « La complémentaire santé, édition 2019 ». Les données portent sur 2016. 201 Y compris SNCF et RATP. Le nombre de fonctionnaires civils de l’État indemnisés après l’âge légal a baissé de 140 000 fin 2011 à 100 000 fin 2017.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 181
 
@@ -3551,7 +3338,6 @@ Sur le champ des régimes alignés de retraite de base (régimes général et ag
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### B - Une indemnisation des salariés à des niveaux hétérogènes et mal connus
 
@@ -3570,7 +3356,6 @@ Selon l’estimation de la Cour, la mise en invalidité concernait en 2018 dans 
 [^204]: 204 « Tout être humain qui, en raison de son âge, de son état physique ou mental, de la situation économique, se trouve dans l'incapacité de travailler, a le droit d'obtenir de la collectivité des moyens convenables d'existence » (préambule de la Constitution du 27 octobre 1946). 205 600 heures de travail salarié ou des cotisations équivalentes à celles dues pour 2 030 SMIC horaires. 206 Selon l’article L. 341-1 du code de la sécurité sociale, il s’agit de la « rémunération normale perçue dans la même région par des travailleurs de la même catégorie, dans la profession qu'il exerçait avant la date de l'interruption de travail suivie d'invalidité ou la date de la constatation médicale de l'invalidité si celle-ci résulte de l'usure prématurée de l'organisme ».
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 183
 
@@ -3578,10 +3363,8 @@ indemnités journalières, et, dans les autres cas, au cours de leur versement l
 
 Une fois reconnu invalide, l'assuré est classé, en fonction de sa distance à l'emploi, dans une catégorie qui détermine son niveau (taux) d’indemnisation. Sa pension est le produit du taux d'indemnisation par la moyenne des salaires annuels perçus au cours de ses 10 meilleures années civiles d’activité. Ces salaires sont limités au plafond de la sécurité sociale et revalorisés annuellement comme les pensions en fonction de l’inflation observée. La pension est encadrée par un minimum et un maximum. Elle est réduite, voire supprimée, en cas de cumul avec d’autres revenus208.
 
-###### Tableau n° 23 : les catégories d'invalidité au régime général
-
 <!-- tableau id=p183-t361 pages=183 -->
-Tableau n° 23 : les catégories d'invalidité au régime général
+- **Titre** : Tableau n° 23 : les catégories d'invalidité au régime général
 
 | Catégorie | Effectifs (en | Dépenses annuelles | Critères | Taux d’ indem- | Minimum/ maximum | Montant mensuel | Part des invalides | Var. moyenne annuelle des |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3593,15 +3376,14 @@ Tableau n° 23 : les catégories d'invalidité au régime général
 | 2e | 497,7 | 4,9 Md€ | Incapacité à exercer une profession quelconque | 50 % | 289,9 € / 1 688,5 € | 813 € | 73 % | \+1,4 % |
 | 3e | 13,3 | 0,3 Md€ | Incapacité à exercer une profession quelconque et obligation de recourir à une tierce personne pour réaliser les actes de la vie ordinaire | 50 % + une majoration pour tierce personne (1 121,92 € en 2019) | 1 411,82 € / 2 810,43 € | 1 801 € | 2 % | -2,8 % |
 | Total | 677 | 6,2 Md€ |  |  |  | 761 € | 100 % | \+1,8 % |
-<!-- /tableau -->
 
-Champ : effectifs et montants moyens au 31 décembre 2018. Source : CNAM et direction de la sécurité sociale.
+- **Champ** : effectifs et montants moyens au 31 décembre 2018. Source : CNAM et direction de la sécurité sociale.
+<!-- /tableau -->
 
 [^207]: 207 La stabilisation correspond à une situation médicale insusceptible d'évolution. 208 En particulier les revenus professionnels. La pension peut être cumulée dans les mêmes conditions avec des allocations chômage (selon la chronologie des indemnisations et périodes d’emploi, la réduction peut porter sur l’allocation chômage), des rentes AT-MP et pensions d’autres régimes, ainsi que des indemnités journalières (à la condition qu’elles indemnisent une affection non stabilisée et non liée de ce fait à l’invalidité). En revanche, la pension n’est pas réduite en cas de bénéfice de l’AAH.
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Une couverture complémentaire des salariés limitée à certains d’entre eux
 
@@ -3618,7 +3400,6 @@ Les revenus des titulaires de pensions d’invalidité versées par les régimes
 [^209]: 209 La convention collective nationale de retraite et de prévoyance des cadres (1947) prévoit une couverture complémentaire obligatoire des cadres en matière d’invalidité-décès, financée par une cotisation obligatoire de 1,5 % sur la tranche A des salaires. 210 La représentation d’ensemble la plus récente de la couverture complémentaire des risques invalidité et décès procède d’une enquête ancienne de la DREES (2009). 211 Haut conseil pour l'avenir de l'assurance maladie, rapport sur les prestations en espèces de l’assurance maladie, février 2008.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 185
 
@@ -3632,7 +3413,6 @@ Initialement aligné sur celui du minimum vieillesse, le montant du plafond de r
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’attrition sur longue période de l’ASI traduit notamment l’évolution plus lente de son plafond de ressources, indexé sur les prix, que celle des salaires des pensionnés pris en compte pour calculer les pensions qu’elle vient compléter. Contrairement aux autres minima sociaux, le niveau et l’évolution dans le temps du non-recours à l’ASI, assujettie à une récupération sur successions221, ne sont pas suivis.
 
@@ -3651,7 +3431,6 @@ Ainsi, des pensions d’invalidité peuvent être versées à des assurés ayant
 [^221]: 221 En 2017, 504 000 € ont été récupérés, soit moins de 0,25 % des sommes versées. 222 Pour les hommes, l’industrie manufacturière, la construction, l’hébergement, la restauration et le commerce représentaient la moitié des nouveaux bénéficiaires de pensions d’invalidité après 50 ans, contre 41 % des actifs occupés du même âge. Pour les femmes, les activités scientifiques et techniques (dont le nettoyage) représentaient 15 % des nouvelles bénéficiaires de pensions d’invalidité après 50 ans, contre 8 % des actives occupées du même âge (source : CNAV sur données 2016). 223 La sous-déclaration des sinistres professionnels, qui concerne pour l’essentiel les maladies professionnelles, donne lieu à un transfert de la branche AT-MP à la branche maladie, fixé par la LFSS annuelle (1 Md€ depuis 2015). Il compense les dépenses de soins et d’indemnités journalières induites, mais pas les pensions d’invalidité.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 187
 
@@ -3671,7 +3450,6 @@ La plupart des pays de l’OCDE ont conservé une définition de l’invalidité
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En France, l’invalidité et le handicap relèvent de définitions et de politiques distinctes. La prise en charge du handicap, à travers notamment l’allocation aux adultes handicapés (AAH), relève de la solidarité financée par le budget de l’État, tandis que la pension d’invalidité est une prestation de sécurité sociale à caractère contributif : la pension servie, contrepartie des cotisations versées, dépend des rémunérations perçues.
 
@@ -3686,7 +3464,6 @@ Dans le domaine du handicap, plusieurs prestations visent des objets similaires,
 [^226]: 226 Dans la fonction publique, elle est de 1 183,73 € par mois, accordée pour cinq ans. 227 La PCH prend en compte la nature et l’importance des besoins de compensation au regard du projet de vie. Attribuée sans condition de ressources, son taux de prise en charge de chaque dépense varie selon les ressources de l’intéressé.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 189
 
@@ -3704,7 +3481,6 @@ L’AAH est une allocation différentielle financée par l’état qui procure u
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Pensions d’invalidité et AAH ont des finalités différentes et prennent en charge des populations en grande partie distinctes. Ainsi, l’invalidité suppose une activité professionnelle préalable, ce qui n’est pas le cas de l’indemnisation du handicap. En outre, les pensions d’invalidité procurent en moyenne un revenu de remplacement plus élevé que l’AAH233. Enfin, l’invalidité se concentre sur des personnes proches de la retraite.
 
@@ -3719,7 +3495,6 @@ Cette mesure répondrait à un triple objectif : unifier les minima sociaux lié
 [^233]: 233 Les montants moyens d’invalidité servis (hors ASI ou couvertures complémentaires) sont plus élevés que les montants moyens d’AAH (800 € en moyenne pour les pensions de 2e catégorie qui représentent les 3/4 des pensions d’invalidité, contre 648 € en moyenne en 2017 pour l’AAH et 775 € pour ceux qui bénéficient de ses compléments). 234 À partir des données de la CNAF. 235 Rapports IGAS/IGF de 1998, IGF de 2003, Cour des comptes en dernier lieu dans un référé sur les minima sociaux adressé au Premier ministre le 21 septembre 2015.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 191
 
@@ -3741,7 +3516,6 @@ Compte tenu de son coût pour les finances publiques, un éventuel remplacement 
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### II - Gérer plus activement le risque d’invalidité
 
@@ -3754,7 +3528,6 @@ De fait, malgré les enjeux humains et financiers liés au risque d’invalidit�
 [^238]: 238 PQE « Invalidité et dispositifs gérés par la CNSA - handicap, dépendance ». 239 Objectif n° 1 : assurer un niveau de vie adapté aux personnes invalides ; indicateur : nombre et titulaires de pensions d’invalidité complétées par l’ASI. 240 Proposition de rendez-vous lors de la mise en invalidité sur décision du service médical, dématérialisation de la déclaration périodique de revenus professionnels et vérification des déclarations de revenus professionnels à partir des données de la DSN.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 193
 
@@ -3794,7 +3567,6 @@ Composée en majorité et de manière croissante de femmes242, la population des
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’état de santé des pensionnés est fragile. Au régime général, l'écart d’espérance de vie à 62 ans entre les personnes ayant bénéficié d’une pension d’invalidité et les autres retraités atteignait, en 2017, 6,1 ans pour les hommes et 4,4 ans pour les femmes244. Les pathologies à l'origine de l’invalidité suivent l'épidémiologie : troubles de la santé mentale (25,8 % en 2018), maladies du système ostéo-articulaire (29,6 %) et tumeurs malignes (11,9 %). Les personnes invalides souffrent souvent de plusieurs pathologies : dans les fonctions publiques territoriale et hospitalière, elles avaient en moyenne, en 2016, 2,2 infirmités au moment de la liquidation de leur pension.
 
@@ -3802,26 +3574,23 @@ L’état de santé des pensionnés est fragile. Au régime général, l'écart 
 
 En décembre 2018, le régime général versait une pension d’invalidité à près de 677 500 assurés sociaux, pour un montant annuel de 6,2 Md€, soit 80 % environ des pensionnés et des dépenses de pensions d’invalidité servies avant l’âge légal de départ à la retraite par l’ensemble des régimes de base de sécurité sociale.
 
-###### Tableau n° 24 : pensions d’invalidité du régime général (2011-2018)
-
 <!-- tableau id=p194-t442 pages=194 -->
-Tableau n° 24 : pensions d’invalidité du régime général (2011-2018)
+- **Titre** : Tableau n° 24 : pensions d’invalidité du régime général (2011-2018)
 
 |  | 2011 | 2018 | Var. annuelle moyenne | Var. annuelle moyenne (€ constants) |
 | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires | 549 321 | 677 491 | \+3,0 % | - |
 | Pension mensuelle moyenne (en € courants) | 695 | 761 | \+1,3 % | \+0,4 % |
 | Dépenses annuelles (en M€ courants) | 4 478 | 6 244 | \+4,9 % | \+3,9 % |
-<!-- /tableau -->
 
-Champ : bénéficiaires et pensions moyennes au 31 décembre N. Pensions de droit direct de catégories 1 à 3, y compris majorations pour tierce personne (MTP) et hors allocations supplémentaires d’invalidité (ASI). Source : Cour des comptes d’après des données de la CNAM.
+- **Champ** : bénéficiaires et pensions moyennes au 31 décembre N. Pensions de droit direct de catégories 1 à 3, y compris majorations pour tierce personne (MTP) et hors allocations supplémentaires d’invalidité (ASI). Source : Cour des comptes d’après des données de la CNAM.
+<!-- /tableau -->
 
 Sur la période 2011-2018, les dépenses de pensions d’invalidité au régime général se sont accrues de 4,9 % par an en moyenne, soit 3 points de plus que l’évolution moyenne de l’ONDAM, auquel elles ne sont pas intégrées. Les montants moyens de pension ont augmenté de manière plus modérée, de 0,4 point de plus que l’inflation en moyenne.
 
 [^244]: 244 CNAV.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 195
 
@@ -3839,7 +3608,6 @@ Le ministère chargé de la sécurité sociale et la CNAM effectuent des prévis
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### B - Prévenir la désinsertion professionnelle et sociale
 
@@ -3854,7 +3622,6 @@ La COG de la branche maladie avec l’État pour 2018-2022 n’a pas formalisé 
 [^248]: 248 Article R. 341-1 du code de la sécurité sociale.
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 197
 
@@ -3866,7 +3633,6 @@ Enfin, au vu de la fréquente réitération de demandes251 par les titulaires de
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Mieux accompagner financièrement les reprises d’emploi
 
@@ -3881,7 +3647,6 @@ Compte tenu de l’effet de seuil lié à la référence au salaire trimestriel 
 [^252]: 252 Source CNAM. En 2016, les invalides en emploi représentaient respectivement 14 % et 4 % des titulaires de pensions de 2ème et 3ème catégories. 253 Décision de la chambre sociale de la Cour de cassation du 22 février 2005. 254 Selon la DREES, +4,8 %, net de l’inflation, pour une personne seule entre 1990 et 2016, contre +11,2 % pour le RMI-RSA, +22 % pour le minimum vieillesse et +23 % pour l’AAH. 255 Pour leur part, les travailleurs indépendants peuvent cumuler jusqu’à 120 % de leurs revenus avant la mise en invalidité.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 199
 
@@ -3901,7 +3666,6 @@ Dans tous les cas, les règles de cumul de la pension d’invalidité versée pa
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Afin que toute reprise d’activité professionnelle se traduise effectivement par un supplément de ressources pour l’assuré, le montant de la pension devrait être réduit de manière plus progressive à mesure de la hausse des revenus professionnels, en lissant ainsi l’actuel effet de seuil. Cette évolution rendrait les règles de cumul plus équitables et propices à des reprises d’emploi ponctuelles ou à temps partiel par des assurés en situation de fragilité. Afin d’en assurer la neutralité sur le plan financier, elle devrait s’accompagner d’un dispositif moins favorable pour les pensions les plus élevées et les reprises d’emploi les plus fortes.
 
@@ -3914,7 +3678,6 @@ Les conditions d'éligibilité des titulaires de pensions d’invalidité à la 
 L’invalidité a été historiquement conçue comme une prise en charge de sorties précoces et le plus souvent définitives du marché du travail. Les titulaires d’une invalidité de 1ère catégorie, à caractère partiel, représentent néanmoins un quart des assurés et sont, pour 70 % d’entre eux, en emploi. Or les conditions d’évaluation de la situation de ces assurés sont délicates (perte de capacité de travail et de gain des deux tiers en tenant compte de l’âge, des aptitudes, de la formation professionnelle antérieure et de l’état de santé), a fortiori pour des pathologies aujourd’hui plus variées et complexes à évaluer dans le cadre de l’invalidité, en particulier leur caractère permanent ou insusceptible d’évolution (maladies chroniques).
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 201
 
@@ -3932,7 +3695,6 @@ L’organisation et les outils du processus administratif et médical de l’inv
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 1 - Mieux intégrer, piloter et contrôler le processus médico-administratif
 
@@ -3947,7 +3709,6 @@ S'agissant du volet médical, l’organisation et le ciblage des contrôles des 
 [^261]: 261 Invalidité, indemnités journalières, échelon local du service médical, agence comptable, contentieux et fraudes. Ces services sont en relation avec des services extérieurs partenaires (CAF, MDPH, CARSAT, service social, Pôle Emploi, etc.). 262 Suivi et Calcul Automatisé des Pensions d’Invalidité. 263 Application informatique du service médical de l’assurance maladie. 264 À la différence de la « consolidation » de l’état de santé faisant suite à un accident du travail ou à une maladie professionnelle, la « stabilisation » de l’état de santé justifiant une mise en invalidité n’est pas définie par des règles de droit. 265 À titre d’exemple, la durée moyenne de l’arrêt de travail précédant la mise en invalidité était de 443 jours dans l’Orne et de 783 jours dans le Bas-Rhin en 2017.
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 203
 
@@ -3963,7 +3724,6 @@ L'évaluation de l'état d'invalidité relève de l'échelon local, généraleme
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Carte n° 2 : nombre moyen d’entrées en invalidité pour 100 000 assurés du régime général (2010-2017)
 
@@ -3976,7 +3736,6 @@ L’assurance maladie devrait établir et rendre obligatoires des référentiels
 [^270]: 270 Guide barème et arbre de décision déployés pour la mesure de l’incapacité permanente et la restriction durable d’accès à l’emploi en matière d’AAH ; expérimentation en cours de barèmes des risques professionnels (AT-MP) incluant les répercussions professionnelles d’une affection.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 205
 
@@ -3996,7 +3755,6 @@ Toutefois, l’invalidité n’est pas mentionnée au nombre des utilisations pr
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Au regard de l’enjeu du paiement à bon droit des pensions d’invalidité, il importe que l’assurance maladie mette en place un rapprochement systématique des informations déclarées par les pensionnés avec celles contenues dans la base des ressources mensuelles. Au-delà, les informations relatives aux revenus professionnels (pensionnés) et aux ressources (pensionnés titulaires de l’ASI) perçus pourraient être pré-remplies sur les déclarations, les pensionnés étant alors appelés à les confirmer ou à les rectifier en produisant des justificatifs à cet effet.
 
@@ -4011,7 +3769,6 @@ La baisse des effectifs de la gestion administrative de l’invalidité traduit 
 [^272]: 272 Hors CRAMIF, qui gère 16 % des pensions d’invalidité du régime général. 273 Dans le cadre du dispositif « Travail en Réseau de l’Assurance Maladie » (TRAM), qui mutualise certains processus de gestion entre un nombre variable de CPAM.
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES PENSIONS D’INVALIDITÉ : UNE MODERNISATION INDISPENSABLE AU SERVICE D’UN ACCOMPAGNEMENT RENFORCÉ DES ASSURÉS 207
 
@@ -4033,7 +3790,6 @@ En dépit de certains progrès, la gestion du risque d’invalidité demeure par
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 La Cour formule ainsi les recommandations suivantes :
 
@@ -4046,7 +3802,6 @@ La Cour formule ainsi les recommandations suivantes :
 \17. approfondir la rénovation et la mutualisation de la gestion du risque et mettre en œuvre une vérification automatisée systématique des revenus professionnels ou des ressources déclarées par les titulaires de pensions d’invalidité et de l’ASI à partir des données intégrées à la base des ressources mensuelles des organismes sociaux (CNAM).
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre V
 
@@ -4057,7 +3812,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## justifiés, une redéfinition nécessaire
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 211
 
@@ -4081,7 +3835,6 @@ Les dispositifs de départ anticipé en vigueur sont aujourd’hui à l’origin
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### I - Des dispositifs nombreux, désormais à l’origine d’un départ à la retraite sur deux
 
@@ -4102,7 +3855,6 @@ Instauré dans le cadre de la réforme des retraites de 2003, le dispositif des 
 [^275]: 275 La somme des départs à la retraite ici mentionnés dépasse le nombre de personnes indiquées comme étant parties à la retraite. En effet, un même assuré peut bénéficier de plusieurs pensions de retraite au titre de régimes distincts (assuré « polypensionné »).
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 213
 
@@ -4124,7 +3876,6 @@ Avant la réforme des retraites de 2014, la retraite progressive était un dispo
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Les assouplissements apportés à l’accès à une retraite progressive ont accru l’attractivité de ce dispositif. Le nombre de ses nouveaux bénéficiaires reste néanmoins limité, avec près de 10 000 départs en 2017.
 
@@ -4143,7 +3894,6 @@ Certaines catégories bénéficient en outre de bonifications de durée de servi
 [^278]: 278 Sur les catégories actives, voir Cour des comptes, Rapport public thématique, Les pensions de retraite des fonctionnaires, La Documentation française, octobre 2016, 197 p., disponible sur www.ccomptes.fr. 279 Article L. 24-1-I° du code des pensions civiles et militaires de retraite (CPCMR). 280 Les ouvriers de l’État, agents publics relevant d’un régime spécial de retraite spécifique, bénéficient d’un dispositif similaire. 281 Les bonifications sont des attributions de périodes non cotisées qui jouent à la fois sur la durée d’assurance totale tous régimes et la part (proratisation) de la pension de retraite de fonctionnaire liée à un service dans la fonction publique. Pour leur part, les majorations de durée d’assurance jouent uniquement sur la durée d’assurance totale.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 215
 
@@ -4165,7 +3915,6 @@ En 2016, les employeurs de salariés ont déclaré que 820 100 de leurs collabor
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 3 - La prise en compte de l’état de santé
 
@@ -4186,7 +3935,6 @@ Dans le cadre de la réforme des retraites de 2010 a été ouvert, au régime g�
 [^284]: 284 Les personnes auxquelles a été reconnu un taux d’incapacité permanente de 50 %, dont les bénéficiaires de l’allocation aux adultes handicapés (AAH), bénéficient également du taux plein à l’âge légal. 285 Sans condition au-delà d’un taux de 20 % ; sous conditions de durée de 17 années d’exposition aux facteurs de risque et d’examen par une commission pour un taux compris entre 10 % et 20 %.
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 217
 
@@ -4204,7 +3952,6 @@ Introduite par amendement dans la loi de réforme des retraites de 2003, la retr
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 La RATH a une ampleur modeste : au régime général, 2 776 départs à ce titre sont intervenus en 2017 ; environ 3 000 par an sont projetés sur la période 2019-2023.
 
@@ -4216,10 +3963,8 @@ Des préoccupations d’équité ont été avancées lors de la création ou des
 
 Sur les sept dispositifs examinés, quatre ont été créés depuis 2003 et deux depuis 2010. Cinq ont été substantiellement modifiés depuis 2003.
 
-###### Tableau n° 25 : création et évolution des dispositifs de départ anticipé
-
 <!-- tableau id=p218-t466 pages=218 -->
-Tableau n° 25 : création et évolution des dispositifs de départ anticipé
+- **Titre** : Tableau n° 25 : création et évolution des dispositifs de départ anticipé
 
 | Dispositif | Date de création | Modifications substantielles depuis 2003 |
 | --- | --- | --- |
@@ -4230,14 +3975,13 @@ Tableau n° 25 : création et évolution des dispositifs de départ anticipé
 | Handicap | 2003 | 2005, 2010, 2014, 2017 |
 | Incapacité permanente | 2010 | 2014, 2017 |
 | Pénibilité | 2014 | 2017 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 [^291]: 291 Bien que leur conception générale n’ait pas évolué, les réformes successives des retraites ont profondément affecté les catégories actives : la durée d’assurance requise pour le taux plein, identique pour les fonctionnaires relevant d’une catégorie active ou super-active à celle des autres fonctionnaires, a augmenté ; le relèvement des âges d’ouverture des droits et d’annulation de la décote a en outre été transposé à ces catégories. Par ailleurs, le périmètre des agents classés en catégorie active a été réduit (voir infra).
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 219
 
@@ -4257,7 +4001,6 @@ Le dispositif de départ anticipé pour carrière longue a été modifié à cha
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 À l’occasion des réformes, la logique sous-jacente aux dispositifs a pu évoluer : passage, en 2012, à une logique de carrière longue plutôt que « très longue » avec la suppression de la condition précitée des huit trimestres, puis en 2014 à une carrière moins contributive avec l’extension du champ des périodes assimilées à des périodes cotisées prises en compte, qui facilite la réunion de l’ensemble des trimestres nécessaires à une carrière reconnue « longue » ; passage pour la préretraite progressive à une logique de « pré-retraite partielle » en 2014 avec la possibilité de partir en retraite progressive avant l’âge légal ; passage à une logique plus collective dans l’évaluation des risques et leur financement pour le C2P en 2017.
 
@@ -4270,14 +4013,11 @@ La création de nouveaux dispositifs sans révision ou intégration de dispositi
 À cet égard, plusieurs dispositifs concourent à des objectifs similaires, mais avec des niveaux d’avantages hétérogènes et sans justification toujours évidente des différences de traitement qui en résultent pour des assurés placés dans des situations voisines.
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 221
 
-###### Tableau n° 26 : principales finalités des dispositifs de départ anticipé
-
 <!-- tableau id=p221-t198 pages=221 -->
-Tableau n° 26 : principales finalités des dispositifs de départ anticipé
+- **Titre** : Tableau n° 26 : principales finalités des dispositifs de départ anticipé
 
 | Dispositif | Préserver le lien entre durée d’assurance et pension | Prendre en compte l’incapacité à travailler | Prendre en compte les incidences du travail sur l’état de santé | Favoriser une transition progressive vers la retraite |
 | --- | --- | --- | --- | --- |
@@ -4288,9 +4028,9 @@ Tableau n° 26 : principales finalités des dispositifs de départ anticipé
 | ›› Handicap |  | ● |  |  |
 | › Incapacité permanente |  | ● | ● |  |
 | › Pénibilité |  |  | ● |  |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Les incidences potentielles (catégories actives de la fonction publique, carrières longues, pénibilité) ou avérées (inaptitude et incapacité permanente) du travail sur l’état de santé sont prises en compte par cinq dispositifs, selon trois approches distinctes : la longueur de la carrière pour les carrières longues ; la nature des tâches effectuées dans l’emploi pour les catégories actives et le C2P ; la dégradation de l’état de santé liée au travail, pour l’incapacité permanente et l’inaptitude.
 
@@ -4302,7 +4042,6 @@ Certains dispositifs présentent de longue date d’importants facteurs de compl
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 S’agissant des dispositifs de création récente, la difficulté à cerner les catégories de personnes concernées a pu se traduire par l’instauration de dispositifs jugés trop complexes, soit pour les employeurs (C3P avant sa transformation en C2P), soit pour leurs bénéficiaires (RATH), ce qui a conduit à les adapter.
 
@@ -4313,7 +4052,6 @@ La retraite anticipée pour handicap (RATH) a été complétée dès 2005 par un
 [^293]: 293 Ainsi, la réforme statutaire de 2014 du corps des sages-femmes des hôpitaux publics a modifié les grades, qui ne correspondent plus exactement aux termes de l’arrêté. 294 Les tribunaux administratifs tranchent alors au cas par cas. Pour pallier cette difficulté, la DGAFP a mis en place une grille d’analyse afin de déterminer les conditions dans lesquelles les agents peuvent bénéficier de la catégorie active. 295 Dispositions de la loi du 17 août 2015 relative au dialogue social et à l’emploi adoptées à la suite du rapport remis au Premier ministre en mai 2015 par Christophe SIRUGUE, Gérard HUOT et Michel de VIRVILLE (Compte personnel de prévention de la pénibilité : propositions pour un dispositif plus simple, plus sécurisé et mieux articulé avec la prévention). 296 Dispositions de l’ordonnance du 22 septembre 2017 relative à la prévention et à la prise en compte des effets de l’exposition à certains facteurs de risques professionnels et au compte professionnel de prévention, qui met fin à l’obligation déclarative des facteurs liés aux postures pénibles, aux vibrations mécaniques, à la manutention manuelle des charges et à des agents chimiques dangereux.
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 223
 
@@ -4331,7 +4069,6 @@ La plupart des dispositifs ne bénéficient pas d’une analyse documentée de l
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Des données existent cependant pour deux dispositifs majeurs : les catégories actives de la fonction publique et les carrières longues.
 
@@ -4344,7 +4081,6 @@ Certes, les analyses constatant, a posteriori, que des bénéficiaires de dépar
 [^297]: 297 Secrétariat général du COR, Les questions liées au dispositif de retraite anticipée pour carrière longue, document de travail n° 7, mars 2018. 298 Notamment BAHU, Marlène, MERMILLIOD, Catherine, VOLKOFF, Serge, Conditions de travail pénibles au cours de la vie professionnelle et état de santé après 50 ans, Revue française des affaires sociales n° 4, 2012, p. 106-135.
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 225
 
@@ -4360,12 +4096,9 @@ Au régime général, la part des départs anticipés à la retraite entrant dan
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
-
-###### Tableau n° 27 : nombre de départs anticipés à la retraite au régime général et dans les régimes de fonctionnaires en 2011 et en 2017
 
 <!-- tableau id=p226-t210 pages=226 -->
-Tableau n° 27 : nombre de départs anticipés à la retraite au régime général et dans les régimes de fonctionnaires en 2011 et en 2017
+- **Titre** : Tableau n° 27 : nombre de départs anticipés à la retraite au régime général et dans les régimes de fonctionnaires en 2011 et en 2017
 
 | Dispositif | Régime général | Régime général | Var. en | Fonctions publiques | Fonctions publiques | Var. en |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4380,9 +4113,9 @@ Tableau n° 27 : nombre de départs anticipés à la retraite au régime génér
 | Départs anticipés | 134 901 | 291 804 | \+114 | 53 121 | 70 656 | \+33,0 |
 | Total des départs | 553 115 | 632 626 | \+14,4 | 140 837 | 125 784 | -10,7 |
 | En % du total des départs | 24,4 % | 46,1 % | - | 37,7 % | 56,2 % | - |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir de données de la CNAV, du SRE et de la CNRACL.
+- **Source** : Cour des comptes, à partir de données de la CNAV, du SRE et de la CNRACL.
+<!-- /tableau -->
 
 La part des départs anticipés dans l’ensemble des départs à la retraite varie selon les régimes. S’agissant du régime général, 27,8 % des assurés nés en 1950 étaient partis à la retraite fin 2016 au titre d’une pension de retraite pour inaptitude substituée ou non à une pension d’invalidité (6,4 % et 9,1 % respectivement) ou du dispositif des carrières longues (12,3 %).
 
@@ -4391,16 +4124,13 @@ Dans les régimes de fonctionnaires, la relative faiblesse de l’inaptitude et 
 [^300]: 300 Le nombre total de départs à la retraite en 2011 marque un point haut entre 2010 (124 000 départs) et 2012 (94 000 départs).
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 227
 
 retraité sur trois de la génération 1950 - non concernée par l’extension des carrières longues depuis 2012 - remplissait les conditions nécessaires à un départ anticipé au titre de la catégorie active, sans forcément avoir exercé ce droit.
 
-###### Tableau n° 28 : motifs des départs à la retraite pour les retraités des fonctions publiques nés en 1950, à fin 2016
-
 <!-- tableau id=p227-t260 pages=227 -->
-Tableau n° 28 : motifs des départs à la retraite pour les retraités des fonctions publiques nés en 1950, à fin 2016
+- **Titre** : Tableau n° 28 : motifs des départs à la retraite pour les retraités des fonctions publiques nés en 1950, à fin 2016
 
 |  | État | CNRACL |
 | --- | --- | --- |
@@ -4412,9 +4142,9 @@ Tableau n° 28 : motifs des départs à la retraite pour les retraités des fonc
 | ›› Carrière longue | 1,8 % | 1,3 % |
 | › Motif familial | 10,7 % | 5,3 % |
 | › Handicap | 0,2 % | 0,1 % |
-<!-- /tableau -->
 
-Champ : retraités au 31 décembre 2016, nés en 1950 et ayant au moins un droit direct dans un régime de base de sécurité sociale. Source : DREES, Enquête annuelle auprès des caisses de retraite 2016.
+- **Champ** : retraités au 31 décembre 2016, nés en 1950 et ayant au moins un droit direct dans un régime de base de sécurité sociale. Source : DREES, Enquête annuelle auprès des caisses de retraite 2016.
+<!-- /tableau -->
 
 S’agissant de la CNRACL la part des départs anticipés dans le total des départs à la retraite a cependant fortement augmenté au cours des dernières années. Ainsi, plus de 70 % des hommes et environ 55 % des femmes sont partis à la retraite en 2017 dans le cadre d’un dispositif permettant de déroger à l’âge légal d’ouverture des droits, dont la moitié au titre des carrières longues pour les hommes et un cinquième pour les femmes301. En définitive, à la CNRACL, les départs anticipés ne constituent plus au plan statistique une modalité dérogatoire de départ à la retraite, mais la modalité principale.
 
@@ -4424,7 +4154,6 @@ L’importance des flux de départs anticipés à la retraite contribue à un ta
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Activité des seniors en France et dans l’Union européenne
 
@@ -4443,7 +4172,6 @@ Les aménagements apportés au dispositif des carrières longues dans le cadre d
 [^302]: 302 COR, L’activité des seniors et les transitions emploi-retraite à l’étranger, document de travail n° 12, novembre 2018.
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 229
 
@@ -4471,7 +4199,6 @@ Source : CNAV.
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 b) Des évolutions contrastées du nombre global de pensions
 
@@ -4485,10 +4212,8 @@ c) Une réduction progressive du champ des catégories actives305
 
 Depuis le début des années 2000, des modifications statutaires ont réduit le champ des catégories actives de la fonction publique. Les plus significatives ont concerné les instituteurs, les infirmiers et diverses professions paramédicales ainsi que les agents de La Poste. Néanmoins, le nombre de fonctionnaires classés en catégorie active diminue lentement.
 
-###### Tableau n° 29 : effectifs de fonctionnaires classés en catégorie active (2011-2015)
-
 <!-- tableau id=p230-t506 pages=230 -->
-Tableau n° 29 : effectifs de fonctionnaires classés en catégorie active (2011-2015)
+- **Titre** : Tableau n° 29 : effectifs de fonctionnaires classés en catégorie active (2011-2015)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4497,14 +4222,13 @@ Tableau n° 29 : effectifs de fonctionnaires classés en catégorie active (2011
 | Hôpitaux | 506 723 | 498 779 | 498 469 | 496 698 | 473 583 |
 | Total | 725 839 | 714 780 | 709 851 | 706 587 | 694 564 |
 | Variation annuelle |  | -1,5 % | -0,7 % | -0,5 % | -1,7 % |
-<!-- /tableau -->
 
-Source : Rapport sur les pensions de retraite de la fonction publique, PLF 2018.
+- **Source** : Rapport sur les pensions de retraite de la fonction publique, PLF 2018.
+<!-- /tableau -->
 
 [^304]: 304 La loi du 20 janvier 2014 a prévu, pour les retraites prenant effet à compter du 1er juillet 2017 et pour les retraités ayant été affiliés à au moins deux régimes alignés (régime général, sécurité sociale des indépendants ou régime des salariés agricoles), un calcul et un paiement unique de la retraite de base par un seul des régimes concernés : la LURA (liquidation unique des régimes alignés). 305 Sauf mention contraire, les données sont extraites du rapport sur les pensions de retraite de la fonction publique annexé au PLF 2019, données fin 2017.
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 231
 
@@ -4524,7 +4248,6 @@ Les réformes des retraites intervenues depuis 2003 ont visé à relever l’âg
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 1 - Une baisse, suivie d’une progression ralentie de l’âge moyen de départ de l’ensemble des nouveaux retraités…
 
@@ -4597,7 +4320,6 @@ Champ : assurés résidant en France et ayant liquidé un droit à retraite, tou
 [^307]: 307 Cet âge est défini comme l’âge moyen d’une génération fictive qui aurait, à chaque âge, la même proportion de retraités que celle observée au cours de l’année. Il présente l’avantage, par rapport à l’indicateur habituellement utilisé d’âge moyen des nouveaux retraités, d’être plus robuste notamment lorsqu’un changement de législation intervient.
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 233
 
@@ -4635,7 +4357,6 @@ Note : l’âge moyen des carrières longues ne figure pas à l’annuaire stati
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Cet âge moyen a également augmenté pour les catégories actives où certains corps (policiers, douaniers) partent à la retraite en moyenne à un âge proche de leur limite d’âge. Cette augmentation a été plus forte que pour les catégories sédentaires. Ce constat va de pair avec un nombre important de reports de limite d'âge308. En 2017, 55 % des policiers et 48 % des surveillants de la pénitentiaire sont partis à la retraite suite à un report de limite d'âge. Par ailleurs, il peut être observé que les durées de service sont en moyenne plus longues pour les catégories actives que pour les catégories sédentaires309.
 
@@ -4670,7 +4391,6 @@ Source : SRE.
 [^308]: 308 Il s’agit des possibilités de prolongation d’activité au-delà de la limite d’âge statutaire (âge légal + 5 ans) du fait d’enfants à charge ou en cas de parentalité d’au moins trois enfants. Les catégories actives peuvent par ailleurs solliciter une prolongation d’activité, sous condition d'aptitude physique, pour poursuivre leur activité jusqu'à la limite d'âge des fonctionnaires sédentaires, soit 67 ans. 309 157,1 trimestres contre 147,9, y compris bonifications de durée de service (rapport sur les pensions de retraite de la fonction publique, PLF 2019).
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 235
 
@@ -4680,10 +4400,8 @@ Par ailleurs, pour les salariés partis à la retraite avant l’âge légal, l�
 
 Ainsi, si les bénéficiaires des carrières longues, de l’inaptitude au cas des invalides et de l’incapacité permanente ont en moyenne une pension plus élevée que celle de l’ensemble des assurés, elle est moins élevée que celle des pensionnés du régime général ayant une carrière complète. Parmi les bénéficiaires de départs anticipés, les écarts de pension moyenne entre les ressortissants des différents dispositifs sont au moins aussi importants qu’entre bénéficiaires et non-bénéficiaires, notamment entre les inaptes anciens invalides et les autres inaptes, dont la carrière comporte moins de périodes cotisées ou assimilées.
 
-###### Tableau n° 30 : Montant mensuel moyen de la pension de base par dispositif de départ anticipé au régime général en 2017 (en €/mois)
-
 <!-- tableau id=p235-t433 pages=235 -->
-Tableau n° 30 : Montant mensuel moyen de la pension de base par dispositif de départ anticipé au régime général en 2017 (en €/mois)
+- **Titre** : Tableau n° 30 : Montant mensuel moyen de la pension de base par dispositif de départ anticipé au régime général en 2017 (en €/mois)
 
 |  |  |  |
 | --- | --- | --- |
@@ -4698,14 +4416,13 @@ Tableau n° 30 : Montant mensuel moyen de la pension de base par dispositif de d
 | Retraite progressive |  | Sans objet |
 | Carrières longues |  | 962 |
 
-* moyenne assurés et travailleurs handicapés. Source : synthèse Cour des comptes à partir de données de la CNAV, référentiel statistique, 2018, données au 31 décembre 2017.
+- **Note** : * moyenne assurés et travailleurs handicapés. Source : synthèse Cour des comptes à partir de données de la CNAV, référentiel statistique, 2018, données au 31 décembre 2017.
 <!-- /tableau -->
 
 [^310]: 310 Les durées de carrière assez longues des inaptes ex-invalides (160 trimestres, contre 120 pour les inaptes non-invalides) résultent pour partie de l’assimilation des périodes d’indemnisation de l’invalidité à des périodes cotisées. De même, la carrière des bénéficiaires de départs anticipés pour incapacité permanente comprend en moyenne un nombre élevé de périodes validées au titre d’arrêts de travail pour maladie ou accident du travail ou maladie professionnelle (90 % des hommes et 93 % des femmes ont validé au moins un trimestre à ce titre), ou de chômage (plus de 40 % des bénéficiaires ont connu une période de chômage dans les cinq années précédant leur départ à la retraite).
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### B - Un important montant de dépenses supplémentaires
 
@@ -4724,7 +4441,6 @@ La progression la plus forte concerne les carrières longues, pour lesquelles le
 [^311]: 311 Pour les catégories actives de la fonction publique, dans l’hypothèse où ils n’auraient pas bénéficié de bonifications de durée de service, ni de majorations de durée d’assurance. 312 Indemnités journalières et pensions d’invalidité, voir chapitres III et IV du présent rapport, ou AAH. 313 Allocations chômage et RSA.
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 237
 
@@ -4740,12 +4456,9 @@ En 2016, selon la DREES316, les dispositifs de départ anticipé entrant dans le
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
-
-###### Tableau n° 31 : part des départs anticipés dans les dépenses de pension de retraite de droit propre en 2016 (en Md€)
 
 <!-- tableau id=p238-t206 pages=238 -->
-Tableau n° 31 : part des départs anticipés dans les dépenses de pension de retraite de droit propre en 2016 (en Md€)
+- **Titre** : Tableau n° 31 : part des départs anticipés dans les dépenses de pension de retraite de droit propre en 2016 (en Md€)
 
 |  | Hommes | Femmes | Total |
 | --- | --- | --- | --- |
@@ -4759,9 +4472,9 @@ Tableau n° 31 : part des départs anticipés dans les dépenses de pension de r
 | Soit en % des droits propres | 5,5 % | 4,6 % | 5,2 % |
 | Total dispositifs de solidarité de droit propre (DREES) | 27,7 | 29,3 | 57,4 |
 | Soit en % des dispositifs de solidarité de droit propre | 31,8 % | 17,0 % | 24,2 % |
-<!-- /tableau -->
 
-Note : prestations versées par les régimes de base et complémentaires avant l’âge légal d’ouverture des droits de droit commun (variable selon les générations mais fixé à 62 ans pour les générations nées à partir de 1955) aux assurés ayant liquidé leur pension au titre de ce ces dispositifs. Hors militaires et régimes spéciaux. Source : Cour des comptes, à partir de données de la DREES et de l’EIR 2016.
+- **Note** : prestations versées par les régimes de base et complémentaires avant l’âge légal d’ouverture des droits de droit commun (variable selon les générations mais fixé à 62 ans pour les générations nées à partir de 1955) aux assurés ayant liquidé leur pension au titre de ce ces dispositifs. Hors militaires et régimes spéciaux. Source : Cour des comptes, à partir de données de la DREES et de l’EIR 2016.
+<!-- /tableau -->
 
 À la différence des autres dispositifs de solidarité, les départs anticipés concernent plutôt les hommes, tout particulièrement depuis les dernières réformes (création des carrières longues et des retraites liées à la pénibilité du travail ; incidence du retrait des catégories actives de professions très féminisées – instituteurs, infirmiers et diverses professions paramédicales).
 
@@ -4772,7 +4485,6 @@ Les femmes sont majoritaires dans les dispositifs dont le bénéfice se réalise
 Les dépenses de retraite des régimes de base de sécurité sociale et des régimes complémentaires gérés par les partenaires sociaux représentent une masse financière proche de 14 % du PIB. Leur maîtrise requiert celle des flux de départs anticipés à la retraite.
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 239
 
@@ -4798,7 +4510,6 @@ La part des 55-69 ans cumulant une activité professionnelle et une pension de r
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 À cet égard, si l’on exclut les systèmes de retraite à cotisations
 
@@ -4813,7 +4524,6 @@ Dans ces conditions, il conviendrait de poursuivre le réexamen du périmètre d
 [^318]: 318 OCDE, Retraites flexibles dans les pays de l’OCDE, Panorama des pensions 2017, 2017. 319 Cour des comptes, Rapport public thématique, Les pensions de retraite des fonctionnaires, La Documentation française, octobre 2016, 197 p., disponible sur www.ccomptes.fr. 320 Réalisé par exemple en 2018 et 2019 pour les assistants éducatifs de la fonction publique hospitalière et les éducateurs de la protection judiciaire de la jeunesse, en contrepartie de leur classement en catégorie A. 321 Avec la création du corps des professeurs des écoles, de catégorie A. 322 Les infirmiers et autres professionnels paramédicaux recrutés avant 2010 ont bénéficié d’un droit d’option lors de cette réforme : soit le maintien en catégorie B et en catégorie active, soit le passage en catégorie A avec perte de la catégorie active.
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 241
 
@@ -4831,7 +4541,6 @@ De surcroît, si le C2P demeure financé par des ressources spécifiques, celles
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4848,7 +4557,6 @@ L’éventuelle transposition des dispositifs de départ anticipé dans le cadre
 Dans le cadre des évolutions futures du système de retraite, la Cour propose ainsi les leviers d’action suivants des dispositifs de départ anticipé à la retraite :
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 PARTIR PLUS TÔT À LA RETRAITE : DES DISPOSITIFS NOMBREUX ET INÉGALEMENT JUSTIFIÉS, UNE REDÉFINITION NÉCESSAIRE 243
 
@@ -4867,14 +4575,12 @@ Par ailleurs, la Cour formule les recommandations suivantes :
 \20. simplifier les démarches à effectuer par les travailleurs handicapés en proposant une évaluation du taux d’incapacité au moment de la reconnaissance de la qualité de travailleur handicapé (RQTH) et en élargissant aux personnes handicapées à 50 % l’accès à la commission placée auprès de la CNAV qui valide des périodes sans justificatif (ministère chargé de la sécurité sociale).
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Troisième partie
 
 ## Améliorer l’efficience de notre système de santé
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 AMÉLIORER L’EFFICIENCE DE NOTRE SYSTÈME DE SANTÉ 247
 
@@ -4892,7 +4598,6 @@ Dans le cadre du présent rapport, la Cour analyse quatre domaines, importants �
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Dans un premier chapitre, la Cour examine les dépenses de transport des secteurs sanitaire (5 Md€ en 2017) et médico-social (plus de 1 Md€). Alors que les dépenses du secteur sanitaire, financées à plus de 90 % par l’assurance maladie, sont très dynamiques, les leviers de régulation disponibles sont sous-utilisés devant notamment l’opposition des professionnels du transport. Avec d’autres mesures visant à agir sur l’offre et la demande de transport, la Cour appelle à intégrer au budget des établissements de santé l’ensemble des dépenses qu’ils prescrivent, comme c’est déjà le cas pour la plupart des établissements médico-sociaux.
 
@@ -4905,7 +4610,6 @@ Dans un quatrième et dernier chapitre, la Cour se penche sur la procréation m�
 La Cour émet plusieurs recommandations visant à développer les prises en charge sanitaires les plus efficientes au bénéfice des patients ; à mieux prendre en compte les impératifs de qualité et de sécurité dans la réalisation des soins et des prestations qui leur sont associées ; à mieux articuler les différents segments de l’offre dans l’organisation territoriale des soins ; à responsabiliser plus fortement les acteurs concernés dans la formation des dépenses financées par l’assurance maladie ; à mieux centrer l’intervention de celle-ci sur sa finalité médicale quand il y a lieu.
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre VI
 
@@ -4920,7 +4624,6 @@ La Cour émet plusieurs recommandations visant à développer les prises en char
 ## à reconstruire
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 251
 
@@ -4940,7 +4643,6 @@ Depuis les précédents constats de la Cour, la situation n’a pas connu d’am
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### I - Des dépenses élevées, croissantes et encore en partie mal connues
 
@@ -4959,7 +4661,6 @@ L’assurance maladie finance l’essentiel des dépenses : suivant une proporti
 [^332]: 332 D’autres postes relèvent du champ des transports terrestres, mais sont liés aux urgences donc aux soins non programmés, non analysés ici : les tarifs à l’intervention sur demande du SAMU (157 M€), la garde ambulancière (143 M€), le financement des carences ambulancières versées aux SDIS (27 M€) et les transports par avion et par bateau (75 M€). Par ailleurs, les financements de l’assurance maladie aux SAMU et SMUR, qui relèvent de l’ONDAM hospitalier, ont atteint 1 Md€ en 2017. 333 Le montant correspondant pour les établissements privés n’est pas connu.
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 253
 
@@ -4970,7 +4671,7 @@ En 2013, le montant moyen par habitant et par an des dépenses publiques de tran
 Tableau n° 32 : dépenses publiques de transport de patients dans un
 
 <!-- tableau id=p253-t306 pages=253 -->
-panel de pays comparables
+- **Titre** : panel de pays comparables
 
 | Territoire considéré | National | Allemagne › National | Québec | Canada › Québec | Scanie | Suède › Scanie | National | France › National |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4979,9 +4680,9 @@ panel de pays comparables
 | Dépenses publiques de transport non urgent en % des dépenses publiques de santé |  | 0,6 % |  | 1,5 % |  | 0,6 % |  | 2,2 % |
 | Nombre d’habitants (en millions) |  | 81,9 |  | 8,1 |  | 1,2 |  | 65,6 |
 | Montant moyen des dépenses publiques de transport par habitant (en euros) |  | 16 |  | 42 |  | 14 |  | 63 |
-<!-- /tableau -->
 
-Source : étude internationale sur les modes de prise en charge et sur l’organisation associée au transport de patients réalisée pour la direction de la sécurité sociale, Antares Consulting (février 2014). Pour la France : DREES (les dépenses de santé en 2013).
+- **Source** : étude internationale sur les modes de prise en charge et sur l’organisation associée au transport de patients réalisée pour la direction de la sécurité sociale, Antares Consulting (février 2014). Pour la France : DREES (les dépenses de santé en 2013).
+<!-- /tableau -->
 
 En Allemagne, les frais de transport sanitaire peuvent être pris en charge par l’assurance maladie légale avec une participation du patient à hauteur de 10 % de leur coût, avec un plancher de 5 € et un plafond de 10 € par trajet334. L’assurance obligatoire belge ne prévoit aucun remboursement pour le transport non urgent de malades couchés ou assis, sauf pour les patients atteints d’un cancer ou dialysés, et, dans ce cas, pour un montant très inférieur à ceux pratiqués en France ; les mutuelles prennent en charge à des niveaux variables les autres transports sanitaires non urgents.
 
@@ -4989,23 +4690,20 @@ Entre 2011 et 2017, les dépenses de transport de malades (hors budgets des éta
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Cette augmentation s’explique pour près d’un tiers par des évolutions tarifaires et fiscales335 et, pour les deux autres tiers, par l’augmentation du nombre des trajets et distances parcourus. Cette dernière évolution recouvre une hausse de la part des taxis dans le total des trajets, une réduction de celle des VSL et une stabilité de celle des ambulances.
 
-###### Tableau n° 33 : part respective des trois principaux modes de transport terrestre (en pourcentage du nombre de trajets, 2011-2017)
-
 <!-- tableau id=p254-t270 pages=254 -->
-Tableau n° 33 : part respective des trois principaux modes de transport terrestre (en pourcentage du nombre de trajets, 2011-2017)
+- **Titre** : Tableau n° 33 : part respective des trois principaux modes de transport terrestre (en pourcentage du nombre de trajets, 2011-2017)
 
 |  | 2011 | 2013 | 2015 | 2017 |
 | --- | --- | --- | --- | --- |
 | Ambulances | 22,8 % | 22,9 % | 22,8 % | 22,4 % |
 | › Taxis conventionnés | 40,0 % | 42,7 % | 44,1 % | 45,7 % |
 | › VSL | 37,2 % | 34,4 % | 33,1 % | 31,9 % |
-<!-- /tableau -->
 
-Champ : régime général hors mutuelles. Source : CNAM.
+- **Champ** : régime général hors mutuelles. Source : CNAM.
+<!-- /tableau -->
 
 Comme le montre le graphique ci-après, la progression des dépenses de transport de malades financées par l’assurance maladie dépasse sensiblement celle de l’ONDAM sur le moyen terme.
 
@@ -5040,7 +4738,6 @@ Source : DREES et Cour des comptes (RALFSS 2017 et 2018).
 [^334]: 334 Le niveau des participations demandées aux assurés est plafonné à un pourcentage de leur revenu, réduit en cas d’affection de longue durée (« bouclier sanitaire »). 335 Le taux de TVA applicable aux transports effectués par VSL et par taxi a été porté de 5,5 % à 7 % en 2012, puis à 10 % en 2014.
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 255
 
@@ -5062,7 +4759,6 @@ Cependant, certaines catégories de dépenses n’ont pu être estimées337, non
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### B - Des carences importantes quant à la connaissance de la dépense et de la qualité du service rendu
 
@@ -5081,7 +4777,6 @@ Les transports représentent une part réduite des dépenses liées à la prise 
 Enfin, la structure des trajets se déforme dans un sens favorable aux modes de transport les plus onéreux. De 16 % en 1995, la part des taxis conventionnés est passée à 40 % des dépenses en 2017 ; celle des ambulances de 31 % à 39 %. Dans le même temps, la part des VSL a
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 257 régressé de 46 % à 18 %338. Or, le coût moyen d’un trajet atteignait 97 € pour l’ambulance, 51 € pour le taxi et 33 € pour le VSL en 2016. Pour une part, les différences de structure des tarifs expliquent ces écarts, indépendamment des distances parcourues en moyenne. Par contraste, le recours au véhicule personnel donnant lieu à un remboursement par l’assurance maladie a un caractère marginal et décline (un peu plus de 60 M€ de remboursements en 2017, contre près de 70 M€ en 2011).
 
@@ -5099,7 +4794,6 @@ Toutefois, des disparités importantes se manifestent entre des départements fo
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Les transports de malades dans les Bouches-du-Rhône
 
@@ -5120,7 +4814,6 @@ En revanche, une corrélation significative apparaît entre le recours aux trans
 [^341]: 341 Le département des Alpes-Maritimes présente des caractéristiques identiques : le parc de véhicules autorisés à transporter des malades comprenait fin 2018 72,5 % de taxis conventionnés et 2 % seulement de VSL, ainsi que 25,5 % d’ambulances. 342 Le coefficient de corrélation entre taux de patient en ALD par département (données 2016) et taux de recours aux transports de malades par département (données 2017) est de 0,57.
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 259 trajet (quatre euros pour un aller-retour)343. On peut y voir un lien avec des caractéristiques spécifiques de ces assurés sociaux : état de santé plus dégradé, disposition moindre d’un véhicule personnel, habitat plus éloigné des pôles urbains. On peut aussi se demander si la gratuité ou la quasi-gratuité des transports de malades ne constitue pas en elle-même un facteur de dépense, comme une analyse de la Cour l’a suggéré344.
 
@@ -5138,7 +4831,6 @@ Les obligations applicables aux transports médico-sociaux visent principalement
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En définitive, le suivi de la qualité des prestations de transport est mal assuré. Seules deux entreprises de transport sur les 5 600 que compte le secteur se sont volontairement engagées dans une démarche de certification selon un référentiel de 2013346, établi par le secteur lui-même. Si certaines ARS et CPAM mènent quelques contrôles, elles échangent peu les informations dont elles disposent. Les plaintes et réclamations qui leur sont adressées ne sont pas consolidées à des fins de connaissance statistique et de correction des situations anormales pouvant être observées.
 
@@ -5155,7 +4847,6 @@ L’article R. 322-10 du même code précise les 11 motifs ouvrant droit au bén
 [^346]: 346 Référentiel « engagement de service du transport sanitaire » du 14 décembre 2012 (déposé auprès de l’AFNOR sous la référence 177). 347 Et donc indirectement par l’assurance maladie, qui constitue le principal financeur de cet organisme (plus de 80 % des recettes en 2017).
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 261
 
@@ -5220,7 +4911,6 @@ Pour être complet, il conviendrait aussi de prendre en compte près de 70 situa
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 De fait, la réglementation est peu lisible, sinon peu cohérente, comme le montrent les exemples non limitatifs ci-après :
 
@@ -5241,7 +4931,6 @@ Les prises en charge de transports médico-sociaux par les établissements médi
 [^349]: 349 Cette obligation est inégalement respectée. L'article 13 de la loi du 6 janvier 1986 relative à l’aide médicale urgente et au transport sanitaire a posé le principe d’une prise en charge élargie aux transports individuels, mais le décret d’application, pourtant plusieurs fois modifié depuis lors, n’a pas repris cette disposition. Faute de moyens, certains IME continuent à se référer à un décret devenu manifestement illégal sur ce point depuis plus de trente ans, qui limite leur prise en charge au seul transport collectif. 350 Cette pratique a cependant été régularisée postérieurement (décret du 26 mai 2014 relatif à la participation des assurés sociaux aux frais de transport mentionnés au 19° de l'article L. 322-3 du code de la sécurité sociale).
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 263
 
@@ -5257,7 +4946,6 @@ L’inscription prépondérante des dépenses de transports médico-sociaux au b
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### A - Un encadrement insuffisant de l’offre de transport
 
@@ -5276,7 +4964,6 @@ Ces efforts isolés ne modifient cependant pas le constat, déjà porté par la 
 [^351]: 351 Arrêté du 5 octobre 1995 relatif à l'autorisation de mise en service des véhicules affectés aux transports sanitaires terrestres. 352 À titre d’illustration, ce dépassement atteignait 131 % dans la Somme en 2018 (605 véhicules autorisés pour un nombre théorique de 238). 353 Décret du 29 août 2012 relatif à l'agrément nécessaire au transport sanitaire terrestre et à l'autorisation de mise en service de véhicules de transports sanitaires. 354 Deux autres critères ont été ajoutés à ceux relatifs à la satisfaction des besoins sanitaires locaux de la population et à la situation locale de la concurrence : le respect du nombre théorique de véhicules affectés aux transports sanitaires et la maîtrise des dépenses de transport de patients.
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 265 l’objectif de préserver les valeurs patrimoniales attachées en pratique - mais non en droit355- aux agréments dont ils bénéficient.
 
@@ -5296,7 +4983,6 @@ Ils résultent d’un dispositif juridique à trois étages : un arrêté du min
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 S’agissant des courses effectuées en taxi, la part kilométrique est plus importante que pour les VSL. Des plafonds variables par département, parfois très avantageux, s’appliquent à la facturation à l’assurance maladie des temps d’attente et des retours à vide.
 
@@ -5311,7 +4997,6 @@ Les démarches de l’assurance maladie visant à inciter les médecins - en par
 [^357]: 357 Décision du 18 décembre 2018 relative à l’établissement d’une convention type à destination des entreprises de taxi et des organismes locaux d’assurance maladie. 358 Cette instance est dirigée par le directeur général de la CNAM.
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 267
 
@@ -5329,7 +5014,6 @@ En direction des professionnels en services hospitaliers, l’assurance maladie 
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Cour l’a constaté359, la plupart des établissements n’appliquent pas l’obligation légale360 d’identification des médecins qui y exercent. En mai 2017, la CPAM du Var constatait par exemple que 99,8 % des factures de transports issues de prescriptions hospitalières ne comportaient pas le numéro RPPS du praticien.
 
@@ -5342,7 +5026,6 @@ Mais comme la Cour l’a souligné361, les contrats d'amélioration de la qualit
 [^359]: 359 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2016, chapitre VII La maîtrise des prescriptions à l’hôpital : mieux responsabiliser le corps médical, p. 289-326, La Documentation française, disponible sur www.ccomptes.fr. 360 Prévue par l’article L. 162-5-15 du code de la sécurité sociale. 361 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2016, chapitre VII précité. 362 Créés par la loi « Hôpital, patients, santé et territoires » du 21 juillet 2009. 363 La loi de financement de la sécurité sociale pour 2016 a unifié au 1er janvier 2018 dans un instrument unique, les CAQES, les engagements de maîtrise des prescriptions de dépenses exécutées en ville souscrits par les établissements de santé, qui relevaient de contrats distincts en fonction de la nature des dépenses concernées.
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 269
 
@@ -5360,7 +5043,6 @@ En principe, une prescription médicale préalable doit constater la nécessité
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Le fait que le médecin prescripteur soit tenu d'observer la « plus stricte économie compatible avec la qualité, la sécurité et l'efficacité des soins »366 doit en principe écarter l’usage abusif du transport de malades dans le contexte d’un périmètre étendu de situations prises en charge par l’assurance maladie.
 
@@ -5371,7 +5053,6 @@ De fait, la part des transports prescrits le jour même des soins peut être est
 [^366]: 366 Article L. 162-2-1 du code de la sécurité sociale. 367 CNAM, Rapport sur l’évaluation des charges et produits de l’assurance maladie pour 2020, juillet 2019. 368 Les transports réalisés le jour même de la prescription recouvrent trois catégories de trajets : les transports réalisés dans le cadre de l’aide médicale urgente (nécessairement en ambulances), ceux réalisés en sortie d’hospitalisation et ceux sans prescription préalable. La CNAM ne sait pas isoler au sein des 22,6 millions de trajets la part de chacune de ces trois catégories. En janvier 2019, la CPAM de la Somme a analysé un échantillon de 138 factures établies en novembre 2018 : près de 17 % des prescriptions datées du jour de la réalisation du transport pouvaient être tenues pour irrégulières. 369 Selon le centre hospitalier de Troyes, au regard de données recueillies dans les services les plus générateurs de transports de malades (dialyse, orthopédie, neurologie et consultations externes), près de 64 % des patients utilisant un transport sanitaire privé arrivaient sans prescription préalable.
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 271
 
@@ -5391,7 +5072,6 @@ De même, en 2018, l’ARS Hauts-de-France a reçu 109 plaintes, pour des cas de
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### III - Responsabiliser les prescripteurs, les patients et les transporteurs
 
@@ -5408,7 +5088,6 @@ Jusqu’en septembre 2018, les établissements de santé ne prenaient en charge 
 Les dépenses correspondantes, qui avaient beaucoup augmenté entre 2010 et 2012, régressent depuis lors de façon continue, ce qui suggère que la proximité et la responsabilité directe du financeur sur la dépense sont des facteurs d’efficience. Dans le cadre du programme « Performance hospitalière pour des achats responsables » (PHARE) engagé par le ministère de la santé en 2011, plusieurs établissements ont conduit des actions visant à maîtriser les dépenses de transport imputées à leur budget.
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 273
 
@@ -5450,7 +5129,6 @@ Ces initiatives, si elles sont inégalement abouties, ont permis à plusieurs é
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Transférer au budget des établissements de santé l’ensemble des dépenses de transport qu’ils prescrivent
 
@@ -5467,7 +5145,6 @@ La ministre des solidarités et de la santé a décidé une « pause »372 dans 
 [^371]: 371 Pour les plus fréquemment cités : des effets d’aubaine pour les établissements de santé situés en zone urbaine et à l’inverse une pénalisation des établissements les plus éloignés des autres, en raison du financement forfaitaire retenu pour chaque transport ; des effets non préparés et souvent dommageables sur une offre de transport souvent constituée d’une myriade d’entreprises artisanales ne pouvant candidater seules à un appel d’offre ; une complexité technique excessive et l’absence de préparation des établissements, malgré une phase de transition de 21 mois. 372 « Pause » matérialisée par la circulaire n° DSS/1A/DGOS/R2/2019/35, 12 février 2019.
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 275 l’appréciation de leurs besoins et de leurs pratiques par les établissements de santé et la définition préalable par les transporteurs de réponses à apporter à cette évolution (concurrence, regroupement total ou partiel, « tours de rôle » éventuels). Une concertation sous l’égide des ARS était ainsi recommandée, afin d’établir les conditions d’une « concertation et d’une coopération territoriales » 373.
 
@@ -5483,7 +5160,6 @@ Avec ces précautions, l’intégration aux budgets des établissements hospital
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Dans le champ médico-social, la prise en charge des dépenses de transport par les établissements constitue la règle et la facturation à l’assurance maladie par les transporteurs l’exception. Afin de mettre sous tension l’ensemble des dépenses de transport médico-social, il conviendrait d’intégrer ce poste de dépenses aux budgets des centres médico-psycho-pédagogiques (CMPP) et d’action médico-sociale précoce (CAMPS).
 
@@ -5500,7 +5176,6 @@ En lien avec cette évolution, le caractère médicalisé de la prescription dev
 l’assurance maladie, p. 309-338, et septembre 2015, chapitre X L’insuffisance rénale chronique terminale : favoriser des prises en charge plus efficientes, p. 345-378, La Documentation française, disponibles sur www.ccomptes.fr. 378 Article R. 322-10 du code de la sécurité sociale. 379 Sur cette notion, voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, chapitre V Le virage ambulatoire du système de santé : de nouvelles transformations à engager, en ville comme à l’hôpital, p. 169-202, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 277
 
@@ -5518,7 +5193,6 @@ Afin de faire jouer à la franchise un rôle plus actif dans la maîtrise des d�
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### C - Organiser les transports de manière plus cohérente
 
@@ -5533,7 +5207,6 @@ Au niveau départemental, le suivi des professionnels du transport de malades re
 [^381]: 381 Coprésidée par le directeur général de l’ARS et le préfet, cette instance comprend le médecin responsable du SAMU, le médecin chef du SDIS, quatre représentants des organisations professionnelles les plus représentatives, le représentant de l’association départementale des transports sanitaires d’urgence la plus représentative, deux directeurs d’établissements de santé (un public et un privé), deux représentants des collectivités territoriales et un médecin d’exercice libéral. Elle donne un avis préalable au retrait par l'ARS de l'agrément nécessaire aux transports par ambulance ou par VSL.
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 279
 
@@ -5553,7 +5226,6 @@ Une orientation analogue devrait s’appliquer au secteur médico-social, dans l
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 3 - Assurer une meilleure adéquation des véhicules aux besoins
 
@@ -5572,7 +5244,6 @@ En 2010, le rapport Eyssartier383 soulignait la relative pauvreté des données 
 [^383]: 383 EYSSARTIER, Didier, Rénovation du modèle économique pour le transport sanitaire terrestre, septembre 2010.
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 281
 
@@ -5588,7 +5259,6 @@ Une dématérialisation complète de l’ensemble des données entrant dans la f
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -5611,7 +5281,6 @@ La Cour formule ainsi les recommandations suivantes :
 \23. responsabiliser les patients en instaurant un plafond annuel spécifique pour les franchises applicables aux transports de malades, distinct de celui qui continuerait à être appliqué par ailleurs aux actes
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES TRANSPORTS PROGRAMMÉS DANS LES SECTEURS SANITAIRE ET MÉDICO-SOCIAL : DES ENJEUX À MIEUX RECONNAÎTRE, UNE RÉGULATION À RECONSTRUIRE 283
 
@@ -5626,7 +5295,6 @@ paramédicaux et aux médicaments (ministère chargé de la santé, CNAM) ;
 \27. placer sous un pilotage opérationnel unifié les trois secteurs des transports sanitaires, des taxis conventionnés et des transports médico-sociaux, sur le plan national comme local (ministère chargé de la santé).
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre VII
 
@@ -5637,7 +5305,6 @@ paramédicaux et aux médicaments (ministère chargé de la santé, CNAM) ;
 ## à la définition de l’offre de soins
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 287
 
@@ -5657,7 +5324,6 @@ En 2018, les juridictions financières ont effectué une enquête sur ce domaine
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Malgré l’augmentation rapide des dépenses qu’ils enregistrent, les actes et consultations externes restent un domaine d’activité largement méconnu, y compris par les établissements eux-mêmes (I). Au-delà des actions visant à améliorer leur organisation et leur facturation par les établissements de santé, les actes et consultations externes doivent pleinement concourir aux politiques engagées par les pouvoirs publics afin de recomposer l’offre de soins hospitaliers et améliorer l’accès aux soins des patients dans le cadre territorial (II).
 
@@ -5670,7 +5336,6 @@ Si elles représentent une part réduite de l’ONDAM hospitalier (5,3 %), les d
 [^389]: 389 ATIH, « chiffres clés, activité externe 2016 ». Ces chiffres couvrent l’activité externe en MCO et soins de suite et de réadaptation (SSR). 390 DREES (SAE 2016).
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 289
 
@@ -5680,17 +5345,15 @@ LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER
 
 En 2017, l’assurance maladie a financé près de 4,2 Md€ de dépenses au titre des actes et consultations externes (dont 3,7 Md€ au titre des établissements publics et 0,5 Md€ au titre des établissements privés non lucratifs). Entre 2013 et 2017, les dépenses d’ACE qu’elle prend en charge ont augmenté de 20,5 %, soit une hausse annuelle moyenne de 4,8 %391.
 
-###### Tableau n° 34 : dépenses d’assurance maladie liées aux ACE (2013-2017, en M€)
-
 <!-- tableau id=p289-t348 pages=289 -->
-Tableau n° 34 : dépenses d’assurance maladie liées aux ACE (2013-2017, en M€)
+- **Titre** : Tableau n° 34 : dépenses d’assurance maladie liées aux ACE (2013-2017, en M€)
 
 | 2013 | 2014 | 2015 | 2016 | 2017 | Var. 2017/ 2013 | Var. annuelle moyenne |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 450 | 3 589 | 3 830 | 4 039 | 4 157 | \+20,5 % | \+4,8 % |
-<!-- /tableau -->
 
-Source : ATIH (Ovalide).
+- **Source** : ATIH (Ovalide).
+<!-- /tableau -->
 
 En 2017, les dépenses d’assurance maladie relatives aux ACE étaient constituées, pour 44 % d’actes inscrits à la NGAP392 (consultations de généralistes, de spécialistes, biologie…), pour 35 % d’actes de la CCAM393 (actes de radiologie, d’échographie, de chirurgie et actes techniques médicaux) et pour 21 % de forfaits (ATU394, forfait de sécurité et d’environnement, etc.).
 
@@ -5700,12 +5363,9 @@ Un peu plus du quart correspondait à l’activité des services d’urgences (s
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
-
-###### Tableau n° 35 : nature des dépenses d’assurance maladie relatives aux actes et consultations externes en 2017
 
 <!-- tableau id=p290-t203 pages=290 -->
-Tableau n° 35 : nature des dépenses d’assurance maladie relatives aux actes et consultations externes en 2017
+- **Titre** : Tableau n° 35 : nature des dépenses d’assurance maladie relatives aux actes et consultations externes en 2017
 
 |  | Montant (en M€) | Dont urgences (en M€ et en % du total) | Dont urgences (en M€ et en % du total) |
 | --- | --- | --- | --- |
@@ -5727,9 +5387,9 @@ Tableau n° 35 : nature des dépenses d’assurance maladie relatives aux actes 
 | Forfaits alternatives à la dialyse en centre | 3 | - | - |
 | Forfait prestation intermédiaire | 1 | - | - |
 | Total | 4 157 | 1 140 | 27 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ATIH (Ovalide).
+- **Source** : Cour des comptes, d’après ATIH (Ovalide).
+<!-- /tableau -->
 
 Au cours de la période examinée, l’augmentation des dépenses d’assurance maladie relative aux ACE a nettement dépassé celle des postes comparables de soins de ville en moyenne annuelle : +6,1 % contre +3 % pour les consultations et les actes techniques médicaux ; +4,1 % contre +1 % pour les actes de biologie. Les dépenses de soins médicaux et d’analyses biologiques se déportent ainsi de manière croissante vers l’hôpital, en dehors même des urgences (qui représentent une part stable de 27 % des dépenses entre 2013 et 2017).
 
@@ -5740,7 +5400,6 @@ Au-delà d’une facturation plus exhaustive à l’assurance maladie liée à l
 [^395]: 395 Facturation individuelle des établissements de santé ou FIDES (voir infra).
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 291
 
@@ -5758,14 +5417,11 @@ Ainsi, l’évolution des dépenses liées à la NGAP et à la CCAM reflète pou
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Par ailleurs, les dépenses liées aux forfaits techniques d’imagerie (FTN), dont la progression était particulièrement élevée, décélèrent en 2017, sous l’effet de mesures tarifaires prises par l’assurance maladie400.
 
-###### Tableau n° 36 : évolution des dépenses d’assurance maladie liées aux quatre principaux postes d’ACE (2013-2017)
-
 <!-- tableau id=p292-t262 pages=292 -->
-Tableau n° 36 : évolution des dépenses d’assurance maladie liées aux quatre principaux postes d’ACE (2013-2017)
+- **Titre** : Tableau n° 36 : évolution des dépenses d’assurance maladie liées aux quatre principaux postes d’ACE (2013-2017)
 
 |  | 2014/2013 | 2015/2014 | 2016/2015 | 2017/2016 | Var. annuelle moyenne |
 | --- | --- | --- | --- | --- | --- |
@@ -5774,30 +5430,27 @@ Tableau n° 36 : évolution des dépenses d’assurance maladie liées aux quatr
 | › FTN401 | \+3,0 % | \+11,3 % | \+12,6 % | \+4,2 % | \+7,7 % |
 | › ATU | \+3,5 % | \+2,2 % | -5,1 % | \+1,3 % | \+0,4 % |
 | Total ACE | \+4,0 % | \+6,8 % | \+5,4 % | \+2,9 % | \+4,8 % |
-<!-- /tableau -->
 
-Champ : hors dialyse et IVG. Source : ATIH.
+- **Champ** : hors dialyse et IVG. Source : ATIH.
+<!-- /tableau -->
 
 De la même façon, les dépenses d’assurance maladie liées aux ATU, qui ressortent en forte baisse entre 2015 et 2016, ont été affectées en réalité par une réduction de leur taux de remboursement402. Le montant remboursé par l’assurance maladie a ainsi baissé, alors même que le nombre de passages et la dépense globale (tous financeurs confondus) continuaient à augmenter à un rythme rapide.
 
-###### Tableau n° 37 : évolution comparée du nombre de passages aux urgences et des dépenses liées au forfait ATU (2013-2017)
-
 <!-- tableau id=p292-t506 pages=292 -->
-Tableau n° 37 : évolution comparée du nombre de passages aux urgences et des dépenses liées au forfait ATU (2013-2017)
+- **Titre** : Tableau n° 37 : évolution comparée du nombre de passages aux urgences et des dépenses liées au forfait ATU (2013-2017)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | Var. annuelle moyenne |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de passages facturés (en millions) | 11,9 | 12,4 | 12,9 | 13,5 | 13,6 | \+3,4 % |
 | Total des dépenses (en M€) | 308,1 | 318,7 | 333,0 | 346,5 | 350,5 | \+3,3 % |
 | Part des dépenses remboursées par l’assurance maladie (en M€) | 289,6 | 299,6 | 306,1 | 290,5 | 294,4 | \+0,4 % |
-<!-- /tableau -->
 
-Source : ATIH (Ovalide).
+- **Source** : ATIH (Ovalide).
+<!-- /tableau -->
 
 [^400]: 400 Baisse de tarifs des scanners et IRM, création d’un tarif pour les TEP (tomographie par émission de positions) et TEP/SCAN amortis au-delà de 7 ans, évolution des seuils d’activité de référence. 401 FTN : Forfait technique scanner ou IRM. 402 Depuis octobre 2015, une participation de 20 % est demandée aux assurés au titre des forfaits ATU.
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 293
 
@@ -5815,7 +5468,6 @@ L’activité d’ACE est réputée par nature déficitaire pour les établissem
 
 <!-- p. 294 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En raison de la faiblesse de leurs outils de comptabilité analytique et du manque de fiabilité des données recueillies, la plupart des établissements contrôlés ont éprouvé des difficultés à documenter cet aspect de l’enquête des juridictions financières.
 
@@ -5832,7 +5484,6 @@ Si l’équilibre financier paraît difficilement atteignable en l’état - les
 [^406]: 406 En 2012, la DREES a mis en évidence un effet négatif des consultations externes sur la marge d’exploitation des hôpitaux publics sur la période 2005-2009 (EVAIN, Franck, YILMAZ, Engin, Les déterminants de la rentabilité des établissements de santé, Panorama des établissements de santé, 2012). Selon la Fédération des établissements hospitaliers et d'aide à la personne privés non lucratifs (FEHAP), les établissements privés non lucratifs, même très bien organisés, seraient déficitaires de 40 à 50 % sur les consultations médicales externes.
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 295
 
@@ -5850,7 +5501,6 @@ De manière générale, les ACE sont un enjeu peu pris en compte par les établi
 
 <!-- p. 296 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Une visibilité réduite des ACE dans les hôpitaux contrôlés
 
@@ -5863,7 +5513,6 @@ Sauf exception, les établissements ont développé des actions de communication
 [^409]: 409 Le projet d’établissement 2018-2022, le schéma directeur ambulatoire et le plan de retour à l’équilibre énoncent des orientations en matière d’ACE. Néanmoins, aucun document ne formalise l’ensemble des consultations proposées, leur fréquence, les moyens qui leur sont affectés ou le détail des actes effectués. 410 Depuis l’automne 2017, le CHU de Caen déploie un plan global d’optimisation de l’activité d’ACE. Néanmoins, il n’a plus de projet d’établissement depuis 2012, en contravention avec les articles L. 6143-1 et L. 6143-2 du code de la santé publique. 411 53 % des consultants au CHU de Caen sont adressés par un médecin de ville et près d’un tiers au CHU de Lille (contre près de 40 % par un praticien du CHU et 15 % par la propre initiative des patients). Au centre hospitalier de Dôle, 60 % des patients indiquent en revanche être venus de leur propre chef ; seuls 22 % indiquent avoir été adressés par un médecin extérieur et 16 % par le service des urgences. 412 Le médecin traitant peut ainsi obtenir un avis médical, programmer une consultation urgente et organiser une hospitalisation rapide sans passage du patient par les urgences. 413 Comportant le recours à un réseau social et des vidéos sur les parcours de soins (cancer du sein, thorax, chirurgie pédiatrique, maternité).
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 297
 
@@ -5887,7 +5536,6 @@ Les actes et consultations externes sont une catégorie peu analysée et suivie 
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### A - Des innovations organisationnelles à diffuser
 
@@ -5906,7 +5554,6 @@ L’organisation spatiale des consultations externes peut être soit dispersée,
 [^416]: 416 Organisation des consultations externes, secrétariats médicaux et chaîne accueil-facturation-recouvrement.
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 299
 
@@ -5928,7 +5575,6 @@ La mise en place de centres d’appels et de plateformes en ligne peut notableme
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Le retour rapide d’information vers le médecin traitant est en outre crucial. Si le centre hospitalier de Dole a étendu à l’activité externe la « lettre de liaison » prévue pour l’hospitalisation qui doit être transmise au médecin traitant le jour de la sortie du patient, cette pratique est encore très peu répandue.
 
@@ -5943,7 +5589,6 @@ Depuis lors, la loi de financement de la sécurité sociale pour 2018 a fait ent
 [^419]: 419 À l’accueil des urgences, un infirmier reçoit les patients et, lorsque leur état de santé ne requiert pas de soins urgents, les oriente vers des consultations réalisées par des généralistes salariés par l’hôpital. 420 Cour des comptes, Rapport public annuel 2019, Tome II, Les urgences hospitalières : des services toujours trop sollicités, p. 211-239, La Documentation française, disponible sur www.ccomptes.fr. 421 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale 2017, chapitre VII La télémédecine : une stratégie cohérente à mettre en œuvre, p. 297-330, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 301
 
@@ -5967,7 +5612,6 @@ Historiquement, le financement par l’assurance maladie des séjours et ACE li�
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 La loi du 13 août 2004 relative à l’assurance maladie avait prévu le passage à une facturation directe en 2009, à l’instar des établissements privés lucratifs et des professionnels libéraux de santé.
 
@@ -5982,7 +5626,6 @@ Dans les établissements de santé concernés, la mise en œuvre de la FIDES a p
 [^423]: 423 Dans le programme de médicalisation des systèmes d’information (PMSI). 424 Début 2019, le déploiement de FIDES ACE était effectif dans tous les établissements, à l’exception de l’AP-HP et de certains établissements ultramarins. Toutes les recettes d’ACE ne transitent toutefois pas encore par FIDES ACE : les activités dites « à forfait », soit environ 1,2 Md€ en 2017, ne seront intégrées qu’au 1er mars 2020. 425 Avant le projet FIDES, 15 % à 20 % des factures étaient rejetées sur un périmètre étroit de facturation directe (rétrocession de médicaments par les pharmacies hospitalières, soins délivrés aux titulaires de la CMU-C ou de l’AME).
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 303
 
@@ -6004,7 +5647,6 @@ La facturation aux AMC, qui s’appuie essentiellement sur des échanges papiers
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Surtout, selon la direction générale des finances publiques, la part patient non recouvrée au bout d’un an s’élevait, en 2017, à 550 M€ au titre des séjours et des ACE (soit 3 % de la facturation hospitalière). Dans la plupart des établissements contrôlés, l’éloignement des régies des espaces de consultations est peu propice au paiement de son reste à charge par le patient qui quitte directement l’établissement après les soins. À cet égard, les montants encaissés en régie428 sont réduits par rapport aux sommes facturées aux patients au titre des ACE (8 % au centre hospitalier de Compiègne-Noyon, 5,2 % à celui de La Ferté-Bernard, 3,6 % à celui de Niort, 1,2 % au CHU de Caen, 0,3 % au centre hospitalier de Soissons).
 
@@ -6019,7 +5661,6 @@ Longtemps différée429, la révision par le ministère de la santé de la « ci
 [^428]: 428 La régie est une « caisse » de l’hôpital auprès de laquelle le patient peut procéder au règlement des frais hospitaliers restant à sa charge. 429 La circulaire, qui date de 2010, n’a pas été actualisée depuis lors.
 
 <!-- p. 305 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 305
 
@@ -6041,7 +5682,6 @@ Pour corriger les défauts du codage initial, les établissements ont parfois re
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Dans les établissements contrôlés, les conditions de rémunération des prestataires de service qui concourent à optimiser les recettes d’ACE n’ont pas appelé, en l’espèce, d’observations. Un renforcement des compétences internes431 des établissements en matière de codage et de vérification de l’exhaustivité et de l’exactitude des ACE facturés à l’assurance maladie apparaît néanmoins nécessaire.
 
@@ -6056,7 +5696,6 @@ Néanmoins, les évolutions à apporter à l’offre d’ACE ne peuvent être en
 [^431]: 431 La Cour a récemment souligné les écueils d’un recours mal maîtrisé aux consultants, qui appauvrit les compétences internes des établissements publics de santé, et recommandé que ces derniers utilisent en priorité leurs propres ressources ou celles des GHT, en matière d’expertise et de conseil de gestion (référé du 23 avril 2018 à la ministre des solidarités et de la santé sur « Le recours aux marchés publics de consultants par les établissements publics de santé », disponible sur www.ccomptes.fr).
 
 <!-- p. 307 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 307
 
@@ -6080,7 +5719,6 @@ Réalisées par des praticiens d’un établissement de santé dans un autre ét
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Les apports des consultations avancées entre hôpitaux
 
@@ -6093,7 +5731,6 @@ Dans les CHU, qui proposent des consultations de recours très spécialisées, l
 [^435]: 435 Chirurgie du cancer, neurochirurgie, urologie, endocrinologie, gastro-entérologie, gériatrie, gynécologie, pédiatrie, pneumologie, rhumatologie, maladies vasculaires.
 
 <!-- p. 309 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 309
 
@@ -6111,7 +5748,6 @@ Compte tenu des inégalités qui affectent la répartition géographique de l’
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Des hôpitaux publics qui assurent des soins médicaux de proximité
 
@@ -6126,7 +5762,6 @@ Trois mesures sont prévues à cet effet : la labellisation d’ici à 2022 de 5
 [^440]: 440 Dans le département de l’Allier, les densités en médecins généralistes (142 médecins pour 100 000 habitants) et spécialistes (136) sont très en retrait par rapport aux densités régionales (158 et 182) et nationales (155 et 185). 441 Ces orientations ont été traduites dans la loi de financement de la sécurité sociale pour 2019, la loi du 24 juillet 2019 relative à l’organisation et à la transformation du système de santé, ainsi qu’un accord interprofessionnel en faveur du développement de l'exercice coordonné et du déploiement des communautés professionnelles territoriales de santé approuvé par un arrêté du 21 août 2019. 442 Qui pratiqueront des activités de médecine polyvalente, de soins aux personnes âgées, des consultations de spécialités, des consultations non programmées et de soins de suite et de réadaptation. Ils devront disposer d’un plateau technique de biologie et d’imagerie, d’équipes mobiles et d’équipements en télémédecine.
 
 <!-- p. 311 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LES ACTES ET CONSULTATIONS EXTERNES À L’HÔPITAL : UNE ACTIVITÉ À INTÉGRER À LA DÉFINITION DE L’OFFRE DE SOINS 311
 
@@ -6146,7 +5781,6 @@ Pour autant, ce pan d’activité est largement méconnu par le ministère de la
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 D’autres progrès de gestion de l’activité d’actes et de consultations externes sont nécessaires, avec un soutien accru du ministère de la santé. Ainsi, les établissements de santé doivent organiser cette activité de manière plus efficiente afin de mieux en maîtriser les coûts et réduire son déséquilibre financier. Par ailleurs, le prochain achèvement de la mise en place d’une facturation directe, longtemps différée, marque un progrès important pour l’exhaustivité et l’exactitude de la facturation des ACE à l’assurance maladie. Il doit s’accompagner d’une clarification du champ des ACE par rapport à celui des séjours hospitaliers de jour.
 
@@ -6161,7 +5795,6 @@ La Cour formule ainsi les recommandations suivantes :
 \30. accompagner plus efficacement l’exercice de leur activité externe par les établissements de santé en fiabilisant les données de recettes et de coûts liées à cette activité et en faisant connaître les pistes de résorption des écarts de coûts par rapport aux établissements les plus performants de taille comparable (ministère chargé de la santé, ATIH, ANAP, ARS).
 
 <!-- p. 313 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre VIII
 
@@ -6172,7 +5805,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## à mieux organiser
 
 <!-- p. 315 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 315
 
@@ -6192,7 +5824,6 @@ Les efforts substantiels développés par le ministère de la santé, l’ABM et
 
 <!-- p. 316 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### I - Des résultats significatifs, mais qui peinent à couvrir les besoins en greffons
 
@@ -6215,7 +5846,6 @@ Les dispositions d’application de la loi prises par le décret du 11 août 201
 [^447]: 447 Pour être valide, l’attestation doit être transcrite par écrit par le proche, être datée et signée, et préciser le contexte et les circonstances de l’expression du refus du défunt.
 
 <!-- p. 317 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 317
 
@@ -6237,7 +5867,6 @@ Le financement du dispositif sanitaire du prélèvement et de la transplantation
 
 <!-- p. 318 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En 2017, plus de 337 M€ ont été consacrés à la greffe par l’assurance maladie, dont 160 M€ pour la tarification à l’activité des séjours liés à l’opération de transplantation elle-même, près de 66 M€ pour le prélèvement, 62 M€ pour le suivi post-greffe donnant lieu à des séjours à l’hôpital, notamment en cas de rejet et 50 M€ pour des activités transversales.
 
@@ -6254,7 +5883,6 @@ Dans les cas où la comptabilité analytique de l’hôpital a permis à la Cour
 [^449]: 449 Comme l’indique l’ATIH, des différences irréconciliables de périmètre ne permettent pas de comparer les tarifs directement aux coûts. Dans ces conditions, elle reconstitue des « tarifs issus des coûts » théoriques, qui fournissent une représentation approchée des marges réalisées sur tel ou tel type de séjour.
 
 <!-- p. 319 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 319
 
@@ -6278,7 +5906,6 @@ Entre 2013 et 2017, le nombre total annuel des greffes d’organe s’est accru 
 
 <!-- p. 320 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Graphique n° 21 : nombre de greffes, tous organes (2008-2017)
 
@@ -6311,7 +5938,6 @@ La position relative de la France s’est en outre améliorée au cours des dern
 [^452]: 452 Il s’agit d’un type de cellule à l’origine de toutes les lignées de cellules sanguines, qui intervient lors du processus de production des cellules présentes dans le sang. 453 Direction européenne de la qualité du médicament et soins de santé du Conseil de l’Europe, Newsletter transplant, International figures on donation and transplantation 2017, vol. 23, 2018. 454 La Chine et le Japon ne sont toutefois pas couverts par ces statistiques.
 
 <!-- p. 321 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 321
 
@@ -6319,10 +5945,8 @@ LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 3
 
 Malgré l’augmentation du nombre de greffes, celui des personnes en attente d’une greffe progresse encore plus rapidement. Entre 2012 et 2018, il est ainsi passé de 10 648 à 16 413 (+54,1 %).
 
-###### Tableau n° 38 : nombre d’inscrits en liste d’attente pour les greffes d’organe (2012-2018, au 1er janvier)
-
 <!-- tableau id=p321-t283 pages=321 -->
-Tableau n° 38 : nombre d’inscrits en liste d’attente pour les greffes d’organe (2012-2018, au 1er janvier)
+- **Titre** : Tableau n° 38 : nombre d’inscrits en liste d’attente pour les greffes d’organe (2012-2018, au 1er janvier)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6334,9 +5958,9 @@ Tableau n° 38 : nombre d’inscrits en liste d’attente pour les greffes d’o
 | Poumon | 147 | 127 | 167 | 156 | 160 | 110 | 127 |
 | Rein | 9 089 | 9 892 | 10 818 | 11 807 | 12 541 | 13 513 | 14 291 |
 | Total | 10 648 | 11 635 | 12 790 | 13 839 | 14 577 | 15 538 | 16 413 |
-<!-- /tableau -->
 
-Source : ABM.
+- **Source** : ABM.
+<!-- /tableau -->
 
 Les principaux organes donnant lieu à des greffes sont concernés : le rein (+57,2 %), le foie (+52,2 %), le pancréas (+62,8 %), et, à un moindre degré, le cœur (+6 %). De ce fait, malgré les progrès réalisés dans le traitement des patients en attente de greffe, le nombre de décès de personnes inscrites en liste d’attente reste élevé, autour de 600 par an depuis plusieurs années.
 
@@ -6348,7 +5972,6 @@ Les greffes de moelle ne sont pas, sur un plan global, caractérisées par la m�
 
 <!-- p. 322 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’extrême rareté des bons appariements, qui sont de l’ordre d’une chance sur un million en raison des contraintes immunologiques, rend difficile la couverture des besoins nationaux par les seules ressources des dons faits en France. Ce phénomène est en outre accentué par le nombre réduit de prélèvements en France, qui fait que l’objectif du 2ème plan greffe 2012-2016 de couvrir, à des fins de sécurité, 35 % des besoins par des greffons nationaux n’a pu être atteint457. Pour pallier ces difficultés, la France participe à un réseau mondial interconnecté regroupant 73 pays, qui démultiplie les sources possibles de greffons.
 
@@ -6367,7 +5990,6 @@ Prolongeant les résultats obtenus, le plan greffes 2017-2021 prévoit la réali
 [^457]: 457 Ce déséquilibre se manifeste aussi par le fait que seuls 40 % des prélèvements réalisés en France vont à un patient étranger. 458 Soit, en 2018, 1 743 prélèvements sur des sujets en état de mort encéphalique.
 
 <!-- p. 323 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 323
 
@@ -6389,7 +6011,6 @@ Les débats qui ont entouré les campagnes de communication de l’ABM, puis l�
 
 <!-- p. 324 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Sans remettre en cause la disponibilité de greffons, cet afflux a mis en difficulté l’ABM, qui a dû, pendant une courte période, augmenter fortement le nombre de ses agents affectés à la réception, au contrôle et à l’enregistrement des courriers de refus. Elle assure avoir pu dans tous les cas effectuer les vérifications légales obligatoires, si bien qu’aucune personne ayant notifié une opposition au registre national n’a fait l’objet d’un prélèvement.
 
@@ -6404,7 +6025,6 @@ Les équipes de coordination hospitalière organisées dans les établissements 
 [^461]: 461 La mort encéphalique ou mort cérébrale désigne l'arrêt brutal, définitif et irrémédiable de toutes les activités du cerveau. Ce cas, relativement rare, permet souvent le prélèvement dans la mesure où les organes concernés demeurent irrigués. 462 3 547 en 2014, 3 579 en 2015, 3 676 en 2016, 3 539 en 2017 (source : ABM). 463 Ainsi, dans toute l’année 2017, l’hôpital de Saumur n’a signalé que 6 cas, qui n’ont en définitive donné lieu à aucune transplantation ; celui de Château-Gontier a procédé à 13 signalements, pour deux prélèvements finalement réalisés.
 
 <!-- p. 325 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 325
 
@@ -6416,7 +6036,6 @@ Afin de mieux orienter l’action de la coordination hospitalière et des servic
 
 <!-- p. 326 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 3 - Des résultats contrastés pour les prélèvements sur des sujets en état d’arrêt cardiaque Maastricht II et III
 
@@ -6435,7 +6054,6 @@ Cette activité mobilise, pour être menée à bien dans de bonnes conditions, u
 En termes de résultats globaux, l’activité a plafonné, puis a régressé à partir de 2017, année où elle est passée en deçà de 40 prélèvements pour toute la France, avant de s’effondrer en 2018 avec 20 prélèvements, loin de l’objectif fixé pour 2021 par le plan greffes (100 greffes d’organe). Dans les établissements de santé entrant dans le champ de l’enquête de la Cour, cette activité est confrontée à de grandes difficultés découlant notamment de contraintes d’organisation, au point que sa pérennité est parfois incertaine dans certains établissements (Angers, Rennes).
 
 <!-- p. 327 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 327
 
@@ -6453,7 +6071,6 @@ Selon les données publiées par le United States Renal Data System (USRDS) en 2
 
 <!-- p. 328 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Le plan greffe 2017-2021 a une ambition encore plus élevée que pour Maastricht III. Ainsi, il vise 1 000 greffes de reins issues de donneurs vivants en 2021. Cet objectif prolonge la progression intervenue depuis le début de la décennie467 et s’inspire des résultats de certains de nos voisins.
 
@@ -6472,7 +6089,6 @@ Enfin, les donneurs peuvent être découragés par les conditions économiques q
 [^467]: 467 En 2010, 283 greffes rénales avaient été effectuées à partir de donneurs vivants. 468 97 % pour le rein, 3 % pour le foie. 469 Un rein est donné, l’autre conservé. Des prélèvements hépatiques sur donneur vivant sont également pratiqués, mais beaucoup plus rarement. 470 Au Royaume-Uni, contrairement à la France, le lien familial ou affectif stable avec le candidat à la greffe n’est pas exigé. Par ailleurs, des programmes d’appariement faisant intervenir de multiples paires de donneurs – receveurs y sont autorisés, alors qu’ils sont limités à deux couples en France. Afin de favoriser le développement du don croisé, le projet de loi relatif à la bioéthique en cours d’examen par le Parlement prévoit notamment de l’étendre à quatre paires de donneurs – receveurs.
 
 <!-- p. 329 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 329
 
@@ -6496,7 +6112,6 @@ Cette évolution a eu une portée considérable, puisque 35,5 % des sujets en é
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 29,7 % en 2011 et 41,3 % en 2017. Par ailleurs, des prélèvements sur des sujets souffrant de certaines pathologies (hépatite C) se sont développés et le plan greffe prévoit d’étudier la faisabilité de greffes à partir de porteurs de marqueurs des virus HTLV 1-2 et VIH472. Au-delà, des tentatives de greffe sont engagées dans des cas d’incompatibilité immunitaire entre le donneur et le receveur.
 
@@ -6513,7 +6128,6 @@ Tandis que les besoins augmentent, les sources traditionnelles de greffons régr
 [^472]: 472 Dans tous ces cas, les prélèvements sur des personnes souffrant de la pathologie en question sont destinés à des personnes atteintes de la même maladie. Cette opération permettrait d’augmenter le nombre de greffons disponibles. 473 Les cas pour lesquels les indications de greffe diminuent sont en revanche rares. On peut principalement citer les greffes de foie pour les patients atteints d’hépatite C, que les nouvelles molécules apparues depuis 2014 tendent à faire disparaître.
 
 <!-- p. 331 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 331
 
@@ -6531,7 +6145,6 @@ En outre, il convient d’améliorer l’efficacité des équipes de coordinatio
 
 <!-- p. 332 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 3 - Mieux prévenir les pathologies à l’origine de besoins de greffe
 
@@ -6546,7 +6159,6 @@ Selon la caisse nationale d’assurance maladie (CNAM), la part des patients tra
 [^475]: 475 Voir NJAMFA, Léa, Démarche anticipée au don d’organes : évaluation des pratiques professionnelles des médecins urgentistes dans les services d’accueil des urgences de la région Pays-de-Loire, thèse pour le diplôme d’État de docteur en médecine, octobre 2018. Voir aussi LIBOT, Jérôme, La démarche anticipée de don d’organes à l’hôpital, Soins, vol. 61, n° 808, septembre 2016, p. 44-46. 476 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, chapitre X L’insuffisance rénale chronique terminale : favoriser des prises en charge plus efficientes, p. 345-378, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 333 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 333
 
@@ -6562,7 +6174,6 @@ Ces nouveaux dispositifs, qui se sont multipliés au cours des années récentes
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### B - Porter une attention renouvelée à l’égalité des chances des patients
 
@@ -6581,7 +6192,6 @@ Devant cette déstabilisation de la greffe, le gouvernement fédéral a proposé
 L’inscription sur la liste d’attente est une source significative d’inégalités entre les candidats à la greffe, notamment dans le cas du rein. Les pratiques des néphrologues diffèrent : certains inscrivent très tôt leurs patients ; d’autres attendent que leur état de santé se dégrade et nécessite une greffe à plus courte échéance ; d’autres enfin inscrivent certains patients, mais les placent aussitôt en contre-indication temporaire de greffe.
 
 <!-- p. 335 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 335
 
@@ -6601,7 +6211,6 @@ Ce progrès indéniable s’accompagne toutefois de difficultés qui n’ont pas
 
 <!-- p. 336 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Depuis la mise en service d’une nouvelle version de l’algorithme en 2015, l’ABM a atténué la portée de l’absence de mutualisation d’une partie des greffons. Ainsi, elle a unifié les principes d’appariement aux niveaux local et national, mis en œuvre une mutualisation dans le cadre national des greffons non conservés par les établissements (au lieu d’une mutualisation interne aux régions administratives de l’agence) et défini des règles visant à favoriser les jeunes receveurs484 et certaines compatibilités, ainsi qu’à limiter les écarts d’âge entre donneurs et receveurs.
 
@@ -6618,7 +6227,6 @@ Des faiblesses affectent toutefois la fiabilité du système de données.
 [^484]: 484 Des études subséquentes de l’ABM ont mis en évidence un effet réel de réduction de la durée d’attente pour cette catégorie, aux dépens il est vrai des patients plus âgés. 485 Notamment le Comité national consultatif d’éthique, le conseil d’orientation de l’ABM et les associations de patients.
 
 <!-- p. 337 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 337
 
@@ -6636,7 +6244,6 @@ Les négligences et mauvaises pratiques qui affectent les données prises en com
 
 <!-- p. 338 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### C - Renforcer la surveillance de l’ensemble des maillons de la chaîne de la greffe
 
@@ -6653,7 +6260,6 @@ L’ABM a engagé plusieurs actions visant à rendre plus efficace le dispositif
 [^489]: 489 ABM, Rapport annuel sur le dispositif de biovigilance, 2017. Selon ce même document, 741 déclarations de biovigilance dans le domaine des greffes ou de l’administration d’un produit issu du corps humain ont été effectuées en 2017, contre 564 en 2016.
 
 <!-- p. 339 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 339
 
@@ -6671,7 +6277,6 @@ L’état de santé des patients greffés appelle lui aussi un suivi attentif. S
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 3 - Suivre plus étroitement les performances des équipes de greffe
 
@@ -6688,7 +6293,6 @@ Sur un plan économique, les greffes présentent un avantage démontré par rapp
 [^492]: 492 L’observation des résultats à trois mois et un système de relance pour l’obtention des données visent à ramener à quatre mois le décalage entre les résultats et les transplantations.
 
 <!-- p. 341 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 341
 
@@ -6712,7 +6316,6 @@ Afin de favoriser la qualité et la sécurité des soins, l’autorisation des a
 
 <!-- p. 342 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Une réflexion devrait par ailleurs être engagée sur le maillage des laboratoires d’analyse, généralement communs aux organes et à la moelle osseuse. Si, dans le premier cas, la nécessité de sécuriser le suivi et de disposer de résultats très rapidement et à toute heure du jour et de la nuit impose un maillage assez étroit (29 laboratoires au total, soit plus d’un par région495) et un fonctionnement 24 heures sur 24496, les contraintes sont moindres s’agissant des greffes de cellules souches hématopoïétiques. Dans ce dernier cas au moins, des économies d’échelle permettant de réduire les tarifs pourraient être réalisées en spécialisant un nombre réduit de plateformes, dont une ouverture nocturne ne serait pas nécessaire497.
 
@@ -6727,7 +6330,6 @@ La construction complexe de la rémunération des activités liées à la greffe
 [^495]: 495 14 dépendent d’un CHU, 15 de l’Établissement français du sang. 496 Dans quelques cas au moyen de conventions passées avec d’autres laboratoires. 497 Dans le domaine des greffes de cellules souches hématopoïétiques en effet, à l’exception de la sous-catégorie des greffes haplo-identiques, les analyses doivent être généralement réalisées avant la greffe, donc sans urgence. 498 Pour cet organe au prélèvement difficile, la France est très en retard par rapport à ses voisins (prélèvements de 1,2 par million d’habitant en 2015, contre 3,8 au Royaume-Uni, 6 en Norvège, 3,1 en Suède, 2,1 en Espagne, etc.). L’ABM recense un nombre très élevé de refus « pour raisons logistiques », indice d’une organisation perfectible.
 
 <!-- p. 343 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA POLITIQUE DES GREFFES : UNE CHAÎNE DE LA GREFFE FRAGILE À MIEUX ORGANISER 343
 
@@ -6745,7 +6347,6 @@ Au-delà de réussites indéniables, plusieurs signes préoccupants affectent ce
 
 <!-- p. 344 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Afin de donner un nouvel élan à la politique des greffes, il convient notamment d’actionner les leviers qui peuvent conduire, à moyen terme, à rééquilibrer l’offre et la demande de greffons, d’identifier et de faire prévaloir les modes d’organisation du prélèvement les plus pertinents, de mettre en œuvre un plan de sécurisation des pratiques des équipes de transplantation et des données médicales des patients greffés et de resserrer les règles d’autorisation des activités de transplantation.
 
@@ -6764,7 +6365,6 @@ La Cour formule ainsi les recommandations suivantes :
 \35. rationaliser l’implantation des laboratoires d’analyse spécialisés pour la greffe (ministère chargé de la santé, Agence de la biomédecine).
 
 <!-- p. 345 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre IX
 
@@ -6773,7 +6373,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## une efficience à renforcer
 
 <!-- p. 347 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 347
 
@@ -6793,7 +6392,6 @@ Cette enquête fait ressortir la diversité de l’offre de PMA, supervisée par
 
 <!-- p. 348 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### I - Une offre diversifiée, un coût significatif pour l’assurance maladie
 
@@ -6812,7 +6410,6 @@ Supervisé par l’Agence de la biomédecine (ABM), qui suit les activités de P
 [^501]: 501 La première fécondation in vitro a été effectuée au Royaume-Uni en 1978. 502 La première FIV par ICSI a été effectuée en Belgique en 1992.
 
 <!-- p. 349 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 349
 
@@ -6830,7 +6427,6 @@ De premiers résultats confirment les risques propres à la PMA, mis en lumière
 
 <!-- p. 350 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Ces constats confirment la nécessité d’un suivi thérapeutique attentif des femmes engagées dans un parcours de FIV et des nouveau-nés qui en sont issus.
 
@@ -6851,7 +6447,6 @@ L’offre sanitaire de PMA comprend 103 centres clinico-biologiques pratiquant l
 [^506]: 506 ABM, Rapport annuel 2018 sur le dispositif de vigilance relatif à l’assistance médicale à la procréation, juillet 2019. 507 L’ABM incite néanmoins les centres dont les résultats ajustés affichent un écart significatif par rapport à la norme à entreprendre le cas échéant des actions correctrices. Un accompagnement individuel des centres en difficulté est proposé par l’agence dès lors que les difficultés sont observées sur plusieurs années.
 
 <!-- p. 351 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 351
 
@@ -6869,7 +6464,6 @@ Un peu plus de la moitié des départements, concentrant plus de 70 % de la popu
 
 <!-- p. 352 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Carte n° 4 : offre de soins en fécondation in vitro (2016)
 
@@ -6878,7 +6472,6 @@ Ainsi, la densité de l’offre de FIV, qui requiert plusieurs déplacements dan
 Plus nombreuse que celle de FIV, l’offre d’insémination est aussi plus largement répandue sur le territoire. En 2016, les 180 laboratoires pratiquant la préparation de spermatozoïdes en vue d’une insémination (laboratoires indépendants ou intégrés aux centres clinico-biologiques) ont eu une activité médiane de 196 inséminations ; environ un quart d’entre
 
 <!-- p. 353 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 353
 
@@ -6896,12 +6489,9 @@ Le coût de la PMA pour l’assurance maladie peut cependant être approché en 
 
 <!-- p. 354 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
-
-###### Tableau n° 39 : coût d’une tentative de PMA pour l’assurance- maladie (2016)
 
 <!-- tableau id=p354-t210 pages=354 -->
-Tableau n° 39 : coût d’une tentative de PMA pour l’assurance- maladie (2016)
+- **Titre** : Tableau n° 39 : coût d’une tentative de PMA pour l’assurance- maladie (2016)
 
 |  | Public et privé non lucratif (en euros) | Privé lucratif (en euros) |
 | --- | --- | --- |
@@ -6910,9 +6500,9 @@ Tableau n° 39 : coût d’une tentative de PMA pour l’assurance- maladie (201
 | ICSI | 4 368 | 3 322 |
 | FIV + TEC | 4 252 | 3 205 |
 | ICSI + TEC | 4 419 | 3 572 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données de l’ABM et les tarifs 2016.
+- **Source** : Cour des comptes d’après des données de l’ABM et les tarifs 2016.
+<!-- /tableau -->
 
 D’après cette estimation, les prises en charge dans les cliniques privées apparaissent moins coûteuses pour l’assurance maladie que celles assurées par l’hôpital public, l’écart de coût pour l’assurance maladie étant de l’ordre de 25 %, après prise en compte des honoraires facturés par les praticiens exerçant en clinique, à l’occasion du séjour pour prélèvement d’ovocytes. Au moins pour partie, cet écart traduit une différence de patientèle entre les secteurs publics et privés de tarification.
 
@@ -6925,23 +6515,20 @@ Les dépenses d’assurance maladie prises en compte recouvrent les séjours dan
 [^510]: 510 Tarif moyen 2018 du GHS 13C16J de prélèvement d’ovocytes en ambulatoire dans les établissements publics et privés non lucratifs : 1 169 € ; tarif moyen 2018 dans les établissements privés lucratifs : 339 €, plus 137 € d’honoraires moyens.
 
 <!-- p. 355 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 355
 
-###### Dépenses moyennes par patiente, prises en charge par l’assurance maladie, avant et après prélèvement d’ovocytes
-
 <!-- tableau id=p355-t207 pages=355 -->
-Dépenses moyennes par patiente, prises en charge par l’assurance maladie, avant et après prélèvement d’ovocytes
+- **Titre** : Dépenses moyennes par patiente, prises en charge par l’assurance maladie, avant et après prélèvement d’ovocytes
 
 | Type d’établissement | Nombre de patientes de l’échantillon | 6 mois précédents | Dépenses moyennes (€) › 6 mois précédents | Dépenses moyennes (€) › 12 mois suivants |
 | --- | --- | --- | --- | --- |
 | Secteur privé lucratif | 3 037 |  | 3 146 | 7 509 |
 | Secteurs public et privé non lucratif | 3 483 |  | 3 632 | 8 153 |
 | Total | 6 520 |  | 3 406 | 7 853 |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes, d’après des données du SNDS.
+- **Source** : calculs Cour des comptes, d’après des données du SNDS.
+<!-- /tableau -->
 
 Qu’il s’agisse des dépenses précédant ou suivant l’hospitalisation, leur somme est plus importante pour les patientes ayant fait l’objet d’un prélèvement ovocytaire dans les établissements du secteur public de tarification que dans le secteur privé lucratif.
 
@@ -6955,7 +6542,6 @@ En valorisant, à l’aide de l’estimation de leur coût moyen, les tentatives
 
 <!-- p. 356 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Au regard de cette estimation, le coût moyen pour l’assurance maladie d’une naissance résultant d’une insémination artificielle ressortait en 2016 à 7 088 € et celui d’une naissance résultant d’une fécondation in vitro, toutes modalités confondues, à 13 849 €.
 
@@ -6970,7 +6556,6 @@ L’activité de don de gamètes des centres clinico-biologiques bénéficie d�
 [^513]: 513 L’accueil d’embryons, qui concerne des embryons surnuméraires cédés par des couples n’ayant plus de projet parental, représente une part tout à fait marginale de l’activité de PMA (154 tentatives et 25 naissances en 2016). La mise en œuvre de ce procédé présente une très grande complexité. En outre, il est difficile pour un couple potentiellement donneur « d’abandonner » un embryon qui deviendra après son transfert le frère ou la sœur génétique de l’enfant ou des enfants qu’ils ont déjà conçus grâce à la PMA. 514 Rapport IGAS n° RM2011-024P, État des lieux et perspectives du don d’ovocytes en France, février 2011. 515 Les autres postes correspondent aux surcoûts cliniques (31 %), la préservation de la fertilité (22 %) et le risque viral (7 %).
 
 <!-- p. 357 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 357
 
@@ -6990,7 +6575,6 @@ Certains pays européens présentent cependant des taux de naissance par tentati
 
 <!-- p. 358 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### A - Des marges de progrès en matière de taux de naissances et de grossesses multiples
 
@@ -7005,14 +6589,11 @@ Sans méconnaître l’impact des différences de patientèles et d’indication
 [^518]: 518 Les résultats intégrant les transferts d’embryons congelés ne sont pas renseignés pour tous les pays dans les statistiques européennes. 519 Pour les tentatives intraconjugales en 2016.
 
 <!-- p. 359 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 359
 
-###### Graphique n° 22 : résultats de la fécondation in vitro en Europe (2016)
-
 <!-- tableau id=p359-t209 pages=359 -->
-Graphique n° 22 : résultats de la fécondation in vitro en Europe (2016)
+- **Titre** : Graphique n° 22 : résultats de la fécondation in vitro en Europe (2016)
 
 |  |
 | --- |
@@ -7047,7 +6628,6 @@ Forme d’assistance à la procréation la plus simple, la moins invasive et la 
 
 <!-- p. 360 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Graphique n° 23 : recours à la PMA en Europe (2013)
 
@@ -7098,7 +6678,6 @@ Le taux de succès des tentatives d’insémination (taux d’accouchement moyen
 [^520]: 520 Il est possible de mener à bien jusqu’à quatre cycles d’insémination artificielle pour une même patiente dans une année, alors qu’il est difficile de réaliser plus de deux cycles de FIV au cours de cette même période.
 
 <!-- p. 361 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 361
 
@@ -7118,7 +6697,6 @@ Les inséminations artificielles sont elles aussi à l’origine d’un risque a
 
 <!-- p. 362 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### B - Des résultats médiocres en matière de PMA avec don de gamètes, malgré des progrès récents
 
@@ -7135,7 +6713,6 @@ De fait, en 2017, il n’y a eu que 404 donneurs pour la France entière qui ont
 [^522]: 522 Certaines catégories de population peuvent être confrontées à des délais plus longs lorsqu’elles présentent des spécificités, notamment ethniques, rendant plus difficiles les appariements entre les caractéristiques physiques des donneurs et receveurs (comme la couleur de la peau ou des yeux).
 
 <!-- p. 363 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 363
 
@@ -7155,7 +6732,6 @@ La conjonction de ces mesures a dynamisé l’offre d’ovocytes, qui a doublé 
 
 <!-- p. 364 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 b) Le dynamisme des prises en charge en dehors du territoire national
 
@@ -7198,7 +6774,6 @@ Plus encore, le recours à des soins transfrontaliers, remboursés en partie par
 [^524]: 524 Les couples peuvent présenter une personne prête à donner ses gamètes (spermatozoïdes ou ovocytes), le don étant alors qualifié de « relationnel ». Ce don sera nécessairement fait en faveur d’un couple tiers anonyme. La loi précise en outre que le bénéfice d'un don de gamètes ne peut en aucune manière être subordonné à la présentation d’un donneur par le couple (art. L.1244-7 du code de la santé publique).
 
 <!-- p. 365 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 365
 
@@ -7220,7 +6795,6 @@ En France, les donneuses d’ovocytes bénéficient d’une prise en charge à l
 
 <!-- p. 366 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Par ailleurs, les centres privés de PMA, qui accueillent près de la moitié des patientes françaises, ne sont pas autorisés à recueillir et conserver les gamètes destinés au don, alors que leur clientèle peut être à même de sensibiliser des donneuses et donneurs potentiels. Dans son rapport de janvier 2018 sur l’application de la loi de bioéthique, l’ABM estimait que la révision de la loi pourrait être l’occasion « de réfléchir à l’opportunité et le cas échéant aux conditions d’une extension au secteur privé lucratif de l’activité de don, pour favoriser le don d’ovocytes ». Une évolution de cette nature demanderait à être fortement encadrée afin de garantir le respect du principe de gratuité du don.
 
@@ -7239,7 +6813,6 @@ a) Une instabilité juridique longtemps liée à celle du cadre applicable
 Alors que la recherche sur les embryons ne faisant plus l’objet d’un projet parental passait successivement d’un régime d’interdiction (loi du 29 juillet 1994 relative à la bioéthique) à un régime temporaire (loi du 6 août 2004 relative à la bioéthique), puis permanent d’interdiction avec dérogation (loi relative à la bioéthique du 7 juillet 2011), les « études » sur des embryons destinées à la gestation pouvaient être autorisées dès 1994, dès lors qu’elles poursuivaient une finalité médicale et qu’il n’était pas porté atteinte à l’embryon.
 
 <!-- p. 367 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 367
 
@@ -7259,7 +6832,6 @@ Ce dispositif à double détente, contraignant à passer par une recherche biom�
 
 <!-- p. 368 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Une recherche clinique française plus présente sur la préservation de la fertilité que sur la médecine de la reproduction
 
@@ -7276,7 +6848,6 @@ Les pratiques de fécondation in vitro sont surtout visées pour apprécier les 
 [^525]: 525 ALEIXANDRE-BENAVENT, Rafael, SIMON, Carlos, FAUSER, Bart, Trends in clinical reproductive medicine research: 10 years of growth, Fertility and sterility, vol. 104, n° 1, 2015, p. 131-137. Cette étude porte sur des articles scientifiques originaux, mais aussi sur des revues moins fiables en termes de production scientifique. Elle ne couvre pas les domaines de la génétique et de l’andrologie.
 
 <!-- p. 369 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 369
 
@@ -7296,7 +6867,6 @@ Considérée en France comme un soin, la PMA est prise en charge à 100 % par l�
 
 <!-- p. 370 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Ce principe de remboursement intégral, propre à la France, connaît certains aménagements, tenant à la fois aux dépassements pratiqués par certains médecins exerçant dans le secteur privé et aux facturations supposées pallier dans certains centres privés de PMA l’incomplétude de la nomenclature.
 
@@ -7311,7 +6881,6 @@ L’ABM pourrait croiser les données du registre recensant les inséminations e
 [^526]: 526 Articles L. 162-1-7 et R. 162-52-1 du code de la sécurité sociale.
 
 <!-- p. 371 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 371
 
@@ -7329,7 +6898,6 @@ Par ailleurs, l’ABM devrait élargir le champ des évaluations annuelles des r
 
 <!-- p. 372 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### C - Actualiser la nomenclature des actes de biologie afin d’adapter les financements au coût des nouvelles techniques
 
@@ -7346,7 +6914,6 @@ Pour améliorer le résultat d’exploitation d’une activité de PMA tenue pou
 [^530]: 530 Cette instance est dirigée par le directeur général de la CNAM. 531 HAS, Évaluation des actes de vitrification et réchauffement ovocytaire - vitrification et réchauffement embryonnaire, juillet 2017. 532 Décision du 23 mai 2019 de l'Union nationale des caisses d'assurance maladie relative à la liste des actes et prestations pris en charge par l'assurance maladie, publiée au JO du 29 août 2019.
 
 <!-- p. 373 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 373
 
@@ -7368,7 +6935,6 @@ Par ailleurs, la fréquence des naissances faisant suite à une fécondation in 
 
 <!-- p. 374 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’insémination artificielle tient une place plus importante dans l’ensemble des tentatives de procréation médicale assistée que dans la plupart des autres pays européens. Le coût de chaque tentative est moins élevé que celui d’une fécondation in vitro, mais les chances de réussite par tentative sont moindres.
 
@@ -7385,14 +6951,12 @@ La Cour formule ainsi les recommandations suivantes :
 \38. conformément à la recommandation réitérée de la Cour d’une actualisation plus fréquente de cette nomenclature, encadrer dans un délai impératif l’adaptation de la nomenclature des actes de biologie médicale remboursables par l’assurance maladie faisant suite aux avis de la HAS (ministère chargé de la santé).
 
 <!-- p. 375 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Quatrième partie
 
 ## Favoriser une mise en œuvre plus efficace de leurs missions par les organismes de sécurité sociale
 
 <!-- p. 377 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Chapitre X
 
@@ -7405,7 +6969,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## des transformations à amplifier
 
 <!-- p. 379 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 379
 
@@ -7423,7 +6986,6 @@ La transformation numérique de la relation de service des caisses de sécurité
 
 <!-- p. 380 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ### I - Une mutation inégalement engagée de la relation de service des caisses de sécurité sociale
 
@@ -7438,14 +7000,11 @@ L’offre de téléservices des caisses du régime général de sécurité socia
 Cette offre s’étoffe régulièrement. Fin 2018, la CNAM a ainsi étendu à l’ensemble des assurés le téléservice de demande et de renouvellement de la couverture maladie universelle complémentaire (CMU-C), jusque-là réservé aux allocataires du RSA. Depuis mars 2019, un téléservice de demande unique inter-régimes de retraite, déployé notamment sur le portail de la branche vieillesse, permet aux assurés de déposer en ligne une seule demande de retraite valant pour 35 régimes de base et complémentaires légalement obligatoires.
 
 <!-- p. 381 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 381
 
-###### Tableau n° 40 : principaux téléservices déployés par les branches du régime général de sécurité sociale (2018)
-
 <!-- tableau id=p381-t210 pages=381 -->
-Tableau n° 40 : principaux téléservices déployés par les branches du régime général de sécurité sociale (2018)
+- **Titre** : Tableau n° 40 : principaux téléservices déployés par les branches du régime général de sécurité sociale (2018)
 
 | Famille | Maladie | Vieillesse |
 | --- | --- | --- |
@@ -7454,15 +7013,14 @@ Tableau n° 40 : principaux téléservices déployés par les branches du régim
 | ›› Déclaration de ressources Déclaration d’un changement de situation (familiale, professionnelle) Gestion Modification des coordonnées du dossier de bancaires et d’adresse l’assuré Consultation de données personnelles (derniers paiements…) Prise de rendez-vous | Modification des coordonnées bancaires et d’adresse Commande d’une carte Vitale ou d’une carte européenne d’assurance maladie Consultation de données personnelles (remboursement de soins, participations forfaitaires et franchises…) Déclaration d’un changement de situation, d’une naissance, d’un accident causé par un tiers, d’une perte ou d’un vol de carte Vitale Règlement de dettes par carte bancaire Prise de rendez-vous | Modification des coordonnées bancaires et d’adresse Déclaration de trimestres de majoration pour enfants Consultation de données personnelles (relevé de carrière, montant déclaré à l’administration fiscale, derniers paiements…) Prise de rendez-vous |
 | Suivi des démarches Demande d’une prestation, paiement de prestations, commande en cours engagées |  |  |
 | Service de Envoi et réception de messages messagerie |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Dans les branches maladie et vieillesse, l’accès aux téléservices est subordonné à la création d’un compte personnel. Dans la branche famille, un compte personnel sous caf.fr est automatiquement créé dès que la qualité d’allocataire est reconnue au foyer ; les assurés qui n’ont pas la qualité d’allocataire ont accès à une offre de téléservices plus restreinte, qui leur permet, par exemple, de demander en ligne certaines prestations.
 
 <!-- p. 382 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Fin 2018, on dénombrait près de 29,6 millions de comptes personnels Ameli contre 20 millions fin 2015 et, pour la branche vieillesse, 8,5 millions de comptes personnels contre 7 millions fin 2017. De fortes marges de progression demeurent, notamment pour la branche vieillesse.
 
@@ -7470,23 +7028,20 @@ La très forte croissance des connexions a fait du compte personnel numérique l
 
 L’intensité des échanges avec les caisses varie fortement selon les branches. Elle est beaucoup plus faible pour la branche vieillesse que pour les branches famille et maladie où le suivi des demandes et des paiements de prestations, ainsi que la transmission des changements de situation personnelle ou professionnelle et les déclarations trimestrielles de ressources (RSA, prime d’activité, AAH) appellent de fréquentes connexions au compte personnel.
 
-###### Tableau n° 41 : usage des comptes personnels en ligne (2018)
-
 <!-- tableau id=p382-t411 pages=382 -->
-Tableau n° 41 : usage des comptes personnels en ligne (2018)
+- **Titre** : Tableau n° 41 : usage des comptes personnels en ligne (2018)
 
 | Public potentiel › Nombre de comptes personnels créés | Famille › 13 millions (allocataires) › 1 compte par allocataire | Maladie › 40 millions (assurés) › 29,6 millions | Vieillesse › 14 millions (retraités) 18 millions (actifs) › 3,7 millions (retraités) 4,8 millions (actifs) |
 | --- | --- | --- | --- |
 | Taux d’adhésion | Sans objet | 74 % | 26 % (retraités) 27 % (actifs) |
 | › Nombre de connexions (moyenne mensuelle) | 45,8 millions | 27,6 millions | 3,9 millions |
-<!-- /tableau -->
 
-Source : caisses nationales.
+- **Source** : caisses nationales.
+<!-- /tableau -->
 
 La prime d’activité, attribuée par les CAF, illustre le recours croissant des allocataires aux téléservices : en 2018, plus de 87 % des demandes de cette prestation et 94 % des déclarations trimestrielles de ressources étaient déclarées en ligne sur caf.fr ; pour le RSA, ces mêmes pourcentages atteignaient 68,3 % et 95 % ; pour les 10 % de bénéficiaires de l’AAH appelés à déclarer chaque trimestre leurs ressources (salariés en milieu ordinaire ou travailleurs indépendants), seules 46 % des déclarations étaient en revanche effectuées en ligne.
 
 <!-- p. 383 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 383
 
@@ -7508,7 +7063,6 @@ Sous réserve des situations d’urgence, où une prise en charge personnalisée
 
 <!-- p. 384 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Le déploiement des bornes et des postes informatiques dans les espaces en libre-service est en voie de généralisation dans les CPAM. S’agissant des CAF, il fera l’objet d’une évaluation en fin d’année. Dans les deux branches maladie et famille, l’animation des espaces en libre-service est principalement assurée par des agents spécialement formés à l’accueil et aux démarches en ligne, dont le rôle est d’accompagner les assurés pour promouvoir l’usage des téléservices. Ils sont parfois complétés par des personnes titulaires de contrats à durée déterminée, notamment dans les CAF.
 
@@ -7527,7 +7081,6 @@ Dans la branche maladie, les titulaires de pensions d’invalidité ne peuvent d
 En outre, certains téléservices peuvent présenter une plus-value assez faible pour les assurés.
 
 <!-- p. 385 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 385
 
@@ -7541,10 +7094,8 @@ Dans les trois branches, le suivi en ligne des dossiers en cours ne leur permet 
 
 Dans les trois branches famille, maladie et vieillesse, l’usage croissant des téléservices a favorisé la baisse des visites aux accueils et des appels téléphoniques. En revanche, le nombre de courriels reçus a nettement augmenté. Les flux de correspondances papier restent quant à eux incomplètement dénombrés dans les branches maladie et vieillesse.
 
-###### Tableau n° 42 : nombre de contacts (2014-2018, en millions)
-
 <!-- tableau id=p385-t480 pages=385 -->
-Tableau n° 42 : nombre de contacts (2014-2018, en millions)
+- **Titre** : Tableau n° 42 : nombre de contacts (2014-2018, en millions)
 
 |  | Visites (hors accès en libre-service) | Appels téléphoniques traités | Courriels |
 | --- | --- | --- | --- |
@@ -7561,12 +7112,11 @@ Tableau n° 42 : nombre de contacts (2014-2018, en millions)
 | › Moyenne mensuelle 2014 | 0,18 | 0,48 | 0,02 * |
 | Variation 2014-2018 | -60 % | -28 % | \+285 %* |
 
-* 2015 et variation 2015-2018. Note : les visites retracées sont celles qui donnent lieu à un échange avec un conseiller avec accès au dossier de l’assuré, dans le cadre d’un rendez-vous, d’un renseignement-minute ou de l’accueil spontané. Source : Cour des comptes d’après les données des caisses nationales.
+- **Note** : * 2015 et variation 2015-2018. Note : les visites retracées sont celles qui donnent lieu à un échange avec un conseiller avec accès au dossier de l’assuré, dans le cadre d’un rendez-vous, d’un renseignement-minute ou de l’accueil spontané. Source : Cour des comptes d’après les données des caisses nationales.
 <!-- /tableau -->
 
 <!-- p. 386 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 En ce qui concerne les visites, la réorientation des politiques d’accueil a permis de corriger les facteurs d’inadaptation de la relation de service propres à l’accueil au guichet des assurés munis d’un ticket (temps d’attente élevé, personnalisation réduite du service, fermetures inopinées, incivilités). Les flux d’accueil sans rendez-vous préalable ont été fortement réduits. En l’absence de mesure du nombre d’assurés accueillis dans les espaces en libre-service, l’ampleur de la baisse de la fréquentation des accueils est néanmoins vraisemblablement surestimée.
 
@@ -7579,7 +7129,6 @@ Les flux d’appels téléphoniques ont diminué dans toutes les branches, sous 
 [^538]: 538 Les entretiens réalisés sont ainsi passés de 84 318 en 2014 à 57 959 en 2017 et à 70 813 en 2018.
 
 <!-- p. 387 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 387
 
@@ -7599,7 +7148,6 @@ Le numérique peut être un facteur de simplification des démarches en facilita
 
 <!-- p. 388 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Les demandes de prestations adressées aux CAF par les assurés qui n’en sont pas encore allocataires n’ont pas à être accompagnées de pièces d’état-civil, celui-ci étant vérifié sur un portail d’accès aux données du SNGI (voir infra). De même, dans le cadre du téléservice « déclaration d’un nouveau-né » déployé par la CNAM, le parent qui déclare la naissance d’un nouveau-né est dispensé de l’obligation de fournir la copie de l’extrait d’acte de naissance, compte tenu du contrôle automatisé de l’existence et de l’identité de l’enfant effectué par l’intermédiaire du SNGI.
 
@@ -7616,7 +7164,6 @@ Cependant, les obligations de déclaration d’informations et de production de 
 [^540]: 540 Et les consulats de France à l’étranger. 541 La déclaration de grossesse doit avoir été préalablement transmise aux caisses.
 
 <!-- p. 389 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 389
 
@@ -7636,12 +7183,9 @@ Sous l’effet du développement des téléservices et de la réduction des flux
 
 <!-- p. 390 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
-
-###### Tableau n° 43 : évolution des effectifs affectés aux accueils physique et téléphonique (2014-2018, en ETP : CDI+CDD)
 
 <!-- tableau id=p390-t210 pages=390 -->
-Tableau n° 43 : évolution des effectifs affectés aux accueils physique et téléphonique (2014-2018, en ETP : CDI+CDD)
+- **Titre** : Tableau n° 43 : évolution des effectifs affectés aux accueils physique et téléphonique (2014-2018, en ETP : CDI+CDD)
 
 |  | Accueil physique › Maladie | Accueil physique › Famille | Accueil physique › Vieillesse | Accueil téléphonique › Maladie | Accueil téléphonique › Famille | Accueil téléphonique › Vieillesse |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7650,9 +7194,9 @@ Tableau n° 43 : évolution des effectifs affectés aux accueils physique et té
 | › Var. 2014-2018 | -15 % | -13 % | -41 % | -11 % | -38 % | -10 % |
 | ›› Part dans le total des effectifs 2014 | 9 % | 10 % | 6 % | 7 % | 7 % | 7 % |
 | › Part dans le total des effectifs 2018 | 8 % | 9 % | 4 % | 7 % | 4 % | 6 % |
-<!-- /tableau -->
 
-Note : pour la branche famille, données hors action sociale ; pour cette même branche, les données relatives aux effectifs alloués à l’accueil téléphonique intègrent le traitement des courriels, qui n’est pas isolé en comptabilité analytique. Source : CNAM, CNAF et CNAV.
+- **Note** : pour la branche famille, données hors action sociale ; pour cette même branche, les données relatives aux effectifs alloués à l’accueil téléphonique intègrent le traitement des courriels, qui n’est pas isolé en comptabilité analytique. Source : CNAM, CNAF et CNAV.
+<!-- /tableau -->
 
 Selon les caisses, l’accueil des personnes représentait, en 2018, entre 4 % et 9 % de leurs effectifs ; l’accueil téléphonique entre 4 % et 7 %. Au-delà des effectifs propres des branches, l’accueil téléphonique est, dans une mesure variable, délégué à des prestataires de service (environ 20 % des flux pour la branche famille).
 
@@ -7663,7 +7207,6 @@ Dans la branche famille, 18,9 % des pièces traitées ont été prises en compte
 Pour les demandes dématérialisées de prestations, en particulier le RSA et les aides au logement, la liquidation automatisée peine à progresser en raison du nombre élevé de données à déclarer en ligne par les allocataires, qui augmente le risque d’anomalies de saisie, et de la transmission de pièces justificatives appelant un traitement par les agents.
 
 <!-- p. 391 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 391
 
@@ -7681,7 +7224,6 @@ Enfin, la liquidation des droits à pension n’est pas automatisée pour les do
 
 <!-- p. 392 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 #### C - Des enjeux de qualité de service qui restent insuffisamment pris en compte
 
@@ -7698,14 +7240,11 @@ Un objectif relatif aux réitérations de contacts a ainsi été pour la premiè
 [^545]: 545 Indicateur composite de satisfaction, pondérant la satisfaction sur les différents modes de contact en fonction de leur part dans les flux de contacts. 546 Celle-ci sera renforcée par la suppression des numéros d’appel téléphonique surtaxés (à hauteur de 0,06 €/minute dans les trois branches), prévue à partir du 1er janvier 2021 par la loi du 10 août 2018 pour un État au service d’une société de confiance.
 
 <!-- p. 393 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 393
 
-###### Tableau n° 44 : objectifs de la relation de service dans les COG 2018-2022 et résultats pour 2018
-
 <!-- tableau id=p393-t210 pages=393 -->
-Tableau n° 44 : objectifs de la relation de service dans les COG 2018-2022 et résultats pour 2018
+- **Titre** : Tableau n° 44 : objectifs de la relation de service dans les COG 2018-2022 et résultats pour 2018
 
 |  | Indicateurs |  | Famille |  | Maladie |  | Vieillesse |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7715,13 +7254,12 @@ Tableau n° 44 : objectifs de la relation de service dans les COG 2018-2022 et r
 | ›› Appels aboutis, traités par les téléconseillers et le serveur vocal interactif |  | Objectifs : 90 % en 2022 / 87,5 % en 2018 Résultat 2018 : 85,9 % |  | Objectifs : 90 % sur 2018-2022 Résultat 2018 : 90,2 % |  | Objectifs : 85 % sur 2018-2022 Résultat 2018 : 84,6 % |  |
 | ›› Courriels traités en 48 h au plus |  | Objectifs : 80 % en 2022 Résultat 2018 : non disponible |  | Objectifs : 80 % sur 2018-2022 Résultat 2018 : 69,8 % |  | Objectifs : 80 % en 2022 / 50 % en 2018 Résultat 2018 : 78,3 % |  |
 | › Réclamations traitées en 10 jours au plus |  | Objectifs : 80 % en 2022 / 60 % en 2018 Résultat 2018 : 65 % |  | Objectifs : 85 % en 2022 / 82 % en 2018 Résultat 2018 : 86,1 % |  | Objectifs : 80 % en 2022 Résultat 2018 : non disponible |  |
-<!-- /tableau -->
 
-Source : COG et caisses nationales.
+- **Source** : COG et caisses nationales.
+<!-- /tableau -->
 
 <!-- p. 394 -->
 <!-- entete-page: 394 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Les délais de traitement des dossiers font aussi l’objet d’engagements de service en partie renouvelés.
 
@@ -7742,7 +7280,6 @@ La réponse téléphonique et le courriel apparaissent comme des points faibles 
 [^547]: 547 En 2018, le taux de dossiers de droit propre notifiés avant la date de départ à la retraite s’est établi à 61,5 % et celui de dossiers de droit dérivé notifiés dans les quatre mois suivant le dépôt de la demande à 35,7 %. 548 En 2018, cette prestation comptait plus de 400 000 bénéficiaires au régime général, et un peu moins de 70 000 nouvelles demandes ont été émises dans l’année. 549 Délai moyen de traitement de 256 jours, calculé sur la base d’un échantillon de 1 062 allocations attribuées en novembre et décembre 2018. Le traitement prioritaire, en fin d’année 2018, des dossiers les plus anciens a contribué à allonger le délai moyen.
 
 <!-- p. 395 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 395
 
@@ -7762,7 +7299,6 @@ Les contacts répétés se concentrent souvent sur un petit nombre d’assurés,
 
 <!-- p. 396 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 c) Des insuffisances dans la gestion des réclamations
 
@@ -7774,22 +7310,19 @@ Le recueil exhaustif et la prise en charge homogène des réclamations et de leu
 
 Le traitement automatisé des données télétransmises contribue à réduire notablement les délais d’instruction. Par exemple, le délai moyen de règlement de la première indemnité journalière aux assurés est d’environ 20 jours après télétransmission par les employeurs des données de salaires via le portail net-entreprises ou la déclaration sociale nominative, contre 50 jours lorsque l’attestation de salaire a été transmise sous format papier.
 
-###### Tableau n° 45 : délais de traitement par l’assurance maladie selon la dématérialisation ou non de la demande
-
 <!-- tableau id=p396-t591 pages=396 -->
-Tableau n° 45 : délais de traitement par l’assurance maladie selon la dématérialisation ou non de la demande
+- **Titre** : Tableau n° 45 : délais de traitement par l’assurance maladie selon la dématérialisation ou non de la demande
 
 |  | Procédure dématérialisée | Procédure non dématérialisée |
 | --- | --- | --- |
 | Délai moyen de délivrance d’une carte Vitale | 11 à 17 jours | 18 à 28 jours |
 | › Délai moyen de remboursement d’une facture de soins aux assurés | ≤ 12 jours | ≤ 20 jours |
 | ›› Délai moyen de règlement de la 1ère indemnité journalière aux assurés | 20 jours | 50 jours |
+
+- **Source** : CNAM.
 <!-- /tableau -->
 
-Source : CNAM.
-
 <!-- p. 397 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 397
 
@@ -7811,7 +7344,6 @@ En facilitant les échanges de données entre les administrations, le numérique
 
 <!-- p. 398 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Dès 2011553, le législateur a posé le principe général d’un échange de données dématérialisées entre les administrations pour traiter les demandes présentées par les usagers, qui vise à dispenser ces derniers de produire des informations ou des données déjà communiquées à la même administration ou à une autre administration participant à l’échange (« dites-le nous une fois »). En principe, en application du décret du 18 janvier 2019554, les assurés ne sont plus tenus de produire, à l’appui de leurs démarches, l’avis d’impôt sur le revenu ou l’avis de situation déclarative à l’impôt sur le revenu et l’attestation de droits aux prestations555, dès lors que ces informations peuvent être obtenues par échange de données, respectivement auprès de la DGFiP et des organismes de sécurité sociale.
 
@@ -7820,7 +7352,6 @@ Dans la pratique, le périmètre encore partiel des échanges de données entre 
 [^553]: 553 Article 4 de la loi du 17 mai 2011 de simplification et d’amélioration de la qualité du droit, inséré à l’article 16A de la loi du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations. 554 Décret pris en application de l’article 90 de la loi du 7 octobre 2016 pour une République numérique. 555 L’attestation de droits fournie par l’assurance maladie établit l’affiliation au régime général. Celle de la CAF est un justificatif de ressources précisant notamment le montant des prestations du mois précédent, les enfants à charge et le quotient familial. 556 Le décret du 10 février 2011 instituant une procédure de vérification sécurisée des données à caractère personnel contenues dans les actes de l’état-civil permet pourtant aux caisses de demander aux officiers de l’état-civil dépositaires des actes de vérifier les données déclarées par les assurés, en dispensant ainsi les assurés de les produire.
 
 <!-- p. 399 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 399
 
@@ -7840,7 +7371,6 @@ La CNAV a été le premier organisme social à proposer aux assurés de s’iden
 
 <!-- p. 400 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Enfin, le site caf.fr n’est pas encore équipé de la touche (« bouton ») France Connect au motif que le compte, commun aux personnes composant le foyer allocataire, n’est pas strictement personnel. Le déploiement du dispositif France Connect est prévu en 2020, après une refonte du mode de connexion au compte. Néanmoins, les partenaires administratifs des CAF (services sociaux, conseils départementaux, CPAM) sont habilités, à des degrés divers, à consulter les dossiers des allocataires dans le cadre de l’exercice de leurs missions. En marge de France Connect, un progrès important est attendu de la généralisation, en cours, de l’appel automatisé aux informations contenues dans l’application de gestion des dossiers des ressortissants étrangers en France (AGDREF) à l’occasion du traitement de demandes de prestations, qui conduira à dispenser les demandeurs de produire une copie de leur titre de séjour.
 
@@ -7853,7 +7383,6 @@ Le numérique doit favoriser l’évolution du modèle de production des deux br
 [^557]: 557 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2018, La Documentation française, mai 2019, 63 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 401 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 401
 
@@ -7869,7 +7398,6 @@ Un autre enjeu concerne la refonte des applications de gestion des prestations a
 
 <!-- p. 402 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Dans la branche vieillesse, les anomalies qui affectent les données de carrière prises en compte pour l’attribution et le calcul des pensions sont la première cause des erreurs qui ont une incidence financière défavorable pour les assurés ou la sécurité sociale. Une refonte de l’outil utilisé pour les régularisations de carrières, qui interviennent préalablement ou lors de l’attribution des pensions de retraite, est prévue en 2020, en lien avec la montée en charge progressive du répertoire de gestion des carrières unique (RGCU), qui couvre l’ensemble des régimes de sécurité sociale. Elle s’accompagnera de la mise en place d’un téléservice de régularisation des carrières qui permettra aux assurés de compléter ou de modifier leurs données de carrière en joignant des pièces justificatives.
 
@@ -7880,7 +7408,6 @@ Dans les trois branches, des engagements forts de modernisation sont inscrits da
 Ces engagements devront être tenus afin que le numérique améliore notablement la qualité du service rendu aux assurés, la maîtrise des risques financiers liés à l’attribution et au calcul des prestations, ainsi que la productivité des caisses de sécurité sociale.
 
 <!-- p. 403 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 403
 
@@ -7904,7 +7431,6 @@ Début 2018, une centaine d’actions portées par 40 CAF pouvaient être recens
 
 <!-- p. 404 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Ces initiatives ont alimenté les travaux préparatoires à la définition
 
@@ -7923,7 +7449,6 @@ En matière d’accueil téléphonique, le seul objectif fixé par les COG 2018-
 La qualité de la réponse téléphonique devrait être améliorée en orientant les appels, selon leur objet, vers des téléconseillers spécialisés, en stabilisant les équipes de téléconseillers, en diversifiant les missions qui leur sont confiées et en réduisant le recours à des agents sous contrat à durée déterminée.
 
 <!-- p. 405 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 405
 
@@ -7943,7 +7468,6 @@ Le dispositif d’échanges de données entre la CNAF et la CNAV en vue d’orga
 
 <!-- p. 406 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Le téléservice déployé sur le site caf.fr permettant de demander, sous certaines conditions, à la fois le RSA et la CMU-C, est souvent mal utilisé par les allocataires, une partie d’entre eux validant seulement la demande du RSA.
 
@@ -7952,7 +7476,6 @@ Afin de simplifier les démarches et de faciliter l’accès des assurés à leu
 En outre, la mise en place entre les branches famille et vieillesse d’échanges mieux organisés et dématérialisés de données permettrait aux caisses de retraite de fluidifier les passages à la retraite en procédant aux régularisations de carrière avant l’âge légal d’admission à la retraite. Elles seraient alors en mesure de proposer un accompagnement renforcé aux bénéficiaires de minima sociaux visant à mieux les informer de la date de leur départ à la retraite à taux plein. Au-delà, l’instauration d’une liquidation d’office des retraites des titulaires de l’AAH à l’âge légal de départ à la retraite devrait être examinée, s’agissant d’assurés qui bénéficient du taux plein dès l’âge légal, quelle que soit leur durée d’assurance. La dématérialisation des signalements des allocataires approchant l’âge légal de départ à la retraite, entre les CAF et les caisses de retraite, qui doit prendre effet en 2020, sera une première étape dans la construction d’un parcours commun CNAF-CNAV de passage à la retraite des bénéficiaires de minima sociaux.
 
 <!-- p. 407 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 407
 
@@ -7972,12 +7495,9 @@ Les caisses de sécurité sociale accueillent les assurés dans leurs propres lo
 
 <!-- p. 408 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
-
-###### Tableau n° 46 : évolution du nombre de sites d’accueil (2014-2018)
 
 <!-- tableau id=p408-t210 pages=408 -->
-Tableau n° 46 : évolution du nombre de sites d’accueil (2014-2018)
+- **Titre** : Tableau n° 46 : évolution du nombre de sites d’accueil (2014-2018)
 
 |  | 2014 | 2018 | Taux d’évolution |
 | --- | --- | --- | --- |
@@ -7993,9 +7513,9 @@ Tableau n° 46 : évolution du nombre de sites d’accueil (2014-2018)
 | › - Agences retraite Nombre total de sites | 951 | 525 | -44,8 % |
 | › - Points d’accueil retraite | 285 | 223 | -21,8 % |
 | › hébergés par des partenaires | 666 | 302 | -54,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les caisses nationales.
+- **Source** : Cour des comptes, d’après les caisses nationales.
+<!-- /tableau -->
 
 Dans le même temps, l’offre de service des caisses chez les partenaires a été rendue plus accessible, à la suite notamment de la création des maisons de services au public (MSAP) par la loi du 7 août 2015 portant nouvelle organisation territoriale de la République. Fin 2018, 1 313 MSAP étaient en activité : 616 maisons portées par une collectivité territoriale, 203 par une association et 494 par La Poste.
 
@@ -8004,7 +7524,6 @@ La branche famille a particulièrement développé les partenariats qui concoure
 Parallèlement au développement des téléservices, les caisses ont mis en place une réponse graduée aux demandes des assurés, avec un premier niveau d’aide aux démarches et d’accompagnement à l’utilisation des téléservices et un second niveau de renseignement expert sur la réglementation, de suivi des dossiers individuels et de traitement personnalisé des situations complexes (accès aux droits, fragilité sociale, dossiers dont le traitement est bloqué, indus).
 
 <!-- p. 409 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 409
 
@@ -8026,7 +7545,6 @@ Assurée par des conseillers aux compétences plus poussées, l’offre de servi
 
 <!-- p. 410 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### 2 - Améliorer l’accueil, notamment en rendez-vous, pour traiter les situations complexes
 
@@ -8043,7 +7561,6 @@ L’usage des téléservices progresse à un rythme rapide, mais la forte croiss
 [^565]: 565 Le coût d’un rendez-vous est estimé à 18 € à la CAF des Hauts-de-Seine et à 10 € à la CPAM de l’Hérault, celui d’un appel téléphonique, respectivement à 2,10 € et à 4,60 € et celui d’un courriel à 2,50 € et à 2,30 €. 566 Mis en place par exemple à la CAF de l’Hérault, l’appel téléphonique d’un gestionnaire-conseil à l’allocataire qui a demandé un rendez-vous permet de réduire de 60 % le nombre de demandes à honorer. 567 CAF des Hauts-de-Seine et CPAM de l’Hérault.
 
 <!-- p. 411 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 411
 
@@ -8059,7 +7576,6 @@ Afin d’orienter les assurés vers le mode de relation le plus adapté, les cai
 
 <!-- p. 412 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -8074,7 +7590,6 @@ Outre qu’elle est un frein au développement des téléservices par les branch
 Ces obstacles entraînent des insatisfactions pour les assurés ainsi que des pertes d’efficience pour les caisses de sécurité sociale. Ils s’accompagnent d’une prise en compte encore insuffisante par les caisses du régime général de sécurité sociale des enjeux de qualité du service rendu
 
 <!-- p. 413 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 LA RELATION DE SERVICE DES CAISSES DE SÉCURITÉ SOCIALE AVEC LES ASSURÉS À L’ÈRE NUMÉRIQUE : DES TRANSFORMATIONS À AMPLIFIER 413
 
@@ -8093,12 +7608,10 @@ La Cour formule ainsi les recommandations suivantes :
 \42. poursuivre l’adaptation des implantations territoriales des caisses dans le sens d’une offre de service graduée, en développant l’accompagnement individualisé accessible dans les sites des caisses ou à distance par téléphone et par web rendez-vous et en améliorant les partenariats d’accueil de proximité (caisses nationales).
 
 <!-- p. 415 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 # Récapitulatif des recommandations
 
 <!-- p. 417 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### PREMIÈRE PARTIE
 
@@ -8124,7 +7637,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 418 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 \6. Poursuivre l’évaluation des allègements généraux, évaluer par des méthodes statistiques robustes les « niches sociales » supérieures à 100 M€ et supprimer ou clôturer les dispositifs inefficaces (ministères concernés par les mesures dérogatoires).
 
@@ -8147,7 +7659,6 @@ La Cour formule ainsi les recommandations suivantes :
 \10. Instaurer un premier jour de carence d’ordre public pour les salariés afin de mieux maîtriser les arrêts de travail répétés de courte durée, en accompagnant cette mesure par une communication adaptée en direction de ces derniers et des médecins prescripteurs (ministère chargé de la sécurité sociale).
 
 <!-- p. 419 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 419
 
@@ -8169,7 +7680,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 419
 
 <!-- p. 420 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 \16. Doter l'évaluation de l'état d'invalidité d'un référentiel national opposable aux échelons locaux du service médical et ouvrir une réflexion sur une évaluation de l'invalidité et du handicap à partir d'un référentiel commun (ministère chargé de la santé, CNAM).
 
@@ -8184,7 +7694,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 419
 \20. Simplifier les démarches à effectuer par les travailleurs handicapés en proposant une évaluation du taux d’incapacité au moment de la reconnaissance de la qualité de travailleur handicapé (RQTH) et en élargissant aux personnes handicapées à 50 % l’accès à la commission placée auprès de la CNAV qui valide des périodes sans justificatif (ministère chargé de la sécurité sociale).
 
 <!-- p. 421 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 421
 
@@ -8212,7 +7721,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 421
 
 <!-- p. 422 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### Chapitre VII – Les actes et consultations externes à l’hôpital : une activité à intégrer à la définition de l’offre de soins
 
@@ -8231,7 +7739,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 421
 \33. Mettre en œuvre un plan de sécurisation des pratiques des équipes de transplantation et des données médicales des patients greffés, reposant notamment sur une refonte des outils et des procédures d’enregistrement des données et sur la formalisation de chaînes de responsabilité, et approfondir le travail d’objectivation des scores d’attribution des greffons (Agence de la biomédecine).
 
 <!-- p. 423 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 423
 
@@ -8249,7 +7756,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 423
 
 <!-- p. 424 -->
 <!-- entete-page: 424 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ##### QUATRIÈME PARTIE
 
@@ -8268,7 +7774,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS 423
 \42. Poursuivre l’adaptation des implantations territoriales des caisses dans le sens d’une offre de service graduée, en développant l’accompagnement individualisé accessible dans les sites des caisses ou à distance par téléphone et par web rendez-vous et en améliorant les partenariats d’accueil de proximité (caisses nationales).
 
 <!-- p. 425 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 # Liste des abréviations
 
@@ -8285,7 +7790,6 @@ ANSM Agence nationale de sécurité du médicament et des produits de santé AP-
 ASSO Administrations de sécurité sociale (comptabilité nationale) ATIH Agence technique de l’information sur l’hospitalisation AT-MP Accidents du travail – maladies professionnelles
 
 <!-- p. 426 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- tableau id=p426-t135 pages=426 -->
 |  |  |
@@ -8329,7 +7833,6 @@ ASSO Administrations de sécurité sociale (comptabilité nationale) ATIH Agence
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- tableau id=p427-t134 pages=427 -->
 |  |  |  |
@@ -8372,7 +7875,6 @@ ASSO Administrations de sécurité sociale (comptabilité nationale) ATIH Agence
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- tableau id=p428-t135 pages=428 -->
 |  |  |
@@ -8416,10 +7918,9 @@ ASSO Administrations de sécurité sociale (comptabilité nationale) ATIH Agence
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- tableau id=p429-t156 pages=429-430 -->
-LISTE DES ABRÉVIATIONS 429
+- **Titre** : LISTE DES ABRÉVIATIONS 429
 
 |  |  |
 | --- | --- |
@@ -8501,10 +8002,8 @@ LISTE DES ABRÉVIATIONS 429
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- p. 431 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 <!-- tableau id=p431-t134 pages=431 -->
 |  |  |  |
@@ -8517,17 +8016,13 @@ LISTE DES ABRÉVIATIONS 429
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ## Réponses des administrations et des organismes concernés
 
 <!-- p. 435 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
-
-### Sommaire
 
 <!-- tableau id=p435-t206 pages=435 -->
-Sommaire
+- **Titre** : Sommaire
 
 |  |
 | --- |
@@ -8538,10 +8033,8 @@ Sommaire
 | Réponse de la directrice de l’Agence de la biomédecine ........................ 452 |
 <!-- /tableau -->
 
-#### Destinataires n’ayant pas d’observation
-
 <!-- tableau id=p435-t369 pages=435 -->
-Destinataires n’ayant pas d’observation
+- **Titre** : Destinataires n’ayant pas d’observation
 
 |  |
 | --- |
@@ -8571,7 +8064,6 @@ Destinataires n’ayant pas d’observation
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### RÉPONSE COMMUNE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ ET DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -8589,7 +8081,6 @@ Le Gouvernement partage la proposition de poursuivre l'évaluation des niches, e
 
 <!-- p. 438 -->
 <!-- entete-page: 438 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Le Gouvernement partage par ailleurs pleinement la recommandation faite par la Cour sur le contrôle des exonérations. Cette démarche a déjà été initiée sur plusieurs aspects, notamment à l'occasion des travaux menés dans le cadre de l'élargissement récent du champ des allègements généraux. Elle nous semble néanmoins devoir être pensée dans un cadre plus large, en tenant compte d'une part de la nécessité d'assurer aux acteurs économiques et notamment aux entreprises, une lisibilité à moyen terme s'agissant de réduction des prélèvements afin de favoriser l'emploi et la compétitivité, et d'autre part tenant compte du mouvement décidé de centralisation du recouvrement des prélèvements obligatoires autour des Urssaf et de la DGFiP et d'objectifs transversaux de fiabilisation des déclarations et des droits sociaux qui en découlent.
 
@@ -8598,7 +8089,6 @@ Concernant les revenus de remplacement versés par la sécurité sociale et s'ag
 La constitution de nouvelles fiches-repères avec des durées indicatives d'arrêts comme le propose la Cour est une mesure que le Gouvernement souhaite voir impulsée par la CNAM et la Haute autorité de Santé (HAS) afin de pouvoir mieux réguler les prescriptions d'arrêts de travail en donnant aux prescripteurs des fiches-repères dédiées aux pathologies les plus courantes. Néanmoins, ces fiches-repères présentent un caractère indicatif et leur non-respect par les prescripteurs n'entraîne pas de sanctions. Si le Gouvernement est favorable à une régulation plus forte des prescriptions des professionnels de santé, la rémunération sur objectifs de santé publique comme un outil de sanction financière n'apparaît pas comme l'outil pertinent pour mettre en œuvre de telles sanctions.
 
 <!-- p. 439 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 439
 
@@ -8610,7 +8100,6 @@ Concernant les pensions d'invalidité, le Gouvernement partage pleinement l'avis
 
 <!-- p. 440 -->
 <!-- entete-page: 440 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Pour l'ensemble des dispositifs d'indemnisation, le Gouvernement souscrit pleinement à la recommandation de la Cour d'exploiter toutes les possibilités offertes par la généralisation de la déclaration sociale nominative (DSN) et la refonte des systèmes d'information du service médical, qui doivent bénéficier aux assurés en termes de démarches et de délais d'obtention des prestations ainsi qu'aux organismes en termes de gestion, grâce à une meilleure connaissance de la situation professionnelle des assurés, à un meilleur contrôle des situations et à un calcul plus sécurisé des droits.
 
@@ -8619,7 +8108,6 @@ Concernant enfin les départs anticipés à la retraite, le Gouvernement partage
 Concernant l'amélioration de l'efficience de notre système de santé, et s'agissant plus particulièrement des transports programmés, le Gouvernement partage les recommandations de la Cour visant à rendre plus pertinentes les prescriptions de transports. Des travaux ont été engagés afin de favoriser une plus grande médicalisation de la prescription de transports et une mission de l’Agence Nationale d'Appui à la Performance des établissements de santé et médico-sociaux (ANAP) devrait permettre d’accompagner les établissements de santé dans la mise en œuvre des changements organisationnels nécessaires à un développement plus rapide de la dématérialisation des prescriptions. L'ensemble des professionnels de santé concernés peuvent néanmoins d’ores et déjà prescrire en ligne des transports sanitaires au travers de leur espace dédié (accessible sur espacepro.ameli.fr).
 
 <!-- p. 441 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 441
 
@@ -8633,7 +8121,6 @@ Le Gouvernement partage les recommandations de la Cour qui visent à simplifier 
 
 <!-- p. 442 -->
 <!-- entete-page: 442 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Conventions d'objectifs et de gestion (COG) 2018-2022 et fait également l'objet d'un suivi dans le cadre du Schéma stratégique des systèmes d'information de la sécurité sociale (SSSI). Mais au-delà de cette approche pour ainsi dire classique, il s'agit davantage de repenser en elles-mêmes les démarches et la manière dont sont servies les prestations grâce notamment à la mobilisation en amont des informations recueillies via la DSN et ses équivalents, en tablant sur la transformation de tout premier plan que ces avancées représentent sur le fond pour la mise en œuvre des politiques publiques, comme cela a d'ailleurs été déjà le cas pour la mise en œuvre du prélèvement à la source de l'impôt sur le revenu.
 
@@ -8644,7 +8131,6 @@ Ces démarches devront s'inscrire à chaque fois que cela est possible dans des 
 Concernant l'adaptation des implantations territoriales des caisses, le Gouvernement souscrit aux recommandations de la Cour des comptes allant dans le sens d'une offre de service graduée, en développant l'accompagnement individualisé accessible dans les sites des caisses ou à distance, et en améliorant les partenariats d'accueil de proximité. L'optimisation du maillage territorial s'est ainsi traduite dans la COG CNAV 2018-2022 par l'objectif d'un point d'accueil retraite et/ou
 
 <!-- p. 443 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 443
 
@@ -8662,7 +8148,6 @@ L'Assurance maladie partage la préoccupation de la Cour face à la croissance d
 
 <!-- p. 444 -->
 <!-- entete-page: 444 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Dans ce contexte, l'Assurance maladie mobilise de multiples leviers pour parvenir à limiter cette hausse et à infléchir, durablement, la tendance.
 
@@ -8671,7 +8156,6 @@ Le premier relève d'un engagement fort en faveur de la réduction des arrêts d
 Poursuivant cette logique de sensibilisation des prescripteurs aux effets des arrêts de travail de longue durée, l'Assurance Maladie a profondément modifié son approche en matière d'accompagnement et de contrôle des professionnels de santé par le service médical. Cette stratégie graduée, privilégiant le dialogue préalable à l'engagement d'une procédure de sanction, centrée sur les médecins fortement prescripteurs, permet une approche individuelle et adaptée à la situation de chaque médecin. C'est dans cet esprit que nous abordons ce dialogue avec les médecins sur la base d'une analyse de leur activité élaborée en comparaison de celles de leurs confrères exerçant dans des conditions comparables notamment en termes de patientèle et de territoire géographique. C'est également pour cela que le service médical fait le choix, dans ses échanges confraternels avec les médecins concernés, d'analyser des « cas patients » spécifiques, afin de permettre aux médecins d'exposer, sur la base de situations réelles, les raisons qui ont motivé leurs prescriptions. Nous sommes convaincus de l'intérêt de cette nouvelle approche, c'est pourquoi nous ne pouvons souscrire à l'analyse critique formulée sur le peu d'efficacité de ces actions. À titre d'exemple, l'analyse des résultats des deux dernières campagnes d'entretiens d'alerte,
 
 <!-- p. 445 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 445
 
@@ -8689,7 +8173,6 @@ L'Assurance maladie partage le constat de la Cour sur le caractère complexe du 
 
 <!-- p. 446 -->
 <!-- entete-page: 446 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L'Assurance Maladie partage également la recommandation de la Cour de développer l'orientation de la gestion du risque d'invalidité vers l'accompagnement des pensionnés afin de réduire notamment le risque de désinsertion professionnelle. La CNAM a lancé à cet effet une mission nationale spécifique relative à la prévention de ce risque. Cette mission a pour objectif de faire évoluer l'offre de l'Assurance Maladie auprès de l'ensemble des publics exposés à un risque de désinsertion professionnelle au travers d'un processus national coordonné. Elle vise ainsi à rénover la gestion de ce risque, notamment en travaillant à l'amélioration du partage des informations entre les services de l'Assurance Maladie mais aussi avec les acteurs extérieurs (Pôle Emploi, services de santé au travail, employeur). À ce jour, les personnes en invalidité peuvent bénéficier d'un accompagnement à ce titre.
 
@@ -8704,7 +8187,6 @@ La BRM autorisera par ailleurs d'assurer un suivi plus ciblé, notamment par le 
 L'Assurance Maladie est mobilisée, de longue date, pour améliorer la maîtrise de la dépense de transports sanitaires. C'est dans ce contexte
 
 <!-- p. 447 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 447
 
@@ -8722,7 +8204,6 @@ Face aux enjeux significatifs que représentent désormais les actes et consulta
 
 <!-- p. 448 -->
 <!-- entete-page: 448 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### 5. Chapitre sur la politique des greffes
 
@@ -8741,7 +8222,6 @@ Les efforts devraient porter prioritairement sur l'amélioration des connaissanc
 La Cour souhaite que soient développés les échanges entre administrations de l'État et organismes de Sécurité Sociale pour améliorer la relation de services aux assurés. La convention d'objectifs et de gestion (COG) entre l'État et la CNAM pour la période 2018-2022 prévoit des engagements en ce sens. La mise en place de la base ressources mensuelles (BRM), dont l'alimentation est effective depuis cette année, constitue la pierre angulaire du développement de ces échanges. La montée en puissance de l'exploitation de la BRM à horizon 2022 permettra de réduire le nombre de démarches déclaratives. Pour l'Assurance Maladie, cette base sera gage de fiabilisation des données transmises. La BRM sera
 
 <!-- p. 449 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 449
 
@@ -8757,7 +8237,6 @@ Enfin, concernant la politique d'accueil, je tenais à vous informer que l'Assur
 
 <!-- p. 450 -->
 <!-- entete-page: 450 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE NATIONALE DES ALLOCATIONS FAMILIALES (CNAF)
 
@@ -8782,7 +8261,6 @@ Il est mentionné des difficultés de financement pour les tests HLA dans le cad
 Il convient donc dans un premier temps d’identifier la modalité budgétaire la plus adéquate puis ensuite de statuer sur la valorisation adéquate dans le cadre de cette modalité budgétaire.
 
 <!-- p. 451 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 451
 
@@ -8802,7 +8280,6 @@ La plupart des procédés évoqués sont des actes innovants généralement insc
 
 <!-- p. 452 -->
 <!-- entete-page: 452 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Il est également important de rappeler que les exigences d’une autorisation de pratique d’une procédure d’AMP (qui reposent principalement sur le « bénéfice/risque » de la technique) sont différentes des exigences du remboursement par la collectivité (qui nécessitent, en complément du bénéfice/risque, l’évaluation de l’utilité clinique de la technique et notamment de sa place dans la stratégie de prise en charge comparativement aux techniques de références : bases du SA/ASA).
 
@@ -8821,7 +8298,6 @@ Dans ces domaines, la feuille de route stratégique de l’Agence et de ses part
 Dans le domaine du prélèvement d’organes, l’Agence rejoint pour l’essentiel la Cour.
 
 <!-- p. 453 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 453
 
@@ -8839,7 +8315,6 @@ La Cour souligne le recul de l’activité constaté en 2018, après 8 ans de pr
 
 <!-- p. 454 -->
 <!-- entete-page: 454 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Comme le souligne le rapport, le développement des greffes issues de donneurs M3 et de donneurs vivants est un enjeu majeur pour l’avenir. À ce titre, la consolidation des parcours des donneurs est un facteur clé de succès. La prise en charge des donneurs vivants potentiels (sollicitation, accueil, et suivi de parcours médical, psychologique et social) est une activité qui incombe prioritairement aux services et consultations de néphrologie. L’intégration d’infirmières de pratiques avancées nous paraît de nature à faire progresser l’organisation des soins autour des patients : information, organisation du parcours et suivi des greffés, recrutement, accompagnement et suivi des donneurs vivants mais plusieurs années seront nécessaires pour rendre cette solution opérationnelle.
 
@@ -8852,7 +8327,6 @@ De même l’utilisation de score d’attribution de greffons, avec la double pr
 Concernant les données du registre CRISTAL, elles sont auditées selon les bonnes pratiques du data management, et la qualité de ce registre est reconnue à l’international. Pour les données décisionnelles, les taux de complétude observés pour l’attribution des greffons sont proches de 100 % ; des alertes automatiques ont été mises en place indiquant les défauts de remplissage pour les données majeures (déterminants des scores) et la nécessité d’y remédier. Je partage pleinement la recommandation d’améliorer les taux de complétude et de renseignement adéquat pour l’ensemble des données, y compris celles utilisées à visée
 
 <!-- p. 455 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 455
 
@@ -8880,7 +8354,6 @@ Comme indiqué par la Cour, l’organisation territoriale dans le domaine du rec
 
 <!-- p. 456 -->
 <!-- entete-page: 456 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 La continuité de la prise en charge requiert indiscutablement un niveau élevé de moyens (séniorisation de la prise en charge, gardes nocturnes, formation des spécialistes, accès au bloc opératoire, optimisation des moyens techniques lourds – robots machines de perfusions). Une mutualisation des équipes de prélèvements (travail en cours avec la DGOS, devant mener à des expérimentations dans plusieurs régions) et des collaborations inter équipes sont également des approches cruciales pour soutenir l’activité et l’accès global à la greffe par région. Les renforcements de l’évaluation et des conditions d’autorisation seront des mesures incitatives à une telle coopération.
 
@@ -8895,7 +8368,6 @@ L’Agence est évidemment favorable à toute démarche visant à évaluer les d
 Il convient toutefois de souligner qu’actuellement, nous ne disposons pas de données détaillées sur l’utilisation des inséminations en France, comme la fréquence et le résultat des tentatives de rang élevé et sur leurs indications. À terme, cette évaluation pourrait être réalisée à la fois à partir des données du SNDS et du registre des inséminations qui se met en place actuellement à l’Agence (50 % des laboratoires
 
 <!-- p. 457 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 457
 
@@ -8915,7 +8387,6 @@ Il ne serait scientifiquement pas exact d’établir sur la base de cette métho
 
 <!-- p. 458 -->
 <!-- entete-page: 458 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 Ainsi, l’Agence travaille, comme dans ses autres thématiques, à une information plus pertinente pour les couples (en avertissant des limites) ; cette démarche pédagogique est incontournable pour accompagner l’accès légitime aux données de santé.
 

@@ -166,7 +166,7 @@ L’évolution des dépenses résulte de plusieurs facteurs, parmi lesquels :
 Les dépenses d’investissement ont été maîtrisées.
 
 <!-- tableau id=p011-t374 pages=11 -->
-Les dépenses de l’exercice 2018 sont détaillées ci-après par nature de dépense et par destination :
+- **Titre** : Les dépenses de l’exercice 2018 sont détaillées ci-après par nature de dépense et par destination :
 
 | DEPENSES (en €) | 2017 › Budget initial (LFI) › AE | 2017 › Budget initial (LFI) › CP | 2017 › Budget exécuté › AE | 2017 › Budget exécuté › CP | 2018 › Budget initial (LFI) › AE | 2018 › Budget initial (LFI) › CP | 2018 › Budget rectificatif › AE | 2018 › Budget rectificatif › CP | 2018 › Budget exécuté › AE | 2018 › Budget exécuté › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -372,7 +372,7 @@ Cette hausse s’explique par l’encaissement du remboursement lié à l’inst
 Il convient de rappeler que les recettes budgétaires ne comptabilisent que les produits encaissés.
 
 <!-- tableau id=p015-t263 pages=15 -->
-Les « produits propres » autres que la dotation annuelle de 103 M€ sont récapitulés dans le tableau suivant. Ils s’élèvent à 1,63 M€.
+- **Titre** : Les « produits propres » autres que la dotation annuelle de 103 M€ sont récapitulés dans le tableau suivant. Ils s’élèvent à 1,63 M€.
 
 | Produits propres (en €) | 2017 › Budget initial (LFI) | 2017 › Recettes réalisées | 2018 › Budget initial (LFI) | 2018 › Recettes réalisées |
 | --- | --- | --- | --- | --- |
@@ -391,7 +391,7 @@ Les « produits propres » autres que la dotation annuelle de 103 M€ sont réc
 Le volume des crédits de paiement 2018 (110,29 M€) est financé par la dotation et les produits propres à hauteur de 104,63 M€.
 
 <!-- tableau id=p015-t558 pages=15 -->
-Un prélèvement sur la trésorerie de 5,66 M€ est nécessaire pour équilibrer le budget.
+- **Titre** : Un prélèvement sur la trésorerie de 5,66 M€ est nécessaire pour équilibrer le budget.
 
 | DÉPENSES (en €) | Crédits budgétés AE CP | Crédits budgétés AE CP | Crédits consommés AE CP | Crédits consommés AE CP | RECETTES (en €) | Recettes Recettes budgétés encaissées |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -405,10 +405,8 @@ Un prélèvement sur la trésorerie de 5,66 M€ est nécessaire pour équilibre
 <!-- p. 16 -->
 <!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
-### PRÉSENTATION COMPTABLE
-
 <!-- tableau id=p016-t128 pages=16 -->
-PRÉSENTATION COMPTABLE
+- **Titre** : PRÉSENTATION COMPTABLE
 
 |  |
 | --- |
@@ -586,7 +584,7 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 ### SITUATION D’ENSEMBLE
 
 <!-- tableau id=p024-t201 pages=24 -->
-La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 2018 s’est élevée à 11 719 229 €, répartis comme suit :
+- **Titre** : La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 2018 s’est élevée à 11 719 229 €, répartis comme suit :
 
 |  |  |
 | --- | --- |
@@ -597,7 +595,7 @@ La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 20
 <!-- /tableau -->
 
 <!-- tableau id=p024-t292 pages=24 -->
-Les dépenses arrêtées au 31 décembre 2018 se sont élevées à 13 085 098,02 €, décomposées de la façon suivante :
+- **Titre** : Les dépenses arrêtées au 31 décembre 2018 se sont élevées à 13 085 098,02 €, décomposées de la façon suivante :
 
 |  |  |
 | --- | --- |
@@ -609,10 +607,8 @@ Les dépenses arrêtées au 31 décembre 2018 se sont élevées à 13 085 098,02
 
 ### ANALYSE DES DÉPENSES PAR CHAPITRE
 
-### Chapitre I : Membres
-
 <!-- tableau id=p024-t408 pages=24 -->
-Chapitre I : Membres
+- **Titre** : Chapitre I : Membres
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -629,10 +625,8 @@ II – Dépenses relatives aux personnels 6 287 440,00 6 447 948,76
 
 Les dépenses sont supérieures aux prévisions, ce qui s’explique principalement par le coût de plusieurs contentieux.
 
-### Chapitre III : Fonctionnement
-
 <!-- tableau id=p024-t583 pages=24 -->
-Chapitre III : Fonctionnement
+- **Titre** : Chapitre III : Fonctionnement
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -641,10 +635,8 @@ Chapitre III : Fonctionnement
 
 Les dépenses sont supérieures à la dotation du fait, notamment, de dépenses à caractère exceptionnel dans le cadre de la transformation numérique avec la mise en place de plusieurs audits et l’accompagnement des équipes ainsi que le lancement des appels à projet pour la QPC 2020.
 
-### Chapitre IV : Investissement
-
 <!-- tableau id=p024-t696 pages=24 -->
-Chapitre IV : Investissement
+- **Titre** : Chapitre IV : Investissement
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -660,10 +652,8 @@ Les dépenses d’investissement sont supérieures à la dotation. Ceci s’expl
 
 Le solde budgétaire au 31 décembre 2018 est déficitaire de 1 365 869,02 €.
 
-### DÉPENSES 2018 – RÉPARTITION PAR CHAPITRE
-
 <!-- tableau id=p025-t211 pages=25 -->
-DÉPENSES 2018 – RÉPARTITION PAR CHAPITRE
+- **Titre** : DÉPENSES 2018 – RÉPARTITION PAR CHAPITRE
 
 | Chapitre | Dotation | Dépense | Solde |
 | --- | --- | --- | --- |

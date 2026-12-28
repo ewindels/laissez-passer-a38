@@ -269,10 +269,8 @@ Les crédits de fonctionnement de l’INI, soit 35,764 M€, correspondent au to
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-### C - Les dépenses fiscales
-
 <!-- tableau id=p014-t274 pages=14 -->
-C - Les dépenses fiscales
+- **Titre** : C - Les dépenses fiscales
 
 | Numéro | Libellé de la mesure | 2012 | 2013 |
 | --- | --- | --- | --- |

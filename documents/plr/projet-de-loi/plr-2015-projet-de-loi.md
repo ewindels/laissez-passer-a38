@@ -173,7 +173,7 @@ Comme l’illustre le graphique suivant, le déficit structurel est, en 2015, à
 Le tableau ci-après récapitule l’ensemble des éléments expliquant la réduction du déficit nominal en 2015 et détaille les différentes composantes expliquant celle du déficit structurel.
 
 <!-- tableau id=p012-t391 pages=12 -->
-Les facteurs expliquant la diminution du déficit structurel et du déficit nominal en 2015 (en % du PIB)
+- **Titre** : Les facteurs expliquant la diminution du déficit structurel et du déficit nominal en 2015 (en % du PIB)
 
 |  | Solde structurel1 | Solde nominal2 |
 | --- | --- | --- |
@@ -235,8 +235,9 @@ Les autres recettes fiscales sont en plus-value de 1,7 milliard € par rapport 
 
 Les recettes non fiscales s’établissent au 31 décembre 2015 à 14,4 milliards € contre 13,9 milliards € en 2014 et sont supérieures de 0,2 milliard € au niveau inscrit dans la loi de finances initiale.
 
-<!-- tableau id=p014-t171 pages=14 unite="(En millions €)" -->
-RECETTES DU BUDGET GÉNÉRAL DE LA PRÉVISION À L’EXÉCUTION
+<!-- tableau id=p014-t171 pages=14 -->
+- **Titre** : RECETTES DU BUDGET GÉNÉRAL DE LA PRÉVISION À L’EXÉCUTION
+- **Unité** : (En millions €)
 
 | Désignation des recettes | Loi de finances initiale (I) | Loi de finances rectificative (II) | Total des prévisions [I+II] (III) | Exécution Projet de loi de règlement (IV) | Ecart exécution - prévisions [IV-III] (V) |
 | --- | --- | --- | --- | --- | --- |
@@ -266,8 +267,9 @@ RECETTES DU BUDGET GÉNÉRAL DE LA PRÉVISION À L’EXÉCUTION
 <!-- p. 15 -->
 <!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 EXPOSÉ GÉNÉRAL DES MOTIFS 13 -->
 
-<!-- tableau id=p015-t120 pages=15 unite="(En millions €)" -->
-COMPTES SPÉCIAUX DE LA PRÉVISION À L’EXÉCUTION
+<!-- tableau id=p015-t120 pages=15 -->
+- **Titre** : COMPTES SPÉCIAUX DE LA PRÉVISION À L’EXÉCUTION
+- **Unité** : (En millions €)
 
 | Catégorie de comptes spéciaux | Loi de finances initiale | Loi de finances rectificative | Décret d'annulation | Total des prévisions | Exécution Projet de loi de règlement | Ecart exécution - prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -286,8 +288,9 @@ COMPTES SPÉCIAUX DE LA PRÉVISION À L’EXÉCUTION
 | TOTAL DES COMPTES SPÉCIAUX (Hors FMI) | -187 | 1 344 | 10 | 1 167 | 1 624 | 457 |
 <!-- /tableau -->
 
-<!-- tableau id=p015-t356 pages=15 unite="(En millions €)" -->
-SYNTHÈSE DE LA PRÉVISION À L’EXÉCUTION
+<!-- tableau id=p015-t356 pages=15 -->
+- **Titre** : SYNTHÈSE DE LA PRÉVISION À L’EXÉCUTION
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale (I) | Loi de finances rectificative (II) | Décret d'annulation n°2015-639 du 9 juin 2015 (III) | Total des prévisions [I+II-III] (IV) | Exécution Projet de loi de règlement (V) | Ecart exécution - prévisions [V-IV] (VI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -320,8 +323,9 @@ SYNTHÈSE DE LA PRÉVISION À L’EXÉCUTION
 
 #### 3. ÉLÉMENTS DE SYNTHÈSE SUR LES FINANCES PUBLIQUES
 
-<!-- tableau id=p016-t134 pages=16 unite="(En milliards €)" -->
-LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+<!-- tableau id=p016-t134 pages=16 -->
+- **Titre** : LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+- **Unité** : (En milliards €)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -334,16 +338,18 @@ LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
 
 (2) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-<!-- tableau id=p016-t287 pages=16 unite="(En milliards €)" -->
-L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+<!-- tableau id=p016-t287 pages=16 -->
+- **Titre** : L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+- **Unité** : (En milliards €)
 
 | Solde d'exécution des lois de finances | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
 |  | - 90,7 | - 87,2 | - 74,9 | - 85,6 | - 70,5 |
 <!-- /tableau -->
 
-<!-- tableau id=p016-t381 pages=16 unite="(En milliards €)" -->
-L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+<!-- tableau id=p016-t381 pages=16 -->
+- **Titre** : L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+- **Unité** : (En milliards €)
 
 | Résultat patrimonial | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -352,19 +358,21 @@ L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
 
 (1) Les données sont retraitées des changements comptables en application de la norme14 du référentiel des normes comptables de l’État
 
-<!-- tableau id=p016-t505 pages=16 unite="(En milliards €)" -->
-L’ÉVOLUTION DU DÉFICIT DES AMINISTRATIONS PUBLIQUES
+<!-- tableau id=p016-t505 pages=16 -->
+- **Titre** : L’ÉVOLUTION DU DÉFICIT DES AMINISTRATIONS PUBLIQUES
+- **Unité** : (En milliards €)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Déficit des administrations publiques | 105,0 | 100,4 | 85,4 | 84,8 | 77,5 |
 | Déficit public en pourcentage du PIB total | 5,1 | 4,8 | 4,0 | 4,0 | 3,6 |
+
+- **Source** : Insee, notification du 25 mars 2016 mise à jour des révisions des comptes nationaux intégrées le 17 mai 2016 selon les principes du système européen des comptes 2010.
 <!-- /tableau -->
 
-Source : Insee, notification du 25 mars 2016 mise à jour des révisions des comptes nationaux intégrées le 17 mai 2016 selon les principes du système européen des comptes 2010.
-
-<!-- tableau id=p016-t623 pages=16 unite="(En milliards €)" -->
-L’ÉVOLUTION DE LA DETTE (1) DES AMINISTRATIONS PUBLIQUES
+<!-- tableau id=p016-t623 pages=16 -->
+- **Titre** : L’ÉVOLUTION DE LA DETTE (1) DES AMINISTRATIONS PUBLIQUES
+- **Unité** : (En milliards €)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -400,8 +408,9 @@ La loi de finances rectificative a également intégré en prévision pour le bu
 <!-- p. 18 -->
 <!-- entete-page: 16 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
-<!-- tableau id=p018-t141 pages=18 unite="(En millions €)" -->
-Au total, les prévisions de recettes rectifiées au 31 décembre 2015 ont évolué comme suit :
+<!-- tableau id=p018-t141 pages=18 -->
+- **Titre** : Au total, les prévisions de recettes rectifiées au 31 décembre 2015 ont évolué comme suit :
+- **Unité** : (En millions €)
 
 | Désignation des recettes | Loi de finances initiale n° 2014-1654 du 29 décembre 2014 | Loi de finances rectificative n° 2015-1786 du 29 décembre 2015 | Total des prévisions au 31 décembre 2015 |
 | --- | --- | --- | --- |
@@ -438,10 +447,9 @@ Au total, les prévisions de recettes rectifiées au 31 décembre 2015 ont évol
 <!-- p. 19 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 17 -->
 
-##### 2- ÉVOLUTION DES CRÉDITS
-
-<!-- tableau id=p019-t104 pages=19 unite="(En millions €)" -->
-2- ÉVOLUTION DES CRÉDITS
+<!-- tableau id=p019-t104 pages=19 -->
+- **Titre** : 2- ÉVOLUTION DES CRÉDITS
+- **Unité** : (En millions €)
 
 |  | Lo i de finances initiale n° 2014-1654 du 29 décembre 2014 | Lo i de finances rectificative n° 2015-1786 du 29 décembre 2015 › Ouvertures | Lo i de finances rectificative n° 2015-1786 du 29 décembre 2015 › A nnulatio ns | Lo i de finances rectificative n° 2015-1786 du 29 décembre 2015 › To tal net | D écret d'annulatio n n°2015-639 du 9 juin 2015 | To tal des prévisio ns po ur 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -515,10 +523,9 @@ Il a contribué à corriger l’impact sur la trajectoire des finances publiques
 <!-- p. 21 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 19 -->
 
-##### 3- ÉVOLUTION DES SOLDES
-
-<!-- tableau id=p021-t137 pages=21 unite="(En millions €)" -->
-3- ÉVOLUTION DES SOLDES
+<!-- tableau id=p021-t137 pages=21 -->
+- **Titre** : 3- ÉVOLUTION DES SOLDES
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale n° 2014- 1654 du 29 décembre 2014 (I) | Loi de finances rectificative n° 2015- 1786 du 29 décembre 2015 (II) | Décret d'annulation n°2015- 639 du 9 juin 2015 (III) | Total des prévisions au 31 décembre 2015 IV = [(I+II) - III] |
 | --- | --- | --- | --- | --- |
@@ -611,7 +618,9 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 
 ##### RECTIFICATIVE PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
 
-<!-- tableau id=p025-t163 pages=25 unite="(En millions €)" -->
+<!-- tableau id=p025-t163 pages=25 -->
+- **Unité** : (En millions €)
+
 | Répartitions › Ouvertures | Répartitions › A nnulations | Fonds de concours | M o difications de crédits liées à des plus-values de recettes | Crédits ouverts | Reports à la gestion suivante | Situation avant l'interventio n du pro jet de loi de règlement | P rojet de lo i de règlement › Consommation | P rojet de lo i de règlement › A justements de crédits › Ouvertures | P rojet de lo i de règlement › A justements de crédits › A nnulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12 | - 12 | 2 228 |  | 432 227 | - 14 974 | 417 253 | 410 370 | 1 795 | - 8 677 |
@@ -639,10 +648,8 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 
 Le déficit budgétaire s’établit, à l’issue de l’exercice 2015, à - 70,5 milliards € contre - 85,6 milliards € à fin décembre 2014, hors opérations avec le FMI. Ce déficit s’est également amélioré de 3,9 milliards € par rapport à la loi de finances initiale et de 2,8 milliards € par rapport à la prévision de la loi de finances rectificative pour 2015. Le solde de l’État de - 70,5 milliards € en comptabilité budgétaire correspond à un solde de - 71,3 milliards € au sens de la comptabilité nationale du fait du traitement différent de certaines opérations dans les deux comptabilités :
 
-###### Passage du solde budgétaire au solde de l’État en comptabilité nationale, en milliards € :
-
 <!-- tableau id=p026-t288 pages=26 -->
-Passage du solde budgétaire au solde de l’État en comptabilité nationale, en milliards € :
+- **Titre** : Passage du solde budgétaire au solde de l’État en comptabilité nationale, en milliards € :
 
 |  |  |
 | --- | --- |
@@ -671,7 +678,7 @@ Pour leur part, les fonds de concours (5,1 milliards €) augmentent de 38,6 % p
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 25 -->
 
 <!-- tableau id=p027-t148 pages=27 -->
-1.2 Les recettes fiscales, nettes des R&D, s'établissent à 280,1 milliards € contre 274,3 milliards € en 2014 (+ 2,1 %).
+- **Titre** : 1.2 Les recettes fiscales, nettes des R&D, s'établissent à 280,1 milliards € contre 274,3 milliards € en 2014 (+ 2,1 %).
 
 | en milliards € | Total des prévisions au 31/12/2015 | Exécution au 31 décembre › 2015 | Exécution au 31 décembre › 2015 | Variations en % › Exécution | Variations en % › Exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -815,10 +822,8 @@ En 2015, le budget de l’État compte deux budgets annexes : « Contrôle et ex
 <!-- p. 32 -->
 <!-- entete-page: 30 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
-##### E - LES EFFECTIFS
-
 <!-- tableau id=p032-t110 pages=32 -->
-E - LES EFFECTIFS
+- **Titre** : E - LES EFFECTIFS
 
 | M inistères | Transferts en gestio n 2014 (ETP T) (viii) | Consommation des emplois 2014 (ETP T ) (i) | P lafond d'autorisatio n d'emplo is 2015 (LFI + LFR) (ETP T) (ii) | Transferts en gestion 2015 (ETP T) (iii) | Co nsommation des emplois 2015 (ET P T) (iv) | Ecarts au plafo nd d'emplo is 2015 (v) = (iv) - (iii) - (ii) | Variation des emplois 2015/ 2014 (vi) = (iv) - (i) | Effet des mesures de périmètre, des transferts et des corrections techniques (vii) | M esures de transfert | M esures de périmètre | Corrections techniques | Impact des schémas d'emploi en 2015 en ETP T (ix) = [(iv-(iii)] - [(i) - (viii)] - (vii) | EAP du schéma d’emplois 2014 sur 2015 en ETP T | Impact du schéma d’emplo is 2015 sur 2015 en ET P T | Schémas d'emplois réalisés en 2014 (ETP ) | Schémas d'emplois prévus en LFI 2015 (ETP ) | Schémas d'emplo is réalisés en 2015 (ET P ) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -874,8 +879,9 @@ Son actif net s’élève à 982,3 milliards €. Il comprend notamment des immo
 
 Le passif, évalué à 2 097,3 milliards €, est constitué principalement de la dette financière de l’État pour 1 601,6 milliards €.
 
-<!-- tableau id=p034-t237 pages=34 unite="(En millions €)" -->
-BILAN 2015
+<!-- tableau id=p034-t237 pages=34 -->
+- **Titre** : BILAN 2015
+- **Unité** : (En millions €)
 
 | ACTIF | 2015 | 2014 retraité | 2013 retraité |
 | --- | --- | --- | --- |
@@ -917,8 +923,9 @@ Le compte de résultat rend compte de l’activité de l’État au cours de l�
 
 Le résultat patrimonial (ou solde des opérations de l’exercice) 2015 s’établit à - 82,5 milliards €, contre - 74,3 Milliards € en 2014.
 
-<!-- tableau id=p035-t192 pages=35 unite="(En millions €)" -->
-COMPTE DE RÉSULTAT 2015
+<!-- tableau id=p035-t192 pages=35 -->
+- **Titre** : COMPTE DE RÉSULTAT 2015
+- **Unité** : (En millions €)
 
 | CHARGES | CHARGES › 2015 | CHARGES › 2014 retraité | CHARGES › 2013 retraité | PRODUITS | PRODUITS › 2015 | PRODUITS › 2014 retraité | PRODUITS › 2013 retraité |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,8 +999,9 @@ générateur (- 4,2 milliards €).
 
 Les engagements hors bilan de l’État sont présentés dans les annexes aux comptes, mais n’impactent ni le bilan, ni le résultat patrimonial de l’État. Ce sont des passifs éventuels qui correspondent soit à des obligations potentielles de l’État à l’égard d’un tiers, soit à des obligations certaines n’entraînant pas nécessairement une sortie de ressources.
 
-<!-- tableau id=p037-t214 pages=37 unite="(En milliards €)" -->
-PRINCIPAUX ENGAGEMENTS HORS BILAN 2015
+<!-- tableau id=p037-t214 pages=37 -->
+- **Titre** : PRINCIPAUX ENGAGEMENTS HORS BILAN 2015
+- **Unité** : (En milliards €)
 
 |  | 2015 | 2014 retraité | 2013 retraité |
 | --- | --- | --- | --- |
@@ -1087,8 +1095,9 @@ Le présent projet de loi de règlement du budget et d’approbation des comptes
 
 Le solde structurel et le solde effectif de l’ensemble des administrations publiques résultant de l’exécution de l’année 2015 s’établissent comme suit :
 
-<!-- tableau id=p045-t233 pages=45 unite="(En points de produit intérieur brut – PIB)" -->
-1
+<!-- tableau id=p045-t233 pages=45 -->
+- **Titre** : 1
+- **Unité** : (En points de produit intérieur brut – PIB)
 
 |  | (a) Exécution 2015 | (b) Soldes prévus dans la loi de finances initiale pour 2015 et loi de programmation des finances publiques pour les années 2014 à 2019 | (c) = (a) - (b) Écarts aux soldes prévus dans la loi de programmation des finances publiques pour les années 2014 à 2019 |
 | --- | --- | --- | --- |
@@ -1136,8 +1145,9 @@ I – Le résultat budgétaire de l’État en 2015, hors opérations avec le Fo
 
 2
 
-<!-- tableau id=p047-t228 pages=47 unite="(en euros)" -->
-mentionnées dans le tableau ci-après :
+<!-- tableau id=p047-t228 pages=47 -->
+- **Titre** : mentionnées dans le tableau ci-après :
+- **Unité** : (en euros)
 
 |  | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- |
@@ -1252,7 +1262,7 @@ I. – Le compte de résultat de l’exercice 2015 est approuvé tel que présen
 Tableau des charges nettes
 
 <!-- tableau id=p051-t236 pages=51 -->
-2
+- **Titre** : 2
 
 | En millions € › Charges de personnel Achats, v ariations de stocks et prestations ex ternes NETTES Dotations aux amortissements, aux prov isions et aux dépréciations Autres charges de fonctionnement FONCTIONNEMENT Total des charges de fonctionnem ent direct (I) Subv entions pour charges de serv ice public Dotations aux prov isions Autres charges de fonctionnement indirect Total des charges de fonctionnem ent indirect (II) Total des charges de fonctionnem ent (III = I + II) DE Ventes de produits et prestations de serv ice CHARGES Production stockée et immobilisée Reprises sur prov isions et sur dépréciations Autres produits de fonctionnement Total des produits de fonctionnem ent (IV) | + | 2015 › 137 694 20 876 53 706 9 017 221 293 27 776 2 923 30 699 |
 | --- | --- | --- |
@@ -1289,7 +1299,7 @@ Tableau des charges nettes
 <!-- entete-page: 50 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2015 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p052-t130 pages=52 -->
-Tableau des produits régaliens nets
+- **Titre** : Tableau des produits régaliens nets
 
 | En millions € | 2015 |
 | --- | --- |
@@ -1309,7 +1319,7 @@ Tableau des produits régaliens nets
 <!-- /tableau -->
 
 <!-- tableau id=p052-t396 pages=52 -->
-Tableau de détermination du solde des opérations de l’exercice
+- **Titre** : Tableau de détermination du solde des opérations de l’exercice
 
 | En millions € | 2015 |
 | --- | --- |
@@ -1337,7 +1347,7 @@ III - Le bilan, après affectation du résultat comptable, s’établit comme su
 4
 
 <!-- tableau id=p053-t130 pages=53 -->
-5
+- **Titre** : 5
 
 | En millions € | 31/12/2015 › Brut | 31/12/2015 › Am ortissem ents Dépréciations | 31/12/2015 › Net |
 | --- | --- | --- | --- |
@@ -1625,7 +1635,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 II. Le montant des dépenses relatives au budget général au titre de l’année 2015 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
 <!-- tableau id=p059-t135 pages=59 -->
-3
+- **Titre** : 3
 
 | D ésignatio n des m issio ns et des pro gram m es › A c t io n e xt é rie ure de l'Ét a t | D épenses (en euro s) › 2 9 4 9 4 4 6 0 7 4 ,8 6 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m m és et no n repo rtés › 3 7 10 8 9 1,2 1 |
 | --- | --- | --- | --- |
@@ -1825,7 +1835,7 @@ La présente loi contient des données relatives aux autorisations d'engagement 
 I. Le montant des autorisations d’engagement consommées sur les budgets annexes au titre de l’année 2015 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p063-t219 pages=63 -->
-2
+- **Titre** : 2
 
 | Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non engagées et non reportées |
 | --- | --- | --- | --- |
@@ -1894,7 +1904,7 @@ Les ouvertures et annulations de crédits complémentaires liées à la fongibil
 I. Le montant des autorisations d’engagement consommées sur les comptes spéciaux est arrêté, au 31 décembre 2015, par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p065-t235 pages=65 -->
-1
+- **Titre** : 1
 
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- |
@@ -1981,7 +1991,7 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2015, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p067-t127 pages=67 -->
-3
+- **Titre** : 3
 
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- | --- |
@@ -2091,7 +2101,7 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2015, p
 5
 
 <!-- tableau id=p069-t398 pages=69 -->
-III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2016 sont arrêtés, à la date du 31 décembre 2015, aux sommes ci-après :
+- **Titre** : III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2016 sont arrêtés, à la date du 31 décembre 2015, aux sommes ci-après :
 
 | Désignation des comptes spéciaux | Soldes au 31 décembre 2015 (en euros) › Débiteurs | Soldes au 31 décembre 2015 (en euros) › Créditeurs |
 | --- | --- | --- |
@@ -2146,7 +2156,7 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2016 à l’excepti
 - d’un solde débiteur de 109 987 447,45 € afférent au compte d’opérations monétaires « Pertes et bénéfices de change ». Exposé des motifs :
 
 <!-- tableau id=p070-t248 pages=70 -->
-Le découvert complémentaire demandé est détaillé comme suit :
+- **Titre** : Le découvert complémentaire demandé est détaillé comme suit :
 
 | N° des comptes | Comptes spéciaux | Découverts complémentaires demandés | Explications |
 | --- | --- | --- | --- |

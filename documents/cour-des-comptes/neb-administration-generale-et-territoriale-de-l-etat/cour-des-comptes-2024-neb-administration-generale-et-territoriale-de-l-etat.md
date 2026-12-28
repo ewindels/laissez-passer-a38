@@ -226,10 +226,8 @@ Programme 232 – Vie politique
 
 Programme 354 – Administration territoriale de l’État
 
-###### crédits ouverts en LFI pour 2024 par programme à périmètre courant
-
 <!-- tableau id=p014-t280 pages=14 -->
-crédits ouverts en LFI pour 2024 par programme à périmètre courant
+- **Titre** : crédits ouverts en LFI pour 2024 par programme à périmètre courant
 
 | En M€ | AE | Évolution 2023⇨2024 | CP | Évolution 2023⇨2024 |
 | --- | --- | --- | --- | --- |
@@ -243,9 +241,9 @@ crédits ouverts en LFI pour 2024 par programme à périmètre courant
 | › HT2 | 599,66 | - 22,0 % | 549,59 | - 1,5 % |
 | › T2 | 2033,58 | \+ 0,6 % | 2033,58 | \+ 0,6% |
 | Mission | 5595,60 | \+ 15,1 % | 4657,12 | \+ 1,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des LFI 2023 et 2024
+- **Source** : Cour des comptes à partir des LFI 2023 et 2024
+<!-- /tableau -->
 
 <!-- p. 15 -->
 
@@ -331,17 +329,15 @@ Les programmes 723 - Opérations immobilières et entretien des bâtiments de l'
 
 Compétitivité (plan de relance) ont été mobilisés à compter de 2020 afin de financer les acquisitions foncières et frais d’études préalables nécessaires. Les financements des exercices 2023 et suivants ont été assurés par la loi LOPMI ; dès lors, l’essentiel des crédits alloués au projet relève du programme budgétaire 216 - Conduite et pilotage des politiques de l’intérieur, soit 1 001,57 M€ en AE et 88,19 M€ en CP. Les données détaillées relatives au projet sont classifiées au niveau Secret.
 
-###### programmation financière du site unique de la DGSI (en M€)
-
 <!-- tableau id=p018-t321 pages=18 -->
-programmation financière du site unique de la DGSI (en M€)
+- **Titre** : programmation financière du site unique de la DGSI (en M€)
 
 | Années antérieures › AE | Années antérieures › CP | Consommation 2024 › AE | Consommation 2024 › CP | Prévision 2025 › AE | Prévision 2025 › CP | Prévision Post 2025 › AE | Prévision Post 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36,3 M€ | 13,9 M€ | 847,5 M€ | 92,4 M€ | 49,3 M€ | 139,4 M€ | 145,6 M€ | 832,6 M€ |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Au-delà de la phase de construction du site unique de la DGSI, il était également prévu que le budget de la mission AGTE soit impacté en 2024 par l’organisation en France des jeux olympiques, en particulier au travers d’une prime spéciale attribuée aux agents impliqués dans l’organisation de cet événement de portée mondiale, et par la tenue des élections européennes, ainsi que des élections provinciales en Nouvelle-Calédonie.
 
@@ -362,10 +358,8 @@ Le rétablissement de crédits est une procédure comptable d’atténuation d�
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 19 -->
 
-###### construction de la loi de finances initiale pour 2024
-
 <!-- tableau id=p019-t174 pages=19 -->
-construction de la loi de finances initiale pour 2024
+- **Titre** : construction de la loi de finances initiale pour 2024
 
 | en CP, en M€ | LFI 2023 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -373,9 +367,9 @@ construction de la loi de finances initiale pour 2024
 | T2 CAS pensions | 819,7 | -1,7 | -25,7 | -0,9 | 791,4 |
 | Hors T2 | 1711,7 | -260,8 | 193,7 | 93,8 | 1738,5 |
 | Total MISSION AGTE | 4568,8 | -268,2 | 228,9 | 127,6 | 4657,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les données du ministère de l’intérieur
+<!-- /tableau -->
 
 #### B - Des mesures de périmètre et de transferts marquées par la rétrocession des crédits numériques du programme 216
 
@@ -475,10 +469,8 @@ Par ailleurs, l’année 2024 a été marqué par une séquence importante d’a
 
 Le décret n°2024-124 du 21 février 2024 portant annulation de crédits pour un montant total de 10 milliards en AE et 10,17 milliards en CP, a eu un impact sur les programmes de la mission AGTE. Pour la mission, le montant total annulé s’élève à 170,52 M€ en AE / CP dont 34,78 M€ en AE / CP sur le titre 2 et 135,74 M€ en AE / CP sur le hors titre 2.
 
-###### crédits de la mission AGTE annulés par décret du 21 février 2024 (en €)
-
 <!-- tableau id=p025-t500 pages=25 -->
-crédits de la mission AGTE annulés par décret du 21 février 2024 (en €)
+- **Titre** : crédits de la mission AGTE annulés par décret du 21 février 2024 (en €)
 
 |  |  |  |
 | --- | --- | --- |
@@ -489,9 +481,9 @@ crédits de la mission AGTE annulés par décret du 21 février 2024 (en €)
 | Dont titre 2 |  | 632 627 |
 | P. 354 |  | 65 944 384 |
 | Dont titre 2 |  | 21 204 124 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le décret du 21 février 2024 portant annulation de crédit Les montant indiqués sont en autorisations de paiement = crédits paiement.
+- **Source** : Cour des comptes, d’après le décret du 21 février 2024 portant annulation de crédit Les montant indiqués sont en autorisations de paiement = crédits paiement.
+<!-- /tableau -->
 
 Concernant le hors titre 2 du programme 216, la totalité de l’annulation en autorisations d’engagements a été compensée par les crédits mis en réserve initialement. En crédits de paiements, l’annulation a été compensée par les crédits mis en réserve (pour 51,5 M€), et par l’annulation de crédits disponibles (20,4 M€), principalement les dépenses d’investissement d’immobilier du titre 5 (- 7,31 M€), les dépenses fonctionnement numériques du titre 3 (- 5,40 M€), les dépenses de l’ACMOSS (-4,60 M€), et les dépenses de fonctionnement courant des services et du FIPD (chacun pour -1 M€). Les économies de titre 2 du programme 216 ont été prises sur divers postes, et notamment permises par un rétablissement de crédits de 5,4 M€ de l’opérateur privé CIVIPOL.9
 
@@ -598,10 +590,8 @@ Le programme 216 - Conduite et pilotage des politiques de l’intérieur bénéf
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### effectifs et masse salariale du CFL et de l’OFCGL*
-
 <!-- tableau id=p032-t134 pages=32 -->
-effectifs et masse salariale du CFL et de l’OFCGL*
+- **Titre** : effectifs et masse salariale du CFL et de l’OFCGL*
 
 | En € | 2022 › Effectifs physiques présents au 31/12 | 2022 › Masse salariale | 2023 › Effectifs physiques présents au 31/12 | 2023 › Masse salariale | 2024 › Effectifs physiques présents au 31/12 | 2024 › Masse salariale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -750,17 +740,15 @@ Source : Cour des comptes
 
 #### A - L’évolution des dépenses par titre
 
-###### Graphique n° 7 : les dépenses 2020-2024 de la mission par titre (CP, en Md€)
-
 <!-- tableau id=p037-t187 pages=37 -->
-Graphique n° 7 :  les dépenses 2020-2024 de la mission par titre (CP, en Md€)
+- **Titre** : Graphique n° 7 :  les dépenses 2020-2024 de la mission par titre (CP, en Md€)
 
 |  |
 | --- |
 | 0,15 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La structure de la mission reste stable depuis 2020 (année qui avait connu des changements important)18, les dépenses de personnel continuant à représenter les deux tiers des crédits et les dépenses de fonctionnement de l’ordre d’un tiers (en légère baisse en 2024).
 
@@ -862,10 +850,8 @@ Source : Cour des comptes d’après les données des responsables de programme
 
 Le plafond d’emplois des opérateurs et son exécution sont en augmentation en 2024, mais la comparaison avec l’année 2023 ne saurait être pertinente, dans la mesure où le périmètre évolue en 2024 en raison de l’intégration de l’ACMOSS comme nouvel opérateur au sein de la mission administration générale et territoriale de l’État (le troisième avec le CNAPS et l’ANTS).
 
-###### schéma d’emplois de la mission de 2021 à 2024 (en ETP)
-
 <!-- tableau id=p039-t485 pages=39 -->
-schéma d’emplois de la mission de 2021 à 2024 (en ETP)
+- **Titre** : schéma d’emplois de la mission de 2021 à 2024 (en ETP)
 
 |  | Exécution 2021 | Exécution 2022 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -873,9 +859,9 @@ schéma d’emplois de la mission de 2021 à 2024 (en ETP)
 | › Programme 354 | 23 | 11 | 58 | 232 | 157 |
 | › Programme 232 | 0 | 0 | 0 | 0 | 0 |
 | › Programme 216 | -111 | -99 | 45 | 129 | 120 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Depuis 2018, le schéma d’emplois était exigeant pour l’ensemble de la mission. L’année 2024 est marquée comme l’année 2023 par un schéma d’emploi qui reste positif, mais qui n’est pas saturé par les responsables de programme 216 et 354, dans un contexte de gestion fortement affecté par les mesures d’annulation de crédits, auxquelles il convient d’ajouter certaines difficultés plus structurelles de recrutement. L’exécution 2024 à l’échelle de la mission (277 ETP) n’en reste pas moins supérieure à celle de 2023 (103 ETP), en cohérence avec une cible en LFI 2024 (361 ETP) qui est également plus élevée que celle de 2023 (104 ETP).
 
@@ -884,10 +870,8 @@ Depuis 2018, le schéma d’emplois était exigeant pour l’ensemble de la miss
 
 ###### 2 - Les dépenses de personnels et la gestion des crédits de titre 2
 
-###### dépenses de personnel en 2024 (CAS compris)
-
 <!-- tableau id=p040-t161 pages=40 -->
-dépenses de personnel en 2024 (CAS compris)
+- **Titre** : dépenses de personnel en 2024 (CAS compris)
 
 | En M€ | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 | LFI 2024 | Exéc. 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -895,16 +879,14 @@ dépenses de personnel en 2024 (CAS compris)
 | P 354 | 1878,62 | 1917,99 | 2020,97 | 1989,18 | 2033,59 | 2024,77 |
 | P 232 | 77,97 | 38,8 | 6,26 | 6,41 | 23,84 | 24,82 |
 | Mission AGTE | 2720,73 | 2730,91 | 2857,02 | 2799,99 | 2918,63 | 2883,55 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### structure de la variation des dépenses de personnel (hors CAS pension)
 
-###### en 2024
-
 <!-- tableau id=p040-t298 pages=40 -->
-en 2024
+- **Titre** : en 2024
 
 |  | Mission AGTE | en M€ |
 | --- | --- | --- |
@@ -920,9 +902,9 @@ en 2024
 | Rebasages de dépenses au profil atypique |  | 41,41 |
 | Autres variations de dépenses |  | -15,65 |
 | Dépenses de personnel 2023 |  | 2 128,25 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après les données des responsables de programme
+- **Source** : Cour des Comptes, d’après les données des responsables de programme
+<!-- /tableau -->
 
 L’exécution des crédits de la mission, en légère augmentation en 2024 par rapport à 2023 reste corrélée à l’augmentation des dépenses de personnel prévue en LFI 2024.
 
@@ -1006,16 +988,16 @@ Au titre de l’année 2024, la dépense totale liée aux contractuels du progra
 ###### masse salariale et ETPT contractuels au sein du programme 354
 
 <!-- tableau id=p045-t409 pages=45 -->
-2021-2024
+- **Titre** : 2021-2024
 
 |  | 2021 | 2022 | 2023 | 2024 | Evolution 2023 / 2024 |
 | --- | --- | --- | --- | --- | --- |
 | CP en M€ | 65,4 | 111,3 | 144,5 | 162,8 | \+ 13 % |
 | ETPT | 2 253 | 3 487 | 4 200 | 4469 | \+ 6% |
 | Coût moyen | 29 018 € | 31 938 € | 34 412 € | 36 442 € | \+ 6% |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 Le recours aux CDD est en constante augmentation ces dernières années : + 2216 ETPT entre 2021 et 2024 soit un quasi doublement de leur nombre. Cette augmentation souligne notamment l’importance structurelle des renforts contractuels pour occuper des postes pérennes et confirme le manque d’attractivité de certains postes marqués par une concurrence interministérielle et du secteur privé. Les secrétariats généraux communs départementaux se voient ainsi contraints de proposer des postes initialement dévolus à des agents titulaires à des contractuels.
 
@@ -1038,10 +1020,8 @@ Source : ministère de l’intérieur
 
 Les dépenses de fonctionnement représentent de façon structurelle une part importante de des crédits de la mission et de leur exécution, la deuxième après les crédits de titre 2. Ces dépenses représentent un niveau globalement stable, soit un tiers des crédits consommés de la mission, avec une légère baisse en 2024 (28% des crédits consommés en 2024, contre 30% en 2023).
 
-###### dépenses de fonctionnement de la mission par programme 2023 – 2024
-
 <!-- tableau id=p046-t656 pages=46-47 -->
-dépenses de fonctionnement de la mission par programme 2023 – 2024
+- **Titre** : dépenses de fonctionnement de la mission par programme 2023 – 2024
 
 | En CP en M€ | Exécution 2023 | LFI 2024 | Exécution 2024 | Taux d’exécution 2024 | Évolution Exécution 2023/2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1121,18 +1101,16 @@ En outre, les conséquences de l’inflation au titre des dépenses hors titre 2
 
 Les dépenses d’investissement qui représentent habituellement une faible part des dépenses de la mission (de l’ordre de 6% en AE et 5 % en CP en 2023) sont en augmentation significative en 2024 : elles représentent 18% des crédits consommés de la mission en AE soit 979,72 M€ (contre 194,2 M€ en 2023) et 263,47 M€ en CP (contre 169,13 en 2023).
 
-###### dépenses d’investissement de la mission 2022 - 2024
-
 <!-- tableau id=p050-t491 pages=50 -->
-dépenses d’investissement de la mission 2022 - 2024
+- **Titre** : dépenses d’investissement de la mission 2022 - 2024
 
 | En M€ | LFI 2023 | Exéc.2023 | LFI 2024 | Exéc.2024 | Taux d’exécution 2024 | Évolution exécution 2024 / 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 447,10 | 194,29 | 1339,02 | 979,22 | 73 % (rappel 2023 : 43 %) | \+ 404 % |
 | CP | 403,03 | 169,13 | 396,89 | 263,47 | 66 % (rappel 2023 : 42 %) | \+ 56% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données des responsables de programme
+- **Source** : Cour des comptes, d’après les données des responsables de programme
+<!-- /tableau -->
 
 Le programme 216 concentre encore plus les crédits d’investissement ouverts en LFI, puisqu’il porte 95 % des AE (contre 78% en 2023) et 81 % des CP (80 % en 2023).  Les opérations d’investissement du programme 216 concernent principalement les domaines immobilier et numérique.
 
@@ -1162,10 +1140,8 @@ Concernant le programme 354 et l’exécution de sa programmation immobilière, 
 
 Les dépenses d’intervention représentent une faible part des crédits de la mission, un peu moins de 4 % en 2024, en légère baisse par rapport à 2023.
 
-###### dépenses d’intervention de la mission 2021 – 2024*
-
 <!-- tableau id=p052-t202 pages=52 -->
-dépenses d’intervention de la mission 2021 – 2024*
+- **Titre** : dépenses d’intervention de la mission 2021 – 2024*
 
 | En CP, en M€ | Exéc. 2021 | Exéc.2022 | Exéc.2023 | LFI 2024 | Exéc. 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1353,10 +1329,8 @@ Le bilan des élections organisées en 2024 s’établit à 260,83 M€ en AE et
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### coût des élections tenues en 2024 (en M€)
-
 <!-- tableau id=p062-t106 pages=62 -->
-coût des élections tenues en 2024 (en M€)
+- **Titre** : coût des élections tenues en 2024 (en M€)
 
 |  | HT2 › AE | HT2 › CP | T2 › AE/CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1364,9 +1338,9 @@ coût des élections tenues en 2024 (en M€)
 | Elections législatives | 95,43 | 92,73 | 11,98 | 107,41 | 104,71 |
 | Elections partielles | 1,22 | 1,19 | 0,14 | 1,36 | 1,33 |
 | Total | 240,7 | 236,37 | 20,13 | 260,83 | 256,5 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Il convient également de rappeler l’existence de dépenses fiscales en 2024, au travers de l’exonération de l’impôt sur le revenu des heures supplémentaires et complémentaires (dispositif fiscal 120146) au titre de l’indemnité pour travaux supplémentaires attribuée aux agents de l’État mobilisés lors des scrutins électoraux, en application du 22° de l’article 1er du décret n° 2019-133 du 25 février 2019. En 2024, le montant brut versé au titre de cette indemnité, tous types de scrutins confondus, s’élève à 4,14 M€.
 
@@ -1443,10 +1417,8 @@ A compter de 2025, le responsable de programme indique qu’il propose de créer
 
 A côté des indicateurs transverses, le programme 216 compte également des indicateurs spécifiques au programme, visant à mesurer l’efficacité de la fonction juridique du ministère. Le taux de réussite de l’Etat devant les juridictions administratives et judiciaires est en baisse en 2024 ; le coût moyen des contentieux des étrangers et des refus de concours de la force publique (RCFP) sont en détérioration, avec une perspective cible 2024 préoccupante dans la mesure où elle augmente encore alors que les RCFP sont le premier poste de dépense (43,3 M€ en 2023) contentieux du BOP « Affaires juridiques et contentieux ».
 
-###### résultats de certains indicateurs PAP du programme 216
-
 <!-- tableau id=p065-t373 pages=65 -->
-résultats de certains indicateurs PAP du programme 216
+- **Titre** : résultats de certains indicateurs PAP du programme 216
 
 | Indicateurs |  | Résultat › 2020 |  | Résultats › 2021 |  | Résultats › 2022 |  | Résultats › 2023 | Cibles › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1458,9 +1430,9 @@ résultats de certains indicateurs PAP du programme 216
 | Taux de couverture des besoins de formation à la prise de poste Unité : % |  | 69 |  | 82,1 |  | 91 |  | 92 | 90 |
 | Nombre d’heures d’indisponibilité des applications informatiques | 08h01 |  | 17h28 |  | 9h14 |  | 15h30 |  | 25 |
 | Gains relatifs aux actions achat Unité : M€ | Non déterminé |  |  | 13,9 |  | 30,9 |  | 34,3 | 50 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 [^40]: 40 A titre illustratif, en 2023 les seuls 77 301 logements réglementés de la gendarmerie nationale représentent 6,7 Mm², soit plus de 40 % de la SUB ministérielle totale (Source : ministère de l’intérieur).
 
@@ -1557,10 +1529,8 @@ Le ministère de l’intérieur souligne la charge de travail très conséquente
 
 #### C - Programme 354 – Administration territoriale de l’État
 
-###### résultats 2022 – 2024 de certains indicateurs du PAP/RAP du programme 354
-
 <!-- tableau id=p070-t148 pages=70 -->
-résultats 2022 – 2024 de certains indicateurs du PAP/RAP du programme 354
+- **Titre** : résultats 2022 – 2024 de certains indicateurs du PAP/RAP du programme 354
 
 | Indicateur | Cible 202443 | Résultats 2022 | Résultats 2023 | Résultats 202444 |
 | --- | --- | --- | --- | --- |
@@ -1574,9 +1544,9 @@ résultats 2022 – 2024 de certains indicateurs du PAP/RAP du programme 354
 | Taux de contrôle des actes prioritaires reçus en préfecture | 90% | 83,8% | 84,5% | 83,2% |
 | Taux de contrôle des actes budgétaires des collectivités locales et établissements publics | 61% | 57% | 68,3% | 61% |
 | Taux d’actes transmis via le système d’information @ctes | 79% | 79% | 85,2% | 89,4 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur /* résultats sur les trois premiers trimestres
+- **Source** : ministère de l’intérieur /* résultats sur les trois premiers trimestres
+<!-- /tableau -->
 
 [^43]: 43 Prévision PAP 2022 44 Données actualisées par le responsable de programme à la date du 14 mars 2025. 45 Délai moyen – il n’inclut ni les itérations avec l’usager ni les scories dues aux demandes abandonnées.
 
@@ -1587,18 +1557,16 @@ PAR PROGRAMME
 
 71
 
-###### résultats 2022 – 2024 des indicateurs de délivrance de titres absents des PAP/RAP
-
 <!-- tableau id=p071-t120 pages=71 -->
-résultats 2022 – 2024 des indicateurs de délivrance de titres absents des PAP/RAP
+- **Titre** : résultats 2022 – 2024 des indicateurs de délivrance de titres absents des PAP/RAP
 
 | Indicateur / en jours | Cible 2024 | Résultat 2022 | Résultat 2023 | Résultat 2024 |
 | --- | --- | --- | --- | --- |
 | Délai d’instruction en CERT des certificats d’immatriculation (en jours)46 | 17 | 13 | 30 | 31 |
 | Délai moyen de délivrance des premières demandes d’admission au séjour (en jours) | 90 | 117 | 143 | 182 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 ###### 1 - Les titres délivrés aux ressortissants nationaux
 
@@ -1692,10 +1660,8 @@ Le financement de ces trois opérateurs est différent. Le CNAPS et l’ACMOSS b
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
 
-###### les ressources et les dépenses des trois opérateurs de la mission AGTE (en CP, en M€)
-
 <!-- tableau id=p076-t120 pages=76 -->
-les ressources et les dépenses des trois opérateurs de la mission AGTE (en CP, en M€)
+- **Titre** : les ressources et les dépenses des trois opérateurs de la mission AGTE (en CP, en M€)
 
 | En CP, en M€ | ANTS et CNAPS › Exécution 2021 | ANTS et CNAPS › Exécution 2022 | ANTS et CNAPS › Execution 2023* | ANTS, CNAPS, ACMOSS › Execution 2024 |
 | --- | --- | --- | --- | --- |
@@ -1711,7 +1677,7 @@ les ressources et les dépenses des trois opérateurs de la mission AGTE (en CP,
 | don’t personnels (titre 2) | 21,5 | 22,2 | 24,1 | 28,4 |
 | don’t autres (hors titre 2) | 281,3 | 315 | 413,78 | 450,3 |
 
-* Création ACMOSS en cours d’année Source : d’après les données du ministère de l’intérieur
+- **Note** : * Création ACMOSS en cours d’année Source : d’après les données du ministère de l’intérieur
 <!-- /tableau -->
 
 Les ressources consacrées aux opérateurs augmentent en 2024 par rapport à 2023 du fait de l’arrivée d’un nouvel opérateur ; ce changement de périmètre rend la comparaison peu opérante.
@@ -1739,17 +1705,15 @@ La proportion de chaque catégorie de personnels est stable sur les cinq derniè
 
 S’agissant des dépenses de fonctionnement, leur augmentation, retracée dans le tableau ci-après, s’explique essentiellement par l’inflation qui pèse notamment sur les dépenses liées à l’énergie et aux frais de déplacement et de mission des contrôleurs de l’établissement (hébergement hôtelier et repas). La maintenance du système d’information du CNAPS (« DRACAR NG ») est également un facteur de coût. Enfin, la forte augmentation des frais de contentieux à la suite de la réforme intervenue en 2022 a un impact, selon le responsable de programme, car elle a supprimé la Commission nationale d’agrément et de contrôle qui était notamment en charge des recours administratifs préalables obligatoires (RAPO) en matière de police administrative.
 
-###### évolution des frais de fonctionnement courant du CNAPS
-
 <!-- tableau id=p077-t471 pages=77 -->
-évolution des frais de fonctionnement courant du CNAPS
+- **Titre** : évolution des frais de fonctionnement courant du CNAPS
 
 |  | Compte financier 2022 | Compte financier 2023 | Exécution 2024 (BR1* 2024) |
 | --- | --- | --- | --- |
 | Fonctionnement (hors masse salariale) | 3 989 995,64 € | 4 281 676 € | 4 750 000 € |
 | › Evolution par rapport à 2022 (en %) |  | \+ 7,31% | \+19,05% |
 
-* Budget rectificatif n°1 du 5 décembre 2024. Source : ministère de l’intérieur
+- **Note** : * Budget rectificatif n°1 du 5 décembre 2024. Source : ministère de l’intérieur
 <!-- /tableau -->
 
 [^53]: 53 Le sujet de la rénovation du système d’information du CNAPS est évoqué dans les observations définitives de la Cour sur le CNAPS publiées le 7 juin 2023.
@@ -1790,10 +1754,8 @@ Conformément à un arbitrage interministériel rendu le 29 juillet 2022, la dir
 
 Bénéficiant au préalable, en tant que direction de programme rattachée à la DTNUM, de l’administration (finances, RH) offerte par le ministère de l’intérieur, l’ACMOSS a peiné, à sa création, à recruter et continue à avoir des difficultés à recruter des experts en télécommunications, lesquels sont rares sur le marché. Des problématiques de rémunération sont évoqués par l’établissement et la tutelle a proposé d’autoriser par délibération du conseil d’administration le recours au référentiel ministériel des 55 métiers du numérique actualisé par la circulaire n°6434/SG de la Première ministre du 3 janvier 2024. Le responsable de programme indique qu’il est nécessaire que l’ACMOSS conserve ce plafond d’emploi dans la perspective de l’accélération des recrutements en 2025.
 
-###### évolution des effectifs de l’ACMOSS
-
 <!-- tableau id=p079-t317 pages=79 -->
-évolution des effectifs de l’ACMOSS
+- **Titre** : évolution des effectifs de l’ACMOSS
 
 | ETPT | 31/12/2023 | 31/12/2024 |
 | --- | --- | --- |
@@ -1802,9 +1764,9 @@ Bénéficiant au préalable, en tant que direction de programme rattachée à la
 | Contractuels de droit privé | 4 | 4 |
 | Agents mis à disposition | 8 | 9 |
 | Total | 32 | 50 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 S’agissant par ailleurs des dépenses de fonctionnement de cet établissement créé le 1er avril 2023, deux catégories sont à distinguer :
 
@@ -1815,17 +1777,15 @@ S’agissant par ailleurs des dépenses de fonctionnement de cet établissement 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-###### évolution des dépenses de fonctionnement de l’ACMOSS
-
 <!-- tableau id=p080-t106 pages=80 -->
-évolution des dépenses de fonctionnement de l’ACMOSS
+- **Titre** : évolution des dépenses de fonctionnement de l’ACMOSS
 
 | Année | Fonctionnement de l’établissement public* | Fonctionnement « métier RFF »** |
 | --- | --- | --- |
 | 2023 (01/04-31/12) CF 2023 | 1 193 046 € | 4 089 008 € |
 | › 2024(BR2 2024) | 4 542 233 € | 12 730 591€ |
 
-* Dépenses de fonctionnement des destinations « Fonctions support », « Actions de déploiement » et « Infrastructures internes » des liasses budgétaires CF 2023 et BR2 2024. ** Dépenses de fonctionnement des destinations « Marché RRF – Lot n°1, Lot n°2 et Lot n°3 » et « AMO » des liasses budgétaires CF 2023 et BR2 2024. Source : ministère de l’intérieur
+- **Note** : * Dépenses de fonctionnement des destinations « Fonctions support », « Actions de déploiement » et « Infrastructures internes » des liasses budgétaires CF 2023 et BR2 2024. ** Dépenses de fonctionnement des destinations « Marché RRF – Lot n°1, Lot n°2 et Lot n°3 » et « AMO » des liasses budgétaires CF 2023 et BR2 2024. Source : ministère de l’intérieur
 <!-- /tableau -->
 
 ### IV - L’ANTS et les taxes affectées de la mission
@@ -1857,18 +1817,16 @@ L’ANTS bénéficie de 5 taxes affectées58 toutes plafonnées (cf. tableau inf
 
 Ce relèvement devait être réparti sur un ensemble de mesures nouvelles : développement du support aux usagers de l’identité numérique, extension du support aux usagers de l’ANEF, évolutions concernant les titres d’identité (évolutions du système d’information des titres électroniques sécurisés et définition du futur nouveau passeport, refonte du SIV notamment. In fine, il a été principalement consacré à la couverture du niveau structurellement élevé des dépenses de fonctionnement de l’agence, notamment liées à la demande de titres sécurisés. La production de titres d’identité s’est établie à 12,4 millions de titres en 2024, ce qui reste notablement plus élevé que celle de 2019, avant la crise sanitaire (9,5 millions de titres). 212,5 M€ ont été reversés au budget général en 2024 (montant égal à celui de 2019, avec un plafond affecté total inférieur de 91,7 M€), soit 42,6 % du produit des taxes affectées.
 
-###### évolution des taxes plafonnées affectées à l’ANTS 2020-2024
-
 <!-- tableau id=p081-t419 pages=81 -->
-évolution des taxes plafonnées affectées à l’ANTS 2020-2024
+- **Titre** : évolution des taxes plafonnées affectées à l’ANTS 2020-2024
 
 | En M€ | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Produit | 275,55 | 282,41 | 480,4 | 605,4 | 499,2 |
 | Plafond | 205,5 | 206,5 | 241 | 263,1 | 286,7 |
-<!-- /tableau -->
 
-Source : ANTS et documents budgétaires 2023 et 2024
+- **Source** : ANTS et documents budgétaires 2023 et 2024
+<!-- /tableau -->
 
 Parmi les ressources de l’agence, les sommes perçues au titre de la redevance d’acheminement destinée à couvrir les frais d’acheminement des certificats d’immatriculation des véhicules ne sont pas versées directement à l’agence. Comme indiqué précédemment, elles transitent par une attribution de produits au programme 354 (identifiées en tant que transferts, en titre 6) avant d’être reversées à l’ANTS. En 2024, la redevance d’acheminement a représenté 25,058 M€ : d’un montant fixé à 2,76 € par titre, elle n’a pas été perçue dans sa totalité en 2024 (le versement attendu était de 28,5M€).
 
@@ -1881,10 +1839,8 @@ Les ressources propres sont, entre autres, liées à la fabrication des cartes d
 
 D’autres financements publics sont à signaler en 2024. Dans le cadre des projets relatifs à l’accessibilité numérique identifiés par la DINUM, deux conventions ont été signées le 25 avril 2024 pour le versement de deux subventions pour charge de service public de 0,5 M€ (par dossier) depuis le programme 352 - Innovation et transformation numérique au titre de l’accessibilité du service pré-demande des CNI/Passeports et des permis de conduire. Par ailleurs, un dernier versement de la DITP 2,4 M€ est intervenu dans le cadre du contrat « fonds pour la transformation de l’action publique » (FTAP) signé avec l’ANTS en juin 2020 pour l’identité numérique.
 
-###### évolution des ressources et des dépenses de l’ANTS 2021-2024
-
 <!-- tableau id=p082-t228 pages=82 -->
-évolution des ressources et des dépenses de l’ANTS 2021-2024
+- **Titre** : évolution des ressources et des dépenses de l’ANTS 2021-2024
 
 | En CP, en M€ | Exécution › 2021 | Exécution › 2022 | Exécution 2023 | Exécution 2024 |  | Evolution › 2024/2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1898,9 +1854,9 @@ D’autres financements publics sont à signaler en 2024. Dans le cadre des proj
 | Dépenses | 285,9 | 303,3 | 382,6 | 394,6 |  | 3,1% |
 | › Personnels | 8,6 | 8,5 | 9,9 | 10,4 |  | 5 % |
 | › Hors personnels | 277,3 | 294,7 | 372,7 | 384,2 |  | 3 % |
-<!-- /tableau -->
 
-Source : d’après les données communiquées par le ministère de l’intérieur.
+- **Source** : d’après les données communiquées par le ministère de l’intérieur.
+<!-- /tableau -->
 
 Des dépenses en hausse
 
@@ -1976,10 +1932,8 @@ ANNEXES
 
 87
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p087-t144 pages=87-88 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 |  | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |
@@ -2018,10 +1972,8 @@ ANNEXES
 
 91
 
-##### Annexe n° 4 : programmation budgétaire indicative et nouvelle gouvernance des crédits numériques prévue par la loi n°2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI)
-
 <!-- tableau id=p091-t161 pages=91 -->
-Annexe n° 4 :  programmation budgétaire indicative et nouvelle gouvernance des crédits numériques prévue par la loi n°2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI)
+- **Titre** : Annexe n° 4 :  programmation budgétaire indicative et nouvelle gouvernance des crédits numériques prévue par la loi n°2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI)
 
 |  | LFI 2022 + Plan de relance › AE | LFI 2022 + Plan de relance › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | 2026 › CP | 2027 › CP | TOTAL 2023-2027 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2037,9 +1989,9 @@ Annexe n° 4 :  programmation budgétaire indicative et nouvelle gouvernance des
 | Titre 2 | 541 | 541 | 592 | 592 | 605 | 605 | 612 | 612 | 619 | 625 | 3 053 |
 | Hors titre 2 | 884 | 918 | 1 127 | 1 041 | 2 206 | 1 245 | 1 273 | 1 787 | 1 867 | 2 148 | 8 088 |
 | TOTAL | 1 425 | 1 459 | 1 719 | 1 633 | 2 811 | 1 850 | 1 885 | 2 399 | 2 486 | 2 773 | 11 141 |
-<!-- /tableau -->
 
-Source : Journal officiel de la République française du 23 janvier 2023 – Point 4 « Programmation budgétaire » du rapport annexé à la loi
+- **Source** : Journal officiel de la République française du 23 janvier 2023 – Point 4 « Programmation budgétaire » du rapport annexé à la loi
+<!-- /tableau -->
 
 <!-- p. 92 -->
 

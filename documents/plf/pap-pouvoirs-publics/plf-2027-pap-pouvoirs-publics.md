@@ -360,10 +360,9 @@ Par conséquent, le déficit budgétaire anticipé pour 2026 s’établit à 34,
 <!-- p. 20 -->
 <!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
-### Résultat budgétaire projeté et effectivement exécuté 2022-2026
-
-<!-- tableau id=p020-t217 pages=20 unite="(En M€)" -->
-Résultat budgétaire projeté et effectivement exécuté 2022-2026
+<!-- tableau id=p020-t217 pages=20 -->
+- **Titre** : Résultat budgétaire projeté et effectivement exécuté 2022-2026
+- **Unité** : (En M€)
 
 |  | 2022 | 2023 | 2024 (a) | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -388,10 +387,9 @@ Le tableau ci-après récapitule les principaux postes budgétaires et leur évo
 <!-- p. 21 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
-### Budget 2027 de l’Assemblée nationale (synthèse)
-
-<!-- tableau id=p021-t139 pages=21 unite="(En euros)" -->
-Budget 2027 de l’Assemblée nationale (synthèse)
+<!-- tableau id=p021-t139 pages=21 -->
+- **Titre** : Budget 2027 de l’Assemblée nationale (synthèse)
+- **Unité** : (En euros)
 
 |  |  | Réalisé 2025 | Budget 2026 | Budget 2027 | Variations Budget › 2027 / Budget 2026 › Δ absolu | Variations Budget › 2027 / Budget 2026 › Δ % | Variations Budget › 2027 / Réalisé 2025 › Δ absolu | Variations Budget › 2027 / Réalisé 2025 › Δ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -418,9 +416,9 @@ Budget 2027 de l’Assemblée nationale (synthèse)
 | D - RECETTES BUDGÉTAIRES PROPRES |  | 5 716 489 | 2 228 000 | 4 659 600 | 2 431 600 | 109,1 % | -1 056 889 | -18,5 % |
 | E- DOTATION DE L’ÉTAT |  | 607 647 569 | 607 647 569 | 619 800 520 | 12 152 951 | 2,0 % | 12 152 951 | 2,0 % |
 | F - SOLDE BUDGÉTAIRE (D+E-C) |  | -15 897 393 | -34 135 148 | -18 486 609 | 15 648 539 | -45,8 % | -2 589 216 | 16,3 % |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 Compte tenu des ressources budgétaires propres estimées à 4,66 M€ pour 2027 et de la demande d’une revalorisation de la dotation de l’État à hauteur de 2 % (619,80 M€), le solde budgétaire anticipé serait de – 18,49 M€, soit une amélioration de 15,65 M€ par rapport au budget pour 2026. Cette nette réduction du déficit résulterait de l’effet conjugué de la diminution des dépenses totales (– 1,06 M€), d’une évaluation à la hausse des recettes propres (+2,43 M€) et de la revalorisation de la dotation, à un niveau cependant largement inférieur à l’inflation cumulée lors de la période 2025-2027 (+5,29 %). Le graphique ci-après présente l’évolution pluriannuelle des dépenses de l’Assemblée nationale depuis 2018, illustrant cette dynamique budgétaire.
 
@@ -498,19 +496,17 @@ En termes d’effectifs rémunérés globaux, il est anticipé un total de 1 470
 <!-- p. 25 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
-### Personnel de droit public employé à l’Assemblée nationale au 31/12
-
 <!-- tableau id=p025-t140 pages=25 -->
-Personnel de droit public employé à l’Assemblée nationale au 31/12
+- **Titre** : Personnel de droit public employé à l’Assemblée nationale au 31/12
 
 | En effectif rémunéré au 31/12 | Réalisé 2025 | Estimation 2026 [a] | Prévision 2027 | Variation 2027/2026 |
 | --- | --- | --- | --- | --- |
 | Agents contractuels | 600 | 606 | 638 | \+32 |
 | Fonctionnaires | 839 | 864 | 832 | – 32 |
 | TOTAL | 1 439 | 1 470 | 1 470 | 0 |
-<!-- /tableau -->
 
-Source : Assemblée nationale ; chiffres au 31/12.
+- **Source** : Assemblée nationale ; chiffres au 31/12.
+<!-- /tableau -->
 
 [a] L’estimation 2026 a été élaborée à l’occasion de la préparation du présent projet de budget pour 2027. Elle diffère de l’estimation initiale pour 2026 élaborée à l’occasion de la préparation du budget pour 2026. Cette dernière mentionnait 844 fonctionnaires rémunérés et 596 contractuels (cabinet de la Présidence inclus), soit un total de 1 440 personnes. Les charges sociales et diverses, qui incluent notamment la subvention et les contributions de l’Assemblée au Fonds de sécurité sociale du personnel, à la Caisse de retraites du personnel, diverses prestations directes (allocation décès, arrérages de pension des retraités de l’Union française, etc.), ainsi que les charges relatives au recrutement et à la formation professionnelle du personnel, s’établiraient à 81,00 M€, en hausse de 3,14 M€ en 2027 (+4,0 %), soit une progression moindre qu’entre 2025 et 2026 (+3,38 M€, soit +4,5 %). En leur sein, la contribution de l’Assemblée nationale à la Caisse de retraites du personnel s’établirait à 69,27 M€ en 2027, contre 68,12 M€ en 2026 (+1,7 %). Les prestations vieillesse devraient poursuivre leur progression (+1,15 M€) pour s’établir à 68,85 M€ en raison, d’une part, de la hausse du nombre de retraités (+24 pensionnés et ayants droit par rapport à la prévision initiale pour 2026, soit +1,7 %) liée à la pyramide des âges, et, d’autre part, de l’augmentation du montant des pensions sous l’effet de l’inflation (+1,7 %). À taux de prélèvement sur les traitements inchangé depuis 2020 (10,85 %), les recettes propres de la caisse s’établiraient à 16,81 M€ en 2027, quasi stables par rapport à 2026.
 
@@ -572,10 +568,9 @@ Les autres investissements seraient en repli, avec un montant global de 0,41 M�
 
 La principale ressource budgétaire de l’Assemblée nationale est la dotation demandée à l’État, dont l’évolution est retracée dans le tableau ci-dessous.
 
-### Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2021-2027
-
-<!-- tableau id=p027-t625 pages=27 unite="(En M€)" -->
-Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2021-2027
+<!-- tableau id=p027-t625 pages=27 -->
+- **Titre** : Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2021-2027
+- **Unité** : (En M€)
 
 |  | Budge t | Réalisé | Dotation de l’État | Évolution de la dotation de l’État (M€) | Évolution de la dotation de l’État (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -1085,7 +1080,7 @@ Pour l’année 2027 PRÉSENTATION GÉNÉRALE ET QUESTIONS TRANSVERSALES
 Les prévisions budgétaires pour l’année 2027 sont inférieures aux sommes allouées pour l’exercice 2026.
 
 <!-- tableau id=p051-t332 pages=51 -->
-La somme demandée est inférieure de 2,2 % par rapport à celle sollicitée en 2026 soit 880 000 €
+- **Titre** : La somme demandée est inférieure de 2,2 % par rapport à celle sollicitée en 2026 soit 880 000 €
 
 | Dotation demandée (en €) | PLF 2026 | PLF 2027 |
 | --- | --- | --- |

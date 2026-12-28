@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 63 -->
 
 ## LOGEMENT
 
@@ -33,7 +32,6 @@ En contrepartie, le PTZ souffre d’effets d’aubaine importants. 85 % des bén
 *  Laurent Gobillon appartient à l’Institut national d’études démographiques (Ined) et David Le Blanc à l’Insee et à la Banque Mondiale. Les noms et dates entre parenthèses renvoient à la bibliographie en fin d’article.
 
 <!-- p. 2 -->
-<!-- pied-page: 64 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 ans beaucoup de pays développés, la pro-priété du logement est encouragée, indi-rectement ou directement sous forme d’aides ou de subventions. Ces encouragements peuvent prendre des formes multiples. Ils peuvent con-sister en des dispositions fiscales qui rendent la propriété attractive (Rosen, 1985, pour une des-cription du cas des États-Unis), ou en des dispo-sitifs destinés à inciter les prêteurs privés à prêter à des catégories de ménages défavorisés, en pre-nant une partie du risque de crédit pour les prêts accordés. C’est le cas des fonds de garantie à l’accession qui fonctionnent dans de nombreux pays. Les aides peuvent aussi prendre la forme de prêts à des conditions de taux favorables par rapport aux conditions de marché pour des caté-gories de ménages dont les revenus ou l’apport personnel sont trop faibles pour rembourser un prêt classique. Enfin, elles peuvent prendre la forme de subventions directes, sous forme de don ou de prêt accordé au ménage au moment où il boucle son plan de financement. Cette aide directe sert alors de complément à l’apport per-sonnel. La justification de cette dernière forme d’aide est l’existence de contraintes d’emprunt, qui empêchent les ménages à revenus moyens ou faibles d’accéder à la propriété. Une telle aide, le prêt à taux zéro (PTZ par la suite), a été intro-duite en France en 1995, sous forme de prêt sans intérêt et de montant limité accordé aux candi-dats à l’accession (1) Si des études présentant les principales caractéristiques et ordres de grandeur du PTZ existent (Thomas et Grillon, 2001, par exemple), les effets de l’introduction de cette aide sur le comportement des ménages et plus généralement sur le marché du logement n’ont pas fait l’objet, à ce jour, d’investigations quantitatives reposant sur des modèles de com-portement.
 
@@ -52,7 +50,6 @@ Cet article se propose tout d’abord d’estimer un modèle économétrique dé
 \1.  Au début 2005, les pouvoirs publics ont revalorisé les paramè-tres du barème du PTZ et ouvert le dispositif à l’acquisition d’un logement ancien sans quotité minimale de travaux. L’enquête Logement ayant été réalisée avant cette refonte, l’évaluation pré-sentée ici porte sur l’ancien dispositif.
 
 <!-- p. 3 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 65 -->
 
 Encadré 1
 
@@ -71,7 +68,7 @@ Les bénéficiaires du PTZ : les « primo-accédants »
 Pour bénéficier d’un prêt à taux zéro, les emprunteurs doivent acquérir ou faire construire un logement des-tiné à être occupé à titre de résidence principale, pen-dant au moins huit mois dans l’année. En outre, ils ne doivent pas avoir été propriétaires de leur résidence principale au cours des deux dernières années précé-dant l’offre de prêt. Une exception à cette règle dite de primo-accession à la propriété est toutefois prévue en faveur des personnes acquérant un logement adapté pour un handicapé physique et des personnes victimes de catastrophes naturelles. Ils doivent, de plus, respecter un plafond de ressources qui varie en fonction de la composition du ménage et de la locali-sation du logement.
 
 <!-- tableau id=p003-t479 pages=3 -->
-Tableau A Niveaux de revenu imposable des ménages déterminant le remboursement du prêt selon leur taille En francs
+- **Titre** : Tableau A Niveaux de revenu imposable des ménages déterminant le remboursement du prêt selon leur taille En francs
 
 | Nombre de personnes du ménage | Île-de-France | Province |
 | --- | --- | --- |
@@ -89,7 +86,7 @@ Source : Inspection générale des Finances.
 Il peut s’agir d’un logement neuf ou ancien. S’il s’agit d’un logement neuf, l’acquéreur peut financer auprès d’un promoteur son achat ou la construction d’une maison, ainsi que l’acquisition du terrain sur lequel elle est construite. S’il s’agit d’un logement ancien, celui-ci doit avoir été construit depuis plus de vingt ans à la date de l’émission de l’offre et faire l’objet d’un mon-tant minimum de travaux représentant 35 % au moins du montant de l’opération (c’est-à-dire 54 % du mon-tant de l’acquisition).
 
 <!-- tableau id=p003-t655 pages=3 -->
-Tableau B Montants maximaux du prêt à taux zéro en 1996 selon la taille du ménage En francs
+- **Titre** : Tableau B Montants maximaux du prêt à taux zéro en 1996 selon la taille du ménage En francs
 
 | Nombre de personnes du ménage | Île-de-France | Province |
 | --- | --- | --- |
@@ -106,7 +103,6 @@ La réglementation du prêt à taux zéro n’impose ni prix plafond, ni normes 
 Source : Inspection générale des Finances.
 
 <!-- p. 4 -->
-<!-- pied-page: 66 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 Encadré 1 (suite)
 
@@ -119,7 +115,7 @@ Le prêt à taux zéro est remboursé plus ou moins rapidement, en fonction du n
 La SGFGAS (Société de gestion du fonds de garantie à l’accession sociale) est chargée par l’État de déter-miner chaque trimestre le barème applicable selon le niveau des taux d’intérêt constaté au cours du trimes-tre précédent ou selon une éventuelle modification de la réglementation. Ce barème permet également de calculer le montant des subventions actuarielles ver-sées par l’État aux établissements de crédit pour com-penser l’absence d’intérêt. Le montant maximal du taux de subvention fluctue en fonction des taux d’inté-rêt, mais aussi en raison des modifications de la durée du différé (cf. tableau D).
 
 <!-- tableau id=p004-t378 pages=4 -->
-Tableau C Durée des périodes de remboursement selon la tranche de revenu des ménages
+- **Titre** : Tableau C Durée des périodes de remboursement selon la tranche de revenu des ménages
 
 | Barême de base Revenus fiscaux des ménages (en francs) | Période 1 (en mois) | Période 2 (en mois) | Part du prêt amorti en période 1 (en %) | Mensualité période 1 (par 10 000 francs empruntés) | Mensualité période 2 (par 10 000 francs empruntés) |
 | --- | --- | --- | --- | --- | --- |
@@ -130,12 +126,12 @@ Tableau C Durée des périodes de remboursement selon la tranche de revenu des m
 | Tranche 5 (inférieurs à 165 700) | 120 | // | 100 | 83,33 | // |
 | Tranche 6 (inférieurs à 186 000) | 84 | // | 100 | 119,05 | // |
 | Tranche 7 (inférieurs à 248 500) | 72 | // | 100 | 138,89 | // |
+
+- **Lecture** : pour un ménage situé dans la 3e tranche de revenus imposables (entre 103 600 et 124 300 francs), le PTZ est divisé en deux périodes. Pendant la première période (quatorze ans et demi), 50 % du montant du PTZ sera remboursé. La mensualité cor-respondante est très faible, ce qui permet au ménage de rembourser principalement les autres prêts. Les 50 % restants seront rem-boursés durant la deuxième période du PTZ (de durée égale à deux ans). Source : SGFGAS.
 <!-- /tableau -->
 
-Lecture : pour un ménage situé dans la 3e tranche de revenus imposables (entre 103 600 et 124 300 francs), le PTZ est divisé en deux périodes. Pendant la première période (quatorze ans et demi), 50 % du montant du PTZ sera remboursé. La mensualité cor-respondante est très faible, ce qui permet au ménage de rembourser principalement les autres prêts. Les 50 % restants seront rem-boursés durant la deuxième période du PTZ (de durée égale à deux ans). Source : SGFGAS.
-
 <!-- tableau id=p004-t614 pages=4 -->
-Tableau D Taux de subventions maximum par tranche de revenus
+- **Titre** : Tableau D Taux de subventions maximum par tranche de revenus
 
 | Barême de base revenus nets imposables (N-2) (en francs) | 4e trimestre 1995 (en %) | 2e trimestre 2001 (en %) |
 | --- | --- | --- |
@@ -146,12 +142,11 @@ Tableau D Taux de subventions maximum par tranche de revenus
 | Tranche 5 (inférieurs à 165 700) | 42,69 | 24,37 |
 | Tranche 6 (inférieurs à 186 400) | 32,03 | 17,52 |
 | Tranche 7 (inférieurs à 248 500) | 23,13 | 15,21 |
+
+- **Lecture** : pour un ménage situé dans la 3e tranche de revenus imposables (entre 103 600 et 124 300 francs) ayant benéficié d’un PTZ au 4e trimestre de 1995, le montant maximal de la subvention de l’État ne pouvait excéder 67,81 % du montant du PTZ. Source : SGFGAS.
 <!-- /tableau -->
 
-Lecture : pour un ménage situé dans la 3e tranche de revenus imposables (entre 103 600 et 124 300 francs) ayant benéficié d’un PTZ au 4e trimestre de 1995, le montant maximal de la subvention de l’État ne pouvait excéder 67,81 % du montant du PTZ. Source : SGFGAS.
-
 <!-- p. 5 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 67 -->
 
 pour l’amélioration de l’habitat (Anah) ou les anciennes réductions d’impôts par intérêts d’emprunt. Par ailleurs, il ne peut être accordé qu’un PTZ par opération et par ménage. En revanche, le PC et le système d’aides personnel-les sont demeurés inchangés.
 
@@ -174,19 +169,18 @@ Environ 600 000 ménages ont bénéficié du PTZ entre 1996 et 1999. Ceci repré
 Tableau 1 Nombre d’opérations depuis l’origine du prêt à taux zéro (PTZ)
 
 <!-- tableau id=p005-t693 pages=5 -->
-En milliers
+- **Titre** : En milliers
 
 | Année | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | PTZ émis (1) | 145 | 123 | 111 | 126 | 111 | 102 | 101 |
 | PTZ mis en force (1) | 118 | 129 | 109 | 117 | 112 | 102 | 102 |
 | 1. La différence entre PTZ émis et PTZ mis en force correspond à des comptages relatifs à différentes étapes du prêt. La date d’émis-sion des PTZ émis correspond à la date de l’offre du prêt ; la date de mise en force est atteinte lorsque 50 % de la prime est versée. |  |  |  |  |  |  |  |
+
+- **Source** : ministère de l’Équipement.
 <!-- /tableau -->
 
-Source : ministère de l’Équipement.
-
 <!-- p. 6 -->
-<!-- pied-page: 68 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 Ceci semble une conséquence du caractère hybride de la plupart des dispositifs, destinés à la fois à aider la demande et à soutenir la construction (ce qui requiert un champ le plus large possible).
 
@@ -217,7 +211,6 @@ Pour ce qui est du long terme, la principale question est celle de l’existence
 \4.  Les aides de ce type sont souvent appelées « frontales », tra-duction de l’anglais upfront, pour traduire leur caractère ponctuel et limité à la date d’acquisition du logement, par opposition à des subventions comme les bonifications de taux d’intérêt qui por-tent sur toute la durée du remboursement du prêt.
 
 <!-- p. 7 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 69 -->
 
 5)  À long terme, le PTZ a-t-il un impact sur la proportion de ménages propriétaires de leur logement ou ne sert-il qu’à accélérer l’accession de ménages qui seraient devenus propriétaires plus tard dans leur cycle de vie ?
 
@@ -252,7 +245,6 @@ En termes de spécifications économétriques, les arti-cles les plus complets s
 Outre les considérations de coût ou de rendement du logement, le choix de statut des ménages mobiles peut être influencé par les contraintes d’emprunt. Lin-neman et Wachter (1989) proposent une mesure de la force de ces contraintes. Ils montrent comment une augmentation des contraintes pousse les ménages mobiles à choisir la location plutôt que la propriété. Duca et Rosenthal (1994) s’inspirent des travaux sur
 
 <!-- p. 8 -->
-<!-- pied-page: 70 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 Encadré 3
 
@@ -277,7 +269,6 @@ La stratégie d’estimation adoptée ici consiste à employer les deux sources 
 Pour l’estimation du modèle de comportement pré-senté en encadré 5, on procède à des restrictions de et la réponse de leurs choix de logement à l’introduction du PTZ auront donc un impact crucial sur l’importance de cet effet.
 
 <!-- p. 9 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 71 -->
 
 Lorsqu’on examine le choix de statut des ména-ges mobiles, la plupart d’entre eux choisissent la location (1 million) plutôt que la propriété (0,6 million) (cf. tableau 2).
 
@@ -298,10 +289,9 @@ Les ménages retenus dans l’enquête Logement (locataires du secteur privé en
 \5.  La richesse utilisée dans les statistiques descriptives de cette partie du texte a été imputée sur la base d’équations jointes de revenu et de richesse estimées sur l’échantillon de l’enquête Patrimoine uniquement. 6.  Depuis 1989, le loyer est fixé librement lors de l’entrée dans les lieux, mais ne peut évoluer plus vite que l’indice du coût à la construction (ICC) en cours de bail. En conséquence, on observe que le loyer des ménages décroît avec leur ancienneté dans le logement, à caractéristiques du logement égales.
 
 <!-- p. 10 -->
-<!-- pied-page: 72 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 <!-- tableau id=p010-t111 pages=10 -->
-Tableau 2 Statistiques descriptives*
+- **Titre** : Tableau 2 Statistiques descriptives*
 
 |  | Ensemble des locataires privés en 1992 | Dont › Sans changement de logement | Dont › Nouveaux accédants | Dont › Nouveaux locataires |
 | --- | --- | --- | --- | --- |
@@ -320,7 +310,6 @@ Tableau 2 Statistiques descriptives*
 * Les chiffres concernent l’année 1996, sauf mention explicite. Source : enquête Logement 1996, Insee.
 
 <!-- p. 11 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 73 -->
 
 Graphique I Mobilité et choix de statut d’occupation des ménages par classe d’âge
 
@@ -381,7 +370,6 @@ Mobile locataire
 Lecture : parmi les ménages dont la personne de référence avait 30 ans en 1992, environ 34 % étaient toujours dans le même logement en 1996. Environ 37 % avaient déménagé pour devenir locataires et un peu moins de 28 % avaient déménagé pour devenir propriétaires. Pour les ménages de 50 ans, ces proportions étaient de 67 %, 16 % et 17 %. Source : enquête Logement 1996, Insee.
 
 <!-- p. 12 -->
-<!-- pied-page: 74 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 L’âge est une variable-clé lorsque l’on s’intéresse aux choix de logement. Rester dans son logement ne devient l’événement le plus fréquent qu’après 30 ans. Sur la période 1993-1996, quand la per-sonne de référence a moins de 30 ans, 25 % des ménages restent dans leur logement alors que res-pectivement 47 % et 29 % déménagent en étant locataires et propriétaires de leur nouveau loge-ment. En comparaison, 61 % des ménages restent dans leur logement lorsque le chef de ménage a entre 40 et 49 ans. Dans cette classe d’âge, seuls 23 % et 16 % des ménages déménagent, respecti-vement, en louant leur nouveau logement et en accédant à la propriété. Avant 45 ans, les ména-ges mobiles choisissent principalement de louer leur nouveau logement. Entre 45 et 60 ans, les ménages mobiles choisissent la propriété et la location en proportions à peu près égales. Au-delà de 60 ans, les ménages mobiles optent à nouveau principalement pour la location (cf. graphiques I et II).
 
@@ -406,7 +394,6 @@ Une fois connus le revenu et le patrimoine du ménage ainsi que le taux d’int�
 Pour évaluer l’ajustement global du modèle, les prévisions des flux de mobilité agrégés sont exa-minées. Le modèle reproduit très bien les flux globaux, avec toutefois une légère surestimation du nombre de ménages mobiles accédants. Les prévisions de flux par classe d’âge demeurent bonnes, avec une légère détérioration pour les deux classes d’âge supérieures, pour lesquelles le
 
 <!-- p. 13 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 75 -->
 
 Encadré 4
 
@@ -455,7 +442,6 @@ Aucune contrainte d’emprunt n’est imposée aux locataires potentiels. Les pr
  lement les propriétaires dans l’échantillon con-duisaient à des proportions de ménages con-traints dans ces deux catégories nettement inférieures (autour de 20 %) (9).
 
 <!-- p. 14 -->
-<!-- pied-page: 76 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 dans l’échantillon, la proportion de ménages con-traints diminue avec l’âge, de 50 % des ménages au-dessous de 30 ans à 22 % dans la classe d’âge des 40 à 49 ans et monte encore pour des ména-ges âgés de 50 ou plus. De manière intéressante, en se restreignant à la population des locataires, aucune tendance de cycle de vie n’apparaît. Cet apparent paradoxe est facile à comprendre et résulte d’un processus de sélection.  (9)
 
@@ -490,7 +476,6 @@ Les utilités optimales du ménage dans les trois cas s’écrivent alors :
 De ces expressions, on peut facilement interpréter les arbitrages auxquels les ménages font face. Con-
 
 <!-- p. 15 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 77 -->
 
 Encadré 5
 
@@ -541,7 +526,6 @@ Le graphique B représente la proportion de ménages pour lesquels la contrainte
 [^1]: 1 ≡ ρtKt–1. Pour ceux qui déménagent vers la location, on observe le loyer désiré Ll ≡ ρtKl. Pour les ménages choisissant la propriété, on observe la valeur d’achat du logement, qui est égale au minimum de la valeur souhaitée et de la valeur maximale empruntable Vmax.
 
 <!-- p. 16 -->
-<!-- pied-page: 78 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 En effet, si la propriété est réellement plus attrac-tive que la location et que les contraintes d’emprunt jouent un rôle majeur, la population des locataires à un moment donné est le résultat d’un procédé de filtration par lequel, à toutes les périodes précédentes, les ménages les plus riches se sont déplacés vers la propriété. Ce résultat est également en conformité avec l’examen direct de la richesse nette des ménages français dans cha-que statut d’occupation, qui ne montre aucune variation claire de la richesse avec l’âge pour les locataires, alors que la richesse moyenne des pro-priétaires croît fortement avec l’âge et est, à tous les âges, nettement supérieure à celle des locatai-res (Lagarenne et Le Blanc, 2001).
 
@@ -582,7 +566,6 @@ Lecture : pour les locataires du parc privé dont la personne de référence ava
  de déménager plus tôt pour accéder à la propriété, au lieu de rester dans leur logement actuel. Ce constat s’avère valide pour toutes les simulations effectuées sur ce modèle et sur des versions moins compliquées  (10) (cf. tableau 4A).
 
 <!-- p. 17 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 79 -->
 
 ## Simulations des effets du PTZ (10)
 
@@ -631,7 +614,6 @@ e = 0,3,   a = 0,2 e = 0,35, a = 0,2 e = 0,3,   a = 0,25
 Lecture : parmi les locataires du parc privé dont la personne de référence avait 30 ans en 1992, la contrainte de revenu est plus forte que la contrainte d’apport personnel pour environ 70 % des ménages lorsque le taux d’effort maximal (e) est fixé à 30 % du revenu et le taux d’apport personnel minimal (a) à 25 % de la valeur du logement acheté. Source : enquête Logement 1996 et enquête Patrimoine 1997, Insee.
 
 <!-- p. 18 -->
-<!-- pied-page: 80 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 Si ce plafond ne change pas, les mensualités de remboursement du PTZ viennent grever d’autant les mensualités remboursables sur les autres prêts. Il y a donc substitution partielle (crowding out) partiel des autres prêts, mais cet effet est limité dans la mesure où seul le capital est remboursé (pour une même mensualité, le total du principal emprunté est donc supérieur à celui d’un prêt au taux du marché). Pour les ménages ne bénéficiant d’aucun différé, le PTZ équivaut donc à une augmentation du taux d’effort maximal ou à une baisse du taux d’inté-rêt global (11).
 
@@ -646,7 +628,7 @@ Une deuxième difficulté tient à la modélisation de l’évolution des revenu
 \11.  Aujourd’hui, la technique du lissage du prêt principal s’est généralisée : elle consiste à « emboîter » le PTZ dans le prêt prin-cipal qui devient alors un prêt à paliers, de façon que la mensua-lité totale (PTZ + prêt principal) soit constante. Dans le cas d’un PTZ sans différé, la mensualité initiale totale est ainsi plus faible que si l’on empilait purement et simplement les deux prêts. En 1995-1996, le lissage n’était pas encore pratiqué par les établis-sement prêteurs. La durée du prêt principal était censée être ajustée à la durée du différé lorsque le PTZ en comportait un. Par la suite, la baisse des taux a rendu de plus en plus efficace l’allon-gement de la durée du prêt principal, en termes de baisse des mensualités et c’est pour pouvoir conjuguer cet avantage à celui du PTZ que le lissage a été introduit.
 
 <!-- tableau id=p018-t402 pages=18 -->
-Tableau 3 Résultats d’estimation : ajustement du modèle aux données
+- **Titre** : Tableau 3 Résultats d’estimation : ajustement du modèle aux données
 
 |  | Ensemble de l’échantillon | Classe d’âge › Moins de 30 ans | Classe d’âge › De 30 à 34 ans | Classe d’âge › De 35 à 39 ans | Classe d’âge › De 40 à 49 ans | Classe d’âge › De 50 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -676,12 +658,11 @@ Tableau 3 Résultats d’estimation : ajustement du modèle aux données
 | › Valeur moyenne du logement prédite (en francs) | 647 000 | 575 000 | 712 000 | 695 000 | 717 000 | 580 000 |
 | › Valeur moyenne du logement observée (en francs) | 674 000 | 582 000 | 726 000 | 717 000 | 804 000 | 626 000 |
 | › Part des ménages contraints (en %) | 46,5 | 47,8 | 49,5 | 46,1 | 45,3 | 39,1 |
+
+- **Source** : enquête Logement 1996 et enquête Patrimoine 1997, Insee.
 <!-- /tableau -->
 
-Source : enquête Logement 1996 et enquête Patrimoine 1997, Insee.
-
 <!-- p. 19 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 81 -->
 
 aurait bénéficié à 533 000 ménages en quatre ans. Dans la mesure où le modèle ne tient pas compte de la restriction du PTZ aux logements neufs ni du contingentement du PTZ et, comme par ailleurs, une proportion importante d’accédants choisit d’acheter dans l’ancien, ce chiffre doit être considéré comme une limite supérieure. D’après le ministère du Logement, le chiffre estimé pour les quatre années 1996-1999 sur un champ comparable (anciens loca-taires du parc privé) est de 423 000.
 
@@ -698,7 +679,7 @@ Cependant, un autre but du PTZ était également de permettre aux ménages contr
 Tableau 4 Changements simulés par...
 
 <!-- tableau id=p019-t489 pages=19 -->
-A - ... une augmentation uniforme de la valeur maximale de 10 %
+- **Titre** : A - ... une augmentation uniforme de la valeur maximale de 10 %
 
 |  | Ensemble de l’échantillon | Classe d’âge › Moins de 30 ans | Classe d’âge › De 30 à 34 ans | Classe d’âge › De 35 à 39 ans | Classe d’âge › De 40 à 49 ans | Classe d’âge › De 50 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -725,10 +706,9 @@ A - ... une augmentation uniforme de la valeur maximale de 10 %
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- pied-page: 82 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 <!-- tableau id=p020-t106 pages=20 -->
-B - ... un relèvement du taux d’apport personnel minimal de 20 à 25 %
+- **Titre** : B - ... un relèvement du taux d’apport personnel minimal de 20 à 25 %
 
 |  | Ensemble de l’échantillon | Moins de 30 ans | De 30 à 34 ans | Classe d’âge De 35 à 39 ans | De 40 à 49 ans | De 50 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -755,7 +735,7 @@ B - ... un relèvement du taux d’apport personnel minimal de 20 à 25 %
 <!-- /tableau -->
 
 <!-- tableau id=p020-t449 pages=20 -->
-C - ... un relèvement du taux d’effort maximal de 30 à 35 %
+- **Titre** : C - ... un relèvement du taux d’effort maximal de 30 à 35 %
 
 |  | Ensemble de l’échantillon | Moins de 30 ans | De 30 à 34 ans | Classe d’âge De 35 à 39 ans | De 40 à 49 ans | De 50 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -779,12 +759,11 @@ C - ... un relèvement du taux d’effort maximal de 30 à 35 %
 | › Valeur du logement désirée (en francs) | 0 | 0 | 0 | 0 | 0 | 0 |
 | › Valeur maximale finançable (en francs) | 33 000 | 31 800 | 39 800 | 35 200 | 34 400 | 28 400 |
 | › Part des ménages contraints (points) | - 1,3 | - 1,4 | - 1,5 | - 1,2 | - 1,1 | - 1,3 |
+
+- **Lecture** : les tableaux donnent les variations des valeurs moyennes des variables considérées dans chaque catégorie de mobilité/choix de statut d’occupation, entre la situation initiale sans PTZ et la situation avec PTZ. La composition des catégories varie selon le cas con-sidéré (avec ou sans PTZ). Source : enquête Logement 1996 et enquête Patrimoine 1997, Insee.
 <!-- /tableau -->
 
-Lecture : les tableaux donnent les variations des valeurs moyennes des variables considérées dans chaque catégorie de mobilité/choix de statut d’occupation, entre la situation initiale sans PTZ et la situation avec PTZ. La composition des catégories varie selon le cas con-sidéré (avec ou sans PTZ). Source : enquête Logement 1996 et enquête Patrimoine 1997, Insee.
-
 <!-- p. 21 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 83 -->
 
 plus grands logements. Un des avantages princi-paux du modèle le plus complexe est qu’il permet d’examiner les effets du PTZ sur les choix du stock de capital logement choisi par les accédants, ce qui permet d’aborder la question sur l’effet multiplicateur du PTZ en tant que mesure desti-née à stimuler l’investissement en logement. En l’absence d’effets du PTZ sur les prix, comme le modèle de base le suppose, stock de capital et valeur du logement sont proportionnels, à locali-sation donnée. On peut donc travailler directe-ment sur la valeur des logements prédite par le modèle. Comme on l’a mentionné plus haut, l’effet du PTZ sur la valeur moyenne des loge-ments achetés par les accédants est a priori ambigu. D’une part, les ménages supra-margi-naux achètent des logements plus chers. D’autre part, les ménages « déclenchés » par le PTZ sont les moins riches des accédants et achètent des logements meilleur marché que les autres (12). Les simulations montrent que le deuxième effet l’emporte et le modèle prédit une baisse, certes modeste (3 000 euros), de la valeur moyenne des
 
@@ -795,7 +774,7 @@ Pour expliquer ce résultat, il est intéressant de regarder plus en détail l�
 \12.  Ces effets opposés sont bien connus dans d’autres domai-nes (cf. entre autres Bjorklund et Moffit, 1987) pour un exemple sur l’effet des programmes d’assistance sociale sur les salaires.
 
 <!-- tableau id=p021-t442 pages=21 -->
-Tableau 5 Effets du prêt à taux zéro sur les flux de mobilité, le choix de statut d’occupation et les valeurs des logements
+- **Titre** : Tableau 5 Effets du prêt à taux zéro sur les flux de mobilité, le choix de statut d’occupation et les valeurs des logements
 
 |  | Ensemble de l’échantillon | Classe d’âge › Moins de 30 ans | Classe d’âge › De 30 à 34 ans | Classe d’âge › De 35 à 39 ans | Classe d’âge › De 40 à 49 ans | Classe d’âge › De 50 ans et plus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -819,12 +798,11 @@ Tableau 5 Effets du prêt à taux zéro sur les flux de mobilité, le choix de s
 | › Valeur du logement désirée (en francs) | 0 | 0 | 0 | 0 | 0 | 0 |
 | › Valeur maximale finançable (en francs) | 43 000 | 45 000 | 41 000 | 42 000 | 41 000 | 45 000 |
 | › Part des ménages contraints (points) | - 6,4 | - 6,1 | - 4,5 | - 5,6 | - 5,3 | - 9,0 |
+
+- **Lecture** : le tableau donne les variations des valeurs moyennes des variables considérées dans chaque catégorie de mobilité/choix de statut d’occupation, entre la situation initiale sans PTZ et la situation avec PTZ. La composition des catégories varie selon le cas consi-déré (avec ou sans PTZ). Source : enquête Logement 1996 et enquête Patrimoine 1997, Insee.
 <!-- /tableau -->
 
-Lecture : le tableau donne les variations des valeurs moyennes des variables considérées dans chaque catégorie de mobilité/choix de statut d’occupation, entre la situation initiale sans PTZ et la situation avec PTZ. La composition des catégories varie selon le cas consi-déré (avec ou sans PTZ). Source : enquête Logement 1996 et enquête Patrimoine 1997, Insee.
-
 <!-- p. 22 -->
-<!-- pied-page: 84 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 45 000 euros, deux fois moins que la valeur moyenne du logement des accédants supramargi-naux (13) (cf. tableau 6).
 
@@ -841,7 +819,7 @@ L’interprétation de ce résultat, extérieure au modèle, peut se faire d’a
 Tableau 6 Effets du prêt à taux zéro sur la valeur souhaitée, la valeur maximale finançable et la valeur d’achat pour les ménages mobiles accédants, selon leurs choix en l’absence du PTZ
 
 <!-- tableau id=p022-t676 pages=22 -->
-En francs
+- **Titre** : En francs
 
 | Choix des ménages en l’absence de PTZ | Sans PTZ › Valeur maximale finançable | Sans PTZ › Valeur d’achat | Avec PTZ › Valeur maximale finançable | Avec PTZ › Valeur d’achat |
 | --- | --- | --- | --- | --- |
@@ -849,12 +827,11 @@ En francs
 | Ménage mobile vers la location | 246 000 |  | 307 000 | 305 000 |
 | Ménage mobile vers la propriété | 1 258 000 | 647 000 | 1 293 000 | 665 000 |
 | Ensemble des accédants en présence du PTZ | 1 149 000 | 605 000 | 1 187 000 | 626 000 |
+
+- **Source** : enquête Logement 1996 et enquête Patrimoine 1997, Insee.
 <!-- /tableau -->
 
-Source : enquête Logement 1996 et enquête Patrimoine 1997, Insee.
-
 <!-- p. 23 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 85 -->
 
 ## Évaluer le prêt à taux zéro
 
@@ -879,7 +856,6 @@ Toutes les quantités intervenant dans ces calculs peuvent être simulées par l
 \15.  L’« effet à la marge extensive » correspond au nombre de ménages appartenant à cette catégorie multiplié par la valeur moyenne des logements achetés par ces ménages. 16.  L’« effet à la marge intensive » correspond au nombre de ménages appartenant à cette catégorie, multiplié par la hausse moyenne de la valeur des logements achetés par ces ménages du fait du PTZ. 17.  L’expérience internationale suggère que les programmes d’investissement public direct dans le logement ont des effets multiplicateurs de l’ordre de 1,5 à 2 selon les pays. En comparai-son, le multiplicateur estimé ici est donc peu élevé.
 
 <!-- p. 24 -->
-<!-- pied-page: 86 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 ### Le PTZ confronté à des critères de finances publiques
 
@@ -900,7 +876,6 @@ S’il est exact que le PTZ aurait plutôt pour effet de réduire la valeur moye
 \18.  C’est également le cas pour certaine aides familiales versées par l’État, comme les aides personnelles au logement ou les allo-cations familiales.
 
 <!-- p. 25 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 87 -->
 
 « taudis ». Bien au contraire, si ces ménages ont déménagé, cela signifie que leurs conditions de logement sont maintenant plus proches de leurs besoins. Comme les ménages concernés sont jeunes et en phase « ascendante » du cycle de vie, ils occupent, grâce au PTZ, des logements plus grands et/ou de meilleure qualité.
 
@@ -919,7 +894,6 @@ Les choix de modélisation ont conduit à exclure du champ de l’étude les loc
 \19.  Les accédants bénéficiaires du PTZ ouvrent droit (sous con-ditions de ressources) à l’allocation logement « accession », d’un montant moins intéressant que l’allocation logement ou l’aide personnalisée au logement « locative ». Ces aides toutefois préexistaient au PTZ, de telle sorte que l’on peut penser qu’elles sont implicitement prises en compte par le modèle via le choix entre location et propriété. 20.  C’est également le cas de la politique du Brutering poursui-vie aux Pays-Bas, consistant à augmenter les loyers des locatai-res HLM aisés pour les envoyer vers l’accession.
 
 <!-- p. 26 -->
-<!-- pied-page: 88 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 
 BIBLIOGRAPHIE
 
@@ -968,7 +942,6 @@ Gobillon L et Le Blanc D. (2004), « L’impact des contraintes d’emprunt sur 
 Rosen H. (1985), « Housing Subsidies: Effects on Housing Decisions, Efficiency, and Equity », cha-pitre 7, Handbook of Public Economics, vol. 1, pp. 375-420, North-Holland.
 
 <!-- p. 27 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 89 -->
 
 Thomas M. et Grillon J.-F. (2001), « Prêt à 0 % : un bilan après cinq ans d’existence », Anil.
 

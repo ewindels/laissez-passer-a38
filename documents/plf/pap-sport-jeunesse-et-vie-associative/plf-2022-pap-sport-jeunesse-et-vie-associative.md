@@ -238,10 +238,9 @@ Au total depuis 2019, plus de 70 000 jeunes auront effectué leur séjour de coh
 
 Pour conduire son action, le ministère s’appuie sur des personnels de l’administration centrale et des services déconcentrés disposant d’une expertise reconnue, d’une connaissance fine du tissu local, de ses enjeux et de ses acteurs, ainsi que d’une capacité à les fédérer et à les mettre en réseau pour élaborer des diagnostics partagés et des plans d’actions concertés.
 
-### TAXES AFFECTÉES PLAFONNÉES
-
-<!-- tableau id=p011-t256 pages=11 unite="(en millions d'euros)" -->
-TAXES AFFECTÉES PLAFONNÉES
+<!-- tableau id=p011-t256 pages=11 -->
+- **Titre** : TAXES AFFECTÉES PLAFONNÉES
+- **Unité** : (en millions d'euros)
 
 | Programme | Taxe | Plafond 2021 | Plafond 2022 |
 | --- | --- | --- | --- |
@@ -279,7 +278,7 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 ### Indicateur 1.1 : Pratique sportive des publics prioritaires (P219)
 
 <!-- tableau id=p012-t230 pages=12 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -298,7 +297,7 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 ### Indicateur 2.1 : Rang sportif de la France (P219)
 
 <!-- tableau id=p012-t526 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -315,7 +314,7 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 ### Indicateur 3.1 : Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (P163)
 
 <!-- tableau id=p013-t189 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -722,10 +721,8 @@ Cette nouvelle feuille de route, recentrée sur 30 actions structurantes, doit p
 <!-- p. 28 -->
 <!-- entete-page: 28 Sport Programme n° 219 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p028-t182 pages=28 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -792,7 +789,7 @@ Les crédits déconcentrés alloués par l'Agence nationale du Sport (indicateur
 ### INDICATEUR mission 1.1 – Pratique sportive des publics prioritaires
 
 <!-- tableau id=p030-t291 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,7 +835,7 @@ Le nombre de clubs garantissant l’accueil de personnes en affection de longue 
 ### INDICATEUR 1.2 – Proportion des crédits déconcentrés de l'agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p031-t606 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -877,7 +874,7 @@ Afin de renforcer son influence sur la rigueur financière et l’efficacité de
 ### INDICATEUR 2.1 – Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p032-t560 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -935,7 +932,7 @@ Les prévisions prennent ainsi en compte les tendances observées, les première
 ### INDICATEUR 2.2 – Indépendance financière des fédérations sportives
 
 <!-- tableau id=p033-t715 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,7 +971,7 @@ La qualité de « sportif de haut niveau » fait l’objet d’une reconnaissanc
 ### INDICATEUR mission 3.1 – Rang sportif de la France
 
 <!-- tableau id=p035-t177 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1025,7 +1022,7 @@ Ce recul de 3 places est lié à des JO réussis par d’autres nations comme l�
 Une analyse macro de ces 3 nations en réussite à Tokyo montre la nécessité de « réussir » dans les 2 sports délivrant le plus grand nombre de médailles : Natation (147) et Athlétisme (144).
 
 <!-- tableau id=p036-t225 pages=36 -->
-Le tableau ci-dessous montre l’écart important entre la France et les 3 autres nations citées.
+- **Titre** : Le tableau ci-dessous montre l’écart important entre la France et les 3 autres nations citées.
 
 |  | Nb de médailles en Natation | Nb de médailles en Athlétisme | Nb de médailles en Natation et Athlétisme |
 | --- | --- | --- | --- |
@@ -1036,7 +1033,7 @@ Le tableau ci-dessous montre l’écart important entre la France et les 3 autre
 <!-- /tableau -->
 
 <!-- tableau id=p036-t369 pages=36 -->
-Selon cet indicateur, la hiérarchie des 10 premières nations mondiales est désormais la suivante :
+- **Titre** : Selon cet indicateur, la hiérarchie des 10 premières nations mondiales est désormais la suivante :
 
 | Rang | Pays | PyeongChang 2018 | Tokyo 2021 | Cumul indice POP |
 | --- | --- | --- | --- | --- |
@@ -1078,7 +1075,7 @@ Pour information, plus de 200 pays intègrent ce classement en ayant obtenu au m
 ### Championnats du monde (disciplines olympiques été/hiver) 2019
 
 <!-- tableau id=p037-t310 pages=37 -->
-(348 épreuves référencées pour les USA / 266 pour la France)
+- **Titre** : (348 épreuves référencées pour les USA / 266 pour la France)
 
 | sigle | pays | or | ar | br | Total | rang médaille | Indice PO | rang indice PO |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1099,7 +1096,7 @@ Pour 2019, le rang médaille de la France est 9e alors que ce classement corrig
 ### Championnats du monde (disciplines olympiques été/hiver) 2020
 
 <!-- tableau id=p037-t572 pages=37 -->
-(38 épreuves référencées pour les Pays-Bas / 39 pour la France)
+- **Titre** : (38 épreuves référencées pour les Pays-Bas / 39 pour la France)
 
 | sigle | pays | or | ar | br | Total | rang médaille | Indice PO | rang indice PO |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1127,7 +1124,7 @@ Compte tenu de la tenue des Jeux en 2021, le classement des nations en 2021 a pe
 ### INDICATEUR 3.2 – Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- tableau id=p038-t277 pages=38 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1180,7 +1177,7 @@ Ainsi, l’État met en place une réglementation et des actions d’information
 ### INDICATEUR 4.1 – Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p039-t666 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1211,7 +1208,7 @@ Les défauts de transmission des données de la part des centres et des fédéra
 ### INDICATEUR 4.2 – Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs
 
 <!-- tableau id=p040-t589 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,7 +1238,7 @@ Une des principales finalités des formations professionnelles dans le champ du 
 ### INDICATEUR 5.1 – Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p041-t398 pages=41 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1288,10 +1285,8 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 2 
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p043-t262 pages=43 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1302,10 +1297,8 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 2 
 | Total | 119 713 700 | 71 766 679 | 0 | 355 741 122 | 5 100 000 | 552 321 501 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t452 pages=43 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1321,10 +1314,8 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 2 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p044-t263 pages=44 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1335,10 +1326,8 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 2 
 | Total | 121 052 305 | 67 452 139 | 0 | 243 426 049 | 1 200 000 | 433 130 493 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t452 pages=44 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1352,10 +1341,8 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 2 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 45 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p045-t226 pages=45 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1395,10 +1382,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p046-t425 pages=46-47 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p046-t425 pages=46-47 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1421,10 +1407,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p048-t286 pages=48 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1488,10 +1472,8 @@ Pour 2022, le montant du titre 2 du programme 219 s'élève à 119,71 M€ en A
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p049-t608 pages=49 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1504,10 +1486,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 50 -->
 <!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p050-t136 pages=50 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1525,10 +1505,9 @@ Le second transfert entrant de 55 ETPT issus du plafond d’emplois des personne
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p050-t526 pages=50 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p050-t526 pages=50 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1538,10 +1517,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Dans le cadre de la réforme du sport de haut niveau, ces 20 CTS ont été basculés du titre 2 vers les CREPS (HT2).
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p050-t708 pages=50 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p050-t708 pages=50 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1556,10 +1534,9 @@ Le schéma d’emplois est stabilisé en 2022 : le nombre d’entrées est égal
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p051-t264 pages=51 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p051-t264 pages=51 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1568,7 +1545,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 1 481,00 | 1 442,00 | 0,00 | -20,00 | 0,00 | -19,00 | -19,00 | 0,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p051-t381 pages=51 unite="(en ETP)" -->
+<!-- tableau id=p051-t381 pages=51 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 392,00 |
@@ -1586,10 +1565,8 @@ La mesure de périmètre de 20 postes budgétaires de CTS, qui est consolidé 
 
 S’agissant des CTS identifiés en administration centrale, il s’agit des directeurs techniques nationaux (DTN) et entraîneurs nationaux (EN) exerçant leurs missions auprès des fédérations sportives. Tous ces CTS sont recrutés sur un contrat au sein du Centre de gestion opérationnelle des cadres techniques sportifs (CGOCTS), service à compétence nationale de la direction des sports.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p051-t696 pages=51 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -1603,10 +1580,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 <!-- p. 52 -->
 <!-- entete-page: 52 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p052-t164 pages=52 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -1625,10 +1600,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FDC et ADP prévus en titre 2 |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p052-t420 pages=52 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p052-t420 pages=52 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -1672,10 +1646,8 @@ Les dépenses relatives à la protection sociale complémentaire (PSC) sont insc
 
 Le montant de GVT positif (0,78 M€) représente moins de 1 % de la masse salariale.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p053-t306 pages=53 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2022 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1704,7 +1676,7 @@ Les dépenses d'action sociale sont comptabilisées sur le programme 214 - Sout
 ### MARCHÉ DE PARTENARIAT / DÉFINI PAR L'ORDONNANCE DU 17 JUIN 2004 MODIFIÉE
 
 <!-- tableau id=p054-t318 pages=54 -->
-Le partenariat public privé (PPP) du programme 219 concerne l’opérateur INSEP :
+- **Titre** : Le partenariat public privé (PPP) du programme 219 concerne l’opérateur INSEP :
 
 | Opération › Contrat de PPP › INSEP Opération | Pouvoir Acteur public adjudicateur › Contrat de PPP › État des sports Investissement Année de (M€ TTC) Dont État livraison incluant dédit | Pouvoir Acteur public adjudicateur › Ministère chargé Contrat de État des sports Investissement Année de (M€ TTC) Dont État livraison incluant dédit | Pouvoir Acteur public adjudicateur › Ministère chargé Contrat de État des sports Investissement Année de (M€ TTC) Dont État livraison incluant dédit | Type de contrat › Ministère chargé Contrat de Sport Partenariat partenariat Dont Dont APUL Dont Europe ODAC (CPER) (FEDER) | Partenaire › Ministère chargé Contrat de Sport Partenariat partenariat Dont Dont APUL Dont Europe ODAC (CPER) (FEDER) | Date de signature › 21/12/2006 Montant de la Dédit cession Dailly (M€ TTC) (M€ TTC) | Date de signature › 21/12/2006 Montant de la Dédit cession Dailly (M€ TTC) (M€ TTC) | Date de signature › Loyers moyens (M€ TTC) | Date de signature › Nombre d’années |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1722,7 +1694,9 @@ Enfin, dans le tableau ci-dessous, qui présente la dépense complète par natur
 <!-- p. 55 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 55 -->
 
-<!-- tableau id=p055-t141 pages=55 unite="(en millions d'euros)" lignes=AE|CP -->
+<!-- tableau id=p055-t141 pages=55 lignes=AE|CP -->
+- **Unité** : (en millions d'euros)
+
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | AE | 85,69 | 0,05 | 0,00 | 0,00 | 0,00 | 0,00 | 85,74 |
@@ -1750,7 +1724,7 @@ En 2021 ont été signé deux nouveaux avenant :
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p055-t697 pages=55 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1762,7 +1736,7 @@ Génération CPER 2015-2020
 <!-- entete-page: 56 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p056-t130 pages=56 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1771,7 +1745,7 @@ Génération CPER 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p056-t252 pages=56 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2022 | CP sur engagements à couvrir après 2022 |
 | --- | --- | --- |
@@ -1791,7 +1765,7 @@ L’Agence poursuit son action en matière d’accès aux pratiques et aux équi
 A ce stade, aucun montant n'est donc contractualisé. Le montant indiqué est donc prévisionnel et fera l'objet d'une actualisation en RAP.
 
 <!-- tableau id=p056-t680 pages=56 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2022 | CP sur engagements à couvrir après 2022 |
 | --- | --- | --- |
@@ -1806,7 +1780,7 @@ Total des crédits de paiement pour ce programme
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p057-t161 pages=57 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1838,20 +1812,16 @@ En dehors de l’enveloppe dédiée à ces territoires, les DROM-COM ont la pos
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p058-t199 pages=58 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
 | 51 340 594 | 0 | 553 594 188 | 551 384 360 | 53 550 422 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p058-t314 pages=58 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2021 | CP 2022 › CP demandés sur AE antérieures à 2022 CP PLF CP FdC et AdP | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2022 | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2022 | CP au-delà de 2024 › Estimation des CP au-delà de 2024 sur AE antérieures à 2022 |
 | --- | --- | --- | --- | --- |
@@ -1883,10 +1853,8 @@ Les clés d’ouverture des crédits de paiement sur AE 2021 indiquées dans l�
 
 ### ACTION 34,5 %
 
-### 01 – Promotion du sport pour le plus grand nombre
-
 <!-- tableau id=p059-t242 pages=59 -->
-01 – Promotion du sport pour le plus grand nombre
+- **Titre** : 01 – Promotion du sport pour le plus grand nombre
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1919,10 +1887,8 @@ Hors subvention attribuée à l'ANS, l’action 1 du programme 219 « Sport »
 
 Enfin, l'ANS est chargée du soutien financier au développement des pratiques sportives, notamment en directions des publics, territoires ou thématiques prioritaires, au plan national et territorial, selon les orientations de son conseil d'administration et conformément à la convention d'objectifs 2020-2024 qu'elle a conclu avec l'État en application de la loi n° 2019-812 du 1er août 2019.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t223 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2008,10 +1974,8 @@ Cette subvention globalisée à l'ANS relève de la catégorie "transferts aux a
 
 ### ACTION 51,9 %
 
-### 02 – Développement du sport de haut niveau
-
 <!-- tableau id=p062-t382 pages=62 -->
-02 – Développement du sport de haut niveau
+- **Titre** : 02 – Développement du sport de haut niveau
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2065,10 +2029,8 @@ S’agissant de la retraite des sportifs de haut niveau, instaurée par la loi d
 
 Depuis 2016, la couverture des accidents du travail et des maladies professionnelles, instaurée par la loi n° 2015-1541 du 27 novembre 2015 visant à protéger les sportifs de haut niveau et professionnels et à sécuriser leur situation juridique et sociale, est financée par des crédits spécifiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p064-t225 pages=64 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2249,10 +2211,8 @@ Sont imputées sur cette ligne en 2022 des opérations d’investissement immobi
 
 ### ACTION 5,3 %
 
-### 03 – Prévention par le sport et protection des sportifs
-
 <!-- tableau id=p068-t533 pages=68 -->
-03 – Prévention par le sport et protection des sportifs
+- **Titre** : 03 – Prévention par le sport et protection des sportifs
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2327,10 +2287,8 @@ Des crédits supplémentaires seront mobilisés en 2022 afin de lutter plus effi
 <!-- p. 71 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 71 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p071-t160 pages=71 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2405,10 +2363,8 @@ Enfin, il est rappelé que, depuis 2020, les subventions aux fédérations sport
 
 ### ACTION 8,3 %
 
-### 04 – Promotion des métiers du sport
-
 <!-- tableau id=p073-t250 pages=73 -->
-04 – Promotion des métiers du sport
+- **Titre** : 04 – Promotion des métiers du sport
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2465,10 +2421,8 @@ Pour 2022, plus de 3,60 M€ sont mobilisés pour un objectif de 1 000 nouveaux 
 
 Le partenariat avec les différentes administrations compétentes, la mobilisation des réseaux associatifs, l’implication des services de l’État chargés des politiques relatives à la jeunesse et aux sports, des CREPS, Écoles et institut sous tutelle du ministère chargé des sports, et des conseillers techniques sportifs permettent le déploiement de ce dispositif.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t367 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2560,10 +2514,8 @@ Par ailleurs, il est rappelé que les subventions aux fédérations sportives so
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p077-t226 pages=77 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2607,10 +2559,8 @@ A noter enfin que l'IFCE, sous double tutelle du ministère chargé de l’agric
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p078-t283 pages=78 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2623,10 +2573,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p078-t507 pages=78 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2704,10 +2652,9 @@ L’ANS a également adapté ses différents dispositifs de droit commun pour ac
 
 L’ANS a disposé également en 2021 de 30 M€ de crédits supplémentaires au titre du plan de rattrapage des équipements sportifs dans les quartiers prioritaires de la politique de la ville. Il s’agit, dans ces territoires particulièrement vulnérables et carencés, de mener une action renforcée afin de développer les différentes dimensions du sport, notamment sanitaire, éducative, sociale et sociétale.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p080-t326 pages=80 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p080-t326 pages=80 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2743,7 +2690,9 @@ Le montant des taxes affectées perçues par l'ANS, soit 180,5 M€ avant frais 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p081-t187 pages=81 unite="(en ETPT)" -->
+<!-- tableau id=p081-t187 pages=81 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 63 | 63 |
@@ -2801,10 +2750,9 @@ Il convient également de souligner que le programme d’investissements de l’
 
 La subvention pour charges de service public du ministère chargé des sports est attribuée au titre des missions qui lui sont dévolues dans les champs du sport de haut niveau, de l’art équestre (Cadre noir de Saumur) et de la formation dans le domaine du sport.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p082-t686 pages=82 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p082-t686 pages=82 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2822,7 +2770,9 @@ Les crédits inscrits en dotation en fonds propres sont destinés à faire face
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p083-t276 pages=83 unite="(en ETPT)" -->
+<!-- tableau id=p083-t276 pages=83 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 194 | 192 |
@@ -2870,10 +2820,9 @@ Ses missions exercées dans le domaine du sport de haut niveau sont les suivante
 
 Le contrat d’objectifs et de performance de l’INSEP a été signé le 3 décembre 2019 et court jusqu’en 2024. Cet établissement est conforté dans son rôle de premier opérateur du sport de haut niveau en charge de l’accompagnement des sportifs de haut niveau et des encadrants et, en sa qualité d’établissement public à caractère scientifique, culturel et professionnel (EPSCP), de campus spécialisé dans la haute performance au plan national et international.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p084-t664 pages=84 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p084-t664 pages=84 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2907,7 +2856,9 @@ Les opérations prévues concernent :
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p085-t532 pages=85 unite="(en ETPT)" -->
+<!-- tableau id=p085-t532 pages=85 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 297 | 302 |
@@ -2959,10 +2910,9 @@ Le MNS dispose d’un conseil d’administration qui se réunit en moyenne trois
 
 Outre les activités traditionnelles du musée qui trouvent traduction en partie dans le COP, le MNS va collaborer avec le comité d’organisation des Jeux olympiques et paralympiques de Paris 2024 (COJO) dans le cadre du programme « Héritage des JOP 2024 » du Président de la République, comme un lieu artistique, commémoratif, ouvert sur la pratique du sport pour tous.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p086-t682 pages=86 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p086-t682 pages=86 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2982,7 +2932,9 @@ Cette SCSP sera portée à 3,11 M€ en 2022.
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p087-t240 pages=87 unite="(en ETPT)" -->
+<!-- tableau id=p087-t240 pages=87 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 23 | 23 |
@@ -3132,10 +3084,8 @@ Parallèlement, le ministère a entrepris de développer un outil numérique, la
 
 Enfin, dans tous les domaines d’intervention évoqués précédemment, la question de l’innovation se pose avec une acuité particulière. La diversité et l’ampleur des difficultés auxquelles les jeunes sont confrontés appellent des solutions nouvelles. En matière de vie associative, les problématiques de modèle économique ou de «  passage à l’échelle » sont très prégnantes et appellent à dépasser les solutions classiques. C’est l'une des raisons d’être de l’Institut national de la jeunesse et de l'éducation populaire (INJEP) : éclairer la décision publique par la production de données, la réalisation d’études et la conduite d’expérimentations rigoureusement évaluées. Les moyens alloués en 2022 à cette question seront de 1 M€.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p094-t356 pages=94 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -3192,7 +3142,7 @@ L'indicateur 1.3 vise à déterminer la part de jeunes ayant réalisé dans un d
 ### INDICATEUR mission 1.1 – Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
 <!-- tableau id=p096-t189 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3247,7 +3197,7 @@ Là encore la prévision 2021 est limitée à hauteur de la réalisation 2019 so
 ### INDICATEUR 1.2 – Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS +France Jeunesse & Sport (AEFJS)
 
 <!-- tableau id=p097-t263 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3271,7 +3221,7 @@ Dans ce contexte, les cibles prévisionnelles pour 2021 ont été ramenées au n
 ### INDICATEUR 1.3 – Part de jeunes réalisant leur mission d’intérêt général dans les six mois suivant leur séjour de cohésion
 
 <!-- tableau id=p097-t735 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3323,7 +3273,7 @@ Un nouveau volet du FDVA a été mis en place, en 2018, pour permettre le financ
 ### INDICATEUR 2.1 – Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p099-t175 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3388,7 +3338,7 @@ Le sous-indicateur 3.1.1. mesure le rapport entre le nombre de contrôles effect
 ### INDICATEUR 3.1 – Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- tableau id=p100-t339 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3424,10 +3374,8 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %).
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p101-t262 pages=101 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -3438,10 +3386,8 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %).
 | Total | 27 220 507 | 584 184 314 | 160 673 743 | 772 078 564 | 17 500 000 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p101-t424 pages=101 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -3457,10 +3403,8 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %).
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p102-t263 pages=102 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -3471,10 +3415,8 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %).
 | Total | 12 623 876 | 500 857 633 | 179 747 831 | 693 229 340 | 17 500 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p102-t425 pages=102 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -3488,10 +3430,8 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %).
 <!-- p. 103 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 103 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p103-t226 pages=103 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3524,10 +3464,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
-
-<!-- tableau id=p104-t425 pages=104-105 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
+<!-- tableau id=p104-t425 pages=104-105 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -3555,10 +3494,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p106-t286 pages=106 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3594,10 +3531,8 @@ S’agissant des autres dépenses, le montant alloué à chaque action en PLF 20
 
 La structure du programme demeure inchangée entre 2021 et 2022.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p107-t349 pages=107 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3606,10 +3541,8 @@ TRANSFERTS EN CRÉDITS
 | Constitution de la sous-direction SNU | ► 214 | -898 638 | -636 734 | -1 535 372 |  |  | -1 535 372 | -1 535 372 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p107-t477 pages=107 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -3625,10 +3558,9 @@ En 2022, les crédits de Titre 2 du programme font l’objet d’une mesure de t
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p108-t198 pages=108 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p108-t198 pages=108 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3640,10 +3572,9 @@ Le plafond d’emplois du programme 163 est fixé à 360 ETPT pour 2022. Il est 
 
 L’encadrement des jeunes en SNU se compose des chefs de centre de séjour et de leurs adjoints (2 par centre), de cadres spécialisés (infirmières par exemple), de cadres et des tuteurs des jeunes (un tuteur pour 12 jeunes).
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p108-t444 pages=108 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p108-t444 pages=108 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3655,10 +3586,9 @@ Il est prévu de recruter 6 027 encadrants du SNU en 2022.
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p108-t648 pages=108 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p108-t648 pages=108 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3670,7 +3600,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 <!-- p. 109 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 109 -->
 
-<!-- tableau id=p109-t128 pages=109 unite="(en ETP)" -->
+<!-- tableau id=p109-t128 pages=109 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 0,00 |
@@ -3680,10 +3612,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Les emplois inscrits sur le programme 163 sont tous destinés à l’encadrement des jeunes lors du séjour de cohésion du Service national universel.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p109-t325 pages=109 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -3696,10 +3626,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 La totalité des emplois autorisés sur le P163 est destinée à la mise en œuvre du Service national universel (Action 6)
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p109-t519 pages=109 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -3714,10 +3642,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 <!-- p. 110 -->
 <!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p110-t141 pages=110 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p110-t141 pages=110 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -3756,10 +3683,8 @@ Ce sont des agents contractuels recrutés par les rectorats. Ils sont rémunér�
 
 L'augmentation de la masse salariale provient de la progression du volume d'encadrants couplée à l'augmentation de leur coût (charges). En revanche la construction budgétaire repose sur un taux d’encadrement et un niveau de rémunération stables par rapport à 2021.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p110-t667 pages=110 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3775,20 +3700,16 @@ L'augmentation du coût moyen d'un encadrant provient de leur assujettissement a
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p111-t276 pages=111 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 1 709 620 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 704 305 868 | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | 705 993 617 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 8 680 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p111-t392 pages=111 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3800,10 +3721,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 762 358 057 8 680 000 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p111-t632 pages=111 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -3823,10 +3742,8 @@ En outre, la convention pluriannuelle engagée avec la Caisse des dépôts et Co
 
 ### ACTION 7,6 %
 
-### 01 – Développement de la vie associative
-
 <!-- tableau id=p112-t242 pages=112 -->
-01 – Développement de la vie associative
+- **Titre** : 01 – Développement de la vie associative
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3842,10 +3759,8 @@ Le Fonds de développement pour la vie associative (FDVA) est l'outil du finance
 
 L’État soutient les dirigeants bénévoles dans leurs tâches et démarches administratives et encourage les actions de formation organisées par les associations à destination de l’ensemble de leurs bénévoles ou de leurs responsables d’activités. La mise en place du compte d’engagement citoyen (CEC) créé par l’article 39 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, permettra de reconnaître et valoriser l’engagement à travers l’octroi d’heures de formation citoyenne ou professionnelle adossées au compte personnel de formation (CPF).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p112-t693 pages=112 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3960,10 +3875,8 @@ Un nouvel outil numérique Data-Subvention doit être mis en place fin 2021. Il 
 
 ### ACTION 13,5 %
 
-### 02 – Actions en faveur de la jeunesse et de l'éducation populaire
-
 <!-- tableau id=p116-t164 pages=116 -->
-02 – Actions en faveur de la jeunesse et de l'éducation populaire
+- **Titre** : 02 – Actions en faveur de la jeunesse et de l'éducation populaire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3990,10 +3903,8 @@ Le ministère attribue également, via ses services territoriaux, des subvention
 <!-- p. 117 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 117 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p117-t150 pages=117 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4139,10 +4050,8 @@ Ces crédits (fonctionnement) seront consacrés à diverses dépenses liées au
 
 ### ACTION 64,6 %
 
-### 04 – Développement du service civique
-
 <!-- tableau id=p121-t716 pages=121 -->
-04 – Développement du service civique
+- **Titre** : 04 – Développement du service civique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4169,10 +4078,8 @@ Pour les jeunes engagés, le Service Civique permet d’acquérir une expérienc
 
 L’objectif est de maintenir un effectif socle d’au moins 145 000 volontaires en service civique en 2022. Le Plan de relance consacré aux jeunes prévoit une hausse du nombre de volontaires afin de permettre l’accueil d’au moins 200 000 jeunes en 2022.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p122-t659 pages=122 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4190,10 +4097,8 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » du p
 
 ### ACTION 14,3 %
 
-### 06 – Service National Universel
-
 <!-- tableau id=p123-t178 pages=123 -->
-06 – Service National Universel
+- **Titre** : 06 – Service National Universel
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4215,10 +4120,8 @@ Enfin, ils permettent d’assurer le financement d'actions de communication ains
 
 Le développement de ces outils est aujourd'hui assuré par la Startup d'État "Engagement civique".
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p123-t601 pages=123 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4268,10 +4171,8 @@ Il s’agit notamment des dépenses de système d’information (site internet, 
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p125-t226 pages=125 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4291,10 +4192,8 @@ La subvention pour charge de service public couvre l’indemnisation des jeunes 
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p125-t611 pages=125 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4307,10 +4206,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 126 -->
 <!-- entete-page: 126 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p126-t140 pages=126 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -4373,10 +4270,9 @@ Le service civique s’inscrit dans le dispositif « 1 jeune 1 solution » p
 
 Pour l’année 2022, l’objectif assigné à l’Agence du service civique est l’accueil d'au moins 200 000 jeunes en service civique (dont 50 000 financés dans le cadre du Plan de relance "Jeunes"). Cette ambitieuse montée en charge devra s'effectuer dans le respect des principes fondateurs du service civique que sont l'accessibilité, la mixité sociale et la non substitution à l'emploi.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p128-t354 pages=128 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p128-t354 pages=128 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4400,7 +4296,9 @@ Pour 2021, l'écart entre la LFI et la SCSP renseignée dans le compte de résul
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p129-t167 pages=129 unite="(en ETPT)" -->
+<!-- tableau id=p129-t167 pages=129 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 107 | 115 |
@@ -4571,7 +4469,7 @@ Pour 2020 et 2021, années qui marquent le lancement des chantiers de travaux, d
 ### INDICATEUR 1.1 – Taux d'opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques
 
 <!-- tableau id=p136-t708 pages=136 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4616,7 +4514,7 @@ Concernant le cluster des médias, le juge des référés avait ordonné en avri
 ### INDICATEUR 1.2 – Nombre d’ouvrages financés par le programme 350 dont l’équilibre budgétaire est préservé
 
 <!-- tableau id=p138-t158 pages=138 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4641,10 +4539,8 @@ L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer u
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p139-t262 pages=139 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -4655,10 +4551,8 @@ L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer u
 | Total | 10 000 000 | 151 092 758 | 161 092 758 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p139-t416 pages=139 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -4674,10 +4568,8 @@ L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer u
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p140-t263 pages=140 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -4687,10 +4579,8 @@ L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer u
 | Total | 10 000 000 | 344 700 000 | 354 700 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p140-t403 pages=140 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -4703,10 +4593,8 @@ L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer u
 <!-- p. 141 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeux olympiques et paralympiques 2024 Programme n° 350 141 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p141-t226 pages=141 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4726,10 +4614,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p142-t286 pages=142 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4772,20 +4658,16 @@ Quatre ministères seront cofinanceurs de ces études, dont le ministère délé
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p144-t297 pages=144 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 730 458 867 | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | 235 608 867 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 494 850 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p144-t413 pages=144 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4797,10 +4679,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 295 653 000 299 197 000 40 000 000 21 092 758
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p144-t653 pages=144 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -4816,10 +4696,8 @@ Le solde prévisionnel des engagements non couverts par des paiements au 31/12/2
 
 ### ACTION 43,4 %
 
-### 01 – Société de livraison des ouvrages olympiques et paralympiques
-
 <!-- tableau id=p145-t242 pages=145 -->
-01 – Société de livraison des ouvrages olympiques et paralympiques
+- **Titre** : 01 – Société de livraison des ouvrages olympiques et paralympiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4841,10 +4719,8 @@ Trois catégories d’équipements peuvent être distinguées :
 
 Les droits de vote au conseil d’administration de la SOLIDEO sont proportionnels aux contributions de chaque acteur public. L’État détient ainsi environ 68,3 % des droits de vote, tandis que la Ville de Paris et la Région d’Île-de-France détiennent chacune 9,88 % des droits de vote. Le solde se répartit entre les dix autres collectivités locales ou établissements publics territoriaux contributeurs.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p145-t605 pages=145 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4888,10 +4764,8 @@ Des éléments de présentation complémentaires figurent dans la partie "Opéra
 
 ### ACTION 49,7 %
 
-### 02 – Comité d'organisation des jeux olympiques et paralympiques
-
 <!-- tableau id=p146-t525 pages=146 -->
-02 – Comité d'organisation des jeux olympiques et paralympiques
+- **Titre** : 02 – Comité d'organisation des jeux olympiques et paralympiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4912,10 +4786,8 @@ Une première tranche de la contribution de l’État est inscrite au projet de 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 147 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p147-t160 pages=147 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4926,10 +4798,8 @@ Une première tranche de la contribution de l’État est inscrite au projet de 
 
 ### ACTION 6,9 %
 
-### 04 – Héritage des jeux olympiques et paralympiques
-
 <!-- tableau id=p147-t325 pages=147 -->
-04 – Héritage des jeux olympiques et paralympiques
+- **Titre** : 04 – Héritage des jeux olympiques et paralympiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4949,10 +4819,8 @@ Un plan "héritage" de l'État dans la perspective des Jeux olympiques et paraly
 
 - Les jeux, leviers de transparence, d’intégrité et de responsabilité des acteurs.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p147-t574 pages=147 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4974,10 +4842,8 @@ Au PLF 2022 sera inscrite la deuxième tranche de CP visant à consommer l’int
 
 ### ACTION 0,1 %
 
-### 05 – Autres dépenses liées aux Jeux olympiques et paralympiques
-
 <!-- tableau id=p148-t274 pages=148 -->
-05 – Autres dépenses liées aux Jeux olympiques et paralympiques
+- **Titre** : 05 – Autres dépenses liées aux Jeux olympiques et paralympiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4987,10 +4853,8 @@ Au PLF 2022 sera inscrite la deuxième tranche de CP visant à consommer l’int
 
 Cette action, créée dans le PLF 2021 et intitulée « autres dépenses liées aux Jeux olympiques et paralympiques », vise à permettre à l’État de couvrir des dépenses liées à l'organisation des JOP mais non prises en charges par la SOLIDEO ni le COJO.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p148-t465 pages=148 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -5018,10 +4882,8 @@ Le montant de 100 000 € inscrit au PLF 2022 représente une première tranche
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p149-t226 pages=149 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5036,10 +4898,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p149-t491 pages=149 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5052,10 +4912,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 150 -->
 <!-- entete-page: 150 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p150-t140 pages=150 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -5125,10 +4983,9 @@ En 2022 débuteront les travaux relatifs au franchissement de l’A1 au Bourget,
 
 Malgré la crise sanitaire qui a conduit à un mois de suspension des travaux au printemps 2020, puis à leur reprise progressive, aucune dérive du calendrier n’est à déplorer et les objectifs de livraison de l’ensemble des ouvrages dans les délais requis sont maintenus.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p152-t452 pages=152 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p152-t452 pages=152 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5146,7 +5003,9 @@ La SOLIDEO n’est pas soumise à la comptabilité budgétaire,en conséquence s
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p153-t167 pages=153 unite="(en ETPT)" -->
+<!-- tableau id=p153-t167 pages=153 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 104 | 107 |

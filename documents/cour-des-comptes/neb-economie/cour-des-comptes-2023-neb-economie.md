@@ -613,10 +613,8 @@ La masse salariale progresse ainsi de 2,9 % (contre 1,4 % en 2022), dans un cont
 
 Les dépenses de fonctionnement s’élèvent à 576,5 M€, en hausse de 64,1 M€ (+ 12,6 % par rapport à 2022), hors versements au CAS PFE (11,5 Md€ en 2022). Les subventions pour charge de service public et les rémunérations versées à Bpifrance Assurance Export ainsi qu'à la Banque de France représentent 431 M€ soit 75 % de ces dépenses.
 
-###### Tableau n° 1 : évolution des subventions pour charges de service public et des rémunérations versées aux opérateurs de la mission Économie de 2019 à 2023 (CP, M€)
-
 <!-- tableau id=p026-t547 pages=26 -->
-Tableau n° 1 : évolution des subventions pour charges de service public et des rémunérations versées aux opérateurs de la mission Économie de 2019 à 2023 (CP, M€)
+- **Titre** : Tableau n° 1 : évolution des subventions pour charges de service public et des rémunérations versées aux opérateurs de la mission Économie de 2019 à 2023 (CP, M€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -626,9 +624,9 @@ Tableau n° 1 : évolution des subventions pour charges de service public et des
 | Rémunération Bpifrance AE | 45,6 | 45,9 | 46,4 | 46,8 | 74,8 | 64 % |
 | Rémunération Banque de France | 240,7 | 229,6 | 222 | 217,6 | 200,7 | -16,6 % |
 | Total | 417,4 | 404,5 | 402,8 | 388,3 | 442,5 | 6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données transmises par le RRFiM. SCSP : Subvention pour charges de service public
+- **Source** : Cour des comptes d’après les données transmises par le RRFiM. SCSP : Subvention pour charges de service public
+<!-- /tableau -->
 
 Cette hausse se répartit principalement sur les postes suivants :
 
@@ -681,10 +679,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 29
 
-###### Tableau n° 2 : coût prévisionnel des cinq principales dépenses d’intervention de la mission Économie 2023-2027
-
 <!-- tableau id=p029-t144 pages=29 -->
-Tableau n° 2 :  coût prévisionnel des cinq principales dépenses d’intervention de la mission Économie 2023-2027
+- **Titre** : Tableau n° 2 :  coût prévisionnel des cinq principales dépenses d’intervention de la mission Économie 2023-2027
 
 |  | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- |
@@ -697,9 +693,9 @@ Tableau n° 2 :  coût prévisionnel des cinq principales dépenses d’interven
 | Total des cinq principales dépenses | 2 209 | 2 069 | 2 057 |
 | Total des dépenses d'intervention prévues au sein des plafonds LPFP 2023-2027 de la mission | 1 973 | 2 028 | 2 178 |
 | Écart | 236 | 41 | - 121 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Montants en M€. PFTHD : Plan France très haut débit. Les restes à payer du PFTHD non intégrés à la programmation de la LPFP sont répartis de façon linéaire entre 2024 et 2026.
+- **Source** : Cour des comptes. Montants en M€. PFTHD : Plan France très haut débit. Les restes à payer du PFTHD non intégrés à la programmation de la LPFP sont répartis de façon linéaire entre 2024 et 2026.
+<!-- /tableau -->
 
 Ainsi, les données disponibles et les projections transmises par l’administration confirment que des mesures d’économies, de l’ordre de 200 M€ par an, pourraient être nécessaires à l’échelle de la mission, à moins que ces cinq dépenses d’interventions soient revues à la baisse. Des leviers propres à la compensation carbone, tels que le taux de subventionnement des dépenses des entreprises fixé par la loi34, peuvent ainsi être mobilisés pour ralentir sa progression.
 
@@ -729,7 +725,7 @@ La poursuite du guichet « gaz et électricité des entreprises » en 2024 n’a
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 <!-- tableau id=p031-t069 pages=31 -->
-31
+- **Titre** : 31
 
 |  |
 | --- |
@@ -835,24 +831,20 @@ Par ailleurs, le schéma d’emploi du programme 220 était fixé à +4 ETP57. L
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 3 : la trajectoire budgétaire prévue par les COM 2019-2022 et 2023-2025 et la consommation par l’Insee (en M€)
-
 <!-- tableau id=p038-t152 pages=38 -->
-Tableau n° 3 : la trajectoire budgétaire prévue par les COM 2019-2022 et 2023-2025 et la consommation par l’Insee (en M€)
+- **Titre** : Tableau n° 3 : la trajectoire budgétaire prévue par les COM 2019-2022 et 2023-2025 et la consommation par l’Insee (en M€)
 
 |  | 2019 › Prévision | 2019 › Réalisé | 2020 › Prévision | 2020 › Réalisé | 2021 › Prévision | 2021 › Réalisé | 2022 › Prévision | 2022 › Réalisé | 2023 › Prévision | 2023 › Réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE HT 2 | 71,5 | 64,9 | 61,8 | 59,9 | 70,5 | 47,4 | 63,9 | 60 | 75,79 | 75,2 |
 | CP HT2 | 69,9 | 64,9 | 64,3 | 59,5 | 65,9 | 42,5 | 66,8 | 67,1 | 71,71 | 73,53 |
 | CP T2 HCAS | 269,5 | 269 | 268,5 | 266,7 | 269,4 | 267,8 | 268,1 | 271 | 280,14 | 279,79 |
+
+- **Source** : Cour des comptes, RFFiM
 <!-- /tableau -->
 
-Source : Cour des comptes, RFFiM
-
-###### Tableau n° 4 : détail des ressources propres perçues par l’Insee sur la période allant de 2016 à 2023 (en milliers d’euros)
-
 <!-- tableau id=p038-t370 pages=38 -->
-Tableau n° 4 : détail des ressources propres perçues par l’Insee sur la période allant de 2016 à 2023 (en milliers d’euros)
+- **Titre** : Tableau n° 4 : détail des ressources propres perçues par l’Insee sur la période allant de 2016 à 2023 (en milliers d’euros)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -866,9 +858,9 @@ Tableau n° 4 : détail des ressources propres perçues par l’Insee sur la pé
 | Total | 16 098,0 | 8 892,0 | 11 106,4 | 9 971,1 | 9 046,7 |  | 7 965,5 | 7 033,5 | 6 993,0 |
 |  |  | Moyenne 2016/2018 retenue |  |  |  |  |  |  |  |
 | Prévisions COM |  | (hors effets de la loi pour une république numérique) = 9 000 |  | 9 450 | 9 900 |  | 10 350 | 10 800 | S.O. |
-<!-- /tableau -->
 
-Sources : Cour des comptes, Insee
+- **Source** : Cour des comptes, Insee
+<!-- /tableau -->
 
 <!-- p. 39 -->
 
@@ -994,10 +986,8 @@ Doté de 900 M€ par l’ex-programme 323, le fonds a été abondé par les cr�
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 5 : consommation des crédits au titre du Plan France très haut débit
-
 <!-- tableau id=p044-t138 pages=44 -->
-Tableau n° 5 : consommation des crédits au titre du Plan France très haut débit
+- **Titre** : Tableau n° 5 : consommation des crédits au titre du Plan France très haut débit
 
 |  | (en M€) | Consommation au 31/12/2022 (en cumul) › AE | Consommation au 31/12/2022 (en cumul) › CP | Consommation au 31/12/2023 (en cumul) › AE | Consommation au 31/12/2023 (en cumul) › CP | Enveloppe cible (en cumul) › AE | Enveloppe cible (en cumul) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1010,9 +1000,9 @@ Tableau n° 5 : consommation des crédits au titre du Plan France très haut dé
 | › P 364 | dont guichet RIP | 240 | 50 | 240 | 90 | 240 | 240 |
 |  | PFTHD | 3 571,1 | 1 956,8 | 3 624,7 | 2 356,1 | 3 759,1 | 3 458,4 |
 | Total | dont guichet RIP | 3 471,3 | 1 887,9 | 3 536,9 | 2 229,3 | 3 536,9 | 3 536,4 |
-<!-- /tableau -->
 
-Source : RFFiM
+- **Source** : RFFiM
+<!-- /tableau -->
 
 L’année a été marquée par le transfert75 de la gestion administrative et financière du plan à l’Agence nationale de la cohésion des territoires (ANCT).
 
@@ -1141,10 +1131,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SOUTIEN AUX ENTREPRISES E
 
 51
 
-###### Tableau n° 6 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation (en M€)
-
 <!-- tableau id=p051-t151 pages=51 -->
-Tableau n° 6 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation (en M€)
+- **Titre** : Tableau n° 6 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation (en M€)
 
 |  | Exécution 2022 | Exécution 2023 | Évolution |
 | --- | --- | --- | --- |
@@ -1154,9 +1142,9 @@ Tableau n° 6 : ressources budgétaires des opérateurs au titre du programme 13
 | Dont SCSP | 39,1 | 40,5 |  |
 | Atout France |  | 29,2 28,2 | Transfert |
 | TOTAL | 128,4 | 172,7 | \+ 34,5 % (+11,8 % hors Atout France |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 Après plusieurs années consécutives de baisse, la subvention versée à Business France connaît une hausse de 15,6 M€. De même, les subventions versées à Atout France et à l’ANFr sont également en augmentation. Cette dernière a ainsi bénéficié de moyens exceptionnels pour la préparation des jeux olympiques et paralympiques (subvention pour charge de service public en hausse de 0,35 M€, subvention d’investissement de 3,5 M€ et 10 ETPT supplémentaires).
 
@@ -1201,18 +1189,16 @@ Un nouveau contrat d’objectifs et de moyens couvrant la période 2023-2026 a �
 
 L’opérateur connait également une diminution de son plafond d’emploi, liée au départ des effectifs ponctuels dédiés à la mise en œuvre du plan de relance export qui a pris fin en 2022 (-10 ETPT).
 
-###### Tableau n° 7 : subvention versée à Business France depuis le programme 134 (en M€)
-
 <!-- tableau id=p053-t553 pages=53 -->
-Tableau n° 7 : subvention versée à Business France depuis le programme 134 (en M€)
+- **Titre** : Tableau n° 7 : subvention versée à Business France depuis le programme 134 (en M€)
 
 | Subvention P. 134 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2023/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 108,8 | 101,4 | 97,8 | 95,1 | 92,8 | 90,1 | 87,6 | 85,2 | 100,7 | -7,44 % |
 | Exécution | 105,4 | 96,2 | 92,1 | 93,8 | 92,3 | 89,7 | 87,2 | 85,1 | 99,4 | -6,64 % |
-<!-- /tableau -->
 
-Source : Cour des comptes. Pour 2020, montant hors plan de relance
+- **Source** : Cour des comptes. Pour 2020, montant hors plan de relance
+<!-- /tableau -->
 
 [^110]: 110 Hors salaires des VIE. 111 Cour des comptes, Les dispositifs de soutien à l’exportation. Une efficacité à renforcer, un modèle à repenser, rapport public thématique, octobre 2022.
 
@@ -1225,10 +1211,8 @@ Encadrée par la LOLF112, la création de taxes affectées constitue une déroga
 
 Pour la mission Économie, les principaux affectataires sont l’INPI, les chambres de commerce et d’industrie régionales (CCI-R), les chambres des métiers et de l’artisanat de région (CMAR), les centres techniques industriels (CTI) et organismes assimilés ainsi que l’Autorité des marchés de financiers (AMF)113 et l’Autorité de contrôle prudentiel et de résolution (ACPR)114.
 
-###### Tableau n° 8 : produit des taxes affectées versé aux organismes rattachés à la mission économie avant plafonnement (en k€)
-
 <!-- tableau id=p054-t364 pages=54 -->
-Tableau n° 8 :  produit des taxes affectées versé aux organismes rattachés à la mission économie avant plafonnement (en k€)
+- **Titre** : Tableau n° 8 :  produit des taxes affectées versé aux organismes rattachés à la mission économie avant plafonnement (en k€)
 
 |  | 2022 | 2023 |
 | --- | --- | --- |
@@ -1239,9 +1223,9 @@ Tableau n° 8 :  produit des taxes affectées versé aux organismes rattachés �
 | CCI-R | 510 404 | 525 117 |
 | CTI | 196 560 | 182 691 |
 | TOTAL | 1 288 898 | 1 307 457 |
-<!-- /tableau -->
 
-Source : évaluation des voies et moyens, tome 1, PLF 2024
+- **Source** : évaluation des voies et moyens, tome 1, PLF 2024
+<!-- /tableau -->
 
 En 2023, l’AMF a bénéficié de l’affectation d’une nouvelle recette plafonnée (6 M€), cependant qu’une taxe précédemment affectée aux CMAR a été transférée au bénéfice de France Compétences (plafond de 39,9 M€ pour un rendement de 31,5 M€).
 
@@ -1257,10 +1241,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SOUTIEN AUX ENTREPRISES E
 
 montants divergent toutefois de ceux communiqués par l’administration (cf. tableau ci-dessous), qui n’a pas été en mesure de préciser le montant exact dans les délais requis.
 
-###### Tableau n° 9 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
-
 <!-- tableau id=p055-t193 pages=55 -->
-Tableau n° 9 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
+- **Titre** : Tableau n° 9 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
 
 | Montant (en M€) | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1320,10 +1302,8 @@ La Cour formule la recommandation suivante :
 
 ##### Annexe n° 1 : évolution de la rémunération de la Banque de France au regard des prestations effectuées
 
-###### Tableau n° 10 : coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
-
 <!-- tableau id=p060-t204 pages=60 -->
-Tableau n° 10 : coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
+- **Titre** : Tableau n° 10 : coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
 
 |  | Prestations (M€) | 2012 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1371,10 +1351,8 @@ ANNEXES
 
 61
 
-##### Annexe n° 2 : estimation des dépenses fiscales de la Mission Économie en 2023
-
 <!-- tableau id=p061-t180 pages=61 -->
-Annexe n° 2 : estimation des dépenses fiscales de la Mission Économie en 2023
+- **Titre** : Annexe n° 2 : estimation des dépenses fiscales de la Mission Économie en 2023
 
 |  |  |
 | --- | --- |
@@ -1397,17 +1375,15 @@ Annexe n° 2 : estimation des dépenses fiscales de la Mission Économie en 2023
 | n°730221 | 1 671 |
 | Coût total 2023 estimé pour l'État | 9 308 |
 | Cout total 2023 estimé pour l'ensemble des administrations publiques | 11 605 |
-<!-- /tableau -->
 
-Source : PLF 2024 et Cour des comptes. ASSO : administrations de sécurité sociale. APUL : administrations publiques locales.
+- **Source** : PLF 2024 et Cour des comptes. ASSO : administrations de sécurité sociale. APUL : administrations publiques locales.
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Annexe n° 3 : suivi des recommandations
-
 <!-- tableau id=p062-t158 pages=62 -->
-Annexe n° 3 :  suivi des recommandations
+- **Titre** : Annexe n° 3 :  suivi des recommandations
 
 | Recommandation formulée dans la note d’exécution budgétaire 2022 | Analyse de la Cour | Appréciation par la Cour de degré de mise en œuvre |
 | --- | --- | --- |

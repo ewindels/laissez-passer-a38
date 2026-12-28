@@ -375,7 +375,7 @@ Le décret constitutif de la caisse de retraite de la RATP a prévu l’élabora
 #### 1.1 – Dépenses de gestion pour 100 € de prestations servies
 
 <!-- tableau id=p020-t327 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -395,7 +395,7 @@ Mode de calcul : cet indicateur rapporte l’ensemble des coûts de gestion (fra
 #### 1.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p020-t555 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -418,7 +418,7 @@ Mode de calcul : Cet indicateur rapporte les seuls frais de personnels (coûts d
 #### 2.1 – Dépenses de gestion pour 100 € de prestations servies
 
 <!-- tableau id=p021-t245 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -440,7 +440,7 @@ Mode de calcul : Cet indicateur rapporte le coût de gestion (a), c’est-à-dir
 #### 2.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p021-t513 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -464,10 +464,8 @@ Les cibles 2027, 2028 et 2029 sont revues légèrement à la baisse par rapport 
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t266 pages=22 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -481,10 +479,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 3 856 323 110 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p022-t441 pages=22 lignes="LFI 2026|PLF 2027" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -501,10 +497,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 23 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p023-t236 pages=23 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -518,10 +512,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 3 899 148 066 |  | 3 899 148 066 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p023-t511 pages=23 lignes="LFI 2026|PLF 2027" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -542,10 +534,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p024-t254 pages=24 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -562,20 +552,16 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2026
-
 <!-- tableau id=p025-t296 pages=25 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 3 986 250 804 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 3 986 250 807 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p025-t411 pages=25 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -587,10 +573,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 Totaux 3 856 323 110 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p025-t640 pages=25 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,10 +588,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 
 #### ACTION (76,7 %)
 
-#### 03 – Régime de retraite du personnel de la SNCF
-
 <!-- tableau id=p026-t208 pages=26 -->
-03 – Régime de retraite du personnel de la SNCF
+- **Titre** : 03 – Régime de retraite du personnel de la SNCF
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -627,7 +609,7 @@ Le régime ferroviaire est, depuis le 1er janvier 2020, fermé en application de
 Enfin, le décret n° 2023-967 du 20 octobre 2023 relatif au régime spécial de retraite du personnel de la société nationale SNCF et ses filiales relevant du I de l’article L. 2101-2 du code des transports duplique les principales mesures de la réforme des retraites portée par la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023. Le décret prévoit ainsi un décalage de 2 ans des âges d’ouverture des droits des assurés du régime spécial.
 
 <!-- tableau id=p026-t646 pages=26 -->
-Caractéristiques du régime ferroviaire : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2014 est le suivant :
+- **Titre** : Caractéristiques du régime ferroviaire : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2014 est le suivant :
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -648,7 +630,7 @@ La CPRPF compte 104 286 cotisants pour 219 134 pensionnés en 2025, année pour 
 <!-- /tableau -->
 
 <!-- tableau id=p027-t192 pages=27 -->
-Données moyennes du flux de nouveaux pensionnés :
+- **Titre** : Données moyennes du flux de nouveaux pensionnés :
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -660,7 +642,7 @@ Données moyennes du flux de nouveaux pensionnés :
 Les années validées comprennent les bonifications propres au régime de retraite SNCF.
 
 <!-- tableau id=p027-t332 pages=27 -->
-Données moyennes de l’ensemble des pensionnés :
+- **Titre** : Données moyennes de l’ensemble des pensionnés :
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,7 +652,7 @@ Données moyennes de l’ensemble des pensionnés :
 <!-- /tableau -->
 
 <!-- tableau id=p027-t441 pages=27 -->
-En années.
+- **Titre** : En années.
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -686,7 +668,7 @@ Le besoin de financement du régime général au titre de l’équilibrage du r�
 Les tableaux ci-dessous présentent d’une part le besoin de financement du régime et d’autre part la subvention du budget général au régime général de sécurité social au titre de l’équilibrage du régime de la SNCF. Le besoin de financement du régime pour 2027 repose sur une revalorisation des pensions de vieillesse et d’invalidité à l’inflation constatée sur 12 mois respectivement au 1er janvier 2027 et au 1er avril 2027 pour les assurés dont le montant total de pensions est inférieur à 1 260 euros par mois. Pour les assurés dont le montant des pensions est supérieur à ce seuil, le niveau de revalorisation pourra être modifié par le pouvoir règlementaire conformément aux modalités d’encadrement qui seront définies par le législateur. Par défaut, les sous-jacents financiers retiennent une stabilisation du montant de ces pensions.
 
 <!-- tableau id=p027-t710 pages=27-28 -->
-régime SNCF : compte de résultat simplifié
+- **Titre** : régime SNCF : compte de résultat simplifié
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -719,18 +701,16 @@ Pour 2027, le besoin de financement du régime de la SNCF est ainsi estimé à 3
 | cotisations AA | 170,0 |
 | subvention de l’État | 2 959,4 |
 | Résultat | 0,0 |
-<!-- /tableau -->
 
-Sources : CGV : direction de la sécurité sociale et direction du budget ; cotisations CNAV et AGIRC-ARRCO : direction de la sécurité sociale
+- **Source** : CGV : direction de la sécurité sociale et direction du budget ; cotisations CNAV et AGIRC-ARRCO : direction de la sécurité sociale
+<!-- /tableau -->
 
 Pour équilibrer le régime de la SNCF, la CNAV bénéficie d’une partie de la contribution généralisée vieillesse au titre de ce régime ainsi que des cotisations qu’elle perçoit du fait de la fermeture du régime. Elle bénéficie également de du transfert de cotisations que l’AGIRC-ARRCO perçoit du fait de la fermeture du régime de la SNCF. Au total, le montant de la subvention de l’État qui assure la neutralité de l’équilibrage du régime de la SNCF pour la CNAV est estimé pour 2027 à 2 959 M€.
 
 #### ACTION (23,0 %)
 
-#### 04 – Régime de retraite du personnel de la RATP
-
 <!-- tableau id=p028-t610 pages=28 -->
-04 – Régime de retraite du personnel de la RATP
+- **Titre** : 04 – Régime de retraite du personnel de la RATP
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -751,7 +731,7 @@ Les dispositions de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des
 Enfin la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 prévoit notamment la fermeture du régime spécial de retraite de la RATP pour les nouveaux embauchés au cadre permanent de la RATP à partir du 1er septembre 2023. Le décret n° 2023-690 du 28 juillet 2023 relatif au régime spécial de retraite du personnel de la Régie autonome des transports parisiens duplique les dispositions de la loi et prévoit ainsi qu’un décalage de 2 ans des âges d’ouverture des droits des assurés du régime spécial.
 
 <!-- tableau id=p029-t335 pages=29 -->
-Caractéristiques du régime RATP : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
+- **Titre** : Caractéristiques du régime RATP : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -759,7 +739,7 @@ Caractéristiques du régime RATP : L’âge moyen de départ en retraite pour l
 <!-- /tableau -->
 
 <!-- tableau id=p029-t412 pages=29 -->
-Source des données : Caisse de retraites du personnel de la RATP. Rapport Galéa
+- **Titre** : Source des données : Caisse de retraites du personnel de la RATP. Rapport Galéa
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -776,7 +756,7 @@ Source des données : Caisse de retraites du personnel de la RATP rapport Galéa
 De même que pour le régime de la SNCF, le tableau ci-dessous présente le besoin de financement du régime de la RATP et celui retraité de la CNAV au titre de l’équilibrage du régime de la RATP. Le besoin de financement du régime pour 2027 repose sur une revalorisation des pensions de vieillesse et d’invalidité à l’inflation constatée sur 12 mois respectivement au 1er janvier et au 1er avril 2027 pour les assurés dont le montant total des pensions est inférieur à 1260 euros par mois. Pour les assurés dont le montant des pensions est supérieur à ce seuil, le niveau de revalorisation pourra être modifié par le pouvoir règlementaire conformément aux modalités d’encadrement qui seront définies par le législateur. Par défaut, les sous-jacents financiers retiennent une stabilisation du montant de ces pensions.
 
 <!-- tableau id=p030-t244 pages=30 -->
-régime RATP : compte de résultat simplifié
+- **Titre** : régime RATP : compte de résultat simplifié
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -789,9 +769,9 @@ régime RATP : compte de résultat simplifié
 | › Subvention de la CNAV | 962,7 |
 | › Produits financiers et divers | 2,0 |
 | Résultat | 0,0 |
-<!-- /tableau -->
 
-Sources : prévisions de dépenses et de recettes de la caisse du régime
+- **Source** : prévisions de dépenses et de recettes de la caisse du régime
+<!-- /tableau -->
 
 <!-- tableau id=p030-t464 pages=30 -->
 compte résultat CNAV au titre du régime de la RATP
@@ -808,9 +788,9 @@ Pour 2027, le besoin de financement du régime de la RATP est ainsi estimé à 9
 | cotisations AA | 38,0 |
 | subvention de l’État | 887,3 |
 | Résultat | 0,0 |
-<!-- /tableau -->
 
-Sources : CGV : direction de la sécurité sociale et direction du budget ; cotisations CNAV et AGIRC-ARRCO : direction de la sécurité sociale
+- **Source** : CGV : direction de la sécurité sociale et direction du budget ; cotisations CNAV et AGIRC-ARRCO : direction de la sécurité sociale
+<!-- /tableau -->
 
 Pour équilibrer le régime de la RATP, la CNAV des cotisations qu’elle perçoit du fait de la fermeture du régime. Elle bénéficie également de du transfert de cotisations que l’AGIRC-ARRCO perçoit du fait de la fermeture de ce régime. Toutefois, la CNAV est redevable, au titre de l’intégration financière de la RATP d’un montant de 13,5 M€ de compensation généralisée vieillesse. Au total, le montant de la subvention de l’État qui assure la neutralité de l’équilibrage du régime de la RATP pour la CNAV est estimé pour 2027 à 887 M€.
 
@@ -819,10 +799,8 @@ Pour équilibrer le régime de la RATP, la CNAV des cotisations qu’elle perço
 
 #### ACTION (0,3 %)
 
-#### 05 – Autres régimes
-
 <!-- tableau id=p031-t167 pages=31 -->
-05 – Autres régimes
+- **Titre** : 05 – Autres régimes
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -920,7 +898,7 @@ Le troisième indicateur retrace l’efficacité de l’établissement dans le r
 #### 1.1 – Coût unitaire d'une primo liquidation de pension retraite
 
 <!-- tableau id=p037-t272 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -946,7 +924,7 @@ Les cibles 2027-2029 tiennent compte des projections à la baisse du nombre de p
 #### 1.2 – Dépenses de gestion pour 100 € de prestations servies
 
 <!-- tableau id=p037-t625 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -987,7 +965,7 @@ Les dépenses de gestion sont projetées de manière relativement stable sur la 
 #### 1.3 – Taux de recouvrement périmètre COM
 
 <!-- tableau id=p038-t398 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1017,10 +995,8 @@ Les cibles ont été déterminées sur la base de la moyenne constatée de recou
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p039-t266 pages=39 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1030,10 +1006,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p039-t398 pages=39 lignes="LFI 2026|PLF 2027" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1046,10 +1020,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 40 -->
 <!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p040-t236 pages=40 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1067,10 +1039,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 792 299 891 |  | 792 299 891 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p040-t549 pages=40 lignes="LFI 2026|PLF 2027" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1095,10 +1065,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p042-t254 pages=42 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1123,20 +1091,16 @@ Le P197 n’a pas connu d’évolution de maquette.
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2026
-
 <!-- tableau id=p043-t296 pages=43 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 810 549 890 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 810 266 026 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p043-t411 pages=43 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1148,10 +1112,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 Totaux 786 911 970 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p043-t640 pages=43 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -1167,10 +1129,8 @@ L’ensemble des crédits du P197 en AE et en CP sont transférés en gestion à
 
 #### ACTION (100,0 %)
 
-#### 01 – Régimes de retraite et de sécurité sociale des marins
-
 <!-- tableau id=p044-t213 pages=44 -->
-01 – Régimes de retraite et de sécurité sociale des marins
+- **Titre** : 01 – Régimes de retraite et de sécurité sociale des marins
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1240,10 +1200,8 @@ Au-delà des prestations légales versées à ses affiliés, l’ENIM met en œu
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p047-t199 pages=47 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1257,10 +1215,8 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p047-t444 pages=47 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1270,10 +1226,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p047-t627 pages=47 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -1321,10 +1275,9 @@ Sans objet
 <!-- p. 50 -->
 <!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p050-t151 pages=50 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p050-t151 pages=50 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1358,7 +1311,9 @@ L’ENIM étant un régime déséquilibré démographiquement, le régime de ret
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p051-t172 pages=51 unite="(en ETPT)" -->
+<!-- tableau id=p051-t172 pages=51 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 290 | 290 |
@@ -1456,7 +1411,7 @@ Ainsi, les subventions 2027 au bénéfice :
 #### 1.1 – Dépenses de gestion pour 100€ de prestations servies (caisse des mines)
 
 <!-- tableau id=p056-t327 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1480,7 +1435,7 @@ La masse des pensions servies est en diminution du fait d’une réduction des e
 #### 1.2 – Dépenses de gestion pour 100€ de prestations servies (régime SEITA)
 
 <!-- tableau id=p056-t639 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1513,7 +1468,7 @@ En effet, si les coûts proportionnels à l’activé diminuent, demeurent les c
 #### 1.3 – Dépenses de gestion pour 100€ de prestations servies (CROPERA)
 
 <!-- tableau id=p057-t386 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1542,7 +1497,7 @@ En 2027, la CROPÉRA poursuivra ses efforts de maîtrise des dépenses de gestio
 #### 1.4 – Dépenses de gestion pour 100€ de prestations servies (CRCF)
 
 <!-- tableau id=p058-t178 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1581,7 +1536,7 @@ Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés 
 #### 2.1 – Taux de récupération des indus et trop versés
 
 <!-- tableau id=p059-t191 pages=59 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1612,10 +1567,8 @@ Les cibles sont définies sur la base de la COG / convention des caisses.
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p060-t266 pages=60 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1644,10 +1597,8 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- p. 61 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p061-t136 pages=61 lignes="LFI 2026|PLF 2027" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1676,10 +1627,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 62 -->
 <!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p062-t236 pages=62 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1694,10 +1643,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 932 633 810 |  | 932 633 810 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p062-t549 pages=62 lignes="LFI 2026|PLF 2027" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1722,10 +1669,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p064-t254 pages=64 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,10 +1703,8 @@ Deux nouvelles actions ont été créées sur le programme :
 <!-- p. 65 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p065-t136 pages=65 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1783,20 +1726,16 @@ Dans une logique de cohérence et de lisibilité, ces crédits, anciennement por
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2026
-
 <!-- tableau id=p066-t296 pages=66 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 1 069 779 441 | 1 069 404 792 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p066-t413 pages=66 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -1817,10 +1756,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 #### ACTION (78,0 %)
 
-#### 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
-
 <!-- tableau id=p067-t222 pages=67 -->
-01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
+- **Titre** : 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1857,7 +1794,7 @@ Avec les hypothèses arrêtées au 31 décembre 2025 et toutes choses égales pa
 <!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t140 pages=68 -->
-COMPTE DE RÉSULTAT CNAV AU TITRE DU RÉGIME DE LA CANSSM
+- **Titre** : COMPTE DE RÉSULTAT CNAV AU TITRE DU RÉGIME DE LA CANSSM
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -1871,10 +1808,8 @@ COMPTE DE RÉSULTAT CNAV AU TITRE DU RÉGIME DE LA CANSSM
 
 #### ACTION (12,4 %)
 
-#### 02 – Régime de retraite de la SEITA
-
 <!-- tableau id=p068-t345 pages=68 -->
-02 – Régime de retraite de la SEITA
+- **Titre** : 02 – Régime de retraite de la SEITA
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1894,7 +1829,7 @@ Depuis le 1er janvier 2025, la Caisse nationale d’assurance vieillesse équili
 Au 31 décembre 2025, le régime de retraite de la SEITA comptait 5 881 pensionnés pour, désormais, plus aucun actif cotisant. Sur la base d’une réduction des effectifs de l’ordre de 5 % par an, d’une pension moyenne légèrement inférieure à 25 000 € par an (pensions directes et réversions), le besoin de financement du régime s’élèvera à environ 128 M€ en 2026, et 124 M€ en 2027. La valeur du « besoin de financement cumulé et actualisé » à l’horizon 2125 (couvrant donc toute la phase d’extinction du régime) du régime de retraite de la SEITA est estimée à 1,39 Md€ au 31 décembre 2025.
 
 <!-- tableau id=p068-t745 pages=68-69 -->
-COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
+- **Titre** : COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -1916,10 +1851,8 @@ COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 #### ACTION (0,0 %)
 
-#### 04 – Caisse des retraites des régies ferroviaires d'outre-mer
-
 <!-- tableau id=p069-t347 pages=69 -->
-04 – Caisse des retraites des régies ferroviaires d'outre-mer
+- **Titre** : 04 – Caisse des retraites des régies ferroviaires d'outre-mer
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1935,7 +1868,7 @@ Le service des pensions du régime de la Caisse des retraites des régies ferrov
 Les bénéficiaires sont les agents permanents ayant appartenu au statut du personnel de coopération technique ferroviaire entré en vigueur le 1er juillet 1963, ou au statut du personnel des régies ferroviaires d’outre-mer ; certains anciens agents permanents SNCF, leurs conjoints survivants et leurs orphelins relèvent de ce régime.
 
 <!-- tableau id=p069-t604 pages=69 -->
-COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
+- **Titre** : COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -1957,10 +1890,8 @@ COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 #### ACTION (0,5 %)
 
-#### 05 – Caisse de retraites du personnel de la Comédie Française
-
 <!-- tableau id=p070-t206 pages=70 -->
-05 – Caisse de retraites du personnel de la Comédie Française
+- **Titre** : 05 – Caisse de retraites du personnel de la Comédie Française
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1982,7 +1913,7 @@ Le régime est financé par trois types de recettes :
 - Un droit spécial provenant du « droit sur places vendues » versé par la CF en faveur de la CRPCF.
 
 <!-- tableau id=p070-t491 pages=70 -->
-COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
+- **Titre** : COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -2004,10 +1935,8 @@ COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 #### ACTION (2,6 %)
 
-#### 06 – Caisse de retraites des personnels de l'Opéra national de Paris
-
 <!-- tableau id=p071-t167 pages=71 -->
-06 – Caisse de retraites des personnels de l'Opéra national de Paris
+- **Titre** : 06 – Caisse de retraites des personnels de l'Opéra national de Paris
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2029,7 +1958,7 @@ Au 31 décembre 2025, en moyenne annuelle, le régime comptait 1 858 cotisants (
 - Un droit spécial provenant du « droit sur places vendues » correspondant à la perception d’un droit sur les places occupées à l’Opéra national de Paris.
 
 <!-- tableau id=p071-t542 pages=71 -->
-COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
+- **Titre** : COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -2051,10 +1980,8 @@ COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 #### ACTION (0,0 %)
 
-#### 07 – Versements liés à la liquidation de l'ORTF
-
 <!-- tableau id=p072-t167 pages=72 -->
-07 – Versements liés à la liquidation de l'ORTF
+- **Titre** : 07 – Versements liés à la liquidation de l'ORTF
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2074,7 +2001,7 @@ Total 39 228 39 228 0 0
 - Des allocations supplémentaires de retraite : à la suite de la dissolution de l’office, l’arrêté du 26 juin 1980 prévoit le bénéfice des prestations de retraite spécifiques en faveur des anciens agents non-journalistes de l’ORTF placés en position spéciale, en application de l’article 30 de la loi n° 74-696 du 7 août 1974. Ces prestations sont servies par l’association pour la prévoyance collective (APC). L’APC est désormais compensée par la CNAV au titre du 3° de l’article L. 134-3 du code de la sécurité sociale, elle-même compensée par les crédits du programme 195. Le montant des pensions de vieillesse versées est estimé à 0,22 M€ pour 2027.
 
 <!-- tableau id=p072-t489 pages=72 -->
-COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
+- **Titre** : COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -2096,10 +2023,8 @@ COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 #### ACTION (5,2 %)
 
-#### 08 – Régime d’allocations viagères des gérants de débit de tabac
-
 <!-- tableau id=p073-t167 pages=73 -->
-08 – Régime d’allocations viagères des gérants de débit de tabac
+- **Titre** : 08 – Régime d’allocations viagères des gérants de débit de tabac
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2117,7 +2042,7 @@ En 2025, le régime comptait 22 365 cotisants et 38 428 pensionnés, soit un rat
 Le montant de la subvention pour 2027 est fixé de manière à respecter strictement l’actuel critère de solvabilité de 30 ans fixé par le décret de 1963, soit 52 M€.
 
 <!-- tableau id=p073-t528 pages=73 -->
-COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
+- **Titre** : COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -2139,10 +2064,8 @@ COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 #### ACTION (1,0 %)
 
-#### 12 – Régime de retraite du Conseil économique, social et environnemental (CESE)
-
 <!-- tableau id=p074-t167 pages=74 -->
-12 – Régime de retraite du Conseil économique, social et environnemental (CESE)
+- **Titre** : 12 – Régime de retraite du Conseil économique, social et environnemental (CESE)
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2168,7 +2091,7 @@ Conseil prévue à l’art. 1er du décret n° 59-602 du 5 mai 1959 ; 2 - par un
 6 - par les recettes propres du Conseil. 7 - par une subvention d’équilibre versée par la CNAV.
 
 <!-- tableau id=p074-t690 pages=74-75 -->
-COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
+- **Titre** : COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 | En M€ | PLF 2027 |
 | --- | --- |
@@ -2190,10 +2113,8 @@ COMPTE DE RÉSULTAT SIMPLIFIÉ PROVISOIRE*
 
 #### ACTION (0,3 %)
 
-#### 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières
-
 <!-- tableau id=p075-t306 pages=75 -->
-13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières
+- **Titre** : 13 – Versements liés au financement des retraites de certains anciens agents des industries électriques et gazières
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2236,10 +2157,8 @@ Il apparait donc qu’Orange et La Poste bénéficient d’une exonération part
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p079-t266 pages=79 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2251,10 +2170,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 630 877 815 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p079-t420 pages=79 lignes="LFI 2026|PLF 2027" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2269,10 +2186,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 80 -->
 <!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p080-t236 pages=80 -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2289,10 +2204,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 |  | 526 955 864 |  | 526 955 864 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p080-t511 pages=80 lignes="LFI 2026|PLF 2027" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2311,10 +2224,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p081-t254 pages=81 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2330,20 +2241,16 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2026
-
 <!-- tableau id=p082-t296 pages=82 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p082-t413 pages=82 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -2364,10 +2271,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 #### ACTION (16,8 %)
 
-#### 01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange
-
 <!-- tableau id=p083-t227 pages=83 -->
-01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange
+- **Titre** : 01 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour Orange
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2378,7 +2283,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 <!-- /tableau -->
 
 <!-- tableau id=p083-t370 pages=83 -->
-L’action 1 retrace le montant estimé de la compensation de l’exonération partielle dont bénéficie Orange. Il est déterminé, pour 2027, comme suit.
+- **Titre** : L’action 1 retrace le montant estimé de la compensation de l’exonération partielle dont bénéficie Orange. Il est déterminé, pour 2027, comme suit.
 
 |  |  |
 | --- | --- |
@@ -2386,9 +2291,9 @@ L’action 1 retrace le montant estimé de la compensation de l’exonération p
 | Taux CAS Pensions (c) | 82,28 % |
 | Traitement indiciaire masse salariale (TIB) en € | 344 514 088 |
 | Exonération (c - t)*TIB en € | 106 041 436 |
-<!-- /tableau -->
 
-Sources : le TEC est le taux notifié par le ministre du budget, le taux CAS est celui prévu par le décret n° 2012-1507, le traitement indiciaire estimé par Orange pour l’année 2027
+- **Source** : le TEC est le taux notifié par le ministre du budget, le taux CAS est celui prévu par le décret n° 2012-1507, le traitement indiciaire estimé par Orange pour l’année 2027
+<!-- /tableau -->
 
 Le TEC est le taux d’équité concurrentiel de la contribution forfaitaire libératoire à laquelle est soumis Orange pour le financement des charges de pensions de ses fonctionnaires.
 
@@ -2401,10 +2306,8 @@ La contribution forfaitaire libératoire d’Orange et la contribution employeur
 
 #### ACTION (83,2 %)
 
-#### 02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste
-
 <!-- tableau id=p084-t186 pages=84 -->
-02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste
+- **Titre** : 02 – Compensation des exonérations relatives au taux de contribution employeur du CAS "Pensions" pour La Poste
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2415,7 +2318,7 @@ La contribution forfaitaire libératoire d’Orange et la contribution employeur
 <!-- /tableau -->
 
 <!-- tableau id=p084-t343 pages=84 -->
-L’action 2 retrace le montant estimé de la compensation de l’exonération partielle dont bénéficie La Poste. Il est déterminé, pour 2027, comme suit.
+- **Titre** : L’action 2 retrace le montant estimé de la compensation de l’exonération partielle dont bénéficie La Poste. Il est déterminé, pour 2027, comme suit.
 
 |  |  |
 | --- | --- |
@@ -2423,9 +2326,9 @@ L’action 2 retrace le montant estimé de la compensation de l’exonération p
 | Taux CAS Pensions (c) | 82,28 % |
 | Traitement indiciaire masse salariale (TIB) | 817 120 316 |
 | Exonération (c - t)*TIB en M€ | 524 836 379 |
-<!-- /tableau -->
 
-Sources : le TEC est le taux notifié par le ministre du budget, le taux CAS est celui prévu par le décret n° 2012-1507, le traitement indiciaire estimé par La Poste pour l’année 2027
+- **Source** : le TEC est le taux notifié par le ministre du budget, le taux CAS est celui prévu par le décret n° 2012-1507, le traitement indiciaire estimé par La Poste pour l’année 2027
+<!-- /tableau -->
 
 Le TEC est le taux d’équité concurrentiel de la contribution forfaitaire libératoire à laquelle est soumis Orange pour le financement des charges de pensions de ses fonctionnaires. Le taux CAS Pensions est le taux de droit commun de la contribution des employeurs de fonctionnaires de l’État pour la couverture des charges de pensions. Cette contribution est versée au Compte d’affectation spéciale (CAS) qui assure le financement et le service de pensions des fonctionnaires civils et militaires de l’État.
 

@@ -201,7 +201,9 @@ Le montant des crédits initiaux ouverts au titre des dotations des assemblées 
 
 L’utilisation de la dotation de l’Assemblée nationale et les résultats de son exécution budgétaire sont développés dans le rapport du Collège des Questeurs à la Commission spéciale chargée de vérifier et d’apurer les comptes, disponible sur le site internet de l’Assemblée nationale.
 
-<!-- tableau id=p012-t433 pages=12 unite="(En euros)" -->
+<!-- tableau id=p012-t433 pages=12 -->
+- **Unité** : (En euros)
+
 | Intitulé de l’action | Dotation prévue en LFI pour 2024 | Dotation supplémentaire prévue en LFFG pour 2024 | Total des crédits ouverts | Dépenses constatées |
 | --- | --- | --- | --- | --- |
 | Assemblée nationale | 607 647 569 | 19 534 273 | 627 181 842 | 627 181 842 |

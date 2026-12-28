@@ -30,7 +30,6 @@ errata: []
 ## Tome II Le suivi des recommandations
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # Sommaire
 
@@ -60,7 +59,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 <!-- sommaire -->
 - Chapitre III La Cour alerte — p. 269
@@ -75,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # Introduction
 
@@ -93,7 +90,6 @@ Les douze cas présentés dans les chapitres I à III viennent illustrer cet exe
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 - le rouge, lorsqu’à l'inverse, la situation n’a pas ou a peu évolué à la suite des recommandations formulées, voire s’est détériorée.
 
@@ -130,7 +126,6 @@ Pour la troisième catégorie (couleur rouge ; chapitre III), trois cas illustre
 - la gestion des ressources humaines de la commune de Bobigny : des années de défaillance.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 INTRODUCTION
 
@@ -156,7 +151,6 @@ L’examen, par la Cour, des suites données aux interventions des juridictions 
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Ces principes respectent également les dispositions des normes adoptées par les institutions supérieures de contrôle au niveau international.
 
@@ -175,7 +169,6 @@ Les chapitres IV et V dressent ainsi un bilan détaillé des campagnes annuelles
 - le chapitre V concerne le suivi des recommandations formulées par les chambres régionales et territoriales des comptes, aux collectivités territoriales et aux établissements publics de coopération intercommunale à fiscalité propre, entre le 1er octobre 2016 et le 30 septembre 2017. Ce suivi des recommandations est présenté en application de l’article L. 143-9 du CJF susmentionné, tel qu’il résulte des dispositions de la loi du 7 août 2015 portant nouvelle organisation territoriale de la République (NOTRé).
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 INTRODUCTION
 
@@ -188,7 +181,6 @@ La Cour comme les chambres régionales et territoriales disposent d’un indicat
 [^1]: 1 Six cotations, détaillées dans les chapitres concernés, permettent de rendre compte de l’évaluation des suites données par les administrations aux recommandations des juridictions financières : totalement mise en œuvre ; mise en œuvre en cours ; mise en œuvre incomplète ; non mise en œuvre ; devenue sans objet ; refus de mise en œuvre.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # Chapitre I
 
@@ -199,7 +191,6 @@ La Cour comme les chambres régionales et territoriales disposent d’un indicat
 #### 2. Le service militaire adapté (SMA) : de bons résultats d’insertion, des coûts à maîtriser
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 1 Les avoirs bancaires et les contrats d’assurance-vie en déshérence :
 
@@ -217,7 +208,6 @@ Après avoir constaté en 20154 que les dispositions de la loi précitée avaien
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La mobilisation des administrations et des acteurs professionnels a été notable et des effets positifs sont déjà tangibles pour les épargnants (I). L’application de la loi révèle cependant un phénomène de déshérence de grande ampleur, qui n’est pas appelé à se résorber rapidement (II). Les processus de traitement demeurent perfectibles et des mesures complémentaires sont nécessaires pour mieux gérer la déshérence, mais aussi la prévenir (III).
 
@@ -230,7 +220,6 @@ La loi du 13 juin 2014 a mis en place de nouvelles obligations pour les établis
 Source : Cour des comptes
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -248,7 +237,6 @@ D’autre part, les sociétés d’assurance ont conduit d’importantes transfo
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Une illustration de la démarche à CNP Assurances
 
@@ -263,7 +251,6 @@ En troisième lieu, le secteur bancaire a mis en place des outils permettant de 
 [^7]: 7 Chiffres issus de l’étude de l’Autorité de contrôle prudentiel et de résolution (ACPR) sur un échantillon de 28 assureurs représentant 90 % du marché de l’assurance-vie en France. 8 Possibilité de rechercher l’existence de contrats d’assurance dépendance ou obsèques par formulaire web ou demande courrier adressés à l’AGIRA (www.agira.asso.fr). 9 Délai réduit à trois ans en cas de décès du titulaire et porté à vingt ans pour les plans d’épargne logement (PEL) s’il s’agit du seul compte de ce client dans un établissement.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -283,7 +270,6 @@ Enfin, la Caisse des dépôts a mis en service son système de réception des d�
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### B - De premiers effets positifs pour les épargnants
 
@@ -302,7 +288,6 @@ Du côté des avoirs bancaires, la première conséquence de la loi a été d’
 [^13]: 13 Cette obligation légale existait depuis 2007 mais la plupart des assureurs appliquaient des critères de sélection excluant les contrats de moins de 2 000 € et les assurés de moins de 90 ans. 14 Versements aux bénéficiaires, transferts à la Caisse des dépôts et prescriptions trentenaires.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -326,14 +311,11 @@ Les restitutions effectuées restent en revanche limitées : elles représentent
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Les restitutions sont pour la plupart de faible montant unitaire, la médiane se situant à 58 € pour les comptes bancaires et 382 € pour les contrats d’assurance-vie. Moins d’une sur cinq concerne un cas de succession, la plupart des sommes étant reversées au souscripteur du contrat ou titulaire du compte.
 
-###### Tableau n° 1 : montant des restitutions effectuées par la Caisse des dépôts et consignations en 2017 (en €)
-
 <!-- tableau id=p020-t345 pages=20 -->
-Tableau n° 1 : montant des restitutions effectuées par la Caisse des dépôts et consignations en 2017 (en €)
+- **Titre** : Tableau n° 1 : montant des restitutions effectuées par la Caisse des dépôts et consignations en 2017 (en €)
 
 |  | Moyenne | Médiane | Montant restitué le plus faible | Montant restitué le plus élevé |
 | --- | --- | --- | --- | --- |
@@ -341,14 +323,12 @@ Tableau n° 1 : montant des restitutions effectuées par la Caisse des dépôts 
 | Bons au porteur | 7 477 | 3 163 | 210 | 263 439 |
 | Plans d’épargne entreprise | 7 410 | 700 | 0,01 | 254 776 |
 | Comptes bancaires | 918 | 58 | 0,01 | 304 504 |
+
+- **Source** : Caisse des dépôts et consignations
 <!-- /tableau -->
 
-Source : Caisse des dépôts et consignations
-
-###### Tableau n° 2 : exemples de restitutions effectuées par la Caisse des dépôts et consignations en 2017
-
 <!-- tableau id=p020-t510 pages=20 -->
-Tableau n° 2 : exemples de restitutions effectuées par la Caisse des dépôts et consignations en 2017
+- **Titre** : Tableau n° 2 : exemples de restitutions effectuées par la Caisse des dépôts et consignations en 2017
 
 | Assurance- | Qualité du demandeur | Montant restitué | Motif › Demande de restitution conformément |
 | --- | --- | --- | --- |
@@ -356,12 +336,11 @@ Tableau n° 2 : exemples de restitutions effectuées par la Caisse des dépôts 
 | › Compte bancaire | Titulaire | 2 000 € | Oubli du compte par son titulaire |
 | › |  |  | Réaction du titulaire suite au courrier |
 | ›› PEE | Titulaire | 22 000 € | de l’établissement l’informant du transfert des avoirs |
+
+- **Source** : Caisse des dépôts et consignations
 <!-- /tableau -->
 
-Source : Caisse des dépôts et consignations
-
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -383,7 +362,6 @@ Les stocks de contrats non réglés détenus par les professionnels de l’assur
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La visibilité sur le stock est bien moindre. Selon l’ACPR, les établissements bancaires détenaient, au 1er janvier 2016, 17,7 millions de comptes répondant aux critères d’inactivité établis par la loi, pour un encours de 18,9 Md€. À fin 2016, après réactivation de la moitié de l’encours et transfert des avoirs les plus anciens à l’État et à la Caisse des dépôts, les comptes et avoirs bancaires inactifs encore conservés par les banques s’élevaient à 6,2 Md€18.
 
@@ -398,7 +376,6 @@ Cette situation pourrait provenir du rajeunissement artificiel de certains avoir
 [^18]: 18 En l’absence de compte rendu annuel à l’ACPR, les encours de comptes inactifs à fin 2017 ne sont pas connus. 19 Ils devraient être inférieurs à 200 M€ par an jusqu’en 2030. Le pic des transferts serait atteint en 2032 avec 570 M€.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -422,7 +399,6 @@ Source : ACPR 20 Depuis 2016, le comptable spécialisé du domaine (CSDom) est l
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 En revanche, tant dans le secteur bancaire qu’à la Caisse des dépôts, un mouvement inverse peut être constaté.
 
@@ -435,7 +411,6 @@ S’agissant de la Caisse des dépôts, les stocks conservés sont en augmentati
 Source : Cour des comptes d’après Caisse des dépôts et consignations 22 Analyse des données publiées par cinq grands groupes bancaires. 23 Dont 471,8 M€ déjà constatés au 30 novembre 2018.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -455,7 +430,6 @@ Le bilan quantitatif à fin 2018 est nuancé. Il tend à montrer que les stocks 
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### III - Un traitement de la déshérence encore perfectible et une prévention nécessaire
 
@@ -470,7 +444,6 @@ Du côté de la Caisse des dépôts, les épargnants sont parfois confrontés à
 [^25]: 25 Les assureurs disposent d’un délai maximum d’un mois pour procéder au versement à compter de la réception des pièces nécessaires, qui doivent être demandées au bénéficiaire dans les 15 jours suivant la connaissance du décès. 26 La médiation de l’assurance, rapport d’activité 2017, juin 2018. 27 Bons de capitalisation et fonds appartenant à des personnes morales. 28 L’épargne au titre de la participation et de l’intéressement non placée sur un plan d’épargne entreprise (PEE) doit être recherchée sur le site des consignations https://consignations.caissedesdepots.fr/recherche.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -492,7 +465,6 @@ En novembre 2018, à la suite d’une recommandation formulée par la Cour lors 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### C - Des ajustements nécessaires pour le traitement de certains produits d’épargne
 
@@ -505,7 +477,6 @@ En deuxième lieu, la direction générale des finances publiques (DGFiP) ne peu
 En troisième lieu, la situation des coffres-forts inactifs n’est pas réglée. La loi du 13 juin 2014 a autorisé les banques à les ouvrir, mais très peu d’entre elles le font. En effet, les modalités concrètes d’application de la loi soulèvent des questions délicates, notamment pour le transfert à l’État de biens présentant un intérêt culturel ou historique. À la différence des 30 Cas des bons de capitalisation faisant l’objet d’une procédure d’opposition pour perte ou vol transférés à la Caisse des dépôts. 31 Déclaration fiscale collective à la DGFiP pour les prélèvements inférieurs à 15 €, transfert au notaire des dossiers en cas de succession en cours ou de restitution supérieure à 5 000 € hors contrats d’assurance-vie avec clause bénéficiaire.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -529,7 +500,6 @@ En outre, la question de l’accès des banques et des assureurs au numéro d’
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La Cour a déjà souligné en 2013 que l’accès au NIR, sous certaines conditions de confidentialité et de sécurité à imposer aux organismes utilisateurs, pourrait entraîner des progrès dans la prévention de la déshérence. Il constitue le moyen le plus fiable pour lever les doutes sur l’identification des clients en cas d’homonymie, de modification du nom d’usage ou de changement de prénom. Pour autant, son utilisation ne règlerait pas les difficultés de traitement des stocks de contrats anciens, pour lesquels l’assureur n’a jamais collecté le NIR, ni l’identification des décès non enregistrés dans le RNIPP34.
 
@@ -544,7 +514,6 @@ Dans son rapport au Parlement37, l’ACPR a estimé à 13,3 Md€ les capitaux c
 [^34]: 34 Le RNIPP n’est pas exhaustif pour les personnes nées avant 1946 et décédées avant 1972 ni pour les décès survenus à l’étranger. 35 Terme explicite ou décès de l’assuré. 36 Hormis en cas de décès de l’assuré connu de l’assureur et à condition que le contrat comporte une clause de réversion. 37 ACPR, Contrats d’assurance-vie dont les prestations sont liées à la cessation d’activité professionnelle, 24 mai 2018.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -566,7 +535,6 @@ La loi devait s’appliquer à l’ensemble des produits d’assurance-vie et de
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 En outre, une réflexion a été ouverte sur le traitement de la déshérence de produits financiers qui n’avaient pas été envisagés au moment de l’élaboration de la loi. Ainsi, des décisions devront traiter le cas des contrats de retraite supplémentaire, qui représentent un volume significatif de déshérence potentielle. Plus globalement, l’innovation constante en matière de produits d’épargne financière appelle la vigilance de l’État. Celui-ci devra veiller à ce que tout texte créant de nouveaux produits inscrive dès l’origine les dispositions relatives à leur déshérence pour ne pas avoir à réaménager périodiquement les dispositions de la loi de 2014.
 
@@ -581,12 +549,9 @@ En conséquence, la Cour formule les recommandations suivantes :
 \4. (Direction générale du Trésor) : définir les modalités d’application de la déshérence aux contrats d’assurance-vie de retraite supplémentaire.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p033-t263 pages=33 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -602,7 +567,6 @@ Réponses
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
@@ -615,7 +579,6 @@ Le document que vous avez soumis à mon attention porte une appréciation global
 - S’agissant de la recommandation invitant la CDC à prendre sans délai un arrêté prévoyant une rémunération raisonnable des sommes qui ont été déposées dans cet établissement dans le cadre de la loi du 13 janvier 2014, le principe d’une rémunération de ces sommes est en effet posé par les textes législatifs et règlementaires, et participe pleinement de l’objectif de protection des épargnants poursuivi par la loi. De surcroît, au regard du volume des sommes transférées à la CDC et de leur rythme d’écoulement qui reste, à ce stade, limité, le principe d’une rémunération des dépôts apparaît parfaitement conciliable avec celui d’une couverture des frais de gestion du dispositif par la CDC, y compris en tenant compte des moyens supplémentaires que cet établissement a dû mobiliser pour traiter les demandes de restitution. Je note que la Commission de surveillance de la CDC a examiné un projet d’arrêté fixant un taux de 0,3 %. Ce montant me semble devoir être réexaminé périodiquement en fonction de l’évolution des taux de marché et adapté, le cas échéant, afin de tenir compte du rythme d’écoulement des sommes collectées aujourd’hui imparfaitement appréhendé.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -633,7 +596,6 @@ Je peux vous indiquer que les services de la direction générale des finances p
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DU GOUVERNEUR DE LA BANQUE DE FRANCE, PRÉSIDENT DE L’AUTORITÉ DE CONTRÔLE PRUDENTIEL ET DE RÉSOLUTION
 
@@ -656,7 +618,6 @@ En effet, la Caisse des dépôts, aux côtés des autres acteurs de la place, a 
 Le 2 janvier 2017, la Caisse des dépôts a ouvert le site ciclade.fr, un service en ligne conçu en lien avec les utilisateurs et en associant les associations de consommateurs.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -680,7 +641,6 @@ En outre, la Caisse des dépôts échange régulièrement avec la Direction gén
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### La protection de l’épargne et le taux de rémunération des dépôts
 
@@ -701,7 +661,6 @@ La Caisse des dépôts appelle de ses vœux la clarification du périmètre au r
 La Caisse des dépôts attire l’attention de la Cour sur la nécessité d’un délai de mise en œuvre d’un élargissement du périmètre de la loi n° 2014-617 du 13 juin 2014 relative aux comptes bancaires inactifs et contrats d’assurance-vie en déshérence, compte tenu de prérequis
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉFORME BIEN ENGAGÉE, UNE MISE EN ŒUVRE À CONFORTER
 
@@ -710,7 +669,6 @@ LES AVOIRS BANCAIRES ET LES CONTRATS D’ASSURANCE VIE EN DÉSHÉRENCE : UNE RÉ
 réglementaires et organisationnels. Un calendrier de mise en œuvre intégrant un délai de préparation des acteurs de la place est en effet nécessaire, comprenant notamment une estimation de la volumétrie attendue et de la charge unitaire de traitement des demandes de restitution. Une phase projet avec les établissements financiers et de nouveaux développements informatiques seront nécessaires pour accueillir dans des conditions satisfaisantes ces nouveaux produits, garants de la fluidité des parcours des demandeurs et des délais de restitution maîtrisés.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 2 Le service militaire adapté (SMA) :
 
@@ -726,7 +684,6 @@ Le SMA a pour mission de dispenser aux volontaires une formation militaire, civi
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Si le SMA a réussi à doubler le nombre des volontaires formés tout en maintenant un taux élevé d’insertion dans l’activité (I), son organisation et sa gestion demandent à être confortées (II) et un rééquilibrage au profit des formations longues et diplômantes ainsi qu’un meilleur suivi de l’insertion sociale doivent être assurés (III).
 
@@ -745,7 +702,6 @@ Au sein du programme 138 - Emploi outre-mer de la mission Outre-mer, le budget o
 L’État a consenti un important effort budgétaire : entre 2009 et 2011, les crédits annuels du SMA ont progressé de 60 %, atteignant 183 M€. Ils sont, à la fin de la période contrôlée, stabilisés autour de 200 M€ par an. Cette hausse a concerné les crédits de masse salariale et de fonctionnement courant. Les ressources propres représentent en moyenne près de 10 % du budget global : elles sont principalement constituées des crédits du fonds social européen (FSE) et font l’objet d’une collecte active et d’une gestion attentive.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -753,25 +709,22 @@ LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À M
 
 Le commandement du SMA (COMSMA) est placé pour emploi auprès de la ministre des outre-mer, qui définit les orientations, les objectifs et les modalités de sa mission d’insertion. Sous l’autorité d’un général de brigade détaché de l’armée de terre, il comprend à Paris une trentaine de militaires. Les crédits sont majoritairement imputés sur le programme 138 - emploi outre-mer de la mission budgétaire Outre-mer. Doté en 2017 de 200 M€, sur l’action 2 « aide à l’insertion et à la qualification professionnelle », le budget opérationnel de programme (BOP) du SMA finance la formation des bénéficiaires, le fonctionnement courant et les dépenses d’infrastructure. Il est abondé de crédits issus des fonds structurels européens, de l’Initiative pour l’emploi des jeunes (IEJ), des collectivités territoriales et de la taxe d’apprentissage. L’ensemble de ses ressources s’est élevé à 230 M€ en 2017.
 
-###### Tableau n° 1 : ressources du SMA
-
 <!-- tableau id=p043-t376 pages=43 -->
-Tableau n° 1 : ressources du SMA
+- **Titre** : Tableau n° 1 : ressources du SMA
 
 | Ressources (CP en M€) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État (subventions) | 114,7 | 133,6 | 183,7 | 213,7 | 191,3 | 201,6 | 201,4 | 203,1 | 200,2 |
 | Autres ressources | 14,7 | 10,4 | 21 | 20,8 | 18,9 | 21,2 | 9,9 | 18,7 | 29,8 |
 | Total | 129,4 | 144 | 204,7 | 233,5 | 210,2 | 222,8 | 211,3 | 221,9 | 230 |
-<!-- /tableau -->
 
-Source : SMA/LFI
+- **Source** : SMA/LFI
+<!-- /tableau -->
 
 Le commandement du SMA dispose d’une relative autonomie de pilotage du budget. Il conduit la programmation budgétaire, anime le réseau par des dialogues de gestion. Il délègue une partie des crédits de fonctionnement et d’investissement aux régiments. Ceux dont les effectifs sont les plus étoffés, à La Réunion, en Guadeloupe et en Martinique, ont également les budgets les plus importants. Un rééquilibrage en direction des autres unités a commencé ces dernières années. Il devra être poursuivi au vu des enjeux respectifs des territoires, de l’évolution de leur population et de besoins à identifier de façon prospective.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Graphique n° 1 : crédits des RSMA 2011-2017 (CP en LFI)
 
@@ -786,7 +739,6 @@ Les dépenses d’investissement représentent plus de 10 % du total. L’estima
 Des outils de pilotage et de contrôle interne permettent au commandement d’animer et d’orienter les gestions locales des régiments. Il conduit régulièrement des missions d’audit.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -796,19 +748,17 @@ LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À M
 
 Au 31 décembre 2017, le doublement des effectifs accueillis était atteint.
 
-###### Tableau n° 2 : le nombre des volontaires du SMA
-
 <!-- tableau id=p045-t287 pages=45 -->
-Tableau n° 2 : le nombre  des volontaires du SMA
+- **Titre** : Tableau n° 2 : le nombre  des volontaires du SMA
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volontaires Stagiaires | 2560 | 3206 | 3824 | 4334 | 4509 | 4606 | 4685 | 4810 |
 | Volontaires Techniciens | 764 | 894 | 1081 | 1095 | 1157 | 1158 | 1162 | 1200 |
 | Total | 3324 | 4100 | 4905 | 5429 | 5666 | 5764 | 5847 | 6010 |
-<!-- /tableau -->
 
-Source : COSMA
+- **Source** : COSMA
+<!-- /tableau -->
 
 Il l’a toutefois été au prix d’une forte augmentation du budget en début de période et d’un étalement dans le temps. Force est aussi de constater une moindre ambition des formations avec une diminution de leur durée et la fin des formations diplômantes.
 
@@ -822,12 +772,9 @@ En ETPT, l’encadrement comprend en 2017, 1 021 militaires, 59 fonctionnaires c
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-###### Tableau n° 3 : les effectifs du SMA en ETPT40 réalisés
 
 <!-- tableau id=p046-t198 pages=46 -->
-Tableau n° 3 : les effectifs du SMA en  ETPT40 réalisés
+- **Titre** : Tableau n° 3 : les effectifs du SMA en  ETPT40 réalisés
 
 | En ETPT réalisés | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -837,32 +784,29 @@ Tableau n° 3 : les effectifs du SMA en  ETPT40 réalisés
 | Volontaires du SMA41 | 2 856 | 2 969 | 3 247 | 3 819 | 4 014 | 4 205 | 4 204 | 4 206 | 4 387 |
 | Total | 3 655 | 3 789 | 4 176 | 4 866 | 5 086 | 5 296 | 5 296 | 5 301 | 5 477 |
 | Évolution volontaires (%) | Nd | 4 | 9,4 | 17,6 | 5,1 | 4,8 | 0 | 0 | 4,3 |
-<!-- /tableau -->
 
-Source : COMSMA
+- **Source** : COMSMA
+<!-- /tableau -->
 
 Le doublement des effectifs de volontaires entre 2009 et 2017 a fortement mis à contribution les personnels d’encadrement, dont les effectifs n’ont augmenté que de 36 %. Le taux d’encadrement a diminué, alors même que le public accueilli présentait des difficultés grandissantes avec une proportion d’illettrisme de près de 40 % : entre 2011 et 2017, le taux d’encadrement s’est réduit de 24 % à 14 % à Mayotte, de 27 % à 16 % en Nouvelle-Calédonie, et de près de 27 % à moins de 15 % en Polynésie française. Les effectifs de cadres ont diminué en Guyane.
 
-###### Tableau n° 4 : taux d’encadrement des volontaires du SMA
-
 <!-- tableau id=p046-t502 pages=46 -->
-Tableau n° 4 : taux d’encadrement des volontaires du SMA
+- **Titre** : Tableau n° 4 : taux d’encadrement des volontaires du SMA
 
 | Effectifs | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Encadrement | 817 | 851 | 1 022 | 1 086 | 1 089 | 1 103 | 1 105 | 1 105 | 1 105 |
 | Volontaires | 2 859 | 3 324 | 4 100 | 4 905 | 5 429 | 5 666 | 5 764 | 5 847 | 6 010 |
 | Taux d’encadrement (en %) | 28,6 | 25,6 | 24,9 | 22,1 | 20,1 | 19,5 | 19,2 | 18,9 | 18,4 |
-<!-- /tableau -->
 
-Source : SMA
+- **Source** : SMA
+<!-- /tableau -->
 
 En 2017, le Premier ministre a décidé que le nombre d’ETPT de cadres serait augmenté entre 2018 et 2022, pour un nombre inchangé de bénéficiaires, ce qui devrait faire remonter à plus de 20 % le taux moyen d’encadrement des effectifs. Cette évolution pourrait être l’occasion de réexaminer la distribution des emplois de cadre entre les régiments, selon leurs besoins respectifs.
 
 [^40]: 40 Équivalent temps plein travaillé. 41 Comprend les Volontaires Stagiaires (VS) et les Volontaires Techniciens (VT).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -884,7 +828,6 @@ L’arrêté interministériel du 30 septembre 1991 qui régit le SMA n’a pas 
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Deux instances de gouvernance du dispositif ont été créées. Le comité interministériel de coordination du SMA (CICSMA) traite des sujets de gestion communs du ministère des outre-mer et du ministère des armées. Le conseil du SMA, instance interministérielle consultative créée en 2011 par le ministère des outre-mer, est chargé de fonctions d’étude et d’aide à la stratégie. Il réunit une majorité des acteurs du dispositif (représentants des ministères de tutelle, de la délégation générale à l’emploi et à la formation professionnelle – DGEFP – et du commissariat général à l’égalité des territoires – CGET –, parlementaires, élus et personnalités qualifiées). Or cette instance ne s’est plus réunie depuis 2012, ce qui nuit au pilotage d’ensemble et à une meilleure connaissance des données nationales et des dispositifs relatifs à la formation et à l’insertion.
 
@@ -901,7 +844,6 @@ Plusieurs contraintes ont pesé sur la réalisation du plan SMA 6 000 : la néce
 Le commandement du SMA a organisé un suivi de la programmation immobilière, toutefois, en l’absence d’une stratégie pluriannuelle, il manque une vision d’ensemble. Devraient être fixés des objectifs de rationalisation et de performance, inspirés de ceux déterminés pour les schémas pluriannuels de programmation immobilière (SPSI) de l’État. Si nécessaire, les capacités locales de conduite des travaux devraient être ajustées.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -927,7 +869,6 @@ Une formation militaire initiale d’un mois comprend, outre l’accueil et l’
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La formation générale est adaptée au degré d’illettrisme du volontaire. Pour les non-diplômés, elle est sanctionnée par la délivrance d’un certificat de formation générale (CFG) qu’attribue l’inspecteur d’académie. Joint à une attestation de formation citoyenne, à une attestation de formation professionnelle (AFP), à un certificat de sauveteur et de secouriste du travail et au permis de conduire, il mène à la délivrance d’un certificat d’aptitude personnelle à l’insertion (CAPI) par le général commandant le SMA ou, par délégation, par le colonel commandant le régiment.
 
@@ -942,7 +883,6 @@ Chaque régiment bâtit un plan d’action d’insertion des volontaires, repér
 [^44]: 44 Loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -962,7 +902,6 @@ Si dans l’ensemble, le SMA a relevé le défi du nombre en accueillant chaque 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### B - Une efficacité à maintenir, des coûts à maîtriser
 
@@ -977,7 +916,6 @@ Une évaluation réalisée par un cabinet montre que, trois ans après leur sort
 [^48]: 48 Il était de 4,4 % seulement à Mayotte. 49 Cour des comptes, Rapport public thématique : L’accès des jeunes à l’emploi, construire des parcours, adapter les aides. La Documentation française, octobre 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -999,7 +937,6 @@ Un suivi de l’insertion durable des volontaires devrait être assuré au-delà
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### C - Des relations partenariales à renforcer
 
@@ -1018,7 +955,6 @@ Elle souligne l’importance d’un approfondissement de la coordination entre l
 [^52]: 52 Parmi celles-ci, peuvent être mentionnées : une évaluation, à la fin du parcours du volontaire, de l’acquisition de compétences sociales et professionnelles ; une plus forte interaction avec les acteurs de l’orientation, de l’emploi et de la formation.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -1037,12 +973,9 @@ LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À M
 \6. (ministère des outre-mer et commandement du SMA) : bâtir par chaque RSMA en 2019, en lien avec les partenaires et sous l’autorité du représentant de l’État, un programme d’accompagnement des volontaires à la fin de leur cursus.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p057-t263 pages=57 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -1056,7 +989,6 @@ Réponses
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DE LA MINISTRE DES ARMÉES
 
@@ -1077,7 +1009,6 @@ Sur ce point, je tiens à souligner que les armées ont honoré l’ensemble des
 De la même manière, le ministère des armées consentira un effort supplémentaire lié à la hausse de 127 ETPT cadres sur la période 2019-2022. Toutefois, dans le domaine de l’infrastructure, les armées, elles-mêmes déficitaires, ne pourront contribuer à l’ajustement des capacités locales de conduite des travaux tel que le préconise la Cour.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -1097,7 +1028,6 @@ Néanmoins, je partage le souhait de la Cour de mieux mesurer l’efficacité du
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Si le titre de la première sous-partie de la troisième partie de votre projet d’insertion s’intitule « un rééquilibrage à assurer au profit des formations longues et diplômantes », je note que vous précisez dans cette même partie que les taux d’insertion sont similaires entre 2009 et 2017, ce qui prouve que « le SMA est parvenu à relever le défi du nombre ». Ces données relevées par la Cour montrent que si les efforts en matière de formation doivent être maintenus, l’accroissement de la durée des formations dispensées n’est pas une réforme à mettre en œuvre à court terme et, en tout état de cause, sans une étude détaillée des impacts humains, logistiques et budgétaires.
 
@@ -1114,7 +1044,6 @@ Tout d’abord, le titre du rapport « Le service militaire adapté (SMA) : de b
 En effet, si la Cour rappelle que les caractéristiques spécifiques des aires géographiques et des publics visés par le SMA sont plus
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -1134,7 +1063,6 @@ Si les efforts consentis pour accueillir, former et accompagner 6000 jeunes, tou
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 - Développer l’employabilité initiale des jeunes par le renforcement de leurs compétences individuelles (acquises à l’entrée et attendues en fin de parcours) qui en constituent le levier principal. Elles doivent donc être placées au cœur de la formation SMA, dans une démarche globale et davantage individualisée dans le cadre de la conception et la conduite d’une approche par compétences – sociales et professionnelles – associées au renforcement de l’accompagnement socioprofessionnel de chaque jeune.
 
@@ -1145,7 +1073,6 @@ Si les efforts consentis pour accueillir, former et accompagner 6000 jeunes, tou
 - Amplifier le rôle de plateforme locale de chaque régiment. Les sept régiments du SMA constituent autant de lieux de vie communautaire pour une grande partie des jeunes en difficulté de chaque territoire ; ils y sont accueillis, nourris, hébergés, habillés, soignés, mais surtout formés et accompagnés sur des durées de 6 à 12 mois. À ce titre, les régiments constituent autant de plateformes identifiées et permanentes sur lesquelles doivent pouvoir collaborer, voire s’appuyer tous les acteurs de l’insertion des jeunes ultramarins. Le projet « SMA plate-forme » place non seulement le SMA comme un facilitateur entre les jeunes et l’emploi, mais aussi comme une interface territoriale entre les acteurs de l’orientation, de la formation et de l’emploi.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -1169,7 +1096,6 @@ Les fortes contraintes ayant pesé sur la réalisation du plan SMA 6000 ont néc
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Une programmation physico-financière des investissements immobiliers a déjà été présentée en conférence de budgétisation pour l’exercice 2018-2022. Cette programmation s’appuie sur une première étape d’analyse de l’existant et des besoins restants à satisfaire. Sur cette base, le schéma directeur immobilier (SDI) 2018-2023 du SMA sera officialisé en janvier 2019 et permettra de répondre efficacement aux directives de la politique immobilière de l'État.
 
@@ -1184,7 +1110,6 @@ Partenaire de l’Agence nationale de lutte contre l’illettrisme, le SMA fait 
 Après la phase de montée en puissance (plan SMA6000) et une phase de stabilisation (2018-2019) destinée à consolider son organisation, le SMA s’engage désormais dans le développement d’un nouveau modèle de formation et d’insertion socioprofessionnelle nommé « projet SMA 2025 ». Ce projet a pour ambition d’« investir pour une employabilité durable au service des jeunes et des entreprises des outre-mer » et s’inscrit totalement dans les politiques publiques actuelles (Grand plan d’investissement, Plan d’investissement dans les compétences, inclusion sociale...). Il poursuit aussi de nouveaux objectifs de développement de l’employabilité initiale des volontaires par le renforcement de leurs compétences individuelles (approche par compétences), de consolidation de la qualité des parcours pour une efficacité durable, de développement des titres et qualifications professionnelles et d’accompagnement
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À MAÎTRISER
 
@@ -1201,7 +1126,6 @@ Les indicateurs stratégiques mis en place par le SMA mesurent l’insertion dan
 Outre les nouvelles finalités du plan SMA2025 décrites en réponse de la recommandation n° 4, le SMA amplifiera le rôle de plateforme locale de chaque régiment en facilitant la collaboration, voire l’appui de tous les acteurs de l’insertion des jeunes ultramarins. Ce cadre propice à l’accompagnement partenarial sous l’autorité du représentant de l’État permettra également de valoriser l’impact social et économique du SMA en mesurant le devenir des jeunes jusqu’à deux ans après leur sortie. Cette dynamique s’inscrit totalement dans les recommandations faites par la Cour dans son rapport de 2016 relatif à l’accès des jeunes à l’emploi.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # Chapitre II
 
@@ -1222,7 +1146,6 @@ Outre les nouvelles finalités du plan SMA2025 décrites en réponse de la recom
 #### 7. Le contrôle de la sécurité sanitaire de l’alimentation : des progrès à consolider
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 1 Le groupe Agence française de développement : mutations et nouvelle ambition
 
@@ -1236,7 +1159,6 @@ En 2017, l’APD mondiale a représenté 126,2 Md€53 (+3,5 % par rapport à 20
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Depuis plus de 75 ans maintenant, l’Agence poursuit sa mission de soutien financier au développement. Son intervention historique dans les outre-mer, confirmée lors de la dernière réunion du comité interministériel de la coopération internationale et du développement (CICID)58, s’est d’abord étendue aux pays de la zone d’influence de la France, notamment en Afrique francophone, puis à des catégories de pays successivement élargies. Sous l’effet de la globalisation des enjeux de développement, l'Agence a accru son champ d’action et élargi ses gammes d’intervention au cours des deux dernières décennies. Elle est présente sur quatre continents et accompagne des pays à revenus intermédiaires et des projets ciblés dans des pays émergents aussi bien que des PMA.
 
@@ -1249,7 +1171,6 @@ Dans sa communication sur « la place de l’AFD dans l’aide publique au déve
 [^58]: 58 « Le gouvernement renforcera l’insertion des territoires ultra-marins dans leur bassin régional en soutenant des projets de coopération partagés avec les États voisins. À cet effet, l’AFD définira une stratégie par « bassin » (Caraïbes, océan indien, océan pacifique) et réorganisera son réseau » – page 7 du relevé de conclusion de la réunion du CICID de 2018. 59 La Banque mondiale ou des banques régionales de développement telles que la Banque européenne d’investissement, la Banque africaine de développement, la Banque asiatique de développement, la Banque interaméricaine de développement ou la corporation andine de développement. 60 Enquête conduite à la demande de la commission des finances de l’Assemblée nationale en application du 2° de l’article 58 de la loi organique du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1273,7 +1194,6 @@ Alors que les ministères peinaient à assurer pleinement leur rôle de tutelle,
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Le financement public de l’aide bilatérale et la capacité d’allocation de dons se réduisant en conséquence, l’AFD a développé son activité de banque de développement. Elle s'est majoritairement financée par des ressources de marché61 et a assuré ses équilibres par l’octroi de prêts, parfois proches des conditions de marché, à des partenaires dont la solvabilité présentait un risque mesuré. Cette réorientation lui a permis d’intervenir bien au-delà de la sphère d’influence historique de la France.
 
@@ -1288,7 +1208,6 @@ La même année, les États membres de l’Organisation des Nations-Unies (ONU) 
 [^61]: 61 En 2017, 28,9 Md€ (+219 % entre 2010 et 2017). 62 Les données du groupe AFD sont actualisées pour 2017, celles pour 2018 n’étant pas disponibles au moment de la publication du présent rapport public pour 2019. 63 Intégration dans les fonds propres de l’AFD du stock de dettes sur les emprunts subordonnés détenus par le Trésor (loi de finances rectificative pour 2016). 64 Discours du président de la République à l’Assemblée générale de septembre 2015. 65 Objectif fixé fin 2017 par le président de la République. 66 17 objectifs de développement durable inscrits à l’agenda 2030.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1310,7 +1229,6 @@ L’AFD est la maison mère72 d’un groupe73, dont la principale filiale est la
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’Agence intervient principalement sous la forme de prêts (91 % de ses financements), mais aussi de dons et dans une moindre mesure de garanties. Proparco privilégie les prêts (71 %) et des prises de participation.
 
@@ -1325,7 +1243,6 @@ La priorité donnée à l’Afrique subsaharienne s’est de nouveau renforcée 
 [^74]: 74 Proparco en 2017 : bilan de 5,2 Md€ et résultat net de 48 M€. 75 L'AFD et Proparco représentent 99 % du bilan du groupe et de son produit net bancaire (PNB) consolidé. 76 Document de politique transversale « politique française en faveur du développement » du projet de loi de finances pour 2018, page 13. 77 Les activités courantes sont disjointes de celles sur mandats spécifiques au nom de l'État (aide budgétaire, contrats de désendettement et de développement, …) ou d'autres bailleurs. 78 Projets d’infrastructure (énergie, transport, accès à l’eau et l’assainissement, formation professionnelle de la jeunesse et développement des territoires ruraux) de la Communauté économique et monétaire de l’Afrique centrale (CEMAC) : Cameroun, République centrafricaine, République du Congo, Gabon, Guinée équatoriale et Tchad.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1341,7 +1258,6 @@ Source : AFD
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Par ailleurs, l’activité de l’AFD en outre-mer se stabilise autour de 1,5 Md€. Les deux tiers résultent de prêts, en léger recul en 2017 à 981 M€, toujours très largement accordés au secteur public (86 % en 2017) et en particulier aux collectivités locales.
 
@@ -1356,7 +1272,6 @@ La Cour avait émis des réserves en 2010 sur la cohérence de la stratégie fin
 Les ressorts financiers de l’action de l’AFD et les objectifs de politique publique qu’elle sert restent cependant en tension, et cette tension pourrait s’accroître avec les nouveaux objectifs très ambitieux fixés à l’AFD. Il s’agit en effet de réconcilier en permanence les impératifs financiers d’une banque, soumise à des exigences de rentabilité, nécessaires y compris pour financer la partie la plus désintéressée de l’aide, et les objectifs d’une politique de développement contribuant à la défense des priorités et des intérêts de la France dans le monde. L’intervention de
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1378,7 +1293,6 @@ Cette croissance résulte principalement de celle des encours nets de prêts oct
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Dans ce contexte, même si l’État a affirmé début 2018 sa volonté d’accroître à l’avenir ses contributions financières 87, les objectifs élevés qui sont déjà assignés à l’AFD nécessiteront qu’elle augmente encore son financement sur les marchés. L’effet de levier dont l’État bénéficie dans ce modèle de financement non budgétaire s’appuie sur l’expansion du périmètre d’intervention de l’AFD. Il requiert une vigilance permanente sur la maîtrise du risque financier.
 
@@ -1391,7 +1305,6 @@ Par ailleurs, l’optimisation de la trésorerie90 de court terme devra, au-del�
 La forte croissance d’activité attendue de l’AFD dans les années à venir implique une phase de recrutements91, dont l’impact sur les charges 87 Seuls 3 % des prêts de l’AFD sont aujourd’hui contractés au risque de l’État et l'Agence a alloué 470 M€ de subventions en 2017, soit 7 % de ses engagements ; la loi de finances pour 2019 inclut une mesure de 1,3 Md€ d'autorisations d’engagement allouée aux aides-projets (dons), priorisés notamment sur des secteurs non marchands (éducation, égalité, santé). 88 Évaluation des bilans bancaires (« comprehensive assessment ») conduit par la BCE en 2015, l’Autorité de contrôle prudentiel et de résolution étant compétente depuis 2017 (changement de statut de l’AFD, devenue société de financement). 89 Les emprunts de marché représentent près de 28,9 Md€ au passif de l’AFD en 2017, en progression de +219 % par rapport à 2010. 90 Hausse de 916 à 4 356 M€ de la trésorerie entre 2010 et 2017 (+376 %). 91 L'effectif a déjà progressé de 23 % entre 2010 et 2017 (+7 % la dernière année), le groupe comptant 2 531 collaborateurs (tous cadres d'emploi confondus) fin 2017.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1411,7 +1324,6 @@ Plus que jamais, l’AFD doit être très attentive aux ressorts de la dégradat
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### II - Une gouvernance et une gestion à consolider
 
@@ -1432,7 +1344,6 @@ Le ministère fédéral de la coopération économique et du développement fixe
 [^99]: 99 Ministère fédéral de la coopération économique et du développement, distinct du ministère fédéral des affaires étrangères.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1456,7 +1367,6 @@ Dans ce contexte, la réunion régulière du CICID, sous la présidence du Premi
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La réactivation en 2017 du conseil d’orientation stratégique de l’AFD, présidé par le ministre des affaires étrangères et réuni le 25 juillet 2018, contribue aussi à assurer le pilotage par l’État de son Agence. Sa réunion au moins annuelle doit permettre de définir les objectifs sectoriels, géographiques et financiers de l’AFD, d’évaluer ses résultats et d’apprécier la qualité de son fonctionnement.
 
@@ -1471,7 +1381,6 @@ Le conseil d'administration et les tutelles doivent veiller à ce que l’interv
 [^101]: 101 Le plan 2018-2022 de l'AFD a été présenté aux tutelles le 3 septembre 2018 après que le conseil d’orientation stratégique a examiné le projet de COM pour 2017-2019.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1497,7 +1406,6 @@ Les études de prospection préalables et les rapports d’achèvement des proje
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Les perspectives de croissance qui lui sont assignées exigent que l’évaluation prenne une toute autre dimension : au sein de l’Agence, par la responsabilisation accrue de son réseau ; vis-à-vis du conseil d’administration qui ne bénéficie pour l’instant que de peu de comptes rendus des projets qu’il a validés ; au niveau interministériel, comme le prévoit la loi102, qui évoque la nécessité « d’une évaluation indépendante continue », et le CICID, qui a annoncé une revue stratégique annuelle entre l’AFD et ses tutelles et un rapport annuel d’évaluation de l’aide au développement.
 
@@ -1514,7 +1422,6 @@ Le besoin de recrutement inhérent aux objectifs de croissance de l'Agence rend 
 [^102]: 102 Loi n° 2014-773 du 7 juillet 2014 d’orientation et de programmation relative à la politique de développement et de solidarité internationale. 103 Personnels recrutés dans le cadre général (hors personnels recrutés localement et volontaires internationaux) : de 1 090 agents en 2010 à 1 604 en 2017, avec une forte accélération des recrutements depuis 2016 : +13 % par an. 104 Le salaire brut mensuel moyen d'un salarié du cadre général de l'AFD est passé de 4 839 € en 2010 à 5 506 € en 2017.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1538,7 +1445,6 @@ La disparition du ministère de la coopération et la réduction progressive des
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Néanmoins, ce modèle comporte des risques. Ils doivent être en permanence maîtrisés par l’Agence et surveillés par l’État. Au-delà du respect nécessaire des règles prudentielles, l’AFD doit assurer la qualité de son portefeuille et concilier le souci de son équilibre et de sa solidité financière avec les priorités que lui assigne l’État et qui la conduisent à conserver l’Afrique comme principal champ d’intervention.
 
@@ -1559,12 +1465,9 @@ En conséquence, la Cour formule les recommandations suivantes à l’attention 
 \5. réformer, avant 2020, le statut d'emploi des personnels du groupe AFD, notamment en modifiant le système de rémunération, en y intégrant une prise en compte de la performance.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p087-t263 pages=87 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -1578,7 +1481,6 @@ Réponses
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DU MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
@@ -1603,7 +1505,6 @@ Cette communication appelle de la part du ministère de l’Europe et des affair
 - dans les pays à revenus intermédiaires, elle prête des fonds à des conditions favorables et offre un accompagnement technique permettant de renforcer la maîtrise d’ouvrage des projets financés et d’y développer la coopération sur des enjeux partagés ;
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1623,7 +1524,6 @@ Afin de répondre au besoin de financement à long terme des objectifs de croiss
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 À plus long terme, les tutelles examinent en lien avec l’Agence des solutions plus pérennes, à la fois concernant le nécessaire renforcement de ses fonds propres (recapitalisation, conversion de dette subordonnée) et la ré-interrogation de son modèle de croissance (renforcement du don, diversification du risque grâce à la « priorité non-souveraine », redéploiement partiel de l’encours souverain sur des géographiques moins tendues, etc.).
 
@@ -1644,7 +1544,6 @@ Pour améliorer le fonctionnement du CA et consacrer plus de temps aux sujets st
 Il ne paraît toutefois pas souhaitable de dissocier totalement le travail stratégique et financier du CA du rôle d’examen des projets de financement :
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1674,7 +1573,6 @@ Enfin, les tutelles veillent systématiquement à ce que les cadres d’interven
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 \4. Renforcer et systématiser la politique d’évaluation de l’AFD.
 
@@ -1689,7 +1587,6 @@ Le département de l’évaluation de l’AFD continuera de renforcer les synerg
 L’évaluation est également bien présente au sein du nouveau plan d'orientation stratégique (POS) 2018-2022 de l'AFD, qui veut faire de l’Agence une « institution apprenante ». L’AFD entend favoriser les évaluations conjointes et travailler avec ses pairs ainsi qu’avec les ONG et centres de recherche des pays du Sud à un enrichissement mutuel des pratiques de l’évaluation et de l’apprentissage. La mise en œuvre de méthodes scientifiques rigoureuses quasi-expérimentales constitue également un axe stratégique pour l’activité de production de connaissance de l’AFD (maintenir une capacité à mettre en œuvre des méthodes expérimentales et quasi-expérimentales). Par ailleurs, la politique d’évaluation de l'AFD doit être mise à jour en même temps que le POS.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1705,7 +1602,6 @@ La question d’une plus grande discrimination de la politique salariale (basée
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -1720,7 +1616,6 @@ Cette dernière reposera en particulier sur une réforme du statut du personnel,
 Compte tenu de la croissance soutenue à venir du bilan de l’AFD, le renforcement de la fonction « Risques » et l’amélioration des systèmes d’informations financiers, budgétaires et comptables constitueront des enjeux stratégiques pour l’atteinte des objectifs ambitieux assignés à l’AFD. Ceux-ci devraient faire l’objet d’indicateurs de suivis pertinents dans le prochain COM et être présentés régulièrement pour information au Conseil d’administration.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1734,7 +1629,6 @@ Sur plusieurs points, notre opinion diverge cependant par rapport aux analyses p
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 <!-- tableau id=p096-t154 pages=96 -->
 |  |
@@ -1756,7 +1650,6 @@ Depuis plus de quinze ans, l’AFD s’est inscrite dans une démarche de croiss
 Comme le souligne la Cour, le groupe Agence française de développement bénéficie d’une situation de solvabilité saine, grâce au soutien de l’État actionnaire. L’ambition portée au plus haut niveau de
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 
@@ -1776,7 +1669,6 @@ Le groupe AFD a dû recruter principalement sous statut cadre entre 2010 et 2017
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 <!-- tableau id=p098-t176 pages=98 -->
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
@@ -1810,7 +1702,6 @@ Enfin, une étude de rémunération comparative est en cours de finalisation (r�
 Les premiers résultats dont nous disposons montrent un positionnement de la rémunération moyenne à l’AFD bien inférieure à ce marché, qui constitue l’essentiel de notre vivier de recrutement.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 2 Les trains Intercités : une réforme à achever
 
@@ -1826,7 +1717,6 @@ Dans son insertion au rapport public annuel de 2015 « les trains Intercités : 
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Enfin, elle critiquait le mode de financement du déficit par un compte d’affectation spéciale « services nationaux de transport conventionné de voyageurs » (CAS SNTCV), qui conduisait la SNCF à financer elle-même l’essentiel du déficit d’exploitation des TET par les excédents générés par la grande vitesse. Ce système « en trompe l’œil », à la fois non incitatif pour l’exploitant et déresponsabilisant pour l’autorité organisatrice, ne fournissait pas à cette activité un financement pérenne.
 
@@ -1845,16 +1735,13 @@ La publication de la « feuille de route du Gouvernement pour un nouvel avenir d
 [^107]: 107 Les trains Intercités n’ont en revanche pas été directement visés par la réforme ferroviaire de 2018 (loi n° 2018-515 du 27 juin 2018 pour un nouveau pacte ferroviaire). 108 La Normandie, qui a souhaité un transfert en 2020 uniquement, finance une part du déficit 2018 et 2019 (35 M€ / an) ; l’Occitanie finance la moitié du déficit d’exploitation de la ligne Clermont-Béziers cogérée à titre expérimental en 2017 et 2018, et du tronçon de nuit Toulouse-Cerbère prolongé à sa demande entre juillet 2017 et juillet 2019.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER
 
 101
 
-###### Tableau n° 1 : protocoles d’accord conclus avec les régions
-
 <!-- tableau id=p101-t198 pages=101 -->
-Tableau n° 1 : protocoles d’accord conclus avec les régions
+- **Titre** : Tableau n° 1 : protocoles d’accord conclus avec les régions
 
 | Région › Hauts-de- | Lignes reprises › Paris-Amiens-Boulogne Paris-St Quentin- | Année de reprise | Engagements financiers de l’État › Matériel roulant › 10 rames et | Engagements financiers de l’État › Financement du déficit › 15 M€ par an |
 | --- | --- | --- | --- | --- |
@@ -1866,9 +1753,9 @@ Tableau n° 1 : protocoles d’accord conclus avec les régions
 | Occitanie | Clermont-Nîmes Clermont-Béziers* | 2018 | 3 rames | 4,5 M€ par an de 2018 à 2022 |
 | Grand Est | Paris-Troyes-Belfort | 2018 | 19 rames | 13 M€ par an à compter de 2018 |
 |  | Hirson-Charleville-Metz Reims-Dijon | 2017 | - | - |
-<!-- /tableau -->
 
-Source : DGITM * cogestion expérimentale État / région en 2017 et 2018
+- **Source** : DGITM * cogestion expérimentale État / région en 2017 et 2018
+<!-- /tableau -->
 
 Ces protocoles prévoient également, selon les cas, des engagements de l’État sur le financement ou la fourniture de matériel roulant neuf à l’occasion des transferts. Finalisés dans des délais très brefs, ces protocoles ne comportent pas d’échéanciers de paiement et renvoient leurs modalités d’application à une contractualisation ultérieure entre partenaires.
 
@@ -1876,7 +1763,6 @@ Assises sur les montants des déficits d’exploitation constatés en 2015, les 
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Les régions se déclarent pour la plupart satisfaites par le résultat de ces négociations, les conditions financières des transferts leur étant de fait globalement favorables et le risque qu’elles assument limité : l’État s’engage ainsi à une compensation des déficits d’exploitation à hauteur de 238 M€ sur la période 2016-2020109, laissant un effort de 150 à 200 M€ à charge des régions sur la période à offre inchangée. Toutefois, cet effort devrait être fortement réduit en raison des marges d’optimisation de l’offre existantes et de l’amélioration de la trajectoire financière des lignes transférées (cf. infra). Au-delà de 2020, la compensation par l’État des déficits d’exploitation diminuera légèrement pour s’établir à 52,5 M€ par an à compter de 2023.
 
@@ -1897,7 +1783,6 @@ Nantes-Bordeaux, Toulouse-Hendaye, dont le trafic est plus réduit (10 % des voy
 [^109]: 109 La région Normandie doit verser sur la période 70 M€ à l’AFITF (Agence de financement des infrastructures de transport de France, établissement public chargé de concourir, au nom de l’État, au financement de grands projets de transports collectifs sur la période). L’engagement financier net de l’État s’élève donc à 168 M€.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER
 
@@ -1905,10 +1790,8 @@ LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER
 
 - deux lignes de nuit : Paris-Rodez-Toulouse-Latour de Carol, dont deux tronçons ont été supprimés110, et Paris-Briançon, ces deux lignes représentant, au sein de ce réseau résiduel Intercités, 14,5 % des voyageurs-km mais 23 % du déficit global. Les quatre autres lignes de nuit (Paris-Savoie, Luxembourg-Nice, Paris-Hendaye et Paris-Nice) ont été fermées entre 2014 et 2017.
 
-###### Tableau n° 2 : lignes du réseau Intercités résiduel (données 2017)
-
 <!-- tableau id=p103-t273 pages=103 -->
-Tableau n° 2 : lignes du réseau Intercités résiduel (données 2017)
+- **Titre** : Tableau n° 2 : lignes du réseau Intercités résiduel (données 2017)
 
 |  | Catégorie | Part du | Résultat net | Recettes/ |
 | --- | --- | --- | --- | --- |
@@ -1924,9 +1807,9 @@ Tableau n° 2 : lignes du réseau Intercités résiduel (données 2017)
 |  | Nuit |  |  |  |
 | Paris-Briançon |  | 7,5 % | - 20,5 | 22 % |
 | Total |  | 100 % | - 163,2 | 58 % |
-<!-- /tableau -->
 
-Source : DGITM, SNCF Intercités *Part du trafic exprimé en voyageurs-km réalisés (les données fournies à la Cour ne permettent pas d’estimer précisément le nombre de voyageurs par ligne) **Certaines charges, qui représentent 31,2M€ en 2016 pour l’ensemble des lignes Intercités, ne sont pas ventilées entre lignes. ***En raison de modifications substantielles de l’offre des deux lignes de nuit en 2017, les données indiquées ne seront plus représentatives de la situation de ces deux lignes à compter de 2018.
+- **Source** : DGITM, SNCF Intercités *Part du trafic exprimé en voyageurs-km réalisés (les données fournies à la Cour ne permettent pas d’estimer précisément le nombre de voyageurs par ligne) **Certaines charges, qui représentent 31,2M€ en 2016 pour l’ensemble des lignes Intercités, ne sont pas ventilées entre lignes. ***En raison de modifications substantielles de l’offre des deux lignes de nuit en 2017, les données indiquées ne seront plus représentatives de la situation de ces deux lignes à compter de 2018.
+<!-- /tableau -->
 
 L’activité Intercités, déjà réduite au sein de SNCF Mobilités, deviendra ainsi marginale au sein de ses activités de transport de voyageurs dont elle ne représentera plus que 3 % des voyageurs-km annuels, contre 6,5 % aujourd’hui. Ce nouveau réseau Intercités résiduel, particulièrement resserré, ne concerne désormais plus aucune destination située au nord de Paris.
 
@@ -1934,7 +1817,6 @@ L’activité Intercités, déjà réduite au sein de SNCF Mobilités, deviendra
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Réseau Intercités résiduel en 2020
 
@@ -1947,7 +1829,6 @@ Source : Cour des comptes d’après SNCF Mobilités
 Les reprises de lignes Intercités par les régions s’effectuent dans un contexte d’élargissement de leur périmètre de compétences d’AOT, désormais responsables en matière de transport routier interurbain depuis
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER
 
@@ -1971,7 +1852,6 @@ La « feuille de route » du 7 juillet 2015 estimait à 3,5 Md€ l’ensemble d
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Pour remplacer les matériels les plus vétustes et accompagner les premiers transferts de lignes, l’État a procédé à deux commandes successives, en 2013 et 2017, pour un total de 64 rames, dont le coût total devrait être légèrement inférieur à 800 M€. 34 rames ont immédiatement été affectées à des lignes du réseau Intercités, portant à 11 %, fin 2017, la proportion en matériels modernes du parc affecté à ces lignes. Sur les 30 rames suivantes, 21 sont destinées aux lignes transférées aux régions.
 
@@ -1988,7 +1868,6 @@ Pour l’équipement des trois lignes structurantes, un appel d’offres a été
 [^112]: 112 Ces trois régions, concernées par la reprise de lignes depuis Paris, dont le trafic pendulaire nécessite une capacité importante, ont privilégié l’acquisition de rames à deux étages plutôt que le transfert de rames déjà acquises par l’État auprès d’Alstom. 113 Seule la convention avec la région Centre-Val de Loire reste à adopter.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER
 
@@ -2008,7 +1887,6 @@ Ces efforts conjugués d’optimisation des dessertes et de renouvellement du ma
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### II - De nombreuses incertitudes à lever
 
@@ -2025,7 +1903,6 @@ La convention prévoyait certes une trajectoire financière évolutive et des m�
 La gestion de ces exercices 2016 et 2017 alimente des désaccords financiers qui ne facilitent pas la relation conventionnelle. La SNCF présente des demandes de régularisation de charges, qu’elle estime dues sur ces deux exercices, qui se heurtent aux contraintes budgétaires. La SNCF y voit une volonté de l’État de réviser à la baisse la trajectoire financière prévue dans la convention, en modifiant l’équilibre conventionnel initial. Ceci ne l’incite pas en retour à faire preuve de transparence, en facturant au plus près des coûts constatés. Dans ce contexte difficile, la négociation prévue par la première clause de rendez-vous, initiée quelques mois seulement après l’entrée en vigueur de la convention, n’a, à ce jour, toujours pas abouti.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER
 
@@ -2047,7 +1924,6 @@ Le financement de la subvention d’exploitation des trains Intercités versée 
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Le mode de financement de ce compte a évolué depuis 2015. La dégradation du modèle économique des TGV a ainsi conduit à réduire la part des taxes ferroviaires dans son financement117, et donc la charge supportée par la SNCF. La hausse des besoins de financement du CAS SNTCV a donc été reportée sur la taxe d’aménagement du territoire (TAT), acquittée par les sociétés concessionnaires d’autoroutes, dont la part augmente fortement (passant de 6 % en 2015 à 37 % en 2018).
 
@@ -2060,7 +1936,6 @@ La suppression de ce mécanisme, à l’issue de la convention en cours, est don
 [^117]: 117 Il s’agit de la taxe sur les résultats des entreprises ferroviaires (TREF), assise sur le chiffre d’affaires global excédant 300 M€, et de la contribution de solidarité territoriale (CST) portant sur les seules activités de transport ferroviaire non conventionnées de voyageurs.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER
 
@@ -2084,7 +1959,6 @@ La charge financière du réseau Intercités comprend trois composantes :
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Le bilan des années 2016 et 2017 fait bien apparaître une amélioration de la trajectoire financière par rapport à la convention (les recettes sont proches des objectifs fixés et l’évolution des charges paraît inférieure de 5 % en 2016 et 3 % en 2017). L’AOT serait donc fondée à demander une révision à la baisse de la compensation du déficit d’exploitation dans le cadre de la clause de rendez-vous prévue par la convention.
 
@@ -2099,7 +1973,6 @@ Cet effort coïncide avec un redressement du trafic en 2017, qui met un terme à
 [^118]: 118 Système de tarification flexible variant en fonction d’une confrontation instantanée de la demande et de l’offre.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER
 
@@ -2119,7 +1992,6 @@ Ces constats plaident pour une poursuite des évolutions engagées, qui verraien
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2136,12 +2008,9 @@ Néanmoins, au vu des incertitudes qui demeurent, la Cour formule les recommanda
 \2.  (DGITM et DB) : au terme de la convention actuelle, supprimer le mécanisme du CAS SNTCV.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p115-t263 pages=115 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -2152,7 +2021,6 @@ Réponses
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE D’ÉTAT, MINISTRE
 
@@ -2165,7 +2033,6 @@ Tout d’abord, nous nous félicitons que la Cour souligne l'avancée significat
 Cette réforme se poursuit activement avec une forte mobilisation des services de l'État. D’une part, la trajectoire financière de la convention d’exploitation actuelle devrait être prochainement revue et faire apparaître une économie supplémentaire de 50 M€ à l'horizon 2020 par rapport aux prévisions initiales. Les dépenses du compte d’affectation spéciale « Services nationaux de transport conventionnés de voyageurs » devraient ainsi passer de 400 M€ en 2016 à près de 310 M€ en 2020. L’État poursuit d'autre part les efforts financiers considérables engagés depuis 2013 en faveur du renouvellement du matériel roulant des TET afin d’améliorer la qualité de service offerte aux usagers et l'attractivité de l’offre. Dans la continuité des conventions de financement de 64 nouvelles rames conclues en 2013 et 2017 pour un montant de 872 M€, un appel d’offres spécifique au renouvellement du matériel roulant des lignes structurantes Paris-Limoges-Toulouse et Paris-Clermont-Ferrand, dont les résultats devraient être connus à l'automne 2019, a été lancé pour un coût prévisionnel d'environ 800 M€, auquel pourrait s'ajouter la levée d’une tranche optionnelle de 400 M€ pour la ligne Bordeaux-Marseille. L’État contribue également au financement du renouvellement du matériel roulant des lignes reprises par les Régions à hauteur d’environ 1,5 milliard d'euros. À ce titre, en réponse aux observations de la Cour concernant le caractère « encore flou » de ces investissements, il convient de préciser que le volet programmation de la loi d’orientation des mobilités intégrera l’ensemble des dépenses précitées et que les conventions conclues ou prochainement conclues avec les Régions prévoient bien des échéanciers précis de versement des contributions annoncées.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER 117
 
@@ -2183,7 +2050,6 @@ Nous tenons tout d'abord à souligner que les constats effectués par la Cour, q
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Ensuite, sans nier les inconvénients que peut représenter le CAS SNTCV, notamment dans la complexité des circuits budgétaires mis en place, il faut souligner que celui-ci permet d’assurer la transparence des coûts d’exploitation des TET et des choix effectués par l'État pour la gestion de ces services conventionnés. Pour autant, en réponse à la recommandation de la Cour, une réflexion sera bien engagée sur l’avenir de ce dispositif dans la perspective d'ouverture progressive à la concurrence de l’exploitation des TET prévue par la loi portant nouveau pacte ferroviaire. Il conviendra en effet de s’assurer, dans ce contexte, que SNCF Mobilités ne soit pas pénalisée par les taxes qui alimentent aujourd’hui le CAS SNTCV et qui pèsent aujourd'hui exclusivement sur cette entreprise.
 
@@ -2196,10 +2062,9 @@ Il convient en effet d’insister sur l’effort financier très important conse
 Je souhaite par ailleurs rappeler que, depuis sa création en loi de finances pour 2011, le compte d’affectation spéciale, reposant initialement exclusivement sur des recettes fiscales assises sur le transport ferroviaire de
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 <!-- tableau id=p119-t153 pages=119 -->
-LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER 119
+- **Titre** : LES TRAINS INTERCITÉS : UNE RÉFORME À ACHEVER 119
 
 |  |
 | --- |
@@ -2215,7 +2080,6 @@ Parallèlement à cette redéfinition du périmètre du réseau TET, une vérita
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La seconde partie de votre rapport décrit très justement les « incertitudes et les fragilités » pesant encore sur l’activité Intercités.
 
@@ -2236,7 +2100,6 @@ En revanche, les lignes de nuit, dont le déficit structurel demeure important (
 En conclusion, je partage, bien évidemment, avec vous la nécessité de supprimer le CAS SNCTV ainsi que les taxes CST et TREF pesant sur SNCF.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 3 Radio France : des audiences en progrès, des blocages persistants, une situation financière toujours fragile
 
@@ -2250,7 +2113,6 @@ En 2015, un nouveau contrat d’objectifs et de moyens (COM) a été signé avec
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### I - Une réorganisation réussie des antennes, une amélioration partielle de la gestion
 
@@ -2264,10 +2126,8 @@ Dans un climat concurrentiel, Radio France a gagné des auditeurs sur les ondes 
 
 Les antennes de Radio France ont amorcé un rajeunissement de leur public120 et, dans l’ensemble, atteint leurs objectifs d’audience. Alors que l’audience du média radio a perdu 1,6 % depuis 2015 (81,1 % contre 79,5 % en 2017), Radio France a accru sa part de marché, grâce à une clarification éditoriale et une meilleure coordination entre les antennes recommandées par la Cour en 2015.
 
-###### Tableau n° 1 : audiences cumulées des antennes de Radio France (en parts d’audience)
-
 <!-- tableau id=p122-t497 pages=122 -->
-Tableau n° 1 : audiences cumulées des antennes de Radio France (en parts d’audience)
+- **Titre** : Tableau n° 1 : audiences cumulées des antennes de Radio France (en parts d’audience)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2017 (obj. COM) | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2278,14 +2138,13 @@ Tableau n° 1 : audiences cumulées des antennes de Radio France (en parts d’a
 | France Bleu | 7,6 | 7,5 | 7,3 | 6,9 | 6,8 | 7,6 | 6,7 |
 | FIP | 2,1 | 2,6 | 2,8 | 2,5 | 2,6 |  | n.a. |
 | Mouv' | 0,4 | 0,4 | 0,3 | 0,5 | 0,7 | 1,0 | 0,7 |
-<!-- /tableau -->
 
-Source : Radio France
+- **Source** : Radio France
+<!-- /tableau -->
 
 [^120]: 120 L’âge moyen des auditeurs de Radio France a légèrement diminué (54,9 ans en 2015, 54,2 ans en 2017) tandis que l’âge moyen du média radio a augmenté.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2305,7 +2164,6 @@ Enfin, l’audience de France Bleu, en baisse continue depuis 2013, est passée 
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - Un développement du numérique
 
@@ -2320,7 +2178,6 @@ En 2017, le budget de la direction du numérique était de 11,3 M€, dont 4 M�
 Dans le COM 2015-2019, Radio France avait fait du renforcement de sa gestion un objectif central, objectif encouragé par la Cour et partagé par les tutelles et les partenaires sociaux. Sans méconnaître la difficulté de telles transformations, ni l’importance des moyens humains et des crédits que leur conduite mobilise, il est regrettable qu’il ait fallu attendre la fin de période pour que ce chantier devienne réellement une priorité.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2340,7 +2197,6 @@ En 2016, la carte des risques a été refondue. Elle permet désormais la décli
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Les frais de déplacements, missions et réceptions
 
@@ -2355,7 +2211,6 @@ Les charges externes représentent près de 170 M€ en 2017. À la suite du rap
 Comme la Cour l’avait souligné, la capacité de Radio France à affronter les défis de son avenir ne sera pas renforcée tant que des réformes de structure n’auront pas été menées.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2369,10 +2224,8 @@ La première des réformes à mener est celle du cadre social de l’entreprise.
 
 La maîtrise des charges de personnel (57 % du total des dépenses) constitue un enjeu essentiel pour l’entreprise. Alors que le COM prévoyait leur diminution (de 397 M€ en 2015 à 394,6 M€ en 2017 et 394,3 M€ en 2019), celle-ci n’a pas eu lieu, les charges de personnel atteignant 406,2 M€ en 2017.
 
-###### Tableau n° 2 : effectifs (ETP) et charges de personnel (M€)
-
 <!-- tableau id=p127-t358 pages=127 -->
-Tableau n° 2 : effectifs (ETP) et charges de personnel (M€)
+- **Titre** : Tableau n° 2 : effectifs (ETP) et charges de personnel (M€)
 
 |  | 2014 | 2015 | 2016 | 2017 | var. 2014-2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -2384,9 +2237,9 @@ Tableau n° 2 : effectifs (ETP) et charges de personnel (M€)
 | Dépenses sociales (M€) | 9,8 | 10 | 10,1 | 9,8 | 0 % |
 | Total des charges de personnel (M€) | 399,0 | 390,0 | 401,2 | 406,2 | 2 % |
 | Total en ETP | 4 658 | 4 629 | 4 613 | 4 595 | - 1,3 % |
-<!-- /tableau -->
 
-Source : Radio France
+- **Source** : Radio France
+<!-- /tableau -->
 
 La diminution prévue des effectifs, qui sous-tendait l’engagement de baisse de la masse salariale, ne s’est pas réalisée dans les proportions escomptées. Seule la moitié des 232 ETP qui devaient être supprimés à l’horizon 2017 l’a été121. Sur la base d’un accord pour la période 2016-2018, les départs volontaires à la retraite ont été encouragés par le versement d’une prime exceptionnelle. Dans une organisation du travail inchangée, la baisse de la part des CDI s’est traduite par une hausse de celle des CDD (+ 4 %). Cette évolution constitue un risque financier, mais aussi juridique (requalifications par le juge en CDI possibles) et social, un certain nombre de services de Radio France ne fonctionnant que par le recours à des contrats précaires, parfois cumulés.
 
@@ -2394,7 +2247,6 @@ La diminution prévue des effectifs, qui sous-tendait l’engagement de baisse d
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - Les incertitudes de l’intermittence
 
@@ -2411,7 +2263,6 @@ Après neuf ans de négociations, un nouvel accord collectif a été signé en 2
 Malgré les assouplissements stipulés par l’accord sur la transition numérique, la grille des emplois (recommandation n° 11 du RPT) fige l’organisation du travail. Son modèle reste largement décalqué de celui de la convention collective de la communication et de la production audiovisuelle de 1984. Même si, dans la pratique, des arrangements ont été
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2433,7 +2284,6 @@ En 2017, un rapport sur l’organisation du travail et les congés a été comma
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Compte tenu de la situation financière de Radio France et de la nécessité pour l’entreprise d’augmenter sa productivité, l’ouverture rapide d’une renégociation de l’accord de 2000 relatif au temps de travail est un chantier prioritaire.
 
@@ -2454,7 +2304,6 @@ Dès la publication du rapport de la Cour en 2015, Radio France a fait savoir qu
 [^123]: 123 Les entretiens individuels annuels ne concernent ainsi qu’un tiers des salariés de l’entreprise.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2474,7 +2323,6 @@ Depuis 2014, ces formations se produisent principalement dans l’auditorium de 
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Le nouvel accord collectif (qui comporte une revalorisation des rémunérations des musiciens) autorise les remplacements entre musiciens des deux orchestres, mais cette faculté n’a jamais été utilisée. Des avancées ont néanmoins eu lieu sur le rappel de musiciens en cas d’absence, lequel s’apparente à un système d’astreinte.
 
@@ -2489,7 +2337,6 @@ Pourtant, plutôt que d’envisager une évolution générale de l’organisatio
 Ces avancées trouvent néanmoins leurs limites dans l’organisation cloisonnée des métiers et dans le temps de travail trop faible, qui génère heures supplémentaires, contrats précaires et croissance des dépenses de personnel. Trop lourdes, ces dernières obèrent le niveau des investissements techniques que Radio France peut engager : avec 12 à 14 M€ par an, l’entreprise a du mal à faire face au renouvellement des outils de production et de gestion et aux enjeux liés à la cybersécurité. Les formats et les coûts de production restent par ailleurs trop standardisés. Les moyens dévolus aux émissions les plus simples à réaliser sont, dans bien des cas, inutilement développés.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2511,7 +2358,6 @@ Débuté depuis 2005, le chantier de réhabilitation de la Maison de la Radio, d
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### A - De nouveaux retards dans la conduite des travaux
 
@@ -2524,7 +2370,6 @@ En 2015, Radio France a amélioré certains aspects de la gestion du chantier co
 En août 2017, les représentants de l’État au conseil d’administration ont donc confié une mission à M. Jean-Pierre Weiss, ancien directeur général de l'établissement public de maîtrise d’ouvrage du ministère de la justice, lui demandant d’une part, d’établir un diagnostic sur les dysfonctionnements constatés et, d’autre part, d’examiner des scénarios de sortie de crise. Rendu en octobre 2017, son rapport préconise de distinguer la conduite des travaux de réhabilitation du pilotage global de l’opération, qui induit une coordination avec l’ensemble des directions. Sur le plan juridique, il propose quatre scénarios, jouant soit la continuité, en gardant les marchés existants, soit la rupture, consistant à résilier ces marchés. La deuxième solution pouvait paraître plus sûre juridiquement mais emportait des conséquences économiques et calendaires sans doute considérables. Pour des raisons de coût et d’efficacité, le choix a donc été fait de privilégier la continuité des marchés.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2544,21 +2389,18 @@ Le contrat d’objectifs et de moyens 2015-2019 (COM) a revu à la hausse le mon
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-###### Tableau n° 3 : versements de l’État à Radio France (en M€)
 
 <!-- tableau id=p136-t198 pages=136 -->
-Tableau n° 3 : versements de l’État à Radio France (en M€)
+- **Titre** : Tableau n° 3 : versements de l’État à Radio France (en M€)
 
 |  | 2015 › COM | 2015 › Versé | 2016 › COM | 2016 › versé | 2017 › COM | 2017 › versé | 2018 › COM | 2018 › versé | Prévisions 2019 › COM | Prévisions 2019 › PLF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonct | 577,2 | 572,2 | 577,2 | 577,3 | 577,2 | 577,8 | 585,8 | 586,3 | 594,6 | 582 |
 | Invt | 24,6 | 29,6 | 29,6 | 29,6 | 34,6 | 34,6 | 34,6 | 10 | 24,6 | 10 |
 | Total | 601,8 | 601,8 | 606,8 | 606,9 | 611,8 | 612,4 | 620,4 | 596,3 | 619,2 | 592 |
-<!-- /tableau -->
 
-Source : Radio France
+- **Source** : Radio France
+<!-- /tableau -->
 
 Contrairement au contrat précédent, les prévisions du COM 2015-2019 ont été honorées par l’État jusqu’en 2018. Celui-ci a, par ailleurs, autorisé une modification du régime de la publicité permettant à Radio France de disposer de davantage de ressources publicitaires. Elles sont ainsi passées de 40,4 M€ en 2013 à 49,5 M€ en 2017 (+ 21 %), en dépassant le plafond autorisé par le COM (42 M€).
 
@@ -2566,22 +2408,19 @@ En investissement, compte tenu des retards du chantier, l’État a diminué le 
 
 À partir de 2019, la dotation de l’État est appelée à baisser, ce qui va accentuer la nécessité de réaliser des économies. Ceci d’autant plus que Radio France peine à tenir son objectif de maîtrise de la masse salariale, fondée sur une diminution sous-jacente de 232 ETP, dont elle n’a réalisé que la moitié.
 
-###### Tableau n° 4 : évolution des charges de personnel (en M€)
-
 <!-- tableau id=p136-t559 pages=136 -->
-Tableau n° 4 : évolution des charges de personnel (en M€)
+- **Titre** : Tableau n° 4 : évolution des charges de personnel (en M€)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Charges de personnel | 384 | 399 | 390 | 401,2 | 406,2 |  |
 | Variation annuelle |  | \+ 3,9 % | -2,2 % | \+ 2,9 % | \+ 1,3 % |  |
 | Objectif du COM |  |  | 397 | 402 | 394,6 | 398,2 |
+
+- **Source** : Radio France
 <!-- /tableau -->
 
-Source : Radio France
-
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2591,19 +2430,17 @@ RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION
 
 Depuis 2014, les résultats d’exploitation et les résultats nets de Radio France sont restés négatifs, même s’ils l’ont été moins que prévu dans le COM.
 
-###### Tableau n° 5 : résultats de Radio France (en M€)
-
 <!-- tableau id=p137-t288 pages=137 -->
-Tableau n° 5 : résultats de Radio France (en M€)
+- **Titre** : Tableau n° 5 : résultats de Radio France (en M€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Résultat d'exploitation | -14,63 | -27,46 | -26,94 | -22,35 |  |
 | Résultat de l'exercice | -2,05 | -13,88 | -10,63 | -4,8 |  |
 | Résultat prévisionnel (COM) | na | -19,2 | -16,6 | -6,5 | 2,8 |
-<!-- /tableau -->
 
-Source : Radio France
+- **Source** : Radio France
+<!-- /tableau -->
 
 ##### 1 - Une progression des charges plus rapide que celle des produits
 
@@ -2615,7 +2452,6 @@ Au total, la baisse des charges de diffusion (- 19 M€) a déjà presque été 
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - Un bilan financier marqué par le coût du chantier
 
@@ -2630,7 +2466,6 @@ Les coûts de fonctionnement du chantier sont aussi à prendre en compte. Ils on
 La trésorerie a atteint son point le plus bas à la fin 2015 (-5,55 M€) : les flux générés par l’exploitation n’étant pas en mesure de financer l’ensemble des investissements, Radio France a perçu, en plus des subventions d’investissement, un premier versement de la dotation en capital que le retard des travaux de réhabilitation par rapport au COM n’a pas conduit à décaisser entièrement (48 M€ de retards de décaissement par rapport à la prévision du COM). Pour autant, le niveau de trésorerie, déjà relativement faible en 2017126 (13,6 M€ en moyenne soit six jours de fonctionnement), devrait désormais décroître rapidement, à mesure que les travaux vont avancer. Ce mouvement sera contenu en 2018 par le 125 Le financement du chantier était initialement couvert par une subvention d’investissement représentant 70 % des besoins. De son côté, Radio France devait supporter 30 % de ces besoins. Unilatéralement, cette règle de partage n’a pas été respectée par l’entreprise. Le financement a été couvert à 100 % par la subvention de l’État, soulageant d’autant le résultat de Radio France. 126 La trésorerie de Radio France a pourtant été améliorée par l’oubli de l’administration fiscale de percevoir 6,9 M€ de taxe foncière et de cotisation foncière des entreprises.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2655,12 +2490,9 @@ En conséquence, la Cour formule ou réitère les recommandations suivantes :
 \5. (Radio France, ministère de la culture) expliciter les objectifs et les modalités de rapprochement entre France Bleu et le réseau régional de France 3.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p141-t279 pages=141 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -2673,7 +2505,6 @@ Réponses
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -2690,7 +2521,6 @@ Nous portons une attention particulière à la trajectoire de transformation né
 Au-delà du bilan des audiences, très satisfaisant et prometteur pour le rôle que peut jouer la radio publique dans son écosystème, vous relevez deux difficultés majeures que sont la maîtrise de la masse salariale et la prolongation du chantier de réhabilitation de la maison de la Radio. Nous partageons ce constat.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2710,7 +2540,6 @@ Je note avec satisfaction que la gouvernance de la société a été nettement r
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Concernant la gestion de la société, je partage l’avis de la Cour sur les avancées réalisées par Radio France en termes d’outils de gestion financière, ainsi que le renforcement du contrôle et de l’audit internes ; il en va de même de ses préoccupations concernant les nombreux chantiers à engager, notamment pour améliorer le suivi de la trésorerie, mais également pour déployer des outils de gestion des ressources humaines (recommandation n° 2).
 
@@ -2725,7 +2554,6 @@ S’agissant plus précisément de l'adaptation des métiers aux transformations
 S’agissant du temps de travail, évoqué par la Cour comme un des leviers de maîtrise de la dynamique de la masse salariale, et donc de l’équilibre financier de l’entreprise, il faut noter que d’autres paramètres peuvent contribuer à la modération des charges de personnels : politique salariale, nombre d’ETP, etc. Il appartient à l’entreprise de déterminer, sur la base d'un dialogue social constructif, le meilleur équilibre entre ces différents paramètres afin de remplir ses missions tout en respectant sa trajectoire pluriannuelle de masse salariale.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2745,7 +2573,6 @@ Enfin, la Cour formule des recommandations sur la conduite du chantier de la Mai
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 M. Weiss a été à nouveau missionné par l’État en juillet 2018 et s’est vu confier le suivi de la bonne application de ses recommandations et un rôle d’alerte sur tout nouveau risque de dérapage du chantier en termes de coûts et de délais.
 
@@ -2758,7 +2585,6 @@ En avril 2015, le Rapport thématique sur les comptes et la gestion de Radio Fra
 À l’issue du contrôle de suivi notifié en avril 2018 et qui fait l’objet d’une insertion au sein du rapport public 2019, la Cour formule 5 recommandations. Elle donne ainsi acte à l’entreprise des efforts entrepris et des résultats obtenus en moins de trois ans dans de nombreux domaines.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2776,7 +2602,6 @@ La transition numérique, au cœur de la stratégie de Radio France pour les ann
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### La gestion
 
@@ -2789,7 +2614,6 @@ Concernant les frais de mission, de déplacement et de réception, Radio France 
 Dans sa recommandation n° 2, la Cour invite Radio France à moderniser son système d’information ressources humaines. Il faut rappeler que la mise en œuvre d’un nouveau SI Finances, également recommandée par la Cour dans son rapport de 2015, avait été jugée prioritaire, en raison de l’obsolescence du précédent outil, afin de sécuriser la situation financière et comptable de l’entreprise. Le nouveau SI Finances étant désormais opérationnel, Radio France considère que le déploiement d’un nouvel SIRH est une priorité dans le pilotage de l’entreprise et souhaite s’assurer que l’ensemble des besoins de suivi RH sont couverts par le projet actuellement en cours.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2813,7 +2637,6 @@ En ce qui concerne la grille des emplois, la Cour rappelle les évolutions intro
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### L’organisation
 
@@ -2822,7 +2645,6 @@ Après avoir énuméré certaines des nombreuses réorganisations de périmètre
 Le constat de la Cour sur les formations musicales appelle de la part de l’entreprise plusieurs précisions. La loi de 1986 assigne à Radio France la mission de valoriser le patrimoine et la création artistique, notamment grâce aux formations musicales dont elle assure la gestion et le développement. Pour répondre à ces missions, l’entreprise a prévu de déployer une stratégie de diffusion multicanale, intégrant sa nouvelle salle de concerts, le soutien à la programmation des principaux évènements parisiens, la collaboration avec l’audiovisuel public mais également son extension numérique par la création d’une salle de musique virtuelle sur le site de France Musique en accès libre et gratuit et les tournées de ses formations en région. Afin de pouvoir assumer ce développement et l’ensemble de ces missions, Radio France a entrepris un certain nombre de réformes préconisées par la mission Gemacher (2015). Ainsi, tout en assumant une diminution des effectifs, comme l’a noté la Cour, ce qui reste un exercice délicat dans la mesure où il est indispensable de préserver l’équilibre des pupitres au sein de chaque formation, la hausse de productivité des orchestres a permis d’augmenter l’offre de concerts de 44%. Le développement des activités le weekend en direction de publics familiaux a permis de rajeunir de cinq ans le public fréquentant les concerts de la maison de la radio. Les recettes de billetterie ont augmenté sur la période de 52 %, montrant l’intérêt du public pour les concerts proposés qui soutiennent la création et l’interprétation du grand patrimoine français. Enfin, la volonté de l’entreprise de développer ses missions pédagogiques dans le domaine musical, avec notamment l’application Vox visant à faciliter l’apprentissage et l’enseignement du chant, doit également être rappelée.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2838,7 +2660,6 @@ Radio France a diligenté deux audits externes, le premier en 2016 sur le proces
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Par ailleurs, la Cour indique qu’il serait utile de conditionner le versement des subventions d’investissement par l’État au strict avancement réel des travaux. L’avancée réelle des travaux est d’ores et déjà prise en compte par l’État, puisque le versement de subventions d’investissement a été réduit en 2018 et 2019 et que le versement de la deuxième partie de la dotation en capital a été différé à deux reprises, et ce afin de rester au plus près des besoins de l’entreprise. Aller au-delà paraît peu compatible avec le fonctionnement du chantier qui nécessite le paiement d’acomptes réguliers aux entreprises, les mises en service n’intervenant qu’à chaque fin de phase. Ce positionnement affaiblirait encore la trésorerie de l’entreprise, que la Cour juge déjà préoccupante.
 
@@ -2853,7 +2674,6 @@ Concernant les ressources propres développées par l’entreprise, et notamment
 Radio France s’est engagé dans une démarche volontariste de réduction de son déficit. Le résultat est ainsi passé de – 16 millions d’euros en 2015 à une prévision d’exécution 2018 proche de l’équilibre. Cet effort a été conduit tout en assurant le financement des surcoûts conséquents liés à la nouvelle offre franceinfo, et en assurant le développement du numérique. Cet effort résulte également d’une maîtrise accrue des effectifs CDI et CDD, dans un contexte de non remplacement d’un départ à la retraite sur deux.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 RADIO FRANCE : DES AUDIENCES EN PROGRÈS, DES BLOCAGES PERSISTANTS,UNE SITUATION FINANCIÈRE TOUJOURS FRAGILE
 
@@ -2864,7 +2684,6 @@ La trésorerie de Radio France s’est améliorée au cours des trois dernières
 Radio France est pleinement engagée dans une stratégie volontariste de transformation numérique, dans le cadre d’une trajectoire financière exigeante de diminution de 20 millions d’euros à l’horizon 2022 de la contribution à l’audiovisuel public qui lui sera attribuée.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 4 La politique salariale à EDF SA :
 
@@ -2882,7 +2701,6 @@ Dans son insertion au rapport public annuel de 2013 relative aux rémunérations
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La Cour avait recommandé de mettre à plat ces avantages afin de les rendre compatibles avec les exigences d’une maîtrise plus rigoureuse de la masse salariale. Elle avait aussi invité l’entreprise à poursuivre l’effort de modernisation de sa gestion des ressources humaines en renforçant notamment les éléments de rémunération variable à la performance.
 
@@ -2899,7 +2717,6 @@ La progression des dépenses de personnel a été moins importante que sur la p�
 Entre 2007 et 2011, les dépenses de personnel d’EDF SA ont augmenté de 1 084 M€ (+ 5,7 % par an en moyenne). Si cette progression s’est ralentie entre 2011 et 2017 (+ 2,3 % par an en moyenne), l’évolution n’a pas été uniforme sur la période. En effet, jusqu’en 2015, les dépenses
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -2919,7 +2736,6 @@ L’effondrement des recrutements (passés de 4 000 par an en moyenne entre 2012
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### B - Un système rigide qui favorise le maintien de rémunérations élevées
 
@@ -2944,7 +2760,6 @@ La rémunération des personnels repose sur un salaire de base131, commun à tou
 [^130]: 130 Article L.161-1 du code de l’énergie. 131 Le salaire national de base (SNB) est de 505,23 € depuis le 1er janvier 2019.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -2974,7 +2789,6 @@ Le marché de l’électricité a connu, depuis le 1er janvier 2016, une étape 
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La situation financière du groupe s’en ressent : après une
 
@@ -2988,10 +2802,8 @@ L’entreprise a mis en place des mesures de redressement à partir de 2016. Ell
 
 Les rémunérations mensuelles brutes134 moyennes sont de 4 908 € en 2017. L’augmentation est marquée pour les cadres, notamment à partir de 2016, sous l’effet des mesures salariales accordées dans le cadre du passage au forfait jours (voir infra).
 
-###### Tableau n° 1 : rémunération mensuelle brute moyenne
-
 <!-- tableau id=p160-t507 pages=160 -->
-Tableau n° 1 : rémunération mensuelle brute moyenne
+- **Titre** : Tableau n° 1 : rémunération mensuelle brute moyenne
 
 | En euros | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2999,16 +2811,15 @@ Tableau n° 1 : rémunération mensuelle brute moyenne
 | Maîtrise | 3 584 | 3 559 | 3 574 | 3 570 | 3 618 | 3 693 |
 | Exécution | 2 156 | 2 122 | 2 147 | 2 180 | 2 232 | 2 335 |
 | Total | 4 472 | 4 479 | 4 529 | 4 553 | 4 761 | 4 908 |
-<!-- /tableau -->
 
-Source : bilan social
+- **Source** : bilan social
+<!-- /tableau -->
 
 Il ressort d’études comparatives réalisées par le cabinet Deloitte que les rémunérations totales à EDF se situent en moyenne 8 % au-dessus de la médiane des rémunérations totales d’entreprises du secteur de l’énergie pour les non cadres et 10 % pour les cadres (hors cadres dirigeants).
 
 [^134]: 134 Les rémunérations mensuelles moyennes comprennent le salaire de base, les différentes primes et indemnités versées aux salariés ainsi que les aides familiales.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -3034,12 +2845,9 @@ Entre 2012 et 2017, l’évolution de la rémunération moyenne des personnes en
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-###### Tableau n° 2 : évolution de la rémunération moyenne des personnes en place (RMPP), en %
 
 <!-- tableau id=p162-t210 pages=162 -->
-Tableau n° 2 : évolution de la rémunération moyenne des personnes en place (RMPP), en %
+- **Titre** : Tableau n° 2 : évolution de la rémunération moyenne des personnes en place (RMPP), en %
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3052,9 +2860,9 @@ Tableau n° 2 : évolution de la rémunération moyenne des personnes en place (
 | Total | 3,95 | 2,95 | 2,80 | 2,70 | 4,15 | 2,67 |
 | Inflation | 2,00 | 0,90 | 0,50 | 0,00 | 0,20 | 1,00 |
 | Total RMPP retraité de l’inflation | 1,95 | 2,05 | 2,30 | 2,70 | 3,95 | 1,67 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données EDF et INSEE (inflation)
+- **Source** : Cour des comptes d’après les données EDF et INSEE (inflation)
+<!-- /tableau -->
 
 L’évolution de la RMPP témoigne globalement d’un effort de maîtrise, que la comparaison avec l’inflation, en forte chute sur la période, conduit néanmoins à relativiser. À l’exception de 2017, l’évolution de la RMPP, inflation déduite, est sur la période analysée aussi dynamique qu’au cours de la période précédente. Or, 1 % de hausse de mesures salariales équivaut à 55 M€ de dépenses de personnel en plus (hors cotisations sociales).
 
@@ -3065,7 +2873,6 @@ L’accord d’entreprise du 22 février 2016 a substitué au dispositif existan
 [^135]: 135 Les modifications de grille résultent de la mise en œuvre des mesures d’accompagnement mises en place suite à la réforme des retraites de 2008. Ces mesures ont permis des revalorisations salariales en 2012, 2014 et 2016. 136 Avancements au choix et promotions. 137 Le forfait jours permet de déroger à la durée hebdomadaire du travail applicable dans l’entreprise, en fixant notamment un nombre de jours travaillés dans l’année. À EDF, le forfait de référence a été fixé à 209 jours.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -3101,7 +2908,6 @@ L’entreprise estime également que la réforme permettra une augmentation de l
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 3 - Une rémunération de la performance individuelle qui reste insuffisante
 
@@ -3124,7 +2930,6 @@ Néanmoins, leur part dans les rémunérations globales des salariés statutaire
 Source : Cour des comptes, d’après données EDF
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -3148,7 +2953,6 @@ Les salariés d’EDF ont accès à un dispositif d’intéressement qui repose 
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Graphique n° 3 : évolution du montant moyen des primes d’intéressement
 
@@ -3165,7 +2969,6 @@ L’ensemble de ces rémunérations représentent un montant total de 681 M€ e
 Aucune réforme significative n’est intervenue pour mesurer l’efficacité des dispositifs existants, les simplifier et limiter le coût de ces rémunérations qui relèvent, par ailleurs, autant du complément de salaire que de la compensation de réelles sujétions.
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -3193,7 +2996,6 @@ Cet avantage se caractérise par les éléments suivants :
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’avantage est ouvert pour la résidence principale comme pour les autres résidences (résidences secondaires, voire résidences à caractère occasionnel). Il s’applique de façon déplafonnée sans prendre en compte le niveau effectif de la consommation d’électricité.
 
@@ -3216,7 +3018,6 @@ Après application des clés de calcul conventionnelles au sein de la branche et
 L’avantage en nature pèse aussi dans les engagements de l’entreprise en faveur des retraités et futurs retraités. Les engagements correspondant à l’avantage énergie représentaient ainsi 2,95 Md€ au 31 décembre 2017.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -3240,7 +3041,6 @@ L’âge minimal de départ pour les « sédentaires »144 atteindra 62 ans en 2
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Demeurent cependant certaines spécificités. Les agents d’EDF conservent la possibilité de partir de manière anticipée à la retraite, et ce jusqu’à cinq ans avant l’âge de départ des « sédentaires », à condition d’avoir accumulé 17 années de services actifs. La retraite est par ailleurs calculée, comme pour la fonction publique, à un taux de 75 % s’appliquant à la moyenne des six derniers mois de salaire, treizième mois inclus mais primes exclues.
 
@@ -3259,7 +3059,6 @@ Un accord de branche du 15 décembre 2017 a contribué à moderniser la politiqu
 Néanmoins, si les modalités d’octroi reflètent mieux les réalités familiales actuelles, le niveau de ces avantages n’a que peu évolué. Ainsi, les primes pour évènements familiaux restent très élevées : un mois de 145 Selon le ministère de la transition écologique et solidaire, cette contribution représenterait, « pour un ménage moyen de l’ordre de 2 % de sa facture d’électricité (de 8 € à 30 € TTC / an selon la puissance souscrite) ». 146 Ces provisions permettent de couvrir les charges qui résulteront de la déconstruction des centrales nucléaires dont l’arrêt aura été prononcé et de la mise au rebut du combustible partiellement consommé à l’arrêt définitif du réacteur (dernier cœur).
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -3287,7 +3086,6 @@ Au total, les avantages liés au logement représentent pour EDF une charge de 2
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3310,12 +3108,9 @@ Insérée désormais pleinement dans un environnement concurrentiel et confront�
 \5. adapter le dimensionnement du parc de logements pour répondre exclusivement aux besoins des salariés soumis à des contraintes de fonctions.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p173-t263 pages=173 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -3330,7 +3125,6 @@ Réponses
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DU MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
@@ -3349,7 +3143,6 @@ Telles sont les observations dont je tenais à vous faire part sur les points du
 Comme l’agence des participations de l’État (APE) a déjà eu l’occasion de le souligner dans sa réponse du 5 octobre dernier au relevé d’observations provisoires de la Cour des comptes relatif à la masse salariale du groupe EDF, j’approuve l’appréciation générale de la Cour des comptes sur la nécessité d’approfondir et de sécuriser dans la durée les efforts entrepris par EDF au cours des dernières années en termes de maîtrise de sa masse salariale.
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -3371,7 +3164,6 @@ Enfin, plusieurs observations de la Cour appellent le commentaire suivant :
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 <!-- tableau id=p176-t154 pages=176 -->
 |  |
@@ -3397,7 +3189,6 @@ Ce rapport appelle de ma part trois observations principales.
 - a maintenu en France une qualité de service et un niveau de prix de l'électricité, qui supportent très avantageusement la comparaison avec ceux enregistrés dans les autres pays développés.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA POLITIQUE SALARIALE À EDF SA : DES RÉFORMES DE FOND QUI RESTENT À ENGAGER
 
@@ -3412,7 +3203,6 @@ EDF poursuivra résolument les adaptations nécessaires de son pacte social. Cet
 Je puis vous assurer que notre détermination et notre engagement sont à la hauteur du message de la Cour des Comptes.
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 5 Les transports en commun toulousains :
 
@@ -3428,7 +3218,6 @@ En 2013151, la Cour avait souligné les insuffisances de la politique de mobilit
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 coordination insuffisante des politiques d’aménagement et de transport et l’inadaptation des statuts. Elle avait également souligné le poids des contraintes financières sur les investissements à venir.
 
@@ -3451,7 +3240,6 @@ Le réseau de transport en commun, exploité par Tisséo Voyageurs, s’articule
 - deux lignes de tramway : la ligne T1 desservant la banlieue nord-ouest, mise en service en décembre 2010 ; la ligne T2 (Envol), reprenant en partie la ligne T1, mise en service en 2015 et qui dessert l’aéroport de Toulouse.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3467,7 +3255,6 @@ En choisissant en 2017 de construire une troisième ligne de métro, Tisséo Col
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### A - Le choix de la troisième ligne de métro
 
@@ -3484,7 +3271,6 @@ Ce projet « mobilités » a pour ambition la desserte des principaux bassins d�
 [^152]: 152 Le PDU 2012 a, en outre, permis d’étendre le réseau de tramway (ligne T2 « Envol » qui dessert l’aéroport) et de mener à bien les études portant sur le doublement de la ligne A du métro, dont les travaux sont en cours (2017-2019). 153 Auquel est venu se substituer un projet de connexion de la ligne B du métro avec cette future troisième ligne de métro TAE.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3502,7 +3288,6 @@ Le projet « mobilités », en particulier la ligne TAE, a été conçu comme un
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Un périmètre des transports urbains étendu
 
@@ -3517,7 +3302,6 @@ Source : CRC Occitanie Lecture : le périmètre des transports urbains inclut l�
 Ce périmètre concerne ainsi les trois quarts de la population de l’aire urbaine et 22 % de sa superficie, soit un niveau élevé de couverture par rapport aux principaux réseaux urbains de province.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3541,7 +3325,6 @@ Cette question n’est pas sans lien avec l’amélioration de la desserte de la
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Elle n’est pas non plus sans lien avec l’insuffisante coordination à l’échelle urbaine de l’offre ferroviaire : à de rares exceptions près, la région et la métropole n’ont pas su dynamiser la desserte ferroviaire de Toulouse et sa grande banlieue, ce qui pénalise les déplacements domicile-travail en deuxième couronne. Selon la région, il conviendrait d’expérimenter, à l’échelle de l’aire urbaine toulousaine, un nouveau modèle de gouvernance inspiré par celui en vigueur en Île-de-France.
 
@@ -3556,7 +3339,6 @@ Le financement de ce projet « mobilités », qui s’établit à 3,864 Md€156
 [^155]: 155 Avis du 2 mars 2017. 156 Le montant total du PDU est de 4,5 Md€, dont 3,86 Md€ à la charge de Tisséo Collectivités.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3578,7 +3360,6 @@ Le plan de financement prévisionnel fait appel à deux autres ressources. Il s�
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Tel qu’il se présente, ce plan de financement prévisionnel n’est pas dénué de risques. Il doit être stabilisé.
 
@@ -3593,7 +3374,6 @@ En dépit de l’adoption en 2018 de procédures d’allotissement plus conforme
 Si le plan de financement de la troisième ligne de métro reste à finaliser, nul doute qu’il aura une incidence majeure sur les finances des collectivités membres de Tisséo Collectivités. En maîtrisant les coûts d’exploitation du réseau, le syndicat éviterait à ses membres d’avoir, en sus, à accroître le montant de leur participation pour équilibrer les comptes de Tisséo Voyageurs.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3617,23 +3397,20 @@ De 2012 à 2016, la contribution de Tisséo Collectivités à l’exploitation d
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Le réseau toulousain souffre également d’une insuffisance de recettes : comparé avec les quatre autres principaux réseaux de province pour l’exercice 2014, il génère la plus faible recette commerciale par déplacement.
 
-###### Tableau n° 2 : recettes commerciales par déplacement des principaux réseaux de transport urbains français162
-
 <!-- tableau id=p190-t309 pages=190 -->
-Tableau n° 2 : recettes commerciales par déplacement des principaux réseaux de transport urbains français162
+- **Titre** : Tableau n° 2 : recettes commerciales par déplacement des principaux réseaux de transport urbains français162
 
 |  | Lyon | Marseille | Lille | Nice | Toulouse |
 | --- | --- | --- | --- | --- | --- |
 | Recettes commerciales (k€) | 198 230 | 111 449 | 86 110 | 42 863 | 73 723 |
 | Déplacements (en milliers) | 273 848 | 103 853 | 128 113 | 53 154 | 123 858 |
 | Recette moyenne par déplacement | 0,72 € | 1,07 € | 0,67 € | 0,81 € | 0,60 € |
-<!-- /tableau -->
 
-Source : CEREMA, 2014
+- **Source** : CEREMA, 2014
+<!-- /tableau -->
 
 Cette situation trouve sa cause dans la politique de gratuité et le niveau élevé du taux de fraude. Sur le premier point, la Cour avait relevé en 2013 que près d’un voyageur sur trois n’avait pas à acquitter un titre de transport, en bénéficiant d’une gratuité totale. Des catégories de voyageurs très larges (jeunes, personnes âgées) ont continué à bénéficier de ces avantages, sans considération de leurs revenus, avec un taux de gratuité totale et non compensée qui s’établissait à 27 % en 2016. En juillet 2017, un nouveau système de tarification intégrant une approche par niveau de ressources a été mis en œuvre. L’augmentation annuelle moyenne globale des tarifs de 3 % prévue au contrat devrait se poursuivre jusqu’en 2030163.
 
@@ -3642,7 +3419,6 @@ Par ailleurs, Tisséo Voyageurs estime que la fraude concernait en 2016 plus de 
 [^162]: 162 Le ratio de recette moyenne par déplacement a depuis évolué favorablement à Toulouse puisqu’il s’élève à 0,66 € en 2017. 163 Le titre de transport coûte 1,70 € à Toulouse. Il coûte 1,50 € à Rennes, 1,60 € à Lyon, 1,65 € à Lille et 1,90 € à Paris.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3654,10 +3430,8 @@ Le versement transport164, qui s’élevait à 245 M€ en 2016, constitue la pr
 
 Entre 2012 et 2016, il a représenté en moyenne 99,4 % de la rémunération forfaitaire versée à Tisséo Voyageurs, en charge de l’exploitation du réseau. En 2015, le taux de couverture des charges d’exploitation par le versement transport s’établissait à 95,3 % à Toulouse, contre 71 % en moyenne s’agissant des sept grands réseaux de transports urbains de province.
 
-###### Tableau n° 3 : part du versement transport dans le financement des grands réseaux de transports urbains de province en 2015
-
 <!-- tableau id=p191-t390 pages=191 -->
-Tableau n° 3 : part du versement transport dans le financement des grands réseaux de transports urbains de province en 2015
+- **Titre** : Tableau n° 3 : part du versement transport dans le financement des grands réseaux de transports urbains de province en 2015
 
 |  | Versement transport (en M€) | Progression du VT 2015/2009 | Charges de l'exploitant (en M€) | VT / charges de l'exploitant | Produit de VT par habitant du RT-AOM (en €) |
 | --- | --- | --- | --- | --- | --- |
@@ -3669,9 +3443,9 @@ Tableau n° 3 : part du versement transport dans le financement des grands rése
 | Rennes | 102,2 | 27,6 % | 113,8 | 89,8 % | 116,26 |
 | Nice | 75,4 | 31,6 % | 142,8 | 52,8 % | 69,38 |
 | Moyenne | 180,7 | 0,3 | 254,6 | 71,0 % | 101,06 |
-<!-- /tableau -->
 
-Source : CRC Occitanie, à partir de l’annuaire statistique (2010-2015) du CEREMA
+- **Source** : CRC Occitanie, à partir de l’annuaire statistique (2010-2015) du CEREMA
+<!-- /tableau -->
 
 Le produit du versement transport a connu une progression de 10,3 % entre 2012 et 2016, à taux inchangé depuis le 1er juin 2011, en dépit de la diminution de l’assiette engendrée par le relèvement du seuil d’assujettissement, passé de 9 à 11 salariés en 2015. Cette croissance est liée au dynamisme de l’activité économique de l’agglomération toulousaine, notamment des entreprises du secteur aéronautique et spatial. Elle a néanmoins été sensiblement inférieure à l’augmentation de la rémunération forfaitaire versée par Tisséo Collectivités à Tisséo Voyageurs en vertu du contrat de service public, passée de 204,4 M€ à 242,5 M€ entre 2012 et 2016, soit une croissance de 18,6 % liée à la dérive des coûts d’exploitation et à la faiblesse persistante des recettes commerciales.
 
@@ -3679,7 +3453,6 @@ Le produit du versement transport a connu une progression de 10,3 % entre 2012 e
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### C - Des modalités de financement problématiques
 
@@ -3690,7 +3463,6 @@ Pour limiter la progression des contributions de ses collectivités membres, Tis
 Le préfet de la Haute-Garonne a continué à accorder cette dérogation tous les ans à partir de 2007. Elle a été a minima injustifiée en 2012, 2013 et 2014, exercices où le montant du résultat a excédé celui de la neutralisation des amortissements. En moyenne, entre 2012 et 2016, le montant du report à nouveau a progressé de 15,6 M€, ce qui ne rendait pas nécessaire une telle neutralisation. La Cour ne peut que recommander l’abandon d’une telle pratique, qui n’est pas mise en œuvre pour les autres grands réseaux de transport. Si elle devait être maintenue, elle ferait courir
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3714,7 +3486,6 @@ Dans ces conditions, le choix de la construction d’une troisième ligne de mé
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La Cour formule les recommandations suivantes :
 
@@ -3737,12 +3508,9 @@ La Cour formule les recommandations suivantes :
 \5. accroître l’efficience de la gestion du réseau Tisséo métro/tram/bus.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p195-t263 pages=195 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -3760,7 +3528,6 @@ Réponses
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE ET DE LA MINISTRE, AUPRÈS DU MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE CHARGÉE DES TRANSPORTS
 
@@ -3773,7 +3540,6 @@ Parmi les recommandations de l’insertion, il est recommandé que l’État sta
 L’amélioration des transports du quotidien constitue une des priorités du Gouvernement et l’État poursuivra son programme de soutien au développement des transports collectifs en site propre. Le volet programmation des investissements du projet de loi d’orientation des mobilités prévoit ainsi une proposition en ce sens. Un quatrième appel à projets devrait ainsi être lancé en 2020 afin d’accompagner les projets des collectivités. Les nouveaux projets toulousains trouveront toute leur place dans ce dispositif. Les engagements financiers de l’État seront connus à l'issue de ce processus de sélection.
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3797,7 +3563,6 @@ Tout en relevant l'intérêt de l’expertise conduite par la Cour, ces recomman
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Nous serons néanmoins particulièrement attentifs quant au devenir de ce projet structurant en matière de mobilités pour Toulouse et son agglomération.
 
@@ -3822,7 +3587,6 @@ Les deux autorités organisatrices ont d’ores et déjà mené de nombreuses ac
 De son côté, la Région a développé les services et financé la modernisation des infrastructures, en investissant près de 2 Md€ dans les transports ferroviaires depuis leur régionalisation, dans l’acquisition de
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3848,7 +3612,6 @@ Le ferroviaire constitue très probablement une opportunité pour décongestionn
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 toulousaine en complémentarité des études portant sur les autres modes de transport : modes doux, routiers et co-voiturage.
 
@@ -3869,7 +3632,6 @@ L’actualisation en 2014 des données démographiques, économiques, sociétale
 La 3ème ligne n’est donc pas un pari sur l’avenir mais une nécessité pour que l’agglomération toulousaine ne tombe pas dans l’asphyxie générale, avec toutes les conséquences en termes de perte d’attractivité économique (aux conséquences dommageables à l’échelle locale, régionale et nationale) et de dégradation de la qualité de cadre de vie.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3897,7 +3659,6 @@ Est sont en cours. L’horizon cible est 2020. Elle assurera un maillage global 
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’enjeu de desserte de ces territoires économiques est dans la cible de Tisséo Collectivités, en réponse à l’objectif affiché dans le Projet Mobilités d’amélioration de la desserte et de l’accessibilité aux zones d’emplois.
 
@@ -3920,7 +3681,6 @@ En conclusion, Tisséo Collectivités estime que le développement de Linéo tie
 Tisséo Collectivités rappelle que le Projet Mobilités a reçu un avis favorable à l’unanimité des 5 membres de la Commission d’Enquête Publique
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3942,7 +3702,6 @@ Plus précisément, l’estimation des coûts a été établie en intégrant une
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Elle apparaît donc suffisante à ce stade d’étude du projet, et sera consolidée au fur et à mesure des études techniques d’une part, et d’autre part, en prenant en compte les conclusions de l’enquête publique.
 
@@ -3969,7 +3728,6 @@ Depuis 2015, la part du versement transport dans le financement du réseau a év
 Le réseau toulousain est donc le seul grand réseau français de province à couvrir intégralement ses charges d’exploitation par le produit
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -3999,7 +3757,6 @@ Dans cette perspective, Tisséo Collectivités rejoint l’analyse de la chambre
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### S’agissant de la neutralisation partielle des dotations aux amortissements
 
@@ -4024,7 +3781,6 @@ Les deux autorités organisatrices ont d’ores et déjà mené de nombreuses ac
 De son côté, la Région a développé les services et financé la modernisation des infrastructures, en investissant près de 2 milliards d’Euros dans les transports ferroviaires depuis leur régionalisation, dans l’acquisition de rames, l’aménagement de 65 pôles d’échange, la rénovation de plus de 130 gares régionales et surtout le renouvellement de 500 km de lignes ferroviaires régionales sur l’ancien périmètre de
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -4046,7 +3802,6 @@ Par ailleurs, cette coordination pourrait être renforcée par la réflexion com
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 À Tisséo Collectivités
 
@@ -4073,7 +3828,6 @@ Au-delà et en conclusion, Tisséo Collectivités a mis en place un dispositif g
 Ce dispositif pourra être renforcé par les futures dispositions nationales en faveur des mobilités dont la loi d’orientation des mobilités.
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES TRANSPORTS EN COMMUN TOULOUSAINS : LE PARI D’UNE TROISIÈME LIGNE DE MÉTRO
 
@@ -4098,7 +3852,6 @@ L’ensemble des actions engagées avec force et détermination, ont conduit Tis
 Cette tendance témoigne ainsi d’une efficience de la gestion du réseau Tisséo Métro/Tram/Bus en nette amélioration. Les perspectives 2018 confirmant cette évolution.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 6 Les urgences hospitalières : des services toujours trop sollicités
 
@@ -4114,7 +3867,6 @@ Dans ce contexte, la Cour appelait à une redéfinition du rôle des services d�
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 À la suite d’une nouvelle enquête sur ce sujet, la Cour constate que les améliorations organisationnelles mises en œuvre depuis 2014 à l’hôpital n’ont pas porté tous leurs effets, faute d’un partage des tâches avec la ville permettant de réaliser un véritable virage ambulatoire167. Malgré des avancées en termes de recueil des données et d’organisation des services, les urgences demeurent trop sollicitées, entraînant de fréquentes situations de tension dans les établissements (I). La tarification est demeurée complexe et peu propice à un report des prises en charge hospitalières vers une médecine de ville insuffisamment outillée pour les accueillir (II). Désengorger les urgences nécessite de développer les alternatives aux urgences hospitalières en ville, de réorganiser les services d’urgence à l’hôpital et de réformer leurs modalités de financement (III).
 
@@ -4131,7 +3883,6 @@ L’activité des services d’urgence a continué à croître depuis la derniè
 [^167]: 167 Sur cette thématique, voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2018, chapitre V. Le virage ambulatoire du système de santé : de nouvelles transformations à engager, en ville comme à l’hôpital, p. 169-202, La Documentation française, disponible sur www.ccomptes.fr. 168 Le rapport de la Cour de 2014 s’appuyait sur les dernières données disponibles, celles de 2012 ou 2013 selon les indicateurs.
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4153,7 +3904,6 @@ Les temps de passage sont enfin souvent longs en CHU (durée d’attente médian
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - Une fréquentation qui recouvre une part importante de passages évitables
 
@@ -4166,7 +3916,6 @@ Source : OCDE. (*Remarque : l’OCDE attire l’attention sur les précautions �
 En 2014, la Cour constatait que la méconnaissance des caractéristiques des patients recourant aux urgences rendait difficile la détermination de la part d’entre eux qui pourrait être pris en charge en médecine de ville. Elle recommandait dès lors de mesurer et d’analyser 171 Berchet, C. (2015), “Emergency Care Services: Trends, Drivers and Interventions to Manage the Demand”, OECD. Health Working Papers, No. 83, OECD, Paris.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4182,7 +3931,6 @@ En se fondant sur la classification clinique des malades aux urgences (CCMU), re
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### B - Des avancées notables en termes de recueil de données et d’organisation
 
@@ -4203,7 +3951,6 @@ Certains établissements expérimentent enfin des dispositifs associant in situ 
 [^175]: 175 Certains services, à forte activité, se sont également dotés d’un médecin d’accueil et d’orientation (MAO). 176 Les patients relevant d’une consultation simple ou de la petite traumatologie sont adressés dans ce type de circuit une fois le tri effectué par l’IAO. Un médecin senior dédié prend en charge la file active de ces patients, indépendante des cas plus sévères qui mobilisent davantage de ressources médicales et paramédicales.
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4227,7 +3974,6 @@ Au 31 décembre 2016, environ 9 500 médecins travaillaient au sein de services 
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Dans ce contexte, le centre national de gestion (CNG) des praticiens hospitaliers et des personnels de direction de la fonction publique hospitalière et les Agences régionales de santé (ARS) font état de nombreux postes vacants ou occupés par des personnels à statut précaire. Les données transmises par le CNG au 1er janvier 2017 font apparaître un taux de vacance statutaire des praticiens hospitaliers (PH) exerçant en médecine d’urgence de 25 % pour les PH à temps plein et 45 % pour les PH à temps partiel.
 
@@ -4242,7 +3988,6 @@ Par ailleurs, la rémunération des praticiens, que le ministère tente de plafo
 [^178]: 178 Sur le fondement de l’article L. 6146-3 du code de santé publique modifié par cette loi, le décret n° 2017-1605 du 24 novembre 2017 relatif au travail temporaire des praticiens intérimaires dans les établissements publics de santé et l’arrêté du 24 novembre 2017 fixant le montant du plafond des dépenses engagées par un établissement public de santé au titre d’une mission de travail temporaire encadrent désormais les termes des contrats signés par les établissements publics de santé avec les agences d’intérim.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4266,7 +4011,6 @@ En 2016, les dépenses liées aux passages dans les services d’urgence se sont
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Le financement des structures d’urgence
 
@@ -4283,7 +4027,6 @@ En 2016, le coût moyen pour l’assurance maladie, quel que soit le degré de g
 La Cour indiquait en 2014 que ce dispositif tarifaire complexe incitait à l’activité au lieu d’encourager les efforts de régulation. Peu d’évolutions sont intervenues depuis lors. Le financement des structures d’urgence reste fondé sur la perception pour chaque passage d’un forfait « accueil et traitement des urgences » (ATU) et un forfait d’accueil des urgences (FAU) par établissement, soit respectivement 339 M€ et 1 173 M€ de dépenses pour l’assurance maladie en 2016. Les hospitalisations en UHCD (au sein du service des urgences) ont quant à elles engendré cette même année 614 M€ de dépenses remboursables par l’assurance maladie (part complémentaire comprise). Enfin, les services d’urgence facturent, à l’Assurance maladie, des consultations externes 183 Total ATU + FAU + ACE + AC divisé par nombre de passages. 184 Journée : ATU + FAU moyen par acte + consultation. Nuit : même chose qu’en journée + majoration de nuit. Week-end : même chose qu’en journée + majoration de week-end. Les coûts assurance maladie hors financements correspondent à l’aide à la contractualisation (qui représente 1,8% du coût moyen, soit 2,6 € par passage). 185 Et respectivement de 81 €, 116 € et 100 € dans le secteur privé à but lucratif (la différence tenant à une valeur moindre du FAU dans le secteur privé).
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4303,7 +4046,6 @@ En complément de consultations déjà assurées dans ses locaux par des médeci
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### B - Une offre de soins non programmés toujours insuffisante du côté de la médecine de ville
 
@@ -4314,7 +4056,6 @@ Les expériences les plus abouties sont celles qui associent sur un même lieu u
 186 Une maison médicale de garde (MMG) est un lieu fixe proposant des consultations de médecine générale non programmées, fonctionnant uniquement aux heures de la permanence des soins. En 2015, le Conseil national de l’Ordre recensait 443 points fixes identifiés par le cahier des charges régional de la PDSA, incluant principalement les maisons médicales de garde (MMG), mais également des centres de consultations (gérés par des associations type SOS Médecins). 187 De 20h à 8h ainsi que les dimanches et jours fériés de 8h à 20h. 188 Rapport d'information de Mmes Laurence COHEN, Catherine GÉNISSON et M. René-Paul SAVARY, fait au nom de la commission des affaires sociales du Sénat, La situation des urgences hospitalières, en liaison avec l'organisation de la permanence des soins, juillet 2017. 189 À titre d’exemple, à Paris, les 7 maisons médicales de garde assurent 20 000 consultations par an, le nombre de passages aux urgences dans les établissements intra-muros étant de 950 000. 190 Une maison de santé pluridisciplinaire est une personne morale constituée entre des professionnels médicaux, auxiliaires médicaux ou pharmaciens. Ils assurent des soins de premier recours et peuvent participer à des actions de santé publique, de prévention, d'éducation pour la santé et à des actions sociales dans le cadre du projet de santé qu'ils élaborent, transmis pour information à l'agence régionale de santé. Il en existe près de 900 à ce jour. 191 L’accord conventionnel interprofessionnel (2017) signé par l’union nationale des caisses d’assurance maladie (UNCAM) et les organisations représentatives des principaux professionnels de santé prévoit une rémunération conventionnelle, basée sur l’atteinte d’indicateurs, parmi lesquels l’organisation de plages de soins non programmés.
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4334,7 +4075,6 @@ La mise en place d’un numéro national spécifiquement consacré à la PDSA, l
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### III - Accélérer les réformes pour favoriser la variété des réponses aux soins urgents sur les territoires
 
@@ -4357,7 +4097,6 @@ La mission d’organisation de l’accès aux soins urgents confiée aux ARS ne 
 À cette fin, les comités techniques régionaux des urgences (CTRU), institués au demeurant en vue d’un objet partiel (suivre la réforme du temps de travail dans les services d’urgence), devraient laisser place à de 193 Article 43 de la loi de financement de la sécurité sociale pour 2019.
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4375,7 +4114,6 @@ Lorsque la remise en cause de l’autorisation d’activité du service d’urge
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - Développer la prise en charge des soins non programmés en ville
 
@@ -4388,7 +4126,6 @@ Pour répondre à des situations nécessitant davantage d’examens et pour la p
 [^195]: 195 Convention médicale du 26 août 2016. 196 Des mesures ont été prises dans le cadre de la dernière convention médicale du 26 août 2016, avec la mise en place de différentes majorations en cas de prise en charge non programmée : une revalorisation de la « visite longue » a également été mise en place en novembre 2017. 197 Définis dans la plupart des pays comme des structures de soins sans rendez-vous, dotées d’un petit plateau technique et exclusivement consacrées à la prise en charge de consultations médicales et de petite chirurgie.
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4412,7 +4149,6 @@ Ce mode d’organisation a des effets favorables198 : le nombre de patients pris
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 #### B - Réorganiser les prises en charge hospitalières
 
@@ -4429,7 +4165,6 @@ Quand l’hospitalisation s’avère nécessaire, la mise en place de filières 
 [^199]: 199 Définis, selon les études, par au minimum trois passages dans l’année, le plus souvent quatre, et dans certaines études même davantage. 200 Le dossier de liaison d'urgence ou DLU est un document écrit, mis à jour régulièrement, qui permet de porter les informations nécessaires à la connaissance du médecin intervenant en urgence pour les personnes âgées hébergées en EHPAD. 201 Les filières gériatriques ont été mises en place par la circulaire n° DHOS/O2/2007/117 du 28 mars 2007 qui définit les modalités d’organisation de la prise en charge des personnes âgées polypathologiques. 202 Sans passer par les urgences, généralement à la suite d’un accord entre le médecin traitant ou le médecin coordonnateur et le médecin hospitalier du service MCO.
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4455,7 +4190,6 @@ Les services d’urgence constituent un cadre favorable à la mise en place de d
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 3 - Réformer la tarification pour en faire un levier de rééquilibrage entre l’hôpital et la ville
 
@@ -4470,7 +4204,6 @@ Dans le cadre des réflexions menées actuellement au niveau national sur le fin
 [^203]: 203 Décrets n° 2018-629 du 18 juillet 2018 relatif à l'exercice infirmier en pratique avancée et n° 2018-633 du 18 juillet 2018 relatif au diplôme d'État d'infirmier en pratique avancée. 204 Il est pour le moment limité à trois domaines : les pathologies chroniques stabilisées et les polypathologies courantes en soins primaires ; l’oncologie et l’hémato-oncologie ; la maladie rénale chronique, la dialyse, la transplantation rénale. 205 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2014, chapitre XII Les urgences hospitalières : une fréquentation croissante, une articulation avec la médecine de ville à repenser, p. 349-378, La Documentation française, disponible sur www.ccomptes.fr. 206 La mission de réflexion sur le mode de financement et la régulation du système de santé animée par le directeur de la DREES (Jean-Marc Aubert) doit continuer ses travaux à partir des orientations qu’elle a tracées dans le rapport joint au plan « Ma santé 2022 » présenté à la mi-septembre 2018.
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4492,7 +4225,6 @@ Au terme de cette enquête, la Cour formule les recommandations suivantes pour l
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 \3. (SGMAS, DGOS et DGCS) développer des filières d’admission directe pour les personnes âgées, que ce soit en MCO ou en SSR (recommandation nouvelle) ;
 
@@ -4503,12 +4235,9 @@ Au terme de cette enquête, la Cour formule les recommandations suivantes pour l
 \6. (DGOS) établir une liste de délégations d’actes en faveur des infirmières diplômées d’État dans les services d’urgence et en définir les modalités de mise en œuvre avec les sociétés savantes concernées (recommandation nouvelle).
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p233-t263 pages=233 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -4519,7 +4248,6 @@ Réponses
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -4538,7 +4266,6 @@ Au regard des problématiques d'accessibilité géographique à certaines offres
 L’organisation de la réponse aux soins non programmés pourra ainsi s'appuyer sur le réseau des hôpitaux de proximité, au nombre de 500 à 600 d'ici 2022. En effet, ceux-ci assureront des missions hospitalières de proximité adaptées aux besoins de la population et articulées avec les acteurs de la ville notamment. Ces structures seront notamment dotées ou organisées de façon à permettre l’accès rapide à un
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4558,7 +4285,6 @@ Enfin, dans le cadre de la réforme des autorisations des activités de soins, l
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Le développement de filières d’admission directe pour des personnes âgées venant du domicile, d’EHPAD ou des services d’urgence, en polyvalents ou gériatriques (affections de la personne âgée polypathologique, dépendante ou à risque de dépendance - PAPD) est une orientation travaillée par la DGOS. Les travaux menés au 1er semestre 2018 tendant à définir les « orientations stratégiques des SSR pour les 10 prochaines années » ont en effet identifié la capacité de ces SSR à accueillir des patients non programmés. Le développement de ces admissions directes en SSR peut contribuer à la réduction de la dépendance iatrogène, en évitant des passages aux urgences, ou des successions de transferts entre services dont on connaît les risques en terme de perte d’autonomie.
 
@@ -4567,7 +4293,6 @@ La contribution des SSR aux filières de prise en charge en aval des urgences n�
 - Au sujet de la 4ème recommandation, comme décrit ci-dessus, le groupe de travail relatif à la médecine d'urgence organisé par la DGOS dans le cadre de la réforme des autorisations d’activités de soins a été lancé le 3 octobre. Ces travaux sont notamment l’occasion, sur la base du constat partagé avec les acteurs de difficulté de plus en plus grande de faire fonctionner l’organisation actuelle, d’interroger l’opportunité d’organiser une gradation de l’offre de soins urgents ou une offre de
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4585,7 +4310,6 @@ Vous soulignez que des améliorations organisationnelles ont été mises en œuv
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Vous appelez en conséquence à de nouvelles évolutions par le renforcement de la permanence des soins ambulatoires, par le développement de centres de soins non programmés et de filières d'admission directe pour les personnes âgées, par la fermeture des services d'urgence à faible activité, par la réforme de la tarification, enfin par l'accélération de la délégation d’actes.
 
@@ -4602,7 +4326,6 @@ Je partage le constat dressé par la Cour qu’en France, les urgences hospitali
 C’est pourquoi, à travers la politique conventionnelle, l’Assurance maladie a souhaité, ces dernières années, développer la prise en charge des soins non programmés par les médecins libéraux. Ainsi, la convention
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LES URGENCES HOSPITALIÈRES : DES SERVICES TOUJOURS TROP SOLLICITÉS
 
@@ -4615,7 +4338,6 @@ L’Assurance Maladie se montre par ailleurs très attentive aux projets émerge
 Par ailleurs, l’Assurance maladie estime, tout comme la Cour, qu’une meilleure organisation de l’offre de soins de ville apparaît indispensable pour parvenir à réorienter durablement vers les médecins libéraux les passages dits « évitables » aux urgences. Cette meilleure organisation de l’offre constitue un levier déterminant pour libérer du temps médical, et faire face à la demande de soins non programmés en accueillant davantage de patients. C’est l’objet des négociations qui devraient s’ouvrir, en application des dispositions de la loi de financement pour 2019, afin d’accompagner la mise en place du plan « Ma Santé 2022 », par le déploiement des communautés professionnelles territoriales de santé et par l’accompagnement au recrutement d’assistants médicaux.
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 7 Le contrôle de la sécurité sanitaire de l’alimentation : des progrès à consolider
 
@@ -4633,7 +4355,6 @@ Après un premier contrôle, en 2013, de la politique de sécurité sanitaire de
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La Cour relève que des progrès ont été réalisés dans la programmation, le ciblage et les suites données aux inspections (I), mais que des faiblesses persistent dans la chaîne de contrôle (II) et que la gouvernance de cette politique publique doit être clarifiée et son financement optimisé (III).
 
@@ -4652,7 +4373,6 @@ Enfin, au niveau de l’évaluation scientifique, la sécurité sanitaire de l�
 [^208]: 208 Établissement public à caractère administratif, issu de la fusion de l’institut national de veille sanitaire (InVS), de l’institut national de prévention et d’éducation pour la santé (INPES) et de l’établissement de préparation et de réponse aux urgences sanitaires (EPRUS).
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -4672,7 +4392,6 @@ En 2014, la Cour avait relevé les limites de l’analyse de risques par la DGAL
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’action de surveillance des administrations en matière de sécurité alimentaire a également été renforcée. Outre les contrôles officiels rendus obligatoires par la réglementation européenne et les contrôles ponctuels portant sur des sujets particulièrement sensibles (comme par exemple les contrôles sur les résidus de pesticides dans les denrées végétales), les administrations exercent sur la chaîne alimentaire une veille dans le but d’améliorer la prévention. Chaque année, les plans de contrôle et de surveillance élaborés et mis en œuvre par la DGAL comprennent ainsi un important volet consacré à la surveillance, qui permet d’obtenir une estimation de la contamination dans une production définie (comme par exemple de la contamination des fromages au lait cru par la bactérie Listeria monocytogenes) et, ce faisant, d’évaluer le niveau d’exposition potentielle du consommateur à ce danger.
 
@@ -4685,7 +4404,6 @@ Les contrôles réalisés par la DGCCRF aux différents stades de la production 
 La DGAL a quant à elle pris en compte la recommandation émise en 2014 par la Cour, qui déplorait l’absence d’analyse de risques et de contrôles sur certains sujets sensibles dans le secteur des végétaux (silos, contaminants à risque et zones relevant de la réglementation des installations classées pour la protection de l’environnement). Depuis 2014, elle met en œuvre des actions de prélèvement et de surveillance sur ces différents points. Par ailleurs, cette administration a maintenu le nombre de 211 En 2017, la DGCCRF a réalisé 64 246 contrôles, et la DGAL 97 600 contrôles. 212 Le taux de couverture se définit comme le nombre d’entreprises contrôlées dans un secteur, rapporté au nombre total d’entreprises dans ce même secteur.
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -4703,7 +4421,6 @@ La Cour avait relevé en 2014 que les suites données par le ministère de l’a
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Graphique n° 1 : évolution des avertissements et suites contraignantes issus des contrôles effectués par la DGAL entre 2013 et 2017
 
@@ -4720,7 +4437,6 @@ Les autocontrôles mis en œuvre par les entreprises jouent un rôle déterminan
 [^215]: 215 Article L. 201-7 du code rural et de la pêche maritime.
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -4744,7 +4460,6 @@ En décembre 2017, les services centraux de la DGCCRF sont alertés par Santé p
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Le ministre de l’économie et des finances décide alors d’ordonner la
 
@@ -4765,7 +4480,6 @@ Certains établissements sont soumis, en vertu du droit européen, à une obliga
 Or, des dérogations nombreuses, autorisées par le droit européen, viennent grever l’efficacité du dispositif. La Cour avait déjà relevé, en 2014, l’étendue de ces dérogations, prévues pour les opérations se limitant au stockage et au transport, ainsi que pour la fourniture des denrées alimentaires d’origine animale d’un établissement de vente au détail à un autre. De 2013 à 2017, le nombre d’établissements bénéficiant de dérogations est passé de 9 659 à 13 845. Chaque année depuis 2013, ces établissements représentent plus de la moitié des établissements agréés.
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -4791,7 +4505,6 @@ Les personnels réalisant des contrôles sanitaires sur les aliments sont rattac
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Ces moyens humains ne permettent pas de couvrir, par un contrôle de premier niveau, une part significative des établissements de certains secteurs. Tel est le cas de la remise directe au consommateur219, secteur où les établissements sont nombreux et dispersés. En 2017, le taux de couverture de ce secteur d’activité atteint par les services de contrôle atteignait 9 % pour la DGAL et 4 % pour la DGCCRF. Au titre de la sécurité sanitaire de l’alimentation, un établissement de restauration est donc contrôlé en moyenne tous les quinze ans par les services de l’État.
 
@@ -4806,7 +4519,6 @@ Il est donc indispensable d’améliorer l’exécution des mesures de retrait e
 [^218]: 218 Emploi exprimé en équivalent temps plein annuel travaillé. 219 Distribution d’aliments, restauration. 220 Les mesures de retrait obligent le professionnel à retirer les produits de la vente, tandis que les rappels concernent les produits déjà vendus : le professionnel doit alors inviter ses clients à rapporter les produits incriminés en magasin.
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -4828,7 +4540,6 @@ En revanche, les services de la DGCCRF, qui partagent avec la DGAL les contrôle
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Quelle qu’en soit la justification, cette situation est anormale : le décret vise tous les contrôles rendus obligatoires par la règlementation européenne, sans distinction entre les administrations chargées d’effectuer les vérifications, qui sont donc toutes tenues de l’appliquer.
 
@@ -4845,7 +4556,6 @@ Le modèle français, qui sépare, au stade de la mise sur le marché, le pilota
 Dans la plupart des pays européens, la sécurité sanitaire des aliments est pilotée par un seul organisme. Au Royaume-Uni, une agence indépendante de la sécurité sanitaire (Food Standards Agency) en est chargée ; en Allemagne et au Danemark, il s’agit du ministère de l’agriculture ; en Pologne et en Italie, du ministère de la santé.
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -4913,7 +4623,6 @@ Le regroupement de l’ensemble des responsabilités au sein d’une seule admin
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 À ce stade, il est pour le moins indispensable de clarifier la gouvernance, en désignant un chef de file de l’ensemble du dispositif.
 
@@ -4930,7 +4639,6 @@ Dans un domaine où la gestion de crise appelle le déploiement de chaînes de c
 [^224]: 224 Cette situation ambiguë provient d’une discordance entre, d’une part, les décrets définissant les missions des directions régionales qui attribuent à celles-ci un rôle de pilotage et de coordination à l’échelle régionale des politiques relevant de leurs attributions et, d’autre part, le décret sur les DDI, qui place celles-ci sous l’autorité du préfet de département, tandis que le pilotage et la coordination des politiques publiques sont assurés par le préfet de région, assisté des directions régionales. 225 Cour des comptes, Rapport public thématique : Les services déconcentrés de l’État. La Documentation française, décembre 2017, disponible sur www.ccomptes.fr.
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -4954,7 +4662,6 @@ Dans le domaine de la sécurité sanitaire de l’alimentation, plusieurs résea
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’excellence des laboratoires de référence ne doit pas masquer les difficultés des réseaux de laboratoires liées à la dispersion des moyens, à des capacités d’analyse insuffisantes et à des délais trop longs228.
 
@@ -4973,7 +4680,6 @@ Sur le programme 134 de la mission Économie, qui finance les contrôles réalis
 [^228]: 228 Cf. rapport d’information n° 442 du Sénat du 23 février 2017. 229 Cour des comptes, Référé n° 69303 sur le service commun des laboratoires, 16 avril 2014, disponible sur www.ccomptes.fr. 230 Cf. RPA 2019, Tome III, Seconde partie, Chapitre II, encadré sur « Le contrôle d’un service à compétence nationale : le Service commun des laboratoires, une réforme inaboutie ». 231 Ces montants retracent les crédits consommés sur les actions du programmes 206 concourant au financement des contrôles réalisés dans le champ du plan national de contrôles officiels pluriannuel.
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -4993,7 +4699,6 @@ Le coût de la politique de sécurité sanitaire de l’alimentation est égalem
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Graphique n° 2 : couverture par les professionnels des dépenses de sécurité sanitaire de l’alimentation entre 2013 et 2016 (en M€)
 
@@ -5010,7 +4715,6 @@ Six redevances, dont les plus importantes sont les redevances sanitaires d’aba
 [^234]: 234 Article 27 du règlement CE n° 882/2004 précité. 235 Articles 302 bis N à 302 bis WD du code général des impôts. 236 Le terme de « redevances » est ici employé de manière impropre par les textes qui les instaurent : il s’agit en fait de taxes, puisqu’elles sont affectées au financement d’une mission de service public, et non en rémunération d’un service rendu à des usagers, comme cela serait le cas s’il s’agissait de véritables redevances.
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -5034,7 +4738,6 @@ D’ores et déjà, le rapport rendu en juin 2018 par le Comité Action Publique
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -5055,12 +4758,9 @@ Ces constats conduisent la Cour à formuler les recommandations suivantes :
 \5. (DGAL, DGFiP) faire participer davantage les professionnels au financement des contrôles sanitaires en augmentant le rendement des redevances sanitaires prévues par le code général des impôts.
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p261-t263 pages=261 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -5074,7 +4774,6 @@ Réponses
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -5087,7 +4786,6 @@ L’organisation du contrôle de la sécurité sanitaire des aliments s’articu
 Enfin je souscris à votre recommandation d'optimiser les modes de financement de la sécurité sanitaire de l’alimentation, en faisant davantage contribuer les professionnels à l'instar d’autres pays européens même si, pour ce qui concernent les eaux conditionnées, le coût du contrôle sanitaire est exclusivement pris en charge par les exploitants. Les professionnels sont en effet responsables de la qualité et de la sécurité des produits qu’ils mettent sur le marché et il me paraît donc logique que les actions de contrôle, d’analyse et de surveillance épidémiologique mises en place par l’État soient en partie financées par les industriels, dans le cadre des taxes et redevances prévues par la réglementation européenne.
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -5115,7 +4813,6 @@ Le modèle actuel du service commun des laboratoires (SCL), c’est-à-dire d’
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’insuffisance des capacités d’analyse évoquée par la Cour est théorique. Le SCL recourt en effet à la sous-traitance lorsque l’investissement pour un traitement en interne ne serait pas efficient, et a conclu des partenariats avec d’autres laboratoires publics, notamment ceux de l’ANSES.
 
@@ -5136,7 +4833,6 @@ La DGCCRF travaille d’ores et déjà à la mise en œuvre des mesures les plus
 Recommandation n° 4 : désigner un chef de file de l’ensemble du dispositif de contrôle de la sécurité sanitaire de l’alimentation.
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -5156,7 +4852,6 @@ La Cour estime, par ailleurs, que la fonction de pilotage doit être confortée 
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Recommandation n° 5 : associer davantage les professionnels au financement des contrôles sanitaires en améliorant le rendement des redevances sanitaires actuellement établies par le code général des impôts, qui pourraient être regroupées sous la forme d’une seule taxe sanitaire.
 
@@ -5177,7 +4872,6 @@ Le rapport propose toutefois de nouveaux axes d'amélioration pour cette politiq
 La loi n° 2018-938 du 30 octobre 2018 pour l'équilibre des relations commerciales dans le secteur agricole et alimentaire, dite loi EGAlim, contribue au renforcement de la sécurité sanitaire des aliments. Elle a notamment acté la mise en place d'un site internet unique permettant un accès direct par le grand public à la liste des denrées alimentaires ou
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE CONTRÔLE DE LA SÉCURITÉ SANITAIRE DE L’ALIMENTATION : DES PROGRÈS À CONSOLIDER
 
@@ -5190,7 +4884,6 @@ Le rapport évoque, par ailleurs, un taux de couverture des contrôles insuffisa
 Enfin, ce rapport souligne la nécessaire coordination des acteurs de la sécurité sanitaire et propose la désignation d'un chef de file au niveau des administrations centrales. Il me semble effectivement indispensable d'engager des travaux en ce sens, afin d'améliorer l'efficacité et de sécuriser l'action de l’État sur cet enjeu de santé publique. Je souhaite même aller plus loin en proposant de créer une police sanitaire unique de l'alimentation, comme recommandé par la commission d’enquête parlementaire chargée de tirer les enseignements de l’affaire Lactalis.
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # Chapitre III
 
@@ -5203,7 +4896,6 @@ Enfin, ce rapport souligne la nécessaire coordination des acteurs de la sécuri
 #### 3. La gestion des ressources humaines de la commune de Bobigny : des années de défaillances
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 1 La filière du sang en France : un modèle économique fragilisé, une exigence de transformation
 
@@ -5219,7 +4911,6 @@ L’organisation de la filière du sang en France, restée quasiment inchangée 
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### I - Une filière menacée, une pérennité incertaine
 
@@ -5236,7 +4927,6 @@ L’EFS effectue chaque année près de 3 millions de prélèvements de sang tot
 [^239]: 239 Article L. 1222-1 du code de la santé publique. 240 Les produits sanguins labiles sont des produits issus d’un don de sang et destinés à être transfusés à un patient. Ils comprennent les concentrés de globules rouges (CGR), le plasma thérapeutique et les plaquettes. 241 Les prélèvements de plasma et de plaquettes sont effectués par aphérèse, qui est une technique de prélèvement de certains composants sanguins par circulation extracorporelle du sang. Les composants non prélevés sont réinjectés au donneur. 242 Interprétation du don éthique plus restrictive que le droit européen, qui autorise l’indemnisation du don. 243 Cette étape consiste à vérifier l’absence de virus, parasites ou bactéries avant de délivrer les produits aux établissements de santé.
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5256,7 +4946,6 @@ Le LFB a pour activité principale la fabrication de médicaments obtenus par fr
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Le fractionnement du plasma
 
@@ -5273,7 +4962,6 @@ Dans la plupart des pays, les activités de collecte de sang total pour transfus
 Dans les autres pays européens et aux États-Unis, la collecte de sang total est généralement confiée à des organismes publics ou privés sans but lucratif, du type Croix-Rouge, tandis que la collecte et le fractionnement du plasma sont effectués par des entreprises à but lucratif.
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5295,7 +4983,6 @@ L’INTS exerce des activités de recherche au sein d’unités mixtes associant
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’INTS emploie près de deux cents collaborateurs, dont seulement deux tiers sont des salariés directs. Principalement financé par une dotation de l’assurance maladie, qui représente 65 % de ses recettes, il dispose d’un budget annuel de fonctionnement d’environ 14 M€.
 
@@ -5304,7 +4991,6 @@ L’INTS emploie près de deux cents collaborateurs, dont seulement deux tiers s
 Source : Cour des comptes
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5332,7 +5018,6 @@ Pour autant, le chiffre d’affaires de l’établissement est resté stable, gr
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Les efforts de maîtrise des dépenses d’approvisionnement déployés par l’EFS au cours de ces dernières années n’ont pas suffi à compenser le dynamisme de ses dépenses de personnel252 lié notamment au recours croissant à du personnel intérimaire. En raison de coûts de production non couverts par les tarifs administrés, plusieurs segments d’activité sont déficitaires, comme le prélèvement du plasma par aphérèse vendu au LFB et les activités hors monopole253.
 
@@ -5349,7 +5034,6 @@ En dépit des évolutions permises par l’ordonnance du 20 octobre 2016, qui co
 [^251]: 251 Les augmentations portant sur 2017 et 2018 ont été justifiées par le financement d’une nouvelle mesure de sécurité sanitaire d’atténuation des pathogènes dans les plaquettes décidée par le ministère chargé de la santé. 252 Les dépenses de personnel sont passées de 56,3 % du chiffre d’affaires en 2013 à 58,8 % en 2017. 253 En particulier les examens d’immunohématologie des receveurs et les centres de santé. 254 Soit un CICE de 12,3 M€ en 2017 pour un résultat net de 8,2 M€. 255 Entre 30 et 50 dons, voire inférieures à 30 dons par collecte.
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5373,7 +5057,6 @@ L’année 2017 et le premier semestre 2018 ont été marqués par une forte bai
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 b) La responsabilité de l’État actionnaire dans les choix stratégiques
 
@@ -5390,7 +5073,6 @@ Par ailleurs, jusqu’en 2017, le LFB n’a pas été doté d’une gouvernance 
 [^257]: 257 Comprenant les dépenses et investissements, nets des revenus, réalisés pour les activités industrielles et commerciales et la recherche et développement dans les biotechnologies. 258 Les plans à 10 ans montraient une multiplication par plus de 5 du chiffre d’affaires et par près de 10 de la marge brute, qui se sont révélées irréalistes. 259 Le LFB est la seule entreprise du secteur pharmaceutique dans le portefeuille de l’APE.
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5412,7 +5094,6 @@ Les bonnes pratiques européennes applicables à l’EFS ont été modifiées pa
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Bien qu’ayant participé à son élaboration, l’EFS a tardé à prendre la mesure de ce changement et doit encore déployer un plan d’action qui devrait s’étendre jusqu’à 2022, dont le coût reste à évaluer.
 
@@ -5425,7 +5106,6 @@ La priorité donnée par les dirigeants du groupe au développement dans les bio
 Selon le calendrier initial, la nouvelle usine devait entrer en exploitation en 2020. Cependant, les capacités de gestion du groupe se sont révélées trop limitées pour ce projet de très grande ampleur, sans équivalent en France aujourd’hui dans le secteur pharmaceutique et au-delà. Alors que le coût du projet présenté au conseil d’administration était dès l’origine 264 Résultant d’une décision du Premier ministre prise lors de la création de l’EFS et publiée dans le bulletin officiel des impôts, en contradiction avec les articles 261 et 281 octies du code général des impôts. 265 Arrêt du 5 octobre 2016 de la CJUE fondé sur la directive européenne relative au système commun de TVA. 266 Arrêté du 26 décembre 2018.
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5449,7 +5129,6 @@ Un pilotage plus affirmé par la direction de l’EFS est également nécessaire
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - Assurer la transformation numérique et l’automatisation des processus
 
@@ -5468,7 +5147,6 @@ Il s’est largement approprié les outils numériques. Chaque donneur peut disp
 [^267]: 267 La délivrance de produits sanguins consiste à sélectionner pour un patient donné un ou plusieurs produits sanguins et à les lui mettre à disposition sur prescription médicale.
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5496,7 +5174,6 @@ Enfin le recentrage des activités de recherche de l’EFS sur son cœur de mét
 
 <!-- p. 286 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 4 - Alléger les contraintes pesant sur la qualification des personnels de collecte
 
@@ -5511,7 +5188,6 @@ Alors que tous les rapports de contrôle et d’inspection établis depuis 1999 
 [^269]: 269 Cinq plates-formes non spécialisées.
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5535,7 +5211,6 @@ L’INTS joue un rôle reconnu en matière de formation et de recherche dans le 
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Comme le recommande le rapport récent de l’IGAENR272, dans le cadre de la fusion des universités Paris-Descartes et Paris-Diderot au 1er janvier 2019, pourrait être créé un pôle hospitalo-universitaire de recherche, d’expertise et de formation sur la transfusion sanguine.
 
@@ -5552,7 +5227,6 @@ En complément du plasma issu de sang total, affecté en priorité aux établiss
 [^271]: 271 Unité 1134 « Biologie intégrée du globule rouge ». 272 Rapport remis en juin 2018 par l’Inspection générale de l’administration de l’Éducation nationale et de la Recherche sur l’avenir des activités de recherche et de formation de l’INTS. 273 Avec les Pays-Bas. 274 Le LFB détient environ 50 % de part de marché en moyenne.
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5572,7 +5246,6 @@ Aux termes de la directive « sang » de 2002277, « les États membres prennent
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 En Italie, un salarié a la faculté de ne pas se rendre à son travail le
 
@@ -5591,7 +5264,6 @@ La priorité accordée aux biotechnologies a conduit à un sous-investissement d
 [^278]: 278 Indemnisation prévue par l’article D. 1221-4 du code de la santé publique. 279 Le don de plasma par aphérèse ne s’effectue que dans les centres de collecte fixe.
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5619,7 +5291,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 - (EFS, DGS) placer la transformation numérique et l’automatisation des processus de production de l’EFS au cœur du prochain COP 2019-2022 ;
 
@@ -5636,12 +5307,9 @@ La Cour formule ainsi les recommandations suivantes :
 - (APE) examiner toutes les solutions de financement permettant de couvrir l’investissement de la nouvelle usine de fractionnement du plasma, y compris le recours aux facultés ouvertes par la loi n° 2015-990 du 6 août 2015.
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p293-t269 pages=293 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -5660,7 +5328,6 @@ Réponses
 
 <!-- p. 294 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -5677,7 +5344,6 @@ Plus globalement, une réflexion doit avoir lieu sur le positionnement de la Fra
 Ces réflexions hautement sensibles nécessitent une large concertation. C’est dans ce cadre qu’un comité de pilotage de la filière
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5709,7 +5375,6 @@ La décision relative à la fiscalité des produits sanguins labiles en droit fi
 
 <!-- p. 296 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Il a été décidé que l’État compensera l’EFS à hauteur de 40 M€ pour 2019. Cette compensation prendra la forme d’une dotation de l’Assurance maladie qui sera ensuite compensée par une modification de la clef de TVA État/sécurité sociale du même montant, régularisée dans la loi de financement de la sécurité sociale pour 2020 (partie rectificative). Cette dotation exceptionnelle ne concernera que l’année 2019 : l’EFS devra avoir élaboré et mis en œuvre les actions d’efficience adéquates afin de pouvoir équilibrer ses comptes pour les années ultérieures, sans report de charge vers les hôpitaux. Le plan pluriannuel d’actions d’amélioration de l’efficience, en cours de mise en œuvre, doit être renforcé pour faire face au choc fiscal.
 
@@ -5732,7 +5397,6 @@ La France est pour autant dépendante, pour une majorité des MDS qu’elle cons
 À ce jour, le LFB a dans son portefeuille 18 AMM pour des produits commercialisés en France. Par ailleurs, sept spécialités sont produites aujourd’hui exclusivement par le LFB : Wilfactin (facteur Von
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5752,7 +5416,6 @@ L’ouverture du capital doit aussi s’accompagner de la définition d’une st
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### 5. Conformément aux décisions du Premier Ministre, la DGS a lancé et pilote un plan de transformation de l’INTS, en lien avec les parties prenantes.
 
@@ -5769,7 +5432,6 @@ Pour permettre la mise en œuvre de ce plan, le GIP a été prorogé jusqu’au 
 Les objectifs prioritaires de cette transformation sont de renforcer la sécurité transfusionnelle et la filière sang.
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5791,7 +5453,6 @@ Tout d’abord, la modernisation, que vous soutenez, du cadre d’activité de l
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Cela passe en particulier par l’amélioration de la performance des activités transfusionnelles, support et administratives. Ainsi, le simple alignement des coûts sur la région métropolitaine la plus performante révèle un gisement d’économies de 79 M€ pour les activités transfusionnelles et de 22,7 M€ pour les fonctions support et administratives. Un changement d’organisation et l’utilisation plus grande du numérique doivent être mis en œuvre. La masse salariale de l’EFS doit par ailleurs faire l’objet d’un pilotage renforcé qui pourrait s’accompagner dans le cadre du prochain COP d’une cible d’emplois et d’évolution de la masse salariale.
 
@@ -5802,7 +5463,6 @@ En ce qui concerne le LFB, les remarques de la Cour vont dans le sens de l’act
 Les défaillances rencontrées dans la gestion du LFB ont justifié le recrutement d’un nouveau PDG à la fin de l’année 2017. En particulier, l’injonction de l’ANSM de janvier 2017 n’avait pas été suffisamment prise en considération par la direction de l’entreprise. L’État actionnaire a ainsi donné pour mission prioritaire au nouveau PDG de rétablir dans les meilleurs délais des conditions de production conformes aux exigences de l’ANSM. Le rythme de libération des lots connaît une amélioration depuis le second semestre 2018 et la correction des points ayant fait l’objet de
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5824,7 +5484,6 @@ En revanche, nous ne partageons pas certaines des critiques formulées par la Co
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 -S’agissant de la pertinence du rôle de l’État comme actionnaire à 100 % d’une entreprise assumant le risque de développement de produits de biotechnologies, et de la recommandation de la Cour sur le désengagement total ou partiel de ces activités de biotechnologies, la Cour ne semble pas prendre en compte les synergies de ces activités avec les produits plasmatiques et le fait que le LFB peut valoriser certains des investissements déjà faits en la matière : la nouvelle stratégie du LFB doit en revanche être beaucoup plus ciblée, à la fois en termes géographiques et en termes de produits, en assurant en particulier une complémentarité forte avec son cœur de métier.
 
@@ -5835,7 +5494,6 @@ En revanche, nous ne partageons pas certaines des critiques formulées par la Co
 En ce qui concerne l’INTS, dont la gestion a été marquée par de nombreuses faiblesses comme le souligne la Cour, nous soutenons la dissolution de ce GIP dans les meilleurs délais en transférant ses activités dans les structures adaptées. Cette évolution, que nous appelons de nos vœux, est essentielle à la clarification de l’organisation de la filière et à son efficience.
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5855,7 +5513,6 @@ La Cnam suit avec attention la mise en œuvre en cours de définition de ces ori
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DU PRÉSIDENT DE L’ÉTABLISSEMENT FRANÇAIS DU SANG (EFS)
 
@@ -5874,7 +5531,6 @@ Concernant l’appréciation faite au point II-B-1 d’une gestion « souvent d�
 Depuis 2013 et le changement de gouvernance qui a été opéré à cette période, la nouvelle Direction de l’INTS a lancé un travail de fond considérable sur sa gestion malgré une baisse continue de ses moyens de fonctionnement et plus particulièrement des équipes ressources chargées de la gestion et des achats au quotidien. Indiquer comme vous le faites qu’il y a eu de « nombreuses insuffisances et irrégularités » n’est pas exact à certains égards :
 
 <!-- p. 305 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA FILIÈRE DU SANG EN FRANCE : UN MODÈLE ÉCONOMIQUE FRAGILISÉ, UNE EXIGENCE DE TRANSFORMATION
 
@@ -5894,7 +5550,6 @@ Il est mentionné que le fonctionnement interfacé mais non informatisé du CNRG
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La totale gestion des sangs rares par l’EFS induirait aussi ipso facto une centralisation des expertises (disparition d’une expertise nationale indépendante).
 
@@ -5909,7 +5564,6 @@ Suite à votre demande, nous souhaiterions finalement n’ajouter qu’un point 
 « Afin de s’assurer de la pérennité et de l’efficience du système mis en place, mettre en place un comité de filière incluant les différents acteurs de la filière ».
 
 <!-- p. 307 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 2 L’Agence nationale pour la formation professionnelle des adultes (Afpa) :
 
@@ -5927,7 +5581,6 @@ Avec une moyenne de 145 000 stagiaires accueillis chaque année, un effectif de 
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Dans son rapport sur l’Afpa remis au Sénat en décembre 2013 en application de l’article 58-2° de la loi organique relative aux lois de finances282, la Cour avait relevé des perspectives financières défavorables, trouvant leur origine dans l’inadaptation de l’Afpa à un contexte bouleversé à partir de 2009. Ce dernier avait été, en effet, marqué par la décentralisation de la commande publique283 et l’entrée dans le champ concurrentiel de la formation professionnelle, à la suite d’un avis rendu en juin 2008 par le Conseil de la concurrence.
 
@@ -5938,7 +5591,6 @@ Le contrôle réalisé par la Cour en 2018 montre que les difficultés financiè
 [^281]: 281 En 2014, seulement 1 % des 68 500 organismes de formation recensés ont réalisé un chiffre d’affaires supérieur à 3 M€. Ils concentraient la moitié du chiffre d’affaires global du secteur d’activité et formaient 30 % des stagiaires. 282 Cour des comptes, Communication aux commissions des finances et des affaires sociales du Sénat, l’Association nationale pour la formation professionnelle des adultes (Afpa), décembre 2013, 155 p., disponible sur www.ccomptes.fr. 283 La loi n° 2004-809 du 13 août 2004 relative aux libertés et aux responsabilités locales a confié aux régions la définition et la mise en œuvre de la politique régionale de formation professionnelle des jeunes et des adultes à la recherche d’un emploi ; elle leur a transféré, au plus tard le 31 décembre 2008, les compétences donnant lieu au financement et à l’organisation de stages de l’Afpa par l’État. Les régions sont ainsi devenues le premier donneur d’ordres de l’Afpa.
 
 <!-- p. 309 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -5960,7 +5612,6 @@ L’offre de services de l’Afpa a connu d’importantes évolutions avec la mi
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Enfin, l’Afpa joue un rôle important dans la formation des moins qualifiés. En 2017, 66,2 % de ses stagiaires ont accédé à une formation correspondant à un premier niveau de qualification et 31,5 % des stagiaires de moins de 26 ans sont entrés en formation à l’Afpa sans détenir de qualification préalable. Récemment l’Afpa a développé de nouvelles offres de services, notamment en direction des jeunes en quête de projet professionnel, mais aussi des réfugiés.
 
@@ -5979,7 +5630,6 @@ Le coût du projet (19 M€) est supporté par l’État (ministères chargés d
 [^286]: 286 Organismes chargés de collecter les fonds de la formation professionnelle continue et de financer la formation des salariés et, à la marge, de demandeurs d’emploi.
 
 <!-- p. 311 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -5989,19 +5639,17 @@ L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE 
 
 L’Afpa est en situation de déficit d’exploitation depuis l’ouverture du marché à la concurrence il y a dix ans. Cette tendance s’est amplifiée entre 2013 et 2017, avec une perte d’exploitation cumulée de 507,8 M€.
 
-###### Tableau n° 1 : résultat d’exploitation de l’Afpa
-
 <!-- tableau id=p311-t302 pages=311 -->
-Tableau n° 1 : résultat d’exploitation de l’Afpa
+- **Titre** : Tableau n° 1 : résultat d’exploitation de l’Afpa
 
 | En M€ | Moyenne 2007-2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Produits d’exploitation | 955,2 | 798,6 | 792,3 | 750,7 | 801,8 | 780,3 |
 | Charges d’exploitation | 1 007,9 | 888,5 | 887,4 | 867,1 | 904,1 | 884,4 |
 | Résultat d’exploitation | -56,7 | -89,9 | -95,1 | -116,4 | -102,3 | -104,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les comptes annuels de l’Afpa
+- **Source** : Cour des comptes, d’après les comptes annuels de l’Afpa
+<!-- /tableau -->
 
 La dégradation de la situation financière de l’Afpa résulte de la nette contraction des recettes d’exploitation dont le montant annuel moyen au cours de la période 2013 à 2017 (784,7 M€) est de 18 % inférieur à celui de la période 2007 à 2012, sans maîtrise suffisante des dépenses dont le niveau était en moyenne de 886,3 M€ sur la période 2013-2017.
 
@@ -6011,7 +5659,6 @@ Deux tiers de cette réduction s’expliquent par la diminution du chiffre d’a
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Graphique n° 1 : recettes d’exploitation de l’Afpa issues de la commande régionale et chiffre d’affaires total (en M€)
 
@@ -6044,7 +5691,6 @@ Dans le même temps, la part de marché des groupements d’établissements seco
 L’Afpa reçoit une subvention annuelle de l’État pour financer les missions de service public qui lui sont assignées : assurer l’égalité d’accès à la formation professionnelle par sa présence territoriale, mettre en œuvre l’ingénierie de certification professionnelle pour le compte de l’État, etc.
 
 <!-- p. 313 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -6054,10 +5700,8 @@ Cette subvention pour charges de service public s’est élevée à 110 M€ en 
 
 En outre, l’État a comblé, à plusieurs reprises, le déficit de trésorerie de l’Afpa en lui versant des aides financières – subventions « exceptionnelles », souscription d’obligations associatives pour recapitaliser l’association (voir tableau ci-dessous) – mais aussi par le gel puis le rééchelonnement des dettes fiscales et sociales (83 M€) ainsi que par l’étalement du règlement d’une partie des dettes locatives (32 M€ sur un total pouvant être estimé à plus de 150 M€).
 
-###### Tableau n° 2 : mesures de soutien financier prises par l’État
-
 <!-- tableau id=p313-t333 pages=313 -->
-Tableau n° 2 : mesures de soutien financier prises par l’État
+- **Titre** : Tableau n° 2 : mesures de soutien financier prises par l’État
 
 | Années | Mesure de soutien financier | Montant (en M€) |
 | --- | --- | --- |
@@ -6065,9 +5709,9 @@ Tableau n° 2 : mesures de soutien financier prises par l’État
 | 2016 | Subvention exceptionnelle | 50 |
 | 2017 | Subvention exceptionnelle | 33 |
 | 2018 | Subvention exceptionnelle | 80 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et DGEFP (à la date du 25 octobre 2018)
+- **Source** : Cour des comptes, d’après Chorus et DGEFP (à la date du 25 octobre 2018)
+<!-- /tableau -->
 
 À plusieurs reprises, la Cour a alerté l’État sur le risque que l’Afpa fait courir aux finances publiques, que ce soit dans les notes d’analyse de l’exécution du budget de la mission Travail et emploi ou dans le rapport sur la situation et les perspectives des finances publiques. Ce risque ne porte pas seulement sur les montants financiers.
 
@@ -6075,7 +5719,6 @@ Ainsi, le versement en 2016 d’une subvention exceptionnelle de 50 M€, dont l
 
 <!-- p. 314 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### II - Un pilotage déficient et une gestion défaillante
 
@@ -6083,10 +5726,8 @@ Ainsi, le versement en 2016 d’une subvention exceptionnelle de 50 M€, dont l
 
 Une étude réalisée par l’Afpa en 2017 montre que, si ses activités dégagent une marge sur coûts directs proche de la moyenne des entreprises privées (28,4 %)288, le déficit d’exploitation résulte des coûts de structure des centres de formation, des directions régionales et du siège national.
 
-###### Tableau n° 1 : rentabilité économique de l’Afpa par domaine de formations et activités en 2016
-
 <!-- tableau id=p314-t385 pages=314 -->
-Tableau n° 1 : rentabilité économique de l’Afpa par domaine de formations et activités en 2016
+- **Titre** : Tableau n° 1 : rentabilité économique de l’Afpa par domaine de formations et activités en 2016
 
 | En M€ | Chiffre d’affaires | Marge sur coûts directs | Marge sur coûts directs | Marge opérationnelle289 | Marge opérationnelle289 |
 | --- | --- | --- | --- | --- | --- |
@@ -6100,14 +5741,13 @@ Tableau n° 1 : rentabilité économique de l’Afpa par domaine de formations e
 | Hébergement | 18,9 | - 1,7 | - 9,0 % | - 6,4 | - 33,9 % |
 | Restauration | 30,2 | - 2,9 | - 9,6 % | - 14,0 | - 46,4 % |
 | Total | 662,1 | 187,9 | 28,4 % | - 65,7 | - 9,9 % |
-<!-- /tableau -->
 
-Source : Afpa
+- **Source** : Afpa
+<!-- /tableau -->
 
 [^288]: 288 Le taux de marge des sociétés non financières s’est établi à 31,9 % en 2016 (source : Insee). 289 La marge opérationnelle se calcule en rapportant le résultat d’exploitation au chiffre d’affaires. 290 Enseignement à distance.
 
 <!-- p. 315 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -6131,7 +5771,6 @@ La double implantation du siège de l’Afpa a pris fin en septembre 2016. Les e
 
 <!-- p. 316 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Le coût des loyers (hors taxes et hors charges) de la Tour T9 est de
 
@@ -6148,7 +5787,6 @@ Le plan dit de refondation, mis en œuvre par l’équipe de direction installé
 Actualisé en septembre 2014 pour tenir compte de la baisse du chiffre d’affaires, ce plan n’a pas fait l’objet d’un suivi à la hauteur des défis à relever. Aucun référent n’a été désigné au sein de l’organisme. Aucun tableau de bord n’a été élaboré pour conforter le pilotage de la démarche. Bien plus, les prévisions de chiffre d’affaires ont été systématiquement supérieures aux réalisations (de 7 % en moyenne et jusqu’à 9 % en 2014), ce qui conduit à s’interroger sur leur sincérité.
 
 <!-- p. 317 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -6180,7 +5818,6 @@ Entre fin 2015 et fin 2016, le surplus d’activité suscité par les commandes 
 
 <!-- p. 318 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Ce surplus de dépenses s’explique par une diminution des effectifs
 
@@ -6199,7 +5836,6 @@ La direction des ressources humaines s’est limitée à gérer, au fil de l’e
 Enfin, la direction du développement commercial, n’a pas été organisée selon les standards en vigueur dans les entreprises privées. Pour les agents commerciaux, aucun système d’intéressement à la prospection de nouveaux clients n’a été mis en place, au détriment de l’efficacité de la politique commerciale et de l’attractivité des postes concernés. En l’absence de démarche impulsée au siège national par la direction du développement commercial, chaque direction régionale a développé ses propres outils pour analyser ses perspectives de marché local.
 
 <!-- p. 319 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -6221,7 +5857,6 @@ Une procédure informelle de pré-notification a été engagée par les autorit�
 
 <!-- p. 320 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 En 2016, la Cour soulignait que « la transformation de l’Afpa en EPIC n’est pas de nature à résoudre les difficultés financières auxquelles cet organisme est confronté depuis plusieurs années, à défaut d’une véritable réflexion sur son modèle économique »296.
 
@@ -6229,10 +5864,8 @@ Malgré la mobilisation à la fin de 2017 d’une assistance à maîtrise d’ou
 
 En outre, les conditions de dissolution de l’Afpa en tant qu’association exposent l’établissement public à deux risques financiers : l’apurement des dettes sociales, fiscales et domaniales pour un montant global de 233 M€ ; le coût de la remise en état des 116 biens immobiliers transférés au moment de la création de l’EPIC, soit 1,4 Md€ selon une première estimation réalisée par les services techniques de l’Afpa298.
 
-###### Tableau n° 2 : coûts de remise en état du patrimoine immobilier de l’Afpa
-
 <!-- tableau id=p320-t474 pages=320 -->
-Tableau n° 2 : coûts de remise en état du patrimoine immobilier de l’Afpa
+- **Titre** : Tableau n° 2 : coûts de remise en état du patrimoine immobilier de l’Afpa
 
 |  | Coût en M€ |
 | --- | --- |
@@ -6241,14 +5874,13 @@ Tableau n° 2 : coûts de remise en état du patrimoine immobilier de l’Afpa
 | Désamiantage | 116 |
 | Plan de maintenance immobilier | 410 |
 | Total | 1 424 |
-<!-- /tableau -->
 
-Source : Afpa – 2016
+- **Source** : Afpa – 2016
+<!-- /tableau -->
 
 [^296]: 296 Note d’analyse de l’exécution budgétaire 2016 de la mission Travail et emploi. 297 Sa signature serait prévue au premier semestre 2019. 298 L’Afpa indique que ce chiffrage a été réalisé à l’occasion d’un audit en 2009, selon une méthode ancienne utilisant des ratios au m². Elle souligne que, en 2016, dans le cadre d’un autre audit, le coût de remise en état des bâtiments classés a été estimé à 730 M€.
 
 <!-- p. 321 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -6294,7 +5926,6 @@ Or, dans la situation actuelle, il n’existe aucune perspective de croissance s
 
 <!-- p. 322 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Ainsi, l’activité de formation des salariés des entreprises dégage-t-elle un chiffre d’affaires deux fois inférieur à celui des régions et qui a diminué de 13,6 % depuis 2013. Si des efforts ont été déployés par l’Afpa pour mieux répondre aux besoins des entreprises, notamment en leur proposant des formations de plus courte durée, les perspectives de développement restent étroites dans ce domaine.
 
@@ -6311,7 +5942,6 @@ Le premier chantier prévu par le plan de transformation a trait au patrimoine i
 [^300]: 300 Programme « Prépa compétences » en appui à Pôle emploi, visant à accompagner chaque année 30 000 demandeurs d’emploi dans l’élaboration de leur projet professionnel (découverte des métiers, analyse des compétences acquises et des écarts à l’entrée en formation qualifiante). 301 Août 2015. 302 Les autres sites ont été fermés.
 
 <!-- p. 323 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -6331,7 +5961,6 @@ L’Afpa mise sur 600 départs à la retraite d’ici 2020 qui ne seraient pas r
 
 <!-- p. 324 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Graphique n° 4 : pyramide des âges à fin 2017
 
@@ -6382,7 +6011,6 @@ D’ici 2020, l’établissement public connaîtra forcément une phase délicat
 [^304]: 304 Pour partie en raison du report partiel d’activité des centres fermés vers les autres centres.
 
 <!-- p. 325 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -6402,7 +6030,6 @@ Enfin, si les dettes sociales et fiscales ont fait l’objet d’un plan d’ét
 
 <!-- p. 326 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### __________CONCLUSION ET RECOMMANDATIONS ___________
 
@@ -6421,12 +6048,9 @@ Aussi, une restructuration de grande ampleur, à mener sans délai, est-elle ind
 \3. (État) conditionner toute nouvelle aide à des objectifs précis de résultat financier à atteindre à court et moyen termes et, en cas de non-atteinte de ces objectifs, envisager la fermeture de l’établissement.
 
 <!-- p. 327 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p327-t263 pages=327 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -6439,7 +6063,6 @@ Réponses
 
 <!-- p. 328 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -6454,7 +6077,6 @@ Cette évolution doit s’accompagner, comme vous le préconisez, d’un suivi s
 En tant qu’établissement public, l’AFPA est au service des politiques publiques de l’emploi et de la formation. L’agence joue un rôle essentiel dans le soutien des politiques publiques liées à l’insertion sociale et professionnelle des personnes les plus éloignées de l’emploi, à la mixité des métiers et à l’égalité d’accès à la formation sur les territoires. En tant que membre du Service Public de l’Emploi, elle porte une démarche d’utilité sociale en participant à la lutte contre l’exclusion des individus, les inégalités sociales et les discriminations, en contribuant au développement économique des territoires et des entreprises.
 
 <!-- p. 329 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -6472,7 +6094,6 @@ Pour répondre à ces enjeux, l’AFPA doit se réinventer dans un contexte de p
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 - S’appuyer sur sa mission d’utilité sociale pour accompagner les politiques publiques d’inclusion sociale et d’émancipation par le travail : ainsi que le recommande la Cour, l’AFPA se recentre sur sa mission de formation et d’accompagnement des actifs fragiles vulnérabilisés par l’absence de compétences qualifiées, qu’ils soient demandeurs d’emploi ou salariés faiblement qualifiés.
 
@@ -6487,7 +6108,6 @@ Pour répondre à ces enjeux, l’AFPA doit se réinventer dans un contexte de p
 C’est dans le cadre des orientations stratégiques rappelées ci-avant qu’un projet de plan de transformation a été présenté au comité central d’entreprise ainsi qu’au conseil d’administration de l’AFPA le 18 octobre
 
 <!-- p. 331 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 L’AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA) : UNE RÉFORME IMPÉRATIVE
 
@@ -6504,7 +6124,6 @@ Ce plan de transformation envisage à ce jour la suppression de 1 541 postes, la
 Sur le plan économique, ce projet vise à assurer le rétablissement financier de l’agence, accompagné d’un repositionnement stratégique et d’une évolution de son modèle économique qui lui permettront de retrouver sa compétitivité dans un secteur particulièrement concurrentiel et en forte mutation. Ce projet répond également à ma conviction que l’AFPA porte une utilité sociale qui rend nécessaire la pérennisation de cet instrument efficace au service des politiques publiques de l’emploi et de l‘inclusion sociale.
 
 <!-- p. 333 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # 3 La gestion des ressources humaines de la commune de Bobigny :
 
@@ -6524,7 +6143,6 @@ La persistance durable de défaillances dans la gestion des ressources humaines 
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### I - Une gestion des ressources humaines durablement défaillante
 
@@ -6547,7 +6165,6 @@ En outre, alors que plusieurs élus et agents communaux exercent des responsabil
 [^306]: 306 5 % des agents communaux entre 2018 et 2020.
 
 <!-- p. 335 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6569,7 +6186,6 @@ Mis en place pour l’essentiel entre 1991 et 2004, le régime indemnitaire n’
 
 <!-- p. 336 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 En matière de rémunération, la commune s’est concentrée sur la transposition de réformes nationales telles que la réforme « parcours professionnels, carrières et rémunérations » (PPCR).
 
@@ -6590,7 +6206,6 @@ Sur les dix recommandations formulées par la chambre régionale des comptes dan
 Ces mesures, qui témoignent d’une prise de conscience des enjeux liés à la gestion des ressources humaines, ont commencé à produire leurs effets mais n’ont pas permis à la commune d’infléchir la trajectoire haussière de ses charges de personnel. La masse salariale, après une légère diminution
 
 <!-- p. 337 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6614,7 +6229,6 @@ Le droit applicable aux agents contractuels n’est pas respecté, qu’il s’a
 
 <!-- p. 338 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Les irrégularités ont pu prendre la forme d’un cumul d’activités de certains agents au titre de la commune et de ses satellites. Ainsi, au cours de la période 2011-2014, trois agents communaux, dont deux cadres, ont été parallèlement salariés par la société d’économie mixte communale, la SEMECO. Parmi ceux-ci figuraient l’ancien directeur général de la société et son successeur pressenti. Plus récemment, un directeur général cumulait son emploi dans la commune avec des fonctions rémunérées auprès du centre communal d’action sociale.
 
@@ -6629,7 +6243,6 @@ Ces pratiques ont donné lieu à des échanges nourris avec les services de la p
 Les défaillances de la commune de Bobigny dans la gestion de ses ressources humaines ont pu compromettre sa soutenabilité financière (A). Il importe que la commune mette en œuvre sans délai les actions structurelles qui s’imposent en s’appuyant sur les recommandations formulées par la chambre régionale des comptes à la suite de son dernier contrôle (B).
 
 <!-- p. 339 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6653,7 +6266,6 @@ Une part de cet écart s’explique par la forte demande de services induite par
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Ainsi, afin de compenser l’important déficit en soins de premier recours309, la commune intervient dans le domaine de la santé. Les actions de prévention et la gestion du centre de santé, qui réalise 100 000 actes par an et emploie près de 40 médecins et 10 infirmiers et manipulateurs radio, expliquent 9,3 % des dépenses de personnel de la commune. Cependant, la gestion de centres de santé se retrouve dans de nombreuses communes franciliennes confrontées à des difficultés similaires.
 
@@ -6668,7 +6280,6 @@ Les surcoûts observés résultent aussi d’insuffisances de gestion, à commen
 [^309]: 309 Selon le contrat local de santé 2013-2017 conclu avec l’agence régionale de santé, la densité médicale est de 41,6 médecins généralistes pour 100 000 habitants contre 70 en Seine-Saint-Denis et 92,5 en Île-de-France. L’écart est plus élevé encore pour les spécialistes de premier recours (respectivement 8,3, 21,3 et 48,9) et les dentistes (respectivement 18,7, 37,6 et 68,9). En lien probable avec les difficultés sociales d’une large part de sa population, les données de santé à Bobigny sont défavorables. L’espérance de vie y est inférieure de 3,5 années à la moyenne régionale pour les hommes et de 2 années pour les femmes. Le territoire se caractérise aussi par une prévalence élevée de la tuberculose.
 
 <!-- p. 341 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6692,7 +6303,6 @@ Toutefois, pour dégager de telles recettes, la commune a fortement mobilisé so
 
 <!-- p. 342 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Par la suite, alors que les recettes de fonctionnement se stabilisaient, la masse salariale a continué d’augmenter au rythme moyen de 1,7 % par an. Son poids dans les dépenses de fonctionnement est passé de 48,5 % en 2007 à 64,2 % en 2016, rigidifiant le budget communal.
 
@@ -6709,7 +6319,6 @@ Un recul significatif de l’encours de dette (- 8,26 M€) a été observé ent
 [^311]: 311 La capacité d’autofinancement nette est égale à la différence entre les recettes réelles (hors produits de cession d'immobilisation) et les dépenses réelles de fonctionnement, diminuée des remboursements d’emprunts. Elle contribue au financement des investissements.
 
 <!-- p. 343 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6733,7 +6342,6 @@ Le contrôle mené par la chambre régionale en 2017 a permis de réaliser un di
 
 <!-- p. 344 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### Schéma n° 1 : synthèse des rappels aux droits et recommandations formulées dans le rapport de 2018
 
@@ -6748,7 +6356,6 @@ Ce dernier, lancé en 2018 après le contrôle de la chambre régionale des comp
 Certaines mesures ont été prises dès la fin de l’année 2017 et au début de l’année 2018. La collectivité a rappelé le rôle consultatif et non décisionnel du comité technique et supprimé les emplois de collaborateurs de groupes d’élus. La liste des emplois fonctionnels a été précisée. La commune a aussi régularisé la situation de la plupart de ses contractuels en ne renouvelant pas les contrats de certains d’entre eux ou en leur attribuant des niveaux de rémunération plus conformes à leur expérience et à leur niveau de qualification.
 
 <!-- p. 345 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6767,12 +6374,9 @@ S’appuyant sur le contrôle de la chambre régionale des comptes Île-de-Franc
 Au regard de l’ampleur des dysfonctionnements mis en lumière par le dernier contrôle et de l’absence de suite significative donnée par la commune aux deux précédents contrôles, la Cour sera attentive à la mise en œuvre de ce plan d’action. Il devra répondre de manière effective aux recommandations et aux rappels au droit formulés par la chambre régionale des comptes d’Île-de-France.
 
 <!-- p. 347 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-## Réponses
 
 <!-- tableau id=p347-t269 pages=347 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -6788,7 +6392,6 @@ Réponses
 
 <!-- p. 348 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -6803,7 +6406,6 @@ Vos recommandations montrent que la progression des dépenses de personnel n’e
 Votre rapport n’appelle pas d’autres remarques particulières de notre part.
 
 <!-- p. 349 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6841,7 +6443,6 @@ Il eût par exemple été éclairant de mettre en relation le chiffre relatif à
 
 <!-- p. 350 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 - une proportion de 27,2 % de ménages bénéficiaires des minimas sociaux contre 13,6 % à l’échelle nationale ;
 
@@ -6856,7 +6457,6 @@ Cette lacune méthodologique est en outre accentuée par l’absence de mise en 
 Les ratios utilisés dans le rapport présentent en outre un autre biais : l’analyse s’appuie sur des chiffres de population officiels qui méconnaissent, par définition, la réalité des phénomènes de migration clandestine. Or parmi différentes estimations, le chiffre de 200 000 personnes en situation de non-conformité administrative sur le territoire de la Seine-Saint-Denis apparaît comme une mesure sérieuse ; il amène directement à penser qu’au moins 8 000 d’entre eux vivent sur le
 
 <!-- p. 351 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6878,7 +6478,6 @@ Il est en outre conforme aux faits que la masse salariale des agents de la commu
 
 <!-- p. 352 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### Des évolutions importantes depuis 2018
 
@@ -6891,7 +6490,6 @@ Ainsi, la ville a adopté, conformément à la recommandation formulée dès 200
 Dans le cadre de la démarche GPEEC, un travail de fond d’accompagnement a été entrepris : 51 suivis individuels rigoureux ont été opérés, avec à la clé 33 repositionnements. À ce jour, toutes les situations identifiées ont été normalisées, sauf deux pour des agents affectés, mais en position d'arrêt maladie. Tous les agents communaux sont affectés et au travail, après des décisions fermes, allant jusqu’à la radiation des cadres. En parallèle, un travail rigoureux a été mené et abouti au sujet des cumuls d’activité et des anomalies de recrutements. Ainsi, sur les 17 situations relevées par le rapport de la CRC, 16 sont régularisées, la dernière étant sur la voie d'aboutir. Il est en outre contesté le fait que ces recrutements concernent des membres actifs d'associations de Bobigny bénéficiaires de subventions communales. Ces décisions ont effectivement, parmi d’autres, contribué à augmenter les allocations de retour à l'emploi (0,69 M€), de manière temporaire et contribueront, in fine, à dégager des marges de manœuvre,
 
 <!-- p. 353 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6907,7 +6505,6 @@ La ville a adopté un règlement intérieur, présenté en comité technique le 
 
 <!-- p. 354 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 En outre, à partir des enseignements des limites du logiciel implanté en 2011, aujourd’hui obsolète, et de son suivi, un groupe projet a engagé depuis mars 2018 une démarche transversale aux fins de déployer, à partir de janvier 2019, un dispositif complet de suivi du temps de travail et des absences, avec en outre contrôle d’accès et carte professionnelle, pour l’ensemble du personnel communal et sur la totalité des sites. De plus, relativement à la question du niveau d’absentéisme, la ville a engagé un travail de fond autour d’une démarche de bien-être au travail et de prévention des risques psycho-sociaux, qui va par ailleurs déboucher sur la finalisation début 2019 du document unique, aujourd’hui manquant. Il s’agit d'une démarche de long terme, qui portera ses fruits dans la durée, dans un contexte particulièrement dur, où l’absentéisme des agents de l’État est, là encore, nettement supérieur aux moyennes nationales.
 
@@ -6922,7 +6519,6 @@ Pour mener à bien ces évolutions structurantes, les rapports de la cour des co
 Comme vous le relevez, « certaines mesures ont été prises dès la fin de l’année 2017 et le début de l’année 2018 ». Fort de cet élan, je vous confirme ma résolution à poursuivre la dynamique de renforcement des outils de gestion, de recherche d’efficience et d’optimisation des ressources humaines de la ville.
 
 <!-- p. 355 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -6960,7 +6556,6 @@ Comme la Cour l’indique, j’ai mis en place, en 2011, un système de badgeuse
 
 <!-- p. 356 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Sept ans plus tard, moins d’un agent sur sept « badge », ce qui peut autoriser des abus que j’avais voulu combattre, la Cour estimant à 3 millions d’euros le surcoût généré par l’abandon des contrôles que j’avais mis en place.
 
@@ -6989,7 +6584,6 @@ Je suis fière d’avoir pu mettre à la disposition des habitants de Bobigny le
 Je note d’ailleurs que, s’agissant du personnel, la nouvelle municipalité se heurte aux mêmes difficultés, puisque n’ayant mis en œuvre que trois des 10 recommandations que la Chambre régionale des comptes avait formulées en 2014.
 
 <!-- p. 357 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -7021,7 +6615,6 @@ En octobre 2011, il m'est apparu que la directrice de la SEMECO gérait cette so
 
 <!-- p. 358 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Je ne pouvais tolérer qu'une société créée pour être au service des habitants de la ville puisse être détournée à des fins personnelles. J'ai donc considéré indispensable de repenser en totalité l'organisation et la gestion de la SEMECO.
 
@@ -7044,7 +6637,6 @@ Toutefois, je vous rappelle que les enquêtes, par le passé diligentées, n’o
 En conséquence, si le rapport ne porte pas atteinte au sérieux dont j’ai fait preuve lors de l’exercice de ma mission, je ne vois cause d’opposition à sa publication.
 
 <!-- p. 359 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LA GESTION DES RESSOURCES HUMAINES DE LA COMMUNE DE BOBIGNY : DES ANNÉES DE DÉFAILLANCES
 
@@ -7066,7 +6658,6 @@ En l’espèce, Madame le Maire de la commune de Bobigny alors en exercice a ét
 
 <!-- p. 360 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Inquiète des difficultés de travailler ensemble avec les services de la Ville et alertée par une lettre anonyme très argumentée, j'ai demandé que des contrôles soient effectués au sein de la société, avec l'accord du Président et des membres du conseil d’administration.
 
@@ -7087,7 +6678,6 @@ Il résulte de l’ensemble de ces considérations que ce cumul d’activités n
 Telles sont les observations qui me sont apparues utiles de porter à votre connaissance.
 
 <!-- p. 361 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # Chapitre IV
 
@@ -7105,7 +6695,6 @@ Les recommandations concernées par le suivi 2018, au nombre de 1 571, sont cell
 
 <!-- p. 362 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### I - L’évolution de l’indicateur de suivi
 
@@ -7124,7 +6713,6 @@ Pour la campagne 2018 de suivi des recommandations, la Cour a maintenu deux cota
 - la cotation « mise en œuvre incomplète » s’applique aux recommandations pour lesquelles la mise en œuvre n’est que partielle dans son contenu.
 
 <!-- p. 363 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7132,19 +6720,17 @@ LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
 Ces deux cotations permettent de refléter, le plus précisément possible, la réalité du processus de mise en œuvre des recommandations, par les administrations concernées, et de mieux appréhender le degré de mise en œuvre de chaque recommandation au cours des trois années consécutives de suivi.
 
-###### Tableau n° 1 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
-
 <!-- tableau id=p363-t277 pages=363 -->
-Tableau n° 1 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
+- **Titre** : Tableau n° 1 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
 
 |  | 2016 (suivi des recommandations formulées en 2013, 2014 et 2015) | 2017 (suivi des recommandations formulées en 2014, 2015 et 2016) | 2018 (suivi des recommandations formulées en 2015, 2016 et 2017) |
 | --- | --- | --- | --- |
 | Nombre de recommandations faisant l’objet d’un suivi | 1 623 | 1 647 | 1 571 |
 | dont recommandations partiellement ou totalement mises en œuvre | 1 168 | 1 197 | 1 138 |
 | Soit | 72,0 % | 72,7 % | 72,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Après une augmentation significative du nombre de recommandations formulées et suivies par la Cour jusqu’en 2014, la baisse constatée en 2015 et 2016, après une légère augmentation en 2017, se confirme à nouveau en 2018 (environ 3,2 % par rapport à 2016). Cette baisse s’explique notamment par la diminution du nombre de publications de la Cour, passant de 80 à 61 entre 2016 et 2018, avec moins de rapports publics thématiques, de rapports particuliers et de rapports remis au Parlement.
 
@@ -7152,12 +6738,9 @@ L’indicateur de suivi des recommandations connaît, lui aussi, une légère ba
 
 <!-- p. 364 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
-
-###### Tableau n° 2 : cotation des recommandations suivies en 2018
 
 <!-- tableau id=p364-t193 pages=364 -->
-Tableau n° 2 : cotation des recommandations suivies en 2018
+- **Titre** : Tableau n° 2 : cotation des recommandations suivies en 2018
 
 | Cotation | 2016 (suivi des recommandations formulées en 2013, › 2014 et 2015) | 2016 (suivi des recommandations formulées en 2013, › 2014 et 2015) | 2017 (suivi des recommandations formulées en 2014, › 2015 et 2016) | 2017 (suivi des recommandations formulées en 2014, › 2015 et 2016) | 2018 (suivi des recommandations formulées en 2015, › 2016 et 2017) | 2018 (suivi des recommandations formulées en 2015, › 2016 et 2017) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7169,9 +6752,9 @@ Tableau n° 2 : cotation des recommandations suivies en 2018
 | Devenue sans objet | 21 | 1,3 % | 16 | 1,0 % | 15 | 0,9 % |
 | Refus de mise en œuvre | 118 | 7,3 % | 93 | 5,6 % | 97 | 6,2 % |
 | Total | 1 623 | 100 % | 1 647 | 100 % | 1 571 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Parmi les 1 138 recommandations totalement mises en œuvre ou dont la mise en œuvre est en cours ou incomplète, mais aussi parmi les 321 recommandations non mises en œuvre et les 97 recommandations que les ministères ou les établissements ont refusé de mettre en œuvre, quelques exemples peuvent être cités afin d’illustrer les effets des recommandations de la Cour sur l’amélioration de la gestion publique.
 
@@ -7182,7 +6765,6 @@ Si les effets des interventions de la Cour sont généralement progressifs, le s
 Inversement, d’autres recommandations, nécessitant des réformes structurelles, peuvent être plus longues à mettre en œuvre. Deux cas de figure peuvent se présenter : certaines recommandations font l’objet d’une mise en œuvre progressive dans le temps, d’autres d’une mise en œuvre incomplète quand leur mise en œuvre n’est que partielle dans son contenu.
 
 <!-- p. 365 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7210,7 +6792,6 @@ Cette recommandation visait à clarifier les responsabilités respectives du RSI
 
 <!-- p. 366 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Dix ans après la création mal préparée du dispositif de l’ISU, les désordres qui affectent la collecte des prélèvements sociaux des travailleurs indépendants connaissent, en effet, une lente résorption. Chaque année, les rapports de certification des comptes du régime général de la sécurité sociale, établis par la Cour314, fournissent un inventaire détaillé de ces désordres qui, passé la rupture des fonctions normales du recouvrement en 2008, perdurent au détriment de la sécurité sociale, voire des cotisants eux-mêmes : volumes des appels de prélèvements correspondant à des taxations d’office (1,3 Md€ sur 20,2 Md€ en 2017, dont 0,5 Md€ pour les cotisants taxés d’office sur plusieurs années successives) et des créances correspondant à des taxations d’office non régularisées (4,5 Md€ sur 12,4 Md€ de créances au total fin 2017, dont 1,5 Md€ au titre de plusieurs années successives), modalités erronées de calcul d’une partie des taxations d’office en stock, créances dues par des cotisants dont l’adresse est inconnue (0,6 Md€ en 2017), blocage des actions automatisées de recouvrement amiable et forcé d’une partie des créances, etc.
 
@@ -7223,7 +6804,6 @@ Les désordres intervenus, depuis 2008, dans la collecte des prélèvements soci
 [^314]: 314 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2017, mai 2018, La Documentation française, disponible sur www.ccomptes.fr. 315 Mutuelles et sociétés d’assurance qui versent les prestations d’assurance maladie pour le compte du RSI.
 
 <!-- p. 367 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7247,7 +6827,6 @@ La Cour recommandait de ne plus admettre de nouveau dossier, à compter de la cl
 
 <!-- p. 368 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La Cour recommandait ensuite de prévoir, corrélativement, un schéma de mise en extinction du STDR, en tenant compte de sa charge résiduelle de travail. L’administration a confirmé ne plus admettre de nouveaux dossiers depuis le 1er janvier 2018 ; le stock de 7 500 dossiers, restant à traiter, a été réparti entre le service central et les pôles de régularisation déconcentrés.
 
@@ -7262,7 +6841,6 @@ Cette recommandation a été mise en œuvre avec une célérité remarquable. En
 [^317]: 317 Cour des comptes, Rapport public annuel 2018, Tome1. Le regroupement immobilier des services centraux des ministères chargés de l’équipement, de l’environnement et du logement : une fonctionnalité améliorée au prix de surcoûts évitables, p. 291-308. La Documentation française, février 2018, 624 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 369 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7286,7 +6864,6 @@ Les onze recommandations, qui en découlaient, ont suscité l’élaboration d�
 
 <!-- p. 370 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - L’efficacité des politiques publiques
 
@@ -7303,7 +6880,6 @@ Concernant la gestion financière, les enveloppes de contrats aidés sont délé
 [^319]: 319 Cour des comptes, Rapport public annuel 2018, Tome II. La mise en œuvre des contrats aidés : un recentrage nécessaire sur l’objectif d’insertion professionnelle, p. 137-154. La Documentation française, février 2018, 522 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 371 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7327,7 +6903,6 @@ Les quatre autres recommandations totalement mises en œuvre revêtent un caract
 
 <!-- p. 372 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 - Prévoir une audition des opérateurs privés par les membres du comité national de concertation France très haut débit, ayant une fonction de forum de tous les acteurs du déploiement du très haut débit en France : les opérateurs privés ont effectivement été auditionnés par le comité ;
 
@@ -7350,7 +6925,6 @@ Par ailleurs, une opération conjointe de grande ampleur a été menée, le 23 o
 [^321]: 321 Cour des comptes, Rapport public annuel 2016, Tome I Volume 3. La lutte contre la fraude dans les transports urbains en Île-de-France : un échec collectif, p. 537-562. La Documentation française, février 2016, 696 p., disponible sur www.ccomptes.fr. 322 Gare de Lyon : quatre opérations entre décembre 2017 et mars 2018 ; carrefour Pompadour : une opération en décembre 2017 ; Maisons Alfort RER : une opération en mars 2018 ; gare de Colombes : une opération en juillet 2018 ; bibliothèque F. Mitterrand : une opération en mai 2018 ; gare d’Austerlitz : une opération en juillet 2018.
 
 <!-- p. 373 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7374,7 +6948,6 @@ Afin de desserrer la contrainte budgétaire, tout en préservant la qualité de 
 
 <!-- p. 374 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Dans les deux cas, ces recommandations peuvent être considérées comme mises en œuvre. En effet, pour les résidents recrutés à compter du 1er janvier 2019, une clause de mobilité sera appliquée, conformément à la note de service du ministère de l’Éducation nationale du 13 septembre 2018. Par ailleurs, les suppressions de postes engagées sur les années scolaires 2017 et 2018 ont davantage concerné les postes d'expatriés (13,2 % du nombre d’expatriés) que ceux des enseignants résidents (3,7 % du nombre de résidents). Ces suppressions visent ainsi à réduire la part des enseignants expatriés dans l’EFE, en raison de leur coût budgétaire plus élevé que pour les deux autres catégories d’enseignants dans le réseau, tandis que les clauses de mobilité visent à favoriser le maintien des enseignants résidents.
 
@@ -7391,7 +6964,6 @@ a) La restructuration des maternités de petite taille
 À plusieurs reprises depuis 2015324, la Cour a souligné que les maternités connaissaient un important mouvement de concentration, engagé depuis le début des années 2000. Ainsi, plus d’une maternité sur 324 Cour des comptes, Rapport pour la commission des affaires sociales du Sénat, Les maternités, cahier 1 et 2, décembre 2014, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, chapitre VII Les maternité : une réorganisation à poursuivre activement, p. 245-268, Rapport public thématique, L’avenir de l’Assurance maladie, novembre 2017, disponibles sur www.ccomptes.fr.
 
 <!-- p. 375 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7409,7 +6981,6 @@ Dans le cadre notamment des groupements hospitaliers de territoire, pour ce qui 
 
 <!-- p. 376 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Néanmoins, le nombre de maternités dérogeant au seuil de 300 accouchements annuels a parallèlement augmenté, sous l’effet de la baisse de la natalité329, amplifiée parfois par des phénomènes locaux de désaffection du public et des difficultés de recrutement de médecins330. En 2017, vingt maternités ont ainsi effectué moins de 300 accouchements, en ayant perdu 33 % de leur activité en moyenne. D’autres établissements, publics et privés, aujourd’hui situés à la lisière du seuil de 300 accouchements, risquent de voir leur activité s’inscrire prochainement en deçà de ce dernier, les parturientes s’orientant de plus en plus vers les maternités de niveau III, en principe réservées aux grossesses pathologiques, qui disposent d'un service de réanimation néonatale.
 
@@ -7424,7 +6995,6 @@ Une première recommandation consistait à mettre un terme, sans délai, aux irr
 [^329]: 329 En 2016, 811 366 accouchements sont intervenus contre 843 221 en 2013, soit une baisse de 3,8 %. 330 Faute de gynécologues obstétriciens ou d’anesthésistes réanimateurs, l’activité des maternités est parfois contrainte. 331 Cour des comptes, Référé, La rémunération de l’encadrement supérieur des ministères économiques et financiers. Octobre 2017, 8 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 377 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7444,7 +7014,6 @@ Sur la gouvernance, la Cour souhaitait que le conseil d’administration soit mi
 
 <!-- p. 378 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Concernant les programmes, il s’agissait à la fois de revoir le cadre général de la production audiovisuelle et de réviser les procédures d’achats. France Télévisions a commencé une réflexion sur le retour sur investissement des œuvres qu’elle finance (1,2 M€ de droits sur 3 Mds € investis entre 2009 et 2017) et veut lancer le débat sur la notion de producteur indépendant, dans un contexte d’intégration verticale du secteur. Pour la déontologie des achats de programmes, des procédures ont été créées, dont l’application méritera une vérification. Une nouvelle stratégie d’audit a été définie, afin de réaménager sa filière de moyens internes de production.
 
@@ -7463,7 +7032,6 @@ En réponse à la Cour, le ministère chargé des transports confirme que la sé
 [^333]: 333 Cour des comptes, Référé, L’Agence de financement des infrastructures de transport de France (AFITF). Juin 2016, 5 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 379 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7485,7 +7053,6 @@ Dans son insertion au rapport public annuel de 2018334, la Cour constatait que l
 
 <!-- p. 380 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Par ailleurs, observant que le conseil national des activités privées de sécurité (CNAPS) ne parvenait pas encore à moraliser et professionnaliser le secteur des activités privées de sécurité, les résultats obtenus n’étant pas à la hauteur des attentes, la Cour concluait à la nécessité pour l’État, à tout le moins, de renforcer sa place au sein du CNAPS, en vue d’un effort accentué de régulation.
 
@@ -7500,7 +7067,6 @@ Dans son rapport annuel 2017 sur l’application des lois de financement de la s
 [^335]: 335 Cour des comptes, Rapport annuel sur les lois de financement de la sécurité sociale, septembre 2017, chapitre VII La télémédecine : une stratégie cohérente à mettre en œuvre, p. 297-330, disponible sur www.ccomptes.fr. 336 La télésurveillance est une surveillance et une interprétation des données de suivi médical du patient à distance ; la télé-expertise correspond à une sollicitation à distance de l’avis d’un autre médecin.
 
 <!-- p. 381 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7518,7 +7084,6 @@ En outre, plusieurs préalables techniques et juridiques au développement de la
 
 <!-- p. 382 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 En revanche, les périmètres, modalités et calendriers précis de mise en œuvre d’autres innovations restent à définir. Ainsi, la télésurveillance doit encore donner lieu à des expérimentations nationales, jusqu’en 2022 au plus tard, ce qui constitue une échéance tardive. Ces expérimentations, qui concernent des dispositifs médicaux connectés pour le suivi de pathologies chroniques (l’insuffisance cardiaque, l’apnée du sommeil) doivent apporter la preuve médicale et économique de ces outils afin de permettre, par la suite, leur évaluation par la Haute autorité de santé et leur tarification par le comité économique des produits de santé. De même, la prescription électronique par les médecins conserve, à ce stade, un caractère expérimental ; le plan « Ma Santé 2022 », annoncé par le Gouvernement en septembre 2018, prévoit sa généralisation en 2021-2022, selon des modalités restant à préciser.
 
@@ -7531,7 +7096,6 @@ Dans 13,8 % des cas, les recommandations de la Cour ne font l’objet que d’un
 [^340]: 340 Soit de 5 ou de 10 euros pour le médecin requérant et de 12 ou de 20 euros pour le médecin requis. 341 À hauteur de 500 euros par an pour l’ensemble des patients concernés.
 
 <!-- p. 383 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7553,7 +7117,6 @@ Sans avoir pour objectif déclaré d’harmoniser les efforts contributifs entre
 
 <!-- p. 384 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Néanmoins, elles ont de facto réduit les écarts de profils de taux de cotisations maladie entre salariés et non-salariés, en généralisant notamment une progressivité des taux pour les rémunérations les plus faibles. Les efforts contributifs moyens de ces catégories d’assurés, pour le financement des prestations en nature de l’assurance maladie, ont ainsi été rapprochés, sans aller cependant jusqu’à l’harmonisation préconisée par la Cour.
 
@@ -7572,7 +7135,6 @@ En mai 2015, la Cour a adressé un référé aux ministres de la justice, des fi
 Ses quatre recommandations visaient à simplifier le compte d’emploi, à définir une présentation normée pour les organismes souhaitant 344 Dans l’étude d’impact de l’article du projet de loi de financement pour 2016 sur la protection universelle maladie. 345 Cour des comptes, Référé, Le compte d’emploi des ressources des organismes faisant appel à la générosité publique, juillet 2015, La Documentation française, 13 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 385 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7592,7 +7154,6 @@ En revanche, la recommandation préconisant de faire viser, par les commissaires
 
 <!-- p. 386 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - L’efficacité des politiques publiques
 
@@ -7609,7 +7170,6 @@ Les fonds mutualisés des bailleurs sociaux n’ont pas été utilisés pour inc
 [^347]: 347 Cour des comptes, Rapport d’évaluation, Le logement social face au défi de l’accès des publics modestes et défavorisés, février 2017, disponible sur www.ccomptes.fr.
 
 <!-- p. 387 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7633,7 +7193,6 @@ Afin de donner une nouvelle impulsion à l’accompagnement des personnes attein
 
 <!-- p. 388 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La « stratégie pour l’autisme au sein des troubles du neuro-développement pour la période 2018-2022 », annoncée par le Gouvernement en avril 2018, répond à plusieurs recommandations de la Cour. Il en va notamment ainsi des mesures visant à :
 
@@ -7654,7 +7213,6 @@ Toutefois, n’est pas abordé l’enjeu de la connaissance des coûts des inter
 20,4 % des recommandations suivies en 2018 ne donnent lieu à aucune mise en œuvre ou à une mise en œuvre très incomplète après plusieurs années de suivi, sans réel effet concret. C’est le cas, notamment, quand l’administration concernée s’en tient à prendre acte de la recommandation formulée. Plusieurs exemples de cette absence de mise en œuvre peuvent être donnés.
 
 <!-- p. 389 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7678,7 +7236,6 @@ Le fonctionnement des conseils d’administration doit notamment être amélior�
 
 <!-- p. 390 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Pour autant, les universités ne disposent pas de tous les leviers utiles, la Cour soulignant que les statuts des personnels sont encore trop nombreux et appelant à poursuivre le mouvement de simplification. Enfin, en matière immobilière, si la connaissance du patrimoine immobilier des universités s’est nettement améliorée, l’exercice de définition des orientations stratégiques et de programmation des opérations est resté largement virtuel, faute de maîtrise, par les établissements, de leurs conditions de financement à long terme et de valorisation des capacités d’ingénierie des directions de l’immobilier.
 
@@ -7697,7 +7254,6 @@ Sur l’ensemble de ces sujets, qui continuent de correspondre, encore aujourd�
 - la poursuite de la simplification des cadres statutaires des personnels administratifs et techniques et l’harmonisation des modalités de gestion des différents corps, le ministère soulignant que l’existence de plusieurs corps relevant de différentes filières répond aux besoins variés que ces agents ont vocation à couvrir, et que la diversité des missions exercées justifie le maintien de statuts particuliers.
 
 <!-- p. 391 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7717,7 +7273,6 @@ Toutefois, les deux autres recommandations sont toujours sans effet, plus de deu
 
 <!-- p. 392 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 c) Les services déconcentrés de l’État
 
@@ -7732,7 +7287,6 @@ Dans les nouvelles grandes régions, les fonctions de préfet et de secrétaire 
 Le ministère de l’intérieur a répondu que sa réflexion sur cette question n’avait pas encore abouti. En effet, la démarche « Action publique 2022 » étant en cours, les arbitrages n’ont pas été rendus par le Gouvernement, au sujet de l’organisation territoriale de l’État et de l’évolution de sa gouvernance. La création d'un préfet délégué constituerait toutefois une option jugée pertinente. 351 Cour des comptes, Rapport public thématique : Les services déconcentrés de l’État, décembre 2017, La Documentation française, 269 p., disponible sur www.ccomptes.fr. 352 Cour des comptes, Rapport public thématique : L’organisation territoriale de l’État, juillet 2013, La Documentation française, 294 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 393 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7754,7 +7308,6 @@ Enfin, le débat prend une résonnance particulière dans l’île du fait, d’
 
 <!-- p. 394 -->
 <!-- entete-page: 394 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Les deux dernières recommandations ont fait l’objet d’une mise en œuvre incomplète pour la première, en cours pour la seconde :
 
@@ -7775,7 +7328,6 @@ de janvier 2017, quatre des quinze recommandations formulées ont fait l’objet
 [^354]: 354 Cour des comptes, Rapport public thématique : L’État actionnaire, janvier 2017, La Documentation française, 271 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 395 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7799,7 +7351,6 @@ La Cour avait notamment recommandé de confier la régulation de l’ensemble de
 
 <!-- p. 396 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Cette recommandation n’a pas été mise en œuvre, le ministère de l'intérieur étant très défavorable à ce qu’une autorité unique, qui plus est une autorité administrative indépendante, soit chargée de la régulation de l'ensemble du secteur des jeux d'argent et de hasard. Inévitablement, cet ensemble intégrerait la police administrative des casinos et des cercles de jeux, ressortant d'un bloc traditionnel de compétence du ministère de l'intérieur en raison des spécificités de ce secteur. Le ministère défend, en lieu et place, une coordination interministérielle renforcée, s'appuyant sur une structure permanente.
 
@@ -7812,7 +7363,6 @@ Le ministère répond que l'augmentation de la part du jeu sur compte, ou avec i
 L’idée d'une « carte joueur » a été abandonnée en octobre 2016, car les trois ministères concernés (ceux chargés des finances et de l’agriculture le sont également) ont exprimé leur désaccord : ils ont souligné que l'ARJEL n’a compétence que sur les jeux en ligne, qu’une carte joueur obligatoire reviendrait à ficher près de 40 millions de joueurs, et qu’enfin ce dispositif soulèverait des problématiques d'intelligence économique et d'accès aux données confidentielles des entreprises, tout en entraînant un risque d’éviction des joueurs du secteur légal.
 
 <!-- p. 397 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7840,7 +7390,6 @@ Ni l’une, ni l’autre des options retenues par la Cour n’ont finalement ét
 
 <!-- p. 398 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### III - Le chiffrage des économies potentielles
 
@@ -7863,7 +7412,6 @@ a) Les dépenses liées aux produits de santé
 Les médicaments et dispositifs médicaux constituent un enjeu stratégique pour la réalisation de la trajectoire des dépenses d’assurance maladie retenue par les pouvoirs publics. Selon l’annexe 7 du PLFSS pour 2019, parmi les 3,8 Md€ d’économies à réaliser par rapport à l’évolution tendancielle des dépenses, afin de limiter à 2,5 % la hausse des dépenses de l’ONDAM, 1,2 Md€ proviendraient d’évolutions des tarifs de ces produits de santé et des remises versées par leurs fabricants. En outre, 500 M€ d’économies sont attendues des actions de maîtrise médicalisée des dépenses, visant à peser sur le volume et la structure des prescriptions.
 
 <!-- p. 399 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7879,7 +7427,6 @@ Ce dernier montant intègre non seulement la rémunération réglementée des of
 
 <!-- p. 400 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 De manière générale, les nombreux leviers identifiés par la Cour, afin de rééquilibrer le cadre de négociation du prix des médicaments entre l’État et les entreprises pharmaceutiques et d’accommoder les coûts du progrès thérapeutique, demeurent tributaires d’évolutions réglementaires et des résultats de la négociation du nouvel accord-cadre précité. Nonobstant l’indication, par le ministère des solidarités et de la santé, d’une réalisation en 2017 des objectifs d’économies sur le médicament du plan ONDAM 2015-2017, ce même poste de dépenses a contribué au dépassement de l’enveloppe prévisionnelle de soins de ville en 2017. Ce constat nouveau par rapport aux années précédentes, souligne l’enjeu de mobiliser activement les différents leviers d’économies identifiés par la Cour dans son rapport annuel 2017 sur l’application des LFSS.
 
@@ -7892,7 +7439,6 @@ Par ailleurs, les LFSS retiennent des montants croissants d’économies au titr
 Sur le modèle des dispositifs de régulation des dépenses de médicaments en ville, les LFSS pour 2016 et 2017 ont renforcé les moyens juridiques, dont est doté le CEPS, pour négocier des baisses de prix avec les fabricants et les distributeurs de dispositifs médicaux. La LFSS pour 2018 a quant à elle instauré un dispositif d’encadrement du montant des dépenses lui-même, qui doit permettre de compenser l’incidence de la hausse des volumes par des baisses de prix. Cependant, faute notamment d’attribution au CPES de moyens humains et informatiques suffisants, les leviers visant à faire baisser les prix tardent à être actionnés et les économies, réalisées à ce titre, restent limitées (64 M€ pour la ville en 2017 contre 90 M€ prévus).
 
 <!-- p. 401 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7912,7 +7458,6 @@ Le plan ONDAM 2015-2017 avait prévu près de 200 M€ d’économies au titre d
 
 <!-- p. 402 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Un nouveau protocole d’accord d’avril 2018 a fixé un objectif de 207 M€ d’économies sur la période 2018-2020, dont 61 M€ en 2018. Priorité est donnée aux actions de pertinence des actes et de maîtrise médicalisée, par nature difficiles à suivre. Les mesures tarifaires, soit 56 M€ sur la période, sont, quant à elles, très inférieures aux réalisations des années passées et au potentiel d’économies souligné par la Cour. Ainsi, la première décision sur les forfaits techniques des scanners et IRM (mai 2018) engendrerait une économie annuelle limitée à 7 M€. Une part prépondérante du potentiel d’économies estimé par la Cour reste ainsi à mobiliser.
 
@@ -7925,7 +7470,6 @@ c) Les dépenses liées à l’activité des établissements de santé
 Dans son rapport annuel 2016 sur l’application des LFSS, la Cour avait souligné que, malgré les engagements de maîtrise des prescriptions
 
 <!-- p. 403 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7943,7 +7487,6 @@ Cette dotation financée par redéploiement interne au sous-objectif de l’ONDA
 
 <!-- p. 404 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La LFSS pour 2019 comporte d’autres mesures visant à diversifier les modes de financement des établissements de santé pour les orienter davantage vers la qualité et la pertinence des soins, qui s’inspirent des recommandations récurrentes de la Cour sur le financement au parcours de certaines pathologies. Ainsi, elle prévoit de substituer aux modalités de rémunération en vigueur, fonction du nombre de séjours, des forfaits annuels pour la prise en charge en établissement de santé des patients souffrant du diabète ou d’une insuffisance rénale chronique. Ces forfaits, financés par redéploiement, permettraient à l’assurance maladie de réaliser une économie de l’ordre de 7 M€ en année pleine, liée au ralentissement de la progression des dépenses (soit 10 % de leur augmentation annuelle). Selon le plan « Ma Santé 2022 », ils seraient ensuite étendus à d’autres pathologies chroniques, ainsi qu’aux actes effectués en ville. Le périmètre, le calendrier et la forme de ces extensions restent aujourd’hui à définir.
 
@@ -7956,7 +7499,6 @@ Entre 2015 et 2017, ont été programmées et réalisées 80 M€ d’économies
 Pour ces derniers, des taux identiques de baisse des tarifs ont, dans un premier temps, été appliqués, malgré de sensibles différences de coûts entre les unités de dialyse médicalisée d’une part et les modes moins onéreux que constituent, lorsque la condition des patients le permet, les unités d’autodialyse et les dialyses à domicile, d’autre part. En 2018, les
 
 <!-- p. 405 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -7976,7 +7518,6 @@ Dans son rapport sur l’application des LFSS de 2016, la Cour a par ailleurs so
 
 <!-- p. 406 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Les organismes nationaux du régime général mettent en œuvre ces recommandations de manière partielle, en mutualisant une part croissante des fonctions de production et support au sein et entre organismes locaux sur des périmètres plus ou moins étendus, ainsi qu’en modulant plus fortement les autorisations annuelles d’emplois de ces organismes en fonction de leurs marges de productivité par rapport aux plus efficients.
 
@@ -7995,7 +7536,6 @@ b) La maîtrise du risque de change des contributions internationales
 Dans son rapport au Parlement de 2015 sur les contributions internationales de la France359, la Cour constatait que le risque de change 358 Cour des comptes, Référé, Caisse des dépôts et consignations, banque du service public de la justice, février 2015, La Documentation française, 7 p., disponible sur www.ccomptes.fr. 359 Cour des comptes, Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, Les contributions internationales de la France. Octobre 2015, 116 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 407 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -8017,7 +7557,6 @@ Cette recommandation a été suivie d’effet, puisque le décret n° 2017-1823 
 
 <!-- p. 408 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 d) La stratégie immobilière de l’agence de l’environnement
 
@@ -8036,7 +7575,6 @@ La loi de finances pour 2019 prévoit effectivement la dissolution de l’établ
 [^361]: 361 Cour des comptes, Rapport particulier, comptes et gestion de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME). Mars 2017, 109 p., La Documentation française, disponible sur www.ccomptes.fr. 362 Cour des comptes, Référé, La Chambre nationale de la batellerie artisanale (CNBA). 8 décembre 2017, 4 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 409 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2018
 
@@ -8056,7 +7594,6 @@ En 2017, la Cour avait assimilé à un refus de mettre en œuvre cette recommand
 
 <!-- p. 410 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 g) Le regroupement immobilier des services centraux des ministères chargés de l’équipement, de l’environnement et du logement
 
@@ -8069,7 +7606,6 @@ Le chapitre II présente, pour la deuxième fois, le bilan du suivi des recomman
 [^364]: 364 Cour des comptes, Rapport public annuel 2018, Tome I. Le regroupement immobilier des services centraux des ministères chargés de l’équipement, de l’environnement et du logement, p. 291-308. La Documentation française, février 2018, 624 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 411 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 # Chapitre V
 
@@ -8089,7 +7625,6 @@ Ces nouvelles dispositions garantissent la documentation et la traçabilité des
 
 <!-- p. 412 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ### I - Les rapports de suivi des recommandations des CRTC
 
@@ -8102,7 +7637,6 @@ Source : Cour des comptes
 Les synthèses, établies par chaque CRTC, reposaient sur l'exploitation des rapports de suivi reçus des ordonnateurs, sans que la chambre ait mené de nouvelles investigations ni contredit avec eux (A). Dans certains cas, des éclaircissements ou compléments ont été sollicités, dès lors que la qualité de ces rapports (B) détermine l’appréciation du suivi des recommandations classées par nature et par domaine (C).
 
 <!-- p. 413 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8112,10 +7646,8 @@ LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPT
 
 Durant la période retenue, 348 rapports d’observations définitives (ROD), retraçant 2 105 recommandations formulées par les CRTC, étaient concernés par ces dispositions.
 
-###### Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
-
 <!-- tableau id=p413-t288 pages=413 -->
-Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
+- **Titre** : Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
 
 | CRTC | rapports CRTC l’obligation de Nombre de suivi sur la soumis à période | rapports de suivi transmis par les Nombre de collectivités | % des rapports transmis | recommandations Nombre de initiales | recommandations avec un rapport Nombre de de suivi |
 | --- | --- | --- | --- | --- | --- |
@@ -8137,15 +7669,14 @@ Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
 | Nouvelle-Calédonie | 4 | 4 | 100 % | 128 | 128 |
 | Polynésie française | 4 | 4 | 100 % | 22 | 22 |
 | Total | 348 | 328 | 94 % | 2 105 | 1 951 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En réponse, les CRTC ont reçu 328 rapports de suivi, qui fondent la présente synthèse, laquelle porte au total sur 1 951 recommandations, 20 ordonnateurs n’ayant pas satisfait à l’obligation légale. L’absence de réponse de 6 % des ordonnateurs met en évidence l’appréhension partielle du dispositif de suivi des recommandations par les collectivités : le suivi de 154 recommandations, soit 7 % de celles formulées par les chambres entre le 1er octobre 2016 et le 30 septembre 2017, n’a pu être retracé faute de réponse, ce qui conduira les CRTC à accentuer, à chacun de leurs contrôles, le rappel à cette nouvelle obligation légale.
 
 <!-- p. 414 -->
 <!-- entete-page: 414 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Parmi les grandes collectivités n’ayant pas envoyé de rapport de suivi, se trouvent les départements du Calvados (14) et des Deux-Sèvres (79) et la commune d’Avignon (84). La collectivité territoriale de Corse a transmis son rapport in extremis puisque son courrier au président de la chambre n’a été enregistré au greffe que le 3 octobre 2018.
 
@@ -8164,7 +7695,6 @@ Près de 65 courriers de relance ont ainsi été envoyés aux collectivités et 
 La loi ne fait peser aucune contrainte sur l’ordonnateur quant à la justification des actions entreprises. De manière générale, en l’absence de prescriptions particulières quant à leur forme et à leur contenu, les rapports se caractérisent par leur diversité.
 
 <!-- p. 415 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8188,7 +7718,6 @@ La CRC Bretagne met en avant les efforts de pédagogie du département du Morbih
 
 <!-- p. 416 -->
 <!-- entete-page: 416 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 La CRC Bourgogne-Franche-Comté souligne, quant à elle, la qualité des rapports de la communauté de communes du Haut-Jura Saint-Claude (39), de la communauté de communes du Grand Pontarlier et de la commune de Pontarlier (25), ces trois organismes ayant réalisé une véritable revue d’audit ex post.
 
@@ -8209,7 +7738,6 @@ De surcroît, lorsque la mise en œuvre a été partielle, les CRC Bourgogne-Fra
 En tout état de cause, tant en ce qui concerne l’étendue du suivi que les pièces justificatives produites, bon nombre de réponses ne peuvent faire l’objet de vérification de la part des chambres. Partant, la vérification
 
 <!-- p. 417 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8225,19 +7753,17 @@ La nomenclature retenue permet de classer les 1 951 recommandations de deux mani
 
 La première distingue les recommandations liées à la régularité de celles relatives à la performance de gestion. Sur les 1 951 recommandations ayant donné lieu à des rapports de suivi des actions entreprises, 57 % avaient pour objet de rappeler les règles applicables ; 43 % visaient à apprécier la qualité de la gestion, sans qu’une règle ne soit mise en cause.
 
-###### Tableau n° 2 : recommandations par nature
-
 <!-- tableau id=p417-t412 pages=417 -->
-Tableau n° 2 : recommandations par nature
+- **Titre** : Tableau n° 2 : recommandations par nature
 
 | Classement | 2015-2016 | Nombre › 2015-2016 | Nombre › 2016-2017 | 2015-2016 | Part du total › 2015-2016 | Part du total › 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Régularité |  | 888 | 1 121 |  | 52 % | 57 % |
 | Performance |  | 815 | 830 |  | 48 % | 43 % |
 | Total |  | 1 703 | 1 951 |  | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En matière de régularité, ressortent deux catégories de recommandations récurrentes : d’une part, celles portant sur la fiabilité des comptes et la qualité de l’information financière (constitution de provisions, rattachement des écritures à l’exercice concerné, production des états annexes au budget, obligations en matière de débat d’orientation budgétaire etc.) ; d’autre part, celles relatives à la gestion des ressources humaines et visant à remédier au non-respect de la durée légale du temps de travail ou aux irrégularités des primes et indemnités versées.
 
@@ -8245,16 +7771,13 @@ Une plus grande diversité caractérise les recommandations relevant de la perfo
 
 <!-- p. 418 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - Le classement des recommandations par domaine
 
 Le second classement, complémentaire, vise à répartir les recommandations, de régularité comme de performance, par domaine. Sont ainsi distinguées les recommandations liées aux ressources humaines, à la comptabilité, aux achats, à la gouvernance interne, à la situation financière, à la situation patrimoniale et aux relations avec les tiers.
 
-###### Tableau n° 3 : recommandations par domaine
-
 <!-- tableau id=p418-t295 pages=418 -->
-Tableau n° 3 : recommandations par domaine
+- **Titre** : Tableau n° 3 : recommandations par domaine
 
 | Cotation | Nombre › 2015-2016 | Nombre › 2016-2017 | Part du total › 2015-2016 | Part du total › 2016-2017 |
 | --- | --- | --- | --- | --- |
@@ -8266,9 +7789,9 @@ Tableau n° 3 : recommandations par domaine
 | Situation patrimoniale | 84 | 122 | 5 % | 6 % |
 | Relations avec les tiers | 152 | 194 | 9 % | 10 % |
 | Total | 1 703 | 1 951 | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Plus de 27 % des recommandations concernaient la comptabilité. Dans leurs contrôles, les chambres régionales et territoriales ont en effet constaté une maîtrise inégale des règles et méthodes comptables. Ces dernières sont pourtant essentielles à l’information de l’assemblée délibérante et du citoyen, par la mise à disposition d’une information sincère, ainsi qu’à la fiabilité des analyses de la situation financière des collectivités concernées.
 
@@ -8277,7 +7800,6 @@ Les recommandations concernant la gestion des ressources humaines (23 %) représ
 [^365]: 365 Sur l’importance de ces enjeux pour les collectivités, cf. Cour des comptes, « La gestion de la fonction publique territoriale, un levier de maîtrise budgétaire », in Rapport sur la situation financière et la gestion des collectivités territoriales et de leurs établissements publics, octobre 2016.
 
 <!-- p. 419 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8289,10 +7811,8 @@ Enfin, 404 des 1 951 recommandations (21 %) se rapportaient aux enjeux de gouver
 
 Un mécanisme de cotation rend compte des suites apportées par les organismes contrôlés : l’échelle vise à distinguer les recommandations totalement mises en œuvres de celles dont la mise en œuvre est en cours, incomplète ou inexistante.
 
-###### Tableau n° 4 : cotations des recommandations suivies en 2015, 2016 et 2017
-
 <!-- tableau id=p419-t376 pages=419 -->
-Tableau n° 4 : cotations des recommandations suivies en 2015, 2016 et 2017
+- **Titre** : Tableau n° 4 : cotations des recommandations suivies en 2015, 2016 et 2017
 
 | Cotation | Nombre de recommandations suivies › 2015-2016 | Nombre de recommandations suivies › 2016-2017 | En % du nombre de recommandations › 2015-2016 | En % du nombre de recommandations › 2016-2017 |
 | --- | --- | --- | --- | --- |
@@ -8303,15 +7823,14 @@ Tableau n° 4 : cotations des recommandations suivies en 2015, 2016 et 2017
 | Devenue sans objet366 | 74 | 45 | 4,3 % | 2,3 % |
 | Refus de mise en œuvre | 30 | 36 | 1,8 % | 1,8 % |
 | Total | 1 703 | 1951 | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Parmi les recommandations suivies cette année par les chambres, près de quatre sur cinq ont été totalement mises en œuvre ou sont en cours de mise en œuvre. Toutefois, avant d’en venir à une appréciation d’ensemble, il convient d’insister sur certaines réussites locales ou 366 Une recommandation devient sans objet lorsque des circonstances de fait ou de droit ont pour conséquence que la recommandation est désormais inopérante et n’a donc pas à faire l’objet d’un suivi. Il s’agit, le plus souvent, des effets de l’intervention de mesures réglementaires, de la modification des périmètres institutionnels ou de transferts de compétences.
 
 <!-- p. 420 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 régionale : la CRC Pays de la Loire constate ainsi, dans sa synthèse, la mise en œuvre (totale, partielle ou incomplète) de l’ensemble de ses recommandations, par 14 organismes sur 26.
 
@@ -8330,7 +7849,6 @@ Certes, les 1 951 recommandations suivies ne sont pas toutes de même nature, ni
 Toutefois, de manière générale par rapport au précédent exercice, on constate bien une augmentation, importante, des mesures de suivi en cours de mise en œuvre ou ayant abouti (+12 %) ; il s’agit d’une hausse sensiblement plus forte que celle du nombre total de recommandations, dont les rapports des organismes contrôlés devaient rendre compte (+8 %).
 
 <!-- p. 421 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8370,7 +7888,6 @@ Seuls les futurs contrôles, par les CRTC, des organismes soumis en 2016-2017 au
 
 <!-- p. 422 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Plus dans le détail, en effet, le suivi fait apparaître que des évolutions interviennent parfois dans un temps relativement court, à la suite de la formulation des recommandations des CRTC. Certaines d’entre elles concernent, en pratique, des domaines tels que la comptabilité dans lesquels il est possible d’agir rapidement pour obtenir des résultats tangibles.
 
@@ -8389,7 +7906,6 @@ Dans certains cas, enfin, les recommandations formulées par les CRTC restent, a
 Le suivi des recommandations réalisé par les chambres régionales et territoriales des comptes en 2017 permet d’illustrer chacune de ces situations : mise en œuvre complète (A) ou partielle (B), et absence de mise en œuvre (C).
 
 <!-- p. 423 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8411,7 +7927,6 @@ S’agissant, enfin, de l’amélioration de la tenue des documents financiers, 
 
 <!-- p. 424 -->
 <!-- entete-page: 424 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 3,4 M€, entre la dette inscrite au compte de gestion et celle figurant au compte administratif.
 
@@ -8428,7 +7943,6 @@ En ce qui concerne le temps de travail, la CRC Bretagne a obtenu du conseil dép
 La commune d’Aix-en-Provence (13) a, pour sa part, porté le temps de travail des agents à sa durée légale de 1 607 heures : en se conformant ainsi à la recommandation de la CRC Provence-Alpes-Côte d’Azur, la collectivité a amélioré la qualité de service rendu aux usagers, puisqu’elle a été conduite à adapter les horaires d’ouverture des services en fonction des besoins des citoyens. Elle a aussi réduit son volume d’heures supplémentaires, dès lors que le nouveau dispositif est associé à une gestion automatisée du temps de travail des agents.
 
 <!-- p. 425 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8448,7 +7962,6 @@ La mise en œuvre de l’ensemble de ces mesures, préconisées par les CRTC, pe
 
 <!-- p. 426 -->
 <!-- entete-page: 426 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 3 - Dans les autres domaines
 
@@ -8469,7 +7982,6 @@ c) En termes de gestion financière et administrative
 Dans de nombreux rapports d’observations définitives, les chambres régionales et territoriales ont recommandé des efforts dans la gestion des collectivités, notamment concernant les stratégies pluriannuelles d’investissement, la maîtrise des dépenses et la modernisation des infrastructures.
 
 <!-- p. 427 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8493,7 +8005,6 @@ Des efforts notables ont été réalisés dans la gestion des délégations de s
 
 <!-- p. 428 -->
 <!-- entete-page: 428 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 Dans cette même région, la mise en œuvre des recommandations de la CRC a permis à la commune de Laudrun-l’Ardoise (30) d’obtenir des produits non négligeables : le règlement final des opérations de transfert d’un parc d’activité a permis à la collectivité d’obtenir le remboursement de 356 000 € d’équipements publics réalisés pour le compte du parc régional d’activités économiques.
 
@@ -8510,7 +8021,6 @@ De manière plus générale, le degré de mise en œuvre des recommandations var
 Dans un cas comme dans l’autre, les mesures nécessaires ont pu ne pas être adoptées, soit parce qu’elles impliquent l’accord préalable d’autres parties, soit parce qu’elles nécessitent la finalisation des processus engagés, ou encore parce qu’elles soulèvent des difficultés particulières.
 
 <!-- p. 429 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8534,7 +8044,6 @@ Tel est le cas de celles de la chambre Pays de la Loire relatives à la fiabilit
 
 <!-- p. 430 -->
 <!-- entete-page: 430 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 S’agissant des recommandations relatives à la gestion financière et administrative, plusieurs communes ont présenté les actions concrètes mises en place, comme la réduction de certaines dépenses de fonctionnement ou la rationalisation de la gestion de services publics. Ces efforts, plus ou moins documentés, ont été considérés comme des mises en œuvre progressives.
 
@@ -8551,7 +8060,6 @@ La complexité de la mise en œuvre d’une recommandation peut aussi tenir à u
 La collectivité a adopté en 2015 et 2016 une série de délibérations portant création du budget annexe d’eau potable et des instances de gestion de la régie. La distribution de l’eau potable dans la commune était gratuite
 
 <!-- p. 431 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 
@@ -8575,7 +8083,6 @@ Peut, enfin, être mentionné le cas de la commune de Hyères-les-Palmiers (83),
 
 <!-- p. 432 -->
 <!-- entete-page: 432 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 ##### 2 - Des recommandations qui font l’objet de refus de mise en œuvre
 
@@ -8592,7 +8099,6 @@ La communauté d’agglomération du Choletais (49), dans les Pays de la Loire, 
 En Provence-Alpes-Côte d’Azur, enfin, la commune d’Istres (13) a refusé d’optimiser le taux de couverture des dépenses par les recettes du
 
 <!-- p. 433 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2019 – février 2019 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES
 

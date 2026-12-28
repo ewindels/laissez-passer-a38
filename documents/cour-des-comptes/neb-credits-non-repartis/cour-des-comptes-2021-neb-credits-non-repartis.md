@@ -150,10 +150,8 @@ Différentes par leur finalité, les deux dotations de la mission font l’objet
 
 ## I - La programmation initiale
 
-##### Tableau n° 1 : Exécution 2020 et programmation 2021 de la mission Crédits non répartis
-
 <!-- tableau id=p011-t440 pages=11 -->
-Tableau n° 1 :  Exécution 2020 et programmation 2021 de la mission Crédits non répartis
+- **Titre** : Tableau n° 1 :  Exécution 2020 et programmation 2021 de la mission Crédits non répartis
 
 | En M€ | + | PLF 2020 | LFI 2020 | Exéc. 20204 | PLF 2021 | LFI 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -165,9 +163,9 @@ Tableau n° 1 :  Exécution 2020 et programmation 2021 de la mission Crédits no
 | › | CP | 124 | 124 | 631,2 | 124 | 124 |
 | › Total mission | AE | 450 | 440 | 637,2 | 622,5 | 622,5 |
 | ›› | CP | 150 | 140 | 637,2 | 322,5 | 322,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Avec 622,5 M€ en AE et 322,5 M€ en CP en loi de finances initiale (LFI), le montant des crédits de la mission Crédits non répartis pour l’année 2021 a crû de manière importante par rapport à la LFI 2020 (+ 41 % en AE et + 130 % en CP) du fait de la forte hausse (+ 182,5 M€ en AE=CP) de la dotation du programme 551.
 

@@ -26,7 +26,6 @@ errata: []
 ### JUILLET 2025
 
 <!-- p. 2 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 1 -->
 
 # SOMMAIRE
 
@@ -45,7 +44,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 2 -->
 
 # Introduction
 
@@ -62,7 +60,6 @@ Dans la continuité de la Charte pour l’éducation à la culture et à la cito
 La mise en œuvre de ces mesures fait l’objet d’un accompagnement par les services académiques.
 
 <!-- p. 4 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 3 -->
 
 ## La généralisation du dispositif « Portable en pause » au collège
 
@@ -91,7 +88,6 @@ L’expérimentation a mis en lumière :
 Avec la mise en place de la collecte des téléphones portables, du premier au dernier cours de la journée, l’élève n’a plus de justification possible. L’attention est donc tournée exclusivement vers le cours. Et même si d’autres problématiques existent dans ce collège classé en REP, les tensions et les perturbations ont fortement chuté. On constate même une extension de cette baisse dans la cour de récréation comme pour ce qui concerne les problèmes liés aux réseaux sociaux que nous avions à gérer. »
 
 <!-- p. 5 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 4 -->
 
 ### Une mise en œuvre du dispositif « Portable en pause » adaptée aux collèges
 
@@ -102,7 +98,7 @@ La mise en œuvre du dispositif « Portable en pause » nécessite d’anticiper
 Afin de tenir compte des particularités de chaque établissement scolaire (taille, localisation, disposition des locaux, équipements disponibles, moyens humains et financiers), une large souplesse et une autonomie sont laissées aux chefs d’établissement, en lien avec la collectivité territoriale de rattachement, dans le choix de la modalité de la mise à l’écart du téléphone portable des élèves.
 
 <!-- tableau id=p005-t393 pages=5-6 -->
-Ces modalités sont en effet diverses (voir les exemples présentés dans le tableau ci-après).
+- **Titre** : Ces modalités sont en effet diverses (voir les exemples présentés dans le tableau ci-après).
 
 | Dispositifs matériels | Avantages | Inconvénients |
 | --- | --- | --- |
@@ -113,7 +109,6 @@ Ces modalités sont en effet diverses (voir les exemples présentés dans le tab
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 5 -->
 
 Afin de s’appuyer sur des équipements déjà présents tout en s’adaptant aux besoins et contraintes de l’établissement scolaire, il peut être fait le choix de recourir à des modalités mixtes (par exemple pochettes et casiers, boîtes collectives et casiers).
 
@@ -126,7 +121,6 @@ Les modalités de mise en œuvre du dispositif doivent être partagées lors d�
 En amont de son déploiement, le dispositif « Portable en pause » fait l’objet d’une communication auprès des membres de la communauté éducative par le biais notamment de réunions d’information auprès des parents d’élèves et, plus globalement, d’une sensibilisation aux risques liés aux usages inappropriés du téléphone portable, notamment des réseaux sociaux. L’appui des représentants des parents d’élèves doit également être recherché pour relayer les messages de sensibilisation. Des documents d’accompagnement à l’attention des familles seront mis à disposition des établissements à la rentrée 2025.
 
 <!-- p. 7 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 6 -->
 
 Des temps doivent être aménagés avec les élèves afin d’expliciter le sens et la finalité de la mise à l’écart du téléphone portable, son inscription au règlement intérieur et la nécessité de s’y conformer. Par ailleurs, le conseil de la vie collégienne et les représentants des élèves peuvent utilement être associés à l’élaboration et la concrétisation du dispositif « Portable en pause » au sein de l’établissement.
 
@@ -151,7 +145,6 @@ Il appartient au chef d’établissement de prendre toute mesure permettant de s
 En cas de détérioration, de perte ou de vol de l’appareil, ou encore d’utilisation frauduleuse, pendant le temps où le téléphone portable est confié à l’enseignant, et plus globalement à l’établissement dans le cadre de la mise à l’écart des téléphones, la responsabilité de l’État est susceptible d’être engagée sur le fondement de la faute dans l’organisation et le fonctionnement du service public de l’éducation.
 
 <!-- p. 8 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 7 -->
 
 ### Le dispositif « Portable en pause » dans les écoles et les lycées
 
@@ -162,7 +155,6 @@ Au regard de la multiplication des appareils connectés détenus par des enfants
 De manière analogue, dans le cas où la proviseure ou le proviseur constaterait que les mesures de sensibilisation, de responsabilisation et de dialogue relatif à l’usage du numérique dans le cadre du projet d’établissement ne suffiraient pas à maintenir un climat scolaire propice à la qualité des apprentissages, les lycées peuvent également se saisir du dispositif « Portable en pause », en lien avec la région.
 
 <!-- p. 9 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 8 -->
 
 ## La suspension des mises à jour dans les ENT et les logiciels de vie scolaire
 
@@ -183,7 +175,6 @@ Le numérique offre des opportunités réelles pour enrichir les apprentissages,
 En complément du présent vademecum, ces repères seront diffusés à la rentrée 2025.
 
 <!-- p. 10 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 9 -->
 
 # Annexes
 
@@ -214,7 +205,6 @@ La mise à l’écart s’applique à toutes les activités liées à l’enseig
 Les personnels de direction ainsi que les équipes éducatives sont tenus à un devoir d’exemplarité pour que les élèves s’approprient la mesure. L’utilisation des téléphones portables par les adultes doit donc rester limitée et cohérente avec les règles fixées au sein de l’établissement.
 
 <!-- p. 11 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 10 -->
 
 #### Quelles sont les réponses en cas d’utilisation non autorisée par un élève d’un téléphone portable ?
 
@@ -225,7 +215,6 @@ Une réponse adaptée doit être apportée, qui peut aller jusqu’à la confisc
 La confiscation du téléphone portable d’un élève ne doit pas se poursuivre au-delà de la fin des activités d’enseignement de la journée. Bien que le téléphone puisse être restitué à l’élève lui-même, la restitution à l’un de ses représentants légaux est à privilégier dès que possible dans le cadre du dialogue renforcé avec les familles.
 
 <!-- p. 12 -->
-<!-- pied-page: Vademecum Promouvoir un numérique raisonné à l’École – Juillet 2025 11 -->
 
 ## Annexe 2 –Le règlement intérieur, outil indispensable de mise à l’écart du téléphone portable et de tout objet connecté
 

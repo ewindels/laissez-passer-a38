@@ -219,10 +219,8 @@ Il est important que ces travaux aboutissent.
 
 #### B - La programmation des dépenses et des ressources de la mission
 
-###### Tableau n° 1 : décomposition des hypothèses de programmation de la mission (en M€)
-
 <!-- tableau id=p013-t196 pages=13 -->
-Tableau n° 1 :  décomposition des hypothèses de programmation de la mission (en M€)
+- **Titre** : Tableau n° 1 :  décomposition des hypothèses de programmation de la mission (en M€)
 
 |  |  |
 | --- | --- |
@@ -236,9 +234,9 @@ Tableau n° 1 :  décomposition des hypothèses de programmation de la mission (
 | Économies structurelles | - 7,32 |
 | Économies non reconductibles | - 2 |
 | LFI 2025 | 892,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -247,10 +245,8 @@ Source : Cour des comptes
 
 Source : Cour des comptes Nota : les mesures de périmètre et de transfert correspondent au changement du périmètre du régime des retraite du CESE, financé par la Cnav à partir de 2025 pour 8,2 M€ et à un transfert de crédits de 2 M€ du programme 164 vers le programme 209 - Solidarité avec les pays en développement, marquant le rattachement de la commission d’évaluation de l’aide publique au développement (CEAPD) au ministère des affaires étrangères.
 
-###### Tableau n° 2 : crédits ouverts en LFI pour 2025 par programme à périmètre courant
-
 <!-- tableau id=p014-t601 pages=14-15 -->
-Tableau n° 2 : crédits ouverts en LFI pour 2025 par programme à périmètre courant
+- **Titre** : Tableau n° 2 : crédits ouverts en LFI pour 2025 par programme à périmètre courant
 
 | En M€ | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | Évolution 2024 - 2025 › AE | Évolution 2024 - 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -371,18 +367,16 @@ Le programme 126 – CESE a procédé à une mise en réserve règlementaire dem
 
 Les crédits exécutés de la mission s’établissent à 790,1 M€ en AE et 864,2 M€ en CP. Le taux d’exécution des crédits en 2025 (94,2 % en AE et 97,5% en CP) est en nette baisse s’agissant des AE et stable s’agissant des CP comparé à l’année 2024 (99,8 % des AE et 97,4 % des CP).
 
-###### Tableau n° 3 : LFI et exécution de la mission (AE et CP, en M€)
-
 <!-- tableau id=p019-t380 pages=19 -->
-Tableau n° 3 : LFI et exécution de la mission (AE et CP, en M€)
+- **Titre** : Tableau n° 3 : LFI et exécution de la mission (AE et CP, en M€)
 
 |  | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 776,4 | 705,0 | 740,1 | 718,3 | 713,4 | 753,7 | 904,5 | 817,6 | 818,5 | 883,6 | 809,4 | 892,4 |
 | Exécution | 720,1 | 690,5 | 717,3 | 713,6 | 832,3 | 755,1 | 805,8 | 793,3 | 816,8 | 860,7 | 790,1 | 864,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -391,10 +385,8 @@ Source : Cour des comptes
 
 Source : Cour des comptes
 
-###### Tableau n° 4 : de la LFI à l’exécution (CP, en M€)
-
 <!-- tableau id=p020-t475 pages=20-21 -->
-Tableau n° 4 :  de la LFI à l’exécution (CP, en M€)
+- **Titre** : Tableau n° 4 :  de la LFI à l’exécution (CP, en M€)
 
 | En M€ | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | N° de programme : | Total des programmes | Total des programmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,10 +625,8 @@ Dans ce cadre, le schéma d’emploi fixé à - 14 ETP en LFI pour la mission a 
 <!-- p. 26 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 5 : schéma d’emploi 2025 de la mission CCE (périmètre courant, en ETP)
-
 <!-- tableau id=p026-t136 pages=26 -->
-Tableau n° 5 : schéma d’emploi 2025 de la mission CCE (périmètre courant, en ETP)
+- **Titre** : Tableau n° 5 : schéma d’emploi 2025 de la mission CCE (périmètre courant, en ETP)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -646,9 +636,9 @@ Tableau n° 5 : schéma d’emploi 2025 de la mission CCE (périmètre courant, 
 | dont sorties pour retraite | 3 | 6 | 56 | 82 | 123 | 103 | 182 | 191 |
 | Entrées | 4 | 11 | 225 | 253 | 630 | 893 | 859 | 1 157 |
 | Variation des ETP (entrées moins sorties totales) | 0 | - 6 | - 5 | - 15 | - 10 | - 9 | - 15 | - 30 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 S’agissant du programme 165 – Conseil d’État et autres juridictions administratives, la LFI 2025 a arrêté le plafond d’emplois à 4 501 ETPT (contre 4 503 en 2024). Il a été exécuté à hauteur de 4 452 ETPT (contre 4 447 en 2024). La sous-exécution atteint donc 49 ETPT, inférieure à la moyenne des trois dernières années (53 ETPT).
 
@@ -671,10 +661,8 @@ Le schéma d’emploi réalisé est de - 6 ETP, correspondant aux départs en re
 
 En loi de finances initiale pour 2025, les crédits de fonctionnement programmés pour l’ensemble de la mission étaient en baisse de 17,5 % pour les autorisations d’engagement (86,6 M€) et de 9,9 % pour les crédits de paiement (110,2 M€). Cette évolution dans la programmation s’explique notamment par de moindres besoins du Conseil d’État en 2025, après d’importants engagements effectués en 2024, mais également par les efforts des responsables de programme pour maîtriser les dépenses dans un contexte budgétaire contraint.
 
-###### Tableau n° 6 : évolution des dépenses de fonctionnement de la mission
-
 <!-- tableau id=p027-t352 pages=27 -->
-Tableau n° 6 :  évolution des dépenses de fonctionnement de la mission
+- **Titre** : Tableau n° 6 :  évolution des dépenses de fonctionnement de la mission
 
 | En CP et en M€ | P 126 | P164 | P 165 | Mission |
 | --- | --- | --- | --- | --- |
@@ -683,9 +671,9 @@ Tableau n° 6 :  évolution des dépenses de fonctionnement de la mission
 | Exécution 2025 | 11,3 | 28,6 | 74,1 | 113,9 |
 | Taux d’exécution | 167,4 % | 116,7 % | 93,8 % | 103,4 % |
 | Variation de l’exécution 2024/2025 | 20,6 % | -5,9 % | -9,0 % | -5,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après responsables de programme et Chorus
+- **Source** : Cour des comptes d’après responsables de programme et Chorus
+<!-- /tableau -->
 
 En 2025, les dépenses de fonctionnement de la mission ont atteint 88,3 M€ en AE 113,9 M€ en CP, contre respectivement 102,8 M€ en AE et 121,1 M€ en CP en 2024, soit une régression de 14 % en AE et de 6 % en CP.
 
@@ -722,10 +710,8 @@ En revanche, des économies substantielles ont été générées par la réinter
 <!-- p. 30 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 7 : évolution de certaines dépenses de fonctionnement (en M€)
-
 <!-- tableau id=p030-t136 pages=30 -->
-Tableau n° 7 :  évolution de certaines dépenses de fonctionnement (en M€)
+- **Titre** : Tableau n° 7 :  évolution de certaines dépenses de fonctionnement (en M€)
 
 | Programme | Nature de dépense | 2024 | 2025 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
@@ -741,9 +727,9 @@ Tableau n° 7 :  évolution de certaines dépenses de fonctionnement (en M€)
 |  | Systèmes d’information | 11,1 | 9,9 | -10,8 % | ↘ |
 |  | Déplacements/transports | 1,2 | 1,4 | 16,7 % | ↗ |
 | › Programme 126 | Participation citoyenne | 1,1 | 3,1 | 181,8 % | ↗ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus (pour les programmes 164 et 165) et responsable du programme 126
+- **Source** : Cour des comptes d’après Chorus (pour les programmes 164 et 165) et responsable du programme 126
+<!-- /tableau -->
 
 #### D - Des dépenses d’investissements stables
 
@@ -752,10 +738,8 @@ En loi de finances initiales pour 2025, les crédits d’investissement programm
 <!-- p. 31 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
-###### Tableau n° 8 : évolution des dépenses d’investissement de la mission
-
 <!-- tableau id=p031-t136 pages=31 -->
-Tableau n° 8 :  évolution des dépenses d’investissement de la mission
+- **Titre** : Tableau n° 8 :  évolution des dépenses d’investissement de la mission
 
 | En M€ | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | Exécution 2025 › AE | Exécution 2025 › CP | Variation 2024/2025 › AE | Variation 2024/2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,9 +747,9 @@ Tableau n° 8 :  évolution des dépenses d’investissement de la mission
 | P 164 | 0,1 | 0,4 | 0,4 | 0,4 | 0,07 | 0,04 | -25,8 % | -90,2 % |
 | P 165 | 30,0 | 55,3 | 3,6 | 63,0 | 8,3 | 56,7 | -72,4 % | 2,5 % |
 | Mission | 32,9 | 60,5 | 4,0 | 63,4 | 12,1 | 59,7 | -63,1 % | -1,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et responsables de programme * Le programme 126 ne programme pas de dépenses en titre 5, les ressources propres du CESE issues de la valorisation et du mécénat sont destinées à financer son plan pluriannuel d’investissement.
+- **Source** : Cour des comptes d’après Chorus et responsables de programme * Le programme 126 ne programme pas de dépenses en titre 5, les ressources propres du CESE issues de la valorisation et du mécénat sont destinées à financer son plan pluriannuel d’investissement.
+<!-- /tableau -->
 
 En 2025, les dépenses d’investissement de la mission ont représenté 12,1 M€ en AE et 59,7 M€ en CP, en baisse, par rapport à 2024 (- 63,1 % pour les AE et - 1,4 % pour les CP). Cette évolution est toutefois hétérogène au sein de la mission.
 
@@ -789,10 +773,8 @@ Selon les données communiquées par les responsables de programme, le montant d
 <!-- p. 33 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
-###### Tableau n° 9 : charges à payer par programme (en M€)
-
 <!-- tableau id=p033-t136 pages=33 -->
-Tableau n° 9 :  charges à payer par programme (en M€)
+- **Titre** : Tableau n° 9 :  charges à payer par programme (en M€)
 
 | Programme | 2023 | 2024 | 2025 | Variation 2024/2025 |
 | --- | --- | --- | --- | --- |
@@ -800,9 +782,9 @@ Tableau n° 9 :  charges à payer par programme (en M€)
 | 164 | 1,1 | 1,5 | 1,5 | 0,0 % |
 | 165 | 3,4 | 3,1 | 3,4 | 9,7 % |
 | Total de la mission | 4,5 | 6,2 | 6,0 | -3,2 % |
-<!-- /tableau -->
 
-Source : responsables de programme. * Données non communiquées en 2023
+- **Source** : responsables de programme. * Données non communiquées en 2023
+<!-- /tableau -->
 
 Après avoir déjà régressé en 2024 (-17,9 %), le montant des restes à payer (infra, tableau n° 10) poursuit sa forte baisse (- 38,4 %), soit une réduction de 50 % depuis 2023 pour l’ensemble de la mission.
 
@@ -812,10 +794,8 @@ Pour le programme 164, la seule brique immobilière comprend 72,6 % des restes �
 
 Les restes à payer du programme 126 augmentent en revanche de 12 %. En dépit des efforts de réduction de plus de 50 % des restes à payer sur le fonctionnement, ceux-ci ont presque doublé sous l’effet des opérations d’investissement et représentent 60 % du montant global du programme.
 
-###### Tableau n° 10 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p033-t509 pages=33 -->
-Tableau n° 10 :  restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 10 :  restes à payer en fin d’exercice (en M€)
 
 | Programme | 2023 | 2024 | 2025 | Variation 2024/2025 |
 | --- | --- | --- | --- | --- |
@@ -823,9 +803,9 @@ Tableau n° 10 :  restes à payer en fin d’exercice (en M€)
 | 164 | 23,2 | 19,5 | 19,7 | 1 % |
 | 165 | 219,4 | 178,5 | 101,1 | -43,4 % |
 | Total de la mission | 245,3 | 200,5 | 123,6 | -38,4 % |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 1 M€ d’AE non consommées seront reportés pour le programme 165 (contre près de 10 M€ en 2024) afin de financer notamment les reports de charges générés par les engagements prévus en 2025 et qui n’ont pu être mis en œuvre avant la clôture comptable. D’importantes économies de loyer sont par ailleurs attendues dès l’année 2027 avec la réalisation des grands projets d’investissement du Conseil d’État que représentent le relogement de la CNDA et du tribunal administratif de Montreuil (ouverture prévue en septembre 2026), le relogement des services support du Conseil d’État sur le site Voltaire (installation prévue en novembre 2026) et le relogement du tribunal administratif de Guyane dans la future cité judiciaire de Cayenne (ouverture prévue au 1er trimestre 2028).
 

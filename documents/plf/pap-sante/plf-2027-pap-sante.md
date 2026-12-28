@@ -219,7 +219,7 @@ S’agissant du Fonds d’indemnisation des victimes de l’amiante (P183) En 20
 ##### Indicateur 1.1 : État de santé perçue - Pourcentage de la population de 16 ans et plus se déclarant en bonne ou très bonne santé générale
 
 <!-- tableau id=p011-t300 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -252,7 +252,7 @@ La cible en 2029 permettrait de dépasser le niveau de 2015 (67,9 %) et de retro
 ##### Indicateur 1.2 : Espérance de vie en bonne santé
 
 <!-- tableau id=p012-t148 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -514,7 +514,7 @@ Les indicateurs retenus pour mesurer cet objectif participent de cette dynamique
 #### 1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p023-t534 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,7 +549,7 @@ Dans ce contexte, la campagne à venir vise à consolider la dynamique de repris
 #### 1.2 – Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p024-t423 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +588,7 @@ Ces objectifs concordent avec ceux de la feuille de route ministérielle « Prio
 #### 1.3 – Prévalence du tabagisme quotidien en population de 18 ans à 75 ans
 
 <!-- tableau id=p025-t230 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -649,7 +649,7 @@ La mesure du délai de prise en compte des signalements s’inscrit dans le cadr
 #### 2.1 – Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p026-t555 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -695,7 +695,7 @@ Cette progression peut être liée à une meilleure gestion des installations, n
 #### 2.2 – Pourcentage de signalements traités en 1h
 
 <!-- tableau id=p028-t178 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,10 +739,8 @@ Cette cible garantit enfin la poursuite de la démarche de sécurisation des pro
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p029-t267 pages=29 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -766,10 +764,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 1 300 000 | 90 113 370 | 217 919 908 | 309 333 278 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p029-t550 pages=29 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -796,10 +792,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 30 -->
 <!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p030-t236 pages=30 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -824,10 +818,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 <!-- p. 31 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p031-t152 pages=31 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -856,20 +848,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 <!-- p. 32 -->
 <!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
-##### TAXES AFFECTÉES PLAFONNÉES
-
 <!-- tableau id=p032-t236 pages=32 -->
-TAXES AFFECTÉES PLAFONNÉES
+- **Titre** : TAXES AFFECTÉES PLAFONNÉES
 
 | Taxe | Bénéficiaire | Plafond 2026 | Plafond 2027 |
 | --- | --- | --- | --- |
 | Fraction des prélèvements sociaux sur les jeux | ANSP - Agence nationale de santé publique | 400 000 | 400 000 |
 <!-- /tableau -->
 
-##### RESSOURCES AFFECTÉES NON PLAFONNÉES
-
 <!-- tableau id=p032-t376 pages=32 -->
-RESSOURCES AFFECTÉES NON PLAFONNÉES
+- **Titre** : RESSOURCES AFFECTÉES NON PLAFONNÉES
 
 | Taxe | Bénéficiaire | Prévision de rendement 2026 | Prévision de rendement 2027 |
 | --- | --- | --- | --- |
@@ -900,10 +888,9 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- p. 34 -->
 <!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p034-t151 pages=34 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p034-t151 pages=34 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -923,10 +910,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p035-t254 pages=35 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -948,10 +933,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 La création de la Direction générale de l’innovation et de la recherche en santé (DGRINES) au 1er septembre 2026 a conduit à la création d’une nouvelle action au sein du programme 204.
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p035-t660 pages=35 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -968,20 +951,16 @@ TRANSFERTS EN CRÉDITS
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p037-t296 pages=37 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 45 474 609 | 0 | 427 509 027 | 446 968 014 | 26 660 439 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p037-t413 pages=37 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -1002,10 +981,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 #### ACTION (13,2 %)
 
-#### 11 – Pilotage de la politique de santé publique
-
 <!-- tableau id=p038-t213 pages=38 -->
-11 – Pilotage de la politique de santé publique
+- **Titre** : 11 – Pilotage de la politique de santé publique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1177,10 +1154,8 @@ En outre, l’État verse une dotation à l’Office national d’indemnisation 
 
 #### ACTION (0,2 %)
 
-#### 12 – Santé des populations
-
 <!-- tableau id=p044-t452 pages=44 -->
-12 – Santé des populations
+- **Titre** : 12 – Santé des populations
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1231,10 +1206,8 @@ Un effort important sera poursuivi notamment pour sensibiliser, mobiliser, infor
 
 #### ACTION (16,0 %)
 
-#### 14 – Prévention des maladies chroniques et qualité de vie des malades
-
 <!-- tableau id=p046-t675 pages=46 -->
-14 – Prévention des maladies chroniques et qualité de vie des malades
+- **Titre** : 14 – Prévention des maladies chroniques et qualité de vie des malades
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1407,10 +1380,8 @@ Il est constitué de 3 axes :
 
 #### ACTION (9,0 %)
 
-#### 15 – Prévention des risques liés à l'environnement et à l'alimentation
-
 <!-- tableau id=p054-t464 pages=54 -->
-15 – Prévention des risques liés à l'environnement et à l'alimentation
+- **Titre** : 15 – Prévention des risques liés à l'environnement et à l'alimentation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1498,10 +1469,8 @@ La présentation détaillée de l’ANSES figure dans la partie « Opérateurs �
 
 #### ACTION (2,8 %)
 
-#### 16 – Veille et sécurité sanitaire
-
 <!-- tableau id=p057-t303 pages=57 -->
-16 – Veille et sécurité sanitaire
+- **Titre** : 16 – Veille et sécurité sanitaire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1545,10 +1514,8 @@ Deux projets interministériels (150 M€ et 188 M€ HT) pilotés par la DGS on
 
 #### ACTION (0,6 %)
 
-#### 17 – Politique des produits de santé et de la qualité des pratiques et des soins
-
 <!-- tableau id=p059-t167 pages=59 -->
-17 – Politique des produits de santé et de la qualité des pratiques et des soins
+- **Titre** : 17 – Politique des produits de santé et de la qualité des pratiques et des soins
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1594,10 +1561,8 @@ Cette action recouvre des dotations allouées à :
 
 - Au Centre Régional en Antibiothérapie (CRAtb) Normandie via le Centre Hospitalier Universitaire de Caen pour la production de contenus scientifiques destinés à alimenter l’espace en ligne AntibioMalin, hébergé sur Sante.fr. Cet espace est destiné au grand public et propose des fiches sur les antibiotiques et les infections les plus courantes.
 
-#### ACTION 18 – Projets régionaux de santé
-
 <!-- tableau id=p060-t384 pages=60 -->
-ACTION 18 – Projets régionaux de santé
+- **Titre** : ACTION 18 – Projets régionaux de santé
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1606,10 +1571,8 @@ ACTION 18 – Projets régionaux de santé
 
 #### ACTION (56,5 %)
 
-#### 19 – Modernisation de l'offre de soins
-
 <!-- tableau id=p060-t549 pages=60 -->
-19 – Modernisation de l'offre de soins
+- **Titre** : 19 – Modernisation de l'offre de soins
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1663,10 +1626,8 @@ Le protocole État-Régions, signé le 14 mars 2022 entre le Premier Ministre et
 
 #### ACTION (1,7 %)
 
-#### 20 – Recherche et innovation en santé
-
 <!-- tableau id=p062-t534 pages=62 -->
-20 – Recherche et innovation en santé
+- **Titre** : 20 – Recherche et innovation en santé
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1708,10 +1669,8 @@ La DGRINES aura également la charge du financement des comités de protection d
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p064-t199 pages=64 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1725,10 +1684,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p064-t454 pages=64 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1738,10 +1695,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p064-t628 pages=64 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -1849,10 +1804,9 @@ Informations complémentaires
 
 Parallèlement à la mise en œuvre de la stratégie décennale, l’Institut assure l’entièreté des missions qui lui ont été confiées dans une logique d’amélioration continue des dispositifs particulièrement structurants qui ont été mis en place, notamment dans le cadre des précédents plans cancers. Un nouveau contrat d’objectifs et de performance (COP) doit être signé entre l’INCa et ses ministères de tutelle d’ici fin 2026, tenant compte des orientations portées par la stratégie décennale.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p068-t390 pages=68 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p068-t390 pages=68 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1880,7 +1834,9 @@ Le montant prévisionnel de la SCSP de l’Inca en PLF 2027 est de 39,274 M€, 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p069-t172 pages=69 unite="(en ETPT)" -->
+<!-- tableau id=p069-t172 pages=69 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 162 | 137 |
@@ -1944,7 +1900,7 @@ Cet objectif vise à garantir l’accès aux soins des personnes éligibles à l
 #### 1.1 – Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p074-t379 pages=74 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1973,7 +1929,7 @@ S’agissant de l’instruction des demandes en outre-mer, pour la caisse géné
 #### 1.2 – Pourcentage des dossiers d'aide médicale de l'État contrôlés
 
 <!-- tableau id=p075-t191 pages=75 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2006,7 +1962,7 @@ Cet objectif vise à assurer et garantir le traitement des demandes d’indemnis
 #### 2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p076-t334 pages=76 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2037,7 +1993,7 @@ Malgré les performances importantes atteintes en 2024 et 2025, le niveau des ci
 #### 2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p077-t178 pages=77 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2065,10 +2021,8 @@ Ce revirement de jurisprudence a également entrainé une augmentation important
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p078-t267 pages=78 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2080,10 +2034,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 1 216 300 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p078-t420 pages=78 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2098,10 +2050,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 79 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p079-t236 pages=79 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2115,10 +2065,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 1 216 300 000 |  | 1 216 300 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p079-t511 pages=79 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2149,10 +2097,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2027, le montant pris en compte dans le total 2027 correspond au dernier chiffrage connu (montant 2026 ou 2025); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p080-t427 pages=80 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p080-t427 pages=80 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -2169,10 +2116,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p081-t254 pages=81 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2188,20 +2133,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p082-t296 pages=82 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 1 216 300 000 | 1 216 300 000 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p082-t413 pages=82 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -2213,10 +2154,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 | Totaux | 1 216 300 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p082-t640 pages=82 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -2230,10 +2169,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 #### ACTION (99,3 %)
 
-#### 02 – Aide médicale de l'État
-
 <!-- tableau id=p083-t208 pages=83 -->
-02 – Aide médicale de l'État
+- **Titre** : 02 – Aide médicale de l'État
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2290,10 +2227,8 @@ Depuis 2009, les dépenses de l’AME ont progressé en moyenne chaque année de
 
 L’AME permet la prise en charge en tiers payant des frais de santé de ces personnes vulnérables, en vertu du devoir de solidarité nationale de l’État envers les personnes les plus précaires et dans l’intérêt de la santé publique en évitant la propagation des pathologies. Les dépenses hospitalières (hors actes et consultations externes), qui couvrent les soins les plus lourds et les plus coûteux, représentent 65 % des dépenses de l’AME en 2025, bien que seuls 15 % des bénéficiaires y aient recours. En 2024, la majorité de ces soins concerne la médecine, la chirurgie et l’obstétrique (MCO), qui regroupent la moitié des séjours hors séances. Les bénéficiaires sont principalement hospitalisés en médecine pour des pathologies relevant de l’hépato-gastro-entérologie (14 % des séjours en médecine), de la pneumologie (12 %), ainsi que du diabète, des maladies métaboliques et de l’endocrinologie, hors complications (9 %). Les hospitalisations en obstétrique et en chirurgie représentent respectivement 23 % et 19 % des séjours (hors séances). Quant aux séances [1], elles représentent 43 % de l’ensemble des séjours en 2024 : 54 % relèvent de la dialyse, 30 % de la chimiothérapie et 13 % de la radiothérapie. En offrant également à ses bénéficiaires un accès aux soins de ville, l’AME permet la prise en charge en amont des pathologies ou au plus tôt, et évite ainsi les surcoûts liés à des soins retardés et pratiqués dans l’urgence. En 2025, les dépenses en soins de ville (y compris les actes et consultations externes), représentent 35 % des dépenses (65 % des bénéficiaires de l’AME ont recours à des soins en ville). Les produits de santé (médicaments et dispositifs médicaux) (36 % de la dépense totale de soins de ville) ainsi que les consultations de médecins généralistes et spécialistes (23 % de la dépense totale de soins de ville) constituent les principaux postes de dépense en soins de ville. Parmi les dépenses de produits de santé, près d’un cinquième (18 %) de ces dépenses de médicaments correspondent à des dépenses pour des antiviraux à usage systémique, tels que les traitements contre le VIH ou contre l’hépatite C. Enfin, sur 106 CPAM ou CGSS en 2025, 7 caisses concentrent plus de la moitié de la dépense : la CPAM de Paris concentre 18 % de la dépense d’AME totale (France entière), celle de Bobigny 9 % et celle de Cayenne 6 %.
 
-##### Évolution du nombre d’usagers concernés par l’AME (pour la France entière)
-
 <!-- tableau id=p085-t472 pages=85 -->
-Évolution du nombre d’usagers concernés par l’AME (pour la France entière)
+- **Titre** : Évolution du nombre d’usagers concernés par l’AME (pour la France entière)
 
 |  | Nombre de bénéficiaires de l’AME |
 | --- | --- |
@@ -2433,10 +2368,8 @@ L’enveloppe des crédits des « Autres AME » est reconduite pour 2026 à haut
 
 #### ACTION (0,7 %)
 
-#### 03 – Fonds d'indemnisation des victimes de l'amiante
-
 <!-- tableau id=p090-t286 pages=90 -->
-03 – Fonds d'indemnisation des victimes de l'amiante
+- **Titre** : 03 – Fonds d'indemnisation des victimes de l'amiante
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2580,7 +2513,7 @@ Des dispositions conventionnelles nationales définissent la chronique effective
 #### 1.1 – Nombre d'établissements de santé soutenus dans leurs investissements "du quotidien"
 
 <!-- tableau id=p096-t341 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2611,7 +2544,7 @@ La cible ayant été atteinte pour la dernière demande de paiement de la France
 #### 1.2 – Nombre de projets d’investissement dans la construction, la rénovation énergétique et la modernisation d’établissements de santé > 20 millions d’euros
 
 <!-- tableau id=p097-t271 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2648,7 +2581,7 @@ La cible ayant été atteinte pour la dernière demande de paiement de la France
 #### 2.1 – Nombre d'établissements pour personnes âgées (EHPAD, résidences autonomie, habitats inclusifs ou tiers-lieux) dans lesquels des projets de rénovation, de construction ou de reconstruction ont été réalisés
 
 <!-- tableau id=p098-t299 pages=98 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2683,10 +2616,8 @@ La cible de 600 établissements devrait ainsi être atteinte au 30 juin 2026 con
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p100-t267 pages=100 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2696,10 +2627,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 242 000 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p100-t398 pages=100 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2712,10 +2641,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 101 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p101-t236 pages=101 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2727,10 +2654,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2028 | 242 000 000 |  | 242 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p101-t511 pages=101 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2749,10 +2674,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p102-t254 pages=102 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2767,20 +2690,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p103-t296 pages=103 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 242 000 000 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 242 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p103-t411 pages=103 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2792,10 +2711,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 242 000 000 0 0 0
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p103-t643 pages=103 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -2809,10 +2726,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 #### ACTION (100,0 %)
 
-#### 02 – Ségur investissement du PNRR
-
 <!-- tableau id=p104-t213 pages=104 -->
-02 – Ségur investissement du PNRR
+- **Titre** : 02 – Ségur investissement du PNRR
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

@@ -180,7 +180,7 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et d�
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p010-t644 pages=10 -->
-Plafonds de la mission (en millions d’euros)
+- **Titre** : Plafonds de la mission (en millions d’euros)
 
 |  | LFI 2015 hors contribution de l’État au CAS pensions | LFI 2016 hors contribution de l’État au CAS pensions | PLF 2017 hors contribution de l’État au CAS pensions | PLF 2017 |
 | --- | --- | --- | --- | --- |
@@ -202,7 +202,7 @@ Il convient au préalable de noter que pour les indicateurs de programme, sauf e
 ### OBJECTIF MCB.1 (P175.2) : Accroître l'accès du public au patrimoine national
 
 <!-- tableau id=p011-t314 pages=11 -->
-Indicateur P175.2.2 : Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
+- **Titre** : Indicateur P175.2.2 : Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -214,7 +214,7 @@ Indicateur P175.2.2 : Fréquentation des institutions patrimoniales et architect
 ### OBJECTIF MCB.2 (P224.1) : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
 <!-- tableau id=p011-t528 pages=11 -->
-Indicateur P224.1.1 : Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
+- **Titre** : Indicateur P224.1.1 : Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -229,7 +229,7 @@ Indicateur P224.1.1 : Taux d’insertion professionnelle des diplômés de l'ens
 ### Indicateur P224.2.1 : Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et
 
 <!-- tableau id=p011-t717 pages=11 -->
-culturelle (du point de vue de l'usager)
+- **Titre** : culturelle (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -242,7 +242,7 @@ culturelle (du point de vue de l'usager)
 ### OBJECTIF MCB.4 (P131.1) : Inciter à l'innovation et à la diversité de la création
 
 <!-- tableau id=p012-t192 pages=12 -->
-Indicateur P131.1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création (du point de vue du citoyen)
+- **Titre** : Indicateur P131.1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -359,7 +359,9 @@ Ces résultats sont stables comparés à ceux du PLF 2016.
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p017-t361 pages=17 unite="(en milliers d’euros)" -->
+<!-- tableau id=p017-t361 pages=17 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P131 – Création | 777 839 |  | \+77 014 | 854 853 | \+9,9 % |
@@ -382,7 +384,9 @@ Ces résultats sont stables comparés à ceux du PLF 2016.
 | Total de la Mission | 2 920 035 | 0 | -35 888 | 2 884 147 | -1,2 % |
 <!-- /tableau -->
 
-<!-- tableau id=p017-t715 pages=17 unite="(en milliers d’euros)" -->
+<!-- tableau id=p017-t715 pages=17 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | \+35 888 |
@@ -604,7 +608,7 @@ Enfin, le ministère s’engage à améliorer la qualité de la maîtrise d’ou
 ### INDICATEUR 1.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p026-t257 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -628,7 +632,7 @@ Conformément aux recommandations du rapport de la mission d’audit de modernis
 ### INDICATEUR 1.2 Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p026-t651 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -652,7 +656,7 @@ Le ministère s’engage à maintenir un taux de prescription de diagnostics (en
 ### INDICATEUR 1.3 Qualité de la maîtrise d'ouvrage Etat
 
 <!-- tableau id=p027-t390 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -701,7 +705,7 @@ Tout en veillant à maintenir une fréquentation élevée de ses institutions, l
 ### INDICATEUR 2.1 Accessibilité des collections au public
 
 <!-- tableau id=p029-t171 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -734,7 +738,7 @@ Parallèlement à l’accessibilité physique des collections, le ministère vei
 ### INDICATEUR 2.2 mission Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p030-t171 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -769,7 +773,7 @@ Le ministère entend consolider le niveau de fréquentation de ses institutions 
 ### INDICATEUR 2.3 Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p031-t242 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -807,7 +811,7 @@ Le ministère s’engage également à encourager le développement du taux de r
 ### INDICATEUR 3.1 Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p032-t688 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -832,7 +836,7 @@ L’objectif visé consiste à ce que les partenaires engagent plus de 2 euros p
 ### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p033-t361 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,10 +864,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t255 pages=34 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -877,10 +879,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 | Total | 436 220 699 | 146 090 814 | 273 058 719 | 108 645 195 | 964 015 427 | 4 750 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t473 pages=34 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -899,10 +899,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t255 pages=35 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -916,10 +914,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 | Total | 434 211 004 | 132 164 471 | 253 127 890 | 89 025 910 | 908 529 275 | 4 750 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t473 pages=35 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -936,10 +932,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 <!-- p. 36 -->
 <!-- entete-page: 36 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p036-t237 pages=36 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -971,10 +965,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
-
-<!-- tableau id=p037-t352 pages=37-39 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
+<!-- tableau id=p037-t352 pages=37-39 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -1013,10 +1006,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p040-t224 pages=40 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1032,10 +1023,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p040-t486 pages=40 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,7 +1064,9 @@ Le solde de l’ensemble des transferts du programme 175 « Patrimoines » est d
 
 La construction du centre de conservation et de ressources (CCR) du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l'étude des collections, a fait l'objet d'un partenariat public-privé (PPP) avec la société civile immobilière 2C Marseille (ICADE) conclu le 9 décembre 2009, pour une durée de 25 ans à compter de la prise de possession du bâtiment. Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l'issue de celui-ci en 2037.
 
-<!-- tableau id=p041-t631 pages=41 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p041-t631 pages=41 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 34,7 | 0 | 0 | 0 | 0 | 0 | 34,7 |
@@ -1100,7 +1091,7 @@ Les coûts du PPP se répartissent comme suit :
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p042-t177 pages=42 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1115,7 +1106,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p042-t372 pages=42 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1130,7 +1121,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p042-t564 pages=42 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2017 | CP sur engagements à couvrir après 2017 |
 | --- | --- |
@@ -1160,10 +1151,9 @@ Les exemples suivants peuvent être cités parmi les principales opérations qui
 
 - pour les musées : l’aménagement du pôle d’étude et de conservation des collections des musées de Strasbourg dans le Grand-Est et la poursuite de la rénovation du musée de la résistance à Saint Marcel en Bretagne.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p043-t431 pages=43-45 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p043-t431 pages=43-45 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -1266,20 +1256,16 @@ Le montant 2017 des dotations en fonds propres comprend 0,19 M€ de crédits à
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p046-t191 pages=46 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 571 143 950 |  | 956 981 200 | 878 767 643 | 649 357 507 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p046-t322 pages=46 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -1291,10 +1277,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 910 891 815 | 241 403 915 | 146 791 702 | 319 035 502 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p046-t542 pages=46 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -1318,10 +1302,8 @@ La prévision de consommation de CP en 2017 sur AE engagées antérieurement s�
 
 ACTION N° 01 39,0 %
 
-### Patrimoine monumental
-
 <!-- tableau id=p047-t222 pages=47 -->
-Patrimoine monumental
+- **Titre** : Patrimoine monumental
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1366,10 +1348,8 @@ Une politique d'élargissement des publics est systématiquement conduite dans l
 
 Cette mission d’ouverture à un large public est partagée par le Centre des monuments nationaux (CMN), mais également par les établissements comme Versailles, le Louvre, le Palais de Chaillot (Cité de l'architecture et du patrimoine notamment), Fontainebleau, Chambord, ainsi que les châteaux de Compiègne ou de Pau, qui assurent eux-mêmes l’accueil du public. La Médiathèque de l'architecture et du patrimoine (MAPA) assure quant à elle la collecte, la conservation et la communication au public et aux chercheurs d'une documentation très riche sur les monuments historiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t544 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1546,10 +1526,8 @@ Le fonds 834 (1,5 M€ en AE et en CP) est dédié à l'indemnisation de dommage
 
 ACTION N° 02 3,3 %
 
-### Architecture
-
 <!-- tableau id=p054-t428 pages=54 -->
-Architecture
+- **Titre** : Architecture
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1603,10 +1581,8 @@ L’intervention directe sur les espaces protégés est complétée par la mise 
 <!-- p. 56 -->
 <!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p056-t156 pages=56 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1635,7 +1611,7 @@ Les subventions pour charges de service public s’élèvent à 17,26 M€ en AE
 Par ailleurs 0,03 M€ en AE=CP sont également prévus au titre de la compensation de la gratuité d’accès aux collections permanentes des personnels de l’éducation nationale.
 
 <!-- tableau id=p056-t601 pages=56 -->
-Pour de plus amples détails sur cet opérateur, se reporter au volet « Opérateurs » du PAP.
+- **Titre** : Pour de plus amples détails sur cet opérateur, se reporter au volet « Opérateurs » du PAP.
 
 |  |
 | --- |
@@ -1671,10 +1647,8 @@ La dotation en fonds propres en faveur de la Cité de l'architecture et du patri
 
 ACTION N° 03 38,5 %
 
-### Patrimoine des musées de France
-
 <!-- tableau id=p057-t584 pages=57 -->
-Patrimoine des musées de France
+- **Titre** : Patrimoine des musées de France
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1732,10 +1706,8 @@ La politique territoriale des musées vise à irriguer les régions de projets c
 <!-- p. 59 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p059-t156 pages=59 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1903,10 +1875,8 @@ Ces crédits permettent de financer les investissements des établissements suiv
 
 ACTION N° 04 3,7 %
 
-### Patrimoine archivistique et célébrations nationales
-
 <!-- tableau id=p064-t432 pages=64 -->
-Patrimoine archivistique et célébrations nationales
+- **Titre** : Patrimoine archivistique et célébrations nationales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1945,10 +1915,8 @@ Il organise et coordonne le comité interministériel aux archives de France (CI
 
 Il abrite la mission aux commémorations nationales. Chargée d’établir la liste des anniversaires célébrés chaque année au nom de l'État et de réaliser le recueil qui la matérialise cette mission accompagne les porteurs de projet en coordonnant, si nécessaire, les initiatives, en veillant à leur valorisation et en diffusant l'information sur les manifestations programmées par l'intermédiaire de son site Internet. Elle travaille en étroite collaboration avec les DRAC qui suivent les projets dans leur circonscription.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t466 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2030,10 +1998,8 @@ Investissement 4 M€ en AE=CP sont destinés aux services d’archives départe
 
 ACTION N° 07 0,3 %
 
-### Patrimoine linguistique
-
 <!-- tableau id=p067-t515 pages=67 -->
-Patrimoine linguistique
+- **Titre** : Patrimoine linguistique
 
 | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- |
@@ -2078,10 +2044,8 @@ Le ministère de la Culture et de la Communication contribue à promouvoir et à
 
 La redéfinition d’une politique publique en faveur de la pluralité linguistique interne doit pouvoir s'appuyer sur un ensemble d'enquêtes scientifiques destinées à mesurer la place des langues parlées en France dans les différents champs de la vie économique, sociale et culturelle. Les travaux de l'observatoire des pratiques linguistiques permettent d’éclairer la décision publique dans ce domaine.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t544 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2117,10 +2081,8 @@ Les moyens alloués à la politique linguistique contribuent à faire du frança
 
 ACTION N° 08 1,0 %
 
-### Acquisition et enrichissement des collections publiques
-
 <!-- tableau id=p069-t578 pages=69 -->
-Acquisition et enrichissement des collections publiques
+- **Titre** : Acquisition et enrichissement des collections publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2147,10 +2109,8 @@ Pour remplir ces objectifs, l'État s'est doté d'un ensemble de moyens d'action
 
 Afin de conforter l’attractivité des musées sur le territoire, le ministère de la Culture et de la Communication favorise également les politiques d’acquisition des collectivités territoriales, par des actions de veille et d’expertise technique, ainsi que par un soutien financier apporté aux projets les plus significatifs. Ce soutien passe, dans toutes les régions, par les Fonds régionaux d’acquisition pour les musées (FRAM), abondés conjointement par l’État et les Régions. Les projets d’acquisition les plus remarquables peuvent quant à eux bénéficier du Fonds du patrimoine.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t478 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2208,10 +2168,8 @@ Dans les musées nationaux ayant le statut d’opérateur, d’autres sources de
 
 ACTION N° 09 14,1 %
 
-### Patrimoine archéologique
-
 <!-- tableau id=p072-t361 pages=72 -->
-Patrimoine archéologique
+- **Titre** : Patrimoine archéologique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2264,10 +2222,8 @@ L'ensemble des informations collectées qui identifient, localisent et décriven
 
 2,5 M€ sont prévus pour le remboursement de l’avance consentie par l’Agence France Trésor (AFT) à l’Inrap. Ce montant sera pris sur les crédits de l’action 09 ou des autres actions du programme 175.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p073-t656 pages=73 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2349,10 +2305,9 @@ Les crédits d’intervention centraux sont constitués de 0,55 M€ en AE=CP et
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p076-t294 pages=76 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p076-t294 pages=76 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2371,10 +2326,8 @@ Le montant 2017 des dotations en fonds propres comprend 0,19 M€ de crédits à
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p077-t198 pages=77 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2400,10 +2353,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (1)  La réalisation 2015 reprend la présentation du RAP 2015. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p077-t729 pages=77-78 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) | LFI 2016 (3) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2428,10 +2379,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1)  La réalisation 2015 reprend la présentation du RAP 2015. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p078-t397 pages=78 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2496,10 +2445,9 @@ L’année 2017 sera marquée par :
 
 - la participation de l’établissement à la mise en œuvre de la Stratégie nationale pour l’architecture. L’établissement devra par ailleurs poursuivre ses efforts pour maîtriser ses dépenses et se conformer à la réglementation budgétaire et comptable dans l’accomplissement des missions prévues dans son décret statutaire. Il poursuivra par ailleurs une politique de développement de ses ressources propres, en maintenant un haut niveau de fréquentation et en développant les ressources liées aux mécénats, aux partenariats, aux concessions et aux locations d’espace.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p080-t436 pages=80 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p080-t436 pages=80 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2520,7 +2468,7 @@ La subvention pour charges de service public (SCSP) s’élève en PLF 2017 à 1
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p081-t168 pages=81 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2536,7 +2484,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p081-t373 pages=81 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2550,7 +2498,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p081-t553 pages=81 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2567,14 +2515,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 21 550 | 21 050 | Total des recettes | 21 050 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p082-t130 pages=82 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -2588,10 +2536,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 0 | Total des financements | 0 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p082-t343 pages=82 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p082-t343 pages=82 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2604,10 +2551,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 9 664 | 9 664 | 10 440 | 10 440 |  |  | 1 446 | 946 | 21 550 | 21 050 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p082-t546 pages=82 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p082-t546 pages=82 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2659,10 +2605,9 @@ Une large part des investissements concerne les opérations de restauration et d
 
 Le CMN poursuivra en 2017 la réalisation de son plan de restauration des monuments nationaux. Parmi les opérations déjà lancées, les travaux pour la réouverture de la colonne de Juillet, la restauration du clos et couvert du château de Rambouillet, la restauration des ouvrages en superstructure de la Sainte-Chapelle de Vincennes et la restauration des couvertures du château de Voltaire à Ferney-Voltaire (Ain), seront poursuivis. Le CMN a par ailleurs été désigné comme affectataire unique de l’Hôtel de la Marine après le départ de l’état-major de la Marine nationale en janvier 2016. Il est ainsi chargé de mener les travaux de réhabilitation nécessaires à l’ouverture au public de ce monument remarquable et à sa mise en valeur, selon un plan d’intervention adapté aux contraintes du lieu et au plan de financement projeté.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p084-t370 pages=84 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p084-t370 pages=84 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2689,7 +2634,7 @@ La subvention pour charges de service public (SCSP) s’élève en PLF 2017 à 8
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p085-t168 pages=85 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2705,7 +2650,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p085-t373 pages=85 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2719,7 +2664,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p085-t553 pages=85 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2736,14 +2681,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 229 476 | 149 682 | Total des recettes | 115 123 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 34 559 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p086-t130 pages=86 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -2758,10 +2703,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 36 609 | Total des financements | 36 609 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p086-t343 pages=86 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p086-t343 pages=86 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2772,10 +2716,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 49 056 | 49 056 | 40 221 | 43 490 |  |  | 140 199 | 57 136 | 229 476 | 149 682 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p086-t521 pages=86 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p086-t521 pages=86 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2823,10 +2766,9 @@ Les dépenses d’investissement prévues en 2016 sont ramenées à 13,3 M€ (-
 
 L’année 2017 sera marquée par le lancement d’études préalables en vue d’un schéma directeur de travaux de mise aux normes du Centre avec la signature d'une convention de mandat d'études, et par l'ouverture d'un nouveau Centre Pompidou Provisoire en Corée. Le Centre accentuera en 2017 ses efforts en matière de maîtrise de ses charges, de pilotage du coût de ses expositions, et de développement de ses ressources propres, notamment au moyen d’une programmation culturelle attractive (dont les expositions Cy Twombly et David Hockney).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p088-t294 pages=88 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p088-t294 pages=88 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2848,7 +2790,7 @@ Les dotations en fonds propres sont également en progression sensible par rappo
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p088-t624 pages=88 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2867,7 +2809,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
 <!-- tableau id=p089-t144 pages=89 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2881,7 +2823,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p089-t324 pages=89 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2898,11 +2840,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 109 138 | 116 544 | Total des recettes | 115 192 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 1 352 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p089-t542 pages=89 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -2920,10 +2862,9 @@ Autorisations budgétaires (en milliers d’euros)
 <!-- p. 90 -->
 <!-- entete-page: 90 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p090-t148 pages=90 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p090-t148 pages=90 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2935,10 +2876,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 58 681 | 58 681 | 34 716 | 44 552 |  |  | 15 741 | 13 311 | 109 138 | 116 544 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p090-t330 pages=90 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p090-t330 pages=90 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2959,7 +2899,7 @@ Le plafond des emplois rémunérés par l’opérateur s’établit à 1 018 ETP
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p090-t568 pages=90 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Prévision de consommation en 2017 (3) › Crédits engagés | Prévision de consommation en 2017 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2969,7 +2909,7 @@ En tant qu’opérateur intermédiaire (en milliers d’euros)
 (1)  Sur la base des conventions d’attribution signées du commissariat général à l’investissement (CGI). (2)  Reprise des données figurant au RAP 2015. (3)  Prévision de consommation de l’année 2017 (entre le 01/01/2017 et le 31/12/2017).
 
 <!-- tableau id=p090-t674 pages=90 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Prévision de crédits à recevoir au titre de 2017 (3) | Prévision de consommation en 2017 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -3018,10 +2958,9 @@ Sur le plan de la programmation culturelle, après une saison 2015-2016 recentr�
 
 L’établissement poursuivra par ailleurs le développement de ses ressources propres et la maîtrise de ses dépenses, dans un souci de soutenabilité pluriannuelle.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p092-t570 pages=92 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p092-t570 pages=92 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3045,7 +2984,7 @@ La subvention pour charges de service public (SCSP) versée par le P175 s’él�
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p093-t168 pages=93 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3061,7 +3000,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p093-t373 pages=93 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3075,7 +3014,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p093-t553 pages=93 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -3092,14 +3031,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 16 413 | 56 914 | Total des recettes | 54 294 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 2 620 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p094-t130 pages=94 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3113,10 +3052,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 2 620 | Total des financements | 2 620 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p094-t343 pages=94 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p094-t343 pages=94 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3128,10 +3066,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 16 413 | 16 413 |  | 34 244 |  |  |  | 6 257 | 16 413 | 56 914 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p094-t534 pages=94 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p094-t534 pages=94 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3209,10 +3146,9 @@ Un premier bilan pourra être tiré de la réouverture au public de la galerie d
 
 Le service d’accès privilégié des établissements scolaires, des publics éloignés de la culture et des personnes handicapées le lundi, jour habituel de fermeture du musée, sera pleinement opérationnel en 2017, après une phase de mise en place au deuxième semestre 2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p096-t598 pages=96 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p096-t598 pages=96 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3233,7 +3169,7 @@ La subvention d’investissement Monuments historiques s’élève en PLF 2017 �
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p097-t168 pages=97 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3249,7 +3185,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p097-t373 pages=97 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3263,7 +3199,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p097-t553 pages=97 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -3280,14 +3216,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 86 933 | 83 255 | Total des recettes | 79 522 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 3 733 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p098-t130 pages=98 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3302,10 +3238,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 5 123 | Total des financements | 5 123 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p098-t343 pages=98 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p098-t343 pages=98 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3316,10 +3251,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 19 354 | 19 354 | 36 286 | 34 328 | 0 | 0 | 31 293 | 29 573 | 86 933 | 83 255 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p098-t521 pages=98 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p098-t521 pages=98 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3369,10 +3303,9 @@ Le château de Fontainebleau maintiendra en 2017 ses efforts en matière de dév
 <!-- p. 100 -->
 <!-- entete-page: 100 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p100-t158 pages=100 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p100-t158 pages=100 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3386,7 +3319,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p100-t338 pages=100 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3402,7 +3335,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p100-t543 pages=100 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3419,7 +3352,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 101 -->
 
 <!-- tableau id=p101-t130 pages=101 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -3436,11 +3369,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 17 775 | 15 677 | Total des recettes | 16 553 |
 | Solde budgétaire (excédent) |  | 876 | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p101-t349 pages=101 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3454,10 +3387,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 876 | Total des financements | 876 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p101-t561 pages=101 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p101-t561 pages=101 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3472,10 +3404,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 102 -->
 <!-- entete-page: 102 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p102-t148 pages=102 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p102-t148 pages=102 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3499,10 +3430,9 @@ Le plafond des emplois de l’opérateur rémunérés sur le titre 2 du ministè
 
 ### Etablissement public du domaine de Chambord
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p102-t489 pages=102 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p102-t489 pages=102 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3522,10 +3452,9 @@ La subvention d’investissement dédiée à l’entretien et à la restauration
 <!-- p. 103 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 103 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p103-t148 pages=103 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p103-t148 pages=103 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3601,10 +3530,9 @@ Les enjeux de l’année 2017 seront les suivants :
 <!-- p. 105 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 105 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p105-t158 pages=105 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p105-t158 pages=105 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3631,7 +3559,7 @@ La subvention pour charges de service public allouée par le programme 186 à de
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p105-t566 pages=105 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3650,7 +3578,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 106 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p106-t130 pages=106 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3664,7 +3592,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p106-t311 pages=106 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -3678,11 +3606,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 159 156 | 159 156 | Total des recettes | 159 854 |
 | Solde budgétaire (excédent) |  | 698 | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p106-t529 pages=106 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3700,10 +3628,9 @@ Autorisations budgétaires (en milliers d’euros)
 <!-- p. 107 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 107 -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p107-t148 pages=107 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p107-t148 pages=107 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3716,10 +3643,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 98 604 | 98 604 | 58 957 | 58 957 |  |  | 1 595 | 1 595 | 159 156 | 159 156 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p107-t330 pages=107 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p107-t330 pages=107 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3737,10 +3663,9 @@ Le plafond des emplois rémunérés par l’opérateur s’établit à 2065 ETPT
 
 ### Musée des arts décoratifs
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p107-t560 pages=107 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p107-t560 pages=107 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3758,10 +3683,9 @@ La SCSP s’élève à 15 170 102 € (en AE=CP) en hausse de 320 000 € (AE=CP
 <!-- p. 108 -->
 <!-- entete-page: 108 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p108-t162 pages=108 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p108-t162 pages=108 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3798,10 +3722,9 @@ Le budget initial 2016 dégage un résultat prévisionnel de +93 k€ (contre +1
 
 Après avoir effectué le premier renouvellement de la section « agricultures » de la Galerie de la Méditerranée et commencé la réutilisation des salles du Fort-Saint-Jean pour répondre aux besoins fonctionnels en termes d’accueil (création d’un accueil et déplacement de la librairie-boutique notamment) au cours de l’année 2016, le MuCEM poursuivra en 2017 cette refonte muséographique en créant des salles d’interprétation du Fort et une galerie d’actualité Concernant la programmation culturelle, l’exposition « Café in » aura lieu du 25 octobre 2016 au 29 janvier 2017, l’exposition « Après Babel, traduire » du 13 décembre 2016 au 20 mars 2017 et l’exposition « Vies d’ordures » consacrée à la gestion des ordures en Méditerranée sera présentée du 21 mars au 28 août 2017.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p109-t382 pages=109 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p109-t382 pages=109 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3815,7 +3738,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p109-t562 pages=109 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3834,7 +3757,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 110 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p110-t130 pages=110 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3848,7 +3771,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p110-t311 pages=110 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -3862,11 +3785,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 32 723 | 24 972 | Total des recettes | 23 238 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 1 734 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p110-t529 pages=110 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3880,10 +3803,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 1 734 | Total des financements | 1 734 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p110-t741 pages=110-111 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p110-t741 pages=110-111 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3902,10 +3824,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 111 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 111 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p111-t340 pages=111 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p111-t340 pages=111 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3955,10 +3876,9 @@ L'établissement public du musée d’Orsay et du musée de l’Orangerie poursu
 
 Un centre d’études sur les Nabis, dédié à la recherche, la mise en valeur et le suivi des collections ayant trait à ce mouvement artistique, sera mis en place au sein de l’établissement en 2017. Dernier grand chantier de la transformation du musée d’Orsay entreprise en 2007, la rénovation des espaces muséographiques du médian Seine se poursuivra jusqu’en 2018. Le plan d’investissement pluriannuel comporte également les opérations de clos et couvert programmées dans les prochaines années, à l’issue du diagnostic sur l’état sanitaire du bâtiment rendu par l’architecte en chef des monuments historiques en 2014 : la façade Nord, la verrière de la nef et le tympan est. Il intègre également plusieurs lignes de dépenses susceptibles de permettre l’accueil d’une donation exceptionnelle dans les murs du musée d’Orsay dans les prochaines années, impliquant la création de nouveaux espaces muséographiques, ainsi qu’un transfert de la bibliothèque et de la documentation vers les espaces de l’hôtel de Mailly-Nesle, quai Voltaire à Paris.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p113-t292 pages=113 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p113-t292 pages=113 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3976,7 +3896,7 @@ La subvention pour charges de service public prévue au PLF 2017 s’élève à 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p113-t547 pages=113 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3995,7 +3915,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 114 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p114-t130 pages=114 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4009,7 +3929,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p114-t311 pages=114 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -4026,11 +3946,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 54 077 | 50 836 | Total des recettes | 48 097 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 2 739 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p114-t529 pages=114 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -4045,10 +3965,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 2 739 | Total des financements | 2 739 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p114-t741 pages=114-115 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p114-t741 pages=114-115 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4063,10 +3982,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 115 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 115 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p115-t281 pages=115 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p115-t281 pages=115 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -4117,10 +4035,9 @@ Le montant de la subvention d’investissement est de 6,6 M€ net de gel en 201
 
 Le Louvre maintiendra en 2017 ses efforts en matière de développement de ses ressources propres, notamment au moyen d’une programmation culturelle attractive (exposition Vermeer) et de la maîtrise de ses dépenses de fonctionnement. Le musée poursuivra également la rénovation du palais, notamment sur le plan technique (schéma directeur incendie, schéma directeur accessibilité, schéma directeur énergie, etc.), ainsi que les travaux d'entretien du jardin des Tuileries. Par ailleurs, le projet de construction d’un centre de réserves à Lens se poursuivra en vue du transfert à terme des collections actuellement situées dans des réserves en zone inondable.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p116-t711 pages=116-117 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p116-t711 pages=116-117 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4143,7 +4060,7 @@ Le musée du Louvre bénéficie par ailleurs, comme en LFI 2016, d’une subvent
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p117-t364 pages=117 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4159,7 +4076,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p117-t570 pages=117 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4176,7 +4093,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: 118 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p118-t130 pages=118 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -4193,11 +4110,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 234 631 | 245 304 | Total des recettes | 218 658 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 26 646 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p118-t349 pages=118 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -4212,10 +4129,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 26 646 | Total des financements | 26 646 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p118-t561 pages=118 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p118-t561 pages=118 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4230,10 +4146,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 119 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 119 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p119-t148 pages=119 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p119-t148 pages=119 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -4251,10 +4166,9 @@ Le plafond des emplois rémunérés par l’opérateur est de 2006 ETPT en PLF 2
 
 ### Musée Guimet
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p119-t415 pages=119 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p119-t415 pages=119 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4274,10 +4188,9 @@ La subvention pour charges de service public s’élève en PLF 2017 à 3 847 23
 <!-- p. 120 -->
 <!-- entete-page: 120 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p120-t148 pages=120 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p120-t148 pages=120 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -4299,10 +4212,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 A compter du 1er janvier 2017 les musées nationaux J.J. Henner et G. Moreau sont regroupés au sein d’une entité unique : l’établissement public du musée national J.J. Henner et du musée national G. Moreau.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p120-t458 pages=120 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p120-t458 pages=120 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4324,10 +4236,9 @@ La subvention pour charges de service public (SCSP) du nouvel établissement pub
 <!-- p. 121 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 121 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p121-t148 pages=121 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p121-t148 pages=121 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -4351,10 +4262,9 @@ Le plafond des emplois de l’opérateur rémunérés sur le titre 2 du ministè
 
 ### Musée Picasso
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p121-t494 pages=121 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p121-t494 pages=121 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4370,10 +4280,9 @@ La subvention pour charges de service public s’élève en PLF 2017 à 3 609 23
 <!-- p. 122 -->
 <!-- entete-page: 122 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p122-t148 pages=122 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p122-t148 pages=122 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -4434,10 +4343,9 @@ La subvention pour charges de service public de la RMN-GP en 2016 s'élève à 2
 
 L’établissement intensifiera en 2017 sa politique de maîtrise des dépenses et cherchera à retrouver un haut niveau de recettes culturelles et commerciales. Il poursuivra les études liées au schéma directeur de restauration et d’aménagement du Grand Palais. Il mettra en œuvre le plan d’actions relatif aux librairie-boutiques présenté en conseil d’administration fin 2016. L'établissement proposera une programmation plus attractive pour le grand public (Rodin, Gauguin, etc.) au sein des Galeries nationales du Grand-Palais. Quatre expositions seront par ailleurs organisées dans les musées services à compétence nationale. L’année 2017 se caractérise également par la poursuite de la mise en œuvre de la convention entre la RMN-GP et les musées nationaux à statut service à compétence nationale, exécutoire depuis le 7 janvier 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p123-t552 pages=123 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p123-t552 pages=123 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4463,7 +4371,7 @@ La subvention d’investissement spécifique relative à la restauration du monu
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p124-t230 pages=124 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4479,7 +4387,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p124-t435 pages=124 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4492,10 +4400,9 @@ Tableau de financement abrégé (en milliers d’euros)
 | Apport au fonds de roulement | 4 023 |  | Prélèvement sur le fonds de roulement |  | 6 676 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p124-t633 pages=124 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p124-t633 pages=124 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -4525,7 +4432,7 @@ Le plafond des emplois de l’opérateur rémunérés sur le titre 2 du ministè
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p125-t256 pages=125 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Prévision de crédits à recevoir au titre de 2017 (3) | Prévision de consommation en 2017 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -4580,10 +4487,9 @@ Entre octobre 2016 et janvier 2017, l’exposition « Vivre » présentera  la c
 <!-- p. 127 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 127 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p127-t158 pages=127 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p127-t158 pages=127 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4607,7 +4513,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p127-t518 pages=127 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4626,7 +4532,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 128 Patrimoines Programme n° 175 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p128-t130 pages=128 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4640,7 +4546,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p128-t311 pages=128 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -4657,11 +4563,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 11 912 | 10 226 | Total des recettes | 11 062 |
 | Solde budgétaire (excédent) |  | 836 | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p128-t529 pages=128 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -4679,10 +4585,9 @@ Autorisations budgétaires (en milliers d’euros)
 <!-- p. 129 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 175 Patrimoines 129 -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p129-t148 pages=129 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p129-t148 pages=129 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4695,10 +4600,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 4 433 | 4 433 | 3 993 | 4 343 |  |  | 3 486 | 1 450 | 11 912 | 10 226 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p129-t343 pages=129 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p129-t343 pages=129 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -4795,10 +4699,8 @@ La mise en œuvre de la politique en faveur de la création s’appuie sur :
 
 - un réseau dense de structures de création et de diffusion sur l’ensemble du territoire, financé en partenariat avec les collectivités territoriales (centres dramatiques nationaux, scènes nationales, centres chorégraphiques nationaux, théâtres lyriques, compagnies et ensembles, orchestres, centres de développement chorégraphique, scènes de musiques actuelles, fonds régionaux d’art contemporain, centres d’art, etc.).
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p135-t594 pages=135 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -4827,7 +4729,7 @@ Le ministère de la Culture et de la Communication favorise la création et la p
 ### INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
 <!-- tableau id=p136-t355 pages=136 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4861,7 +4763,7 @@ Le renouvellement des compagnies peut s’effectuer par l’action des commissio
 ### INDICATEUR 1.2 Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p137-t390 pages=137 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4898,7 +4800,7 @@ Les indicateurs 2.1 et 2.2 mesurent l’équilibre financier des principaux opé
 ### INDICATEUR 2.1 Équilibre financier des opérateurs
 
 <!-- tableau id=p138-t270 pages=138 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4929,7 +4831,7 @@ Parallèlement à la recherche de nouveaux financements, le niveau des subventio
 ### INDICATEUR 2.2 Promotion de l'emploi artistique
 
 <!-- tableau id=p139-t328 pages=139 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4961,7 +4863,7 @@ Le ministère de la Culture et de la Communication entend développer la fréque
 ### INDICATEUR 3.1 Fréquentation des lieux subventionnés
 
 <!-- tableau id=p140-t406 pages=140 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5010,7 +4912,7 @@ La France est aujourd’hui globalement bien équipée en lieux de diffusion. En
 ### INDICATEUR 4.1 Effort de diffusion territoriale
 
 <!-- tableau id=p142-t316 pages=142 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5038,7 +4940,7 @@ L’intégration de galeries d'exposition au sein même des locaux des nouveaux 
 ### INDICATEUR 4.2 Intensité de représentation et de diffusion des spectacles
 
 <!-- tableau id=p143-t217 pages=143 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5073,10 +4975,8 @@ Le second sous-indicateur mesure la durée d’exploitation moyenne des spectacl
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p144-t255 pages=144 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5085,10 +4985,8 @@ Le second sous-indicateur mesure la durée d’exploitation moyenne des spectacl
 | Total | 291 599 643 | 43 586 834 | 447 343 487 | 13 126 000 | 795 655 964 | 200 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p144-t411 pages=144 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5102,10 +5000,8 @@ Le second sous-indicateur mesure la durée d’exploitation moyenne des spectacl
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p145-t255 pages=145 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5114,10 +5010,8 @@ Le second sous-indicateur mesure la durée d’exploitation moyenne des spectacl
 | Total | 283 165 287 | 11 786 834 | 429 768 467 | 12 526 000 | 737 246 588 | 350 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p145-t410 pages=145 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5129,10 +5023,8 @@ Le second sous-indicateur mesure la durée d’exploitation moyenne des spectacl
 <!-- p. 146 -->
 <!-- entete-page: 146 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p146-t237 pages=146 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -5162,10 +5054,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
-
-<!-- tableau id=p147-t352 pages=147-148 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+<!-- tableau id=p147-t352 pages=147-148 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -5191,10 +5082,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
 <!-- p. 148 -->
 <!-- entete-page: 148 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p148-t440 pages=148-149 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p148-t440 pages=148-149 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -5218,10 +5108,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p150-t224 pages=150 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5232,10 +5120,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p150-t423 pages=150 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5258,7 +5144,7 @@ MESURES DE TRANSFERTS
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p151-t164 pages=151 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5268,7 +5154,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p151-t304 pages=151 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5278,7 +5164,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p151-t442 pages=151 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2017 | CP sur engagements à couvrir après 2017 |
 | --- | --- |
@@ -5289,10 +5175,9 @@ La totalité des AE des contrats de projet État-Région (CPER) 2007-2014 a ét�
 
 Concernant la génération de CPER 2015-2020, certaines contractualisations ont porté sur des enveloppes qui ont vocation à être ventilées par projets dans les mois à venir. La ventilation par action indiquée ici est donc en partie indicative. Parmi les projets soutenus en 2017, on peut citer le CDN les Amandiers à Nanterre, la scène nationale de Clermont-Ferrand ou le centre régional de la Photographie dans les Hauts-de-France.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p151-t647 pages=151-152 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p151-t647 pages=151-152 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -5354,20 +5239,16 @@ La caisse nationale de retraite de l’Opéra national de Paris ainsi que la cai
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p153-t191 pages=153 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 61 148 571 |  | 748 439 289 | 748 919 223 | 60 668 637 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p153-t322 pages=153 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -5379,10 +5260,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 777 839 371 | 36 754 998 | 23 766 440 | 18 163 792 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p153-t542 pages=153 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -5402,10 +5281,8 @@ Pour ce qui concerne les crédits d’investissement déconcentrés, on estime q
 
 ACTION N° 01 88,6 %
 
-### Soutien à la création, à la production et à la diffusion du spectacle vivant
-
 <!-- tableau id=p154-t222 pages=154 -->
-Soutien à la création, à la production et à la diffusion du spectacle vivant
+- **Titre** : Soutien à la création, à la production et à la diffusion du spectacle vivant
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5446,10 +5323,8 @@ Enfin, le ministère intervient dans le champ du spectacle vivant par l’adapta
 
 Après l’attribution de crédits en 2016 visant à financer les mesures annoncées à la suite des Assises de la Jeune Création en faveur des équipes artistiques, les moyens substantiels accordés au titre de l'année 2017 pour cette action (+ 25,2 M€ par rapport au PLF 2016) conforteront la structuration des réseaux du spectacle vivant avec l’ambition de répondre aux priorités gouvernementales en faveur de l'emploi artistique et technique, de la jeunesse et de l’irrigation des territoires, et de renforcer l’investissement.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p155-t428 pages=155 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5523,7 +5398,7 @@ Ces crédits sont destinés à financer les opérations suivantes :
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 157 -->
 
 <!-- tableau id=p157-t126 pages=157 -->
-Projets AE CP
+- **Titre** : Projets AE CP
 
 |  |  |  |
 | --- | --- | --- |
@@ -5592,7 +5467,7 @@ Par ailleurs un effort d’investissement sera réalisé pour rénover les équi
 ### A/ catégorie de crédits
 
 <!-- tableau id=p158-t481 pages=158 -->
-Catégorie AE CP
+- **Titre** : Catégorie AE CP
 
 |  |  |  |
 | --- | --- | --- |
@@ -5638,7 +5513,7 @@ Plus récemment, le crédit d’impôt au titre des dépenses de création, d’
 ### B/ Présentation par administration concernée et nature de crédits
 
 <!-- tableau id=p159-t448 pages=159 -->
-Nature de dépenses AE CP
+- **Titre** : Nature de dépenses AE CP
 
 |  |  |  |
 | --- | --- | --- |
@@ -5675,7 +5550,7 @@ Dispositif AE=CP
 bénéficiaire
 
 <!-- tableau id=p160-t148 pages=160 -->
-bénéficiaire
+- **Titre** : bénéficiaire
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -5754,7 +5629,7 @@ Quatre types d’aides permettent de poursuivre la structuration des professions
 ### 2) Crédits centraux – intervention – investissement : 7 M€ en AE et 6 M€ en CP
 
 <!-- tableau id=p162-t178 pages=162 -->
-Les prévisions de dépenses d’intervention sur crédits centraux dédiées aux opérations d’investissement se répartissent de la façon suivante :
+- **Titre** : Les prévisions de dépenses d’intervention sur crédits centraux dédiées aux opérations d’investissement se répartissent de la façon suivante :
 
 | Projets | AE | CP |
 | --- | --- | --- |
@@ -5933,7 +5808,7 @@ Les dotations en fonds propres s’élèvent à 10,17 M€ en AE et 13,37 M€ e
 Elles représentent 1,4 % en AE et 1,9 % en CP de l’ensemble des crédits affectés à l’action 1. Elles sont destinées aux établissements publics nationaux de spectacle vivant suivants :
 
 <!-- tableau id=p167-t533 pages=167 -->
-Nom de l'opérateur AE CP
+- **Titre** : Nom de l'opérateur AE CP
 
 |  |  |  |
 | --- | --- | --- |
@@ -5957,10 +5832,8 @@ L’évolution des crédits par rapport au PLF 2016 s’explique d’une part pa
 
 ACTION N° 02 11,4 %
 
-### Soutien à la création, à la production et à la diffusion des arts plastiques
-
 <!-- tableau id=p168-t164 pages=168 -->
-Soutien à la création, à la production et à la diffusion des arts plastiques
+- **Titre** : Soutien à la création, à la production et à la diffusion des arts plastiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5991,10 +5864,8 @@ Le ministère accompagne la structuration des différentes professions dans le c
 
 Dans le cadre du projet de loi de finances de 2017, ces activités bénéficient de moyens nouveaux à hauteur de  6,3 M€ (par rapport aux PLF 2016) qui visent à la fois à consolider les institutions de référence (FRAC, centres d’art, Jeu de Paume, Tour Utrillo) mais également à accompagner des programmes tels que la commande publique (notamment photographique) et lancer des actions en faveur de la mode et du design. Sont également prévus des crédits destinés à financer le projet de relocalisation du Centre national des arts plastiques et ceux destinés à accompagner les projets de développement, notamment à l’international, de la Cité de la céramique – Sèvres et Limoges et du Mobilier national.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p169-t562 pages=169 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6026,10 +5897,8 @@ En 2017, des moyens supplémentaires sont accordés (+0,4 M€ en AE et +0,5 M�
 
 Cette dotation n’inclut pas les crédits attendus au titre des ouvertures d’attributions de produits et de fonds de concours en contrepartie des prestations rendues et mécénat, prévues à hauteur de 0,2 M€ en AE=CP.
 
-### Subventions pour charges de services public : 12,04 M€ en AE=CP
-
 <!-- tableau id=p170-t471 pages=170 -->
-Subventions pour charges de services public : 12,04 M€ en AE=CP
+- **Titre** : Subventions pour charges de services public : 12,04 M€ en AE=CP
 
 | Nom de l'opérateur | Subvention pour charges de service public (AE=CP) |
 | --- | --- |
@@ -6052,7 +5921,7 @@ Enfin, 0,05 M€ en AE=CP sont prévus au titre des surcoûts (CAS Pensions, pas
 ### DÉPENSES D’INVESTISSEMENT
 
 <!-- tableau id=p171-t234 pages=171 -->
-Les dépenses d’investissement s’élèvent à 21,59 M€ en AE et 8,27 M€ en CP. Ces crédits sont destinés au financement des projets suivants :
+- **Titre** : Les dépenses d’investissement s’élèvent à 21,59 M€ en AE et 8,27 M€ en CP. Ces crédits sont destinés au financement des projets suivants :
 
 | Projets | AE | CP |
 | --- | --- | --- |
@@ -6090,7 +5959,7 @@ Par ailleurs un effort d’investissement sera réalisé en faveur de la command
 ### A/ Présentation par catégorie de crédits
 
 <!-- tableau id=p172-t164 pages=172 -->
-Catégorie AE CP
+- **Titre** : Catégorie AE CP
 
 |  |  |  |
 | --- | --- | --- |
@@ -6125,7 +5994,7 @@ Au-delà des seuls crédits d’intervention, un certain nombre de mesures fisca
 ### B/ Présentation par administration concernée et nature de crédits
 
 <!-- tableau id=p172-t646 pages=172 -->
-Nature de dépenses AE CP
+- **Titre** : Nature de dépenses AE CP
 
 |  |  |  |
 | --- | --- | --- |
@@ -6190,10 +6059,8 @@ Ce soutien s’exerce notamment dans le cadre d'une convention pluriannuelle (20
 
 Par ailleurs au sein de cette dotation, des mesures nouvelles à hauteur de 0,35 M€ permettront de dynamiser la politique en faveur du design et de la mode. Dans le domaine du design, la France dispose d’atouts considérables : des formations efficaces sur l'ensemble de son territoire, des designers de talent reconnus internationalement et des entrepreneurs engagés. Pour renforcer cette position, facteur d'innovation et de croissance, la « mission design », créée conjointement par le ministère chargé de l’industrie et le ministère de la Culture et de la Communication en juin 2013, a permis de mettre en œuvre des projets en faveur du design liés à l'éducation artistique et culturelle, à l'enseignement supérieur, aux bonnes pratiques au sein de la profession et à la diffusion des collections publiques de design.
 
-### 2) Crédits centraux – intervention – investissement : 3,10 M€ en AE=CP
-
 <!-- tableau id=p174-t686 pages=174 -->
-2) Crédits centraux – intervention – investissement : 3,10 M€ en AE=CP
+- **Titre** : 2) Crédits centraux – intervention – investissement : 3,10 M€ en AE=CP
 
 | Projets | AE | CP |
 | --- | --- | --- |
@@ -6216,7 +6083,7 @@ Au titre de 2017, ce dispositif bénéficie de mesures nouvelles à hauteur de 1
 ### 3) Crédits déconcentrés – intervention – fonctionnement : 21,06 M€ en AE=CP
 
 <!-- tableau id=p175-t349 pages=175 -->
-Les dépenses d’intervention en fonctionnement déléguées en administration déconcentrée se déploient de la manière suivante :
+- **Titre** : Les dépenses d’intervention en fonctionnement déléguées en administration déconcentrée se déploient de la manière suivante :
 
 | Typologie des bénéficiaires des crédits d’intervention déconcentrés | Montant des crédits (AE=CP) | Nombre de bénéficiaires | Montant minimum attribué à un bénéficiaire | Montant Maximum attribué à un bénéficiaire |
 | --- | --- | --- | --- | --- |
@@ -6294,10 +6161,9 @@ Elles correspondent aux dotations en fonds propres réparties entre deux opérat
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p178-t294 pages=178 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p178-t294 pages=178 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6312,10 +6178,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p179-t198 pages=179 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6341,10 +6205,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p179-t616 pages=179 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) | LFI 2016 (3) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6360,10 +6222,8 @@ Outre les emplois rémunérés sur le budget des opérateurs, des emplois sont d
 <!-- p. 180 -->
 <!-- entete-page: 180 Création Programme n° 131 OPÉRATEURS PLF 2017 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p180-t150 pages=180 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -6387,10 +6247,9 @@ Rappel du schéma d’emplois 2017 en ETP +5
 
 ### Centre national de la danse
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p181-t252 pages=181 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p181-t252 pages=181 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6400,10 +6259,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 10 264 | 10 264 | 9 430 | 9 430 | 9 430 | 9 430 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p181-t412 pages=181 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p181-t412 pages=181 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6471,10 +6329,8 @@ La capacité d’autofinancement est ainsi améliorée et s’établit à 2,62 M
 <!-- p. 183 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 131 Création 183 -->
 
-### Indicateurs BI 2016
-
 <!-- tableau id=p183-t134 pages=183 -->
-Indicateurs BI 2016
+- **Titre** : Indicateurs BI 2016
 
 | Indicateurs | BI 2016 |
 | --- | --- |
@@ -6498,10 +6354,9 @@ Le projet Demos poursuivra par ailleurs son déploiement sur le territoire avec 
 
 Enfin, concernant l’axe patrimonial, outre les collections permanentes du Musée de la musique, trois expositions temporaires seront présentées au cours de la saison 2016-2017, consacrées à Martin Parr, Beethoven et la Jamaïque.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p183-t547 pages=183 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p183-t547 pages=183 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6520,7 +6375,7 @@ La Cité de la musique – Philharmonie de Paris bénéficie au PLF 2017 d’une
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p184-t168 pages=184 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6536,7 +6391,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p184-t373 pages=184 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6569,7 +6424,7 @@ Les autres subventions (17,3 M€) de fonctionnement inscrites au BI 2016 se dé
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 131 Création 185 -->
 
 <!-- tableau id=p185-t130 pages=185 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -6586,11 +6441,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 68 369 | 84 605 | Total des recettes | 87 233 |
 | Solde budgétaire (excédent) |  | 2 628 | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p185-t349 pages=185 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -6605,10 +6460,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 7 100 | Total des financements | 7 100 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p185-t561 pages=185 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p185-t561 pages=185 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6624,10 +6478,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 186 -->
 <!-- entete-page: 186 Création Programme n° 131 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p186-t148 pages=186 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p186-t148 pages=186 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6645,10 +6498,9 @@ Le plafond d’emplois de la Cité de la musique-Philharmonie de Paris diminue d
 
 ### CNAP - Centre national des arts plastiques
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p186-t415 pages=186 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p186-t415 pages=186 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6658,10 +6510,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 9 546 | 9 546 | 10 134 | 10 134 | 10 056 | 10 056 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p186-t576 pages=186 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p186-t576 pages=186 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6684,10 +6535,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### CNV - Centre national de la chanson, des variétés et du jazz
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p187-t194 pages=187 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p187-t194 pages=187 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6697,10 +6547,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 1 768 | 1 768 | 500 | 500 | 895 | 895 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p187-t355 pages=187 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p187-t355 pages=187 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6748,10 +6597,9 @@ Les dépenses de fonctionnement inscrites au budget initial pour 2016 s’élèv
 
 La saison 2016-2017 sera marquée par une nouvelle politique tarifaire conciliant ouverture à tous les publics et efficacité économique afin de maintenir l’ambition artistique du théâtre. Dans cette optique, la Comédie Française s’est orientée vers une grille tarifaire et des conditions de réservations simplifiées afin d’attirer et fidéliser un nouveau public d’actifs et de jeunes en demande de flexibilité. La grille tarifaire a ainsi été clarifiée en ce sens en proposant désormais un seul tarif jeune, des réductions uniformes sur les trois salles, une formule carte unique déclinée selon les types de publics et la possibilité de réserver tout au long de l’année. Par ailleurs, l’établissement renforcera sa politique de diffusion et sa présence sur le territoire via un accord signé le 3 mai 2016 avec Pathé Live, pour 3 années, qui permettra sur la saison 2016-2017, la diffusion de trois grands classiques dans plus de 300 salles en France, en Suisse et en Belgique. De plus, la Comédie-Française, avec l’engagement de sa troupe et le soutien de sa tutelle, entend consolider ses partenariats publics : convention pluriannuelle avec France Télévisions, collection de fictions avec Arte, convention avec l'INA.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p188-t583 pages=188 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p188-t583 pages=188 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6771,7 +6619,7 @@ La dotation en fonds propres relative aux investissements est maintenue à un ni
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p189-t168 pages=189 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6787,7 +6635,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p189-t373 pages=189 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6801,7 +6649,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p189-t553 pages=189 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -6818,14 +6666,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 38 267 | 37 295 | Total des recettes | 35 381 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 1 914 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Création Programme n° 131 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p190-t130 pages=190 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -6840,10 +6688,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 3 418 | Total des financements | 3 418 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p190-t343 pages=190 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p190-t343 pages=190 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6855,10 +6702,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 29 777 | 29 777 | 7 200 | 6 398 | 0 | 0 | 1 290 | 1 120 | 38 267 | 37 295 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p190-t526 pages=190 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p190-t526 pages=190 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6879,10 +6725,9 @@ Les emplois de la Comédie-Française sont stabilisés au PLF 2017 pour tenir co
 
 ### Ensemble intercontemporain
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p191-t194 pages=191 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p191-t194 pages=191 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6891,10 +6736,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 3 870 | 3 870 | 3 870 | 3 870 | 3 870 | 3 870 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p191-t343 pages=191 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p191-t343 pages=191 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6947,10 +6791,9 @@ La saison 2016-2017 a pour objectif de redonner une cohérence d’ensemble et u
 <!-- p. 193 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 131 Création 193 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p193-t270 pages=193 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p193-t270 pages=193 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6967,7 +6810,7 @@ Au PLF 2017, la subvention pour charges de service public de l’EPPGHV augmente
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p193-t538 pages=193 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6986,7 +6829,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 194 Création Programme n° 131 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p194-t130 pages=194 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7014,7 +6857,7 @@ Au BI 2016, les principales ressources de l’établissement se décomposent de 
 L’opérateur a par ailleurs effectué un mouvement de fongibilité entre l’investissement et le fonctionnement lors de l’élaboration de son budget initial 2016 conduisant à une réduction de sa dotation en fonds propres de 439 k€ dans le tableau de financement abrégé. La dotation en fonds propres, après mise en réserve et mouvement de fongibilité, passe ainsi de 2,7 M€ à 2,05 M€.
 
 <!-- tableau id=p194-t436 pages=194 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -7031,11 +6874,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 38 428 | 39 345 | Total des recettes | 35 885 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 3 460 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p194-t654 pages=194 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -7053,10 +6896,9 @@ Autorisations budgétaires (en milliers d’euros)
 <!-- p. 195 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 131 Création 195 -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p195-t174 pages=195 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p195-t174 pages=195 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7068,10 +6910,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 12 532 | 12 532 | 21 308 | 21 308 | 0 | 0 | 4 588 | 5 505 | 38 428 | 39 345 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p195-t356 pages=195 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p195-t356 pages=195 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7128,10 +6969,8 @@ Le budget initial 2016, d’un montant de 6,4 M€ est équilibré en dépenses 
 
 Le tableau de financement prévisionnel présente ainsi 377 k€ de recettes d’investissement et 722 k€ de dépenses. Un prélèvement sur fonds de roulement est opéré à hauteur de 125 k€ pour compléter le financement des investissements (travaux au sein des ateliers de production, mise aux normes de sécurité, restauration et conservation des œuvres des Musées nationaux, etc.). Après prise en compte de ce prélèvement, le fonds de roulement de l’établissement s’établit à 2,3 M€.
 
-### Indicateurs BI 2016
-
 <!-- tableau id=p196-t432 pages=196 -->
-Indicateurs BI 2016
+- **Titre** : Indicateurs BI 2016
 
 | Indicateurs | BI 2016 |
 | --- | --- |
@@ -7162,10 +7001,9 @@ L’année 2017 sera marquée par le déploiement du nouveau projet artistique 2
 <!-- p. 197 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 131 Création 197 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p197-t158 pages=197 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p197-t158 pages=197 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7180,7 +7018,7 @@ Au PLF 2017, la subvention de fonctionnement de l’établissement public Cité 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p197-t411 pages=197 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7196,7 +7034,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p197-t617 pages=197 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7231,7 +7069,7 @@ Les principales recettes décaissables de l’établissement se décomposent ain
 - recettes commerciales 1 900 k€.
 
 <!-- tableau id=p198-t217 pages=198 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -7248,11 +7086,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 6 711 | 6 711 | Total des recettes | 6 586 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 125 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p198-t435 pages=198 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -7267,10 +7105,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 125 | Total des financements | 125 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p198-t647 pages=198 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p198-t647 pages=198 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7286,10 +7123,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 199 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Programme n° 131 Création 199 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p199-t162 pages=199 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p199-t162 pages=199 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7348,10 +7184,8 @@ Concernant les ressources propres, elles sont générées en partie par un objec
 
 Concernant les investissements, le transfert de la maîtrise d’ouvrage du ministère de la Culture et de la communication au Théâtre national de l’Opéra-Comique entraîne par ailleurs un transfert des crédits de travaux pour rénovation générale de l’État à l’Opéra-Comique sur la période 2014 à 2017.
 
-### Indicateurs BI 2016
-
 <!-- tableau id=p200-t352 pages=200 -->
-Indicateurs BI 2016
+- **Titre** : Indicateurs BI 2016
 
 | Indicateurs | BI 2016 |
 | --- | --- |
@@ -7365,10 +7199,9 @@ Indicateurs BI 2016
 
 Fermé pour travaux depuis le 1er juillet 2015 et jusqu’au 31 décembre 2016, l’Opéra-Comique fera face, lors de sa réouverture, à de multiples enjeux. Il devra en particulier trouver de nouveaux équilibres, en expérimentant des modes de production alternatifs fondés sur la mensualisation de certains intervenants, notamment des artistes vocaux. En effet, pour cet établissement comme pour les autres structures de spectacle vivant, l’évolution tendancielle des charges fixes risque d’éroder la marge artistique. Au-delà des aspects patrimoniaux et immobiliers, les travaux en cours doivent permettre l’évolution de l’établissement vers un nouveau projet, assis notamment sur une augmentation sensible du nombre annuel de levers de rideaux (de 60 par le passé, il conviendrait a minima de les faire progresser de moitié) et une programmation plus longue (sur 10 mois et non plus 7 mois). Le projet artistique et culturel fera également la place à un effort de singularisation du répertoire, mis en valeur par les créateurs aujourd’hui, à la programmation jeune public ainsi qu’au déploiement d’une stratégie numérique.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p200-t630 pages=200 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p200-t630 pages=200 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7388,7 +7221,7 @@ Concernant la dotation en fonds propre, l’achèvement des travaux de l’Opér
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p201-t202 pages=201 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7404,7 +7237,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p201-t408 pages=201 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7418,7 +7251,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p201-t588 pages=201 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -7435,14 +7268,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 8 736 | 16 043 | Total des recettes | 15 591 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 452 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 202 -->
 <!-- entete-page: 202 Création Programme n° 131 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p202-t130 pages=202 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -7457,10 +7290,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 945 | Total des financements | 945 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p202-t343 pages=202 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p202-t343 pages=202 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7470,10 +7302,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 5 865 | 5 865 | 2 465 | 2 951 | 0 | 0 | 406 | 7 227 | 8 736 | 16 043 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p202-t509 pages=202 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p202-t509 pages=202 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7542,10 +7373,9 @@ La saison 2016/2017 de l’Opéra national de Paris comporte vingt-six nouvelles
 <!-- p. 204 -->
 <!-- entete-page: 204 Création Programme n° 131 OPÉRATEURS PLF 2017 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p204-t158 pages=204 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p204-t158 pages=204 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7560,7 +7390,7 @@ Au PLF 2017, la subvention pour charges de service public de l’Opéra national
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p204-t402 pages=204 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7576,7 +7406,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p204-t607 pages=204 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7609,7 +7439,7 @@ Les ressources propres issues de l’exploitation sont principalement composées
 - autres (ventes de costumes, échanges médias, invitations) : 3,11 M€.
 
 <!-- tableau id=p205-t240 pages=205 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -7626,11 +7456,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 212 256 | 211 796 | Total des recettes | 205 107 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 6 689 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p205-t458 pages=205 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -7645,10 +7475,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 19 542 | Total des financements | 19 542 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p205-t671 pages=205 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p205-t671 pages=205 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7663,10 +7492,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 206 -->
 <!-- entete-page: 206 Création Programme n° 131 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p206-t162 pages=206 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p206-t162 pages=206 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7684,10 +7512,9 @@ Une correction technique de -136 ETPT est intervenue au cours de l’année 2016
 
 ### Orchestre de Paris
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p206-t452 pages=206 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p206-t452 pages=206 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7696,10 +7523,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 7 994 | 7 994 | 7 994 | 7 994 | 7 994 | 7 994 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p206-t601 pages=206 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p206-t601 pages=206 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7718,10 +7544,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### Théâtre national de Chaillot
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p207-t194 pages=207 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p207-t194 pages=207 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7731,10 +7556,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 13 853 | 13 853 | 14 215 | 14 215 | 14 395 | 14 395 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p207-t355 pages=207 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p207-t355 pages=207 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7750,10 +7574,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### Théâtre national de la Colline
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p207-t578 pages=207 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p207-t578 pages=207 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7766,10 +7589,9 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 208 -->
 <!-- entete-page: 208 Création Programme n° 131 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p208-t148 pages=208 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p208-t148 pages=208 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7785,10 +7607,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### Théâtre national de l'Odéon
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p208-t372 pages=208 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p208-t372 pages=208 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7798,10 +7619,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 13 781 | 13 781 | 12 475 | 12 475 | 12 975 | 12 975 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p208-t533 pages=208 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p208-t533 pages=208 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7820,10 +7640,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### TNS - Théâtre national de Strasbourg
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p209-t194 pages=209 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p209-t194 pages=209 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7833,10 +7652,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 10 500 | 10 500 | 10 030 | 10 030 | 10 080 | 10 080 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p209-t355 pages=209 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p209-t355 pages=209 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7933,10 +7751,8 @@ La réforme des services déconcentrés de l’État permet de progresser en mat
 
 En 2017, le ministère sera chargé de suivre la mise en œuvre du Fonds national pour l’emploi permanent dans le spectacle (FONPEPS). Ce nouveau dispositif constitue le premier fonds institué pour soutenir activement le maintien ou la création d’emplois pérennes d’artistes et de techniciens dans les entreprises du spectacle vivant et enregistré. Il repose sur la mise en œuvre de plusieurs mesures, qui vont agir très directement et concrètement sur la création et la pérennisation d’emplois dans le spectacle, en soutenant financièrement les entreprises et salariés dans ce processus. Ce dispositif est la traduction de la volonté du Gouvernement de reconnaître et consolider l’emploi dans les métiers du spectacle. Il est le résultat d’un travail mené par une mission gouvernementale, enrichi par les apports de la négociation avec les représentants des professionnels du spectacle vivant et enregistré. Les moyens prévus par l’Etat mobilisés au titre de 2017 pour la mise en œuvre du dispositif sont de 90 M€ d’AE et 55 M€ de CP.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p215-t526 pages=215 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -7969,7 +7785,7 @@ L’objectif porte sur l’amélioration de l’adéquation entre formation et e
 ### INDICATEUR 1.1 mission Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p216-t618 pages=216 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8036,7 +7852,7 @@ La loi du 10 juillet 2014 a introduit des mesures d'accompagnement pour les éta
 ### INDICATEUR 2.1 mission Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle
 
 <!-- tableau id=p218-t714 pages=218 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8061,7 +7877,7 @@ La qualité des résultats obtenus a pu être atteinte et ne pourra être mainte
 ### INDICATEUR 2.2 Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p219-t642 pages=219 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8100,7 +7916,7 @@ Depuis 2012, le nombre de bénéficiaires des actions d'EAC a significativement 
 ### INDICATEUR 2.3 Accessibilité des établissements publics d'enseignement supérieur culturel aux personnes en situation de handicap
 
 <!-- tableau id=p220-t558 pages=220 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8133,7 +7949,7 @@ Cet objectif traduit la volonté du ministère de participer à l'effort nationa
 ### INDICATEUR 3.1 Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p221-t448 pages=221 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8156,7 +7972,7 @@ Les efforts menés par le ministère en matière d’optimisation de ces dépens
 ### INDICATEUR 3.2 transversal Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p222-t171 pages=222 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8175,7 +7991,7 @@ Sources des données : Secrétariat général, service des ressources humaines.
 A effectifs gérants constants, la poursuite des titularisations « Sauvadet » en 2016 et 2017 permet d'envisager une légère décroissance du ratio sur cette période. Le nouveau système d'information des ressources humaines du ministère de la Culture et de la Communication RenoiRH est opérationnel depuis janvier 2016 en ce qui concerne le module de gestion administrative. L'objectif de prise en charge par RenoiRH d'un module de pré-liquidation de la paye est reporté au-delà de 2017 du fait du retard pris suite à l'arrêt du projet interministériel de raccordement à un Opérateur National de Paye (ONP). Compte tenu de ces éléments, la prévision 2016 est maintenue à 2,4 % et celle de 2017 est actualisée à 2,4 % également. Il est à noter qu’à partir de 2018, l’effet des titularisations « Sauvadet » ainsi que la mise en place du module de pré-liquidation de la paie devraient induire une diminution du ratio.
 
 <!-- tableau id=p222-t620 pages=222 -->
-INDICATEUR 3.3 transversal Ratio d'efficience bureautique
+- **Titre** : INDICATEUR 3.3 transversal Ratio d'efficience bureautique
 
 | (du point de vue du contribuable) | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8221,7 +8037,7 @@ En 2015, ce poste de dépenses a diminué du fait d’achats anticipés de PC en
 ### INDICATEUR 3.4 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p223-t628 pages=223 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8250,7 +8066,7 @@ Globalement, le ratio SUN/poste de travail se maintient sur les dernières anné
 Les prévisions 2016 et 2017 ont été actualisées pour se tenir au niveau du réalisé 2015 soit à un niveau inférieur à la prévision initiale 2016 et supérieur à la cible 2017 initialement fixée. Ces informations sont celles qui ont été transmises au Conseil Immobilier de l'Etat (CIE) lors de l'examen du Schéma Pluriannuel de Stratégie Immobilière (SPSI) qui ne produira pleinement ses effets qu’à son achèvement en 2019.
 
 <!-- tableau id=p224-t309 pages=224 -->
-INDICATEUR 3.5 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
+- **Titre** : INDICATEUR 3.5 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 | (du point de vue du citoyen) | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8271,7 +8087,7 @@ Si la réalisation 2015 (4,92 %) semble traduire une baisse par rapport à l’a
 ### INDICATEUR 3.6 transversal Indicateur transversal d'efficience de la fonction achats
 
 <!-- tableau id=p225-t171 pages=225 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8325,10 +8141,8 @@ Les progrès réalisés en 2014 ont commencé à porter leurs fruits en 2015 et 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p226-t255 pages=226 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8340,10 +8154,8 @@ Les progrès réalisés en 2014 ont commencé à porter leurs fruits en 2015 et 
 | Total | 696 703 840 | 218 853 472 | 28 827 323 | 307 735 507 | 8 896 581 | 1 261 016 723 | 980 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p226-t458 pages=226 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8360,10 +8172,8 @@ Les progrès réalisés en 2014 ont commencé à porter leurs fruits en 2015 et 
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p227-t255 pages=227 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8374,10 +8184,8 @@ Les progrès réalisés en 2014 ont commencé à porter leurs fruits en 2015 et 
 | Total | 668 743 771 | 223 772 308 | 40 703 000 | 200 323 507 | 9 396 581 | 1 142 939 167 | 385 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p227-t439 pages=227 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8391,10 +8199,8 @@ Les progrès réalisés en 2014 ont commencé à porter leurs fruits en 2015 et 
 <!-- p. 228 -->
 <!-- entete-page: 228 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p228-t237 pages=228 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -8424,10 +8230,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p229-t224 pages=229 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8441,10 +8245,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p229-t477 pages=229 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8470,10 +8272,8 @@ En PLF 2017, le programme 224 (hors crédits de titre 2, dont les transferts son
 
 -17 928 € en AE=CP sont transférés du programme 224 à destination du programme 159 « Information géographique et cartographique » de la mission « Ecologie, développement et mobilité durables » au titre de la compensation de l'application du principe de gratuité dans la communication des informations entre les administrations inscrit dans la loi République numérique ; -1 560 192 € en AE=CP à destination des crédits de titre 2 du programme 224 suite à la titularisation de 17 agents des opérateurs du programme au titre de la loi n° 2012-347 du 12 mars 2012 dite « Sauvadet ». Le transfert se décompose de la sorte : -885 501 € en AE=CP sont issus de l’enveloppe dédiée au financement du surcoût des titularisations ; -674 691 € en AE=CP viennent en déduction des subventions pour charges de service public des opérateurs du programme dont sont issus les 17 agents titularisés. La partie opérateurs du PAP détaille les opérateurs qui sont concernés par ces titularisations.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p230-t570 pages=230 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Plafond autorisé pour 2016 (1) | Effet des mesures de périmètre pour 2017 (2) | Effet des mesures de transfert pour 2017 (3) | Effet des corrections techniques pour 2017 (4) | Impact des schémas d’emplois pour 2017 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2016 sur 2017 | dont impact des schémas d'emplois 2017 sur 2017 | Plafond demandé pour 2017 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8507,10 +8307,9 @@ Les transferts ayant une incidence sur le plafond d’emplois sont les suivants 
 
 - transfert d’1 ETPT du plafond d’emplois ministériel vers le programme 333 « Moyens mutualisés des administrations déconcentrées » pour le renforcement des plateformes régionales des achats de l’État.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p231-t362 pages=231 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p231-t362 pages=231 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8546,10 +8345,8 @@ Le ministère de la culture et de la communication souhaite pouvoir recruter plu
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p232-t176 pages=232 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2016 ETPT | PLF 2017 ETPT |
 | --- | --- | --- |
@@ -8574,10 +8371,8 @@ La ligne « Opérateurs » comprend l’ensemble des personnels des établisseme
 
 Cette répartition du plafond d’emplois par structure est indicative au stade du projet de loi de finances, y compris la répartition des emplois de titre 2 affectés aux opérateurs. Elle pourra faire l’objet d’ajustements par décision de gestion au moment de sa notification aux services et aux opérateurs.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p232-t525 pages=232 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -8588,10 +8383,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 233 -->
 <!-- entete-page: PLF 2017 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 233 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p233-t138 pages=233 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2016 | PLF 2017 |
 | --- | --- | --- |
@@ -8612,10 +8405,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le taux de cotisation employeur au titre des pensions de retraite des personnels civils est fixé pour 2017 à 74,60 %, dont 0,32 % au titre du financement des allocations temporaires d'invalidité.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p233-t401 pages=233 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p233-t401 pages=233 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -8667,10 +8459,8 @@ La ligne « Socle Exécution 2016 retraitée » qui correspond au socle des dép
 
 L’impact du schéma d’emplois est estimé à 4 431 896 euros. Ce montant comprend l’extension en année pleine du schéma d’emplois 2016 dont la valeur est positive (3 062 419 euros) ainsi que le coût du schéma d’emplois 2017 (1 369 477 euros). La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspond aux montants de dépenses estimés pour 2017 en ce qui concerne les rachats de jours de compte épargne temps (1 400 000 euros), les mesures indemnitaires d’accompagnement de la mobilité (210 000 euros) ainsi que les recettes liées au remboursement des agents mis à disposition (-3 670 000 euros).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p234-t540 pages=234 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8691,10 +8481,8 @@ L’extension en année pleine de l’augmentation de la valeur du point fonctio
 <!-- p. 235 -->
 <!-- entete-page: PLF 2017 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 235 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p235-t136 pages=235 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2017 | Coût 2017 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8720,10 +8508,8 @@ MESURES CATÉGORIELLES
 
 Pour 2017, le taux de glissement vieillesse technicité (GVT) positif est évalué à 1,8 %, soit 6 432 709 euros (hors CAS Pensions). Le GVTsolde s’établit en solde à 1 627 569 euros, après prise en compte d’une économie de 4 805 140 euros liée au GVT négatif ou « effet de noria ».
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p235-t612 pages=235 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2017 |
 | --- | --- | --- |
@@ -8741,10 +8527,8 @@ La ligne « Autres » comprend des prestations telles que, par exemple, l’aide
 <!-- p. 236 -->
 <!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p236-t150 pages=236 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -8790,7 +8574,7 @@ L’appel d’offre pour la réalisation des modules spécifiques à ADAMANT et 
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p237-t291 pages=237 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8800,7 +8584,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p237-t394 pages=237 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -8813,7 +8597,7 @@ L’évolution apparente est due à la prise en compte du titre 2, pour 3,402M�
 ### GAINS DU PROJET
 
 <!-- tableau id=p237-t532 pages=237 -->
-Évaluation des gains quantitatifs en cible
+- **Titre** : Évaluation des gains quantitatifs en cible
 
 | Gain annuel moyen en M€ – HT2 |  |
 | --- | --- |
@@ -8844,7 +8628,7 @@ L'objectif principal de cette expérimentation est de développer un outil colla
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p238-t278 pages=238 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8854,7 +8638,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p238-t381 pages=238 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -8875,7 +8659,7 @@ Le projet portant sur une expérimentation, les gains quantitatifs n'ont pas ét
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p238-t661 pages=238 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8888,7 +8672,7 @@ Génération CPER 2015-2020
 <!-- entete-page: PLF 2017 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 239 -->
 
 <!-- tableau id=p239-t126 pages=239 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2017 | CP sur engagements à couvrir après 2017 |
 | --- | --- |
@@ -8897,10 +8681,9 @@ Total des crédits de paiement pour ce programme
 
 En 2017, au titre de la nouvelle génération de contrats de plan État-région 2015-2020, débutera le renouvellement des équipements numériques de l’école européenne supérieure d’art de Bretagne (EESAB). Les paiements des travaux sur l'école nationale supérieure des beaux-arts de Nantes métropole, sur le relogement de l'école de photographie d'Arles ainsi que sur la réhabilitation du site d'Angoulême dans le cadre de la restructuration de l'Ecole Européenne Supérieure de l'Image se poursuivront en 2017. La participation de l’État concernant le renouvellement des équipements et matériels du Fresnoy - Studio national des arts contemporains, en Nord-Pas-de-Calais, le financement d'Aquitaine cultures connectées (ex- bibliothèque numérique des savoirs en Aquitaine), de l'institut culturel basque ainsi que la mise en plate-forme numérique de production et de diffusion de contenus audiovisuels en Bretagne et l'acquisition d'équipements culturels numériques tout comme le soutien aux entreprises culturelles dans les domaines de la création et diffusion en Guyane se poursuivront tout au long de la génération 2015-2020. Il est à noter qu'à ce stade, les montants d'AE engagées et de CP payés au 31/12/2016 sont prévisionnels et dépendent en partie de la capacité des collectivités territoriales à mener à bien les projets en cours.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p239-t444 pages=239-240 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p239-t444 pages=239-240 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -8966,20 +8749,16 @@ Les subventions pour charge de service public des opérateurs sont complétées 
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p241-t187 pages=241 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 73 078 893 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 484 918 868 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 484 687 750 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 73 310 010 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p241-t322 pages=241 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -8991,10 +8770,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 534 599 571 | 46 503 411 | 33 766 847 | 23 733 064 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p241-t542 pages=241 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -9022,10 +8799,8 @@ Par ailleurs, en 2017 comme en 2016, le programme continuera son processus d’e
 
 ACTION N° 01 21,0 %
 
-### Soutien aux établissements d'enseignement supérieur et insertion professionnelle
-
 <!-- tableau id=p242-t222 pages=242 -->
-Soutien aux établissements d'enseignement supérieur et insertion professionnelle
+- **Titre** : Soutien aux établissements d'enseignement supérieur et insertion professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9079,10 +8854,8 @@ Avec le soutien à la professionnalisation, la diversification sociale dans l’
 <!-- p. 244 -->
 <!-- entete-page: 244 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p244-t156 pages=244 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9279,10 +9052,8 @@ Ces crédits intègrent une mesure nouvelle au titre de 2017 à hauteur de 0,45 
 
 ACTION N° 02 8,8 %
 
-### Soutien à la démocratisation et à l'éducation artistique et culturelle
-
 <!-- tableau id=p254-t652 pages=254 -->
-Soutien à la démocratisation et à l'éducation artistique et culturelle
+- **Titre** : Soutien à la démocratisation et à l'éducation artistique et culturelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9318,10 +9089,8 @@ Au-delà de la politique d’EAC, favoriser l’accès du plus grand nombre aux 
 
 Dans ce domaine, l’une des priorités consiste en la mise en œuvre de la loi de 2005 pour « l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées » et plus récemment, des mesures du Comité interministériel au Handicap (CIH) de septembre 2013 et de la Commission nationale Culture et Handicap (CNCH) de janvier 2016. Ceci implique une action renforcée afin de rendre accessible l’offre de pratiques artistiques et culturelles aux personnes en situation de handicap, en cohérence avec les nouveaux Agendas d’accessibilité programmée AD’AP, de favoriser l’accès des jeunes en situation de handicap aux métiers de la culture et aux pratiques artistiques et culturelles, et de renforcer la sensibilisation et la formation (initiale et continue) des professionnels de la culture sur le sujet du handicap et de l’accessibilité.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p256-t278 pages=256 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9492,10 +9261,8 @@ Au niveau central comme territorial, le ministère s’attachera à accompagner 
 
 ACTION N° 06 0,6 %
 
-### Action culturelle internationale
-
 <!-- tableau id=p264-t505 pages=264 -->
-Action culturelle internationale
+- **Titre** : Action culturelle internationale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9520,10 +9287,8 @@ L’action internationale du ministère excède largement le strict niveau des c
 
 Aujourd’hui, la multiplication des cataclysmes et guerres ont des répercussions directes sur les patrimoines qui sont détruits, pillés et font l’objet de trafic illicite (Haïti, Népal, Vanuatu, Irak, Syrie, Libye, Cambodge, etc.). Le ministère de la Culture et de la Communication, à travers la mise en place d’un fonds d’aide spécialement dédié, s’inscrit dans la sauvegarde et la reconstruction de ces biens patrimoniaux menacés et/ou détruits.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p265-t514 pages=265 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9588,10 +9353,8 @@ Le ministère de la Culture et de la Communication qui ne possédait pas de disp
 
 ACTION N° 07 62,4 %
 
-### Fonctions de soutien du ministère
-
 <!-- tableau id=p267-t724 pages=267 -->
-Fonctions de soutien du ministère
+- **Titre** : Fonctions de soutien du ministère
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9609,10 +9372,8 @@ Cette action comprend l’ensemble des moyens financiers consacrés aux fonction
 
 L’amélioration des procédures internes en matière de marchés publics a permis également d’améliorer la qualité et la sécurité des procédures de marchés et de généraliser l’emploi de certains outils. Ainsi, en 2016, l’utilisation du logiciel Orme pour la rédaction des pièces administratives des marchés et la mise en œuvre de l’interface entre Place et Chorus ont été généralisés pour les marchés d’administration centrale. Enfin, la mise en application de la circulaire du 16 février 2015 du Premier ministre relative à l’optimisation et à la mutualisation de la gestion du parc automobile de l’État et de ses opérateurs fait l’objet d’un plan d’action ministériel afin de concentrer plus spécifiquement les efforts de rationalisation sur les aspects prioritaires au regard de l’état du parc actuel. A cet égard, une nouvelle fonction de « gestionnaire national du parc automobile » au sein de la Mission Achats a été créée pour en assurer la mise en œuvre et le suivi.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p269-t292 pages=269 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9721,10 +9482,8 @@ La relocalisation de la Direction des Affaires Culturelles (DAC) Guadeloupe se p
 
 ACTION N° 08 7,1 %
 
-### Fonds pour l'emploi pérenne dans le spectacle
-
 <!-- tableau id=p274-t220 pages=274 -->
-Fonds pour l'emploi pérenne dans le spectacle
+- **Titre** : Fonds pour l'emploi pérenne dans le spectacle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9734,10 +9493,8 @@ Fonds pour l'emploi pérenne dans le spectacle
 
 Le fonds national pour l’emploi pérenne dans le spectacle (FONPEPS) est le premier fonds créé pour soutenir activement l’emploi pérenne dans le spectacle. Destiné aux entreprises du spectacle vivant et enregistré, et aux artistes et techniciens qu’elles emploient, le fonds encourage la création d’emplois pérennes. Les aides, primes et subventions portées par ce fonds ont vocation à agir directement sur la création d’emplois en soutenant financièrement les entreprises et salariés dans ce processus.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p274-t420 pages=274 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9772,10 +9529,9 @@ Le FONPEPS devrait financer plusieurs mesures parmi lesquelles :
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p275-t294 pages=275 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p275-t294 pages=275 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9790,10 +9546,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p276-t185 pages=276 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9818,10 +9572,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p276-t630 pages=276 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -9845,10 +9597,9 @@ Rappel du schéma d’emplois 2017 en ETP +1
 
 ### AFR - Académie de France à Rome
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p277-t252 pages=277 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p277-t252 pages=277 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9862,10 +9613,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 6 006 | 6 006 | 6 074 | 6 074 | 6 100 | 6 100 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p277-t471 pages=277 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p277-t471 pages=277 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -9881,10 +9631,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### Centre national des arts du cirque
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p277-t676 pages=277 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p277-t676 pages=277 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9898,10 +9647,9 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 278 -->
 <!-- entete-page: 278 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p278-t162 pages=278 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p278-t162 pages=278 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -9917,10 +9665,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### CNSAD - Conservatoire national supérieur d'art dramatique
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p278-t385 pages=278 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p278-t385 pages=278 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9931,10 +9678,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 3 840 | 3 840 | 3 730 | 3 730 | 3 884 | 3 884 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p278-t566 pages=278 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p278-t566 pages=278 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -9987,10 +9733,8 @@ Le total des dépenses de fonctionnement s’établit à 14,71 M€, en hausse p
 
 Les dépenses d’investissement s’élèvent à 2,66 M€ et sont consacrées à hauteur de 56 % à l’extension des locaux du département danse, à la réhabilitation du terrain de la Balme suite à son éboulement, ainsi qu’au développement de l’accessibilité aux personnes handicapées.
 
-### Indicateurs BI 2016
-
 <!-- tableau id=p279-t732 pages=279 -->
-Indicateurs BI 2016
+- **Titre** : Indicateurs BI 2016
 
 | Indicateurs | BI 2016 |
 | --- | --- |
@@ -10013,10 +9757,9 @@ S’agissant des études chorégraphiques, la formation au certificat d’aptitu
 
 Les études préalables à l’extension des bâtiments seront poursuivies.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p280-t360 pages=280 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p280-t360 pages=280 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10032,7 +9775,7 @@ En 2017, la subvention de fonctionnement du CNSMDL augmente de 284 k€, compte 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p280-t584 pages=280 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10051,7 +9794,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2017 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 281 -->
 
 <!-- tableau id=p281-t130 pages=281 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10069,7 +9812,7 @@ Les principales ressources propres de l’établissement se décomposent ainsi :
 Les autres subventions sont constituées de recettes fléchées liées à des appels à projet essentiellement internationaux.
 
 <!-- tableau id=p281-t422 pages=281 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10086,11 +9829,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 16 344 | 16 564 | Total des recettes | 14 478 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 2 086 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p281-t640 pages=281 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -10108,10 +9851,9 @@ Autorisations budgétaires (en milliers d’euros)
 <!-- p. 282 -->
 <!-- entete-page: 282 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2017 -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p282-t160 pages=282 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p282-t160 pages=282 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10123,10 +9865,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 11 159 | 11 159 | 2 917 | 2 741 |  |  | 2 268 | 2 664 | 16 344 | 16 564 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p282-t352 pages=282 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p282-t352 pages=282 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -10173,10 +9914,8 @@ Les dépenses de fonctionnement s’élèvent à 11,58 M€ au budget initial 20
 
 Les crédits d’investissement s’établissent à 6,76 M€ au budget initial 2016. Le CNSMDP poursuit en effet ses travaux de réhabilitation du bâtiment et l’achat d’instruments de musique et de matériels audiovisuels sans oublier les achats de partition en collection pour la médiathèque.
 
-### Indicateurs BI 2016
-
 <!-- tableau id=p283-t468 pages=283 -->
-Indicateurs BI 2016
+- **Titre** : Indicateurs BI 2016
 
 | Indicateurs › Part des charges de personnel / charges du compte de résultat › Part de la subvention de l’État dans les charges du compte de résultat › Coût d'un jour de fonctionnement | BI 2016 › 66, 12 % › 89, 16 % › 76 k€ |
 | --- | --- |
@@ -10194,10 +9933,9 @@ Enfin, les travaux concernant l’agenda d’accessibilité programmée (Ad'AP) 
 <!-- p. 284 -->
 <!-- entete-page: 284 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2017 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p284-t158 pages=284 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p284-t158 pages=284 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10213,7 +9951,7 @@ En 2017, la subvention de fonctionnement du CNSMDP augmente de 316 k€, compte 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p284-t370 pages=284 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10229,7 +9967,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p284-t576 pages=284 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10252,7 +9990,7 @@ Les principales ressources propres de l’établissement se décomposent ainsi :
 Les autres subventions intègrent : 22 k€ de subvention pour le repas du personnel ; 26 k€ de subvention pour les apprentis et 32 k€  de subvention du CROUS.
 
 <!-- tableau id=p285-t168 pages=285 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10269,11 +10007,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 32 435 | 34 446 | Total des recettes | 27 882 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 6 564 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p285-t387 pages=285 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -10287,10 +10025,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 6 564 | Total des financements | 6 564 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p285-t599 pages=285 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p285-t599 pages=285 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10304,10 +10041,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 286 -->
 <!-- entete-page: 286 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p286-t148 pages=286 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p286-t148 pages=286 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -10329,10 +10065,9 @@ Les emplois sur titre 3 du Conservatoire national supérieur de musique et de da
 
 ### Ecole du Louvre
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p286-t446 pages=286 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p286-t446 pages=286 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10350,10 +10085,9 @@ Au programme Transmission des savoirs et démocratisation de la culture, la SCSP
 <!-- p. 287 -->
 <!-- entete-page: PLF 2017 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 287 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p287-t148 pages=287 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p287-t148 pages=287 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -10438,10 +10172,9 @@ Les ressources propres sont constituées essentiellement des droits d’inscript
 <!-- p. 290 -->
 <!-- entete-page: 290 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2017 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p290-t146 pages=290 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p290-t146 pages=290 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10464,7 +10197,7 @@ Le ministère notifie les crédits d’investissement aux écoles en cours de ge
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p290-t459 pages=290 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10480,7 +10213,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p290-t665 pages=290 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10497,7 +10230,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: PLF 2017 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 291 -->
 
 <!-- tableau id=p291-t151 pages=291 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10514,11 +10247,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 74 139 | 69 875 | Total des recettes | 61 934 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 7 941 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p291-t370 pages=291 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -10532,10 +10265,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 7 941 | Total des financements | 7 941 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p291-t582 pages=291 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p291-t582 pages=291 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10548,10 +10280,9 @@ Les 20 ENSA présentent un budget par destination, qui n’est pas présenté de
 <!-- p. 292 -->
 <!-- entete-page: 292 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p292-t148 pages=292 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p292-t148 pages=292 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -10584,7 +10315,7 @@ Par ailleurs, l’augmentation du plafond d'emploi du titre 2 à hauteur de 42 E
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p292-t534 pages=292 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Prévision de crédits à recevoir au titre de 2017 (3) | Prévision de consommation en 2017 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -10600,10 +10331,9 @@ Ces chiffres sont repris des RAP 2015. (2)  Prévision du montant des crédits e
 
 ### Ecoles d'art en Région
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p293-t194 pages=293 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p293-t194 pages=293 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10618,10 +10348,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 11 767 | 8 647 | 12 023 | 12 023 | 12 488 | 12 488 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p293-t426 pages=293 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p293-t426 pages=293 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -10646,10 +10375,9 @@ Le plafond des emplois rémunérés par l’opérateur au PLF 2017 est en baisse
 
 ### ENSAD - Ecole nationale supérieure des arts décoratifs
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p294-t194 pages=294 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p294-t194 pages=294 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10661,10 +10389,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 11 483 | 11 483 | 11 586 | 11 586 | 12 071 | 12 071 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p294-t390 pages=294 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p294-t390 pages=294 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -10711,10 +10438,8 @@ La prévision de recettes est quant à elle évaluée en 2016 à 10,5 M€ avec 
 
 Concernant les investissements, l’école mobilise dès le budget initial, une enveloppe de plus d’un million d’euros(1 155 k€). Il s’agit en premier lieu de poursuivre la rénovation de ses infrastructures informatiques (280 k€). D’autres projets, concernent l’aménagement des bâtiments, avec notamment le redéploiement du laboratoire de photo (250 k€), l’aménagement d’un nouvel espace au niveau des ateliers de St Ouen (200 k€) et la réhabilitation de deux plateaux du bâtiment « Petit Chimay »(400 k€).
 
-### Indicateurs BI 2016
-
 <!-- tableau id=p295-t602 pages=295 -->
-Indicateurs BI 2016
+- **Titre** : Indicateurs BI 2016
 
 | Indicateurs › Part des charges de personnel / charges du compte de résultat | BI 2016 › 53, 37% |
 | --- | --- |
@@ -10736,10 +10461,9 @@ La procédure de labellisation a débuté en 2016 avec la validation par le cons
 
 Après publication de l’arrêté d’attribution de l’appellation Musée de France aux collections patrimoniales des Beaux-Arts de Paris, il s’agira de modifier dès 2017 le décret de l’établissement et d’adapter ainsi les usages professionnels de conservation des Beaux-Arts de Paris à la réglementation des Musées de France.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p296-t308 pages=296 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p296-t308 pages=296 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10754,7 +10478,7 @@ Au PLF 2017, la subvention de fonctionnement l’ENSBA augmente de 448 k€ dont
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p296-t520 pages=296 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10773,7 +10497,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2017 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 297 -->
 
 <!-- tableau id=p297-t130 pages=297 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -10787,7 +10511,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p297-t311 pages=297 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10801,11 +10525,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 11 352 | 11 352 | Total des recettes | 9 998 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 1 354 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p297-t529 pages=297 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -10819,10 +10543,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 1 610 | Total des financements | 1 610 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p297-t741 pages=297-298 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p297-t741 pages=297-298 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10837,10 +10560,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 298 -->
 <!-- entete-page: 298 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p298-t281 pages=298 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p298-t281 pages=298 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -10862,10 +10584,9 @@ Les emplois sur titre 3 de l’École nationale supérieure des beaux-arts (ENSB
 
 ### ENSCI - Ecole nationale supérieure de création industrielle
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p298-t578 pages=298 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p298-t578 pages=298 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10881,10 +10602,9 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 299 -->
 <!-- entete-page: PLF 2017 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 299 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p299-t148 pages=299 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p299-t148 pages=299 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -10902,10 +10622,9 @@ Le plafond d’emploi augmente de 2 ETPT par rapport à la LFI 2016. Il s’agit
 
 ### ENSMIS - Ecole nationale supérieure des métiers de l'image et du son
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p299-t410 pages=299 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p299-t410 pages=299 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10916,10 +10635,9 @@ FINANCEMENT DE L’ÉTAT
 
 L’ENSMIS ne reçoit pas de subvention en provenance du programme 224. Cette école est financée par le Centre National du Cinéma et de l’Image Animée (CNC).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p299-t592 pages=299 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p299-t592 pages=299 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -10940,10 +10658,9 @@ Le plafond d’emploi augmente d’un ETPT au PLF 2017 afin de permettre le recr
 
 ### INP - Institut national du patrimoine
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p300-t194 pages=300 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p300-t194 pages=300 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10962,10 +10679,9 @@ Au programme « Transmission des savoirs et démocratisation de la culture », l
 
 « Sauvadet », à l’intégralité des crédits afférents à la masse salariale des agents de l’établissement ayant été titularisés sur le titre 2 du ministère, qui assumera désormais leur rémunération.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p300-t516 pages=300 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p300-t516 pages=300 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -11036,10 +10752,9 @@ Le budget prévisionnel de 2016 est de 11,8 M€ et présente un déficit de 1,7
 
 Plusieurs grands projets d'investissement du ministère seront suivis par l’OPPIC en 2017 : la restauration du pont transbordeur de Martrou à Rochefort (77), le schéma directeur du Château de Versailles, le schéma directeur du Château de Fontainebleau, le schéma directeur de restauration et d’aménagement du Grand Palais, le réaménagement du quadrilatère Richelieu, la rénovation des coupoles textiles et de la verrière de la Cité des Sciences du Parc de la Villette, la remise en état de la succession d’escaliers mécaniques dénommée « chenille » du Centre National d’Art et de Culture Georges Pompidou, l’aménagement du différé d’équipement du site des archives nationales de Pierrefitte-sur-Seine, la rénovation du Théâtre national de Chaillot, les travaux du bâtiment Moulin de la manufacture de Sèvres.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p302-t510 pages=302 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p302-t510 pages=302 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11055,7 +10770,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p303-t168 pages=303 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11071,7 +10786,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p303-t373 pages=303 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11085,7 +10800,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p303-t553 pages=303 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11102,14 +10817,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 10 521 | 11 868 | Total des recettes | 10 145 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 1 723 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 304 -->
 <!-- entete-page: 304 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p304-t130 pages=304 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -11124,10 +10839,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 165 023 | Total des financements | 165 023 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p304-t343 pages=304 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p304-t343 pages=304 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11135,10 +10849,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 8 630 | 8 630 | 1 730 | 3 077 | 0 | 0 | 161 | 161 | 10 521 | 11 868 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p304-t475 pages=304 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p304-t475 pages=304 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |

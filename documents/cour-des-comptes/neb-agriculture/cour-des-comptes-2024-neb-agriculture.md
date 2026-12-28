@@ -215,10 +215,8 @@ L’exécution 2024 a été perturbée, comme les années précédentes, par les
 
 - 149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt - 206 – Sécurité et qualité sanitaire de l’alimentation - 215 – Conduite et pilotage des politiques de l’agriculture - 381 – Allègements du coût du travail en agriculture (TODE-AG)
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant (en M€)
-
 <!-- tableau id=p012-t359 pages=12 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant (en M€)
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant (en M€)
 
 | En M€ | AE | Évolution LFI 2023/LFI 2024 | CP | Évolution LFI 2023/LFI 2024 |
 | --- | --- | --- | --- | --- |
@@ -227,9 +225,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre c
 | Programme 215 | 702 | 2% | 682 | 1% |
 | Programme 381 | 423 | -1% | 423 | -1% |
 | Mission | 5 337 | 37% | 4 746 | 23% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -261,10 +259,8 @@ Le budget de la mission a été augmenté en LFI 2024 de 1,5 Md€ en AE (+ 37 %
 
 Le tableau n°2 présente l’évolution des crédits ouverts pour chaque programme.
 
-###### Tableau n° 2 : évolution des crédits par programme en LFI 2024 (en M€)
-
 <!-- tableau id=p015-t498 pages=15 -->
-Tableau n° 2 :  évolution des crédits par programme en LFI 2024 (en M€)
+- **Titre** : Tableau n° 2 :  évolution des crédits par programme en LFI 2024 (en M€)
 
 | En M€ | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Évolution 2023/24 › AE | Évolution 2023/24 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -276,9 +272,9 @@ Tableau n° 2 :  évolution des crédits par programme en LFI 2024 (en M€)
 | Programme 381 | 427 | 427 | 423 | 423 | -1 % | -1 % |
 | Total mission | 3 882 | 3 858 | 5 337 | 4 746 | 37 % | 23 % |
 | dont T2 | 952 | 952 | 982 | 982 | 3 % | 3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes – Retraité à périmètre constant (suppression du programme 382)
+- **Source** : Cour des comptes – Retraité à périmètre constant (suppression du programme 382)
+<!-- /tableau -->
 
 La mise en œuvre de la « Planification écologique » sur les programmes 149 et 206 représente, à elle seule, 1,3 Md€ supplémentaires en AE et 744 M€ en CP. Les crédits destinés à l’Agence Bio au titre du fonds avenir bio (5 M€) imputés sur l’action 21 « Fonds avenir bio » et ceux de la campagne de communication (5 M€), imputés sur l’action 27 « Agence bio », relèvent aussi de la planification écologique sans être rattachés aux deux actions « planification écologique » nouvellement créées.
 
@@ -297,10 +293,8 @@ Le montant inscrit en LFI au titre de la provision pour aléas (PPA) est stable 
 
 Comme l’année précédente, l’avis du CBCM souligne l’insuffisance de la PPA, qui ne joue pas son rôle dans la couverture des dépenses de crises. En effet, en fin de gestion 2023, le responsable de programme évaluait les impasses budgétaires à 182 M€ en AE et 164 M€ en CP, malgré des reports de crédits estimés à 82 M€ en AE et 86 M€ en CP. Ces impasses étaient imputables à la sous-action 22-02, « Crises économiques et sanitaires », qui finance des différentes mesures de crise et qui n’est pas budgétisée en LFI. Le montant de la PPA ne permet pas de couvrir ces impasses, alors même que la PPA est principalement destinée au financement du coût des refus d’apurements communautaires et au pré-financement des aides de la PAC.
 
-###### Tableau n° 3 : évolution de la provision pour aléas (PPA) 2018-2024 en M€
-
 <!-- tableau id=p016-t644 pages=16-17 -->
-Tableau n° 3 :  évolution de la provision pour aléas (PPA) 2018-2024 en M€
+- **Titre** : Tableau n° 3 :  évolution de la provision pour aléas (PPA) 2018-2024 en M€
 
 | En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP | Mise en réserve › AE | Mise en réserve › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -408,10 +402,8 @@ En 2024, le taux de mise en réserve a été fixé à 5,5 % sur les crédits hor
 
 La réserve de précaution a été augmentée par deux gels complémentaires, le premier en février, le second en juillet (cf. tableau n° 4). Elle s’élève finalement à 505 M€ en AE et 269 M€ en CP pour les crédits hors titre 2.
 
-###### Tableau n° 4 : mise en réserve 2024 consécutive aux gels complémentaires sur les crédits hors titre 2 (M€)
-
 <!-- tableau id=p021-t400 pages=21 -->
-Tableau n° 4 :  mise en réserve 2024 consécutive aux gels complémentaires sur les crédits hors titre 2 (M€)
+- **Titre** : Tableau n° 4 :  mise en réserve 2024 consécutive aux gels complémentaires sur les crédits hors titre 2 (M€)
 
 | M€ | Mise en réserve initiale › AE | Mise en réserve initiale › CP | Gel complémentaire février › AE | Gel complémentaire février › CP | Gel complémentaire juillet › AE | Gel complémentaire juillet › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,9 +412,9 @@ Tableau n° 4 :  mise en réserve 2024 consécutive aux gels complémentaires su
 | P. 215 | 5,96 | 4,97 | 1,79 | 1,46 | 0,00 | 5,83 | 7,75 | 12,26 |
 | P. 381 | 23,27 | 23,27 | 6,98 | 6,98 | 0,00 | 0,00 | 30,25 | 30,25 |
 | Total | 215,48 | 183,11 | 64,65 | 54,90 | 224,99 | 30,80 | 505,12 | 268,81 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CBCM
+- **Source** : Cour des comptes, d’après CBCM
+<!-- /tableau -->
 
 Conformément aux dispositions de la lettre plafond du 3 août 2023, 984 M€ en AE et 571 M€ en CP ont été bloqués en début de gestion, sur les programmes 149 et 206, rendant indisponibles l’intégralité des crédits « Planification écologique » pour les deux programmes. Ils ont pu être débloqués en cours d’exercice, à la demande du responsable de programme et après validation du dispositif concerné par le Secrétariat général à la planification écologique (SGPE).
 
@@ -454,10 +446,8 @@ Cette consommation élevée et la sous-exécution constatée sur la mission et l
 
 En effet, comme pour les exercices précédents, la gestion a dû s’ajuster à de nouvelles crises, tout en poursuivant la mise en œuvre des mesures de crises antérieures à 2024. Les dépenses de crise non budgétées en LFI ont été financées par les reports de crédits, le dégel intégral de la mise en réserve initiale et des surgels opérés en février et en juillet, les rétablissements de crédits opérés en cours de gestion, mais aussi, les sous-consommations de certains dispositifs, notamment ceux de la planification écologique, pourtant à l’origine de l’augmentation des crédits de la mission.
 
-###### Tableau n° 5 : de la LFI à l’exécution par programme en 2024 (en M€)
-
 <!-- tableau id=p023-t312 pages=23 -->
-Tableau n° 5 :  de la LFI à l’exécution par programme en 2024 (en M€)
+- **Titre** : Tableau n° 5 :  de la LFI à l’exécution par programme en 2024 (en M€)
 
 |  | P.149 | P.149 | P.206 | P.206 | P.215 | P.215 | P.381 | P.381 | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -476,9 +466,9 @@ Tableau n° 5 :  de la LFI à l’exécution par programme en 2024 (en M€)
 |  | 3 060 | 2 573 | 1 072 | 870 | 616 | 617 | 438 | 438 | 5 186 | 4 498 |
 | Crédits consommés |  |  |  |  |  |  |  |  |  |  |
 | › Dont rétablissement de crédits* | -217 | -217 | -1,5 | -1,5 | -9,2 | -9,2 |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MASA *Les rétablissements de crédits se traduisent dans Chorus par une diminution des consommations et donc par une majoration du disponible pour engager et pour payer et non par une augmentation de la ressource.
+- **Source** : Cour des comptes d’après MASA *Les rétablissements de crédits se traduisent dans Chorus par une diminution des consommations et donc par une majoration du disponible pour engager et pour payer et non par une augmentation de la ressource.
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -562,10 +552,8 @@ En définitive, si l’on tient compte des REJB et des rétablissements de créd
 <!-- p. 29 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
-###### Tableau n° 6 : évolution des crédits disponibles et consommés du programme 149 en 2024, par action (en M€)
-
 <!-- tableau id=p029-t149 pages=29 -->
-Tableau n° 6 : évolution des crédits disponibles et consommés du programme 149 en 2024, par action (en M€)
+- **Titre** : Tableau n° 6 : évolution des crédits disponibles et consommés du programme 149 en 2024, par action (en M€)
 
 | En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP | Crédits consommés* › AE | Crédits consommés* › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -578,9 +566,9 @@ Tableau n° 6 : évolution des crédits disponibles et consommés du programme 1
 | Action 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions | 477,84 | 477,84 | 497,48 | 497,48 | 496,90 | 496,98 | 496,90 | 496,98 |
 | Action 29 – Planification écologique | 1 031,00 | 594,00 | 699,02 | 400,28 | 675,08 | 338,48 | 675,08 | 338,48 |
 | Total | 3 176,63 | 2 735,85 | 3 145,71 | 2 897,01 | 3 060,36 | 2 575,38 | 3 277,67 | 2 790,69 |
-<!-- /tableau -->
 
-Source : MASA, Cour des comptes *Retraités des rétablissements de crédits consécutifs aux remontées des opérateurs (217 M€ sur le programme 149 pour les AE et les CP). **Les consommations sont augmentées en AE des REJB non recyclés (5 M€ sur le programme 149 et 9 M€ sur le programme 206)
+- **Source** : MASA, Cour des comptes *Retraités des rétablissements de crédits consécutifs aux remontées des opérateurs (217 M€ sur le programme 149 pour les AE et les CP). **Les consommations sont augmentées en AE des REJB non recyclés (5 M€ sur le programme 149 et 9 M€ sur le programme 206)
+<!-- /tableau -->
 
 ###### 2 - Le programme 206 sous la menace des crises sanitaires
 
@@ -591,10 +579,8 @@ En 2024, la gestion a à nouveau été soumises à des crises sanitaires, dont l
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 7 : évolution des crédits disponibles et consommés du programme 206 en 2024, par action, hors titre 2 (en M€)
-
 <!-- tableau id=p030-t149 pages=30 -->
-Tableau n° 7 :  évolution des crédits disponibles et consommés du programme 206 en 2024, par action, hors titre 2 (en M€)
+- **Titre** : Tableau n° 7 :  évolution des crédits disponibles et consommés du programme 206 en 2024, par action, hors titre 2 (en M€)
 
 | En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | AE | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,9 +593,9 @@ Tableau n° 7 :  évolution des crédits disponibles et consommés du programme 
 | Action 8 – Qualité de l’alimentation et offre alimentaire | 5,91 | 5,91 | 5,59 | 5,59 |  | 9,75 | 6,71 |
 | Action 9 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | 250,00 | 150,00 | 209,45 | 67,53 |  | 203,89 | 62,31 |
 | Total | 645,68 | 515,28 | 790,62 | 639,16 |  | 713,57 | 511,61 |
-<!-- /tableau -->
 
-Source : MASA, Cour des comptes
+- **Source** : MASA, Cour des comptes
+<!-- /tableau -->
 
 L’exécution reste fortement dépendante de la survenue et de l’intensité de crises sanitaires. La budgétisation en LFI de l’action n° 2, relative aux mesures de crise, ne couvrait que 47 % des AE et 51 % des CP consommés durant l’exercice. 199 M€ en AE et 218 M€ en CP supplémentaires ont ainsi été ouverts en gestion. 84 % des AE et 72 % des CP ont finalement été consommés (contre 72 % et 70 % en 2023).
 
@@ -628,10 +614,8 @@ Le montant d’annulation de crédits en CP (21 M€) est ainsi supérieur à la
 
 À la différence de l’exercice 2023, la quasi intégralité des AE ont été engagées ou affectées et 90 % des CP du programme ont été consommés. Les actions n° 2 et n° 4 enregistrent néanmoins une forte sous-consommation en AE et CP. La sous-consommation de l’action n° 2 est liée à l’arrivée tardive des fonds de concours. Celle de l’action n° 4 est liée à la non consommation de 78 M€ d’AE affectées non engagées (AENE), dont 34,5 M€ pour des actions immobilières. Retraités de ces reports, la sous-réalisation s’établit à 0,68 M€ en AE et 0,57 M€ en CP (cf. tableau n° 8).
 
-###### Tableau n° 8 : évolution des crédits disponibles et consommés du programme 215 en 2024, par action, hors titre 2 (en M€)
-
 <!-- tableau id=p031-t292 pages=31 -->
-Tableau n° 8 :  évolution des crédits disponibles et consommés du programme 215 en 2024,  par action, hors titre 2 (en M€)
+- **Titre** : Tableau n° 8 :  évolution des crédits disponibles et consommés du programme 215 en 2024,  par action, hors titre 2 (en M€)
 
 | En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | AE | Crédits consommés | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -640,9 +624,9 @@ Tableau n° 8 :  évolution des crédits disponibles et consommés du programme 
 | Action 3 – Moyens directions régionales | 7,55 | 7,76 | 12,53 | 11,81 |  | 10,88 | 10,59 |
 | Action 4 – Moyens communs | 79,2 | 53,09 | 115,75 | 43,41 |  | 37,09 | 34,22 |
 | Total | 109,73 | 89,93 | 164,88 | 87 ;54 |  | 78,16 | 79,06 |
-<!-- /tableau -->
 
-Source : MASA, Cour des comptes
+- **Source** : MASA, Cour des comptes
+<!-- /tableau -->
 
 ###### 4 - Le programme 381 et le dispositif TO-DE
 
@@ -667,10 +651,8 @@ Hors CAS Pensions, les dépenses de personnels passent de 638 M€ à 673 M€ e
 
 Le schéma d’emplois prévus est conforme aux prévisions pour 2024, contrairement à 2023 où il avait été dépassé (cf. tableau n°9). Le projet annuel de performance (PAP) du programme 206 prévoyait 53 créations, dont 40 destinées au renforcement de la police de la sécurité sanitaire des aliments. Sur le programme 215, le PAP prévoyait 99 créations de postes, dont 60 au titre de la ré-internalisation des métiers numériques, dans l'objectif de maîtrise accrue par l'État de ses projets informatiques et de la diminution du recours aux prestataires extérieurs conformément aux recommandations de la Cour.
 
-###### Tableau n° 9 : schéma d’emplois 2024 de la mission (périmètre courant, en ETP)
-
 <!-- tableau id=p032-t411 pages=32 -->
-Tableau n° 9 : schéma d’emplois 2024 de la mission (périmètre courant, en ETP)
+- **Titre** : Tableau n° 9 : schéma d’emplois 2024 de la mission (périmètre courant, en ETP)
 
 | En ETP | LFI 2023 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- |
@@ -680,9 +662,9 @@ Tableau n° 9 : schéma d’emplois 2024 de la mission (périmètre courant, en 
 | Entrées | 1370 | 1967 | 1845 | 2016 |
 | dont contrats* | np | 1083 | np | 1337 |
 | Variation des ETP (entrées moins sorties totales) | 126 | 205 | 152 | 152 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MASA, CBCM, PAP et RAP. *Les données concernant les contractuels sont issues des prévisions du CRG2 (compte rendu de gestion d’octobre).
+- **Source** : Cour des comptes, d’après MASA, CBCM, PAP et RAP. *Les données concernant les contractuels sont issues des prévisions du CRG2 (compte rendu de gestion d’octobre).
+<!-- /tableau -->
 
 ###### 3 - Une nouvelle sous-consommation du plafond d’emplois
 
@@ -874,10 +856,8 @@ Se sont ajoutés en 2024, 10 M€ pour l’indemnisation de l’influenza aviair
 
 Certaines dépenses sont toujours en cours d’exécution ou décalées sur 2025, ce qui explique les reports importants. C’est le cas pour les aides à l’arrachage structurel viticole pour 110 M€ et pour la fièvre catarrhale ovine (FCO 3) pour 50 M€. Les aides à l’arrachage nécessitent l’approbation préalable de la Commission européenne et la publication des bases réglementaires nationales. Le décaissement des prêts bonifiés pour la viticulture (2 M€ versés à l’ASP sur les 10 M€ annoncé) est réalisé au fur et à mesure des appels de fonds des banques. Les outils d’aides à la trésorerie des exploitations agricoles annoncés à l’automne 202413 ne concernent que le volet conjoncturel (24 M€ versés à FAM sur les 85 M€ annoncés), compte tenu du délai nécessaire à l’élaboration du cadre réglementaire régissant ce type d’aide.
 
-###### Tableau n° 10 : détail des dépenses relatives aux aides de crises entre 2021 et 2024 sur le programme 149 (CP, M€)
-
 <!-- tableau id=p046-t422 pages=46 -->
-Tableau n° 10 :  détail des dépenses relatives aux aides de crises entre 2021 et 2024 sur le programme 149 (CP, M€)
+- **Titre** : Tableau n° 10 :  détail des dépenses relatives aux aides de crises entre 2021 et 2024 sur le programme 149 (CP, M€)
 
 | Destination des aides | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -924,9 +904,9 @@ LES POLITIQUES PUBLIQUES
 | › Aide à la trésorerie |  |  |  | 24 |
 | › Autres | 126 | 136 | 149 | 5 |
 | Total | 262 | 1 350 | 950 | 400 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MASA Note : les chiffres marqués par une * ont été fournis par le CBCM.
+- **Source** : Cour des comptes, d’après MASA Note : les chiffres marqués par une * ont été fournis par le CBCM.
+<!-- /tableau -->
 
 #### B - Les crédits de l’action 29 « planification écologique » ont également financé les crises agricoles
 
@@ -1122,17 +1102,15 @@ En dehors des SCSP, les opérateurs comme l’Agence Bio ou ODEADOM ont bénéfi
 
 Le produit des taxes affectées aux opérateurs de la mission s’établit à 56,9 M€ en 2024, en diminution de 8,3M€ par rapport à 2022, pour un plafond fixé en LFI 2024 à 53,6 M€.
 
-###### Tableau n° 11 : taxes affectées aux opérateurs de la mission (M€)
-
 <!-- tableau id=p058-t247 pages=58 -->
-Tableau n° 11 : taxes affectées aux opérateurs de la mission (M€)
+- **Titre** : Tableau n° 11 : taxes affectées aux opérateurs de la mission (M€)
 
 |  | Exécution 2022 | Exécution 2023 | Plafond LFI 2024 | Exécution 2024 (prévision) |
 | --- | --- | --- | --- | --- |
 | Taxes affectées | 65,2 | 57,1 | 53,6 | 56,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les taxes affectées à l’ANSéS continuent de progresser et dépassent le niveau de 2021, essentiellement grâce à la hausse de la taxe liée aux dossiers de demande concernant les médicaments vétérinaires ou les établissements pharmaceutiques vétérinaires (+ 0,6 M€ entre 2023 et 2024) et à la taxe pour l'évaluation et le contrôle de la mise sur le marché de produits phytopharmaceutiques et des matières fertilisantes (+ 1,6 M€ entre 2023 et 2024).
 
@@ -1148,10 +1126,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE AGRICOLE
 
 59
 
-###### Tableau n° 12 : effectifs des opérateurs de la mission, variations 2024-2023 (en ETPT)
-
 <!-- tableau id=p059-t138 pages=59 -->
-Tableau n° 12 : effectifs des opérateurs de la mission, variations 2024-2023 (en ETPT)
+- **Titre** : Tableau n° 12 : effectifs des opérateurs de la mission, variations 2024-2023 (en ETPT)
 
 |  | LFI 2024 | Prévision d’exécution 2024 | Variation LFI 2024 - 2023 | Variation exécution 2024 - 2023 |
 | --- | --- | --- | --- | --- |
@@ -1166,9 +1142,9 @@ Tableau n° 12 : effectifs des opérateurs de la mission, variations 2024-2023 (
 | ODEADOM | 41 | 41 | 0 | 4 |
 | ONF | 8 140 | 7 661 | 0 | 19 |
 | Total AAFAR | 13 474 | 12 945 | 60 | 156 |
-<!-- /tableau -->
 
-Source : Cour des comptes, MASA
+- **Source** : Cour des comptes, MASA
+<!-- /tableau -->
 
 Les plafonds d’emplois du CNPF, de l’ASP, de l’ANSéS et l’Agence Bio sont en hausse en 2024 par rapport à 2023.
 
@@ -1187,10 +1163,8 @@ Le poids relatif des soutiens apportés par la mission AAFAR aux budgets des dif
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Tableau n° 13 : budget des opérateurs en distinguant les crédits AAFAR des autres crédits et ressources (€)
-
 <!-- tableau id=p060-t151 pages=60 -->
-Tableau n° 13 :  budget des opérateurs en distinguant les crédits AAFAR des autres crédits et ressources (€)
+- **Titre** : Tableau n° 13 :  budget des opérateurs en distinguant les crédits AAFAR des autres crédits et ressources (€)
 
 |  | SCSP AAFAR | Autres crédits AAFAR | Fiscalité affectée AAFAR | Financement hors mission et hors ressources propres | Ressources propres | Autres (6) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1205,9 +1179,9 @@ Tableau n° 13 :  budget des opérateurs en distinguant les crédits AAFAR des a
 | ODEADOM | 5 363 707 | 38 690 000 | 0 | 327 020 000 | 90 000 |  |
 | ONF (5) | 173 592 920 | 49 800 000 |  | 122 486 000 | 560 730 000 | 135 213 000 |
 | Total | 544 479 312 | 154 450 369 | 56 943 200 | 945 201 695 | 758 969 875 | 14 650 109 687 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MASA, CBCM et les derniers budgets rectificatifs des opérateurs. Note : (1) ASP : les 13 Md€ de la colonne « Autre » sont essentiellement des opérations au nom et pour compte de tiers tirées du BR1 2024 de l’ASP.
+- **Source** : Cour des comptes, d’après MASA, CBCM et les derniers budgets rectificatifs des opérateurs. Note : (1) ASP : les 13 Md€ de la colonne « Autre » sont essentiellement des opérations au nom et pour compte de tiers tirées du BR1 2024 de l’ASP.
+<!-- /tableau -->
 
 (2) ANSéS : les colonnes non-AAFAR sont remplies à partir du BR 2024 de l’ANSéS (réponse MASA) en déduction des colonnes AAFAR.
 
@@ -1244,10 +1218,8 @@ Source : Cour des comptes, d’après MASA. Note : Les RAP sont les restes à pa
 
 Le solde du FNGRA continue d’augmenter depuis 2020 pour atteindre 358 M€ contre 339,1 M€ fin 2023. On note également que les 187 M€ versés par l’État fin 2024 pour couvrir les indemnisations restent inférieurs aux 435 M€ qui correspondent aux restes à payer des années antérieures et aux indemnisations pour calamités agricoles non encore réalisées pour 2024. La situation était au contraire favorable pour les restes à payer de fin de 2022 sur 2023.
 
-###### Tableau n° 14 : évolution du solde du FNGRA de 2017 à 2024
-
 <!-- tableau id=p062-t215 pages=62 -->
-Tableau n° 14 : évolution du solde du FNGRA de 2017 à 2024
+- **Titre** : Tableau n° 14 : évolution du solde du FNGRA de 2017 à 2024
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1258,9 +1230,9 @@ Tableau n° 14 : évolution du solde du FNGRA de 2017 à 2024
 | Dépenses (v) | 49,2 | 182,6 | 154,7 | 193,7 | 402,4 | 221,1 | 234,1 | 294 (1) |
 | Résultat (vi) = (iv)-(v) | 12,2 | 46,7 | 1,2 | 20,8 | 147,8 | 94,4 | 51,6 | 19,7 |
 | Solde de trésorerie | 68,7 | 22 | 20,8 | 41,6 | 189,4 | 283,8 | 339,1 | 358,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données MASA - (1) dont 87 M€ pour l’indemnité de solidarité nationale, 170 M€ de cofinancement assurance récolte et 29 M€ de calamités agricoles.
+- **Source** : Cour des comptes, d’après données MASA - (1) dont 87 M€ pour l’indemnité de solidarité nationale, 170 M€ de cofinancement assurance récolte et 29 M€ de calamités agricoles.
+<!-- /tableau -->
 
 En 2022 et 2023, la Cour avait jugé souhaitable que le MASA transmette au CBCM, chaque mois, l’actualisation du tableau prévisionnel de trésorerie du FNGRA. Le CBCM indique ne pas avoir reçu, malgré ses demandes auprès de la DGPE, les informations nécessaires au suivi de trésorerie en cours d’année, mais seulement un tableau final en fin d’année. Cette situation est dommageable, car elle ne permet pas de s’assurer de la transparence sur les différents dispositifs, la soutenabilité du fonds et ses besoins de financement.
 
@@ -1280,10 +1252,8 @@ Source : Cour des comptes
 
 <!-- p. 65 -->
 
-## Liste des abréviations
-
 <!-- tableau id=p065-t206 pages=65 -->
-Liste des abréviations
+- **Titre** : Liste des abréviations
 
 |  |  |
 | --- | --- |
@@ -1369,10 +1339,8 @@ Le ministère indique que « le respect du cadrage triennal s’est traduit par 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p070-t161 pages=70 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en oeuvre |
 | --- | --- | --- | --- | --- |
@@ -1380,9 +1348,9 @@ Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution 
 | 2 | Budgéter dans le PLF 2025, l’apurement de la dette contractée par le MASA envers la CCMSA | Réponse de la direction du budget | La dette historique envers la CCMSA liée à la délégation de gestion de plusieurs dispositifs sociaux n’a pas été apurée. Il est donc proposé de maintenir la recommandation. | Non mise en œuvre |
 | 3 | Poursuivre l’évaluation des dépenses fiscales en donnant priorité à celles arrivants à échéance | Réponse de la direction du budget | L’effort doit se poursuivre. | Partiellement mise en œuvre |
 | 4 | Réintroduire un indicateur mesurant la performance des aides agricoles inscrites au programme 149 | Réponse de la direction du budget | La performance des aides agricoles peut se mesurer sur les cibles quantitatives des programmes. | Non mise en œuvre |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 71 -->
 
@@ -1433,10 +1401,8 @@ Les PAT s’inscrivent dans la continuité de plusieurs politiques françaises, 
 
 Ainsi, la nouvelle PAC 2023-2027 comporte dix objectifs stratégiques (OS) sur lesquels la France s’est engagée vis-à-vis de la Commission Européenne avec le plan stratégique national (PSN). Les PAT contribuent à huit à des dix objectifs stratégiques, bien que le nombre limité d’exploitations agricoles partenaires à date en limite la portée.
 
-###### Tableau n° 15 : rappel des objectifs PSN français 2023-2027
-
 <!-- tableau id=p073-t453 pages=73 -->
-Tableau n° 15 :  rappel des objectifs PSN français 2023-2027
+- **Titre** : Tableau n° 15 :  rappel des objectifs PSN français 2023-2027
 
 | Objectif stratégique PSN | Intitulé PSN |
 | --- | --- |
@@ -1450,6 +1416,6 @@ Tableau n° 15 :  rappel des objectifs PSN français 2023-2027
 | › OS-I | Améliorer la façon dont l’agriculture de l’Union fait face aux nouvelles exigences de la société en matière d’alimentation et de santé, y compris une alimentation sûre nutritive, durable, les déchets alimentaires et de bien-être des animaux |
 | › OS-B | Renforcer l’orientation vers le marché et accroître la compétitivité, notamment par une attention accrue accordée à la recherche, à la technologie et à la numérisation |
 | › OS-T | Modernisation du secteur en stimulant et en partageant les connaissances, l’innovation et la numérisation dans l’agriculture et dans les zones rurales et en encourageant leur utilisation. |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->

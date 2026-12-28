@@ -196,10 +196,8 @@ Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de l
 <!-- p. 14 -->
 <!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
-### Présentation du budget 2020
-
 <!-- tableau id=p014-t140 pages=14 -->
-Présentation du budget 2020
+- **Titre** : Présentation du budget 2020
 
 | DÉPENSES (en €) | BUDGET 2019 › AE | BUDGET 2019 › CP | BUDGET 2020 › AE | BUDGET 2020 › CP | Part dans le budget › AE | Part dans le budget › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -245,7 +243,7 @@ Présentation du budget 2020
 ### DÉPENSES
 
 <!-- tableau id=p015-t166 pages=15 -->
-Les dépenses sont ventilées en quatre grandes catégories :
+- **Titre** : Les dépenses sont ventilées en quatre grandes catégories :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -559,7 +557,7 @@ Si le budget 2019 s’était inscrit dans une certaine continuité par rapport a
 Le tableau ci-après donne les principaux postes du budget et leur évolution depuis 2018 4
 
 <!-- tableau id=p026-t297 pages=26 -->
-Tableau n° 1 : Budget 2020 de l’Assemblée nationale (synthèse)
+- **Titre** : Tableau n° 1 : Budget 2020 de l’Assemblée nationale (synthèse)
 
 |  |  | Budget 2018 | Réalisé 2018 | Taux d’exécution | Budget 2019 | Budget 2020 | Variations 2020/2019 › en valeur absolue | Variations 2020/2019 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -584,9 +582,9 @@ Tableau n° 1 : Budget 2020 de l’Assemblée nationale (synthèse)
 | D – Recettes budgétaires propres |  | 3 907 840 | 7 599 506 | 184,58% | 3 179 800 | 1 416 000 | -1 763 800 | -55,47% |
 | E – Dotation de l’État |  | 517 890 000 | 517 890 000 |  | 517 890 000 | 517 890 000 | 0 | 0,00% |
 | F – Résultat budgétaire (D+E+C) |  | -46 617 237 | -17 670 639 |  | -47 066 279 | -48 527 306 | -1 461 027 | 3,10% |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 Malgré leur baisse de budget à budget, les dépenses de fonctionnement resteraient toutefois supérieures aux dépenses réelles de 2018 (+ 2,27 %), les dépenses d’investissement apparaissant quant à elles en très forte hausse (+ 64,25 %) par rapport au réel 2018.
 
@@ -600,16 +598,16 @@ Compte tenu de produits divers qui seraient en baisse sensible (1 763 800 €, 5
 ### CHARGES
 
 <!-- tableau id=p027-t193 pages=27 -->
-Tableau n° 2 :Dépenses budgétaires de 2013 à 2020
+- **Titre** : Tableau n° 2 :Dépenses budgétaires de 2013 à 2020
 
 | (en M€) | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 budget initial | 2020 budget initial |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement | 518,3 | 505,3 | 508,0 | 506,2 | 544,1 | 539,5 | 540,8 | 535,2 |
 | Dépenses d’investissement | 12,3 | 14,1 | 17,2 | 18,0 | 32,2 | 19,9 | 27,3 | 32,7 |
 | Total | 530,6 | 519,4 | 525,2 | 524,3 | 576,3 | 568,4 | 568,0 | 567,8 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 Graphique n° 1 : Évolution des dépenses de l’Assemblée nationale depuis 2013
 
@@ -715,7 +713,7 @@ Les principaux projets prévus en 2020 par le service de Affaires immobilières 
 Ainsi que le montre la programmation actualisée des travaux, l’augmentation constatée pour 2020, largement due à la nécessité d’entreprendre des travaux non programmés à l’Hôtel de Lassay, est prévue pour être temporaire.
 
 <!-- tableau id=p030-t618 pages=30 -->
-Tableau n°3 : Programmation pluriannuelle des travaux immobiliers actualisés
+- **Titre** : Tableau n°3 : Programmation pluriannuelle des travaux immobiliers actualisés
 
 |  | 2019 › PPTI 2018 | 2019 › Révision 2019 | 2020 › PPTI 2018 | 2020 › Révision 2019 | 2021 › PPTI 2018 | 2021 › Révision 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -723,9 +721,9 @@ Tableau n°3 : Programmation pluriannuelle des travaux immobiliers actualisés
 | Investissements hors opérations identifiées | 1,5 | 1,5 | 1,5 | 1,5 | 1,5 | 1,5 |
 | « Réserve programmatique » à affecter | 1,4 | - | 0,4 | 0,7 | 1,7 | 2,7 |
 | Total | 18,0 | 18,2 | 18,0 | 24,8 | 18,0 | 18,0 |
-<!-- /tableau -->
 
-Source : Assemblée nationale. PPTI : Programmation pluriannuelle des travaux immobiliers
+- **Source** : Assemblée nationale. PPTI : Programmation pluriannuelle des travaux immobiliers
+<!-- /tableau -->
 
 Il est à noter que la programmation ne fait pas actuellement de distinction entre les travaux liés à l’entretien du patrimoine historique et ceux liés aux besoins fonctionnels de l’Assemblée.
 
@@ -765,10 +763,8 @@ Ainsi, le résultat budgétaire de 2018 (- 17 670 639 €) est différent du ré
 <!-- p. 32 -->
 <!-- entete-page: 32 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
-### Tableau n° 4 : Passage des données budgétaires au résultat comptable
-
 <!-- tableau id=p032-t130 pages=32 -->
-Tableau n° 4 : Passage des données budgétaires au résultat comptable
+- **Titre** : Tableau n° 4 : Passage des données budgétaires au résultat comptable
 
 | (Arrondis en M€) | Comptes 2017 | Comptes 2018 |
 | --- | --- | --- |
@@ -783,9 +779,9 @@ Tableau n° 4 : Passage des données budgétaires au résultat comptable
 | Produits extrabudgétaires (E) | 20,6 | 19,9 |
 | Charges extrabudgétaires (F) | 30,0 | 30,3 |
 | Résultat comptable (C+D+E-F) | - 26,9 | - 8,1 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 Par ailleurs, on observe des différences importantes entre le résultat budgétaire prévu et le résultat budgétaire constaté. Ainsi le résultat effectif pour 2018 a été un déficit de 17,7 M€ alors que le budget avait anticipé un déficit de 46,6 M€, soit une amélioration de 28,9 M€ due principalement à une surévaluation des charges parlementaires et des dépenses d’investissement. Une telle surestimation des dépenses budgétaires a été fréquente dans la période récente et pourrait encore affecter le budget prévu pour 2020.
 
@@ -840,16 +836,16 @@ Les dépenses d’investissement s’inscrivent dans un cycle exceptionnel de tr
 <!-- entete-page: 34 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 <!-- tableau id=p034-t128 pages=34 -->
-Tableau n° 5 : Évolution des dépenses constatées du Sénat
+- **Titre** : Tableau n° 5 : Évolution des dépenses constatées du Sénat
 
 | (en M€) | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 4,2 | 5,7 | 11,2 | 17,0 | 7,9 | 24,4 | 19,6 |
 | Fonctionnement | 326,4 | 321,7 | 320,8 | 316,4 | 317,0 | 320,7 | 308,2 |
 | Total des dépenses | 330,6 | 327,4 | 332,1 | 333,4 | 324,9 | 345,1 | 327,8 |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 L  ’écart entre budget et exécution est de - 6,6 % en 2018 (23,4 M€ de sous-exécution par rapport au Budget). Cette moindre consommation des crédits budgétés est comparable à 2017 (- 5,1 %) soit un retour de la moyenne des écarts constatée jusqu’en 2014, en rupture avec les années 2015 et 2016 au cours desquelles l’écart avait été ramené à seulement 2 %. Cette reprise de la sous-exécution 2017 et 2018 tient notamment au décalage de l’exécution de certains travaux d’investissement résultant de leur ampleur et de leur complexité.
 
@@ -947,10 +943,8 @@ Outre les indemnités versées aux sénateurs, ces dépenses comprennent les cha
 <!-- p. 38 -->
 <!-- entete-page: 38 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
-### Tableau n°9 : dépenses liées au mandat parlementaire
-
 <!-- tableau id=p038-t130 pages=38 -->
-Tableau n°9 : dépenses liées au mandat parlementaire
+- **Titre** : Tableau n°9 : dépenses liées au mandat parlementaire
 
 | En M€ | Budget exécuté 2018 | Budget réparti 2019 | Projet de budget 2020 |
 | --- | --- | --- | --- |
@@ -1171,10 +1165,8 @@ Le projet de budget établi pour 2020 par la société de programme « La Chaîn
 
 Selon les informations communiquées par la société, les dépenses à financer en 2020 ont été évaluées, au total, à 17 191 162 €, en légère hausse (+ 273 063 €, soit +1,65 %) par rapport au budget rectifié de 2018, pour un résultat à l’équilibre. Elles se répartissent de la façon suivante11 :
 
-### Tableau n° 13 : Budget 2020 de La Chaîne parlementaire – Assemblée nationale
-
 <!-- tableau id=p045-t467 pages=45 -->
-Tableau n° 13 : Budget 2020 de La Chaîne parlementaire – Assemblée nationale
+- **Titre** : Tableau n° 13 : Budget 2020 de La Chaîne parlementaire – Assemblée nationale
 
 | en € |  |  | Réalisé › 2018 | Budget › 2019 (3) | Budget › 2020 | Variation budget › 2020/Budget 2019 › Δ absolu | Variation budget › 2020/Budget 2019 › Δ % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1275,10 +1267,8 @@ Le budget d’investissement s’établit à un total inchangé de 530 000 € e
 
 Le tableau suivant récapitule les crédits demandés pour 2020 par l’Assemblée nationale et le Sénat. Les évolutions présentées ci-dessous conduisent à prévoir des dotations de l’État inchangées par rapport à celles de l’exercice 2019 pour l’Assemblée nationale, le Sénat, et « La Chaîne parlementaire ».
 
-### Tableau n° 14 : Les crédits demandés pour 2020 par l’Assemblée nationale et le Sénat
-
 <!-- tableau id=p047-t371 pages=47 -->
-Tableau n° 14 : Les crédits demandés pour 2020 par l’Assemblée nationale et le Sénat
+- **Titre** : Tableau n° 14 : Les crédits demandés pour 2020 par l’Assemblée nationale et le Sénat
 
 | (en €) | Dotation 2017 | Dotation 2018 | Dotation 2019 | Dotation 2020 | Variation 2019 / 2018 › en valeur absolue | Variation 2019 / 2018 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1313,10 +1303,8 @@ Les dépenses de fonctionnement s’élèvent à 10,269 M€. Le budget consacr�
 
 Les dépenses d’investissement correspondent en particulier à des investissements relatifs au plan de développement durable, en particulier la réfection des chaufferies et un plan de sécurité pour un montant de 1,449 M€.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2020 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p050-t464 pages=50 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2020 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2020 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |

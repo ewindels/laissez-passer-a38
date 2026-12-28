@@ -511,7 +511,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 70 417 240 038 | 70 417 240 038 |  |
 | Total Exécution | 69 337 297 167 | 69 337 297 167 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -702,7 +702,7 @@ En 2025 il a élargi ses services afin de couvrir les besoins métiers des servi
 #### 1.1 – Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- tableau id=p030-t350 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,7 +744,7 @@ La réalisation de l’année 2025 sera communiquée au sein du projet annuel de
 #### 1.2 – Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
 <!-- tableau id=p031-t333 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -787,7 +787,7 @@ La réalisation de l’année 2025 sera communiquée au sein du projet annuel de
 #### 2.1 – Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p032-t505 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -818,10 +818,8 @@ La révision globale est quasi-nulle en raison d’effets différents qui se com
 
 ##### 2025 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2025 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p034-t244 pages=34 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2025 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -838,10 +836,8 @@ La révision globale est quasi-nulle en raison d’effets différents qui se com
 | Total des AE consommées 65 969 605 399 73 087 2 162 696 |  |  |  |  | 65 971 841 182 |  |
 <!-- /tableau -->
 
-##### 2025 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p034-t473 pages=34 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / CREDITS DE PAIEMENT
+- **Titre** : 2025 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -863,10 +859,8 @@ La révision globale est quasi-nulle en raison d’effets différents qui se com
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t175 pages=35 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -880,10 +874,8 @@ La révision globale est quasi-nulle en raison d’effets différents qui se com
 | Total des AE consommées 64 448 247 940 50 156 2 741 449 |  |  |  |  |  | 64 451 039 545 |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p035-t362 pages=35 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -897,10 +889,8 @@ La révision globale est quasi-nulle en raison d’effets différents qui se com
 | Total des CP consommés 64 448 247 940 50 156 2 741 449 |  |  |  |  |  | 64 451 039 545 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p035-t635 pages=35-36 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2024 | Autorisations d'engagement › Ouvertes en 2025 | Autorisations d'engagement › Consommées* en 2025 | Crédits de paiement › Consommés* en 2024 | Crédits de paiement › Ouverts en 2025 | Crédits de paiement › Consommés* en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -917,7 +907,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+7 666 694 |  |  | \+7 666 694 |  |
 | Total* | 64 451 039 545 | 66 942 255 174 | 65 971 841 182 | 64 451 039 545 | 66 942 255 174 | 65 971 841 182 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -925,10 +915,8 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p036-t400 pages=36 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,10 +924,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 | Total | 963 914 256 | 7 666 694 | 963 914 256 | 7 666 694 |  |  |  |  |
 <!-- /tableau -->
 
-##### DECRETS DE VIREMENT
-
 <!-- tableau id=p036-t528 pages=36 -->
-DECRETS DE VIREMENT
+- **Titre** : DECRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -947,10 +933,8 @@ DECRETS DE VIREMENT
 | Total |  |  |  |  | 9 300 000 |  | 9 300 000 |  |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p036-t657 pages=36 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -964,10 +948,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -983,13 +965,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 65 969 605 399 | 2 235 783 | 65 971 841 182 | 65 969 605 399 | 2 235 783 | 65 971 841 182 |
 | Crédits ouverts - crédits consommés |  | \+961 733 081 | \+8 680 911 | \+970 413 992 | \+961 733 081 | \+8 680 911 | \+970 413 992 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p037-t532 pages=37 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,10 +996,8 @@ Le montant des reports de crédits est identique en autorisations d’engagement
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p039-t200 pages=39 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2025 |  | CP 2025 |
 | --- | --- | --- | --- |
@@ -1029,10 +1007,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2025 (E4 = E1 – E2 – E3) | 8 680 911 | dont CP consommés en 2025 sur engagements 2025 (P4) | 2 235 783 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p039-t434 pages=39 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1056,10 +1032,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p040-t208 pages=40 -->
-ACTION 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
+- **Titre** : ACTION 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1071,10 +1045,8 @@ Les dépenses de l’action comprennent pour l’essentiel des pensions civiles 
 
 Les tableaux suivants détaillent les écarts entre prévision et réalisation relatifs à la démographie (entrées et sorties de pensions), ainsi qu’au bilan financier associé. Ces impacts budgétaires tiennent compte à la fois des écarts de flux annuels (effet volume), des écarts de répartitions mensuelles des flux dans l’année, ainsi que des écarts sur les pensions moyennes des flux (effet prix). Ces éléments sont hors retraite progressive.
 
-##### Comparaison des entrées et sorties de pensions civiles entre prévision LFI et exécution
-
 <!-- tableau id=p040-t446 pages=40 -->
-Comparaison des entrées et sorties de pensions civiles entre prévision LFI et exécution
+- **Titre** : Comparaison des entrées et sorties de pensions civiles entre prévision LFI et exécution
 
 |  | 2024 | 2024 | 2025 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1084,16 +1056,14 @@ Comparaison des entrées et sorties de pensions civiles entre prévision LFI et 
 | › Entrées de pensions de droit dérivé | 22 200 | 22 200 | 22 900 | 20 700 |
 | › Sorties de pensions de droit direct | 44 900 | 44 700 | 46 100 | 46 900 |
 | › Sorties de pensions de droit dérivé | 20 700 | 20 300 | 19 400 | 20 700 |
-<!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l’État.
+- **Source** : DGFiP, Service des retraites de l’État.
+<!-- /tableau -->
 
 * : l’exécution 2025 est provisoire à ce stade de l’année, les statistiques définitives étant publiées fin juin 2025.
 
-##### Comparaison des dépenses de pensions civiles entre prévision LFI et exécution (hors retraite progressive)
-
 <!-- tableau id=p040-t588 pages=40-41 -->
-Comparaison des dépenses de pensions civiles entre prévision LFI et exécution (hors retraite progressive)
+- **Titre** : Comparaison des dépenses de pensions civiles entre prévision LFI et exécution (hors retraite progressive)
 
 |  | N = 2025 | N = 2025 |
 | --- | --- | --- |
@@ -1130,10 +1100,8 @@ Les dépenses de transfert entre l’État et la CNRACL s’élèvent à 691,76 
 
 Les dépenses relatives aux affiliations rétroactives correspondent aux cotisations salariales et contributions employeurs reversées aux régimes de droit commun pour les fonctionnaires radiés des cadres avant d’avoir accompli la durée de services minimale pour bénéficier d’une retraite de l’État. Elles s’établissent à 12,71 M€ pour 2025, soit une baisse de -5,29 M€ par rapport à la LFI. Enfin, les autres dépenses du programme 741 (remboursements de trop-perçus, intérêts moratoires, etc.) atteignent 7,45 M€ à fin 2025, en baisse par rapport aux dépenses 2024 (7,9 M€). Cette exécution est en légère augmentation de 0,65 M€ par rapport aux prévisions établies en LFI 2025.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p041-t702 pages=41 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1145,10 +1113,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 42 -->
 <!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p042-t152 pages=42 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1163,10 +1129,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total | 54 557 222 240 | 54 608 542 105 | 54 557 222 240 | 54 608 542 105 |
 <!-- /tableau -->
 
-#### ACTION 02 – Militaires relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p042-t438 pages=42 -->
-ACTION 02 – Militaires relevant du code des pensions civiles et militaires de retraite
+- **Titre** : ACTION 02 – Militaires relevant du code des pensions civiles et militaires de retraite
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,10 +1142,8 @@ Les dépenses de l’action comprennent pour l’essentiel des pensions militair
 
 Les tableaux suivants détaillent les écarts entre prévision et réalisation relatifs à la démographie (entrées et sorties de pensions), ainsi qu’au bilan financier associé. Ces impacts budgétaires tiennent compte à la fois des écarts de flux annuels (effet volume), des écarts de répartitions mensuelles des flux dans l’année, ainsi que des écarts sur les pensions moyennes des flux (effet prix).
 
-##### Comparaison des entrées et sorties de pensions militaires entre prévision LFI et exécution
-
 <!-- tableau id=p042-t675 pages=42 -->
-Comparaison des entrées et sorties de pensions militaires entre prévision LFI et exécution
+- **Titre** : Comparaison des entrées et sorties de pensions militaires entre prévision LFI et exécution
 
 |  | 2024 | 2024 | 2025 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1191,19 +1153,17 @@ Comparaison des entrées et sorties de pensions militaires entre prévision LFI 
 | › Entrées de pensions de droit dérivé | 4 700 | 6 500 | 5 300 | 5 900 |
 | › Sorties de pensions de droit direct | 7 900 | 8 800 | 8 400 | 8 600 |
 | › Sorties de pensions de droit dérivé | 9 700 | 9 500 | 8 900 | 9 100 |
-<!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l’État.
+- **Source** : DGFiP, Service des retraites de l’État.
+<!-- /tableau -->
 
 * : l’exécution 2025 est provisoire à ce stade de l’année, les statistiques définitives étant publiées fin juin 2025.
 
 <!-- p. 43 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
-##### Comparaison des dépenses de pensions militaires entre prévision LFI et exécution (hors retraite progressive)
-
 <!-- tableau id=p043-t128 pages=43 -->
-Comparaison des dépenses de pensions militaires entre prévision LFI et exécution (hors retraite progressive)
+- **Titre** : Comparaison des dépenses de pensions militaires entre prévision LFI et exécution (hors retraite progressive)
 
 |  | N = 2025 | N = 2025 |
 | --- | --- | --- |
@@ -1227,19 +1187,17 @@ Comparaison des dépenses de pensions militaires entre prévision LFI et exécut
 | Impact année N et révisions année N | 226 | 206 |
 | Dépenses N | 11 135 | 11 108 |
 | Dépenses N - Dépenses N-1 | 231 | 203 |
-<!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l’État. Les dépenses de compensation démographique pour les personnels militaires, arrêtées à fin 2025 à 57,00 M€, sont conformes au montant inscrit en LFI. Comme pour les civils, le montant de la compensation démographique est connu en deux temps. Le montant des acomptes pour 2025 a été fixé par l’arrêté du 20 décembre 2024 (NOR : BCPS2434304A).
+- **Source** : DGFiP, Service des retraites de l’État. Les dépenses de compensation démographique pour les personnels militaires, arrêtées à fin 2025 à 57,00 M€, sont conformes au montant inscrit en LFI. Comme pour les civils, le montant de la compensation démographique est connu en deux temps. Le montant des acomptes pour 2025 a été fixé par l’arrêté du 20 décembre 2024 (NOR : BCPS2434304A).
+<!-- /tableau -->
 
 En complément de la dépense de compensation démographique, la régularisation au titre de l’exercice 2024 a donné lieu pour le régime à une recette de 20,95 M€ au titre des personnels militaires, versée en décembre 2025 conformément à l’arrêté du 19 décembre 2025 (NOR : TRSS2533166A). Les dépenses relatives aux affiliations rétroactives (AFR) pour les personnels militaires, de 57,48 M€ à fin 2025, sont inférieures de -30,35 M€ aux prévisions réalisées en LFI. Ces dépenses sont en forte baisse par rapport aux dépenses 2024, qui s’établissaient à 100,00 M€. La prévision de dépenses AFR déterminée en LFI s’appuyait sur une baisse tendancielle de ces dépenses constatée les années passées, liée à la réduction de la durée de service minimale pour bénéficier d’une pension d’État. Finalement, les dépenses ont été plus élevées qu’anticipées en LFI. Enfin, les autres dépenses de l’action 2 s’élèvent à 0,57 M€ et correspondent à des remboursements de cotisations et contributions acquittées à tort, aux intérêts moratoires et aux frais de justice.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p044-t157 pages=44 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1248,10 +1206,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p044-t322 pages=44 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1263,10 +1219,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total | 11 280 233 169 | 11 222 643 431 | 11 280 233 169 | 11 222 643 431 |
 <!-- /tableau -->
 
-#### ACTION 03 – Allocations temporaires d'invalidité
-
 <!-- tableau id=p044-t565 pages=44 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 03 – Allocations temporaires d'invalidité
+- **Titre** : ACTION 03 – Allocations temporaires d'invalidité
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1279,10 +1233,8 @@ Les dépenses d’allocation temporaire d’invalidité pour 2025 s’élèvent 
 <!-- p. 45 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p045-t157 pages=45 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1291,10 +1243,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p045-t322 pages=45 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1392,7 +1342,7 @@ Résumé du bilan stratégique du programme 742 Le programme 742 retrace les op�
 #### 1.1 – Coût du processus de contrôle d'une liquidation
 
 <!-- tableau id=p050-t350 pages=50 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1427,7 +1377,7 @@ Il est prévu une hausse du processus de liquidation en 2025 et 2026 à la suite
 #### 1.2 – Dépenses de gestion pour 100€ de pension
 
 <!-- tableau id=p051-t170 pages=51 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1491,7 +1441,7 @@ Les productions de contrôle de liquidations diminuent de 2 844 sur 2024 à 2 79
 #### 2.1 – Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p053-t249 pages=53 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1532,7 +1482,7 @@ En neutralisant ces deux dossiers, le fonds a enregistré 16 abandons pour un to
 #### 3.1 – Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p054-t269 pages=54 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1560,10 +1510,8 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 
 ##### 2025 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2025 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p055-t244 pages=55 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2025 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1582,10 +1530,8 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 | Total des AE consommées 2 097 430 504 6 576 713 |  |  |  | 2 104 007 217 |  |
 <!-- /tableau -->
 
-##### 2025 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p055-t495 pages=55 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / CREDITS DE PAIEMENT
+- **Titre** : 2025 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1609,10 +1555,8 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p056-t175 pages=56 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -1628,10 +1572,8 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 | Total des AE consommées 2 076 399 851 6 810 217 |  |  |  |  | 2 083 210 067 |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p056-t384 pages=56 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -1650,10 +1592,8 @@ Ces écarts de prévision expliquent un montant total de prestations de droit di
 <!-- p. 57 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p057-t152 pages=57 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2024 | Autorisations d'engagement › Ouvertes en 2025 | Autorisations d'engagement › Consommées* en 2025 | Crédits de paiement › Consommés* en 2024 | Crédits de paiement › Ouverts en 2025 | Crédits de paiement › Consommés* en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,15 +1607,13 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+1 178 952 |  |  | \+1 178 952 |  |
 | Total* | 2 083 210 067 | 2 199 902 780 | 2 104 007 217 | 2 083 210 067 | 2 199 902 780 | 2 104 007 217 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p057-t514 pages=57 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1683,10 +1621,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 | Total | 88 843 999 | 1 178 952 | 88 843 999 | 1 178 952 |  |  |  |  |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p057-t643 pages=57 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1700,10 +1636,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p058-t254 pages=58 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1721,13 +1655,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 2 097 430 504 | 6 576 713 | 2 104 007 217 | 2 097 430 504 | 6 576 713 | 2 104 007 217 |
 | Crédits ouverts - crédits consommés |  | \+93 891 953 | \+2 003 610 | \+95 895 563 | \+93 891 953 | \+2 003 610 | \+95 895 563 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p058-t554 pages=58 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1752,10 +1684,8 @@ Le montant des reports de crédits est identique en autorisations d’engagement
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p060-t189 pages=60 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2025 |  | CP 2025 |
 | --- | --- | --- | --- |
@@ -1765,10 +1695,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2025 (E4 = E1 – E2 – E3) | 2 003 610 | dont CP consommés en 2025 sur engagements 2025 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p060-t423 pages=60 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1792,10 +1720,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Prestations vieillesse et invalidité
-
 <!-- tableau id=p061-t208 pages=61 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Prestations vieillesse et invalidité
+- **Titre** : ACTION 01 – Prestations vieillesse et invalidité
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1803,10 +1729,8 @@ ACTION 01 – Prestations vieillesse et invalidité
 | + | Réalisation | 2 042 720 178 |  | 2 042 720 178 | 2 042 720 178 |  | 2 042 720 178 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p061-t363 pages=61 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1815,10 +1739,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p061-t528 pages=61 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1834,10 +1756,8 @@ S’agissant des prestations versées en 2025 aux pensionnés du Fonds spécial 
 <!-- p. 62 -->
 <!-- entete-page: 62 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-#### ACTION 03 – Autres dépenses spécifiques
-
 <!-- tableau id=p062-t206 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 03 – Autres dépenses spécifiques
+- **Titre** : ACTION 03 – Autres dépenses spécifiques
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1845,10 +1765,8 @@ ACTION 03 – Autres dépenses spécifiques
 | + | Réalisation | 1 388 970 | 11 120 | 1 400 090 | 1 388 970 | 11 120 | 1 400 090 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p062-t360 pages=62 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1857,10 +1775,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p062-t525 pages=62 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1879,10 +1795,8 @@ Les dépenses de l’action 3 « autres dépenses spécifiques » avaient été 
 <!-- p. 63 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
-#### ACTION 04 – Gestion du régime
-
 <!-- tableau id=p063-t180 pages=63 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 04 – Gestion du régime
+- **Titre** : ACTION 04 – Gestion du régime
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1890,10 +1804,8 @@ ACTION 04 – Gestion du régime
 | + | Réalisation |  | 6 301 056 | 6 301 056 |  | 6 301 056 | 6 301 056 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p063-t334 pages=63 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1902,10 +1814,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p063-t499 pages=63 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1919,10 +1829,8 @@ Les crédits consommés au titre de cette action correspondent notamment aux dé
 <!-- p. 64 -->
 <!-- entete-page: 64 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-#### ACTION 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
-
 <!-- tableau id=p064-t167 pages=64 -->
-ACTION 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
+- **Titre** : ACTION 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1930,10 +1838,8 @@ ACTION 05 – Rentes accidents du travail des ouvriers civils des établissement
 | ouvriers civils des établissements militaires (RATOCEM) | 53 321 356 | 264 537 | 53 585 894 | 53 321 356 | 264 537 | 53 585 894 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p064-t330 pages=64 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1942,10 +1848,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p064-t495 pages=64 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2031,10 +1935,8 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 
 ##### 2025 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2025 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p068-t244 pages=68 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2025 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2059,10 +1961,8 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 | Total des AE consommées 17 612 965 248 377 1 243 587 427 |  |  |  |  | 1 261 448 768 |  |
 <!-- /tableau -->
 
-##### 2025 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p068-t560 pages=68-69 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / CREDITS DE PAIEMENT
+- **Titre** : 2025 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2092,10 +1992,8 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p069-t341 pages=69 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2117,10 +2015,8 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 | Total des AE consommées 17 340 326 320 067 1 333 372 167 |  |  |  |  |  | 1 351 032 560 |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p069-t616 pages=69-70 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,10 +2041,8 @@ Les dépenses du programme 743 s’inscrivent dans un contexte de baisse tendanc
 <!-- p. 70 -->
 <!-- entete-page: 70 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p070-t343 pages=70 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2024 | Autorisations d'engagement › Ouvertes en 2025 | Autorisations d'engagement › Consommées* en 2025 | Crédits de paiement › Consommés* en 2024 | Crédits de paiement › Ouverts en 2025 | Crédits de paiement › Consommés* en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2163,15 +2057,13 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+23 385 733 |  |  | \+23 385 733 |  |
 | Total* | 1 351 032 560 | 1 275 082 084 | 1 261 448 768 | 1 351 032 560 | 1 275 082 084 | 1 261 448 768 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p070-t720 pages=70 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,10 +2074,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 <!-- p. 71 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
-##### DECRETS DE VIREMENT
-
 <!-- tableau id=p071-t164 pages=71 -->
-DECRETS DE VIREMENT
+- **Titre** : DECRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2193,10 +2083,8 @@ DECRETS DE VIREMENT
 | Total |  | 9 300 000 |  | 9 300 000 |  |  |  |  |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p071-t292 pages=71 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2210,10 +2098,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p072-t254 pages=72 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2237,13 +2123,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 17 612 965 | 1 243 835 804 | 1 261 448 768 | 17 612 965 | 1 243 835 804 | 1 261 448 768 |
 | Crédits ouverts - crédits consommés |  | \+1 121 695 | \+12 511 620 | \+13 633 316 | \+1 121 695 | \+12 511 620 | \+13 633 316 |
 
-* hors FdC et AdP pour les montants de la LFI Les seules dépenses du programme 743 imputées en titre 2 concernent les pensions d’Alsace-Moselle (action 3). Toutes les autres dépenses du programme sont classées hors titre 2 en dépenses de fonctionnement ou d’intervention.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Les seules dépenses du programme 743 imputées en titre 2 concernent les pensions d’Alsace-Moselle (action 3). Toutes les autres dépenses du programme sont classées hors titre 2 en dépenses de fonctionnement ou d’intervention.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p072-t658 pages=72 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2266,10 +2150,8 @@ En outre, par décret du 8 décembre 2025 (NOR : CPPB2532730D), le programme 743
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p074-t200 pages=74 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2025 |  | CP 2025 |
 | --- | --- | --- | --- |
@@ -2279,10 +2161,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2025 (E4 = E1 – E2 – E3) | 12 511 620 | dont CP consommés en 2025 sur engagements 2025 (P4) | 1 243 835 804 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p074-t434 pages=74 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2306,10 +2186,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Reconnaissance de la Nation
-
 <!-- tableau id=p075-t208 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Reconnaissance de la Nation
+- **Titre** : ACTION 01 – Reconnaissance de la Nation
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2317,10 +2195,8 @@ ACTION 01 – Reconnaissance de la Nation
 | + | Réalisation |  | 499 614 854 | 499 614 854 |  | 499 614 854 | 499 614 854 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p075-t362 pages=75 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2329,10 +2205,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p075-t527 pages=75 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2354,10 +2228,8 @@ Les crédits consommés sur ce titre correspondent :
 
 - pour les traitements de la Légion d’honneur et de la Médaille militaire : au programme n° 129 du budget général Coordination du travail gouvernemental, relevant de la mission « Direction de l’action du Gouvernement ».
 
-#### ACTION 02 – Réparation
-
 <!-- tableau id=p076-t244 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Réparation
+- **Titre** : ACTION 02 – Réparation
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2365,10 +2237,8 @@ ACTION 02 – Réparation
 | + | Réalisation |  | 676 077 739 | 676 077 739 |  | 676 077 739 | 676 077 739 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p076-t399 pages=76 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2377,10 +2247,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p076-t564 pages=76 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2402,10 +2270,8 @@ La justification des crédits consommés afférents à cette action est dévelop
 
 Des données statistiques détaillées sur les effectifs et les pensions versées sont disponibles pour cette action sur le portail du Service des retraites de l’État, rubrique « Les professionnels / Les données statistiques / Les PMIVGAT » : https ://retraitesdeletat.gouv.fr/statistiques/pmivgat.html
 
-#### ACTION 03 – Pensions d'Alsace-Moselle
-
 <!-- tableau id=p077-t323 pages=77 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 03 – Pensions d'Alsace-Moselle
+- **Titre** : ACTION 03 – Pensions d'Alsace-Moselle
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2413,10 +2279,8 @@ ACTION 03 – Pensions d'Alsace-Moselle
 | + | Réalisation | 17 612 965 |  | 17 612 965 | 17 612 965 |  | 17 612 965 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p077-t478 pages=77 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2425,10 +2289,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p077-t643 pages=77 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2448,10 +2310,8 @@ La justification des crédits consommés pour cette action est présentée dans 
 
 Des données statistiques détaillées sur les effectifs et les pensions versées sont disponibles pour cette action sur le portail du Service des retraites de l’État, rubrique « Les professionnels / Les données statistiques / Les autres régimes gérés par le SRE » : https ://retraitesdeletat.gouv.fr/statistiques/autres-regimes.html
 
-#### ACTION 04 – Allocations de reconnaissance des anciens supplétifs
-
 <!-- tableau id=p078-t336 pages=78 -->
-ACTION 04 – Allocations de reconnaissance des anciens supplétifs
+- **Titre** : ACTION 04 – Allocations de reconnaissance des anciens supplétifs
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2459,10 +2319,8 @@ ACTION 04 – Allocations de reconnaissance des anciens supplétifs
 | anciens supplétifs |  | 56 143 473 | 56 143 473 |  | 56 143 473 | 56 143 473 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p078-t490 pages=78 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2471,10 +2329,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p078-t655 pages=78 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2494,10 +2350,8 @@ Les dépenses 2025 s’élèvent à 56,14 M€, soit +6,35 % par rapport à la p
 
 La justification des crédits consommés afférents à cette action est développée à l’action 07 du rapport annuel de performances du programme n° 169 du budget général Reconnaissance et réparation en faveur du monde combattant, relevant de la mission « Anciens combattants, mémoire et liens avec la Nation ».
 
-#### ACTION 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
-
 <!-- tableau id=p079-t414 pages=79 -->
-ACTION 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
+- **Titre** : ACTION 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2505,10 +2359,8 @@ ACTION 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
 | chemin de fer franco-éthiopien |  | 15 168 | 15 168 |  | 15 168 | 15 168 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p079-t568 pages=79 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2520,10 +2372,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 80 -->
 <!-- entete-page: 80 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p080-t157 pages=80 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2540,10 +2390,8 @@ Les dépenses d’intervention correspondent strictement aux pensions des ancien
 
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 198 Régimes sociaux et de retraite des transports terrestres, relevant de la mission interministérielle « Régimes sociaux et de retraite ».
 
-#### ACTION 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
-
 <!-- tableau id=p080-t516 pages=80 -->
-ACTION 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
+- **Titre** : ACTION 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2551,10 +2399,8 @@ ACTION 06 – Pensions des sapeurs-pompiers et anciens agents de la défense pas
 | anciens agents de la défense passive victimes d'accident |  | 11 920 033 | 11 920 033 |  | 11 920 033 | 11 920 033 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p080-t679 pages=80 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2566,10 +2412,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 81 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p081-t157 pages=81 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2586,10 +2430,8 @@ Les dépenses d’intervention correspondent strictement aux pensions des sapeur
 
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 161 Sécurité civile, relevant de la mission « Sécurités ».
 
-#### ACTION 07 – Pensions de l'ORTF
-
 <!-- tableau id=p081-t516 pages=81 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 07 – Pensions de l'ORTF
+- **Titre** : ACTION 07 – Pensions de l'ORTF
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2597,10 +2439,8 @@ ACTION 07 – Pensions de l'ORTF
 | + | Réalisation |  | 64 537 | 64 537 |  | 64 537 | 64 537 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p081-t671 pages=81 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2612,10 +2452,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 82 -->
 <!-- entete-page: 82 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p082-t157 pages=82 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |

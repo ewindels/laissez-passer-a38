@@ -245,10 +245,8 @@ France.
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -261,10 +259,8 @@ France.
 | Totaux |  | 506 192 367 | 380 368 889 | 212 585 245 | 653 110 509 | 1 752 257 010 | 12 346 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t456 pages=16 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -282,10 +278,8 @@ France.
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -298,10 +292,8 @@ France.
 | Totaux |  | 554 501 766 | 281 923 755 | 33 983 638 | 588 570 075 | 1 458 979 234 | 12 465 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t456 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -317,10 +309,8 @@ France.
 <!-- p. 18 -->
 <!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -346,10 +336,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -594,10 +582,8 @@ La consultation des sites Internet du Département et des postes traduit, sur le
 
 La présence française dans les instances de décision des grandes enceintes multilatérales est à la fois indicateur et vecteur de notre capacité à assurer efficacement, sur la scène internationale, la promotion de nos positions.
 
-### INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes.
-
 <!-- tableau id=p029-t385 pages=29 -->
-INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes.
+- **Titre** : INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,10 +593,8 @@ INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et d
 
 Sous-indicateur « Volume de connexions au site de France Diplomatie » : Précisions méthodologiques :  En 2005, un nouvel outil statistique (Xiti) a été choisi par le Service d'information du Gouvernement dans le cadre de son programme stat@gouv qui est beaucoup plus fiable que l'outil utilisé auparavant. Ce nouvel outil ne comptabilise que les pages téléchargées entièrement, alors que l’ancien compteur retenait toute visite, même d’une fraction de seconde, sur une page qui n’était par conséquent pas lue. Sous-indicateur « Volume de connexions aux sites des Postes » : Ce sous-indicateur est la somme des consultations des sites Internet de nos postes à Athènes, Canberra & Sydney, Londres, Lima, Séoul et Washington. Il doit évoluer sur les prochaines années, avec la modernisation de l’outil statistique, afin de s’étendre aux sites de l’ensemble des postes.
 
-### INDICATEUR 1.2 : Présence des Français et usage du français dans les organisations internationales et l’Union européenne.
-
 <!-- tableau id=p029-t597 pages=29 -->
-INDICATEUR 1.2 : Présence des Français et usage du français dans les organisations internationales et l’Union européenne.
+- **Titre** : INDICATEUR 1.2 : Présence des Français et usage du français dans les organisations internationales et l’Union européenne.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -917,10 +901,8 @@ Conformément à un engagement ancien et profond, la France souhaite contribuer 
 <!-- p. 38 -->
 <!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 4.1 : Evaluation des principales négociations dans les enceintes multilatérales en fonction des objectifs poursuivis par la France.
-
 <!-- tableau id=p038-t215 pages=38 -->
-INDICATEUR 4.1 : Evaluation des principales négociations dans les enceintes multilatérales en fonction des objectifs poursuivis par la France.
+- **Titre** : INDICATEUR 4.1 : Evaluation des principales négociations dans les enceintes multilatérales en fonction des objectifs poursuivis par la France.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,10 +1013,8 @@ Bilan des actions 2005-2006 : Notre action s'est développée dans plusieurs cad
 
 Prévisions 2007-2008 : Nous soutiendrons, individuellement et collectivement (union européenne, OSCE), nos efforts en vue d'une plus grande universalisation de la convention d'Ottawa. Nous poursuivrons nos efforts en vue parvenir à la conclusion d'un protocole sur les mines anti-véhicules. Nous développerons nos initiatives sur les ALPC dans toutes les instances pertinentes (ONU, Union européenne, OSCE, G8, OACI, arrangement de Wassenar...) afin de faire avancer nos propositions.
 
-### INDICATEUR 4.2 : Evaluation des principales réformes apportées au fonctionnement et à l’architecture des organisations internationales en fonction des objectifs poursuivis par la France.
-
 <!-- tableau id=p041-t508 pages=41 -->
-INDICATEUR 4.2 : Evaluation des principales réformes apportées au fonctionnement et à l’architecture des organisations internationales en fonction des objectifs poursuivis par la France.
+- **Titre** : INDICATEUR 4.2 : Evaluation des principales réformes apportées au fonctionnement et à l’architecture des organisations internationales en fonction des objectifs poursuivis par la France.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,10 +1074,8 @@ Prévisions 2007-2008 : Le caractère satisfaisant de la réforme, y compris la 
 
 L’amélioration de la qualité et de l’efficacité de l’outil diplomatique, dans un souci de coûts maîtrisés, constitue une préoccupation constante du ministère des affaires étrangères. Le « contrat de modernisation » 2006-2008, signé le 18 avril 2006 par le ministère des affaires étrangères avec le ministère chargé du Budget, concrétise ce souci en prévoyant seize réformes structurelles touchant principalement le personnel, le réseau à l’étranger, le suivi des opérateurs, les procédures comptables et la politique immobilière, ainsi que quatre axes de développement concernant la gestion des carrières et la rémunération des agents, le plan informatique, l’attractivité de la France dans les domaines universitaire et scientifique et sa présence dans les institutions européennes. De plus, ce contrat comprend quatre accords de gestion relatifs aux variations de change, au traitement budgétaire des contributions obligatoires aux organisations internationales, au produit des cessions immobilières et aux recettes issues des visas. Par ailleurs, la mise en place effective du contrôle de gestion, en administration centrale au 1er janvier 2006 puis à partir du 1er janvier 2007 pour la totalité du réseau du MAE à l’étranger, permettra d’améliorer la gestion de l’ensemble du programme tout en développant le dialogue de gestion. Appliqué au réseau à l’étranger, le contrôle de gestion et la comptabilité analytique aideront à progresser vers la mise en place souhaitable et d’ailleurs recommandée par le CIAP mais pour le moment impossible à réaliser, d’un indicateur de performance du réseau, permettant d’évaluer sa « valeur ajoutée » par rapport aux objectifs du programme et à ceux de la  mission « Action extérieure de l’État » dans son ensemble.
 
-### INDICATEUR 5.1 : Coefficient de gestion.
-
 <!-- tableau id=p043-t735 pages=43 -->
-INDICATEUR 5.1 : Coefficient de gestion.
+- **Titre** : INDICATEUR 5.1 : Coefficient de gestion.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1113,10 +1091,8 @@ Dans le prolongement de l’audit du CIAP  sur le programme 105 dont les conclus
 
 Les prévisions ambitieuses de réduction d’un demi-point du coefficient de gestion pour 2006-2007 intègrent les engagement pris dans le contrat de modernisation 2006-2008 du Ministère des affaires étrangères signé le 18 avril 2006 avec le Ministère chargé du Budget. Les principales dispositions sont la mise en œuvre des externalisations souhaitables, la professionnalisation de la politique domaniale et immobilière, la maîtrise des fonctions de soutien et de contrôle, notamment la fonction achat (échanges de bonnes pratiques avec les autres grands clients administratifs du secteur « déplacements et voyage », mutualisation dans le secteur informatique…), la modernisation de la chaîne de la dépense en administration centrale (mise en œuvre d’un plan de contrôle interne, développement du contrôle partenarial…), le plan triennal de modernisation du système d’information (gouvernance partagée des systèmes d’information, rationalisation du plan d’urbanisme informatique, développement de synergies interministérielles, voire européennes…).
 
-### INDICATEUR 5.2 : Coût moyen d’un envoi de la valise diplomatique
-
 <!-- tableau id=p044-t327 pages=44 -->
-INDICATEUR 5.2 : Coût moyen d’un envoi de la valise diplomatique
+- **Titre** : INDICATEUR 5.2 : Coût moyen d’un envoi de la valise diplomatique
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1129,10 +1105,8 @@ La valeur 2006 est une estimation (extrapolation) calculée à partir des donné
 
 Il est à noter qu’une stabilisation du coût à 366 € est ambitieuse, les envois « Schumann » de la DSI (envois par valise accompagnée impérativement) ne permettront pas de réduire le coût moyen d’un envoi de valise en 2006 et 2007. En outre, le coût de la modernisation des matériels de sécurité devant assurer la confidentialité des envois est chaque année en hausse.
 
-### INDICATEUR 5.3 : Dispersion immobilière.
-
 <!-- tableau id=p044-t542 pages=44 -->
-INDICATEUR 5.3 : Dispersion immobilière.
+- **Titre** : INDICATEUR 5.3 : Dispersion immobilière.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1146,10 +1120,8 @@ INDICATEUR 5.3 : Dispersion immobilière.
 
 Précisions : Source des données : MAE Les données concernant le MAE comprennent toutes les adresses MAE figurant dans les 25 pays de l’UE, moins la France (le MAE avait 79 propriétés en France en 2005 et 2006)  et les adresses MAE dans le reste du monde (hors UE et France).
 
-### INDICATEUR 5.4 : Taux de dématérialisation des procédures
-
 <!-- tableau id=p044-t757 pages=44 -->
-INDICATEUR 5.4 : Taux de dématérialisation des procédures
+- **Titre** : INDICATEUR 5.4 : Taux de dématérialisation des procédures
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1182,10 +1154,8 @@ Précisions méthodologiques Source de données  MAE Mode de calcul : 4 domaines
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p046-t221 pages=46 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1198,10 +1168,8 @@ Précisions méthodologiques Source de données  MAE Mode de calcul : 4 domaines
 | Totaux |  | 506 192 367 | 1 246 064 643 | 1 752 257 010 | 506 192 367 | 944 613 395 | 1 450 805 762 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p046-t445 pages=46 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1229,7 +1197,7 @@ La ventilation de la masse salariale par programme se base sur la répartition d
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 47 -->
 
 <!-- tableau id=p047-t139 pages=47 -->
-Les coûts moyens annuels 2007 par catégorie d’emploi pour le programme 105 sont détaillés dans le tableau suivant :
+- **Titre** : Les coûts moyens annuels 2007 par catégorie d’emploi pour le programme 105 sont détaillés dans le tableau suivant :
 
 | Catégorie d’emploi | Catégorie 21 | Catégorie 22 | Coût moyen |
 | --- | --- | --- | --- |
@@ -1275,10 +1243,8 @@ Une enveloppe pour les mesures catégorielles de 3,8 M€ a été prévue pour l
 
 - rémunération des agents de droit local. Le montant global du titre 2 du programme (y compris prestations sociales et allocations diverses) est de 425 521 032 € hors CAS pensions et de 506 192 367 € avec CAS pensions.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p048-t551 pages=48 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1309,7 +1275,7 @@ ETPT autorisés en 2007 (*)
 locaux Total
 
 <!-- tableau id=p049-t206 pages=49 -->
-le réseau
+- **Titre** : le réseau
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1354,7 +1320,7 @@ Les 8 732 ETPT du programme rassemblent les personnels servant dans les directio
 ### AUTRES ÉLÉMENTS
 
 <!-- tableau id=p050-t164 pages=50 -->
-Le montant du titre 2 hors masse salariale s’élève à 4 254 960 €.
+- **Titre** : Le montant du titre 2 hors masse salariale s’élève à 4 254 960 €.
 
 | Prestations sociales (hors famille) | Nombre de bénéficiaires | Prestation moyenne par bénéficiaire | Dotations 2007 Titre 2 |
 | --- | --- | --- | --- |
@@ -1399,10 +1365,8 @@ L’action sociale ministérielle se traduit par trois dispositifs principaux :
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Coordination de l’action diplomatique
-
 <!-- tableau id=p051-t231 pages=51 -->
-ACTION n° 01 : Coordination de l’action diplomatique
+- **Titre** : ACTION n° 01 : Coordination de l’action diplomatique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1414,10 +1378,8 @@ ACTION n° 01 : Coordination de l’action diplomatique
 
 Cette action regroupe l’ensemble des personnels en poste dans les cabinets ministériels, les services d’état major, ainsi que des directions géographiques et politiques. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p051-t450 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1482,10 +1444,8 @@ Les crédits de fonctionnement courant de l’action couvrent :
 
 Sur la base du nombre d’invités constatés en 2005 (88 254), le coût moyen d’un invité s’élève à 32,65 €. Les autres frais de fonctionnement liés au pilotage de l’action extérieure recouvrent : L’approvisionnement des bibliothèques du Ministère et des postes (hors SCAC) en ouvrages, monographies, CD-Roms de référence, documents d'archives privées intéressant l'histoire de la diplomatie française ainsi que les souscriptions d'abonnements pour l'administration centrale et les postes aux organes de presse, aux agences de presse et banques de données électroniques pour un montant total de 4 321 638 € en AE et 2 357 000 € en CP ; 50.000 € sont attendus sur ce poste de dépense au titre de recettes sur fonds de concours. Les frais de publication et d’édition d'ouvrages et de magazines promouvant le rayonnement de la France à l'étranger pour 1 470 000 € (par exemple le magazine « Label France » est destiné aux personnalités d'influence et aux relais d'opinions étrangers ; le magazine « Ouvrage France » présente notre pays et sa politique étrangère ; le magazine « Actualités en France » propose des articles destinés à être repris par les médias locaux ; les « Documents diplomatiques français », de la collection Diplomatie et histoire, sont des ouvrages de chercheurs rédigés à partir des archives du MAE). Les autres actions de communication externe du MAE (par exemple participation du ministère dans les salons professionnels (étudiant, journaliste…),  « Journée du patrimoine », « Journée de la femme en Europe », anniversaires dans le domaine des relations internationales, mise en valeur des collections archivistiques du Ministère…), pour un montant estimé à 875 000 €. Le Programme d'invitation de journalistes étrangers nécessite 639 122 € pour être financé et permet de sensibiliser et de relayer auprès des acteurs de la presse étrangère les positions de la France ; environ 150 journalistes étrangers seront invité en 2007 portant le coût moyen d’une invitation à 4 261 €. L’entretien et la conservation des archives par numérisation ou microfilmage qui a pour triple but de protéger les collections en restreignant l’accès direct au document original, d'améliorer leur diffusion en permettant leur accès par Internet, d'approvisionner directement des bases de données destinées à la gestion ou à l'information, et ce pour un montant de 535 432 €. Les frais de traduction et d’interprétation pour les services s’élèvent à 513 596 €. 86 500 € sont destinés à financer les dépenses spécifiques de la Commission Nationale pour l’Elimination des Mines Anti-personnel (notamment pour la publication de son rapport annuel) et du Centre d’Analyse et de Prévision (documentation spécifique). Par ailleurs, les crédits de fonctionnement de l’action incluent également l’enveloppe dédiée aux frais de justice pour un montant de 914 694 €. Certains postes de dépenses sont en AE > CP : le montant d’AE supérieur au montant des CP (4.281.038€), correspondant aux AE pluriannuelles, a été calculé sur la base du cumul des seuils minimum des marchés pluriannuels à renouveler en 2007, déduction faite des décaissements annuels estimés, ainsi que sur la base du cumul des seuils minimum des marchés pluriannuels renouvelés ou à renouveler en 2006, déduction faite des décaissements 2006 et des AE pluriannuelles de la LFI 2006 (soit  3 330 438 d’AE pluriannuelles demandées en 2007 à titre de régularisation).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p053-t740 pages=53 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1530,10 +1490,8 @@ Les effectifs de cette action concernent les experts français détachés dans l
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t171 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1548,10 +1506,8 @@ Le montant total des crédits de fonctionnement de l’ « Action européenne »
 
 - les actions d’information et de communication soutenant la politique d’intervention du Cabinet des affaires européennes (1 274 133 €).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p055-t408 pages=55 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1593,7 +1549,7 @@ En outre, l'Etat verse des subventions à des associations dont l'objet est de r
 | › Autres contributions européennes * | 6153 344 | 6 153 344 |
 | Total | 59 459 455 | 48 436 455 |
 
-* dont UEO, Institut universitaire européen de Florence, Centre satellitaire de l’Union Européenne, secrétariat d’Euréka, Secrétariat général du Conseil des Communautés européennes – COST, Institut européen de Washington, droits de paissance en pays Quint ACTION n° 04 : Contributions internationales
+- **Note** : * dont UEO, Institut universitaire européen de Florence, Centre satellitaire de l’Union Européenne, secrétariat d’Euréka, Secrétariat général du Conseil des Communautés européennes – COST, Institut européen de Washington, droits de paissance en pays Quint ACTION n° 04 : Contributions internationales
 <!-- /tableau -->
 
 <!-- tableau id=p056-t627 pages=56 -->
@@ -1608,10 +1564,8 @@ En outre, l'Etat verse des subventions à des associations dont l'objet est de r
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p057-t171 pages=57 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1655,7 +1609,7 @@ Les contributions versées par la France aux organisations internationales dont 
 | › Tribunal criminel international pour le Rwanda (TCIR) | 7 470 345 |
 | › Autres contributions | 4 792 948 |
 
-* Ces prévisions sont réalisées sur la base de la seule résolution 60/247 du 23 décembre 2005 fixant le budget 2006 / 2007 de l'ONU. Il est nécessaire de préciser que certaines organisations internationales effectuent des appels à contribution à la fois en euros et en devises (comme, par exemple, l’OAA, l’UNESCO ou encore l’AIEA). Dans le tableau, toutes les contributions payables en devises ont été valorisées en euros. Les principaux taux de changes retenus sont les suivants :
+- **Note** : * Ces prévisions sont réalisées sur la base de la seule résolution 60/247 du 23 décembre 2005 fixant le budget 2006 / 2007 de l'ONU. Il est nécessaire de préciser que certaines organisations internationales effectuent des appels à contribution à la fois en euros et en devises (comme, par exemple, l’OAA, l’UNESCO ou encore l’AIEA). Dans le tableau, toutes les contributions payables en devises ont été valorisées en euros. Les principaux taux de changes retenus sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1686,10 +1640,8 @@ Le tableau ci-dessus adopte une présentation budgétaire en listant les princip
 <!-- p. 59 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 59 -->
 
-### ACTION n° 05 : Coopération militaire et de défense
-
 <!-- tableau id=p059-t151 pages=59 -->
-ACTION n° 05 : Coopération militaire et de défense
+- **Titre** : ACTION n° 05 : Coopération militaire et de défense
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1701,10 +1653,8 @@ ACTION n° 05 : Coopération militaire et de défense
 
 Les emplois affectés à cette action correspondent aux effectifs de la direction de la coopération militaire et de défense et aux assistants techniques militaires. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t370 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1725,10 +1675,8 @@ Les crédits de fonctionnement courant de cette action couvrent le fonctionnemen
 | › Frais de réception de la Direction de la coopération militaire et de défense | 4 964 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t695 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1741,7 +1689,7 @@ Le montant total des crédits de titre 6 pour l’action 5 « Coopération milit
 <!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p060-t139 pages=60 -->
-Ces crédits d’intervention se décomposent de la manière suivante :
+- **Titre** : Ces crédits d’intervention se décomposent de la manière suivante :
 
 | Dépenses d'intervention (titre 6 y compris fonds de concours) | AE | CP |
 | --- | --- | --- |
@@ -1808,10 +1756,8 @@ Enfin, 2 099 999 € en AE = CP sont consacrés au « Soutien aux priorités d�
 
 Cette action intègre l’ensemble des personnels de soutien en particulier ceux en poste à la Direction générale de l’administration. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t265 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1913,7 +1859,7 @@ L’action sociale du Ministère représente 4 474 135 € en autorisations d’
 ### DÉPENSES D’IMMOBILIER
 
 <!-- tableau id=p064-t591 pages=64 -->
-Les crédits de titre 3 se rattachant à des dépenses d’immobilier s’élèvent à 66 273 803 € en autorisations d’engagement et 51 959 405 € en crédits de paiement. Ils se répartissent ainsi :
+- **Titre** : Les crédits de titre 3 se rattachant à des dépenses d’immobilier s’élèvent à 66 273 803 € en autorisations d’engagement et 51 959 405 € en crédits de paiement. Ils se répartissent ainsi :
 
 | Dépenses d'immobilier (titre 3) | AE | CP |
 | --- | --- | --- |
@@ -1960,7 +1906,7 @@ Les recettes de fonds de concours sont estimées à 35 000 € et devraient êtr
 <!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p066-t164 pages=66 -->
-Les dépenses relatives aux plates-formes techniques s’élèvent à 48 562 103 € en autorisations d’engagement et à 18.248.270 € en crédits de paiement. Elles sont décrites dans le tableau suivant :
+- **Titre** : Les dépenses relatives aux plates-formes techniques s’élèvent à 48 562 103 € en autorisations d’engagement et à 18.248.270 € en crédits de paiement. Elles sont décrites dans le tableau suivant :
 
 | Dépenses relatives aux plates-formes techniques : | AE | CP |
 | --- | --- | --- |
@@ -2027,10 +1973,8 @@ L’objet de chacun de ces postes de dépenses est décrit succinctement :
 
 - refonte du Système d’Information sur les Ressources Humaines du MAE basé sur le Noyau Commun InterMinistériel. Sur la base de 16 450 ETPT, le coût moyen des dépenses relatives aux applications est de 604,65 € par ETPT. La plupart des postes de dépenses d’informatiques sont en AE > CP : le montant d’AE supérieur au montant des CP (70.854.371 €), correspondant aux AE pluriannuelles, a été calculé sur la base du cumul des seuils minimum des marchés pluriannuels à renouveler en 2007, déduction faite des décaissements annuels estimés, ainsi que sur la base du cumul des seuils minimum des marchés pluriannuels renouvelés ou à renouveler en 2006, déduction faite des décaissements 2006 et des AE pluriannuelles de la LFI 2006 (soit 47 769 995 € d’AE pluriannuelles demandées en 2007 à titre de régularisation).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p067-t567 pages=67 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2062,7 +2006,7 @@ La dotation pour les investissements immobiliers est de 203 243 408 € en autor
 <!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p068-t384 pages=68 -->
-Il subsiste, sur le programme 105, des projets culturels ou des opérations concernant des lycées français qui ont été lancé antérieurement à 2006 :
+- **Titre** : Il subsiste, sur le programme 105, des projets culturels ou des opérations concernant des lycées français qui ont été lancé antérieurement à 2006 :
 
 | Poste | Opération | AE affectées au 30/06/06 | AE 2007 | CP 2007 |
 | --- | --- | --- | --- | --- |
@@ -2077,7 +2021,7 @@ Il subsiste, sur le programme 105, des projets culturels ou des opérations conc
 ### DÉPENSES D’INFORMATIQUE
 
 <!-- tableau id=p068-t659 pages=68 -->
-Les dépenses d’investissement pour les réseaux de télécommunication représentent 9 911 602 € en autorisations d’engagement et 3 527 904 € en crédits de paiement :
+- **Titre** : Les dépenses d’investissement pour les réseaux de télécommunication représentent 9 911 602 € en autorisations d’engagement et 3 527 904 € en crédits de paiement :
 
 | Réseaux de télécommunication | AE | CP |
 | --- | --- | --- |
@@ -2113,10 +2057,8 @@ Les dépenses d’équipement de titre 5 s’élèvent à 1 989 042 € en autor
 
 Cette action regroupe l’ensemble des personnels du programme qui servent à l‘ étranger à l’exception des assistants techniques militaires et des experts nationaux détachés auprès des institutions européennes. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p069-t634 pages=69 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2190,7 +2132,7 @@ Les tableaux ci dessus donnent la répartition par zone géographique des crédi
 ### DEPENSES DE FONCTIONNEMENT COURANT
 
 <!-- tableau id=p071-t254 pages=71 -->
-Le fonctionnement courant du réseau diplomatique nécessite 48 493 493 € en autorisations d’engagement et en crédits de paiement :
+- **Titre** : Le fonctionnement courant du réseau diplomatique nécessite 48 493 493 € en autorisations d’engagement et en crédits de paiement :
 
 | Dépenses de fonctionnement (titre 3) | AE = CP |
 | --- | --- |
@@ -2215,7 +2157,7 @@ Les achats de matériel et de fourniture en France pour le compte des postes com
 ### DÉPENSES D’INFORMATIQUE
 
 <!-- tableau id=p071-t700 pages=71 -->
-8 646 918 € en autorisations d’engagement et en crédits de paiement sont affectés aux dépenses d’informatiques et de télécommunication selon la répartition suivante :
+- **Titre** : 8 646 918 € en autorisations d’engagement et en crédits de paiement sont affectés aux dépenses d’informatiques et de télécommunication selon la répartition suivante :
 
 | Dépenses d'informatiques et de télécommunication (titre 3) | AE = CP |
 | --- | --- |
@@ -2251,10 +2193,8 @@ A cette dotation, il convient d’ajouter les crédits relatifs à l’expérime
 
 Par conséquent, la dotation passe de 4 981 760 € en 2006 à 5 194 800 € en 2007.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p072-t492 pages=72 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2274,10 +2214,8 @@ Les dépenses d’équipement de titre 5 s’élèvent à 6 784 963 € en autor
 <!-- p. 73 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 73 -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p073-t147 pages=73 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2366,10 +2304,8 @@ Réseau diplomatique
 <!-- p. 75 -->
 <!-- entete-page: PLF 2007 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 75 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p075-t147 pages=75 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2523,10 +2459,8 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p082-t255 pages=82 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2537,10 +2471,8 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 | Totaux |  | 89 906 805 | 364 018 902 | 72 467 800 | 526 393 507 | 2 150 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p082-t447 pages=82 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2556,10 +2488,8 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p083-t255 pages=83 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2570,10 +2500,8 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 | Totaux |  | 89 062 728 | 355 657 000 | 1 030 000 | 72 933 600 | 518 683 328 | 2 150 400 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p083-t447 pages=83 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2587,10 +2515,8 @@ Grâce aux établissements relevant de l’AEFE3, les enfants des familles fran�
 <!-- p. 84 -->
 <!-- entete-page: 84 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p084-t237 pages=84 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2619,10 +2545,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p085-t236 pages=85 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2843,10 +2767,8 @@ PAP : Projet Annuel de Performance PLF : Projet de Loi de Finances PRES : Pôle 
 
 Il s’agit de mesurer : - L’engagement des systèmes éducatifs locaux à l’aune de la constitution de filières d’enseignement secondaire et supérieur, critère de partenariat sur le long terme ; - L’attractivité des cours de langue dispensés par nos établissements culturels ; - L’intérêt des apprenants pour l’offre de certifications et tests de langue française, critère de performance du MAE en termes de promotion de la langue française et de l’enseignement supérieur français puisque les tests de français sont dorénavant demandés lors d’une inscription dans un établissement d’enseignement supérieur.
 
-### INDICATEUR 1.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels
-
 <!-- tableau id=p094-t348 pages=94 -->
-INDICATEUR 1.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels
+- **Titre** : INDICATEUR 1.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2866,10 +2788,8 @@ Filières francophones : Une enquête détaillée est réalisée tous les deux a
 
 En outre, le MAE réfléchit à la mise en place d’indicateurs de qualité portant par exemple sur le taux de réussite au baccalauréat des élèves en terminale dans les sections bilingues ainsi que sur les filières francophones (formation diplômante ou pas, etc.).
 
-### INDICATEUR 1.2 : Nombre de candidats aux certifications et tests de langue française
-
 <!-- tableau id=p094-t699 pages=94 -->
-INDICATEUR 1.2 : Nombre de candidats aux certifications et tests de langue française
+- **Titre** : INDICATEUR 1.2 : Nombre de candidats aux certifications et tests de langue française
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2887,10 +2807,8 @@ La réforme du DELF et du DALF est entrée en vigueur en septembre 2005. Les uni
 
 Les ambitions de notre pays dans le domaine culturel et audiovisuel nécessitent des instruments efficaces et adaptés aux actions menées à l’égard des marchés étrangers solvables en faveur des quatre grands secteurs que sont le cinéma, le livre, le disque et les programmes audiovisuels. L’indicateur mesure l’impact du travail de diffusion et de promotion mené par le réseau de coopération et d’action culturelle et ses opérateurs (Unifrance films, Syndicat national de l’édition, Bureau export de la musique française et TV France International) auprès des partenaires commerciaux de la France.
 
-### INDICATEUR 2.1 : Montant des ventes de programmes audiovisuels, de livres, de disques et de films français
-
 <!-- tableau id=p095-t386 pages=95 -->
-INDICATEUR 2.1 : Montant des ventes de programmes audiovisuels, de livres, de disques et de films français
+- **Titre** : INDICATEUR 2.1 : Montant des ventes de programmes audiovisuels, de livres, de disques et de films français
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2903,10 +2821,8 @@ L’introduction d’un sous indicateur en euros constants et d’un sous indica
 
 L’attractivité de l’enseignement supérieur français, l’établissement de partenariats scientifiques durables et la promotion de l’expertise technique française à l’étranger se mesurent, en ce qui concerne la performance du MAE, par les trois indicateurs suivants :
 
-### INDICATEUR 3.1 : Nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français
-
 <!-- tableau id=p095-t696 pages=95 -->
-INDICATEUR 3.1 : Nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français
+- **Titre** : INDICATEUR 3.1 : Nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2922,10 +2838,8 @@ Pour l’année universitaire 2005-2006, les données communiquées par le MENES
 
 Les étudiants inscrits dans les établissements hors-tutelle du MENESR ne sont pas comptabilisés par cet indicateur. Il mesure ainsi une évolution et ne reflète qu’en partie les efforts réalisés par le MAE dont bénéficient nombre d’écoles ne relevant pas du MENESR (Écoles d’ingénieurs, écoles de commerce, instituts d’études politiques, écoles d’architecture, etc.).
 
-### INDICATEUR 3.2 : Qualité des projets éligibles aux programmes scientifiques bilatéraux
-
 <!-- tableau id=p096-t215 pages=96 -->
-INDICATEUR 3.2 : Qualité des projets éligibles aux programmes scientifiques bilatéraux
+- **Titre** : INDICATEUR 3.2 : Qualité des projets éligibles aux programmes scientifiques bilatéraux
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2940,10 +2854,8 @@ En 2004 et 2005, les 33 pays partenaires étaient les suivants : Allemagne, Aust
 
 Certains programmes sont bisannuels (l'appel à propositions est lancé tous les deux ans) et de nouveaux programmes sont en préparation ou envisagés avec Taiwan et la Biélorussie, ce qui amènera à modifier l'assiette de cet indicateur.
 
-### INDICATEUR 3.3 : Part des jumelages institutionnels de la Commission européenne remportés par les opérateurs français
-
 <!-- tableau id=p096-t454 pages=96 -->
-INDICATEUR 3.3 : Part des jumelages institutionnels de la Commission européenne remportés par les opérateurs français
+- **Titre** : INDICATEUR 3.3 : Part des jumelages institutionnels de la Commission européenne remportés par les opérateurs français
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2963,10 +2875,8 @@ La qualité du réseau de coopération et d’action culturelle relevant du prog
 <!-- p. 97 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 97 -->
 
-### INDICATEUR 4.1 : Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produites par les services scientifiques
-
 <!-- tableau id=p097-t155 pages=97 -->
-INDICATEUR 4.1 : Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produites par les services scientifiques
+- **Titre** : INDICATEUR 4.1 : Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produites par les services scientifiques
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2979,10 +2889,8 @@ Le nombre de visiteurs correspond au nombre de demandes individuelles d'accès �
 
 Les prévisions sont données à production constante d'informations des services scientifiques.
 
-### INDICATEUR 4.2 : Taux d’autofinancement des établissements culturels
-
 <!-- tableau id=p097-t371 pages=97 -->
-INDICATEUR 4.2 : Taux d’autofinancement des établissements culturels
+- **Titre** : INDICATEUR 4.2 : Taux d’autofinancement des établissements culturels
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3000,10 +2908,8 @@ Le calcul des données de réalisation 2005 sera effectué lorsque tous les comp
 
 Il conviendra, dans l'interprétation de cet indicateur, de tenir compte de la diversité des domaines de compétence des établissements culturels. En particulier, les centres culturels et de coopération linguistique (CCCL) et les centres culturels et de coopération (CCC) mettent en oeuvre des actions régaliennes dans les domaines linguistiques, universitaires, audiovisuelles, etc., dont certaines n'ont pas vocation à s'autofinancer.
 
-### INDICATEUR 4.3 : Ratio d’efficience du réseau de coopération et d’action culturelle
-
 <!-- tableau id=p097-t658 pages=97 -->
-INDICATEUR 4.3 : Ratio d’efficience du réseau de coopération et d’action culturelle
+- **Titre** : INDICATEUR 4.3 : Ratio d’efficience du réseau de coopération et d’action culturelle
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3020,10 +2926,8 @@ Mode de calcul : (Crédits d'intervention [+ Cofinancements]) / (Dépenses de pe
 
 Ces premiers résultats doivent être interprétés avec une grande prudence et devront être remis à plat lorsque les données 2006 seront connues. En effet, la mise en œuvre de la LOLF entraîne des modifications au niveau de l'imputation des dépenses de personnel (expatriés et recrutés locaux), des dépenses de fonctionnement (inscrites sur le programme 105 à l'exception des frais de réception et de tournée) et des crédits d'intervention (périmètre en cours de discussion) et aura donc un impact sur le calcul de cet indicateur. D’autre part, le ratio d'efficience deviendra pertinent lorsque les données relatives aux cofinancements levés par les postes diplomatiques seront disponibles. Testée en 2006 auprès de postes-pilotes, la collecte de ces données sera progressivement étendue dans le cadre de la généralisation du contrôle de gestion dans le réseau à l'étranger. Les hypothèses retenues à ce stade sont une croissance des cofinancements de 10 % par an sur une base de 1 € de cofinancements levés pour 2 € de crédits d’intervention en 2005. OBJECTIF n°5 : Garantir l’accès des jeunes Français de l’étranger à l’enseignement français et faciliter celui des élèves étrangers (du point de vue du citoyen et du contribuable)
 
-### INDICATEUR 5.1 : Nombre et répartition des élèves français (dont boursiers), nationaux et étrangers tiers dans les établissements d’enseignement français à l’étranger
-
 <!-- tableau id=p098-t319 pages=98 -->
-INDICATEUR 5.1 : Nombre et répartition des élèves français (dont boursiers), nationaux et étrangers tiers dans les établissements d’enseignement français à l’étranger
+- **Titre** : INDICATEUR 5.1 : Nombre et répartition des élèves français (dont boursiers), nationaux et étrangers tiers dans les établissements d’enseignement français à l’étranger
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3040,10 +2944,8 @@ Précisions méthodologiques : Sources des données : AEFE. L’indicateur rend 
 
 Hypothèses retenues pour 2006 et 2007 : Augmentation de 800 élèves chaque année, correspondant à la tendance 2004/2005, Répartition constante entre nationalités, Proportion constante d'élèves français boursiers, Périmètre constant en terme du nombre d'établissements, Dans la limite de la capacité d'accueil existante des établissements
 
-### INDICATEUR 5.2 : Taux de réussite au baccalauréat
-
 <!-- tableau id=p098-t756 pages=98 -->
-INDICATEUR 5.2 : Taux de réussite au baccalauréat
+- **Titre** : INDICATEUR 5.2 : Taux de réussite au baccalauréat
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3059,10 +2961,8 @@ Le nombre d'établissements à gestion directe et conventionnés disposant de cl
 
 Hypothèse retenue pour 2006 et 2007 : maintien du taux de réussite au baccalauréat au niveau 2005 (93,8 %) tout en poursuivant l'augmentation du nombre d'élèves inscrits en classe terminale.
 
-### INDICATEUR 5.3 : Part des ressources propres dans les ressources des établissements français à l’étranger.
-
 <!-- tableau id=p099-t303 pages=99 -->
-INDICATEUR 5.3 : Part des ressources propres dans les ressources des établissements français à l’étranger.
+- **Titre** : INDICATEUR 5.3 : Part des ressources propres dans les ressources des établissements français à l’étranger.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3077,10 +2977,8 @@ Subvention de fonctionnement = Subvention versée par le MAE au cours de l'anné
 
 L'indicateur est renseigné dans les PAP 2006 et 2007 à partir de données prévisionnelles. La création par l'AEFE d'une cellule d'audit, chargée d'analyser les comptes financiers des établissements conventionnés, devrait permettre de produire, à moyen terme, cet indicateur à partir des données réelles.
 
-### INDICATEUR 5.4 : Coût moyen par élève pour l’Etat
-
 <!-- tableau id=p099-t565 pages=99 -->
-INDICATEUR 5.4 : Coût moyen par élève pour l’Etat
+- **Titre** : INDICATEUR 5.4 : Coût moyen par élève pour l’Etat
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3094,10 +2992,8 @@ Précisions méthodologiques : Sources des données : AEFE et DGCID. Formule de 
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p100-t221 pages=100 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3108,10 +3004,8 @@ Précisions méthodologiques : Sources des données : AEFE et DGCID. Formule de 
 | Totaux |  | 89 906 805 | 436 486 702 | 526 393 507 | 89 906 805 | 436 486 702 | 526 393 507 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p100-t436 pages=100 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -3138,7 +3032,7 @@ La ventilation de la masse salariale par programme se base sur la répartition d
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 101 -->
 
 <!-- tableau id=p101-t142 pages=101 -->
-Les coûts moyens annuels 2007 par catégorie d’emploi pour le programme 185 sont détaillés dans le tableau suivant :
+- **Titre** : Les coûts moyens annuels 2007 par catégorie d’emploi pour le programme 185 sont détaillés dans le tableau suivant :
 
 | Catégorie d’emploi | Rémunérations d’activité | Cotisations et contributions sociales | Coût moyen |
 | --- | --- | --- | --- |
@@ -3183,10 +3077,8 @@ Une enveloppe pour les mesures catégorielles de 0,1 M€ a été prévue pour l
 
 - rémunération des agents de droit local. Le montant global du titre 2 du programme (y compris prestations sociales et allocations diverses) est de 80 844 980 € hors CAS pensions et de 89 906 805 € avec CAS pensions.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p102-t530 pages=102 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3217,7 +3109,7 @@ CDI dans le
 Cent.
 
 <!-- tableau id=p103-t181 pages=103 -->
-réseau
+- **Titre** : réseau
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3252,7 +3144,7 @@ Ces 1 350 ETPT rassemblent les personnels relevant :
 ### AUTRES ÉLÉMENTS
 
 <!-- tableau id=p104-t226 pages=104 -->
-Le montant du titre 2 du programme hors masse salariale est de 876 116 €.
+- **Titre** : Le montant du titre 2 du programme hors masse salariale est de 876 116 €.
 
 | Prestations sociales (hors famille) | Nombre de bénéficiaires | Prestation moyenne par bénéficiaire | Dotations 2007 Titre 2 |
 | --- | --- | --- | --- |
@@ -3318,10 +3210,8 @@ Les moyens d’intervention de la DGCID sont mobilisés au profit des instrument
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Animation du réseau
-
 <!-- tableau id=p106-t227 pages=106 -->
-ACTION n° 01 : Animation du réseau
+- **Titre** : ACTION n° 01 : Animation du réseau
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3333,10 +3223,8 @@ ACTION n° 01 : Animation du réseau
 
 La plupart des agents du ministère des Affaires étrangères, en particulier dans les postes diplomatiques, sont en charge de la mise en œuvre de plusieurs actions. À titre purement indicatif, la ventilation des effectifs et des crédits par action est présentée dans les éléments transversaux du programme. Une enquête fine est en cours de finalisation, elle permettra de déterminer la part du temps de travail de chacun à la réalisation des actions du programme auquel il est rattaché. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p106-t513 pages=106 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3344,7 +3232,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p106-t600 pages=106 -->
-Les dépenses de fonctionnement de l’action support (2.762.000 €) recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
+- **Titre** : Les dépenses de fonctionnement de l’action support (2.762.000 €) recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
 
 |  |  |
 | --- | --- |
@@ -3390,10 +3278,8 @@ La plupart des agents du ministère des Affaires étrangères, en particulier da
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p108-t171 pages=108 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3402,7 +3288,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p108-t281 pages=108 -->
-L’ensemble des crédits de cette action (titre 3) est réparti en trois sous-actions, dont la ventilation en crédits de paiement, est programmée comme suit :
+- **Titre** : L’ensemble des crédits de cette action (titre 3) est réparti en trois sous-actions, dont la ventilation en crédits de paiement, est programmée comme suit :
 
 | PLF 2007 | Titre 3 |
 | --- | --- |
@@ -3420,10 +3306,8 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 La subvention de l’État s’élèvera à 8.990.627 € en 2007 dans le cadre du budget agrégé AFAA-ADPF au titre de l’agence « CulturesFrance » qui fait l’objet d’une fiche spécifique dans l’annexe opérateur.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p108-t659 pages=108 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3435,7 +3319,7 @@ DÉPENSES D’INTERVENTION
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 109 -->
 
 <!-- tableau id=p109-t156 pages=109 -->
-L’ensemble des crédits de cette action (titre 6) est réparti en trois sous-actions, dont la ventilation en crédits de paiement, est programmée comme suit :
+- **Titre** : L’ensemble des crédits de cette action (titre 6) est réparti en trois sous-actions, dont la ventilation en crédits de paiement, est programmée comme suit :
 
 | PLF 2007 | Titre 6 |
 | --- | --- |
@@ -3485,10 +3369,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 La plupart des agents du ministère des Affaires étrangères, en particulier dans les postes diplomatiques, sont en charge de la mise en œuvre de plusieurs actions. La ventilation des effectifs et des crédits par action est présentée dans les éléments transversaux au programme. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p110-t568 pages=110 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3497,7 +3379,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p110-t678 pages=110 -->
-L’ensemble des crédits de cette action (titre 3) est réparti en trois sous-actions dont la ventilation en crédits de paiement est programmée comme suit :
+- **Titre** : L’ensemble des crédits de cette action (titre 3) est réparti en trois sous-actions dont la ventilation en crédits de paiement est programmée comme suit :
 
 | PLF 2007 | Titre 3 |
 | --- | --- |
@@ -3518,10 +3400,8 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 La subvention versée à l’opérateur EDUFRANCE était en LFI 2006 de 390 000 €. Elle sera de 312 815 € en 2007. La promotion de nos formations supérieures dans l’espace européen, ainsi que dans les pays du programme rayonnement, est une priorité du plan d’action stratégique d’Edufrance.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p111-t389 pages=111 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3531,7 +3411,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p111-t515 pages=111 -->
-L’ensemble des crédits de cette action (titre 6) est réparti en trois sous-actions, dont la ventilation en crédits de paiement  est programmée comme suit :
+- **Titre** : L’ensemble des crédits de cette action (titre 6) est réparti en trois sous-actions, dont la ventilation en crédits de paiement  est programmée comme suit :
 
 | PLF 2007 | Titre 6 |
 | --- | --- |
@@ -3574,10 +3454,8 @@ Subventions pour opérations aux établissements de recherche : ces établisseme
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t171 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3601,10 +3479,8 @@ L’activité de l’Agence pour l’Enseignement Français à l’étranger (AE
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p114-t221 pages=114 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3614,10 +3490,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 333 580 000 | 333 580 000 | 341 872 636 | 341 872 636 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p114-t398 pages=114 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3625,10 +3499,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs hors plafond d’emplois du ministère |  | 6 602 | 6 614 |
 <!-- /tableau -->
 
-### 2005 / EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p114-t562 pages=114 -->
-2005 / EMPLOIS DES OPÉRATEURS
+- **Titre** : 2005 / EMPLOIS DES OPÉRATEURS
 
 |  | ETPT | ETP (à défaut) | Effectifs employés (à défaut) |
 | --- | --- | --- | --- |
@@ -3676,7 +3548,7 @@ Pour l’application de son objet statutaire et des missions qui lui sont confi�
 FINANCEMENTS DE L’ETAT
 
 <!-- tableau id=p116-t497 pages=116 -->
-Exécution 2005 LFI 2006 PLF 2007
+- **Titre** : Exécution 2005 LFI 2006 PLF 2007
 
 | Programme ou action intéressé / nature de la dépense | Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3690,8 +3562,9 @@ L’écart entre les ressources et les dépenses de l’opérateur qui peut êtr
 
 BUDGET PREVISIONNEL 2006 (AGREGES AFAA + ADPF)
 
-<!-- tableau id=p116-t728 pages=116 unite="(en milliers d’euros)" -->
-Ressources de l’opérateur
+<!-- tableau id=p116-t728 pages=116 -->
+- **Titre** : Ressources de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3701,8 +3574,9 @@ Ressources de l’opérateur
 <!-- p. 117 -->
 <!-- entete-page: PLF 2007 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 117 -->
 
-<!-- tableau id=p117-t123 pages=117 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p117-t123 pages=117 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3710,7 +3584,7 @@ Dépenses de l’opérateur
 <!-- /tableau -->
 
 <!-- tableau id=p117-t236 pages=117 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR (AGRÉGÉ AFAA + ADPF)
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR (AGRÉGÉ AFAA + ADPF)
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3735,7 +3609,7 @@ Edufrance est un groupement d’intérêt public constitué en 1998 entre l’É
 FINANCEMENTS DE L’ÉTAT
 
 <!-- tableau id=p118-t411 pages=118 -->
-Exécution 2005 LFI 2006 PLF 2007
+- **Titre** : Exécution 2005 LFI 2006 PLF 2007
 
 | Programme ou action intéressé / nature de la dépense | Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3750,7 +3624,7 @@ BUDGET PRÉVISIONNEL 2006
 (en milliers  d’euros)
 
 <!-- tableau id=p118-t599 pages=118 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3764,7 +3638,7 @@ Ressources de l’opérateur
 <!-- entete-page: PLF 2007 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 119 -->
 
 <!-- tableau id=p119-t156 pages=119 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3789,7 +3663,7 @@ Créée en 1990, l’agence pour l’enseignement français à l’étranger (AE
 FINANCEMENTS DE L’ÉTAT
 
 <!-- tableau id=p120-t165 pages=120 -->
-Exécution 2005 LFI 2006 PLF 2007
+- **Titre** : Exécution 2005 LFI 2006 PLF 2007
 
 | Programme ou action intéressé / nature de la dépense | Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3800,7 +3674,7 @@ Exécution 2005 LFI 2006 PLF 2007
 Budget prévisionnel 2006 de l’AEFE (en milliers  d’euros)
 
 <!-- tableau id=p120-t277 pages=120 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations* | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3813,7 +3687,7 @@ Ressources de l’opérateur
 Le budget de l’AEFE correspond au périmètre de l’agence et des établissements en gestion directe (EGD) qui sont des services déconcentrés de l’agence. Les ressources de l’agence sont constituées d’une subvention de l’État et des frais de scolarité payés par les parents des élèves des EGD et des établissements conventionnés. Les montants ci-dessus sont extraits des budgets primitifs de l’agence et de ses EGD après agrégation. Ce tableau comprend les recettes encaissables et les dépenses décaissables tant de l’agence que des EGD. Il fait apparaître un double enregistrement de certaines recettes et de certaines dépenses. A titre d’exemple l’agence reverse 18,34 M€ de subventions aux EGD augmentant d’autant les montants figurant sur la ligne « subvention de l’État ». Parallèlement, 90,7 M€ versés à l’agence par l’ensemble des établissements du réseau au titre des participations diverses augmentent les dépenses des EGD et les recettes propres de l’agence. * cette somme correspond aux contributions des Länder allemands au fonctionnement des établissements franco-allemands.
 
 <!-- tableau id=p120-t556 pages=120 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3878,10 +3752,8 @@ Service public d’enseignement à l’étranger
 <!-- p. 122 -->
 <!-- entete-page: 122 Rayonnement culturel et scientifique Programme n° 185 ANALYSE DES COÛTS PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p122-t147 pages=122 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4016,10 +3888,8 @@ délai de traitement d’une demande de visa.
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p130-t255 pages=130 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4029,10 +3899,8 @@ délai de traitement d’une demande de visa.
 | Totaux |  | 189 469 854 | 65 412 212 | 10 000 000 | 22 252 848 | 287 134 914 | 180 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p130-t419 pages=130 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4047,10 +3915,8 @@ délai de traitement d’une demande de visa.
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p131-t255 pages=131 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4060,10 +3926,8 @@ délai de traitement d’une demande de visa.
 | Totaux |  | 196 599 658 | 64 269 374 | 20 588 985 | 281 458 017 | 165 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p131-t418 pages=131 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4076,10 +3940,8 @@ délai de traitement d’une demande de visa.
 <!-- p. 132 -->
 <!-- entete-page: 132 Français à l’étranger et étrangers en France Programme n° 151 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p132-t237 pages=132 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4105,10 +3967,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p133-t236 pages=133 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4281,10 +4141,8 @@ L’indicateur retenu porte sur la consultation du site « Conseils aux voyageur
 
 Il convient également de maintenir une capacité opérationnelle suffisante en cas de crise. Pour ce faire, des plans de sécurité sont établis et mis à jour dans chaque pays, validés par la DFAE. Ils ne sont certes pas des garanties de risque zéro. Mais un bon plan se caractérise par une analyse appropriée des facteurs de risque, une identification des personnes ressources du pays d'accueil et une connaissance satisfaisante de la communauté française. La procédure de validation des mises à jours successives de ces plans, qui dépend de leur conformité à ces critères, est un gage de son efficacité.
 
-### INDICATEUR 1.1 : Evolution de la consultation du site "Conseils aux voyageurs"
-
 <!-- tableau id=p138-t479 pages=138 -->
-INDICATEUR 1.1 : Evolution de la consultation du site "Conseils aux voyageurs"
+- **Titre** : INDICATEUR 1.1 : Evolution de la consultation du site "Conseils aux voyageurs"
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4303,10 +4161,8 @@ L'importance des volumes en jeu justifie de se doter d'un outil de suivi des co�
 <!-- p. 139 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 139 -->
 
-### INDICATEUR 2.1 : Délai de délivrance des passeports, des cartes nationales d’identité et des actes d’état civil ; délai de traitement d’une demande de visa.
-
 <!-- tableau id=p139-t155 pages=139 -->
-INDICATEUR 2.1 : Délai de délivrance des passeports, des cartes nationales d’identité et des actes d’état civil ; délai de traitement d’une demande de visa.
+- **Titre** : INDICATEUR 2.1 : Délai de délivrance des passeports, des cartes nationales d’identité et des actes d’état civil ; délai de traitement d’une demande de visa.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4367,10 +4223,8 @@ Actes d’état civil :
 
 Il faut noter que la poursuite de l’archivage électronique des actes d’état civil permettra un gain en terme de temps de traitement et une amélioration des conditions de travail. Précisions sur l’indicateur n° 1 de l’objectif n° 2 : l’indicateur est en cours de construction. Le système d’information nécessaire pour bâtir cet indicateur est aujourd’hui en cours de développement pour les passeports et les cartes d’identité (logiciel Racine), en cours de déploiement pour l’état civil (logiciel Greco). Les délais de délivrance seront connus fidèlement à compter de 2007 pour l’état civil et de 2008 pour les passeports et les cartes nationales d’identité. Sources des données : DFAE – service des Français à l’étranger, sous direction de l’administration consulaire et de la protection des biens ; service des étrangers en France, sous-direction de la circulation des étrangers – cellule statistiques
 
-### INDICATEUR 2.2 : Coût par type de document
-
 <!-- tableau id=p140-t288 pages=140 -->
-INDICATEUR 2.2 : Coût par type de document
+- **Titre** : INDICATEUR 2.2 : Coût par type de document
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4439,10 +4293,8 @@ Le service central d’état civil a traité en 2005 plus de 1.787.000 demandes 
 
 La cible fixée est le maintien de cet indicateur, cette cible sera revue en 2007.
 
-### INDICATEUR 2.3 : Proportion de décisions annulées par le juge (relatives à l’activité de traitement des demandes de visas).
-
 <!-- tableau id=p141-t705 pages=141 -->
-INDICATEUR 2.3 : Proportion de décisions annulées par le juge (relatives à l’activité de traitement des demandes de visas).
+- **Titre** : INDICATEUR 2.3 : Proportion de décisions annulées par le juge (relatives à l’activité de traitement des demandes de visas).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4466,10 +4318,8 @@ La réforme de l’asile vise à faciliter l’accès au statut de réfugié ou 
 
 Pour les mêmes raisons, un traitement rapide des dossiers de recours devant la commission des recours des réfugiés est nécessaire. Les gains réalisés dans le traitement administratif ne doivent pas être perdus dans la phase juridictionnelle. Un effort budgétaire significatif a été consenti à cet effet depuis plusieurs années.
 
-### INDICATEUR 3.1 : Délai de traitement d’un dossier de demande d’asile par l’OFPRA et d’un dossier de recours par la commission de recours des réfugiés.
-
 <!-- tableau id=p142-t491 pages=142 -->
-INDICATEUR 3.1 : Délai de traitement d’un dossier de demande d’asile par l’OFPRA et d’un dossier de recours par la commission de recours des réfugiés.
+- **Titre** : INDICATEUR 3.1 : Délai de traitement d’un dossier de demande d’asile par l’OFPRA et d’un dossier de recours par la commission de recours des réfugiés.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4490,10 +4340,8 @@ Le stock a été ramené à 21 301 dossiers en attente d’une décision (contre
 <!-- p. 143 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 143 -->
 
-### INDICATEUR 3.2 : Coût de l’examen d’une demande d’asile par l’OFPRA et de traitement d’un dossier de recours par la commission de recours des réfugiés
-
 <!-- tableau id=p143-t166 pages=143 -->
-INDICATEUR 3.2 : Coût de l’examen d’une demande d’asile par l’OFPRA et de traitement d’un dossier de recours par la commission de recours des réfugiés
+- **Titre** : INDICATEUR 3.2 : Coût de l’examen d’une demande d’asile par l’OFPRA et de traitement d’un dossier de recours par la commission de recours des réfugiés
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4514,10 +4362,8 @@ Les dépenses de la CRR représentent 42,5% des dépenses de l’établissement 
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p144-t221 pages=144 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4527,10 +4373,8 @@ Les dépenses de la CRR représentent 42,5% des dépenses de l’établissement 
 | Totaux |  | 189 469 854 | 97 665 060 | 287 134 914 | 189 469 854 | 97 665 060 | 287 134 914 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p144-t407 pages=144 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -4557,7 +4401,7 @@ La ventilation de la masse salariale par programme se base sur la répartition d
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 145 -->
 
 <!-- tableau id=p145-t155 pages=145 -->
-Les coûts moyens annuels 2007 par catégorie d’emploi pour le programme 151 sont détaillés dans le tableau suivant (hors CAS pensions et hors transferts en provenance d’autres ministères) :
+- **Titre** : Les coûts moyens annuels 2007 par catégorie d’emploi pour le programme 151 sont détaillés dans le tableau suivant (hors CAS pensions et hors transferts en provenance d’autres ministères) :
 
 | Catégorie d’emploi | Rémunérations d’activité | Cotisations et contributions sociales | Coût moyen |
 | --- | --- | --- | --- |
@@ -4602,10 +4446,8 @@ Une enveloppe pour les mesures catégorielles de 0,9 M€ a été prévue pour l
 
 - rémunération des agents de droit local. Le montant global du titre 2 du programme (y compris prestations sociales et allocations diverses) est de 166 081 768 € hors CAS pensions et de 189 469 854 € avec CAS pensions.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p146-t509 pages=146 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -4630,7 +4472,7 @@ locaux Total
 en Adm. Cent.
 
 <!-- tableau id=p146-t672 pages=146 -->
-réseau
+- **Titre** : réseau
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4659,7 +4501,7 @@ Réalisée pour l'essentiel dans les postes, cette activité mobilise également
 ### AUTRES ÉLÉMENTS
 
 <!-- tableau id=p148-t196 pages=148 -->
-Le montant du titre 2 du programme hors masse salariale est de 949 602 €.
+- **Titre** : Le montant du titre 2 du programme hors masse salariale est de 949 602 €.
 
 | Prestations sociales (hors famille) |  |  | Dotations 2007 Titre |
 | --- | --- | --- | --- |
@@ -4705,10 +4547,8 @@ L’action sociale ministérielle se traduit par trois dispositifs principaux :
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Offre d’un service public de qualité aux Français à l’étranger
-
 <!-- tableau id=p149-t231 pages=149 -->
-ACTION n° 01 : Offre d’un service public de qualité aux Français à l’étranger
+- **Titre** : ACTION n° 01 : Offre d’un service public de qualité aux Français à l’étranger
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4720,10 +4560,8 @@ ACTION n° 01 : Offre d’un service public de qualité aux Français à l’ét
 
 La plupart des agents du ministère des affaires étrangères, en particulier dans les postes consulaires, sont en charge de la mise en œuvre de plusieurs actions. À titre purement indicatif, la ventilation des effectifs et des crédits par action est présentée dans les éléments transversaux du programme. Une enquête fine est en cours de finalisation, elle permettra de déterminer la part du temps de travail de chacun à la réalisation des actions du programme auquel il est rattaché. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p149-t500 pages=149 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4731,7 +4569,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p149-t583 pages=149 -->
-L’action 1 se décompose en 4 sous-actions :
+- **Titre** : L’action 1 se décompose en 4 sous-actions :
 
 | Sous-actions | Titre 3 | Titre 6 | Total AE= CP |
 | --- | --- | --- | --- |
@@ -4745,10 +4583,8 @@ L’action 1 se décompose en 4 sous-actions :
 <!-- p. 150 -->
 <!-- entete-page: 150 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p150-t140 pages=150 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | Déterminants › Activité | Déterminants › Unité | Déterminants › Volume | Dotation 2007 AE=CP › Titre 3 |
 | --- | --- | --- | --- | --- |
@@ -4830,10 +4666,8 @@ La modernisation informatique est un préalable à des réorganisations de grand
 | › | Gestion des crises : changement de l’outil de gestion de crise de la cellule de crise du quai d’Orsay pour permettre un meilleur accès aux informations sur le lieu de la crise et faciliter l’interconnexion avec les autres administrations concernées (ministère de l’intérieur, du tourisme, gendarmerie, pompiers). Temps de développement estimé : 1300 jours homme à 500€ | 650 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p152-t367 pages=152 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4841,10 +4675,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 5 163 331 | 5 163 331 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p152-t473 pages=152 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 |  | Déterminants › Activité | Déterminants › Unité | Déterminants › Volume | Dotation 2007 en AE = CP › Titre 6 |
 | --- | --- | --- | --- | --- |
@@ -4919,10 +4751,8 @@ Malgré une diminution ces dernières années du nombre des personnes rapatriée
 <!-- p. 155 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 155 -->
 
-### ACTION n° 03 : Instruction des demandes de visa
-
 <!-- tableau id=p155-t151 pages=155 -->
-ACTION n° 03 : Instruction des demandes de visa
+- **Titre** : ACTION n° 03 : Instruction des demandes de visa
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4934,10 +4764,8 @@ ACTION n° 03 : Instruction des demandes de visa
 
 La plupart des agents du ministère des affaires étrangères, en particulier dans les postes consulaires, sont en charge de la mise en œuvre de plusieurs actions. À titre purement indicatif, la ventilation des effectifs et des crédits par action est présentée dans les éléments transversaux du programme. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p155-t380 pages=155 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4967,20 +4795,16 @@ Afin d’accompagner dans les meilleures conditions de sécurité et d’efficac
 <!-- p. 156 -->
 <!-- entete-page: 156 Français à l’étranger et étrangers en France Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p156-t244 pages=156 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat | 10 000 000 | 10 000 000 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Garantie de l’exercice du droit d’asile
-
 <!-- tableau id=p156-t347 pages=156 -->
-ACTION n° 04 : Garantie de l’exercice du droit d’asile
+- **Titre** : ACTION n° 04 : Garantie de l’exercice du droit d’asile
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4990,10 +4814,8 @@ ACTION n° 04 : Garantie de l’exercice du droit d’asile
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p156-t485 pages=156 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5023,10 +4845,8 @@ La répartition des 45,56 M€ en 2007 peut être envisagée comme suit :
 <!-- p. 157 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et étrangers en France 157 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p157-t141 pages=157 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5041,10 +4861,8 @@ Le programme a un besoin de financement de 200 000 €, dont l’utilisation se 
 
 - 185 000 € pour des allocations à des réfugiés originaires du Maroc et de Tunisie et divers cas particuliers (une cinquantaine de personnes d’origine marocaine et tunisienne résidant en France envers lesquelles notre pays a reconnu une dette pour services rendus et s’est engagé à leur verser une allocation).
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p157-t389 pages=157 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5056,10 +4874,8 @@ Le programme a un besoin de financement de 200 000 €, dont l’utilisation se 
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p158-t221 pages=158 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5097,10 +4913,9 @@ Les moyens mis en œuvre depuis 2002 ont pour finalité de traiter avec plus d'e
 
 Pour tenir compte de l'élargissement du champ de compétence de l'OFPRA à toutes les demandes, y compris la protection subsidiaire (anciennement « asile territorial », qui relevait du ministère de l'Intérieur), les crédits et les emplois de l'établissement ont fait l’objet d’une augmentation significative (de 22,7M€ en 2002 à 49M€ en 2006 ; de 346 ETPT en 2002 à 608 ETPT en 2006).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p159-t514 pages=159 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p159-t514 pages=159 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5111,10 +4926,8 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 160 -->
 <!-- entete-page: 160 Français à l’étranger et étrangers en France Programme n° 151 OPÉRATEURS PLF 2007 -->
 
-### 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
-
 <!-- tableau id=p160-t148 pages=160 -->
-2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
+- **Titre** : 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 | Ressources de l’opérateur › Subventions de l’État | Ressources de l’opérateur › Autres subventions et dotations | Ressources de l’opérateur › Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -5122,7 +4935,7 @@ FINANCEMENT DE L’ÉTAT
 <!-- /tableau -->
 
 <!-- tableau id=p160-t345 pages=160 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -5170,10 +4983,8 @@ Garantie de l’exercice du droit d’asile
 
 Garantie de l’exercice du droit d’asile
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p161-t570 pages=161 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- |

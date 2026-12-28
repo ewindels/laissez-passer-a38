@@ -96,10 +96,8 @@ errata: []
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
 
-## Synthèse
-
 <!-- tableau id=p004-t229 pages=4 -->
-Synthèse
+- **Titre** : Synthèse
 
 | LFI | AE : 49 625,6 M€ ; | CP : 56 149,0 M€ ; |
 | --- | --- | --- |
@@ -224,10 +222,8 @@ Pour l’exercice 2013, l’État a honoré diverses catégories d’engagements
 
 L’exécution 2013 de la mission Engagements financiers de l’Etat s’établit comme suit1.
 
-##### Exécution de la mission Engagements financiers de l’Etat
-
 <!-- tableau id=p010-t335 pages=10 -->
-Exécution de la mission Engagements financiers de l’Etat
+- **Titre** : Exécution de la mission Engagements financiers de l’Etat
 
 | M€ | + | PGM 117 | PGM 114 | PGM 145 | PGM 168 | PGM 336 | PGM 338 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -258,10 +254,8 @@ Contrairement à l’exercice 2012, les versements opérés sur le compte de l�
 
 Sur la période 2008 – 2013, l’exécution des programmes composant la mission Engagements financiers de l’Etat a évolué comme suit :
 
-##### Trajectoire pluriannuelle de la mission Engagements financiers de l’Etat
-
 <!-- tableau id=p011-t270 pages=11 -->
-Trajectoire pluriannuelle de la mission Engagements financiers de l’Etat
+- **Titre** : Trajectoire pluriannuelle de la mission Engagements financiers de l’Etat
 
 | Crédits de paiement (CP) en M€ | PGM 117 | PGM 114 | PGM 145 | PGM 168 | PGM 336 | PGM 338 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,19 +307,17 @@ Au-delà, la trajectoire infra-annuelle de la mission Engagements financiers de 
 
 Sur le périmètre de la mission Engagements financiers de l’Etat, la comparaison des crédits votés en LFI avec ceux exécutés en fin d’exercice s’établit comme suit3 :
 
-##### Ecarts à la programmation budgétaire initiale
-
 <!-- tableau id=p013-t285 pages=13 -->
-Ecarts à la programmation budgétaire initiale
+- **Titre** : Ecarts à la programmation budgétaire initiale
 
 | Différence entre prévu et réalisé en % du prévu calcul en crédits de paiements | PGM 117 | PGM 114 | PGM 145 | PGM 168 | Ensemble |
 | --- | --- | --- | --- | --- | --- |
 | Comparaison LFI / exécution 2011 | 1,92 % | 163,37 % | -37,85 % | -0,15 % | 1,75 % |
 | › Comparaison LFI / exécution 2012 | -5,06 % | -35,70 % | -15,51 % | -0,93 % | -5,33 % |
 | › Comparaison LFI / exécution 2013 | - 4,28 % | - 44,92 % | - 20,52 % | - 1,00 % | - 4,69 % |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Chorus, Cour des Comptes et direction générale du Trésor
+- **Source** : Cour des Comptes à partir de données Chorus, Cour des Comptes et direction générale du Trésor
+<!-- /tableau -->
 
 Après un exercice 2011 marqué par le dépassement de l’enveloppe des crédits votés en loi de finances initiale (LFI) du fait d’un appel en garantie non anticipé sur le programme 114 – Appels en garantie de l’Etat, l’exécution 2012 et l’exécution 2013 de la mission Engagements financiers de l’Etat se caractérisent par une légère surbudgétisation initiale.
 
@@ -342,19 +334,17 @@ La loi de programmation des finances publiques (LPFP) pour la période 2012 – 
 
 Sur cette enveloppe de dépense, qui ne comprend toutefois pas l’essentiel des crédits de la mission4, l’exécution 2013 est conforme aux objectifs fixés, comme l’illustrent les comparaisons suivantes :
 
-##### Conformité à la LPFP 2012 – 2017
-
 <!-- tableau id=p014-t337 pages=14 -->
-Conformité à la LPFP 2012 – 2017
+- **Titre** : Conformité à la LPFP 2012 – 2017
 
 | Crédits de paiement (Md€) | Enveloppe sous contrainte | Plafond LPFP | Ecart (%) |
 | --- | --- | --- | --- |
 | Exécution 2012 | 0,96 | 1,15 | - 16,52 % |
 | Exécution 2013 | 0,87 | 1,11 | - 21,62 % |
 | Pour information : LFI 2014 | 0,95 | 1,04 | - 8,65% |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Chorus et Cour des Comptes
+- **Source** : Cour des Comptes à partir de données Chorus et Cour des Comptes
+<!-- /tableau -->
 
 La Cour relève que l’enveloppe sous contrainte définie par la loi de programmation des finances publiques combine des crédits limitatifs (PGM 145 et PGM 168) et des crédits évaluatifs (PGM 114), alors même que ces derniers financent des appels en garantie par nature incertains et imprévisibles.
 
@@ -413,10 +403,8 @@ MES (PGM 336) et Augmentation du capital de la BEI (PGM 338) dont l’exécution
 
 Les mises en réserve réglementaire opérées sur le périmètre de la mission Engagements financiers de l’Etat au titre de l’exercice 2013 se sont établies comme suit :
 
-##### Mise en réserve réglementaire - mission Engagements financiers de l’Etat
-
 <!-- tableau id=p017-t264 pages=17 -->
-Mise en réserve réglementaire - mission Engagements financiers de l’Etat
+- **Titre** : Mise en réserve réglementaire - mission Engagements financiers de l’Etat
 
 | M€ | + | PGM 145 | PGM 168 | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -426,9 +414,9 @@ Mise en réserve réglementaire - mission Engagements financiers de l’Etat
 | › | CP | - 43,5 | -10,9 | - 54,4 |
 | › Crédits disponibles | AE | 681,2 | 170,1 | 851,3 |
 | › | CP | 681,1 | 170,1 | 851,2 |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+- **Source** : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+<!-- /tableau -->
 
 La mise en réserve réglementaire de crédits sur les programmes Epargne (PGM 145) et Majoration de rentes (PGM 168) n’a pas eu de conséquence sur le solde des opérations à la clôture. Toutefois, la réserve de précaution a dû être levée afin de permettre l’engagement intégral des crédits de paiement du programme 168 - Majoration de rentes.
 
@@ -436,18 +424,16 @@ La mise en réserve réglementaire de crédits sur les programmes Epargne (PGM 1
 
 La loi du 29 décembre 2013 de finances rectificative pour 2013 a annulé 2 082,2 M€ de crédits de la mission Engagements financiers de l’Etat se répartissant comme suit :
 
-##### Annulation de crédits en LFR 2013 - mission Engagements financiers de l’Etat
-
 <!-- tableau id=p017-t550 pages=17 -->
-Annulation de crédits en LFR 2013 - mission Engagements financiers de l’Etat
+- **Titre** : Annulation de crédits en LFR 2013 - mission Engagements financiers de l’Etat
 
 | M€ | PGM 117 | PGM 114 | PGM 145 | PGM 168 | Ensemble |
 | --- | --- | --- | --- | --- | --- |
 | Autorisation d’engagements | 1 932 |  | 148,4 | 1,8 | 2 082,2 |
 | › Crédits de paiement | 1 932 |  | 148,4 | 1,8 | 2 082,2 |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Chorus et Cour des Comptes
+- **Source** : Cour des Comptes à partir de données Chorus et Cour des Comptes
+<!-- /tableau -->
 
 Ces annulations n’ont pas eu de conséquences sur le financement des dépenses de la mission Engagements financiers de l’Etat.
 
@@ -471,19 +457,17 @@ En 2013, la charge de la dette de l’Etat s’est élevée à 44,886 Md€, soi
 <!-- p. 19 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 19 -->
 
-##### Aperçu général de l'exécution 2013 du programme 117 (AE=CP) en €
-
 <!-- tableau id=p019-t191 pages=19 -->
-Aperçu général de l'exécution 2013 du programme 117 (AE=CP) en €
+- **Titre** : Aperçu général de l'exécution 2013 du programme 117 (AE=CP) en €
 
 |  | Programme Charge de la dette et trésorerie de l'Etat | Action › n° 1 › Dette | Action › n° 3 › Trésorerie de l’Etat |
 | --- | --- | --- | --- |
 | LFI | 46 895 000 000 | 45 939 000 000 | 956 000 000 |
 | Crédits annulés LFR du 29 déc. | -1 932 000 000 |  |  |
 | Dépenses | 44 885 787 998 | 43 976 770 814 | 909 017 184 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 La charge de la dette a fait l’objet d’une révision à la baisse de 1,9 Md€ en loi de finances rectificative. A ce stade de l’année, la charge d’indexation de la dette indexée est parfaitement connue ainsi que l’essentiel de la charge d’intérêt de la dette négociable.
 
@@ -519,10 +503,8 @@ Le programme 114 – Appels en garantie de l’Etat comprend cinq actions. Quatr
 
 Entre 2009 et 2013, l’exécution du programme 114 – Appels en garantie de l’Etat s’est établie comme suit :
 
-##### Exécution du programme 114 – Appels en garantie de l’Etat, par actions
-
 <!-- tableau id=p021-t252 pages=21 -->
-Exécution du programme 114 – Appels en garantie de l’Etat, par actions
+- **Titre** : Exécution du programme 114 – Appels en garantie de l’Etat, par actions
 
 | € | + | Exécution 2009 | Exécution 2010 | Exécution 2011 | Exécution Exécution 2012 2013 | Exécution Exécution 2012 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -541,9 +523,9 @@ Exécution du programme 114 – Appels en garantie de l’Etat, par actions
 | › | AE | 189 931 000 | 111 076 570 | 598 642 430 | 121 784 296 | 114 516 142 |
 | Programme 114 |  |  |  |  |  |  |
 | › | CP | 189 931 000 | 111 076 570 | 598 642 430 | 121 784 296 | 114 516 142 |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+- **Source** : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+<!-- /tableau -->
 
 A l’instar des années 2010 et 2012 et contrairement aux années 2009 et 2011, l’année 2013 s’est caractérisée par le niveau très faible des appels en garantie intervenus au titre de l’action n°05 – autres garanties. En conséquence, l’action n°04 - développement international de l’économie française a concentré l’essentiel des dépenses de l’exercice, soit 106,8 M€ sur un total de 114,5 M€.
 
@@ -590,10 +572,8 @@ La structure du TIGRE prévoit que chaque dispositif de garantie s’attache à 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-##### Recensement des garanties de l’Etat, par action (données provisoires)
-
 <!-- tableau id=p024-t191 pages=24 -->
-Recensement des garanties de l’Etat, par action (données provisoires)
+- **Titre** : Recensement des garanties de l’Etat, par action (données provisoires)
 
 |  | Nombre de dispositifs recensés | … dont dispositifs actifs |
 | --- | --- | --- |
@@ -604,9 +584,9 @@ Recensement des garanties de l’Etat, par action (données provisoires)
 | 05 Autres garanties | 220 | 152 |
 | Garantie non affectée à une action budgétaire | 57 | 17 |
 | Programme 114 | 377 | 222 |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données direction générale du Trésor
+- **Source** : Cour des Comptes à partir de données direction générale du Trésor
+<!-- /tableau -->
 
 Tandis que l’action n°05 – autres garanties rassemble à elle seule 220 dispositifs, soit plus de la moitié du total et près de 70 % des dispositifs actifs, seuls trois dispositifs s’attachent à l’action n° 01 – agriculture et environnement. Cette situation soulève des interrogations quant à la pertinence de maintenir active cette dernière action, alors même qu’elle n’a donné lieu à aucun appel en garantie au cours des cinq derniers exercices.
 
@@ -711,10 +691,8 @@ Le programme 145 – Epargne comprend deux actions, l’une à portée général
 <!-- p. 29 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 29 -->
 
-##### Exécution du programme 145 – Epargne, par actions
-
 <!-- tableau id=p029-t191 pages=29 -->
-Exécution du programme 145 – Epargne, par actions
+- **Titre** : Exécution du programme 145 – Epargne, par actions
 
 | € | + | Exécution 2009 | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -726,9 +704,9 @@ Exécution du programme 145 – Epargne, par actions
 | › | AE | 1 162 500 000 | 1 337 461 974 | 696 968 389 | 653 776 592 | 575 888 342 |
 | Programme 145 |  |  |  |  |  |  |
 | › | CP | 1 162 500 000 | 1 337 461 999 | 696 968 389 | 653 776 592 | 575 888 342 |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+- **Source** : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+<!-- /tableau -->
 
 a) Action n°01 : Epargne-logement
 
@@ -769,10 +747,8 @@ L’action n°02 instruments de financement du logement rassemble divers disposi
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-##### Exécution de l’action n°02 du programme 145 - Epargne, par titre
-
 <!-- tableau id=p032-t191 pages=32 -->
-Exécution de l’action n°02 du programme 145 - Epargne, par titre
+- **Titre** : Exécution de l’action n°02 du programme 145 - Epargne, par titre
 
 | M€ |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -780,9 +756,9 @@ Exécution de l’action n°02 du programme 145 - Epargne, par titre
 | › 02. instruments de financement du logement | Titre 6 | 3,84 | 2,96 | 2,49 | 2,10 | 1,78 |
 |  | TOTAL | 6,06 | 5,01 | 4,33 | 3,64 | 3,09 |
 |  | Part du titre 3 | 36,6 % | 40,9 % | 42,5 % | 42,3 % | 42,4 % |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+- **Source** : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+<!-- /tableau -->
 
 Le coût des dépenses d’intervention (titre 6) de l’action n°02 du programme 145 – Epargne a été divisé par deux entre 2009 et 2013 (3,84 M€ contre 1,78 M€). Son repli n’a toutefois pas été aussi rapide que celui de l’encours des prêts du secteur aidé du Crédit foncier de France qui, dans la même période, a été pratiquement divisé par un facteur trois (de 1 130 M€ au 31 décembre 2009 à 378 M€ au 31 décembre 2013) 27.
 
@@ -1019,10 +995,8 @@ Ainsi, alors que l’encours des principaux engagements pris dans le cadre d’a
 <!-- p. 45 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 45 -->
 
-##### Evolution comparée de l’encours de certaines garanties et des dépenses budgétaires du programme 114 – Appels en garantie de l’Etat
-
 <!-- tableau id=p045-t215 pages=45 -->
-Evolution comparée de l’encours de certaines garanties et des dépenses budgétaires du programme 114 – Appels en garantie de l’Etat
+- **Titre** : Evolution comparée de l’encours de certaines garanties et des dépenses budgétaires du programme 114 – Appels en garantie de l’Etat
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,10 +1038,8 @@ Le suivi des recommandations formulées par la Cour à l’occasion de ses notes
 <!-- p. 47 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 47 -->
 
-##### Recommandations relative à l’exécution budgétaire de la mission Engagements financiers de l’Etat
-
 <!-- tableau id=p047-t203 pages=47 -->
-Recommandations relative à l’exécution budgétaire de la mission Engagements financiers de l’Etat
+- **Titre** : Recommandations relative à l’exécution budgétaire de la mission Engagements financiers de l’Etat
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1077,9 +1049,9 @@ Recommandations relative à l’exécution budgétaire de la mission Engagements
 | Recommandations partiellement mises en œuvre | 1 | 1 | 2 | 0 | n/a |
 | Recommandations pas du tout mises en œuvre | 5 | 10 | 5 | 3 | n/a |
 | Recommandations devenues sans objet | 0 | 0 | 0 | 0 | n/a |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 #### 1 - Rappel des recommandations formulées sur l’exercice 2012
 
@@ -1159,10 +1131,8 @@ Annexe n°14 : Indicateurs de performance du programme 336
 
 MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 51
 
-### Annexe n°1 : Tableau de synthèse de l’exécution
-
 <!-- tableau id=p051-t195 pages=51 -->
-Annexe n°1 : Tableau de synthèse de l’exécution
+- **Titre** : Annexe n°1 : Tableau de synthèse de l’exécution
 
 | € | PGM 117 › AE = CP | PGM 114 › AE = CP | PGM 145 › AE | PGM 145 › CP | PGM 168 › AE = CP | PGM 336 › AE | PGM 336 › CP | PGM 338 › AE=CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1175,14 +1145,14 @@ Annexe n°1 : Tableau de synthèse de l’exécution
 | annulations |  |  |  |  |  |  |  |  |
 | Crédits disponibles | 44 963 M | 207 900 000 | 576 309 611 | 576 176 611 | 179 184 062 | 9 786 512 000 | 6 523 488 000 | 1 617 003 000 |
 | Crédits consommés | 44 886 M | 114 516 142 | 575 888 342 | 575 888 342 | 179 184 062 | 9 785 232 000 | 6 523 488 000 | 1 617 003 000 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 52 -->
 
 <!-- tableau id=p052-t171 pages=52 -->
-52 COUR DES COMPTES Annexe n°2 : Détail des écarts à la programmation budgétaire initiale
+- **Titre** : 52 COUR DES COMPTES Annexe n°2 : Détail des écarts à la programmation budgétaire initiale
 
 | € | PGM 117 › AE | PGM 117 › CP | PGM 114 › AE | PGM 114 › CP | PGM 145 › AE | PGM 145 › CP | PGM 168 › AE | PGM 168 › CP | PGM 336 › AE | PGM 336 › CP | PGM 338 › AE | PGM 338 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1202,10 +1172,8 @@ Source : direction générale du Trésor
 
 ### Annexe n°3: Principaux indicateurs relatifs aux procédures publiques
 
-#### Encours des procédures publiques gérées par la Coface
-
 <!-- tableau id=p053-t240 pages=53 -->
-Encours des procédures publiques gérées par la Coface
+- **Titre** : Encours des procédures publiques gérées par la Coface
 
 | M€, au 31 décembre | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1217,14 +1185,12 @@ Encours des procédures publiques gérées par la Coface
 | Encours garanti au titre de la garantie du risque exportateur | 2 130 | 1 944 | 2 000 | 1 950 | 1 684 |
 | Encours garanti au titre de la garantie des investissements | 511 | 705 | 531 | 597 | 530 |
 | Total | 57 072 | 63 734,8 | 68 840,1 | 67 703,2 | 64 642,8 |
+
+- **Source** : Cour des Comptes, direction générale du Trésor, compte général de l’Etat
 <!-- /tableau -->
 
-Source : Cour des Comptes, direction générale du Trésor, compte général de l’Etat
-
-#### Résultat technique des procédures publiques gérées par la Coface
-
 <!-- tableau id=p053-t502 pages=53 -->
-Résultat technique des procédures publiques gérées par la Coface
+- **Titre** : Résultat technique des procédures publiques gérées par la Coface
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1242,10 +1208,8 @@ Résultat technique des procédures publiques gérées par la Coface
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-#### Trésorerie du compte des procédures publiques
-
 <!-- tableau id=p054-t198 pages=54 -->
-Trésorerie du compte des procédures publiques
+- **Titre** : Trésorerie du compte des procédures publiques
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1258,39 +1222,33 @@ Trésorerie du compte des procédures publiques
 
 (*) Estimation Source : Cour des Comptes, direction générale du Trésor
 
-#### Rémunération de la Coface
-
 <!-- tableau id=p054-t392 pages=54 -->
-Rémunération de la Coface
+- **Titre** : Rémunération de la Coface
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Rémunération totale de la Coface | 61,8 | 64,7 | 62,2 | 60 | 60 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, direction générale du Trésor
+- **Source** : Cour des Comptes, direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 55 -->
 
 ### Annexe n°4 : Principaux indicateurs relatifs à la garantie de taux d’intérêt
 
-#### Encours de la procédure de garantie du taux d’intérêt
-
 <!-- tableau id=p055-t240 pages=55 -->
-Encours de la procédure de garantie du taux d’intérêt
+- **Titre** : Encours de la procédure de garantie du taux d’intérêt
 
 | M€, au 31 décembre | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Encours de la procédure de garantie du taux d’intérêt | 5 338 | 6 095 | 7 761 | 8 832 | 9 538 |
+
+- **Source** : Cour des Comptes, direction générale du Trésor
 <!-- /tableau -->
 
-Source : Cour des Comptes, direction générale du Trésor
-
-#### Résultat technique de la procédure de garantie du taux d’intérêt et trésorerie du compte de l’Etat auprès de Natixis
-
 <!-- tableau id=p055-t346 pages=55 -->
-Résultat technique de la procédure de garantie du taux d’intérêt et trésorerie du compte de l’Etat auprès de Natixis
+- **Titre** : Résultat technique de la procédure de garantie du taux d’intérêt et trésorerie du compte de l’Etat auprès de Natixis
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1299,29 +1257,25 @@ Résultat technique de la procédure de garantie du taux d’intérêt et tréso
 | Prélèvement budgétaire sur le compte de l’Etat auprès de Natixis (c) | n/d | n/d | 220 | 100 | 61 |
 | Flux de trésorerie sur le compte de l’Etat auprès de Natixis (a) + (b) – (c) | n/d | n/d | -99,6 | -0,5 | 58,04 |
 | Solde de trésorerie du compte de l’Etat auprès de Natixis au 31.12 | n/d | n/d | 547,2 | 546,7 | 603 |
+
+- **Source** : Cour des Comptes, direction générale du Trésor
 <!-- /tableau -->
 
-Source : Cour des Comptes, direction générale du Trésor
-
-#### Rémunération de Natixis
-
 <!-- tableau id=p055-t527 pages=55 -->
-Rémunération de Natixis
+- **Titre** : Rémunération de Natixis
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Rémunération totale de Natixis | 7,5 | 7,4 | 7,7 | 6,6 | 7 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, direction générale du Trésor
+- **Source** : Cour des Comptes, direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-### Annexe n°5 : Evolution des encours des principales garanties octroyées
-
 <!-- tableau id=p056-t233 pages=56 -->
-Annexe n°5 : Evolution des encours des principales garanties octroyées
+- **Titre** : Annexe n°5 : Evolution des encours des principales garanties octroyées
 
 | Action Encours au 31.12 (M€) | + | 2009 | 2010 | 2011 | 2012 2013 | 2012 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1347,10 +1301,8 @@ Annexe n°5 : Evolution des encours des principales garanties octroyées
 <!-- p. 57 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 57 -->
 
-### Annexe n°6 : Encours des principaux produits d’épargne
-
 <!-- tableau id=p057-t233 pages=57 -->
-Annexe n°6 : Encours des principaux produits d’épargne
+- **Titre** : Annexe n°6 : Encours des principaux produits d’épargne
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1371,10 +1323,8 @@ Annexe n°6 : Encours des principaux produits d’épargne
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-### Annexe n°7 : Principaux indicateurs relatifs à l’épargne logement
-
 <!-- tableau id=p058-t261 pages=58 -->
-Annexe n°7 : Principaux indicateurs relatifs à l’épargne logement
+- **Titre** : Annexe n°7 : Principaux indicateurs relatifs à l’épargne logement
 
 | M€ | 2009 | 2010 | 2011 | 2012 2013 | 2012 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1384,31 +1334,27 @@ Annexe n°7 : Principaux indicateurs relatifs à l’épargne logement
 | Solde du compte de l’Etat auprès du Crédit foncier de France (au 31 décembre) | -719,2 | -99,4 | \+ 5,3 | -46,4 | \+5,2 |
 | Frais perçus par le Crédit foncier de France au titre de la gestion (hors commission de gestion) | 0,69 | 0,63 | 0,57 | 0,55 | 0,56 |
 | Frais informatiques perçus par le CFF au titre du contrôle des homonymies | n/a | n/a | 0,07 | n/a | n/a |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Cour des Comptes, Compte général de l’Etat et direction générale du Trésor
+- **Source** : Cour des Comptes à partir de données Cour des Comptes, Compte général de l’Etat et direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 59 -->
 
 ### Annexe n°8 : Principaux indicateurs relatifs à la gestion du secteur aidé
 
-#### Encours des prêts du secteur aidé
-
 <!-- tableau id=p059-t268 pages=59 -->
-Encours des prêts du secteur aidé
+- **Titre** : Encours des prêts du secteur aidé
 
 | M€ | 2009 | 2010 | 2011 | 2012 2013 | 2012 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Encours des prêts du secteur aidé du Crédit foncier de France | 1 130 | 861 | 658 | 500 | 378 |
+
+- **Source** : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
 <!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
-
-#### Ventilation des prêts par type à fin 2013
-
 <!-- tableau id=p059-t382 pages=59 -->
-Ventilation des prêts par type à fin 2013
+- **Titre** : Ventilation des prêts par type à fin 2013
 
 |  |  |  |
 | --- | --- | --- |
@@ -1417,14 +1363,12 @@ Ventilation des prêts par type à fin 2013
 | ›› PSI | Prêts spéciaux immédiats | 3,57 % |
 | ›› ILM | Prêts pour le financement d'immeubles à loyer moyen | 23,22 % |
 | ›› PCF | Prêts complémentaires fonctionnaires | 0,03 % |
+
+- **Source** : direction générale du Trésor
 <!-- /tableau -->
 
-Source : direction générale du Trésor
-
-#### Dépense budgétaire relative à la gestion du secteur aidé
-
 <!-- tableau id=p059-t534 pages=59 -->
-Dépense budgétaire relative à la gestion du secteur aidé
+- **Titre** : Dépense budgétaire relative à la gestion du secteur aidé
 
 | € | 2009 | 2010 | 2011 | 2012 2013 | 2012 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1439,7 +1383,7 @@ Dépense budgétaire relative à la gestion du secteur aidé
 <!-- p. 60 -->
 
 <!-- tableau id=p060-t171 pages=60 -->
-60 COUR DES COMPTES Annexe n°9 : Principales dépenses fiscales en faveur de l’épargne
+- **Titre** : 60 COUR DES COMPTES Annexe n°9 : Principales dépenses fiscales en faveur de l’épargne
 
 | M€ | 2009 | 2010 | 2011 | 2012 (†) | 2013(†) | 2014(†) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1461,7 +1405,7 @@ Source : NEB 2012, RAP2010, PLF2013, PLF 2014
 <!-- p. 61 -->
 
 <!-- tableau id=p061-t171 pages=61 -->
-MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 61 Annexe n°10 : Principaux indicateurs relatifs aux majorations de rentes
+- **Titre** : MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 61 Annexe n°10 : Principaux indicateurs relatifs aux majorations de rentes
 
 |  |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1478,18 +1422,16 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 61 Annexe n°10 : Principaux indicate
 | Ensemble des débirentiers |  |  |  |  |  |  |
 | › | Versements (€) | 209 036 104 | 204 104 500 | 194 722 957 | 183 284 829 | 179 184 062 |
 |  | Montant moyen servi | 462,72 € | 482,16 € | 480,36 € | 486,14 € | 497,47 € |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+- **Source** : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 62 -->
 
 62 COUR DES COMPTES
 
-### Annexe n°11 : Indicateurs de performance du programme 117
-
 <!-- tableau id=p062-t183 pages=62 -->
-Annexe n°11 : Indicateurs de performance du programme 117
+- **Titre** : Annexe n°11 : Indicateurs de performance du programme 117
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2011 | Cibles › 2012 | Cibles › 2013 | Résultats › 2011 | Résultats › 2012 | Résultats › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,7 +1454,7 @@ Annexe n°11 : Indicateurs de performance du programme 117
 <!-- p. 63 -->
 
 <!-- tableau id=p063-t144 pages=63 -->
-MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 63
+- **Titre** : MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 63
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2011 | Cibles › 2012 | Cibles › 2013 | Résultats › 2011 | Résultats › 2012 | Résultats › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1529,10 +1471,8 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 63
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-### Annexe n°12 : Indicateurs de performance du programme 114
-
 <!-- tableau id=p064-t215 pages=64 -->
-Annexe n°12 : Indicateurs de performance du programme 114
+- **Titre** : Annexe n°12 : Indicateurs de performance du programme 114
 
 | Réalisé Réalisé Réalisé Réalisé Cible Réalisé Cible Indicateur 2009 2010 2011 2012 2013 2013 2015 | Réalisé Réalisé Réalisé Réalisé Cible Réalisé Cible Indicateur 2009 2010 2011 2012 2013 2013 2015 | Réalisé Réalisé Réalisé Réalisé Cible Réalisé Cible Indicateur 2009 2010 2011 2012 2013 2013 2015 | Réalisé Réalisé Réalisé Réalisé Cible Réalisé Cible Indicateur 2009 2010 2011 2012 2013 2013 2015 | Réalisé Réalisé Réalisé Réalisé Cible Réalisé Cible Indicateur 2009 2010 2011 2012 2013 2013 2015 | Réalisé Réalisé Réalisé Réalisé Cible Réalisé Cible Indicateur 2009 2010 2011 2012 2013 2013 2015 | Réalisé Réalisé Réalisé Réalisé Cible Réalisé Cible Indicateur 2009 2010 2011 2012 2013 2013 2015 | Réalisé Réalisé Réalisé Réalisé Cible Réalisé Cible Indicateur 2009 2010 2011 2012 2013 2013 2015 | Réalisé Réalisé Réalisé Réalisé Cible Réalisé Cible Indicateur 2009 2010 2011 2012 2013 2013 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1554,17 +1494,15 @@ Annexe n°12 : Indicateurs de performance du programme 114
 | › | Pourcentage des bons risques en montant (préfinancements) | n/a | n/a | 0 | 0 | 0 | 0 | 0 |
 | › | Pourcentage des moins bons risques en montant (cautions) | n/a | n/a | 9,09 | 11,18 | 10 | 10,53 | 10 |
 | › | Pourcentage des moins bons risques en montant (préfinancements) | n/a | n/a | 9,90 | 12,55 | 10 | 8,9 | 10 |
-<!-- /tableau -->
 
-Source : NEB 2012, RAP 2012, PAP 2013, PAP 2014 et direction générale du Trésor
+- **Source** : NEB 2012, RAP 2012, PAP 2013, PAP 2014 et direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 65 -->
 
-### Annexe n°13 : Indicateurs de performance du programme 145
-
 <!-- tableau id=p065-t243 pages=65 -->
-Annexe n°13 : Indicateurs de performance du programme 145
+- **Titre** : Annexe n°13 : Indicateurs de performance du programme 145
 
 | Indicateur | + | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Cible Réalisé 2013 2013 | Cible Réalisé 2013 2013 | Cible 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1576,17 +1514,15 @@ Annexe n°13 : Indicateurs de performance du programme 145
 | 2.1 | Résultat net du fonds d’épargne (M€) | 1 164 | 1 485 | 340 | 350 | >= 500 | 443 | >= 500 |
 | 3.1 | Part de l’assurance vie dans l’épargne (%) | 40,8 | 39,4 | 38,6 | 38,5 | 40 | 38,9 | 40 |
 | 3.2 | Part des placements des assureurs finançant les entreprises (%) | 53 | 55 | 54 | 57 | 50 | 55 | 55 |
-<!-- /tableau -->
 
-Source : NEB 2012, RAP 2012, PAP 2014
+- **Source** : NEB 2012, RAP 2012, PAP 2014
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-### Annexe n°14 : Indicateurs de performance du programme 336
-
 <!-- tableau id=p066-t243 pages=66 -->
-Annexe n°14 : Indicateurs de performance du programme 336
+- **Titre** : Annexe n°14 : Indicateurs de performance du programme 336
 
 | Indicateur | + | Réalisé 2011 | Réalisé 2012 | Cible Réalisé 2013 2013 | Cible Réalisé 2013 2013 | Cible 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1596,9 +1532,9 @@ Annexe n°14 : Indicateurs de performance du programme 336
 |  | Taux de mesures « en cours de mise en œuvre » | n/a | 8 |  | 0 |  |
 |  | Taux de mesures « en retard de mise en œuvre » | n/a | 0 |  | 14,9 |  |
 |  | Taux de mesures «non observées » | n/a | 0 |  | 1,5 |  |
-<!-- /tableau -->
 
-Source : NEB 2012, RAP 2012, PAP 2014 et direction générale du Trésor. Calcul : Cour des Comptes
+- **Source** : NEB 2012, RAP 2012, PAP 2014 et direction générale du Trésor. Calcul : Cour des Comptes
+<!-- /tableau -->
 
 En ce qui concerne l’Espagne, les autorités s’étaient engagées à respecter cinq éléments de conditionnalité (dont un élément respecté et un autre partiellement mis en œuvre dès 2012), à quoi s’ajoutaient deux mesures exigibles au titre de l’année 2012 mais pendantes au 1er janvier 2013. Sur ces sept mesures exigibles en 2013, cinq ont été effectivement mises en œuvre, le déroulement du programme ayant révélé que les autres n’avaient plus de raison d’être. La direction générale du Trésor estime donc que le taux de mesures observées du programme espagnol s’élève à 100 %.
 

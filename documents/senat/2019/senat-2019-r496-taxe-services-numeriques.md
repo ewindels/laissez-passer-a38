@@ -1437,17 +1437,18 @@ Le ciblage du dispositif réduit en effet les recettes attendues, dans la mesure
 <!-- p. 68 -->
 <!-- entete-page: - 68 - -->
 
-<!-- tableau id=p068-t137 pages=68 unite="(en millions d’euros)" -->
-Évolution du rendement et de l’assiette estimés de la TSN
+<!-- tableau id=p068-t137 pages=68 -->
+- **Titre** : Évolution du rendement et de l’assiette estimés de la TSN
+- **Unité** : (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | Évolution 2019/2022 |
 | --- | --- | --- | --- | --- | --- |
 | Rendement | 400 | 450 | 550 | 650 |  |
 |  |  |  |  |  | \+ 62,5 % |
 | Assiette | 13 000 | 15 000 | 18 333 | 21 666 |  |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, à partir de l’étude d’impact du présent projet de loi.
+- **Source** : commission des finances du Sénat, à partir de l’étude d’impact du présent projet de loi.
+<!-- /tableau -->
 
 ## Cette estimation du rendement de la taxe appelle, de la part de votre rapporteur, deux remarques.
 
@@ -2078,26 +2079,27 @@ Ces modalités d’imposition résultent de l’article 84 de la loi de finances
 Trajectoire de baisse de l’impôt sur les sociétés fixée par l’article 84
 
 <!-- tableau id=p098-t189 pages=98 -->
-de la loi de finances pour 2018
+- **Titre** : de la loi de finances pour 2018
 
 |  | 2018 › 28 % pour la tranche de bénéfices jusqu’à 500 000 euros | 2019 › Idem | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | applicable Taux | 33,1/3 % pour la tranche de bénéfices supérieure à 500 000 euros | 31 % pour la tranche de bénéfices supérieure à 500 000 euros | 28 % | 26,5 % | 25 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, à partir des documents budgétaires.
+- **Source** : commission des finances du Sénat, à partir des documents budgétaires.
+<!-- /tableau -->
 
 Son coût budgétaire total est évalué à 11,4 milliards d’euros d’ici 2022, selon la chronique détaillée dans le tableau ci-après.
 
-<!-- tableau id=p098-t461 pages=98 unite="(en milliards d’euros)" -->
-Impact budgétaire de la trajectoire de baisse du taux normal d’impôt sur les sociétés adoptée en loi de finances pour 2018
+<!-- tableau id=p098-t461 pages=98 -->
+- **Titre** : Impact budgétaire de la trajectoire de baisse du taux normal d’impôt sur les sociétés adoptée en loi de finances pour 2018
+- **Unité** : (en milliards d’euros)
 
 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | - 0,3 | - 1,2 | - 2,4 | - 3,1 | - 2,3 | - 2,1 | - 11,4 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, à partir des réponses au questionnaire de votre rapporteur général.
+- **Source** : commission des finances du Sénat, à partir des réponses au questionnaire de votre rapporteur général.
+<!-- /tableau -->
 
 Par ailleurs, le taux normal n’exclut toutefois pas l’application de taux réduits pour une partie des bénéfices. En particulier, les plus-values de cession à long terme de certains éléments de l’actif immobilisé sont taxées à taux réduits, afin de favoriser l’investissement de long terme dans ce type d’actifs. Il s’agit :
 
@@ -2129,8 +2131,9 @@ Il en résulte, pour les investisseurs, un taux de l’impôt sur les sociétés
 <!-- p. 100 -->
 <!-- entete-page: - 100 - -->
 
-<!-- tableau id=p100-t137 pages=100 unite="(en pourcentage)" -->
-Évolution du taux facial de l’impôt sur les sociétés depuis 2016
+<!-- tableau id=p100-t137 pages=100 -->
+- **Titre** : Évolution du taux facial de l’impôt sur les sociétés depuis 2016
+- **Unité** : (en pourcentage)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2138,9 +2141,9 @@ Il en résulte, pour les investisseurs, un taux de l’impôt sur les sociétés
 | Contribution sociale | 1,1 | 1,1 | 1,1 | 1,023 | 0,924 | 0,8745 | 0,825 |
 | Contributions LFR 2017 | - | 10 | - | - | - | - | - |
 | Total | 34,43 | 44,43 | 34,43 | 32,02 | 28,92 | 27,37 | 25,83 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat.
+- **Source** : commission des finances du Sénat.
+<!-- /tableau -->
 
 Le rendement net de l’impôt sur les sociétés est estimé à 25,7 milliards d’euros en 20181.
 
@@ -2158,7 +2161,7 @@ De fait, pour ces entreprises, les modalités d’imposition de leurs bénéfice
 <!-- entete-page: - 101 - -->
 
 <!-- tableau id=p101-t119 pages=101 -->
-Modification proposée par le présent article
+- **Titre** : Modification proposée par le présent article
 
 | Entreprise › Chiffre d’affaires | Entreprise › Bénéfice | Taux d’imposition › Droit existant | Taux d’imposition › Dispositif proposé |
 | --- | --- | --- | --- |
@@ -2166,9 +2169,9 @@ Modification proposée par le présent article
 | › d’euros | > 500 000 euros | 31 % | 31 % |
 | ›› > 250 millions | ≤ 500 000 euros | 28 % | 28 % |
 | ›› d’euros | > 500 000 euros | 31 % | 33,1/3 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat.
+- **Source** : commission des finances du Sénat.
+<!-- /tableau -->
 
 Le II du présent article précise que le chiffre d’affaires pris en compte est celui de la période d’imposition, à savoir le chiffre d’affaires réalisé par le redevable au cours de l’exercice ou, en cas de clôture anticipée, de la période d’imposition ramenée à douze mois. Conformément aux principes du régime de l’intégration fiscale, il est également précisé que le chiffre d’affaires pris en compte est celui du groupe.
 
@@ -2263,8 +2266,9 @@ En plus d’être limitée, la réponse budgétaire qu’elle apporte n’est pa
 
 Impact budgétaire initial et actualisé de la trajectoire de baisse
 
-<!-- tableau id=p106-t150 pages=106 unite="(en milliards d’euros)" -->
-du taux de l’impôt sur les sociétés
+<!-- tableau id=p106-t150 pages=106 -->
+- **Titre** : du taux de l’impôt sur les sociétés
+- **Unité** : (en milliards d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | Total* |
 | --- | --- | --- | --- | --- | --- |
@@ -2273,10 +2277,9 @@ du taux de l’impôt sur les sociétés
 | Trajectoire modifiée par le présent projet de loi | - 0,7 | - 4,7 | - 2,4 | - 2,1 | - 11,4 |
 | Part dans le total | 6 % | 41 % | 21 % | 18,5 % | 100 % |
 
-* : le total inclut également le coût de la baisse du taux d’impôt sur les sociétés en 2017 (0,3 milliard d’euros) et en 2018 (1,2 milliard d’euros).
+- **Note** : * : le total inclut également le coût de la baisse du taux d’impôt sur les sociétés en 2017 (0,3 milliard d’euros) et en 2018 (1,2 milliard d’euros).
+- **Source** : commission des finances du Sénat, à partir des réponses au questionnaire de votre rapporteur général.
 <!-- /tableau -->
-
-Source : commission des finances du Sénat, à partir des réponses au questionnaire de votre rapporteur général.
 
 ## 2. Le risque d’un renoncement de plus grande ampleur
 
@@ -2968,10 +2971,8 @@ Le sort des amendements examinés par la commission est retracé dans le tableau
 <!-- p. 147 -->
 <!-- entete-page: - 147 - -->
 
-## TABLEAU DES SORTS
-
 <!-- tableau id=p147-t139 pages=147-148 -->
-TABLEAU DES SORTS
+- **Titre** : TABLEAU DES SORTS
 
 | Projet de loi portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés | Projet de loi portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés | Projet de loi portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés | Projet de loi portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés |
 | --- | --- | --- | --- |
@@ -3003,7 +3004,7 @@ TABLEAU DES SORTS
 <!-- entete-page: - 148 - -->
 
 <!-- tableau id=p148-t358 pages=148 -->
-Article(s) additionnel(s) après Article 1er
+- **Titre** : Article(s) additionnel(s) après Article 1er
 
 | Auteur | N° | Objet | Sort de l’amendement |
 | --- | --- | --- | --- |
@@ -4052,7 +4053,7 @@ Pour l’assujettissement et la liquidation de la taxe prévue due au titre de l
 Amdts COM-22,
 
 <!-- tableau id=p184-t284 pages=184 -->
-COM-23
+- **Titre** : COM-23
 
 | IV. – L’option prévue à l’article 1693 quater B du | IV. – (Alinéa sans modification) | IV. – L’option prévue à l’article 1693 quater B du |
 | --- | --- | --- |

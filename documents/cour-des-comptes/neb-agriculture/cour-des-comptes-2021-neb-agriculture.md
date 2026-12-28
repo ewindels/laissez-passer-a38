@@ -215,10 +215,8 @@ Les crédits ouverts pour chaque programme de la mission ont évolué comme suit
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : évolution des crédits par programme (en M€)
-
 <!-- tableau id=p014-t187 pages=14 -->
-Tableau n° 1 : évolution des crédits par programme (en M€)
+- **Titre** : Tableau n° 1 : évolution des crédits par programme (en M€)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -231,9 +229,9 @@ Tableau n° 1 : évolution des crédits par programme (en M€)
 | › dont Titre 2 | 544 544 | 549 549 | 0,85% |
 | Total Mission | 2 995 2 942 | 3 025 3 039 | 1,01% 3,31% |
 | dont T2 | 861 861 | 885 885 | 2,73% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les nouvelles dépenses (145 M€) ont concerné notamment la compensation de l’exonération de cotisations sociales au profit des employeurs de la filière viticole (80 M€), le déploiement des moyens alloués à la sécurité sanitaire, du fait des nouvelles exigences sanitaires par le Royaume-Uni, la revalorisation des crédits portant sur la qualité sanitaire de l’alimentation (19 M€), la hausse de la provision pour aléas (15 M€) et de la politique de protection des animaux (7 M€)2.
 
@@ -404,18 +402,16 @@ Les principales évolutions infra-annuelles ont concerné le programme 149, dont
 <!-- p. 25 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 25 -->
 
-###### Tableau n° 2 : de la LFI à l’exécution par programme en 2021 (en M€)
-
 <!-- tableau id=p025-t207 pages=25 -->
-Tableau n° 2 : de la LFI à l’exécution par programme en 2021 (en M€)
+- **Titre** : Tableau n° 2 : de la LFI à l’exécution par programme en 2021 (en M€)
 
 | En M€ LFI LFR | Programme 149 AE CP 1 793 1 811 814,0 814,0 | Programme 206 AE CP 600 599 33,5 33,5 | Programme 215 AE CP 633 630 -12,4 -13,0 | Total mission AE CP 3 025 3 039 835,1 834,5 |
 | --- | --- | --- | --- | --- |
 | Autres mouvements de crédits Reports Virements Transferts Répartitions Annulations Fonds de concours et attributions de produits | 138,2 130,1 71,6 116,9 -0,1 -0,1 66,7 13,3 0 0 0 0 5,2 5,2 | 11,3 17 8,1 13,7 0 0 3,8 3,8 0 0 -0,3 -0,3 10,7 10,7 | 8,7 9,6 4,5 5,4 0,4 0,4 3,3 3,3 0 0 0 0 10,2 10,2 | 158,2 156,5 84,2 136,0 -0,1 -0,1 73,8 20,5 0 0 -0,3 -0,3 26,2 26,2 |
 | Total des crédits ouverts Réserve en fin de gestion ( e ) = (a) + (b) - (c) - (d) Gel initial ( a ) Surgels (b) Dégels en gestion ( c ) Annulation de crédits gelés ( d ) Crédits disponibles Crédits consommés | 2 750 2 760 0 0 58,2 59,6 0 0 58,2 59,6 0 0 2 750 2 760 2 366 2 383 | 655 660 0 12 13,5 13,4 0,0 0,0 13,5 1,7 0,0 0,0 655 648 612 608 | 639 636 0 0 7,6 6,9 0 0,0 2,7 2,7 5 4,1 639 636 605 609 | 4 045 4 056 0 12 79,4 79,9 0,0 0,0 74,5 64,0 4,8 4,1 4 045 4 045 3 583 3 600 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### A - Une mise sous tension du programme 149 par les aléas sanitaires et la crise de la Covid-19
 
@@ -566,10 +562,8 @@ Les autres dépenses de fonctionnement de la mission (325 M€) sont portées po
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 3 : dépenses de fonctionnement (en M€)
-
 <!-- tableau id=p034-t257 pages=34 -->
-Tableau n° 3 : dépenses de fonctionnement (en M€)
+- **Titre** : Tableau n° 3 : dépenses de fonctionnement (en M€)
 
 | Prog. | Exercice 2020 (CP) › LFI | Exercice 2020 (CP) › Exécution | Exercice 2021 (CP) › LFI | Exercice 2021 (CP) › Exécution | Evolution 2021 / 2020 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -577,9 +571,9 @@ Tableau n° 3 : dépenses de fonctionnement (en M€)
 | 206 | 170,7 | 161,1 | 164,2 | 180,9 | 12,3% |
 | 215 | 62,2 | 69,9 | 67,2 | 71,6 | 2,4% |
 | Mission | 894,7 | 777,7 | 890,2 | 847,0 | 8,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La hausse des dépenses de fonctionnement observée par rapport à l’année 2020, de presque 9 %, a résulté notamment de la gestion des maladies animales et végétales.
 
@@ -734,10 +728,8 @@ En sus des aides relevant de la mission « plan d’urgence », et de certaines 
 <!-- p. 43 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 43 -->
 
-###### Tableau n° 4 : crise COVID - Aides apportées aux filières agricoles en 2020 et 2021 (en M€)
-
 <!-- tableau id=p043-t217 pages=43 -->
-Tableau n° 4 : crise COVID - Aides apportées aux filières agricoles en 2020 et 2021 (en M€)
+- **Titre** : Tableau n° 4 : crise COVID - Aides apportées aux filières agricoles en 2020 et 2021 (en M€)
 
 | Dispositifs de soutien aux filières | Autorisations d'engagement 2020 à 2021 80,9 | Crédits de paiement en 2021 42 |
 | --- | --- | --- |
@@ -753,9 +745,9 @@ Tableau n° 4 : crise COVID - Aides apportées aux filières agricoles en 2020 e
 | Elevage | 20 | 20 |
 | Gibiers | 1,4 | 1,4 |
 | Total | 185 | 140 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MAA
+- **Source** : Cour des comptes d’après MAA
+<!-- /tableau -->
 
 En 2021, un soutien de 140 M€ en CP a été accordé aux filières suivantes :
 
@@ -780,10 +772,8 @@ La fiabilisation du paiement des aides communautaires à l’agriculture demeure
 
 Il y consacre depuis 2014 à la fois des moyens d’investissements importants pour renforcer les systèmes de paiement de l’ASP et actualiser le registre parcellaire graphique (RPG) et des moyens humains supplémentaires dédiés à la gestion des aides en directions départementales des territoires.
 
-###### Tableau n° 5 : moyens consacrés à la fiabilisation du dispositif de paiement des aides communautaires (en M€ et ETPT)
-
 <!-- tableau id=p044-t537 pages=44 -->
-Tableau n° 5 : moyens consacrés à la fiabilisation du dispositif de paiement des aides communautaires (en M€ et ETPT)
+- **Titre** : Tableau n° 5 : moyens consacrés à la fiabilisation du dispositif de paiement des aides communautaires (en M€ et ETPT)
 
 | Nature de dépense en M€ | 2018 | 2019 | 2020 | 2021 | Total depuis 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -792,9 +782,9 @@ Tableau n° 5 : moyens consacrés à la fiabilisation du dispositif de paiement 
 | masse salariale - M€ Effectifs | 7,4 | 7,0 | 2,1 | 2,1 | 62,8 |
 | supplémentaires ETPT programmés | 300 | 250 | 200 | 100 |  |
 | en DDT P215 ETPT exécutés | 285 | 268 | 76 | 73 |  |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 45 -->
@@ -833,10 +823,8 @@ Face aux dégâts provoqués par les épisodes de gel en avril 2021, les mesures
 <!-- p. 47 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 47 -->
 
-###### Tableau n° 6 : mesures prévisionnelles face au gel d’avril 2021, sur les exercices 2021 et 2022
-
 <!-- tableau id=p047-t208 pages=47 -->
-Tableau n° 6 : mesures prévisionnelles face au gel d’avril 2021, sur les exercices 2021 et 2022
+- **Titre** : Tableau n° 6 : mesures prévisionnelles face au gel d’avril 2021, sur les exercices 2021 et 2022
 
 |  | Mesures |  | Montants (en M€) |
 | --- | --- | --- | --- |
@@ -845,9 +833,9 @@ Tableau n° 6 : mesures prévisionnelles face au gel d’avril 2021, sur les exe
 | Indemnisation pertes producteurs |  |  | 500 |
 | Indemnisation pertes entreprises de l’aval |  |  | 150 |
 | Acquisition équipements de protection |  | 100 à 200 |  |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 Le FNGRA a été abondé à hauteur de 485 M€20. Ce niveau reste très supérieur aux exercices précédents (87 M€ en 2019 puis 150 M€ en 2020). En décembre, le dernier versement (340 M€) a été fait en partie par anticipation pour 2022, en sus d’un abondement supplémentaire estimé à environ 215 M€.
 
@@ -966,17 +954,15 @@ Le montant total des SCSP notifié aux opérateurs du programme, net de mise en 
 
 Le produit des taxes affectées aux opérateurs de la mission, détaillées en annexe 3, s’établit à 61,5 M€ (prévisionnel), en légère diminution de 1 M€ par rapport à 2020, mais en hausse de 5 M€ par rapport à 2019, pour un plafond fixé en LFI 2020 à 51,2 M€.
 
-###### Tableau n° 7 : Taxes affectées aux opérateurs de la mission
-
 <!-- tableau id=p054-t504 pages=54 -->
-Tableau n° 7 :  Taxes affectées aux opérateurs de la mission
+- **Titre** : Tableau n° 7 :  Taxes affectées aux opérateurs de la mission
 
 | En M€ | Exécution 2019 | Revers. Etat 2019 | Exécution 2020 | Revers. Etat 2020 | Plafond LFI 2021 | Exécution 2021 prev. |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taxes affectées | 56,4 | - | 62,5 | - | 51,2 | 61,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, MAA
+- **Source** : Cour des comptes, MAA
+<!-- /tableau -->
 
 Les taxes affectées à l’ANSES se sont maintenues au niveau de 2020, en retrait par rapport à 2019. Aux raisons structurelles de diminution du produit de ces taxes31 se sont ajoutées les conséquences d’une moindre activité due à la crise sanitaire et la suppression du produit de la taxe sur les déclarations et notifications de produit du tabac (- 1 M€ par rapport à 2020).
 
@@ -1183,26 +1169,22 @@ Enfin, le taux de couverture des projets alimentaires territoriaux (PAT) a de no
 
 66 COUR DES COMPTES
 
-### Annexe n° 2 : : suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p066-t213 pages=66 -->
-Annexe n° 2 :  : suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 :  : suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | (MAA et MCP) Solder l’apurement de la dette contractée par le MAA envers la CCMSA (recommandation réitérée). | La dette a régressé en 2021. Néanmoins, le contexte tendu de l’année n’a pas permis d’apporter l’apurement nécessaire. | La dette historique envers la CCMSA liée à la délégation de gestion de plusieurs dispositifs sociaux a finalement été allégée mais n’a pas été apurée. Il est donc proposé de maintenir la recommandation | Non mise en œuvre |
 | 2 | (MAA et MCP) Poursuivre l’évaluation des dépenses fiscales en donnant la priorité à celles arrivant à échéance et chiffrer les dépenses fiscales pour lesquelles seul un ordre de grandeur est disponible (recommandation réitérée). | Le MAA a précisé qu’aucune évaluation n’avait été réalisée en 2021. | Aucune évaluation de dépense fiscale n’a été réalisée en 2021. Les deux nouvelles DF introduites en LFI 2022 n’ont pas bénéficié d’une étude d’impact préalable. La justification de l’une d’entre elles, crédit d’impôt pour les exploitations à haute valeur environnementale, a été remise en cause par la DB et la DLF en conférence fiscale, les deux directions ayant émis un avis défavorable. En parallèle, en dépit de quelques améliorations en 2021, la connaissance des bénéficiaires et la qualité du chiffrage budgétaire sont encore insuffisants. La recommandation est enrichie de ces points. | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 67 -->
 
-### Annexe n° 3 : : taxes affectées relevant des politiques publiques financées par la mission – 2020 et 2021 (en M€)
-
 <!-- tableau id=p067-t228 pages=67 -->
-Annexe n° 3 :  : taxes affectées relevant des politiques publiques financées par la mission – 2020 et 2021 (en M€)
+- **Titre** : Annexe n° 3 :  : taxes affectées relevant des politiques publiques financées par la mission – 2020 et 2021 (en M€)
 
 | M€ › Opérateur | M€ › Taxes affectées | 2020 › Plafond | 2020 › Exécution | 2020 › Revers. Etat | 2021 › Plafond | 2021 › Prévision d’exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1224,10 +1206,8 @@ Annexe n° 3 :  : taxes affectées relevant des politiques publiques financées 
 
 ### Annexe n° 4 : : actions financées entre 2018 et
 
-### 2021 par la mission AAFAR dans le cadre du grand plan d’investissement (AE, CP en M€)
-
 <!-- tableau id=p068-t230 pages=68 -->
-2021 par la mission AAFAR dans le cadre du grand plan d’investissement (AE, CP en M€)
+- **Titre** : 2021 par la mission AAFAR dans le cadre du grand plan d’investissement (AE, CP en M€)
 
 | M€ › Action | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Exécution 2020 › AE | Exécution 2020 › CP | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,17 +1226,15 @@ Annexe n° 3 :  : taxes affectées relevant des politiques publiques financées 
 | Appel à manifestation d’intérêt – Secteur forestier | - | - | 1,9 | 0,5 | - | - |  |  |
 | Accélérateur de PME Forêt bois | - | - |  |  | - | - |  |  |
 | Total par année | 169,0 | 253,0 | 170,0 | 216,5 | 242,5 | 175,4 | 205,0 | 179,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 69 -->
 
-### Annexe n° 5 : Plan de relance portant sur la politique agricole (en LFI)
-
 <!-- tableau id=p069-t221 pages=69 -->
-Annexe n° 5 : Plan de relance portant sur la politique agricole (en LFI)
+- **Titre** : Annexe n° 5 : Plan de relance portant sur la politique agricole (en LFI)
 
 | Mesures |  | Montant (M€) |
 | --- | --- | --- |

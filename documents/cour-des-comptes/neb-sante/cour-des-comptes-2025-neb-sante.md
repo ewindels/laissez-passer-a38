@@ -216,10 +216,8 @@ Les crédits de paiement (CP)7 de la mission Santé ouverts en LFI 2025 s’él�
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : crédits budgétaires votés en LFI (en M€) – Mission Santé
-
 <!-- tableau id=p014-t136 pages=14 -->
-Tableau n° 1 : crédits budgétaires votés en LFI (en M€) – Mission Santé
+- **Titre** : Tableau n° 1 : crédits budgétaires votés en LFI (en M€) – Mission Santé
 
 |  | LFI 2024 | LFI 2025 |
 | --- | --- | --- |
@@ -248,9 +246,9 @@ Tableau n° 1 : crédits budgétaires votés en LFI (en M€) – Mission Santé
 | › Politique des produits de santé et de la qualité des pratiques et des soins | 4,4 | 4,2 |
 | › Modernisation de l'offre de soins | 58,3 | 62,5 |
 | Total mission Santé | 2 735 | 1 482 |
-<!-- /tableau -->
 
-Source : LFI 2024 et 2025, documents de répartition initiale des crédits des programmes 183, 204 et 379
+- **Source** : LFI 2024 et 2025, documents de répartition initiale des crédits des programmes 183, 204 et 379
+<!-- /tableau -->
 
 ###### 1 - Stabilité des crédits programmés pour l’AME et le FIVA (programme 183)
 
@@ -335,19 +333,17 @@ L’hypothèse centrale de la prévision repose sur un retour à la tendance de 
 
 La prévision de la dépense pour 2025 a été marquée par une indisponibilité des données de facturation de l’assurance maladie à partir de l’été 2024, du fait d’un incident technique au sein du système d’informations. Les données disponibles permettaient tout de même à la DSS en compte-rendu de gestion 1 et en compte rendu de gestion 2 de l’exercice 2024 d’avoir connaissance d’une hausse de la dépense en 2024, appelée à se poursuivre en 2025. Pour autant, le montant voté est resté stable par rapport à 2024, témoignant d’une absence de prise en compte des données de prévision alors disponibles..
 
-###### Tableau n° 2 : crédits prévus en PLF, votés en LFI, exécutés et réellement payés par l’assurance maladie entre 2023 et 2025 pour l’AME de droit commun
-
 <!-- tableau id=p019-t539 pages=19 -->
-Tableau n° 2 :  crédits prévus en PLF, votés en LFI, exécutés et réellement payés par l’assurance maladie entre 2023 et 2025 pour l’AME de droit commun
+- **Titre** : Tableau n° 2 :  crédits prévus en PLF, votés en LFI, exécutés et réellement payés par l’assurance maladie entre 2023 et 2025 pour l’AME de droit commun
 
 | En M€ | PLF | LFI | Exécutés | Dépense réelle de la CNAM |
 | --- | --- | --- | --- | --- |
 | 2023 | 1 141,0 | 1 141,0 | 1 076,0 | 1 096,0 |
 | 2024 | 1 137,3 | 1 137,3 | 1 087,8 | 1 255,5 |
 | 2025 | 1 248,6 | 1 137,3 | 1 137,7 | 1 351,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DSS
+- **Source** : Cour des comptes d’après DSS
+<!-- /tableau -->
 
 Cette insuffisante de crédits programmés par rapport à la dépense réelle est toutefois sans conséquence pour les bénéficiaires de l’AME. Leurs dépenses de santé sont en effet prises en charge par l’assurance maladie, qui est ensuite remboursée par le budget de l’Etat. Tout différentiel de remboursement crée donc une dette de de l’Etat vis-à-vis de la sécurité sociale.
 
@@ -383,10 +379,8 @@ La situation apparaît cependant contrastée selon les programmes. Ainsi, le pro
 
 La situation est différente s’agissant du programme 204, dont les crédits consommés sont supérieurs aux crédits autorisés en LFI 2025 (les crédits consommés représentant 127 % des crédits autorisés en LFI 2025) mais sont inférieurs aux crédits disponibles en cours d’exercice (89 % des crédits disponibles étant in fine consommés).
 
-###### Tableau n° 3 : crédits budgétaires autorisés en LFI, disponibles et consommés en cours d’exercice 2025 (M€)
-
 <!-- tableau id=p021-t264 pages=21 -->
-Tableau n° 3 : crédits budgétaires autorisés en LFI, disponibles et consommés en cours d’exercice 2025 (M€)
+- **Titre** : Tableau n° 3 : crédits budgétaires autorisés en LFI, disponibles et consommés en cours d’exercice 2025 (M€)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -397,9 +391,9 @@ Tableau n° 3 : crédits budgétaires autorisés en LFI, disponibles et consomm�
 | Crédits consommés | 1 216 | 1 216 | 208,5 | 267,3 | 54 | 54 | 1 478 | 1 537 |
 | Taux crédits consommés vs LFI 2025 | 100 % | 100 % | 95 % | 127 % | 100 % | 100 % | 99 % | 104 % |
 | Taux crédits consommés vs crédits disponibles | 100 % | 100 % | 93 % | 89 % | 100 % | 100 % | 99 % | 98 % |
-<!-- /tableau -->
 
-Source : Chorus ; LFI 2025
+- **Source** : Chorus ; LFI 2025
+<!-- /tableau -->
 
 #### B - Une mise en réserve conforme aux dispositions du PLF
 
@@ -412,10 +406,8 @@ Selon le CBCM, les éléments présentés par la DGS en compte-rendu de gestion 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 4 : gestion de la réserve du programme 204 en 2025 (en CP, en M€)
-
 <!-- tableau id=p022-t176 pages=22 -->
-Tableau n° 4 : gestion de la réserve du programme 204 en 2025 (en CP, en M€)
+- **Titre** : Tableau n° 4 : gestion de la réserve du programme 204 en 2025 (en CP, en M€)
 
 |  | Programme 204 |
 | --- | --- |
@@ -428,9 +420,9 @@ Tableau n° 4 : gestion de la réserve du programme 204 en 2025 (en CP, en M€)
 | › Dégels en gestion | 18 840 000 € |
 | ›› Annulations | 0 € |
 | › Réserve en fin de gestion | 0 € |
-<!-- /tableau -->
 
-Source : DGS/DGOS
+- **Source** : DGS/DGOS
+<!-- /tableau -->
 
 Le programme 379 a été exempté de la réserve de précaution et n’a été concerné ni par une mesure d’annulation, ni par un gel de crédits en 2025.
 
@@ -447,10 +439,8 @@ Sur ce total, la quasi-totalité des crédits correspondaient à des reports (3,
 <!-- p. 23 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
-###### Tableau n° 5 : report de crédits de fonds de concours sur l’exercice 2025
-
 <!-- tableau id=p023-t136 pages=23 -->
-Tableau n° 5 :  report de crédits de fonds de concours sur l’exercice 2025
+- **Titre** : Tableau n° 5 :  report de crédits de fonds de concours sur l’exercice 2025
 
 |  | Fonds de concours | AE | CP |
 | --- | --- | --- | --- |
@@ -458,9 +448,9 @@ Tableau n° 5 :  report de crédits de fonds de concours sur l’exercice 2025
 | › FdC 1-1-00587 | Financements européens pour les actions innovantes dans le domaine de la santé | 205 474 € | 266 969 € |
 | ›› FdC 1-2-00715 | Financements européens pour la modernisation de l'offre de soins | 235 032 € | 235 032 € |
 |  | Total reports fonds de concours | 3 209 336 € | 49 776 837 € |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 #### D - Une consommation de crédits hétérogène entre programmes
 
@@ -468,10 +458,8 @@ Source : CBCM
 
 Le programme 183 a été exécuté à hauteur de 100 % des crédits ouverts en LFI 2025, qui correspondent aux crédits ouverts.
 
-###### Tableau n° 6 : consommation des crédits d’AME en 2025
-
 <!-- tableau id=p023-t464 pages=23 -->
-Tableau n° 6 :  consommation des crédits d’AME en 2025
+- **Titre** : Tableau n° 6 :  consommation des crédits d’AME en 2025
 
 |  | Crédits | Montant |
 | --- | --- | --- |
@@ -486,9 +474,9 @@ Tableau n° 6 :  consommation des crédits d’AME en 2025
 | › FIVA |  | 7 560 000,00 € |
 | ›› Taux de consommation crédits LFI 2024 |  | 100 % |
 | › Taux de consommation crédits disponibles |  | 100 % |
-<!-- /tableau -->
 
-Source : Chorus.
+- **Source** : Chorus.
+<!-- /tableau -->
 
 Les crédits budgétaires consommés en fin d’exercice (1 208,74 M€) sur l’action AME sont légèrement supérieurs aux crédits autorisés en LFI 2025 (1 208,3 M€), par redéploiement de crédits du FIVA.
 
@@ -516,10 +504,8 @@ Le programme 204 a été exécuté à hauteur de 89 % des crédits disponibles e
 
 À la différence de l’exercice précédent, le programme n’a pas été concerné par des annulations de crédits.
 
-###### Tableau n° 7 : programme 204 : des crédits initiaux 2025 aux crédits consommés (en €)
-
 <!-- tableau id=p025-t563 pages=25-26 -->
-Tableau n° 7 :  programme 204 : des crédits initiaux 2025 aux crédits consommés (en €)
+- **Titre** : Tableau n° 7 :  programme 204 : des crédits initiaux 2025 aux crédits consommés (en €)
 
 | En € | Programme 204 › AE | Programme 204 › CP |
 | --- | --- | --- |
@@ -547,10 +533,8 @@ Source DGS/DGOS
 
 Le programme 379, exempté d’annulation de crédits et de mouvements de crédits en gestion, a été consommé à hauteur de 100 % des crédits disponibles.
 
-###### Tableau n° 8 : mouvements en cours de gestion du programme 379 (en M€)
-
 <!-- tableau id=p026-t414 pages=26 -->
-Tableau n° 8 : mouvements en cours de gestion du programme 379 (en M€)
+- **Titre** : Tableau n° 8 : mouvements en cours de gestion du programme 379 (en M€)
 
 | En € | Programme 379 › AE | Programme 379 › CP |
 | --- | --- | --- |
@@ -562,9 +546,9 @@ Tableau n° 8 : mouvements en cours de gestion du programme 379 (en M€)
 | Crédits disponibles | 227,5 | 227,5 |
 | LFG 2025 | 0 | 10 |
 | Crédits consommés | 227,5 | 227,5 |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 ### III - L’évolution de la dépense et de ses composantes
 
@@ -592,10 +576,8 @@ La progression de la dépense d’AME de droit commun de 2021 à 2024 s’expliq
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 9 : évolution des dépenses d’AME de droit commun facturées (en M€)
-
 <!-- tableau id=p028-t136 pages=28 -->
-Tableau n° 9 :  évolution des dépenses d’AME de droit commun facturées (en M€)
+- **Titre** : Tableau n° 9 :  évolution des dépenses d’AME de droit commun facturées (en M€)
 
 |  | 2023 | 2024 | 2025*** | Ecart 2023-2024 | Ecart 2024-2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -604,7 +586,7 @@ Tableau n° 9 :  évolution des dépenses d’AME de droit commun facturées (en
 | Produits de santé | 139 | 157 | 173 | 12,9 % | 10,2 % |
 | Total | 1 096,00 | 1 255,00 | 1 351,00 | 14,5 % | 7,6 % |
 
-* Hors actes et consultations externes (ACE). ** Y compris ACE. *** Les données 2025 correspondent à la dernière prévision communiquée le 12 février 2026 par la DSS Source : Cour des comptes, DSS, CNAM
+- **Note** : * Hors actes et consultations externes (ACE). ** Y compris ACE. *** Les données 2025 correspondent à la dernière prévision communiquée le 12 février 2026 par la DSS Source : Cour des comptes, DSS, CNAM
 <!-- /tableau -->
 
 Ces évolutions n’affectent pas substantiellement la part que représente chacune de ces composantes dans la dépense totale, qui reste stable, y compris par rapport à la période d’avant-pandémie : 61 % pour les prestations hospitalières, 13 % pour les produits de santé, et 26 % pour les autres soins de ville.
@@ -695,17 +677,15 @@ La situation apparaissait déjà critique en 2024. En complément de la dotation
 
 La structure de la dépense apparait peu favorable à la mise en œuvre d’économies, du fait de la rigidité liée à une masse salariale aux coûts croissants24, ainsi que de dépenses en matière d’évacuation sanitaire, qui sont difficilement maîtrisables25. Or, en l’absence de ressources propres, les dépenses de l’Agence de santé ont vocation à être couvertes par les crédits ouverts en loi de finance, sauf à voir s’accroître son déficit.
 
-###### Tableau n° 10 : dépenses exécutées par l’agence de santé de Wallis-et-Futuna
-
 <!-- tableau id=p032-t379 pages=32 -->
-Tableau n° 10 : dépenses exécutées par l’agence de santé de Wallis-et-Futuna
+- **Titre** : Tableau n° 10 : dépenses exécutées par l’agence de santé de Wallis-et-Futuna
 
 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 42,7 | 42,8 | 48,2 | 48,2 | 53,6 | 60,0 | 62,1 |
-<!-- /tableau -->
 
-Source : DGOS
+- **Source** : DGOS
+<!-- /tableau -->
 
 Les projets d’investissement de l’agence constituent aussi un facteur de risque en dépenses pour l’avenir. La programmation affinée des travaux de modernisation des infrastructures hospitalières a entraîné, en 2023, une révision très importante de l’estimation de leur coût, à 32,5 M€ pour Futuna et 82 M€ pour Wallis, soit un cumul des projets de près de 115 M€, équipements inclus (contre 45 M€ initialement prévus en 2021). La priorité a été donnée aux travaux de reconstruction de l’hôpital de Futuna. Le chantier doit s’étaler sur trois ans avec un besoin de financement prévisionnel désormais à hauteur de 34,6 M€.
 
@@ -766,10 +746,8 @@ Les dépenses fiscales, pour leur part, sont toutes classées comme neutres sur 
 
 Les dépenses exécutées au titre de l’AME sont en progression de 4,7 % en 2025 par rapport à 2024. C’est une augmentation plus importante que celle constatée en 2024 par rapport à 2023, mais qui trouve son origine dans le sous-dimensionnement des crédits programmés en 2024, aggravé par une annulation de crédits à hauteur de 5 % qui a porté sur l’AME de droit commun.
 
-###### Tableau n° 11 : évolution des dépenses d’intervention du programme 183 (en M€)
-
 <!-- tableau id=p037-t438 pages=37 -->
-Tableau n° 11 :  évolution des dépenses d’intervention du programme 183 (en M€)
+- **Titre** : Tableau n° 11 :  évolution des dépenses d’intervention du programme 183 (en M€)
 
 |  | 2021 › LFI | 2021 › Exécuté | 2022 › LFI | 2022 › Exécuté | 2023 › LFI | 2023 › Exécuté | 2024 › LFI | 2024 › Exécuté | 2025 › LFI | 2025 › Exécuté |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,9 +759,9 @@ Tableau n° 11 :  évolution des dépenses d’intervention du programme 183 (en
 | Dont FIVA | 8 | 7,7 | 8 | 7,7 | 8 | 7,5 | 8 | 7,6 | 8 | 7,56 |
 | Total AME | 1 056,9 | 994,3 | 1 079,0 | 1 014,3 | 1 212,0 | 1 146,0 | 1 208,3 | 1 159,2 | 1 208,3 | 1 208,75 |
 | Total | 1 064,9 | 1 002,0 | 1 087,0 | 1 022,0 | 1 220,0 | 1 153,5 | 1 216,3 | 1 166,8 | 1 216,3 | 1 216,3 |
-<!-- /tableau -->
 
-Source : DSS et CBCM. Les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis.
+- **Source** : DSS et CBCM. Les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis.
+<!-- /tableau -->
 
 En 2025, même en l’absence de gel de crédit, et ainsi que présenté supra, les dépenses effectives d’AME seront supérieures aux crédits autorisés en LFI 2025 dans des proportions importantes, pour la deuxième année consécutive.
 
@@ -800,19 +778,17 @@ Alors que la créance détenue par l’État à l’égard de l’Assurance mala
 
 Le montant de cette dette de l’État devrait s’établir autour de 399 M€ au 31 décembre 2025, en se fondant sur les prévisions disponibles communiquées par le ministère à la Cour des comptes à date de la rédaction du présent rapport29. Elle représente près de 35 % des montants votés en LFI 2025. La dette actuelle peut être décomposée entre 17,3 M€ au titre de l’exercice 2023 et 167,8 M€ au titre de l’exercice 2024, 214 M€ en 2025, illustrant une montée en puissance de la sous-budgétisation.
 
-###### Tableau n° 12 : évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
-
 <!-- tableau id=p038-t498 pages=38 -->
-Tableau n° 12 : évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
+- **Titre** : Tableau n° 12 : évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023** | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart dépenses d’AME/crédits consommés | 38,3 | -13,7 | -20,8 | -29 | -12,4 | 3,1 | 18,1 | 167,8 | 214 |
 | Apurement | 0 | 0 | 0 | 0 | 0 | 21 | 0 | 0 | NC |
 | Dette au 31/12 | 49,7 | 36,0 | 15,2 | -13,6 | -25,1 | -1 | 17,3 | 185,1 | 399* |
-<!-- /tableau -->
 
-Source : DSS (*) d’après les données disponibles en date du 14 février 2026
+- **Source** : DSS (*) d’après les données disponibles en date du 14 février 2026
+<!-- /tableau -->
 
 [^29]: 29 Éléments confirmés par la DSS en date du 12 février 2025. Les derniers éléments de facturation relatifs à l’année 2025, permettant de fixer précisément le montant de la dette ou de la créance de l’État pour l’AME, n’étaient pas connus de la DSS à date des échanges avec les rapporteurs de la Cour des comptes. L’état définitif des sommes restant dues par l’État au 31 décembre 2025, prévu à l’article LO. 111-10-1 du code de la sécurité sociale, n’a pu être transmis.
 
@@ -867,19 +843,17 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 mission Santé. Cette actualisation se fait dans un objectif de rééchelonnement de la chronique de reversement des recettes PNRR jusqu’en 2028, afin de tenir compte des décaissements effectifs réalisés entre la caisse des dépôts et consignations d’une part, et les établissements de santé et ceux du champ médico-social d’autre part, destinataires des crédits Ségur.
 
-###### Tableau n° 13 : nouvelle chronique des crédits versés et à verser à la sécurité sociale
-
 <!-- tableau id=p041-t203 pages=41 -->
-Tableau n° 13 : nouvelle chronique des crédits versés et à verser à la sécurité sociale
+- **Titre** : Tableau n° 13 : nouvelle chronique des crédits versés et à verser à la sécurité sociale
 
 |  | En M€ | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |  | 2027 |  | 2028 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Financement UE FRR |  | 5 118 | 7 400 | 12 700 | 5 966,5 | 2 855,5 | 3 417 | Fin de la FRR |  | Fin de la FRR |  | 36 457 |
 | Dotation initiale |  | 777,9 | 1 124,8 | 1 930,4 | 906,9 | 43,0 | 519,4 |  | 0,0 |  | 0,0 | 5 693,4 |
 | Dotation révisée en 2025 |  | 777,9 | 1 124,8 | 1 930,4 | 906,9 | 227,5 | 242,0 |  | 242,0 |  | 241,9 | 5 693,4 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 Si la nécessité de l’effort financier n’est pas remise en question, le choix de le faire porter par le programme 379 surprend. Il revient dans les faits à faire porter à la Sécurité sociale, par un accroissement de la dette de l’État à son égard, l’effort financier de ce dernier pour la mission Santé.
 
@@ -892,10 +866,8 @@ Les résultats des indicateurs de performance, publiés dans le PAP 2026, tradui
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 14 : indicateurs de la mission Santé
-
 <!-- tableau id=p042-t136 pages=42 -->
-Tableau n° 14 : indicateurs de la mission Santé
+- **Titre** : Tableau n° 14 : indicateurs de la mission Santé
 
 | Programme | Indicateur | 2022 | 2023 | 2024 | Cible 2025 | Réalisé 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -911,9 +883,9 @@ Tableau n° 14 : indicateurs de la mission Santé
 | 379 | Nombre cumulé d’établissements de santé soutenus dans leurs investissements du quotidien | Sans objet | 1 680 | Sans objet32 | Sans objet | Sans objet |
 | › 379 | Nombre cumulé de projets d’investissement dans la construction, la rénovation énergétique et la modernisation d’établissements de santé > 20 M€ | Sans objet | Sans objet | 10 | Sans objet | 35 |
 | 379 | Nombre cumulé de places construites ou rénovées en établissement d’hébergement pour personnes âgées33 | Sans objet | Sans objet | Sans objet | Sans objet | 20 500 |
-<!-- /tableau -->
 
-Source : PAP 2026
+- **Source** : PAP 2026
+<!-- /tableau -->
 
 Les résultats en matière de couverture vaccinale contre la grippe des 65 ans et plus sont toutefois préoccupants. En revanche, il est positif que la cible d’un indicateur (prévalence du tabagisme quotidien en population de 18 ans à 75 ans) soit fixée en 2025, contrairement à l’exercice précédent.
 
@@ -1022,7 +994,7 @@ En 2025, elles représentent 48,1 % des dépenses totales de la mission Santé, 
 0
 
 <!-- tableau id=p046-t441 pages=46 -->
-P. 183 P. 204 P. 379 Total
+- **Titre** : P. 183 P. 204 P. 379 Total
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1050,10 +1022,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SANTÉ
 
 En définitive, la recommandation formulée par la Cour et visant à procéder à la revue des dépenses fiscales de la mission Santé n’a pas été mise en œuvre.
 
-###### Tableau n° 15 : dépenses fiscales du programme 204 depuis 2015 (en M€)
-
 <!-- tableau id=p047-t209 pages=47 -->
-Tableau n° 15 : dépenses fiscales du programme 204 depuis 2015 (en M€)
+- **Titre** : Tableau n° 15 : dépenses fiscales du programme 204 depuis 2015 (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018* | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1070,19 +1040,17 @@ Tableau n° 15 : dépenses fiscales du programme 204 depuis 2015 (en M€)
 | Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses" - bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux (IR) |  | - | - | 18 | 18 | 27 | 30 | 30 | 39 | 41 | 41 |
 | Exonération des plus-values réalisées à l'occasion de la reconversion des débits de boissons (IR et IS) | 4 | 5 | - | - | - | - | - | - | - | - | - |
 | Total du programme 204 | 2 903 | 2 975 | 2 821 | 515 | 539 | 558 | 583 | 604 | 661 | 788 | 830 |
-<!-- /tableau -->
 
-Source : PAP Note : l’évaluation du coût du taux de 2,10 % de TVA applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins a été affectée par la hausse du taux intermédiaire de TVA de 7 % à 10 % en 2014, le taux intermédiaire étant utilisé comme norme fiscale de référence pour évaluer le coût de cette dépense fiscale. Ce tableau présente donc l’évaluation de cette dépense fiscale à taux de TVA intermédiaire constant. * Appliqué à compter de 2018, le taux de TVA de 2,10 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins n’est plus comptabilisé comme une dépense fiscale, ce qui constitue une modification du périmètre
+- **Source** : PAP Note : l’évaluation du coût du taux de 2,10 % de TVA applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins a été affectée par la hausse du taux intermédiaire de TVA de 7 % à 10 % en 2014, le taux intermédiaire étant utilisé comme norme fiscale de référence pour évaluer le coût de cette dépense fiscale. Ce tableau présente donc l’évaluation de cette dépense fiscale à taux de TVA intermédiaire constant. * Appliqué à compter de 2018, le taux de TVA de 2,10 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins n’est plus comptabilisé comme une dépense fiscale, ce qui constitue une modification du périmètre
+<!-- /tableau -->
 
 L’article 5 du projet de loi de finances pour 2026, qui portait « Diverses suppressions et rationalisations de dépenses fiscales », proposait la suppression de la plus importante dépense fiscale de la mission, i.e. celle relative aux indemnités journalières allouées aux personnes atteintes d’une affection comportement un traitement prolongé et une thérapeutique particulièrement coûteuse prévue à l’article 80 quinquies du code général des impôts. Sa proposition de suppression était justifiée au titre des dépenses fiscales dont le gouvernement évoquait une « justification ou [une] efficacité contestables »37. Cette disposition n’a finalement pas été adoptée au terme du débat parlementaire.
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 16 : dépenses fiscales du programme 183 depuis 2015 (en M€)
-
 <!-- tableau id=p048-t175 pages=48 -->
-Tableau n° 16 : dépenses fiscales du programme 183 depuis 2015 (en M€)
+- **Titre** : Tableau n° 16 : dépenses fiscales du programme 183 depuis 2015 (en M€)
 
 | 2015 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,9 +1058,9 @@ Tableau n° 16 : dépenses fiscales du programme 183 depuis 2015 (en M€)
 | Exonération des indemnités versées aux victimes de l'amiante | 10 | 9 | 8 | 7 | 7 | 5 | 6 | 7 | 7 | 8 | 9 |
 | Déduction de l'actif successoral des rentes ou indemnités versées ou dues en réparation de dommages corporels liés à un accident ou une maladie | nc | nc | nc | nc | nc | nc | nc | nc | nc | nc | nc |
 | Total du programme 183 | 385 | 384 | 390 | 422 | 472 | 487 | 460 | 472 | 501 | 529 | 542 |
-<!-- /tableau -->
 
-Source : PAP 2026
+- **Source** : PAP 2026
+<!-- /tableau -->
 
 ### II - Les opérateurs financés par le programme 204
 
@@ -1112,19 +1080,17 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SANTÉ
 
 49
 
-###### Tableau n° 17 : évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 (en M€)
-
 <!-- tableau id=p049-t149 pages=49 -->
-Tableau n° 17 : évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 (en M€)
+- **Titre** : Tableau n° 17 : évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 (en M€)
 
 | Opérateurs | Exécution 2019 | Exécution 2020 champ courant | Exécution 2020 champ constant | Exécution 2021 | Exécution 2022 | Exécution 2023 | Exécution 2024 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INCa | 41,1 | 41,1 | 39,8 | 39,1 | 31,3 | 38,3 | 32,2 | 30,6 |
 | ANSES | 14,3 | 14,3 | 21,5 | 24,0 | 24,0 | 22,4 | 26,9 | 24,6 |
 | Total | 55,4 | 55,4 | 61,3 | 63,1 | 55,3 | 60,7 | 59,1 | 55,2 |
-<!-- /tableau -->
 
-Source : DGS/DGOS ; CBCM
+- **Source** : DGS/DGOS ; CBCM
+<!-- /tableau -->
 
 #### B - Des dépenses de l’INCa qui se stabilisent
 
@@ -1134,18 +1100,16 @@ Le solde budgétaire était passé d’un déficit de 33,2 M€ en 2023 à 5,2 M
 
 Le compte financier 2025 de l’INCa n’était pas établi à la date de remise de la présente NEB.
 
-###### Tableau n° 18 : évolution des dépenses de l’INCa (en M€)
-
 <!-- tableau id=p049-t472 pages=49 -->
-Tableau n° 18 : évolution des dépenses de l’INCa (en M€)
+- **Titre** : Tableau n° 18 : évolution des dépenses de l’INCa (en M€)
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 202541 |
 | Dépenses exécutées | 88 | 88 | 85 | 94 | 109 | 120 | 147 | 128 | 130 |
-<!-- /tableau -->
 
-Source : DGS/DGOS. Arrondi à l’unité.
+- **Source** : DGS/DGOS. Arrondi à l’unité.
+<!-- /tableau -->
 
 #### C - Un effectif en voie de stabilisation
 
@@ -1160,18 +1124,16 @@ L’INCa a connu historiquement un taux de rotation élevé de ses personnels, q
 
 S’agissant des emplois hors plafond, si leur réalisation n’a pas non plus été complète, leur nombre s’est stabilisé. De plus, l’opérateur reste confronté à des difficultés de recrutement, en raison du manque d’attractivité des contrats à durée déterminée qu’il offre à des experts en situation de trouver aisément des contrats à durée indéterminée. La réalisation est ainsi de 23 ETPT sur les 30 prévus en 2024, contre 24 ETPT sur 30 prévus en 2023. Comme pour les emplois sous plafond, les données concernant l’exécution 2025 n’ont pu être communiquées à la Cour des comptes en temps utile par le ministère chargé de la santé.
 
-###### Tableau n° 19 : évolution des emplois réalisés de l’Inca (en ETPT)
-
 <!-- tableau id=p050-t292 pages=50 -->
-Tableau n° 19 : évolution des emplois réalisés de l’Inca (en ETPT)
+- **Titre** : Tableau n° 19 : évolution des emplois réalisés de l’Inca (en ETPT)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emplois sous plafond | 139 | 135 | 134 | 129 | 127 | 124 | 131 | Non communiqué |
 | Emplois hors plafond | 8 | 10,6 | 10 | 11 | 19 | 24 | 23 | Non communiqué |
-<!-- /tableau -->
 
-Source : DGOS/DGS
+- **Source** : DGOS/DGS
+<!-- /tableau -->
 
 <!-- p. 51 -->
 
@@ -1222,10 +1184,8 @@ La situation financière de la sécurité sociale : une amélioration temporaire
 
 <!-- p. 55 -->
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p055-t161 pages=55-56 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* Analyse de la Cour |
 | --- | --- | --- | --- |
@@ -1235,7 +1195,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 | 4 | (DSS, DGS) Revoir les indicateurs de performance de la mission Santé pour ne retenir que les plus pertinents au regard des dépenses budgétaires portées par la mission et couvrir le champ des actions nouvelles par des indicateurs adaptés (recommandation reformulée). | Bien que la recommandation de la Cour des comptes porte sur l’ensemble des indicateurs de la mission Santé, celle-ci concerne particulièrement les indicateurs de performance retenus pour le programme 379. Selon la Cour, aucun indicateur dans le PAP/RAP du programme ne couvre l’objectif de rattrapage du retard sur les standards techniques pour le numérique en santé inscrit dans la demande de financement de la France au titre du plan national de relance et de résilience (PNRR). Cette absence résulte d’un choix réalisé lors de la première élaboration des documents de performance en 2022, au moment de la création du programme 379. | Non mise en œuvre Aucun changement des indicateurs aux PLF 2023 et 2024. |
 | 5 | (DSS, DGS, DLF, DB) Procéder à la revue des dépenses fiscales rattachées à la mission Santé afin de pouvoir évaluer leur efficacité et étudier leur suppression ou leur évolution (recommandation réitérée). | Un programme d’évaluation des dépenses fiscales est prévu chaque année dans le cadre du PLF depuis 2023. Les dépenses fiscales de la mission Santé ne sont pas concernées par les évaluations prévues en 2023 et 2024. La DSS serait naturellement prête à participer à une telle évaluation si elle était mise en œuvre sur la mission Santé, afin d’y apporter sa connaissance et son expertise sur les politiques menées auxquelles ces dépenses sont rattachées. Ce type d’évaluation doit cependant nécessairement revêtir un caractère interministériel car seule l’administration fiscale dispose des données relatives au nombre de bénéficiaires ou à l’assiette des exonérations ou des taxes. | Non mise en œuvre Les travaux des conférences fiscales n’ont pas encore abouti à de nouvelles réévaluations publiques ni à des évolutions de nature législative sur les dépenses. |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1243,10 +1203,8 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 
 <!-- p. 57 -->
 
-##### Annexe n° 3 : montant des changements de périmètre de la mission (en CP, en M€) entre 2015 et 2025
-
 <!-- tableau id=p057-t161 pages=57 -->
-Annexe n° 3 :  montant des changements de périmètre de la mission (en CP, en M€) entre 2015 et 2025
+- **Titre** : Annexe n° 3 :  montant des changements de périmètre de la mission (en CP, en M€) entre 2015 et 2025
 
 |  | Principales mesures | Montant |
 | --- | --- | --- |
@@ -1261,6 +1219,6 @@ Annexe n° 3 :  montant des changements de périmètre de la mission (en CP, en 
 | 2023 | Création du programme 379 - Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la relance et la résilience européenne au titre du volet « Ségur investissement » du Plan national de relance et de résilience | \+1 930 |
 | 2024 | Ajout d’une action au programme 379 - Compensation de la perte de recettes de l’assurance maladie liée à la baisse du taux de cotisation due par les employeurs à la Caisse nationale de retraite des agents des collectivités locales. | \+ 342 |
 | 2025 | Non reconduction de l’action du programme 379 - Compensation de la perte de recettes de l’assurance maladie liée à la baisse du taux de cotisation due par les employeurs à la Caisse nationale de retraite des agents des collectivités locales. | 342 |
-<!-- /tableau -->
 
-Source : notes d’exécution budgétaire de 2015 à 2024 et PLF 2026. * La non reconduction de la dotation exceptionnelle de 45 M€ versée en 2021 au titre du plan d’investissement de l’agence de santé de Wallis et Futuna dans le cadre du Ségur de la santé a été considérée comme représentant une mesure de périmètre bien que le PLF 2022 ne l’identifie pas comme telle, contrairement au PLF 2021.
+- **Source** : notes d’exécution budgétaire de 2015 à 2024 et PLF 2026. * La non reconduction de la dotation exceptionnelle de 45 M€ versée en 2021 au titre du plan d’investissement de l’agence de santé de Wallis et Futuna dans le cadre du Ségur de la santé a été considérée comme représentant une mesure de périmètre bien que le PLF 2022 ne l’identifie pas comme telle, contrairement au PLF 2021.
+<!-- /tableau -->

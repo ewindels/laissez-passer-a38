@@ -59,10 +59,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # SOMMAIRE
 
-## LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p005-t190 pages=5 -->
-LA POLITIQUE TRANSVERSALE
+- **Titre** : LA POLITIQUE TRANSVERSALE
 
 |  |  |
 | --- | --- |
@@ -333,7 +331,7 @@ OBJECTIF DPT-3140 : Améliorer la qualité des services favorisant le développe
 ## INDICATEUR P114-11576-13120
 
 <!-- tableau id=p019-t419 pages=19 -->
-Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur (du point de vue du citoyen)
+- **Titre** : Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -368,7 +366,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 ## INDICATEUR P305-10832-17032
 
 <!-- tableau id=p020-t158 pages=20 -->
-Taux de satisfaction des acteurs économiques locaux sur l'action des services économiques (du point de vue du citoyen)
+- **Titre** : Taux de satisfaction des acteurs économiques locaux sur l'action des services économiques (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -398,7 +396,7 @@ Cet indicateur ayant été mis en place pour la première fois en PLF 2021, le t
 ## INDICATEUR P114-295-3690
 
 <!-- tableau id=p020-t470 pages=20 -->
-Taux de retour en fin de période de garantie (du point de vue du contribuable)
+- **Titre** : Taux de retour en fin de période de garantie (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -418,7 +416,7 @@ En 2022, le taux de retour devrait revenir proche de sa cible après une baisse 
 ## INDICATEUR P134-12187-14174
 
 <!-- tableau id=p020-t739 pages=20 -->
-Efficience du soutien public de Business France en matière d'internationalisation des entreprises (du point de vue du contribuable)
+- **Titre** : Efficience du soutien public de Business France en matière d'internationalisation des entreprises (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -458,7 +456,7 @@ Pour 2022, la cible n’a en revanche pas été révisée car la cible fixée da
 ## INDICATEUR P851-3221-3713
 
 <!-- tableau id=p022-t175 pages=22 -->
-Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature. (du point de vue du citoyen)
+- **Titre** : Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature. (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,7 +488,7 @@ La prévision actualisée pour 2021 (concernant les 8 protocoles signés en 2019
 ## INDICATEUR P185-12593-15007
 
 <!-- tableau id=p022-t665 pages=22 -->
-Accompagnement des acteurs économiques (du point de vue du citoyen)
+- **Titre** : Accompagnement des acteurs économiques (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,7 +549,7 @@ Pour les prévisions 2021 et 2022, nous pouvons estimer qu’avec un affaiblisse
 ## INDICATEUR P302-20130-17265
 
 <!-- tableau id=p024-t226 pages=24 -->
-Consolider l'accompagnement des entreprises (du point de vue de l'usager)
+- **Titre** : Consolider l'accompagnement des entreprises (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -571,7 +569,7 @@ L'amélioration significative du taux de satisfaction des opérateurs du commerc
 ## INDICATEUR P302-20130-17264
 
 <!-- tableau id=p024-t588 pages=24 -->
-Accompagner les entreprises en sécurisant leurs opérations douanières (du point de vue de l'usager)
+- **Titre** : Accompagner les entreprises en sécurisant leurs opérations douanières (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -624,10 +622,8 @@ Deux catégories de rescrits doivent être distinguées. La DGDDI délivre tout 
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-## P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
-
 <!-- tableau id=p027-t269 pages=27 -->
-P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
+- **Titre** : P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -694,10 +690,8 @@ En 2021, le budget de l’opérateur est de 466,1 M€, élaboré sur la base d�
 
 Expertise France, agence créée en 2015 pour rassembler au sein d’une même entité les opérateurs spécialisés dans la coopération technique, est placée sous la sous la double tutelle du ministère de l'Europe et des affaires étrangères et du ministère de l’Économie, des finances et de la relance. Afin de poursuivre l’effort de rationalisation du paysage de la coopération française, le gouvernement a décidé lors du CICID du 8 février 2018 de procéder à l’intégration d’Expertise France au sein du groupe Agence française de développement (AFD) élargi. Cette intégration devrait intervenir à horizon début 2022.
 
-## P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
-
 <!-- tableau id=p029-t501 pages=29 -->
-P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
+- **Titre** : P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -731,10 +725,8 @@ La sous-direction de la politique des visas participe à la détermination et à
 
 À l’étranger, en 2020, le traitement des visas a été assuré par 156 postes.
 
-## P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
-
 <!-- tableau id=p030-t403 pages=30 -->
-P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
+- **Titre** : P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -845,10 +837,8 @@ Il est prévu de décaisser 6 M€ de CP en 2022.
 <!-- p. 34 -->
 <!-- entete-page: 34 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- tableau id=p034-t152 pages=34 -->
-P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
+- **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -938,10 +928,8 @@ Pour 2022, la trajectoire de l’opérateur en matière de subventions est celle
 <!-- p. 37 -->
 <!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 37 -->
 
-## P305 STRATÉGIES ÉCONOMIQUES
-
 <!-- tableau id=p037-t152 pages=37 -->
-P305 STRATÉGIES ÉCONOMIQUES
+- **Titre** : P305 STRATÉGIES ÉCONOMIQUES
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -995,10 +983,8 @@ Depuis le 1er janvier 2019, les dépenses courantes, les dépenses de déplaceme
 
 Les crédits maintenus sur l’action 2 du programme 305 couvrent principalement les dépenses gérées par l’administration centrale de la DG Trésor : frais de changement de résidence des agents, dépenses informatiques, paiement de prestations de la Banque de France, prise en charge de la couverture sociale des Volontaires internationaux en administration (VIA) et dépenses de formation spécifiques aux agents des services économiques.
 
-## P114 APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
-
 <!-- tableau id=p038-t490 pages=38 -->
-P114 APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
+- **Titre** : P114 APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1038,10 +1024,8 @@ L’augmentation des crédits depuis 2021 prend en compte les évolutions suivan
 
 - Par ailleurs, depuis 2021, les crédits budgétaires consacrés à cet outil sont renforcés pour les projets de transition écologique, ainsi que pour les plus petites sociétés à travers la création d’une variante ciblée sur les PME les plus petites, assortie d’une obligation de prestations de préparation et de conseil à l’international, assurées par la Team France Export ou par des acteurs privés.
 
-## P851 PRÊTS DU TRÉSOR À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
-
 <!-- tableau id=p039-t708 pages=39 -->
-P851 PRÊTS DU TRÉSOR À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
+- **Titre** : P851 PRÊTS DU TRÉSOR À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1102,10 +1086,8 @@ Les décisions de financement sont prises par les ministres chargés de l’éco
 
 Ces accords intergouvernementaux sont mis en œuvre par la direction des activités institutionnelles de Natixis, agissant au nom et pour le compte de l’État français, dans le cadre d’une convention avec l’emprunteur.
 
-## P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
-
 <!-- tableau id=p041-t466 pages=41 -->
-P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
+- **Titre** : P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1150,10 +1132,8 @@ Enfin, la DGDDI continuera de jouer un rôle clé dans le suivi des résultats d
 <!-- p. 43 -->
 <!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 43 -->
 
-## P219 SPORT
-
 <!-- tableau id=p043-t152 pages=43 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1185,10 +1165,8 @@ Une dotation de 0,23 M€ en AE et en CP en PLF 2022 permettra de financer la r
 <!-- p. 44 -->
 <!-- entete-page: 44 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
 <!-- tableau id=p044-t152 pages=44 -->
-P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
+- **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1228,10 +1206,8 @@ Ce programme s’appuie sur plusieurs services ou organismes liés à la DGCL. L
 
 La coopération au niveau régional fait l’objet d’une convention pluriannuelle avec chaque région. L’agence s’appuie sur un réseau de partenaires territoriaux parmi lesquels figurent notamment les agences régionales de développement, afin de proposer une chaîne de compétences aux investisseurs.
 
-## P146 ÉQUIPEMENT DES FORCES
-
 <!-- tableau id=p045-t374 pages=45 -->
-P146 ÉQUIPEMENT DES FORCES
+- **Titre** : P146 ÉQUIPEMENT DES FORCES
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

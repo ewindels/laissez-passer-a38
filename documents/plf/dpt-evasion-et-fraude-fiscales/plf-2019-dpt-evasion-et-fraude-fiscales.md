@@ -202,7 +202,7 @@ Programme 156 : Gestion fiscale et financière de l'État et du secteur public l
 #### INDICATEUR 1.1 Efficacité de la lutte contre la fraude fiscale  [Programme 156]
 
 <!-- tableau id=p013-t433 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -289,7 +289,7 @@ Programme 302 : Facilitation et sécurisation des échanges
 #### INDICATEUR 2.1 Efficacité des contrôles douaniers et fiscaux  [Programme 302]
 
 <!-- tableau id=p015-t406 pages=15 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -339,10 +339,8 @@ S’agissant du «taux de contrôle positif en matière de dédouanement», la c
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL (156)
-
 <!-- tableau id=p017-t278 pages=17 -->
-GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL (156)
+- **Titre** : GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL (156)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -376,10 +374,8 @@ La lutte contre l’évasion et la fraude fiscales est au cœur des priorités d
 
 Les moyens et objectifs du programme permettent ainsi à la mission de contrôle fiscal de contribuer pleinement à la politique transversale de lutte contre l'évasion et la fraude fiscales du gouvernement.
 
-### FACILITATION ET SÉCURISATION DES ÉCHANGES (302)
-
 <!-- tableau id=p018-t442 pages=18 -->
-FACILITATION ET SÉCURISATION DES ÉCHANGES (302)
+- **Titre** : FACILITATION ET SÉCURISATION DES ÉCHANGES (302)
 
 |  | Exécution 2017 | Exécution 2017 | LFI 2018 | LFI 2018 | PLF 2019 | PLF 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -558,7 +554,7 @@ Le montant global des sommes recouvrées est en baisse en 2017, compte tenu de l
 - Les résultats en matière de contrôle des prix de transfert restent soutenus
 
 <!-- tableau id=p026-t686 pages=26 -->
-Les transactions intra-groupe constituent l’un des principaux moyens utilisés pour délocaliser la matière imposable. A ce titre, le contrôle des prix de transfert reste un enjeu majeur pour la DGFiP.
+- **Titre** : Les transactions intra-groupe constituent l’un des principaux moyens utilisés pour délocaliser la matière imposable. A ce titre, le contrôle des prix de transfert reste un enjeu majeur pour la DGFiP.
 
 |  | 2015 | 2016 | 2017 | Variation 2016/2017 |
 | --- | --- | --- | --- | --- |
@@ -574,7 +570,7 @@ Indépendamment des rectifications notifiées sur le fondement de l’article 57
 - Pour sécuriser leurs prix de transfert, les entreprises peuvent solliciter la procédure de l’accord préalable en matière de prix de transfert (APP)
 
 <!-- tableau id=p027-t239 pages=27 -->
-2015 2016 2017
+- **Titre** : 2015 2016 2017
 
 |  |
 | --- |
@@ -645,7 +641,7 @@ En 2017, ce dispositif a été appliqué à 24 reprises pour un montant de recti
 ### Le contrôle des fautes les plus graves
 
 <!-- tableau id=p029-t219 pages=29 -->
-La part des contrôles sur place répressifs, de 29,9 % affiche une légère baisse entre 2016 et 2017 mais le montant des droits et pénalités relatifs à ces contrôles atteint la somme de 6,45 Mds €.
+- **Titre** : La part des contrôles sur place répressifs, de 29,9 % affiche une légère baisse entre 2016 et 2017 mais le montant des droits et pénalités relatifs à ces contrôles atteint la somme de 6,45 Mds €.
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | Evolution 2010/2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,7 +660,7 @@ La commission des infractions fiscales a examiné, au cours de l’année 2017, 
 ### Répartition par nature d’infractions
 
 <!-- tableau id=p029-t620 pages=29 -->
-Suivant leur nature, les infractions ayant motivé en 2017 l’engagement de poursuites correctionnelles se répartissent comme suit :
+- **Titre** : Suivant leur nature, les infractions ayant motivé en 2017 l’engagement de poursuites correctionnelles se répartissent comme suit :
 
 | Nature des infractions | Nombre | Pourcentage |
 | --- | --- | --- |
@@ -680,8 +676,9 @@ Suivant leur nature, les infractions ayant motivé en 2017 l’engagement de pou
 
 ### Répartition par catégorie socioprofessionnelle
 
-<!-- tableau id=p030-t170 pages=30 unite="(montants en M€)" -->
-Les plaintes autorisées par la commission des infractions fiscales en 2017 sont réparties de la manière suivante :
+<!-- tableau id=p030-t170 pages=30 -->
+- **Titre** : Les plaintes autorisées par la commission des infractions fiscales en 2017 sont réparties de la manière suivante :
+- **Unité** : (montants en M€)
 
 | Catégorie socioprofessionnelle | Nombre de plaintes | Pourcentage | Droits fraudés › Montants | Droits fraudés › Montants moyens |
 | --- | --- | --- | --- | --- |
@@ -694,13 +691,14 @@ Les plaintes autorisées par la commission des infractions fiscales en 2017 sont
 | Dirigeants de sociétés salariés | 202* | 21,40 | 91,9** | 0,45 |
 | Totaux | 944 | 100,00 | 377 | 0,40 |
 
-* Les plaintes autorisées en vue d’une saisine de la Brigade nationale de répression de la délinquance fiscale sont recensées sous la rubrique « Dirigeants de sociétés et salariés ». ** Le montant total des droits fraudés ne tient pas compte, compte tenu des caractéristiques de cette procédure, des plaintes autorisées en vue de la saisine de la Brigade nationale de répression de la délinquance fiscale.
+- **Note** : * Les plaintes autorisées en vue d’une saisine de la Brigade nationale de répression de la délinquance fiscale sont recensées sous la rubrique « Dirigeants de sociétés et salariés ». ** Le montant total des droits fraudés ne tient pas compte, compte tenu des caractéristiques de cette procédure, des plaintes autorisées en vue de la saisine de la Brigade nationale de répression de la délinquance fiscale.
 <!-- /tableau -->
 
 ### les plaintes pour escroquerie fiscale
 
-<!-- tableau id=p030-t426 pages=30 unite="(montants en M€)" -->
-Le nombre de plaintes pour escroquerie fiscale déposées depuis 2010 et le total des montants des droits en jeu sont présentés dans le tableau ci-après :
+<!-- tableau id=p030-t426 pages=30 -->
+- **Titre** : Le nombre de plaintes pour escroquerie fiscale déposées depuis 2010 et le total des montants des droits en jeu sont présentés dans le tableau ci-après :
+- **Unité** : (montants en M€)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015* | 2016* | 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -711,10 +709,8 @@ Le nombre de plaintes pour escroquerie fiscale déposées depuis 2010 et le tota
 
 (*) Depuis 2015, la judiciarisation de la fraude dite « carrousels TVA » qui relève de l'escroquerie est opérée en amont au moyen d'un signalement au procureur de la République sur le fondement de l'article 40 du code de procédure pénale. En 2017, 35 signalements ont ainsi été effectués (contre 21 en 2016 et 19 en 2015). Ces signalements sont intégrés dans le nombre de plaintes pour escroquerie mais pas dans les éléments financiers, la quantification des enjeux reposant alors sur les investigations judiciaires.
 
-### Les procédures d'opposition à fonctions
-
 <!-- tableau id=p030-t573 pages=30 -->
-Les procédures d'opposition à fonctions
+- **Titre** : Les procédures d'opposition à fonctions
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1490,7 +1486,7 @@ Au titre de l'année 2017, les BIR ont réalisé 125 contrôles ayant abouti à 
 Même si la fraude n'est pas encore avérée, les sociétés présentant des niveaux risques majeurs font immédiatement l'objet de demandes de suspension du numéro de TVA intracommunautaire. Il s'agit le plus souvent de sociétés défaillantes ou cessées et, depuis 2016, de sociétés du BTP défaillantes.
 
 <!-- tableau id=p052-t669 pages=52 -->
-Les suspensions de numéros de TVA ont fortement augmenté ces dernières années :
+- **Titre** : Les suspensions de numéros de TVA ont fortement augmenté ces dernières années :
 
 | Année | Nombre de suspensions |
 | --- | --- |
@@ -1598,7 +1594,7 @@ A ces contrôles peut s'ajouter l'exercice de la procédure de visite et de sais
 Les visites peuvent se dérouler en tous lieux, même privés, où les pièces et documents se rapportant aux agissements frauduleux sont susceptibles d'être détenus.
 
 <!-- tableau id=p055-t509 pages=55 -->
-Enfin, les agents peuvent également prendre copie de données informatiques présentes sur des serveurs distants.
+- **Titre** : Enfin, les agents peuvent également prendre copie de données informatiques présentes sur des serveurs distants.
 
 |  | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |

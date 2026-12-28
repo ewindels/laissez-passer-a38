@@ -118,7 +118,6 @@ BILAN
 
 <!-- p. 8 -->
 <!-- entete-page: ’est l’hiver et je pense à ceux qui, cette année, n’auront CHIFFRES CLÉS -->
-<!-- pied-page: Chronique d’hiver 5 -->
 
 C
 
@@ -175,7 +174,6 @@ Pour recruter et attirer de nouveaux talents, l’Anah a travaillé sa marque em
 
 <!-- p. 10 -->
 <!-- entete-page: Outiller l’interne et le réseau La formation en interne est tout à la fois un levier d’attractivité -->
-<!-- pied-page: Chronique d’hiver 7 -->
 
 et d’agilité : elle permet d’envisager des recrutements plus ouverts, et participe plus globalement à la création d’un socle commun de compétences au siège et dans le réseau. En 2023, l’Anah a notamment été amenée à enrichir sa plateforme web de formations pour offrir un outil robuste à destination d’un public élargi : les agents du siège mais aussi les membres du réseau territorial, les conseillers France Rénov’, et bientôt les 7 000 agents France services.
 
@@ -214,7 +212,6 @@ L’idée est de rééquilibrer les objectifs entre rénovations d’ampleur et 
 
 <!-- p. 12 -->
 <!-- entete-page: L’accompagnateur permet ainsi d’aller plus loin -->
-<!-- pied-page: Chronique d’hiver 9 -->
 
 que la mission d’information-conseil : il apporte de la réassurance aux ménages et des conseils techniques – Par où commencer ? Comment s’y prendre ?, c’est absolument crucial. Rénover une maison, on fait cela une fois ou deux dans sa vie, il y a l’isolation, la ventilation, le chauffage, les fenêtres à changer, cela peut faire peur. L’accompagnement, c’est de l’assistance à maîtrise d’ouvrage proposée aux ménages. Cela permet également de structurer les filières pour être au rendez-vous des objectifs fixés à l’Agence.
 
@@ -259,7 +256,6 @@ Thierry Repentin, Président de l’Anah
 
 <!-- p. 14 -->
 <!-- entete-page: ACTUALITÉS -->
-<!-- pied-page: Chronique d’hiver 11 -->
 
 Un budget en hausse en 2023
 
@@ -328,7 +324,6 @@ BILAN
 
 <!-- p. 20 -->
 <!-- entete-page: e soleil était haut, les bergers et leurs brebis déjà partis CHIFFRES CLÉS -->
-<!-- pied-page: Chronique de printemps 15 -->
 
 L
 
@@ -377,7 +372,6 @@ Une trentaine de newsletters envoyées
 
 <!-- p. 22 -->
 <!-- entete-page: Accompagner la montée L’accomplissement des objectifs fixés par le gouvernement -->
-<!-- pied-page: Chronique de printemps -->
 
 en compétences de l’écosystème
 
@@ -420,7 +414,6 @@ Absolument ! Il suffit de quelques chiffres pour mesurer à quel point l’enjeu
 
 <!-- p. 24 -->
 <!-- entete-page: Le problème, c’est que la dépendance est un sujet -->
-<!-- pied-page: Chronique de printemps 19 -->
 
 qui fait peur et que l’image de l’appartement adapté est un repoussoir. Mais l’adaptation peut être à la fois fonctionnelle et esthétique, il faut rendre désirables ces travaux ! Les aides sont adaptées et permettent de transformer plusieurs pièces avec soin.
 
@@ -440,7 +433,6 @@ Le dispositif est ouvert aux locataires, c’est une première. Il est aussi cum
 
 <!-- p. 25 -->
 <!-- entete-page: 20 -->
-<!-- pied-page: de presse PIC 2023 -->
 
 BILAN
 
@@ -470,7 +462,6 @@ Consultez le dossier
 
 <!-- p. 26 -->
 <!-- entete-page: PERSPECTIVES EN CHIFFRES -->
-<!-- pied-page: Chronique de printemps -->
 
 Action cœur de ville (ACV)
 
@@ -530,7 +521,6 @@ Zéro logement vacant »
 
 <!-- p. 29 -->
 <!-- entete-page: Rapport d’activité 2023 -->
-<!-- pied-page: 7 -->
 
 3 CHRONIQUE d’été 3 CHRONIQUE d’été
 
@@ -554,7 +544,6 @@ BILAN
 
 <!-- p. 32 -->
 <!-- entete-page: oici l’été venu. On pourrait se croire déjà en vacances, LES ÉTAPES -->
-<!-- pied-page: Chronique d’été 25 -->
 
 V
 
@@ -605,7 +594,6 @@ en inter-direction
 
 <!-- p. 34 -->
 <!-- entete-page: Former les instructeurs Faire redescendre les éléments de doctrine tout le long -->
-<!-- pied-page: Chronique d’été 27 -->
 
 de la chaîne d’instruction a été essentiel pour garantir la mise en œuvre opérationnelle de la réforme, avec un enjeu (nombre d’instructeurs à former dans un temps très court), mais aussi la question de la sécurité (points de contrôle des dossiers de demande d’aides). Un plan de formation a par conséquent été déployé au dernier trimestre afin d’accompagner les instructeurs de tous les territoires aux nouvelles règles en vigueur à partir du 1er janvier 2024.
 
@@ -657,7 +645,6 @@ Comme pour tout dispositif d’aide publique, les aides à la rénovation énerg
 
 <!-- p. 36 -->
 <!-- entete-page: En 2023, l’Anah a lancé une campagne de sensibilisation des ménages rappelant les bons réflexes à adopter. -->
-<!-- pied-page: Chronique d’été 29 -->
 
 Quels sont les messages clés ?
 
@@ -705,7 +692,6 @@ Augmentation du plafond de travaux de 15 000 € à 25 000 € / log
 Augmentation de la prime pour les ménages modestes et très modestes de 1 500 € à 3 000 €
 
 <!-- p. 38 -->
-<!-- pied-page: Chronique d’été 31 -->
 
 Renforcer le maillage France Rénov’ sur le territoire
 
@@ -757,7 +743,6 @@ Les chiffres France Rénov’
 
 <!-- p. 41 -->
 <!-- entete-page: Rapport d’activité 2023 -->
-<!-- pied-page: 7 -->
 
 4 CHRONIQUE d’automne 4 CHRONIQUE d’automne
 
@@ -781,7 +766,6 @@ BILAN
 
 <!-- p. 44 -->
 <!-- entete-page: e hâte le pas pour rejoindre le Grand Palais de Lille. CHIFFRES CLÉS -->
-<!-- pied-page: Chronique d’automne -->
 
 J
 
@@ -838,7 +822,6 @@ en plus ambitieux est aussi un puissant levier de cohésion. En interne, l’ado
 
 <!-- p. 46 -->
 <!-- entete-page: Fédérer un collectif autour Face à un collectif qui croît et se diversifie, la communication -->
-<!-- pied-page: Chronique d’automne 37 -->
 
 de valeurs partagées
 
@@ -923,7 +906,6 @@ C’est un très beau partenariat, il nous permet d’aller chercher les usagers
 
 <!-- p. 48 -->
 <!-- entete-page: Ce partenariat était inscrit dans la loi Climat et résilience -->
-<!-- pied-page: Chronique d’automne 39 -->
 
 de 2021, il découle d’une vraie logique, d’une vraie raison d’être. Il renforce notre proximité territoriale en nous apportant un maillage plus fin
 
@@ -967,7 +949,6 @@ Thierry Repentin, Président de l’Anah
 [^500]: 500 personnes se sont rassemblées durant 2 jours pour participer à des plénières, des tables rondes, des ateliers sur la rénovation de l’habitat privé. À cette occasion, l’Agence a conçu une exposition photos inédite pour célébrer la richesse de son réseau et la diversité des métiers de la rénovation de l’habitat privé.
 
 <!-- p. 50 -->
-<!-- pied-page: Chronique d’automne -->
 
 Le bon réflexe, c’est France Rénov’
 
@@ -1088,7 +1069,6 @@ SUPPLÉANTE Adjointe à la cheffe du bureau de l’écologie, du logement, du d�
 
 <!-- p. 54 -->
 <!-- entete-page: Représentantes de l’Agence nationale pour la rénovation urbaine (Anru) Représentants des présidents de conseils départementaux – Mme Anne-Sophie PERRISSIN-FABERT SUPPLÉANTE -->
-<!-- pied-page: groupe -->
 
 - Mme Anne-Claire MIALOT
 
@@ -1242,7 +1222,6 @@ p. 54
 p. 64
 
 <!-- p. 57 -->
-<!-- pied-page: 48 -->
 
 1 Bilan de la consommation des aides de l’ Agence 1 Bilan de la consommation des aides de l’ Agence
 
@@ -1266,7 +1245,6 @@ Ces aides ont permis de créer ou de préserver 88 860 emplois.
 
 <!-- p. 58 -->
 <!-- entete-page: Consultez la brochure -->
-<!-- pied-page: RAPPORT DE GESTION 49 -->
 
 des chiffres clés 2023
 
@@ -1283,7 +1261,6 @@ logements ont été rénovés grâce à ces aides :
 - 99 logements pour des travaux d’office réalisés par les collectivités territoriales 99 logements pour des travaux d’office réalisés par les collectivités territoriales
 
 <!-- p. 59 -->
-<!-- pied-page: 50 -->
 
 2 Les bénéficiaires : répartition des aides 2 Les bénéficiaires : répartition des aides
 
@@ -1309,7 +1286,6 @@ quel que soit leur statut (copropriété en difficulté, fragile et saine) : on 
 
 <!-- p. 60 -->
 <!-- entete-page: TABLEAU 1 Les propriétaires occupants -->
-<!-- pied-page: RAPPORT DE GESTION 51 -->
 
 <!-- tableau id=p060-t041 pages=60 -->
 | TOTAL | 2023 | Nombre de logements aidés 548 648 | Montant des aides en M € 2 474 | Aide moyenne par logement en € 4 510 |
@@ -1351,11 +1327,10 @@ TABLEAU 3 Aides aux travaux en copropriété par typologie de copropriétés aid
 | Copropriétés de droit commun | 2023 | 852 | 0,06 | 72 |
 | pour l’accessibilité | 2022 | 499 | 0,1 | 189 |
 
-* Concernent des travaux uniquement liés à la rénovation énergétique ** Concernent des travaux liés au redressement de la copropriété qui peuvent inclure des travaux de rénovation énergétique et d’accessibilité.
+- **Note** : * Concernent des travaux uniquement liés à la rénovation énergétique ** Concernent des travaux liés au redressement de la copropriété qui peuvent inclure des travaux de rénovation énergétique et d’accessibilité.
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- pied-page: 52 -->
 
 <!-- tableau id=p061-t036 pages=61 -->
 | TABLEAU 4 Les structures d’hébergement | BILAN |  | Montant des aides en € | Montant des travaux éligibles en € | Nombre de places améliorées | Nombre de structures financées |
@@ -1365,7 +1340,7 @@ TABLEAU 3 Aides aux travaux en copropriété par typologie de copropriétés aid
 <!-- /tableau -->
 
 <!-- tableau id=p061-t265 pages=61 -->
-TABLEAU 5 Les collectivités et opérateurs menant des opérations de RHI-THIRORI
+- **Titre** : TABLEAU 5 Les collectivités et opérateurs menant des opérations de RHI-THIRORI
 
 |  | Nombre de réunions de la Commission nationale de lutte contre l’habitat indigne (CNLHI) | Demandes de vérifications de l’éligibilité | Demandes de subventions des études de calibrage | Demandes de subventions du relogement et d’accompagnement social | Demandes de subventions du déficit | Montant total de subventions engagées en M € |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1375,7 +1350,6 @@ TABLEAU 5 Les collectivités et opérateurs menant des opérations de RHI-THIROR
 
 <!-- p. 62 -->
 <!-- entete-page: Les structures d’hébergement VOIR TABLEAU 4 -->
-<!-- pied-page: RAPPORT DE GESTION 53 -->
 
 En 2023, l’Anah a augmenté son enveloppe d’autorisations d’engagements à hauteur de 10 M €. 9,8 M € ont pu être affectés (contre 4,9 M € en 2022) à 24 structures (contre 19 en 2022), pour rénover 861 places (contre 494 en 2022). Le coût moyen de subvention par place est de 11 469 € (contre 10 131 € en 2022),
 
@@ -1398,7 +1372,6 @@ Ainsi, 23,2 M € ont été engagés soit 97,22 %. La mobilisation des collectiv
 La simplification du fonctionnement de l’instruction des dossiers RHI-THIRORI permet, par ailleurs, sa fluidification et ainsi une accélération dans le déroulement d’une opération. Enfin, autre aspect de cette mobilisation amplifiée, il sera également possible, à partir de 2024, d’agir dans le cadre d’une opération d’aménagement.
 
 <!-- p. 63 -->
-<!-- pied-page: 54 -->
 
 3 Les priorités d’action pour l’amélioration du parc privé 3 Les priorités d’action pour l’amélioration du parc privé
 
@@ -1422,7 +1395,6 @@ Enfin, il convient de noter la hausse des financements aux rénovations d’ampl
 
 <!-- p. 64 -->
 <!-- entete-page: TABLEAU 1 -->
-<!-- pied-page: RAPPORT DE GESTION 55 -->
 
 <!-- tableau id=p064-t032 pages=64 -->
 | Profil des propriétaires Propriétaires occupants | 2023 2022 | Nombre de logements aidés 1 369 1 721 | Montant des aides en M € 35,7 44,9 | Aide moyenne par logement en € 26 084 26 117 |
@@ -1494,7 +1466,6 @@ TABLEAU 3 Les rénovations globales
 
 <!-- p. 65 -->
 <!-- entete-page: TABLEAU 4 -->
-<!-- pied-page: 56 -->
 
 <!-- tableau id=p065-t034 pages=65 -->
 | BRégioInLs AN Auvergne-Rhône-Alpes | 2023 2022 | Nombre de logements aidés 59 575 72 964 |
@@ -1558,7 +1529,6 @@ TABLEAU 6 L’adaptation des logements à la perte d’autonomie
 
 <!-- p. 66 -->
 <!-- entete-page: Le développement d’un parc à loyer maîtrisé à vocation sociale VOIR TABLEAU 5 -->
-<!-- pied-page: RAPPORT DE GESTION 57 -->
 
 Le nombre de conventionnements (avec et sans travaux) a diminué de 18 % par rapport à 2022. Alors que la part des logements conventionnés « très sociaux » reste stable (6 % contre 5 % en 2022), la part des « sociaux » perd 13 points (48 % contre 61 % en 2022, et 71 % en 2021) au profit des « intermédiaires » qui représentent 41 % des logements conventionnés (contre 33 % en 2022, et 24 % en 2021). Cette évolution découle de la réforme du dispositif Loc’Avantages (nouvelle définition des niveaux de loyers plafonds, et passage à une réduction d’impôt) qui incite préférentiellement les bailleurs à opter pour le niveau de loyer intermédiaire. En 2023, l’Anah a apporté son
 
@@ -1569,7 +1539,6 @@ L’adaptation des logements à la perte d’autonomie VOIR TABLEAU 6
 Les chiffres relatifs à la perte d’autonomie montrent une consolidation par rapport à l’année 2022, avec toujours une forte prédominance de l’adaptation liée à l’âge. Le lancement, en janvier 2024, de MaPrimeAdapt’, a engendré un effet d’attentisme devant cette nouvelle aide et de la simplification du parcours usager qui en résulte.
 
 <!-- p. 67 -->
-<!-- pied-page: 58 -->
 
 4 La répartition  territoriale des aides 4 La répartition  territoriale des aides
 
@@ -1597,10 +1566,9 @@ de la part de logements aidés en milieu rural. Cela s’explique notamment par 
 
 <!-- p. 68 -->
 <!-- entete-page: TABLEAU 1 -->
-<!-- pied-page: RAPPORT DE GESTION 59 -->
 
 <!-- tableau id=p068-t076 pages=68 -->
-La répartition des aides en milieux rural et urbain
+- **Titre** : La répartition des aides en milieux rural et urbain
 
 | Type de bassin de vie * |  | Nombre de logements aidés | Répartition en % | Montant des aides en M € | Montant moyen des aides par logement en € |
 | --- | --- | --- | --- | --- | --- |
@@ -1612,11 +1580,11 @@ La répartition des aides en milieux rural et urbain
 | Essentiellement urbain |  |  |  |  |  |
 |  | 2022 | 149 478 | 20,80 | 766,3 | 5 126 |
 
-* Zonage bassin de vie 2012 Insee
+- **Note** : * Zonage bassin de vie 2012 Insee
 <!-- /tableau -->
 
 <!-- tableau id=p068-t255 pages=68 -->
-TABLEAU 2 Les résultats régionaux
+- **Titre** : TABLEAU 2 Les résultats régionaux
 
 | Régions |  | TOTAL des aides en M € (ingénierie comprise) | Montant des aides aux travaux de l’Anah * en M € | Nombre de logements aidés | Dont logements propriétaires occupants | Dont logements propriétaires bailleurs |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1665,11 +1633,10 @@ TABLEAU 2 Les résultats régionaux
 | TOTAL |  |  |  |  |  |  |
 |  | 2022 | 1 084,1 | 951,9 | 112 886 | 67 145 | 5 103 |
 
-* Hors aides MaPrimeRénov’
+- **Note** : * Hors aides MaPrimeRénov’
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- pied-page: 60 -->
 
 Bilan de l’activité en secteurs
 
@@ -1730,7 +1697,6 @@ Les montants versés dans le cadre des aides à la pierre par région en secteur
 
 <!-- p. 70 -->
 <!-- entete-page: Nombre de propriétaires -->
-<!-- pied-page: RAPPORT DE GESTION 61 -->
 
 <!-- tableau id=p070-t032 pages=70 -->
 | Régions | Nombre de PO éligibles (Filocom 2019*) | Nombre de programmes** |
@@ -1761,7 +1727,7 @@ En 2023, 58 Les résultats en logements aidés
 % des logements financés par les aides à la pierre sont situés en secteur programmé, à stabilité égale avec 2022.
 
 <!-- tableau id=p070-t476 pages=70 -->
-Nombre de logements aidés
+- **Titre** : Nombre de logements aidés
 
 | Profil des bénéficiaires › Propriétaires occupants | 2023 2022 | Secteur diffus* › 19 588 21 195 | Secteur programmé* › 42 820 45 950 | TOTAL ** › 62 408 67 145 | Part des logements en secteur diffus (en %) › 31 % 32 % | Part des logements en secteur programmé (en %) › 69 % 68 % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1775,17 +1741,16 @@ Nombre de logements aidés
 | TOTAL |  |  |  |  |  |  |
 |  | 2022 | 47 770 | 65 116 | 112 886 | 42 % | 58 % |
 
-* Secteur programmé : les logements se situent dans un périmètre qui a fait l’objet d’un contrat appelé « convention de programme » ou « opération programmée » signé entre l’Anah et la collectivité territoriale. Secteur diffus : les logements n’entrent pas dans le périmètre d’une opération programmée. **
+- **Note** : * Secteur programmé : les logements se situent dans un périmètre qui a fait l’objet d’un contrat appelé « convention de programme » ou « opération programmée » signé entre l’Anah et la collectivité territoriale. Secteur diffus : les logements n’entrent pas dans le périmètre d’une opération programmée. **
 <!-- /tableau -->
 
 Hors aides MaPrimeRénov’
 
 <!-- p. 71 -->
 <!-- entete-page: Les aides accordées par public -->
-<!-- pied-page: 62 -->
 
 <!-- tableau id=p071-t094 pages=71 -->
-BILAN en secteurs programmé et diffus
+- **Titre** : BILAN en secteurs programmé et diffus
 
 | Profil des bénéficiaires › Propriétaires occupants | 2023 2022 | Secteur diffus en M € › 147,3 1 5 7,8 | Secteur programmé en M € › 436,8 452,8 | TOTAL en M € › 584,1 610,6 | Part des aides accordées en secteur diffus (en %) › 25 % 26 % | Part des aides accordées en secteur programmé (en %) › 75 % 74 % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1801,7 +1766,7 @@ BILAN en secteurs programmé et diffus
 <!-- /tableau -->
 
 <!-- tableau id=p071-t372 pages=71 -->
-Nombre et montant des aides par type de programme
+- **Titre** : Nombre et montant des aides par type de programme
 
 |  |  | Nombre de programmes* | Nombre de logements aidés | Montant des aides en M € |
 | --- | --- | --- | --- | --- |
@@ -1835,7 +1800,6 @@ Opah-CB : Opération programmée d’amélioration de l’habitat centres-bourgs
 
 <!-- p. 72 -->
 <!-- entete-page: Carte des programmes en 2023 -->
-<!-- pied-page: RAPPORT DE GESTION 63 -->
 
 332
 
@@ -1866,7 +1830,6 @@ Opah-RR : Opah revitalisation rurale
 Opah-CB : Opah centres-bourgs
 
 <!-- p. 73 -->
-<!-- pied-page: 64 -->
 
 6 Budget 2023 : un niveau exceptionnel d’activité et des résultats d’une ampleur inédite 6 Budget 2023 : un niveau exceptionnel d’activité et des résultats d’une ampleur inédite 6 Budget 2023 : un niveau exceptionnel d’activité et des résultats d’une ampleur inédite 6 Budget 2023 : un niveau exceptionnel d’activité et des résultats d’une ampleur inédite 6 Budget 2023 : un niveau exceptionnel d’activité et des résultats d’une ampleur inédite
 
@@ -1882,7 +1845,6 @@ La rénovation de l’habitat privé a continué d’atteindre des niveaux élev
 
 <!-- p. 74 -->
 <!-- entete-page: VOIR TABLEAU 1 -->
-<!-- pied-page: RAPPORT DE GESTION 65 -->
 
 Le nombre de logements concernés par les dossiers de propriétaires bailleurs est légèrement inférieur par rapport à celui observé en 2022 (-9 %) pour s’établir à 4 113 logements.
 
@@ -1909,7 +1871,6 @@ due à MaPrimeRénov’ qui a contribué à une consommation de crédits de paie
 Les paiements sur les autres aides aux propriétaires sont en augmentation affirmée de 11%.
 
 <!-- p. 75 -->
-<!-- pied-page: 66 -->
 
 <!-- tableau id=p075-t026 pages=75 -->
 | TABLEAU 1 |  | Exercice 2022 | Exercice 2023 | Évolution 2022 - 2023 |
@@ -1967,7 +1928,6 @@ TABLEAU 3 Tableau des recettes encaissées par l’Anah l’augmentation des dé
 
 <!-- p. 76 -->
 <!-- entete-page: Le montant des recettes a évolué afin d’accompagner VOIR TABLEAU 3 -->
-<!-- pied-page: RAPPORT DE GESTION 67 -->
 
 Le total des recettes encaissées par l’Agence en 2023 s’élève à 2 955 Mds €, soit une augmentation de 5 % par rapport à l’exercice 2022 en raison des moyens supplémentaires mobilisés pour le financement de la massification de MaPrimeRénov’.
 

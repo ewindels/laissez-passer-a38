@@ -209,10 +209,8 @@ La gestion du compte fait intervenir trois paramètres :
 
 -les crédits ouverts en lois de finances, qui doivent être compris comme une autorisation de dépenses mais ne donnent pas lieu à une mise à disposition de fonds sur le compte.
 
-###### Tableau n° 1 : Programmation et exécution des crédits en 2017
-
 <!-- tableau id=p012-t251 pages=12 -->
-Tableau n° 1 : Programmation et exécution des crédits en 2017
+- **Titre** : Tableau n° 1 : Programmation et exécution des crédits en 2017
 
 |  | en M€ (AE = CP) | Prévision LFI | Prévision LFR | Report du solde cumulé n-1 | Exécution 2017 | Total › 31/12/2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -220,9 +218,9 @@ Tableau n° 1 : Programmation et exécution des crédits en 2017
 | Dépenses (b) |  | 6 500 | 9 200 |  | 8 663 | 8 663 |
 | Crédits ouverts |  | 6 500 | 9 200 |  | 9 200 | 9 200 |
 | Solde du compte (a-b) |  | - 1 500 | - 1500 |  | -751 | 2 924 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données APE
+- **Source** : Cour des comptes à partir des données APE
+<!-- /tableau -->
 
 La mission, constituée par le volet dit « dépenses » du compte, est composée de deux programmes, soit le minimum possible3 : 731 - Opérations en capital intéressant les participations financières de l’État et 732 - Désendettement de l’État et d’établissements publics de l’État.4 Le volet dit « recettes » est en revanche mutualisé entre les deux programmes, au niveau de la mission. Conformément au principe d’universalité budgétaire, en programmation, aucune recette n’est ainsi affectée à une dépense.
 
@@ -325,18 +323,16 @@ La holding CGMF est une coquille vide depuis 2015 ; elle ne détient plus que de
 <!-- p. 19 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19 -->
 
-###### Tableau n° 2 : Participation de l’État dans les holdings
-
 <!-- tableau id=p019-t205 pages=19 -->
-Tableau n° 2 : Participation de l’État dans les holdings
+- **Titre** : Tableau n° 2 : Participation de l’État dans les holdings
 
 |  | CGMF | FDPITMA | SOGEPA | TSA | FSI Equation | Holding SP | GIAT industrie |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de détention par l’État | 100 % | EPA | 100 % | 100 % | 100 % | 29 % | 100 % |
 | Détient | 0 | 99 % de SFTRF et 67% d’ATMB | 11 % d’Airbus | 26 % de Thalès | 25,66 % d’Eramet | 34 % de l’Adit | 50 % de KNDS et 100 % de SNPE |
-<!-- /tableau -->
 
-Source : données APE – retraitement et calculs Cour des comptes
+- **Source** : données APE – retraitement et calculs Cour des comptes
+<!-- /tableau -->
 
 En 2017, une seule opération financière a été réalisée au sein de ces holdings. Il s’agit de la réduction de capital de la SOGEPA à hauteur de 1,9 Md€ à l’issue de la cession à la société Bpifrance Participations de l’intégralité des titres PSA détenus par l’État via SOGEPA (12,7 % du capital), le 19 juin 2017. Cette opération visait avant tout à générer les recettes nécessaires aux recapitalisations prévues en 2017 (cf. partie 2.2.1.)17. Elle est conforme à la recommandation n° 3 du rapport sur l’État actionnaire publié par la Cour en 2017 : « Redistribuer les participations entre l’Agence des participations de l’État et Bpifrance en transférant les participations industrielles minoritaires de l’Agence à Bpifrance »18.
 
@@ -370,19 +366,17 @@ Au cours des débats parlementaires sur le PLF pour 2018, le Parlement a sollici
 
 ### 1.2 Un déficit annuel programmé selon une méthode qui reste conventionnelle
 
-###### Tableau n° 3 : Prévision de recettes et de crédits en 2017 (en M€)
-
 <!-- tableau id=p021-t469 pages=21 -->
-Tableau n° 3 :  Prévision de recettes et de crédits en 2017 (en M€)
+- **Titre** : Tableau n° 3 :  Prévision de recettes et de crédits en 2017 (en M€)
 
 | Programme/ Action | Crédits reportés en 2017 | Recettes › Prévisions de recettes LFI 2017 | Recettes › Prévisions de recettes LFR 2 2017* | Crédits › Prévisions de dépenses LFI 2017 | Crédits › Prévisions de dépenses LFR 2 2017* |
 | --- | --- | --- | --- | --- | --- |
 | Programme 731 | 3 675 | 5 000 | 7 700 | 6 500 | 9 100 |
 | Programme 732 | 0 |  |  | 0 | 100 |
 | TOTAL | 3 675 | 5 000 | 7 700 | 6 500 | 9 200 |
-<!-- /tableau -->
 
-Note : * loi n°2017-1775 du 28 décembre 2017 de finances rectificative pour 2017 Source : APE (retraité Cour des comptes)
+- **Note** : * loi n°2017-1775 du 28 décembre 2017 de finances rectificative pour 2017 Source : APE (retraité Cour des comptes)
+<!-- /tableau -->
 
 Depuis la création du compte, les prévisions de recettes et les crédits ouverts en loi de finances sur le CAS PFE sont respectivement établies et ouverts chaque année, de manière conventionnelle, à 5 Md€22. Ce montant est indépendant du niveau et de la nature des opérations effectivement envisagées afin de ne pas donner de signal aux marchés financiers23.
 
@@ -410,10 +404,8 @@ En gestion, compte-tenu, d’une part, des recettes effectives du compte25 et, d
 
 Les recettes du compte se sont finalement élevées en 2017 à 7,9 Md€ et ses dépenses à 8,66 Md€, pour un solde annuel de - 0,8 Md€. Le solde cumulé du CAS PFE s’établit à fin 2017 à 2,9 Md€.
 
-###### Tableau n° 4 : Synthèse exécution CAS PFE (AE et CP en M€)
-
 <!-- tableau id=p023-t322 pages=23 -->
-Tableau n° 4 : Synthèse exécution CAS PFE (AE et CP en M€)
+- **Titre** : Tableau n° 4 : Synthèse exécution CAS PFE (AE et CP en M€)
 
 |  | En M€ |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2016 |  | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -422,9 +414,9 @@ Tableau n° 4 : Synthèse exécution CAS PFE (AE et CP en M€)
 | Crédits consommés |  |  | 6 710 |  | 716 |  | 10 223 |  | 9 871 |  | 7 286 |  | 3 419 |  | 4 005 |  | 8 663 |
 | Solde de l’exercice |  |  | -3 727 |  | -82 |  | -494 |  | 1 220 |  | -418 |  | 30 |  | 1 276 |  | -751 |
 |  | Solde cumulé n | 2 143 |  | 2 061 |  | 1 567 |  | 2 787 |  | 2 369 |  | 2 399 |  | 3 675 |  | 2 924 |  |
-<!-- /tableau -->
 
-Source : APE – retraitement Cour des comptes
+- **Source** : APE – retraitement Cour des comptes
+<!-- /tableau -->
 
 * *
 
@@ -831,9 +823,9 @@ Concernant l’objectif 1- Veiller à l’augmentation de la valeur des particip
 | INDICATEUR 1.2 : Suivi et maîtrise de l’endettement – Soutenabilité de l’endettement (ratio dette nette / EBITDA (Exercice comptable) * | 5,17 | ND | ND |
 | INDICATEUR 1.2 : Suivi et maîtrise de l’endettement – Dynamique de la dette sur 4 ans * | 17,6 | ND | ND |
 | INDICATEUR 1.3 : taux de rendement de l’actionnaire | -6,78% | 8% | 18,25% |
-<!-- /tableau -->
 
-Note : * Pour les indicateurs 1.1 et 1.2, le résultat net 2017 n’est pas connu à ce stade puisque les comptes combinés 2017 de l’APE ne seront établis qu’à la fin juin 2018.
+- **Note** : * Pour les indicateurs 1.1 et 1.2, le résultat net 2017 n’est pas connu à ce stade puisque les comptes combinés 2017 de l’APE ne seront établis qu’à la fin juin 2018.
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->

@@ -37,10 +37,8 @@ errata: []
 
 ### Programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
 
-### Programme 162 – Interventions territoriales de l’État
-
 <!-- tableau id=p002-t346 pages=2 -->
-Programme 162 – Interventions territoriales de l’État
+- **Titre** : Programme 162 – Interventions territoriales de l’État
 
 |  | LFI | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -201,10 +199,8 @@ Par ailleurs, l’effort de l’État en matière d’aménagement du territoire
 
 La politique d’aménagement du territoire bénéficie également de crédits européens importants (de près de 2 Md€ en CP en 2014).
 
-###### Aperçu général de l’exécution des crédits de la mission
-
 <!-- tableau id=p010-t226 pages=10 -->
-Aperçu général de l’exécution des crédits de la mission
+- **Titre** : Aperçu général de l’exécution des crédits de la mission
 
 | Autorisations d'engagement (AE) en M€ | Programme 112 162 | Programme 112 162 | Mission |
 | --- | --- | --- | --- |
@@ -215,23 +211,21 @@ Aperçu général de l’exécution des crédits de la mission
 | LFI | 281,10 | 38,03 | 319,13 |
 | Crédits disponibles | 268,95 | 74,28 | 343,23 |
 | Crédits consommés | 251,27 | 54,77 | 306,04 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus retraité des retraits d’AE
+- **Source** : Cour des comptes d’après Chorus retraité des retraits d’AE
+<!-- /tableau -->
 
 ###### Crédits et dépenses fiscales prévus pour 2014
 
-###### Aménagement du territoire
-
 <!-- tableau id=p010-t410 pages=10 -->
-Aménagement du territoire
+- **Titre** : Aménagement du territoire
 
 | Crédits de paiement › DPT Aménagement du territoire | Crédits de paiement › Programmes 112 et 162 | Dépenses fiscales1 › DPT Aménagement du territoire | Dépenses fiscales1 › Programme 112 |
 | --- | --- | --- | --- |
 | 6 064 M€ | 310 M€ soit 5,1% | 13 843 M€ | 435 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DPT 2014 et PAP 2014
+- **Source** : Cour des comptes d’après DPT 2014 et PAP 2014
+<!-- /tableau -->
 
 En 2015, le périmètre de la mission Politique des territoires évoluera, le programme 147 – Politique de la ville, dont le responsable était auparavant le SGCIV, intégrant son champ.
 
@@ -269,10 +263,8 @@ Les écarts entre les crédits ouverts en LFI 2014 et les crédits disponibles s
 
 ###### Tableau de synthèse des crédits initiaux, des mouvements de
 
-###### crédit et des crédits consommés
-
 <!-- tableau id=p012-t234 pages=12 -->
-crédit et des crédits consommés
+- **Titre** : crédit et des crédits consommés
 
 | en M€ | P112 › AE | P112 › CP | P162 › AE | P162 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -285,16 +277,14 @@ crédit et des crédits consommés
 | Fonds de concours | 0,36 | 0,36 | - | - | 0,40 | 0,40 |
 | Crédits disponibles | 249,57 | 268,95 | 40,17 | 74,28 | 289,74 | 343,23 |
 | Crédits consommés | 234,52 | 251,27 | 33,75 | 54,77 | 268,27 | 306,04 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus retraité des retraits d’AE
+- **Source** : Cour des comptes d’après Chorus retraité des retraits d’AE
+<!-- /tableau -->
 
 ##### 2 - Des crédits de paiement stables et des autorisations d’engagement en baisse
 
-###### Évolution des crédits de 2012 à 2014
-
 <!-- tableau id=p012-t449 pages=12 -->
-Évolution des crédits de 2012 à 2014
+- **Titre** : Évolution des crédits de 2012 à 2014
 
 |  |  | AE › 2012 | AE › 2013 | AE › 2014 | CP › 2012 | CP › 2013 | CP › 2014 | Évolution 2013-2014 › AE | Évolution 2013-2014 › CP | Évolution 2012-2014 › AE | Évolution 2012-2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -307,9 +297,9 @@ Source : Cour des comptes d’après Chorus retraité des retraits d’AE
 |  | Crédits ouverts | 330 | 304 | 307 | 337 | 321 | 319 | 1,1% | -0,5% | -7,0% | -5,2% |
 | › Mission | Crédits disponibles | 341 | 365 | 290 | 341 | 366 | 343 | -20,6% | -6,4% | -14,9% | 0,7% |
 |  | Dépenses exécutées | 319 | 348 | 270 | 303 | 302 | 306 | -22,3% | 1,3% | -15,3% | 0,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus retraité des retraits d’AE
+- **Source** : Cour des comptes d’après Chorus retraité des retraits d’AE
+<!-- /tableau -->
 
 La légère augmentation des crédits ouverts sur le programme 112 en 2014 par rapport à 2013 s’explique par l’augmentation des crédits de titre 2 et 3 résultant de l’intégration des dépenses du SGCIV et de l’Acsé – les crédits de titre 6 ouverts étant en baisse sur les deux programmes. Les crédits disponibles de la mission sont en baisse significative par rapport à 2013, en raison des annulations de crédit sur le programme 112 et de l’absence de fonds de concours entrant sur le PITE.
 
@@ -377,10 +367,8 @@ Les deux programmes ont à nouveau bénéficié en 2014 de reports très importa
 
 Sur le programme 112, les reports de 2013 sur 2014 correspondent en AE pour l’essentiel à la moindre annulation de la réserve de précaution 2013 (9,79 M€) afin de financer la prise à bail des locaux du CGET et d’autres frais d’emménagement. En CP, ils concernent surtout le dispositif des PER (crédits bloqués en fin d’année en raison de la trésorerie importante constituée à l’ASP). Les demandes de 2014 sur 2015 visent à reporter en AE une partie des crédits non engagés en 2014 pour la revitalisation des centres-bourgs et sur la section générale libre d’emploi du FNADT, et en CP, à nouveau, sur les PER. La Cour relève toutefois que la demande de report de 5 M€ d’AE au titre du FNADT ne devrait pas être satisfaite, celle-ci correspondant à des dossiers instruits en 2014 mais non engagés en l’absence de décision politique.
 
-###### Évolution des reports
-
 <!-- tableau id=p016-t342 pages=16 -->
-Évolution des reports
+- **Titre** : Évolution des reports
 
 | en M€ | 2012 sur 2013 › AE | 2012 sur 2013 › CP | 2013 sur 2014 › AE | 2013 sur 2014 › CP | AE | Demandes 2014 sur 2015 › AE | Demandes 2014 sur 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -388,9 +376,9 @@ Sur le programme 112, les reports de 2013 sur 2014 correspondent en AE pour l’
 | Programme 162 | 0,78 | 34,48 | 5,92 | 38,91 |  | 1,98 | 16,24 |
 | dont fonds de concours | 0,73 | 34,33 | 0,12 | 33,14 |  | 1,62 | 9,07 |
 | Total mission | 24,37 | 37,22 | 16,75 | 63,86 |  | 16,93 | 33,83 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP 2013 et données CGET et ministère de l’intérieur
+- **Source** : Cour des comptes d’après RAP 2013 et données CGET et ministère de l’intérieur
+<!-- /tableau -->
 
 Les reports de 2013 sur 2014 du PITE sont essentiellement constitués de reports de fonds de concours AFITF. Importants depuis plusieurs années, ces reports diminueront en 2015 du fait du non-rattachement de crédits en 2014. Pour 2015, les demandes de report, hors fonds de concours, portent sur une partie des crédits ayant fait l’objet du surgel (sur le PEI Corse) – elles pourraient donc ne pas être satisfaites.
 
@@ -441,10 +429,8 @@ Par ailleurs, l’intégration de l’Acsé au CGET a soulevé des difficultés 
 
 Les crédits ouverts en LFI pour 2014 sont inférieures à l’annuité prévue par la loi de programmation des finances publiques (LPFP) pour cette année. Les dépenses exécutées sont inférieures de 6 % à ce plafond.
 
-###### Respect du plafond de dépenses pluriannuel
-
 <!-- tableau id=p019-t260 pages=19 -->
-Respect du plafond de dépenses pluriannuel
+- **Titre** : Respect du plafond de dépenses pluriannuel
 
 | CP hors contribution au CAS Pension, en M€ | 2013 | 2014 |
 | --- | --- | --- |
@@ -453,16 +439,14 @@ Respect du plafond de dépenses pluriannuel
 | Écart avec le plafond LPFP | -0,2% | -1,3% |
 | Exécution | 301 | 303 |
 | Écart avec le plafond LPFP | -6,0% | -5,2% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après rapports annuels de performances (RAP) 2013, Chorus et données CGET
+- **Source** : Cour des comptes d’après rapports annuels de performances (RAP) 2013, Chorus et données CGET
+<!-- /tableau -->
 
 ### II - Les grandes composantes de la dépense
 
-###### Décomposition de la dépense par titre en 2014
-
 <!-- tableau id=p019-t432 pages=19 -->
-Décomposition de la dépense par titre en 2014
+- **Titre** : Décomposition de la dépense par titre en 2014
 
 | en M€ | + | Programme 112 | Programme 112 | Programme 162 | Programme 162 | Mission | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -472,9 +456,9 @@ Décomposition de la dépense par titre en 2014
 |  | Titre 2 | 14,74 | 6% | - | - | 14,74 | 5% |
 | › CP | Titre 3 | 16,71 | 7% | 2,72 | 5% | 19,42 | 6% |
 |  | Titre 6 | 219,82 | 87% | 51,98 | 95% | 271,80 | 89% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus – hors dépenses de titre 5, négligeables
+- **Source** : Cour des comptes d’après Chorus – hors dépenses de titre 5, négligeables
+<!-- /tableau -->
 
 Les dépenses de la mission demeurent en 2014 principalement des dépenses d’intervention (titre 6).
 
@@ -504,10 +488,8 @@ Les contractuels représentent environ la moitié du personnel rémunéré par l
 
 ##### 3 - Une sous-exécution du plafond d’emploi et des dépenses de titre 2
 
-###### Évolution et exécution du plafond d’emploi
-
 <!-- tableau id=p021-t229 pages=21 -->
-Évolution et exécution du plafond d’emploi
+- **Titre** : Évolution et exécution du plafond d’emploi
 
 | En ETPT | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -521,18 +503,16 @@ Les contractuels représentent environ la moitié du personnel rémunéré par l
 | dont ex-DATAR |  |  | -5 |
 | dont ex-SGCIV |  |  | -4 |
 | dont ex-Acsé |  |  | -4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d'après RAP 2013, LFI 2014 et CGET. * 87 ETPT sur un total de 121 à l’Acsé, intégrés au programme 112 à compter du 1er juin 2014.
+- **Source** : Cour des comptes d'après RAP 2013, LFI 2014 et CGET. * 87 ETPT sur un total de 121 à l’Acsé, intégrés au programme 112 à compter du 1er juin 2014.
+<!-- /tableau -->
 
 Le plafond d’emploi du programme 112 avait été construit sur la base d’une légère baisse du plafond d’emploi de la DATAR (- 1), auxquels avaient été ajoutés les emplois du SGCIV et une partie des emplois de l’Acsé.
 
 24 emplois ont été « rétro-transférés » au programme 124, expliquant la majeure partie de l’écart entre le plafond d’emploi prévu en LFI et l’exécution. En outre, alors que le document prévisionnel de gestion des emplois et des crédits de personnel (DPGEC) avait soulevé des réserves de la part du CBCM, en raison d’une prévision d’exécution supérieure au plafond d’emploi (sur le champ SGCIV), celui-ci a été in fine sous-exécuté, sur chacun des trois sous-ensembles. Ceci s’explique par une vacance importante, partiellement liée au contexte de fusion.
 
-###### Exécution du schéma d’emploi
-
 <!-- tableau id=p021-t585 pages=21 -->
-Exécution du schéma d’emploi
+- **Titre** : Exécution du schéma d’emploi
 
 | En ETPT | 2012 DATAR | 2013 DATAR | 2014 CGET |
 | --- | --- | --- | --- |
@@ -540,9 +520,9 @@ Exécution du schéma d’emploi
 | Dont sorties pour retraite | 2 | 4 | 2 |
 | Entrées | 33 | 25 | 47 |
 | Variation des ETP (entrées moins sorties totales) | 0 | 0 | -4 |
-<!-- /tableau -->
 
-Source : RAP 2013 et CGET. * dont 42 entre le 1er juin et le 31 décembre 2014.
+- **Source** : RAP 2013 et CGET. * dont 42 entre le 1er juin et le 31 décembre 2014.
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -553,10 +533,8 @@ En ce qui concerne la masse salariale, les crédits ouverts en LFI 2014 correspo
 
 L’écart entre les crédits ouverts et la consommation s’explique par le « rétro-transfert » et par la sous-consommation liée à la vacance, représentant 15 % des crédits disponibles, qui a été annulée. Cette sous-consommation a permis le paiement sans ouverture de crédits nouveaux de la prime de restructuration et de l’indemnité de départ. En 2014, elles ont représenté respectivement un coût de 119 000 € (290 000 € avaient été prévus – ils ont été sous-consommés en raison d’une parution tardive de l’arrêté) et 308 000 €. Des versements de la prime de restructuration doivent encore intervenir en 2015, soit un coût total d’environ 461 000 € pour 2014 et 2015.
 
-###### Évolution des dépenses de titre 2 (périmètre courant)
-
 <!-- tableau id=p022-t511 pages=22 -->
-Évolution des dépenses de titre 2 (périmètre courant)
+- **Titre** : Évolution des dépenses de titre 2 (périmètre courant)
 
 | en M€ | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- |
@@ -564,9 +542,9 @@ L’écart entre les crédits ouverts et la consommation s’explique par le « 
 |  |  |  | dont DATAR 10,41 | Écart avec LFI : |
 |  |  |  | dont SGCIV 4,57 | Transfert P124 1,89 |
 |  |  |  | dont Acsé 4,50 | Annulation 2,84 |
-<!-- /tableau -->
 
-Source : Cour des comptes d'après RAP 2013, LFI 2014 et Chorus
+- **Source** : Cour des comptes d'après RAP 2013, LFI 2014 et Chorus
+<!-- /tableau -->
 
 #### B - Les autres dépenses de fonctionnement
 
@@ -581,10 +559,8 @@ L’amendement en LFI 2014 a transféré 1,83 M€ de dépenses de catégorie 31
 
 À périmètre courant, les dépenses de fonctionnement (en CP) du programme 112 sont en légère augmentation par rapport à 2013 (+ 3 %). Toutefois, en excluant les dépenses exceptionnelles liées au déménagement pour un montant de 1,04 M€ (dépenses liées à l’emménagement et paiement d’un double loyer notamment), elles sont en baisse de 7,6 %. Ce retrait s’explique notamment par un report de dépenses non inéluctables ou obligatoires dans le contexte de la fusion, qui ne devrait pas se reproduire. Aussi, sur l’année 2015 et les suivantes, le CGET devra réaliser les économies d’échelle permises par la mutualisation.
 
-###### Évolution des dépenses de fonctionnement (catégorie 31)
-
 <!-- tableau id=p023-t384 pages=23 -->
-Évolution des dépenses de fonctionnement (catégorie 31)
+- **Titre** : Évolution des dépenses de fonctionnement (catégorie 31)
 
 | En M€, CP | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- |
@@ -594,9 +570,9 @@ L’amendement en LFI 2014 a transféré 1,83 M€ de dépenses de catégorie 31
 | Dépenses à périmètre constant | NC | 12,99 | 13,91 | 12,54 |
 | dont programme 112 | NC | 10,05 | 10,58 | 10,33 |
 | dont programme 162 | 2,13 | 2,93 | 3,32 | 2,21 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP 2013, Chorus et données CGET. Périmètre constant = Dépenses de fonctionnement du programme 112 + estimation des dépenses de fonctionnement SGCIV pour 2013 +  dépenses « rétro-transférées » au programme 124 pour 2014
+- **Source** : Cour des comptes d’après RAP 2013, Chorus et données CGET. Périmètre constant = Dépenses de fonctionnement du programme 112 + estimation des dépenses de fonctionnement SGCIV pour 2013 + dépenses « rétro-transférées » au programme 124 pour 2014
+<!-- /tableau -->
 
 L’implantation en secteur locatif à Saint-Denis, dans les locaux partiellement loués auparavant par le SGCIV, permet au CGET de bénéficier d’un loyer d’environ 230 €/m² (hors taxe et hors charges), soit un montant nettement inférieur au seuil établi par France Domaine. Les coûts immobiliers totaux de la DATAR, du SGCIV et de l’Acsé s’élevaient à 5,37 M€ en 2013, contre un coût estimé de 4,84 M€ en 2015. La reprise du bail du SGCIV et la prise à bail des surfaces supplémentaires a été financée par un rapport d’AE et un transfert supplémentaire de 1,65 M€ à partir du programme 124. Elle explique le niveau élevé des AE sur la catégorie 31 (19,5 M€) par rapport aux CP.
 
@@ -613,10 +589,8 @@ Ces crédits financent plusieurs dispositifs. Sur le programme 112, il s’agit 
 
 Ces crédits bénéficient essentiellement aux collectivités territoriales – ainsi que, sur le programme 112, aux entreprises (via la PAT) et aux autres collectivités (associations, etc.).
 
-###### Répartition des dépenses d’intervention par catégorie
-
 <!-- tableau id=p024-t369 pages=24 -->
-Répartition des dépenses d’intervention par catégorie
+- **Titre** : Répartition des dépenses d’intervention par catégorie
 
 | Catégorie | en M€ | 2013 › AE | 2013 › % | 2013 › CP | 2013 › % | 2014 › AE | 2014 › % | 2014 › CP | 2014 › % | Évolution 2013-2014 › AE | Évolution 2013-2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -624,27 +598,25 @@ Répartition des dépenses d’intervention par catégorie
 | 63 | Transferts aux collectivités territoriales | 136,06 | 50% | 155,68 | 57% | 106,78 | 54% | 157,37 | 58% | -22% | 1% |
 | 64 | Transferts aux autres collectivités | 113,80 | 42% | 71,29 | 26% | 49,42 | 25% | 74,93 | 28% | -57% | 5% |
 | Total |  | 271,67 |  | 273,25 |  | 198,01 |  | 272,80 |  | -27% | -1% |
-<!-- /tableau -->
 
-Source : RAP 2013 et Chorus. Les dépenses en catégorie 61 (transferts aux ménages) étant négligeables, elles ne figurent pas le tableau.
+- **Source** : RAP 2013 et Chorus. Les dépenses en catégorie 61 (transferts aux ménages) étant négligeables, elles ne figurent pas le tableau.
+<!-- /tableau -->
 
 La mission ne compte aucune dépense de guichet ou réglementée. Elle ne comprend que des dépenses discrétionnaires, mêmes si certaines s’inscrivent dans le cadre d’un engagement contractuel (dépenses au titre des CPER notamment).
 
 ###### Évolution des dépenses d’intervention
 
-###### (titre 6 – dépenses discrétionnaires)
-
 <!-- tableau id=p024-t580 pages=24 -->
-(titre 6 – dépenses discrétionnaires)
+- **Titre** : (titre 6 – dépenses discrétionnaires)
 
 | en M€ | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 › AE | Exécution 2014 › CP | Évolution 2013-2014 › AE | Évolution 2013-2014 › CP | Évolution 2012-2014 › AE | Évolution 2012-2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 112 | 163,78 | 223,48 | 219,29 | 218,73 | 232,82 | 244,00 | 168,48 | 219,82 | -23,2% | 0,5% | 2,9% | -1,6% |
 | Programme 162 | 68,19 | 48,70 | 52,37 | 54,52 | 33,50 | 34,71 | 29,53 | 51,98 | -43,6% | -4,6% | -56,7% | 6,7% |
 | Total | 231,98 | 272,19 | 271,67 | 273,25 | 266,32 | 278,70 | 198,01 | 271,80 | -27,1% | -0,5% | -14,6% | -0,1% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP 2013 et Chorus
+- **Source** : Cour des comptes d’après RAP 2013 et Chorus
+<!-- /tableau -->
 
 Depuis 2012, les CP sur le titre 6 sont stables. En revanche, après une augmentation entre 2012 et 2013, les AE sont en très net recul en
 
@@ -653,10 +625,8 @@ Depuis 2012, les CP sur le titre 6 sont stables. En revanche, après une augment
 
 2014 (- 27,1 % sur la mission). Cette diminution des AE ne s’explique pas par des évolutions structurelles des dispositifs visant à réaliser des économies, mais par des économies conjoncturelles liées à leur stade de mise en œuvre, et, sur le PEI Corse, par l’absence de fonds de concours.
 
-###### Évolution des dépenses d’intervention du programme 112
-
 <!-- tableau id=p025-t246 pages=25 -->
-Évolution des dépenses d’intervention du programme 112
+- **Titre** : Évolution des dépenses d’intervention du programme 112
 
 | en M€ | AE | Exécution 2012 › AE | Exécution 2012 › CP | AE | Exécution 2013 | Exécution 2013 › CP | AE | LFI 2014 › AE | LFI 2014 › CP | AE | Exécution 2014 › AE | Exécution 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -666,16 +636,14 @@ Depuis 2012, les CP sur le titre 6 sont stables. En revanche, après une augment
 | FNADT hors CPER (pôles de compétitivité, maisons de service au public, section générale, etc.) |  | 38,19 | 56,66 |  | 37,61 | 57,04 |  | 59,16 | 58,40 |  | 29,74 | 52,91 |
 | Autres dépenses |  | 8,39 | 6,10 |  | 8,95 | 8,70 |  | 8,06 | 8,06 |  | 7,06 | 6,62 |
 | Total |  | 163,78 | 223,48 |  | 219,29 | 218,73 |  | 232,82 | 244,00 |  | 168,50 | 219,82 |
-<!-- /tableau -->
 
-Source : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 En ce qui concerne le programme 112, la volonté affichée d’« optimiser » l’exécution des CPER 2007-2013 s’est traduite par un niveau d’engagement soutenu (AE maintenues à un niveau similaire à celui de 2013). Les dépenses au titre des maisons de service au public montent en puissance. Les CP au titre de la PAT, recentrée par le décret n° 2014-1056 du 16 septembre 2014, de même que l’expérimentation relative à la revitalisation des centres-bourgs, devraient également progresser. À l’inverse les dépenses au titre des PER ont vocation à s’éteindre.
 
-###### Évolution des dépenses d’intervention du PITE
-
 <!-- tableau id=p025-t511 pages=25 -->
-Évolution des dépenses d’intervention du PITE
+- **Titre** : Évolution des dépenses d’intervention du PITE
 
 | en M€ | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 › AE | Exécution 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,9 +652,9 @@ En ce qui concerne le programme 112, la volonté affichée d’« optimiser » l
 | Action 6 Marais Poitevin | 4,73 | 5,11 | 3,74 | 4,66 | 4,74 | 5,09 | 4,09 | 3,61 |
 | Action 8 Chlordécone | 2,64 | 2,66 | 2,83 | 2,36 | 0,78 | 0,78 | 1,20 | 0,99 |
 | Total | 72,51 | 52,24 | 56,05 | 58,18 | 33,50 | 34,71 | 29,53 | 51,98 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP 2013 et Chorus
+- **Source** : Cour des comptes d’après RAP 2013 et Chorus
+<!-- /tableau -->
 
 Sur le PITE, il n’a pas été décidé de financer d’action nouvelle. Les reports de CP sur le PEI Corse ont permis de financer les actions engagées, mais certains projets d’infrastructure de transport ont été retardés. Le lancement du troisième plan chlordécone n’a été acté qu’en juillet 2014, ce qui explique une faible exécution sur l’action 8. Enfin, la faible consommation de l’action 2 (Eau et agriculture en Bretagne)
 
@@ -703,17 +671,15 @@ Les dépenses d’investissement de la mission demeurent marginales (40 000 € 
 
 La mission compte un seul opérateur, rattaché au programme 112, l’AFII,. En 2014, 6,41 M€ ont été versés (6,60 M€ ouverts en LFI 2014, minorés de la réserve de 2,8 %). Le montant de la subvention à l’AFII a été fixé dans le cadre du triennal, en diminution progressive.
 
-###### Subvention pour charges de service public de l’AFII
-
 <!-- tableau id=p026-t456 pages=26 -->
-Subvention pour charges de service public de l’AFII
+- **Titre** : Subvention pour charges de service public de l’AFII
 
 | en M€ (AE=CP) | 2010 | 2011 | 2012 | 2013 | 2014 | Évolution 2010-2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme 112 | 7,60 | 7,17 | 6,79 | 6,50 | 6,41 | - 16% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP 2010-2013 et Chorus
+- **Source** : Cour des comptes d’après RAP 2010-2013 et Chorus
+<!-- /tableau -->
 
 Dans les faits, la tutelle de l’AFII est restée en 2014 principalement assurée par la direction générale du Trésor qui en est le principal financeur, avec un rôle du CGET restreint8. Depuis le 1er janvier 2015, l’AFII a fusionné avec l’agence française pour le développement international des entreprises – Ubifrance, renommée Business France. La subvention pour charges de service public à partir du programme 112 ouverte est reconduite, à un niveau encore en baisse.
 
@@ -728,10 +694,8 @@ Les seules dépenses fiscales de la mission sont rattachées au programme 112. L
 
 ###### Évolution du nombre et du montant des dépenses fiscales
 
-###### rattachées au programme 112
-
 <!-- tableau id=p027-t272 pages=27 -->
-rattachées au programme 112
+- **Titre** : rattachées au programme 112
 
 |  | Nombre de dispositifs | Montant total (M€) |
 | --- | --- | --- |
@@ -739,18 +703,16 @@ rattachées au programme 112
 | 2013 | 24 | 457 |
 | 2014 | 24 | 442 |
 | 2015 | 23 | 443 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP 2012 et 2013, PAP 2014 et 2015 et CGET. Dépenses rattachées à titre principal et subsidiaire.
+- **Source** : Cour des comptes d’après RAP 2012 et 2013, PAP 2014 et 2015 et CGET. Dépenses rattachées à titre principal et subsidiaire.
+<!-- /tableau -->
 
 En 2014, deux nouvelles dépenses fiscales, dont le lien avec les politiques d’aménagement du territoire est ténu, ont été rattachées au programme.
 
 Le CGET affirme n’assurer le suivi que de 10 de ces dépenses fiscales – il avait fait en 2013 des propositions pour revoir le champ des dépenses rattachées au programme à la baisse, qui n’avaient pas été suivies. Il ne pilote ainsi pas les dépenses bénéficiant à la Corse (deux tiers du coût total) qui sont suivies par la direction de la législation fiscale et n’ont pas fait l’objet d’une évaluation récente. Leur rattachement au programme 112 peut s’analyser partiellement comme un rattachement « par défaut », en l’absence d’autres programmes ayant pour objet de soutenir certains territoires spécifiques (hors outre-mer).
 
-###### Répartition du coût des dépenses fiscales en 2014 – en M€
-
 <!-- tableau id=p027-t544 pages=27 -->
-Répartition du coût des dépenses fiscales en 2014 – en M€
+- **Titre** : Répartition du coût des dépenses fiscales en 2014 – en M€
 
 |  |  |
 | --- | --- |
@@ -759,9 +721,9 @@ Répartition du coût des dépenses fiscales en 2014 – en M€
 | Autres dépenses fiscales relatives à la Corse | 67 |
 | Autres dépenses fiscales | 23 |
 | Total | 442 |
-<!-- /tableau -->
 
-Source : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 Hors Corse, la principale dépense fiscale est l’exonération des bénéfices des entreprises nouvelles dans les ZRR. La mission parlementaire d’information conduite sur les ZRR 9 et le rapport 9 Rapport d’information déposé par MM. Calmette et Vigier au nom de la commission du développement durable et de l’aménagement du territoire de l’Assemblée nationale sur les zones de revitalisation rurale, octobre 2014.
 
@@ -805,19 +767,17 @@ Celui-ci n’apparaît constituer un instrument de pilotage sur aucun des deux p
 
 Les restes à payer en fin d’année demeurent élevés (ils représentent plus de deux années de CP), mais sont en 2014 en diminution grâce à l’évolution divergente des AE et des CP.
 
-###### Évolution des restes à payer de 2009 à 2013
-
 <!-- tableau id=p029-t563 pages=29 -->
-Évolution des restes à payer de 2009 à 2013
+- **Titre** : Évolution des restes à payer de 2009 à 2013
 
 | en M€ › Programme | Restes à payer à la fin de l'année › 2009 | Restes à payer à la fin de l'année › 2010 | Restes à payer à la fin de l'année › 2011 | Restes à payer à la fin de l'année › 2012 | Restes à payer à la fin de l'année › 2013 | Restes à payer à la fin de l'année › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 112 | 696,8 | 621,2 | 649,6 | 590 | 591,6 | 549,8 |
 | 162 | 226,4 | 216,8 | 240,8 | 261,1 | 258,8 | 235,9 |
 | Mission | 923,2 | 838 | 890,4 | 851,1 | 850,4 | 785,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP 2009-2013, CGET et ministère de l'intérieur 11 La DB indique toutefois que l’un des indicateurs créés sur le programme 112, plus opérationnel, pourrait constituer un instrument de pilotage.
+- **Source** : Cour des comptes d’après RAP 2009-2013, CGET et ministère de l'intérieur 11 La DB indique toutefois que l’un des indicateurs créés sur le programme 112, plus opérationnel, pourrait constituer un instrument de pilotage.
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->

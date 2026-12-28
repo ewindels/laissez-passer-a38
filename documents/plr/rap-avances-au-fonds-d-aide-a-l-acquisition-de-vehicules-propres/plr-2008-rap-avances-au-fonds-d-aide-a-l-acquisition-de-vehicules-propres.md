@@ -39,7 +39,6 @@ errata: []
 # L’ACQUISITION DE VÉHICULES PROPRES
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -269,10 +268,8 @@ Le dispositif du bonus-malus a été instauré en loi de finances rectificative 
 
 Nous reprenons ci-dessous les indicateurs définis au projet annuel de performance 2009 afin de rendre compte des réalisations de l’année 2008. Aucune cible n’a été préalablement définie pour l’année 2008.
 
-### INDICATEUR 1.1 : Part des véhicules soumis au malus dans les ventes totales (du point de vue du citoyen)
-
 <!-- tableau id=p017-t397 pages=17 -->
-INDICATEUR 1.1 : Part des véhicules soumis au malus dans les ventes totales (du point de vue du citoyen)
+- **Titre** : INDICATEUR 1.1 : Part des véhicules soumis au malus dans les ventes totales (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -281,10 +278,8 @@ INDICATEUR 1.1 : Part des véhicules soumis au malus dans les ventes totales (du
 
 Mode de calcul : Pour les années 2006 et 2007, le ratio indiqué correspond à la part des voitures particulières neuves émettant entre 161 et 250 g dans les immatriculations totales, s’élevant respectivement à 2 000 549 unités en 2006 et 2 064 543 en 2007 (calcul à partir des données du CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles). Il est à noter que le volume d’immatriculations totales en 2008 (2 050 289) est resté stable par rapport à 2007.
 
-### INDICATEUR 1.2 : Part des véhicules bénéficiaires du bonus dans les ventes totales (du point de vue du citoyen
-
 <!-- tableau id=p017-t570 pages=17 -->
-INDICATEUR 1.2 : Part des véhicules bénéficiaires du bonus dans les ventes totales (du point de vue du citoyen
+- **Titre** : INDICATEUR 1.2 : Part des véhicules bénéficiaires du bonus dans les ventes totales (du point de vue du citoyen
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -300,10 +295,8 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -315,10 +308,8 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 | Total des AE consommées |  |  | 455 700 000 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t445 pages=18 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -333,10 +324,8 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 <!-- p. 19 -->
 <!-- entete-page: PLR 2008 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres CRÉDITS DU PROGRAMME Programme n° 871 19 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -355,10 +344,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -396,10 +383,8 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p022-t221 pages=22 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,10 +402,8 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 <!-- p. 23 -->
 <!-- entete-page: PLR 2008 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 23 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t173 pages=23 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -449,10 +432,8 @@ Lors de la signature de la convention relative à la gestion du Fonds d’aide �
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
-
 <!-- tableau id=p024-t204 pages=24 -->
-ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
+- **Titre** : ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -462,10 +443,8 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p024-t352 pages=24 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -538,10 +517,8 @@ Le dispositif du bonus-malus a été instauré en loi de finances rectificative 
 
 Nous reprenons ci-dessous les indicateurs définis au projet annuel de performance 2009 afin de rendre compte des réalisations de l’année 2008. Aucune cible n’a été préalablement définie pour l’année 2008.
 
-### INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus (du point de vue du citoyen)
-
 <!-- tableau id=p029-t261 pages=29 -->
-INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus (du point de vue du citoyen)
+- **Titre** : INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,10 +532,8 @@ INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus (du point d
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t254 pages=30 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -570,10 +545,8 @@ INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus (du point d
 | Total des AE consommées |  |  | 27 300 000 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t469 pages=30 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -588,10 +561,8 @@ INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus (du point d
 <!-- p. 31 -->
 <!-- entete-page: PLR 2008 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction CRÉDITS DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 31 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p031-t236 pages=31 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -610,10 +581,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p032-t236 pages=32 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -651,10 +620,8 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p034-t221 pages=34 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -672,10 +639,8 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 <!-- p. 35 -->
 <!-- entete-page: PLR 2008 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 35 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t173 pages=35 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -704,10 +669,8 @@ Lors de la signature de la convention relative à la gestion du fonds d’aide �
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
-
 <!-- tableau id=p036-t216 pages=36 -->
-ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
+- **Titre** : ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -717,10 +680,8 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p036-t364 pages=36 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

@@ -196,7 +196,7 @@ Pour atteindre l’ensemble de ces objectifs, le ministère de l’environnement
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p010-t366 pages=10 -->
-Plafonds de la mission (en millions d’euros)
+- **Titre** : Plafonds de la mission (en millions d’euros)
 
 |  | LFI 2015 hors contribution de l’État au CAS pensions | LFI 2016 hors contribution de l’État au CAS pensions | PLF 2017 hors contribution de l’État au CAS pensions | PLF 2017 |
 | --- | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ Il convient de noter que pour les indicateurs de programme, sauf exception menti
 ### OBJECTIF MTA.1 (P203.3) : Améliorer la régulation dans les transports routiers et développer la part des modes alternatifs à la route
 
 <!-- tableau id=p010-t612 pages=10 -->
-Indicateur P203.3.1 : Part modale des transports non routiers (du point de vue du citoyen)
+- **Titre** : Indicateur P203.3.1 : Part modale des transports non routiers (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -228,7 +228,7 @@ Indicateur P203.3.1 : Part modale des transports non routiers (du point de vue d
 ### Indicateur P181.1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection
 
 <!-- tableau id=p011-t188 pages=11 -->
-(en ETPT) (du point de vue du contribuable)
+- **Titre** : (en ETPT) (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -421,7 +421,9 @@ Enfin, les déversements reçus par le programme 205 « Sécurité et affaires m
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p019-t615 pages=19-21 unite="(en milliers d’euros)" -->
+<!-- tableau id=p019-t615 pages=19-21 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P113 – Paysages, eau et biodiversité | 290 359 | 0 | \+462 238 | 752 597 | \+159,2 % |
@@ -490,7 +492,9 @@ Enfin, les déversements reçus par le programme 205 « Sécurité et affaires m
 <!-- p. 21 -->
 <!-- entete-page: PLF 2017 Écologie, développement et mobilité durables ANALYSE DES COÛTS Mission 21 -->
 
-<!-- tableau id=p021-t392 pages=21 unite="(en milliers d’euros)" -->
+<!-- tableau id=p021-t392 pages=21 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -11 030 |
@@ -830,7 +834,7 @@ Deux sous-indicateurs permettent de mesurer l’intérêt socio-économique des 
 ### INDICATEUR 1.1 Ecart entre les réalisations et les prévisions de coûts pour les opérations mises en service
 
 <!-- tableau id=p034-t171 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -846,7 +850,7 @@ Champ : opérations de développement du réseau routier national non concédé,
 Les valeurs de cet indicateur, qui dépend du panel d’opérations mises en service dans l’année, connaissent une variabilité importante due à la sensibilité de l’indicateur aux éventuels retards de réalisation, au décalage des mises en services et à la disparité significative entre le coût des opérations.
 
 <!-- tableau id=p034-t509 pages=34-35 -->
-Depuis le RAP 2014, le coût est présenté en M€ valeur février 2014, pour éviter les ajustements de valeur à chaque publication.
+- **Titre** : Depuis le RAP 2014, le coût est présenté en M€ valeur février 2014, pour éviter les ajustements de valeur à chaque publication.
 
 | Année de mise en service | Opérations | Estimation de l'avant-projet détaillé ou de la déclaration d’utilité publique (DUP) en M€ valeur fév. 2014 | Coût final (réel ou prévisionnel) en M€ valeur fév. 2014 | Écart |
 | --- | --- | --- | --- | --- |
@@ -929,7 +933,7 @@ En 2017, les évolutions de coûts les plus importantes portent sur :
 ### INDICATEUR 1.2 Intérêt socio-économique des opérations
 
 <!-- tableau id=p036-t171 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,10 +965,8 @@ Le calcul de ce sous-indicateur repose sur le montant de l’investissement et s
 
 Compte tenu du nombre restreint d’opérations concernées par l’indicateur, celui-ci est particulièrement sensible au décalage d’une année sur l’autre des décisions et de la signature de la convention de financement d’opérations de montant important.
 
-#### 1.2.1 Intérêt socio-économique des opérations ferroviaires, fluviales, maritimes et portuaires
-
 <!-- tableau id=p036-t713 pages=36-37 -->
-1.2.1 Intérêt socio-économique des opérations ferroviaires, fluviales, maritimes et portuaires
+- **Titre** : 1.2.1 Intérêt socio-économique des opérations ferroviaires, fluviales, maritimes et portuaires
 
 | Année de signature de la convention | Intitulé du projet ou programme d’opération (>83M€) participant au calcul de l’indicateur | Montant (M€) (1) | Conditions économiques | Taux d’actualisation | Valeur actualisée nette par euro public investi (en €) (2) |
 | --- | --- | --- | --- | --- | --- |
@@ -1049,7 +1051,7 @@ Cet indicateur comprend quatre sous-indicateurs concernant l’état des structu
 ### INDICATEUR 2.1 Coût des opérations de régénération et d'entretien du réseau ferré
 
 <!-- tableau id=p039-t296 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1085,7 +1087,7 @@ L’augmentation de la prévision 2016 résulte de la prise en compte des mesure
 ### INDICATEUR 2.2 Etat des réseaux routier, ferroviaire et fluvial
 
 <!-- tableau id=p040-t256 pages=40 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1179,7 +1181,7 @@ Le respect des règles nationales et européennes applicables au secteur du tran
 ### INDICATEUR 3.1 mission Part modale des transports non routiers
 
 <!-- tableau id=p043-t385 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,7 +1243,7 @@ En 2015, le transport intérieur terrestre de marchandises est en recul de 1,8% 
 ### INDICATEUR 3.2 Part de marché des grands ports maritimes
 
 <!-- tableau id=p045-t367 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1294,7 +1296,7 @@ Les cibles de 2017 restent inchangées : 16,0 % pour le trafic total et 7,5 % po
 ### INDICATEUR 3.3 Contrôle des transports routiers
 
 <!-- tableau id=p046-t434 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1330,10 +1332,8 @@ En ce qui concerne le contrôle en bord de route, les prévisions 2016 et 2017 s
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t255 pages=48 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1347,10 +1347,8 @@ En ce qui concerne le contrôle en bord de route, les prévisions 2016 et 2017 s
 | Total | 454 981 523 | 127 542 252 | 2 577 487 539 | 3 160 011 314 | 1 471 350 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p048-t509 pages=48 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1369,10 +1367,8 @@ En ce qui concerne le contrôle en bord de route, les prévisions 2016 et 2017 s
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p049-t255 pages=49 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1386,10 +1382,8 @@ En ce qui concerne le contrôle en bord de route, les prévisions 2016 et 2017 s
 | Total | 436 336 005 | 163 927 029 | 2 582 171 025 | 3 182 434 059 | 1 482 450 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p049-t508 pages=49 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1406,10 +1400,8 @@ En ce qui concerne le contrôle en bord de route, les prévisions 2016 et 2017 s
 <!-- p. 50 -->
 <!-- entete-page: 50 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p050-t237 pages=50 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -1436,10 +1428,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
-
-<!-- tableau id=p051-t352 pages=51-52 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
+<!-- tableau id=p051-t352 pages=51-52 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -1466,10 +1457,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 <!-- p. 52 -->
 <!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p052-t506 pages=52 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p052-t506 pages=52 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -1484,10 +1474,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p053-t224 pages=53 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1507,10 +1495,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 Aucune évolution de maquette budgétaire n’est intervenue entre 2015 et 2016 sur le programme 203.
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p053-t576 pages=53 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1545,7 +1531,7 @@ En 2017, deux principales améliorations seront apportées au projet :
 - la dématérialisation complète des courriers administratifs pour fin 2017.
 
 <!-- tableau id=p054-t428 pages=54 -->
-Les dépenses prévues en 2017 sont estimées à 200 k€ en AE et en CP.
+- **Titre** : Les dépenses prévues en 2017 sont estimées à 200 k€ en AE et en CP.
 
 | Année de lancement du projet | 2016 |
 | --- | --- |
@@ -1556,7 +1542,7 @@ Les dépenses prévues en 2017 sont estimées à 200 k€ en AE et en CP.
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p054-t525 pages=54 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1566,7 +1552,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p054-t629 pages=54 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -1594,7 +1580,9 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 <!-- p. 56 -->
 <!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-<!-- tableau id=p056-t125 pages=56 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p056-t125 pages=56 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 216 | 0 | 0 | 0 | 0 | 0 | 216 |
@@ -1647,7 +1635,9 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 <!-- p. 58 -->
 <!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-<!-- tableau id=p058-t125 pages=58 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p058-t125 pages=58 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 227,1 | 0 | 0 | 0 | 0 | 0 | 227,1 |
@@ -1713,10 +1703,9 @@ Le Gouvernement a engagé, le 8 mars 2016, par courrier du Premier ministre aux 
 
 Dans ces situations, dans le respect de la participation globale de l’État, une répartition équilibrée de la compensation de ces déficits de financement devra être recherchée avec la Région et les autres éventuelles collectivités partie prenantes.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p060-t588 pages=60 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p060-t588 pages=60 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -1733,20 +1722,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p061-t191 pages=61 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 4 089 492 810 |  | 5 599 836 436 | 4 789 764 299 | 4 200 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p061-t322 pages=61 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -1758,10 +1743,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 4 664 370 197 | 1 423 953 886 | 1 216 497 333 | 1 526 539 898 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p061-t542 pages=61 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -1777,10 +1760,8 @@ Les restes à payer s’élèveront à 4,2 Md€ au 31 décembre 2016, en augmen
 
 ### ACTION N° 01 %
 
-### Développement des infrastructures routières
-
 <!-- tableau id=p062-t222 pages=62 -->
-Développement des infrastructures routières
+- **Titre** : Développement des infrastructures routières
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1817,10 +1798,8 @@ Il est précisé que les montants de fonds de concours attendus de l’AFITF con
 
 Il n’est prévu aucun crédit budgétaire en 2017 pour cette action : les ressources couvrant ces dépenses sont en effet constituées uniquement de fonds de concours en provenance de l’Agence de financement des infrastructures de transports de France (AFITF), pour la plus grande part, et des collectivités territoriales dans le cadre des investissements contractualisés (PDMI puis CPER).
 
-### Principales mises en service prévues en 2017
-
 <!-- tableau id=p063-t522 pages=63 -->
-Principales mises en service prévues en 2017
+- **Titre** : Principales mises en service prévues en 2017
 
 | Voie | Libellé opération | Longueur (Km) | Montant (M€ courants) |
 | --- | --- | --- | --- |
@@ -1835,10 +1814,8 @@ Principales mises en service prévues en 2017
 | RN19 | Amblans-Lure | 3 | 43,6 |
 <!-- /tableau -->
 
-### Principales opérations en cours de travaux ou susceptibles d’être lancées en 2017
-
 <!-- tableau id=p063-t713 pages=63-64 -->
-Principales opérations en cours de travaux ou susceptibles d’être lancées en 2017
+- **Titre** : Principales opérations en cours de travaux ou susceptibles d’être lancées en 2017
 
 | Voie | Liste des opérations les plus importantes techniquement et/ou financièrement attendues en 2017 |
 | --- | --- |
@@ -1893,10 +1870,8 @@ Principales opérations en cours de travaux ou susceptibles d’être lancées e
 
 ACTION N° 10 77,8 %
 
-### Infrastructures de transports collectifs et ferroviaires
-
 <!-- tableau id=p064-t716 pages=64 -->
-Infrastructures de transports collectifs et ferroviaires
+- **Titre** : Infrastructures de transports collectifs et ferroviaires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1942,10 +1917,8 @@ Hors Île-de-France, au terme des deux premiers appels à projets en faveur des 
 
 En Île-de-France, les enjeux concernent plus spécifiquement le rayonnement international et le désengorgement du réseau existant. Lors de la conférence de presse du 6 mars 2013, le Premier ministre a proposé une nouvelle organisation de l’Île-de-France en transport collectif avec la réalisation du Nouveau Grand Paris. Ce programme prévoit, d’une part, la réalisation du Grand Paris Express, et d’autre part, la réalisation du plan de mobilisation pour les transports collectifs qui regroupe l’ensemble des projets de modernisation et de développement du réseau existant. L’État et la région Île-de-France se sont engagés dans le cadre du protocole signé le 19 juillet 2013 relatif à la mise en œuvre du plan de mobilisation pour les transports sur la période 2013-2017. À compter de 2015 et au-delà, la déclinaison opérationnelle du plan de mobilisation des transports s’est notamment traduite par la signature le 9 juillet 2015 du CPER 2015-2020, dont les actions du plan de mobilisation constituent l’essentiel du volet mobilité.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t500 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1959,7 +1932,7 @@ DEPENSES D’INTERVENTION
 ### Concours à SNCF-Réseau pour la gestion de l'infrastructure
 
 <!-- tableau id=p066-t652 pages=66 -->
-Le détail des concours versés par l’État à SNCF-Réseau est le suivant (montants TTC) :
+- **Titre** : Le détail des concours versés par l’État à SNCF-Réseau est le suivant (montants TTC) :
 
 | Subventions pour l'utilisation de l'infrastructure | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2014,10 +1987,8 @@ Il est précisé que les montants de fonds de concours attendus de l’AFITF con
 
 ACTION N° 11 9,6 %
 
-### Infrastructures fluviales, portuaires et aéroportuaires
-
 <!-- tableau id=p068-t344 pages=68 -->
-Infrastructures fluviales, portuaires et aéroportuaires
+- **Titre** : Infrastructures fluviales, portuaires et aéroportuaires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2036,10 +2007,8 @@ L’exploitation des ports maritimes évolue fortement suite à cette réforme. 
 
 Les aéroports constituent des maillons essentiels de la chaîne du transport aérien et remplissent un rôle important dans l’aménagement du territoire national et la desserte de l’outre-mer. Après le transfert de 150 aérodromes de l’État aux collectivités territoriales et à leurs groupements achevés en 2007, un certain nombre d’actions en matière d’aménagement du territoire continuent à relever de l’État. Une partie notable des interventions concernent l’outre-mer : soutien à l’investissement sur certains aérodromes d’État, exploitation d’aéroports en régie. L’État contribue également, à travers ses engagements dans le cadre de conventions internationales, à la gestion des aérodromes de Bâle-Mulhouse et de Genève. Enfin, l’Étatfinance la réalisation du nouvel aéroport de Notre-Dame-des-Landes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t516 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2120,10 +2089,8 @@ Il est précisé que les montants de fonds de concours attendus de l’AFITF con
 
 ACTION N° 12 10,0 %
 
-### Entretien et exploitation du réseau routier national
-
 <!-- tableau id=p072-t398 pages=72 -->
-Entretien et exploitation du réseau routier national
+- **Titre** : Entretien et exploitation du réseau routier national
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2177,10 +2144,8 @@ Pour mémoire, sur le réseau concédé, les sociétés concessionnaires sont re
 <!-- p. 74 -->
 <!-- entete-page: 74 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t156 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2194,7 +2159,7 @@ Pour mémoire, sur le réseau concédé, les sociétés concessionnaires sont re
 <!-- /tableau -->
 
 <!-- tableau id=p074-t311 pages=74 -->
-Les autorisations d’engagement s’élèvent à 315,2 M€, réparties comme suit :
+- **Titre** : Les autorisations d’engagement s’élèvent à 315,2 M€, réparties comme suit :
 
 | (En €) | Total AE 2017 | AE - Titre 3 | AE - Titre 5 | AE - Titre 6 |
 | --- | --- | --- | --- | --- |
@@ -2207,7 +2172,7 @@ Les autorisations d’engagement s’élèvent à 315,2 M€, réparties comme s
 <!-- /tableau -->
 
 <!-- tableau id=p074-t456 pages=74 -->
-Les crédits de paiement s’élèvent à 321,3 M€, répartis comme suit :
+- **Titre** : Les crédits de paiement s’élèvent à 321,3 M€, répartis comme suit :
 
 | (En €) | Total CP 2017 | CP - Titre 3 | CP - Titre 5 | CP - Titre 6 |
 | --- | --- | --- | --- | --- |
@@ -2389,10 +2354,8 @@ Aménagements de sécurité et démarche « Sécurité des usagers sur le résea
 
 ACTION N° 13 1,4 %
 
-### Soutien, régulation, contrôle et sécurité des services de transports terrestres
-
 <!-- tableau id=p078-t446 pages=78 -->
-Soutien, régulation, contrôle et sécurité des services de transports terrestres
+- **Titre** : Soutien, régulation, contrôle et sécurité des services de transports terrestres
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2441,10 +2404,8 @@ Les accidents survenus ces dernières années ont montré la nécessité de renf
 <!-- p. 82 -->
 <!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p082-t156 pages=82 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2518,10 +2479,8 @@ Des innovations seront également expérimentées (détecteurs d’obstacles, fe
 
 ACTION N° 14 0,8 %
 
-### Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens
-
 <!-- tableau id=p085-t164 pages=85 -->
-Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens
+- **Titre** : Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2556,10 +2515,8 @@ Sur l’année 2016, l’État finance l’exploitation de onze liaisons aérien
 
 Cette politique a permis le désenclavement des collectivités desservies, avec des gains de temps appréciables pour les liaisons métropolitaines et en fournissant le mode de transport permettant de rallier Saint-Pierre-et-Miquelon ou des communes isolées de l’intérieur de la Guyane. Pour autant, compte tenu de l’objectif de redressement des finances publiques, le financement des liaisons aériennes d’aménagement du territoire en métropole est devenu plus sélectif depuis 2013 et se recentre sur les liaisons vers les collectivités les plus enclavées et celles pour lesquelles le maintien d’une desserte aérienne est critique pour la fixation de l’activité économique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p086-t646 pages=86 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2607,10 +2564,8 @@ Il est précisé que les montants de fonds de concours attendus de l’AFITF con
 
 ACTION N° 15 0,4 %
 
-### Stratégie et soutien
-
 <!-- tableau id=p088-t490 pages=88 -->
-Stratégie et soutien
+- **Titre** : Stratégie et soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2647,10 +2602,8 @@ Les dépenses d’études générales et de prospectives contribuent à facilite
 
 Ces études générales contribuent à améliorer la connaissance de la demande de transport, et à mettre à disposition des données actualisées et fiabilisées.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p089-t310 pages=89 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2727,10 +2680,9 @@ FONDS DE CONCOURS La prévision d’attributions de produits venant abonder les 
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p091-t294 pages=91 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p091-t294 pages=91 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2740,10 +2692,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p091-t509 pages=91 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2761,10 +2711,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 92 -->
 <!-- entete-page: 92 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2017 -->
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p092-t162 pages=92 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) | LFI 2016 (3) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2775,10 +2723,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1)  La réalisation 2015 reprend la présentation du RAP 2015. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p092-t332 pages=92 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2807,7 +2753,7 @@ L’Établissement public de sécurité ferroviaire (EPSF), créé par la loi du
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p093-t446 pages=93 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2821,7 +2767,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p093-t652 pages=93 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2838,7 +2784,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: 94 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p094-t144 pages=94 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2852,11 +2798,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 24 938 | 22 296 | Total des recettes | 20 601 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 1 695 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p094-t362 pages=94 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -2870,10 +2816,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 1 695 | Total des financements | 1 695 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p094-t574 pages=94 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p094-t574 pages=94 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2887,10 +2832,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 95 -->
 <!-- entete-page: PLF 2017 Infrastructures et services de transports OPÉRATEURS Programme n° 203 95 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p095-t148 pages=95 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p095-t148 pages=95 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2946,7 +2890,7 @@ Les engagements pour 2017 ne sont pas encore connus. Le montant cumulé de reste
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p097-t168 pages=97 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2962,7 +2906,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p097-t373 pages=97 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2978,7 +2922,7 @@ Tableau de financement abrégé (en milliers d’euros)
 Les dépenses d’intervention ont été plus importantes en 2015, compte tenu des conséquences financières de la résiliation du contrat conclu pour la collecte de l’écotaxe poids lourds (527 M€ payés en 2015). Cette variation se retrouve également au niveau de la fiscalité affectée à l’AFITF, également plus importante en 2015 qu’en 2016 du fait de la diminution de TICPE mentionnée.
 
 <!-- tableau id=p097-t580 pages=97 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2992,14 +2936,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 1 458 754 | 1 926 709 | Total des recettes | 1 920 340 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 6 369 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p098-t130 pages=98 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3015,10 +2959,9 @@ Autorisations budgétaires (en milliers d’euros)
 
 Le niveau de trésorerie constaté dans le compte financier à fin 2015 diffère sensiblement de celui que prévoyait le budget initial 2016 au moment où il a été élaboré, fin novembre 2015 : alors que le BI prévoyait un niveau de trésorerie de 11,5 M€ au 31 décembre 2015 sur la base du budget rectificatif n°4, (ce qui avec un prélèvement de 6,4 M€ prévu pour l’exercice 2016 donnait un niveau prévisionnel de trésorerie au 31 décembre 2016 de 5,1 M€), la trésorerie constatée au 31 décembre 2015 s’est élevée en fait à 103,8 M€. L’écart entre les 103,8 M€ constatés et les 11,5 M€ prévus s’explique par deux facteurs : par une plus-value de recettes de redevance domaniale de 3,2 M€ et par la non consommation de 89,1 M€ de crédits sur les dépenses d’intervention.
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p098-t433 pages=98 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p098-t433 pages=98 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination › Financement des infrastructures | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE › 1 434 13 1 902 08 0 5 | Intervention › CP › 1 434 13 1 902 08 0 5 | Investissement › AE | Investissement › CP | Total › AE › 1 434 13 1 902 08 0 5 | Total › CP › 1 434 13 1 902 08 0 5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3027,10 +2970,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 527 | 527 | 4 395 | 4 395 | 1 434 13 1 902 08 0 5 |  | 19 702 | 19 702 | 1 458 75 1 926 70 4 9 |  |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p098-t607 pages=98 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p098-t607 pages=98 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3156,7 +3098,7 @@ La SGP ne reçoit pas de subvention de l’État. Elle est financée par des res
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p101-t168 pages=101 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3170,7 +3112,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p101-t373 pages=101 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3207,7 +3149,7 @@ Elles intègrent également des dépenses d’assistance à maîtrise d’ouvrag
 o   du prolongement de la ligne 14 entre Saint-Lazare et Mairie de Saint-Ouen (sous maîtrise conjointe du STIF et de la RATP) et de l’adaptation des stations existantes de la ligne 14 pour le passage de 6 à 8 voitures (total de 130 M€) o   de la contribution exceptionnelle de 2 milliards d’euros dans le cadre du plan de mobilisation des transports annoncée par le Premier ministre le 6 mars dernier, en particulier pour le projet EOLE (159,6 M€), la ligne 11 (38,6 M€) et la modernisation du RER A (50,8 M€). Sont également compris dans les 382,7 M€ près de 4 M€ visant à financer des études liées à l’adaptation des réseaux existants. Les dépenses globales d’investissement sont estimées à 575,3 M€, dont un tiers (192,2 M€) au titre des acquisitions foncières (dont dépenses d’assistance à maîtrise d’ouvrage foncière), le reste étant principalement réparti au titre d’études de maîtrise d’œuvre (211,2 M€) et de travaux de déviations concessionnaires et autres travaux préparatoires (128,2 M€).
 
 <!-- tableau id=p102-t494 pages=102 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -3221,14 +3163,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 3 675 005 | 1 112 260 | Total des recettes | 543 173 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 569 087 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2017 Infrastructures et services de transports OPÉRATEURS Programme n° 203 103 -->
 
 <!-- tableau id=p103-t130 pages=103 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3242,10 +3184,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 569 087 | Total des financements | 569 087 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p103-t343 pages=103 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p103-t343 pages=103 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3267,10 +3208,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 104 -->
 <!-- entete-page: 104 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p104-t148 pages=104 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p104-t148 pages=104 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3315,10 +3255,9 @@ VNF a par ailleurs élaboré un schéma pluriannuel de stratégie immobilière v
 <!-- p. 105 -->
 <!-- entete-page: PLF 2017 Infrastructures et services de transports OPÉRATEURS Programme n° 203 105 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p105-t158 pages=105 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p105-t158 pages=105 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3332,7 +3271,7 @@ La différence de montant entre la « LFI 2016 » et le « Budget initial 2016 �
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p105-t326 pages=105 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3348,7 +3287,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p105-t532 pages=105 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3375,7 +3314,7 @@ Les recettes propres fléchées  concernent le mécénat sur le canal du Midi ai
 Dans le cadre du plan d’investissement exceptionnel pour l’entretien du réseau routier et fluvial annoncé par le secrétaire d’Etat chargé des transports le 8 février 2016, le financement initial de 40 M€ de VNF par l’AFITF en 2016 a été augmenté de 30 M€ portant ainsi ce financement à 70 M€. Cette évolution a été prise en compte dans un budget rectificatif adopté le 25 février 2016.
 
 <!-- tableau id=p106-t222 pages=106 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -3392,11 +3331,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 565 285 | 551 344 | Total des recettes | 516 547 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 34 797 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p106-t441 pages=106 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3411,10 +3350,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 126 475 | Total des financements | 126 475 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p106-t653 pages=106 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p106-t653 pages=106 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3428,10 +3366,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 107 -->
 <!-- entete-page: PLF 2017 Infrastructures et services de transports OPÉRATEURS Programme n° 203 107 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p107-t148 pages=107 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p107-t148 pages=107 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3559,7 +3496,7 @@ En matière de surveillance des pollutions marines, les CROSS centralisent les i
 ### INDICATEUR 1.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p113-t739 pages=113 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3600,7 +3537,7 @@ La cible est maintenue à un niveau égal ou supérieur à 98% mais n’a pas vo
 ### INDICATEUR 1.2 Taux d’identification des sources à l’origine de rejets illicites et polluants en mer
 
 <!-- tableau id=p114-t493 pages=114 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3631,7 +3568,7 @@ Du fait de la mise en place de stations de réception satellitaires outre-mer, l
 ### INDICATEUR 1.3 Taux de contrôle des navires étrangers faisant escale dans les ports français et faisant l'objet d'un ciblage au regard des objectifs communautaires
 
 <!-- tableau id=p115-t312 pages=115 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3714,7 +3651,7 @@ Enfin, afin de soutenir les deux axes précités, et dans un objectif d’adapte
 ### Taux des actifs maritimes (employés dans les domaines maritime et para-maritime) parmi les anciens élèves des établissements d'enseignement maritime 5 ans après l'obtention de leur diplôme de formation initiale
 
 <!-- tableau id=p117-t333 pages=117 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3749,7 +3686,7 @@ Par ailleurs, la formation implique une constante adaptation aux attentes des ac
 ### INDICATEUR 2.2 Evolution de l'emploi et de la flotte de commerce maritime
 
 <!-- tableau id=p118-t232 pages=118 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3798,7 +3735,7 @@ La prise en compte de la protection de l’environnement marin en matière de co
 ### INDICATEUR 3.1 Taux d’infractions constatées à la pêche
 
 <!-- tableau id=p119-t596 pages=119 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3828,7 +3765,7 @@ Même si la recherche constante d’un meilleur ciblage des contrôles est de na
 ### INDICATEUR 3.2 Contrôles menés dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p120-t336 pages=120 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3857,10 +3794,8 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p121-t255 pages=121 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3873,10 +3808,8 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 | Total | 54 711 000 | 10 271 000 | 138 398 000 | 203 380 000 | 6 150 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p121-t448 pages=121 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3894,10 +3827,8 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p122-t255 pages=122 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -3910,10 +3841,8 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 | Total | 53 778 611 | 11 138 763 | 121 096 730 | 186 014 104 | 12 280 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p122-t447 pages=122 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -3929,10 +3858,8 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 <!-- p. 123 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 123 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p123-t237 pages=123 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -3961,10 +3888,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
-
-<!-- tableau id=p124-t352 pages=124 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+<!-- tableau id=p124-t352 pages=124 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -3981,10 +3907,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 <!-- p. 125 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 125 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p125-t173 pages=125 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p125-t173 pages=125 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -3999,10 +3924,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p126-t224 pages=126 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4015,10 +3938,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | Total |  | 203 380 000 | 203 380 000 |  | 200 000 000 | 200 000 000 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p126-t438 pages=126 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p126-t438 pages=126 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -4045,20 +3967,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p127-t191 pages=127 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 92 420 860 |  | 209 700 431 | 194 960 130 | 29 100 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p127-t322 pages=127 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -4070,10 +3988,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 206 150 000 | 21 081 780 | 7 512 260 | 3 885 960 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p127-t542 pages=127 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -4102,10 +4018,8 @@ Explication des chiffres :
 
 ACTION N° 01 14,6 %
 
-### Sécurité et sûreté maritimes
-
 <!-- tableau id=p129-t222 pages=129 -->
-Sécurité et sûreté maritimes
+- **Titre** : Sécurité et sûreté maritimes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4134,10 +4048,8 @@ En tant qu’État côtier, les aides à la navigation (plus de 6000 en métropo
 
 Les collectivités territoriales et les ports versent au programme des attributions de produits pour leur contribution à l’entretien de la signalisation maritime réalisée par les services des phares et balises. Ces crédits s'ajoutent aux dépenses réalisées par le programme pour l'entretien des Établissements de Signalisation Maritime lorsque des conventions de financements conjoints ont été réalisés avec ces tiers.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p130-t670 pages=130 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4266,10 +4178,8 @@ Crédits de transfert (3,70M€ AE, 3,70M€ CP) : Une subvention de fonctionnem
 
 ACTION N° 02 13,7 %
 
-### Gens de mer et enseignement maritime
-
 <!-- tableau id=p135-t596 pages=135 -->
-Gens de mer et enseignement maritime
+- **Titre** : Gens de mer et enseignement maritime
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4288,10 +4198,8 @@ Le programme porte également une action sociale et médicale en faveur des mari
 
 Les fonds de concours de cette action correspondent à la perception de la compensation du dispositif « part armateur », soit la participation des armateurs au financement des dispositifs sociaux à destination des gens de mer. L’année 2017 représente la dernière année de rattachement de ce fonds.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p136-t354 pages=136 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4360,10 +4268,8 @@ Dépenses de transfert (0,17M€ AE, 0,17M€ CP) : Des crédits (0,165M€ AE e
 
 ACTION N° 03 41,1 %
 
-### Flotte de commerce
-
 <!-- tableau id=p139-t164 pages=139 -->
-Flotte de commerce
+- **Titre** : Flotte de commerce
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4396,10 +4302,8 @@ Des dispositions fiscales spécifiques complètent ces dispositifs d’allègeme
 <!-- p. 140 -->
 <!-- entete-page: 140 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p140-t156 pages=140 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4429,10 +4333,8 @@ Des crédits sont versés à l’agence centrale des organismes de sécurité so
 
 ACTION N° 04 4,8 %
 
-### Action interministérielle de la mer
-
 <!-- tableau id=p140-t694 pages=140 -->
-Action interministérielle de la mer
+- **Titre** : Action interministérielle de la mer
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4458,10 +4360,8 @@ Quant à la navigation de plaisance maritime et fluviale et aux loisirs nautique
 <!-- p. 142 -->
 <!-- entete-page: 142 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p142-t268 pages=142 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4539,10 +4439,8 @@ Crédits d’investissements : Des crédits (0,50M€ AE et CP) sont destinés a
 
 ACTION N° 05 3,4 %
 
-### Soutien au programme
-
 <!-- tableau id=p144-t630 pages=144 -->
-Soutien au programme
+- **Titre** : Soutien au programme
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4557,10 +4455,8 @@ Cette action représente le soutien aux services déconcentrés des affaires mar
 
 Les fonds de concours de cette action correspondent à des fonds communautaires ou des fonds en provenance de l’Agence Européenne de Sécurité Maritime (EMSA) qui concernent le remboursement de l’avance des missions ou des prestations effectuées par les agents de la direction des affaires maritimes au profit de ces structures (par exemple modernisation du centre informatique de Saint Malo.)
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p145-t230 pages=145 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4587,10 +4483,8 @@ Dépenses de fonctionnement (0,83M€ AE et CP) : Ces crédits concernent le sit
 
 ACTION N° 06 22,4 %
 
-### Gestion durable des Pêches et de l'Aquaculture
-
 <!-- tableau id=p145-t738 pages=145 -->
-Gestion durable des Pêches et de l'Aquaculture
+- **Titre** : Gestion durable des Pêches et de l'Aquaculture
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4605,10 +4499,8 @@ L’action 6 du programme 205 rassemble les crédits mobilisés pour l’amélio
 
 Le budget 2017 permet la poursuite de la mise en œuvre la réforme de la PCP et mobilise les crédits nécessaires à la montée en charge des engagements au titre du nouveau fonds européen pour les affaires maritimes et la pêche (FEAMP). Le Programme Opérationnel de la France a été approuvé le 3/12/2015 par la commission  (C2015_8863). L’année 2016 a permis la mise en place des circuits financiers et la prise en charge des premiers dossiers.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p146-t304 pages=146 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4665,10 +4557,9 @@ Elles concernent le financement du repeuplement de civelles, les mesures réglem
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p149-t294 pages=149 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p149-t294 pages=149 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4688,10 +4579,8 @@ Le programme 205 finance par ailleurs des contributions versées à des opérate
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p149-t585 pages=149 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4704,10 +4593,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 150 -->
 <!-- entete-page: 150 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 OPÉRATEURS PLF 2017 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p150-t150 pages=150 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -4756,10 +4643,9 @@ Désormais, les enjeux et efforts doivent porter sur :
 <!-- p. 152 -->
 <!-- entete-page: 152 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 OPÉRATEURS PLF 2017 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p152-t158 pages=152 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p152-t158 pages=152 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4771,7 +4657,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p152-t321 pages=152 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4787,7 +4673,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p152-t527 pages=152 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -4804,7 +4690,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: PLF 2017 Sécurité et affaires maritimes, pêche et aquaculture OPÉRATEURS Programme n° 205 153 -->
 
 <!-- tableau id=p153-t130 pages=153 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -4821,11 +4707,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 22 389 | 24 155 | Total des recettes | 22 089 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 2 066 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p153-t349 pages=153 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -4840,10 +4726,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 2 066 | Total des financements | 2 066 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p153-t561 pages=153 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p153-t561 pages=153 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4857,10 +4742,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 154 -->
 <!-- entete-page: 154 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p154-t148 pages=154 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p154-t148 pages=154 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -5039,7 +4923,7 @@ Au-delà des actions d’information, de sensibilisation et d’incitation, l’
 ### INDICATEUR 1.1 Masses d'eau en bon état
 
 <!-- tableau id=p162-t232 pages=162 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5092,7 +4976,7 @@ L’élaboration d’un schéma d'aménagement et de gestion des eaux (SAGE) est
 ### INDICATEUR 1.2 Préservation de la ressource en eau
 
 <!-- tableau id=p164-t171 pages=164 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5137,7 +5021,7 @@ La mise en place de cette infrastructure en métropole et en outre-mer s’appui
 ### INDICATEUR 2.1 Préservation de la biodiversité ordinaire
 
 <!-- tableau id=p165-t244 pages=165 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5177,7 +5061,7 @@ S’agissant de l’indicateur de sites Natura 2000 en phase d’animation , le 
 ### INDICATEUR 2.2 Effort de protection des espaces naturels terrestres et maritimes
 
 <!-- tableau id=p166-t295 pages=166 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5229,10 +5113,8 @@ La France possède le deuxième espace maritime au monde, l’essentiel de cet e
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p168-t255 pages=168 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5242,10 +5124,8 @@ La France possède le deuxième espace maritime au monde, l’essentiel de cet e
 | Total | 167 158 656 | 3 068 342 | 108 547 581 | 1 000 000 | 279 774 579 | 10 584 084 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p168-t407 pages=168 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5260,10 +5140,8 @@ La France possède le deuxième espace maritime au monde, l’essentiel de cet e
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p169-t255 pages=169 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5273,10 +5151,8 @@ La France possède le deuxième espace maritime au monde, l’essentiel de cet e
 | Total | 177 496 001 | 3 026 255 | 94 373 541 | 1 000 000 | 275 895 797 | 9 687 387 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p169-t407 pages=169 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5289,10 +5165,8 @@ La France possède le deuxième espace maritime au monde, l’essentiel de cet e
 <!-- p. 170 -->
 <!-- entete-page: 170 Paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p170-t237 pages=170 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -5321,10 +5195,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p171-t352 pages=171 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p171-t352 pages=171 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -5341,10 +5214,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- p. 172 -->
 <!-- entete-page: 172 Paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p172-t147 pages=172 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p172-t147 pages=172 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts locaux, prises en charge par l'État, contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -5358,10 +5230,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p173-t224 pages=173 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5377,10 +5247,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 Le périmètre du programme 113 connaît une évolution majeure avec la création en 2017 de l’Agence française pour la biodiversité (AFB), opérateur relevant de la tutelle de la DGALN. Ce nouvel établissement public a été créé par la Loi pour la reconquête de la biodiversité, de la nature et des paysages du 8 août 2016. Il naîtra de la fusion des établissements suivants : l’Office national de l’eau et des milieux aquatiques (ONEMA), l’Atelier technique des espaces naturels (GIP ATEN), l’Agence des aires marines protégées (AAMP) et l’établissement public des Parcs nationaux de France.
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p173-t543 pages=173 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5397,7 +5265,7 @@ Les transferts sortants du programme 113 ont été effectués pour deux objets d
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p174-t164 pages=174 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5408,7 +5276,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p174-t300 pages=174 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5453,10 +5321,9 @@ Cette démarche s’inscrit également dans le contexte de la mise en œuvre du 
 
 - assurer un développement territorial intégré.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p175-t410 pages=175 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p175-t410 pages=175 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -5490,20 +5357,16 @@ Les subventions pour charges de service public versées aux opérateurs du progr
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p176-t191 pages=176 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 79 787 823 |  | 317 885 007 | 298 404 766 | 57 050 458 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p176-t322 pages=176 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -5515,10 +5378,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 290 358 663 | 24 713 144 | 24 713 144 | 7 624 170 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p176-t542 pages=176 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -5547,10 +5408,8 @@ Les engagements non couverts par des paiements connaissent ces dernières année
 
 ACTION N° 01 2,4 %
 
-### Sites, paysages, publicité
-
 <!-- tableau id=p178-t222 pages=178 -->
-Sites, paysages, publicité
+- **Titre** : Sites, paysages, publicité
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5570,10 +5429,8 @@ Les éléments de cadrage pour le pilotage des services déconcentrés doivent p
 
 La cible à terme de classement de 2 % du territoire national suppose de classer 260 nouveaux sites. Le classement de 30 000 nouveaux hectares est une cible annuelle pour le triennal.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p178-t682 pages=178 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5595,7 +5452,7 @@ L’action 1 « Sites, paysages et publicité », dont la dotation pour 2017, id
 #### 1. La politique du paysage
 
 <!-- tableau id=p179-t223 pages=179 -->
-Les crédits mis en œuvre dans la conduite de la politique du paysage représenteront en 2017 un montant total de 3,16 M€ (AE=CP) réparti selon les natures et les catégories de dépenses suivantes :
+- **Titre** : Les crédits mis en œuvre dans la conduite de la politique du paysage représenteront en 2017 un montant total de 3,16 M€ (AE=CP) réparti selon les natures et les catégories de dépenses suivantes :
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5636,7 +5493,7 @@ Enfin une dotation de 0,20 M€ (AE=CP) est prévue dans le cadre de l’applica
 #### 2. La politique des sites
 
 <!-- tableau id=p180-t245 pages=180 -->
-La politique des sites bénéficiera en 2017 d’une dotation de 3,42 M€ (AE=CP) répartis ainsi :
+- **Titre** : La politique des sites bénéficiera en 2017 d’une dotation de 3,42 M€ (AE=CP) répartis ainsi :
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5681,7 +5538,7 @@ Le soutien financier apporté par l’État à ces différents intervenants repr
 #### 3. Le classement au Patrimoine mondial
 
 <!-- tableau id=p181-t464 pages=181 -->
-La dotation allouée en 2017 pour cette action est arrêtée à 0,18 M€ (AE=CP).
+- **Titre** : La dotation allouée en 2017 pour cette action est arrêtée à 0,18 M€ (AE=CP).
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5706,10 +5563,8 @@ Enfin, le ministère apporte également son soutien au Conseil international des
 
 ACTION N° 02 2,0 %
 
-### logistique, formation et contentieux
-
 <!-- tableau id=p182-t246 pages=182 -->
-logistique, formation et contentieux
+- **Titre** : logistique, formation et contentieux
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5719,10 +5574,8 @@ logistique, formation et contentieux
 
 L’action 2 regroupe les crédits consacrés aux dépenses de fonctionnement courant du programme (formation, communication, frais de déplacement…) ainsi que  ceux consacrés au règlement des contentieux.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p182-t396 pages=182 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5731,10 +5584,8 @@ L’action 2 regroupe les crédits consacrés aux dépenses de fonctionnement co
 | Total | 5 631 514 | 5 631 514 |
 <!-- /tableau -->
 
-#### 1. Logistique et formation
-
 <!-- tableau id=p182-t497 pages=182 -->
-\1. Logistique et formation
+- **Titre** : 1. Logistique et formation
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5750,10 +5601,8 @@ Le fonctionnement courant concerne trois postes de dépenses recouvrant les acti
 
 - maintenance des systèmes d’information métiers.
 
-#### 2. Contentieux de l’ingénierie, de l’eau et de la biodiversité
-
 <!-- tableau id=p182-t676 pages=182 -->
-\2. Contentieux de l’ingénierie, de l’eau et de la biodiversité
+- **Titre** : 2. Contentieux de l’ingénierie, de l’eau et de la biodiversité
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5772,10 +5621,8 @@ Les contentieux européens et certains contentieux des mines ne sont pas budgét
 
 ACTION N° 07 95,6 %
 
-### Gestion des milieux et biodiversité
-
 <!-- tableau id=p183-t204 pages=183 -->
-Gestion des milieux et biodiversité
+- **Titre** : Gestion des milieux et biodiversité
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5806,10 +5653,8 @@ Au titre de la politique de l’eau, l’action vise à assurer le « bon état 
 
 Enfin, au titre de la politique d’approvisionnement en matières premières, l’action vise à élaborer la politique et les mesures en matière de sécurité d’approvisionnement, notamment pour les minerais, métaux, minéraux industriels et combustibles et minéraux solides. À ce titre, elle prévoit la coordination des groupes de travail sur des problématiques d’approvisionnement, le suivi et la participation à l’évolution de la politique européenne. Ces activités sont conduites par la direction générale de l’aménagement, du logement et de la nature (DGALN).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p184-t340 pages=184 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5846,7 +5691,7 @@ La politique de la biodiversité est aussi largement portée par les opérateurs
 Les fonds de concours et d’attribution de produits attendus (10,58 M€) pourraient provenir de l’AFITF (5 M€), au titre de la politique de gestion du trait de côte, et des agences de l’eau (5,58 M€), au titre d’opérations pour la restauration de la continuité écologique.
 
 <!-- tableau id=p184-t750 pages=184-185 -->
-\1. Les espaces et milieux marins : AE = 15,80 M€ – CP = 15,86 M€
+- **Titre** : 1. Les espaces et milieux marins : AE = 15,80 M€ – CP = 15,86 M€
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5879,7 +5724,7 @@ Ces engagements trouvent une traduction concrète à travers l’adoption de la 
 Les crédits programmés sont donc en hausse, compte tenu de ces engagements pris au niveau national (loi biodiversité, conférences et plans nationaux sur la mer), international (conventions variées, COP21) et surtout des obligations européennes (DCSMM). À titre de comparaison, les crédits consacrés en 2016 à ces politiques représentaient 14,05 M€ en AE et CP, soit entre 2016 et 2017 une augmentation de 12 %.
 
 <!-- tableau id=p185-t596 pages=185 -->
-a) Directive-cadre « stratégie pour le milieu marin » – DCSMM
+- **Titre** : a) Directive-cadre « stratégie pour le milieu marin » – DCSMM
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5904,7 +5749,7 @@ Une dotation hors partenariat, arrêtée à 0,49 M€ en AE et 0,54 M€ en CP, 
 Enfin, une dotation est également prévue dans le cadre de l’animation et la communication de la DCSMM, à hauteur de 0,15 M€ (AE=CP).
 
 <!-- tableau id=p186-t352 pages=186 -->
-b) Domaine public maritime naturel, protection du littoral et gestion intégrée du trait de côte
+- **Titre** : b) Domaine public maritime naturel, protection du littoral et gestion intégrée du trait de côte
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5935,7 +5780,7 @@ Par ailleurs, l’État apportera également son soutien aux partenaires associa
 - et enfin EUCC – France, le Réseau Européen des Littoraux, association qui a pour objet de promouvoir une gestion intégrée des espaces côtiers en rapprochant élus, scientifiques, experts, gestionnaires, praticiens et représentants de la société civile.
 
 <!-- tableau id=p187-t288 pages=187 -->
-c) Études et connaissances sur les milieux marins
+- **Titre** : c) Études et connaissances sur les milieux marins
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5947,7 +5792,7 @@ c) Études et connaissances sur les milieux marins
 Une attention toute particulière est portée sur les actions de connaissance et de surveillance (études notamment) afin d’améliorer la connaissance de la qualité des eaux littorales et du fonctionnement écosystémique des milieux marins, notamment sur les zones particulièrement sensibles telles les zones protégées au titre de la DCE (eaux conchylicoles, eaux de baignades…) ou encore les zones fonctionnelles pour la mise en place de zones de conservation halieutiques créées par la loi biodiversité.
 
 <!-- tableau id=p187-t449 pages=187 -->
-d) Lutte contre les pollutions marines : CEDRE et POLMAR
+- **Titre** : d) Lutte contre les pollutions marines : CEDRE et POLMAR
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5964,7 +5809,7 @@ Par ailleurs, le MEEM assume l’indemnisation des frais engagés par les opéra
 Le solde des crédits prévus dans la lutte contre les pollutions marines doit servir à l’expertise et la mise à jour des plans pollutions marines (Plans POLMAR).
 
 <!-- tableau id=p187-t727 pages=187 -->
-e) Schémas de carrière, études sur les ressources minérales non énergétiques
+- **Titre** : e) Schémas de carrière, études sur les ressources minérales non énergétiques
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -5987,7 +5832,7 @@ Par ailleurs, une enveloppe de 0,05 M€ en AE=CP est prévue pour le financemen
 Enfin, des études seront conduites sur la sécurité d’approvisionnement de la France en matières premières minérales non énergétiques pour un montant de 0,10 M€ en AE=CP.
 
 <!-- tableau id=p188-t445 pages=188 -->
-\2. La politique de l’eau :AE = 13,49 M€ – CP = 13,45 M€
+- **Titre** : 2. La politique de l’eau :AE = 13,49 M€ – CP = 13,45 M€
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6002,7 +5847,7 @@ Enfin, des études seront conduites sur la sécurité d’approvisionnement de l
 La politique de l’eau s’articule en quatre dispositifs ou domaines d’intervention.
 
 <!-- tableau id=p188-t605 pages=188 -->
-a) Police de l’eau
+- **Titre** : a) Police de l’eau
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6027,7 +5872,7 @@ Par ailleurs, l’enveloppe de 4,57 M€ permettra d’assurer, pour un total de
 L’évaluation de la police de l’environnement, menée dans le cadre des évaluations de politiques publiques engagées par le CIMAP, a rendu son rapport en 2015. Il en ressort qu’il est nécessaire de poursuivre le pilotage opérationnel des actions de contrôles et le rapprochement des services. Les outils informatiques constitueront un levier indispensable de la mise en œuvre de cette recommandation. Par ailleurs, dans le cadre de l’installation de l’AFB, une mutualisation entre les services départementaux de l’ONEMA et de l’ONCFS va être mise en œuvre.
 
 <!-- tableau id=p189-t514 pages=189 -->
-b) Bon état des eaux souterraines et superficielles
+- **Titre** : b) Bon état des eaux souterraines et superficielles
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6047,7 +5892,7 @@ Les DREAL seront également mobilisées pour accompagner la campagne exceptionne
 <!-- entete-page: 190 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p190-t134 pages=190 -->
-c) Plans d’action dans le domaine de l’eau
+- **Titre** : c) Plans d’action dans le domaine de l’eau
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6068,7 +5913,7 @@ Cette action sert également à financer les outils informatiques nécessaires a
 Enfin, une dotation de 0,02 M€ (AE=CP) est prévue pour la duplication et l’envoi de documents de communication sur la réduction des usages non agricoles de pesticides (jardiniers amateurs et collectivités) dans le cadre du plan Ecophyto II, le MEEM étant pilote pour les usages non agricoles.
 
 <!-- tableau id=p190-t580 pages=190 -->
-d) Soutien à la politique de l’eau
+- **Titre** : d) Soutien à la politique de l’eau
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6093,7 +5938,7 @@ Cette mesure est constituée :
 - du financement, à hauteur de 0,27 M€ (AE=CP), d’actions internationales. Les conventions internationales dans le domaine de l’eau (notamment les conventions de fleuves transfrontaliers) ainsi que les partenariats liés dans le cadre du Forum mondial de l’eau engagent la France à la mise en œuvre d’actions de coopération. Le soutien apporté vise aussi les participations obligatoires des DREAL aux commissions internationales comme la Commission internationale pour la protection des eaux du lac Léman contre la pollution (CIPEL) ou la Commission internationale de l’Escaut (CIE) et aux commissions « fleuves frontaliers » (Rhin, Moselle-Sarre et Meuse).
 
 <!-- tableau id=p191-t279 pages=191 -->
-e) Domaine public fluvial non navigable
+- **Titre** : e) Domaine public fluvial non navigable
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6111,7 +5956,7 @@ En complément, en application des règles européennes (DCE, règlement institu
 Le seul moyen de rétablir la continuité écologique consiste donc à supprimer entièrement les obstacles (donc les ouvrages) identifiés et à rétablir la pente naturelle du cours d’eau. Un objectif de 1 500 ouvrages à « traiter » à l’échelle nationale a été fixé aux agences de l’eau dans le cadre de la révision des Xèmes programmes. Pour 2017, la participation financière des agences de l’eau aux mesures de restauration de la continuité écologique des cours d’eau est programmée à hauteur de 5,58 M€ en AE et CP.
 
 <!-- tableau id=p191-t730 pages=191-192 -->
-La réalisation de ce programme de restauration, amorcée en 2012, conduira à ouvrir ou poursuivre en 2017, les chantiers suivants :
+- **Titre** : La réalisation de ce programme de restauration, amorcée en 2012, conduira à ouvrir ou poursuivre en 2017, les chantiers suivants :
 
 | Financeurs | Régions | Projets | Montant des CP en € |
 | --- | --- | --- | --- |
@@ -6129,7 +5974,7 @@ La réalisation de ce programme de restauration, amorcée en 2012, conduira à o
 \3. Trame verte et bleue et autres espaces protégés :AE = 40,44 M€ – CP = 39,56 M€
 
 <!-- tableau id=p192-t319 pages=192 -->
-Les crédits mobilisés visent à soutenir la mise en œuvre de la démarche Trame verte et bleue (TVB), les espaces naturels protégés et les dispositifs associés.
+- **Titre** : Les crédits mobilisés visent à soutenir la mise en œuvre de la démarche Trame verte et bleue (TVB), les espaces naturels protégés et les dispositifs associés.
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6142,7 +5987,7 @@ Les crédits mobilisés visent à soutenir la mise en œuvre de la démarche Tra
 <!-- /tableau -->
 
 <!-- tableau id=p192-t459 pages=192 -->
-a) Trame verte et bleue et schémas régionaux de cohérence écologique
+- **Titre** : a) Trame verte et bleue et schémas régionaux de cohérence écologique
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6167,7 +6012,7 @@ Toutes les régions sont aujourd’hui engagées dans les démarches d’élabor
 - au niveau local, le programme s’assure aussi de la prise en compte du SRCE par les documents de planification (notamment SCoT, PLU et cartes communales) et les projets des collectivités et de l’État.
 
 <!-- tableau id=p193-t330 pages=193 -->
-b) Espaces naturels protégés
+- **Titre** : b) Espaces naturels protégés
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6242,7 +6087,7 @@ L’enveloppe allouée à cette politique sera en 2017 de 0,43 M€ (AE=CP).
 Enfin, une dotation en fonds propres d’un montant de 1 M€ (AE=CP) est attribuée aux parcs nationaux.
 
 <!-- tableau id=p195-t592 pages=195 -->
-\4. Natura 2000 : AE = 31,01 M€ – CP = 31,92 M€
+- **Titre** : 4. Natura 2000 : AE = 31,01 M€ – CP = 31,92 M€
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6281,7 +6126,7 @@ L’appui à la démarche finance également plusieurs associations (FNE, LPO, E
 Enfin, une subvention à hauteur de 1,09 M€ en AE et 1,18 M€ en CP est également prévue dans le cadre de la participation de la France à la démarche Life N2000. Le programme LIFE+, géré par l’Union européenne, finance en effet, sous forme d’appel à projets, des actions de conservation et de restauration, en faveur d’habitats ou espèces d’intérêt communautaire.
 
 <!-- tableau id=p196-t693 pages=196 -->
-\5. Connaissance et préservation de la biodiversité : AE = 29,01 M€ – CP = 28,95 M€
+- **Titre** : 5. Connaissance et préservation de la biodiversité : AE = 29,01 M€ – CP = 28,95 M€
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6296,7 +6141,7 @@ Enfin, une subvention à hauteur de 1,09 M€ en AE et 1,18 M€ en CP est égal
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 197 -->
 
 <!-- tableau id=p197-t134 pages=197 -->
-a) Inventaires et expertises
+- **Titre** : a) Inventaires et expertises
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6326,7 +6171,7 @@ La valorisation des connaissances, notamment par la publication de cartographies
 L’implication de l’ensemble des acteurs de la biodiversité est recherchée notamment par la mise en œuvre d’actions de soutien transversal aux projets fédérateurs visant ainsi à mobiliser les acteurs publics et privés. La SNB a affirmé cette nécessité. Cela passe notamment par les appels à reconnaissance des engagements volontaires des acteurs pour la mise en œuvre de la SNB (hors État), et par le soutien aux activités associatives permettant une mobilisation. Dans ce cadre, le programme dégage une enveloppe de 1,45 M€ en AE et 1,10 M€ en CP.
 
 <!-- tableau id=p197-t706 pages=197 -->
-b) Préservation des espèces
+- **Titre** : b) Préservation des espèces
 
 | Dépenses › Titre | Dépenses › Catégorie | Dépenses › Intitulé | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6398,10 +6243,9 @@ Les actions menées par les opérateurs ainsi que leur budget, leurs effectifs e
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p200-t294 pages=200 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p200-t294 pages=200 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6424,10 +6268,8 @@ La subvention pour charges de service public accordée à l’Agence française 
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p201-t198 pages=201 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6462,10 +6304,8 @@ Hors périmètre AFB, le schéma d’emplois des opérateurs du programme 113 po
 
 Le plafond en ETPT des opérateurs évolue de 5 304 ETPT en LFI 2016 à 5 351 ETPT au PLF 2017, soit une évolution de + 47 ETPT. Ce montant s’explique par l’addition de l’impact du schéma d’emploi global des opérateurs du programme (-38 ETPT), de la correction technique au titre du transfert des agents du MNHN (+75 ETPT) et au titre de celui des personnels de Réserves naturelles de France et de la fédération des conservatoires botaniques nationaux (+10 ETPT).
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p202-t250 pages=202 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) | LFI 2016 (3) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6479,10 +6319,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1)  La réalisation 2015 reprend la présentation du RAP 2015. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p202-t447 pages=202 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -6524,7 +6362,7 @@ Le comité de bassin est composé de 3 collèges :
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p204-t440 pages=204 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6540,7 +6378,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p204-t646 pages=204 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6557,7 +6395,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: PLF 2017 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 205 -->
 
 <!-- tableau id=p205-t144 pages=205 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -6571,13 +6409,13 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 2 363 994 | 2 023 450 | Total des recettes | 2 205 069 |
 | Solde budgétaire (excédent) |  | 181 619 | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 Les reprises sur provisions pour charges d’intervention (C78158) pour 2016 s’élèvent à 17 753 K€ et les reprises sur amortissements et provisions (C78) s’élèvent pour 2016 à 2 150 K€, sans compter les produits de cession d’actif (C775) d’un total de 80 K€. Les agences de l’eau ont prévu en 2016 de verser 262 M€ d’aides sous formes d’avance qui ne consomment pas d’AE. En outre, les retours d’avances d’aides versées s’élèvent à 257 M€ en recettes.
 
 <!-- tableau id=p205-t424 pages=205 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -6591,10 +6429,9 @@ Les reprises sur provisions pour charges d’intervention (C78158) pour 2016 s�
 | Total des besoins | 598 411 | Total des financements | 598 411 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p205-t636 pages=205 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p205-t636 pages=205 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6610,10 +6447,9 @@ Les dépenses 2016 présentées par destination n’incluent pas les charges non
 <!-- p. 206 -->
 <!-- entete-page: 206 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p206-t162 pages=206 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p206-t162 pages=206 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6668,10 +6504,9 @@ L’agence renforcera la mobilisation citoyenne et sera un outil de facilitation
 
 - Le comité d’orientation dédié aux espaces marins. Le Comité national de la biodiversité, le Conseil national de l’environnement et le Conservatoire national de la mer et du littoral seront également associés aux orientations de l’agence.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p207-t446 pages=207 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p207-t446 pages=207 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6688,7 +6523,7 @@ A titre transitoire pour 2017, une présentation des budgets 2016 des opérateur
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p208-t168 pages=208 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6702,7 +6537,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p208-t373 pages=208 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses › Personnel dont charges de pensions civiles | Autorisations d’engagement | Crédits de paiement | Recettes › Recettes globalisées : – subventions pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 0 0 0 0 0 0 |
 | --- | --- | --- | --- | --- |
@@ -6716,7 +6551,7 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses |  |  | Total des recettes | 0 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 Les budgets initiaux 2016, ou budgets rectificatifs le cas échéant (AAMP, PNF) des opérateurs intégrant l’AFB sont présentés ci-après. L’Office national de l’eau et des milieux aquatiques (ONEMA) est chargé de missions de connaissance et de police de l’eau et des milieux aquatiques, de coordination et d’impulsion des actions de recherche et de développement dans le domaine de l’eau en France et en Europe, de la mise en place du système d’information sur l’eau et de financement de travaux d’investissement dans le domaine de l’eau dans les territoires d’outre-mer (DOM-COM) et la Corse. L’ONEMA s’est vu notamment confier le financement de la solidarité interbassins afin d’aider les départements et territoires d’Outre-mer et la Corse à mettre en œuvre les directives européennes dans le domaine de l'eau notamment en matière d'assainissement. L’ONEMA assure également l’appui technique à plusieurs plans d’action nationaux, notamment les plans « anguilles », « PCB », « continuité écologique », « trame verte et bleue », et il gère le volet national du plan « Ecophyto », révisé en 2015. Actuellement, le conseil d’administration de l’ONEMA est constitué de 32 membres : pour moitié, des représentants de l’État et des 6 agences de l’eau ; pour moitié, d’élus et de représentants des usagers de l’eau représentant les comités de bassin, membres du Comité national de l’eau, ainsi que du président de la Fédération nationale de la pêche et de la protection du milieu aquatique.
@@ -6745,10 +6580,8 @@ L’établissement public Parcs nationaux de France (PNF) met en œuvre trois gr
 
 ### 1) Tableau des dépenses par destination en comptabilité budgétaire (AE/CP)
 
-### AAMP
-
 <!-- tableau id=p210-t222 pages=210 -->
-AAMP
+- **Titre** : AAMP
 
 | Destinations | Personnel › AE=CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6771,7 +6604,7 @@ AAMP
 <!-- /tableau -->
 
 <!-- tableau id=p210-t468 pages=210 -->
-ONEMA
+- **Titre** : ONEMA
 
 | Destinations | Personnel › AE=CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6789,10 +6622,8 @@ L’ONEMA a mis en place un service à comptabilité distincte depuis 2011 pour 
 <!-- p. 211 -->
 <!-- entete-page: PLF 2017 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 211 -->
 
-#### Dépenses par destination - Plan Ecophyto (service à comptabilité distincte)
-
 <!-- tableau id=p211-t127 pages=211 -->
-Dépenses par destination - Plan Ecophyto (service à comptabilité distincte)
+- **Titre** : Dépenses par destination - Plan Ecophyto (service à comptabilité distincte)
 
 | Destination | Personnel › AE=CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6803,10 +6634,8 @@ Dépenses par destination - Plan Ecophyto (service à comptabilité distincte)
 
 ### 2) Tableau des autorisations budgétaires
 
-### AAMP
-
 <!-- tableau id=p211-t286 pages=211 -->
-AAMP
+- **Titre** : AAMP
 
 | Dépenses | Dépenses › Montants › AE (A) | Dépenses › Montants › CP (B) | Recettes › Montants | Recettes |
 | --- | --- | --- | --- | --- |
@@ -6822,7 +6651,7 @@ AAMP
 <!-- /tableau -->
 
 <!-- tableau id=p211-t486 pages=211 -->
-Ce solde budgétaire déficitaire se traduit par un prélèvement sur la trésorerie non fléchée de l’établissement du montant équivalent, soit 240 K€. GIP ATEN
+- **Titre** : Ce solde budgétaire déficitaire se traduit par un prélèvement sur la trésorerie non fléchée de l’établissement du montant équivalent, soit 240 K€. GIP ATEN
 
 | Dépenses | Dépenses › Montants › AE (A) | Dépenses › Montants › CP (B) | Recettes › Montants | Recettes |
 | --- | --- | --- | --- | --- |
@@ -6842,10 +6671,8 @@ Ce solde budgétaire déficitaire se traduit par un prélèvement sur la trésor
 <!-- p. 212 -->
 <!-- entete-page: 212 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2017 -->
 
-### PNF
-
 <!-- tableau id=p212-t126 pages=212 -->
-PNF
+- **Titre** : PNF
 
 | Dépenses | Dépenses › Montants › AE (A) | Dépenses › Montants › CP (B) | Recettes › Montants | Recettes |
 | --- | --- | --- | --- | --- |
@@ -6861,7 +6688,7 @@ PNF
 <!-- /tableau -->
 
 <!-- tableau id=p212-t274 pages=212 -->
-Tableau d’équilibre financier
+- **Titre** : Tableau d’équilibre financier
 
 | Besoins (utilisation des financements) | Besoins (utilisation des financements) | Financements (couverture des besoins) | Financements (couverture des besoins) |
 | --- | --- | --- | --- |
@@ -6877,7 +6704,7 @@ Tableau d’équilibre financier
 <!-- /tableau -->
 
 <!-- tableau id=p212-t489 pages=212 -->
-ONEMA
+- **Titre** : ONEMA
 
 | Dépenses | Dépenses › Montants › AE (A) | Dépenses › Montants › CP (B) | Recettes › Montants | Recettes |
 | --- | --- | --- | --- | --- |
@@ -6897,10 +6724,8 @@ Ce solde budgétaire déficitaire se traduit par un prélèvement sur la trésor
 <!-- p. 213 -->
 <!-- entete-page: PLF 2017 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 213 -->
 
-#### Autorisations budgétaires - Plan Ecophyto (service à comptabilité distincte)
-
 <!-- tableau id=p213-t127 pages=213 -->
-Autorisations budgétaires - Plan Ecophyto (service à comptabilité distincte)
+- **Titre** : Autorisations budgétaires - Plan Ecophyto (service à comptabilité distincte)
 
 | Dépenses | Dépenses › Montants › AE (A) | Dépenses › Montants › CP (B) | Recettes › Montants | Recettes |
 | --- | --- | --- | --- | --- |
@@ -6921,7 +6746,7 @@ Autorisations budgétaires - Plan Ecophyto (service à comptabilité distincte)
 Ce solde budgétaire déficitaire se traduit par un prélèvement sur la trésorerie fléchée du plan Ecophyto du montant équivalent, soit 6 162 K€.
 
 <!-- tableau id=p213-t400 pages=213 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -6935,10 +6760,9 @@ Ce solde budgétaire déficitaire se traduit par un prélèvement sur la trésor
 | Total des besoins | 0 | Total des financements | 0 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p213-t600 pages=213 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p213-t600 pages=213 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -6972,10 +6796,9 @@ Le Conservatoire de l’espace littoral et des rivages lacustres (CELRL), établ
 
 Ses obligations de propriétaire impliquent pour le Conservatoire d’engager la réalisation de travaux de restauration du patrimoine naturel, culturel et bâti et de travaux d’aménagement des sites principalement destinés à améliorer l’accueil ou à faciliter certains usages, tout en assurant la préservation des espaces naturels. Une enveloppe de 14,9 millions d’euros a été consacrée en 2015 à la réalisation de travaux, notamment dans un objectif de renaturation des sites.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p215-t258 pages=215 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p215-t258 pages=215 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7004,7 +6827,7 @@ Le tableau « Financement de l’Etat » retrace les subventions partenariales  
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p216-t168 pages=216 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7020,7 +6843,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p216-t373 pages=216 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7034,7 +6857,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p216-t553 pages=216 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -7051,7 +6874,7 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 55 291 | 41 939 | Total des recettes | 41 997 |
 | Solde budgétaire (excédent) |  | 58 | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 Le Conservatoire du littoral bénéficie d’une partie du produit du droit de francisation des navires (plafonné) et de la taxe sur les passagers maritimes. Il reçoit par ailleurs des cofinancements des agences de l’eau et autres organismes, fonds européens, collectivités, interventions de l’Etat et dons et mécénat. En LFI 2016, le plafond de la principale ressource de l’établissement, le droit annuel de francisation et de navigation (DAFN), s’est élevé à 38,5 M€.
@@ -7062,7 +6885,7 @@ Le Conservatoire du littoral bénéficie d’une partie du produit du droit de f
 Les autres recettes sont constituées de recettes propres pour 1,3 M€ (notamment 0,37 M€ au titre de la taxe sur les passagers maritimes embarqués à destination d’espaces naturels protégés, recettes destinées à être reversées aux gestionnaires de sites sur présentation d’un rapport d’activité et financier), ainsi que de subventions pour 3,7 M€. En dépenses, le budget initial 2016 fixe une autorisation d’engagement à 55 M€ et des crédits de paiement à 42 M€. Ce niveau de crédits de paiement est moins élevé que les crédits budgétaires du budget initial 2015 (45 M€). Cet écart traduit pour l’essentiel un niveau de recettes confirmées au BI 2016 plus faible. Des cofinancements complémentaires seront inscrits à l’occasion des budgets rectificatifs. Le financement propre des investissements est maintenu à un niveau comparable à celui de 2015. Globalement, l’évolution des dépenses de fonctionnement progresse du fait de l’augmentation de la prise en compte de recettes partenariales fléchées sur des projets opérationnels (poursuite des programmes d’actions européens et internationaux notamment). Les recettes exceptionnelles provenant de la cession d’actifs (0,4 M€) sont affectées en dépense à l’investissement et permettent de maintenir, en 2016, un niveau de financement propre des dépenses d’investissement similaire à 2015. L’enveloppe d’investissement est répartie entre les acquisitions (13,7 M€), les aménagements sur les terrains et les bâtiments (7,9 M€), les opérations de démolition (1,4 M€), et les plans de gestion et études opérationnelles indispensables à la construction des projets et à la bonne gestion des sites (0,7 M€). Une enveloppe d’investissements nécessaires à l’activité de l’établissement (véhicules, informatique…) est également prévue et stable à hauteur de 0,7 M€. Le budget consacré aux travaux permet de mener des opérations sur l’ensemble du territoire, notamment le début des travaux importants de restauration du clos et couvert pour la mise en sécurité du Château de Certes (33) ou la démolition de ruines à Saint-Martin (978) avant restauration du site.
 
 <!-- tableau id=p217-t402 pages=217 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -7076,10 +6899,9 @@ Les autres recettes sont constituées de recettes propres pour 1,3 M€ (notamme
 | Total des besoins | 67 | Total des financements | 67 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p217-t614 pages=217 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p217-t614 pages=217 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7093,10 +6915,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 218 -->
 <!-- entete-page: 218 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p218-t148 pages=218 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p218-t148 pages=218 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7137,10 +6958,9 @@ Le Domaine national de Chambord, créé par l’article 230 de la loi du 23 fév
 <!-- p. 219 -->
 <!-- entete-page: PLF 2017 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 219 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p219-t148 pages=219 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p219-t148 pages=219 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7170,10 +6990,9 @@ Conformément à l’article 158 de la loi du 12 juillet 2010 portant engagement
 
 - la préservation de la biodiversité : Natura 2000, servitudes imposant des pratiques aux gestionnaires du terrain, droit de préempter ou d’acquérir à l’amiable un bien foncier font partie de ses attributions. Un projet de contrat d’objectifs et de performance sur la période 2016-2018 est actuellement en préparation et sera soumis fin 2016 au vote du conseil d’administration de l’établissement.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p219-t681 pages=219 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p219-t681 pages=219 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7192,7 +7011,7 @@ La subvention pour charges de service public accordée à l’EPMP en 2017 a ét
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p220-t192 pages=220 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7208,7 +7027,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p220-t398 pages=220 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7222,7 +7041,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p220-t578 pages=220 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -7239,7 +7058,7 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 2 317 | 3 013 | Total des recettes | 1 486 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 1 527 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 L’EPMP reçoit des financements publics de l'agence de l'eau Loire-Bretagne.
@@ -7248,7 +7067,7 @@ L’EPMP reçoit des financements publics de l'agence de l'eau Loire-Bretagne.
 <!-- entete-page: PLF 2017 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 221 -->
 
 <!-- tableau id=p221-t130 pages=221 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -7263,10 +7082,9 @@ L’EPMP reçoit des financements publics de l'agence de l'eau Loire-Bretagne.
 | Total des besoins | 1 527 | Total des financements | 1 527 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p221-t343 pages=221 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p221-t343 pages=221 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7276,10 +7094,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 694 | 694 | 649 | 783 | 879 | 1 300 | 95 | 236 | 2 317 | 3 013 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p221-t488 pages=221 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p221-t488 pages=221 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7323,10 +7140,9 @@ L’année 2017 sera marquée par : o La création de l’AFB et la préparation
 
 o Mise en œuvre du plan de requalification, o Déploiement du quasi-statut commun à l’AFB et ses partenaires, o Poursuite des opérations de déprécarisation des agents occupant des emplois sortis du décret-liste, o Mise en œuvre du RIFSEEP, o La mise en œuvre d’un nouveau fonctionnement budgétaire et comptable suite à la mise en place de la nouvelle gestion budgétaire et comptable publique (GBCP).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p223-t398 pages=223 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p223-t398 pages=223 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7347,7 +7163,7 @@ Au PLF 2017, le montant de la SCSP allouée à l’ONCFS demeure stable par rapp
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p224-t168 pages=224 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7363,7 +7179,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p224-t373 pages=224 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7377,7 +7193,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p224-t553 pages=224 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -7394,7 +7210,7 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 116 868 | 116 868 | Total des recettes | 116 881 |
 | Solde budgétaire (excédent) |  | 13 | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 Le plafond des redevances cynégétiques étant demeuré stable en LFI 2016 par rapport à la LFI 2015, la fiscalité affectée à l’établissement en 2016est resté à un niveau sensiblement égal à celui de l’année précédente, soit 74 312 M€.
@@ -7405,7 +7221,7 @@ Le plafond des redevances cynégétiques étant demeuré stable en LFI 2016 par 
 Pour mémoire, le compte financier 2015 intègre les produits et charges issues des opérations sur ressources affectées alors que le BI 2016 ne tient pas compte des recettes fléchées. Un important travail d’actualisation a été opéré par la Direction des affaires financières au premier semestre pour intégrer les anciennes ressources affectées dans le budget de l’établissement suivant les nouvelles règles du décret GBCP. Cette actualisation a été actée en juin 2016 par le conseil d’administration de l’établissement dans le cadre du second budget rectificatif.
 
 <!-- tableau id=p225-t218 pages=225 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -7421,10 +7237,9 @@ Pour mémoire, le compte financier 2015 intègre les produits et charges issues 
 
 Un montant de 10 K€ sur les 13 K€ d’excédent budgétaire prévisionnel seront portés à la trésorerie non fléchée de l’établissement.
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p225-t455 pages=225 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p225-t455 pages=225 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7440,10 +7255,9 @@ La répartition des dépenses par destination présentée diffère de celui int�
 <!-- p. 226 -->
 <!-- entete-page: 226 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p226-t148 pages=226 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p226-t148 pages=226 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7474,10 +7288,9 @@ Sur 12 départements métropolitains et 3 départements d’outre-mer (Guadeloup
 
 Les établissements des parcs garantissent l’accès à un espace préservé et reconnu, en offrant une reconnaissance nationale et internationale aux territoires, en accompagnant les collectivités locales dans leurs projets de développement durable. À noter que l’année 2016 a été marquée pour l’établissement « Parcs nationaux de France » par les travaux de préfiguration de l’Agence Française pour la Biodiversité (AFB) à laquelle il sera intégrée en 2017 (loi 2016-1087 du 8 août 2016 de reconquête de la biodiversité, de la nature et des paysages). La fonction de tête de réseau des Parcs nationaux sera reprise par l’AFB et les mutualisations mises en place par « Parcs nationaux de France » seront approfondies et renforcées dans le cadre du rattachement des Parcs nationaux à l’AFB (prévu lui aussi par loi susmentionnée).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p227-t268 pages=227 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p227-t268 pages=227 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7493,7 +7306,7 @@ La SCSP des parcs nationaux au PLF 2017 diminue de 1,8 M€ par rapport au monta
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p227-t608 pages=227 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7512,7 +7325,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 228 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p228-t130 pages=228 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -7526,7 +7339,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p228-t311 pages=228 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -7543,7 +7356,7 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 94 371 | 84 823 | Total des recettes | 78 749 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 6 074 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 Les données prises en compte dans ces tableaux sont issues des budgets rectificatifs les plus récents fournis par les établissements publics de parcs nationaux. Elles incluent les données de l’établissement public Parcs nationaux de France. Les données de certains parcs nationaux ont été corrigées sur l’inclusion des opérations d'ordre dans le compte de résultat. Il est à noter que les données budgétaires incluent celles du Conservatoire Botanique National (CBN) de Méditerranée, service à comptabilité distincte du Parc National de Port-Cros (dont les dépenses sont incluses dans la destination "Connaître et diffuser les connaissances du COB"), par cohérence avec la trésorerie issue de l'agence comptable et du fait de la prise en compte des ETPT du CBN dans le plafond d’emplois des parcs nationaux. La SCSP des parcs nationaux est donc majoré de 500 000 €, correspondant au versement de la SCSP par le programme 113 au CBN Méditerranéen. Le prélèvement sur fonds de roulement prévu à l'échelle de la brique des Parcs s'explique majoritairement par l'entrée en phase opérationnelle de projets d'investissement (Guyane) et de projets LIFE (Forêt sèche et Coexerun pour Réunion, Sirenia de réintroduction du Lamantin en Guadeloupe). Après avoir constaté comptablement les subventions afférentes (et avoir ainsi vu leur fonds de roulement augmenter), les budgets 2016 incluent les dépenses correspondantes d'où une baisse mécanique du fonds de roulement, à la fois par dégradation du résultat de l'exercice (hausse des charges de fonctionnement) que par l'équilibre du tableau de financement (hausse charges d'investissement). De manière conjoncturelle, le changement de logiciel comptable courant janvier 2016 (pour mise en conformité avec les nouvelles normes de Gestion budgétaire et comptable publique) a conduit à constater comptablement les charges à payer 2015 sur l'exercice 2016, d'où une dégradation additionnelle du résultat. Concernant les investissements, ceux-ci font l’objet d’une faible budgétisation dans le cadre des budgets initiaux, du fait d’une absence de visibilité par les établissements sur l’ensemble des financements de leurs projets d’investissement en début d'année. Hormis les acomptes éventuellement versés aux établissements à la signature des conventions d'attribution de subvention, les crédits de paiements des dotations en fonds propres allouées par le programme 113 entre chaque parc national sont effectivement attribués par la tutelle après arbitrage et présentation des justificatifs de la réalisation effective et du règlement des opérations par les établissements, afin de solder les autorisations d’engagement correspondantes qui ont été créés précédemment, parfois il y a plusieurs années. Le  montant de dotation en fonds propres inscrit dans le tableau de financement ci-dessus (1000 k€) n’apparaît pas dans le tableau agrégé des BI et BR des parcs nationaux en raison des décalages entre l’émission du titre de recettes en droits constatés par les établissements et les encaissements des dotations versées par le programme 113. Le chiffre des BR 2016 comporte uniquement les perspectives de titres de recettes que les parcs prévoient d’émettre en cours d’année et donc les subventions notifiées par le programme 113, et non les perspectives d’encaissements en trésorerie de ces subventions, qui correspondent aux prévisions de CP du programme 113 au tableau de financement de l’Etat. La différence entre le montant de charges de personnel inscrit au compte de résultat du BI 2016 (53 521 M€) et celui inscrit au tableau des autorisations budgétaires (53 695 M€) provient d’un décaissement, en 2016, par le parc national de Guyane, d’un montant de 174 k€ (allocations de retour à l’emploi) constaté en 2015.
@@ -7552,7 +7365,7 @@ Les données prises en compte dans ces tableaux sont issues des budgets rectific
 <!-- entete-page: PLF 2017 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 229 -->
 
 <!-- tableau id=p229-t316 pages=229 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -7569,10 +7382,9 @@ Les données prises en compte dans ces tableaux sont issues des budgets rectific
 
 Les opérations pour compte de tiers concernent principalement l'opérateur Parcs Nationaux de France, qui gère pour le compte des 10 Parcs nationaux, en qualité de mandataire, le mécénat de l'assureur GMF. Cette fonction sera assurée par l'AFB à partir de 2017. Des opérations pour compte de tiers liées à la gestion de la TVA collectée et déductible impactent également la trésorerie des parcs nationaux.
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p229-t590 pages=229 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p229-t590 pages=229 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7591,10 +7403,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 230 -->
 <!-- entete-page: 230 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p230-t162 pages=230 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p230-t162 pages=230 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -7794,7 +7605,7 @@ L’analyse des performances passées montre que l’exploitation des résultats
 ### INDICATEUR 1.1 Performances des modèles Arpège et Arôme de prévision numérique du temps mis en œuvre par Météo-France
 
 <!-- tableau id=p237-t183 pages=237 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7838,7 +7649,7 @@ Sous-indicateur 1.1.2 (modèle AROME) : La performance du modèle à échelle fi
 ### INDICATEUR 1.2 Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité
 
 <!-- tableau id=p238-t333 pages=238 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7869,7 +7680,7 @@ Les leviers de progrès font essentiellement appel à l’amélioration de la pr
 ### INDICATEUR 1.3 Qualité des prévisions météorologiques de Météo-France
 
 <!-- tableau id=p239-t208 pages=239 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7915,7 +7726,7 @@ L’indicateur 2.2 mesure la production des équipes de recherche et correspond 
 ### INDICATEUR 2.1 Montant des recettes de l'établissement sur le marché des professionnels
 
 <!-- tableau id=p240-t397 pages=240 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7942,7 +7753,7 @@ En 2017, il est prévu une évolution de + 0,9 M€ des recettes de l’établis
 ### INDICATEUR 2.2 Développement de l'activité de recherche au sein de l'établissement
 
 <!-- tableau id=p241-t171 pages=241 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7980,7 +7791,7 @@ Pour répondre à ce nouvel enjeu, en mutualisant les efforts et les ressources 
 ### INDICATEUR 3.1 Couverture du territoire en ortho-images numériques à forte résolution spatiale et temporelle
 
 <!-- tableau id=p242-t300 pages=242 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8015,7 +7826,7 @@ De façon globale, les leviers sur lesquels l’IGN peut agir sont : - l’autom
 ### INDICATEUR 3.2 Couverture du territoire par la représentation cadastrale parcellaire unique (RPCU)
 
 <!-- tableau id=p243-t273 pages=243 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8048,7 +7859,7 @@ Le calendrier de production, revu pour prendre en compte le besoin d’évolutio
 ### INDICATEUR 3.3 Précision de l'inventaire forestier statistique
 
 <!-- tableau id=p244-t184 pages=244 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8093,7 +7904,7 @@ Dans le cadre de cet objectif, l’IGN cherchera en particulier à :
 ### INDICATEUR 4.1 Financement de l'institut par des ressources propres
 
 <!-- tableau id=p245-t347 pages=245 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8148,7 +7959,7 @@ Au-delà, l’IGN a déjà démontré son aptitude à valoriser ses compétences
 ### INDICATEUR 5.1 Taux de placement à un an des élèves
 
 <!-- tableau id=p247-t171 pages=247 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8172,7 +7983,7 @@ Le maintien d’un taux de placement supérieur à 90 % permet de vérifier l’
 ### INDICATEUR 5.2 Reconnaissance scientifique de la recherche
 
 <!-- tableau id=p247-t470 pages=247 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8204,10 +8015,8 @@ L’indice de citation à deux ans des publications peut comporter de fortes var
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p248-t255 pages=248 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8217,10 +8026,8 @@ L’indice de citation à deux ans des publications peut comporter de fortes var
 | Total | 502 657 712 | 15 000 | 502 672 712 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p248-t416 pages=248 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8235,10 +8042,8 @@ L’indice de citation à deux ans des publications peut comporter de fortes var
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p249-t255 pages=249 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -8248,10 +8053,8 @@ L’indice de citation à deux ans des publications peut comporter de fortes var
 | Total | 293 330 794 | 16 000 | 293 346 794 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p249-t416 pages=249 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -8264,10 +8067,8 @@ L’indice de citation à deux ans des publications peut comporter de fortes var
 <!-- p. 250 -->
 <!-- entete-page: 250 Expertise, information géographique et météorologie Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p250-t237 pages=250 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -8284,10 +8085,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p251-t224 pages=251 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8303,10 +8102,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 Le programme 159 "Expertise, information géographique et météorologie" regroupe à compter du PLF 2017 les politiques transversales au service de la transition écologique au travers notamment des subventions pour charges de service public des trois opérateurs suivants : Centre d’études et d’expertise pour les risques, l’environnement, la mobilité et l’aménagement (Cérema), Institut national de l’information géographique et forestière (IGN) et Météo-France. En conséquence, le programme 170 « Météorologie » est supprimé et le Cérema est basculé du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durable » vers le programme 159.
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p251-t562 pages=251 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8317,10 +8114,9 @@ MESURES DE TRANSFERTS
 
 L'IGN bénéficie au PLF 2017 d'un montant de 502 309 € de transfert de crédits au titre de la gratuité des données publiques.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p251-t734 pages=251-252 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p251-t734 pages=251-252 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -8354,20 +8150,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p253-t187 pages=253 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 119 610 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 292 685 370 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 292 685 370 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 70 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p253-t322 pages=253 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -8379,10 +8171,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 502 742 712 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p253-t542 pages=253 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -8398,10 +8188,8 @@ Les subventions pour charges de service public destinées aux opérateurs repré
 
 ACTION N° 11 42,4 %
 
-### Etudes et expertise en matière de développement durable
-
 <!-- tableau id=p254-t222 pages=254 -->
-Etudes et expertise en matière de développement durable
+- **Titre** : Etudes et expertise en matière de développement durable
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8413,10 +8201,8 @@ L’action 11 du programme 159 « Expertise, information géographique et mété
 
 Le Cérema est un établissement public à caractère administratif créé le 1 er janvier 2014 par la loi n° 2013-431 du 28 mai 2013 et le décret n° 2013-1273 du 27 décembre 2013. Ce centre de ressources et d’expertise scientifique et technique interdisciplinaire apporte son concours à l’élaboration, à la mise en œuvre et à l’évaluation des politiques publiques du MEEM et du MLHD dans ses différents domaines de compétence, offrant une vision transversale au service du développement durable. La présentation des actions du Cérema, de son budget, de ses effectifs et de son investissement fait l’objet du chapitre « Opérateurs » qui est consacré aux opérateurs relevant du programme 159.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p254-t482 pages=254 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8429,10 +8215,8 @@ Le Cérema consacre 93 % de sa SCSP pour financer ses dépenses de personnel. Le
 
 ACTION N° 12 18,7 %
 
-### Information géographique et cartographique
-
 <!-- tableau id=p254-t678 pages=254 -->
-Information géographique et cartographique
+- **Titre** : Information géographique et cartographique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8474,10 +8258,8 @@ Cette action concerne également le fonctionnement du secrétariat permanent du 
 
 Enfin, l’État soutient les activités d’animation exercées par l’Association française pour l’information géographique (AFIGÉO) pour la communauté des acteurs du domaine de l’information géographique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p256-t386 pages=256 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8568,10 +8350,8 @@ L’État soutient les activités d’animation de l’Association française po
 
 ACTION N° 13 38,8 %
 
-### Météorologie
-
 <!-- tableau id=p259-t530 pages=259 -->
-Météorologie
+- **Titre** : Météorologie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8623,10 +8403,8 @@ Actuellement, les principaux axes de recherche menés par Météo-France sont le
 
 - les recherches dans les domaines étroitement liés à la météorologie (qualité de l’air et impact de la météorologie sur les pollutions accidentelles, hydrologie et prévision des crues, océanographie hauturière et côtière, gestion des zones côtières). La contribution de Météo-France repose notamment sur la simulation numérique couplant l’atmosphère à d’autres milieux en interaction (dérives de pollutions marines, prévision de crues, etc.) ou à la chimie et à la dynamique atmosphérique (prévision de la qualité de l’air, dispersion de pollutions accidentelles) et sur la mise à disposition des données et produits pertinents dont il dispose.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p261-t462 pages=261 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8673,10 +8451,9 @@ Mediterranean Experiment), visant à mieux comprendre et représenter les phéno
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p263-t294 pages=263 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p263-t294 pages=263 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8688,10 +8465,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p263-t509 pages=263 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8708,10 +8483,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 264 -->
 <!-- entete-page: 264 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2017 -->
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p264-t162 pages=264 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) | LFI 2016 (3) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -8721,10 +8494,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1)  La réalisation 2015 reprend la présentation du RAP 2015. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p264-t319 pages=264 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -8787,10 +8558,9 @@ Le contrat d'objectifs et de performance (COP) 2017-2021 fixe quatre orientation
 
 - mobiliser les leviers d'efficience permis par les évolutions scientifiques et techniques, pour satisfaire des ambitions nouvelles au service de la société, tout en poursuivant une gestion rigoureuse des ressources. Il convient de souligner par ailleurs qu'un suivi annuel de l'ensemble des actions présentes dans les contrats d'objectifs et de performance successifs est réalisé. S'agissant du précédent COP, les bilans intermédiaires établis en 2013, 2014, 2015 et 2016 montrent le respect global du plan de marche fixé par le contrat et ont confirmé la pertinence des orientations stratégiques que l’État avait assignées à l’opérateur.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p266-t494 pages=266 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p266-t494 pages=266 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8830,7 +8600,7 @@ En complément de la subvention pour charges de service public versée par l’�
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p267-t458 pages=267 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -8846,7 +8616,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p267-t664 pages=267 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -8863,7 +8633,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: 268 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p268-t130 pages=268 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8880,11 +8650,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 370 824 | 378 374 | Total des recettes | 377 799 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 575 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p268-t349 pages=268 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -8901,10 +8671,9 @@ Autorisations budgétaires (en milliers d’euros)
 
 Les mouvements précisés ci-dessous pour la trésorerie « fléchée » sont principalement liés aux subventions perçues (provenant de la Direction générale de la prévention des risques) dans le cadre du projet PUMA (modernisation du réseau de radars), avec des décalages entre les subventions (généralement versées par anticipation) et les dépenses associées. S'agissant des recettes fléchées, une contribution du compte d'affectation spéciale « Immobilier » liée à l'opération de construction de la salle de calcul est attendue à hauteur de 5,5 M€.
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p268-t636 pages=268 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p268-t636 pages=268 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8937,10 +8706,9 @@ S'agissant des autres montants intégrés dans ce tableau, il convient de rappel
 
 - les dépenses d'investissement inscrites sur la ligne "Fonctions supports" correspondent principalement aux opérations d'entretien du patrimoine immobilier de l'établissement et restent très contenues par rapport aux besoins réels.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p269-t472 pages=269 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p269-t472 pages=269 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -8964,7 +8732,7 @@ La prévision 2017des emplois sous plafond de Météo-France tient compte du sch
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
 <!-- tableau id=p270-t176 pages=270 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Prévision de crédits à recevoir au titre de 2017 (3) | Prévision de consommation en 2017 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -8987,10 +8755,9 @@ Il apporte ainsi un soutien à la définition, à la mise en œuvre et à l’é
 
 La rapidité des évolutions techniques, économiques et sociétales, et notamment l’évolution importante du cadre réglementaire relatif à la mise à disposition des données publiques, va conduire à devoir ajuster à nouveau ces orientations dans le cadre de l’élaboration d’un nouveau COP.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p270-t712 pages=270-271 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p270-t712 pages=270-271 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9013,7 +8780,7 @@ NB : Le BI 2016 de l’IGN anticipe les mises en réserve initiale. Il n’a ain
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p271-t409 pages=271 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -9029,7 +8796,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p271-t614 pages=271 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -9081,7 +8848,7 @@ Les investissements (13,53 M€) comprennent la production immobilisée des base
 Le solde entre recettes et dépenses d’investissement implique un prélèvement sur fonds de roulement de 3,03 M€.
 
 <!-- tableau id=p273-t263 pages=273 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9095,11 +8862,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 199 333 | 171 610 | Total des recettes | 171 578 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 32 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p273-t500 pages=273 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -9120,10 +8887,9 @@ Néanmoins, cette prévision de déficit est en amélioration par rapport au com
 <!-- p. 274 -->
 <!-- entete-page: 274 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2017 -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p274-t148 pages=274 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p274-t148 pages=274 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9138,10 +8904,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 
 En 2016, l’IGN a construit pour la première fois un budget comprenant 6 destinations (ajout de la destination 6 relative aux activités support). Ce budget fait apparaître que 79% des crédits sont affectés aux missions de l’IGN. La fonction support intègre les dépenses prévisionnelles relatives à la gestion immobilière et logistique des bâtiments occupés par l’IGN, ainsi que les dépenses de communication et d’informatique support.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p274-t480 pages=274 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p274-t480 pages=274 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -9167,7 +8932,7 @@ La prévision d’ETPT hors plafond reste, en 2016, à son niveau 2015 de 63 ETP
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
 <!-- tableau id=p275-t176 pages=275 -->
-En tant que bénéficiaire final (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2015 (1) | Consommation réalisée cumulée au 31/12/2015 (1) | Prévision de crédits reçus au titre de 2016 (2) | Prévision de consommation en 2016 (2) | Prévision de crédits à recevoir au titre de 2017 (3) | Prévision de consommation en 2017 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -9183,10 +8948,9 @@ En tant que bénéficiaire final (en milliers d’euros)
 <!-- p. 276 -->
 <!-- entete-page: 276 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2017 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p276-t146 pages=276 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p276-t146 pages=276 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9204,7 +8968,7 @@ Le montant de la subvention pour charges de service public (SCSP) inscrit au PLF
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p276-t437 pages=276 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -9220,7 +8984,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p276-t643 pages=276 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -9237,7 +9001,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: PLF 2017 Expertise, information géographique et météorologie OPÉRATEURS Programme n° 159 277 -->
 
 <!-- tableau id=p277-t130 pages=277 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9254,11 +9018,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 246 871 | 246 526 | Total des recettes | 246 619 |
 | Solde budgétaire (excédent) |  | 93 | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p277-t349 pages=277 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -9276,10 +9040,9 @@ Le compte financier 2015 du Cérema a été voté le 9 mars 2016. Le budget init
 
 Évolutions 2015-2016 : - charge de personnel : baisse tenant compte de la valorisation de la diminution du plafond d’emplois de l’établissement ; - dotation aux amortissements : l’écart provient d’un ajustement des biens acquis par le Cérema et des biens transférés par l’État ; - ressources propres : la baisse n’est pas significative. La  diminution est directement liée à la réévaluation à la baisse des reprises sur amortissements et dotation. - le montant de dépenses d’investissement est en baisse de 0,43 M€ par rapport au budget initial de 2015.
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p277-t725 pages=277-278 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p277-t725 pages=277-278 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9302,10 +9065,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 278 -->
 <!-- entete-page: 278 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p278-t393 pages=278 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p278-t393 pages=278 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -9471,10 +9233,8 @@ et l’Institut national de l’environnement industriel et des risques (INERIS)
 
 En cas de dangers graves pour les personnes, l’État a la possibilité de recourir à l’expropriation des biens concernés. Dans une optique de redéveloppement des territoires impactés par l’activité minière passée, il est important de déterminer les conditions de prise en compte des risques résiduels miniers (notamment par l’adoption de plans de prévention des risques miniers) dans l’aménagement et l’urbanisme des territoires concernés. Les études d’aléas sur les risques miniers et les mouvements de terrain nécessaires sont pratiquement toutes terminées. Il conviendra, le cas échéant, de lancer des études complémentaires afin d’affiner le diagnostic, voire d’étendre le périmètre de ces études aux sites d’entreposage des résidus miniers et aux questions d’émanations de gaz.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p284-t276 pages=284 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -9523,7 +9283,7 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 ### INDICATEUR 1.1 mission Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT)
 
 <!-- tableau id=p285-t727 pages=285 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9577,7 +9337,7 @@ La prévision actualisée 2016 est ainsi revue légèrement à la baisse par rap
 ### INDICATEUR 1.2 Taux d'approbation des PPRT
 
 <!-- tableau id=p287-t256 pages=287 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9612,7 +9372,7 @@ Le MEEM évalue en amont la dangerosité et l’impact des substances et produit
 ### INDICATEUR 2.1 Efficacité du fonds déchets
 
 <!-- tableau id=p288-t171 pages=288 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9647,7 +9407,7 @@ Si les catastrophes naturelles sont rarement évitables, il existe des moyens d�
 ### INDICATEUR 3.1 Nombre de communes couvertes par un PPR
 
 <!-- tableau id=p289-t171 pages=289 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9665,7 +9425,7 @@ Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Les prévis
 ### INDICATEUR 3.2 Prévention des inondations
 
 <!-- tableau id=p289-t550 pages=289 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9724,7 +9484,7 @@ L'ASN propose au Gouvernement la réglementation qui encadre les activités nucl
 ### INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- tableau id=p291-t606 pages=291 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9734,7 +9494,7 @@ L'ASN propose au Gouvernement la réglementation qui encadre les activités nucl
 Précisions méthodologiques
 
 <!-- tableau id=p291-t719 pages=291-292 -->
-Les décisions individuelles sont classées en six catégories avec des délais associés variant de 4 à 12 mois selon la catégorie :
+- **Titre** : Les décisions individuelles sont classées en six catégories avec des délais associés variant de 4 à 12 mois selon la catégorie :
 
 | Catégories de décision | Délai deréférence |
 | --- | --- |
@@ -9773,7 +9533,7 @@ ASTRID, « petits réacteurs »,…). Autant de dossiers qui demanderont un inve
 ### INDICATEUR 4.2 Connaissance de l’action de l’ASN
 
 <!-- tableau id=p293-t171 pages=293 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9826,10 +9586,8 @@ L’ASN développera ses actions d’information à l’égard du grand public a
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p295-t255 pages=295 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9840,10 +9598,8 @@ L’ASN développera ses actions d’information à l’égard du grand public a
 | Total | 44 924 373 | 120 002 222 | 4 970 000 | 70 304 000 | 240 200 595 | 1 062 700 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p295-t453 pages=295 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9859,10 +9615,8 @@ L’ASN développera ses actions d’information à l’égard du grand public a
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p296-t255 pages=296 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9873,10 +9627,8 @@ L’ASN développera ses actions d’information à l’égard du grand public a
 | Total | 41 931 062 | 119 897 346 | 3 970 000 | 116 769 195 | 282 567 603 | 1 100 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p296-t453 pages=296 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9890,10 +9642,8 @@ L’ASN développera ses actions d’information à l’égard du grand public a
 <!-- p. 297 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 297 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p297-t237 pages=297 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -9926,10 +9676,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p298-t352 pages=298 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p298-t352 pages=298 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts locaux, prises en charge par l'État, contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -9937,10 +9686,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 | Coût total des dépenses fiscales8 |  | 1 | 1 | 1 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p298-t534 pages=298 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p298-t534 pages=298 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -9957,10 +9705,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p299-t224 pages=299 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9973,10 +9719,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p299-t472 pages=299 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9985,10 +9729,8 @@ MESURES DE TRANSFERTS
 | Solde des transferts | \+159 305 | \+65 068 | \+224 373 | -305 276 | -305 276 | -80 903 | -80 903 | \+4 |  |
 <!-- /tableau -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p299-t609 pages=299 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Plafond autorisé pour 2016 (1) | Effet des mesures de périmètre pour 2017 (2) | Effet des mesures de transfert pour 2017 (3) | Effet des corrections techniques pour 2017 (4) | Impact des schémas d’emplois pour 2017 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2016 sur 2017 | dont impact des schémas d'emplois 2017 sur 2017 | Plafond demandé pour 2017 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10027,10 +9769,9 @@ S’agissant des emplois sous plafond, la structure des emplois de l’ASN (422 
 
 - 10,4 % d’agents de catégorie C. L’essentiel des effectifs de l’ASN est constitué de fonctionnaires et de contractuels qui représentent près de 82 % de l’ensemble de ses personnels. Qu’ils soient techniques ou administratifs, de corps d’ingénieurs ou de corps de santé, leur présence, historiquement importante, est complétée par des agents d’autres origines.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p300-t514 pages=300 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p300-t514 pages=300 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10049,10 +9790,8 @@ Le schéma d’emplois se traduit par un solde positif de +30 ETP.
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p301-t176 pages=301 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2016 ETPT | PLF 2017 ETPT |
 | --- | --- | --- |
@@ -10065,10 +9804,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 392 | 422 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p301-t335 pages=301 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -10076,10 +9813,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 422 |
 <!-- /tableau -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p301-t452 pages=301 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés |  |  | Effectifs partiellement gérés (inclus dans le plaf ond d'emplois) |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -10101,10 +9836,8 @@ L’ASN contribue, en lien avec les établissements concernés, à la gestion de
 <!-- p. 302 -->
 <!-- entete-page: 302 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p302-t138 pages=302 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2016 | PLF 2017 |
 | --- | --- | --- |
@@ -10127,10 +9860,9 @@ La contribution employeur au compte d’affectation spéciale « pensions » est
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires et celui relatif à la cotisation employeur au Fonds national d’aide au logement (FNAL) s’élèvent à environ 0,75 M€.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p302-t451 pages=302 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p302-t451 pages=302 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -10167,10 +9899,8 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 
 La rubrique « Rebasage de dépenses au profil atypique hors GIPA » d’un montant de 8,3 M€ correspond essentiellement au montant prévisionnel de fongibilité asymétrique nécessaire pour permettre la prise en charge des personnels mis à disposition par l’IRSN, le CEA, l’AP-HP, l’ANDRA et le SDIS du Val d’Oise auprès de l’ASN. Il fait l’objet d’une fongibilité en cours d’année afin de procéder au remboursement de ces organismes, qui assurent la paie de ces personnels. Ce mouvement également réalisé en gestion 2016 fait par ailleurs l’objet d’un débasage du socle d’exécution.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p303-t236 pages=303 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10185,10 +9915,8 @@ L’estimation des coûts entrée-sortie repose sur les coûts constatés au cou
 
 En complément de la mesure de revalorisation de la valeur du point fonction publique intervenue au 1 er juillet 2016 à hauteur de 0,6 %, en 2017, une seconde revalorisation de la valeur du point Fonction publique à hauteur de 0,6 % interviendra avec effet au 1er février 2017. Le coût de cette mesure, pour la seule année 2017, est de 0,1 M€ HCAS.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p303-t527 pages=303 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2017 | Coût 2017 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10206,10 +9934,8 @@ L’impact du « Glissement – Vieillesse – Technicité » (GVT) est lié à 
 <!-- p. 304 -->
 <!-- entete-page: 304 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p304-t138 pages=304 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2017 |
 | --- | --- | --- |
@@ -10222,10 +9948,8 @@ PRESTATIONS SOCIALES
 | Total |  | 120 000 |
 <!-- /tableau -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p304-t294 pages=304 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -10245,7 +9969,7 @@ Par ailleurs, l’ASN a également conclu avec les associations chargées de la 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p304-t675 pages=304 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10259,7 +9983,7 @@ Génération CPER 2007-2014
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 305 -->
 
 <!-- tableau id=p305-t150 pages=305 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10269,7 +9993,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p305-t280 pages=305 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2017 | CP sur engagements à couvrir après 2017 |
 | --- | --- |
@@ -10284,10 +10008,9 @@ Les montants renseignés proviennent d'une enquête effectuée auprès des DREAL
 
 Les crédits du P. 181 consommés en 2016 et prévus en 2017 dans le cadre des CPER de la génération 2015-2020 résultent d’une enquête effectuée auprès des BOP régionaux concernés. La totalité des crédits contractualisés pour les CPER 2015-2020 pour le fonds de prévention des risques naturels majeurs (FPRNM) s’élève à 517 954 000 euros.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p305-t514 pages=305-306 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p305-t514 pages=305-306 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -10326,20 +10049,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p307-t191 pages=307 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 181 471 283 |  | 95 810 338 | 49 031 024 | 228 250 597 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p307-t322 pages=307 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -10351,10 +10070,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 186 487 424 | 82 386 363 | 58 569 016 | 97 146 716 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p307-t542 pages=307 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -10370,10 +10087,8 @@ Les engagements non couverts par les crédits de paiement fin 2016 intègrent un
 
 ACTION N° 01 43,6 %
 
-### Prévention des risques technologiques et des pollutions
-
 <!-- tableau id=p308-t208 pages=308 -->
-Prévention des risques technologiques et des pollutions
+- **Titre** : Prévention des risques technologiques et des pollutions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10404,10 +10119,8 @@ La mise en œuvre de cette action implique également le Laboratoire national d�
 
 Pour 2017, 1 958  ETPT seront consacrés à cette action. Ces effectifs sont portés par l’action miroir 16 du P217.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p309-t298 pages=309 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10423,10 +10136,8 @@ Pour 2017, 1 958  ETPT seront consacrés à cette action. Ces effectifs sont por
 | Total | 104 682 946 | 89 452 946 |
 <!-- /tableau -->
 
-### DEPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p309-t500 pages=309 -->
-DEPENSES DE FONCTIONNEMENT
+- **Titre** : DEPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10435,10 +10146,8 @@ DEPENSES DE FONCTIONNEMENT
 | Total | 57 331 946 | 55 931 946 |
 <!-- /tableau -->
 
-### DEPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p309-t632 pages=309 -->
-DEPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DEPENSES DE FONCTIONNEMENT COURANT
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -10572,10 +10281,8 @@ Sur un plan administratif, l’application de gestion et d’instruction par int
 
 Une réserve de 3 400 000 € est intégrée à la dotation de l'action 1 pour faire face aux frais de justice liés aux contentieux pendants.
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p313-t540 pages=313 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -10592,10 +10299,8 @@ Concernant le BRGM, 1 904 604 € en AE et CP permettent de financer différente
 <!-- p. 314 -->
 <!-- entete-page: 314 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### DEPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p314-t149 pages=314 -->
-DEPENSES D’INVESTISSEMENT
+- **Titre** : DEPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10610,10 +10315,8 @@ Amélioration de la qualité sonore et agents physiques (ondes électromagnétiq
 
 Un total de 100 000 € en AE et CP est prévu pour l’acquisition de matériels informatiques et matériels de mesures dans les domaines du bruit et des vibrations.
 
-### DEPENSES D’INTERVENTION
-
 <!-- tableau id=p314-t371 pages=314 -->
-DEPENSES D’INTERVENTION
+- **Titre** : DEPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10623,10 +10326,8 @@ DEPENSES D’INTERVENTION
 | Total | 47 251 000 | 33 421 000 |
 <!-- /tableau -->
 
-### TRANSFERT AUX ENTREPRISES
-
 <!-- tableau id=p314-t550 pages=314 -->
-TRANSFERT AUX ENTREPRISES
+- **Titre** : TRANSFERT AUX ENTREPRISES
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -10646,10 +10347,8 @@ La loi du 30 juillet 2003 prévoit la mise en œuvre (sur le site industriel au-
 
 * Plan National Santé Environnement 3 (PNSE 3) : 1 250 000 € Le troisième PNSE a été adopté en novembre 2014 pour la période 2015-2019. Ce troisième PNSE devra être doté d’un budget, en particulier sur la question des risques émergents pour lesquels il faut améliorer les connaissances et la gestion (air intérieur, nanoparticules, ondes et champs électromagnétiques). Il faut également poursuivre les programmes sur la connaissance de l’exposition de la population aux facteurs de risques environnementaux (programme de bio-surveillance, et cohorte Elfe...). Enfin, le plan d’actions sur la qualité de l’air intérieur a été intégré au PNSE3. La mise en œuvre de ces actions doit se poursuivre avec le soutien des travaux de l’Observatoire de la Qualité de l’Air Intérieur (OQAI) et avec l’appui technique du Centre Scientifique et Technique du Bâtiment (CSTB). *  Perturbateurs endocriniens : 500 000 € Mise en œuvre de la stratégie « perturbateurs endocriniens » et notamment de son volet « recherche ». Il s’agit d’animer la communauté scientifique sur le thème des perturbateurs endocriniens pour favoriser les échanges interdisciplinaires et soutenir des appels à projets thématiques et les échanges orientés vers la recherche appliquée. D’autre part, il s’agit de soutenir une plate-forme associant public et privé pour la pré-validation de méthodes de tests des substances chimiques.
 
-### TRANSFERT AUX COLLECTIVITES TERRITORIALES
-
 <!-- tableau id=p315-t374 pages=315 -->
-TRANSFERT AUX COLLECTIVITES TERRITORIALES
+- **Titre** : TRANSFERT AUX COLLECTIVITES TERRITORIALES
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -10661,10 +10360,8 @@ TRANSFERT AUX COLLECTIVITES TERRITORIALES
 
 L’article L. 515-19 du Code de l’environnement prévoit un financement par l’État, les collectivités territoriales et les industriels à l’origine du risque, des mesures de délaissement et d’expropriation prises en application des PPRT. La circulaire du 3 mai 2007 fixant le pourcentage de financement de l’État aux mesures foncières décidées dans le cadre du PPRT prévoit trois niveaux possibles selon les cas de figure, de 25 %, 30 % et 40 % du coût total. Il est attendu qu’en moyenne sur le territoire, la participation de l’État sera au final d’un tiers des montants nécessaires. Par ailleurs, un dispositif de financement par défaut a été voté dans le cadre de la LFI 2012, prévoyant une participation forfaitaire d’un tiers de chaque partie appelée au financement dès lors qu’une année s’est écoulée après l’approbation du PPRT sans que les co-financeurs ne signent de convention prévoyant une participation respective différente. Les montants seront néanmoins très différents sur l’ensemble des  394 PPRT (près de la moitié d’entre eux ne connaîtront pas de mesure foncière tandis que quelques dizaines de plans coûteront plusieurs dizaines de millions d’euros). En 2017, 33 850 000 € en AE et 10 000 000 € en CP seront consacrés aux mesures foncières.
 
-### TRANSFERT AUX AUTRES COLLECTIVITES
-
 <!-- tableau id=p315-t677 pages=315 -->
-TRANSFERT AUX AUTRES COLLECTIVITES
+- **Titre** : TRANSFERT AUX AUTRES COLLECTIVITES
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -10704,10 +10401,8 @@ Les subventions d’un total de 1 400 000 € dans le domaine « du bruit et age
 
 ACTION N° 09 24,1 %
 
-### Contrôle de la sûreté nucléaire et de la radioprotection
-
 <!-- tableau id=p317-t164 pages=317 -->
-Contrôle de la sûreté nucléaire et de la radioprotection
+- **Titre** : Contrôle de la sûreté nucléaire et de la radioprotection
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10787,10 +10482,8 @@ La prévision de recettes est de 400 000 € et concerne:
 
 - l’activité d’expertise au sein du network SITEX II.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p319-t270 pages=319 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10805,10 +10498,8 @@ La prévision de recettes est de 400 000 € et concerne:
 
 Les effectifs de l’ASN qui sont directement budgétés sur le programme 181 sont détaillés dans la partie « Dépenses de personnel ».
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p319-t474 pages=319 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10948,10 +10639,8 @@ Depuis la LFI 2012, l’ASN bénéficie d’une mesure exceptionnelle de recrute
 
 La dépense assurée hors fongibilité s’établit pour 2017 à 1 100 000  € en AE et en CP.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p323-t535 pages=323 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10969,10 +10658,8 @@ La dépense s’établit pour 2017 à 150 000 € en AE et en CP.
 <!-- p. 324 -->
 <!-- entete-page: 324 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p324-t136 pages=324 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10995,10 +10682,8 @@ L’ASN alloue aussi des subventions à des organisations ou à des organismes, 
 
 ACTION N° 10 16,6 %
 
-### Prévention des risques naturels et hydrauliques
-
 <!-- tableau id=p324-t554 pages=324 -->
-Prévention des risques naturels et hydrauliques
+- **Titre** : Prévention des risques naturels et hydrauliques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -11075,10 +10760,8 @@ La prévision de recettes prévue pour 2017 est de 462 700 € en AE et CP.
 
 Pour 2017,1 255 ETPT seront consacrés à cette action. Ces effectifs sont portés par l’action miroir 16 du P217.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p327-t220 pages=327 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11094,10 +10777,8 @@ Pour 2017,1 255 ETPT seront consacrés à cette action. Ces effectifs sont port�
 | Total | 39 817 649 | 39 466 151 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p327-t433 pages=327 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11108,10 +10789,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### RISQUES NATURELS
 
-### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p327-t581 pages=327 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11124,10 +10803,8 @@ Connaissance, surveillance et information préventive sur les risques naturels :
 <!-- p. 328 -->
 <!-- entete-page: 328 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC3
-
 <!-- tableau id=p328-t136 pages=328 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC3
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC3
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11150,10 +10827,8 @@ Connaissance et surveillance sur les risques naturels - Subventions opérateurs 
 
 ### RISQUES HYDRAULIQUES
 
-### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p328-t570 pages=328 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11189,10 +10864,8 @@ Entretien des digues domaniales de l’État : Les crédits prévus (2 500 000 �
 
 Les crédits prévus (200 000 € en AE et CP) sont destinés au développement et à la maintenance de l’outil de suivi PAPI/PSR initié fin 2013 et à l’assistance à maîtrise d’ouvrage dans le cadre de la mise en œuvre du Plan Submersion Marine pour mener les missions et en assurer le suivi.
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p329-t626 pages=329 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11210,10 +10883,8 @@ Prévision des crues – subventions IRSTEA et INERIS : les dépenses prévues (
 
 Sécurité des ouvrages hydrauliques – subvention IRSTEA et INERIS : les dépenses prévues (400 000 € en AE et CP) contribuent à la connaissance et la prévention hydrauliques, en particulier en matière de sécurité des ouvrages hydrauliques. Elles servent aussi à l’appui technique national mis en place par le MEEM/DGPR d’une part au profit des services régionaux (DREAL) de contrôle de la sécurité des ouvrages hydrauliques et d’autre part au développement de méthodes et d’outils d’évaluation du risque engendré par ces ouvrages.
 
-### DEPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p330-t277 pages=330 -->
-DEPENSES D’INVESTISSEMENT
+- **Titre** : DEPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11224,10 +10895,8 @@ DEPENSES D’INVESTISSEMENT
 
 ### RISQUES HYDRAULIQUES
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES
-
 <!-- tableau id=p330-t435 pages=330 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES
 
 | Catégorie | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11254,10 +10923,8 @@ Les dépenses permettent également la réalisation des travaux de réfection de
 
 Acquisitions de modèles dans le cadre de la fin du premier cycle et démarrage du nouveau cycle de la directive européenne 2007/60/EC relative à l’évaluation et la gestion des risques d’inondation : Les dépenses prévues (500 000 € en AE et CP) répondent aux besoins d’expertises et d’études dans le cadre de la mise à jour des plans de gestion des risques d’inondation (PGRI) qui incombent à l’État à l’horizon 2018 puis tous les 6 ans en application des dispositions prévues par L.566-3 du code de l’environnement. La mise à jour de ces plans de gestion nécessitent l’acquisition de données, la préparation de dossiers, l’organisation de réunions à l’échelle des bassins de risques (plus de 120 territoires à risques importants d’inondation).
 
-### DÉPENSES POUR IMMOBILISATIONS INCORPORELLES
-
 <!-- tableau id=p331-t338 pages=331 -->
-DÉPENSES POUR IMMOBILISATIONS INCORPORELLES
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS INCORPORELLES
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11267,10 +10934,8 @@ DÉPENSES POUR IMMOBILISATIONS INCORPORELLES
 
 Sécurité des ouvrages hydrauliques : Les dépenses prévues (300 000 € en AE et CP) permettent la poursuite de l’action engagée depuis 2010 pour l'amélioration de la capitalisation et la fiabilité des données relatives aux ouvrages hydrauliques de protection, et en particulier pour le remplacement et l’amélioration des fonctionnalités de la base de données SIOUH. Il est notamment programmé dans le cadre de la  phase 5, la création d’une interface internet avec les collectivités territoriales. Ces données sont nécessaires pour les gestionnaires et propriétaires des ouvrages dans le cadre des nouvelles mesures légales mises en place récemment.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p331-t537 pages=331 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11281,10 +10946,8 @@ DÉPENSES D’INTERVENTION
 
 ### RISQUES NATURELS
 
-### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
-
 <!-- tableau id=p331-t695 pages=331 -->
-TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
+- **Titre** : TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11297,10 +10960,8 @@ TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
 Travaux urgents de prévention / protection des risques naturels : Cette enveloppe est programmée (1 000 000 € en AE et CP) pour financer les travaux de prévention ou de protection urgents contre les risques naturels des collectivités territoriales qui ne peuvent bénéficier du FPRNM. Les crédits sont principalement utilisés pour des travaux de restauration des ouvrages de protection (confortement, reprise de digues, enrochements…), de remise en état des lieux (déblaiement, restauration du lit des cours d’eau…), de sécurisation liée à des mouvements de terrain.
 
-### TRANSFERTS AUX AUTRES COLLECTIVITÉS
-
 <!-- tableau id=p332-t238 pages=332 -->
-TRANSFERTS AUX AUTRES COLLECTIVITÉS
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11318,10 +10979,8 @@ Pour les différents organismes de formation et partenaires qui développent des
 
 ### RISQUES HYDRAULIQUES
 
-### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
-
 <!-- tableau id=p332-t643 pages=332 -->
-TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
+- **Titre** : TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11336,10 +10995,8 @@ Programmes d’action de prévention des inondations (PAPI) : La participation g
 
 Les dépenses prévues en 2017 (2 503 000 € en AE et CP) concernent le financement des personnels embauchés par les collectivités pour animer, suivre et coordonner ces programmes de travaux. L’État participe à hauteur de 24 000 € par PAPI et par année.  Au total, c’est un financement pour environ 80 PAPI complets ou d’intention déjà labellisés à fin 2016 et pour une vingtaine de labellisation pour 2017 qui est prévue.
 
-### TRANSFERTS AUX AUTRES COLLECTIVITÉS
-
 <!-- tableau id=p333-t212 pages=333 -->
-TRANSFERTS AUX AUTRES COLLECTIVITÉS
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 |  | AE 2016 | CP 2016 |
 | --- | --- | --- |
@@ -11381,10 +11038,8 @@ Le détail des prévisions du FPRNM est décrit dans l’annexe « jaune » rela
 
 ACTION N° 11 15,8 %
 
-### Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites
-
 <!-- tableau id=p334-t319 pages=334 -->
-Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites
+- **Titre** : Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -11413,10 +11068,8 @@ L’action est coordonnée au niveau central par le service des risques technolo
 
 Pour 2017, 35 ETPT seront consacrés à cette action. Ces effectifs sont portés par l’action miroir 16 du P217.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p335-t532 pages=335 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11431,10 +11084,8 @@ Pour 2017, 35 ETPT seront consacrés à cette action. Ces effectifs sont portés
 | Total | 37 900 000 | 37 900 000 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p335-t721 pages=335 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11447,7 +11098,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- entete-page: 336 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p336-t153 pages=336 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11459,10 +11110,8 @@ L’État s’est donné comme objectif d’établir un « état des lieux » sy
 
 Sur les zones à aléas, selon l’évaluation des enjeux c'est-à-dire de la présence d’infrastructures ou personnes susceptibles d’être soumis à ces aléas, il peut être proposé aux préfets de prescrire un plan de prévention des risques miniers (PPRM). Lorsque des mesures techniques de mise en sécurité ne seront pas raisonnablement envisageables ou suffisantes, un PPRM peut prescrire des mesures d’urbanisme sur les zones d’aléas. Il est prévu de financer sur les crédits du programme 181 les frais d’études, de cartographie et de reproduction nécessaires à l’élaboration des PPRM. Il y a actuellement une vingtaine de PPRM prescrits non approuvés. D’autres pourraient aussi être prescrits à l’avenir, notamment dans la région Nord-Pas-de-Calais. Le coût de réalisation d’un PPRM étant évalué à 30 000 € et la réalisation de 6 PPRM par an étant un objectif raisonnable, la dépense annuelle prévisible est de 180 000 €.
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p336-t467 pages=336 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11514,10 +11163,8 @@ Ces évolutions se traduisent par une lente décroissance des effectifs depuis p
 
 - du besoin d’assurer, avec le renouvellement des effectifs, un certain recouvrement (périodes de formation, de compagnonnage, etc.) ; il est indispensable dans ce cadre que le savoir-faire des anciens agents de CdF puisse être transféré à des agents du BRGM.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p337-t700 pages=337 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11527,10 +11174,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 338 -->
 <!-- entete-page: 338 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES
-
 <!-- tableau id=p338-t136 pages=338 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11546,10 +11191,8 @@ Dans les prochaines années, le nombre d’immeubles concernés sera vraisemblab
 
 Il est néanmoins difficile de prévoir l’évolution dans les années à venir des besoins en expropriation dont il paraît pertinent de maintenir une enveloppe équivalente aux années précédentes. Sur un « rythme » équivalent aux années précédentes, il est prévu un besoin pour 2017 de 520 000 €.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p338-t443 pages=338 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11558,10 +11201,8 @@ DÉPENSES D’INTERVENTION
 | Total | 8 750 000 | 8 750 000 |
 <!-- /tableau -->
 
-### TRANSFERTS AUX MÉNAGES
-
 <!-- tableau id=p338-t576 pages=338 -->
-TRANSFERTS AUX MÉNAGES
+- **Titre** : TRANSFERTS AUX MÉNAGES
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11579,10 +11220,8 @@ Par ailleurs, l’article L.421-17 du code des assurances prévoit l’indemnisa
 
 Les crédits nécessaires à ces indemnisations sont par nature estimatifs puisqu’ils dépendent de la survenue d’un dommage minier. Ils ne sont mobilisés que dans la limite de l’éligibilité des demandes. Néanmoins, même si on peut anticiper une baisse des besoins sur des zones qui ont déjà fait l’objet d’actions dans les années passées, on peut d’ores et déjà prévoir une augmentation prévisible des indemnisations dues au sinistre de Lochwiller, ville où un forage géothermique défectueux a causé des mouvements de terrain d’ampleur.
 
-### TRANSFERTS AUX ENTREPRISES
-
 <!-- tableau id=p339-t286 pages=339 -->
-TRANSFERTS AUX ENTREPRISES
+- **Titre** : TRANSFERTS AUX ENTREPRISES
 
 |  | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -11610,10 +11249,9 @@ Pour ces travaux de mise en sécurité, 7 450 000 € sont nécessaires et ont �
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p340-t294 pages=340 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p340-t294 pages=340 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11627,10 +11265,8 @@ Les subventions pour charges de service public sont destinées à 6 opérateurs 
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p340-t596 pages=340 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11645,10 +11281,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 341 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Prévention des risques Programme n° 181 341 -->
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p341-t162 pages=341 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) | LFI 2016 (3) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -11658,10 +11292,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1)  La réalisation 2015 reprend la présentation du RAP 2015. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p341-t311 pages=341 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -11733,10 +11365,9 @@ Par ailleurs, l’ADEME est en charge de l’orientation, de la programmation et
 
 Enfin, ces programmes sont complétés par un soutien à la réduction de l’impact environnemental des entreprises (11 M€ en 2016), au développement et à la mise à disposition de l’expertise au service de l’État et des collectivités (17 M€ en 2016), à la qualité de l’air (1 M€ en 2016) et aux actions à l’international (3 M€ en 2016).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p344-t378 pages=344 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p344-t378 pages=344 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11753,7 +11384,7 @@ FINANCEMENT DE L’ÉTAT
 Au titre du PIA 3, l’ADEME se verra affecter 1 000 M€. Ce montant est ouvert en AE uniquement, via les pro-grammes 422 et 423 et abondera par la suite un compte de tiers indépendant du budget de l’ADEME. Dans le cadre de la gouvernance particulière des PIA, il permettra de financer les actions « Démonstrateurs et territoires d’innovation de grande ambition » pour 700 M€, « Accélération du développement des écosystèmes d’innovation performants » pour 150 M€, et le « Concours d’innovation » pour 150 M€.
 
 <!-- tableau id=p344-t691 pages=344 -->
-Ressources fiscales affectées Dans le cadre du plafonnement inscrit dans l’article 46 de la LFI 2012 modifié, la fraction de TGAP reversée à l’ADEME est stabilisée en 2017 à 448,7 M€.
+- **Titre** : Ressources fiscales affectées Dans le cadre du plafonnement inscrit dans l’article 46 de la LFI 2012 modifié, la fraction de TGAP reversée à l’ADEME est stabilisée en 2017 à 448,7 M€.
 
 | Pour mémoire : Taxes affectées à l'ADEME (en k €) | 2015 (1) | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -11769,7 +11400,7 @@ Ressources fiscales affectées Dans le cadre du plafonnement inscrit dans l’ar
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p345-t168 pages=345 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11785,7 +11416,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p345-t373 pages=345 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11812,7 +11443,7 @@ Le budget 2016 voté par le conseil d’administration de l’ADEME inclut, au n
 <!-- entete-page: 346 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p346-t130 pages=346 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11829,11 +11460,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 696 239 | 608 875 | Total des recettes | 484 417 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 124 458 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p346-t349 pages=346 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -11850,10 +11481,9 @@ Autorisations budgétaires (en milliers d’euros)
 
 Le prélèvement sur fonds de roulement de 90 M€ a été comptabilisé en tant que « Autres décaissements sur comptes de tiers ».
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p346-t586 pages=346 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p346-t586 pages=346 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11864,17 +11494,16 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Déchets et économie circulaire |  |  | 22 449 | 12 591 | 166 051 | 138 022 | 500 | 1 078 | 189 000 | 151 691 |
 | Ressources propres | 2 500 | 2 500 | 5 853 | 5 159 | 273 | 10 222 |  |  | 8 626 | 17 881 |
 | Total | 80 961 | 80 961 | 113 588 | 83 205 | 496 343 | 438 243 | 5 347 | 6 466 | 696 239 | 608 875 |
-<!-- /tableau -->
 
-Avertissement : Suite à la mise en place du nouveau règlement pour la gestion budgétaire et comptable publique, les dépenses 2016 par destination sont présentées en crédits de paiement : elles n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs et sont retraitées des charges à payées N/N-1, ce qui génère des écarts avec les montants inscrits dans le compte de résultat prévisionnel.
+- **Note** : Suite à la mise en place du nouveau règlement pour la gestion budgétaire et comptable publique, les dépenses 2016 par destination sont présentées en crédits de paiement : elles n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs et sont retraitées des charges à payées N/N-1, ce qui génère des écarts avec les montants inscrits dans le compte de résultat prévisionnel.
+<!-- /tableau -->
 
 <!-- p. 347 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Prévention des risques Programme n° 181 347 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p347-t148 pages=347 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p347-t148 pages=347 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -11904,7 +11533,9 @@ En 2010, 4 programmes du PIA ont été confiés à l’ADEME pour un montant ini
 
 Sur ces montants, 200 M€ ont été prélevés au profit de la Banque de l’Industrie, 150 M€ ont été redéployés vers le fonds Ecotechnologies ADEME – BPI France dédié aux PME (non inclus dans les tableaux ci-dessous), créé par avenant de mai 2012 aux conventions Etat – ADEME. Pour ce fond l’ADEME reste en charge de la sélection des dossiers dans le cadre des appels à manifestations d’intérêt (AMI) qu’elle lance, ainsi que de leur instruction. Enfin, trois nouveaux redéploiements ont été décidés par le Gouvernement début 2013 et au premier semestre 2014 pour un prélèvement total de 370 M€. Par la suite, 160 M€ ont été redéployés par décision du Premier Ministre en date du 5 novembre 2015, puis 150 M€ par décision du 29 avril 2016.
 
-<!-- tableau id=p347-t623 pages=347 unite="(en millions d’euros)" -->
+<!-- tableau id=p347-t623 pages=347 -->
+- **Unité** : (en millions d’euros)
+
 | Actions | Budget Initial | Banque de l’industrie | Abondement fonds PME | Redéploiement 2013 | PIA 2 | Redéploiement 2013-2014 | Redéploiement. 2015 | Redéploiement. 2016 | Budget Actuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Démonstrateurs de la transition écologique et énergétique | 1 850 | -150 | -120 | -15 | 800 | -355 | -50 | -150 | 1 810 |
@@ -11920,7 +11551,7 @@ Les fonds sont déployés soit sous forme de subventions, soit sous forme d’im
 MOBILISATION DES CREDITS D’INVESTISSEMENTS D’AVENIR
 
 <!-- tableau id=p348-t179 pages=348 -->
-La présentation des engagements et des paiements relative aux crédits issus du PIA I et du PIA II ressort en synthèse comme suit :
+- **Titre** : La présentation des engagements et des paiements relative aux crédits issus du PIA I et du PIA II ressort en synthèse comme suit :
 
 | En tant qu’opérateur intermédiaire › Crédits reçus en 2010 et 2014 au titre des dépenses d’avenir (1) › Crédits Crédits consommés engagés | En tant qu’opérateur intermédiaire › Consommation réalisée cumulée au 31/12/2015 › Crédits Crédits consommés engagés | Prévision de consommation en 2016 (2) › Crédits Crédits consommés engagés | (en milliers d’euros) › Prévision de consommation en 2017 (3) › Crédits Crédits consommés engagés |
 | --- | --- | --- | --- |
@@ -11943,8 +11574,9 @@ La présentation des engagements et des paiements relative aux crédits issus du
 
 De plus, 839 M€ sont programmés sur les différents AMI en cours.
 
-<!-- tableau id=p348-t474 pages=348 unite="(en milliers d’euros)" -->
-Pour 2016 et 2017, la décomposition par programme des engagements et décaissements des actions en cours est la suivante :
+<!-- tableau id=p348-t474 pages=348 -->
+- **Titre** : Pour 2016 et 2017, la décomposition par programme des engagements et décaissements des actions en cours est la suivante :
+- **Unité** : (en milliers d’euros)
 
 | actions | Prévision de consommation en 2016 › Engagements | Prévision de consommation en 2016 › Décaissements | Prévision de consommation en 2017 › Engagements | Prévision de consommation en 2017 › Décaissements |
 | --- | --- | --- | --- | --- |
@@ -11962,10 +11594,9 @@ Acteur-clé du volet santé dans le cadre de l’élaboration du troisième plan
 <!-- p. 349 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Prévention des risques Programme n° 181 349 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p349-t148 pages=349 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p349-t148 pages=349 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -11987,10 +11618,9 @@ Dans le cadre de la poursuite de ses activités d’expertise et d’appui aux p
 
 Le programme 181 ne contribue que pour partie au financement du BRGM. La présentation générale de l’établissement ainsi qu’un état détaillé du financement État sont présentés dans le volet opérateur du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires »  (programme chef de file).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p349-t518 pages=349 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p349-t518 pages=349 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -12017,10 +11647,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 En 2017, il est prévu pour l'IRSTEA une dotation de 1,8 M€ en AE et en CP pour ses activités d'amélioration des connaissances sur les différents risques naturels et l'influence du changement climatique sur les aléas, les études sur la prévision des crues et la sécurité des ouvrages hydrauliques. La présentation générale de l’établissement se trouve dans le programme chef de file P172 « Recherches scientifiques et technologiques pluridisciplinaires ».
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p350-t271 pages=350 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p350-t271 pages=350 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -12051,10 +11680,9 @@ Le GIP GEODERIS est un groupement d’intérêt public régi par la convention s
 <!-- p. 351 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Prévention des risques Programme n° 181 351 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p351-t158 pages=351 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p351-t158 pages=351 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12066,7 +11694,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p351-t313 pages=351 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12082,7 +11710,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p351-t519 pages=351 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12100,10 +11728,9 @@ Les montants des tableaux précédents constituent le compte financier voté hor
 <!-- p. 352 -->
 <!-- entete-page: 352 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p352-t172 pages=352 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p352-t172 pages=352 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -12234,10 +11861,9 @@ Le contrat d’objectifs 2016-2020 de l’INERIS décline l’activité de reche
 <!-- p. 355 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Prévention des risques Programme n° 181 355 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p355-t158 pages=355 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p355-t158 pages=355 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12253,7 +11879,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p355-t375 pages=355 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12269,7 +11895,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p355-t580 pages=355 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12286,7 +11912,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: 356 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p356-t130 pages=356 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12300,11 +11926,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 84 956 | 76 454 | Total des recettes | 70 079 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 6 375 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p356-t349 pages=356 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -12319,10 +11945,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 6 375 | Total des financements | 6 375 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p356-t561 pages=356 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p356-t561 pages=356 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12338,10 +11963,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 357 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Prévention des risques Programme n° 181 357 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p357-t148 pages=357 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p357-t148 pages=357 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -12361,10 +11985,9 @@ Le schéma d’emplois de l’INERIS en 2017 est de -11 ETP en ETP = ETPT.
 
 Un transfert de 3,88 M€ est prévu pour 2017 sur le programme 181 pour l’activité de Météo-France dans le domaine de la prévision des crues. La présentation générale de l'établissement se trouve dans le programme 170 «Météorologie», programme chef de file.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p357-t425 pages=357 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p357-t425 pages=357 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -12387,10 +12010,9 @@ La subvention pour charges de service public attribuée pour l'exercice 2017 à 
 <!-- p. 358 -->
 <!-- entete-page: 358 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p358-t148 pages=358 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p358-t148 pages=358 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -12508,7 +12130,7 @@ Les principaux leviers d’action du programme en ce domaine sont le crédit d�
 ### INDICATEUR 1.1 Efficience du fonds chaleur renouvelable de l'ADEME
 
 <!-- tableau id=p363-t680 pages=363 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12561,7 +12183,7 @@ Ces engagements sont exprimés en émissions, mais la considération des émissi
 ### INDICATEUR 2.1 Emissions de gaz à effet de serre par habitant
 
 <!-- tableau id=p365-t342 pages=365 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12573,7 +12195,7 @@ Précisions méthodologiques
 Ci-dessus : émissions de gaz à effet de serre par habitant incluant le bilan net des puits et sources d’émissions induites par les changements d’usage des terres (en millions de tonnes équivalent carbone/habitant (MtCO2eq/hab)).
 
 <!-- tableau id=p365-t484 pages=365 -->
-Cet indicateur peut être utilement complété par les deux indicateurs suivants :
+- **Titre** : Cet indicateur peut être utilement complété par les deux indicateurs suivants :
 
 |  | Unité › MtCO2eq/hab | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12609,10 +12231,8 @@ Les émissions par habitant constatées en 2015 sont plus élevées que celle co
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p367-t255 pages=367 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12623,10 +12243,8 @@ Les émissions par habitant constatées en 2015 sont plus élevées que celle co
 | Total | 21 570 785 | 434 700 500 | 456 271 285 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p367-t421 pages=367 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12642,10 +12260,8 @@ Les émissions par habitant constatées en 2015 sont plus élevées que celle co
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p368-t255 pages=368 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -12656,10 +12272,8 @@ Les émissions par habitant constatées en 2015 sont plus élevées que celle co
 | Total | 22 528 640 | 484 702 471 | 507 231 111 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p368-t420 pages=368 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -12673,10 +12287,8 @@ Les émissions par habitant constatées en 2015 sont plus élevées que celle co
 <!-- p. 369 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 369 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p369-t237 pages=369 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -12699,10 +12311,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
-
-<!-- tableau id=p370-t352 pages=370-372 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
+<!-- tableau id=p370-t352 pages=370-372 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -12736,10 +12347,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
 <!-- p. 372 -->
 <!-- entete-page: 372 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p372-t498 pages=372 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p372-t498 pages=372 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts locaux, prises en charge par l'État, contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -12752,10 +12362,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 <!-- p. 373 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 373 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p373-t147 pages=373 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p373-t147 pages=373 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -12769,10 +12378,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p374-t224 pages=374 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12786,7 +12393,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p374-t435 pages=374 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12795,7 +12402,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p374-t537 pages=374 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2017 | CP sur engagements à couvrir après 2017 |
 | --- | --- |
@@ -12809,10 +12416,9 @@ Bien que la surveillance de la qualité de l’air ne participe pas directement 
 <!-- p. 375 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 375 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p375-t168 pages=375 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p375-t168 pages=375 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -12839,20 +12445,16 @@ Les opérateurs subventionnés par le programme 174 reflètent les priorités du
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p376-t191 pages=376 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 9 704 385 |  | 503 366 399 | 505 506 362 | 7 564 422 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p376-t322 pages=376 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -12863,10 +12465,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 456 971 285 | 5 054 450 | 1 259 172 | 550 800 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p376-t537 pages=376 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -12880,10 +12480,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 ACTION N° 01 0,9 %
 
-### Politique de l'énergie
-
 <!-- tableau id=p377-t222 pages=377 -->
-Politique de l'énergie
+- **Titre** : Politique de l'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12903,10 +12501,8 @@ Cette action recouvre l’ensemble des activités de l’État concourant à sat
 
 - favoriser la réduction de l’impact sanitaire et environnemental de la consommation énergétique en limitant les pollutions ainsi que les rejets liquides ou gazeux liés à l’extraction et à l’utilisation des combustibles, en particulier les émissions de gaz à effet de serre. L’action est conduite par la Direction générale de l’énergie et du climat (DGEC) qui veille à la sécurité des approvisionnements ainsi qu’à l’utilisation d’énergies compétitives sûres et plus propres. Elle assure le suivi des sociétés EDF, ENGIE et AREVA. Elle exerce la tutelle de l’État sur des organismes publics qui contribuent à la mise en œuvre de la politique de l’énergie, comme l’Agence nationale pour la gestion des déchets radioactifs (ANDRA). Enfin, elle veille à l’articulation entre la politique de l'énergie et les autres politiques mises en œuvre par l’État, qu’il s’agisse d’environnement ou de politiques sectorielles. Les moyens de la politique de l’énergie s’appuient sur le réseau des directions régionales de l’environnement, de l’aménagement et du logement (DREAL), chargées de la mise en œuvre, au plan local, de la politique énergétique et dont les moyens de fonctionnement figurent dans le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ».
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p377-t658 pages=377 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12976,10 +12572,8 @@ L’article R. 142-31 du code de l’énergie prévoit que les frais de fonction
 
 ACTION N° 04 92,8 %
 
-### Gestion économique et sociale de l'après-mines
-
 <!-- tableau id=p379-t732 pages=379 -->
-Gestion économique et sociale de l'après-mines
+- **Titre** : Gestion économique et sociale de l'après-mines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12992,10 +12586,8 @@ Gestion économique et sociale de l'après-mines
 
 Cette action assure en particulier le financement et le versement de prestations diverses aux retraités ou retraités anticipés des mines fermées et de certaines mines et ardoisières en activité. Sont notamment prises en charge les prestations de chauffage et de logement, les pensions de retraites anticipées, les allocations de raccordement et de pré-raccordement et les indemnités conventionnelles de cessation anticipée d’activité. À ce titre, cette action comporte l’exercice de la tutelle sur l’Agence nationale pour la garantie des droits des mineurs (ANGDM). Elle permet de garantir les droits sociaux des mineurs en cas de fermeture d’entreprises minières et ardoisières. Elle accompagne par un soutien financier la mise en place de plans sociaux. L’action finance enfin les retraites de certains retraités des industries électriques et gazières. Il s’agit des anciens agents français des établissements publics, offices et sociétés concessionnaires de services publics d’Algérie, du Maroc, de Tunisie et d’Outre-mer.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p380-t292 pages=380 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13068,10 +12660,8 @@ Compte tenu de la cessation d’activité des agents de la mission FIBM (compos�
 
 ACTION N° 05 6,0 %
 
-### Lutte contre le changement climatique
-
 <!-- tableau id=p383-t492 pages=383 -->
-Lutte contre le changement climatique
+- **Titre** : Lutte contre le changement climatique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13086,10 +12676,8 @@ Les objectifs de l’action sont organisés autour de cinq axes stratégiques af
 
 -mobiliser l’ensemble de la société internationale sur les enjeux, les solutions et les attitudes à adopter face au changement climatique et à la pollution atmosphérique. L’action contribue à soutenir techniquement le rôle d’impulsion et de mobilisation qu’a la France au niveau européen et sur la scène internationale, en encourageant les réponses innovantes et communes à ces problèmes nouveaux, incluant une approche globale de l’atmosphère, en application des décisions prises lors de la conférence des Parties sur le changement climatique – COP21 – à Paris ; - mobiliser l’ensemble des outils réglementaires et incitatifs afin de réduire les émissions de polluants atmosphériques, notamment les particules et les oxydes d’azote pour lesquels les normes réglementaires dans l’air ne sont pas respectées. Les politiques nationales, régionales et locales sont à renforcer. Concernant la sécurité et l’émission des véhicules, l’action recouvre l’élaboration des textes réglementaires relatifs aux véhicules et à leur immatriculation, l’encadrement des opérateurs du contrôle technique périodique et la fonction d’autorité compétente pour la délivrance des réceptions communautaires ou nationales des véhicules et de leurs équipements. La mise en œuvre de l’action mobilise la direction générale de l’énergie et du climat, et en particulier le service climat et efficacité énergétique, les DREAL, le centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema) et les préfectures. La mise en œuvre de l’action implique en outre le laboratoire central de surveillance de la qualité de l’air (LCSQA) qui comprend le laboratoire national de métrologie et d’essais (LNE), l’École des Mines de Douai – ARMINES et l’INERIS, le centre interprofessionnel technique de pollution atmosphérique (CITEPA), l'Union technique de l'automobile, du motocycle et du cycle (UTAC) et les associations agréées pour la surveillance et la qualité de l’air (AASQA). L’ADEME intervient aussi sur cette action.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p384-t466 pages=384 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13111,10 +12699,8 @@ Les objectifs de l’action sont organisés autour de cinq axes stratégiques af
 
 ACTION N° 06 0,2 %
 
-### Soutien
-
 <!-- tableau id=p385-t492 pages=385 -->
-Soutien
+- **Titre** : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13124,10 +12710,8 @@ Soutien
 
 Cette action est conduite par la sous-direction des affaires générales et de la synthèse.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p385-t643 pages=385 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13176,10 +12760,9 @@ Ce montant couvre notamment :
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p387-t294 pages=387 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p387-t294 pages=387 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -13191,10 +12774,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p387-t509 pages=387 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13211,10 +12792,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 388 -->
 <!-- entete-page: 388 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2017 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p388-t150 pages=388 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -13273,10 +12852,9 @@ Un nouveau contrat d’objectifs portant sur la période 2017-2021 est en cours 
 <!-- p. 390 -->
 <!-- entete-page: 390 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2017 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p390-t158 pages=390 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p390-t158 pages=390 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13291,7 +12869,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p390-t352 pages=390 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13307,7 +12885,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p390-t558 pages=390 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13329,8 +12907,9 @@ L’augmentation des dépenses sur l’année 2016 est principalement liée à l
 
 Avertissement : les dépenses 2016 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et provisions
 
-<!-- tableau id=p391-t168 pages=391 unite="(En milliers d’euros)" -->
-pour risques et charges.
+<!-- tableau id=p391-t168 pages=391 -->
+- **Titre** : pour risques et charges.
+- **Unité** : (En milliers d’euros)
 
 | Destination Prévsion 2016 | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -13342,10 +12921,9 @@ pour risques et charges.
 | Total | 66 334 | 232 208 | 0 | 37 327 | 335 869 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p391-t353 pages=391 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p391-t353 pages=391 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -13366,7 +12944,7 @@ Le schéma d’emplois de l’ANDRA s’établit à - 4 ETP en 2017 (ETP = ETPT)
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p391-t566 pages=391 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2015 (2) › Crédits consommés | Prévision de consommation en 2016 (2) › Crédits engagés | Prévision de consommation en 2016 (2) › Crédits consommés | Prévision de consommation en 2017 (3) › Crédits engagés | Prévision de consommation en 2017 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13394,10 +12972,9 @@ L'Agence est placée sous la double tutelle du Ministre charge des mines et du M
 
 L’Agence assure également, depuis le 1er avril 2012, la gestion de l’action sanitaire et sociale (ASS) du régime minier de sécurité sociale. Le financement des dépenses correspondantes (prestations, masse salariale et fonctionnement) est assuré principalement par un transfert du régime minier de sécurité sociale (47,521 M€ en 2016). Les dépenses et les recettes afférentes à la gestion de l’ASS, qui relèvent au sein de l’Agence d’un service à comptabilité distincte, ne sont donc pas retracées dans les tableaux ci-après. Les effectifs correspondants (188,41 ETP / 184,65 ETPT au 31 décembre 2015) ne figurent pas non plus dans le tableau des emplois de l’opérateur.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p392-t586 pages=392 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p392-t586 pages=392 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13414,7 +12991,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p393-t168 pages=393 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13430,7 +13007,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p393-t373 pages=393 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13451,7 +13028,7 @@ Quant aux ressources propres, qui proviennent notamment des refacturations d’a
 <!-- entete-page: 394 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p394-t130 pages=394 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13465,11 +13042,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 436 002 | 435 392 | Total des recettes | 409 216 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 26 176 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p394-t349 pages=394 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -13484,10 +13061,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 36 073 | Total des financements | 36 073 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p394-t561 pages=394 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p394-t561 pages=394 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13504,10 +13080,9 @@ En ce qui concerne les investissements, le montant de 0,840 M€ correspond aux 
 <!-- p. 395 -->
 <!-- entete-page: PLF 2017 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 395 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p395-t148 pages=395 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p395-t148 pages=395 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -13532,10 +13107,9 @@ Le CITEPA est lié avec la DGEC par une convention pluriannuelle d’objectifs s
 <!-- p. 396 -->
 <!-- entete-page: 396 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2017 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p396-t158 pages=396 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p396-t158 pages=396 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13549,7 +13123,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p396-t340 pages=396 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13565,7 +13139,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p396-t546 pages=396 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13585,8 +13159,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2016 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et provisions
 
-<!-- tableau id=p397-t168 pages=397 unite="(En milliers d’euros)" -->
-pour risques et charges.
+<!-- tableau id=p397-t168 pages=397 -->
+- **Titre** : pour risques et charges.
+- **Unité** : (En milliers d’euros)
 
 | Destination Prévsion 2016 | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -13599,10 +13174,9 @@ pour risques et charges.
 | Total | 2 014 | 1 263 |  | 16 | 3 293 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p397-t342 pages=397 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p397-t342 pages=397 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -13696,7 +13270,7 @@ La maquette du programme 345 est inchangée.
 ### INDICATEUR 1.1 Nombre de ménages bénéficiaires
 
 <!-- tableau id=p402-t358 pages=402 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13726,10 +13300,8 @@ La prévision tient compte de la délibération du 13 juillet 2016 de la Commiss
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p403-t255 pages=403 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13741,10 +13313,8 @@ La prévision tient compte de la délibération du 13 juillet 2016 de la Commiss
 | Total | 5 330 000 | 2 542 670 000 | 2 548 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p403-t441 pages=403 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13761,10 +13331,8 @@ La prévision tient compte de la délibération du 13 juillet 2016 de la Commiss
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p404-t255 pages=404 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -13777,10 +13345,8 @@ La prévision tient compte de la délibération du 13 juillet 2016 de la Commiss
 | Total | 5 700 000 | 2 043 900 000 | 2 049 600 000 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p404-t454 pages=404 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -13796,10 +13362,8 @@ La prévision tient compte de la délibération du 13 juillet 2016 de la Commiss
 <!-- p. 405 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 405 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p405-t237 pages=405 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -13817,10 +13381,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p406-t224 pages=406 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13857,10 +13419,8 @@ A compter de 2017, les crédits du programme 345 permettront de compenser l’in
 
 Par ailleurs, les crédits destinés à financer le dispositif de « compensation carbone » sont transférés en base au programme 134, ce qui représente 116,7 M€ en PLF 2017.
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p407-t252 pages=407 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13874,20 +13434,16 @@ MESURES DE TRANSFERTS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p408-t191 pages=408 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 |  |  | 2 049 600 000 | 2 049 600 000 |  |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p408-t322 pages=408 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -13898,10 +13454,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 2 548 000 000 |  |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p408-t542 pages=408 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -13915,10 +13469,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 ACTION N° 01 54,2 %
 
-### Solidarité avec les zones non interconnectées au réseau métropolitain
-
 <!-- tableau id=p409-t222 pages=409 -->
-Solidarité avec les zones non interconnectées au réseau métropolitain
+- **Titre** : Solidarité avec les zones non interconnectées au réseau métropolitain
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13935,7 +13487,7 @@ Plus précisément, les charges liées à la production d’électricité dans l
 - des surcoûts d’achat d’électricité dans le cadre de contrats conclus entre les producteurs tiers et les fournisseurs historiques, dans le cadre de contrats de gré à gré. Cela concerne principalement les installations thermiques de production d’électricité (charbon, fioul,…). Le soutien aux EnR dans les ZNI est quant à lui financé par le programme 764 du CAS « Transition énergétique ». Les surcoûts d’achat sont calculés comme l’écart entre le prix auquel le fournisseur historique achète l’électricité à un producteur tiers et la part production du tarif réglementé de vente. Cela représente 746,6 M€ en 2017.
 
 <!-- tableau id=p409-t604 pages=409 -->
-Ces charges se répartissent par zone de la façon suivante :
+- **Titre** : Ces charges se répartissent par zone de la façon suivante :
 
 | Zone | Surcoût de production de l’opérateur historique (M€) | Surcoût d’achat à des producteurs tiers (M€) | Surcoût total (M€) |
 | --- | --- | --- | --- |
@@ -13954,10 +13506,8 @@ Ces charges se répartissent par zone de la façon suivante :
 <!-- p. 410 -->
 <!-- entete-page: 410 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p410-t156 pages=410 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13968,10 +13518,8 @@ Ces charges se répartissent par zone de la façon suivante :
 
 ACTION N° 02 19,5 %
 
-### Protection des consommateurs en situation de précarité énergétique
-
 <!-- tableau id=p410-t296 pages=410 -->
-Protection des consommateurs en situation de précarité énergétique
+- **Titre** : Protection des consommateurs en situation de précarité énergétique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14008,10 +13556,8 @@ La dépense liée aux chèques émis en 2017 s’élève à 28 M€, dont 26 M�
 
 Celle liée aux chèques émis en 2016 s’élève à 28,7 M€, dont 26 M€ pour la valeur des chèques et 2,7 M€ de frais de gestion de l’ASP. Le dispositif n’ayant été finalisé qu’en mai 2016, cette dépense n’a pas pu être budgétisée en LFI 2016, ce qui a abouti à diminuer les crédits disponibles pour la compensation des charges chez les opérateurs. L’inscription de ce montant dans les crédits de cette sous-action 02.05 permet de régulariser cette compensation dès 2017.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p411-t430 pages=411 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14024,10 +13570,8 @@ Celle liée aux chèques émis en 2016 s’élève à 28,7 M€, dont 26 M€ po
 
 ACTION N° 03 22,2 %
 
-### Soutien à la cogénération
-
 <!-- tableau id=p411-t600 pages=411 -->
-Soutien à la cogénération
+- **Titre** : Soutien à la cogénération
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14056,10 +13600,8 @@ Le soutien transitoire aux installations de cogénération, évalué à 60 M€,
 
 - l’approvisionnement progressif en biogaz, qu’il s’agisse d’un recours physique au biogaz ou aux garanties d’origine.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p412-t482 pages=412 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14070,10 +13612,8 @@ Le soutien transitoire aux installations de cogénération, évalué à 60 M€,
 
 ACTION N° 05 3,9 %
 
-### Frais de support
-
 <!-- tableau id=p412-t626 pages=412 -->
-Frais de support
+- **Titre** : Frais de support
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14088,10 +13628,8 @@ Conformément à l’article R. 121-31 du code de l’énergie, le montant des c
 
 Les frais de service de la Caisse des Dépôts et Consignations sont également inclus dans cette action, ils sont évalués par la CRE à environ 300 k€ pour 2017.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p413-t206 pages=413 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14103,10 +13641,8 @@ Les frais de service de la Caisse des Dépôts et Consignations sont également 
 
 ACTION N° 06 0,2 %
 
-### Médiateur de l'énergie
-
 <!-- tableau id=p413-t364 pages=413 -->
-Médiateur de l'énergie
+- **Titre** : Médiateur de l'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14118,10 +13654,8 @@ Le Médiateur national de l’énergie est une autorité administrative indépen
 
 La subvention au Médiateur de l’énergie est fixée en 2017 à 5,33 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p413-t553 pages=413 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14271,7 +13805,7 @@ Les données produites et diffusées permettent, ainsi, de mesurer et suivre le 
 ### INDICATEUR 1.1 Nombre d'emplois dans les éco-activités
 
 <!-- tableau id=p420-t171 pages=420 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14334,7 +13868,7 @@ Pour 2017, le Plan ministériel administration exemplaire sera dans la continuit
 - La participation aux travaux de la Direction des achats de l’Etat dans plusieurs domaines : l’acquisition d’un outil de gestion des fluides, la définition d’un logiciel interministériel relative à la gestion de la flotte automobile, le déploiement d’une politique d’impression, la participation à la définition des stratégies d’achat par segment, etc.
 
 <!-- tableau id=p421-t311 pages=421 -->
-INDICATEUR 2.1 transversal Ratio d'efficience bureautique
+- **Titre** : INDICATEUR 2.1 transversal Ratio d'efficience bureautique
 
 | (du point de vue du contribuable) | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14385,7 +13919,7 @@ Ces deux années devraient permettre d’homogénéiser les modes opératoires a
 ### INDICATEUR 2.2 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p422-t351 pages=422 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14439,7 +13973,7 @@ Après l’achèvement des regroupements des agents dans les deux tours de la D�
 ### INDICATEUR 2.3 Taux moyen des émissions de CO2 (en g/km) des voitures particulières
 
 <!-- tableau id=p423-t380 pages=423 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14483,7 +14017,7 @@ Le taux d’émission baisse à compter de 2017(prévision actualisée pour 2016
 ### INDICATEUR 2.4 transversal Efficience de la fonction achat
 
 <!-- tableau id=p424-t402 pages=424 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14530,7 +14064,7 @@ Les réorganisations que connaissent les MEEM et MLHD, nécessitent de confier �
 ### INDICATEUR 3.1 Nombre moyen de jours de formation suivis par agent
 
 <!-- tableau id=p425-t646 pages=425 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14575,7 +14109,7 @@ Dans un contexte d’évolution des missions du MEEM et du MLHD, l’effort de f
 La prévision actualisée 2016 et la valeur cible finale 2017 sont maintenues à 6,5 j/agent pour répondre aux besoins exprimés par les services et les agents dans ce contexte de réformes et du plan ministériel de requalification.
 
 <!-- tableau id=p426-t463 pages=426 -->
-INDICATEUR 3.2 transversal Ratio d'efficience de la gestion des ressources humaines
+- **Titre** : INDICATEUR 3.2 transversal Ratio d'efficience de la gestion des ressources humaines
 
 | (du point de vue du contribuable) | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14620,7 +14154,7 @@ En 2017, les ministères entendent maintenir leurs efforts de simplification et 
 ### INDICATEUR 3.3 transversal Taux d'emploi des travailleurs handicapés au sein des deux ministères
 
 <!-- tableau id=p427-t522 pages=427 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14650,10 +14184,8 @@ Le taux de 6 % de travailleurs handicapés est un objectif quantitatif minimum i
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p428-t232 pages=428 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14683,10 +14215,8 @@ Le taux de 6 % de travailleurs handicapés est un objectif quantitatif minimum i
 <!-- p. 429 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 429 -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p429-t230 pages=429 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14718,10 +14248,8 @@ Le taux de 6 % de travailleurs handicapés est un objectif quantitatif minimum i
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p430-t255 pages=430 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14750,10 +14278,8 @@ Le taux de 6 % de travailleurs handicapés est un objectif quantitatif minimum i
 <!-- p. 431 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 431 -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p431-t252 pages=431 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14782,10 +14308,8 @@ Le taux de 6 % de travailleurs handicapés est un objectif quantitatif minimum i
 <!-- p. 432 -->
 <!-- entete-page: 432 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p432-t237 pages=432 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -14817,10 +14341,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p433-t352 pages=433 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p433-t352 pages=433 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -14828,10 +14351,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Coût total des dépenses fiscales12 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p433-t534 pages=433 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p433-t534 pages=433 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -14848,10 +14370,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p434-t224 pages=434 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14887,10 +14407,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 En PLF 2017, est présentée une modification de maquette, puisque la subvention pour charges de service public du CEREMA est transférée vers le programme 159 intitulé « Expertise, information géographique et météorologie », depuis le programme 217 hors titre 2, à hauteur de 213,19 M€. Ce changement de maquette permet de regrouper sur un seul programme les moyens dédiés à la recherche appliquée du ministère de l’environnement, de l’énergie et de la mer, puisqu’il regroupe également les subventions de l’IGN et de Météo-France. Par ailleurs, une action supplémentaire a été créée pour le budget de la CRE.
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p435-t293 pages=435 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14907,10 +14425,8 @@ Au-delà du changement de maquette intervenu avec le transfert de la subvention 
 
 - divers transferts pour un montant de + 11 155 €.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p435-t557 pages=435 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Plafond autorisé pour 2016 (1) | Effet des mesures de périmètre pour 2017 (2) | Effet des mesures de transfert pour 2017 (3) | Effet des corrections techniques pour 2017 (4) | Impact des schémas d’emplois pour 2017 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2016 sur 2017 | dont impact des schémas d'emplois 2017 sur 2017 | Plafond demandé pour 2017 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15000,10 +14516,9 @@ Le suivi des transferts liés aux différentes vagues de décentralisation sur l
 <!-- p. 437 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 437 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p437-t148 pages=437 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p437-t148 pages=437 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15038,10 +14553,8 @@ En 2017, il est prévu 1 660 entrées dont 1 168 recrutements externes ou « pri
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p438-t176 pages=438 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2016 ETPT | PLF 2017 ETPT |
 | --- | --- | --- |
@@ -15064,10 +14577,8 @@ Les opérateurs comprennent : les doctorants de l’École nationale des travaux
 
 Les autres services ou entités comprennent : les effectifs de certaines écoles, soit les élèves et personnels supportés par le budget général pour l’École nationale des techniciens de l’équipement (ENTE) et uniquement les élèves pour l'ENPC et l'ENTPE ; la Commission nationale de débat public (CNDP) ; l'Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) ; la Commission de régulation de l’énergie (CRE) ; les effectifs ministériels des services de l’Etat en collectivités d'outre-mer, les services techniques centraux et services particuliers (Armement phares et balises, École nationale de sécurité et d’administration de la mer (ENSAM), etc.) ainsi que les services à compétence nationale (Centre de prestations et d’ingénierie informatique (CPII), Centre ministériel de valorisation des ressources humaines (CMVRH), etc.) ; les effectifs mis à disposition des collectivités territoriales (action 22).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p438-t668 pages=438-439 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -15089,10 +14600,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 439 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 439 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p439-t307 pages=439 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2016 | PLF 2017 |
 | --- | --- | --- |
@@ -15113,10 +14622,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le montant de la contribution employeur au compte d'affectation spéciale « Pensions » inscrit au programme est de 677 M€  dont 530,06 M€ au titre des personnels civils (taux de 74,28 %), 121,6 M€ au titre de la subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l'Etat, 23,05 M€ au titre des personnels militaires (taux de 126,07 %) et 2,28 M€ au titre des allocations temporaires d'invalidité (taux de 0,32%).
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p439-t594 pages=439-440 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p439-t594 pages=439-440 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -15158,10 +14666,8 @@ La rubrique « autres variations des dépenses de personnel » comprend notammen
 
 En gestion 2017, le programme 217 recevra en début d'année, par transfert en gestion, l'ensemble des crédits de titre 2 et des effectifs inscrits sur le programme 337 relevant du MLHD. FONDS DE CONCOURS : En application de l'article 10-III de la loi du 26 octobre 2009 relative au transfert aux départements des parcs de l'équipement et à l'évolution de la situation des ouvriers des parcs et ateliers, les collectivités remboursent à l’État les charges de personnel des Ouvriers des Parcs et Ateliers (OPA) mis à leur disposition dans le cadre de ce transfert. Ces sommes sont remboursées sous forme de fonds de concours et rattachées au titre 2 du programme 217. Pour 2017, le montant de ces fonds de concours a vocation à diminuer en raison de la poursuite du dispositif permettant aux OPA d’intégrer la fonction publique territoriale dont les deux premières vagues sont intervenues respectivement le 1er janvier 2015 et le 1er janvier 2016. Au titre de la 3ème et dernière vague, les agents avaient jusqu’au 7 mai 2016 pour exprimer leur droit d’option, pour une prise d’effet au 1er janvier 2017. En l’absence de confirmation par les agents des demandes d’intégration, cet impact ne peut être évalué à ce stade. Les montants prévisionnels de fonds de concours portés sont établis à périmètre constant 2016.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p440-t702 pages=440 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15179,10 +14685,8 @@ Les dépenses liées à la garantie indemnitaire du pouvoir d’achat (GIPA) son
 
 En complément de la mesure de revalorisation de la valeur du point fonction publique intervenue au 1 er juillet 2016 à hauteur de 0,6 %, en 2017, une seconde revalorisation de la valeur du point Fonction publique à hauteur de 0,6 % interviendra avec effet au 1er février 2017. Le coût de cette mesure, pour la seule année 2017, est de 8,5 M€ HCAS.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p441-t246 pages=441 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2017 | Coût 2017 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15225,10 +14729,8 @@ L'enveloppe catégorielle prise en compte dans le plafond de crédits du minist�
 
 Le GVT positif indiciaire est évalué à 1,89 % des rémunérations principales de l'ensemble des agents du programme, y compris ceux mis à disposition des collectivités locales dans le cadre de la loi Libertés et Responsabilités Locales du 13 août 2004, ce qui représente une progression de la masse salariale de 17,6 M€ hors CAS. Le GVT négatif pour les agents du périmètre non transféré aux collectivités locales représente une réduction de la masse salariale du programme évaluée à - 9,7 M€ hors CAS. Pour 2017, le GVT solde du programme 217 représente un coût de 7,9 M€ hors CAS.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p442-t260 pages=442 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2017 |
 | --- | --- | --- |
@@ -15243,10 +14745,8 @@ PRESTATIONS SOCIALES
 
 La rubrique « Autres » du tableau ci-dessus comprend notamment les aides versées à titre de « secours », ainsi que les aides accordées aux mères de famille.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p442-t461 pages=442 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -15294,7 +14794,7 @@ En 2016 a été conduite l’étude de définition de la cible de montée de ver
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p443-t654 pages=443 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15304,7 +14804,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p443-t758 pages=443 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -15356,7 +14856,9 @@ Ce bail prévoit la rénovation de la paroi sud de la Grande Arche, propriété 
 <!-- p. 445 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 445 -->
 
-<!-- tableau id=p445-t125 pages=445 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p445-t125 pages=445 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 290,8 | 0 |  | 0 | 0 |  | 290,8 |
@@ -15378,7 +14880,7 @@ La Tour Séquoia (auparavant appelée tour Esplanade) est située à proximité 
 Le partenaire retenu au terme de la procédure est composé de l’alliance de deux sociétés : la Banque Postale Crédit Entreprise (LBPCE) et la Deutsche Pfandbriefbank AG (DP AG).
 
 <!-- tableau id=p445-t452 pages=445 -->
-Le crédit-bail doit se terminer le 31 janvier 2033.
+- **Titre** : Le crédit-bail doit se terminer le 31 janvier 2033.
 
 | Opération › Crédit bail pour l’achat de la Tour Séquoia Opération | Acteur public Pouvoir adjudicateur › État Année de livraison | Acteur public Pouvoir adjudicateur › Ministère de l’environnement, de l’énergie et de la mer Investissement dont (M€ TTC) État | Acteur public Pouvoir adjudicateur › Ministère de l’environnement, de l’énergie et de la mer Investissement dont (M€ TTC) État | Type de contrat › Crédit-bail dont ODAC | Partenaire Date de signature › LPBCE DP AG dont APUL (CPER) | Partenaire Date de signature › 30 juin 2015 dont Dédit Europe (M€ TTC) (FEDER) | Partenaire Date de signature › 30 juin 2015 dont Dédit Europe (M€ TTC) (FEDER) | Partenaire Date de signature › Montant de la cession Dailly (M€ TTC) | Partenaire Date de signature › Loyers moyens (M€ TTC) | Partenaire Date de signature › Nombre d’années |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15389,7 +14891,9 @@ Le crédit-bail doit se terminer le 31 janvier 2033.
 *Cette date constitue la livraison du bâtiment, l’échéancier des paiements s’étalant jusqu’en 2033.
 <!-- /tableau -->
 
-<!-- tableau id=p445-t632 pages=445 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p445-t632 pages=445 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 479,8 | 0 | 0 | 0 | 0 | 0 | 479,8 |
@@ -15406,7 +14910,7 @@ Le crédit-bail doit se terminer le 31 janvier 2033.
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p446-t164 pages=446 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2016 | CP réalisés au 31/12/2016 | AE demandées pour 2017 | CP demandés pour 2017 | CP sur engage-ments à couvrir après 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15415,17 +14919,16 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p446-t273 pages=446 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2017 | CP sur engagements à couvrir après 2017 |
 | --- | --- |
 | 820 000 | 2 765 833 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p446-t379 pages=446 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p446-t379 pages=446 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -15444,20 +14947,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p447-t191 pages=447 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 931 148 180 |  | 463 376 268 | 500 706 829 | 892 952 491 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p447-t322 pages=447 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -15469,10 +14968,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 274 551 457 | 86 138 104 | 75 448 092 | 682 234 437 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p447-t542 pages=447 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -15490,10 +14987,8 @@ L’échéancier ci-dessus précise le rythme de mobilisation des CP nécessaire
 
 ACTION N° 01 0,9 %
 
-### Stratégie, expertise et études en matière de développement durable
-
 <!-- tableau id=p448-t222 pages=448 -->
-Stratégie, expertise et études en matière de développement durable
+- **Titre** : Stratégie, expertise et études en matière de développement durable
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -15532,10 +15027,8 @@ La sous-action couvre trois domaines différents :
 
 Le RST est composé d’une trentaine d’organismes à statut divers (établissements publics, services à compétence nationale, services techniques centraux) à finalité scientifique et technique. Le CGDD anime ce réseau, notamment en définissant ses orientations stratégiques, en organisant le partage de connaissances sur le contexte national et européen dans les thématiques du ministère. Il élabore et porte une vision stratégique du RST, qu’il décline en particulier dans l’élaboration des contrats d’objectifs des organismes dont il a la tutelle et en s’assurant du suivi de leur mise en œuvre. L’animation 2017 se caractérisera par un effort particulier sur les questions de transition numérique et d’innovation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p449-t514 pages=449 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15649,10 +15142,8 @@ Les crédits du partenariat associatif sont prioritairement destinés à aider e
 
 ACTION N° 02 0,1 %
 
-### Fonction juridique
-
 <!-- tableau id=p453-t164 pages=453 -->
-Fonction juridique
+- **Titre** : Fonction juridique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -15702,10 +15193,8 @@ Les modes d’actions de la fonction juridique sont :
 
 - le cas échéant, des avocats ou conseils juridiques externes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p453-t740 pages=453 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15750,10 +15239,8 @@ Parmi les contentieux en cours, il convient enfin de signaler une série content
 
 ACTION N° 03 3,5 %
 
-### Politique et programmation de l'immobilier et des moyens de fonctionnement
-
 <!-- tableau id=p455-t367 pages=455 -->
-Politique et programmation de l'immobilier et des moyens de fonctionnement
+- **Titre** : Politique et programmation de l'immobilier et des moyens de fonctionnement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -15782,10 +15269,8 @@ Elle revêt une triple finalité :
 <!-- p. 456 -->
 <!-- entete-page: 456 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p456-t182 pages=456 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15960,10 +15445,8 @@ Ces ressources sont nécessaires au financement des coûts de nettoyage et de ga
 
 ACTION N° 04 1,0 %
 
-### Politique et gestion des systèmes d'information et des réseaux informatiques
-
 <!-- tableau id=p460-t347 pages=460 -->
-Politique et gestion des systèmes d'information et des réseaux informatiques
+- **Titre** : Politique et gestion des systèmes d'information et des réseaux informatiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16021,10 +15504,8 @@ Elle s’organise autour des  projets suivants  :
 
 c. de développer des SI stratégiques pour le pilotage de la performance, le contrôle de gestion, la gestion des connaissances (notamment la gestion des archives, projet également inscrit dans une dynamique interministérielle pour ce qui concerne l’archivage électronique) et la gestion immobilière (outil de pilotage et de suivi de la mobilisation du foncier public en faveur du logement).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p461-t704 pages=461 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16156,10 +15637,8 @@ b- En titre 5, à hauteur de 386 000 € en AE et 2 062 000 € en CP, les activ
 
 ACTION N° 05 9,7 %
 
-### Politique des ressources humaines et formation
-
 <!-- tableau id=p464-t164 pages=464 -->
-Politique des ressources humaines et formation
+- **Titre** : Politique des ressources humaines et formation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16191,10 +15670,8 @@ Les crédits de personnel de l’action 05 couvrent 5 types de dépenses :
 
 - pour les accidents de service des fonctionnaires, les dépenses sont estimées à 2,7 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p464-t725 pages=464 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16352,10 +15829,8 @@ L’ENTE est un service à compétence nationale, composé de deux établissemen
 
 ACTION N° 06 0,4 %
 
-### Action européenne et internationale
-
 <!-- tableau id=p468-t519 pages=468 -->
-Action européenne et internationale
+- **Titre** : Action européenne et internationale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16376,10 +15851,8 @@ Le MEEM et le MLHD inscrivent leur action au niveau national dans le contexte eu
 
 Enfin, le suivi des relations bilatérales doit d'abord répondre à un objectif de solidarité et de promotion à l'étranger des valeurs portées par le MEEM et le MLHD. Leur champ d'activité couvre une part considérable des secteurs industriels (automobile, aviation, BTP, énergie, etc.), des services (services de transports, services énergétiques, services environnementaux, etc.) et des savoir-faire (urbanisme). Leur rôle est donc également, en lien avec le ministère des affaires étrangères et du développement international, de soutenir l'exportation de ces industries et de ces services, notamment de manière indirecte par la promotion des modes d'organisation et des politiques publiques françaises, ainsi que par une stratégie d'influence auprès des grands bailleurs internationaux, et des producteurs de normes. Le secrétariat général (DAEI) joue à cet égard le rôle de « facilitateur » en encourageant les différentes actions internationales des ministères.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p469-t536 pages=469 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16466,10 +15939,8 @@ La dotation demandée est destinée à assurer la promotion à l'étranger du sa
 
 ACTION N° 07 22,4 %
 
-### Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables"
-
 <!-- tableau id=p471-t232 pages=471 -->
-Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables"
+- **Titre** : Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16482,7 +15953,7 @@ L’action 07 « Personnels œuvrant pour les politiques du programme CPPEDMD »
 Il s’agit de personnels exerçant à temps plein, ou pour une part de leur temps, des activités de nature transversale, non rattachables directement à un programme de politique publique. Les effectifs de l’action 07 CPPEDMD se répartissent à hauteur de 28 % en administration centrale, 48 % en services déconcentrés et 24 % dans les autres services (écoles, services techniques centraux, CMVRH, etc.).
 
 <!-- tableau id=p471-t445 pages=471 -->
-Les effectifs recensés au sein de l’action 07, sont répartis entre sept sous-actions, selon l’activité exercée. La ventilation des ETPT par sous-action est la suivante :
+- **Titre** : Les effectifs recensés au sein de l’action 07, sont répartis entre sept sous-actions, selon l’activité exercée. La ventilation des ETPT par sous-action est la suivante :
 
 | Sous-actions : | Répartition des effectifs par sous-action › en administration centrale | Répartition des effectifs par sous-action › en services déconcentrés |
 | --- | --- | --- |
@@ -16519,10 +15990,8 @@ En gestion, les effectifs portés en loi de finances initiale par le programme 3
 
 ACTION N° 08 27,2 %
 
-### Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports"
-
 <!-- tableau id=p472-t164 pages=472 -->
-Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports"
+- **Titre** : Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16585,10 +16054,8 @@ Les effectifs affectés à ces missions représentent 10 % des ETPT. Ces moyens 
 
 ACTION N° 09 0,1 %
 
-### Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières"
-
 <!-- tableau id=p473-t679 pages=473 -->
-Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières"
+- **Titre** : Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16605,10 +16072,8 @@ En 2017, 31 ETPT budgétés sur le programme 217 « Conduite et pilotage des pol
 
 ACTION N° 11 8,4 %
 
-### Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes"
-
 <!-- tableau id=p474-t243 pages=474 -->
-Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes"
+- **Titre** : Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16661,10 +16126,8 @@ En 2017, les 2 820 ETPT œuvrant à la mise en œuvre de ce programme tout en é
 
 ACTION N° 13 11,4 %
 
-### Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité"
-
 <!-- tableau id=p475-t446 pages=475 -->
-Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité"
+- **Titre** : Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16707,10 +16170,8 @@ La répartition par macro grade des ETPT du plafond d'emplois du programme est l
 
 ACTION N° 16 10,8 %
 
-### Personnels oeuvrant pour les politiques du programme "Prévention des risques"
-
 <!-- tableau id=p476-t444 pages=476 -->
-Personnels oeuvrant pour les politiques du programme "Prévention des risques"
+- **Titre** : Personnels oeuvrant pour les politiques du programme "Prévention des risques"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16750,15 +16211,13 @@ Les activités qui sont développées s’organisent selon les champs principaux
 | Action 11 « Gestion de l'après-mine et travaux de mise en sécurité, indemnisation et expropriations sur les sites » | 35 |
 | Total | 3 670 |
 
-* effectifs portés directement par le programme 181 « Prévention des risques ».
+- **Note** : * effectifs portés directement par le programme 181 « Prévention des risques ».
 <!-- /tableau -->
 
 ACTION N° 22 0,4 %
 
-### Personnels transférés aux collectivités territoriales
-
 <!-- tableau id=p477-t608 pages=477 -->
-Personnels transférés aux collectivités territoriales
+- **Titre** : Personnels transférés aux collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16787,10 +16246,8 @@ L' « effet décentralisation » sur le plafond autorisé d’emplois, c'est-à-
 
 ACTION N° 23 2,5 %
 
-### Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines"
-
 <!-- tableau id=p478-t383 pages=478 -->
-Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines"
+- **Titre** : Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16801,7 +16258,7 @@ Personnels oeuvrant pour les politiques des programmes "énergie, climat et apr�
 Cette action « en miroir » identifie les personnels œuvrant pour les politiques du programme « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables » ainsi que ceux de l’action « Recherche dans le domaine de l’énergie » du programme « Recherche dans les domaines de l' énergie, du développement et de l'aménagement durables », au sein de la mission « Recherche et enseignement supérieur ».
 
 <!-- tableau id=p478-t550 pages=478 -->
-Ces personnels sont répartis entre les différentes unités opérationnelles par le responsable du programme « Énergie, climat et après-mines », également responsable du BOP central correspondant.
+- **Titre** : Ces personnels sont répartis entre les différentes unités opérationnelles par le responsable du programme « Énergie, climat et après-mines », également responsable du BOP central correspondant.
 
 | Service | ETPT |
 | --- | --- |
@@ -16841,10 +16298,8 @@ La direction générale est aussi coordinatrice des politiques d’adaptation au
 
 ACTION N° 24 0,1 %
 
-### Personnels oeuvrant dans le domaine des transports aériens
-
 <!-- tableau id=p479-t594 pages=479 -->
-Personnels oeuvrant dans le domaine des transports aériens
+- **Titre** : Personnels oeuvrant dans le domaine des transports aériens
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16861,10 +16316,8 @@ Le plafond d'autorisation d'emplois 2017 s'élève à 40 ETPT et correspond aux 
 
 ACTION N° 25 0,2 %
 
-### Commission nationale du débat public
-
 <!-- tableau id=p480-t164 pages=480 -->
-Commission nationale du débat public
+- **Titre** : Commission nationale du débat public
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16878,10 +16331,8 @@ L’activité de la CNDP dépend de l’initiative des maîtres d’ouvrage ou d
 
 En application de l’ordonnance n° 2016-1060 du 3 août 2016, portant réforme des procédures destinées à assurer l’information et la participation du public à l’élaboration de certaines décisions susceptibles d’avoir une incidence sur l’environnement, la CNDP voit ses missions élargies. Le plafond d’emplois autorisé 2017 de la CNDP s’élève à 9 ETPT (7A, 1B et 1C).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p480-t451 pages=480 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16909,10 +16360,8 @@ L'augmentation des crédits de fonctionnement de la Commission nationale du déb
 
 ACTION N° 26 0,1 %
 
-### Autorité de contrôle des nuisances aéroportuaires (ACNUSA)
-
 <!-- tableau id=p481-t164 pages=481 -->
-Autorité de contrôle des nuisances aéroportuaires (ACNUSA)
+- **Titre** : Autorité de contrôle des nuisances aéroportuaires (ACNUSA)
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16932,10 +16381,8 @@ Par ailleurs, la loi 2010-788 du 12 juillet 2010 portant engagement national pou
 
 Le nombre d’ETPT rattachés à cette action est maintenu à 12 en 2017, comprenant le président, le secrétaire général et 10 agents.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p481-t681 pages=481 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16956,10 +16403,8 @@ La communication et la documentation sont un poste important, programmé à haut
 
 ACTION N° 27 0,9 %
 
-### Commission de régulation de l'énergie (CRE)
-
 <!-- tableau id=p482-t418 pages=482 -->
-Commission de régulation de l'énergie (CRE)
+- **Titre** : Commission de régulation de l'énergie (CRE)
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16971,10 +16416,8 @@ L’action 27  « Commission de régulation de l'énergie », mise en œuvre par
 
 Pour 2017, le plafond d’autorisations d’emplois de la CRE s’élève à 149 ETPT en 2017 (139 A, 8 B et 2 C).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p482-t655 pages=482 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17019,10 +16462,9 @@ Les dépenses informatiques de la CRE représenteront en 2017 environ 3,4 % du t
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p484-t294 pages=484 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p484-t294 pages=484 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -17036,10 +16478,8 @@ En LFI 2016, le montant total des subventions pour les subventions pour charges 
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p484-t583 pages=484 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17057,10 +16497,8 @@ L'école nationale des ponts et chaussées (ENPC) et l’école nationale des tr
 <!-- p. 485 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 485 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p485-t150 pages=485 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -17144,10 +16582,9 @@ Enfin, le schéma pluriannuel de stratégie immobilière de l’ENPC est en cour
 <!-- p. 488 -->
 <!-- entete-page: 488 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2017 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p488-t158 pages=488 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p488-t158 pages=488 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17165,7 +16602,7 @@ En PLF 2017, le montant de la SCSP versé par le programme 217 à  l'ENPC s’é
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p488-t401 pages=488 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -17181,7 +16618,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p488-t607 pages=488 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -17200,7 +16637,7 @@ Tableau de financement abrégé (en milliers d’euros)
 Le total des produits de l’école est en légère diminution par rapport au CF 2015, du notamment à la diminution de ses ressources : taxe d’apprentissage, subvention de l’État et contrats de recherche. L’école est fortement incitée à faire évoluer son modèle économique. La stratégie qu’elle a élaborée et déclinée dans son contrat d’objectifs et de performance doit l’amener vers une plus grande autonomie vis-à-vis de la SCSP grâce à l’augmentation de ses ressources propres.
 
 <!-- tableau id=p489-t206 pages=489 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17217,13 +16654,13 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 47 585 | 44 893 | Total des recettes | 42 056 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 2 837 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 La hausse de la SCSP entre les deux exercices (réalisé 2015 et prévision 2016) n’est que d’apparence, puisque les annulations de crédits intervenues en gestion 2016 au titre de la contribution des opérateurs au retour à l’équilibre des comptes publics, sera prise en compte dans le budget rectificatif de fin d’année. La part de la SCSP dans le budget initial de l’établissement représente en 2016 59,7 %, contre 59,4 % en 2015. La destination « recherche » regroupe l'ensemble des crédits qui concourent à la réalisation de la mission recherche de l'école dans les domaines de sa compétence. Elle est divisée en six sous destinations : économie et sciences sociales, efficacité énergétique et de l'environnement, mobilité et systèmes urbains, matériaux et structures, mathématiques et  systèmes technologiques d’information et de communication et enfin pilotage et soutien.
 
 <!-- tableau id=p489-t523 pages=489 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -17243,10 +16680,9 @@ Les opérations pour compte de tiers regroupent la gestion commune du bâtiment 
 <!-- p. 490 -->
 <!-- entete-page: 490 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2017 -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p490-t148 pages=490 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p490-t148 pages=490 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17261,10 +16697,9 @@ Le personnel demeure le premier poste de dépenses de l'école, suivi du fonctio
 
 La recherche, malgré une diminution des contrats avec des entreprises fortement impactées par la situation économique, est encore l'activité principale de l'école, suivie de l'enseignement. La diffusion des connaissances ne représente que 3 % des dépenses par destination.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p490-t406 pages=490 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p490-t406 pages=490 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -17354,10 +16789,9 @@ Ce schéma est en cours de révision pour la période 2015-2019. Il est orienté
 
 - Aménagement du campus
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p492-t604 pages=492 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p492-t604 pages=492 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17374,7 +16808,7 @@ En PLF 2017, le montant de la SCSP  de l’ENTPE s’établit à 19 362 508 € 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p493-t180 pages=493 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -17390,7 +16824,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p493-t386 pages=493 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -17413,7 +16847,7 @@ L’école est fortement incitée à faire évoluer son modèle économique pour
 <!-- entete-page: 494 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p494-t130 pages=494 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17430,13 +16864,13 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 22 786 | 22 586 | Total des recettes | 20 373 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 2 213 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 La réduction des recettes hors SCSP entre le BI 2015 (2 358 K€) et le BI 2016 (1 703 K€) concerne essentiellement les subventions accordées aux contrats de recherche (ANR, ADEME, programmes européens…)  dont l’évolution est corrélée au volume des aides publiques et au contexte de concurrence accrue. La recherche de l'école porte principalement sur l'aménagement général du territoire, la construction et l’aménagement de l'habitat, le génie civil, les systèmes de transport, les systèmes de télécommunications, l’approvisionnement en eau, les infrastructures et l'environnement.
 
 <!-- tableau id=p494-t435 pages=494 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -17451,10 +16885,9 @@ La réduction des recettes hors SCSP entre le BI 2015 (2 358 K€) et le BI 2016
 | Total des besoins | 2 213 | Total des financements | 2 213 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p494-t647 pages=494 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p494-t647 pages=494 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17470,10 +16903,9 @@ L ‘activité de soutien-support est le premier poste de dépenses par destinat
 <!-- p. 495 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 495 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p495-t162 pages=495 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p495-t162 pages=495 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |

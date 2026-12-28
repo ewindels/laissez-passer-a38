@@ -44,7 +44,6 @@ Octobre 2023 Évaluation
 ###### OCTOBRE 2023
 
 <!-- p. 5 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 3 OCTOBRE 2023 -->
 
 #### PROPOS LIMINAIRE
 
@@ -64,7 +63,6 @@ en entreprise. Les quatre thématiques de la loi Pacte directement concernées s
 
 <!-- p. 6 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 4 OCTOBRE 2023 -->
 
 Il envisage également de lancer une autre étude sur la constitution d’une base de données sur les administrateurs siégeant au conseil d’administration des sociétés. Les résultats de ces travaux sont attendus pour le rapport de l’année 2024 ;
 
@@ -75,7 +73,6 @@ partie et ayant fait l’objet d’un suivi ;
 − des documents complémentaires figurent en annexes.
 
 <!-- p. 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 5 OCTOBRE 2023 -->
 
 #### SOMMAIRE
 
@@ -101,7 +98,6 @@ partie et ayant fait l’objet d’un suivi ;
 
 <!-- p. 8 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 6 OCTOBRE 2023 -->
 
 <!-- sommaire -->
     - Thématique 6 – Finance verte et solidaire — p. 83
@@ -132,7 +128,6 @@ partie et ayant fait l’objet d’un suivi ;
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 7 OCTOBRE 2023 -->
 
 #### SYNTHÈSE
 
@@ -146,7 +141,6 @@ En second lieu, le partage de la valeur peut s’appréhender dans un ensemble p
 
 <!-- p. 10 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 8 OCTOBRE 2023 -->
 
 ##### Synthèse des thématiques de la loi Pacte suivies en 2023
 
@@ -160,7 +154,6 @@ L’ordonnance relative au registre national des entreprises (RNE), prévue à l
 
 <!-- p. 11 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 9 OCTOBRE 2023 -->
 
 En vue du déploiement du guichet unique au 1er janvier 2023, le décret n° 2022-1417 du 10 novembre 2022 a supprimé avec effet immédiat la possibilité pour certains CFE de fournir un service en ligne aux entreprises afin de préparer leur dossier de formalités et de le transmettre aux organismes destinataires1. Le décret n° 2022-1620 du 23 décembre 2022 a précisé les modalités de la signature électronique des déclarations des formalités des entreprises et de radiation du RNE (avec entrée en vigueur au 1er janvier 2023).
 
@@ -176,7 +169,6 @@ Le guichet unique n’a pas pu se faire dans les délais prévus. En place depui
 
 <!-- p. 12 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 10 OCTOBRE 2023 -->
 
 Quantitativement, le principal indicateur de suivi disponible est le volume de dossiers soumis sur le guichet unique, qui passe de 19 000 au premier semestre 2022 à 700 000 au premier semestre 2023 (lié à l’obligation de passer par le guichet unique pour les procédures de création à partir du 1er janvier 2023). D’autres indicateurs pourraient être envisagés comme le gain de temps pour les entrepreneurs, la satisfaction des usagers, le taux de régularité et de validité des dossiers reçus et transmis aux organismes concernés, etc.
 
@@ -196,7 +188,6 @@ La loi Pacte a créé, depuis le 1er octobre 2019, un nouveau plan d’épargne 
 
 <!-- p. 13 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 11 OCTOBRE 2023 -->
 
 1er octobre 2020. La loi facilite également la portabilité de l’épargne, la sortie en capital ou encore la gestion pilotée par horizon. Elle prévoit ainsi que le transfert d’un plan d’épargne retraite vers un autre soit gratuit si le produit a été détenu pendant cinq ans. En cas d’achat d’une résidence principale, les versements volontaires et les versements issus de l’épargne salariale peuvent être débloqués. Elle prévoit également que la gestion pilotée par horizon soit proposée par défaut à chaque épargnant souscrivant un contrat d’épargne retraite. Un accord de place renforçant la transparence des frais du PER et mettant en place un tableau standard regroupant les frais par catégorie a été signé le 2 février 2022. Cet accord a été étendu à l’assurance-vie. Il a été complété par un arrêté du 24 février 2022 renforçant l’information précontractuelle et l’information annuelle sur les frais du PER et de l’assurance-vie. Enfin, un arrêté du 4 avril 2023 prévoit que l’information précontractuelle présente les frais de rétrocession de commission dans les frais de gestion et les frais totaux.
 
@@ -212,7 +203,6 @@ La loi Pacte impose, depuis le 1er janvier 2020, que chaque produit d’assuranc
 
 <!-- p. 14 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 12 OCTOBRE 2023 -->
 
 ###### Éléments d’analyse
 
@@ -226,7 +216,6 @@ La loi Pacte entend renforcer le rôle de l’assurance-vie dans le financement 
 
 <!-- p. 15 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 13 OCTOBRE 2023 -->
 
 ###### Éléments d’analyse
 
@@ -246,7 +235,6 @@ Compte tenu de la faiblesse traditionnellement mise en avant du financement en f
 
 <!-- p. 16 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 14 OCTOBRE 2023 -->
 
 Finalement, le PEA-PME fait partie de l’ensemble des outils utilisables pour la capitalisation des PME. On peut observer que cette préoccupation du financement des PME se couple désormais à la question de la transition écologique. Le projet de loi pour l’industrie verte prévoit l’instauration d’une part minimale de titres non cotés et orientés vers le financement des PME et ETI dans certaines grilles de gestion pilotée par horizon du PER.
 
@@ -258,7 +246,6 @@ L’ANJ regroupe, en les élargissant, les prérogatives de l’ancienne Arjel, 
 
 <!-- p. 17 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 15 OCTOBRE 2023 -->
 
 ###### Éléments d’analyse
 
@@ -272,7 +259,6 @@ Si le capital de La Poste reste intégralement public, la loi Pacte autorise l�
 
 <!-- p. 18 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 16 OCTOBRE 2023 -->
 
 ###### Éléments d’analyse
 
@@ -290,7 +276,6 @@ La mission d’aménagement du territoire fait l’objet d’une double question
 
 <!-- p. 19 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 17 OCTOBRE 2023 -->
 
 La mission d’accessibilité bancaire répond à un besoin social. La Banque Postale gère les livrets A d’une population modeste et qui connaît des vulnérabilités liées notamment à sa situation cognitive (illettrisme et illectronisme) ou administrative (migrants par exemple). Cette population a besoin d’un accès physique aux points de contact, d’où l’attention particulière à la répartition territoriale des points de contact de La Poste offrant des services en gestion du livret A (zones rurales, quartiers prioritaires de la politique de la ville, etc.) et à l’accompagnement humain (dans un contexte général où la dématérialisation est forte dans le monde bancaire). Au-delà, et comme le note la Cour des comptes, la mission est dotée d’indicateurs de suivi (nombre de bénéficiaires, nombre d’entrées et de sorties dans le dispositif, nombre d’actions de communication) mais reste floue sur les objectifs à atteindre. Son évaluation demeure donc un exercice difficile.
 
@@ -304,7 +289,6 @@ La vocation initiale du FII était d’assurer un financement pérenne à des ac
 
 <!-- p. 20 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 18 OCTOBRE 2023 -->
 
 ###### Thématique 16 – Protection des secteurs stratégiques
 
@@ -320,7 +304,6 @@ Désormais se pose la question de l’échelle pertinente à laquelle mettre en 
 
 <!-- p. 21 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 19 OCTOBRE 2023 -->
 
 ###### Thématique 17 – Intéressement et participation
 
@@ -340,7 +323,6 @@ La loi Pacte s’inscrit dans la tendance de fond, depuis des décennies, de dé
 
 <!-- p. 22 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 20 OCTOBRE 2023 -->
 
 La connaissance plus ou moins précise qu’ont les chefs d’entreprise et les salariés des dispositifs de partage dans les petites entreprises devrait s’améliorer puisqu’un mécanisme de partage de la valeur serait instauré dans ces entreprises, les forçant à s’y intéresser. À l’issue, il est attendu que les inégalités d’accès entre petites et grandes entreprises se réduisent (la proportion des salariés couverts respectivement par la participation et l’intéressement s’étage de 3 % à 70 % et de 5 % à 70 % des entreprises de moins de 10 salariés à celles en comptant 1 000 ou plus en 2020 selon la Dares). La connaissance des mécanismes conduisant telle ou telle entreprise à utiliser tel ou tel instrument étant réduite, le comité a décidé de lancer un étude approfondie, qualitative et de terrain sur ce sujet (voir le Chapitre 3).
 
@@ -356,7 +338,6 @@ La loi Pacte s’inscrit dans le mouvement général de facilitation de l’acti
 
 <!-- p. 23 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 21 OCTOBRE 2023 -->
 
 En matière d’implication des salariés dans la gouvernance, le rapport souligne (voir la section 2 du Chapitre 3 de la Première Partie) le déficit de la connaissance que nous avons sur les administrateurs représentant les salariés actionnaires dans les conseils d’administration, la majorité des analyses concernant les grandes entreprises cotées. C’est la raison pour laquelle le comité souhaite lancer la réalisation d’une base de données sur le sujet. À terme, l’objectif est d’être capable de conduire des analyses concernant l’influence des salariés sur la gouvernance, via leur place dans les conseils d’administration.
 
@@ -370,7 +351,6 @@ La loi Pacte apporte trois modifications à application immédiate. D’abord, e
 
 <!-- p. 24 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 22 OCTOBRE 2023 -->
 
 ###### Éléments d’analyse
 
@@ -384,7 +364,6 @@ La loi Pacte a créé, lors de sa promulgation le 23 mai 2019, le fonds de pére
 
 <!-- p. 25 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 23 OCTOBRE 2023 -->
 
 ###### Éléments d’analyse
 
@@ -404,7 +383,6 @@ Pour les principales sociétés cotées, il apparaît que le volet de la loi Pac
 
 <!-- p. 26 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 24 OCTOBRE 2023 -->
 
 L’évaluation n’est pas possible sur le champ des sociétés de plus de 1 000 salariés hors du SBF 120, soit un grand nombre, car l’information sur la composition de leur conseil d’administration est inexistante. Afin de combler ce vide, le comité prévoit de lancer la réalisation d’une base de données concernant les conseils d’administration de ces sociétés (voir le Chapitre 3 de la Première Partie). Cette étape constitue un préalable à tout exercice d’évaluation quantitative.
 
@@ -419,12 +397,10 @@ Les délais de paiement dans la sphère publique peuvent constituer un point d�
 Pour les services payeurs de l’État, malgré une hausse de 14 % des demandes de paiement, les délais globaux de paiement se sont réduits en 2022. En revanche, les collectivités territoriales et la fonction publique hospitalière voient en 2022 leurs délais globaux moyens de paiement s’accroître. Dans ce contexte, le gouvernement a annoncé engager prochainement un dialogue avec les collectivités territoriales afin de mettre en place une base de données sur les paiements des collectivités locales. Elle devrait permettre aux entreprises de s’informer avant de répondre à un appel d’offres public.
 
 <!-- p. 27 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 25 OCTOBRE 2023 -->
 
 # PREMIÈRE PARTIE GOUVERNANCE ET PARTAGE DE LA VALEUR EN ENTREPRISE
 
 <!-- p. 29 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 27 OCTOBRE 2023 -->
 
 ### CHAPITRE 1
 
@@ -446,7 +422,6 @@ Depuis plusieurs années, les partenaires sociaux ont engagé des discussions co
 
 <!-- p. 30 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 28 OCTOBRE 2023 -->
 
 Les organisations syndicales et patronales ont ainsi mené des négociations débouchant sur un accord national interprofessionnel (ANI), signé le 10 février 2023, relatif au partage de la valeur au sein de l’entreprise. Les partenaires sociaux signataires1 y font état de leur attachement aux dispositifs de partage de la valeur et, en parallèle, déclarent que la forme principale de reconnaissance du travail reste le salaire. L’accord affiche cinq principes (déclinés en 36 articles) : poursuite du travail engagé sur les politiques de rémunérations et de valorisation du travail, réaffirmation du principe de non-substitution entre salaire et dispositifs de partage de la valeur ajoutée, mise en lumière du partage de la valeur au sein des entreprises et des branches professionnelles, encouragement à généraliser les dispositifs de partage de la valeur, sécurisation et facilitation du développement de l’actionnariat salarié. Concrètement, les propositions marquantes sont les suivantes.
 
@@ -462,7 +437,6 @@ L’ANI fait également des propositions sur les dispositifs de partage de la va
 
 <!-- p. 31 -->
 <!-- entete-page: Le contexte : de l’accord national interprofessionnel à la loi « partage de la valeur en entreprise » Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 29 OCTOBRE 2023 -->
 
 Enfin face au risque de perte en capital pour les salariés actionnaires de l’entreprise (couplé avec le risque de perte d’emploi en cas de faillite de l’entreprise pour le salarié), les organisations signataires souhaitent faciliter la mise en place de dispositifs permettant une moindre exposition aux risques de perte en capital pour les salariés. Toutefois, elles ne formulent pas de proposition explicite.
 
@@ -478,7 +452,6 @@ Les rapporteurs constatent que les dispositifs de partage de la valeur, introdui
 
 <!-- p. 32 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 30 OCTOBRE 2023 -->
 
 Trésor1, qu’en comparaison internationale, la part du travail dans la valeur ajoutée a diminué dans la plupart des pays de l’OCDE depuis les années 1990, sauf en France où elle est restée stable (et au Royaume-Uni où elle a augmenté). Néanmoins, les rapporteurs relèvent que, si plus de la moitié des salariés du secteur privé non agricole sont couverts par au moins l’un de ces dispositifs, des disparités existent entre les salariés en fonction de la nature et de la taille de l’entreprise. Dans les petites entreprises en particulier, la participation et l’intéressement sont plus difficiles à mettre en place en raison de la formule de calcul ou de la nécessité d’un accord.
 
@@ -496,7 +469,6 @@ Enfin, les députés examinent les dispositifs d’épargne salariale (PEE, Perc
 
 <!-- p. 33 -->
 <!-- entete-page: Le contexte : de l’accord national interprofessionnel à la loi « partage de la valeur en entreprise » Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 31 OCTOBRE 2023 -->
 
 Au terme du passage en revue des différents outils de partage de la valeur, les deux députés font état de différences d’appréciation. Louis Margueritte estime que ces outils donnent de la souplesse supplémentaire aux entreprises pour partager les résultats et qu’ils constituent une des réponses aux enjeux de pouvoir d’achat pour les salariés. Éva Sas considère que définir les dispositifs d’intéressement, de participation, d’épargne salariale et de prime comme des dispositifs de « partage de la valeur » relève de la communication. Cette démarche tend à induire l’opinion publique en erreur car elle fait apparaître ces leviers comme les seuls à même de mieux partager la valeur dans l’entreprise, alors que le premier instrument de partage de la valeur demeure le niveau des salaires. Concernant la PPV, Louis Margueritte propose de prolonger le dispositif tandis qu’Éva Sas souhaite que l’accent soit mis sur la participation et l’intéressement, notamment pour les petites et moyennes entreprises.
 
@@ -508,7 +480,6 @@ Hormis la mise en lumière de réserves sur certaines propositions, les rapporte
 
 <!-- p. 34 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 32 OCTOBRE 2023 -->
 
 ###### La retranscription de l’ANI dans la loi1
 
@@ -535,7 +506,6 @@ Concernant la nouvelle obligation de négocier sur les bénéfices exceptionnels
 [^1]: 1 Ce paragraphe s’appuie sur le site internet Vie Publique : https://www.vie-publique.fr/loi/289541-partage-de-la-valeur-en-entreprise-transposition-ani-projet-de-loi.
 
 <!-- p. 35 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 33 OCTOBRE 2023 -->
 
 ### CHAPITRE 2
 
@@ -557,7 +527,6 @@ Un accord de place renforçant la transparence des frais du PER et mettant en pl
 
 <!-- p. 36 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 34 OCTOBRE 2023 -->
 
 ###### Voir l’article 71 de la loi Pacte
 
@@ -577,12 +546,11 @@ Selon la direction générale du Trésor, au 31 décembre 2022, les encours tota
 
 <!-- p. 37 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 35 OCTOBRE 2023 -->
 
 Cependant, cette dynamique reste portée par les transferts d’anciens PER vers les nouveaux, même si cette part de transfert est en baisse par rapport à l’année dernière (baisse de 6 points).
 
 <!-- tableau id=p037-t203 pages=37 -->
-Tableau 1 – Volume des encours des nouveaux PER (en milliards d’euros)
+- **Titre** : Tableau 1 – Volume des encours des nouveaux PER (en milliards d’euros)
 
 | 1er oct. 2019 | 1er oct. 2019 | 1er janv. 2020 | 1er juil. 2020 | 1er janv. 2021 | 1er juil. 2021 | 1er janv. 2022 | 1er juil. 2022 | 31 déc. 2022 | Part issue de transferts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -590,12 +558,12 @@ Tableau 1 – Volume des encours des nouveaux PER (en milliards d’euros)
 | PER obligatoire | 0 | 0,1 | 0,6 | 1,2 | 2,8 | 7,3 | 10,7 | 12,1 | 75 % |
 | PER 0 collectif |  | 2,5 | 4,8 | 8,0 | 12,6 | 15 | 15,4 | 19,2 | 90 % |
 | Total PER 0 (Pacte) |  | 5,9 | 9,9 | 31,7 | 44,8 | 57,9 | 69,7 | 80,7 | 73 % |
+
+- **Source** : DG Trésor (2023), « Épargne retraite – Déploiement du PER : plus de 80 Mds d’euros d’encours et 7 millions de titulaires fin 2022 », communiqué de presse n° 867, sur la base des données mises à disposition par l’ensemble des fédérations professionnelles commercialisant des PER
 <!-- /tableau -->
 
-Source : DG Trésor (2023), « Épargne retraite – Déploiement du PER : plus de 80 Mds d’euros d’encours et 7 millions de titulaires fin 2022 », communiqué de presse n° 867, sur la base des données mises à disposition par l’ensemble des fédérations professionnelles commercialisant des PER
-
 <!-- tableau id=p037-t457 pages=37 -->
-Tableau 2 – Nombre d’assurés des nouveaux PER
+- **Titre** : Tableau 2 – Nombre d’assurés des nouveaux PER
 
 | Nombre d’assurés/ porteurs de parts | 1er oct. 2019 | 1er janv. 2020 | 1er juil. 2020 | 1er janv. 2021 | 1er juil. 2021 | 1er janv. 2022 | 1er juil. 2022 | 31 déc. 2022 | Part issue de transferts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -603,9 +571,9 @@ Tableau 2 – Nombre d’assurés des nouveaux PER
 | PER obligatoire | 0 | 5 | 100 | 244 | 481 | 879 | 1 220 | 1 349 | 59 % |
 | PER collectif | 0 | 310 | 529 | 1 154 | 1 427 | 1 773 | 2 183 | 2 623 | 84 % |
 | Total PER (Pacte) | 0 | 555 | 1 000 | 2 839 | 3 793 | 5 018 | 6 170 | 7 036 | 63 % |
-<!-- /tableau -->
 
-Source : DG Trésor (2023), « Épargne retraite – Déploiement du PER : plus de 80 Mds d’euros d’encours et 7 millions de titulaires fin 2022 », communiqué de presse n° 867, sur la base des données mises à disposition par l’ensemble des fédérations professionnelles commercialisant des PER
+- **Source** : DG Trésor (2023), « Épargne retraite – Déploiement du PER : plus de 80 Mds d’euros d’encours et 7 millions de titulaires fin 2022 », communiqué de presse n° 867, sur la base des données mises à disposition par l’ensemble des fédérations professionnelles commercialisant des PER
+<!-- /tableau -->
 
 Les chiffres de l’Association française de la gestion financière (AFG)1 fournissent des données complémentaires sur les anciens contrats. Les Perco (plans d’épargne pour la retraite collectif) représentent, fin 2022, 6,4 milliards d’euros. Suite à la loi Pacte, les encours sur les Perco ont atteint leur sommet en 2019 (18,9 milliards d’euros) et baissent régulièrement depuis du fait de leur substitution progressive par les nouveaux PER. En décembre 2022, les Perco ne représentent plus que 25 % de l’encours total de PER d’entreprise, contre 85 % en décembre 2019.
 
@@ -613,7 +581,6 @@ Les chiffres de l’Association française de la gestion financière (AFG)1 four
 
 <!-- p. 38 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 36 OCTOBRE 2023 -->
 
 Toujours selon l’AFG, 60 % des porteurs de parts d’un Perco ou d’un PER d’entreprise collectif ont opté, sur une partie ou l’ensemble de leurs avoirs, pour la gestion pilotée qui permet une désensibilisation progressive du risque en fonction de l’âge et du profil de l’épargnant1. Les encours de la gestion pilotée ont atteint 9,3 milliards d’euros en 2022 (contre 9,1 milliards d’euros en 2021). Plus spécifiquement, près de la moitié des encours d’épargne retraite des porteurs de moins de 30 ans est en gestion pilotée.
 
@@ -633,7 +600,6 @@ La loi Pacte a amélioré l’information dont disposent les salariés à propos
 
 <!-- p. 39 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 37 OCTOBRE 2023 -->
 
 Néanmoins, le constat demeure d’une information insuffisamment transparente pour l’épargnant. Les sénateurs Jean-François Husson et Albéric de Montgolfier ont rendu un rapport au nom de la commission des finances sur la proposition de loi tendant à renforcer la protection des épargnants le 25 janvier 20231. Ils listent plusieurs arguments montrant qu’il est délicat pour l’épargnant de comparer l’ensemble des offres disponibles sur le marché et de décider en pleine connaissance de cause dans quel produit il souhaite placer son argent. L’accord de place et l’arrêté du 24 février 2022 expriment les frais en pourcentage de l’encours mais pas en euros. L’arrêté du 24 février 2022 renvoie seulement à l’information « précontractuelle », c’est-à-dire transmise au potentiel contractant avant adhésion ou souscription, alors que cette information pourrait être publiée sur le site internet de l’assureur et être accessible à tous. L’accord de place du 2 février 2022 vise bien cet objectif, mais il est juridiquement non contraignant et il ne mentionne ni les frais totaux, qui sont donc moins immédiatement accessibles pour l’épargnant, ni leur effet sur le rendement de l’investissement, ni non plus ce rendement lui-même. Il est donc moins lisible que l’information « précontractuelle ».
 
@@ -649,7 +615,6 @@ Malgré tout, un groupe de travail commun entre l’ACPR (Autorité de contrôle
 
 <!-- p. 40 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 38 OCTOBRE 2023 -->
 
 ###### La question du déblocage et du transfert rapportée par le médiateur de l’AMF
 
@@ -671,7 +636,6 @@ D’après la deuxième édition du baromètre BPCE3, près de la moitié des Fr
 
 <!-- p. 41 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 39 OCTOBRE 2023 -->
 
 D’après une étude de l’AMF portant sur 2 000 personnes1, parmi les personnes ayant épargné au cours des 12 derniers mois, les livrets d’épargne ainsi que les comptes courants sont les placements préférés, 88 % ont déposé de l’argent sur un livret d’épargne et 50 % sur leur compte courant. Pour l’épargne investie, les placements d’épargne retraite et les produits d’assurance-vie multi-supports sont cités comme étant les deux principaux éléments possédés dans les foyers des répondants.
 
@@ -689,7 +653,6 @@ Par ailleurs, dans le prolongement de la loi Pacte, la loi n° 2020-734 du 17 ju
 
 <!-- p. 42 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 40 OCTOBRE 2023 -->
 
 L’accord national interprofessionnel (ANI) du 10 février 2023 relatif au partage de la valeur au sein de l’entreprise vise à renforcer ces dispositifs : il propose l’instauration, pour les entreprises de 11 à 49 salariés, d’un mécanisme légal de partage de la valeur si elles dégagent pendant trois années consécutives un bénéfice au moins égal à 1 % de leur chiffre d’affaires. Les partenaires sociaux ayant participé à cet accord mettent aussi en lumière d’autres dispositifs possibles de partage de la valeur et rappellent que le salaire reste la forme essentielle de la reconnaissance du travail.
 
@@ -705,7 +668,6 @@ La connaissance plus ou moins précise qu’ont les chefs d’entreprise et les 
 
 <!-- p. 43 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 41 OCTOBRE 2023 -->
 
 ###### Indicateurs de suivi
 
@@ -756,14 +718,13 @@ Les chiffres de l’accès à l’intéressement et à la participation de la Da
 
 <!-- p. 44 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 42 OCTOBRE 2023 -->
 
 La part des salariés couverts par un dispositif d’intéressement dans les entreprises de 1 à 9 salariés reste 14 fois moins élevée que dans les entreprises de plus de 1 000 salariés. Ces inégalités sont encore plus prononcées pour l’accès aux dispositifs de participation, qui sont obligatoires pour les entreprises de plus de 50 salariés. La part des salariés ayant eu accès à un dispositif de participation passe de 5,6 % pour les entreprises de 10 à 49 salariés à 39,4 % dans les entreprises de 50 à 99 salariés (le dispositif est obligatoire mais il ne permet pas de toucher systématiquement de la participation). Enfin, l’accès à la participation est plus fortement marquée pour les entreprises de 250 à 499 salariés (+ 2,9 points).
 
 Tableau 3 – Part des salariés ayant accès à un dispositif de participation
 
 <!-- tableau id=p044-t302 pages=44 -->
-ou d’intéressement en 2020
+- **Titre** : ou d’intéressement en 2020
 
 | Taille d’entreprise | Participation | Intéressement |
 | --- | --- | --- |
@@ -775,22 +736,20 @@ ou d’intéressement en 2020
 | 500 à 999 salariés | 67,6 % | 54,1 % |
 | 1 000 salariés ou plus | 70,0 % | 69,2 % |
 | Ensemble | 39,2 % | 34,4 % |
+
+- **Champ** : ensemble des entreprises privées hors agriculture, particuliers employeurs et activités extraterritoriales ; France hors Mayotte.
+- **Source** : Dares, enquêtes Acemo-Pipa et Acemo TPE 2021, dans Briand A. (2022), « Participation, intéressement et épargne salariale en 2020 », Dares Résultats, n° 19, avril, p. 2
 <!-- /tableau -->
-
-Champ : ensemble des entreprises privées hors agriculture, particuliers employeurs et activités extraterritoriales ; France hors Mayotte.
-
-Source : Dares, enquêtes Acemo-Pipa et Acemo TPE 2021, dans Briand A. (2022), « Participation, intéressement et épargne salariale en 2020 », Dares Résultats, n° 19, avril, p. 2
 
 En 2020, les sommes perçues par les salariés au titre de l’intéressement ont fortement baissé contrairement à 2019 (- 16,4 % en 2020, après + 7,7 % en 2019). En 2020, 4,4 millions de salariés ont bénéficié de l’intéressement (Tableau 4), un chiffre en forte baisse, en particulier dans les entreprises de 10 salariés ou plus (- 13,8 % entre 2019 et 2020). Il en est de même pour les bénéficiaires de la participation mais dans une moindre mesure. Cela s’explique en partie par les conditions d’attribution des primes d’intéressement qui sont plus souples que celles de la participation faisant l’objet d’une formule de calcul. Les sommes versées au nom de ce dispositif ont tout de même chuté en 2020 à 6,9 milliards d’euros (- 13,7 %) et le nombre de bénéficiaires est passé à 4,9 millions (- 8,1 %), dans les entreprises de 10 salariés ou plus.
 
 <!-- p. 45 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 43 OCTOBRE 2023 -->
 
 Tableau 4 – Les dispositifs de participation et d’intéressement
 
 <!-- tableau id=p045-t146 pages=45 -->
-dans les entreprises de 10 salariés ou plus
+- **Titre** : dans les entreprises de 10 salariés ou plus
 
 |  | 2010 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -822,7 +781,6 @@ Le comité Impacte a commandé début 2022 une enquête auprès des dirigeants d
 
 <!-- p. 46 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 44 OCTOBRE 2023 -->
 
 - 42 % des entreprises proposent un dispositif d’intéressement ou de participation, avec de larges disparités en fonction de la taille de l’entreprise (36 % des entreprises de 10 à 49 salariés, 73 % des entreprises de 50 à 249 salariés et 83 % des entreprises de plus de 250 salariés). Dans ces entreprises, les dirigeants ne font pas état, dans leur grande majorité, de difficultés dans la mise en place du dispositif, même si une petite minorité pointe des difficultés liées à la fiscalité ou à la communication aux salariés. Ces dispositifs ont été, la plupart du temps, mis en place par accord au sein du comité social et économique, par convention collective ou par ratification à la majorité des deux tiers des salariés. Environ un tiers des dirigeants d’entreprise ne proposant pas de dispositif d’intéressement ou de participation déclarent l’envisager à l’avenir.
 
@@ -838,7 +796,6 @@ L’Institut Montaigne1 s’est penché sur les dispositifs d’intéressement e
 
 <!-- p. 47 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 45 OCTOBRE 2023 -->
 
 Fondact (association à but non lucratif qui promeut la participation des salariés à la vie de l’entreprise) a publié ses propositions sur le partage de la valeur1. L’association propose de retranscrire dans la loi l’accord national interprofessionnel (ce qui a été fait depuis), mais aussi de supprimer le forfait social pour toutes les entreprises de moins de 250 salariés (quel que soit le dispositif de partage de la valeur), et d’appliquer un taux de 10 % pour les entreprises de plus de 250 salariés sur la participation, l’intéressement et l’abondement. Enfin, la dernière proposition vise à inclure au moins un critère de responsabilité sociale et environnementale dans chaque accord d’intéressement. Ainsi, la participation aurait un objectif financier (liée aux bon résultats financiers de l’entreprise), tandis que l’intéressement serait davantage orienté vers l’extra-financier.
 
@@ -856,7 +813,6 @@ La loi de finances 2021 a apporté des modifications au cadre de l’actionnaria
 
 <!-- p. 48 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 46 OCTOBRE 2023 -->
 
 ###### Voir les articles 162 à 168 de la loi Pacte
 
@@ -872,7 +828,6 @@ Enfin à l’avenir, le regard se portera naturellement sur la traduction légis
 
 <!-- p. 49 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 47 OCTOBRE 2023 -->
 
 ###### Indicateurs de suivi
 
@@ -917,7 +872,6 @@ Dans les entreprises du SBF 120 – les 120 plus grandes entreprises françaises
 
 <!-- p. 50 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 48 OCTOBRE 2023 -->
 
 Graphique 3 – Nombre d’opérations d’actionnariat salarié collectives dans le SBF 120
 
@@ -965,7 +919,6 @@ L’enquête montre que le nombre de PME mettant en place l’actionnariat salar
 
 <!-- p. 51 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 49 OCTOBRE 2023 -->
 
 Informations disponibles auprès de la fédération européenne de l’actionnariat salarié (FEAS)
 
@@ -989,7 +942,6 @@ En 2020, 1,3 % des entreprises de plus de 10 salariés ont mis en place une opé
 
 <!-- p. 52 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 50 OCTOBRE 2023 -->
 
 L’actionnariat salarié reste majoritairement un dispositif mis en place par les grandes entreprises. Seules 0,8 % des entreprises de 11 à 49 salariés le mettent en place, profitant à 0,4 % des salariés de l’ensemble de ces entreprises (contre 10,5 % des salariés des entreprises de plus de 1 000 salariés). Cela peut s’expliquer par la réticence à l’ouverture de capital à des tiers au sein des plus petites entreprises, mais aussi par des problèmes de confidentialité ou des enjeux de transmission de l’entreprise1.
 
@@ -1007,7 +959,6 @@ En ce qui concerne l’attribution d’actions gratuites, les dirigeants consid�
 
 <!-- p. 53 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 51 OCTOBRE 2023 -->
 
 ###### Thématique 21 – Administrateurs salariés
 
@@ -1027,7 +978,6 @@ Pour les principales sociétés cotées, il apparaît que le volet de la loi Pac
 
 <!-- p. 54 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 52 OCTOBRE 2023 -->
 
 Ainsi, ces grandes sociétés font l’objet d’un suivi par différents acteurs (Institut français des administrateurs, Haut Comité du gouvernement d’entreprise, Ethics & Boards, etc.). Il permet par exemple de constater que 82 % des conseils des sociétés du SBF 120 en juin 2023 affichent un comité des rémunérations avec au moins un administrateur salarié dans ce comité, contre 55 % en 2019. Du fait de l’existence de ces informations sur les grandes entreprises cotées, la littérature académique est en mesure de proposer des évaluations des effets économiques et managériaux de la présence d’administrateurs représentant les salariés. Elle couvre le domaine de la rentabilité, de l’innovation, du partage de la valeur et du développement durable. Elle reste partagée sur l’existence réelle d’effets perceptibles des administrateurs salariés mais, lorsqu’un effet est perçu, il est généralement positif.
 
@@ -1043,12 +993,11 @@ Les deux sous-échantillons précédents sont réduits afin de considérer uniqu
 
 <!-- p. 55 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 53 OCTOBRE 2023 -->
 
 Les deux sous-échantillons sont ainsi ramenés à 34 sociétés pour le CAC 40 et à 85 sociétés pour le SBF 120 en 2023. Dès lors, il apparaît qu’un nombre conséquent de sociétés possèdent des conseils qui comprennent à la fois des administrateurs représentant les salariés actionnaires et des administrateurs représentant les salariés (Tableau 5). Il est à noter que tous ces chiffres sont stables par rapport à 2022 (y compris la proportion de sociétés conformes).
 
 <!-- tableau id=p055-t253 pages=55 -->
-Tableau 5 – Nombre et proportion de sociétés dont le conseil comprend des représentants des salariés
+- **Titre** : Tableau 5 – Nombre et proportion de sociétés dont le conseil comprend des représentants des salariés
 
 | Nombre et proportion de sociétés dont le conseil comprend : | SBF 120 › Assemblée 2022 | SBF 120 › Assemblée 2023 | CAC 40 › Assemblée 2022 | CAC 40 › Assemblée 2023 |
 | --- | --- | --- | --- | --- |
@@ -1056,9 +1005,9 @@ Tableau 5 – Nombre et proportion de sociétés dont le conseil comprend des re
 | Uniquement des administrateurs représentant des salariés actionnaires | 0 | 0 | 0 | 0 |
 | À la fois des administrateurs représentant les salariés actionnaires et des administrateurs représentant les salariés | 30 | 30 | 17 | 17 |
 | Total | 85 | 85 | 34 | 34 |
-<!-- /tableau -->
 
-Source : HCGE, Rapport annuel 2023, à paraître
+- **Source** : HCGE, Rapport annuel 2023, à paraître
+<!-- /tableau -->
 
 Toujours d’après les données du HCGE, le nombre total d’administrateurs salariés est resté stable pour le CAC 40 avec un total de 90 (91 selon Ethics & Boards), mais a très légèrement diminué pour le SBF 120 avec 201 administrateurs salariés (205 selon Ethics & Boards), contre 206 en 2022. Au sein des sociétés accueillant des administrateurs représentant les salariés ou les salariés actionnaires, ces derniers sont en moyenne au nombre de 2,37 administrateurs dans les sociétés du SBF 120 en juillet 2023 (stable par rapport à 2022), et de 2,65 administrateurs dans les sociétés du CAC 40 (stable par rapport à 2022).
 
@@ -1068,14 +1017,13 @@ D’après le baromètre 2022 de l’Institut français des administrateurs en p
 
 <!-- p. 56 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 54 OCTOBRE 2023 -->
 
 Par ailleurs, le code Afep-Medef recommande aux sociétés cotées de se doter d’un comité des rémunérations et qu’un administrateur salarié en soit membre. Cette recommandation se répand puisque 82 % des conseils des sociétés du SBF 120 affichent en juin 2023 un comité des rémunérations avec au moins un administrateur salarié dans ce comité, contre 55 % en 2019 (un administrateur salarié est ici entendu comme représentant les salariés ou les salariés actionnaires). Cette tendance à une meilleure représentation des administrateurs salariés se confirme également tous comités confondus (Graphique 4).
 
 Graphique 4 – Présence des représentants des salariés dans les comités spécialisés
 
 <!-- tableau id=p056-t307 pages=56 -->
-des conseils des sociétés du SBF 120
+- **Titre** : des conseils des sociétés du SBF 120
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1100,7 +1048,6 @@ Source : Ethics & Boards (2023), baromètre à paraître
 
 <!-- p. 57 -->
 <!-- entete-page: relatives à la gouvernance et au partage de la valeur Les quatre thématiques de la loi Pacte Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 55 OCTOBRE 2023 -->
 
 ###### De l’opportunité d’augmenter le nombre d’administrateurs représentant les salariés
 
@@ -1115,7 +1062,6 @@ Une littérature existe sur les effets de corrélation et de causalité entre la
 [^1]: 1 Ast C. (2022), Rapport remis par le gouvernement au Parlement évaluant les effets économiques et managériaux de la présence d’administrateurs représentant les salaries au sein des conseils d’administration ou de surveillance des sociétés, direction générale du Trésor, juillet.
 
 <!-- p. 59 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 57 OCTOBRE 2023 -->
 
 ### CHAPITRE 3
 
@@ -1133,7 +1079,6 @@ Penser les déterminants du recours et les effets de ces dispositifs sont deux f
 
 <!-- p. 60 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 58 OCTOBRE 2023 -->
 
 En termes de politique publique, Guadalupe et al. (2023)1 posent les enjeux. Le choix des dispositifs de partage de la valeur ajoutée par les entreprises a des conséquences différentes en termes budgétaires (en raison des exonérations de cotisations attachées aux dispositifs qui constituent un manque à gagner pour les budgets sociaux), en termes de gain en pouvoir d’achat (car le transfert des profits vers les rémunérations peut se faire au détriment de l’augmentation du salaire comme cela se constate avec la prime de partage de valeur) et en termes d’effet pour les bénéficiaires (la participation et l’intéressement peuvent être bloqués sur un compte épargne pendant plusieurs années et, donc, ne pas se traduire en gains immédiats de pouvoir d’achat). Prenant en considération la modification de la réglementation attachée à la participation obligatoire en 1990, Nimier-David et al. (2023)2 ajoutent un enjeu de distribution de la valeur ajoutée. Ils montrent que le choc de la réforme (la participation devient obligatoire non plus au seuil de 100 salariés mais de 50) n’affecte pas l’évolution des salaires (absence de substitution salaires/participation) mais, qu’en revanche, son coût est essentiellement porté par les actionnaires du fait de la diminution des profits dans les entreprises concernées.
 
@@ -1147,7 +1092,6 @@ Le comité a donc lancé l’étude « Dispositifs de partage de la valeur en fo
 
 <!-- p. 61 -->
 <!-- entete-page: Le lancement de deux études approfondies Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 59 OCTOBRE 2023 -->
 
 50 salariés, font un « détour de production » en caractérisant, au préalable, les entreprises concernées. Leurs analyses concluent que ces entreprises volontaires sont plus profitables que celles qui ne mettent pas en place d’accord et qu’elles auraient une dynamique de croissance supérieure (ce dernier résultat reste ambigu car la dynamique peut justement être causée par la mise en place d’un accord).
 
@@ -1163,7 +1107,6 @@ Ainsi, les déterminants de l’adoption des mécanismes de dispositifs de parta
 
 <!-- p. 62 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 60 OCTOBRE 2023 -->
 
 Une fois les résultats de cette étude connus, le comité Impacte pourra décider de lancer la seconde phase de l’analyse (décrite auparavant), c’est-à-dire les conséquences du recours aux dispositifs de partage de la valeur. Sur ce point, une littérature existe déjà et l’opportunité de sa mise à jour se posera. Cette littérature traite de deux sujets principaux : la substitution aux augmentations de salaire et l’effet sur les performances des entreprises. Mabile (1998)1 montre que l’effet positif de l’intéressement sur les rémunérations totales diminue avec l’ancienneté des accords et l’effet devient négatif pour les salaires de base au bout de trois à cinq ans. Delahaie et Duhautois (2013)2 concluent qu’entre 1999 et 2007, l’intéressement ne contribue pas à augmenter la rémunération des salariés et qu’il existe un effet de substitution des primes aux augmentations de salaires. Fosse et al. (2023)3, s’intéressant à la prime de partage de valeur, estiment qu’en son absence des employeurs auraient versé, sous une forme différente, une partie estimée à environ 30 % du montant de la prime à leurs salariés. Cette estimation se situe dans la fourchette d’une précédente estimation réalisée par Frel Cazenave et Guggemos (2020)4 sur cette même prime au premier trimestre 2019. Enfin, la question de la performance a été traitée récemment par Nimier-David et al. (2023)5 sur le choc de la réforme de la participation qui devient obligatoire en 1990 non plus au seuil de 100 salariés mais de 50. Ils testent l’effet de la participation sur l’investissement (l’hypothèse de travail est qu’elle fournit des incitations aux salariés qui augmentent leur productivité) et sur l’investissement (l’hypothèse est qu’elle décourage l’investissement par l’anticipation que les gains seront largement redistribués en vertu de l’accord). Leurs résultats ne montrent aucun effet de la participation sur ces deux variables.
 
@@ -1179,7 +1122,6 @@ Une fois les résultats de cette étude connus, le comité Impacte pourra décid
 
 <!-- p. 63 -->
 <!-- entete-page: Le lancement de deux études approfondies Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 61 OCTOBRE 2023 -->
 
 Encadré – Rappel sur les dispositifs de partage de la valeur
 
@@ -1201,7 +1143,6 @@ L’actionnariat salarié permet à une entreprise d’associer ses salariés à
 
 <!-- p. 64 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 62 OCTOBRE 2023 -->
 
 - L’épargne salariale est un système d’épargne collectif mis en place dans certaines entreprises. Les sommes distribuées aux salariés au titre de l’intéressement et de la participation peuvent être placées dans des plans d’épargne salariale qui peuvent prendre la forme de plan d’épargne entreprise (PEE) ou de plan d’épargne retraite (PER). Ces supports peuvent également recevoir, dans certaines limites, des versements volontaires du salarié et de l’entreprise (on parle alors d’abondement). Conformément à la loi Pacte du 19 mai 2019 et comme prévu par l’ordonnance du 24 juillet 2019 portant réforme de l’épargne retraite, les contrats PERP (plan d’épargne retraite populaire), Madelin pour les indépendants, Perco (plan d’épargne pour la retraite collectif, pour les salariés) et Préfon ne sont plus commercialisés depuis le 1er octobre 2020.
 
@@ -1219,7 +1160,6 @@ La littérature scientifique s’est intéressée à l’effet de la participati
 
 <!-- p. 65 -->
 <!-- entete-page: Le lancement de deux études approfondies Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 63 OCTOBRE 2023 -->
 
 L’existence d’une telle base de données sera profitable, à terme, pour la réalisation d’analyses alternatives à celles portant sur les seules grandes entreprises cotées. Deux grands aspects traités par la littérature pourront ainsi être enrichis : l’influence des salariés sur les décisions de l’entreprises (investissements, distributions de dividendes, fusions et acquisitions, etc.) et sur la performance de celles-ci (avec, parfois, son corolaire de la distribution de valeur).
 
@@ -1231,7 +1171,6 @@ Le pouvoir de délibération des salariés présents dans les instances de gouve
 
 <!-- p. 66 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 64 OCTOBRE 2023 -->
 
 Une autre partie des études académiques corrèle la présence des salariés dans le conseil d’administration avec la performance des entreprises. FitzRoy et Kraft (2005)1 considèrent 179 entreprises cotées en Allemagne. Ils trouvent que la présence de salariés au conseil d’administration augmente la productivité au travail, mais aussi le nombre de brevets déposés et donc l’innovation2. Jäger et al. (2022)3 s’intéressent aux pays européens entre 1960 et 2019, non pas en utilisant des données micro-économiques sur la composition des conseils d’administration mais en regardant si des variations d’indicateurs macro-économiques interviennent suite à des réformes liées à la représentation des salariés. Ils identifient un faible effet sur l’augmentation des salaires, le PIB ou encore la productivité des facteurs. Dans le cas français et cette fois sur données micro-économiques, dans une étude longitudinale portant sur les sociétés du SBF 250 entre 2000 et 2005, Hollandts et al. (2009)4 montrent que la représentation des salariés aux conseils d’administration a une influence positive sur la performance financière mesurée par le ratio résultat net/capitaux propres.
 
@@ -1251,7 +1190,6 @@ Plus récemment, Cézanne et Hollandts (2021)5, considérant les groupes du SBF 
 
 <!-- p. 67 -->
 <!-- entete-page: Le lancement de deux études approfondies Chapitre 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 65 OCTOBRE 2023 -->
 
 Sur le plan de la performance en matière de développement durable, Cavaco et al. (2023)1 montrent, sur un échantillon d’entreprises dont 102 sont françaises, que la rémunération des dirigeants est de plus en plus indexée sur des critères de responsabilité sociale et environnementale des entreprises. Cette pratique donne les meilleurs résultats en termes de performance financière et extra-financière dans les entreprises qui ont également mis en place un modèle de gouvernance partenariale (un modèle dans lequel les différentes parties prenantes sont associées à la gouvernance de l’entreprise, notamment par la représentation des salariés au conseil d’administration).
 
@@ -1262,14 +1200,12 @@ Enfin sur un plan qualitatif, une enquête réalisée par BVA auprès de chefs d
 [^2]: 2 Il convient toutefois de rappeler que 45 % des chefs d’entreprise interrogés déclarent ne pas connaître le dispositif des administrateurs représentant les salariés.
 
 <!-- p. 69 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 67 OCTOBRE 2023 -->
 
 # SECONDE PARTIE AUTRES THÉMATIQUES
 
 # DE LA LOI PACTE AYANT FAIT L’OBJET D’UN SUIVI
 
 <!-- p. 71 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 69 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 1
 
@@ -1287,7 +1223,6 @@ En vue du déploiement du guichet unique au 1er janvier 2023, le décret n° 202
 
 <!-- p. 72 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 70 OCTOBRE 2023 -->
 
 L’arrêté du 28 décembre 2022 a introduit une procédure dérogatoire (appelée communément « procédure de continuité ») à partir du 1er janvier 2023, destinée à assurer la continuité du service en cas de difficulté grave de fonctionnement du service informatique du guichet unique. En conséquence, l’ancien dispositif du « guichet entreprises » a pu être appelé pour les procédures non encore ouvertes au 1er janvier 2023 sur le guichet unique. Le guichet entreprises rencontrant des difficultés, l’arrêté du 17 février 2023 adapte la procédure dérogatoire en précisant les modalités de saisine des organismes compétents pour assurer la continuité du service, ainsi que les modes de transmission d'informations et de pièces. Pour certains types de formalités, il autorise ainsi l’utilisation d’Infogreffe et la transmission de certains documents sous format papier aux greffes. L’arrêté du 27 juin 2023 proroge la procédure dérogatoire jusqu’au 31 décembre 2023.
 
@@ -1303,7 +1238,6 @@ Aussi, l’ouverture complète du GU n’a pas pu être intégralement déployé
 
 <!-- p. 73 -->
 <!-- entete-page: Guichet unique et registre national des entreprises Thématique 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 71 OCTOBRE 2023 -->
 
 Au terme du premier semestre 2023, il apparaît que le GU progresse vers un fonctionnement nominal et que le guichet entreprises est maintenant fermé. Néanmoins, deux points de vigilance sont notés. Le premier est l’accompagnement des utilisateurs. L’expérience du premier trimestre 2023 a montré qu’ils ont eu des difficultés pour joindre les services d’assistance. Cette « tempête » étant aujourd’hui passée, c’est du point de vue du retour des utilisateurs sur le service que se portent, à juste titre, les efforts. Le second point de vigilance est la bascule du 1er janvier 2024, date à laquelle la procédure de continuité prendra fin pour une utilisation exclusive du GU.
 
@@ -1315,12 +1249,11 @@ En service depuis le 1er janvier 2022 pour les formalités de création d’entr
 
 <!-- p. 74 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 72 OCTOBRE 2023 -->
 
 Tableau 6 – Récapitulatif des modes de déclaration
 
 <!-- tableau id=p074-t146 pages=74-75 -->
-pour les formalités relevant du guichet unique
+- **Titre** : pour les formalités relevant du guichet unique
 
 |  | Formalités | Formalités | Formalités | Formalités | Formalités | Formalités |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1352,7 +1285,6 @@ pour les formalités relevant du guichet unique
 
 <!-- p. 75 -->
 <!-- entete-page: Guichet unique et registre national des entreprises Thématique 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 73 OCTOBRE 2023 -->
 
 CA : chambre d’agriculture.
 
@@ -1370,7 +1302,6 @@ Le registre national des entreprises (RNE), créé par l’ordonnance n° 2021-1
 
 <!-- p. 76 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 74 OCTOBRE 2023 -->
 
 En effet, lorsque les procédures de modification et de cessation ne passent pas par le guichet unique mais par les systèmes d’information des partenaires, elles sont inconnues du RNE (celui-ci étant interfacé avec le guichet unique). Ainsi, des rapatriements réguliers des informations sur les entreprises depuis ces systèmes vers le RNE sont réalisés, nécessitant des conversions de format et conduisant potentiellement à des pertes d’informations. Cette situation est appelée à perdurer jusqu’au 31 décembre 2023, date à laquelle la procédure de continuité prendra fin.
 
@@ -1388,7 +1319,6 @@ Sur le plan organisationnel, le pilotage du projet assuré depuis 2019 par la Mi
 
 <!-- p. 77 -->
 <!-- entete-page: Guichet unique et registre national des entreprises Thématique 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 75 OCTOBRE 2023 -->
 
 ###### Indicateurs statistiques
 
@@ -1404,7 +1334,6 @@ Le premier semestre 2023 a vu la coexistence du guichet unique et du guichet ent
 
 <!-- p. 78 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 76 OCTOBRE 2023 -->
 
 Le guichet entreprises, ancien dispositif transféré de la direction générale des Entreprises à l’INPI en 2020, a été appelé par la procédure de continuité du 28 décembre 2023 afin de traiter les modifications et les radiations. Utilisé depuis 2009 en vertu de la directive européenne 2006/123 (directive Services), il n’avait pas été dimensionné initialement pour traiter le nombre de radiations et de modifications requises en 2023. Le rapport 2022 du comité Impacte mentionnait que l’utilisation du guichet entreprises était toujours restée marginale puisqu’il traitait seulement 3 % des formalités d’entreprises. Si le guichet entreprises a bien accepté les déclarations de formalités en entrée, il s’est révélé sous-dimensionné pour leur traitement. En particulier, il ne les a pas ventilées suffisamment vite vers les CFE compétents pour traitement. Ce retard a généré un stock grossissant de demandes en attente. Une intervention technique en février 2023 pour augmenter la capacité de traitement, couplée à la ré-ouverture d’Infogreffe, auront permis, au cours du printemps 2023, d’apurer le stock de demandes en souffrance et de diminuer le nombre d’entrées. À la date de septembre 2023, le guichet entreprises n’est plus accessible et les utilisateurs s’adressent majoritairement au guichet unique et à Infogreffe pour leurs demandes de modification et de radiation.
 
@@ -1418,7 +1347,6 @@ Plus récemment, l’attention portée aux usagers s’est matérialisée à un 
 
 <!-- p. 79 -->
 <!-- entete-page: Guichet unique et registre national des entreprises Thématique 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 77 OCTOBRE 2023 -->
 
 L’autre point de vigilance concerne le jalon du 1er janvier 2024. À cette date, la procédure de continuité aura cessé et l’ensemble des procédures de modifications et de radiations passeront par le guichet unique. L’INPI fait savoir qu’il identifie un risque, non pas associé à la volumétrie (le guichet unique est apte à gérer des gros volumes), mais au traitement des cas particuliers. En termes de paramétrage, il est possible que le système n’ait pas identifié et intégré ex ante tous les cas atypiques (certains utilisateurs risquant donc de ne pas trouver leur situation particulière implémentée dans les formulaires dynamiques du guichet unique). Une façon de réduire ce risque serait d’augmenter progressivement le nombre de formalités effectuées dans le guichet unique durant le dernier trimestre 2023. Mais cette solution dépend aujourd’hui du libre arbitre des utilisateurs, car ils ont le choix entre le guichet unique ou un système d’information alternatif comme le prévoit la procédure de continuité.
 
@@ -1427,7 +1355,6 @@ L’autre point de vigilance concerne le jalon du 1er janvier 2024. À cette dat
 Aujourd’hui, le seul indicateur de suivi disponible est le volume de dossiers soumis sur le guichet unique. Comme indiqué dans le rapport précédent, d’autres indicateurs pourraient être envisagés comme le gain de temps pour les entrepreneurs, la satisfaction des usagers, le taux de régularité et de validité des dossiers reçus et transmis aux organismes concernés, etc. Ces indicateurs seront utiles pour évaluer le service offert par le guichet unique depuis son déploiement. Ils ne permettront pas toutefois de comparer le service du guichet unique par rapport au passé (réseau des CFE), de tels indicateurs agrégés et uniformisés n’existant pas pour ce dernier.
 
 <!-- p. 81 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 79 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 3
 
@@ -1447,7 +1374,6 @@ Entre 2018 et 2022, il n’est pas constaté d’augmentation de l’écart entr
 
 <!-- p. 82 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 80 OCTOBRE 2023 -->
 
 ###### Statistiques descriptives des potentiels effets d’évitement des seuils sociaux1
 
@@ -1465,7 +1391,6 @@ Le second résultat est que la dynamique ne va pas dans le sens d’une accentua
 
 <!-- p. 83 -->
 <!-- entete-page: Simplification des seuils Thématique 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 81 OCTOBRE 2023 -->
 
 Graphique 5 – Écart entre le nombre d’entreprises en dessous (n-1 ; n-2) et au-dessus (n ; n+1) des seuils de 11, 20, 50 et 250 salariés, de 2018 à 2022
 
@@ -1514,7 +1439,6 @@ Lecture : pour l’année 2018, il y a 51 % d’entreprises de plus juste en des
 Source : France Stratégie, à partir des données de l’Acoss
 
 <!-- p. 85 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 83 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 6
 
@@ -1532,7 +1456,6 @@ Les unités de compte (UC) socialement responsables, vertes ou solidaires repré
 
 <!-- p. 86 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 84 OCTOBRE 2023 -->
 
 Le législateur a choisi, entre autres moyens d’encouragement, le développement de la finance verte et solidaire par une action sur l’offre de ses produits (il y a des obligations à les proposer). Les principaux défis, aujourd’hui, se posent du côté de l’adaptation de l’offre à cette exigence. Les normes françaises et internationales définissant ce qui peut rentrer dans le cadre de la finance verte et solidaire sont, lentement, en train de se préciser. On peut envisager, au terme de quelques années, une situation où on ne sera plus dans la contestation du sérieux des labels, mais dans un débat sur la pertinence des choix qu’ils font.
 
@@ -1560,7 +1483,6 @@ Les obligations de la loi Pacte concernent les contrats d’assurance-vie et les
 
 <!-- p. 87 -->
 <!-- entete-page: Finance verte et solidaire Thématique 6 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 85 OCTOBRE 2023 -->
 
 Les donnée transmises par France Assureurs au comité Impacte montrent qu’à fin 20222, il y avait 131,2 milliards d’euros en encours sur des UC labellisées ISR, 3,8 milliards sur des UC labellisées Greenfin et 1,8 milliard sur des UC labellisées Finansol. Au total, les UC socialement responsables, vertes ou solidaires représentaient 131,9 milliards d’euros d’encours (certaines UC ont plusieurs labels)3. Ces encours sont légèrement en baisse par rapport à 2021 (137,8 milliards d’encours en UC socialement responsables, vertes ou solidaires), mais cela reste supérieur à ce qui a été observé à fin 2020 (103,9 milliards). Il faut noter que ces ordres de grandeurs restent comparables, modulo les effets de marchés (les valeurs varient au cours de la période en fonction de l’offre et de la demande, elles-mêmes tributaires du contexte économique général et des taux d’intérêt).
 
@@ -1578,7 +1500,6 @@ Le projet de loi « industrie verte » adopté par l’Assemblée nationale en p
 
 <!-- p. 88 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 86 OCTOBRE 2023 -->
 
 ###### Réglementation européenne pour le financement de la transition vers une économie durable
 
@@ -1614,7 +1535,6 @@ environnementales et peuvent investir dans des investissements durables) ;
 
 <!-- p. 89 -->
 <!-- entete-page: Finance verte et solidaire Thématique 6 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 87 OCTOBRE 2023 -->
 
 Dans le cadre du règlement SFDR, la Commission européenne a adopté, le 6 avril 2022, les « Regulatory Technical Standards » (RTS) qui définissent en pratique les différentes obligations de transparence, notamment en précisant les formulaires et indicateurs exacts que doivent utiliser les acteurs financiers. Ces RTS permettront d’établir des normes techniques de réglementation à travers l’Union européenne. Ils comportent des obligations de transparence précontractuelles et périodiques. Ces standards sont applicables depuis le 1er janvier 2023. Depuis, face aux diverses interprétations et incertitudes, un nombre important de fonds « article 9 » a été reclassifié en fonds « article 8 ». D’après une étude de Bioy et al. (2023)1, cette reclassification représente 175 milliards d’euros d’actifs. Contrairement aux fonds labellisés, les fonds estampillés « article 8 » ou « article 9 » ne sont pas classés par des organismes indépendants, ce sont les sociétés de gestion elles-mêmes qui classent leurs produits. Il est toutefois utile de préciser qu’avec les mesures de niveau 2 du règlement SFDR entrées en application au 1er janvier 2023, les fonds publient leur part d’investissement durable. Face au manque de clarté de la définition très générale de l’investissement durable selon SFDR, l’AFG a publié des travaux2 permettant de préciser cette définition autour de grands principes communs. En attendant la révision de SFDR (avec très probablement l’introduction de critères minimum ESG communs, à l’instar des cahiers des charges susmentionnés), ces grands principes constituent non seulement une aide à l’application de la définition, mais également un outil permettant plus de convergence. Les fonds labellisés ISR, Greenfin ou Finansol sont certifiés par des entités indépendantes et répondent à des cahiers de charges précis et publics les rendant plus facilement susceptibles de répondre de façon standardisée et auditée aux attentes des investisseurs souhaitant injecter leur épargne en finance responsable, verte ou solidaire.
 
@@ -1628,7 +1548,6 @@ En matière de reporting extra-financier des entreprises, un accord provisoire s
 
 <!-- p. 90 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 88 OCTOBRE 2023 -->
 
 Les différents éléments de la stratégie européenne se font avec des calendriers et des échéances différentes : si les nouvelles obligations de transparence sont déjà applicables aux produits financiers, les grandes entreprises ne seront soumises au nouveau cadre de reporting extra-financier qu’en 2024 et les normes qui gouverneront ce reporting sont en cours d’élaboration. La directive CSRD devrait garantir, si son ambition n’est pas revue à la baisse, que les acteurs des marchés financiers disposent des données dont ils ont besoin pour se conformer au règlement SDFR. Cette directive et les normes de reporting qui l’accompagneront permettront de rendre les données ESG comparables et exploitables, notamment au travers de l’ESAP (European Single Access Point, sorte de guichet unique qui devrait concentrer les données financières et ESG des entreprises).
 
@@ -1640,7 +1559,6 @@ La taxonomie a pour objectif de classer les activités économiques et de donner
 
 <!-- p. 91 -->
 <!-- entete-page: Finance verte et solidaire Thématique 6 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 89 OCTOBRE 2023 -->
 
 ###### Situation en France
 
@@ -1662,7 +1580,6 @@ Concernant la réglementation européenne, en mars 2023, une étude de l’AMF4 
 
 <!-- p. 92 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 90 OCTOBRE 2023 -->
 
 ###### Opinion des Français sur la finance responsable, verte et solidaire
 
@@ -1684,7 +1601,6 @@ Une étude publiée en juillet 2023 par La Banque Postale en partenariat avec Op
 
 <!-- p. 93 -->
 <!-- entete-page: Finance verte et solidaire Thématique 6 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 91 OCTOBRE 2023 -->
 
 Ces performances de l’épargne responsable sont cependant à relativiser car, en comparaison avec d’autres produits d’épargne, ils restent marginaux : 126 milliards d’euros d’encours en UC labellisés contre 1 842 milliards d’euros pour l’assurance-vie (produits en unités de compte et en euros) ou près de 327 milliards d’euros pour le livret A.
 
@@ -1702,7 +1618,6 @@ En France, douze groupes cotés ont, l’an dernier, de leur propre chef, sollic
 
 <!-- p. 94 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 92 OCTOBRE 2023 -->
 
 À la demande de la direction générale du Trésor, le Haut Comité juridique de la place financière de Paris (HCJP)1 a rendu un rapport2 sur l’état du droit des sociétés relativement à la question du say on climate. Il estime que le dépôt de résolutions climatiques est compatible avec l’environnement réglementaire actuel, les textes existants n’empêchant pas le développement du say on climate. Selon le Code de commerce, la détermination de la politique climatique relève de la compétence du conseil d’administration. Ce dernier peut solliciter l’avis des actionnaires, dès lors que ce vote est consultatif3. Une modification des textes apparaît donc inutile pour les experts, qui relèvent que les pays étrangers n’ont pas fait évoluer leur législation. Le HCJP encourage toutefois les entreprises à faire preuve de plus de précision dans la rédaction de leurs résolutions, suggérant l’introduction de bonnes pratiques dans les codes de gouvernance de l’Afep-Medef et de l’AFG.
 
@@ -1717,7 +1632,6 @@ Dans le cadre des discussions sur le projet de loi relatif à l’industrie vert
 [^4]: 4 Le texte passera en commission mixte paritaire en octobre 2023.
 
 <!-- p. 95 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 93 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 7
 
@@ -1735,7 +1649,6 @@ Les cotisations en assurance-vie s’élèvent à 144,4 milliards d’euros, à 
 
 <!-- p. 96 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 94 OCTOBRE 2023 -->
 
 La loi Pacte traduit la volonté d’orienter l’épargne vers le financement de l’économie en investissements productifs (notamment en UC). Elle s’inscrit dans un mouvement général de différentes réformes menées sur l’assurance-vie, qui se poursuit. L’article 17 du projet de loi sur l’industrie verte1 donne la possibilité aux assurés d’avoir un accès plus facile aux actifs non cotés afin de contribuer au financement de l’industrie verte. Deux mesures sont proposées pour l’assurance-vie : d’une part, la création d’une obligation de présentation d’un mode de gestion pilotée profilée, prévoyant pour certains profils la possibilité de fixer par voie réglementaire un minimum d’actifs non cotés et d’actifs finançant les PME et ETI dans les grilles de gestion ; d’autre part, un élargissement des actifs éligibles à l’assurance-vie aux organismes de financement spécialisé et l’ajout de la possibilité de prévoir des conditions de souscription plus souples.
 
@@ -1753,7 +1666,6 @@ D’après les données de France Assureurs, l’encours des contrats d’assura
 
 <!-- p. 97 -->
 <!-- entete-page: Assurance-vie Thématique 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 95 OCTOBRE 2023 -->
 
 Sur la première moitié de l’année 2023, les cotisations en assurance-vie s’établissent à 81,8 milliards d’euros, en hausse de + 6 % par rapport à la même période de 2022. Cette augmentation est quasi-identique pour les fonds en euros et les supports en UC : 48,6 milliards d’euros pour les premiers, en hausse de + 6 %, et 33,2 milliards, en hausse de + 7 %, pour les seconds. La part des cotisations en UC est de 41 % depuis le début de l’année, à comparer à 40 % pour l’ensemble de l’année 2022. Sur les six premiers mois de l’année, les prestations s’élèvent à 77,7 milliards d’euros (+ 19 %). La collecte nette s’établit à + 4,1 milliards d’euros et s’élève à + 19,5 milliards d’euros en UC1. Au total, l’encours des contrats d’assurance-vie s’établit à 1 911 milliards d’euros à fin juin, en hausse de + 5 % sur un an.
 
@@ -1791,7 +1703,6 @@ Source : France Stratégie, d’après France Assureurs
 
 <!-- p. 98 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 96 OCTOBRE 2023 -->
 
 D’après les données de France Assureurs1, 331 000 contrats d’assurance-vie ont été transférés dans le cadre de la loi Pacte au cours de l’année 2022, représentant 13,5 milliards d’euros (Tableau 7).
 
@@ -1800,7 +1711,7 @@ Sur le premier semestre de l’année 2023, le nombre de contrats transformés d
 Enfin, les montants transférés vers des PER depuis 2019 ont gagné en importance : la moyenne annuelle des montants transférés est double sur la période 2020-2022 que sur la période 2015-2018.
 
 <!-- tableau id=p098-t344 pages=98 -->
-Tableau 7 – Nombre de transformations de contrats d’assurance-vie
+- **Titre** : Tableau 7 – Nombre de transformations de contrats d’assurance-vie
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | S1 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1808,11 +1719,10 @@ Tableau 7 – Nombre de transformations de contrats d’assurance-vie
 | Montant total transféré (en milliards d’euros) | 4,8 | 5,2 | 8,3 | 5,6 | 2,9 | 6,8 | 15,1 | 13,5 | 8,0 |
 | Dont réinvesti en unités de compte (UC) | 1,5 | 1,6 | 2,7 | 1,8 | 0,9 | 1,4 | 2,5 | 3,6 | 2,1 |
 | Pourcentage réinvesti en UC / total transféré | 31 % | 30 % | 32 % | 32 % | 32 % | 20 % | 16 % | 26 % | 27 % |
+
+- **Note** : dès 2020, les transferts « loi Pacte » (tous contrats confondus) sont comptabilisés et non plus seulement les transferts d’un contrat mono-support à un contrat multi-support (dits « transferts Fourgous »).
+- **Source** : données de France Assureurs et calculs de la DG Trésor
 <!-- /tableau -->
-
-Note : dès 2020, les transferts « loi Pacte » (tous contrats confondus) sont comptabilisés et non plus seulement les transferts d’un contrat mono-support à un contrat multi-support (dits « transferts Fourgous »).
-
-Source : données de France Assureurs et calculs de la DG Trésor
 
 ###### La question des frais de gestion de l’assurance-vie2
 
@@ -1826,7 +1736,6 @@ D’après la Lettre de l’Observatoire de l’épargne de l’AMF3, 32 % des p
 
 <!-- p. 99 -->
 <!-- entete-page: Assurance-vie Thématique 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 97 OCTOBRE 2023 -->
 
 Les signataires de l’accord de place du 2 février 2022 se sont engagés à mettre en œuvre un nouveau document standard de transparence tarifaire librement accessible. Un tableau standard regroupant les frais par catégorie est ainsi en en ligne depuis le 1er juin 2022 sur le site de chaque producteur de PER ou d’assurance-vie. En complément, l’arrêté du 24 février 2022 prévoit le renforcement de l’information précontractuelle et de l’information annuelle fournie à l’épargnant en affichant, par unité de compte, la somme des frais de gestion et des frais récurrents prélevés sur le contrat.
 
@@ -1840,7 +1749,6 @@ En parallèle, l’arrêté du 4 avril 20232 « améliorant la transparence sur 
 
 <!-- p. 100 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 98 OCTOBRE 2023 -->
 
 Malgré tout, le constat est qu’il faut aller plus loin dans la transparence de frais pour l’information des épargnants. Un groupe de travail commun entre l’ACPR (Autorité de contrôle prudentiel et de résolution) et l’AMF (Autorité des marchés financiers) met en avant des manquements récurrents des professionnels en matière de délivrance d’une information objective sur les frais1. Dans ce contexte, l’article 17 de la proposition de loi sur le projet de loi « industrie verte », adopté en première lecture par l’Assemblée nationale et par le Sénat, renforce la protection de l’épargnant en assurance-vie. Le texte prévoit l’instauration d’un devoir de conseil en cas de changement de situation personnelle de l’assuré, pour les contrats dormants (sur lesquels aucune opération n’a été effectuée ou seulement des opérations programmées) et en cas d’opération significative. Il prévoit également une meilleure information sur la performance pluriannuelle des UC et la création d’un Observatoire de l’épargne chargé du suivi des frais et de la performance de l’ensemble des produits d’épargne2. En octobre 2023, députés et sénateurs se réuniront en commission mixte paritaire pour tenter de s’accorder sur une version finale du texte.
 
@@ -1858,7 +1766,6 @@ La proposition de loi visant à renforcer la protection des épargnants adoptée
 
 <!-- p. 101 -->
 <!-- entete-page: Assurance-vie Thématique 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 99 OCTOBRE 2023 -->
 
 Par ailleurs, cette même proposition de loi n’a pas retenu le texte proposé par la commission des finances du Sénat1 en son article 8. Celui-ci, qui entendait prolonger jusqu’en 2026 le bénéfice de l’incitation fiscale prévue par la loi Pacte pour favoriser le transfert des sommes investies dans un contrat d’assurance-vie vers un plan d’épargne retraite (PER), a été supprimé. Il est à noter que cette mesure n’avait pas les faveurs du gouvernement, M. le ministre Barrot (ministre délégué auprès du ministre de l’Économie, des Finances et de la Souveraineté industrielle et numérique) ayant déclaré le 31 janvier 2023 que « la phase d’acclimatation au nouveau PER étant sans doute désormais terminée, il paraît opportun de mettre fin au dispositif2 ». Au moment où est bouclé ce rapport, le texte du Sénat n’a pas encore figuré à l’ordre du jour de l’Assemblée nationale.
 
@@ -1878,7 +1785,6 @@ Enfin, accroître la transférabilité externe des contrats d’assurance-vie po
 
 <!-- p. 102 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 100 OCTOBRE 2023 -->
 
 ###### La question du financement de l’économie par l’assurance-vie
 
@@ -1889,7 +1795,6 @@ Le projet de loi « industrie verte » s’inscrit dans la continuité de la loi
 [^1]: 1 Sénat (2023), Étude d’impact du projet de loi relatif à l’industrie verte, mai, article 17.
 
 <!-- p. 103 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 101 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 9
 
@@ -1907,7 +1812,6 @@ Compte tenu de la faiblesse traditionnellement mise en avant du financement en f
 
 <!-- p. 104 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 102 OCTOBRE 2023 -->
 
 Finalement, le PEA-PME fait partie de l’ensemble des outils utilisables pour la capitalisation des PME. On peut observer que cette préoccupation du financement des PME se couple désormais à la question de la transition écologique. Le projet de loi pour l’industrie verte prévoit l’instauration d’une part minimale de titres non cotés et orientés vers le financement des PME et ETI dans certaines grilles de gestion pilotée par horizon du PER.
 
@@ -1916,15 +1820,15 @@ Finalement, le PEA-PME fait partie de l’ensemble des outils utilisables pour l
 À la fin de l’année 2022, l’encours des PEA-PME s’élève à 2,39 milliards d’euros (2,32 milliards en 2021 – Tableau 8), celui des PEA est quant à lui de 101 milliards d’euros (111,9 milliards en 2021).
 
 <!-- tableau id=p104-t379 pages=104 -->
-Tableau 8 – Quelques statistiques sur les PEA et les PEA-PME
+- **Titre** : Tableau 8 – Quelques statistiques sur les PEA et les PEA-PME
 
 |  | PEA › 2018 | PEA › 2019 | PEA › 2020 | PEA › 2021 | PEA › 2022 | PEA-PME › 2018 | PEA-PME › 2019 | PEA-PME › 2020 | PEA-PME › 2021 | PEA-PME › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Encours en milliards d’euros | 85,8 | 96,1 | 98,9 | 111,9 | 101 | 1,1 | 1,4 | 1,78 | 2,32 | 2,39 |
 | Nombre de comptes-titres en milliers | 4 762 | 4 876 | 5 030 | 5 103 | 5 199 | 82,7 | 86,9 | 92,7 | 103 | 108 |
-<!-- /tableau -->
 
-Source : Banque de France (2023), « Fléchissement des encours de PEA en 2022 », Stat Info, mars, p. 2
+- **Source** : Banque de France (2023), « Fléchissement des encours de PEA en 2022 », Stat Info, mars, p. 2
+<!-- /tableau -->
 
 Les deux produits, PEA et PEA-PME, sont différents.
 
@@ -1932,7 +1836,6 @@ D’une part, on observe une croissance des PEA-PME un peu plus rapide que celle
 
 <!-- p. 105 -->
 <!-- entete-page: Thématique 9 PEA-PME -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 103 OCTOBRE 2023 -->
 
 D’autre part, il y a quarante-huit fois plus de compte-titres de PEA que de PEA-PME et des encours sont quarante-deux fois plus élevés pour les PEA que pour les PEA-PME.
 
@@ -1945,7 +1848,6 @@ Enfin selon la Banque de France3, si parmi les placements en titres la part des 
 [^3]: 3 Banque de France (2023), « Fléchissement des encours de PEA en 2022 », Stat Info, mars.
 
 <!-- p. 107 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 105 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 12
 
@@ -1961,7 +1863,6 @@ L’ANJ regroupe, en les élargissant, les prérogatives de l’ancienne Arjel, 
 
 <!-- p. 108 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 106 OCTOBRE 2023 -->
 
 Éléments d’analyse
 
@@ -1975,7 +1876,6 @@ Le marché des jeux d’argent connaît depuis un peu plus d’une décennie une
 
 <!-- p. 109 -->
 <!-- entete-page: La Française des jeux Thématique 12 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 107 OCTOBRE 2023 -->
 
 Le marché légal du jeu réunit dix-huit opérateurs de jeux en ligne agréés dont deux sont en outre titulaires de droits exclusifs : FDJ et le PMU. En 2022, FDJ (activités totales) compte pour 51 % du produit brut des jeux1.
 
@@ -1999,7 +1899,6 @@ Selon l’Observatoire des jeux (intégré à l’Observatoire français des dro
 
 <!-- p. 110 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 108 OCTOBRE 2023 -->
 
 Sur ce dernier point, FDJ a mis en place un plan d’action en plusieurs volets depuis plusieurs années. Le groupe fait savoir au comité Impacte qu’il consacre 10 % de son budget publicitaire à des campagnes de prévention en télévision et sur le digital afin de sensibiliser le grand public au sujet de l’interdiction du jeu d’argent pour les mineurs. Il fait également savoir qu’il forme les commerçants partenaires afin de les sensibiliser à l’obligation de prévention du jeu des mineurs et de leur diffuser les bonnes pratiques en matière de refus de vente aux mineurs. Enfin, FDJ contrôle les commerçants partenaires avec des opérations de testing en points de vente (1 500 tests réalisés en 2022 selon le rapport annuel du groupe FDJ). Des sanctions à l’encontre des commerçants partenaires sont prévues en cas de non-conformité répétée.
 
@@ -2015,7 +1914,6 @@ La croissance est principalement portée par les opérateurs de jeux sous droits
 
 <!-- p. 111 -->
 <!-- entete-page: La Française des jeux Thématique 12 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 109 OCTOBRE 2023 -->
 
 ###### Présentation du groupe FDJ1
 
@@ -2041,7 +1939,6 @@ augmenté. Elle permet de réaliser des encaissements pour le compte de tiers da
 
 <!-- p. 112 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 110 OCTOBRE 2023 -->
 
 − Les partenariats internationaux sont élargis. Fin 2022, FDJ et Scientific Games (société
 
@@ -2071,7 +1968,6 @@ Afin d’assurer un niveau de protection des joueurs élevé, le monopole est ma
 
 <!-- p. 113 -->
 <!-- entete-page: La Française des jeux Thématique 12 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 111 OCTOBRE 2023 -->
 
 Suite au dépôt de deux plaintes par des opérateurs du marché en concurrence, la Commission européenne a annoncé le 26 juillet 2021 avoir ouvert une enquête approfondie afin de déterminer si la sécurisation de ces droits était conforme aux règles de l’Union européenne en matière d’aides d’État. Le 3 décembre 2021, la Commission européenne a rendu publique la lettre1 qu’elle a adressée à la France à l’ouverture de l’enquête approfondie. La Commission estime, de façon provisoire, que l’évaluation de la valeur théorique des droits exclusifs de FDJ avant la réforme de la loi Pacte est erronée et que la rémunération de 380 millions d’euros ne constitue pas une rémunération de marché. La Commission conclut qu’un « avantage au profit de FDJ semble être présent à ce stade ». La procédure d’enquête, qui n’a pas vocation à remettre en cause les droits exclusifs accordés, se poursuit.
 
@@ -2089,7 +1985,6 @@ Suite à l’ordonnance du 2 octobre 2019, l’Autorité nationale des jeux (ANJ
 
 <!-- p. 114 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 112 OCTOBRE 2023 -->
 
 L’ANJ définit les compétitions ou manifestations sportives ainsi que les types de résultats sur lesquels les opérateurs peuvent proposer des paris. Elle approuve chaque année la stratégie promotionnelle des organismes de jeux agréés3 ainsi que le programme annuel des jeux sous droits exclusifs de La Française des jeux et du Pari mutuel urbain4 ainsi que les plans d’actions en vue de prévenir le jeu excessif ou pathologique et le jeu des mineurs des opérateurs sous droits exclusifs, des opérateurs de jeux en ligne agréés, des sociétés de courses, des casinos et club de jeux.
 
@@ -2117,7 +2012,6 @@ L’ANJ a approuvé le programme annuel des jeux de FDJ pour l’année 2024 le 
 
 <!-- p. 115 -->
 <!-- entete-page: La Française des jeux Thématique 12 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 113 OCTOBRE 2023 -->
 
 En décembre 2022, l’ANJ a également approuvé sous réserve de prescriptions le plan d’actions présenté par La Française des Jeux pour prévenir le jeu excessif ou pathologique et le jeu des mineurs pour 20231.
 
@@ -2135,7 +2029,6 @@ En matière de paris sportifs, l’ANJ a structuré son action en plusieurs vole
 
 <!-- p. 116 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 114 OCTOBRE 2023 -->
 
 Pour l’association Addictions France, ces mesures vont dans le bon sens mais elle souligne que le cadre juridique offert à l’ANJ n’est pas suffisant pour réguler davantage la publicité. Par exemple, les opérateurs peuvent cibler les joueurs via des vidéos sponsorisées d’influenceurs sur les réseaux sociaux. Cette pratique légale a été utilisée par FDJ1 qui, depuis, a déclaré au comité Impacte s’engager à y renoncer pour la loterie et sa communication institutionnelle. L’association dénonce également le fait que les gratifications financières proposées par les jeux de hasard en ligne, l’association de personnalités (sportifs célèbres, influenceurs) avec les opérateurs, le sponsoring des clubs ou d’évènements par les opérateurs sont des pratiques légales mais qui comportent une forte pression publicitaire. Aussi, elle milite pour l’instauration d’une « loi Evin spécifique aux jeux d’argent »2. Cette loi aurait pour objectif d’encadrer le volume des publicités, leurs contenus et les lieux d’affichage (à l’instar de ce qui existe pour la promotion de l’alcool). L’association estime qu’une loi aurait plus de portée juridique que les codes de bonne conduite et les recommandations existantes. Elle complèterait le décret du 4 novembre 2020 relatif aux modalités de régulation de l’ANJ qui prohibe les publicités suggérant que le jeu contribue à la réussite sociale, représente une solution face à des difficultés personnelles ou permet de gagner sa vie.
 
@@ -2148,7 +2041,6 @@ En matière de prévention des comportements d’addiction aux jeux, FDJ propose
 [^3]: 3 Bonnaire C. et Barrault S. (2019), « Jeux de hasard et d’argent en ligne : quelles spécificités en matière de réduction des risques ? », Pratiques psychologiques, vol. 25(1), mars, p. 17-35.
 
 <!-- p. 117 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 115 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 14
 
@@ -2168,7 +2060,6 @@ L’évolution des missions de service public de La Poste dépend largement d’
 
 <!-- p. 118 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 116 OCTOBRE 2023 -->
 
 D’autres facteurs ont un impact fort sur les missions, tels les comportements de la population qui évoluent sous l’effet de la dématérialisation. Ils entraînent une baisse de la demande adressée à l’opérateur postal. La consommation de courrier est, par exemple, passée de 18 milliards d’objets en 2008 à 6 milliards en 2022. La fréquentation des points de contact postaux est passée de 1,8 million à 0,8 million par jour sur la même période1.
 
@@ -2184,7 +2075,6 @@ La mission d’accessibilité bancaire répond à un besoin social. La Banque Po
 
 <!-- p. 119 -->
 <!-- entete-page: Thématique 14 La Poste -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 117 OCTOBRE 2023 -->
 
 ###### Le groupe La Poste
 
@@ -2204,7 +2094,6 @@ En termes d’activités, le chiffre d’affaires du groupe est de 35,4 milliard
 
 <!-- p. 120 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 118 OCTOBRE 2023 -->
 
 La Poste est un groupe international : 44 % de son chiffre d’affaires est réalisé hors de France (notamment grâce à Geopost), 23 % des effectifs sont situés hors de France et des sociétés étrangères ont fait l’objet de prises de participations depuis vingt ans1.
 
@@ -2234,12 +2123,11 @@ Les missions sont :
 
 <!-- p. 121 -->
 <!-- entete-page: Thématique 14 La Poste -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 119 OCTOBRE 2023 -->
 
 Tableau 9 – Nombre de missions de service public
 
 <!-- tableau id=p121-t141 pages=121 -->
-pour quelques opérateurs postaux européens
+- **Titre** : pour quelques opérateurs postaux européens
 
 | Opérateur postal | Service universel postal | Transport et distribution de la presse | Accès à des services financiers de base | Aménagement du territoire | Missions de proximité des facteurs |
 | --- | --- | --- | --- | --- | --- |
@@ -2251,9 +2139,9 @@ pour quelques opérateurs postaux européens
 | › Correos (Espagne) | √ |  |  |  |  |
 | › Royal Mail (Royaume-Uni) | √ |  |  | √ |  |
 | › La Poste (Suisse) | √ | √ | √ |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes (2023), Les missions de service public du groupe La Poste. Un coût croissant, un usage moins fréquent – Exercices 2017-2022, coll. « Audit Flash », mai, p. 13 ; d’après La Poste, CGEFi (traitement Cour des comptes)
+- **Source** : Cour des comptes (2023), Les missions de service public du groupe La Poste. Un coût croissant, un usage moins fréquent – Exercices 2017-2022, coll. « Audit Flash », mai, p. 13 ; d’après La Poste, CGEFi (traitement Cour des comptes)
+<!-- /tableau -->
 
 ###### La régulation des missions de La Poste
 
@@ -2271,7 +2159,6 @@ Souveraineté industrielle et numérique) siège au conseil d’administration d
 
 <!-- p. 122 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 120 OCTOBRE 2023 -->
 
 - Le Contrôle général économique et financier (ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique) évalue la performance du groupe.
 
@@ -2295,7 +2182,6 @@ La Poste fait face à une modification profonde de l’activité postale : entre
 
 <!-- p. 123 -->
 <!-- entete-page: Thématique 14 La Poste -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 121 OCTOBRE 2023 -->
 
 Dans le prolongement des orientations prises en 2021, plusieurs mesures ont récemment été actées concernant le service universel postal. La réforme de la gamme du courrier et les réformes propres à La Poste dans le traitement et la distribution du courrier doivent permettre de réaliser 600 millions d’euros d’économies sur le service universel postal à l’horizon 20253. Les principales mesures sont les suivantes :
 
@@ -2319,7 +2205,6 @@ L’Arcep a demandé un retour d’expérience par La Poste à partir de l’ann
 
 <!-- p. 124 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 122 OCTOBRE 2023 -->
 
 \2. Sur le volet tarifaire, l’Arcep a rendu le 12 juillet 2022 son avis sur l’augmentation des tarifs de La Poste à compter du 1er janvier 2023. Cette augmentation concernait notamment la e-lettre rouge (portée à 1,49 euros contre 1,43 euros en 2022) et la lettre recommandée (portée à 4,83 euros en 2023 contre 4,55 euros en 2022)2. L’Arcep a indiqué que cette évolution tarifaire répondait au principe d’abordabilité et ne semblait pas excéder les coûts supportés par La Poste. Le 20 juin 2023, l’Autorité plafonne à 17 % en euros courants la hausse moyenne des tarifs sur le périmètre du service universel postal sur la période 2024-2025 et à 10 % en euros courants la hausse tarifaire annuelle sur cette période3. Dans ce cadre, l’Arcep a rendu le 27 juillet 2023 son avis sur les tarifs de La Poste à compter du 1er janvier 2024, mentionnant que la hausse prévue par La Poste en 2024 respectait ce plafond. Au 1er janvier 2024, le tarif de la Lettre verte passera de 1,16 euros à 1,29 euros au 1er janvier 2024, la Lettre Services Plus (pour les envois importants) de 2,95 euros à 2,99 euros, celui de la lettre recommandée de 4,83 euros à 5,36 euros et il restera inchangé à 1,49 euros pour la e-lettre rouge4.
 
@@ -2343,12 +2228,11 @@ Pour l’année 2022, l’objectif de délivrer 94,5 % du courrier à J+2 est at
 
 <!-- p. 125 -->
 <!-- entete-page: Thématique 14 La Poste -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 123 OCTOBRE 2023 -->
 
 Malgré les efforts de réduction des coûts réalisés par La Poste depuis plusieurs années et la compensation de 520 millions d’euros versée en 2021, la mission du service universel postal reste déficitaire à hauteur de - 97 millions d’euros en 2021 selon l’Arcep2. Pour information, il est signalé que la compensation de l’État au titre du service universel postal se retrouve ailleurs en Europe. Le coût par habitant de la compensation au titre du service universel postal s’est établi en France à 7,70 euros (Tableau 10), à comparer avec celui constaté en Italie (4,40 euros) ou en Espagne (2,70 euros) mais aussi au Danemark (9,10 euros) ou en Belgique (11 euros). À la connaissance du comité Impacte voulant étendre cette comparaison, la compensation n’existe pas dans tous les pays (il n’y en a pas en Allemagne, par exemple, pays dans lequel aucun opérateur de service universel postal n’a été désigné).
 
 <!-- tableau id=p125-t399 pages=125 -->
-Tableau 10 – Compensation au titre du service universel postal (2021)
+- **Titre** : Tableau 10 – Compensation au titre du service universel postal (2021)
 
 | Pays | Euros (millions) | Habitants | Euros/habitant |
 | --- | --- | --- | --- |
@@ -2370,7 +2254,6 @@ Source : calculs France Stratégie d’après Cour des comptes (2023), Les missi
 
 <!-- p. 126 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 124 OCTOBRE 2023 -->
 
 À partir du mois de mars 2023, La Poste expérimente de nouvelles organisations de la tournée dans 68 territoires. Les facteurs continuent à passer six jours sur sept et restent attributaires de leur tournée. Les parcours quotidiens de distribution sont étudiés localement pour s’adapter au passage de la Lettre verte de J+2 à J+3 (qui représente plus de 95 % des envois des particuliers) et pour continuer à distribuer les courriers urgents ou en limite de date dans toutes les boîtes aux lettres concernées. Avec cette évolution, l’objectif est de maîtriser les coûts de la distribution et de continuer à satisfaire à l’exigence d’une tournée six jours sur sept. Durant le mois de janvier 2023, la presse (notamment la presse quotidienne régionale1) a relayé la surprise engendrée par ces expérimentations, des usagers comprenant que le facteur ne passerait plus six jours sur sept. La Poste diffuse un communiqué de presse le 6 janvier2 stipulant que l’expérimentation ne remettait pas en cause le passage du facteur six jours sur sept et n’avait pas pour conséquence de réduire le nombre de tournées.
 
@@ -2394,7 +2277,6 @@ Enfin, se prononçant sur la mission de service universel postal, la Cour des co
 
 <!-- p. 127 -->
 <!-- entete-page: Thématique 14 La Poste -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 125 OCTOBRE 2023 -->
 
 ###### La mission d’aménagement du territoire
 
@@ -2416,7 +2298,6 @@ Comme l’indique l’Arcep, le réseau évolue afin de concilier l’exigence d
 
 <!-- p. 128 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 126 OCTOBRE 2023 -->
 
 Graphique 7 – Nombre des points de contact du réseau de La Poste depuis 2017
 
@@ -2464,12 +2345,11 @@ Après examen, il apparaît que les zones avec des communes peu denses et très 
 
 <!-- p. 129 -->
 <!-- entete-page: Thématique 14 La Poste -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 127 OCTOBRE 2023 -->
 
 Tableau 11 – Type de point de contact du réseau postal
 
 <!-- tableau id=p129-t141 pages=129 -->
-en fonction de la densité de la commune en 2023
+- **Titre** : en fonction de la densité de la commune en 2023
 
 | Densité communale | Bureau de poste | Agence postale | Relais de poste | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -2477,16 +2357,16 @@ en fonction de la densité de la commune en 2023
 | › Commune de densité intermédiaire | 58 % | 19 % | 23 % | 100 % |
 | › Commune peu dense | 33 % | 49 % | 18 % | 100 % |
 | › Commune très peu dense | 7 % | 77 % | 16 % | 100 % |
-<!-- /tableau -->
 
-Source : La Poste, d’après données La Poste et Insee (grille des densités communales au 1er janvier 2022)
+- **Source** : La Poste, d’après données La Poste et Insee (grille des densités communales au 1er janvier 2022)
+<!-- /tableau -->
 
 En termes de volume horaire, une différence s’observe en fonction de la densité de population : un bureau de poste est ouvert en moyenne 06 h 57 min par jour dans une commune très dense contre 04 h 23 min dans une commune peu dense et 03 h 05 min dans une commune très peu dense (Tableau 12). Il en va de même pour les agences postales dont la durée moyenne d’ouverture décroît avec la densité de population. En revanche, les points La Poste Relais montrent une amplitude d’ouverture plus étendue (09 h 45 min). Selon La Poste, conformément aux conventions liées au contrat de présence postale 2023-2025, les points La Poste Relais exercent l’activité postale sur l’amplitude horaire du commerce. Ces points relais permettent l’accès aux services postaux essentiels.
 
 Tableau 12 – Durée moyenne d’ouverture d’un point du réseau postal
 
 <!-- tableau id=p129-t498 pages=129 -->
-en fonction de la densité de la commune, journée du 25 avril 2023
+- **Titre** : en fonction de la densité de la commune, journée du 25 avril 2023
 
 | Densité communale | Bureau de poste | Agence postale | La Poste Relais | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -2495,15 +2375,14 @@ en fonction de la densité de la commune, journée du 25 avril 2023
 | ›› Commune peu dense | 4 h 23 | 3 h 34 | 9 h 10 | 4 h 52 |
 | ››› Commune très peu dense | 3 h 05 | 3h 18 | 7 h 59 | 4 h 01 |
 | ›››› Ensemble | 5 h 18 | 3 h 39 | 9 h 45 | 5 h 36 |
-<!-- /tableau -->
 
-Source : La Poste, d’après données La Poste et Insee (grille des densités communales au 1er janvier 2022)
+- **Source** : La Poste, d’après données La Poste et Insee (grille des densités communales au 1er janvier 2022)
+<!-- /tableau -->
 
 La mission d’aménagement et de développement du territoire conduit à l’existence d’un maillage complémentaire. En 2021, sur les 17 021 points de contact que comptait le réseau de La Poste, 6 582 étaient mobilisés pour répondre aux exigences du service universel postal. En complément de ce réseau, s’ajoutent 10 439 points déployés spécifiquement pour répondre à la mission d’aménagement du territoire qui incombe également à La Poste1. Ce coût supplémentaire pour La Poste est évalué par l’Arcep à 348 millions d’euros pour 20212. Il est supérieur à la compensation annuelle prévue par le contrat de présence postale, qui est de 174 millions d’euros. La Commission supérieure du numérique et des postes3 estime que cette sous-compensation des missions d’aménagement du territoire fait peser une lourde contrainte sur La Poste et présente un risque sur la qualité et le coût du service.
 
 <!-- p. 130 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 128 OCTOBRE 2023 -->
 
 La Cour des comptes4 recommande que des indicateurs de qualité de service ou d’objectifs de résultats soient désormais associés à la mission d’aménagement du territoire. De plus, elle estime que le maintien de 17 000 points de contact « paraît de moins en moins correspondre à un besoin social avéré » compte tenu de la baisse de la fréquentation. Aussi, elle recommande une meilleure articulation avec les espaces France Services en signalant qu’en septembre 2022, 2 379 espaces France Services existaient, dont 403 gérés par La Poste. Elle signale également que le maillage territorial de La Poste est renforcé par environ 15 000 points de présence postale que constituent essentiellement les points relais pickup (consignes automatiques pour les colis), ces points relais s’ajoutant aux 17 000 points de contact liés à la mission d’aménagement du territoire. De son côté, le Sénat préconise de continuer à compenser et à soutenir les missions de service public, particulièrement pour favoriser les zones de densité moindre5.
 
@@ -2525,7 +2404,6 @@ Un cinquième de la presse est diffusé sous format numérique et 80 % sous form
 
 <!-- p. 131 -->
 <!-- entete-page: Thématique 14 La Poste -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 129 OCTOBRE 2023 -->
 
 La mission se caractérise par un volume de presse distribuée par La Poste en baisse (- 7,5 % en moyenne annuelle entre 2008 et 2020)1 et par un déficit (pour l’année 2018, le coût net de cette mission a été évalué entre 170 millions d’euros et 182 millions d’euros, le montant de la compensation s’élevant à 88 millions d’euros2). Dans ce contexte et suite à la remise en 2020 du rapport d’Emmanuel Giannesini au gouvernement concernant les aides au transport de la presse, une réforme du système de tarification du transport postal de distribution de la presse intervient avec un protocole d’accord signé le 14 février 2022 entre l’État, les organisations représentatives des familles de presse (alliance pour la presse d’information générale, syndicat des éditeurs de la presse magazine, fédération nationale de la presse spécialisée), l’Arcep et La Poste. L’un des objectifs du protocole est d’encourager la presse « chaude » à basculer vers le portage, notamment dans les zones denses, au détriment du postage (coûteux et partiellement incompatible avec la réorganisation des tournées du facteur). Pour ce faire, une des mesures est la dégressivité à partir de 2024 de l’aide à l’exemplaire posté distribué par La Poste pour les exemplaires à destination d’une zone dense (le barème de l’aide doit baisser de - 15 % entre 2023 et 2026). Une autre mesure est la mise en place d’une formule incitative de calcul de l’aide au portage. Enfin, l’accord prévoit que l’État institue un médiateur du portage, nommé le 21 février 2023. Il peut être saisi par tout éditeur qui estime ne pas avoir accès aux prestations d’un réseau de portage dans certaines conditions et limites3. En l’absence de saisine, le médiateur n’a pas encore produit de rapport.
 
@@ -2539,7 +2417,6 @@ Il est trop tôt pour constater un effet de la réforme de la distribution de la
 
 <!-- p. 132 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 130 OCTOBRE 2023 -->
 
 Concernant la compensation versée par l’État à La Poste dans le cadre de cette mission de transport et de distribution de la presse pour la période 2023-2026, la Commission européenne l’a déclarée compatible avec le marché intérieur le 5 décembre 2022. Conformément au protocole d’accord relatif à la réforme du transport de la presse du 14 février 2022, l’avenant au contrat d’entreprise entre l’État et La Poste fixe la trajectoire prévisionnelle de la compensation pour les années 2022-2026 à un montant dégressif allant de 43 millions d’euros à 32 millions d’euros. L’Arcep calculera en 2023 le coût net de la mission de transport et de distribution de la presse par La Poste pour l’année 2022, ce calcul étant une prérogative de l’autorité depuis l’ordonnance n° 2021-650 du 26 mai 20211. Elle calculera également en 2024 le coût net de la mission de transport et de distribution de la presse par La Poste pour l’année 2023.
 
@@ -2561,7 +2438,6 @@ La Banque Postale évalue à 1 400 000 le nombre de clients entrant dans le cham
 
 <!-- p. 133 -->
 <!-- entete-page: Thématique 14 La Poste -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 131 OCTOBRE 2023 -->
 
 La Cour des comptes salue la mise en place par La Poste de dispositifs d’accompagnement des bénéficiaires2. Elle estime par ailleurs qu’il est difficile d’évaluer l’efficacité de la mission d’accessibilité bancaire car, à la différence des missions de service universel postal et de distribution de la presse, il n’existe pas d’indicateurs de résultat mais des indicateurs de suivi3. À cet égard, le ministre de l’Économie, des Finances et de la Souveraineté industrielle et numérique, répondant à la Cour, signale que la direction générale du Trésor (en charge du calcul du coût net de la mission) initiera sur ce point une réflexion commune avec La Banque Postale afin de densifier davantage ces éléments4.
 
@@ -2576,7 +2452,6 @@ La Poste fait savoir que la difficulté d’évaluation de la mission tient au f
 [^4]: 4 Ibid., « Réponses des administrations, organismes et personnes concernés », p. 6.
 
 <!-- p. 135 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 133 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 15
 
@@ -2594,7 +2469,6 @@ La vocation initiale du Fonds pour l’innovation et l’industrie (FII) était 
 
 <!-- p. 136 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 134 OCTOBRE 2023 -->
 
 ###### Historique du Fonds pour l’innovation et l’industrie
 
@@ -2610,7 +2484,6 @@ Dans ce cadre, les revenus annuels du FII devaient contribuer à l’accompagnem
 
 <!-- p. 137 -->
 <!-- entete-page: Fonds pour l’innovation et l’industrie Thématique 15 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 135 OCTOBRE 2023 -->
 
 Ainsi, le FII a connu plusieurs évolutions notables de ses missions, de son financement et de sa gouvernance depuis son lancement début 2018, à mesure qu’il a été articulé avec des plans de bien plus grande ampleur comme le PIA 4 et le plan « France 2030 ». Alors que sa vocation initiale était de fournir un financement pérenne à des actions de soutien à l’innovation mises en œuvre par Bpifrance, il a été déployé, à sa création, en soutien à des projets de très grande taille, comme les Grands défis. Deux ans seulement après sa création, le FII a connu une nouvelle réorientation vers des projets de taille plus réduite, conformément à sa vocation initiale. Cette réorientation s’est faite dans un contexte de crise sanitaire et économique, conduisant à une réduction importante de ses revenus, le mécanisme de financement par attribution de dividendes montrant des limites. Par ailleurs, au sortir de la crise sanitaire, des plans plus larges et ambitieux ont intégré le FII et se sont substitués à lui pour financer des projets de grande taille. Il en est ainsi du PIA 4 (financé à hauteur de 20 milliards d’euros sur cinq ans, soit seize fois plus que le FII sur cette même période) puis du plan « France 2030 », affichant 30 milliards d’euros sur cinq ans.
 
@@ -2622,7 +2495,6 @@ du fonds pour l’innovation et l’industrie (FII). » Cour des comptes (2022),
 
 <!-- p. 138 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 136 OCTOBRE 2023 -->
 
 rationalisation en supprimant le FII. À ce propos, la Cour des comptes préconisait la suppression du FII pour cause de circuits de financement complexes et d’impossibilité de contrôle par le Parlement des moyens financiers mobilisés. La Cour recommandait de rapatrier les financements au sein du budget général en abondant les crédits de la mission « Investissements d’avenir ». De plus, la complexité du FII avait été mise en évidence par un avis1 rendu au Sénat portant sur le projet de loi de finance de 2021. Sa rapporteuse, Martine Berthet, avait alors qualifié le fonds « d’usine à gaz budgétaire qui place le financement de l’innovation en dehors du budget de l’État ». Dans un autre rapport2, la Cour des comptes soulignait la multiplication des instruments de soutien à l’innovation dont les objectifs et cibles d’investissement proches « rendent difficilement lisible la politique d’ensemble de soutien à l’innovation ». La Cour notait également le manque d’articulation entre ces différents instruments.
 
@@ -2635,7 +2507,6 @@ Pour toutes les raisons évoquées précédemment, le projet de loi de finance 2
 [^3]: 3 Gouvernement (2023), PLF 2023. Financement structurel des écosystèmes d’innovation.
 
 <!-- p. 139 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 137 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 16
 
@@ -2655,7 +2526,6 @@ C’était dans un esprit de protection des secteurs stratégiques que, en 2019,
 
 <!-- p. 140 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 138 OCTOBRE 2023 -->
 
 Désormais se pose la question de l’échelle pertinente à laquelle mettre en œuvre la souveraineté économique. L’intégration des chaînes de production et la convergence d’intérêts font que l’Union européenne se dessine comme un lieu privilégié de la régulation. Cela étant, la capacité d’action nationale demeure première dans les domaines que le pays estime de sa compétence nationale. C’est dans cette perspective que, le 24 août 2023, le ministre des Finances et de la Souveraineté industrielle et numérique a présenté la volonté de l’État de renforcer le décret sur les investissements étrangers en France. Il s’agira de l’élargir à des nouveaux secteurs éligibles (dont celui de l’extraction et de la transformation des matières premières critiques au nom de la souveraineté du pays) et de l’étendre aux succursales étrangères en France1.
 
@@ -2669,7 +2539,6 @@ Le 22 décembre 2021, le décret n° 2021-1758 a prorogé l’abaissement tempor
 
 <!-- p. 141 -->
 <!-- entete-page: Protection des secteurs stratégiques Thématique 16 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 139 OCTOBRE 2023 -->
 
 Depuis le 1er janvier 2022, les technologies intervenant dans la production d’énergies renouvelables font partie des technologies critiques soumises au contrôle des IEF. Cette disposition a été prise par l’arrêté du 10 septembre 2021 relatif aux investissements étrangers en France.
 
@@ -2741,7 +2610,6 @@ En 2022, 65 % des investisseurs sont Européens (en légère baisse par rapport 
 
 <!-- p. 142 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 140 OCTOBRE 2023 -->
 
 50 % des projets représentent des décisions de nouvelles implantations et 74 % de ces investissements se sont faits dans des communes de moins de 20 000 habitants. Enfin, on observe une hausse des projets de recherche et développement de 23 %.
 
@@ -2769,7 +2637,6 @@ Source : Direction générale du Trésor (2023), Contrôle des investissements �
 
 <!-- p. 143 -->
 <!-- entete-page: Protection des secteurs stratégiques Thématique 16 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 141 OCTOBRE 2023 -->
 
 La direction générale du Trésor a lancé en mars 2022 une consultation publique dans le but d’élaborer des lignes directrices du contrôle des IEF. En septembre 2022, ces lignes directrices ont été publiées1. Leur objectif est de délivrer une présentation pédagogique et pragmatique du champ d’application des règles relatives aux contrôles des IEF aux différentes parties prenantes, en précisant le déroulement de la procédure de contrôle et de suivi des autorisations délivrées par le ministre chargé de l’Économie.
 
@@ -2789,7 +2656,6 @@ Ce dispositif permet aux États membres et à la Commission d’échanger des in
 
 <!-- p. 144 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 142 OCTOBRE 2023 -->
 
 Graphique 10 – Évolution de l’Indice de restrictivité des investissements directs étrangers
 
@@ -2822,7 +2688,6 @@ En 2021, les États membres ont signalé 1 563 demandes d’autorisation. Sur ce
 [^1]: 1 Commission européenne (2022), Deuxième rapport annuel sur le filtrage des investissements directs étrangers dans l’Union, septembre. La Commission souligne qu’une harmonisation de la définition du « filtrage formel » sera nécessaire, cette définition variant d’un pays à l’autre.
 
 <!-- p. 145 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 143 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 19
 
@@ -2836,7 +2701,6 @@ La qualité de société à mission apparaît au registre du commerce et des soc
 
 <!-- p. 146 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 144 OCTOBRE 2023 -->
 
 ###### Voir les articles 169 à 177 de la loi Pacte
 
@@ -2854,14 +2718,13 @@ Selon l’Observatoire des sociétés à mission1 (organisme de suivi statistiqu
 
 <!-- p. 147 -->
 <!-- entete-page: Société à mission Thématique 19 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 145 OCTOBRE 2023 -->
 
 Le nombre des sociétés à mission dans le paysage des entreprises en France peut s’apprécier selon deux points de vue. Le premier est juridique. Il considère les sociétés à mission au regard du nombre total de sociétés dans l’économie (dans notre cas, les sociétés sont le plus souvent des unités légales). Le second point de vue est économique. Il regarde les sociétés à mission comme des entreprises. Une entreprise est une combinaison d’unités légales (souvent de sociétés dans notre cas) jouissant d’une certaine autonomie de décision. Dans ce cas, il est admis qu’une entreprise ayant une certaine taille et composée de plusieurs sociétés voit la qualité de société à mission être portée par l’une d’entre elles (celle qui est considérée comme ayant le siège de l’entreprise, par exemple). Ce dernier point de vue, probablement plus réaliste que le premier pour analyser la place des sociétés à mission, est adopté dans ce rapport. Ce faisant, il apparaît que le nombre de sociétés à mission reste très faible au regard du nombre d’entreprises en France (0,02 % du total – Tableau 13). Les ETI (1,36 % du total des ETI) et les grandes entreprises1 (3,66 %) montrent un intérêt plus marqué que les autres catégories d’entreprise pour la qualité de société à mission.
 
 Tableau 13 – Nombre de sociétés à mission parmi toutes les unités légales (sociétés)
 
 <!-- tableau id=p147-t386 pages=147 -->
-et les entreprises, par catégorie d’entreprise
+- **Titre** : et les entreprises, par catégorie d’entreprise
 
 | Catégorie | Sociétés à mission (2022) | Entreprises, en milliers (2020) | Part des sociétés à mission (en %) |
 | --- | --- | --- | --- |
@@ -2870,9 +2733,9 @@ et les entreprises, par catégorie d’entreprise
 | ETI | 81 | 5,95 | 1,36 % |
 | Grandes entreprises | 10 | 0,27 | 3,66 % |
 | Ensemble | 1008 | 4 238,2 | 0,02 % |
-<!-- /tableau -->
 
-Source : Insee (2022), Les entreprises en France. Édition 2022, coll. « Insee Références », décembre et Observatoire des sociétés à mission (2023), Sixième baromètre, mars
+- **Source** : Insee (2022), Les entreprises en France. Édition 2022, coll. « Insee Références », décembre et Observatoire des sociétés à mission (2023), Sixième baromètre, mars
+<!-- /tableau -->
 
 Enfin, il est noté un délai d’enregistrement de la qualité de société à mission dans le répertoire Sirene tenu par l’Insee. Par exemple, au 24 mai 2023, l’Observatoire des sociétés à mission2 dénombre 1 088 sociétés à mission et la base Sirene (accédée à cette date) 553.
 
@@ -2882,7 +2745,6 @@ Enfin, il est noté un délai d’enregistrement de la qualité de société à 
 
 <!-- p. 148 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 146 OCTOBRE 2023 -->
 
 Cela s’explique par des délais de réception des données alimentant la base Sirene et des délais de mise à jour.
 
@@ -2920,7 +2782,6 @@ Du point de vue de la répartition territoriale, la surreprésentation de l’Î
 
 <!-- p. 149 -->
 <!-- entete-page: Société à mission Thématique 19 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 147 OCTOBRE 2023 -->
 
 La proportion des sociétés à mission détentrices d’un label RSE est probablement supérieure à la moyenne française (à notre connaissance, il n’existe pas de statistique d’ensemble sur le nombre de sociétés détentrices d’un tel label). Mais à titre d’exemple, le lablel BCorp compte seulement 200 sociétés en France2 et le label RSE de l’Afnor 4573.
 
@@ -2948,7 +2809,6 @@ Deux ans après la promulgation de la loi Pacte, le ministre de l’Économie et
 
 <!-- p. 150 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 148 OCTOBRE 2023 -->
 
 \3. Développer des raisons d’être dans les entités publiques.
 
@@ -2974,7 +2834,6 @@ Deux ans après la promulgation de la loi Pacte, le ministre de l’Économie et
 
 <!-- p. 151 -->
 <!-- entete-page: Société à mission Thématique 19 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 149 OCTOBRE 2023 -->
 
 \8. Recommander que les sociétés dotées d’une raison d’être statutaire rendent compte une fois par an à leurs actionnaires.
 
@@ -2998,7 +2857,6 @@ Deux ans après la promulgation de la loi Pacte, le ministre de l’Économie et
 
 <!-- p. 152 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 150 OCTOBRE 2023 -->
 
 \12. Clarifier le champ d’intervention de l’organisme tiers indépendant (OTI).
 
@@ -3026,7 +2884,6 @@ La communauté des entreprises à mission5 a publié un rapport sur les sociét�
 
 <!-- p. 153 -->
 <!-- entete-page: Société à mission Thématique 19 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 151 OCTOBRE 2023 -->
 
 Sur la question financière, le Forum pour l’investissement responsable1 s’intéresse aux investissements à impact (placement réalisé par un investisseur qui poursuit un double objectif de performance financière et de prise en compte de critères sociaux et environnementaux mesurables). Selon le Forum, le placement dans une société à mission peut répondre aux besoins des investisseurs à impact car il s’appuie sur une gouvernance contrôlée (les données sociales et environnementales suivies au titre de la mission sont fiabilisées) et il aligne la stratégie sur des objectifs sociaux et environnementaux renforcés. De l’autre côté, le fait pour un investisseur d’être société à mission lui permet d’afficher des engagements sur la finalité sociétale de ses pratiques. Il sonde évidemment les objectifs des entreprises composant son portefeuille mais il questionne aussi sa propre mission (préciser les enjeux qu’il s’engage à traiter/considérer, la qualité du processus pour y parvenir, etc.). Le Forum estime que les interactions entre sociétés à mission et investisseurs à impact devraient se développer, bien que le faible nombre de sociétés à mission représente aujourd’hui une contrainte.
 
@@ -3040,7 +2897,6 @@ Le territoire à mission n’a pas de lien avec la Communauté des sociétés à
 
 <!-- p. 154 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 152 OCTOBRE 2023 -->
 
 ###### La métropole de Lyon promeut la qualité de société à mission
 
@@ -3051,7 +2907,6 @@ Cet appel à projet complète l’initiative de l’association Entreprises à m
 [^1]: 1 https://entreprisesamission-lyon-aura.org/
 
 <!-- p. 155 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 153 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 20
 
@@ -3069,7 +2924,6 @@ Comme les années précédentes, un nombre extrêmement limité de fonds de pér
 
 <!-- p. 156 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 154 OCTOBRE 2023 -->
 
 ###### Les conclusions du rapport Rocher
 
@@ -3082,7 +2936,6 @@ Pour l’instant, ces freins font que les fondateurs se tournent vers des fonds 
 [^1]: 1 Rapport Rocher (2021), Repenser la place des entreprises dans la société. Bilan et perspectives deux ans après la loi Pacte, remis le 19 octobre 2021 à Bruno Le Maire, ministre de l’Économie, des Finances et de la Relance et à Olivia Grégoire, secrétaire d’État chargée de l’Économie sociale, solidaire et responsable, 69 p.
 
 <!-- p. 157 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 155 OCTOBRE 2023 -->
 
 ### THÉMATIQUE 22
 
@@ -3102,7 +2955,6 @@ Les délais de paiement dans la sphère publique peuvent constituer un point d�
 
 <!-- p. 158 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 156 OCTOBRE 2023 -->
 
 Pour les services payeurs de l’État, malgré une hausse de 14 % des demandes de paiement, les délais globaux de paiement se sont réduits en 2022. En revanche, les collectivités territoriales et les établissements publics de santé voient en 2022 leurs délais globaux moyens de paiement s’accroître Dans ce contexte, le gouvernement a annoncé engager prochainement un dialogue avec les collectivités territoriales afin de mettre en place une base de données sur les paiements des collectivités locales. Elle devrait permettre aux entreprises de s’informer avant de répondre à un appel d’offres public.
 
@@ -3122,10 +2974,9 @@ Concernant la commande publique, le délai global de paiement de l’État a dim
 
 <!-- p. 159 -->
 <!-- entete-page: Base de données sur les délais de paiement Thématique 22 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 157 OCTOBRE 2023 -->
 
 <!-- tableau id=p159-t130 pages=159 -->
-Tableau 14 – Délais globaux de paiement par ministère (en jours)
+- **Titre** : Tableau 14 – Délais globaux de paiement par ministère (en jours)
 
 |  | 2020 | 2021 | 2022 | Écart 2022/2021 |
 | --- | --- | --- | --- | --- |
@@ -3147,13 +2998,12 @@ Tableau 14 – Délais globaux de paiement par ministère (en jours)
 | Travail, Plein emploi et Insertion | 18,5 | 19,5 | 20,3 | 0,8 |
 | Métropole | 15 | 15,1 | 13,6 | -1,5 |
 | National | 15,2 | 15,4 | 13,9 | -1,5 |
-<!-- /tableau -->
 
-Source : Banque de France (2023), Observatoire des délais de paiements. Rapport annuel 2022, juin, p. 53, d’après DGFiP
+- **Source** : Banque de France (2023), Observatoire des délais de paiements. Rapport annuel 2022, juin, p. 53, d’après DGFiP
+<!-- /tableau -->
 
 <!-- p. 160 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 158 OCTOBRE 2023 -->
 
 L’Observatoire des délais de paiement note plusieurs facteurs ayant contribué aux bons résultats en matière de délais de paiement de l’État ces dernières années, notamment l’efficacité des processus de dématérialisation (déploiement des portails Chorus Pro et Chorus Déplacements Temporaires, de la carte d’achat, etc.) qui fluidifient les traitements et accélèrent la prise en charge des paiements
 
@@ -3164,7 +3014,7 @@ On rappelle que les délais de paiement sont encadrés par le Code de la command
 ###### La participation des PME aux marchés publics
 
 <!-- tableau id=p160-t463 pages=160 -->
-Tableau 15 – Taux de participation des PME/ETI/GE aux marchés publics 2018-2021
+- **Titre** : Tableau 15 – Taux de participation des PME/ETI/GE aux marchés publics 2018-2021
 
 | Contrats initiaux* | 2019 › Nombre | 2019 › Montant | 2020 › Nombre | 2020 › Montant | 2021 › Nombre | 2021 › Montant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3172,18 +3022,15 @@ Tableau 15 – Taux de participation des PME/ETI/GE aux marchés publics 2018-20
 | › ETI | 19,8 % | 24,4 % | 21,8 % | 26,3 % | 21,4 % | 25,4 % |
 | › GE | 18,2 % | 43,3 % | 20,4 % | 44,1 % | 19,6 % | 50,1 % |
 
-* Données hors avenants et actes de sous-traitance.
+- **Note** : * Données hors avenants et actes de sous-traitance.
+- **Note** : classification Insee Sirene 2020. Marchés supérieurs ou égaux à 25 000 euros HT, sauf pour les collectivités territoriales. Aucun redressement statistique n’est effectué.
+- **Source** : ministère de l’Économie (2022), « Recensement économique de la commande publique. Chiffres 2021 », novembre, p. 17 ; d’après fichier Sirene – Insee (calculs et traitements statistiques OECP)
 <!-- /tableau -->
-
-Note : classification Insee Sirene 2020. Marchés supérieurs ou égaux à 25 000 euros HT, sauf pour les collectivités territoriales. Aucun redressement statistique n’est effectué.
-
-Source : ministère de l’Économie (2022), « Recensement économique de la commande publique. Chiffres 2021 », novembre, p. 17 ; d’après fichier Sirene – Insee (calculs et traitements statistiques OECP)
 
 La participation des PME aux marchés publics se redresse en 2021 en nombre de marchés (les PME comptent pour 59 % – Tableau 15) mais cela ne se traduit pas en montant (les PME représentent 24,5 % des montants en 2021, contre 29,6 % en 2020). Les montants sont dominés par les grandes entreprises (50,1 %) bien que le nombre de marchés soit plus faible (les marchés des grandes entreprises étant, en moyenne, de montants plus élevés).
 
 <!-- p. 161 -->
 <!-- entete-page: Base de données sur les délais de paiement Thématique 22 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 159 OCTOBRE 2023 -->
 
 ###### La plateforme Chorus Pro
 
@@ -3220,19 +3067,16 @@ Source : Communauté Chorus Pro (2022), « Chorus Pro : 2021, l’année de tous
 [^2]: 2 Communauté Chorus Pro (2023), « 2022, une année record pour Chorus Pro ! », article du 31 janvier.
 
 <!-- p. 163 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 161 OCTOBRE 2023 -->
 
 ## ANNEXES
 
 <!-- p. 165 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 163 OCTOBRE 2023 -->
 
 ### ANNEXE 1
 
 #### LETTRE DE MISSION
 
 <!-- p. 167 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 165 OCTOBRE 2023 -->
 
 ### ANNEXE 2
 
@@ -3254,7 +3098,6 @@ Comme indiqué ci-dessus, l’article de la loi Pacte qui définit le dispositif
 
 <!-- p. 168 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 166 OCTOBRE 2023 -->
 
 ###### Représentants des partenaires sociaux
 
@@ -3304,7 +3147,6 @@ Christophe Moussu, professeur de finance à l’ESCP Europe
 
 <!-- p. 169 -->
 <!-- entete-page: Composition du comité Annexe 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 167 OCTOBRE 2023 -->
 
 ###### Équipe de France Stratégie1
 
@@ -3321,7 +3163,6 @@ Sylvain Moura, chef de projet, France Stratégie
 [^1]: 1 Pour leur appui, des remerciements sont adressés à Antoine Naboulet (directeur adjoint du département Travail, Emploi, Compétences) et Zeineb Cherif (chargée d’étude au département Économie).
 
 <!-- p. 171 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 169 OCTOBRE 2023 -->
 
 ### ANNEXE 3
 
@@ -3334,14 +3175,13 @@ Ils vont aussi à diverses institutions et organisations, pour leur éclairage s
 Les remerciements sont également adressés aux personnes auditionnées devant le comité : Patricia Crifo, professeur à l’École polytechnique ; Julien Lefournier, auteur de L’Illusion de la finance verte (Éditions de l’Atelier, 2021) ; Robert Ophèle, président de l’Autorité des normes comptables et président de la commission Climat et finance durable (CCFD) de l’Autorité des marchés financiers ; Camille Landais, président délégué du Conseil d’analyse économique et professeur d’économie à la London School of Economics.
 
 <!-- p. 173 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 171 OCTOBRE 2023 -->
 
 ### ANNEXE 4
 
 #### TABLEAU DE SUIVI DES THÉMATIQUES
 
 <!-- tableau id=p173-t304 pages=173-174 -->
-Tableau A1 – Thématiques ayant fait l’objet d’un suivi pour le présent rapport
+- **Titre** : Tableau A1 – Thématiques ayant fait l’objet d’un suivi pour le présent rapport
 
 |  | Thématique |  | Suivie en 2023 |
 | --- | --- | --- | --- |
@@ -3372,7 +3212,6 @@ Tableau A1 – Thématiques ayant fait l’objet d’un suivi pour le présent r
 
 <!-- p. 174 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 172 OCTOBRE 2023 -->
 
 Source : comité
 
@@ -3393,7 +3232,6 @@ Les thématiques suivantes n’ont pas été suivies en 2023 :
 - Certification des comptes : le rapport de l’année 2022 mentionnait que l’évaluation de cette mesure n’était pas probante.
 
 <!-- p. 175 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 173 OCTOBRE 2023 -->
 
 ### ANNEXE 5 – THÉMATIQUE 1
 
@@ -3411,7 +3249,6 @@ Tous réseaux confondus, sur l’ensemble du territoire national, les quelque 1 
 
 <!-- p. 176 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 174 OCTOBRE 2023 -->
 
 Liechtenstein, Lituanie, Luxembourg, Malte, Norvège, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Slovénie, Royaume-Uni, Slovaquie et Suède. Rattaché jusqu’au 31 août 2020 à la direction générale des Entreprises (DGE), ce téléservice retransmet les dossiers reçus au CFE compétent1, qui assure alors la ventilation des pièces et des informations constitutives entre les différents organismes concernés. Suite à la désignation de l’INPI comme futur opérateur du guichet unique, la gestion de ce téléservice lui a été transférée.
 
@@ -3431,7 +3268,6 @@ Si le nombre de formalités réalisées par l’intermédiaire de guichet-entrep
 
 <!-- p. 177 -->
 <!-- entete-page: Guichet unique et registre national des entreprises Annexe 5 – Thématique 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 175 OCTOBRE 2023 -->
 
 Schéma A1 – Fonctionnement schématique du guichet unique
 
@@ -3449,7 +3285,6 @@ Selon le Baromètre 2017 de la complexité des démarches administratives vue pa
 
 <!-- p. 178 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 176 OCTOBRE 2023 -->
 
 En particulier, 70 % des créateurs d’entreprise en 2014 ont fait face à au moins une difficulté lors de leur création – une proportion relativement stable dans le temps1. Pour les créateurs d’entreprises classiques (hors auto-entrepreneurs), les deux principales difficultés sont celles liées aux démarches administratives (pour 37 % des créateurs) et à l’accès au financement (pour 21 %). Les auto-entrepreneurs sont en revanche moins concernés par ces deux types de difficultés (23 % pour les difficultés administratives et 10 % pour les difficultés de financement). Pour ces derniers, ce sont avant tout la solitude (27 %) ou le manque de conseils (23 %) qui posent problème.
 
@@ -3466,7 +3301,6 @@ La volonté d’entreprendre est pourtant relativement forte en France, ce qui p
 [^4]: 4 Gilles C., Trannoy A., Baéna A., Flamand L. et Tannani M. (2022), « Quelle performance des entreprises créées par les seniors ? », Document de travail, n° 2022-06, France Stratégie, octobre.
 
 <!-- p. 179 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 177 OCTOBRE 2023 -->
 
 ### ANNEXE 6 – THÉMATIQUE 3
 
@@ -3490,7 +3324,6 @@ Enfin, Nimier-David et al. (2023)5 montrent qu’entre 1985 et 1989, alors que l
 
 <!-- p. 180 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 178 OCTOBRE 2023 -->
 
 Sur le plan de l’organisation de l’entreprise, Géa (2020)1 souligne que l’exigence de mise en place d’un règlement intérieur au sein de l’entreprise – qui était obligatoire depuis 1982 à partir de 20 salariés – a un intérêt pour l’employeur, notamment parce que c’est un moyen d’introduire une clause de neutralité religieuse. Avec la loi Pacte, c’est seulement à partir de 50 salariés qu’il est désormais nécessaire pour une entreprise de disposer d’un règlement intérieur.
 
@@ -3508,7 +3341,6 @@ Les trois comportements d’entreprise observés classiquement vis-à-vis des se
 
 <!-- p. 181 -->
 <!-- entete-page: Annexe 6 – Thématique 3 Simplification des seuils -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 179 OCTOBRE 2023 -->
 
 En plus de ces pratiques, Ceci-Renaud et Chevalier (2010)1 mettent en lumière un comportement de sous-déclaration sur la base des écarts observés entre différentes sources, entre les déclarations annuelles des données sociales, DADS, et les données Ficus-Fare. En effet, les effectifs déclarés dans les données fiscales semblent relativement plus faibles que l’effectif annuel moyen des DADS pour les entreprises qui se situent juste en dessous des seuils. Askenazy et al. (2022)2 confirment l’existence de ce comportement en montrant que, en 2006, certaines entreprises françaises sous-déclaraient volontairement leurs effectifs en dessous du seuil de 50 salariés. Pour y remédier, les auteurs préconisent que les pouvoirs publics imposent des sources de données fiables pour contrôler la taille des entreprises et remédier à d’éventuelles sous-déclarations. Or, la loi Pacte prévoit justement une refonte et une harmonisation des calculs d’effectifs basés sur les déclarations des entreprises auprès de la Sécurité sociale, non manipulables.
 
@@ -3517,7 +3349,6 @@ En plus de ces pratiques, Ceci-Renaud et Chevalier (2010)1 mettent en lumière u
 [^2]: 2 Askenazy P., Breda T., Moreau F., Pecheu V. (2022), « Les entreprises sous-déclarent-elles leur effectif à 49 salariés pour contourner la loi ? », Notes IPP, n° 82, Institut des politiques publiques, mars.
 
 <!-- p. 183 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 181 OCTOBRE 2023 -->
 
 ### ANNEXE 7 – THÉMATIQUE 5
 
@@ -3533,12 +3364,11 @@ Le montant des prestations versées en 2021 est en augmentation par rapport à 2
 
 <!-- p. 184 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 182 OCTOBRE 2023 -->
 
 Tableau A2 – Cotisations, prestations et provisions mathématiques
 
 <!-- tableau id=p184-t141 pages=184 -->
-au titre de la retraite supplémentaire en 2021
+- **Titre** : au titre de la retraite supplémentaire en 2021
 
 |  | Cotisations › Montant | Cotisations › Part dans | Prestations › Montant | Prestations › Part dans | Provisions mathématiques** › Montant | Provisions mathématiques** › Part dans |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3562,15 +3392,13 @@ au titre de la retraite supplémentaire en 2021
 | Souscriptions collectives - prestations définies | 1,8 | 8,8 | 1,1 | 14,1 | 33,6 | 12,6 |
 | › Contrats relevant de l’article 39 du CGI | 1,8 | 8,8 | 1,1 | 14,1 | 33,6 | 12,6 |
 | Ensemble des dispositifs | 19,9 | 100 | 7,645 | 100 | 266,7 | 100 |
+
+- **Note** : les provisions correspondent à toutes les réserves constituées par les établissements bancaires pour respecter leurs engagements : capital décès, rentes et capitaux garantis en cas de vie.
+- **Source** : Drees (2023), Les retraités et les retraites. Édition 2023, coll. « Panoramas de la Drees – Social », juillet, p. 245, d’après Drees, enquête Retraite supplémentaire 2021
 <!-- /tableau -->
-
-Note : les provisions correspondent à toutes les réserves constituées par les établissements bancaires pour respecter leurs engagements : capital décès, rentes et capitaux garantis en cas de vie.
-
-Source : Drees (2023), Les retraités et les retraites. Édition 2023, coll. « Panoramas de la Drees – Social », juillet, p. 245, d’après Drees, enquête Retraite supplémentaire 2021
 
 <!-- p. 185 -->
 <!-- entete-page: Annexe 7 – Thématique 5 Épargne retraite -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 183 OCTOBRE 2023 -->
 
 Graphique A1 – Part de la retraite supplémentaire dans l’ensemble des régimes de retraite (obligatoire et facultative) de 2010 à 2021
 
@@ -3588,7 +3416,6 @@ Fin 2021, le nombre d’adhérents à un produit de retraite supplémentaire att
 
 <!-- p. 186 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 184 OCTOBRE 2023 -->
 
 Graphique A2 – Nombre d’adhérents au 31 décembre,
 
@@ -3612,7 +3439,6 @@ Concernant les dépôts, les livrets réglementés bénéficient de la garantie 
 
 <!-- p. 187 -->
 <!-- entete-page: Annexe 7 – Thématique 5 Épargne retraite -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 185 OCTOBRE 2023 -->
 
 Concernant la fiscalité à l’entrée, le PER individuel est plus attractif que l’assurance-vie, puisque les sommes versées sur le PER au cours d’une année sont déductibles des revenus imposables de cette année (dans la limite d’un plafond global pour chaque membre du foyer fiscal). À l’inverse, il n’y a pas d’incitations fiscales à l’entrée pour l’assurance-vie. En outre, jusqu’au 1er janvier 2023, un avantage fiscal supplémentaire est accordé en cas de transfert de l’épargne accumulée sur un contrat d’assurance-vie de plus de huit ans vers un PER. Il faut cependant noter que cette fiscalité à l’entrée avantageuse du PER ne l’est que pour les épargnants soumis à l’impôt sur le revenu, c’est-à-dire les épargnants les plus aisés.
 
@@ -3623,7 +3449,6 @@ Concernant la fiscalité à la sortie du PER, en cas de sortie en rente, celle-c
 [^2]: 2 Les placements effectués dans un PER sont en principe bloqués jusqu’à la retraite mais des cas de déblocage anticipé existent, notamment pour financer l’achat de sa résidence principale, lors de la cessation d’activité non salariée à la suite de la prononciation d’un jugement de liquidation judiciaire ou encore de l’expiration des droits à l’assurance chômage.
 
 <!-- p. 189 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 187 OCTOBRE 2023 -->
 
 ### ANNEXE 8 – THÉMATIQUE 6
 
@@ -3637,7 +3462,6 @@ Source : rapport Novethic commandé par le comité Impacte et publié avec le Tr
 
 <!-- p. 190 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 188 OCTOBRE 2023 -->
 
 Les produits de finance solidaire permettent de diriger l’épargne vers des entreprises non cotées, qui appartiennent à la catégorie des entreprises sociales, dont le statut est encadré par la loi sur l’économie sociale et solidaire de 2014, et plus particulièrement des entreprises ayant l’agrément « Entreprise solidaire d’utilité sociale ». Cet agrément peut relever des domaines d’accès à l’emploi, au logement, du soutien à l’agriculture biologique et aux énergies renouvelables.
 
@@ -3661,7 +3485,6 @@ Grâce à l’épargne collectée, les acteurs de la finance solidaire en France
 
 <!-- p. 191 -->
 <!-- entete-page: Annexe 8 – Thématique 6 Finance verte et solidaire -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 189 OCTOBRE 2023 -->
 
 La loi Pacte impose l’offre d’au moins un produit considéré comme « solidaire » dans les contrats d’épargne retraite et d’assurance-vie. Cependant, ces produits ne sont pas tenus d’obtenir le label Finansol, même si, en pratique, l’immense majorité d’entre eux l’ont. Ils doivent investir entre 5 % et 10 % de leurs actifs dans des organismes agréés « entreprise solidaire ». Cette obligation de 5 % à 10 % d’actifs solidaires correspond aux fonds dits « 90/10 » créés par la loi Fabius de 2001. Les fonds « 90/10 » achètent des parts de « Fonds purs solidaires » (FPS), afin de respecter les 5 % à 10 % d’actifs solidaires du fonds, les 90 % restant étant le plus souvent investis dans des entreprises cotées. La loi Pacte a encouragé le développement de ces FPS : alors qu’il n’y en avait que cinq depuis 2015, trois nouveaux gérants en ont créé un depuis 2020.
 
@@ -3700,7 +3523,6 @@ La plupart de ces FPS solidaires investissent en priorité dans la création d�
 
 <!-- p. 192 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 190 OCTOBRE 2023 -->
 
 Graphique A4 – Les domaines d’utilité sociale des FPS solidaires en 2020
 
@@ -3727,7 +3549,6 @@ Social - Santé - Dépendance et personnes vulnérables Multithématique
 Source : FAIR (2022), Étude sur les fonds « purs solidaires », p. 11
 
 <!-- p. 193 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 191 OCTOBRE 2023 -->
 
 ### ANNEXE 9 – THÉMATIQUE 12
 
@@ -3747,7 +3568,6 @@ L’ordonnance n° 2019-1015 du 2 octobre 2019, précisée par le décret 2019-1
 
 <!-- p. 194 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 192 OCTOBRE 2023 -->
 
 Schéma A2– Délimitation du périmètre de régulation par l’ANJ
 
@@ -3756,7 +3576,6 @@ Source : ANJ (2021), Rapport d’activité juin 2020 - juin 2021, p. 16
 [^1]: 1 Le ministère du Budget peut toujours suspendre ou interdire un jeu en invoquant la sauvegarde de l’ordre public.
 
 <!-- p. 195 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 193 OCTOBRE 2023 -->
 
 ### ANNEXE 10 – THÉMATIQUE 14
 
@@ -3770,7 +3589,6 @@ Source : Groupe La Poste (2023), Rapport financier semestriel 2023, septembre, p
 
 <!-- p. 196 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 194 OCTOBRE 2023 -->
 
 ###### Quelques compléments sur les missions de service public de La Poste
 
@@ -3788,7 +3606,6 @@ S’agissant de l’accessibilité bancaire, les obligations de La Poste sont le
 
 <!-- p. 197 -->
 <!-- entete-page: Annexe 10 – Thématique 14 La Poste -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 195 OCTOBRE 2023 -->
 
 ###### Méthode de construction du tableau « durée moyenne d’ouverture d’un point du réseau postal (heures, minutes) en fonction de la densité de la commune, journée du 25 avril 2023
 
@@ -3799,7 +3616,6 @@ La date retenue est celle du 25 avril 2023 (date où il y a le plus d’enregist
 La répartition donne 39,6 % de bureaux de poste, 39,5 % d’agences et 20,9 % de relais Poste. Ces proportions sont cohérentes avec celles communiquées par l’Arcep (respectivement 40 %, 40 % et 20 %).
 
 <!-- p. 199 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 197 OCTOBRE 2023 -->
 
 ### ANNEXE 11 – THÉMATIQUE 19
 
@@ -3810,7 +3626,7 @@ La répartition donne 39,6 % de bureaux de poste, 39,5 % d’agences et 20,9 % d
 Tableau A4 – Raison d’être, état d’avancement au sein des entreprises
 
 <!-- tableau id=p199-t372 pages=199 -->
-du portefeuille de l’APE
+- **Titre** : du portefeuille de l’APE
 
 | Direction › DPE | Entreprise › AREVA SA › Électricité de France (EDF) › Engie › Eramet | Adoption d’une raison d’être non oui | Dans les statuts ? (oui/non/NA) non oui | Rédaction de la raison d’être na › « Construire un avenir énergétique neutre en CO2 conciliant préservation de la planète, bien-être et développement grâce à l’électricité et à des solutions et services innovants. » › « La raison d’être d’ENGIE, c’est d’agir pour accélérer la transition vers une économie neutre en carbone, par des solutions plus sobres en énergie et plus respectueuses de l’environnement. Cette raison d’être rassemble l’entreprise, ses salariés, ses clients et ses actionnaires et concilie performance économique et impact positif sur les personnes et la planète. L’action d’ENGIE s’apprécie dans sa globalité et dans la durée » – adoptée à l’AG 2020 › « Devenir une référence de la transformation responsable des ressources minérales de la Terre, pour le bien vivre ensemble. » |
 | --- | --- | --- | --- | --- |
@@ -3821,7 +3637,6 @@ du portefeuille de l’APE
 
 <!-- p. 200 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 198 OCTOBRE 2023 -->
 
 <!-- tableau id=p200-t103 pages=200 -->
 | Direction › DPI | Entreprise › Chantiers de l’Atlantique › Civipol › Défense conseil international (DCI) | Adoption d’une raison d’être non oui | Dans les statuts ? (oui/non/NA) non oui | Rédaction de la raison d’être › En cours › « La raison d’être de Civipol est de concourir au maintien de la sécurité intérieure en promouvant l’expertise technique du ministère de l’Intérieur à l’extérieur des frontières. Elle concourt ainsi à la protection des citoyens des pays en zone de conflits, ainsi qu’à la protection des citoyens français et européens dans le cadre du retour en sécurité intérieure. » › « La raison d’être de la société, émanation des forces armées et de la direction générale de l’Armement, est de contribuer au rayonnement de la France et plus particulièrement du ministère des Armées, ainsi que de sa base industrielle et technologique de défense. DCI, opérateur du transfert du savoir-faire du ministère des Armées au profit des pays partenaires de la France, exerce ses activités de conseil, de formation, d’entraînement et de soutien capacitaire des forces avec pour missions, notamment, de contribuer : - à la mise en œuvre de la stratégie de coopération internationale du ministère des Armées ; - au soutien des exportations des industriels français du secteur de la défense. Dans ce cadre, les salariés de DCI sont pleinement engagés dans ces missions avec pour ambition l’excellence, tout en garantissant la performance de la société. » |
@@ -3837,7 +3652,6 @@ du portefeuille de l’APE
 
 <!-- p. 201 -->
 <!-- entete-page: Annexe 11 – Thématique 19 Société à mission -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 199 OCTOBRE 2023 -->
 
 <!-- tableau id=p201-t103 pages=201-203 -->
 | Direction › DPI › DPSF | Entreprise › Thales › Arte France › Bpifrance SA | Adoption d’une raison d’être oui en cours oui | Dans les statuts ? (oui/non/NA) non oui | Rédaction de la raison d’être › « Construisons ensemble un avenir de confiance. » › « Permettre aux entrepreneurs d’oser grandir pour servir l’avenir » |
@@ -3861,11 +3675,9 @@ du portefeuille de l’APE
 
 <!-- p. 203 -->
 <!-- entete-page: Annexe 11 – Thématique 19 Société à mission -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 201 OCTOBRE 2023 -->
 
 <!-- p. 204 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 202 OCTOBRE 2023 -->
 
 <!-- tableau id=p204-t103 pages=204-206 -->
 | Direction › DPT | Entreprise › Aéroport Marseille Provence › Aéroport Toulouse-Blagnac › Aéroports de Paris (ADP) › Air France-KLM | Adoption d’une raison d’être oui | Dans les statuts ? (oui/non/NA) oui | Rédaction de la raison d’être › Votée en AG en juillet 2020. « La Société a pour raison d’être : - le développement de la connectivité aérienne du territoire Provence, en maîtrisant l’impact de ses activités sur l’environnement ; - une offre de services innovante et responsable, qui place la qualité de l’expérience client au cœur de sa stratégie et construit autour d’une politique sociale responsable ; - la contribution au développement économique et social du territoire. » › Le conseil de surveillance a approuvé en mars 2021 les termes du projet de raison d’être qui sera présenté à la prochaine assemblée générale, ainsi que la proposition d’insertion dans les statuts. « Inspiré par l’esprit des pionniers de l’aviation, Aéroport Toulouse Blagnac œuvre au développement de son territoire et d’un transport aérien toujours plus performant et soucieux de réduire son empreinte environnementale : Participer activement à notre encrage local et notre démarche associant les parties prenantes au développement économique, industriel et touristique de nos territoires en les reliant au monde ; Offrir à nos passagers cette part de rêve dans le voyage et la rencontre qui unissent les Hommes. Avec nos collaborateurs mobiliser métiers et compétences pour innover, proposer des services au meilleur niveau, rendre le transport aérien toujours plus performant et participer à son rayonnement ainsi qu’à sa transformation, notamment dans sa réduction des impacts environnementaux ; Agir, en collaboration avec l’industrie aéronautique et les autres acteurs du transport aérien pour développer nos activités de manière toujours plus harmonieuse et durable. » › Votée à l’AG 2020. « Accueillir les passagers, exploiter et imaginer des aéroports, de manière responsable et à travers le monde. » › « À la pointe d’une aviation européenne plus responsable, nous rapprochons les peuples pour construire le monde demain. » |
@@ -3893,14 +3705,12 @@ du portefeuille de l’APE
 
 <!-- p. 206 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 204 OCTOBRE 2023 -->
 
 Lecture : « non concerné » car les établissements publics sont des personnes morales de droit public. À ce titre, ils ne sont pas soumis aux dispositions du Code civil relatives à la raison d’être (ou aux dispositions issues de la loi Pacte figurant dans les autres Code et ayant le même objet).
 
 Source : DG Trésor à partir d’échanges avec l’Agence des participations de l’État
 
 <!-- p. 207 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 205 OCTOBRE 2023 -->
 
 ### ANNEXE 12 – THÉMATIQUE 20
 
@@ -3928,7 +3738,6 @@ fondateurs, exercent les droits de vote qui y sont attachés et utilisent leurs 
 
 <!-- p. 208 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 206 OCTOBRE 2023 -->
 
 Les statuts doivent indiquer les « principes et objectifs appliqués à la gestion des titres ou parts […], à l’exercice des droits de vote qui y sont attachés et à l’utilisation des ressources du fonds, ainsi que l’indication des actions envisagées dans ce cadre1 ». Ces titres et parts sont en principe inaliénables ;
 
@@ -3956,7 +3765,6 @@ Les fonds de pérennité sont administrés par un conseil d’administration, qu
 
 <!-- p. 209 -->
 <!-- entete-page: Annexe 12 – Thématique 20 Fonds de pérennité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 207 OCTOBRE 2023 -->
 
 Le conseil d’administration est assisté d’un comité de gestion. Composé d’au moins un membre du conseil d’administration1 et de deux personnes non administrateurs de cette société, il « est chargé du suivi permanent de la ou des sociétés [dont le fonds de pérennité détient des titres ou parts] et formule des recommandations au conseil d’administration portant sur la gestion financière de la dotation, sur l’exercice des droits attachés aux titres ou parts détenus ainsi que sur les actions, et les besoins financiers associés, permettant de contribuer à la pérennité économique de ces sociétés. Ce comité peut également proposer des études et des expertises2. »
 
@@ -3990,7 +3798,6 @@ compromettre la continuité de l’activité du fonds4 ». Le décret d’applic
 
 <!-- p. 210 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 208 OCTOBRE 2023 -->
 
 Par ailleurs, la loi soumet tous les fonds de pérennité à un contrôle administratif. La loi et le décret d’application répartissent l’exercice du contrôle administratif entre les préfectures de département et le service du Contrôle général économique et financier (CGEFi) du ministère de l’Économie et des Finances1.
 
@@ -4022,7 +3829,6 @@ le fonds en demeure d’y remédier et, s’il n’y est pas remédié, saisir l
 
 <!-- p. 211 -->
 <!-- entete-page: Annexe 12 – Thématique 20 Fonds de pérennité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 209 OCTOBRE 2023 -->
 
 Dissolution
 
@@ -4068,7 +3874,6 @@ morales soumises à l’impôt sur les sociétés lors de la constitution des fo
 
 <!-- p. 212 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 210 OCTOBRE 2023 -->
 
 − enfin, du point de vue des fonds de pérennité, les apports des titres ou parts constituant
 
@@ -4079,7 +3884,7 @@ En cours de vie, les fonds de pérennité – qui, compte tenu de leur objet, co
 Ce régime fiscal participe au faible succès des fonds de pérennité. Les transmissions de PME/ETI « bien portantes » sont en effet influencées négativement par la fiscalité des fonds de pérennité, plus précisément l’application résiduelle des droits de mutation à titre gratuit après « abattement Dutreil » appliquée sur la valeur des titres au jour de leur « apport » (libéralité). De plus, les apports à un fonds de pérennité ne sont pas considérés comme du mécénat, et à ce titre, sont fiscalisés, ce qui tend également à décourager les éventuels fondateurs.
 
 <!-- tableau id=p212-t384 pages=212-213 -->
-Tableau A5 – Comparaison des différents régimes de fondations en France
+- **Titre** : Tableau A5 – Comparaison des différents régimes de fondations en France
 
 |  | FONDS DE PÉRENNITÉ | FONDATIONS Fondation reconnue d’utilité publique (FRUP) | Fonds de dotation (FDD) |
 | --- | --- | --- | --- |
@@ -4094,11 +3899,9 @@ Tableau A5 – Comparaison des différents régimes de fondations en France
 
 <!-- p. 213 -->
 <!-- entete-page: Annexe 12 – Thématique 20 Fonds de pérennité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 211 OCTOBRE 2023 -->
 
 <!-- p. 212 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 210 OCTOBRE 2023 -->
 
 [^1]: 1 L’inscription de ces titres et parts dans un compte de passif, conformément aux dispositions du règlement ANC n° 2019-05 du 8 novembre 2019, neutralise la variation positive de l’actif net résultant de l’inscription de ces titres et parts à l’actif des fonds de pérennité, laquelle aurait, sans cela, constitué un fait générateur d’imposition (CGI, art. 38, 2).
 
@@ -4106,7 +3909,6 @@ Tableau A5 – Comparaison des différents régimes de fondations en France
 
 <!-- p. 214 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 212 OCTOBRE 2023 -->
 
 <!-- tableau id=p214-t103 pages=214 -->
 |  | FONDS DE PÉRENNITÉ | FONDATIONS Fondation reconnue d’utilité Fonds de dotation publique (FRUP) (FDD) |
@@ -4117,7 +3919,6 @@ Tableau A5 – Comparaison des différents régimes de fondations en France
 
 <!-- p. 215 -->
 <!-- entete-page: Annexe 12 – Thématique 20 Fonds de pérennité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 213 OCTOBRE 2023 -->
 
 <!-- tableau id=p215-t103 pages=215-219 -->
 |  | FONDS DE PÉRENNITÉ | FONDATIONS Fondation reconnue d’utilité publique (FRUP) | Fonds de dotation (FDD) |
@@ -4131,14 +3932,12 @@ Tableau A5 – Comparaison des différents régimes de fondations en France
 
 <!-- p. 219 -->
 <!-- entete-page: Annexe 12 – Thématique 20 Fonds de pérennité -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 217 OCTOBRE 2023 -->
 
 IFI : impôt sur la fortune immobilière / IR : impôt sur le revenu / IS : impôt sur les sociétés.
 
 Source : comité
 
 <!-- p. 221 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 219 OCTOBRE 2023 -->
 
 ### ANNEXE 13 – THÉMATIQUE 22
 
@@ -4158,7 +3957,6 @@ Si les acteurs politiques s’accordent sur la nécessité d’assurer l’accè
 
 <!-- p. 222 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 220 OCTOBRE 2023 -->
 
 Graphique A5 – Impact relatif des retards de paiement sur la probabilité de défaillance
 
@@ -4176,7 +3974,6 @@ Un document de travail de l’Insee2 a cherché à évaluer si les contraintes d
 
 <!-- p. 223 -->
 <!-- entete-page: Base de données sur les délais de paiement Annexe 13 – Thématique 22 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 221 OCTOBRE 2023 -->
 
 La définition même des délais de paiement, calculés en jours d’exploitation, constitue régulièrement une source d’incompréhension pour les entreprises peu habituées à traiter avec le secteur public. En effet, les délais de paiements interentreprises sont définis à partir de la date d’émission de la facture et de la date prévue au contrat. Mais pour le secteur public, la vérification du service fait doit être effectuée avant le paiement. Ce n’est qu’à partir de la vérification du service fait que court le délai de paiement. Aussi les entreprises qui attendent leur paiement peuvent-elles pointer l’existence de « délais cachés » : l’administration publique est parfois accusée de retarder volontairement la vérification du service fait afin de retarder de facto le paiement.
 
@@ -4190,12 +3987,10 @@ L’affacturage inversé collaboratif est un mécanisme par lequel un donneur d�
 
 <!-- p. 224 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 222 OCTOBRE 2023 -->
 
 L’article 106 de la loi Pacte facilite le recours à l’affacturage inversé dans le cadre de la commande publique, qui permet à une entreprise titulaire d’un marché de se faire payer plus rapidement. Il vise également à renforcer l’information sur cette pratique et à mieux la valoriser, notamment via l’action du Médiateur des entreprises. Par lettre du 16 juillet 2019, le ministre de l’Économie et des Finances et le ministre de l’Action et des comptes publics ont confié au Médiateur des entreprises une mission consistant à développer ce dispositif auprès des PME et des grands donneurs d’ordre privés et publics, avec l’implication des principales parties prenantes telles que les banques, les plateformes d’affacturages et les fédérations professionnelles. Cela passe par le partage de bonnes pratiques, par exemple avec l’élaboration d’un modèle de cahier des charges de prestations de factor pour l’acheteur public. Enfin, le Médiateur des entreprises assure une communication sur le dispositif.
 
 <!-- p. 225 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 223 OCTOBRE 2023 -->
 
 ### ANNEXE 14
 
@@ -4204,7 +3999,7 @@ L’article 106 de la loi Pacte facilite le recours à l’affacturage inversé 
 #### DE L’APPLICATION DE LA LOI PACTE
 
 <!-- tableau id=p225-t334 pages=225-227 -->
-Tableau A6 – Textes applicables pour les thématiques ayant fait l’objet d’un suivi en 2023
+- **Titre** : Tableau A6 – Textes applicables pour les thématiques ayant fait l’objet d’un suivi en 2023
 
 |  | Textes règlementaires publiés et applicables | Statistiques de suivi |
 | --- | --- | --- |
@@ -4228,7 +4023,6 @@ Tableau A6 – Textes applicables pour les thématiques ayant fait l’objet d�
 
 <!-- p. 227 -->
 <!-- entete-page: Tableau de suivi de l’application de la loi Pacte Annexe 14 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 225 OCTOBRE 2023 -->
 
 Source : comité
 
@@ -4284,7 +4078,6 @@ Français sur deux épargne déjà pour sa propre retraite. Deuxième édition d
 
 <!-- p. 230 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 228 OCTOBRE 2023 -->
 
 DG Trésor (2023), « Épargne retraite – Déploiement du PER : plus de 80 Mds d’euros d’encours
 
@@ -4350,7 +4143,6 @@ des résultats », mai.
 
 <!-- p. 231 -->
 <!-- entete-page: Bibliographie -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 229 OCTOBRE 2023 -->
 
 ###### Thématique 21 – Administrateurs salariés
 
@@ -4414,7 +4206,6 @@ pouvoir des administrateurs salariés ? », Participations, n° 5, p. 127-149.
 
 <!-- p. 232 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 230 OCTOBRE 2023 -->
 
 Delahaie N. et Duhautois R. (2013), « L’effet de l’intéressement sur l’évolution des salaires »,
 
@@ -4478,7 +4269,6 @@ de travail, n° 35, Université d’Aix-Marseille.
 
 <!-- p. 233 -->
 <!-- entete-page: Bibliographie -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 231 OCTOBRE 2023 -->
 
 ###### Thématique 1 – Guichet unique et registre national des entreprises1
 
@@ -4544,7 +4334,6 @@ sur la taille des entreprises françaises », Économie et Statistique, vol. 437
 
 <!-- p. 234 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 232 OCTOBRE 2023 -->
 
 Garicano L., Lelarge C. et Van Reenen J. (2016), « Firm size distortions and the productivity
 
@@ -4610,7 +4399,6 @@ du 14 juin.
 
 <!-- p. 235 -->
 <!-- entete-page: Bibliographie -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 233 OCTOBRE 2023 -->
 
 Darpeix P-E. et Demartini A. (2023), « Etat des lieux des classifications SFDR sur le marché des
 
@@ -4678,7 +4466,6 @@ rapporteur pour avis », 12 juin.
 
 <!-- p. 236 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 234 OCTOBRE 2023 -->
 
 Sénat (2023), Étude d’impact du projet de loi relatif à l’industrie verte, mai, article 17.
 
@@ -4748,7 +4535,6 @@ Les notes de l’observatoire des jeux, n° 12, juin.
 
 <!-- p. 237 -->
 <!-- entete-page: Bibliographie -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 235 OCTOBRE 2023 -->
 
 Observatoire des jeux (2015), « Les jeux d’argent et de hasard en France en 2014 », Les notes
 
@@ -4814,7 +4600,6 @@ les jours », Le Figaro, article du 7 janvier.
 
 <!-- p. 238 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 236 OCTOBRE 2023 -->
 
 Direction générale des Entreprises (2022), « Résultats : consultation sur la mission de
 
@@ -4886,7 +4671,6 @@ Gouvernement (2023), PLF 2023. Financement structurel des écosystèmes d’inno
 
 <!-- p. 239 -->
 <!-- entete-page: Bibliographie -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 237 OCTOBRE 2023 -->
 
 Sénat (2020), Projet de loi de finance pour 2021 : participations financières de l’État, avis n° 139
 
@@ -4956,7 +4740,6 @@ Observatoire des sociétés à mission (2022), Cinquième baromètre, mars.
 
 <!-- p. 240 -->
 <!-- entete-page: Quatrième rapport du Comité de suivi et d’évaluation de la loi Pacte – 2023 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 238 OCTOBRE 2023 -->
 
 Observatoire des sociétés à mission (2022), « Les organismes tiers indépendants », page Web.
 

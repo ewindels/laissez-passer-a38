@@ -176,10 +176,8 @@ Ce programme fait actuellement l’objet d’une étude dont les conclusions ser
 
 ## ÉVALUATION DES RECETTES
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p011-t186 pages=11 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | + | 2014 | 2015 | Différence entre 2014 et 2015 |
 | --- | --- | --- | --- | --- |
@@ -195,10 +193,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total recettes nettes de fonctionnement |  | 214 650 000 | 205 380 000 | -9 270 000 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p011-t400 pages=11 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | + | 2014 | 2015 | Différence entre 2014 et 2015 |
 | --- | --- | --- | --- | --- |
@@ -300,10 +296,8 @@ En conséquence, ces prévisions s’élèvent à 13,7 M€ pour 2015.
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p015-t260 pages=15 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -312,10 +306,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 186 859 189 | 173 454 629 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p015-t382 pages=15 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -329,10 +321,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p016-t260 pages=16 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -347,10 +337,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 200 026 299 | 186 859 189 | 593 328 | 186 073 269 | 173 454 629 | 593 328 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p016-t534 pages=16 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -367,10 +355,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p017-t260 pages=17 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -385,10 +371,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 200 026 299 | 186 859 189 | 593 328 | 186 073 269 | 173 454 629 | 593 328 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p017-t537 pages=17 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Autorisations d’engagement › FDC et ADP attendus en 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 | Crédits de paiement › FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -465,7 +449,7 @@ La direction de l’information légale et administrative (DILA) poursuit active
 ### INDICATEUR 1.1 : Progression du nombre de visiteurs uniques sur les nouveaux sites internet (site « BOAMP » )
 
 <!-- tableau id=p022-t552 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -492,7 +476,7 @@ La prévision de 2014, d’atteindre 155 000 visiteurs uniques est réaliste, en
 ### INDICATEUR 1.2 : Satisfaction des visiteurs du portail "service-public.fr"
 
 <!-- tableau id=p023-t280 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,7 +507,7 @@ La DILA est l’opérateur de 3 services publics majeurs de la diffusion légale
 ### INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance » et « Service-Public »
 
 <!-- tableau id=p024-t401 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,7 +535,7 @@ Au dénominateur : nombre annuel de visites sur chaque site, mesuré via l’app
 ### INDICATEUR 2.2 : Coût unitaire du renseignement téléphonique sur le "39-39"
 
 <!-- tableau id=p025-t381 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -576,7 +560,7 @@ Le coût unitaire a augmenté en 2013 à 5,20 euros sous le triple effet d’une
 ### INDICATEUR 2.3 : Coût moyen de la page imprimée
 
 <!-- tableau id=p026-t148 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -600,7 +584,7 @@ Ce nouvel indicateur formulé en 2014 est significatif du changement de modèle 
 ### INDICATEUR 2.4 : Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- tableau id=p026-t577 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -627,7 +611,7 @@ L’objectif est de faire progresser le chiffre d’affaires moyen des nouveaut�
 ### INDICATEUR 2.5 : Contribution au développement de l’accès des PME à la commande publique
 
 <!-- tableau id=p027-t380 pages=27 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,10 +639,8 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 
 ### 2015 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t254 pages=28 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -667,10 +649,8 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 62 739 354 | 14 250 000 | 76 989 354 | 351 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t395 pages=28 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -686,10 +666,8 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 
 ### ACTION n° 01 : Diffusion légale
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p029-t310 pages=29 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -701,10 +679,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 27 124 407 | 27 103 037 | 8 795 000 | 8 795 000 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p029-t506 pages=29 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -719,10 +695,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACTION n° 02 : Information administrative, édition publique et promotion (libellé modifié)
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p030-t310 pages=30 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -736,10 +710,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 45 975 593 | 34 596 963 | 54 295 354 | 39 599 015 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p030-t539 pages=30 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -754,10 +726,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p031-t252 pages=31 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2014 retraitée | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 retraitée | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -770,10 +740,8 @@ SECTION DES OPÉRATIONS COURANTES
 | FDC et ADP prévus |  | 351 000 |  | 351 000 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p031-t459 pages=31 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2014 retraitée | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 retraitée | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -787,10 +755,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t221 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -804,10 +770,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p033-t196 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -854,10 +818,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 64 069 015 29 571 975 16 741 755 13 022 362
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p033-t531 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -874,7 +836,7 @@ La majeure partie des engagements réalisés par la DILA concerne des engagement
 ### ACTION n° 01 Diffusion légale
 
 <!-- tableau id=p034-t213 pages=34 -->
-11,4 %
+- **Titre** : 11,4 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -993,7 +955,9 @@ Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits pr
 
 Le programme 624 constitue un programme de soutien au seul programme de politique publique 623. Les coûts hors production affectés à l’action 2 du programme 623 servent les 2 actions du programme justifiant le déversement interne. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p039-t591 pages=39 unite="(en milliers d’euros)" -->
+<!-- tableau id=p039-t591 pages=39 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Diffusion légale | 8 795 | \+4 769 | \+25 992 | 39 556 | \+349,8 % |
@@ -1001,7 +965,9 @@ Le programme 624 constitue un programme de soutien au seul programme de politiqu
 | Total | 64 069 | 0 | \+98 040 | 162 109 | \+153 % |
 <!-- /tableau -->
 
-<!-- tableau id=p039-t707 pages=39 unite="(en milliers d’euros)" -->
+<!-- tableau id=p039-t707 pages=39 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -98 040 |
@@ -1015,10 +981,8 @@ Le programme 624 constitue un programme de soutien au seul programme de politiqu
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p040-t188 pages=40 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -1222,10 +1186,8 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 
 ### 2015 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p047-t254 pages=47 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1236,10 +1198,8 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 124 119 835 |  | 124 119 835 | 242 328 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t436 pages=47 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1257,10 +1217,8 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 
 ### ACTION n° 01 : Pilotage, modernisation et activités numériques
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p048-t310 pages=48 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1276,10 +1234,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 43 210 812 | 40 657 782 | 6 613 879 | 7 905 658 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p048-t572 pages=48 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1294,10 +1250,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACTION n° 02 : Promotion et distribution des publications
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p049-t310 pages=49 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1314,10 +1268,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### ACTION n° 03 : Dépenses de personnel
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p050-t310 pages=50 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1332,10 +1284,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### ACTION n° 04 : Convention Etat - Société anonyme de composition et d’impression des journaux officiels (nouveau)
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p051-t322 pages=51 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1350,10 +1300,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p052-t252 pages=52 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2014 retraitée | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 retraitée | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -1368,10 +1316,8 @@ SECTION DES OPÉRATIONS COURANTES
 | FDC et ADP prévus |  | 242 328 |  | 242 328 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p052-t492 pages=52 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2014 retraitée | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 retraitée | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -1385,10 +1331,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p053-t221 pages=53 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1420,10 +1364,9 @@ Le plafond d’emplois pour 2015 de la direction de l’information légale et a
 <!-- p. 54 -->
 <!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p054-t137 pages=54 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p054-t137 pages=54 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1437,10 +1380,8 @@ Le schéma d’emploi est fixé à -1 ETP au titre de l’effort de restructurat
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p054-t335 pages=54 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -1453,10 +1394,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 829 | 782 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p054-t503 pages=54 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1494,10 +1433,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le montant des dépenses hors plafond est constitué du détail suivant : - les cotisations versées aux caisses de pension pour les personnels ex-DJO pour 11 147 000 € ; - les allocations et indemnités versées dans le cadre du plan CAAPAT pour 2 131 674 € ; - les indemnités de chômage pour 450 000 € ; - le coût des attachés commerciaux pour 110 000 € ; - les rémunérations versées aux collaborateurs extérieurs pour 50 000 € ; - les versements effectuées auprès des mutuelles et caisses de prévoyance pour 783 711 € ; - la participation de l’employeur à l’effort de construction pour 130 000 € ; - la provision pour indemnités de licenciement pour 150 000 € ; - les dépenses d’action sociale pour 50 000 € ; - la mise à disposition au CIRA de Metz 250 000 €; - les dépenses de tutorat pour 100 000 € ; - la rémunération des stagiaires pour 50 000 €. Le coût total de ces dépenses, auxquelles s’ajoutent les dépenses placées sous plafond d’emplois estimées à 59 369 571 €, atteignent 15 402 385 €. Le montant total des dépenses de personnel est de 74 771 956 €.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p055-t461 pages=55 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -1517,10 +1454,8 @@ Les statuts représentés à la DILA (public et privé) s’accompagnent, à l�
 <!-- p. 56 -->
 <!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p056-t135 pages=56 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût 2015 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1531,10 +1466,8 @@ MESURES CATÉGORIELLES
 
 Un aménagement de la grille des cadres de droit privé est prévu pour un montant de 250 000 €.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p056-t278 pages=56 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -1548,10 +1481,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant prévisionnel de la contribution au CAS « Pensions » pour 2015 tient compte de l’application des taux de 74,28 % pour les personnels civils et de 0,32 % versés au titre du financement des allocations temporaires d’invalidité.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p056-t457 pages=56 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -1564,10 +1495,8 @@ PRESTATIONS SOCIALES
 | Total |  | 3 054 240 |
 <!-- /tableau -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p056-t617 pages=56 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 |
 | --- | --- | --- | --- |
@@ -1600,20 +1529,16 @@ Total
 <!-- p. 58 -->
 <!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p058-t170 pages=58 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 11 821 510 |  | 61 821 067 | 57 211 782 | 6 119 581 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p058-t313 pages=58 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -1626,10 +1551,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 50 007 768 | 2 899 149 | 1 928 653 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p058-t535 pages=58 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -1646,7 +1569,7 @@ La majeure partie des engagements réalisés par la DILA concerne des engagement
 ### ACTION n° 01 Pilotage, modernisation et activités numériques
 
 <!-- tableau id=p059-t213 pages=59 -->
-5,3 %
+- **Titre** : 5,3 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1697,7 +1620,7 @@ Crédits de paiement
 ### ACTION n° 03 Dépenses de personnel
 
 <!-- tableau id=p061-t279 pages=61 -->
-60,2 %
+- **Titre** : 60,2 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1708,7 +1631,7 @@ Crédits de paiement
 ### ACTION n° 04 Convention Etat - Société anonyme de composition et d’impression des journaux officiels
 
 <!-- tableau id=p061-t398 pages=61 -->
-34,4 %
+- **Titre** : 34,4 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1733,8 +1656,9 @@ Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits pr
 
 ### LECTURE DU SCHÉMA
 
-<!-- tableau id=p062-t570 pages=62 unite="(en milliers d’euros)" -->
-Le programme 624 constitue un programme de soutien au seul programme de politique publique 623. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p062-t570 pages=62 -->
+- **Titre** : Le programme 624 constitue un programme de soutien au seul programme de politique publique 623. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1745,7 +1669,9 @@ Le programme 624 constitue un programme de soutien au seul programme de politiqu
 | Total | 125 654 |  | -98 040 | 27 614 | -78 % |
 <!-- /tableau -->
 
-<!-- tableau id=p062-t733 pages=62 unite="(en milliers d’euros)" -->
+<!-- tableau id=p062-t733 pages=62 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | \+98 040 |
@@ -1758,10 +1684,8 @@ Le programme 624 constitue un programme de soutien au seul programme de politiqu
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p063-t209 pages=63 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |

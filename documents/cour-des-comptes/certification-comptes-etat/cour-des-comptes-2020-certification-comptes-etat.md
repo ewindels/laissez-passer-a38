@@ -32,7 +32,6 @@ errata: []
 ##### Avril 2021
 
 <!-- p. 3 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -54,7 +53,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La certification des comptes de l’État par la Cour des comptes
 
@@ -76,7 +74,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant de l’acte de certification, les vérifications sont confiées à une
 
@@ -91,7 +88,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 L’acte de certification des comptes de l’État est, comme les autres rapports sur les finances publiques, accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Il est diffusé par La Documentation Française.
 
 <!-- p. 7 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -103,7 +99,6 @@ Ont participé au délibéré : M. Moscovici, Premier président, MM. Morin, And
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ont été entendus :
 
@@ -120,7 +115,6 @@ M. Thornary, secrétaire général, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 7 avril 2021.
 
 <!-- p. 9 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DELIBERE
 
@@ -151,7 +145,6 @@ Le contre-rapporteur était M. Viola, conseiller maître.
 Le projet de rapport a été examiné et approuvé, le 30 mars 2021, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Camby, rapporteure générale du comité, MM. Morin, Andréani, Terrien, Mme Podeur, MM. Charpy, Gautier, présidents de chambre, Mme Hirsch de Kersauson, procureure générale, entendue en ses avis.
 
 <!-- p. 11 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -169,7 +162,6 @@ La loi constitutionnelle du 23 juillet 2008 a introduit ce principe de sincérit
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### L’objet de la certification
 
@@ -186,7 +178,6 @@ La position de la Cour est motivée de manière détaillée, afin de signaler to
 En dernier lieu, la Cour rend compte de la nature et de l’étendue des vérifications qu’elle a réalisées en application des normes internationales d’audit auxquelles elle se réfère afin d’arrêter sa position sur les comptes de l’État (voir III – Le compte-rendu des vérifications infra).
 
 <!-- p. 13 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -208,7 +199,6 @@ L’audit des comptes de l’État de l’exercice 2020 s’inscrit dans un cont
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’état d’urgence sanitaire, entré en vigueur le 24 mars 2020, la succession des deux périodes de confinement au printemps et à l’automne, puis l’instauration du couvre-feu ont profondément affecté la situation économique et sociale du pays. Ces événements ont eu une incidence forte et immédiate sur le résultat de l’exercice comptable et, de manière certaine ou potentielle, sur la situation patrimoniale de l’État.
 
@@ -227,7 +217,6 @@ De nouveaux dispositifs (tel le fonds de solidarité) ont été mis en place, pa
 [^1]: 1 On désigne généralement ainsi ceux qui assurent la mise en œuvre des missions proprement dites, par opposition à ceux en charge des fonctions supports (budgétaires, comptables, ressources humaines, etc.).
 
 <!-- p. 15 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -253,7 +242,6 @@ Malgré ce contexte, la date de l’arrêté des comptes de l’État a été de
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La crise sanitaire a par ailleurs eu pour effet de ralentir d’importants travaux normatifs engagés en 2019, au sein du Conseil de normalisation des comptes publics (CNoCP). Le bon aboutissement de ces travaux, notamment sur les immobilisations corporelles de l’État (norme n° 6), est de nature à permettre de remédier à plusieurs anomalies qui affectent la fiabilité des comptes.
 
@@ -270,7 +258,6 @@ En plus d’évaluer et de représenter les conséquences immédiates, potentiel
 Il est, dès lors, plus que jamais indispensable, dans le contexte actuel, que l’administration poursuive les travaux engagés pour améliorer la fiabilité des comptes, de manière à répondre aux constats qui font l’objet du présent acte de certification et, plus encore, à rendre disponible une information comptable utile et propre à éclairer les décisions des pouvoirs publics sur le moyen et le long terme.
 
 <!-- p. 17 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # I - La position sur les comptes
 
@@ -298,12 +285,10 @@ Il est, dès lors, plus que jamais indispensable, dans le contexte actuel, que l
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \6. Sans relever d’anomalie dans les comptes ni au regard de la norme, la Cour attire par ailleurs l’attention sur un point particulier relatif à la compréhension des états financiers : les primes et décotes sur les obligations assimilables du Trésor émises par l’État, présentées parmi les créances et les dettes non financières conformément aux dispositions des normes comptables en vigueur, revêtent en réalité le caractère de créances et de dettes financières (soit 7 Md€ et 105 Md€ respectivement au 31 décembre 2020), comme le précise d’ailleurs l’annexe aux comptes de l’État.
 
 <!-- p. 19 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # II - Les motivations détaillées
 
@@ -327,7 +312,6 @@ Il est, dès lors, plus que jamais indispensable, dans le contexte actuel, que l
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - au ministère de la justice, où plusieurs actions, parmi lesquelles la mise en œuvre d’un référentiel de contrôle interne comptable, ont conduit à améliorer le contrôle des rémunérations et, dès lors, la fiabilité des données de paie enregistrées (§ 104).
 
@@ -340,7 +324,6 @@ Il est, dès lors, plus que jamais indispensable, dans le contexte actuel, que l
 \14.  La procédure de comptabilisation de la contribution représentative de l’impôt sur les sociétés (CRIS) versée chaque année par la Caisse des dépôts et consignations à l’État a été corrigée. Désormais, les montants correspondants ne sont plus comptabilisés en produits financiers, mais en produits régaliens, et les encaissements correspondants sont inscrits en acomptes dans l’attente de la détermination du montant définitif de cette contribution. Par ailleurs, le compte général de l’État de l’exercice 2020 intègre sur ce point une information retraitée au titre de l’exercice 2019, ce qui permet d’assurer la comparabilité des deux exercices (§ 126 et suivants).
 
 <!-- p. 21 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA POSITION SUR LES COMPTES DE L’EXERCICE
 
@@ -370,7 +353,6 @@ LA POSITION SUR LES COMPTES DE L’EXERCICE
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 1 - Réserve n° 1 - Les limites générales dans l’étendue des vérifications
 
@@ -389,7 +371,6 @@ LA POSITION SUR LES COMPTES DE L’EXERCICE
 \24. La mise en place fin 2011 de l’application informatique Chorus a permis d’automatiser une grande partie des écritures comptables. Cette automatisation s’est poursuivie en 2020, par exemple pour la centralisation des soldes des comptes relatifs à la taxe intérieure de consommation sur les produits énergétiques (TICPE) et la taxe sur les conventions d’assurance. Toutefois, les saisies manuelles demeurent fréquentes et sont, par nature,
 
 <!-- p. 23 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA POSITION SUR LES COMPTES DE L’EXERCICE
 
@@ -405,7 +386,6 @@ sources d’erreurs potentielles. Pour prévenir leur survenance, des contrôles
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \28. La complexité des modalités de transfert dans Chorus des écritures comptables produites en amont par d’autres applications ne permet pas à la Cour de se prononcer avec une assurance raisonnable sur la fiabilité des enregistrements comptables en fin d’exercice.
 
@@ -420,7 +400,6 @@ sources d’erreurs potentielles. Pour prévenir leur survenance, des contrôles
 [^4]: 4 Trente applications remettantes sont raccordées à Chorus fin 2020, par exemple Médoc, qui assure le recouvrement des impositions autoliquidées par leurs redevables (comme la TVA), ou Pay, qui gère le paiement des traitements, salaires et accessoires aux fonctionnaires et agents des budgets civils de l’État.
 
 <!-- p. 25 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA POSITION SUR LES COMPTES DE L’EXERCICE
 
@@ -446,7 +425,6 @@ Pour être efficace, le contrôle interne doit par ailleurs répondre à des imp
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \36. De fait, la démarche de maîtrise des risques, qui fait généralement l’objet d’une plus forte implication de la hiérarchie, notamment pour la validation des cartes des processus et des risques, a connu certaines avancées notables :
 
@@ -461,7 +439,6 @@ Pour être efficace, le contrôle interne doit par ailleurs répondre à des imp
 - la documentation sur le contrôle interne est progressivement enrichie et plus facilement accessible aux acteurs concernés. Toutefois, la formalisation des procédures de contrôle et de suivi reste le plus souvent insuffisante, en particulier pour les risques « métier » (c’est le cas notamment aux ministères chargés de l’agriculture, de la culture, des finances et du travail) ;
 
 <!-- p. 27 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA POSITION SUR LES COMPTES DE L’EXERCICE
 
@@ -481,7 +458,6 @@ Si certains ministères (éducation nationale, intérieur, justice) sont dans l�
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \39. En dépit des enjeux, aucun bilan d'ensemble n'est encore disponible sur les risques induits par les mesures dérogatoires liées à la crise, ni sur ceux qui s'attachent à la mise en œuvre des dispositifs de soutien ou de relance. Il convient que la priorité soit donnée à la connaissance des niveaux de risques affectant les principaux processus et à la mesure de l'effectivité et de l'efficacité des contrôles mis en œuvre.
 
@@ -494,7 +470,6 @@ Si certains ministères (éducation nationale, intérieur, justice) sont dans l�
 \43. Placé dans une position autonome par rapport à la structure hiérarchique d'un ministère, l'audit interne vise, notamment, à s'assurer de l'efficacité du contrôle interne mis en œuvre pour atteindre l'objectif de fiabilité des comptes de l'État.
 
 <!-- p. 29 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA POSITION SUR LES COMPTES DE L’EXERCICE
 
@@ -505,7 +480,6 @@ LA POSITION SUR LES COMPTES DE L’EXERCICE
 \45. De manière générale, les audits financiers transmis à la Cour sont de qualité et peuvent, dans certains cas, être utilisés à l'appui des travaux de certification des comptes. Ils demeurent néanmoins, dans l’ensemble des ministères, trop peu nombreux pour permettre d’évaluer le niveau de risque sur les principaux processus à enjeu et l’efficacité du dispositif de contrôle interne. En outre, le plus souvent, ils ne sont pas programmés en fonction d’une approche systématique, hiérarchisée et documentée des risques identifiés et formalisés dans les cartes des risques.
 
 <!-- p. 30 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 II - LES MOTIVATIONS DETAILLEES DE LA POSITION 30
 
@@ -526,7 +500,6 @@ Il comporte aussi des stocks, d'une valeur nette de 29,5 Md€ (valeur brute de 
 \50. L’inventaire physique des stocks et des matériels par les services du ministère des armées chargés de leur gestion a pour objet de vérifier que les quantités déclarées dans les systèmes d’information logistique sont conformes à la réalité et permettent, outre le maintien en condition opérationnelle des matériels, une comptabilisation exhaustive des biens que contrôle l’État.
 
 <!-- p. 31 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DETAILLEES DE LA POSITION
 
@@ -546,7 +519,6 @@ Or, les systèmes d’information logistique de ce service gestionnaire de biens
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Or, les contrôles effectués par le niveau central de la DMAé, complétés par ceux de la direction des affaires financières et du contrôleur budgétaire et comptable ministériel (CBCM), offrent une assurance encore insuffisante sur la fiabilité des données des fichiers d’inventaire. En outre, aucun rapprochement de bout en bout, c’est-à-dire depuis les systèmes d’information logistique locaux et centraux jusqu’à l’enregistrement du montant des achats stockés dans Chorus, n’est réalisé sur la chaîne de production de cette information comptable. La réconciliation de ces deux séries d’informations est d’autant moins assurée qu’il n’est toujours pas possible d’identifier, parmi les flux d’entrée et de sortie de biens de l’exercice, les transferts internes au ministère afin de corriger en conséquence le montant des mouvements de stocks enregistrés.
 
@@ -561,7 +533,6 @@ Or, les contrôles effectués par le niveau central de la DMAé, complétés par
 \60. En outre, si la SIMMT déprécie ses stocks sur la base d’une estimation fiable et justifiée de ses besoins courants, ce n’est pas encore le cas de la DMAé. Celle-ci les évalue selon les mêmes principes théoriques mais les résultats qu’elle obtient ne sont pas vérifiés auprès des responsables des matériels. L’achèvement de la mise en place de la nouvelle procédure de détermination des dépréciations des stocks définie
 
 <!-- p. 33 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DETAILLEES DE LA POSITION
 
@@ -583,7 +554,6 @@ Leur comptabilisation est effectuée à partir des appels de fonds réalisés su
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Les infrastructures civiles et militaires
 
@@ -606,7 +576,6 @@ Leur comptabilisation est effectuée à partir des appels de fonds réalisés su
 Les normes comptables de l’État définissent la valeur vénale comme le montant qui pourrait être obtenu lors d’une cession conclue à des conditions normales de marché. Elle s’appréhende, à usage équivalent des biens concernés, par l’observation des transactions récentes réalisées sur des actifs présentant les mêmes caractéristiques, dans des circonstances et une zone géographique comparables. Pour estimer la valeur du patrimoine de l’État,
 
 <!-- p. 35 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DETAILLEES DE LA POSITION
 
@@ -628,7 +597,6 @@ l’administration retient une règle, raisonnable compte tenu de l’importance
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \75. En outre, la présentation du parc immobilier dans l'annexe des comptes de l’État ne permet pas d'identifier la part des biens qui, le cas échéant, ne pourraient pas être cédés à des conditions normales de marché en raison de la situation particulière dans laquelle ils se trouvent. C'est par exemple le cas :
 
@@ -649,7 +617,6 @@ l’administration retient une règle, raisonnable compte tenu de l’importance
 \77. Cette situation d’ensemble pourrait connaître une évolution favorable avec la refonte toujours en cours de la norme comptable relative aux immobilisations corporelles engagée en 2019 par le Conseil de normalisation des comptes publics. Les bâtiments à usage d’habitation et de bureaux seraient évalués au coût historique amorti, ce qui permettrait d’assurer une comptabilisation plus fiable de ces actifs, une fois leur valeur brute correctement déterminée.
 
 <!-- p. 37 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DETAILLEES DE LA POSITION
 
@@ -669,7 +636,6 @@ De surcroît, un correct provisionnement des charges de dépollution du ministè
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 3 - Réserve n° 3 - Les anomalies relatives aux immobilisations financières
 
@@ -684,7 +650,6 @@ De surcroît, un correct provisionnement des charges de dépollution du ministè
 \86. La Cour n’est cependant pas encore en mesure de se prononcer avec une assurance raisonnable sur l’évaluation, fin 2020, d’une part significative du patrimoine financier de l’État, au titre des participations qu’il contrôle comme de ses autres immobilisations financières.
 
 <!-- p. 39 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DETAILLEES DE LA POSITION
 
@@ -712,7 +677,6 @@ En l’absence, selon le cas, de retraitement des comptes des principales entit�
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - dans le cas de 382 entités d’une valeur totale de 24,5 Md€, dont les comptes ne sont pas soumis à une certification et qui n’ont pas fait l’objet d’un audit interne récent, aucune information probante n’est disponible.
 
@@ -735,7 +699,6 @@ En l’absence, selon le cas, de retraitement des comptes des principales entit�
 [^7]: 7 Les rapports de commissaire aux comptes lorsqu’une certification est prévue, les rapports d’audit interne et les déclarations des organismes en réponse au questionnaire adressé par le producteur des comptes.
 
 <!-- p. 41 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DETAILLEES DE LA POSITION
 
@@ -757,7 +720,6 @@ Or, les comptes de l’État ne font toujours pas mention de cet engagement hors
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Les autres immobilisations financières
 
@@ -772,7 +734,6 @@ Or, les comptes de l’État ne font toujours pas mention de cet engagement hors
 \102. Le Fonds d’épargne, géré par la Caisse des dépôts et consignations, est toujours présenté indistinctement de celle-ci parmi les participations financières de l’État. Or, il n’est pas compris dans le périmètre de consolidation de la Caisse et n’est par ailleurs pas doté de la personnalité juridique, condition posée par la norme no 7 du recueil des normes comptables de l’État (RNCE) pour qu’une entité puisse être qualifiée de participation. Le Fonds d’épargne devrait donc être reclassé parmi les fonds sans personnalité juridique à l’actif du bilan de l’État et être, dès lors, évalué à hauteur de sa dernière situation nette comptable connue, soit 12,1 Md€ fin 2019, et non à celle à la date de son entrée dans le patrimoine de l’État, soit 7,7 Md€.
 
 <!-- p. 43 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 II - LES MOTIVATIONS DETAILLEES DE LA POSITION 43
 
@@ -800,7 +761,6 @@ II - LES MOTIVATIONS DETAILLEES DE LA POSITION 43
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 (SIRH) modernes et plus performants, reliés au calculateur Pay9, lui-même raccordé à Chorus. Les ministères de l’éducation nationale et des armées utilisent encore, quant à eux, leurs anciens SIRH. Le premier a interrompu le développement du projet Sirhen10 en juillet 2018, et le second a privilégié le déploiement de son application de calcul de paie Source Solde en remplacement de Louvois.
 
@@ -821,7 +781,6 @@ II - LES MOTIVATIONS DETAILLEES DE LA POSITION 43
 [^9]: 9 Système d’information de paiement des traitements, salaires, et accessoires aux fonctionnaires et agents des budgets civils de l’État. 10 Système d'information des ressources humaines de l'Éducation nationale.
 
 <!-- p. 45 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DETAILLEES DE LA POSITION
 
@@ -843,7 +802,6 @@ En ce qui concerne ces derniers, une dette de 2,9 Md€ aurait dû être comptab
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \115.  L’insuffisance des moyens de maîtrise des risques de certains dispositifs d’intervention gérés par le régime général de sécurité sociale crée un risque important d’erreurs dans les comptes de l’État.
 
@@ -860,7 +818,6 @@ En ce qui concerne ces derniers, une dette de 2,9 Md€ aurait dû être comptab
 [^11]: 11 Pour les employeurs, l’aide au paiement consiste en une réduction des prélèvements sociaux égale à 20 % de la masse salariale déclarée sur la période éligible. Pour les travailleurs indépendants, elle consiste en une réduction forfaitaire de ces derniers.
 
 <!-- p. 47 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DETAILLEES DE LA POSITION
 
@@ -888,7 +845,6 @@ n’ont fait l’objet d’aucun plan de contrôle.
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \123. Cette situation fait courir un risque élevé d’erreurs dans les comptes et nécessite un contrôle interne renforcé tant à l’égard des traitements mis en œuvre que des données qui en sont l’objet. Elle rend aussi indispensables l’analyse et la justification des enregistrements comptables qui en résultent. Or, en dépit des efforts engagés depuis plusieurs exercices pour décrire les processus de la gestion fiscale et les référentiels de contrôle associés (organigrammes fonctionnels, guides de procédure, référentiels), le contrôle interne n’intègre toujours pas l’ensemble des traitements automatisés et des procédures d’évaluation des écritures de fin d’exercice.
 
@@ -899,7 +855,6 @@ n’ont fait l’objet d’aucun plan de contrôle.
 \126. Enfin, les modalités pratiques d’accès à distance aux pièces justificatives, dispersées jusqu’au niveau le plus déconcentré des services fiscaux, empêchent toujours l’administration centrale de justifier efficacement les comptes et la Cour de réaliser des vérifications probantes.
 
 <!-- p. 49 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DETAILLEES DE LA POSITION
 
@@ -918,7 +873,6 @@ Or, cette dépréciation est toujours déterminée sans que le millésime des cr
 \131. Au surplus, les bases fiscales qui servent au suivi des redevables ne sont pas encore partagées entre la direction générale des finances publiques et la direction générale des douanes et droits indirects. Pourtant, elles portent des informations communes indispensables pour connaître le risque d’insolvabilité des redevables et, le cas échéant, pour déprécier les créances concernées de manière homogène entre les deux réseaux. Le transfert en cours de missions fiscales de la DGDDI à la DGFiP fournit l’opportunité d’unifier ces bases.
 
 <!-- p. 51 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # III - Le compte-rendu des vérifications
 
@@ -938,7 +892,6 @@ Ainsi, dans le cas de la certification des comptes de l’État de l’exercice 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \137. Les vérifications relatives à la démarche de maîtrise des risques des ministères ont notamment porté sur le pilotage du contrôle interne et les moyens mis en œuvre pour en évaluer l’efficacité, parmi lesquels en particulier la fonction d’audit interne.
 
@@ -969,7 +922,6 @@ Ainsi, dans le cas de la certification des comptes de l’État de l’exercice 
 - le prélèvement à la source de l’impôt sur le revenu.
 
 <!-- p. 53 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 III - LE COMPTE-RENDU DES VERIFICATIONS
 
@@ -1015,7 +967,6 @@ D’autres, en lien avec la crise sanitaire, ont fait l’objet de contrôles ap
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \141. Afin d’apprécier l'organisation du système comptable et financier et la fiabilité des comptes des entités contrôlées par l'État, la Cour s'est appuyée sur les rapports des commissaires aux comptes de ces entités lorsqu’ils étaient disponibles, ainsi que sur les rapports des audits réalisés par la mission risques et audits (MRA) de la DGFiP et par le contrôle général économique et financier (CGefi).
 
@@ -1023,10 +974,8 @@ D’autres, en lien avec la crise sanitaire, ont fait l’objet de contrôles ap
 
 - au directeur général des finances publiques, à la directrice du budget, au directeur général du Trésor et à la directrice de l’Agence pour l’informatique financière de l’État, une synthèse des vérifications intermédiaires à laquelle étaient annexés dix rapports comportant cent dix-huit recommandations. L’administration a mis en œuvre ou pris en compte trente-sept d’entre elles au titre de l’exercice, conduisant in fine aux ajustements suivants dans les comptes :
 
-###### Tableau n° 1 : incidence des recommandations de mission intermédiaire
-
 <!-- tableau id=p054-t423 pages=54 -->
-Tableau n° 1 : incidence des recommandations de mission intermédiaire
+- **Titre** : Tableau n° 1 : incidence des recommandations de mission intermédiaire
 
 | En Md€ | Ajustement à la hausse | Ajustement à la baisse | Net |
 | --- | --- | --- | --- |
@@ -1035,12 +984,11 @@ Tableau n° 1 : incidence des recommandations de mission intermédiaire
 | Engagements hors bilan | 0,0 | -1,1 | -1,1 |
 | Reclassements au bilan | N/A | N/A | 0,0 |
 | Compensation de charges et de produits | N/A | N/A | 3,6 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 55 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 III - LE COMPTE-RENDU DES VERIFICATIONS
 
@@ -1062,7 +1010,6 @@ III - LE COMPTE-RENDU DES VERIFICATIONS
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \146. Les vérifications réalisées ont été définies par référence aux assertions d’audit14 relatives aux flux d'opérations, aux soldes des comptes en fin de période 15 ainsi qu'à leur présentation et aux informations fournies dans les états financiers16. Elles ont notamment consisté en des tests portant sur le détail des opérations et des soldes, et des revues analytiques visant à comparer l’évolution des données comptables par rapport au précédent exercice. Elles ont aussi eu pour objet de vérifier la correcte réconciliation des enregistrements en comptabilité avec les données de certaines applications dont sont issues les opérations comptabilisées, notamment celles relatives à la paie et à la gestion des impôts.
 
@@ -1075,7 +1022,6 @@ Ces vérifications ont été complétées par une analyse des données de compta
 [^14]: 14 Réalité, exhaustivité, exactitude, séparation des périodes comptables, classification et existence. 15 Existence, droits et obligations, exhaustivité, évaluation et imputation. 16 Réalité, droits et obligations, exhaustivité, présentation et intelligibilité, exactitude et évaluation.
 
 <!-- p. 57 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 III - LE COMPTE-RENDU DES VERIFICATIONS
 
@@ -1109,7 +1055,6 @@ D’autres sujets à enjeux directement liés aux incidences de la crise sanitai
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - la présentation des incidences de la crise sanitaire dans la note de l’annexe consacrée aux faits caractéristiques de l’exercice.
 
@@ -1126,7 +1071,6 @@ D’autres sujets à enjeux directement liés aux incidences de la crise sanitai
 [^17]: 17 Une observation d’audit permet de porter à la connaissance de l’administration toute incertitude ou anomalie potentielle relevée dans les comptes provisoires. Si elle n’est pas prise en compte, elle peut donner lieu à un constat d’audit dans l’acte de certification.
 
 <!-- p. 59 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 III - LE COMPTE-RENDU DES VERIFICATIONS
 
@@ -1143,7 +1087,6 @@ III - LE COMPTE-RENDU DES VERIFICATIONS
 [^18]: 18 Un avis de règlement est une procédure par laquelle l’État porte au débit ou au crédit d’une entité le montant propre à solder une créance ou une dette qu’il a envers celle-ci (par exemple pour les reversements aux collectivités territoriales au titre des impôts locaux). Ce montant est imputé directement sur le compte de cette entité tenu dans la comptabilité de l’État. Le solde de ces opérations est intégré dans le passif de trésorerie de l’État. 19 Sans incidence sur son montant net.
 
 <!-- p. 61 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
@@ -1153,14 +1096,11 @@ Annexe n° 1 : les comptes de l’exercice 2020 (hors notes annexes) ...........
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : les comptes de l’exercice 2020 (hors notes annexes)
 
-##### Le bilan au 31 décembre 2020 (en M€)
-
 <!-- tableau id=p062-t233 pages=62 -->
-Le bilan au 31 décembre 2020 (en M€)
+- **Titre** : Le bilan au 31 décembre 2020 (en M€)
 
 |  | Note | 31/12/2020 › Brut | 31/12/2020 › Amortissements Dépréciations | 31/12/2020 › Net | 31/12/2019 Retraité Net * | Variation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,7 +1154,6 @@ Le bilan au 31 décembre 2020 (en M€)
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1223,7 +1162,7 @@ ANNEXES
 ##### Le compte de résultat de 2020 (en M€)
 
 <!-- tableau id=p063-t204 pages=63 -->
-Note 2020 2019 retraité* Variation
+- **Titre** : Note 2020 2019 retraité* Variation
 
 | Charges de personnel Achats, variations de stocks et prestations externes NETTES Dotations aux amortissements, aux provisions et aux dépréciations Autres charges de fonctionnement direct FONCTIONNEMENT Total des charges de fonctionnement direct (I) 18 Subventions pour charges de service public Autres charges de fonctionnement indirect Total des charges de fonctionnement indirect (II) 18 Total des charges de fonctionnement (III = I + II) 18 DE Ventes de produits et prestations de service CHARGES Production stockée et immobilisée Reprises sur provisions et sur dépréciations Autres produits de fonctionnement Total des produits de fonctionnement (IV) 18 | 149 645 23 278 56 397 8 930 238 250 31 629 294 31 923 | 147 848 1 797 23 288 -10 57 969 -1 572 7 962 968 237 067 1 183 30 891 739 3 410 -3 117 34 301 -2 378 |
 | --- | --- | --- |
@@ -1244,10 +1183,9 @@ Note 2020 2019 retraité* Variation
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p064-t187 pages=64 -->
-Note 2020 2019 retraité* Variation
+- **Titre** : Note 2020 2019 retraité* Variation
 
 | Impôt sur le revenu Impôt sur les sociétés Taxe intérieure de consommation sur les produits énergétiques Taxe sur la valeur ajoutée Enregistrement, timbre, autres contributions et taxes indirectes Autres produits de nature fiscale et assimilés | 75 478 52 075 14 213 114 487 30 774 18 734 | 76 218 -740 27 321 24 753 18 123 -3 910 125 165 -10 678 31 566 -792 25 866 -7 131 |
 | --- | --- | --- |
@@ -1262,7 +1200,7 @@ Note 2020 2019 retraité* Variation
 *Voir la note 2 sur l'information comparative retraitée
 
 <!-- tableau id=p064-t382 pages=64 -->
-2020 2019 retraité* Variation
+- **Titre** : 2020 2019 retraité* Variation
 
 | Charges de fonctionnement nettes (V) Charges d'intervention nettes (VIII) Charges financières nettes (XI) | 191 665 223 353 41 698 | 194 402 -2 737 162 960 60 393 22 385 19 313 |
 | --- | --- | --- |
@@ -1275,16 +1213,13 @@ Note 2020 2019 retraité* Variation
 *Voir la note 2 sur l'information comparative retraitée
 
 <!-- p. 65 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 65
 
-##### Les engagements hors bilan au 31 décembre 2020 (en M€)
-
 <!-- tableau id=p065-t194 pages=65 -->
-Les engagements hors bilan au 31 décembre 2020 (en M€)
+- **Titre** : Les engagements hors bilan au 31 décembre 2020 (en M€)
 
 | ENGAGEMENTS DONNÉS Note 31/12/2020 31/12/2019 retraité Variation exprimés en M€ * › Engagements pris dans le cadre d'accords bien définis | ENGAGEMENTS DONNÉS Note 31/12/2020 31/12/2019 retraité Variation exprimés en M€ * | ENGAGEMENTS DONNÉS Note 31/12/2020 31/12/2019 retraité Variation exprimés en M€ * › 205 401 114 287 55 216 -2 554 12 626 23 450 431 37 413 10 764 -1 498 1 802 -330 15 000 -900 58 674 5 884 126 314 0 21 069 806 2 105 -354 22 833 -299 70 700 6 022 46 427 -987 25 000 -25 000 6 856 -6 856 22 082 3 932 7 817 2 978 7 653 -2 187 9 913 -1 786 |
 | --- | --- | --- |
@@ -1329,7 +1264,6 @@ Les engagements hors bilan au 31 décembre 2020 (en M€)
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p066-t176 pages=66 -->
 | ENGAGEMENTS RECUS Note 31/12/2020 31/12/2019 retraité Variation exprimés en M€ * |  | ENGAGEMENTS RECUS Note 31/12/2020 31/12/2019 retraité Variation exprimés en M€ * | ENGAGEMENTS RECUS Note 31/12/2020 31/12/2019 retraité Variation exprimés en M€ * |
@@ -1349,7 +1283,6 @@ Les engagements hors bilan au 31 décembre 2020 (en M€)
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1394,7 +1327,7 @@ de l’État
 de l'État
 
 <!-- tableau id=p067-t265 pages=67 -->
-de l’État
+- **Titre** : de l’État
 
 |  |
 | --- |
@@ -1431,7 +1364,7 @@ de la dette sociale
 civils
 
 <!-- tableau id=p067-t577 pages=67 -->
-10 Le parc immobilier Les comptes de trésorerie Les comptes de trésorerie
+- **Titre** : 10 Le parc immobilier Les comptes de trésorerie Les comptes de trésorerie
 
 |  |
 | --- |
@@ -1449,7 +1382,6 @@ publics n° Réserves sur les comptes
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Réserves sur les comptes
 
@@ -1549,7 +1481,7 @@ financières
 de l'État Le patrimoine immobilier Les passifs non financiers
 
 <!-- tableau id=p068-t425 pages=68 -->
-8
+- **Titre** : 8
 
 |  |
 | --- |
@@ -1562,7 +1494,6 @@ de l'État Le patrimoine immobilier Les passifs non financiers
 13
 
 <!-- p. 69 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2020 – avril 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

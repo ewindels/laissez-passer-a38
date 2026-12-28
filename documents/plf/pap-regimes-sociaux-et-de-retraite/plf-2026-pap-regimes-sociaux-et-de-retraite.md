@@ -160,10 +160,8 @@ Enfin, il convient de noter que la plupart de ces régimes disposent également 
 
 ##### OBJECTIF 1 : Optimiser la gestion des régimes
 
-##### Indicateur 1.1 : Coût unitaire d'une primo-liquidation de pensions de retraite
-
 <!-- tableau id=p009-t614 pages=9 -->
-Indicateur 1.1 : Coût unitaire d'une primo-liquidation de pensions de retraite
+- **Titre** : Indicateur 1.1 : Coût unitaire d'une primo-liquidation de pensions de retraite
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -355,7 +353,7 @@ Le décret constitutif de la caisse de retraite de la RATP a prévu l’élabora
 #### 1.1 – Dépenses de gestion pour 100 € de prestations servies
 
 <!-- tableau id=p016-t308 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -375,7 +373,7 @@ Mode de calcul : cet indicateur rapporte l’ensemble des coûts de gestion (fra
 #### 1.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p016-t536 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -396,7 +394,7 @@ Mode de calcul : Cet indicateur rapporte les seuls frais de personnels (coûts d
 #### 1.3 – Taux de récupération des "indus"
 
 <!-- tableau id=p017-t178 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,7 +415,7 @@ Mode de calcul  : Cet indicateur rapporte le nombre d’indus récupérés sur l
 #### 2.1 – Dépenses de gestion pour 100 € de prestations servies
 
 <!-- tableau id=p017-t470 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -441,7 +439,7 @@ Mode de calcul : Cet indicateur rapporte le coût de gestion (a), c’est-à-dir
 #### 2.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p017-t745 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -466,7 +464,7 @@ Depuis 2019, la CRPRATP a fait évoluer sa comptabilité analytique et a commenc
 #### 2.3 – Taux de récupération des "indus"
 
 <!-- tableau id=p018-t338 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -485,10 +483,8 @@ Source des données : Caisse de retraites du personnel de la RATP. Mode de calcu
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p019-t267 pages=19 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -502,10 +498,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 4 122 679 786 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p019-t441 pages=19 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -522,10 +516,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 20 -->
 <!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p020-t209 pages=20 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -539,10 +531,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 4 048 276 235 |  | 4 048 276 235 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p020-t484 pages=20 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -563,10 +553,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p021-t254 pages=21 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -589,20 +577,16 @@ Le programme 198 n’a pas subi d’évolution de maquette.
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p022-t245 pages=22 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 4 132 828 913 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 4 132 828 913 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p022-t360 pages=22 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -614,10 +598,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 4 122 679 786 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p022-t588 pages=22 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -631,10 +613,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (78,2 %)
 
-#### 03 – Régime de retraite du personnel de la SNCF
-
 <!-- tableau id=p023-t208 pages=23 -->
-03 – Régime de retraite du personnel de la SNCF
+- **Titre** : 03 – Régime de retraite du personnel de la SNCF
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -654,7 +634,7 @@ Le régime ferroviaire est, depuis le 1er janvier 2020, fermé en application de
 Enfin, le décret n° 2023-967 du 20 octobre 2023 relatif au régime spécial de retraite du personnel de la société nationale SNCF et ses filiales relevant du I de l’article L. 2101-2 du code des transports duplique les principales mesures de la réforme des retraites portée par la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023. Le décret prévoit ainsi un décalage de 2 ans des âges d’ouverture des droits des assurés du régime spécial.
 
 <!-- tableau id=p023-t646 pages=23 -->
-Caractéristiques du régime ferroviaire : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
+- **Titre** : Caractéristiques du régime ferroviaire : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,7 +657,7 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 - Le montant dû par la CNAV et l’AGIRC-ARRCO au régime ferroviaire au titre de la fermeture du régime et estimé à 204 M€ en 2026.
 
 <!-- tableau id=p024-t283 pages=24 -->
-Les indicateurs de contexte du régime ont connu, entre 2012 et 2023, les évolutions suivantes :
+- **Titre** : Les indicateurs de contexte du régime ont connu, entre 2012 et 2023, les évolutions suivantes :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -685,7 +665,7 @@ Les indicateurs de contexte du régime ont connu, entre 2012 et 2023, les évolu
 <!-- /tableau -->
 
 <!-- tableau id=p024-t361 pages=24 -->
-Données moyennes du flux de nouveaux pensionnés :
+- **Titre** : Données moyennes du flux de nouveaux pensionnés :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -695,7 +675,7 @@ Données moyennes du flux de nouveaux pensionnés :
 <!-- /tableau -->
 
 <!-- tableau id=p024-t488 pages=24 -->
-Les années validées comprennent les bonifications propres au régime de retraite SNCF. Données moyennes de l’ensemble des pensionnés :
+- **Titre** : Les années validées comprennent les bonifications propres au régime de retraite SNCF. Données moyennes de l’ensemble des pensionnés :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -705,7 +685,7 @@ Les années validées comprennent les bonifications propres au régime de retrai
 <!-- /tableau -->
 
 <!-- tableau id=p024-t610 pages=24 -->
-En années.
+- **Titre** : En années.
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -721,10 +701,8 @@ En millions d’euros.
 
 #### ACTION (21,5 %)
 
-#### 04 – Régime de retraite du personnel de la RATP
-
 <!-- tableau id=p025-t167 pages=25 -->
-04 – Régime de retraite du personnel de la RATP
+- **Titre** : 04 – Régime de retraite du personnel de la RATP
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -742,7 +720,7 @@ Les dispositions de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des
 Enfin la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 prévoit notamment la fermeture du régime spécial de retraite de la RATP pour les nouveaux embauchés au cadre permanent de la RATP à partir du 1er septembre 2023. Le décret n° 2023-690 du 28 juillet 2023 relatif au régime spécial de retraite du personnel de la Régie autonome des transports parisiens duplique les dispositions de la loi et prévoit ainsi qu’un décalage de 2 ans des âges d’ouverture des droits des assurés du régime spécial.
 
 <!-- tableau id=p025-t579 pages=25 -->
-Caractéristiques du régime RATP : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
+- **Titre** : Caractéristiques du régime RATP : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -750,7 +728,7 @@ Caractéristiques du régime RATP : L’âge moyen de départ en retraite pour l
 <!-- /tableau -->
 
 <!-- tableau id=p025-t656 pages=25 -->
-La CRP RATP comptait 39 956 cotisants pour près de 46 109 pensionnés (pensions directes et de réversion) en 2023, année pour laquelle le ratio démographique cotisant/retraité s’établissait à 0,85.
+- **Titre** : La CRP RATP comptait 39 956 cotisants pour près de 46 109 pensionnés (pensions directes et de réversion) en 2023, année pour laquelle le ratio démographique cotisant/retraité s’établissait à 0,85.
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -798,10 +776,8 @@ Les ressources du régime se composent des cotisations des salariés affiliés e
 
 #### ACTION (0,3 %)
 
-#### 05 – Autres régimes
-
 <!-- tableau id=p026-t601 pages=26 -->
-05 – Autres régimes
+- **Titre** : 05 – Autres régimes
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -892,7 +868,7 @@ Le troisième indicateur retrace l’efficacité de l’établissement dans le r
 #### 1.1 – Coût unitaire d'une primo liquidation de pension retraite
 
 <!-- tableau id=p032-t698 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -927,7 +903,7 @@ La tendance à la diminution du nombre de primo-liquidations est le facteur dét
 #### 1.2 – Dépenses de gestion pour 100 € de prestations servies
 
 <!-- tableau id=p033-t447 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,7 +950,7 @@ L’Énim fera évoluer prochainement cette méthode de ventilation des coûts �
 #### 1.3 – Taux de recouvrement périmètre COM
 
 <!-- tableau id=p034-t342 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,10 +982,8 @@ Les cibles ont été déterminées sur la base de la moyenne constatée de recou
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t267 pages=35 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1018,11 +992,9 @@ AUTORISATIONS D'ENGAGEMENT
 | Totaux | LFI 2025 | 12 925 888 | 759 219 127 | 772 145 015 | 0 |
 | + | PLF 2026 | 11 394 716 | 790 551 683 | 801 946 399 | 0 |
 <!-- /tableau -->
-
-##### CREDITS DE PAIEMENTS
 
 <!-- tableau id=p035-t398 pages=35 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1032,10 +1004,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 11 394 716 | 790 551 683 | 801 946 399 | 0 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p035-t586 pages=35 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1056,10 +1026,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 36 -->
 <!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p036-t209 pages=36 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1084,10 +1052,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p037-t254 pages=37 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1112,20 +1078,16 @@ Le programme 197 n’a pas subi d’évolution de maquette.
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p038-t245 pages=38 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 772 145 015 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 772 145 015 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p038-t360 pages=38 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1137,10 +1099,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 801 946 399 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p038-t588 pages=38 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1156,10 +1116,8 @@ L’ensemble des crédits du P197 en AE et en CP sont transférés en gestion à
 
 #### ACTION (100,0 %)
 
-#### 01 – Régimes de retraite et de sécurité sociale des marins
-
 <!-- tableau id=p039-t213 pages=39 -->
-01 – Régimes de retraite et de sécurité sociale des marins
+- **Titre** : 01 – Régimes de retraite et de sécurité sociale des marins
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1231,10 +1189,8 @@ Le budget de l’action sanitaire et sociale de l’Énim s’élèvera à 2,15 
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p042-t199 pages=42 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1250,10 +1206,8 @@ Les crédits perçus par l’ÉNIM via le programme 197 d’un montant de 802 M�
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p042-t522 pages=42 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1266,10 +1220,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 <!-- p. 43 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p043-t151 pages=43 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -1315,10 +1267,9 @@ Il convient d’insister sur le rôle de plus en plus important d’information 
 
 Participation de l’opérateur au plan de relance Sans objet
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p045-t219 pages=45 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p045-t219 pages=45 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1348,7 +1299,9 @@ Ces crédits correspondent aux financements permettant d’équilibrer la branch
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p046-t172 pages=46 unite="(en ETPT)" -->
+<!-- tableau id=p046-t172 pages=46 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 293 | 290 |
@@ -1417,7 +1370,7 @@ Les prévisions de dépenses pour 2025 reposent sur une absence de revalorisatio
 #### 1.1 – Coût unitaire d'une primo liquidation de pensions (tous droits)
 
 <!-- tableau id=p049-t327 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1444,7 +1397,7 @@ Des travaux sont en cours pour le régime de retraite des mines sur le déploiem
 #### 1.2 – Dépenses de gestion pour 100€ de prestations servies (caisse des mines)
 
 <!-- tableau id=p049-t664 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1471,7 +1424,7 @@ Des travaux sont en cours pour le régime de retraite des mines sur le déploiem
 #### 1.3 – Dépenses de gestion pour 100€ de prestations servies (régime SEITA)
 
 <!-- tableau id=p050-t300 pages=50 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,7 +1448,7 @@ Les cibles sont définies sur la base de la convention avec le gestionnaire de l
 #### 1.4 – Dépenses de gestion pour 100€ de prestations servies (CROPERA)
 
 <!-- tableau id=p050-t607 pages=50 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1522,7 +1475,7 @@ L’indicateur 1.4 permet de comparer le coût de la gestion rapporté à 100 eu
 #### 1.5 – Dépenses de gestion pour 100€ de prestations servies (CRCF)
 
 <!-- tableau id=p051-t255 pages=51 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1559,7 +1512,7 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 #### 2.1 – Taux de récupération des indus et trop versés
 
 <!-- tableau id=p052-t191 pages=52 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1590,10 +1543,8 @@ Les cibles sont définies sur la base de la COG / convention des caisses.
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p053-t267 pages=53 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1615,10 +1566,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 4 772 091 | 1 054 619 038 | 1 059 391 129 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p053-t528 pages=53 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1643,10 +1592,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 54 -->
 <!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p054-t209 pages=54 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1664,10 +1611,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 974 381 063 |  | 974 381 063 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p054-t522 pages=54 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1692,10 +1637,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p055-t254 pages=55 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1722,20 +1665,16 @@ Le programme 195 n’a pas subi d’évolution de maquette.
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p056-t245 pages=56 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 1 086 795 256 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 1 086 795 256 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p056-t360 pages=56 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1747,10 +1686,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 1 059 391 129 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p056-t588 pages=56 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1764,10 +1701,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (78,4 %)
 
-#### 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
-
 <!-- tableau id=p057-t222 pages=57 -->
-01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
+- **Titre** : 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1793,10 +1728,8 @@ En 2024, l’âge moyen des bénéficiaires (hors droits dérivés enfants) d’
 
 #### ACTION (12,1 %)
 
-#### 02 – Régime de retraite de la SEITA
-
 <!-- tableau id=p058-t167 pages=58 -->
-02 – Régime de retraite de la SEITA
+- **Titre** : 02 – Régime de retraite de la SEITA
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1817,10 +1750,8 @@ La valeur du « besoin de financement cumulé et actualisé » à l’horizon 21
 
 #### ACTION (0,1 %)
 
-#### 04 – Caisse des retraites des régies ferroviaires d'outre-mer
-
 <!-- tableau id=p058-t633 pages=58 -->
-04 – Caisse des retraites des régies ferroviaires d'outre-mer
+- **Titre** : 04 – Caisse des retraites des régies ferroviaires d'outre-mer
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1840,10 +1771,8 @@ Les bénéficiaires sont les agents permanents ayant appartenu au statut du pers
 
 #### ACTION (0,5 %)
 
-#### 05 – Caisse de retraites du personnel de la Comédie Française
-
 <!-- tableau id=p059-t262 pages=59 -->
-05 – Caisse de retraites du personnel de la Comédie Française
+- **Titre** : 05 – Caisse de retraites du personnel de la Comédie Française
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1872,10 +1801,8 @@ Le régime est financé par trois types de recettes :
 
 #### ACTION (2,3 %)
 
-#### 06 – Caisse de retraites des personnels de l'Opéra national de Paris
-
 <!-- tableau id=p060-t167 pages=60 -->
-06 – Caisse de retraites des personnels de l'Opéra national de Paris
+- **Titre** : 06 – Caisse de retraites des personnels de l'Opéra national de Paris
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1905,10 +1832,8 @@ Le régime est financé par trois types de recettes :
 
 #### ACTION (0,0 %)
 
-#### 07 – Versements liés à la liquidation de l'ORTF
-
 <!-- tableau id=p061-t167 pages=61 -->
-07 – Versements liés à la liquidation de l'ORTF
+- **Titre** : 07 – Versements liés à la liquidation de l'ORTF
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1929,10 +1854,8 @@ A ce titre, un certain nombre d’avantages de pension est toujours versé à d�
 
 #### ACTION (6,7 %)
 
-#### 08 – Régime d’allocations viagères des gérants de débit de tabac
-
 <!-- tableau id=p061-t555 pages=61 -->
-08 – Régime d’allocations viagères des gérants de débit de tabac
+- **Titre** : 08 – Régime d’allocations viagères des gérants de débit de tabac
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

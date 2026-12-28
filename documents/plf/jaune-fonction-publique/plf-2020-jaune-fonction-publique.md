@@ -49,7 +49,6 @@ errata: []
 
 <!-- p. 7 -->
 <!-- entete-page: VUES D'ENSEMBLE -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 69 -->
 
 #### L’emploi public 1
 
@@ -59,13 +58,11 @@ errata: []
 
 <!-- p. 9 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 71 -->
 
 # 1 L’emploi public
 
 <!-- p. 11 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 73 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -109,7 +106,6 @@ Les femmes, déjà majoritaires dans la fonction publique (62 % des agents de la
 
 <!-- p. 12 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 74 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -149,7 +145,6 @@ Dans une approche économique alternative, généralement utilisée pour les com
 
 <!-- p. 13 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 75 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -159,10 +154,8 @@ Fin 2017, en France métropolitaine et dans les départements d’outre-mer (hor
 
 La FPE emploie 2,45 millions d’agents soit 44,3 % de l’effectif total (Figure V 1-2). Elle est constituée des ministères, des établissements publics administratifs (EPA) nationaux et des établissements publics locaux d’enseignement (EPLE) 2. La FPT, composée des collectivités territoriales et des EPA locaux, compte quant à elle 1,90  million d’agents (34,4 % de l’ensemble des agents publics). Enfin, 1,17 million d’agents travaillent au sein des hôpitaux et établissements médico-sociaux de la fonction publique hospitalière (FPH).
 
-###### Figure V 1-2 : Effectifs physiques en équivalent temps plein (ETP) et en équivalent temps plein annualisé (EQTP) dans la fonction publique en 2017
-
 <!-- tableau id=p013-t423 pages=13 -->
-Figure V 1-2 : Effectifs physiques en équivalent temps plein (ETP) et en équivalent temps plein annualisé (EQTP) dans la fonction publique en 2017
+- **Titre** : Figure V 1-2 : Effectifs physiques en équivalent temps plein (ETP) et en équivalent temps plein annualisé (EQTP) dans la fonction publique en 2017
 
 |  | Effectifs physiques au 31 décembre 2017 (1) › Ensemble | Effectifs physiques au 31 décembre 2017 (1) › dont à temps partiel (en %) | ETP au 31 décembre 2017 (1) | EQTP annualisé en 2017 (2) |
 | --- | --- | --- | --- | --- |
@@ -170,9 +163,9 @@ Figure V 1-2 : Effectifs physiques en équivalent temps plein (ETP) et en équiv
 | Fonction publique territoriale | 1 902 237 | 26,3 | 1 724 479 | 1 770 940 |
 | Fonction publique hospitalière | 1 173 416 | 23,2 | 1 087 163 | 1 094 672 |
 | Ensemble de la fonction publique | 5 525 902 | 20,6 | 5 141 877 | 5 202 128 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+<!-- /tableau -->
 
 (1) Champ : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
 
@@ -184,7 +177,6 @@ Un cinquième des agents ne travaillent pas à temps complet, fin 2017. Ils trav
 
 <!-- p. 14 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 76 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -250,7 +242,6 @@ Encadré 1 : les premières estimations d’emploi pour 2018 D’après l’esti
 
 <!-- p. 15 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 77 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -290,20 +281,17 @@ Données corrigées des variations saisonnières en fin de trimestre ; niveaux d
 
 La fonction publique compte 71 800  bénéficiaires de contrats aidés à la fin du quatrième trimestre 2018. Ce nombre baisse de 2,6 % (soit 1 900 contrats en moins) dans l’ensemble de la fonction publique par rapport au trimestre précédent. Ainsi en 2018, le nombre de contrats aidés diminue de 57 000, soit une baisse importante de 44 %. Ce phénomène touche chacun des trois versants de la fonction publique : la baisse relative la plus importante est enregistrée dans la FPH (-53,2 %), elle est de de 44,1 % dans la FPE et de 42,3 % dans la FPT.
 
-###### Figure V 1.E1-2 : Nombre de contrats aidés par employeur et par nature de contrat dans chacun des versants de la fonction publique
-
 <!-- tableau id=p015-t591 pages=15 -->
-Figure V 1.E1-2 : Nombre de contrats aidés par employeur et par nature de contrat dans chacun des versants de la fonction publique
+- **Titre** : Figure V 1.E1-2 : Nombre de contrats aidés par employeur et par nature de contrat dans chacun des versants de la fonction publique
 
 | Fonction publique de l’État dont EPLE › Fonction publique territoriale dont Secteur Communal (1) | Effectifs au quatrième trimestre 2018 › CUI-CAE Emploi d’avenir Total › 31 302 73 31 375 30 198 15 30 213 › 27 412 6 786 34 198 24 261 6 041 30 302 | Évolution par rapport au même trimestre de l’année précédente › -44,1 -41,8 › -42,3 -42,8 |
 | --- | --- | --- |
 | Fonction publique hospitalière | 5 011 1 239 6 250 | -53,2 |
 | Ensemble de la fonction publique | 63 725 8 098 71 823 | -44,2 |
+
+- **Source** : ASP, Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, situé en métropole et DOM (Hors Mayotte). Hors COM et étranger.
 <!-- /tableau -->
-
-Sources : ASP, Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, situé en métropole et DOM (Hors Mayotte). Hors COM et étranger.
 
 Type de données : Trimestrielles, Bénéficiaires au 31 décembre 2018.
 
@@ -311,7 +299,6 @@ Type de données : Trimestrielles, Bénéficiaires au 31 décembre 2018.
 
 <!-- p. 16 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 78 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -357,7 +344,6 @@ De 2004 à 2014, le nombre d’agents dans la FPE a diminué chaque année en li
 
 <!-- p. 17 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 79 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -373,14 +359,11 @@ Les effectifs du ministère de l’Intérieur et de l’Outre-mer augmentent de 
 
 <!-- p. 18 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 80 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
-###### Figure V 1-4 : Évolution des effectifs physiques de la fonction publique de l’État
-
 <!-- tableau id=p018-t206 pages=18 -->
-Figure V 1-4 : Évolution des effectifs physiques de la fonction publique de l’État
+- **Titre** : Figure V 1-4 : Évolution des effectifs physiques de la fonction publique de l’État
 
 |  | Au 31 décembre 2017 › Effectifs | Au 31 décembre 2017 › Structure (en %) | Évolution par rapport à 2016 › Effectifs (en %) | Évolution par rapport à 2016 › Structure (en point de %) | Évolution moyenne annuelle entre 2007 et 2017 › Effectifs (en %) | Évolution moyenne annuelle entre 2007 et 2017 › Structure (en point de %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -411,13 +394,11 @@ Figure V 1-4 : Évolution des effectifs physiques de la fonction publique de l�
 | › Ministères sociaux | 99 493 | 4,1 | 0,2 | -0,0 | 1,9 | \+ 0,1 |
 | dont ministère | 19 483 | 0,8 | -3,2 | -0,0 | -5,7 | -0,1 |
 | dont EPA | 80 010 | 3,3 | 1,0 | 0,0 | 5,3 | 0,1 |
+
+- **Source** : FGE, Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
+- **Lecture** : Au 31 décembre 2017, on compte 51 297 agents au ministère de l’Écologie, Développement durable, Énergie et Logement, soit 2,1 % des effectifs de la FPE à cette date. Cet effectif est en baisse de 2,3 % par rapport au 31 décembre 2016 (-7,0 % de baisse moyenne par an depuis 2007) et la part des agents de la FPE en poste au ministère de l’Écologie, Développement durable, Énergie et Logement a baissé de 0,1 point de pourcentage en un an (-0,2 point de pourcentage en moyenne annuelle depuis 2007).
 <!-- /tableau -->
-
-Sources : FGE, Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
-
-Lecture : Au 31  décembre 2017, on compte 51 297  agents au ministère de l’Écologie, Développement durable, Énergie et Logement, soit 2,1 % des effectifs de la FPE à cette date. Cet effectif est en baisse de 2,3 % par rapport au 31 décembre 2016 (-7,0 % de baisse moyenne par an depuis 2007) et la part des agents de la FPE en poste au ministère de l’Écologie, Développement durable, Énergie et Logement a baissé de 0,1 point de pourcentage en un an (-0,2 point de pourcentage en moyenne annuelle depuis 2007).
 
 Enfin, le ministère de la Justice connaît une nouvelle augmentation significative de ses effectifs, après une forte hausse en 2016. Conformément aux lois de finances initiales, les effectifs augmentent essentiellement du fait de créations de postes. Les deux principales missions du ministère bénéficient d’une augmentation de leurs effectifs : +600 postes dans l’administration pénitentiaire et +800 postes pour la justice judiciaire.
 
@@ -425,7 +406,6 @@ En dehors de ces trois ministères, le nombre d’agents de l’État diminue de
 
 <!-- p. 19 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 81 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -443,14 +423,11 @@ La hausse de l’emploi dans les établissements intercommunaux est notamment li
 
 <!-- p. 20 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 82 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
-###### Figure V 1– 5 : Évolution des effectifs de la fonction publique territoriale
-
 <!-- tableau id=p020-t206 pages=20 -->
-Figure V 1– 5 : Évolution des effectifs de la fonction publique territoriale
+- **Titre** : Figure V 1– 5 : Évolution des effectifs de la fonction publique territoriale
 
 |  | Au 31 décembre 2017 › Effectifs | Au 31 décembre 2017 › Structure (en point de %) | Évolution par rapport à 2016 › Effectifs (en %) | Évolution par rapport à 2016 › Structure (en point de %) | Évolution moyenne annuelle entre 2007 et 2017 › Effectifs (en %) | Évolution moyenne annuelle entre 2007 et 2017 › Structure (en point de %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -465,11 +442,10 @@ Figure V 1– 5 : Évolution des effectifs de la fonction publique territoriale
 | Ensemble des EPA locaux | 520 861 | 27,4 | 3,4 | 0,7 | 2,7 | 0,4 |
 | Total FPT | 1 902 237 | 100,0 | 0,9 |  | 1,1 | 0,0 |
 | dont secteur communal (1) | 1 463 490 | 76,9 | 1,0 | 0,1 | 0,8 | -0,2 |
+
+- **Source** : Colter, Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Sources : Colter, Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
 
 (1) Le secteur communal comprend les communes, les établissements communaux et intercommunaux et d’autres EPA locaux tels que les OPHLM, les caisses de crédit municipal, les régies, etc.
 
@@ -483,14 +459,11 @@ Comme les années précédentes, l’emploi augmente moins dans les hôpitaux pu
 
 <!-- p. 21 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 83 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
-###### Figure V 1-6 : Évolution des effectifs de la fonction publique hospitalière
-
 <!-- tableau id=p021-t206 pages=21 -->
-Figure V 1-6 : Évolution des effectifs de la fonction publique hospitalière
+- **Titre** : Figure V 1-6 : Évolution des effectifs de la fonction publique hospitalière
 
 |  | Au 31 décembre 2017 › Effectifs | Au 31 décembre 2017 › Structure (en %) | Évolution par rapport à 2016 (en %) › Effectifs (en %) | Évolution par rapport à 2016 (en %) › Structure (en point de %) | Évolution en moyenne annuelle entre 2007 et 2017 › Effectifs (en %) | Évolution en moyenne annuelle entre 2007 et 2017 › Structure (en point de %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -500,11 +473,10 @@ Figure V 1-6 : Évolution des effectifs de la fonction publique hospitalière
 | Établissement d’hébergement pour personnes âgées | 102 727 | 8,8 | 3,1 | 0,2 | 4,3 | 0,2 |
 | Autres établissements médico-sociaux | 41 540 | 3,5 | 2,4 | 0,1 | 2,2 | 0,0 |
 | Total fonction publique hospitalière | 1 173 416 | 100,0 | 0,7 |  | 0,9 |  |
+
+- **Source** : Enquête SAE, Drees ; DADS, Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Sources : Enquête SAE, Drees ; DADS, Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
 
 * Certains employeurs hospitaliers effectuent des déclarations annuelles de données sociales groupées pour l’ensemble de leurs établissements alors que ces derniers relèvent d’autres activités (notamment Ehpad) conduisant à des écarts avec l’enquête SAE.
 
@@ -522,7 +494,6 @@ Comme en 2016, le nombre de contractuels augmente fortement en 2017. Le poids de
 
 <!-- p. 22 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 84 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -538,21 +509,17 @@ En 2017, la répartition des contractuels par type de contrat est similaire à c
 
 Par versant, la FPE emploie davantage de CDI (56%) et la durée des CDD y est supérieure à celle dans les autres versants : 59 % ont un contrat d’une durée inférieure à un an et 14 % un contrat de plus de trois ans, contre seulement 7 % dans la FPT et 5 % dans la FPH.
 
-###### Figure V 1.E3-1 : Répartition des contractuels par type de contrat et durée en 2017
-
 <!-- tableau id=p022-t441 pages=22 -->
-Figure V 1.E3-1 : Répartition des contractuels par type de contrat et durée en 2017
+- **Titre** : Figure V 1.E3-1 : Répartition des contractuels par type de contrat et durée en 2017
 
 | En % Fonction publique de l’État Fonction publique territoriale Fonction publique hospitalière | Répartition CDI / CDD CDI CDD 55,9 44,1 34,2 65,8 48,2 51,8 | Répartition des CDD par durée CDD < 1 an CDD 1 à 3 ans CDD > 3 ans 58,7 27,1 14,2 71,3 21,7 7,0 85,3 9,8 5,0 | Répartition des CDD par durée CDD < 1 an CDD 1 à 3 ans CDD > 3 ans 58,7 27,1 14,2 71,3 21,7 7,0 85,3 9,8 5,0 | Répartition des CDD par durée CDD < 1 an CDD 1 à 3 ans CDD > 3 ans 58,7 27,1 14,2 71,3 21,7 7,0 85,3 9,8 5,0 |
 | --- | --- | --- | --- | --- |
 | Ensemble de la fonction publique | 46,5 53,5 | 69,5 | 21,3 | 9,2 |
+
+- **Source** : Insee, Enquêtes Emploi. Traitement DGAFP – Dessi.
+- **Champ** : France, agents de la fonction publique. Hors bénéficiaires de contrats aidés
+- **Lecture** : Parmi les contractuels de la fonction publique, 53,5 % sont en CDD en 2017.
 <!-- /tableau -->
-
-Source : Insee, Enquêtes Emploi. Traitement DGAFP – Dessi.
-
-Champ : France, agents de la fonction publique. Hors bénéficiaires de contrats aidés
-
-Lecture : Parmi les contractuels de la fonction publique, 53,5 % sont en CDD en 2017.
 
 En 2017, conformément à la tendance observée depuis 2013, la part des CDD augmente dans la FPT (+0,4 point) et recule dans la FPE (-0,9 point) et dans la FPH (-0,8 point). La part des CDD de plus de 3 ans augmente dans la FPT et la FPH mais y demeure à un niveau nettement inférieur à celle de la FPE.
 
@@ -566,14 +533,11 @@ Les mêmes types d’écarts sont observés dans le privé où 11 % des salarié
 
 <!-- p. 23 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 85 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
-###### Figure V 1-7 : Évolution des effectifs par statut dans la fonction publique
-
 <!-- tableau id=p023-t206 pages=23 -->
-Figure V 1-7 : Évolution des effectifs par statut dans la fonction publique
+- **Titre** : Figure V 1-7 : Évolution des effectifs par statut dans la fonction publique
 
 |  | Au 31 décembre 2017 | Évolution par rapport à 2016 | Évolution annuelle moyenne entre 2007 et 2017 |
 | --- | --- | --- | --- |
@@ -582,11 +546,10 @@ Figure V 1-7 : Évolution des effectifs par statut dans la fonction publique
 | ›› FPT Fonctionnaires (2) Contractuels Autres catégories et statuts (1) Total | 1 467 766 77,2 376 131 19,8 58 340 3,1 1 902 237 100,0 | -0,1 -0,7 5,4 0,9 -2,4 -0,1 0,9 | 1,3 0,1 0,9 -0,0 -1,1 -0,1 1,1 |
 | ››› FPH Fonctionnaires Contractuels Autres catégories et statuts (1) Total | 826 502 70,4 225 120 19,2 121 794 10,4 1 173 416 100,0 | -0,8 -1,0 5,9 0,9 1,6 0,1 0,7 | 0,1 -0,6 4,0 0,5 1,4 0,0 0,9 |
 | ››› Ensemble de la fonction publique Fonctionnaires (2) Contractuels Militaires Autres catégories et statuts (1) Total | 3 840 953 69,5 1 017 493 18,4 309 142 5,6 358 314 6,5 5 525 902 100,0 | -0,2 -0,7 5,0 0,7 0,5 -0,0 0,1 -0,0 0,8 | 0,0 -0,2 2,2 0,3 -1,1 -0,1 -0,3 -0,0 0,3 |
+
+- **Source** : FGE, Colter, DADS, Siasp, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Sources : FGE, Colter, DADS, Siasp, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
 
 (1) La catégorie « autres catégories et statuts » recouvre principalement des enseignants et documentalistes des établissements privés sous contrat et des ouvriers d’État dans la FPE, des assistants maternels et familiaux dans la FPT, des médecins dans la FPH et des apprentis dans les trois versants.
 
@@ -598,7 +561,6 @@ Enfin le nombre d’agents relevant des « autres catégories et statuts » est 
 
 <!-- p. 24 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 86 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -610,10 +572,8 @@ En 2018, 72 % des nouveaux apprentis de la FPE sont embauchés par les ministèr
 
 La part des femmes parmi les nouveaux apprentis reste stable en 2018 (51 % depuis 2016, après 47 % en 2015). Si elle recule dans la FPE (54 % après 56 % en 2017), elle est en hausse dans les deux autres versants : 48 % après 46 % dans la FPT et 61 % après 59 % dans la FPH 2.
 
-###### Figure V 1.E4-1 : Les entrées en contrat d’apprentissage dans la fonction publique par versant et catégorie d’employeur
-
 <!-- tableau id=p024-t430 pages=24 -->
-Figure V 1.E4-1 : Les entrées en contrat d’apprentissage dans la fonction publique par versant et catégorie d’employeur
+- **Titre** : Figure V 1.E4-1 : Les entrées en contrat d’apprentissage dans la fonction publique par versant et catégorie d’employeur
 
 |  | 2015 | 2016 | 2017 (1) | 2018 (2) › Effectifs | 2018 (2) › Part (en %) | Évolution 2018/2017 (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -654,7 +614,6 @@ Lecture : Parmi les nouveaux apprentis embauchés par la FPE en 2018, 28,0 % l�
 
 <!-- p. 25 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 87 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -670,14 +629,11 @@ Enfin, dans la FPH, près d’un agent sur deux appartient à la catégorie C. 
 
 <!-- p. 26 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 88 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
-###### Figure V 1-8 : Répartition par catégorie hiérarchique (*) des effectifs des trois versants de la fonction publique en 2017
-
 <!-- tableau id=p026-t219 pages=26 -->
-Figure V 1-8 : Répartition par catégorie hiérarchique (*) des effectifs des trois versants de la fonction publique en 2017
+- **Titre** : Figure V 1-8 : Répartition par catégorie hiérarchique (*) des effectifs des trois versants de la fonction publique en 2017
 
 |  | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- |
@@ -686,11 +642,10 @@ Figure V 1-8 : Répartition par catégorie hiérarchique (*) des effectifs des t
 | ›› Fonction publique territoriale | 8,7 9,6 | 13,8 14,7 | 77,6 75,7 |
 | ›› Fonction publique hospitalière | 16,4 34,3 | 35,5 17,7 | 48,1 48,0 |
 | Total dont civils hors enseignants | 29,5 35,4 15,7 22,0 | 24,2 19,3 26,6 21,3 | 46,3 45,3 57,7 56,6 |
+
+- **Source** : FGE, Colter, DADS, Siasp, Insee ; enquête SAE. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Sources : FGE, Colter, DADS, Siasp, Insee ; enquête SAE. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Enseignants : professeurs de l’enseignement supérieur, professeurs agrégés, certifiés et assimilés, enseignants en coopération, professeurs des collèges et maîtres auxiliaires, instituteurs et assimilés, élèves enseignants. Hors chercheurs.
 
@@ -704,16 +659,13 @@ Fin 2017, on compte 77,3 agents publics, hors contrats aidés, en équivalent t
 
 <!-- p. 27 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 89 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
 taux d’administration civil en France métropolitaine a augmenté de 2,1 points. Sur cette période, ce taux a diminué de 3,7 points en Île-de-France et augmenté de 2,3 en province.
 
-###### Figure V 1-9 : Taux d’administration (en ETP) dans l’ensemble de la fonction publique au 31 décembre 2017 en France
-
 <!-- tableau id=p027-t255 pages=27 -->
-Figure V 1-9 : Taux d’administration (en ETP) dans l’ensemble de la fonction publique au 31 décembre 2017 en France
+- **Titre** : Figure V 1-9 : Taux d’administration (en ETP) dans l’ensemble de la fonction publique au 31 décembre 2017 en France
 
 | Fonction publique Fonction publique Fonction publique de l’État, agents civils territoriale hospitalière | Ensemble de la fonction publique |
 | --- | --- |
@@ -728,11 +680,10 @@ Figure V 1-9 : Taux d’administration (en ETP) dans l’ensemble de la fonction
 | Guyane 42,3 27,5 11,7 | 81,6 |
 | La Réunion 33,0 35,4 11,4 | 79,8 |
 | France entière 30,4 25,9 16,3 | 72,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, civils, situés en métropole + DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, civils, situés en métropole + DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 Taux d’administration : nombre d’agents civils de la fonction publique (converti en équivalent temps plein) pour 1 000 habitants.
 
@@ -740,7 +691,6 @@ En France métropolitaine, le nombre d’agents civils augmente dans toutes les 
 
 <!-- p. 28 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 90 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -790,7 +740,6 @@ Champ : Emplois principaux, civils, situés en métropole + DOM (hors Mayotte), 
 
 <!-- p. 29 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 91 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -800,17 +749,15 @@ Encadré 5 : Étude de France Stratégie sur la localisation de l’emploi publi
 
 Sur les 5,8 millions d’emplois publics au sens large retenus dans cette étude2, la répartition des 3,3 millions d’emplois de services locaux de l’État (enseignement pré-bac, sécurité) et des collectivités territoriales (emploi hors sièges), ainsi que des 1,1 million d’emplois hospitaliers3 fait apparaître un taux d’administration relativement homogène sur le territoire, sans écarts significatifs entre zones rurales, zones urbaines et grandes métropoles (Figure V 1.E5-1). Cependant, rapporté aux enfants de moins de 16 ans, le taux d’administration en éducation est décroissant avec la taille de l’agglomération. À caractéristiques comparables, le taux d’administration en services locaux de l’État (en éducation notamment) et en emploi hospitalier est plus faible dans les zones dynamiques démographiquement, ce qui révèle un effet d’inertie. Le taux d’administration du bloc communal dépend positivement du potentiel financier, de la capacité en hébergement touristique, de la taille de l’agglomération principale, et est plus élevé en Île-de-France et dans les trois régions du Sud.
 
-###### Figure V 1.E5-1 : Taux d’emploi public et part de l’emploi public dans l’emploi total selon la catégorie de zone d’emploi
-
 <!-- tableau id=p029-t422 pages=29 -->
-Figure V 1.E5-1 : Taux d’emploi public et part de l’emploi public dans l’emploi total selon la catégorie de zone d’emploi
+- **Titre** : Figure V 1.E5-1 : Taux d’emploi public et part de l’emploi public dans l’emploi total selon la catégorie de zone d’emploi
 
 | Catégorie de zone d’emploi › Île-de-France* dont Paris › Grandes Métropoles Unités urbaines ≥ 100 000 hab. Unités urbaines de 50 à 100 000 hab. Unités urbaines de 20 à 50 000 hab. Unités urbaines < 20 000 hab. | Grandes Métropoles Unités urbaines ≥ 100 000 hab. Unités urbaines de 50 à 100 000 hab. Unités urbaines de 20 à 50 000 hab. Unités urbaines < 20 000 hab. | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 9,9 11,9 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 9,9 11,9 › 9,8 8,5 8 7,7 7 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 2,9 4,1 › 2,8 1,8 1,4 0,9 0,5 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 5,5 5,9 › 5,1 5,1 4,9 4,9 4,7 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers › 1,6 1,9 › 1,9 1,7 1,7 1,9 1,8 | Emplois publics pour 100 habitants Services Services Services Total non locaux locaux hospitaliers | 23,5 % 21,9 % › 25,3 % 27,5 % 26,0 % 26,2 % 23,7 % | Total › 23,5 % 21,9 % › 25,3 % 27,5 % 26,0 % 26,2 % 23,7 % | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers › 6,1 % 7,6 % › 7,1 % 5,3 % 4,4 % 2,9 % 1,7 % | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers › 13,6 % 10,9 % › 13,3 % 17,0 % 16,1 % 17,0 % 15,8 % | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers | Part dans l’emploi total Services Services Services non locaux locaux hospitaliers › 3,7 % 3,5 % › 4,8 % 5,2 % 5,4 % 6,3 % 6,1 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyenne France |  |  | 8,8 |  | 2 |  | 5,1 |  | 1,7 |  | 25,0 % |  |  | 5,7 % | 14,6 % |  | 4,7 % |
-<!-- /tableau -->
 
-Source : Données France Stratégie à partir des données Acoss** et Insee (Siasp, Estel, recensement) pour l’année 2015.
+- **Source** : Données France Stratégie à partir des données Acoss** et Insee (Siasp, Estel, recensement) pour l’année 2015.
+<!-- /tableau -->
 
 * Ensemble de 20 zones d’emploi comprenant les 19 zones d’emploi situées en Île-de-France plus la zone inter-régionale de Roissy-Sud Picardie.
 
@@ -824,7 +771,6 @@ Dans un maillage plus fin que la région, on constate une plus grande hétérog�
 
 <!-- p. 30 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 92 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -908,7 +854,6 @@ Lecture : On compte 9,9 emplois publics pour 100 habitants en Île-de-France, do
 
 <!-- p. 31 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 93 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -922,7 +867,6 @@ Les femmes sont majoritaires dans les trois catégories hiérarchiques. C’est 
 
 <!-- p. 32 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 94 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -964,7 +908,6 @@ Entre fin 2010 et 2017, l’âge moyen des agents de la fonction publique s’es
 
 <!-- p. 33 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 95 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -1015,7 +958,6 @@ Dans la FPE, l’âge moyen est de 42,5 ans mais, hors militaires, il atteint 4
 
 <!-- p. 34 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 96 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -1025,10 +967,8 @@ Enfin, dans la FPH, la moyenne d’âge des agents est de 41,9  ans (soit une h
 
 Tous versants confondus, l’âge moyen varie de 34  ans pour les militaires, qui bénéficient de conditions leur permettant de partir en retraite plus tôt, à 45,5 ans pour les fonctionnaires. Les contractuels et les autres catégories et statuts sont âgés en moyenne de 38,1 ans et de 43,6 ans. L’âge des contractuels est plus faible car il s’agit d’une population au turn-over élevé. Néanmoins la part des 50 ans et plus (21,3 % en 2017) continue de progresser d’une année à l’autre (+2,4 points entre 2010 et 2017). Enfin, parmi les « agents des autres catégories et statuts », les ouvriers d’État dans la FPE forment la population la plus âgées. Fin 2017, la part des 50 ans et plus parmi eux plus représente 60,5 % (en hausse de 13 points depuis 2010).
 
-###### Figure V 1-13 : Répartition des effectifs de la fonction publique par catégorie hiérarchique, par sexe et tranche d’âge
-
 <!-- tableau id=p034-t422 pages=34 -->
-Figure V 1-13 : Répartition des effectifs de la fonction publique par catégorie hiérarchique, par sexe et tranche d’âge
+- **Titre** : Figure V 1-13 : Répartition des effectifs de la fonction publique par catégorie hiérarchique, par sexe et tranche d’âge
 
 |  | Situation au 31 décembre 2017 | Situation au 31 décembre 2017 | Évolution entre les 31 décembre 2016 et 2017 | Évolution entre les 31 décembre 2016 et 2017 |
 | --- | --- | --- | --- | --- |
@@ -1038,11 +978,10 @@ Figure V 1-13 : Répartition des effectifs de la fonction publique par catégori
 | ››› Catégorie B | 55,3 44,7 | 14,3 30,9 | -0,3 0,3 | 0,1 0,2 |
 | ›››› Catégorie C | 63,4 36,6 | 14,7 37,2 | 0,2 -0,2 | 0,2 0,5 |
 | ›››› Toutes catégories | 62,3 37,7 | 14,3 33,8 | 0,2 -0,2 | 0,1 0,4 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 En 2017, comme en 2016, la part des 50  ans et plus a augmenté dans toutes les catégories hiérarchiques tandis que celle des moins de 30 ans est stable dans les catégories A et B et augmente dans la catégorie C (+0,2 point) (Figure V 1-13). Cette augmentation de la part des jeunes dans ces catégories s’expliquent par le passage en contractuels d’emplois aidés. Dans la FPT et la FPE, la catégorie A se caractérise par l’âge moyen le plus élevé (respectivement 46,5 ans et 43,7 ans). À l’inverse, dans la FPH, la catégorie A constitue la population la plus jeune (39,6 ans) notamment en lien avec la présence d’internes.
 
@@ -1050,7 +989,6 @@ Les agents relevant de la catégorie A+ sont en moyenne âgés de 48,8 ans soit
 
 <!-- p. 35 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 97 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -1068,7 +1006,6 @@ Enfin, dans la FPH, l’augmentation du nombre d’entrants provient de la hauss
 
 <!-- p. 36 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 98 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -1082,14 +1019,11 @@ Enfin, les femmes sont majoritaires dans les effectifs des entrants ou des sorta
 
 <!-- p. 37 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 99 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
-###### Figure V 1-14 : Nombre d’entrants et de sortants et taux d’entrée et de sortie, par versant, sexe et statut en 2017
-
 <!-- tableau id=p037-t219 pages=37 -->
-Figure V 1-14 : Nombre d’entrants et de sortants et taux d’entrée et de sortie, par versant, sexe et statut en 2017
+- **Titre** : Figure V 1-14 : Nombre d’entrants et de sortants et taux d’entrée et de sortie, par versant, sexe et statut en 2017
 
 |  | Entrées | Sorties |
 | --- | --- | --- |
@@ -1097,17 +1031,14 @@ Figure V 1-14 : Nombre d’entrants et de sortants et taux d’entrée et de sor
 | › Femmes Ensemble Hommes de la fonction publique Ensemble | 301,3 10,1 8,8 0,7 167,6 5,1 8,1 0,4 468,9 8,3 8,5 0,6 | 261,6 4,0 7,7 0,2 165,0 6,3 8,0 0,5 426,5 4,9 7,8 0,3 |
 | ›› Femmes Fonction publique de l’État Hommes Ensemble Femmes Fonction publique Hommes territoriale Ensemble Femmes Fonction publique Hommes hospitalière Ensemble | 113,6 4,6 8,4 0,2 86,9 -1,0 8,1 -0,1 200,5 2,1 8,3 0,1 109,8 18,2 9,5 1,4 58,5 16,1 8,0 1,1 168,3 17,4 8,9 1,3 77,8 8,1 8,6 0,6 22,3 4,2 8,6 0,4 100,1 7,2 8,6 0,5 | 94,8 9,1 7,0 0,5 88,2 9,9 8,2 0,7 183,0 9,5 7,5 0,6 96,3 -1,0 8,3 -0,1 55,2 2,2 7,5 0,2 151,5 0,1 8,0 0,0 70,4 4,8 7,7 0,3 21,6 3,1 8,3 0,3 92,0 4,4 7,9 0,3 |
 | ›› Femmes Fonctionnaires Hommes Ensemble Femmes Contractuels Hommes Ensemble Femmes Militaires Hommes Ensemble Femmes Autres catégories Hommes et statuts Ensemble | 58,0 9,2 2,3 0,2 30,4 9,9 2,2 0,2 88,4 9,4 2,3 0,2 213,5 11,0 32,0 1,9 97,9 8,2 31,1 1,3 311,4 10,1 31,7 1,7 5,5 5,8 11,1 0,2 24,4 -8,9 9,5 -1,1 29,9 -6,5 9,7 -0,9 24,3 5,5 10,6 0,5 14,9 2,2 11,7 0,3 39,2 4,2 11,0 0,4 | 111,4 6,3 4,5 0,3 62,6 7,4 4,6 0,3 174,0 6,7 4,5 0,3 125,6 2,1 18,8 -0,4 64,8 2,6 20,6 -0,2 190,5 2,3 19,4 -0,4 3,5 3,2 7,1 0,0 23,2 15,8 9,0 1,1 26,7 14,0 8,7 1,0 21,0 4,3 9,2 0,4 14,4 5,0 11,3 0,7 35,4 4,6 9,9 0,5 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
+- **Lecture** : Au 31 décembre 2017, on compte 468 900 entrants dans la fonction publique soit 8,3 % de plus qu’au 31 décembre 2016. Le taux d’entrée, c’est-à-dire le nombre d’entrants rapporté au nombre moyen d’agents pendant l’année est égal à 8,5 %, en hausse de 0,6 point par rapport à l’année précédente.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en France (métropole + DOM, hors COM et étranger), hors Mayotte. Hors bénéficiaires de contrats aidés.
-
-Lecture : Au 31 décembre 2017, on compte 468 900 entrants dans la fonction publique soit 8,3 % de plus qu’au 31 décembre 2016. Le taux d’entrée, c’est-à-dire le nombre d’entrants rapporté au nombre moyen d’agents pendant l’année est égal à 8,5 %, en hausse de 0,6 point par rapport à l’année précédente.
 
 <!-- p. 38 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 100 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -1273,7 +1204,6 @@ Lecture : En 2017, 5,5 % des entrants contractuels intègrent la fonction publiq
 
 <!-- p. 39 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 101 -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -1333,7 +1263,6 @@ Champ : Postes principaux (définitions) au 31 décembre, hors bénéficiaires 
 
 <!-- p. 40 -->
 <!-- entete-page: 1 Vues d'ensemble -->
-<!-- pied-page: 102 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### L’emploi public
 
@@ -1347,7 +1276,6 @@ Champ : Postes principaux (définitions) au 31 décembre, hors bénéficiaires 
 
 <!-- p. 41 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 103 -->
 
 # 2 Les flux de personnels dans les trois versants
 
@@ -1359,7 +1287,6 @@ Champ : Postes principaux (définitions) au 31 décembre, hors bénéficiaires 
 
 <!-- p. 43 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 105 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1391,7 +1318,6 @@ Après une hausse du nombre de postes offerts en 2016, l’année 2017 connaît 
 
 <!-- p. 44 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: 106 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1409,21 +1335,18 @@ Le nombre d’emplois proposés au troisièmeconcours (voir Définitions) augmen
 
 Le nombre d’emplois offerts aux recrutements externes sans concours, y compris le Pacte, augmente de 24,6 % avec des évolutions contrastées : le recrutement externe sans concours enregistre en effet 347 postes en plus alors que le Pacte voit son offre diminuer de 28 postes par rapport à 2016 (Figure V2.1-2). Au total, ces modes d’accès sans concours représentent 3,8 % de l’ensemble des postes offerts. Malgré un repli, l’essentiel des postes proposés le sont toujours par la voie traditionnelle (concours externe) à 91,1 %.
 
-###### Figure V 2.1-1 : Nombre de postes offerts aux recrutements externes dans la fonction publique de l’État (FPE) par voie d’accès
-
 <!-- tableau id=p044-t605 pages=44 -->
-Figure V 2.1-1 : Nombre de postes offerts aux recrutements externes dans la fonction publique de l’État (FPE) par voie d’accès
+- **Titre** : Figure V 2.1-1 : Nombre de postes offerts aux recrutements externes dans la fonction publique de l’État (FPE) par voie d’accès
 
 | Postes offerts aux recrutements externes › Total postes offerts sur concours Concours externe Concours unique Troisième concours Total postes offerts sans concours Sans concours Pacte | Total postes offerts sur concours Concours externe Concours unique Troisième concours Total postes offerts sans concours Sans concours Pacte | 2006 › 34 910 32 602 1 411 897 607 194 413 |  | 2007 › 34 296 31 713 1 733 850 882 616 266 |  | 2015 › 36 530 34 566 1 177 787 877 566 311 |  | 2016 › 42 839 40 477 1 234 1 128 1 297 973 324 |  | 2017 › 40 798 38 650 819 1 329 1 616 1 320 296 | Part (en %) | Part (en %) › 96,2 91,1 1,9 3,1 3,8 3,1 0,7 | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) › -4,8 -4,5 -33,6 17,8 24,6 35,7 -8,6 | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) | Évolution Évolution 2017/2016 2017/2007 (en %) (en %) › 19,0 21,9 -52,7 56,4 83,2 114,3 11,3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total postes offerts 35 517 aux recrutements externes |  |  | 35 178 |  | 37 407 |  | 44 136 |  | 42 414 |  | 100,0 |  |  | -8,6 |  | 20,6 |
 
-Source : GRECO Report, DGAFP – Dessi.
+- **Source** : GRECO Report, DGAFP – Dessi.
 <!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 107 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1455,10 +1378,8 @@ Source : GRECO Report, DGAFP – Dessi.
 
 En 2017, l’État a pourvu 90 % des postes offerts2 par le recrutement de 38 369 fonctionnaires, soit 4,6 % de recrutés de moins qu’en 2016 (Figure V2.1-3), stabilisant les recrutements légèrement en dessous du niveau enregistré en 2006-2008. La tendance sur la décennie  2000 était au repli, effectué par paliers successifs, certaines années enregistrant des baisses plus marquées que d’autres (-17 % en 2004 et en 2006, -24 % en 2009). À partir de 2012, cette tendance est interrompue. Même si 2015 a été marquée par le recrutement de 8 868 agents en moins (stable hors enseignants) par rapport à l’année 2014 du fait de son caractère atypique, la tendance était restée à la hausse avec 8 535 recrutements supplémentaires par rapport à 2013 (dont 3 265 hors enseignants) (Figure V2.1-4).
 
-###### Figure V 2.1-3 : Nombre de recrutements externes et part des recrutements sans concours dans la FPE
-
 <!-- tableau id=p045-t559 pages=45 -->
-Figure V 2.1-3 : Nombre de recrutements externes et part des recrutements sans concours dans la FPE
+- **Titre** : Figure V 2.1-3 : Nombre de recrutements externes et part des recrutements sans concours dans la FPE
 
 | Recrutements externes |  |  | 2006 | 2006 |  | 2007 | 2007 |  | 2015* | 2015* |  | 2016 | 2016 |  | 2017 | 2017 | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution | 2017/2016 2017/2007 Part (en %) Évolution Évolution › (en %) | 2017/2016 2017/2007 Part (en %) Évolution Évolution › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1472,14 +1393,13 @@ Figure V 2.1-3 : Nombre de recrutements externes et part des recrutements sans c
 | Total recrutements externes |  | 39 |  | 172 | 39 |  | 867 | 36 |  | 999 | 40 |  | 209 | 38 |  | 369 |  | 100 |  | -4,6 | -3,8 |
 | Source : GRECO Report, DGAFP | – | Dessi. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-* Les résultats estimés corrigent l’absence de réponse pour certains recrutements, essentiellement sans concours ou Pacte.
+- **Note** : * Les résultats estimés corrigent l’absence de réponse pour certains recrutements, essentiellement sans concours ou Pacte.
 <!-- /tableau -->
 
 [^2]: 2 Pour la septième année consécutive, le niveau effectif des recrutements est inférieur à celui du nombre de postes offerts qui habituellement intègre des recrutements sur liste complémentaire suite à l’apparition de besoins nouveaux après publication des arrêtés d’ouverture de concours au -RXUQDOR৽FLHO.
 
 <!-- p. 46 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: 108 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1493,10 +1413,8 @@ Afin de présenter un panorama des recrutements le plus complet possible, la DGA
 
 La filière universitaire effectue chaque année un nombre important de recrutements (voir Figure V2.1-E1). En 2017, 1 188 maitres de conférences et 635 professeurs ont été recrutés par les universités. Cependant, afin de calculer des évolutions sur un champ comparable à celui présenté dans les rapports précédents, les recrutements de la filière universitaire n’ont pas été intégrés dans le corps de la présente édition du rapport annuel sur l’état de la fonction publique.
 
-###### Figure V 2.1-E1 : Recrutements externes de maîtres de conférences et de professeurs des universités (toutes voies d’accès)
-
 <!-- tableau id=p046-t425 pages=46 -->
-Figure V 2.1-E1 : Recrutements externes de maîtres de conférences et de professeurs des universités (toutes voies d’accès)
+- **Titre** : Figure V 2.1-E1 : Recrutements externes de maîtres de conférences et de professeurs des universités (toutes voies d’accès)
 
 | Postes offerts › 2016 | Postes offerts › 2017 | Postes offerts › Évolution (en %) | Présents › 2016 | Présents › 2017 | Présents › Évolution (en %) | 2016 | Recrutés › Évolution 2017 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1525,7 +1443,6 @@ Pour le troisième concours, le nombre de recrutements a progressé mais évolue
 
 <!-- p. 47 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 109 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1619,7 +1536,6 @@ Note : Pour répondre à des besoins imprévus (par exemple vacances de postes s
 
 <!-- p. 48 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: 110 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1700,7 +1616,6 @@ On observe cette baisse selon le type de recrutement externe uniquement pour les
 
 <!-- p. 49 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 111 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1746,7 +1661,6 @@ La sélectivité dans la catégorie  B diminue de 0,5 point en 2017 (11,3 en 20
 
 <!-- p. 50 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: 112 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1828,7 +1742,6 @@ Lecture : 71,4 % des agents recrutés en 2017 occupent des emplois de catégorie
 
 <!-- p. 51 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 113 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1854,7 +1767,6 @@ Enfin, certains concours font exception et permettent d’accéder à la catégo
 
 <!-- p. 52 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: 114 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1982,7 +1894,6 @@ Source : GRECO Report, DGAFP – Dessi.
 
 <!-- p. 53 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 115 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -2056,7 +1967,6 @@ Le niveau de diplôme des recrutés dans cette catégorie est inconnu dans 15,0 
 
 <!-- p. 54 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: 116 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -2137,7 +2047,6 @@ Lecture figure b : Les sélections internes (concours internes, examens professi
 
 <!-- p. 55 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 117 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -2179,14 +2088,13 @@ Toutes catégories hiérarchiques confondues, la part des femmes dans les recrut
 
 <!-- p. 56 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: 118 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
 2
 
 <!-- tableau id=p056-t233 pages=56 -->
-Figure V 2.1-12 : Part des femmes parmi l’ensemble des recrutés dans la FPE par niveau de diplôme déclaré au moment de l’inscription (en %)
+- **Titre** : Figure V 2.1-12 : Part des femmes parmi l’ensemble des recrutés dans la FPE par niveau de diplôme déclaré au moment de l’inscription (en %)
 
 | Niveau de diplôme |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2206,20 +2114,17 @@ Figure V 2.1-12 : Part des femmes parmi l’ensemble des recrutés dans la FPE p
 
 En 2017, les ministères économiques et financiers, la Défense, l’Écologie et les services du Premier ministre enregistrent une hausse de leurs recrutements externes. Tous les autres ministères connaissent une diminution, en particulier le ministère des Affaires étrangères, l’Intérieur et la Culture. (Figure V2.1-13).
 
-###### Figure V 2.1-13 : Nombre de recrutements externes par ministère(1)
-
 <!-- tableau id=p056-t462 pages=56 -->
-Figure V 2.1-13 : Nombre de recrutements externes par ministère(1)
+- **Titre** : Figure V 2.1-13 : Nombre de recrutements externes par ministère(1)
 
 |  | Évolution (en %) |
 | --- | --- |
 | Ministères 2006 2007 2015 2016 2017 | 2017/2016 2017/2007 |
 | › Affaires étrangères et Développement international 132 102 124 162 31 Agriculture, Agroalimentaire et Forêt/Enseignement privé agricole 551 735 458 523 454 Ministères économiques et financiers(1) : Économie, Industrie 3 190 3 601 3 494 3 378 3 753 et Numérique, Finances et Comptes publics Culture et Communication 118 89 113 173 82 Défense 1 010 384 253 619 986 Écologie, Développement durable et Énergie, Logement 799 725 528 531 753 Ministères de l’enseignement : Éducation nationale, 26 755 26 943 27 041 27 262 27 038 Enseignement supérieur et Recherche Intérieur, Outre-mer : Police, Outre-mer, Intérieur 3 400 3 974 1 837 3 944 2 669 Justice 2 060 1 794 2 349 2 766 1 881 Ministères sociaux : 640 926 365 321 165 Affaires sociales 448 749 326 277 141 Travail, Emploi, et Dialogue social 192 177 39 44 24 Services du Premier ministre (1) 517 594 437 530 557 Total 39 172 39 867 36999 40 209 38 369 | -80,9 -69,6 -13,2 -38,2 11,1 4,2 -52,6 -7,9 59,3 156,8 41,8 3,9 -0,8 0,4 -32,3 -32,8 -32,0 4,8 -48,6 -82,2 -49,1 -81,2 -45,5 -86,4 5,1 -6,2 -4,6 -3,8 |
+
+- **Source** : GRECO Report, DGAFP – Dessi.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 <!-- /tableau -->
-
-Source : GRECO Report, DGAFP – Dessi.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 
 (1) Y compris l’ENA et les IRA.
 
@@ -2227,7 +2132,6 @@ En 2017, les ministères de l’enseignement enregistrent un léger recul de leu
 
 <!-- p. 57 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 119 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -2257,7 +2161,6 @@ Le ministère de l’Intérieur a diminué le nombre de postes offerts à un niv
 
 <!-- p. 58 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: 120 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -2279,7 +2182,6 @@ Contrairement à la FPE, qui recrute essentiellement par concours et sur des pos
 
 <!-- p. 59 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 121 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -2331,7 +2233,6 @@ La catégorie  B représente 37,0 % des recrutements sur concours de fonctionna
 
 <!-- p. 60 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: 122 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -2392,7 +2293,6 @@ La sélectivité des concours de la Ville de Paris est plus élevée que dans le
 
 <!-- p. 61 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 123 -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -2436,7 +2336,6 @@ Sources : Association nationale des directeurs et directeurs adjoints des centre
 
 <!-- p. 63 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 125 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2466,7 +2365,6 @@ Le vieillissement des effectifs dans les trois versants de la fonction publique 
 
 <!-- p. 64 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 126 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2498,7 +2396,6 @@ La CNRACL est la caisse de retraite des fonctionnaires hospitaliers et de la plu
 
 <!-- p. 65 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 127 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2518,7 +2415,6 @@ En 2018, 3 905 pensions de droit dérivé sont entrées en paiement à la CNRAC
 
 <!-- p. 66 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 128 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2575,14 +2471,11 @@ L’Ircantec est le régime complémentaire obligatoire des agents contractuels 
 
 <!-- p. 67 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 129 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
-###### Figure V 2.2-2 : Statut et versant de la fonction publique d’appartenance des retraités de droit direct du régime salarié (1) de l’Ircantec ayant liquidé en 2018
-
 <!-- tableau id=p067-t219 pages=67 -->
-Figure V 2.2-2 : Statut et versant de la fonction publique d’appartenance des retraités de droit direct du régime salarié (1) de l’Ircantec ayant liquidé en 2018
+- **Titre** : Figure V 2.2-2 : Statut et versant de la fonction publique d’appartenance des retraités de droit direct du régime salarié (1) de l’Ircantec ayant liquidé en 2018
 
 |  | Effectifs de retraités | Part sur l’ensemble des liquidants (en %) | FPE | FPT | FPH |
 | --- | --- | --- | --- | --- | --- |
@@ -2598,9 +2491,9 @@ Figure V 2.2-2 : Statut et versant de la fonction publique d’appartenance des 
 | médecins (hospitaliers ou hors établissement hospitalier) | 3 474 | 1,9 | 160 | 231 | 3 083 |
 | – dont pensionnés n’ayant jamais cotisé à l’Ircantec en tant qu’agent de la fonction publique (5) | 15 985 | 8,6 | - | - | - |
 | – indéterminés | 137 | 0,1 | - | - | - |
-<!-- /tableau -->
 
-Source : IRCANTEC, chiffres définitifs au 31 décembre de l’année.
+- **Source** : IRCANTEC, chiffres définitifs au 31 décembre de l’année.
+<!-- /tableau -->
 
 (1) L’Ircantec regroupe deux régimes : le régime salarié et le régime des élus locaux. Les données présentées ici portent sur les liquidations de droit direct à l’Ircantec en 2018, uniquement pour le régime des salariés.
 
@@ -2624,7 +2517,6 @@ Ils sont 31,9 % à avoir cotisé plus de 5 ans dans le champ de la fonction pub
 
 <!-- p. 68 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 130 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2650,7 +2542,6 @@ Contrairement aux régimes spéciaux de fonctionnaires, l’Ircantec est un rég
 
 <!-- p. 69 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 131 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2710,7 +2601,6 @@ Source : IRCANTEC, chiffres définitifs au 31 décembre de l’année. Traiteme
 
 <!-- p. 70 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 132 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2722,10 +2612,8 @@ En 2018, les âges moyens de première mise en paiement 4 de la pension (hors d�
 
 Depuis 2012, cet âge s’est accru d’un an et dix mois pour les fonctionnaires hospitaliers, d’un an et six mois pour les militaires, d’un an et deux mois pour les fonctionnaires civils de l’État, d’un an et un mois pour les fonctionnaires territoriaux et de neuf mois pour les ouvriers d’État.
 
-###### Figure V 2.2-5 : Âge moyen de première mise en paiement de la pension (de droit direct) au SRE et âges moyens à la date d’effet de la pension à la CNRACL et au FSPOEIE des nouveaux retraités dont la pension est entrée en paiement dans l’année (hors départ pour invalidité)
-
 <!-- tableau id=p070-t445 pages=70 -->
-Figure V 2.2-5 : Âge moyen de première mise en paiement de la pension (de droit direct) au SRE et âges moyens à la date d’effet de la pension à la CNRACL et au FSPOEIE des nouveaux retraités dont la pension est entrée en paiement dans l’année (hors départ pour invalidité)
+- **Titre** : Figure V 2.2-5 : Âge moyen de première mise en paiement de la pension (de droit direct) au SRE et âges moyens à la date d’effet de la pension à la CNRACL et au FSPOEIE des nouveaux retraités dont la pension est entrée en paiement dans l’année (hors départ pour invalidité)
 
 |  |  |  | Âge moyen (en années) de première mise en paiment de la pension (pour le SRE) et à la date d’effet de la pension (pour la CNRACL et le FSPOEIE) des agents dont la pension est entrée en paiement en : › 2011 | Âge moyen (en années) de première mise en paiment de la pension (pour le SRE) et à la date d’effet de la pension (pour la CNRACL et le FSPOEIE) des agents dont la pension est entrée en paiement en : › 2012 | Âge moyen (en années) de première mise en paiment de la pension (pour le SRE) et à la date d’effet de la pension (pour la CNRACL et le FSPOEIE) des agents dont la pension est entrée en paiement en : › 2013 | Âge moyen (en années) de première mise en paiment de la pension (pour le SRE) et à la date d’effet de la pension (pour la CNRACL et le FSPOEIE) des agents dont la pension est entrée en paiement en : › 2014 | Âge moyen (en années) de première mise en paiment de la pension (pour le SRE) et à la date d’effet de la pension (pour la CNRACL et le FSPOEIE) des agents dont la pension est entrée en paiement en : › 2015 | Âge moyen (en années) de première mise en paiment de la pension (pour le SRE) et à la date d’effet de la pension (pour la CNRACL et le FSPOEIE) des agents dont la pension est entrée en paiement en : › 2016 | Âge moyen (en années) de première mise en paiment de la pension (pour le SRE) et à la date d’effet de la pension (pour la CNRACL et le FSPOEIE) des agents dont la pension est entrée en paiement en : › 2017 | Âge moyen (en années) de première mise en paiment de la pension (pour le SRE) et à la date d’effet de la pension (pour la CNRACL et le FSPOEIE) des agents dont la pension est entrée en paiement en : › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2740,22 +2628,18 @@ Figure V 2.2-5 : Âge moyen de première mise en paiement de la pension (de droi
 | ›› Fonction publique hospitalière | Fonctionnaires affiliés à la CNRACL | Ensemble | 55,1 | 58,6 | 58,9 | 59,4 | 59,8 | 60,1 | 60,2 | 60,4 |
 | ›› |  | dont catégories sédentaires | 61,1 | 61,5 | 61,7 | 62,2 | 62,4 | 62,5 | 62,3 | 62,6 |
 | ›› |  | dont catégories actives | 57,1 | 57,7 | 57,8 | 58,3 | 58,7 | 58,8 | 59,0 | 59,1 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE. Tous les chiffres présentés sont des chiffres définitifs. Traitement DGAFP – Dessi.
+- **Champ** : Pour le FSPOEIE, pensions payées en titre définitif et pensions payées sous avance. Pour le SRE, pensions civiles et militaires hors La Poste et Orange. Pour la CNRACL, sans les fonctionnaires à temps non complet relevant de l’Ircantec.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE. Tous les chiffres présentés sont des chiffres définitifs. Traitement DGAFP – Dessi.
-
-Champ : Pour le FSPOEIE, pensions payées en titre définitif et pensions payées sous avance. Pour le SRE, pensions civiles et militaires hors La Poste et Orange. Pour la CNRACL, sans les fonctionnaires à temps non complet relevant de l’Ircantec.
 
 [^4]: 4 Il y a en règle générale moins d’un mois d’écart entre la date de radiation des cadres (date de cessation d’activité) et celle de première mise en paiement (date de cessation d’activité ou le premier jour du mois suivant selon le cas).
 
 <!-- p. 71 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 133 -->
-
-###### 2.2 Les départs à la retraite dans la fonction publique 2
 
 <!-- tableau id=p071-t194 pages=71 -->
-2.2 Les départs à la retraite dans la fonction publique 2
+- **Titre** : 2.2 Les départs à la retraite dans la fonction publique 2
 
 | Encadré 2 : Les principaux points des réformes des retraites depuis 2003 | + |  |
 | --- | --- | --- |
@@ -2786,7 +2670,6 @@ Champ : Pour le FSPOEIE, pensions payées en titre définitif et pensions payée
 
 <!-- p. 72 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 134 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2813,7 +2696,6 @@ Champ : Pour le FSPOEIE, pensions payées en titre définitif et pensions payée
 
 <!-- p. 73 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 135 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2889,7 +2771,6 @@ FPT FPH FPE (y compris La Poste et Orange)
 
 <!-- p. 74 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 136 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2969,7 +2850,6 @@ Dans la FPT, l’âge moyen à la radiation des cadres est de 61 ans et 5 mois
 
 <!-- p. 75 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 137 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3005,7 +2885,6 @@ Dans la fonction publique de l’État et selon l’article L24-I-1o du code de
 
 <!-- p. 76 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 138 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3068,7 +2947,6 @@ Sources : DGFiP – SRE et CNRACL. Traitement DGAFP – Dessi. Champ : Pensionn�
 
 <!-- p. 77 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 139 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3112,7 +2990,6 @@ Il existe d’autres dispositifs que la seule catégorie active au sein des dép
 
 <!-- p. 78 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 140 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3125,7 +3002,7 @@ Concernant les ouvriers d’État, la part des départs pour carrière longue s�
 Figure V 2.2-9 : Part des différents types de départ des fonctionnaires affiliés au SRE et à la CNRACL, par versant de la fonction publique (en %)
 
 <!-- tableau id=p078-t429 pages=78 -->
-Sédentaires pour ancienneté Carrière longue Catégorie active Motifs familiaux Invalidité
+- **Titre** : Sédentaires pour ancienneté Carrière longue Catégorie active Motifs familiaux Invalidité
 
 |  |
 | --- |
@@ -3139,15 +3016,13 @@ Sédentaires pour ancienneté Carrière longue Catégorie active Motifs familiau
 | 38,2 38,0 23,6 22,8 22,3 21,3 21,1 19,9 |
 | 19,0 |
 | 2012 2013 2014 2015 2016 2017 2018 2012 2013 2014 2015 2016 2017 2018 2012 2013 2014 2015 2016 2017 2018 FPE - Fonctionnaires civils FPT - Fonctionnaires FPH - Fonctionnaires (hors La Poste et Orange) |
+
+- **Source** : DGFiP – SRE et CNRACL. Traitement DGAFP – Dessi.
+- **Champ** : Fonctionnaires affiliés au SRE ou à la CNRACL dont la pension est entrée en paiement au cours de l’année. Les catégories insalubres sont incluses dans les catégories actives pour la CNRACL.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE et CNRACL. Traitement DGAFP – Dessi.
-
-Champ : Fonctionnaires affiliés au SRE ou à la CNRACL dont la pension est entrée en paiement au cours de l’année. Les catégories insalubres sont incluses dans les catégories actives pour la CNRACL.
 
 <!-- p. 79 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 141 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3159,7 +3034,6 @@ En 2014, l’enquête mise en place en 2010 par le COR, la Drees, la DSS et la C
 
 <!-- p. 80 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 142 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3181,14 +3055,13 @@ Les bénéficiaires de la surcote en 2018 pour la CNRACL obtiennent un gain moye
 
 <!-- p. 81 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 143 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
 Figure V 2.2-10 et V 2.2-11 : Évolution de la part des pensions de fonctionnaires entrées en paiement, par catégorie, selon qu’elles sont ou non décotées ou surcotées (en %)
 
 <!-- tableau id=p081-t244 pages=81 -->
-Sédentaires
+- **Titre** : Sédentaires
 
 |  |
 | --- |
@@ -3203,11 +3076,10 @@ Sédentaires
 | › 80,280,9 84,2 86,1 87,0 87,9 86,4 59,2 58,0 61,7 64,3 65,2 64,1 63,6 |
 | › 13,4 13,8 11,9 12,8 12,4 9,3 10,1 11,8 9,8 10,5 10,6 10,6 9,6 12,0 7,3 6,1 6,0 5,7 5,7 5,0 4,2 |
 | 2013 2013 2013 2012 2014 2015 2016 2017 2018 2012 2014 2015 2016 2017 2018 2012 2014 2015 2016 2017 2018 FPE (y compris La Poste et Orange) FPT FPH Pensions surcotées Pensions normales Pensions décotées |
+
+- **Source** : DGFiP – SRE et CNRACL. Traitement DGAFP – Dessi.
+- **Champ** : Fonctionnaires affiliés au SRE ou à la CNRACL dont la pension est entrée en paiement dans l’année.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE et CNRACL. Traitement DGAFP – Dessi.
-
-Champ : Fonctionnaires affiliés au SRE ou à la CNRACL dont la pension est entrée en paiement dans l’année.
 
 ###### En 2018, le nombre de fonctionnaires concernés par la décote baisse au SRE et augmente à la CNRACL
 
@@ -3217,7 +3089,6 @@ La part des agents nouvellement pensionnés de droit direct de la CNRACL concern
 
 <!-- p. 82 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 144 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3247,7 +3118,6 @@ Jusqu’en 2005 Pas de décote Pas de décote 2006 0,13 Limite d’âge moins 16
 
 <!-- p. 83 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 145 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3265,7 +3135,6 @@ Plus d’un agent fonctionnaire civil sur trois est âgé de 50 ans et plus, fi
 
 <!-- p. 84 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 146 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3365,7 +3234,6 @@ La part des fonctionnaires civils quittant la FPE à 60  ans parmi ceux encore 
 
 <!-- p. 85 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 147 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3571,7 +3439,6 @@ Champ : Agents contractuels des ministères et EPA hors collectivités d’outre
 
 <!-- p. 86 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 148 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3769,7 +3636,6 @@ La part des fonctionnaires quittant la FPT à l’âge de 60 ans parmi ceux tou
 
 <!-- p. 87 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 149 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3961,7 +3827,6 @@ Champ : Agents contractuels hors collectivités d’outre-mer.
 
 <!-- p. 88 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 150 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -4061,7 +3926,6 @@ La pyramide des âges des agents contractuels affiche une population nettement p
 
 <!-- p. 89 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 151 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -4339,7 +4203,6 @@ Source : SIASP, Insee. Traitement DGAFP – Dessi. Champ : Agents relevant des a
 
 <!-- p. 90 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 152 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -4439,7 +4302,6 @@ Le code des pensions civiles et militaires de retraite (pour les fonctionnaires 
 
 <!-- p. 91 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 153 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -4453,10 +4315,8 @@ Dans la FPH, le classement dans la catégorie active concerne essentiellement le
 
 Au total, dans la FPH, 463 112 agents fonctionnaires étaient susceptibles d’occuper un emploi classé dans la catégorie active au 31  décembre 2017, soit 56,0 % de l’ensemble des agents fonctionnaires de la FPH, en recul depuis 2013. De manière contre-intuitive, la part des 50 ans et plus est plus importante chez les fonctionnaires de la catégorie active que chez les fonctionnaires de la catégorie sédentaire (respectivement 38,4 % et 29,0 %) en raison de l’extinction progressive d’une partie de la catégorie active. En effet, ce résultat transitoire provient du choix offert aux infirmiers d’exercer ou non le droit d’option (décret 2010-751 du 5 juillet 2010) afin de garder leur « statut actif » en restant classé en catégorie B, ou de passer en catégorie A avec perte du classement dans la catégorie active. Parmi les personnes proches de la retraite, peu ont choisi d’exercer le droit d’option pour passer en catégorie A.
 
-###### Figure V 2.2-24 : Effectifs des fonctionnaires occupant ou susceptibles d’occuper un emploi classé dans la catégorie active dans la fonction publique au 31 décembre 2017
-
 <!-- tableau id=p091-t568 pages=91 -->
-Figure V 2.2-24 : Effectifs des fonctionnaires occupant ou susceptibles d’occuper un emploi classé dans la catégorie active dans la fonction publique au 31 décembre 2017
+- **Titre** : Figure V 2.2-24 : Effectifs des fonctionnaires occupant ou susceptibles d’occuper un emploi classé dans la catégorie active dans la fonction publique au 31 décembre 2017
 
 |  |
 | --- |
@@ -4484,14 +4344,11 @@ Champ : France hors collectivités d’Outre-Mer. Agents fonctionnaires civils a
 
 <!-- p. 92 -->
 <!-- entete-page: 2 Vues d'ensemble -->
-<!-- pied-page: 154 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les flux de personnels dans la fonction publique
 
-###### Figure V 2.2-24 (suite) : Effectifs des fonctionnaires occupant ou susceptibles d’occuper un emploi classé dans la catégorie active dans la fonction publique au 31 décembre 2017
-
 <!-- tableau id=p092-t219 pages=92 -->
-Figure V 2.2-24 (suite) : Effectifs des fonctionnaires occupant ou susceptibles d’occuper un emploi classé dans la catégorie active dans la fonction publique au 31 décembre 2017
+- **Titre** : Figure V 2.2-24 (suite) : Effectifs des fonctionnaires occupant ou susceptibles d’occuper un emploi classé dans la catégorie active dans la fonction publique au 31 décembre 2017
 
 |  |
 | --- |
@@ -4532,7 +4389,6 @@ Source : SIASP, Insee. Traitements DGAFP – Dessi. Champ : France hors collecti
 
 <!-- p. 93 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 155 -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -4562,13 +4418,11 @@ Source : SIASP, Insee. Traitements DGAFP – Dessi. Champ : France hors collecti
 
 <!-- p. 95 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 157 -->
 
 # 3 Les rémunérations dans la fonction publique
 
 <!-- p. 97 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 159 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4610,7 +4464,6 @@ Cet article a bénéficié également des contributions de Yohann Vaslin, Patric
 
 <!-- p. 98 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 160 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4620,7 +4473,6 @@ Dans l’ensemble de la fonction publique, l’augmentation de la rémunération
 
 <!-- p. 99 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 161 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4670,7 +4522,6 @@ Champ pour la fonction publique : hors militaires, hors assistants maternels et 
 
 <!-- p. 100 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 162 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4700,12 +4551,9 @@ Dans les statistiques de la direction de la recherche, des études, de l’éval
 
 <!-- p. 101 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 163 -->
-
-###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
 <!-- tableau id=p101-t193 pages=101 -->
-3.1 Les rémunérations dans la fonction publique en 2017 3
+- **Titre** : 3.1 Les rémunérations dans la fonction publique en 2017 3
 
 | Les données présentées incluent les bénéficiaires de contrats aidés et excluent les apprentis dans tous les versants. Outre les militaires (FPE et marginalement FPT), les élus (FPT), sont exclus du champ les internes et › externes (FPH) et et statuts » correspondent à des situations spécifiques à chaque versant 4, si bien que la dispersion des salaires y | Les données présentées incluent les bénéficiaires de contrats aidés et excluent les apprentis dans tous les versants. Outre les militaires (FPE et marginalement FPT), les élus (FPT), sont exclus du champ les internes et › et statuts » correspondent à des situations spécifiques à chaque versant 4, si bien que la dispersion des salaires est importante, | Les données présentées incluent les bénéficiaires de contrats aidés et excluent les apprentis dans tous les versants. Outre les militaires (FPE et marginalement FPT), les élus (FPT), sont exclus du champ les internes et › les assistants maternels et familiaux (FPT et FPH). Les agents relevant des « autres catégories et statuts » correspondent à des situations spécifiques à chaque versant 4, si bien que la dispersion des salaires particulièrement dans la FPH.4 |
 | --- | --- | --- |
@@ -4726,7 +4574,6 @@ Dans les statistiques de la direction de la recherche, des études, de l’éval
 
 <!-- p. 102 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 164 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4750,7 +4597,6 @@ La comparaison des salaires entre secteurs public et privé constitue donc un ex
 
 <!-- p. 103 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 165 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4807,7 +4653,6 @@ Champ pour la fonction publique : y compris bénéficiaires de contrats aidés, 
 
 <!-- p. 104 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 166 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4816,7 +4661,7 @@ Champ pour la fonction publique : y compris bénéficiaires de contrats aidés, 
 Dans la fonction publique, 1 % des agents, soient 48 400 emplois équivalent temps plein, perçoivent en 2017 un salaire net supérieur à 6 500  euros nets par mois. La rémunération moyenne de ces salariés s’élève à 7 990 euros (Figure V 3-E3-1). Si la distribution des salaires est à l’avantage de la FPE jusqu’au neuvième décile, les seuils des centiles supérieurs sont nettement plus élevés dans la fonction publique hospitalière : les 1 % des agents les mieux rémunérés dans la FPH ont un salaire supérieur à 7 690 euros, alors que dans la FPE, le seuil délimitant le dernier centile vaut 6 440 euros.
 
 <!-- tableau id=p104-t316 pages=104 -->
-Figure V 3-E3-1 : Salaire moyen et médian des agents dans le dernier centile des rémunérations en 2017 (en euros)
+- **Titre** : Figure V 3-E3-1 : Salaire moyen et médian des agents dans le dernier centile des rémunérations en 2017 (en euros)
 
 |  | Limite inférieure du centile | Salaire moyen du centile | Salaire médian du centile |
 | --- | --- | --- | --- |
@@ -4825,18 +4670,16 @@ Figure V 3-E3-1 : Salaire moyen et médian des agents dans le dernier centile de
 | › FPT | 4 660 | 5 640 | 5 270 |
 | › FPH | 7 690 | 9 150 | 8 580 |
 | › Ensemble | 6 500 | 7 990 | 7 440 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors militaires. Lecture : En 2017, dans la fonction publique territoriale, 1 % des agents ont un salaire net mensuel en équivalent temps plein supérieur à 4 660 euros. Parmi eux, la moitié a une rémunération supérieure à 5 270 euros. La rémunération moyenne de ces agents est égale à 5 640 euros.
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors militaires. Lecture : En 2017, dans la fonction publique territoriale, 1 % des agents ont un salaire net mensuel en équivalent temps plein supérieur à 4 660 euros. Parmi eux, la moitié a une rémunération supérieure à 5 270 euros. La rémunération moyenne de ces agents est égale à 5 640 euros.
+<!-- /tableau -->
 
 Alors que les femmes occupent 63,7 % des emplois dans la fonction publique, leur part n’est que d’un tiers dans le dernier centile des rémunérations (Figure V 3-E3-2). Ceci s’explique notamment par leur moindre part dans les emplois les plus rémunérateurs de la fonction publique.
 
 La rémunération des agents croît avec l’expérience, donc avec l’âge : ainsi plus de la moitié des agents dans le dernier centile sont âgés de plus de 55 ans.
 
-###### Figure V 3-E3-2 : Caractéristiques des agents en fonction de leur niveau de rémunération dans la fonction publique en 2017
-
 <!-- tableau id=p104-t543 pages=104 -->
-Figure V 3-E3-2 : Caractéristiques des agents en fonction de leur niveau de rémunération dans la fonction publique en 2017
+- **Titre** : Figure V 3-E3-2 : Caractéristiques des agents en fonction de leur niveau de rémunération dans la fonction publique en 2017
 
 |  | Les 10 % les mieux rémunérés | Les 1 % les mieux rémunérés | Les 0,5 % les mieux rémunérés | Ensemble de la fonction publique |
 | --- | --- | --- | --- | --- |
@@ -4854,22 +4697,19 @@ Figure V 3-E3-2 : Caractéristiques des agents en fonction de leur niveau de ré
 | › 55-59 ans | 22,2 | 25,1 | 26,2 | 14,0 |
 | › 60-64 ans | 15,7 | 24,1 | 25,0 | 6,5 |
 | › 65 ans et plus | 2,6 | 6,5 | 7,2 | 0,7 |
-<!-- /tableau -->
 
-Source : Siasp Insee. Traitement DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors militaires. Lecture : En 2017, 73 % des agents parmi les 0,5 % les mieux rémunérés sont des hommes.
+- **Source** : Siasp Insee. Traitement DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors militaires. Lecture : En 2017, 73 % des agents parmi les 0,5 % les mieux rémunérés sont des hommes.
+<!-- /tableau -->
 
 <!-- p. 105 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 167 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
 Un peu plus de la moitié des postes les plus rémunérateurs se trouvent dans la fonction publique hospitalière et plus précisément dans les hôpitaux (Figure V 3-E3-3). Ils sont en grande partie occupés par des médecins. Parmi les 40% des emplois du dernier centile qui se situent dans la FPE, les ministères les plus représentés sont les ministères de l’Écologie, du Développement durable et du Logement et les ministères économiques financiers. Ils emploient chacun 10% des salariés les mieux rémunérés tous versants confondus. La FPT, qui représente plus d’un tiers des emplois globalement, ne compte que 6% des emplois dont la rémunération est supérieure à 6 500 euros. Par ailleurs, les salariés de la FPE dont l’emploi est situé à l’étranger, mais dont les postes sont rémunérés depuis la France, sont plus d’un tiers à percevoir une rémunération supérieure à 6 500 euros nets par mois. Ceci s’explique notamment par un régime indemnitaire spécifique pour services à l’étranger et par une plus grande part d’agents de catégorie A parmi eux.
 
-###### Figure V 3-E3-3 : Versant des postes les plus rémunérateurs de la fonction publique en 2017
-
 <!-- tableau id=p105-t319 pages=105 -->
-Figure V 3-E3-3 : Versant des postes les plus rémunérateurs de la fonction publique en 2017
+- **Titre** : Figure V 3-E3-3 : Versant des postes les plus rémunérateurs de la fonction publique en 2017
 
 |  | Les 10 % les mieux rémunérés, au moins 3 320 euros › Effectifs | Les 10 % les mieux rémunérés, au moins 3 320 euros › % | Les 1 % les mieux rémunérés, au moins 6 500 euros › Effectifs | Les 1 % les mieux rémunérés, au moins 6 500 euros › % | Les 0,5 % les mieux rémunérés, au moins 7 440 euros › Effectifs | Les 0,5 % les mieux rémunérés, au moins 7 440 euros › % | Ensemble de la fonction publique › Effectifs | Ensemble de la fonction publique › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4877,11 +4717,10 @@ Figure V 3-E3-3 : Versant des postes les plus rémunérateurs de la fonction pub
 | Fonction publique hospitalière (FPH) | 96 307 | 19,9 | 26 134 | 54,0 | 12 691 | 52,5 | 1 051 317 | 21,7 |
 | Fonction publique territoriale (FPT) | 79 883 | 16,5 | 2 781 | 5,7 | 1 141 | 4,7 | 1 758 276 | 36,3 |
 | FPE à l’étranger (1) | 8 550 |  | 4 227 |  | 3 422 |  | 11 903 |  |
+
+- **Source** : Siasp Insee. Traitements DGAFP – Dessi. (1) Postes à l’étranger rémunérés depuis la France. Exemple : postes en ambassades, consulats, postes dans les lycées français. On décompte les postes à l’étranger dont les rémunérations sont supérieures aux niveaux des quantiles calculés sur les postes localisés en France.
+- **Lecture** : en 2017, 12 691 postes équivalent temps plein dans la FPH ont une rémunération les plaçant dans les 0,5 % des emplois les mieux rémunérés dans la fonction publique, c’est-à-dire supérieure à 7 440 € nets mensuels. En 2017, 3 422 salariés en poste à l’étranger et payés depuis la France ont une rémunération supérieure à 7 440 euros mensuels.
 <!-- /tableau -->
-
-Source : Siasp Insee. Traitements DGAFP – Dessi. (1) Postes à l’étranger rémunérés depuis la France. Exemple : postes en ambassades, consulats, postes dans les lycées français. On décompte les postes à l’étranger dont les rémunérations sont supérieures aux niveaux des quantiles calculés sur les postes localisés en France.
-
-Lecture : en 2017, 12 691 postes équivalent temps plein dans la FPH ont une rémunération les plaçant dans les 0,5 % des emplois les mieux rémunérés dans la fonction publique, c’est-à-dire supérieure à 7 440 € nets mensuels. En 2017, 3 422 salariés en poste à l’étranger et payés depuis la France ont une rémunération supérieure à 7 440 euros mensuels.
 
 En 2017, les praticiens hospitaliers représentent un tiers des emplois rémunérés au-delà de 6 500 euros, ils sont un peu plus de 4 sur 10 à bénéficier de ce niveau de rémunération (Figure V 3-E3-4). 6,2 % des salariés appartenant au dernier centile de rémunération, occupent un emploi de direction dans la FPE en France. Le salaire moyen de ces agents est de 8 060 euros. Parmi eux se trouvent les corps et emplois à la décision du gouvernement qui perçoivent tous un salaire supérieur à 6 500 euros. Parmi les agents de catégorie A+, ceux de l’Enseignement supérieur et de la recherche sont particulièrement peu nombreux à ce niveau de rémunération avec 1 % d’entre eux atteignant ce seuil.
 
@@ -4889,14 +4728,11 @@ Les salaires de fonctionnaires de catégorie A+ sont détaillés dans la fiche 
 
 <!-- p. 106 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 168 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
-###### Figure V 3-E3-4 : Principaux corps et emplois dans le dernier centile de rémunération de la fonction publique en 2017
-
 <!-- tableau id=p106-t223 pages=106 -->
-Figure V 3-E3-4 : Principaux corps et emplois dans le dernier centile de rémunération de la fonction publique en 2017
+- **Titre** : Figure V 3-E3-4 : Principaux corps et emplois dans le dernier centile de rémunération de la fonction publique en 2017
 
 |  | Salaire net moyen en EQTP (en euros) | Part de l’effectif dont la rémunération est supérieure à 6 500 euros (en %) | Part parmi les agents dont la rémunération est supérieure à 6 500 euros (en %) |
 | --- | --- | --- | --- |
@@ -4929,9 +4765,9 @@ Figure V 3-E3-4 : Principaux corps et emplois dans le dernier centile de rémun�
 | › Personnels hospitalo-universitaires (3) | 5 001 | 24 | 3,4 |
 | › Praticiens hospitaliers | 5 622 | 33 | 42,5 |
 | › Autres agents de la FPH | 2 018 | 0 | 0,7 |
-<!-- /tableau -->
 
-Source : Siasp Insee.
+- **Source** : Siasp Insee.
+<!-- /tableau -->
 
 Traitements DGAFP – Dessi.
 
@@ -4949,7 +4785,6 @@ Lecture : 33 % des praticiens hospitaliers ont une rémunération mensuelle nett
 
 <!-- p. 107 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 169 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4971,7 +4806,6 @@ Le salaire moyen des contractuels est inférieur à celui des fonctionnaires. Ce
 
 <!-- p. 108 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 170 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5020,12 +4854,11 @@ Sources : DADS, Siasp, Insee. Traitement Insee, Drees, DGCL – Département de
 
 <!-- p. 109 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 171 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
 <!-- tableau id=p109-t227 pages=109 -->
-Figure V 3-4 : Salaires bruts mensuels dans les trois versants de la fonction publique selon le statut ou la situation d’emploi en 2017 (en euros)
+- **Titre** : Figure V 3-4 : Salaires bruts mensuels dans les trois versants de la fonction publique selon le statut ou la situation d’emploi en 2017 (en euros)
 
 |  |  | Structure des effectifs utilisés pour le calcul des salaires (en %) | Salaire moyen | Salaire médian | 1er décile | 1er quartile | 3e quartile | 9e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5093,18 +4926,17 @@ Figure V 3-4 : Salaires bruts mensuels dans les trois versants de la fonction pu
 |  | 40-49 ans | 30,0 | 2 830 | 2 628 | 1 820 | 2 094 | 3 231 | 3 997 |
 |  | 50-59 ans | 29,3 | 3 017 | 2 690 | 1 815 | 2 119 | 3 506 | 4 440 |
 |  | 60 ans et plus | 7,1 | 3 516 | 3 042 | 1 854 | 2 246 | 4 099 | 5 719 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
+- **Source** : Siasp, Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
+<!-- /tableau -->
 
 <!-- p. 110 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 172 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
 <!-- tableau id=p110-t227 pages=110 -->
-Figure V 3-5 : Salaires nets mensuels en 2017 dans les trois versants de la fonction publique selon le statut ou la situation d’emploi (en euros)
+- **Titre** : Figure V 3-5 : Salaires nets mensuels en 2017 dans les trois versants de la fonction publique selon le statut ou la situation d’emploi (en euros)
 
 |  |  | Structure des effectifs utilisés pour le calcul des salaires (en %) | Salaire moyen | Salaire médian | 1er décile | 1er quartile | 3e quartile | 9e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5172,13 +5004,12 @@ Figure V 3-5 : Salaires nets mensuels en 2017 dans les trois versants de la fonc
 |  | 40-49 ans | 30,0 | 2 321 | 2 149 | 1 491 | 1 721 | 2 638 | 3 285 |
 |  | 50-59 ans | 29,3 | 2 472 | 2 202 | 1 486 | 1 737 | 2 862 | 3 646 |
 |  | 60 ans et plus | 7,1 | 2 889 | 2 488 | 1 517 | 1 839 | 3 349 | 4 719 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
+- **Source** : Siasp, Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
+<!-- /tableau -->
 
 <!-- p. 111 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 173 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5193,7 +5024,7 @@ Les augmentations ont été plus faibles aux extrémités de la hiérarchie sala
 L’évolution du salaire net moyen en valeur a été plus dynamique dans la FPE et la FPT (+2,1 % après respectivement +0,4 % et +0,6 % en 2016) que dans la FPH (+1,3 % après +0,6 % en 2016).
 
 <!-- tableau id=p111-t474 pages=111 -->
-Figure V 3-6 : Évolution des salaires mensuels dans la fonction publique en euros courants en 2017 (en %)
+- **Titre** : Figure V 3-6 : Évolution des salaires mensuels dans la fonction publique en euros courants en 2017 (en %)
 
 |  | Salaire moyen › Brut | Salaire moyen › Net | Salaire médian › Brut | Salaire médian › Net | 1er décile › Brut | 1er décile › Net | 1er quartile › Brut | 1er quartile › Net | 3e quartile › Brut | 3e quartile › Net | 9e décile › Brut | 9e décile › Net |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5202,17 +5033,15 @@ Figure V 3-6 : Évolution des salaires mensuels dans la fonction publique en eur
 | FPE (ministères et établissements publics) | 2,4 | 2,1 | 3,0 | 2,6 | 2,5 | 2,3 | 2,6 | 2,2 | 2,6 | 2,2 | 1,8 | 1,5 |
 | FPT | 2,4 | 2,1 | 2,7 | 2,2 | 2,2 | 1,9 | 2,3 | 1,9 | 2,6 | 2,3 | 2,3 | 2,0 |
 | FPH | 1,7 | 1,3 | 2,1 | 1,6 | 1,7 | 1,3 | 1,8 | 1,4 | 1,4 | 1,1 | 1,3 | 0,8 |
+
+- **Source** : Siasp, Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
 
 Dans la FPE, le neuvième décile est moins dynamique que le bas de la distribution : +1,5 % alors que l’évolution sur le reste de l’échelle salariale dépasse les 2,0 %. Le salaire net moyen de la FPE des fonctionnaires augmente de 2,2 % (Figure V 3-7). Les fonctionnaires bénéficient des hausses du point d’indice successives intervenues en juillet 2016 et février 2017. L’évolution est différenciée suivant les catégories. La hausse est plus importante pour les fonctionnaires de catégorie  A (+2,4 %), qui s’explique en grande partie du fait de l’augmentation de leur traitement indiciaire en lien avec la revalorisation notamment des corps d’enseignants de l’Éducation nationale dans le cadre du protocole PPCR. La hausse est de 1,9 % pour le salaire moyen des fonctionnaires de catégorie C, induite elle aussi par la hausse du traitement en lien avec la revalorisation en 2017 des grilles C-type et notamment la fusion des échelles de rémunération 4 et 5 en une grille unique. Pour les agents de catégorie B, le salaire net moyen augmente de 1,3 % en euros courants. Les personnels administratifs et techniques de catégorie B ont eux aussi bénéficié de la revalorisation de leurs grilles indiciaires en 2017. L’évolution du salaire des contractuels s’établit à 0,1 %.
 
 <!-- p. 112 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 174 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5224,14 +5053,11 @@ L’accélération de l’évolution nominale du salaire moyen ne s’est tradui
 
 <!-- p. 113 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 175 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
-###### Figure V 3-7 : Évolution du salaire net mensuel en euros courants en 2017 dans les trois versants de la fonction publique selon le statut ou la situation d’emploi
-
 <!-- tableau id=p113-t216 pages=113 -->
-Figure V 3-7 : Évolution du salaire net mensuel en euros courants en 2017 dans les trois versants de la fonction publique selon le statut ou la situation d’emploi
+- **Titre** : Figure V 3-7 : Évolution du salaire net mensuel en euros courants en 2017 dans les trois versants de la fonction publique selon le statut ou la situation d’emploi
 
 |  |  | Salaire moyen | Salaire médian | 1er décile | 1er quartile | 3e quartile | 9e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5299,13 +5125,12 @@ Figure V 3-7 : Évolution du salaire net mensuel en euros courants en 2017 dans 
 |  | 40-49 ans | 2,1 | 2,9 | 1,7 | 2,2 | 2,0 | 1,8 |
 |  | 50-59 ans | 1,3 | 1,3 | 1,4 | 1,6 | 1,7 | 1,0 |
 |  | 60 ans et plus | 0,5 | 0,8 | 1,5 | 1,4 | 0,0 | -0,3 |
-<!-- /tableau -->
 
-Source : Siasp Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics. Lecture : Dans la FPE en 2017, le salaire net moyen a évolué de +2,1 % ; le salaire net médian a augmenté de 2,6 % ; le premier décile a diminué de 2,3 % et le neuvième décile a augmenté de 1,5 %.
+- **Source** : Siasp Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics. Lecture : Dans la FPE en 2017, le salaire net moyen a évolué de +2,1 % ; le salaire net médian a augmenté de 2,6 % ; le premier décile a diminué de 2,3 % et le neuvième décile a augmenté de 1,5 %.
+<!-- /tableau -->
 
 <!-- p. 114 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 176 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5339,7 +5164,6 @@ En 2017, les fonctionnaires ont perçu un salaire brut mensuel moyen de 2 841 e
 
 <!-- p. 115 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 177 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5348,7 +5172,7 @@ La part des primes et indemnités (y compris indemnité de résidence et supplé
 Le salaire net moyen des fonctionnaires s’élève, en 2017, à 2 339  euros une fois déduites les contributions et cotisations sociales. Les prélèvements sociaux à la source représentent 17,8 % de la rémunération brute des fonctionnaires de la FPE, soit un taux légèrement plus élevé que celui des fonctionnaires de la FPH (17,6 %) et de la FPT (17,5 %), car le taux de cotisation salariale pour la retraite est moins élevé sur les primes que sur le traitement indiciaire.
 
 <!-- tableau id=p115-t456 pages=115 -->
-Figure V 3-8 : Décomposition du salaire mensuel moyen des fonctionnaires de la fonction publique en 2016 et 2017 (en euros)
+- **Titre** : Figure V 3-8 : Décomposition du salaire mensuel moyen des fonctionnaires de la fonction publique en 2016 et 2017 (en euros)
 
 |  | FPE › 2016 | FPE › 2017 | FPT › 2016 | FPT › 2017 | FPH › 2016 | FPH › 2017 | FP › 2016 | FP › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5364,9 +5188,9 @@ Figure V 3-8 : Décomposition du salaire mensuel moyen des fonctionnaires de la 
 | › – Cotisations sociales salariées (2) (b) | 313 | 331 | 224 | 237 | 241 | 255 | 264 | 279 |
 | › – CSG et CRDS (c) | 254 | 261 | 188 | 193 | 201 | 204 | 218 | 223 |
 | Salaire net de prélèvements = (a)-(b)-(c) | 2 672 | 2 732 | 1 985 | 2 026 | 2 117 | 2 145 | 2 294 | 2 339 |
-<!-- /tableau -->
 
-Source : Siasp Insee.
+- **Source** : Siasp Insee.
+<!-- /tableau -->
 
 Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
 
@@ -5382,7 +5206,6 @@ En 2016, la qualité des données sur les heures supplémentaires n’est pas su
 
 <!-- p. 116 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 178 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5404,14 +5227,11 @@ L’évolution des prélèvements sociaux des fonctionnaires contribue à l’é
 
 <!-- p. 117 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 179 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
-###### Figure V 3-9 : Décomposition de l’évolution en euros constants du salaire mensuel moyen des fonctionnaires de la fonction publique en 2017
-
 <!-- tableau id=p117-t219 pages=117 -->
-Figure V 3-9 : Décomposition de l’évolution en euros constants du salaire mensuel moyen des fonctionnaires de la fonction publique en 2017
+- **Titre** : Figure V 3-9 : Décomposition de l’évolution en euros constants du salaire mensuel moyen des fonctionnaires de la fonction publique en 2017
 
 |  | FPE › Évolution 2017/2016 en euros constants (en %) | FPE › Contributions à l’évolution du salaire net moyen (en point de %) | FPT › Évolution 2017/2016 en euros constants (en %) | FPT › Contributions à l’évolution du salaire net moyen (en point de %) | FPH › Évolution 2017/2016 en euros constants (en %) | FPH › Contributions à l’évolution du salaire net moyen (en point de %) | FP › Évolution 2017/2016 en euros constants (en %) | FP › Contributions à l’évolution du salaire net moyen (en point de %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5425,11 +5245,10 @@ Figure V 3-9 : Décomposition de l’évolution en euros constants du salaire me
 | › – Cotisations sociales salariales (2) (b) | 4,7 | -0,5 | 4,7 | -0,5 | 4,7 | -0,5 | 4,6 | -0,5 |
 | › – CSG et CRDS (c) | 1,7 | -0,2 | 1,5 | -0,2 | 0,5 | 0,0 | 1,3 | -0,1 |
 | Salaire net de prélèvements = (a)-(b)-(c) | 1,2 | 1,2 | 0,0 | 0,0 | 0,3 | 0,3 | 0,9 | 0,9 |
+
+- **Source** : Siasp, Insee. Traitement Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé, hors militaires.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé, hors militaires.
 
 (1) Rapportés à l’effectif total et non à celui des seuls bénéficiaires.
 
@@ -5453,7 +5272,6 @@ Les mesures générales peuvent passer notamment par l’attribution de points e
 
 <!-- p. 118 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 180 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5495,7 +5313,6 @@ Le protocole relatif aux parcours professionnels, aux carrières et aux rémuné
 
 <!-- p. 119 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 181 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5531,14 +5348,11 @@ La rémunération nette moyenne des personnes en place (RMPP) mesure le salaire 
 
 <!-- p. 120 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 182 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
-###### Figure V 3-10 : Proportion d’agents en place en 2016 et 2017 (1) dont le salaire net a diminué en 2017 dans les trois versants de la fonction publique selon le statut ou la situation d’emploi
-
 <!-- tableau id=p120-t219 pages=120 -->
-Figure V 3-10 : Proportion d’agents en place en 2016 et 2017 (1) dont le salaire net a diminué en 2017 dans les trois versants de la fonction publique selon le statut ou la situation d’emploi
+- **Titre** : Figure V 3-10 : Proportion d’agents en place en 2016 et 2017 (1) dont le salaire net a diminué en 2017 dans les trois versants de la fonction publique selon le statut ou la situation d’emploi
 
 |  | FPE (ministères et établissements publics) › Permanents en 2016 et 2017 (en % des effectifs de 2016) | FPE (ministères et établissements publics) › Proportion d’agents dont la RMPP nette a évolué négativement en 2017 (en %) | FPE (ministères et établissements publics) › Proportion d’agents dont la RMPP nette a moins évolué que l’in flation en 2017 (en %) | FPT › Permanents en 2016 et 2017 (en % des effectifs de 2016) | FPT › Proportion d’agents dont la RMPP nette a évolué négativement en 2017 (en %) | FPT › Proportion d’agents dont la RMPP nette a moins évolué que l’in flation en 2017 (en %) | FPH › Permanents en 2016 et 2017 (en % des effectifs de 2016) | FPH › Proportion d’agents dont la RMPP nette a évolué négativement en 2017 (en %) | FPH › Proportion d’agents dont la RMPP nette a moins évolué que l’in flation en 2017 (en %) | Ensemble FP › Permanents en 2016 et 2017 (en % des effectifs de 2016) | Ensemble FP › Proportion d’agents dont la RMPP nette a évolué négativement en 2017 (en %) | Ensemble FP › Proportion d’agents dont la RMPP nette a moins évolué que l’in flation en 2017 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5558,11 +5372,10 @@ Figure V 3-10 : Proportion d’agents en place en 2016 et 2017 (1) dont le salai
 | 40-49 ans | 74,1 | 15,9 | 25,1 | 71,9 | 15,4 | 28,0 | 75,4 | 23,7 | 36,2 | 73,6 | 17,3 | 28,4 |
 | 50-59 ans | 74,3 | 16,9 | 29,1 | 75,2 | 15,0 | 28,9 | 76,4 | 25,2 | 39,5 | 75,1 | 17,8 | 31,1 |
 | 60 ans et plus | 50,2 | 22,7 | 38,2 | 49,6 | 16,3 | 31,2 | 50,3 | 30,4 | 46,5 | 50,0 | 21,4 | 36,8 |
+
+- **Source** : Siasp Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
 <!-- /tableau -->
-
-Source : Siasp Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
 
 (1) Personnes présentes les deux années consécutives (24 mois) chez le même employeur et ayant la même quotité de travail les deux années. Pour la FPT, y compris les agents qui changent artificiellement d’employeur suite à des fusions d’établissements publics de coopération intercommunale (EPCI).
 
@@ -5574,7 +5387,6 @@ Comme chaque année, il existe certains agents qui enregistrent une baisse de le
 
 <!-- p. 121 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 183 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5734,7 +5546,6 @@ Lecture : Dans la FPE, parmi les agents en place en 2016 et 2017, le salaire net
 
 <!-- p. 123 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 185 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5780,7 +5591,6 @@ En 2017, si la structure des emplois8 était restée identique à celle de l’a
 
 <!-- p. 124 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 186 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5791,7 +5601,7 @@ L’évolution du salaire moyen sur une période donnée prend en compte à la f
 Au total, l’impact du solde des entrées et des sorties sur l’évolution du salaire net moyen pèse, comme en 2016, pour -1,1 % sur l’évolution du salaire net.
 
 <!-- tableau id=p124-t386 pages=124 -->
-Figure V 3-13 : Décomposition de l’évolution du salaire moyen dans les trois versants de la fonction publique en 2017 (en %)
+- **Titre** : Figure V 3-13 : Décomposition de l’évolution du salaire moyen dans les trois versants de la fonction publique en 2017 (en %)
 
 | Évolution 2017/2016 (en %) | FPE (ministères et établissements publics) › en euros courants | FPE (ministères et établissements publics) › en euros constants | FPT › en euros courants | FPT › en euros constants | FPH › en euros courants | FPH › en euros constants | Ensemble FP › en euros courants | Ensemble FP › en euros constants |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5805,19 +5615,16 @@ Figure V 3-13 : Décomposition de l’évolution du salaire moyen dans les trois
 | › Salaire net de prélèvements | 1,9 | 0,8 | 2,0 | 0,9 | 1,6 | 0,6 | 1,9 |  |
 | › Salaire brut des personnes en place (1) | 3,8 | 2,8 | 3,2 | 2,1 | 2,7 | 1,6 | 3,4 | 2,3 |
 | › Salaire net des personnes en place (1) | 3,5 | 2,4 | 2,8 | 1,8 | 2,3 | 1,3 | 3,0 | 2,0 |
+
+- **Source** : Siasp Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
+- **Note** : L’effet d’entrées-sorties est calculé par solde entre l’évolution du salaire moyen et l’évolution de la RMPP. L’effet de structure est calculé par différence entre l’évolution du salaire moyen et l’évolution du salaire à structure constante. L’indicateur à structure constante est calculé comme l’évolution de la moyenne à structure constante (indice de Laspeyre). La qualité des informations sur la répartition des agents par échelon étant variable d’un versant à l’autre la structure des emplois est définie en termes de corps, grade et échelon dans la FPE, de grade et statut (fonctionnaires, contractuels, etc.) dans la FPH, et de cadre d’emploi et de statut dans la FPT.
 <!-- /tableau -->
-
-Source : Siasp Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
-
-Note : L’effet d’entrées-sorties est calculé par solde entre l’évolution du salaire moyen et l’évolution de la RMPP. L’effet de structure est calculé par différence entre l’évolution du salaire moyen et l’évolution du salaire à structure constante. L’indicateur à structure constante est calculé comme l’évolution de la moyenne à structure constante (indice de Laspeyre). La qualité des informations sur la répartition des agents par échelon étant variable d’un versant à l’autre la structure des emplois est définie en termes de corps, grade et échelon dans la FPE, de grade et statut (fonctionnaires, contractuels, etc.) dans la FPH, et de cadre d’emploi et de statut dans la FPT.
 
 (1) Rémunération moyenne des personnes présentes les deux années consécutives chez le même employeur et ayant la même quotité de travail les deux années. Pour la FPT, y compris les agents qui changent artificiellement d’employeur suite à des fusions d’établissements publics de coopération intercommunale (EPCI).
 
 <!-- p. 125 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 187 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5835,23 +5642,20 @@ L’écart de rémunération entre les « sortants » et les « entrants » est 
 
 Au total, l’effet de noria s’accroît avec l’écart de rémunération entre entrants et sortants et avec le renouvellement des effectifs. Bien que ce renouvellement soit proportionnellement plus important dans la FPT ou la FPH que dans la FPE, l’écart de rémunération creusé au long de la carrière l’emporte. Toutefois, cet écart étant relativement structurel, c’est l’évolution du volume de renouvellement des effectifs qui explique la plus grande part de la variabilité de l’effet d’entrées-sorties.
 
-###### Figure V 3-E5 : Salaire mensuel moyen des fonctionnaires entrants et sortants de 2015 à 2017 dans chacun des versants de la fonction publique (1)
-
 <!-- tableau id=p125-t522 pages=125 -->
-Figure V 3-E5 : Salaire mensuel moyen des fonctionnaires entrants et sortants de 2015 à 2017 dans chacun des versants de la fonction publique (1)
+- **Titre** : Figure V 3-E5 : Salaire mensuel moyen des fonctionnaires entrants et sortants de 2015 à 2017 dans chacun des versants de la fonction publique (1)
 
 | FPE (ministères et établissements FPT FPH FP publics) Entrants Sortants Entrants Sortants Entrants Sortants Entrants Sortants 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 › Effectifs utilisés pour le calcul des salaires (en 19 832 19 437 20 495 28 521 28 904 31 705 11 986 11 621 16 847 18 728 19 515 22 535 5 203 5 270 4 954 9 833 9 284 11 071 37 020 36 328 42 295 57 077 équivalent temps plein mensualisé) › Salaire mensuel 2 109 2 113 2 141 3 122 3 097 3 173 1 758 1 798 1 824 2 127 2 116 2 185 1 911 1 922 1 957 2 387 2 422 2 461 1 967 1 984 1 993 2 669 net moyen | FPE (ministères et établissements FPT FPH FP publics) Entrants Sortants Entrants Sortants Entrants Sortants Entrants Sortants 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 2015 2016 2017 › 57 703 65 312 › 2 657 2 712 |  |
 | --- | --- | --- |
 | Âge moyen 35 35 34 54 53 54 40 40 42 55 55 56 35 37 37 51 52 54 37 37 38 53 | 54 | 55 |
 
-Source : Siasp Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Fonctionnaires civils. (1) Les entrants de 2016 sont définis comme les fonctionnaires absents de la fonction publique au 31 décembre 2015 et présents au 31 décembre 2016.
+- **Source** : Siasp Insee. Traitements DREES, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Fonctionnaires civils. (1) Les entrants de 2016 sont définis comme les fonctionnaires absents de la fonction publique au 31 décembre 2015 et présents au 31 décembre 2016.
 <!-- /tableau -->
 
 Ces résultats seraient plus précis et plus clairement interprétables, si l’on isolait les agents publics recrutés dans l’année et leur rémunération en éliminant les « faux entrants » constitués par des agents de retour de congé en cours de carrière, et en isolant symétriquement les « faux sortants »Mais cela nécessiterait une information annexe non disponible dans les fichiers courants.
 
 <!-- p. 126 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 188 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5861,10 +5665,8 @@ Le salaire net moyen des agents civils des ministères s’élève à 2 607 eur
 
 En 2017, l’augmentation du salaire net moyen accélère à 1,0 % dans les ministères comme dans les établissements publics (après respectivement +0,2 % et +0,4 %). L’augmentation dans les ministères provient essentiellement de la hausse de la rémunération des fonctionnaires (+1,2 %) qui constituent 83 % de leurs effectifs. La hausse du salaire dans les EPA s’explique aussi par la baisse d’un point en 2017 de la part des bénéficiaires de contrats aidés (9 % en 2017).
 
-###### Figure V 3-14 : Décomposition du salaire mensuel moyen dans la fonction publique de l’État en 2017
-
 <!-- tableau id=p126-t398 pages=126 -->
-Figure V 3-14 : Décomposition du salaire mensuel moyen dans la fonction publique de l’État en 2017
+- **Titre** : Figure V 3-14 : Décomposition du salaire mensuel moyen dans la fonction publique de l’État en 2017
 
 |  | Ministères et établissements publics › Niveau moyen 2017 (en euros) | Ministères et établissements publics › Évolution 2017/2016 en euros constants (en %) | Ministères et établissements publics › Contributions à l’évolution en euros constants du salaire net moyen (en point de %) | Établissements publics › Niveau moyen 2017 (en euros) | Établissements publics › Évolution 2017/2016 en euros constants (en %) | Établissements publics › Contributions à l’évolution en euros constants du salaire net moyen (en point de %) | Ministères › Niveau moyen 2017 (en euros) | Ministères › Évolution 2017/2016 en euros constants (en %) | Ministères › Contributions à l’évolution en euros constants du salaire net moyen (en point de %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5873,11 +5675,10 @@ Figure V 3-14 : Décomposition du salaire mensuel moyen dans la fonction publiqu
 | › – Cotisations sociales salariées(1) (b) | 329 | 3,8 | -0,5 | 326 | 2,3 | -0,3 | 329 | 4,0 | -0,5 |
 | › – CSG et CRDS (c) | 246 | 1,5 | -0,1 | 231 | 1,1 | -0,1 | 250 | 1,3 | -0,1 |
 | Salaire net de prélèvements = (a)-(b)-(c) | 2 556 | 1,0 | 1,0 | 2 392 | 1,0 | 1,0 | 2 607 | 1,0 | 1,0 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, hors militaires, en équivalent temps plein mensualisé.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, hors militaires, en équivalent temps plein mensualisé.
 
 (1) Cotisations vieillesse, maladie, solidarité chômage.
 
@@ -5891,7 +5692,6 @@ L’importance de la rémunération indemnitaire est très variable d’un corps
 
 <!-- p. 127 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 189 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5953,7 +5753,6 @@ Lecture : le salaire net moyen a évolué de +1,2% en euros constants pour les f
 
 <!-- p. 129 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 191 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5995,7 +5794,6 @@ Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en 
 
 <!-- p. 130 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 192 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6043,7 +5841,6 @@ La différence entre l’évolution du traitement brut des personnes en place et
 
 <!-- p. 131 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 193 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6110,7 +5907,6 @@ Note : Attention, l’évolution du salaire moyen brut et de la RMPP brute dans 
 
 <!-- p. 132 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 194 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6118,10 +5914,8 @@ Note : Attention, l’évolution du salaire moyen brut et de la RMPP brute dans 
 
 Le salaire mensuel net moyen des agents territoriaux diffère selon l’employeur : de 1 733 euros en 2017 dans les centres communaux d’action sociale et 1 843 dans les communes, il s’élève en raison de structures différentes à 2 078 euros dans les régions, à 2 159 euros dans les départements et à 2 645  euros dans les services départementaux incendie et secours (SDIS) Ces différences reflètent des structures d’emploi variées ainsi que des sujétions particulières notamment pour les SDIS. Celui des seuls fonctionnaires territoriaux s’élève globalement à 2 026 euros. Les primes (y compris indemnité de résidence et supplément familial de traitement) représentent 22,9 % de la rémunération des fonctionnaires. Cette part diminue légèrement puisqu’elle était de 23,2 % en 2016. Elle varie selon la catégorie : elle représente 29,7 % de la rémunération brute des agents de catégorie A, 23,8 % pour les agents de catégorie B et 21,1 % pour les agents de catégorie C (Figure V 3-19).
 
-###### Figure V 3-19 : Décomposition du salaire mensuel moyen des fonctionnaires civils de la fonction publique territoriale en 2017
-
 <!-- tableau id=p132-t390 pages=132 -->
-Figure V 3-19 : Décomposition du salaire mensuel moyen des fonctionnaires civils de la fonction publique territoriale en 2017
+- **Titre** : Figure V 3-19 : Décomposition du salaire mensuel moyen des fonctionnaires civils de la fonction publique territoriale en 2017
 
 |  | Niveau moyen 2016 (en euros) | Ensemble Niveau moyen 2017 (en euros) | Ensemble Évolution 2017/2016 en euros constants (en %) | Contributions à l’évolution en euros constants du salaire net moyen (en point de %) | Niveau moyen 2016 (en euros) | Catégorie Niveau moyen 2017 (en euros) | A Évolution 2017/2016 en euros constants (en %) | Contributions à l’évolution en euros constants du salaire net moyen (en point de %) | Niveau moyen 2016 (en euros) | Catégorie Niveau moyen 2017 (en euros) | B Évolution 2017/2016 en euros constants (en %) | Contributions à l’évolution en euros constants du salaire net moyen (en point de %) | Niveau moyen 2016 (en euros) | Catégorie Niveau moyen 2017 (en euros) | C Évolution 2017/2016 en euros constants (en %) | Contributions à l’évolution en euros constants du salaire net moyen (en point de %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6134,11 +5928,10 @@ Figure V 3-19 : Décomposition du salaire mensuel moyen des fonctionnaires civil
 | › – Cotisations sociales salariales (b) | 224 | 237 | 4,7 | -0,5 | 353 | 374 | 4,9 | -0,5 | 266 | 279 | 3,8 | -0,4 | 199 | 211 | 4,9 | -0,6 |
 | › – CSG et CRDS (c) | 188 | 193 | 1,5 | -0,2 | 311 | 320 | 2,0 | -0,2 | 220 | 225 | 1,0 | -0,1 | 166 | 170 | 1,5 | -0,1 |
 | Salaire net de prélèvements = (a)-(b)-(c) | 1 985 | 2 026 | 1,0 | 1,0 | 3 297 | 3 385 | 1,6 | 1,6 | 2 319 | 2 358 | 0,6 | 0,6 | 1 752 | 1 789 | 1,1 | 1,1 |
+
+- **Source** : Siasp, Insee. Traitement DGCL – Département des études et des statistiques locales.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors militaires, apprentis et assistants maternels et familiaux.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGCL – Département des études et des statistiques locales.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors militaires, apprentis et assistants maternels et familiaux.
 
 (1) Cotisations vieillesse, maladie, solidarité chômage.
 
@@ -6146,7 +5939,6 @@ Lecture : Le salaire net moyen a évolué de +1,0 % en euros constants pour les 
 
 <!-- p. 133 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 195 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6156,10 +5948,8 @@ En 2017, c’est dans les régions que l’évolution du salaire net moyen des a
 
 En euros constants, l’évolution de la rémunération moyenne nette des personnes en place (RMPP) augmente de façon plus dynamique qu’en 2016 quel que soit le type de collectivités. Il n’y a pas de grandes disparités entre les différentes catégories d’employeurs. La hausse est légèrement plus marquée dans les EPCI à fiscalité propre (+1,9 % en euros constants contre +1,8 % pour l’ensemble de la FPT). En revanche, l’augmentation de la RMPP est plus faible dans les CCAS et caisses des écoles, les services d’incendie et secours (SDIS) et les départements (respectivement +1,4 %, +1,5 % et +1,6 % en euros constants). C’est au sein des SDIS et des départements que la part des agents présents tout au long des vingt-quatre mois de 2016 et 2017 est la plus élevée (respectivement 88 % et 72 % des effectifs de 2016 présents en 2017).
 
-###### Figure V 3-20 : Évolution des salaires mensuels nets moyens et de la RMPP nette en 2017 dans la fonction publique territoriale selon le type de collectivité
-
 <!-- tableau id=p133-t458 pages=133 -->
-Figure V 3-20 : Évolution des salaires mensuels nets moyens et de la RMPP nette en 2017 dans la fonction publique territoriale selon le type de collectivité
+- **Titre** : Figure V 3-20 : Évolution des salaires mensuels nets moyens et de la RMPP nette en 2017 dans la fonction publique territoriale selon le type de collectivité
 
 |  | Effectifs (en équivalent temps plein mensualisé) › Structure des effectifs 2017 (en %) | Effectifs (en équivalent temps plein mensualisé) › Évolution 2017/2016 (en %) | Salaire mensuel moyen net de prélèvements en 2017 | Évolution du salaire net moyen 2017/2016 (en %) › En euros courants | Évolution du salaire net moyen 2017/2016 (en %) › En euros constants | RMPP nette 2017/2016 (1) › Proportion des agents de 2016 présents en 2017 (en %) | RMPP nette 2017/2016 (1) › Évolution de la rémunération en euros courants (en %) | RMPP nette 2017/2016 (1) › Évolution de la rémunération en euros constants (en %) | RMPP nette 2017/2016 (1) › Proportion d'agents dont la RMPP nette a moins évolué que l'indice des prix à la consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6172,11 +5962,10 @@ Figure V 3-20 : Évolution des salaires mensuels nets moyens et de la RMPP nette
 | Services départementaux d'incendie et de secours | 2,9 | -0,6 | 2 645 | 1,8 | 0,8 | 88,2 | 2,6 | 1,5 | 26,7 |
 | Régions | 4,8 | 0,2 | 2 078 | 2,4 | 1,4 | 69,5 | 2,9 | 1,8 | 27,0 |
 | Autres collectivités locales | 1,2 | 1,1 | 2 154 | 1,4 | 0,4 | 48,3 | 3,0 | 1,9 | 27,0 |
+
+- **Source** : Siasp Insee. Traitement DGCL – Département des études et des statistiques locales.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires et assistants maternels et familiaux.
 <!-- /tableau -->
-
-Source : Siasp Insee. Traitement DGCL – Département des études et des statistiques locales.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires et assistants maternels et familiaux.
 
 (1) Rémunération moyenne des personnes présentes les deux années consécutives (24 mois) chez le même employeur et ayant la même quotité de travail les deux années. Pour la FPT, y compris les agents qui changent artificiellement d’employeur suite à des fusions d’établissements publics de coopération intercommunale (EPCI).
 
@@ -6184,7 +5973,6 @@ Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris
 
 <!-- p. 134 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 196 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6194,10 +5982,8 @@ Au sein de la FPH, le salaire net moyen progresse de 0,3 % en euros constants po
 
 Hormis pour les personnels éducatifs et sociaux, les salaires nets moyens sont inférieurs dans les établissements médico-sociaux à ceux observés dans les hôpitaux publics (Figure V 3-21). Que ce soit dans les hôpitaux publics ou dans les établissements médico-sociaux, les médecins sont les mieux rémunérés (5 557euros nets en moyenne dans la FPH avec 5 570 euros nets dans les hôpitaux et 4 715 euros nets dans les ETMS). Ce sont également les médecins qui bénéficient de l’évolution la plus favorable de la RMPP nette réelle avec +1,8 % (Figure  V 3-22). Les personnels médico-techniques, avec 2 296 euros nets, ont le salaire moyen le plus élevé parmi le personnel non médical. En moyenne, ce sont les personnels techniques et ouvriers qui ont les niveaux de rémunération les plus faibles (1 905 euros nets par mois). La dispersion des salaires nets, mesurée par le rapport inter-déciles, est relativement homogène entre les filières non médicales, entre 1,8 et 1,9.
 
-###### Figure V 3-21 : Salaire net moyen et RMPP nette par filières d’emploi et secteurs en 2017 dans les hôpitaux publics et dans les établissements médico-sociaux
-
 <!-- tableau id=p134-t445 pages=134 -->
-Figure V 3-21 : Salaire net moyen et RMPP nette par filières d’emploi et secteurs en 2017 dans les hôpitaux publics et dans les établissements médico-sociaux
+- **Titre** : Figure V 3-21 : Salaire net moyen et RMPP nette par filières d’emploi et secteurs en 2017 dans les hôpitaux publics et dans les établissements médico-sociaux
 
 |  | Hôpitaux publics › Salaire net moyen | Hôpitaux publics › Part des emplois en 2017 (en %) | Hôpitaux publics › Évolution de la RMPP nette en euros constants | Hôpitaux publics › Part des présents en 2016 et 2017 parmi les présents en 2016 (en %) | Hôpitaux publics › Âge moyen au 31/12/2017 | Établissements médico-sociaux › Salaire net moyen | Établissements médico-sociaux › Part des emplois en 2017 (en %) | Établissements médico-sociaux › Évolution de la RMPP nette en euros constants | Établissements médico-sociaux › Part des présents en 2016 et 2017 parmi les présents en 2016 (en %) | Établissements médico-sociaux › Âge moyen au 31/12/2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6208,11 +5994,10 @@ Figure V 3-21 : Salaire net moyen et RMPP nette par filières d’emploi et sect
 | Personnels techniques et ouvriers | 1 937 | 11,0 | 1,3 | 75,3 | 44,7 | 1 699 | 12,0 | 0,8 | 70,6 | 46,0 |
 | Médecins | 5 570 | 8,1 | 1,8 | 64,1 | 47,3 | 4 715 | 0,9 | 1,1 | 45,2 | 55,1 |
 | Non ventilés | 2 208 | 0,2 | 2,2 | 31,9 | 47,5 | 1 605 | 2,5 | 1,4 | 20,5 | 41,1 |
+
+- **Source** : Siasp Insee. Traitement DREES.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors bénéficiaires de contrats aidés, internes, externes, et assistants maternels et familiaux.
 <!-- /tableau -->
-
-Source : Siasp Insee. Traitement DREES.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors bénéficiaires de contrats aidés, internes, externes, et assistants maternels et familiaux.
 
 Dans la FPH, la rémunération moyenne des personnels médico-techniques et des personnels des services de soins est restée stable en euros constants (voir Figure V 3-22). Elle a diminué pour les personnels de direction et administratifs (-0,3 %) et augmenté pour les personnels des autres filières d’emplois (+0,2 % pour les personnels éducatifs et sociaux et +0,4 % pour les personnels techniques et ouvriers et les médecins).
 
@@ -6220,14 +6005,11 @@ La part des agents pris en compte dans le calcul de la RMPP (c’est-à-dire qui
 
 <!-- p. 135 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 197 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
-###### Figure V 3-22 : Distribution des salaires nets par filières d’emploi du personnel de la FPH en 2017
-
 <!-- tableau id=p135-t206 pages=135 -->
-Figure V 3-22 : Distribution des salaires nets par filières d’emploi du personnel de la FPH en 2017
+- **Titre** : Figure V 3-22 : Distribution des salaires nets par filières d’emploi du personnel de la FPH en 2017
 
 |  | Salaire net en EQTP › Moyenne | Salaire net en EQTP › Évolution en euros constants | Salaire net en EQTP › D1 | Salaire net en EQTP › D5 | Salaire net en EQTP › D9 | Salaire net en EQTP › D9/D1 | Évolution de la RMPP nette entre 2016 et 2017 en euros constants |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6237,16 +6019,14 @@ Figure V 3-22 : Distribution des salaires nets par filières d’emploi du perso
 | Personnels éducatifs et sociaux | 2 019 | 0,2 | 1 443 | 1 942 | 2 626 | 1,8 | 1,7 |
 | Personnels techniques et ouvriers | 1 905 | 0,4 | 1 420 | 1 724 | 2 572 | 1,8 | 1,2 |
 | Médecins | 5 557 | 0,4 | 3 018 | 5 442 | 8 015 | 2,7 | 1,8 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DREES. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors bénéficiaires de contrats aidés, internes, externes, et assistants maternels et familiaux.
+- **Source** : Siasp, Insee. Traitement DREES. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé. Hors bénéficiaires de contrats aidés, internes, externes, et assistants maternels et familiaux.
+<!-- /tableau -->
 
 Le pouvoir d’achat de la RMPP nette a augmenté de +1,3 % dans les hôpitaux public (après +1,6 %) et de 1,0 % dans les ETMS, comme en 2016. La RMPP nette a diminué pour 23,6 % des agents des hôpitaux public et pour 23,4 % des agents des ETMS en euros courants et en pouvoir d’achat pour 36,2 % des agents en place dans les hôpitaux public (-2,2 points) et pour 35,6 % dans les ETMS (-6 points).
 
-###### Figure V 3-23 : Proportion d’agents en place en 2016 et 2017 dans la FPH dont le salaire net a diminué en 2017 selon le secteur et le statut ou la situation d’emploi
-
 <!-- tableau id=p135-t433 pages=135 -->
-Figure V 3-23 : Proportion d’agents en place en 2016 et 2017 dans la FPH dont le salaire net a diminué en 2017 selon le secteur et le statut ou la situation d’emploi
+- **Titre** : Figure V 3-23 : Proportion d’agents en place en 2016 et 2017 dans la FPH dont le salaire net a diminué en 2017 selon le secteur et le statut ou la situation d’emploi
 
 |  | Hôpitaux › (1) Évolution de la RMPP nette en euros constants | Hôpitaux › Permanents en 2016 et 2017 (en % des effectifs de 2016) | Hôpitaux › Proportion d’agents dont la RMPP nette a évolué négativement en 2017 (en %) | Hôpitaux › Proportion d’agents dont la RMPP nette a moins évolué que l’in flation en 2017 (en %) | Établissements médico-sociaux › Évolution de la RMPP(1) nette en euros constants | Établissements médico-sociaux › Permanents en 2016 et 2017 (en % des effectifs de 2016) | Établissements médico-sociaux › Proportion d’agents dont la RMPP nette a évolué négativement en 2017 (en %) | Établissements médico-sociaux › Proportion d’agents dont la RMPP nette a moins évolué que l’in flation en 2017 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6266,13 +6046,12 @@ Figure V 3-23 : Proportion d’agents en place en 2016 et 2017 dans la FPH dont 
 | 40-49 ans | 1,3 | 76,2 | 23,6 | 36,2 | 1,0 | 70,1 | 24,0 | 36,1 |
 | 50-59 ans | 0,7 | 77,1 | 25,4 | 39,8 | 0,6 | 71,5 | 24,3 | 37,2 |
 | 60 ans et plus | -0,2 | 51,0 | 31,1 | 47,2 | 0,2 | 44,2 | 24,1 | 39,9 |
-<!-- /tableau -->
 
-Source : Siasp Insee. Traitements DREES. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors internes, externes, et assistants maternels et familiaux. (1) Rémunération des personnes présentes les deux années consécutives chez le même employeur et ayant la même quotité de travail les deux années. Lecture : 67,5 % des agents présents dans les hôpitaux en 2016 ont été présents avec la même quotité de travail et chez le même employeur tout au long de 2016 et 2017. Le salaire net a diminué pour 23,6 % de ces agents et pour 36,2 % d’entre eux a évolué moins vite que l’inflation.
+- **Source** : Siasp Insee. Traitements DREES. Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors internes, externes, et assistants maternels et familiaux. (1) Rémunération des personnes présentes les deux années consécutives chez le même employeur et ayant la même quotité de travail les deux années. Lecture : 67,5 % des agents présents dans les hôpitaux en 2016 ont été présents avec la même quotité de travail et chez le même employeur tout au long de 2016 et 2017. Le salaire net a diminué pour 23,6 % de ces agents et pour 36,2 % d’entre eux a évolué moins vite que l’inflation.
+<!-- /tableau -->
 
 <!-- p. 136 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 198 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6286,14 +6065,11 @@ Dans les deux secteurs, la part des primes et rémunérations annexes dans la r�
 
 <!-- p. 137 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 199 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
-###### Figure V 3-24 : Décomposition du salaire mensuel moyen des fonctionnaires de la fonction publique hospitalière en 2017
-
 <!-- tableau id=p137-t219 pages=137 -->
-Figure V 3-24 : Décomposition du salaire mensuel moyen des fonctionnaires de la fonction publique hospitalière en 2017
+- **Titre** : Figure V 3-24 : Décomposition du salaire mensuel moyen des fonctionnaires de la fonction publique hospitalière en 2017
 
 |  | Niveau moyen 2017 (en euros) | Ensemble Niveau moyen 2016 (en euros) | Ensemble Évolution 2017/2016 en euros constants (en %) | Contributions à l’évolution en euros constants du salaire net moyen (en point de %) | Niveau moyen 2017 (en euros) | Catégorie Niveau moyen 2016 (en euros) | A Évolution 2017/2016 en euros constants (en %) | Contributions à l’évolution en euros constants du salaire net moyen (en point de %) FPH | Niveau moyen 2017 (en euros) FPH | Catégorie Niveau moyen 2016 (en euros) | B Évolution 2017/2016 en euros constants (en %) | Contributions à l’évolution en euros constants du salaire net moyen (en point de %) | Niveau moyen 2017 (en euros) | Catégorie Niveau moyen 2016 (en euros) | C Évolution 2017/2016 en euros constants (en %) | Contributions à l’évolution en euros constants du salaire net moyen (en point de %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6323,11 +6099,10 @@ Figure V 3-24 : Décomposition du salaire mensuel moyen des fonctionnaires de la
 | – Cotisations sociales salariales (1) (b) | 229 | 216 | 4,9 | -0,6 | 308 | 296 | 3,0 | -0,3 | 269 | 256 | 4,0 | -0,5 | 210 | 197 | 5,5 | -0,6 |
 | – CSG et CRDS (c) | 186 | 183 | 0,6 | -0,1 | 266 | 266 |  | 0,1 | 211 | 208 | 0,4 | 0,0 | 170 | 167 | 0,8 | -0,1 |
 | Salaire net de prélèvements = (a)-(b)-(c) | 1956 1931 |  | 0,3 | 0,3 | 2818 | 2821 | -1,1 | -1,1 | 2204 | 2183 | -0,1 | -0,1 | 1788 | 1763 | 0,4 | 0,4 |
+
+- **Source** : Siasp Insee. Traitement DREES.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé.
 <!-- /tableau -->
-
-Source : Siasp Insee. Traitement DREES.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équivalent temps plein mensualisé.
 
 (1) Cotisations retraite et contribution exceptionnelle de solidarité.
 
@@ -6335,7 +6110,6 @@ Lecture : Le salaire net moyen a augmenté de 0,3 % en euros constants pour les 
 
 <!-- p. 138 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 200 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6361,14 +6135,11 @@ Contrairement aux années précédentes, les femmes sont moins nombreuses (47 %)
 
 <!-- p. 139 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 201 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
-###### Figure V 3-A1-1 : Bilan des versements Gipa effectués en 2018 dans les ministères (hors militaires, établissements publics et enseignement privé)
-
 <!-- tableau id=p139-t225 pages=139 -->
-Figure V 3-A1-1 : Bilan des versements Gipa effectués en 2018 dans les ministères (hors militaires, établissements publics et enseignement privé)
+- **Titre** : Figure V 3-A1-1 : Bilan des versements Gipa effectués en 2018 dans les ministères (hors militaires, établissements publics et enseignement privé)
 
 |  | Part dans l’effectif bénéficiaire (en %) | Montant total (en million d’euros) | Montant moyen par agent (en euros) | Montant du premier décile (en euros) | Montant médian (en euros) | Montant du neuvième décile (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6388,13 +6159,11 @@ Figure V 3-A1-1 : Bilan des versements Gipa effectués en 2018 dans les ministè
 | 55 ans et plus | 70,7 | 4,2 | 415 | 84 | 470 | 578 |
 | Hommes | 53,0 | 3,1 | 410 | 84 | 470 | 578 |
 | Femmes | 47,0 | 2,6 | 396 | 86 | 418 | 578 |
+
+- **Source** : Fichiers ON, DGFiP. Traitement DGAFP – Dessi.
+- **Champ** : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Agents civils des ministères (hors militaires, enseignement privé sous contrat et établissements publics administratifs), y compris universités passées au régime des compétences élargies pour permettre la comparaison des données.
+- **Lecture** : Les agents fonctionnaires de catégorie A représentent 75,8 % de l’effectif bénéficiaire de la Gipa versée en 2018 ; le montant total perçu par cette catégorie d’agents s’élève à 4,8 millions d’euros, ce qui représente un montant moyen perçu par agent de 443 euros. En termes de distribution, 10 % des fonctionnaires de catégorie A ont perçu un montant de Gipa de moins de 319 euros, 50 % des fonctionnaires de catégorie A ont perçu moins de 470 euros et 90 % des fonctionnaires de catégorie A ont perçu moins de 578 euros.
 <!-- /tableau -->
-
-Source : Fichiers ON, DGFiP. Traitement DGAFP – Dessi.
-
-Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Agents civils des ministères (hors militaires, enseignement privé sous contrat et établissements publics administratifs), y compris universités passées au régime des compétences élargies pour permettre la comparaison des données.
-
-Lecture : Les agents fonctionnaires de catégorie A représentent 75,8 % de l’effectif bénéficiaire de la Gipa versée en 2018 ; le montant total perçu par cette catégorie d’agents s’élève à 4,8 millions d’euros, ce qui représente un montant moyen perçu par agent de 443 euros. En termes de distribution, 10 % des fonctionnaires de catégorie A ont perçu un montant de Gipa de moins de 319  euros, 50 % des fonctionnaires de catégorie  A ont perçu moins de 470  euros et 90 % des fonctionnaires de catégorie A ont perçu moins de 578 euros.
 
 Les agents de catégorie A sont les premiers bénéficiaires de la Gipa versée en 2018 (76 %), 3,3 % sont des agents de catégorie B, et 0,7 % des agents de catégorie C (la catégorie de 4,1 % des fonctionnaires percevant cette indemnité est indéterminée).
 
@@ -6406,7 +6175,6 @@ Le montant moyen versé augmente avec l’âge pour atteindre 415 euros en moye
 
 <!-- p. 140 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 202 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6462,7 +6230,6 @@ Sur le périmètre ministériel, 0,8 million d’euros a été versé en 2018 a
 
 <!-- p. 141 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 203 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6512,7 +6279,6 @@ Note : Le montant versé au titre de la Gipa en 2019 est calculé sur la base de
 
 <!-- p. 142 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 204 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6540,14 +6306,11 @@ Près d’un homme sur dix bénéficie d’une indemnisation des jours de congé
 
 <!-- p. 143 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 205 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
-###### Figure V 3-A2-1 : Bilan de la mesure de rachat de jours RTT ou de congés annuels dans la FPE (ministères) en 2018
-
 <!-- tableau id=p143-t223 pages=143 -->
-Figure V 3-A2-1 : Bilan de la mesure de rachat de jours RTT ou de congés annuels dans la FPE (ministères) en 2018
+- **Titre** : Figure V 3-A2-1 : Bilan de la mesure de rachat de jours RTT ou de congés annuels dans la FPE (ministères) en 2018
 
 | Part dans l'effectif bénéficiaire (en %) | Montant total (en million d'euros) | Montant annuel moyen (en euros) | Montant annuel du premier décile (en euros) | Montant annuel médian (en euros) | Montant annuel du neuvième décile (en euros) |
 | --- | --- | --- | --- | --- | --- |
@@ -6614,7 +6377,6 @@ Sur les huit premiers mois de l’année 2019, le nombre de bénéficiaires de r
 
 <!-- p. 144 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 206 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6664,10 +6426,8 @@ Parmi les agents civils des ministères et des universités en 2018, 6 900 ont a
 
 Dans la fonction publique territoriale, fin 2015, on comptabilise environ 468 600  agents (voir Figure V 3-A2-3) ayant un compte épargne-temps, ouvert depuis la mise en place du dispositif en août 2004. Parmi eux, 79 300 agents ont ouverts un CET au cours de l’année 2015.
 
-###### Figure V 3-A2-3 : Nombre de CET, d’agents bénéficiaires, et de jours indemnisés dans la FPT au 31 décembre 2015
-
 <!-- tableau id=p144-t608 pages=144 -->
-Figure V 3-A2-3 : Nombre de CET, d’agents bénéficiaires, et de jours indemnisés dans la FPT au 31 décembre 2015
+- **Titre** : Figure V 3-A2-3 : Nombre de CET, d’agents bénéficiaires, et de jours indemnisés dans la FPT au 31 décembre 2015
 
 |  |  |
 | --- | --- |
@@ -6677,15 +6437,14 @@ Figure V 3-A2-3 : Nombre de CET, d’agents bénéficiaires, et de jours indemni
 | Nombre de jours en stock au 31/12 | 7 230 200 |
 | Nombre de jours indemnisés ou rachetés | 193 300 |
 | Nombre de jours versés au RAFP (1) | 11 400 |
-<!-- /tableau -->
 
-Source : bilans sociaux FPT, DGCL.
+- **Source** : bilans sociaux FPT, DGCL.
+<!-- /tableau -->
 
 (1) RAFP : retraite additionnelle de la fonction publique..
 
 <!-- p. 145 -->
 <!-- entete-page: Vues d'ensemble -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 207 -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6761,7 +6520,6 @@ La baisse est particulièrement marquée parmi le personnel médical. Elle s’e
 
 <!-- p. 146 -->
 <!-- entete-page: 3 Vues d'ensemble -->
-<!-- pied-page: 208 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6804,7 +6562,6 @@ La baisse est particulièrement marquée parmi le personnel médical. Elle s’e
 - Vroylandt T. et Paliod N. (2017), « Les assistant·e·s maternel·le·s ont gagné en moyenne 1 108 euros en juin 2014 », Études et Résultats no 1020, Drees.
 
 <!-- p. 147 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 283 -->
 
 ###### FICHES THÉMATIQUES
 
@@ -6822,7 +6579,6 @@ La baisse est particulièrement marquée parmi le personnel médical. Elle s’e
 <!-- /sommaire -->
 
 <!-- p. 149 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 285 -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -6843,7 +6599,6 @@ La baisse est particulièrement marquée parmi le personnel médical. Elle s’e
 ###### Fonction publique hospitalière 1.6
 
 <!-- p. 151 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 287 -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -6874,7 +6629,6 @@ Les résultats antérieurs à 2009 relatifs à la fonction publique de l’État
 * De nouvelles informations permettant de mieux caractériser les agents de la fonction publique ont été introduites dans les DADS (norme « DADS-U ») à partir de l’année 2006 : portant en particulier sur le statut et l’activité des agents, elles permettent de mieux caractériser les emplois principaux ou secondaires et ainsi d’améliorer la qualité des résultats.
 
 <!-- p. 152 -->
-<!-- pied-page: 288 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -6891,7 +6645,6 @@ quand ils sont suffisamment explicites, elle n’a pas permis de produire des r�
 L’ensemble des figures présentées dans les fiches thématiques sont disponibles au format Excel sur le site Internet : https://www.fonction-publique.gouv.fr, rubrique Statistiques / Rapports annuels, ainsi que, pour les figures marquées du signe , dans la rubrique Séries longues, pour disposer de résultats avec la plus grande profondeur historique possible.
 
 <!-- p. 153 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 289 -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7010,7 +6763,6 @@ Administrations publiques (APU) au sens des comptes nationaux
 (2) Caisse des dépôts et consignations : assimilée à EPA, mais relevant de codification Sirene 74 (Autres personnes morales de droit administratif).
 
 <!-- p. 154 -->
-<!-- pied-page: 290 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7019,7 +6771,7 @@ Administrations publiques (APU) au sens des comptes nationaux
 ###### 1.1 Effectifs et principales caractéristiques de l’emploi public
 
 <!-- tableau id=p154-t227 pages=154 -->
-Figure 1.1-2 : Ventilation des effectifs salariés au 31 décembre 2016 en France (métropole + DOM), salariés à titre principal (en milliers)
+- **Titre** : Figure 1.1-2 : Ventilation des effectifs salariés au 31 décembre 2016 en France (métropole + DOM), salariés à titre principal (en milliers)
 
 |  | Statut juridique de l’employeur | Statut juridique de l’employeur | Statut juridique de l’employeur | Statut de recrutement de droit commun de l’agent | Statut de recrutement de droit commun de l’agent | Statut de recrutement de droit commun de l’agent | Statut de recrutement de droit commun de l’agent | Statut de recrutement de droit commun de l’agent | Statut de recrutement de droit commun de l’agent |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7068,31 +6820,26 @@ Sources : Siasp, DADS, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi
 CA = contrats aidés.
 
 <!-- p. 155 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 291 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.1 Effectifs et principales caractéristiques de l’emploi public 1
 
-###### Figure 1.1-3 : L’emploi public selon différents concepts au 31 décembre 2016 en France (métropole + DOM)
-
 <!-- tableau id=p155-t219 pages=155 -->
-Figure 1.1-3 : L’emploi public selon différents concepts au 31 décembre 2016 en France (métropole + DOM)
+- **Titre** : Figure 1.1-3 : L’emploi public selon différents concepts au 31 décembre 2016 en France (métropole + DOM)
 
 |  | Effectifs des « administrations publiques » | Effectifs de droit public Colonne 1 et lignes 1 à 5 | Effectifs de la fonction publique métropole et DOM Colonne 1 et lignes 1+2+3 |
 | --- | --- | --- | --- |
 | Total y compris contrats aidés | 6 100 300 | 5 681 400 | 5 672 100 |
 | Total hors contrats aidés |  | 5 491 800 | 5 482 800 |
+
+- **Source** : Siasp, DADS, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi.
+- **Champ** : France entière : métropole et DOM (hors Mayotte), hors COM et étranger.
 <!-- /tableau -->
-
-Sources : Siasp, DADS, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi.
-
-Champ : France entière : métropole et DOM (hors Mayotte), hors COM et étranger.
 
 Les chiffres sont arrondis à la centaine. Le total et les évolutions sont calculés sur les données initiales.
 
 <!-- p. 156 -->
-<!-- pied-page: 292 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7257,14 +7004,13 @@ Sources : Siasp, DADS, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi.
 CA = contrats aidés.
 
 <!-- p. 157 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 293 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.1 Effectifs et principales caractéristiques de l’emploi public 1
 
 <!-- tableau id=p157-t227 pages=157 -->
-Figure 1.1-5 : Administrations publiques (dans une approche économique) et fonction publique (dans une approche juridique) au 31 décembre 2016 en France (métropole + DOM) (en milliers)
+- **Titre** : Figure 1.1-5 : Administrations publiques (dans une approche économique) et fonction publique (dans une approche juridique) au 31 décembre 2016 en France (métropole + DOM) (en milliers)
 
 |  | Organismes non marchands métropole + DOM yc CA | Organismes marchands yc CA | Total yc CA | Total hors contrats aidés |
 | --- | --- | --- | --- | --- |
@@ -7275,11 +7021,10 @@ Figure 1.1-5 : Administrations publiques (dans une approche économique) et fonc
 | dont autres APU en organismes publics (2) | 107 800 |  |  |  |
 | dont autres APU en organismes privés (3) | 434 600 |  |  |  |
 | Total des administrations publiques | 6 100 300 |  |  |  |
+
+- **Source** : Siasp, DADS, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi.
+- **Champ** : France entière : métropole et DOM (hors Mayotte), hors COM et étranger.
 <!-- /tableau -->
-
-Sources : Siasp, DADS, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi.
-
-Champ : France entière : métropole et DOM (hors Mayotte), hors COM et étranger.
 
 CA = contrats aidés.
 
@@ -7326,7 +7071,6 @@ Sources : Siasp, DADS, Recme, Insee ; enquête SAE, Drees. Traitement DGAFP – 
 Champ : France entière : métropole et DOM (hors Mayotte), hors COM et étranger.
 
 <!-- p. 158 -->
-<!-- pied-page: 294 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7334,10 +7078,8 @@ Champ : France entière : métropole et DOM (hors Mayotte), hors COM et étrange
 
 ###### 1.1 Effectifs et principales caractéristiques de l’emploi public
 
-###### Figure 1.1-7 : Nombre de bénéficiaires de contrats aidés de la fonction publique en 2016 et en 2017
-
 <!-- tableau id=p158-t219 pages=158 -->
-Figure 1.1-7 : Nombre de bénéficiaires de contrats aidés de la fonction publique en 2016 et en 2017
+- **Titre** : Figure 1.1-7 : Nombre de bénéficiaires de contrats aidés de la fonction publique en 2016 et en 2017
 
 | Fonction publique de l’État | Ministères Dont ministères de l’enseignement Dont ministère de l’Intérieur EPA de la FPE Dont EPA rattachés aux ministères de l’enseignement (1) Dont EPA rattachés au ministère de l’Intérieur | Fin 2016 Fin 2017 › 2,3 2,3 0,0 0,0 2,3 2,3 74,0 54,5 70,5 52,2 0,0 0,0 | Évolution 2016/2017 (%) |
 | --- | --- | --- | --- |
@@ -7347,25 +7089,23 @@ Figure 1.1-7 : Nombre de bénéficiaires de contrats aidés de la fonction publi
 | › Fonction publique hospitalière | Hôpitaux Établissements d’hébergement pour personnes âgées Autres établissements médico-sociaux | 13,1 8,0 7,5 5,4 1,0 0,9 |  |
 | › | Total FPH | 21,6 14,2 | -34,0 |
 | Total FP |  | 189,3 138,8 | -26,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, bénéficiaires de contrats aidés, situés en métropole et DOM (hors Mayotte), hors COM et étranger.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, bénéficiaires de contrats aidés, situés en métropole et DOM (hors Mayotte), hors COM et étranger.
 
 (1) Les bénéficiaires de contrats aidés travaillent pour l’essentiel dans les établissements publics locaux d’enseignement (EPLE).
 
 Note : Un retraitement de la base des déclarations d’employeurs de contrats aidés à l’Agence de services et de paiement (ASP) centralisées par la Dares et de la base Siasp de l’Insee conduit à reclasser environ 20 000 assistants d’éducation, de droit public, employés par certains établissements publics locaux d’enseignement en contrats non aidés en 2017. La base ASP constitue la référence pour le recensement des contrats aidés car c’est la déclaration qui déclenche le paiement des aides. La base Siasp constitue la référence de l’emploi public. Une correction similaire a aussi été apportée dans Siasp entre 2011 et 2016.
 
 <!-- p. 159 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 295 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.1 Effectifs et principales caractéristiques de l’emploi public 1
 
 <!-- tableau id=p159-t213 pages=159 -->
-Figure 1.1-8 : Fonction publique, service public et emploi total au 31 décembre (en milliers)
+- **Titre** : Figure 1.1-8 : Fonction publique, service public et emploi total au 31 décembre (en milliers)
 
 |  |  | 2015 | 2016 |
 | --- | --- | --- | --- |
@@ -7394,11 +7134,10 @@ Figure 1.1-8 : Fonction publique, service public et emploi total au 31 décembre
 |  | Total | 574 | 554 |
 | › Emploi privé hors service public (secteur marchand) | Total | 20 498 | 20 717 |
 | › Emploi total (salariés et non salariés) | Total (6) | 27 336 | 27 539 |
+
+- **Source** : Siasp, DADS, Recme, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi.
+- **Champ** : Métropole et DOM. COM et étranger compris pour les services de l’État.
 <!-- /tableau -->
-
-Sources : Siasp, DADS, Recme, Insee ; enquête SAE, Drees. Traitement DGAFP – Dessi.
-
-Champ : Métropole et DOM. COM et étranger compris pour les services de l’État.
 
 (1) Y compris les enseignants et documentalistes des établissements privés sous contrat (143 000 en 2016).
 
@@ -7413,7 +7152,6 @@ Champ : Métropole et DOM. COM et étranger compris pour les services de l’Ét
 (6) Différents concepts d’emploi coexistent. Celui retenu ici est « l’emploi total » qui comprend les salariés et les non-salariés en France entière, hors chômeurs, et qui constitue la référence la plus courante pour les comparaisons internationales.
 
 <!-- p. 160 -->
-<!-- pied-page: 296 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7422,7 +7160,7 @@ Champ : Métropole et DOM. COM et étranger compris pour les services de l’Ét
 ###### 1.2 Ensemble fonction publique
 
 <!-- tableau id=p160-t227 pages=160 -->
-Figure 1.2-1 : Effectifs physiques au 31 décembre et en équivalent temps plein par versant de la fonction publique (en milliers)
+- **Titre** : Figure 1.2-1 : Effectifs physiques au 31 décembre et en équivalent temps plein par versant de la fonction publique (en milliers)
 
 |  | 2016(1) › y.c. contrats aidés | 2016(1) › hors contrats aidés | 2017 › y.c. contrats aidés | 2017 › hors contrats aidés | Évolution 2017/2016 (en %) › y.c. contrats aidés | Évolution 2017/2016 (en %) › hors contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7435,11 +7173,10 @@ Figure 1.2-1 : Effectifs physiques au 31 décembre et en équivalent temps plein
 | FPT | 1 836,8 | 1 761,8 | 1 837,6 | 1 770,9 | \+0,0 | \+0,5 |
 | FPH | 1 105,9 | 1 088,2 | 1 109,6 | 1 094,7 | \+0,3 | \+0,6 |
 | Ensemble | 5 307,9 | 5 164,0 | 5 329,6 | 5 202,1 | \+0,4 | \+0,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -7447,10 +7184,8 @@ Champ : emplois principaux, tous statuts, situés en métropole et DOM (hors May
 
 (3) Tous postes actifs dans l’année.
 
-###### Figure 1.2-2 : Effectifs physiques par type d’employeur dans les trois versants de la fonction publique au 31 décembre
-
 <!-- tableau id=p160-t464 pages=160 -->
-Figure 1.2-2 : Effectifs physiques par type d’employeur dans les trois versants de la fonction publique au 31 décembre
+- **Titre** : Figure 1.2-2 : Effectifs physiques par type d’employeur dans les trois versants de la fonction publique au 31 décembre
 
 |  | 2016(1) | 2017 | Évolution 2017/2016 › en nombre | Évolution 2017/2016 › en % |
 | --- | --- | --- | --- | --- |
@@ -7472,27 +7207,23 @@ Figure 1.2-2 : Effectifs physiques par type d’employeur dans les trois versant
 | Autres établissements médico-sociaux | 40 567 | 41 540 | 973 | \+2,4 |
 | Total | 1 165 407 | 1 173 416 | 8 009 | \+0,7 |
 | Total ensemble de la fonction publique | 5 482 806 | 5 525 902 | 43 096 | \+0,8 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
 (2) Les évolutions concernant les effectifs des communes, des établissements communaux et intercommunaux doivent être interprétées avec précaution, compte tenu de probables modifications dans le mode de déclaration des collectivités (regroupement notamment), en relation avec la mise en place de structures intercommunales.
 
 <!-- p. 161 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 297 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.2 Ensemble fonction publique 1
 
-###### Figure 1.2-3 : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2017 …/…
-
 <!-- tableau id=p161-t220 pages=161 -->
-Figure 1.2-3 : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2017 …/…
+- **Titre** : Figure 1.2-3 : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2017 …/…
 
 |  | Fonction publique de l’État, civils (1) › Effectifs physiques | Fonction publique de l’État, civils (1) › Effectifs en ETP | Fonction publique territoriale (2) › Effectifs physiques | Fonction publique territoriale (2) › Effectifs en ETP | Fonction publique hospitalière › Effectifs physiques | Fonction publique hospitalière › Effectifs en ETP | Total fonction publique, civils (1) › Effectifs physiques | Total fonction publique, civils (1) › Effectifs en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7544,18 +7275,16 @@ Figure 1.2-3 : Effectifs physiques dans les trois versants de la fonction publiq
 | Meuse | 5 294 | 4 963 | 4 440 | 3 748 | 4 864 | 4 572 | 14 598 | 13 284 |
 | Moselle | 31 205 | 29 365 | 22 971 | 20 646 | 14 034 | 12 902 | 68 210 | 62 913 |
 | Vosges | 8 890 | 8 328 | 9 310 | 8 281 | 9 190 | 8 496 | 27 390 | 25 105 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) L’implantation des militaires sur le territoire répondant à des objectifs particuliers, ils sont exclus du champ dans ce tableau.
 
 (2) Les adjoints techniques territoriaux des établissements d’enseignement peuvent être mal localisés dans leur département de fonction. Ils représentent 4 % des agents territoriaux.
 
 <!-- p. 162 -->
-<!-- pied-page: 298 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7563,10 +7292,8 @@ Champ : Emplois principaux, agents civils, situés en métropole et DOM (hors Ma
 
 ###### 1.2 Ensemble fonction publique
 
-###### Figure 1.2-3 [suite] : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2017
-
 <!-- tableau id=p162-t220 pages=162 -->
-Figure 1.2-3 [suite] : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2017
+- **Titre** : Figure 1.2-3 [suite] : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2017
 
 |  | Fonction publique de l’État, civils (1) › Effectifs physiques | Fonction publique de l’État, civils (1) › Effectifs en ETP | Fonction publique territoriale (2) › Effectifs physiques | Fonction publique territoriale (2) › Effectifs en ETP | Fonction publique hospitalière › Effectifs physiques | Fonction publique hospitalière › Effectifs en ETP | Total fonction publique, civils (1) › Effectifs physiques | Total fonction publique, civils (1) › Effectifs en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7618,27 +7345,23 @@ Figure 1.2-3 [suite] : Effectifs physiques dans les trois versants de la fonctio
 | Lot | 3 752 | 3 537 | 5 621 | 4 937 | 2 777 | 2 580 | 12 150 | 11 053 |
 | Tarn | 8 887 | 8 360 | 11 114 | 10 025 | 5 029 | 4 652 | 25 030 | 23 037 |
 | Tarn-et-Garonne | 6 535 | 6 158 | 7 021 | 6 348 | 3 761 | 3 517 | 17 317 | 16 023 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) L’implantation des militaires sur le territoire répondant à des objectifs particuliers, ils sont exclus du champ dans ce tableau.
 
 (2) Les adjoints techniques territoriaux des établissements d’enseignement peuvent être mal localisés dans leur département de fonction. Ils représentent 4 % des agents territoriaux.
 
 <!-- p. 163 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 299 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.2 Ensemble fonction publique 1
 
-###### Figure 1.2-3 [fin] : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2017
-
 <!-- tableau id=p163-t220 pages=163 -->
-Figure 1.2-3 [fin] : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2017
+- **Titre** : Figure 1.2-3 [fin] : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2017
 
 |  | Fonction publique de l’État, civils (1) › Effectifs physiques | Fonction publique de l’État, civils (1) › Effectifs en ETP | Fonction publique territoriale (2) › Effectifs physiques | Fonction publique territoriale (2) › Effectifs en ETP | Fonction publique hospitalière › Effectifs physiques | Fonction publique hospitalière › Effectifs en ETP | Total fonction publique, civils (1) › Effectifs physiques | Total fonction publique, civils (1) › Effectifs en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7663,18 +7386,16 @@ Figure 1.2-3 [fin] : Effectifs physiques dans les trois versants de la fonction 
 | La Réunion | 30 088 | 28 311 | 32 097 | 30 403 | 10 157 | 9 769 | 72 342 | 68 482 |
 | Total France entière, agents civils (1) | 2 141 107 | 2 022 058 | 1 902 237 | 1 724 479 | 1 173 416 | 1 087 163 | 5 216 760 | 4 833 699 |
 | Total France entière, y compris militaires | 2 450 249 | 2 330 236 | 1 902 237 | 1 724 479 | 1 173 416 | 1 087 163 | 5 525 902 | 5 141 877 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) L’implantation des militaires sur le territoire répondant à des objectifs particuliers, ils sont exclus du champ dans ce tableau.
 
 (2) Les adjoints techniques territoriaux des établissements d’enseignement peuvent être mal localisés dans leur département de fonction. Ils représentent 4 % des agents territoriaux.
 
 <!-- p. 164 -->
-<!-- pied-page: 300 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7683,7 +7404,7 @@ Champ : Emplois principaux, agents civils, situés en métropole et DOM (hors Ma
 ###### 1.2 Ensemble fonction publique
 
 <!-- tableau id=p164-t227 pages=164 -->
-Figure 1.2-4 : Taux d’administration civil (à partir des effectifs en équivalent temps plein) par région au 31 décembre 2017 (en ‰)
+- **Titre** : Figure 1.2-4 : Taux d’administration civil (à partir des effectifs en équivalent temps plein) par région au 31 décembre 2017 (en ‰)
 
 |  | Fonction publique Fonction publique Fonction publique Total fonction publique, de l’État, civils territoriale hospitalière civils |
 | --- | --- |
@@ -7691,20 +7412,15 @@ Figure 1.2-4 : Taux d’administration civil (à partir des effectifs en équiva
 | › rance métropolitaine | 30,2 25,6 16,4 72,3 |
 | › OM uadeloupe artinique uyane a Réunion | 35,8 35,7 14,7 86,3 36,8 37,5 17,0 91,4 36,3 40,7 22,3 99,3 42,3 27,5 11,7 81,6 33,0 35,4 11,4 79,8 |
 | › otal métropole + DOM | 30,4 25,9 16,3 72,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Lecture** : Au 31 décembre 2017, la région Auvergne-Rhône-Alpes compte 24,1 agents territoriaux en ETP pour 1 000 habitants.
+- **Note** : En prenant en compte les militaires, on compte 77,3 agents publics en ETP pour 1 000 habitants dans l’ensemble de la France (hors Mayotte). Cependant, l’implantation des militaires sur le territoire répondant à des objectifs particuliers, on utilise le taux d’administration civil pour comparer la présence d’agents publics dans les différentes régions.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Lecture : Au 31 décembre 2017, la région Auvergne-Rhône-Alpes compte 24,1 agents territoriaux en ETP pour 1 000 habitants.
-
-Note : En prenant en compte les militaires, on compte 77,3 agents publics en ETP pour 1 000 habitants dans l’ensemble de la France (hors Mayotte). Cependant, l’implantation des militaires sur le territoire répondant à des objectifs particuliers, on utilise le taux d’administration civil pour comparer la présence d’agents publics dans les différentes régions.
-
-###### Figure 1.2-5 : Effectifs physiques de la fonction publique par versant au 31 décembre
-
 <!-- tableau id=p164-t541 pages=164 -->
-Figure 1.2-5 : Effectifs physiques de la fonction publique par versant au 31 décembre
+- **Titre** : Figure 1.2-5 : Effectifs physiques de la fonction publique par versant au 31 décembre
 
 | PE › PT | Ministères EPA Total › Collectivités territoriales EPA locaux Total | 2016(1) 2017 › 1 942 228 1 962 712 489 299 487 537 2 431 527 2 450 249 › 1 382 203 1 381 376 503 669 520 861 1 885 872 1 902 237 | Évolution annuelle moyenne 2017/2007 (en %) › - 1,6 5,5 - 0,5 › 0,6 2,7 1,1 | Évolution 2017/2016 (en %) › 1,1 - 0,4 0,8 › - 0,1 3,4 0,9 |
 | --- | --- | --- | --- | --- |
@@ -7712,11 +7428,10 @@ Figure 1.2-5 : Effectifs physiques de la fonction publique par versant au 31 dé
 | nsemble de la fonction publique |  | 5 482 806 5 525 902 | 0,3 | 0,8 |
 | mploi total (en milliers)(2) |  | 27 587 27 886 | 0,3 | 1,1 |
 | art de l’emploi public dans l’emploi total (en %)(3) |  | 19,9 19,8 |  |  |
+
+- **Source** : FGE, Colter, DADS, Siasp, Insee ; enquêtes SAE, Drees. Traitement DGAFP – Dessi.
+- **Champ** : emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Sources : FGE, Colter, DADS, Siasp, Insee ; enquêtes SAE, Drees. Traitement DGAFP – Dessi.
-
-Champ : emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -7725,7 +7440,6 @@ Champ : emplois principaux, tous statuts, situés en métropole et DOM (hors May
 (3) Rapport emploi (FPE+FPT+FPH)/emploi total.
 
 <!-- p. 165 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 301 -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7764,7 +7478,6 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 Note : Selon la Direction générale des collectivités locales (DGCL), environ 135 000 personnes physiques ont été transférées de 2006 à 2011 de l’État à la fonction publique territoriale dans le cadre de la loi Libertés et responsabilités locales de 2004. Voir également Rapport annuel sur l’état de la fonction publique, Faits et chiffres, édition 2009-2010.
 
 <!-- p. 166 -->
-<!-- pied-page: 302 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7772,10 +7485,8 @@ Note : Selon la Direction générale des collectivités locales (DGCL), environ 
 
 ###### 1.2 Ensemble fonction publique
 
-###### Figure 1.2-7 : Effectifs physiques des trois versants de la fonction publique par statut au 31 décembre
-
 <!-- tableau id=p166-t220 pages=166 -->
-Figure 1.2-7 : Effectifs physiques des trois versants de la fonction publique par statut au 31 décembre
+- **Titre** : Figure 1.2-7 : Effectifs physiques des trois versants de la fonction publique par statut au 31 décembre
 
 |  |  | 2016(1) | 2017 | Évolution annuelle moyenne 2017/2007 (en %) | Évolution 2017/2016 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -7796,11 +7507,10 @@ Figure 1.2-7 : Effectifs physiques des trois versants de la fonction publique pa
 |  | Total | 1 165 407 | 1 173 416 | 0,9 | 0,7 |
 |  | Part des contractuels (en %) | 18,2 | 19,2 |  |  |
 | › nsemble de la nction publique | Fonctionnaires (3) Contractuels (3) Militaires et militaires volontaires (3) Autres catégories et statuts (2) Total Part des contractuels (en %) | 3 848 113 969 161 307 621 357 911 5 482 806 17,7 | 3 840 953 1 017 493 309 142 358 314 5 525 902 18,4 | 0,0 2,2 -1,1 -0,3 0,3 | -0,2 5,0 0,5 0,1 0,8 |
+
+- **Source** : FGE, Colter, DADS, Siasp, Insee ; enquêtes SAE, Drees. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Sources : FGE, Colter, DADS, Siasp, Insee ; enquêtes SAE, Drees. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -7809,7 +7519,6 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 (3) Pour respecter le secret statistique, dans la FPT, les militaires sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels.
 
 <!-- p. 167 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 303 -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7844,7 +7553,6 @@ Taux d’administration : nombre d’agents civils de la fonction publique (conv
 [^34]: 34 à 84 30 à 34
 
 <!-- p. 168 -->
-<!-- pied-page: 304 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7881,16 +7589,13 @@ Taux d’administration : nombre d’agents civils de la fonction publique (conv
 [^22]: 22 à 30 19 à 22
 
 <!-- p. 169 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 305 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.2 Ensemble fonction publique 1
 
-###### Figure 1.3-1 : Répartition des effectifs physiques de la fonction publique de l’État entre ministères et établissements publics à caractère administratif au 31 décembre
-
 <!-- tableau id=p169-t219 pages=169 -->
-Figure 1.3-1 : Répartition des effectifs physiques de la fonction publique de l’État entre ministères et établissements publics à caractère administratif au 31 décembre
+- **Titre** : Figure 1.3-1 : Répartition des effectifs physiques de la fonction publique de l’État entre ministères et établissements publics à caractère administratif au 31 décembre
 
 |  | 2017 › Effectifs totaux (ministères + EPA ) | 2017 › Effectifs des ministères | 2017 › Effectifs des EPA | 2017 › dont contractuels des EPA | 2017 › Part des effectifs dans les EPA (en %) | 2017 › dont effectifs dans les EPA en situation dérogatoire (en %)(1) | Effectifs totaux (ministères + EPA ) fin 2016(2) | Évolution des effectifs totaux entre 2016 et 2017 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7911,15 +7616,12 @@ Figure 1.3-1 : Répartition des effectifs physiques de la fonction publique de l
 | › Affaires sociales et Sports | 36 886 | 10 114 | 26 772 | 14 668 | 72,6 | 40,2 | 36 793 | 0,3 |
 | › Travail, Emploi et Dialogue social | 62 607 | 9 369 | 53 238 | 53 007 | 85,0 | 100,0 | 62 548 | 0,1 |
 | Total | 2 450 249 | 1 962 712 | 487 537 | 272 494 | 19,9 | 22,1 | 2 431 527 | 0,8 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année. Les effectifs du budget annexe des publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, Développement durable et Énergie.
+- **Lecture** : 5,6 % des effectifs des EPA du ministère de l’Agriculture, Alimentation et Forêt relèvent d’un EPA dérogatoire.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année. Les effectifs du budget annexe des publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, Développement durable et Énergie.
-
-Lecture : 5,6 % des effectifs des EPA du ministère de l’Agriculture, Alimentation et Forêt relèvent d’un EPA dérogatoire.
 
 (1) EPA en situation dérogatoire : EPA dans lequel le statut normal de recrutement est celui de contractuel, soit de droit public, soit, dans certains cas, de droit privé. La dérogation au principe selon lequel les emplois peuvent être pourvus par des contractuels concerne, selon les cas, tous les emplois de l’EPA (par exemple, Pôle emploi) ou certains emplois (par exemple, emploi de personnel ouvrier des Crous).
 
@@ -7928,7 +7630,6 @@ Lecture : 5,6 % des effectifs des EPA du ministère de l’Agriculture, Alimenta
 (3) Ne figurent ici que les agents en poste en France métropolitaine et dans les DOM (hors Mayotte), soit moins de 20 % des effectifs du ministère des affaires étrangères en EQTP.
 
 <!-- p. 170 -->
-<!-- pied-page: 306 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -7936,10 +7637,8 @@ Lecture : 5,6 % des effectifs des EPA du ministère de l’Agriculture, Alimenta
 
 ###### 1.2 Ensemble fonction publique
 
-###### Figure 1.3-2 : Effectifs physiques des établissements publics à caractère administratif (EPA) par catégorie hiérarchique au 31 décembre 2017
-
 <!-- tableau id=p170-t219 pages=170 -->
-Figure 1.3-2 : Effectifs physiques des établissements publics à caractère administratif (EPA) par catégorie hiérarchique au 31 décembre 2017
+- **Titre** : Figure 1.3-2 : Effectifs physiques des établissements publics à caractère administratif (EPA) par catégorie hiérarchique au 31 décembre 2017
 
 | EPA nationaux à recrutement de droit public non dérogatoires (1) | Statut › Fonctionnaires Contractuels (4) Militaires et militaires volontaires Autres catégories et statuts (5) Total | Catégorie A Catégorie B Catégorie C Indéterminée › 129 967 30 628 34 099 243 65 832 73 223 22 412 12 666 45 14 925 4 1 989 486 1 355 3 197833 110351 58791 12 916 | Ensemble › 194 937 180 133 988 3 833 379 891 | Part des femmes (en %) › 49,7 57,7 67,4 35,8 53,4 |
 | --- | --- | --- | --- | --- |
@@ -7948,11 +7647,10 @@ Figure 1.3-2 : Effectifs physiques des établissements publics à caractère adm
 | › | Part des femmes (en %) | 50,2 70,3 69,8 49,6 | 65,2 |  |
 | › EPA nationaux à recrutement de droit privé (3) – comptés hors fonction publique | Fonctionnaires Contractuels (4) Autres catégories et statuts (5) Total | 3 - - - 6 267 3 220 4 440 - 1 534 - 6 - 7 804 3 220 4 446 - | 3 13 927 1 540 15 470 | s 72,5 62,3 71,5 |
 | › | Part des femmes (en %) | 59,3 81,3 85,8 - | 71,5 |  |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Y compris les agents des établissements publics locaux d’enseignement (EPLE) de l’Éducation nationale et les EPLE de l’enseignement agricole recrutés sur ressources propres, y compris les élèves fonctionnaires rémunérés durant leur formation (IRA, ENA, ESPE, École polytechnique, École nationale de la magistrature, etc.). Ne comprend pas les agents payés directement par l’État, notamment dans les établissements supérieurs d’enseignement (universités, par exemple).
 
@@ -7967,28 +7665,23 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 s : soumis au secret statistique.
 
 <!-- p. 171 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 307 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.2 Ensemble fonction publique 1
 
-###### Figure 1.3-3 : Effectifs physiques et en équivalent temps plein dans les ministères par statut au 31 décembre
-
 <!-- tableau id=p171-t219 pages=171 -->
-Figure 1.3-3 : Effectifs physiques et en équivalent temps plein dans les ministères par statut au 31 décembre
+- **Titre** : Figure 1.3-3 : Effectifs physiques et en équivalent temps plein dans les ministères par statut au 31 décembre
 
 | Affaires étrangères et développement international (3) Agriculture, agroalimentaire et forêt Culture et communication Défense Écologie, développement durable, énergie et logement Ministères économiques et financiers Éducation nationale, enseignement supérieur et recherche Intérieur et Outre-mer Police Outre-mer Intérieur, autre Justice Services du Premier ministre Ministères sociaux Affaires sociales et sports Travail, emploi et dialogue social | 2016(1) Effectifs ETP physiques › 3 612 3 533 32 346 30 491 11 302 10 892 262 909 261 033 52 509 51 139 144 322 138 109 1 029 266 980 286 289 034 285 090 141 083 138 970 1 496 1 494 146 455 144 626 85 879 80 865 10 912 10 553 20 137 19 463 10 353 10 031 9 784 9 432 | Fonctionnaires Effectifs ETP physiques › 2 785 2 739 22 547 21 851 9 788 9 577 35 326 34 497 46 183 45 033 136 317 131 347 815 031 791 800 169 123 166 869 131 621 130 606 41 41 37 461 36 222 75 721 73 794 8 428 8 282 17 519 16 977 8 886 8 662 8 633 8 316 | Contractuels Effectifs ETP physiques › 607 583 4 233 3 639 1 463 1 260 8 123 7 754 2 467 2 307 5 253 4 386 92 442 70 487 13 755 12 249 10 814 9 407 12 12 2 929 2 830 11 090 8 293 2 529 2 393 1 786 1 677 1 139 1 055 647 622 | 2017 Militaires et militaires volontaires Effectifs ETP physiques › 106 106 19 19 10 10 200 033 199 413 357 357 62 61 48 48 107 329 107 030 253 253 1 465 1 461 105 611 105 316 117 116 42 42 19 19 13 13 6 6 | Autres catégories et statuts (2) Effectifs ETP physiques › 42 40 4 841 4 459 54 48 19 065 18 964 2 290 2 278 676 604 142 382 133 024 2 193 2 073 1 075 1 029 10 10 1 108 1 034 269 253 83 76 159 156 76 75 83 81 | Total Effectifs ETP physiques › 3 540 3 468 31 640 29 968 11 315 10 895 262 547 260 629 51 297 49 975 142 308 136 398 1 049 903 995 359 292 400 288 222 143 763 141 295 1 528 1 524 147 109 145 402 87 197 82 457 11 082 10 792 19 483 18 829 10 114 9 805 9 369 9 024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total | 1 942 228 1 871 454 | 1 338 768 1 302 766 | 143 748 115 027 | 308 142 307 221 | 172 054 161 976 | 1 962 712 1 886 991 |
 | Total hors enseignants | 1 047 044 1 009 977 | 623 192 607 292 | 104 153 79 727 | 308 125 307 205 | 28 760 28 341 | 1 064 230 1 022 565 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année. Les effectifs du budget annexe des publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, Développement durable, Énergie et Logement.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année. Les effectifs du budget annexe des publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, Développement durable, Énergie et Logement.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -7997,7 +7690,6 @@ Note : L’appellation des ministères renvoie à la nomenclature d’exécution
 (3) Ne figurent ici que les agents en poste en France métropolitaine et dans les DOM (hors Mayotte), soit moins de 20 % des effectifs du ministère des affaires étrangères en EQTP.
 
 <!-- p. 172 -->
-<!-- pied-page: 308 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8005,10 +7697,8 @@ Note : L’appellation des ministères renvoie à la nomenclature d’exécution
 
 ###### 1.2 Ensemble fonction publique
 
-###### Figure 1.3-4 : Effectifs physiques des enseignants par type d’employeur et ministère au 31 décembre
-
 <!-- tableau id=p172-t219 pages=172 -->
-Figure 1.3-4 : Effectifs physiques des enseignants par type d’employeur et ministère au 31 décembre
+- **Titre** : Figure 1.3-4 : Effectifs physiques des enseignants par type d’employeur et ministère au 31 décembre
 
 |  |  | 2016(1) › Enseignants (2) | 2016(1) › Hors enseignants | 2017 › Enseignants (2) | 2017 › Hors enseignants | 2017 › Part des enseignants (en %) | 2017 › Part des fonctionnaires parmi les enseignants (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8023,29 +7713,24 @@ Figure 1.3-4 : Effectifs physiques des enseignants par type d’employeur et min
 |  | Autres ministères | 1 597 | 124 361 | 1 357 | 124 940 | 1,1 | 48,1 |
 |  | Total | 85 709 | 403 590 | 85 043 | 402 494 | 17,4 | 79,8 |
 | Total |  | 980 893 | 1 450 634 | 983 525 | 1 466 724 | 40,1 | 79,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 
 (1) Les données de l’année 2016 ont été révisées.
 
 (2) Y compris élèves enseignants ; hors chercheurs, directeurs d’établissement, inspecteurs, personnels d’orientation et de surveillance.
 
 <!-- p. 173 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 309 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.2 Ensemble fonction publique 1
 
-###### Figure 1.3-5 : Effectifs physiques des agents des ministères par région et ministère au 31 décembre 2017 (*)
-
 <!-- tableau id=p173-t219 pages=173 -->
-Figure 1.3-5 : Effectifs physiques des agents des ministères par région et ministère au 31 décembre 2017 (*)
+- **Titre** : Figure 1.3-5 : Effectifs physiques des agents des ministères par région et ministère au 31 décembre 2017 (*)
 
 |  | Éducation nationale, enseignement supérieur et recherche | Intérieur et Outre-mer | Ministères économiques et financiers | Justice | Défense | Écologie, développement durable, énergie et logement | Agriculture, agroalimentaire et forêt | Autres ministères (1) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8069,18 +7754,16 @@ Figure 1.3-5 : Effectifs physiques des agents des ministères par région et min
 | La Réunion | 19 408 | 2 106 | 1 263 | 1 152 | 1 331 | 475 | 257 | 327 | 26 319 |
 | DOM | 43 359 | 6 611 | 3 955 | 3 171 | 3 935 | 1 915 | 790 | 945 | 64 681 |
 | Total métropole + DOM | 1 049 903 | 292 400 | 142 308 | 87 197 | 262 547 | 51 297 | 31 640 | 45 420 | 1 962 712 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les autres ministères regroupent les ministères suivants : Affaires étrangères et Développement international, Culture et Communication, Affaires sociales, Travail, Emploi et Dialogue social, Sports, et Services du Premier ministre.
 
 (*) Jusqu’à l’édition 2018 du rapport annuel, seuls les agents civils des ministères étaient ventilés par région. À compter de l’édition 2019, les effectifs par ministère du tableau 1.3-5 sont y compris militaires et donc cohérents avec les effectifs des tableaux 1.2-2, 1.2-5, 1.3-1 et 1.3-6.
 
 <!-- p. 174 -->
-<!-- pied-page: 310 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8088,10 +7771,8 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 
 ###### 1.2 Ensemble fonction publique
 
-###### Figure 1.3-6 : Évolution des effectifs physiques au 31 décembre des ministères et de leurs EPA rattachés
-
 <!-- tableau id=p174-t220 pages=174 -->
-Figure 1.3-6 : Évolution des effectifs physiques au 31 décembre des ministères et de leurs EPA rattachés
+- **Titre** : Figure 1.3-6 : Évolution des effectifs physiques au 31 décembre des ministères et de leurs EPA rattachés
 
 |  |  | 2016(1) | 2017 | Évolution annuelle moyenne entre 2007 et 2017 (en %) | Évolution entre 2016 et 2017 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -8108,9 +7789,9 @@ Figure 1.3-6 : Évolution des effectifs physiques au 31 décembre des ministère
 | ››› inistères sociaux | Ministère EPA Total | 20 137 79 204 99 341 | 19 483 80 010 99 493 | -5,7 5,3 1,9 | -3,2 1,0 0,2 |
 | ›› tal | Ministère EPA Total | 1 942 228 489 299 2 431 527 | 1 962 712 487 537 2 450 249 | -1,6 5,5 -0,5 | 1,1 -0,4 0,8 |
 | ›› tal métropole + DOM ors Éducation nationale, nseignement supérieur et Recherche) | Ministère EPA Total | 912 962 152 904 1 065 866 | 912 809 153 280 1 066 089 | -1,6 3,7 -1,0 | 0,0 0,2 0,0 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) Ne figurent ici que les agents en poste en France métropolitaine et dans les DOM (hors Mayotte), soit moins de 20 % des effectifs du ministère des Affaires étrangères en EQTP. Note : Les périmètres des ministères varient selon les années. Pour permettre les comparaisons dans le temps, on procède à certains regroupements :
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) Ne figurent ici que les agents en poste en France métropolitaine et dans les DOM (hors Mayotte), soit moins de 20 % des effectifs du ministère des Affaires étrangères en EQTP. Note : Les périmètres des ministères varient selon les années. Pour permettre les comparaisons dans le temps, on procède à certains regroupements :
+<!-- /tableau -->
 
 - l’Économie, de l’Industrie et du Numérique, de l’autre ;
 
@@ -8121,7 +7802,6 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, t
 - les autres appellations des ministères renvoient à la nomenclature d’exécution de la loi de finances initiale de la dernière année considérée. Les effectifs du budget annexe des publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, Développement durable, Énergie et Logement.
 
 <!-- p. 175 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 311 -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8171,20 +7851,17 @@ Sources : FGE, DADS, Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois p
 
 - les autres appellations des ministères renvoient à la nomenclature d’exécution de la loi de finances initiale de la dernière année considérée. Les effectifs du budget annexe des publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, Développement durable, Énergie et Logement. (1) Pôle emploi, sous tutelle des ministères économiques et financiers depuis 2008, est rattaché au ministère du Travail au cours de l’année 2011. (2) Les effectifs du programme 152 Gendarmerie nationale ont été transférés du ministère de la Défense vers le ministère de l’Intérieur, de l’Outre-mer, Collectivités territoriales et immigration au cours de l’année 2009.
 
-###### Figure 1.3-8 : Évolution des effectifs physiques au 31 décembre des agents des ministères par statut
-
 <!-- tableau id=p175-t608 pages=175 -->
-Figure 1.3-8 : Évolution des effectifs physiques au 31 décembre des agents des ministères par statut
+- **Titre** : Figure 1.3-8 : Évolution des effectifs physiques au 31 décembre des agents des ministères par statut
 
 | nctionnaires ontractuels (2) ilitaires utres catégories et statuts (3) | 2016(1) 2017 › 1 336 951 1 338 768 126 120 143 748 306 601 308 142 172 556 172 054 | Évolution annuelle moyenne 2017/2007 (en %) › -2,0 1,5 -1,1 -1,2 | Évolution 2017/2016 (en %) › 0,1 14,0 0,5 -0,3 |
 | --- | --- | --- | --- |
 | tal ministères | 1 942 228 1 962 712 | -1,6 | 1,1 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) La hausse de 14 % du nombre de contractuels est pour partie liée à la transformation de contrats aidés en contrats d’accompagnement d’élèves en situation de handicap (AESH) au ministère de l’Éducation nationale. (3) Dans la FPE, la catégorie « Autres catégories et statuts » recouvre principalement des enseignants et documentalistes des établissements privés sous contrat, des ouvriers d’État et des apprentis.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) La hausse de 14 % du nombre de contractuels est pour partie liée à la transformation de contrats aidés en contrats d’accompagnement d’élèves en situation de handicap (AESH) au ministère de l’Éducation nationale. (3) Dans la FPE, la catégorie « Autres catégories et statuts » recouvre principalement des enseignants et documentalistes des établissements privés sous contrat, des ouvriers d’État et des apprentis.
-
 <!-- p. 176 -->
-<!-- pied-page: 312 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8213,7 +7890,6 @@ Le même raisonnement peut s’appliquer aux établissements publics administrat
 Les écarts entre les trois concepts d’effectifs s’expliquent en premier lieu par le nombre de mobilités « statutaires » externes. Au 31  décembre 2017, 3,3 % des personnels gérés par les ministères sont en « mobilité externe », essentiellement en détachement externe, affectés en
 
 <!-- p. 177 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 313 -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8262,7 +7938,6 @@ Les résultats présentés dans cette fiche thématique sont issus de l’enquê
 Tout fonctionnaire est placé dans l’une des positions suivantes : l’activité, le détachement, la disponibilité et le congé parental.
 
 <!-- p. 178 -->
-<!-- pied-page: 314 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8289,16 +7964,13 @@ Selon le point de vue adopté, les agents en mobilité statutaire externe sont q
 L’enquête TEMS va faire l’objet d’une démarche qualité de manière à s’assurer de l’adéquation des données produites et diffusées avec les besoins des utilisateurs. En particulier, les résultats fournis sur l’emploi dans les établissements publics administratifs ne couvrent qu’une faible partie du champ, souffrent de problèmes de collecte d’information par les ministères et sont dès lors très difficiles à interpréter.
 
 <!-- p. 179 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 315 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.4 Fonction publique de l’État : périmètres de décompte des effectifs dans les ministères et emplois en loi de finances 1
 
-###### Figure 1.4-1 : Effectifs physiques « en fonction dans » et « gérés par » les ministères au 31 décembre 2017
-
 <!-- tableau id=p179-t219 pages=179 -->
-Figure 1.4-1 : Effectifs physiques « en fonction dans » et « gérés par » les ministères au 31 décembre 2017
+- **Titre** : Figure 1.4-1 : Effectifs physiques « en fonction dans » et « gérés par » les ministères au 31 décembre 2017
 
 | Ministères | Effectifs physiques payés sur le plafond d’emplois du ministère | Effectifs physiques en fonction dans le ministère | Effectifs physiques gérés par le ministère, dont : › Total | Effectifs physiques gérés par le ministère, dont : › En position de détachement externe, hors cadres, MAD ou affectés sortants (PNA) du ministère (5) | Effectifs physiques gérés par le ministère, dont : › En disponibilité, congé parental, congé longue durée |
 | --- | --- | --- | --- | --- | --- |
@@ -8331,11 +8003,10 @@ Figure 1.4-1 : Effectifs physiques « en fonction dans » et « gérés par » l
 | › Aviation civile | 10 545 | 10 815 | 10 815 | 120 | 130 |
 | › Hors Aviation civile | 41 153 | 40 339 | 52 775 | 15 375 | 1 681 |
 | TOTAL | 2 017 822 | 2 032 565 | 2 199 627 | 73 310 | 45 536 |
+
+- **Source** : Enquête annuelle Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
+- **Champ** : Ministères hors établissements publics.
 <!-- /tableau -->
-
-Source : Enquête annuelle Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
-
-Champ : Ministères hors établissements publics.
 
 (1) Y compris opérateurs en délégation de gestion : BNF, le Louvre, Rodin et le CNSM de Lyon. Les données sur les effectifs en fonction et gérés ont été estimées.
 
@@ -8358,7 +8029,6 @@ Champ : Ministères hors établissements publics.
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 180 -->
-<!-- pied-page: 316 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8366,10 +8036,8 @@ nd : données non disponibles, non communiquées ou manquantes.
 
 1
 
-###### Figure 1.4-2 : Effectifs physiques « payés », « en fonction dans » et « gérés par » les établissements publics administratifs au 31 décembre 2017
-
 <!-- tableau id=p180-t219 pages=180 -->
-Figure 1.4-2 : Effectifs physiques « payés », « en fonction dans » et « gérés par » les établissements publics administratifs au 31 décembre 2017
+- **Titre** : Figure 1.4-2 : Effectifs physiques « payés », « en fonction dans » et « gérés par » les établissements publics administratifs au 31 décembre 2017
 
 | Ministères de tutelle | Effectifs physiques payés sur le budget de l’EPA (1) | Effectifs en fonction dans l’EPA (2) | Effectifs gérés par l’EPA (3) | Part des contractuels dans les effectifs gérés par l’EPA (en %) | EPA concernés (4) |
 | --- | --- | --- | --- | --- | --- |
@@ -8393,13 +8061,11 @@ Figure 1.4-2 : Effectifs physiques « payés », « en fonction dans » et « g�
 | Transition écologique et solidaire |  |  |  |  |  |
 | › Aviation civile | 918 | 924 | 924 | 23,6 | Enac |
 | Hors Aviation civile | nd | nd | nd | nd |  |
+
+- **Source** : Enquête annuelle Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
+- **Champ** : Ensemble des établissements publics administratifs, agents fonctionnaires et contractuels, hors militaires et emplois aidés.
+- **Note** : L’enquête TEMS va faire l’objet d’une démarche qualité de manière à s’assurer de l’adéquation des données produites et diffusées avec les besoins des utilisateurs. En particulier, les résultats présentés dans ce tableau ne couvrent qu’une faible partie du champ, souffrent de problèmes de collecte d’information par les ministères et sont dès lors très difficiles à interpréter.
 <!-- /tableau -->
-
-Source : Enquête annuelle Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
-
-Champ : Ensemble des établissements publics administratifs, agents fonctionnaires et contractuels, hors militaires et emplois aidés.
-
-Note : L’enquête TEMS va faire l’objet d’une démarche qualité de manière à s’assurer de l’adéquation des données produites et diffusées avec les besoins des utilisateurs. En particulier, les résultats présentés dans ce tableau ne couvrent qu’une faible partie du champ, souffrent de problèmes de collecte d’information par les ministères et sont dès lors très difficiles à interpréter.
 
 (1) Subventions versées par l’État et ressources propres.
 
@@ -8420,7 +8086,6 @@ Note : L’enquête TEMS va faire l’objet d’une démarche qualité de maniè
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 181 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 317 -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8449,7 +8114,6 @@ En ETP, l’évolution des effectifs État et opérateurs entre le 31 décembre
 Le plafond d’autorisation d’emplois ministériels pour 2018 a été ramené à 1 949 528 ETPT en loi de finances rectificative, pour appliquer l’article 11 de la LPFP 2018-2022 qui prévoit que la vacance sous plafond d’emplois doit être limitée à 1 % de l’exécuté. La consommation
 
 <!-- p. 182 -->
-<!-- pied-page: 318 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8472,16 +8136,13 @@ Emploi en équivalent temps plein travaillé (ETPT) : c’est l’unité de déc
 La liste des opérateurs de l’État figure dans un rapport annexé chaque année au projet de loi de finances (« Jaune budgétaire »).
 
 <!-- p. 183 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 319 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.4 Fonction publique de l’État : périmètres de décompte des effectifs dans les ministères et emplois en loi de finances 1
 
-###### Figure 1.4-3 : Répartition indicative par mission des plafonds ministériels d’autorisation d’emplois
-
 <!-- tableau id=p183-t219 pages=183 -->
-Figure 1.4-3 : Répartition indicative par mission des plafonds ministériels d’autorisation d’emplois
+- **Titre** : Figure 1.4-3 : Répartition indicative par mission des plafonds ministériels d’autorisation d’emplois
 
 |  |  |  |
 | --- | --- | --- |
@@ -8531,14 +8192,12 @@ Figure 1.4-3 : Répartition indicative par mission des plafonds ministériels d�
 | Publications officielles et information administrative | 704 | 663 |
 | Total budgets annexes | 11 381 | 11 208 |
 | Total | 1 960 333 | 1 953 517 |
+
+- **Source** : Lois de finances initiales (LFI) 2018 et 2019 – Direction du budget.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 <!-- /tableau -->
 
-Sources : Lois de finances initiales (LFI) 2018 et 2019 – Direction du budget.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
-
 <!-- p. 184 -->
-<!-- pied-page: 320 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8546,10 +8205,8 @@ Note : L’appellation des ministères renvoie à la nomenclature d’exécution
 
 1
 
-###### Tableau 1.4-4 : Évolution des plafonds ministériels d’autorisation d’emplois entre 2018 et 2019
-
 <!-- tableau id=p184-t206 pages=184 -->
-Tableau 1.4-4 : Évolution des plafonds ministériels d’autorisation d’emplois entre 2018 et 2019
+- **Titre** : Tableau 1.4-4 : Évolution des plafonds ministériels d’autorisation d’emplois entre 2018 et 2019
 
 | Ministères | Plafond des autorisations d’emplois en LFI 2018 (en ETPT) (a) | Solde des créations et suppressions d’emplois (en ETPT) (b) | Correction technique du plafond (en ETPT) (c) | Impact des mesures de transferts (entre ministères ou avec des opérateurs) et de périmètre (hors décentralisation) (en ETPT) (d) | Impact de la décentralisation (en ETPT) (e) | Plafond des autorisations d’emplois en LFI 2019 (en ETPT) (a)+(b)+(c)+(d)+(e) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8574,34 +8231,29 @@ Tableau 1.4-4 : Évolution des plafonds ministériels d’autorisation d’emplo
 | Publications officielles et information administrative | 704 | -35 | 2 | -8 |  | 663 |
 | Total budgets annexes | 11 381 | -25 | -139 | -9 |  | 11 208 |
 | Total | 1 960 333 | -2 077 | -11 050 | 6 311 |  | 1 953 517 |
+
+- **Source** : Lois de finances initiales (LFI) 2018 et 2019, Direction du budget.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 <!-- /tableau -->
 
-Source : Lois de finances initiales (LFI) 2018 et 2019, Direction du budget.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
-
 <!-- p. 185 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 321 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.4 Fonction publique de l’État : périmètres de décompte des effectifs dans les ministères et emplois en loi de finances 1
 
-###### Tableau 1.4-5 : Évolution des plafonds ministériels d’autorisation d’emplois
-
 <!-- tableau id=p185-t207 pages=185 -->
-Tableau 1.4-5 : Évolution des plafonds ministériels d’autorisation d’emplois
+- **Titre** : Tableau 1.4-5 : Évolution des plafonds ministériels d’autorisation d’emplois
 
 | tal ministères (budget général) rrondis en milliers d’ETPT) | 2017 | 2018 | 2019 | 2019/2006 |
 | --- | --- | --- | --- | --- |
 | afond d’emplois de l’année précédente | 1 908 | 1 933 | 1 949 | - |
 | ise en compte de l’impact sur l’année u schéma d’emplois de l’année précédente ise en compte du schéma d’emplois de l’année pact des mesures de transferts et de périmètre ors décentralisation) pact de la décentralisation justement technique du plafond | 7,9 4,6 8,2 -0,8 4,9 | 9,4 -0,7 6,4 1,0 | 0,4 -2,4 6,4 -10,9 | - - -144 -126 - |
 | afond d’emplois de l’année | 1 933 | 1 949 | 1 942 | -270 |
+
+- **Source** : Direction du budget.
+- **Champ** : Budget général de l’État, hors budgets annexes.
 <!-- /tableau -->
-
-Source : Direction du budget.
-
-Champ : Budget général de l’État, hors budgets annexes.
 
 Figure 1.4-6 : Évolution de l’autorisation d’emplois dans le budget général de l’État depuis 1998 (en milliers)
 
@@ -8645,7 +8297,6 @@ Note : Les chiffres présentés ici (en ETP et en milliers) correspondent au sol
 À partir de 2006, les emplois budgétaires ne peuvent plus être suivis en tant que tels ; ils peuvent néanmoins être comparés aux ETP.
 
 <!-- p. 186 -->
-<!-- pied-page: 322 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8653,46 +8304,38 @@ Note : Les chiffres présentés ici (en ETP et en milliers) correspondent au sol
 
 1
 
-###### Tableau 1.4-7 : Consommation des emplois par ministère
-
 <!-- tableau id=p186-t206 pages=186 -->
-Tableau 1.4-7 : Consommation des emplois par ministère
+- **Titre** : Tableau 1.4-7 : Consommation des emplois par ministère
 
 | Ministères › Action et Comptes publics Agriculture et Alimentation Armées Cohésion des territoires Culture Économie et Finances Éducation nationale Enseignement supérieur, Recherche et Innovation Europe et Affaires étrangères Intérieur Justice Outre-mer Services du Premier ministre Solidarités et Santé Transition écologique et solidaire Travail Total budget général | Consommation d’ETPT en 2017 › 125 367 30 844 267 263 311 10 934 12 962 990 687 7 161 13 628 281 918 82 204 5 477 10 958 10 070 41 088 9 233 1 900 105 | Écart constaté Plafond entre consommation Transferts en Consommation d’autorisation 2018 et plafond cours de gestion des emplois 2018 d’emplois LFI LFI 2018 corrigé des 2018 en ETPT 2018 transferts en cours de (b) (c) (a) gestion (en ETPT) (c) - [(a) + (b)] › 126 536 71 123 484 -3 123 30 362 4 30 327 -39 274 580 2 268 195 -6 387 573 -265 300 -8 11 148 -16 10 922 -210 13 137 -2 12 751 -384 1 021 721 35 1 004 436 -17 320 8 016 7 317 -699 13 530 13 437 -93 287 325 -98 281 824 -5 403 84 969 43 83 552 -1 460 5 525 5 474 -51 11 536 -59 11 135 -342 9 938 28 9 858 -108 40 805 242 40 250 -797 9 251 12 8 977 -286 1 948 952 -3 1 912 239 -36 710 |
 | --- | --- | --- |
 | Contrôle et exploitation aériens Publications officielles et information administrative | 10 434 653 | 10 677 10 423 -254 704 579 -125 |
 | Total budgets annexes | 11 087 | 11 381 0 11 002 -379 |
 | Total | 1 911 192 | 1 960 333 -3 1 923 241 -37 089 |
+
+- **Source** : Loi de règlement pour 2018 – Direction du budget.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
+- **Lecture** : La consommation des emplois en 2018 est à comparer au plafond autorisé en LFI 2018 corrigé des transferts d’emplois intervenus en cours de gestion.
 <!-- /tableau -->
 
-Source : Loi de règlement pour 2018 – Direction du budget.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
-
-Lecture : La consommation des emplois en 2018 est à comparer au plafond autorisé en LFI 2018 corrigé des transferts d’emplois intervenus en cours de gestion.
-
 <!-- p. 187 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 323 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.5 Fonction publique territoriale 1
 
-###### Figure 1.5-1 : Effectifs physiques de la fonction publique territoriale au 31 décembre
-
 <!-- tableau id=p187-t206 pages=187 -->
-Figure 1.5-1 : Effectifs physiques de la fonction publique territoriale au 31 décembre
+- **Titre** : Figure 1.5-1 : Effectifs physiques de la fonction publique territoriale au 31 décembre
 
 |  | 2016(1) | 2017 |
 | --- | --- | --- |
 |  | Effectifs physiques | Part des autres Part des Part des Part des Effectifs catégories et femmes fonctionnaires contractuels physiques statuts (2) (en %) (en %) (en %) (en %) |
 | › Emplois principaux Régions, départements et communes (3) EPA locaux Total fonction publique territoriale Assistants maternels et familiaux FPT, hors assistants maternels et familiaux | 1 382 203 503 669 1 885 872 48 138 1 837 734 | 1 381 376 62,5 78,3 17,9 3,8 520 861 58,2 74,2 24,8 1,0 1 902 237 61,3 77,2 19,8 3,1 47 227 93,2 0,0 0,0 100,0 1 855 010 60,5 79,1 20,3 0,6 |
 | ›› Emplois secondaires Régions, départements et communes (3) EPA locaux Total | 32 336 14 090 46 426 | 31 800 67,9 39,2 56,2 4,4 14 148 61,1 35,8 63,7 0,5 45 948 65,8 38,1 58,5 3,2 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -8700,20 +8343,17 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 
 (3) Les évolutions concernant les effectifs des communes et des établissements communaux et intercommunaux doivent être interprétées avec précaution compte tenu des possibles modifications (regroupements notamment), en relation avec la mise en place de structures intercommunales.
 
-###### Figure 1.5-2 : Effectifs en équivalent temps plein (ETP) de la fonction publique territoriale au 31 décembre
-
 <!-- tableau id=p187-t508 pages=187 -->
-Figure 1.5-2 : Effectifs en équivalent temps plein (ETP) de la fonction publique territoriale au 31 décembre
+- **Titre** : Figure 1.5-2 : Effectifs en équivalent temps plein (ETP) de la fonction publique territoriale au 31 décembre
 
 |  | 2016(1) | 2017 |
 | --- | --- | --- |
 |  | ETP | Part des Part des Part des Part des autres ETP femmes fonctionnaires contractuels catégories et (en %) (en %) (en %) statuts (2) (en %) |
 | › Emplois principaux Régions, départements et communes (3) EPA locaux Total fonction publique territoriale Assistants maternels et familiaux FPT, hors assistants maternels et familiaux | 1 255 756 453 836 1 709 593 42 518 1 667 075 | 1 254 206 61,0 81,4 15,0 3,8 470 272 56,0 77,1 21,9 1,0 1 724 479 59,6 80,2 16,9 3,1 41 730 93,6 0,0 0,0 100,0 1 682 749 58,8 82,2 17,3 0,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -8722,7 +8362,6 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 (3) Les évolutions concernant les effectifs des communes et des établissements communaux et intercommunaux doivent être interprétées avec précaution compte tenu des possibles modifications (regroupements notamment), en relation avec la mise en place de structures intercommunales.
 
 <!-- p. 188 -->
-<!-- pied-page: 324 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8730,10 +8369,8 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 
 ###### 1.5 Fonction publique territoriale
 
-###### Figure 1.5-3 : Effectifs physiques de la fonction publique territoriale par statut des agents et type de collectivité au 31 décembre
-
 <!-- tableau id=p188-t224 pages=188 -->
-Figure 1.5-3 : Effectifs physiques de la fonction publique territoriale par statut des agents et type de collectivité au 31 décembre
+- **Titre** : Figure 1.5-3 : Effectifs physiques de la fonction publique territoriale par statut des agents et type de collectivité au 31 décembre
 
 |  |  |  | 2016(1) | 2016(1) |  | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin › (en %) | Évolution Répartition par statut 2017 2017/2016 selon la collectivité fin › 2017 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8771,21 +8408,18 @@ Figure 1.5-3 : Effectifs physiques de la fonction publique territoriale par stat
 |  |  | Fonctionnnaires (3) | 1 113 704 |  |  | 1 114 255 | 0,0 | 76 |
 | Total secteur communal (5) |  | Contractuels (3) Autres catégories et statuts (4) |  | 313 026 21 647 |  | 328 750 20 485 | 5,0 -5,4 | 22 1 |
 |  |  | Total | 1 | 448 377 |  | 1 463 490 | 1,0 | 100 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) Les évolutions concernant les effectifs des communes et des établissements communaux et intercommunaux doivent être interprétées avec précaution compte tenu des possibles modifications (regroupements notamment), en relation avec la mise en place de structures intercommunales. (3) Pour respecter le secret statistique, dans la FPT les militaires (sapeurs-pompiers de Marseille) sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels. (4) Dans la FPT, la catégorie «autres catégories et statuts» recouvre principalement des assistants maternels et familiaux et des apprentis. (5) Le secteur communal comprend les communes, les établissements intercommunaux et d’autres EPA locaux tels que les OPHLM, les caisses du crédit municipal, les régies, etc.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) Les évolutions concernant les effectifs des communes et des établissements communaux et intercommunaux doivent être interprétées avec précaution compte tenu des possibles modifications (regroupements notamment), en relation avec la mise en place de structures intercommunales. (3) Pour respecter le secret statistique, dans la FPT les militaires (sapeurs-pompiers de Marseille) sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels. (4) Dans la FPT, la catégorie «autres catégories et statuts» recouvre principalement des assistants maternels et familiaux et des apprentis. (5) Le secteur communal comprend les communes, les établissements intercommunaux et d’autres EPA locaux tels que les OPHLM, les caisses du crédit municipal, les régies, etc.
-
 <!-- p. 189 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 325 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.5 Fonction publique territoriale 1
 
-###### Figure 1.5-4 : Effectifs en équivalent temps plein (ETP) de la fonction publique territoriale par statut des agents et type de collectivité au 31 décembre
-
 <!-- tableau id=p189-t220 pages=189 -->
-Figure 1.5-4 : Effectifs en équivalent temps plein (ETP) de la fonction publique territoriale par statut des agents et type de collectivité au 31 décembre
+- **Titre** : Figure 1.5-4 : Effectifs en équivalent temps plein (ETP) de la fonction publique territoriale par statut des agents et type de collectivité au 31 décembre
 
 |  |  | ETP | ETP | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin |  | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin › (en %) | Évolution Répartition par statut en 2016(1) ETP en 2017 2017/2016 selon la collectivité fin › 2017 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8823,12 +8457,11 @@ Figure 1.5-4 : Effectifs en équivalent temps plein (ETP) de la fonction publiqu
 |  | Fonctionnnaires (3) |  |  | 1 042 603 | 1 042 703 | 0,0 | 80 |
 | Total secteur communal (5) | Contractuels (3) Autres catégories et statuts | (4) |  | 234 303 249 091 17 901 17 002 |  | 6,3 -5,0 | 19 1 |
 |  | Total |  | 1 |  | 1 308 796 | 1,1 | 100 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) Les évolutions concernant les effectifs des communes et des établissements communaux et intercommunaux doivent être interprétées avec précaution compte tenu des possibles modifications (regroupements notamment), en relation avec la mise en place de structures intercommunales. (3) Pour respecter le secret statistique, dans la FPT, les militaires (sapeurs-pompiers de Marseille) sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels. (4) Dans la FPT, la catégorie « autres catégories et statuts » recouvre principalement des assistants maternels et familiaux et des apprentis. (5) Le secteur communal comprend les communes, les établissements intercommunaux et d’autres EPA locaux tels que les OPHLM, les caisses du crédit municipal, les régies, etc.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les données de l’année 2016 ont été révisées. (2) Les évolutions concernant les effectifs des communes et des établissements communaux et intercommunaux doivent être interprétées avec précaution compte tenu des possibles modifications (regroupements notamment), en relation avec la mise en place de structures intercommunales. (3) Pour respecter le secret statistique, dans la FPT, les militaires (sapeurs-pompiers de Marseille) sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels. (4) Dans la FPT, la catégorie « autres catégories et statuts » recouvre principalement des assistants maternels et familiaux et des apprentis. (5) Le secteur communal comprend les communes, les établissements intercommunaux et d’autres EPA locaux tels que les OPHLM,  les caisses du crédit municipal, les régies, etc.
-
 <!-- p. 190 -->
-<!-- pied-page: 326 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Emploi public et fonction publique
 
@@ -8836,10 +8469,8 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, t
 
 ###### 1.5 Fonction publique territoriale
 
-###### Figure 1.5-5 : Effectifs physiques de la fonction publique territoriale par catégorie d’employeur au 31 décembre
-
 <!-- tableau id=p190-t221 pages=190 -->
-Figure 1.5-5 : Effectifs physiques de la fonction publique territoriale par catégorie d’employeur au 31 décembre
+- **Titre** : Figure 1.5-5 : Effectifs physiques de la fonction publique territoriale par catégorie d’employeur au 31 décembre
 
 |  | 2016(1) | 2017 | Évolution › 2017/2016 › (en %) |
 | --- | --- | --- | --- |
@@ -8870,36 +8501,31 @@ Figure 1.5-5 : Effectifs physiques de la fonction publique territoriale par cat�
 | Régions | 86 332 | 88 334 | 2,3 |
 | Autres EPA locaux (OPHLM, CCM, régies,…) | 8 422 | 8 553 | 1,6 |
 | Total FPT | 1 885 872 | 1 902 237 | 0,9 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 et précédentes ont été révisées. La série historique est révisée concernant la répartition par tranche de taille des communes et est diffusée sur le site www.fonction-publique.gouv.fr dans les séries longues.
 
 (2) Les évolutions concernant les effectifs des communes et des établissements communaux et intercommunaux doivent être interprétées avec précaution compte tenu des possibles modifications (regroupements notamment), en relation avec la mise en place de structures intercommunales.
 
 <!-- p. 191 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 327 -->
 
 ###### Thème – Emploi public et fonction publique
 
 ###### 1.6 Fonction publique hospitalière 1
 
-###### Figure 1.6-1 : Effectifs physiques de la fonction publique hospitalière par sexe et statut au 31 décembre
-
 <!-- tableau id=p191-t219 pages=191 -->
-Figure 1.6-1 : Effectifs physiques de la fonction publique hospitalière par sexe et statut au 31 décembre
+- **Titre** : Figure 1.6-1 : Effectifs physiques de la fonction publique hospitalière par sexe et statut au 31 décembre
 
 | Médecins (3) Personnels non médicaux Total hôpitaux › Établissements d’hébergement pour personnes âgées (EHPA) Autres établissements médico-sociaux | 2016(1) › Effectifs physiques › 115 131 910 099 1 025 230 › 99 610 40 567 | 2017 › Part des Part des Part des Part des autres Effectifs femmes fonctionnaires contractuels catégories et physiques (en %) (en %) (en %) statuts (2) (en %) › 117 086 52,9 0,0 0,0 100,0 912 063 80,4 80,4 19,4 0,2 1 029 149 77,3 71,3 17,2 11,6 › 102 727 87,4 67,4 31,2 1,4 41 540 67,6 57,6 39,5 2,9 |
 | --- | --- | --- |
 | Total fonction publique hospitalière | 1 165 407 | 1 173 416 77,8 70,4 19,2 10,4 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -8907,21 +8533,18 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 
 (3) Y compris internes et résidents. Hors praticiens hospitalo-universitaires, décomptés avec la FPE.
 
-###### Figure 1.6-2 : Effectifs de la fonction publique hospitalière en équivalent temps plein (ETP) par sexe et statut au 31 décembre
-
 <!-- tableau id=p191-t471 pages=191 -->
-Figure 1.6-2 : Effectifs de la fonction publique hospitalière en équivalent temps plein (ETP) par sexe et statut au 31 décembre
+- **Titre** : Figure 1.6-2 : Effectifs de la fonction publique hospitalière en équivalent temps plein (ETP) par sexe et statut au 31 décembre
 
 |  | 2016(1) › ETP | 2017 › Part des Part des Part des Part des autres ETP femmes fonctionnaires contractuels catégories et (en %) (en %) (en %) statuts (2) (en %) |
 | --- | --- | --- |
 | Médecins (3) Personnels non médicaux Total hôpitaux | 99 727 854 252 953 979 | 101 697 53,5 0,0 0,0 100,0 854 902 79,8 80,8 19,0 0,2 956 599 77,0 72,2 17,0 10,8 |
 | Établissements d’hébergement pour personnes âgées (EHPA) Autres établissements médico-sociaux | 91 734 35 120 | 94 498 87,2 69,0 30,1 0,9 36 065 69,6 63,1 34,3 2,6 |
 | Total fonction publique hospitalière | 1 080 833 | 1 087 163 77,6 71,6 18,7 9,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -8930,7 +8553,6 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 (3) Y compris internes et résidents. Hors praticiens hospitalo-universitaires, décomptés avec la FPE.
 
 <!-- p. 193 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 329 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -8959,7 +8581,6 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 ###### Les nouveaux apprentis 2.9
 
 <!-- p. 195 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 331 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -8992,16 +8613,13 @@ L’ensemble des figures présentées dans les fiches thématiques sont disponib
 Par ailleurs, depuis la loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, les employeurs publics de plus de vingt salariés sont tenus d’effectuer une déclaration au Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). Les éléments statistiques sont développés dans la fiche 2.6.
 
 <!-- p. 196 -->
-<!-- pied-page: 332 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.1 Statuts et situations d’emploi
 
-###### Figure 2.1-1 : Effectifs physiques, effectifs en équivalent temps plein (ETP) et en équivalent temps plein annualisé (EQTP) par statut des agents dans les trois versants de la fonction publique
-
 <!-- tableau id=p196-t232 pages=196 -->
-Figure 2.1-1 : Effectifs physiques, effectifs en équivalent temps plein (ETP) et en équivalent temps plein annualisé (EQTP) par statut des agents dans les trois versants de la fonction publique
+- **Titre** : Figure 2.1-1 : Effectifs physiques, effectifs en équivalent temps plein (ETP) et en équivalent temps plein annualisé (EQTP) par statut des agents dans les trois versants de la fonction publique
 
 |  |  | Au 31 décembre 2017 › Effectifs physiques | Au 31 décembre 2017 › ETP | Au 31 décembre 2017 › EQTP annualisé(1) | Évolution 2017/2016 (en %) › Au 31 décembre 2017 › Effectifs physiques | Évolution 2017/2016 (en %) › Au 31 décembre 2017 › ETP | Évolution 2017/2016 (en %) › EQTP annualisé(1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9031,11 +8649,10 @@ Figure 2.1-1 : Effectifs physiques, effectifs en équivalent temps plein (ETP) e
 | Total | Militaires et militaires volontaires(3) | 309 142 | 308 178 | 308 388 | 0,5 | 0,5 | 0,9 |
 |  | Autres catégories et statuts(2) | 358 314 | 322 523 | 334 625 | 0,1 | 0,2 | 0,3 |
 |  | Total | 5 525 902 | 5 141 877 | 5 202 128 | 0,8 | 0,7 | 0,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) EQTP annualisé : équivalent temps plein annualisé calculé sur l’ensemble des postes actifs de l’année.
 
@@ -9044,7 +8661,6 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 (3) Pour respecter le secret statistique, dans la FPT les militaires sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels.
 
 <!-- p. 197 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 333 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9052,20 +8668,17 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 
 ###### 2.1 Statuts et situations d’emploi 2
 
-###### Figure 2.1-2 : Effectifs physiques et effectifs en équivalent temps plein (ETP) des fonctionnaires des ministères au 31 décembre
-
 <!-- tableau id=p197-t219 pages=197 -->
-Figure 2.1-2 : Effectifs physiques et effectifs en équivalent temps plein (ETP) des fonctionnaires des ministères au 31 décembre
+- **Titre** : Figure 2.1-2 : Effectifs physiques et effectifs en équivalent temps plein (ETP) des fonctionnaires des ministères au 31 décembre
 
 | Ministères › Affaires étrangères et Développement international(2) Agriculture, Agroalimentaire et Forêt Culture et Communication Défense Écologie, Développement durable, Énergie et Logement Ministères économiques et financiers Éducation nationale, Enseignement supérieur et Recherche Intérieur et Outre-mer dont Police Justice Services du Premier ministre Ministères sociaux Affaires sociales et Sports Travail, Emploi et Dialogue social | 2016(1) Effectifs ETP › 2 895 2 844 22 991 22 245 9 775 9 558 35 083 34 231 46 762 45 595 137 971 132 813 812 487 789 352 167 895 165 524 129 611 128 569 74 626 72 685 8 347 8 171 18 119 17 556 9 107 8 868 9 012 8 688 | Catégorie A Effectifs ETP › 888 883 12 796 12 503 4 140 4 087 7 070 6 987 16 885 16 620 43 422 42 488 762 517 741 524 18 020 17 856 11 382 11 319 15 446 15 195 4 511 4 470 8 838 8 677 5 153 5 081 3 685 3 596 | Catégorie B Effectifs ETP › 474 469 6 903 6 636 2 204 2 141 11 113 10 896 16 177 15 731 55 870 53 694 22 031 21 200 117 466 116 580 105 750 105 217 20 871 20 078 1 831 1 793 4 435 4 276 1 771 1 707 2 664 2 569 | 2017 Catégorie C Effectifs ETP › 1 364 1 328 2 848 2 712 3 425 3 332 17 139 16 610 13 105 12 671 36 910 35 056 30 190 28 952 33 593 32 394 14 477 14 059 39 377 38 495 2 085 2 017 4 229 4 009 1 950 1 862 2 279 2 147 | Catégorie indéterminée Effectifs ETP › 59 59 . . 19 17 s s 16 12 115 109 293 125 44 39 12 11 27 27 s s 17 15 12 12 s s | Total Effectifs ETP › 2 785 2 739 22 547 21 851 9 788 9 577 35 326 34 497 46 183 45 033 136 317 131 347 815 031 791 800 169 123 166 869 131 621 130 606 75 721 73 794 8 428 8 282 17 519 16 977 8 886 8 662 8 633 8 316 | Évolution 2017/2016 (en %) Effectifs ETP › -3,8 -3,7 -1,9 -1,8 0,1 0,2 0,7 0,8 -1,2 -1,2 -1,2 -1,1 0,3 0,3 0,7 0,8 1,6 1,6 1,5 1,5 1,0 1,4 -3,3 -3,3 -2,4 -2,3 -4,2 -4,3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total hors enseignants(3) | 620 319 603 922 | 181 004 177 723 | 257 328 251 585 | 184 265 177 576 | 595 407 | 623 192 607 292 | 0,5 0,6 |
 | Total | 1 336 951 1 300 574 | 894 533 871 290 | 259 375 253 493 | 184 265 177 576 | 595 407 | 1 338 768 1 302 766 | 0,1 0,2 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, fonctionnaires des ministères, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, fonctionnaires des ministères, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -9078,25 +8691,21 @@ Note : L’appellation des ministères renvoie à la nomenclature d’exécution
 s : soumis au secret statistique.
 
 <!-- p. 198 -->
-<!-- pied-page: 334 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.1 Statuts et situations d’emploi
 
-###### Figure 2.1-3 : Effectifs physiques et effectifs en équivalent temps plein (ETP) des contractuels des ministères au 31 décembre
-
 <!-- tableau id=p198-t219 pages=198 -->
-Figure 2.1-3 : Effectifs physiques et effectifs en équivalent temps plein (ETP) des contractuels des ministères au 31 décembre
+- **Titre** : Figure 2.1-3 : Effectifs physiques et effectifs en équivalent temps plein (ETP) des contractuels des ministères au 31 décembre
 
 | Ministères › Affaires étrangères et Développement international(2) Agriculture, Agroalimentaire et Forêt Culture et Communication Défense Écologie, Développement durable, Énergie et Logement Ministères économiques et financiers Éducation nationale, Enseignement supérieur et Recherche Intérieur et Outre-mer dont Police Justice Services du Premier ministre Ministères sociaux Affaires sociales et sports Travail, Emploi et Dialogue social › Total hors enseignants(3) | 2016(1) Effectifs ETP › 572 546 4 530 3 803 1 480 1 288 7 580 7 189 2 442 2 255 5 578 4 603 75 436 58 830 13 283 12 137 10 175 9 152 10 915 7 864 2 456 2 282 1 848 1 742 1 172 1 090 676 652 › 90 245 70 868 | Catégorie A Effectifs ETP › 109 106 1 537 1 318 904 752 6 552 6 296 673 645 1 980 1 924 41 128 37 059 1 395 1 200 634 466 2 560 2 157 1 298 1 275 1 308 1 244 816 766 492 478 › 21 639 20 302 | Catégorie B Effectifs ETP › 31 31 1 133 890 8 8 948 864 18 18 230 214 2 418 2 111 1 271 743 1 063 536 2 724 1 759 719 641 227 218 182 175 45 44 › 7 937 5 871 | 2017 Catégorie C Effectifs ETP › 31 31 497 391 58 42 560 538 428 372 2 642 1 945 47 558 30 259 8 754 8 082 8 189 7 555 3 251 2 924 236 210 201 174 104 87 97 87 › 64 216 44 967 | Catégorie indéterminée Effectifs ETP › 436 415 1 066 1 040 493 458 63 57 1 348 1 273 401 302 1 338 1 058 2 335 2 225 928 850 2 555 1 453 276 267 50 40 37 27 13 13 › 10 361 8 587 | Total Effectifs ETP › 607 583 4 233 3 639 1 463 1 260 8 123 7 754 2 467 2 307 5 642 4 566 92 442 70 487 13 755 12 249 10 814 9 407 11 090 8 293 2 529 2 393 1 786 1 677 1 139 1 055 647 622 › 104 153 79 727 | Évolution 2017/2016 (en %) Effectifs ETP › 6,1 6,8 -6,6 -4,3 -1,1 -2,2 7,2 7,9 1,0 2,3 1,1 -0,8 22,5 19,8 3,6 0,9 6,3 2,8 1,6 5,5 3,0 4,8 -3,4 -3,8 -2,8 -3,2 -4,3 -4,7 › 15,4 12,5 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | 126 120 102 539 | 59 444 53 976 | 9 727 7 497 | 64 216 44 967 | 10 361 8 587 | 143 748 115 027 | 14,0 12,2 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, contractuels des ministères, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, contractuels des ministères, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de l’année 2016 ont été révisées.
 
@@ -9107,7 +8716,6 @@ Champ : Emplois principaux, contractuels des ministères, situés en métropole 
 Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finance initiale de l’année. Les effectifs du budget annexe des publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, du Développement durable, des Transports et du Logement.
 
 <!-- p. 199 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 335 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9115,10 +8723,8 @@ Note : L’appellation des ministères renvoie à la nomenclature d’exécution
 
 ###### 2.2 Catégories hiérarchiques 2
 
-###### Figure 2.2-1 : Répartition par statut et catégorie hiérarchique des effectifs dans les trois versants de la fonction publique au 31 décembre 2017
-
 <!-- tableau id=p199-t219 pages=199 -->
-Figure 2.2-1 : Répartition par statut et catégorie hiérarchique des effectifs dans les trois versants de la fonction publique au 31 décembre 2017
+- **Titre** : Figure 2.2-1 : Répartition par statut et catégorie hiérarchique des effectifs dans les trois versants de la fonction publique au 31 décembre 2017
 
 |  | Catégorie A (en %) | Catégorie B (en %) | Catégorie C (en %) | Catégorie indéterminée (en %) | Effectifs physiques |
 | --- | --- | --- | --- | --- | --- |
@@ -9150,11 +8756,10 @@ Figure 2.2-1 : Répartition par statut et catégorie hiérarchique des effectifs
 | dont non-enseignants | 21,8 | 21,1 | 56,1 | 1,0 | 4 233 256 |
 | Militaires et militaires volontaires(2) | 12,3 | 52,5 | 35,2 | 0,0 | 309 142 |
 | Total | 35,1 | 19,2 | 44,9 | 0,8 | 5 525 902 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 Enseignants : professeurs de l’enseignement supérieur, professeurs agrégés, certifiés et assimilés, enseignants en coopération, professeurs des collèges et maîtres auxiliaires, instituteurs et assimilés, élèves enseignants. Hors chercheurs, directeurs d’établissement, inspecteurs, personnels d’orientation et de surveillance.
 
@@ -9165,7 +8770,6 @@ Lecture : 66,4 % des agents fonctionnaires de la FPE sont des agents de catégor
 (2) Pour respecter le secret statistique, dans la FPT les militaires sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels.
 
 <!-- p. 200 -->
-<!-- pied-page: 336 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
@@ -9209,7 +8813,6 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 (1) Enseignants : professeurs de l’enseignement supérieur, professeurs agrégés, certifiés et assimilés, enseignants en coopération, chercheurs, professeurs des collèges et maîtres auxiliaires, instituteurs et assimilés, élèves enseignants. Hors chercheurs, directeurs d’établissement, inspecteurs, personnels d’orientation et de surveillance.
 
 <!-- p. 201 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 337 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9217,10 +8820,8 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 
 ###### 2.3 Catégories socioprofessionnelles et filières 2
 
-###### Figure 2.3-1 : Effectifs physiques par catégorie socioprofessionnelle (PCS-Insee)(*) et par catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017
-
 <!-- tableau id=p201-t219 pages=201 -->
-Figure 2.3-1 : Effectifs physiques par catégorie socioprofessionnelle (PCS-Insee)(*) et par catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017
+- **Titre** : Figure 2.3-1 : Effectifs physiques par catégorie socioprofessionnelle (PCS-Insee)(*) et par catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017
 
 |  |  | Effectifs physiques | Part des femmes (en %) | Part des fonctionnaires (en %) | Part des contractuels (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -9262,36 +8863,31 @@ Figure 2.3-1 : Effectifs physiques par catégorie socioprofessionnelle (PCS-Inse
 | › Ensemble | Employés‚ ouvriers | 2 695 496 | 60,1 | 68,9 | 20,7 |
 |  | Indéterminée | 33 196 | 57,8 | 8,0 | 62,5 |
 |  | Total | 5 525 902 | 62,3 | 69,5 | 18,4 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (*) Voir définitions
 
 <!-- p. 202 -->
-<!-- pied-page: 338 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.3 Catégories socioprofessionnelles et filières
 
-###### Figure 2.3-2 : Effectifs physiques par catégorie socioprofessionnelle (PCS-Insee) (*) et catégorie hiérarchique parmi les fonctionnaires des ministères au 31 décembre
-
 <!-- tableau id=p202-t219 pages=202 -->
-Figure 2.3-2 : Effectifs physiques par catégorie socioprofessionnelle (PCS-Insee) (*) et catégorie hiérarchique parmi les fonctionnaires des ministères au 31 décembre
+- **Titre** : Figure 2.3-2 : Effectifs physiques par catégorie socioprofessionnelle (PCS-Insee) (*) et catégorie hiérarchique parmi les fonctionnaires des ministères au 31 décembre
 
 |  | Situation au 31 décembre 2017 | Situation au 31 décembre 2016(1) | Évolution 2017/2016 |
 | --- | --- | --- | --- |
 |  | Part des Effectifs femmes physiques (en %) | Part des Effectifs femmes physiques (en %) | Part des Effectifs femmes (en %) (en point de %) |
 | › PCS cadres et professions intellectuelles supérieures dont : Cadres de catégorie A+ Encadrement et direction(2) Inspection, contrôle et expertise Enseignement supérieur, recherche et assimilés Cadres de catégorie A (à l’exception des A+) Attachés et inspecteurs dont attachés et inspecteurs principaux et hors classe(3) Ingénieurs de l’État (sauf militaires)(4) Professeurs certifiés et agrégés Autres enseignants de catégorie A(5) Police (commandants) Autres cadres de catégorie A(6) Cadres de catégorie B | 459 826 57,0 27 788 45,5 10 397 32,9 12 239 59,4 5 152 38,1 431 964 57,8 62 901 55,1 14 334 53,7 17 875 31,6 303 205 60,2 1 189 30,8 3 988 19,1 42 806 59,6 s | 455 174 56,6 27 136 44,8 9 944 32,1 12 049 58,3 5 143 37,8 427 840 57,3 62 377 54,8 13 674 53,3 17 903 31,3 302 337 60,1 1 165 30,6 4 011 19,0 40 047 56,5 134 76,1 | 1,0 0,45 2,4 0,72 4,6 0,80 1,6 1,09 0,2 0,30 1,0 0,44 0,8 0,32 4,8 0,33 - 0,2 0,28 0,3 0,11 2,1 0,14 - 0,6 0,06 6,9 3,09 - 99,3 - 76,12 |
 | ›› PCS de professions intermédiaires dont : Professions intermédiaires de catégorie A dont : Professeurs des écoles(5) Professeurs de lycée professionnel Professeurs de collège d’enseignement général Autres professions intermédiaires de catégorie A, enseignants Police (capitaines et lieutenants) Autres professions intermédiaires de catégorie A | 592 120 73,8 434 732 77,8 343 869 83,4 60 300 50,6 1 096 56,4 1 190 54,0 4 202 31,2 24 337 77,1 | 592 913 73,4 435 426 77,4 344 344 83,0 60 665 50,3 1 434 56,9 1 144 46,5 4 539 30,2 23 301 76,7 | - 0,1 0,37 - 0,2 0,48 - 0,1 0,40 - 0,6 0,35 - 23,6 - 0,51 4,0 7,45 - 7,4 0,95 4,4 0,37 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, fonctionnaires des ministères, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, fonctionnaires des ministères, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (*) Voir définitions.
 
@@ -9308,7 +8904,6 @@ Champ : Emplois principaux, fonctionnaires des ministères, situés en métropol
 (6) Par exemple : conseillers principaux d’éducation. s : soumis au secret statistique.
 
 <!-- p. 203 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 339 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9318,10 +8913,8 @@ Champ : Emplois principaux, fonctionnaires des ministères, situés en métropol
 
 ###### Figure 2.3-2 (suite et fin) : Effectifs physiques par catégorie socioprofessionnelle (PCS-Insee) (*)
 
-###### et catégorie hiérarchique parmi les fonctionnaires des ministères au 31 décembre
-
 <!-- tableau id=p203-t219 pages=203 -->
-et catégorie hiérarchique parmi les fonctionnaires des ministères au 31 décembre
+- **Titre** : et catégorie hiérarchique parmi les fonctionnaires des ministères au 31 décembre
 
 |  | Situation au 31 décembre 2017 | Situation au 31 décembre 2016(1) | Évolution 2017/2016 |
 | --- | --- | --- | --- |
@@ -9329,18 +8922,16 @@ et catégorie hiérarchique parmi les fonctionnaires des ministères au 31 déce
 | › Professions intermédiaires de catégorie B dont : Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B | 157 328 62,5 10 129 88,0 1 784 77,8 126 865 60,7 46 296 78,3 1 177 31,4 17 111 61,2 | 157 424 62,5 9 487 87,9 2 484 78,5 126 584 60,8 45 576 78,1 1 145 29,6 17 723 60,8 | - 0,1 0,09 6,8 0,09 - 28,2 - 0,79 0,2 - 0,01 1,6 0,15 2,8 1,74 - 3,5 0,33 |
 | ›› PCS employés et ouvriers dont : Employés et ouvriers de catégorie B dont : Police (corps d’encadrement et d’application : gardiens de la paix, brigadiers…) dont brigadiers (yc chefs et majors) dont gardiens de la paix Autres employés, ouvriers de catégorie B Employés et ouvriers de catégorie C dont : Adjoints administratifs et adjoints techniques Personnel surveillant de l’administration pénitentiaire Autres employés, ouvriers de catégorie C | 286 822 47,3 102 046 20,2 102 031 20,1 48 638 17,8 53 393 22,3 15 80,0 184 253 62,4 152 633 69,7 26 283 20,7 5 337 59,0 | 288 864 47,9 100 540 19,8 100 516 19,8 45 382 17,1 55 134 22,0 24 70,8 187 743 62,9 156 062 70,4 26 002 20,1 5 679 53,3 | - 0,7 - 0,56 1,5 0,37 1,5 0,38 7,2 0,72 - 3,2 0,31 - 37,5 9,17 - 1,9 - 0,56 - 2,2 - 0,76 1,1 0,60 - 6,0 5,70 |
 | ›› Total | 1 338 768 62,4 | 1 336 951 62,2 | 0,1 0,19 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, fonctionnaires des ministères, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, fonctionnaires des ministères, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (*) Voir définitions.
 
 (1) Les données de l’année 2016 ont été révisées suite à un changement de méthode de classement notamment des secrétaires administratifs, des policiers et des enseignants conduisant pour ces deux derniers métiers à reclasser un nombre important d’agents entre cadres supérieurs, professions intermédiaires, voire employés.
 
 <!-- p. 204 -->
-<!-- pied-page: 340 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
@@ -9348,10 +8939,8 @@ Champ : Emplois principaux, fonctionnaires des ministères, situés en métropol
 
 ###### Figure 2.3-3 : Effectifs physiques et répartition des agents de la fonction publique territoriale(1)
 
-###### par statut et filière d’emploi au 31 décembre 2017
-
 <!-- tableau id=p204-t219 pages=204 -->
-par statut et filière d’emploi au 31 décembre 2017
+- **Titre** : par statut et filière d’emploi au 31 décembre 2017
 
 |  | Effectifs physiques | Fonctionnaires (en %) | Contractuels (en %) | Part des contractuels dans la filière (en %) |
 | --- | --- | --- | --- | --- |
@@ -9367,22 +8956,18 @@ par statut et filière d’emploi au 31 décembre 2017
 | Technique | 841 219 | 48,0 | 36,4 | 16,3 |
 | Hors filières et indéterminée(1) | 24 566 | 0,4 | 5,2 | 79,4 |
 | Total(2) | 1 843 980 | 100,0 | 100,0 | 20,4 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Lecture** : 24,4 % des fonctionnaires et 18,1 % des agents contractuels de la FPT travaillent dans la filière administrative. 15,9 % des agents travaillant dans la filière administrative sont des contractuels.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Lecture : 24,4 % des fonctionnaires et 18,1 % des agents contractuels de la FPT travaillent dans la filière administrative. 15,9 % des agents travaillant dans la filière administrative sont des contractuels.
 
 (1) Il s’agit par définition de la NET (nomenclature des emplois territoriaux) des emplois non classables ailleurs.
 
 (2) Hors assistants maternels et familiaux, apprentis, collaborateurs de cabinet et Pacte.
 
-###### Figure 2.3-4 : Effectifs physiques et répartition des personnels non médicaux de la fonction publique hospitalière par statut et filière d’emploi au 31 décembre 2017
-
 <!-- tableau id=p204-t508 pages=204 -->
-Figure 2.3-4 : Effectifs physiques et répartition des personnels non médicaux de la fonction publique hospitalière par statut et filière d’emploi au 31 décembre 2017
+- **Titre** : Figure 2.3-4 : Effectifs physiques et répartition des personnels non médicaux de la fonction publique hospitalière par statut et filière d’emploi au 31 décembre 2017
 
 |  | Effectifs physiques | Fonctionnaires (en %) | Contractuels (en %) | Part des contractuels dans la filière (en %) |
 | --- | --- | --- | --- | --- |
@@ -9393,18 +8978,15 @@ Figure 2.3-4 : Effectifs physiques et répartition des personnels non médicaux 
 | Technique-ouvrière | 121 615 | 10,6 | 15,1 | 28,0 |
 | Hors filières(1) et indéterminée | 11 178 | 0,1 | 3,4 | 69,2 |
 | Total | 1 054 460 | 100,0 | 100,0 | 21,4 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Lecture** : 10,6 % des fonctionnaires et 11,0 % des agents contractuels de la FPH travaillent dans la filière administrative. 22,0 % des agents travaillant dans la filière administrative sont des contractuels.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Lecture : 10,6 % des fonctionnaires et 11,0 % des agents contractuels de la FPH travaillent dans la filière administrative. 22,0 % des agents travaillant dans la filière administrative sont des contractuels.
 
 (1) Il s’agit par définition de la NEH (nomenclature des emplois hospitaliers) des emplois non classables ailleurs, comme par exemple les travailleurs handicapés en CAT, les formateurs occasionnels et les apprentis.
 
 <!-- p. 205 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 341 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9413,7 +8995,7 @@ Lecture : 10,6 % des fonctionnaires et 11,0 % des agents contractuels de la FPH 
 ###### 2.4 Emploi des femmes et égalité professionnelle 2
 
 <!-- tableau id=p205-t230 pages=205 -->
-Figure 2.4-1 : Part des femmes par type d’employeur et catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017 (en %)
+- **Titre** : Figure 2.4-1 : Part des femmes par type d’employeur et catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017 (en %)
 
 |  |  | A | dont A+(1) | B | C | Indéterminée | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9438,27 +9020,24 @@ Figure 2.4-1 : Part des femmes par type d’employeur et catégorie hiérarchiqu
 |  | Total FPH | 74,8 | 48,6 | 82,1 | 78,4 |  |  |
 | Ensemble de la fonction publique |  | 64,7 | 41,1 | 55,4 | 63,4 | 59,5 | 62,3 |
 | Salariés du privé |  | - | - | - | - | - | 45,6 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Enquête Emploi du dernier trimestre de l’année pour le secteur privé.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Lecture** : Dans la FPE, 65,3 % des agents des ministères de catégorie A sont des femmes.
 <!-- /tableau -->
-
-Sources : Siasp, Insee. Traitement DGAFP – Dessi. Enquête Emploi du dernier trimestre de l’année pour le secteur privé.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Lecture : Dans la FPE, 65,3 % des agents des ministères de catégorie A sont des femmes.
 
 (1) Dans la FPT, la liste des cadres d’emplois pris en compte dans la catégorie A+ a été modifiée par rapport aux données publiées jusqu’au rapport annuel 2018, induisant une rupture de série. Sont désomais pris en compte l’ensemble des administrateurs (y.c  stagiaires), les cadres d’emplois de conception et de direction des sapeurs-pompiers et les médecins-pharmaciens de la filière incendie-secours.
 
 ns : non significatif. En deçà d’un seuil fixé à 50 salariés, la part des femmes n’est pas calculée.
 
 <!-- p. 206 -->
-<!-- pied-page: 342 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.4 Emploi des femmes et égalité professionnelle
 
 <!-- tableau id=p206-t233 pages=206 -->
-Figure 2.4-2 : Part des femmes par statut et catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017 (en %)
+- **Titre** : Figure 2.4-2 : Part des femmes par statut et catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017 (en %)
 
 |  | Statut | A | dont A+(1) | B | C | Indéterminée | Total | Total hors enseignants |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9488,13 +9067,11 @@ Figure 2.4-2 : Part des femmes par statut et catégorie hiérarchique dans les t
 | publique |  |  |  |  |  |  |  |  |
 |  | Militaires et militaires volontaires(3) | 15,3 | - | 17,0 | 15,6 | 25,0 | 16,3 | 16,3 |
 |  | Total | 64,7 | 41,1 | 55,4 | 63,4 | 59,5 | 62,3 | 61,1 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Lecture** : Dans la FPE, 64,1 % des fonctionnaires de catégorie A sont des femmes.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Lecture : Dans la FPE, 64,1 % des fonctionnaires de catégorie A sont des femmes.
 
 (1) Dans la FPT, la liste des cadres d’emplois pris en compte dans la catégorie A+ a été modifiée par rapport aux données publiées jusqu’au rapport annuel 2018, induisant une rupture de série. Sont désomais pris en compte l’ensemble des administrateurs (y.c  stagiaires), les cadres d’emplois de conception et de direction des sapeurs-pompiers et les médecins-pharmaciens de la filière incendie-secours.
 
@@ -9549,7 +9126,6 @@ Lecture : Au ministère des Affaires étrangères, pour la partie des emplois si
 ns : non significatif. En deçà d’un seuil fixé à 50 salariés la part des femmes n’a pas été calculée.
 
 <!-- p. 208 -->
-<!-- pied-page: 344 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
@@ -9618,7 +9194,6 @@ Champ : Emplois principaux de la FPH, hors médecins et internes, situés en mé
 Lecture : Dans la FPH, 89,8 % des agents de la filière administrative sont des femmes au 31 décembre 2017.
 
 <!-- p. 209 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 345 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9626,41 +9201,35 @@ Lecture : Dans la FPH, 89,8 % des agents de la filière administrative sont des 
 
 ###### 2.4 Emploi des femmes et égalité professionnelle 2
 
-###### Figure 2.4-6 : Effectifs physiques et part des femmes dans les emplois et corps de catégorie A+ dans les trois versants de la fonction publique au 31 décembre
-
 <!-- tableau id=p209-t220 pages=209 -->
-Figure 2.4-6 : Effectifs physiques et part des femmes dans les emplois et corps de catégorie A+ dans les trois versants de la fonction publique au 31 décembre
+- **Titre** : Figure 2.4-6 : Effectifs physiques et part des femmes dans les emplois et corps de catégorie A+ dans les trois versants de la fonction publique au 31 décembre
 
 |  | 2016(1) | 2016(1) | 2017 | 2017 |
 | --- | --- | --- | --- | --- |
 |  | Effectifs physiques | Part des femmes (en %) | Effectifs physiques | Part des femmes (en %) |
 | › atégorie A+ de la FPE ncadrement supérieur et emplois de direction de la FPE Corps et emplois à la décision du gouvernement : décret de 1985 et assimilés Ambassadeurs (ministres plénipotentiaires) Préfets Secrétaires généraux(2) Recteurs d’académie Directeurs d’administration centrale Cadres dirigeants divers (chefs de services de l’Inspection générale, délégués…) Autres corps de direction Chefs de service et sous-directeurs d’administration centrale, décret n° 2012-32 Directeurs de projet et experts de haut niveau Autres emplois de direction d’administration centrale Directeurs d’administration territoriale(3) Administrateurs généraux des finances publiques Autres emplois et corps de direction Encadrement supérieur Corps ENA de conception et management(4) Ingénieurs(5) Commissaires de police Administrateurs Insee Architectes et urbanistes de l’État Conservateurs généraux du patrimoine Autres corps d’encadrement supérieur spection, contrôle et expertise Corps ENA de juridictions administratives et financières (dont Cour des comptes) Corps et emplois de juridictions judiciaires Corps et emplois d’inspection et contrôle (dont corps ENA) Autres corps d’inspection (dont médecins de l’Éducation nationale) | 107 466 10 805 440 44 186 12 29 152 17 2 716 639 149 28 878 778 244 7 649 1 973 2 347 1 495 487 384 889 74 12 513 2 003 8 059 1 177 1 274 | 39,1 32,3 24,8 22,7 16,1 16,7 48,3 33,6 11,8 27,2 29,4 30,2 39,3 25,7 26,5 25,4 34,6 33,1 29,7 27,6 34,1 48,2 54,8 63,5 58,4 37,9 65,9 35,0 65,2 | 108 499 11 272 461 50 201 12 29 151 18 3 203 650 135 33 1 326 763 296 7 608 1 982 2 292 1 516 500 387 907 24 12 782 2 032 8 272 1 207 1 271 | 39,6 33,0 25,4 24,0 17,4 33,3 48,3 31,1 27,8 29,7 30,6 28,2 33,3 31,3 26,5 28,7 34,9 32,7 30,9 28,0 33,8 48,8 56,3 25,0 59,4 39,4 66,6 36,2 66,4 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires et contractuels, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Les fonctionnaires de catégorie A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. Lecture : Fin 2017, dans la FPE, 25,4 % des agents relevant des corps et emplois à la décision du gouvernement (décret de 1985) sont des femmes. (1) Les données de l’année 2016 ont été révisées. (2) Certains établissements publics administratifs déclarent un ou plusieurs sur l’emploi fonctionnel de secrétaire général avec des rémunérations inférieures à la grille indiciaire de l’emploi fonctionnel. Il s’agit probablement d’erreurs de déclaration et ces agents ont été enlevés de cette ligne à partir de cette année. Les chiffres diffèrent donc de ceux publiés dans le précédent rapport annuel. (3) La hausse des effectifs de directeurs d’administration territoriale s’explique par la déclaration d’environ 500 postes sur des emplois fonctionnels de personnels des rectorats (conseillers de recteur, secrétaires généraux d’académie…) aurapavant déclarés sur leur corps d’origine. (4) Administrateurs civils, conseillers des Affaires étrangères (cadre général) et conseillers des Affaires étrangères (cadre d’Orient), sous-préfet du minstère de l’Interieur, de la Sécurité et des Libertés locales, conseillers économiques. (5) Ingénieur des mines, ingénieur des télécommunications, ingénieur du génie rural, des eaux et des forêts, ingénieur des ponts et chaussées, ingénieur des ponts, des eaux et des forêts.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires et contractuels, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Les fonctionnaires de catégorie A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. Lecture : Fin 2017, dans la FPE, 25,4 % des agents relevant des corps et emplois à la décision du gouvernement (décret de 1985) sont des femmes. (1) Les données de l’année 2016 ont été révisées. (2) Certains établissements publics administratifs déclarent un ou plusieurs sur l’emploi fonctionnel de secrétaire général avec des rémunérations inférieures à la grille indiciaire de l’emploi fonctionnel. Il s’agit probablement d’erreurs de déclaration et ces agents ont été enlevés de cette ligne à partir de cette année. Les chiffres diffèrent donc de ceux publiés dans le précédent rapport annuel. (3) La hausse des effectifs de directeurs d’administration territoriale s’explique par la déclaration d’environ 500 postes sur des emplois fonctionnels de personnels des rectorats (conseillers de recteur, secrétaires généraux d’académie…) aurapavant déclarés sur leur corps d’origine. (4) Administrateurs civils, conseillers des Affaires étrangères (cadre général) et conseillers des Affaires étrangères (cadre d’Orient), sous-préfet du minstère de l’Interieur, de la Sécurité et des Libertés locales, conseillers économiques. (5) Ingénieur des mines, ingénieur des télécommunications, ingénieur du génie rural, des eaux et des forêts, ingénieur des ponts et chaussées, ingénieur des ponts, des eaux et des forêts.
-
 <!-- p. 210 -->
-<!-- pied-page: 346 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.4 Emploi des femmes et égalité professionnelle
 
-###### Figure 2.4-6 (suite) : Effectif total et part des femmes dans les emplois et corps de catégorie A+ dans les trois versants de la fonction publique au 31 décembre
-
 <!-- tableau id=p210-t219 pages=210 -->
-Figure 2.4-6 (suite) : Effectif total et part des femmes dans les emplois et corps de catégorie A+ dans les trois versants de la fonction publique au 31 décembre
+- **Titre** : Figure 2.4-6 (suite) : Effectif total et part des femmes dans les emplois et corps de catégorie A+ dans les trois versants de la fonction publique au 31 décembre
 
 | nseignement supérieur, recherche et assimilés Chercheurs(6) Professeurs de l’enseignement supérieur Maîtres de conférence Inspecteurs de l’enseignement(7) atégorie A+ de la FPT(8) ncadrement supérieur et emplois de direction de la FPT Emplois de direction de la FPT(9)(10) Encadrement supérieur de la FPT Administrateurs territoriaux Administrateurs généraux et hors classe Administrateurs Ingénieurs territoriaux en chef(11) Ingénieurs en chef généraux et hors classe Ingénieurs en chef de classe normale Conception et direction de sapeurs-pompiers édecins et pharmaciens territoriaux atégorie A+ de la FPH ncadrement supérieur et emplois de direction de la FPH mplois de direction Directeurs d’hôpital (DH) DH, Emplois fonctionnels(12) DH, Hors classe DH, Classe normale Directeurs d’établissement sanitaire, social et médico-social (D3S) D3S, Emplois fonctionnels D3S, Hors classe D3S, Classe normale ncadrement supérieur de la FPH Ingénieurs hospitaliers en chef | 2016(1) › Effectifs physiques › 84 148 25 039 20 105 37 772 1 232 › 11 356 5 978 1 050 4 928 1 844 752 1 092 2 897 988 1 909 187 5 378 › 5 755 5 755 4 249 2 844 311 2 025 508 1 405 9 851 545 1 506 1 506 | 2016(1) › Part des femmes (en %) › 37,1 36,3 24,9 44,0 43,1 › 52,1 30,4 30,7 30,3 42,1 33,0 48,4 24,7 20,6 26,8 1,1 76,2 › 46,7 46,7 51,4 46,5 27,7 47,1 55,3 61,5 44,4 57,9 67,3 33,2 33,2 | 2017 › Effectifs physiques › 84 445 25 458 20 147 37 615 1 225 › 12 229 6 833 1 211 5 622 1 751 733 1 018 3 781 1 267 2 514 90 5 396 › 5 918 5 918 4 206 2 810 322 1 980 508 1 396 15 840 541 1 712 1 712 | 2017 › Part des femmes (en %) › 37,5 36,7 25,6 44,2 44,4 › 51,0 31,4 32,6 31,2 42,6 34,0 48,7 26,5 23,4 28,1 3,3 75,9 › 48,6 48,6 52,9 48,0 30,4 49,0 55,1 62,8 40,0 58,7 69,9 37,8 37,8 |
 | --- | --- | --- | --- | --- |
 | tal Catégorie A+ | 124 577 | 40,7 | 126 646 | 41,1 |
 | tal Encadrement supérieur et emplois de direction | 22 351 | 35,8 | 23 807 | 36,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires et contractuels, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Les fonctionnaires de catégorie A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. (1) Les données de l’année 2016 ont été révisées. (6) Directeurs de recherche, chargés de recherche et ingénieurs de recherche. Le nombre de chercheurs en 2016 est supérieur à celui publié dans la précédente version du rapport annuel. Une correction sur des grades codés en PCS a conduit à en repérer 2 700 de plus. (7) Les inspecteurs de l’Éducation nationale ne sont pas pris en compte au regard de leurs missions. (8) Dans la FPT, la liste des cadres d’emplois pris en compte dans la catégorie A+ a été modifiée par rapport aux données publiées jusqu’au rapport annuel 2018, induisant une rupture de série. Sont désormais pris en compte l’ensemble des administrateurs (y.c stagiaires), les cadres d’emplois de conception et de direction des sapeurs-pompiers et les médecins-pharmaciens de la filière incendie-secours. (9) Comprend les emplois de directeur général des services ou directeur, de directeur adjoint général des services ou directeur adjoint, de directeur général des services techniques et de directeur de services techniques. Les effectifs de directeur général des services et ceux de directeur, directeur adjoint des services ou directeur adjoint, peuvent avoir été légèrement surreprésentés. En effet, les mentions des termes « directeur » et « directeur adjoint » sans le qualificatif « général » peuvent conduire à inclure les directeurs de collectivités qui n’occupent pas un emploi fonctionnel (au sens de l’article 53 de la loi du 26 janvier 1984). (10) Comprend les personnels de la Ville de Paris. (11) Environ 1 000 ingénieurs territoriaux en chef ont été déclarés en 2016 sur des cadres d’emplois inappropriés (ingénieurs territoriaux, cadres d’emplois de la filière administrative…) suite à l’introduction de nouveaux cadres d’emplois territoriaux remplaçant les cadres d’emplois précédemment existants. (12) Ajout des directeurs de CHU, non pris en compte les années précédentes.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires et contractuels, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Les fonctionnaires de catégorie A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. (1) Les données de l’année 2016 ont été révisées. (6) Directeurs de recherche, chargés de recherche et ingénieurs de recherche. Le nombre de chercheurs en 2016 est supérieur à celui publié dans la précédente version du rapport annuel. Une correction sur des grades codés en PCS a conduit à en repérer 2 700 de plus. (7) Les inspecteurs de l’Éducation nationale ne sont pas pris en compte au regard de leurs missions. (8) Dans la FPT, la liste des cadres d’emplois pris en compte dans la catégorie A+ a été modifiée par rapport aux données publiées jusqu’au rapport annuel 2018, induisant une rupture de série. Sont désormais pris en compte l’ensemble des administrateurs (y.c stagiaires), les cadres d’emplois de conception et de direction des sapeurs-pompiers et les médecins-pharmaciens de la filière incendie-secours. (9) Comprend les emplois de directeur général des services ou directeur, de directeur adjoint général des services ou directeur adjoint, de directeur général des services techniques et de directeur de services techniques. Les effectifs de directeur général des services et ceux de directeur, directeur adjoint des services ou directeur adjoint, peuvent avoir été légèrement surreprésentés. En effet, les mentions des termes « directeur » et « directeur adjoint » sans le qualificatif « général » peuvent conduire à inclure les directeurs de collectivités qui n’occupent pas un emploi fonctionnel (au sens de l’article 53 de la loi du 26 janvier 1984). (10) Comprend les personnels de la Ville de Paris. (11) Environ 1 000 ingénieurs territoriaux en chef ont été déclarés en 2016 sur des cadres d’emplois inappropriés (ingénieurs territoriaux, cadres d’emplois de la filière administrative…) suite à l’introduction de nouveaux cadres d’emplois territoriaux remplaçant les cadres d’emplois précédemment existants. (12) Ajout des directeurs de CHU, non pris en compte les années précédentes.
-
 <!-- p. 211 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 347 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9701,16 +9270,13 @@ Note : Les fonctionnaires de catégorie A+ d’un corps donné détachés sur u
 Lecture : Dans la FPE, 33,0 % des agents relevant des emplois et corps d’encadrement supérieur ou de direction (ESD) au 31 décembre 2017 sont des femmes.
 
 <!-- p. 212 -->
-<!-- pied-page: 348 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.5 Âges
 
-###### Figure 2.5-1 : Âge moyen par statut et catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017
-
 <!-- tableau id=p212-t219 pages=212 -->
-Figure 2.5-1 : Âge moyen par statut et catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017
+- **Titre** : Figure 2.5-1 : Âge moyen par statut et catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2017
 
 |  | Statut | Catégorie Catégorie A Catégorie B Catégorie C Total indéterminée |
 | --- | --- | --- |
@@ -9718,20 +9284,17 @@ Figure 2.5-1 : Âge moyen par statut et catégorie hiérarchique dans les trois 
 | › FPT | Fonctionnaires(2) Contractuels(2) Autres catégories et statuts(1) Total | 47,9 47,0 46,7 45,2 46,9 42,0 37,1 38,8 40,4 39,0 41,9 21,0 47,4 - 47,2 46,5 45,0 45,3 40,8 45,3 |
 | ›› FPH | Fonctionnaires Contractuels Autres catégories et statuts(1) Total | 40,5 45,7 45,0 49,7 43,9 32,9 34,6 35,8 43,9 34,9 40,9 57,0 46,0 58,3 41,0 39,6 43,8 42,8 47,3 41,9 |
 | ›› Ensemble de la fonction publique | Fonctionnaires(2) Contractuels(2) Autres catégories et statuts(1) Total agents civils Militaires et militaires volontaires(2) Total | 44,2 45,9 46,4 48,6 45,5 37,6 36,3 38,8 40,9 38,1 42,9 48,8 45,3 36,0 43,6 43,2 43,8 44,6 41,3 43,9 39,8 37,4 26,7 44,0 34,0 43,1 42,8 43,8 41,3 43,4 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Lecture** : Dans la FPH, les fonctionnaires de catégorie A ont en moyenne 40,5 ans.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Lecture : Dans la FPH, les fonctionnaires de catégorie A ont en moyenne 40,5 ans.
 
 (1) La catégorie « Autres catégories et statuts » recouvre principalement des enseignants des établissements privés sous contrat et des ouvriers d’État dans la FPE, des assistants maternels et familiaux dans la FPT, des médecins dans la FPH et des apprentis dans les trois versants.
 
 (2) Pour respecter le secret statistique, dans la FPT, les militaires sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels.
 
 <!-- p. 213 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 349 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9739,10 +9302,8 @@ Lecture : Dans la FPH, les fonctionnaires de catégorie A ont en moyenne 40,5 
 
 ###### 2.5 Âges 2
 
-###### Figure 2.5-2 : Âge moyen, part des agents de moins de 30 ans et part de ceux de 50 ans et plus dans les trois versants de la fonction publique par statut et par sexe au 31 décembre 2017
-
 <!-- tableau id=p213-t219 pages=213 -->
-Figure 2.5-2 : Âge moyen, part des agents de moins de 30 ans et part de ceux de 50 ans et plus dans les trois versants de la fonction publique par statut et par sexe au 31 décembre 2017
+- **Titre** : Figure 2.5-2 : Âge moyen, part des agents de moins de 30 ans et part de ceux de 50 ans et plus dans les trois versants de la fonction publique par statut et par sexe au 31 décembre 2017
 
 |  |  | Âge moyen (en années) Hommes Femmes Ensemble | Part des moins de 30 ans (en %) Hommes Femmes Ensemble | Part des 50 ans et plus (en %) Hommes Femmes Ensemble |
 | --- | --- | --- | --- | --- |
@@ -9751,29 +9312,24 @@ Figure 2.5-2 : Âge moyen, part des agents de moins de 30 ans et part de ceux de
 | ›› FPH | Fonctionnaires contractuels Autres catégories et statuts(1) Total | 45,3 43,6 43,9 36,7 34,5 34,9 43,4 39,0 41,0 43,3 41,5 41,9 | 7,7 10,3 9,8 35,9 44,7 42,8 25,8 32,8 29,5 16,9 18,5 18,2 | 39,2 33,1 34,2 17,8 13,3 14,3 39,0 24,8 31,4 35,1 28,7 30,1 |
 | ›› fonction publique Ensemble de la | Fonctionnaires(2) Contractuels(2) Autres catégories et statuts(1) Total agents civils Militaires et militaires volontaires Total | 46,0 45,2 45,5 38,0 38,1 38,1 43,7 43,6 43,6 44,4 43,7 43,9 34,2 32,7 34,0 43,1 43,5 43,4 | 6,4 7,6 7,2 34,0 31,2 32,1 21,1 17,3 18,6 12,4 13,0 12,8 39,8 39,9 39,8 15,8 13,4 14,3 | 39,9 38,0 38,7 22,2 20,9 21,3 39,8 36,5 37,7 36,7 34,4 35,2 9,6 4,8 8,8 33,3 34,0 33,8 |
 | › Privé |  | 40,6 41,5 41,0 | 21,4 19,7 20,6 | 26,9 29,6 28,1 |
+
+- **Source** : Siasp, Insee ; enquête Emploi du dernier trimestre de l’année pour le secteur privé. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Lecture** : 6,9 % des hommes fonctionnaires de la FPE ont moins de 30 ans.
 <!-- /tableau -->
-
-Source : Siasp, Insee ; enquête Emploi du dernier trimestre de l’année pour le secteur privé. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Lecture : 6,9 % des hommes fonctionnaires de la FPE ont moins de 30 ans.
 
 (1) La catégorie « Autres catégories et statuts » recouvre principalement des enseignants des établissements privés sous contrat et des ouvriers d’État dans la FPE, des assistants maternels et familiaux dans la FPT, des médecins dans la FPH et des apprentis dans les trois versants.
 
 (2) Pour respecter le secret statistique, dans la FPT, les militaires sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels
 
 <!-- p. 214 -->
-<!-- pied-page: 350 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.5 Âges
 
-###### Figure 2.5-3 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus pour les agents des trois versants de la fonction publique par sexe et nature de l’employeur au 31 décembre 2017
-
 <!-- tableau id=p214-t219 pages=214 -->
-Figure 2.5-3 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus pour les agents des trois versants de la fonction publique par sexe et nature de l’employeur au 31 décembre 2017
+- **Titre** : Figure 2.5-3 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus pour les agents des trois versants de la fonction publique par sexe et nature de l’employeur au 31 décembre 2017
 
 |  |  | Âge moyen (en années) Hommes Femmes Ensemble | Part des moins de 30 ans (en %) Hommes Femmes Ensemble | Part des 50 ans et plus (en %) Hommes Femmes Ensemble |
 | --- | --- | --- | --- | --- |
@@ -9781,16 +9337,13 @@ Figure 2.5-3 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus p
 | › FPT | Communes Départements Régions Total collectivités territoriales Établissements communaux Établissements intercommunaux Établissements départementaux Autres EPA locaux Total EPA locaux Total | 45,1 45,4 45,3 47,2 47,5 47,4 47,8 48,4 48,2 45,7 46,0 45,9 44,2 44,8 44,8 44,2 43,5 43,8 41,9 42,9 42,2 44,6 42,8 43,6 43,7 44,0 43,9 45,1 45,5 45,3 | 11,5 10,7 11,0 5,9 5,8 5,8 5,5 4,3 4,8 10,1 9,3 9,6 13,9 12,6 12,8 11,3 12,0 11,7 9,8 12,9 10,7 12,0 14,4 13,3 11,1 12,3 11,8 10,4 10,0 10,2 | 41,0 41,3 41,2 46,3 47,8 47,3 49,3 51,2 50,4 42,5 43,4 43,0 37,4 40,5 40,1 35,6 33,1 34,3 23,2 29,9 25,0 36,7 32,1 34,3 33,0 35,6 34,5 39,7 41,3 40,7 |
 | ›› FPH | Hôpitaux EHPA Autres établissements médico-sociaux Total | 43,2 41,3 41,8 44,5 42,3 42,6 44,0 42,9 43,3 43,3 41,5 41,9 | 17,3 18,8 18,5 13,7 17,4 17,0 12,6 14,5 13,9 16,9 18,5 18,2 | 34,9 28,2 29,7 39,3 31,9 32,8 35,7 32,2 33,3 35,1 28,7 30,1 |
 | Total fonction publique |  | 43,1 43,5 43,4 | 15,8 13,4 14,3 | 33,3 34,0 33,8 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Lecture** : Dans la FPH, l’âge moyen des hommes employés dans les hôpitaux au 31 décembre 2017 est de 43,2 ans ; 17,3 % ont moins de 30 ans et 34,9% ont 50 ans ou plus.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Lecture : Dans la FPH, l’âge moyen des hommes employés dans les hôpitaux au 31 décembre 2017 est de 43,2 ans ; 17,3 % ont moins de 30 ans et 34,9% ont 50 ans ou plus.
-
 <!-- p. 215 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 351 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9798,10 +9351,8 @@ Lecture : Dans la FPH, l’âge moyen des hommes employés dans les hôpitaux au
 
 ###### 2.5 Âges 2
 
-###### Figure 2.5-4 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus par catégorie hiérarchique et par sexe dans les trois versants de la fonction publique au 31 décembre 2017
-
 <!-- tableau id=p215-t219 pages=215 -->
-Figure 2.5-4 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus par catégorie hiérarchique et par sexe dans les trois versants de la fonction publique au 31 décembre 2017
+- **Titre** : Figure 2.5-4 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus par catégorie hiérarchique et par sexe dans les trois versants de la fonction publique au 31 décembre 2017
 
 |  |  | Âge moyen (en années) Hommes Femmes Ensemble | Part des moins de 30 ans (en %) Hommes Femmes Ensemble | Part des 50 ans et plus (en %) Hommes Femmes Ensemble |
 | --- | --- | --- | --- | --- |
@@ -9809,25 +9360,20 @@ Figure 2.5-4 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus p
 | › FPT | Catégorie A dont A+ Catégorie B Catégorie C Catégorie Indéterminée Total | 47,5 45,9 46,5 54,3 50,5 52,4 45,6 44,7 45,0 44,8 45,6 45,3 40,5 40,9 40,8 45,1 45,5 45,3 | 4,7 6,3 5,7 1,0 2,5 1,8 8,0 9,2 8,8 11,3 10,5 10,8 30,9 27,0 28,4 10,4 10,0 10,2 | 44,1 40,1 41,6 72,7 59,3 65,8 39,3 37,0 37,8 39,3 42,5 41,3 30,0 30,7 30,5 39,7 41,3 40,7 |
 | ›› FPH | Catégorie A dont A+ Catégorie B Catégorie C Catégorie Indéterminée Total | 42,6 38,7 39,6 50,6 46,4 48,6 43,7 43,8 43,8 43,7 42,5 42,8 58,2 45,5 47,3 43,3 41,5 41,9 | 22,4 26,2 25,3 2,4 4,6 3,5 13,7 12,7 12,9 13,3 15,5 15,0 0,0 6,7 5,7 16,9 18,5 18,2 | 33,8 20,0 23,5 58,2 42,1 50,4 35,6 35,8 35,8 36,1 31,8 32,8 100,0 30,0 40,0 35,1 28,7 30,1 |
 | ›› fonction publique Ensemble de la | Catégorie A dont A+ Catégorie B Catégorie C Catégorie Indéterminée Total | 44,5 42,3 43,1 49,6 47,7 48,8 41,9 43,5 42,8 42,7 44,5 43,8 42,2 40,7 41,3 43,1 43,5 43,4 | 12,4 14,2 13,6 1,4 2,3 1,8 15,4 13,5 14,3 18,5 12,5 14,7 25,9 25,6 25,7 15,8 13,4 14,3 | 36,4 28,0 31,0 52,0 44,4 48,9 26,6 34,3 30,9 34,5 38,8 37,2 32,3 28,4 30,0 33,3 34,0 33,8 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Lecture** : Dans la FPH, l’âge moyen des hommes employés au 31 décembre 2017 dans la catégorie A est de 42,6 ans ; 22,4 % ont moins de 30 ans et 33,8 % ont 50 ans ou plus.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Lecture : Dans la FPH, l’âge moyen des hommes employés au 31 décembre 2017 dans la catégorie A est de 42,6 ans ; 22,4 % ont moins de 30 ans et 33,8 % ont 50 ans ou plus.
-
 <!-- p. 216 -->
-<!-- pied-page: 352 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.5 Âges
 
-###### Figure 2.5-5 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus par sexe dans les emplois et corps A+ dans les trois versants de la fonction publique au 31 décembre 2017
-
 <!-- tableau id=p216-t219 pages=216 -->
-Figure 2.5-5 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus par sexe dans les emplois et corps A+ dans les trois versants de la fonction publique au 31 décembre 2017
+- **Titre** : Figure 2.5-5 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus par sexe dans les emplois et corps A+ dans les trois versants de la fonction publique au 31 décembre 2017
 
 |  | Âge moyen (en années) | Part des moins de 30 ans (en %) | Part des 50 ans et plus (en %) |
 | --- | --- | --- | --- |
@@ -9835,12 +9381,11 @@ Figure 2.5-5 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus p
 | › A+ de la FPE Encadrement supérieur et emplois de direction de la FPE Corps et emplois à la décision du gouvernement : décret de 1985 et assimilés Ambassadeurs (Ministres plénipotentiaires) Préfets Secrétaires généraux(1) Recteurs d’académie Directeurs d’administration centrale Cadres dirigeants divers (chefs de services de l’Inspection générale, délégués…) Autres corps de direction Chefs de service et sous-directeurs d’administration centrale, décret n° 2012-32 Directeurs de projet et experts de haut niveau Autres emplois de direction d’administration centrale Directeurs d’administration territoriale(1) Administrateurs généraux des finances publiques Autres emplois et corps de direction Encadrement supérieur Corps ENA de conception et management(2) Ingénieurs(3) Commissaires de police Administrateurs Insee Architectes et urbanistes de l’État Conservateurs généraux du patrimoine Autres corps d’encadrement supérieur | 49,1 47,3 48,4 49,7 47,0 48,8 56,2 54,8 55,8 60,2 60,4 60,3 57,6 57,4 57,6 55,8 51,8 54,4 57,3 58,4 57,8 52,0 50,7 51,6 57,9 54,6 57,0 54,0 52,8 53,6 49,5 49,9 49,6 53,6 53,7 53,6 50,4 53,7 51,5 54,1 52,9 53,7 56,7 54,8 56,2 56,0 53,3 55,2 47,3 44,6 46,4 49,7 47,0 48,8 45,7 42,5 44,7 46,5 41,2 45,0 42,1 43,3 42,5 50,6 45,1 47,9 50,7 47,4 48,9 54,0 53,7 53,9 | 1,4 2,1 1,7 6,0 7,1 6,3 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 9,1 9,9 9,4 3,5 4,2 3,7 16,1 15,1 15,8 5,8 12,9 7,8 20,5 19,5 20,2 0,0 1,6 0,8 4,6 7,6 6,3 0,0 0,0 0,0 | 49,9 42,3 46,9 56,9 46,1 53,4 85,8 76,1 83,3 100,0 100,0 100,0 89,8 82,9 88,6 87,5 75,0 83,3 100,0 100,0 100,0 70,2 57,5 66,2 100,0 80,0 94,4 73,2 68,7 71,9 51,7 55,8 52,9 71,1 68,4 70,4 59,1 81,8 66,7 73,2 68,7 71,8 87,7 79,7 85,6 83,4 71,8 80,1 47,5 36,7 43,7 53,0 42,1 49,5 47,4 31,5 42,5 39,6 22,1 34,7 32,3 37,9 34,2 53,0 34,4 43,9 59,9 49,3 53,9 66,7 83,3 70,8 |
 | ›› Inspection, contrôle et expertise Corps ENA de juridictions administratives et financières (dont Cour des comptes) Corps et emplois de juridictions judiciaires Corps et emplois d’inspection et contrôle (dont corps ENA) Autres corps d’inspection (dont médecins de l’Éducation nationale) | 51,7 47,0 48,9 50,3 46,4 48,8 51,1 46,0 47,7 55,3 54,0 54,9 53,4 50,5 51,5 | 2,6 5,5 4,3 3,1 5,2 3,9 2,8 5,9 4,9 1,8 1,6 1,7 1,2 5,0 3,7 | 62,0 43,8 51,2 56,1 37,8 48,9 57,9 39,6 45,7 80,5 73,2 77,9 71,4 61,6 64,9 |
 | ››› Enseignement supérieur, recherche et assimilés Chercheurs (1)(4) Professeurs de l’enseignement supérieur Maîtres de conférence Inspecteurs de l’enseignement(5) | 48,8 47,5 48,3 48,4 48,2 48,4 53,5 52,4 53,3 45,6 45,3 45,5 53,0 52,7 52,9 | 0,7 0,7 0,7 0,9 1,2 1,0 0,0 0,0 0,0 0,9 0,7 0,8 0,0 0,0 0,0 | 47,7 41,5 45,4 45,7 45,1 45,5 69,4 65,1 68,3 33,0 31,3 32,3 68,0 69,7 68,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires et contractuels, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Les fonctionnaires A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. Lecture : Dans la FPE, 83,3 % des agents relevant des corps et emplois à la décision du gouvernement (décret de 1985) ont 50 ans ou plus. (1) Attention, les évolutions par rapport aux résultats de 2016 publiés dans le Rapport annuel édition 2018 sont faussées car le périmètre des emplois pris en compte a été modifié (voir tableau 2.4-6). (2) Administrateurs civils, conseillers des affaires étrangères (cadre général) et conseillers des affaires étrangères (cadre d’Orient), sous-préfet du minstère de l’Interieur, de la Sécurité et des Libertés locales, conseillers économiques. (3) Ingénieur des mines, ingénieur des télécommunications, ingénieur du génie rural, des eaux et forêts, ingénieur des ponts et chaussées, ingénieur des ponts, des eaux et des forêts. (4) Directeurs de recherche, chargés de recherche et ingénieurs de recherche. (5) Les inspecteurs de l’Éducation nationale ne sont pas pris en compte au regard de leurs missions.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires et contractuels, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Les fonctionnaires A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. Lecture : Dans la FPE, 83,3 % des agents relevant des corps et emplois à la décision du gouvernement (décret de 1985) ont 50 ans ou plus. (1) Attention, les évolutions par rapport aux résultats de 2016 publiés dans le Rapport annuel édition 2018 sont faussées car le périmètre des emplois pris en compte a été modifié (voir tableau 2.4-6). (2) Administrateurs civils, conseillers des affaires étrangères (cadre général) et conseillers des affaires étrangères (cadre d’Orient), sous-préfet du minstère de l’Interieur, de la Sécurité et des Libertés locales, conseillers économiques. (3) Ingénieur des mines, ingénieur des télécommunications, ingénieur du génie rural, des eaux et forêts, ingénieur des ponts et chaussées, ingénieur des ponts, des eaux et des forêts. (4) Directeurs de recherche, chargés de recherche et ingénieurs de recherche. (5) Les inspecteurs de l’Éducation nationale ne sont pas pris en compte au regard de leurs missions.
-
 <!-- p. 217 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 353 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9848,10 +9393,8 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, f
 
 ###### 2.5 Âges 2
 
-###### Figure 2.5-5 (suite) : Âge moyen, part des moins de 30 ans et part des 50 ans et plus par sexe dans les emplois et corps A+ dans les trois versants de la fonction publique au 31 décembre 2017
-
 <!-- tableau id=p217-t219 pages=217 -->
-Figure 2.5-5 (suite) : Âge moyen, part des moins de 30 ans et part des 50 ans et plus par sexe dans les emplois et corps A+ dans les trois versants de la fonction publique au 31 décembre 2017
+- **Titre** : Figure 2.5-5 (suite) : Âge moyen, part des moins de 30 ans et part des 50 ans et plus par sexe dans les emplois et corps A+ dans les trois versants de la fonction publique au 31 décembre 2017
 
 |  | Âge moyen (en années) | Part des moins de 30 ans (en %) | Part des 50 ans et plus (en %) |
 | --- | --- | --- | --- |
@@ -9860,21 +9403,18 @@ Figure 2.5-5 (suite) : Âge moyen, part des moins de 30 ans et part des 50 ans e
 | ›› A+ de la FPH Encadrement supérieur et emplois de direction de la FPH Emplois de direction Directeurs d’hôpital (DH) DH, Emplois fonctionnels (1) DH, Hors classe DH, Classe normale Directeurs d’établissement sanitaire, social et médico-social (D3S) D3S, Emplois fonctionnels D3S, Hors classe D3S, Classe normale Encadrement supérieur de la FPH Ingénieurs hospitaliers en chef | 50,6 46,4 48,6 50,6 46,4 48,6 50,5 46,4 48,3 50,5 46,9 48,8 52,4 51,2 52,1 52,7 49,0 50,9 38,9 38,1 38,4 50,6 45,6 47,4 51,9 51,0 51,5 53,1 49,0 50,7 45,3 41,0 42,3 50,8 46,7 49,3 50,8 46,7 49,3 | 2,4 4,6 3,5 2,4 4,6 3,5 3,3 5,0 4,2 3,2 3,6 3,4 0,5 1,0 0,6 0,3 0,2 0,3 18,9 16,4 17,5 3,5 7,2 5,8 0,0 0,0 0,0 0,0 0,0 0,0 11,0 16,7 15,0 0,9 2,9 1,6 0,9 2,9 1,6 | 58,2 42,1 50,4 58,2 42,1 50,4 57,7 42,0 49,4 57,1 42,6 50,1 67,4 59,2 64,9 64,5 48,9 56,9 14,0 14,6 14,4 59,5 41,1 47,9 55,6 66,7 60,0 69,5 51,9 59,2 38,7 26,5 30,1 59,2 42,4 52,8 59,2 42,4 52,8 |
 | ››› Total A+ | 49,6 47,7 48,8 | 1,4 2,3 1,8 | 52,0 44,4 48,9 |
 | ›› Total Encadrement supérieur et emplois de direction | 51,0 47,4 49,7 | 3,8 5,5 4,4 | 61,0 46,8 55,8 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires et contractuels, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Les fonctionnaires A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. Lecture : Dans la FPE, 83,3 % des agents relevant des corps et emplois à la décision du gouvernement (décret de 1985) ont 50 ans ou plus. (1) Attention, les évolutions par rapport aux résultats de 2016 publiés dans le Rapport annuel édition 2018 sont faussées car le périmètre des emplois pris en compte a été modifié (voir tableau 2.4-6). (2) Administrateurs civils, conseillers des affaires étrangères (cadre général) et conseillers des affaires étrangères (cadre d’Orient), sous-préfet du minstère de l’Interieur, de la Sécurité et des Libertés locales, conseillers économiques. (3) Ingénieur des mines, ingénieur des télécommunications, ingénieur du génie rural, des eaux et forêts, ingénieur des ponts et chaussées, ingénieur des ponts, des eaux et des forêts. (4) Directeurs de recherche, chargés de recherche et ingénieurs de recherche. (5) Les inspecteurs de l’Éducation nationale ne sont pas pris en compte au regard de leurs missions. (6) Comprend les emplois de directeur général des services ou directeur, de directeur adjoint général des services ou directeur adjoint, de directeur général des services techniques et de directeur de services techniques. Les effectifs de directeur général des services et ceux de directeur, directeur adjoint des services ou directeur adjoint, peuvent avoir été légèrement surreprésentés. En effet, les mentions des termes ‘directeur’ et ‘directeur adjoint’ sans le qualificatif ‘général’ peuvent conduire à inclure les directeurs de collectivités qui n’occupent pas un emploi fonctionnel (au sens de l’article 53 de la loi du 26 janvier 1984). (7) Comprend les personnels de la Ville de Paris. s : soumis au secret statistique.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires et contractuels, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Les fonctionnaires A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. Lecture : Dans la FPE, 83,3 % des agents relevant des corps et emplois à la décision du gouvernement (décret de 1985) ont 50 ans ou plus. (1) Attention, les évolutions par rapport aux résultats de 2016 publiés dans le Rapport annuel édition 2018 sont faussées car le périmètre des emplois pris en compte a été modifié (voir tableau 2.4-6). (2) Administrateurs civils, conseillers des affaires étrangères (cadre général) et conseillers des affaires étrangères (cadre d’Orient), sous-préfet du minstère de l’Interieur, de la Sécurité et des Libertés locales, conseillers économiques. (3) Ingénieur des mines, ingénieur des télécommunications, ingénieur du génie rural, des eaux et forêts, ingénieur des ponts et chaussées, ingénieur des ponts, des eaux et des forêts. (4) Directeurs de recherche, chargés de recherche et ingénieurs de recherche. (5) Les inspecteurs de l’Éducation nationale ne sont pas pris en compte au regard de leurs missions. (6) Comprend les emplois de directeur général des services ou directeur, de directeur adjoint général des services ou directeur adjoint, de directeur général des services techniques et de directeur de services techniques. Les effectifs de directeur général des services et ceux de directeur, directeur adjoint des services ou directeur adjoint, peuvent avoir été légèrement surreprésentés. En effet, les mentions des termes ‘directeur’ et ‘directeur adjoint’ sans le qualificatif ‘général’ peuvent conduire à inclure les directeurs de collectivités qui n’occupent pas un emploi fonctionnel (au sens de l’article 53 de la loi du 26 janvier 1984). (7) Comprend les personnels de la Ville de Paris. s : soumis au secret statistique.
-
 <!-- p. 218 -->
-<!-- pied-page: 354 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.5 Âges
 
-###### Figure 2.5-6 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus des agents de la FPE par ministère au 31 décembre 2017
-
 <!-- tableau id=p218-t219 pages=218 -->
-Figure 2.5-6 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus des agents de la FPE par ministère au 31 décembre 2017
+- **Titre** : Figure 2.5-6 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus des agents de la FPE par ministère au 31 décembre 2017
 
 |  | Âge moyen (en année) › Ministères | Âge moyen (en année) › EPA | Part des moins de 30 ans (en %) › Ministères | Part des moins de 30 ans (en %) › EPA | Part des 50 ans et plus (en %) › Ministères | Part des 50 ans et plus (en %) › EPA |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9890,18 +9430,16 @@ Figure 2.5-6 : Âge moyen, part des moins de 30 ans et part des 50 ans et plus d
 | Services du Premier ministre | 46,3 | 44,7 | 9,3 | 15,7 | 43,8 | 38,9 |
 | Ministères sociaux | 48,9 | 45,0 | 5,2 | 7,8 | 53,5 | 35,5 |
 | Total | 42,7 | 42,0 | 14,6 | 20,0 | 30,0 | 30,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Hors agents en poste à l’étranger.
 
 Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finance initiale de l’année. Les effectifs du budget annexe des Publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, Développement durable, Énergie et Logement.
 
 <!-- p. 219 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 355 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -9974,7 +9512,6 @@ Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors May
 (2) Il s’agit par définition de la NEH (nomenclature des emplois hospitaliers) des emplois non classables ailleurs.
 
 <!-- p. 220 -->
-<!-- pied-page: 356 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
@@ -10009,7 +9546,6 @@ Champ : Emplois principaux. Agents civils de la FPE, tous statuts, situés en m�
 Âge moyen des agents civils de la FPE en France : 43,8 ans.
 
 <!-- p. 221 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 357 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -10046,48 +9582,41 @@ Champ : Emplois principaux. Agents civils de la FPH, tous statuts, situés en m�
 [^42]: 42 à 42,4
 
 <!-- p. 222 -->
-<!-- pied-page: 358 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.6 Travailleurs handicapés
 
 <!-- tableau id=p222-t231 pages=222 -->
-Figure 2.6-1 : Part des agents ou salariés reconnus comme travailleurs handicapés ou percevant l’allocation aux adultes handicapés (AAH) (en %)
+- **Titre** : Figure 2.6-1 : Part des agents ou salariés reconnus comme travailleurs handicapés ou percevant l’allocation aux adultes handicapés (AAH) (en %)
 
 | E T H Ensemble de la fonction publique | 2017 › 2,8 5,7 4,0 4,1 | 2018 › 2,4 4,6 4,2 3,6 |
 | --- | --- | --- |
 | Secteur privé | 3,8 | 4,0 |
 | nsemble | 3,9 | 3,9 |
+
+- **Source** : Insee, enquête Emploi. Traitement DGAFP – Dessi.
+- **Champ** : France entière (hors Mayotte), salariés.
+- **Note** : Les variables concernant la reconnaissance d’un handicap et la perception de l’allocation aux adultes handicapés (AAH) n’étant collectées que sur des sous-échantillons, les données présentées doivent être utilisées avec prudence.
+- **Lecture** : 3,6 % des agents de la fonction publique sont reconnus comme étant travailleurs handicapés ou percevant l’allocation aux adultes handicapés (AAH) en 2018 ; ils étaient 4,1 % en 2017.
 <!-- /tableau -->
 
-Source : Insee, enquête Emploi. Traitement DGAFP – Dessi.
-
-Champ : France entière (hors Mayotte), salariés.
-
-Note : Les variables concernant la reconnaissance d’un handicap et la perception de l’allocation aux adultes handicapés (AAH) n’étant collectées que sur des sous-échantillons, les données présentées doivent être utilisées avec prudence.
-
-Lecture : 3,6 % des agents de la fonction publique sont reconnus comme étant travailleurs handicapés ou percevant l’allocation aux adultes handicapés (AAH) en 2018 ; ils étaient 4,1 % en 2017.
-
 <!-- tableau id=p222-t442 pages=222 -->
-Figure 2.6-2 : Part des agents ou salariés reconnus comme travailleurs handicapés ou percevant l’allocation aux adultes handicapés (AAH) à temps partiel, et quotité de travail en EQTP (en %)
+- **Titre** : Figure 2.6-2 : Part des agents ou salariés reconnus comme travailleurs handicapés ou percevant l’allocation aux adultes handicapés (AAH) à temps partiel, et quotité de travail en EQTP (en %)
 
 | E T H Ensemble de la fonction publique | 2017 › Part des agents/salariés à temps partiel › 29,5 39,9 34,2 35,7 | 2017 › Quotité moyenne de travail en EQTP(1) › 89 79 84 83 | 2018 › Part des agents/salariés à temps partiel › 34,8 37,7 25,3 33,9 | 2018 › Quotité moyenne de travail en EQTP(1) › 86 80 89 84 |
 | --- | --- | --- | --- | --- |
 | Secteur privé | 34,2 | 80 | 34,4 | 79 |
 | nsemble | 34,5 | 81 | 34,3 | 80 |
+
+- **Source** : Insee, Enquête Emploi. Traitement DGAFP – Dessi.
+- **Champ** : France entière (hors Mayotte), salariés.
+- **Lecture** : 33,9 % des agents de la fonction publique reconnus comme étant travailleurs handicapés ou percevant l’allocation aux adultes handicapés (AAH) travaillent à temps partiel en 2018.
 <!-- /tableau -->
-
-Source : Insee, Enquête Emploi. Traitement DGAFP – Dessi.
-
-Champ : France entière (hors Mayotte), salariés.
-
-Lecture : 33,9 % des agents de la fonction publique reconnus comme étant travailleurs handicapés ou percevant l’allocation aux adultes handicapés (AAH) travaillent à temps partiel en 2018.
 
 (1) L’estimation des EQTP est réalisée à partir d’une proratisation de la quotité du temps de travail hebdomadaire et du temps du contrat pour les salariés en CDD, les agents contractuels ou les intérimaires (part d’année-travail). La quotité moyenne de travail est ici celle de l’ensemble des agents/salariés (temps complet ou temps partiel).
 
 <!-- p. 223 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 359 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -10095,10 +9624,8 @@ Lecture : 33,9 % des agents de la fonction publique reconnus comme étant travai
 
 ###### 2.6 Travailleurs handicapés 2
 
-###### Figure 2.6-3 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés dans les trois versants de la fonction publique au 1er janvier 2017
-
 <!-- tableau id=p223-t221 pages=223 -->
-Figure 2.6-3 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés dans les trois versants de la fonction publique au 1er janvier 2017
+- **Titre** : Figure 2.6-3 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés dans les trois versants de la fonction publique au 1er janvier 2017
 
 | E(1) dont FPE(1) hors enseignement T H | Au 1er janvier 2017 › Bénéficiaires › 88 808 52 894 106 102 53 327 | Au 1er janvier 2017 › Taux d’emploi direct (*) (en %) › 4,49 5,55 6,42 5,40 | Au 1er janvier 2017 › Taux légal d’emploi (**) (en %) › 4,67 5,80 6,76 5,67 | Évolution 2017/2016 › Bénéficiaires (%) › 5,66 5,89 2,40 2,78 | Évolution 2017/2016 › Taux d’emploi direct (en point de %) › 0,21 0,22 0,16 0,14 | Évolution 2017/2016 › Taux légal d’emploi (en point de %) › 0,11 0,17 0,14 0,12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10110,30 +9637,25 @@ FPT
 
 Source : FIPHFP, campagnes de déclaration 2017 et 2018. Champ : Employeurs publics d’au moins 20 agents à temps plein ou leur équivalent. (*) Le taux d’emploi direct est le rapport entre le nombre de bénéficiaires de l’obligation d’emploi et l’effectif total rémunéré. (**) Le taux d’emploi légal est calculé en ajoutant les dépenses déductibles (nombre d’équivalents bénéficiaires) aux bénéficiaires. (1) La FPE correspond ici strictement aux ministères et aux EPA (hors GIP) en cohérence avec les définitions retenues par ailleurs dans le rapport annuel. (2) Ne comprend pas La Poste, les chambres consulaires ou les caisses de Sécurité sociale. Sur le champ strict de la fonction publique, le taux légal d’emploi (5,63 % début 2017) est différent de celui observé, en incluant les employeurs assujettis au FIPHFP, mais ne relevant pas de la fonction publique qui est publié par le FIPHFP (5,61 % début 2017). (3) Comprend les chambres consulaires, les caisses de Sécurité sociale, les GIP, etc.
 
-###### Figure 2.6-4 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés par type d’employeur de la fonction publique au 1er janvier 2017
-
 <!-- tableau id=p223-t470 pages=223 -->
-Figure 2.6-4 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés par type d’employeur de la fonction publique au 1er janvier 2017
+- **Titre** : Figure 2.6-4 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés par type d’employeur de la fonction publique au 1er janvier 2017
 
 | inistères PA PE(1) dont : FPE (1) hors enseignement ollectivités territoriales PA locaux PT | Au 1er janvier 2017 › Effectifs physiques assujettis › 1 609 036 367 257 1 976 293 952 579 › 1 212 350 439 252 1 651 602 | Au 1er janvier 2017 › Nombre de bénéficiaires › 71 982 16 826 88 808 52 894 › 81 713 24 389 106 102 | Au 1er janvier 2017 › Nombre d’équivalents bénéficiaires (**) › 2 140 1 387 3 527 2 348 › 3 851 1 697 5 548 | Au 1er janvier 2017 › Taux légal d’emploi (*) (en %) › 4,61 4,96 4,67 5,80 › 7,06 5,94 6,76 | Évolution 2017/2016 › Effectifs physiques assujettis (%) › 0,00 4,07 0,74 1,60 › -0,73 1,59 -0,13 | Évolution 2017/2016 › Nombre de bénéficiaires (%) › 3,87 14,07 5,66 5,89 › 1,97 3,86 2,40 | Évolution 2017/2016 › Nombre d’équivalents bénéficiaires (**) (%) › -45,35 -13,98 -36,20 -17,30 › -6,49 -1,66 -5,06 | Évolution 2017/2016 › Taux légal d’emploi (*) (en point de %) › 0,06 0,32 0,11 0,17 › 0,16 0,11 0,14 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ôpitaux utres FPH PH | 862 947 123 823 986 770 | 46 689 6 638 53 327 | 2 081 552 2 633 | 5,65 5,81 5,67 | -0,12 1,33 0,06 | 1,91 9,41 2,78 | -9,24 -1,05 -7,64 | 0,08 0,39 0,12 |
 | nsemble fonction publique(2) | 4 614 665 | 248 237 | 11 708 | 5,63 | 0,28 | 3,63 | -17,68 | 0,12 |
+
+- **Source** : FIPHFP, campagnes de déclaration 2017 et 2018. Champ : Employeurs de la fonction publique d’au moins 20 agents à temps plein ou leur équivalent. (*) Le taux d’emploi direct est le rapport entre le nombre de bénéficiaires de l’obligation d’emploi et l’effectif total rémunéré. Le taux d’emploi légal est calculé en ajoutant les dépenses déductibles (nombre d’équivalents bénéficiaires) aux bénéficiaires. (**) Le montant des dépenses déductibles des employeurs détermine les unités déductibles (ou équivalents bénéficiaires) (1) La FPE correspond ici strictement aux ministères et aux EPA (hors GIP), en cohérence avec les définitions retenues par ailleurs dans le rapport annuel. Depuis 2014, les universités qui étaient auparavant rattachées au ministère de l’Éducation nationale sont comptabilisées parmi les établissements publics. (2) Ne comprend pas La Poste, les chambres consulaires ou les caisses de Sécurité sociale. Sur le champ strict de la fonction publique, le taux légal d’emploi (5,63 % début 2017) est différent de celui observé, en incluant les employeurs assujettis au FIPHFP, mais ne relevant pas de la fonction publique qui est publié par le FIPHFP (5,61 % début 2017).
 <!-- /tableau -->
 
-Source : FIPHFP, campagnes de déclaration 2017 et 2018. Champ : Employeurs de la fonction publique d’au moins 20 agents à temps plein ou leur équivalent. (*) Le taux d’emploi direct est le rapport entre le nombre de bénéficiaires de l’obligation d’emploi et l’effectif total rémunéré. Le taux d’emploi légal est calculé en ajoutant les dépenses déductibles (nombre d’équivalents bénéficiaires) aux bénéficiaires. (**) Le montant des dépenses déductibles des employeurs détermine les unités déductibles (ou équivalents bénéficiaires) (1) La FPE correspond ici strictement aux ministères et aux EPA (hors GIP), en cohérence avec les définitions retenues par ailleurs dans le rapport annuel. Depuis 2014, les universités qui étaient auparavant rattachées au ministère de l’Éducation nationale sont comptabilisées parmi les établissements publics. (2) Ne comprend pas La Poste, les chambres consulaires ou les caisses de Sécurité sociale. Sur le champ strict de la fonction publique, le taux légal d’emploi (5,63 % début 2017) est différent de celui observé, en incluant les employeurs assujettis au FIPHFP, mais ne relevant pas de la fonction publique qui est publié par le FIPHFP (5,61 % début 2017).
-
 <!-- p. 224 -->
-<!-- pied-page: 360 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.6 Travailleurs handicapés
 
-###### Figure 2.6-5 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés par employeur dans la FPE au 1er janvier 2017
-
 <!-- tableau id=p224-t220 pages=224 -->
-Figure 2.6-5 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés par employeur dans la FPE au 1er janvier 2017
+- **Titre** : Figure 2.6-5 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés par employeur dans la FPE au 1er janvier 2017
 
 |  | Au 1er janvier2017 › Effectifs physiques assujettis | Au 1er janvier2017 › Nombre de bénéficiaires | Au 1er janvier2017 › Nombre d’équivalents bénéficiaires (**) | Au 1er janvier2017 › Taux légal d’emploi (*) (en %) | Évolution 2017/2016 › Effectifs physiques assujettis (en %) | Évolution 2017/2016 › Nombre de bénéficiaires (en %) | Évolution 2017/2016 › Nombre d’équivalents bénéficiaires (**) (en %) | Évolution 2017/2016 › Taux légal d’emploi (*) (en point de %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10165,12 +9687,11 @@ Figure 2.6-5 : Bénéficiaires de l’obligation d’emploi en faveur des travai
 | Total établissements publics(2) | 367 257 | 16 826 | 1 387 | 4,96 | 4,1 | 14,1 | -14,0 | 0,3 |
 | Total FPE(2) | 1 976 293 | 88 808 | 3 527 | 4,67 | 0,7 | 5,7 | -36,2 | 0,1 |
 | Total FPE (2) hors enseignement | 952 579 | 52 894 | 2 348 | 5,80 | 1,6 | 5,9 | -17,3 | 0,2 |
+
+- **Source** : FIPHFP, campagne de déclaration 2017 et 2018. Champ : Employeurs de la fonction publique d’au moins 20 agents à temps plein ou leur équivalent. (*) Le taux d’emploi direct est le rapport entre le nombre de bénéficiaires de l’obligation d’emploi et l’effectif total rémunéré. Le taux d’emploi légal est calculé en ajoutant le nombre d’équivalents bénéficiaires (dépenses déductibles) aux bénéficiaires. (*) Le taux d’emploi direct est le rapport entre le nombre de bénéficiaires de l’obligation d’emploi et l’effectif total rémunéré. Le taux d’emploi légal est calculé en ajoutant les dépenses déductibles (nombre d’équivalents bénéficiaires) aux bénéficiaires. (**) Le montant des dépenses déductibles des employeurs détermine les unités déductibles (ou équivalents bénéficiaires) (1) Depuis 2014, les universités qui étaient auparavant rattachées au ministère de l’Enseignement supérieur et de la Recherche sont comptabilisées parmi les établissements publics. (2) La FPE correspond ici strictement aux ministères et aux EPA (hors GIP), en cohérence avec les définitions retenues par ailleurs dans le rapport annuel. Depuis 2014, les universités qui étaient auparavant rattachées au ministère de l’Éducation nationale sont comptabilisées parmi les établissements publics. Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année, à l’exception des ministères économiques et financiers, ceux de l’enseignement, de l’Intérieur et de l’Outre-mer ainsi que les ministères sociaux qui sont issus de regroupements.
 <!-- /tableau -->
 
-Source : FIPHFP, campagne de déclaration 2017 et 2018. Champ : Employeurs de la fonction publique d’au moins 20 agents à temps plein ou leur équivalent. (*) Le taux d’emploi direct est le rapport entre le nombre de bénéficiaires de l’obligation d’emploi et l’effectif total rémunéré. Le taux d’emploi légal est calculé en ajoutant le nombre d’équivalents bénéficiaires (dépenses déductibles) aux bénéficiaires. (*) Le taux d’emploi direct est le rapport entre le nombre de bénéficiaires de l’obligation d’emploi et l’effectif total rémunéré. Le taux d’emploi légal est calculé en ajoutant les dépenses déductibles (nombre d’équivalents bénéficiaires) aux bénéficiaires. (**) Le montant des dépenses déductibles des employeurs détermine les unités déductibles (ou équivalents bénéficiaires) (1) Depuis 2014, les universités qui étaient auparavant rattachées au ministère de l’Enseignement supérieur et de la Recherche sont comptabilisées parmi les établissements publics. (2) La FPE correspond ici strictement aux ministères et aux EPA (hors GIP), en cohérence avec les définitions retenues par ailleurs dans le rapport annuel. Depuis 2014, les universités qui étaient auparavant rattachées au ministère de l’Éducation nationale sont comptabilisées parmi les établissements publics. Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année, à l’exception des ministères économiques et financiers, ceux de l’enseignement, de l’Intérieur et de l’Outre-mer ainsi que les ministères sociaux qui sont issus de regroupements.
-
 <!-- p. 225 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 361 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -10194,20 +9715,17 @@ Figure 2.6-6 : Répartition des bénéficiaires de l’obligation d’emploi en 
 | Autres | 3,9 | 7,5 | 62,7 | 19,4 | 6,5 |  | 100 | 73,3 |
 | Total FPH | 9,8 | 15,2 | 66,1 | 6,7 | 2,2 |  | 100 | 77,8 |
 | Ensemble de la fonction publique(2) | 13,1 | 14,5 | 56,3 | 13,8 | 2,0 | 0,4 | 100 | 62,9 |
+
+- **Source** : FIPHFP, campagne de déclaration 2018.
+- **Champ** : Employeurs de la fonction publique d’au moins 20 agents à temps plein ou leur équivalent.
 <!-- /tableau -->
-
-Source : FIPHFP, campagne de déclaration 2018.
-
-Champ : Employeurs de la fonction publique d’au moins 20 agents à temps plein ou leur équivalent.
 
 (1) Ne comprend pas La Poste, les chambres consulaires ou les caisses de Sécurité sociale.
 
 (2) La FPE correspond ici strictement aux ministères et aux EPA (hors GIP), en cohérence avec les définitions retenues par ailleurs dans le rapport annuel. Depuis 2014, les universités qui étaient auparavant rattachées au ministère de l’Éducation nationale sont comptabilisées parmi les établissements publics.
 
-###### Figure 2.6-7 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés occupant un emploi particulier(1) par sexe au 1er janvier 2017
-
 <!-- tableau id=p225-t505 pages=225 -->
-Figure 2.6-7 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés occupant un emploi particulier(1) par sexe au 1er janvier 2017
+- **Titre** : Figure 2.6-7 : Bénéficiaires de l’obligation d’emploi en faveur des travailleurs handicapés occupant un emploi particulier(1) par sexe au 1er janvier 2017
 
 |  | Nombre › Hommes | Nombre › Femmes | Nombre › Ensemble | Évolution par rapport à 2016 (en %) › Hommes | Évolution par rapport à 2016 (en %) › Femmes | Évolution par rapport à 2016 (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10215,13 +9733,11 @@ Figure 2.6-7 : Bénéficiaires de l’obligation d’emploi en faveur des travai
 | FPT | 1 856 | 1 426 | 3 282 | 4,9 | 9,6 | 6,9 |
 | FPH | 386 | 797 | 1 183 | -5,2 | -14,8 | -11,8 |
 | Ensemble de la fonction publique(3) | 2 321 | 2 555 | 4 876 | 4,9 | 11,5 | 8,3 |
+
+- **Source** : FIPHFP, campagne de déclaration 2017 et 2018.
+- **Champ** : Employeurs de la fonction publique d’au moins 20 agents à temps plein ou leur équivalent.
+- **Note** : Ces données sont celles déclarées par les employeurs. Le nombre de déclarants évoluant chaque année, cela peut entraîner des évolutions du nombre de bénéficiaires de l’obligation d’emploi plus ou moins importantes d’une année sur l’autre.
 <!-- /tableau -->
-
-Source : FIPHFP, campagne de déclaration 2017 et 2018.
-
-Champ : Employeurs de la fonction publique d’au moins 20 agents à temps plein ou leur équivalent.
-
-Note : Ces données sont celles déclarées par les employeurs. Le nombre de déclarants évoluant chaque année, cela peut entraîner des évolutions du nombre de bénéficiaires de l’obligation d’emploi plus ou moins importantes d’une année sur l’autre.
 
 (1) Stagiaires handicapés accueillis pour des stages pratiques dans le cadre de formations diplômantes ou de conventions conclues avec des structures de travail protégées, apprentis, CES, CEC, CAE, CA, emplois jeunes, emplois Berkani de droit privé.
 
@@ -10230,16 +9746,13 @@ Note : Ces données sont celles déclarées par les employeurs. Le nombre de dé
 (3) Ne comprend pas La Poste, les chambres consulaires ou les caisses de Sécurité sociale.
 
 <!-- p. 226 -->
-<!-- pied-page: 362 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.7 Temps partiel
 
-###### Figure 2.7-1 : Effectifs physiques des agents civils par versant de la fonction publique par statut, sexe et quotité de temps de travail au 31 décembre 2017
-
 <!-- tableau id=p226-t219 pages=226 -->
-Figure 2.7-1 : Effectifs physiques des agents civils par versant de la fonction publique par statut, sexe et quotité de temps de travail au 31 décembre 2017
+- **Titre** : Figure 2.7-1 : Effectifs physiques des agents civils par versant de la fonction publique par statut, sexe et quotité de temps de travail au 31 décembre 2017
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10280,12 +9793,11 @@ Figure 2.7-1 : Effectifs physiques des agents civils par versant de la fonction 
 |  | dont fonctionnaires | 3 840 953 | 31 178 | 81 277 | 42 934 | 45 299 | 320 184 | 127 461 | 648 333 | 16,9 |
 |  | Femmes | 2 475 439 | 23 180 | 66 611 | 33 733 | 36 573 | 295 285 | 115 294 | 570 676 | 23,1 |
 |  | Hommes | 1 365 514 | 7 998 | 14 666 | 9 201 | 8 726 | 24 899 | 12 167 | 77 657 | 5,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) La catégorie « Autres catégories et statuts » recouvre principalement des enseignants des établissements privés sous contrat et des ouvriers d’État dans la FPE, des assistants maternels et familiaux dans la FPT, des médecins dans la FPH et des apprentis dans les trois versants.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) La catégorie « Autres catégories et statuts » recouvre principalement des enseignants des établissements privés sous contrat et des ouvriers d’État dans la FPE, des assistants maternels et familiaux dans la FPT, des médecins dans la FPH et des apprentis dans les trois versants.
-
 <!-- p. 227 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 363 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -10293,10 +9805,8 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, a
 
 ###### 2.7 Temps partiel 2
 
-###### Figure 2.7-2 : Effectifs physiques des fonctionnaires de la FPE à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2017
-
 <!-- tableau id=p227-t216 pages=227 -->
-Figure 2.7-2 : Effectifs physiques des fonctionnaires de la FPE à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2017
+- **Titre** : Figure 2.7-2 : Effectifs physiques des fonctionnaires de la FPE à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2017
 
 |  | Total fonctionnaires | Fonctionnaires à temps partiel | Part des fonctionnaires à temps partiel (en %) |
 | --- | --- | --- | --- |
@@ -10317,14 +9827,12 @@ Figure 2.7-2 : Effectifs physiques des fonctionnaires de la FPE à temps partiel
 | › Catégorie C | 224 594 | 34 372 | 15,3 |
 | › Catégorie indéterminée | 881 | 325 | 36,9 |
 | Total FPE | 1 546 685 | 164 427 | 10,6 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires de l’État, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Le temps incomplet a des fondements juridiques différents du temps partiel mais les deux sont ici regroupés.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires de l’État, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Le temps incomplet a des fondements juridiques différents du temps partiel mais les deux sont ici regroupés.
-
-###### Figure 2.7-3 : Effectifs physiques des fonctionnaires de la FPT à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2017
-
 <!-- tableau id=p227-t497 pages=227 -->
-Figure 2.7-3 : Effectifs physiques des fonctionnaires de la FPT à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2017
+- **Titre** : Figure 2.7-3 : Effectifs physiques des fonctionnaires de la FPT à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2017
 
 |  | Total fonctionnaires | Fonctionnaires à temps partiel | Part des fonctionnaires à temps partiel (en %) |
 | --- | --- | --- | --- |
@@ -10346,21 +9854,18 @@ Figure 2.7-3 : Effectifs physiques des fonctionnaires de la FPT à temps partiel
 | › Catégorie C | 1 107 940 | 228 073 | 20,6 |
 | › Catégorie indéterminée | 1 257 | 403 | 32,1 |
 | Total FPT | 1 467 766 | 298 261 | 20,3 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires territoriaux, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Le temps incomplet a des fondements juridiques différents du temps partiel mais les deux sont ici regroupés.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : Emplois principaux, fonctionnaires territoriaux, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Le temps incomplet a des fondements juridiques différents du temps partiel mais les deux sont ici regroupés.
-
 <!-- p. 228 -->
-<!-- pied-page: 364 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.7 Temps partiel
 
-###### Figure 2.7-4 : Effectifs physiques des fonctionnaires de la FPH à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2017
-
 <!-- tableau id=p228-t219 pages=228 -->
-Figure 2.7-4 : Effectifs physiques des fonctionnaires de la FPH à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2017
+- **Titre** : Figure 2.7-4 : Effectifs physiques des fonctionnaires de la FPH à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2017
 
 |  | Total fonctionnaires | Fonctionnaires à temps partiel | Part des fonctionnaires à temps partiel (en %) |
 | --- | --- | --- | --- |
@@ -10379,13 +9884,11 @@ Figure 2.7-4 : Effectifs physiques des fonctionnaires de la FPH à temps partiel
 | › Catégorie B | 171 665 | 46 273 | 27,0 |
 | › Catégorie C et catégorie indéterminée | 423 583 | 85 413 | 20,2 |
 | Total FPH | 826 502 | 185 645 | 22,5 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, fonctionnaires hospitaliers, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
+- **Note** : Le temps incomplet a des fondements juridiques différents du temps partiel mais les deux sont ici regroupés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, fonctionnaires hospitaliers, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
-
-Note : Le temps incomplet a des fondements juridiques différents du temps partiel mais les deux sont ici regroupés.
 
 Figure 2.7-5 : Part des fonctionnaires de la FPE à temps partiel, par tranche d’âge et par sexe au 31 décembre 2017 (en %)
 
@@ -10422,7 +9925,6 @@ Note : Le temps incomplet a des fondements juridiques différents du temps parti
 Lecture : 1,0 % des hommes de moins de 30 ans, fonctionnaires de la FPE, sont à temps partiel. 5,4 % des hommes de 60 ans et plus, fonctionnaires de la FPE sont à temps partiel.
 
 <!-- p. 229 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 365 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -10509,14 +10011,13 @@ Note : Le temps incomplet a des fondements juridiques différents du temps parti
 Lecture : 4,7 % des hommes de moins de 30 ans, fonctionnaires de la FPH, sont à temps partiel. 12,8 % des hommes de 60 ans et plus, fonctionnaires de la FPH, sont à temps partiel.
 
 <!-- p. 230 -->
-<!-- pied-page: 366 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.8 Niveaux de diplôme
 
 <!-- tableau id=p230-t230 pages=230 -->
-Figure 2.8-1 : Répartition par niveau de diplôme, sexe et âge des agents des trois versants de la fonction publique en 2018 (en %)
+- **Titre** : Figure 2.8-1 : Répartition par niveau de diplôme, sexe et âge des agents des trois versants de la fonction publique en 2018 (en %)
 
 |  |  |  | Aucun diplôme | Diplôme inférieur au baccalauréat | Baccalauréat | Diplôme du supérieur |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10536,18 +10037,14 @@ Figure 2.8-1 : Répartition par niveau de diplôme, sexe et âge des agents des 
 | ›››› | 35-49 ans | Hommes Femmes Total | 5 4 4 | 22 21 21 | 18 15 16 | 55 61 58 |
 | ››› | 50 ans et plus | Hommes Femmes Total | 11 8 9 | 36 35 35 | 10 14 12 | 44 43 43 |
 | ››› | Tous âges | Hommes Femmes Ensemble de la fonction publique | 7 5 6 | 26 25 26 | 17 16 16 | 50 54 53 |
+
+- **Source** : Enquête Emploi 2018, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France métropolitaine. Salariés des secteurs publics et privés, hors stagiaires et bénéficiaires d’emploi aidé. Âge en années révolues au 31 décembre 2018.
+- **Lecture** : 55 % des hommes de la FPE âgés de 15 à 34 ans sont diplômés du supérieur.
+- **Note** : La somme des colonnes peut différer légèrement de 100 % à cause de l’effet des arrondis.
 <!-- /tableau -->
 
-Source : Enquête Emploi 2018, Insee. Traitement DGAFP – Dessi.
-
-Champ : France métropolitaine. Salariés des secteurs publics et privés, hors stagiaires et bénéficiaires d’emploi aidé. Âge en années révolues au 31 décembre 2018.
-
-Lecture : 55 % des hommes de la FPE âgés de 15 à 34 ans sont diplômés du supérieur.
-
-Note : La somme des colonnes peut différer légèrement de 100 % à cause de l’effet des arrondis.
-
 <!-- p. 231 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 367 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -10556,7 +10053,7 @@ Note : La somme des colonnes peut différer légèrement de 100 % à cause de l
 ###### 2.8 Niveaux de diplôme 2
 
 <!-- tableau id=p231-t232 pages=231 -->
-Figure 2.8-1 (suite) : Répartition par niveau de diplôme, sexe et âge des agents des trois versants de la fonction publique en 2018 (en %)
+- **Titre** : Figure 2.8-1 (suite) : Répartition par niveau de diplôme, sexe et âge des agents des trois versants de la fonction publique en 2018 (en %)
 
 |  |  |  |  |  |  |  |  | Aucun diplôme | Aucun diplôme | Aucun diplôme | Aucun diplôme | Aucun diplôme |  | Diplôme inférieur au baccalauréat | Diplôme inférieur au baccalauréat | Diplôme inférieur au baccalauréat | Diplôme inférieur au baccalauréat | Diplôme inférieur au baccalauréat |  |  |  | Baccalauréat | Baccalauréat | Baccalauréat | Baccalauréat |  | Diplôme du supérieur |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10578,41 +10075,35 @@ Figure 2.8-1 (suite) : Répartition par niveau de diplôme, sexe et âge des age
 | ››› 10 |  |  | 7 | 12 10 11 5 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ›››› 0 |  |  | Hommes |  | Femmes Ensemble |  | Hommes Femmes Ensemble |  |  |  | Hommes |  |  | Femmes |  |  |  | Ensemble |  | Hommes |  | Femmes |  | Ensemble |  |  |  |
 | › |  |  |  | Aucun diplôme |  |  | Diplôme au baccalauréat | inférieur |  |  |  | Baccalauréat |  |  |  |  |  |  | Diplôme du supérieur |  |  |  |  |  |  |  |  |
+
+- **Source** : Enquête Emploi 2018, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France métropolitaine. Salariés des secteurs publics et privés, hors stagiaires et bénéficiaires d’emploi aidé.
+- **Lecture** : 50 % des hommes en emploi dans la fonction publique et 35 % des hommes en emploi dans le secteur privé en 2018 sont diplômés du supérieur.
 <!-- /tableau -->
 
-Source : Enquête Emploi 2018, Insee. Traitement DGAFP – Dessi.
-
-Champ : France métropolitaine. Salariés des secteurs publics et privés, hors stagiaires et bénéficiaires d’emploi aidé.
-
-Lecture : 50 % des hommes en emploi dans la fonction publique et 35 % des hommes en emploi dans le secteur privé en 2018 sont diplômés du supérieur.
-
 <!-- p. 232 -->
-<!-- pied-page: 368 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
 ###### 2.9 Les nouveaux apprentis
 
 <!-- tableau id=p232-t231 pages=232 -->
-Figure 2.9-1 : Effectifs physiques au 31 décembre des apprentis dans les trois versants de la fonction publique (en %)
+- **Titre** : Figure 2.9-1 : Effectifs physiques au 31 décembre des apprentis dans les trois versants de la fonction publique (en %)
 
 | PE (2) PT PH | Effectifs › 2015 › 3 662 9 336 607 | Effectifs › 2016 (1) › 6 950 9 204 611 | Effectifs › 2017 › 8 127 9 129 650 | Évolution (en %) › 2016/2015 › 89,8 -1,4 0,7 | Évolution (en %) › 2017/2016 › 16,9 -0,8 6,4 |
 | --- | --- | --- | --- | --- | --- |
 | nsemble FP | 13 605 | 16 765 | 17 906 | 23,2 | 6,8 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 (1) Les données de 2016 ont été révisées.
 
 (2) Dans la FPE, le nombre d’apprentis croît très fortement en 2015 et 2016 en raison du plan de relance de l’apprentissage et de la création du statut d’étudiant apprenti professeur en remplacement de celui d’emploi d’avenir professeur.
 
-###### Figure 2.9-2 : Entrées en contrat d’apprentissage dans la fonction publique par versant et catégorie d’employeur
-
 <!-- tableau id=p232-t420 pages=232 -->
-Figure 2.9-2 : Entrées en contrat d’apprentissage dans la fonction publique par versant et catégorie d’employeur
+- **Titre** : Figure 2.9-2 : Entrées en contrat d’apprentissage dans la fonction publique par versant et catégorie d’employeur
 
 | PE | Ministères › EPA sous tutelle des ministères | 2015 › 2 725 1 007 | 2016 › 4 321 1 305 | 2017(1) › 4 328 1 540 | 2018(2) › Effectifs › 3 965 1 539 | 2018(2) › Part (en %) › 72,0 28,0 | Évolution 2018/2017 (en %) › -8,4 -0,1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10627,20 +10118,17 @@ Figure 2.9-2 : Entrées en contrat d’apprentissage dans la fonction publique p
 | › | Total | 6 637 | 6 875 | 7 537 | 8 552 | 100,0 | 13,5 |
 | PH nsemble FP |  | 603 | 497 | 623 | 697 | - | 11,8 |
 |  |  | 10 972 | 12 998 | 14 029 | 14 753 | - | 5,2 |
+
+- **Source** : Fichiers de gestion des contrats d’apprentissage – Ari@ne – Données DGEFP-DARES. Traitement DGAFP – Dessi.
+- **Champ** : France entière.
+- **Lecture** : Parmi les nouveaux apprentis embauchés par la FPE en 2018, 28,0 % l’ont été par les EPA.
 <!-- /tableau -->
-
-Source : Fichiers de gestion des contrats d’apprentissage – Ari@ne – Données DGEFP-DARES. Traitement DGAFP – Dessi.
-
-Champ : France entière.
-
-Lecture : Parmi les nouveaux apprentis embauchés par la FPE en 2018, 28,0 % l’ont été par les EPA.
 
 (1) Données révisées.
 
 (2) Données semi-définitives.
 
 <!-- p. 233 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 369 -->
 
 ###### Thème – Agents de la fonction publique :
 
@@ -10648,10 +10136,9 @@ Lecture : Parmi les nouveaux apprentis embauchés par la FPE en 2018, 28,0 % l�
 
 ###### 2.9 Les nouveaux apprentis 2
 
-###### Figure 2.9-3 : Caractéristiques des bénéficiaires des nouveaux contrats d’apprentissage dans la fonction publique (*)
-
-<!-- tableau id=p233-t231 pages=233 unite="(en %)" -->
-Figure 2.9-3 : Caractéristiques des bénéficiaires des nouveaux contrats d’apprentissage dans la fonction publique (*)
+<!-- tableau id=p233-t231 pages=233 -->
+- **Titre** : Figure 2.9-3 : Caractéristiques des bénéficiaires des nouveaux contrats d’apprentissage dans la fonction publique (*)
+- **Unité** : (en %)
 
 |  | FPE 2017(1) 2018(2) 2016 | FPT 2017(1) 2018(2) 2016 | FPH 2017(1) 2018(2) 2016 | Ensemble FP 2017(1) 2018(2) 2016 |
 | --- | --- | --- | --- | --- |
@@ -10662,12 +10149,11 @@ Figure 2.9-3 : Caractéristiques des bénéficiaires des nouveaux contrats d’a
 | ›› Diplôme ou titre de niveau bac +5 et plus Diplôme ou titre de niveau bac +3 et 4 Diplôme ou titre de niveau bac +2 Diplôme ou titre de niveau bac Diplôme ou titre de niveau CAP/BEP | 12,2 13,5 18,1 33,9 29,9 33,5 26,5 30,6 26,8 20,5 18,5 14,5 6,8 7,5 7,1 | 7,6 7,8 8,2 11,6 13,4 12,9 16,9 18,1 17,9 19,0 17,1 17,6 44,8 43,6 43,4 | 6,3 10,2 9,6 20,4 19,0 24,0 32,1 32,7 28,7 18,1 16,9 14,8 23,1 21,2 23,0 | 9,6 10,3 11,9 21,6 20,6 21,1 21,7 24,0 21,8 19,6 17,7 16,3 27,5 27,5 28,9 |
 | ›› 12 mois et moins 13 à 24 mois Plus de 24 mois | 39,5 41,0 46,7 54,1 53,7 47,0 6,4 5,3 6,3 | 31,8 33,8 33,7 60,1 59,0 58,9 8,1 7,2 7,4 | 45,1 44,9 48,8 43,5 46,2 43,2 11,4 9,0 8,0 | 35,7 37,3 39,2 56,8 56,2 53,7 7,5 6,5 7,1 |
 | › Scolarité En apprentissage Demandeur d’emploi Salarié Autres | 74,0 71,2 75,1 4,9 8,0 8,7 10,4 8,9 6,2 6,9 7,9 6,9 3,9 4,1 3,1 | 60,8 61,8 62,3 12,5 11,5 9,7 9,4 9,3 9,7 11,2 11,5 12,5 6,1 6,0 5,8 | 59,2 61,2 59,3 6,0 6,2 6,2 6,7 5,1 8,2 25,0 24,4 22,8 3,1 3,0 3,4 | 66,6 65,8 67,1 8,8 9,7 9,1 9,7 8,9 8,3 9,8 10,5 10,9 5,0 5,0 4,6 |
+
+- **Source** : Fichiers de gestion des contrats d’apprentissage – Ari@ne – Données DGEFP-DARES. Traitement DGAFP – Dessi. Champ : France entière. Lecture : En 2018, dans la FPE, 46,3 % des nouveaux apprentis sont des hommes et 53,7 % des femmes. Leur âge moyen est de 21,2 ans et 32,0 % ont entre 22 et 25 ans. (1) Données révisées. (2) Données semi-définitives. (*) Ce tableau est complété dans la version électronique sur le site internet avec une version par sexe et pour les seuls apprentis en situation de handicap.
 <!-- /tableau -->
 
-Source : Fichiers de gestion des contrats d’apprentissage – Ari@ne – Données DGEFP-DARES. Traitement DGAFP – Dessi. Champ : France entière. Lecture : En 2018, dans la FPE, 46,3 % des nouveaux apprentis sont des hommes et 53,7 % des femmes. Leur âge moyen est de 21,2 ans et 32,0 % ont entre 22 et 25 ans. (1) Données révisées. (2) Données semi-définitives. (*) Ce tableau est complété dans la version électronique sur le site internet avec une version par sexe et pour les seuls apprentis en situation de handicap.
-
 <!-- p. 234 -->
-<!-- pied-page: 370 - Rapport annuel sur l’état de la fonction publique -->
 
 ## Thème – Agents de la fonction publique : principales caractéristiques 2
 
@@ -10734,7 +10220,6 @@ FPE FPT FPH Ensemble FP
 Source : Fichiers de gestion des contrats d’apprentissage – Ari@ne – Données DGEFP-DARES. Traitement DGAFP – Dessi. Champ : France entière. Lecture : Parmi l’ensemble des apprentis embauchés par la FPE en 2018, 2,1 % effectuent des travaux dangereux. (1) Données révisées. (2) Données semi-définitives.
 
 <!-- p. 235 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 371 -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -10753,7 +10238,6 @@ Source : Fichiers de gestion des contrats d’apprentissage – Ari@ne – Donn�
 ###### Recrutements externes niveau administrateur dans la fonction publique 3.5
 
 <!-- p. 237 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 373 -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -10808,7 +10292,6 @@ Le concours d’accès aux Instituts régionaux d’administration (IRA) est le 
 - Intérieur : Office français de protection des réfugiés et apatrides (Ofpra).
 
 <!-- p. 238 -->
-<!-- pied-page: 374 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -10853,7 +10336,6 @@ Les attachés territoriaux constituent un cadre d’emploi administratif de cat�
 Les attachés d’administration hospitalière : Le concours externe, organisé au niveau national par le Centre national de gestion, est ouvert aux candidats titulaires d’une licence ou d’un autre titre ou diplôme classé au moins au niveau II ou d’une qualification reconnue comme équivalente à l’un de ces titres ou diplômes dans les conditions fixées par le chapitre II du décret no  2007-196 du 13  février 2007 relatif aux
 
 <!-- p. 239 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 375 -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -10886,7 +10368,6 @@ Les directeurs d’établissements sanitaires, sociaux et médico-sociaux (corps
 L’ensemble des figures présentées dans les fiches thématiques sont reproduites au format Excel sur le site internet : http://www.fonction-publique.gouv.fr, rubrique Études&Statistiques / Rapports annuels, ainsi que, pour les figures marquées du signe dans la rubrique Séries longues, pour disposer de résultats avec la plus grande profondeur historique possible.
 
 <!-- p. 240 -->
-<!-- pied-page: 376 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -10894,17 +10375,15 @@ L’ensemble des figures présentées dans les fiches thématiques sont reprodui
 
 3
 
-###### Figure 3.1-1 : Recrutements externes dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés en 2017 (2)
-
 <!-- tableau id=p240-t220 pages=240 -->
-Figure 3.1-1 : Recrutements externes dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés en 2017 (2)
+- **Titre** : Figure 3.1-1 : Recrutements externes dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés en 2017 (2)
 
 | Postes offerts Nombre Évolution (%) | Admis Nombre Évolution (%) | Admis Part des Évolution femmes (points) | Recrutés Nombre Évolution (%) | Recrutés Part des Évolution femmes (points) |
 | --- | --- | --- | --- | --- |
 | 42 414 -3,9 38 650 -4,5 819 -33,6 1 329 17,8 1 320 35,7 296 -8,6 | 40 496 -1,0 35 245 -6,6 794 -30,2 1 299 21,1 3 015 281,2 143 -16,4 | 65,5 3,9 64,1 2,6 61,2 8,1 70,9 -0,7 80,4 14,9 72,0 7,7 | 38 369 -4,6 34 810 -4,8 798 -30,7 1 284 16,0 1 335 23,0 142 -52,2 | 65,2 3,9 64,7 2,6 61,0 11,4 71,0 0,4 73,7 31,0 71,8 35,5 |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 (1) Définitions : Ensemble des recrutements externes : avec et sans concours, concours unique, troisième concours, Pacte.
 
@@ -10967,7 +10446,6 @@ Définition : Sélectivité : présents/admis.
 Faits et chiffres • édition 2019 - 377
 
 <!-- p. 242 -->
-<!-- pied-page: 378 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -10975,10 +10453,8 @@ Faits et chiffres • édition 2019 - 377
 
 3
 
-###### Figure 3.1-3 : Nombre de candidats effectivement recrutés par catégorie et par sexe selon la voie de recrutement externe dans la fonction publique de l’État en 2017
-
 <!-- tableau id=p242-t219 pages=242 -->
-Figure 3.1-3 : Nombre de candidats effectivement recrutés par catégorie et par sexe selon la voie de recrutement externe dans la fonction publique de l’État en 2017
+- **Titre** : Figure 3.1-3 : Nombre de candidats effectivement recrutés par catégorie et par sexe selon la voie de recrutement externe dans la fonction publique de l’État en 2017
 
 |  | Catégorie A dont Total enseignement (1) |  | Catégorie B › Total | Catégorie C › Total | Ensemble dont Total général enseignement (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11004,25 +10480,22 @@ Figure 3.1-3 : Nombre de candidats effectivement recrutés par catégorie et par
 | Dont troisième concours Postes offerts Total recrutés | 1 278 1 164 1 233 1 129 |  | 51 51 | 0 0 | 1 329 1 164 1 284 1 129 |
 | › Femmes Hommes | 901 842 332 287 |  | 10 41 | 0 0 | 911 842 373 287 |
 | › Sélectivité | 4,5 | 4,2 | 3,8 | 0,0 | 4,5 4,2 |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 Définition : Sélectivité présents/admis.
 
 (1) Postes d’enseignants.
 
 <!-- p. 243 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 379 -->
 
 ###### Thème – Voies de recrutement externe
 
 ###### 3.1 Recrutements externes (avec et sans concours) des agents titulaires dans la fonction publique de l’État 3
 
-###### Figure 3.1-4 : Origine statutaire des candidats effectivement recrutés par voie externe dans la fonction publique de l’État en 2017
-
 <!-- tableau id=p243-t219 pages=243 -->
-Figure 3.1-4 : Origine statutaire des candidats effectivement recrutés par voie externe dans la fonction publique de l’État en 2017
+- **Titre** : Figure 3.1-4 : Origine statutaire des candidats effectivement recrutés par voie externe dans la fonction publique de l’État en 2017
 
 |  | Concours niveau A › F H Total | Concours niveau B › F H Total | Concours niveau C › F H Total | Total |
 | --- | --- | --- | --- | --- |
@@ -11034,16 +10507,15 @@ Figure 3.1-4 : Origine statutaire des candidats effectivement recrutés par voie
 | Origine FPT tous statuts Origine FPH tous statuts Catégorie indéterminée | 89 26 115 66 16 82 648 749 1 397 | 6 10 16 0 0 0 576 338 914 | 14 2 16 3 0 3 1 965 2 007 3 972 | 148 85 6 283 |
 | Total général | 19 229 8 174 27 403 | 2 597 2 708 5 305 | 3 196 2 465 5 661 | 38 369 |
 | Dont ressortissants de l’Union européenne | nd nd 279 nd nd 7 |  | nd nd 7 | 293 |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 Définition : Recrutements externes : avec et sans concours, concours unique, troisième concours, Pacte.
 
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 244 -->
-<!-- pied-page: 380 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -11160,26 +10632,22 @@ Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes a
 (1) Hors Éducation nationale mais y compris Enseignement supérieur.
 
 <!-- p. 245 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 381 -->
 
 ###### Thème – Voies de recrutement externe
 
 ###### 3.1 Recrutements externes (avec et sans concours) des agents titulaires dans la fonction publique de l’État 3
 
-###### Figure 3.1-6 : Répartition des candidats effectivement recrutés par ministère et voie d’accès en 2017
-
 <!-- tableau id=p245-t220 pages=245 -->
-Figure 3.1-6 : Répartition des candidats effectivement recrutés par ministère et voie d’accès en 2017
+- **Titre** : Figure 3.1-6 : Répartition des candidats effectivement recrutés par ministère et voie d’accès en 2017
 
 | Santé, jeunesse et sports Travail, Emploi, et Dialogue social | Concours externe › F H Total 13 15 28 200 179 379 1 804 1 777 3 581 52 30 82 119 156 275 248 361 609 18 141 7 070 25 211 891 1 654 2 545 763 766 1 529 63 53 116 15 7 22 229 204 433 | Concours unique › F H Total 0 0 0 26 15 41 7 24 31 0 0 0 39 5 44 5 13 18 370 244 614 0 0 0 40 10 50 0 0 0 0 0 0 0 0 0 | Troisième concours › F H Total 0 0 0 3 31 34 3 1 4 0 0 0 0 0 0 0 0 0 842 287 1 129 0 0 0 11 12 23 2 2 4 1 1 2 49 39 88 | Externe sans concours › F H Total 0 0 0 0 0 0 0 0 0 0 0 0 537 130 667 78 48 126 49 33 82 34 90 124 239 40 279 14 7 21 0 0 0 33 3 36 | Pacte › F H Total 2 1 3 0 0 0 98 39 137 0 0 0 0 0 0 0 0 0 2 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | Total › 31 454 3 753 82 986 753 27 038 2 669 1 881 141 24 557 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 22 538 12 272 34 810 | 487 311 798 | 911 373 1 284 | 984 351 1 335 | 102 40 142 | 38 369 |
 | › Concours interministériels ENA IRA | 213 197 410 15 25 40 198 172 370 398 421 819 | 0 0 0 0 0 0 0 0 0 139 231 370 | 49 39 88 2 6 8 47 33 80 0 0 0 | 0 0 0 0 0 0 0 0 0 0 0 0 | 0 0 0 0 0 0 0 0 0 0 0 0 | 498 48 450 1 189 |
+
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 <!-- /tableau -->
-
-Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 
 (1) Y compris l’ENA et les IRA.
 
@@ -11264,16 +10732,13 @@ Définitions : Recrutements externes : avec et sans concours, concours unique, t
 Sélectivité : présents/admis.
 
 <!-- p. 247 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 383 -->
 
 ###### Thème – Voies de recrutement externe
 
 ###### 3.2 Recrutements déconcentrés externes (avec et sans concours) des agents titulaires dans la fonction publique de l’État 3
 
-###### Figure 3.2-1 : Recrutements déconcentrés (1) par voie externe (2) dans la fonction publique de l’État, sur champ partiel (3) en 2017
-
 <!-- tableau id=p247-t219 pages=247 -->
-Figure 3.2-1 : Recrutements déconcentrés (1) par voie externe (2) dans la fonction publique de l’État, sur champ partiel (3) en 2017
+- **Titre** : Figure 3.2-1 : Recrutements déconcentrés (1) par voie externe (2) dans la fonction publique de l’État, sur champ partiel (3) en 2017
 
 |  | Postes offerts | Présents F H Total | Admis F H Total | Recrutés F H Total | Sélectivité |
 | --- | --- | --- | --- | --- | --- |
@@ -11285,9 +10750,9 @@ Figure 3.2-1 : Recrutements déconcentrés (1) par voie externe (2) dans la fonc
 | Total déconcentrés (3) | 19 525 | 81 458 33 241 114 699 | 13 946 4 456 18 402 | 14 378 4 585 18 963 | 6,2 |
 | Total tous recrutements externes (3) | 42 414 | 170 092 120 223 290 390 | 26 532 13 964 40 496 | 25 022 13 347 38 369 | 7,2 |
 | Part de concours déconcentrés (en %) | 46,0 | 47,9 27,6 39,5 | 52,6 31,9 45,4 | 57,5 34,4 49,4 |  |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des REcrutements et Concours Report), Enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), Enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 Définition : Sélectivité : présents/admis.
 
@@ -11298,7 +10763,6 @@ Définition : Sélectivité : présents/admis.
 (3) En 2017, certains ministères n’ont pas pu fournir tous les résultats de concours et de recrutements sans concours et Pacte. Les résultats globaux estimés prennent en compte le nombre de postes offerts aux concours pour lesquels les résultats n’ont pas été obtenus, en faisant l’hypothèse qu’ils ont été pourvus en nombre équivalent.
 
 <!-- p. 248 -->
-<!-- pied-page: 384 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -11306,10 +10770,8 @@ Définition : Sélectivité : présents/admis.
 
 3
 
-###### Figure 3.2-2 : Recrutements externes déconcentrés (1) dans la fonction publique de l’État par catégorie et par type d’accès en 2017
-
 <!-- tableau id=p248-t219 pages=248 -->
-Figure 3.2-2 : Recrutements externes déconcentrés (1) dans la fonction publique de l’État par catégorie et par type d’accès en 2017
+- **Titre** : Figure 3.2-2 : Recrutements externes déconcentrés (1) dans la fonction publique de l’État par catégorie et par type d’accès en 2017
 
 | Type de concours | Catégorie A H F Total | Catégorie B H F Total | Catégorie C H F Total | Total |
 | --- | --- | --- | --- | --- |
@@ -11317,9 +10779,9 @@ Figure 3.2-2 : Recrutements externes déconcentrés (1) dans la fonction publiqu
 | Total déconcentrés | 11 674 2 304 13 978 | 1 439 1 641 3 080 | 1 265 640 1 905 | 18 963 |
 | Total tous recrutements externes (3) | 19 229 8 174 27 403 | 2 597 2 708 5 305 | 3 196 2 465 5 661 | 38 369 |
 | Part des concours déconcentrés (en %) | 60,7 28,2 51,0 | 55,4 60,6 58,1 | 39,6 26,0 33,7 | 49,4 |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des REcrutements et Concours Report), Enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), Enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 Définition : Sélectivité : présents/admis.
 
@@ -11332,16 +10794,13 @@ nd : données non disponibles, non communiquées ou manquantes.
 (3) Ensemble des recrutements externes : avec et sans concours, concours unique, troisième concours, Pacte.
 
 <!-- p. 249 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 385 -->
 
 ###### Thème – Voies de recrutement externe
 
 ###### 3.3 Recrutements externes dans la fonction publique territoriale 3
 
-###### Figure 3.3-1 : Recrutements par voie externe dans la fonction publique territoriale en 2017 (1)
-
 <!-- tableau id=p249-t220 pages=249 -->
-Figure 3.3-1 : Recrutements par voie externe dans la fonction publique territoriale en 2017 (1)
+- **Titre** : Figure 3.3-1 : Recrutements par voie externe dans la fonction publique territoriale en 2017 (1)
 
 | onction publique territoriale hors Ville de Paris | Catégorie Postes offerts Présents Admis |
 | --- | --- |
@@ -11357,9 +10816,9 @@ Figure 3.3-1 : Recrutements par voie externe dans la fonction publique territori
 | ›› otal Ville de Paris et Centre d’action sociale (CASVP) | 1 484 8 279 1 455 |
 | S/total | A+ 73 602 57 A 2 532 6 687 1 838 B 4 890 25 213 4 232 C 6 933 26 335 6 297 |
 | Total fonction publique territoriale | 14 428(2) 58 837(2) 12 424 |
-<!-- /tableau -->
 
-Sources : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Bureau du recrutement et des concours de la Ville de Paris ; Centre d’action sociale de la Ville de Paris ; Centre national de la fonction publique territoriale.
+- **Source** : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Bureau du recrutement et des concours de la Ville de Paris ; Centre d’action sociale de la Ville de Paris ; Centre national de la fonction publique territoriale.
+<!-- /tableau -->
 
 nd : données non disponibles, non communiquées ou manquantes.
 
@@ -11368,7 +10827,6 @@ nd : données non disponibles, non communiquées ou manquantes.
 (2) Hors recrutement direct sans concours en catégorie C dans la FPT : chiffres non disponibles.
 
 <!-- p. 250 -->
-<!-- pied-page: 386 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -11376,21 +10834,18 @@ nd : données non disponibles, non communiquées ou manquantes.
 
 ###### 3.3 Recrutements externes dans la fonction publique territoriale
 
-###### Figure 3.3-2 : Recrutement par concours externe dans la fonction publique territoriale (1) et par cadre d’emplois en 2017
-
 <!-- tableau id=p250-t222 pages=250 -->
-Figure 3.3-2 : Recrutement par concours externe dans la fonction publique territoriale (1) et par cadre d’emplois en 2017
+- **Titre** : Figure 3.3-2 : Recrutement par concours externe dans la fonction publique territoriale (1) et par cadre d’emplois en 2017
 
 | Catégorie A+ Administrateur territorial Conservateur des bibliothèques Conservateur du patrimoine Ingénieur en chef |  | Postes offerts 24 10 8 27 | Inscrits (2) H F Total 181 148 329 70 167 237 96 260 356 168 114 282 | Présents (2) H F Total 76 60 136 48 106 154 49 159 208 59 28 87 | Admissibles (2) H F Total 26 25 51 10 15 25 12 37 49 13 10 23 | Admissibles (2) H F Total 26 25 51 10 15 25 12 37 49 13 10 23 | H 14 5 2 4 | Admis (2) % F Total femmes 10 24 41,7 5 10 50,0 6 8 75,0 8 12 66,7 | Admis (2) % F Total femmes 10 24 41,7 5 10 50,0 6 8 75,0 8 12 66,7 | Admis (2) % F Total femmes 10 24 41,7 5 10 50,0 6 8 75,0 8 12 66,7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total catégorie A+ Catégorie A Biologiste, vétérinaire, pharmacien Bibliothécaire Conseiller socio-éducatif Infirmier en soins généraux Ingénieur Medecin de 2e Classe Puéricultrice |  | 69 9 116 87 427 1 209 357 154 | 515 689 1 204 9 18 27 460 1 506 1 966 89 513 602 72 877 949 2 770 2 530 5 300 11 201 212 2 725 727 | 232 353 585 5 13 18 247 770 1 017 47 310 357 50 647 697 1 683 1 473 3 156 8 136 144 1 495 496 | 61 9 53 14 23 645 6 1 | 87 148 18 27 190 243 150 164 281 304 723 1 368 103 109 412 413 | 25 3 21 9 23 423 9 1 | 29 6 77 78 273 469 142 149 | 54 9 98 87 296 892 151 150 | 53,7 66,7 78,6 89,7 92,2 52,6 94,0 99,3 |
 | Total catégorie Catégorie B Animateur Animateur principal de 2e classe Assistant socio-éducatif Chef de service de police municipale Éducateur de jeunes enfants Rédacteur Rédacteur principal de 2e classe | A | 2 359 355 155 829 64 483 1 295 744 | 3 413 6 370 9 783 877 1 582 2 459 189 329 518 412 7 141 7 553 334 146 480 60 2 196 2 256 3 519 14 540 18 059 1 740 5 279 7 019 | 2 042 3 843 5 885 581 1 033 1 614 96 148 244 227 3 763 3 990 188 86 274 31 1 708 1 739 1 740 7 382 9 122 787 1 939 2 726 | 751 216 46 219 35 16 337 241 | 1 877 2 628 438 654 78 124 4 739 4 958 20 55 721 737 1 510 1 847 615 856 | 489 1 194 125 244 28 42 40 783 18 8 9 440 201 959 150 437 |  | 1 683 369 70 823 26 449 1 160 587 | 70,9 66,2 60,0 95,1 30,8 98,0 82,6 74,4 |
 | Total catégorie Catégorie C Garde champêtre chef Auxiliaire de puériculture principal de 2e classe Auxiliaire de puériculture territorial de 1re classe Auxiliaire de soins principal de 2e classe Auxiliaire de soins de 1re classe Atsem principal 2e classe Agent social principal de 2e classe Agent social de 1re classe Agent de maîtrise Adjoint technique principal de 2e classe des établissements d’enseignement Adjoint du patrimoine principal de 2e classe Adjoint animation principal 2e classe Adjoint d’animation 1re classe Adjoint administratif de 1re classe Total catégorie Total | B C | 3 925 10 749 210 135 610 1 156 174 140 711 71 208 407 162 12 4 755 11 108 | 7 131 31 213 38 344 42 15 57 45 4 025 4 070 16 2 334 2 350 51 653 704 161 2 001 2 162 753 11 160 11 913 12 201 213 14 173 187 2 959 800 3 759 332 161 493 732 1 906 2 638 253 586 839 172 356 528 7 17 24 5 549 24 388 29 937 16 608 62 660 79 268 | 3 650 16 059 19 709 29 13 42 11 1 023 1 034 9 1 645 1 654 30 473 503 121 1 465 1 586 748 8 580 9 328 7 143 150 9 138 147 2 128 511 2 639 209 93 302 492 1 007 1 499 184 417 601 101 235 336 5 16 21 4 082 15 760 19 842 10 006 36 015 46 021 | 1 110 14 40 nd 46 nd 481 5 7 839 81 132 125 69 3 1 842 3 764 | 8 121 9 231 7 21 3 500 3 540 nd nd 562 608 nd nd 1 308 1 789 82 87 119 126 244 1 083 30 111 212 344 305 430 133 202 7 10 6 509 8 351 16 594 20 358 | 571 2 913 6 2 10 723 3 207 10 125 55 542 412 688 2 59 5 86 473 137 47 15 95 120 79 177 48 85 1 7 1 246 2 973 2 331 7 109 |  | 3 484 8 733 210 135 597 1 100 61 91 610 62 215 256 133 8 4 219 9 440 | 83,6 25,0 98,6 98,6 92,6 90,8 62,6 96,7 94,5 22,4 24,2 55,8 69,1 63,6 87,5 70,5 75,3 |
+
+- **Source** : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Centre national de la fonction publique territoriale.
+- **Champ** : France entière.
 <!-- /tableau -->
-
-Source : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Centre national de la fonction publique territoriale.
-
-Champ : France entière.
 
 nd : données non disponibles, non communiquées ou manquantes.
 
@@ -11399,34 +10854,28 @@ nd : données non disponibles, non communiquées ou manquantes.
 (2) La répartition par sexe n’est pas connue pour 1 % des candidats inscrits, 5 % des présents, 7 % des admissibles et 6 % des admis. Les données du tableau correspondent à une estimation au prorata des données disponibles.
 
 <!-- p. 251 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 387 -->
 
 ###### Thème – Voies de recrutement externe
 
 ###### 3.3 Recrutements externes dans la fonction publique territoriale 3
 
-###### Figure 3.3-3 : Recrutement par la voie du troisième concours dans la fonction publique territoriale (1) et par cadre d’emplois en 2017
-
 <!-- tableau id=p251-t221 pages=251 -->
-Figure 3.3-3 : Recrutement par la voie du troisième concours dans la fonction publique territoriale (1) et par cadre d’emplois en 2017
+- **Titre** : Figure 3.3-3 : Recrutement par la voie du troisième concours dans la fonction publique territoriale (1) et par cadre d’emplois en 2017
 
 | Catégorie A+ Administrateur territorial Total catégorie A+ Catégorie A Bibliothécaire Ingénieur Total catégorie A Catégorie B Animateur Animateur principal de 2e classe Assistant socio-éducatif Chef de service de police municipale Rédacteur Rédacteur principal de 2e classe Total catégorie B Catégorie C Atsem principal 2e classe Agent de maîtrise Adjoint technique principal de 2e classe des établissements d’enseignement Adjoint du patrimoine principal de 2e classe Adjoint animation principal 2e classe Adjoint d’animation 1re classe Total catégorie C | Postes offerts 4 4 19 66 85 113 23 20 16 359 184 715 705 110 10 147 26 34 1 032 | H F 17 15 17 15 72 242 192 268 264 510 148 168 21 21 21 140 8 2 298 2 300 129 721 625 3 352 400 599 225 26 11 3 73 80 8 6 19 16 736 730 | Inscrits (2) › H F 17 15 17 15 72 242 192 268 264 510 148 168 21 21 21 140 8 2 298 2 300 129 721 625 3 352 400 599 225 26 11 3 73 80 8 6 19 16 736 730 | Total 32 32 314 460 774 316 42 161 10 2 598 850 3 977 999 251 14 153 14 35 1 466 | H F 10 7 10 7 28 122 94 142 122 264 113 115 15 11 16 91 3 0 233 1 842 70 332 450 2 391 384 517 177 24 6 2 72 76 5 4 14 12 658 635 | Présents (2) › H F 10 7 10 7 28 122 94 142 122 264 113 115 15 11 16 91 3 0 233 1 842 70 332 450 2 391 384 517 177 24 6 2 72 76 5 4 14 12 658 635 | Total 17 17 150 236 386 228 26 107 3 2 075 402 2 841 901 201 8 148 9 26 1 293 | H 3 3 13 34 47 34 11 7 0 74 17 143 358 101 6 70 3 6 544 | Admissibles (2) › F 6 6 32 70 102 44 6 27 1 545 118 741 431 13 0 73 1 6 523 | Total 9 9 45 104 149 78 17 34 1 619 135 884 789 114 6 143 4 11 1 067 | H 1 1 5 17 22 21 7 4 0 40 16 88 337 70 4 70 3 4 488 | Admis (2) › F 2 2 14 42 56 23 5 16 0 294 83 421 364 10 0 72 0 5 451 | Admis (2) › Total 3 3 19 59 78 44 12 20 0 334 99 509 701 80 4 142 3 9 939 | % femmes 66,7 66,7 73,7 71,2 71,8 52,3 41,7 80,0 88,0 83,9 82,7 51,9 12,5 0,0 50,9 0,0 57,1 48,0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | 1 836 | 1 642 | 4 607 | 6 249 | 1 240 | 3 297 | 4 537 | 737 | 1 372 | 2 109 | 599 | 930 | 1 529 | 60,8 |
+
+- **Source** : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Centre national de la fonction publique territoriale.
+- **Champ** : France entière.
+- **Note** : Depuis 2012, le concours d’attaché territorial ne s’organise que tous les deux ans.
 <!-- /tableau -->
-
-Source : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Centre national de la fonction publique territoriale.
-
-Champ : France entière.
-
-NB : Depuis 2012, le concours d’attaché territorial ne s’organise que tous les deux ans.
 
 (1) Fonction publique territoriale hors la Ville de Paris, le Centre d’action sociale de la ville de paris (CASVP), la Direction de l’action sociale de l’enfance et de la santé (Dases) et les corps de sapeurs-pompiers.
 
 (2) La répartition par sexe n’est pas connue pour 13 % des candidats inscrits, 23 % des présents, 40 % des admissibles et 14 % des admis. Les données du tableau correspondent à une estimation au prorata des données disponibles.
 
 <!-- p. 252 -->
-<!-- pied-page: 388 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -11434,10 +10883,8 @@ NB : Depuis 2012, le concours d’attaché territorial ne s’organise que tous 
 
 ###### 3.3 Recrutements externes dans la fonction publique territoriale
 
-###### Figure 3.3-4 : Recrutement direct sans concours en catégorie C (1) dans la fonction publique territoriale (2) en 2016 (*)
-
 <!-- tableau id=p252-t219 pages=252 -->
-Figure 3.3-4 : Recrutement direct sans concours en catégorie C (1) dans la fonction publique territoriale (2) en 2016 (*)
+- **Titre** : Figure 3.3-4 : Recrutement direct sans concours en catégorie C (1) dans la fonction publique territoriale (2) en 2016 (*)
 
 | Corps et grades ouverts au recrutement | Nombre d’admis |
 | --- | --- |
@@ -11448,11 +10895,10 @@ Figure 3.3-4 : Recrutement direct sans concours en catégorie C (1) dans la fonc
 | Adjoint technique des établissements d’enseignement de 2e classe | 967 |
 | Adjoint du patrimoine de 2e classe | 333 |
 | Ensemble | 18 412 |
+
+- **Source** : Association nationale des directeurs et directeurs adjoints des centres de gestion.
+- **Champ** : France entière.
 <!-- /tableau -->
-
-Source : Association nationale des directeurs et directeurs adjoints des centres de gestion.
-
-Champ : France entière.
 
 (1) Recrutements directs : recrutements externes sans concours (article 38 de la loi no 84-53 du 26 janvier 1984) pour l’accès au premier grade des corps de catégorie C de la fonction publique.
 
@@ -11460,43 +10906,37 @@ Champ : France entière.
 
 (*) Les résultats pour l’année 2017 ne sont pas disponibles au moment de la publication de ce rapport.
 
-###### Figure 3.3-4 bis : Recrutements directs sans concours en catégorie C (1) au Centre d’action sociale de la Ville de Paris en 2016 (*)
-
 <!-- tableau id=p252-t437 pages=252 -->
-Figure 3.3-4 bis : Recrutements directs sans concours en catégorie C (1) au Centre d’action sociale de la Ville de Paris en 2016 (*)
+- **Titre** : Figure 3.3-4 bis : Recrutements directs sans concours en catégorie C (1) au Centre d’action sociale de la Ville de Paris en 2016 (*)
 
 | Corps et grades ouverts au recrutement | Postes offerts | Inscrits (2) › H F Total | Présents (2) › H F Total | Admis (2) › % H F Total femmes |
 | --- | --- | --- | --- | --- |
 | Adjoint administratif 2e classe (CASVP) | 40 | 604 983 1587 | 604 983 1587 | 18 24 42 57,1 |
-<!-- /tableau -->
 
-Source : Centre d’action sociale de la Ville de Paris.
+- **Source** : Centre d’action sociale de la Ville de Paris.
+<!-- /tableau -->
 
 (*) Les résultats pour l’année 2017 ne sont pas disponibles au moment de la publication de ce rapport.
 
 <!-- p. 253 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 389 -->
 
 ###### Thème – Voies de recrutement externe
 
 ###### 3.3 Recrutements externes dans la fonction publique territoriale 3
 
-###### Figure 3.3-5 : Recrutement par concours externe de la Ville de Paris et du Centre d’action sociale de la Ville de Paris (CASVP) en 2017
-
 <!-- tableau id=p253-t219 pages=253 -->
-Figure 3.3-5 : Recrutement par concours externe de la Ville de Paris et du Centre d’action sociale de la Ville de Paris (CASVP) en 2017
+- **Titre** : Figure 3.3-5 : Recrutement par concours externe de la Ville de Paris et du Centre d’action sociale de la Ville de Paris (CASVP) en 2017
 
 | Total catégorie A dont : Conseiller des activités physiques et sportives et de l’animation – gestion des équipements sportifs – Externe Autre concours (1) Cadre socio-éducatif – Titre IV(CASVP) Cadre de santé (CASVP) › Total catégorie B dont : Agent de maîtrise – Bâtiment Animateur d’administrations parisiennes Assistant spécialisé des bibliothèque et des musées classe normale Secrétaire administratif Secrétaire médical et social Technicien des services opérationnels, spécialité espaces verts – Externe Technicien supérieur principal construction et bâtiment Technicien supérieur principal génie urbain Technicien supérieur principal informatique Autre concours (1) Adjoint des cadres hospitaliers (CASVP) › Total catégorie C dont : Adjoint d’animation et d’action sportive, activités périscolaires – Externe Adjoint technique principal 2e classe – bûcheron élagueur – Externe Adjoint technique principal 2e classe – électricien automobile – Externe Adjoint technique principal 2e classe – électrotechnicien – Externe Adjoint technique principal 2e classe – jardinier – Externe Adjoint technique principal 2e classe – magasinier cariste – Externe Adjoint technique principal 2e classe – Maintenance des bâtiments – Externe Adjoint technique principal 2e classe – plombier – Externe Autres concours (1) Adjoint administratif principal de 2e classe – Animation (CASVP) Adjoint technique 2e classe – Bâtiment (CASVP) Adjoint technique principal de 2e classe – Cuisine (CASVP) | Postes offerts › 13 5 5 2 1 › 113 6 8 14 15 20 5 9 9 7 16 4 › 149 36 6 6 12 33 9 18 7 4 4 1 13 | Inscrits › Hommes Femmes Total › 144 57 201 115 23 138 26 25 51 2 8 10 1 1 2 › 1 720 3 350 5 070 74 19 93 91 167 258 300 661 961 521 1 583 2 104 59 591 650 99 19 118 68 18 86 28 10 38 143 19 162 292 148 440 45 115 160 › 922 566 1 488 251 463 714 36 0 36 16 1 17 69 6 75 99 46 145 174 15 189 105 0 105 87 0 87 24 2 26 16 14 30 20 1 21 25 18 43 | Présents › Hommes Femmes Total › 63 32 95 48 8 56 12 16 28 2 7 9 1 1 2 › 731 1 332 2 063 33 7 40 20 41 61 141 317 458 214 526 740 11 230 241 36 12 48 26 9 35 7 3 10 99 10 109 99 62 161 45 115 160 › 494 371 865 158 313 471 12 0 12 13 1 14 27 1 28 50 25 75 94 9 103 43 0 43 39 0 39 11 1 12 9 7 16 20 1 21 18 13 31 | Admis › % Hommes Femmes Total femmes › 8 5 1 1 1 › 43 6 1 4 6 3 3 2 2 5 11 0 › 101 16 10 5 8 16 13 9 10 5 2 1 6 | Admis › % Hommes Femmes Total femmes › 4 0 3 1 0 › 68 1 7 10 9 17 2 7 3 2 6 4 › 41 20 0 1 0 14 1 0 0 1 2 0 2 | Admis › % Hommes Femmes Total femmes › 12 5 4 2 1 › 111 7 8 14 15 20 5 9 5 7 17 4 › 142 36 10 6 8 30 14 9 10 6 4 1 8 | Admis › % Hommes Femmes Total femmes › 33,3 0,0 75,0 50,0 0,0 › 61,3 14,3 87,5 71,4 60,0 85,0 40,0 77,8 60,0 28,6 35,3 100,0 › 28,9 55,6 0,0 16,7 0,0 46,7 7,1 0,0 0,0 16,7 50,0 0,0 25,0 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | 275 | 2 786 3 973 6 759 | 1 288 1 735 3 023 | 152 | 113 | 265 | 42,6 |
-<!-- /tableau -->
 
-Source : Bureau du recrutement et des concours de la Ville de Paris, et Centre d’action sociale de la Ville de Paris.
+- **Source** : Bureau du recrutement et des concours de la Ville de Paris, et Centre d’action sociale de la Ville de Paris.
+<!-- /tableau -->
 
 (1) Concours offrant moins de cinq postes.
 
 <!-- p. 254 -->
-<!-- pied-page: 390 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -11504,56 +10944,48 @@ Source : Bureau du recrutement et des concours de la Ville de Paris, et Centre d
 
 ###### 3.3 Recrutements externes dans la fonction publique territoriale
 
-###### Figure 3.3-6 : Recrutement par concours unique de la Ville de Paris en 2017
-
 <!-- tableau id=p254-t205 pages=254 -->
-Figure 3.3-6 : Recrutement par concours unique de la Ville de Paris en 2017
+- **Titre** : Figure 3.3-6 : Recrutement par concours unique de la Ville de Paris en 2017
 
 | Total catégorie A Infirmier Médecin Médecin PMI Professeur arts plastiques de la ville de Paris Professeur éducation musicale de la Ville de Paris Autres concours (1) › Total catégorie B Assistant de service social Conseiller en économie sociale et familiale Éducateur spécialisé Éducateur de jeunes enfants Total catégorie C Agent spécialisé des écoles maternelles | Postes offerts › 75 15 8 5 25 12 10 › 135 41 9 15 70 20 20 | Inscrits Hommes Femmes Total › 243 528 771 9 98 107 3 3 6 0 0 0 95 339 434 29 46 75 107 42 149 › 99 716 815 22 279 301 20 104 124 38 87 125 19 246 265 9 765 774 9 765 774 | Présents Hommes Femmes Total › 109 212 321 5 80 85 3 3 6 0 0 0 13 87 100 12 20 32 76 22 98 › 49 542 591 10 199 209 8 79 87 26 66 92 5 198 203 4 616 620 4 616 620 | Admis % Hommes Femmes Total femmes › 15 50 65 77 0 15 15 100 1 2 3 67 0 0 0 0 4 21 25 84 3 9 12 75 7 3 10 30 › 6 121 127 95 2 39 41 95 1 8 9 89 2 9 11 82 1 65 66 98 0 20 20 100 0 20 20 100 |
 | --- | --- | --- | --- | --- |
 | Total | 230 | 351 2 009 2 360 | 162 1 370 1 532 | 21 191 212 90 |
-<!-- /tableau -->
 
-Source : Bureau du recrutement et des concours de la Ville de Paris.
+- **Source** : Bureau du recrutement et des concours de la Ville de Paris.
+<!-- /tableau -->
 
 (1) Concours offrant moins de cinq postes.
 
-###### Figure 3.3-7 : Recrutement par la voie du troisième concours de la Ville de Paris en 2017
-
 <!-- tableau id=p254-t474 pages=254 -->
-Figure 3.3-7 : Recrutement par la voie du troisième concours de la Ville de Paris en 2017
+- **Titre** : Figure 3.3-7 : Recrutement par la voie du troisième concours de la Ville de Paris en 2017
 
 | Catégorie B | Postes offerts Hommes Femmes | offerts Hommes Femmes | Inscrits offerts Hommes Femmes | Total | Hommes Femmes | Présents › Hommes Femmes | Total | Hommes Femmes | Hommes Femmes | Admis › Hommes Femmes | Total | % | femmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Secrétaire administratif – Troisième voie | 2 | 18 | 49 | 67 | 2 | 7 | 9 | 1 | 0 |  | 1 |  | 0 |
 | Total | 2 | 18 | 49 | 67 | 2 | 7 | 9 | 1 | 0 |  | 1 |  | 0 |
+
+- **Source** : Bureau du recrutement et des concours de la Ville de Paris.
 <!-- /tableau -->
 
-Source : Bureau du recrutement et des concours de la Ville de Paris.
-
 <!-- p. 255 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 391 -->
 
 ###### Thème – Voies de recrutement externe
 
 ###### 3.3 Recrutements externes dans la fonction publique territoriale 3
 
-###### Figure 3.3-8 : Recrutement externe sans concours de la Ville de Paris en 2017
-
 <!-- tableau id=p255-t203 pages=255 -->
-Figure 3.3-8 : Recrutement externe sans concours de la Ville de Paris en 2017
+- **Titre** : Figure 3.3-8 : Recrutement externe sans concours de la Ville de Paris en 2017
 
 |  | Postes offerts | Inscrits Hommes Femmes Total | Présents Hommes Femmes Total | Admis Hommes Femmes Total % femmes |
 | --- | --- | --- | --- | --- |
 | Catégorie C |  |  |  |  |
 | Adjoint administratif Adjoint technique entretien d’espaces verts Adjoint technique installations sportives Éboueur Scaphandrier (AT 1re classe) Adjoint technique des collèges spécialité entretien et accueil Conducteur d’automobile Adjoint d’animation périscolaires 1re classe Magasinier des bibliothèques Agent technique des écoles Auxiliaire de puériculture et de soins Agent technique de la petite enfance Agent de logistique générale | 21 74 75 185 2 35 60 55 18 45 284 114 9 | 3 21 24 612 44 656 703 66 769 1 596 120 1 716 2 0 2 106 181 287 194 2 196 437 864 1 301 14 35 49 72 302 374 4 751 755 139 598 737 9 0 9 | 3 21 24 324 27 351 405 42 447 1 050 70 1 120 2 0 2 60 97 157 143 3 146 57 98 155 14 34 48 60 277 337 3 449 452 68 399 467 9 0 9 | 2 19 21 90 66 8 74 11 69 6 75 8 174 11 185 6 2 0 2 0 12 23 35 66 60 0 60 0 27 28 55 51 4 14 18 78 10 35 45 78 3 281 284 99 7 107 114 94 9 0 9 0 |
 | Total | 977 | 3 891 2 984 6 875 | 2 198 1 517 3 715 | 445 532 977 54 |
+
+- **Source** : Bureau du recrutement et des concours de la Ville de Paris.
 <!-- /tableau -->
 
-Source : Bureau du recrutement et des concours de la Ville de Paris.
-
 <!-- p. 256 -->
-<!-- pied-page: 392 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -11561,66 +10993,57 @@ Source : Bureau du recrutement et des concours de la Ville de Paris.
 
 ###### 3.4 Recrutements externes niveau attaché dans la fonction publique
 
-###### Figure 3.4-1 : Résultats du concours externe et du troisième concours des IRA en 2018
-
 <!-- tableau id=p256-t207 pages=256 -->
-Figure 3.4-1 : Résultats du concours externe et du troisième concours des IRA en 2018
+- **Titre** : Figure 3.4-1 : Résultats du concours externe et du troisième concours des IRA en 2018
 
 | Postes offerts | Présents dont femmes | Présents dont femmes | Admis dont femmes | Admis dont femmes |
 | --- | --- | --- | --- | --- |
 | Évolution Évolution Nombre 2018/2017 2018/2008 2018 (en %) (en %) | Évolution Évolution Nombre 2018/2017 2018/2008 2018 (en %) (en %) | Évolution 2018 2018/2017 (en %) | Évolution Évolution Nombre 2018/2017 2018/2008 2018 (en %) (en %) | Évolution 2018 2018/2017 (en %) |
 | 205 -44,6 -41,8 45 -43,8 12,5 250 -44,4 -36,2 | 2 072 -18,1 -31,1 464 -18,7 37,7 2 536 -18,2 -24,2 | 1 151 -16,8 271 -16,6 1 422 -16,8 | 205 -44,6 -41,8 45 -43,8 12,5 250 -44,4 -36,2 | 121 -38,9 32 -31,9 153 -37,6 |
+
+- **Source** : IRA ; DGAFP – Bureau du recrutement et des politiques d’égalité et de diversité.
 <!-- /tableau -->
 
-Sources : IRA ; DGAFP – Bureau du recrutement et des politiques d’égalité et de diversité.
-
-###### Figure 3.4-1 bis : Résultats du concours externe et du troisième concours des IRA en 2017
-
 <!-- tableau id=p256-t352 pages=256 -->
-Figure 3.4-1 bis : Résultats du concours externe et du troisième concours des IRA en 2017
+- **Titre** : Figure 3.4-1 bis : Résultats du concours externe et du troisième concours des IRA en 2017
 
 | Postes offerts | Présents | dont femmes | Admis | dont femmes |
 | --- | --- | --- | --- | --- |
 | Évolution Évolution Nombre 2017/2016 2017/2007 2017 (en %) (en %) | Évolution Évolution Nombre 2017/2016 2017/2007 2017 (en %) (en %) | Évolution 2017 2017/2016 (en %) | Évolution Évolution Nombre 2017/2016 2017/2007 2017 (en %) (en %) | Évolution 2017 2017/2016 (en %) |
 | 370 0,0 -17,8 80 0,0 66,7 450 0,0 -9,6 | 2 530 -7,3 -15,6 571 10,4 248,2 3 101 -4,5 -1,9 | 1 384 -5,9 325 12,8 1 709 -2,8 | 370 0,0 -17,8 80 0,0 66,7 450 0,0 -9,6 | 198 0,5 47 -7,8 245 -1,2 |
+
+- **Source** : IRA ; DGAFP – Bureau du recrutement et des politiques d’égalité et de diversité.
 <!-- /tableau -->
 
-Sources : IRA ; DGAFP – Bureau du recrutement et des politiques d’égalité et de diversité.
-
-###### Figure 3.4-2 : Résultats du concours externe et du troisième concours d’attaché territorial en 2016 (1)
-
 <!-- tableau id=p256-t509 pages=256 -->
-Figure 3.4-2 : Résultats du concours externe et du troisième concours d’attaché territorial en 2016 (1)
+- **Titre** : Figure 3.4-2 : Résultats du concours externe et du troisième concours d’attaché territorial en 2016 (1)
 
 |  | Postes offerts | Présents | Admis |
 | --- | --- | --- | --- |
 |  | Évolution Évolution Nombre 2016/2014 2016/ 2006 (en %) (en %) | Évolution Évolution Nombre 2016/2014 2016/ 2006 (en %) (en %) | Évolution Évolution Nombre 2016/2014 2016/ 2006 (en %) (en %) |
 | › terne oisième concours tal | 1 722 12,1 2,0 340 16,0 0,5 2 062 12,7 7,6 | 9 120 -14,0 -28,9 1 870 -13,2 24,0 10 990 -13,8 -23,3 | 1 407 -4,5 -5,4 300 7,1 34,5 1 707 -2,6 -0,2 |
-<!-- /tableau -->
 
-Source : Centre national de la fonction publique territoriale – CNFPT jusqu’en 2009 et Association nationale des directeurs et directeurs adjoints des centres de gestion à partir de 2010.
+- **Source** : Centre national de la fonction publique territoriale – CNFPT jusqu’en 2009 et Association nationale des directeurs et directeurs adjoints des centres de gestion à partir de 2010.
+<!-- /tableau -->
 
 (1) Le concours d’attaché territorial ne s’organise que tous les deux ans, les prochains résultats concerneront l’année 2018.
 
 <!-- p. 257 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 393 -->
 
 ###### Thème – Voies de recrutement externe
 
 ###### 3.4 Recrutements externes niveau attaché dans la fonction publique 3
 
-###### Figure 3.4-3 : Résultats du concours externe d’attaché d’administration hospitalière
-
 <!-- tableau id=p257-t207 pages=257 -->
-Figure 3.4-3 : Résultats du concours externe d’attaché d’administration hospitalière
+- **Titre** : Figure 3.4-3 : Résultats du concours externe d’attaché d’administration hospitalière
 
 |  | Nombre | Évolution (%) |
 | --- | --- | --- |
 |  | 2008 2016 2017 2018 | 2018/2017 2018/2008 |
 | › Postes offerts Présents Admis | 238 250 50 260 221 230 225 159 241 65 107 247 | -20,0 -57,9 -29,3 -28,1 -56,1 -14,6 |
-<!-- /tableau -->
 
-Source : Centre national de gestion de la fonction publique hospitalière (CNG).
+- **Source** : Centre national de gestion de la fonction publique hospitalière (CNG).
+<!-- /tableau -->
 
 ###### Figure 3.4-4 : Évolution du nombre d’inscrits, de présents, d’admis au troisième concours d’attaché d’administration hospitalière de 2012 à 2018
 
@@ -11682,7 +11105,6 @@ Définition : Sélectivité : présents/admis.
 (2) En 2005, le concours d’attaché hospitalier n’a pas eu lieu.
 
 <!-- p. 258 -->
-<!-- pied-page: 394 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Voies de recrutement externe
 
@@ -11690,10 +11112,8 @@ Définition : Sélectivité : présents/admis.
 
 ###### 3.5 Recrutements externes niveau administrateur dans la fonction publique
 
-###### Figure 3.5-1 : Résultats du concours externe et du troisième concours d’entrée à l’ENA
-
 <!-- tableau id=p258-t204 pages=258 -->
-Figure 3.5-1 : Résultats du concours externe et du troisième concours d’entrée à l’ENA
+- **Titre** : Figure 3.5-1 : Résultats du concours externe et du troisième concours d’entrée à l’ENA
 
 |  | Postes offerts | Présents dont femmes | Présents dont femmes | Admis dont femmes | Admis dont femmes |
 | --- | --- | --- | --- | --- | --- |
@@ -11701,27 +11121,23 @@ Figure 3.5-1 : Résultats du concours externe et du troisième concours d’entr
 |  | 40 -7,0 0,0 8 -11,1 0,0 48 -7,7 0,0 | 528 -20,2 -13,3 65 14,0 -33,7 593 -17,5 -16,1 | 221 -18,5 22 22,2 243 -15,9 | 40 -7,0 -2,4 8 -11,1 0,0 48 -7,7 -2,0 | 15 36,4 2 100,0 17 41,7 |
 | › 2018 | Évolution Évolution Nombre 2018/2017 2018/2008 (en %) (en %) | Évolution Évolution Nombre 2018/2017 2018/2008 (en %) (en %) | Évolution Nombre 2018/2017 (en %) | Évolution Évolution Nombre 2018/2017 2018/2008 (en %) (en %) | Évolution Nombre 2018/2017 (en %) |
 |  | 40 0,0 0,0 8 0,0 0,0 48 0,0 0,0 | 613 16,1 10,8 85 30,8 21,4 698 17,7 12,0 | 229 3,6 38 72,7 267 9,9 | 40 0,0 0,0 8 0,0 0,0 48 0,0 0,0 | 15 0,0 3 50,0 18 5,9 |
+
+- **Source** : École nationale d’administration.
 <!-- /tableau -->
 
-Source : École nationale d’administration.
-
-###### Figure 3.5-2 : Résultats du concours externe et troisième concours d’entrée à l’Inet en 2017
-
 <!-- tableau id=p258-t436 pages=258 -->
-Figure 3.5-2 : Résultats du concours externe et troisième concours d’entrée à l’Inet en 2017
+- **Titre** : Figure 3.5-2 : Résultats du concours externe et troisième concours d’entrée à l’Inet en 2017
 
 | Postes offerts | Présents dont femmes | Présents dont femmes | Admis dont femmes | Admis dont femmes |
 | --- | --- | --- | --- | --- |
 | Évolution Évolution Nombre 2017/2016 2017/2007 (en %) (en %) | Évolution Évolution Nombre 2017/2016 2017/2007 (en %) (en %) | Évolution Nombre 2017/2016 (en %) | Évolution Évolution Nombre 2017/2016 2017/2007 (en %) (en %) | Évolution Nombre 2017/2016 (en %) |
 | 24 0,0 -25,0 4 0,0 -42,9 28 0,0 -28,2 | 136 -35,2 -66,3 17 -19,0 -59,5 153 -33,8 -65,7 | 60 -40,0 7 -50,0 67 -41,2 | 24 14,3 -25,0 3 0,0 -57,1 27 12,5 -30,8 | 10 -9,1 2 0,0 12 -7,7 |
+
+- **Source** : Centre national de la fonction publique territoriale (CNFPT).
 <!-- /tableau -->
 
-Source : Centre national de la fonction publique territoriale (CNFPT).
-
-###### Figure 3.5-3 : Directeur d’hôpital : résultats du concours externe de 2018
-
 <!-- tableau id=p258-t588 pages=258 -->
-Figure 3.5-3 : Directeur d’hôpital : résultats du concours externe de 2018
+- **Titre** : Figure 3.5-3 : Directeur d’hôpital : résultats du concours externe de 2018
 
 | Externe | 2008 | 2016 | Nombre | 2017 (1) | 2018 | Évolution › 2018/2017 | (%) | 2018/2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11732,25 +11148,22 @@ Figure 3.5-3 : Directeur d’hôpital : résultats du concours externe de 2018
 | › Postes offerts |  | 4 |  | 5 | 5 | 0,0 |  |  |
 | › Présents |  | 15 |  | 19 | 21 | 10,5 |  |  |
 | › Admis |  | 2 |  | 4 | 5 | 25,0 |  |  |
-<!-- /tableau -->
 
-Source : Centre national de gestion de la fonction publique hospitalière (CNG).
+- **Source** : Centre national de gestion de la fonction publique hospitalière (CNG).
+<!-- /tableau -->
 
 (1) Le poste non pourvu au troisième concours a été reporté sur le concours interne en application du principe de fongibilité entre les concours.
 
 (2) Le troisième concours a été introduit en 2015 pour le corps des directeurs d’hôpital à la suite de la modification de leur statut par le décret no 2014-1706 du 30 décembre 2014.
 
 <!-- p. 259 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 395 -->
 
 ###### Thème – Voies de recrutement externe
 
 ###### 3.5 Recrutements externes niveau administrateur dans la fonction publique 3
 
-###### Figure 3.5-4 : Directeur d’établissement sanitaire, social et médico-social (1) : résultats du concours externe de 2017
-
 <!-- tableau id=p259-t222 pages=259 -->
-Figure 3.5-4 : Directeur d’établissement sanitaire, social et médico-social (1) : résultats du concours externe de 2017
+- **Titre** : Figure 3.5-4 : Directeur d’établissement sanitaire, social et médico-social (1) : résultats du concours externe de 2017
 
 | Externe | 2008 | 2015 | Nombre | Nombre › 2016 | 2017 | 2018 | Évolution (%) › 2018/2017 | 2018/2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11761,9 +11174,9 @@ Figure 3.5-4 : Directeur d’établissement sanitaire, social et médico-social 
 | › Postes offerts |  | 5 |  | 5 | 5 | 5 | 0,0 |  |
 | › Présents |  | 10 |  | 17 | 17 | 17 | 0,0 |  |
 | › Admis |  | 5 |  | 2 | 5 | 4 | -20,0 |  |
-<!-- /tableau -->
 
-Source : Centre national de gestion de la fonction publique hospitalière (CNG).
+- **Source** : Centre national de gestion de la fonction publique hospitalière (CNG).
+<!-- /tableau -->
 
 (1) Le corps de directeur d’établissement sanitaire, social et médico-social résulte de la fusion, à partir de 2008, du corps de directeur d’établissement sanitaire et social et du corps de directeur des établissements sociaux et médico-sociaux.
 
@@ -11816,7 +11229,6 @@ Définition : Sélectivité : présents/admis.
 (2) À partir de 2008, le corps de directeur d’établissement sanitaire et social a fusionné avec celui de directeur des établissements sociaux et médico-sociaux. Le nouvel intitulé est « directeur d’établissement sanitaire, social et médico-social ».
 
 <!-- p. 261 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 397 -->
 
 ###### Thème – Parcours professionnels
 
@@ -11841,7 +11253,6 @@ Définition : Sélectivité : présents/admis.
 ###### Positions statutaires 4.8
 
 <!-- p. 263 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 399 -->
 
 ###### Thème – Parcours professionnels
 
@@ -11894,7 +11305,6 @@ L’enquête annuelle Bilan des recrutements dans la fonction publique de l’É
 - Ministères de l’enseignement : CNRS.
 
 <!-- p. 264 -->
-<!-- pied-page: 400 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -11919,16 +11329,13 @@ L’ensemble des figures présentées dans les fiches thématiques sont reprodui
 * Le corps des directeurs d’établissements sanitaires, sociaux et médico-sociaux résulte de la fusion, à partir de 2008, du corps des directeurs d’établissements sanitaires et sociaux avec celui des directeurs d’établissements sociaux et médico-sociaux.
 
 <!-- p. 265 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 401 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.1 Recrutement interne et promotion dans la fonction publique de l’État 4
 
-###### Figure 4.1-1 : Concours internes dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés
-
 <!-- tableau id=p265-t220 pages=265 -->
-Figure 4.1-1 : Concours internes dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés
+- **Titre** : Figure 4.1-1 : Concours internes dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés
 
 |  | 2006 2007 2016 | 2006 2007 2016 | 2006 2007 2016 | 2017 | 2017/2016 (%) | 2017/2007 (en % par an) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11939,16 +11346,13 @@ Figure 4.1-1 : Concours internes dans la fonction publique de l’État : nombre
 | Total | 13 317 | 13 354 | 11 501 | 10 296 | -10,5 | -22,9 |
 | Recrutés dont femmes | 7 935 | 7 874 | 6 481 | 6 076 | -6,2 | -22,8 |
 | Part des femmes (en %) | 59,6 | 59,0 | 56,4 | 59,0 | - | - |
+
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Note** : Les concours internes exceptionnels n’ont pas été pris en compte dans ces tableaux. En 2017, ces concours ont recrutés 208 candidats pour 211 postes offerts.
 <!-- /tableau -->
 
-Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
-
-Note : Les concours internes exceptionnels n’ont pas été pris en compte dans ces tableaux. En 2017, ces concours ont recrutés 208 candidats pour 211 postes offerts.
-
-###### Figure 4.1-2 : Examens professionnels dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés en 2017
-
 <!-- tableau id=p265-t413 pages=265 -->
-Figure 4.1-2 : Examens professionnels dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés en 2017
+- **Titre** : Figure 4.1-2 : Examens professionnels dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés en 2017
 
 |  | 2006 | 2007 | 2016 | 2017 | 2017/2016 (%) | 2017/2007 (en % par an) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11959,14 +11363,12 @@ Figure 4.1-2 : Examens professionnels dans la fonction publique de l’État : n
 | Total | 2 844 | 4 181 | 6 822 | 8 833 | 29,5 | 111,3 |
 | Recrutés dont femmes | 1 635 | 2 378 | 3 491 | 3 997 | 14,5 | 68,1 |
 | Part des femmes (en %) | 57,5 | 56,9 | 51,2 | 45,3 | - | - |
+
+- **Source** : GRECO Report (Gestion des rerutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
 <!-- /tableau -->
 
-Source : GRECO Report (Gestion des rerutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
-
-###### Figure 4.1-3 : Titularisation avec et sans concours dans le cadre de la loi de résorption de l’emploi précaire no 2001-2 du 3 janvier 2001 (dite loi Sapin) dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés de 2001 à 2006
-
 <!-- tableau id=p265-t606 pages=265 -->
-Figure 4.1-3 : Titularisation avec et sans concours dans le cadre de la loi de résorption de l’emploi précaire no 2001-2 du 3 janvier 2001 (dite loi Sapin) dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés de 2001 à 2006
+- **Titre** : Figure 4.1-3 : Titularisation avec et sans concours dans le cadre de la loi de résorption de l’emploi précaire no 2001-2 du 3 janvier 2001 (dite loi Sapin) dans la fonction publique de l’État : nombre de candidats admis sur liste principale et effectivement recrutés de 2001 à 2006
 
 | Année | Postes offerts | Admis | Recrutés | Sélectivité |
 | --- | --- | --- | --- | --- |
@@ -11977,16 +11379,15 @@ Figure 4.1-3 : Titularisation avec et sans concours dans le cadre de la loi de r
 | 2005 | 2 476 | 2 458 | 2 469 | 3,0 |
 | 2006 | 56 | 121 | 120 | 4,6 |
 | Bilan 2001 à 2006 | 30 190 | 32 448 | 33 148 |  |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des recrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des recrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 Définition : Titularisation : plan de résorption de l’emploi précaire loi 2001-2 du 3 janvier 2001, mis en œuvre pour une durée déterminée, à partir de janvier 2001 et qui a pris fin en janvier 2006.
 
 Définition : Sélectivité : présents/admis.
 
 <!-- p. 266 -->
-<!-- pied-page: 402 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -12008,9 +11409,9 @@ Figure 4.1-3 bis : Titularisation dans le cadre de la loi no 2012-347 du 12 mars
 | 2016 (résultats partiels) | 3 094 | 1 178 | 1 164 | 2,3 |
 | 2016 (résultats estimés) | 3 413 | 1 178 | 1 483 | - |
 | 2017 | 5 539 | 2 000 | 2 352 | 2,0 |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des recrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des recrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 (1) Certains ministères n’ont pas pu fournir tous les résultats de concours en 2013 (ministère de l’Éducation nationale et ministères économiques et financiers), en 2014 (ministères de l’Éducation nationale et Écologie) et en 2015 et 2016 (le ministère de l’Éducation nationale). Les résultats globaux estimés prennent en compte le nombre de postes offerts aux concours pour lesquels les résultats n’ont pas été obtenus, en faisant l’hypothèse qu’ils ont été pourvus en nombre équivalent. En 2017, les résultats n’ont pas été estimés.
 
@@ -12051,7 +11452,6 @@ Définition : Sélectivité : présents/admis.
 Note : Les concours internes exceptionnels et les examens professionnels de titularisation ne sont pas pris en compte dans ces tableaux.
 
 <!-- p. 268 -->
-<!-- pied-page: 404 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -12112,7 +11512,6 @@ Définition : Sélectivité : présents/admis.
 (2) Le plan de titularisation au titre de la loi no 2001-2 du 3 janvier 2001 (résorption de l’emploi précaire, dite loi Sapin) a pris fin en janvier 2006. Un nouveau plan de titularisation a été mis en place par la loi no 2012-347 du 12 mars 2012, dite loi Sauvadet.
 
 <!-- p. 269 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 405 -->
 
 ###### Thème – Parcours professionnels
 
@@ -12213,7 +11612,6 @@ Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes a
 (1) 37,4 % pour la catégorie A, 58,0 % pour la catégorie B et 65,8 % pour la catégorie C.
 
 <!-- p. 270 -->
-<!-- pied-page: 406 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -12221,10 +11619,8 @@ Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes a
 
 ###### 4.1 Recrutement interne et promotion dans la fonction publique de l’État
 
-###### Figure 4.1-7 : Nombre de candidats effectivement recrutés par voie interne dans la fonction publique de l’État par catégorie et par sexe selon le type de sélection en 2017
-
 <!-- tableau id=p270-t219 pages=270 -->
-Figure 4.1-7 : Nombre de candidats effectivement recrutés par voie interne dans la fonction publique de l’État par catégorie et par sexe selon le type de sélection en 2017
+- **Titre** : Figure 4.1-7 : Nombre de candidats effectivement recrutés par voie interne dans la fonction publique de l’État par catégorie et par sexe selon le type de sélection en 2017
 
 | Postes offerts Total recrutés Hommes Femmes Sélectivité | Catégorie A dont Total enseignement (1) › 11 724 5 186 8 325 3 490 3 258 1 350 5 067 2 140 8,5 5,6 | Catégorie B Total › 12 276 11 174 6 023 5 151 5,3 | Catégorie C Total › 2 378 1 982 491 1 130 6,5 | Total général › 26 378 21 481 9 772 11 348 6,6 | Ensemble dont enseignement (1) › 5 186 3 490 1 350 2 140 5,6 |
 | --- | --- | --- | --- | --- | --- |
@@ -12242,9 +11638,9 @@ Figure 4.1-7 : Nombre de candidats effectivement recrutés par voie interne dans
 | Hommes | 299 0 | 3 968 | 33 | 4 300 | 0 |
 | Femmes | 417 0 | 2 625 | 60 | 3 102 | 0 |
 | Sélectivité | 4,5 0,0 | 4,2 | 1,0 | 4,2 | 0,0 |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 Définition : Sélectivité : présents/admis.
 
@@ -12329,7 +11725,6 @@ Définition : Recrutements et sélections internes : concours internes, examens 
 Définition : Sélectivité : présents/admis.
 
 <!-- p. 272 -->
-<!-- pied-page: 408 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -12337,10 +11732,8 @@ Définition : Sélectivité : présents/admis.
 
 ###### 4.2 Recrutement déconcentré interne dans la fonction publique de l’État
 
-###### Figure 4.2-1 : Recrutements déconcentrés (1) par voie interne (2) dans la fonction publique de l’État en 2017
-
 <!-- tableau id=p272-t219 pages=272 -->
-Figure 4.2-1 : Recrutements déconcentrés (1) par voie interne (2) dans la fonction publique de l’État en 2017
+- **Titre** : Figure 4.2-1 : Recrutements déconcentrés (1) par voie interne (2) dans la fonction publique de l’État en 2017
 
 |  | Postes offerts | Présents H F Total | Admis H F Total | Recrutés H F Total | Sélectivité |
 | --- | --- | --- | --- | --- | --- |
@@ -12355,9 +11748,9 @@ Figure 4.2-1 : Recrutements déconcentrés (1) par voie interne (2) dans la fonc
 | Total déconcentrés (2) | 6 146 | 9 500 26 610 36 110 | 1 905 2 854 4 759 | 1 903 2 846 5 110 | 7,6 |
 | Total recrutements internes (2) | 26 378 | 54 222 86 791 141 013 | 9 795 11 409 21 204 | 9 772 11 348 21 481 | 6,7 |
 | Part des recrutements par voie déconcentrée (en %) | 23,3 | 17,5 30,7 25,6 | 19,4 25,0 22,4 | 19,5 25,1 23,8 | - |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 Définition : Sélectivité : présents/admis.
 
@@ -12366,25 +11759,22 @@ Définition : Sélectivité : présents/admis.
 (2) Ensemble des recrutements internes, examens professionnels et concours réservés (loi Sauvadet).
 
 <!-- p. 273 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 409 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.2 Recrutement déconcentré interne dans la fonction publique de l’État 4
 
-###### Figure 4.2-2 : Nombre de recrutés par voie de concours déconcentrés (1) internes (2) par catégorie hiérarchique et type de sélection en 2017
-
 <!-- tableau id=p273-t219 pages=273 -->
-Figure 4.2-2 : Nombre de recrutés par voie de concours déconcentrés (1) internes (2) par catégorie hiérarchique et type de sélection en 2017
+- **Titre** : Figure 4.2-2 : Nombre de recrutés par voie de concours déconcentrés (1) internes (2) par catégorie hiérarchique et type de sélection en 2017
 
 |  | Catégorie A F H Total | Catégorie B F H Total | Catégorie C F H Total | Total |
 | --- | --- | --- | --- | --- |
 | Concours réservé Concours interne | 184 142 326 429 207 636 | 177 37 214 1 283 1 316 2 599 | 148 36 545 620 163 783 | 1 085 4 018 |
 | Total déconcentrés | 613 349 962 | 1 461 1 355 2 816 | 772 199 1 332 | 5 110 |
 | Total recrutements internes (2) Part des recrutements par voie déconcentrée (en %) | 5 067 3 258 8 325 12,1 10,7 11,6 | 5 151 6 023 11 174 28,4 22,5 25,2 | 1 130 491 1 982 68,3 40,5 67,2 | 21 481 23,8 |
-<!-- /tableau -->
 
-Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+- **Source** : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l’État, DGAFP – Dessi.
+<!-- /tableau -->
 
 Définition : Sélectivité : présents/admis.
 
@@ -12393,7 +11783,6 @@ Définition : Sélectivité : présents/admis.
 (2) Ensemble des recrutements internes, examens professionnels et concours réservés (loi Sauvadet).
 
 <!-- p. 274 -->
-<!-- pied-page: 410 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -12401,10 +11790,8 @@ Définition : Sélectivité : présents/admis.
 
 4
 
-###### Figure 4.3-1 : Recrutement par voie interne dans la fonction publique territoriale en 2017
-
 <!-- tableau id=p274-t207 pages=274 -->
-Figure 4.3-1 : Recrutement par voie interne dans la fonction publique territoriale en 2017
+- **Titre** : Figure 4.3-1 : Recrutement par voie interne dans la fonction publique territoriale en 2017
 
 | Catégorie Postes offerts Présents Admis |
 | --- |
@@ -12415,9 +11802,9 @@ Figure 4.3-1 : Recrutement par voie interne dans la fonction publique territoria
 | › A 8 21 8 B 2 16 1 C 11 17 8 |
 | › A 32 128 32 B 300 629 258 |
 | B 9 13 8 C 60 33 31 |
-<!-- /tableau -->
 
-Sources : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Bureau du recrutement et des concours de la Ville de Paris ; Centre d’action sociale de la Ville de Paris ; Centre national de la fonction publique territoriale.
+- **Source** : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Bureau du recrutement et des concours de la Ville de Paris ; Centre d’action sociale de la Ville de Paris ; Centre national de la fonction publique territoriale.
+<!-- /tableau -->
 
 nd : données non disponibles, non communiquées ou manquantes.
 
@@ -12473,16 +11860,13 @@ nd : données non disponibles, non communiquées ou manquantes.
 Sources : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Centre national de la fonction publique territoriale. Champ : France entière. nd : données non disponibles, non communiquées ou manquantes. (1) Fonction publique territoriale hors Ville de Paris, le Centre d’action sociale de la Ville de Paris (CASVP), la Direction de l’action sociale de l’enfance et de la santé (Dases), et les corps de sapeurs-pompiers. (2) La répartition par sexe n’est pas connue pour 3 % des candidats inscrits, 2 % des présents, 2 % des admissibles et 2 % des admis. Les données du tableau correspondent à une estimation au prorata des données disponibles. (3) Hors catégorie A+.
 
 <!-- p. 277 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 413 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.3 Recrutement interne et examens professionnels dans la fonction publique territoriale 4
 
-###### Figure 4.3-4 : Recrutement par concours interne de la Ville de Paris et du Centre d’action sociale de la Ville de Paris (CASVP) en 2017
-
 <!-- tableau id=p277-t219 pages=277 -->
-Figure 4.3-4 : Recrutement par concours interne de la Ville de Paris et du Centre d’action sociale de la Ville de Paris (CASVP) en 2017
+- **Titre** : Figure 4.3-4 : Recrutement par concours interne de la Ville de Paris et du Centre d’action sociale de la Ville de Paris (CASVP) en 2017
 
 |  | Postes offerts | H | Inscrits F | Total | H | Présents F | Total | H | F | Admis Total | Part des femmes (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12517,14 +11901,13 @@ Figure 4.3-4 : Recrutement par concours interne de la Ville de Paris et du Centr
 | CASVP | 11 | 9 | 12 | 21 | 7 | 10 | 17 | 4 | 4 | 8 |  |
 | Total catégorie C | 81 | 293 | 373 | 666 | 151 | 241 | 392 | 18 | 16 | 34 | 47,1 |
 | Total | 292 | 1 496 | 1 873 | 3 369 | 889 | 1 145 | 2 034 | 105 | 131 | 236 | 55,5 |
-<!-- /tableau -->
 
-Source : Bureau du recrutement et des concours de la Ville de Paris et Centre d’action sociale de la Ville de Paris.
+- **Source** : Bureau du recrutement et des concours de la Ville de Paris et Centre d’action sociale de la Ville de Paris.
+<!-- /tableau -->
 
 (1) Concours offrant moins de cinq postes.
 
 <!-- p. 278 -->
-<!-- pied-page: 414 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -12532,10 +11915,8 @@ Source : Bureau du recrutement et des concours de la Ville de Paris et Centre d�
 
 4
 
-###### Figure 4.3-5 : Examen professionnel de la Ville de Paris et du Centre d’action sociale de la Ville de Paris en 2017
-
 <!-- tableau id=p278-t219 pages=278 -->
-Figure 4.3-5 : Examen professionnel de la Ville de Paris et du Centre d’action sociale de la Ville de Paris en 2017
+- **Titre** : Figure 4.3-5 : Examen professionnel de la Ville de Paris et du Centre d’action sociale de la Ville de Paris en 2017
 
 | Examen professionnel Ville de Paris Catégorie A Attaché d’administrations parisiennes principal Chargé d’études documentaires principal de 2e classe Conseiller principal des activités physiques et sportives et de l’animation Catégorie B Secrétaire administratif spécialité administration géné-rale et action éducative de classe supérieure Secrétaire administratif spécialité administration générale et action éducative de classe exceptionnelle Secrétaire médical et social de classe supérieure Secrétaire médical et social de classe exceptionnelle Animateur principal de 2e classe d’administrations parisiennes Assistant spécialisé des bibliothèques et des musées de classe supérieure Assistant spécialisé des bibliothèques et des musées de classe exceptionnelle Éducateur des activités physiques et sportives principal 2e classe Éducateur des activités physiques et sportives principal 1re classe Technicien des services opérationnels classe supérieure Technicien supérieur en chef Technicien supérieur principal Personnel de maîtrise : agent supérieur d’exploitation Autres concours (1) | Postes offerts › 32 27 4 1 300 74 58 10 9 32 14 20 7 7 6 16 13 21 13 | Inscrits › Part des Total Hommes Femmes femmes inscrits (en %) › 60 83 143 58 49 72 121 60 0 10 10 100 11 1 12 8 452 377 829 45 47 67 114 59 50 89 139 64 1 26 27 96 2 24 26 92 21 46 67 69 9 13 22 59 8 38 46 83 41 11 52 21 34 5 39 13 61 6 67 9 33 19 52 37 18 7 25 28 68 5 73 7 59 21 80 26 | Inscrits › Part des Total Hommes Femmes femmes inscrits (en %) › 60 83 143 58 49 72 121 60 0 10 10 100 11 1 12 8 452 377 829 45 47 67 114 59 50 89 139 64 1 26 27 96 2 24 26 92 21 46 67 69 9 13 22 59 8 38 46 83 41 11 52 21 34 5 39 13 61 6 67 9 33 19 52 37 18 7 25 28 68 5 73 7 59 21 80 26 | Inscrits › Part des Total Hommes Femmes femmes inscrits (en %) › 60 83 143 58 49 72 121 60 0 10 10 100 11 1 12 8 452 377 829 45 47 67 114 59 50 89 139 64 1 26 27 96 2 24 26 92 21 46 67 69 9 13 22 59 8 38 46 83 41 11 52 21 34 5 39 13 61 6 67 9 33 19 52 37 18 7 25 28 68 5 73 7 59 21 80 26 | Présents › Part des Total Hommes Femmes femmes présents (en %) › 52 76 128 59 42 66 108 61 0 9 9 100 10 1 11 9 346 283 629 45 34 54 88 61 27 56 83 67 0 21 21 100 2 12 14 86 18 38 56 68 4 9 13 69 2 27 29 93 33 11 44 25 24 3 27 11 36 6 42 14 32 19 51 37 12 5 17 29 68 5 73 7 54 17 71 24 | Admis › Part des Total Hommes Femmes femmes admis (en %) › 14 18 32 56 13 14 27 52 0 4 4 100 1 0 1 0 117 141 258 55 26 24 50 48 20 33 53 62 0 10 10 100 0 9 9 100 9 16 25 64 4 9 13 69 2 18 20 90 7 0 7 0 7 0 7 0 5 1 6 17 9 7 16 44 4 5 9 56 18 3 21 14 6 6 12 50 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12543,69 +11924,61 @@ Figure 4.3-5 : Examen professionnel de la Ville de Paris et du Centre d’action
 | Examen professionnel du CASVP Catégorie B Secrétaire administratif de classe exceptionnelle Secrétaire administratif de classe supérieure Catégorie C Agent social de 2e classe | 9 7 2 60 60 | 4 11 15 73 4 7 11 64 0 4 4 100 15 22 37 59 15 22 37 59 |  |  | 4 9 13 69 4 7 11 64 0 2 2 100 12 21 33 64 12 21 33 64 | 3 5 8 63 3 3 6 50 0 2 2 100 10 21 31 68 10 21 31 68 |
 | Total CASVP | 69 | 19 33 52 63 |  |  | 16 30 46 65 | 13 26 39 67 |
 | Total | 401 | 531 493 | 1 024 | 48 | 414 389 803 48 | 144 185 329 56 |
-<!-- /tableau -->
 
-Sources : Bureau du recrutement et des concours de la Ville de Paris et Centre d’action sociale de la Ville de Paris.
+- **Source** : Bureau du recrutement et des concours de la Ville de Paris et Centre d’action sociale de la Ville de Paris.
+<!-- /tableau -->
 
 (1) Concours offrant moins de cinq postes.
 
 <!-- p. 279 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 415 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.4 Recrutement interne des attachés 4
 
-###### Figure 4.4-1 : Résultat du concours interne des instituts régionaux d’administration (IRA) en 2018
-
 <!-- tableau id=p279-t220 pages=279 -->
-Figure 4.4-1 : Résultat du concours interne des instituts régionaux d’administration (IRA) en 2018
+- **Titre** : Figure 4.4-1 : Résultat du concours interne des instituts régionaux d’administration (IRA) en 2018
 
 |  | Nombre › 2008 (1) 2017 2018 | Évolution (%) › 2018/2017 2018/2008 |
 | --- | --- | --- |
 | ostes offerts | 256 280 160 | -42,9 -37,5 |
 | Présents Ensemble dont femmes | 3 138 2 962 2 621 - 1 970 1 840 | -11,5 -16,5 -6,6 - |
 | Recrutés ensemble dont femmes | 256 280 154 - 194 95 | -45,0 -39,8 -51,0 - |
-<!-- /tableau -->
 
-Sources : IRA ; DGAFP – Bureau des politiques de recrutement, de formation et de la professionnalisation.
+- **Source** : IRA ; DGAFP – Bureau des politiques de recrutement, de formation et de la professionnalisation.
+<!-- /tableau -->
 
 (1) Concours interne d’attaché et d’analyste (arrêté à partir de 2009).
 
-###### Figure 4.4-2 : Résultat du concours interne d’attaché territorial (1)
-
 <!-- tableau id=p279-t369 pages=279 -->
-Figure 4.4-2 : Résultat du concours interne d’attaché territorial (1)
+- **Titre** : Figure 4.4-2 : Résultat du concours interne d’attaché territorial (1)
 
 |  | Nombre | Évolution (%) |
 | --- | --- | --- |
 |  | 2006 2014 2016 | 2016/2014 2016/2006 |
 | › Postes offerts Présents Admis | 833 838 988 6 468 15 682 17 414 750 897 1 239 | 17,9 18,6 11,0 169,2 38,1 65,2 |
-<!-- /tableau -->
 
-Source : Centre national de la fonction publique territoriale (CNFPT) jusqu’en 2009 et Association nationale des directeurs et directeurs adjoints des centres de gestion à partir de 2010.
+- **Source** : Centre national de la fonction publique territoriale (CNFPT) jusqu’en 2009 et Association nationale des directeurs et directeurs adjoints des centres de gestion à partir de 2010.
+<!-- /tableau -->
 
 (1) Le concours d’attaché territorial ne s’organise que tous les deux ans, les prochains résultats concerneront l’année 2018.
 
-###### Figure 4.4-3 : Résultat du concours interne d’attaché d’administration hospitalière en 2017
-
 <!-- tableau id=p279-t516 pages=279 -->
-Figure 4.4-3 : Résultat du concours interne d’attaché d’administration hospitalière en 2017
+- **Titre** : Figure 4.4-3 : Résultat du concours interne d’attaché d’administration hospitalière en 2017
 
 |  | Nombre | Évolution (%) |
 | --- | --- | --- |
 |  | 2008 (1) 2017 (2) 2018 (2) | 2018/2017 2018/2008 |
 | › Postes offerts Présents Admis | 37 45 50 562 88 58 43 37 47 | 11,1 35,1 -34,1 -89,7 27,0 9,3 |
-<!-- /tableau -->
 
-Source : Centre national de gestion de la fonction publique hospitalière (CNG).
+- **Source** : Centre national de gestion de la fonction publique hospitalière (CNG).
+<!-- /tableau -->
 
 (1) Le nombre d’admis est supérieur au nombre de postes offerts, car il tient compte de la liste complémentaire.
 
 (2) Les postes non pourvus au concours interne ont été reportés sur le concours externe en application du principe de fongibilité entre les concours.
 
 <!-- p. 280 -->
-<!-- pied-page: 416 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -12646,72 +12019,62 @@ Définition : Sélectivité : présents/admis.
 (1) Le concours d’attaché territorial ne s’organise que tous les deux ans depuis 2012.
 
 <!-- p. 281 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 417 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.5 Recrutement interne des administrateurs 4
 
-###### Figure 4.5-1 : Administrateur civil : résultat du concours interne d’entrée à l’École nationale d’administration (ENA)
-
 <!-- tableau id=p281-t220 pages=281 -->
-Figure 4.5-1 : Administrateur civil : résultat du concours interne d’entrée à l’École nationale d’administration (ENA)
+- **Titre** : Figure 4.5-1 : Administrateur civil : résultat du concours interne d’entrée à l’École nationale d’administration (ENA)
 
 |  | Nombre | Évolution (%) | Évolution (%) |
 | --- | --- | --- | --- |
 |  | 2008 2017 2018 | 2018/2017 | 2018/2008 |
 | › Postes offerts Présents Admis | 32 32 32 311 220 225 32 32 32 | 0,0 2,3 0,0 | 0,0 -27,7 0,0 |
+
+- **Source** : ENA.
 <!-- /tableau -->
 
-Source : ENA.
-
-###### Figure 4.5-2 : Administrateur territorial : résultat du concours interne d’entrée à l’Institut national des études territoriales (Inet)
-
 <!-- tableau id=p281-t350 pages=281 -->
-Figure 4.5-2 : Administrateur territorial : résultat du concours interne d’entrée à l’Institut national des études territoriales (Inet)
+- **Titre** : Figure 4.5-2 : Administrateur territorial : résultat du concours interne d’entrée à l’Institut national des études territoriales (Inet)
 
 |  | Nombre | Évolution (%) | Évolution (%) |
 | --- | --- | --- | --- |
 |  | 2008 2017 2018 | 2018/2017 | 2018/2008 |
 | › Postes offerts Présents Admis | 31 22 22 265 214 228 31 20 22 | 0,0 6,5 10,0 | -29,0 -14,0 -29,0 |
+
+- **Source** : Centre national de la fonction publique territoriale (CNFPT) et Association nationale des directeurs et directeurs adjoints des centres de gestion.
 <!-- /tableau -->
 
-Source : Centre national de la fonction publique territoriale (CNFPT) et Association nationale des directeurs et directeurs adjoints des centres de gestion.
-
-###### Figure 4.5-3 : Directeur d’hôpital : résultat du concours interne de directeur d’hôpital
-
 <!-- tableau id=p281-t473 pages=281 -->
-Figure 4.5-3 : Directeur d’hôpital : résultat du concours interne de directeur d’hôpital
+- **Titre** : Figure 4.5-3 : Directeur d’hôpital : résultat du concours interne de directeur d’hôpital
 
 |  | Nombre | Évolution (%) | Évolution (%) |
 | --- | --- | --- | --- |
 |  | 2008 2017(1) 2018 | 2018/2017 | 2018/2008 |
 | › Postes offerts Présents Admis | 21 30 30 132 139 140 21 31 30 | 0,0 0,7 -3,2 | 42,9 6,1 42,9 |
-<!-- /tableau -->
 
-Source : Centre national de gestion de la fonction publique hospitalière (CNG).
+- **Source** : Centre national de gestion de la fonction publique hospitalière (CNG).
+<!-- /tableau -->
 
 (1) Le nombre d’admis est supérieur au nombre de postes offerts car le jury a appliqué le principe de fongibilité avec le troisième concours pour lequel deux candidats ont été admis.
 
-###### Figure 4.5-4 : Directeur d’établissement sanitaire, social et médico-social (1) : résultat du concours interne
-
 <!-- tableau id=p281-t620 pages=281 -->
-Figure 4.5-4 : Directeur d’établissement sanitaire, social et médico-social (1) : résultat du concours interne
+- **Titre** : Figure 4.5-4 : Directeur d’établissement sanitaire, social et médico-social (1) : résultat du concours interne
 
 |  | Nombre | Évolution (%) | Évolution (%) |
 | --- | --- | --- | --- |
 |  | 2008 2017 2018 (2) | 2018/2017 | 2018/2008 |
 | › Postes offerts Présents Admis | 60 35 35 121 126 116 60 35 38 | 0,0 -7,9 8,6 | -41,7 -4,1 -36,7 |
-<!-- /tableau -->
 
-Source : Centre national de gestion de la fonction publique hospitalière (CNG).
+- **Source** : Centre national de gestion de la fonction publique hospitalière (CNG).
+<!-- /tableau -->
 
 (1) Le corps de directeur d’établissement sanitaire, social et médico-social résulte de la fusion, à partir de 2008, des corps de directeur d’établissement sanitaire et social et de directeur des établissements sociaux et médico-sociaux.
 
 (2) Le nombre d’admis est supérieur au nombre de postes offerts car le jury a appliqué le principe de fongibilité avec le troisième concours pour lequel deux candidats ont été admis pour cinq postes offerts.
 
 <!-- p. 282 -->
-<!-- pied-page: 418 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -12760,7 +12123,6 @@ Définition : Sélectivité : présents/admis.
 (2) À partir de 2008, le corps de directeur d’établissement sanitaire et social a fusionné avec celui de directeur des établissements sociaux et médico-sociaux. Le nouvel intitulé est « directeur d’établissement sanitaire, social et médico-social ».
 
 <!-- p. 283 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 419 -->
 
 ###### Thème – Parcours professionnels
 
@@ -12791,7 +12153,6 @@ Pour plus de détail, notamment concernant la méthodologie et l’identificatio
 * Voir définition dans le dossier « Mobilité et restructuration dans la fonction publique de 2011 à 2014 » du rapport annuel, édition 2016.
 
 <!-- p. 284 -->
-<!-- pied-page: 420 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -12799,10 +12160,8 @@ Pour plus de détail, notamment concernant la méthodologie et l’identificatio
 
 ###### 4.6 Mobilité des agents de la fonction publique
 
-###### Figure 4.6-1 : Effectif des agents mobiles et nombre d’actes de mobilité
-
 <!-- tableau id=p284-t210 pages=284 -->
-Figure 4.6-1 : Effectif des agents mobiles et nombre d’actes de mobilité
+- **Titre** : Figure 4.6-1 : Effectif des agents mobiles et nombre d’actes de mobilité
 
 |  |  | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -12816,13 +12175,11 @@ Figure 4.6-1 : Effectif des agents mobiles et nombre d’actes de mobilité
 | Ensemble des actes de mobilité | 586 714 |  | 612 875 | 693 548 | 693 286 |
 | Nombre moyen par agent mobile |  | 1,3 | 1,3 | 1,3 | 1,3 |
 | Nombre moyen par agent présent |  | 0,1 | 0,1 | 0,1 | 0,1 |
+
+- **Source** : Siasp Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents de la fonction publique présents dans un emploi principal en France l’année considérée et l’année précédente, y compris bénéficiaires de contrats aidés et hors militaires.
+- **Lecture** : 43 % des agents mobiles en 2017, c’est-à-dire les agents ayant connu au moins un changement, ont changé de zone d’emploi. À noter qu’un changement de zone d’emploi peut se cumuler avec d’autres changements.
 <!-- /tableau -->
-
-Sources : Siasp Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents de la fonction publique présents dans un emploi principal en France l’année considérée et l’année précédente, y compris bénéficiaires de contrats aidés et hors militaires.
-
-Lecture : 43 % des agents mobiles en 2017, c’est-à-dire les agents ayant connu au moins un changement, ont changé de zone d’emploi. À noter qu’un changement de zone d’emploi peut se cumuler avec d’autres changements.
 
 Figure 4.6-2 : Répartition des actes de mobilité en 2017 selon leur composition (en %)
 
@@ -12869,16 +12226,13 @@ Champ : Agents de la fonction publique présents dans un emploi principal en Fra
 Lecture : 57 % de l’ensemble des actes de mobilité sont des mobilités simples. 38 % de l’ensemble des changements de zone d’emploi ont été accompagnés par un seul autre changement.
 
 <!-- p. 285 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 421 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.6 Mobilité des agents de la fonction publique 4
 
-###### Figure 4.6-3 : Répartition de l’ensemble des agents selon les diverses composantes de la mobilité en 2017
-
 <!-- tableau id=p285-t219 pages=285 -->
-Figure 4.6-3 : Répartition de l’ensemble des agents selon les diverses composantes de la mobilité en 2017
+- **Titre** : Figure 4.6-3 : Répartition de l’ensemble des agents selon les diverses composantes de la mobilité en 2017
 
 | Type de changement | Effectif | Part (en %) | Répartition des mobiles (en %) | part (en %) hors restructuration |
 | --- | --- | --- | --- | --- |
@@ -12894,16 +12248,13 @@ Figure 4.6-3 : Répartition de l’ensemble des agents selon les diverses compos
 | Triple Employeur + zone d’emploi + statut | 23 392 | 0,4 | 4,4 | 0,4 |
 | Ensemble des agent mobiles | 528 436 | 9,9 | 100,0 | 7,6 |
 | Ensemble des agents présents | 5 319 195 | 100,0 |  | 100,0 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents de la fonction publique présents dans un emploi principal en France en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
+- **Lecture** : Parmi les agents présents dans la fonction publique en 2016 et en 2017, 7,3 % ont connu une mobilité simple (un seul changement). Sur l’ensemble des agents mobiles, 31,1 % ont uniquement changé d’employeur, 14,9 % ont changé à la fois d’employeur et de zone d’emploi et pas de statut.
 <!-- /tableau -->
 
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents de la fonction publique présents dans un emploi principal en France en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
-
-Lecture : Parmi les agents présents dans la fonction publique en 2016 et en 2017, 7,3 % ont connu une mobilité simple (un seul changement). Sur l’ensemble des agents mobiles, 31,1 % ont uniquement changé d’employeur, 14,9 % ont changé à la fois d’employeur et de zone d’emploi et pas de statut.
-
 <!-- p. 286 -->
-<!-- pied-page: 422 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13044,7 +12395,6 @@ Faits et chiffres • édition 2019 - 423
 Note : Les données relatives aux changements de versant portent uniquement sur les agents ayant changé d’employeur. Outre ces agents mobiles, 296 agents changent de versant à la suite d’un reclassement dans un autre versant de leur employeur. Ainsi, la somme des départs vers un autre versant est supérieure aux cases jaunes (« dont changement de versant ») dans la FPE et la FPT.
 
 <!-- p. 288 -->
-<!-- pied-page: 424 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13052,21 +12402,17 @@ Note : Les données relatives aux changements de versant portent uniquement sur 
 
 ###### 4.6 Mobilité des agents de la fonction publique
 
-###### Figure 4.6-6 : Taux de changement d’employeur, de zone d’emploi et de statut ou de situation d’emploi des agents de la fonction publique en 2017
-
 <!-- tableau id=p288-t220 pages=288 -->
-Figure 4.6-6 : Taux de changement d’employeur, de zone d’emploi et de statut ou de situation d’emploi des agents de la fonction publique en 2017
+- **Titre** : Figure 4.6-6 : Taux de changement d’employeur, de zone d’emploi et de statut ou de situation d’emploi des agents de la fonction publique en 2017
 
 | atut ou situation d’emploi e départ (en 2016) nctionnaires ontractuels utres catégories et statuts énéficiaires de contrats aidés | Présents en 2016 et en 2017 › 3 792 662 3 991 252 3 352 710 3 182 571 | Changement d’employeur › Effectif Taux (en %) › 133 914 ¹3,5 110 014 11,1 ¹26 101 ¹7,4 ¹28 473 15,6 | Changement de zone d’emploi › Effectif Taux (en %) › 125 166 3,3 62 965 6,4 27 208 7,7 10 141 5,6 | Changement de statut ou de situation d’emploi › Effectif Taux (en %) › ¹10 468 ¹0,3 102 108 10,3 ¹¹9 430 ¹2,7 ¹47 298 25,9 |
 | --- | --- | --- | --- | --- |
 | tal | 5 319 195 | 298 502 ¹5,6 | 225 480 4,2 | 169 304 ¹3,2 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents de la fonction publique présents dans un emploi principal en France (hors Mayotte) en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
+- **Lecture** : 3 792 662 agents fonctionnaires civils sont présents dans la fonction publique en 2016 et en 2017. Parmi eux, 125 166 ont changé de zone d’emploi en 2017 (3,3 %).
 <!-- /tableau -->
-
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents de la fonction publique présents dans un emploi principal en France (hors Mayotte) en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
-
-Lecture : 3 792 662 agents fonctionnaires civils sont présents dans la fonction publique en 2016 et en 2017. Parmi eux, 125 166 ont changé de zone d’emploi en 2017 (3,3 %).
 
 Figure 4.6-7 : Taux de changement d’employeur, de zone d’emploi et de statut ou de situation d’emploi des agents de la fonction publique (en %)
 
@@ -13125,16 +12471,13 @@ Champ : Agents de la fonction publique présents dans un emploi principal en Fra
 Lecture : Parmi les agents des trois versants de la fonction publique présents en 2016 et en 2017, 4,2 % ont changé de zone d’emploi en 2017.
 
 <!-- p. 289 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 425 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.6 Mobilité des agents de la fonction publique 4
 
-###### Figure 4.6-8 : Changement d’employeur intra-versants et inter-versants des agents de la fonction publique en 2017
-
 <!-- tableau id=p289-t220 pages=289 -->
-Figure 4.6-8 : Changement d’employeur intra-versants et inter-versants des agents de la fonction publique en 2017
+- **Titre** : Figure 4.6-8 : Changement d’employeur intra-versants et inter-versants des agents de la fonction publique en 2017
 
 | ersant de départ (en 2016) | Présents en 2016 et en 2017 | Effectif des agents ayant changé d’employeur en 2017 | Taux de changement d’employeur (en %) dont dont Taux intra-versant inter-versants | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |  |  | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13153,7 +12496,6 @@ Champ : Agents de la fonction publique présents dans un emploi principal en Fra
 Lecture : Parmi les présents en 2016 dans la FPE et toujours présents dans la fonction publique en 2017, 3,5 % ont changé d’employeur : 2,9 % dans le même versant et 0,6 % dans un autre versant. 69,2 % des agents de la FPE ayant changé de versant sont partis vers un employeur de la FPT et 30,8 % vers la FPH.
 
 <!-- p. 290 -->
-<!-- pied-page: 426 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13161,10 +12503,8 @@ Lecture : Parmi les présents en 2016 dans la FPE et toujours présents dans la 
 
 ###### 4.6 Mobilité des agents de la fonction publique
 
-###### Figure 4.6-9 : Changement d’employeur des agents de la FPE en 2017 selon l’employeur de départ et de destination
-
 <!-- tableau id=p290-t219 pages=290 -->
-Figure 4.6-9 : Changement d’employeur des agents de la FPE en 2017 selon l’employeur de départ et de destination
+- **Titre** : Figure 4.6-9 : Changement d’employeur des agents de la FPE en 2017 selon l’employeur de départ et de destination
 
 | Ministère de départ (en 2016) (y compris EPA sous tutelle) | Présents en 2016 et 2017 | Effectif des agents ayant changé d’employeur en 2017 | Taux de changement d’employeur (en %) | Départ vers EPA du même ministère | du un… (en autre ministère | ministère %) un EPA d’un autre ministère | du le ministère de tutelle | Départ ministère un autre ministère | d’un EPA vers… un autre EPA du même ministère | (en %) un EPA d’un autre ministère | Départ ministère EPA vers (en employeur de la FPT | du ou un… %) employeur de la FPH |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13180,27 +12520,21 @@ Figure 4.6-9 : Changement d’employeur des agents de la FPE en 2017 selon l’e
 | Services du Premier ministre | 12 057 | 858 | 7,1 | 0,5 | 63,9 | 17,4 | 0,2 | 3,6 | 0,1 | 1,0 | 11,2 | 2,1 |
 | Ministères sociaux | 100 036 | 4 029 | 4,0 | 3,7 | 11,5 | 2,1 | 3,4 | 8,2 | 32,2 | 6,8 | 15,8 | 16,3 |
 | Total | 2 179 552 | 76 578 | 3,5 | 5,9 | 9,2 | 2,4 | 27,5 | 4,9 | 28,8 | 3,0 | 12,6 | 5,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents présents en France dans un emploi principal de la FPE en 2016 et toujours présents dans la fonction publique en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
+- **Lecture** : Parmi les agents présents au ministère des Affaires étrangères ou dans un EPA qui lui est rattaché en 2016 et toujours présents dans la fonction publique en 2017, 4,7 % ont changé d’employeur en 2017. Parmi eux, 61,2 % sont partis vers un autre ministère et 16,4 % vers un EPA d’un autre ministère.
 <!-- /tableau -->
 
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents présents en France dans un emploi principal de la FPE en 2016 et toujours présents dans la fonction publique en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
-
-Lecture : Parmi les agents présents au ministère des Affaires étrangères ou dans un EPA qui lui est rattaché en 2016 et toujours présents dans la fonction publique en 2017, 4,7 % ont changé d’employeur en 2017. Parmi eux, 61,2 % sont partis vers un autre ministère et 16,4 % vers un EPA d’un autre ministère.
-
 <!-- p. 291 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 427 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.6 Mobilité des agents de la fonction publique 4
 
-###### Figure 4.6-10 : Changement d’employeur des agents de la FPT en 2017 selon l’employeur de départ et de destination
-
 <!-- tableau id=p291-t219 pages=291 -->
-Figure 4.6-10 : Changement d’employeur des agents de la FPT en 2017 selon l’employeur de départ et de destination
+- **Titre** : Figure 4.6-10 : Changement d’employeur des agents de la FPT en 2017 selon l’employeur de départ et de destination
 
 | Catégorie d’employeur de départ (en 2016) | Présents en 2016 et 2017 | Effectif des agents ayant changé d’employeur en 2017 | Taux de changement d’employeur (en %) | Communes | Établissements communaux | Catégorie intercommunaux Établissements | Départements | d’employeur départementaux Établissements | de Régions | destination Autres EPA locaux | (en %) Un employeur de la FPE | Un employeur de la FPH | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13212,18 +12546,16 @@ Figure 4.6-10 : Changement d’employeur des agents de la FPT en 2017 selon l’
 | Régions | 84 082 | 1 357 | 1,6 | 20,3 | 1,5 | 11,9 | 19,9 | 3,5 | 5,3 | 0,7 | 30,9 | 6,0 | 100,0 |
 | Autres EPA locaux | 8676 | 521 | 6,0 | 29,2 | 1,0 | 17,7 | 3,8 | 1,3 | 1,5 | 5,2 | 37,8 | 2,5 | 100,0 |
 | Total | 1 964 594 | 158 866 | 8,1 | 23,1 | 3,5 | 58,3 | 3,0 | 1,5 | 1,0 | 0,3 | 6,1 | 3,3 | 100,0 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents présents dans un emploi principal en 2016 dans la FPT et toujours présents dans la fonction publique en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
 <!-- /tableau -->
-
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents présents dans un emploi principal en 2016 dans la FPT et toujours présents dans la fonction publique en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
 
 (*) L’augmentation du taux de changement d’employeur dans les établissements intercommunaux s’explique par la fusion d’établissements intercommunaux. Hors restructuration, le taux de changement d’employeur dans les établisssements intercommunaux s’élève à 4,4 %.
 
 Lecture : Parmi les agents des communes en 2016 et toujours présents dans la fonction publique en France en 2017, 4,8 % ont changé d’employeur en 2017. Parmi eux, 45,1 % sont partis vers une autre commune, 10,5 % vers un employeur de la FPE.
 
 <!-- p. 292 -->
-<!-- pied-page: 428 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13231,10 +12563,8 @@ Lecture : Parmi les agents des communes en 2016 et toujours présents dans la fo
 
 ###### 4.6 Mobilité des agents de la fonction publique
 
-###### Figure 4.6-11 : Changement d’employeur des agents de la FPH en 2017 selon l’employeur de départ et de destination
-
 <!-- tableau id=p292-t219 pages=292 -->
-Figure 4.6-11 : Changement d’employeur des agents de la FPH en 2017 selon l’employeur de départ et de destination
+- **Titre** : Figure 4.6-11 : Changement d’employeur des agents de la FPH en 2017 selon l’employeur de départ et de destination
 
 | Catégorie d’employeur de départ (en 2016) | Présents en 2016 et 2017 | Effectif des agents ayant changé d’employeur en 2017 | Taux de changement d’employeur (en %) | Hôpitaux | Catégorie d’hébergement pour Établissements personnes âgées | d’employeur établissements médico-sociaux Autres | de destination Un employeur de la FPE | (en %) Un employeur de la FPT | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13242,25 +12572,20 @@ Figure 4.6-11 : Changement d’employeur des agents de la FPH en 2017 selon l’
 | Établissements d’hébergement pour personnes âgées | 106 367 | 6 956 | 6,5 | 41,5 | 38,1 | 2,8 | 2,8 | 14,8 | 100,0 |
 | Autres établissements médico-sociaux | 40 960 | 1 846 | 4,5 | 19,5 | 5,6 | 45,4 | 10,4 | 19,1 | 100,0 |
 | Total | 1 175 049 | 63 058 | 5,4 | 73,6 | 8,9 | 2,2 | 7,0 | 8,3 | 100,0 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents présents dans un emploi principal en 2016 dans la FPH et toujours présents dans la fonction publique en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
+- **Lecture** : Parmi les agents des hôpitaux en 2016 et toujours présents dans la fonction publique en France en 2017, 5,3 % ont changé d’employeur en 2017. Parmi eux, 79,5 % sont partis vers un autre employeur hospitalier, 7,1 % vers un employeur de la FPT.
 <!-- /tableau -->
 
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents présents dans un emploi principal en 2016 dans la FPH et toujours présents dans la fonction publique en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
-
-Lecture : Parmi les agents des hôpitaux en 2016 et toujours présents dans la fonction publique en France en 2017, 5,3 % ont changé d’employeur en 2017. Parmi eux, 79,5 % sont partis vers un autre employeur hospitalier, 7,1 % vers un employeur de la FPT.
-
 <!-- p. 293 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 429 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.6 Mobilité des agents de la fonction publique 4
 
-###### Figure 4.6-12 : Taux de changement d’employeur en 2017 en fonction des caractéristiques des agents (*)
-
 <!-- tableau id=p293-t219 pages=293 -->
-Figure 4.6-12 : Taux de changement d’employeur en 2017 en fonction des caractéristiques des agents (*)
+- **Titre** : Figure 4.6-12 : Taux de changement d’employeur en 2017 en fonction des caractéristiques des agents (*)
 
 |  | Présents en 2016 et 2017 | Versant de départ (en %) › FPE | Versant de départ (en %) › FPT | Versant de départ (en %) › FPH | Versant de départ (en %) › Ensemble FP |
 | --- | --- | --- | --- | --- | --- |
@@ -13286,18 +12611,15 @@ Figure 4.6-12 : Taux de changement d’employeur en 2017 en fonction des caract�
 | › C | 2 525 089 | 6,4 | 7,5 | 3,8 | 6,5 |
 | › Indéterminée | 48 665 | 12,8 | 12,1 | 2,0 | 12,6 |
 | Total | 5 319 195 | 3,5 | 8,1 | 5,4 | 5,6 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents de la fonction publique présents dans un emploi principal en France en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
+- **Lecture** : 3,1 % des hommes agents civils présents dans la FPE en 2016 et toujours présents dans la fonction publique en 2017 ont changé d’employeur en 2017.
 <!-- /tableau -->
-
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents de la fonction publique présents dans un emploi principal en France en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
-
-Lecture : 3,1 % des hommes agents civils présents dans la FPE en 2016 et toujours présents dans la fonction publique en 2017 ont changé d’employeur en 2017.
 
 (*) Le tableau distinguant hommes et femmes est mis à disposition sur le site Internet.
 
 <!-- p. 294 -->
-<!-- pied-page: 430 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13305,10 +12627,8 @@ Lecture : 3,1 % des hommes agents civils présents dans la FPE en 2016 et toujou
 
 ###### 4.6 Mobilité des agents de la fonction publique
 
-###### Figure 4.6-13 : Changement de zone d’emploi en 2017 des agents de la fonction publique
-
 <!-- tableau id=p294-t207 pages=294 -->
-Figure 4.6-13 : Changement de zone d’emploi en 2017 des agents de la fonction publique
+- **Titre** : Figure 4.6-13 : Changement de zone d’emploi en 2017 des agents de la fonction publique
 
 | Versant e départ n 2016) › PE | Catégorie d’employeur de départ en 2016 › Affaires étrangères et Développement international Agriculture, Agroalimentaire et Forêt Ministères économiques et financiers Culture et Communication Défense Écologie, Développement durable, Énergie et Logement Éducation nationale, Enseignement supérieur et Recherche Intérieur et Outre-mer Justice Services du Premier ministre Ministères sociaux | Effectif des Taux de Présents agents ayant changement en 2016 changé de de zone et 2017 zone d’emploi d’emploi en 2017 (en %) › 3 261 45 179 152 879 25 528 68 990 72 791 1 425 720 188 724 84 387 12 057 100 036 | Effectif des Taux de Présents agents ayant changement en 2016 changé de de zone et 2017 zone d’emploi d’emploi en 2017 (en %) › 110 2 527 13 604 782 2 201 4 011 94 684 17 313 11 679 610 4 727 | Effectif des Taux de Présents agents ayant changement en 2016 changé de de zone et 2017 zone d’emploi d’emploi en 2017 (en %) › 3,4 5,6 8,9 3,1 3,2 5,5 6,6 9,2 13,8 5,1 4,7 | N’ayant pas changé de versant › Taux de changement de Effectif zone d’emploi (en %) › 3 250 44 801 152 580 25 129 68 236 71 763 1 417 088 187 962 83 913 11 943 98 743 | N’ayant pas changé de versant › Taux de changement de Effectif zone d’emploi (en %) › 3,3 5,2 8,8 2,5 3,0 5,2 6,4 9,0 13,6 4,6 4,0 | Ayant changé de versant › Taux de changement de Effectif zone d’emploi (en %) › 11 36,4 378 49,5 299 41,5 399 38,8 754 17,0 1 028 24,8 8 632 40,1 762 46,7 474 56,1 114 52,6 1 293 62,7 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13318,25 +12638,20 @@ Figure 4.6-13 : Changement de zone d’emploi en 2017 des agents de la fonction 
 | › PH | Hôpitaux Établissements d’hébergement pour personnes âgées Autres établissements médico-sociaux | 1 027 722 106 367 40 960 | 33 784 2 820 845 | 3,3 2,7 2,1 | 1 019 849 105 139 40 416 | 3,0 2,2 1,4 | 7 873 43,3 1 228 43,6 544 49,8 |
 | › | Total | 1 175 049 | 37 449 | 3,2 | 1 165 404 | 2,9 | 9 645 43,7 |
 | tal |  | 5 319 195 | 225 480 | 4,2 | 5 280 308 | 3,9 | 38 887 43,6 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents des trois versants de la fonction publique présents dans un emploi principal final en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaire.
+- **Lecture** : Parmi les agents présents en France au ministère de la Justice (y compris EPA sous tutelle) en 2016 et toujours présents dans la FPE en 2017, 13,8 % ont changé de zone d’emploi en 2017.
 <!-- /tableau -->
 
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents des trois versants de la fonction publique présents dans un emploi principal final en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaire.
-
-Lecture : Parmi les agents présents en France au ministère de la Justice (y compris EPA sous tutelle) en 2016 et toujours présents dans la FPE en 2017, 13,8 % ont changé de zone d’emploi en 2017.
-
 <!-- p. 295 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 431 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.6 Mobilité des agents de la fonction publique 4
 
-###### Figure 4.6-14 : Taux de changement de zone d’emploi en 2017 en fonction des caractéristiques des agents (*)
-
 <!-- tableau id=p295-t219 pages=295 -->
-Figure 4.6-14 : Taux de changement de zone d’emploi en 2017 en fonction des caractéristiques des agents (*)
+- **Titre** : Figure 4.6-14 : Taux de changement de zone d’emploi en 2017 en fonction des caractéristiques des agents (*)
 
 |  | Présents en 2016 et 2017 | Versant de départ (en %) › FPE | Versant de départ (en %) › FPT | Versant de départ (en %) › FPH | Versant de départ (en %) › 3 FP |
 | --- | --- | --- | --- | --- | --- |
@@ -13362,18 +12677,15 @@ Figure 4.6-14 : Taux de changement de zone d’emploi en 2017 en fonction des ca
 | › C | 2 525 089 | 6,5 | 1,5 | 1,6 | 2,4 |
 | › Indéterminée | 48 665 | 8,3 | 3,8 | 0,0 | 7,1 |
 | Total | 5 319 195 | 7,0 | 1,8 | 3,2 | 4,2 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents de la fonction publique présents dans un emploi principal en France en 2015 et en 2016, y compris bénéficiaires de contrats aidés et hors militaires.
+- **Lecture** : 7,3 % des hommes agents civils présents en France dans la FPE en 2016 et toujours présents dans la fonction publique en 2017 ont changé de zone d’emploi en 2017.
 <!-- /tableau -->
-
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents de la fonction publique présents dans un emploi principal en France en 2015 et en 2016, y compris bénéficiaires de contrats aidés et hors militaires.
-
-Lecture : 7,3 % des hommes agents civils présents en France dans la FPE en 2016 et toujours présents dans la fonction publique en 2017 ont changé de zone d’emploi en 2017.
 
 (*) Le tableau distinguant hommes et femmes est mis à disposition sur le site Internet.
 
 <!-- p. 296 -->
-<!-- pied-page: 432 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13381,10 +12693,8 @@ Lecture : 7,3 % des hommes agents civils présents en France dans la FPE en 2016
 
 ###### 4.6 Mobilité des agents de la fonction publique
 
-###### Figure 4.6-15 : Changement de statut ou de situation d’emploi en 2017 des agents de la fonction publique
-
 <!-- tableau id=p296-t220 pages=296 -->
-Figure 4.6-15 : Changement de statut ou de situation d’emploi en 2017 des agents de la fonction publique
+- **Titre** : Figure 4.6-15 : Changement de statut ou de situation d’emploi en 2017 des agents de la fonction publique
 
 | Versant de départ (en 2016) | Statut ou situation d’emploi de départ (en 2016) | Présents en 2016 et 2017 | Changement de statut ou de situation d’emploi › Effectif des agents ayant changé de statut en 2016 Répartition (en %) Taux (en %) | Statut ou situation d’emploi de destination (en %) › Fonctionnaires Contractuels Autres catégories et statuts Béné ficiaires de contrats aidés |
 | --- | --- | --- | --- | --- |
@@ -13405,25 +12715,20 @@ Figure 4.6-15 : Changement de statut ou de situation d’emploi en 2017 des agen
 | › | Total | 5 319 195 | 169 304 100,0 3,2 | 57,2 33,3 3,3 6,1 |
 | › | … dont ayant changé de versant | 38 887 | 15 335 39,4 | 22,6 52,0 15,0 10,3 |
 | › | … dont n’ayant pas changé de versant | 5 280 308 | 153 969 2,9 | 60,6 31,4 2,2 5,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents de la fonction publique présents dans un emploi principal en France en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
+- **Lecture** : Sur les 991 252 contractuels présents dans la fonction publique en 2016 et en 2017, 10,3 % ont changé de statut en 2017 : parmi eux 85,7 % sont devenus des fonctionnaires. Parmi les 14 144 agents présents dans la FPE en 2016 et dans un autre versant en 2017, 6 681 ont changé de statut ou de situation d’emploi en 2017 (47,2 %) et 53,6 % de ces changements sont effectués à destination de la catégorie des contractuels.
 <!-- /tableau -->
 
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents de la fonction publique présents dans un emploi principal en France en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
-
-Lecture : Sur les 991 252 contractuels présents dans la fonction publique en 2016 et en 2017, 10,3 % ont changé de statut en 2017 : parmi eux 85,7 % sont devenus des fonctionnaires. Parmi les 14 144 agents présents dans la FPE en 2016 et dans un autre versant en 2017, 6 681 ont changé de statut ou de situation d’emploi en 2017 (47,2 %) et 53,6 % de ces changements sont effectués à destination de la catégorie des contractuels.
-
 <!-- p. 297 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 433 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.6 Mobilité des agents de la fonction publique 4
 
-###### Figure 4.6-16 : Taux de changement de statut ou de situation d’emploi en 2017 en fonction des caractéristiques des agents (*)
-
 <!-- tableau id=p297-t219 pages=297 -->
-Figure 4.6-16 : Taux de changement de statut ou de situation d’emploi en 2017 en fonction des caractéristiques des agents (*)
+- **Titre** : Figure 4.6-16 : Taux de changement de statut ou de situation d’emploi en 2017 en fonction des caractéristiques des agents (*)
 
 |  | Présents en 2016 et 2017 | Versant de départ (en %) › FPE | Versant de départ (en %) › FPT | Versant de départ (en %) › FPH | Versant de départ (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -13449,18 +12754,15 @@ Figure 4.6-16 : Taux de changement de statut ou de situation d’emploi en 2017 
 | › C | 2 525 089 | 6,0 | 4,2 | 4,5 | 4,5 |
 | › Indéterminée | 3348 665 | 5,2 | 7,0 | 9,8 | 5,7 |
 | Total | 5 319 195 | 2,4 | 3,8 | 3,7 | 3,2 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents de la fonction publique présents dans un emploi principal en France en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
+- **Lecture** : 2,0 % des hommes agents civils présents en France dans la FPE en 2016 et toujours présents dans la fonction publique en 2017 ont changé de statut ou de situation d’emploi en 2017.
 <!-- /tableau -->
-
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents de la fonction publique présents dans un emploi principal en France en 2016 et en 2017, y compris bénéficiaires de contrats aidés et hors militaires.
-
-Lecture : 2,0 % des hommes agents civils présents en France dans la FPE en 2016 et toujours présents dans la fonction publique en 2017 ont changé de statut ou de situation d’emploi en 2017.
 
 (*) Le tableau distinguant hommes et femmes est mis à disposition sur le site Internet.
 
 <!-- p. 298 -->
-<!-- pied-page: 434 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13563,16 +12865,13 @@ Les agents dont les catégories hiérarchiques sont indéterminées ne sont pas 
 La so urce utilisée est la même que pour la fiche  4.6 : Mobilité des agents de la fonction publique.
 
 <!-- p. 299 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 435 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.7 Mobilité catégorielle 4
 
-###### Figure 4.7-1 : Changement de catégorie hiérarchique des agents fonctionnaires civils en 2017 selon les catégories de départ et de destination
-
 <!-- tableau id=p299-t220 pages=299 -->
-Figure 4.7-1 : Changement de catégorie hiérarchique des agents fonctionnaires civils en 2017 selon les catégories de départ et de destination
+- **Titre** : Figure 4.7-1 : Changement de catégorie hiérarchique des agents fonctionnaires civils en 2017 selon les catégories de départ et de destination
 
 | atégorie hiérarchique de départ (en 2016) | Effectifs des agents présents en 2016 et en 2017 dans la fonction publique › Total | Effectifs des agents présents en 2016 et en 2017 dans la fonction publique › Effectif des agents ayant changé de catégorie hiérarchique en 2016 | Effectifs des agents présents en 2016 et en 2017 dans la fonction publique › Taux de changement de catégorie hiérarchique (en %) | Catégorie hiérarchique de destination (en %) › A+ | Catégorie hiérarchique de destination (en %) › A | Catégorie hiérarchique de destination (en %) › B |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13580,16 +12879,13 @@ Figure 4.7-1 : Changement de catégorie hiérarchique des agents fonctionnaires 
 | B | 686 253 | 17 270 | 2,5 | 0,4 | 99,6 |  |
 | C | 1 734 264 | 19 885 | 1,1 | 0,6 | 14,4 | 85,1 |
 | Total | 3 663 792 | 41 062 | 1,1 | 10,0 | 48,8 | 41,2 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Agents fonctionnaires civils de l’ensemble de la fonction publique présents dans un emploi principal final en 2016 et en 2017. Les agents dont les catégories hiérarchiques sont indéterminées et les agents de catégorie A+ en 2016 ne sont pas inclus.
+- **Lecture** : Parmi les 1 734 264 agents fonctionnaires civils de catégorie C en 2016, 19 885 ont changé de catégorie hiérarchique (1,1 %) : 85,1 % d’entre eux sont devenus des agents de catégorie B, 14,4 % des agents de catégorie A et 0,6 % des agents de catégories A+.
 <!-- /tableau -->
 
-Sources : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : Agents fonctionnaires civils de l’ensemble de la fonction publique présents dans un emploi principal final en 2016 et en 2017. Les agents dont les catégories hiérarchiques sont indéterminées et les agents de catégorie A+ en 2016 ne sont pas inclus.
-
-Lecture : Parmi les 1 734 264 agents fonctionnaires civils de catégorie C en 2016, 19 885 ont changé de catégorie hiérarchique (1,1 %) : 85,1 % d’entre eux sont devenus des agents de catégorie B, 14,4 % des agents de catégorie A et 0,6 % des agents de catégories A+.
-
 <!-- p. 300 -->
-<!-- pied-page: 436 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13598,7 +12894,7 @@ Lecture : Parmi les 1 734 264 agents fonctionnaires civils de catégorie C en 
 ###### 4.7 Mobilité catégorielle
 
 <!-- tableau id=p300-t230 pages=300 -->
-Figure 4.7-2 : Taux de changement de catégorie hiérarchique en fonction des changements de versant de la fonction publique et de zone d’emploi en 2017 (en %)
+- **Titre** : Figure 4.7-2 : Taux de changement de catégorie hiérarchique en fonction des changements de versant de la fonction publique et de zone d’emploi en 2017 (en %)
 
 | exe Femmes Hommes | Total › Taux de changement de catégorie hiérarchique (en %) › 1,1 1,1 | N’ayant pas changé de versant de la fonction publique (1) › Total › Taux de changement de catégorie hiérarchique (en %) › 1,1 1,1 | N’ayant pas changé de versant de la fonction publique (1) › Ayant changé de zone d’emploi › Taux de changement de catégorie hiérarchique (en %) › 4,0 4,1 | N’ayant pas changé de versant de la fonction publique (1) › N’ayant pas changé de zone d’emploi › Taux de changement de catégorie hiérarchique (en %) › 1,0 1,0 | Ayant changé de versant de la fonction publique (2) › Total › Taux de changement de catégorie hiérarchique (en %) › 12,0 14,2 | Ayant changé de versant de la fonction publique (2) › Ayant changé de zone d’emploi › Taux de changement de catégorie hiérarchique (en %) › 15,7 18,7 | Ayant changé de versant de la fonction publique (2) › N’ayant pas changé de zone d’emploi › Taux de changement de catégorie hiérarchique (en %) › 8,5 8,6 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13610,12 +12906,12 @@ Figure 4.7-2 : Taux de changement de catégorie hiérarchique en fonction des ch
 | 60 ans et plus | 1,0 | 1,0 | 2,9 | 1,0 | 10,6 | 26,7 | 5,9 |
 | atégorie hiérarchique de départ n 2016) A B C | 0,3 2,5 1,1 | 0,3 2,5 1,1 | 1,4 5,8 10,0 | 0,2 2,4 1,0 | 10,9 18,2 11,0 | 15,7 21,6 14,7 | 4,9 14,8 7,8 |
 | otal | 1,1 | 1,1 | 4,1 | 1,0 | 12,7 | 16,8 | 8,5 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP − Dessi. Champ : Agents fonctionnaires civils de l’ensemble de la fonction publique présents dans un emploi principal final en 2016 et en 2017. Les agents dont les catégories hiérarchiques sont indéterminées et les agents de catégorie A+ en 2016 ne sont pas inclus. (1) Il n’est pas procédé à ce stade à une analyse au sein de chacun des versants mais à une analyse globale sur les 3 657 475 agents fonctionnaires civils n’ayant pas changé de versant de la fonction publique (voir schéma illustratif). (2) Il n’est pas procédé à ce stade à une analyse par versant de départ mais à une analyse globale sur les 6 317 agents fonctionnaires civils ayant changé de versant de la fonction publique (voir schéma illustratif). Lecture : 1,1 % des femmes fonctionnaires civils présentes en 2016 et en 2017 ont changé de catégorie hiérarchique en 2016. Parmi les femmes ayant changé de versant de la fonction publique, 12,0 % ont changé également de catégorie hiérarchique en 2017. Parmi les femmes ayant changé de versant de la fonction publique et de zone d’emploi, 15,7 % ont changé également de catégorie hiérarchique.
 <!-- /tableau -->
 
-Sources : Siasp, Insee. Traitement DGAFP − Dessi. Champ : Agents fonctionnaires civils de l’ensemble de la fonction publique présents dans un emploi principal final en 2016 et en 2017. Les agents dont les catégories hiérarchiques sont indéterminées et les agents de catégorie A+ en 2016 ne sont pas inclus. (1) Il n’est pas procédé à ce stade à une analyse au sein de chacun des versants mais à une analyse globale sur les 3 657 475 agents fonctionnaires civils n’ayant pas changé de versant de la fonction publique (voir schéma illustratif). (2) Il n’est pas procédé à ce stade à une analyse par versant de départ mais à une analyse globale sur les 6 317  agents fonctionnaires civils ayant changé de versant de la fonction publique (voir schéma illustratif). Lecture : 1,1 % des femmes fonctionnaires civils présentes en 2016 et en 2017 ont changé de catégorie hiérarchique en 2016. Parmi les femmes ayant changé de versant de la fonction publique, 12,0 % ont changé également de catégorie hiérarchique en 2017. Parmi les femmes ayant changé de versant de la fonction publique et de zone d’emploi, 15,7 % ont changé également de catégorie hiérarchique.
-
 <!-- tableau id=p300-t615 pages=300 -->
-Figure 4.7-3 : Taux de changement de catégorie hiérarchique en 2017 des agents fonctionnaires civils par versant et par catégorie hiérarchique de départ (en %)
+- **Titre** : Figure 4.7-3 : Taux de changement de catégorie hiérarchique en 2017 des agents fonctionnaires civils par versant et par catégorie hiérarchique de départ (en %)
 
 | Versant de départ (en 2016) | N’ayant pas changé de versant › A | N’ayant pas changé de versant › B | N’ayant pas changé de versant › C | N’ayant pas changé de versant › Total | Ayant changé de versant › A | Ayant changé de versant › B | Ayant changé de versant › C | Ayant changé de versant › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13623,12 +12919,11 @@ Figure 4.7-3 : Taux de changement de catégorie hiérarchique en 2017 des agents
 | PT | 1,1 | 1,7 | 0,8 | 1,0 | 6,9 | 19,2 | 16,9 | 14,5 |
 | PH | 0,0 | 5,1 | 0,9 | 1,6 | 0,9 | 25,3 | 6,3 | 9,4 |
 | otal | 0,3 | 2,5 | 1,1 | 1,1 | 10,9 | 18,2 | 11,0 | 12,7 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP − Dessi. Champ : Agents fonctionnaires civils de l’ensemble de la fonction publique présents dans un emploi principal final en 2016 et en 2017. Les agents dont la catégorie hiérarchique est inconnue et les agents de catégorie A+ en 2016 ne sont pas inclus. Lecture : 1,0 % des agents fonctionnaires civils présents dans la FPE en 2016 et en 2017 ont changé de catégorie hiérarchique en 2017. Parmi les agents fonctionnaires civils de catégorie B présents dans la FPE en 2016 et dans un autre versant en 2017, 5,2 % ont connu un changement de catégorie hiérarchique en 2017.
 <!-- /tableau -->
 
-Sources : Siasp, Insee. Traitement DGAFP − Dessi. Champ : Agents fonctionnaires civils de l’ensemble de la fonction publique présents dans un emploi principal final en 2016 et en 2017. Les agents dont la catégorie hiérarchique est inconnue et les agents de catégorie A+ en 2016 ne sont pas inclus. Lecture : 1,0 % des agents fonctionnaires civils présents dans la FPE en 2016 et en 2017 ont changé de catégorie hiérarchique en 2017. Parmi les agents fonctionnaires civils de catégorie B présents dans la FPE en 2016 et dans un autre versant en 2017, 5,2 % ont connu un changement de catégorie hiérarchique en 2017.
-
 <!-- p. 301 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 437 -->
 
 ###### Thème – Parcours professionnels
 
@@ -13665,7 +12960,6 @@ Les agents affectés dans la situation dite de position normale d’activité (P
 Chaque corps est géré et recense ses agents titulaires qu’ils soient en emploi public ou non selon les différentes positions statutaires.
 
 <!-- p. 302 -->
-<!-- pied-page: 438 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13685,10 +12979,8 @@ Les positions statutaires sont évaluées dans la fonction publique de l’État
 
 La disponibilité est la position de l’agent placé hors de son administration ou service d’origine. Le fonctionnaire cesse de bénéficier, dans cette position, de ses droits à l’avancement et à la retraite. Il existe plusieurs motifs de disponibilité ; les deux principaux sont la disponibilité de droit et celle pour convenance personnelle. La disponibilité de droit est fondée sur certaines circonstances d’ordre
 
-###### Figure 4.8-1 : Position statutaire des fonctionnaires civils au 31 décembre
-
 <!-- tableau id=p302-t398 pages=302 -->
-Figure 4.8-1 : Position statutaire des fonctionnaires civils au 31 décembre
+- **Titre** : Figure 4.8-1 : Position statutaire des fonctionnaires civils au 31 décembre
 
 |  | Répartition des fonctionnaires civils ministériels selon leur position statutaire (en %) › 2015 (*) | Répartition des fonctionnaires civils ministériels selon leur position statutaire (en %) › 2016 (*) | Répartition des fonctionnaires civils ministériels selon leur position statutaire (en %) › 2017 | Répartition des fonctionnaires civils ministériels en dehors de leur administration d’origine selon leur position statutaire (en %) › 2015 | Répartition des fonctionnaires civils ministériels en dehors de leur administration d’origine selon leur position statutaire (en %) › 2016 | Répartition des fonctionnaires civils ministériels en dehors de leur administration d’origine selon leur position statutaire (en %) › 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13701,11 +12993,10 @@ Figure 4.8-1 : Position statutaire des fonctionnaires civils au 31 décembre
 | › Hors cadres | 0,0 | 0,0 | 0,0 | 0,7 | 0,6 | 0,5 |
 | › Ensemble des agents en dehors de leur administration d’origine | 7,1 | 7,0 | 6,9 | 100,0 | 100,0 | 100,0 |
 | › Nombre d’agents en dehors de leur administration d’origine |  |  |  | 110 397 | 108 667 | 105 906 |
+
+- **Source** : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
+- **Champ** : Fonctionnaires civils gérés par les ministères hors établissements publics.
 <!-- /tableau -->
-
-Sources : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
-
-Champ : Fonctionnaires civils gérés par les ministères hors établissements publics.
 
 (1) En 2017, les chiffres des agents en PNA pour le ministère de la Culture sont estimés.
 
@@ -13714,16 +13005,13 @@ Note : Les données sur le congé parental issues de l’enquête TEMS figurent 
 (*) Chiffres révisés par rapport à la publication précédente.
 
 <!-- p. 303 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 439 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.8 Positions statutaires 4
 
-###### Figure 4.8-2 : Répartition du nombre de fonctionnaires civils en position de mobilité statutaire par ministère d’origine au 31 décembre 2017
-
 <!-- tableau id=p303-t219 pages=303 -->
-Figure 4.8-2 : Répartition du nombre de fonctionnaires civils en position de mobilité statutaire par ministère d’origine au 31 décembre 2017
+- **Titre** : Figure 4.8-2 : Répartition du nombre de fonctionnaires civils en position de mobilité statutaire par ministère d’origine au 31 décembre 2017
 
 |  | Effectif des titulaires civils en mobilité | Effectif total de titulaires civils gérés par le ministère (4) | Part des agents en mobilité (en %) | Évolution 2017/2016 (en point) | Effectif en activité hors de son administration › MAD | Effectif en activité hors de son administration › PNA | Effectif en activité hors de son corps › Détachement | Effectif en activité hors de son corps › Disponibilité | Effectif en activité hors de son corps › Hors cadres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13741,11 +13029,10 @@ Figure 4.8-2 : Répartition du nombre de fonctionnaires civils en position de mo
 | Transition écologique et solidaire | 16 287 | 57 864 | 28,1 | – 0,1 | 255 | 10 366 | 4 310 | 1 292 | 64 |
 | Ensemble | 105 906 | 1 545 362 | 6,9 | – 0,1 | 3 655 | 22 072 | 42 999 | 36 683 | 497 |
 | Répartition des fonctionnaires civils de l’État selon leur position de mobilité (en %) | 100,0 |  |  |  | 3,5 | 20,8 | 40,6 | 34,6 | 0,5 |
+
+- **Source** : Enquête annuelle Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
+- **Champ** : Fonctionnaires civils gérés par les ministères hors établissements publics.
 <!-- /tableau -->
-
-Source : Enquête annuelle Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
-
-Champ : Fonctionnaires civils gérés par les ministères hors établissements publics.
 
 (1) Y compris opérateurs en délégation de gestion : BNF, le Louvre, musée Rodin et le CNSM de Lyon.
 
@@ -13762,7 +13049,6 @@ Champ : Fonctionnaires civils gérés par les ministères hors établissements p
 (7) Hors personnels en PNA en poste dans un établissement public administratif du ministère.
 
 <!-- p. 304 -->
-<!-- pied-page: 440 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13797,14 +13083,13 @@ Champ : Fonctionnaires civils en position de mobilité gérés par les ministèr
 Note : Par rapport à la publication de l’année précédente, cette figure ne rapporte plus les positions de mobilité à un effectif total de titulaires civils.
 
 <!-- p. 305 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 441 -->
 
 ###### Thème – Parcours professionnels
 
 ###### 4.8 Positions statutaires 4
 
 <!-- tableau id=p305-t234 pages=305 -->
-Figure 4.8-4 : Répartition par catégorie hiérarchique des fonctionnaires civils des ministères en poste en dehors de leur administration ou de leur corps d’origine (en %)
+- **Titre** : Figure 4.8-4 : Répartition par catégorie hiérarchique des fonctionnaires civils des ministères en poste en dehors de leur administration ou de leur corps d’origine (en %)
 
 |  |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -13824,16 +13109,13 @@ Figure 4.8-4 : Répartition par catégorie hiérarchique des fonctionnaires civi
 |  | A | 29,4 | 30,2 | 30,8 |
 |  | B | 34,1 | 37,1 | 39,6 |
 |  | C | 11,5 | 12,2 | 11,7 |
+
+- **Source** : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
+- **Champ** : Fonctionnaires civils en position de mobilité gérés par les ministères hors établissements publics.
+- **Lecture** : Au 31 décembre 2017, 22,7 % des fonctionnaires mis à disposition appartenaient à la catégorie A+.
 <!-- /tableau -->
 
-Sources : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi.
-
-Champ : Fonctionnaires civils en position de mobilité gérés par les ministères hors établissements publics.
-
-Lecture : Au 31 décembre 2017, 22,7 % des fonctionnaires mis à disposition appartenaient à la catégorie A+.
-
 <!-- p. 306 -->
-<!-- pied-page: 442 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -13966,7 +13248,6 @@ Champ : Fonctionnaires civils en position de mobilité gérés par les ministèr
 [^53]: 53 %
 
 <!-- p. 307 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 443 -->
 
 ###### Thème – Parcours professionnels
 
@@ -14095,7 +13376,6 @@ Source : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire,
 Champ : Fonctionnaires civils en détachement, disponibilité ou hors cadres gérés par les ministères hors établissements publics.
 
 <!-- p. 308 -->
-<!-- pied-page: 444 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -14182,7 +13462,6 @@ Champ : Fonctionnaires civils en position de mobilité gérés par les ministèr
 Note : Les répartitions par âge des personnels en PNA du ministère des Armées sont indisponibles.
 
 <!-- p. 309 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 445 -->
 
 ###### Thème – Parcours professionnels
 
@@ -14234,7 +13513,6 @@ Champ : Fonctionnaires civils en position de mobilité gérés par les ministèr
 Note : Les répartitions par durée des personnels en PNA du ministère des Armées sont indisponibles.
 
 <!-- p. 310 -->
-<!-- pied-page: 446 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Parcours professionnels
 
@@ -14242,10 +13520,8 @@ Note : Les répartitions par durée des personnels en PNA du ministère des Arm�
 
 ###### 4.8 Positions statutaires
 
-###### Figure 4.8-11 : Effectifs des agents en dehors de leur administration ou de leur corps d’origine (*) dans la fonction publique territoriale par sexe au 31 décembre (1)
-
 <!-- tableau id=p310-t219 pages=310 -->
-Figure 4.8-11 : Effectifs des agents en dehors de leur administration ou de leur corps d’origine (*) dans la fonction publique territoriale par sexe au 31 décembre (1)
+- **Titre** : Figure 4.8-11 : Effectifs des agents en dehors de leur administration ou de leur corps d’origine (*) dans la fonction publique territoriale par sexe au 31 décembre (1)
 
 |  | 2013 › Total | 2013 › % femmes | 2015 › Total | 2015 › % femmes |
 | --- | --- | --- | --- | --- |
@@ -14264,9 +13540,9 @@ Figure 4.8-11 : Effectifs des agents en dehors de leur administration ou de leur
 | Mis à disposition dans une autre structure (article 61) (2) | 14 000 | 62 | 17 640 | 63 |
 | dont mis à disposition dans une organisation syndicale | 450 | 51 | 760 | 54 |
 | Total | 68 730 | 66 | 75 980 | 67 |
-<!-- /tableau -->
 
-Source : DGCL-CNFPT, Synthèse nationale des rapports aux CTP sur l’état des collectivités territoriales.
+- **Source** : DGCL-CNFPT, Synthèse nationale des rapports aux CTP sur l’état des collectivités territoriales.
+<!-- /tableau -->
 
 (*) Aux fins de comparabilité avec la FPE, ne sont présentées ici que les mobilités statutaires « sortantes ».
 
@@ -14279,7 +13555,6 @@ Note : Ces données ne sont que des estimations provenant de l’exploitation de
 (3) Fonctionnaires uniquement.
 
 <!-- p. 311 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 447 -->
 
 ###### Thème – Retraite
 
@@ -14296,7 +13571,6 @@ Note : Ces données ne sont que des estimations provenant de l’exploitation de
 ###### Situation financière et démographique des régimes de retraite 5.4
 
 <!-- p. 313 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 449 -->
 
 ###### Thème – Retraite
 
@@ -14345,7 +13619,6 @@ Une présentation précise des différents régimes de retraite de la fonction p
 Ce dispositif est progressivement mis en application pour les différents employeurs. La réforme se traduit concrètement par l’utilisation dès 2013 d’un système de liquidation des pensions de retraite intégré à partir d’un compte individuel de retraite (CIR) ouvert au nom de chaque fonctionnaire en activité.
 
 <!-- p. 314 -->
-<!-- pied-page: 450 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -14388,7 +13661,6 @@ Outre la contribution employeur à la charge de l’État prévue par l’articl
 Les ressources de l’Ircantec, qui est un régime par points, sont constituées pour l’essentiel des cotisations salariales et patronales.
 
 <!-- p. 315 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 451 -->
 
 ###### Thème – Retraite
 
@@ -14415,7 +13687,6 @@ Ces données de flux concernent, pour le SRE et la CNRACL, les pensions entrées
 L’ensemble des figures présentées dans les fiches thématiques sont reproduites au format Excel sur le site Internet : http://www.fonction-publique.gouv.fr, rubrique Statistiques / Rapport annuel, ainsi que, pour les figures marquées du signe , dans la rubrique Séries longues, pour disposer de résultats avec la plus grande profondeur historique possible.
 
 <!-- p. 316 -->
-<!-- pied-page: 452 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -14423,19 +13694,17 @@ L’ensemble des figures présentées dans les fiches thématiques sont reprodui
 
 ###### 5.1 Flux de retraités dans la fonction publique
 
-###### Les différents emplois classés dans la catégorie active dans les trois versants de la fonction publique
-
 <!-- tableau id=p316-t216 pages=316 -->
-Les différents emplois classés dans la catégorie active dans les trois versants de la fonction publique
+- **Titre** : Les différents emplois classés dans la catégorie active dans les trois versants de la fonction publique
 
 |  |  | Âge d’ouverture des droits (1) | Limite d’âge (1) |
 | --- | --- | --- | --- |
 | Fonction publique de l’État | Personnels actifs de la Police nationale Personnels de surveillance de l’administration pénitentiaire Ingénieurs du contrôle de la navigation aérienne Personnels de la surveillance des douanes Instituteurs (3) Agents d’exploitation des travaux publics de l’État Éducateurs et infirmiers de la protection judiciaire de la jeunesse Personnels paramédicaux des hôpitaux militaires Adjoints techniques des haras nationaux, chefs de districts forestiers et agents techniques forestiers Techniciens supérieurs du développement durable (4) et syndics des gens de mer (certains emplois) | 52 ans si 27 ans de services 52 ans si 27 ans de services 52 ans si 17 ans de services 57 ans 57 ans 57 ans 57 ans 57 ans 57 ans 57 ans | 57 ans(2) 57 ans 59 ans 62 ans 62 ans 62 ans 62 ans 62 ans 62 ans 64 ans |
 | › Fonction publique territoriale | Agents des réseaux souterrains des égouts et agents des services insalubres (corps des identificateurs de l’institut médico-légal de la préfecture de police) Sapeurs-pompiers professionnels Agents de salubrité Agents de Police municipale Agents de surveillance de la préfecture de police Personnels médicaux, infirmiers, paramédicaux et de soins exerçant dans des services de santé Agents d’entretien et agents techniques (certains emplois) | 52 ans si 32 ans de services, dont 12 ans de services dans les réseaux souterrains ou dans le corps, dont 6 consécutifs 57 ans 57 ans 57 ans 57 ans 57 ans 57 ans | 62 ans 62 ans 62 ans 62 ans 62 ans 62 ans 62 ans |
 | ›› Fonction publique hospitalière | Personnels infirmiers et personnels paramédicaux en contact avec les malades n’ayant pas exercé le droit d’option prévu à l’article 37 de la loi 2010-751 du 5 juillet 2010 (5) Autres personnels hospitaliers (aides-soignants, agents de service hospitalier) Assistantes sociales dont l’emploi comporte un contact direct et permanent avec les malades Puéricultrices en fonction dans les services de pédiatrie n’ayant pas exercé le droit d’option prévu à l’article 31 du décret no 2010-1139 du 29 septembre 2010 (renoncement aux droits liés au classement dans la catégorie active) Maîtres ouvriers et ouvriers professionnels (certaines fonctions) Agents d’entretien (certaines fonctions) Agents de service mortuaire et de désinfection | 57 ans 57 ans 57 ans 57 ans 57 ans 57 ans 57 ans | 62 ans 62 ans 62 ans 62 ans 62 ans 62 ans 62 ans |
-<!-- /tableau -->
 
-Source : DGAFP. (1) La loi du 9 novembre 2010 portant réforme des retraites a relevé, en les majorant de deux ans, l’ensemble des bornes d’âge, qu’il s’agisse de l’âge d’ouverture des droits ou des limites d’âge. Elle a également majoré dans les mêmes limites les durées de services effectifs exigées (cf. personnels actifs de la Police nationale et personnels de surveillance de l’administration pénitentiaire). Cette réforme s’appliquera toutefois de manière progressive, les bornes d’âge augmentant, selon l’année de naissance des assurés, au rythme de quatre mois par an. Les premières générations concernées seront celles :
+- **Source** : DGAFP. (1) La loi du 9 novembre 2010 portant réforme des retraites a relevé, en les majorant de deux ans, l’ensemble des bornes d’âge, qu’il s’agisse de l’âge d’ouverture des droits ou des limites d’âge. Elle a également majoré dans les mêmes limites les durées de services effectifs exigées (cf. personnels actifs de la Police nationale et personnels de surveillance de l’administration pénitentiaire). Cette réforme s’appliquera toutefois de manière progressive, les bornes d’âge augmentant, selon l’année de naissance des assurés, au rythme de quatre mois par an. Les premières générations concernées seront celles :
+<!-- /tableau -->
 
 - des personnels nés après le 1er juillet 1961, lorsque l’âge d’ouverture des droits à pension était, avant la réforme, fixé à 50 ans et la limite d’âge à 55 ans ;
 
@@ -14446,7 +13715,6 @@ Source : DGAFP. (1) La loi du 9 novembre 2010 portant réforme des retraites a 
 - soit en faveur de leur intégration dans les corps ou cadres d’emplois appartenant à la catégorie A, l’âge d’ouverture des droits à pension de ces personnels, ainsi que leur limite d’âge demeurant, toutefois, fixés respectivement à 60 et 65 ans.
 
 <!-- p. 317 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 453 -->
 
 ###### Thème – Retraite
 
@@ -14533,7 +13801,6 @@ hors FP
 Source : DGAFP – Dessi. Note de lecture : un agent contractuel de la fonction publique hospitalière cotise au régime général (régime de base) et à l’Ircantec (régime complémentaire). NB : les individus ayant cumulé différentes situations professionnelles au cours de leur carrière dépendront, au moment de la retraite et selon certaines règles, de plusieurs régimes différents. Un retraité percevant des pensions de plusieurs régimes est dit polypensionné. (1) Une durée de service de 2 ans minimum est requise (hors départs pour invalidité). Pour une durée inférieure, les agents sans droits à pension sont rétroactivement transférés au régime général et à l’Ircantec (mais restent affiliés au RAFP, lorsqu’ils ont cotisé à ce régime, ce qui n’est pas le cas des ouvriers d’État). (2) Y compris les élèves fonctionnaires, les fonctionnaires stagiaires et, côté État, les praticiens hospitalo-universitaires fonctionnaires dans la FPE. (3) Régime des pensions civiles et militaires de retraite, géré par le Service des retraites de l’État (sur le budget du ministère de l’Intérieur). (4) Caisse nationale de retraites des agents des collectivités locales, gérée par la Caisse des dépôts et consignations. (5) Fonds spécial des pensions des ouvriers des établissements industriels de l’État, géré par la CDC. (6) Institution de retraite complémentaire des agents contractuels de l’État et des collectivités publiques, gérée par la CDC. (7) Retraite additionnelle de la fonction publique, gérée dans le cadre de l’ERAFP (gestion administrative : CDC). (8) Le Régime temporaire de retraite de l’enseignement privé a pour équivalent l’allocation temporaire de cessation d’activité (ATCA) dans l’enseignement privé agricole. Il est alimenté par une contribution de l’État. (9) Les praticiens hospitalo-universitaires fonctionnaires de la FPE comprennent principalement les professeurs des universités praticiens hospitaliers et les maîtres de conférence praticiens hospitaliers. (10) Concernant les élus parlementaires, les députés cotisent à la caisse des pensions des députés, les sénateurs à la caisse des retraites des anciens sénateurs. (11) Gérée par l’ENIM (Établissement national des invalides de la Marine). (12) Pour les députés, prise en compte du détachement dans la constitution du droit (15 ans) à pension de l’État et dans la durée d’assurance, et seulement jusqu’en 2012, dans la liquidation de la pension du code des PCMR. (13) L’adhésion d’une entreprise à une institution de retraite complémentaire entraîne l’affiliation de tous ses salariés affiliés au régime général de la sécurité sociale ou au régime des assurances sociales agricoles, excepté pour les agents contractuels de droit public (affiliés à l’Ircantec). (14) Les députés européens bénéficient d’une pension d’ancienneté à compter de 63 ans accomplis et pouvaient, jusqu’à la législature de 2009, acquérir des droits au fonds de pension volontaire du Parlement (décision du Parlement européen du 28 septembre 2005).
 
 <!-- p. 318 -->
-<!-- pied-page: 454 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -14541,10 +13808,8 @@ Source : DGAFP – Dessi. Note de lecture : un agent contractuel de la fonction 
 
 ###### 5.1 Flux de retraités dans la fonction publique
 
-###### Figure 5.1-1 : Effectifs et principales caractéristiques des pensions de droit direct au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
-
 <!-- tableau id=p318-t222 pages=318 -->
-Figure 5.1-1 : Effectifs et principales caractéristiques des pensions de droit direct au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
+- **Titre** : Figure 5.1-1 : Effectifs et principales caractéristiques des pensions de droit direct au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
 
 |  | Pensions civiles hors La Poste et Orange | SRE (fonction publique de l’État) Pensions militaires (1) | Pensions civiles et militaires de l’État | FSPOEIE (ouvriers d’État) | Fonction publique territoriale | CNRACL (fonction publique territoriale et hospitalière) Fonction publique hospitalière | Fonction publique territoriale et hospitalière |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14560,11 +13825,10 @@ Figure 5.1-1 : Effectifs et principales caractéristiques des pensions de droit 
 | › Durée de services acquis (en trimestres) | 138,1 | 96,6 |  | 124,6 | 108,7 | 126,7 | 115,5 |
 | › Durée de bonifications acquises (en trimestres) | 7,4 | 33,7 |  | 7,7 | 4,3 | 5,7 | 4,8 |
 | › Durée d’assurance tous régimes (en trimestres) | 170,5 | 131,4 |  | 170,8 | 171,1 | 173,0 | 171,0 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs des pensions militaires entrées en paiement sont hors soldes de réserve.
 
@@ -14589,16 +13853,13 @@ NB : Il n’existe pas de notion de catégorie active pour les militaires, ni de
 n.d. = non disponible.
 
 <!-- p. 319 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 455 -->
 
 ###### Thème – Retraite
 
 ###### 5.1 Flux de retraités dans la fonction publique 5
 
-###### Figure 5.1-1 (suite) : Effectifs et principales caractéristiques des pensions de droit direct au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
-
 <!-- tableau id=p319-t219 pages=319 -->
-Figure 5.1-1 (suite) : Effectifs et principales caractéristiques des pensions de droit direct au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
+- **Titre** : Figure 5.1-1 (suite) : Effectifs et principales caractéristiques des pensions de droit direct au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
 
 |  | SRE (fonction publique de l’État) › Pensions civiles hors La Poste et Orange | SRE (fonction publique de l’État) › Pensions militaires (1) | SRE (fonction publique de l’État) › Pensions civiles et militaires de l’État | FSPOEIE (ouvriers d’État) | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique territoriale | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique hospitalière | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique territoriale et hospitalière |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14621,11 +13882,10 @@ Figure 5.1-1 (suite) : Effectifs et principales caractéristiques des pensions d
 | › Part des pensions bénéficiant de cette majoration (en %) | 21,6 | 11,2 |  | 22,8 | 26,4 | 20,2 | 24,1 |
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |
 | › Avantage principal et accessoire (en euros) (8) | 2 223 | 1 544 | - | 1956 (13) | 1 272 | 1 549 | 1 376 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs des pensions militaires entrées en paiement sont hors soldes de réserve.
 
@@ -14986,7 +14246,6 @@ Sources : DGFiP – SRE, CNRACL et FSPOEIE. Champ : Pour la FPE : pensions civil
 Faits et chiffres • édition 2019 - 461
 
 <!-- p. 326 -->
-<!-- pied-page: 462 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -14994,20 +14253,17 @@ Faits et chiffres • édition 2019 - 461
 
 ###### 5.1 Flux de retraités dans la fonction publique
 
-###### Figure 5.1-5 : Effectifs et principales caractéristiques des pensions de droit dérivé au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
-
 <!-- tableau id=p326-t221 pages=326 -->
-Figure 5.1-5 : Effectifs et principales caractéristiques des pensions de droit dérivé au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
+- **Titre** : Figure 5.1-5 : Effectifs et principales caractéristiques des pensions de droit dérivé au SRE, à la CNRACL et au FSPOEIE, entrées en paiement en 2018
 
 | Effectifs de pensions pour l'ensemble des départs de droit dérivé (1) Hommes Femmes Orphelins (3) | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | SRE (fonction publique de l'État) Pensions civiles Pensions hors La Poste militaires et Orange Décès Décès Décès Décès en en en en activité retraite activité retraite 1 469 15 841 202 7 179 482 4 135 4 66 682 11 603 126 7 036 305 103 72 77 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 | CNRACL (fonction publique territoriale et hospitalière) FSPOEIE (ouvriers d'État) Fonction Fonction publique publique territoriale hospitalière Décès Décès Décès Décès Décès Décès en en en en en en activité retraite activité retraite activité retraite 47 1 403 1 300 6 065 481 3 424 2 76 450 1 359 299 1 677 45 1 327 827 4 680 176 1 730 0 9 23 26 6 17 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Âge moyen des bénéficiaires Âge moyen de première mise en paiement (2) | 54,5 | 77,4 | 44,6 75,3 | 56,1 | 77,9 | 55,5 73,8 | 54,5 74,2 |
 | Pension mensuelle moyenne Avantage principal (en euros) (2) Avantage principal et accessoire (en euros) (2) | 791 821 | 1 024 1 067 | 793 802 809 842 | 868 901 | 890 927 | 518 614 542 647 | 542 661 573 695 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs des pensions militaires entrées en paiement sont hors soldes de réserve.
 
@@ -15016,16 +14272,13 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 (3) SRE : pensions principales d’orphelins uniquement. CNRACL et FSPOEIE : pensions principales d’orphelins majeurs infirmes uniquement.
 
 <!-- p. 327 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 463 -->
 
 ###### Thème – Retraite
 
 ###### 5.1 Flux de retraités dans la fonction publique 5
 
-###### Figure 5.1-6 : Effectifs de pensions de droit direct et droit dérivé au SRE, à la CNRACL et au FSPOEIE, entrées en paiement
-
 <!-- tableau id=p327-t219 pages=327 -->
-Figure 5.1-6 : Effectifs de pensions de droit direct et droit dérivé au SRE, à la CNRACL et au FSPOEIE, entrées en paiement
+- **Titre** : Figure 5.1-6 : Effectifs de pensions de droit direct et droit dérivé au SRE, à la CNRACL et au FSPOEIE, entrées en paiement
 
 |  |  | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle moyenne 2018/2008 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -15044,11 +14297,10 @@ Figure 5.1-6 : Effectifs de pensions de droit direct et droit dérivé au SRE, �
 |  | Fonction publique hospitalière | 29 239 | 29 964 | 2,5 | -0,9 |
 | › | Effectifs de pensions de droit direct | 25 470 | 26 059 | 2,3 | -1,4 |
 | › | Effectifs de pensions de droit dérivé (3) | 3 769 | 3 905 | 3,6 | 2,4 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs des pensions militaires entrées en paiement sont hors soldes de réserve.
 
@@ -15057,7 +14309,6 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 (3) Seules les pensions principales d’orphelins majeurs infirmes sont incluses au FSPOEIE et à la CNRACL.
 
 <!-- p. 328 -->
-<!-- pied-page: 464 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -15104,7 +14355,7 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors pensions 
 (2) Pensionnés en titre définitif et en état d’avances.
 
 <!-- tableau id=p328-t522 pages=328 -->
-Figure 5.1-8 : Proportion des pensions de droit direct portées au minimum garanti au SRE, à la CNRACL et au FSPOEIE, entrées en paiement (en %)
+- **Titre** : Figure 5.1-8 : Proportion des pensions de droit direct portées au minimum garanti au SRE, à la CNRACL et au FSPOEIE, entrées en paiement (en %)
 
 |  | 2017 | 2018 (2) | Évolution 2018/2017 (en point de %) | Évolution annuelle moyenne 2018/2008 (en points de %) |
 | --- | --- | --- | --- | --- |
@@ -15113,11 +14364,10 @@ Figure 5.1-8 : Proportion des pensions de droit direct portées au minimum garan
 | POEIE / Pensions de droit direct des ouvriers d’État (2) | 0,6 | 0,9 | 0,3 | -5,5 |
 | RACL / Pensions de droit direct de la FPT | 27,9 | 28,2 | 0,3 | -18,7 |
 | RACL / Pensions de droit direct de la FPH | 16,4 | 16,7 | 0,3 | -9,6 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs des pensions militaires entrées en paiement sont hors soldes de réserve.
 
@@ -15126,16 +14376,13 @@ NB : Il n’existe pas de notion de catégorie active pour les militaires, ni de
 (2) Proportion provisoire car calculée uniquement sur les titres définitifs. Les autres proportions incluent les titres définitifs et les titres en état d’avance.
 
 <!-- p. 329 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 465 -->
 
 ###### Thème – Retraite
 
 ###### 5.1 Flux de retraités dans la fonction publique 5
 
-###### Figure 5.1-9 : Ventilation par âge, suivant le genre et le motif de départ, des bénéficiaires des pensions civiles de droit direct entrées en paiement au SRE en 2018
-
 <!-- tableau id=p329-t219 pages=329 -->
-Figure 5.1-9 : Ventilation par âge, suivant le genre et le motif de départ, des bénéficiaires des pensions civiles de droit direct entrées en paiement au SRE en 2018
+- **Titre** : Figure 5.1-9 : Ventilation par âge, suivant le genre et le motif de départ, des bénéficiaires des pensions civiles de droit direct entrées en paiement au SRE en 2018
 
 | Âge du bénéficiaire à la date d’effet de la pension | Pensions civiles de droit direct hors La Poste et Orange › Départs pour motifs d’ancienneté ou familiaux › Ensemble des départs pour motifs d’ancienneté ou familiaux | Pensions civiles de droit direct hors La Poste et Orange › Départs pour motifs d’ancienneté ou familiaux › Hommes | Pensions civiles de droit direct hors La Poste et Orange › Départs pour motifs d’ancienneté ou familiaux › Femmes | Pensions civiles de droit direct hors La Poste et Orange › Départs pour motifs d’ancienneté ou familiaux › Dont départs pour carrières longues | Pensions civiles de droit direct hors La Poste et Orange › Départs pour motifs d’ancienneté ou familiaux › (1) Dont départs pour motifs familiaux | Pensions civiles de droit direct hors La Poste et Orange › Départs pour motifs d’ancienneté ou familiaux › Dont départs avec béné fice d’une (2) catégorie active | Pensions civiles de droit direct hors La Poste et Orange › Départs pour motif d’invalidité › Ensemble des départs pour motif d’invalidité | Pensions civiles de droit direct hors La Poste et Orange › Départs pour motif d’invalidité › Hommes | Pensions civiles de droit direct hors La Poste et Orange › Départs pour motif d’invalidité › Femmes | Pensions civiles de droit direct hors La Poste et Orange › Ensemble des pensions civiles de droit direct |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15154,18 +14401,16 @@ Figure 5.1-9 : Ventilation par âge, suivant le genre et le motif de départ, de
 | 65 ans | 4 203 | 1 894 | 2 309 | 0 | 311 | 203 | 90 | 30 | 60 | 4 293 |
 | > 65 ans | 2 406 | 1 319 | 1 087 | 0 | 194 | 64 | 3 | 0 | 3 | 2 409 |
 | Âge moyen | 62,1 | 62,0 | 62,2 | 60,6 | 61,1 | 59,1 | 57,1 | 57,4 | 56,9 | 119,2 |
+
+- **Source** : DGFiP – SRE.
+- **Champ** : Pensions civiles de retraite
 <!-- /tableau -->
-
-Sources : DGFiP – SRE.
-
-Champ : Pensions civiles de retraite
 
 (1) Les départs anticipés pour motifs familiaux comprennent, pour le SRE, les départs pour handicap.
 
 (2) Les agents bénéficiant de la catégorie active ont un âge d’ouverture des droits inférieur à l’âge d’ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous condition de services (17 ans ou 27 ans).
 
 <!-- p. 330 -->
-<!-- pied-page: 466 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -15173,10 +14418,8 @@ Champ : Pensions civiles de retraite
 
 ###### 5.1 Flux de retraités dans la fonction publique
 
-###### Figure 5.1-10 : Ventilation par âge des bénéficiaires des pensions militaires de droit direct entrées en paiement au SRE en 2018
-
 <!-- tableau id=p330-t219 pages=330 -->
-Figure 5.1-10 : Ventilation par âge des bénéficiaires des pensions militaires de droit direct entrées en paiement au SRE en 2018
+- **Titre** : Figure 5.1-10 : Ventilation par âge des bénéficiaires des pensions militaires de droit direct entrées en paiement au SRE en 2018
 
 | Âge du bénéficiaire à la date d’effet de la pension | Ensemble des pensions militaires de droit direct | dont départs pour invalidité | Caporaux et soldats | Sous-officiers | Officiers |
 | --- | --- | --- | --- | --- | --- |
@@ -15208,23 +14451,19 @@ Figure 5.1-10 : Ventilation par âge des bénéficiaires des pensions militaires
 | > 58 ans | 510 | 4 | 3 | 234 | 273 |
 | Ensemble des bénéficiaires, tous âges confondus | 11 803 | 1 972 | 3 011 | 7 441 | 1 351 |
 | Âge moyen | 45,1 | 29,3 | 34,5 | 48,0 | 53,1 |
+
+- **Source** : DGFiP – SRE.
+- **Champ** : pensions militaires de retraite, hors solde de réserve.
 <!-- /tableau -->
 
-Sources : DGFiP – SRE.
-
-Champ : pensions militaires de retraite, hors solde de réserve.
-
 <!-- p. 331 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 467 -->
 
 ###### Thème – Retraite
 
 ###### 5.1 Flux de retraités dans la fonction publique 5
 
-###### Figure 5.1-11 : Ventilation par âge, suivant le genre et le motif de départ, des bénéficiaires des pensions de droit direct entrées en paiement dans la FPT à la CNRACL en 2018
-
 <!-- tableau id=p331-t219 pages=331 -->
-Figure 5.1-11 : Ventilation par âge, suivant le genre et le motif de départ, des bénéficiaires des pensions de droit direct entrées en paiement dans la FPT à la CNRACL en 2018
+- **Titre** : Figure 5.1-11 : Ventilation par âge, suivant le genre et le motif de départ, des bénéficiaires des pensions de droit direct entrées en paiement dans la FPT à la CNRACL en 2018
 
 | Âge du bénéficiaire à la date d'effet de la pension | Départs pour motifs d'ancienneté ou familiaux › Ensemble des départs pour motifs d'ancienneté ou familiaux | Départs pour motifs d'ancienneté ou familiaux › Hommes | Départs pour motifs d'ancienneté ou familiaux › Femmes | Départs pour motifs d'ancienneté ou familiaux › Dont départs pour carrières longues | Départs pour motifs d'ancienneté ou familiaux › Dont départs pour motifs familiaux (1) | Départs pour motifs d'ancienneté ou familiaux › Dont départs avec bénéfice d'une catégorie active (2) | Départs pour motif d'invalidité › Ensemble des départs pour motif d'invalidité | Départs pour motif d'invalidité › Hommes | Départs pour motif d'invalidité › Femmes | Départs pour motif d'invalidité › Dont départs avec bénéfice d'une catégorie active (2) | Ensemble des pensions de droit direct de la FPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15243,18 +14482,16 @@ Figure 5.1-11 : Ventilation par âge, suivant le genre et le motif de départ, d
 | 65 ans | 3 466 | 1 209 | 2 257 | 648 | 218 | 69 | 138 | 42 | 96 | 1 | 3 604 |
 | > 65 ans | 1 200 | 457 | 743 | 28 | 88 | 9 | 9 | 5 | 4 | 0 | 1 209 |
 | Âge moyen | 62,1 | 61,6 | 62,5 | 61,3 | 61,7 | 60,0 | 56,9 | 56,9 | 56,9 | 57,0 | 61,5 |
+
+- **Source** : CNRACL.
+- **Champ** : Fonctionnaires de la FPT affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures.
 <!-- /tableau -->
-
-Sources : CNRACL.
-
-Champ : Fonctionnaires de la FPT affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures.
 
 (1) Hors départs anticipés pour handicap, comptés dans les départs pour ancienneté.
 
 (2) Les agents bénéficiant de la catégorie active ont un âge d’ouverture des droits inférieur à l’âge d’ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous condition de services (17 ans ou 27 ans).
 
 <!-- p. 332 -->
-<!-- pied-page: 468 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -15262,10 +14499,8 @@ Champ : Fonctionnaires de la FPT affiliés à la CNRACL, dont la durée hebdomad
 
 ###### 5.1 Flux de retraités dans la fonction publique
 
-###### Figure 5.1-12 : Ventilation par âge, suivant le genre et le motif de départ, des bénéficiaires des pensions de droit direct entrées en paiement dans la FPH à la CNRACL en 2018
-
 <!-- tableau id=p332-t219 pages=332 -->
-Figure 5.1-12 : Ventilation par âge, suivant le genre et le motif de départ, des bénéficiaires des pensions de droit direct entrées en paiement dans la FPH à la CNRACL en 2018
+- **Titre** : Figure 5.1-12 : Ventilation par âge, suivant le genre et le motif de départ, des bénéficiaires des pensions de droit direct entrées en paiement dans la FPH à la CNRACL en 2018
 
 | Âge du bénéficiaire à la date d’effet de la pension | Départs pour motifs d’ancienneté ou familiaux (1) › Ensemble des départs pour motifs d’ancienneté ou familiaux | Départs pour motifs d’ancienneté ou familiaux (1) › Hommes | Départs pour motifs d’ancienneté ou familiaux (1) › Femmes | Départs pour motifs d’ancienneté ou familiaux (1) › Dont départs pour carrières longues | Départs pour motifs d’ancienneté ou familiaux (1) › Dont départs pour motifs familiaux (1) | Départs pour motif d’invalidité › Dont départs avec bénéfice d’une catégorie active (2) | Départs pour motif d’invalidité › Ensemble des départs pour motif d’invalidité | Départs pour motif d’invalidité › Hommes | Départs pour motif d’invalidité › Femmes | Départs pour motif d’invalidité › Dont départs avec bénéfice d’une catégorie active (2) | Ensemble des pensions de droit direct de la FPH |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15284,11 +14519,10 @@ Figure 5.1-12 : Ventilation par âge, suivant le genre et le motif de départ, d
 | 65 ans | 771 | 244 | 527 | 107 | 66 | 163 | 7 | 0 | 7 | 0 | 778 |
 | > 65 ans | 212 | 73 | 139 | 3 | 19 | 22 | 0 | 0 | 0 | 0 | 212 |
 | Âge moyen | 60,4 | 61,0 | 60,2 | 61,1 | 59,7 | 59,2 | 55,1 | 56,8 | 54,7 | 55,5 | 60,0 |
+
+- **Source** : CNRACL.
+- **Champ** : fonctionnaires de la FPT affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures.
 <!-- /tableau -->
-
-Sources : CNRACL.
-
-Champ : fonctionnaires de la FPT affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures.
 
 (1) Hors départs anticipés pour handicap, comptés dans les départs pour ancienneté.
 
@@ -15440,16 +14674,13 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 (1) Les pensions civiles sont ventilées par administration selon le code de rattachement des services des employeurs. Cette ventilation ne correspond pas nécessairement à celle des ministères.
 
 <!-- p. 335 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 471 -->
 
 ###### Thème – Retraite
 
 ###### 5.1 Flux de retraités dans la fonction publique 5
 
-###### Figure 5.1-14 : Effectifs des pensions de droit direct et droit dérivé du régime salarié de l’Ircantec mises en paiement
-
 <!-- tableau id=p335-t223 pages=335 -->
-Figure 5.1-14 : Effectifs des pensions de droit direct et droit dérivé du régime salarié de l’Ircantec mises en paiement
+- **Titre** : Figure 5.1-14 : Effectifs des pensions de droit direct et droit dérivé du régime salarié de l’Ircantec mises en paiement
 
 | ate de liquidation | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle moyenne 2018/2008 (en %) |
 | --- | --- | --- | --- | --- |
@@ -15457,18 +14688,15 @@ Figure 5.1-14 : Effectifs des pensions de droit direct et droit dérivé du rég
 | ffectifs de pensions de droit dérivé (1) | 20 088 | 19 587 | -2,5 | -0,1 |
 | écès en activité | 6 066 | 5 218 | -14,0 | 3,1 |
 | écès en retraite | 14 022 | 14 369 | 2,5 | -1,0 |
+
+- **Source** : Ircantec. Tous les chiffres présentés ici sont des chiffres définitifs, sauf mention explicite.
+- **Champ** : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici sont hors régime des élus locaux.
 <!-- /tableau -->
-
-Source : Ircantec. Tous les chiffres présentés ici sont des chiffres définitifs, sauf mention explicite.
-
-Champ : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici sont hors régime des élus locaux.
 
 (1) Toutes les pensions d’orphelins sont exclues. Elles ne représentent que 54 pensions en flux en 2018 à l’Ircantec.
 
-###### Figure 5.1-15 : Effectifs de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions de droit direct entrées en paiement au SRE et à la CNRACL en 2018
-
 <!-- tableau id=p335-t395 pages=335 -->
-Figure 5.1-15 : Effectifs de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions de droit direct entrées en paiement au SRE et à la CNRACL en 2018
+- **Titre** : Figure 5.1-15 : Effectifs de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions de droit direct entrées en paiement au SRE et à la CNRACL en 2018
 
 |  |  | SRE (fonction publique de l’État) (1) › Pensions civiles hors La Poste et Orange | SRE (fonction publique de l’État) (1) › Pensions militaires | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique territoriale | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique hospitalière |
 | --- | --- | --- | --- | --- | --- |
@@ -15486,20 +14714,17 @@ Figure 5.1-15 : Effectifs de bénéficiaires de bonifications, et durée moyenne
 | › | Durée moyenne (en trimestres) | - | 16,1 | - | - |
 | › onifications ne relevant pas de article L12 du CPCMR (2) | Effectifs de bénéficiaires | 2 886 | 223 | - | - |
 | › | Durée moyenne (en trimestres) | 19,4 | 4,7 | - | - |
+
+- **Source** : DGFiP – SRE et CNRACL.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.»
+- **Note** : Les durées moyennes sont celles des seuls bénéficiaires. Une personne peut avoir aucune, une ou plusieurs bonifications.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE et CNRACL.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.»
-
-NB : Les durées moyennes sont celles des seuls bénéficiaires. Une personne peut avoir aucune, une ou plusieurs bonifications.
 
 (1) Pour le SRE, les effectifs des bénéficiaires de bonifications de pensions militaires entrées en paiement excluent les soldes de réserve.
 
 (2) Dans la FPE, ces bonifications sont attribuées aux policiers, agents de l’administration pénitentiaire, agents des douanes, et ingénieurs du contrôle aérien.
 
 <!-- p. 336 -->
-<!-- pied-page: 472 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -15660,16 +14885,13 @@ Champ : Fonctionnaires de la FPH affiliés à la CNRACL, dont la durée hebdomad
 [^50]: 50 ans et moins 51 à 54 ans 55 ans 56 à 59 ans 60 ans 61 à 64 ans 65 ans et plus
 
 <!-- p. 337 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 473 -->
 
 ###### Thème – Retraite
 
 ###### 5.2 Stocks de retraités dans la fonction publique 5
 
-###### Figure 5.2-1 : Effectifs et principales caractéristiques des pensions de droit direct et de droit dérivé versées par le SRE, la CNRACL et le FSPOEIE en 2018
-
 <!-- tableau id=p337-t219 pages=337 -->
-Figure 5.2-1 : Effectifs et principales caractéristiques des pensions de droit direct et de droit dérivé versées par le SRE, la CNRACL et le FSPOEIE en 2018
+- **Titre** : Figure 5.2-1 : Effectifs et principales caractéristiques des pensions de droit direct et de droit dérivé versées par le SRE, la CNRACL et le FSPOEIE en 2018
 
 |  | SRE (fonction publique de l’État) › Pensions civiles hors La Poste et Orange | SRE (fonction publique de l’État) › Pensions militaires (1) | FSPOEIE (ouvriers d’État) | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique territoriale | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique hospitalière |
 | --- | --- | --- | --- | --- | --- |
@@ -15684,11 +14906,10 @@ Figure 5.2-1 : Effectifs et principales caractéristiques des pensions de droit 
 | › Âge moyen des bénéficiaires (en années) | 76,8 | 78,0 | 81 | 75 | 75 |
 | › Âge moyen de première mise en paiement de la pension (en années) | 63,5 | 61,5 | 65 | 62 | 63 |
 | › Pension mensuelle moyenne Avantage principal et accessoires (en euros) (3) | 950 | 769 | 828 | 609 | 646 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs sont hors soldes de réserve pour les militaires.
 
@@ -15703,7 +14924,6 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 n.d. : non disponible.
 
 <!-- p. 338 -->
-<!-- pied-page: 474 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -15711,10 +14931,8 @@ n.d. : non disponible.
 
 ###### 5.2 Stocks de retraités dans la fonction publique
 
-###### 5.2-2. : Ventilation par sexe et type de droit, suivant l’âge, des bénéficiaires des pensions de droit direct et de droit dérivé versées par le SRE, la CNRACL et le FSPOEIE en 2018
-
 <!-- tableau id=p338-t219 pages=338 -->
-5.2-2. : Ventilation par sexe et type de droit, suivant l’âge, des bénéficiaires des pensions de droit direct et de droit dérivé versées par le SRE, la CNRACL et le FSPOEIE en 2018
+- **Titre** : 5.2-2. : Ventilation par sexe et type de droit, suivant l’âge, des bénéficiaires des pensions de droit direct et de droit dérivé versées par le SRE, la CNRACL et le FSPOEIE en 2018
 
 | Tranches d’âge (en années) |  | < 40 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | > 89 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15757,11 +14975,10 @@ n.d. : non disponible.
 | ›› hospitalière | Droit dérivé (2) | 286 | 321 | 737 | 1 551 | 3 083 | 5 943 | 7 994 | 8 562 | 7 367 | 8 406 | 7 226 | 4 939 |
 | ›› | Hommes | 161 | 167 | 345 | 730 | 1 325 | 2 603 | 3 635 | 3 563 | 2 699 | 2 840 | 2 225 | 1 199 |
 | ›› | Femmes | 125 | 154 | 392 | 821 | 1 758 | 3 340 | 4 359 | 4 999 | 4 668 | 5 566 | 5 001 | 3 740 |
+
+- **Source** : DGFIP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFIP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs sont hors soldes de réserve pour les militaires.
 
@@ -15770,7 +14987,6 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 (3) Les effectifs prennent en compte l’ensemble des pensionnés en titre définitif et en état d’avance.
 
 <!-- p. 339 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 475 -->
 
 ###### Thème – Retraite
 
@@ -15859,7 +15075,6 @@ Champ : pensions militaires de retraite, hors soldes de réserve.
 [^55]: 55 000 45 000 35 000 25 000 15 000 5 000 5 000 15 000 25 000 35 000 45 000 55 000
 
 <!-- p. 340 -->
-<!-- pied-page: 476 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -15952,7 +15167,6 @@ Champ : fonctionnaires de la FPT affiliés à la CNRACL, dont la durée hebdomad
 [^100]: 100 000 80 000 60 000 40 000 20 000 0 20 000 40 000 60 000 80 000 100 000
 
 <!-- p. 341 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 477 -->
 
 ###### Thème – Retraite
 
@@ -16001,7 +15215,6 @@ Sources : CNRACL. Traitement DGAFP, Dessi.
 Champ : fonctionnaires de la FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 <!-- p. 342 -->
-<!-- pied-page: 478 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16009,10 +15222,8 @@ Champ : fonctionnaires de la FPH affiliés à la CNRACL, dont la durée hebdomad
 
 ###### 5.2 Stocks de retraités dans la fonction publique
 
-###### Figure 5.2-8 : Effectifs de pensions de droit direct et droit dérivé versées au SRE, à la CNRACL et au FSPOEIE
-
 <!-- tableau id=p342-t220 pages=342 -->
-Figure 5.2-8 : Effectifs de pensions de droit direct et droit dérivé versées au SRE, à la CNRACL et au FSPOEIE
+- **Titre** : Figure 5.2-8 : Effectifs de pensions de droit direct et droit dérivé versées au SRE, à la CNRACL et au FSPOEIE
 
 |  |  | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle 2018/2008 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -16031,11 +15242,10 @@ Figure 5.2-8 : Effectifs de pensions de droit direct et droit dérivé versées 
 | › Fonction publique | Total | 594 684 | 612 808 | 3,0 | 3,4 |
 |  | Droit direct | 539 745 | 556 393 | 3,1 | 3,4 |
 | › hospitalière | Droit dérivé (2) | 54 939 | 56 415 | 2,7 | 2,9 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve.
 
 Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
@@ -16048,7 +15258,6 @@ Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, 
 (4) Pensionnés de moins de 67 ans.
 
 <!-- p. 343 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 479 -->
 
 ###### Thème – Retraite
 
@@ -16083,7 +15292,6 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors pensions 
 (2) Les effectifs prennent en compte l’ensemble des pensionnés en titre définitif et en état d’avance.
 
 <!-- p. 344 -->
-<!-- pied-page: 480 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16091,10 +15299,8 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors pensions 
 
 ###### 5.2 Stocks de retraités dans la fonction publique
 
-###### Figure 5.2-10 : Effectifs de décès de bénéficiaires de pensions de droit direct et de droit dérivé au SRE, à la CNRACL et au FSPOEIE, en 2018
-
 <!-- tableau id=p344-t219 pages=344 -->
-Figure 5.2-10 : Effectifs de décès de bénéficiaires de pensions de droit direct et de droit dérivé au SRE, à la CNRACL et au FSPOEIE, en 2018
+- **Titre** : Figure 5.2-10 : Effectifs de décès de bénéficiaires de pensions de droit direct et de droit dérivé au SRE, à la CNRACL et au FSPOEIE, en 2018
 
 |  |  | Pensions de droit direct › Ensemble | Pensions de droit direct › Hommes | Pensions de droit direct › Femmes | Pensions de droit dérivé › Ensemble | Pensions de droit dérivé › Hommes | Pensions de droit dérivé › Femmes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16110,11 +15316,10 @@ Figure 5.2-10 : Effectifs de décès de bénéficiaires de pensions de droit dir
 | › | Durée moyenne de perception de la pension (en années) | 23,5 | 19,8 | 24,9 | 14,4 | 9,1 | 18,3 |
 | › | Effectifs de décès de bénéficiaires de pensions de la FPT et de la FPH | 23 800 | 10 230 | 13 570 | 7 831 | 2 045 | 5 786 |
 | › | Durée moyenne de perception de la pension (en années) | 21,4 | 18,3 | 23,7 | 16,4 | 9,3 | 18,9 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs sont hors soldes de réserve pour les militaires.
 
@@ -16122,32 +15327,28 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 
 (3) Seules les pensions principales d’orphelins majeurs infirmes sont prises en compte.
 
-###### Figure 5.2-11 : Effectifs de bénéficiaires de pensions du régime salarié versées à l’Ircantec
-
 <!-- tableau id=p344-t540 pages=344 -->
-Figure 5.2-11 : Effectifs de bénéficiaires de pensions du régime salarié versées à l’Ircantec
+- **Titre** : Figure 5.2-11 : Effectifs de bénéficiaires de pensions du régime salarié versées à l’Ircantec
 
 | nnée | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle moyenne 2018/2008 (en %) |
 | --- | --- | --- | --- | --- |
 | fectifs de droits directs | 1 634 731 | 1 673 985 | 2,4 | 2,3 |
 | fectifs de droits dérivés (1) | 247 345 | 242 444 | -2,0 | -1,6 |
+
+- **Source** : L’Ircantec. Les dates prises en compte pour déterminer les stocks sont les dates de liquidation.
+- **Champ** : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici sont hors régime des élus locaux.
 <!-- /tableau -->
-
-Source : L’Ircantec. Les dates prises en compte pour déterminer les stocks sont les dates de liquidation.
-
-Champ : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici sont hors régime des élus locaux.
 
 (1) Toutes les pensions d’orphelins sont exclues. Elles ne représentent que 225 pensions à l’Ircantec (en stock) en 2018.
 
 <!-- p. 345 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 481 -->
 
 ###### Thème – Retraite
 
 ###### 5.2 Stocks de retraités dans la fonction publique 5
 
 <!-- tableau id=p345-t231 pages=345 -->
-Figure 5.2-12 : Proportion des pensions de droit direct portées au minimum garanti versées au SRE, à la CNRACL et au FSPOEIE (en %)
+- **Titre** : Figure 5.2-12 : Proportion des pensions de droit direct portées au minimum garanti versées au SRE, à la CNRACL et au FSPOEIE (en %)
 
 |  | 2017 | 2018 | Évolution 2018/2017 (en points de %) | Évolution annuelle moyenne 2018/2008 (en points de %) |
 | --- | --- | --- | --- | --- |
@@ -16158,20 +15359,17 @@ Figure 5.2-12 : Proportion des pensions de droit direct portées au minimum gara
 | NRACL – Pensions FPT | 43,7 | 42,3 | -1,4 | -10,4 |
 | NRACL – Pensions FPH | 33,5 | 32,4 | -1,1 | -11,1 |
 | NRACL – Pensions FPH et FPH | 39,0 | 37,8 | -1,2 | -10,5 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE. Tous les chiffres présentés ici sont des chiffres définitifs, sauf mention explicite.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE. Tous les chiffres présentés ici sont des chiffres définitifs, sauf mention explicite.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs des pensions militaires entrées en paiement sont hors soldes de réserve depuis 2013.
 
 (2) Les proportions prennent en compte l’ensemble des pensionnés en titre définitif et en état d’avance.
 
-###### Figure 5.2-13 : Effectifs de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions de droit direct versées au SRE et à la CNRACL en 2018
-
 <!-- tableau id=p345-t456 pages=345 -->
-Figure 5.2-13 : Effectifs de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions de droit direct versées au SRE et à la CNRACL en 2018
+- **Titre** : Figure 5.2-13 : Effectifs de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions de droit direct versées au SRE et à la CNRACL en 2018
 
 |  |  | SRE (fonction publique de l’État) › Pensions civiles hors La Poste et Orange | SRE (fonction publique de l’État) › Pensions militaires (1) | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique territoriale | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique hospitalière |
 | --- | --- | --- | --- | --- | --- |
@@ -16187,20 +15385,17 @@ Figure 5.2-13 : Effectifs de bénéficiaires de bonifications, et durée moyenne
 | › | Durée moyenne (en trimestres) | 16,6 | 13,1 | 0,0 | 0,0 |
 | › nifications ne relevant pas l'article L12 du CPCMR (2) | Effectifs de bénéficiaires | 106 733 | 10 945 | - | - |
 | › | Durée moyenne (en trimestres) | 18,9 | 17,5 | - | - |
+
+- **Source** : DGFiP – SRE et CNRACL.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
+- **Note** : Les durées moyennes sont celles des seuls bénéficiaires. Une personne peut avoir aucune, une ou plusieurs bonifications.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE et CNRACL.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
-
-NB : Les durées moyennes sont celles des seuls bénéficiaires. Une personne peut avoir aucune, une ou plusieurs bonifications.
 
 (1) Les effectifs et indicateurs sont hors soldes de réserve pour les militaires.
 
 (2) Dans la FPE, ces bonifications sont attribuées aux policiers, agents de l’administration pénitentiaire, agents des douanes, et ingénieurs du contrôle aérien.
 
 <!-- p. 346 -->
-<!-- pied-page: 482 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16225,7 +15420,6 @@ Dans un deuxième temps, peut être appliqué un coefficient de majoration (surc
 À la pension calculée peuvent s’ajouter des accessoires de pension, dont une majoration de 10 % pour les trois premiers enfants, augmentée de 5 % par enfant supplémentaire. Si la pension est inférieure au minimum garanti, ce dernier s’applique.
 
 <!-- p. 347 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 483 -->
 
 ###### Thème – Retraite
 
@@ -16266,7 +15460,6 @@ Il s'agit du dernier traitement indiciaire brut (ou de la dernière solde brute 
 Pension = TIB x [75% x (durée de liquidation / durée de référence)] x décote ou surcote éventuelle !
 
 <!-- p. 348 -->
-<!-- pied-page: 484 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16274,10 +15467,8 @@ Pension = TIB x [75% x (durée de liquidation / durée de référence)] x décot
 
 ###### 5.3 Montants des pensions dans la fonction publique
 
-###### Figure 5.3-1 : Montant moyen des pensions mensuelles brutes de droit direct et de droit dérivé entrées en paiement au SRE, à la CNRACL et au FSPOEIE (flux)
-
 <!-- tableau id=p348-t217 pages=348 -->
-Figure 5.3-1 : Montant moyen des pensions mensuelles brutes de droit direct et de droit dérivé entrées en paiement au SRE, à la CNRACL et au FSPOEIE (flux)
+- **Titre** : Figure 5.3-1 : Montant moyen des pensions mensuelles brutes de droit direct et de droit dérivé entrées en paiement au SRE, à la CNRACL et au FSPOEIE (flux)
 
 |  | SRE (fonction Pensions civiles hors La Poste et Orange › 2017 | SRE (fonction Pensions civiles hors La Poste et Orange › 2018 | publique de l’État) Pensions militaires (1) › 2017 | publique de l’État) Pensions militaires (1) › 2018 | FSPOEIE (ouvriers d’État) (2) › 2017 | FSPOEIE (ouvriers d’État) (2) › 2018 | CNRACL (fonction territoriale et Fonction publique territoriale › 2017 | CNRACL (fonction territoriale et Fonction publique territoriale › 2018 | publique hospitalière) Fonction publique hospitalière › 2017 | publique hospitalière) Fonction publique hospitalière › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16293,11 +15484,10 @@ Figure 5.3-1 : Montant moyen des pensions mensuelles brutes de droit direct et d
 | – Montant mensuel moyen de la retraite totale (en euros) | 981 | 991 | 755 | 796 | 891 | 927 | 629 | 629 | 678 | 681 |
 | – Hommes | 934 | 934 | 713 | 752 | 702 | 707 | 568 | 565 | 642 | 653 |
 | – Femmes | 1 082 | 1 093 | 791 | 843 | 901 | 940 | 649 | 650 | 717 | 709 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Les effectifs et indicateurs des pensions militaires entrées en paiement sont hors soldes de réserve.
 
@@ -16310,16 +15500,13 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 (5) Les effectifs sont y compris pensions d’orphelins, les autres indicateurs hors pensions d’orphelins. À la CNRACL, seules les pensions principales d’orphelins majeurs infirmes sont prises en compte.
 
 <!-- p. 349 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 485 -->
 
 ###### Thème – Retraite
 
 ###### 5.3 Montants des pensions dans la fonction publique 5
 
-###### Figure 5.3-2 : Montant de la pension mensuelle moyenne brute, indice et taux de liquidation moyens des pensions entrées en paiement au SRE, à la CNRACL et au FSPOEIE (flux)
-
 <!-- tableau id=p349-t220 pages=349 -->
-Figure 5.3-2 : Montant de la pension mensuelle moyenne brute, indice et taux de liquidation moyens des pensions entrées en paiement au SRE, à la CNRACL et au FSPOEIE (flux)
+- **Titre** : Figure 5.3-2 : Montant de la pension mensuelle moyenne brute, indice et taux de liquidation moyens des pensions entrées en paiement au SRE, à la CNRACL et au FSPOEIE (flux)
 
 | Pensions mises en paiement au cours de l’année en › SRE (fonction publique de l’État) | Pensions mises en paiement au cours de l’année en › Pensions civiles hors La Poste et Orange | Pensions mises en paiement au cours de l’année en › Flux droit direct | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle moyenne 2018/2008 (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16355,12 +15542,11 @@ Figure 5.3-2 : Montant de la pension mensuelle moyenne brute, indice et taux de 
 | ››› |  | Taux de liquidation hors décote/surcote (en %) | 60,9 | 59,9 | -1,6 | 0,0 |
 | ›› |  | Flux droit dérivé (5) |  |  |  |  |
 | ››› |  | Pension mensuelle moyenne (en euros) (1) | 678 | 681 | 0,4 | 1,2 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE. Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte. NB : La détermination du montant de la pension pour le premier mois (avantage principal) se calcule en multipliant la valeur du point par l’indice de liquidation et par le taux de liquidation lorsque la pension n’est pas soumise au minimum garanti. (1) Montant moyen de pension y compris accessoires. Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d’invalidité et la prise en compte de la nouvelle bonification indiciaire (NBI) et de l’indemnité mensuelle de technicité (IMT). (2) Hors pensions d’orphelins (principales et temporaires). (3) Les effectifs et indicateurs des pensions militaires entrées en paiement sont hors soldes de réserve depuis 2013. NB : l’élargissement des conditions d’accès en 2006 à une pension civile et militaire de retraite aux sous-officiers atteint d’une infirmité avant 15 ans de services a entraîné la baisse de l’indice et du taux de liquidation des pensions des militaires. (4) Les données sont issues des titres définitifs uniquement. Les pensions en état d’avances ne sont pas prises en compte. (5) Pour les pensions d’orphelins, seules les pensions principales d’orphelins majeurs infirmes sont prises en compte. (6) Seul 1 % de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire.
 <!-- /tableau -->
 
-Sources : DGFiP – SRE, CNRACL et FSPOEIE. Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte. NB : La détermination du montant de la pension pour le premier mois (avantage principal) se calcule en multipliant la valeur du point par l’indice de liquidation et par le taux de liquidation lorsque la pension n’est pas soumise au minimum garanti. (1) Montant moyen de pension y compris accessoires. Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d’invalidité et la prise en compte de la nouvelle bonification indiciaire (NBI) et de l’indemnité mensuelle de technicité (IMT). (2) Hors pensions d’orphelins (principales et temporaires). (3) Les effectifs et indicateurs des pensions militaires entrées en paiement sont hors soldes de réserve depuis 2013. NB : l’élargissement des conditions d’accès en 2006 à une pension civile et militaire de retraite aux sous-officiers atteint d’une infirmité avant 15 ans de services a entraîné la baisse de l’indice et du taux de liquidation des pensions des militaires. (4) Les données sont issues des titres définitifs uniquement. Les pensions en état d’avances ne sont pas prises en compte. (5) Pour les pensions d’orphelins, seules les pensions principales d’orphelins majeurs infirmes sont prises en compte. (6) Seul 1 % de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire.
-
 <!-- p. 350 -->
-<!-- pied-page: 486 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16368,10 +15554,8 @@ Sources : DGFiP – SRE, CNRACL et FSPOEIE. Champ : Pour la FPE : pensions civil
 
 ###### 5.3 Montants des pensions dans la fonction publique
 
-###### Figure 5.3-3 : Montant de la pension mensuelle brute, suivant la catégorie statutaire et le genre (hors départ pour invalidité), pour les pensions civiles de droit direct entrées en paiement au SRE et à la CNRACL, en 2018 (flux)
-
 <!-- tableau id=p350-t232 pages=350 -->
-Figure 5.3-3 : Montant de la pension mensuelle brute, suivant la catégorie statutaire et le genre (hors départ pour invalidité), pour les pensions civiles de droit direct entrées en paiement au SRE et à la CNRACL, en 2018 (flux)
+- **Titre** : Figure 5.3-3 : Montant de la pension mensuelle brute, suivant la catégorie statutaire et le genre (hors départ pour invalidité), pour les pensions civiles de droit direct entrées en paiement au SRE et à la CNRACL, en 2018 (flux)
 
 |  | SRE (fonction publique de l’État) (1) › Pensions civiles hors La Poste et Orange › Effectifs de pensions | SRE (fonction publique de l’État) (1) › Pensions civiles hors La Poste et Orange › Pension mensuelle moyenne totale (en euros) (2) | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique territoriale › Effectifs de pensions | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique territoriale › Pension mensuelle moyenne totale (en euros) (2) | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique hospitalière › Effectifs de pensions | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique hospitalière › Pension mensuelle moyenne totale (en euros) (2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16390,27 +15574,23 @@ Figure 5.3-3 : Montant de la pension mensuelle brute, suivant la catégorie stat
 | Indéterminée | - | - | 152 | 1 911,2 | 141 | 2 767,7 |
 | › Hommes | - | - | 88 | 2 380,7 | 56 | 2 767,7 |
 | › Femmes | - | - | 64 | 1 262,8 | 85 | 1 457,9 |
+
+- **Source** : DGFiP – SRE et CNRACL.
+- **Champ** : Pour la FPE : pensions civiles de retraite. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE et CNRACL.
-
-Champ : Pour la FPE : pensions civiles de retraite. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Pensions civiles uniquement.
 
 (2) Pour le SRE et la CNRACL, montant moyen de pension y compris accessoires. Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d’invalidité ; et la prise en compte de la nouvelle bonification indiciaire (NBI) et de l’indemnité mensuelle de technicité (IMT).
 
 <!-- p. 351 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 487 -->
 
 ###### Thème – Retraite
 
 ###### 5.3 Montants des pensions dans la fonction publique 5
 
-###### Figure 5.3-4 : Montant de la pension mensuelle brute, suivant la catégorie statutaire et le genre, pour les pensions civiles de droit direct pour invalidité entrées en paiement au SRE et à la CNRACL, en 2018 (flux)
-
 <!-- tableau id=p351-t232 pages=351 -->
-Figure 5.3-4 : Montant de la pension mensuelle brute, suivant la catégorie statutaire et le genre, pour les pensions civiles de droit direct pour invalidité entrées en paiement au SRE et à la CNRACL, en 2018 (flux)
+- **Titre** : Figure 5.3-4 : Montant de la pension mensuelle brute, suivant la catégorie statutaire et le genre, pour les pensions civiles de droit direct pour invalidité entrées en paiement au SRE et à la CNRACL, en 2018 (flux)
 
 |  | SRE (fonction publique de l’État) › Pensions civiles y compris La Poste et Orange › Effectifs de pensions | SRE (fonction publique de l’État) › Pensions civiles y compris La Poste et Orange › Pension mensuelle moyenne totale (en euros) (1) | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique territoriale › Effectifs de pensions | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique territoriale › Pension mensuelle moyenne totale (en euros) (1) | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique hospitalière › Effectifs de pensions | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique hospitalière › Pension mensuelle moyenne totale (en euros) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16429,16 +15609,14 @@ Figure 5.3-4 : Montant de la pension mensuelle brute, suivant la catégorie stat
 | Indéterminé | - | - | 6 | 1 053,3 | 2 | 1 394,6 |
 | › Hommes | - | - | 3 | 1 109,4 | 2 | 1 394,6 |
 | › Femmes | - | - | 3 | 997,3 | 0 | 0,0 |
+
+- **Source** : DGFiP – SRE et CNRACL.
+- **Champ** : Pour la FPE : pensions civiles de retraite. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE et CNRACL.
-
-Champ : Pour la FPE : pensions civiles de retraite. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Pour le SRE et la CNRACL, montant moyen de pension y compris accessoires. Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d’invalidité et la prise en compte de la nouvelle bonification indiciaire (NBI) et de l’indemnité mensuelle de technicité (IMT).
 
 <!-- p. 352 -->
-<!-- pied-page: 488 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16446,10 +15624,8 @@ Champ : Pour la FPE : pensions civiles de retraite. Pour la FPT et la FPH : fonc
 
 ###### 5.3 Montants des pensions dans la fonction publique
 
-###### Figure 5.3-5 : Montant de la pension mensuelle brute, suivant le regroupement de corps et le genre (hors pensions d’invalidité), pour les pensions militaires de droit direct entrées en paiement au SRE en 2018 (flux)
-
 <!-- tableau id=p352-t232 pages=352 -->
-Figure 5.3-5 : Montant de la pension mensuelle brute, suivant le regroupement de corps et le genre (hors pensions d’invalidité), pour les pensions militaires de droit direct entrées en paiement au SRE en 2018 (flux)
+- **Titre** : Figure 5.3-5 : Montant de la pension mensuelle brute, suivant le regroupement de corps et le genre (hors pensions d’invalidité), pour les pensions militaires de droit direct entrées en paiement au SRE en 2018 (flux)
 
 |  | SRE (fonction publique de l’État) › Pensions militaires (1) › Effectifs de pensions | SRE (fonction publique de l’État) › Pensions militaires (1) › Avantage principal mensuel moyen (en euros) | SRE (fonction publique de l’État) › Pensions militaires (1) › Pension mensuelle moyenne totale (en euros) (2) |
 | --- | --- | --- | --- |
@@ -16469,11 +15645,10 @@ Figure 5.3-5 : Montant de la pension mensuelle brute, suivant le regroupement de
 | Officiers subalternes | 9 | n.s. | n.s. |
 | Sous-officiers | 714 | 1 301 | 1 308 |
 | Caporaux et soldats | 235 | 900 | 905 |
+
+- **Source** : DGFiP – SRE.
+- **Champ** : Pensions militaires de retraite, hors soldes de réserve.
 <!-- /tableau -->
-
-Source : DGFiP – SRE.
-
-Champ : Pensions militaires de retraite, hors soldes de réserve.
 
 (1) Hors soldes de réserve.
 
@@ -16482,16 +15657,13 @@ Champ : Pensions militaires de retraite, hors soldes de réserve.
 n.s. : significatif.
 
 <!-- p. 353 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 489 -->
 
 ###### Thème – Retraite
 
 ###### 5.3 Montants des pensions dans la fonction publique 5
 
-###### Figure 5.3-6 : Montant de la pension mensuelle brute, suivant le regroupement de corps et le genre, pour les pensions militaires de droit direct pour invalidité entrées en paiement au SRE en 2018 (flux)
-
 <!-- tableau id=p353-t234 pages=353 -->
-Figure 5.3-6 : Montant de la pension mensuelle brute, suivant le regroupement de corps et le genre, pour les pensions militaires de droit direct pour invalidité entrées en paiement au SRE en 2018 (flux)
+- **Titre** : Figure 5.3-6 : Montant de la pension mensuelle brute, suivant le regroupement de corps et le genre, pour les pensions militaires de droit direct pour invalidité entrées en paiement au SRE en 2018 (flux)
 
 |  | SRE (fonction publique de l’État) › Pensions militaires › Effectifs de pensions | SRE (fonction publique de l’État) › Pensions militaires › Avantage principal mensuel moyen (en euros) | SRE (fonction publique de l’État) › Pensions militaires › Pension mensuelle moyenne totale (en euros) (1) |
 | --- | --- | --- | --- |
@@ -16511,16 +15683,14 @@ Figure 5.3-6 : Montant de la pension mensuelle brute, suivant le regroupement de
 | Officiers subalternes | 14 | 574 | 576 |
 | Sous-officiers | 108 | 711 | 720 |
 | Caporaux et soldats | 171 | 261 | 262 |
+
+- **Source** : DGFiP – SRE.
+- **Champ** : Pensions militaires de retraite, hors soldes de réserve.
 <!-- /tableau -->
-
-Source : DGFiP – SRE.
-
-Champ : Pensions militaires de retraite, hors soldes de réserve.
 
 (1) Montant moyen de pension y compris accessoires. Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d’invalidité et la prise en compte de la nouvelle bonification indiciaire (NBI) et de l’indemnité mensuelle de technicité (IMT).
 
 <!-- p. 354 -->
-<!-- pied-page: 490 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16528,24 +15698,20 @@ Champ : Pensions militaires de retraite, hors soldes de réserve.
 
 ###### 5.3 Montants des pensions dans la fonction publique
 
-###### Figure 5.3-7 : Répartition par décile des montants mensuels bruts de pensions (avantage principal seulement, hors pensions d’invalidité) de droit direct entrées en paiement en 2018 (flux)
-
 <!-- tableau id=p354-t234 pages=354 -->
-Figure 5.3-7 : Répartition par décile des montants mensuels bruts de pensions (avantage principal seulement, hors pensions d’invalidité) de droit direct entrées en paiement en 2018 (flux)
+- **Titre** : Figure 5.3-7 : Répartition par décile des montants mensuels bruts de pensions (avantage principal seulement, hors pensions d’invalidité) de droit direct entrées en paiement en 2018 (flux)
 
 | Effectifs de bénéficiaires de droit | SRE (fonction publique de l’État) › Pensions civiles Pensions militaires hors La Poste et Orange Total Hommes Femmes Total Hommes Femmes | SRE (fonction publique de l’État) › Pensions civiles Pensions militaires hors La Poste et Orange Total Hommes Femmes Total Hommes Femmes | Pensions civiles Pensions militaires hors La Poste et Orange Total Hommes Femmes Total Hommes Femmes | CNRACL (fonction › Fonction publique territoriale Total Hommes Femmes | CNRACL (fonction › Fonction publique territoriale Total Hommes Femmes | publique › Fonction publique territoriale Total Hommes Femmes | CNRACL (fonction publique territoriale et hospitalière) › Fonction publique hospitalière Total Hommes Femmes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | direct (hors départs pour invalidité) dont la pension est | 40 965 17 186 23 779 9 831 8 830 |  | 1 001 | 37 929 | 17 287 | 20 642 | 23 961 5 226 18 735 |
 | entrée en paiement en 2018 Montants mensuels bruts de pensions (avantage principal seulement) 1er décile 1 065 1 161 1 000 832 2e décile 1 449 1 579 1 381 955 3e décile 1 668 1 873 1 584 1 142 4e décile 1 891 2 093 1 751 1 415 5e décile 2 109 2 307 1 962 1 713 6e décile 2 352 2 536 2 194 1 972 7e décile 2 613 2 770 2 480 2 110 8e décile 2 847 3 037 2 735 2 332 |  | 854 995 1 207 1 508 1 784 1 972 2 141 2 343 | 663 803 854 919 1 075 1 263 1 519 1 871 | 368 703 849 1 025 1 207 1 404 1 560 1 770 | 412 798 986 1 149 1 349 1 472 1 607 1 831 | 343 589 768 922 1 090 1 292 1 503 1 731 | 743 863 720 1 014 1 115 980 1 231 1 293 1 205 1 380 1 414 1 371 1 494 1 502 1 492 1 613 1 603 1 616 1 767 1 752 1 774 1 953 1 952 1 953 |
 | 9e décile | 3 316 3 578 3 043 2 718 | 2 718 | 2 088 | 2 131 | 2 195 | 2 101 | 2 151 2 250 2 142 |
+
+- **Source** : DGFiP – SRE et CNRACL.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
 
-Sources : DGFiP – SRE et CNRACL.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
-
 <!-- p. 355 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 491 -->
 
 ###### Thème – Retraite
 
@@ -16602,7 +15768,6 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 Note de lecture : Les 10 % des pensions les moins élevées de la CNRACL (FPH) entrées en paiement en 2018 sont d’un montant mensuel inférieur à 743 euros. 50 % des pensions de la CNRACL (FPH) entrées en paiement en 2018 sont d’un montant mensuel inférieur à 1 494 euros. Les 10 % des pensions les plus élevées de la CNRACL (FPH) entrées en paiement en 2018 sont d’un montant mensuel supérieur à 2 151 euros.
 
 <!-- p. 356 -->
-<!-- pied-page: 492 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16610,10 +15775,8 @@ Note de lecture : Les 10 % des pensions les moins élevées de la CNRACL (FPH) e
 
 ###### 5.3 Montants des pensions dans la fonction publique
 
-###### Figure 5.3-9 : Durée de cotisation et montant moyen brut des pensions des retraités de droit direct du régime salarié de l’Ircantec ayant liquidé en 2018 (flux)
-
 <!-- tableau id=p356-t219 pages=356 -->
-Figure 5.3-9 : Durée de cotisation et montant moyen brut des pensions des retraités de droit direct du régime salarié de l’Ircantec ayant liquidé en 2018 (flux)
+- **Titre** : Figure 5.3-9 : Durée de cotisation et montant moyen brut des pensions des retraités de droit direct du régime salarié de l’Ircantec ayant liquidé en 2018 (flux)
 
 | Durée de cotisation à l’Ircantec (1) (en années) | Effectifs de retraités ayant liquidé en 2018 | Part sur l’ensemble des liquidants en 2018 (en %) | Montant moyen de pension annuelle (2) (en euros) |
 | --- | --- | --- | --- |
@@ -16632,14 +15795,12 @@ Figure 5.3-9 : Durée de cotisation et montant moyen brut des pensions des retra
 | Plus de 40 | 1 424 | 0,8 | 18 760 |
 | Indéterminée (3) | 6 | 0,0 | - |
 | Total | 186 754 | 100,0 | 935 |
+
+- **Source** : L’Ircantec. Champ : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici portent sur les liquidations de droit direct à l’Ircantec, uniquement pour le régime salariés (hors régime des élus locaux donc). (1) Durée de cotisation tous employeurs confondus, c’est-à-dire en tant qu’agent de la fonction publique ou du secteur semi-public. (2) Y compris les capitaux uniques (calcul d’une « pension » équivalente au nombre de points acquis). (3) La durée de cotisation est inconnue pour ces agents. NB : le régime de l’Ircantec, caractérisé par une durée moyenne de cotisation d’environ 6 années (pour les nouveaux pensionnés 2018), est assimilable à un régime de passage, et couvre des agents non fonctionnaires pour la plupart et ayant un statut moins stable. La mise en place du droit à l’information a provoqué ces dernières années une progression du nombre des liquidations à faible durée de cotisation : des affiliés qui auparavant ne demandaient pas leur retraite par oubli ou méconnaissance formulent aujourd’hui une demande, même pour un faible montant. La part des liquidations pour les durées de moins d’un an atteint 30,6 % en 2018 (contre 31,1 % en 2017).
 <!-- /tableau -->
 
-Source : L’Ircantec. Champ : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici portent sur les liquidations de droit direct à l’Ircantec, uniquement pour le régime salariés (hors régime des élus locaux donc). (1) Durée de cotisation tous employeurs confondus, c’est-à-dire en tant qu’agent de la fonction publique ou du secteur semi-public. (2) Y compris les capitaux uniques (calcul d’une « pension » équivalente au nombre de points acquis). (3) La durée de cotisation est inconnue pour ces agents. NB : le régime de l’Ircantec, caractérisé par une durée moyenne de cotisation d’environ 6 années (pour les nouveaux pensionnés 2018), est assimilable à un régime de passage, et couvre des agents non fonctionnaires pour la plupart et ayant un statut moins stable. La mise en place du droit à l’information a provoqué ces dernières années une progression du nombre des liquidations à faible durée de cotisation : des affiliés qui auparavant ne demandaient pas leur retraite par oubli ou méconnaissance formulent aujourd’hui une demande, même pour un faible montant. La part des liquidations pour les durées de moins d’un an atteint 30,6 % en 2018 (contre 31,1 % en 2017).
-
-###### Figure 5.3-10 : Pension moyenne annuelle brute des nouveaux retraités de droit direct du régime salarié de l’Ircantec ayant liquidé en 2018 (flux)
-
 <!-- tableau id=p356-t556 pages=356 -->
-Figure 5.3-10 : Pension moyenne annuelle brute des nouveaux retraités de droit direct du régime salarié de l’Ircantec ayant liquidé en 2018 (flux)
+- **Titre** : Figure 5.3-10 : Pension moyenne annuelle brute des nouveaux retraités de droit direct du régime salarié de l’Ircantec ayant liquidé en 2018 (flux)
 
 |  | Hommes | Femmes | Total |
 | --- | --- | --- | --- |
@@ -16651,21 +15812,18 @@ Figure 5.3-10 : Pension moyenne annuelle brute des nouveaux retraités de droit 
 | › Évolution 2018/2017 (en %) | 4,2 | 5,6 | 5,3 |
 | Montant moyen de la pension de droit direct (2) (en euros) | 1 164 | 803 | 935 |
 | Évolution 2018/2017 (en %) | 4,5 | 8,4 | 6,1 |
+
+- **Source** : L’Ircantec. Champ : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici portent sur les liquidations de droit direct à l’Ircantec, uniquement pour le régime salariés (hors régime des élus locaux donc). (1) Durée de cotisation tous employeurs confondus, c’est-à-dire en tant qu’agent de la fonction publique ou du secteur semi-public. (2) Y compris les capitaux uniques (calcul d’une « pension » équivalente au nombre de points acquis). Note de lecture : En 2018, 186 754 personnes ont liquidé leur retraite de droit direct à l’Ircantec (hors élus), soit une diminution de 0,2 % par rapport à 2017.
 <!-- /tableau -->
 
-Source : L’Ircantec. Champ : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici portent sur les liquidations de droit direct à l’Ircantec, uniquement pour le régime salariés (hors régime des élus locaux donc). (1) Durée de cotisation tous employeurs confondus, c’est-à-dire en tant qu’agent de la fonction publique ou du secteur semi-public. (2) Y compris les capitaux uniques (calcul d’une « pension » équivalente au nombre de points acquis). Note de lecture : En 2018, 186 754 personnes ont liquidé leur retraite de droit direct à l’Ircantec (hors élus), soit une diminution de 0,2 % par rapport à 2017.
-
 <!-- p. 357 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 493 -->
 
 ###### Thème – Retraite
 
 ###### 5.3 Montants des pensions dans la fonction publique 5
 
-###### Figure 5.3-11 : Effectifs de départs et pension moyenne brute par génération des retraités de droit direct du régime salarié de l’Ircantec ayant liquidé en 2018 (flux)
-
 <!-- tableau id=p357-t220 pages=357 -->
-Figure 5.3-11 : Effectifs de départs et pension moyenne brute par génération des retraités de droit direct du régime salarié de l’Ircantec ayant liquidé en 2018 (flux)
+- **Titre** : Figure 5.3-11 : Effectifs de départs et pension moyenne brute par génération des retraités de droit direct du régime salarié de l’Ircantec ayant liquidé en 2018 (flux)
 
 |  |  | Effectifs de retraités ayant liquidé en 2018 | Durée de cotisation moyenne (1) (en année) | Pension moyenne annuelle (2) (en euros) |
 | --- | --- | --- | --- | --- |
@@ -16708,20 +15866,17 @@ Figure 5.3-11 : Effectifs de départs et pension moyenne brute par génération 
 | › | Hommes | 7 571 | 4,2 | 640 |
 | 1958 |  |  |  |  |
 | › | Femmes | 6 474 | 6,4 | 735 |
+
+- **Source** : L’Ircantec.
+- **Champ** : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici portent sur les liquidations de droit direct à l’Ircantec en 2018, uniquement pour le régime salariés (hors régime des élus locaux donc).
+- **Note** : les générations 1946 (72 ans) à 1958 (60 ans) représentent 99,1 % du flux total de départ en 2018. Les départs des générations 1959 et suivantes représentent 403 personnes.
 <!-- /tableau -->
-
-Source : L’Ircantec.
-
-Champ : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici portent sur les liquidations de droit direct à l’Ircantec en 2018, uniquement pour le régime salariés (hors régime des élus locaux donc).
-
-NB : les générations 1946 (72  ans) à 1958 (60  ans) représentent 99,1 % du flux total de départ en 2018. Les départs des générations 1959 et suivantes représentent 403 personnes.
 
 (1) Durée de cotisation tous employeurs confondus, c’est-à-dire en tant qu’agent de la fonction publique ou du secteur semi-public.
 
 (2) Y compris les capitaux uniques (calcul d’une « pension » équivalente au nombre de points acquis).
 
 <!-- p. 358 -->
-<!-- pied-page: 494 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16729,10 +15884,8 @@ NB : les générations 1946 (72  ans) à 1958 (60  ans) représentent 99,1 % d
 
 ###### 5.3 Montants des pensions dans la fonction publique
 
-###### Figure 5.3-12 : Montant des pensions mensuelles brutes moyennes de droit direct et de droit dérivé versées au SRE, à la CNRACL et au FSPOEIE (stock)
-
 <!-- tableau id=p358-t222 pages=358 -->
-Figure 5.3-12 : Montant des pensions mensuelles brutes moyennes de droit direct et de droit dérivé versées au SRE, à la CNRACL et au FSPOEIE (stock)
+- **Titre** : Figure 5.3-12 : Montant des pensions mensuelles brutes moyennes de droit direct et de droit dérivé versées au SRE, à la CNRACL et au FSPOEIE (stock)
 
 |  |  | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2017 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 | CNRACL (fonction publique SRE (fonction publique de l’État) territoriale et hospitalière) FSPOEIE Pensions civiles (ouvriers d’État) Fonction publique Fonction publique hors La Poste Pensions militaires territoriale hospitalière et Orange › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16749,14 +15902,13 @@ Figure 5.3-12 : Montant des pensions mensuelles brutes moyennes de droit direct 
 | Hommes (1) |  | 865 |  | 875 |  |  | 662 |  | 672 |  | 625 |  | 635 |  | 538 | 539 |  | 621 |  | 624 |
 | Femmes (1) |  | 996 |  | 1 001 |  |  | 789 |  | 788 |  | 830 |  | 834 |  | 623 | 622 |  | 658 |  | 659 |
 | Sources : DGFiP – SRE, CNRACL et |  |  | FSPOEIE. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
+<!-- /tableau -->
 
 (1) Conjoint survivant.
 
 <!-- p. 359 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 495 -->
 
 ###### Thème – Retraite
 
@@ -16815,7 +15967,6 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 (3) Y compris accessoires. Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d’invalidité et la prise en compte de la nouvelle bonification indiciaire (NBI) et de l’indemnité mensuelle de technicité (IMT).
 
 <!-- p. 360 -->
-<!-- pied-page: 496 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16823,10 +15974,8 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 
 ###### 5.3 Montants des pensions dans la fonction publique
 
-###### Figure 5.3-14 : Montant des pensions mensuelles brutes moyennes de droit direct et de droit dérivé versées au SRE, à la CNRACL et au FSPOEIE (stock)
-
 <!-- tableau id=p360-t221 pages=360 -->
-Figure 5.3-14 : Montant des pensions mensuelles brutes moyennes de droit direct et de droit dérivé versées au SRE, à la CNRACL et au FSPOEIE (stock)
+- **Titre** : Figure 5.3-14 : Montant des pensions mensuelles brutes moyennes de droit direct et de droit dérivé versées au SRE, à la CNRACL et au FSPOEIE (stock)
 
 | Pensions versées (en euros) | Pensions versées (en euros) | Pensions versées (en euros) | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle moyenne 2018/2009 (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16853,11 +16002,10 @@ Figure 5.3-14 : Montant des pensions mensuelles brutes moyennes de droit direct 
 |  | territoriale |  |  |  |  |  |
 | › | et hospitalière | – de droit dérivé (4) | 621 | 621 | 0,00 | 0,77 |
 | › aleur annuelle moyenne du point d’indice |  |  | 56,20 | 56,23 | 0,05 | 0,27 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Montant moyen de pension y compris accessoires. Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d’invalidité et la prise en compte de la nouvelle bonification indiciaire (NBI) et de l’indemnité mensuelle de technicité (IMT).
 
@@ -16868,16 +16016,13 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de
 (4) Pour les pensions d’orphelins, seules les pensions principales d’orphelins majeurs infirmes sont prises en compte.
 
 <!-- p. 361 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 497 -->
 
 ###### Thème – Retraite
 
 ###### 5.4 Situation financière et démographique des régimes de retraite 5
 
-###### Figure 5.4-1 : Dépenses de pensions du SRE, de la CNRACL et du FSPOEIE
-
 <!-- tableau id=p361-t207 pages=361 -->
-Figure 5.4-1 : Dépenses de pensions du SRE, de la CNRACL et du FSPOEIE
+- **Titre** : Figure 5.4-1 : Dépenses de pensions du SRE, de la CNRACL et du FSPOEIE
 
 | Montants (en millions d’euros) | + | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle moyenne 2018/2008 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -16886,38 +16031,32 @@ Figure 5.4-1 : Dépenses de pensions du SRE, de la CNRACL et du FSPOEIE
 | › | Pensions civiles et militaires de l’État | 52 766 | 53 740 | 1,8 | 2,6 |
 | SPOEIE (ouvriers d’État) |  | 41 839 | 41 853 | 0,7 | 0,9 |
 | NRACL (fonction publique territoriale et hospitalière) |  | 19 436 | 20 393 | 4,9 | 5,1 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE.
+- **Champ** : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL et FSPOEIE.
-
-Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 
 (1) Pour le SRE, Chorus depuis 2012.
 
-###### Figure 5.4-2 : Dépenses et recettes du SRE
-
 <!-- tableau id=p361-t417 pages=361 -->
-Figure 5.4-2 : Dépenses et recettes du SRE
+- **Titre** : Figure 5.4-2 : Dépenses et recettes du SRE
 
 | épenses (en millions d’euros) nsions civiles (y compris les pensions des retraités de La Poste et Orange) nsions militaires llocations temporaires d’invalidité (ATI) épenses de compensation démographique (transferts inter-régimes) ansferts à la Cnav et à l’Ircantec (affiliations rétroactives) ansferts vers la CNRACL : neutralisation de la décentralisation utres dépenses (intérêts moratoires, remboursement trop perçu) | 2017 › 43 016,0 49 611,0 43 139,0 43 540,0 43 243,0 43 327,0 43 014,5 | 2018 › 43 942,4 49 659,5 43 137,8 43 394,5 43 241,9 43 361,3 43 015,2 | Évolution 2018/2017 (en %) › -12,2 -10,5 1-0,8 -26,9 1-0,4 -10,5 -15,9 | Évolution annuelle moyenne 2018/2008 (en %) › -12,9 -11,1 -10,0 -11,7 -12,5 - -1,4 |
 | --- | --- | --- | --- | --- |
 | tal dépenses | 53 880,5 | 54 742,7 | -11,6 | 2,4 |
 | ecettes (en millions d’euros) otisations salariales (y compris rachat d’années d’études) ontributions de l’État employeur (budget général et budgets annexes), ensemble des cotisations ATI ontributions employeurs de La Poste et Orange (1) ontributions établissements publics et autres employeurs de fonctionnaires ansferts inter-régimes : validations de services auxiliaires ecettes de compensation démographique (transferts inter-régimes) ansfert reçu de la CNRACL : neutralisation de la décentralisation utres recettes (dont subventions)(2) | 46 589,0 41 067,0 41 562,0 45 938,0 43 102,0 3 025,0 43 568,0 3 024,0 | 46 751,0 41 315,3 41 373,0 45 959,5 43 122,4 3 024,6 43 565,8 3 027,5 | -12,5 -10,6 -12,1 -10,4 -20,0 1-1,6 1-0,4 -14,6 | -13,7 -12,4 1-9,0 -11,7 1-8,2 -20,2 - -24,4 |
 | tal recettes | 55 875,0 | 56 139,0 | -10,5 | -12,5 |
+
+- **Source** : DGFiP – SRE et DB.
+- **Champ** : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité (ATI).
+- **Note** : les dépenses et recettes du CAS Pensions de 2006 à 2010 ont été reventilées selon la nouvelle nomenclature adoptée pour l’exercice 2011.
 <!-- /tableau -->
-
-Sources : DGFiP – SRE et DB.
-
-Champ : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité (ATI).
-
-NB : les dépenses et recettes du CAS Pensions de 2006 à 2010 ont été reventilées selon la nouvelle nomenclature adoptée pour l’exercice 2011.
 
 (1) Y compris cotisations salariales des agents de La Poste jusqu’en 2009 et y compris contributions exceptionnelles.
 
 (2) Y compris 1 milliard d’euros de fonds de roulement en 2006.
 
 <!-- p. 362 -->
-<!-- pied-page: 498 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16925,45 +16064,39 @@ NB : les dépenses et recettes du CAS Pensions de 2006 à 2010 ont été reventi
 
 ###### 5.4 Situation financière et démographique des régimes de retraite
 
-###### Figure 5.4-3 : Charges et produits de la CNRACL
-
 <!-- tableau id=p362-t207 pages=362 -->
-Figure 5.4-3 : Charges et produits de la CNRACL
+- **Titre** : Figure 5.4-3 : Charges et produits de la CNRACL
 
 | harges (en millions d’euros) estations sociales ompensations ansferts CNRACL – article 59 utres charges harges de gestion courante (dont frais de gestion) harges financières harges exceptionnelles | 2017 › 19 436,0 41 393,1 43 570,3 43 194,3 43 099,9 43 012,3 43 010,1 | 2018 › 20 393,0 41 235,0 43 567,3 43 217,6 43 084,9 43 013,8 43 010,0 | Évolution 2018/2017 (en %) › -14,9 -11,3 1-0,5 -12,0 -15,0 -70,8 -46,7 | Évolution annuelle moyenne 2018/2008 (en %) › -15,1 1-6,6 - -12,9 1-0,4 -52,1 -22,5 |
 | --- | --- | --- | --- | --- |
 | tal charges | 21 695,8 | 22 501,6 | -13,7 | -14,0 |
 | roduits (en millions d’euros) otisations et produits affectés ompensations ansferts CNRACL – article 59 utres produits oduits financiers oduits exceptionnels tal produits | 21 123,3 43 010,0 43 329,5 43 258,0 43 010,4 43 010,0 21 711,2 | 21 255,6 43 016,1 43 362,8 43 304,8 43 010,4 43 010,1 21 929,8 | -10,6 - -10,1 -18,1 1-0,9 --11,0 | -13,5 - - 1-0,2 -38,2 -13,6 |
 | ésultat de l’exercice (en millions d’euros) | 43 015,3 | 43-571,8 |  |  |
+
+- **Source** : CNRACL.
+- **Champ** : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
 
-Source : CNRACL.
-
-Champ : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
-
 <!-- p. 363 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 499 -->
 
 ###### Thème – Retraite
 
 ###### 5.4 Situation financière et démographique des régimes de retraite 5
 
-###### Figure 5.4-4 : Compte de résultat simplifié de l’Ircantec
-
 <!-- tableau id=p363-t207 pages=363 -->
-Figure 5.4-4 : Compte de résultat simplifié de l’Ircantec
+- **Titre** : Figure 5.4-4 : Compte de résultat simplifié de l’Ircantec
 
 | harges (en millions d’euros) estations sociales ompensations versées (1) ansferts Ircantec (2) utres charges (3) harges de gestion courante (dont frais de gestion) harges financières | 2017 › 2 936,3 16,4 -27,5 49,4 105,9 1,4 | 2018 › 3 068,5 22,9 -6,5 48,0 107,3 2,8 | Évolution 2018/2017 (en %) › -14,5 -39,5 n.s. 1-2,8 -11,3 -99,3 | Évolution annuelle moyenne 2018/2013 (en %) › -14,7 1-6,2 n.s. -12,0 -10,4 -23,2 |
 | --- | --- | --- | --- | --- |
 | tal charges | 3 081,9 | 3 243,1 | -15,2 | -14,8 |
 | roduits (en millions d’euros) otisations et produits affectés ompensations reçues utres produits (4) oduits financiers tal produits | 3 493,6 201,5 55,2 279,1 4 029,3 | 3 541,1 224,8 51,0 258,5 4 075,4 | -11,4 -11,6 1-7,5 1-7,4 -11,1 | -14,4 -16,5 -10,5 -25,2 -15,3 |
 | ésultat de l’exercice (en millions d’euros) | 947,4 | 832,3 | -12,1 | -17,4 |
+
+- **Source** : Ircantec. Champ : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici pour l’Ircantec correspondent au périmètre total du régime (régime salariés et régime élus locaux). (1) Il s’agit des versements à l’AGIRC-ARRCO au titre de Pôle emploi, qui ont cours depuis 2014. (2) Les « transferts Ircantec » sont des transferts vers les régimes spéciaux au titre des validations de services de contractuels. (3) Les autres charges comprennent principalement le prélèvement pour le fonds d’action sociale (FAS) et les dotations aux provisions (pour dépréciation des créances). (4) Les autres produits comprennent principalement les produits du fonds d’action sociale (FAS), les reprises de provisions et les profits sur dettes prescrites. n.s. : significatif.
 <!-- /tableau -->
 
-Source : Ircantec. Champ : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici pour l’Ircantec correspondent au périmètre total du régime (régime salariés et régime élus locaux). (1) Il s’agit des versements à l’AGIRC-ARRCO au titre de Pôle emploi, qui ont cours depuis 2014. (2) Les « transferts Ircantec » sont des transferts vers les régimes spéciaux au titre des validations de services de contractuels. (3) Les autres charges comprennent principalement le prélèvement pour le fonds d’action sociale (FAS) et les dotations aux provisions (pour dépréciation des créances). (4) Les autres produits comprennent principalement les produits du fonds d’action sociale (FAS), les reprises de provisions et les profits sur dettes prescrites. n.s. : significatif.
-
 <!-- tableau id=p363-t530 pages=363 -->
-Figure 5.4-5 :Taux de cotisation salarié et de contribution employeur relatifs au SRE, à la CNRACL et au FSPOEIE (en %)
+- **Titre** : Figure 5.4-5 :Taux de cotisation salarié et de contribution employeur relatifs au SRE, à la CNRACL et au FSPOEIE (en %)
 
 |  |  | 2017 | 2018 | Évolution (en point de %) depuis 2012 |
 | --- | --- | --- | --- | --- |
@@ -16976,12 +16109,11 @@ Figure 5.4-5 :Taux de cotisation salarié et de contribution employeur relatifs 
 | › | Taux de cotisation employeur | 134,63 | 134,63 | -1,59 |
 | › | Taux de cotisation salarié | 110,29 | 110,56 | -2,15 |
 | › | Taux de cotisation employeur | 130,65 | 130,65 | -3,33 |
+
+- **Source** : DGFiP – SRE, CNRACL et FSPOEIE. Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
 <!-- /tableau -->
 
-Sources : DGFiP – SRE, CNRACL et FSPOEIE. Champ : Pour la FPE : pensions civiles et militaires de retraite, hors soldes de réserve. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte.
-
 <!-- p. 364 -->
-<!-- pied-page: 500 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Retraite
 
@@ -16989,10 +16121,8 @@ Sources : DGFiP – SRE, CNRACL et FSPOEIE. Champ : Pour la FPE : pensions civil
 
 ###### 5.4 Situation financière et démographique des régimes de retraite
 
-###### Figure 5.4-6 : Évolution du ratio démographique du SRE (pensions civiles uniquement), de la CNRACL, du FSPOEIE et de l’Ircantec au 31 décembre
-
 <!-- tableau id=p364-t217 pages=364 -->
-Figure 5.4-6 : Évolution du ratio démographique du SRE (pensions civiles uniquement), de la CNRACL, du FSPOEIE et de l’Ircantec au 31 décembre
+- **Titre** : Figure 5.4-6 : Évolution du ratio démographique du SRE (pensions civiles uniquement), de la CNRACL, du FSPOEIE et de l’Ircantec au 31 décembre
 
 |  |  |  | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution annuelle moyenne 2018/2008 (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17011,11 +16141,10 @@ Figure 5.4-6 : Évolution du ratio démographique du SRE (pensions civiles uniqu
 | › cantec | Nombre de cotisants |  | 2 940 430 | 2 931 900 | 1-0,3 | -0,7 |
 | › | Nombre de pensionnés |  | 2 066 381 | 2 099 867 | -11,6 | -1,7 |
 | › | Ratio démographique (2) |  | 1,43 | 1,40 | 1- | 1- |
+
+- **Source** : DGFiP – SRE, CNRACL, FSPOEIE et Ircantec.
+- **Champ** : Pour la FPE : pensions civiles de retraite. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte. Pour l’Ircantec : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici pour l’Ircantec correspondent au périmètre total du régime (régime salariés et régime élus locaux).
 <!-- /tableau -->
-
-Sources : DGFiP – SRE, CNRACL, FSPOEIE et Ircantec.
-
-Champ : Pour la FPE : pensions civiles de retraite. Pour la FPT et la FPH : fonctionnaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d’au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l’Ircantec, ne sont pas pris en compte. Pour l’Ircantec : l’Ircantec regroupe deux régimes : le régime des salariés et le régime des élus locaux. Les données présentées ici pour l’Ircantec correspondent au périmètre total du régime (régime salariés et régime élus locaux).
 
 (1) Y compris pensionnés de La Poste et Orange, et hors bénéficiaires d’une allocation temporaire d’invalidité (ATI) seule.
 
@@ -17028,7 +16157,6 @@ Champ : Pour la FPE : pensions civiles de retraite. Pour la FPT et la FPH : fonc
 (5) Concernant 2017, l’effectif des cotisants à la CNRACL est provisoire, l’ensemble des déclarations individuelles n’ayant pas encore été traité à l’heure où est réalisé ce tableau.
 
 <!-- p. 365 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 501 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17045,7 +16173,6 @@ Champ : Pour la FPE : pensions civiles de retraite. Pour la FPT et la FPH : fonc
 ###### Rémunérations dans la fonction publique de l’État 6.4
 
 <!-- p. 367 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 503 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17116,7 +16243,6 @@ Salaires et traitements bruts
 + Cotisations sociales imputées à la charge des employeurs
 
 <!-- p. 368 -->
-<!-- pied-page: 504 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17159,7 +16285,6 @@ Rémunération : dans la comptabilité budgétaire, elle comprend la partie « p
 - la cotisation salariale au régime additionnel de la fonction publique (RAFP) : 5 %. Son assiette comprend les éléments de rémunération de toute nature perçus et non soumis à retenue pour pension (indemnité de résidence, supplément familial de traitement, primes, rémunération des activités accessoires…) dans la limite de 20 % du traitement brut ;
 
 <!-- p. 369 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 505 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17206,7 +16331,6 @@ Les trois sources de progression des rémunérations dans la fonction publique s
 L’évolution du salaire moyen prend en compte à la fois l’évolution de la rémunération des agents présents durant
 
 <!-- p. 370 -->
-<!-- pied-page: 506 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17235,23 +16359,22 @@ L’ensemble des figures présentées dans les fiches thématiques sont disponib
 La rémunération moyenne des personnes en place (RMPP) : cette notion est utilisée pour évaluer l’évolution
 
 <!-- p. 371 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 507 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.1 Dépenses de personnel dans la fonction publique 6
 
 <!-- tableau id=p371-t218 pages=371 -->
-Figure 6.1-1 : Détail de l’ensemble des dépenses de personnel de l’État (titre 2) (en milliards d’euros)
+- **Titre** : Figure 6.1-1 : Détail de l’ensemble des dépenses de personnel de l’État (titre 2) (en milliards d’euros)
 
 | atégories et sous-catégories émunérations d’activité Traitement brut Nouvelle bonification indiciaire (NBI) Indemnité de résidence Supplément familial de traitement Majorations Indemnités indexées Indemnités non indexées Rémunérations d’activité non ventilées otisations et contributions sociales Contributions d’équilibre au CAS Pensions CAS pensions civiles + ATI (1) CAS pensions militaires (1) Contributions au FSPOEIE et au CAS cultes Contribution exceptionnelle au CAS Régime additionnel de la fonction publique (RAFP) Cotisations patronales au FSPOEIE Cotisations retraites autres Cotisations sécurité sociale (hors vieillesse) FNAL + CNAF + CSA Autres (2) restations sociales et allocations diverses Prestations sociales Remboursement transport Capital décès Cessation anticipée d’activité (CAA)(3) Allocation de retour à l’emploi Accidents du travail Autres | 2017 › 72,61 54,78 0,19 1,24 0,91 1,30 8,10 6,09 0,00 › 53,88 42,00 30,88 9,79 1,33 0,00 0,37 0,24 1,58 5,60 3,36 0,74 › 0,72 0,09 0,08 0,02 0,06 0,34 0,10 0,02 | 2018 › 74,48 55,42 0,19 1,24 0,91 1,33 8,11 7,29 0,00 › 54,42 42,35 31,11 9,81 1,43 0,00 0,39 0,22 1,62 5,69 3,39 0,76 › 0,73 0,09 0,08 0,02 0,06 0,36 0,09 0,02 | Dont ministère de la Défense › 10,39 6,48 0,03 0,29 0,16 0,09 2,25 1,09 0,00 › 9,69 8,25 0,67 6,36 1,22 0,00 0,06 0,19 0,05 0,67 0,39 0,08 › 0,28 0,02 0,01 0,00 0,06 0,14 0,06 0,00 | Évolution Évolution annuelle 2018/2017 moyenne 2018/2008 (en %) (en %) › 2,6 1,2 0,8 -0,4 -0,4 2,7 0,0 19,7 › 1,0 0,8 0,7 0,1 8,2 3,9 -6,2 2,5 1,5 1,0 3,1 › 1,8 2,5 1,9 -5,1 -5,9 5,5 -9,1 24,1 | Évolution Évolution annuelle 2018/2017 moyenne 2018/2008 (en %) (en %) › 0,2 -0,1 -1,2 0,8 -0,1 1,2 -1,6 6,4 › 1,9 2,4 2,4 2,2 3,5 0,7 -2,2 4,6 -0,6 0,1 0,8 › -5,5 -1,4 0,4 -9,3 0,1 1,9 -3,8 -23,1 |
 | --- | --- | --- | --- | --- | --- |
 | tal des dépenses de personnel (titre 2) | 127,21 | 129,63 | 20,36 | 1,9 | 0,8 |
 | épenses annexes : nsions civiles, militaires et ouvriers d’État | 55,78 | 56,70 | 0,00 | 1,6 | 2,7 |
 | udget de l’État rt des dépenses de personnel dans le budget de l’État (en %) | 326,38 39,0 | 329,72 39,3 | 0,00 0,0 | 1,0 0,9 | 1,7 -0,9 |
-<!-- /tableau -->
 
-Source : Budget d’exécution, Direction du budget. Traitement DGAFP – Dessi.
+- **Source** : Budget d’exécution, Direction du budget. Traitement DGAFP – Dessi.
+<!-- /tableau -->
 
 Périmètre : Budget général.
 
@@ -17264,7 +16387,6 @@ NB : L’enseignement privé est désormais imputé en titre 2 (dépenses de pe
 (3) L’allocation spécifique de cessation anticipée d’activité concerne uniquement le ministère de la Défense (décrets 2001-1269 du 21 décembre 2001 et 2006-418 du 7 avril 2006) et est comptabilisée avec le CFA. Seuls 80 088 euros ont été versés au titre du CFA en 2009.
 
 <!-- p. 372 -->
-<!-- pied-page: 508 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17343,21 +16465,20 @@ Source : Budget d’exécution, Direction du budget. Traitement DGAFP – Dessi.
 [^0]: 0 % 1 % 2 % 3 % 4 % 5 % 6 % 7 % 8 % 9 % 10 %
 
 <!-- p. 373 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 509 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.1 Dépenses de personnel dans la fonction publique 6
 
 <!-- tableau id=p373-t231 pages=373 -->
-Figure 6.1-4 : Principales composantes des rémunérations d’activité dans la fonction publique de l’État (en milliards d’euros)
+- **Titre** : Figure 6.1-4 : Principales composantes des rémunérations d’activité dans la fonction publique de l’État (en milliards d’euros)
 
 | nnées émunérations principales : Fonctionnaires Contractuels (1) Ouvriers d’État Enseignants de l’enseignement privé sous contrat Militaires Rémunérations à l’acte, à la tâche, à l’heure Autres rémunérations harges connexes à la rémunération principale : Supplément familial de traitement Indemnités de résidence et liées à la mobilité Heures supplémentaires et astreintes dont astreintes Nouvelle bonification indiciaire (NBI) Autres charges connexes dont garantie individuelle de pouvoir d’achat rimes et indemnités : Personnels civils : Indemnités interministérielles (2) indexées sur le point Indemnités interministérielles (2) non indexées sur le point dont prime de fonctions et de résultats (PFR) dont indemnité de fonctions, de sujétions et d’expertise (IFSE) dont abattement indemnitaire primes/points Indemnités ministérielles indexées sur le point Indemnités ministérielles non indexées sur le point Personnels militaires : Indemnités de sujétions pour charges militaires Indemnités de sujétions spéciales Primes de qualification et de technicité Autres indemnités Non réparti | 2017 › 56,54 40,92 3,03 0,51 4,08 7,27 0,27 0,46 › 4,67 0,91 1,65 1,53 0,06 0,19 0,39 0,02 › 11,40 7,72 0,96 1,14 0,03 1,58 -0,31 2,36 3,26 3,68 1,06 1,84 0,75 0,04 0,00 | 2018 › 57,19 41,22 3,37 0,48 4,11 7,28 0,26 0,46 › 4,76 0,91 1,63 1,59 0,06 0,19 0,44 0,01 › 12,52 8,19 0,90 1,58 0,01 1,81 -0,33 2,39 3,33 4,33 1,05 2,47 0,77 0,03 0,00 | Évolution 2018/2017 (en %) › 1,2 0,7 11,2 -6,2 0,6 0,2 -0,9 0,3 › 2,0 -0,4 -1,4 3,9 -3,0 0,8 14,8 -61,2 › 9,9 6,1 -5,9 38,4 -76,1 14,1 8,6 1,0 2,2 17,7 -1,1 34,7 3,6 -1,8 - | Évolution annuelle moyenne 2018/2008 (en %) › -0,1 -0,2 2,2 -4,0 0,5 0,1 -2,0 16,6 › 0,4 -0,1 -0,1 2,1 0,3 -1,2 -1,3 -22,8 › 1,7 - -6,6 20,3 - - - -1,2 4,0 1,9 -0,9 4,1 1,4 -9,0 - |
 | --- | --- | --- | --- | --- |
 | tal rémunérations d’activité | 72,61 | 74,48 | 2,6 | 0,2 |
-<!-- /tableau -->
 
-Source : Budget d’exécution, Direction du budget. Traitement DGAFP – Dessi.
+- **Source** : Budget d’exécution, Direction du budget. Traitement DGAFP – Dessi.
+<!-- /tableau -->
 
 Périmètre : Budget général.
 
@@ -17368,7 +16489,6 @@ NB : Le champ des dépenses de personnel (titre 2) comprend l’enseignement pri
 (2) Les indemnités interministérielles sont communes à plusieurs ministères. Par exemple, l’indemnité d’administration et de technicité, la prime de rendement, l’indemnité de fonction et de résultat, etc.
 
 <!-- p. 374 -->
-<!-- pied-page: 510 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17420,35 +16540,32 @@ APUC (éch. Gauche) APUL (éch. Gauche) ASSO (éch. Gauche) APU (en Md€) APU (
 
 Source : Comptes nationaux annuels, Insee.Traitement DGAFP – Dessi. APUC : Administrations publiques centrales. Les APUC recouvrent le champ de l’État et de ses établissements publics. APUL : Administrations publiques locales. ASSO : Administrations de sécurité sociale, y compris les hôpitaux à financement public. APU : Ensemble des administrations publiques. NB : Les séries de comptes nationaux présentés sont désormais publiées en base 2014, Les données 2017 sont des données semi-définitives et les données 2018 des données provisoires (voir insee.fr).
 
-###### Figure 6.1-6 : Poids des dépenses de rémunération des administrations publiques dans le PIB au sens de la comptabilité nationale
-
 <!-- tableau id=p374-t524 pages=374 -->
-Figure 6.1-6 : Poids des dépenses de rémunération des administrations publiques dans le PIB au sens de la comptabilité nationale
+- **Titre** : Figure 6.1-6 : Poids des dépenses de rémunération des administrations publiques dans le PIB au sens de la comptabilité nationale
 
 | nées penses de rémunération ministrations publiques centrales (1) dont État ministrations publiques locales (2) dont collectivités locales ministrations de sécurité sociale (3) dont organismes dépendant des assurances sociales (4) | 2017* › En part dans En milliards En part du les dépenses d’euros PIB totales (5) › 142,6 621,2 % 2 671,4 % 124,2 541,3 % 2519,7 % › 81,5 355,1 % 3 204,7 % 65,8 286,8 % 2846,2 % › 66,7 290,8 % 1 118,6 % 56,8 247,4 % 6000,4 % | 2018** › En milliards En part du En part dans les d’euros PIB dépenses totales (5) › 145,0 616,1 % 2 694,1 % 126,5 537,4 % 2524,2 % › 82,1 348,7 % 3 151,2 % 66,3 281,7 % 2808,9 % › 67,1 285,3 % 1 104,4 % 57,3 243,6 % 6013,5 % | Évolution 2018/2017 › 1,7 % 1,8 % › 0,7 % 0,7 % › 0,6 % 0,9 % | Évolution anuelle moyenne 2018/2010 › 1,2 % 1,0 % › 2,2 % 2,4 % › 1,7 % 2,0 % |
 | --- | --- | --- | --- | --- |
 | utes administrations publiques | 290,8 1 267,1 % 2 250,3 % | 294,2 1 250,2 % 2 276,4 % | 1,2 % | 1,6 % |
+
+- **Source** : Comptes nationaux annuels, Insee. Traitement DGAFP – Dessi. NB : Les dépenses de rémunération qui figurent dans le tableau ci-dessus intègrent le financement de la charge des pensions. * Résultats semi-définitifs. ** Résultats provisoires. (1) État et organismes divers d’administration centrale. (2) Collectivités locales et organismes divers d’administration locale. (3) Les administrations de sécurité sociale comprennent les régimes d’assurance sociale et les organismes dépendant des assurances sociales (principalement les hôpitaux à financement public). (4) Dont hôpitaux, Pôle emploi, … (5) En part dans les dépenses totales de l’administration concernée. NB : Les séries de comptes nationaux présentés sont désormais publiées en base 2014.
 <!-- /tableau -->
 
-Source : Comptes nationaux annuels, Insee. Traitement DGAFP – Dessi. NB : Les dépenses de rémunération qui figurent dans le tableau ci-dessus intègrent le financement de la charge des pensions. * Résultats semi-définitifs. ** Résultats provisoires. (1) État et organismes divers d’administration centrale. (2) Collectivités locales et organismes divers d’administration locale. (3) Les administrations de sécurité sociale comprennent les régimes d’assurance sociale et les organismes dépendant des assurances sociales (principalement les hôpitaux à financement public). (4) Dont hôpitaux, Pôle emploi, … (5) En part dans les dépenses totales de l’administration concernée. NB : Les séries de comptes nationaux présentés sont désormais publiées en base 2014.
-
 <!-- p. 375 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 511 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.1 Dépenses de personnel dans la fonction publique 6
 
 <!-- tableau id=p375-t231 pages=375 -->
-Figure 6.1-7 : Évolution des dépenses de personnel dans les collectivités locales et leurs groupements à fiscalité propre (en milliards d’euros)
+- **Titre** : Figure 6.1-7 : Évolution des dépenses de personnel dans les collectivités locales et leurs groupements à fiscalité propre (en milliards d’euros)
 
 | Dépenses de personnel (1) égions (2) épartements ommunes roupements à fiscalité propre (3) | 2013 › 3,06 11,83 35,01 6,72 | 2014 › 3,19 12,15 36,43 7,21 | 2015 › 3,27 12,16 36,94 7,75 | 2016(a) › 3,56 11,91 36,93 8,28 | 2017 › 3,69 12,07 37,61 9,04 | 2018*(b) › 3,95 11,92 37,63 9,44 | 2019** › 4,03 11,96 nd nd | Évolution 2018/2017 (en %) › 3,5(c) -0,2(c) 0,0 4,5 | Évolution annuelle moyenne 2018/2003 (en %) › 7,0 2,5 8,4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | nsemble des collectivités locales et de urs groupements à fiscalité propre | 56,63 | 58,98 | 60,12 | 60,68 | 62,41 | 62,95 | nd | 0,9 | 4,3 |
 | épenses totales des collectivités locales t de leurs groupements fiscalité propre (4) | 230,66 | 230,50 | 228,98 | 227,31 | 233,76 | 237,16 | nd | 1,5 | 3,2 |
-<!-- /tableau -->
 
-Sources : DGCL et DGFiP.
+- **Source** : DGCL et DGFiP.
+<!-- /tableau -->
 
 * Résultats provisoires.
 
@@ -17473,7 +16590,6 @@ nd : données non disponibles, non communiquées ou manquantes.
 Note : Les périmètres des collectivités ont changé, ce qui entraîne des ruptures de périmètres. La métropole de Lyon a des compétences habituellement réservées aux départements ; les collectivités territoriales uniques ne sont plus ni des régions ni des départements, mais regroupent les compétences des deux niveaux.
 
 <!-- p. 376 -->
-<!-- pied-page: 512 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17531,15 +16647,15 @@ Les groupements à fiscalité propre regroupent les métropoles, communautés ur
 Depuis 2012 les dépenses sont en opération réelle, elles étaient en opération budgétaire précédemment.
 
 <!-- tableau id=p376-t563 pages=376 -->
-Figure 6.1-9 : Évolution des charges d’exploitation relatives au personnel des établissements publics de santé (en milliards d’euros)
+- **Titre** : Figure 6.1-9 : Évolution des charges d’exploitation relatives au personnel des établissements publics de santé (en milliards d’euros)
 
 | Dépenses de personnel émunérations du personnel non médical émunérations du personnel médical (1) harges de sécurité sociale et de prévoyance (2) pôts, taxes et versements assimilés sur rémunérations utres charges (3) | 2017* › 22,83 7,26 10,96 2,73 2,42 | 2018** › 23,11 7,50 10,82 2,78 2,54 | Évolution 2018/2017 (en %) › 1,2 3,3 -1,3 1,7 5,0 | Évolution annuelle moyenne 2018/2000 (en %) › 1,9 3,9 3,0 2,2 3,8 |
 | --- | --- | --- | --- | --- |
 | nsemble des charges de personnel | 46,20 | 46,75 | 1,2 | 2,5 |
 | épenses totales | 73,44 | 74,00 | 0,8 | 3,0 |
-<!-- /tableau -->
 
-Sources : DGOS et DGFiP.
+- **Source** : DGOS et DGFiP.
+<!-- /tableau -->
 
 * Chiffres définitifs actualisés par rapport à l’édition précédente.
 
@@ -17552,7 +16668,6 @@ Sources : DGOS et DGFiP.
 (3) Les reports de charges correspondant aux dépenses de personnel ne sont plus intégrés.
 
 <!-- p. 377 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 513 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17600,7 +16715,6 @@ Sources : DGOS et DGFiP.
 (1) Y compris les cotisations employeur au titre de la retraite (CNRACL, etc.).
 
 <!-- p. 378 -->
-<!-- pied-page: 514 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17608,10 +16722,8 @@ Sources : DGOS et DGFiP.
 
 ###### 6.2 Évolution du traitement indiciaire
 
-###### Figure 6.2-1 : Bilan de la valeur du point d’indice dans les trois versants de la fonction publique
-
 <!-- tableau id=p378-t222 pages=378 -->
-Figure 6.2-1 : Bilan de la valeur du point d’indice dans les trois versants de la fonction publique
+- **Titre** : Figure 6.2-1 : Bilan de la valeur du point d’indice dans les trois versants de la fonction publique
 
 | Années |  | Date | Évolution | Valeur annuelle de l’indice 100 |
 | --- | --- | --- | --- | --- |
@@ -17631,21 +16743,18 @@ Figure 6.2-1 : Bilan de la valeur du point d’indice dans les trois versants de
 | 2011 | 1er | janvier | 0,00 % | 5 556,35 |
 | 2017 | 1er | février | 0,60 % | 5 623,23 |
 | 2019 | 1er | janvier |  | 5 623,23 |
+
+- **Source** : DGAFP – Dessi.
 <!-- /tableau -->
 
-Source : DGAFP – Dessi.
-
 <!-- p. 379 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 515 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.2 Évolution du traitement indiciaire 6
 
-###### Figure 6.2-2 : Comparaison du minimum de traitement de la fonction publique et du Smic
-
 <!-- tableau id=p379-t207 pages=379 -->
-Figure 6.2-2 : Comparaison du minimum de traitement de la fonction publique et du Smic
+- **Titre** : Figure 6.2-2 : Comparaison du minimum de traitement de la fonction publique et du Smic
 
 | Date | Salaire minimum interprofessionnel de croissance (Smic) | Minimum de traitement de la fonction publique (2) hors indemnité différentielle (3) | Minimum de traitement de la fonction publique (2) y compris indemnité différentielle |
 | --- | --- | --- | --- |
@@ -17670,9 +16779,9 @@ Figure 6.2-2 : Comparaison du minimum de traitement de la fonction publique et d
 | ››› r janvier 2018 | 9,88 1 498,47 1 173,60 | 309 1 447,98 1 157,08 | 309 1 498,47 1 200,23(5) |
 | ››› r octobre 2018 | 9,88 1 498,47 1 187,83 | 309 1 447,98 1 157,08 | 309 1 498,47 1 200,23(5) |
 | ››› r janvier 2019 | 10,03 1 521,22 1 204,19 | 309 1 447,98 1 153,17 | 309 1 521,22 1 215,77(5) |
-<!-- /tableau -->
 
-Source : DGAFP – Dessi.
+- **Source** : DGAFP – Dessi.
+<!-- /tableau -->
 
 (1) Depuis le 1er janvier 2002, il est calculé sur la base de 35 heures hebdomadaires (151,67 heures mensuelles).
 
@@ -17689,7 +16798,6 @@ Pour un agent à temps complet, son montant est égal à la différence entre le
 Pour rappel, la CSG a augmenté de 1,7 point au 1er janvier 2018 d’où une baisse de 11,96 euros du minimum de traitement net (y compris indemnité différentielle). L’augmentation de la CSG a été intégralement compensée par l’indemnité compensatrice de la hausse de la CSG. Son montant ne dépend pas uniquement de la rémunération contemporaine et ne peut donc pas être imputée.
 
 <!-- p. 380 -->
-<!-- pied-page: 516 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -17832,7 +16940,6 @@ Le minimum de traitement est hors indemnité compensatrice de la hausse de la co
 L’augmentation de la CSG a été intégralement compensée par l’indemnité compensatrice de la hausse de la CSG. Son montant ne dépend pas uniquement de la rémunération contemporaine et ne peut donc pas être imputé.
 
 <!-- p. 381 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 517 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18019,7 +17126,6 @@ Champ pour le privé : Salariés du privé et des entreprises publiques, y compr
 Champ pour la fonction publique : Y compris bénéficiaires de contrats aidés, en équivalent temp plein mensualisé. Hors militaires, assistants maternels et familiaux , internes et externes des hôpitaux.
 
 <!-- p. 382 -->
-<!-- pied-page: 518 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18027,10 +17133,8 @@ Champ pour la fonction publique : Y compris bénéficiaires de contrats aidés, 
 
 ###### 6.3 Rémunérations dans les trois versants de la fonction publique
 
-###### Figure 6.3-2 : Rapports interdéciles (D9/D1) de salaires nets mensuels dans la fonction publique par versant et catégorie socioprofessionnelle (PCS-Insee) à partir de 2012
-
 <!-- tableau id=p382-t219 pages=382 -->
-Figure 6.3-2 : Rapports interdéciles (D9/D1) de salaires nets mensuels dans la fonction publique par versant et catégorie socioprofessionnelle (PCS-Insee) à partir de 2012
+- **Titre** : Figure 6.3-2 : Rapports interdéciles (D9/D1) de salaires nets mensuels dans la fonction publique par versant et catégorie socioprofessionnelle (PCS-Insee) à partir de 2012
 
 | Années |  | 2012 | 2013 | 2014 | 2015 | 2016 | Écart 2017 (2017)-(2016) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18050,9 +17154,9 @@ Figure 6.3-2 : Rapports interdéciles (D9/D1) de salaires nets mensuels dans la 
 |  | FPH | 2,20 | 2,19 | 2,16 | 2,16 | 2,18 | 0,00 | 0,00 |
 |  | FPT | 1,99 | 2,00 | 2,01 | 2,00 | 2,01 | 0,00 | 0,00 |
 |  | FPE | 2,40 | 2,38 | 2,39 | 2,40 | 2,42 | 0,00 | 0,00 |
-<!-- /tableau -->
 
-Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+- **Source** : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+<!-- /tableau -->
 
 Champ pour le privé : Salariés du privé et des entreprises publiques, y compris bénéficiaires de contrats aidés. Sont exclus les apprentis, les stagiaires, les salariés agricoles et les salariés des particuliers employeurs. Les données publiées ici sont issues d’une exploitation des DADS complètes.
 
@@ -18071,22 +17175,21 @@ Attention : Les données 2015 pour la FPH ont été corrigées. Par ailleurs, �
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 383 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 519 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.3 Rémunérations dans les trois versants de la fonction publique 6
 
 <!-- tableau id=p383-t229 pages=383 -->
-Figure 6.3-3 : Comparaison des salaires nets mensuels moyens en équivalent temps plein mensualisé et à temps complet dans les trois versants de la fonction publique en 2017 (en euros courants)
+- **Titre** : Figure 6.3-3 : Comparaison des salaires nets mensuels moyens en équivalent temps plein mensualisé et à temps complet dans les trois versants de la fonction publique en 2017 (en euros courants)
 
 |  | FPE (ministères et établissements publics) Évolution Niveau en euros moyen courants (en euros) (en %) | FPE (ministères) Évolution Niveau en euros moyen courants (en euros) (en %) | FPT Évolution Niveau en euros moyen courants (en euros) (en %) | FPH Évolution Niveau en euros moyen courants (en euros) (en %) | Hôpitaux publics Évolution Niveau en euros moyen courants (en euros) (en %) | Établissements médico-sociaux Évolution Niveau en euros moyen courants (en euros) (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Salaire net en équivalent temps plein (1) | 2,1 2 556 | 2,0 2 607 | 2,1 1 944 | 1,3 2 288 | 1,4 2 352 | 1,4 1 846 |
 | › Salaire net des temps complets (2) | 3,2 2 644 | 3,1 2 653 | 2,0 2 002 | 1,4 2 280 | 1,4 2 339 | 1,4 1 851 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitements Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+- **Source** : Siasp, Insee. Traitements Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+<!-- /tableau -->
 
 Hors militaires, assistants maternels et familiaux, internes et externes des hôpitaux.
 
@@ -18095,7 +17198,6 @@ Hors militaires, assistants maternels et familiaux, internes et externes des hô
 (2) Salaires des temps complets : le calcul des salaires moyens est effectué sur les seuls salariés à temps complet.
 
 <!-- p. 384 -->
-<!-- pied-page: 520 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18103,10 +17205,8 @@ Hors militaires, assistants maternels et familiaux, internes et externes des hô
 
 ###### 6.3 Rémunérations dans les trois versants de la fonction publique
 
-###### Figure 6.3-4 : Salaires nets mensuels moyens par catégorie socioprofessionnelle (PCS-Insee) dans les trois versants de la fonction publique en 2017
-
 <!-- tableau id=p384-t220 pages=384 -->
-Figure 6.3-4 : Salaires nets mensuels moyens par catégorie socioprofessionnelle (PCS-Insee) dans les trois versants de la fonction publique en 2017
+- **Titre** : Figure 6.3-4 : Salaires nets mensuels moyens par catégorie socioprofessionnelle (PCS-Insee) dans les trois versants de la fonction publique en 2017
 
 |  | Niveaux mensuels moyens (en euros) › Femmes | Niveaux mensuels moyens (en euros) › Hommes | Niveaux mensuels moyens (en euros) › Ensemble | Évolution 2017/2016 en euros courants (en %) › Femmes | Évolution 2017/2016 en euros courants (en %) › Hommes | Évolution 2017/2016 en euros courants (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18124,9 +17224,9 @@ Figure 6.3-4 : Salaires nets mensuels moyens par catégorie socioprofessionnelle
 | adres ofessions intermédiaires mployés, ouvriers | 4 276 2 321 1 736 | 5 606 2 385 1 754 | 4 876 2 332 1 740 | 1,4 1,0 1,3 | 1,2 0,6 1,1 | 1,1 0,9 1,2 |
 | ecteur privé (en 2016) | 1 969 | 2 431 | 2 238 | nd | nd | nd |
 | adres ofessions intermédiaires mployés, ouvriers | 3 477 2 055 2 028 | 4 377 2 396 2 268 | 4 060 2 241 1 636 | nd nd nd | nd nd nd nd nd nd |  |
-<!-- /tableau -->
 
-Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+- **Source** : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+<!-- /tableau -->
 
 Champ pour le privé : Salariés du privé et des entreprises publiques, y compris bénéficiaires de contrats aidés. Sont exclus les apprentis, les stagiaires, les salariés agricoles et les salariés des particuliers employeurs. Les données publiées ici sont issues d’une exploitation des DADS complètes. Les données 2016 n’étaient pas disponibles au moment de la publication de ce rapport.
 
@@ -18137,14 +17237,13 @@ Hors militaires, assistants maternels et familiaux, internes et externes des hô
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 385 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 521 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.3 Rémunérations dans les trois versants de la fonction publique 6
 
 <!-- tableau id=p385-t229 pages=385 -->
-Figure 6.3-5 : Salaires nets mensuels moyens des fonctionnaires par catégorie hiérarchique, sexe et tranche d’âge en 2017 (en euros courants)
+- **Titre** : Figure 6.3-5 : Salaires nets mensuels moyens des fonctionnaires par catégorie hiérarchique, sexe et tranche d’âge en 2017 (en euros courants)
 
 |  | FPE (ministères et établissements publics) Salaire net Effectifs mensuel (en %) moyen | FPT Salaire net Effectifs mensuel (en %) moyen | FPH Salaire net Effectifs mensuel (en %) moyen | Hôpitaux publics Salaire net Effectifs mensuel (en %) moyen | Établissements médico-sociaux Salaire net Effectifs mensuel (en %) moyen |
 | --- | --- | --- | --- | --- | --- |
@@ -18152,14 +17251,13 @@ Figure 6.3-5 : Salaires nets mensuels moyens des fonctionnaires par catégorie h
 | › Catégorie A Ensemble -30 ans 30-39 ans 40-49 ans 50-59 ans 60 ans et + | 66,2 2 975 4,9 2 000 15,2 2 469 22,8 2 928 18,1 3 433 5,1 4 023 | 9,5 3 385 0,2 2 229 1,7 2 796 3,1 3 328 3,3 3 607 1,2 3 927 | 27,4 2 593 4,4 2 001 9,1 2 282 7,4 2 718 5,4 3 169 1,1 3 810 | 29,6 2 583 4,8 2 001 9,9 2 279 8,0 2 716 5,7 3 162 1,2 3 779 | 10,7 2 818 1,1 1 998 2,8 2 390 3,2 2 747 2,8 3 275 0,8 4 184 |
 | ›› Catégorie B Ensemble -30 ans 30-39 ans 40-49 ans 50-59 ans 60 ans et + | 19,1 2 461 1,2 1 966 4,0 2 202 6,8 2 484 5,5 2 640 1,6 2 784 | 15,1 2 358 0,4 1 811 3,0 2 072 5,1 2 332 5,3 2 524 1,3 2 601 | 20,8 2 359 1,3 1 861 4,6 2 045 6,2 2 350 7,4 2 590 1,3 2 715 | 21,7 2 372 1,4 1 868 4,7 2 056 6,5 2 366 7,7 2 604 1,4 2 729 | 14,0 2 204 0,6 1 720 3,2 1 919 4,5 2 178 4,7 2 416 0,9 2 548 |
 | › Catégorie C Ensemble -30 ans 30-39 ans 40-49 ans 50-59 ans 60 ans et + | 14,6 1 989 0,8 1 819 2,5 1 886 4,4 1 974 5,3 2 040 1,6 2 108 | 75,4 1 789 4,0 1 605 13,6 1 742 23,6 1 797 28,3 1 820 5,9 1 844 | 51,8 1 821 3,6 1 654 11,8 1 740 16,2 1 806 18,1 1 902 2,2 1 963 | 48,8 1 827 3,4 1 657 11,3 1 740 15,1 1 810 16,9 1 915 2,1 1 989 | 75,3 1 788 4,8 1 637 15,4 1 736 24,6 1 789 27,4 1 837 3,1 1 831 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitements Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+- **Source** : Siasp, Insee. Traitements Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+<!-- /tableau -->
 
 Champ pour la fonction publique : Salaires en équivalent temps plein mensualisé. Hors militaires, assistants maternels et familiaux, internes et externes des hôpitaux.
 
 <!-- p. 386 -->
-<!-- pied-page: 522 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18168,7 +17266,7 @@ Champ pour la fonction publique : Salaires en équivalent temps plein mensualis�
 ###### 6.3 Rémunérations dans les trois versants de la fonction publique
 
 <!-- tableau id=p386-t231 pages=386 -->
-Figure 6.3-5 (suite) : Salaires nets mensuels moyens des fonctionnaires par catégorie hiérarchique, sexe et tranche d’âge en 2017 (en euros courants)
+- **Titre** : Figure 6.3-5 (suite) : Salaires nets mensuels moyens des fonctionnaires par catégorie hiérarchique, sexe et tranche d’âge en 2017 (en euros courants)
 
 |  | FPE (ministères et établissements publics) Salaire net Effectifs mensuel (en %) moyen | FPT Salaire net Effectifs mensuel (en %) moyen | FPH Salaire net Effectifs mensuel (en %) moyen | Hôpitaux publics Salaire net Effectifs mensuel (en %) moyen | Établissements médico-sociaux Salaire net Effectifs mensuel (en %) moyen |
 | --- | --- | --- | --- | --- | --- |
@@ -18180,23 +17278,20 @@ Figure 6.3-5 (suite) : Salaires nets mensuels moyens des fonctionnaires par cat�
 | › Catégorie A Ensemble -30 ans 30-39 ans 40-49 ans 50-59 ans 60 ans et + | 60,5 3 345 3,4 2 062 11,5 2 699 20,4 3 223 18,8 3 763 6,4 4 346 | 8,3 3 769 0,1 2 370 1,2 3 032 2,9 3 626 2,9 4 025 1,2 4 355 | 22,1 2 910 2,7 2 042 6,1 2 357 6,5 2 889 5,2 3 531 1,7 4 482 | 23,3 2 879 2,9 2 039 6,5 2 346 6,8 2 873 5,4 3 511 1,7 4 429 | 10,2 3 584 0,6 2 212 1,7 2 781 2,9 3 231 3,3 3 850 1,7 4 991 |
 | › Catégorie B Ensemble -30 ans 30-39 ans 40-49 ans 50-59 ans 60 ans et + | 25,3 2 527 1,8 2 013 5,7 2 262 10,2 2 566 6,3 2 759 1,4 2 913 | 12,9 2 480 0,2 1 909 2,2 2 127 4,5 2 418 4,8 2 663 1,2 2 747 | 18,6 2 423 1,2 1 904 4,0 2 086 5,5 2 393 6,4 2 668 1,5 2 831 | 18,5 2 448 1,3 1 909 4,0 2 105 5,4 2 425 6,3 2 700 1,5 2 860 | 19,6 2 200 0,5 1 772 4,2 1 915 6,4 2 136 6,9 2 387 1,5 2 559 |
 | › Catégorie C Ensemble -30 ans 30-39 ans 40-49 ans 50-59 ans 60 ans et + | 13,9 2 095 0,9 1 877 2,8 1 970 4,7 2 108 4,4 2 176 1,0 2 228 | 78,8 1 901 4,7 1 655 15,3 1 832 24,9 1 918 28,9 1 946 5,0 1 996 | 59,3 1 835 3,2 1 631 12,2 1 708 18,4 1 807 22,3 1 926 3,2 2 054 | 58,2 1 839 3,2 1 632 12,1 1 708 17,9 1 809 21,7 1 932 3,3 2 067 | 70,2 1 807 3,5 1 620 12,9 1 712 23,0 1 790 27,8 1 875 3,0 1 927 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitements Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+- **Source** : Siasp, Insee. Traitements Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi.
+<!-- /tableau -->
 
 Champ pour la fonction publique : Salaires en équivalent temps plein mensualisé. Hors militaires, assistants maternels et familiaux, internes et externes des hôpitaux.
 
 <!-- p. 387 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 523 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.3 Rémunérations dans les trois versants de la fonction publique 6
 
-###### Figure 6.3-6 et 6.3-7 : Évolution annuelle du salaire moyen par équivalent temps plein dans les trois versants de la fonction publique
-
 <!-- tableau id=p387-t222 pages=387 -->
-Figure 6.3-6 et 6.3-7 : Évolution annuelle du salaire moyen par équivalent temps plein dans les trois versants de la fonction publique
+- **Titre** : Figure 6.3-6 et 6.3-7 : Évolution annuelle du salaire moyen par équivalent temps plein dans les trois versants de la fonction publique
 
 | Évolutions en % | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18230,12 +17325,11 @@ Figure 6.3-6 et 6.3-7 : Évolution annuelle du salaire moyen par équivalent tem
 | › Salaire moyen net 0,2 Établissements médico-sociaux |  | -1,7 | -0,2 | -0,4 | 0,4 | 0,9 | 0,5 | 0,4 |
 | › Salaire moyen brut | 3,5 | -0,7 | -1,3 | 0,2 | 0,9 | 1,1 | 0,5 | 0,7 |
 | › Salaire moyen net | 3,9 | -1,8 | -1,7 | -0,2 | 0,4 | 0,8 | 0,2 | 0,3 |
+
+- **Source** : Siasp, Insee. Traitement Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : France métropolitaine jusqu’en 2009. Hors militaires. FPT : Hors militaires, assistants maternels et familiaux. FPH : Hors internes, externes des hôpitaux, assistants maternels et familiaux. Note : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution du salaire brut apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009 et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point). Attention : Les données 2015 pour la FPH ont été corrigées. Par ailleurs, à partir de 2015, la méthode de calcul des salaires a été revue et améliorée (voir encadré 1 de la vue « Les rémunérations dans la fonction publique » du Rapport annuel sur l’état de la fonction publique – édition 2017) sans impact global, mais modifiant certains niveaux pour des catégories fines.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : France métropolitaine jusqu’en 2009. Hors militaires. FPT : Hors militaires, assistants maternels et familiaux. FPH : Hors internes, externes des hôpitaux, assistants maternels et familiaux. Note : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution du salaire brut apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009 et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point). Attention : Les données 2015 pour la FPH ont été corrigées. Par ailleurs, à partir de 2015, la méthode de calcul des salaires a été revue et améliorée (voir encadré 1 de la vue « Les rémunérations dans la fonction publique » du Rapport annuel sur l’état de la fonction publique – édition 2017) sans impact global, mais modifiant certains niveaux pour des catégories fines.
-
 <!-- p. 388 -->
-<!-- pied-page: 524 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18244,7 +17338,7 @@ Source : Siasp, Insee. Traitement Insee, Drees, DGCL – Département des étude
 ###### 6.3 Rémunérations dans les trois versants de la fonction publique
 
 <!-- tableau id=p388-t234 pages=388 -->
-Figure 6.3-8 et 6.3-9 : Évolution annuelle de la rémunération moyenne des personnes en place (*) (RMPP) dans les trois versants de la fonction publique (en %)
+- **Titre** : Figure 6.3-8 et 6.3-9 : Évolution annuelle de la rémunération moyenne des personnes en place (*) (RMPP) dans les trois versants de la fonction publique (en %)
 
 | Années en euros courants FPE (ministères) | 2010 | 2011 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18276,9 +17370,9 @@ Figure 6.3-8 et 6.3-9 : Évolution annuelle de la rémunération moyenne des per
 | › RMPP nette Établissements médico-sociaux | 1,0 | -0,4 |  | 0,2 | 1,0 | 1,5 | 1,9 | 1,6 | 1,3 |
 | › RMPP brute | 0,7 |  | 0,8 | 0,9 | 1,2 | 1,8 | 2,1 | 1,4 | 1,4 |
 | › RMPP nette | 1,3 | -0,4 |  | 0,6 | 0,9 | 1,4 | 1,2 | 1,0 | 1,0 |
-<!-- /tableau -->
 
-Source : Siasp, Insee. Traitement Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : Hors militaires. FPT : Hors militaires, assistants maternels et familiaux. FPH : Hors internes, externes des hôpitaux, assistants maternels et familiaux. (*) Agents présents 24 mois consécutifs chez le même employeur avec la même quotité de travail. Note : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution du salaire brut apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009 et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point). Attention : Les données 2015 pour la FPH ont été corrigées. Par ailleurs, à partir de 2015, la méthode de calcul des salaires a été revue et améliorée (voir encadré 1 de la vue « Les rémunérations dans la fonction publique » du Rapport annuel sur l’état de la fonction publique – édition 2017) sans impact global, mais modifiant certains niveaux pour des catégories fines.
+- **Source** : Siasp, Insee. Traitement Insee, Drees, DGCL – Département des études et des statistiques locales, DGAFP – Dessi. Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : Hors militaires. FPT : Hors militaires, assistants maternels et familiaux. FPH : Hors internes, externes des hôpitaux, assistants maternels et familiaux. (*) Agents présents 24 mois consécutifs chez le même employeur avec la même quotité de travail. Note : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution du salaire brut apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009 et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point). Attention : Les données 2015 pour la FPH ont été corrigées. Par ailleurs, à partir de 2015, la méthode de calcul des salaires a été revue et améliorée (voir encadré 1 de la vue « Les rémunérations dans la fonction publique » du Rapport annuel sur l’état de la fonction publique – édition 2017) sans impact global, mais modifiant certains niveaux pour des catégories fines.
+<!-- /tableau -->
 
 <!-- p. 389 -->
 
@@ -18343,27 +17437,23 @@ Champ : France (hors Mayotte) y compris bénéficiaires de contrats aidés, en �
 Attention : Les données FPH pour les contractuels ont été modifiées. Les contrats aidés ne sont plus regroupés avec les contractuels pour que les définitions soient homogènes entre les versants.
 
 <!-- p. 391 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 527 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.3 Rémunérations dans les trois versants de la fonction publique 6
 
-###### Figure 6.3-12 : Salaires mensuels moyens des fonctionnaires des corps et emplois de direction et d’encadrement supérieur dans la fonction publique
-
 <!-- tableau id=p391-t220 pages=391 -->
-Figure 6.3-12 : Salaires mensuels moyens des fonctionnaires des corps et emplois de direction et d’encadrement supérieur dans la fonction publique
+- **Titre** : Figure 6.3-12 : Salaires mensuels moyens des fonctionnaires des corps et emplois de direction et d’encadrement supérieur dans la fonction publique
 
 |  | Niveaux de salaire en 2017 (en euros) |
 | --- | --- |
 |  | Part des Salaire brut Salaire net Salaire net primes moyen moyen médian (en %) |
 | › ncadrement supérieur et emplois de direction de la FPE dont : Corps et emplois à la décision du gouvernement : décret de 1985 et assimilés dont : Préfets Secrétaires généraux et directeurs d’administration centrale (1) Recteurs d’académie Cadres dirigeants divers (chefs de services de l’Inspection générale, délégués…) Autres corps de direction de la FPE dont : Chefs de service et sous-directeurs d’administration centrale, décret no 2012-32 Directeurs d’administration territoriale de l’État (1) Encadrement supérieur de la FPE, dont : Corps ENA de conception et management (2) Ingénieurs (3) ncadrement supérieur et emplois de direction de la FPT dont : Emplois de direction de la FPT (4) (5) Encadrement supérieur de la FPT dont : Administrateurs territoriaux dont : Administrateurs généraux et hors classe (1) Administrateurs Ingénieurs territoriaux en chef Ingénieurs en chef généraux et hors classe (1) Ingénieurs en chef de classe normale ncadrement supérieur et emplois de direction de la FPH dont : mplois de direction dont : irecteurs d’hôpital (DH) DH, Emplois fonctionnels (1) DH, Hors classe DH, Classe normale Directeurs d’établissement sanitaire, social et médico-social (D3S) ncadrement supérieur de la FPH dont : Ingénieurs hospitaliers en chef | 7 789 44,8 6 583 6 379 12 473 52,6 10 653 10 461 12 162 50,8 10 369 10 254 13 625 56,3 11 692 11 233 12 861 52,1 10 962 10 780 13 021 52,5 10 986 10 173 9 328 48,0 7 940 7 858 9 959 50,9 8 482 8 499 7 795 40,3 6 576 6 526 6 862 42,2 5 770 5 675 7 539 47,0 6 420 6 277 7 307 43,0 6 189 6 064 6 478 40,6 5 454 5 119 8 076 44,9 6 793 6 567 6 155 39,4 5 183 4 996 6 151 39,5 5 182 5 026 7 364 39,3 6 207 5 980 5 407 39,7 4 554 4 626 6 156 39,4 5 184 4 987 7 149 40,2 6 023 5 957 5 694 38,9 4 793 4 782 7 071 45,9 6 021 5 875 7 313 47,8 6 245 6 133 7 926 48,3 6 773 6 744 10 065 51,8 8 595 8 835 8 152 47,8 6 967 6 887 5 573 47,5 4 763 4 692 6 115 46,6 5 212 5 226 5 817 33,3 4 864 4 705 5 817 33,3 4 864 4 705 |
+
+- **Source** : Siasp, Insee. Traitements DGAFP – Dessi. Champ : France (hors Mayotte) en équivalent temps plein mensualisé. Hors militaires. Note : Les fonctionnaires A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. (1) Attention, les évolutions par rapport aux résultats de 2016 publiés dans le Rapport annuel édition 2018 sont faussées car le périmètre des emplois pris en compte a été modifié (voir tableau 2.4-6). (2) Administrateurs civils, conseillers des affaires étrangères (cadre général) et conseillers des affaires étrangères (cadre d’Orient), sous-préfet du ministère de l’interieur, de la securité et des libertés locales, conseillers économiques. (3) Ingénieurs des mines, ingénieurs des télécommunications, ingénieurs du génie rural, des eaux et des forêts, ingénieurs des ponts et chaussées, ingénieurs des ponts, des eaux et forêts. (4) Comprend les emplois de directeur général des services ou directeur, de directeur adjoint général des services ou directeur adjoint, de directeur général des services techniques et de directeur de services techniques. Les effectifs de directeur général des services et ceux de directeur, directeur adjoint des services ou directeur adjoint, peuvent avoir été légèrement surreprésentés. En effet, les mentions des termes « directeur » et « directeur adjoint » sans le qualificatif « général » peuvent conduire à inclure les directeurs de collectivités qui n’occupent pas un emploi fonctionnel (au sens de l’article 53 de la loi du 26 janvier 1984). (5) Comprend les personnels de la Ville de Paris. Avertissement : Certains emplois sont occupés par un faible nombre d’agents si bien que des évènements individuels ou la mobilité au sein de la catégorie peuvent affecter le salaire moyen de l’ensemble entraînant des évolutions sensibles d’une année sur l’autre.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitements DGAFP – Dessi. Champ : France (hors Mayotte) en équivalent temps plein mensualisé. Hors militaires. Note : Les fonctionnaires A+ d’un corps donné détachés sur un emploi fonctionnel apparaissent ici dans l’emploi de détachement et non pas dans le corps d’origine. (1) Attention, les évolutions par rapport aux résultats de 2016 publiés dans le Rapport annuel édition 2018 sont faussées car le périmètre des emplois pris en compte a été modifié (voir tableau 2.4-6). (2) Administrateurs civils, conseillers des affaires étrangères (cadre général) et conseillers des affaires étrangères (cadre d’Orient), sous-préfet du ministère de l’interieur, de la securité et des libertés locales, conseillers économiques. (3) Ingénieurs des mines, ingénieurs des télécommunications, ingénieurs du génie rural, des eaux et des forêts, ingénieurs des ponts et chaussées, ingénieurs des ponts, des eaux et forêts. (4) Comprend les emplois de directeur général des services ou directeur, de directeur adjoint général des services ou directeur adjoint, de directeur général des services techniques et de directeur de services techniques. Les effectifs de directeur général des services et ceux de directeur, directeur adjoint des services ou directeur adjoint, peuvent avoir été légèrement surreprésentés. En effet, les mentions des termes « directeur » et « directeur adjoint » sans le qualificatif « général » peuvent conduire à inclure les directeurs de collectivités qui n’occupent pas un emploi fonctionnel (au sens de l’article 53 de la loi du 26 janvier 1984). (5) Comprend les personnels de la Ville de Paris. Avertissement : Certains emplois sont occupés par un faible nombre d’agents si bien que des évènements individuels ou la mobilité au sein de la catégorie peuvent affecter le salaire moyen de l’ensemble entraînant des évolutions sensibles d’une année sur l’autre.
-
 <!-- p. 392 -->
-<!-- pied-page: 528 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18371,10 +17461,8 @@ Source : Siasp, Insee. Traitements DGAFP – Dessi. Champ : France (hors Mayotte
 
 ###### 6.4 Rémunérations dans la fonction publique de l’État
 
-###### Figure 6.4-1 : Évolution des salaires nets mensuels moyens dans la fonction publique de l’État (ministères et établissements publics) selon le statut ou la situation d’emploi et la catégorie socioprofessionnelle
-
 <!-- tableau id=p392-t229 pages=392 -->
-Figure 6.4-1 : Évolution des salaires nets mensuels moyens dans la fonction publique de l’État (ministères et établissements publics) selon le statut ou la situation d’emploi et la catégorie socioprofessionnelle
+- **Titre** : Figure 6.4-1 : Évolution des salaires nets mensuels moyens dans la fonction publique de l’État (ministères et établissements publics) selon le statut ou la situation d’emploi et la catégorie socioprofessionnelle
 
 |  | Effectifs utilisés pour le calcul des salaires (volume en EQTP) | Salaires nets moyens en 2017(1) (en euros) | Évolution 2017/2016 (en %) | RMPP nette (3) 2017/2016 |
 | --- | --- | --- | --- | --- |
@@ -18382,21 +17470,18 @@ Figure 6.4-1 : Évolution des salaires nets mensuels moyens dans la fonction pub
 | › Ensemble dont : enseignants dont : non-enseignants | 100,0 2029,1 -0,1 46,3 938,6 0,0 53,7 1 090,5 -0,3 | 2 556 2 626 2 496 | 1,0 0,8 1,6 1,2 0,5 0,5 | 64,0 2,4 27,0 67,8 3,1 23,2 60,8 1,8 30,7 |
 | ›› PCS cadres et professions intellectuelles supérieures dont : Fonctionnaires de catégorie A+(5) dont enseignants (6) dont police (7) Fonctionnaires de catégorie A (à l’exception des A+) dont enseignants (8) dont police (9) Contractuels dont enseignants (10) Autres catégories et statuts dont enseignants (11) | 36,2 735,2 -0,7 5,1 104,0 0,3 2,7 55,5 -0,4 0,1 1,6 0,0 22,5 455,6 -0,9 15,2 308,3 -1,0 0,2 3,9 0,0 4,1 82,6 -1,4 0,7 13,9 1,5 4,6 92,6 0,3 4,5 91,2 0,2 | 3 138 4 310 3 767 5 820 3 117 2 865 4 303 2 646 2 000 2 367 2 330 | 0,8 0,4 0,4 0,0 0,2 -0,8 0,8 -0,5 0,8 0,6 0,9 0,6 0,3 0,7 0,8 -0,3 -0,3 -0,3 1,4 1,1 1,3 1,2 | 66,8 2,2 32,1 71,3 1,9 34,8 71,9 1,7 37,0 57,2 2,4 34,7 72,2 2,2 31,5 73,9 2,3 32,2 81,6 0,7 46,7 34,6 1,7 40,3 24,3 1,4 48,9 64,0 3,1 28,0 64,6 3,2 28,0 |
 | ›› PCS professions intermédiaires dont : Fonctionnaires de catégorie A dont enseignants (12) dont police (13) Fonctionnaires de catégorie B dont personnels administratifs et techniques dont enseignants (14) dont pénitentiaire (15) Contractuels dont enseignants (10) Autres catégories et statuts dont enseignants (11) | 39,4 798,6 0,5 21,0 426,9 1,3 19,3 390,7 0,3 0,2 4,4 -8,3 8,9 180,7 -2,2 7,2 146,3 2,7 0,1 2,2 -21,4 0,1 1,2 9,1 6,1 124,3 3,0 1,8 35,9 9,5 2,4 48,4 -2,0 2,0 40,7 -1,2 | 2 341 2 497 2 475 3 571 2 439 2 441 2 257 2 932 1 837 2 012 2 296 2 152 | 1,8 1,7 2,5 2,3 2,8 2,4 0,6 1,3 0,7 1,2 0,3 0,2 1,7 1,6 2,2 1,4 0,6 -0,2 1,8 -3,0 3,2 2,7 3,7 3,0 | 62,4 3,3 19,1 67,9 3,9 14,3 67,1 4,0 13,1 79,3 1,7 38,2 72,5 1,9 24,1 72,6 1,7 24,7 72,7 3,0 26,9 69,9 3,7 19,0 30,1 1,7 44,8 30,4 3,5 34,9 75,2 4,4 10,2 73,7 4,9 7,1 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France (hors Mayotte). Hors militaires, y compris bénéficiaires de contrats aidés. (1) Les salaires sont exprimés en équivalent temps plein mensualisé, voir définitions. (2) L’évolution à structure constante consiste à mesurer l’évolution des rémunérations lorsque la structure des effectifs par grade et par échelon est figée au niveau de l’année précédente. Dans le cadre de l’application du protocole parcours professionnels, carrières et rémunérations (PPCR), une partie des grilles indiciaires des fonctionnaires ont été rééchelonnées en 2017. La structure par grade et échelon a dans ce cas été adaptée. (3) Rémunération moyenne nette des personnes présentes les deux années consécutives (24 mois) chez le même employeur et ayant la même quotité de travail les deux années. (4) Inflation y compris tabac (+1,03 %) en 2017. (5) Voir définitions. (6) Par exemple : professeurs d’université et maîtres de conférence. (7) Commissaires de police. (8) Par exemple : professeurs agrégés et certifiés. (9) Par exemple : commandants de police. (10) Emplois occasionnels ou saisonniers majoritairement. Hors enseignants des établissements d’enseignement privé sous contrat. (11) Enseignants des établissements d’enseignement privé sous contrat. (12) Par exemple : professeurs des écoles et professeurs d’enseignement général de collège. (13) Par exemple : capitaines ou lieutenants de police. (14) Par exemple : instituteurs. (15) Corps de commandement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires). (16) Corps d’encadrement et d’application de la Police nationale : gardiens de la paix, brigadiers. (17) Personnel surveillant de l’administration pénitentiaire.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France (hors Mayotte). Hors militaires, y compris bénéficiaires de contrats aidés. (1) Les salaires sont exprimés en équivalent temps plein mensualisé, voir définitions. (2) L’évolution à structure constante consiste à mesurer l’évolution des rémunérations lorsque la structure des effectifs par grade et par échelon est figée au niveau de l’année précédente. Dans le cadre de l’application du protocole parcours professionnels, carrières et rémunérations (PPCR), une partie des grilles indiciaires des fonctionnaires ont été rééchelonnées en 2017. La structure par grade et échelon a dans ce cas été adaptée. (3) Rémunération moyenne nette des personnes présentes les deux années consécutives (24 mois) chez le même employeur et ayant la même quotité de travail les deux années. (4) Inflation y compris tabac (+1,03 %) en 2017. (5) Voir définitions. (6) Par exemple : professeurs d’université et maîtres de conférence. (7) Commissaires de police. (8) Par exemple : professeurs agrégés et certifiés. (9) Par exemple : commandants de police. (10) Emplois occasionnels ou saisonniers majoritairement. Hors enseignants des établissements d’enseignement privé sous contrat. (11) Enseignants des établissements d’enseignement privé sous contrat. (12) Par exemple : professeurs des écoles et professeurs d’enseignement général de collège. (13) Par exemple : capitaines ou lieutenants de police. (14) Par exemple : instituteurs. (15) Corps de commandement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires). (16) Corps d’encadrement et d’application de la Police nationale : gardiens de la paix, brigadiers. (17) Personnel surveillant de l’administration pénitentiaire.
-
 <!-- p. 393 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 529 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.4 Rémunérations dans la fonction publique de l’État 6
 
-###### Figure 6.4-1 (suite) : Évolution des salaires nets mensuels moyens dans la fonction publique de l’État (ministères et établissements publics) selon le statut ou la situation d’emploi et la catégorie socioprofessionnelle
-
 <!-- tableau id=p393-t230 pages=393 -->
-Figure 6.4-1 (suite) : Évolution des salaires nets mensuels moyens dans la fonction publique de l’État (ministères et établissements publics) selon le statut ou la situation d’emploi et la catégorie socioprofessionnelle
+- **Titre** : Figure 6.4-1 (suite) : Évolution des salaires nets mensuels moyens dans la fonction publique de l’État (ministères et établissements publics) selon le statut ou la situation d’emploi et la catégorie socioprofessionnelle
 
 | PCS employés et ouvriers dont : Fonctionnaires de catégorie B dont police (16) Fonctionnaires de catégorie C dont personnels administratifs et techniques dont pénitentiaire (17) Contractuels Autres catégories et statuts | Effectifs utilisés pour le calcul des salaires (volume en EQTP) › Structure des 2017 Évolution effectifs (en 2017/2016 2017 milliers) (en %) (en %) › 24,3 492,2 -0,5 5,1 103,8 5,2 5,0 101,3 2,9 10,7 216,5 -2,8 8,9 179,7 -1,7 1,3 25,8 1,2 6,1 123,2 3,5 0,8 16,2 -10,0 | Salaires nets moyens en 2017(1) (en euros) › 2 040 2 498 2 509 1 989 1 922 2 335 1 859 2 409 | Évolution 2017/2016 (en %) › Salaires moyens À structure (en euros constante (2) constants) › 0,4 0,5 0,1 0,6 0,5 0,6 1,0 0,9 1,0 0,5 0,7 0,6 -3,3 -0,1 2,1 2,3 | RMPP nette (3) 2017/2016 › Proportion Proportion Évolution de la d’agents dont des agents de rémunération la RMPP nette 2016 présents en euros a moins évolué en 2017 constants que l’inflation (4) (en %) (en %) (en %) › 62,4 1,5 31,6 79,5 1,2 35,0 79,6 1,2 35,1 72,8 1,7 27,1 73,3 1,8 25,1 74,1 0,8 42,2 41,7 1,2 41,8 80,2 3,6 14,6 |
 | --- | --- | --- | --- | --- |
@@ -18413,12 +17498,11 @@ Figure 6.4-1 (suite) : Évolution des salaires nets mensuels moyens dans la fonc
 | › Moins de 30 ans 30-39 ans 40-49 ans 50-59 ans 60 ans et plus | 10,5 213,7 0,7 22,6 459,1 -3,4 31,8 645,0 0,7 27,4 555,1 -0,2 7,7 156,2 5,5 | 1 771 2 218 2 598 2 889 3 272 | 1,5 0,9 0,9 1,2 1,0 0,9 0,8 0,5 -0,4 0,2 | 29,3 2,8 33,0 58,1 3,4 22,9 74,2 2,6 25,1 74,3 1,9 29,1 50,2 0,9 38,2 |
 | › Ensemble France métropolitaine | 96,6 1 959,2 -0,2 | 2 527 | 1,0 0,8 | 64,0 2,4 27,1 |
 | › Ensemble DOM | 3,4 69,9 0,7 | 3 382 | 1,2 0,9 | 64,9 2,6 25,6 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France (hors Mayotte). Hors militaires, y compris bénéficiaires de contrats aidés. (1) Les salaires sont exprimés en équivalent temps plein mensualisé, voir définitions. (2) L’évolution à structure constante consiste à mesurer l’évolution des rémunérations lorsque la structure des effectifs par grade et par échelon est figée au niveau de l’année précédente. Dans le cadre de l’application du protocole parcours professionnels, carrières et rémunérations (PPCR), une partie des grilles indiciaires des fonctionnaires ont été rééchelonnées en 2017. La structure par grade et échelon a dans ce cas été adaptée. (3) Rémunération moyenne nette des personnes présentes les deux années consécutives (24 mois) chez le même employeur et ayant la même quotité de travail les deux années. (4) Inflation y compris tabac (+1,03 %) en 2017. (16) Corps d’encadrement et d’application de la Police nationale : gardiens de la paix, brigadiers. (17) Personnel surveillant de l’administration pénitentiaire.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France (hors Mayotte). Hors militaires, y compris bénéficiaires de contrats aidés. (1) Les salaires sont exprimés en équivalent temps plein mensualisé, voir définitions. (2) L’évolution à structure constante consiste à mesurer l’évolution des rémunérations lorsque la structure des effectifs par grade et par échelon est figée au niveau de l’année précédente. Dans le cadre de l’application du protocole parcours professionnels, carrières et rémunérations (PPCR), une partie des grilles indiciaires des fonctionnaires ont été rééchelonnées en 2017. La structure par grade et échelon a dans ce cas été adaptée. (3) Rémunération moyenne nette des personnes présentes les deux années consécutives (24 mois) chez le même employeur et ayant la même quotité de travail les deux années. (4) Inflation y compris tabac (+1,03 %) en 2017. (16) Corps d’encadrement et d’application de la Police nationale : gardiens de la paix, brigadiers. (17) Personnel surveillant de l’administration pénitentiaire.
-
 <!-- p. 394 -->
-<!-- pied-page: 530 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18426,10 +17510,8 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France (hors Mayotte)
 
 ###### 6.4 Rémunérations dans la fonction publique de l’État
 
-###### Figure 6.4-2 complément : Salaires annuels moyens en euros par catégorie socio-professionnelle (1) des fonctionnaires civils et militaires employés à temps plein dans les ministères en métropole en 2017
-
 <!-- tableau id=p394-t235 pages=394 -->
-Figure 6.4-2 complément : Salaires annuels moyens en euros par catégorie socio-professionnelle (1) des fonctionnaires civils et militaires employés à temps plein dans les ministères en métropole en 2017
+- **Titre** : Figure 6.4-2 complément : Salaires annuels moyens en euros par catégorie socio-professionnelle (1) des fonctionnaires civils et militaires employés à temps plein dans les ministères en métropole en 2017
 
 | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Traitement brut Montant (2) de base (2) | Traitement brut Montant (2) de base (2) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Taux de primes (4) (en %) | Taux de primes (4) (en %) | Salaire Salaire net brut (2) global (2)(5) | Salaire Salaire net brut (2) global (2)(5) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18446,21 +17528,18 @@ Figure 6.4-2 complément : Salaires annuels moyens en euros par catégorie socio
 | ›› Juridiction, inspection, contrôle et expertise (8) |  | 0,8 | 11,2 | 51341 | 30944 | 8 | 37,0 | 60,3 |  | 83638 | 70394 |
 | ›› Enseignement supérieur, recherche et assimilés (9) |  | 0,3 | 4,8 | 49424 | 8695 | 1045 | 14,7 | 17,6 |  | 59328 | 48748 |
 | › Cadres de catégorie A (à l’exception des A+) (hors militaires) dont : Attachés et inspecteurs dont attachés et inspecteurs principaux et hors classe Ingénieurs de l’État et assimilés (hors ingénieurs militaires)(10) Professeurs certifiés et agrégés Autres enseignants de catégorie A Police (commandants) Autres cadres de catégorie A (hors militaires)(11) |  | 26,2 3,8 0,9 1,1 18,4 0,1 0,3 2,5 | 363,9 53,3 12,6 15,2 256,1 1,1 3,8 34,5 | 35 290 33 650 39 208 34 353 34 769 39 457 42 117 41 238 | 8 896 17 543 23 201 25 024 5 598 3 211 20 347 11 845 | 2 075 52 66 72 2 914 139 854 29 | 19,8 33,8 36,6 41,5 13,6 7,3 31,9 22,0 |  | 25,2 52,1 59,2 72,8 16,1 8,1 48,3 28,7 | 44 981 51 966 63 425 60 347 41 146 43 694 63 701 53 895 | 37 053 43 395 53 258 51 056 33 698 35 624 51 280 44 490 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropolitaine. Fonctionnaires civils et militaires des ministères de l’État, travaillant à temps plein. Les volontaires et les élèves militaires sont exclus. (1) Voir définitions. (2) Exprimés en équivalent temps plein annualisé. (3) Rémunérations imposables (autres que le traitement, l’indemnité de résidence et le supplément familial de traitement), soit les primes, indemnités diverses et rémunérations d’activité diverses. (4) La part des primes est égale au quotient des primes par le salaire brut ; le taux de primes est égal au quotient des primes par le traitement indiciaire brut. (5) Rémunération nette totale, soit le traitement brut de base, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités, moins le total des cotisations sociales obligatoires, la CSG et la CRDS. (6) Voir définitions. (7) Regroupe les emplois à la décision du gouvernement et assimilés, les autres corps et emplois d’encadrement et de direction (par exemple les dirigeants d’administration centrale). (8) Regroupe les corps ENA des juridictions administratives et financières (dont la Cour des comptes), les corps des juridictions judiciaires (dont les magistrats) ainsi que les corps d’inspection et de contrôle. (9) Regroupe les chercheurs, les professeurs de l’enseignement supérieur, les maîtres de conférence, les inspecteurs de l’enseignement. (10) Par exemple : ingénieurs des travaux publics de l’État. (11) Par exemple : conseillers principaux d’éducation.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropolitaine. Fonctionnaires civils et militaires des ministères de l’État, travaillant à temps plein. Les volontaires et les élèves militaires sont exclus. (1) Voir définitions. (2) Exprimés en équivalent temps plein annualisé. (3) Rémunérations imposables (autres que le traitement, l’indemnité de résidence et le supplément familial de traitement), soit les primes, indemnités diverses et rémunérations d’activité diverses. (4) La part des primes est égale au quotient des primes par le salaire brut ; le taux de primes est égal au quotient des primes par le traitement indiciaire brut. (5) Rémunération nette totale, soit le traitement brut de base, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités, moins le total des cotisations sociales obligatoires, la CSG et la CRDS. (6) Voir définitions. (7) Regroupe les emplois à la décision du gouvernement et assimilés, les autres corps et emplois d’encadrement et de direction (par exemple les dirigeants d’administration centrale). (8) Regroupe les corps ENA des juridictions administratives et financières (dont la Cour des comptes), les corps des juridictions judiciaires (dont les magistrats) ainsi que les corps d’inspection et de contrôle. (9) Regroupe les chercheurs, les professeurs de l’enseignement supérieur, les maîtres de conférence, les inspecteurs de l’enseignement. (10) Par exemple : ingénieurs des travaux publics de l’État. (11) Par exemple : conseillers principaux d’éducation.
-
 <!-- p. 395 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 531 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.4 Rémunérations dans la fonction publique de l’État 6
 
-###### Figure 6.4-2 complément (suite) : Salaires annuels moyens en euros par catégorie socio-professionnelle (1) des fonctionnaires civils et militaires employés à temps plein dans les ministères en métropole en 2017
-
 <!-- tableau id=p395-t235 pages=395 -->
-Figure 6.4-2 complément (suite) : Salaires annuels moyens en euros par catégorie socio-professionnelle (1) des fonctionnaires civils et militaires employés à temps plein dans les ministères en métropole en 2017
+- **Titre** : Figure 6.4-2 complément (suite) : Salaires annuels moyens en euros par catégorie socio-professionnelle (1) des fonctionnaires civils et militaires employés à temps plein dans les ministères en métropole en 2017
 
 | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Effectifs (EQTP) Structure utilisés pour des le calcul effectifs des salaires (en %) (en milliers) | Traitement brut Montant (2) de base (2) | Traitement brut Montant (2) de base (2) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Primes et indemnités (3) dont Part des heures primes (4) sup. (en %) | Taux de primes (4) (en %) | Salaire brut (2) | Salaire net global (2) (5) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18468,12 +17547,11 @@ Figure 6.4-2 complément (suite) : Salaires annuels moyens en euros par catégor
 | Catégorie A dont : Professeurs des écoles Professeurs de lycée professionnel Professeurs de collège d’enseignement général Autres enseignants Police (capitaine et lieutenant) | 25,6 20,1 3,7 0,1 0,1 0,3 | 356,1 279,6 51,6 0,8 0,9 4,2 | 32 020 31 613 33 912 42 015 40 242 34 140 | 3 341 2 441 5 636 3 832 3 482 17 402 | 511 146 2 613 1 362 1 085 919 | 9,2 7,0 14,0 8,3 7,9 33,0 | 10,4 7,7 16,6 9,1 8,7 51,0 | 36 119 34 811 40 326 46 155 44 018 52 724 | 29 456 28 349 33 029 37 590 35 829 42 450 |
 | Catégorie B dont : Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B | 8,8 0,5 0,1 7,1 2,6 0,1 0,9 | 122,6 7,6 1,8 98,9 36,1 1,1 13,2 | 25 678 24 620 29 361 25 650 25 135 30 073 25 632 | 9 010 6 203 2 995 9 355 8 229 12 255 8 611 | 128 502 91 96 109 3 169 | 25,6 19,9 9,1 26,4 24,3 28,4 24,7 | 35,1 25,2 10,2 36,5 32,7 40,7 33,6 | 35 182 31 239 32 913 35 484 33 865 43 086 34 853 | 29 055 25 750 26 780 29 313 28 007 34 426 28 897 |
 | PCS employés et ouvriers (hors militaires) Employés et ouvriers de catégorie B dont : Police (corps d’encadrement et d’application : gardiens de la paix, brigadiers…) dont brigadiers (y. c. chefs et majors) dont gardiens de la paix Employés et ouvriers de catégorie C dont : Adjoints administratifs et adjoints techniques Personnel de surveillance de l’administration pénitentiaire | 17,5 7,0 7,0 3,1 3,9 10,5 8,5 1,7 | 242,7 97,1 97,1 42,4 54,6 145,4 117,8 23,6 | 22 395 24 077 24 075 27 522 21 394 21 254 21 123 22 546 | 9 113 12 040 12 040 13 407 10 977 7 148 6 274 10 814 | 795 988 988 1 010 971 663 278 2 568 | 28,3 32,5 32,5 32,0 33,0 24,7 22,5 31,8 | 40,7 50,0 50,0 48,7 51,3 33,6 29,7 48,0 | 32 167 37 011 37 009 41 877 33 225 28 903 27 857 34 029 | 26 222 29 839 29 836 33 622 26 894 23 780 23 011 27 456 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropolitaine. Fonctionnaires civils et militaires des ministères de l’État, travaillant à temps plein. Les volontaires et les élèves militaires sont exclus. (1) Voir définitions. (2) Exprimés en équivalent temps plein annualisé. (3) Rémunérations imposables (autres que le traitement, l’indemnité de résidence et le supplément familial de traitement), soit les primes, indemnités diverses et rémunérations d’activité diverses. (4) La part des primes est égale au quotient des primes par le salaire brut ; le taux de primes est égal au quotient des primes par le traitement indiciaire brut. (5) Rémunération nette totale, soit le traitement brut de base, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités, moins le total des cotisations sociales obligatoires, la CSG et la CRDS.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropolitaine. Fonctionnaires civils et militaires des ministères de l’État, travaillant à temps plein. Les volontaires et les élèves militaires sont exclus. (1) Voir définitions. (2) Exprimés en équivalent temps plein annualisé. (3) Rémunérations imposables (autres que le traitement, l’indemnité de résidence et le supplément familial de traitement), soit les primes, indemnités diverses et rémunérations d’activité diverses. (4) La part des primes est égale au quotient des primes par le salaire brut ; le taux de primes est égal au quotient des primes par le traitement indiciaire brut. (5) Rémunération nette totale, soit le traitement brut de base, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités, moins le total des cotisations sociales obligatoires, la CSG et la CRDS.
-
 <!-- p. 396 -->
-<!-- pied-page: 532 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18483,10 +17561,8 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi. Champ : France métropolitain
 
 ###### Figure 6.4-3 : Salaires mensuels moyens en euros par catégorie socioprofessionnelle (1)
 
-###### des femmes fonctionnaires civiles de la FPE en 2017
-
 <!-- tableau id=p396-t222 pages=396 -->
-des femmes fonctionnaires civiles de la FPE en 2017
+- **Titre** : des femmes fonctionnaires civiles de la FPE en 2017
 
 | Ensemble | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Effectifs (EQTP) Primes et indemnités (3) Structure utilisés pour Traitement des le calcul des brut de Part des effectifs salaires base (2) Montant (2) primes (4) (en %) (en milliers) (en %) 100,0 892,8 2 549 531 16,9 | Taux de primes (4) (en %) 20,8 | Taux de primes (4) (en %) 20,8 | Salaire brut (2) 3 139 | Salaire net global (2)(5) 2 577 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18513,11 +17589,10 @@ des femmes fonctionnaires civiles de la FPE en 2017
 | Autres enseignants |  | 0,1 | 0,5 | 3 504 |  | 304 |  | 7,9 |  | 8,7 | 3 832 | 3 152 |
 | Police (capitaine et lieutenant) |  | 0,1 | 1,3 | 2 795 | 1 363 |  | 32,1 |  | 48,7 |  | 4 244 | 3 409 |
 | Autres professions intermédiaires de catégorie A |  | 2,5 | 22,6 | 2 528 |  | 491 | 16,0 |  | 19,4 |  | 3 075 | 2 525 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France (hors Mayotte). Fonctionnaires civiles de la fonction publique de l’État.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : France (hors Mayotte). Fonctionnaires civiles de la fonction publique de l’État.
 
 (1) Voir définitions.
 
@@ -18544,7 +17619,6 @@ Champ : France (hors Mayotte). Fonctionnaires civiles de la fonction publique de
 (12) Par exemple : conseillers principaux d’éducation.
 
 <!-- p. 397 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 533 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18552,10 +17626,8 @@ Champ : France (hors Mayotte). Fonctionnaires civiles de la fonction publique de
 
 ###### Figure 6.4-3 (suite) : Salaires mensuels moyens en euros par catégorie socioprofessionnelle (1)
 
-###### des femmes fonctionnaires civiles de la FPE en 2017
-
 <!-- tableau id=p397-t222 pages=397 -->
-des femmes fonctionnaires civiles de la FPE en 2017
+- **Titre** : des femmes fonctionnaires civiles de la FPE en 2017
 
 |  |  | Structure des effectifs (en %) | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Traitement brut de base (2) |  | Montant (2) |  | Primes et indemnités (3) Part des primes (4) (en %) | Taux de primes (4) (en %) | Salaire brut (2) | Salaire net global (2)(5) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18574,11 +17646,10 @@ des femmes fonctionnaires civiles de la FPE en 2017
 | Employés et ouvriers de catégorie C |  | 15,1 | 134,4 | 1 782 |  | 512 |  | 21,9 | 28,7 | 2 332 | 1 924 |
 | Adjoints administratifs et adjoints techniques | 13,7 |  | 122,3 | 1 782 |  | 478 | 20,8 |  | 26,8 | 2 299 | 1 898 |
 | Personnel de surveillance de l’administration pénitentiaire |  | 0,6 | 5,3 | 1 805 |  | 853 | 31,5 |  | 47,2 | 2 707 | 2 185 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France (hors Mayotte). Fonctionnaires civiles de la fonction publique de l’État.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : France (hors Mayotte). Fonctionnaires civiles de la fonction publique de l’État.
 
 (1) Voir définitions.
 
@@ -18591,7 +17662,6 @@ Champ : France (hors Mayotte). Fonctionnaires civiles de la fonction publique de
 (5) Rémunération nette totale, soit le traitement brut de base, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités, moins le total des cotisations sociales obligatoires, la CSG et la CRDS.
 
 <!-- p. 398 -->
-<!-- pied-page: 534 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18599,21 +17669,18 @@ Champ : France (hors Mayotte). Fonctionnaires civiles de la fonction publique de
 
 ###### 6.4 Rémunérations dans la fonction publique de l’État
 
-###### Figure 6.4-4 : Salaires mensuels moyens en euros par catégorie socioprofessionnelle (1) des hommes fonctionnaires civils de la FPE en 2017
-
 <!-- tableau id=p398-t228 pages=398 -->
-Figure 6.4-4 : Salaires mensuels moyens en euros par catégorie socioprofessionnelle (1) des hommes fonctionnaires civils de la FPE en 2017
+- **Titre** : Figure 6.4-4 : Salaires mensuels moyens en euros par catégorie socioprofessionnelle (1) des hommes fonctionnaires civils de la FPE en 2017
 
 | Structure des effectifs (en %) | Structure des effectifs (en %) | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Traitement brut de base (2) | Montant (2) | Montant (2) | Primes et indemnités (3) Part des primes (4) (en %) | Taux de primes (4) (en %) | Salaire brut (2) | Salaire net global (2)(5) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble dont : total enseignants | 100,0 41,6 | 600,4 249,6 | 2 683 3 091 |  | 849 514 | 23,6 14,0 | 31,7 16,6 | 3 597 3 675 | 2 961 3 013 |
 | PCS cadres et professions intellectuelles supérieures dont : Ensemble des cadres de catégorie A (A et A+) dont : Cadres de catégorie A+ (1) Encadrement et direction (6) Inspection, contrôle et expertise (7) Enseignement supérieur, recherche et assimilés (8) | 43,7 43,7 10,5 1,2 0,9 8,4 | 262,4 262,3 63,1 7,3 5,2 50,7 | 3 290 3 290 4 184 4 414 4 595 4 109 | 966 966 1 088 3 568 2 999 536 |  | 22,3 22,3 20,2 44,0 38,9 11,3 | 29,4 29,4 26,0 80,8 65,3 13,1 | 4 332 4 332 5 371 8 110 7 717 4 738 | 3 581 3 581 4 439 6 860 6 506 3 881 |
 | Cadres de catégorie A (à l’exception des A+) Attachés et inspecteurs dont attachés et inspecteurs principaux et hors classe (9) Ingénieurs de l’État (sauf militaires) (10) Professeurs certifiés et agrégés Autres enseignants de catégorie A Police (commandants) Autres cadres de catégorie A (11) | 33,2 4,7 1,1 3,3 20,8 0,2 0,5 3,6 | 199,2 28,5 6,9 19,6 125,0 1,3 3,2 21,6 | 3 007 2 823 3 295 2 827 2 993 3 058 3 517 3 415 | 927 1 546 2 023 1 669 598 331 1 758 1 259 |  | 23,2 34,9 37,4 36,5 16,3 9,5 32,7 26,5 | 30,8 54,8 61,4 59,0 20,0 10,8 50,0 36,9 | 4 003 4 437 5 407 4 568 3 658 3 465 5 379 4 742 | 3 310 3 710 4 545 3 844 3 005 2 847 4 337 3 934 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France (hors Mayotte). Fonctionnaires civils de la fonction publique de l’État.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : France (hors Mayotte). Fonctionnaires civils de la fonction publique de l’État.
 
 (1) Voir définitions.
 
@@ -18638,7 +17705,6 @@ Champ : France (hors Mayotte). Fonctionnaires civils de la fonction publique de 
 (11) Par exemple : conseillers principaux d’éducation.
 
 <!-- p. 399 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 535 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18646,19 +17712,16 @@ Champ : France (hors Mayotte). Fonctionnaires civils de la fonction publique de 
 
 ###### Figure 6.4-4 (suite) : Salaires mensuels moyens en euros par catégorie socioprofessionnelle (1)
 
-###### des hommes fonctionnaires civils de la FPE en 2017
-
 <!-- tableau id=p399-t221 pages=399 -->
-des hommes fonctionnaires civils de la FPE en 2017
+- **Titre** : des hommes fonctionnaires civils de la FPE en 2017
 
 | Structure des effectifs (en %) › PCS professions intermédiaires dont : Professions intermédiaires de catégorie A dont : Professeurs des écoles Professeurs de lycée professionnel Professeurs de collège d’enseignement général Autres enseignants Police (capitaine et lieutenant) Autres professions intermédiaires de catégorie A › Professions intermédiaires de catégorie B Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B › PCS employés et ouvriers dont : Employés et ouvriers de catégorie B Police (corps d’encadrement et d’application : gardiens de la paix, brigadiers…) dont brigadiers (y compris chefs et majors) dont gardiens de la paix | Structure des effectifs (en %) › Professions intermédiaires de catégorie B Greffiers Instituteurs Personnels administratifs et techniques (secrétaires administratifs, contrôleurs et techniciens) dont secrétaires administratifs Corps d’encadrement de l’administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires) Autres professions intermédiaires de catégorie B | Structure des effectifs (en %) | Structure des effectifs (en %) › 28,5 16,7 9,5 5,0 0,1 0,1 0,5 1,5 › 11,6 0,2 0,1 9,6 1,8 0,1 1,6 › 27,8 13,7 13,5 6,2 7,4 | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) › 171,2 100,3 57,1 29,8 0,6 0,7 3,1 9,1 › 69,7 1,2 0,5 57,7 10,8 0,8 9,5 › 166,9 82,4 81,3 37,0 44,3 | Effectifs (EQTP) utilisés pour le calcul des salaires (en milliers) | Traitement brut de base (2) › 2 519 2 775 2 742 2 869 3 483 3 710 2 881 2 526 › 2 163 2 092 2 468 2 152 2 124 2 612 2 181 › 1 896 2 030 2 029 2 304 1 799 | Traitement brut de base (2) | Montant (2) › 633 488 327 576 560 325 1 531 858 › 844 563 337 836 754 1 136 926 › 887 1 027 1 035 1 149 940 | Primes et indemnités (3) Part des primes (4) (en %) | Primes et indemnités (3) Part des primes (4) (en %) › 19,8 14,7 10,5 16,4 13,8 8,0 33,9 25,0 › 27,6 20,9 11,8 27,6 25,8 29,8 29,4 › 31,2 32,8 33,0 32,5 33,4 | Primes et indemnités (3) Part des primes (4) (en %) | Taux de primes (4) (en %) › 25,1 17,6 11,9 20,1 16,1 8,8 53,1 33,9 › 39,0 26,9 13,7 38,8 35,5 43,5 42,5 › 46,8 50,6 51,0 49,9 52,3 | Salaire brut (2) › 3 207 3 323 3 126 3 512 4 068 4 066 4 515 3 435 › 3 052 2 693 2 846 3 033 2 926 3 816 3 154 › 2 843 3 132 3 140 3 533 2 810 | Salaire net global (2)(5) › 2 639 2 723 2 554 2 885 3 332 3 394 3 642 2 857 › 2 528 2 222 2 324 2 510 2 425 3 055 2 636 › 2 318 2 527 2 532 2 840 2 276 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Employés et ouvriers de catégorie C Adjoints administratifs et adjoints techniques Personnel de surveillance de l’administration pénitentiaire |  |  | 13,7 9,6 3,4 |  | 82,1 57,4 20,5 |  | 1 775 1 739 1 915 |  | 722 596 965 |  | 28,4 25,1 32,9 |  | 40,7 34,3 50,4 | 2 544 2 378 2 938 | 2 096 1 971 2 374 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France (hors Mayotte). Fonctionnaires civils de la fonction publique de l’État.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : France (hors Mayotte). Fonctionnaires civils de la fonction publique de l’État.
 
 (1) Voir définitions.
 
@@ -18671,7 +17734,6 @@ Champ : France (hors Mayotte). Fonctionnaires civils de la fonction publique de 
 (5) Rémunération nette totale, soit le traitement brut de base, l’indemnité de résidence, le supplément familial de traitement et les primes et indemnités, moins le total des cotisations sociales obligatoires, la CSG et la CRDS.
 
 <!-- p. 400 -->
-<!-- pied-page: 536 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18680,7 +17742,7 @@ Champ : France (hors Mayotte). Fonctionnaires civils de la fonction publique de 
 ###### 6.4 Rémunérations dans la fonction publique de l’État
 
 <!-- tableau id=p400-t231 pages=400 -->
-Figures 6.4-5 et 6.4-6 : Évolution des prix et des rémunérations (en euros courants) des agents de l’État (et des ministères) en France (en %)
+- **Titre** : Figures 6.4-5 et 6.4-6 : Évolution des prix et des rémunérations (en euros courants) des agents de l’État (et des ministères) en France (en %)
 
 | Années | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18695,13 +17757,11 @@ Figures 6.4-5 et 6.4-6 : Évolution des prix et des rémunérations (en euros co
 | › | dont salaire moyen (brut) des ministères | 1,7 | 1,4 | 0,5 | 0,9 | 0,7 | 0,7 | 2,3 |
 | › | Salaire moyen (net) ensemble civils FPE | 2,0 | 1,2 | 0,1 | 0,3 | 0,4 | 0,4 | 2,1 |
 | › | dont salaire moyen (net) des ministères | 1,6 | 1,0 | 0,2 | 0,6 | 0,3 | 0,3 | 2,0 |
+
+- **Source** : Siasp, Insee.Traitement Insee – DGAFP – Dessi.
+- **Champ** : France (hors Mayotte). Agents civils des ministères et des établissements publics de l’État.
+- **Note** : Le glissement annuel d’une variable au dernier trimestre de l’année (T4) correspond au taux d’évolution (en %) obtenu en rapportant le niveau de la variable en T4 à son niveau au même trimestre de l’année précédente (T4-4).
 <!-- /tableau -->
-
-Source : Siasp, Insee.Traitement Insee – DGAFP – Dessi.
-
-Champ : France (hors Mayotte). Agents civils des ministères et des établissements publics de l’État.
-
-Note : Le glissement annuel d’une variable au dernier trimestre de l’année (T4) correspond au taux d’évolution (en %) obtenu en rapportant le niveau de la variable en T4 à son niveau au même trimestre de l’année précédente (T4-4).
 
 La RMPP est calculée désormais sur le champ des agents présents 24 mois chez le même employeur avec la même quotité de travail.
 
@@ -18716,16 +17776,13 @@ L’effet de structure résulte de l’effet de carrière, toujours positif (du 
 Attention : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution de la RMPP brute apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009, et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point).
 
 <!-- p. 401 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 537 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
 ###### 6.4 Rémunérations dans la fonction publique de l’État 6
 
-###### Figures 6.4-7 et 6.4-8 : Salaires mensuels bruts et nets des agents civils de la FPE et part des primes des fonctionnaires
-
 <!-- tableau id=p401-t220 pages=401 -->
-Figures 6.4-7 et 6.4-8 : Salaires mensuels bruts et nets des agents civils de la FPE et part des primes des fonctionnaires
+- **Titre** : Figures 6.4-7 et 6.4-8 : Salaires mensuels bruts et nets des agents civils de la FPE et part des primes des fonctionnaires
 
 | Années 2010 | 2011 |  | 2012 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18743,16 +17800,13 @@ Figures 6.4-7 et 6.4-8 : Salaires mensuels bruts et nets des agents civils de la
 | › Part des primes y.c. IR et SFT (en % du salaire brut) |  |  |  |  | 21,9 | 22,0 | 22,0 | 22,0 | 21,7 |
 | › Salaire moyen net 2 396 |  | 2 444 |  | 2 473 | 2 477 | 2 484 | 2 495 | 2 505 | 2 556 |
 | › – dont fonctionnaires |  |  |  |  | 2 632 | 2 650 | 2 658 | 2 672 | 2 732 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France (hors Mayotte), hors militaires, exprimés en équivalent temps plein mensualisé.
+- **Note** : Dans la FPE, l’évolution du salaire moyen brut a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi Tepa ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution de la rémunération brute apparaît comme légèrement surévaluée au moment de la mise en place en 2008 et en 2009, et légèrement sous-évaluée lors de sa suppression en 2012 et 2013.
 <!-- /tableau -->
 
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : France (hors Mayotte), hors militaires, exprimés en équivalent temps plein mensualisé.
-
-Note : Dans la FPE, l’évolution du salaire moyen brut a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi Tepa ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution de la rémunération brute apparaît comme légèrement surévaluée au moment de la mise en place en 2008 et en 2009, et légèrement sous-évaluée lors de sa suppression en 2012 et 2013.
-
 <!-- p. 402 -->
-<!-- pied-page: 538 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18788,7 +17842,6 @@ Source : Insee. Traitement Insee – DGAFP – Dessi.
 Champ : Jusqu’en 2009, agents des ministères civils de l’État, France métropolitaine ; à partir de 2010, agents civils des ministères de l’État ou des ministères et des établissements publics de l’État. France (hors Mayotte).
 
 <!-- p. 403 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 539 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18832,7 +17885,6 @@ Champ : Jusqu’en 2009, France métropolitaine, agents des ministères civils d
 Note : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution de la RMPP brute apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009, et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point).
 
 <!-- p. 404 -->
-<!-- pied-page: 540 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18840,19 +17892,16 @@ Note : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a �
 
 ###### 6.4 Rémunérations dans la fonction publique de l’État
 
-###### Figure 6.4-11 : Répartition indiciaire des fonctionnaires civils des ministères et des établissements publics de l’État selon la catégorie hiérarchique et le sexe au 31 décembre 2017
-
 <!-- tableau id=p404-t233 pages=404 -->
-Figure 6.4-11 : Répartition indiciaire des fonctionnaires civils des ministères et des établissements publics de l’État selon la catégorie hiérarchique et le sexe au 31 décembre 2017
+- **Titre** : Figure 6.4-11 : Répartition indiciaire des fonctionnaires civils des ministères et des établissements publics de l’État selon la catégorie hiérarchique et le sexe au 31 décembre 2017
 
 | Indice majoré (1) › 310 10-319 20-329 30-339 40-349 50-359 60-369 70-379 80-399 00-419 20-439 40-459 60-479 80-499 00-549 50-599 00-649 50-699 00-749 749 ors échelle déterminé | Catégorie hiérarchique (2) › A B C › 0 125 1 284 1 237 2 177 1 233 507 775 25 225 6 958 7 026 55 892 113 182 9 498 179 957 137 581 125 294 57 440 84 095 151 500 58 535 7 687 | Catégorie hiérarchique (2) › A B C › 128 8 164 202 12 174 11 473 12 192 8 549 17 798 26 755 28 225 23 455 20 027 26 399 20 121 51 359 20 878 1 450 37 52 0 0 4 590 | Catégorie hiérarchique (2) › A B C › 434 2 756 18 530 35 581 19 041 21 795 18 590 5 721 26 666 22 375 14 857 14 257 10 660 370 1 295 1 0 0 0 0 0 11 639 | Cumulés (en %) › A B C › 0 0 0 0 0 0 0 0 2 3 4 9 20 21 39 52 64 70 78 93 99 100 | Cumulés (en %) › A B C › 0 3 3 7 11 15 18 24 33 43 51 58 67 74 91 98 98 98 98 98 98 100 | Cumulés (en %) › A B C › 0 1 9 25 33 43 51 54 66 76 83 89 94 94 95 95 95 95 95 95 95 100 | Femmes › 423 2 892 12 587 29 099 20 623 19 500 18 134 11 405 46 525 32 618 26 110 62 709 100 654 13 711 156 641 107 064 85 374 31 663 48 718 78 134 20 872 13 351 | Hommes › 687 8 153 7 432 19 918 12 089 15 735 9 523 12 896 32 142 24 964 19 250 27 479 49 613 16 290 76 022 51 431 41 380 25 814 35 438 73 375 37 669 10 578 | Total › 1 110 11 045 20 019 49 017 32 712 35 235 27 657 24 301 78 667 57 582 45 360 90 188 150 267 30 001 232 663 158 495 126 754 57 477 84 156 151 509 58 541 23 929 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | otal | 1 027 208 | 294 028 | 224 568 | 100 | 100 | 100 | 938 807 | 607 878 | 1 546 685 |
+
+- **Source** : Siasp, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France (hors Mayotte). Fonctionnaires sur un poste principal non annexe, présents au 31/12.
 <!-- /tableau -->
-
-Source : Siasp, Insee. Traitement DGAFP – Dessi.
-
-Champ : France (hors Mayotte). Fonctionnaires sur un poste principal non annexe, présents au 31/12.
 
 (1) L’indice majoré correspond à la somme de l’indice majoré et de la bonification indiciaire lorsque le fonctionnaire en bénéficie.
 
@@ -18861,7 +17910,6 @@ Champ : France (hors Mayotte). Fonctionnaires sur un poste principal non annexe,
 Note : En 2017, dans le cadre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations de la fonction publique (PPCR), l’ensemble des agents de catégorie A et C ainsi que les fonctionnaires de catégorie B de la police nationale et de l’administration pénitentiaire et les instituteurs ont bénéficié de la bascule d’une partie de leurs primes en points d’indices. De plus de nombreux corps ont bénéficié de la revalorisation de leurs grilles indiciaires, notamment la quasi-totalité de ceux de l’Éducation nationale et de ceux B-type et C-type.
 
 <!-- p. 405 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 541 -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -18964,7 +18012,6 @@ Champ : Jusqu’en 2009, agents des ministères civils de l’État, France mét
 Lecture : En 2016, le salaire moyen du secteur privé représente 88 % du salaire moyen de la fonction publique de l’État, tandis que le produit intérieur brut (PIB) en volume a augmenté de 1,1 % en euros constants.
 
 <!-- p. 406 -->
-<!-- pied-page: 542 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Dépenses de personnel et rémunérations
 
@@ -19101,7 +18148,6 @@ Sources : Projets annuels de performance, Rapports annuels de performance depuis
 (1) Les données d’exécution budgétaire ne sont disponibles qu’à partir de 2009.
 
 <!-- p. 407 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 543 -->
 
 ###### Thème – Formation
 
@@ -19116,7 +18162,6 @@ Sources : Projets annuels de performance, Rapports annuels de performance depuis
 ###### La formation dans la fonction publique hospitalière 7.3
 
 <!-- p. 409 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 545 -->
 
 ###### Thème – Formation
 
@@ -19168,7 +18213,6 @@ Nombre moyen de jours de formation par agent en fonction : nombre de jours de fo
 Durée moyenne d’une formation : nombre de jours de formation rapporté à l’effectif en formation.
 
 <!-- p. 410 -->
-<!-- pied-page: 546 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Formation
 
@@ -19209,7 +18253,6 @@ L’ensemble des figures présentées dans les fiches thématiques sont reprodui
 Pour 2012, ils ont pu répondre pour la première fois à l’enquête annuelle Formation de la DGAFP. Ils ont transmis dans ce cadre des statistiques sur la formation statutaire ainsi que sur la formation professionnelle des enseignants du premier et du second degré mais correspondant aux
 
 <!-- p. 411 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 547 -->
 
 ###### Thème – Formation
 
@@ -19223,10 +18266,8 @@ Dans les ministères de l’enseignement, le nombre moyen de jours de formation 
 
 Pour l’ensemble des ministères, la part des dépenses de formation professionnelle dans la masse salariale s’établit à 3,4 % en 2017 (3,5 % en 2016).
 
-###### Figure 7.1-1 : Dépenses de formation statutaire et professionnelle dans les ministères
-
 <!-- tableau id=p411-t488 pages=411 -->
-Figure 7.1-1 : Dépenses de formation statutaire et professionnelle dans les ministères
+- **Titre** : Figure 7.1-1 : Dépenses de formation statutaire et professionnelle dans les ministères
 
 |  | 2017 | Évolution des dépenses 2017/2016(2) (en %) |
 | --- | --- | --- |
@@ -19234,18 +18275,16 @@ Figure 7.1-1 : Dépenses de formation statutaire et professionnelle dans les min
 | › inistères hors enseignement Formation statutaire Formation professionnelle Formation statutaire et professionnelle | 1 020,6 4,1 926,8 3,8 1 947,4 7,9 | 4,8 7,4 6,0 |
 | ›› inistères de l’enseignement (1) Formation statutaire Formation professionnelle Formation statutaire et professionnelle | 179,8 0,5 1 174,0 3,2 1 353,8 3,7 | -1,1 -1,4 -1,4 |
 | ›› nsemble Formation statutaire Formation professionnelle Formation statutaire et professionnelle | 1 200,4 2,0 2 100,8 3,4 3 301,2 5,4 | 3,9 2,3 2,9 |
+
+- **Source** : Enquêtes annuelles Formation, DGAFP – Dessi.
+- **Champ** : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
 <!-- /tableau -->
-
-Source : Enquêtes annuelles Formation, DGAFP – Dessi.
-
-Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
 
 (1) Les ministères de l’enseignement comprennent les ministères de l’Éducation nationale et de l’Enseignement supérieur et Recherche.
 
 (2) Les données relatives à l’année 2016 ont été révisées.
 
 <!-- p. 412 -->
-<!-- pied-page: 548 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Formation
 
@@ -19290,7 +18329,6 @@ Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le minis
 (3) Les données relatives à l’année 2016 ont été révisées.
 
 <!-- p. 413 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 549 -->
 
 ###### Thème – Formation
 
@@ -19327,7 +18365,6 @@ Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le minis
 (3) Les données relatives à l’année 2016 ont été révisées.
 
 <!-- p. 414 -->
-<!-- pied-page: 550 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Formation
 
@@ -19336,7 +18373,7 @@ Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le minis
 ###### 7.1 La formation dans les ministères
 
 <!-- tableau id=p414-t231 pages=414 -->
-Figure 7.1-4 : Nombre moyen de jours de formation statutaire et professionnelle par agent dans les ministères selon la catégorie hiérarchique (en nombre de jours par agent)
+- **Titre** : Figure 7.1-4 : Nombre moyen de jours de formation statutaire et professionnelle par agent dans les ministères selon la catégorie hiérarchique (en nombre de jours par agent)
 
 |  | 2017 | Évolution 2017/2016(2) (en %) | Évolution annuelle par rapport à 2007(3) (en %) |
 | --- | --- | --- | --- |
@@ -19367,11 +18404,10 @@ Figure 7.1-4 : Nombre moyen de jours de formation statutaire et professionnelle 
 | › Catégorie B | 5,4 | 3,3 |  |
 | › Catégorie C et ouvriers d’État | 2,4 | -14,6 |  |
 | › Ensemble | 4,0 | -4,6 |  |
+
+- **Source** : Enquêtes annuelles Formation, DGAFP – Dessi.
+- **Champ** : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
 <!-- /tableau -->
-
-Source : Enquêtes annuelles Formation, DGAFP – Dessi.
-
-Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
 
 (1) Les ministères de l’enseignement comprennent les ministères de l’Éducation nationale et de l’Enseignement supérieur et Recherche.
 
@@ -19380,7 +18416,6 @@ Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le minis
 (3) Les concepts de formation ne se recoupent pas entre 2007 et 2017 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008.
 
 <!-- p. 415 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 551 -->
 
 ###### Thème – Formation
 
@@ -19479,7 +18514,6 @@ Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le minis
 (1) Les ministères de l’enseignement comprennent les ministères de l’Éducation nationale et de l’Enseignement supérieur et Recherche.
 
 <!-- p. 416 -->
-<!-- pied-page: 552 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Formation
 
@@ -19488,7 +18522,7 @@ Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le minis
 ###### 7.1 La formation dans les ministères
 
 <!-- tableau id=p416-t229 pages=416 -->
-Figure 7.1-6 : Nombre moyen de jours de formation statutaire et professionnelle par agent selon le ministère et le sexe en 2017 (en nombre de jours par agent)
+- **Titre** : Figure 7.1-6 : Nombre moyen de jours de formation statutaire et professionnelle par agent selon le ministère et le sexe en 2017 (en nombre de jours par agent)
 
 |  | Formation Hommes | Formation Femmes | statutaire Ensemble | Formation Hommes | Femmes | professionnelle Ensemble | Hommes | Total Femmes | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19505,13 +18539,11 @@ Figure 7.1-6 : Nombre moyen de jours de formation statutaire et professionnelle 
 | Ensemble hors enseignement (2) (3) | 5,4 | 5,6 | 5,5 | 3,4 | 3,3 | 3,3 | 8,8 | 9,0 | 8,9 |
 | Enseignement (3) | 1,5 | 0,6 | 0,8 | 3,5 | 3,0 | 3,1 | 5,0 | 3,5 | 4,0 |
 | Total y compris enseignement (2) (3) | 3,6 | 2,0 | 2,6 | 3,4 | 3,1 | 3,2 | 7,0 | 5,1 | 5,8 |
+
+- **Source** : Enquêtes annuelles Formation, DGAFP – Dessi.
+- **Champ** : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 <!-- /tableau -->
-
-Source : Enquêtes annuelles Formation, DGAFP – Dessi.
-
-Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 
 (1) Pour le ministère de la Justice, les données 2017 sont en partie estimées.
 
@@ -19522,29 +18554,24 @@ Note : L’appellation des ministères renvoie à la nomenclature d’exécution
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 417 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 553 -->
 
 ###### Thème – Formation
 
 ###### 7.1 La formation dans les ministères 7
 
-###### Figure 7.1-7 : La formation statutaire et professionnelle par ministère
-
 <!-- tableau id=p417-t207 pages=417 -->
-Figure 7.1-7 : La formation statutaire et professionnelle par ministère
+- **Titre** : Figure 7.1-7 : La formation statutaire et professionnelle par ministère
 
 | faires étrangères et Développement inter-tional griculture, Agroalimentaire et Forêt inistères économiques et financiers (1) lture et Communication éfense vironnement, Énergie et Mer – gement et Habitat durable térieur stice (2) inistères sociaux rvices du Premier ministre (1) rmation interministérielle (3) | Effectifs en formation › 2017 › 8 327 34 252 486 761 36 485 48 173 84 251 733 214 98 047 nd 3 819 11 819 | Effectifs en formation › Évolution 2017/2016(6) (en %) › 9,7 1,3 8,5 7,2 -4,0 -0,2 6,1 -21,4 nd -3,3 2,1 | Effectifs en formation › Évolution annuelle par rapport à 2007(7) (en %) › 5,9 -0,8 -0,8 0,7 -2,6 -6,4 3,6 -1,2 nd -3,6 -8,1 | Nombre de jours de formation › 2017 › 51 633 86 581 1 724 554 89 805 142 801 402 262 1 846 008 850 684 nd 156 019 220 756 | Nombre de jours de formation › Évolution 2017/2016(6) (en %) › -25,4 1,6 14,3 2,5 -5,2 -4,9 -5,4 19,4 nd 0,9 -2,4 | Nombre de jours de formation › Évolution annuelle par rapport à 2007(7) (en %) › 1,0 -5,3 0,5 -1,0 -5,5 -4,0 -1,6 -0,0 nd -0,3 -1,7 | Dépenses totales de formation › 2017 › 18,7 32,8 534,1 42,4 60,1 293,8 640,7 226,4 nd 36,0 54,3 | Dépenses totales de formation › Évolution 2017/2016(6) (en %) › -15,7 2,6 12,2 5,0 -1,4 -3,4 -0,1 40,8 nd 2,2 -1,0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | semble hors enseignement (4) (5) | 1 578 715 | 3,6 | 0,4 | 5 554 210 | 3,6 | -1,2 | 1 947,4 | 6,0 |
 | seignement (5) | 2 124 791 | -0,0 |  | 4 078 572 | -3,0 |  | 1 353,8 | -1,4 |
 | tal y compris enseignement (4) (5) | 3 703 506 | 1,5 |  | 9 632 782 | 0,7 |  | 3 301,2 | 2,9 |
+
+- **Source** : Enquêtes annuelles Formation, DGAFP – Dessi.
+- **Champ** : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 <!-- /tableau -->
-
-Source : Enquêtes annuelles Formation, DGAFP – Dessi.
-
-Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 
 (1) Y compris les données portant sur la formation interministérielle.
 
@@ -19563,7 +18590,6 @@ Note : L’appellation des ministères renvoie à la nomenclature d’exécution
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 418 -->
-<!-- pied-page: 554 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Formation
 
@@ -19571,23 +18597,19 @@ nd : données non disponibles, non communiquées ou manquantes.
 
 ###### 7.1 La formation dans les ministères
 
-###### Figure 7.1-8 : Effectifs en formation et nombre de jours de formation dans le cadre du compte personnel de formation (CPF) par ministère en 2017
-
 <!-- tableau id=p418-t220 pages=418 -->
-Figure 7.1-8 : Effectifs en formation et nombre de jours de formation dans le cadre du compte personnel de formation (CPF) par ministère en 2017
+- **Titre** : Figure 7.1-8 : Effectifs en formation et nombre de jours de formation dans le cadre du compte personnel de formation (CPF) par ministère en 2017
 
 | ffaires étrangères et Développement international griculture, Agroalimentaire et Forêt inistères économiques et financiers ulture et Communication éfense nvironnement, Énergie et Mer – Logement et Habitat durable térieur stice inistères sociaux rvices du Premier ministre | Effectifs en formation › 3 0 1 185 587 266 226 517 382 nd nd | Nombre de jours de formation › 46 0 4 225 1 933 1 007 1 639 1 277 307 nd nd |
 | --- | --- | --- |
 | nsemble hors enseignement (1) (2) | 3 707 | 12 753 |
 | nseignement (2) (3) | 644 | 794 |
 | tal y compris enseignement (1)(2) | 4 351 | 13 547 |
+
+- **Source** : Enquêtes annuelles Formation, DGAFP – Dessi.
+- **Champ** : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 <!-- /tableau -->
-
-Source : Enquêtes annuelles Formation, DGAFP – Dessi.
-
-Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 
 (1) Sans double compte.
 
@@ -19598,16 +18620,13 @@ Note : L’appellation des ministères renvoie à la nomenclature d’exécution
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 419 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 555 -->
 
 ###### Thème – Formation
 
 ###### 7.1 La formation dans les ministères 7
 
-###### Figure 7.1-9 : Part des dépenses de formation statutaire et professionnelle dans la masse salariale par ministère en 2017
-
 <!-- tableau id=p419-t219 pages=419 -->
-Figure 7.1-9 : Part des dépenses de formation statutaire et professionnelle dans la masse salariale par ministère en 2017
+- **Titre** : Figure 7.1-9 : Part des dépenses de formation statutaire et professionnelle dans la masse salariale par ministère en 2017
 
 |  | Formation « Part (en %) » | statutaire « Évolution 2017/2016(4) (en points) » | Formation professionnelle « Part (en %) » | Formation professionnelle « Évolution 2017/2016(4) (en points) » | Ensemble « Part (en %) » | Ensemble « Évolution 2017/2016(4) (en points) » | Part des FS | dépenses 2016 FP | révisées Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19624,13 +18643,11 @@ Figure 7.1-9 : Part des dépenses de formation statutaire et professionnelle dan
 | Ensemble hors enseignement (2)(3) | 4,1 | -0,1 | 3,8 | -0,2 | 17,9 | -0,3 | 4,0 | 3,6 | 17,6 |
 | › Enseignement (3) | 0,5 | -0,0 | 3,2 | -0,2 | 13,7 | -0,2 | 0,5 | 3,4 | 13,9 |
 | Total y compris enseignement (3) | 2,0 | -0,0 | 3,4 | -0,0 | 15,4 | -0,0 | 1,9 | 3,5 | 15,4 |
+
+- **Source** : Enquêtes annuelles Formation, DGAFP – Dessi.
+- **Champ** : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
+- **Note** : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 <!-- /tableau -->
-
-Source : Enquêtes annuelles Formation, DGAFP – Dessi.
-
-Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
-
-Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année.
 
 (1) Pour le ministère de la Justice, les données 2017 sont en partie estimées.
 
@@ -19643,7 +18660,6 @@ Note : L’appellation des ministères renvoie à la nomenclature d’exécution
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 420 -->
-<!-- pied-page: 556 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Formation
 
@@ -19696,7 +18712,6 @@ Figure 7.2-1 : Nombre moyen de jours de formation par agent dans la fonction pub
 Source : CNFPT – Observatoire de la FPT/DGCL, exploitation des Bilans sociaux.
 
 <!-- p. 421 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 557 -->
 
 ###### Thème – Formation
 
@@ -19817,7 +18832,6 @@ Régions
 Source : CNFPT – Observatoire de la FPT/DGCL, exploitation des Bilans sociaux.
 
 <!-- p. 422 -->
-<!-- pied-page: 558 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Formation
 
@@ -19890,7 +18904,6 @@ les statuts particuliers
 Source : CNFPT – Observatoire de la FPT/DGCL, exploitation des Bilans sociaux.
 
 <!-- p. 423 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 559 -->
 
 ###### Thème – Formation
 
@@ -19939,7 +18952,6 @@ En 2017, 2 274  établissements relevant du secteur sanitaire, social et médic
 En 2017, plus de 48 000  départs en formation ont été pris en charge au titre du DPCM (soit une hausse de 17,9 % par rapport à 2016). Ce dispositif a représenté une collecte de 23,2 millions d’euros en 2017 (+4,1 % par rapport à 2016).
 
 <!-- p. 424 -->
-<!-- pied-page: 560 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Formation
 
@@ -19947,10 +18959,8 @@ En 2017, plus de 48 000  départs en formation ont été pris en charge au titr
 
 ###### 7.3 La formation dans la fonction publique hospitalière
 
-###### Figure 7.3-1 : Évolution des fonds collectés par l’ANFH par type de financement
-
 <!-- tableau id=p424-t207 pages=424 -->
-Figure 7.3-1 : Évolution des fonds collectés par l’ANFH par type de financement
+- **Titre** : Figure 7.3-1 : Évolution des fonds collectés par l’ANFH par type de financement
 
 |  | 2017 › (en milliers d’euros) | Évolution annuelle Évolution 2017/2016 | Évolution annuelle Évolution 2017/2016 › (en %) | Évolution annuelle Évolution 2017/2016 › moyenne (en %) |
 | --- | --- | --- | --- | --- |
@@ -19961,7 +18971,7 @@ Figure 7.3-1 : Évolution des fonds collectés par l’ANFH par type de financem
 | Développement professionnel continu médical (DPCM) | 23 188 |  | 4,1 | 12,4(3) |
 | Total | 827 003 |  | 2,4 | 5,1(1) |
 
-Source : Rapports d’activité de l’ANFH.
+- **Source** : Rapports d’activité de l’ANFH.
 <!-- /tableau -->
 
 (1) Depuis 2007 ; (2) Depuis 2009 ; (3) Depuis 2013.
@@ -20004,7 +19014,6 @@ Source : Rapports d’activité de l’ANFH.
 (*) Essentiellement des contrats aidés.
 
 <!-- p. 425 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 561 -->
 
 ###### Thème – Formation
 
@@ -20082,7 +19091,6 @@ A
 Source : Rapports d’activité de l’ANFH.
 
 <!-- p. 426 -->
-<!-- pied-page: 562 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Formation
 
@@ -20090,21 +19098,18 @@ Source : Rapports d’activité de l’ANFH.
 
 ###### 7.3 La formation dans la fonction publique hospitalière
 
-###### Figure 7.3-5 : Évolution du nombre de dossiers de formation et départs financés par type de formation
-
 <!-- tableau id=p426-t219 pages=426 -->
-Figure 7.3-5 : Évolution du nombre de dossiers de formation et départs financés par type de formation
+- **Titre** : Figure 7.3-5 : Évolution du nombre de dossiers de formation et départs financés par type de formation
 
 | 2013 › CFP – VAE – BC Congés de formation profesionnelle (CFP) Validations des acquis de l’expérience (VAE) Bilans de compétence (BC) | 2013 | 2013 › 3 436 1 341 2 924 | 2014 › 3 280 1 320 3 458 | 2015 › 3 271 1 121 3 799 | 2016 › 3 412 1 222 4 476 | 2017 › 2 987 1 194 5 079 | Évolution 2017/2016 (en %) | Évolution 2017/2016 (en %) › -12,5 -2,3 13,5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Études promotionnelles |  | 18 482 | 18 202 | 17 437 | 17 344 | 17 177 |  | -1,0 |
 | Nombre de départs en développement 18 623 professionnel continu médical (DPCM) |  |  | 29 172 | 35 000 | 40 700 | 48 000 |  | 17,9 |
+
+- **Source** : Rapports d’activité de l’ANFH.
 <!-- /tableau -->
 
-Source : Rapports d’activité de l’ANFH.
-
 <!-- p. 427 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 563 -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20127,7 +19132,6 @@ Source : Rapports d’activité de l’ANFH.
 ###### Exposition aux risques professionnels 8.7
 
 <!-- p. 429 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 565 -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20150,7 +19154,6 @@ En 2018, les agents de la fonction publique (hors enseignants), qui occupent le 
 Certains salariés relèvent d’un forfait annuel en jours de travail à effectuer dans l’année (voir infra  A  – Organisation du temps de travail). En 2018, dans la fonction publique (hors enseignants), 8 % des agents sont concernés par ce dispositif contre 12 % dans le secteur privé. Ce pourcentage s’élève à 12 % dans la FPE,
 
 <!-- p. 430 -->
-<!-- pied-page: 566 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20179,7 +19182,6 @@ Enfin, selon les résultats de l’enquête Emploi 2018, les agents de la FPE (
 D’après l’enquête Conditions de travail  – Risques psychosociaux de 2016, seule source permettant la comparaison des données sur les accidents du travail
 
 <!-- p. 431 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 567 -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20216,7 +19218,6 @@ En application des recommandations du rapport Laurent sur le temps de travail (2
 Le CET a été créé dans la FPT par le décret no 2004-878 du 26  août 2004. Le dispositif a été mis en place progressivement en 2005. Le décret no 2010-531 du 20 mai 2010 s’inscrit dans la logique du décret d’août 2009 dans la FPE, mais introduit la nécessité d’une délibération favorable de la collectivité ou de l’établissement local concerné.
 
 <!-- p. 432 -->
-<!-- pied-page: 568 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20251,7 +19252,6 @@ Des données sur les autres causes d’absences au travail peuvent être obtenue
 [^1]: 1 En réponse à la recommandation 33 « définir un tronc commun d’indicateurs sur le temps de travail dans le cadre d’un groupe de travail associant l’Insee, la Dares, la DGAFP, la DGCL et la DGOS » du rapport Laurent (2016).
 
 <!-- p. 433 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 569 -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20304,7 +19304,6 @@ La description des expositions aux risques professionnels a fait l’objet de no
 - Létroublon C., Zilloniz S. (2016), « La durée du travail, principaux indicateurs : en 2015, les salariés à temps complet travaillent 1 652 heures par an », Dares Résultats no 80, décembre 2016.
 
 <!-- p. 434 -->
-<!-- pied-page: 570 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20321,16 +19320,13 @@ L’ensemble des figures présentées dans les fiches thématiques sont reprodui
 - Perronnet S. (2013), « Temps de travail des enseignants du second degré public : pour une heure de cours, une heure de travail en dehors », Note d’information 13.13, Depp, juillet 2013.
 
 <!-- p. 435 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 571 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.1 Organisation du temps de travail 8
 
-###### Figure 8.1-1 : Durées travaillées en 2018 (hors enseignants)
-
 <!-- tableau id=p435-t210 pages=435 -->
-Figure 8.1-1 : Durées travaillées en 2018 (hors enseignants)
+- **Titre** : Figure 8.1-1 : Durées travaillées en 2018 (hors enseignants)
 
 |  | Durée annuelle effective (en heures) › Temps plein | Durée annuelle effective (en heures) › Temps partiel | Durée habituelle hebdomadaire (en heures) › Temps plein | Durée habituelle hebdomadaire (en heures) › Temps partiel | Part des agents/salariés à temps partiel (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -20368,12 +19364,11 @@ Figure 8.1-1 : Durées travaillées en 2018 (hors enseignants)
 | › De 10 à 49 salariés | 1 696 | 1 035 | 38,9 | 24,0 | 16,5 |
 | › De 50 à 500 salariés | 1 701 | 1 066 | 39,3 | 25,3 | 12,9 |
 | › 500 salariés ou plus | 1 719 | 1 171 | 40,0 | 28,0 | 9,1 |
+
+- **Source** : Enquête Emploi 2018, Insee. Traitement DGAFP – Dessi. Champ : France entière (hors Mayotte), salariés. Hors bénéficiaires de contrats aidés. Note : La durée annuelle effective inclut toutes les heures travaillées dans l’emploi principal lors d’une semaine de référence, y compris les heures supplémentaires rémunérées ou non, et exclut les heures non travaillées pour cause de congés annuels, jours fériés, maladie, accident, maternité, paternité, chômage partiel, formation, grève. La durée habituelle hebdomadaire ne préjuge pas de la durée réellement travaillée sur l’année. Elle s’applique à une semaine normale sans événement exceptionnel (jour férié, congé, etc.) et inclut toutes les heures habituellement effectuées. Lecture : Dans la fonction publique (hors enseignants), la durée annuelle effective du travail des agents occupant un emploi à temps plein est de 1 640 heures et celle des agents à temps partiel est de 1 025 heures en 2018. (1) Le temps de travail des enseignants est sous-évalué dans l’enquête Emploi, la durée déclarée par cette population ne tenant pas toujours compte de l’ensemble des heures effectuées en dehors de la salle de classe. D’après l’enquête Emploi du temps 2009-2010 de l’Insee – qui contient un questionnaire spécifiquement adapté à cette population – la durée de travail hebdomadaire des enseignants du premier degré à temps complet s’élève à 44 heures (dont 9h30 à domicile). Les enseignants du second degré déclarent quant à eux exercer 41 heures de travail par semaine d’école (dont 12h36 à domicile) [Notes d’information 13.12 et 13.13 publiées en juillet 2013 par la Depp]. (2) La catégorie « Autres statuts » comprend les assistants maternels et familiaux, les médecins et les apprentis. (3) Voir « La nomenclature FaPFP de familles de métiers de la fonction publique» , Documents et méthodes no 16, DGAFP, 2015. (4) Y compris les salariés dont on ne connaît pas la taille de l’entreprise.
 <!-- /tableau -->
 
-Source : Enquête Emploi 2018, Insee. Traitement DGAFP – Dessi. Champ : France entière (hors Mayotte), salariés. Hors bénéficiaires de contrats aidés. Note : La durée annuelle effective inclut toutes les heures travaillées dans l’emploi principal lors d’une semaine de référence, y compris les heures supplémentaires rémunérées ou non, et exclut les heures non travaillées pour cause de congés annuels, jours fériés, maladie, accident, maternité, paternité, chômage partiel, formation, grève. La durée habituelle hebdomadaire ne préjuge pas de la durée réellement travaillée sur l’année. Elle s’applique à une semaine normale sans événement exceptionnel (jour férié, congé, etc.) et inclut toutes les heures habituellement effectuées. Lecture : Dans la fonction publique (hors enseignants), la durée annuelle effective du travail des agents occupant un emploi à temps plein est de 1 640 heures et celle des agents à temps partiel est de 1 025 heures en 2018. (1) Le temps de travail des enseignants est sous-évalué dans l’enquête Emploi, la durée déclarée par cette population ne tenant pas toujours compte de l’ensemble des heures effectuées en dehors de la salle de classe. D’après l’enquête Emploi du temps 2009-2010 de l’Insee – qui contient un questionnaire spécifiquement adapté à cette population – la durée de travail hebdomadaire des enseignants du premier degré à temps complet s’élève à 44 heures (dont 9h30 à domicile). Les enseignants du second degré déclarent quant à eux exercer 41  heures de travail par semaine d’école (dont 12h36 à domicile) [Notes d’information 13.12 et 13.13 publiées en juillet 2013 par la Depp]. (2) La catégorie « Autres statuts » comprend les assistants maternels et familiaux, les médecins et les apprentis. (3) Voir « La nomenclature FaPFP de familles de métiers de la fonction publique» , Documents et méthodes no 16, DGAFP, 2015. (4) Y compris les salariés dont on ne connaît pas la taille de l’entreprise.
-
 <!-- p. 436 -->
-<!-- pied-page: 572 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20382,7 +19377,7 @@ Source : Enquête Emploi 2018, Insee. Traitement DGAFP – Dessi. Champ : France
 ###### 8.1 Organisation du temps de travail
 
 <!-- tableau id=p436-t230 pages=436 -->
-Figure 8.1-2 : Part des agents déclarant travailler au forfait par sexe et catégorie socioprofessionnelle dans les trois versants de la fonction publique (hors enseignants) (en %)
+- **Titre** : Figure 8.1-2 : Part des agents déclarant travailler au forfait par sexe et catégorie socioprofessionnelle dans les trois versants de la fonction publique (hors enseignants) (en %)
 
 |  | FPE › 2017 | FPE › 2018 | FPT › 2017 | FPT › 2018 | FPH › 2017 | FPH › 2018 | Ensemble de la fonction publique › 2017 | Ensemble de la fonction publique › 2018 | Privé › 2017 | Privé › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20394,40 +19389,34 @@ Figure 8.1-2 : Part des agents déclarant travailler au forfait par sexe et cat�
 | › Cadres et professions intellectuelles supérieures | 17 | 22 | 12 | 13 | 26 | 26 | 17 | 20 | 42 | 45 |
 | › Professions intermédiaires | 8 | 7 | 6 | 5 | 8 | 8 | 7 | 7 | 8 | 9 |
 | › Employés et ouvriers | 8 | 9 | 5 | 4 | 5 | 3 | 5 | 5 | 4 | 3 |
+
+- **Source** : Enquête Emploi, Insee. Traitement DGAFP – Dessi.
+- **Champ** : France entière (hors Mayotte), salariés. Hors bénéficiaires de contrats aidés.
+- **Note** : La durée de travail d’un agent ou salarié peut être déterminée sous la forme d’un forfait en jours. Dans ce cas, il est tenu de travailler un certain nombre de jours dans l’année. Dans l’enquête Emploi, cette question n’est pas forcément bien comprise par tous les agents ou salariés. Il existe donc des marges d’incertitude quant aux résultats présentés.
+- **Lecture** : 14 % des hommes de la FPE travaillent au forfait en 2018 ; ils étaient 12 % en 2017.
 <!-- /tableau -->
 
-Source : Enquête Emploi, Insee. Traitement DGAFP – Dessi.
-
-Champ : France entière (hors Mayotte), salariés. Hors bénéficiaires de contrats aidés.
-
-Note : La durée de travail d’un agent ou salarié peut être déterminée sous la forme d’un forfait en jours. Dans ce cas, il est tenu de travailler un certain nombre de jours dans l’année. Dans l’enquête Emploi, cette question n’est pas forcément bien comprise par tous les agents ou salariés. Il existe donc des marges d’incertitude quant aux résultats présentés.
-
-Lecture : 14 % des hommes de la FPE travaillent au forfait en 2018 ; ils étaient 12 % en 2017.
-
 <!-- tableau id=p436-t494 pages=436 -->
-Figure 8.1-3 : Part des agents au forfait dans les ministères par catégorie hiérarchique et par sexe en 2003 (en %)
+- **Titre** : Figure 8.1-3 : Part des agents au forfait dans les ministères par catégorie hiérarchique et par sexe en 2003 (en %)
 
 | Ministère › Affaires étrangères Agriculture Culture Défense Économie et Finances Éducation nationale Emploi et Solidarité Équipement Intérieur dont Police nationale Jeunesse et Sports Justice dont magistrats Outre-mer Services du Premier ministre | Catégorie hiérarchique › A B C › 92,4 0,9 0,3 53,3 1,8 0,5 40,5 1,5 0,8 0,5 0,3 0,3 57,3 5,4 1,0 - - - 17,0 0,6 0,6 6,0 0,1 0,0 38,8 5,5 0,2 92,3 9,2 0,3 100,0 9,0 3,0 80,9 6,4 0,6 93,5 - - 42,1 0,0 0,0 47,7 3,5 0,2 | Sexe › Femmes › 8,7 6,1 14,1 0,2 5,8 - 3,3 0,5 2,3 1,8 42,5 16,4 93,6 4,7 13,8 | Sexe › Hommes › 26,4 11,3 28,1 0,4 25,1 - 12,3 0,9 2,9 2,0 100,0 15,4 93,4 27,4 28,6 | Ensemble › 15,6 16,3 19,4 0,3 13,3 - 5,7 0,8 2,7 2,0 75,9 16,1 93,5 14,0 20,9 |
 | --- | --- | --- | --- | --- |
 | Total des ministères | 41,7 3,2 0,3 | 4,2 | 8,7 | 6,4 |
 | Total hors Éducation nationale | 47,5 3,8 0,4 | 6,0 | 10,0 | 8,2 |
+
+- **Source** : Enquête exceptionnelle Temps de travail 2003, DGAFP – Dessi.
+- **Champ** : Agents civils des ministères.
+- **Lecture** : 1 % des agents de catégorie C du ministère de l’Économie et des Finances sont au forfait en 2003.
 <!-- /tableau -->
 
-Source : Enquête exceptionnelle Temps de travail 2003, DGAFP – Dessi.
-
-Champ : Agents civils des ministères.
-
-Lecture : 1 % des agents de catégorie C du ministère de l’Économie et des Finances sont au forfait en 2003.
-
 <!-- p. 437 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 573 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.1 Organisation du temps de travail 8
 
 <!-- tableau id=p437-t216 pages=437 -->
-Figure 8.1-4 : Organisation du temps de travail en 2016 (en %)
+- **Titre** : Figure 8.1-4 : Organisation du temps de travail en 2016 (en %)
 
 |  | FPE | FPT | FPH | Ensemble fonction publique | Privé | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20439,20 +19428,18 @@ Figure 8.1-4 : Organisation du temps de travail en 2016 (en %)
 | Travailler le matin (entre 5 h et 7 h, même occasionnellement) | 19,4 | 22,9 | 54,6 | 28,0 | 28,4 | 28,3 |
 | Travailler le soir (entre 20 h et minuit, même occasionnellement) | 35,7 | 24,4 | 56,6 | 36,1 | 31,2 | 32,4 |
 | Travailler la nuit (entre minuit et 5 h, même occasionnellement) | 12,2 | 11,3 | 35,3 | 16,8 | 14,3 | 14,9 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
+- **Lecture** : 29,9 % des agents de la FPE travaillent le dimanche, même occasionnellement.
 <!-- /tableau -->
-
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
-
-Lecture : 29,9 % des agents de la FPE travaillent le dimanche, même occasionnellement.
 
 (1) Mode d’organisation du travail en équipe selon lequel des travailleurs sont occupés successivement sur les mêmes postes de travail, selon un rythme rotatif, de type continu ou discontinu, entraînant pour les travailleurs la nécessité d’accomplir un travail à des heures différentes sur une période donnée de jours ou de semaines.
 
 (2) Les familles de métiers les plus confrontées au travail le samedi et le dimanche sont les familles Soins, Sécurité-Défense et Justice.
 
 <!-- tableau id=p437-t474 pages=437 -->
-Figure 8.1-5 : Contraintes horaires : durées, flexibilité et prévisibilité en 2016 (en %)
+- **Titre** : Figure 8.1-5 : Contraintes horaires : durées, flexibilité et prévisibilité en 2016 (en %)
 
 |  | FPE | FPT | FPH | Ensemble fonction publique | Privé | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20468,16 +19455,13 @@ Figure 8.1-5 : Contraintes horaires : durées, flexibilité et prévisibilité e
 | Être soumis à un contrôle horaire | 47,9 | 41,8 | 47,9 | 45,7 | 46,6 | 46,4 |
 | Ne pas pouvoir modifier ses horaires en s’arrangeant avec ses collègues en cas d’imprévu | 36,1 | 21,1 | 14,6 | 26,3 | 21,1 | 22,4 |
 | Ne pas pouvoir s’absenter même quelques heures en cas d’imprévu personnel ou familial | 13,3 | 9,5 | 23,9 | 14,2 | 11,6 | 12,2 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
+- **Lecture** : 38 % des agents de la FPE travaillent 40 heures ou plus par semaine.
 <!-- /tableau -->
 
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
-
-Lecture : 38 % des agents de la FPE travaillent 40 heures ou plus par semaine.
-
 <!-- p. 438 -->
-<!-- pied-page: 574 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20486,7 +19470,7 @@ Lecture : 38 % des agents de la FPE travaillent 40 heures ou plus par semaine
 ###### 8.1 Organisation du temps de travail
 
 <!-- tableau id=p438-t230 pages=438 -->
-Figure 8.1-6 : Part des agents exposés à des contraintes de rythme ou d’intensité du travail en 2016 (en %)
+- **Titre** : Figure 8.1-6 : Part des agents exposés à des contraintes de rythme ou d’intensité du travail en 2016 (en %)
 
 |  | FPE | FPT | FPH | Ensemble fonction publique | Privé | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20505,27 +19489,23 @@ Figure 8.1-6 : Part des agents exposés à des contraintes de rythme ou d’inte
 | › Ne pas pouvoir interrompre momentanément le travail quand on le souhaite | 44,7 | 30,4 | 43,7 | 39,4 | 27,6 | 30,4 |
 | › Devoir toujours ou souvent se dépêcher pour faire son travail | 40,0 | 32,0 | 59,2 | 41,2 | 46,0 | 44,9 |
 | › Devoir fréquemment interrompre une tâche pour une autre non prévue | 62,3 | 65,0 | 78,6 | 66,7 | 64,6 | 65,1 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
 <!-- /tableau -->
-
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
 
 (1) Parmi : le déplacement automatique d’un produit ou d’une pièce, la cadence automatique d’une machine, d’autres contraintes techniques, la dépendance immédiate vis-à-vis du travail d’un ou plusieurs collègues, des normes de production ou des délais à respecter en 1 h au plus ou 1 jour au plus, une demande extérieure obligeant à une réponse immédiate, les contrôles ou surveillances permanents exercés par la hiérarchie.
 
 Lecture : 25,4 % des agents de la FPT sont exposés à au moins 3 contraintes de rythme.
 
 <!-- p. 439 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 575 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.2 Compte épargne-temps 8
 
-###### Figure 8.2-1 : Nombre de comptes épargne-temps (CET), de jours en dépôt et nombre de jours indemnisés dans les trois versants de la fonction publique
-
 <!-- tableau id=p439-t219 pages=439 -->
-Figure 8.2-1 : Nombre de comptes épargne-temps (CET), de jours en dépôt et nombre de jours indemnisés dans les trois versants de la fonction publique
+- **Titre** : Figure 8.2-1 : Nombre de comptes épargne-temps (CET), de jours en dépôt et nombre de jours indemnisés dans les trois versants de la fonction publique
 
 |  | Fonction publique de l’État › Tous agents éligibles au CET dans les ministères au 31/12/2009 | Fonction publique de l’État › Tous agents éligibles au CET dans les ministères au 31/12/2007 | Fonction publique territoriale › Tous agents 31/12/2015 | Fonction publique territoriale › Tous agents 31/12/2013 | Fonction publique hospitalière › Ensemble des personnels de la FPH 31/12/2007 (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -20535,9 +19515,9 @@ Figure 8.2-1 : Nombre de comptes épargne-temps (CET), de jours en dépôt et no
 | Nombre de jours en stock au 31/12 | 3 950 769 | 3 581 410 | 7 230 228 | 6 201 435 | 3 676 450 |
 | Nombre de jours indemnisés ou rachetés | 921 780 | 353 741 | 193 328 | 191 398 | 925 671 |
 | Nombre de jours versés au RAFP (5) | 166 738 |  | 11 379 | 8 719 |  |
-<!-- /tableau -->
 
-Sources : Enquêtes annuelles CET (FPE), DGAFP – Dessi ; bilans sociaux FPT, DGCL ; enquêtes ponctuelles FPH, DGOS.
+- **Source** : Enquêtes annuelles CET (FPE), DGAFP – Dessi ; bilans sociaux FPT, DGCL ; enquêtes ponctuelles FPH, DGOS.
+<!-- /tableau -->
 
 * Estimation.
 
@@ -20552,7 +19532,6 @@ Sources : Enquêtes annuelles CET (FPE), DGAFP – Dessi ; bilans sociaux FPT, D
 (5) RAFP : Régime de retraite additionnelle de la fonction publique.
 
 <!-- p. 440 -->
-<!-- pied-page: 576 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20560,10 +19539,8 @@ Sources : Enquêtes annuelles CET (FPE), DGAFP – Dessi ; bilans sociaux FPT, D
 
 ###### 8.2 Compte épargne-temps
 
-###### Figure 8.2-2 : Récapitulatif des principaux indicateurs par catégorie hiérarchique des agents de la fonction publique de l’État au 31 décembre 2009 après l’application des nouvelles mesures de gestion des CET
-
 <!-- tableau id=p440-t235 pages=440 -->
-Figure 8.2-2 : Récapitulatif des principaux indicateurs par catégorie hiérarchique des agents de la fonction publique de l’État au 31 décembre 2009 après l’application des nouvelles mesures de gestion des CET
+- **Titre** : Figure 8.2-2 : Récapitulatif des principaux indicateurs par catégorie hiérarchique des agents de la fonction publique de l’État au 31 décembre 2009 après l’application des nouvelles mesures de gestion des CET
 
 | A niveau administrateur | A niveau administrateur | A niveau attaché | A niveau attaché | Ensemble Catégorie B des A | Ensemble Catégorie B des A | Catégorie C |  | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20572,23 +19549,19 @@ Figure 8.2-2 : Récapitulatif des principaux indicateurs par catégorie hiérarc
 | › Part des comptes épargne utilisés pour le versement de jours au RAFP (en %) Nombre de jours placés au RAFP au titre du décret no 2009-1065 du 28 août 2009 Moyenne de jours versés au RAFP par compte | 14,5 39 412 9,9 |  | 2,5 46 997 29,8 | 6,2 86 409 15,5 | 1,7 50 638 35,4 | 1,8 29 691 30,9 |  | 3,4 166 738 20,9 |  |
 | ›› Part des comptes épargne utilisés pour la consommation sous forme de congé pendant les années 2008 et 2009 (en %) Nombre moyen de jours consommés sous forme de congé par CET concerné | 9,7 13,4 |  | 10,7 12,3 | 10,4 12,6 | 11,8 11,5 | 11,6 7,9 |  |  | 11,2 11,0 |
 | › Nombre de jours restant sur les CET au 31/12/2009 Nombre moyen de jours en stock sur les CET | 725 270 26,3 | 1 043 397 16,7 |  | 1 768 667 19,7 | 1 544 555 17,9 | 637 547 11,7 | 3 950 769 17,1 |  |  |
+
+- **Source** : Enquête bisannuelle CET 2008-2009, DGAFP, traitement DGAFP – Dessi.
+- **Lecture** : Au 31 décembre 2009, 230 759 CET étaient ouverts depuis la mise en place du dispositif, ce qui représente 31,4 % de l’ensemble des agents de la fonction publique éligibles au CET et une moyenne de 17,1 jours de dépôt. Parmi les agents possédant un CET, 25,5 % ont racheté 15,7 jours en moyenne et 3,4 % ont versé au RAFP 20,9 jours en moyenne.
 <!-- /tableau -->
 
-Source : Enquête bisannuelle CET 2008-2009, DGAFP, traitement DGAFP – Dessi.
-
-Lecture : Au 31 décembre 2009, 230 759 CET étaient ouverts depuis la mise en place du dispositif, ce qui représente 31,4 % de l’ensemble des agents de la fonction publique éligibles au CET et une moyenne de 17,1  jours de dépôt. Parmi les agents possédant un CET, 25,5 % ont racheté 15,7 jours en moyenne et 3,4 % ont versé au RAFP 20,9 jours en moyenne.
-
 <!-- p. 441 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 577 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.3 Congés et autres causes d’absence au travail 8
 
-###### Figure 8.3-1 : Congés payés et jours de RTT (1) pris par type d’employeur
-
 <!-- tableau id=p441-t206 pages=441 -->
-Figure 8.3-1 : Congés payés et jours de RTT (1) pris par type d’employeur
+- **Titre** : Figure 8.3-1 : Congés payés et jours de RTT (1) pris par type d’employeur
 
 |  | 2017 › Nombre de jours | 2017 › Nombre de semaines | 2018 › Nombre de jours | 2018 › Nombre de semaines |
 | --- | --- | --- | --- | --- |
@@ -20601,13 +19574,11 @@ Figure 8.3-1 : Congés payés et jours de RTT (1) pris par type d’employeur
 | 10 à 49 salariés | 26 | 5,2 | 27 | 5,4 |
 | 50 à 499 salariés | 28 | 5,6 | 29 | 5,8 |
 | 500 salariés ou plus | 32 | 6,4 | 31 | 6,3 |
+
+- **Source** : Enquête Emploi, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Salariés ayant au moins un an d’ancienneté dans leur emploi principal, hors apprentis, stagiaires et bénéficiaires de contrats aidés. France entière (sauf Mayotte).
+- **Lecture** : En 2018, les agents de la fonction publique (hors enseignants) déclarent en moyenne avoir pris 37 jours ouvrés de congés (RTT compris), correspondant à 7,3 semaines de congés (RTT compris).
 <!-- /tableau -->
-
-Source : Enquête Emploi, Insee. Traitement DGAFP – Dessi.
-
-Champ : Salariés ayant au moins un an d’ancienneté dans leur emploi principal, hors apprentis, stagiaires et bénéficiaires de contrats aidés. France entière (sauf Mayotte).
-
-Lecture : En 2018, les agents de la fonction publique (hors enseignants) déclarent en moyenne avoir pris 37 jours ouvrés de congés (RTT compris), correspondant à 7,3 semaines de congés (RTT compris).
 
 (1) Les congés sont calculés à partir du nombre de jours pris déclarés au cours d’une semaine dite de référence. Les congés déclarés par les individus sont renseignés en jours ouvrés. L’échantillon des semaines de référence étant uniformément réparti sur les 52 semaines que comporte l’année 2018, un nombre moyen de jours de congés pris au cours d’une année peut ensuite être estimé.
 
@@ -20616,7 +19587,6 @@ Lecture : En 2018, les agents de la fonction publique (hors enseignants) déclar
 (3) Les cycles hebdomadaires de travail des agents peuvent donner lieu à l’attribution de jours ARTT en compensation. En moyenne, les agents de la FPE (sur la base de la répartition des cycles de 2003) disposent de 20 jours ARTT, qui s’ajoutent aux congés annuels, d’après l’enquête DGAFP Temps de travail de 2003.
 
 <!-- p. 442 -->
-<!-- pied-page: 578 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20625,20 +19595,18 @@ Lecture : En 2018, les agents de la fonction publique (hors enseignants) déclar
 ###### 8.3 Congés et autres causes d’absence au travail
 
 <!-- tableau id=p442-t230 pages=442 -->
-Figure 8.3-2 : Causes d’absence au travail dans la fonction publique de l’État en mars 2004 et mars 2010 (en %)
+- **Titre** : Figure 8.3-2 : Causes d’absence au travail dans la fonction publique de l’État en mars 2004 et mars 2010 (en %)
 
 |  | Tous ministères hors Éducation nationale | Éducation nationale | Total général |
 | --- | --- | --- | --- |
 |  | 2004 2010 | 2004 2010 | 2004 2010 |
 | › Congé ordinaire de maladie Congé de longue maladie ou pour grave maladie Accident de service ou de travail, maladie professionnelle Ensemble « maladies » Congé de maternité, paternité et d’adoption Autorisation spéciale d’absence dont garde enfant malade Formation Congés annuels, RTT, CET, récupération | 3,0 2,8 1,1 0,9 0,3 0,3 4,3 4,0 0,4 0,5 0,7 0,8 0,1 0,1 1,8 2,0 10,4 8,9 | 2,8 2,3 0,8 0,8 0,2 0,1 3,8 3,1 1,2 1,4 0,5 0,4 0,1 0,1 1,6 0,7 0,2(3) 2,3(2) | 2,9 2,5 0,9 0,8 0,2 0,2 4,0 3,5 0,9 1,1 0,6 0,5 0,1 0,1 1,7 1,2 5,5 3,4(2) |
 | › Part des personnes absentes un jour test de mars 2004 et de mars 2010(1) | 17,9 17,1 | 7,4 6,2(2) | 11,7 10,1(2) |
+
+- **Source** : Enquêtes DGAFP auprès des directions de personnel des ministères, DGAFP – Dessi.
+- **Champ** : Agents civils des ministères.
+- **Lecture** : 2,5 % des agents de l’État étaient en congé de maladie ordinaire en mars 2010 ; ils étaient 2,9 % à être absents pour ce motif en mars 2004.
 <!-- /tableau -->
-
-Source : Enquêtes DGAFP auprès des directions de personnel des ministères, DGAFP – Dessi.
-
-Champ : Agents civils des ministères.
-
-Lecture : 2,5 % des agents de l’État étaient en congé de maladie ordinaire en mars 2010 ; ils étaient 2,9 % à être absents pour ce motif en mars 2004.
 
 (1) Le nombre de personnes absentes lors du jour test est rapporté à l’effectif du ministère.
 
@@ -20647,16 +19615,13 @@ Lecture : 2,5 % des agents de l’État étaient en congé de maladie ordinaire 
 (3) Le faible taux d’absence pour congés annuels, RTT et CET à l’Éducation nationale en 2004 résulte du fait que l’instauration des CET a débuté seulement en 2004 dans ce ministère : les agents ne pouvaient donc pas encore disposer de jours de congé pour ce motif en mars 2004.
 
 <!-- p. 443 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 579 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.3 Congés et autres causes d’absence au travail 8
 
-###### Figure 8.3-3 : Nombre d’agents en congé parental dans les ministères (1) au 31 décembre
-
 <!-- tableau id=p443-t207 pages=443 -->
-Figure 8.3-3 : Nombre d’agents en congé parental dans les ministères (1) au 31 décembre
+- **Titre** : Figure 8.3-3 : Nombre d’agents en congé parental dans les ministères (1) au 31 décembre
 
 | 2016 | 2017 | Évolution 2017/2016 (en %) |
 | --- | --- | --- |
@@ -20673,12 +19638,12 @@ Figure 8.3-3 : Nombre d’agents en congé parental dans les ministères (1) au 
 | 71 | 49 | -31,0 |
 | 5 636 | 5 253 | -6,8 |
 | 0,4 | 0,3 |  |
+
+- **Source** : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi. Champ : Fonctionnaires civils des ministères hors établissements publics. Lecture : Au 31 décembre 2017, les fonctionnaires en congé parental représentent 0,3 % de l’ensemble des titulaires civils des ministères. n.s. : données non significatives (1) Les périmètres ministériels sont ceux des secrétariats généraux. La dénomination est la dernière connue. (2) Y compris Caisse des dépôts et consignations
 <!-- /tableau -->
 
-Sources : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi. Champ : Fonctionnaires civils des ministères hors établissements publics. Lecture : Au 31 décembre 2017, les fonctionnaires en congé parental représentent 0,3 % de l’ensemble des titulaires civils des ministères. n.s. : données non significatives (1) Les périmètres ministériels sont ceux des secrétariats généraux. La dénomination est la dernière connue. (2) Y compris Caisse des dépôts et consignations
-
 <!-- tableau id=p443-t490 pages=443 -->
-Figure 8.3-4 : Répartition par sexe, catégorie hiérarchique, âge et durée des fonctionnaires en congé parental dans les ministères au 31 décembre (en %)
+- **Titre** : Figure 8.3-4 : Répartition par sexe, catégorie hiérarchique, âge et durée des fonctionnaires en congé parental dans les ministères au 31 décembre (en %)
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -20697,12 +19662,11 @@ Figure 8.3-4 : Répartition par sexe, catégorie hiérarchique, âge et durée d
 | De 5 à 10 ans | 1,3 | 1,1 | 0,8 |
 | Plus de 10 ans | 0,2 | 0,2 | 0,2 |
 | Ensemble | 100,0 | 100,0 | 100,0 |
+
+- **Source** : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi. Champ : Fonctionnaires civils des ministères hors établissements publics. Lecture : 94,7 % des fonctionnaires des ministères en congé parental au 31 décembre 2017 sont des femmes et 68,8 % sont âgés de 30 à 39 ans. (1) La répartition par âge et durée n’est pas connue pour le ministère de la Culture.
 <!-- /tableau -->
 
-Source : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire, DGAFP – Dessi. Champ : Fonctionnaires civils des ministères hors établissements publics. Lecture : 94,7 % des fonctionnaires des ministères en congé parental au 31 décembre 2017 sont des femmes et 68,8 % sont âgés de 30 à 39 ans. (1) La répartition par âge et durée n’est pas connue pour le ministère de la Culture.
-
 <!-- p. 444 -->
-<!-- pied-page: 580 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20710,30 +19674,26 @@ Source : Enquêtes annuelles Transparence de l’emploi et mobilité statutaire,
 
 ###### 8.3 Congés et autres causes d’absence au travail
 
-###### Figure 8.3-5 : Effectif des agents en congé parental dans la fonction publique territoriale au 31 décembre
-
 <!-- tableau id=p444-t222 pages=444 -->
-Figure 8.3-5 : Effectif des agents en congé parental dans la fonction publique territoriale au 31 décembre
+- **Titre** : Figure 8.3-5 : Effectif des agents en congé parental dans la fonction publique territoriale au 31 décembre
 
 | Année Total | Part des femmes (en %) |
 | --- | --- |
 | En congé parental (article 75) 2013 8 058 | 96,2 |
 | Fonctionnaires et contractuels 2015 7 571 | 96,8 |
 
-Source : DGCL-CNFPT, Synthèse nationale des rapports aux CTP sur l’état des collectivités territoriales.
-
-Note : Ces données sont des estimations provenant de l’exploitation des « bilans sociaux » et ne peuvent être considérées comme exactes à l’unité près.
+- **Source** : DGCL-CNFPT, Synthèse nationale des rapports aux CTP sur l’état des collectivités territoriales.
+- **Note** : Ces données sont des estimations provenant de l’exploitation des « bilans sociaux » et ne peuvent être considérées comme exactes à l’unité près.
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 581 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.4 Congés maladie 8
 
 <!-- tableau id=p445-t244 pages=445 -->
-Figure 8.4-1 : Part des salariés absents au moins un jour au cours d’une semaine donnée pour raison de santé dans les différents versants de la fonction publique et le secteur privé en 2018 (en %)
+- **Titre** : Figure 8.4-1 : Part des salariés absents au moins un jour au cours d’une semaine donnée pour raison de santé dans les différents versants de la fonction publique et le secteur privé en 2018 (en %)
 
 |  | Personnes en emploi au sens du BIT | Personnes en emploi « élargi »(1) |
 | --- | --- | --- |
@@ -20745,13 +19705,11 @@ Figure 8.4-1 : Part des salariés absents au moins un jour au cours d’une sema
 |  | 3,9 | 4,8 |
 | ecteur privé nsemble | 3,9 | 4,6 |
 |  | 3,9 | 4,6 |
+
+- **Source** : Insee, enquête Emploi. Traitement DGAFP – Dessi.
+- **Champ** : France entière (hors Mayotte), personnes en emploi salariés. Hors apprentis, stagiaires, contrats aidés, salariés des particuliers-employeurs et salariés travaillant à domicile.
+- **Lecture** : En 2018, parmi les agents de la fonction publique, 3,9 % ont été absents au moins un jour au cours d’une semaine donnée pour raison de santé.
 <!-- /tableau -->
-
-Source : Insee, enquête Emploi. Traitement DGAFP – Dessi.
-
-Champ : France entière (hors Mayotte), personnes en emploi salariés. Hors apprentis, stagiaires, contrats aidés, salariés des particuliers-employeurs et salariés travaillant à domicile.
-
-Lecture : En 2018, parmi les agents de la fonction publique, 3,9 % ont été absents au moins un jour au cours d’une semaine donnée pour raison de santé.
 
 (1) En emploi au sens du BIT ou absent de son emploi pour maladie de plus d’un an.
 
@@ -20768,18 +19726,15 @@ Figure 8.4-2 : Nombre moyen de jours d’absence au cours de l’année par pers
 |  | 8,6 | 11,0 |
 | ecteur privé nsemble | 9,0 | 10,7 |
 |  | 8,9 | 10,8 |
+
+- **Source** : Insee, enquête Emploi. Traitement DGAFP – Dessi.
+- **Champ** : France entière (hors Mayotte), personnes en emploi salariés. Hors apprentis, stagiaires, contrats aidés, salariés des particuliers-employeurs et salariés travaillant à domicile.
+- **Lecture** : En 2018, les agents de la fonction publique ont été absents en moyenne sur l’année 8,6 jours pour raison de santé.
 <!-- /tableau -->
-
-Source : Insee, enquête Emploi. Traitement DGAFP – Dessi.
-
-Champ : France entière (hors Mayotte), personnes en emploi salariés. Hors apprentis, stagiaires, contrats aidés, salariés des particuliers-employeurs et salariés travaillant à domicile.
-
-Lecture : En 2018, les agents de la fonction publique ont été absents en moyenne sur l’année 8,6 jours pour raison de santé.
 
 (1) En emploi au sens du BIT ou absent de son emploi pour maladie de plus d’un an.
 
 <!-- p. 446 -->
-<!-- pied-page: 582 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20787,10 +19742,8 @@ Lecture : En 2018, les agents de la fonction publique ont été absents en moyen
 
 ###### 8.4 Congés maladie
 
-###### Figure 8.4-3 : Répartition des agents de la fonction publique ayant eu au moins un arrêt maladie dans l’année selon leur durée cumulée d’absence en 2016
-
 <!-- tableau id=p446-t219 pages=446 -->
-Figure 8.4-3 : Répartition des agents de la fonction publique ayant eu au moins un arrêt maladie dans l’année selon leur durée cumulée d’absence en 2016
+- **Titre** : Figure 8.4-3 : Répartition des agents de la fonction publique ayant eu au moins un arrêt maladie dans l’année selon leur durée cumulée d’absence en 2016
 
 |  |  | Part des agents › Ayant eu au moins 1 arrêt maladie dans l’année | Part des agents › Ayant eu au moins 3 arrêts maladie dans l’année | Répartition des agents ayant eu au moins un arrêt maladie selon la durée cumulée d’absence dans l’année › 1-7 jours | Répartition des agents ayant eu au moins un arrêt maladie selon la durée cumulée d’absence dans l’année › 8-15 jours | Répartition des agents ayant eu au moins un arrêt maladie selon la durée cumulée d’absence dans l’année › 16-29 jours | Répartition des agents ayant eu au moins un arrêt maladie selon la durée cumulée d’absence dans l’année › 30 jours et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20823,25 +19776,20 @@ Figure 8.4-3 : Répartition des agents de la fonction publique ayant eu au moins
 | › | Technique, informatique, transports | 38 | 6 | 57 | 24 | 5 | 14 |
 | ›› Ensemble de la fonction publique |  | 36 | 4 | 53 | 18 | 7 | 23 |
 | ›› Privé |  | 30 | 3 | 50 | 19 | 8 | 23 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France entière (hors Mayotte), agents de la fonction publique et salariés du privé.
+- **Lecture** : En 2016, 36 % des agents de la fonction publique ont eu au moins un arrêt maladie. 53 % se sont arrêtés moins de 8 jours dans l’année.
 <!-- /tableau -->
 
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France entière (hors Mayotte), agents de la fonction publique et salariés du privé.
-
-Lecture : En 2016, 36 % des agents de la fonction publique ont eu au moins un arrêt maladie. 53 % se sont arrêtés moins de 8 jours dans l’année.
-
 <!-- p. 447 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 583 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.4 Congés maladie 8
 
-###### Figure 8.4-4 : Nombre moyen de jours d’arrêt pour raison de santé dans les ministères en 2012
-
 <!-- tableau id=p447-t219 pages=447 -->
-Figure 8.4-4 : Nombre moyen de jours d’arrêt pour raison de santé dans les ministères en 2012
+- **Titre** : Figure 8.4-4 : Nombre moyen de jours d’arrêt pour raison de santé dans les ministères en 2012
 
 | Ministère | Nombre moyen de jours d’arrêt pour raison de santé par agent | pour pour maladie maladie pour ordinaire ordinaire maladie de moins de 4 jours ordinaire de 4 jours et plus | pour maladie grave, longue durée | accident maladie AT/MP du travail professionnelle |
 | --- | --- | --- | --- | --- |
@@ -20860,11 +19808,10 @@ Figure 8.4-4 : Nombre moyen de jours d’arrêt pour raison de santé dans les m
 | Travail | 16,5 | 0,5 8,0 8,5 | 7,5 | 0,4 0,0 0,4 |
 | Ensemble | 12,3(2) | 0,6 6,5 7,1 | 4,4(2) | 0,8(2) 0,0 0,9 (2) |
 | Hors ministères de l’enseignement | 13,5 (2) | 0,5 7,2 7,8 | 4,3 (2) | 1,4 (2) 0,1 1,5 (2) |
+
+- **Source** : Enquête « Absentéisme pour raison de santé en 2012 », DGAFP – Dessi.
+- **Champ** : Ministères, agents civils.
 <!-- /tableau -->
-
-Source : Enquête « Absentéisme pour raison de santé en 2012 », DGAFP – Dessi.
-
-Champ : Ministères, agents civils.
 
 (1) Hors maladies professionnelles de l’administration pénitentiaire.
 
@@ -20877,7 +19824,6 @@ Note : En raison des arrondis, le total des nombres moyens de jours peut être d
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 448 -->
-<!-- pied-page: 584 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20909,10 +19855,8 @@ Champ : Ministères, agents civils.
 
 Note : Hors maladies professionnelles de l’administration pénitentiaire et hors ministère des Affaires étrangères pour les congés pour longue maladie, maladie grave ou maladie longue durée et pour AT/MP.
 
-###### Figure 8.4-6 : Nombre moyen de jours d’arrêt maladie par agent et par motif dans la fonction publique territoriale
-
 <!-- tableau id=p448-t482 pages=448 -->
-Figure 8.4-6 : Nombre moyen de jours d’arrêt maladie par agent et par motif dans la fonction publique territoriale
+- **Titre** : Figure 8.4-6 : Nombre moyen de jours d’arrêt maladie par agent et par motif dans la fonction publique territoriale
 
 |  | 2011 | 2013 | 2015 |
 | --- | --- | --- | --- |
@@ -20922,15 +19866,12 @@ Figure 8.4-6 : Nombre moyen de jours d’arrêt maladie par agent et par motif d
 | Maladie professionnelle | 0,7 | 0,8 | 0,9 |
 | Total absence pour raison de santé | 21,8 | 22,5 | 24,2 |
 
-Source : DGCL, Bilans sociaux 2011, 2013 et 2015.
+- **Source** : DGCL, Bilans sociaux 2011, 2013 et 2015.
+- **Champ** : Fonctionnaires et contractuels sur emplois permanents au 31 décembre de l’année concernée.
 <!-- /tableau -->
 
-Champ : Fonctionnaires et contractuels sur emplois permanents au 31 décembre de l’année concernée.
-
-###### Figure 8.4-7 : Nombre moyen de jours d’absence par agent et par motif dans la fonction publique hospitalière en 2015
-
 <!-- tableau id=p448-t627 pages=448 -->
-Figure 8.4-7 : Nombre moyen de jours d’absence par agent et par motif dans la fonction publique hospitalière en 2015
+- **Titre** : Figure 8.4-7 : Nombre moyen de jours d’absence par agent et par motif dans la fonction publique hospitalière en 2015
 
 |  | Personnel médical | Personnel non médical |
 | --- | --- | --- |
@@ -20941,21 +19882,19 @@ Figure 8.4-7 : Nombre moyen de jours d’absence par agent et par motif dans la 
 | Maladie à caractère professionnel ou contractée dans l’exercice des fonctions | 0,0 | 0,1 |
 | Maladie professionnelle | 0,0 | 1,0 |
 | Total absence pour raison de santé | 5,6 | 22,7 |
+
+- **Source** : ATIH – DGOS, Analyse des bilans sociaux des établissements publics de santé à fin 2015, indicateur 6.2.
+- **Champ** : Agents travaillant dans 301 établissements publics de santé répondants.
 <!-- /tableau -->
 
-Source : ATIH – DGOS, Analyse des bilans sociaux des établissements publics de santé à fin 2015, indicateur 6.2.
-
-Champ : Agents travaillant dans 301 établissements publics de santé répondants.
-
 <!-- p. 449 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 585 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.5 Accident du travail 8
 
 <!-- tableau id=p449-t230 pages=449 -->
-Figure 8.5-1 : Part des agents ayant eu un accident du travail dans les trois versants de la fonction publique et dans le secteur privé en 2016 (en %)
+- **Titre** : Figure 8.5-1 : Part des agents ayant eu un accident du travail dans les trois versants de la fonction publique et dans le secteur privé en 2016 (en %)
 
 |  | Part des agents ayant eu… › au moins un accident dans l’année | Part des agents ayant eu… › un accident deux accidents trois accidents ou plus |
 | --- | --- | --- |
@@ -20964,18 +19903,14 @@ Figure 8.5-1 : Part des agents ayant eu un accident du travail dans les trois ve
 | Fontion publique hospitalière | 12,9 | 9,8 1,9 1,1 |
 | Ensemble de la fonction publique | 19,5 | 7,9 1,1 0,6 |
 | Secteur privé | 10,4 | 8,0 1,4 1,0 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
+- **Lecture** : 9,7 % des agents de la FPT ont déclaré avoir subi au moins un accident du travail dans l’année : 8,3 % ont déclaré un accident, 0,9 % deux accidents et 0,5 % trois accidents ou plus.
+- **Note** : Accidents du travail déclarés, hors accidents de trajet, survenus dans les 12 mois précédant la collecte.
 <!-- /tableau -->
 
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
-
-Lecture : 9,7 % des agents de la FPT ont déclaré avoir subi au moins un accident du travail dans l’année : 8,3 % ont déclaré un accident, 0,9 % deux accidents et 0,5 % trois accidents ou plus.
-
-Note : Accidents du travail déclarés, hors accidents de trajet, survenus dans les 12 mois précédant la collecte.
-
 <!-- p. 450 -->
-<!-- pied-page: 586 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -20983,10 +19918,8 @@ Note : Accidents du travail déclarés, hors accidents de trajet, survenus dans 
 
 ###### 8.5 Accident du travail
 
-###### Figure 8.5-2 : Répartition des accidents du travail notifiés en 2017 selon le sexe et la gravité par ministère
-
 <!-- tableau id=p450-t219 pages=450 -->
-Figure 8.5-2 : Répartition des accidents du travail notifiés en 2017 selon le sexe et la gravité par ministère
+- **Titre** : Figure 8.5-2 : Répartition des accidents du travail notifiés en 2017 selon le sexe et la gravité par ministère
 
 |  | Taux de couverture | Nombre d’accidents du travail notifiés | Répartition selon le sexe H F | Sans arrêt H F | Répartition Avec arrêt H F | selon la gravité dont + de 3 jours H F | Avec décès H F |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21007,11 +19940,10 @@ Figure 8.5-2 : Répartition des accidents du travail notifiés en 2017 selon le 
 | Justice (1) | 50 % | 8 394 | 18 % 82 % | nd | nd | nd | nd |
 | Services du Premier ministre (1) | 100 % | 68 | 50 % 50 % | nd | nd | nd | 0 % 0 % |
 | Ministères sociaux (1) |  | 390 | nd | nd | nd | nd | nd |
+
+- **Source** : Volet AT/MP, Bilan de l’application des dispositions relatives à l’hygiène, à la sécurité du travail et à la médecine du travail dans la fonction publique de l’État en 2017. Traitement DGAFP – Dessi.
+- **Champ** : Ministères.
 <!-- /tableau -->
-
-Source : Volet AT/MP, Bilan de l’application des dispositions relatives à l’hygiène, à la sécurité du travail et à la médecine du travail dans la fonction publique de l’État en 2017. Traitement DGAFP – Dessi.
-
-Champ : Ministères.
 
 (1) AT reconnus uniquement.
 
@@ -21030,16 +19962,13 @@ nd : données non disponibles, non communiquées ou manquantes.
 * Taux de réponse manquant (remplacé par le taux de couverture global de l’enquête lorsqu’il était disponible).
 
 <!-- p. 451 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 587 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.5 Accident du travail 8
 
-###### Figure 8.5-3 : Nombre d’accidents du travail notifiés ayant fait l’objet de plus de 3 jours d’arrêt ou ayant provoqué le décès selon les ministères
-
 <!-- tableau id=p451-t220 pages=451 -->
-Figure 8.5-3 : Nombre d’accidents du travail notifiés ayant fait l’objet de plus de 3 jours d’arrêt ou ayant provoqué le décès selon les ministères
+- **Titre** : Figure 8.5-3 : Nombre d’accidents du travail notifiés ayant fait l’objet de plus de 3 jours d’arrêt ou ayant provoqué le décès selon les ministères
 
 | ffaires étrangères et Développement international (1) griculture, Agroalimentaire et Forêt/Enseignement privé gricole nances et Comptes publics, Économie, Industrie et umérique, et Décentralisation, Réforme de l’État et nction publique | 2016 › Nombre d’AT ayant fait Taux de l’objet de plus de 3 jours couverture d’arrêt ou ayant provoqué le décès › 100 % 19 › 37 % 117 › 91 %* 590 | 2017 › Nombre d’AT ayant fait Taux de l’objet de plus de 3 jours couverture d’arrêt ou ayant provoqué le décès › 100 % 22 › 42 % 51 › 89 %* 620 |
 | --- | --- | --- |
@@ -21057,11 +19986,10 @@ Figure 8.5-3 : Nombre d’accidents du travail notifiés ayant fait l’objet de
 | ››› stice (1) | 85 % 1 806 | 50 % 1 828 |
 | ›› rvices du Premier ministre (1) | 100 % 46 | 100 % 52 |
 | ›› inistères sociaux (1) | nd | nd |
+
+- **Source** : Volet AT/MP, Bilans de l’application des dispositions relatives à l’hygiène, à la sécurité du travail et à la médecine du travail dans la fonction publique de l’État en 2016 et 2017. Traitement DGAFP – Dessi.
+- **Champ** : Ministères.
 <!-- /tableau -->
-
-Source : Volet AT/MP, Bilans de l’application des dispositions relatives à l’hygiène, à la sécurité du travail et à la médecine du travail dans la fonction publique de l’État en 2016 et 2017. Traitement DGAFP – Dessi.
-
-Champ : Ministères.
 
 (1) AT reconnus uniquement.
 
@@ -21078,7 +20006,6 @@ nd : données non disponibles, non communiquées ou manquantes.
 * Taux de réponse manquant (remplacé par le taux de couverture global de l’enquête).
 
 <!-- p. 452 -->
-<!-- pied-page: 588 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -21086,10 +20013,8 @@ nd : données non disponibles, non communiquées ou manquantes.
 
 ###### 8.5 Accident du travail
 
-###### Figure 8.5-4 : Répartition des accidents du trajet notifiés en 2017 selon le sexe et la gravité par ministère
-
 <!-- tableau id=p452-t219 pages=452 -->
-Figure 8.5-4 : Répartition des accidents du trajet notifiés en 2017 selon le sexe et la gravité par ministère
+- **Titre** : Figure 8.5-4 : Répartition des accidents du trajet notifiés en 2017 selon le sexe et la gravité par ministère
 
 |  | Taux de couverture | Nombre d’accidents du trajet notifiés | Répartition selon le sexe H F | Sans arrêt H F | Répartition Avec arrêt H F | selon la gravité dont + de 3 jours H F | Avec décès H F |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21110,11 +20035,10 @@ Figure 8.5-4 : Répartition des accidents du trajet notifiés en 2017 selon le s
 | Justice (1) | 50 % | 630 | 68 % 32 % | nd | nd | nd | nd |
 | Services du Premier ministre (1) | 100 % | 67 | 45 % 55 % | nd | nd | nd | 0 % 0 % |
 | Ministères sociaux (1) |  | 304 | nd | nd | nd | nd | nd |
+
+- **Source** : Volet AT/MP, Bilan de l’application des dispositions relatives à l’hygiène, à la sécurité du travail et à la médecine du travail dans la fonction publique de l’État en 2017. Traitement DGAFP – Dessi.
+- **Champ** : Ministères.
 <!-- /tableau -->
-
-Source : Volet AT/MP, Bilan de l’application des dispositions relatives à l’hygiène, à la sécurité du travail et à la médecine du travail dans la fonction publique de l’État en 2017. Traitement DGAFP – Dessi.
-
-Champ : Ministères.
 
 (1) Accidents reconnus uniquement.
 
@@ -21129,16 +20053,13 @@ Note : Le taux de couverture représente la part des services du ministère couv
 * Taux de réponse manquant (remplacé par le taux de couverture global de l’enquête lorsqu’il était disponible).
 
 <!-- p. 453 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 589 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.5 Accident du travail 8
 
-###### Figure 8.5-5 : Répartition du nombre d’accidents du travail pour 100 agents selon la filière dans les collectivités territoriales au 31 décembre 2015
-
 <!-- tableau id=p453-t219 pages=453 -->
-Figure 8.5-5 : Répartition du nombre d’accidents du travail pour 100 agents selon la filière dans les collectivités territoriales au 31 décembre 2015
+- **Titre** : Figure 8.5-5 : Répartition du nombre d’accidents du travail pour 100 agents selon la filière dans les collectivités territoriales au 31 décembre 2015
 
 | Filière | Nombre d’accidents de service pour 100 agents (1) | Nombre d’accidents du trajet pour 100 agents (1) |
 | --- | --- | --- |
@@ -21152,14 +20073,12 @@ Figure 8.5-5 : Répartition du nombre d’accidents du travail pour 100 agents s
 | Sportive | 15,8 | 0,9 |
 | Technique | 18,7 | 0,7 |
 | Total | 16,5 | 0,8 |
+
+- **Source** : DGCL, synthèse nationale des rapports au CTP sur l’état des collectivités territoriales au 31 décembre 2015. Champ : Fonctionnaires et contractuels sur emplois permanents employés dans les collectivités territoriales disposant d’un Comité technique paritaire propre (celles de plus de 50 agents) ou relevant du CTP d’un centre de gestion au 31 décembre 2015. (1) Données révisées par la DGCL.
 <!-- /tableau -->
 
-Source : DGCL, synthèse nationale des rapports au CTP sur l’état des collectivités territoriales au 31 décembre 2015. Champ : Fonctionnaires et contractuels sur emplois permanents employés dans les collectivités territoriales disposant d’un Comité technique paritaire propre (celles de plus de 50 agents) ou relevant du CTP d’un centre de gestion au 31 décembre 2015. (1) Données révisées par la DGCL.
-
-###### Figure 8.5-6 : Répartition des accidents de service et de trajet selon le type de collectivité dans la fonction publique territoriale en 2017
-
 <!-- tableau id=p453-t422 pages=453 -->
-Figure 8.5-6 : Répartition des accidents de service et de trajet selon le type de collectivité dans la fonction publique territoriale en 2017
+- **Titre** : Figure 8.5-6 : Répartition des accidents de service et de trajet selon le type de collectivité dans la fonction publique territoriale en 2017
 
 |  | Taux de sinistralité des accidents de service (1) | Part avec arrêt | Moyenne jours d’arrêt | Taux de sinistralité des accidents de trajet (1) | Part avec arrêt | Moyenne jours d’arrêt |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21174,14 +20093,12 @@ Figure 8.5-6 : Répartition des accidents de service et de trajet selon le type 
 | Autre collectivité territoriale | 4,8% | 62,0% | 41,7 | 0,8% | 63,8% | 41,6 |
 | Métropole | 5,3% | 67,5% | 43,8 | 1,0% | 71,1% | 47,2 |
 | Ensemble | 5,6% | 65,2% | 43,7 | 0,9% | 69,7% | 44,5 |
+
+- **Source** : CNRACL, Fonds national de prévention, Banque nationale de données. Champ : Échantillon de 699 323 agents, représentant 48 % de la population des actifs territoriaux affiliés à la CNRACL. Notes : En 2017, 38 939 accidents de service et 6 241 accidents de trajet d’agents de la FPT ont été recensés dans la BND ; le faible taux de couverture de l’enquête rend les résultats fragiles et la comparaison avec des résultats d’années antérieures délicate. (1) Le taux de sinistralité est calculé en rapportant le nombre d’événements d’une année aux effectifs couverts par la Banque nationale des données.
 <!-- /tableau -->
 
-Sources : CNRACL, Fonds national de prévention, Banque nationale de données. Champ : Échantillon de 699 323 agents, représentant 48 % de la population des actifs territoriaux affiliés à la CNRACL. Notes : En 2017, 38 939 accidents de service et 6 241 accidents de trajet d’agents de la FPT ont été recensés dans la BND ; le faible taux de couverture de l’enquête rend les résultats fragiles et la comparaison avec des résultats d’années antérieures délicate. (1) Le taux de sinistralité est calculé en rapportant le nombre d’événements d’une année aux effectifs couverts par la Banque nationale des données.
-
-###### Figure 8.5-7 : Accidents du travail recensés dans la fonction publique hospitalière en 2015
-
 <!-- tableau id=p453-t662 pages=453 -->
-Figure 8.5-7 : Accidents du travail recensés dans la fonction publique hospitalière en 2015
+- **Titre** : Figure 8.5-7 : Accidents du travail recensés dans la fonction publique hospitalière en 2015
 
 |  |
 | --- |
@@ -21200,7 +20117,6 @@ Lecture : Sur un échantillon de 489 établissements composés de 549 875 ETP a
 [^549]: 549 875
 
 <!-- p. 454 -->
-<!-- pied-page: 590 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -21208,42 +20124,34 @@ Lecture : Sur un échantillon de 489 établissements composés de 549 875 ETP a
 
 ###### 8.5 Accident du travail
 
-###### Figure 8.5-8 : Causes d’accidents du travail les plus fréquentes dans la fonction publique hospitalière en 2015
-
 <!-- tableau id=p454-t219 pages=454 -->
-Figure 8.5-8 : Causes d’accidents du travail les plus fréquentes dans la fonction publique hospitalière en 2015
+- **Titre** : Figure 8.5-8 : Causes d’accidents du travail les plus fréquentes dans la fonction publique hospitalière en 2015
 
 |  | Part des établissements de santé qui déclarent la cause parmi les plus fréquentes |
 | --- | --- |
 | Chute de plain-pied | 78,4 % |
 | › Effort lié à la manutention de malades | 74,8 % |
 | › Contact/Projection avec sang, urine, produit biologique, etc. sur peau lésée, muqueuses, yeux | 28,2 % |
+
+- **Source** : DGOS et ATIH, Analyse des bilans sociaux des établissements publics de santé à fin 2015.
+- **Champ** : Échantillon de 489 établissements publics de santé répondants.
 <!-- /tableau -->
 
-Source : DGOS et ATIH, Analyse des bilans sociaux des établissements publics de santé à fin 2015.
-
-Champ : Échantillon de 489 établissements publics de santé répondants.
-
-###### Figure 8.5-9 : Métiers les plus touchés par les accidents du travail dans la fonction publique hospitalière en 2015
-
 <!-- tableau id=p454-t354 pages=454 -->
-Figure 8.5-9 : Métiers les plus touchés par les accidents du travail dans la fonction publique hospitalière en 2015
+- **Titre** : Figure 8.5-9 : Métiers les plus touchés par les accidents du travail dans la fonction publique hospitalière en 2015
 
 |  | Part des établissements de santé qui déclarent le métier parmi les plus touchés |
 | --- | --- |
 | Aide-soignant(e) | 96,6 % |
 | › Infirmier(e) en soins généraux | 89,2 % |
 | › Agent de bio-nettoyage | 74,0 % |
+
+- **Source** : DGOS et ATIH, Analyse des bilans sociaux des établissements publics de santé à fin 2015.
+- **Champ** : Échantillon de 489 établissements publics de santé répondants.
 <!-- /tableau -->
 
-Source : DGOS et ATIH, Analyse des bilans sociaux des établissements publics de santé à fin 2015.
-
-Champ : Échantillon de 489 établissements publics de santé répondants.
-
-###### Figure 8.5-10 : Répartition des accidents de service et de trajet selon le type d’établissement de la fonction publique hospitalière en 2017
-
 <!-- tableau id=p454-t492 pages=454 -->
-Figure 8.5-10 : Répartition des accidents de service et de trajet selon le type d’établissement de la fonction publique hospitalière en 2017
+- **Titre** : Figure 8.5-10 : Répartition des accidents de service et de trajet selon le type d’établissement de la fonction publique hospitalière en 2017
 
 |  | Taux de sinistralité des accidents de service (1) | Part avec arrêt | Moyenne jours d’arrêt | Taux de sinistralité des accidents de trajet (1) | Part avec arrêt | Moyenne jours d’arrêt |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21256,27 +20164,22 @@ Figure 8.5-10 : Répartition des accidents de service et de trajet selon le type
 | Établissements publics à caractère sanitaire ou social | 9,1 % | 59,1 % | 42,1 | 0,9 % | 69,5 % | 42,9 |
 | Hôpitaux locaux | 8,6 % | 53,5 % | 50,1 | 0,6 % | 65,0 % | 56,3 |
 | Ensemble | 8,0 % | 46,6 % | 49,3 | 0,8 % | 59,3 % | 46,1 |
+
+- **Source** : CNRACL, Fonds national de prévention, Banque nationale de données.
+- **Champ** : Échantillon de 278 872 agents, représentant 30 % de la population des actifs hospitaliers de la CNRACL.
+- **Note** : En 2017, 22 174 accidents de service et 2 188 accidents de trajet d’agents de la FPH ont été recensés dans la BND ; le faible taux de couverture de l’enquête rend les résultats fragiles et la comparaison avec des résultats d’années antérieures délicate.
 <!-- /tableau -->
-
-Sources : CNRACL, Fonds national de prévention, Banque nationale de données.
-
-Champ : Échantillon de 278 872 agents, représentant 30 % de la population des actifs hospitaliers de la CNRACL.
-
-Notes : En 2017, 22 174 accidents de service et 2 188 accidents de trajet d’agents de la FPH ont été recensés dans la BND ; le faible taux de couverture de l’enquête rend les résultats fragiles et la comparaison avec des résultats d’années antérieures délicate.
 
 (1) Le taux de sinistralité est calculé en rapportant le nombre d’événements d’une année au nombre des effectifs couverts par la Banque nationale des données.
 
 <!-- p. 455 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 591 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.6 Accident du travail 8
 
-###### Figure 8.6-1 : Nombre de maladies professionnelles reconnues en 2016 et 2017 selon les ministères
-
 <!-- tableau id=p455-t220 pages=455 -->
-Figure 8.6-1 : Nombre de maladies professionnelles reconnues en 2016 et 2017 selon les ministères
+- **Titre** : Figure 8.6-1 : Nombre de maladies professionnelles reconnues en 2016 et 2017 selon les ministères
 
 | ffaires étrangères et Développement international griculture, Agroalimentaire et Forêt/Enseignement privé agricole nances et Comptes publics, Économie, Industrie et Numérique, Décentralisation, Réforme de l’État et Fonction publique | 2016 › Taux de Nombre de MP couverture reconnues › 100 % 3 › 37 % 5 › 91 %* 20 | 2017 › Taux de Nombre de MP couverture reconnues › 100 % 1 › 42 % 2 › 89 %* 14 |
 | --- | --- | --- |
@@ -21294,13 +20197,11 @@ Figure 8.6-1 : Nombre de maladies professionnelles reconnues en 2016 et 2017 sel
 | stice | 79 % 18 | 50 % 24 |
 | rvices du Premier ministre | 100 % 6 | 100 % 4 |
 | inistères sociaux | 96 %* 26 | 33 |
+
+- **Source** : Volet AT/MP, Bilans de l’application des dispositions relatives à l’hygiène, à la sécurité du travail et à la médecine du travail dans la fonction publique de l’État en 2016 et 2017. Traitement DGAFP – Dessi.
+- **Champ** : Ministères.
+- **Note** : Le taux de couverture représente la part des services du ministère couverts par ces réponses.
 <!-- /tableau -->
-
-Source : Volet AT/MP, Bilans de l’application des dispositions relatives à l’hygiène, à la sécurité du travail et à la médecine du travail dans la fonction publique de l’État en 2016 et 2017. Traitement DGAFP – Dessi.
-
-Champ : Ministères.
-
-Note : Le taux de couverture représente la part des services du ministère couverts par ces réponses.
 
 nd : données non disponibles, non communiquées ou manquantes.
 
@@ -21311,7 +20212,6 @@ nd : données non disponibles, non communiquées ou manquantes.
 * Taux de réponse manquant (remplacé par le taux de couverture global de l’enquête lorsqu’il était disponible).
 
 <!-- p. 456 -->
-<!-- pied-page: 592 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -21319,10 +20219,8 @@ nd : données non disponibles, non communiquées ou manquantes.
 
 ###### 8.6 Accident du travail
 
-###### Figure 8.6-2 : Répartition des maladies professionnelles selon le type de collectivité de la fonction publique territoriale en 2017
-
 <!-- tableau id=p456-t219 pages=456 -->
-Figure 8.6-2 : Répartition des maladies professionnelles selon le type de collectivité de la fonction publique territoriale en 2017
+- **Titre** : Figure 8.6-2 : Répartition des maladies professionnelles selon le type de collectivité de la fonction publique territoriale en 2017
 
 |  | Nombre de maladies professionnelles | Taux de sinistralité (1) | Part avec arrêt | Moyenne de jours d’arrêt |
 | --- | --- | --- | --- | --- |
@@ -21337,20 +20235,16 @@ Figure 8.6-2 : Répartition des maladies professionnelles selon le type de colle
 | Autre collectivité territoriale | 157 | 0,3 % | 68,2 % | 175,1 |
 | Métropole | 93 | 0,4 % | 68,8 % | 159,9 |
 | Ensemble | 2 977 | 0,4 % | 65,7 % | 148,5 |
+
+- **Source** : CNRACL, Fonds national de prévention, Banque nationale de données.
+- **Champ** : Échantillon de 699 323 agents, représentant 48 % de la population des actifs territoriaux affiliés à la CNRACL.
+- **Note** : Le faible taux de couverture de l’enquête rend les résultats fragiles et la comparaison avec des résultats d’années antérieures délicate.
 <!-- /tableau -->
-
-Source : CNRACL, Fonds national de prévention, Banque nationale de données.
-
-Champ : Échantillon de 699 323 agents, représentant 48 % de la population des actifs territoriaux affiliés à la CNRACL.
-
-Note : Le faible taux de couverture de l’enquête rend les résultats fragiles et la comparaison avec des résultats d’années antérieures délicate.
 
 (1) Le taux de sinistralité est calculé en rapportant le nombre d’événements d’une année aux effectifs couverts par la Banque nationale des données.
 
-###### Figure 8.6-3 : Répartition des maladies professionnelles selon le type d’établissement de la fonction publique hospitalière en 2017
-
 <!-- tableau id=p456-t479 pages=456 -->
-Figure 8.6-3 : Répartition des maladies professionnelles selon le type d’établissement de la fonction publique hospitalière en 2017
+- **Titre** : Figure 8.6-3 : Répartition des maladies professionnelles selon le type d’établissement de la fonction publique hospitalière en 2017
 
 |  | Nombre de maladies professionnelles | Taux de sinistralité (1) | Part avec arrêt | Moyenne de jours d’arrêt |
 | --- | --- | --- | --- | --- |
@@ -21363,61 +20257,53 @@ Figure 8.6-3 : Répartition des maladies professionnelles selon le type d’éta
 | Établissements publics à caractère sanitaire ou social | 40 | 0,4 % | 77,5 % | 99,4 |
 | Hôpitaux locaux | 117 | 0,8 % | 72,6 % | 168,4 |
 | Ensemble | 1 927 | 0,7 % | 69,8 % | 145,3 |
+
+- **Source** : CNRACL, Fonds national de prévention, Banque nationale de données.
+- **Champ** : Échantillon de 278 872 agents, représentant 30 % de la population des actifs hospitaliers de la CNRACL.
+- **Note** : Le faible taux de couverture de l’enquête rend les résultats fragiles et la comparaison avec des résultats d’années antérieures délicate.
 <!-- /tableau -->
-
-Source : CNRACL, Fonds national de prévention, Banque nationale de données.
-
-Champ : Échantillon de 278 872 agents, représentant 30 % de la population des actifs hospitaliers de la CNRACL.
-
-Note : Le faible taux de couverture de l’enquête rend les résultats fragiles et la comparaison avec des résultats d’années antérieures délicate.
 
 (1) Le taux de sinistralité est calculé en rapportant le nombre d’événements d’une année aux effectifs couverts par la Banque nationale des données.
 
 <!-- p. 457 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 593 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.7 Exposition aux risques professionnels 8
 
 <!-- tableau id=p457-t218 pages=457 -->
-8.7-1 : Contraintes physiques dans le cadre du travail en 2016 (en %)
+- **Titre** : 8.7-1 : Contraintes physiques dans le cadre du travail en 2016 (en %)
 
 | Agents ou salariés déclarant... voir au moins trois contraintes physiques intenses (1) ester longtemps debout ester longtemps dans une autre posture pénible ou fatigante orter ou déplacer des charges lourdes fectuer des mouvements douloureux ou fatigants | Ensemble FPE FPT FPH FP › 19,2 32,0 56,1 31,5 49,3 49,0 69,2 53,4 25,5 33,4 41,1 31,6 22,3 38,9 62,4 36,6 21,3 35,1 55,3 33,3 | Secteur privé › 34,4 48,7 35,3 40,6 37,5 | Ensemble › 33,7 49,8 34,4 39,7 36,5 |
 | --- | --- | --- | --- |
 | re exposés à un bruit intense | 12,5 15,7 10,7 13,2 | 19,7 | 18,2 |
 | espirer des fumées ou des poussières re en contact avec des produits dangereux | 17,0 28,0 16,5 20,8 18,2 29,0 52,6 29,2 | 33,1 28,6 | 30,2 28,8 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
+- **Lecture** : 62,4 % des agents de la FPH doivent porter ou déplacer des charges lourdes dans le cadre de leur travail.
 <!-- /tableau -->
-
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
-
-Lecture : 62,4 % des agents de la FPH doivent porter ou déplacer des charges lourdes dans le cadre de leur travail.
 
 (1) Parmi : rester longtemps debout, rester longtemps dans une posture pénible ou fatigante, effectuer des déplacements à pied longs ou fréquents, devoir porter ou déplacer des charges lourdes, subir des secousses ou des vibrations.
 
 <!-- tableau id=p457-t447 pages=457 -->
-Figure 8.7-2 : Exposition aux risques chimiques ou biologiques en 2017 (en %)
+- **Titre** : Figure 8.7-2 : Exposition aux risques chimiques ou biologiques en 2017 (en %)
 
 | Agents ou salariés déclarant... | Ensemble FPE FPT FPH FP | Secteur privé | Ensemble |
 | --- | --- | --- | --- |
 | re exposés à au moins un produit chimique re exposés à au moins trois agents chimiques re exposés à au moins un solvant re exposés à au moins un agent chimique cancérogène re exposés à au moins un produit chimique 10h ou plus ar semaine re exposés à au moins un produit chimique de manière portante par sa durée et/ou par son intensité | 14,6 38,5 57,0 33,3 9,6 19,7 24,9 16,9 8,6 11,8 35,8 16,0 8,2 15,2 7,7 10,7 1,6 10,1 10,5 6,8 0,6 5,1 5,4 3,4 | 32,1 14,4 12,7 11,1 8,4 4,8 | 32,3 14,9 13,4 11,0 8,1 4,5 |
 | › re exposés à des agents biologiques availler au contact d’un réservoir humain (1) availler au contact d’un réservoir animal (2) | 26,6 43,0 72,8 43,3 24,0 24,2 69,4 34,4 2,2 6,1 1,2 3,4 | 20,0 10,8 2,3 | 24,9 15,8 2,6 |
+
+- **Source** : Dares-DGT-DGAFP, enquête Sumer 2017. Traitement Dares, DGT et DGAFP – Dessi.
+- **Champ** : France (hors Mayotte), salariés ; FPE : hors personnels non-enseignants de l’Éducation nationale.
+- **Lecture** : 38,5 % des agents de la fonction publique territoriale sont exposés à au moins un produit chimique.
 <!-- /tableau -->
-
-Source : Dares-DGT-DGAFP, enquête Sumer 2017. Traitement Dares, DGT et DGAFP – Dessi.
-
-Champ : France (hors Mayotte), salariés ; FPE : hors personnels non-enseignants de l’Éducation nationale.
-
-Lecture : 38,5 % des agents de la fonction publique territoriale sont exposés à au moins un produit chimique.
 
 (1) Entraînant des risques d’exposition à des agents biologiques émanant d’autres personnes.
 
 (2) Entraînant des risques d’exposition aux agents biologiques émanant d’animaux.
 
 <!-- p. 458 -->
-<!-- pied-page: 594 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -21426,7 +20312,7 @@ Lecture : 38,5 % des agents de la fonction publique territoriale sont exposés �
 ###### 8.7 Exposition aux risques professionnels
 
 <!-- tableau id=p458-t230 pages=458 -->
-Figure 8.7-3 : Part des agents ou salariés ayant vécu un changement organisationnel dans l’année (en %)
+- **Titre** : Figure 8.7-3 : Part des agents ou salariés ayant vécu un changement organisationnel dans l’année (en %)
 
 | Au cours des 12 derniers mois, l’environnement de travail a ét é fortement modifié par... | Ensemble FPE FPT FPH FP | Secteur privé | Ensemble |
 | --- | --- | --- | --- |
@@ -21440,53 +20326,46 @@ Figure 8.7-3 : Part des agents ou salariés ayant vécu un changement organisati
 | Vivre des changements imprév isibles ou mal prép aré s | 15,8 16,6 25,0 18,0 | 18,3 | 18,2 |
 | Craindre pour son emploi pour l’année qui vient | 16,0 20,1 19,1 18,1 | 26,2 | 24,3 |
 | Craindre d’être muté à un autre poste de travail contre sa volonté | 22,2 25,4 33,2 25,6 | 16,5 | 18,6 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
+- **Lecture** : 20,2 % des agents de la FPE ont vécu un changement de l’organisation du travail au sein de leur établissement au cours des 12 derniers mois.
 <!-- /tableau -->
 
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
-
-Lecture : 20,2 % des agents de la FPE ont vécu un changement de l’organisation du travail au sein de leur établissement au cours des 12 derniers mois.
-
 <!-- tableau id=p458-t487 pages=458 -->
-Figure 8.7-4 : Relations sociales au travail en 2016 (en %)
+- **Titre** : Figure 8.7-4 : Relations sociales au travail en 2016 (en %)
 
 | Agents ou salariés déclarant... › En cas de travail délicat ou compliqué, être aidés par : les supérieurs hiérarchiques les collègues › Au vu des efforts, ne pas recevoir le respect et l’estime que mérite son travail Le supérieur hiérarchique n’est pas équitable dans la répartition des tâches | Ensemble FPE FPT FPH FP › 59,2 68,1 62,8 63,1 87,3 81,5 94,8 86,8 › 26,3 23,1 25,9 25,1 23,5 29,9 32,7 27,7 | Secteur privé › 67,4 78,2 › 23,4 27,3 | Ensemble › 66,3 80,2 › 23,8 27,4 |
 | --- | --- | --- | --- |
 | Avoir été victime d’une agression verbale de la part des collègues ou supérieurs au cours des 12 derniers mois | 11,1 11,4 16,1 12,2 | 10,6 | 11,0 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
+- **Lecture** : 63,1 % des agents de la fonction publique déclarent être aidés par leurs supérieurs hiérarchiques en cas de travail délicat ou compliqué.
 <!-- /tableau -->
 
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
-
-Lecture : 63,1 % des agents de la fonction publique déclarent être aidés par leurs supérieurs hiérarchiques en cas de travail délicat ou compliqué.
-
 <!-- p. 459 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 595 -->
 
 ###### Thème – Temps et conditions de travail
 
 ###### 8.7 Exposition aux risques professionnels 8
 
 <!-- tableau id=p459-t216 pages=459 -->
-Figure 8.7-5 : Autonomie au travail et marges de manœuvre en 2016 (en %)
+- **Titre** : Figure 8.7-5 : Autonomie au travail et marges de manœuvre en 2016 (en %)
 
 | Agents ou salariés déclarant… | Ensemble FPE FPT FPH FP | Secteur privé | Ensemble |
 | --- | --- | --- | --- |
 | Choisir eux-mêmes la façon d’atteindre les objectifs fixés | 85,6 80,3 77,4 82,0 | 76,0 | 77,4 |
 | Régler eux-mêmes les incidents, au moins dans certains cas précis Pouvoir faire varier les délais fixés Apprendre des choses nouvelles | 73,0 65,3 62,6 68,1 35,7 32,7 32,9 34,1 88,2 81,5 89,3 86,1 | 67,9 39,5 78,0 | 67,9 38,2 79,9 |
 | Avoir la possibilité de faire des choses qui plaisent | 68,7 54,6 63,9 62,7 | 49,0 | 55,7 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
+- **Lecture** : 77,4 % des agents de la FPH déclarent choisir eux-même la façon d’atteindre les objectifs fixés.
 <!-- /tableau -->
 
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
-
-Lecture : 77,4 % des agents de la FPH déclarent choisir eux-même la façon d’atteindre les objectifs fixés.
-
 <!-- tableau id=p459-t374 pages=459 -->
-Figure 8.7-6 : Situations de tension, comportements hostiles ou agressions en 2016 (en %)
+- **Titre** : Figure 8.7-6 : Situations de tension, comportements hostiles ou agressions en 2016 (en %)
 
 | Agents ou salariés déclarant... › Vivre des situations de tension dans les rapports avec le public Être en contact avec des personnes en situation de détresse Devoir calmer des gens | Ensemble FPE FPT FPH FP › 45,6 34,5 55,2 43,7 68,5 54,3 88,1 67,6 73,2 60,0 86,4 71,3 | Secteur privé › 28,1 39,7 49,2 | Ensemble › 31,8 46,3 54,4 |
 | --- | --- | --- | --- |
@@ -21494,18 +20373,15 @@ Figure 8.7-6 : Situations de tension, comportements hostiles ou agressions en 20
 | Avoir été victime d’une agression verbale de la part du public au cours des 12 derniers mois | 24,5 18,7 33,4 24,3 | 12,0 | 15,0 |
 | Avoir été victime d’une agression physique ou sexuelle de la part du public au cours des 12 derniers mois | 2,9 1,6 7,2 3,3 | 1,1 | 1,6 |
 | Être en contact direct avec le public | 84,6 83,6 91,9 85,7 | 69,1 | 73,1 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
+- **Lecture** : 60,0 % des agents de la FPT disent devoir calmer des gens dans leur travail.
 <!-- /tableau -->
-
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
-
-Lecture : 60,0 % des agents de la FPT disent devoir calmer des gens dans leur travail.
 
 (1) Vivre au travail au moins une des situations difficiles suivantes au cours des douze derniers mois : une, ou plusieurs personnes, vous ignore, vous empêche de vous exprimer, vous ridiculise en public, critique injustement votre travail, vous charge de tâches inutiles ou dégradantes, sabote votre travail ou vous empêche de travailler correctement, laisse entendre que vous êtes mentalement dérangé, vous dit des choses obscènes ou dégradantes, vous fait des propositions à caractère sexuel de façon insistante, vous fait des blagues blessantes ou de mauvais goût, se moque de vous.
 
 <!-- p. 460 -->
-<!-- pied-page: 596 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Temps et conditions de travail
 
@@ -21514,23 +20390,20 @@ Lecture : 60,0 % des agents de la FPT disent devoir calmer des gens dans leur tr
 ###### 8.7 Exposition aux risques professionnels
 
 <!-- tableau id=p460-t216 pages=460 -->
-Figure 8.7-7 : Conflits de valeur en 2016 (en %)
+- **Titre** : Figure 8.7-7 : Conflits de valeur en 2016 (en %)
 
 | Agents ou salariés déclarant... | Ensemble FPE FPT FPH FP | Secteur privé | Ensemble |
 | --- | --- | --- | --- |
 | Devoir faire trop vite une opération qui demanderait davantage de soin | 27,8 20,7 35,9 27,0 | 25,6 | 26,0 |
 | Devoir faire des choses que l’on désapprouve | 7,3 8,5 9,9 8,3 | 10,5 | 10,0 |
 | Ne pas ressentir la fierté du travail bien fait | 29,5 25,4 32,0 28,6 | 26,9 | 27,3 |
+
+- **Source** : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
+- **Champ** : France, salariés.
+- **Lecture** : 10,0 % de l’ensemble des salariés déclarent devoir faire des choses qu’ils désapprouvent.
 <!-- /tableau -->
 
-Source : Enquête Conditions de travail – Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee. Traitement Dares et DGAFP – Dessi.
-
-Champ : France, salariés.
-
-Lecture : 10,0 % de l’ensemble des salariés déclarent devoir faire des choses qu’ils désapprouvent.
-
 <!-- p. 461 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 597 -->
 
 ###### Thème – Relations professionnelles
 
@@ -21551,7 +20424,6 @@ Lecture : 10,0 % de l’ensemble des salariés déclarent devoir faire des chose
 ###### Activité juridictionnelle et consultative des juridictions administratives 9.6
 
 <!-- p. 463 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 599 -->
 
 ###### Thème – Relations professionnelles
 
@@ -21584,7 +20456,6 @@ La loi no 2010-751 du 5  juillet 2010 relative à la rénovation du dialogue so
 Pour les élections aux commissions consultatives paritaires (CCP) dans la fonction publique de l’État (FPE), le taux de participation est de 22,3 % pour les 541 CCP recensées. FSU et la CGT arrivent en première position avec respectivement 19,3 % et 16,7 % des suffrages, FO et la CFDT suivent (respectivement 16,0 % et 13,7 % des suffrages) et devancent l’UNSA (12,8 %). Suivent la CGC (5,7 % des suffrages), Solidaires (4,7 %
 
 <!-- p. 464 -->
-<!-- pied-page: 600 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -21631,7 +20502,6 @@ Les commissions administratives paritaires (CAP), pour les fonctionnaires, et co
 - décisions de retenues sur pension et de déchéance du droit à pension prises après avis du conseil de discipline, en cas de violation, par le fonctionnaire ayant définitivement cessé ses fonctions ou mis en disponibilité,
 
 <!-- p. 465 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 601 -->
 
 ###### Thème – Relations professionnelles
 
@@ -21672,7 +20542,6 @@ S’agissant des conseils de discipline de recours pour la fonction publique ter
 L’ensemble des figures présentées dans les fiches thématiques sont reproduites au format Excel sur le site Internet : http://www.fonction-publique.gouv.fr, rubrique Statistiques/Rapport annuel, ainsi que, pour les figures marquées du signe , dans la rubrique Séries longues, pour disposer de résultats avec la plus grande profondeur historique possible.
 
 <!-- p. 466 -->
-<!-- pied-page: 602 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -21680,10 +20549,8 @@ L’ensemble des figures présentées dans les fiches thématiques sont reprodui
 
 ###### 9.1 Élections aux comités techniques
 
-###### Figure 9.1-1 : Résultats des élections professionnelles (comités techniques*) dans les trois versants de la fonction publique en 2018
-
 <!-- tableau id=p466-t219 pages=466 -->
-Figure 9.1-1 : Résultats des élections professionnelles (comités techniques*) dans les trois versants de la fonction publique en 2018
+- **Titre** : Figure 9.1-1 : Résultats des élections professionnelles (comités techniques*) dans les trois versants de la fonction publique en 2018
 
 | Participation électorale | Fonction publique de l’État › 2018 | Participation électorale › (en %) | Fonction publique territoriale › 2018 | Participation électorale › (en %) | Fonction publique hospitalière › 2018 | Participation électorale › (en %) | Ensemble fonction Publique | Ensemble fonction Publique › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21702,14 +20569,13 @@ Figure 9.1-1 : Résultats des élections professionnelles (comités techniques*)
 | › Solidaires | 81 192 | 7,6 | 35 586 | 4,0 | 37 751 | 8,4 | 154 529 | 6,4 |
 | › UNSA | 171 282 | 15,9 | 74 005 | 8,2 | 25 051 | 5,6 | 270 338 | 11,2 |
 | › Autres | 68 604 | 6,4 | 37 442 | 4,2 | 8 267 | 1,8 | 114 312 | 4,7 |
-<!-- /tableau -->
 
-Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
+- **Source** : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
+<!-- /tableau -->
 
 * Pour la représentativité syndicale aux instances supérieures (comités techniques ministériels et certains autres comités techniques d’établissement).
 
 <!-- p. 467 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 603 -->
 
 ###### Thème – Relations professionnelles
 
@@ -21767,7 +20633,6 @@ Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
 * Pour la représentativité syndicale aux instances supérieures (comités techniques ministériels et certains autres comités techniques d’établissement).
 
 <!-- p. 468 -->
-<!-- pied-page: 604 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -21775,10 +20640,8 @@ Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
 
 ###### 9.1 Élections aux comités techniques
 
-###### Figure 9.1-3 : Participation électorale lors des élections des représentants du personnel aux comités techniques* dans les trois versants de la fonction publique en 2018
-
 <!-- tableau id=p468-t216 pages=468 -->
-Figure 9.1-3 : Participation électorale lors des élections des représentants du personnel aux comités techniques* dans les trois versants de la fonction publique en 2018
+- **Titre** : Figure 9.1-3 : Participation électorale lors des élections des représentants du personnel aux comités techniques* dans les trois versants de la fonction publique en 2018
 
 |  | Inscrits Votants Part (en %) |
 | --- | --- |
@@ -21787,14 +20650,13 @@ Figure 9.1-3 : Participation électorale lors des élections des représentants 
 | ›› Fonction publique territoriale | 1 846 275 955 617 51,76 |
 | ›› Fonction publique hospitalière | 1 058 899 468 431 44,24 |
 | › Ensemble de la fonction publique | 5 150 092 2 565 372 49,81 |
-<!-- /tableau -->
 
-Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
+- **Source** : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
+<!-- /tableau -->
 
 * Pour la représentativité syndicale aux instances supérieures (comités techniques ministériels et certains autres comités techniques d’établissement).
 
 <!-- p. 469 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 605 -->
 
 ###### Thème – Relations professionnelles
 
@@ -21979,7 +20841,6 @@ Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
 * Pour la représentativité syndicale aux instances supérieures (comités techniques ministériels et certains autres comités techniques d’établissement).
 
 <!-- p. 470 -->
-<!-- pied-page: 606 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -22104,16 +20965,13 @@ Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
 * Pour la représentativité syndicale aux instances supérieures (comités techniques ministériels et certains autres comités techniques d’établissement).
 
 <!-- p. 471 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 607 -->
 
 ###### Thème – Relations professionnelles
 
 ###### 9.1 Élections aux comités techniques 9
 
-###### Figure 9.1-5 : Participation électorale lors des élections aux comités techniques de proximité dans les trois versants de la fonction publique en 2018
-
 <!-- tableau id=p471-t216 pages=471 -->
-Figure 9.1-5 : Participation électorale lors des élections aux comités techniques de proximité dans les trois versants de la fonction publique en 2018
+- **Titre** : Figure 9.1-5 : Participation électorale lors des élections aux comités techniques de proximité dans les trois versants de la fonction publique en 2018
 
 |  | Inscrits | Votants | Suffrages exprimés | Participation |
 | --- | --- | --- | --- | --- |
@@ -22121,12 +20979,11 @@ Figure 9.1-5 : Participation électorale lors des élections aux comités techni
 | FPT | 1 846 275 | 955 617 | 897 714 | 51,8 % |
 | FPH | 1 054 254 | 464 842 | 443 374 | 44,1 % |
 | Ensemble de la fonction publique | 5 138 869 | 2 564 641 | 2 423 841 | 49,9 % |
+
+- **Source** : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
 <!-- /tableau -->
 
-Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
-
 <!-- p. 472 -->
-<!-- pied-page: 608 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -22134,10 +20991,8 @@ Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
 
 ###### 9.1 Élections aux comités techniques
 
-###### Figure 9.1-6 : Répartition des voix recueillies lors des élections aux comités techniques de proximité par les organisations syndicales selon leur implantation par région et dans les trois versants de la fonction publique en 2018
-
 <!-- tableau id=p472-t229 pages=472 -->
-Figure 9.1-6 : Répartition des voix recueillies lors des élections aux comités techniques de proximité par les organisations syndicales selon leur implantation par région et dans les trois versants de la fonction publique en 2018
+- **Titre** : Figure 9.1-6 : Répartition des voix recueillies lors des élections aux comités techniques de proximité par les organisations syndicales selon leur implantation par région et dans les trois versants de la fonction publique en 2018
 
 | Région | Versant | CFDT | CFTC | CGC | FA-FP | FGAF | FO | CGT | FSU | Solidaires | UNSA | Autres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22185,21 +21040,18 @@ Figure 9.1-6 : Répartition des voix recueillies lors des élections aux comité
 | ›› | FPH | 17,7 % | 0,6 % | 0,0 % | 0,2 % | 0,0 % | 31,5 % | 42,0 % | 0,0 % | 4,6 % | 2,7 % | 0,6 % |
 | ›› | FPT | 13,3 % | 0,5 % | 0,8 % | 9,5 % | 1,4 % | 23,5 % | 29,3 % | 4,2 % | 7,8 % | 8,6 % | 1,2 % |
 | Total Occitanie |  | 12,7 % | 1,2 % | 1,8 % | 5,2 % | 0,7 % | 22,6 % | 25,0 % | 9,3 % | 7,3 % | 10,9 % | 3,4 % |
+
+- **Source** : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
 <!-- /tableau -->
 
-Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
-
 <!-- p. 473 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 609 -->
 
 ###### Thème – Relations professionnelles
 
 ###### 9.1 Élections aux comités techniques 9
 
-###### Figure 9.1-6 (suite) : Répartition des voix recueillies lors des élections aux comités techniques de proximité par les organisations syndicales selon leur implantation par région et dans les trois versants de la fonction publique en 2018
-
 <!-- tableau id=p473-t229 pages=473 -->
-Figure 9.1-6 (suite) : Répartition des voix recueillies lors des élections aux comités techniques de proximité par les organisations syndicales selon leur implantation par région et dans les trois versants de la fonction publique en 2018
+- **Titre** : Figure 9.1-6 (suite) : Répartition des voix recueillies lors des élections aux comités techniques de proximité par les organisations syndicales selon leur implantation par région et dans les trois versants de la fonction publique en 2018
 
 | Région | Versant | CFDT | CFTC | CGC | FA-FP | FGAF | FO | CGT | FSU | Solidaires | UNSA | Autres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22247,12 +21099,11 @@ Figure 9.1-6 (suite) : Répartition des voix recueillies lors des élections aux
 | ›› | FPH | 23,9 % | 2,4 % | 0,6 % | 0,4 % | 0,4 % | 24,8 % | 31,7 % | 0,0 % | 8,5 % | 5,4 % | 1,9 % |
 | ›› | FPT | 22,6 % | 3,5 % | 1,5 % | 7,1 % | 0,3 % | 16,1 % | 28,8 % | 3,8 % | 4,0 % | 8,2 % | 4,2 % |
 | Total général |  | 19,0 % | 2,7 % | 3,3 % | 3,6 % | 0,3 % | 18,5 % | 22,0 % | 8,9 % | 6,3 % | 11,1 % | 4,4 % |
+
+- **Source** : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
 <!-- /tableau -->
 
-Sources : DGAFP ; DGCL ; DGOS. Traitement DGAFP – Dessi.
-
 <!-- p. 474 -->
-<!-- pied-page: 610 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -22275,16 +21126,13 @@ Figure 9.2-1 : Participation électorale aux CAP nationales dans la fonction pub
 Source : Procès-verbaux d’élection aux CAP et des arrêtés instituant les CAP. Traitement DGAFP – Dessi.
 
 <!-- p. 475 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 611 -->
 
 ###### Thème – Relations professionnelles
 
 ###### 9.2 Élections aux commissions administratives paritaires 9
 
-###### Figure 9.2-2a : Résultats des élections des représentants du personnel aux commissions administratives paritaires (CAP) par catégorie hiérarchique dans les trois versants de la fonction publique en 2018
-
 <!-- tableau id=p475-t232 pages=475 -->
-Figure 9.2-2a : Résultats des élections des représentants du personnel aux commissions administratives paritaires (CAP) par catégorie hiérarchique dans les trois versants de la fonction publique en 2018
+- **Titre** : Figure 9.2-2a : Résultats des élections des représentants du personnel aux commissions administratives paritaires (CAP) par catégorie hiérarchique dans les trois versants de la fonction publique en 2018
 
 | Ministères | Catégorie A Catégorie B Catégorie C Part (en %) Part (en %) Part (en %) | CAP Participation électorale Inscrits Votants Part (en %) |
 | --- | --- | --- |
@@ -22303,12 +21151,11 @@ Figure 9.2-2a : Résultats des élections des représentants du personnel aux co
 | ›› Total général | 53,8 74,0 61,6 | 1 601 999 950 235 59,3 |
 | ›› Fonction publique territoriale | 55,0 57,1 46,7 | 1 436 921 703 940 49,0 |
 | ›› Fonction publique hospitalière | nd nd nd | nd nd nd |
+
+- **Source** : DGAFP, DGCL. Traitement DGAFP – Dessi. (1) Y compris les EPST pour les CCP. (2) Y compris l’Aviation civile et la Mer. nd : données non disponibles, non communiquée ou manquantes.
 <!-- /tableau -->
 
-Sources : DGAFP, DGCL. Traitement DGAFP – Dessi. (1) Y compris les EPST pour les CCP. (2) Y compris l’Aviation civile et la Mer. nd : données non disponibles, non communiquée ou manquantes.
-
 <!-- p. 476 -->
-<!-- pied-page: 612 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -22316,10 +21163,8 @@ Sources : DGAFP, DGCL. Traitement DGAFP – Dessi. (1) Y compris les EPST pour l
 
 ###### 9.2 Élections aux commissions administratives paritaires
 
-###### Figure 9.2-2b : Résultats des élections des représentants du personnel aux commissions consultatives paritaires (CCP) dans les trois versants de la fonction publique en 2018
-
 <!-- tableau id=p476-t219 pages=476 -->
-Figure 9.2-2b : Résultats des élections des représentants du personnel aux commissions consultatives paritaires (CCP) dans les trois versants de la fonction publique en 2018
+- **Titre** : Figure 9.2-2b : Résultats des élections des représentants du personnel aux commissions consultatives paritaires (CCP) dans les trois versants de la fonction publique en 2018
 
 |  | CCP |
 | --- | --- |
@@ -22332,9 +21177,9 @@ Figure 9.2-2b : Résultats des élections des représentants du personnel aux co
 | › Total fonction publique de l’État | 307 511 68 585 22,3 |
 | › Fonction publique territoriale | 198 907 56 695 28,5 |
 | › Fonction publique hospitalière | nd nd nd |
-<!-- /tableau -->
 
-Sources : DGAFP, DGCL. Traitement DGAFP – Dessi.
+- **Source** : DGAFP, DGCL. Traitement DGAFP – Dessi.
+<!-- /tableau -->
 
 (1) Y compris les EPST pour les CCP.
 
@@ -22343,16 +21188,13 @@ Sources : DGAFP, DGCL. Traitement DGAFP – Dessi.
 nd : données non disponibles, non communiquée ou manquantes.
 
 <!-- p. 477 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 613 -->
 
 ###### Thème – Relations professionnelles
 
 ###### 9.2 Élections aux commissions administratives paritaires 9
 
-###### Figure 9.2-3 : Résultats des élections des représentants du personnel aux commissions administratives et consultatives paritaires centrales par catégorie hiérarchique dans la fonction publique de l’État en 2018
-
 <!-- tableau id=p477-t231 pages=477 -->
-Figure 9.2-3 : Résultats des élections des représentants du personnel aux commissions administratives et consultatives paritaires centrales par catégorie hiérarchique dans la fonction publique de l’État en 2018
+- **Titre** : Figure 9.2-3 : Résultats des élections des représentants du personnel aux commissions administratives et consultatives paritaires centrales par catégorie hiérarchique dans la fonction publique de l’État en 2018
 
 | En nombre de voix Catégorie A | CFDT CFTC CGC 65 631 5 327 15 598 | CFDT CFTC CGC 65 631 5 327 15 598 | CGT FA-FP 39 957 5 613 | FGAF 63 | FO 71 106 |  | FSU 165 492 | FSU 165 492 | Solidaires 29 303 |  | UNSA 91 646 | UNSA 91 646 | Divers 38 962 | Divers 38 962 | Divers 38 962 |  | Total 528 697 | Total 528 697 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22410,7 +21252,6 @@ Figure 9.2-3 : Résultats des élections des représentants du personnel aux com
 Source : DGAFP – Dessi d’après DGAFP, DGCL, DGOS. Note : En 2011, rupture pour la FPT où les résultats portent sur les élections aux CT de proximité pour la représentativité régionale contrairement aux autres années qui portent sur les élections aux CT pour la représentativité aux instances supérieures. (1) Jusqu’à la réforme de 2010, les élections aux CAP de la FPE ont lieu tous les trois ans. Les CAP de la FPE sont renouvelées en partie chaque année si bien que sur un cycle de trois ans, toutes les CAP sont renouvelées. Dans les statistiques produites ici de la FPE, on rattache à une année (a) l’ensemble des résultats portant sur les élections des années (a-2)-(a-1)-a ; par exemple, pour 2010, sont comptabilisés les inscrits, votants et suffrages exprimés aux élections des CAP ayant eu lieu en 2008, 2009 et 2010. (2) Les taux de participation pour les CT de la FPT (hors ville de Paris) des années 1995 et 2001 ont été calculés par la DGCL ; la DGAFP – Dessi ne dispose pas pour ces années des éléments nécessaires au calcul (votants/inscrits).
 
 <!-- p. 478 -->
-<!-- pied-page: 614 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -22418,10 +21259,8 @@ Source : DGAFP – Dessi d’après DGAFP, DGCL, DGOS. Note : En 2011, rupture p
 
 ###### 9.3 Discipline
 
-###### Figure 9.3-1 : Évolution de l’activité de la commission de recours du Conseil supérieur de la fonction publique de l’État*
-
 <!-- tableau id=p478-t219 pages=478 -->
-Figure 9.3-1 : Évolution de l’activité de la commission de recours du Conseil supérieur de la fonction publique de l’État*
+- **Titre** : Figure 9.3-1 : Évolution de l’activité de la commission de recours du Conseil supérieur de la fonction publique de l’État*
 
 |  | 2017 | 2018 | Évolution 2018/2017 (en %) | Évolution en moyenne annuelle 2018/2008 (en %) |
 | --- | --- | --- | --- | --- |
@@ -22433,9 +21272,9 @@ Figure 9.3-1 : Évolution de l’activité de la commission de recours du Consei
 | Avis de rejet (e) | 14 | 12 | -14,3 | -2,2 |
 | Recommandations (f) | 12 | 21 | 75,0 | -5,8 |
 | Recommandations suivies | 3 | 3 | 0,0 | -2,8 |
-<!-- /tableau -->
 
-Source : DGAFP – Bureau du statut général, de la diffusion du droit et du dialogue social.
+- **Source** : DGAFP – Bureau du statut général, de la diffusion du droit et du dialogue social.
+<!-- /tableau -->
 
 * Y compris pour La Poste et Orange.
 
@@ -22524,7 +21363,6 @@ Source : DGAFP – Bureau du statut général, de la diffusion du droit et du di
 ###### 9.3 Discipline 9
 
 <!-- p. 480 -->
-<!-- pied-page: 616 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -22532,18 +21370,16 @@ Source : DGAFP – Bureau du statut général, de la diffusion du droit et du di
 
 ###### 9.3 Discipline
 
-###### Figure 9.3-3 : Mesures prises par les ministères (1) pour insuffisance professionnelle à l’encontre des fonctionnaires en 2018
-
 <!-- tableau id=p480-t219 pages=480 -->
-Figure 9.3-3 : Mesures prises par les ministères (1) pour insuffisance professionnelle à l’encontre des fonctionnaires en 2018
+- **Titre** : Figure 9.3-3 : Mesures prises par les ministères (1) pour insuffisance professionnelle à l’encontre des fonctionnaires en 2018
 
 |  | Hommes | Femmes | Total |
 | --- | --- | --- | --- |
 | Reclassement (2) | 0 | 0 | 0 |
 | Licenciement pour insuffisance professionnelle (3) | 10 | 3 | 13 |
-<!-- /tableau -->
 
-Source : DGAFP – Bureau du statut général, de la diffusion du droit et du dialogue social.
+- **Source** : DGAFP – Bureau du statut général, de la diffusion du droit et du dialogue social.
+<!-- /tableau -->
 
 (1) Hors ministères chargés des affaires sociales et de la santé.
 
@@ -22562,7 +21398,6 @@ Source : DGAFP – Bureau du statut général, de la diffusion du droit et du di
 Faits et chiffres • édition 2019 - 617
 
 <!-- p. 482 -->
-<!-- pied-page: 618 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -22570,10 +21405,8 @@ Faits et chiffres • édition 2019 - 617
 
 ###### 9.4 Représentation professionnelle
 
-###### Figure 9.4-1 : Effectifs physiques et part des femmes au Conseil commun et dans les trois conseils supérieurs de la fonction publique en 2019
-
 <!-- tableau id=p482-t222 pages=482 -->
-Figure 9.4-1 : Effectifs physiques et part des femmes au Conseil commun et dans les trois conseils supérieurs de la fonction publique en 2019
+- **Titre** : Figure 9.4-1 : Effectifs physiques et part des femmes au Conseil commun et dans les trois conseils supérieurs de la fonction publique en 2019
 
 | Conseil commun de la fonction | Ensemble | Représentants des employeurs | Représentants des employeurs › dont femmes | Représentants des employeurs › Part des femmes (en %) | Ensemble | Représentants | Représentants › dont femmes | du personnel | du personnel › Part des femmes (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22591,7 +21424,7 @@ Figure 9.4-1 : Effectifs physiques et part des femmes au Conseil commun et dans 
 | › Suppléants | 14 |  | 8 | 57,1 | 39 |  | 16 |  | 41,0 |
 | › Ensemble | 21 |  | 10 | 47,6 | 59 |  | 27 |  | 45,8 |
 
-Sources : DGAFP ; DGCL ; DGOS.
+- **Source** : DGAFP ; DGCL ; DGOS.
 <!-- /tableau -->
 
 (1) Décret de référence du 8 février 2019 portant nomination au Conseil commun de la fonction publique.
@@ -22603,7 +21436,6 @@ Sources : DGAFP ; DGCL ; DGOS.
 (4) Arrêté de référence du 13 février 2019 fixant la composition du Conseil supérieur de la fonction publique hospitalière.
 
 <!-- p. 483 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 619 -->
 
 ###### Thème – Relations professionnelles
 
@@ -22638,21 +21470,18 @@ Personnels
 Sources : DGAFP ; DGCL ; DGOS.
 
 <!-- tableau id=p483-t548 pages=483 -->
-Figure 9.4-3 : Taux de syndicalisation des salariés selon la taille de l’établissement et le secteur (en %)
+- **Titre** : Figure 9.4-3 : Taux de syndicalisation des salariés selon la taille de l’établissement et le secteur (en %)
 
 | Moins de 50 salariés De 50 à 199 salariés 200 salariés et plus | Fonction publique Secteur marchand et associatif › 18,0 5,1 23,3 10,8 17,8 14,9 | Ensemble › 7,5 14,0 15,9 |
 | --- | --- | --- |
 | Ensemble | 19,1 8,4 | 11,0 |
+
+- **Source** : Enquête Conditions de travail et Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee.
+- **Champ** : France, salariés.
+- **Lecture** : 5,1 % des salariés du secteur marchand et associatif, travaillant dans des établissements de moins de 50 salariés, déclarent adhérer à une organisation syndicale, contre 18 % des salariés travaillant dans des établissements de la même taille de la fonction publique.
 <!-- /tableau -->
 
-Source : Enquête Conditions de travail et Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee.
-
-Champ : France, salariés.
-
-Lecture : 5,1 % des salariés du secteur marchand et associatif, travaillant dans des établissements de moins de 50  salariés, déclarent adhérer à une organisation syndicale, contre 18 % des salariés travaillant dans des établissements de la même taille de la fonction publique.
-
 <!-- p. 484 -->
-<!-- pied-page: 620 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -22661,7 +21490,7 @@ Lecture : 5,1 % des salariés du secteur marchand et associatif, travaillant dan
 ###### 9.4 Représentation professionnelle
 
 <!-- tableau id=p484-t230 pages=484 -->
-Figure 9.4-4 : Taux de syndicalisation selon le type de fonction publique et la catégorie socioprofessionnelle (en %)
+- **Titre** : Figure 9.4-4 : Taux de syndicalisation selon le type de fonction publique et la catégorie socioprofessionnelle (en %)
 
 |  | Fonction publique de l’État | Fonction publique hospitalière | Fonction publique territoriale |
 | --- | --- | --- | --- |
@@ -22670,25 +21499,21 @@ Figure 9.4-4 : Taux de syndicalisation selon le type de fonction publique et la 
 | Employés | 22,7 | 21,6 | 13,0 |
 | Ouvriers | ns | ns | 19,2 |
 | Ensemble | 24,4 | 16,1 | 14,3 |
+
+- **Source** : Enquête Conditions de travail et Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee.
+- **Champ** : France, salariés.
 <!-- /tableau -->
-
-Source : Enquête Conditions de travail et Risques psychosociaux 2016, Dares, DGAFP, Drees, Insee.
-
-Champ : France, salariés.
 
 ns : non significatif.
 
 <!-- p. 485 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 621 -->
 
 ###### Thème – Relations professionnelles
 
 ###### 9.5 Grèves 9
 
-###### Figure 9.5-1 : Nombre de journées perdues pour fait de grève interministérielle, ministérielle ou sectorielle dans la fonction publique de l’État en 2017 et 2018
-
 <!-- tableau id=p485-t219 pages=485 -->
-Figure 9.5-1 : Nombre de journées perdues pour fait de grève interministérielle, ministérielle ou sectorielle dans la fonction publique de l’État en 2017 et 2018
+- **Titre** : Figure 9.5-1 : Nombre de journées perdues pour fait de grève interministérielle, ministérielle ou sectorielle dans la fonction publique de l’État en 2017 et 2018
 
 | Ministère ou service | 2017 | 2018 |
 | --- | --- | --- |
@@ -22711,7 +21536,7 @@ Autres organismes Caisse des dépôts 360 401 Orange (2) 11 395 13 782 La Poste 
 Source : DGAFP – Cabinet du Directeur général. Champ : Mouvements nationaux (interministériels ou ministériels). Note : Le périmètre des ministères varient selon les années. Les appellations des ministères renvoient à la nomenclature d’exécution de la loi de finances initiale de la dernière année considérée. (*) En 2018, les données du ministère de l’Europe et des Affaires étrangères prennent en compte les journées de grève comptabilisées par l’Agence de l’enseignement français à l’étranger (AEFE), ce qui n’était pas le cas les années précédentes. (1) Hors établissements publics. (2) Les chiffres concernant La Poste et Orange ne distinguent pas les agents publics des salariés de droit privé.
 
 <!-- tableau id=p485-t533 pages=485 -->
-Figure 9.5-2 : Évolution du nombre de jours perdus pour fait de grève interministérielle, ministérielle ou sectorielle dans la fonction publique de l’État depuis 1999 (en nombre de jours)
+- **Titre** : Figure 9.5-2 : Évolution du nombre de jours perdus pour fait de grève interministérielle, ministérielle ou sectorielle dans la fonction publique de l’État depuis 1999 (en nombre de jours)
 
 |  |
 | --- |
@@ -22735,7 +21560,6 @@ Source : DGAFP – Cabinet du Directeur général. Champ : Mouvements nationaux 
 [^500]: 500 000
 
 <!-- p. 486 -->
-<!-- pied-page: 622 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Relations professionnelles
 
@@ -22743,10 +21567,8 @@ Source : DGAFP – Cabinet du Directeur général. Champ : Mouvements nationaux 
 
 ###### 9.6 Activité juridictionnelle et consultative des juridictions administratives
 
-###### 9-6.1 : Activité des juridictions administratives concernant les fonctionnaires et agents publics (*)
-
 <!-- tableau id=p486-t219 pages=486 -->
-9-6.1 : Activité des juridictions administratives concernant les fonctionnaires et agents publics (*)
+- **Titre** : 9-6.1 : Activité des juridictions administratives concernant les fonctionnaires et agents publics (*)
 
 |  | 2016 2017 | 2016 2017 |
 | --- | --- | --- |
@@ -22754,13 +21576,11 @@ Source : DGAFP – Cabinet du Directeur général. Champ : Mouvements nationaux 
 | › Tribunaux administratifs % du total | 20 878 19 589 94 % 10,8 % 10,2 % | 20 147 20 327 101 % 10,2 % 10,1 % |
 | ›› Cours administratives d’appel % du total | 3 482 2 777 80 % 11,1 % 9,1 % | 3 051 3 027 99 % 9,7% 9,7 % |
 | ›› Conseil d’État % du total | 897 842 94 % 9,3 % 8,8 % | 1 084 1 123 104 % 11,0 % 11,1 % |
+
+- **Source** : Conseil d’État – Rapport public 2018 : activité juridictionnelle et consultative des juridictions administratives en 2017 ; Conseil d’État – Rapport public 2017 : activité juridictionnelle et consultative des juridictions administratives en 2016.
+- **Champ** : France entière.
+- **Note** : Les résultats indiqués sont en données nettes. La différence entre le nombre d’affaires enregistrées brut et net correspond aux affaires dites de « série » consistant à juger une même question de droit.
 <!-- /tableau -->
-
-Source : Conseil d’État – Rapport public 2018 : activité juridictionnelle et consultative des juridictions administratives en 2017 ; Conseil d’État – Rapport public 2017 : activité juridictionnelle et consultative des juridictions administratives en 2016.
-
-Champ : France entière.
-
-Note : Les résultats indiqués sont en données nettes. La différence entre le nombre d’affaires enregistrées brut et net correspond aux affaires dites de « série » consistant à juger une même question de droit.
 
 (*) Pour le recrutement, la carrière, leur rémunération, leurs congés et les garanties qui leur sont accordées.
 
@@ -22768,10 +21588,8 @@ Note : Les résultats indiqués sont en données nettes. La différence entre le
 
 (2) Ratio décisions rendues (ou affaires réglées)/affaires enregistrées. Un ratio inférieur à 100 % signifie que le nombre d’entrées est supérieur aux sorties, ce qui accroît le stock des affaires en cours une année donnée.
 
-###### 9.6-2 : Activité de la section du contentieux du Conseil d’État
-
 <!-- tableau id=p486-t453 pages=486 -->
-9.6-2 : Activité de la section du contentieux du Conseil d’État
+- **Titre** : 9.6-2 : Activité de la section du contentieux du Conseil d’État
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -22780,14 +21598,12 @@ Note : Les résultats indiqués sont en données nettes. La différence entre le
 | Ensemble des affaires enregistrées (données nettes) | 9 235 | 12 082 | 8 727 | 9 620 | 9 864 |
 | dont domaine contentieux relatif aux fonctionnaires et agents publics | 1 171 | 956 | 828 | 897 | 1 084 |
 | Source : Conseil d’État – Rapports publics : activité juridictionnelle et consultative |  | des juridictions administratives. |  |  |  |
+
+- **Champ** : France entière.
+- **Note** : La différence entre le nombre d’affaires enregistrées brut et net correspond aux affaires dites de « série » consistant à juger une même question de droit.
 <!-- /tableau -->
 
-Champ : France entière.
-
-Note : La différence entre le nombre d’affaires enregistrées brut et net correspond aux affaires dites de « série » consistant à juger une même question de droit.
-
 <!-- p. 487 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 623 -->
 
 ###### Thème – Politique sociale
 
@@ -22802,7 +21618,6 @@ Note : La différence entre le nombre d’affaires enregistrées brut et net cor
 ###### Famille et logements 10.3
 
 <!-- p. 489 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 625 -->
 
 ###### Thème – Politique sociale
 
@@ -22843,7 +21658,6 @@ Dans la fonction publique hospitalière, la mise en place de l’action sociale 
 Les résultats de l’édition 2017 de l’enquête sont présentés dans les fiches 10.2. Y figure également un volet sur les
 
 <!-- p. 490 -->
-<!-- pied-page: 626 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Politique sociale
 
@@ -22888,16 +21702,13 @@ L’enquête Revenus fiscaux et sociaux (ERFS) de l’Insee fournit une évaluat
 [^1]: 1 Voir Büsch F., Mainguené A., Machard E., Perrieux P., Richard E. (2018), « La santé et la sécurité au travail dans la fonction publique territoriale. Exploitation nationale des bilans sociaux 2015 », Bulletin d’information statistique de la DGCL no 123, juin.
 
 <!-- p. 491 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 627 -->
 
 ###### Thème – Politique sociale
 
 ###### 10.1 Crédits sociaux 10
 
-###### Figure 10.1-1 : Taux des prestations d’action sociale individuelles interministérielles (1)
-
 <!-- tableau id=p491-t207 pages=491 -->
-Figure 10.1-1 : Taux des prestations d’action sociale individuelles interministérielles (1)
+- **Titre** : Figure 10.1-1 : Taux des prestations d’action sociale individuelles interministérielles (1)
 
 | Prestations | Taux 2019 (en euros) | Évolution 2019/2018 (en %) | Évolution annuelle moyenne 2019/2009 (en %) |
 | --- | --- | --- | --- |
@@ -22905,14 +21716,13 @@ Figure 10.1-1 : Taux des prestations d’action sociale individuelles interminis
 | ide à la famille llocation aux parents séjournant en maison de repos vec leur enfant | 23,36 | 1,3 % | 1,0 % |
 | ubventions pour séjours d’enfants n colonie de vacances (par jour) • enfants de moins de 13 ans • enfants de 13 à 18 ans n centre de loisirs sans hébergement • journée complète • demi-journée n maison familiale de vacances et gîte (par jour) • séjours en pension complète • autre formule jours mis en œuvre dans le cadre éducatif • forfait pour vingt et un jours ou plus • pour les séjours d’une durée inférieure (par jour) jours linguistiques (par jour) • enfants de moins de 13 ans • enfants de 13 à 18 ans | 7,50 11,35 5,41 2,73 7,89 7,50 77,72 3,70 7,50 11,36 | 1,2 % 1,2 % 1,3 % 1,1 % 1,3 % 1,2 % 1,3 % 1,4 % 1,2 % 1,2 % | 1,0 % 1,0 % 1,0 % 1,0 % 1,0 % 1,0 % 1,0 % 1,0 % 1,0 % 1,0 % |
 | nfants handicapés llocation aux parents d’enfant handicapé de moins e 20 ans (montant mensuel) llocation pour enfant infirme poursuivant des études u un apprentissage entre 20 et 27 ans ontant mensuel) jours en centre de vacances spécialisé (par jour) | 163,42 123,58 21,40 | 1,3 % 1,0 % 1,3 % | 1,0 % 0,6 % 1,0 % |
-<!-- /tableau -->
 
-Sources : DGAFP – Bureau de l’action sociale ; Direction de la Sécurité sociale – Bureau des prestations familiales et des aides au logement.
+- **Source** : DGAFP – Bureau de l’action sociale ; Direction de la Sécurité sociale – Bureau des prestations familiales et des aides au logement.
+<!-- /tableau -->
 
 (1) À réglementation commune.
 
 <!-- p. 492 -->
-<!-- pied-page: 628 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Politique sociale
 
@@ -22921,7 +21731,7 @@ Sources : DGAFP – Bureau de l’action sociale ; Direction de la Sécurité so
 ###### 10.1 Crédits sociaux
 
 <!-- tableau id=p492-t231 pages=492 -->
-Figure 10.1-2 : Crédits d’action sociale interministérielle (gérés par la Direction générale de l’administration et de la fonction publique), par type d’action (en millions d’euros)
+- **Titre** : Figure 10.1-2 : Crédits d’action sociale interministérielle (gérés par la Direction générale de l’administration et de la fonction publique), par type d’action (en millions d’euros)
 
 | pe d’action | Exécution 2018 | Loi de finances initiale (LFI) 2019 |
 | --- | --- | --- |
@@ -22932,9 +21742,9 @@ Figure 10.1-2 : Crédits d’action sociale interministérielle (gérés par la 
 | ››› estauration | 2,43 2,22 | 4,62 4,55 |
 | ››› ojets d’action sociale interministérielle déconcentrée rojets Srias) | 4,42 4,11 | 4,10 4,17 |
 | ›› tal | 114,19 112,31 | 118,27 118,27 |
-<!-- /tableau -->
 
-Sources : Loi no 2018-1317 du 28 décembre 2018 de finances pour 2019. DGAFP – Bureau de l’action sociale.
+- **Source** : Loi no 2018-1317 du 28 décembre 2018 de finances pour 2019. DGAFP – Bureau de l’action sociale.
+<!-- /tableau -->
 
 Figure 10.1-3 : Action sociale ministérielle en 2019 (en millions d’euros)
 
@@ -22961,7 +21771,6 @@ Source : Projet de loi de finances pour 2019, Projets annuels de performance.
 Note : Ne comprend pas les majorations, compléments et suppléments de l’indemnité pour charges militaires (ICM) qui peuvent être estimés à 153 millions d’euros.
 
 <!-- p. 493 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 629 -->
 
 ###### Thème – Politique sociale
 
@@ -22994,21 +21803,20 @@ Source : Données chiffrées 2018, CGOS, Agospap, APHP, CLOS, CGOSH outre-mer, P
 (2) Maladie, décès, congé de présence parentale, etc.
 
 <!-- tableau id=p493-t488 pages=493 -->
-Figure 10.1-5 : Action sociale dans la fonction publique hospitalière (en millions d’euros)
+- **Titre** : Figure 10.1-5 : Action sociale dans la fonction publique hospitalière (en millions d’euros)
 
 | nfants acances, loisirs, culture otection (1) etraite ariage utres ides remboursables – Vie quotidienne (2) hèque emploi service universel | 2018 › FPH › 162,7 88,2 109,0 45,7 0,1 26,6 58,1 31,9 | 2018 › dont CGOS › 112,8 80,2 98,3 42,9 23,5 22,1 29,7 | 2017 › FPH › 152,5 63,1 102,4 43,6 0,1 44,8 71,8 24,2 | 2017 › dont CGOS › 102,9 54,8 92,2 40,8 42,4 34,1 22,7 | Évolution 2018/2017 (en %) › FPH › 6,7 39,8 6,4 4,7 -11,5 -40,6 -19,1 32,0 | Évolution 2018/2017 (en %) › dont CGOS › 9,6 46,4 6,6 5,1 -44,6 -35,3 30,8 |
 | --- | --- | --- | --- | --- | --- | --- |
 | tal des charges d’action sociale | 522,2 | 409,45 | 502,4 | 389,9 | 3,9 | 5,0 |
-<!-- /tableau -->
 
-Source : Données chiffrées 2017 à 2018, CGOS, Agospap, APHP, CLOS, CGOSH outre-mer, Plurélya (depuis 2018). Ces données ne tiennent pas compte de l’action sociale menée en propre par les établissements hors AP-HP.
+- **Source** : Données chiffrées 2017 à 2018, CGOS, Agospap, APHP, CLOS, CGOSH outre-mer, Plurélya (depuis 2018). Ces données ne tiennent pas compte de l’action sociale menée en propre par les établissements hors AP-HP.
+<!-- /tableau -->
 
 (1) Maladie, décès, congé de présence parentale, etc.
 
 (2) Fonds social logement, habitat, consommation, véhicule.
 
 <!-- p. 494 -->
-<!-- pied-page: 630 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Politique sociale
 
@@ -23016,10 +21824,8 @@ Source : Données chiffrées 2017 à 2018, CGOS, Agospap, APHP, CLOS, CGOSH outr
 
 ###### 10.2 Hygiène et sécurité
 
-###### Figure 10.2-1 : Nombre d’instances de concertation en matière d’hygiène, sécurité et conditions de travail dans les ministères en 2017
-
 <!-- tableau id=p494-t219 pages=494 -->
-Figure 10.2-1 : Nombre d’instances de concertation en matière d’hygiène, sécurité et conditions de travail dans les ministères en 2017
+- **Titre** : Figure 10.2-1 : Nombre d’instances de concertation en matière d’hygiène, sécurité et conditions de travail dans les ministères en 2017
 
 |  | Nombre | Taux de |  | CHSCT | CHSCT |  |  | CHSCT | CHSCT |  | Nombre de CT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23042,27 +21848,23 @@ Figure 10.2-1 : Nombre d’instances de concertation en matière d’hygiène, s
 | Ministères sociaux | 123 | 84 % | 3 | 2 | 0 | 14 | 55 | 49 | 0 | 0 | 1 |
 | Services du Premier ministre | 5 | 100 % | 1 | 0 | 0 | 1 | 0 | 3 | 0 | 0 | 0 |
 | Total | 1 958 | 78 % | 14 | 14 | 18 | 390 | 1 127 | 326 | 67 | 2 | 170 |
+
+- **Source** : Bilan de l’application des dispositions relatives à l’hygiène, la sécurité au travail et la prévention médicale dans la fonction publique de l’État en 2017, DGAFP – Bureau de l’organisation, des conditions et du temps de travail.
+- **Note** : CHSCT : Comité hygiène, sécurité et conditions de travail ; CT : Comités techniques ; le taux de couverture représente la part des services couverts par ces réponses.
 <!-- /tableau -->
-
-Source : Bilan de l’application des dispositions relatives à l’hygiène, la sécurité au travail et la prévention médicale dans la fonction publique de l’État en 2017, DGAFP – Bureau de l’organisation, des conditions et du temps de travail.
-
-Note : CHSCT : Comité hygiène, sécurité et conditions de travail ; CT : Comités techniques ; le taux de couverture représente la part des services couverts par ces réponses.
 
 (1) Les agents du réseau à l’étranger disposent depuis 2015 d’instances consultatives et sont donc désormais intégrés dans le champ de l’enquête.
 
 (2) Le bilan 2017 n’inclut pas les commissions d’hygiène et de sécurité des établissements d’enseignement technique agricole.
 
 <!-- p. 495 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 631 -->
 
 ###### Thème – Politique sociale
 
 ###### 10.2 Hygiène et sécurité 10
 
-###### Figure 10.2-2 : Nombre d’acteurs en hygiène, sécurité et conditions de travail par ministère au 31 décembre 2017
-
 <!-- tableau id=p495-t219 pages=495 -->
-Figure 10.2-2 : Nombre d’acteurs en hygiène, sécurité et conditions de travail par ministère au 31 décembre 2017
+- **Titre** : Figure 10.2-2 : Nombre d’acteurs en hygiène, sécurité et conditions de travail par ministère au 31 décembre 2017
 
 |  | Inspecteurs santé et sécurité au travail (ISST) › Ratio pour 10 000 agents Effectifs physiques du ministère |  | Assistants et conseillers de prévention › Ratio pour 10 000 agents Effectifs physiques du ministère |  |
 | --- | --- | --- | --- | --- |
@@ -23084,20 +21886,17 @@ Figure 10.2-2 : Nombre d’acteurs en hygiène, sécurité et conditions de trav
 | Ministères sociaux | 6 | 2,1 | 288 | 98,8 |
 | Services du Premier ministre | 1 | 0,3 | 18 | 39,5 |
 | Total | 144 | 0,7 | 22 180 | 107,7 |
+
+- **Source** : Bilan de l’application des dispositions relatives à l’hygiène, la sécurité au travail et la prévention médicale dans la fonction publique de l’État en 2017, DGAFP – Bureau de l’organisation, des conditions et du temps de travail.
+- **Champ** : France entière, salariés à l’étranger et dans les COM non couverts.
+- **Note** : Tous les services n’ont pas pu être couverts. De plus, les établissements publics rattachés aux ministères ne sont pas systématiquement compris.
 <!-- /tableau -->
-
-Source : Bilan de l’application des dispositions relatives à l’hygiène, la sécurité au travail et la prévention médicale dans la fonction publique de l’État en 2017, DGAFP – Bureau de l’organisation, des conditions et du temps de travail.
-
-Champ : France entière, salariés à l’étranger et dans les COM non couverts.
-
-Note : Tous les services n’ont pas pu être couverts. De plus, les établissements publics rattachés aux ministères ne sont pas systématiquement compris.
 
 (1) Résultats non publiés en raison du faible taux de couverture des réponses.
 
 nd : données non disponibles, non communiquées ou manquantes.
 
 <!-- p. 496 -->
-<!-- pied-page: 632 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Politique sociale
 
@@ -23156,14 +21955,13 @@ Note : Tous les services n’ont pas pu être couverts. De plus, les établissem
 DUERP : Document unique d’évaluation des risques professionnels.
 
 <!-- p. 497 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 633 -->
 
 ###### Thème – Politique sociale
 
 ###### 10.3 Famille et logements 10
 
 <!-- tableau id=p497-t216 pages=497 -->
-Figure 10.3-1 : Situation familiale des individus majeurs selon le type d’employeur (en %)
+- **Titre** : Figure 10.3-1 : Situation familiale des individus majeurs selon le type d’employeur (en %)
 
 |  | FPE | dont enseignants | FPT | FPH | Total FP |
 | --- | --- | --- | --- | --- | --- |
@@ -23179,13 +21977,11 @@ Figure 10.3-1 : Situation familiale des individus majeurs selon le type d’empl
 | Avec enfants | 54,1 | 59,2 | 55,3 | 55,2 | 54,7 |
 | Avec enfants de moins de 25 ans | 52,5 | 58,3 | 52,8 | 53,3 | 52,8 |
 | Avec enfants de moins de 18 ans | 46,3 | 52,5 | 43,5 | 46,3 | 45,4 |
+
+- **Source** : Insee, enquête Famille et logements 2011. Traitement DGAFP – Dessi.
+- **Champ** : France métropolitaine, population des ménages ordinaires, agents de la fonction publique de 18 ans ou plus, enfants vivant en famille.
+- **Note** : L’enfant est défini au sens du recensement, comme une personne célibataire vivant l’essentiel de son temps dans le même logement qu’au moins un de ses parents et qui n’est elle-même ni parent d’un enfant du logement, ni en couple dans le logement.
 <!-- /tableau -->
-
-Source : Insee, enquête Famille et logements 2011. Traitement DGAFP – Dessi.
-
-Champ : France métropolitaine, population des ménages ordinaires, agents de la fonction publique de 18 ans ou plus, enfants vivant en famille.
-
-Note : L’enfant est défini au sens du recensement, comme une personne célibataire vivant l’essentiel de son temps dans le même logement qu’au moins un de ses parents et qui n’est elle-même ni parent d’un enfant du logement, ni en couple dans le logement.
 
 Au sein d’une famille composée d’un couple avec enfants, dès lors qu’un enfant du logement, mineur ou non, n’est pas l’enfant des deux membres du couple, alors tous les enfants du logement sont considérés comme vivant en famille recomposée. Si tous les enfants du logement, mineurs ou non, sont ceux du couple, alors la famille est qualifiée dans cette étude de traditionnelle. Voir « Un enfant sur dix vit dans une famille recomposée », Insee Première no 1470, octobre 2013.
 
@@ -23245,7 +22041,6 @@ Lecture : 14 % des agents de la FPE vivent avec un ou plusieurs enfants dont au 
 [^18]: 18 à moins de 25 ans
 
 <!-- p. 498 -->
-<!-- pied-page: 634 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Politique sociale
 
@@ -23279,10 +22074,9 @@ Source : Insee, enquête Famille et logements 2011.
 
 Champ : France métropolitaine, femmes salariées âgées de 45 ans à 49 ans, vivant en ménage ordinaire.
 
-###### Figure 10.3-4 : Répartition des enfants de moins de trois ans des agents de la fonction publique selon le mode de garde principal en semaine (*)
-
-<!-- tableau id=p498-t443 pages=498 unite="(en %)" -->
-Figure 10.3-4 : Répartition des enfants de moins de trois ans des agents de la fonction publique selon le mode de garde principal en semaine (*)
+<!-- tableau id=p498-t443 pages=498 -->
+- **Titre** : Figure 10.3-4 : Répartition des enfants de moins de trois ans des agents de la fonction publique selon le mode de garde principal en semaine (*)
+- **Unité** : (en %)
 
 | Mode de garde | + | Grands- Assistante Garde à Parents parents maternelle Crèche École Autre domicile ou autre agréée |
 | --- | --- | --- |
@@ -23290,25 +22084,23 @@ Figure 10.3-4 : Répartition des enfants de moins de trois ans des agents de la 
 | › Nombre d’enfants présents dans le ménage | Un Deux Trois ou plus | 46 2 31 20 0 1 0 50 1 33 15 1 0 0 68 2 20 9 0 0 0 |
 | ›› Taille de l’unité urbaine | Commune rurale Unité urbaine de moins de 49 999 habitants Unité urbaine de 50 000 à 199 999 habitants Unité urbaine de 200 000 à 1 999 999 habitants Agglomération parisienne | 51 3 39 7 0 0 0 56 2 29 11 1 1 0 64 0 17 20 0 0 0 55 1 27 16 0 0 1 39 1 27 32 0 2 0 |
 | › Ensemble des enfants d’agents publics |  | 52 2 30 15 0 1 0 |
+
+- **Source** : Enquête Modes de garde et d’accueil des jeunes enfants, Drees, 2013.
+- **Champ** : Agents de la fonction publique résidant en France métropolitaine ayant un enfant de moins de 3 ans.
 <!-- /tableau -->
-
-Source : Enquête Modes de garde et d’accueil des jeunes enfants, Drees, 2013.
-
-Champ : Agents de la fonction publique résidant en France métropolitaine ayant un enfant de moins de 3 ans.
 
 (*) Le mode de garde principal en semaine est déterminé à partir des différents modes de garde du lundi au vendredi, entre 8 heures et 19 heures.
 
 Lecture : En 2013, dans la fonction publique, 53 % des agents en couple utilisent la garde parentale à titre principal en semaine entre 8 heures et 19 heures pour leur enfant de moins de 3 ans, contre 47 % de ceux qui vivent seuls.
 
 <!-- p. 499 -->
-<!-- pied-page: Faits et chiffres • édition 2019 - 635 -->
 
 ###### Thème – Politique sociale
 
 ###### 10.3 Famille et logements 10
 
 <!-- tableau id=p499-t230 pages=499 -->
-Figure 10.3-5 : Répartition des ménages dont au moins un membre est un agent public selon les plafonds du logement social (*) en 2016 (en %)
+- **Titre** : Figure 10.3-5 : Répartition des ménages dont au moins un membre est un agent public selon les plafonds du logement social (*) en 2016 (en %)
 
 |  | PLAI | PLUS | PLS | PLI | Hors plafond | Part des ménages (5) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23332,13 +22124,11 @@ Figure 10.3-5 : Répartition des ménages dont au moins un membre est un agent p
 | › 30-39 ans | 21 | 41 | 20 | 3 | 15 | 19 |
 | › 40-49 ans | 20 | 35 | 21 | 3 | 21 | 27 |
 | › 50 ans et plus | 18 | 30 | 17 | 3 | 32 | 44 |
+
+- **Source** : Enquête Revenus fiscaux et sociaux (ERFS) 2016, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Ménages ordinaires de France métropolitaine dont au moins un membre est un agent public.
+- **Lecture** : 20 % des ménages dont au moins un membre est un agent public sont éligibles aux logements sociaux de type PLAI ; 18 % de ces ménages situés à Paris sont éligibles aux logements sociaux de type PLS ; 56 % de ces ménages dont la personne de référence est âgée de moins de 30 ans sont éligibles aux logements sociaux de type PLUS.
 <!-- /tableau -->
-
-Source : Enquête Revenus fiscaux et sociaux (ERFS) 2016, Insee. Traitement DGAFP – Dessi.
-
-Champ : Ménages ordinaires de France métropolitaine dont au moins un membre est un agent public.
-
-Lecture : 20 % des ménages dont au moins un membre est un agent public sont éligibles aux logements sociaux de type PLAI ; 18 % de ces ménages situés à Paris sont éligibles aux logements sociaux de type PLS ; 56 % de ces ménages dont la personne de référence est âgée de moins de 30 ans sont éligibles aux logements sociaux de type PLUS.
 
 (*) Les logements sociaux sont attribués sous condition de ressources des ménages. Le plafond de ressources à respecter dépend notamment du type de logement et de sa localisation. PLAI : Prêt locatif d’aide à l’insertion (plafond de ressources le moins élevé) ; PLUS : Prêt locatif à usage social ; PLS : Prêt locatif social ; PLI : Prêt locatif intermédiaire (plafond de ressources le plus élevé).
 
@@ -23355,7 +22145,6 @@ Note : La répartition des ménages est effectuée à partir des revenus fiscaux
 (5) Correspond au poids de chaque catégorie dans la population : parmi l’ensemble des ménages ordinaires de France métropolitaine, 17 % sont des ménages dont au moins un membre est un agent public. Parmi ces ménages dont au moins un membre est un agent public, 40 % sont des ménages d’une seule personne et 6 % sont situés à Paris.
 
 <!-- p. 500 -->
-<!-- pied-page: 636 - Rapport annuel sur l’état de la fonction publique -->
 
 ###### Thème – Politique sociale
 
@@ -23364,7 +22153,7 @@ Note : La répartition des ménages est effectuée à partir des revenus fiscaux
 ###### 10.3 Famille et logements
 
 <!-- tableau id=p500-t224 pages=500 -->
-Figure 10.3-6 : Répartition des ménages dont au moins un membre est un agent public selon le statut d’occupation du logement en 2012 (en %)
+- **Titre** : Figure 10.3-6 : Répartition des ménages dont au moins un membre est un agent public selon le statut d’occupation du logement en 2012 (en %)
 
 |  | Accédant à la propriété | Propriétaire | Locataire HLM | Locataire du parc privé | Autre (*) |
 | --- | --- | --- | --- | --- | --- |
@@ -23387,11 +22176,10 @@ Figure 10.3-6 : Répartition des ménages dont au moins un membre est un agent p
 | › 30-39 ans | 44 | 10 | 11 | 30 | 6 |
 | › 40-49 ans | 41 | 27 | 13 | 15 | 4 |
 | › 50 ans et plus | 18 | 55 | 12 | 11 | 4 |
+
+- **Source** : Enquête Revenus fiscaux et sociaux (ERFS) 2012, Insee. Traitement DGAFP – Dessi.
+- **Champ** : Ménages ordinaires de France métropolitaine dont au moins un membre est un agent public.
 <!-- /tableau -->
-
-Source : Enquête Revenus fiscaux et sociaux (ERFS) 2012, Insee. Traitement DGAFP – Dessi.
-
-Champ : Ménages ordinaires de France métropolitaine dont au moins un membre est un agent public.
 
 (*) Logement meublé ou logé à titre gratuit.
 

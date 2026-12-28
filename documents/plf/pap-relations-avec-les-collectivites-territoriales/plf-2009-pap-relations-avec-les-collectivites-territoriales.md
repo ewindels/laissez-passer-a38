@@ -37,7 +37,6 @@ errata: []
 Version du 02/10/2008 à 21:18:12
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -155,7 +154,7 @@ En effet, les régions d’outre-mer, par exception au principe de compensation 
 Avertissement
 
 <!-- tableau id=p011-t272 pages=11 -->
-La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
+- **Titre** : La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
 
 | Mission / Programme |  | PLF 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -271,10 +270,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -283,10 +280,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux |  | 802 189 499 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t400 pages=18 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -300,10 +295,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
@@ -312,10 +305,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux |  | 745 851 918 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t401 pages=19 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
@@ -346,10 +337,8 @@ L'indication dans ce tableau d'une consommation d'AE en 2006 sur le titre 3 rés
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -427,7 +416,7 @@ L’efficacité des dotations d’équipement de l’État aux collectivités lo
 ### INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
 <!-- tableau id=p025-t439 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -444,7 +433,7 @@ Précisions méthodologiques : Sources des données : Préfectures. Explications
 ### INDICATEUR 1.2 : Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p026-t144 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -460,10 +449,8 @@ Précisions méthodologiques : Sources des données : Préfectures. Explications
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t221 pages=27 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -481,10 +468,8 @@ A compter de 2008, l’ensemble des effectifs et des crédits du titre 2 nécess
 <!-- p. 28 -->
 <!-- entete-page: 28 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t173 pages=28 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -500,7 +485,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 519 534 106 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 340 237 239 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD et des régisseurs de police municipale font l’objet d’une consommation annuelle et n’induisent donc pas de besoins de crédits de paiement au-delà de 2008.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD et des régisseurs de police municipale font l’objet d’une consommation annuelle et n’induisent donc pas de besoins de crédits de paiement au-delà de 2008.
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -508,10 +493,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Soutien aux projets des communes et groupements de communes
-
 <!-- tableau id=p029-t207 pages=29 -->
-ACTION n° 01 : Soutien aux projets des communes et groupements de communes
+- **Titre** : ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -521,10 +504,8 @@ ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p029-t346 pages=29 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -586,10 +567,8 @@ L’action 1 du programme 119 comprend, en outre, la « dotation de développeme
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t676 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -667,10 +646,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t254 pages=37 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -679,10 +656,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux |  | 488 303 371 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t400 pages=37 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -696,10 +671,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
@@ -708,10 +681,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux |  | 487 875 548 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t401 pages=38 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
@@ -742,10 +713,8 @@ L'indication dans ce tableau d'une consommation d'AE en 2006 sur le titre 3 rés
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p040-t236 pages=40 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -797,10 +766,8 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p043-t221 pages=43 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -818,10 +785,8 @@ L’ensemble des effectifs et des crédits de titre 2 nécessaires pour la gesti
 <!-- p. 44 -->
 <!-- entete-page: 44 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t173 pages=44 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -837,7 +802,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2009 ; de même, les crédits de la DGE des départements sont répartis et délégués en AE = CP et consommés sur l’année : le montant des CP constitue donc la limite supérieure des engagements annuels effectués au niveau local. Les engagements sur années antérieures non couverts par des paiements au 31/12/2007 correspondent à des engagements de la dotation départementale d’équipement des collèges (DDEC) transformée en prélèvement sur recettes (PSR) en 2008. Ces engagements ont été repris en PSR.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2009 ; de même, les crédits de la DGE des départements sont répartis et délégués en AE = CP et consommés sur l’année : le montant des CP constitue donc la limite supérieure des engagements annuels effectués au niveau local. Les engagements sur années antérieures non couverts par des paiements au 31/12/2007 correspondent à des engagements de la dotation départementale d’équipement des collèges (DDEC) transformée en prélèvement sur recettes (PSR) en 2008. Ces engagements ont été repris en PSR.
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -845,10 +810,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aides à l’équipement des départements
-
 <!-- tableau id=p045-t207 pages=45 -->
-ACTION n° 01 : Aides à l’équipement des départements
+- **Titre** : ACTION n° 01 : Aides à l’équipement des départements
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -858,10 +821,8 @@ ACTION n° 01 : Aides à l’équipement des départements
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p045-t346 pages=45 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -881,10 +842,8 @@ L'action 01 regroupe les crédits affectés à la dotation globale d’équipeme
 <!-- p. 46 -->
 <!-- entete-page: 46 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### ACTION n° 02 : Dotation générale de décentralisation
-
 <!-- tableau id=p046-t151 pages=46 -->
-ACTION n° 02 : Dotation générale de décentralisation
+- **Titre** : ACTION n° 02 : Dotation générale de décentralisation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -894,10 +853,8 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t290 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -963,10 +920,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t254 pages=51 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -974,10 +929,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux |  | 799 665 079 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p051-t380 pages=51 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -990,10 +943,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t255 pages=52 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
@@ -1001,10 +952,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux |  | 841 919 083 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t380 pages=52 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
@@ -1015,10 +964,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- p. 53 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 121 Concours financiers aux régions 53 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p053-t237 pages=53 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1032,10 +979,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p054-t236 pages=54 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1066,10 +1011,8 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p057-t221 pages=57 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1086,10 +1029,8 @@ L’ensemble des effectifs et des crédits de titre 2 nécessaires pour la gesti
 <!-- p. 58 -->
 <!-- entete-page: 58 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t173 pages=58 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1105,7 +1046,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2008. Les engagements sur années antérieures non couverts par des paiements au 31/12/2007 correspondent à des engagements de la dotation régionale d’équipement scolaire (DRES) transformée en prélèvement sur recettes (PSR) en 2008. Ces engagements ont été repris en PSR.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2008. Les engagements sur années antérieures non couverts par des paiements au 31/12/2007 correspondent à des engagements de la dotation régionale d’équipement scolaire (DRES) transformée en prélèvement sur recettes (PSR) en 2008. Ces engagements ont été repris en PSR.
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1113,10 +1054,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 02 : Dotation générale de décentralisation
-
 <!-- tableau id=p059-t207 pages=59 -->
-ACTION n° 02 : Dotation générale de décentralisation
+- **Titre** : ACTION n° 02 : Dotation générale de décentralisation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1126,10 +1065,8 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t346 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1217,10 +1154,8 @@ Au-delà des dotations versées de manière régulière, l’État assume une mi
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p065-t254 pages=65 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1231,10 +1166,8 @@ Au-delà des dotations versées de manière régulière, l’État assume une mi
 | Totaux |  | 2 344 759 | 426 000 | 318 207 617 | 320 978 376 | 135 000 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p065-t434 pages=65 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1250,10 +1183,8 @@ Au-delà des dotations versées de manière régulière, l’État assume une mi
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p066-t255 pages=66 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1264,10 +1195,8 @@ Au-delà des dotations versées de manière régulière, l’État assume une mi
 | Totaux |  | 1 400 295 | 875 000 | 439 935 709 | 442 211 004 | 135 000 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p066-t434 pages=66 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1310,10 +1239,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2009 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. L'impact des dispositions fiscales de ce dernier sur les recettes 2009 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p068-t342 pages=68 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p068-t342 pages=68 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -1332,10 +1260,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p069-t236 pages=69 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1484,7 +1410,7 @@ La qualité du travail normatif conduit par la DGCL dépend notamment de sa capa
 ### INDICATEUR 1.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL
 
 <!-- tableau id=p074-t374 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1508,7 +1434,7 @@ Il s’agit de maximiser l’exactitude des montants de dotations notifiés aux 
 ### INDICATEUR 2.1 : Nombre, montant moyen et volume total des rectifications opérées en cours d’année
 
 <!-- tableau id=p075-t144 pages=75 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1522,7 +1448,7 @@ Précisions méthodologiques : cet indicateur prend en compte les rectifications
 ### INDICATEUR 2.2 : Nombre, montant moyen et volume des rectifications liées à la prise en compte d’une donnée erronée dans les calculs (pour les principaux critères de répartition utilisés)
 
 <!-- tableau id=p075-t326 pages=75 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1536,7 +1462,7 @@ Précisions méthodologiques : Sources des données : cet indicateur est renseig
 ### INDICATEUR 2.3 : Dates de communication des dotations
 
 <!-- tableau id=p075-t532 pages=75 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1554,7 +1480,7 @@ La qualité du droit passe également par son accessibilité et sa visibilité. 
 ### INDICATEUR 3.1 : Réponses aux pouvoirs publics (Parlement, Cour des comptes, préfectures…)
 
 <!-- tableau id=p076-t229 pages=76 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1569,7 +1495,7 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 ### INDICATEUR 3.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute et du nombre moyen de mises en lignes par semaine
 
 <!-- tableau id=p076-t454 pages=76 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1585,10 +1511,8 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p077-t221 pages=77 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1599,10 +1523,8 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 | Totaux |  |  | 320 978 376 | 320 978 376 |  | 311 895 071 | 311 895 071 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p077-t421 pages=77 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1618,7 +1540,7 @@ Depuis le 1er janvier 2008, l’ensemble des effectifs et des crédits de titre 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p077-t714 pages=77 -->
-Génération CPER 2007-2013 :
+- **Titre** : Génération CPER 2007-2013 :
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2008 | CP réalisés au 31/12/2008 | AE demandés pour 2009 | CP demandés pour 2009 | CP sur engage-ments à couvrir après 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1630,7 +1552,7 @@ Génération CPER 2007-2013 :
 <!-- entete-page: 78 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p078-t132 pages=78 -->
-Totaux des crédits de paiement pour ce programme :
+- **Titre** : Totaux des crédits de paiement pour ce programme :
 
 | CP demandés pour 2009 | CP sur engagements à couvrir après 2009 |
 | --- | --- |
@@ -1644,10 +1566,8 @@ L’article 141 de la loi du 30 décembre 2005 portant loi de finances pour 2006
 <!-- p. 79 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 79 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p079-t173 pages=79 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1663,7 +1583,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 400 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 409 598 349 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD faisant l’objet d’une consommation annuelle, ils n’induisent donc pas de besoins de crédits de paiement au-delà de 2008. Par ailleurs, il convient de souligner le caractère incomplet du présent échéancier, le programme 122 “ Concours spécifiques et administration ” portant les crédits de la réserve parlementaire (composée de crédits versés sous forme de subventions exceptionnelles), traditionnellement ouverts non au stade du PLF mais au cours de la discussion budgétaire au Parlement : les cases (1), (2) et (3) comprennent donc les crédits ouverts à ce titre au cours des années antérieures, alors que les cases relatives à l’exercice 2009 sont hors réserve parlementaire.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD faisant l’objet d’une consommation annuelle, ils n’induisent donc pas de besoins de crédits de paiement au-delà de 2008. Par ailleurs, il convient de souligner le caractère incomplet du présent échéancier, le programme 122 “ Concours spécifiques et administration ” portant les crédits de la réserve parlementaire (composée de crédits versés sous forme de subventions exceptionnelles), traditionnellement ouverts non au stade du PLF mais au cours de la discussion budgétaire au Parlement : les cases (1), (2) et (3) comprennent donc les crédits ouverts à ce titre au cours des années antérieures, alors que les cases relatives à l’exercice 2009 sont hors réserve parlementaire.
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -1671,10 +1591,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
-
 <!-- tableau id=p080-t207 pages=80 -->
-ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
+- **Titre** : ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1684,10 +1602,8 @@ ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p080-t346 pages=80 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1728,7 +1644,7 @@ A compter de 2009, la mission « relations avec les collectivités territoriales
 <!-- /tableau -->
 
 <!-- tableau id=p081-t484 pages=81 -->
-² ACTION n° 02 : Administration des relations avec les collectivités territoriales
+- **Titre** : ² ACTION n° 02 : Administration des relations avec les collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1745,10 +1661,8 @@ Jusqu’en 2007, par convention, l’action “ Administration des relations ave
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t206 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1793,7 +1707,7 @@ Les crédits de titre 3 de l’action “ Administration des relations avec les 
 Pour le site de la direction générale des collectivités locales, hors pôle de Lyon, l’équipement courant des agents (travaux de rénovation des bureaux, matériels, bureautique, …) s’élève à 106 000 €, soit en moyenne environ 561 € par agent travaillant au quotidien pour la DGCL. Dépenses d’informatique (1,63 M€ en AE et 1,15 M€ en CP)
 
 <!-- tableau id=p083-t353 pages=83 -->
-Les dépenses d’informatique concernent plusieurs projets et se répartissent comme suit entre le titre 3 (1 211 624 € en AE et 834 319 € en CP) et le titre 5 (426 000 € en AE et 320 000 € en CP) :
+- **Titre** : Les dépenses d’informatique concernent plusieurs projets et se répartissent comme suit entre le titre 3 (1 211 624 € en AE et 834 319 € en CP) et le titre 5 (426 000 € en AE et 320 000 € en CP) :
 
 |  | Titre 3 › AE | Titre 3 › CP | Titre 5 › AE | Titre 5 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1815,10 +1729,8 @@ Les dépenses d’informatique concernent plusieurs projets et se répartissent 
 
 Le marché, qui comprend la réalisation de l’application informatique (infocentre, modules de requête et expert), a été notifié à l’automne 2007 et a été complété par un avenant à l’automne 2008 d’un montant de 107 000 € en AE et CP. En 2009, 505 948 € de crédits de titre 3 sont prévus en AE et 136 443 € en CP au titre du second lot du marché. 2. Le ministère de l’intérieur, de l’outre-mer et des collectivités territoriales est responsable de près de 45 milliards d’euros versés par prélèvement sur recettes (essentiellement la DGF mais aussi les amendes de police, la dotation élu local, la dotation spéciale instituteurs, etc…) dont la répartition est enserrée dans des délais très contraints et obéit à des règles complexes. 40 000 collectivités bénéficient de ces dotations. Le recensement des données nécessaires à la répartition de ces dotations s’effectue dans le cadre du volet « collecte » de Colbert départemental, qui est déjà généralisé à toutes les préfectures. Le calcul des dotations se fait ensuite sur l’application « Colbert central ». Enfin, la diffusion des données ainsi compactées se fait par le biais du volet « diffusion » de l’application Colbert départemental, dont la généralisation est prévue pour le premier semestre 2009. Le projet "Colbert départemental" vise à assurer une plus grande fiabilité des échanges de données entre les préfectures et la DGCL grâce à un système garantissant l'absence de ruptures dans la chaîne informatique. Il permet également d’assurer la mise à disposition des préfectures, sous un format dématérialisé, de toutes les données de répartition de la DGF. Lancée en mai 2005, la réalisation de Colbert départemental est en phase de finalisation. S’agissant de la collecte des données nécessaires à la répartition de la DGF, Colbert départemental est désormais opérationnel. S’agissant de la notification des dotations, 10 préfectures-pilotes ont utilisé la nouvelle application en 2008, avant une généralisation à l’ensemble du territoire début 2009. Colbert départemental permettra alors aux préfectures de disposer d’un infocentre, contenant les données relatives aux dotations des collectivités de leur département. 3. La DGCL a choisi d’investir le champ de l’évaluation des politiques publiques locales et plus particulièrement le secteur des dépenses publiques locales. Elle va donc soutenir l’Observatoire des Finances Locales (OFL) et son initiative de création d’un site internet permettant la diffusion au grand public des informations relatives aux différents budgets locaux.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p084-t494 pages=84 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1839,10 +1751,8 @@ Les crédits d’investissement de l’action sont destinés à couvrir des dép
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p085-t184 pages=85 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1879,10 +1789,8 @@ Depuis 1997, les crédits du concours particulier étaient inscrits au budget du
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p086-t700 pages=86 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1964,10 +1872,8 @@ POLITIQUES DE L’INTÉRIEUR
 <!-- p. 89 -->
 <!-- entete-page: PLF 2009 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 89 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p089-t184 pages=89 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2053,7 +1959,7 @@ Il s’agit, parallèlement à l’achèvement de la couverture du territoire pa
 ### INDICATEUR 1.1 : Niveau du CIF (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle)
 
 <!-- tableau id=p093-t456 pages=93 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Réalisation | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2072,7 +1978,7 @@ Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration
 ### INDICATEUR 1.2 : Rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI
 
 <!-- tableau id=p094-t166 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Réalisation | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2086,7 +1992,7 @@ L’émiettement communal français pose la question de la mise en commun des mo
 ### INDICATEUR 2.1 : Proportion de la population et des communes couvertes par l’intercommunalité
 
 <!-- tableau id=p094-t487 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Réalisation | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2110,7 +2016,7 @@ Au-delà de ces dotations de péréquation, il apparaît que quasiment tous les 
 ### INDICATEUR 3.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p095-t253 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Réalisation | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2124,7 +2030,7 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 ### INDICATEUR 3.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre communes
 
 <!-- tableau id=p095-t562 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Réalisation | 2009 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2160,7 +2066,7 @@ L’objectif de péréquation des ressources financières des collectivités loc
 ### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p097-t456 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Réalisation | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2174,7 +2080,7 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 ### INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre départements
 
 <!-- tableau id=p097-t724 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Réalisation | 2009 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2210,7 +2116,7 @@ L’objectif de péréquation des ressources financières des collectivités loc
 ### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p099-t459 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Réalisation | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2224,7 +2130,7 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 ### INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions
 
 <!-- tableau id=p099-t701 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisatio n | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Réalisation | 2009 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2254,7 +2160,7 @@ Certains sinistres, bien qu’importants pour les collectivités territoriales c
 ### INDICATEUR 1.1 : Délai moyen de traitement des demandes d’indemnisation
 
 <!-- tableau id=p101-t459 pages=101 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- |
@@ -2278,7 +2184,7 @@ Sources des données : cet indicateur est renseigné annuellement par la DGCL. E
 ### EFFORT FINANCIER DE L’ÉTAT EN FAVEUR DES COLLECTIVITÉS LOCALES
 
 <!-- tableau id=p104-t212 pages=104 -->
-Avertissement : hors fiscalité transférée, hors dégrèvements, hors réserve parlementaire et hors subventions diverses des ministères
+- **Titre** : Avertissement : hors fiscalité transférée, hors dégrèvements, hors réserve parlementaire et hors subventions diverses des ministères
 
 |  | en millions € - autorisations d'engagement | LFI 2008 | PLF 2009 à périmètre constant | Evolution | Mesures de transfert et périmètre | PLF 2009 à périmètre courant |
 | --- | --- | --- | --- | --- | --- | --- |

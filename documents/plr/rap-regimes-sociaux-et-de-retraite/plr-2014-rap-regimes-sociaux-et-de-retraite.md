@@ -97,10 +97,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### RÉGIMES SOCIAUX ET DE RETRAITE
-
 <!-- tableau id=p007-t331 pages=7 -->
-RÉGIMES SOCIAUX ET DE RETRAITE
+- **Titre** : RÉGIMES SOCIAUX ET DE RETRAITE
 
 |  |  |
 | --- | --- |
@@ -131,10 +129,8 @@ L’exercice 2014 confirme la tendance, observée depuis 2009, de changements de
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
-### OBJECTIF : Optimiser la gestion des régimes Indicateur : Coût unitaire d’une primo liquidation de pensions de retraite
-
 <!-- tableau id=p008-t655 pages=8 -->
-OBJECTIF : Optimiser la gestion des régimes Indicateur : Coût unitaire d’une primo liquidation de pensions de retraite
+- **Titre** : OBJECTIF : Optimiser la gestion des régimes Indicateur : Coût unitaire d’une primo liquidation de pensions de retraite
 
 | Sous-indicateur | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision | 2014 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -319,7 +315,7 @@ Les éléments les plus significatifs du programme en 2014 sont :
 ### INDICATEUR 1.1 Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p015-t320 pages=15 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -348,7 +344,7 @@ Les accords du 11 mars 2014 portant aménagement du dispositif du congé de fin 
 ### INDICATEUR 2.1 Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p016-t220 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -366,7 +362,7 @@ Mode de calcul : rapport entre l’ensemble des coûts de gestion (dépenses de 
 ### INDICATEUR 2.2 mission Coût unitaire d'une primo liquidation de pensions retraite
 
 <!-- tableau id=p016-t429 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -382,7 +378,7 @@ Mode de calcul : rapport entre les frais de personnel (coûts directs) et le nom
 ### INDICATEUR 2.3 Taux de récupération des "indus"
 
 <!-- tableau id=p016-t612 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -418,7 +414,7 @@ L’écart entre la prévision (328) et la réalisation (347) s’explique par l
 ### INDICATEUR 3.1 Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p017-t528 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -436,7 +432,7 @@ Mode de calcul : rapport entre les frais de personnel, d'exploitation, d'informa
 ### INDICATEUR 3.2 mission Coût unitaire d'une primo liquidation de pensions retraite
 
 <!-- tableau id=p017-t740 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -455,7 +451,7 @@ Mode de calcul : rapport entre les frais du personnel affecté à la production 
 ### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- tableau id=p018-t239 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,10 +486,8 @@ Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -510,10 +504,8 @@ Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 
 | Total des AE consommées |  | 4 129 304 051 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t486 pages=19 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -535,10 +527,8 @@ Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -552,10 +542,8 @@ Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 
 | Total des AE consommées |  | 4 108 304 666 | 4 108 304 666 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t444 pages=20 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -572,10 +560,8 @@ Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 
 <!-- p. 21 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 21 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t237 pages=21 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2013 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Consommées en 2014 (*) | Crédits de paiement › Consommés en 2013 (*) | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Consommés en 2014 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -594,50 +580,40 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p022-t274 pages=22 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 17/11/2014 |  | 5 286 242 |  | 5 286 242 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p022-t382 pages=22 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/12/2014 |  | 8 146 960 |  | 8 146 960 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p022-t489 pages=22 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25/03/2014 |  | 0 |  | 16 691 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p022-t597 pages=22 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/08/2014 |  |  |  |  |  | 15 168 750 |  | 15 168 750 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p022-t704 pages=22 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -649,10 +625,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p023-t224 pages=23 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -671,10 +645,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p023-t479 pages=23 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -696,10 +668,8 @@ Le décret d’avance n° 2014-1429 du 2 décembre 2014 a ouvert 8 148 960 € e
 <!-- p. 24 -->
 <!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p024-t150 pages=24 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -722,10 +692,8 @@ L’intégralité des crédits non consommés au titre des subventions aux caiss
 <!-- p. 25 -->
 <!-- entete-page: PLR 2014 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p025-t161 pages=25 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -736,7 +704,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p025-t403 pages=25 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -761,10 +729,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 03 Régime de retraite du personnel de la SNCF
-
 <!-- tableau id=p026-t220 pages=26 -->
-ACTION N° 03 Régime de retraite du personnel de la SNCF
+- **Titre** : ACTION N° 03 Régime de retraite du personnel de la SNCF
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -774,10 +740,8 @@ ACTION N° 03 Régime de retraite du personnel de la SNCF
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p026-t371 pages=26 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -820,10 +784,8 @@ Les charges de pensions ont été inférieures de 48 M€ aux prévisions en rai
 
 En cas d’écart constaté entre les charges et les produits relatifs à une année N (s’expliquant par une différence entre la dépense de pension réellement exécutée au 31/12/N et la dépense prévisionnelle ayant servi de base au dernier appel de fonds de l’année N), il est procédé à une régularisation au cours de l’exercice N+1 par un ajustement des appels de fonds.
 
-### ACTION N° 04 Régime de retraite du personnel de la RATP
-
 <!-- tableau id=p027-t411 pages=27 -->
-ACTION N° 04 Régime de retraite du personnel de la RATP
+- **Titre** : ACTION N° 04 Régime de retraite du personnel de la RATP
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -833,10 +795,8 @@ ACTION N° 04 Régime de retraite du personnel de la RATP
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p027-t562 pages=27 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -853,7 +813,7 @@ Les charges de pensions ont été inférieures de 21 M€ aux prévisions en rai
 <!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p028-t152 pages=28 -->
-Les cotisations ont de leur côté été supérieures de 8 M€ aux prévisions.
+- **Titre** : Les cotisations ont de leur côté été supérieures de 8 M€ aux prévisions.
 
 | Charges en M€ | 2014 (LFI) | 2014 réalisé | 2014 réalisé-LFI | 2014 réalisé-LFI |
 | --- | --- | --- | --- | --- |
@@ -880,10 +840,8 @@ Les cotisations ont de leur côté été supérieures de 8 M€ aux prévisions.
 
 En cas d’écart constaté entre les charges et les produits relatifs à une année N (s’expliquant par une différence entre la dépense de pension réellement exécutée au 31/12/N et la dépense prévisionnelle ayant servi de base au dernier appel de fonds de l’année N), il est procédé à une régularisation au cours de l’exercice N+1 par un ajustement des appels de fonds.
 
-### ACTION N° 05 Autres régimes
-
 <!-- tableau id=p028-t597 pages=28 -->
-ACTION N° 05 Autres régimes
+- **Titre** : ACTION N° 05 Autres régimes
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -893,10 +851,8 @@ ACTION N° 05 Autres régimes
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p028-t744 pages=28 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -926,7 +882,7 @@ en millions d’euros (chiffres arrondis)
 Les crédits destinés aux pensions garanties des anciens agents des chemins de fer d’Afrique (Afrique du Nord, Niger-Méditerranée, réseau franco-éthiopien) et des autres régimes en extinction (chemin de fer de La Mure et Transports en commun de la région lyonnaise) ainsi que les compléments de pension de la caisse autonome de retraite complémentaire et prévoyance du transport (CARCEPT) sont calculés sur la base de prévisions démographiques et versés selon un calendrier trimestriel préétabli pour des montants correspondant le plus précisément possible aux besoins des différentes caisses. Toutefois, en raison du faible nombre de pensionnés, les prévisions sont aléatoires.
 
 <!-- tableau id=p029-t396 pages=29 -->
-Au 31 décembre 2014, leurs populations étaient les suivantes :
+- **Titre** : Au 31 décembre 2014, leurs populations étaient les suivantes :
 
 |  |  |
 | --- | --- |
@@ -1005,7 +961,7 @@ L’ENIM a poursuivi en 2014 la maîtrise de la qualité des prestations service
 ### INDICATEUR 1.1 mission Coût unitaire d’une primo liquidation de pension retraite
 
 <!-- tableau id=p033-t308 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,7 +977,7 @@ Mode de calcul : l’indicateur est construit depuis 2003. La méthode est basé
 ### INDICATEUR 1.2 Dépenses de gestion pour 1 € de pension
 
 <!-- tableau id=p033-t499 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1037,7 +993,7 @@ Source des données : ENIM Mode de calcul : c’est le rapport entre les coûts 
 ### INDICATEUR 1.3 Taux de recouvrement « global »
 
 <!-- tableau id=p033-t706 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1071,10 +1027,8 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t255 pages=35 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1087,10 +1041,8 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 | Total des AE consommées | 10 788 170 | 809 423 131 | 820 211 301 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t435 pages=35 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1108,10 +1060,8 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1123,10 +1073,8 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 | Total des AE consommées |  | 11 782 000 | 828 218 000 |  | 840 000 000 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t421 pages=36 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1141,10 +1089,8 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 <!-- p. 37 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 37 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p037-t237 pages=37 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2013 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Consommées en 2014 (*) | Crédits de paiement › Consommés en 2013 (*) | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Consommés en 2014 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1166,20 +1112,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p038-t274 pages=38 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 17/11/2014 |  |  |  |  |  | 5 286 242 |  | 5 286 242 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p038-t382 pages=38 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1191,10 +1133,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p039-t224 pages=39 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1209,10 +1149,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p039-t432 pages=39 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1227,10 +1165,8 @@ Il n’y a eu aucune modification entre les montants du PLF et les montants de l
 
 L'exécution 2014 du programme 197 a été marquée par une baisse plus rapide que prévue du nombre de pensionnés ainsi que par une absence de revalorisation des pensions. Ces éléments se sont traduit par une moindre consommation. Dans le même temps, l'exécution 2014 du programme 198 « régimes sociaux et de retraite des transports terrestres » a été marquée par une hausse des dépenses du congé de fin d'activité des conducteurs routiers (CFA) qui ne pouvait être intégralement couverte par fongibilité interne au programme. Le décret  n° 2014-1373 du 17 novembre 2014 portant virement de crédits a donc transféré 5,3 M€ en AE et CP du programme 197 vers le programme 198 afin de financer la hausse des dépenses 2014 relatives au CFA.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p039-t708 pages=39 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,10 +1181,9 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 La réserve de précaution était de 57 350 649€. La totalité de cette réserve a été levée le 12 septembre 2014.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p040-t201 pages=40 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p040-t201 pages=40 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1260,10 +1195,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 41 -->
 <!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 41 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p041-t161 pages=41 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1274,7 +1207,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p041-t403 pages=41 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1299,10 +1232,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Régimes de retraite et de sécurité sociale des marins
-
 <!-- tableau id=p042-t220 pages=42 -->
-ACTION N° 01 Régimes de retraite et de sécurité sociale des marins
+- **Titre** : ACTION N° 01 Régimes de retraite et de sécurité sociale des marins
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1312,10 +1243,8 @@ ACTION N° 01 Régimes de retraite et de sécurité sociale des marins
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t371 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1347,10 +1276,8 @@ Ces dépenses ont été financées par la subvention pour charges de service pub
 <!-- p. 43 -->
 <!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 43 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p043-t150 pages=43 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1375,10 +1302,9 @@ La part de subvention en provenance de l’État qui couvre les dépenses d’in
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p044-t233 pages=44 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p044-t233 pages=44 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1388,10 +1314,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Total | 840 000 | 840 000 | 825 498 | 825 498 | 820 211 | 820 211 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p044-t423 pages=44 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p044-t423 pages=44 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -1401,10 +1326,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p044-t598 pages=44 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1419,10 +1342,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 45 -->
 <!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 45 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p045-t138 pages=45 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2013 (*) › Emplois sous plafond au 31 décembre en ETP | 2014 › Solde des transferts T2/T3 | 2014 › Solde des transferts internes | 2014 › Solde des transferts externes | 2014 › Corrections techniques | 2014 › Vacances de poste | 2014 › Abattements techniques | 2014 › Solde net des créations ou suppressions d'emplois | 2014 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1500,10 +1421,9 @@ L’activité a généré une insuffisance d’autofinancement de 48,58 M€ (mo
 | EQUILIBRE arrêté le 16/03/2015 | -32,89 | -50,47 | -41,96 |
 <!-- /tableau -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p047-t652 pages=47 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p047-t652 pages=47 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1523,7 +1443,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p048-t180 pages=48 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1540,7 +1460,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à certification du commissaire aux comptes
 
 <!-- tableau id=p048-t367 pages=48 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1558,8 +1478,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p048-t577 pages=48 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p048-t577 pages=48 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1574,10 +1495,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 <!-- p. 49 -->
 <!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 49 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p049-t138 pages=49 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1622,10 +1541,8 @@ Afin de mesurer les progrès réalisés, la méthodologie de la plupart de ces i
 
 L’analyse des résultats de ces indicateurs montrent que les objectifs ont été atteints.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p052-t575 pages=52 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -1647,7 +1564,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 mission Coût unitaire d'une primo liquidation de pensions (tous droits)
 
 <!-- tableau id=p053-t308 pages=53 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1668,7 +1585,7 @@ Régime de retraite de la SEITA : le coût unitaire de la primo-liquidation en t
 ### INDICATEUR 1.2 Rapport entre la rémunération versée par l'Etat et la masse des prestations servies (caisse des mines)
 
 <!-- tableau id=p053-t592 pages=53 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1689,7 +1606,7 @@ Mode de calcul : cet indicateur rapporte le coût de fonctionnement de l’activ
 ### INDICATEUR 1.3 Rapport entre la rémunération versée par l'Etat et la masse des prestations servies (régime SEITA)
 
 <!-- tableau id=p054-t171 pages=54 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1715,7 +1632,7 @@ Pour ce qui relève du coût de gestion, l’objectif de l’APC est dépassé e
 ### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- tableau id=p054-t634 pages=54 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1747,10 +1664,8 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p056-t255 pages=56 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1774,10 +1689,8 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 <!-- p. 57 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines, de la SEITA et divers Programme n° 195 57 -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t256 pages=57 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1803,10 +1716,8 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -1824,10 +1735,8 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 | Total des AE consommées |  | 1 489 613 931 | 1 489 613 931 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t504 pages=58 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -1848,10 +1757,8 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 <!-- p. 59 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines, de la SEITA et divers Programme n° 195 59 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p059-t237 pages=59 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2013 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Consommées en 2014 (*) | Crédits de paiement › Consommés en 2013 (*) | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Consommés en 2014 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1871,10 +1778,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p060-t224 pages=60 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1898,10 +1803,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p060-t590 pages=60 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1915,10 +1818,8 @@ Il n’y a eu aucune modification entre les montants du PLF et les montants de l
 <!-- p. 61 -->
 <!-- entete-page: PLR 2014 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 61 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p061-t150 pages=61 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1933,10 +1834,8 @@ L’intégralité de la réserve de précaution du programme, soit 108 972 656 �
 <!-- p. 62 -->
 <!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p062-t161 pages=62 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1947,7 +1846,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p062-t403 pages=62 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1979,10 +1878,8 @@ Les crédits du programme 195 sont en AE=CP. Il s’agit en effet de prestations
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
-
 <!-- tableau id=p064-t232 pages=64 -->
-ACTION N° 01 Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
+- **Titre** : ACTION N° 01 Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1992,10 +1889,8 @@ ACTION N° 01 Versements au fonds spécial de retraite de la caisse autonome nat
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t383 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2004,10 +1899,8 @@ DÉPENSES D’INTERVENTION
 
 La subvention versée en 2014 à la CANSSM au titre des pensions des mineurs a été supérieure de 989 541 € à ce qui avait été budgété en LFI 2014. Ce versement supplémentaire qui a été rendu possible par de moindres dépenses des autres régimes de retraite du programme 195, devrait permettre de limiter le déficit de la branche vieillesse du régime dont les recettes exceptionnelles ont été, en 2014, moins importantes que prévu.
 
-### ACTION N° 02 Régime de retraite de la SEITA
-
 <!-- tableau id=p064-t580 pages=64 -->
-ACTION N° 02 Régime de retraite de la SEITA
+- **Titre** : ACTION N° 02 Régime de retraite de la SEITA
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2017,10 +1910,8 @@ ACTION N° 02 Régime de retraite de la SEITA
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t732 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2032,10 +1923,8 @@ DÉPENSES D’INTERVENTION
 
 La subvention versée en 2014 à la caisse de retraite de la SEITA a été inférieure de 353 541 € au montant budgété en LFI 2014. Ce moindre versement s’explique par la non revalorisation des pensions en 2014 alors que la LFI 2014 prévoyait une revalorisation de 0,9 %. Ce moindre versement a été transféré sur la subvention à la caisse de retraite des mines.
 
-### ACTION N° 03 Caisse des retraites de l'Imprimerie nationale
-
 <!-- tableau id=p065-t239 pages=65 -->
-ACTION N° 03 Caisse des retraites de l'Imprimerie nationale
+- **Titre** : ACTION N° 03 Caisse des retraites de l'Imprimerie nationale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2045,10 +1934,8 @@ ACTION N° 03 Caisse des retraites de l'Imprimerie nationale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t390 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2057,10 +1944,8 @@ DÉPENSES D’INTERVENTION
 
 La subvention de 26 000 € budgétée en LFI 2014 au titre de la subvention au régime de retraite de l’Imprimerie Nationale n’a pas été versée à cette caisse, le dernier pensionné de la caisse ayant disparu fin 2013.
 
-### ACTION N° 04 Caisse des retraites des régies ferroviaires d'outre-mer
-
 <!-- tableau id=p065-t564 pages=65 -->
-ACTION N° 04 Caisse des retraites des régies ferroviaires d'outre-mer
+- **Titre** : ACTION N° 04 Caisse des retraites des régies ferroviaires d'outre-mer
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2070,10 +1955,8 @@ ACTION N° 04 Caisse des retraites des régies ferroviaires d'outre-mer
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t715 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2085,10 +1968,8 @@ DÉPENSES D’INTERVENTION
 
 La subvention versée en 2014 à la caisse de retraite de la CRRFOM a été inférieure de 500 000 € au montant budgété en LFI 2014. Ce moindre versement s’explique par la non revalorisation des pensions en 2014 alors que la LFI 2014 prévoyait une revalorisation de 0,9 % ainsi que par une diminution du nombre de pensionnés plus importante que prévu. Ce moindre versement a été transféré sur la subvention à la caisse de retraite des mines.
 
-### ACTION N° 07 Versements liés à la liquidation de l'ORTF
-
 <!-- tableau id=p066-t239 pages=66 -->
-ACTION N° 07 Versements liés à la liquidation de l'ORTF
+- **Titre** : ACTION N° 07 Versements liés à la liquidation de l'ORTF
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2098,10 +1979,8 @@ ACTION N° 07 Versements liés à la liquidation de l'ORTF
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p066-t390 pages=66 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

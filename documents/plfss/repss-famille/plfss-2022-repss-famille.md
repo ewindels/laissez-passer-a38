@@ -94,7 +94,6 @@ L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes 
 
 <!-- p. 5 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 5 -->
 
 <!-- sommaire -->
     - 2.9.3. Taux d’activité des femmes et des hommes selon le nombre et l’âge des enfants — p. 103
@@ -106,7 +105,6 @@ L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 7 -->
 
 ### Rapport d’évaluation des politiques de sécurité sociale
 
@@ -130,7 +128,6 @@ D’abord, afin de favoriser l’investissement des jeunes pères dans l’éduc
 
 <!-- p. 8 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: 8 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 La compensation des charges financières induites par la présence d’enfants au sein d’un ménage est historiquement la finalité première du dispositif français de politique familiale. Pour apprécier cette redistribution horizontale (des ménages sans enfant vers les familles avec enfants), on peut comparer l’impact des prestations familiales sur le niveau de vie des ménages en fonction de leur configuration familiale (indicateur n°2-1). Ainsi, en 2019, le niveau de vie moyen de toutes les catégories de familles avec enfants s’améliore du fait des dispositifs fiscaux et des prestations sociales, alors que celui des personnes ou des couples sans enfant diminue légèrement en raison de l’impôt (cf. graphique 2). Ce sont les familles nombreuses qui connaissent l’amélioration la plus importante de leur niveau de vie du fait des aides fiscales et sociales, et plus particulièrement des prestations familiales. Les familles monoparentales bénéficient également d’un soutien important, en partie grâce aux prestations familiales, mais surtout grâce aux aides au logement et minima sociaux.
 
@@ -142,7 +139,6 @@ Les missions assignées aux dispositifs en faveur des familles ont évolué au c
 
 <!-- p. 9 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 9 -->
 
 ###### Graphique 3 ● Evolution des écarts de niveaux de vie (avant/après transferts) en 2020
 
@@ -188,7 +184,6 @@ Des efforts importants ont été réalisés au cours des dernières années pour
 
 <!-- p. 10 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: 10 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 - offrir à chaque enfant l’expérience d’un accueil de qualité en collectif,
 - lutter contre les inégalités dès le plus jeune âge,
@@ -204,7 +199,6 @@ Source : Eurostat Le complément du libre choix d’activité (CLCA), qui donnai
 
 <!-- p. 11 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 11 -->
 
 Comparée aux autres secteurs de la sécurité sociale, la branche famille est en principe soumise à des conditions structurelles plus favorables à l’atteinte de son équilibre financier. En effet, à législation constante, la croissance des dépenses, gouvernée essentiellement par l’évolution du nombre d’enfants ouvrant droit aux prestations familiales, devrait être plus modérée que celle des recettes, qui suivent la progression de la richesse nationale. Or, à partir de 2009, la branche famille a subi comme les autres branches de la sécurité sociale les conséquences de la crise économique, qui s’est traduite par une diminution des recettes et une augmentation des prestations sous conditions de ressources servies, sous l’effet de la dégradation de l’activité économique et de l’emploi. La situation financière de la branche est ainsi restée durablement dégradée. En 2014 et 2015, les différentes mesures prises en matière de réforme des prestations familiales (modulation en fonction des ressources des allocations familiales et recentrage de certaines prestations vers les familles plus modestes), combinées à un apport important de recettes (rétrocession des gains liés à la réforme du quotient familial en 2014 estimés à 1 Md€), ont permis de diminuer significativement le déficit de la branche. La réduction du déficit s’est poursuivie depuis 2015, du fait notamment de la modération des dépenses. En 2020, le solde de la CNAF s’est établi à -1,8 Md€, soit une dégradation de 3,3 Md€ par rapport à 2019 sous l’effet de la crise de la Covid-19. Cette chute s’explique entièrement par le repli des recettes (-6,3 %) alors que les dépenses ont progressé très modérément (+0,2 %). Les prestations sociales sont quasiment stables à +0,1 %. Les prestations d’entretien ont été dynamiques, en progression de 3,1 % après +0,6 % en 2019, malgré une revalorisation annuelle des prestations limitée à 0,3% au 1er avril 2020 par la LFSS pour 2020. Ce dynamisme est dû à la revalorisation exceptionnelle de l’allocation de rentrée scolaire décidée au cours de l’été 2020 pour soutenir les ménages les plus vulnérables face à la crise sanitaire (coût de 0,5 Md€). L’année 2021 est marquée par le transfert du financement de AEEH à la nouvelle branche autonomie de la sécurité sociale. En contrepartie, la CNAF cède une fraction de 9,1 points de taxe sur les salaires à la CNAM, afin de neutraliser l’impact sur son solde de ce transfert. Ainsi, hors cet effet de périmètre, les dépenses de la CNAF progresseraient de 1,0 % (-1,4 % en tenant compte du transfert de l’AEEH) ; ses recettes augmenteraient de 6,0 % (contre 3,4 % y compris ce transfert). Le solde de la CNAF devrait être excédentaire de 0,5 Md€ en 2021. L’excédent de la branche devrait croître jusqu’en 2025 pour atteindre 5,4 Md€. Conclusion
 
@@ -220,7 +214,6 @@ L’analyse des indicateurs du présent rapport témoigne d’une réussite de l
 
 <!-- p. 12 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: 12 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 #### ENCADRE COVID - Le soutien de la branche aux famille durant la crise sanitaire
 
@@ -246,7 +239,6 @@ Une aide exceptionnelle de solidarité a été versée mi-mai 2020 aux bénéfic
 
 <!-- p. 13 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 13 -->
 
 - Les aides à l’investissement pour les crèches ont été majorées pour l’année 2021. Le montant de l’aide maximale passe ainsi de 17 000 € à 22 500 € par place et par an avec une majoration de 7 000 € pour les projets qui s’implanteront dans les territoires prioritaires (Quartiers Prioritaires de la Ville ou Zones de Revitalisation Rurale) ou qui présentent un projet spécifique tourné vers l’accueil de public en insertion. Au total, 52 M€ sont dédiés à cette mesure.
 
@@ -255,7 +247,6 @@ Une aide exceptionnelle de solidarité a été versée mi-mai 2020 aux bénéfic
 - Enfin des mesures également pérennes de soutien aux Maisons des assistants maternels ont été prises, pour un montant total de 15,3 M€. Elles visent à étendre l’accès à l’aide au démarrage à toutes les nouvelles MAM ainsi qu’à leur projet d’extension et à leur ouvrir les aides à l’investissement dans les territoires sous-dotés en modes d’accueil.
 
 <!-- p. 15 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 15 -->
 
 Chiffr es cl és
 
@@ -265,7 +256,6 @@ Chiffr es cl és
 
 <!-- p. 18 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 18 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ### 1.1. Dépenses en faveur des familles
 
@@ -289,7 +279,6 @@ Par ailleurs, en moyenne, 69 % des prestations famille-enfants sont versées san
 
 <!-- p. 19 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 19 -->
 
 <!-- tableau id=p019-t071 pages=19 -->
 | Tableau 1 ● Définition des différents périmètres du compte de l’enfance Périmètre étendu | en Md€ 107 | % du PIB 4,7% |
@@ -308,7 +297,7 @@ Par ailleurs, en moyenne, 69 % des prestations famille-enfants sont versées san
 | › Prise en compte des enfants dans la taxe d'habitation* | 1,8 | 0,1% |
 | › Charges de gestion | 2,9 | 0,1% |
 
-* Les montants renseignés sont ceux pour l’année 2017, à l’exception des montants des droits familiaux de retraite et de l’abattement de la taxe d’habitation, pour lesquels les dernières données disponibles sont celles de 2016. Sources : DREES, Comptes de la protection sociale ; Insee, enquête Revenus fiscaux et sociaux 2010 et 2015 (actualisées 2012 et 2017) ; modèle de microsimulation Ines 2017, calculs DREES ; annexe au projet loi de finances pour 2017, évaluations des voies et moyens, tome II Dépenses fiscales ; annexe 1 du PLFSS 2019 (REPSS « famille ») ; Observatoire des finances et de la gestion publique locales.
+- **Note** : * Les montants renseignés sont ceux pour l’année 2017, à l’exception des montants des droits familiaux de retraite et de l’abattement de la taxe d’habitation, pour lesquels les dernières données disponibles sont celles de 2016. Sources : DREES, Comptes de la protection sociale ; Insee, enquête Revenus fiscaux et sociaux 2010 et 2015 (actualisées 2012 et 2017) ; modèle de microsimulation Ines 2017, calculs DREES ; annexe au projet loi de finances pour 2017, évaluations des voies et moyens, tome II Dépenses fiscales ; annexe 1 du PLFSS 2019 (REPSS « famille ») ; Observatoire des finances et de la gestion publique locales.
 <!-- /tableau -->
 
 ###### Graphique 1 ● Prestations couvrant la fonction famille-enfants en 2000 et 2018 en parts de PIB
@@ -338,7 +327,6 @@ Par ailleurs, en moyenne, 69 % des prestations famille-enfants sont versées san
 
 <!-- p. 20 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 20 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ### 1.2. Evolutions démographiques
 
@@ -358,7 +346,6 @@ Source : Insee, estimations de population et statistiques de l'état civil. Cham
 
 <!-- p. 21 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 21 -->
 
 ###### Graphique 2 ● Indicateur conjoncturel de fécondité en Europe en 2019
 
@@ -368,7 +355,6 @@ Source : Eurostat. (e) : estimation ; (p) : provisoire.
 
 <!-- p. 22 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 22 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 #### 1.2.2. Age à la maternité et descendance finale
 
@@ -382,7 +368,6 @@ Sur le graphique 2, figure, pour 100 femmes issues des générations de 1950 à 
 
 <!-- p. 23 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 23 -->
 
 ###### Graphique 1 ● Âge moyen à l’accouchement
 
@@ -433,7 +418,6 @@ Source : Insee, estimations de population et statistiques de l’état civil. Ch
 
 <!-- p. 24 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 24 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 #### 1.2.3. Taille des familles
 
@@ -457,7 +441,6 @@ Source des données : Les données sont notamment issues des recensements de la 
 
 <!-- p. 25 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 25 -->
 
 ### 1.3. Prestations sociales et familiales versées par la Cnaf
 
@@ -483,7 +466,6 @@ ressources de l’AB, de la prime à la naissance et de la prime à l’adoption
 
 <!-- p. 26 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 26 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 baisse : le nombre d’allocataires d’un CMG pour l’emploi direct d’un(e) assistant(e) maternel(le) (qui concerne près de 90 % des allocataires d’un CMG en général) qui régresse lentement depuis 2013 s’est nettement contracté en 2020 : -6,1 % après -3,3 % en 2019. Ensuite, le nombre de bénéficiaires du CMG pour l’emploi direct d’une garde d’enfant à domicile a diminué de 12,8 % en 2020 et le nombre de bénéficiaires du CMG au titre du recours à une structure (micro-crèches ou structure de garde à domicile) s’est réduit de 12,9 % alors qu’il connaissait une croissance très dynamique ces dernières années, portée par la progression du  nombre de bénéficiaires ayant recours à une micro-crèche (multiplié par 9 entre 2011 et 2019, passant de près de 6 000 à 49 000). Une baisse du nombre de mères en congé maternité depuis 2015
 
@@ -515,13 +497,12 @@ Le nombre de pères bénéficiaires d’un congé paternité (hors fonction publ
 | Microcrèche | n.c | 6 | 9 | 12 | 16 | 21 | 27 | 31 | 37 | 41 | 49 | 27 | 16,9 %* | -43,8% |
 | Congé maternité(4) (5) | 614 | 609 | 605 | 597 | 604 | 590 | 579 | 570 | 564 | 564 | 559 | 540 | -1,2 % | -3,3% |
 | Congé paternité(4) | 405 | 411 | 403 | 382 | 376 | 366 | 358 | 350 | 346 | 346 | 346 | 320 | -2,1% | -7,5% |
-<!-- /tableau -->
 
-Sources: Cnaf, Cnam, RSI, MSA, CRPCEN, RATP, SNCF Champ: France entière, tous régimes (sauf congés maternité et paternité : hors fonction publique) * À partir de 2011 les données comportent la décomposition des différentes structures **Rupture de série en 2018 liée au fait que les données utilisées sont relatives au mois de juin à partir de 2018 contrairement à l'ancienne série où des données relatives au mois de décembre était mobilisées
+- **Source** : Cnaf, Cnam, RSI, MSA, CRPCEN, RATP, SNCF Champ: France entière, tous régimes (sauf congés maternité et paternité : hors fonction publique) * À partir de 2011 les données comportent la décomposition des différentes structures **Rupture de série en 2018 liée au fait que les données utilisées sont relatives au mois de juin à partir de 2018 contrairement à l'ancienne série où des données relatives au mois de décembre était mobilisées
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 27 -->
 
 ###### Graphique 1 ● Bénéficiaires des principales prestations à caractère familial
 
@@ -567,7 +548,6 @@ Sources: Cnaf - données tous régimes Champ: France entière, tous régimes (sa
 
 <!-- p. 28 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 28 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Précisions méthodologiques
 
@@ -591,7 +571,6 @@ Sources des données : Les données concernant les bénéficiaires des principal
 
 <!-- p. 29 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 29 -->
 
 #### 1.3.2. Masses de prestations familiales et sociales versées par la branche famille
 
@@ -603,14 +582,11 @@ PAJE puisque le recours aux modes de gardes payants (assistantes maternelles et 
 
 <!-- p. 30 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 30 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 La part des prestations universelles (allocations d’entretien en faveur de la famille et prestation d’accueil du jeune enfant notamment) financées par la branche famille a légèrement diminué en 2020, passant de 73,7 % en 2019 à 72,2 %. Cette part avait augmenté significativement en 2016, en raison principalement du transfert à l’État du financement des aides au logement, mais cette évolution rompait avec la tendance à la baisse depuis 2009, en lien avec la progression plus rapide de la part des minima sociaux.
 
-###### Tableau 1 ● Masse des prestations familiales, d'action sociale, en faveur du logement, handicap et minima sociaux (financées et/ou versées par la branche famille)
-
 <!-- tableau id=p030-t212 pages=30 -->
-Tableau 1 ● Masse des prestations familiales, d'action sociale, en faveur du logement, handicap et minima sociaux (financées et/ou versées par la branche famille)
+- **Titre** : Tableau 1 ● Masse des prestations familiales, d'action sociale, en faveur du logement, handicap et minima sociaux (financées et/ou versées par la branche famille)
 
 | En milliards d'euros constants | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -630,9 +606,9 @@ Tableau 1 ● Masse des prestations familiales, d'action sociale, en faveur du l
 | Total versé par la Cnaf (yc pour compte de tiers) | 68,3 | 72,6 | 72,4 | 73,2 | 74,7 | 76,8 | 78,9 | 80,2 | 83,0 | 82,9 | 81,6 | 85,6 | 89,2 |
 | Total financé par la Cnaf | 44,9 | 46,2 | 46,2 | 46,2 | 46,8 | 47,5 | 48,2 | 43,2 | 38,2 | 37,8 | 37,2 | 36,8 | 36,7 |
 | Part des prestations universelles financées par la branche famille | 63,8% | 64,3% | 63,2% | 62,0% | 60,5% | 60,0% | 59,6% | 67,1% | 75,0% | 74,4% | 73,3% | 73,7% | 72,2% |
-<!-- /tableau -->
 
-Note : les prestations sont dites universelles quand leur accès n’est pas conditionné aux conditions de ressources des bénéficiaires ; ces conditions de ressources ne peuvent intervenir que pour moduler le montant de prestation accordé (cf. méthodologie indicateur n°1-3). Source : Cnaf, rapports de la commission des comptes de la Sécurité sociale. Champ : prestations tous régimes, métropole et DOM.
+- **Note** : les prestations sont dites universelles quand leur accès n’est pas conditionné aux conditions de ressources des bénéficiaires ; ces conditions de ressources ne peuvent intervenir que pour moduler le montant de prestation accordé (cf. méthodologie indicateur n°1-3). Source : Cnaf, rapports de la commission des comptes de la Sécurité sociale. Champ : prestations tous régimes, métropole et DOM.
+<!-- /tableau -->
 
 ###### Précisions méthodologiques
 
@@ -640,7 +616,6 @@ Précisions sur le financement des prestations : Les prestations financées par 
 
 <!-- p. 31 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 31 -->
 
 #### 1.3.3. Masses de prestations versées par décile de niveau de vie et selon la configuration familiale
 
@@ -654,7 +629,6 @@ Selon leurs objectifs, les prestations sociales sont plus ou moins concentrées 
 
 <!-- p. 32 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 32 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Graphique 1 ● Masse des prestations versées en 2020, par décile de niveau de vie
 
@@ -666,7 +640,6 @@ Source : Insee, enquête Revenus fiscaux et sociaux 2018 (actualisée 2020) ; mo
 
 <!-- p. 33 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 33 -->
 
 - Précisions méthodologiques Champ des prestations : Les prestations intégrées dans la présente analyse comprennent la majeure partie des prestations familiales, des minima sociaux et des aides au logement ainsi que la prime d’activité. Au sein des prestations familiales, on distingue les allocations familiales – AF –, des prestations destinées à la garde d’enfant (la prestation d’accueil du jeune enfant – Paje –, incluant l’allocation de base, la prime à la naissance ou à l’adoption, la prestation partagée d’éducation de l’enfant – PreParE – ainsi que le complément de libre choix du mode de garde – CMG –, et la subvention aux crèches) et des autres prestations (l’allocation de soutien familial – ASF–, l’allocation d’éducation de l’enfant handicapé – AEEH –, le complément familial – CF –, l’allocation de rentrée scolaire – ARS). Au sein de la Paje, la prestation partagée d'éducation de l'enfant (PreParE) concerne les enfants nés ou adoptés à partir du 1er janvier 2015 ; elle remplace le complément de libre choix d’activité (CLCA). Sont également prises en compte les bourses de l’enseignement du second degré. Les minima sociaux (le revenu de solidarité active – RSA – ainsi que la prime de Noël, la garantie Jeunes, l’allocation aux adultes handicapés – AAH – et ses compléments, la prime d’activité et les aides au logement ne sont pas uniquement destinés aux ménages avec enfants mais comportent souvent, dans leurs barèmes, une forte dimension familiale. Les aides exceptionnelles versées en 2020 afin d’atténuer la baisse du revenu des ménages modestes sont également prises en compte dans cette analyse. Il s’agit des compléments de 150 € versés en juin et en novembre 2020 aux foyers bénéficiaires du RSA ou de l’ASS, des aides de 100 € par enfant versées en mai et en novembre aux foyers bénéficiaires du RSA, de l’ASS ou des aides au logement, des montants de 200 € et 150 € versés respectivement en juin et en novembre 2020 aux jeunes de moins de 25 ans non-étudiants et bénéficiaires des aides au logement, ainsi que du supplément d’ARS de 100 € par enfant. Certaines prestations familiales et certains minima sociaux ne sont pas pris en compte ici. Cela concerne notamment l’allocation journalière de présence parentale – AJPP –, la prime de déménagement ainsi que certains minima sociaux : l’allocation de solidarité spécifique – ASS, l’allocation temporaire d’attente – ATA – et l’allocation veuvage – AV.
 
@@ -676,7 +649,6 @@ Les transferts monétaires dont peuvent bénéficier les ménages ont été esti
 
 <!-- p. 34 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 34 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ### 1.4. Capacité d'accueil des enfants de moins de trois ans
 
@@ -688,7 +660,6 @@ constituent la troisième exception - sont directement approchées par le nombre
 
 <!-- p. 35 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 35 -->
 
 ###### Graphique 1 ● Capacité théorique de places dans les modes d’accueil formels
 
@@ -700,12 +671,9 @@ Sources : Cnaf (SIAS-MTEAJE, FILEAS, EQUEAJE et ALLSTAT – FR6), Drees (enquêt
 
 <!-- p. 36 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 36 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
-
-###### Tableau 1 ● Capacité théorique d'accueil par des assistants maternels
 
 <!-- tableau id=p036-t065 pages=36 -->
-Tableau 1 ● Capacité théorique d'accueil par des assistants maternels
+- **Titre** : Tableau 1 ● Capacité théorique d'accueil par des assistants maternels
 
 |  | 2011 | 2013 | 2015 | 2016* | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -714,9 +682,9 @@ Tableau 1 ● Capacité théorique d'accueil par des assistants maternels
 | Nombre de places potentielles auprès d'assistants maternels en exercice auprès de particuliers employeurs pour des enfants de moins de 6 ans | 939 400 | 996 300 | 979 300 | 967 700 | 935 300 | 895 800 |
 | dont places potentielles pour des enfants de moins de 3 ans** | 765 800 | 800 700 | 795 700 | 781 400 | 759 000 | 744 300 |
 | Capacité théorique d'accueil pour 100 enfants de moins de 3 ans (en %) | 31,1 | 32,9 | 33,1 | 33,1 | 33,2 | 33,0 |
-<!-- /tableau -->
 
-Sources : Drees (enquête PMI, ACOSS (CNTPAJE), Cnaf (FILEAS et ALLSTAT – FR6) et MENESR-DEPP Insee. Champ : France (hors Mayotte) et y compris les collectivités d’outre-mer de Saint-Martin et Saint-Barthélemy * La Cnaf a procédé à une refonte de la production de ses données statistiques depuis 2016. Il s’ensuit une rupture de série pour les données relatives à l’offre chez les assistants maternels. ** La répartition entre places potentielles pour les enfants de moins de 3 ans et places potentielles pour les autres enfants auprès des assistants maternels est estimée à partir des montants de cotisations sociales connues par la Cnaf (voir encadré méthodologique). Concernant l’accueil individuel, on peut évaluer à 271 400 le nombre d’assistants maternels en exercice employé(e)s directement par des parents (cf. tableau 1). Ils offrent environ 895 800 places d’accueil aux enfants de moins de six ans ce qui situe à 3,3 le nombre moyen de places proposées par chaque salarié. Les 744 300 places servant à l’accueil d’enfants de moins de trois ans constituent 83 % de cette offre. De 2011 à 2013, dans la continuité des années antérieures, l’offre issue de ce mode d’accueil a progressé très fortement. Cette hausse s’expliquait tout à la fois par le développement du nombre d’assistants maternels en exercice et par la progression du nombre moyen de places offertes par chacun d’eux (le nombre de places chez les assistants maternels augmente un peu plus vite que le nombre d’assistants maternels en activité), sous l’effet
+- **Source** : Drees (enquête PMI, ACOSS (CNTPAJE), Cnaf (FILEAS et ALLSTAT – FR6) et MENESR-DEPP Insee. Champ : France (hors Mayotte) et y compris les collectivités d’outre-mer de Saint-Martin et Saint-Barthélemy * La Cnaf a procédé à une refonte de la production de ses données statistiques depuis 2016. Il s’ensuit une rupture de série pour les données relatives à l’offre chez les assistants maternels. ** La répartition entre places potentielles pour les enfants de moins de 3 ans et places potentielles pour les autres enfants auprès des assistants maternels est estimée à partir des montants de cotisations sociales connues par la Cnaf (voir encadré méthodologique). Concernant l’accueil individuel, on peut évaluer à 271 400 le nombre d’assistants maternels en exercice employé(e)s directement par des parents (cf. tableau 1). Ils offrent environ 895 800 places d’accueil aux enfants de moins de six ans ce qui situe à 3,3 le nombre moyen de places proposées par chaque salarié. Les 744 300 places servant à l’accueil d’enfants de moins de trois ans constituent 83 % de cette offre. De 2011 à 2013, dans la continuité des années antérieures, l’offre issue de ce mode d’accueil a progressé très fortement. Cette hausse s’expliquait tout à la fois par le développement du nombre d’assistants maternels en exercice et par la progression du nombre moyen de places offertes par chacun d’eux (le nombre de places chez les assistants maternels augmente un peu plus vite que le nombre d’assistants maternels en activité), sous l’effet
+<!-- /tableau -->
 
 notamment d’évolutions réglementaires qui ont autorisé des agréments pour quatre enfants et fixé l’agrément minimal à deux enfants au lieu de un. Depuis 2014, l’offre proposée par ces professionnels diminue : le nombre total de places servant potentiellement à l’accueil d’enfants de moins de six ans enregistre une nouvelle baisse en 2019 (- 14 700 places en 2019 par rapport 2018). Au cours de la même période, cette baisse s’observe également sur le nombre de places potentielles offertes aux enfants de moins de trois ans. En 2019, cette diminution est la plus forte baisse constatée. La réduction de l’offre s’explique principalement par la baisse du nombre d’assistants maternels en activité auprès de particuliers employeurs observée depuis 2014 qui se poursuit en 2019 avec un nouveau fléchissement (-11 700 en 2019). Depuis 2014, on enregistre une baisse de 49 600 assistants maternels, soit – 15,5 %.
 
@@ -726,7 +694,6 @@ Sources : Cnaf (SIAS-MTEAJE, FILEAS, EQUEAJE et ALLSTAT – FR6), Drees (enquêt
 
 <!-- p. 37 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 37 -->
 
 ###### Graphique 4 ● Répartition par type d’accueil des places offertes par les établissements d’accueil du jeune enfant
 
@@ -740,7 +707,6 @@ familles, qui bénéficient à ce titre du complément de libre choix du mode de
 
 <!-- p. 38 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 38 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Précisions méthodologiques
 
@@ -748,7 +714,6 @@ Construction de l’indicateur : La capacité d’accueil théorique correspond 
 
 <!-- p. 39 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 39 -->
 
 #### 1.4.2. Disparités territoriales d’accueil des enfants de moins de trois ans
 
@@ -758,7 +723,6 @@ En 2019, la capacité théorique des modes d’accueil formels est de 59,8 place
 
 <!-- p. 40 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 40 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Cartes ● Capacité théorique d’accueil total par les modes d’accueil « formels » au 31 décembre 2019
 
@@ -778,7 +742,6 @@ Sources : Cnaf (EQUEAJE et ALLSTAT – FR6), Drees (enquête PMI) Acoss (CNTPAJE
 
 <!-- p. 41 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 41 -->
 
 ### 1.5. Coût des modes d’accueil
 
@@ -800,7 +763,6 @@ assistant(e) maternel(le). « Modes de garde et accueil des jeunes enfants en 20
 
 <!-- p. 42 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 42 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 #### Les collectivités locales financent près de la moitié du coût de l’accueil d’un enfant au sein d’une structure d’accueil collectif
 
@@ -812,7 +774,6 @@ Source : Calculs Cnaf – DSS Note : PI : parent isolé ; CB : couple biactif. L
 
 <!-- p. 43 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 43 -->
 
 ###### b. Garde à domicile non partagée
 
@@ -824,7 +785,6 @@ Source : Calculs Cnaf – DSS Note : PI : parent isolé ; CB : couple biactif. N
 
 <!-- p. 44 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 44 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### d. Micro-crèche
 
@@ -836,7 +796,6 @@ Source : Calculs Cnaf – DSS Note : PI : parent isolé ; CB : couple biactif. N
 
 <!-- p. 45 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 45 -->
 
 ###### Précisions méthodologiques
 
@@ -848,7 +807,6 @@ Construction de l’indicateur : Les cas-types sont construits pour illustrer de
 
 <!-- p. 46 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 46 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 #### 1.5.2. Coût des modes de garde pour les finances publiques
 
@@ -860,12 +818,9 @@ Pour les enfants de moins de trois ans, la branche Famille consacre légèrement
 
 <!-- p. 47 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 47 -->
-
-#### Tableau 1 ● Dépenses en 2020 pour les modes de garde formels (en M €)
 
 <!-- tableau id=p047-t083 pages=47 -->
-Tableau 1 ● Dépenses en 2020 pour les modes de garde formels (en M €)
+- **Titre** : Tableau 1 ● Dépenses en 2020 pour les modes de garde formels (en M €)
 
 |  | 0 à 3 ans | 3 à 6 ans | 0 à 6 ans | Champ |
 | --- | --- | --- | --- | --- |
@@ -905,9 +860,9 @@ Tableau 1 ● Dépenses en 2020 pour les modes de garde formels (en M €)
 | - dont branche Famille | 8 447 | 1 294 | 9 741 |  |
 | - dont collectivités territoriales | 2 974 | 7 683 | 10 657 |  |
 | - dont Etat | 2 041 | 8 524 | 10 565 |  |
-<!-- /tableau -->
 
-Sources : Cnaf (Données tous régimes 2020, Vfdas 2020, Allstat – FR2 et FR6 2020, ERFS 2018, méthodologie), CCMSA, Depp, Direction du budget (Voies et moyens), DGFIP (Comptes des communes) pour les communes de plus de 10 000 habitants.
+- **Source** : Cnaf (Données tous régimes 2020, Vfdas 2020, Allstat – FR2 et FR6 2020, ERFS 2018, méthodologie), CCMSA, Depp, Direction du budget (Voies et moyens), DGFIP (Comptes des communes) pour les communes de plus de 10 000 habitants.
+<!-- /tableau -->
 
 ###### Précisions méthodologiques
 
@@ -917,7 +872,6 @@ Dépenses des communes : ce chiffre est estimé à partir des données de la DGF
 
 <!-- p. 48 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 48 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ### 1.6. La prestation partagée d’éducation de l’enfant
 
@@ -931,16 +885,13 @@ Parmi les changements induits par la mise en place de la PAJE en 2004, on peut n
 
 <!-- p. 49 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 49 -->
 
 #### Les contraintes professionnelles des mères semblent avoir une influence sur le mode d’accueil choisi pour l’enfant
 
 La Cnaf a réalisé une enquête sur l’évolution des attentes, des besoins et des contraintes des parents en matière de conciliation entre vie familiale et vie professionnelle (EMBLEME). Cette enquête doit notamment permettre de savoir en quoi les évolutions du recours aux dispositifs de conciliation sont le fait d’une évolution des besoins et contraintes des familles et/ou d’un changement d’appréciation des attentes en matière de socialisation des enfants. Des premiers résultats sont fournis dans le dossier d’étude n°208. Les mères qui – avant la naissance de leur enfant – travaillaient régulièrement avant 8 heures gardent leur enfant un peu plus souvent elles-mêmes (ou leur conjoint) que l’ensemble des mères en emploi (19,3 % contre 17,3 %). L’accueil de l’enfant en crèche est moins souvent la solution mobilisée par la famille lorsque la mère travaillait régulièrement avant 8 heures avant la naissance de l’enfant, seulement 9,1 % d’entre elles optent pour un accueil exclusif en Etablissement d’accueil du jeune enfant (EAJE) contre 13,5 % pour l’ensemble des mères en emploi. Par contre, la proportion d’enfants accueillis exclusivement chez un.e assistant.e maternel.le reste identique pour ces deux catégories de mères. La contrainte de travail matinal semble moins compatible avec un accueil en EAJE. Travailler le week-end semble aussi avoir des effets sur l’option de garde. Ainsi, les mères qui travaillaient le week-end avant la naissance de leur enfant optent un peu moins souvent pour un accueil exclusif en crèche ou par un.e assistant.e maternel.le que l’ensemble des mères. Elles sont en effet 18,6 % à recourir à l’une ou l’autre de ces solutions d’accueil contre 27,1 % pour l’ensemble des mères. La combinaison de plusieurs modes d’accueil, notamment celle d’un.e assistant.e maternel.le et d’un parent, est plus souvent la solution d’accueil des familles dont la mère travaille régulièrement le week-end (25,4 % contre 22,6 %). Cette combinaison est également plus souvent mobilisée par les familles dont les mères travaillaient régulièrement la nuit avant la naissance de leur enfant. En outre lorsqu’elles travaillent régulièrement la nuit ou le week-end avant la naissance de leur enfant, les mères ont moins souvent recours à un accueil en EAJE pour leur enfant. Les contraintes de travail du week-end et de nuit seraient plus compatibles avec un accueil chez un.e assistant.e maternel.le. Concernant, la flexibilité des horaires de travail, les mères déclarant avoir des horaires de travail « plutôt souples, et pouvant facilement les modifier », utilisent davantage la crèche : 17,4 % d’entre elles y ont recours exclusivement et 13,2 % l’associent à la garde par l’un des parents. Comparées à l’ensemble des mères, ces deux options sont davantage mobilisées (+3 points). Quant aux mères déclarant avoir des horaires de travail « plutôt rigides », le recours à un.e assistant.e maternel.le – que cela soit en mode d’accueil unique (14,2 %) ou combiné avec un parent (26,0 %) – est supérieur à celui de l’ensemble des mères. Par ailleurs, les mères déclarant avoir des horaires de travail « très rigides », optent davantage pour un accueil exclusif par un des deux parents (19,6 % contre 17,3 %).
 
-###### Tableau 1 ● Nombre de familles bénéficiaires d’aides à la cessation ou à la réduction d’activité professionnelle pour l’accueil d’un jeune enfant
-
 <!-- tableau id=p049-t480 pages=49 -->
-Tableau 1 ● Nombre de familles bénéficiaires d’aides à la cessation ou à la réduction d’activité professionnelle pour l’accueil d’un jeune enfant
+- **Titre** : Tableau 1 ● Nombre de familles bénéficiaires d’aides à la cessation ou à la réduction d’activité professionnelle pour l’accueil d’un jeune enfant
 
 |  | 2004 | 2007 | 2010 | 2013 | 2015 | 2016 | 2017 | juin-17 | juin-18 | juin-19 | juin-20 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -962,7 +913,6 @@ Source : CNAF fichier FILEAS – données de déc. 2004 à déc. 2017 et ALLSTAT
 
 <!-- p. 50 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 50 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Encadré 1 : Les sortants de la PreParE
 
@@ -976,7 +926,6 @@ Source : Cnaf-Enquête EMBLEME-deuxième phase Champ : familles percevant la Pre
 
 <!-- p. 51 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 51 -->
 
 #### 1.6.2. Proportion de parents en emploi après avoir bénéficié d’un congé parental solvabilisé par la PreParE
 
@@ -988,12 +937,11 @@ La Prestation partagée d’éducation de l’enfant (PreParE) se substitue prog
 
 <!-- p. 52 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 52 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 congé parental. Concernant l’accueil de leur enfant, un quart des familles ne bénéficiant plus de la prestation à taux plein opte pour un accueil en crèche et 19 % des familles se tourne vers un assistant maternel alors que 17 % recouraient déjà à un EAJE pendant la PreParE et seulement 7 % à un assistant maternel.
 
 <!-- tableau id=p052-t140 pages=52 -->
-Tableau 1 ● Proportion de bénéficiaires en emploi après un CLCA
+- **Titre** : Tableau 1 ● Proportion de bénéficiaires en emploi après un CLCA
 
 |  | Proportion de sortants travaillant juste avant l'entrée dans le CLCA › CLCA taux plein | Proportion de sortants travaillant juste avant l'entrée dans le CLCA › CLCA taux réduit | Proportion de sortants travaillant juste avant l'entrée dans le CLCA › Tous CLCA (a) | Proportion de sortants travaillant quelques mois après leur sortie › CLCA taux plein | Proportion de sortants travaillant quelques mois après leur sortie › CLCA taux réduit | Proportion de sortants travaillant quelques mois après leur sortie › Tous CLCA (b) | Écart entre les bénéficiaires d'un CLCA travaillant avant et après (en points) › Tous CLCA (b) - (a) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,15 +949,14 @@ Tableau 1 ● Proportion de bénéficiaires en emploi après un CLCA
 | 2 enfants | 70 | 93 | 82 | 61 | 96 | 78 | -4 |
 | 3 enfants ou plus | 65 | 91 | 74 | 49 | 93 | 63 | -11 |
 | Ensemble | 72 | 94 | 81 | 62 | 96 | 76 | -5 |
-<!-- /tableau -->
 
-Source : Drees/Cnaf - Enquête auprès des sortants du dispositif du CLCA. Champ : France entière, sortants du CLCA entre août et octobre 2009. 1, 2, 3 : Voir précisions méthodologiques. Note de lecture : Parmi les bénéficiaires sortis d'un CLCA entre août et octobre 2009, 81 % travaillaient juste avant leur entrée dans le dispositif et 76 % travaillent quelques mois après leur sortie du dispositif ; soit une diminution de 5 points.
+- **Source** : Drees/Cnaf - Enquête auprès des sortants du dispositif du CLCA. Champ : France entière, sortants du CLCA entre août et octobre 2009. 1, 2, 3 : Voir précisions méthodologiques. Note de lecture : Parmi les bénéficiaires sortis d'un CLCA entre août et octobre 2009, 81 % travaillaient juste avant leur entrée dans le dispositif et 76 % travaillent quelques mois après leur sortie du dispositif ; soit une diminution de 5 points.
+<!-- /tableau -->
 
 - Précisions méthodologiques Source des données : Les données concernant les sortants du CLCA sont issues d’une enquête, que la Drees a mené en collaboration avec la Cnaf en avril-mai 2010, auprès des bénéficiaires sortis du CLCA entre août et octobre 2009. 3 500 allocataires de la Cnaf qui avaient perçu le CLCA en juillet 2009 mais ne le percevaient plus en octobre 2009 ont été interrogés sur leurs situations professionnelles avant, pendant et après la période de perception du CLCA. Le repérage des situations d’emploi se fonde sur certains concepts définis ci-dessous (travailler, situations professionnelles juste avant le CLCA et quelques mois après le CLCA). Les bénéficiaires du COLCA ne sont pas concernés par cette enquête. Les résultats présentés dans cet indicateur sont uniquement valables sur la population des sortants du CLCA entre août et octobre 2009 et ne peuvent être extrapolés à une autre population de sortants. En effet, les dates d’entrée et de sortie du dispositif pourraient influer fortement le retour sur le marché du travail du fait des effets de la conjoncture économique notamment. Définitions : Travailler : sont considérées comme exerçant une activité professionnelle les personnes qui, à la question « Travaillez-vous ? » disent spontanément qu’elles travaillent, sont en congé maternité, en congé annuel, en RTT (réduction du temps de travail) ou en arrêt maladie (moins de 6 mois). Pour les personnes en congé, il leur a été demandé de décrire leur situation professionnelle immédiatement avant leur congé. Situation professionnelle quelques mois après la sortie : il s’agit de la situation 6 à 9 mois après la sortie du CLCA. Situation professionnelle juste avant le CLCA : les sortants déclarant travailler le mois précédant le début de la perception du CLCA et ceux ayant arrêté leur activité professionnelle 4 mois ou moins avant cette date sont considérés comme travaillant « juste avant » l’entrée dans le CLCA. À l’inverse, ceux qui ont arrêté de travailler 5 mois ou plus avant le début du CLCA sont considérés comme ne travaillant pas « juste avant » l’entrée dans le CLCA. Congé parental d’éducation total : le congé parental d’éducation offre le droit aux parents d’enfants de moins de 3 ans de cesser leur activité professionnelle pour s’occuper de leurs enfants sans rompre leur contrat de travail. Ils ont l’assurance de retrouver leur emploi ou un emploi similaire dans la même entreprise ou administration à la fin du congé parental. Pour aller plus loin : Le Credoc a mené en 2010 une étude portant sur les trajectoires professionnelles des mères selon qu’elles aient ou non interrompu leur activité professionnelle, en bénéficiant ou non d’un congé parental (le repérage des bénéficiaires d’une prestation du type du CLCA n’est toutefois pas possible dans cette enquête). Les résultats de l’enquête sur les bénéficiaires de la PreParE ont fait l’objet d’une publication par la CNAF : essentiel n° 186, « Les sortants de la PreParE : retour à l’emploi et mode de conciliation familiale ». Organismes responsables de la production de l’indicateur : CNAF et DREES
 
 <!-- p. 53 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 53 -->
 
 #### 1.6.3. Dispositifs d’accueil utilisés par les familles
 
@@ -1025,7 +972,6 @@ Le choix d’un dispositif pour une famille dépend de ses besoins et de ses con
 
 <!-- p. 54 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 54 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 #### Près d’une famille sur deux ne recourant à aucun dispositif vit sous le seuil de pauvreté
 
@@ -1033,10 +979,9 @@ Le niveau de vie de familles fréquentant les EAJE est plus élevé que celui de
 
 <!-- p. 55 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 55 -->
 
 <!-- tableau id=p055-t063 pages=55 -->
-Tableau 1 ● Répartition des familles allocataires selon leurs recours aux dispositifs d’accueil
+- **Titre** : Tableau 1 ● Répartition des familles allocataires selon leurs recours aux dispositifs d’accueil
 
 |  | Nombre de familles | Pourcentage |
 | --- | --- | --- |
@@ -1048,9 +993,9 @@ Tableau 1 ● Répartition des familles allocataires selon leurs recours aux dis
 | ▫ Dont familles ayant recours à au moins une assistante maternelle ou une garde à domicile | 636 400 | 25% |
 | ▫ Dont familles ayant au moins cessé complètent leur activité professionnelle | 130 600 | 5% |
 | ▫ Dont familles ayant au moins cessé partiellement leur activité professionnelle | 128 600 | 5% |
-<!-- /tableau -->
 
-Sources : Filoué 2018, Allstat – Far6 2018 et FR2 janvier 2020 Champ : familles allocataires en France avec au moins un enfant de moins de 3 ans, ayant bénéficié d’au moins une prestation de novembre 2018 Note : les données Filoué sont pondérées pour être représentatives de la France entière. L'hypothèse appliquée ici est que si une famille fréquente un EAJE, il s’agit de son mode de garde principal.
+- **Source** : Filoué 2018, Allstat – Far6 2018 et FR2 janvier 2020 Champ : familles allocataires en France avec au moins un enfant de moins de 3 ans, ayant bénéficié d’au moins une prestation de novembre 2018 Note : les données Filoué sont pondérées pour être représentatives de la France entière. L'hypothèse appliquée ici est que si une famille fréquente un EAJE, il s’agit de son mode de garde principal.
+<!-- /tableau -->
 
 ###### Graphique 1 ● Recours aux dispositifs de conciliation à la fin de l’année 2018 par les familles allocataires selon leurs caractéristiques socio-économiques
 
@@ -1096,12 +1041,9 @@ Sources : Filoué 2018, Allstat – Far6 2018 et FR2 janvier 2020 Champ : fa
 
 <!-- p. 56 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 56 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
-
-###### Tableau 2 ● Caractéristiques socio-économiques des familles allocataires selon leurs recours aux dispositifs de conciliation à la fin de l’année 2018
 
 <!-- tableau id=p056-t075 pages=56 -->
-Tableau 2 ● Caractéristiques socio-économiques des familles allocataires selon leurs recours aux dispositifs de conciliation à la fin de l’année 2018
+- **Titre** : Tableau 2 ● Caractéristiques socio-économiques des familles allocataires selon leurs recours aux dispositifs de conciliation à la fin de l’année 2018
 
 |  | Familles ayant au moins un dispositif de conciliation › Familles ayant une assistante maternelle ou une salariée à domicile (1) | Familles ayant au moins un dispositif de conciliation › Familles fréquentant un EAJE (2) au cours de l'année | Familles ayant au moins un dispositif de conciliation › Familles dont au moins un des parents a cessé complètement son activité professionnelle (3) | Familles ayant au moins un dispositif de conciliation › Familles dont au moins un des parents a cessé partiellement son activité professionnelle (3) | Familles ayant au moins un dispositif de conciliation › Ensemble des familles ayant au moins un dispositif de conciliation | Familles sans aucun dispositif de conciliation | Ensemble des familles allocataires |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,7 +1082,6 @@ La construction de l’indicateur de pauvreté nécessite la mobilisation de plu
 
 <!-- p. 57 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 57 -->
 
 ### 1.7. Gains financiers à l’emploi liés à la protection sociale
 
@@ -1160,7 +1101,6 @@ Le niveau de vie des familles sans aucun revenu salarial varie selon la configur
 
 <!-- p. 58 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 58 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 effet, les prestations couvrant les enfants de moins de trois ans (PreParE et allocation de base de la Paje) sont déduites du RSA et de la prime d’activité alors que l’allocation de rentrée scolaire, versée pour les enfants scolarisés, ne l’est pas. Les familles avec trois enfants et plus âgés d’au moins trois ans bénéficient du complément familial, versé sous condition de ressources. Depuis 2014, un complément familial majoré a été introduit pour les familles les plus modestes portant le montant total de la prestation (base et majoration) à 259,17 €. La majoration n’est déduite ni du RSA, ni de la prime d’activité.
 
@@ -1180,10 +1120,9 @@ Source : Cas-types, barèmes juillet 2021, calculs CNAF. Dans le cas-type d’un
 
 <!-- p. 59 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 59 -->
 
 <!-- tableau id=p059-t071 pages=59 -->
-Tableau 1 • Niveau de vie des familles et part de la prime d’activité en pourcentage du Smic en fonction de leur revenu salarial et de leur configuration familiale
+- **Titre** : Tableau 1 • Niveau de vie des familles et part de la prime d’activité en pourcentage du Smic en fonction de leur revenu salarial et de leur configuration familiale
 
 | Revenu salarial › Configuration familiale | Nombre d'unités de consommation | Aucun revenu salarial | 50% du SMIC › Niveau de vie | 50% du SMIC › dont prime d'activité | 100% du SMIC › Niveau de vie | 100% du SMIC › dont prime d'activité | 150% du SMIC › Niveau de vie | 150% du SMIC › dont prime d'activité | 200% du SMIC › Niveau de vie | 200% du SMIC › dont prime d'activité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1197,9 +1136,9 @@ Tableau 1 • Niveau de vie des familles et part de la prime d’activité en po
 | Couple avec trois enfants | 2,4 | 65% | 78% | 13% | 91% | 14% | 98% | 6% | 112% | 7% |
 | Couple avec deux enfants dont un âgé de moins de 3 ans, sans PrePare | 2,1 | 56% | 71% | 15% | 85% | 14% | 95% | 7% | 115% | 8% |
 | Couple avec deux enfants dont un âgé de moins de 3 ans, avec PrePare | 2,1 | 56% | 70% | 2% | 86% | 0% | 98% | 0% | 115% | 8% |
-<!-- /tableau -->
 
-Source : Cas-types, barèmes juillet 2021, calculs Cnaf. Note : Dans ces cas types, les enfants sont tous âgés de moins de 14 ans. L’allocation de rentrée scolaire est évaluée pour des enfants âgés de 11 et 12 ans. A 200 % du Smic, il est considéré que les deux conjoints travaillent à temps plein. En cas de présence d’au moins un enfant de moins de trois ans, de 0 à 1 Smic, le conjoint qui ne travaille pas perçoit la PreParE à taux plein et, jusqu’à 1, 8Smic, le conjoint qui travaille à temps partiel perçoit la PreParE à taux partiel correspondant à sa quotité. Lecture : une personne seule sans emploi bénéficiant des aides au logement et du RSA a un niveau de vie mensuel atteignant 62 % d’un Smic à plein temps. Si cette personne a un emploi rémunéré à 50 % du Smic, son niveau de vie atteint 87 % du Smic. La prime d'activité par unité de consommation correspond dans ce cas à 20 % du Smic. Si elle occupe un emploi rémunéré au Smic, son revenu est de 119 % du Smic (dont 19 % de prime d'activité).
+- **Source** : Cas-types, barèmes juillet 2021, calculs Cnaf. Note : Dans ces cas types, les enfants sont tous âgés de moins de 14 ans. L’allocation de rentrée scolaire est évaluée pour des enfants âgés de 11 et 12 ans. A 200 % du Smic, il est considéré que les deux conjoints travaillent à temps plein. En cas de présence d’au moins un enfant de moins de trois ans, de 0 à 1 Smic, le conjoint qui ne travaille pas perçoit la PreParE à taux plein et, jusqu’à 1, 8Smic, le conjoint qui travaille à temps partiel perçoit la PreParE à taux partiel correspondant à sa quotité. Lecture : une personne seule sans emploi bénéficiant des aides au logement et du RSA a un niveau de vie mensuel atteignant 62 % d’un Smic à plein temps. Si cette personne a un emploi rémunéré à 50 % du Smic, son niveau de vie atteint 87 % du Smic. La prime d'activité par unité de consommation correspond dans ce cas à 20 % du Smic. Si elle occupe un emploi rémunéré au Smic, son revenu est de 119 % du Smic (dont 19 % de prime d'activité).
+<!-- /tableau -->
 
 ###### Précisions méthodologiques
 
@@ -1207,7 +1146,6 @@ Construction de l’indicateur : Le niveau de vie est le revenu disponible par u
 
 <!-- p. 60 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 60 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ### 1.8. Dispositifs de soutien à la parentalité
 
@@ -1224,7 +1162,7 @@ Les services de parentalité – selon leur nature - peuvent agir à des échell
 120
 
 <!-- tableau id=p060-t488 pages=60 -->
-122
+- **Titre** : 122
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1269,7 +1207,6 @@ Contrats locaux d'accompagnement à la scolarité (CLAS)
 
 <!-- p. 61 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 61 -->
 
 - 1,8% en 2020) et la médiation familiale (25,6 millions, - 4,5% en 2020).
 
@@ -1283,7 +1220,6 @@ Source : Cnaf, questionnaires annuels d’activité 2020 des CLAS, REAAP et LAEP
 
 <!-- p. 63 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 63 -->
 
 #### Renforcer le lien entre les familles et l’école et offrir des ressources aux enfants pour développer leurs compétences
 
@@ -1303,16 +1239,13 @@ Le LAEP est un espace convivial qui accueille, de manière libre et sans inscrip
 
 <!-- p. 64 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 64 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 #### Prévenir et accompagner les ruptures : la médiation familiale
 
 En 2020, les 445 médiateurs familiaux (ETP) ont conduit 83 000 entretiens d’information et plus de 47 200 séances de médiation. Au cours de cette même année près de 19 700 mesures de médiation ont abouti (cf. tableau 1). Celles-ci concernent plus de 42 000 bénéficiaires (ex-conjoints, grands-parents, membres de la fratrie...), dont près de 3 % relèvent du régime agricole. Les résultats de l’activité des services de médiation familiale reflètent une forte baisse due aux conséquences de la crise sanitaire du Covid 19.
 
-###### Tableau 1 ● Moyens et activité des services de médiation familiale percevant une prestation de service
-
 <!-- tableau id=p064-t170 pages=64 -->
-Tableau 1 ● Moyens et activité des services de médiation familiale percevant une prestation de service
+- **Titre** : Tableau 1 ● Moyens et activité des services de médiation familiale percevant une prestation de service
 
 | Type d'activité | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Evolution 2014 - 2020 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1324,10 +1257,8 @@ Tableau 1 ● Moyens et activité des services de médiation familiale percevant
 
 (*) la part de Structures CLAS ayant répondu au questionnaire d’activité relativement à celles financées Source : Cnaf questionnaire annuel d’activité sur la médiation familiale
 
-###### Tableau 2 ● Actions CLAS des structures répondantes
-
 <!-- tableau id=p064-t288 pages=64 -->
-Tableau 2 ● Actions CLAS des structures répondantes
+- **Titre** : Tableau 2 ● Actions CLAS des structures répondantes
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1337,14 +1268,12 @@ Tableau 2 ● Actions CLAS des structures répondantes
 | Familles | 127 800 | 133 600 | 138 000 | 135 000 | 127 000 |
 | Communes | 1 500 | 1 550 | 1 600 | 1 500 | 1 500 |
 | Taux de réponse en % (*) | 93 | 92 | 92 | 91 | 91 |
+
+- **Source** : Cnaf questionnaire annuel d’activité CLAS (*) la part de Structures CLAS ayant répondu au questionnaire d’activité relativement à celles financées
 <!-- /tableau -->
 
-Source : Cnaf questionnaire annuel d’activité CLAS (*) la part de Structures CLAS ayant répondu au questionnaire d’activité relativement à celles financées
-
-###### Tableau 3 ● Actions REAAP des structures répondantes
-
 <!-- tableau id=p064-t398 pages=64 -->
-Tableau 3 ● Actions REAAP des structures répondantes
+- **Titre** : Tableau 3 ● Actions REAAP des structures répondantes
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1358,7 +1287,7 @@ Tableau 3 ● Actions REAAP des structures répondantes
 <!-- /tableau -->
 
 <!-- tableau id=p064-t508 pages=64 -->
-Source : Cnaf questionnaire annuel d’activité REAAP (*) la part de Structures REAAP ayant répondu au questionnaire d’activité relativement à celles financées
+- **Titre** : Source : Cnaf questionnaire annuel d’activité REAAP (*) la part de Structures REAAP ayant répondu au questionnaire d’activité relativement à celles financées
 
 | Tableau 4 ● Répartition des participations aux actions des REAAP selon leur nature (%) › Participations sur les relations | - Tableau 4<br>- Répartition des participations aux actions des REAAP selon leur nature (%) › 2016 | - Tableau 4<br>- Répartition des participations aux actions des REAAP selon leur nature (%) › 2017 | - Tableau 4<br>- Répartition des participations aux actions des REAAP selon leur nature (%) › 2018 | - Tableau 4<br>- Répartition des participations aux actions des REAAP selon leur nature (%) › 2019 | - Tableau 4<br>- Répartition des participations aux actions des REAAP selon leur nature (%) › 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1370,12 +1299,12 @@ Source : Cnaf questionnaire annuel d’activité REAAP (*) la part de Structures
 | › Participations sur une autre thématique | 21,3% 2,1% | 14,5% 0,4% | 18,6% 0,3% | 11,2% 0,5% | 14,9% 0,6% |
 | Dont Santé - handicap |  |  |  |  |  |
 | Total | 100,0% | 100,0% | 100,0% | 100,0% | 100,0% |
+
+- **Source** : Cnaf – Données d’activité Reaap, 2016, 2017, 2018, 2019 et 2020 Champ : structures répondantes Note : Le nombre de participations correspond à la somme des personnes (parents et enfants) présentes aux différentes séances de l’action
 <!-- /tableau -->
 
-Source : Cnaf – Données d’activité Reaap, 2016, 2017, 2018, 2019 et 2020 Champ : structures répondantes Note : Le nombre de participations correspond à la somme des personnes (parents et enfants) présentes aux différentes séances de l’action
-
 <!-- tableau id=p064-t641 pages=64 -->
-Tableau 5 ● Structures LAEP répondantes
+- **Titre** : Tableau 5 ● Structures LAEP répondantes
 
 |  | 2018 |
 | --- | --- |
@@ -1386,13 +1315,12 @@ Tableau 5 ● Structures LAEP répondantes
 | Familles | 96 000 |
 | Communes | 1 200 |
 | Taux de réponse en % (*) | 75 |
-<!-- /tableau -->
 
-Source : Cnaf – Données d’activité LAEP (*) la part de Structures LAEP ayant répondu au questionnaire d’activité relativement à celles financées
+- **Source** : Cnaf – Données d’activité LAEP (*) la part de Structures LAEP ayant répondu au questionnaire d’activité relativement à celles financées
+<!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 65 -->
 
 ###### Encadré : Le financement des dispositifs de soutien à la parentalité
 
@@ -1410,7 +1338,6 @@ Les dépenses présentées dans cette fiche sont celles effectivement engagées 
 
 <!-- p. 69 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 69 -->
 
 <!-- tableau id=p069-t054 pages=69 -->
 | LISTE DES INDICATEURS |
@@ -1424,16 +1351,13 @@ Les dépenses présentées dans cette fiche sont celles effectivement engagées 
 
 <!-- p. 70 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 70 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 Obj ectif n°1 :  Contribuer à l a compensati on financièr e des charges de famille et accompagner tous les parents 2.1. Limiter les écarts de niveau de vie en fonction de la configuration familiale
 
 Finalité Cet indicateur vise à mesurer les écarts de niveau de vie en fonction de la configuration familiale. Il évalue également l’importance de la compensation financière des coûts liés à la présence d’enfants dans le ménage induite par le quotient familial, les prestations familiales, les aides au logement, les minima sociaux et la prime d’activité. Résultats Selon la configuration familiale, le niveau de vie médian des personnes avant et après impôt sur le revenu, prestations familiales, aides au logement, minima sociaux et prime d’activité varie en 2020 comme suit :
 
-###### Tableau 1 ● Niveau de vie des ménages avant et après impôt sur le revenu, prestations familiales et prestations sociales de solidarité, en fonction de leur configuration familiale
-
 <!-- tableau id=p070-t240 pages=70 -->
-Tableau 1 ● Niveau de vie des ménages avant et après impôt sur le revenu, prestations familiales et prestations sociales de solidarité, en fonction de leur configuration familiale
+- **Titre** : Tableau 1 ● Niveau de vie des ménages avant et après impôt sur le revenu, prestations familiales et prestations sociales de solidarité, en fonction de leur configuration familiale
 
 |  |  | Couples › sans enfant | Couples › 1 enfant | Couples › 2 enfants | Couples › 3 enfants ou plus | Personnes seules › sans enfant | Personnes seules › 1 enfant | Personnes seules › 2 enfants ou plus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1446,13 +1370,12 @@ Tableau 1 ● Niveau de vie des ménages avant et après impôt sur le revenu, p
 | › | Impact supplémentaire des aides au logement, des minima sociaux et de la prime d'activité | 0,2% | 0,4% | 0,6% | 1,1% | 3,4% | 15,2% | 17,6% |
 | › | Impact supplémentaire des aides exceptionnelles 2020 | 0,0% | 0,0% | 0,0% | 0,4% | 0,1% | 0,9% | 1,6% |
 | › Niveau de vie médian après impôt et prestations |  | 98 | 93 | 87 | 67 | 72 | 61 | 54 |
-<!-- /tableau -->
 
-Source : Insee, enquête Revenus fiscaux et sociaux 2018 (actualisée 2020) ; modèle Ines 2020 provisoire, calculs Drees. Champ : ménages ordinaires vivant en France métropolitaine, dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans, hors ménages "complexes". Pour la définition des différents concepts, se référer aux précisions méthodologiques. Note de lecture : sur le champ défini, le niveau de vie médian des personnes au sein de chaque configuration familiale est rapporté à un référentiel 100 qui est le niveau de vie médian au sein des couples sans. Au sein des couples avec 2 enfants, le niveau de vie médian avant impôt et prestations représente 80 % de celui des personnes vivant en couple sans enfant. Ce niveau de vie diminue de 3,4 % avec l’impôt sur le revenu (sans prise en compte du quotient familial), ré-augmente de 3 % du fait du quotient familial, puis diminue de 0,1 % après prise en compte de la taxe d’habitation. Il augmente ensuite de 8,5 % avec les prestations familiales et encore de 0,6 % avec les autres prestations sociales pour finalement s’établir à 87 % du niveau de vie médian des couples sans enfant, une fois pris en compte l'ensemble des transferts sociaux et fiscaux ainsi que les aides exceptionnelles versées en 2020. Les personnes sans enfant, seules ou en couple, ont un niveau de vie de référence supérieur à celui des personnes avec enfant(s) : plus le nombre d’enfants est important, plus le niveau de vie de référence est faible. L’impôt sur le revenu repose sur la notion de capacité contributive, qui prend en compte non seulement les revenus d’un ménage, mais également le nombre de personnes à charge. C’est le mécanisme du « quotient familial », qui vise à taxer non pas le revenu brut, mais le revenu divisé par un nombre de parts reflétant la composition de la famille. Ainsi, à revenu identique, une personne isolée ou un couple avec un enfant acquitte un montant d’impôt sur le revenu moins élevé qu’une personne isolée ou un couple sans enfant, une famille avec deux enfants un montant moins élevé qu’une famille avec un enfant, etc. Dans la limite d’un plafond, cet effet du quotient familial est d’autant plus important que le revenu est élevé. Les familles nombreuses bénéficient fortement du quotient familial. Ainsi, au sein des couples avec 3 enfants ou plus, l'impôt sur le revenu en l’absence de quotient familial entraînerait une diminution du niveau de vie médian de 1,3 % ; l'impact positif du quotient familial (+1,6 %) compense cette perte. Pour les couples sans enfant, la baisse du niveau de vie médian liée à l’impôt sur le revenu est de 2,3 % et n'est pas compensée par le quotient familial. En ce qui concerne le quotient familial, l’avantage maximal tiré de la prise en compte des enfants à charge via ce mécanisme est passé de 2 336 euros par demi-part fiscale en 2012 à 1 500 euros en 2014 suite aux abaissements successifs de son plafond. En 2020, il s’élève à 1 567 euros en raison de l’actualisation des barèmes de l’impôt sur l’inflation. Les prestations familiales réduisent les disparités de niveaux de vie entre les différents types de famille en redistribuant des ménages sans enfant vers les familles. Les prestations familiales permettent en effet aux familles d’accroître leur niveau de vie et cette augmentation est d’autant plus forte qu’il y a d’enfants dans la famille. Ainsi par exemple, le niveau de vie médian des couples avec un enfant à charge augmente de 4,7 % du fait des prestations familiales, alors que l’augmentation atteint 23,7 % pour les couples ayant au moins trois enfants. Les familles monoparentales voient leur niveau de vie augmenter de manière encore plus importante : les prestations familiales augmentent ainsi de 33,6 % le niveau de vie médian des parents isolés avec deux enfants ou plus. L’impact des prestations familiales sur la réduction des écarts de niveau de vie apparaît donc plus important pour les familles nombreuses et pour les familles monoparentales. Depuis 2015, le montant des allocations familiales est modulé en fonction des ressources des familles : à nombre d’enfants égal, les familles ne perçoivent plus le même montant selon leur revenu. Pour les familles avec deux enfants à charge, les allocations familiales sont, en 2020, réduites de moitié quand les ressources annuelles dépassent 69 309 euros et divisées par quatre au-delà de 92 381 euros. Contrairement aux prestations familiales, les minima sociaux, la prime d’activité et les aides au logement sont attribués aussi aux ménages sans enfant. L’effet de ces prestations diffère entre les couples et les parents isolés. Le niveau de vie médian au sein des ménages en couple s’élève légèrement du fait de ces prestations (+ 1,1 % pour les couples ayant au moins trois enfants, 0,2 % pour les couples sans enfants). L’aide apportée aux personnes seules avec enfants est nettement plus conséquente : les minima sociaux, la prime d’activité et les allocations logement augmentent de 15 % le niveau de vie médian des parents isolés avec un enfant et de 18 % celui des parents isolés avec au moins deux enfants à charge. Ces prestations contribuent ainsi à réduire les disparités de niveau de vie entre familles de configurations différentes. Leur impact à cet égard est toutefois moindre que celui des prestations familiales dès lors qu’elles ont au moins deux enfants à charge. Les aides exceptionnelles versées au printemps et à l’automne 2020 pour pallier la baisse de revenu des ménages modestes ont quant à elles permis de relever le niveau de vie médian des familles monoparentales, à hauteur de 0,9 % pour les familles avec un enfant et de 1,6 % pour celles composées de 2 enfants ou plus. Construction de l’indicateur Les transferts monétaires dont peuvent bénéficier les ménages ont été estimés à l’aide du modèle de microsimulation Ines, géré conjointement par la Drees, l’Insee et la Cnaf. Elles résultent de calculs réalisés par la Drees sur une version provisoire du modèle Ines 2020. Les barèmes de la législation 2020 ont été appliqués à une population représentative, à cette date, des ménages ordinaires de France métropolitaine. Le modèle Ines est adossé aux enquêtes Revenus fiscaux et sociaux (ERFS) réalisées par l’Insee, la DGFiP, la Cnaf, la Cnav et la MSA, qui apparient les caractéristiques socio-démographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales et sociales. Il s’agit ici de l’ERFS 2018 actualisée pour l’année 2020. Le millésime 2020 du modèle Ines intègre les conséquences de la crise sanitaire et du chômage partiel sur les revenus d’activité. Les enfants à charge sont définis au sens de la Cnaf : ils sont âgés de moins de 21 ans (âge limite pour le complément familial et les aides au logement) et ne doivent pas percevoir un salaire supérieur à 55 % du smic. Précisions méthodologiques Le tableau présente différentes définitions des revenus et des niveaux de vie :
+- **Source** : Insee, enquête Revenus fiscaux et sociaux 2018 (actualisée 2020) ; modèle Ines 2020 provisoire, calculs Drees. Champ : ménages ordinaires vivant en France métropolitaine, dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans, hors ménages "complexes". Pour la définition des différents concepts, se référer aux précisions méthodologiques. Note de lecture : sur le champ défini, le niveau de vie médian des personnes au sein de chaque configuration familiale est rapporté à un référentiel 100 qui est le niveau de vie médian au sein des couples sans. Au sein des couples avec 2 enfants, le niveau de vie médian avant impôt et prestations représente 80 % de celui des personnes vivant en couple sans enfant. Ce niveau de vie diminue de 3,4 % avec l’impôt sur le revenu (sans prise en compte du quotient familial), ré-augmente de 3 % du fait du quotient familial, puis diminue de 0,1 % après prise en compte de la taxe d’habitation. Il augmente ensuite de 8,5 % avec les prestations familiales et encore de 0,6 % avec les autres prestations sociales pour finalement s’établir à 87 % du niveau de vie médian des couples sans enfant, une fois pris en compte l'ensemble des transferts sociaux et fiscaux ainsi que les aides exceptionnelles versées en 2020. Les personnes sans enfant, seules ou en couple, ont un niveau de vie de référence supérieur à celui des personnes avec enfant(s) : plus le nombre d’enfants est important, plus le niveau de vie de référence est faible. L’impôt sur le revenu repose sur la notion de capacité contributive, qui prend en compte non seulement les revenus d’un ménage, mais également le nombre de personnes à charge. C’est le mécanisme du « quotient familial », qui vise à taxer non pas le revenu brut, mais le revenu divisé par un nombre de parts reflétant la composition de la famille. Ainsi, à revenu identique, une personne isolée ou un couple avec un enfant acquitte un montant d’impôt sur le revenu moins élevé qu’une personne isolée ou un couple sans enfant, une famille avec deux enfants un montant moins élevé qu’une famille avec un enfant, etc. Dans la limite d’un plafond, cet effet du quotient familial est d’autant plus important que le revenu est élevé. Les familles nombreuses bénéficient fortement du quotient familial. Ainsi, au sein des couples avec 3 enfants ou plus, l'impôt sur le revenu en l’absence de quotient familial entraînerait une diminution du niveau de vie médian de 1,3 % ; l'impact positif du quotient familial (+1,6 %) compense cette perte. Pour les couples sans enfant, la baisse du niveau de vie médian liée à l’impôt sur le revenu est de 2,3 % et n'est pas compensée par le quotient familial. En ce qui concerne le quotient familial, l’avantage maximal tiré de la prise en compte des enfants à charge via ce mécanisme est passé de 2 336 euros par demi-part fiscale en 2012 à 1 500 euros en 2014 suite aux abaissements successifs de son plafond. En 2020, il s’élève à 1 567 euros en raison de l’actualisation des barèmes de l’impôt sur l’inflation. Les prestations familiales réduisent les disparités de niveaux de vie entre les différents types de famille en redistribuant des ménages sans enfant vers les familles. Les prestations familiales permettent en effet aux familles d’accroître leur niveau de vie et cette augmentation est d’autant plus forte qu’il y a d’enfants dans la famille. Ainsi par exemple, le niveau de vie médian des couples avec un enfant à charge augmente de 4,7 % du fait des prestations familiales, alors que l’augmentation atteint 23,7 % pour les couples ayant au moins trois enfants. Les familles monoparentales voient leur niveau de vie augmenter de manière encore plus importante : les prestations familiales augmentent ainsi de 33,6 % le niveau de vie médian des parents isolés avec deux enfants ou plus. L’impact des prestations familiales sur la réduction des écarts de niveau de vie apparaît donc plus important pour les familles nombreuses et pour les familles monoparentales. Depuis 2015, le montant des allocations familiales est modulé en fonction des ressources des familles : à nombre d’enfants égal, les familles ne perçoivent plus le même montant selon leur revenu. Pour les familles avec deux enfants à charge, les allocations familiales sont, en 2020, réduites de moitié quand les ressources annuelles dépassent 69 309 euros et divisées par quatre au-delà de 92 381 euros. Contrairement aux prestations familiales, les minima sociaux, la prime d’activité et les aides au logement sont attribués aussi aux ménages sans enfant. L’effet de ces prestations diffère entre les couples et les parents isolés. Le niveau de vie médian au sein des ménages en couple s’élève légèrement du fait de ces prestations (+ 1,1 % pour les couples ayant au moins trois enfants, 0,2 % pour les couples sans enfants). L’aide apportée aux personnes seules avec enfants est nettement plus conséquente : les minima sociaux, la prime d’activité et les allocations logement augmentent de 15 % le niveau de vie médian des parents isolés avec un enfant et de 18 % celui des parents isolés avec au moins deux enfants à charge. Ces prestations contribuent ainsi à réduire les disparités de niveau de vie entre familles de configurations différentes. Leur impact à cet égard est toutefois moindre que celui des prestations familiales dès lors qu’elles ont au moins deux enfants à charge. Les aides exceptionnelles versées au printemps et à l’automne 2020 pour pallier la baisse de revenu des ménages modestes ont quant à elles permis de relever le niveau de vie médian des familles monoparentales, à hauteur de 0,9 % pour les familles avec un enfant et de 1,6 % pour celles composées de 2 enfants ou plus. Construction de l’indicateur Les transferts monétaires dont peuvent bénéficier les ménages ont été estimés à l’aide du modèle de microsimulation Ines, géré conjointement par la Drees, l’Insee et la Cnaf. Elles résultent de calculs réalisés par la Drees sur une version provisoire du modèle Ines 2020. Les barèmes de la législation 2020 ont été appliqués à une population représentative, à cette date, des ménages ordinaires de France métropolitaine. Le modèle Ines est adossé aux enquêtes Revenus fiscaux et sociaux (ERFS) réalisées par l’Insee, la DGFiP, la Cnaf, la Cnav et la MSA, qui apparient les caractéristiques socio-démographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales et sociales. Il s’agit ici de l’ERFS 2018 actualisée pour l’année 2020. Le millésime 2020 du modèle Ines intègre les conséquences de la crise sanitaire et du chômage partiel sur les revenus d’activité. Les enfants à charge sont définis au sens de la Cnaf : ils sont âgés de moins de 21 ans (âge limite pour le complément familial et les aides au logement) et ne doivent pas percevoir un salaire supérieur à 55 % du smic. Précisions méthodologiques Le tableau présente différentes définitions des revenus et des niveaux de vie :
+<!-- /tableau -->
 
 <!-- p. 71 -->
 <!-- entete-page: Objectif n°1 : Contribuer à la compensation financière des charges de famille et accompagner tous les parents 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 71 -->
 
 - Le revenu de référence est ici le revenu du ménage net des cotisations sociales, de la CSG, de la CRDS (R1).
 
@@ -1468,7 +1391,6 @@ Le niveau de vie de référence est le revenu de référence divisé par le nomb
 
 <!-- p. 72 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 72 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 Par définition, les prestations familiales (cf. indicateur n°1-3) sont destinées aux seules familles et visent à compenser en partie les charges liées à l’entretien et à l’éducation des enfants. Les prestations familiales comprennent des prestations attribuées sans conditions de ressources (allocations familiales - AF -, allocation de soutien familial - ASF -, allocation d’éducation de l’enfant handicapé - AEEH -, prestation partagée d’éducation de l’enfant – PreParE –, complément de libre choix du mode de garde) et des prestations versées sous conditions de ressources (complément familial - CF -, allocation de base et prime à la naissance ou à l’adoption de la prestation d’accueil du jeune enfant – PAJE- , allocation de rentrée scolaire – ARS -, bourses de l’enseignement du second degré). Les minima sociaux (revenu de solidarité active – RSA –, allocation de solidarité aux personnes âgées - ASPA -, allocation supplémentaire d’invalidité - ASI -, allocation aux adultes handicapés - AAH - et ses compléments), la prime d’activité et les aides au logement à destination des locataires et des accédants à la propriété ne sont pas uniquement destinés aux ménages avec enfants mais comportent, dans leurs barèmes, une forte dimension familiale. Il est donc utile d’étudier l’impact de ces transferts sur le niveau de vie des ménages, même si la composante liée aux seules charges de famille ne peut être isolée ici. Les aides exceptionnelles versées en 2020 afin d’atténuer la baisse du revenu des ménages modestes sont également prises en compte dans cette analyse. Il s’agit des compléments de 150 € versés en juin et en novembre 2020 aux foyers bénéficiaires du RSA ou de l’ASS, des aides de 100 € par enfant versées en mai et en novembre aux foyers bénéficiaires du RSA, de l’ASS ou des aides au logement, des montants de 200 € et 150 € versés respectivement en juin et en novembre 2020 aux jeunes de moins de 25 ans non-étudiants et bénéficiaires des aides au logement, ainsi que du supplément d’ARS de 100 € par enfant.
 
@@ -1476,16 +1398,13 @@ Par définition, les prestations familiales (cf. indicateur n°1-3) sont destin�
 
 <!-- p. 73 -->
 <!-- entete-page: Objectif n°2 : Aider davantage des familles vulnérables 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 73 -->
 
 Obj ectif n°2 : Aider davantag e des familles vul nér abl es 2.2. Réduire via les impôts et prestations les écarts de niveau de vie entre ménages de même composition familiale
 
 Finalité Cet indicateur vise à mesurer l’impact du quotient familial, des prestations familiales, des minimas sociaux, de la prime d’activité et des aides au logement sur les disparités de niveau de vie entre personnes vivant dans des ménages de même composition. Résultats Pour chaque catégorie de ménage, le rapport entre le niveau de vie plancher des 10 % de personnes les plus aisées (D9) et le niveau de vie plafond des 10 % de personnes les plus modestes (D1), appelé rapport interdécile, est calculé. Plus le rapport interdécile est fort, plus les inégalités entre les plus aisés et les plus modestes sont fortes.
 
-###### Tableau 1 ● Rapport interdécile des distributions de niveaux de vie avant et après transferts (D9/D1)
-
 <!-- tableau id=p073-t264 pages=73 -->
-Tableau 1 ● Rapport interdécile des distributions de niveaux de vie avant et après transferts (D9/D1)
+- **Titre** : Tableau 1 ● Rapport interdécile des distributions de niveaux de vie avant et après transferts (D9/D1)
 
 |  | Couples › avec 1 enfant | Couples › avec 2 enfants | Couples › avec 3 enfants ou plus | Familles mono-parentales | Objectif |
 | --- | --- | --- | --- | --- | --- |
@@ -1494,17 +1413,15 @@ Tableau 1 ● Rapport interdécile des distributions de niveaux de vie avant et 
 | Après prestations familiales | 3,6 | 3,3 | 4,5 | 6,6 | (par |
 | Après prime d'Activité Après minima sociaux et allocations logement | 3,2 3,0 | 3,1 2,9 | 4,1 3,2 | 6,2 2,8 | configuration f ili l am ae) |
 | Après aides exceptionnelles 2020 | 3,0 | 2,9 | 3,1 | 2,7 |  |
+
+- **Source** : Insee, enquête Revenus fiscaux et sociaux 2018 (actualisée 2020) ; modèle Ines 2020 provisoire, calculs Drees. Champ : ménages avec enfants de moins de 21 ans vivant dans un logement ordinaire en France métropolitaine, dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans, hors ménages "complexes" (cf. précisions méthodologiques).
+- **Lecture** : parmi les couples avec deux enfants, avant impôts et prestations, le niveau de vie plancher des 10 % de personnes les plus aisées (D9) est 4,3 fois plus important que le niveau de vie plafond des 10 % les plus modestes (D1). Après intervention de l’impôt sur le revenu, y compris quotient familial, ce rapport diminue à 3,8. Lorsque les prestations familiales, la prime d’activité, les minima sociaux, les aides au logement et les aides exceptionnelles de 2020 sont également pris en compte, ce rapport s’établit à 2,9. Note : « ns » signifie non significatif statistiquement en raison de revenus trop faibles des ménages concernés rendant les évolutions trop volatiles. Les écarts de niveau de vie primaire pour les parents isolés sont bien plus élevés que pour les couples. Avant impôt sur le revenu et prestations sociales, les inégalités de niveau de vie entre personnes vivant dans des ménages de même composition familiale sont importantes. Elles le sont notamment pour les familles nombreuses (ayant au moins trois enfants) et surtout, dans des proportions bien supérieures, pour les familles monoparentales. Ainsi, au sein des couples avec 3 enfants ou plus, le niveau de vie plancher des 10 % de personnes les plus aisées est 8,1 fois supérieur au niveau de vie plafond des 10 % de personnes les moins aisées. Pour les parents isolés, ce rapport est incomparablement plus élevé, mais ne peut être présenté pour des raisons de significativité statistique. En effet, au sein des familles monoparentales, le niveau de vie avant prise en compte des prestations familiales et des minimas sociaux des 10 % de personnes les plus pauvres est extrêmement bas, inférieur à 50 € par an. Cet écart particulièrement élevé entre les niveaux de vie avant impôt et prestations sociales reflète la très forte hétérogénéité de cette population en termes de conditions de vie et son fort taux de pauvreté avant transferts (cf. indicateur n° 2-3).
 <!-- /tableau -->
-
-Source : Insee, enquête Revenus fiscaux et sociaux 2018 (actualisée 2020) ; modèle Ines 2020 provisoire, calculs Drees. Champ : ménages avec enfants de moins de 21 ans vivant dans un logement ordinaire en France métropolitaine, dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans, hors ménages "complexes" (cf. précisions méthodologiques).
-
-Note de lecture : parmi les couples avec deux enfants, avant impôts et prestations, le niveau de vie plancher des 10 % de personnes les plus aisées (D9) est 4,3 fois plus important que le niveau de vie plafond des 10 % les plus modestes (D1). Après intervention de l’impôt sur le revenu, y compris quotient familial, ce rapport diminue à 3,8. Lorsque les prestations familiales, la prime d’activité, les minima sociaux, les aides au logement et les aides exceptionnelles de 2020 sont également pris en compte, ce rapport s’établit à 2,9. Note : « ns » signifie non significatif statistiquement en raison de revenus trop faibles des ménages concernés rendant les évolutions trop volatiles. Les écarts de niveau de vie primaire pour les parents isolés sont bien plus élevés que pour les couples. Avant impôt sur le revenu et prestations sociales, les inégalités de niveau de vie entre personnes vivant dans des ménages de même composition familiale sont importantes. Elles le sont notamment pour les familles nombreuses (ayant au moins trois enfants) et surtout, dans des proportions bien supérieures, pour les familles monoparentales. Ainsi, au sein des couples avec 3 enfants ou plus, le niveau de vie plancher des 10 % de personnes les plus aisées est 8,1 fois supérieur au niveau de vie plafond des 10 % de personnes les moins aisées. Pour les parents isolés, ce rapport est incomparablement plus élevé, mais ne peut être présenté pour des raisons de significativité statistique. En effet, au sein des familles monoparentales, le niveau de vie avant prise en compte des prestations familiales et des minimas sociaux des 10 % de personnes les plus pauvres est extrêmement bas, inférieur à 50 € par an. Cet écart particulièrement élevé entre les niveaux de vie avant impôt et prestations sociales reflète la très forte hétérogénéité de cette population en termes de conditions de vie et son fort taux de pauvreté avant transferts (cf. indicateur n° 2-3).
 
 En intégrant l’impôt sur le revenu, les écarts de niveaux de vie au sein des ménages de même composition familiale ne se réduisent que modestement, le mécanisme du quotient familial jouant toujours dans le sens d’une stabilité ou d’un accroissement des disparités de niveaux de vie, malgré les abaissements du plafond réalisés en 2013 et 2014. En particulier, l’attribution d’une demi-part fiscale supplémentaire à partir du troisième enfant atténue l’effet redistributif de l’impôt sur le revenu pour les familles nombreuses. L’incidence de la prise en compte des prestations familiales est en revanche plus importante en termes de redistribution. Au total, pour les couples avec trois enfants ou plus, le rapport interdécile des niveaux de vie passe de 8,1 avant impôt et prestations familiales à 4,5 après, du fait notamment du complément familial. Après prise en compte de la prime d’activité, des minimas sociaux, des aides personnelles au logement et des aides exceptionnelles versées aux ménages modestes dans le cadre de la crise sanitaire, le rapport s’établit à 3,1, soit un niveau proche de celui observé pour les couples avec 1 ou 2 enfants. Pour les familles monoparentales, le rapport interdécile redevient calculable après la prise en compte de l’impôt sur le revenu et des prestations familiales ; il s’élève alors à 6,6 et s’abaisse à 2,7 lorsque toutes les aides sont comprises. Tout comme les prestations familiales, les minima sociaux et les aides au logement permettent de réduire fortement l’écart de niveau de vie entre les parents isolés les plus aisés et les plus modestes. Ces prestations ne sont pas spécifiquement dédiées aux familles avec enfants mais comportent dans leurs barèmes une forte dimension familiale. De fait, elles contribuent significativement à réduire les inégalités au sein des ménages avec enfants, notamment des familles monoparentales.
 
 <!-- p. 74 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 74 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Construction de l’indicateur
 
@@ -1530,7 +1447,6 @@ L’analyse porte sur les ménages avec enfants vivant en logement ordinaire, do
 
 <!-- p. 75 -->
 <!-- entete-page: Objectif n°2 : Aider davantage des familles vulnérables 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 75 -->
 
 ### 2.3. Lutter contre la pauvreté des enfants
 
@@ -1571,7 +1487,6 @@ La pauvreté des enfants est très liée à certaines caractéristiques socio-é
 
 <!-- p. 76 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 76 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Graphique 2 ● Taux et intensité de la pauvreté selon la configuration familiale et l’activité des parents
 
@@ -1633,16 +1548,13 @@ L’indicateur est calculé à partir des données de l’enquête Revenus fisca
 
 <!-- p. 77 -->
 <!-- entete-page: Objectif n°2 : Aider davantage des familles vulnérables 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 77 -->
 
 #### 2.3.2. Impact des prestations sur le taux de la pauvreté monétaire des enfants
 
 Finalité Cet indicateur vise à mesurer l’impact des prestations familiales, des minimas sociaux, de la prime d’activité et des aides au logement sur le taux de pauvreté des enfants au sein des ménages. Résultat Le tableau suivant présente des simulations du taux de pauvreté des enfants de moins de 18 ans en 2020. Il doit s’analyser en variation car les niveaux ne coïncident pas exactement avec les chiffres officiels de l’Insee (cf. précisons méthodologiques). Le seuil de pauvreté considéré, égal à 60 % du niveau de vie médian de la population après redistribution, est identique pour toutes les colonnes du tableau :
 
-###### Tableau 1 ● Impact des prestations sociales sur le taux de pauvreté monétaire des enfants, en fonction de la configuration familiale
-
 <!-- tableau id=p077-t210 pages=77 -->
-Tableau 1 ● Impact des prestations sociales sur le taux de pauvreté monétaire des enfants, en fonction de la configuration familiale
+- **Titre** : Tableau 1 ● Impact des prestations sociales sur le taux de pauvreté monétaire des enfants, en fonction de la configuration familiale
 
 |  | Après IR et TH | Après prestations familiales | Après aides au logement | Après prime d'activité | Après minima sociaux | Après aides exceptionnelles | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1652,13 +1564,11 @@ Tableau 1 ● Impact des prestations sociales sur le taux de pauvreté monétair
 | › Couples avec 3 enfants ou plus | 45% | 30% | 28% | 25% | 24% | 21% |  |
 | › Parent isolé avec 1 enfant | 47% | 42% | 36% | 29% | 26% | 26% |  |
 | › Parent isolé avec 2 enfants ou plus | 68% | 53% | 46% | 42% | 39% | 37% |  |
+
+- **Source** : Insee, enquête Revenus fiscaux et sociaux 2018 (actualisée 2020) ; modèle Ines 2020 provisoire, calculs Drees.
+- **Champ** : enfants âgés de moins de 18 ans appartenant à des ménages ordinaires vivant en France métropolitaine dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans. Concernant les catégories par configuration familiale, seuls les enfants âgés de moins de 21 ans au 31/12/2020 sont pris en compte. Les ménages avec enfants de 21 ans ou plus sont intégrés uniquement dans la rubrique 'Ensemble'. Pour plus de détails sur le niveau de vie, se reporter aux définitions de l’indicateur n°2-1.
+- **Lecture** : après impôt sur le revenu et taxe d’habitation mais avant transferts sociaux, le taux de pauvreté des enfants âgés de moins de 18 ans s’élève dans l’ensemble à 34 %. Il baisse à 26 % après prestations familiales puis à 23 % en intégrant les aides au logement (locataire ou accédant à la propriété). Après prise en compte de l'ensemble des transferts (y compris prime d'activité, minima sociaux et aides exceptionnelles versées en 2020), il se situe finalement à 17 %. On ne mesure pas l’impact des aides sur la réduction de la pauvreté indépendamment les unes des autres mais l’effet supplémentaire de chacune d’elles après prise en compte des précédentes.
 <!-- /tableau -->
-
-Source : Insee, enquête Revenus fiscaux et sociaux 2018 (actualisée 2020) ; modèle Ines 2020 provisoire, calculs Drees.
-
-Champ : enfants âgés de moins de 18 ans appartenant à des ménages ordinaires vivant en France métropolitaine dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans. Concernant les catégories par configuration familiale, seuls les enfants âgés de moins de 21 ans au 31/12/2020 sont pris en compte. Les ménages avec enfants de 21 ans ou plus sont intégrés uniquement dans la rubrique 'Ensemble'. Pour plus de détails sur le niveau de vie, se reporter aux définitions de l’indicateur n°2-1.
-
-Note de lecture : après impôt sur le revenu et taxe d’habitation mais avant transferts sociaux, le taux de pauvreté des enfants âgés de moins de 18 ans s’élève dans l’ensemble à 34 %. Il baisse à 26 % après prestations familiales puis à 23 % en intégrant les aides au logement (locataire ou accédant à la propriété). Après prise en compte de l'ensemble des transferts (y compris prime d'activité, minima sociaux et aides exceptionnelles versées en 2020), il se situe finalement à 17 %. On ne mesure pas l’impact des aides sur la réduction de la pauvreté indépendamment les unes des autres mais l’effet supplémentaire de chacune d’elles après prise en compte des précédentes.
 
 Les prestations familiales ont un rôle protecteur contre la pauvreté monétaire. Toutes configurations familiales confondues, elles abaissent en moyenne le taux de pauvreté des enfants de 34 % (si aucune prestation n’était versée) à 26 %. Leur impact est particulièrement fort au sein des couples ayant au moins trois enfants, pour lesquels le taux de pauvreté passe de 45 % avant prestations familiales à 30 % après ; le taux de pauvreté des enfants diminue également beaucoup au sein des familles monoparentales de deux enfants ou plus : il passe de 68 % à 53 %, proportion qui demeure néanmoins très élevée.
 
@@ -1668,7 +1578,9 @@ Ajoutées aux prestations familiales, les autres prestations (aides au logement,
 
 0% 20% 40% 60% 80% 100% 120% 140% 160% 180% 200% Niveau de vie
 
-<!-- tableau id=p077-t596 pages=77 unite="(en % du SMIC)" -->
+<!-- tableau id=p077-t596 pages=77 -->
+- **Unité** : (en % du SMIC)
+
 |  |  |
 | --- | --- |
 |  | Seuil de pauvreté* |
@@ -1682,7 +1594,6 @@ Source : cas-types, barèmes juillet 2020, calculs CNAF. Note : Seuil de pauvret
 
 <!-- p. 78 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 78 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 Construction de l’indicateur Les données présentées ci-dessus ont été estimées à l’aide du modèle de microsimulation Ines, géré conjointement par la Drees, l’Insee et la Cnaf. Elles résultent de calculs réalisés par la Drees sur une version provisoire du modèle Ines 2020. Les barèmes de la législation 2020 ont été appliqués à une population représentative, à cette date, des ménages ordinaires en France métropolitaine. Le modèle Ines est adossé aux enquêtes Revenus fiscaux et sociaux (ERFS) réalisées par l’Insee, la DGFiP, la Cnaf, la Cnav et la MSA, qui apparient les caractéristiques socio-démographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales et sociales. Il s’agit ici de l’ERFS 2018 actualisée pour l’année 2020. Le millésime 2020 du modèle Ines intègre en particulier les conséquences de la crise sanitaire et du chômage partiel sur les revenus d’activité. Pour l’analyse par configuration familiale, les enfants à charge sont définis au sens de la Cnaf : ils sont âgés de moins de 21 ans (âge limite pour le complément familial et les aides au logement) et ne doivent pas percevoir un salaire supérieur à 55 % du Smic. Les enfants vivant dans des ménages « complexes » (notamment ceux avec enfants de 21 ans ou plus), sont pris en compte dans la rubrique ‘Ensemble’ uniquement. Le niveau des taux de pauvreté qui en découle diffère donc légèrement de celui présenté à l’indicateur n°2-2. Cependant, cet indicateur a un objet différent du précédent puisqu’il cherche à évaluer l’impact de chaque transfert sur le taux de pauvreté. A cet égard, le choix de la distribution des revenus de référence a relativement peu d’impact. Précisions méthodologiques Le seuil de pauvreté monétaire est défini au niveau européen à 60 % du niveau de vie médian de l’ensemble des personnes. Le niveau de vie médian est le niveau de vie après transferts qui partage la population en deux : la moitié des personnes dispose d’un niveau de vie inférieur au niveau de vie médian et l’autre moitié dispose d’un niveau de vie supérieur. Le taux de pauvreté des enfants est la proportion d’enfants de moins de 18 ans dont le niveau de vie est inférieur au seuil de pauvreté. Le taux de pauvreté présenté ici est dit « simulé » car il est calculé à partir de niveaux de vie dont les composantes (en dehors des revenus déclarés à l’administration fiscale) sont simulées : les prélèvements et prestations sont automatiquement attribués aux ménages en cas d’éligibilité et après calcul de leurs droits en fonction des revenus déclarés (en dehors du RSA et de la prime d’activité pour laquelle un comportement de non-recours est simulé, cf. indicateur 2-1). Il faut le distinguer du taux de pauvreté publié annuellement par l’Insee, obtenu à partir de la collecte de toutes les informations administratives nécessaires et sur un champ légèrement différent (puisque ne sont pas intégrés le complément de libre choix du mode de garde de la prestation d’accueil du jeune enfant (Paje), ni les bourses du secondaire, ni la subvention pour le financement d’une place en crèche). En outre, le taux de pauvreté simulé ne tient pas entièrement compte du décalage temporel existant dans la réalité entre la perception des revenus et le versement des prestations correspondantes : dans la réalité, les droits à prestations sont généralement calculés par rapport à l’état des revenus perçus deux ans auparavant, quelle que soit la situation courante (sauf en cas de perte substantielle de revenu) alors que dans le modèle Ines, les prestations sont simulées en considérant qu’il n’y a pas eu de changement de situation sur 2 ans, en dehors d’une évolution éventuelle de revenu conforme à celle observée en moyenne par grande catégorie. Ces raisons expliquent les différences entre taux de pauvreté simulé et observé. Pour rendre compte de la situation initiale des ménages, avant le bénéfice éventuel des transferts monétaires liés à la politique familiale, sont retenus ici le revenu net des cotisations, contributions sociales (CSG, CRDS…), de l’impôt sur le revenu et de la taxe d’habitation. Ce revenu rapporté au nombre d’unités de consommation (UC) du ménage constitue le niveau de vie initial du ménage. Les unités de consommation (UC) sont définies selon l'échelle dite de l’OCDE modifiée. Le type de famille retenu est celui au sens des prestations familiales. Un couple est formé de deux conjoints, mariés ou non, et cohabitant. Les enfants sont les enfants à charge de moins de 21 ans. Les ménages ne correspondant pas à cette typologie (notamment ceux avec enfants de 21 ans ou plus), dits « complexes », ne sont pas traités ici. Le champ de la politique familiale comprend ici l’ensemble des prestations familiales, des minimas sociaux, de la prime d’activité et des aides personnelles au logement, mais ne tient pas compte de l’impôt sur le revenu. Par définition, les prestations familiales sont destinées aux seules familles et visent à compenser en partie les charges liées à l’entretien et à l’éducation des enfants. Les prestations familiales comprennent des prestations attribuées sans condition de ressources (AF, ASF, AEEH, PreParE, complément de libre choix du mode de garde) et des prestations versées sous conditions de ressources (CF, allocation de base et prime à la naissance ou à l’adoption de la Paje, ARS, bourses de l’enseignement du second degré). Les minima sociaux (RSA, AAH et ses compléments), la prime d’activité et les aides au logement à destination des locataires ou des accédants à la propriété ne sont pas uniquement destinés aux ménages avec enfants mais comportent, dans leurs barèmes, une dimension fortement familialisée. Il est donc utile d’étudier l’impact de ces transferts sur le niveau de vie des ménages, même si la composante liée aux seules charges de famille ne peut être isolée ici. Les aides exceptionnelles versées en 2020 afin d’atténuer la baisse du revenu des ménages modestes sont également prises en compte dans cette analyse. Il s’agit des compléments de 150 € versés en juin et en novembre 2020 aux foyers bénéficiaires du RSA ou de l’ASS, des aides de 100 € par enfant versées en mai et en novembre aux foyers bénéficiaires du RSA, de l’ASS ou des aides au logement, des montants de 200 € et 150 € versés respectivement en juin et en novembre 2020 aux jeunes de moins de 25 ans non-étudiants et bénéficiaires des aides au logement, ainsi que du supplément d’ARS de 100 € par enfant.
 
@@ -1690,7 +1601,6 @@ Construction de l’indicateur Les données présentées ci-dessus ont été est
 
 <!-- p. 79 -->
 <!-- entete-page: Objectif n°2 : Aider davantage des familles vulnérables 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 79 -->
 
 ### 2.4. Améliorer le recouvrement des pensions alimentaires
 
@@ -1752,15 +1662,14 @@ Champ : France entière (hors Mayotte) et COM de Saint-Martin et Saint-Barthéle
 | Recouvrement amiable | 15 309 | 18 348 | 38% | 36% | 161 | 166 |
 | Saisie sur rémunérations | 294 | 191 | 1% | 1% | 96 | 86 |
 | Total | 40 384 | 51 168 | 100% | 100% | 247 | 255 |
-<!-- /tableau -->
 
-Champ : France entière (hors Mayotte) et COM de Saint-Martin et Saint-Barthélemy. Régime général, procédures actives Source : CNAF-DSER (NSF et calculs complémentaires)
+- **Champ** : France entière (hors Mayotte) et COM de Saint-Martin et Saint-Barthélemy. Régime général, procédures actives Source : CNAF-DSER (NSF et calculs complémentaires)
+<!-- /tableau -->
 
 [^1]: 1 Source : Auvigne F. et al. (2016). « Création d’une agence de recouvrement des pensions alimentaires », rapport public IGAS, IGF, IGSJ
 
 <!-- p. 80 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 80 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 Précisions sur le dispositif Dans l’objectif d’aider les familles monoparentales dont la situation est fragilisée par un impayé de pension alimentaire, les caisses d’allocations familiales et les caisses de mutualité sociale agricole ont été investies d’une mission de recouvrement des pensions alimentaires impayées par la loi n°84-1171 du 22 décembre 1984 relative à l’intervention des organismes débiteurs des prestations familiales pour le recouvrement des créances alimentaires impayées. En effet, les pensions alimentaires qui représentent en moyenne 14 % des ressources des familles monoparentales, constituent une part essentielle de leur budget dont il convient de garantir le versement. Les organismes débiteurs de prestations familiales disposent de plusieurs leviers possibles pour recouvrer les pensions en lieu et place du créancier : soit à l’amiable, soit par le biais de procédures de contrainte encadrées par le code de procédure civile d’exécution. Ces moyens ont été renforcés dans le cadre de la garantie contre les impayés de pensions alimentaires (GIPA) expérimentée en octobre 2014 et généralisée en 2016. La procédure de paiement direct, permettant de récupérer les montants dus directement auprès du tiers détenteur de fonds (employeur, Pôle Emploi…) a été réformée pour permettre une extension de la période d’impayés couverte qui est passée de 6 mois à 2 ans. Le recouvrement a été également étendu jusqu’aux 20 ans de l’enfant. En cas d’impayé de pension alimentaire fixée par un titre exécutoire, une avance de pension alimentaire peut être versée lorsque le parent créancier assume seul la charge de l’enfant : c’est l’allocation de soutien familial recouvrable (ASFR) qui sera récupérée auprès du parent débiteur dès lors qu’il est solvable. Lorsque le créancier est remarié ou vit maritalement – et qu’il n’est donc pas éligible à l’ASFR – les organismes débiteurs des prestations familiales sont également chargés de lui offrir une aide au recouvrement des pensions dues (Arpa). Dans tous les cas, dès lors que le parent débiteur est non solvable (non retrouvé, faibles ressources, montant de pension non fixé…), aucune procédure de recouvrement ne peut être engagée : la famille monoparentale bénéfice alors de l’ASF non recouvrable (ASFNR). La mission de recouvrement généralisé a été confiée à la caisse nationale des allocations familiales (Cnaf). Au sein de celle-ci, l’agence de recouvrement des impayés de pensions alimentaires (Aripa) créée en janvier 2017, a pour objectif de simplifier les démarches de recouvrement des impayés de pension alimentaire. Parallèlement à cette activité de recouvrement des pensions alimentaires, le montant de l’ASF a été revalorisé de 25 % sur la période 2014-2018 dans le cadre du plan de lutte contre la pauvreté. L’article 72 de la LFSS pour 2020 a confié à l’Aripa une mission d’intermédiation financière des pensions alimentaires. Le parent débiteur verse la pension à l'agence qui se charge de la reverser sans délai au parent créancier, afin de sécuriser le versement de la pension. En cas de carence du débiteur, c'est l'agence qui engagera une procédure de recouvrement auprès du parent débiteur et versera automatiquement au parent isolé l’allocation de soutien familial. Cette réforme est entrée en vigueur en deux phases : à compter du 1er octobre 2020 en cas d’impayés et à compter du 1er janvier 2021 pour les autres cas. Elle devrait contribuer à améliorer sensiblement le taux de recouvrement des impayés de pension alimentaire, à la fois en cas d'intermédiation et hors cas d'intermédiation. Des données chiffrées seront produites l’an prochain sur ce volet. En 2020, pour les procédures actives (voir précisions méthodologiques), le taux de recouvrement mensuel moyen est de 69,1 %, toujours en progression (+1,4 point par rapport à 2019). Il se situe au-delà de l’objectif fixé dans la Convention d’Objectif et de Gestion (COG) signée entre l’État et la Cnaf (64 %). C’est toujours pour le paiement direct que le taux de recouvrement (70,2 %) est le plus élevé. En effet cette procédure consiste à récupérer chaque mois directement les sommes dues à la source. Suivant la situation du débiteur, c'est l'employeur ou Pôle Emploi qui déduit les sommes directement du salaire ou de l'indemnité chômage. Néanmoins, l’instabilité des situations professionnelles de certains débiteurs ne permet pas d'atteindre des taux plus élevés : en effet, des changements fréquents d’employeurs ou de statut d’emploi rendent complexe la mise en place de cette modalité de recouvrement. Suivent les procédures en recouvrement amiable avec un taux de recouvrement de 65,5% qui s’améliore chaque année et enfin, les saisies sur rémunération (64,7 %). L’augmentation du taux de recouvrement entre 2019 et 2020 se retrouve dans les trois types de procédures. Des actions de formation des managers des Caf pivot qui constituent l’Aripa ainsi que des bonnes pratiques ont été mises en place pour améliorer le recouvrement. Précisions méthodologiques : Une procédure active est une procédure avec un échéancier en cours, donnant effectivement lieu à recouvrement au cours du mois. La procédure de recouvrement concerne la récupération de la pension due pour le mois courant; des impayés de pensions ; et de l’ASF recouvrable versé par la Caf. Les recouvrements par huissier ou avocat ne sont pas traités dans cette fiche car les données de sont pas connues de la branche famille. Un même foyer allocataire pouvant être concerné par plusieurs procédures simultanément (notamment si plusieurs conjoints), l’indicateur dénombre ici des procédures actives et non des foyers concernés par au moins une procédure active.
 
@@ -1768,7 +1677,6 @@ Précisions sur le dispositif Dans l’objectif d’aider les familles monoparen
 
 <!-- p. 81 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 81 -->
 
 Obj ectif n°3 :  Favoriser l a conciliati on entr e vi e familial e et vi e professi onnelle 2.5. Augmenter le taux d’occupation des établissements d’accueil du jeune enfant
 
@@ -1780,7 +1688,6 @@ Source : Cnaf (MTEAJE et EQUEAJE) Champ : France entière hors Mayotte - places 
 
 <!-- p. 82 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 82 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 Construction de l’indicateur Le taux d’occupation correspond au nombre d’actes (heures par enfant) payés annuellement par les familles, rapporté à la somme du nombre d'actes théoriques : Taux d’occupation EAJE =
 
@@ -1794,7 +1701,6 @@ La moyenne des taux d’occupation est pondérée par le nombre de places en EAJ
 
 <!-- p. 83 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 83 -->
 
 ### 2.6. Développer l’offre en accueil collectif
 
@@ -1802,10 +1708,8 @@ La moyenne des taux d’occupation est pondérée par le nombre de places en EAJ
 
 Finalité Le développement de l’offre d’accueil des jeunes enfants constitue un axe central des politiques publiques en direction des familles. Ainsi, les conventions d’objectifs et de gestion (COG) signées entre l’État et la Cnaf définissent les objectifs à atteindre en termes de création de places par la branche Famille. La COG 2017-2022 comporte un objectif de créations d’au moins 30 000 places d’accueil collectif dont une part significative dans les quartiers prioritaires de la politique de la ville. Cet indicateur vise à mesurer l’atteinte de l’objectif global de créations de places en EAJE. La fiche 2.6.3 est centrée sur les créations de places dans les quartiers prioritaires. Résultats La COG fixe un objectif de création de 30 000 places nettes d’ici à 2022. En 2019, la branche famille a contribué au financement de 20 660 nouvelles places dont 15 030 en micro-crèche PAJE et 5 630 en EAJE PSU, soit 69 % de l’objectif prévu. En raison de la crise sanitaire, il n’est pas possible de produire d’indicateur de capacité d’accueil provisoire pour 2020 en dehors des places en établissements d’accueil du jeune enfant relevant de la prestation de service unique. Entre 2018 et 2019, le nombre de places en EAJE financés par la PSU a augmenté de 2 950 sur le champ France entière. Ce solde est le reflet de plusieurs tendances. D’un côté, 17 050 places ont été créés dans des nouvelles structures. De l’autre côté, 14 400 places ont été détruites dans des établissements qui ont fermé. Ces mouvements sont donc à l’origine de 2 650 places nettes. Enfin, sur les 11 890 EAJE existants en 2018 et en 2019, les agréments ont évolué tantôt dans le sens d’un accroissement (+ 3 150 places) tantôt dans le sens d’une baisse (- 2 840 places). Cette variation des tailles d’agrément explique finalement 310 places supplémentaires.
 
-###### Tableau 1 ● Créations nettes de places en EAJE
-
 <!-- tableau id=p083-t350 pages=83 -->
-Tableau 1 ● Créations nettes de places en EAJE
+- **Titre** : Tableau 1 ● Créations nettes de places en EAJE
 
 | Décomposition de la création de places en EAJE | 2017 | 2018 | 2019 | 2020(p) | 2021 | 2022 | Objectif 2017-2020 en nombre de places |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1829,7 +1733,6 @@ Une création ou une destruction de dossier d’EAJE ne reflète pas nécessaire
 
 <!-- p. 84 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 84 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 Construction de l’indicateur nombre de places en EAJE hors PSU : Le nombre de places en micro-crèches financées par la Paje (hors PSU) est estimé à partir du volume d’heures annuelles facturées aux parents utilisant ce mode d’accueil. Ce volume est converti en offre en supposant qu’une place correspond à 1 458 heures facturées.
 
@@ -1837,27 +1740,23 @@ Construction de l’indicateur nombre de places en EAJE hors PSU : Le nombre de 
 
 <!-- p. 85 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 85 -->
 
 #### 2.6.2. Enfants en situation de pauvreté fréquentant les établissements d’accueil du jeune enfant
 
 Finalité La politique d’accueil du jeune enfant poursuit un objectif volontariste d’accès réel de tous les jeunes enfants aux modes d’accueil et de mixité sociale. L’accueil des enfants en situation de pauvreté dans les établissements d’accueil du jeune enfant (EAJE) constitue donc l’une des priorités de la branche Famille, Il s’agit également de l’une des orientations de la stratégie nationale de prévention et de lutte contre la pauvreté lancée en septembre 2018, qui s’est donné comme objectif l’accueil de 10 à 20 % d’enfants issus de familles pauvres en EAJE. Cette volonté répond également à un objectif d’investissement social : les modes d’accueil formels, parce qu’ils contribuent au développement de l’enfant, en lui offrant notamment l’opportunité d’acquérir des compétences cognitives et linguistiques nouvelles, constituent un levier efficace de réduction des inégalités liées à l’origine sociale. Complétant les dispositifs déjà mis en œuvre pour favoriser l’accès des enfants en situation de pauvreté aux crèches (en 1er lieu le barème national de participations familiales qui rend le coût pour les familles proportionnel à leurs revenus dans les structures bénéficiant de la prestation de service unique (qui représentent neuf places d’accueil collectif sur dix) et qui s’accompagne d’une compensation de la moindre recette induite pour les gestionnaires par la moindre participation financière des familles modestes), la convention d’objectifs et de gestion (COG) 2018-2022 entre l’État et la Cnaf a prévu la création d’une incitation financière supplémentaire pour les EAJE : le bonus « mixité sociale ». L’estimation du nombre d’enfants issus de familles en situation de pauvreté dans les EAJE est réalisée à partir du système d’information statistique croisant les données Filoué (données issues des EAJE financés par la prestation de service unique) et Allstat (données sur les allocataires des caisses d’Allocations familiales) Depuis 2019, la remontée d’informations est généralisée à l’ensemble de la France (année d’observation 2018). Ainsi, la branche Famille est en mesure de produire une situation nationale de référence sur le nombre d’enfants accueillis dans les EAJE financés par la prestation de service unique (PSU) et la part des enfants pauvres parmi eux. Les résultats présentés ci-dessous portent sur l’année 2019. Résultats La part des enfants issus de familles en situation de pauvreté accueillis en EAJE est présentée dans le tableau suivant. Elle est de 20,6 % en 2019.
 
-###### Tableau 1 ● Taux d’enfants en situation de pauvreté en EAJE en France
-
 <!-- tableau id=p085-t424 pages=85 -->
-Tableau 1 ● Taux d’enfants en situation de pauvreté en EAJE en France
+- **Titre** : Tableau 1 ● Taux d’enfants en situation de pauvreté en EAJE en France
 
 | Taux d’enfants en situation de pauvreté en EAJE | 2015 | 2016 | 2017 | 2018 | 2019 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | En France |  |  | ND | 19,90% | 20,60% | 10 % d’enfants en situation de pauvreté en EAJE |
-<!-- /tableau -->
 
-Sources : Cnaf, Filoue 2018 - 2019 – FAR6 décembre 2018 - 2019 – FR2 févier 2020 - 2021 Champ : enfants âgés de moins de 6 ans en EAJE pondérés En 2019, 53,7 % des enfants fréquentant un EAJE vivent dans une famille en couple dont les deux parents exercent une activité professionnelle. Les enfants vivant dans des familles monoparentales dont le parent exerce une activité professionnelle représentent 8,5 % des enfants fréquentant un EAJE. La moitié des enfants qui fréquentent les EAJE vivent dans des familles avec des revenus par unité de consommation inférieurs à 1 741 €. Ces revenus sont en moyenne de 780 € pour le premier quintile de niveau de vie, de 1 271 € pour le 2ème quintile. Par ailleurs, 22,9 % des enfants fréquentant un EAJE vivent dans des familles allocataires du RSA.
+- **Source** : Cnaf, Filoue 2018 - 2019 – FAR6 décembre 2018 - 2019 – FR2 févier 2020 - 2021 Champ : enfants âgés de moins de 6 ans en EAJE pondérés En 2019, 53,7 % des enfants fréquentant un EAJE vivent dans une famille en couple dont les deux parents exercent une activité professionnelle. Les enfants vivant dans des familles monoparentales dont le parent exerce une activité professionnelle représentent 8,5 % des enfants fréquentant un EAJE. La moitié des enfants qui fréquentent les EAJE vivent dans des familles avec des revenus par unité de consommation inférieurs à 1 741 €. Ces revenus sont en moyenne de 780 € pour le premier quintile de niveau de vie, de 1 271 € pour le 2ème quintile. Par ailleurs, 22,9 % des enfants fréquentant un EAJE vivent dans des familles allocataires du RSA.
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 86 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Graphique 1 ● Caractéristiques des familles des enfants fréquentant un EAJE en 2019 en France
 
@@ -1873,7 +1772,6 @@ Le revenu par unité de consommation (Ruc) prend en compte les prestations perç
 
 <!-- p. 87 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 87 -->
 
 ### 2.7. Réduire les inégalités territoriales en matière d’accueil du jeune enfant
 
@@ -1935,7 +1833,6 @@ Sources : Cnaf (SIAS-MTEAJE, FILEAS, EQUEAJE et ALLSTAT – FR6), Drees (enquêt
 
 <!-- p. 89 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 89 -->
 
 Sur la base de cette référence, l’indicateur de dispersion qui en découle est égal à 2,0 en 2019, ce qui atteste d’une diminution de l’écart entre ces deux groupes depuis 2013. Pour le territoire métropolitain, cette dispersion est moindre (1,8).
 
@@ -2016,7 +1913,6 @@ Construction de l’indicateur Pour calculer la capacité d’accueil, la plupar
 
 <!-- p. 91 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 91 -->
 
 #### 2.7.2. Ecart par département de la capacité d’accueil des Etablissements d’accueil du jeune enfant
 
@@ -2028,7 +1924,6 @@ Sources : Cnaf (SIAS-MTEAJE, FILEAS, EQUEAJE et ALLSTAT – FR6), Drees (enquêt
 
 <!-- p. 92 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 92 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Graphique 2 ● Classement en ordre croissant des capacités d’accueil par les EAJE en 2019
 
@@ -2040,7 +1935,6 @@ Sources : Cnaf (EQUEAJE, FILEAS et ALLSTAT – FR6), Drees (enquêtes PMI), CCMS
 
 <!-- p. 93 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 93 -->
 
 ###### Graphique 3 ● Capacité d’accueil théorique des EAJE par zones d’emploi
 
@@ -2050,7 +1944,6 @@ Sources : Cnaf (SIAS-MTEAJE, FILEAS et ALLSTAT – FR6), Drees (enquêtes PMI), 
 
 <!-- p. 94 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 94 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 #### 2.7.3. Nombre de places d’accueil collectif disponibles dans les zones prioritaires (QPV)
 
@@ -2068,7 +1961,7 @@ En 2019, 12 487 EAJE financés par la prestation de service unique (PSU) sont en
 | › … avec voie partielle en QP | 84 | 85 | 3 150 | 3 190 |  |
 | EAJE avec voie hors QP | 10 535 | 10 612 | 342 020 | 344 830 |  |
 
-Sources:CNAF-MTEAJE2018etEQUEAJE2019 méthodologieDSERderedressementdesadressesetdelocalisationdesstructures
+- **Source** : CNAF-MTEAJE2018etEQUEAJE2019 méthodologieDSERderedressementdesadressesetdelocalisationdesstructures
 <!-- /tableau -->
 
 Précisions méthodologiques La localisation des places offertes en EAJE est effectuée sur la base des adresses des EAJE renseignées dans le système d’information des Caf qui gèrent la PSU. Pour déterminer la localisation d’un EAJE en QPV, son adresse est soumise à l’outil de traitement des adresses de l’Agence nationale de la cohésion des territoires (ANCT). Lorsque ce dernier reconnaît une adresse i- commune, ii- voie, iii- localisation dans la voie, il retourne l’information :
@@ -2085,7 +1978,6 @@ Précisions méthodologiques La localisation des places offertes en EAJE est eff
 
 <!-- p. 95 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 95 -->
 
 ### 2.8. Limiter le taux d’effort et le reste à charge des familles ayant un mode d’accueil formel
 
@@ -2099,7 +1991,6 @@ Source : Calculs Cnaf – DSS Note de lecture : En 2021, pour un couple biactif 
 
 <!-- p. 96 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 96 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### L’accueil en EAJE est deux fois moins onéreux que l’accueil individuel ou la micro-crèche PAJE pour les familles modestes.
 
@@ -2111,7 +2002,6 @@ Le taux d’effort est contenu à un niveau proche ou inférieur à 16 % des res
 
 <!-- p. 97 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 97 -->
 
 ###### Graphique 2 ● Taux d'effort relatif à la garde d'un enfant selon le mode d’accueil et le niveau de revenu
 
@@ -2131,7 +2021,6 @@ Source : Calculs Cnaf – DSS Note de lecture : En 2021, pour un couple biactif 
 
 <!-- p. 98 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 98 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 La garde à domicile partagée consiste à employer une personne qui garde deux enfants de familles différentes, le coût pour une famille correspond alors à un emploi à mi-temps. L’indicateur retrace, pour chaque mode d’accueil, l’évolution des coûts de l’accueil agrégés, pris en charge par les différents financeurs publics : les CAF, l’Etat et les collectivités locales. Les participations financières estimées résultent ensuite de la prise en compte des montants du CMG de la PAJE pour l’ensemble de l’année en cours ainsi que des plafonds en vigueur au 1er janvier. Concernant les dispositifs fiscaux, les familles sont éligibles au crédit d’impôt relatif à l’emploi d’une garde d’enfant à domicile et à la garde hors du domicile (assistant maternel et EAJE). Ainsi, le reste à charge correspondant à un accueil réalisé l’année N inclut par anticipation l’avantage fiscal que le ménage obtient l’année N+1. Depuis le PQE (ancien nom du REPSS) annexé au PLFSS 2017, le calcul de la prise en charge publique du coût de la garde à domicile intègre la déduction forfaitaire de cotisations sociales entrée en vigueur en 2013. Cette déduction a été portée à 2 € par heure travaillée à compter du 1er décembre 2015 et porte sur la part des cotisations de Sécurité sociale non prise en charge par la branche famille (cf. tableau infra).
 
@@ -2155,7 +2044,6 @@ La tarification des EAJE correspond au barème national des participations famil
 
 <!-- p. 99 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 99 -->
 
 ### 2.9. Contribuer à la hausse de l’emploi des femmes
 
@@ -2169,7 +2057,6 @@ Source : Eurostat. Champ : France métropolitaine jusqu’en 2014 puis France en
 
 <!-- p. 100 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 100 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 Avec un taux d’emploi des femmes de 68 % en 2020, la France à un niveau supérieur à la moyenne européenne (66,7 % pour l’UE), le taux d’emploi des hommes est inférieur de 3 points à celui de l’UE (respectivement 75 % et 78 % - cf. graphique 2). Le taux d’emploi des femmes varie fortement au sein de l’UE : une femme sur deux est en emploi en Grèce tandis que plus de 4 femmes sur 5 le sont en Islande. Le taux d’emploi des femmes est plus élevé dans les pays nordiques (notamment Islande, Norvège et Suède) avec un taux avoisinant les 80 % et plus faible dans les pays du Sud de l’Europe et de la Méditerranée, avec moins de 65 % des femmes en emploi, à l’exception de Chypre (69,1%) et du Portugal (71,9%). Il est aussi relativement faible dans les pays de l’Est de l’Europe, nouvellement intégrés à l’Union Européenne, hormis certains pays comme les pays baltes qui affichent un taux d’emploi féminin supérieur à 75 %.
 
@@ -2185,7 +2072,6 @@ Les données proviennent d’Eurostat. L’enquête communautaire sur les forces
 
 <!-- p. 101 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 101 -->
 
 #### 2.9.2. Taux d’emploi des femmes et des hommes selon le nombre et l’âge des enfants
 
@@ -2211,7 +2097,6 @@ Finalité Ce sous-indicateur mesure les effets du nombre et de l’âge des enfa
 
 <!-- p. 102 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 102 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 Une partie des personnes en emploi à temps partiel subissent cette situation : elles souhaitent travailler davantage et sont disponibles pour le faire. En 2020, 12 % des femmes en emploi sont touchées par le sous-emploi contre 9 % des hommes en emploi. Construction de l’indicateur
 
@@ -2223,7 +2108,6 @@ Le champ recouvre les personnes de référence des ménages ou leur conjoint âg
 
 <!-- p. 103 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 103 -->
 
 #### 2.9.3. Taux d’activité des femmes et des hommes selon le nombre et l’âge des enfants
 
@@ -2249,7 +2133,6 @@ Finalité Ce dernier sous-indicateur a pour objectif d’analyser les effets du 
 
 <!-- p. 104 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 104 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ###### Construction de l’indicateur
 
@@ -2261,7 +2144,6 @@ Le champ recouvre les personnes de référence des ménages âgés de 20 à 64 a
 
 <!-- p. 105 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 105 -->
 
 ### 2.10. Contribuer à la réduction des écarts salariaux entre les femmes et les hommes
 
@@ -2277,7 +2159,6 @@ Le revenu salarial intègre deux dimensions qu’il convient de séparer pour co
 
 <!-- p. 106 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 106 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 En particulier, les femmes sont surreprésentées dans les emplois à temps très partiels (inférieurs ou égaux à un travail à mi-temps), près de 60 % de ces derniers sont occupés par des femmes. L’inégale répartition des responsabilités familiales et du travail domestique au sein des familles est susceptible d’expliquer ces écarts de temps de travail moyen et contribuerait donc indirectement aux différences de rémunération. La différence moyenne de volume de travail apparaît en régression sur les 15 dernières années, passant de 11,3 % en 2000 à 7,7 % en 2017 mais est néanmoins en hausse sur la dernière année (+0,6 point) et retourne à son niveau de 2014.
 
@@ -2291,7 +2172,6 @@ Au travers d’une étude récente, l’Insee a tenté de décomposer l’écart
 
 <!-- p. 107 -->
 <!-- entete-page: Objectif n°3 : Favoriser la conciliation entre vie familiale et vie professionnelle 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 107 -->
 
 Construction de l’indicateur L’indicateur donne la valeur moyenne du revenu salarial, c'est-à-dire de la somme des salaires mensuels perçus au cours d’une année, pour chaque sexe. Le revenu salarial correspond à la somme de tous les salaires perçus par un individu au cours d’une année donnée, nets de toutes cotisations sociales, y compris contribution sociale généralisée (CSG) et contribution au remboursement de la dette sociale (CRDS). Cet indicateur permet de comparer, année après année, l’ampleur moyenne « globale » des écarts de salaires entre femmes et hommes mais ne permet pas de distinguer ce qui relève d’un écart durable, correspondant au profil des carrières, de ce qui relève d’un écart plus conjoncturel, lié à l’instabilité temporaire des revenus d’activités (épisodes de chômage ou d’inactivité, changement d’emploi ou de durée de travail…). Précisions méthodologiques L’indicateur est construit à partir du Panel tous salariés de l’Insee. Ce fichier longitudinal est extrait des déclarations annuelles des données sociales (DADS) et des fichiers de paie des agents de l’État. Il suit les périodes d’emploi, les salaires et les caractéristiques des employeurs d’un échantillon au 1/24 de la population salariée entre 1976 et 2001 et au 1/12 depuis 2002. Le champ couvert correspond à l’ensemble des salariés de France métropolitaine. Les éléments d’explication relatifs à la décomposition des écarts moyens de revenu salarial entre hommes et femmes cités proviennent, eux, l’édition 2020 de l’Insee Références Emploi, chômage, revenus du travail.
 
@@ -2299,16 +2179,13 @@ Construction de l’indicateur L’indicateur donne la valeur moyenne du revenu 
 
 <!-- p. 108 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 108 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 Obj ectif n°4 :  Gar antir la pérenni té financièr e de la branche famille à moyen et long ter me 2.11. Veiller à l’équilibre financier de la branche famille à moyen/long terme
 
 Finalité L’indicateur de taux d’adéquation des dépenses et des recettes retenu est similaire à celui présenté pour chacune des branches de la protection sociale examinées dans les différents rapports d’évaluation des politiques de sécurité sociale. Il vise à apprécier l’équilibre financier de la branche famille. Résultats En 2021, la Cnaf devrait retrouver un solde positif de 1,1 Md€ soit 2% des recettes. Le solde continuerait de progresser pour atteindre 5,4 Md€ en 2025, soit 9 % des recettes de la branche.
 
-###### Tableau 1 ● Taux d’adéquation des dépenses avec les recettes de la CNAF
-
 <!-- tableau id=p108-t226 pages=108 -->
-Tableau 1 ● Taux d’adéquation des dépenses avec les recettes de la CNAF
+- **Titre** : Tableau 1 ● Taux d’adéquation des dépenses avec les recettes de la CNAF
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (p) | 2022 (p) | 2023 (p) | 2024 (p) | 2025 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2317,13 +2194,12 @@ Tableau 1 ● Taux d’adéquation des dépenses avec les recettes de la CNAF
 | Solde (Md€) | -1,5 | -1,0 | -0,2 | 0,5 | 1,5 | -1,8 | 1,2 | 1,7 | 3,6 | 4,5 | 5,4 |  |
 | Solde / recettes | -3% | -2% | 0% | 1% | 3% | -4% | 2% | 3% | 7% | 8% | 9% | 0% |
 | Recettes / dépenses | 97,2% | 98,0% | 99,6% | 100,9% | 103,1% | 96,4% | 102,4% | 103,4% | 107,1% | 108,8% | 110,3% | 100% |
-<!-- /tableau -->
 
-Source : PLFSS pour 2022. A partir de 2009, la branche famille a subi comme les autres branches de la sécurité sociale les conséquences de la crise économique et financière, qui s’est traduite par une diminution des recettes. Après 2013, les mesures mises en œuvre et l’amélioration de la conjoncture ont permis d’inverser progressivement la tendance. Ainsi, le solde de la Cnaf en 2014 affiche une amélioration sensible, le déficit diminuant de 0,5 Md€. De 2015 à 2017, la structure des charges et produits de la branche a été très fortement modifiée par les mesures d’allégements de charges du pacte de responsabilité et de solidarité. Cependant, la situation financière de la branche n’a cessé de s’améliorer, notamment via différentes réformes de la politique familiale (aménagement de la PAJE, modulation des allocations familiales). En 2018, le solde de la CNAF est devenu excédentaire, pour la première fois depuis 10 ans. Si les produits ont ralenti sensiblement (+1,3 %, après +2,4 %) en raison des baisses de cotisations décidées pour les non-salariés en compensation de la hausse de la CSG, les charges sont demeurées stables, à l’instar des prestations sociales. En 2019, les prestations d’entretien (AF, ASF, … ) ont nettement ralenti du fait d’une revalorisation annuelle limitée à +0,3 % mais aussi de la fin de la montée en charge des revalorisations exceptionnelles prévues dans le plan de lutte contre la pauvreté de 2013. De plus, les dépenses de prestations d’accueil du jeune enfant (PAJE) ont continué de décroître, mais à un rythme moindre. En 2020, la branche famille a replongé dans le déficit en raison de la contraction de ses recettes (-6,3 %) bien que ses dépenses aient progressé très modérément (+0,2 %). Le solde de la Cnaf s’est ainsi établi à ­1,8 Md€. La faible évolution des dépenses masque des évolutions très contrastées selon le type de prestations : les prestations d’entretien ont été dynamiques sous l’effet de la revalorisation exceptionnelle de l’allocation de rentrée scolaire pour un coût de 0,5 Md€. A l’inverse, les dépenses de la PAJE ont nettement diminué (-6,7 %), principalement tirées à la baisse par les dépenses versées au titre du complément d’aide à la garde en raison du confinement du printemps 2020 qui a conduit de nombreux parents à garder leur(s) enfant(s) à domicile sans recourir à un mode de garde payant. Les produits ont connu une nette baisse (-6,3 %). Les cotisations sociales et la CSG activité se sont effondrées en raison du recul de la masse salariale du secteur privé et de l’effondrement des recettes assises sur les revenus des travailleurs non-salariés. Les recettes fiscales ont, elles aussi, fortement diminué (-9,0%), reflétant la réduction de fraction de taxe sur les salaires affectée à la Cnaf (-7,4 points, LFSS pour 2020) au bénéfice de la CNAV en compensation de la perte de recettes liée aux nouvelles exonérations sur les heures supplémentaires prévues par la LFSS pour 2019. Enfin, le recouvrement des cotisations et contributions s’est nettement dégradé, conduisant à l’inscription d’une importante dotation aux provisions pour dépréciation des créances dans les charges liées au non recouvrement (-0,9 Md€). En 2021, le solde de la Cnaf rebondirait de 3,0 Md€ et redeviendrait excédentaire de 1,2 Md€. Il convient de souligner que l’année 2021 est marquée par le transfert du financement de l’AEEH à la nouvelle branche autonomie de la sécurité sociale dont l’impact financier est contrebalancé via la réduction de 9,1 points de la fraction de taxe sur les salaires affectée à la Cnaf. En neutralisant cet effet de périmètre, les dépenses de la CNAF progresseraient de 1,1 % (-1,2 % en tenant compte du transfert de l’AEEH) et ses recettes augmenteraient de 7,6 % (contre 5,0 % y compris ce transfert). Les prestations d’entretien se replieraient (-2,6 %) en contrecoup de la revalorisation exceptionnelle de l’allocation de rentrée scolaire qui a majoré les dépenses de 0,5 Md€ en 2020 tandis que les prestations d’accueil du jeune enfant rebondiraient (+4,5 %) avec, d’une part, un quasi-retour à la normale du recours à des modes de garde payants et, d’autre part, la réforme de la prime de naissance (LFSS pour 2021), qui a avancé son versement au
+- **Source** : PLFSS pour 2022. A partir de 2009, la branche famille a subi comme les autres branches de la sécurité sociale les conséquences de la crise économique et financière, qui s’est traduite par une diminution des recettes. Après 2013, les mesures mises en œuvre et l’amélioration de la conjoncture ont permis d’inverser progressivement la tendance. Ainsi, le solde de la Cnaf en 2014 affiche une amélioration sensible, le déficit diminuant de 0,5 Md€. De 2015 à 2017, la structure des charges et produits de la branche a été très fortement modifiée par les mesures d’allégements de charges du pacte de responsabilité et de solidarité. Cependant, la situation financière de la branche n’a cessé de s’améliorer, notamment via différentes réformes de la politique familiale (aménagement de la PAJE, modulation des allocations familiales). En 2018, le solde de la CNAF est devenu excédentaire, pour la première fois depuis 10 ans. Si les produits ont ralenti sensiblement (+1,3 %, après +2,4 %) en raison des baisses de cotisations décidées pour les non-salariés en compensation de la hausse de la CSG, les charges sont demeurées stables, à l’instar des prestations sociales. En 2019, les prestations d’entretien (AF, ASF, … ) ont nettement ralenti du fait d’une revalorisation annuelle limitée à +0,3 % mais aussi de la fin de la montée en charge des revalorisations exceptionnelles prévues dans le plan de lutte contre la pauvreté de 2013. De plus, les dépenses de prestations d’accueil du jeune enfant (PAJE) ont continué de décroître, mais à un rythme moindre. En 2020, la branche famille a replongé dans le déficit en raison de la contraction de ses recettes (-6,3 %) bien que ses dépenses aient progressé très modérément (+0,2 %). Le solde de la Cnaf s’est ainsi établi à ­1,8 Md€. La faible évolution des dépenses masque des évolutions très contrastées selon le type de prestations : les prestations d’entretien ont été dynamiques sous l’effet de la revalorisation exceptionnelle de l’allocation de rentrée scolaire pour un coût de 0,5 Md€. A l’inverse, les dépenses de la PAJE ont nettement diminué (-6,7 %), principalement tirées à la baisse par les dépenses versées au titre du complément d’aide à la garde en raison du confinement du printemps 2020 qui a conduit de nombreux parents à garder leur(s) enfant(s) à domicile sans recourir à un mode de garde payant. Les produits ont connu une nette baisse (-6,3 %). Les cotisations sociales et la CSG activité se sont effondrées en raison du recul de la masse salariale du secteur privé et de l’effondrement des recettes assises sur les revenus des travailleurs non-salariés. Les recettes fiscales ont, elles aussi, fortement diminué (-9,0%), reflétant la réduction de fraction de taxe sur les salaires affectée à la Cnaf (-7,4 points, LFSS pour 2020) au bénéfice de la CNAV en compensation de la perte de recettes liée aux nouvelles exonérations sur les heures supplémentaires prévues par la LFSS pour 2019. Enfin, le recouvrement des cotisations et contributions s’est nettement dégradé, conduisant à l’inscription d’une importante dotation aux provisions pour dépréciation des créances dans les charges liées au non recouvrement (-0,9 Md€). En 2021, le solde de la Cnaf rebondirait de 3,0 Md€ et redeviendrait excédentaire de 1,2 Md€. Il convient de souligner que l’année 2021 est marquée par le transfert du financement de l’AEEH à la nouvelle branche autonomie de la sécurité sociale dont l’impact financier est contrebalancé via la réduction de 9,1 points de la fraction de taxe sur les salaires affectée à la Cnaf. En neutralisant cet effet de périmètre, les dépenses de la CNAF progresseraient de 1,1 % (-1,2 % en tenant compte du transfert de l’AEEH) et ses recettes augmenteraient de 7,6 % (contre 5,0 % y compris ce transfert). Les prestations d’entretien se replieraient (-2,6 %) en contrecoup de la revalorisation exceptionnelle de l’allocation de rentrée scolaire qui a majoré les dépenses de 0,5 Md€ en 2020 tandis que les prestations d’accueil du jeune enfant rebondiraient (+4,5 %) avec, d’une part, un quasi-retour à la normale du recours à des modes de garde payants et, d’autre part, la réforme de la prime de naissance (LFSS pour 2021), qui a avancé son versement au
+<!-- /tableau -->
 
 <!-- p. 109 -->
 <!-- entete-page: Objectif n°4 : Garantir la pérennité financière de la branche famille à moyen et long terme 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 109 -->
 
 7ème mois de grossesse, contre le 2ème mois après la naissance précédemment pour un coût de 0,2 Md€. Enfin, les transferts versés seraient eux aussi dynamiques (+2,3 % après +0,1 % en 2020), sous l’effet de l’allongement du congé paternité à compter du 1er juillet (LFSS pour 2021). Les cotisations sociales augmenteraient de 6,2 % et la CSG de 5,9 %, poussées notamment par le rebond de la masse salariale du secteur privé (+6,2 % après -5,7 %) et d’importantes régularisations de cotisations portant sur les travailleurs indépendants. Les cotisations prises en charge par l’Etat continueraient leur progression (+12,2 %), sous l’effet de la prolongation en 2021 des mesures de soutien aux employeurs pour faire face à la crise économique, et de l’enregistrement dans les comptes 2021 des exonérations de la vague 2 se rapportant aux périodes d’emploi de septembre à décembre 2020. En 2022, l’excédent de la Cnaf s’établirait à 1,7 Md€, en hausse de 0,5 Md€. Les dépenses seraient légèrement plus dynamiques que les années précédentes (+0,7 %), mais croîtraient moins rapidement que les recettes (+1,6 %). La croissance des dépenses s’expliquerait quasi uniquement par celle des transferts : ils seraient encore tirés à la hausse par l’allongement du congé paternité mis en place à compter du 1er juillet 2021 dont l’effet en année pleine se traduirait par une dépense supplémentaire de 0,2 Md€ en 2022. Les recettes affectées à la branche seraient tendanciellement dynamiques en 2022 tirées à la hausse par les produits de cotisations sociales et les recettes de CSG. Toutefois, les recettes fiscales affectées à la branche famille seraient minorées par une mesure du PLFSS 2022 qui prévoit un transfert de taxe sur les salaires d’un montant de 1,0 Md€ à la branche maladie pour compenser à cette dernière les montants pris en charge au titre d’indemnités journalières dérogatoires pour des motifs de garde d’enfant accordées durant la crise sanitaire. A compter de 2023, l’hypothèse retenue de revalorisation des prestations familiales est celle de la prévision d’inflation, conformément à la loi. A législation constante, la croissance des dépenses, gouvernée essentiellement par l’évolution du nombre d’enfants ouvrant droit aux prestations familiales, devrait être plus modérée que celle des recettes, qui suivent la progression de la richesse nationale. Le solde de la branche serait ainsi amélioré sur la période 2023-2025. Construction de l’indicateur
 
@@ -2335,7 +2211,6 @@ Le champ de cet indicateur est celui de la Cnaf. Les dépenses sont exprimées e
 
 <!-- p. 110 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 110 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 ### 2.12. Garantir le paiement « à bon droit » des prestations versées
 
@@ -2351,14 +2226,13 @@ Finalité Cet indicateur vise à mesurer la part des prestations versées par la
 | › Taux d'indus résiduels à 9 mois | 6,3% | 6,9% | 7,5% | 5,4% | 6,0% | 6,6% |  |
 | › Taux de rappels résiduels à 9 mois | 1,9% | 2,5% | 3,1% | 1,2% | 1,8% | 2,4% |  |
 
-Note : Estimations avec intervalle de confiance à 95 %. Il y a 95 % de probabilité que la vraie valeur de l’estimateur soit comprise
+- **Note** : Estimations avec intervalle de confiance à 95 %. Il y a 95 % de probabilité que la vraie valeur de l’estimateur soit comprise
 <!-- /tableau -->
 
 entre la borne inférieure et la borne supérieure de l’intervalle de confiance. Champ : Prestations légales hors AVPF, hors ARS, hors AJPP, hors action sociale. France entière. Source : Cnaf. Le risque d’erreurs résiduelles diffère selon les prestations. Sur le champ du Fonds national des prestations familiales (hors AVPF, ARS et AJPP), l’indicateur de paiement à bon droit est estimé entre 95,6 % et 97,8 % des sommes versées. Pour les autres prestations (Prime d’activité, RSA, AAH, APL, ALS, ALF), il est compris entre 85,7 % et 88,5 %. L’indicateur de paiement à bon droit est meilleur lorsque la liquidation des prestations repose sur des informations stables dans le temps, ou que les Caf peuvent obtenir de manière automatique. A contrario, pour les prestations reposant sur une déclaration fréquente de l’allocataire d’informations très variables, (ce qui est par exemple le cas pour la Prime d’activité et le RSA), l’indicateur de paiement à bon droit est moins bon.
 
 <!-- p. 111 -->
 <!-- entete-page: Objectif n°4 : Garantir la pérennité financière de la branche famille à moyen et long terme 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 111 -->
 
 Toutes prestations confondues, les taux d’indus et de rappels résiduels à 9 mois augmentent respectivement de +0,9 point et +0,7 point en valeur centrale. Cette légère dégradation entre 2019 et 2020, s’explique en partie par la réforme de la prime d’activité du 1er janvier 2019. Cette dernière a consisté à revaloriser le montant de la prestation et à modifier les seuils d’éligibilité augmentant ainsi significativement le nombre de bénéficiaires. La prime d’activité connaissant davantage d’erreurs de paiement résiduels que les autres prestations, la réforme a conduit à dégrader mécaniquement les résultats de l’indicateur.
 
@@ -2376,10 +2250,8 @@ Note : Bornes inférieures et supérieures de l’intervalle de confiance à 95 
 
 Pour analyser les évolutions du paiement à bon droit sur plusieurs années, les résultats de l’indicateur peuvent être appréhendés à structure de prestations comparable. En effet, quand les dépenses d’une prestation « à risque » augmentent davantage que les autres, l’indicateur brut se « dégrade » mécaniquement, toutes choses égales par ailleurs. Les indicateurs de paiement à bon droit à 9 mois au titre de 2017, 2018 et 2019 sont donc calculés à structure de prestations comparables à 2020. Les indicateurs des exercices antérieurs ne sont pas présentés du fait de la rupture de série liée à la mise en place de la prime d’activité.
 
-###### Tableau 3 • Indicateur de paiement à bon droit à 9 mois, à structure de prestations comparable à 2020
-
 <!-- tableau id=p111-t662 pages=111 -->
-Tableau 3 • Indicateur de paiement à bon droit à 9 mois, à structure de prestations comparable à 2020
+- **Titre** : Tableau 3 • Indicateur de paiement à bon droit à 9 mois, à structure de prestations comparable à 2020
 
 | Indicateur de paiement à bon droit à 9 mois | Borne inférieure de l'intervalle de confiance | Centre de l'intervalle de confiance | Borne supérieure de l'intervalle de confiance |
 | --- | --- | --- | --- |
@@ -2387,33 +2259,28 @@ Tableau 3 • Indicateur de paiement à bon droit à 9 mois, à structure de pre
 | › Au titre de 2019 - à structure de prestations comparable à 2020 |  | 91,9% |  |
 | ›› Au titre de 2018 - à structure de prestations comparable à 2020 |  | 92,1% |  |
 | › Au titre de 2017 - à structure de prestations comparable à 2020 |  | 93,2% |  |
-<!-- /tableau -->
 
-Champ : Prestations légales hors AVPF, hors ARS, hors AJPP, hors action sociale. France entière. Source : Cnaf.
+- **Champ** : Prestations légales hors AVPF, hors ARS, hors AJPP, hors action sociale. France entière. Source : Cnaf.
+<!-- /tableau -->
 
 <!-- p. 112 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 112 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 À structure de prestations comparables à 2020, l’évolution de l’indicateur à 9 mois demeure relativement importante entre 2019 et 2020. On peut conclure à une tendance à la hausse des taux d’indus et de rappels résiduels entre 2019 et 2020.
 
-###### Tableau 4 • Indicateur de paiement à bon droit à 24 mois, à structure de prestations comparable à 2019
-
 <!-- tableau id=p112-t137 pages=112 -->
-Tableau 4 • Indicateur de paiement à bon droit à 24 mois, à structure de prestations comparable à 2019
+- **Titre** : Tableau 4 • Indicateur de paiement à bon droit à 24 mois, à structure de prestations comparable à 2019
 
 | Indicateur de paiement à bon droit à 24 mois | Borne inférieure de l'intervalle de confiance | Centre de l'intervalle de confiance | Borne supérieure de l'intervalle de confiance |
 | --- | --- | --- | --- |
 | Au titre de 2019 | 93,5% | 94,5% | 95,5% |
 | › Au titre de 2018 - à structure de prestations comparable à 2019 |  | 94,9% |  |
+
+- **Champ** : Prestations légales hors AVPF, hors ARS, hors AJPP, hors action sociale. France entière. Source : Cnaf. À structure de prestations comparables à 2019, l’indicateur de paiement à bon droit à 24 mois diminue de -0,4 point en valeur centrale entre 2018 et 2019. L’indicateur s’est particulièrement dégradé sur les prestations d’entretien, notamment pour les indus. En dehors de cette prestation, l’évolution du paiement à bon droit à 24 mois reste relativement stable entre 2018 et 2019.
 <!-- /tableau -->
 
-Champ : Prestations légales hors AVPF, hors ARS, hors AJPP, hors action sociale. France entière. Source : Cnaf. À structure de prestations comparables à 2019, l’indicateur de paiement à bon droit à 24 mois diminue de -0,4 point en valeur centrale entre 2018 et 2019. L’indicateur s’est particulièrement dégradé sur les prestations d’entretien, notamment pour les indus. En dehors de cette prestation, l’évolution du paiement à bon droit à 24 mois reste relativement stable entre 2018 et 2019.
-
-###### Tableau 5 • Délais moyens de détection des indus et rappels en 2020
-
 <!-- tableau id=p112-t309 pages=112 -->
-Tableau 5 • Délais moyens de détection des indus et rappels en 2020
+- **Titre** : Tableau 5 • Délais moyens de détection des indus et rappels en 2020
 
 | Indicateur de paiement à bon droit à 9 mois | Indus › Delai moyens de détection (en mois) | Rappels › Delai moyens de détection (en mois) |
 | --- | --- | --- |
@@ -2425,13 +2292,12 @@ Tableau 5 • Délais moyens de détection des indus et rappels en 2020
 | Allocation aux adultes handicapés (AAH) | 7,3 | 4,5 |
 | Allocations familiales (AF) | 5,8 | 3,5 |
 | Complément familial (Cf) | 5,1 | 3,4 |
-<!-- /tableau -->
 
-Source : Cnaf. Lecture : En moyenne en 2020, les indus RSA sont détectés 7,9 mois après le mois de droit. Le tableau présenté ci-dessus reprend l’ensemble des indus/rappels détectés en 2020 pour les prestations listées. Le délai moyen de détection par prestation est calculé en faisant la moyenne des mois de droit auxquels se réfèrent ces indus/rappels au moment de leur implantation. La durée moyenne nécessaire à la détection d’un indu est supérieure à celle d’un rappel. Les prestations pour lesquelles les délais moyens de détection d’un indu sont les plus long sont : le RSA, la PPA et l’AAH. Il s’agit des prestations nécessitant une action directe de l’allocataire par le biais d’une déclaration trimestrielle de ressources. À titre d’illustration, un indu PPA détecté en juillet 2020 corrige (en moyenne) une anomalie du mois de novembre 2019. Les rappels AAH, AF et CF sont en moyenne détectés plus tardivement que pour les autres prestations.
+- **Source** : Cnaf. Lecture : En moyenne en 2020, les indus RSA sont détectés 7,9 mois après le mois de droit. Le tableau présenté ci-dessus reprend l’ensemble des indus/rappels détectés en 2020 pour les prestations listées. Le délai moyen de détection par prestation est calculé en faisant la moyenne des mois de droit auxquels se réfèrent ces indus/rappels au moment de leur implantation. La durée moyenne nécessaire à la détection d’un indu est supérieure à celle d’un rappel. Les prestations pour lesquelles les délais moyens de détection d’un indu sont les plus long sont : le RSA, la PPA et l’AAH. Il s’agit des prestations nécessitant une action directe de l’allocataire par le biais d’une déclaration trimestrielle de ressources. À titre d’illustration, un indu PPA détecté en juillet 2020 corrige (en moyenne) une anomalie du mois de novembre 2019. Les rappels AAH, AF et CF sont en moyenne détectés plus tardivement que pour les autres prestations.
+<!-- /tableau -->
 
 <!-- p. 113 -->
 <!-- entete-page: Objectif n°4 : Garantir la pérennité financière de la branche famille à moyen et long terme 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 113 -->
 
 Précisions méthodologiques L’indicateur de paiement à bon droit est le complément à 100 % de l’indicateur de risque résiduel « données entrantes ». L’indicateur de risque résiduel (IRR) « données entrantes » 2020 a été réalisé à partir de l’enquête d’évaluation du paiement à bon droit (PBD), complétée par des données issues des tables statistiques mensuelles des détections d’indus et de rappels. Dans le cadre de l’enquête PBD, environ 6 000 contrôles sur place sont réalisés par des agents assermentés auprès d’allocataires tirés au sort, dans toutes les Caf. Ces contrôles reposent sur un protocole national (pour assurer une homogénéité entre les départements), complet et rigoureux, le but étant de détecter l’exhaustivité des anomalies de paiement sur le dossier du foyer, sur un historique de 24 mois. Pour chacun des allocataires de l’échantillon, on récupère également les anomalies de paiement détectées en dehors du cadre de l’enquête (indus et rappels détectés avant l’opération ou concomitamment). On dispose alors des sommes exhaustives d’indus et de rappels existants pour les allocataires de l’échantillon (détectés par le contrôle sur place ou par un autre moyen). Ces résultats sont alors extrapolés à l’ensemble de la population allocataire de la branche Famille, comme si tous avaient eu un contrôle exhaustif de leur dossier. Cela permet d’obtenir une masse estimée d’indus/rappels potentiels (composante 1 de l’indicateur). En soustrayant les sommes d’indus et de rappels effectivement détectés par les Caf (composante 2), on obtient une estimation des montants des indus et des rappels résiduels (non détectés), que l’on peut rapporter aux sommes de prestations effectivement versées (composante 3). La période utilisée pour le calcul de l’IRR 2020 porte sur les droits compris entre le mois d’octobre 2019 et le mois de mars 2020 (ces six mois définissent la période P). Pour l’indicateur à 9 mois, les indus/rappels résiduels sont ceux qui concernent la période P et qui n’ont toujours pas été détectés par les Caf à fin septembre 2020. Le délai de détection des indus/rappels se trouve donc entre 6 mois (pour les indus/rappels commençant en mars 2020) et 12 mois (pour les indus/rappels commençant en octobre 2019), soit un délai de 9 mois en moyenne.
 
@@ -2462,14 +2328,11 @@ Composante 3 = Sommes des prestations versées au titre de la période P et conn
 ###### Organisme responsable de la production de l’indicateur : CNAF
 
 <!-- p. 115 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Famille • 115 -->
 
 ## LISTE DES SIGLES UTILISES
 
-#### A
-
 <!-- tableau id=p115-t135 pages=115 -->
-A
+- **Titre** : A
 
 | AAH | Allocation pour adulte handicapé | D |  |
 | --- | --- | --- | --- |
@@ -2489,10 +2352,8 @@ A
 | › |  | FNPF | Fonds national des prestations familiales |
 <!-- /tableau -->
 
-#### B
-
 <!-- tableau id=p115-t455 pages=115 -->
-B
+- **Titre** : B
 
 | BIT | Bureau international du travail | G |  |
 | --- | --- | --- | --- |
@@ -2514,7 +2375,6 @@ B
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- pied-page: 116 • Rapport d'évaluation des politiques de sécurité sociale - Famille -->
 
 #### P
 
@@ -2530,10 +2390,8 @@ B
 
 ###### PREPARE Prestation partagée d’éducation de l’enfant
 
-###### PSU Prestation de service unique
-
 <!-- tableau id=p116-t199 pages=116 -->
-PSU Prestation de service unique
+- **Titre** : PSU Prestation de service unique
 
 | R |  |
 | --- | --- |

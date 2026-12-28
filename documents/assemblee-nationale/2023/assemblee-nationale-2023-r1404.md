@@ -436,7 +436,7 @@ PART DES SALARIÉS AYANT ACCÈS À UN DISPOSITIF
 DE PARTICIPATION EN 2020
 
 <!-- tableau id=p018-t230 pages=18 -->
-En %
+- **Titre** : En %
 
 | Taille d’entreprise | Participation |
 | --- | --- |
@@ -448,9 +448,9 @@ En %
 | 500 à 999 salariés | 67,6 |
 | 1 000 salariés ou plus | 70,0 |
 | Ensemble | 39,2 |
-<!-- /tableau -->
 
-Champ : ensemble des entreprises privées hors agriculture, particuliers employeurs et activités extraterritoriales ; France, hors Mayotte. Source : Dares, enquêtes ACEMO-PIPA et ACEMO-TPE 2021.
+- **Champ** : ensemble des entreprises privées hors agriculture, particuliers employeurs et activités extraterritoriales ; France, hors Mayotte. Source : Dares, enquêtes ACEMO-PIPA et ACEMO-TPE 2021.
+<!-- /tableau -->
 
 La même année, le montant total brut distribué au titre du dispositif diminuait, comme le nombre de ses bénéficiaires (– 8,1 % par rapport à 2019), en raison de l’impact sur l’économie de la crise sanitaire provoquée par l’épidémie de covid-19, alors qu’il avait crû entre 2015 et 2019 (2). Au-delà, et comme il ressort d’un examen des chiffres sur une période plus longue, le déploiement de la participation est demeuré stable entre le milieu des années 2000 et l’année 2020 (aussi bien s’agissant du montant total brut distribué que du nombre de bénéficiaires) (3).
 
@@ -460,7 +460,7 @@ La même année, le montant total brut distribué au titre du dispositif diminua
 <!-- entete-page: — 19 — -->
 
 <!-- tableau id=p019-t088 pages=19 -->
-LA PARTICIPATION DANS LES ENTREPRISES DE DIX SALARIÉS OU PLUS
+- **Titre** : LA PARTICIPATION DANS LES ENTREPRISES DE DIX SALARIÉS OU PLUS
 
 |  | 2010 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -468,14 +468,14 @@ LA PARTICIPATION DANS LES ENTREPRISES DE DIX SALARIÉS OU PLUS
 | Nombre de bénéficiaires (en milliers) | 5 226 | 4 975 | 5 340 | 4 906 |
 | Montant moyen par bénéficiaire de la participation (en euros) | 1 412 | 1 430 | 1 499 | 1 409 |
 | En % de la masse salariale des bénéficiaires | 4,4 | 3,7 | 3,8 | 3,7 |
-<!-- /tableau -->
 
-Source : Dares, Participation, intéressement et épargne salariale en 2020, n° 19, avril 2022, p. 3.
+- **Source** : Dares, Participation, intéressement et épargne salariale en 2020, n° 19, avril 2022, p. 3.
+<!-- /tableau -->
 
 LES MONTANTS MOYENS DES PRIMES DE PARTICIPATION VERSÉES
 
 <!-- tableau id=p019-t272 pages=19 -->
-PAR SALARIÉ (EN EUROS) SELON LA TAILLE DE L’ENTREPRISE
+- **Titre** : PAR SALARIÉ (EN EUROS) SELON LA TAILLE DE L’ENTREPRISE
 
 | Année | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -486,9 +486,9 @@ PAR SALARIÉ (EN EUROS) SELON LA TAILLE DE L’ENTREPRISE
 | 250 à 499 salariés | 1 486 | 1 486 | 1 478 | 1 518 |
 | 500 à 999 salariés | 1 419 | 1 280 | 1 539 | 1 451 |
 | 1 000 salariés et plus | 1 264 | 1 335 | 1 408 | 1 271 |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales, sur la base des données fournies par la Dares.
+- **Source** : Commission des affaires sociales, sur la base des données fournies par la Dares.
+<!-- /tableau -->
 
 B.  L’INTÉRESSEMENT
 
@@ -679,19 +679,19 @@ Entre 2017 et 2020, le nombre d’accords d’intéressement conclus connaissait
 ÉVOLUTION DU NOMBRE D’ACCORDS D’INTÉRESSEMENT
 
 <!-- tableau id=p027-t140 pages=27 -->
-CONCLUS ENTRE 2017 ET 2020
+- **Titre** : CONCLUS ENTRE 2017 ET 2020
 
 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
 | 18 540 | 20 630 | 23 690 | 27 790 |
-<!-- /tableau -->
 
-Source : direction générale du travail.
+- **Source** : direction générale du travail.
+<!-- /tableau -->
 
 Parallèlement, le nombre de bénéficiaires, ainsi que le montant moyen des primes distribuées, progressaient également. Comme en matière de participation, les entreprises les plus petites versaient des primes d’un montant moyen plus élevé que les autres (1).
 
 <!-- tableau id=p027-t269 pages=27 -->
-L’INTÉRESSEMENT DANS LES ENTREPRISES DE DIX SALARIÉS OU PLUS
+- **Titre** : L’INTÉRESSEMENT DANS LES ENTREPRISES DE DIX SALARIÉS OU PLUS
 
 |  | 2010 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -699,14 +699,14 @@ L’INTÉRESSEMENT DANS LES ENTREPRISES DE DIX SALARIÉS OU PLUS
 | Nombre de bénéficiaires (en milliers) | 4 646 | 4 826 | 5 141 | 4 434 |
 | Montant moyen par bénéficiaire de l’intéressement (en euros) | 1 546 | 1 888 | 1 909 | 1 850 |
 | En % de la masse salariale des bénéficiaires | 4,5 | 4,6 | 4,7 | 4,6 |
-<!-- /tableau -->
 
-Source : Dares, Participation, intéressement et épargne salariale en 2020, n° 19, avril 2022, p. 3.
+- **Source** : Dares, Participation, intéressement et épargne salariale en 2020, n° 19, avril 2022, p. 3.
+<!-- /tableau -->
 
 LES MONTANTS MOYENS DES PRIMES D’INTÉRESSEMENT VERSÉES
 
 <!-- tableau id=p027-t453 pages=27 -->
-PAR SALARIÉ (EN EUROS) SELON LA TAILLE DE L’ENTREPRISE
+- **Titre** : PAR SALARIÉ (EN EUROS) SELON LA TAILLE DE L’ENTREPRISE
 
 | Année | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -717,9 +717,9 @@ PAR SALARIÉ (EN EUROS) SELON LA TAILLE DE L’ENTREPRISE
 | 250 à 499 salariés | 1 594 | 1 880 | 1 711 | 1 699 |
 | 500 à 999 salariés | 1 799 | 1 813 | 1 913 | 1 752 |
 | 1 000 salariés et plus | 1 901 | 1 951 | 1 953 | 1 942 |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales, sur la base des données fournies par la Dares.
+- **Source** : Commission des affaires sociales, sur la base des données fournies par la Dares.
+<!-- /tableau -->
 
 (1) Rapport d’information (n° 1088, XVIe législature) précité, p. 39.
 
@@ -731,7 +731,7 @@ Toujours est-il que seulement 34,4 % des salariés, soit 4,4 millions de personn
 PART DES SALARIÉS AYANT ACCÈS À UN DISPOSITIF D’INTÉRESSEMENT EN 2020
 
 <!-- tableau id=p028-t172 pages=28 -->
-En %
+- **Titre** : En %
 
 | Taille d’entreprise | Intéressement |
 | --- | --- |
@@ -743,9 +743,9 @@ En %
 | 500 à 999 salariés | 54,1 |
 | 1 000 salariés ou plus | 69,2 |
 | Ensemble | 34,4 |
-<!-- /tableau -->
 
-Champ : ensemble des entreprises privées hors agriculture, particuliers employeurs et activités extraterritoriales ; France, hors Mayotte. Source : Dares, enquêtes ACEMO-PIPA et ACEMO-TPE 2021.
+- **Champ** : ensemble des entreprises privées hors agriculture, particuliers employeurs et activités extraterritoriales ; France, hors Mayotte. Source : Dares, enquêtes ACEMO-PIPA et ACEMO-TPE 2021.
+<!-- /tableau -->
 
 C.  LES PLANS D’ÉPARGNE SALARIALE
 
@@ -1056,7 +1056,7 @@ Toujours en 2020, 8,3 % des entreprises étaient couvertes par un Perco selon la
 TABLEAU RÉCAPITULATIF DES DISPOSITIFS DE PARTICIPATION, D’INTÉRESSEMENT ET
 
 <!-- tableau id=p040-t096 pages=40 -->
-D’ÉPARGNE SALARIALE DANS LES ENTREPRISES DE DIX SALARIÉS OU PLUS
+- **Titre** : D’ÉPARGNE SALARIALE DANS LES ENTREPRISES DE DIX SALARIÉS OU PLUS
 
 |  | 2010 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1336,7 +1336,7 @@ Les bons peuvent être attribués, de manière discrétionnaire, sur le modèle 
 # a. Du point de vue de l’entreprise
 
 <!-- tableau id=p050-t143 pages=50 -->
-RÉGIME FISCAL ET SOCIAL DES PRINCIPAUX DISPOSITIFS D’ACTIONNARIAT SALARIÉ
+- **Titre** : RÉGIME FISCAL ET SOCIAL DES PRINCIPAUX DISPOSITIFS D’ACTIONNARIAT SALARIÉ
 
 |  | Exonérations pour la détermination des résultats fiscaux | Régime fiscal et social spécifique | Exonérations fiscales et sociales sur les avantages assimilables à des salaires |
 | --- | --- | --- | --- |
@@ -1344,9 +1344,9 @@ RÉGIME FISCAL ET SOCIAL DES PRINCIPAUX DISPOSITIFS D’ACTIONNARIAT SALARIÉ
 | › Option de souscription d’actions | – Déduction des charges exposées du fait de la levée des options consenties à leurs salariés (1) – Déduction de la décote consentie sur le prix de souscription des actions, à condition que les options bénéficient à l’ensemble des salariés (5) | Contribution patronale de 30 % due sur la valeur des options (2) | – Exonération de la taxe sur les salaires (3) – Exonération de cotisations sociales (à l’exception du rabais excédentaire) (4) |
 | ›› Attribution gratuite d’actions (AGA) | – Déduction des charges exposées du fait de l’AGA (1) – Déduction du prix de rachat des actions (1) ou, en cas d’émission d’actions et à condition que l’AGA bénéficie à l’ensemble des salariés (5), de la valeur des actions au moment de l’attribution. | Contribution patronale de 20 % sur une assiette égale à la valeur, à leur date d’acquisition, des actions attribuées (2) | – Exonération de la taxe sur les salaires, y compris pour la part de la plus-value assujettie à la CSG sur les revenus d’activité (3) – Exonération de la contribution patronale de 20 % pour les PME (6) à la condition de n’avoir procédé à aucune distribution de dividendes depuis leur création (7) |
 | ››› Augmentation de capital réservée aux adhérents d’un PEE | – Déduction de la décote (5) – Déduction de l’abondement | – Exonération de forfait social pour les entreprises de moins de 50 salariés sur l’abondement (8) – Forfait social à 10 % pour l’abondement dans les autres entreprises (8) | – Exonération de la taxe sur les salaires (9) – Exonération de cotisations sociales (9) |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales.
+- **Source** : Commission des affaires sociales.
+<!-- /tableau -->
 
 (1) I de l’article 217 quinquies du code général des impôts.
 
@@ -1374,15 +1374,15 @@ Source : Commission des affaires sociales.
 i.  Les options d’achat ou de souscription d’actions
 
 <!-- tableau id=p051-t134 pages=51 -->
-RÉGIME FISCAL ET SOCIAL DES OPTIONS D’ACHAT OU DE SOUSCRIPTION D’ACTIONS
+- **Titre** : RÉGIME FISCAL ET SOCIAL DES OPTIONS D’ACHAT OU DE SOUSCRIPTION D’ACTIONS
 
 | Option d’achat ou de souscription d’actions | Option d’achat ou de souscription d’actions | Option d’achat ou de souscription d’actions |
 | --- | --- | --- |
 | Le rabais est égal à la différence entre le prix d’achat ou de souscription et la valeur réelle de l’action au jour de l’attribution de l’option (plafonné à 20 % du prix d’exercice (1)) | La plus-value d’acquisition est égale à la différence entre la valeur du titre lors de la levée de l’option et le prix d’achat ou de souscription, diminuée, le cas échéant, du rabais excédentaire qui a déjà fait l’objet d’une imposition spécifique | La plus-value de cession est égale à la différence entre le prix de cession de l’action et sa valeur à la date de levée de l’option, diminuée, le cas échéant, de la plus-value d’acquisition |
 | › Rabais non excédentaire (part inférieure à 5 %) : pas d’imposition spécifique au stade de la levée d’option ● Rabais excédentaire (part comprise entre 5 % et 20 %) imposé à la levée d’option : – IR (1) – CSG (2) et CRDS (3) – cotisations sociales sur les salaires (4) | – IR (1) – CSG (2) et CRDS (3) – contribution salariale de 10 % sur l’intégralité de la plus-value d’acquisition, y compris le rabais excédentaire (5) – exonération de cotisations de sécurité sociale (4) | Imposition au régime des plus-values de cession de valeurs mobilières ou de droit sociaux (1) : – prélèvement forfaitaire unique de 12,8 % (6) – prélèvements sociaux (CSG, CRDS et prélèvement de solidarité) de 17,2 % (7) |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales.
+- **Source** : Commission des affaires sociales.
+<!-- /tableau -->
 
 (1) Article 80 bis du code général des impôts.
 
@@ -1418,15 +1418,15 @@ Les actions gratuites ne sont disponibles qu’à l’expiration d’un délai m
 déblocage anticipé n’est applicable pas plus que la mise en œuvre des dispositions relatives à la réalisation de certaines situations au cours de la période d’acquisition.
 
 <!-- tableau id=p052-t125 pages=52 -->
-RÉGIME FISCAL ET SOCIAL DES ATTRIBUTIONS GRATUITES D’ACTIONS
+- **Titre** : RÉGIME FISCAL ET SOCIAL DES ATTRIBUTIONS GRATUITES D’ACTIONS
 
 | La plus-value d’acquisition est égale à la valeur des actions à leur date d’attribution définitive, c’est-à-dire au terme de la période d’acquisition | La plus-value de cession résulte de l’éventuelle différence entre le prix auquel est cédée l’action et sa valeur à la date d’acquisition |
 | --- | --- |
 | Fraction de gain inférieure à 300 000 euros (1) : – IR, après application d’un abattement de 50 % (2) – prélèvements sociaux (CSG, CRDS et prélèvement de solidarité) de 17,2 % (3) – exonération de la contribution salariale de 10 % (4) – exonération de cotisations sociales (5) ● Fraction de gain supérieure à 300 000 euros : – IR (1) – prélèvements sociaux (CSG, CRDS et prélèvement de solidarité) de 17,2 % (3) – contribution salariale de 10 % (4) – exonération de cotisations sociales (5) | Imposition au régime des plus-values de cession de valeurs mobilières ou de droit sociaux : – prélèvement forfaitaire unique de 12,8 % (7) – prélèvements sociaux (CSG, CRDS et prélèvement de solidarité) de 17,2 % (7) |
 | En cas versement des actions gratuites sur le PEE dans la limite de 7,5 % du Pass (blocage des titres pendant 5 ans à compter de la fin de la période d’acquisition) : – exonération d’impôt sur le revenu de l’ensemble des plus-values réalisées (acquisition et cession) (8) – exonération de la contribution salariale de 10 % (4) – prélèvements sociaux (CSG, CRDS et prélèvement de solidarité) de 17,2 % (7) |  |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales.
+- **Source** : Commission des affaires sociales.
+<!-- /tableau -->
 
 (1) Article 80 quaterdecies du code général des impôts. (2) Article 200 A du code général des impôts. Pour les dirigeants de PME qui cèdent leurs actions en vue de partir à la retraite, un abattement fixe de 500 000 euros s’appliquant prioritairement sur la plus-value de cession, le surplus fait l’objet d’un abattement de 50 %.
 
@@ -1447,14 +1447,14 @@ iii.  L’augmentation de capital réservée aux adhérents d’un PEE
 RÉGIME FISCAL ET SOCIAL DE L’AUGMENTATION DE CAPITAL RÉSERVÉE AUX
 
 <!-- tableau id=p052-t462 pages=52 -->
-ADHÉRENTS D’UN PEE
+- **Titre** : ADHÉRENTS D’UN PEE
 
 | La décote ou l’attribution gratuite d’actions en remplacement de la décote | La plus-value de cession ainsi que les revenus lorsqu’ils sont réemployés dans le plan |
 | --- | --- |
 | – exonération de l’IR (1) – exonération de cotisations sociales (1) | – exonération d’impôt sur le revenu des plus-values réalisées ainsi que des revenus des titres (2) – la CSG, la CRDS et le prélèvement unique de solidarité (3), soit 17,20 %, sont exigibles. |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales.
+- **Source** : Commission des affaires sociales.
+<!-- /tableau -->
 
 (1) Article L. 3332-22 du code du travail
 
@@ -1468,15 +1468,15 @@ Source : Commission des affaires sociales.
 iv.  Les BSPCE
 
 <!-- tableau id=p053-t113 pages=53 -->
-RÉGIME FISCAL ET SOCIAL DES BSPCE
+- **Titre** : RÉGIME FISCAL ET SOCIAL DES BSPCE
 
 |  |  |
 | --- | --- |
 | Cession du titre lorsque le bénéficiaire exerce son activité ou son mandat dans la société depuis moins de 3 ans | Cession du titre lorsque le bénéficiaire exerce son activité ou son mandat dans la société depuis plus de 3 ans |
 | › – imposition du gain à 30 % (1) – exonération de cotisations sociales (2) – ma CSG, la CRDS et le prélèvement unique de solidarité (3), soit 17,20 %, sont exigibles. | – PFU de 12,8 % (1) – exonération de cotisations sociales (2) – la CSG, la CRDS et le prélèvement unique de solidarité (3), soit 17,20 %, sont exigibles. |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales.
+- **Source** : Commission des affaires sociales.
+<!-- /tableau -->
 
 (1) I de l’article 163 bis G du code général des impôts.
 
@@ -1502,16 +1502,16 @@ Les statistiques fournies par la direction de l’animation de la recherche, des
 NOMBRES DE SALARIÉS BÉNÉFICIAIRES DE L’ACTIONNARIAT SALARIÉ ET MONTANTS
 
 <!-- tableau id=p054-t096 pages=54 -->
-MOYENS DISTRIBUÉS POUR LES ACTIONS GRATUITES EN 2020
+- **Titre** : MOYENS DISTRIBUÉS POUR LES ACTIONS GRATUITES EN 2020
 
 |  | Salariés bénéficiaires | Part dans l’ensemble des salariés | Nombre d’actions gratuites distribuées | Montant total des actions distribuées, en euros | Montant moyen arrondi par salarié, en euros |
 | --- | --- | --- | --- | --- | --- |
 | Actionnariat salarié (toute forme, associée au PEE ou non) | 632 000 | 4,3 % | - | - | - |
 | Acquisition gratuite d’actions | 463 000 | 3,2 % | 65 612 000 | 598 940 000 | 1 300 |
 | Actions gratuites acquises au titre des années antérieures | 225 000 | 1,5 % | 78 519 000 | 906 000 000 | 4 000 |
-<!-- /tableau -->
 
-Source : Dares, enquête Acemo Pipa 2021. Champ : entreprises et sociétés cotées de dix salariés ou plus et sociétés cotées de moins de dix salariés. Lecture : en 2020, 463 000 salariés bénéficient d’acquisitions gratuites d’actions, soit 3,2 % de l’ensemble des salariés ; ils
+- **Source** : Dares, enquête Acemo Pipa 2021. Champ : entreprises et sociétés cotées de dix salariés ou plus et sociétés cotées de moins de dix salariés. Lecture : en 2020, 463 000 salariés bénéficient d’acquisitions gratuites d’actions, soit 3,2 % de l’ensemble des salariés ; ils
+<!-- /tableau -->
 
 perçoivent à ce titre un montant moyen de 1 300 euros.
 
@@ -1534,7 +1534,7 @@ L’ensemble des outils de l’actionnariat salariés sont bien mis en œuvre. L
 <!-- entete-page: — 56 — -->
 
 <!-- tableau id=p056-t087 pages=56 -->
-PRINCIPALES FORMES D’ACTIONNARIAT SALARIÉ MOBILISÉES EN 2020
+- **Titre** : PRINCIPALES FORMES D’ACTIONNARIAT SALARIÉ MOBILISÉES EN 2020
 
 |  | Parts d’entreprises concernées › Ensemble des entreprises | Parts d’entreprises concernées › %* | Parts d’entreprises concernées › Entreprises cotées | Parts d’entreprises concernées › %* | Parts de salariés bénéficiaires, sur le champ › De l’ensemble des salariés | Parts de salariés bénéficiaires, sur le champ › Des salariés des entreprises cotées uniquement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1547,9 +1547,9 @@ PRINCIPALES FORMES D’ACTIONNARIAT SALARIÉ MOBILISÉES EN 2020
 | Stock-options seules | 0,1 | 5 | 1,4 | 6 | 50,9 | 84,4 |
 | Bons de souscription de part de créateur (BSPCE) seuls d’entreprises | 0,1 | 9 | 0,8 | 3 | 60,9 | 85,3 |
 | Combinaisons d’actions (**) | 0,0 | 4 | 3,0 | 13 | 38,9 | 47,7 |
-<!-- /tableau -->
 
-Source : Dares, enquête Acemo Pipa 2021. (*) : par exemple, PEE + stock-options + AGA + BSPCE (**) : par exemple, stock-options + AGA + BSPCE Lecture : en 2020, 0,7 % des entreprises réalisent des opérations d’actionnariat salarié en lien avec un PEE, ce qui représente 53 % des entreprises effectuant une telle opération. Au sein de ces 0,7 % d’entreprises, 46,3 % des salariés de ces entreprises bénéficient effectivement de l’opération. Pour les entreprises cotées 9,5 % d’entre elles ont réalisé des opérations d’actionnariat salarié en lien avec un PEE, et 38,8 % de ces entreprises en ont bénéficié. Champ : entreprises et sociétés cotées de dix salariés ou plus et sociétés cotées de moins de dix salariés.
+- **Source** : Dares, enquête Acemo Pipa 2021. (*) : par exemple, PEE + stock-options + AGA + BSPCE (**) : par exemple, stock-options + AGA + BSPCE Lecture : en 2020, 0,7 % des entreprises réalisent des opérations d’actionnariat salarié en lien avec un PEE, ce qui représente 53 % des entreprises effectuant une telle opération. Au sein de ces 0,7 % d’entreprises, 46,3 % des salariés de ces entreprises bénéficient effectivement de l’opération. Pour les entreprises cotées 9,5 % d’entre elles ont réalisé des opérations d’actionnariat salarié en lien avec un PEE, et 38,8 % de ces entreprises en ont bénéficié. Champ : entreprises et sociétés cotées de dix salariés ou plus et sociétés cotées de moins de dix salariés.
+<!-- /tableau -->
 
 # b. Des réformes récentes en soutien à l’actionnariat salarié
 
@@ -1699,7 +1699,7 @@ Enfin, contrairement au régime prévu pour la Pepa, la PPV exonérée d’impô
 Le tableau ci-dessous synthétise les différentes caractéristiques du régime fiscal favorable de la prime de partage de la valeur.
 
 <!-- tableau id=p063-t202 pages=63 -->
-RÉGIME FISCAL ET SOCIAL DE LA PRIME DE PARTAGE DE LA VALEUR
+- **Titre** : RÉGIME FISCAL ET SOCIAL DE LA PRIME DE PARTAGE DE LA VALEUR
 
 | Déductions des bénéfices imposables pour l’entreprise | Exonérations de cotisations sociales | Exonération de CSG, CRDS et forfait social (1) | Exonération de CSG, CRDS et forfait social (1) | Exonération d’IR | Exonération d’IR |
 | --- | --- | --- | --- | --- | --- |
@@ -1709,9 +1709,9 @@ RÉGIME FISCAL ET SOCIAL DE LA PRIME DE PARTAGE DE LA VALEUR
 | ››› |  | À compter du |  | À compter du |  |
 | ›››› |  |  | Non |  | Non |
 | ››››› |  | 1er janvier 2024 |  | 1er janvier 2024 |  |
-<!-- /tableau -->
 
-Source : commission des affaires sociales. (1) Les entreprises de moins de 250 salariés sont exonérées de forfait social quel que soit le régime de la PPV applicable.
+- **Source** : commission des affaires sociales. (1) Les entreprises de moins de 250 salariés sont exonérées de forfait social quel que soit le régime de la PPV applicable.
+<!-- /tableau -->
 
 \4.  Le succès de la Pepa et de la PPV atteste de la nécessité de renforcer ce dispositif aux côtés de la participation et de l’intéressement
 
@@ -1889,7 +1889,7 @@ EXTRAIT DE LA GRILLE DES CLASSIFICATIONS ET DES MINIMA HIÉRARCHIQUES DE LA
 CONVENTION COLLECTIVE NATIONALE DES SERVICES DE SANTÉ AU TRAVAIL
 
 <!-- tableau id=p071-t145 pages=71 -->
-INTERENTREPRISES
+- **Titre** : INTERENTREPRISES
 
 | FILIÈRE | EMPLOI | CLASSE | CLASSE | RÉMUNÉRATION minimale annuelle garantie (Valeur 2013) |
 | --- | --- | --- | --- | --- |
@@ -1906,9 +1906,9 @@ INTERENTREPRISES
 | Prévention | pluridisciplinaire | 7 |  |  |
 |  | Coordonnateur de centre | 8 |  |  |
 | › Support | Assistant de direction | 9 |  |  |
-<!-- /tableau -->
 
-Source : Accord du 20 juin 2013 relatif à la révision partielle des salaires et des classifications.
+- **Source** : Accord du 20 juin 2013 relatif à la révision partielle des salaires et des classifications.
+<!-- /tableau -->
 
 La grille salariale ainsi arrêtée au niveau de la branche s’impose aux contrats de travail signés par toutes les entreprises qui sont liées à cet accord ou auxquelles il a été étendu, sauf stipulations plus favorables (1). Les employeurs indiquent, selon la Dares (2), qu’ils se réfèrent majoritairement à la convention collective de branche pour déterminer la hiérarchie salariale de l’entreprise.
 
@@ -2227,7 +2227,7 @@ Cette année-là, 70,7 % des entreprises de 1 000 salariés ou plus garantissaie
 Par construction, il résulte de ce qui précède que les salariés des entreprises les plus grandes étaient davantage susceptibles de bénéficier de ces dispositifs.
 
 <!-- tableau id=p085-t226 pages=85 -->
-DÉPLOIEMENT DES DISPOSITIFS DE PARTICIPATION, D’INTÉRESSEMENT ET D’ÉPARGNE SALARIALE EN 2020 * SELON LA TAILLE DE L’ENTREPRISE
+- **Titre** : DÉPLOIEMENT DES DISPOSITIFS DE PARTICIPATION, D’INTÉRESSEMENT ET D’ÉPARGNE SALARIALE EN 2020 * SELON LA TAILLE DE L’ENTREPRISE
 
 |  | Entreprises de moins de 10 salariés | Entreprises de 10 salariés ou plus | Ensemble des entreprises |
 | --- | --- | --- | --- |
@@ -2250,8 +2250,9 @@ La même année, le montant total des primes versées au titre de l’ensemble d
 
 MONTANTS MOYENS DES PRIMES VERSÉES PAR SALARIÉ
 
-<!-- tableau id=p086-t108 pages=86 unite="(en euros)" -->
-SELON LA TAILLE DE L’ENTREPRISE
+<!-- tableau id=p086-t108 pages=86 -->
+- **Titre** : SELON LA TAILLE DE L’ENTREPRISE
+- **Unité** : (en euros)
 
 |  | Participation | Intéressement | Abondement PEE | Abondement Perco |
 | --- | --- | --- | --- | --- |
@@ -2262,9 +2263,9 @@ SELON LA TAILLE DE L’ENTREPRISE
 | 250 à 499 salariés | 1 518 | 1 699 | 820 | 719 |
 | 500 à 999 salariés | 1 451 | 1 752 | 790 | 570 |
 | 1 000 salariés et plus | 1 271 | 1 942 | 690 | 568 |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales, sur la base des données fournies par la Dares.
+- **Source** : Commission des affaires sociales, sur la base des données fournies par la Dares.
+<!-- /tableau -->
 
 - En définitive, il ressort des données disponibles sur le sujet comme des témoignages recueillis à l’occasion des travaux préparatoires à l’examen du présent texte que les outils d’épargne salariale demeurent insuffisamment répandus dans les entreprises de moins de cinquante salariés, en dépit des mesures de simplification du cadre juridique et d’incitation fiscale et sociale prises au cours des années récentes. Cela s’explique probablement, ainsi que cela est justement rappelé dans l’étude d’impact, « par le fait que ces structures sont moins stables financièrement pour mettre en place ces [outils] et disposent de moins de moyens en ressources humaines pour réaliser les démarches nécessaires » (1).
 
@@ -2552,7 +2553,7 @@ MONTANT DE LA PRIME DE PARTAGE DE LA VALEUR (PPV) EN 2022 SELON LA TRANCHE
 D’EFFECTIFS DE L’ENTREPRISE
 
 <!-- tableau id=p099-t107 pages=99 -->
-Périodes de juillet 2022 à décembre 2022
+- **Titre** : Périodes de juillet 2022 à décembre 2022
 
 | Tranche d’effectifs de l’entreprise | Montant total de PPV versé | Nombre d’établissements versant la PPV | Part des établissements versant la PPV | Nombre de salariés bénéficiaires de la PPV | Montant moyen PPV |
 | --- | --- | --- | --- | --- | --- |
@@ -2565,9 +2566,9 @@ Périodes de juillet 2022 à décembre 2022
 | 500 à 1999 | 573 668 114 | 23 731 | 35,2% | 782 566 | 725 |
 | 2000 et plus | 974 223 936 | 30 207 | 38,9 % | 1 280 261 | 739 |
 | Total | 4 397 130 325 | 461 215 | 21,5 % | 5 479 233 | 789 |
-<!-- /tableau -->
 
-Source : Urssaf Caisse nationale.
+- **Source** : Urssaf Caisse nationale.
+<!-- /tableau -->
 
 Si le présent projet de loi vise, notamment, à développer les dispositifs de partage de la valeur dans les petites et moyennes entreprises, le maintien de la prime de la PPV, aux côtés de ces dispositifs, apparaît utile pour un grand nombre d’entreprises et indispensable pour les entreprises de moins de cinquante salariés, en particulier les plus petites d’entre elles.
 
@@ -5675,7 +5676,7 @@ Comme le rappelaient M. Louis Margueritte et Mme Eva Sas dans le rapport précit
 <!-- entete-page: — 227 — -->
 
 <!-- tableau id=p227-t096 pages=227 -->
-CHRONOLOGIE DES OBLIGATIONS LÉGALES DE NÉGOCIATIONS D’ACCORDS DE BRANCHE
+- **Titre** : CHRONOLOGIE DES OBLIGATIONS LÉGALES DE NÉGOCIATIONS D’ACCORDS DE BRANCHE
 
 | Ancien article L. 3322-9 du code du travail (1) | « Un régime de participation […] est négocié par branche, au plus tard le 30 décembre 2009. » |
 | --- | --- |
@@ -5683,9 +5684,9 @@ CHRONOLOGIE DES OBLIGATIONS LÉGALES DE NÉGOCIATIONS D’ACCORDS DE BRANCHE
 | › V de l’article 155 de la loi « Pacte » | « Une négociation en vue de la mise en place d’un régime d’intéressement, de participation ou d’épargne salariale […] est menée au sein de chaque branche, et conclue au plus tard le 31 décembre 2020(5). Ce régime, auquel les entreprises de la branche peuvent se référer, est adapté aux spécificités des entreprises employant moins de cinquante salariés au sein de la branche. » |
 | › Article 6 de l’ANI | « Les organisations d’employeurs et de salariés dans chaque branche professionnelle ouvrent, avant le 30 juin 2024, une négociation visant à mettre à disposition des entreprises de moins de 50 salariés un dispositif de participation facultatif, dont la formule peut déroger à la formule de référence de la participation, dite « formule légale », et donner un résultat supérieur comme inférieur à celui de la formule de référence de la participation. » |
 | › III. de l’article 2 du projet de loi | « Une négociation en vue de la mise en place d’un régime de participation mentionné au I (6) est ouverte au sein de chaque branche au plus tard le 30 juin 2024. » |
-<!-- /tableau -->
 
-Source : Rapport d’information n° 1088 de M. Louis Margueritte et Mme Eva Sas relatif à l’évaluation des outils fiscaux et sociaux de partage de la valeur dans l’entreprise, 12 avril 2023.
+- **Source** : Rapport d’information n° 1088 de M. Louis Margueritte et Mme Eva Sas relatif à l’évaluation des outils fiscaux et sociaux de partage de la valeur dans l’entreprise, 12 avril 2023.
+<!-- /tableau -->
 
 La rapporteure pour avis est optimiste sur l’issue de ces nouvelles négociations. Elle souligne que, dans un contexte où les entreprises peinent à recruter, ces outils de partage de la valeur sont des leviers essentiels à saisir dans cette possibilité de négociation. Elle appelle à faire confiance aux chefs d’entreprise et aux salariés dans leur capacité à dialoguer et échanger pour conclure des accords.
 
@@ -5784,9 +5785,9 @@ L’article 6 est la transcription de l’article 10 de l’ANI. Il apporte troi
 | --- | --- |
 | Rémunération annuelle inférieure à trois fois le SMIC annuel pour les primes versées entre le 1er juillet 2022 et le 31 décembre 2023 | Rémunération annuelle au moins égale à trois fois le SMIC annuel pour les primes versées entre le 1er juillet 2022 et le 31 décembre 2023 et primes versées à compter du 1er janvier 2024 |
 | › Sur cette période, la prime versée aux salariés ayant perçu, au cours des douze mois précédant son versement, une rémunération inférieure à trois fois la valeur annuelle du SMIC correspondant à la durée de travail prévue au contrat, est exonérée de toutes les cotisations et contributions sociales patronales et salariales, dont la CSG et la CRDS. Dans cette situation, le forfait social n’est pas dû. La prime est également exonérée d’impôt sur le revenu. | L’exonération de cotisations et contributions sociales patronales et salariales ne porte pas sur la CSG-CRDS. La prime est assujettie à forfait social dans les conditions applicables à l’intéressement pour les entreprises qui en sont redevables La prime n’est pas exonérée d’impôt sur le revenu. |
-<!-- /tableau -->
 
-Source : Rapport d’information n° 1088 de M. Louis Margueritte et Mme Eva Sas relatif à l’évaluation des outils fiscaux et sociaux de partage de la valeur dans l’entreprise, 12 avril 2023, page 65.
+- **Source** : Rapport d’information n° 1088 de M. Louis Margueritte et Mme Eva Sas relatif à l’évaluation des outils fiscaux et sociaux de partage de la valeur dans l’entreprise, 12 avril 2023, page 65.
+<!-- /tableau -->
 
 # b. Des risques juridiques soulevés par le Conseil d’État
 
@@ -5882,8 +5883,9 @@ L’article 13 du projet de loi, transcription de l’article 24 de l’ANI, pro
 
 PLAFONDS EXISTANTS ET PROPOSÉS EN MATIÈRE D’ATTRIBUTION
 
-<!-- tableau id=p235-t106 pages=235 unite="(en pourcentage du capital social)" -->
-D’ACTIONS GRATUITES
+<!-- tableau id=p235-t106 pages=235 -->
+- **Titre** : D’ACTIONS GRATUITES
+- **Unité** : (en pourcentage du capital social)
 
 |  | Droit existant | Droit proposé |
 | --- | --- | --- |
@@ -6715,10 +6717,8 @@ La commission émet un avis favorable à l’adoption de l’ensemble des dispos
 <!-- p. 271 -->
 <!-- entete-page: — 271 — -->
 
-# ANNEXE N° 5 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
-
 <!-- tableau id=p271-t152 pages=271 -->
-ANNEXE N° 5 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
+- **Titre** : ANNEXE N° 5 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
 
 | Proposition de loi › Article | Dispositions en vigueur modifiées › Codes et lois | Dispositions en vigueur modifiées › Numéro d’article |
 | --- | --- | --- |

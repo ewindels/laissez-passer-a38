@@ -3089,7 +3089,7 @@ Le tableau ci-dessous mentionne le prix courant de chaque produit stupéfiant qu
 PRIX COURANT DES PRINCIPAUX PRODUITS STUPÉFIANTS SUR LES MARCHÉS DE DÉTAIL
 
 <!-- tableau id=p141-t280 pages=141 -->
-EN FRANCE EN 2023 (EN EUROS PAR GRAMME)
+- **Titre** : EN FRANCE EN 2023 (EN EUROS PAR GRAMME)
 
 | Produit | + |  | Prix en euros en 2023 par |
 | --- | --- | --- | --- |
@@ -3117,9 +3117,9 @@ EN FRANCE EN 2023 (EN EUROS PAR GRAMME)
 | › | Ecstasy (comprimé) | Prix courant : 10 |
 | › 3-MMC |  | Prix courant : 30 Prix bas : 15-20 Prix haut : 40-50 |
 | › LSD |  | Prix courant : 10 (buvard ou goutte) |
-<!-- /tableau -->
 
-Source : contribution écrite de l’OFDT, données issues du dispositif TREND (Tendances récentes et nouvelles drogues).
+- **Source** : contribution écrite de l’OFDT, données issues du dispositif TREND (Tendances récentes et nouvelles drogues).
+<!-- /tableau -->
 
 L’accessibilité des produits stupéfiants est également renforcée par l’évolution des pratiques de vente. Il est désormais offert la possibilité à l’acquéreur de produits stupéfiants de fractionner les doses achetées, par exemple en achetant au demi-gramme. Ces achats fractionnés rendent le produit stupéfiant plus facilement accessible, y compris pour des consommateurs précarisés.
 
@@ -6572,7 +6572,7 @@ Au sein des aéroports particulièrement concernés par l’importation in corpo
 # Recommandation n° 7 : accentuer la formation en matière de corruption à destination des services judiciaires et d’enquête
 
 <!-- tableau id=p304-t373 pages=304 -->
-Renforcer les actions de formation à destination des magistrats et des services d’enquête pour mieux les sensibiliser au phénomène de la corruption en lien avec le
+- **Titre** : Renforcer les actions de formation à destination des magistrats et des services d’enquête pour mieux les sensibiliser au phénomène de la corruption en lien avec le
 
 | trafic de stupéfiants. |
 | --- |
@@ -6639,7 +6639,7 @@ Dans le cadre de la politique de prévention de la consommation de produits stup
 # Recommandation n° 19 : renforcer les dispositifs de contrôle dans la gestion des sources par les services enquêteurs
 
 <!-- tableau id=p308-t177 pages=308 -->
-Prévoir des dispositifs internes de gestion des informateurs par les services enquêteurs pour sécuriser la transmission des renseignements obtenus dans ce cadre
+- **Titre** : Prévoir des dispositifs internes de gestion des informateurs par les services enquêteurs pour sécuriser la transmission des renseignements obtenus dans ce cadre
 
 | et mieux encadrer l’action de l’agent traitant. |
 | --- |
@@ -6670,7 +6670,7 @@ Clarifier le champ d’application du délit d’administration illicite d’une
 <!-- entete-page: — 310 — -->
 
 <!-- tableau id=p310-t088 pages=310 -->
-Recommandation n° 30 : renforcer les effectifs alloués aux JIRS et à la
+- **Titre** : Recommandation n° 30 : renforcer les effectifs alloués aux JIRS et à la
 
 | JUNALCO. |
 | --- |
@@ -6686,10 +6686,8 @@ Recommandation n° 30 : renforcer les effectifs alloués aux JIRS et à la
 <!-- p. 311 -->
 <!-- entete-page: — 311 — -->
 
-# Recommandation n° 5 de M. Antoine Léaument : renforcer les effectifs des
-
 <!-- tableau id=p311-t088 pages=311 -->
-Recommandation n° 5 de M. Antoine Léaument : renforcer les effectifs des
+- **Titre** : Recommandation n° 5 de M. Antoine Léaument : renforcer les effectifs des
 
 | chambres de l’instruction. |
 | --- |
@@ -6711,7 +6709,7 @@ Recommandation n° 7 de M. Ludovic Mendes : prévoir une seule voie d’entrée 
 <!-- entete-page: — 312 — -->
 
 <!-- tableau id=p312-t088 pages=312 -->
-Recommandation n° 41 : recruter des magistrats pour renforcer les effectifs des
+- **Titre** : Recommandation n° 41 : recruter des magistrats pour renforcer les effectifs des
 
 | chambres de l’instruction et des juges des libertés et de la détention. |
 | --- |

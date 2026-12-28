@@ -208,7 +208,7 @@ P 754 - Collectivités P 755 - Désendettement AFIFT
 Buget Etat
 
 <!-- tableau id=p010-t534 pages=10 -->
-Cour des comptes d’après DB au 31.01.2017
+- **Titre** : Cour des comptes d’après DB au 31.01.2017
 
 |  |  |
 | --- | --- |
@@ -252,7 +252,7 @@ P751 - Radars P 752 - FNPC P 753 - Pvé
 P 754 - Collectivités P 755 - Désendettement
 
 <!-- tableau id=p011-t577 pages=11 -->
-Cour des comptes d’après DB au 31.01.2017
+- **Titre** : Cour des comptes d’après DB au 31.01.2017
 
 |  |  |
 | --- | --- |
@@ -728,7 +728,7 @@ Le produit total des amendes en 2016 est de 1 817,9 M€, en augmentation de 11 
 Le produit des amendes
 
 <!-- tableau id=p035-t423 pages=35 -->
-Tableau n°2 : Produit des amendes - exécution 2016 (M€)
+- **Titre** : Tableau n°2 : Produit des amendes - exécution 2016 (M€)
 
 | Recettes en M€ | 2014 | 2015 | 2016 | Evolution 2016/2015 | Evolution 2016/2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -742,9 +742,9 @@ Tableau n°2 : Produit des amendes - exécution 2016 (M€)
 | Dont recettes affectées au CAS | 1 315,1 | 1 329,6 | 1 421,4 | 91,8 | 6,46% |
 | dont section 1 | 239,0 | 239,0 | 239,0 | 0,0 | 0,00% |
 | dont section 2 | 1076,1 | 1090,6 | 1182,4 | 91,8 | 7,76% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget
+- **Source** : Cour des comptes d’après direction du budget
+<!-- /tableau -->
 
 [^34]: 34 Les crédits ouverts en LFI s’élevaient à 272 M€ au titre des programmes 751, 752 et 753. Les crédits affectés au P 754 étaient de 666 M€ et ceux affectés au P 755 de 440M€.
 
@@ -859,7 +859,7 @@ En dépenses, le programme a reversé 440, 5 M€ sur la ligne n°2501 « recett
 Ce montant correspond à la quote-part revenant au programme sur les encaissements des deux derniers mois de l’année 2015 auxquels s’ajoutent les encaissements des dix premiers mois de l’année 2016.
 
 <!-- tableau id=p041-t345 pages=41 -->
-Tableau n° 3 : AE et CP - Année 2016 (en M€)
+- **Titre** : Tableau n° 3 : AE et CP - Année 2016 (en M€)
 
 | Autorisations d'engagement | Programme | Programme | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -874,9 +874,9 @@ Tableau n° 3 : AE et CP - Année 2016 (en M€)
 | Crédits disponibles (a) | 233,16 | 29,10 | 26,20 | 1 246,37 | 440,54 | 1 975,37 |
 | Crédits consommés | 216,08 | 21,62 | 26,20 | 637,59 | 440,54 | 1 342,03 |
 | (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DEPAFI au 30 janvier 2017
+- **Source** : Cour des comptes d’après données DEPAFI au 30 janvier 2017
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -884,7 +884,7 @@ Source : Cour des comptes d’après données DEPAFI au 30 janvier 2017
 ##### 1.1.3 Le solde
 
 <!-- tableau id=p042-t225 pages=42 -->
-Tableau n°4 : Trésorerie du CAS (en M€)
+- **Titre** : Tableau n°4 : Trésorerie du CAS (en M€)
 
 |  | 2015 | 2016 |
 | --- | --- | --- |
@@ -893,9 +893,9 @@ Tableau n°4 : Trésorerie du CAS (en M€)
 | Dépenses (3) | 1285,6 | 1 342 |
 | Solde de l’exercice (4) = (2) – (3) | 44 | 79,4 |
 | Solde comptable en fin d’exercice (1) + (4) | 799,5 | 878 |
-<!-- /tableau -->
 
-Sources : LR 2015, LFI 2016 et DB pour exécution 2016
+- **Source** : LR 2015, LFI 2016 et DB pour exécution 2016
+<!-- /tableau -->
 
 Le solde de l’exercice budgétaire est positif : + 79,4 M€. Il traduit l’écart entre les recettes des amendes encaissées en 2016 sur le CAS (1 421,4 M€) et les dépenses en CP (1 342 M€).
 
@@ -968,7 +968,7 @@ Années 2015 et 2016
 ##### 1.2.1 Des résultats supérieurs aux prévisions en 2016
 
 <!-- tableau id=p044-t268 pages=44 -->
-Tableau 1 : LFI 2016 – crédits ouverts (en €) et répartition
+- **Titre** : Tableau 1 : LFI 2016 – crédits ouverts (en €) et répartition
 
 |  | AE | CP | % |
 | --- | --- | --- | --- |
@@ -978,9 +978,9 @@ Tableau 1 : LFI 2016 – crédits ouverts (en €) et répartition
 | 754 Collectivités territoriales | 672,03 | 672,03 | 49,29% |
 | 755 État | 440,54 | 440,54 | 32,31% |
 | Total 2016 | 1 363,52 | 1 363,52 | 100,00% |
-<!-- /tableau -->
 
-Source : LFI 2016
+- **Source** : LFI 2016
+<!-- /tableau -->
 
 En 2016, l’exécution dépasse les prévisions.
 
@@ -1105,10 +1105,8 @@ La structure de l’exécution par action évolue peu par rapport à l’exercic
 
 ##### 2.1.1 Répartition des dépenses par programme
 
-###### Tableau n°5 : Dépenses par programme (en M€)
-
 <!-- tableau id=p049-t336 pages=49 -->
-Tableau n°5 : Dépenses par programme (en M€)
+- **Titre** : Tableau n°5 : Dépenses par programme (en M€)
 
 | Prog | Action | Dépenses en AE | Dépenses CP |
 | --- | --- | --- | --- |
@@ -1120,9 +1118,9 @@ Tableau n°5 : Dépenses par programme (en M€)
 | 754 | Action 1 | 672,0 | 692,7 |
 | 755 | Action 1 | 440,5 | 463,5 |
 | Total |  | 1 370,4 | 1420,1 |
-<!-- /tableau -->
 
-Sources : DEPAFI au 31.01.2017
+- **Source** : DEPAFI au 31.01.2017
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
@@ -1130,7 +1128,7 @@ Sources : DEPAFI au 31.01.2017
 Répartition des dépenses par titre
 
 <!-- tableau id=p050-t213 pages=50 -->
-Tableau n°6 : Dépenses par titre (en M€)
+- **Titre** : Tableau n°6 : Dépenses par titre (en M€)
 
 | Prog | Titre | Dépenses en A.E | Dépenses C.P |
 | --- | --- | --- | --- |
@@ -1145,9 +1143,9 @@ Tableau n°6 : Dépenses par titre (en M€)
 | 754 | Titre 6 | 672,0 | 692,7 |
 | 755 | Titre 3 | 440,5 | 463,5 |
 | Total |  | 1370,3 | 1420,1 |
-<!-- /tableau -->
 
-Sources : DEPAFI au 31.01.2017
+- **Source** : DEPAFI au 31.01.2017
+<!-- /tableau -->
 
 ##### 2.1.2 L’agence nationale de traitement automatisé des infractions (ANTAI)
 
@@ -1240,7 +1238,7 @@ COMPTE D’AFFECTATION SPÉCIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT
 57
 
 <!-- tableau id=p057-t189 pages=57 -->
-Tableau n°7 : Reports AE et CP – Année 2016
+- **Titre** : Tableau n°7 : Reports AE et CP – Année 2016
 
 |  | Prog | Loi de règlement 2015 › AE | Loi de règlement 2015 › CP | LFI 2016 (décret de répartition) › AE | LFI 2016 (décret de répartition) › CP | Virements (somme ensemble des virements) › AE | Virements (somme ensemble des virements) › CP | LFR (somme des crédits ouverts et annulés en LFR) › AE | LFR (somme des crédits ouverts et annulés en LFR) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,7 +1255,7 @@ Tableau n°7 : Reports AE et CP – Année 2016
 58
 
 <!-- tableau id=p058-t177 pages=58 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 |  | Prog | Reports (année 2015 sur année 2016) hors fonds de concours › AE | Reports (année 2015 sur année 2016) hors fonds de concours › CP | Crédits disponibles (total des colonnes) MAJ au 01/02/2017 › AE | Crédits disponibles (total des colonnes) MAJ au 01/02/2017 › CP | Consommation des crédits Données d'exécution au 31/12/2016 (Chorus au 06/02/2017) › AE | Consommation des crédits Données d'exécution au 31/12/2016 (Chorus au 06/02/2017) › CP | Crédits disponibles après reports de 2016 vers 2017 › AE | Crédits disponibles après reports de 2016 vers 2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1267,9 +1265,9 @@ COUR DES COMPTES
 | Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 753 |  |  | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
 | Contribution à l'équipement des CT pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 754 | 579 278 435 | 579 592 050 | 1 247 224 712 | 1 246 372 607 | 637 279 391 | 637 593 006 | 1 247 224 712 | 1 246 372 607 |
 | Désendettement de l'Etat | 755 |  |  | 440 541 249 | 440 541 249 | 440 541 249 | 440 541 249 | 440 541 249 | 440 541 249 |
-<!-- /tableau -->
 
-Sources : Cour des comptes - Chorus 2016
+- **Source** : Cour des comptes - Chorus 2016
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 59 -->
@@ -1312,7 +1310,7 @@ Le suivi du budget de l’Agence nationale de traitement automatisé des infract
 <!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t202 pages=62 -->
-Tableau n° 8 : Restes à payer en fin d’exercice – Années 2013 à 2016 (en €)
+- **Titre** : Tableau n° 8 : Restes à payer en fin d’exercice – Années 2013 à 2016 (en €)
 
 | Programme | En € | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -1325,9 +1323,9 @@ Tableau n° 8 : Restes à payer en fin d’exercice – Années 2013 à 2016 (en
 | › P. 753 | Restes à payer en fin d'exercice | 0 | 0 | 0 |
 | › | AE affectées non engagées | 0 | 0 | 0 |
 | › | CP | 31 559 321 | 30 000 000 | 26 200 000 |
-<!-- /tableau -->
 
-Sources : DEPAFI mars 2017
+- **Source** : DEPAFI mars 2017
+<!-- /tableau -->
 
 Il est malaisé d’anticiper la façon dont les recettes du CAS vont évoluer. La tendance à l’augmentation moyenne de la vitesse se confirme toutefois en 2016, première cause de mortalité sur les routes pour la DSCR. De fait, le nombre d’infractions relevées au titre du contrôle automatisé a été inférieur à celui de 2014 (-1 %), pour partie en raison de la réduction du nombre de radars mobiles et embarqués, et alors même que la DSCR avait atteint son objectif de 4 200 dispositifs installés fin 2015. Le nombre de radars déployés au 31 décembre 2016 a atteint 4 398 unités, soit 282 équipements de plus qu’en 2015, La DSCR a poursuivi en 2016 la modernisation de son parc de radars et elle expérimente début 2017 des solutions techniques innovantes.  Elle prévoit par exemple de confier la conduite de 383 voitures-radars à des prestataires privés, afin d’optimiser la durée moyenne d’utilisation des radars embarqués et, ce faisant, limiter le nombre d’accidents en réduisant la vitesse sur les routes.52
 
@@ -1456,10 +1454,8 @@ La recommandation n°4 de 2016 (voir ci-après), disjointe de la recommandation 
 
 <!-- p. 70 -->
 
-##### Annexe n° 1 : Evolution recettes - dépenses du CAS de 2010 à 2016 (source DB au 31.01.17)
-
 <!-- tableau id=p070-t185 pages=70 -->
-Annexe n° 1 :  Evolution recettes - dépenses du CAS de 2010 à 2016 (source DB au 31.01.17)
+- **Titre** : Annexe n° 1 :  Evolution recettes - dépenses du CAS de 2010 à 2016 (source DB au 31.01.17)
 
 | recettes en M€ | 2010 | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 | 2016 |  | Evol 2016/2015 | Evol 2016/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

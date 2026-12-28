@@ -2214,10 +2214,8 @@ Le climat scolaire peut être appréhendé par différents moyens, notamment via
 
 À titre d’exemple, en Seine-Saint-Denis, le suivi des « faits établissements » (cf. tableau n° 1) montre l’augmentation croissante de ceux-ci entre 2015 et 2023, avec une proportion plus importante en éducation prioritaire, mais une croissance moindre.
 
-###### Tableau n° 1 : évolution du nombre de faits établissement (Taux pour 1 000 élèves scolarisés)
-
 <!-- tableau id=p131-t530 pages=131 -->
-Tableau n° 1 : évolution du nombre de faits établissement (Taux pour 1 000 élèves scolarisés)
+- **Titre** : Tableau n° 1 : évolution du nombre de faits établissement (Taux pour 1 000 élèves scolarisés)
 
 | EP/HEP | 2015/2016 | 2016/2017 | 2017/2018 | 2018/2019 | 2019/2020 | 2020/2021 | 2021/2022 | 2022/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2225,9 +2223,9 @@ Tableau n° 1 : évolution du nombre de faits établissement (Taux pour 1 000 é
 | REP | 6,12 | 4,74 | 6,92 | 7,33 | 10,76 | 11,55 | 12,12 | 16,73 |
 | REP+ | 6,31 | 3,68 | 3,91 | 6,34 | 10,28 | 9,25 | 12,62 | 15,63 |
 | Total général | 5,01 | 4,19 | 5,99 | 7,56 | 10,26 | 10,57 | 11,87 | 14,67 |
-<!-- /tableau -->
 
-Source : MVS-DSDEN 93
+- **Source** : MVS-DSDEN 93
+<!-- /tableau -->
 
 [^89]: 89 Ce sont des faits qui portent atteinte : – aux valeurs de la République (laïcité, racisme, etc.) ; – aux personnes, enfants comme adultes telles que les violences verbales ou physiques, les violences à caractère sexuel, le harcèlement ou le cyber-harcèlement ; – à la sérénéité, à la sécurité, et au climat scolaire (intrusion, port et/ou usage d’arme, drogue, perturbations, etc.) ; – aux biens (incendie, destructions ou détériorations graves, dégradations, vols, etc.).
 
@@ -2318,19 +2316,17 @@ En outre, l’impact positif de la réduction de la taille des classes en éduca
 
 ###### Tableau n° 2 : taux de réussite aux évaluations nationales de « fluence 91»
 
-###### à l’entrée au CE1
-
 <!-- tableau id=p136-t274 pages=136 -->
-à l’entrée au CE1
+- **Titre** : à l’entrée au CE1
 
 |  |  | REP | Hors éducation prioritaire |  | Écart « HEP - REP » |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rentrée 2018 | Classes de CP en REP non dédoublés en 2017-2018 | 59,2 % |  | 70,4 % |  | 11,2 % |
 | Rentrée 2019 | Classes de CP en REP dédoublés en 2018-2019 | 64,7 % |  | 71,9 % |  | 7,2 % |
 | Écart entre 2018 et 2019 | \+ 5,5 | \+ 1,5 |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DEPP Note de lecture : les pourcentages correspondent aux taux de réussite sur le champ « Lire à voix haute un texte » des évaluations nationales de début de CE1, correspondant à la lecture d’au moins 30 mots par minute du même texte proposé en 2018 et 2019. Les écarts sont donnés en points de pourcentage.
+- **Source** : DEPP Note de lecture : les pourcentages correspondent aux taux de réussite sur le champ « Lire à voix haute un texte » des évaluations nationales de début de CE1, correspondant à la lecture d’au moins 30 mots par minute du même texte proposé en 2018 et 2019. Les écarts sont donnés en points de pourcentage.
+<!-- /tableau -->
 
 La comparaison de la cohorte de CE1 en 2018-2019, première année de dédoublement et celle de CE1 en 2017-2018, avant dédoublement, confirme l’impact positif de la réduction de la taille des classes dans les réseaux d’éducation prioritaire sur les résultats aux évaluations. Ainsi en fluence, il existe une progression de 5,5 % en éducation prioritaire alors que la progression n’est que de 1,5 % hors éducation prioritaire (cf. tableau n° 2). Leur positionnement relatif par rapport aux élèves des écoles comparables s’améliore pour cette cohorte en fin de CE1 : de 7 % d’écart-type en français et de 12 % en mathématiques. Là encore, c’est surtout en CP que l’écart semble se faire ; en début de CE1, l’amélioration pour les REP+ entre les deux années scolaires est déjà de 9 % d’écart-type en français, comme en mathématiques. Il n’y a cependant pas d’accroissement de l’effet au cours du CE1.
 
@@ -2396,19 +2392,17 @@ L’impact de la politique d’éducation prioritaire est difficile à mesurer p
 
 Faute de données exhaustives sur le parcours scolaire des élèves en primaire, la Cour s’est concentrée sur les effets de transfert des écoles élémentaires labellisées REP et REP+ vers d’autres secteurs publics ou privés sous contrat à l’entrée au collège (cf. tableau n° 3).
 
-###### Tableau n° 3 : taux de transfert vers le secteur privé sous contrat en sixième des enfants scolarisés en REP+ en CM2 l’année précédente
-
 <!-- tableau id=p140-t349 pages=140 -->
-Tableau n° 3 : taux de transfert vers le secteur privé sous contrat en sixième des enfants scolarisés en REP+ en CM2 l’année précédente
+- **Titre** : Tableau n° 3 : taux de transfert vers le secteur privé sous contrat en sixième des enfants scolarisés en REP+ en CM2 l’année précédente
 
 | Niveau scolaire / CSP | Ensemble | Favorisés | Classe moyenne | Défavorisée |
 | --- | --- | --- | --- | --- |
 | Niveau scolaire faible | 3 % | 17 % | 5 % | 4 % |
 | › Niveau scolaire très bon | 18 % | 35 % | 21 % | 1 % |
 | › Ensemble | 8 % | 27 % | 11 % | 2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SYSCA, DEPP-MENJ. Champ : élèves inscrits en sixième en 2018-2019 et scolarisés en CM2
+- **Source** : Cour des comptes d’après SYSCA, DEPP-MENJ. Champ : élèves inscrits en sixième en 2018-2019 et scolarisés en CM2
+<!-- /tableau -->
 
 Le départ d’élèves issus des catégories socio-professionnelles supérieures et de élèves ayant les résultats les meilleurs vers d’autres secteurs (demande de dérogation pour un autre collège du secteur public ou inscription dans le secteur privé sous contrat), peut être constaté ce qui peut augmenter la ségrégation des profils. La Cour a analysé les résultats des élèves en sixième ayant été scolarisé en REP+ en CM2 (cf. annexe n° 5) et montre que les meilleurs élèves se dirigent de manière significative vers le secteur privé sous contrat (18 %).
 

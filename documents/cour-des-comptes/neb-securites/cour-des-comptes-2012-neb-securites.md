@@ -153,7 +153,7 @@ Par ailleurs, la Cour formule trois recommandations nouvelles :
 La mission Sécurité regroupe les programmes 176 - Police nationale et 152 - Gendarmerie nationale, dont les responsables sont respectivement le directeur général de la police nationale (DGPN) et le directeur général de la gendarmerie nationale (DGGN). Tous deux sont réunis sous l’autorité du ministre de l’intérieur depuis la loi n°2009-971 du 3 août 2009 relative à la gendarmerie nationale.
 
 <!-- tableau id=p007-t341 pages=7 -->
-En 2012, la loi de finances initiale (LFI) a ouvert 17,15 Md€ d’autorisations d’engagement (AE) et 17,04 Md€ de crédits de paiement (CP). La répartition était la suivante(en Md€) :
+- **Titre** : En 2012, la loi de finances initiale (LFI) a ouvert 17,15 Md€ d’autorisations d’engagement (AE) et 17,04 Md€ de crédits de paiement (CP). La répartition était la suivante(en Md€) :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -205,7 +205,7 @@ Par rapport aux crédits ouverts par la LFI, l’exécution est marquée à l’
 Consommation des autorisations d’engagement et des crédits de
 
 <!-- tableau id=p009-t329 pages=9 -->
-paiement de la mission Sécurité
+- **Titre** : paiement de la mission Sécurité
 
 | en M€ | Programme 176 › AE | Programme 176 › CP | Programme 152 › AE | Programme 152 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -234,7 +234,7 @@ Sur le programme - Gendarmerie nationale, les CP consommés ont dépassé de 2,2
 #### 2 - L’évolution par rapport à 2011
 
 <!-- tableau id=p010-t259 pages=10 -->
-Evolution des dépenses exécutées en 20124
+- **Titre** : Evolution des dépenses exécutées en 20124
 
 | En M€ | + | Programme 176 › AE | Programme 176 › CP | Programme 152 › AE | Programme 152 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -335,7 +335,7 @@ Le 17 février 2013, le DPG du programme 176 a reçu un avis favorable du CBCM a
 ### C - La gestion des crédits en cours d’exercice
 
 <!-- tableau id=p014-t336 pages=14-15 -->
-Mouvements budgétaires au cours de l’exercice 2012 (en €)
+- **Titre** : Mouvements budgétaires au cours de l’exercice 2012 (en €)
 
 |  | Autorisations d'engagement | Autorisations d'engagement › Dont titre 2 | Crédits de paiement | Crédits de paiement › Dont titre 2 |
 | --- | --- | --- | --- | --- |
@@ -370,7 +370,7 @@ Mouvements budgétaires au cours de l’exercice 2012 (en €)
 #### 1 - La réserve de précaution
 
 <!-- tableau id=p015-t271 pages=15 -->
-Montants des différentes composantes du « gel » initial
+- **Titre** : Montants des différentes composantes du « gel » initial
 
 | Programmes |  | Titre 2 | Hors titre 2 |
 | --- | --- | --- | --- |
@@ -394,7 +394,7 @@ En fin d’exercice, il ne restait quasiment plus aucun crédit de titre 2 en r�
 <!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t185 pages=16 -->
-Emploi des crédits de la réserve de précaution en 2012
+- **Titre** : Emploi des crédits de la réserve de précaution en 2012
 
 | En € | + | Réserve en fin d’année › Titre 2 | Réserve en fin d’année › Hors titre 2 | Emplois | Emplois › Titre 2 | Emplois › Hors titre 2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -411,7 +411,7 @@ Emploi des crédits de la réserve de précaution en 2012
 En majeure partie, les crédits mis en réserve ont finalement été consommés pour les besoins du programme, par voie de « restitution », ou par voie d’annulation de crédits hors titre 2 suivie d’ouverture de crédits sur le titre 2 (« transfert »).
 
 <!-- tableau id=p016-t411 pages=16 -->
-Parts respectives des différents emplois des crédits mis en réserve
+- **Titre** : Parts respectives des différents emplois des crédits mis en réserve
 
 |  |  | Proportion des restitutions › T2 | Proportion des restitutions › HT2 | Proportion des annulations › T2 | Proportion des annulations › HT2 | Proportion des transferts › T2 | Proportion des transferts › HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,10 +438,8 @@ Le décret d'avance n° 2012-1333 du 30 novembre 2012 a ouvert un montant non n�
 
 Les deux programmes ont bénéficié sur le titre 2 de transferts similaires venant du programme 124-Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative, au titre du remboursement des ministères qui contribuent par la mise à disposition d’agents à la mise en œuvre du plan Espoir banlieues (dispositif des délégués du préfet), et du programme 195-Régime de retraite des mines, de la SEITA et divers. Les autres transferts sont détaillés dans les tableaux ci-après :
 
-##### Transferts du ou vers le programme 176 Police nationale
-
 <!-- tableau id=p017-t422 pages=17 -->
-Transferts du ou vers le programme 176 Police nationale
+- **Titre** : Transferts du ou vers le programme 176 Police nationale
 
 |  |  | ETPT | Hors titre 2 |  | Titre 2 |
 | --- | --- | --- | --- | --- | --- |
@@ -463,10 +461,8 @@ Transferts du ou vers le programme 176 Police nationale
 <!-- p. 18 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-##### Transferts du ou vers le programme 152 Gendarmerie nationale
-
 <!-- tableau id=p018-t174 pages=18 -->
-Transferts du ou vers le programme 152 Gendarmerie nationale
+- **Titre** : Transferts du ou vers le programme 152 Gendarmerie nationale
 
 |  |  | ETPT | Hors titre 2 |  | Titre 2 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -515,7 +511,7 @@ Les services du CBCM ont analysé les charges à payer, arrêtées au 5 mars 201
 <!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t179 pages=20 -->
-Décomposition des charges à payer au titre de 2012
+- **Titre** : Décomposition des charges à payer au titre de 2012
 
 | En € | Charges à payer automatiques | Charges à payer complémentaires et supplémentaires | Total |
 | --- | --- | --- | --- |
@@ -556,7 +552,7 @@ Resté presque stable en 2011 (- 0,19 %), le plafond d’emplois de la mission a
 Sur le programme 176-Police nationale, bien que les effectifs aient baissé en 2012 (- 1 189 ETPT), le plafond d’emplois a été légèrement dépassé (+ 183 ETPT). Aucune des autorisations parlementaires relatives aux dépenses de personnel n’aura donc été respectée par ce programme, ni celle portant sur les emplois ni celle portant sur les crédits. Le programme 152-Gendarmerie nationale présente une situation inverse, le plafond d’emplois et les crédits de titre 2 initialement ouverts n’ayant pas été dépassés.
 
 <!-- tableau id=p021-t408 pages=21 -->
-Exécution du plafond d’emplois de la mission Sécurité
+- **Titre** : Exécution du plafond d’emplois de la mission Sécurité
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -593,7 +589,7 @@ Des écarts de prévision, d’ampleur équivalente mais de sens opposé, peuven
 a) Le programme Police nationale
 
 <!-- tableau id=p022-t441 pages=22 -->
-Schémas d’emploi prévisionnel et exécuté du programme 176
+- **Titre** : Schémas d’emploi prévisionnel et exécuté du programme 176
 
 | En ETPE | Entrées | Sorties | dont départs en retraite | Schéma d'emploi du PAP | Transferts et amendements | Total variation 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -621,7 +617,7 @@ En fin d'exécution, les dépenses du titre 2 ont dépassé de 22 M€ les créd
 Exécution du schéma d’emploi par catégorie de personnels du
 
 <!-- tableau id=p023-t632 pages=23-24 -->
-programme 176
+- **Titre** : programme 176
 
 | Catégorie d’emploi (en ETPT) | LFI 2012 | Transferts de gestion 2012 | Réalisation 2012 | Écart à la LFI2012 (après transferts) | Évolution de 2011 à 2012 (périmètre constant 2011) |
 | --- | --- | --- | --- | --- | --- |
@@ -645,7 +641,7 @@ Comme les années précédentes, la DGPN a tenté de contenir les tensions appar
 b) Le programme Gendarmerie nationale
 
 <!-- tableau id=p024-t618 pages=24 -->
-Schémas d’emploi prévisionnel et exécuté du programme 152
+- **Titre** : Schémas d’emploi prévisionnel et exécuté du programme 152
 
 | En ETPE | Entrée s | Sorties | dont départs en retraite | Schéma d'emploi du PAP | Transferts | Total variation 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -666,7 +662,7 @@ Comme pour le programme 176, l’une des difficultés est venue du renouvellemen
 Exécution du schéma d’emploi par catégorie de personnels du
 
 <!-- tableau id=p025-t373 pages=25 -->
-programme 152
+- **Titre** : programme 152
 
 | Catégorie d’emplois | LFI 2012 | Transferts de gestion 2012 | Réalisation 2012 | Écart à la LFI 2012 (après transferts) | Évolution de 2011 à 2012 (périmètre constant 2011) |
 | --- | --- | --- | --- | --- | --- |
@@ -700,7 +696,7 @@ A la différence des années précédentes, la règle du non-remplacement d’un
 <!-- entete-page: MISSION SECURITE 25 -->
 
 <!-- tableau id=p027-t194 pages=27 -->
-Impact sur les effectifs de la règle du « un sur deux »
+- **Titre** : Impact sur les effectifs de la règle du « un sur deux »
 
 | Exécution du schéma d'emplois en ETP | 2010 | 2011 | 2012 | Total 2010-2012 |
 | --- | --- | --- | --- | --- |
@@ -733,7 +729,7 @@ En bref, la plupart des fonctionnaires partis en retraite ont été remplacés a
 Sur le titre 2, alors que les dépassements des crédits inscrits en LFI ont été récurrents sur le programme 176 (en 2009, 2010, 2012), le programme 152 est constamment resté en-deçà des autorisations du Parlement.
 
 <!-- tableau id=p028-t289 pages=28 -->
-Ecarts entre prévision et exécution sur le titre 213
+- **Titre** : Ecarts entre prévision et exécution sur le titre 213
 
 | En M€ | En M€ | 2008 | 2009 | 2010 | 2011 | 2012 | PLF 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -779,7 +775,7 @@ Entre 2008 et 2012, les CP consommés (y compris les cotisations au CAS Pensions
 Les données publiées dans les PAP et les RAP sur les coûts moyens des emplois hors cotisations au CAS Pensions font apparaître, surtout dans la police, des écarts variables entre prévisions et réalisations.
 
 <!-- tableau id=p029-t593 pages=29-30 -->
-Coûts moyens hors CAS Pensions des emplois, prévus et réalisés14
+- **Titre** : Coûts moyens hors CAS Pensions des emplois, prévus et réalisés14
 
 |  |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -809,7 +805,7 @@ Pour expliquer ses difficultés de prévision des coûts moyens des emplois, la 
 ### B - Un recul préoccupant des investissements pour préserver le fonctionnement courant
 
 <!-- tableau id=p030-t404 pages=30 -->
-Dépenses sur les titres 3 et 5
+- **Titre** : Dépenses sur les titres 3 et 5
 
 | En Md€ | + | Mission › AE | Mission › CP |
 | --- | --- | --- | --- |
@@ -827,10 +823,8 @@ A l’échelle de la mission, les CP consommés sur le titre 5 ont reculé de 15
 
 Le recul continu des investissements est particulièrement net depuis plusieurs années :
 
-##### Crédits de paiement de titre 5 consommés de 2008 à 2012
-
 <!-- tableau id=p030-t609 pages=30 -->
-Crédits de paiement de titre 5 consommés de 2008 à 2012
+- **Titre** : Crédits de paiement de titre 5 consommés de 2008 à 2012
 
 | En M€ | 2008 | 2009 | 2010 | 2011 | 2012 | Variation 2008-2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -847,7 +841,7 @@ Après un pic en 2009, en partie dû, au programme 176, à des investissements l
 Comparées aux dépenses d’investissement, les dépenses du titre 3 ont reculé de façon plus limitée, soit de 391,53 M€ en AE (- 18,50 %) et 33,7 M€ en CP (-1,79 %). Les subventions pour charges de service public étant très réduites (19,09 M€ en CP en 2012), les dépassements des consommations de CP par rapport à la LFI ont eu lieu sur le titre 31 relatif au fonctionnement courant :
 
 <!-- tableau id=p031-t355 pages=31 -->
-Crédits de titre 3 votés et consommés
+- **Titre** : Crédits de titre 3 votés et consommés
 
 | Dépenses de fonctionnement courant (titre 31, à périmètre courant) | LFI › 2011 | Exéc. › 2011 | LFI › 2012 | Exéc. › 2012 |
 | --- | --- | --- | --- | --- |
@@ -860,10 +854,8 @@ Crédits de titre 3 votés et consommés
 
 En LFI, les CP ont été votés en 2012 en baisse de 2,7 % sur le titre 3 et en hausse de 9,1 % sur le titre 5. En exécution, les dépenses de CP ont été supérieures aux crédits votés de 6,1 % sur le titre 3 et inférieures de 38,5 % sur le titre 5.
 
-##### Crédits de titre 3 et 5 ouverts sur le programme 176 par la LFI et consommés en 2012
-
 <!-- tableau id=p031-t539 pages=31 -->
-Crédits de titre 3 et 5 ouverts sur le programme 176 par la LFI et consommés en 2012
+- **Titre** : Crédits de titre 3 et 5 ouverts sur le programme 176 par la LFI et consommés en 2012
 
 | En M€ | AE › LFI 2012 | AE › Consommation | CP › LFI 2012 | CP › Consommation |
 | --- | --- | --- | --- | --- |
@@ -892,7 +884,7 @@ Hors titre 2, les crédits alloués au programme en 2012 ont pourtant fait l’o
 #### 2 - Le programme 152-Gendarmerie nationale
 
 <!-- tableau id=p032-t615 pages=32 -->
-Dépenses des titres 3 et 5 du programme 152 en 2012
+- **Titre** : Dépenses des titres 3 et 5 du programme 152 en 2012
 
 | En M€ (source Chorus 19/02/2013) | AE | CP |
 | --- | --- | --- |
@@ -939,7 +931,7 @@ a) Le programme 176-Police nationale
 Consommation des crédits prévus par la LOPPSI pour la modernisation
 
 <!-- tableau id=p034-t506 pages=34 -->
-des forces de sécurité au titre du programme 176
+- **Titre** : des forces de sécurité au titre du programme 176
 
 | en M€ | + | LFI 2012 › AE | LFI 2012 › CP | Total 2012 › AE | Total 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1011,7 +1003,7 @@ S’agissant de l'immobilier, pour des dotations respectives de 81 M€ d’AE e
 L’évolution relative des dépenses du titre 6 est très importante mais elle porte sur des montants relativement faibles.
 
 <!-- tableau id=p036-t669 pages=36 -->
-Evolution des dépenses du titre 6
+- **Titre** : Evolution des dépenses du titre 6
 
 | En M€ | Programme 176 › AE | Programme 176 › CP | Programme 152 › AE | Programme 152 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,7 +1027,7 @@ Evolution des dépenses du titre 6
 L’essentiel de la hausse constatée est relative à l’inscription en titre 6 de la subvention au budget spécial de la préfecture de police de Paris, auparavant inscrite en titre 3. Déduction faite de cette subvention (29,7 M€), les dépenses d’intervention de la mission augmentent d’environ 3 M€ (+ 16 %) entre 2011 et 2012. L’essentiel de la hausse est provenue du programme 152 - Gendarmerie nationale.
 
 <!-- tableau id=p037-t301 pages=37 -->
-Répartition des dépenses d’intervention (CP) en 2012
+- **Titre** : Répartition des dépenses d’intervention (CP) en 2012
 
 | Catégorie › Dépenses de guichet | Programme 176 › Néant | Programme 152 › Néant | Mission › Néant |
 | --- | --- | --- | --- |
@@ -1056,10 +1048,8 @@ Répartition des dépenses d’intervention (CP) en 2012
 
 Avec une consommation de 13,52 M€ en CP, le programme 152 retrouve le niveau de l’année 2009 (13,9 M€) après deux exercices en retrait (10,5 M€ en 2010 et 10,9 M€ en 2011). Le taux de consommation ressort à 113 % des CP ouverts par la LFI, ce qui est là aussi nouveau.
 
-###### Crédits de titre 6 ouverts et consommés sur le programme 152
-
 <!-- tableau id=p037-t612 pages=37 -->
-Crédits de titre 6 ouverts et consommés sur le programme 152
+- **Titre** : Crédits de titre 6 ouverts et consommés sur le programme 152
 
 | En M€) | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1201,7 +1191,7 @@ Seuls les résultats en matière de lutte contre l’insécurité routière, pou
 La loi n° 2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014 prévoyait pour 2012 des crédits en progression de 2,08 % pour les AE et 1,45 % pour les CP. A l’échelle de la mission, les crédits ouverts ont dépassé ces plafonds de 2,3 % en AE et 0,14 % en CP. Les dépenses ont cependant été inférieures aux plafonds définis par la loi de programmation, même si, pour les CP cela a été de très peu en 2012 comme en 2011.
 
 <!-- tableau id=p044-t554 pages=44 -->
-Respect du budget triennal 2011-2013 (en Md€)
+- **Titre** : Respect du budget triennal 2011-2013 (en Md€)
 
 | Total Mission | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
@@ -1261,7 +1251,7 @@ Concernant le titre 2, la loi de programmation relative au budget triennal 2011-
 Programmation triennale et consommation des crédits du titre 2 du
 
 <!-- tableau id=p046-t221 pages=46 -->
-programme 176
+- **Titre** : programme 176
 
 | En M€ | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -1338,10 +1328,8 @@ Au titre de 2012, la Cour reconduit les recommandations suivantes :
 
 ## ANNEXE : Principaux indicateurs de la mission
 
-###### Principaux indicateurs de la mission et résultats17
-
 <!-- tableau id=p049-t233 pages=49 -->
-Principaux indicateurs de la mission et résultats17
+- **Titre** : Principaux indicateurs de la mission et résultats17
 
 | Objectif | Indicateur | Indicateur | Résultat 2011 | Cible PAP 2012 | Résultat 2012 |
 | --- | --- | --- | --- | --- | --- |

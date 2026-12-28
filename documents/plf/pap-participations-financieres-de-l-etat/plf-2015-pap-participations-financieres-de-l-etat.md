@@ -297,7 +297,7 @@ Après la détérioration des indicateurs de rentabilité opérationnelle et fin
 ### INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- tableau id=p017-t469 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,7 +313,7 @@ Source des données : comptes combinés (article 142-II de la loi n° 2001-420 r
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 <!-- tableau id=p017-t675 pages=17 -->
-JUSTIFICATION RÉALISATION 2013
+- **Titre** : JUSTIFICATION RÉALISATION 2013
 
 |  | Industrie de défense › 2013 2012 retraité | Infrastructures de transport › 2013 | Infrastructures de transport › 2012 retraité | Transports › 2013 2012 retraité | Energie › 2013 2012 retraité | Services › 2013 2012 retraité | Médias › 2013 2012 retraité |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -334,7 +334,7 @@ Globalement, la rentabilité opérationnelle des capitaux employés augmente de 
 ### INDICATEUR 1.2 : Suivi et maîtrise de l’endettement
 
 <!-- tableau id=p018-t260 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -347,10 +347,8 @@ Précisions méthodologiques
 
 Explication sur la construction de l’indicateur : le résultat opérationnel et le chiffre d’affaires sont ceux des entités qui entrent dans le périmètre de combinaison des comptes des entreprises publiques. Source des données : comptes combinés (article 142-II de la loi n° 2001-420 relative aux nouvelles régulations économiques), aux normes IFRS.
 
-### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
-
 <!-- tableau id=p018-t437 pages=18 -->
-JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
+- **Titre** : JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 |  | Industrie de défense › 2012 2013 retraité | Infrastructures de transport › 2013 2012 retraité | Transports › 2013 | Transports › 2012 retraité | Energie › 2013 | Energie › 2012 retraité | Services › 2013 | Services › 2012 retraité | Médias › 2013 | Médias › 2012 retraité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -368,7 +366,7 @@ Globalement, la dette nette sur EBITDA évolue de manière favorable sur la pér
 ### INDICATEUR 1.3 : Taux de rendement de l’actionnaire
 
 <!-- tableau id=p018-t609 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -387,7 +385,7 @@ Explication sur la construction de l’indicateur : ce ratio est composé :
 <!-- entete-page: PLF 2015 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 <!-- tableau id=p019-t123 pages=19 -->
-Dividendes perçus par l'État actionnaire (en Md€ par exercice budgétaire)
+- **Titre** : Dividendes perçus par l'État actionnaire (en Md€ par exercice budgétaire)
 
 | Exercice budgétaire | 2005 | 2006 | 2007 (*) | 2008 (*) | 2009 (*) | 2010 (*) | 2011 (*) | 2012 (*) | 2013 (*) | Prévision 2014 (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -409,7 +407,7 @@ Le succès des opérations de cessions résulte également de l’intérêt qu�
 ### INDICATEUR 2.1 : Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 <!-- tableau id=p019-t603 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,7 +431,7 @@ L’indicateur 2.1 dépend de la réalisation certaine de cessions au cours de l
 ### INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
 <!-- tableau id=p020-t245 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -467,10 +465,8 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -484,10 +480,8 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 | Total |  | 100 000 000 | 900 000 000 | 1 000 000 000 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t509 pages=21 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -506,10 +500,8 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -523,10 +515,8 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 | Total |  | 100 000 000 | 8 411 744 000 | 8 511 744 000 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t510 pages=22 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -543,10 +533,8 @@ Compte tenu de la nature de l’indicateur 2.2., et notamment de sa dépendance 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 23 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -562,10 +550,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p024-t221 pages=24 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -582,10 +568,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p025-t196 pages=25 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -634,10 +618,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 1 000 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p025-t531 pages=25 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -652,7 +634,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 ### ACTION n° 01 Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
 
 <!-- tableau id=p026-t213 pages=26 -->
-50,3 %
+- **Titre** : 50,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -692,7 +674,7 @@ Ces opérations intéressent principalement les entreprises suivantes :
 ### ACTION n° 03 Achats ou souscriptions de titres, parts ou droits de société
 
 <!-- tableau id=p027-t159 pages=27 -->
-38,7 %
+- **Titre** : 38,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -713,7 +695,7 @@ Les instruments qui sont ici visés sont des valeurs mobilières au sens de l’
 En 2015, un achat de titres Areva auprès du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) est programmé, afin de participer au financement du démantèlement d’installations nucléaires. ACTION n° 04 Autres investissements financiers de nature patrimoniale
 
 <!-- tableau id=p027-t559 pages=27 -->
-1 %
+- **Titre** : 1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -726,10 +708,8 @@ L’État peut réaliser des opérations financières qui ne sont ni des prêts 
 <!-- p. 28 -->
 <!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t149 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -768,10 +748,8 @@ La création de l’Agence des participations de l’État a permis de renforcer
 <!-- p. 29 -->
 <!-- entete-page: PLF 2015 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t149 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -833,7 +811,7 @@ Certaines entités qui entrent dans le périmètre des participations financièr
 ### INDICATEUR 1.1 : Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- tableau id=p033-t438 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -852,7 +830,7 @@ En 2014, comme en 2015, le volume de recettes de cessions prévu dans le PLF s�
 ### INDICATEUR 1.2 : Part des ressources consacrées au désendettement de l’État et d’administrations publiques
 
 <!-- tableau id=p033-t664 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -879,10 +857,8 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t254 pages=35 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -890,10 +866,8 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 | Total |  | 4 000 000 000 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t387 pages=35 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -906,10 +880,8 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t255 pages=36 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
@@ -917,10 +889,8 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 | Total |  | 1 500 000 000 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t387 pages=36 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
@@ -931,10 +901,8 @@ En 2015, il est prévu un volume de 5 Md€ de recettes de cessions, dont 4 Md�
 <!-- p. 37 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 37 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p037-t237 pages=37 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -948,10 +916,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p038-t221 pages=38 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -964,10 +930,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p039-t196 pages=39 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,10 +980,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 4 000 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p039-t531 pages=39 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -1031,10 +993,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Désendettement de l’État ou d’établissements publics de l’État
-
 <!-- tableau id=p040-t213 pages=40 -->
-ACTION n° 01 Désendettement de l’État ou d’établissements publics de l’État
+- **Titre** : ACTION n° 01 Désendettement de l’État ou d’établissements publics de l’État
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |

@@ -206,10 +206,8 @@ P.352 P.368 P.349 P.148 P.348 Total mission
 
 Les crédits ouverts sur la mission, dans la LFI pour 2023, s’élevaient à 819 M€ en AE (en hausse de 371,5 M€ par rapport à 2022) et 1 160,1 M€ en CP (en hausse de 365,1 M€ par rapport à 2022).
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2023
-
 <!-- tableau id=p015-t431 pages=15 -->
-Tableau n° 1 :  crédits ouverts en LFI pour 2023
+- **Titre** : Tableau n° 1 :  crédits ouverts en LFI pour 2023
 
 | En M€ | AE LFI 2023 | Evolution LFI 2023/2022 | CP LFI 2023 | Evolution LFI 2023/2022 |
 | --- | --- | --- | --- | --- |
@@ -219,9 +217,9 @@ Tableau n° 1 :  crédits ouverts en LFI pour 2023
 | Programme 352 | 10,6 | 0 | 10,6 | -1,5 |
 | Programme 368 | 44,4 | \+5,9 | 44,4 | \+5,9 |
 | Mission | 819,1 | \+ 371,5 | 1 160,1 | \+365,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la loi de finances initiale pour 2023
+- **Source** : Cour des comptes d’après la loi de finances initiale pour 2023
+<!-- /tableau -->
 
 À titre principal, ces variations révèlent :
 
@@ -266,10 +264,8 @@ La DIE indique ne pas connaitre précisément les effets de l’inflation sur le
 
 Les montants des projets sélectionnés dans le cadre du programme 348 ont été validés en CNIP en 2019. Ces montants prévoyaient alors une révision annuelle des prix de 1,5 %, conforme aux pratiques en vigueur en matière de constructions publiques. L’épidémie de covid 19 puis la situation internationale ont accru significativement le montant de ces révisions depuis la fin d’année 2021, l’indice BT01 ayant augmenté de 22 points depuis la création de la mission en 2018.
 
-###### Tableau n° 2 : évolution de l’indice du bâtiment depuis la création de la mission Transformation et fonction publiques
-
 <!-- tableau id=p017-t431 pages=17 -->
-Tableau n° 2 :  évolution de l’indice du bâtiment depuis la création de la mission Transformation et fonction publiques
+- **Titre** : Tableau n° 2 :  évolution de l’indice du bâtiment depuis la création de la mission Transformation et fonction publiques
 
 | Période | Index du bâtiment - BT01 - Tous corps d'état - Base 2010 | Date de parution au JO |
 | --- | --- | --- |
@@ -280,9 +276,9 @@ Tableau n° 2 :  évolution de l’indice du bâtiment depuis la création de la
 | 2022-01 | 121,4 | 22/04/2022 |
 | 2023-01 | 128,4 | 16/03/2023 |
 | 2023-12 | 130,6 | 17/02/2024 |
-<!-- /tableau -->
 
-Source : Insee
+- **Source** : Insee
+<!-- /tableau -->
 
 Les simulations effectuées par la DIE établissent un montant total de 70 M€ environ pour couvrir les révisions de prix jusqu’à la réception des opérations sur la globalité du programme de rénovation des cités administratives (2019-2027).
 
@@ -557,10 +553,8 @@ Le Guichet DINUM - Numérique écoresponsable, financé par le FTAP en 2023, a p
 
 L’approche peut être dupliquée pour le programme 352. 10 projets lauréats du FAST 12 et 13 ayant un impact sur la lutte contre le changement climatique ont été financés en 2023 par le programme 352 à hauteur d’1,4 M€ (Cf. Tableau infra). Le produit « Agir » a été incubé par la DINUM et financé à hauteur de 160 000 €. L’identification a posteriori de ces projets « verts » pourrait là aussi justifier leur cotation dans l’annexe dédiée du PLF.
 
-###### Tableau n° 3 : Projets
-
 <!-- tableau id=p026-t342 pages=26 -->
-Tableau n° 3 :  Projets
+- **Titre** : Tableau n° 3 :  Projets
 
 | Projet | Objet | Montant |
 | --- | --- | --- |
@@ -570,9 +564,9 @@ Tableau n° 3 :  Projets
 | ›› Accélérateur de la transition écologique FAST 12 | Aide à la structuration d’un incubateur partenaire porté par l’ADEME | 200 000 € |
 | ›› EnvErgo FAST 13 | Améliorer la prise en compte de l’environnement dans les projets d’aménagement | 200 000 € |
 | ›› Ma cantine FAST 13 | Accompagner au mieux les acteurs de la restauration collective dans leur offre aux consommateurs pour une alimentation de qualité, saine et durable. | 250 000 € |
-<!-- /tableau -->
 
-Source : DINUM
+- **Source** : DINUM
+<!-- /tableau -->
 
 [^20]: 20 Sur la base des expériences passées, le déploiement de cette démarche sur les bâtiments de l’Etat permettrait d’escompter 10 % d’économie d’énergie en moyenne. Le projet s’inscrit dans la réalisation des objectifs fixés dans le cadre des politiques prioritaires du Gouvernement (PPG) visant à réduire le nombre de bâtiments de l’Etat considérés comme des passoires thermiques et à renforcer la performance énergétique des bâtiments de l’Etat conformément aux objectifs fixés dans le cadre du chantier « assurer la rénovation énergétique des bâtiments publics ».
 
@@ -623,10 +617,8 @@ Avec 302,3 M€ d’AE et 312,6 M€ de CP disponibles en 202321, le programme a
 
 L’action sociale interministérielle renvoie aux politiques mises en place par l’État en sa qualité d’employeur. Elles se déclinent principalement en quatre prestations individuelles d’action sociale interministérielle (le Chèque-vacances, le CESU - garde d’enfant 0/6 ans, l’aide à l’installation des personnels de l’État et la prestation d’aide au maintien à domicile pour les pensionnés civils de l’État) et en dispositifs collectifs.
 
-###### Tableau n° 4 : dépense d’action sociale interministérielle par nature et par type d’aide
-
 <!-- tableau id=p030-t318 pages=30 -->
-Tableau n° 4 :  dépense d’action sociale interministérielle par nature et par type d’aide
+- **Titre** : Tableau n° 4 :  dépense d’action sociale interministérielle par nature et par type d’aide
 
 | Prestation | Aide | Dépenses en M€ |
 | --- | --- | --- |
@@ -638,9 +630,9 @@ Tableau n° 4 :  dépense d’action sociale interministérielle par nature et p
 | collective | Rénovation des restaurants inter-administratifs | 11,1 |
 | collective | Sections interministérielles régionales d’action sociale | 6,2 |
 | collective | Logements temporaires | 0,75 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 Comme la Cour l’anticipait dès l’analyse de l’exécution budgétaire 202222, la consommation des crédits d’investissement relatifs à la restauration inter-administrative (RIA) a pâti des retards de travaux et donc un glissement calendaire sur certains projets (-13,9 M€ en CP).
 
@@ -697,10 +689,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 33
 
-###### Tableau n° 5 : financement des écoles de formation des fonctionnaires (CP en exécution)
-
 <!-- tableau id=p033-t152 pages=33 -->
-Tableau n° 5 :  financement des écoles de formation des fonctionnaires (CP en exécution)
+- **Titre** : Tableau n° 5 :  financement des écoles de formation des fonctionnaires (CP en exécution)
 
 |  | En M€ |  | 2019 |  | 2020 |  | 2022 |  | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -717,9 +707,9 @@ Tableau n° 5 :  financement des écoles de formation des fonctionnaires (CP en 
 | Subventions / ETPT |  | 63 |  | 62,1 |  | 63,5 |  | 72,3 |  |
 | (en K€) |  |  |  |  |  |  |  |  |  |
 | Subventions totales (en M€) |  |  | 75,4 |  | 70,1 |  | 71,4 |  | 85,5 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 Le plafond d’emploi autorisé en LFI 2023 est de 646 ETPT, comme en 2022, tandis que la prévision d’exécution 2023 ressort à 650 ETPT sous-plafond. Cela s’explique par l’existence pour certains IRA de doublons sur certains postes, du fait d’absences de longue durée de personnels devant être remplacés.
 
@@ -924,10 +914,8 @@ ANNEXES
 
 45
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p045-t161 pages=45-46 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N ° | Recommandation formulée au sein de la note d’ analyse de l’ exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

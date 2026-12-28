@@ -2098,7 +2098,7 @@ Au total, le SLS représente 133 millions annuels supplémentaires, dont seuls 2
 <!-- entete-page: - 97 - -->
 
 <!-- tableau id=p097-t100 pages=97 -->
-Tableau - SLS : total des revenus annuels à partir duquel il s’applique (province)
+- **Titre** : Tableau - SLS : total des revenus annuels à partir duquel il s’applique (province)
 
 | Personnes logées | Montant des revenus annuels à partir duquel le SLS est dû › Logement PLAI | Montant des revenus annuels à partir duquel le SLS est dû › Logement PLUS | Montant des revenus annuels à partir duquel le SLS est dû › Logement PLS |
 | --- | --- | --- | --- |
@@ -2115,7 +2115,7 @@ Tableau - SLS : total des revenus annuels à partir duquel il s’applique (prov
 <!-- /tableau -->
 
 <!-- tableau id=p097-t431 pages=97 -->
-Tableau - Total des revenus annuels à partir duquel le SLS est dû (Paris et communes limitrophes)
+- **Titre** : Tableau - Total des revenus annuels à partir duquel le SLS est dû (Paris et communes limitrophes)
 
 | Personnes logées | + | Montant des revenus annuels à partir duquel le surloyer est dû › Logement PLAI | Montant des revenus annuels à partir duquel le surloyer est dû › Logement PLUS | Montant des revenus annuels à partir duquel le surloyer est dû › Logement PLS |
 | --- | --- | --- | --- | --- |
@@ -2129,9 +2129,9 @@ Tableau - Total des revenus annuels à partir duquel le SLS est dû (Paris et co
 |  | 1 personne + 3 personnes à charge | 47 835 € | 86 978 € | 113 071 € |
 | 5 | 5 personnes | 47 835 € | 86 978 € | 113 071 € |
 |  | 1 personne + 4 personnes à charge | 53 833 € | 97 874 € | 127 236 € |
-<!-- /tableau -->
 
-Source : service-public.fr
+- **Source** : service-public.fr
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: - 98 - -->
@@ -2163,7 +2163,7 @@ Les titulaires d’une carte d’invalidité se voient appliquer des plafonds pl
 <!-- /tableau -->
 
 <!-- tableau id=p098-t520 pages=98 -->
-Tableau - Total des revenus annuels à partir duquel le SLS est dû lorsqu’au moins une personne a la carte mobilité inclusion invalidité (Paris et communes limitrophes)
+- **Titre** : Tableau - Total des revenus annuels à partir duquel le SLS est dû lorsqu’au moins une personne a la carte mobilité inclusion invalidité (Paris et communes limitrophes)
 
 | Personnes logées | Montant des revenus annuels à partir duquel le SLS est dû › Logement PLAI | Montant des revenus annuels à partir duquel le SLS est dû › Logement PLUS | Montant des revenus annuels à partir duquel le SLS est dû › Logement PLS |
 | --- | --- | --- | --- |
@@ -2172,9 +2172,9 @@ Tableau - Total des revenus annuels à partir duquel le SLS est dû lorsqu’au 
 | › 3 personnes | 40 213 € | 73 105 € | 95 036 € |
 | › 4 personnes | 47 835 € | 86 978 € | 95 036 € |
 | › 5 personnes | 53 833 € | 97 874 € | 127 236 € |
-<!-- /tableau -->
 
-Source : service-public.fr
+- **Source** : service-public.fr
+<!-- /tableau -->
 
 Le SLS ne s’applique pas aux immeubles à loyer moyen (ILM) Outre-mer (L. 441-14 CCH).
 
@@ -4057,7 +4057,7 @@ Les sorts de la commission sont repris dans le tableau ci-dessous :
 <!-- entete-page: - 180 - -->
 
 <!-- tableau id=p180-t099 pages=180 -->
-Article(s) additionnel(s) après Article 5
+- **Titre** : Article(s) additionnel(s) après Article 5
 
 | M. GRAND | 112 rect. bis | Abrogation des règles d’urbanisme des zones d’urbanisation préférentielles en Languedoc-Roussillon › Réduction du délai de mise à disposition du | Rejeté |
 | --- | --- | --- | --- |

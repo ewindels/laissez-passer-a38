@@ -151,10 +151,8 @@ Il sera profondément transformé en 2025. La loi de financement de la sécurit�
 
 Il n’est à ce stade pas décidé si les financements de l’État au régime général, au titre de la couverture de ses engagements passés envers les régimes spéciaux, seront organisés par des financements budgétaires ni, si tel est le cas, si les crédits correspondants relèveront de la mission Régimes sociaux et de retraite.
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
-
 <!-- tableau id=p010-t319 pages=10 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2023/LFI 2022 | CP | Évolution LFI 2023/LFI 2022 |
 | --- | --- | --- | --- | --- |
@@ -162,9 +160,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre c
 | Programme 197 | 802,0 | 0,00 % | 802,0 | 0,00 % |
 | Programme 198 | 4 278,6 | - 1,73 % | 4 278,6 | - 1,73 % |
 | Mission | 6 136,9 | - 0,56 % | 6 136,9 | - 0,56 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des responsables de programme
+- **Source** : Cour des comptes d’après les données des responsables de programme
+<!-- /tableau -->
 
 <!-- p. 11 -->
 
@@ -304,19 +302,17 @@ Un transfert de crédits du programme 198 à destination du programme 203 Infras
 <!-- p. 17 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
-###### Tableau n° 2 : évolution de la réserve de précaution par programme au cours de l’exercice 2023
-
 <!-- tableau id=p017-t151 pages=17 -->
-Tableau n° 2 :  évolution de la réserve de précaution par programme au cours de l’exercice 2023
+- **Titre** : Tableau n° 2 :  évolution de la réserve de précaution par programme au cours de l’exercice 2023
 
 |  | Taux de mise en réserve | Montant mis en réserve | LFFG pour 2023 | Dégel de la réserve novembre 2023 (b) | Dégel en gestion (b)/(a) |
 | --- | --- | --- | --- | --- | --- |
 | P 195 | 5 % | 63,4 M€ | - | 63,4 M€ | 100 % |
 | › P 197 | 5 % | 31,8 M€ | - | 31,8 M€ | 100 % |
 | › P 198 | 5 % | 267 M€ | - 188,9 M€ | 78,1 M€ * | 29 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données des responsables de programme
+- **Source** : Cour des comptes à partir des données des responsables de programme
+<!-- /tableau -->
 
 La Cour maintient ses réserves sur la pratique du gel de crédits sur la mission. L’annulation de crédits en LFR ou en LFFG ne nécessite pas leur gel préalable.
 
@@ -333,10 +329,8 @@ La direction du budget considère que la réserve de précaution permet principa
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 3 : synthèse des crédits programmés en LFI et consommés
-
 <!-- tableau id=p018-t138 pages=18 -->
-Tableau n° 3 : synthèse des crédits programmés en LFI et consommés
+- **Titre** : Tableau n° 3 : synthèse des crédits programmés en LFI et consommés
 
 |  | Programme 195 › AE | Programme 195 › CP | Programme 197 › AE | Programme 197 › CP | Programme 198 › AE | Programme 198 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -355,14 +349,12 @@ Tableau n° 3 : synthèse des crédits programmés en LFI et consommés
 | LFFG 30/11/23 | \+ 2,2 | \+ 2,2 |  |  | - 188,9 | - 188,9 | - 186,7 | - 186,7 |
 | Exécution 2023 | 1 058,4 | 1 058,4 | 802,0 | 802,0 | 4 071,9 | 4 071,9 | 5 932,3 | 5 932,3 |
 | LFI 2024 | 1 075,6 | 1 075,6 | 787,3 | 787,3 | 4 365,7 | 4 365,7 | 6 228,6 | 6 228,6 |
+
+- **Note** : en raison des arrondis, le résultat de certaines opérations peut présenter des écarts. La LFI 2024 intègre à la mission des régimes spéciaux de la comédie française (4,9 M€) et de l’opéra de Paris (20,9 M€). Source : responsables de programme
 <!-- /tableau -->
 
-Note : en raison des arrondis, le résultat de certaines opérations peut présenter des écarts. La LFI 2024 intègre à la mission des régimes spéciaux de la comédie française (4,9 M€) et de l’opéra de Paris (20,9 M€). Source : responsables de programme
-
-###### Tableau n° 4 : crédits autorisés et exécutés en 2023 par action (CP, en M€)
-
 <!-- tableau id=p018-t609 pages=18-19 -->
-Tableau n° 4 :  crédits autorisés et exécutés en 2023 par action (CP, en M€)
+- **Titre** : Tableau n° 4 :  crédits autorisés et exécutés en 2023 par action (CP, en M€)
 
 |  | LFI 2023 | Exécution 2023 | Exécution - LFI |
 | --- | --- | --- | --- |
@@ -472,28 +464,24 @@ En 2023, les subventions de l’État ont contribué à financer 66 % des dépen
 
 La singularité du régime des marins demeure : 79 % de ses dépenses de pensions sont financées par l’État, alors qu’il ne s’agit pas d’un régime fermé, et 11 % seulement le sont par les cotisations. Les spécificités de ce régime ont été récemment examinées par la Cour11.
 
-###### Tableau n° 5 : rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2016-2023
-
 <!-- tableau id=p022-t339 pages=22 -->
-Tableau n° 5 :  rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2016-2023
+- **Titre** : Tableau n° 5 :  rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2016-2023
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CPRP SNCF | 62,0 % | 61,6 % | 62,1 % | 61,2 % | 63,4 % | 62,7 % | 62,2 % | 60,3 % |
 | › CRP RATP | 58,5 % | 60,5 % | 61,8 % | 58,2 % | 61,8 % | 61,4 % | 63,8 % | 62,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données fournies par la direction du budget
+- **Source** : Cour des comptes à partir des données fournies par la direction du budget
+<!-- /tableau -->
 
 [^10]: 10 Le régime bénéficie en outre de la compensation démographique inter-régimes. 11 Cour des comptes, L’Établissement national des invalides de la marine (Énim), septembre 2023.
 
 <!-- p. 23 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
-###### Tableau n° 6 : subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2023 (en M€)
-
 <!-- tableau id=p023-t151 pages=23 -->
-Tableau n° 6 :  subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2023 (en M€)
+- **Titre** : Tableau n° 6 :  subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2023 (en M€)
 
 |  | Dépenses de la branche vieillesse | Subvention de l'État | Montant des cotisations (prévision) | Cotisations / dépenses | Subvention / dépenses |
 | --- | --- | --- | --- | --- | --- |
@@ -502,9 +490,9 @@ Tableau n° 6 :  subvention de l’État et cotisations en proportion des dépen
 | Retraite des marins | 1 012,5 | 802,0 | 116,0 | 11,5 % | 79,2 % |
 | Retraite des mines | 1 092,5 | 924,6 | 6,2 | 0,6 % | 84,6 % |
 | Total | 8 789,3 | 5 780,7 | 2 614,6 | 29,7 % | 65,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données fournies par la direction du budget
+- **Source** : Cour des comptes à partir des données fournies par la direction du budget
+<!-- /tableau -->
 
 À l’exception de celles versées aux régimes de retraite des mines et des marins, pour lesquels l’État n’est pas juridiquement tenu d’équilibrer le solde annuel, ces subventions constituent des subventions d’équilibre12.
 
@@ -519,10 +507,8 @@ Du fait de la forte inflation au cours de l’exercice 2023, on constate une aug
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 7 : masse des pensions, prévisions 2023-2026 (en M€ constants)
-
 <!-- tableau id=p024-t138 pages=24 -->
-Tableau n° 7 : masse des pensions, prévisions 2023-2026 (en M€ constants)
+- **Titre** : Tableau n° 7 : masse des pensions, prévisions 2023-2026 (en M€ constants)
 
 |  | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
@@ -530,9 +516,9 @@ Tableau n° 7 : masse des pensions, prévisions 2023-2026 (en M€ constants)
 | CRP RATP | 1 278 | 1 324 | 1 359 | 1 394 |
 | Retraite des marins | 955 | 936 | 917 | 897 |
 | Retraite des mines | 1 071 | 1 013 | 985 | 933 |
-<!-- /tableau -->
 
-Source : responsables de programme, sauf pour le régime des mines (estimation de la Cour des comptes à partir des projections du Conseil d’orientation des retraites de 2017).
+- **Source** : responsables de programme, sauf pour le régime des mines (estimation de la Cour des comptes à partir des projections du Conseil d’orientation des retraites de 2017).
+<!-- /tableau -->
 
 La direction du budget estime que les dépenses de l’État dans le périmètre de la mission (avant décision sur les implications de la mise en place du nouveau schéma unique de financement des régimes fermés) augmenteraient de 4,6 % entre 2023 et 2026, avec les évolutions suivantes pour chaque programme sur la période :
 
@@ -542,10 +528,8 @@ La direction du budget estime que les dépenses de l’État dans le périmètre
 
 - enfin, le programme 198 (régimes des transports terrestres, dont SNCF et RATP) aurait des besoins de subvention en plus forte hausse, de 7,2 %.
 
-###### Tableau n° 8 : évolution prévisionnelle des crédits de la mission à trois ans (en M€ courants)
-
 <!-- tableau id=p024-t537 pages=24 -->
-Tableau n° 8 : évolution prévisionnelle des crédits de la mission à trois ans (en M€ courants)
+- **Titre** : Tableau n° 8 : évolution prévisionnelle des crédits de la mission à trois ans (en M€ courants)
 
 |  | LFI 2023 | PLF 2024 | Prévision 2025 | Prévision 2026 |
 | --- | --- | --- | --- | --- |
@@ -553,9 +537,9 @@ Tableau n° 8 : évolution prévisionnelle des crédits de la mission à trois a
 | Programme 197 | 802,0 | 787,3 | 823,2 | 824,2 |
 | Programme 198 | 4 278,6 | 4 365,6 | 4 500,9 | 4 586,9 |
 | Total | 6 136,9 | 6 228,6 | 6 368,9 | 6 420,1 |
-<!-- /tableau -->
 
-Source : direction du budget, hors intégration dans la mission des régimes de retraite de l’Opéra national de Paris et de la Comédie française à compter de l’exercice 2024
+- **Source** : direction du budget, hors intégration dans la mission des régimes de retraite de l’Opéra national de Paris et de la Comédie française à compter de l’exercice 2024
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
@@ -658,10 +642,8 @@ La Cour formule les recommandations suivantes :
 
 Les dépenses du programme 195 sont essentiellement déterminées par la démographie des bénéficiaires et par les revalorisations des pensions et allocations versées. La programmation initiale de 2023 était alignée sur la dotation ouverte en LFI (1 056,3 M€), contre 1 095,8 M€ en LFI pour 2021 (- 39,5 M€, soit - 3,6 %). La très grande majorité des crédits exécutés du programme (924,6 M€) est affectée à la caisse des mines.
 
-###### Tableau n° 9 : compte de résultat du régime de retraite des mines en 2023 (en M€)
-
 <!-- tableau id=p030-t436 pages=30 -->
-Tableau n° 9 : compte de résultat du régime de retraite des mines en 2023 (en M€)
+- **Titre** : Tableau n° 9 : compte de résultat du régime de retraite des mines en 2023 (en M€)
 
 | Charges | Charges › LFI 2023 | Charges › Exécution | Charges › Écart | Produits | Produits › LFI 2023 | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,9 +652,9 @@ Tableau n° 9 : compte de résultat du régime de retraite des mines en 2023 (en
 | Charges financières | 25,37 | 33,24 | 7,87 | Produits financiers | 18,43 | 21 | 2,57 |
 | Compensation démo (-) | 0 | 0 | 0 | Compensation démo (+) | 194,01 | 189,19 | - 4,82 |
 | Total | 1 137,51 | 1 145,68 | 8,17 | Total | 1 137,51 | 1 140,98 | 3,47 |
-<!-- /tableau -->
 
-Note : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+- **Note** : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+<!-- /tableau -->
 
 La subvention de l’État au régime de la Seita en LFI (130,4 M€) est stable par rapport à 2022. Une ouverture en LFFG de 2,17 M€ est intervenue pour couvrir les besoins du régime, portant l’exécution à 132,9 M€, compte tenu d’un complément de 330 000 € apporté au régime
 
@@ -694,10 +676,8 @@ Sur le volet des dépenses, l’effectif des pensionnés est proche de la projec
 
 Au total, la prévision de solde du régime de retraite des marins fait apparaître un excédent de 32,4 M€ pour l’exercice 2023.
 
-###### Tableau n° 10 : compte de résultat simplifié du régime de retraite des marins en 2023 (en M€)
-
 <!-- tableau id=p031-t433 pages=31 -->
-Tableau n° 10 :  compte de résultat simplifié du régime de retraite des marins en 2023 (en M€)
+- **Titre** : Tableau n° 10 :  compte de résultat simplifié du régime de retraite des marins en 2023 (en M€)
 
 | Charges | Charges › LFI 2023 | Charges › Exécution | Charges › Écart | Produits | Produits › LFI 2023 | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -706,9 +686,9 @@ Tableau n° 10 :  compte de résultat simplifié du régime de retraite des mari
 | Autres charges | 10,15 | 20,02 | 9,87 | Autres produits | 37,41 | 62,84 | 25,43 |
 | Compensation démo (-) | 0 | 0 | 0 | Compensation démo (+) | 78,8 | 76,09 | - 2,71 |
 | Total | 1 034 | 1 041,25 | 6,98 | Total | 1 024,22 | 1 073,65 | 49,43 |
-<!-- /tableau -->
 
-Note : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Énim
+- **Note** : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Énim
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -741,19 +721,17 @@ LES POLITIQUES PUBLIQUES
 
 33
 
-###### Tableau n° 11 : prévision des montants de compensations versées par la Cnav et l’Agirc-Arrco à la CPRP SNCF à la suite de la fermeture du statut SNCF (en M€ constants)
-
 <!-- tableau id=p033-t165 pages=33 -->
-Tableau n° 11 :  prévision des montants de compensations versées par la Cnav et l’Agirc-Arrco à la CPRP SNCF à la suite de la fermeture du statut SNCF (en M€ constants)
+- **Titre** : Tableau n° 11 :  prévision des montants de compensations versées par la Cnav et l’Agirc-Arrco à la CPRP SNCF à la suite de la fermeture du statut SNCF (en M€ constants)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Cnav | 5 | 11 | 26 | 44 | 62 | 76 |
 | Agirc-Arrco | 5 | 12 | 22 | 37 | 51 | 63 |
 | Total | 10 | 23 | 48 | 81 | 114 | 139 |
-<!-- /tableau -->
 
-Source : estimations de la CPRP SNCF, de la Cnav et de l’Agirc-Arrco
+- **Source** : estimations de la CPRP SNCF, de la Cnav et de l’Agirc-Arrco
+<!-- /tableau -->
 
 Pour 2023, le montant total versé par le régime général et l’Agirc-Arrco en application de ces mécanismes a atteint 98,2 M€ (soit + 17,2 M€ par rapport aux projections revues à la hausse en 2022). Cette compensation spécifique arrivera à son terme en 2025. L’article 15 de la LFSS pour 2024 prévoit qu’il sera remplacé par un mécanisme général simplifié (voir supra).
 
@@ -772,10 +750,8 @@ En conséquence, par rapport à un montant de 3 450,1 M€ inscrit en LFI pour 2
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 12 : compte de résultat simplifié de la CPRP SNCF en 2023 (en M€)
-
 <!-- tableau id=p034-t138 pages=34 -->
-Tableau n° 12 : compte de résultat simplifié de la CPRP SNCF en 2023 (en M€)
+- **Titre** : Tableau n° 12 : compte de résultat simplifié de la CPRP SNCF en 2023 (en M€)
 
 | Charges | Charges › LFI 2023 | Charges › Exécution | Charges › Écart | Produits | Produits › LFI 2023 | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -785,9 +761,9 @@ Tableau n° 12 : compte de résultat simplifié de la CPRP SNCF en 2023 (en M€
 | Compensation démographique (-) |  |  | 0 | Compensation démographique (+) | 75 | 85,49 | 10,49 |
 |  |  |  |  | Compensation Cnav-AA | 56,8 | 98,26 | 41,46 |
 | Total | 5 497,55 | 5 411,97 | - 85,58 | Total | 5 497,27 | 5 416,38 | - 80,89 |
-<!-- /tableau -->
 
-Note : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+- **Note** : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+<!-- /tableau -->
 
 Le résultat provisoire de la CPRP SNCF, solde des charges (5 412,0 M€) et des produits (5 416,4 M€), serait positif de 4,4 M€ pour l’exercice 2023.
 
@@ -811,10 +787,8 @@ LES POLITIQUES PUBLIQUES
 
 Les cotisations encaissées sont conformes aux prévisions (505,8 M€) et les dépenses de pension ne sont que de 7,5 M€ supérieures à la prévision, écart partiellement compensé par des économies sur la gestion administrative et une baisse du montant de la compensation démographique inter-régimes à la charge de la caisse.
 
-###### Tableau n° 13 : compte de résultat simplifié de la CRP RATP en 2023 (en M€)
-
 <!-- tableau id=p035-t217 pages=35 -->
-Tableau n° 13 : compte de résultat simplifié de la CRP RATP en 2023 (en M€)
+- **Titre** : Tableau n° 13 : compte de résultat simplifié de la CRP RATP en 2023 (en M€)
 
 | Charges | Charges › LFI 2023 | Charges › Exécution | Charges › Écart | Produits | Produits › LFI 2023 | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -823,9 +797,9 @@ Tableau n° 13 : compte de résultat simplifié de la CRP RATP en 2023 (en M€)
 | Autres charges | 0,7 | 0,9 | 0,2 | Autres produits | 1,2 | 1,3 | 0,1 |
 | Compensation démographique (-) | 24 | 21 | - 3 | Compensation démo graphique (+) |  |  | 0 |
 | Total | 1324,7 | 1328,9 | 4,2 | Total | 1317,4 | 1316,9 | -0,5 |
-<!-- /tableau -->
 
-Note : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+- **Note** : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+<!-- /tableau -->
 
 Au total, le solde technique provisoire serait négatif de 12 M€, ce qui réduirait d’autant le niveau de trésorerie de la CRP RATP.
 
@@ -952,10 +926,8 @@ En 2023, les objectifs de la COG pour les différentes dépenses de fonctionneme
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 14 : dépenses de fonctionnement de l’Énim 2018-2023 (en M€)
-
 <!-- tableau id=p042-t137 pages=42 -->
-Tableau n° 14 :  dépenses de fonctionnement de l’Énim 2018-2023 (en M€)
+- **Titre** : Tableau n° 14 :  dépenses de fonctionnement de l’Énim 2018-2023 (en M€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -971,9 +943,9 @@ Tableau n° 14 :  dépenses de fonctionnement de l’Énim 2018-2023 (en M€)
 | Total dépenses de fonctionnement |  |  |  |  |  |  |
 | › Objectif de la COG | 27,40 | 27,00 | 26,48 | 27,69 | 26,83 | 26,59 |
 | › Exécution | 27,11 | 27,46 | 26,25 | 25,54 | 26,63 | 27,45 |
-<!-- /tableau -->
 
-Note : toutes branches. Sources : DGAMPA, Énim
+- **Note** : toutes branches. Sources : DGAMPA, Énim
+<!-- /tableau -->
 
 Les pistes d’économies mises en œuvre dans le cadre de la trajectoire fixée par la COG ne peuvent avoir qu’un impact marginal pour le budget de l’État au regard du montant limité de la subvention pour charges de service public.
 
@@ -985,19 +957,17 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES RÉGIMES SOCIAUX ET DE R
 
 43
 
-###### Tableau n° 15 : plafond d’emplois de l’Énim prévu et exécuté sur 2016-2023 (en ETPT)
-
 <!-- tableau id=p043-t146 pages=43 -->
-Tableau n° 15 : plafond d’emplois de l’Énim prévu et exécuté sur 2016-2023 (en ETPT)
+- **Titre** : Tableau n° 15 : plafond d’emplois de l’Énim prévu et exécuté sur 2016-2023 (en ETPT)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois (LFI) | 344 | 337 | 319 | 307 | 294 | 293 | 293 | 290 |
 | Exécution du plafond d'emplois | 344 | 326 | 314 | 301 | 288 | 278 | 280,6 | 282.6 |
 | Écart | 0 | -11 | -5 | -6 | -6 | -15 | -12,4 | -7,4 |
-<!-- /tableau -->
 
-Sources : DGAMPA, Énim
+- **Source** : DGAMPA, Énim
+<!-- /tableau -->
 
 Une trajectoire de réduction des coûts de gestion d’environ 1,5 % par an est inscrite dans la COG 2022-2026. Les leviers identifiés pour atteindre cet objectif se limitent au renforcement des partenariats inter-régimes, à la rationalisation du système d’information et à l’adaptation de la gestion du patrimoine immobilier.
 
@@ -1008,18 +978,16 @@ Depuis 2012, l’État ajuste sa subvention à l’Énim en faisant appel à la 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 16 : résultat et trésorerie de l’Énim branche vieillesse, 2018-2024 (en M€ courants)
-
 <!-- tableau id=p044-t146 pages=44 -->
-Tableau n° 16 :  résultat et trésorerie de l’Énim branche vieillesse, 2018-2024 (en M€ courants)
+- **Titre** : Tableau n° 16 :  résultat et trésorerie de l’Énim branche vieillesse, 2018-2024 (en M€ courants)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 (p) | 2024 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat | -3 | 17,6 | 12 | 25,4 | 15,26 | 32,2 | -20,0 |
 | Trésorerie | 9,64 | 25,39 | 34,37 | 56,62 | 63,11 | 201,0 | 144,0 |
-<!-- /tableau -->
 
-Note : les données 2023 et 2024 sont provisoires. Sources : DGAMPA, Énim
+- **Note** : les données 2023 et 2024 sont provisoires. Sources : DGAMPA, Énim
+<!-- /tableau -->
 
 Le montant des capitaux propres de l’Énim s’élevait au 31 décembre 2022 à 112,36 M€ contre 97,01 M€ au 31 décembre 2021 compte tenu d’un résultat excédentaire de 15 M€. Leur montant au 31 décembre 2023 sera connu après clôture de l’exercice 2023, soit en mai 2024.
 
@@ -1037,10 +1005,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES RÉGIMES SOCIAUX ET DE R
 
 45
 
-###### Tableau n° 17 : coûts et ratio de gestion 2018-2023
-
 <!-- tableau id=p045-t133 pages=45 -->
-Tableau n° 17 : coûts et ratio de gestion 2018-2023
+- **Titre** : Tableau n° 17 : coûts et ratio de gestion 2018-2023
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1056,9 +1022,9 @@ Tableau n° 17 : coûts et ratio de gestion 2018-2023
 | Régime de retraite des marins |  |  |  |  |  |  |
 | › Coûts de gestion (M€ courants) | 9,3 | 9,6 | 9,5 | 9,7 | 9,6 | 9,9 |
 | › Ratio de gestion (€) | 0,90 | 0,94 | 0,95 | 0,98 | 0,97 | 0,96 |
-<!-- /tableau -->
 
-Note : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension. Source : PAP 2024
+- **Note** : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension. Source : PAP 2024
+<!-- /tableau -->
 
 Pour les quatre principaux régimes de retraite financés par la mission (RATP, SNCF, mines et marins), l’État est lié par une COG, qui prévoit un suivi des coûts de gestion. Bien que ces coûts soient très inférieurs aux charges de pension, ils constituent un des déterminants de la dépense auquel l’État doit veiller.
 
@@ -1155,10 +1121,8 @@ ANNEXES
 
 51
 
-##### Annexe n° 2 : suvi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p051-t145 pages=51-52 -->
-Annexe n° 2 : suvi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : suvi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Libellé de la recommandation | Observation de l’administration | Observation de la Cour | Appréciation du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1167,7 +1131,7 @@ Annexe n° 2 : suvi des recommandations formulées au titre de l’exécution bu
 | 3 | (DGAMPA, DB, DGITM) : Dès la prochaine loi de finances, définir, dans le cadre des projets et rapports annuels de performances, des indicateurs harmonisés de délai de liquidation et d’exactitude des montants de prestations servies (recommandation reformulée | La DB indique qu’un travail d’harmonisation a été réalisé pour l’indicateur rapportant les coûts de gestion aux prestations servies, qui n’est plus exprimé en % mais en termes de dépenses de gestion pour 100 € de prestations servies. Elle rappelle que l’ensemble des indicateurs sont définis, de façon contractuelle, par le biais des conventions d’objectifs et de gestion. La DGAMPA et la DGITM ne répondent pas précisément. | L’harmonisation, en présentation, de l’indicateur rapportant les coûts de gestion aux prestations servies constitue une avancée très timide et a été réalisé il y a un an. | Non mise en œuvre. |
 | 4 | (DGAMPA, DB, DGITM) : Présenter les comptes de résultat simplifiés des principaux régimes de la mission (en LFI, selon les dernières prévisions et en exécution) et leurs sous-jacents, ainsi que les évaluations disponibles de l’incidence financière des réformes mises en œuvre sur les régimes spéciaux de retraite (recommandation complétée). | Le RAP portant sur l’exercice budgétaire 2023, qui sera publié en avril prochain, comprendra les comptes de résultats simplifiés pour le régime de retraite des mines et celui des marins. Compte tenu des particularités de chaque régime (et du manque de granularité dans les données disponibles pour certains d’entre eux), elle considère qu’il est difficile de faire figurer dans les documents budgétaires les effets des réformes sur les régimes spéciaux, mais elle se dit prête à faire des zooms spécifiques pour certains régimes sans s’engager à les systématiser pour l’ensemble. | Il n’y a pas d’obstacles techniques pour présenter les comptes de résultat simplifiés des principaux régimes de la mission (en LFI et en exécution). Malgré les incertitudes, les chiffrages des réformes pour les régimes les plus importants de la mission pourraient être rappelés, en les rebasant sur les dernières données connues. | Non mise en œuvre Les comptes de résultats simplifiés ne figurent toujours pas dans les RAP ni les PAP |
 
-* Totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandation devenue sans objet.
+- **Note** : * Totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandation devenue sans objet.
 <!-- /tableau -->
 
 <!-- p. 52 -->

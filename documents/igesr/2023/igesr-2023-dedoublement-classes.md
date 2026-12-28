@@ -98,7 +98,6 @@ du sport et de la recherche
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 1 -->
 
 ### SYNTHÈSE
 
@@ -117,7 +116,6 @@ les résultats des élèves et les pratiques des enseignants, Document�
 [^1]: 1 Linda Ben Ali et al. (janvier 2019). Dispositif d'observation et d'évaluation « CP Dédoublés » : premiers résultats, Document de travail, Série « Études » n° 2019‐01. Sandra Andreu et al. (septembre 2021). Évaluation de l’impact de la réduction de la taille des classes de CP et de CE1 en REP+ sur
 
 <!-- p. 8 -->
-<!-- pied-page: 2 -->
 
 dédoublées, formations départementales ciblées en fonction des résultats des élèves aux évaluations, etc.), et  d’autres  territoires  où  les  actions  en  direction  des  classes  dédoublées  restent  rares  dans  les circonscriptions, faute de reposer sur une vision partagée par tous les acteurs.
 
@@ -132,7 +130,6 @@ Une difficulté majeure a été systématiquement signalée par les IA�
 Le  recrutement  des  enseignants  des  classes  dédoublées  s’est  opéré  de  façons  diverses  selon  les départements et, parfois, selon les niveaux de classes, avec, par exemple, des postes spécifiques en CP mais pas en grande section. Pour la mission, il est préférable de ne pas créer de postes spécifiques pour les enseignants des classes dédoublées, afin de laisser la latitude nécessaire au sein de l’école : suivi d’une classe pendant deux années, possibilité de changer de niveau si les enseignants le souhaitent, modification de la répartition des services lorsqu’un congé long est prévu, etc. La création des classes dédoublées a augmenté le  nombre  d’enseignants  des  écoles  et,  par  conséquent,  les  attentes  de  travail  collectif  de  l’équipe pédagogique. La charge de travail des directeurs s’en trouve accrue ainsi que leur responsabilité pour établir la  répartition  des  services  la  plus  pertinente  pour  les  apprentissages  des  élèves.  Pour  la  mission,  les directeurs d’écoles en éducation prioritaire ayant au moins une décharge à mi‐temps doivent être recrutés sur des postes spécifiques, après un entretien.
 
 <!-- p. 9 -->
-<!-- pied-page: 3 -->
 
 De façon générale, la mesure est perçue très positivement par les enseignants et les directeurs d’écoles qui y  voient  de  meilleures  conditions  de  travail  pour  eux  et  leurs  élèves,  et  donc  une  amélioration  des apprentissages des savoirs fondamentaux. Peu d’évolutions de pratiques sont véritablement mises en avant par les enseignants, si ce n’est celles qui concernent l’enseignement de la lecture au CP. Les bénéfices liés à la mesure sont plutôt vus dans l’attention que l’enseignant peut consacrer à chaque élève, dans le temps disponible pour aider les élèves en difficulté au moment où les difficultés apparaissent, dans le calme et la sérénité propices aux apprentissages dans une classe à effectif réduit.
 
@@ -143,7 +140,6 @@ Les accompagnements collectifs prévus dans le cadre du PPCR ont égal
 De façon générale, si des éléments positifs sont repérés concernant les apprentissages des élèves bénéficiant d’un enseignement en classe dédoublée, force est de constater que tous les bénéfices attendus de cette mesure ne sont pas encore obtenus aujourd’hui. La mise en place de la mesure doit être accompagnée d’un travail renforcé en éducation prioritaire sur les premiers apprentissages en amont des classes dédoublées, dès la première année de scolarisation à l’école maternelle, afin de développer un enseignement ambitieux notamment sur le langage, le lexique et la connaissance du nombre. De plus, il est nécessaire de renforcer l’accompagnement des enseignants travaillant dans les classes dédoublées : mise en place de formations spécifiques  et  visites‐conseils  au  cœur  de  la  classe  chaque  année  pour  tous  les  enseignants  des  classes dédoublées.  Enfin,  les  évaluations  nationales  doivent  être  davantage  utilisées  pour  éclairer  les  pilotes académiques et départementaux sur les priorités à retenir et les lieux d’actions à privilégier.
 
 <!-- p. 10 -->
-<!-- pied-page: 4 -->
 
 # Liste des préconisations
 
@@ -178,7 +174,6 @@ Recommandation n° 8 : Faire évoluer le portage national du dossier 
 Recommandation n° 9 : Faire évoluer l’organisation des mutations intra‐départementales des enseignants, afin que les projets d’école, ou au moins les points saillants ces projets, soient accessibles aux enseignants lorsqu’ils émettent des vœux de mutation pour qu’ils puissent s’assurer en amont que le projet de l’école où ils souhaitent muter correspond bien à leur appétence et qu’ils y adhèrent pleinement.
 
 <!-- p. 11 -->
-<!-- pied-page: 5 -->
 
 #### Recommandations relevant des niveaux académique, départemental et de circonscription
 
@@ -221,7 +216,6 @@ Recommandation n° 15 : Repositionner les accompagnements des classes d
 - le ciblage d’écoles et de thématiques d’observations, en s’appuyant sur les résultats des élèves aux évaluations nationales des trois ou quatre dernières années.
 
 <!-- p. 12 -->
-<!-- pied-page: 6 -->
 
 # Introduction
 
@@ -240,7 +234,6 @@ Les  apprentissages  des  élèves  de  l’école  primaire  s’imposen
 [^2]: 2 TIMSS 2015 mathématiques et sciences – Évaluation internationale des élèves de CM1, Note d’information n° 33, DEPP, 2016. 3 Les performances en orthographe des élèves en fin d’école primaire (1987‐2007‐2015), Note d’information n° 28, DEPP, 2016. 4 PIRLS 2011 – Étude internationale sur la lecture des élèves au CM1, évolution des performances en dix ans, Note d’information n° 21, DEPP, 2012.
 
 <!-- p. 13 -->
-<!-- pied-page: 7 -->
 
 À la rentrée 2017, le ministère chargé de l’éducation nationale a commencé à mettre en place la mesure consistant à limiter à douze élèves la taille des classes de CP et de CE1 en éducation prioritaire. Cet effectif de douze élèves était initialement vu comme un plafond, mais il pouvait néanmoins être légèrement dépassé si les effectifs de l’école y contraignaient. Dans le cas où le bâti ne permettait pas l’installation des nouvelles classes créées dans une salle propre, deux classes de douze élèves avec chacune un enseignant étaient installées dans une même salle, dans une situation qualifiée de co‐enseignement. Dans certains cas, les municipalités ont construit des cloisons permettant d’avoir des salles plus petites mais en nombre suffisant.
 
@@ -273,7 +266,6 @@ dans le premier degré. La répartition par académie est disponible en
 [^5]: 5 En France, à la rentrée 2021, 6 633 écoles accueillant 1 144 011 élèves sont en éducation prioritaire, soit 17,7 % des élèves scolarisés dans le premier degré en France (public + privé sous contrat). Ce taux varie selon les académies de 4,3 % en Bretagne à 100 % à Mayotte ; il est de 15,5 % pour la France métropolitaine et de 63,1 % pour les DROM (départements et régions d’outremer). Depuis 2014, l’éducation prioritaire est subdivisée en deux secteurs :
 
 <!-- p. 14 -->
-<!-- pied-page: 8 -->
 
 mission. Dans chacun des 22 départements visités, la mission a sélectionné une à trois circonscriptions ayant des écoles en éducation prioritaire et s’est déplacée dans ces circonscriptions où ont été menés quatre entretiens :
 
@@ -310,7 +302,6 @@ Dans une seconde partie, elle  tire des enseignements  de ses observat
 [^8]: 8 La liste des circonscriptions concernées et des réseaux d’éducation prioritaire au sein desquels les enseignants rencontrés travaillent est fournie en annexe 4.
 
 <!-- p. 15 -->
-<!-- pied-page: 9 -->
 
 # 1. Les observations de la mission
 
@@ -334,7 +325,6 @@ en CE1, Note d’Information n° 22.03, DEPP : https://doi.org/10.48464/
 
 <!-- p. 16 -->
 <!-- entete-page: Tableau n° 1 : Les perturbations du système éducatif pendant la crise sanitaire -->
-<!-- pied-page: 10 -->
 
 Premier confinement du 17 mars au 11 mai 2020 : les écoles sont fermées.
 
@@ -365,7 +355,6 @@ En janvier 2022, une remontée du nombre de cas positifs conduit à 
 Ce protocole conduit à des perturbations importantes du fonctionnement des écoles, d’une part en conduisant à de nombreuses absences d’élèves et d’autre part en imposant de nombreuses vérifications de réalisations de tests pour les directeurs et les équipes enseignantes.
 
 <!-- p. 17 -->
-<!-- pied-page: 11 -->
 
 #### 1.1.2. Une impulsion nationale forte à partir de 2018 pour renforcer l’enseignement des savoirs fondamentaux, et en particulier l’enseignement de la lecture au CP
 
@@ -386,23 +375,21 @@ Lors du séminaire des IEN de la rentrée 2018, appelé « P500 »,�
 [^12]: 12 Bulletin officiel spécial n° 3 du 26 avril 2018 13 https://eduscol.education.fr/3107/guides‐fondamentaux‐pour‐l‐enseignement 14 La fluence en lecture est la capacité à lire un texte à haute voix. Elle est mesurée par le nombre de mots correctement lus en une minute. Un adulte lit environ 200 mots en une minute. Les évaluations nationales fixent le seuil de réussite dans les tests d’entrée au CE1 à 29 ou 30 mots correctement lus en une minute selon le texte proposé. Le niveau attendu à la fin de l’école primaire est de 120 mots correctement lus en une minute.
 
 <!-- p. 18 -->
-<!-- pied-page: 12 -->
 
 Ces  actions  concomitantes  à  partir  de  septembre  2018  (ouverture  des  CP  dédoublés  en  REP  et accompagnement renforcé des classes dédoublées avec focale forte sur l’apprentissage de la lecture) ont conduit à des évolutions importantes des résultats en lecture entre 2018 et 2019 au niveau national.
 
 <!-- tableau id=p018-t125 pages=18 -->
-Tableau n° 2 : Taux de réussite aux évaluations nationales de fluence à l’entrée au CE1
+- **Titre** : Tableau n° 2 : Taux de réussite aux évaluations nationales de fluence à l’entrée au CE1
 
 |  |  | REP | HEP | Écart « HEP ‐ REP » |
 | --- | --- | --- | --- | --- |
 | Rentrée 2018 | Classes de CP en REP non dédoublées en 2017‐2018 | 59,2 % | 70,4 % | 11,2 |
 | Rentrée 2019 | Classes de CP en REP dédoublées en 2018‐2019 | 64,7 % | 71,9 % | 7,2 |
 | Écart entre 2018 et 2019 |  | \+ 5,5 | \+ 1,5 | ‐ 4 |
+
+- **Lecture** : les pourcentages correspondent aux taux de réussite sur le champ « Lire à voix haute un texte » des évaluations nationales de début de CE1, correspondant à la lecture d’au moins 30 mots par minute du même texte proposé en 2018 et 2019. Les écarts sont donnés en points de pourcentage.
+- **Source** : DEPP
 <!-- /tableau -->
-
-Lecture : les pourcentages correspondent aux taux de réussite sur le champ « Lire à voix haute un texte » des évaluations nationales de début de CE1, correspondant à la lecture d’au moins 30 mots par minute du même texte proposé en 2018 et 2019. Les écarts sont donnés en points de pourcentage.
-
-Sources : DEPP
 
 En une année, le taux de réussite en fluence en REP a augmenté de 5,5 points de pourcentage alors qu’il n’a progressé que de 1,5 point de pourcentage hors éducation prioritaire. Les écarts entre les REP et le secteur public hors éducation prioritaire ont ainsi été réduits de plus d’un tiers en une année.
 
@@ -415,7 +402,6 @@ Lecture : entre 2018 et 2019, pour l’académie de Clermont‐Ferrand,
 Sources : DEPP, MENJ
 
 <!-- p. 19 -->
-<!-- pied-page: 13 -->
 
 Après 2019, les choses sont plus difficiles à interpréter étant donné les perturbations liées à la crise sanitaire qui ont davantage touché les élèves issus de familles éloignées de l’école et qui ont aussi été plus importantes dans les académies d’outremer. Cependant, les résultats ont continué d’évoluer positivement en REP en ce qui concerne le champ « Lire à voix haute un texte » à l’entrée au CE1, avec un texte lu qui est resté le même entre 2018 et 2021.
 
@@ -435,7 +421,6 @@ Le lexique est évalué dans le cadre des évaluations nationales à 
 
 <!-- p. 20 -->
 <!-- entete-page: Tableau n° 3 : Pourcentages d’élèves en réussite aux évaluations nationales de septembre 2018 et 2022 -->
-<!-- pied-page: 14 -->
 
 <!-- tableau id=p020-t071 pages=20 -->
 |  |  |  | REP+ | REP | HEP |
@@ -446,9 +431,9 @@ Le lexique est évalué dans le cadre des évaluations nationales à 
 | › Compréhension | Comprendre des phrases à l’oral (CE1) | 2018 | 55,6 % | 63,6 % | 80,1 % |
 | + |  | 2022 | 61 % | 70,4 % | 85,5 % |
 | + |  | Écart 2018‐2022 | \+5,4 | \+6,8 | \+5,4 |
-<!-- /tableau -->
 
-Sources : DEPP, MENJ
+- **Source** : DEPP, MENJ
+<!-- /tableau -->
 
 Pour la compréhension, évaluée notamment grâce au champ « comprendre des phrases à l’oral », la même évolution est enregistrée en REP+ et hors éducation prioritaire. On rappelle que les CP de REP+ étaient déjà dédoublés l’année scolaire précédant les évaluations de 2018.
 
@@ -459,51 +444,49 @@ Ces résultats étaient prévisibles. En effet, sur des champs comme l
 En  mathématiques,  une  réduction  des  écarts  entre  les  taux  de  réussite  en  REP  et  ceux  hors  éducation prioritaire a été enregistrée la première année de mise en place du dédoublement en REP. Les écarts entre l’éducation  prioritaire  et  le  secteur  public  hors  éducation  prioritaire  se  sont  réduits  de  moitié,  soit  une réduction  de  près  de  5  points  de  pourcentage  pour  ce  qui  concerne  la  connaissance  des  nombres.  Les écritures  chiffrées  sont  mieux  connues,  comme  le  montrent  les  résultats  dans  les  champs  « écrire  des nombres entiers » et « lire des nombres entiers ».
 
 <!-- tableau id=p020-t544 pages=20 -->
-Tableau n° 4 : Taux de réussite lors de la dictée de nombres aux évaluations nationales à l’entrée au CE1
+- **Titre** : Tableau n° 4 : Taux de réussite lors de la dictée de nombres aux évaluations nationales à l’entrée au CE1
 
 |  |  | REP | HEP | Écart « HEP ‐ REP » |
 | --- | --- | --- | --- | --- |
 | Rentrée 2018 | Classes de CP en REP non dédoublés en 2017‐2018 | 59,4 % | 70,7 % | 11,3 |
 | Rentrée 2019 | Classes de CP en REP dédoublés en 2018‐2019 | 67,3 % | 73,4 % | 6,1 |
 | Écart entre 2018 et 2019 |  | \+7,9 | \+ 2,7 | ‐ 5,2 |
+
+- **Lecture** : les pourcentages correspondent aux taux de réussite sur le champ « Écrire des nombres entiers » des évaluations nationales de début de CE1, correspondant à une même dictée de nombre inférieurs à 100, à écrire en chiffres, en 2018 et 2019. Les écarts sont donnés en points de pourcentage.
+- **Source** : DEPP
 <!-- /tableau -->
-
-Lecture : les pourcentages correspondent aux taux de réussite sur le champ « Écrire des nombres entiers » des évaluations nationales de début de CE1, correspondant à une même dictée de nombre inférieurs à 100, à écrire en chiffres, en 2018 et 2019. Les écarts sont donnés en points de pourcentage.
-
-Sources : DEPP
 
 Une  réduction  des  écarts  entre  les  REP  et  le  secteur  hors  éducation  prioritaire,  moins  importante  mais néanmoins  notable,  a  également  été  enregistrée  dans  les  champs  « additionner »  et  « soustraire » entre 2018 et 2019 (3,8 et 4,3 points de pourcentage d’écarts en moins entre l’éducation prioritaire et le secteur public hors éducation prioritaire). Ces champs évaluent les connaissances des élèves relatives à la numération, mais aussi leurs connaissances des tables d’addition et de différentes procédures de calcul mental.
 
 <!-- p. 21 -->
-<!-- pied-page: 15 -->
 
 Après 2019, les résultats ont continué à progresser, mais de façon identique en éducation prioritaire avec des classes dédoublées, et hors éducation prioritaire en l’absence de classes dédoublées, comme le montre le tableau ci‐dessous où l’écart, en 2022, est toujours d’environ 6 points de pourcentage entre les REP et le secteur hors éducation prioritaire, comme cela était le cas en 2019, et de 12 points entre les REP+ et le secteur HEP.
 
 <!-- tableau id=p021-t152 pages=21 -->
-Tableau n° 5 : Pourcentages d’élèves en réussite aux évaluations nationales
+- **Titre** : Tableau n° 5 : Pourcentages d’élèves en réussite aux évaluations nationales
 
 |  |  |  | REP+ | REP | HEP |
 | --- | --- | --- | --- | --- | --- |
 | Connaissance des nombres | Écrire des nombres entiers (CE1) | 2019 | 61,1 % | 67,3 % | 73,4 % |
 | › |  | 2022 | 63,6 % | 69,5 % | 75,7 % |
 | › |  | Écart 2019‐2022 | \+ 2,5 | \+ 2,2 | \+ 2,3 |
-<!-- /tableau -->
 
-Sources : DEPP
+- **Source** : DEPP
+<!-- /tableau -->
 
 De  la  même  façon,  les  compétences  en  calcul  des  élèves  n’évoluent  pas  différemment  en  éducation prioritaire et hors éducation prioritaire. Les écarts entre l’éducation prioritaire et le secteur hors éducation prioritaire ont même tendance à augmenter très légèrement entre 2019 et 2022.
 
 <!-- tableau id=p021-t331 pages=21 -->
-Tableau n° 6 : Pourcentages d’élèves en réussite aux évaluations nationales
+- **Titre** : Tableau n° 6 : Pourcentages d’élèves en réussite aux évaluations nationales
 
 |  |  |  | REP+ | REP | HEP |
 | --- | --- | --- | --- | --- | --- |
 | Calcul | Calculer mentalement (CE1) | 2019 | 65,9 % | 70,3 % | 76,8 % |
 | › |  | 2022 | 66,1 % | 70,4 % | 77,4 % |
 | › |  | Écart 2019‐2022 | \+ 0,2 | \+ 0,1 | \+ 0,6 |
-<!-- /tableau -->
 
-Sources : DEPP
+- **Source** : DEPP
+<!-- /tableau -->
 
 #### 1.1.6. Lorsque les taux de réussites aux évaluations nationales sont élevés au niveau d’une circonscription, d’un département ou d’une académie, il y a toujours un engagement important des acteurs locaux
 
@@ -514,7 +497,6 @@ Une autre difficulté est liée à l’interprétation d’une moyenne 
 Lorsque le pilotage académique ou départemental est peu contraignant, ce sont les IEN qui prennent, ou ne prennent pas, des décisions d’actions spécifiques sur le territoire dont ils ont la charge, ce qui peut parfois créer des disparités d’actions fortes entre les circonscriptions d’un même département et par conséquent des  résultats  très  hétérogènes  entre  ces  circonscriptions.  On  peut  ainsi  donner  l’exemple  de  deux circonscriptions, géographiquement proches, d’un même département visité par la mission, toutes deux composées presque exclusivement d’écoles en éducation prioritaire. Ces deux circonscriptions ont le même indice de position sociale (IPS15) à moins de 4 dixièmes près, très proche de 82. En septembre 2022, dans la première circonscription, 72 % des élèves savent lire 30 mots par minute à l’entrée au CE1, alors qu’ils ne sont que 56 % dans l’autre circonscription (champ « lire des mots à voix haute »). On voit bien dans ces conditions la difficulté à interpréter des moyennes départementales ou académiques.
 
 <!-- p. 22 -->
-<!-- pied-page: 16 -->
 
 Néanmoins, les évolutions positives des résultats et les taux de réussite élevés, qu’ils soient au niveau des circonscriptions,  des  départements  ou  des  académies,  sont  toujours  la  conséquence  d’actions  fortes  et engagées des pilotes et acteurs concernés, actions qu’ils réussissent à rendre explicites lors des échanges avec la mission et qui seront présentées dans la suite de ce rapport.
 
@@ -531,7 +513,6 @@ En  ce  qui  concerne  les  pratiques  d’enseignement,  de  nombreux 
 [^15]: 15 L’indice de position sociale (IPS) d’une école ou d’une circonscription scolaire est un indicateur calculé par la DEPP. Ce dernier résume les conditions socio‐économiques et culturelles des familles des élèves accueillis dans l'école ou la circonscription. L'IPS permet ainsi de rendre compte des disparités sociales existantes entre les écoles et entre les circonscriptions.
 
 <!-- p. 23 -->
-<!-- pied-page: 17 -->
 
 Les  enseignants  déclarent  également  des  changements  importants  de  leurs  pratiques  quand  ils  ont  été contraints à une situation de co‐enseignement, lorsque, faute d’un nombre de salles suffisant dans l’école, deux classes dédoublées ont été installées dans une même salle. Les enseignants co‐interviennent alors dans la classe selon différentes modalités dépendant du type de séance proposée.
 
@@ -546,7 +527,6 @@ Les directeurs portent également un regard très positif sur la mesur
 Dans certaines circonscriptions, les directeurs et l’IEN signalent une évolution de la population accueillie en éducation prioritaire avec une diminution des élèves rejoignant l’enseignement privé à partir du CP, les parents souhaitant faire bénéficier leur enfant des conditions d’accueil privilégiées en classe dédoublée dans l’école  en  éducation  prioritaire  de  leur  secteur.  Dans  d’autres  circonscriptions,  des  IEN  signalent  des demandes  de  dérogations  de  familles  de  secteurs  correspondant  à  des  écoles  situées  hors  éducation prioritaire qui souhaitent que leur enfant soit inscrit, en CP, dans une école d’éducation prioritaire. Des IEN considèrent ainsi que la mesure contribue à développer la mixité sociale au sein des écoles d’éducation prioritaire de leur circonscription. Il est difficile d’évaluer ce phénomène qui semble surtout concerner des villes ou des quartiers avec une certaine mixité sociale, ou connaissant une évolution de la sociologie liée à la hausse des prix de l’immobilier. Telle n’est pas la situation de la majorité des quartiers où la mission s’est déplacée.
 
 <!-- p. 24 -->
-<!-- pied-page: 18 -->
 
 ## 1.3. Des évolutions fortes de pratiques pédagogiques sont systématiquement mentionnées pour l’apprentissage de la lecture au CP, les évolutions sont moins perceptibles pour les autres champs d’enseignement et les autres niveaux, où les recommandations institutionnelles sont moins précises
 
@@ -563,7 +543,6 @@ Pour de nombreux enseignants de grande section, l’introduction de la�
 [^16]: 16 Guides : Pour préparer l’apprentissage de la lecture et de l’écriture à l’école maternelle et Pour enseigner le vocabulaire à l’école maternelle. 17 Pour enseigner la lecture et l’écriture au CE1, DGESCO, MENJ (2019) : https://eduscol.education.fr/document/1509/download?attachment
 
 <!-- p. 25 -->
-<!-- pied-page: 19 -->
 
 ## 1.4. Des limites à la mesure sont régulièrement évoquées
 
@@ -582,7 +561,6 @@ Les enseignants, sensibles à la formule ministérielle « 100 % de r
 Un autre frein a parfois été mentionné par des enseignants concernant la réussite à « 100 % » : il s’agit de l’absentéisme de certains élèves, tant à l’école maternelle qu’à l’école élémentaire. Absentéisme répété chaque année, pouvant être lié à une mobilité des familles sur le territoire national en fonction d’emplois saisonniers conduisant à des déscolarisations de plusieurs semaines, voire de plusieurs mois, ou encore un absentéisme perlé de plusieurs journées chaque mois. Les enseignants et les directeurs s’estiment désarmés face  à  ces  absences  signalées  qui  conduisent  à  la  mise  en  place  d’entretiens  avec  les  familles  et  pour lesquelles des courriers des autorités départementales sont transmis, mais qui perdurent néanmoins. Selon les enseignants, les apprentissages des élèves sont fortement compromis par ces absences répétées et le manque d’engagement des familles pour les apprentissages scolaires de leurs enfants. Il est à noter que ces signalements  faits  par  des  enseignants  et  des  directeurs  restent  rares  et  concentrés  sur  des  territoires restreints.
 
 <!-- p. 26 -->
-<!-- pied-page: 20 -->
 
 Pour la mission, cette appellation « 100 % de réussite » est sans doute maladroite et ne reflète pas l’objectif premier des classes dédoublées. La problématique n’est pas celle de quelques rares élèves en difficulté qu’il faut soutenir pour faire réussir 100 % des élèves de la classe, même si le soutien de chacun des élèves avec la prise en compte de ses difficultés est essentiel. Les champs du lexique et de la résolution de problèmes illustrent sans doute assez bien la situation. Dans le secteur public hors éducation prioritaire, 80,6 % des élèves de CE1 sont en réussite sur le lexique (champ « comprendre des mots entendus »), alors qu’en REP+, ils  ne  sont  que  48,6 %.  Sur  le  champ  de  la  résolution  de  problèmes  à  l’entrée  au  CP,  ces  taux  sont respectivement de 70 % et 47 %. En éducation prioritaire, on voit ainsi que l’élève médian est en difficulté. Il ne  s’agit  donc  pas  d’agir  sur  les  10 %  d’élèves  en  grande  difficulté,  mais  sur  l’ensemble  des  élèves  en renforçant l’efficacité de l’enseignement grâce à l’effectif réduit. Ce qui est perçu de l’appellation « 100 % de réussite » a sans doute déplacé la focale de l’élève médian vers les élèves les plus fragiles.
 
@@ -599,7 +577,6 @@ Le passage au CE2, avec un retour dans une classe à effectif classi
 [^18]: 18 À la rentrée 2022, la taille des classes continue de diminuer dans le premier degré, Note d’information n° 23.05, DEPP, MENJ, février 2023.
 
 <!-- p. 27 -->
-<!-- pied-page: 21 -->
 
 Quelques IEN signalent également une augmentation du nombre d’ouvertures et de fermetures de classes chaque année en éducation prioritaire, une variation de 5 ou 6 élèves pouvant entrainer l’ouverture ou la fermeture d’une classe dédoublée.
 
@@ -620,7 +597,6 @@ Certains directeurs d’école maternelle ont suggéré un dédoublement�
 Certains  enseignants  et  directeurs  regrettent  la  rigidité  du  dispositif  et  le  manque  de  souplesse  dans l’utilisation des moyens, comme par exemple cette école maternelle qui avait l’habitude de créer des cours doubles « petite section ‐ grande section » permettant de mieux intégrer les élèves des petites sections qui découvrent l’école en étant au côté des élèves de grande section qui peuvent leur servir de modèles. Cette structure  permettait  également  de  disposer  de  classes  de  grande  section  à  effectif  réduit  l’après‐midi pendant le temps de sieste des élèves de petite section. L’équipe de cette école aurait souhaité pouvoir maintenir ce dispositif et utiliser les moyens supplémentaires pour alléger les classes de moyenne section, ce qui ne leur a pas été permis.
 
 <!-- p. 28 -->
-<!-- pied-page: 22 -->
 
 Certains directeurs estiment qu’il faudrait leur laisser décider eux‐mêmes des classes à dédoubler afin qu’ils puissent s’adapter en fonction des particularités des élèves des différents niveaux de leur école. A contrario, d’autres directeurs expliquent qu’ils préfèrent un cadrage national et ne pas souhaiter disposer de marges de  manœuvre  au  niveau  de  l’école  en  disant  qu’ils  devraient  alors  faire  face  à  la  pression  de  chaque enseignant pour alléger l’effectif de la classe dont il a la charge plutôt que d’autres classes de l’école.
 
@@ -639,7 +615,6 @@ Dans d’autres départements, les choses se sont mises en place au n
 Des situations intermédiaires ont également pu être rencontrées avec, par exemple, des postes spécifiques en  réseaux  d’éducation  prioritaire  renforcés  mais  pas  dans  les  autres  écoles  d’éducation  prioritaire,  ou encore la délivrance d’un label, à partir d’entretiens, pouvant selon les cas être obligatoire pour enseigner en classe dédoublée ou donnant la priorité pour accéder à ces postes.
 
 <!-- p. 29 -->
-<!-- pied-page: 23 -->
 
 Un exemple de labellisation au sein d’un département Dans ce département, les professeurs sont invités à passer une labellisation pour pouvoir enseigner en classe dédoublée. Il s’agit d’un entretien pour enseigner en classes dédoublées pour lesquels un profil est publié sur le site internet de la DSDEN. Par exemple, le profil suivant est publié pour les postes en classe de CP et CE1 dédoublées :
 
@@ -658,7 +633,6 @@ Lorsque la création de nouvelles salles n’était pas possible ou qu
 Selon les académies, les recteurs et les IA‐DASEN rencontrés avaient des positionnements parfois opposés sur l’installation de deux classes dans une même salle. Certains militent activement pour la disparition de ces situations et pour la création du nombre de salles de classes nécessaire à l’accueil de toutes les classes dans une salle propre. D’autres, au contraire, cherchent à montrer que l’installation de deux classes dans une même salle a des incidences positives sur les apprentissages des élèves. Dans les deux cas, les résultats aux évaluations nationales sont mobilisés pour montrer la pertinence de l’une ou l’autre des modalités.
 
 <!-- p. 30 -->
-<!-- pied-page: 24 -->
 
 De leur côté, les IEN cherchent très majoritairement à privilégier l’installation de chaque classe dans une salle propre. Positionnement sans doute dû au fait qu’ils ont régulièrement eu besoin de gérer des conflits entre enseignants installés dans une même salle de classe.
 
@@ -681,7 +655,6 @@ La  mission  entend  par  décloisonnement  le  regroupement  de  deux 
 [^19]: 19 Le dispositif « plus de maîtres que de classes » a été instauré à la rentrée 2013. Ce dispositif reposait sur l’affectation dans une école d’un maître supplémentaire. Cette dotation devait permettre la mise en place de nouvelles organisations pédagogiques, en priorité au sein même de la classe, afin de mieux répondre aux difficultés rencontrées par les élèves et de les aider à effectuer leurs apprentissages fondamentaux. Les écoles prioritairement concernées par l’attribution de ce moyen supplémentaire étaient celles de l’éducation prioritaire, mais aussi des écoles repérées localement comme relevant de besoins similaires.
 
 <!-- p. 31 -->
-<!-- pied-page: 25 -->
 
 Dans certains cas, le directeur ou un maître spécialisé viennent en appui pour constituer un cinquième groupe et avoir de très petits groupes pour les élèves en grande difficulté en lecture.
 
@@ -710,7 +683,6 @@ L’animation du réseau des IEN chargés de mission départementale é
 [^20]: 20 Tous les départements français ont des écoles en éducation prioritaire à l’exception du Cantal, de la Haute‐Loire, du Lot et de la Lozère.
 
 <!-- p. 32 -->
-<!-- pied-page: 26 -->
 
 - des temps d’échange réguliers en visioconférence, organisés par l’IEN pilote du dossier au niveau national pour répondre aux questions que se posaient les IEN missionnés au sein de leur département.
 
@@ -741,7 +713,6 @@ Les enseignants portent généralement un regard très positif sur les�
 [^21]: 21 Pour préparer l’apprentissage de la lecture et de l’écriture à l’école maternelle, DGESCO, MENJ (2020) : https://eduscol.education.fr/document/301/download 22 Pour enseigner le vocabulaire à l’école maternelle, DGESCO, MENJ (2020) : https://eduscol.education.fr/document/299/download?attachment
 
 <!-- p. 33 -->
-<!-- pied-page: 27 -->
 
 Les animations pédagogiques « classiques » concernent les deux tiers des enseignants, ceux qui ne sont pas formés dans le cadre des constellations. Très souvent menées en amphithéâtre ou à distance, ces formations ne remportent pas une grande adhésion des enseignants. Ceux‐ci ont d’ailleurs souvent du mal à retrouver les thématiques sur lesquelles elles portaient l’année précédente et ils ne sont généralement pas en mesure de nommer une manière d’enseigner qu’ils auraient modifiée dans leur pratique à la suite de ces formations.
 
@@ -752,7 +723,6 @@ Des formations sont mises en place dans les REP+ dans le cadre des 
 Pour les formateurs comme pour les IEN, les pratiques pédagogiques évoluent davantage positivement dans les REP+ que dans les REP, grâce au renforcement du temps de formation et de concertation introduites dans le cadre des 18 demi‐journées libérées. Néanmoins la mission constate que ces évolutions positives ne se traduisent pas encore, de façon visible, dans les résultats aux évaluations nationales des élèves de REP+ qui restent fortement décrochés des résultats en REP sur les champs évalués.
 
 <!-- p. 34 -->
-<!-- pied-page: 28 -->
 
 La mutualisation des différentes formes de formation au sein d’une circonscription Dans une circonscription où la mission s’est déplacée, un travail de très grande qualité est mené pour les formations des enseignants. Les différentes formations (constellations, animations pédagogiques et formations REP+) ne sont pas organisées de façon indépendante comme c’est généralement le cas, mais vues comme une seule entité afin de pouvoir se compléter mutuellement. Il y a ainsi une articulation forte entre les formations en constellations, les animations pédagogiques classiques et les formations REP+ qui permet d’aborder une thématique donnée sur des temps longs, de trois années. Cela permet de renforcer progressivement le travail sur cette thématique et d’investir pleinement le travail mené au cœur des classes, en évitant un papillonnage année après année. Selon l’IEN, cette organisation permet un va-et-vient constant entre les analyses et l’observation dans les classes. Elle considère que ce travail sur plusieurs années est essentiel sur des champs complexes comme la compréhension ou la résolution de problèmes. Il doit être noté que les taux de réussite aux évaluations nationales dans cette circonscription sont bien au-dessus des taux moyens obtenus à IPS équivalent dans d’autres territoires.
 
@@ -765,7 +735,6 @@ L’apprentissage de la lecture est la thématique la plus souvent abo
 Plusieurs  IA‐DASEN  font  part  de  leur  manque  de  moyens  de  remplacement  pour  mettre  en  place  les formations qu’ils souhaiteraient proposer au niveau départemental.
 
 <!-- p. 35 -->
-<!-- pied-page: 29 -->
 
 Formation départementale à public désigné (en fonction des résultats aux évaluations nationales)
 
@@ -784,7 +753,6 @@ De leur côté, les enseignants font montre d’avis assez tranchés s
 Lorsque les accompagnements collectifs sont abordés, les IEN en charge d’écoles en éducation prioritaire font régulièrement référence au séminaire national des IEN, qualifié de « P500 », de la rentrée 2018, pendant lequel une demande institutionnelle forte a été émise concernant les visites à mener au sein des classes dédoublées. Cette demande a ensuite été généralement relayée avec insistance par les IA‐DASEN lors des conseils d’IEN. Dans certains départements, les IEN ont œuvré en collège d’IEN à la conception de protocoles d’observation partagés pour l’organisation des visites de classes mises en place, avec parfois des protocoles adaptés à la période pendant lesquelles ces visites avaient lieu.
 
 <!-- p. 36 -->
-<!-- pied-page: 30 -->
 
 Ces visites étaient généralement menées dans le cadre d’accompagnements collectifs des équipes avec des observations d’un peu moins d’une heure dans les classes dédoublées, suivies d’entretiens collectifs avec les enseignants ayant bénéficié de ces visites et le directeur. Le rôle des conseillers pédagogiques était alors variable selon les circonscriptions : participation au côté de l’IEN ou en parallèle pour voir d’autres classes dans les écoles avec beaucoup de classes, participation à une seconde visite à la suite d’une première visite menée par l’IEN, prise en charge complète de l’accompagnement collectif. Dans certains départements, l’équipe  d’accompagnement  est  élargie  à  des  professeurs  des  écoles  maîtres‐formateurs  (PEMF)  et  des directeurs d’école ou des coordonnateurs d’éducation prioritaire titulaires du CAFIPEMF23.
 
@@ -805,7 +773,6 @@ Les  IEN  rapportent  unanimement  les  effets  positifs  qu’ils  ont�
 [^23]: 23 Certificat d’aptitude aux fonctions d’instituteur ou de professeur des écoles maître formateur.
 
 <!-- p. 37 -->
-<!-- pied-page: 31 -->
 
 Cependant, lors des échanges avec la mission, un certain nombre d’entre eux tiennent à mentionner les difficultés qu’ils rencontrent ou qu’ils ont rencontrées avec un enseignant ou une équipe d’une des écoles de leur circonscription.
 
@@ -826,7 +793,6 @@ Des travaux spécifiques pour prendre en charge les élèves rencontran
 Un deuxième niveau d’exploitation est régulièrement mentionné par les directeurs et les enseignants : il s’agit d’un regard au niveau de l’école, porté de façon globale sur les évaluations, afin de repérer des points de fragilité de la cohorte testée. L’objectif est de faire évoluer l’enseignement en amont des évaluations pour renforcer les apprentissages fondamentaux des cohortes suivantes sur ces champs repérés comme fragiles. Les enseignants et les directeurs ont  ainsi souvent mentionné  des travaux  menés  entre les enseignants d’école maternelle et ceux de CP pour analyser les résultats des élèves en début de CP et prendre des décisions  d’actions  sur  l’enseignement  à  l’école  maternelle.  Ainsi,  certaines  équipes  ont  déclaré  avoir renforcé le travail en phonologie à la maternelle, ou encore sur le lexique ou sur la résolution de problèmes.
 
 <!-- p. 38 -->
-<!-- pied-page: 32 -->
 
 Presque partout, la mission a constaté que la mise à disposition d’outils pour mener ces analyses est très insatisfaisante. Dans beaucoup d’écoles, les directeurs et les enseignants doivent tout produire eux‐mêmes, ce qui est coûteux en énergie dépensée et conduit à concevoir des outils d’exploitation peu satisfaisants car ils ne fournissent pas de repères de comparaison pour pouvoir qualifier les taux de réussite. Cela conduit les équipes à se centrer sur les exercices aux plus faibles taux de réussite, qui ne sont pas toujours les plus pertinents.
 
@@ -845,7 +811,6 @@ Lors  des  échanges  avec  les  IEN,  les  inspecteurs  généraux  on
 - une réponse précise et immédiate : « Aucune, je n’ai aucune école avec un score inférieur à 50 % sur ce champ cette année », ou encore « Deux, j’ai deux écoles où les choses ne se passent pas bien en CP et pour lesquelles j’ai des difficultés à faire évoluer la situation » ;
 
 <!-- p. 39 -->
-<!-- pied-page: 33 -->
 
 - une absence de réponse immédiate, mais une aptitude à trouver rapidement la réponse : « Je ne sais pas, mais je peux regarder rapidement, j’ai tous les résultats dans mon ordinateur ». Ces IEN disposent d’outils suffisamment efficaces pour pouvoir répondre à la question ;
 
@@ -878,7 +843,6 @@ Cependant, plus du quart (27,3 %) des écoles avec un IPS inférieur�
 - 745 écoles publiques avec un IPS inférieur à 80 sont hors éducation prioritaire alors que 632 écoles avec un IPS supérieur à 90 sont en éducation prioritaire.
 
 <!-- p. 40 -->
-<!-- pied-page: 34 -->
 
 #### Figure n° 4
 
@@ -901,7 +865,6 @@ D’autres pistes pourraient être envisagées. On pourrait, par exemple
 La mission invite à centrer prioritairement les dédoublements sur le niveau CP lorsque la sociologie est moins fragile car selon l’étude menée par la DEPP et des chercheurs lors des deux premières années de mise en œuvre de la mesure : « l’impact positif de la réduction des tailles des classes en REP+ sur les progrès des élèves est surtout visible en CP et subsiste en CE1 sans effet supplémentaire.24 »
 
 <!-- p. 41 -->
-<!-- pied-page: 35 -->
 
 Une telle politique d’allocation ciblée des moyens, avec une souplesse plus forte en éducation prioritaire comme hors éducation prioritaire, permettrait de mieux répondre aux besoins et aux spécificités de chacune des  écoles  et  de  proposer  de  petits  ajustements  progressifs  lorsque  les  situations  locales  évoluent (modification de la sociologie de certains quartiers).
 
@@ -924,7 +887,6 @@ Si le suivi de l’ensemble de ces dossiers est nécessaire, il sembl
 [^24]: 24 Sandra Andreu et al. (septembre 2021). Évaluation de l’impact de la réduction de la taille des classes de CP et de CE1 en REP+ sur les résultats des élèves et les pratiques des enseignants, Document de travail n° 2021.E04, Série Études, DEPP.
 
 <!-- p. 42 -->
-<!-- pied-page: 36 -->
 
 #### Recommandation n° 7 : Faire porter la mission départementale « 100 % de réussite / classes dédoublées » par l’adjoint à l’IA‐DASEN pour le premier degré (ADASEN).
 
@@ -953,7 +915,6 @@ Un recrutement classique, au barème, est à privilégier, avec une ac
 Pour la mission, il est difficilement envisageable de recruter des enseignants sur des postes spécifiques pour les classes dédoublées, mais il est essentiel que les directeurs d’école le soient, étant donné le rôle central qu’ils tiennent dans l’organisation des écoles et l’action renforcée dans le pilotage pédagogique de l’école souhaitée par l’institution. Il est ainsi vivement souhaitable que le recrutement des directeurs soit effectué sur des postes spécifiques et non pas au barème, en particulier pour les écoles d’éducation prioritaire où le directeur bénéficie d’au moins une demi‐décharge. Un recrutement sur poste spécifique, avec un entretien, contribue par ailleurs à renforcer leur légitimité au sein de l’école.
 
 <!-- p. 43 -->
-<!-- pied-page: 37 -->
 
 Recommandation n° 9 : Faire évoluer l’organisation des mutations intra‐départementales des enseignants, afin que les projets d’école, ou au moins les points saillants de ces projets, soient accessibles aux enseignants lorsqu’ils émettent des vœux de mutation pour qu’ils puissent s’assurer en amont que le projet de l’école où ils souhaitent muter correspond bien à leur appétence et qu’ils y adhèrent pleinement.
 
@@ -980,7 +941,6 @@ Recommandation n° 5 : Questionner la pertinence de continuer à insta
 En ce qui concerne la formation des enseignants, une différence importante apparait entre les écoles en REP+ et les écoles en REP. En effet, les 18 demi‐journées libérées des enseignants sont fortement mobilisées pour la formation et les échanges de pratiques entre enseignants. Lors des échanges, la mission a ainsi constaté une différence importante dans les réponses des enseignants de REP+ par rapport à ceux de REP, notamment en ce qui concerne la connaissance des ressources institutionnelles.
 
 <!-- p. 44 -->
-<!-- pied-page: 38 -->
 
 Les enseignants rencontrés par la mission ont généralement porté une appréciation très positive sur les formations en constellations dont ils ont bénéficié. Le fait de consacrer un temps long à une problématique particulière est très apprécié ainsi que la possibilité de mener des co‐observations dans d’autres classes. Dans certaines circonscriptions, des suites aux constellations sont proposées l’année suivante dans le cadre des animations pédagogiques, ce qui est très apprécié également des enseignants, certains regrettant parfois de ne pas pouvoir échanger sur ce qu’ils ont mis en place à la suite du travail mené en constellation.
 
@@ -1003,7 +963,6 @@ Enfin, de nombreux enseignants de classes dédoublées de CP ayant sig
 Afin de permettre aux IEN de cibler de façon pertinente les écoles ayant des besoins d’accompagnement particuliers,  la  mission  ne  peut  que  renouveler  les  recommandations  de  rapports  d’inspection  générale précédents  invitant  à  mettre  à  disposition  des  IEN  des  outils  d’exploitation  des  évaluations  nationales pertinents permettant notamment une prise de recul sur les résultats de chaque école en prenant en compte son indice de position sociale (IPS) et les résultats de plusieurs années consécutives, tout en s’appuyant sur les résultats au niveau national (REP+, REP, HEP).
 
 <!-- p. 45 -->
-<!-- pied-page: 39 -->
 
 #### Recommandation n° 13 : Mettre à disposition des IEN des outils d’exploitation des évaluations nationales prenant en compte l’indice de position sociale des écoles et permettant d’apprécier les résultats sur plusieurs années.
 
@@ -1034,7 +993,6 @@ La revalorisation des CPC des circonscriptions ayant des écoles en é
 Comme mentionné dans le paragraphe 1.5, de nombreux directeurs et enseignants ont fait des propositions alternatives  d’organisation  des  structures  à  moyen  constant.  La  mission  rejette  vivement  la  proposition d’alignement des effectifs de toutes les classes de l’école qui ne relève ni d’un projet pédagogique innovant, ni  d’une  véritable  intention  pédagogique  engagée.  En  revanche,  d’autres  propositions, en  particulier  en maternelle, avec des classes multiniveaux, relevant de propositions collectives, construites et argumentées, et centrées sur l’amélioration des apprentissages des élèves, mériteraient une attention de l’institution et le lancement d’une expérimentation. Le directeur d’une école élémentaire avec près de 20 classes, souhaitant transformer  un  des  postes  d’enseignant  des  5 classes  de  CE1  en  un  poste  pour  un  maître  spécialisé  à dominante pédagogique, rattaché uniquement à l’école, en ajoutant 3 élèves à chacune des 4 autres classes de CE1, pour faire face au nombre important d’élèves en grande difficulté scolaire dans cette école à l’IPS très  faible,  mériterait  sans  doute  d’être  entendu  par  la  CARDIE25  de  son  académie  pour  envisager  le lancement d’une telle expérimentation.
 
 <!-- p. 46 -->
-<!-- pied-page: 40 -->
 
 Ces mises en place de nouvelles structures ou organisations doivent bien évidemment entrer dans le cadre d’expérimentations contrôlées, d’une part avec une validation académique par le recteur et, d’autre part, avec un protocole de suivi permettant une évaluation annuelle des bénéfices de l’expérimentation pour les apprentissages des élèves.
 
@@ -1045,12 +1003,9 @@ Ollivier HUNAULT Caroline MOREAU‐FAUVARQUE
 [^25]: 25 Cellule académique recherche, développement, innovation, expérimentation.
 
 <!-- p. 47 -->
-<!-- pied-page: 41 -->
-
-# Annexes
 
 <!-- tableau id=p047-t361 pages=47 -->
-Annexes
+- **Titre** : Annexes
 
 |  |  |
 | --- | --- |
@@ -1061,7 +1016,6 @@ Annexes
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- pied-page: 43 -->
 
 #### Annexe 1
 
@@ -1102,12 +1056,9 @@ REP+ : réseau d’éducation prioritaire renforcé
 ULIS : unité localisée pour l’inclusion scolaire
 
 <!-- p. 52 -->
-<!-- pied-page: 46 -->
-
-#### Annexe 3 Nombre d’écoles et d’élèves en éducation prioritaire par académie
 
 <!-- tableau id=p052-t105 pages=52-53 -->
-Annexe 3 Nombre d’écoles et d’élèves en éducation prioritaire par académie
+- **Titre** : Annexe 3 Nombre d’écoles et d’élèves en éducation prioritaire par académie
 
 | Académies et régions académiques | Écoles en REP+ › Nombre | Écoles en REP+ › Effectifs d’élèves | Écoles en REP+ › Part d’élèves (%) | Écoles en REP › Nombre | Écoles en REP › Effectifs d’élèves | Écoles en REP › Part d’élèves (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1155,19 +1106,15 @@ Annexe 3 Nombre d’écoles et d’élèves en éducation prioritaire pa
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- pied-page: 47 -->
 
 Lecture : dans l’académie d’Aix‐Marseille, 222 écoles sont en REP+, accueillant 39 735 élèves, soit 15,3 % des écoliers de l’académie scolarisés dans le secteur public. 172 écoles sont en REP, accueillant 25 215 élèves, soit 9,7 % des écoliers de l’académie scolarisés dans le secteur public
 
 Source : Repères et références statistiques 2022, DEPP .
 
 <!-- p. 54 -->
-<!-- pied-page: 48 -->
-
-#### Annexe 4 Liste des départements, des circonscriptions et des réseaux visités par la mission
 
 <!-- tableau id=p054-t104 pages=54-55 -->
-Annexe 4 Liste des départements, des circonscriptions et des réseaux visités par la mission
+- **Titre** : Annexe 4 Liste des départements, des circonscriptions et des réseaux visités par la mission
 
 | Académie | Dép. | Circonscription | Réseau | Secteur |
 | --- | --- | --- | --- | --- |
@@ -1242,4 +1189,3 @@ Annexe 4 Liste des départements, des circonscriptions et des réseaux 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- pied-page: 49 -->

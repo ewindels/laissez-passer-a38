@@ -81,10 +81,8 @@ Les crédits consommés (5 M€, 3 M€ et 1, 9 M€ ont été respectivement ou
 
 MISSION ¨PROVISIONS 5
 
-### Tableau n° 1 : crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
-
 <!-- tableau id=p005-t206 pages=5 -->
-Tableau n° 1 : crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
+- **Titre** : Tableau n° 1 : crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
 
 | Année | Source | Autorisations d’engagement | Crédits de paiement | Taux de consommatio n des CP ouverts en LFI |
 | --- | --- | --- | --- | --- |
@@ -110,9 +108,9 @@ Tableau n° 1 : crédits ouverts et consommés depuis 2006 sur la dotation pour 
 |  | Consommation | 411 | 50 |  |
 | 2006 | LFR | 463 | 80 | 45,1 % |
 |  | LFI | 463 | 111 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les crédits votés en LFI, et donc a fortiori les crédits consommés, ont, sur l’ensemble de la période 2011-2013 toujours été inférieurs aux crédits annuels en AE et CP du budget triennal de la loi de programmation du 28 décembre 2010.
 

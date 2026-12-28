@@ -391,10 +391,8 @@ Dans ses processus internes, la DITP est dotée d’un comité d’engagement po
 
 ### Consommation des crédits
 
-##### Tableau présentant les consommations AE/CP depuis 2021
-
 <!-- tableau id=p014-t444 pages=14 -->
-Tableau présentant les consommations AE/CP depuis 2021
+- **Titre** : Tableau présentant les consommations AE/CP depuis 2021
 
 | Consommation | AE 2021 | CP 2021 | AE 2022 | CP 2022 | AE 2023 | CP 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -409,7 +407,7 @@ Le montant des engagements 2023 a diminué de 47 % par rapport à 2022 et de 73 
 ### Répartition des engagements par ministère
 
 <!-- tableau id=p015-t190 pages=15 -->
-Tableau comparant les engagements réalisés par ministères, au sens des ministères auxquels les crédits sont mis à disposition en LFI pour les années 2022 et 2023
+- **Titre** : Tableau comparant les engagements réalisés par ministères, au sens des ministères auxquels les crédits sont mis à disposition en LFI pour les années 2022 et 2023
 
 | Ministères (format LFI 2022) | 2022 | Ministères (format LFI 2023) | 2023 |
 | --- | --- | --- | --- |
@@ -442,10 +440,8 @@ Tableau comparant les engagements réalisés par ministères, au sens des minist
 <!-- p. 16 -->
 <!-- entete-page: 16 Recours aux conseils extérieurs PLF -->
 
-### Répartition des engagements par mission du budget de l’État
-
 <!-- tableau id=p016-t160 pages=16-17 -->
-Répartition des engagements par mission du budget de l’État
+- **Titre** : Répartition des engagements par mission du budget de l’État
 
 | Mission | AE 2021 | AE 2022 | AE 2023 | Nombre d’engage-ments 2021 | Nombre d’engage-ments 2022 | Nombre d’engage-ments 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -490,10 +486,8 @@ Répartition des engagements par mission du budget de l’État
 
 En 2023, la mission Défense représente la première mission en montant d’engagements, avec 25 % des dépenses constatées.
 
-### Part des dépenses dans le total des crédits alloués à la mission
-
 <!-- tableau id=p017-t627 pages=17-20 -->
-Part des dépenses dans le total des crédits alloués à la mission
+- **Titre** : Part des dépenses dans le total des crédits alloués à la mission
 
 | Missions | AE consommées 2022 | AE ouvertes en LFI 2022 | Part 2022 | AE consommées 2023 | AE ouvertes en LFI 2023 | Part 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -552,10 +546,8 @@ Part des dépenses dans le total des crédits alloués à la mission
 <!-- p. 20 -->
 <!-- entete-page: 20 Recours aux conseils extérieurs PLF -->
 
-### Part des dépenses dans le total des crédits alloués au programme
-
 <!-- tableau id=p020-t322 pages=20 -->
-Part des dépenses dans le total des crédits alloués au programme
+- **Titre** : Part des dépenses dans le total des crédits alloués au programme
 
 | Programmes | AE consommées 2022 Ministère de | AE ouvertes en LFI 2022 l’agriculture et de la | Part 2022 souveraineté | AE consommées 2023 alimentaire | AE ouvertes en LFI 2023 | Part 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -804,7 +796,7 @@ Graphique de répartition par principaux fournisseurs des commandes, AE cumulée
 Entre le 1er janvier 2022 et le 31 décembre 2023, l’État a passé commande de prestations de conseils extérieurs en stratégie et organisation à 2 828 prestataires distincts.
 
 <!-- tableau id=p030-t546 pages=30 -->
-Les vingt prestataires suivants constituent les principaux fournisseurs sur la période considérée : 1) UNION DES GROUPEMENTS D'ACHATS PUBLICS (UGAP)
+- **Titre** : Les vingt prestataires suivants constituent les principaux fournisseurs sur la période considérée : 1) UNION DES GROUPEMENTS D'ACHATS PUBLICS (UGAP)
 
 |  |  |
 | --- | --- |
@@ -814,7 +806,7 @@ Les vingt prestataires suivants constituent les principaux fournisseurs sur la p
 <!-- /tableau -->
 
 <!-- tableau id=p030-t653 pages=30-32 -->
-UNION DES GROUPEMENTS D'ACHATS PUBLICS (UGAP) a fait l’objet de 129 commandes pour un montant total de 13,3 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : UNION DES GROUPEMENTS D'ACHATS PUBLICS (UGAP) a fait l’objet de 129 commandes pour un montant total de 13,3 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -864,7 +856,7 @@ UNION DES GROUPEMENTS D'ACHATS PUBLICS (UGAP) a fait l’objet de 129 commandes 
 <!-- entete-page: 32 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p032-t436 pages=32-33 -->
-Le tableau ci-dessous apporte des précisions sur les prestataires les commandes passées auprès de l’UGAP en 2023, supérieures à 100 000 € :
+- **Titre** : Le tableau ci-dessous apporte des précisions sur les prestataires les commandes passées auprès de l’UGAP en 2023, supérieures à 100 000 € :
 
 | Montant Commande | Ministère bénéficiaire | Marché UGAP utilisé | Titulaire du marché | Numéro SIREN |
 | --- | --- | --- | --- | --- |
@@ -891,10 +883,8 @@ Le tableau ci-dessous apporte des précisions sur les prestataires les commandes
 <!-- p. 33 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 33 -->
 
-#### 2) CAPGEMINI CONSULTING
-
 <!-- tableau id=p033-t556 pages=33 -->
-2) CAPGEMINI CONSULTING
+- **Titre** : 2) CAPGEMINI CONSULTING
 
 |  |  |
 | --- | --- |
@@ -904,7 +894,7 @@ Le tableau ci-dessous apporte des précisions sur les prestataires les commandes
 <!-- /tableau -->
 
 <!-- tableau id=p033-t651 pages=33-34 -->
-CAPGEMINI CONSULTING a fait l’objet de 37 commandes pour un montant total de 8,7 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : CAPGEMINI CONSULTING a fait l’objet de 37 commandes pour un montant total de 8,7 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -923,7 +913,7 @@ CAPGEMINI CONSULTING a fait l’objet de 37 commandes pour un montant total de 8
 <!-- entete-page: 34 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p034-t339 pages=34 -->
-Le montant de ces commandes représente 50 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 3) INOP'S
+- **Titre** : Le montant de ces commandes représente 50 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 3) INOP'S
 
 |  |  |
 | --- | --- |
@@ -933,7 +923,7 @@ Le montant de ces commandes représente 50 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p034-t435 pages=34 -->
-INOP'S a fait l’objet de 51 commandes pour un montant total de 6,7 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : INOP'S a fait l’objet de 51 commandes pour un montant total de 6,7 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -951,10 +941,8 @@ Le montant de ces commandes représente 60 % du total des engagements réalisés
 <!-- p. 35 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 35 -->
 
-#### 4) ERNST ET YOUNG ADVISORY
-
 <!-- tableau id=p035-t132 pages=35 -->
-4) ERNST ET YOUNG ADVISORY
+- **Titre** : 4) ERNST ET YOUNG ADVISORY
 
 |  |  |
 | --- | --- |
@@ -964,7 +952,7 @@ Le montant de ces commandes représente 60 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p035-t228 pages=35 -->
-ERNST ET YOUNG ADVISORY a fait l’objet de 47 commandes pour un montant total de 6,6 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : ERNST ET YOUNG ADVISORY a fait l’objet de 47 commandes pour un montant total de 6,6 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -992,10 +980,8 @@ Le montant de ces commandes représente 27 % du total des engagements réalisés
 <!-- p. 36 -->
 <!-- entete-page: 36 Recours aux conseils extérieurs PLF -->
 
-#### 5) EUROGROUP CONSULTING FRANCE
-
 <!-- tableau id=p036-t132 pages=36 -->
-5) EUROGROUP CONSULTING FRANCE
+- **Titre** : 5) EUROGROUP CONSULTING FRANCE
 
 |  |  |
 | --- | --- |
@@ -1005,7 +991,7 @@ Le montant de ces commandes représente 27 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p036-t228 pages=36 -->
-EUROGROUP CONSULTING FRANCE a fait l’objet de 73 commandes pour un montant total de 6,1 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : EUROGROUP CONSULTING FRANCE a fait l’objet de 73 commandes pour un montant total de 6,1 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1032,10 +1018,8 @@ Le montant de ces commandes représente 22 % du total des engagements réalisés
 <!-- p. 37 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 37 -->
 
-#### 6) RESEAU DES ACHETEURS HOSPITALIERS (RESAH)
-
 <!-- tableau id=p037-t145 pages=37 -->
-6) RESEAU DES ACHETEURS HOSPITALIERS (RESAH)
+- **Titre** : 6) RESEAU DES ACHETEURS HOSPITALIERS (RESAH)
 
 |  |  |
 | --- | --- |
@@ -1045,7 +1029,7 @@ Le montant de ces commandes représente 22 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p037-t240 pages=37 -->
-RESEAU DES ACHETEURS HOSPITALIERS (RESAH) a fait l’objet de 6 commandes pour un montant total de 4,9 M€, par le ministère des solidarités, de l’autonomie et des personnes handicapées en 2022 :
+- **Titre** : RESEAU DES ACHETEURS HOSPITALIERS (RESAH) a fait l’objet de 6 commandes pour un montant total de 4,9 M€, par le ministère des solidarités, de l’autonomie et des personnes handicapées en 2022 :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1056,10 +1040,8 @@ Le montant de ces commandes représente 100 % du total des engagements réalisé
 
 Le ministère des armées a fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur publication dans ce rapport.
 
-#### 8) SOC D'ETUDES GEN AMENAGEMENT TERRITOIRE (SEGAT)
-
 <!-- tableau id=p037-t456 pages=37 -->
-8) SOC D'ETUDES GEN AMENAGEMENT TERRITOIRE (SEGAT)
+- **Titre** : 8) SOC D'ETUDES GEN AMENAGEMENT TERRITOIRE (SEGAT)
 
 |  |  |
 | --- | --- |
@@ -1069,7 +1051,7 @@ Le ministère des armées a fait valoir que le détail de ces informations néce
 <!-- /tableau -->
 
 <!-- tableau id=p037-t551 pages=37 -->
-SOC D'ETUDES GEN AMENAGEMENT TERRITOIRE (SEGAT)a fait l’objet de 171 commandes pour un montant total de 3,1 M€, sur le programme « opérations immobilières et entretien des bâtiments de l’Etat » :
+- **Titre** : SOC D'ETUDES GEN AMENAGEMENT TERRITOIRE (SEGAT)a fait l’objet de 171 commandes pour un montant total de 3,1 M€, sur le programme « opérations immobilières et entretien des bâtiments de l’Etat » :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1083,10 +1065,8 @@ Le montant de ces commandes représente 90 % du total des engagements réalisés
 <!-- p. 38 -->
 <!-- entete-page: 38 Recours aux conseils extérieurs PLF -->
 
-#### 9) CLIFFORD CHANCE EUROPE LLP
-
 <!-- tableau id=p038-t132 pages=38 -->
-9) CLIFFORD CHANCE EUROPE LLP
+- **Titre** : 9) CLIFFORD CHANCE EUROPE LLP
 
 |  |  |
 | --- | --- |
@@ -1096,7 +1076,7 @@ Le montant de ces commandes représente 90 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p038-t228 pages=38 -->
-CLIFFORD CHANCE EUROPE LLP a fait l’objet de 20 commandes pour un montant total de 2,9 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : CLIFFORD CHANCE EUROPE LLP a fait l’objet de 20 commandes pour un montant total de 2,9 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1108,7 +1088,7 @@ CLIFFORD CHANCE EUROPE LLP a fait l’objet de 20 commandes pour un montant tota
 <!-- /tableau -->
 
 <!-- tableau id=p038-t476 pages=38 -->
-Le montant de ces commandes représente 50 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 10) CHAPSVISION
+- **Titre** : Le montant de ces commandes représente 50 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 10) CHAPSVISION
 
 |  |  |
 | --- | --- |
@@ -1118,7 +1098,7 @@ Le montant de ces commandes représente 50 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p038-t571 pages=38 -->
-CHAPSVISION a fait l’objet de 6 commandes pour un montant total de 2,5 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : CHAPSVISION a fait l’objet de 6 commandes pour un montant total de 2,5 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1132,10 +1112,8 @@ Le montant de ces commandes représente 91 % du total des engagements réalisés
 <!-- p. 39 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 39 -->
 
-#### 11) ORRICK HERRINGTON ET SUTCLIFFE (EUROPE)
-
 <!-- tableau id=p039-t132 pages=39 -->
-11) ORRICK HERRINGTON ET SUTCLIFFE (EUROPE)
+- **Titre** : 11) ORRICK HERRINGTON ET SUTCLIFFE (EUROPE)
 
 |  |  |
 | --- | --- |
@@ -1145,7 +1123,7 @@ Le montant de ces commandes représente 91 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p039-t222 pages=39 -->
-ORRICK HERRINGTON ET SUTCLIFFE (EUROPE) a fait l’objet de 14 commandes pour un montant total de 2,5 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : ORRICK HERRINGTON ET SUTCLIFFE (EUROPE) a fait l’objet de 14 commandes pour un montant total de 2,5 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1157,7 +1135,7 @@ ORRICK HERRINGTON ET SUTCLIFFE (EUROPE) a fait l’objet de 14 commandes pour un
 <!-- /tableau -->
 
 <!-- tableau id=p039-t450 pages=39 -->
-Le montant de ces commandes représente 100 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 12) NUMA
+- **Titre** : Le montant de ces commandes représente 100 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 12) NUMA
 
 |  |  |
 | --- | --- |
@@ -1167,7 +1145,7 @@ Le montant de ces commandes représente 100 % du total des engagements réalisé
 <!-- /tableau -->
 
 <!-- tableau id=p039-t539 pages=39 -->
-NUMA a fait l’objet de 54 commandes pour un montant total de 2,5 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : NUMA a fait l’objet de 54 commandes pour un montant total de 2,5 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1186,7 +1164,7 @@ NUMA a fait l’objet de 54 commandes pour un montant total de 2,5 M€, répart
 <!-- entete-page: 40 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p040-t197 pages=40 -->
-Le montant de ces commandes représente 21 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 13) PARTIES PRENANTES
+- **Titre** : Le montant de ces commandes représente 21 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 13) PARTIES PRENANTES
 
 |  |  |
 | --- | --- |
@@ -1196,7 +1174,7 @@ Le montant de ces commandes représente 21 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p040-t293 pages=40 -->
-PARTIES PRENANTES a fait l’objet de 99 commandes pour un montant total de 2,3 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : PARTIES PRENANTES a fait l’objet de 99 commandes pour un montant total de 2,3 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1208,7 +1186,7 @@ PARTIES PRENANTES a fait l’objet de 99 commandes pour un montant total de 2,3 
 <!-- /tableau -->
 
 <!-- tableau id=p040-t543 pages=40 -->
-Le montant de ces commandes représente 16 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 14) WAVESTONE ADVISORS
+- **Titre** : Le montant de ces commandes représente 16 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 14) WAVESTONE ADVISORS
 
 |  |  |
 | --- | --- |
@@ -1218,7 +1196,7 @@ Le montant de ces commandes représente 16 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p040-t638 pages=40-41 -->
-WAVESTONE ADVISORS a fait l’objet de 26 commandes pour un montant total de 2,3 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : WAVESTONE ADVISORS a fait l’objet de 26 commandes pour un montant total de 2,3 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1236,7 +1214,7 @@ WAVESTONE ADVISORS a fait l’objet de 26 commandes pour un montant total de 2,3
 <!-- entete-page: PLF Recours aux conseils extérieurs 41 -->
 
 <!-- tableau id=p041-t285 pages=41 -->
-Le montant de ces commandes représente 25 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 15) THE BOSTON CONSULTING GROUP ET CIE
+- **Titre** : Le montant de ces commandes représente 25 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 15) THE BOSTON CONSULTING GROUP ET CIE
 
 |  |  |
 | --- | --- |
@@ -1246,7 +1224,7 @@ Le montant de ces commandes représente 25 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p041-t381 pages=41 -->
-THE BOSTON CONSULTING GROUP ET CIE a fait l’objet de 12 commandes pour un montant total de 2,2 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : THE BOSTON CONSULTING GROUP ET CIE a fait l’objet de 12 commandes pour un montant total de 2,2 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1267,10 +1245,8 @@ Le montant de ces commandes représente 87 % du total des engagements réalisés
 <!-- p. 42 -->
 <!-- entete-page: 42 Recours aux conseils extérieurs PLF -->
 
-#### 16) DE GAULLE FLEURANCE & ASSOCIES
-
 <!-- tableau id=p042-t132 pages=42 -->
-16) DE GAULLE FLEURANCE & ASSOCIES
+- **Titre** : 16) DE GAULLE FLEURANCE & ASSOCIES
 
 |  |  |
 | --- | --- |
@@ -1280,7 +1256,7 @@ Le montant de ces commandes représente 87 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p042-t228 pages=42 -->
-DE GAULLE FLEURANCE & ASSOCIES a fait l’objet de 17 commandes pour un montant total de 2,2 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : DE GAULLE FLEURANCE & ASSOCIES a fait l’objet de 17 commandes pour un montant total de 2,2 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1291,7 +1267,7 @@ DE GAULLE FLEURANCE & ASSOCIES a fait l’objet de 17 commandes pour un montant 
 <!-- /tableau -->
 
 <!-- tableau id=p042-t451 pages=42 -->
-Le montant de ces commandes représente 98 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 17) MBJ DEVELOPPEMENT
+- **Titre** : Le montant de ces commandes représente 98 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 17) MBJ DEVELOPPEMENT
 
 |  |  |
 | --- | --- |
@@ -1301,7 +1277,7 @@ Le montant de ces commandes représente 98 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p042-t546 pages=42 -->
-MBJ DEVELOPPEMENT a fait l’objet d’une commande pour un montant total de 2,2 M€, par le ministère du travail, du plein emploi et de l’insertion en 2022 :
+- **Titre** : MBJ DEVELOPPEMENT a fait l’objet d’une commande pour un montant total de 2,2 M€, par le ministère du travail, du plein emploi et de l’insertion en 2022 :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1313,10 +1289,8 @@ Le montant de ces commandes représente 100 % du total des engagements réalisé
 <!-- p. 43 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 43 -->
 
-#### 18) BEARINGPOINT FRANCE SAS
-
 <!-- tableau id=p043-t132 pages=43 -->
-18) BEARINGPOINT FRANCE SAS
+- **Titre** : 18) BEARINGPOINT FRANCE SAS
 
 |  |  |
 | --- | --- |
@@ -1326,7 +1300,7 @@ Le montant de ces commandes représente 100 % du total des engagements réalisé
 <!-- /tableau -->
 
 <!-- tableau id=p043-t228 pages=43 -->
-BEARINGPOINT FRANCE SAS a fait l’objet de 28 commandes pour un montant total de 2,1 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : BEARINGPOINT FRANCE SAS a fait l’objet de 28 commandes pour un montant total de 2,1 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1344,7 +1318,7 @@ BEARINGPOINT FRANCE SAS a fait l’objet de 28 commandes pour un montant total d
 <!-- /tableau -->
 
 <!-- tableau id=p043-t626 pages=43 -->
-Le montant de ces commandes représente 4 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 19) CLEARY GOTTLIEB STEEN & HAMILTON LLP
+- **Titre** : Le montant de ces commandes représente 4 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 19) CLEARY GOTTLIEB STEEN & HAMILTON LLP
 
 |  |  |
 | --- | --- |
@@ -1354,7 +1328,7 @@ Le montant de ces commandes représente 4 % du total des engagements réalisés 
 <!-- /tableau -->
 
 <!-- tableau id=p043-t722 pages=43 -->
-CLEARY GOTTLIEB STEEN & HAMILTON LLP a fait l’objet d’une commande pour un montant total de 2,1 M€, par le ministère de l’Économie, finances et souveraineté industrielle et numérique en 2022 :
+- **Titre** : CLEARY GOTTLIEB STEEN & HAMILTON LLP a fait l’objet d’une commande pour un montant total de 2,1 M€, par le ministère de l’Économie, finances et souveraineté industrielle et numérique en 2022 :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1366,10 +1340,8 @@ Le montant de ces commandes représente 69 % du total des engagements réalisés
 <!-- p. 44 -->
 <!-- entete-page: 44 Recours aux conseils extérieurs PLF -->
 
-#### 20) ALGOE
-
 <!-- tableau id=p044-t145 pages=44 -->
-20) ALGOE
+- **Titre** : 20) ALGOE
 
 |  |  |
 | --- | --- |
@@ -1379,7 +1351,7 @@ Le montant de ces commandes représente 69 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- tableau id=p044-t241 pages=44 -->
-ALGOE a fait l’objet de 71 commandes pour un montant total de 2,1 M€, répartis entre les différents ministères de la manière suivante :
+- **Titre** : ALGOE a fait l’objet de 71 commandes pour un montant total de 2,1 M€, répartis entre les différents ministères de la manière suivante :
 
 | Ministères | Nature d’achat | Montant de commandes |
 | --- | --- | --- |
@@ -1428,10 +1400,8 @@ La représentation du Conseil Général de l'Alimentation, de l'Agriculture et d
 
 ### 2.1.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p047-t171 pages=47 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements (1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -1449,10 +1419,8 @@ Consommation des crédits
 
 - 11 % au titre des prestations réglementaires obligatoires ne pouvant être demandées qu’à des entreprises spécialisées.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p047-t371 pages=47 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -1465,10 +1433,8 @@ Détail des AE consommées par programme budgétaire
 
 Le montant des engagements en 2023 a diminué de 58 % par rapport à 2022.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p047-t546 pages=47 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -1488,10 +1454,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
-### Les 10 commandes suivantes représentent 93 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p048-t178 pages=48 -->
-Les 10 commandes suivantes représentent 93 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 93 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
 
 | ERNST ET YOUNG ADVISORY SIREN n° 348006446 Numéro de commande 1406312081 | ERNST ET YOUNG ADVISORY SIREN n° 348006446 Numéro de commande 1406312081 |
 | --- | --- |
@@ -1685,10 +1649,8 @@ Les missions de l’AMC sont articulées avec le Contrôle général des Armées
 
 ### 2.2.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p053-t635 pages=53 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -1705,10 +1667,8 @@ Consommation des crédits
 <!-- p. 54 -->
 <!-- entete-page: 54 Recours aux conseils extérieurs PLF -->
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p054-t139 pages=54 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -1724,10 +1684,8 @@ Détail des AE consommées par programme budgétaire
 
 Le montant des engagements en 2023 a augmenté de 26 % par rapport à 2022.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p054-t368 pages=54 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -1744,10 +1702,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 5 plus importantes commandes engagées par le ministère en 2023
 
-### Les 5 commandes suivantes représentent 22 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p054-t635 pages=54-55 -->
-Les 5 commandes suivantes représentent 22 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
+- **Titre** : Les 5 commandes suivantes représentent 22 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
 
 |  | INTERNATIONAL DRUG DEVELOPMENT SIREN n° 445038508 | INTERNATIONAL DRUG DEVELOPMENT SIREN n° 445038508 |
 | --- | --- | --- |
@@ -1837,10 +1793,8 @@ Le ministère de la Culture tente depuis 2024 de solliciter autant que faire se 
 
 ### 2.3.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p057-t171 pages=57 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -1850,10 +1804,8 @@ Consommation des crédits
 
 (1) Les retraitements opérés en 2023 sont constitués exclusivement de prestations réalisées par des personnes publiques.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p057-t312 pages=57 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -1868,10 +1820,8 @@ Détail des AE consommées par programme budgétaire
 
 Le montant des engagements en 2023 a diminué de 14 % par rapport à 2022.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p057-t519 pages=57 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -2066,10 +2016,8 @@ Par ailleurs, plusieurs marchés de conseil prévoient la constitution d’équi
 
 ### 2.4.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p062-t688 pages=62 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -2090,10 +2038,8 @@ Consommation des crédits
 
 - 1 % au titre des prestations réalisées par des personnes publiques.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p063-t230 pages=63 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | MEFSIN : programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -2108,7 +2054,7 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- tableau id=p063-t423 pages=63 -->
-Le montant des engagements en 2023 a diminué de 61 % par rapport à 2022.
+- **Titre** : Le montant des engagements en 2023 a diminué de 61 % par rapport à 2022.
 
 | MTFP : programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -2119,10 +2065,8 @@ Le montant des engagements en 2023 a diminué de 61 % par rapport à 2022.
 
 Le montant des engagements en 2023 a diminué de 74 % par rapport à 2022.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p063-t570 pages=63 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | MEFSIN : natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -2156,10 +2100,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
-### Les 10 commandes suivantes représentent 29 % des prestations de conseil engagées par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p064-t402 pages=64 -->
-Les 10 commandes suivantes représentent 29 % des prestations de conseil engagées par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 29 % des prestations de conseil engagées par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique en 2023 sur le périmètre de suivi.
 
 | ERNST ET YOUNG ADVISORY SIREN n° 348006446 Numéro de commande 1406224051 | ERNST ET YOUNG ADVISORY SIREN n° 348006446 Numéro de commande 1406224051 |
 | --- | --- |
@@ -2275,10 +2217,8 @@ Les 10 commandes suivantes représentent 29 % des prestations de conseil engagé
 <!-- p. 67 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 67 -->
 
-### Les 10 commandes suivantes représentent 68 % des prestations de conseil engagées par le ministère de la transformation et de la fonction publiques en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p067-t149 pages=67 -->
-Les 10 commandes suivantes représentent 68 % des prestations de conseil engagées par le ministère de la transformation et de la fonction publiques en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 68 % des prestations de conseil engagées par le ministère de la transformation et de la fonction publiques en 2023 sur le périmètre de suivi.
 
 | NUMA SIREN n° 811049667 Numéro de commande 1406348087 | NUMA SIREN n° 811049667 Numéro de commande 1406348087 |
 | --- | --- |
@@ -2430,10 +2370,8 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 
 ### 2.5.4) Détail des dépenses de conseil extérieur réalisées par le ministère :
 
-### Consommation des crédits
-
 <!-- tableau id=p071-t171 pages=71 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -2450,10 +2388,8 @@ Consommation des crédits
 
 - 46 % au titre des prestations réalisées par des personnes publiques.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p071-t376 pages=71 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes MENJ | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -2466,7 +2402,7 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- tableau id=p071-t549 pages=71 -->
-Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
+- **Titre** : Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 
 | Programmes MSJOP | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -2474,7 +2410,7 @@ Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- tableau id=p071-t627 pages=71 -->
-Le montant des engagements en 2023 a diminué de 13 % par rapport à 2022.
+- **Titre** : Le montant des engagements en 2023 a diminué de 13 % par rapport à 2022.
 
 | Programmes MESR | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -2488,10 +2424,8 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- p. 72 -->
 <!-- entete-page: 72 Recours aux conseils extérieurs PLF -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p072-t142 pages=72 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 |  | MENJ, MSJOP et MESR : natures d’achat | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -2508,10 +2442,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
-### Les 10 commandes suivantes représentent 48 % des prestations de conseil engagées par le ministère de l’éducation nationale et de la jeunesse en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p072-t437 pages=72 -->
-Les 10 commandes suivantes représentent 48 % des prestations de conseil engagées par le ministère de l’éducation nationale et de la jeunesse en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 48 % des prestations de conseil engagées par le ministère de l’éducation nationale et de la jeunesse en 2023 sur le périmètre de suivi.
 
 | KPMG SIREN n°775726417 Numéro de commande 1406243548 | KPMG SIREN n°775726417 Numéro de commande 1406243548 |
 | --- | --- |
@@ -2631,10 +2563,8 @@ Les 10 commandes suivantes représentent 48 % des prestations de conseil engagé
 <!-- p. 75 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 75 -->
 
-### Les 10 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère des sports et des Jeux olympiques et paralympiques en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p075-t152 pages=75 -->
-Les 10 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère des sports et des Jeux olympiques et paralympiques en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère des sports et des Jeux olympiques et paralympiques en 2023 sur le périmètre de suivi.
 
 | ERNST ET YOUNG ADVISORY SIREN n°348006446 Numéro de commande 1406280448 | ERNST ET YOUNG ADVISORY SIREN n°348006446 Numéro de commande 1406280448 |
 | --- | --- |
@@ -2751,10 +2681,8 @@ Les 10 commandes suivantes représentent l’intégralité des prestations de co
 | Date de fin d’exécution | Mars 2023 |
 <!-- /tableau -->
 
-### Les 10 commandes suivantes représentent 86 % des prestations de conseil engagées par le ministère de l’enseignement supérieur et de la recherche en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p077-t472 pages=77 -->
-Les 10 commandes suivantes représentent 86 % des prestations de conseil engagées par le ministère de l’enseignement supérieur et de la recherche en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 86 % des prestations de conseil engagées par le ministère de l’enseignement supérieur et de la recherche en 2023 sur le périmètre de suivi.
 
 | MADAME BOVARY SIREN n°801225996 Numéro de commande 1406075916 | MADAME BOVARY SIREN n°801225996 Numéro de commande 1406075916 |
 | --- | --- |
@@ -2899,10 +2827,8 @@ Le recours par le MEAE aux cabinets de conseil est strictement limité aux prest
 
 ### 2.6.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p081-t188 pages=81 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -2916,10 +2842,8 @@ Consommation des crédits
 
 - 12 % au titre de prestations pour lesquelles le ministère n’a pas de marge de manœuvre ou rendues indispensables à l’exercice d’activités spécifiques.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p081-t353 pages=81 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -2931,10 +2855,8 @@ Détail des AE consommées par programme budgétaire
 
 Le montant des engagements en 2023 a augmenté de 271 % par rapport à 2022.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p081-t510 pages=81 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3129,10 +3051,8 @@ A titre d’exemple, lors de la saisine du comité d’engagement ministériel p
 
 ### 2.7.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p086-t494 pages=86 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -3151,10 +3071,8 @@ Consommation des crédits
 
 - 1 % au titre des prestations réalisées par des personnes publiques.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p086-t713 pages=86-87 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3178,10 +3096,8 @@ Détail des AE consommées par programme budgétaire
 
 ### Le montant des engagements en 2023 a diminué de 25 % par rapport à 2022.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p087-t336 pages=87 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3198,10 +3114,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
-### Les 10 commandes suivantes représentent 48 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p087-t608 pages=87-88 -->
-Les 10 commandes suivantes représentent 48 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 48 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
 
 |  | BLUEWAY SIREN n°444212807 | BLUEWAY SIREN n°444212807 |
 | --- | --- | --- |
@@ -3380,10 +3294,8 @@ Cependant, pour l’essentiel, les besoins exprimés de commandes de prestations
 
 ### 2.8.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p092-t228 pages=92 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -3393,10 +3305,8 @@ Consommation des crédits
 
 (1) Les retraitements opérés en 2023 sont constitués exclusivement de prestations réalisées par des personnes publiques.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p092-t364 pages=92 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3410,10 +3320,8 @@ Détail des AE consommées par programme budgétaire
 
 Le montant des engagements en 2023 a diminué de 49 % par rapport à 2022.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p092-t569 pages=92 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3433,10 +3341,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
-### Les 10 commandes suivantes représentent 59 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p093-t178 pages=93 -->
-Les 10 commandes suivantes représentent 59 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 59 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
 
 | DE GAULLE FLEURANCE & ASSOCIES SIREN n°439534835 Numéro de commande 1406058888 | DE GAULLE FLEURANCE & ASSOCIES SIREN n°439534835 Numéro de commande 1406058888 |
 | --- | --- |
@@ -3623,10 +3529,8 @@ Cette équipe de consultants internes est actuellement mobilisée pour accompagn
 
 ### 2.9.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p097-t307 pages=97 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- |
@@ -3644,10 +3548,8 @@ Consommation des crédits
 
 - 3 % au titre des prestations réalisées par des personnes publiques.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p097-t510 pages=97 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3672,10 +3574,8 @@ Le montant des engagements en 2023 a diminué de 21 % par rapport à 2022.
 <!-- p. 98 -->
 <!-- entete-page: 98 Recours aux conseils extérieurs PLF -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p098-t142 pages=98 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3692,10 +3592,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
-### Les 10 commandes suivantes représentent 47 % des prestations de conseil engagées par les services du Premier ministre en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p098-t415 pages=98 -->
-Les 10 commandes suivantes représentent 47 % des prestations de conseil engagées par les services du Premier ministre en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 47 % des prestations de conseil engagées par les services du Premier ministre en 2023 sur le périmètre de suivi.
 
 | OASYS PARIS SIREN n° 489808485 Numéro de commande 1406379437 | OASYS PARIS SIREN n° 489808485 Numéro de commande 1406379437 |
 | --- | --- |
@@ -3879,10 +3777,8 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 
 ### 2.10.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p104-t171 pages=104 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -3901,10 +3797,8 @@ Consommation des crédits
 
 - 12 % correspondant à des erreurs d’imputation.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p104-t397 pages=104 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programme Santé et Prévention | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3912,7 +3806,7 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- tableau id=p104-t471 pages=104 -->
-Le montant des engagements en 2023 a diminué de 97 % par rapport à 2022.
+- **Titre** : Le montant des engagements en 2023 a diminué de 97 % par rapport à 2022.
 
 | Programmes Travail, Plein Emploi et insertion | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3924,7 +3818,7 @@ Le montant des engagements en 2023 a diminué de 97 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- tableau id=p104-t632 pages=104 -->
-Le montant des engagements en 2023 a diminué de 83 % par rapport à 2022.
+- **Titre** : Le montant des engagements en 2023 a diminué de 83 % par rapport à 2022.
 
 | Programmes Solidarités, Autonomie et Personnes Handicapées | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3938,10 +3832,8 @@ Le montant des engagements en 2023 a diminué de 64 % par rapport à 2022.
 <!-- p. 105 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 105 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p105-t142 pages=105 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -3958,10 +3850,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
-### Les 2 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère de la santé et de la prévention en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p105-t428 pages=105 -->
-Les 2 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère de la santé et de la prévention en 2023 sur le périmètre de suivi.
+- **Titre** : Les 2 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère de la santé et de la prévention en 2023 sur le périmètre de suivi.
 
 | C.G. CONSEIL SIREN n° 437614555 Numéro de commande 1510226954 | C.G. CONSEIL SIREN n° 437614555 Numéro de commande 1510226954 |
 | --- | --- |
@@ -3987,10 +3877,8 @@ Les 2 commandes suivantes représentent l’intégralité des prestations de con
 <!-- p. 106 -->
 <!-- entete-page: 106 Recours aux conseils extérieurs PLF -->
 
-### Les 10 commandes suivantes représentent 78 % des prestations de conseil engagées par le ministère des solidarités, de l’autonomie et des personnes handicapées en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p106-t157 pages=106 -->
-Les 10 commandes suivantes représentent 78 % des prestations de conseil engagées par le ministère des solidarités, de l’autonomie et des personnes handicapées en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 78 % des prestations de conseil engagées par le ministère des solidarités, de l’autonomie et des personnes handicapées en 2023 sur le périmètre de suivi.
 
 | CAPGEMINI CONSULTING SIREN n° 479766800 Numéro de commande 1406308909 | CAPGEMINI CONSULTING SIREN n° 479766800 Numéro de commande 1406308909 |
 | --- | --- |
@@ -4107,10 +3995,8 @@ Les 10 commandes suivantes représentent 78 % des prestations de conseil engagé
 | Date de fin d’exécution | Janvier 2024 |
 <!-- /tableau -->
 
-### Les 10 commandes suivantes représentent 75 % des prestations de conseil engagées par le ministère du travail, du plein emploi et de l’insertion en 2023 sur le périmètre de suivi.
-
 <!-- tableau id=p108-t481 pages=108 -->
-Les 10 commandes suivantes représentent 75 % des prestations de conseil engagées par le ministère du travail, du plein emploi et de l’insertion en 2023 sur le périmètre de suivi.
+- **Titre** : Les 10 commandes suivantes représentent 75 % des prestations de conseil engagées par le ministère du travail, du plein emploi et de l’insertion en 2023 sur le périmètre de suivi.
 
 | UNION DES GROUPEMENTS D'ACHATS SIREN n° 776056467 Numéro de commande 1511710018 | UNION DES GROUPEMENTS D'ACHATS SIREN n° 776056467 Numéro de commande 1511710018 |
 | --- | --- |
@@ -4274,10 +4160,8 @@ Les directions générales doivent également mettre en place une capitalisation
 
 ### 2.11.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p113-t410 pages=113 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements(1) | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -4295,10 +4179,8 @@ Consommation des crédits
 
 - 13 % correspondant à des erreurs d’imputation.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p113-t638 pages=113-114 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -4323,10 +4205,8 @@ Détail des AE consommées par programme budgétaire
 
 Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p114-t327 pages=114 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE 2023 |
 | --- | --- | --- | --- |
@@ -4343,10 +4223,8 @@ Détail des AE consommées par nature d’achat
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
-### Les 10 commandes suivantes représentent 27 % des prestations de conseil engagées par le ministère de la transition écologique et des collectivités territoriales en 2023 selon l’architecture gouvernementale de l’époque.
-
 <!-- tableau id=p114-t624 pages=114 -->
-Les 10 commandes suivantes représentent 27 % des prestations de conseil engagées par le ministère de la transition écologique et des collectivités territoriales en 2023 selon l’architecture gouvernementale de l’époque.
+- **Titre** : Les 10 commandes suivantes représentent 27 % des prestations de conseil engagées par le ministère de la transition écologique et des collectivités territoriales en 2023 selon l’architecture gouvernementale de l’époque.
 
 | ERNST ET YOUNG ADVISORY SIREN n°348006446 Numéro de commande 1200085291 | ERNST ET YOUNG ADVISORY SIREN n°348006446 Numéro de commande 1200085291 |
 | --- | --- |
@@ -4466,10 +4344,8 @@ Les 10 commandes suivantes représentent 27 % des prestations de conseil engagé
 | Date de fin d’exécution | Octobre 2026 |
 <!-- /tableau -->
 
-### Les 10 commandes suivantes représentent 78 % des prestations de conseil engagées par le ministère de la transition énergétique en 2023 selon l’architecture gouvernementale de l’époque.
-
 <!-- tableau id=p117-t542 pages=117 -->
-Les 10 commandes suivantes représentent 78 % des prestations de conseil engagées par le ministère de la transition énergétique en 2023 selon l’architecture gouvernementale de l’époque.
+- **Titre** : Les 10 commandes suivantes représentent 78 % des prestations de conseil engagées par le ministère de la transition énergétique en 2023 selon l’architecture gouvernementale de l’époque.
 
 | ACCURACY SIREN n°479527640 Numéro de commande 1000170964 | ACCURACY SIREN n°479527640 Numéro de commande 1000170964 |
 | --- | --- |

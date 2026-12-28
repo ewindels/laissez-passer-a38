@@ -38,10 +38,8 @@ ____________________________________________
 
 ### Programme 219 – Sport
 
-### Programme 411 – Projets innovants en faveur de la jeunesse
-
 <!-- tableau id=p002-t389 pages=2 -->
-Programme 411 – Projets innovants en faveur de la jeunesse
+- **Titre** : Programme 411 – Projets innovants en faveur de la jeunesse
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -181,10 +179,8 @@ Le Centre national de développement du sport (CNDS) ne bénéficie pas de subve
 
 ##### 1 - La synthèse de l’exécution en AE/CP dans le budget triennal 2013-2015
 
-###### Tableau n° 1 : Programmation et exécution des crédits en 2014 - Autorisations d'engagements et crédits de paiement en M€
-
 <!-- tableau id=p009-t318 pages=9 -->
-Tableau n° 1 : Programmation et exécution des crédits en 2014 - Autorisations d'engagements et crédits de paiement en M€
+- **Titre** : Tableau n° 1 : Programmation et exécution des crédits en 2014 - Autorisations d'engagements et crédits de paiement en M€
 
 |  | programme 163 › AE | programme 163 › CP | programme 219 › AE | programme 219 › CP | Programme 411 › AE | Programme 411 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -201,9 +197,9 @@ Tableau n° 1 : Programmation et exécution des crédits en 2014 - Autorisations
 | Fonds de concours et att. produits |  |  | 19,52 | 22,02 | 0,00 | 0,00 | 19,52 | 22,02 |
 | Total des crédits disponibles | 211,87 | 212,47 | 241,71 | 244,23 | 84,00 | 84,00 | 537,58 | 540,70 |
 | Crédits consommés | 210,77 | 209,32 | 236,92 | 241,61 | 84,00 | 84,00 | 531,69 | 534,93 |
-<!-- /tableau -->
 
-Source : LFI et Farandole requête du 5 février 2015
+- **Source** : LFI et Farandole requête du 5 février 2015
+<!-- /tableau -->
 
 La loi de programmation des finances publiques (LPFP) 2012-2017 a fixé les plafonds de crédits alloués à la mission Sport, jeunesse et vie associative à 480 M€ pour l’exercice budgétaire 2014.
 
@@ -389,18 +385,16 @@ Les crédits de personnel et de fonctionnement concourant à la mise en œuvre d
 
 Ces dépenses4 sont peu élevées : elles représentent 17,41 M€ en 2014, soit 3,86 % des crédits consommés de la mission. Entre 2013 et 2014, elles ont été réduites de 2,64 %.
 
-###### Tableau n°3 - Evolution des dépenses de fonctionnement en M€
-
 <!-- tableau id=p017-t430 pages=17 -->
-Tableau n°3 - Evolution des dépenses de fonctionnement en M€
+- **Titre** : Tableau n°3 - Evolution des dépenses de fonctionnement en M€
 
 | Dépense de fonctionnement (catégorie 31) | Exec. 2012 | Exec. 2013 | LFI 2014 | Exec. 2014 |
 | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 18,06 | 17,88 | 17,51 | 17,41 |
 | Dépenses à périmètre constant | 18,06 | 17,88 | 17,51 | 17,41 |
-<!-- /tableau -->
 
-Source : direction des finances, des achats et des services (DFAS)
+- **Source** : direction des finances, des achats et des services (DFAS)
+<!-- /tableau -->
 
 Le ministère indique que les dépenses de fonctionnement considérées comme « pilotables » (telles que les dépenses de fonctionnement de la direction des sports, le recensement des équipements sportifs ou les campagnes de communication) ont été affectées par une norme de diminution de 4 % en LFI 2014. Cependant, les dépenses de fonctionnement les plus importantes en valeur sont liées à des engagements antérieurs et ne font pas l’objet de diminution. Il s’agit notamment du loyer d’exploitation du partenariat public-privé (PPP) pour la rénovation de l’INSEP, auquel s’ajoutent les charges financières liées au financement des ouvrages par le prestataire, et la redevance due à la Ville de Paris pour occupation du terrain. Ces dépenses « non pilotables » s’élevaient à 12,7 M€ en 2013, soit 71 % des dépenses de la catégorie 31 4 Les dépenses examinées ici correspondent à une partie des dépenses de fonctionnement du titre 3 : celles qui relèvent de la catégorie 31 « dépenses de fonctionnement autres que celles de personnel ». Ne sont pas abordées les subventions pour charges de service public (catégorie 32), c’est-à-dire les subventions versées aux opérateurs (cf.infra).
 
@@ -413,10 +407,8 @@ Le ministère indique que les dépenses de fonctionnement considérées comme «
 
 Les dépenses d’intervention représentent 182,8 M€ en 2014 dont 71,2 M€ pour le programme 163 et 111,6 M€ pour le programme 219. Elles sont en recul de 24,76 % par rapport à l’exécution 2013 pour la mission et confirme la tendance sur la période. Leur poids a décru entre 2011 et 2014, passant de 57,7 % à 40,54 %.
 
-###### Tableau n° 4 : Evolution des dépenses d'intervention depuis 2011 de la Mission Sport jeunesse et vie associative en M€
-
 <!-- tableau id=p018-t345 pages=18 -->
-Tableau n° 4 : Evolution des dépenses d'intervention depuis 2011 de la Mission Sport jeunesse et vie associative en M€
+- **Titre** : Tableau n° 4 : Evolution des dépenses d'intervention depuis 2011 de la Mission Sport jeunesse et vie associative en M€
 
 | Catégorie | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -424,9 +416,9 @@ Tableau n° 4 : Evolution des dépenses d'intervention depuis 2011 de la Mission
 | Dépenses discrétionnaires | 245,9 | 214,4 | 194,3 | 181,4 |
 | Dotations réglementées | 19,5 | 20,2 | 32,3 | 1,2 |
 | Total des dépenses d'intervention | 278,3 | 242,7 | 242,9 | 182,8 |
-<!-- /tableau -->
 
-Source : direction des finances, des achats et des services (DFAS)
+- **Source** : direction des finances, des achats et des services (DFAS)
+<!-- /tableau -->
 
 Ces crédits concernent, pour les dispositifs les plus importants : le soutien aux fédérations sportives (86,3 M€ en 2014, 87,5 M€ en 2013, 94,7 M€ en 2012), ainsi que le soutien aux projets associatifs FONJEP (16,9 M€ en 2014, 24,8 M€ en 2013). Il convient de noter que la LPFP 2012-2017 n’a ni repris, ni reformulé d’objectif global de réduction des dépenses d’intervention.
 
@@ -449,19 +441,17 @@ Les dépenses d’investissement (titre 5) représentent seulement 4,12 % du tot
 
 Pour le programme 219 - Sport, ces dépenses se sont élevées à 14,30 M€ en AE et 18,63 M€ en CP en 2014. Les crédits ont été abondés par des ouvertures de fonds de concours au titre de la participation des collectivités territoriales8. L’analyse de l’exécution des dépenses d’investissement en 2014 infirme la tendance de moyen terme d’une baisse des crédits dédiés à ces opérations. Les AE consommées à 90,5 % et les CP à hauteur de seulement de 85,58 % caractérisent une sous-consommation des crédits d’investissement même si celle-ci s’est nettement améliorée par rapport à l’exercice 2013.
 
-###### Tableau n°5 : dépenses d’investissement de la mission sport, jeunesse et vie associative (en M€)
-
 <!-- tableau id=p019-t485 pages=19 -->
-Tableau n°5 : dépenses d’investissement de la mission sport, jeunesse et vie associative (en M€)
+- **Titre** : Tableau n°5 : dépenses d’investissement de la mission sport, jeunesse et vie associative (en M€)
 
 |  | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | programme 163 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | programme 219 | 11,49 | 22,71 | 10,66 | 14,3 | 14,30 | 18,63 | 6,99 | 18,56 |
 | Total | 11,49 | 22,71 | 10,66 | 14,3 | 14,30 | 18,63 | 6,99 | 18,56 |
-<!-- /tableau -->
 
-Source : direction des finances, des achats et des services (DFAS)
+- **Source** : direction des finances, des achats et des services (DFAS)
+<!-- /tableau -->
 
 Ces crédits concernent en 2014 la rénovation de la zone sud de l’INSEP, réalisée sous maîtrise d’ouvrage de l’État et les opérations de modernisation des CREPS et des écoles nationales déjà engagées avant 2014. L’évolution des restes à payer – 13,95 M€ en 2015 contre 6 L'article 85 de la loi de financement de la sécurité sociale pour 2012 permet la prise en compte de périodes pendant lesquelles des personnes ont été inscrites sur la liste annuelle des sportifs de haut niveau établie par arrêté du ministre chargé des sports, pour l'ouverture du droit à pension dans le cadre du régime général, sous certaines conditions d'âge, de ressources et de nombre total de trimestres. 7 Estimation du coût de la compensation à l’ACOSS fondé pour une hypothèse de 2 000 sportifs validant en moyenne trois trimestres de cotisation. 8 2,5 M€ en CP du conseil régional de Guadeloupe dont 1,68 M€ ont été rattachés trop tardivement pour être consommés (le 15 janvier 2015).
 
@@ -470,10 +460,8 @@ Ces crédits concernent en 2014 la rénovation de la zone sud de l’INSEP, réa
 
 20,18 M€ en 2013 – s’inscrit dans la perspective d’une décentralisation programmée du patrimoine des CREPS.
 
-###### Tableau n°6 : Restes à payer sur investissements (AE, en €)
-
 <!-- tableau id=p020-t221 pages=20 -->
-Tableau n°6 : Restes à payer sur investissements (AE, en €)
+- **Titre** : Tableau n°6 : Restes à payer sur investissements (AE, en €)
 
 |  | Restes à payer au 31/12/2014 | 2015 | 2016 | 2017 et au-delà | Total des paiements prévus à compter de 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -481,9 +469,9 @@ Tableau n°6 : Restes à payer sur investissements (AE, en €)
 | INSEP OPPIC | 10 315 768 | 3 993 000 | 4 393 000 | 1 929 768 | 10315768 |
 | PPP INSEP | 48 747 324 | 1 478 273 | 1 544 884 | 45 724 167 | 48747324 |
 | Total programme 219 | 70 446 839 | 13 950 519 | 7 346 943 | 49 149 377 | 70 446 839 |
-<!-- /tableau -->
 
-Source : direction des finances, des achats et des services (DFAS)
+- **Source** : direction des finances, des achats et des services (DFAS)
+<!-- /tableau -->
 
 Le ministère a indiqué qu’une mesure législative visant à décentraliser le patrimoine immobilier des CREPS aux régions à compter de janvier 2016 est en cours d’adoption. A partir de cette date, les régions reprendraient les droits et obligations liés au patrimoine transféré, y compris les marchés de travaux en cours. La valeur domaniale des CREPS appartenant exclusivement à l’État a été estimée à 214,35 M€ par France domaine en février 2014.
 
@@ -500,10 +488,8 @@ Vingt-trois opérateurs sont rattachés au programme 2199. Deux opérateurs rel�
 
 En prenant en compte les taxes affectées et les différentes catégories de subvention, les dépenses destinées au financement des opérateurs de la mission se sont élevées à 506,13 M€ en 2014, en augmentation de 0,1 % par rapport à l’exécution 2013. Les subventions pour charges de service public (titre 32) représentent, à elles seules, 51,23 % du total des dépenses de la mission.
 
-###### Tableau n°7 : Financement des opérateurs (en M€)
-
 <!-- tableau id=p021-t296 pages=21 -->
-Tableau n°7 : Financement des opérateurs (en M€)
+- **Titre** : Tableau n°7 : Financement des opérateurs (en M€)
 
 | Tous opérateurs de la mission | Exec. 2010 | Exec. 2011 | Exec. 2012 | Exec. 2013 | Exec. 2014 | Evolution 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -514,9 +500,9 @@ Tableau n°7 : Financement des opérateurs (en M€)
 | › dotation en fonds propres (titre 7-2) |  |  | 1,36 | 3,28 | 2,96 | -9,76% |
 | › Taxes affectées | 224,90 | 262,08 | 272,74 | 272,20 | 272,20 | 0,00% |
 | Total | 299,74 | 390,07 | 470,79 | 505,63 | 506,13 | 0,10% |
-<!-- /tableau -->
 
-Source : RAP 2010-2013- et DFAS : exécution 2014
+- **Source** : RAP 2010-2013- et DFAS : exécution 2014
+<!-- /tableau -->
 
 Cette évolution s’explique par une stabilisation des subventions versées aux opérateurs du programme 163 – Jeunesse et vie associative. En effet, l’Agence du service civique a vu sa subvention pour charges de service public diminuer de 0,05 %. Elle atteint désormais 133,6 M€ en exécution 2014 contre 134 M€ en 2013. L’INJEP a également enregistré une stabilisation des subventions qui lui sont allouées à 3,27 M€ en 2014 soit une diminution de 0,03 % rapport à 2013.
 
@@ -550,19 +536,17 @@ La LPFP 2012-2017 fixe aux opérateurs l’objectif d’une « maîtrise » de l
 <!-- p. 23 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 23 -->
 
-###### Tableau n°8 : Emplois des opérateurs sous plafond
-
 <!-- tableau id=p023-t191 pages=23 -->
-Tableau n°8 : Emplois des opérateurs sous plafond
+- **Titre** : Tableau n°8 : Emplois des opérateurs sous plafond
 
 |  | Exec. 2011 | Exec. 2012 | Exec. 2013 | Exec. 2014 |
 | --- | --- | --- | --- | --- |
 | programme 163 - jeunesse et vie associative | 54 | 54 | 56 | 54 |
 | programme 219 - sport | 881 | 1600 | 1568 | nc |
 | Emplois sous plafond | 935 | 1654 | 1624 | 54 |
-<!-- /tableau -->
 
-Source : PAP-RAP 2010-2014- DFAS : exécution 2014
+- **Source** : PAP-RAP 2010-2014- DFAS : exécution 2014
+<!-- /tableau -->
 
 Pour le programme 219- Sport, après la forte augmentation des plafonds d’emplois sur la période 2010-2012 (802 en 2010 ; 1 600 en 2012)10, le périmètre s’est stabilisé en 2013, avec 1 567,5 ETP. Pour 2014, la loi de finances a prévu une réduction de 24 ETP par rapport à 2013, tandis que la subvention pour masse salariale a augmenté de 2,12 M€ (+ 2,7 %) après prise en compte des réductions d’effectifs, de l’impact du dispositif Sauvadet (1,267 M€) et des mesures catégorielles ou indemnitaires. A ce jour, le responsable du programme ne disposait pas encore des données relatives à l’exécution 2014.
 
@@ -581,10 +565,8 @@ L’importance des dépenses fiscales de la mission Sport, jeunesse et vie assoc
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n°9 : Evolution des dépenses fiscales
-
 <!-- tableau id=p024-t221 pages=24 -->
-Tableau n°9 : Evolution des dépenses fiscales
+- **Titre** : Tableau n°9 : Evolution des dépenses fiscales
 
 |  |  | Dépenses fiscales | Dépenses fiscales | rattachées au | Dépenses fiscales |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -597,9 +579,9 @@ Tableau n°9 : Evolution des dépenses fiscales
 | 2013 | 13 | 2249 | 2 | 17 | 15 | 2266 |
 | 2014 | 13 | 2462 | 2 | 17 | 15 | 2479 |
 | Evolution sur 6 ans | -1 | 1005 | 0 | 2 | -1 | 1007 |
-<!-- /tableau -->
 
-Source : RAP et réponses de la DFAS
+- **Source** : RAP et réponses de la DFAS
+<!-- /tableau -->
 
 Le coût total des dépenses fiscales s’élevait à 1 457 M€ en 2009 et est estimé à 2 462 M€ en 2014, soit une hausse de 69 % en six ans. C’est le programme 163- Jeunesse et Vie associative qui concentre l’essentiel des dépenses fiscales associées à la mission (99,3 %), soit près de douze fois les crédits ouverts sur le programme 163 (211,87 M€).
 

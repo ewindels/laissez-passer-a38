@@ -32,7 +32,6 @@ errata: []
 #### Mai 2019
 
 <!-- p. 3 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -56,7 +55,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La certification des comptes de l’État par la Cour des comptes
 
@@ -78,7 +76,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les vérifications sont confiées à des équipes d’experts et de rapporteurs. Leurs rapports sont examinés et délibérés de façon collégiale par une chambre ou une autre formation. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des travaux. Il en va ainsi pour le projet d’acte de certification des comptes de l’État.
 
@@ -91,7 +88,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 L’acte de certification des comptes de l’État est, comme les autres rapports sur les finances publiques, accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Il est diffusé par La Documentation Française.
 
 <!-- p. 7 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -109,7 +105,6 @@ Ont été entendus :
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 -en ses conclusions, sans avoir pris part au délibéré, M. Kruger, Premier avocat général, accompagné de M. Ferriol, avocat général.
 
@@ -118,7 +113,6 @@ Mme Berbach, secrétaire générale adjointe, assurait le secrétariat de la cha
 Fait à la Cour, le 9 mai 2019.
 
 <!-- p. 9 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DÉLIBÉRÉ
 
@@ -149,7 +143,6 @@ Le contre-rapporteur était M. Laboureix, conseiller maître.
 Le projet d’acte de certification a été examiné et approuvé le 30 avril 2019 par le comité du rapport public et des programmes de la Cour, composé de M. Migaud, Premier président, M. Briet, Mme Pappalardo, rapporteure générale du comité, Mme de Kersauson, M. Andréani, présidents de chambre, MM. Barbé, Hayez, Laboureix, présidents de section.
 
 <!-- p. 11 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -171,7 +164,6 @@ La certification est une opinion écrite et motivée que la Cour formule sous sa
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour exprimer cette opinion, la Cour se fonde sur son jugement professionnel et se conforme aux modalités de présentation généralement applicables en matière d’audit d’états financiers. Celles-ci prévoient qu’une certification assortie d’une ou plusieurs réserves, voire une impossibilité ou un refus de certifier, est formulée si des difficultés significatives – désaccords avec le producteur des comptes ou limitations dans l’étendue des vérifications – sont identifiées et non résolues à l’issue de l’audit.
 
@@ -188,7 +180,6 @@ Enfin, la Cour rend compte de la nature et de l’étendue des vérifications qu
 Conformément à l’article 27 de la loi organique, l’État tient, depuis l’exercice 2006, une comptabilité générale fondée, en application de l’article 30 de la LOLF, sur le principe de la constatation des droits et obligations et sur des règles qui ne se distinguent de celles applicables aux entreprises qu’en raison des spécificités de son action.
 
 <!-- p. 13 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -206,7 +197,6 @@ Le compte général de l’État est accompagné d’un rapport de présentation
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Depuis 2006, des progrès significatifs ont été réalisés grâce à la mobilisation de l’administration et à la démarche d’accompagnement dans laquelle la Cour s’est inscrite, dans la tenue d’une comptabilité en droits constatés des opérations de l’État, de son patrimoine et de ses obligations, et dans la mise à disposition de comptes plus facilement auditables.
 
@@ -225,7 +215,6 @@ La contribution de la comptabilité générale à l’amélioration de la gestio
 - la poursuite des efforts engagés pour renforcer la fiabilité et l’accessibilité des comptes et accroître, ce faisant, leur utilité pour les gestionnaires eux-mêmes ;
 
 <!-- p. 15 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -238,7 +227,6 @@ La Cour partage cet objectif et elle inscrit ses propres travaux dans la même p
 Ces orientations contribueraient à rendre plus aisé l’accès aux données comptables nécessaires pour éclairer les choix de politiques publiques.
 
 <!-- p. 17 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # I - La position sur les comptes
 
@@ -265,7 +253,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 [^1]: 1 Chaque paragraphe grisé correspond à un constat d’audit.
 
 <!-- p. 19 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # II - Les motivations détaillées
 
@@ -287,7 +274,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### Au titre de la réserve no 2 sur les comptes de 2017 relative aux anomalies qui affectent les stocks militaires et les immobilisations corporelles
 
@@ -307,7 +293,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 21 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 21 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### Au titre de la réserve no 4 sur les comptes de 2017 relative aux anomalies qui affectent les charges et les produits régaliens
 
@@ -322,7 +307,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 \21. Les engagements reçus par l'État en application de dispositions fiscales en vigueur à la clôture de l'exercice (§ 170) sont mentionnés de manière exhaustive. Le montant des garanties apportées pour sécuriser le recouvrement des créances que l'État détient sur les redevables ayant contesté leur imposition et demandé à ce titre un sursis de paiement est désormais justifié.
 
 <!-- p. 22 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## B - Les réserves sur les comptes de l’exercice 2018
 
@@ -350,7 +334,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 23 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 23 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### 1 - Les limites générales dans l’étendue des vérifications
 
@@ -370,7 +353,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \32. À défaut, le risque d'erreurs est d'autant plus élevé que, d'une part, il n'est pas possible de disposer d'états de restitution de toutes les écritures d'origine manuelle et que, d'autre part, le nombre d'utilisateurs ayant accès à Chorus est important ; or, si le contrôle des habilitations est désormais opéré de manière satisfaisante, les vérifications destinées à limiter les risques résultant de la réalisation, par une même personne, d'opérations qui relèvent de fonctions distinctes sont encore insuffisantes.
 
@@ -388,7 +370,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 25 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 25 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \38. Chorus a pourtant vocation à fonctionner avec un format préférentiel d’échange de données, appelé « compte-rendu d’événement » (CRE), qui dispenserait les applications remettantes, si elles y avaient recours, de produire des écritures comptables pour ne plus lui transmettre que les informations de gestion nécessaires aux enregistrements comptables. Son utilisation, qui n’est effective fin 2018 que pour six des vingt-huit applications concernées, permettrait d’abandonner le plus ancien des deux référentiels comptables, faciliterait la compréhension et le contrôle des comptes, et donnerait la possibilité de simplifier et d’automatiser davantage leur tenue.
 
@@ -402,7 +383,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 28 juin 2011). La fiabilité de l’information financière constitue un de ces objectifs.
 
@@ -430,7 +410,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 27 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 27 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les cartes doivent être complétées pour prendre en compte l'ensemble des principaux risques portés par les ministères, notamment ceux des services déconcentrés et des organismes publics, dont relève souvent une part significative des enjeux et des risques qui s'attachent aux missions de l'État ;
 
@@ -448,7 +427,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \52. Les ministères devraient davantage s’appuyer sur les missions d'audit interne pour apprécier le degré de maîtrise de leurs risques.
 
@@ -462,7 +440,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 29 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 29 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### 2 - Les anomalies relatives aux stocks militaires et aux immobilisations corporelles
 
@@ -484,7 +461,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \64. Par ailleurs, les contrôles mis en place à l’occasion des inventaires physiques ne sont pas suffisants pour s’assurer, dans la durée, de la fiabilité des comptages dans tous les services. De surcroît, leurs résultats ne sont pas toujours repris en comptabilité à la clôture de l’exercice concerné et les pièces probantes pas systématiquement conservées.
 
@@ -504,7 +480,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 31 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 31 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \72. De même, s'agissant des matériels militaires, il arrive que leur environnement technique et leurs caractéristiques conduisent à des baisses significatives de performance au regard de l’accomplissement des missions du ministère. Or, cette perte de potentiel de service n’est pas toujours retranscrite conformément aux normes dans les comptes de l’État.
 
@@ -524,7 +499,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \80. La réconciliation des flux d’entrée tels qu’ils ressortent des fichiers d’inventaire informatisés avec le montant des achats stockés figurant dans Chorus n’est pas davantage assurée. Elle l’est d’autant moins qu’il n’est pas possible d’identifier, parmi les flux d’entrée et de sortie de l’exercice, les transferts internes au ministère.
 
@@ -544,7 +518,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 33 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 33 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \87. La Cour n’est pas en mesure de se prononcer avec une assurance raisonnable sur la fiabilité de l’évaluation du parc pénitentiaire de l’État.
 
@@ -570,7 +543,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \95. Cependant, s'agissant des biens désormais évalués au coût amorti, l’administration n'a pas été en mesure de fiabiliser leur valeur avant d’appliquer le changement de méthode comptable.
 
@@ -592,7 +564,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 35 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 35 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \98. En outre, la présentation que fait l'annexe des comptes de l’État de son parc immobilier ne permet pas d'identifier la part des biens qui, le cas échéant, ne pourraient pas être cédés à des conditions normales de marché en raison de la situation particulière dans laquelle ils se trouvent. C'est par exemple le cas :
 
@@ -616,7 +587,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \102. Ce montant correspond, pour l’essentiel, à l’extrapolation à l’ensemble des sites concernés du ministère des armées de coûts moyens déterminés à partir d’un échantillon d’opérations de dépollution intervenues lors de cessions passées. Son calcul est cependant affecté de plusieurs insuffisances, relevées tant par la Cour que par les services d’audit interne du ministère :
 
@@ -629,7 +599,6 @@ Ces orientations contribueraient à rendre plus aisé l’accès aux données co
 \103. Par ailleurs, le recensement des bâtiments contrôlés par l’État qui sont concernés par le risque d’amiante est insuffisant et la Cour n’est pas en mesure de se prononcer sur le caractère exhaustif des coûts de désamiantage provisionnés, fin 2018, à hauteur de 16 M€ seulement.
 
 <!-- p. 37 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37
 
@@ -647,7 +616,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### Les participations financières de l’État dans les entités qu’il contrôle
 
@@ -665,7 +633,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37
 
 <!-- p. 39 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 39 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \115. Au 6 mai 2019, cependant :
 
@@ -693,7 +660,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - des insuffisances affectent le recensement et l’évaluation du parc immobilier de 28 entités évaluées à 4,1 Md€ ;
 
@@ -719,7 +685,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37
 
 <!-- p. 41 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 41 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \123. Les comptes de l’État ne font cependant toujours pas mention de cet engagement hors bilan explicite, ni de l’encours de la garantie sur laquelle il porte et qui s’établit, fin 2018, à 29,8 Md€.
 
@@ -736,7 +701,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37
 \128. Le Fonds d’épargne, géré par la Caisse des dépôts et consignations, est toujours présenté indistinctement de celle-ci parmi les participations financières de l’État. Or, d’une part, il est exclu du périmètre de consolidation de la Caisse et, d’autre part, il ne dispose pas de la personnalité juridique, condition pourtant posée par la norme no 7 du recueil des normes comptables de l’État (RNCE) pour qu’une entité puisse être qualifiée de participation. Le Fonds d’épargne devrait donc être reclassé parmi les fonds de même nature à l’actif du bilan de l’État et être, dès lors, évalué à hauteur de sa dernière situation nette comptable connue, soit 11,0 Md€ fin 2017, plutôt qu’à celle à la date de son entrée dans le patrimoine de l’État, soit 7,7 Md€.
 
 <!-- p. 42 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 42
 
@@ -764,7 +728,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 42
 
 <!-- p. 43 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \135. Les vérifications réalisées en 2018 dans les cinq ministères suivants font ainsi apparaître une situation d’ensemble dans laquelle l’efficacité du contrôle interne du processus de rémunération reste inégale d’un ministère à l’autre et n’atteint pas toujours un degré de maturité propre à garantir la fiabilité des actes de gestion auxquels il s’applique. Dans trois d’entre eux, des progrès significatifs ont été réalisés :
 
@@ -788,7 +751,6 @@ Dans les deux autres ministères audités, la situation n’a pas sensiblement �
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \138. L'administration met en œuvre un ensemble de mesures pour assurer la fiabilité du recensement des dispositifs et l'évaluation des engagements associés. Sur le fondement de la loi de finances, elle établit une fiche pour tout dispositif qui dépasse 10 M€ de droits, dans laquelle est formalisée son analyse de la nature et du degré d'engagement qui en résulte pour l'État à la clôture de l'exercice et, le cas échéant, de la manière dont cet engagement doit être retranscrit dans les comptes (dette non financière, provision, engagement hors bilan).
 
@@ -802,7 +764,6 @@ Dans les deux autres ministères audités, la situation n’a pas sensiblement �
 
 <!-- p. 45 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 45 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les subventions versées en 2018 par l’État à SNCF Réseau (2,6 Md€6)
 
@@ -824,7 +785,6 @@ et SNCF Mobilités (0,3 Md€7) ont été comptabilisées en charges de fonction
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les insuffisances affectant de manière persistante les traitements informatiques et le contrôle interne des mesures d’exonération de cotisations sociales compensées par l’État, à hauteur de 5,7 Md€ en 2018, qui conduisent la Cour à maintenir un constat d’audit sur les comptes de l’Agence centrale des organismes de sécurité sociale (ACOSS) et sur ceux de l’activité de recouvrement de l’exercice 20189, induisent aussi une incertitude sur les comptes de l’État.
 
@@ -842,7 +802,6 @@ et SNCF Mobilités (0,3 Md€7) ont été comptabilisées en charges de fonction
 
 <!-- p. 47 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 47 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Alpage, qui enregistre le montant du redressement et des pénalités encourues à la suite d’un contrôle fiscal, n’est pas interfacée avec Médoc, dans laquelle ces mêmes informations sont ressaisies.
 
@@ -860,7 +819,6 @@ Alpage, qui enregistre le montant du redressement et des pénalités encourues �
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \155. La Cour relève une incertitude significative sur l’évaluation des créances fiscales à la clôture de l’exercice.
 
@@ -879,7 +837,6 @@ Alpage, qui enregistre le montant du redressement et des pénalités encourues �
 [^10]: 10 Décision no 89-268 DC du 29 décembre 1989.
 
 <!-- p. 49 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # III - Le compte-rendu des vérifications
 
@@ -901,7 +858,6 @@ Alpage, qui enregistre le montant du redressement et des pénalités encourues �
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ;
 
@@ -920,7 +876,6 @@ Alpage, qui enregistre le montant du redressement et des pénalités encourues �
 \169. Les vérifications ont ainsi porté sur la démarche de maîtrise des risques des ministères, notamment les leviers de pilotage du contrôle interne et les moyens mis en œuvre pour en évaluer l’efficacité, parmi lesquels en particulier la fonction d’audit interne.
 
 <!-- p. 51 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -960,7 +915,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les fonds sans personnalité juridique ;
 
@@ -993,7 +947,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 - au directeur général des finances publiques, à la directrice du budget, à la directrice générale du Trésor et à la directrice de l’Agence pour l’informatique financière de l’État, une synthèse des vérifications intermédiaires à laquelle étaient annexés dix rapports comportant cent dix-neuf recommandations. L’administration a mis en œuvre
 
 <!-- p. 53 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -1001,10 +954,8 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 37 d’entre elles, et leur prise en compte a conduit in fine aux ajustements suivants dans les comptes :
 
-##### Tableau n° 1 : incidence des recommandations de mission intermédiaire
-
 <!-- tableau id=p053-t242 pages=53 -->
-Tableau n° 1 : incidence des recommandations de mission intermédiaire
+- **Titre** : Tableau n° 1 : incidence des recommandations de mission intermédiaire
 
 | En Md€ | Ajustement à la hausse | Ajustement à la baisse | Net |
 | --- | --- | --- | --- |
@@ -1013,9 +964,9 @@ Tableau n° 1 : incidence des recommandations de mission intermédiaire
 | Engagements hors bilan | 91,7 | -21,9 | 69,8 |
 | Reclassements au bilan | N/A | N/A | 0,3 |
 | Décompensation de charges et de produits | N/A | N/A | 2,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 - aux secrétaires généraux, aux responsables des missions ministérielles d’audit interne et aux contrôleurs budgétaires et comptables des ministères concernés, cinq notes complètes d’évaluation du contrôle interne ministériel (NEC), qui contenaient trente-huit recommandations, et cinq notes de suivi ;
 
@@ -1027,7 +978,6 @@ Source : Cour des comptes
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \177. Les vérifications réalisées ont été définies par référence aux critères d’audit relatifs aux flux d'opérations, aux soldes des comptes en fin de période ainsi qu'à leur présentation et aux informations fournies dans les états financiers. Elles ont notamment consisté en des tests portant sur le détail des opérations et des soldes, et des revues analytiques visant à comparer les données d’un exercice à l’autre. Elles ont aussi eu pour objet de vérifier la correcte réconciliation des enregistrements en comptabilité avec les données de certaines applications amont, notamment celles relatives à la paie et à la gestion fiscale.
 
@@ -1046,7 +996,6 @@ Source : Cour des comptes
 \181. En complément des vérifications réalisées au cours de la mission intermédiaire, dont les résultats ont par ailleurs été actualisés compte tenu des éléments probants supplémentaires obtenus jusqu’à l’arrêté des comptes de l’État, une enquête portant sur un échantillon de
 
 <!-- p. 55 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -1060,10 +1009,8 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 \184. L’incidence des six observations qui ont conduit à une modification satisfaisante des comptes est la suivante :
 
-##### Tableau n° 2 : incidence des corrections comptabilisées
-
 <!-- tableau id=p055-t454 pages=55 -->
-Tableau n° 2 : incidence des corrections comptabilisées
+- **Titre** : Tableau n° 2 : incidence des corrections comptabilisées
 
 | En Md€ | Ajustement à la hausse | Ajustement à la baisse | Net |
 | --- | --- | --- | --- |
@@ -1071,9 +1018,9 @@ Tableau n° 2 : incidence des corrections comptabilisées
 | Situation nette (hors SOE) | 0,4 | 0,0 | 0,4 |
 | Engagements hors bilan | 4,6 | -0,1 | 4,5 |
 | Décompensation de charges et de produits | N/A | N/A | 1,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 \185. Les anomalies détectées dans les comptes dont l’enjeu individuel ne dépassait pas 100 M€ et qui n’avaient pas d’incidence significative de manière cumulée n’ont pas fait l’objet d’observations d’audit, mais ont néanmoins été signalées à la DGFiP.
 
@@ -1081,7 +1028,6 @@ Source : Cour des comptes.
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \187. La Cour a examiné les règles d’élaboration du bilan, du tableau des charges nettes, du tableau des produits régaliens nets, du tableau de détermination du solde des opérations de l’exercice, afin de s’assurer de leur pertinence et du respect du principe de permanence de la présentation des états financiers. Elle a appliqué ces règles aux données comptables qu’elle a auditées afin de s’assurer de la réalité et de l’exhaustivité des états financiers présentés au titre de l’exercice 2018.
 
@@ -1096,16 +1042,13 @@ Source : Cour des comptes.
 \192. Enfin, la Cour a examiné les événements significatifs intervenus entre le 31 décembre 2018 et le 9 mai 2019, date d’approbation de l’acte de certification par la chambre du conseil, afin de vérifier que, le cas échéant, leurs incidences ont été correctement traitées dans les comptes de l’État de l’exercice 2018.
 
 <!-- p. 57 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
 ## A - Les comptes de l’exercice 2018 (hors notes annexes)
 
-#### Le bilan au 31 décembre 2018 (en M€)
-
 <!-- tableau id=p057-t362 pages=57 -->
-Le bilan au 31 décembre 2018 (en M€)
+- **Titre** : Le bilan au 31 décembre 2018 (en M€)
 
 |  | Note | 31/12/2018 › Brut | 31/12/2018 › Amortissements Dépréciations | 31/12/2018 › Net | 31/12/2017 Retraité Net | Variation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1160,12 +1103,9 @@ Le bilan au 31 décembre 2018 (en M€)
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-#### Le compte de résultat de 2018 (en M€)
 
 <!-- tableau id=p058-t194 pages=58 -->
-Le compte de résultat de 2018 (en M€)
+- **Titre** : Le compte de résultat de 2018 (en M€)
 
 | Charges de personnel 18 Achats, variations de stocks et prestations externes 19 NETTES Dotations aux amortissements, aux provisions et aux dépréciations 22 Autres charges de fonctionnement 19 FONCTIONNEMENT Total des charges de fonctionnement direct (I) Subventions pour charges de service public 20 Autres charges de fonctionnement indirect 20 Total des charges de fonctionnement indirect (II) Total des charges de fonctionnement (III = I + II) DE Ventes de produits et prestations de service 21 CHARGES Production stockée et immobilisée Reprises sur provisions et sur dépréciations 22 Autres produits de fonctionnement 21 Total des produits de fonctionnement (IV) | Note › Charges de personnel 18 Achats, variations de stocks et prestations externes 19 NETTES Dotations aux amortissements, aux provisions et aux dépréciations 22 Autres charges de fonctionnement 19 FONCTIONNEMENT Total des charges de fonctionnement direct (I) Subventions pour charges de service public 20 Autres charges de fonctionnement indirect 20 Total des charges de fonctionnement indirect (II) Total des charges de fonctionnement (III = I + II) DE Ventes de produits et prestations de service 21 CHARGES Production stockée et immobilisée Reprises sur provisions et sur dépréciations 22 Autres produits de fonctionnement 21 Total des produits de fonctionnement (IV) | 2018 › 145 914 23 044 55 483 7 833 232 275 30 648 3 037 33 685 | 2017 retraité › 143 220 2 694 22 684 361 61 354 -5 871 9 070 -1 237 236 328 -4 053 29 257 1 391 3 169 -132 32 426 1 258 | Variation › 143 220 2 694 22 684 361 61 354 -5 871 9 070 -1 237 236 328 -4 053 29 257 1 391 3 169 -132 32 426 1 258 |
 | --- | --- | --- | --- | --- |
@@ -1187,12 +1127,11 @@ Le compte de résultat de 2018 (en M€)
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p059-t176 pages=59 -->
-59
+- **Titre** : 59
 
 |  | Note | 2018 | 2017 retraité | Variation |
 | --- | --- | --- | --- | --- |
@@ -1227,12 +1166,9 @@ ANNEXES
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-#### Les engagements hors bilan au 31 décembre 2018 (en M€)
 
 <!-- tableau id=p060-t194 pages=60 -->
-Les engagements hors bilan au 31 décembre 2018 (en M€)
+- **Titre** : Les engagements hors bilan au 31 décembre 2018 (en M€)
 
 | Engagements donnés Note |  | 31/12/2018 | 31/12/2017 Variation retraité | 31/12/2017 Variation retraité |
 | --- | --- | --- | --- | --- |
@@ -1303,7 +1239,6 @@ Les engagements hors bilan au 31 décembre 2018 (en M€)
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1313,7 +1248,6 @@ ANNEXES
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p062-t230 pages=62 -->
 | n° | Réserves sur les comptes de 2006 | Réserves sur les comptes de 2007 | Réserves sur les comptes de 2008 | Réserves sur les comptes de 2009 | Catégorie |
@@ -1334,7 +1268,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2018 – mai 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1428,7 +1361,7 @@ Les participations et les autres
 immobilisations financières Le patrimoine immobilier
 
 <!-- tableau id=p063-t424 pages=63 -->
-d'intervention
+- **Titre** : d'intervention
 
 |  |
 | --- |
@@ -1440,7 +1373,7 @@ d'intervention
 l'État Le patrimoine immobilier
 
 <!-- tableau id=p063-t481 pages=63 -->
-8
+- **Titre** : 8
 
 |  |
 | --- |

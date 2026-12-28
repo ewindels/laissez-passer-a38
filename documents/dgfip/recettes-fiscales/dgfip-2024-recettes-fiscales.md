@@ -148,17 +148,15 @@ Les recettes des impôts sur le capital gérés par la DGFiP sont des impôts su
 
 Les recettes fiscales collectées par la DGFiP sont réparties entre plusieurs administrations publiques : l’État, les collectivités locales et les administrations de sécurité sociale. A champ constant, l’État conserve 307 Md€, soit 55 %, des recettes collectées par la DGFiP en 2024, contre 56 % en 2023 [tableau 2].
 
-## Tableau 2. Répartition par administrations publiques des r ecettes fiscales collectées par la DGFiP (en Md€)
-
 <!-- tableau id=p003-t666 pages=3 -->
-Tableau 2. Répartition par administrations publiques des r ecettes fiscales collectées par la DGFiP (en Md€)
+- **Titre** : Tableau 2. Répartition par administrations publiques des r ecettes fiscales collectées par la DGFiP (en Md€)
 
 |  |  |  |
 | --- | --- | --- |
 | 2022 Total 544,4 | 2023 542,8 | 2024 553,2 |
 | › État 306,7 Administrations publiques locales 144,3 Administrations de sécurité sociale 93,4 | 302,9 144,8 95,1 | 306,7 148,3 98,2 |
 
-Source : DGFiP, comptabilité budgétaire
+- **Source** : DGFiP, comptabilité budgétaire
 <!-- /tableau -->
 
 Les administrations publiques locales, composées de toutes les collectivités territoriales (régions, départements, communes, établissements publics de coopération intercommunale) perçoivent 148 Md€, soit 27 rapport à 2023. Les administrations de sécurité sociale—qui regroupent les hôpitaux publics, les caisses de sécurité sociale (régimes de base et régimes spéciaux) ainsi que les régimes de retraite complémentaire (Agirc, Arrco), l’assurance chômage et divers autres organismes sociaux—perçoivent 98 Md€, soit 18 % des recettes, en hausse de 1 point par rapport à 2023. En prenant en compte les accises sur les tabacs et les alcools collectées par la DGFiP depuis le deuxième trimestre 2024, les recettes allouées aux administrations de sécurité sociale s’élèvent à 113 Md€ et représentent 22% des recettes fiscales nettes
@@ -179,10 +177,8 @@ Certaines recettes fiscales affectées à l’État ont eu un rendement moins im
 
 Cette publication présente les recettes provenant des impôts et taxes encaissés par la DGFiP, qui est la principale administration collectrice de l’Etat et des collectivités locales. Une part minime des recettes n’y est pas retracée, notamment celles affectées à des organismes divers d'administration centrale. Parmi les autres principaux collecteurs de prélèvements obligatoires, l’Urssaf collecte la majeure partie des cotisations sociales et de la contribution sociale généralisée (CSG) pour le compte des organismes de sécurité sociale. Lorsque ces recettes fiscales sont nettes, cela signifie que les montants de remboursements et dégrèvements en ont été retranchés. Ces montants correspondent aux dépenses de l’État liées à des restitutions d’impôts aux contribuables ou aux situations où l'Etat ne recouvre pas certaines créances sur les contribuables, comme les contentieux.). Les recettes fiscales budgétaires correspondent aux montants encaissés par la DGFiP au cours de l’année civile N, et qui peuvent correspondre au recouvrement de créances au titre d’autres années. Elles diffèrent donc des montants dû au titre de l’année civile N [tableau 3], générés par la situation des ménages ou des entreprises au cours de cette même année, concept présenté habituellement dans les autres publications de la collection DGFiP Statistiques. Les montants budgétaires de l’année N sont disponibles au début de l’année N+1 alors que les montants dus au titre de l’année N sont généralement disponibles au cours de l’année N+1, voire N+2 (par exemple dans le cas de l’IR ou de l’IS), en fonction des échéances déclaratives. Les recettes budgétaires diffèrent également des recettes des comptes nationaux, qui suivent quant à elles le système européen des comptes. Ainsi, s’agissant des recettes de la TVArecouvrées par la DGFiP en 2023, elles s'élèvaient à 208 Md€, alors que le montant de TVA dû au titre de cette année est de 202 Md€. Car la TVA budgétaire inclut les recettes du contrôle fiscal pour cette imposition, la TVA "mini one stop shop" (guichet unique européen). Il faut également ajouter comme source d’écart le décalage des paiements entre décembre et janvier, et les sommes dues mais non-recouvrées. Concernant l’impôt sur le revenu, les recettes budgétaires ne comprennent pas les recettes du contrôle fiscal, absentes des avis d’IR. L’écart restant provient de la différence entre le solde de 2022 payé en 2023 et le montant déclaré au titre de 2023 qui n’a pas été prélevé à la source.
 
-## Tableau 3. Comparaison des montants dus et budgétaires des recettes en 2023
-
 <!-- tableau id=p004-t417 pages=4 -->
-Tableau 3. Comparaison des montants dus et budgétaires des recettes en 2023
+- **Titre** : Tableau 3. Comparaison des montants dus et budgétaires des recettes en 2023
 
 |  | Montant dû | Montant budgétaire |
 | --- | --- | --- |
@@ -194,9 +190,9 @@ Tableau 3. Comparaison des montants dus et budgétaires des recettes en 2023
 | Cotisation foncière des entreprises / IFER | 11,0 | 11,3 |
 | Taxe d'habitation | 3,5 | 3,7 |
 | Impôt sur la fortune immobilière | 1,9 | 2,4 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 Rédacteurs : Olivier Arnal, Loris Magnet et Miriam Laouane
 

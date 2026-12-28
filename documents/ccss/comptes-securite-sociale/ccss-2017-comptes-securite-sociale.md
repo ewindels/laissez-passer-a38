@@ -117,7 +117,6 @@ Organisation : Francette BEAUNOIR, Monique HAENEL et Françoise HALBUTIER.
 Le rapport n’est rendu possible que par la qualité de la collaboration apportée par l’ensemble des régimes de Sécurité sociale et des fonds dont les comptes sont présentés. Il a bénéficié d’importants échanges avec les directions du ministère des solidarités et de la santé et du ministère de l’action et des comptes publics ainsi qu’avec les services et les agents comptables des caisses nationales de sécurité sociale et du FSV.
 
 <!-- p. 5 -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 5 -->
 
 ### Table des matières
 
@@ -168,7 +167,6 @@ Le rapport n’est rendu possible que par la qualité de la collaboration apport
 
 <!-- p. 6 -->
 <!-- entete-page: Table des matières -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 6 -->
 
 <!-- sommaire -->
 - 6. LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL — p. 183
@@ -221,7 +219,7 @@ Le tableau ci-après présente les soldes annexés au projet de loi de financeme
 ###### Soldes par branches du régime général, des régimes de base et du FSV
 
 <!-- tableau id=p007-t462 pages=7 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | 2016 | 2017(p) › CCSS | 2017(p) › PLFSS | 2017(p) › Mesures | 2018(p) › CCSS | 2018(p) › PLFSS | 2018(p) › Mesures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -233,9 +231,9 @@ en milliards d’euros
 | FSV | -3,6 | -3,6 | -3,6 | 0,0 | -2,8 | -3,4 | -0,7 |
 | Régimes de base Régimes de base et FSV | -3,4 -7,0 | -0,5 | -1,3 | -0,8 | -5,8 -8,6 | 1,2 -2,2 | 7,0 6,4 |
 |  |  | -4,2 | -4,9 | -0,8 |  |  |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 La dégradation de 0,8 Md€ de la prévision de solde pour 2017 découle notamment de la non compensation par l’Etat du crédit d’impôt sur la taxe sur les salaires et de la suppression dès 2017 de la contribution supplémentaire à la contribution sociale de solidarité sur les sociétés.
 
@@ -275,7 +273,6 @@ Les Comptes de la Sécurité Sociale - septembre 2017 • 8
 ## SYNTHESE
 
 <!-- p. 10 -->
-<!-- pied-page: 10 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### Synthèse
 
@@ -295,10 +292,8 @@ Cette révision à la hausse de la prévision de croissance de la masse salarial
 
 La révision à la hausse de la croissance de la masse salariale majore de plus d’un milliard d’euros les prévisions de recettes des organismes de sécurité sociale assises sur les salaires (cotisations sociales et CSG) par rapport à leur estimation lors de la CCSS de juillet et conduit à une réduction significative du déficit prévu alors pour 2017.
 
-###### Tableau 1 ● Principales hypothèses macro-économiques du PLFSS
-
 <!-- tableau id=p010-t525 pages=10 -->
-Tableau 1 ● Principales hypothèses macro-économiques du PLFSS
+- **Titre** : Tableau 1 ● Principales hypothèses macro-économiques du PLFSS
 
 |  | 2014 | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -326,7 +321,6 @@ Sur 2018, la croissance du PIB serait également de 1,7%. La masse salariale ser
 
 <!-- p. 11 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 11 -->
 
 PLFSS pour 2017. Elle résulterait d’une progression plus modérée de l’emploi (1,0%) et d’une croissance plus forte des salaires dans le secteur privé (+2,1%).
 
@@ -335,16 +329,16 @@ Le Haut Conseil des finances publiques a rendu son avis sur les prévisions macr
 ###### Tableau 2 ● Sensibilité des résultats aux hypothèses de prévision
 
 <!-- tableau id=p011-t199 pages=11 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | CNAM maladie | CNAM AT-MP | CNAV | CNAF | Régime général |
 | --- | --- | --- | --- | --- | --- |
 | Masse salariale du secteur privé : impact d’une hausse de 1 % du taux de croissance | 1 160 | 130 | 710 | 290 | 2 290 |
 | Dépenses maladie : impact d’une hausse de 1 % dans le champ de l’ONDAM | 1 870 | 80 |  |  | 1 950 |
 | Inflation : impact (en année pleine) d’une hausse de 1 point du taux d'inflation sur la revalorisation des prestations retraite et famille |  |  | 1 210 | 280 | 1 490 |
-<!-- /tableau -->
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
+<!-- /tableau -->
 
 ##### Le déficit de la sécurité sociale se réduirait de 2,9 Md€ en 2017
 
@@ -353,7 +347,7 @@ Le compte tendanciel 2017 est établi sur la base des hypothèses macro-économi
 ###### Tableau 3 ● Solde des régimes de base et du FSV de 2014 à 2018
 
 <!-- tableau id=p011-t444 pages=11 -->
-en milliards d'euros
+- **Titre** : en milliards d'euros
 
 |  | 2014 | 2015 | 2016 | 2017 (p) | 2018 (t) |
 | --- | --- | --- | --- | --- | --- |
@@ -372,12 +366,11 @@ En 2017, le déficit du régime général s’élèverait à 0,8 Md€, en recul
 
 <!-- p. 12 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 12 -->
 
 ###### Tableau 4 ● Solde du régime général et du FSV de 2012 à 2018
 
 <!-- tableau id=p012-t082 pages=12 -->
-en milliards d'euros
+- **Titre** : en milliards d'euros
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (p) | 2018 (t) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -404,7 +397,7 @@ Par rapport à la prévision de la CCSS de juillet dernier, l’amélioration du
 5 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 (p)
 
 <!-- tableau id=p012-t530 pages=12 -->
-2018 (t)
+- **Titre** : 2018 (t)
 
 |  |
 | --- |
@@ -430,7 +423,6 @@ Par rapport à la prévision de la CCSS de juillet dernier, l’amélioration du
 
 <!-- p. 13 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 13 -->
 
 ###### Le déficit du FSV se stabiliserait par rapport à 2016
 
@@ -448,10 +440,8 @@ Le déficit du régime des exploitants agricoles continuerait de se réduire, ma
 
 ###### Tableau 5 ● Principaux régimes de base autres que le régime général 2014-2018
 
-###### en milliards d'euros
-
 <!-- tableau id=p013-t508 pages=13 -->
-en milliards d'euros
+- **Titre** : en milliards d'euros
 
 |  | 2014 | 2015 | 2016 | 2017 (p) | 2018 (t) |
 | --- | --- | --- | --- | --- | --- |
@@ -475,7 +465,6 @@ Compte tenu de la stabilité des prévisions de croissance et d’une croissance
 
 <!-- p. 14 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 14 -->
 
 ###### Avant mesures nouvelles, le déficit du régime général s’accroîtrait de 5 Md€
 
@@ -519,7 +508,6 @@ Les lois de financement de la sécurité sociale modifient fréquemment l’affe
 
 <!-- p. 15 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 15 -->
 
 Ces changements d’affectations peuvent répondre à des objectifs politiques précis. Ainsi, la prise en charge par la branche famille des avantages familiaux de retraite (environ 4 Md€) marque le souci de concentrer au sein d’une seule branche la charge de la politique familiale. De même, le transfert à la branche famille du surcroît de recettes fiscales résultant de l’abaissement du quotient familial répondait au souci d’apporter des ressources nouvelles à la branche famille, tout en concentrant la politique familiale sur les familles modestes. Enfin le transfert de 1 Md€ entre la branche AT-MP et la branche maladie constitue une mesure de compensation de la sous-déclaration des accidents du travail et des maladies professionnelles (voir fiche éclairage 3.7).
 
@@ -545,7 +533,6 @@ Les recettes du régime général et du FSV devraient s’élever à 377 Md€ e
 
 <!-- p. 16 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 16 -->
 
 <!-- tableau id=p016-t054 pages=16 -->
 | Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) |
@@ -577,12 +564,9 @@ En 2018, avant prise en compte des mesures nouvelles prévues au PLFSS pour 2018
 
 <!-- p. 17 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 17 -->
-
-###### Tableau 8 ● Évolution des prestations nettes du régime général par branche (2014-2018)
 
 <!-- tableau id=p017-t070 pages=17 -->
-Tableau 8 ● Évolution des prestations nettes du régime général par branche (2014-2018)
+- **Titre** : Tableau 8 ● Évolution des prestations nettes du régime général par branche (2014-2018)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -615,7 +599,6 @@ Si la montée en charge du plan de lutte contre la pauvreté contribue à la pro
 
 <!-- p. 18 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 18 -->
 
 de 20% en 2017 en raison de la baisse du nombre de ménages allocataires ; enfin, l’évolution plus rapide des revenus des allocataires par rapport à l’inflation accroît l’effet « plafond » en réduisant le nombre de bénéficiaires d’allocations sous conditions de ressources ou en réduisant les montants perçus pour les allocations modulées en fonction des revenus. Au total, l’effet volume pèserait pour 0,5 point sur l’évolution des dépenses en 2017 et 2018, après 0,2 point en 2016.
 
@@ -645,7 +628,6 @@ Les dépenses de soins de ville devraient s’établir cette année à 86,8 Md�
 
 <!-- p. 19 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 19 -->
 
 Les dernières données disponibles sur les établissements de santé en 2017 indiquent que, avant prise en compte des mises en réserve, les dépenses des établissements publics et privés se situeraient environ 80 M€ en-dessous de l’objectif du fait principalement d’une moindre dynamique des dépenses aux titre des médicaments et dispositifs médicaux de la liste en sus.
 
@@ -698,7 +680,6 @@ En 2016, le déficit de la CNAM s’est réduit de 1 Md€ pour s’établir à 
 
 <!-- p. 20 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 20 -->
 
 ###### Graphique 3 ● Évolution du solde de la branche maladie du régime général (2004-2018)
 
@@ -731,7 +712,7 @@ Les produits progresseraient de 4,0%, soit à un rythme significativement plus f
 ###### Tableau 9 ● Charges et produits de la branche maladie du régime général (2015-2018)
 
 <!-- tableau id=p020-t537 pages=20 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -742,14 +723,13 @@ en millions d’euros
 | Cotisations, impôts et taxes nets Cotisations sociales brutes Cotisations prises en charge par l'Etat CSG brute Impôts, taxes et autres contributions sociales bruts Charges nettes liées au non recouvrement Transferts nets Transferts des régimes de base Autres transferts Autres produits nets | 160 527 3,4% 77 567 2,0% 1 157 22% 57 051 2,9% 26 024 7,4% -1 271 ++ 3 704 8,6% 2 321 8% 1 383 10,0% 3 215 3% | 164 930 2,7% 79 423 2,4% 1 293 12% 60 534 6,1% 24 202 -7,0% -522 ++ 3 941 6,4% 2 580 11% 1 361 -1,6% 3 580 11% | 187 890 87 273 1 577 70 229 29 635 -823 2 835 1 231 1 604 3 860 | 195 633 4,1% 89 806 2,9% 3 057 ++ 70 897 1,0% 32 715 10,4% -841 2,2% 2 967 4,6% 1 231 0,0% 1 736 8,2% 3 735 -3,2% |  | 199 807 2,1% 92 979 3,5% 3 091 1% 72 769 2,6% 31 947 -2,3% -979 16,4% 2 768 -6,7% 1 234 0% 1 534 -11,6% 3 528 -6% |  |
 | Résultat net | -5 755 | -4 782 | -4 782 | -3 635 |  | -7 876 |  |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### Synthèse
 
 <!-- p. 21 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 21 -->
 
 En 2018, avant toutes mesures nouvelles en dépenses et en recettes, le déficit se creuserait de 4,3 Md€ pour s’établir à 7,9 Md€. Cette trajectoire n’inclut en effet aucune économie sur les dépenses dans le champ de l’ONDAM qui sont ici supposées suivre leur rythme tendanciel de croissance, estimé à +4,5%. En l’absence du produit exceptionnel de 0,9 Md€, en provenance des réserves de la section III du FSV, et de la recette de C4S, transférée par la LFSS pour 2017 à la CNAV en 2018, la croissance des recettes serait limitée (+1,9%) malgré une bonne tenue de la masse salariale (+3,1%).
 
@@ -793,12 +773,11 @@ En 2018, avant prise en compte des mesures nouvelles, le solde de la CNAM-AT s�
 
 <!-- p. 22 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 22 -->
 
 ###### Tableau 10 ● Évolution des charges et des produits nets de la CNAM-AT (2015-2018)
 
 <!-- tableau id=p022-t086 pages=22 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -809,7 +788,7 @@ en millions d’euros
 | › Cotisations, impôts, et produits affectés nets Cotisations sociales brutes (yc PEC Etat) Contributions, impôts et taxes bruts Charges liées au non-recouvrement Autres produits nets | 12 300 2,0 12 347 2,3 37 ---84 --307 7,9 | 12 157 -1,2 12 424 0,6 35 -4,9 -302 ++ 405 31,9 | 12 425 2,2 12 586 1,3 0 ---161 --379 -6,5 | 12 939 4,1 13 080 3,9 0 ---141 --377 -0,5 |
 | › Résultat net | 750 | 762 | 847 | 1 000 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### La branche retraite temporairement en excédent
@@ -826,7 +805,6 @@ Les produits ralentiraient également mais dans une moindre mesure (+2,2% après
 
 <!-- p. 23 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 23 -->
 
 ###### Graphique 5 ● Évolution du solde de la branche retraite du régime général (2004-2018)
 
@@ -857,7 +835,7 @@ En 2018, la situation financière de la CNAV se dégraderait de 1,6 Md€. Elle 
 ###### Tableau 11 ● charges et produits de la branche retraite du régime général (2015-2018)
 
 <!-- tableau id=p023-t522 pages=23 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -889,7 +867,6 @@ en millions d’euros
 
 <!-- p. 24 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 24 -->
 
 ###### La branche famille, un retour aux excédents
 
@@ -911,7 +888,6 @@ Parallèlement, la CSG progresserait de 2,3%, tirée principalement par la CSG a
 
 <!-- p. 25 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 25 -->
 
 ###### Graphique 6 ● Évolution du solde de la branche famille du régime général (2004-2018)
 
@@ -936,7 +912,7 @@ En 2018, hors mesures nouvelles, le solde tendanciel de la CNAF serait excédent
 ###### Tableau 12 ● charges et produits de la branche famille du régime général (2015-2018)
 
 <!-- tableau id=p025-t383 pages=25 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -947,10 +923,9 @@ en millions d’euros
 | › Cotisations, contributions, impôts et taxes Cotisations sociales brutes Cotisations prises en charge par l'Etat CSG brute Impôts, taxes et autres contributions sociales Charges liées au non-recouvrement Transferts reçus nets Autres produits nets | 51 827 -6,4% 32 834 -7,2% 471 -8,4% 11 080 2,3% 7 841 -14,9% -399 --335 1,7% 611 0,1% | 47 476 -8,4% 30 176 -8,1% 498 5,8% 9 908 -10,6% 6 890 -12,1% 3 --357 6,5% 758 24,2% | 49 013 3,2% 30 390 0,7% 798 ++ 10 137 2,3% 7 874 14,3% -186 --359 0,5% 766 1,0% | 50 214 2,4% 31 361 3,2% 815 2,2% 10 406 2,7% 7 967 1,2% -336 ++ 363 1,0% 732 -4,4% |
 | › RESULTAT NET | -1 528 | -997 | 489 | 1 134 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+- **Note** : la forte hausse des prestations extralégales et des autres charges nettes en 2014 est, entre autres, imputable à l’intégration de la branche famille de la MSA, qui conduit à inscrire dans les comptes de la CNAF des charges et des produits auparavant retranscrits dans les comptes de la branche famille de la MSA. Cette opération est théoriquement neutre sur le solde de la CNAF.
 <!-- /tableau -->
-
-Note : la forte hausse des prestations extralégales et des autres charges nettes en 2014 est, entre autres, imputable à l’intégration de la branche famille de la MSA, qui conduit à inscrire dans les comptes de la CNAF des charges et des produits auparavant retranscrits dans les comptes de la branche famille de la MSA. Cette opération est théoriquement neutre sur le solde de la CNAF.
 
 ###### Le FSV, un déficit persistant
 
@@ -962,7 +937,6 @@ Les produits ont légèrement progressé en 2016 (+0,4%). La mise en œuvre du p
 
 <!-- p. 26 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 26 -->
 
 En 2017, les charges reculeraient de 3,2%. La diminution des charges s’expliquerait exclusivement par la poursuite de la baisse (-1,1 Md€ en 2017) de la contribution du fonds au financement du minimum contributif, décidée en LFSS pour 2017 jusqu’à sa disparition complète en 2020. Néanmoins, cette économie est en partie contrebalancée par la hausse des prises en charge de cotisations au titre du chômage et de la maladie (+0,3 Md€).
 
@@ -993,7 +967,7 @@ En 2018, avant mesures nouvelles, les dépenses du fonds continueraient de baiss
 ###### Tableau 13 ● charges et produits nets du FSV (2015-2018)
 
 <!-- tableau id=p026-t518 pages=26 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1022,7 +996,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 27 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 27 -->
 
 ##### La dette sociale globale poursuit son recul en 2017
 
@@ -1080,7 +1053,6 @@ En application de la LFSS 2016, la CADES a repris pour 23,6 Md€ de dettes de l
 
 <!-- p. 28 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 28 -->
 
 Au total, le montant des dettes reprises par la CADES à la fin de l’année 2016 s’élevait à 260,5 Md€.
 
@@ -1092,14 +1064,11 @@ Au total, fin 2017, la dette sociale globale atteindrait 143,9M€ contre 153,1 
 
 <!-- p. 29 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 29 -->
 
 ###### ANNEXES
 
-###### Tableau 14 ● Charges nettes, produits nets et soldes de l’ensemble des branches du régime général et du FSV, par branche (2014-2018)
-
 <!-- tableau id=p029-t100 pages=29 -->
-Tableau 14 ● Charges nettes, produits nets et soldes de l’ensemble des branches du régime général et du FSV, par branche (2014-2018)
+- **Titre** : Tableau 14 ● Charges nettes, produits nets et soldes de l’ensemble des branches du régime général et du FSV, par branche (2014-2018)
 
 |  | 2014 | 2015 | 2016 certifié | 2016 | 2017 (p) | 2018 (t) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1144,12 +1113,9 @@ Tableau 14 ● Charges nettes, produits nets et soldes de l’ensemble des branc
 
 <!-- p. 30 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 30 -->
-
-###### Tableau 15 ● Charges nettes, produits nets et soldes de l’ensemble des régimes de base, par branche (2013-2017)
 
 <!-- tableau id=p030-t084 pages=30 -->
-Tableau 15 ● Charges nettes, produits nets et soldes de l’ensemble des régimes de base, par branche (2013-2017)
+- **Titre** : Tableau 15 ● Charges nettes, produits nets et soldes de l’ensemble des régimes de base, par branche (2013-2017)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 (p) | 2018 (t) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1202,7 +1168,6 @@ Tableau 15 ● Charges nettes, produits nets et soldes de l’ensemble des régi
 ## 1. LES RECETTES
 
 <!-- p. 32 -->
-<!-- pied-page: 32 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 1.1 Vue d’ensemble des recettes
 
@@ -1230,12 +1195,11 @@ La CSG sur revenus d’activité progresserait de 1,5% en 2017, soit un rythme i
 
 <!-- p. 33 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 33 -->
 
 ###### Tableau 1 ● Ressources nettes des régimes de base de sécurité sociale et du FSV, par catégorie de recettes
 
 <!-- tableau id=p033-t091 pages=33 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1303,14 +1267,14 @@ Cotisations sur revenus d'activité (part patronale)
 ###### Tableau 2 ● Cotisations nettes des régimes de base, par assiette de revenus
 
 <!-- tableau id=p033-t543 pages=33 -->
-montants en millions d’euros
+- **Titre** : montants en millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 2015 % | 2016 | % | 2017 (p) % | 2018 (p) | % |
 | › Cotisations sur revenus d'activité Cotisations sociales salariés Cotisations patronales Cotisations salariales Cotisations sociales non-salariés Cotisations sur revenus de remplacement Autres cotisations sociales Majorations et pénalités Consolidation des cotisations * Total brut Charges liées au non recouvrement Total net | 256 093 0,8 238 990 1,1 186 968 0,4 52 023 3,7 17 102 -4,0 834 3,9 1 964 32,6 666 -5,1 -2 047 3,6 257 509 0,9 -2 111 -17,0 255 398 1,1 | 257 732 0,6 241 598 1,1 187 727 0,4 53 871 3,6 16 134 -5,7 853 2,4 2 237 13,9 837 25,6 -2 054 0,3 259 605 0,8 -1 455 -31,1 258 150 1,1 |  | 265 439 3,0 249 333 3,2 198 810 5,9 50 523 -6,2 16 106 -0,2 945 10,7 1 622 -27,5 856 2,3 -2 058 0,2 266 804 2,8 -1 275 -12,4 265 530 2,9 | 273 280 3,0 256 779 3,0 204 818 3,0 51 960 2,8 16 502 2,5 957 1,3 1 654 2,0 877 2,4 -2 063 0,2 274 706 3,0 -1 848 45,0 272 857 2,8 |  |
 
-* Les cotisations prises en charge dans le cadre de la PAJE et des préretraites des travailleurs de l’amiante sont consolidées dans ce tableau
+- **Note** : * Les cotisations prises en charge dans le cadre de la PAJE et des préretraites des travailleurs de l’amiante sont consolidées dans ce tableau
 <!-- /tableau -->
 
 ##### 1.1 • Vue d’ensemble des recettes
@@ -1319,7 +1283,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 34 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 34 -->
 
 ###### En 2016, 13 Md€ de contributions sociales et 51 Md€ d’impôts et taxes ont été affectés aux régimes de base et au FSV
 
@@ -1349,12 +1312,11 @@ En 2017, ces autres produits évolueraient à un rythme plus tendanciel (+1,4%).
 
 <!-- p. 35 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 35 -->
 
 ###### Tableau 3 ● CSG nette par assiette de revenus (ensemble des attributaires*)
 
 <!-- tableau id=p035-t077 pages=35 -->
-montants en millions d’euros, évolutions en %
+- **Titre** : montants en millions d’euros, évolutions en %
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1365,17 +1327,15 @@ montants en millions d’euros, évolutions en %
 | CSG nette | 94 257 | 97 001 2,9 | 97 939 1,0 | 100 535 2,7 |
 | dont CSG nette attribuée au ROBSS et au FSV | 86 937 | 89 216 2,6 | 89 914 0,8 | 92 209 2,6 |
 
-* Ce tableau présente les recettes de l’ensemble des attributaires de la CSG, y compris le FSV, la CNSA et la CADES, les montants de CSG par attributaires sont
+- **Note** : * Ce tableau présente les recettes de l’ensemble des attributaires de la CSG, y compris le FSV, la CNSA et la CADES, les montants de CSG par attributaires sont
 <!-- /tableau -->
 
 détaillés dans la fiche 1.4. La CSG prise en charge dans le cadre de la PAJE est consolidée dans ce tableau ** Cette ligne indique les charges (frais d’assiette, de recouvrement et de dégrèvement) sur la CSG prélevée sur les revenus du capital, pour l’ensemble des attributaires Source : DSS/SDEPF/6A
 
 ###### Tableau 4 ● Valeurs de points de la CSG
 
-###### Graphique 3 ● Evolution de la répartition des recettes de CSG selon l’assiette
-
 <!-- tableau id=p035-t320 pages=35 -->
-Graphique  3 ● Evolution de la répartition des recettes de CSG selon l’assiette
+- **Titre** : Graphique  3 ● Evolution de la répartition des recettes de CSG selon l’assiette
 
 | Activité Remplacement Capital Patrimoine Placement Jeux Majorations et pénalités | 2015 › 8 850 2 950 1 180 560 620 50 20 | 2016 › 8 900 3 000 1 270 610 660 50 30 | 2017 (p) › 9 150 3 020 1 280 600 680 50 30 | 2018 (p) › 9 380 3 110 1 310 610 700 50 30 |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1385,13 +1345,13 @@ Graphique  3 ● Evolution de la répartition des recettes de CSG selon l’assi
 |  |  |  |  |  | 69,9 | 70 | 69,5 | 69,7 | 69,6 |
 | CSG totale | 13 050 | 13 250 | 13 530 | 13 880 |  |  |  |  |  |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Tableau 5 ● Contributions sociales, impôts et taxes affectés aux régimes de base et au FSV
 
 <!-- tableau id=p035-t506 pages=35 -->
-montants en millions d’euros, évolutions en %
+- **Titre** : montants en millions d’euros, évolutions en %
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,7 +1368,6 @@ montants en millions d’euros, évolutions en %
 Champ : hors CSG et CRDS
 
 <!-- p. 36 -->
-<!-- pied-page: 36 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 1.2 Les cotisations
 
@@ -1442,12 +1401,11 @@ L’évolution des cotisations de chaque branche est contrastée : les cotisatio
 
 <!-- p. 37 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 37 -->
 
 ###### Tableau 1 ● Cotisations brutes par branche et par catégorie de régime
 
 <!-- tableau id=p037-t093 pages=37 -->
-montants en millions d’euros, évolutions en %
+- **Titre** : montants en millions d’euros, évolutions en %
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1464,14 +1422,14 @@ montants en millions d’euros, évolutions en %
 |  | Total brut | 259 284 0,9 | 261 383 | 261 383 | 268 569 2,7 | 276 495 | 3,0 |
 |  | Consolidation des cotisations prises en charge dans le cadre de la PAJE* | -1678 | -1692 | -1692 | -1703 | -1714 |  |
 |  | Prise en charge de cotisation au titre de l'ACAATA | -97 | -87 | -87 | -78 | -72 |  |
-<!-- /tableau -->
 
-Note: Les montants de cotisations présentés ici sont consolidés des prises en charge des cotisations faite par la CNAF pour les employés et personnels de maison : ainsi les cotisations de la branche famille sont diminuées de 275 M€ en 2016 et les cotisations toutes branches sont diminuées du montant pris en charges pour ces branches (1,7 Md€ en 2016). Afin d’assurer la comparabilité des exercices, le compte 2016 est présenté tel qu’il a été certifié (à périmètre 2015). Les prévisions 2017 et 2018 se comparent ensuite au compte 2016 champ PUMa.
+- **Note** : Les montants de cotisations présentés ici sont consolidés des prises en charge des cotisations faite par la CNAF pour les employés et personnels de maison : ainsi les cotisations de la branche famille sont diminuées de 275 M€ en 2016 et les cotisations toutes branches sont diminuées du montant pris en charges pour ces branches (1,7 Md€ en 2016). Afin d’assurer la comparabilité des exercices, le compte 2016 est présenté tel qu’il a été certifié (à périmètre 2015). Les prévisions 2017 et 2018 se comparent ensuite au compte 2016 champ PUMa.
+<!-- /tableau -->
 
 ###### Graphique 1 ● Poids des cotisations des principaux régimes de base selon la branche de sécurité sociale
 
 <!-- tableau id=p037-t518 pages=37 -->
-Maladie AT-MP Famille Vieillesse Toutes branches
+- **Titre** : Maladie AT-MP Famille Vieillesse Toutes branches
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1480,7 +1438,7 @@ Maladie AT-MP Famille Vieillesse Toutes branches
 | › Régimes agricoles | 0,2% | 4,8% |  | 3,0% | 1,8% |
 | › Régime général | 98,9% | 93,2% | 100,0% | 59,8% | 79,3% |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Graphique 2 ● Répartition par branche des cotisations des principaux régimes de base
@@ -1527,7 +1485,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 38 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 38 -->
 
 Les cotisations maladie seraient soutenues une nouvelle hausse du taux, de 0,05 point, issue de la LFSS pour 20161. De même, la hausse des cotisations de la branche retraite découle de la dernière hausse du taux de la cotisation déplafonnée, conformément à la LFSS pour 2014.
 
@@ -1555,12 +1512,11 @@ La dynamique tendancielle des allègements résulte de la combinaison de deux ef
 
 <!-- p. 39 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 39 -->
 
 ###### Tableau 2 ● Evolution de la valeur d’un point de cotisation (régime général)
 
 <!-- tableau id=p039-t077 pages=39 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -1568,30 +1524,29 @@ en millions d’euros
 | Vieillesse plafonnée (1) | 4 740 | 4 830 | 4 980 | 5 110 |
 | Maladie (2) | 6 840 | 7 990 | 8 190 | 8 430 |
 | Famille (3) | 7 960 | 7 990 | 8 190 | 8 430 |
+
+- **Champ** : (1) : salariés du secteur privé + non titulaires de la fonction publique + employés et personnel de maison. (2) : (1) + fonctionnaires civils + industries électriques et gazières + praticiens et auxiliaires médicaux + à partir de 2016 : salariés et exploitants agricoles + travailleurs indépendants + autres régimes spéciaux (RATP, SNCF, CAVIMAC, ENIM, CANNSM, CAVIMAC, CRPCEN, CNMSS). (3) : (2) + autres régimes spéciaux. A partir de 2016, (3)=(2). Note : ces valeurs indiquent les variations de recettes du régime général induites par la variation d'un point du taux de cotisation. Elles intègrent une compensation intégrale des exonérations compensées (y compris des allégements généraux sur les bas salaires).
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
-
-Champ : (1) : salariés du secteur privé + non titulaires de la fonction publique + employés et personnel de maison. (2) : (1) + fonctionnaires civils + industries électriques et gazières + praticiens et auxiliaires médicaux + à partir de 2016 : salariés et exploitants agricoles + travailleurs indépendants + autres régimes spéciaux (RATP, SNCF, CAVIMAC, ENIM, CANNSM, CAVIMAC, CRPCEN, CNMSS). (3) : (2) + autres régimes spéciaux. A partir de 2016, (3)=(2). Note : ces valeurs indiquent les variations de recettes du régime général induites par la variation d'un point du taux de cotisation. Elles intègrent une compensation intégrale des exonérations compensées (y compris des allégements généraux sur les bas salaires).
-
-Source : DSS/SDEPF/6A
 
 Encadré 1 ● Les charges liées au non recouvrement ont eu un impact significatif sur la progression des cotisations nettes ces dernières années En 2016, si on considère l’ensemble des régimes de base, l’écart entre la progression des cotisations nettes et des cotisations brutes est de 0,2 point en raison d’une forte baisse des charges liées au non recouvrement (CLNR). La baisse de ces dernières a beaucoup concerné le RSI et la CNAVPL et fait suite à d’importantes opérations de taxation d’office (qui sont des appels forfaitaires de cotisations majorées pour les cotisants n’ayant pas déclaré leur revenu d’activité) réalisées en 2015 : ces opérations ont mécaniquement conduit à d’importants provisionnements dans les comptes compte tenu des risques élevés de ne pas recouvrer une partie des sommes appelées. Elles entraînent les années suivantes (2016 et 2017) d’importants mouvements de reprises sur provisions venant minorer l’impact négatif des CNLR sur les produits. En 2018 ces effets disparaissent et les charges liées au non recouvrement devraient retrouver un niveau tendanciel après plusieurs années fortement perturbées.
 
 <!-- tableau id=p039-t343 pages=39 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | 2015 % | 2016 % | 2017 (p) % | 2018 (p) % |
 | › Total brut Charges liées au non recouvrement | 259 284 0,9 -2111 | 261 383 0,8 -1554 | 268 569 2,7 -1274 | 276 495 3,0 -1848 |
 | › dont ANV, annulations et remises dont dotations aux provisions dont reprises sur provisions Total net | -1890 -1491 1270 257 173 1,1 | -1938 -1458 1842 259 829 1,0 | -1891 -839 1456 267 295 2,9 | -1884 -697 733 274 646 2,8 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A Champ : Ensemble des régimes de base.
+- **Source** : DSS/SDEPF/6A Champ : Ensemble des régimes de base.
+<!-- /tableau -->
 
 ###### Tableau 3 ●Valeur de point de cotisation des principaux régimes de base en 2016
 
 <!-- tableau id=p039-t497 pages=39 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | Risque › Vieillesse | Risque › Maladie | Risque › Famille |
 | --- | --- | --- | --- |
@@ -1625,7 +1580,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 40 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 40 -->
 
 En 2016, les exonérations compensées par dotation budgétaire nette ou par affectation d’une fraction de TVA nette ont cru de 11,4%. Cette hausse découle principalement de la prise en charge de la baisse du taux maladie des exploitants agricoles pour un montant de 445 M€. La modification du barème des déductions forfaitaires de cotisations accordées aux particuliers employeurs est également responsable de cette accélération : le coût de ce dispositif a doublé en 2016, les déductions forfaitaires de cotisations étant calculées à partir de décembre 2015 sur la base de 2 € par heure travaillée (au lieu de 0,75 € auparavant.) Ces effets sont atténués par le recul des allègements en faveur de zones géographiques, découlant d’une modification des seuils d’exonération destinés aux entreprises implantées en outre-mer et du repli global du dispositif au titre des heures supplémentaires.
 
@@ -1657,12 +1611,11 @@ En 2017, les dispositifs non compensés atteindraient 1,4 Md€ et ne représent
 
 <!-- p. 41 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 41 -->
 
 ###### Tableau 5 ● Exonérations compensées par des dotations budgétaires de l’Etat et exonérations compensées par affectation de TVA nette, ensemble des régimes
 
 <!-- tableau id=p041-t090 pages=41 -->
-Montants en millions d’euros, évolutions en %
+- **Titre** : Montants en millions d’euros, évolutions en %
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1685,16 +1638,15 @@ Montants en millions d’euros, évolutions en %
 | Total des exonérations compensées (hors allégements généraux) | 3678 -1,6 |  | 4097 11,4 |  | 6413 ++ |  | 6551 2,2 |  |
 | Total des exonérations compensées par dotations budgétaires Total des exonérations compensées par TVA nette* | 3474 12,2 204 -- |  | 3652 5,1 445 ++ |  | 6413 ++ 0 - |  | 6551 2,2 0 - |  |
 | S DSS SDEPF 6A |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : Les montants indiqués dans ce tableau correspondent aux sommes versées par l’Etat en compensation des exonérations et enregistrées dans les comptes des régimes de base, soit via des dotations budgétaires soit via une fraction de TVA nette. Ils ne peuvent pas être comparés directement aux montants des exonérations indiqués dans la fiche 1.3 qui peuvent faire l’objet de retraitements visant à rattacher l’exonération à la période d’emploi ou à neutraliser les écritures comptables, afin d’analyser correctement les effets économiques des mesures d’exonération.
+- **Note** : Les montants indiqués dans ce tableau correspondent aux sommes versées par l’Etat en compensation des exonérations et enregistrées dans les comptes des régimes de base, soit via des dotations budgétaires soit via une fraction de TVA nette. Ils ne peuvent pas être comparés directement aux montants des exonérations indiqués dans la fiche 1.3 qui peuvent faire l’objet de retraitements visant à rattacher l’exonération à la période d’emploi ou à neutraliser les écritures comptables, afin d’analyser correctement les effets économiques des mesures d’exonération.
+<!-- /tableau -->
 
 Encadré 2 ● Les modalités de compensation des exonérations de cotisations sociales Depuis 2011, les allégements généraux en faveur des bas salaires, qui ont représenté près des trois quarts des exonérations totales en 2016, sont compensés par l’affectation de recettes fiscales réparties entre les branches selon des clés définies par arrêté. Les dynamiques propres à chacune de ces taxes induisent des évolutions différentes des recettes affectées à chaque branche bénéficiaire, et ne reflètent donc pas nécessairement celles des exonérations. Les exonérations ciblées de cotisations font majoritairement l’objet d’une compensation intégrale par l’État, via des dotations budgétaires ou par l’attribution d’une fraction de TVA nette. Jusqu’en 2015, certains allégements en faveur de l’emploi à domicile (déductions forfaitaires) étaient compensés par de la TVA. L’exonération sur les heures supplémentaires (TEPA) a été compensée par affectation d’une fraction de TVA nette jusqu’en 2014. La baisse de 7 points du taux de cotisation maladie des exploitants agricoles a été compensé en 2016 par de la TVA nette.
 
 ##### 1.2 • Les cotisations
 
 <!-- p. 42 -->
-<!-- pied-page: 42 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 1.3 Les dispositifs d’exonération en faveur de l’emploi
 
@@ -1724,12 +1676,11 @@ Finalement, le montant total des allégements généraux (y compris application 
 
 <!-- p. 43 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 43 -->
 
 ###### Tableau 1 ● Evolution des montants des allégements généraux et des exonérations ciblées
 
 <!-- tableau id=p043-t078 pages=43 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2015 2016 % | 2015 2016 % | 2015 2016 % | 2017 (p) % | 2017 (p) % | 2018 (p) % | 2018 (p) % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1743,11 +1694,10 @@ En millions d’euros
 | Dont mesures compensées | 3 527 | 4 078 | 15,6 | 6 478 ++ |  | 6 549 | 1,1 |
 | Dont mesures non compensées | 3 741 | 3 806 | 1,7 | 1 413 -- |  | 936 | -33,8 |
 | COUT TOTAL DES MESURES EN FAVEUR DE L'EMPLOI | 33 573 | 37 410 | 11,4 | 39 185 | 4,7 | 39 351 | 0,4 |
+
+- **Source** : DSS/SDEPF/6A-6C sur données fournies par l’ACOSS et les régimes de sécurité sociale
+- **Note** : Les montants compensés en 2017 ne sont pas comparables à ceux présentés dans la fiche 1.2 car ils n’intègrent pas les régularisations au titre des exercices antérieurs pour les exonérations dont bénéficiaient les auto-entrepreneurs qui n’ont pas d’impact sur les cotisations 2017.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A-6C sur données fournies par l’ACOSS et les régimes de sécurité sociale
-
-Note : Les montants compensés en 2017 ne sont pas comparables à ceux présentés dans la fiche 1.2 car ils n’intègrent pas les régularisations au titre des exercices antérieurs pour les exonérations dont bénéficiaient les auto-entrepreneurs qui n’ont pas d’impact sur les cotisations 2017.
 
 ###### Tableau 2 ● Contribution des mesures d’exonérations ciblées principalement déterminantes pour les évolutions pour 2017 et 2018
 
@@ -1861,7 +1811,6 @@ Source : Source : DSS/SDEPF/6A-6C sur données fournies par l’ACOSS et les ré
 
 <!-- p. 44 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 44 -->
 
 ##### Les exonérations ciblées, en hausse en 2016, resteraient stables en 2017 et se replieraient en 2018
 
@@ -1885,12 +1834,11 @@ Le montant des exonérations en faveur de zones géographiques particulières a 
 
 <!-- p. 45 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 45 -->
 
 ###### Tableau 3 ● Montant des principales mesures d’exonérations ciblées entre 2015 et 2018
 
 <!-- tableau id=p045-t077 pages=45 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1920,10 +1868,8 @@ En millions d’euros
 
 Source : DSS/SDEPF/6A-6C sur données fournies par l’ACOS et les régimes de sécurité sociale
 
-###### Tableau 4 ● Montants des exonérations ciblées compensées et non compensées
-
 <!-- tableau id=p045-t628 pages=45 -->
-Tableau 4 ● Montants des exonérations ciblées compensées et non compensées
+- **Titre** : Tableau 4 ● Montants des exonérations ciblées compensées et non compensées
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1934,12 +1880,11 @@ Tableau 4 ● Montants des exonérations ciblées compensées et non compensées
 | Dont mesures compensées Dont mesures non compensées | 1 272 2 071 | -6,0 5,9 | 1 945 ++ 2 047 -1,1 | 4 036 35 | \++ | 4 062 | 0,6 |
 |  |  |  |  |  | -- | 34 | -3,0 |
 | MESURES CIBLEES SUR CERTAINS SECTEURS GEOGRAPHIQUES Dont mesures compensées | 1 285 -10,3 1 285 -8,9 |  | 1 201 -6,6 1 201 -6,6 | 1 197 -0,3 1 197 -0,3 |  | 1 198 0,1 1 198 0,1 |  |
+
+- **Source** : DSS/SDEPF/6A-6C sur données fournies par l’ACOSS et les régimes de sécurité sociale
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A-6C sur données fournies par l’ACOSS et les régimes de sécurité sociale
-
 <!-- p. 46 -->
-<!-- pied-page: 46 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 1.4 La CSG
 
@@ -1969,12 +1914,11 @@ Enfin la part de la CADES, assise tant sur les revenus de l’activité et du re
 
 <!-- p. 47 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 47 -->
 
 ###### Tableau 1 ● Rendement de la CSG par attributaire*
 
 <!-- tableau id=p047-t077 pages=47 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1990,7 +1934,7 @@ en millions d'euros
 | Reprises nettes des provisions et ANV | -454 |  | -104 | -104 |  | -369 | -369 |
 | Tous affectataires net | 94 610 | 2,8 | 97 349 2,9 | 97 349 |  | 98 291 1,0 | 100 888 2,6 |
 
-* Les montants de CSG présentés ici ne sont pas consolidés des prises en charge par la CNAF au titre de la prestation d’accueil du jeune enfant (PAJE). Par
+- **Note** : * Les montants de CSG présentés ici ne sont pas consolidés des prises en charge par la CNAF au titre de la prestation d’accueil du jeune enfant (PAJE). Par
 <!-- /tableau -->
 
 ailleurs, les produits de CSG perçus par les régimes maladie autres que la CNAM, selon les nouvelles modalités liées à la mise en œuvre de la PUMa, sont neutralisés dans le tableau ci-dessus (à partir de 2016), les comptes de la CNAM ayant désormais vocation à présenter la quasi-totalité des charges et produits de ces régimes, et donc l’intégralité du produit de CSG maladie. Néanmoins, pour assurer la comparabilité des exercices, le compte 2016 est aussi présenté sur le seul champ certifié par la Cour des comptes (hors PUMa).
@@ -2000,7 +1944,7 @@ Source : DSS/SDEPF/6A
 ###### Tableau 2 ● Rendement de la CSG par assiette
 
 <!-- tableau id=p047-t314 pages=47 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 | CSG activité CSG remplacement CSG patrimoine CSG placement CSG sur les jeux Majorations et pénalités Consolidation de la CSG prise en charge dans le cadre de la PAJE | 2015 › 66 341 18 515 4 579 5 091 355 183 - 352 | 2016 % certifié › 67 569 1,9 18 845 1,8 5 043 10,1 5 397 6,0 365 2,8 234 27,4 - 349 -1,0 - | 2016 › 67 569 18 845 5 043 5 397 365 234 349 | 2017 (p) % › 68 588 1,5 18 995 0,8 4 887 -3,1 5 579 3,4 370 1,3 241 3,3 - 351 0,7 | 2018 (p) % › 70 344 2,6 19 561 3,0 5 009 2,5 5 724 2,6 370 0,1 249 3,1 - 353 0,6 |
 | --- | --- | --- | --- | --- | --- |
@@ -2009,15 +1953,13 @@ en millions d'euros
 | CSG nette | 94 257 | 97 001 2,9 | 97 001 | 97 939 1,0 | 100 535 2,7 |
 | dont CSG nette attribuée au ROBSS et au FSV | 86 937 | 89 216 2,6 | 89 216 | 89 914 0,8 | 92 209 2,6 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Tableau 3 ● Taux de CSG par risque et par assiette
 
-###### Tableau 4 ● Valeurs de point de la CSG*
-
 <!-- tableau id=p047-t480 pages=47 -->
-Tableau 4 ● Valeurs de point de la CSG*
+- **Titre** : Tableau 4 ● Valeurs de point de la CSG*
 
 | en millions d'euros | 2015 | 2016 | en millions d'euros › 2017 (p) | en millions d'euros › 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -2063,7 +2005,6 @@ Source : DSS/SDEPF/6A
 ##### 1.4 • La CSG
 
 <!-- p. 48 -->
-<!-- pied-page: 48 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 1.5 Les prélèvements sur les salaires du secteur privé
 
@@ -2091,12 +2032,11 @@ En 2017, la dynamique de l’agrégat constitué des exonérations compensées e
 
 <!-- p. 49 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 49 -->
 
 ###### Tableau 1 ● Prélèvements sur l’ensemble des revenus d’activité et sur les salaires du secteur privé
 
 <!-- tableau id=p049-t081 pages=49 -->
-montants en milliards d’euros
+- **Titre** : montants en milliards d’euros
 
 |  |  |  |  |  |  |  |  |  |  |  | Md€ | Md€ |  | 2015 | 2015 | % |  |  | Part secteur | Part secteur › pivé | du secteur pivé |  | Md€ | 2016 certifié* | 2016 certifié* | 2016 certifié* › % | Part du secteur pivé | Part du secteur pivé | 2016 › Md€ | 2016 › Md€ | Part du secteur pivé | 2017 (p) › Md€ | 2017 (p) › % | Part du secteur pivé |  | 2018 › Md€ | (p) › % | Part du secteur pivé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2114,9 +2054,9 @@ montants en milliards d’euros
 | -0,50 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › -1,00 2011-T3 2011-T4 2012-T1 | 2012-T2 | 2012-T3 | 2012-T4 | 2013-T1 |  | 2013-T2 |  | 2013-T3 | 2013-T4 | 2014-T1 | 2014-T2 | 2014-T3 |  | 2014-T4 | 2015-T1 | 2015-T2 | 2015-T3 | 2015-T4 | 2016-T1 |  | 2016-T2 | 2016-T3 | 2016-T4 | 2017-T1 | 2017-T2 |  |  | -1,0 | 2011-T3 | 2011-T4 2012-T1 | 2012-T2 2012-T3 2012-T4 2013-T1 2013-T2 2013-T3 2013-T4 2014-T1 2014-T2 2014-T3 2014-T4 2015-T1 2015-T2 2015-T3 Encaissements Urssaf régime général secteur privé |  |  |  | 2015-T4 | 2016-T1 2016-T2 2016-T3 | 2016-T4 2017-T1 2017-T2 |  |
 |  |  |  |  |  | Emploi |  |  |  |  | SMPT |  |  |  | Masse |  | Salariale |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Encaissements Urssaf régime général + Masse salariale |  |  | exonérations secteur privé |  |  |  |  |
-<!-- /tableau -->
 
-Source : ACOSS, Champ : régime général cotisants privés, y compris grandes entreprises nationales.
+- **Source** : ACOSS, Champ : régime général cotisants privés, y compris grandes entreprises nationales.
+<!-- /tableau -->
 
 Note de lecture graphique 2 : L’évolution des encaissements du secteur privé dépend principalement du rythme de l'assiette (masse salariale), de l'évolution des exonérations et des changements de législation (variation de taux notamment). L'agrégat "encaissements+exonérations" est conceptuellement le plus proche de l'assiette, mais peut s’en écarter ponctuellement. Par exemple en 2013, il diverge de l’évolution de la masse salariale en raison des hausses de cotisations retraite et AT. La zone entre traits fins et pointillés illustre l'impact des exonérations sur l'évolution des encaissements.
 
@@ -2181,22 +2121,21 @@ Champ : secteur privé hors EPM et GEN
 en millions d’euros
 
 <!-- tableau id=p049-t664 pages=49 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2015 % | 2016 % | 2017 (p) % | 2018 (p) % |  | 2015 % |  | 2016 % | 2017 (p) % | 2018 (p) |
 | › CNAM-M CNAM-AT CNAV CNAF | 59 728 2,3 11 635 1,9 68 082 3,7 21 165 -6,9 | 61 204 2,5 11 748 1,0 70 532 3,6 18 977 -10,3 | 63 428 3,6 11 885 1,2 73 218 3,8 18 749 -1,2 | 65 665 3,5 12 366 4,0 75 491 3,1 19 410 3,5 | PUMA CNAF FSV CNSA CADES | 28 451 3,3 4 761 3,4 4 658 -1,3 543 71,8 2 623 3,0 |  | 34 343 20,7 4 763 0,0 87 -98,1 15 -97,2 3 324 26,8 | 34 915 1,7 4 925 3,4 - - 3 443 3,6 | 35 928 2,9 5 068 2,9 - - 3 543 2,9 |
 | › Régime général | 160 610 1,5 | 162 461 1,2 | 167 280 3,0 | 172 932 3,4 | Tous attributaires |  | 41 035 3,3 | 42 532 3,6 | 43 283 1,8 | 44 539 2,9 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 Source : DSS/SDEPF/6A
 
 <!-- p. 50 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 50 -->
 
 Une croissance des salaires plus forte que celle du salaire minimum a un effet mécanique baissier sur le montant global des allègements en raison de la dégressivité du barème. Les allégements généraux devraient ralentir en 2017 en raison de cet effet. Toutefois, comme constaté en 2016 (cf. fiche 1.2), l’amélioration de la situation sur le marché de l’emploi serait concentrée sur les emplois à bas salaires tirant les allègements à la hausse. Ils progresseraient à un rythme proche de celui de la masse salariale (3,0%) et affecteraient peu la croissance des cotisations (contribution de 0,04 point).
 
@@ -2222,14 +2161,13 @@ Le plafond de la sécurité sociale a été revalorisé de 1,6% (cf. encadré 1)
 
 <!-- p. 51 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 51 -->
 
 ###### Tableau 5 ● Impact estimé des modifications des taux de cotisation prévues par les lois de financement successives sur le champ du secteur privé depuis 2014
 
 impacts en millions d’euros
 
 <!-- tableau id=p051-t097 pages=51 -->
-2014 2015 2016 2017 (p) 2018 (p)
+- **Titre** : 2014 2015 2016 2017 (p) 2018 (p)
 
 |  |
 | --- |
@@ -2288,7 +2226,7 @@ Source : DSS/SDEPF/6A
 Encadré 1 ● Revalorisation du plafond de la sécurité sociale La procédure de fixation du plafond de la sécurité sociale est définie par les articles D.242-16 à D.242-19 du code de la sécurité sociale. L’indice utilisé depuis 1984 pour la revalorisation du plafond au 1er janvier N est le salaire moyen par tête (SMPT) du secteur marchand non agricole qui figure pour l’année N-1 dans le rapport économique, social et financier (RESF) annexé au projet de loi de finances pour l’année N. En 2017, le plafond de la sécurité sociale s’est établi à 39 228 € contre 38 616 € en 2016 et 38 040 € en 2015. Cela représente une augmentation de 1,6% en 2017 après 1,5% en 2016. Pour 2017, la revalorisation a été fixée en tenant compte de l’estimation effectuée en septembre 2016 du SMPT pour 2016, soit 1,6%. Il n’y pas eu de régularisation au titre de 2015 en l’absence d’écart entre l’estimation à cette date du taux de croissance du SMPT en 2015 (+1,6%) et celle qui figurait dans le RESF annexé au projet de loi de finances pour 2016 (+1,6%). En 2018, le plafond est porté à 39 732 €, en progression de 1,3%. Il y a une régularisation au titre de 2016 de -0,4 point du fait d’une révision à la baisse de la progression mesurée du SMPT en 2016 (+1,2%) par rapport à la prévision qui figurait dans le RESF annexé au projet de loi de finances pour 2017 (1,6%).
 
 <!-- tableau id=p051-t404 pages=51 -->
-Revalorisation du plafond de la sécurité sociale en 2017 et 2018 (en %)
+- **Titre** : Revalorisation du plafond de la sécurité sociale en 2017 et 2018 (en %)
 
 |  | 2017 | 2018 |
 | --- | --- | --- |
@@ -2304,7 +2242,6 @@ Revalorisation du plafond de la sécurité sociale en 2017 et 2018 (en %)
 Encadré 2 ● Des évolutions différenciées selon les branches Les cotisations dans leur ensemble sont affectées par des effets de champ : en 2015, des opérations de fiabilisation des classements administratifs des cotisants selon leur catégorie juridique effectuées par certaines Urssaf ont eu pour conséquence le basculement de certains produits comptabilisés auparavant dans le secteur public vers le secteur privé. Ces changements ont généré en 2015 un transfert de cotisations de l’ordre de 0,8 Md€ sans impact sur le montant global de produits. En 2016, des régularisations ont été opérées au titre des exercices antérieurs, conduisant à augmenter les cotisations comptabilisées pour le secteur privé de 0,4 Md€ (avec l’effet opposé sur le secteur public) et contribuant pour 0,2 point à la croissance des cotisations en 2016. Elles joueraient négativement en 2017 (-0,2 point). L’évolution des cotisations de la branche vieillesse serait particulièrement dynamique par rapport aux autres branches en 2016 et 2017. La hausse des taux de cotisation retraite plafonnée et déplafonnée s’est traduite en 2016 par un apport de recettes de 1,0 Md€ sur le champ du secteur privé. Une dernière hausse de 0,1 point du taux de cotisation déplafonnée au 1er janvier 2017 devrait se traduire par des produits supplémentaires de l’ordre de 545 M€. La progression des produits de cotisation de la branche AT-MP serait inférieure à celle de la masse salariale en 2016 et 2017 en raison de la baisse du taux de cotisation AT-MP, instaurée en LFSS pour 2016 (0,06 point pour les deux années). A compter du 1er janvier 2018, les ordonnances réformant le code du travail instaure la suppression du fond pénibilité : ses charges seront couvertes par la CNAM-AT, le taux de cotisation moyen devrait être relevé de 0,02 point pour faire face à ce surcroit de dépenses. Ainsi en 2018, la croissance des cotisations AT-MP serait particulièrement forte (+4,0%), ce, relèvement taux jouerait pour 0,1 point dans la croissance des cotisations du secteur privé. En 2016, l’extension de la baisse de 1,8 point du taux de cotisation famille, à compter du 1er avril, aux salaires compris entre 1,6 et 3,5 fois le SMIC est essentiellement responsable du recul de 10,3% des cotisations de la branche. Elles continueraient de reculer en 2017 en raison de l’effet en année pleine de la diminution du taux famille, qui entrainerait une perte de recettes de 0,9 Md€. La croissance des cotisations de la branche maladie a été légèrement supérieure à celle de la masse salariale en 2016. Les produits de cotisations ont été portés par la hausse de 0,04 point du taux de cotisation maladie, décidée dans le cadre de la LFSS pour 2016. En 2017, leur progression serait dynamique, le taux serait à nouveau augmenté de 0,05 point.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 1.6 Les prélèvements sur les autres revenus d’activité
 
@@ -2324,12 +2261,11 @@ L’assiette de cotisations des exploitants agricoles diminue ces dernières ann
 
 <!-- p. 53 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 53 -->
 
 ###### Tableau 1 ● Evolution des prélèvements sur les revenus d’activité par catégorie de cotisants
 
 <!-- tableau id=p053-t077 pages=53 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2348,18 +2284,16 @@ en millions d’euros
 | Cotisations CSG | 243 725 | 211 -13,4 709 -2,2 | 423 709 | 520 23,0 778 9,8 | 505 -2,9 751 -3,5 |
 | Autres actifs** | 3 191 | 3 219 0,9 | 4 114 | 4 138 0,6 | 4 192 1,3 |
 | Cotisations CSG | 1 978 1 213 | 1 986 0,4 1 233 1,6 | 2 882 1 233 | 2 907 0,9 1 230 -0,2 | 2 944 1,3 1 248 1,5 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A. Champ : Cotisations du régime général et CSG tous affectataires.
+- **Source** : DSS/SDEPF/6A. Champ : Cotisations du régime général et CSG tous affectataires.
+<!-- /tableau -->
 
 (*) Afin d’assurer la comparabilité des exercices, le compte 2016 est présenté tel qu’il a été certifié (à périmètre 2015). La prévision 2017 est présentée sur le champ élargi de la protection universelle maladie (PUMa). Ainsi elle se compare au compte 2016 champ PUMa. Ce champ intègre les cotisations maladie des autres régimes (salariés et exploitants agricoles, travailleurs indépendant, agents de la SNCF et de la RATP, clercs de notaires, marins, etc.). (**) La catégorie « autres actifs » est constituée principalement des actifs des grandes entreprises nationales (EDF, SNCF et RATP pour la cotisation maladie à compter de 2016, champ PUMa, et la CSG pour toutes les années) ainsi que de plus petits régimes comme celui des mines (CANSSM) ou des marins (ENIM).
 
 ###### Tableau 2 ● Contribution de chaque assiette à la croissance totale des recettes (en points)
 
-###### 2a – les cotisations 2b – la CSG
-
 <!-- tableau id=p053-t425 pages=53 -->
-2a – les cotisations 2b – la CSG
+- **Titre** : 2a – les cotisations 2b – la CSG
 
 |  | 2015 | 2016 certifié | 2017 (p) | 2018 (p) |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2440,7 +2374,6 @@ Secteur privé
 Source : DSS/SDEPF/6A
 
 <!-- p. 54 -->
-<!-- pied-page: 54 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 1.7 Les autres contributions, impôts et taxes
 
@@ -2458,12 +2391,11 @@ Encadré 1 ● Présentation des principales contributions et taxes - Les prél�
 
 <!-- p. 55 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 55 -->
 
 ###### Tableau 1 ● Rendement total des principales contributions sociales (hors CSG), impôts et taxes dont bénéficient les organismes de sécurité sociale
 
 <!-- tableau id=p055-t090 pages=55 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2474,16 +2406,15 @@ en millions d’euros
 | Contribution sociale de solidarité des sociétés (yc additionelle et supplémentaire) | 4 639 | -28,5 | 3 552 | -23,4 | 4 097 | 15,4 | 3 719 | -9,2 |
 | TSCA automobile - TSCA maladie - TSA | 5 541 | 2,4 | 5 756 | 3,9 | 5 975 | 3,8 | 6 139 | 2,7 |
 | TVA nette (fraction affectée à la Sécurité Sociale) | 11 174 | -10,0 | 11 694 | 4,7 | 11 379 | -2,7 | 11 747 | 3,2 |
+
+- **Source** : DSS/SDEPF/6A
+- **Note** : Les organismes de sécurité sociale ne bénéficient pas toujours de l’intégralité de ces produits, qui peuvent faire l’objet d’une répartition avec d’autres organismes publics relevant par exemple de la sphère Etat, comme c’est le cas selon les années pour les droits tabacs ou les prélèvements sociaux sur les revenus du capital. Par ailleurs, une partie de ces rendements peut être affectée à des organismes de sécurité sociale autres que les régimes de base ou le FSV, comme c’était le cas par exemple pour les droits tabacs affectés au fonds CMU ou au régime complémentaire des exploitants agricoles jusqu’en 2016. Les rendements totaux présentés ici ont vocation à présenter les évolutions économiques indépendamment de ces effets de répartition.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A
-
-Note : Les organismes de sécurité sociale ne bénéficient pas toujours de l’intégralité de ces produits, qui peuvent faire l’objet d’une répartition avec d’autres organismes publics relevant par exemple de la sphère Etat, comme c’est le cas selon les années pour les droits tabacs ou les prélèvements sociaux sur les revenus du capital. Par ailleurs, une partie de ces rendements peut être affectée à des organismes de sécurité sociale autres que les régimes de base ou le FSV, comme c’était le cas par exemple pour les droits tabacs affectés au fonds CMU ou au régime complémentaire des exploitants agricoles jusqu’en 2016. Les rendements totaux présentés ici ont vocation à présenter les évolutions économiques indépendamment de ces effets de répartition.
 
 ###### Tableau 2 ● Contributions sociales (hors CSG), impôts et taxes affectés aux régimes de base et au FSV ainsi qu’aux autres affectataires
 
 <!-- tableau id=p055-t276 pages=55 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2506,7 +2437,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 56 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 56 -->
 
 ##### e rendement des recettes fiscales et contributions (hors CSG) a diminué de 1,3%
 
@@ -2540,12 +2470,11 @@ En 2018, les contrecoups de la création de la CSSSS, de l’attribution des ré
 
 <!-- p. 57 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 57 -->
 
 ###### Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes par affectataire du régime général et du FSV
 
 <!-- tableau id=p057-t090 pages=57 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2576,13 +2505,12 @@ en millions d’euros
 | › Recettes fiscales du FSV | 4 598 - 8,9 | 357 -- |  |  | s |
 | › FSV | 5 839 - 6,6 | 7 322 25,4 | 6 535 - 10,7 | 6 701 2,6 | re |
 | › Contribution sociales et recettes fiscales - Régime général et FSV au | 54 241 3,4 | 53 615 - 1,2 | 61 918 4,9 | 61 819 - 0,2 | t |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 58 -->
 
 ##### Les phases successives du pacte de responsabilité ont modifié la répartition des recettes au sein des organismes de sécurité sociale
 
@@ -2610,7 +2538,6 @@ En 2017, le FSV n’a désormais comme seules recettes que celles assises sur le
 
 <!-- p. 59 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 59 -->
 
 Encadré 2 ● Les taxes sur le tabac En 2016, malgré l’absence de mesure sur la fiscalité, les volumes de produits du tabac mis à la consommation ont reculé de 1,1 %. Le rendement des droits de consommation sur les tabacs s’est ainsi élevé à 11,22 Md€, en baisse de 1,7 % par rapport à 2015. En 2017, la prévision suppose une poursuite de la baisse observée en 2016, avec une évolution spontanée des volumes mis à la consommation de -1%, conforme aux dernières données disponibles (de janvier à août). Toutefois, le rendement des droits de consommation sur le tabac devrait être majoré par :
 
@@ -2634,7 +2561,6 @@ Encadré 3 ● La troisième phase du pacte de responsabilité Voté dans le cad
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- pied-page: 60 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 1.8 Les prélèvements sur les revenus du capital
 
@@ -2664,12 +2590,11 @@ Toutefois, les mesures nouvelles déjà adoptées (cf. encadré 2) tirent à la 
 
 <!-- p. 61 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 61 -->
 
 ###### Tableau 1 ● Evolution des prélèvements sociaux sur les revenus du capital par attributaire depuis 2015
 
 <!-- tableau id=p061-t096 pages=61 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2692,7 +2617,7 @@ En millions d’euros
 | ›› Total | Frais d'assiette sur le patrimoine Frais d'assiette sur les placements Dégrèvements | -36 5,2% -19 -4,7% -296 1,1% | -40 9,6% -50 172,0% -327 10,5% | -39 -1,4% -52 2,6% -332 1,7% | -40 2,5% -53 2,6% -340 2,5% | d |
 | › | Produit total net sur les revenus du capital | 19 085 1,5% | 19 121 0,2% | 19 360 1,2% | 19 854 2,6% |  |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### 1.8 • Les prélèvements sur les revenus du capital
@@ -2701,7 +2626,6 @@ Note 1 : Les données relatives aux prélèvements sur les produits du patrimoin
 
 <!-- p. 62 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 62 -->
 
 ##### La hausse du rendement des prélèvements sociaux sur les revenus du capital devrait se poursuivre en 2018, en ligne avec la progression de l’activité
 
@@ -2719,12 +2643,11 @@ Encadré 2 ● Principales modifications législatives et réglementaires affect
 
 <!-- p. 63 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 63 -->
 
 ###### Tableau 2 ● Estimation de l’évolution à législation constante et de l’évolution due aux mesures nouvelles relatives aux prélèvements sociaux sur le capital (produit brut)
 
 <!-- tableau id=p063-t110 pages=63 -->
-En points
+- **Titre** : En points
 
 |  | 2015 | 2016 | 2017(p) | 2018(p) |
 | --- | --- | --- | --- | --- |
@@ -2737,14 +2660,14 @@ En points
 | EVOLUTION GLOBALE | 1,5 | 0,5 | 1,3 | 2,6 |
 | dont produits de patrimoine | 5,8 | 8,3 | -1,0 | 2,5 |
 | dont produits de placement | -1,6 | -5,7 | 3,4 | 2,6 |
-<!-- /tableau -->
 
-Source : DSS/SDFSS/5D (*) Dont STDR
+- **Source** : DSS/SDFSS/5D (*) Dont STDR
+<!-- /tableau -->
 
 ###### Tableau 3 ● Evolution des clés de répartition du produit des prélèvements sur les revenus du capital hors préciput*
 
 <!-- tableau id=p063-t348 pages=63 -->
-En points
+- **Titre** : En points
 
 |  | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -2772,7 +2695,6 @@ Source : DSS/SDFSS/5D
 ## 2. LES DEPENSES
 
 <!-- p. 66 -->
-<!-- pied-page: 66 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 2.1 Vue d'ensemble des dépenses
 
@@ -2804,28 +2726,26 @@ Ainsi, la croissance des prestations a atteint +1,6% en 2016 (après +1,7% en 20
 
 <!-- p. 67 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 67 -->
 
 Encadré ● Précisions méthodologiques et présentation du chapitre Certains choix de présentation ont été faits pour cette fiche et l’ensemble du rapport. Les charges et produits sont présentés en net. Ils sont obtenus à partir des charges et des produits comptabilisés par les caisses après neutralisation symétrique de certaines écritures (transferts entre la CNSA et la CNAM portant sur l’ONDAM médico-social, reprises de provisions sur prestations et autres charges techniques, dotations aux provisions sur actifs circulants ; pour plus de précisions sur ces retraitements se référer à l’annexe 4 du PLFSS 2017). Ces neutralisations, sans impact sur les soldes, visent à approcher une évolution économique des charges et des produits. Les charges et produits sont en outre consolidés des transferts entre régimes (AVPF, congés paternité, prise en charge des cotisations des PAM et des gardes d’enfants dans le cadre de la prestation d’accueil du jeune enfant, prise en charge des majorations de pensions pour trois enfants et sous-déclaration AT-MP) et des transferts entre le FSV et les régimes vieillesse de base.. Par ailleurs, la décomposition des charges présentées dans cette fiche s’avère différente de la présentation des transferts faite dans la fiche 5.2. Dans la présente fiche, les prises en charge de cotisations et de CSG par la CNAF au titre du complément mode de garde versés au régime général et à d’autres organismes de sécurité social figurent comme prestations de la CNAF et non en tant que transferts. Depuis le transfert de la gestion du fonds d’intervention régional (FIR) aux ARS en 2016, les dépenses du FIR au sein de la branche maladie sont classées parmi les transferts et non plus en tant que prestations d’assurance maladie. Il en est de même dans la fiche d’analyse des prestations (fiche 2.4) et du compte (fiche 4.2) de la branche maladie. La présente fiche décrit globalement les dépenses des régimes de base et du FSV, leur décomposition par branche et par poste et leur évolution. Pour plus de précision sur les déterminants spécifiques à un poste de dépense, il convient de se référer aux autres fiches du chapitre 2 et du chapitre 3. Ainsi, les dépenses de la branche maladie et de la branche AT-MP sont décrites dans les fiches suivantes. La fiche 2.2  apporte une analyse de l’évolution économique des dépenses de l’ensemble des régimes intégrés au champ de l’ONDAM. La fiche 2.4 permet de rapprocher la vision économique de l’ONDAM de la vision comptable des prestations en ce qui concerne le régime général. La fiche 2.3 présente les principaux déterminants de l’évolution des dépenses de soins de ville et la fiche 2.5 apporte un focus sur les dépenses n’entrant pas dans le champ de l’ONDAM. Par ailleurs, certaines fiches du chapitre 3 apportent une analyse complémentaire et spécifique des dépenses. Ainsi dans cette édition, l’analyse de la dépense de soins est enrichie par une analyse du financement par l’assurance maladie des établissements et services médico-sociaux (fiche 3.1), du recours aux soins prodigués par les infirmiers libéraux (fiche 3.2) ainsi que des dépenses de médicaments sous autorisation temporaire d’utilisation (fiche 3.3). La fiche 3.7 est consacrée à la sous-déclaration des accidents du travail et maladies professionnelles. Les dépenses de la branche vieillesse sont abordées notamment dans la fiche 2.6 qui présente les prestations de retraite de l’ensemble des régimes de base et les déterminants de leur évolution. Une fiche éclairage porte en outre sur le minimum vieillesse (cf. fiche 3.6). Les dépenses de la branche famille sont étudiées dans la fiche 2.7 qui présente leur évolution que ce soit pour les prestations familiales d’entretien ou les aides à la garde d’enfants. La fiche 3.7 est un éclairage spécifique sur le reste à charge des familles en cas de recours à un mode de garde formel pour leur(s) enfant(s) de moins de 3 ans.
 
 ###### Tableau 1 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses
 
 <!-- tableau id=p067-t551 pages=67 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | 2015 % | 2016 % | 2017 (p) % | 2018 (p) % |
 | › Prestations nettes prestations légales nettes prestations extralégales nettes autres prestations nettes Transferts nets Transferts avec d'autres régimes de base Transfert avec des fonds Transferts avec les complémentaires Charges financières Charges de gestion courante Autres charges Charges nettes totales | 454 126 0,6 446 848 0,6 5 651 5,3 1 628 -19,5 7 381 0,6 364 -14,3 4 692 0,5 2 326 3,7 50 -52,2 12 865 -1,9 695 7,2 475 118 0,5 | 456 662 0,6 449 306 0,6 5 831 3,2 1 525 -6,4 7 228 -2,1 406 11,8 4 410 -6,0 2 412 3,7 44 -13,1 12 900 0,3 704 1,2 477 538 0,5 | 467 116 2,3 459 344 2,2 6 057 3,9 1 715 12,5 7 473 3,4 404 -0,7 4 610 4,5 2 460 2,0 37 -16,2 12 831 -0,5 738 4,8 488 195 2,2 | 481 654 3,1 473 591 3,1 6 346 4,8 1 716 0,1 7 654 2,4 339 -16,0 4 750 3,0 2 565 4,3 26 -29,5 12 867 0,3 691 -6,4 502 892 3,0 |
 
-Source: DSS/SD EPF/6A.
+- **Source** : DSS/SD EPF/6A.
 <!-- /tableau -->
 
 ##### 2.1 • Vue d'ensemble des dépenses
 
 <!-- p. 68 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 68 -->
 
 En 2017, les prestations servies par la branche vieillesse progresseraient à un rythme proche des années précédentes (+1,6%). Le décalage de l’âge légal de départ s’est achevé fin 2016 avec pour conséquence une quasi-absence de départs en retraite les derniers mois de 2016 ce qui modère la croissance de la masse des pensions en 2017. Malgré le redémarrage de l’inflation, la revalorisation des pensions aurait encore un impact limité en moyenne annuelle (0,2%).
 
@@ -2863,7 +2783,6 @@ En 2017, le transfert du budget de l’Etat à la CNAM du financement de la pré
 
 <!-- p. 69 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 69 -->
 
 ###### Graphique 1 ● Répartition des dépenses en 2016
 
@@ -2940,7 +2859,7 @@ Note de lecture : les prestations de la branche maladie contribueraient à haute
 ###### Tableau 3 ● Répartition des prestations légales par branche
 
 <!-- tableau id=p069-t543 pages=69 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2960,7 +2879,6 @@ en millions d’euros
 ##### 2.1 • Vue d'ensemble des dépenses
 
 <!-- p. 70 -->
-<!-- pied-page: 70 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 2.2 L’ONDAM en 2016, 2017 et 2018
 
@@ -2992,7 +2910,6 @@ La progression de l’enveloppe pour personnes âgées est de 0,9% pour un monta
 
 <!-- p. 71 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 71 -->
 
 Les dépenses de l’OGD qui agrègent la contribution des régimes d’assurance maladie à la CNSA et les ressources propres de celle-ci, ont atteint 19,3 Md€ en 2016, soit une sous-exécution d’environ 70 M€ se décomposant en une sous-exécution d’environ 25 M€ sur le secteur des personnes âgées et d’environ 45 M€ sur le secteur des personnes handicapées.
 
@@ -3003,7 +2920,7 @@ L’assurance maladie a doté le FIR à hauteur de 3,0 Md€ en 2016, soit une s
 Les dépenses relatives aux autres prises en charge se sont élevées à 1,6 Md€, en sous-exécution d’environ 25 M€. L’écart porte pour -20 M€ sur les opérateurs financés par l’assurance maladie et principalement sur la dotation à l’Agence nationale de santé publique (ANSP) en raison d’une régularisation consécutive à une révision à la baisse des dépenses de l’agence. Enfin, les dépenses au titre de l’ONDAM médico-social spécifique ont été sous-consommées de 5 M€.
 
 <!-- tableau id=p071-t287 pages=71 -->
-Tableau 1 ● Réalisations dans le champ de l’ONDAM en 2016
+- **Titre** : Tableau 1 ● Réalisations dans le champ de l’ONDAM en 2016
 
 | Constat provisoire 2016 | Constat 2015 | Base 2016 (1) | Objectifs 2016 revus en LFSS 2017 | Constat provisoire 2016 (2) | Taux d'évolution (2/1) | Écart à l'objectif |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3029,7 +2946,6 @@ Encadré 1 ● Quelques précisions sur la révision des réalisations de l’ON
 
 <!-- p. 72 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 72 -->
 
 ##### L’ONDAM 2017 devrait être conforme à l’objectif voté en LFSS pour 2017
 
@@ -3057,10 +2973,9 @@ Les honoraires médicaux seraient en dépassement d’environ 60 M€. Plus pré
 
 <!-- p. 73 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 73 -->
 
 <!-- tableau id=p073-t054 pages=73 -->
-Tableau 2 ● Réalisations prévisionnelles dans le champ de l’ONDAM en 2017
+- **Titre** : Tableau 2 ● Réalisations prévisionnelles dans le champ de l’ONDAM en 2017
 
 | Prévisions 2017 | Constat 2016 | Base 2017 (1) | Objectifs 2017 | Prévisions 2017 (2) | Ecart à l'objectif arrêté en LFSS 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -3086,7 +3001,6 @@ Note de lecture : en abscisses figure le niveau de dépenses constaté en millia
 
 <!-- p. 74 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 74 -->
 
 Les honoraires des sages-femmes seraient en sur-exécution d’environ 5 M€.
 
@@ -3114,7 +3028,6 @@ La LFSS 2018 devra en conséquence prévoir les annulations de crédits mis en r
 
 <!-- p. 75 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 75 -->
 
 ##### ONDAM 2018
 
@@ -3125,7 +3038,6 @@ Cette évolution est celle sous-jacente au compte de la CNAM présenté dans la 
 ##### 2.2 • L’ONDAM en 2016, 2017 et 2018
 
 <!-- p. 76 -->
-<!-- pied-page: 76 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 2.3 La consommation de soins de ville
 
@@ -3153,12 +3065,9 @@ Les indemnités journalières connaissent depuis 2014 une croissance particuliè
 
 <!-- p. 77 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 77 -->
-
-###### Tableau 1 ● Évolution des prestations de soins de ville
 
 <!-- tableau id=p077-t070 pages=77 -->
-Tableau 1 ● Évolution des prestations de soins de ville
+- **Titre** : Tableau 1 ● Évolution des prestations de soins de ville
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -3184,7 +3093,7 @@ Tableau 1 ● Évolution des prestations de soins de ville
 | Indemnités journalières | 9 911 | 4,6% | 3,7% | 22,6% |
 | Autres | 1 059 | 6,0% | 0,8% | 0,5% |
 
-Note : les taux d'évolution sont calculés à champ constant. Source : calculs DSS, données CNAM (données brutes en date de soins à fin mai 2017).
+- **Note** : les taux d'évolution sont calculés à champ constant. Source : calculs DSS, données CNAM (données brutes en date de soins à fin mai 2017).
 <!-- /tableau -->
 
 ###### Graphique 1 ● Dépenses remboursées d’actes médicaux
@@ -3195,7 +3104,6 @@ Source : CNAM
 
 <!-- p. 78 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 78 -->
 
 ##### Des volumes d’actes médicaux faibles compensés par l’effet de la convention
 
@@ -3233,7 +3141,6 @@ Enfin, les remboursements d’actes des laboratoires d’analyses médicales dev
 
 <!-- p. 79 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 79 -->
 
 ###### Graphique 2 ● Dépenses remboursées d’actes paramédicaux
 
@@ -3252,7 +3159,6 @@ Enfin, les remboursements d’actes des laboratoires d’analyses médicales dev
 Source : CNAM
 
 <!-- p. 80 -->
-<!-- pied-page: 80 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 2.4 De l'ONDAM aux comptes du régime général
 
@@ -3286,7 +3192,6 @@ Cet écart s’explique notamment par une surestimation des provisions en 2015 s
 
 <!-- p. 81 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 81 -->
 
 Enfin, les recettes des remises conventionnelles enregistrées en comptabilité en 2016 sont supérieures de plus de 0,1 Md€ aux montants comptabilisés dans l’ONDAM. Les recettes comptables ont été majorées par l’inscription dans le compte 2016 d’environ 0,1 Md€ de remises conventionnelles supplémentaires au titre de l’année 2014.
 
@@ -3297,7 +3202,7 @@ En 2018, par construction, les niveaux des dépenses « économiques » et « co
 ###### Tableau 1 ● Les dépenses du régime général dans le champ de l'ONDAM
 
 <!-- tableau id=p081-t298 pages=81 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2016 Eco. Compt. Ecart | 2017 (p) Evol Eco. Compt. Ecart Evol Eco. compt. | 2018 (p) Evol Eco. Compt. Ecart Evol Eco. compt. |
 | --- | --- | --- | --- |
@@ -3321,7 +3226,7 @@ Note de lecture : le compte 2016 présenté ici reflète les dépenses relevant 
 ###### Tableau 2 ● Evolution comptable des prestations ONDAM et hors ONDAM par risque
 
 <!-- tableau id=p081-t668 pages=81 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3334,12 +3239,11 @@ en millions d’euros
 | dont maladie | 8 158 | 4,5% | 8 371 | 2,6% | 8 921 | 9 386 | 4,0% | 9 369 | 4,0% |
 | dont maternité | 2 975 | -1,1% | 2 950 | -1,0% | 3 052 | 3 037 | -1,4% | 3 089 | -1,4% |
 | dont AT-MP | 4 965 | -1,5% | 4 891 | -1,5% | 4 891 | 4 859 | -0,7% | 4 877 | -0,7% |
+
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A
-
 <!-- p. 82 -->
-<!-- pied-page: 82 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 2.5 Les prestations maladie et AT-MP hors ONDAM
 
@@ -3369,7 +3273,6 @@ L’ensemble des indemnités journalières maternité et paternité ont représe
 
 <!-- p. 83 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 83 -->
 
 <!-- tableau id=p083-t054 pages=83 -->
 | Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) |
@@ -3378,35 +3281,31 @@ L’ensemble des indemnités journalières maternité et paternité ont représe
 | PRESTATIONS SOCIALES HORS ONDAM | 15 813 | 16 094 1,8 | 16 212 0,7 | 16 866 | 17 282 2,5 2,5 |  | 17 335 0,3 |
 | Prestations d'invalidité Prestations d'incapacité permanente (AT-MP) Préretraite amiante (ACAATA) IJ maternité et paternité Soins des étrangers (conventions internationales) Actions de prévention (hors INPES et FNPEIS FIR) Prestations légales décès Prestations extralégales Etablissements médico-sociaux à la charge de la CNSA Etablissements médico-sociaux PH hors OGD Autres prestations, provisions nettes et pertes sur créances | 5 426 4 334 486 3 009 832 356 163 123 905 31 147 | 5 612 3,4 4 325 -0,2 434 -10,8 2 975 -1,1 853 2,5 333 -6,6 111 -32,0 111 -9,6 1 119 23,6 36 16,1 185 25,5 | 5 807 3,5 4 305 -0,5 388 -10,7 2 950 -0,9 820 -3,8 349 4,7 94 -15,1 117 5,1 1 148 2,6 31 -13,9 203 10,0 | 6 028 4 305 388 3 052 822 395 98 122 1 401 44 211 | 6 326 4,9 4 310 0,1 348 -10,2 3 037 -0,5 840 2,1 399 1,0 103 5,0 122 0,1 1 542 10,0 44 0,0 211 -0,1 | 1,8 0,0 -0,2 -0,1 0,1 0,0 0,0 0,0 0,8 0,0 0,0 | 6 494 2,6 4 357 1,1 319 -8,3 3 089 1,7 855 1,8 400 0,3 104 0,8 122 0,0 1 340 -13,1 44 0,0 211 0,0 |
 | So rce:DSS/SDEPF/6A |  |  |  |  |  |  |  |
+
+- **Note** : afin d’assurer la comparabilité des exercices, le compte 2016 est présenté dans deux périmètres : la colonne « 2016 certifié » présente le compte sur le périmètre 2015 du régime général. La colonne « 2016 » permet d’analyser la prévision 2017 sur un champ PUMa.
 <!-- /tableau -->
 
-Note : afin d’assurer la comparabilité des exercices, le compte 2016 est présenté dans deux périmètres : la colonne « 2016 certifié » présente le compte sur le périmètre 2015 du régime général. La colonne « 2016 » permet d’analyser la prévision 2017 sur un champ PUMa.
-
-###### Tableau 2 ● Les pensions d’invalidité (en M€)
-
 <!-- tableau id=p083-t261 pages=83 -->
-Tableau 2 ● Les pensions d’invalidité (en M€)
+- **Titre** : Tableau 2 ● Les pensions d’invalidité (en M€)
 
 |  | 2016 2014 2015 2016 2017(p) 2018(p) certifié |
 | --- | --- |
 | MONTANTS NETS | 5 426 5 612 5 807 6 028 6 326 6 494 |
 | › Progession en valeur dont revalorisation dont effet volume dont réforme des retraites | 5,3% 3,4% 3,5% 4,9% 2,6% 0,8% 0,1% 0,1% 0,3% 0,8% 1,1% 0,9% 1,3% 1,9% 1,9% 3,4% 2,4% 2,0% 2,7% 0,0% |
+
+- **Source** : DSS/SDEPF/6A. Champ : CNAM, comptes certifies jusqu’en 2016, puis comptes PUMa ensuite. Cela conduit à ajouter aux comptes certifiés de la CNAM les prestations servies par le régime des salariés agricoles.
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A. Champ : CNAM, comptes certifies jusqu’en 2016, puis comptes PUMa ensuite. Cela conduit à ajouter aux comptes certifiés de la CNAM les prestations servies par le régime des salariés agricoles.
-
-###### Tableau 3 ● Les prestations d’incapacité permanente servies par la CNAM AT-MP (en M€)
-
 <!-- tableau id=p083-t395 pages=83 -->
-Tableau 3 ● Les prestations d’incapacité permanente servies par la CNAM AT-MP (en M€)
+- **Titre** : Tableau 3 ● Les prestations d’incapacité permanente servies par la CNAM AT-MP (en M€)
 
 |  | 2014 2015 2016 2017(p) 2018(p) |
 | --- | --- |
 | MONTANTS NETS 4 334 4 325 4 305 4 310 4 357 |  |
 | › Progression en valeur dont revalorisation dont effet volume* dont effet périmètre** | 0,8% -0,2% -0,5% 0,1% 1,1% 0,8% 0,1% 0,1% 0,3% 0,8% 0,0% -0,4% -0,5% -0,1% 0,1% 0,2% |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ##### 2.5 • Les prestations maladie et AT-MP hors ONDAM
 
@@ -3415,23 +3314,20 @@ Source : DSS/SDEPF/6A.
 ###### Tableau 4 ● Les indemnités journalières pour congés maternité, paternité et pour accueil de l’enfant
 
 <!-- tableau id=p083-t535 pages=83 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 2014 | 2015 % | 2016 % certifié | 2016 | 2017(p) % | 2018(p) % |
 | TOTAL INDEMNITES JOURNALIERES | 3 009 | 2 975 -1,1 | 2 950 -0,9 | 3 052 | 3 037 -0,5 | 3 089 1,7 |
 | IJ maternité IJ paternité et d'accueil de l'enfant | 2 786 223 | 2 756 -1,1 219 -1,9 | 2 734 -0,8 215 -1,6 | 2 824 228 | 2 810 -0,5 227 -0,2 | 2 858 1,7 231 1,6 |
+
+- **Source** : DSS/SDEPF/6A.
+- **Champ** : CNAM, comptes certifies jusqu’en 2016, puis comptes PUMa ensuite. Cela conduit à ajouter aux comptes certifiés de la CNAM les prestations servies par le régime des salariés agricoles.
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
-
-Champ : CNAM, comptes certifies jusqu’en 2016, puis comptes PUMa ensuite. Cela conduit à ajouter aux comptes certifiés de la CNAM les prestations servies par le régime des salariés agricoles.
-
-###### Tableau 5 ● Les charges liées aux fonds amiante dans les comptes de la CNAM AT-MP (en M€)
-
 <!-- tableau id=p083-t647 pages=83 -->
-Tableau 5 ● Les charges liées aux fonds amiante dans les comptes de la CNAM AT-MP (en M€)
+- **Titre** : Tableau 5 ● Les charges liées aux fonds amiante dans les comptes de la CNAM AT-MP (en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3444,7 +3340,6 @@ Tableau 5 ● Les charges liées aux fonds amiante dans les comptes de la CNAM A
 
 <!-- p. 84 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 84 -->
 
 ##### L’impact des fonds amiante sur le résultat de la CNAM-AT se stabiliserait en 2017
 
@@ -3468,7 +3363,6 @@ Pour 2017 et 2018, les prévisions de dépenses du FIVA s’élèvent respective
 
 <!-- p. 85 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 85 -->
 
 Encadré 1 ● Le fonds d'indemnisation des victimes de l'amiante (FIVA) Le fonds d’indemnisation des victimes de l’amiante (FIVA) a été mis en place par la LFSS 2001 et le décret d'application du 23 octobre 2001 pour prendre en charge l'indemnisation (en réparation intégrale de leurs préjudices) des personnes atteintes de maladies liées à l’amiante (contractées ou non dans un cadre professionnel). Le fonds prend en charge les maladies d'origine professionnelle occasionnées par l'amiante reconnues par la sécurité sociale, les maladies spécifiques figurant dans l'arrêté du 5 mai 2002 (pour lesquelles le constat vaut justification de l'exposition à l'amiante) et enfin toute maladie pour laquelle le lien avec une exposition à l'amiante est reconnu par le FIVA après analyse par la commission d'examen des circonstances de l'exposition à l'amiante. Les personnes atteintes de maladies professionnelles ou de maladies spécifiques peuvent demander à recevoir des acomptes avant la fixation de l’indemnisation. Le fonds est un établissement public qui a commencé à opérer à partir du 1er juillet 2002. Il instruit les dossiers et verse les indemnisations selon un barème qui se décompose en deux parties : l’indemnisation des préjudices patrimoniaux (préjudice économique) et l’indemnisation des préjudices extrapatrimoniaux. Par décision du conseil d’administration du FIVA, la partie extrapatrimoniale du barème du FIVA a été revalorisée de 8,7% pour les dossiers parvenant au FIVA après le 1er juin 2008.
 
@@ -3479,7 +3373,7 @@ Encadré 2 ● Le fonds de cessation anticipée d'activité des travailleurs de 
 ###### Tableau 6 ● Les Comptes du FCAATA
 
 <!-- tableau id=p085-t483 pages=85 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3494,7 +3388,7 @@ en millions d’euros
 ###### Tableau 7 ● Les Comptes du FIVA
 
 <!-- tableau id=p085-t601 pages=85 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- |
@@ -3512,12 +3406,11 @@ en millions d’euros
 | Investissements | 0,5 | 0,4 | 0,3 |
 | Variation du fonds de roulement | 67,2 | 95,7 | 113,2 |
 | Fonds de roulement N | 152,0 | 247,7 | 360,9 |
+
+- **Source** : FIVA jusqu'en 2017 - prévisions DSS/SDEPF/6C pour 2018.
 <!-- /tableau -->
 
-Sources : FIVA jusqu'en 2017 - prévisions DSS/SDEPF/6C pour 2018.
-
 <!-- p. 86 -->
-<!-- pied-page: 86 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 2.6 Les prestations de retraite
 
@@ -3545,12 +3438,11 @@ La contribution des effectifs de retraités à la progression des pensions de dr
 
 <!-- p. 87 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 87 -->
 
 ###### Tableau 1 ● Prestations légales de la branche vieillesse des régimes de base
 
 <!-- tableau id=p087-t077 pages=87 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3558,14 +3450,14 @@ en millions d’euros
 | Régimes de base | 219 176 1,7 | 222 791 1,6 |  | 226 307 1,6 | 232 225 | 2,6 |
 | Droits propres Droits dérivés Autres prestations nettes | 195 539 1,9 23 457 0,1 179 -19,5 | 199 091 1,8 23 496 0,2 204 14,0 | 89% 11% 0% | 202 653 1,8 23 515 0,1 139 -31,9 | 208 339 2,8 23 724 0,9 162 16,3 |  |
 | Source:DSS/SDEPF/6A–R | é imesderetraite |  |  |  |  |  |
-<!-- /tableau -->
 
-Note de lecture : - les autres prestations nettes incluent diverses prestations (veuvage, frais mandataires judiciaires, versement forfaitaire unique, paiements hors électroniques) et les dotations nettes aux provisions pour prestations légales ainsi que les pertes sur créances irrécouvrables.
+- **Lecture** : - les autres prestations nettes incluent diverses prestations (veuvage, frais mandataires judiciaires, versement forfaitaire unique, paiements hors électroniques) et les dotations nettes aux provisions pour prestations légales ainsi que les pertes sur créances irrécouvrables.
+<!-- /tableau -->
 
 ###### Tableau 2 ● Contribution des droits propres et des droits dérivés à l’évolution des prestations
 
 <!-- tableau id=p087-t218 pages=87 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -3573,16 +3465,15 @@ en points
 | › Droits propres | 1,7 | 1,6 | 1,6 | 2,5 |
 | › Droits dérivés | 0,0 | 0,0 | 0,0 | 0,1 |
 | › Autres prestations nettes | 0,0 | 0,0 | 0,0 | 0,0 |
+
+- **Source** : DSS/SDEPF/6A – Régimes de retraite
+- **Lecture** : la contribution des droits propres à l’évolution des prestations de retraite servies par les régimes de base a été de 1,6 point en 2016 (sur +1,6% d’évolution).
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A – Régimes de retraite
-
-Note de lecture : la contribution des droits propres à l’évolution des prestations de retraite servies par les régimes de base a été de 1,6 point en 2016 (sur +1,6% d’évolution).
 
 ###### Tableau 3 ● Contribution des différents facteurs à l’évolution des droits propres
 
 <!-- tableau id=p087-t372 pages=87 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -3590,11 +3481,10 @@ en points
 | › Revalorisation | 0,0 | 0,1 | 0,2 | 0,9 |
 | › Effectifs | 1,3 | 1,3 | 0,8 | 1,0 |
 | › Pension moyenne | 0,6 | 0,5 | 0,8 | 1,0 |
+
+- **Source** : DSS/SDEPF/6A – Régimes de retraite
+- **Lecture** : la revalorisation des pensions contribuera à hauteur de 0,2 point à l’évolution des droits propres servis par les régimes de base en 2017 (pour une évolution totale de +1,8%).
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A – Régimes de retraite
-
-Note de lecture : la revalorisation des pensions contribuera à hauteur de 0,2 point à l’évolution des droits propres servis par les régimes de base en 2017 (pour une évolution totale de +1,8%).
 
 ###### Graphique 1 ● Ratio cotisants sur retraités de la CNAV
 
@@ -3604,7 +3494,6 @@ Source : DSS/SDEPF/6A – CNAV
 
 <!-- p. 88 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 88 -->
 
 Malgré la hausse du nombre de départs, le nombre de nouveaux mois en paiement diminue légèrement, ce qui explique la stagnation de l’effet volume entre 2015 et 2016. Pour les personnes partant à l’âge légal, le nombre de nouveaux mois en paiement en 2016 est quasiment stable par rapport à 2015. En revanche, le nombre de nouveaux mois en paiement des personnes partant à l’âge du taux plein automatique diminue.
 
@@ -3617,7 +3506,7 @@ Enfin, la progression de la pension moyenne, hors revalorisation, portée par l�
 Encadré 1 ● La revalorisation des pensions La date de revalorisation avait été décalée du 1er janvier au 1er avril en 2009, puis au 1er octobre en 2014. Jusqu’en 2015, le coefficient de revalorisation des pensions était égal à l'évolution prévisionnelle des prix hors tabac pour l'année N corrigé, le cas échéant, de la révision de la prévision d’inflation de l’année N-1. Les références annuelles retenues pour calculer le coefficient relatif à l’année N étaient : la prévision d’inflation établie par la commission économique de la Nation, lorsque les pensions étaient revalorisées en avril, ou la prévision présentée dans le rapport économique, social et financier (RESF) accompagnant la loi de finances initiale, pour une revalorisation au 1er octobre. En 2014, la non revalorisation des pensions au 1er octobre, décidée lors de l’élaboration de la loi de financement rectificative pour la sécurité sociale de juillet 2014, a conduit à ne pas retenir de correctif entre l’inflation prévisionnelle de 2014 et l’inflation définitive constatée pour l’année 2015. Ainsi en 2015, le coefficient de revalorisation est égal uniquement à la prévision d’inflation du RESF annexé à la LFI pour 2016, soit 0,1%. L’article 57 de la LFSS pour 2016 modifie la méthode de calcul du coefficient de revalorisation. Au lieu de se fonder sur une prévision d’inflation qui entraîne des correctifs l’année suivante, la revalorisation est désormais fonction de l’évolution de la valeur moyenne des indices de prix mensuels (hors tabac) calculée sur les 12 derniers mois. Le coefficient de revalorisation correspond donc à l’évolution de la valeur moyenne de l’indice des prix à la consommation publié par l’INSEE calculée sur la période d’août N-1 à juillet N (par rapport à la valeur moyenne de l’indice sur la période août N-2 à juillet de l’année N-1). Il est à noter que l’allocation de solidarité aux personnes âgées continue d’être revalorisée au 1er avril, selon la valeur moyenne de l’indice des prix à la consommation publié par l’INSEE calculée sur la période de février N-1 à janvier N.
 
 <!-- tableau id=p088-t529 pages=88 -->
-Détail du calcul de la revalorisation des pensions
+- **Titre** : Détail du calcul de la revalorisation des pensions
 
 | En pourcentage |  | 2014 | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3641,7 +3530,6 @@ Le recul de l’âge minorerait encore fortement en 2017 la contribution des eff
 
 <!-- p. 89 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 89 -->
 
 ###### Encadré 2 ● Des flux de départ qui évoluent avec le relèvement de l’âge par génération
 
@@ -3667,7 +3555,6 @@ paiement * A partir du 1er juillet pour la génération 1951 Note de lecture : L
 
 <!-- p. 90 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 90 -->
 
 ###### Une année « creuse » pour les nouveaux mois mis en paiement en 2017
 
@@ -3695,14 +3582,11 @@ Ces pensions ne représentent qu’une petite fraction des pensions servies ; le
 
 <!-- p. 91 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 91 -->
 
 Encadré 3 ● La liquidation unique des régimes alignés (LURA) Les régimes alignés regroupent les régimes ayant adopté depuis 1973 des règles identiques au régime général pour le calcul des droits à la retraite : régimes des salariés agricoles (MSA salariés), des artisans et des commerçants (RSI). A compter du 1er juillet 2017, la mise en œuvre de la liquidation unique des régimes alignés (LURA) instaurée par la loi du 20 janvier 2014 conduit à analyser l’évolution des pensions de retraite servies par les trois régimes dans leur ensemble pour mieux appréhender leurs déterminants. En effet, la LURA implique qu’un assuré qui a cotisé au cours de sa vie active dans plus d’un régime aligné liquide la totalité de sa carrière au sein d’un de ces régimes alignés. Le régime qui assure la liquidation est le dernier régime d’affiliation. Cette réforme a vocation à simplifier les démarches pour les personnes polypensionnées (dépôt de dossier dans son dernier régime de référence). Elle conduit également à rendre plus lisibles les mécanismes de calcul de la pension et permet de traiter de manière identique les assurés monopensionnés et polypensionnés. La LURA modifie sensiblement les montants de pension moyenne, les effectifs et donc les dépenses des régimes concernés. En effet, en minorant les effectifs polypensionnés, la LURA conduit à une baisse des effectifs de retraités comptabilisés au sein de chaque régime (les retraités ne seront plus comptés plusieurs fois dans des régimes différents). De même, comme les pensions liquidées par chaque régime reflèteront la carrière effectuée dans l’ensemble des régimes alignés, les pensions à la liquidation seront sensiblement supérieures à une situation hors réforme (une seule pension sera versée par un régime unique contre deux ou trois pensions versées séparément auparavant). Ces effets indirects de la LURA conduisent à analyser davantage l’évolution des prestations de retraite au sein de l’ensemble des régimes de base plutôt que dans chaque régime pris individuellement. En prévoyant la liquidation dans un seul régime avec un calcul unique de la durée d’assurance, cette réforme génère au total des économies malgré des effets divergents. En effet, auparavant un assuré polypensionné pouvait avoir une durée d’assurance supérieure à la durée maximum en cumulant les durées d’assurance dans les trois régimes alignés, une durée alors utilisée comme dénominateur dans le calcul de la pension ; ce n’est plus le cas dans le cadre de la LURA. De même, alors qu’il était possible pour un individu de valider plus de 4 trimestres sur une année dans les trois régimes alignés, le nombre de trimestre ne peut dorénavant plus être supérieur à 4 avec la LURA. En revanche, un assuré polypensionné bénéficiera d’un regroupement de l’ensemble de sa carrière pour le calcul des 25 meilleures années et un polycotisant aux faibles revenus pourra valider des trimestres supplémentaires grâce à la totalisation des revenus annuels.
 
-###### Tableau 5 ● Les retraites anticipées pour carrières longues
-
 <!-- tableau id=p091-t422 pages=91 -->
-Tableau 5 ● Les retraites anticipées pour carrières longues
+- **Titre** : Tableau 5 ● Les retraites anticipées pour carrières longues
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3728,7 +3612,6 @@ Note de lecture : le tendanciel représente la situation actuelle après prise e
 
 <!-- p. 92 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 92 -->
 
 Malgré un ralentissement du nombre de départs en retraite anticipée (+4% contre +8% en 2016), l’effectif de bénéficiaires au régime général atteindrait son pic en 2017 (307 000 retraités en moyenne sur l’année).
 
@@ -3754,12 +3637,11 @@ Certains régimes ont, a contrario, une structure démographique jeune. C’est 
 
 <!-- p. 93 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 93 -->
 
 ###### Tableau 6 ● Prestations légales nettes des régimes de base
 
 <!-- tableau id=p093-t077 pages=93 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | Régime général Salariés agricoles RSI commerçants RSI artisans | 2015 › 110 635 5 763 3 882 3 485 | 2016 % Structure › 113 089 2,2 5 751 -0,2 3 878 -0,1 3 519 1,0 | 2016 % Structure › 51% 3% 2% 2% | 2017 (p) % › 115 114 1,8 5 764 0,2 3 923 1,2 3 588 2,0 | 2018 (p) % › 118 768 3,2 5 770 0,1 3 967 1,1 3 641 1,5 |
 | --- | --- | --- | --- | --- | --- |
@@ -3771,16 +3653,16 @@ en millions d’euros
 | Exploitants agricoles CNAVPL (régime de base) SASPA CNBF CAVIMAC | 7 816 1 374 609 141 195 | 7 574 -3,1 1 447 5,3 598 -1,9 150 6,3 186 -4,6 | 3% 1% 0% 0% 0% | 7 330 -3,2 1 518 4,9 595 -0,5 160 6,8 178 -4,2 | 7 154 -2,4 1 588 4,6 600 0,9 170 6,5 172 -3,6 |
 | Autres régimes de base | 10 135 | 9 954 -1,8 | 4% | 9 781 -1,7 | 9 684 -1,0 |
 | Ensemble des régimes de base | 219 176 | 222 791 1,6 |  | 226 307 1,6 | 232 225 2,6 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – Régimes de retraite
+- **Source** : DSS/SDEPF/6A – Régimes de retraite
+<!-- /tableau -->
 
 *dont Opéra de Paris, Comédie française, les Sapeurs-pompiers volontaires...
 
 ###### Tableau 7 ● Contribution des régimes à l’évolution de l’ensemble des prestations
 
 <!-- tableau id=p093-t383 pages=93 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -3790,9 +3672,9 @@ en points
 | › Fonction publique territoriale et hospitalière | 0,3 | 0,3 | 0,3 | 0,4 |
 | › MSA exploitants | -0,1 | -0,1 | -0,1 | -0,1 |
 | › Autres régimes de base | 0,1 | 0,1 | 0,1 | 0,1 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – Régimes de retraite
+- **Source** : DSS/SDEPF/6A – Régimes de retraite
+<!-- /tableau -->
 
 ###### Graphique 4 ● Répartition des prestations de retraite entre les différents régimes de base en 2016
 
@@ -3801,7 +3683,6 @@ Source : DSS/SDEPF/6A – Régimes de retraite
 Source : DSS/SDEPF/6A
 
 <!-- p. 94 -->
-<!-- pied-page: 94 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 2.7 Les prestations familiales
 
@@ -3833,12 +3714,11 @@ Toutes prestations confondues, l’effet net des mesures sur la dépense a été
 
 <!-- p. 95 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 95 -->
 
 ###### Tableau 1 ● Dépenses de prestations financées par la CNAF
 
 <!-- tableau id=p095-t080 pages=95 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3851,9 +3731,9 @@ en millions d’euros
 | ›› Allocation d'éduction de l'enfant handicapé Allocation de présence parentale Frais de tutelle des mineurs Autres prestations | 811,9 -1,6 71,4 5,1 60,5 3,0 123,5 5,0 | 883,8 8,9 75,9 6,3 58,8 -2,8 119,0 -3,6 | 935,5 5,8 80,6 6,1 66,9 13,8 113,3 -4,8 | 3% 0% 0% 0% | 986,5 5,4 85,9 6,6 69,1 3,2 113,8 0,4 |
 | Total des prestations légales financées par la CNAF* | 31 741,5 -1,8 | 31 542,2 -0,6 | 31 474,1 -0,2 | 100% | 31 647,0 0,5 |
 | › Aides au logement financées par la CNAF Majorations pour enfants à charge Prestations extralégales Frais de tutelle des majeurs Congé paternité TOTAL PRESTATIONS** FINANCEES PAR LA CNAF | 4 486,6 --4 704,0 0,9 4 956,7 6,4 315,8 2,8 272,6 -0,9 46 477,2 -9,5 | 174,7 -96,1 4 746,1 0,9 5 108,7 3,1 4,7 -98,5 268,6 -1,5 41 845,0 -10,0 | 19,8 -88,6 4 773,4 0,6 5 303,2 3,8 0,0 -100,0 268,0 -0,2 41 838,6 0,0 | 0% 11% 13% 0% 1% 100% | 20,0 0,9 4 859,2 1,8 5 588,4 5,4 0,0 0,0 272,1 1,5 42 386,8 1,3 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – CNAF. Champ : tous régimes, France entière, hors Mayotte.
+- **Source** : DSS/SDEPF/6A – CNAF. Champ : tous régimes, France entière, hors Mayotte.
+<!-- /tableau -->
 
 (*) Le total des prestations légales financées par la CNAF est présenté à périmètre 2016, afin d’en faciliter l’analyse. En effet, dans le cadre de la compensation à la sécurité sociale de la mise en œuvre des deux phases du pacte de responsabilité, près de 10 Md€ de dépenses auparavant financées par la CNAF ont été transférées au budget de l’Etat (APL en 2015, ALF et frais de tutelle des majeurs en 2016). (**) De plus, sont aussi présentées ici, à titre indicatif, les dépenses plus larges que les seules prestations légales : les majorations de pensions pour enfants à charge ainsi que le congé paternité sont comptablement des transferts de la branche famille vers les autres branches. Ces charges, ainsi que les prestations extralégales, sont analysées en fiche 4.5.
 
@@ -3923,7 +3803,6 @@ Champ : tous régimes, France entière hors Mayotte.
 
 <!-- p. 96 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 96 -->
 
 Cette réforme conserve le caractère universel des allocations familiales, avec 4,9 millions de bénéficiaires en 2016, mais conduit à une diminution de l’allocation moyenne (elle était de 2640 € en moyenne en 2015 contre 2560 € en 2016) en modulant les prestations reçues par les 10% des ménages les plus aisés.
 
@@ -3953,22 +3832,20 @@ La faible inflation constatée sur les années récentes a ainsi eu pour conséq
 
 <!-- p. 97 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 97 -->
 
 ###### Tableau 2 ● Contribution à l’évolution de la dépense, par prestation
 
 <!-- tableau id=p097-t077 pages=97 -->
-en points
+- **Titre** : en points
 
 |  | 2014 2015 2016 2017(p) 2018(p) |
 | --- | --- |
 | Prestations d'entretien Prestation d'accueil du jeune enfant (PAJE) Autres prestations | 1,3 -0,2 -0,6 1,0 1,0 -0,3 -1,6 -0,3 -1,4 -0,7 0,1 0,0 0,2 0,2 0,2 |
 | › Evolution du FNPF hors logement | 1,1% -1,8% -0,6% -0,2% 0,5% |
 
-Source : DSS/SDEPF/6A – CNAF.
+- **Source** : DSS/SDEPF/6A – CNAF.
+- **Champ** : tous régimes, France entière hors Mayotte.
 <!-- /tableau -->
-
-Champ : tous régimes, France entière hors Mayotte.
 
 Encadré 1 ● Méthodologie de la décomposition de l’évolution des prestations familiales Les prestations familiales sont exprimées en proportion de la base mensuelle des allocations familiales (BMAF, cf. tableau 2). L’effet prix mesure l’impact de sa revalorisation, pondéré toutefois par le SMIC s’agissant des prises en charge des cotisations du complément mode de garde qui suivent directement l’évolution des rémunérations des assistantes maternelles et gardes à domicile. La LFSS pour 2016 a modifié la méthode de calcul du coefficient de revalorisation de la BMAF. Afin d’améliorer la lisibilité des modalités de revalorisation et d’éviter à l’avenir des correctifs négatifs, la revalorisation suit désormais l’évolution de la valeur moyenne des indices de prix mensuels (hors tabac) calculée sur les 12 derniers mois. Le coefficient de revalorisation correspond donc dorénavant à l’évolution de la valeur moyenne de l’indice des prix à la consommation publié par l’Insee calculée sur la période de février N-1 à janvier N (par rapport à la valeur moyenne de l’indice sur la période février N-2 à janvier de l’année N-1). Tableau 2 ● Calcul du taux de revalorisation appliqué à la BMAF
 
@@ -3986,7 +3863,6 @@ Encadré 1 ● Méthodologie de la décomposition de l’évolution des prestati
 ##### 2.7 • Les prestations familiales
 
 <!-- p. 98 -->
-<!-- pied-page: 98 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 2.8 La gestion administrative
 
@@ -4026,7 +3902,6 @@ URSSAF ;
 
 <!-- p. 99 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 99 -->
 
 - l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la LMDE à la CNAM ;
 
@@ -4034,10 +3909,8 @@ URSSAF ;
 
 - la rationalisation des achats constitue également un vecteur d’économie de gestion.
 
-###### Tableau 1 ● Evolution 2015-2017 des dépenses de gestion du régime général (hors investissement)
-
 <!-- tableau id=p099-t189 pages=99 -->
-Tableau 1 ● Evolution 2015-2017  des dépenses de gestion du régime général (hors investissement)
+- **Titre** : Tableau 1 ● Evolution 2015-2017  des dépenses de gestion du régime général (hors investissement)
 
 | en millions d'euros | en millions d'euros › CNAMTS › 2015 | en millions d'euros › CNAMTS › 2016 | en millions d'euros › CNAMTS › 2017 (p) | en millions d'euros › CNAMTS › évol. 16-17 | en millions d'euros › CNAF › 2015 | en millions d'euros › CNAF › 2016 | en millions d'euros › CNAF › 2017 (p) | en millions d'euros › CNAF › évol. 16-17 | en millions d'euros › CNAVTS › 2015 | en millions d'euros › CNAVTS › 2016 | en millions d'euros › CNAVTS › 2017 (p) | en millions d'euros › CNAVTS › évol. 16-17 | en millions d'euros › ACOSS › 2015 | en millions d'euros › ACOSS › 2016 | en millions d'euros › ACOSS › 2017 (p) | en millions d'euros › ACOSS › évol. 16-17 | en millions d'euros › REGIME GENERAL › 2015 | en millions d'euros › REGIME GENERAL › 2016 | en millions d'euros › REGIME GENERAL › 2017 (p) | en millions d'euros › REGIME GENERAL › évol. 16-17 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4048,15 +3921,13 @@ Tableau 1 ● Evolution 2015-2017  des dépenses de gestion du régime général
 | TOTAL dépenses BRUTES hors investissement | 5 640 | 5 522 | 5 488 | -0,6% | 1977 | 1970 | 1994 | 1,3% | 909 | 1071 | 1068 | -0,3% | 1358 | 1376 | 1396 | 1,5% | 9885 | 9938 | 9946 | 0,1% |
 | TOTAL dépenses NETTES hors investissement | 5 096 | 4 947 | 4 953 | 0,1% | 1710 | 1735 | 1777 | 2,4% | 231 | 916 | 922 | 0,7% | 918 | 968 | 986 | 1,8% | 7955 | 8566 | 8637 | 0,8% |
 
-Source:DSS/SD4/4Aà artirdedonnéesCNAM CNAV CNAFetACOSS
+- **Source** : DSS/SD4/4Aà artirdedonnéesCNAM CNAV CNAFetACOSS
 <!-- /tableau -->
 
 Les dépenses brutes somment les dépenses de gestion administrative figurant dans les budgets de gestion des caisses nationales. Les dépenses nettes tiennent compte des recettes de gestion enregistrées par les organismes.
 
-###### Tableau 2 ● Evolution réelle des effectifs des branches du régime général (source : données CIASSP)
-
 <!-- tableau id=p099-t369 pages=99 -->
-Tableau 2 ● Evolution réelle des effectifs des branches du régime général (source : données CIASSP)
+- **Titre** : Tableau 2 ● Evolution réelle des effectifs des branches du régime général (source : données CIASSP)
 
 | ETP Moyen Annuel (CDI + CDD) REALISE source CIASSP sur données caisses | 2007 source CIASSP sur données caisses | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2015/2007 | 2015/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4068,7 +3939,7 @@ Tableau 2 ● Evolution réelle des effectifs des branches du régime général 
 | RG | 159 413 | 155 881 | 153 642 | 152 534 | 151 178 | 148 268 | 147 090 |  |  |
 | dont UGECAM |  |  |  |  |  |  |  | -8% | -5,6% |
 
-Note de lecture : les chiffres de la branche maladie intègrent les effectifs du réseau UGECAM (13 708 etpma cdi+cdd en 2015).
+- **Lecture** : les chiffres de la branche maladie intègrent les effectifs du réseau UGECAM (13 708 etpma cdi+cdd en 2015).
 <!-- /tableau -->
 
 ###### Une maîtrise des dépenses de personnel
@@ -4085,7 +3956,6 @@ L’amélioration du service rendu et de sa perception par les usagers constitue
 
 <!-- p. 100 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 100 -->
 
 ###### Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des branches du régime général
 
@@ -4121,7 +3991,6 @@ Après un ralentissement en 2014 lié au renouvellement de trois COG, qui s’es
 
 <!-- p. 101 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 101 -->
 
 ###### Graphique 1 ● Evolution 2007-2016 des dépenses de gestion du régime général (base 100 en 2007), hors investissements
 
@@ -4138,7 +4007,6 @@ Source : DSS/SD4/4A à partir de données CNAM, CNAV, CNAF et ACOSS
 Source : DSS/SD4/4A à partir de données CNAM, CNAV, CNAF et ACOSS
 
 <!-- p. 102 -->
-<!-- pied-page: 102 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 2.9 L’action sociale et la prévention
 
@@ -4168,26 +4036,21 @@ Au sein de ces 6,2 Md€, il faut distinguer les dépenses d’investissement, q
 
 <!-- p. 103 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 103 -->
-
-###### Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement pour 2017
 
 <!-- tableau id=p103-t084 pages=103 -->
-Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement pour 2017
+- **Titre** : Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement pour 2017
 
 | en milllions d'euros | dépenses d'intervention | dépenses d'investissement | total |
 | --- | --- | --- | --- |
 | Action sanitaire et sociale | 5 940 | 252 | 6 192 |
 | Prévention | 377 |  | 377 |
 | Total | 6 317 | 252 | 6 569 |
+
+- **Source** : DSS/SD4/4A à partir de données CNAM, CNAV et CNAF
 <!-- /tableau -->
 
-Source : DSS/SD4/4A à partir de données CNAM, CNAV et CNAF
-
-###### Tableau 2 ● Evolution des dépenses d’action sociale et de prévention 2009-2017
-
 <!-- tableau id=p103-t248 pages=103 -->
-Tableau 2 ● Evolution des dépenses d’action sociale et de prévention 2009-2017
+- **Titre** : Tableau 2 ● Evolution des dépenses d’action sociale et de prévention 2009-2017
 
 | en milllions d'euros | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |  | Evol 15-16 2017 (p) Evol 16-17 (p) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4202,10 +4065,9 @@ Tableau 2 ● Evolution des dépenses d’action sociale et de prévention 2009-
 | ASS & Prévention y compris investissement |  |  |  |  |  |  |  |  |  |  |  |
 | Total régime général | 5 109 | 5 231 | 5 475 | 5 852 | 5 812 | 5 956 | 6 185 | 6 331 | 2,4% | 6 569 | 3,8% |
 
-Source:DSS/SD4/4Aà artirdedonnéesCNAM CNAVetCNAF
+- **Source** : DSS/SD4/4Aà artirdedonnéesCNAM CNAVetCNAF
+- **Lecture** : En 2016, la CNSA s’est substituée à la CNAV pour recevoir les produits de la CSG conformément à l’article L245-16 CSS. Afin de garantir une neutralité financière, la contribution versée à la CNSA par la CNAV a été supprimée (article L14-10-4 modifié du CASF) et le FNASSPA n’intègre donc plus cette contribution entraînant un écart de périmètre avec l’année 2015 de 44,6M€. En 2013, une partie des dépenses budgétaires du FNASS de la CNAV sont neutralisées, entraînant un écart de périmètre avec l’année 2012 de 40M€. Ce changement de périmètre budgétaire est sans effet au plan comptable. En 2010, le FNASS de la CNAM connaît un changement de périmètre avec la sortie des enveloppes financières destinées à la formation des praticiens, transférées au fonds d’actions conventionnelles (FAC)
 <!-- /tableau -->
-
-Note de lecture : En 2016, la CNSA s’est substituée à la CNAV pour recevoir les produits de la CSG conformément à l’article L245-16 CSS. Afin de garantir une neutralité financière, la contribution versée à la CNSA par la CNAV a été supprimée (article L14-10-4 modifié du CASF) et le FNASSPA n’intègre donc plus cette contribution entraînant un écart de périmètre avec l’année 2015 de 44,6M€. En 2013, une partie des dépenses budgétaires du FNASS de la CNAV sont neutralisées, entraînant un écart de périmètre avec l’année 2012 de 40M€.  Ce changement de périmètre budgétaire est sans effet au plan comptable. En 2010, le FNASS de la CNAM connaît un changement de périmètre avec la sortie des enveloppes financières destinées à la formation des praticiens, transférées au fonds d’actions conventionnelles (FAC)
 
 ###### Graphique 1 ● Evolution des dépenses d’action sociale et de prévention (hors investissement, base 100 en 2009)
 
@@ -4217,7 +4079,6 @@ Note de lecture : En 2016, la CNSA s’est substituée à la CNAV pour recevoir 
 
 <!-- p. 104 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 104 -->
 
 Les dépenses 2016 d’action sociale de la CNAF s’inscrivent dans le cadre de la convention d’objectifs et de gestion (COG) de la branche famille pour la période 2013-2017.
 
@@ -4241,7 +4102,6 @@ La plus forte dynamique en valeur (+6,3 M€) concerne cette année encore l’h
 
 <!-- p. 105 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 105 -->
 
 Dans le cadre de la COG CNAM 2014-2017, la branche maladie déploie sa politique d’action sanitaire et sociale pour faciliter l’accès aux soins des populations les plus fragiles et contribuer ainsi à réduire les inégalités sociales de santé. Au travers d’aides financières individuelles, notamment des aides additionnelles à l’aide légale pour l’acquisition d’une complémentaire santé, l’action sanitaire et sociale vise à réduire les freins financiers à l’accès aux soins. La CNAM poursuit sa politique d’aide au retour et au maintien à domicile à travers des aides et un accompagnement social des personnes malades en sortie d’hospitalisation. Elle continue également ses actions de prévention de la désinsertion professionnelle pour les assurés en arrêt de travail ou en situation de handicap.
 
@@ -4262,7 +4122,6 @@ Les dépenses de prévention de la branche maladie pour 2017 devraient s’élev
 ## 3. ECLAIRAGES
 
 <!-- p. 108 -->
-<!-- pied-page: 108 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 3.1 Le financement des établissements et services médico-sociaux par l’assurance maladie et la CNSA
 
@@ -4290,7 +4149,6 @@ Entre 2010 et 2013, l’OGD arrêté pour les établissements et services médic
 
 <!-- p. 109 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 109 -->
 
 ###### Graphique 1 ● OGD et ONDAM médico-social réalisés de 2010 à 2016, en M€
 
@@ -4315,9 +4173,9 @@ OGD réalisé
 | 16 489 |
 | › 15 839 15 118 |
 | 2010 2011 2012 2013 2014 2015 2016 |
-<!-- /tableau -->
 
-Source : budgets de la CNSA, traitement DSS Note : lorsque l’OGD réalisé est inférieur à la somme des ressources prévues pour le couvrir (de 2011 à 2013), la situation est excédentaire, créant ainsi des réserves. A l’inverse, lorsque l’OGD est supérieur (en 2010 et de 2014 à 2016), la situation est déficitaire conduisant à diminuer les réserves. Les nombres entre parenthèses représentent la surconsommation de l’OGD si ce nombre est négatif ou la sous-consommation de l’OGD s’il est positif.
+- **Source** : budgets de la CNSA, traitement DSS Note : lorsque l’OGD réalisé est inférieur à la somme des ressources prévues pour le couvrir (de 2011 à 2013), la situation est excédentaire, créant ainsi des réserves. A l’inverse, lorsque l’OGD est supérieur (en 2010 et de 2014 à 2016), la situation est déficitaire conduisant à diminuer les réserves. Les nombres entre parenthèses représentent la surconsommation de l’OGD si ce nombre est négatif ou la sous-consommation de l’OGD s’il est positif.
+<!-- /tableau -->
 
 ###### Graphique 3 ● Ecart entre OGD réalisé et arrêté de 2010 à 2016, en M€
 
@@ -4517,7 +4375,6 @@ Source : CNSA, données à périmètre courant Note : CPOM = contrat pluriannuel
 
 <!-- p. 110 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 110 -->
 
 Afin d’ajuster le mieux possible le niveau des ressources aux besoins et capacités d’investissements, plusieurs mécanismes ont été mis en place, avec, dès 2011, la gestion de l’OGD en crédits de paiement, permettant ainsi une meilleure adéquation de la programmation budgétaire aux ouvertures effectives de places de l’année, la publication plus précoce de la circulaire budgétaire, et le déploiement d’un outil de gestion partagé entre les agences régionales de santé (ARS) et la CNSA pour la tarification des ESMS (harmonisation et partage de l'information ou HAPI), afin d’assurer un suivi plus fin des dotations, réconciliant ainsi les dépenses de fonctionnements au niveau local et la préparation budgétaire au niveau central.
 
@@ -4651,14 +4508,12 @@ Note : les SAMSAH, MAS et FAM sont également financés pour partie par le conse
 
 <!-- p. 111 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 111 -->
 
 Encadré 1 ● Réforme du financement des EHPAD Avant la réforme, le financement des EHPAD reposait sur une convention tripartite, conclue pour une durée de cinq ans, composée d’un : o tarif hébergement (60% des charges totales de l’EHPAD) composé des prestations d’administration générale, d’hôtellerie, de restauration, d’entretien et d’animation ; ce tarif est à la charge du patient, mais peut être acquitté, de façon totale ou partielle, par l’aide sociale départementale ou l’allocation logement ; o tarif dépendance (15% des charges de l’EHPAD) recouvrant les prestations d’aide et de surveillance nécessaires à l’accomplissement des actes de la vie courante ; son montant est arrêté par le conseil général et fonction du niveau de dépendance du résident selon la grille autonomie gérontologie-groupe iso-ressources (AGGIR) ; il est financé par l’allocation personnalisée d’autonomie (APA) pour les personnes dépendantes (GIR 1 à 4), et par le patient ou l’aide sociale départementale, pour ce qui relève du ticket modérateur, pour les personnes moins dépendantes (GIR 5 et 6) ; o tarif soins (25% des charges de l’EHPAD), versé par l’assurance maladie à l’établissement sous forme de dotation globale calculée sur la base d’une équation tarifaire nationale qui tient compte notamment de la patientèle de chaque établissement (charge en soins des résidents) ; ce tarif est donc fonction du GIR moyen pondéré soins (GMPS) basé sur deux grilles d’évaluation AGGIR, fonction du degré d’autonomie des résidents accueillis dans l’établissement, et PATHOS, fonction des soins médico-techniques qui leur sont requis compte tenu de leurs pathologies. L’EHPAD peut choisir entre le tarif de soins partiel, intégrant le salaire du médecin coordinateur, des infirmiers et 70% du salaire des aides-soignants et aides médico-psychologiques, ainsi que les dispositifs médicaux, et le tarif de soins global, qui comprend en plus la rémunération des médecins généralistes libéraux ou auxiliaires médicaux salariés ou libéraux et les examens de biologie et radiologie. A compter du 1er janvier 2017, une réforme de la contractualisation et de la tarification des EHPAD est prévue dans le cadre de la loi d’adaptation de la société au vieillissement (cf. article 58 et décrets n° 2016-1814 et n° 2016-1815 du 21 décembre 2016). La partie contractualisation de la réforme La réforme prévoit que le contrat pluriannuel d'objectifs et de moyens (CPOM) devienne obligatoire pour tous les EHPAD d’ici 2021, en se substituant à la convention tripartite pluriannuelle actuelle. Ce contrat, conclu tous les cinq ans entre le conseil départemental, l’agence régionale de santé (ARS) et les gestionnaires, peut concerner plusieurs EHPAD d’un même département, voire d’un territoire plus large au sein d'une même région, sous réserve de l’accord des conseils départementaux concernés. Afin de décloisonner l’offre, ce contrat peut également couvrir d’autres types d’établissements et services sociaux et médico-sociaux relevant d’un même gestionnaire. Le CPOM fixe les obligations respectives des signataires et leurs modalités de suivi et définit des objectifs, notamment en matière d'activité, de qualité de prise en charge et d'accompagnement. La partie tarification de la réforme La réforme de la tarification des EHPAD porte sur le soin et la dépendance, via un passage à un financement forfaitaire. Une période de transition de sept ans est prévue afin d’harmoniser progressivement le niveau de financement des soins dans les établissements, qui apparaît aujourd’hui assez hétérogène. Ce financement forfaitaire repose sur : o une équation tarifaire tenant compte du niveau de perte d’autonomie et du besoin en soins des résidents, via les outils AGGIR et PATHOS*, pour la partie liée à l’hébergement permanent ; des financements complémentaires sont prévus pour les autres modalités d’accueil, notamment pour l’accueil temporaire ; o un forfait pour le financement de la dépendance, prenant en compte le niveau de dépendance moyen des résidents de l’établissement. Par ailleurs, à compter de 2018, l’article 58 de la loi relative à l’adaptation de la société au vieillissement prévoit la possibilité pour les ARS de moduler la dotation annuelle en fonction de l’activité de l’établissement dans les cas où celle-ci apparaîtrait insuffisante au regard de sa capacité d’accueil. Cette réforme prévoit également chaque année la mise en place d’un état prévisionnel des recettes et des dépenses (EPRD) par les EHPAD, dès le 1er janvier 2017, qui doit servir de fondement au dialogue de gestion entre les gestionnaires d’EHPAD et les ARS. * Un travail de refonte de l’outil PATHOS a débuté en 2016. Ce dernier consiste à mettre à jour les algorithmes qui permettent de calculer les dépenses de soins de l’établissement, et in fine, la tarification de l’EHPAD. La révision vise une meilleure prise en compte de certains besoins, dont ceux relatifs à la prévention, aux pratiques thérapeutiques non médicamenteuses et à l’évolution des pathologies en EHPAD, notamment les troubles du comportement.
 
 ##### 3.1 • Le financement des établissements et services médico-sociaux par l’assurance maladie et la CNSA
 
 <!-- p. 112 -->
-<!-- pied-page: 112 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 3.2 Les infirmiers libéraux : démographie, activité et recours aux soins
 
@@ -4741,7 +4596,6 @@ La croissance des remboursements tient également à une prise en charge de ces 
 
 <!-- p. 113 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 113 -->
 
 Parallèlement, la croissance des actes en rapport avec une ALD (sans ticket modérateur) a entraîné une hausse du taux de prise en charge moyen par l’assurance maladie de 92,4% en 2010 à 93,3% en 2016.
 
@@ -4819,7 +4673,6 @@ Source : CNAMTS – traitement DSS/6B, champ : Infirmiers libéraux –  France 
 
 <!-- p. 114 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 114 -->
 
 ###### Les soins concernent le plus souvent des patients âgés souffrant de diabète, de maladies cardiovasculaires ou neurodégénératives
 
@@ -4923,7 +4776,6 @@ Source : CNAMTS - EGB - traitement DSS/6B, champ : Régime général – France 
 
 <!-- p. 115 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 115 -->
 
 ###### Encadré 1 ● Le métier d’infirmier libéral
 
@@ -4940,7 +4792,6 @@ Carte de zonage infirmier à août 2017
 Source : CartoSanté – ARS – SNIIRAM Code couleur du zonage : Rouge – très sous dotée, jaune – sous dotée, blanc – intermédiaire, vert – sur-dotée bleu-  très sur-dotée L’avenant 2, de juillet 2011, porte sur le régime des avantages complémentaires de vieillesse. L’avenant 3, de novembre 2011, consolide les mesures initiées par l’avenant 1. Le contrat solidarité santé est transformé en contrat incitatif, les activités réalisées à domicile sont valorisées et les conditions d’installation en libéral facilitées. L’avenant 4, de décembre 2013, insiste sur la mise en place de la télétransmission et octroi la prise en charge des cotisations sociales pour les revenus des infirmiers conventionnés tirés de leur activité libérale rémunérée par les structures.
 
 <!-- p. 116 -->
-<!-- pied-page: 116 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 3.3 Evolution récente des dépenses de médicaments sous Autorisation Temporaire d’Utilisation
 
@@ -4974,7 +4825,6 @@ Les ATU sont accordées pour une durée qui ne peut pas excéder un an mais elle
 
 <!-- p. 117 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 117 -->
 
 ###### Graphique 1 ● Evolution du nombre d’inscriptions et du nombre de sortie du dispositif ATU depuis 2012
 
@@ -5079,7 +4929,6 @@ L’article 51 de la LFSS 2017 a complété ce dispositif : désormais, à l’i
 
 <!-- p. 118 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 118 -->
 
 ##### Une dépense fonction des innovations thérapeutiques
 
@@ -5107,7 +4956,6 @@ Au premier semestre 2017, la dépense des médicaments sous ATU/Post-ATU en rét
 
 <!-- p. 119 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 119 -->
 
 ###### Graphique 3 ● Montants remboursés depuis 2014 pour les médicaments sous ATU/Post-ATU en rétrocession
 
@@ -5160,10 +5008,8 @@ Note de Lecture : En 2016, la dépense des médicments sous ATU administrés à 
 
 Note de lecture : En 2016, la dépense des médicaments sous ATU inscrits en rétrocession s’élève à 1Md€ dont 400M€ pour les médicaments utilisés dans le traitement du de l’hépatite C. (Source : Rétroced’AM 2013-2016 tous régimes)
 
-###### Tableau 1 ● Top 5 des médicaments sous ATU, administrés aux patients hospitalisés, tirant le plus l’évolution des remboursements à la hausse en 2016
-
 <!-- tableau id=p119-t343 pages=119 -->
-Tableau 1 ● Top 5 des médicaments sous ATU, administrés aux patients hospitalisés, tirant le plus l’évolution des remboursements à la hausse en 2016
+- **Titre** : Tableau 1 ● Top 5 des médicaments sous ATU, administrés aux patients hospitalisés, tirant le plus l’évolution des remboursements à la hausse en 2016
 
 | Rang | Libellé UCD | Date d'entrée en vigueur sous ATU | Indemnité ATU (HT) | Croissance de la dépense (M€) | Dépense (M€) | Part de la dépense |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5174,9 +5020,9 @@ Tableau 1 ● Top 5 des médicaments sous ATU, administrés aux patients hospita
 | 5 | Blincyto Traitement de la Leucémie aiguë | oct.-14 | 2 826 € | 10,0 | 10,0 | 2,1% |
 | Total des 5 premiers médicaments sous ATU |  |  |  | 315,8 | 422,4 | 89,7% |
 | Total des médicaments sous ATU |  |  |  | 326,9 | 470,7 | 100,0% |
-<!-- /tableau -->
 
-Note de lecture : Opdivo, ayant obtenu une ATU fin décembre 2014 a connu une croissance de sa dépense de 210M€ entre 2015 et 2016. En 2016, il représente 55% de la dépense totale des médicaments sous ATU. L’indemnité fixée par le laboratoire exploitant s’élevait à 1425€. Tableau 2 ● Top 5 des médicaments sous ATU, inscrits en rétrocession, tirant le plus l’évolution des remboursements à la hausse en 2016
+- **Lecture** : Opdivo, ayant obtenu une ATU fin décembre 2014 a connu une croissance de sa dépense de 210M€ entre 2015 et 2016. En 2016, il représente 55% de la dépense totale des médicaments sous ATU. L’indemnité fixée par le laboratoire exploitant s’élevait à 1425€. Tableau 2 ● Top 5 des médicaments sous ATU, inscrits en rétrocession, tirant le plus l’évolution des remboursements à la hausse en 2016
+<!-- /tableau -->
 
 <!-- tableau id=p119-t572 pages=119 -->
 | Rang Libellé UCD | Date d'entrée en vigueur sous ATU | Indemnité ATU (HT) | Croissance de la dépense (M€) | Dépense (M€) | Part de la dépense |
@@ -5188,12 +5034,11 @@ Note de lecture : Opdivo, ayant obtenu une ATU fin décembre 2014 a connu une cr
 | Qizenday 5 Traitement de la sclérose en plaque | juin-16 | 1 800 € | 11,3 | 11,3 | 2,2% |
 | Total des 5 premiers médicaments sous ATU/Post ATU |  |  | 141,7 | 213,4 | 41,3% |
 | Total des médicaments sous ATU/Post ATU |  |  | 9,2 | 516,1 | 100,0% |
+
+- **Lecture** : Okambi, ayant obtenu une ATU en octobre 2015 a connu une croissance de sa dépense de 57,5M€ entre 2015 et 2016. En 2016, il représente 11% de la dépense totale des médicaments sous ATU.
 <!-- /tableau -->
 
-Note de lecture : Okambi, ayant obtenu une ATU en octobre 2015 a connu une croissance de sa dépense de 57,5M€ entre 2015 et 2016. En 2016, il représente 11% de la dépense totale des médicaments sous ATU.
-
 <!-- p. 120 -->
-<!-- pied-page: 120 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 3.4 Le reste à charge des parents ayant recours à un mode de garde formel
 
@@ -5221,12 +5066,9 @@ Les familles bénéficient en outre d’un crédit d’impôt équivalent à 50%
 
 <!-- p. 121 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 121 -->
-
-###### Tableau 1 ● Récapitulatif des aides directes compensant les dépenses liées à la garde d’enfant
 
 <!-- tableau id=p121-t077 pages=121 -->
-Tableau 1  ●  Récapitulatif des aides directes compensant les dépenses liées à la garde d’enfant
+- **Titre** : Tableau 1  ●  Récapitulatif des aides directes compensant les dépenses liées à la garde d’enfant
 
 | AIDES DIRECTES | EAJE | Str PAJE | Ass mat | GED | conditions personnelles | calcul | versement | prise en compte ressources | prise en compte âge des enfants | montant min / max |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5364,7 +5206,6 @@ RAC : reste à charge ; CI : crédit d’impôt ; CMG ED : CMG « emploi direct 
 
 <!-- p. 122 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 122 -->
 
 ##### Le taux d’effort associé à chaque mode de garde est variable selon la situation théoriquement envisagée, excepté pour la garde en EAJE
 
@@ -5390,7 +5231,6 @@ Les restes à charge bruts supportés par les familles croissent globalement ave
 
 <!-- p. 123 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 123 -->
 
 ###### Encadré 1 ● Les hypothèses des « cas-types » du coût de la garde
 
@@ -5411,7 +5251,6 @@ CB : couple biactif ; PI : parent isolé Note de lecture : Le taux d’effort su
 Source : Echantillon national des allocataires 2015 ; calcul DSS/SDEPF/6C. (*) Avant déduction du crédit d'impôt et de la déduction forfaitaire de 2€ par heure travaillée pour la GED uniquement. Note de lecture : 17% des allocataires du CMG AM ont un niveau de vie avant redistribution appartenant au 5ème décile de la distribution calculée pour l’ensemble de la population. La dépense mensuelle de garde restant à leur charge est de 140€ en moyenne (avant déduction du crédit d'impôt en n+1).
 
 <!-- p. 124 -->
-<!-- pied-page: 124 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 3.5 Le minimum vieillesse
 
@@ -5443,12 +5282,9 @@ Les titulaires de l’ASPA percevaient en moyenne une allocation de 1 260 € pa
 
 <!-- p. 125 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 125 -->
-
-###### Table 1 ● Répartition par sexe et situation conjugale des bénéficiaires du minimum vieillesse et part des bénéficiaires dans la population totale de 61 ans ou plus.
 
 <!-- tableau id=p125-t098 pages=125 -->
-Table 1  ●  Répartition par sexe et situation conjugale des bénéficiaires du minimum vieillesse et part des bénéficiaires dans la population totale de 61 ans ou plus.
+- **Titre** : Table 1  ●  Répartition par sexe et situation conjugale des bénéficiaires du minimum vieillesse et part des bénéficiaires dans la population totale de 61 ans ou plus.
 
 | Isolés | Répartition des bénéficiaires | Répartition des bénéficiaires › Femmes | Répartition des bénéficiaires › Ensemble | Répartition des bénéficiaires › En couple › Hommes | Répartition des bénéficiaires › En couple › Femmes | Répartition des bénéficiaires › En couple › Ensemble | Répartition des bénéficiaires › Ensemble › Hommes | Répartition des bénéficiaires › Ensemble › Femmes | Répartition des bénéficiaires › Ensemble | Part dans la population de + 61 ans › Ensemble › Hommes | Part dans la population de + 61 ans › Ensemble › Femmes | Part dans la population de + 61 ans › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5462,16 +5298,13 @@ Table 1  ●  Répartition par sexe et situation conjugale des bénéficiaires d
 | Ensemble | 22,5 | 50,5 | 73,0 | 21,8 | 5,2 | 27,0 | 44,3 | 55,7 | 100,0 | 3,6 | 3,5 | 3,5 |
 |  | (30,8) | (69,2) | (100,0) | (80,7) | (19,3) | (100,0) |  |  |  |  |  |  |
 | (Effectifs) | 124 600 | 279 600 | 404 200 | 120 800 | 28 800 | 149 600 | 245 400 | 308 400 | 553 800 |  |  |  |
+
+- **Source** : Enquête de la Drees sur les allocations du minimum vieillesse au 31 décembre 2015
+- **Lecture** : 73 % des allocataires du minimum vieillesse sont des personnes seules (célibataires, veuves ou divorcées). Parmi les allocataires isolés, 69,2 % sont des femmes. Par ailleurs, 3,5 % des femmes âgées de 61 ans et plus bénéficiaient d’une allocation minimum vieillesse.
 <!-- /tableau -->
 
-Source: Enquête de la Drees sur les allocations du minimum vieillesse au 31 décembre 2015
-
-Note de lecture : 73 % des allocataires du minimum vieillesse sont des personnes seules (célibataires, veuves ou divorcées). Parmi les allocataires isolés, 69,2 % sont des femmes. Par ailleurs, 3,5 % des femmes âgées de 61 ans et plus bénéficiaient d’une allocation minimum vieillesse.
-
-###### Table 2 ● Titulaires de l'ASPA classés selon le montant de l'allocation perçue au 4e trimestre
-
 <!-- tableau id=p125-t286 pages=125 -->
-Table 2  ● Titulaires de l'ASPA classés selon le montant de l'allocation perçue au 4e trimestre
+- **Titre** : Table 2  ● Titulaires de l'ASPA classés selon le montant de l'allocation perçue au 4e trimestre
 
 | Montant trimestriel de l'allocation perçue | Isolés (%) › Hommes | Isolés (%) › Femmes | Isolés (%) › Ensemble | En couple (%) › Hommes | En couple (%) › Femmes | En couple (%) › Ensemble | Ensemble (%) › Hommes | Ensemble (%) › Femmes | Ensemble (%) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5486,11 +5319,10 @@ Table 2  ● Titulaires de l'ASPA classés selon le montant de l'allocation per�
 | Total | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
 | Montant moyen | 1270 | 1170 | 1210 | 1450 | 1170 | 1400 | 1350 | 1170 | 1260 |
 | Montant médian | 1250 | 1050 | 1150 | 1450 | 1050 | 1350 | 1350 | 1050 | 1250 |
+
+- **Source** : Enquête de la Drees sur les allocations du minimum vieillesse au 31 décembre 2015
+- **Lecture** : 73 % des allocataires du minimum vieillesse sont des personnes seules (célibataires, veuves ou divorcées). Parmi les allocataires isolés, 69,2 % sont des 3,5 % des femmes âgées de 61 ans et plus bénéficiaient d’une allocation minimum vieillesse.
 <!-- /tableau -->
-
-Source: Enquête de la Drees sur les allocations du minimum vieillesse au 31 décembre 2015
-
-Note de lecture : 73 % des allocataires du minimum vieillesse sont des personnes seules (célibataires, veuves ou divorcées). Parmi les allocataires isolés, 69,2 % sont des 3,5 % des femmes âgées de 61 ans et plus bénéficiaient d’une allocation minimum vieillesse.
 
 ###### Graphique 2 ● Evolution du nombre de bénéficiaires du minimum vieillesse au 31 décembre
 
@@ -5546,7 +5378,6 @@ Note : la part des bénéficiaires parmi les personnes âgées de 65 ans et plus
 
 <!-- p. 126 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 126 -->
 
 ##### Avec l’arrivée de la génération du baby-boom à la retraite depuis 2006, le nombre de bénéficiaires, historiquement en baisse, tend à se stabiliser
 
@@ -5572,7 +5403,6 @@ Les allocations sont dans un premier temps servies par les caisses de retraites 
 
 <!-- p. 127 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 127 -->
 
 Encadré 1  ●  La revalorisation des allocations du minimum vieillesse Jusqu’en 2003, le montant du minimum vieillesse et le plafond de ressources étaient fixés par décret, sans règle automatique de revalorisation, mais dans les faits, leur revalorisation était alignée depuis 1984 à celle appliquée aux pensions, à l’exception de trois « coups de pouce » (1996, 1999 et 2000). La réforme des retraites de 2003 a officiellement introduit le mécanisme d’indexation annuel du minimum vieillesse aux mêmes dates et aux mêmes taux que les pensions de retraite. Une revalorisation exceptionnelle est intervenue entre 2009 et 2012 pour les allocataires seuls. Depuis la loi du 20 janvier 2014, les règles d’indexation sont semblables à celles appliquées aux pensions d’invalidité. Contrairement aux pensions dont la revalorisation a été décalée au 1er octobre, le minimum vieillesse continue à être revalorisé au 1er avril de chaque année. Toutefois, une revalorisation exceptionnelle a de nouveau été octroyée en octobre 2014. La revalorisation des pensions étant indexée sur l’évolution des prix à la consommation hors tabac, les multiples « coups de pouce » accordés depuis 1996 ont conduit à améliorer le pouvoir d’achat des bénéficiaires du minimum vieillesse. L’amélioration est particulièrement importante pour les allocataires seuls pour lesquels le montant a été fortement revalorisé entre 2009 et 2012. Depuis 1990, le pouvoir d’achat des bénéficiaires seuls a augmenté de 21,6 % contre 5,2 % pour les couples bénéficiaires. Evolution du minimum vieillesse, des pensions de retraite au régime général et de l’indice des prix
 
@@ -5612,9 +5442,9 @@ Source: CNAV; INSEE; DREES; calcul DSS. Note : Le pic observé en 2008 s’expli
 |  | janv.-96 janv.-99 janv.-00 avr.-09 avr.-10 avr.-11 avr.-12 oct.-14 |
 | --- | --- |
 | Minimum vieillesse - 1 allocataire Minimum vieillesse - 2 allocataires Pensions | 2,1% 2,0% 1,0% 6,9% 4,7% 4,7% 4,7% 1,0% 2,1% 2,0% 1,0% 1,0% 0,9% 2,1% 2,1% 1,0% 2,0% 1,2% 0,5% 1,0% 0,9% 2,1% 2,1% 0,0% |
-<!-- /tableau -->
 
-Source: CNAV; calcul DSS. Note : i) La revalorisation du minimum vieillesse en octobre 2014 est ainsi une revalorisation exceptionnelle ; ii) le taux de revalorisation de 2009 est exprimé hors prime exceptionnelle de 2008 (200 € pour une personne seule et de 400 € pour un couple).
+- **Source** : CNAV; calcul DSS. Note : i) La revalorisation du minimum vieillesse en octobre 2014 est ainsi une revalorisation exceptionnelle ; ii) le taux de revalorisation de 2009 est exprimé hors prime exceptionnelle de 2008 (200 € pour une personne seule et de 400 € pour un couple).
+<!-- /tableau -->
 
 ###### Graphique 3 ● Prise en charge des prestations FSV au titre du minimum vieillesse
 
@@ -5673,7 +5503,6 @@ Source : FSV, Rapports CCSS, calcul DSS
 Note de lecture : En 2016, les prestations du minimum vieillesse prise en charge par le FSV étaient de 3,1Md €, ce qui correspond à environ 1 % de l’ensemble des prestations légales de la branche vieillesse.
 
 <!-- p. 128 -->
-<!-- pied-page: 128 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 3.6 La sous-déclaration des AT MP
 
@@ -5709,7 +5538,6 @@ Enfin, la généralisation progressive de la facturation individuelle directe à
 
 <!-- p. 129 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 129 -->
 
 Encadré 1 • Méthodologie d’évaluation de la sous-déclaration Les dépenses supportées par la branche maladie qui auraient dû être imputées à la branche AT-MP sont estimées à travers la mesure de l’écart entre le nombre de cas théoriquement imputables à l’activité professionnelle et le nombre de cas effectivement reconnus par la branche. Le nombre de cas théoriques repose sur des données épidémiologiques. Il s’agit de données mesurant la prévalence d’une pathologie ou d’un sinistre (nombre de personnes atteintes d’une pathologie pour une période et une population donnée), ou bien leur incidence (nombre de nouveaux cas d’une pathologie pendant une période donnée dans une population donnée). A ces données est appliqué un coût moyen transversal ou longitudinal. Le coût transversal est estimé en rapportant l’ensemble des coûts des sinistres de l’année considérée au nombre de sinistres ayant engendré ces coûts la même année. Le coût longitudinal est obtenu en rapportant le coût des prestations de trois années de sinistres au nombre de sinistres ayant engendré ces coûts. Ces différents coûts associés aux pathologies étudiées sont transmis par la direction des risques professionnels de la CNAMTS pour l’asthme, les affections périarticulaires et celles du rachis lombaire, les dermatoses, la surdité et les BPCO. Jusqu’à la commission de 2014, l’évaluation du coût lié à la sous-déclaration des cancers professionnels reposait sur une méthodologie fondée sur l’actualisation du coût total des cancers en France issu d’une étude menée par l’institut national du cancer (INCA) en mars 2007. Pour la commission 2017, ce sont les données plus récentes de la cartographie des groupes de pathologies réalisée par la CNAMTS et présentée chaque année dans son rapport sur les charges et produits qui ont été utilisée. Elles permettent de déterminer un coût moyen qui, une fois multiplié par le nombre de cas d’origine professionnelle estimé, permet d’évaluer un coût global auquel on retranche le coût effectivement supporté par la branche AT-MP pour obtenir la fourchette du montant sous-déclaré.
 
@@ -5738,7 +5566,7 @@ Encadré 1 • Méthodologie d’évaluation de la sous-déclaration Les dépens
 * Cette fourchette correspond à la fraction de cancers attribuables à l’activité professionnelle.
 
 <!-- tableau id=p129-t646 pages=129 -->
-Source : Rapport de la commission L. 176-2, 2017 Graphique 1 ● Montant annuel du versement de la branche AT-MP à la branche maladie depuis 2003
+- **Titre** : Source : Rapport de la commission L. 176-2, 2017 Graphique 1 ● Montant annuel du versement de la branche AT-MP à la branche maladie depuis 2003
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5761,7 +5589,6 @@ Source : Rapport de la commission L. 176-2, 2017
 
 <!-- p. 130 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 130 -->
 
 ##### L’augmentation du coût estimé de la sous-déclaration est principalement imputable à une révision sur les postes des cancers et affections périarticulaires
 
@@ -5824,19 +5651,16 @@ Source : CNAMTS (statistiques nationales technologiques AT-MP) – 2011 et 2015
 
 <!-- p. 131 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 131 -->
-
-###### Tableau 2 ● Incidence des cancers selon l’année – tous types de cancer
 
 <!-- tableau id=p131-t081 pages=131 -->
-Tableau 2 ● Incidence des cancers selon l’année – tous types de cancer
+- **Titre** : Tableau 2 ● Incidence des cancers selon l’année – tous types de cancer
 
 | 1980 | 1980 | 1990 | 2000 | 2005 | 2010 | 2012 | 2015 (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Homme Femme | 97 000 73 000 | 123 000 93 000 | 158 000 120 000 | 194 000 137 000 | 194 000 150 000 | 200 000 155 000 | 211 000 174 000 |
-<!-- /tableau -->
 
-Source :InVS, 2013, et Santé Publique France pour 20015 (*)Projections pour cette colonne à partir de données 2011
+- **Source** : InVS, 2013, et Santé Publique France pour 20015 (*)Projections pour cette colonne à partir de données 2011
+<!-- /tableau -->
 
 ###### Graphique 3 ● Evolution du coût de la sous-déclaration des AT-MP entre les commissions de 2011, 2014 et 2017 (en milliers d’euros)
 
@@ -5887,7 +5711,6 @@ Source : Rapport de la commission L. 176-2, 2017
 ## GENERAL, DU FSV ET DE LA CNSA
 
 <!-- p. 134 -->
-<!-- pied-page: 134 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 4.1 Les comptes du régime général et du FSV
 
@@ -5917,12 +5740,9 @@ Les produits de CSG assise sur les revenus d’activité et de remplacement affi
 
 <!-- p. 135 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 135 -->
-
-###### Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€)
 
 <!-- tableau id=p135-t067 pages=135 -->
-Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€)
+- **Titre** : Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5932,14 +5752,12 @@ Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M
 | PRODUITS NETS | 338 447 1,8 | 342 917 1,3 | 364 954 | 377 000 3,3 | 385 830 | 2,3 |
 | Cotisations sociales nettes PEC Etat CSG "activité" nette et remplacement Recettes assises sur les revenus du capital nettes Autres impôts, taxes et contributions sociales Transferts reçus nets Autres produits | 194 418 0,8 2 771 15,9 69 249 2,3 15 944 19,5 46 978 -1,0 4 749 2,2 4 338 2,8 | 196 446 1,0 3 063 10,5 70 021 1,1 16 125 1,1 46 965 0,0 5 311 11,8 4 986 14,9 | 204 129 3 347 79 550 16 121 52 397 4 144 5 266 | 210 100 2,9 5 950 ++ 80 357 1,0 16 085 -0,2 55 383 5,7 3 996 -3,6 5 129 -2,6 | 217 015 3,3 6 035 1,4 82 496 2,7 16 407 2,0 55 118 -0,5 3 897 -2,5 4 862 -5,2 |  |
 | SOLDE | -10 754 | -7 776 | -7 776 | -4 432 | -8 588 |  |
+
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
-
-###### Tableau 2 ● Charges consolidées du régime général et du FSV (M€)
-
 <!-- tableau id=p135-t296 pages=135 -->
-Tableau 2 ● Charges consolidées du régime général et du FSV (M€)
+- **Titre** : Tableau 2 ● Charges consolidées du régime général et du FSV (M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -5963,10 +5781,8 @@ Tableau 2 ● Charges consolidées du régime général et du FSV (M€)
 
 ##### 4.1 • Les comptes du régime général et du FSV
 
-###### Tableau 3 ● Contribution des facteurs à l’évolution des charges nettes
-
 <!-- tableau id=p135-t627 pages=135 -->
-Tableau 3 ● Contribution des facteurs à l’évolution des charges nettes
+- **Titre** : Tableau 3 ● Contribution des facteurs à l’évolution des charges nettes
 
 |  | 2015 | 2016 | 2017(p) | 2018(p) |
 | --- | --- | --- | --- | --- |
@@ -5980,13 +5796,12 @@ Tableau 3 ● Contribution des facteurs à l’évolution des charges nettes
 | › Transferts versés nets | -0,6 | -0,9 | 0,0 | 0,2 |
 | › Charges de gestion courante | -0,1 | 0,0 | 0,0 | 0,0 |
 | › Autres charges nettes | -0,1 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 <!-- p. 136 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 136 -->
 
 L’écart entre les prévisions d’évolution de la masse salariale pour l’année 2017 (+3,3%) et des recettes issues de la CSG activité (+1,5%) proviendrait essentiellement de deux éléments : la fin de la recette de CSG prélevée aux caisses de congés payés et le contrecoup du produit exceptionnel affecté à la CNAM en 2016 (0,7 Md€). La CSG sur revenus de remplacement progresserait moins vite que les pensions de retraite qui en constituent l’essentiel de l’assiette en raison de la mesure de la LFSS 2017 rehaussant les seuils d’assujettissement à taux plein et à taux réduit (cf. fiche 1.4).
 
@@ -6018,7 +5833,6 @@ Les recettes assises sur les revenus du capital repartiraient à la hausse (+2,0
 
 <!-- p. 137 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 137 -->
 
 <!-- tableau id=p137-t054 pages=137 -->
 | Tableau 4 ● Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) |
@@ -6045,21 +5859,18 @@ Les recettes assises sur les revenus du capital repartiraient à la hausse (+2,0
 
 ##### 4.1 • Les comptes du régime général et du FSV
 
-###### Tableau 5 ● Décomposition de l’évolution des produits nets (en points)
-
 <!-- tableau id=p137-t625 pages=137 -->
-Tableau 5 ● Décomposition de l’évolution des produits nets (en points)
+- **Titre** : Tableau 5 ● Décomposition de l’évolution des produits nets (en points)
 
 |  | 2015 | 2016 | 2017(p) | 2018(p) |
 | --- | --- | --- | --- | --- |
 | PRODUITS NETS | 1,8 | 1,3 | 3,3 | 2,3 |
 | Cotisations sociales nettes PEC Etat CSG activité nette et remplacement Recettes assises sur les revenus du capital nettes Autres impôts, taxes et contributions sociales nets Transferts reçus nets Autres produits | 0,5 0,1 0,5 0,8 -0,1 0,0 0,0 | 0,6 0,1 0,2 0,1 0,0 0,2 0,2 | 1,6 0,7 0,2 0,0 0,8 0,0 0,0 | 1,8 0,0 0,6 0,1 -0,1 0,0 -0,1 |
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- pied-page: 138 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 4.2 Les comptes de la branche maladie
 
@@ -6089,7 +5900,6 @@ Les prestations hors ONDAM seraient en hausse de 3,8% en 2017. Les prestations m
 
 <!-- p. 139 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 139 -->
 
 ###### Graphique 1 ● Evolution du déficit de la CNAM au regard des déterminants macroéconomiques
 
@@ -6130,7 +5940,7 @@ Encadré 2 ● L’état financier de la protection universelle maladie (PUMa) L
 ###### Tableau 1 ● Evolution des produits de cotisation, de contributions sociales et de recettes fiscales
 
 <!-- tableau id=p139-t498 pages=139 -->
-En milliards d’euros
+- **Titre** : En milliards d’euros
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -6149,7 +5959,6 @@ Source : DSS/SDEPF/6A. La colonne 2016 correspond au champ PUMa.
 
 <!-- p. 140 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 140 -->
 
 ###### Les recettes sur revenus d’activité seraient en ligne avec la croissance de la masse salariale du secteur privé
 
@@ -6183,12 +5992,11 @@ La modération des recettes tiendrait également à la baisse du transfert net r
 
 <!-- p. 141 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 141 -->
 
 ###### Tableau 2 ● Charges et produits nets de la CNAM
 
 <!-- tableau id=p141-t077 pages=141 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2015 | % | 2016 certifié | % | 2016 | 2017 | % | 2018 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6279,13 +6087,12 @@ En millions d’euros
 | Produits exceptionnels | 88 | -- | 120 | 36,0 | 147 | 99 | -32,8 | 99 | 0,0 |
 | RESULTAT NET | -5 755 |  | -4 782 |  | -4 782 | -3 635 |  | -7 876 |  |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### 4.2 • Les comptes de la branche maladie
 
 <!-- p. 142 -->
-<!-- pied-page: 142 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 4.3 Les comptes de la branche AT-MP
 
@@ -6313,12 +6120,11 @@ Encadré 1 ● Vue d’ensemble des dépenses de la CNAM-AT Les dépenses de la 
 
 <!-- p. 143 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 143 -->
 
 ###### Tableau 1 ● Evolution des charges et des produits nets de la CNAM AT-MP
 
 <!-- tableau id=p143-t077 pages=143 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6362,7 +6168,6 @@ en millions d’euros
 
 <!-- p. 144 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 144 -->
 
 ###### Après avoir légèrement diminué en 2016, les produits repartiraient à la hausse en 2017
 
@@ -6400,12 +6205,11 @@ Les produits de cotisations sociales progresseraient de 3,9%, soit un rythme sup
 
 <!-- p. 145 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 145 -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et des produits nets
 
 <!-- tableau id=p145-t077 pages=145 -->
-En points
+- **Titre** : En points
 
 |  | 2015 | 2016 | 2017(p) | 2018(p) |
 | --- | --- | --- | --- | --- |
@@ -6433,14 +6237,13 @@ En points
 | › Charges liées au non-recouvrement | 0,3 | -1,7 | 1,1 | 0,2 |
 | › Recours contre tiers | 0,2 | 0,7 | -0,2 | 0,0 |
 | › Autres produits nets | -0,1 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ##### 4.3 • Les comptes de la branche AT-MP
 
 <!-- p. 146 -->
-<!-- pied-page: 146 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 4.4 Les comptes de la branche vieillesse
 
@@ -6466,12 +6269,11 @@ L’excédent de la CNAV augmenterait en 2017 pour s’élever à 1,5 Md€. Cet
 
 <!-- p. 147 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 147 -->
 
 ###### Tableau 1 ● Evolution des charges et produits nets
 
 <!-- tableau id=p147-t077 pages=147 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6565,7 +6367,6 @@ Source : DSS/SDEPF/6A – CNAV
 
 <!-- p. 148 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 148 -->
 
 Ces effets seraient en partie compensés par les assouplissements des conditions de départ en retraite anticipée, découlant principalement du décret du 2 juillet 2012 mais aussi de la réforme des retraites de 2014, qui ont engendré un coût estimé de 1,4 Md€ en 2017 (par rapport à un scénario hors réforme).
 
@@ -6595,12 +6396,11 @@ Les transferts reçus diminueraient légèrement (-0,9%) sous l’effet de la r�
 
 <!-- p. 149 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 149 -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et produits nets
 
 <!-- tableau id=p149-t077 pages=149 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -6632,18 +6432,16 @@ en points
 | › Prises en charge de prestations par le FSV | 0,0 | -0,3 | -0,7 | -0,5 |
 | › Autres transferts | 0,1 | 0,1 | 0,1 | 0,1 |
 | › Autres produits nets | 0,0 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – CNAV
+- **Source** : DSS/SDEPF/6A – CNAV
+<!-- /tableau -->
 
 Encadré 1 ● Impact du pacte de responsabilité sur les comptes de la CNAV En 2016, la seconde phase du pacte de responsabilité, mise en œuvre par la LFSS pour 2016, se traduit par plusieurs pertes de recettes. Parmi elles, la modification des seuils de CSSS pour l’ensemble des petites et moyennes entreprises occasionne un coût global pour la sécurité sociale de l’ordre de 1 Md€. La perte pour la CNAV s’élève à 0,4 Md€. Afin de compenser les pertes, une réaffectation de recettes a été opérée. Cette opération s’est faite dans le souci d’affecter au FSV les recettes assises sur les revenus du capital. Le recentrage de ces recettes sur le fonds a ainsi permis de répondre aux conséquences de l’arrêt « de Ruyter » de la Cour de justice de l’Union européenne. La CNAV a transféré l’intégralité du prélèvement social sur les revenus du capital au FSV. Elle a en revanche vu sa fraction de taxe sur les salaires et de forfait social augmenter, pour un montant supérieur à la compensation stricte des pertes de recettes sur le capital subies. Pour une vision d’ensemble des effets de ce second volet du pacte et des réaffectations qu’il génère, se reporter à l’annexe à la synthèse du rapport de juin 2016. En 2017, la structure des recettes de la CNAV est à nouveau modifiée par la LFSS pour 2017. Afin de compenser les pertes de recettes engendrées par la montée en charge des mesures de la seconde phase du pacte de responsabilité, l’Etat prend dorénavant en charge des exonérations jusqu’ici non compensées. Par ailleurs, les transferts diminuent en raison de l’extinction progressive du remboursement par le FSV d’une partie du minimum contributif aux régimes de base. A cela s’ajoute une nette diminution de l’excédent de la branche vieillesse des salariés agricoles en raison de l’affectation dorénavant intégrale à la CNAM des produits des taxes sur le tabac dont elle bénéficiait jusqu’alors. Enfin, les transferts de recettes fiscales et contributions sociales entre branches ont conduit à minorer de plus de 20 points la fraction de taxe sur les salaires de la CNAV. Cette perte est partiellement compensée par l’affectation de la totalité de la CSSS et les prélèvements sur retraites chapeau. Pour une vision d’ensemble de ces réaffectations de recettes se reporter à l’encadré 3 de la fiche 1.8.
 
 ##### 4.4 • Les comptes de la branche vieillesse
 
-###### Tableau 3 ● Estimation des impacts financiers des hausses de taux de cotisation vieillesse
-
 <!-- tableau id=p149-t646 pages=149 -->
-Tableau 3 ● Estimation des impacts financiers des hausses de taux de cotisation vieillesse
+- **Titre** : Tableau 3 ● Estimation des impacts financiers des hausses de taux de cotisation vieillesse
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6656,12 +6454,11 @@ Tableau 3 ● Estimation des impacts financiers des hausses de taux de cotisatio
 | Impact hausses de taux en Md€ | - | 0,9 | 3,0 | 4,2 | 5,4 | 6,1 |
 | dont effet décret de juillet 2012 | - | 0,9 | 0,5 | 0,5 | 0,5 | - |
 | dont effet réforme 2014 | - | - | 1,6 | 0,7 | 0,7 | 0,8 |
+
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
-
 <!-- p. 150 -->
-<!-- pied-page: 150 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 4.5 Les comptes de la branche famille
 
@@ -6691,12 +6488,11 @@ Néanmoins, les modalités de compensation des mesures du pacte à la CNAF se so
 
 <!-- p. 151 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 151 -->
 
 ###### Tableau 1 ● Charges et produits nets de la CNAF
 
 <!-- tableau id=p151-t077 pages=151 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -6720,7 +6516,7 @@ en millions d’euros
 ###### Tableau 2 ● Contribution des facteurs à l’évolution des charges et des produits nets de la CNAF
 
 <!-- tableau id=p151-t589 pages=151 -->
-en points
+- **Titre** : en points
 
 |  | 2016 | 2017(p) | 2018(p) |
 | --- | --- | --- | --- |
@@ -6739,13 +6535,12 @@ en points
 | › Autres impôts, taxes et contributions sociales | 0,1 | 1,9 | 0,2 |
 | › Transferts reçus nets | 0,0 | 0,0 | 0,0 |
 | › Autres produits nets | 0,3 | 0,0 | -0,1 |
-<!-- /tableau -->
 
-Source: DSS/SD EPF/6A.
+- **Source** : DSS/SD EPF/6A.
+<!-- /tableau -->
 
 <!-- p. 152 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 152 -->
 
 En outre, suite à la modification des règles d’affectation de certaines recettes entre branches (cf. encadré 1), l’agrégat des recettes fiscales et autres contributions sociales progresserait de 13,5%, contribuant pour 1,9 point à la progression des produits. En effet, la CNAF a bénéficié d’un relèvement important de la fraction de la taxe sur les salaires qui lui est affectée (+2,7 Md€) ainsi que d’un supplément de produit issue de la taxe sur les véhicules de société (0,3 Md€). Ces recettes supplémentaires ont été toutefois partiellement compensées par le transfert à la branche maladie des droits de consommation sur les tabacs (-1 Md€) ainsi que de la quote-part de la taxe spéciale sur les contrats d’assurance (-1,2 Md€). Outre les effets de réorganisation des recettes fiscales, la branche devrait bénéficier (+0,24 Md€) de la mesure de la LFI pour 2017 rétablissant l'assujettissement à la contribution salariale de 10% sur les actions gratuites.
 
@@ -6769,7 +6564,6 @@ Le rendement des impôts et autres contributions sociales afficherait un moindre
 
 <!-- p. 153 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 153 -->
 
 Encadré 1 ● Modification du financement de la CNAF induite par la mise en œuvre du pacte de responsabilité depuis 2015 La mise en œuvre du pacte de responsabilité en 2015 a consisté en une baisse des cotisations famille pour les salaires inférieurs à 1,6 SMIC ainsi que pour les travailleurs indépendants. Ces mesures d’allégements du coût du travail ont été compensées à la branche par un transfert au budget de l’Etat de charges de logement (allocation personnalisée au logement) en 2015. De plus, une recette supplémentaire de cotisations et de CSG, provenant du prélèvement à la source des cotisations et contributions des caisses de congés payés, a été affectée à la sécurité sociale. Enfin, la part des cotisations familiales dans les allègements généraux a été diminuée. Enfin, pour assurer la neutralité de toutes ces opérations, une fraction de la taxe sur les salaires a été transférée au FSV. Dans le cadre de la seconde phase du pacte de responsabilité, la LFSS pour 2016 a étendu la baisse de taux de cotisations famille aux salaires compris entre 1,6 et 3,5 SMIC à compter du 1er avril. Un nouveau transfert de charges vers l’Etat est venu compenser cette perte, mais également le tarissement de la recette des caisses de congés payés et les pertes relatives aux attributions gratuites d’actions, induites par la loi pour la croissance, l'activité et l'égalité des chances économiques. Les allocations logement à caractère familial ainsi que les dépenses afférentes à la protection juridique des majeurs ne font donc dorénavant plus partie du périmètre des dépenses de la CNAF. A l’instar de 2015, pour assurer la neutralité, des transferts internes à la sécurité sociale ont été prévus par la LFSS pour 2016 : la CNAF a ainsi rétrocédé tous les prélèvements assis sur les revenus du capital. Ces transferts permettaient en outre de se mettre en conformité avec le droit européen quant à l’affectation des recettes assises sur les revenus du capital à des prestations non-contributives. Elle a également vu sa quote-part de CSG assise sur les revenus d’activité et de remplacement diminuer d’un montant équivalent en prévision au surcroît de taxe sur les salaires dont sa part a été augmentée. En 2017, l’effet en année pleine de l’extension de la baisse de taux de cotisations aux salaires compris entre 1,6 et 3,5 SMIC et de la disparition de la recette issue des caisses de congés payés a été neutralisé via la compensation par l’Etat d’exonérations auparavant non-compensées. De plus, la CNAF s’est vue réaffecter intégralement le rendement de la taxe sur les véhicules de société, et a bénéficié de la modification du fait générateur de cette taxe. Sa part de taxe sur les salaires a été sensiblement augmentée en contrepartie du transfert à la CNAM de ses droits de  consommation sur les tabacs, et d’une baisse de sa fraction de TSA en faveur de la CNAM mais également du fonds CMU.
 
@@ -6778,7 +6572,6 @@ Encadré 2 ● Les réformes récentes des prestations familiales En parallèle 
 ##### 4.5 • Les comptes de la branche famille
 
 <!-- p. 154 -->
-<!-- pied-page: 154 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 4.6 Les comptes du FSV
 
@@ -6810,7 +6603,6 @@ La structure de financement du FSV a été profondément remaniée en 2016 (cf. 
 
 <!-- p. 155 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 155 -->
 
 Encadré 1 ● Le fonds de solidarité vieillesse (FSV) et les conséquences de l’arrêt « de Ruyter » en 2016 Le fonds de solidarité vieillesse assure le financement d’avantages vieillesse non contributifs relevant de la solidarité nationale servis par les régimes de retraite de base de la sécurité sociale. Les charges du FSV sont principalement :
 
@@ -6821,7 +6613,7 @@ Encadré 1 ● Le fonds de solidarité vieillesse (FSV) et les conséquences de 
 ###### Tableau 1 ● Charges et produits nets du FSV
 
 <!-- tableau id=p155-t350 pages=155 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -6837,13 +6629,12 @@ en millions d’euros
 | › Prélèvement social sur les revenus du patrimoine Prélèvement social sur les revenus des placements Autres cotisations et contributions sociales diverses Impôts et taxes bruts C.S.S.S. Taxe sur les salaires Autres impôts et taxes Charges liées au non-recouvrement - sur la CSG sur les revenus d’activité et de remplacement - sur les autres contributions, impôts et taxes | 0 0 15 4 598 809 3 752 37 -62 -58 -5 | 3 159 ++ 3 553 --17 13,8 357 ---22 --338 --41 10,8 -135 123 -258 | 3 051 -3,4 3 483 -2,0 0 --0 --0 --0 --0 ---188 -45 -143 | 3 127 2,5 3 574 2,6 0 0,0 0 - 0 - 0 - 0 - -280 -45 -235 |  |
 | › AUTRES PRODUITS NETS | 3 | 1 -- | 0 -32,5 | 0 0,0 |  |
 | › RÉSULTAT NET | -3 906 | -3 641 | -3 626 | -2 769 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 <!-- p. 156 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 156 -->
 
 Compte tenu du complet changement de structure des produits du FSV, les évolutions par nature de recettes entre 2015 et 2016 n’ont guère de signification. Globalement, ces opérations ont conduit à une légère croissance des produits du FSV en 2016, de 0,4%.
 
@@ -6875,12 +6666,11 @@ En 2018, avant mesures nouvelles, la structure de financement du fonds resterait
 
 <!-- p. 157 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 157 -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et produits nets
 
 <!-- tableau id=p157-t077 pages=157 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -6904,11 +6694,10 @@ en points
 | › Contributions sur avantages de retraite et de préretraite | 0,2 | 0,1 | -1,4 | - |
 | › Charges liées au recouvrement | 0,6 | -0,4 | -0,3 | -0,6 |
 | › Autres produits nets | 0,0 | 0,0 | -0,3 | 0,0 |
+
+- **Source** : DSS/SDEPF/6A
+- **Lecture** : le détail des contributions des produits pour 2016 n’a pas de sens compte tenu de la modification complète de la structure de financement du FSV cette année.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A
-
-Note de lecture : le détail des contributions des produits pour 2016 n’a pas de sens compte tenu de la modification complète de la structure de financement du FSV cette année.
 
 ###### Graphique 1 ● Prises en charge de cotisations et de prestations, dont le minimum contributif, par le FSV (2011-2018)
 
@@ -6919,7 +6708,6 @@ Encadré 2 ● Le mode de calcul des prises en charge de cotisations au titre du
 ##### 4.6 • Les comptes du FSV
 
 <!-- p. 158 -->
-<!-- pied-page: 158 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 4.7 Les comptes de la CNSA
 
@@ -6941,7 +6729,6 @@ Outre les concours aux départements au titre des dépenses d’allocation perso
 
 <!-- p. 159 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 159 -->
 
 ###### Graphique 1 ● Répartition des produits nets de la CNSA en 2016
 
@@ -7001,7 +6788,6 @@ Encadré 2 ● Financement des établissements et services médico-sociaux pour 
 
 <!-- p. 160 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 160 -->
 
 Les produits nets de la CNSA ont augmenté de 1,7% en 2016. Les ressources propres de la CNSA se sont sensiblement accrues (+4,7%) alors que la dotation ONDAM a augmenté de 1,1%1. La structure des ressources propres de la CNSA a été modifiée par la LFSS pour 2016 : les recettes de CSG et le transfert reçu des régimes d’assurance vieillesse pour contribuer au financement de l’APA ont été remplacés par une fraction du prélèvement social sur les revenus du capital. Les recettes de la contribution de solidarité autonomie (CSA) et de la contribution additionnelle de solidarité pour l’autonomie (CASA) ont quant à elles augmenté de respectivement 2,2% et 2,9% en 2016. L’évolution de la CSA assise sur les revenus d’activité (+1,5%) se situe en-dessous de celle de la masse salariale du secteur privé (+2,4%) : la faible progression de l’assiette du secteur public notamment a freiné la croissance de cette recette. La CSA assise sur les revenus du capital a en revanche été particulièrement dynamique (cf. fiche 1.9).
 
@@ -7025,12 +6811,11 @@ Les recettes augmenteraient de 3,5%. La forte progression de la dotation ONDAM f
 
 <!-- p. 161 -->
 <!-- entete-page: 4 • Les comptes du régime général, du fsv et de la cnsa -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 161 -->
 
 ###### Tableau 1 ● Evolution des charges et des produits nets de la CNSA
 
 <!-- tableau id=p161-t077 pages=161 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7098,7 +6883,6 @@ en millions d’euros
 ## REGIMES DE BASE
 
 <!-- p. 164 -->
-<!-- pied-page: 164 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 5.1 Vue d’ensemble des régimes de base
 
@@ -7130,7 +6914,6 @@ La situation financière des autres régimes s'est également améliorée de 0,2
 
 <!-- p. 165 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 165 -->
 
 ###### Graphique 1 ● Évolution de la part du régime général dans les dépenses des régimes de base
 
@@ -7200,10 +6983,8 @@ Autres
 
 Source : DSS/SDEPF/6A.
 
-###### Tableau 1 ● Composition des charges et produits nets par branche pour le régime général et les autres régimes de base (ARB) depuis 2014 (Md€)
-
 <!-- tableau id=p165-t287 pages=165 -->
-Tableau 1 ● Composition des charges et produits nets par branche pour le régime général et les autres régimes de base (ARB) depuis 2014 (Md€)
+- **Titre** : Tableau 1 ● Composition des charges et produits nets par branche pour le régime général et les autres régimes de base (ARB) depuis 2014 (Md€)
 
 |  |  | 2014 | 2015 | 2016 | 2017(p) | 2018 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7255,7 +7036,6 @@ Note de lecture : les charges nettes et produits nets des branches représentent
 
 <!-- p. 166 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 166 -->
 
 ###### …mais cet excédent se réduirait fortement en 2017
 
@@ -7291,10 +7071,9 @@ Le tableau 2 présente la diversité des régimes de base en fonction des person
 
 <!-- p. 167 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 167 -->
 
 <!-- tableau id=p167-t054 pages=167 -->
-Tableau 2 ● Population couverte par les autres régimes de base en 2016
+- **Titre** : Tableau 2 ● Population couverte par les autres régimes de base en 2016
 
 | Régime › Régime général | Population couverte › Salariés du secteur privé › Employés de maison (EPM) › Agents non titulaires des fonctions publiques d'Etat, territoriale et hospitalières | Maladie-invalidité* › ● | AT/MP* › ● | Vieillesse › ● |  |
 | --- | --- | --- | --- | --- | --- |
@@ -7355,7 +7134,6 @@ Tableau 2 ● Population couverte par les autres régimes de base en 2016
 conventionnellement inclus dans la branche maladie pour les personnes avant l’âge légal de départ à la retraite, et dans la branche vieillesse après. Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluses dans les comptes de la branche, la case est notée du symbole "○". Les risques couverts correspondent dans les tableaux à une case notée du symbole « ● », les risques non couverts à une case vide. Par exemple, les fonctionnaires civils de l’État sont assurés à la CNAM en maladie. Ils sont affiliés à un régime spécial en AT / MP et en vieillesse. * Cette catégorie comprend le personnel de la banque de France, les ouvriers civils des établissements militaires, les employés de l'industrie des tabacs et allumettes, les sapeurs pompiers volontaires, le personnel des théâtres nationaux (Opéra de Paris, Comédie Française), les ministres des cultes d'Alsace-Moselle, les agents des chemins de fer de l'Hérault, d'Ethiopie et d'Outre mer, le personnel du conseil général, de la mairie et de l'assistance publique de Paris ** Les régimes parlementaires (Sénat et Assemblée nationale) sont des régimes obligatoires de base, mais ne sont plus traités dans les rapports de la CCSS depuis 1997. *** Suite à la LFSS pour 2017, le FCAT et le FCATA disparaitront comme régimes de base en 2018 : le service des prestations servies de ces régimes sera assuré respectivement par le régime général et le régime des salariés agricoles. La LFSS pour 2016 supprime le régime du Port autonome de Bordeaux : les assurés de ce régime sont désormais couverts par le régime général.
 
 <!-- p. 168 -->
-<!-- pied-page: 168 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 5.2 Vue d’ensemble des transferts
 
@@ -7383,12 +7161,11 @@ Les mécanismes de solidarité démographique conduisent à des flux financiers 
 
 <!-- p. 169 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 169 -->
 
 ###### Tableau 1 ● Panorama des flux financiers en 2016 par catégorie
 
 <!-- tableau id=p169-t077 pages=169 -->
-en milliards d'euros
+- **Titre** : en milliards d'euros
 
 |  | Régimes de base de sécurité sociale | Régimes complémentaires | Fonds de solidarité vieillesse | CNSA |
 | --- | --- | --- | --- | --- |
@@ -7397,11 +7174,10 @@ en milliards d'euros
 | ›› Total | 38,7 61,1 | 2,5 16,9 | 20,2 0,0 | 1,4 0,0 |
 | ››› Montant des transferts internes Montant des transferts externes | 30,7 30,7 8,0 30,3 | 1,3 1,3 1,2 15,6 | - - 20,2 0,0 | - - 1,4 0,0 |
 | ›››› Part des transferts externes dans les agrégats de charges et produits | 1,7% 6,4% | 1,2% 16,1% | 99,3% 0,0% | 6,1% 0,0% |
+
+- **Source** : DSS/SDEPF/6A.
+- **Note** : les données à l’ERAFP relatives à l’année 2016 ne sont pas incluses dans ce tableau, n’étant pas disponibles
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A.
-
-Note : les données à l’ERAFP relatives à l’année 2016 ne sont pas incluses dans ce tableau, n’étant pas disponibles
 
 ###### Graphique 1a ● Transferts reçus par les régimes de base en 2016
 
@@ -7439,7 +7215,6 @@ Précisions méthodologiques Dans cette fiche, les flux présentés sont les flu
 
 <!-- p. 170 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 170 -->
 
 Les régimes de base bénéficient également de près de 11,0 Md€ de transferts permettant d'équilibrer leur compte. L'Etat en verse 7,9 Md€ sous forme de dotations d'équilibre à certains régimes et le régime général 3,1 Md€ (cf. fiche 5.4).
 
@@ -7475,12 +7250,11 @@ Sur toute la période, les transferts entre branches des ROBSS demeurent stables
 
 <!-- p. 171 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 171 -->
 
 ###### Tableau 2 ● Evolution des transferts versés et reçus par les régimes de base
 
 <!-- tableau id=p171-t077 pages=171 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7490,16 +7264,16 @@ en milliards d’euros
 | Transferts versés par les régimes de base | 8,2 | 7,9 -2,6 | 8,1 2,4 | 8,3 2,3 |
 | Prise en charge de cotisations Financement à des fonds (FIVA, fonds maladie,...) Autres | 2,4 5,1 0,7 | 2,4 -0,1 4,8 -4,8 0,7 4,2 | 2,4 0,7 5,0 3,1 0,7 4,1 | 2,4 0,0 5,1 1,7 0,8 ++ |
 | Solde des transferts | 22,5 | 22,4 | 21,5 | 20,7 |
-<!-- /tableau -->
 
-Source : DSS/SD6A.
+- **Source** : DSS/SD6A.
+<!-- /tableau -->
 
 Dans ce tableau ne sont retracés que les transferts qu’échangent les régimes de base avec d’autres organismes. Le détail des transferts internes est présenté dans le tableau 3.
 
 ###### Tableau 3 ● Evolution des transferts internes aux régimes de base
 
 <!-- tableau id=p171-t309 pages=171 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7509,9 +7283,9 @@ en milliards d’euros
 | Branche vieillesse Compensation démographique Transfert d'équilibrage Autres Branche maladie Compensation bilatérale Transfert d'équilibrage Autres Branche AT-MP Branche Famille | 14,0 7,9 1,8 4,3 6,1 1,4 2,3 2,4 0,4 0,3 | 14,2 1,9 7,6 -2,9 2,1 ++ 4,5 4,9 2,2 --0,0 --0,6 --1,6 --0,4 -4,5 0,3 0,7 | 13,9 -2,2 7,5 -1,6 1,9 --4,5 1,2 1,9 --0,0 --0,5 -0,9 1,3 --0,4 -4,4 0,3 0,7 | 14,4 3,5 7,5 0,4 2,3 ++ 4,6 0,9 1,9 1,1 0,0 --0,5 -0,8 1,3 1,9 0,4 -3,7 0,3 0,6 |
 | Transferts entre branches | 13,5 | 13,6 0,9 | 13,6 0,4 | 13,7 0,7 |
 | Pris en charge par la CNAF Prise en charge de cotisations Prise en charge de prestations Pris en charge par la CNAM-AT Pris en charge par la CNAM | 12,0 7,0 4,9 1,1 0,4 | 12,0 0,7 7,1 0,6 5,0 0,9 1,1 1,7 0,4 5,2 | 12,0 -0,2 7,0 -0,6 5,0 0,5 1,2 6,1 0,4 0,8 | 12,1 0,5 7,0 -0,4 5,1 1,8 1,2 2,4 0,4 1,7 |
-<!-- /tableau -->
 
-Source : DSS/SD6A.
+- **Source** : DSS/SD6A.
+<!-- /tableau -->
 
 ###### Graphique 2 ● Evolution du solde des transferts par branche
 
@@ -7548,7 +7322,6 @@ Source : DSS/SD6A.
 Source : DSS/SD6A.
 
 <!-- p. 172 -->
-<!-- pied-page: 172 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 5.3 La compensation généralisée vieillesse
 
@@ -7564,12 +7337,11 @@ Encadré 2 ● Des calculs de compensation aux comptes des régimes Les montants
 
 <!-- p. 173 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 173 -->
 
 ###### Tableau 1 ● Les prévisions de transferts de compensation généralisée vieillesse par étage
 
 <!-- tableau id=p173-t077 pages=173 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7577,7 +7349,7 @@ en millions d'euros
 | › Transferts entre régimes salariés Transferts entre bloc salariés et régimes non salariés | 2 844 0,5 5 152 0,7 | 2 974 4,5 4 804 -6,8 | 3 122 5,0 4 548 -5,3 | 3 316 6,2 4 411 -3,0 |
 | Total | 7 827 0,6 | 7 624 -2,6 | 7 525 -1,3 | 7 535 0,1 |
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 Les montants de transferts de compensation peuvent différer de ceux présentés en fiche 5.2. Dans la fiche 5.2, le volume des transferts de compensation par exercice comprennent l’acompte au titre d’un exercice et la régularisation au titre de l’exercice antérieur.
@@ -7598,7 +7370,6 @@ Les régimes spéciaux contributeurs regroupent la RATP, la CNIEG et la CPRP-SNC
 
 <!-- p. 174 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 174 -->
 
 ##### La compensation vieillesse représente 7,6 Md€ de flux financiers entre régimes
 
@@ -7626,7 +7397,6 @@ En 2016, le régime général a versé 4,7 Md€ de transferts de compensation, 
 
 <!-- p. 175 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 175 -->
 
 ###### Graphique 3 ● Evolution du coefficient démographique des régimes contributeurs et des régimes bénéficiaires du second étage de la compensation démographique vieillesse
 
@@ -7637,7 +7407,7 @@ Le ratio démographique des régimes contributeurs correspond à la somme des b�
 ###### Tableau 2 ● Les prévisions de transferts de compensation généralisée vieillesse par régime
 
 <!-- tableau id=p175-t401 pages=175 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 | CNAVTS CCMSA - salariés agricoles FPE-personnels civils FPE-personnels militaires FSPOEIE CNRACL CANSSM CPRPSNCF CRP RATP ENIM CNIEG CRPCEN Banque de France | 2015 › 4 946 -2 287 476 117 -52 1 427 -242 9 28 -66 91 -27 0 | % › 1,0 0,4 -4,0 8,5 13,1 1,0 -3,4 ++ 7,2 -2,3 4,9 45,1 -65,7 | Etage 1 Etage 2 2016 (p) › 1 667 3 026 4 693 -2 526 110 -2 416 76 308 384 70 51 121 -65 5 -60 1 079 306 1 384 -243 0 -242 -24 26 2 23 9 31 -76 3 -72 59 28 88 -38 8 -29 -3 2 -1 | % › -5,1 5,6 -19,4 3,1 14,8 -3,0 0,0 -73,5 10,0 8,7 -3,8 8,3 - | 2017 (p) › 4 765 -2 551 294 126 -68 1 347 -243 -5 31 -76 77 -31 -3 | % › 1,5 5,6 -23,5 4,3 14,2 -2,7 0,3 -285,9 -0,7 5,3 -12,5 5,6 ++ | 2018 (p) › 4 986 -2 681 232 138 -76 1 318 -243 -9 32 -78 77 -32 -5 | % › 4,6 5,1 -20,9 9,0 11,8 -2,2 0,0 85,2 4,1 2,8 0,1 4,1 ++ | illesse |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7653,7 +7423,7 @@ Les régimes bénéficiaires ont des montants négatifs
 ###### Tableau 3 ● Evolution des prestations de référence
 
 <!-- tableau id=p175-t688 pages=175 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7663,7 +7433,6 @@ en millions d’euros
 
 <!-- p. 176 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 176 -->
 
 Le principal bénéficiaire est le régime des exploitants agricoles (42% des compensations reçues) du fait de l’importance du nombre de ses bénéficiaires au regard du nombre de ses cotisants (ratio de 2,6 en 2016). Le régime des salariés agricoles bénéficie de 32% des transferts et le RSI de 21%.
 
@@ -7687,19 +7456,18 @@ En revanche, le transfert d’une partie des cotisants de la CNAVPL vers le RSI,
 
 <!-- p. 177 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 177 -->
 
 ###### Tableau 4 ● L’effet des transferts de compensation sur le solde de la CNAV et de l’Etat en 2016
 
 <!-- tableau id=p177-t077 pages=177 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 | Transfert | Transfert | Impact solde | Impact solde | Transfert | Transfert |
 | --- | --- | --- | --- | --- | --- |
 | FPE - civils FPE - militaires FSPOEIE CANSSM CPRPSNCF CRP RATP ENIM | 384 121 -60 -242 2 31 -72 | Régime général État | -659 -164 | CNAVTS MSA - salariés RSI - artisans RSI - commerçants | 4 693 -2 416 -1 142 -476 |
-<!-- /tableau -->
 
-Note de lecture : l’impact financier se réfère à l’impact sur les comptes de l’organisme qui équilibre1. Ainsi, les lignes Régime général et Etat correspondent à la somme des transferts affectant les soldes de la CNAV et les dépenses de l’Etat (compte tenu des subventions d’équilibre qu’il verse à certains régimes et de l’impact des transferts sur les comptes de la FPE). Compte tenu des mécanismes d’équilibrage, les transferts de compensation pèsent sur le solde financier de la CNAV à hauteur de 0,7 Md€ en 2016 (soit un montant bien inférieur aux 4,7 Md€ effectivement versés par le régime).
+- **Lecture** : l’impact financier se réfère à l’impact sur les comptes de l’organisme qui équilibre1. Ainsi, les lignes Régime général et Etat correspondent à la somme des transferts affectant les soldes de la CNAV et les dépenses de l’Etat (compte tenu des subventions d’équilibre qu’il verse à certains régimes et de l’impact des transferts sur les comptes de la FPE). Compte tenu des mécanismes d’équilibrage, les transferts de compensation pèsent sur le solde financier de la CNAV à hauteur de 0,7 Md€ en 2016 (soit un montant bien inférieur aux 4,7 Md€ effectivement versés par le régime).
+<!-- /tableau -->
 
 Encadré 3 ● Des transferts sensibles aux réformes récentes Bien que les transferts de compensation soient représentatifs dans leur globalité de la situation démographique respective de chaque régime, les paramètres utilisés pour établir les calculs reposent en partie sur des conventions. Ainsi, certaines modifications législatives constituent une modification exogène des paramètres ce qui entraîne des variations dans les transferts, et ce malgré l’absence de modification structurelle de la situation démographique des régimes concernés. Jusqu’en 2015, les effectifs d’auto entrepreneurs (AE) étaient comptabilisés comme cotisants dans le cadre de la compensation dès lors que leurs revenus étaient supérieurs à 200 heures de SMIC. En effet, les règles d’affectation des cotisations des AE par branche faisaient que le risque vieillesse de base n’était abondé qu’en dernier. La profonde réforme du régime micro social s’est accompagnée d’un abandon de la règle de répartition : ainsi le risque vieillesse de base est abondé de la cotisation d’un AE dès le premier euro de cotisation. Le décompte des effectifs de cotisants du RSI et de la CNAVPL inclut désormais l’ensemble des cotisants avec un CA non nul dès 2016. Avant 2017, plusieurs dispositifs d’exonérations de cotisations constituaient une perte pour la Sécurité sociale. Avec les lois financières pour 2017, un certain nombre de ces dispositifs sont désormais compensés. Cette ressource nouvelle conduit à décompter les personnes faisant l’objet de ces exonérations dans les effectifs de cotisants des régimes concernés par ces dispositifs. Cette réforme affecte notamment la CNAV, le RSI et la CNAVPL. Par ailleurs, les effectifs de cotisants de ces deux derniers régimes sont aussi impactés par une mesure de la LFSS pour 2017 qui prévoit, à partir du 1er janvier 2018, l’immatriculation des nouveaux cotisants auto-entrepreneurs au RSI plutôt qu’à la CNAVPL. Cela améliore le ratio démographique du RSI au détriment de celui de la CNAVPL qui voit le transfert à sa charge diminuer. La prise en charge forfaitaire d’une partie du minimum contributif (MICO) par le FSV a conduit à déduire des prestations de référence (les pensions moyennes MSA salariés et RSI) la part prise en charge par le fonds. Le passage en 2016 à une prise en charge proportionnelle du MICO à hauteur de 50% des masses effectivement versées conduit à une hausse de la prestation de référence pour le bloc des régimes salariés en raison d’une diminution de la part du MICO remboursée par le FSV pour le régime des salariés agricoles. Cela est d’autant plus important à partir de 2017 avec une nouvelle réforme de la prise en charge du MICO par le FSV qui est désormais forfaitaire et diminuera chaque année pour arriver à extinction en 2020 (cf. fiche 4.6). A l’inverse, la mise en œuvre de la LURA à partir du 1er juillet 2017 (cf. fiche 2.6) impactera elle aussi les transferts de compensation démographique en augmentant les cotisations de référence – celle des salariés agricoles et des commerçants – du fait que la pension moyenne de la MSA salariés et du RSI va augmenter puisqu’ils deviendront le régime liquidateur unique de poly-pensionnés aux régimes alignés (CNAV, RSI et MSA salariés).
 
@@ -7708,7 +7476,7 @@ Encadré 3 ● Des transferts sensibles aux réformes récentes Bien que les tra
 ###### Tableau 5 ● Impact de différentes mesures législatives sur le transfert versé par la CNAV et sur son solde financier
 
 <!-- tableau id=p177-t607 pages=177 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  | Année chiffrée | Transfert versé | Solde financier |
 | --- | --- | --- | --- |
@@ -7722,7 +7490,6 @@ L’intégration de l’ensemble des autoentrepreneurs avec un CA non nul à com
 [^1]: 1 La CNAV équilibre les comptes du régime des salariés agricoles et des deux branches du RSI et l’Etat verse une subvention d’équilibre au FSPOEIE, à la CPRPSNCF, à la CANSSM, à la CRPRATP et à l’ENIM et équilibre par une contribution le régime de retraite de la fonction publique.
 
 <!-- p. 178 -->
-<!-- pied-page: 178 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 5.4 Les mécanismes d’équilibrage
 
@@ -7750,14 +7517,13 @@ Enfin, de nombreux régimes spéciaux bénéficient d’une subvention versée p
 
 <!-- p. 179 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 179 -->
 
 Encadré 1 ● Le cas particulier des branches famille et maladie (PUMa) Contrairement aux autres branches de la protection sociale qui sont éclatées entre de multiples régimes, les comptes de la branche famille sont consolidés dans les comptes de la CNAF, bien que cette caisse partage la gestion de la branche avec d’autres régimes. Depuis 2014, la branche famille de la MSA est totalement intégrée dans les comptes de la CNAF. Les charges de prestations extralégales et de gestion administrative, ainsi que les cotisations qui les financent, qui apparaissaient encore dans les comptes de la branche famille de la MSA en 2013 ont été intégrées au compte de la CNAF. La LFSS pour 2016 a profondément modifié la présentation des comptes de la branche maladie du régime général : elle est ainsi devenue une branche quasi-universelle sur le modèle de la branche famille. Elle retrace désormais les prestations de droit commun des autres régimes maladie (hors part spécifique) ainsi que leurs produits de cotisations, de CSG et leurs recettes fiscales dédiées au financement de ces dépenses. Par ailleurs, le mécanisme de compensation bilatérale a été supprimé. Au total, la PUMa a donc profondément modifié les mécanismes d’équilibrage des régimes d’assurance maladie. Les flux financiers entre la CNAM et les autres régimes maladie – et notamment les mécanismes d’équilibrage diminuent très fortement. Dans ce rapport, les comptes de la CNAM sont présentés sur le champ élargi de la PUMA. Cependant, les comptes des autres régimes maladie, présentés dans le chapitre 6, correspondent à l’ensemble du champ de la branche maladie couverte par ces régimes. Ainsi, il n’y a pas identité entre les transferts d’équilibrage de la CNAM et ceux figurant dans les comptes des autres régimes maladie.
 
 ###### Tableau 1 ● L’équilibrage financier des régimes par branche
 
 <!-- tableau id=p179-t261 pages=179 -->
-Branche Maladie (1) Branche AT Branche Vieillesse
+- **Titre** : Branche Maladie (1) Branche AT Branche Vieillesse
 
 | Régimes agricoles |
 | --- |
@@ -7791,7 +7557,6 @@ Les zones grisées bleues indiquent que le risque n’est pas couvert par le ré
 
 <!-- p. 180 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 180 -->
 
 En dehors du régime général, les régimes de base qui ne bénéficient d’aucun mécanisme d’équilibrage sont notamment la CNRACL, la CNAVPL, la CNBF et la branche vieillesse de la CRPCEN. Certains régimes n’en bénéficient que pour une partie des branches, tel que le régime des exploitants agricoles dont les branches AT et vieillesse ne bénéficient pas de mécanismes d’équilibrage, ou la CNIEG pour le financement de certains droits de retraite (cf. fiche 6.10).
 
@@ -7821,12 +7586,11 @@ En 2018, les autres mécanismes d’équilibrage diminueront en raison de la con
 
 <!-- p. 181 -->
 <!-- entete-page: 5 • Du régime général aux autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 181 -->
 
 ###### Tableau 2 ● Evolution des mécanismes d’équilibrage
 
 <!-- tableau id=p181-t093 pages=181 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7864,7 +7628,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A).
 ##### 5.4 • Les mécanismes d’équilibrage
 
 <!-- tableau id=p181-t579 pages=181 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -7881,7 +7645,6 @@ en millions d’euros
 # REGIME GENERAL
 
 <!-- p. 184 -->
-<!-- pied-page: 184 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.1 Régime des salariés agricoles
 
@@ -7899,12 +7662,11 @@ En revanche, les produits de cotisations, après avoir été stables en 2015, on
 
 <!-- p. 185 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 185 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p185-t077 pages=185 -->
-effectifs et montants en millions d'euros
+- **Titre** : effectifs et montants en millions d'euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7922,14 +7684,14 @@ effectifs et montants en millions d'euros
 | › Charges nettes | 11 872 2,9 | 12 041 1,4 | 11 863 -1,5 | 12 151 2,4 |
 | › dont prestations Poids des prestations dans l'ensemble des charges | 10 542 1,4 88,8% | 10 630 0,8 88,3% | 10 775 1,4 90,8% | 10 975 1,9 90,3% |
 | › Résultat net | -30 | -11 | 3 | 11 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – MSA
+- **Source** : DSS/SDEPF/6A – MSA
+<!-- /tableau -->
 
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p185-t343 pages=185 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7950,9 +7712,9 @@ en millions d’euros
 | › Transfert d'équilibrage vieillesse Transfert d'équilibrage maladie | 589 452 | 695 18,1 668 47,8 | 396 -43,0 1 208 ++ | 517 30,4 1 257 4,0 |
 | › Charges nettes (après transferts d'équilibrage) Produits nets (après transferts d'équilibrage) | 11 872 2,9 11 842 2,7 | 12 041 1,4 12 030 1,6 | 11 865 -1,5 11 868 -1,3 | 12 148 2,4 12 163 2,5 |
 | › Résultat net avant transferts d'équilibrage | -30 | -11 | 3 | 14 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – MSA
+- **Source** : DSS/SDEPF/6A – MSA
+<!-- /tableau -->
 
 ##### 6.1 • Régime des salariés agricoles
 
@@ -7960,7 +7722,6 @@ Note : Suite au changement de mode de compensation de l’exonération sur les h
 
 <!-- p. 186 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 186 -->
 
 Parallèlement, l’évolution des charges en 2016 s’est révélée peu dynamique (+0,6%). Hors transfert d’équilibrage versé à la CNAV, elles ont même légèrement décru (-0,4%). Les prestations sociales ont connu une progression modérée (+0,7% après +1,6% en 2015). Les prestations vieillesse ont continué de diminuer légèrement en 2016 (-0,2% après -0,1% en 2015). Les prestations maladie n’ont progressé que de 1,7%.
 
@@ -7990,12 +7751,11 @@ En 2018, les charges de la branche augmenteraient de 2,8%. Cette hausse reflète
 
 <!-- p. 187 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 187 -->
 
 ###### Tableau 3 ● Branche maladie – maternité – invalidité – décès
 
 <!-- tableau id=p187-t077 pages=187 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8017,14 +7777,14 @@ en millions d’euros
 |  |  |  | - | - |
 | › Produits nets après transferts d'équilibrage | 4788 | 4867 | 4968 | 5106 |
 | › Résultat net après transferts d'équilibrage | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – CCMSA
+- **Source** : DSS/SDEPF/6A – CCMSA
+<!-- /tableau -->
 
 ###### Tableau 4 ● Branche vieillesse
 
 <!-- tableau id=p187-t463 pages=187 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8064,7 +7824,6 @@ Source : DSS/SDEPF/6A – MSA
 
 <!-- p. 188 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 188 -->
 
 ###### Les produits ne retrouveraient une évolution positive qu’à partir de 2018
 
@@ -8090,7 +7849,6 @@ Outre la fin de la montée en charge du décalage de l’âge légal, la mise en
 
 <!-- p. 189 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 189 -->
 
 ###### Les produits de la branche sont favorisés par le dynamisme des transferts reçus et des hausses de taux de cotisation
 
@@ -8137,13 +7895,12 @@ Encadré 2 ● Branche AT-MP : une situation financière qui s’améliore Les c
 |  | AUTRES PRODUITS NETS | 24 | 38,5 | 21 | -10,5 | 16 | -26,2 | 16 | -0,2 |
 |  | Résultat net | -30 |  | -12 |  | 3 |  | 14 |  |
 
-Source : DSS/SDEPF/6A – MSA.
+- **Source** : DSS/SDEPF/6A – MSA.
 <!-- /tableau -->
 
 ##### 6.1 • Régime des salariés agricoles
 
 <!-- p. 190 -->
-<!-- pied-page: 190 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.2 Régime des exploitants agricoles
 
@@ -8161,12 +7918,11 @@ En 2016, malgré la baisse des charges (-2,4%), la forte diminution des produits
 
 <!-- p. 191 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 191 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p191-t077 pages=191 -->
-effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d'euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8183,14 +7939,14 @@ effectifs en moyenne annuelle et montants en millions d'euros
 | dont branche maladie | 12 | 13 | 5 |  | 1 |  |
 | dont branche vieillesse | -306 | -265 | -79 |  | -48 |  |
 | dont branche AT-MP | 8 | 27 | 40 |  | 21 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - MSA
+- **Source** : DSS/SDEPF/6A - MSA
+<!-- /tableau -->
 
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p191-t299 pages=191 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -8209,13 +7965,12 @@ en millions d’euros
 |  |  |  |  |  | oi |
 | Charges nettes (après transferts d'équilibrage) Produits nets (après transferts d'équilibrage) | 15 770 15 485 | 15 289 15 064 | 14 916 14 886 | 14 660 14 635 | expl |
 | › Résultat net | -286 | -225 | -30 | -24 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - MSA
+- **Source** : DSS/SDEPF/6A - MSA
+<!-- /tableau -->
 
 <!-- p. 192 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 192 -->
 
 Les hausses des taux de cotisations vieillesse, issues du décret de décembre 2014, n’ont que très peu atténué l’ensemble de ces pertes.
 
@@ -8247,12 +8002,11 @@ Cette baisse découle des différentes mesures accordées aux exploitants en dif
 
 <!-- p. 193 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 193 -->
 
 ###### Tableau 3 ● Branche maladie – maternité – invalidité
 
 <!-- tableau id=p193-t077 pages=193 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8272,14 +8026,14 @@ en millions d’euros
 | › Charges nettes après transferts d'équilibrage | 7 494 | 7 252 | 7 178 | 7 114 |
 | › Produits nets après transfert d'équilibrage | 7 507 | 7 265 | 7 183 | 7 115 |
 | › Résultat net avant transferts d'équilibrage | 12 | 13 | 5 | 1 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - MSA
+- **Source** : DSS/SDEPF/6A - MSA
+<!-- /tableau -->
 
 ###### Tableau 5 ● Accidents du travail et maladie professionnelles
 
 <!-- tableau id=p193-t442 pages=193 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8303,7 +8057,6 @@ Source : DSS/SDEPF/6A - MSA
 
 <!-- p. 194 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 194 -->
 
 Les prestations sociales versées par la branche ont reculé de 1,3% en 2016, la baisse concernant aussi bien celles exécutées en ville que celles en établissements, en lien avec la baisse des bénéficiaires (-3,4%).
 
@@ -8335,12 +8088,11 @@ La baisse des prestations serait moins forte que les années précédentes (-2,4
 
 <!-- p. 195 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 195 -->
 
 ###### Tableau 4 ● Branche vieillesse
 
 <!-- tableau id=p195-t078 pages=195 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8378,16 +8130,15 @@ en millions d’euros
 | Produits exceptionnels | 2 | -23,2 | 1 | -- | 1 | 0,0 | 1 | 0,0 |
 | Autres produits nets (dont recours contre tiers) | 29 | -20,5 | 40 | 37,8 | 35 | -12,5 | 32 | -9,4 |
 | RÉSULTAT NET | -306 |  | -265 |  | -73 |  | -44 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - MSA
+- **Source** : DSS/SDEPF/6A - MSA
+<!-- /tableau -->
 
 Encadré 1 ● Branche AT-MP : un excédent attendu en hausse en 2017 Le montant des prestations légales a fortement diminué en 2016 (-8,9%). Les prestations exécutées en ville qui intègrent les soins de santé et le versement d’indemnités journalières, sont en baisse (-3,1%), malgré l’extension du dispositif d’indemnités journalières aux collaborateurs de chefs d’exploitation. En 2017, les prestations légales continueraient de diminuer en raison notamment de la baisse des effectifs de bénéficiaires. Toutefois, les versements d’indemnités journalières seraient en hausse (+5,2%) : la fraction du gain forfaitaire a été réévaluée (de 60% à 63%) suite à la mesure d’ajustement de prestations proposée en Conseil Supérieur des Prestations Sociales Agricoles (CSPSA). En 2018, les prestations légales augmenteraient sous l’effet de la hausse des prestations d’incapacité permanente (+11,1% après -11,1% en 2015). Les cotisations de la branche AT sont calculées de manière forfaitaire selon les catégories de risques ; elles ont baissé en 2016 du fait de la baisse des effectifs de cotisants (-1,4%). Malgré la baisse des effectifs, elles devraient augmenter de 8,3% en 2017, portées par la hausse du montant forfaitaire de de la cotisation. En 2018, les produits de cotisations repartiraient à la baisse (-4,4%).
 
 ##### 6.2 • Régime des exploitants agricoles
 
 <!-- p. 196 -->
-<!-- pied-page: 196 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.3 Le Régime social des indépendants (RSI)
 
@@ -8405,12 +8156,11 @@ En 2017, le besoin de financement du RSI ne bénéficierait plus de cet effet, e
 
 <!-- p. 197 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 197 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p197-t077 pages=197 -->
-Effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : Effectifs en moyenne annuelle et montants en millions d'euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8437,7 +8187,7 @@ Effectifs en moyenne annuelle et montants en millions d'euros
 ###### Tableau 2 ● RSI – Charges et produits nets de l’ensemble des risques
 
 <!-- tableau id=p197-t341 pages=197 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8480,14 +8230,13 @@ en millions d’euros
 | Charges nettes hors tranfert d'équilibrage RG | 16 850 | 1,4 | 16 930 | 0,5 | 17 250 | 1,9 | 17 625 | 2,2 |
 | Résultat net hors transfert d'équilibrage RG | - 2 275 -11,6 |  | - 3 62 -- |  | - 2 569 ++ |  | - 2 730 6,3 |  |
 
-Source:RSIetDSS/SDEPF/6A
+- **Source** : RSIetDSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### 6.3 • Le Régime social des indépendants (RSI)
 
 <!-- p. 198 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 198 -->
 
 Outre ces effets portant sur les produits de CSG, les recettes du régime ont sensiblement diminué en 2016 du fait d’une diminution des recettes de cotisations nettes et du produit de transfert de compensation démographique (-9%).
 
@@ -8517,12 +8266,11 @@ Cependant, comme en 2016, l’effet lié aux TO serait pour partie atténué par
 
 <!-- p. 199 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 199 -->
 
 ###### Tableau 3 ● RSI – Charges et produits nets de la branche maladie
 
 <!-- tableau id=p199-t077 pages=199 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -8547,7 +8295,6 @@ en millions d’euros
 
 <!-- p. 200 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 200 -->
 
 Cette baisse des cotisations nettes serait en outre atténuée par l’élargissement du champ des exonérations compensées par l’Etat. Suite à la LFSS pour 2017, le RSI bénéficiera de la prise en charge des exonérations ACCRE (aides pour les chômeurs créateurs d’entreprise).
 
@@ -8575,12 +8322,11 @@ Après avoir diminué en 2015, le besoin de financement des régimes vieillesse 
 
 <!-- p. 201 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 201 -->
 
 ###### Tableau 3 ● RSI – Charges et produits nets de la branche vieillesse
 
 <!-- tableau id=p201-t078 pages=201 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8636,7 +8382,6 @@ en millions d’euros
 Source : RSI et DSS/SDEPF/6A
 
 <!-- p. 202 -->
-<!-- pied-page: 202 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.4 Régime de retraite des fonctionnaires civils et militaires de l’Etat
 
@@ -8645,7 +8390,7 @@ Encadré 1 ● Présentation générale Le régime spécial de retraite des fonc
 ##### 6.4 • Régime de retraite des fonctionnaires civils et militaires de l’Etat
 
 <!-- tableau id=p202-t533 pages=202 -->
-Taux de cotisation salariale de la FPE au 1er janvier
+- **Titre** : Taux de cotisation salariale de la FPE au 1er janvier
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8659,12 +8404,11 @@ Les droits des ressortissants du régime, définis par le CPCMR, ont fait l’ob
 
 <!-- p. 203 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 203 -->
 
 ###### Tableau 1 ● Données générales – Ensemble des risques
 
 <!-- tableau id=p203-t077 pages=203 -->
-effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d'euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8678,16 +8422,15 @@ effectifs en moyenne annuelle et montants en millions d'euros
 | › Charges nettes | 52 453 0,6 | 53 236 1,5 | 53 663 0,8 | 54 825 2,2 |
 | › dont prestations nettes Poids des prestations dans l'ensemble des charges | 51 546 1,1 98,3% | 52 132 1,1 97,9% | 52 743 1,2 98,3% | 53 883 2,2 98,3% |
 | › Résultat net | 0 | 0 | 0 | 0 |
+
+- **Source** : DSS/SDEPF/6A - SRE et Direction du budget
+- **Lecture** : La distinction entre les deux branches vieillesse et invalidité de la FPE étant conventionnelle, la présentation ci-après des résultats et des estimations est faite toutes branches confondues.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A - SRE et Direction du budget
-
-Note de lecture : La distinction entre les deux branches vieillesse et invalidité de la FPE étant conventionnelle, la présentation ci-après des résultats et des estimations est faite toutes branches confondues.
 
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p203-t292 pages=203 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -8710,13 +8453,13 @@ en millions d’euros
 | › AUTRES PRODUITS NETS | 22 -15,3 | 21 -2,4 | 22 2,6 | 22 0,0 |  |
 | › Résultat net | 0 | 0 | 0 | 0 |  |
 
-Source:DSS/SDEPF/6A-SREetDirectiondubud et
+- **Source** : DSS/SDEPF/6A-SREetDirectiondubud et
 <!-- /tableau -->
 
 ###### Tableau 3 ● Contribution des différents facteurs à l’évolution des pensions de retraite
 
 <!-- tableau id=p203-t674 pages=203 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -8724,13 +8467,12 @@ en points
 | › Effectifs | 1,0 | 0,8 | 1,0 | 1,1 |
 | › Revalorisation | 0,0 | 0,1 | 0,2 | 0,9 |
 | › Pension moyenne | 0,2 | 0,4 | 0,1 | 0,3 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et SRE
+- **Source** : DSS/SDEPF/6A et SRE
+<!-- /tableau -->
 
 <!-- p. 204 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 204 -->
 
 ##### La cotisation d’équilibre de l’employeur resterait stable en 2017
 
@@ -8758,12 +8500,11 @@ Enfin, la FPE a bénéficié d’un transfert net de décentralisation de 301 M�
 
 <!-- p. 205 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 205 -->
 
 ###### Tableau 4 ● Contribution des principaux facteurs à l’évolution des cotisations d’équilibre
 
 <!-- tableau id=p205-t077 pages=205 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -8785,9 +8526,9 @@ en points
 | › au titre des prestations | 0,1 | 0,1 | 0,1 | 0,1 |
 | › au titre de la compensation | 0,0 | 0,0 | 0,0 | 0,0 |
 | Autres charges et produits nets | 0,0 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A- SRE et Direction du budget
+- **Source** : DSS/SDEPF/6A- SRE et Direction du budget
+<!-- /tableau -->
 
 Encadré 2 ● Compte des fonctionnaires civils et militaires Le compte présenté dans ce rapport n’est pas fondé sur un tableau centralisé des données comptables comme pour les autres régimes. Il est reconstitué à partir des données fournies par le service des retraites de l’État et la direction du budget et se rapproche donc de la présentation du compte d’affectation spéciale (CAS) « Pensions » dans les documents budgétaires, à quelques différences près :
 
@@ -8800,7 +8541,6 @@ Encadré 2 ● Compte des fonctionnaires civils et militaires Le compte présent
 - Les charges de chaque exercice sont exactement équilibrées, en droits constatés, par des cotisations d’équilibre de l’employeur principal, conformément aux principes applicables aux régimes d’employeur. En comptabilité budgétaire, le solde du CAS Pensions peut au contraire être excédentaire ou déficitaire, du moment que son solde cumulé reste positif, conformément à l’obligation d’équilibre fixée par l’article 21 de la LOLF. Le taux de la contribution employeur dont s’acquittent tous les employeurs de fonctionnaires de l’État est fixé chaque année ex ante pour équilibrer le CAS, compte tenu des prévisions de dépenses, d’autres recettes et du niveau du solde cumulé. Cette construction ex ante et la gestion pluriannuelle de l’équilibre expliquent pourquoi, ex post, le niveau de cotisations d’équilibre de l’employeur principal nécessaire pour équilibrer le compte de résultat du régime diffère dans la présentation de ce rapport.
 
 <!-- p. 206 -->
-<!-- pied-page: 206 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.5 Caisse nationale militaire de sécurité sociale
 
@@ -8824,12 +8564,11 @@ En 2018, les charges seraient en augmentation plus modérée (+0,8%) mais toutef
 
 <!-- p. 207 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 207 -->
 
 ###### Tableau 1 ● CNMSS – Effectifs de cotisants et de bénéficiaires
 
 <!-- tableau id=p207-t077 pages=207 -->
-Effectifs en moyenne annuelle et montants en millions d’euros
+- **Titre** : Effectifs en moyenne annuelle et montants en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8850,13 +8589,13 @@ Effectifs en moyenne annuelle et montants en millions d’euros
 | Poids des prestations dans l'ensemble des charges | 87,5% |  | 92,6% |  | 92,8% |  | 92,6% |  |
 | Résultat net | 0 |  | 0 |  | 0 |  | 0 |  |
 
-Source:DSS/SDEPF/6A-CNMSS
+- **Source** : DSS/SDEPF/6A-CNMSS
 <!-- /tableau -->
 
 ###### Tableau 2 ● CNMSS – Evolution des charges et produits nets
 
 <!-- tableau id=p207-t283 pages=207 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8879,13 +8618,12 @@ en millions d’euros
 | ›› Charges nettes avant transfert d'équilibrage Produits net avant transfert d'équilibrage | 1 692 1,7 1 770 0,9 | 1 675 -1,0 1 501 -15,2 | 1 702 1,6 1 458 -2,8 | 1 716 0,8 1 460 0,1 |
 | › RESULTAT NET AVANT TRANSFERT D'EQUILIBRAGE | 79 | -174 | -244 | -256 |
 
-Source : DSS/SDEPF/6A-CNMSS
+- **Source** : DSS/SDEPF/6A-CNMSS
 <!-- /tableau -->
 
 ##### 6.5 • Caisse nationale militaire de sécurité sociale
 
 <!-- p. 208 -->
-<!-- pied-page: 208 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.6 Régime spécial des fonctionnaires territoriaux et hospitaliers
 
@@ -8903,12 +8641,11 @@ En 2011, le déficit de la CNRACL s’est légèrement résorbé avec le début 
 
 <!-- p. 209 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 209 -->
 
 ###### Tableau 1 ● CNRACL et FATIACL – Données générales
 
 <!-- tableau id=p209-t080 pages=209 -->
-effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d'euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8927,14 +8664,14 @@ effectifs en moyenne annuelle et montants en millions d'euros
 | dont prestations nettes | 18 140 | 3,5 | 18 845 | 3,9 | 19 593 | 4,0 | 20 531 | 4,8 |
 | Poids des prestations dans l'ensemble des charges | 89,1% |  | 89,9% |  | 90,3% |  | 90,7% |  |
 | Résultat net | 321 |  | 301 |  | 107 |  | -479 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
+- **Source** : DSS/SDEPF/6A - Caisse des dépôts et consignations
+<!-- /tableau -->
 
 ###### Tableau 2 ● CNRACL et FATIACL – Tous risques
 
 <!-- tableau id=p209-t296 pages=209 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8962,7 +8699,7 @@ Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
 ###### Tableau 3 ● Contribution des différents facteurs à l’évolution des cotisations sociales des actifs de la branche vieillesse
 
 <!-- tableau id=p209-t624 pages=209 -->
-en points
+- **Titre** : en points
 
 |  |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -8974,13 +8711,12 @@ en points
 | ›› Assiette salariale | B = A + (d) | 2,1% | 1,2% | 2,3% | 0,9% |
 | ››› Effet hausse de taux de cotisation | (e) | 1,3% | 1,3% | 1,0% | 0,7% |
 | ›› Hausse des cotisations sociales des actifs (hors rachats) | C = B + (e) | 3,4% | 2,5% | 3,3% | 1,5% |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
+- **Source** : DSS/SDEPF/6A - Caisse des dépôts et consignations
+<!-- /tableau -->
 
 <!-- p. 210 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 210 -->
 
 En 2013, le régime a bénéficié du transfert d’une partie (0,2 Md€) des réserves du fonds pour l’emploi hospitalier (FEH) et d’une hausse de taux de cotisations patronales de 2,7 points étalées sur deux ans.
 
@@ -9006,12 +8742,11 @@ Enfin, le transfert de cotisations versé à l’Etat afin de neutraliser le co�
 
 <!-- p. 211 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 211 -->
 
 ###### Tableau 4 ● Branche vieillesse et maladie
 
 <!-- tableau id=p211-t077 pages=211 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | Branche vieillesse et maladie | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9082,7 +8817,7 @@ Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
 ###### Tableau 5 ● Historique de la situation financière de la CNRACL
 
 <!-- tableau id=p211-t685 pages=211 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9091,13 +8826,12 @@ en millions d’euros
 | hausses de taux de cotisation | 0 | 0 | 118 | 255 | 1 134 | 2 061 | 2 304 | 2 549 | 2 750 | 2 886 |
 | produits exceptionnels | 0 | 0 | 0 | 690 | 200 | 0 | 0 | 0 | 0 | 0 |
 | Résultat net (après transferts de décentralisation, hausses de taux et produits exceptionnels) | 27 | -491 | -375 | -14 | -105 | 432 | 296 | 274 | 84 | -498 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
+- **Source** : DSS/SDEPF/6A - Caisse des dépôts et consignations
+<!-- /tableau -->
 
 <!-- p. 212 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 212 -->
 
 ###### Les cotisations sociales demeurent dynamiques sur la période mais ralentiraient en 2018
 
@@ -9117,7 +8851,6 @@ Représentant 96% des charges du régime, les allocations temporaires d’invali
 
 <!-- p. 213 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 213 -->
 
 ###### Encadré 2 ● Le transfert de décentralisation
 
@@ -9161,19 +8894,18 @@ Un transfert net de décentralisation décroissant depuis 2015 en raison de la p
 ###### Tableau 7 ● FATIACL
 
 <!-- tableau id=p213-t638 pages=213 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | 2015 % | 2016 % | 2017 (p) % | 2018 (p) % |
 | › CHARGES NETTES Prestations « AT-MP» nettes (ATI) Autres charges nettes (dont charges de gestion courante) | 169,3 2,2 162,2 2,2 7,1 2,5 | 170,1 0,4 162,9 0,4 7,2 0,7 | 175,5 3,2 167,9 3,1 7,6 5,6 | 181,0 3,2 173,2 3,2 7,8 2,7 |
 | › PRODUITS NETS Cotisations sociales nettes Autres produits nets Résultat net | 194,5 2,0 192,6 2,0 1,6 12,9 25,1 | 197,1 1,3 194,8 1,1 2,0 25,2 27,0 | 198,1 0,5 196,3 0,8 1,6 -21,8 22,7 | 199,3 0,6 197,5 0,6 1,6 1,0 18,3 |
+
+- **Source** : DSS/SDEPF/6A - Caisse des dépôts et consignations
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
-
 <!-- p. 214 -->
-<!-- pied-page: 214 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.7 Le FSPOEIE
 
@@ -9188,7 +8920,7 @@ Présentation générale Institué par la loi du 21 mars 1928, afin de créer un
 - une subvention d’équilibre : les cotisations salariales et patronales ne permettant pas de couvrir les dépenses du programme budgétaire 742 « Ouvriers des établissements industriels de l'Etat », l'Etat assure l'équilibre de ce programme par le versement d'une subvention, opéré par les ministères employeurs d'ouvriers de l’Etat au prorata de leurs effectifs de pensionnés.
 
 <!-- tableau id=p214-t309 pages=214 -->
-Taux de cotisations salariale et patronale du FSPOEIE au 1er janvier
+- **Titre** : Taux de cotisations salariale et patronale du FSPOEIE au 1er janvier
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9205,7 +8937,7 @@ Les prestations servies suivent les mêmes règles que celles en vigueur dans la
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p214-t554 pages=214 -->
-effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d'euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9234,12 +8966,11 @@ Note de lecture : la distinction entre les deux branches du FSPOEIE, vieillesse 
 
 <!-- p. 215 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 215 -->
 
 ###### Tableau 2 ● Compte de résultat du FSPOEIE - Tous risques
 
 <!-- tableau id=p215-t077 pages=215 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9268,14 +8999,14 @@ en millions d’euros
 | › Résultat net | 56 |  | -13 |  | -52 |  | 15 |  |
 | › Produits nets (avant subventions d'équilibre) | 515 | -5,8 | 491 | -4,6 | 467 | -5,0 | 439 | -5,8 |
 | › Besoin de financement | 1 331 |  | 1 350 |  | 1 376 |  | 1 423 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A- Caisse des dépôts et consignations
+- **Source** : DSS/SDEPF/6A- Caisse des dépôts et consignations
+<!-- /tableau -->
 
 ###### Tableau 3 ● Contribution des principaux facteurs à l’évolution des charges et produits avant subvention d’équilibre
 
 <!-- tableau id=p215-t484 pages=215 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -9289,15 +9020,14 @@ en points
 | › Compensations | 1,1 | 0,6 | 1,6 | 1,5 |
 | › Remboursement de prestations | -0,3 | 0,0 | 0,0 | 0,0 |
 | › Autres produits nets | -0,2 | -0,1 | -0,1 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A- Caisse des dépôts et consignations
+- **Source** : DSS/SDEPF/6A- Caisse des dépôts et consignations
+<!-- /tableau -->
 
 ##### 6.7 • Le FSPOEIE
 
 <!-- p. 216 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 216 -->
 
 ##### Un régime démographiquement déficitaire financé en grande partie par une subvention d’équilibre
 
@@ -9327,12 +9057,11 @@ En 2017 et 2018, le transfert de compensation démographique augmenterait à nou
 
 <!-- p. 217 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 217 -->
 
 ###### Tableau 4 ● Branche vieillesse
 
 <!-- tableau id=p217-t077 pages=217 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9350,14 +9079,14 @@ en millions d’euros
 | › Résultat net | 56 | -13 | -52 | 15 |
 | › Produits nets (avant subventions d'équilibre) | 504 -5,9 | 479 -4,9 | 453 -5,4 | 424 -6,4 |
 | › Besoin de financement | 1 331 | 1 350 | 1 376 | 1 423 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A- Caisse des dépôts et consignations
+- **Source** : DSS/SDEPF/6A- Caisse des dépôts et consignations
+<!-- /tableau -->
 
 ###### Tableau 5 ● Branche invalidité
 
 <!-- tableau id=p217-t409 pages=217 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9368,16 +9097,14 @@ en millions d’euros
 | Cotisations sociales | 11 -1,6 | 12 9,1 | 13 11,3 | 15 12,3 |
 | › Cotisations patronales Cotisations salariales Divers produits techniques | 9 -2,3 2 0,8 0 -8,1 | 9 8,3 3 12,0 0 -23,5 | 10 10,5 3 14,0 0 -- | 11 11,7 3 14,6 0 - |
 | › Résultat net | 0 | 0 | 0 | 0 |
+
+- **Source** : DSS/SDEPF/6A- Caisse des dépôts et consignations
+- **Lecture** : Par construction les cotisations affectées à la branche maladie-invalidité équilibrent le compte de résultat, le FSPOEIE ne prélevant pas de cotisations spécifiques au titre de l’invalidité.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A- Caisse des dépôts et consignations
-
-Note de lecture : Par construction les cotisations affectées à la branche maladie-invalidité équilibrent le compte de résultat, le FSPOEIE ne prélevant pas de cotisations spécifiques au titre de l’invalidité.
 
 ##### 6.7 • Le FSPOEIE
 
 <!-- p. 218 -->
-<!-- pied-page: 218 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.8 Régime spécial des agents de la SNCF
 
@@ -9399,12 +9126,11 @@ Le régime de la SNCF est un régime structurellement déficitaire : le nombre d
 
 <!-- p. 219 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 219 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p219-t076 pages=219 -->
-effectifs en moyenne annuelle et montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -9425,7 +9151,7 @@ effectifs en moyenne annuelle et montants en millions d’euros
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p219-t287 pages=219 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9490,7 +9216,6 @@ Source : DSS/SDEPF/6A et CPRPSNCF
 
 <!-- p. 220 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 220 -->
 
 Le recul des cotisations nettes résulte de la comptabilisation d’une dotation aux provisions pour risque de remboursement et de la baisse de la masse salariale (-2,0%). Il a néanmoins été atténué par une hausse des taux de cotisation vieillesse. Au total, ces baisses de recettes ont été supérieures à la diminution des dépenses de prestations (-1,9% pour la branche maladie et -0,4% pour la branche vieillesse) entraînant une augmentation sensible du besoin de financement du régime en 2016.
 
@@ -9522,12 +9247,11 @@ Le mécanisme de compensation bilatérale a disparu à partir de 2016 au profit 
 
 <!-- p. 221 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 221 -->
 
 ###### Tableau 3 ● Branche maladie – maternité – invalidité – décès
 
 <!-- tableau id=p221-t077 pages=221 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9581,16 +9305,16 @@ en millions d’euros
 | › Compensations bilatérales | 527 | 476 |  | 0 |  | 0 |  | 0 |  |
 | › Transfert d'équilibrage/ intégration financière |  |  |  | 792 |  | 804 |  | 827 |  |
 | › Résultat net (après transfert d'équilibrage) | 0 | 0 |  | 0 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CPRPSNCF
+- **Source** : DSS/SDEPF/6A et CPRPSNCF
+<!-- /tableau -->
 
 ###### Tableau 4 ● Accidents du travail et maladies professionnelles
 
 ##### 6.8 • Régime spécial des agents de la SNCF
 
 <!-- tableau id=p221-t540 pages=221 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -9604,13 +9328,12 @@ en millions d’euros
 | COTISATIONS FICTIVES D'EMPLOYEUR AUTRES PRODUITS | 71 8 | 75 5,9 5 -42,6 | 76 1,5 1 -- | 77 0,6 0 -- | 76 -0,1 0 0,0 |
 | › Recours contre tiers Produits financiers | 1 7 | 0 --4 -35,1 | - --1 -- | 0 - - -- | 0 0,0 - - |
 | › Résultat net | - | - 0 | - 0 | 0 | - 0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et SNCF
+- **Source** : DSS/SDEPF/6A et SNCF
+<!-- /tableau -->
 
 <!-- p. 222 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 222 -->
 
 En 2017, le besoin de financement de la branche serait en légère hausse. Il serait lié principalement à la poursuite de la baisse de la CSG, contrecoup de l’inscription du produit exceptionnel de 2016.
 
@@ -9640,12 +9363,11 @@ Le besoin de financement est comblé par une subvention d’équilibre versée p
 
 <!-- p. 223 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 223 -->
 
 ###### Tableau 5 ●Branche vieillesse
 
 <!-- tableau id=p223-t077 pages=223 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9684,14 +9406,12 @@ en millions d’euros
 | Besoin de financement du régime | -3299 | -3276 |  | -3381 |  | -3246 |  | -3258 |  |
 | Subventions d'équilibre | 3299 | 3276 |  | 3381 |  | 3246 |  | 3258 |  |
 | Résultat net (après subvention d'équilibre) | 0 | 0 |  | 0 |  | 0 |  | 0 |  |
+
+- **Source** : DSS/SDEPF/6A et CPRPSNCF
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CPRPSNCF
-
-###### Tableau 6 ●Taux de cotisations de la branche vieillesse
-
 <!-- tableau id=p223-t419 pages=223 -->
-Tableau 6 ●Taux de cotisations de la branche vieillesse
+- **Titre** : Tableau 6 ●Taux de cotisations de la branche vieillesse
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9711,7 +9431,6 @@ Source : DSS/SDEPF/6A et CPRPSNCF
 Encadré 2 ● Zoom sur la composante T1 En 2016, à la suite d’une procédure engagée par la SNCF qui contestait la méthode utilisée pour distinguer les cadres et non cadres dans le calcul du taux T1, le Conseil d’Etat a annulé par deux décisions de mai et juillet 2016 les arrêtés de 2014 et 2015 fixant ce taux. Une dotation aux provisions sur les produits de cotisations de l’ordre de 0,1 Md€ a donc été inscrite dans le compte 2016, en l’absence d’arrêté fixant les nouvelles valeurs des taux T1, dotation destinée à couvrir le risque de remboursement de l’entreprise. Par l’arrêté du 2 mai 2017, les taux T1 définitifs des années 2013 à 2014 ont été corrigés et deux de 2015 et 2016 ont été fixés Cet arrêté conduit donc à une baisse de la composante T1. L’impact de cette nouvelle méthode de calcul est en défaveur de la caisse pour un montant de l’ordre de 30 M€ par an (100 M€ sur l’ensemble de la période). La prévision de cotisations pour l’année 2017 inclut donc une régularisation de -0,1 Md€ à ce titre. Ce remboursement à l’entreprise est neutralisé par la reprise sur la provision constituée en fin d’année 2016.
 
 <!-- p. 224 -->
-<!-- pied-page: 224 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.9 Régime spécial des agents de la RATP
 
@@ -9725,12 +9444,11 @@ Encadré 1 ● Présentation générale Le régime spécial des agents de la RAT
 
 <!-- p. 225 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 225 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p225-t077 pages=225 -->
-effectifs au 31 décembre et montant en millions d'euros
+- **Titre** : effectifs au 31 décembre et montant en millions d'euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -9750,7 +9468,7 @@ effectifs au 31 décembre et montant en millions d'euros
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p225-t355 pages=225 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9768,13 +9486,12 @@ en millions d'euros
 | › Subvention d'équilibre et transfert d'équilibrage Autres transferts | 619 4 | 618 -0,1 3 -9,9 | 637 3,0 7 ++ | 681 6,9 3 -- | 710 4,4 4 2,3 | s a |
 | › Autres produits nets | 7 | 7 -6,8 | 9 ++ | 7 -- | 7 10,1 | de |
 | Résultat net | 10 | -1 | -2 | 7 | 3 | al |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et RATP
+- **Source** : DSS/SDEPF/6A et RATP
+<!-- /tableau -->
 
 <!-- p. 226 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 226 -->
 
 ##### A compter de 2016, la branche maladie est financée par une cotisation patronale
 
@@ -9808,12 +9525,11 @@ La RATP équilibre la branche AT-MP via une contribution qui a augmenté en 2016
 
 <!-- p. 227 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 227 -->
 
 ###### Tableau 3a ● Branche maladie
 
 <!-- tableau id=p227-t077 pages=227 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9850,14 +9566,14 @@ en millions d'euros
 | Autres produits nets | 0 | 0 | \++ | 2 | \++ | 1 | \++ | 1 | \++ |
 | Résultat net | 0 | 0 |  | 0 |  | 0 |  | 0 |  |
 | Résultat net avant versements employeur et transfert d'équilibrage | -178 | -173 |  | -177 |  | -197 |  | -207 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et RATP.
+- **Source** : DSS/SDEPF/6A et RATP.
+<!-- /tableau -->
 
 ###### Tableau 3b ● Contribution des principaux facteurs à l’évolution des charges et produits nets de la branche maladie
 
 <!-- tableau id=p227-t460 pages=227 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017(p) | 2018(p) |
 | --- | --- | --- | --- | --- |
@@ -9878,7 +9594,7 @@ Source : DSS/SDEPF/6A et RATP.
 ###### Tableau 4 ● Branche accidents du travail et maladies professionnelles
 
 <!-- tableau id=p227-t599 pages=227 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -9892,13 +9608,12 @@ en millions d'euros
 | Contribution de l'employeur principal | 19,9 | 20,3 2,0 | 21,5 5,9 | 22,5 4,8 | 22,2 -1,5 |
 | Autres produits nets | 1,5 | 0,8 -47,2 | 0,9 18,1 | 0,9 ++ | 1,6 ++ |
 | Résultat net | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et RATP.
+- **Source** : DSS/SDEPF/6A et RATP.
+<!-- /tableau -->
 
 <!-- p. 228 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 228 -->
 
 ##### Les mesures d’accompagnement de la réforme de 2008 creuseraient le besoin de financement de la branche vieillesse à court terme
 
@@ -9924,12 +9639,11 @@ En 2017, ces dernières progresseraient encore de 0,7%, alors que les cotisation
 
 <!-- p. 229 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 229 -->
 
 ###### Tableau 5a ● Branche vieillesse
 
 <!-- tableau id=p229-t077 pages=229 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -9947,14 +9661,14 @@ en millions d'euros
 | Subvention d'équilibre | 619 | 618 -0,1 | 637 3,0 | 681 6,9 | 709 4,2 |
 | Autres produits nets | 6 | 6 -- | 7 13,3 | 5 -31,0 | 5 0,3 |
 | Résultat net | 10 | -1 | -2 | 7 | 3 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et RATP.
+- **Source** : DSS/SDEPF/6A et RATP.
+<!-- /tableau -->
 
 ###### Tableau 5b ● Contribution des principaux facteurs à l’évolution des charges et produits nets de la branche vieillesse
 
 <!-- tableau id=p229-t384 pages=229 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017(p) | 2018(p) |
 | --- | --- | --- | --- | --- |
@@ -9966,26 +9680,23 @@ en points
 | › Cotisations sociales | 0,9 | 0,8 | 0,2 | 0,3 |
 | › Subvention d'équilibre | -0,1 | 1,7 | 3,9 | 2,5 |
 | › Autres produits | 0,0 | 0,1 | -0,2 | 0,0 |
+
+- **Source** : DSS/SDEPF/6A et RATP.
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A et RATP.
-
-###### Tableau 6 ● Taux de cotisation de la branche vieillesse
-
 <!-- tableau id=p229-t582 pages=229 -->
-Tableau 6 ● Taux de cotisation de la branche vieillesse
+- **Titre** : Tableau 6 ● Taux de cotisation de la branche vieillesse
 
 | Taux de cotisations salariales dont hausse loi retraite de janvier 2014 dont hausse AGIRC-ARRCO dont hausse décrêt du 2 juillet 2012 | 2014 › 12,20% 0,15% 0,05% | 2015 › 12,30% 0,05% 0,05% | 2016 › 12,35% 0,05% | 2017 › 12,50% 0,05% 0,10% | 2018 › 12,55% 0,05% | - 6.9<br>- Régime spécial des agents de la RATP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux de cotisations patronales* | 18,39% | 18,56% | 19,0% | 18,97% | 18,92% |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et RATP.
+- **Source** : DSS/SDEPF/6A et RATP.
+<!-- /tableau -->
 
 (*) Taux estimatifs prévisionnels pour 2017 et 2018
 
 <!-- p. 230 -->
-<!-- pied-page: 230 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.10 Régime spécial des industries électriques et gazières (CNIEG)
 
@@ -10001,12 +9712,11 @@ Présentation générale Depuis la loi du 8 avril 1946 de nationalisation de l�
 
 <!-- p. 231 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 231 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p231-t077 pages=231 -->
-effectifs France entière en moyenne annuelle et montants en millions d’euros
+- **Titre** : effectifs France entière en moyenne annuelle et montants en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10022,9 +9732,9 @@ effectifs France entière en moyenne annuelle et montants en millions d’euros
 | dont prestations sociales nettes | 4 635,2 | 2,6 | 4 773,1 | 3,0 | 4 972,4 | 4,2 | 5 109,7 | 2,8 |
 | Poids des prestations dans l'ensemble des charges | 62,0% | 1,1 | 62,1% | 1,1 | 62,8% | 1,4 | 63,5% | 1,6 |
 | Résultat net | 35 |  | 1 |  | -59 |  | -13 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
+- **Source** : DSS/SDEPF/6A et CNIEG
+<!-- /tableau -->
 
 ###### Schéma 1 ● Flux financiers 2016 entre les différents acteurs de l’adossement
 
@@ -10065,7 +9775,7 @@ Source : DSS/SDEPF/6A
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p231-t495 pages=231 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2014 | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10102,13 +9812,12 @@ en millions d’euros
 | Produits de gestion courante | 4 | 3 | -3,9 | 27 | \++ | 26 | -1,3 | 25 | -5,5 |
 | Autres produits nets | 2 | 2 | -4,8 | 2 | 41,4 | 2 | -31,8 | 2 | 0,0 |
 | RESULTAT NET | 110,1 | 35 |  | 1 |  | -59 |  | -13 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
+- **Source** : DSS/SDEPF/6A et CNIEG
+<!-- /tableau -->
 
 <!-- p. 232 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 232 -->
 
 ##### Après plusieurs années excédentaires, la CNIEG serait en déficit à compter de 2017
 
@@ -10134,12 +9843,11 @@ A compter de 2018, le début de la montée en charge du relèvement de l’âge 
 
 <!-- p. 233 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 233 -->
 
 ###### Tableau 3 ● Branche vieillesse
 
 <!-- tableau id=p233-t077 pages=233 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2014 | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10189,10 +9897,8 @@ en millions d’euros
 
 Source : DSS/SDEPF/6A et CNIEG
 
-###### Tableau 4 ● Contribution des différents facteurs à l’évolution des droits propres
-
 <!-- tableau id=p233-t541 pages=233 -->
-Tableau  4 ● Contribution des différents facteurs à l’évolution des droits propres
+- **Titre** : Tableau  4 ● Contribution des différents facteurs à l’évolution des droits propres
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -10200,13 +9906,12 @@ Tableau  4 ● Contribution des différents facteurs à l’évolution des droit
 | › Effectifs | 2,1 | 3,0 | 3,8 | 1,2 |
 | › Revalorisation | 0,0 | 0,1 | 0,2 | 0,9 |
 | › Pension moyenne | 0,8 | 0,4 | 0,8 | 0,8 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
+- **Source** : DSS/SDEPF/6A et CNIEG
+<!-- /tableau -->
 
 <!-- p. 234 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 234 -->
 
 ###### La progression des droits spécifiques conduit à un fort dynamisme des cotisations patronales
 
@@ -10234,12 +9939,11 @@ Enfin, les risques invalidité et AT-MP, représentant 1,4% des charges nettes t
 
 <!-- p. 235 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 235 -->
 
 ###### Schéma 2 ● Décomposition des prestations vieillesse versées en 2015 selon leur mode de financement
 
 <!-- tableau id=p235-t094 pages=235 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | Prestations couvertes par les régimes de droit commun 2 699 (RG+AGIRC/ARRCO) |  |  |  | Prestations couvertes par les régimes de droit commun 2 699 (RG+AGIRC/ARRCO) |
 | --- | --- | --- | --- | --- |
@@ -10251,14 +9955,14 @@ en millions d’euros
 | - "droits spécifiques futurs " (relatifs aux droits acquis après l'adossement) : financement par les employeurs |  |  |  | 107 |
 | - "droits spécifiques divers" |  |  |  | 2 |
 | Prestations légales retraite totales versées par la CNIEG 4 640 |  |  |  |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
+- **Source** : DSS/SDEPF/6A et CNIEG
+<!-- /tableau -->
 
 ###### Tableau 5 ● Évolution des pensions de retraite versées selon leur mode de financement
 
 <!-- tableau id=p235-t301 pages=235 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10278,7 +9982,7 @@ Source : DSS/SDEPF/6A et CNIEG
 ###### Tableau 6 ● Branche maladie - invalidité
 
 <!-- tableau id=p235-t443 pages=235 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2014 | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10293,14 +9997,14 @@ en millions d’euros
 | › Cotisations patronales non plafonnées | 41,8 | 44 | 4,9 | 46 | 4,2 | 49 | 6,3 | 55 | 14,1 |
 | › Autres produits nets | 0,7 | 1 | 14,3 | 1 | 7,9 | 1 | -1,5 | 1 | -6,6 |
 | RESULTAT NET | 0,0 | 0 |  | 0 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
+- **Source** : DSS/SDEPF/6A et CNIEG
+<!-- /tableau -->
 
 ###### Tableau 7 ● Branche AT-MP
 
 <!-- tableau id=p235-t614 pages=235 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2014 | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10314,12 +10018,11 @@ en millions d’euros
 | › Cotisations patronales non plafonnées | 62,9 | 63 | -0,5 | 62 | -1,3 | 61 | -1,9 | 61 | 0,0 |
 | › Autres produits nets | 2,8 | 4 | 33,7 | 4 | 5,8 | 4 | 3,0 | 4 | -4,9 |
 | RESULTAT NET | 0,0 | 0 |  | 0 |  | 0 |  | 0 |  |
+
+- **Source** : DSS/SDEPF/6A et CNIEG
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
-
 <!-- p. 236 -->
-<!-- pied-page: 236 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.11 Caisse autonome nationale de sécurité sociale dans les mines (CANSSM)
 
@@ -10345,12 +10048,11 @@ Si la baisse des effectifs de cotisants se traduit par une réduction continue d
 
 <!-- p. 237 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 237 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p237-t077 pages=237 -->
-effectifs en moyenne annuelle et montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d’euros
 
 |  | 2014 2015 % 2016 % 2017 (p) % 2018 (p) % | 2014 2015 % 2016 % 2017 (p) % 2018 (p) % | 2014 2015 % 2016 % 2017 (p) % 2018 (p) % | 2014 2015 % 2016 % 2017 (p) % 2018 (p) % |
 | --- | --- | --- | --- | --- |
@@ -10372,7 +10074,7 @@ effectifs en moyenne annuelle et montants en millions d’euros
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p237-t300 pages=237 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -10400,7 +10102,6 @@ Le besoin  de financement est mesuré ici comme la somme du transfert d’équil
 
 <!-- p. 238 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 238 -->
 
 Cela a sensiblement réduit le produit de CSG reçu par la CANSSM. En conséquence, le besoin de financement a fortement augmenté en 2016. En 2017 et 2018, la baisse tendancielle des dépenses de prestations se traduirait par une baisse du besoin de financement du régime.
 
@@ -10438,12 +10139,11 @@ Il devrait légèrement se réduire en 2017 et 2018 en raison d’une moindre ba
 
 <!-- p. 239 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 239 -->
 
 ###### Tableau 3 ● Branches maladie et AT-MP
 
 <!-- tableau id=p239-t077 pages=239 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10476,7 +10176,6 @@ en millions d’euros
 
 <!-- p. 240 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 240 -->
 
 Enfin, compte tenu du poids marginal des cotisations, la branche AT-MP est presque intégralement financée par un transfert de compensation en provenance de la CNAM-ATMP qui s’est élevé à 270 M€ en 2016. Ce transfert diminuerait en 2017 et 2018, parallèlement à la baisse des prestations AT-MP.
 
@@ -10512,12 +10211,11 @@ En 2014, celle-ci avait fortement progressé (+4,3%) en raison de l’absence de
 
 <!-- p. 241 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 241 -->
 
 ###### Tableau 4 ● Branche vieillesse
 
 <!-- tableau id=p241-t077 pages=241 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10587,7 +10285,6 @@ Autres produits (y compris cotisations)
 Source : DSS/SD-EPF/6A et Caisse des dépôts et consignation.
 
 <!-- p. 242 -->
-<!-- pied-page: 242 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.12 Etablissement national des invalides de la marine (ENIM)
 
@@ -10623,12 +10320,11 @@ Hors transferts d’équilibrage, le besoin de financement des branches maladie 
 
 <!-- p. 243 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 243 -->
 
 ###### Tableau 1 ● ENIM – Données générales
 
 <!-- tableau id=p243-t080 pages=243 -->
-Effectifs en fin d’année et montants en millions d’euros
+- **Titre** : Effectifs en fin d’année et montants en millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10644,13 +10340,13 @@ Effectifs en fin d’année et montants en millions d’euros
 | dont prestations sociales poids des prestations dans l'ensemble des charges | 1 522 -0,7 97% | 1 491 -2,1 97% | 1 489 -0,1 97% |  | 1 488 -0,1 97% |  |
 | Résultat net | -7 | -24 | -1 |  | 0 |  |
 
-Source : DSS/SDEPF/6A-ENIM.
+- **Source** : DSS/SDEPF/6A-ENIM.
 <!-- /tableau -->
 
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p243-t340 pages=243 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -10671,12 +10367,11 @@ en millions d'euros
 | › Transferts d'équilibrage - branche maladie Transferts d'équilibrage - branche AT-MP Subvention d'équilibre - branche vieillesse | 249 8,3 65 -3,4 853 4,0 | 266 6,6 60 -6,9 815 -4,5 | 313 17,9 64 6,0 817 0,3 | 306 -2,3 61 -4,0 814 -0,4 | abliss |
 | › Résultat net avant subvention et transfert d'équilibrage | -1 174 | -1 165 | -1 196 | -1 181 | Et |
 
-Source : DSS/SDEPF/6A – ENIM. •
+- **Source** : DSS/SDEPF/6A – ENIM. •
 <!-- /tableau -->
 
 <!-- p. 244 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 244 -->
 
 Pris séparément, les résultats des branches maladie et AT-MP évoluent en sens contraire. Si le besoin de financement de la branche AT-MP a diminué (60 M€ contre 65 M€ en 2015) en cohérence avec la baisse de 3,7 % des prestations légales, celui de la branche maladie a augmenté.
 
@@ -10712,12 +10407,11 @@ En 2018, les prestations sociales continueraient de décroître, et les cotisati
 
 <!-- p. 245 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 245 -->
 
 ###### Tableau 3 ● Branches maladie et AT-MP
 
 <!-- tableau id=p245-t080 pages=245 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10738,14 +10432,14 @@ en millions d'euros
 | › Produits nets avant transferts d'équilibrage | 178 4,2 | 142 -20,1 | 115 -19,3 | 114 -0,4 |
 | › Résultat net avant transferts d'équilibrage | -314 | -326 | -377 | -367 |
 | ) Source:DSS/SDEPF/6A–ENIM |  |  |  |  |
-<!-- /tableau -->
 
-Note : La distinction entre les deux branches maladie et AT-MP de l’ENIM étant conventionnelle, la présentation des résultats et des estimations est faite toutes branches confondues.
+- **Note** : La distinction entre les deux branches maladie et AT-MP de l’ENIM étant conventionnelle, la présentation des résultats et des estimations est faite toutes branches confondues.
+<!-- /tableau -->
 
 ###### Tableau 4 ● Branche vieillesse
 
 <!-- tableau id=p245-t477 pages=245 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -10764,11 +10458,10 @@ en millions d'euros
 | › Produits nets avant subventions d'équilibrage | 223 -5,8 | 231 3,5 | 237 2,6 | 235 -0,7 | E |
 | › Résultat net avant subventions d'équilibrage | -860 | -839 | -819 | -814 | • |
 
-Source : DSS/SDEPF/6A – ENIM.
+- **Source** : DSS/SDEPF/6A – ENIM.
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- pied-page: 246 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.13 Caisse de retraite et de prévoyance des clercs et employés de notaires
 
@@ -10790,12 +10483,11 @@ Les chiffres d’affaires du premier semestre 2017 montrent que le secteur conti
 
 <!-- p. 247 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 247 -->
 
 ###### Tableau 1 ● CRPCEN – Effectifs de cotisants et de bénéficiaires
 
 <!-- tableau id=p247-t077 pages=247 -->
-effectifs  en moyenne annuelle et montants en millions d’euros
+- **Titre** : effectifs  en moyenne annuelle et montants en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10816,14 +10508,14 @@ effectifs  en moyenne annuelle et montants en millions d’euros
 | dont prestations | 1 101,8 | 1 101,0 | -0,1% | 1 123,3 | 2,0% | 1 138,2 | 1,3% | 1 164,4 | 2,2% |
 | Poids des prestations dans l'ensemble des charges | 93,1% | 93,2% |  | 94,4% |  | 96,6% |  | 96,7% |  |
 | Résultat net | -18 | 7 |  | 31 |  | 47 |  | 56 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A-CRPCEN
+- **Source** : DSS/SDEPF/6A-CRPCEN
+<!-- /tableau -->
 
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p247-t316 pages=247 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -10850,7 +10542,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 248 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 248 -->
 
 En conséquence, les produits de cotisations, qui continueraient de bénéficier des hausses des taux vieillesse en 2017, croîtraient de plus de 5%. Au global, malgré le contrecoup du produit exceptionnel de CSG enregistré en 2016 et la perte de sa part de droits tabacs, les produits nets de la CRPCEN connaitraient une légère augmentation de 0,3% en 2017.
 
@@ -10874,12 +10565,11 @@ La santé financière du régime s’était nettement améliorée en 2015, déga
 
 <!-- p. 249 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 249 -->
 
 ###### Tableau 3 ● Branche maladie
 
 <!-- tableau id=p249-t077 pages=249 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10906,7 +10596,7 @@ Source : DSS/SDEPF/6A – CRPCEN
 ###### Tableau 4 ● Branche vieillesse
 
 <!-- tableau id=p249-t470 pages=249 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2014 | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10939,12 +10629,11 @@ en millions d’euros
 | Produits financiers | 15 | 14 | -5,1 | 6 | -- | 5 | -21,5 | 5 | 0,0 |
 | Produits de gestion courante | 11 | 11 | -2,7 | 11 | 1,2 | 11 | -5,3 | 11 | -0,6 |
 | RÉSULTAT NET | -32 | 7 |  | 31 |  | 47 |  | 56 |  |
+
+- **Source** : DSS/SDEPF/6A - CRPCEN
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A - CRPCEN
-
 <!-- p. 250 -->
-<!-- pied-page: 250 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.14 Caisse nationale d’assurance vieillesse des professions libérales
 
@@ -10970,12 +10659,11 @@ Le rendement des cotisations brutes a progressé de 24,3% en 2016 alors que la p
 
 <!-- p. 251 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 251 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p251-t082 pages=251 -->
-Effectif en moyenne annuelle et montants en millions d’euros
+- **Titre** : Effectif en moyenne annuelle et montants en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -10989,13 +10677,13 @@ Effectif en moyenne annuelle et montants en millions d’euros
 | dont prestations nettes Poids des prestations dans l'ensemble des charges | 1 301 64,5% | 1 374 5,6 66,3% | 1 447 5,3 64,1% | 1 518 4,9 61,9% | 1 588 4,6 68,7% |
 | Résultat net | 124 | 426 | 633 | 183 | 336 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Tableau 2 ● Régime de base de la CNAVPL
 
 <!-- tableau id=p251-t279 pages=251 -->
-Montants en millions d’euros
+- **Titre** : Montants en millions d’euros
 
 |  | 2014 | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11056,7 +10744,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 252 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 252 -->
 
 La modification du calendrier a également majoré la partie provisionnelle puisque le revenu de référence utilisé est désormais celui relatif à l’année précédente et non plus celui deux ans auparavant, effet dont l’impact est estimé à 185 M€.
 
@@ -11088,12 +10775,11 @@ Le niveau de ce transfert a augmenté de 0,1 Md€ (+16%) en 2016. Cette hausse 
 
 <!-- p. 253 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 253 -->
 
 ###### Tableau 3 ● Contribution des facteurs à l’augmentation des charges et des produits
 
 <!-- tableau id=p253-t078 pages=253 -->
-En points
+- **Titre** : En points
 
 |  | 2 015 | 2 016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -11113,9 +10799,9 @@ En points
 | › Cotisations prises en charge par l’État | 22 | 0 | 11 | 11 |
 | › Produits financiers | 11 | 48 | 32 | 46 |
 | › Autres produits | 4 | 5 | 2 | 2 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 Encadré 2 ● Impacts des mesures affectant la CNAVPL Une série de mesures ont été prises entre 2012 et 2015 dans le but de rééquilibrer le régime. Elles consistent en plusieurs hausses de taux et élargissements d’assiette des cotisations.
 
@@ -11172,7 +10858,6 @@ Source : DSS/SDEPF/6A
 [^100]: 100 000
 
 <!-- p. 254 -->
-<!-- pied-page: 254 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 6.15 Les autres régimes
 
@@ -11207,9 +10892,9 @@ effectifs en fin d’année
 | Rentes accidents du travail du département de Paris - D-PARIS | 0 |  |  | 7 |
 | Chemins de fer de l'Hérault - CHF HER *** | 0 | 1 |  |  |
 | Total autres régimes spéciaux | 2 123 | 90 790 | 94 763 | 81 294 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A. *      A partir de 2018, le FCAT et les FCATA sont intégrés dans les comptes de la CNAMTS et de la MSA. **    Le régime du port autonome de Bordeaux est intégré à la CNAMTS au cours de l'année 2017. ***  Le régime des chemins de fer de l'Hérault est désormais clos suite au décès du dernier bénéficiaire.
+- **Source** : DSS/SDEPF/6A. * A partir de 2018, le FCAT et les FCATA sont intégrés dans les comptes de la CNAMTS et de la MSA. ** Le régime du port autonome de Bordeaux est intégré à la CNAMTS au cours de l'année 2017. *** Le régime des chemins de fer de l'Hérault est désormais clos suite au décès du dernier bénéficiaire.
+<!-- /tableau -->
 
 ###### Tableau 2 ● Données générales
 
@@ -11225,12 +10910,11 @@ Source : DSS/SD-EPF/6A.
 
 <!-- p. 255 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 255 -->
 
 ###### Tableau 3 ● Charges et produits nets, toutes branches, des autres régimes « spéciaux »
 
 <!-- tableau id=p255-t077 pages=255 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -11257,7 +10941,7 @@ Source: DSS/SD-EPF/6A.
 ###### Tableau 4 ● Soldes par régimes « spéciaux »
 
 <!-- tableau id=p255-t467 pages=255 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |  |
 | --- | --- | --- | --- | --- | --- |
@@ -11281,13 +10965,12 @@ en millions d’euros
 | Rentes accidents du travail du département de Paris - D-PARIS | 0 | 0 | 0 | 0 |  |
 | Chemins de fer de l'Hérault - CHF HER *** | 0 | 0 |  |  |  |
 | Solde des autres régimes spéciaux e | 61 | 66 | 58 | 50 | s |
-<!-- /tableau -->
 
-Source : DSS/SD-EPF/6A.
+- **Source** : DSS/SD-EPF/6A.
+<!-- /tableau -->
 
 <!-- p. 256 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 256 -->
 
 ##### SASPA : les dépenses ont baissé en 2016 et se stabiliseraient en 2017 et 2018
 
@@ -11317,12 +11000,11 @@ En 2017, l’excédent du régime (55 M€) serait en baisse : la hausse des cha
 
 <!-- p. 257 -->
 <!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 257 -->
 
 ###### Tableau 5 ● SASPA – Évolution des charges et produits nets
 
 <!-- tableau id=p257-t077 pages=257 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -11334,14 +11016,14 @@ en millions d’euros
 | PRODUITS NETS 620 0,1 608 -2,0 606 -0,3 611 0,9 |  |  |  |  |
 | › Transferts Autres produits | 589 -0,1 31 5,5 | 590 0,2 18 -43,2 | 587 -0,5 18 3,8 | 593 0,9 18 0,3 |
 | › RESULTAT NET | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 6 ● Banque de France – Évolution des charges et produits nets
 
 <!-- tableau id=p257-t222 pages=257 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11360,14 +11042,14 @@ en millions d’euros
 | Transferts | 0 |  | 1 |  | 4 | \++ | 5 | 37,3 |
 | Autres produits nets | 60 | -6,9 | 54 | -9,8 | 41 | -24,0 | 34 | -16,9 |
 | RESULTAT NET | 0 |  | 0 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 7 ● CAVIMAC – Évolution des charges et produits nets
 
 <!-- tableau id=p257-t397 pages=257 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -11377,14 +11059,14 @@ en millions d’euros
 | PRODUITS NETS | 409 -4,9 | 398 -2,7 | 392 -1,5 | 386 -1,7 |
 | › Cotisations, impôts et produits affectés - nets Cotisations sociales - brutes CSG - brutes Transferts Transferts d'équilibrage de la CNAM Transferts d'équilibrage de la CNAV Transferts des régimes de base avec fonds concourant au financement Autres produits | 122 4,0 82 5,3 40 1,7 286 -8,3 126 -9,4 130 -7,7 30 -5,9 1 22,3 | 92 -25,1 84 2,5 9 --305 6,7 156 24,4 120 -7,6 28 -5,1 2 45,3 | 90 -1,4 86 2,0 5 -42,0 300 -1,6 160 2,3 112 -6,4 28 -2,5 2 10,5 | 92 2,1 88 2,1 5 1,2 292 -2,6 159 -0,4 106 -6,0 27 -2,1 2 -28,5 |
 | › RESULTAT NET | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 8 ● CNBF– Évolution des charges et produits nets
 
 <!-- tableau id=p257-t603 pages=257 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -11411,7 +11093,6 @@ Source : DSS/SDEPF/6A.
 ## 7. ELEMENTS COMPLEMENTAIRES
 
 <!-- p. 260 -->
-<!-- pied-page: 260 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 7.1 Le financement des besoins de trésorerie de l’ACOSS
 
@@ -11445,12 +11126,9 @@ Le montant élevé des produits financiers de l’ACOSS pour 2016 (115,8 M€) r
 
 <!-- p. 261 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 261 -->
-
-###### Tableau 1 ● Principales données de trésorerie de l’ACOSS depuis 2010
 
 <!-- tableau id=p261-t068 pages=261 -->
-Tableau 1  ● Principales données de trésorerie de l’ACOSS depuis 2010
+- **Titre** : Tableau 1  ● Principales données de trésorerie de l’ACOSS depuis 2010
 
 | En Md€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11459,11 +11137,10 @@ Tableau 1  ● Principales données de trésorerie de l’ACOSS depuis 2010
 | ›› Point bas annuel net | -49,7 Md€ | -49,5 Md€ | -18,4 Md€ | -27,2 Md€ | -29,6 Md€ | -32,8 Md€ | -33,4 Md€ | -27,3 Md€ |
 | ››› Encours maximum mobilisé |  |  |  | 29,3 Md€ | 32,1 Md€ | 35,1 Md€ | 37,8 Md€ | 32,1 Md€ |
 | ›››› Résultat net de trésorerie | -324 M€ | -142 M€ | -15 M€ | -26 M€ | -27,9 M€ | 16,4 M€ | 91,7 M€ | 134 M€ |
+
+- **Note** : L’encours maximum mobilisé ou point bas en « brut » comprend tous les financements mobilisés, y compris l’immobilisation de sommes sur des comptes de secours (CDC pour 500 M€ et Banque de France pour 200 M€) pour pallier d’éventuels incidents, ainsi que les sommes liées aux « surémissions », notamment en amont de l’échéance des pensions.
+- **Source** : DSS/ACOSS – Prévision à fin juillet 2017
 <!-- /tableau -->
-
-Note : L’encours maximum mobilisé ou point bas en « brut » comprend tous les financements mobilisés, y compris l’immobilisation de sommes sur des comptes de secours (CDC pour 500 M€ et Banque de France pour 200 M€) pour pallier d’éventuels incidents, ainsi que les sommes liées aux « surémissions », notamment en amont de l’échéance des pensions.
-
-Source : DSS/ACOSS – Prévision à fin juillet 2017
 
 ###### Graphique 1 ● Comparatif des profils nets de trésorerie de l’ACOSS de 2015 à 2017
 
@@ -11473,10 +11150,8 @@ Source : ACOSS – prévision à fin juillet 2017 Graphique 2  ● Evolution de 
 
 Source : DSS/ACOSS
 
-###### Tableau 2 ● Plafonds d’emprunt accordées au régime général depuis 2007
-
 <!-- tableau id=p261-t700 pages=261 -->
-Tableau 2  ● Plafonds d’emprunt accordées au régime général depuis 2007
+- **Titre** : Tableau 2  ● Plafonds d’emprunt accordées au régime général depuis 2007
 
 | En Md€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11484,12 +11159,11 @@ Tableau 2  ● Plafonds d’emprunt accordées au régime général depuis 2007
 | Plafond après décret d'urgence |  |  | 29 |  |  |  | 15 |  |  |  |  |
 | Plafond rectifié en LFSS |  |  | 29 |  | 18 |  | 15 |  |  |  |  |
 
-* à titre dérogatoire, le plafond de trésorerie a été fixé à 58 Md€ du 1er janvier au 31 mai 2011. ** Un premier plafond d’emprunt de 40 Md€ du 1er janvier au 31 juillet 2016, puis un second plafond de 30 Md€ du 1er août au 31 décembre 2016.
+- **Note** : * à titre dérogatoire, le plafond de trésorerie a été fixé à 58 Md€ du 1er janvier au 31 mai 2011. ** Un premier plafond d’emprunt de 40 Md€ du 1er janvier au 31 juillet 2016, puis un second plafond de 30 Md€ du 1er août au 31 décembre 2016.
 <!-- /tableau -->
 
 <!-- p. 262 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 262 -->
 
 ##### Un solde prévisionnel de -22,9 Md€ au 31 décembre 2017
 
@@ -11519,23 +11193,20 @@ Encadré 1 ● Les instruments de financement de l’ACOSS Avec un besoin moyen 
 
 <!-- p. 263 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 263 -->
 
 Comme pour tous les émetteurs de titres de créances négociables (TCN) français, le programme de billets de trésorerie de l’ACOSS est encadré par la Banque de France. Noté P-1 par l’agence Moody’s, F1+ par l’agence FitchRatings et A-1+ par l’agence Standard & Poor’s (soit la meilleure note pour chacune des agences), les émissions de l’ACOSS sont perçues comme quasi équivalentes à celles de l’État ou de la CADES. L’écart de taux entre les NeuCP ACOSS et les bons du Trésor (BTF) varie de fait entre 5 et 10 points de base. Negotiable european commercial papers (NeuCP) : L’article 38 de la LFSS pour 2007 a autorisé l’ACOSS à émettre des billets de trésorerie (titres de créances négociables d’une durée d’un jour à un an). Cette diversification visait notamment à permettre, en fonction de la situation des marchés, de réduire les coûts de financement des besoins de trésorerie. En conséquence de la forte augmentation de ces besoins en raison de la crise économique, particulièrement en 2010, les BT sont devenus un instrument incontournable de son financement, qui assure par ailleurs de la souplesse dans la gestion de trésorerie au quotidien. La réforme des titres de créances négociables de 2016 a opéré la fusion des titres de créances de court terme qu’étaient les certificats de dépôts et les billets de trésorerie (BT), pour créer un unique titre de court terme sous la dénomination de NeuCP. Euro commercial papers (ECP) : Conformément à sa feuille de route du 4 mars 2010, l’ACOSS a ouvert un programme d’ECP (titres de créances négociables d’une durée supérieure à un an) d’un montant maximal de 25 Md€ en toutes devises de pays de l’OCDE, avec l’assistance technique de l’Agence France Trésor. La gestion de ce programme a été internalisée en février. Au total, les ECP et NeuCP souscrits sur les marchés constituent la première source de financement de l’ACOSS en 2017 avec des encours moyens respectifs de 19,5 Md€, soit 73% du financement (contre 61% du financement en 2016), et 4,9 Md€, soit 19% du financement (contre 20% l’année dernière, cf. graphique 2). Les émissions d’ECP et de NeuCP marché ont été une nouvelle fois privilégiées en raison de leur prix d’émission favorable, dont le taux moyen (taux fixe pour toutes les émissions) est actuellement négatif, et qui permet une compensation des charges financières liées aux opérations de placement. Les autres concours publics En plus de ses émissions de NeuCP sur les marchés, l’ACOSS place des NeuCP auprès d’autres acteurs publics. Ainsi, dans une logique d’optimisation de la gestion des trésoreries publiques, l’Agence France Trésor (AFT) a réalisé ces dernières années plusieurs opérations ponctuelles d’achat de NeuCP (de 2 à 5 Md€) pour faire face aux points les plus bas du profil de trésorerie ACOSS et placer des liquidités conséquentes à certaines périodes de l’année. De plus, les efforts de mutualisation des trésoreries sociales ont conduit, depuis la fin 2008, à l’achat de NeuCP ACOSS (allant de 300 M€ à 2 Md€ pour la CADES, tout au long de l’année) par différents acteurs de la sphère sociale qui enregistrent des excédents de trésorerie durables ou ponctuels (CNSA, CNIEG, CAMIEG, et CADES). Depuis le début de l’année 2017, le financement de l’ACOSS se caractérise par une baisse du recours aux « NeuCP sphère sociale et publique » (qui représentent environ 3% du financement global contre 11% en 2016), afin de privilégier le recours aux instruments de marché dont les taux sont négatifs. En plus de l’achat de titres de court terme, certains acteurs de la sphère sociale enregistrant des excédents de trésorerie peuvent également, sur la base des dispositions prises en LFSS pour 2009, réaliser des dépôts de trésorerie rémunérés auprès de l’ACOSS. C’est le cas de la CNSA qui a effectué des dépôts sur l’année 2016, pour un encours moyen de 670 M€. Ces dépôts de la sphère sociale contribuent pour 4% du financement total en 2017, à un niveau stable par rapport à 2016.
 
 ##### 7.1 • Le financement des besoins de trésorerie de l’ACOSS
 
-###### Tableau 3 ● Structure de financement depuis le début de l’année 2017
-
 <!-- tableau id=p263-t490 pages=263 -->
-Tableau 3  ● Structure de financement depuis le début de l’année 2017
+- **Titre** : Tableau 3  ● Structure de financement depuis le début de l’année 2017
 
 | Encours maximum Encours minimum Encours moyen | Depuis le 1er janvier 2017 › NeuCP Dépôts NeuCP sphère NeuCP CDC ECP sphères marché sociale et sociale publique › 2,5 24,0 8,2 8,0 1,4 0,0 11,6 0,8 0,0 0,5 0,4 19,5 4,9 0,8 1,0 | Depuis le 1er janvier 2017 › Total › 32,1 18,4 26,6 |
 | --- | --- | --- |
 | Part du financement | 1% 73% 19% 3% 4% | 100% |
-<!-- /tableau -->
 
-Source : ACOSS, note de prévision juillet 2017
+- **Source** : ACOSS, note de prévision juillet 2017
+<!-- /tableau -->
 
 ###### Graphique 3 ● Perspectives d’évolution de l’EONIA pour 2017 et 2018
 
@@ -11544,7 +11215,6 @@ Note : taux calculés à partir des cotations de « swap » Eonia.
 Source : ACOSS/Bloomberg –Prévisions juillet 2017
 
 <!-- p. 264 -->
-<!-- pied-page: 264 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 7.2 Du résultat comptable à la variation de trésorerie
 
@@ -11572,16 +11242,13 @@ L’écart entre la variation de trésorerie du régime général (-4,3 Md€) e
 
 <!-- p. 265 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 265 -->
 
 -l’enregistrement comptable de certaines dotations du régime général à des fonds a lieu l’année de la parution du texte qui en fixe le montant, alors que les versements interviennent au rythme de leurs besoins ; en 2017 les dotations seraient proches des versements.
 
 -les « autres éléments » regroupent notamment des opérations non prises en compte dans les décalages temporels, lesquels ne portent que sur le mois de janvier. Ce sont principalement des opérations de clôture des comptes (produits à recevoir, charges à payer, provisions) qui contribuent au résultat du régime général sans contrepartie en trésorerie.
 
-###### Tableau 1 ● Le passage entre résultat en droits constatés et variation de trésorerie de 2014 à 2017
-
 <!-- tableau id=p265-t272 pages=265 -->
-Tableau 1 ● Le passage entre résultat en droits constatés et variation de trésorerie de 2014 à 2017
+- **Titre** : Tableau 1 ● Le passage entre résultat en droits constatés et variation de trésorerie de 2014 à 2017
 
 | en milliards d'euros |  | en milliards d'euros › 2014 | en milliards d'euros › 2015 | en milliards d'euros › 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -11599,9 +11266,9 @@ Tableau 1 ● Le passage entre résultat en droits constatés et variation de tr
 | Variation de trésorerie de l'Acoss yc. apurement dette Etat et hors reprise de dette Cades | (5)=(3)+(4) | -13,7 | -11,0 | -12,4 | -5,1 |
 | Reprise de dette de la Cades | (6) | 10,0 | 10,0 | 23,6 | 0,0 |
 | Variation de trésorerie de l'Acoss yc. apurement dette Etat et reprise de dette Cades | (7)=(5)+(6) | -3,7 | -1,0 | 11,2 | -5,1 |
-<!-- /tableau -->
 
-Source : Acoss.
+- **Source** : Acoss.
+<!-- /tableau -->
 
 ##### 7.2 • Du résultat comptable à la variation de trésorerie
 
@@ -11654,7 +11321,6 @@ Source : Acoss.
 [^1]: 1 Par rapport à la période d’emploi, les cotisations sur salaires sont le plus souvent encaissées le mois suivant pour les cotisants « mensuels » et le 1er mois du trimestre suivant pour les cotisants « trimestriels ». 2 En revanche sont exclus de cette analyse les effets de remboursements des prestations maladie (soins de ville ou hôpitaux), la variabilité des délais rendant difficile l’estimation de ces décalages.
 
 <!-- p. 266 -->
-<!-- pied-page: 266 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 7.3 La situation patrimoniale des organismes de sécurité sociale
 
@@ -11688,7 +11354,6 @@ Les prêts et dépôts de garantie (1,5 Md€) comprennent pour l’essentiel de
 
 <!-- p. 267 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 267 -->
 
 Encadré 1 ● Eclairages méthodologiques L’élaboration du tableau patrimonial repose sur une consolidation comptable des bilans des organismes compris dans son périmètre, après neutralisation des soldes réciproques au titre des relations financières entre ces organismes. Ces bilans sont établis selon les principes de la comptabilité générale (méthode des droits constatés1 ), conformément aux dispositions du plan comptable unique des organismes de sécurité sociale, et font l’objet d’un audit annuel de certification par la Cour des comptes (régime général) ou par des commissaires aux comptes (autres organismes). Pour des raisons techniques, les données utilisées pour l’établissement du tableau patrimonial ne recouvrent pas l’exhaustivité des régimes obligatoires de base de sécurité sociale qui figurent dans la liste triennale annexée au PLFSS en application de l’article L.O. 111-4 du code de la sécurité sociale. D’une part, cinq régimes n’ont pas de bilan, le principal étant le régime des agents de l’Etat qui ne donne pas lieu à l’établissement d’un bilan séparé de celui de l’Etat. D’autre part, en accord avec la Cour des comptes, sont exclus les régimes dont le total du bilan est inférieur à 200 M€, à la double condition qu’ils ne soient pas autorisés par la LFSS à recourir à des ressources non permanentes et que cette exclusion ait un impact négligeable (inférieur à 0,1% du tableau patrimonial avant retraitements). Par ailleurs, l’ACOSS est intégrée au périmètre du tableau patrimonial afin de retracer l’endettement du régime général dont l’agence centrale assure la gestion. Ces considérations de périmètre expliquent l’écart, d’un montant limité (66 M€), constaté entre le solde du tableau d’équilibre des régimes de base du dernier exercice clos présenté en LFSS et le résultat des régimes de base qui figure dans les capitaux propres du tableau patrimonial. Les retraitements de consolidation effectués pour neutraliser les soldes réciproques entre organismes portent à titre principal sur :
 
@@ -11710,12 +11375,9 @@ Source : DSS/MCP
 
 <!-- p. 268 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 268 -->
-
-###### Tableau 1 ● Décomposition de l’endettement financier net (en Md€)
 
 <!-- tableau id=p268-t078 pages=268 -->
-Tableau 1 ● Décomposition de l’endettement financier net (en Md€)
+- **Titre** : Tableau 1 ● Décomposition de l’endettement financier net (en Md€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -11723,9 +11385,9 @@ Tableau 1 ● Décomposition de l’endettement financier net (en Md€)
 | Actifs financiers | 57,7 | 55,4 | 58,5 | 60,8 | 55,1 |
 | Endettement financier net | -116,2 | -118,0 | -121,3 | -120,8 | -118,0 |
 | variation N-1/N | -5,0 | -1,8 | -3,3 | 0,5 | 2,8 |
-<!-- /tableau -->
 
-Source : DSS/MCP
+- **Source** : DSS/MCP
+<!-- /tableau -->
 
 ###### 2.2 L’actif financier
 
@@ -11751,12 +11413,9 @@ Enfin, les actifs financiers comprennent des créances nettes au titre des instr
 
 <!-- p. 269 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 269 -->
-
-###### Tableau 2 ● Actif (en M€)
 
 <!-- tableau id=p269-t078 pages=269 -->
-Tableau 2 ● Actif (en M€)
+- **Titre** : Tableau 2 ● Actif (en M€)
 
 | en M€ | 2016 › Net | 2015 pro forma › Net | 2015 publié › Net | variation 2015 pro forma/2016 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -11768,15 +11427,14 @@ Tableau 2 ● Actif (en M€)
 | › ACTIF CIRCULANT | 80 217,5 | 75 139,5 | 74 981,0 | 5 078,0 | éc |
 | Créances de prestations Créances de cotisations, contributions sociales et d'impôts de sécurité sociale Produits à recevoir de cotisations, contributions sociales et d'impôts de sécurité sociale Créances sur l'Etat, autres entités publiques et organismes de sécurité sociale Produits à recevoir de l'Etat Autres actifs (débiteurs divers, comptes d'attente et de régul.) | 8 654,8 10 480,4 40 935,9 10 508,7 524,9 9 112,9 | 8 106,0 10 727,0 38 676,1 8 355,2 512,1 8 763,1 | 8 087,6 10 722,4 38 651,0 8 253,5 512,1 8 754,3 | 548,8 - 2 46,6 2 259,7 2 153,5 12,8 349,7 | ale des organismes de s |
 | TOTAL DE L'ACTIF | 142 399,8 | 143 087,7 | 142 682,4 | - 6 87,9 | ni |
-<!-- /tableau -->
 
-Source : DSS/MCP
+- **Source** : DSS/MCP
+<!-- /tableau -->
 
 Encadré 2 ● Le traitement comptable de la soulte versée dans le cadre de l’adossement partiel du financement du régime des IEG à la CNAVTS Conformément au traitement défini en 2005 par le Haut Conseil de la comptabilité des organismes de sécurité sociale, la fraction de 40% de la soulte versée à la CNAVTS en 2005 par les employeurs des IEG, dont le FRR assure la gestion, n’a pas été enregistrée en produits au compte de résultat de la CNAVTS mais en produits constatés d’avance au bilan (PCA). Les conditions de reprise de ces PCA au compte de résultat seront fonction des modalités, qui seront à définir par convention avec la CNAVTS, de reversement de cette soulte par le FRR à compter de 2020. Le montant des PCA inscrits à ce titre dans le tableau patrimonial correspond à la valeur d’origine de la soulte (3 060 M€), majorée des gains réalisés et latents dans le cadre de sa gestion par le FRR (1 757 M€ au 31 décembre 2016). La fraction de 60% de la soulte qui fait l’objet d’un versement annuel de la CNIEG à la CNAVTS jusqu’en 2025 figure, pour la partie qui demeure à verser au 31 décembre 2016, dans les engagements hors bilan des deux organismes pour 2 296 M€. Les versements annuels sont enregistrés en produits et charges de l’exercice.
 
 <!-- p. 270 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 270 -->
 
 ###### 2.3 L’actif circulant
 
@@ -11800,12 +11458,9 @@ Les autres postes de l’actif circulant correspondent aux créances de prestati
 
 <!-- p. 271 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 271 -->
-
-###### Tableau 3 ● Passif (en M€)
 
 <!-- tableau id=p271-t078 pages=271 -->
-Tableau 3 ● Passif (en M€)
+- **Titre** : Tableau 3 ● Passif (en M€)
 
 | en M€ | 2016 | 2015 pro forma | 2015 publié | variation 2015 pro forma/2016 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -11818,13 +11473,12 @@ Tableau 3 ● Passif (en M€)
 | › PASSIF CIRCULANT | 54 923,3 | 54 944,0 | 54 745,8 | -20,7 |  |
 | Dettes à l'égard des bénéficiaires de prestations (yc CAP) Dettes à l'égard des cotisants (yc CAP) Dettes à l'égard de l'Etat, autres entités publiques et organismes de sécu. (yc CAP) Autres passifs (créditeurs divers, comptes d'attente et de régul.) (yc CAP) | 28 829,5 1 999,6 8 819,4 15 274,8 | 27 439,5 2 559,5 10 691,1 14 253,9 | 27 429,3 2 559,5 10 542,5 14 214,5 | 1 390,0 - 559,8 - 1 871,7 1 020,9 | - 7.3<br>- La situation patrimoniale des organismes de sécurité sociale |
 | TOTAL DU PASSIF | 142 399,8 | 143 087,8 | 142 682,4 | -688,0 |  |
-<!-- /tableau -->
 
-Source : DSS/MCP
+- **Source** : DSS/MCP
+<!-- /tableau -->
 
 <!-- p. 272 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 272 -->
 
 ##### 3. Le passif
 
@@ -11852,7 +11506,6 @@ Enfin, les capitaux propres comprennent l’incidence de la réévaluation des a
 
 <!-- p. 273 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 273 -->
 
 ###### 3.2. Les provisions
 
@@ -11880,7 +11533,6 @@ Encadré 3 ● Le schéma de reprise de dette par la CADES à compter de 2011 La
 
 <!-- p. 274 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 274 -->
 
 Les comptes des caisses nationales du régime général, qui n’ont pas la capacité d’emprunt et dont la trésorerie est gérée par l’ACOSS, affichent par ailleurs des dettes bancaires (3,8 Md€) qui correspondent aux ordres de paiements de prestations de janvier émis avant le 31 décembre mais non encore exécutés à cette date.
 
@@ -11902,7 +11554,6 @@ Les autres passifs (15,3 Md€) comprennent principalement des produits constat�
 
 <!-- p. 275 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 275 -->
 
 Encadré 4 ● La variation des capitaux propres en 2016 Les capitaux propres négatifs retracés dans le tableau patrimonial représentent la somme des déficits passés restant à amortir ou encore le montant des passifs – essentiellement financiers – qui demeureraient impayés si l’actif était entièrement réalisé. Pour l’essentiel, ce sont les résultats annuels – négatifs ou positifs – des régimes et organismes qui font varier les capitaux propres. D’autres éléments peuvent concourir à leur évolution mais ils sont strictement encadrés : il s’agit des changements de méthode et corrections comptables, des variations latentes de valeur du portefeuille du FRR dans le cadre des règles comptables qui lui sont propres et enfin des apports externes de ressources (dotations). Le tableau ci-dessous (en Md€) récapitule l’évolution des capitaux propres du tableau patrimonial en 2016 :
 
@@ -11918,14 +11569,13 @@ Encadré 4 ● La variation des capitaux propres en 2016 Les capitaux propres n�
 | Autres (effet des retraitements et évolutions |  |  |
 | de périmètre, versement CADES non imputé, changements de méthode et corrections comptables, évolution des dotations) |  | 1,2 |
 | Capitaux propres au 31 décembre N |  | -101,4 |
-<!-- /tableau -->
 
-Source : DSS/MCP *ce versement, qui réduit les capitaux propres du FRR, est enregistré en produits dans les comptes de la CADES.
+- **Source** : DSS/MCP *ce versement, qui réduit les capitaux propres du FRR, est enregistré en produits dans les comptes de la CADES.
+<!-- /tableau -->
 
 ##### 7.3 • La situation patrimoniale des organismes de sécurité sociale
 
 <!-- p. 276 -->
-<!-- pied-page: 276 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 7.4 Certification des comptes 2016
 
@@ -11955,16 +11605,13 @@ Après une phase de « montée » en maturité qui a nécessité des investissem
 
 <!-- p. 277 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 277 -->
 
 ##### Les autres régimes de base et le FSV
 
 Plusieurs régimes de base voient leurs comptes certifiés sans réserve de longue date, tandis que d’autres régimes avaient eu un refus de certifier lors des premières années de certification de leurs comptes. L’ensemble des comptes des régimes de base et des organismes concourant à leur financement ainsi que le FSV sont désormais certifiés, avec ou sans réserves, pour la troisième année consécutive. Les limites qui demeurent pour ce qui concerne leur dispositif de contrôle interne et constituent les principales réserves de ces régimes feront également l’objet de travaux approfondis au cours des prochains exercices.
 
-###### Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
-
 <!-- tableau id=p277-t268 pages=277 -->
-Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
+- **Titre** : Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
 
 | 2009 › 2010 › 2011 | Régime général › RECOUVREMENT certification avec réserves (5 réserves) certification avec réserves (9 réserves) certification avec réserves (8 réserves) | Régime général › MALADIE certification avec réserves (6 réserves) certification avec réserves (5 réserves) | Régime général › AT certification avec réserves (3 réserves) refus de certification | Régime général › RETRAITE refus de certification certification avec réserves (7 réserves) certification avec réserves (6 réserves) | Régime général › FAMILLE certification avec réserves (7 réserves) certification avec réserves (5 réserves) refus de certification (limites du contrôle | Autres régimes / FSV › certification avec réserves › CNMSS, ENIM › CNMSS, ENIM, CNAVPL › MSA, ENIM, CNAVPL | Autres régimes / FSV › refus de certifier › RSI, CNAVPL, MSA, CANSSM › RSI, MSA, CANSSM › RSI, CANSSM | Autres régimes / FSV › certification sans réserve autres régimes et FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11978,7 +11625,6 @@ Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
 ##### 7.4 • Certification des comptes 2016
 
 <!-- p. 278 -->
-<!-- pied-page: 278 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 7.5 Les comptes de la CADES
 
@@ -12006,12 +11652,11 @@ A fin 2016, la dette amortie par la CADES depuis sa création atteignait 124,7 M
 
 <!-- p. 279 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 279 -->
 
 ###### Tableau 1 ● Reprises de dettes par la CADES depuis l’origine
 
 <!-- tableau id=p279-t077 pages=279 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | Annee de reprise de dette | Dette reprise cumulée | Amortissement annuel | Amortissement cumulé | Situation nette de l'année |
 | --- | --- | --- | --- | --- |
@@ -12038,9 +11683,9 @@ en millions d’euros
 | 2016 | 260 496 | 14 426 | 124 662 | -135 834 |
 | 2017 (prévisionnel) | 260 496 | 14 822 | 139 484 | -121 012 |
 | 2018 (prévisionnel) | 260 496 | 15 208 | 154 692 | -105 804 |
-<!-- /tableau -->
 
-Source : DSS/CADES
+- **Source** : DSS/CADES
+<!-- /tableau -->
 
 Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011, s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de :
 
@@ -12054,7 +11699,6 @@ Encadré 1 ● Ressources de la CADES La contribution au remboursement de la det
 
 <!-- p. 280 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 280 -->
 
 ##### Fin 2017, la CADES devrait avoir amorti 139,5 Md€ de dette sociale
 
@@ -12092,7 +11736,6 @@ Encadré 2 ● Stratégie de financement de la CADES Pour faire face à ses enga
 
 <!-- p. 281 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 281 -->
 
 ###### Graphique 2 ● Evolution du taux de refinancement de la CADES jusqu’au 30 juin 2017
 
@@ -12129,7 +11772,6 @@ Source : CADES
 ##### 7.5 • Les comptes de la CADES
 
 <!-- p. 282 -->
-<!-- pied-page: 282 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 7.6 Le fonds de réserve pour les retraites
 
@@ -12155,14 +11797,11 @@ Cette performance, moins élevée que celles constatées les années précédent
 
 <!-- p. 283 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 283 -->
 
 ###### Graphique 1 ● Evolution de la structure de l’actif du FRR
 
-###### Tableau 1 ● Valeur de marché de l’actif du FRR depuis 2013 et performance annuelle
-
 <!-- tableau id=p283-t364 pages=283 -->
-Tableau 1 ● Valeur de marché de l’actif du FRR depuis 2013 et performance annuelle
+- **Titre** : Tableau 1 ● Valeur de marché de l’actif du FRR depuis 2013 et performance annuelle
 
 |  | 2013 2014 2015 2016 2017* |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -12171,11 +11810,10 @@ Tableau 1 ● Valeur de marché de l’actif du FRR depuis 2013 et performance a
 | ›› Versements cumulés à la CADES | 6,3 Md€ | 8,4 Md€ | 10,5 Md€ | 12,6 Md€ | 14,7 Md€ |
 | ››› Performance annuelle des placements | 5,0% | 8,7% | 3,1% | 5,0% | 4,1% |
 | ›››› Performance annualisée depuis l’origine | 3,7% | 4,2% | 4,1% | 4,2% | 4,4% |
+
+- **Source** : DSS/FRR
+- **Note** : Pour 2017, données arrêtées au 30 juin.
 <!-- /tableau -->
-
-Source : DSS/FRR
-
-NB : Pour 2017, données arrêtées au 30 juin.
 
 ###### Tableau 2 ● Comptes définitifs 2013-2016 et prévisionnels 2017
 
@@ -12200,13 +11838,12 @@ NB : Pour 2017, données arrêtées au 30 juin.
 | RESULTAT DE L’EXERCICE |  |  |  |  |  |
 |  | 1861 | 1439 | 1500 | 747 | 918 |
 | (produits nets – charges nettes) |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : DSS/FRR
+- **Source** : DSS/FRR
+<!-- /tableau -->
 
 <!-- p. 284 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 284 -->
 
 La performance globale depuis l’origine du fonds s’est ainsi en moyenne élevée à 4,2% par an, à un niveau stable par rapport à celle constatée à fin 2015 (4,1 %). Depuis la date de démarrage du nouveau modèle de gestion (fin 2010), la performance annualisée s’établit à 5,5%.
 
@@ -12230,12 +11867,9 @@ La performance annuelle estimée depuis le 31 décembre 2016 s’élève à 4,1 
 
 <!-- p. 285 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 285 -->
-
-###### Tableau 3 ● Résultat du FRR depuis 2013
 
 <!-- tableau id=p285-t097 pages=285 -->
-Tableau 3 ● Résultat du FRR depuis 2013
+- **Titre** : Tableau 3 ● Résultat du FRR depuis 2013
 
 |  | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -12255,11 +11889,10 @@ Tableau 3 ● Résultat du FRR depuis 2013
 | RESULTAT DE L'EXERCICE | 1 860 | 1 412 | 1 500 | 747 |
 | Frais de fonctionnement | 92 | 92 | 119 | 63 |
 | dont commissions de gestion | 70 | 70 | 93 | 35 |
+
+- **Source** : DSS/FRR
+- **Lecture** : Le résultat présenté ci-dessus ne prend en compte que les gains et pertes effectivement réalisés sur les cessions de titres. Il n’intègre donc pas les plus ou moins-values latentes.
 <!-- /tableau -->
-
-Source : DSS/FRR
-
-Note de lecture : Le résultat présenté ci-dessus ne prend en compte que les gains et pertes effectivement réalisés sur les cessions de titres. Il n’intègre donc pas les plus ou moins-values latentes.
 
 ###### Graphique 2 ● Evolution de l’actif du FRR depuis le 31 décembre 2010 jusqu’au 30 juin 2017 (en milliards d’euros)
 
@@ -12270,7 +11903,6 @@ Note de lecture : Le résultat présenté ci-dessus ne prend en compte que les g
 # 8. LES REGIMES DE RETRAITE COMPLEMENTAIRES
 
 <!-- p. 288 -->
-<!-- pied-page: 288 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 8.1 Vue d’ensemble des régimes complémentaires
 
@@ -12298,12 +11930,9 @@ En raison d’excédents financier et exceptionnel élevés (respectivement +4,7
 
 <!-- p. 289 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 289 -->
-
-###### Tableau 1 ● Prestations servies et population couverte par les régimes complémentaires obligatoires – Poids dans les régimes complémentaires et niveau du résultat comptable en 2016
 
 <!-- tableau id=p289-t082 pages=289 -->
-Tableau 1 ● Prestations servies et population couverte par les régimes complémentaires obligatoires – Poids dans les régimes complémentaires et niveau du résultat comptable en 2016
+- **Titre** : Tableau 1 ● Prestations servies et population couverte par les régimes complémentaires obligatoires – Poids dans les régimes complémentaires et niveau du résultat comptable en 2016
 
 | Régime | Prestations servies | Population couverte | Poids en 2016 | Résultat comptable en 2016 (en Md€) |
 | --- | --- | --- | --- | --- |
@@ -12320,14 +11949,14 @@ Tableau 1 ● Prestations servies et population couverte par les régimes compl�
 | Exploitants agricoles | pensions de retraite | Exploitants agricoles | 0,8% | -0,2 |
 | CNBF | pensions de retraite | Avocats | 0,2% | 0,1 |
 |  | pensions d'invalidité et prestations décès |  | 0,02% | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ###### Tableau 2 ● Compte consolidé des régimes complémentaires obligatoires et de l’AGFF
 
 <!-- tableau id=p289-t294 pages=289 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -12386,7 +12015,6 @@ Salariés avec complémentaire
 Source : DSS/SDEPF/6A
 
 <!-- p. 290 -->
-<!-- pied-page: 290 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 8.2 ARRCO
 
@@ -12412,12 +12040,11 @@ En 2018, sous les mêmes hypothèses de rendement financier et d’absence de ce
 
 <!-- p. 291 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 291 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p291-t077 pages=291 -->
-Effectifs en moyenne annuelle et montants en millions d’euros
+- **Titre** : Effectifs en moyenne annuelle et montants en millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12438,16 +12065,16 @@ Effectifs en moyenne annuelle et montants en millions d’euros
 | › Solde technique (y.c. opérations de gestion courante) | -2 447 |  | -1 213 |  | -1 535 |  | -1 549 |  |
 | › Solde financier | 941 |  | 1 911 |  | 1 232 |  | 1 222 |  |
 | › Solde des opérations exceptionnelles | 131 |  | 58 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et ARRCO.
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et ARRCO.
+<!-- /tableau -->
 
 Encadré 1 ● Présentation générale Suite à l’accord du 8 décembre 1961, l'association des régimes de retraite complémentaire (ARRCO) assure la couverture retraite complémentaire des salariés non cadres du secteur privé et des cadres pour la partie du salaire en dessous du plafond de la sécurité sociale. L’association générale des institutions de retraite des cadres (AGIRC), créée en 1947, couvre quant à elle la retraite complémentaire des cadres du secteur privé (cf. fiche 7.3). Ces régimes sont gérés paritairement par les partenaires sociaux. Avant le 1er janvier 1999, l’ARRCO était une fédération regroupant 45 régimes gérés par 93 caisses de base. L’ARRCO a été constituée en régime unique au 1er janvier 1999. L'assiette des cotisations est constituée de la « tranche 1 » des salaires, soit la partie des salaires inférieure au plafond de la sécurité sociale, et de la « tranche 2 », soit les salaires compris entre un et trois fois le plafond (huit fois le plafond à compter de 2019). L’ARRCO, comme l’AGIRC, reçoit un transfert de l’UNEDIC pour la prise en charge de cotisation des chômeurs, indemnisés par l’assurance chômage, et du FSV, pour les chômeurs indemnisés par l’allocation de solidarité spécifique. L’AGFF verse un transfert à l’ARRCO et à l’AGIRC pour la prise en charge du versement de retraites complémentaires à taux plein entre l’âge légal de départ en retraite (ou avant cet âge, en cas de retraite anticipée) et l’âge du taux plein automatique. Par ailleurs, à l’issue de chaque exercice annuel, l’excédent financier du fonds, après apurement de sa dette, est redistribué à l‘AGIRC et à l’ARRCO. Les recettes du fonds sont alimentées par une cotisation supplémentaire des assurés, dite cotisation AGFF, qui ne donne pas droit à points supplémentaires (cf. encadré 4). L’AGIRC et l’ARRCO entretiennent des transferts avec la CNIEG, au titre de l’adossement financier de ce régime aux régimes de droit commun (cf. fiche 6.10), pour la prise en charge d’une partie des pensions versées par la CNIEG et la CNIEG leur reverse une partie des cotisations qu’elle recouvre. Enfin, l'ARRCO verse un transfert à l’AGIRC appelé « solidarité AGIRC-ARRCO » depuis 2004. Il s’agit d’une prise en charge du solde technique du régime de l’AGIRC au titre des opérations relevant de diverses branches professionnelles. Récemment, deux accords ont modifié les règles encadrant les régimes AGIRC et ARRCO (cf. encadré 2).
 
 ###### Tableau 2 ● Contribution à la croissance des charges et produits techniques
 
 <!-- tableau id=p291-t601 pages=291 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -12473,7 +12100,6 @@ Source : Direction de la Sécurité sociale (SDEPF/6A) et ARRCO.
 
 <!-- p. 292 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 292 -->
 
 ##### Après une forte diminution en 2016, le déficit technique se dégraderait à nouveau en 2017 et 2018
 
@@ -12497,7 +12123,6 @@ Encadré 2 ● Masse salariale privée et assiettes de cotisation Les cotisants 
 
 <!-- p. 293 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 293 -->
 
 ###### Graphique 1 ● Evolution de l’assiette des cotisations ARRCO et AGIRC et de la masse salariale du secteur privé
 
@@ -12522,7 +12147,7 @@ Encadré 3 ● Les accords du 13 mars 2013 et du 30 octobre 2015 L’accord du 1
 ###### Tableau 3 ● Principales conséquences financières des accords du 13 mars 2013 et du 30 octobre 2015
 
 <!-- tableau id=p293-t651 pages=293 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -12541,7 +12166,6 @@ Note de lecture : les mesures de l’accord d’octobre 2015 améliorent de 0,1 
 
 <!-- p. 294 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 294 -->
 
 ###### Des produits techniques nets en augmentation parallèlement à la progression des cotisations et des transferts croissants en provenance de l’AGFF
 
@@ -12565,7 +12189,6 @@ Encadré 4 ● Evolution des transferts reçus de l’AGFF La réforme des retra
 
 <!-- p. 295 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 295 -->
 
 ###### Graphique 3 ● Transferts de l’AGFF vers l’ARRCO et l’AGIRC et évolution du résultat de l’AGFF
 
@@ -12576,7 +12199,7 @@ Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
 ###### Tableau 4 ● Les comptes de l’ARRCO
 
 <!-- tableau id=p295-t323 pages=295 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -12606,7 +12229,6 @@ en millions d’euros
 Source : DSS (SDEPF/6A) et ARRCO.
 
 <!-- p. 296 -->
-<!-- pied-page: 296 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 8.3 AGIRC
 
@@ -12638,14 +12260,13 @@ En 2018, l’amélioration du solde net se poursuivrait en atteignant -1,7 Md€
 
 <!-- p. 297 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 297 -->
 
 Encadré 1 ● Présentation générale Le régime de retraite complémentaire des cadres (AGIRC, association générale des institutions de retraite des cadres) a été créé par la convention collective nationale du 14 mars 1947. Il est géré paritairement par les partenaires sociaux. L'assiette des cotisations est constituée de la « tranche B » des salaires, pour les rémunérations comprises entre le plafond de la sécurité sociale et quatre fois celui-ci, et de la « tranche C », c'est-à-dire de quatre jusqu'à huit fois le plafond. L’AGIRC reçoit un transfert pour prise en charge de cotisation des chômeurs de l’UNEDIC, pour ses chômeurs indemnisés, et du FSV, pour les chômeurs indemnisés par l’allocation de solidarité spécifique. L’AGFF verse une prise en charge de prestations à l’AGIRC. L’AGFF finance les retraites complémentaires des retraités entre l’âge légal de départ en retraite (ou avant cet âge, en cas de retraite anticipée) et l’âge du taux plein automatique. Par ailleurs, à l’issue de chaque exercice annuel, l’excédent financier du fonds, après apurement de sa dette, est redistribué à l‘AGIRC et à l’ARRCO. Les recettes du fonds sont alimentées par une cotisation supplémentaire des assurés, dite cotisation AGFF, qui ne donne pas droit à points supplémentaires (cf. encadré 4, fiche 8.2). L’AGIRC entretient des transferts avec la CNIEG pour son adossement financier aux régimes de droit commun (cf. fiche 6.10). Ainsi, l’AGIRC prend en charge une partie des pensions versées par la CNIEG et la CNIEG lui reverse une partie des cotisations qu’elle recouvre. Enfin, l’AGIRC reçoit de l'ARRCO un transfert  appelé « solidarité AGIRC-ARRCO » depuis 2004. Il s’agit d’une prise en charge du solde technique du régime de l’AGIRC au titre des opérations relevant de diverses branches professionnelles. Deux accords récents (accord du 13 mars 2013 et accord du 30 octobre 2015) ont modifié les règles en vigueur des deux régimes complémentaires AGIRC et ARRCO. Une présentation détaillée de ces accords et de leurs impacts financiers est présentée dans l’encadré 2 et le tableau 3 de la fiche 8.2.
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p297-t386 pages=297 -->
-Effectifs en moyenne annuelle1 et montants en millions d’euros
+- **Titre** : Effectifs en moyenne annuelle1 et montants en millions d’euros
 
 |  | 2014 | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12666,11 +12287,10 @@ Effectifs en moyenne annuelle1 et montants en millions d’euros
 | › Solde technique (y.c. opérations de gestion courante) | -2 501 | -2 453 |  | -2 770 |  | -2 019 |  | -1 724 |  |
 | › Solde financier | 543 | 1 028 |  | 117 |  | 94 |  | 53 |  |
 | › Solde des opérations exceptionnelles | 33 | 31 |  | 32 |  | 0 |  | 0 |  |
+
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC.
+- **Lecture** : Le résultat net comptable de l’AGIRC peut se décomposer en trois soldes : un solde relatif aux opérations techniques qui inclut les opérations de gestion courante, un solde relatif aux opérations financières et un dernier solde relatif aux opérations exceptionnelles. Le premier correspond à la différence entre d’une part les cotisations recouvrées par l’AGIRC, les transferts reçus des autres organismes de sécurité sociale et les produits de gestion courante et d’autre part les prestations et les transferts versés, ainsi que les charges de gestion administrative.
 <!-- /tableau -->
-
-Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC.
-
-Note de lecture : Le résultat net comptable de l’AGIRC peut se décomposer en trois soldes : un solde relatif aux opérations techniques qui inclut les opérations de gestion courante, un solde relatif aux opérations financières et un dernier solde relatif aux opérations exceptionnelles. Le premier correspond à la différence entre d’une part les cotisations recouvrées par l’AGIRC, les transferts reçus des autres organismes de sécurité sociale et les produits de gestion courante et d’autre part les prestations et les transferts versés, ainsi que les charges de gestion administrative.
 
 ##### 8.3 • AGIRC
 
@@ -12678,7 +12298,6 @@ Note de lecture : Le résultat net comptable de l’AGIRC peut se décomposer en
 
 <!-- p. 298 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 298 -->
 
 ##### Le déficit technique du régime se résorberait partiellement à compter de 2017
 
@@ -12708,12 +12327,11 @@ Les transferts reçus de l’AGFF sont en baisse continue depuis 2010 (cf. encad
 
 <!-- p. 299 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 299 -->
 
 ###### Tableau 2 ● Contribution à la croissance des charges et produits techniques
 
 <!-- tableau id=p299-t077 pages=299 -->
-en points
+- **Titre** : en points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -12731,14 +12349,14 @@ en points
 | ›› Versement par l'AGFF de ses excédents | 0,4 | 0,3 | -0,2 | -0,4 |
 | › Solidarité AGIRC-ARRCO | 0,1 | 0,4 | 0,1 | -0,1 |
 | › Autres (dont produits de gestion courante) | 0,0 | 0,0 | 0,0 | 0,1 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC.
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC.
+<!-- /tableau -->
 
 ###### Tableau 3 ● Les comptes de l’AGIRC
 
 <!-- tableau id=p299-t318 pages=299 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12779,14 +12397,13 @@ en millions d’euros
 | › Produits de gestion courante | 80 | 67 | -16,5 | 62 | -7,5 | 48 | -22,0 | 49 | 1,0 |
 | › Produits exceptionnels | 58 | 77 | -- | 66 | -13,8 | 0 | -- | 0 | - |
 | › RÉSULTAT NET | -1 925 | -1 394 |  | -2 622 |  | -1 925 |  | -1 671 |  |
-<!-- /tableau -->
 
-Source : DSS (SDEPF/6A) et AGIRC.
+- **Source** : DSS (SDEPF/6A) et AGIRC.
+<!-- /tableau -->
 
 ##### 8.3 • AGIRC
 
 <!-- p. 300 -->
-<!-- pied-page: 300 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 8.4 IRCANTEC
 
@@ -12816,12 +12433,11 @@ Les dépenses des pensions ont progressé de 4,1% en 2016 après +5,3% en 2015, 
 
 <!-- p. 301 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 301 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p301-t077 pages=301 -->
-Effectifs et montants en millions d’euros
+- **Titre** : Effectifs et montants en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -12842,10 +12458,8 @@ versement sous forme de capital unique. (**) Les effectifs de cotisants sont neu
 
 Source : DSS/SDEPF/6A et IRCANTEC.
 
-###### Tableau 2 ● Evolution des taux de cotisations théoriques sur la période 2010-2017
-
 <!-- tableau id=p301-t338 pages=301 -->
-Tableau 2 ● Evolution des taux de cotisations théoriques sur la période 2010-2017
+- **Titre** : Tableau 2 ● Evolution des taux de cotisations théoriques sur la période 2010-2017
 
 |  | tranche A tranche A Agent Employeur | tranche B tranche B Agent Employeur |
 | --- | --- | --- |
@@ -12880,7 +12494,6 @@ Source : Traitement Caisses des dépôts et consignations sur données IRCANTEC.
 
 <!-- p. 302 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 302 -->
 
 Cet effet volume résulte de la variation du nombre de bénéficiaires (+1,6%) et de la hausse de la pension moyenne (+2,4%)1. Cette dernière traduit essentiellement l’effet « noria », c’est-à-dire le niveau croissant des pensions des nouveaux retraités qui ont ayant acquis davantage de points que les pensionnés sortant du régime à leur décès. …dans le même temps, les produits de cotisations sont demeurés dynamiques
 
@@ -12914,12 +12527,11 @@ En 2018, les cotisations continueraient d’augmenter fortement, portées par un
 
 <!-- p. 303 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 303 -->
 
 ###### Tableau 3 ● Evolution des charges et des produits nets
 
 <!-- tableau id=p303-t077 pages=303 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12954,7 +12566,6 @@ Encadré 2 ● Présentation des transferts versés et reçus par l’IRCANTEC L
 L’IRCANTEC reçoit par ailleurs des transferts au titre des prises en charge de cotisations : un transfert de l’UNEDIC pour prise en charge des cotisations des chômeurs et un autre pour prise en charge des cotisations des apprentis versées par l’Etat.
 
 <!-- p. 304 -->
-<!-- pied-page: 304 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 8.5 RSI complémentaire vieillesse et invalidité - décès
 
@@ -12966,12 +12577,11 @@ Encadré 1 ● Présentation générale Outre les régimes d’assurance vieille
 
 <!-- p. 305 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 305 -->
 
 ###### Tableau 1 ● RSI-RCI ● Régime complémentaire des indépendants (y compris auto-entrepreneurs)
 
 <!-- tableau id=p305-t077 pages=305 -->
-effectifs en moyenne annuelle, montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle, montants en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12988,7 +12598,7 @@ effectifs en moyenne annuelle, montants en millions d’euros
 | Poids des prestations dans l'ensemble des charges | 57,9% |  | 54,3% |  | 55,3% |  | 90,1% |  |
 | Résultat net | 1 045 |  | 498 |  | 582 |  | 119 |  |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Tableau 2 ● RSI-RID ● Régimes invalidité-décès des commerçants (AVIC) et des artisans (AVA)
@@ -12996,7 +12606,7 @@ Source : DSS/SDEPF/6A
 RSI-RID AVIC (commerçants)
 
 <!-- tableau id=p305-t292 pages=305 -->
-effectifs en moyenne annuelle, montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle, montants en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13011,7 +12621,7 @@ effectifs en moyenne annuelle, montants en millions d’euros
 | Poids des prestations dans l'ensemble des charges | 67,4% |  | 47,0% |  | 75,5% |  | 88,6% |  |
 | Résultat net | 38 |  | 28 |  | 7 |  | -9 |  |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 RSI-RID AVA (artisans)
@@ -13019,7 +12629,7 @@ RSI-RID AVA (artisans)
 ##### 8.5 • RSI complémentaire vieillesse et invalidité - décès
 
 <!-- tableau id=p305-t461 pages=305 -->
-effectifs en moyenne annuelle, montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle, montants en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13035,7 +12645,7 @@ effectifs en moyenne annuelle, montants en millions d’euros
 ###### Tableau 3 ● RSI- RCEBTP ● Régime complémentaire des entrepreneurs du bâtiment et des travaux publics
 
 <!-- tableau id=p305-t646 pages=305 -->
-effectifs en moyenne annuelle, montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle, montants en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13051,12 +12661,11 @@ effectifs en moyenne annuelle, montants en millions d’euros
 | Poids des prestations dans l'ensemble des charges | 96,3% |  | 96,5% |  | 96,5% |  | 96,5% |  |
 | Résultat net | -28 |  | 28 |  | 0 |  | 0 |  |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 306 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 306 -->
 
 ##### Malgré une dégradation continue de son résultat technique, le régime de retraite complémentaire des indépendants resterait excédentaire en 2017 et en 2018
 
@@ -13088,12 +12697,11 @@ Le régime complémentaire des indépendants est caractérisé par une progressi
 
 <!-- p. 307 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 307 -->
 
 ###### Tableau 4 ● RCI ● Régime complémentaire des indépendants
 
 <!-- tableau id=p307-t077 pages=307 -->
-montants en millions d’euros
+- **Titre** : montants en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -13116,7 +12724,7 @@ montants en millions d’euros
 ###### Tableau 5 ● RSI-AVIC ● RCEBTP
 
 <!-- tableau id=p307-t514 pages=307 -->
-montants en millions d’euros
+- **Titre** : montants en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -13132,7 +12740,6 @@ montants en millions d’euros
 
 <!-- p. 308 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 308 -->
 
 La croissance des pensions servies continuerait sur un rythme comparable en 2017 (+3,2%). Cette dynamique serait soutenue par la hausse des effectifs (+2,5%). La revalorisation de la valeur de service du point de 0,15% en 2017 jouerait dans le même sens mais plus marginalement. Le reste de l’évolution serait imputable à un effet noria.
 
@@ -13166,12 +12773,11 @@ La dynamique des prestations en 2017 serait soutenue par la croissance des effec
 
 <!-- p. 309 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 309 -->
 
 ###### Tableau 6 ● RSI-AVIC ● Régime invalidité-décès
 
 <!-- tableau id=p309-t077 pages=309 -->
-montants en millions d’euros
+- **Titre** : montants en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -13190,7 +12796,7 @@ montants en millions d’euros
 | › Solde financier | -0,8 | 1 | 1,0 | 1,0 |  |
 | › Résultat hors solde financier | 39 | 27 | 6 | -10 |  |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Tableau 7 ● RSI-AVA ● Régime invalidité-décès
@@ -13217,11 +12823,10 @@ montants en millions d’euros
 | › Solde financier | 0 | 2 | 3 | 0 |
 | › Résultat hors solde financier | -7 | -23 | -46 | -64 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- pied-page: 310 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 8.6 CNAVPL complémentaire vieillesse et invalidité - décès
 
@@ -13233,7 +12838,7 @@ Encadré 1 ● Présentation générale Trois types de régimes viennent complé
 ###### Données générales ● CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 
 <!-- tableau id=p310-t283 pages=310 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13246,7 +12851,7 @@ En millions d’euros
 | dont prestations nettes Poids des prestations dans l'ensemble des charges | 2 867 5,5 85,9% | 3 003 4,7 87,5% | 3 151 4,9 92,7% | 3 325 5,5 93,0% |
 | Résultat net | 2 301 | 931 | 517 | 413 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### 8.6 • CNAVPL complémentaire vieillesse et invalidité - décès
@@ -13254,7 +12859,7 @@ Source:DSS/SDEPF/6A
 ###### Données générales ● CNAVPL ● Régimes d’assurance invalidité-décès
 
 <!-- tableau id=p310-t453 pages=310 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13266,13 +12871,13 @@ En millions d’euros
 | dont prestations nettes Poids des prestations dans l'ensemble des charges | 260 2,4 77,3% | 267 2,2 83,2% | 272 3,0 86,0% | 278 253,3 86,3% |
 | Résultat net | 271 | 34 | 29 | 24 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Données générales ● CNAVPL ● Régimes des prestations complémentaires de vieillesse
 
 <!-- tableau id=p310-t613 pages=310 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13289,17 +12894,16 @@ En millions d’euros
 | Poids des prestations dans l'ensemble des charges | 96,2% |  | 96,6% |  | 98,8% |  | 98,8% |  |
 | Résultat net | 156 |  | 133 |  | 108 |  | 75 |  |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 311 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 311 -->
 
 ###### CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 
 <!-- tableau id=p311-t077 pages=311 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2015 | % | 2016 | % | 2017 (p) | % | 2018 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13332,7 +12936,7 @@ En millions d’euros
 | › Solde financier et exceptionnel | 1 768 |  | 591 |  | 514 |  | 514 |  |
 | › RESULTAT HORS SOLDE FINANCIER ET EXCEPTIONNEL | 533 |  | 340 |  | 3 |  | -101 |  |
 
-* ces charges techniques sont essentiellement fonction de la variation de provisions et reprises pour le volet géré en capitalisation du
+- **Note** : * ces charges techniques sont essentiellement fonction de la variation de provisions et reprises pour le volet géré en capitalisation du
 <!-- /tableau -->
 
 ##### 8.6 • CNAVPL complémentaire vieillesse et invalidité - décès
@@ -13344,7 +12948,7 @@ Source : DSS/SDEPF/6A
 ###### Contribution des facteurs à l’augmentation des charges et des produits
 
 <!-- tableau id=p311-t489 pages=311 -->
-En points
+- **Titre** : En points
 
 |  | 2015 | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- |
@@ -13364,13 +12968,12 @@ En points
 | › Produits de gestion courante | 0,0 | 0,1 | -2,4 | 0,0 |
 | › Produit exceptionnels | 3,5 | -2,2 | -5,9 | 0,0 |
 | › Charges liées au non recouvrements des autres produits | -0,7 | 2,6 | -3,4 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 <!-- p. 312 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 312 -->
 
 ##### L’excédent du régime complémentaire en forte baisse depuis 2015
 
@@ -13396,7 +12999,6 @@ En 2017, les cotisations nettes baisseraient de 0,5%. Les cotisations brutes aug
 
 <!-- p. 313 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 313 -->
 
 Encadré 2 ● Les régimes des prestations complémentaires de vieillesse (PCV) Les caisses en charge des régimes de retraite des professions de santé gèrent également les régimes des prestations complémentaires de vieillesse pour les professions de santé conventionnées. Le montant des cotisations appelées et celui des droits qu'elles engendrent sont très variables d'un régime à l'autre. Les cotisations sont en partie prises en charge par l’assurance maladie. Le cadre juridique des cinq régimes PCV (médecins, chirurgiens-dentistes, auxiliaires médicaux, directeurs de laboratoire et sages-femmes) a été modifié par la loi de financement de la sécurité sociale pour 2006 de la manière suivante:
 
@@ -13409,7 +13011,7 @@ Encadré 2 ● Les régimes des prestations complémentaires de vieillesse (PCV)
 ###### CNAVPL ● Régimes des prestations complémentaires de vieillesse
 
 <!-- tableau id=p313-t319 pages=313 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13450,7 +13052,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 314 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 314 -->
 
 Le transfert de l’affiliation des nouveaux cotisants micro-entrepreneurs de la CIPAV au RSI111 à partir de 2018 viendrait freiner la progression de ces cotisations brutes qui serait de 2,1% en 2018.
 
@@ -13480,12 +13081,11 @@ Globalement, l’excédent comptable des régimes invalidité-décès, qui avait
 
 <!-- p. 315 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 315 -->
 
 ###### CNAVPL ● Régimes d’assurance invalidité-décès
 
 <!-- tableau id=p315-t077 pages=315 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13531,7 +13131,7 @@ En millions d’euros
 ###### Contribution des facteurs à l’augmentation des charges et des produits
 
 <!-- tableau id=p315-t461 pages=315 -->
-En points
+- **Titre** : En points
 
 |  | 2016 | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- |
@@ -13551,11 +13151,10 @@ En points
 | › Produits exceptionnels | -19,6 | -2,0 | 0,0 |
 | › Charges nettes liées au recouvrement des autres produits | -0,1 | 0,5 | 0,0 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- pied-page: 316 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 8.7 Régime de retraite additionnelle de la fonction publique
 
@@ -13568,7 +13167,7 @@ Présentation générale Le régime de retraite additionnelle de la fonction pub
 ###### Tableau 1 ● Les comptes de l’ERAFP
 
 <!-- tableau id=p316-t621 pages=316 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13579,13 +13178,12 @@ en millions d’euros
 | › Cotisations sociales Cotisations patronales Cotisations salariales Produits financiers | 1 828 -0,7 914 -0,7 914 -0,7 756 18,2 | 1 837 0,5 919 0,5 919 0,5 501 -33,7 | 1 887 2,7 943 2,7 943 2,7 621 24,0 | 1 916 1,6 958 1,6 958 1,6 664 6,8 |
 | › Résultat net | 0 | 0 | 0 | 0 |
 | › Résultat financier | 696 | 441 | 580 | 664 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - ERAFP
+- **Source** : DSS/SDEPF/6A - ERAFP
+<!-- /tableau -->
 
 <!-- p. 317 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 317 -->
 
 ##### Un régime au tout début de sa montée en charge
 
@@ -13614,7 +13212,6 @@ En 2016, les pensions servies ont augmenté par rapport à 2015 mais sont resté
 Sous l’hypothèse d’une forte hausse des flux de liquidation mais aussi sous l’hypothèse conventionnelle d’une liquidation simultanée dans les régimes de base et dans le RAFP, les prestations progresseraient fortement en 2017 (+33%) et, bien qu’à un rythme plus mesuré, en 2018 (+8%).
 
 <!-- p. 318 -->
-<!-- pied-page: 318 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### 8.8 Les autres régimes complémentaires
 
@@ -13646,12 +13243,11 @@ L’excédent technique oscille entre 20 et 40 M€ sur la période considérée
 
 <!-- p. 319 -->
 <!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 319 -->
 
 ###### Tableau 1 ● Les comptes et les effectifs de la MSA exploitants (RCO)
 
 <!-- tableau id=p319-t077 pages=319 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13674,7 +13270,7 @@ Source : DSS/SDEPF/6A et MSA
 ###### Tableau 2 ● Les comptes et les effectifs de la CRPNPAC
 
 <!-- tableau id=p319-t304 pages=319 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | CHARGES NETTES › PRESTATIONS SOCIALES › Prestations légales "vieillesse" Droits propres Droites dérivés Prestations légales "invalidité" › AUTRES CHARGES › Charges financières Charges de gestion courante | 596 2,6 › 570 2,6 › 569 2,7 493 2,7 76 2,3 1 -29,9 › 26 2,5 › 21 1,4 5 7,9 | 599 0,6 › 586 2,8 › 584 2,5 507 2,8 76 0,9 2 ++ › 13 -48,7 › 7 --6 41,4 | 605 1,0 › 598 2,0 › 595 2,0 517 2,0 78 2,0 2 2,0 › 7 -43,7 › - 7 14,8 | 618 2,1 › 610 2,1 › 608 2,1 528 2,1 80 2,1 2 2,1 › 8 5,0 › - 8 5,0 |
 | --- | --- | --- | --- | --- |
@@ -13696,7 +13292,7 @@ Source : DSS/SDEPF/6A et CRPNPAC
 ###### Tableau 3 ● Les comptes et les effectifs de la CNBF (régime complémentaire et de prévoyance)
 
 <!-- tableau id=p319-t557 pages=319 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13707,16 +13303,15 @@ en millions d’euros
 | › Résultat financier | 54 | 17 | 17 | 17 |
 | › Résultat technique | 20 | 43 | 38 | 32 |
 | Cotisants vieillesse Bénéficiaires vieillesse | 63 628 3,8 14 243 -16,4 | 65 138 2,4 16 067 12,8 | 67 720 4,0 16 540 2,9 | 69 169 2,1 16 919 2,3 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNBF
+- **Source** : DSS/SDEPF/6A et CNBF
+<!-- /tableau -->
 
 <!-- p. 321 -->
 
 # 9. ANNEXES
 
 <!-- p. 322 -->
-<!-- pied-page: 322 • Les Comptes de la Sécurité Sociale - septembre 2017 -->
 
 #### ANNEXE 1
 
@@ -13753,7 +13348,6 @@ Un décret détermine les modalités d'application du présent article et préci
 ##### ANNEXE 1
 
 <!-- p. 323 -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 323 -->
 
 #### ANNEXE 2
 
@@ -13817,7 +13411,6 @@ n) Un représentant désigné par la Fédération nationale de la mutualité fra
 
 <!-- p. 324 -->
 <!-- entete-page: 9 • ANNEXES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 324 -->
 
 6° Le président du Centre national des professions de santé ainsi que cinq représentants des organisations professionnelles de médecins et trois représentants des établissements de soins désignés par le ministre chargé de la sécurité sociale ;
 
@@ -13860,7 +13453,6 @@ Le montant de l'indemnité allouée au Secrétaire général permanent et aux au
 ##### ANNEXE 2
 
 <!-- p. 325 -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 325 -->
 
 #### ANNEXE 3
 
@@ -13906,7 +13498,6 @@ M. Jean-Pierre LABOUREIX Conseiller maître à la Cour des comptes
 
 <!-- p. 326 -->
 <!-- entete-page: 9 • ANNEXES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 326 -->
 
 ###### IV - ORGANISATIONS PROFESSIONNELLES, SYNDICALES ET SOCIALES
 
@@ -13936,7 +13527,6 @@ M. Alain FERETTI Administrateur de l’Union nationale des associations familial
 
 <!-- p. 327 -->
 <!-- entete-page: 9 • ANNEXES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 327 -->
 
 ###### V - ORGANISMES DE SÉCURITÉ SOCIALE
 
@@ -13972,7 +13562,6 @@ M. Thierry BEAUDET Président de la Fédération nationale de la mutualité fran
 
 <!-- p. 328 -->
 <!-- entete-page: 9 • ANNEXES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 328 -->
 
 ###### VI - CENTRE NATIONAL DES PROFESSIONS DE SANTÉ
 
@@ -14018,12 +13607,9 @@ M. Christian CHARPY Conseiller-maître à la Cour des comptes
 
 <!-- p. 329 -->
 <!-- entete-page: 9 • ANNEXES -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 329 -->
-
-###### ADMINISTRATIONS INVITÉES
 
 <!-- tableau id=p329-t090 pages=329 -->
-ADMINISTRATIONS INVITÉES
+- **Titre** : ADMINISTRATIONS INVITÉES
 
 |  |  |
 | --- | --- |

@@ -130,35 +130,33 @@ Enfin, la DILA renforcera la prise en compte des problématiques de développeme
 
 ##### ÉVOLUTION DES CRÉDITS POUR 2014
 
-##### RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
-
-<!-- tableau id=p009-t174 pages=9 unite="(en millions d’euros)" -->
-RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+<!-- tableau id=p009-t174 pages=9 -->
+- **Titre** : RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2013 (*) | LPFP 2014 (*) | LPFP 2015 (*) |
 | --- | --- | --- | --- |
 | Plafond des crédits de paiement | 208 | 203 | 202 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
-##### PLAFONDS DE LA MISSION
-
-<!-- tableau id=p009-t288 pages=9 unite="(en millions d’euros)" -->
-PLAFONDS DE LA MISSION
+<!-- tableau id=p009-t288 pages=9 -->
+- **Titre** : PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | PLF 2014 au format LPFP (1) (*) | PLF 2014 (*) | PLF 2014 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement |  | 210 | 215 |
 | Plafond des crédits de paiement | 192 | 201 | 206 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
 (1) Ce montant correspond aux autorisations de crédits pour 2014 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques. Recettes, dépenses et excédent
 
 <!-- tableau id=p009-t457 pages=9 -->
-RECETTES PREVISIONNELLES MISSION 214 650 000
+- **Titre** : RECETTES PREVISIONNELLES MISSION 214 650 000
 
 | DEPENSES PREVISIONNELLES | AE | CP |
 | --- | --- | --- |
@@ -223,10 +221,8 @@ Compte tenu d’un plafond d’emplois prévisionnel 2014 établit à 822 ETPT (
 
 ## ÉVALUATION DES RECETTES
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p011-t186 pages=11 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | + | 2013 | 2014 | Différence entre 2013 et 2014 |
 | --- | --- | --- | --- | --- |
@@ -242,10 +238,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total recettes nettes de fonctionnement |  | 219 550 000 | 214 650 000 | -4 900 000 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p011-t400 pages=11 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | + | 2013 | 2014 | Différence entre 2013 et 2014 |
 | --- | --- | --- | --- | --- |
@@ -271,7 +265,7 @@ Total recettes nettes y.c. FDC et ADP 219 550 000 214 650 000 -4 900 000
 <!-- entete-page: 12 Publications officielles et information administrative Mission ÉVALUATION DES RECETTES PLF 2014 -->
 
 <!-- tableau id=p012-t134 pages=12 -->
-Les prévisions de recettes 2014 du BAPOIA se présentent selon le tableau ci-dessous :
+- **Titre** : Les prévisions de recettes 2014 du BAPOIA se présentent selon le tableau ci-dessous :
 
 | LIBELLE | LFI 2012 | Exécution 2012 | PLF 2013 | PLF 2014 |
 | --- | --- | --- | --- | --- |
@@ -339,10 +333,8 @@ En outre, une légère hausse de recettes des prestations et des travaux d’éd
 
 ##### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p015-t260 pages=15 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -351,10 +343,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 200 079 953 | 189 019 923 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p015-t382 pages=15 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -368,10 +358,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p016-t260 pages=16 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -384,10 +372,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 178 632 972 | 200 079 953 |  | 179 864 200 | 189 019 923 |  |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p016-t477 pages=16 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -404,10 +390,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p017-t260 pages=17 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -422,10 +406,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 178 632 972 | 200 079 953 |  | 179 864 200 | 189 019 923 |  |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p017-t537 pages=17 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Autorisations d’engagement › FDC et ADP attendus en 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 | Crédits de paiement › FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -551,7 +533,7 @@ La direction de l’information légale et administrative (DILA) poursuit active
 ##### INDICATEUR 1.1 : Progression du nombre de visiteurs uniques sur les nouveaux sites internet (site « BOAMP » )
 
 <!-- tableau id=p022-t600 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -578,7 +560,7 @@ Les résultats enregistrés en 2011 et 2012 ont conduit à une révision à la b
 ##### INDICATEUR 1.2 : Satisfaction des visiteurs du portail "service-public.fr"
 
 <!-- tableau id=p023-t290 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -602,7 +584,7 @@ La prévision révisée pour 2013 et la prévision 2014 du taux de satisfaction 
 ##### INDICATEUR 1.3 : Nombre de téléchargements de documents numériques
 
 <!-- tableau id=p023-t696 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -630,7 +612,7 @@ La DILA est l’opérateur de trois services publics majeurs de la diffusion lé
 ##### INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance » et « Service-Public »
 
 <!-- tableau id=p024-t678 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,7 +638,7 @@ Au dénominateur : nombre annuel de visites sur chaque site, mesuré via l’app
 ##### INDICATEUR 2.2 : Coût unitaire du renseignement téléphonique sur le "39-39"
 
 <!-- tableau id=p025-t662 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -681,7 +663,7 @@ Le coût unitaire du renseignement téléphonique est très supérieur au coût 
 ##### INDICATEUR 2.3 : Pourcentage d’annonces traitées en moins de cinq jours
 
 <!-- tableau id=p026-t406 pages=26 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -708,7 +690,7 @@ Après avoir rencontré des difficultés techniques de collecte en 2011, le pour
 ##### INDICATEUR 2.4 : Coût moyen de la page imprimée
 
 <!-- tableau id=p027-t153 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -732,7 +714,7 @@ Les prévisions pour 2013 et 2014 de l’indicateur du coût moyen de la page im
 ##### INDICATEUR 2.5 : Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- tableau id=p027-t499 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -760,10 +742,8 @@ L’objectif est de faire progresser le chiffre d’affaires moyen des nouveaut�
 
 ##### 2014 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-##### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t254 pages=29 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -772,10 +752,8 @@ L’objectif est de faire progresser le chiffre d’affaires moyen des nouveaut�
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 107 438 079 | 5 000 000 | 112 438 079 |  |
 <!-- /tableau -->
 
-##### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t387 pages=29 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -791,10 +769,8 @@ L’objectif est de faire progresser le chiffre d’affaires moyen des nouveaut�
 
 ##### ACTION n° 01 : Diffusion légale
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p030-t310 pages=30 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -808,10 +784,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 35 645 172 | 35 902 711 | 33 258 378 | 33 237 008 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p030-t547 pages=30 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -826,10 +800,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### ACTION n° 02 : Edition et information administrative
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p031-t310 pages=31 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -845,10 +817,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 59 400 125 | 59 931 807 | 74 179 701 | 62 801 071 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p031-t580 pages=31 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -863,10 +833,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p032-t252 pages=32 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -882,10 +850,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 95 045 297 | 107 438 079 | 95 834 518 | 96 038 079 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p032-t522 pages=32 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -900,10 +866,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## JUSTIFICATION AU PREMIER EURO
 
-##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p033-t221 pages=33 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -912,10 +876,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 34 338 079 | 78 100 000 | 112 438 079 | 34 338 079 | 67 900 000 | 102 238 079 |
 <!-- /tableau -->
 
-##### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p033-t368 pages=33 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des mesures de transfert pour 2014 | Emplois (ETPT) › Effet des corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -940,10 +902,9 @@ Les dépenses suivantes ne sont pas prises en compte dans le montant total des c
 
 Compte tenu de ces dépenses estimées à 391 161 €, le montant total des dépenses de personnel du programme 623 hors CAS Pensions atteint 31 581 141 €.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p033-t662 pages=33 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p033-t662 pages=33 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -962,10 +923,8 @@ En outre, en dehors de ces mesures de périmètre, les départs sont uniquement 
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p034-t255 pages=34 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -978,10 +937,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 454 | 449 |
 <!-- /tableau -->
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p034-t423 pages=34 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -990,10 +947,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 449 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p034-t531 pages=34 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1019,10 +974,8 @@ Les autres variations des dépenses de personnel comprennent les mesures d’aug
 <!-- p. 35 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 623 Édition et diffusion 35 -->
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p035-t135 pages=35 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -1033,10 +986,8 @@ COÛTS ENTRÉE-SORTIE
 
 (*) y compris charges sociales hors CAS Pensions.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p035-t261 pages=35 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût 2014 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +1002,8 @@ Cette liste sera susceptible d’évoluer en gestion, en fonction des priorités
 
 Les statuts représentés à la DILA (public et privé) s’accompagnent de dispositifs d’avancement mixtes, les uns liés aux dispositifs statutaires des diverses catégories de titulaires représentées (attachés, secrétaires administratifs, etc.), d’autres à l’application des accords collectifs et conventions collectives de la Presse (grilles d’avancement ou de qualifications, ancienneté, etc.).
 
-##### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p035-t506 pages=35 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -1068,10 +1017,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant prévisionnel de la contribution au CAS Pension 2014 tient compte de l’application des taux de 74,28% pour les personnels civils et 0,32% versé au titre du financement des allocations temporaires d’invalidité.
 
-##### PRESTATIONS SOCIALES
-
 <!-- tableau id=p035-t685 pages=35 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -1087,10 +1034,8 @@ PRESTATIONS SOCIALES
 <!-- p. 36 -->
 <!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-##### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p036-t150 pages=36 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1110,10 +1055,8 @@ Pour 2014, la participation de la DILA aux frais de restauration des agents des 
 
 ##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2013
-
 <!-- tableau id=p037-t196 pages=37 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2013
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2013
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
@@ -1166,10 +1109,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 67 900 000 12 800 000 8 324 884
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p037-t529 pages=37 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -1186,7 +1127,7 @@ La majeure partie des engagements réalisés par la DILA concerne des engagement
 ##### ACTION n° 01 Diffusion légale
 
 <!-- tableau id=p038-t213 pages=38 -->
-30,7 %
+- **Titre** : 30,7 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1219,7 +1160,7 @@ Les prévisions de dépenses d’investissement relatives à l’action 1 du pro
 ##### ACTION n° 02 Edition et information administrative
 
 <!-- tableau id=p039-t383 pages=39 -->
-69,3 %
+- **Titre** : 69,3 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1286,7 +1227,7 @@ Par ailleurs, les projets relatifs à la production en ligne, budgétés au PAP 
 Enfin, la DILA devant assumer la responsabilité la rationalisation du « référentiel administrations et agents », il est prévu que la gestion de l’annuaire inter-administrations MAIA lui soit confiée.
 
 <!-- tableau id=p041-t359 pages=41 -->
-Le tableau présenté ci-dessous répertorie l’ensemble des projets d’investissement prévus sur l’action 2 du programme 623 :
+- **Titre** : Le tableau présenté ci-dessous répertorie l’ensemble des projets d’investissement prévus sur l’action 2 du programme 623 :
 
 | Libellé | AE | CP |
 | --- | --- | --- |
@@ -1358,10 +1299,9 @@ publications
 
 2- Edition et information administratives
 
-##### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p042-t530 pages=42 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p042-t530 pages=42 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1370,7 +1310,9 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | Total | 102 238 |  | \+56 392 | 158 630 | \+55,2 % |
 <!-- /tableau -->
 
-<!-- tableau id=p042-t637 pages=42 unite="(en milliers d’euros)" -->
+<!-- tableau id=p042-t637 pages=42 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -56 392 |
@@ -1383,10 +1325,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ##### OBSERVATIONS
 
-##### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p043-t178 pages=43 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -1459,7 +1399,7 @@ Ces réductions de dépenses porteront sur le fonctionnement de la DILA qui à c
 <!-- entete-page: PLF 2014 Pilotage et activités de développement des publications PROJET ANNUEL DE PERFORMANCES Programme n° 624 47 -->
 
 <!-- tableau id=p047-t143 pages=47 -->
-Ces mesures d’ajustement sont ventilées de la manière suivante :
+- **Titre** : Ces mesures d’ajustement sont ventilées de la manière suivante :
 
 | postes de dépenses | € en CP |
 | --- | --- |
@@ -1641,10 +1581,8 @@ Les prévisions 2013 (révisées), 2014 et 2015 s’appuient sur des surfaces st
 
 ##### 2014 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-##### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t254 pages=51 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1653,10 +1591,8 @@ Les prévisions 2013 (révisées), 2014 et 2015 s’appuient sur des surfaces st
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 92 641 874 | 10 000 000 | 102 641 874 |  |
 <!-- /tableau -->
 
-##### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p051-t395 pages=51 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1672,10 +1608,8 @@ Les prévisions 2013 (révisées), 2014 et 2015 s’appuient sur des surfaces st
 
 ##### ACTION n° 01 : Pilotage, modernisation et activités numériques
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p052-t310 pages=52 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1691,10 +1625,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 74 199 722 | 74 641 729 | 82 919 332 | 83 259 302 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p052-t572 pages=52 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1709,10 +1641,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### ACTION n° 02 : Promotion et distribution des publications
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p053-t310 pages=53 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1730,10 +1660,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ##### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p054-t252 pages=54 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -1749,10 +1677,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 83 587 675 | 92 641 874 | 84 029 682 | 92 981 844 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p054-t514 pages=54 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -1767,10 +1693,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## JUSTIFICATION AU PREMIER EURO
 
-##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p055-t221 pages=55 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1779,10 +1703,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 45 031 062 | 57 610 812 | 102 641 874 | 45 031 062 | 58 250 782 | 103 281 844 |
 <!-- /tableau -->
 
-##### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p055-t384 pages=55 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1802,10 +1724,9 @@ Les dépenses suivantes ne sont pas prises en compte dans le montant total des c
 <!-- p. 56 -->
 <!-- entete-page: 56 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p056-t137 pages=56 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p056-t137 pages=56 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1822,10 +1743,8 @@ En dehors de ces agents transférés, les recrutements concerneront les remplace
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p056-t403 pages=56 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -1838,10 +1757,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 381 | 380 |
 <!-- /tableau -->
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p056-t571 pages=56 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1850,10 +1767,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 380 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p056-t679 pages=56-57 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1879,10 +1794,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Les autres variations de dépenses de personnel comprennent d’une part les mesures d’augmentation prévues dans le cadre des conventions collectives de la presse parisienne, dont relèvent les personnes de l’ex direction des Journaux Officiels, pour 183 353 € et d’autre part la baisse des prestations sociales de 200 000 € qui s’explique par la baisse des indemnités CAAPAT.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p057-t359 pages=57 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -1894,10 +1807,8 @@ COÛTS ENTRÉE-SORTIE
 
 (*) y compris charges sociales hors CAS Pensions.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p057-t498 pages=57 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût 2014 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1915,10 +1826,8 @@ Les statuts représentés à la DILA (public et privé) s’accompagnent de disp
 <!-- p. 58 -->
 <!-- entete-page: 58 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-##### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p058-t150 pages=58 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -1932,10 +1841,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant prévisionnel de la contribution au CAS Pension est calculé par application des taux de 74,28 % pour les personnels civils et 0,32 % au titre du financement des allocations temporaires d’invalidité, soit un taux global de 74,6 %.
 
-##### PRESTATIONS SOCIALES
-
 <!-- tableau id=p058-t328 pages=58 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -1948,10 +1855,8 @@ PRESTATIONS SOCIALES
 | Total |  | 3 846 185 |
 <!-- /tableau -->
 
-##### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p058-t488 pages=58 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1973,10 +1878,8 @@ la commission de gestion des œuvres sociales (CGOS) pour 378 000 € ; l’asso
 
 ##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2013
-
 <!-- tableau id=p059-t196 pages=59 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2013
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2013
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
@@ -2029,10 +1932,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 58 250 782 3 950 000 1 332 489
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p059-t529 pages=59 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -2057,7 +1958,7 @@ En 2014, la DILA n’occupera plus les locaux situés avenue de Ségur, des trav
 ##### ACTION n° 01 Pilotage, modernisation et activités numériques
 
 <!-- tableau id=p060-t213 pages=60 -->
-90,5 %
+- **Titre** : 90,5 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -2114,7 +2015,7 @@ Le programme 624 concentre l’essentiel des projets informatiques à l’except
 ##### ACTION n° 02 Promotion et distribution des publications
 
 <!-- tableau id=p062-t483 pages=62 -->
-9,5 %
+- **Titre** : 9,5 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -2156,10 +2057,9 @@ publications
 
 2- Promotion et distribution des publications
 
-##### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p064-t532 pages=64 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p064-t532 pages=64 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2168,7 +2068,9 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | Total | 103 282 | 0 | -56 392 | 46 890 | -54,6 % |
 <!-- /tableau -->
 
-<!-- tableau id=p064-t648 pages=64 unite="(en milliers d’euros)" -->
+<!-- tableau id=p064-t648 pages=64 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | \+56 392 |
@@ -2181,10 +2083,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ##### OBSERVATIONS
 
-##### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p065-t178 pages=65 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |

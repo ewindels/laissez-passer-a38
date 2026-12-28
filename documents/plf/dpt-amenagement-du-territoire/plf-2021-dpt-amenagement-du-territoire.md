@@ -124,7 +124,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Aménagement du territoire
 
 <!-- tableau id=p009-t114 pages=9 -->
-LA POLITIQUE TRANSVERSALE DPT
+- **Titre** : LA POLITIQUE TRANSVERSALE DPT
 
 | Numéro et intitulé du programme et de la mission ou numéro et intitulé du prélèvement sur recette au profit des collectivités locales | Responsable du programme |
 | --- | --- |
@@ -250,7 +250,7 @@ En outre, l’estimation du PIB par habitant a été effectuée sur la base des 
 ### Au moment de la publication de ce DPT les données de l’année 2016 n’ont pas encore été publiées par l’INSEE.
 
 <!-- tableau id=p013-t461 pages=13-14 -->
-Produits intérieurs bruts régionaux en euros par habitant (en euros)
+- **Titre** : Produits intérieurs bruts régionaux en euros par habitant (en euros)
 
 | Région | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -353,7 +353,7 @@ PROMOUVOIR UN DÉVELOPPEMENT COMPÉTITIF ET DURABLE DES TERRITOIRES DPT
 ### INDICATEUR P112-2130-4511
 
 <!-- tableau id=p015-t433 pages=15 -->
-Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale (du point de vue du citoyen)
+- **Titre** : Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -398,7 +398,7 @@ La prorogation des différents encadrements européens en matière d’aides d�
 ### INDICATEUR P159-885-884
 
 <!-- tableau id=p016-t606 pages=16 -->
-Contribuer à l’information publique relative à l’environnement et au développement durable (du point de vue du citoyen)
+- **Titre** : Contribuer à l’information publique relative à l’environnement et au développement durable (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -443,7 +443,7 @@ Pour établir une cible en 2023, une progression annuelle continue de 10 % par 
 ### INDICATEUR P149-74-73
 
 <!-- tableau id=p017-t421 pages=17 -->
-Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.) (du point de vue du citoyen)
+- **Titre** : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.) (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -499,7 +499,7 @@ Afin de garantir la pleine efficience de ces fonds de revitalisation, l’État 
 ### INDICATEUR P103-931-3022
 
 <!-- tableau id=p019-t663 pages=19 -->
-Taux d'appropriation de la revitalisation par les entreprises (du point de vue du citoyen)
+- **Titre** : Taux d'appropriation de la revitalisation par les entreprises (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -550,7 +550,7 @@ Concernant le taux de recours, la cible est à la baisse afin d’accentuer enco
 ### INDICATEUR P361-155-159
 
 <!-- tableau id=p020-t489 pages=20 -->
-Mesure de l'effort en faveur des territoires prioritaires (% des crédits) (du point de vue de l'usager)
+- **Titre** : Mesure de l'effort en faveur des territoires prioritaires (% des crédits) (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -585,7 +585,7 @@ FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE DPT
 ### INDICATEUR P112-2135-14236
 
 <!-- tableau id=p021-t238 pages=21 -->
-Réduction du temps d'accès des usagers à une maison "France Services" et amélioration du service rendu (du point de vue de l'usager)
+- **Titre** : Réduction du temps d'accès des usagers à une maison "France Services" et amélioration du service rendu (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -694,7 +694,7 @@ Pour l’année 2021, les crédits de l’Agence nationale du Sport dédiés aux
 ### INDICATEUR P135-569-567
 
 <!-- tableau id=p023-t587 pages=23 -->
-Taux de couverture de la planification urbaine intercommunale (du point de vue du citoyen)
+- **Titre** : Taux de couverture de la planification urbaine intercommunale (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -771,7 +771,7 @@ FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE DPT
 ### INDICATEUR P138-535-535
 
 <!-- tableau id=p025-t238 pages=25 -->
-Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM (du point de vue du citoyen)
+- **Titre** : Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -818,7 +818,7 @@ Pour 2020 et jusqu'en 2023, les prévisions ont été maintenues sur la cible de
 ### INDICATEUR P203-839-2937
 
 <!-- tableau id=p026-t238 pages=26 -->
-Intérêt socio-économique des opérations (du point de vue du contribuable)
+- **Titre** : Intérêt socio-économique des opérations (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -868,7 +868,7 @@ La liste des opérations connues et concernées dont le montant est supérieur �
 <!-- entete-page: PLF 2021 Aménagement du territoire 1. 2 -->
 
 <!-- tableau id=p027-t126 pages=27 -->
-FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE DPT
+- **Titre** : FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE DPT
 
 | Année de signature de la convention | Intitulé du projet ou programme d’opération participant au calcul de l’indicateur | Montant (M€) (1) | Conditions économiques | Taux d’actualisation | Valeur actualisée nette par euro public investi (en €) (2) | Montant investi valorisé (en €) (1)*(2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -915,7 +915,7 @@ Pour le mode ferroviaire, compte tenu de la crise sanitaire et de son impact sur
 La cible à horizon 2023 est maintenue à la valeur fixée pour la cible 2020 (>3 € / € investi).
 
 <!-- tableau id=p028-t332 pages=28 -->
-La liste des opérations routières entrant dans le périmètre de cet indicateur de 2018 à 2021 est la suivante :
+- **Titre** : La liste des opérations routières entrant dans le périmètre de cet indicateur de 2018 à 2021 est la suivante :
 
 | Année | Dpt | voie | Libellé opération | Coût total de l’opération (en M€) (1) | Bénéfice actualisé (en M€) | Investissement (en M€) (2) | Bénéfice actualisé par euro investi (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -969,7 +969,7 @@ La prévision 2020 reste identique à celle renseignée dans le PAP 2020 (béné
 ### INDICATEUR P119-2158-2159
 
 <!-- tableau id=p029-t461 pages=29 -->
-Pourcentage de projets bénéficiant d'un effet de levier optimisé (du point de vue du contribuable)
+- **Titre** : Pourcentage de projets bénéficiant d'un effet de levier optimisé (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1000,7 +1000,7 @@ Il est cependant proposé ici de renouveler le niveau de la cible de la DETR pou
 ### INDICATEUR P181-10622-2058
 
 <!-- tableau id=p030-t246 pages=30 -->
-Nombre de communes couvertes par un PPRN (du point de vue du citoyen)
+- **Titre** : Nombre de communes couvertes par un PPRN (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1139,10 +1139,8 @@ Aussi, l’augmentation du nombre de contentieux entraînant des annulations des
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
 <!-- tableau id=p035-t269 pages=35 -->
-P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
+- **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1222,10 +1220,8 @@ Enfin, l’État poursuit les actions en faveur des territoires concernés par l
 
 En administration centrale, la DGCL s’attache à coordonner et mettre en place la politique de développement et d’égalité des territoires décidée par le Gouvernement. Le directeur général des collectivités locales est responsable du programme. Pour sa mise en œuvre au plan territorial, il s’appuie sur l’action des préfets de région et de département, des secrétaires généraux pour les affaires régionales (SGAR) et des commissaires au développement, à l’aménagement et à la promotion des massifs. Les préfets de région sont les responsables des budgets opérationnels de programme (BOP). Le directeur général des collectivités locales est quant à lui responsable du BOP central, sur lequel sont gérés les crédits d’intervention relevant du FNADT section générale, les crédits des subventions pour charge de service public des opérateurs ainsi que les restes à payer de la prime d’aménagement du territoire, des contrats de ruralité et des pactes État-métropole.
 
-### P147 POLITIQUE DE LA VILLE
-
 <!-- tableau id=p038-t688 pages=38 -->
-P147 POLITIQUE DE LA VILLE
+- **Titre** : P147 POLITIQUE DE LA VILLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1333,10 +1329,8 @@ Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction 
 
 Les préfets, représentants de l’État, sont également les délégués territoriaux de l’agence nationale pour la rénovation urbaine (ANRU)
 
-### P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
-
 <!-- tableau id=p042-t358 pages=42 -->
-P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
+- **Titre** : P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1385,10 +1379,8 @@ Le programme 162 « Interventions territoriales de l’État » est un programme
 
 Localement, le secrétariat général pour les affaires régionales (SGAR) est chargé, sous l’autorité du préfet de région, de coordonner l’action des services de l’État mettant en œuvre les mesures, ce qui renforce la cohérence d’ensemble de l’action.
 
-### P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
-
 <!-- tableau id=p043-t550 pages=43 -->
-P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
+- **Titre** : P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1453,10 +1445,8 @@ Au sein de l’État, les directions régionales de l’environnement, de l’am
 <!-- p. 46 -->
 <!-- entete-page: 46 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
-
 <!-- tableau id=p046-t152 pages=46 -->
-P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
+- **Titre** : P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1527,10 +1517,8 @@ De même, la gestion de la DPV, de la DSIL et de la DSID est largement déconcen
 
 Les dossiers présentés au titre de la seconde fraction de la DGD bibliothèques sont instruits dans un premier temps par les DRAC et transmis au ministère de la culture et de la communication. La liste des opérations à subventionner ainsi que les montants attribués sont fixés annuellement par un arrêté conjoint du ministre de la culture et de la communication et du ministre chargé des collectivités territoriales.
 
-### P138 EMPLOI OUTRE-MER
-
 <!-- tableau id=p048-t628 pages=48 -->
-P138 EMPLOI OUTRE-MER
+- **Titre** : P138 EMPLOI OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1635,10 +1623,8 @@ Par ailleurs, une aide au fret spécifique aux entreprises situées dans les tro
 
 - les préfectures d’outre-mer et services déconcentrés de l'État dans les COM. [1] NTIC : nouvelles technologies de l'information et de la communication
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p051-t512 pages=51 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1742,10 +1728,8 @@ En LFI 2020, ont été inscrits 39,3 M€ en AE et 37,8 M€. Au titre de 2019
 
 - l’Agence française pour le développement.
 
-### P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
-
 <!-- tableau id=p054-t284 pages=54 -->
-P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
+- **Titre** : P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1822,10 +1806,8 @@ Ces actions sont également mises en œuvre par les principaux opérateurs du MA
 <!-- p. 56 -->
 <!-- entete-page: 56 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
-
 <!-- tableau id=p056-t172 pages=56 -->
-P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
+- **Titre** : P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1862,10 +1844,8 @@ Dans le projet de loi de finances pour 2021 les crédits consacrés au transport
 
 La part de la politique des transports aériens dévolue au programme 203 est gérée conjointement par la direction du transport aérien (DTA) au sein de la direction générale de l’aviation civile (DGAC) et par la direction générale des infrastructures des transports et de la mer (DGITM).
 
-### P113 PAYSAGES, EAU ET BIODIVERSITÉ
-
 <!-- tableau id=p057-t348 pages=57 -->
-P113 PAYSAGES, EAU ET BIODIVERSITÉ
+- **Titre** : P113 PAYSAGES, EAU ET BIODIVERSITÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2016,10 +1996,8 @@ Les agences sont aussi solidaires avec les territoires ultramarins, par une cont
 <!-- p. 63 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 1. 6 -->
 
-### P181 PRÉVENTION DES RISQUES
-
 <!-- tableau id=p063-t152 pages=63 -->
-P181 PRÉVENTION DES RISQUES
+- **Titre** : P181 PRÉVENTION DES RISQUES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2060,10 +2038,8 @@ Le pilotage du programme est assuré par le directeur général de la préventio
 
 L’information et l’alerte des populations face aux risques d’inondations, sont effectuées via le réseau des services de prévision des crues dépendant du Service Central d’Hydrométéorologie et d’Appui à la Prévision des Inondations (SCHAPI). Ces services réactualisent la carte vigilance-crues deux fois par jour et réalisent les atlas des zones inondables. S’agissant de l’évaluation des risques présentés par les anciennes exploitations minières, l’action de l’État s’appuie sur GEODERIS, groupement d’intérêt public créé par le BRGM (bureau des recherches géologiques et minières) et l’INERIS (institut national de l’environnement industriel et des risques). Le département de prévention et de sécurité minière (DPSM), département dédié créé au sein du BRGM, assure de son côté le maintien des installations de sécurité et procède à des travaux de mise en sécurité.
 
-### P174 ÉNERGIE, CLIMAT ET APRÈS-MINES
-
 <!-- tableau id=p064-t518 pages=64 -->
-P174 ÉNERGIE, CLIMAT ET APRÈS-MINES
+- **Titre** : P174 ÉNERGIE, CLIMAT ET APRÈS-MINES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2094,10 +2070,8 @@ Bien que la surveillance de la qualité de l’air ne participe pas directement 
 
 Le suivi de l’exécution de la convention liant l’association à l’État est assuré par la Direction Régionale et Interdépartementale de l'Environnement et de l'Énergie (DRIEE) Île-de-France.
 
-### P159 EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
-
 <!-- tableau id=p065-t359 pages=65 -->
-P159 EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
+- **Titre** : P159 EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2134,10 +2108,8 @@ Les montants du CCT indiqués se réfère à ce projet.
 
 Le suivi de ces thématiques est dévolu à la délégation au développement durable, qui élabore et suit la mise en œuvre de la stratégie nationale de développement durable. Elle contribue à l’exercice des missions du délégué interministériel au développement durable et en particulier à la coordination de l’action des administrations et des établissements publics de l’État dans le domaine du développement
 
-### P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
 <!-- tableau id=p066-t400 pages=66 -->
-P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
+- **Titre** : P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2223,10 +2195,8 @@ La mise en œuvre des CPER fait intervenir plusieurs services et peut concerner 
 
 La maîtrise d’ouvrage des opérations CPER est assurée de droit par l’État (réalisée à l’échelon déconcentré par les services immobiliers des rectorats). Cette maîtrise d’ouvrage peut également être confiée par l’État (représenté par le préfet de région) aux établissements (art 762-2 du code de l’éducation) ou aux collectivités territoriales (art 211-7 du code de l’éducation).
 
-### P231 VIE ÉTUDIANTE
-
 <!-- tableau id=p068-t654 pages=68 -->
-P231 VIE ÉTUDIANTE
+- **Titre** : P231 VIE ÉTUDIANTE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2280,10 +2250,8 @@ Le cautionnement constitue l’un des principaux obstacles à l’accès au loge
 
 Le réseau des œuvres universitaires est le principal opérateur de la mise en œuvre de la politique gouvernementale dans le domaine du logement étudiant.
 
-### P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
-
 <!-- tableau id=p070-t386 pages=70 -->
-P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
+- **Titre** : P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2349,10 +2317,8 @@ Le déroulement de la programmation budgétaire 2015-2020 permet de prévoir un 
 
 Ces actions sont initiées et suivies par les DRRT (délégations régionales à la recherche et à la Technologie), administration de mission du ministère chargé de la recherche et de l’innovation. Les projets sont notamment mis en œuvre par des opérateurs publics (EPSCP, EPST, EPIC….).
 
-### P192 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
-
 <!-- tableau id=p072-t232 pages=72 -->
-P192 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
+- **Titre** : P192 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2393,10 +2359,8 @@ Le 5 février 2019, le Premier ministre a labellisé 56 pôles de compétitivit�
 
 .
 
-### P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
-
 <!-- tableau id=p073-t341 pages=73 -->
-P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
+- **Titre** : P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2436,10 +2400,8 @@ Le programme 142 contribue également aux Contrats de Projets État-Régions (CP
 
 Pour la mise en œuvre de ces actions, l’enseignement supérieur et la recherche agricoles travaillent avec les autres organismes de recherche et d’enseignement supérieur, les organismes de développement, les collectivités territoriales et les entreprises.
 
-### P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
-
 <!-- tableau id=p074-t414 pages=74 -->
-P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
+- **Titre** : P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2489,10 +2451,8 @@ Le montant des crédits dédiés à l’aménagement du territoire est estimé, 
 
 Les directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), autorités académiques pour l’enseignement agricole, assurent la répartition et la gestion de ces crédits.
 
-### P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
 <!-- tableau id=p076-t336 pages=76 -->
-P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
+- **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2597,10 +2557,8 @@ En 2019, la participation de l'État a totalisé 3,2 M€. Elle couvre les subv
 
 Au sein du secrétariat général du ministère de l’Éducation nationale, le service de l’action administrative et des moyens (SAAM) est chargé du pilotage global de ces opérations d’investissement. Les rectorats et vice-rectorats d’Outre-mer, en liaison avec les collectivités, assurent la programmation des opérations, et la maîtrise d’ouvrage dans le cas de Mayotte.
 
-### P131 CRÉATION
-
 <!-- tableau id=p079-t343 pages=79 -->
-P131 CRÉATION
+- **Titre** : P131 CRÉATION
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2653,10 +2611,8 @@ Les services participant à la mise en œuvre du programme sont :
 <!-- p. 81 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Aménagement du territoire DPT 1. 8 -->
 
-### P175 PATRIMOINES
-
 <!-- tableau id=p081-t152 pages=81 -->
-P175 PATRIMOINES
+- **Titre** : P175 PATRIMOINES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2742,10 +2698,8 @@ SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITO
 
 - Les opérateurs : Centre des monuments nationaux (CMN), Institut national de recherches archéologiques préventives (INRAP).
 
-### P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
-
 <!-- tableau id=p083-t391 pages=83 -->
-P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
+- **Titre** : P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2883,10 +2837,8 @@ La réalisation des objectifs du programme s’appuie sur une coordination trans
 <!-- p. 88 -->
 <!-- entete-page: 88 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P219 SPORT
-
 <!-- tableau id=p088-t152 pages=88 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2990,10 +2942,8 @@ La conférence régionale du sport sera également chargée d’instituer une ou
 
 Un travail de mise en cohérence des projets sportifs territoriaux issus des nouvelles instances de gouvernance territoriale du sport avec les orientations définies dans les nouveaux contrats de plan État-région en cours de finalisation devra être mené au niveau local. Il conviendra ainsi de valoriser dans les futurs contrats État région l’apport de l’ANS sur les territoires.
 
-### P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
 <!-- tableau id=p091-t393 pages=91 -->
-P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
+- **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3045,10 +2995,8 @@ Les crédits du FRED sont soumis à des critères d’éligibilité fondés à l
 
 Ils revêtent la forme de subventions en faveur, principalement, de quatre catégories de bénéficiaires, qui remplissent les conditions d’éligibilité : les porteurs d’actions collectives, les PME-PMI, les commerçants et les artisans.
 
-### P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- tableau id=p092-t716 pages=92 -->
-P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
+- **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3118,10 +3066,8 @@ En PLF 2021 les crédits prévus s’élèvent à 11,5M€ en AE et 12,7M€ en 
 
 - l’EPARECA jusqu'en 2019.
 
-### P102 ACCÈS ET RETOUR À L'EMPLOI
-
 <!-- tableau id=p094-t610 pages=94 -->
-P102 ACCÈS ET RETOUR À L'EMPLOI
+- **Titre** : P102 ACCÈS ET RETOUR À L'EMPLOI
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3232,10 +3178,8 @@ Plusieurs programmes du Plan d'investissement dans les compétences (PIC) renfor
 
 Enfin, dans le contexte de crises sanitaire et économique, le 23 juillet 2020, le Premier ministre a présenté les mesures du plan « #1jeune1solution » qui renforce plusieurs dispositifs mis en œuvre dans le programme 102. Ainsi, à la suite de la création des aides exceptionnelles à l’alternance, lancées au 1er juillet 2020 et  à l’embauche des jeunes de moins de 26 ans, mise en œuvre depuis le 1er août 2020, de nombreux moyens supplémentaires vont être alloués à divers dispositifs, dont la création d’une nouvelle prestation d’accompagnement pour les jeunes décrocheurs de 16 à 18 ans (dans le cadre de l’obligation de formation) portée par l’Afpa « #Promo16-18, la route des possibles », le PACEA, la Garantie jeunes ou le volontariat territorial en entreprises (VTE). L’ensemble des mesures liées au plan #1jeune1solution est décrit et financé dans la mission budgétaire dédiée au plan France Relance. Ces crédits viennent ainsi accroître les financements dédiés à ces mesures au sein du programme 102.
 
-### P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
-
 <!-- tableau id=p099-t469 pages=99 -->
-P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
+- **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3329,10 +3273,8 @@ Depuis le 1er janvier 2020, le dispositif emploi franc (EF), initialement déplo
 
 1er octobre 2020 et le 31 janvier 2021, le montant alloué à un EF sera porté à 5 500 € la première année pour un CDD d’un an au lieu de 2 500 € et le montant alloué au CDI sera de 7 000 € la première année pour un CDI au lieu de 5 000 €. Le surcoût de ce dispositif « emplois francs + » sera financé sur la mission « Plan de relance » (programme 364).
 
-### P343 PLAN FRANCE TRÈS HAUT DÉBIT
-
 <!-- tableau id=p103-t221 pages=103 -->
-P343 PLAN FRANCE TRÈS HAUT DÉBIT
+- **Titre** : P343 PLAN FRANCE TRÈS HAUT DÉBIT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3363,7 +3305,9 @@ La politique d’aménagement numérique du territoire est mise en œuvre par pl
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p104-t235 pages=104-107 unite="(en millions d'euros)" -->
+<!-- tableau id=p104-t235 pages=104-107 -->
+- **Unité** : (en millions d'euros)
+
 | Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d'impôt pour la transition énergétique Bénéficiaires 2019 : 911000 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1999 - Dernière modification : 2019 - Dernière incidence budgétaire : 2021 - Fin du fait générateur : 2020 - code général des impôts : 200 quater, 18 bis de l'annexe IV | 1 132 | 1 080 | 390 |

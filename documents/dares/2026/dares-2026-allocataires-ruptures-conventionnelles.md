@@ -98,7 +98,7 @@ Source : base Minima sociaux, droits d’assurance chômage et parcours salari
 ### TABLEAU 1 | Profil des allocataires entrés à l’assurance chômage après une RCI par rapport à l’ensemble des personnes ouvrant un droit en 2024
 
 <!-- tableau id=p002-t084 pages=2 -->
-Part en % parmi l’ensemble
+- **Titre** : Part en % parmi l’ensemble
 
 |  | Ouvertures de droit à la suite d’une rupture conventionnelle individuelle | Ensemble des ouvertures de droit |
 | --- | --- | --- |
@@ -123,13 +123,11 @@ Part en % parmi l’ensemble
 | › Professions intermédiaires | 11 | 8 |
 | › Cadres | 26 | 15 |
 | › Inconnu | 2 | 3 |
+
+- **Lecture** : en 2024, 9 % des allocataires ouvrant un droit à la suite d’une RCI ont moins de 25 ans, contre 24 % de l’ensemble des personnes ouvrant un droit.
+- **Champ** : France ; ouvertures de droit à l’ARE en 2024, y compris rechargements, tous régimes hors annexes VIII et X.
+- **Source** : base Minima sociaux, droits d’assurance chômage et parcours salariés (Midas) – Vague 7.
 <!-- /tableau -->
-
-Lecture : en 2024, 9 % des allocataires ouvrant un droit à la suite d’une RCI ont moins de 25 ans, contre 24 % de l’ensemble des personnes ouvrant un droit.
-
-Champ : France ; ouvertures de droit à l’ARE en 2024, y compris rechargements, tous régimes hors annexes VIII et X.
-
-Source : base Minima sociaux, droits d’assurance chômage et parcours salariés (Midas) – Vague 7.
 
 Contrairement à la démission2, ce dispositif ouvre aux salariés qui remplissent les conditions d’affiliation la possibilité d’être indemnisés à l’assurance chômage. Le nombre d’ouvertures de droit à l’allocation d’aide au retour à l’emploi (ARE) après une RCI est en hausse, passant de 310 000 en 2017 à 370 000 en 2024 (graphique 1), tandis que la part des RCI dans le total des ouvertures de droit augmente de 5 points sur la même période.
 
@@ -140,7 +138,7 @@ Les allocataires ouvrant un droit à l’assurance chômage après une rupture c
 ### TABLEAU 2 | Caractéristiques des ouvertures de droit à l’assurance chômage en 2024
 
 <!-- tableau id=p002-t078 pages=2 -->
-Part en % parmi l’ensemble
+- **Titre** : Part en % parmi l’ensemble
 
 |  | Ouvertures de droit à la suite d'une rupture conventionnelle individuelle | Ensemble des ouvertures de droit |
 | --- | --- | --- |
@@ -164,14 +162,11 @@ Part en % parmi l’ensemble
 | › Moins de 30 jours | 25 | 7 |
 | › De 30 à 150 jours | 10 | 4 |
 
-* Hors allocataires ne recevant pas d’indemnités supralégales de rupture.
+- **Note** : * Hors allocataires ne recevant pas d’indemnités supralégales de rupture.
+- **Lecture** : en 2024, les allocataires ouvrant un droit à la suite d'une RCI per-çoivent ensuite en moyenne une allocation journalière de 53 euros, contre 40 euros pour l’ensemble des personnes ouvrant un droit (indemnisables).
+- **Champ** : France ; ouvertures de droit à l’ARE en 2024, y compris rechargements, tous régimes hors annexes VIII et X.
+- **Source** : base Minima sociaux, droits d’assurance chômage et parcours salariés (Midas) – Vague 7.
 <!-- /tableau -->
-
-Lecture : en 2024, les allocataires ouvrant un droit à la suite d'une RCI per-çoivent ensuite en moyenne une allocation journalière de 53 euros, contre 40 euros pour l’ensemble des personnes ouvrant un droit (indemnisables).
-
-Champ : France ; ouvertures de droit à l’ARE en 2024, y compris rechargements, tous régimes hors annexes VIII et X.
-
-Source : base Minima sociaux, droits d’assurance chômage et parcours salariés (Midas) – Vague 7.
 
 comme l’ensemble des allocataires. Enfin, la proportion de femmes parmi les allocataires signataires d’une RCI est identique à celle observée pour l’ensemble des allocataires ouvrant un droit en 2024 (48 %).
 
@@ -291,10 +286,8 @@ yit est une variable binaire représentant la situation en emploi salarié (dura
 
 ## [1] Berami A. (2026), « Les ruptures conventionnelles en 2024 », Dares Résultats n° 15, avril.
 
-## [2] Fauvre L., Glaser I., Noël T., Presotto J. (2026) « Le retour à l’emploi des allocataires de l’assurance chômage après une rupture conventionnelle », Trésor-Éco n° 392.
-
 <!-- tableau id=p004-t679 pages=4 -->
-[2]	Fauvre L., Glaser I., Noël T., Presotto J. (2026) « Le retour à l’emploi des allocataires de l’assurance chômage après une rupture conventionnelle », Trésor-Éco n° 392.
+- **Titre** : [2]	Fauvre L., Glaser I., Noël T., Presotto J. (2026) « Le retour à l’emploi des allocataires de l’assurance chômage après une rupture conventionnelle », Trésor-Éco n° 392.
 
 | Directeur de la publication Réponses à la demande Michel Houdebine dares.travail-emploi.gouv.fr/contact Directeur de la rédaction Contact presse Michel Houdebine dares.communication@travail.gouv.fr Secrétaires de rédaction Thomas Cayet, Sabine Clerc Maquettistes Christophe Chauvin, Valérie Olivier Mise en page | La Dares est la direction de l’Animation de la recherche, des Études et des Statistiques du ministère chargé du Travail. Elle contribue à la conception, au suivi et à l’évaluation des politiques publiques, et plus largement à éclairer le débat économique et social. dares.travail-emploi.gouv.fr RETROUVEZ LES DONNÉES DES GRAPHIQUES ET TABLEAUX SUR NOTRE SITE INTERNET. |
 | --- | --- |

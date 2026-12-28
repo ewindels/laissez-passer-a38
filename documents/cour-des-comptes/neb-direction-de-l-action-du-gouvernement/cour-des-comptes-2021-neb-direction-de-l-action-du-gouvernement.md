@@ -205,10 +205,8 @@ En 2021, le programme 308 Protection des droits et libertés n’a pas connu de 
 <!-- p. 11 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 11 -->
 
-###### Tableau n° 1 : De la LFI 2020 à la LFI 2021 (CP en M€)
-
 <!-- tableau id=p011-t186 pages=11 -->
-Tableau n° 1 : De la LFI 2020 à la LFI 2021 (CP en M€)
+- **Titre** : Tableau n° 1 : De la LFI 2020 à la LFI 2021 (CP en M€)
 
 |  | Prog 129 | Prog 308 | prog 359 | Mission |
 | --- | --- | --- | --- | --- |
@@ -220,14 +218,12 @@ Tableau n° 1 : De la LFI 2020 à la LFI 2021 (CP en M€)
 | Économies non reconductibles |  |  |  | 0,00 |
 | Économies structurelles | -9,77 | -0,37 |  | -10,14 |
 | LFI 2021 | 707,36 | 103,09 | 46,81 | 857,26 |
+
+- **Source** : SGG
 <!-- /tableau -->
 
-Source : SGG
-
-###### Tableau n° 2 : De la LFI 2020 à la LFI 2021 par catégorie de dépenses (CP en M€)
-
 <!-- tableau id=p011-t389 pages=11 -->
-Tableau n° 2 : De la LFI 2020 à la LFI 2021 par catégorie de dépenses (CP en M€)
+- **Titre** : Tableau n° 2 : De la LFI 2020 à la LFI 2021 par catégorie de dépenses (CP en M€)
 
 | en M€ | PRG | LFI 2020 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -244,9 +240,9 @@ Tableau n° 2 : De la LFI 2020 à la LFI 2021 par catégorie de dépenses (CP en
 | + | 359 |  |  |  |  | 46,8 |
 | Mission |  | 517,2 | -1,3 | 1,1 | 6,1 | 523,1 |
 | Total mission |  | 791,0 | 0,8 | 5,9 | 12,8 | 857,3 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -493,10 +489,8 @@ L’augmentation des dépenses de la mission constatée en 2021 en CP trouve son
 
 ##### 1 - Plafond d’emplois
 
-###### Tableau n° 3 : Évolution du plafond d’emplois
-
 <!-- tableau id=p026-t254 pages=26 -->
-Tableau n° 3 :  Évolution du plafond d’emplois
+- **Titre** : Tableau n° 3 :  Évolution du plafond d’emplois
 
 | en ETPT | PRG | 2019 | 2020 | 2021 | Évolution 2021/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -512,9 +506,9 @@ Tableau n° 3 :  Évolution du plafond d’emplois
 |  | Transferts prévus en gestion | -30 | 7 | 3 | -4 |
 | › Mission DAG | Exécution | 3 358 | 3 185 | 3 353 | 168 |
 |  | Écart entre plafond et exécution | -125 | -331 | -29 |  |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le plafond d’emplois autorisé du programme 129 était de 2758 ETPT en 2021. Il s’élevait à 2914 ETPT en 2020 et à 2944 ETPT en 2019.
 
@@ -557,10 +551,8 @@ La consommation du plafond d’emplois constatée en 2021 est de 606 ETPT, pour 
 <!-- p. 29 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 29 -->
 
-###### Tableau n° 4 : Schéma d’emplois
-
 <!-- tableau id=p029-t186 pages=29 -->
-Tableau n° 4 :  Schéma d’emplois
+- **Titre** : Tableau n° 4 :  Schéma d’emplois
 
 | Schéma d'emplois en ETP | PRG | Exécution 2019 | Exécution 2020 | LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -574,16 +566,14 @@ Tableau n° 4 :  Schéma d’emplois
 | Entrées | 308 | 198 | 156,4 | 203 | 159,7 |
 | Sous-total |  | 1 325 | 1 239 | 1 157 | 1 197 |
 | Variation des ETP (entrées moins sorties totales) |  | 47 | 125 | 113 | 121 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 ##### 2 - La gestion des crédits du titre 2
 
-###### Tableau n° 5 : L’exécution des crédits du titre 2
-
 <!-- tableau id=p029-t460 pages=29 -->
-Tableau n° 5 :  L’exécution des crédits du titre 2
+- **Titre** : Tableau n° 5 :  L’exécution des crédits du titre 2
 
 | DAG Exécution 2021 | LFI 2021 | Crédits disponibles | Exécution | Exécution/LFI |
 | --- | --- | --- | --- | --- |
@@ -596,9 +586,9 @@ Tableau n° 5 :  L’exécution des crédits du titre 2
 | Mission DAG HCAS | 246 696 500 | 244 478 702 | 239 648 412 | -7 048 088 |
 | Mission DAG CAS | 40 631 685 | 40 673 251 | 34 062 065 | -6 569 620 |
 | Mission DAG Total T2 | 287 328 185 | 285 151 953 | 273 710 477 | -13 617 708 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 La consommation de crédits de titre 2 au titre du programme 129 s’élève au 31 décembre 2021 à 225,55 M€, dont 195,2 M€ hors CAS et 30,35 M€ de CAS « Pensions ». La dotation accordée en LFI 2021 au titre du programme 129 s’élevait à 236,55 M€, dont 200,68 M€ HCAS et 35,87 M€ de CAS « Pensions ». L’écart entre la prévision de la LFI 2021 et l’exécution s’élève à -11 M€ (-5,48 M€ de crédits HCAS et -5,52 M€ de crédits CAS).
 
@@ -620,10 +610,8 @@ Cet écart marque un fort taux de consommation des crédits de titre 2, qui s’
 <!-- p. 31 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 31 -->
 
-###### Tableau n° 6 : Facteurs d’évolution de la masse salariale
-
 <!-- tableau id=p031-t186 pages=31 -->
-Tableau n° 6 :  Facteurs d’évolution de la masse salariale
+- **Titre** : Tableau n° 6 :  Facteurs d’évolution de la masse salariale
 
 | P 129 | P 129 › HCAS | P 308 | P 308 › HCAS | Total |
 | --- | --- | --- | --- | --- |
@@ -636,9 +624,9 @@ Tableau n° 6 :  Facteurs d’évolution de la masse salariale
 |  |  |  |  | 1,94 |
 |  |  |  |  | 1,73 |
 | Exécution 2021 | 195,20 | Exécution 2021 | 44,45 | 239,65 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Sur le programme 129, le montant des mesures catégorielles prévu en LFI 2021 s’élève à 0,92 M€. Il correspond principalement à la mise en œuvre du protocole PPCR (0,17 M€) et à des mesures indemnitaires pour 0,76 M€ (0,18 M€ au titre du RIFSEEP, et 0,6 M€ de revalorisation de la rémunération des agents contractuels14).
 
@@ -653,28 +641,24 @@ Le titre 3 est en augmentation depuis 2019 pour l’ensemble de la mission. Il r
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Évolution des dépenses de fonctionnement de la mission
-
 <!-- tableau id=p032-t200 pages=32 -->
-Tableau n° 7 :  Évolution des dépenses de fonctionnement de la mission
+- **Titre** : Tableau n° 7 :  Évolution des dépenses de fonctionnement de la mission
 
 | M€ | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
 | LFI | 306,5 | 315 | 360,9 |
 | Consommation | 324,2 | 340,4 | 390,2 |
-<!-- /tableau -->
 
-Source : RAP 2020, PAP 2022 et RPROG.
+- **Source** : RAP 2020, PAP 2022 et RPROG.
+<!-- /tableau -->
 
 Mais la situation est très différente entre les programmes 129 et 308. Le titre 3 représente 49 % des AE et 55 % des CP du programme 129, mais seulement 16 % des AE et 15 % des CP du programme 308.
 
 <!-- p. 33 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 33 -->
 
-###### Tableau n° 8 : Exécution des dépenses de fonctionnement
-
 <!-- tableau id=p033-t194 pages=33 -->
-Tableau n° 8 :  Exécution des dépenses de fonctionnement
+- **Titre** : Tableau n° 8 :  Exécution des dépenses de fonctionnement
 
 | En € | Catég | Intitulé | Exéc. 2020 (1) › AE | Exéc. 2020 (1) › CP | LFI 2021 › AE | LFI 2021 › CP | Exéc. 2021 › AE | Exéc. 2021 › CP | Evol 2021/2020 › AE | Evol 2021/2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -690,9 +674,9 @@ Tableau n° 8 :  Exécution des dépenses de fonctionnement
 | MISSION | 31 | Dépenses de l'État | 344,4 | 303,2 | 393,5 | 325,9 | 324,4 | 356,5 | -52,3 | 47,2 |
 | + | 32 | Subventions pour charges de service public | 35,8 | 35,8 | 35,0 | 35,0 | 33,7 | 33,7 | -2,1 | -2,1 |
 | + | TOTAL MISSION |  | 380,3 | 339,1 | 428,5 | 360,9 | 356,1 | 390,2 | -54,4 | 45,1 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 ##### 1 - Programme 129 Coordination du travail gouvernemental
 
@@ -740,19 +724,17 @@ L’augmentation des dépenses de titre 3 en 2021 par rapport à 2020 est de 2,8
 
 #### D - Dépenses d’investissement
 
-###### Tableau n° 9 : Dépenses d’investissement
-
 <!-- tableau id=p035-t283 pages=35 -->
-Tableau n° 9 :  Dépenses d’investissement
+- **Titre** : Tableau n° 9 :  Dépenses d’investissement
 
 | Intitulé | Exéc. 2020 (1) › AE | Exéc. 2020 (1) › CP | LFI 2021 › AE | LFI 2021 › CP | Exéc. 2021 › AE | Exéc. 2021 › CP | Evol exéc 2021/2020 › AE | Evol exéc 2021/2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sous-total P 129 | 25,8 | 27,6 | 148,0 | 122,7 | 44,8 | 25,1 | -19,0 | 2,4 |
 | Sous-total P 308 | 0,1 | 0,1 | 0,2 | 0,2 | 0,1 | 0,0 | -0,1 | 0,0 |
 | TOTAL MISSION | 25,8 | 27,6 | 148,3 | 122,9 | 44,9 | 25,2 | -19,1 | 2,5 |
-<!-- /tableau -->
 
-Source : SGG (1) Format 2021
+- **Source** : SGG (1) Format 2021
+<!-- /tableau -->
 
 En 2021, les dépenses d’investissement représentent 5,8 % des crédits de la mission en AE et 3,2 % en CP. La consommation des crédits d’investissement est de 44,9 M€ en AE, contre 25,8 M€ en 2020, et de 25,2 M€ en CP, contre 27,6 M€ en 2020. Le programme 359 n’enregistre pas de dépenses d’investissement en 2021.
 
@@ -769,10 +751,8 @@ Par rapport à l’exécution 2020, les variations en AE et CP (+19 M€ en AE e
 
 Les dépenses d’intervention (titre 6) représentent 11,9 % des dépenses totales de la mission DAG. Elles augmentent de 4,1 % en AE et de 5,3 % par rapport à l’exécution 2020.
 
-###### Tableau n° 10 : Dépenses d’intervention mission DAG
-
 <!-- tableau id=p036-t303 pages=36 -->
-Tableau n° 10 :  Dépenses d’intervention mission DAG
+- **Titre** : Tableau n° 10 :  Dépenses d’intervention mission DAG
 
 | En M€ | Intitulé | AE | Exéc. 2020* › AE | Exéc. 2020* › CP | AE | LFI 2021 | LFI 2021 › CP | AE | Exéc. 2021 › AE | Exéc. 2021 › CP | AE | Evol exéc 2021/2020 | Evol exéc 2021/2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -780,9 +760,9 @@ Tableau n° 10 :  Dépenses d’intervention mission DAG
 | P 308 |  |  |  |  |  |  |  |  |  |  | \+1,6 % |  | \+1,6 % |
 | P | 359 |  |  |  |  | 4,6 | 3,8 |  | 4,1 | 3,6 |  |  |  |
 | TOTAL MISSION |  |  | 85,5 | 85,1 |  | 88,8 | 87,3 |  | 93,2 | 93 | \+4,1%** |  | \+5,3%** |
-<!-- /tableau -->
 
-Source : SGG. * format 2021 ** format 2020 (hors P 359)
+- **Source** : SGG. * format 2021 ** format 2020 (hors P 359)
+<!-- /tableau -->
 
 ##### 2 - Programme 129 Coordination du travail gouvernemental
 
@@ -814,10 +794,8 @@ L’analyse des écarts entre l’exécution 2021 et les crédits ouverts en LFI
 
 ##### 1 - Programme 129 Coordination du travail gouvernemental
 
-###### Tableau n° 11 : Dépenses supplémentaires
-
 <!-- tableau id=p038-t254 pages=38 -->
-Tableau n° 11 :  Dépenses supplémentaires
+- **Titre** : Tableau n° 11 :  Dépenses supplémentaires
 
 | Intitulé | Antériorité du dispositif | Figure dans le plan de relance16 | Montant (M€) | Fiabilité du chiffrage |
 | --- | --- | --- | --- | --- |
@@ -834,9 +812,9 @@ Tableau n° 11 :  Dépenses supplémentaires
 | Dépenses logistiques | Dispositif existant préalablement (dépenses majorées par la crise) | Non | 0,24 | Moyenne |
 | Conception et production des médailles "Covid" | Dispositif nouveau (dépenses occasionnées par la crise) | Non | 0,33 | Forte |
 | Total |  |  | 50,85 |  |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Pour le programme 129, les dépenses supplémentaires s’élèvent à 50,8 M€, les plus importantes d’entre elles ayant financé la constitution d’un stock stratégique de PC portables (36 M€) et la communication concernant France relance (9,9 M€).
 
@@ -872,10 +850,8 @@ Sur le programme 129, le montant des charges à payer s’élève à 11,2 M€ f
 
 #### B - Les restes à payer
 
-###### Tableau n° 12 : Évolution des restes à payer
-
 <!-- tableau id=p040-t223 pages=40 -->
-Tableau n° 12 :  Évolution des restes à payer
+- **Titre** : Tableau n° 12 :  Évolution des restes à payer
 
 |  | Restes à payer au 31/12/2020 | Restes à payer au 31/12/2021 | Évolution 2021/2020 |
 | --- | --- | --- | --- |
@@ -883,9 +859,9 @@ Tableau n° 12 :  Évolution des restes à payer
 | P 308 | 2,4 | 3,6 | 46,4 % |
 | P 359 |  | 26,7 |  |
 | Mission | 454,7 | 442,7 | -2,6 % |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le montant des restes à payer reste élevé sur la mission, malgré une diminution de 2,6 % entre 2020 et 2021 (- 8,5 % à périmètre constant, hors programme 359).
 
@@ -904,10 +880,8 @@ Sur le programme 359, le montant des restes à payer au 31/12/ 2021 s’élève 
 
 #### C - Les AENE
 
-###### Tableau n° 13 : Évolution des AENE
-
 <!-- tableau id=p041-t300 pages=41 -->
-Tableau n° 13 :  Évolution des AENE
+- **Titre** : Tableau n° 13 :  Évolution des AENE
 
 | En € | 2019 | 2020 | 2021 | Var. 2021/2020 |
 | --- | --- | --- | --- | --- |
@@ -915,9 +889,9 @@ Tableau n° 13 :  Évolution des AENE
 | P 308 | 0 | 0 | 0 |  |
 | P 359 | 0 | 0 | 0 |  |
 | Total mission DAG | 502 850 | 428 652 | 92 601 | -78,4% |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Sur le programme 129, trois tranches fonctionnelles ont été ouvertes en 2021 pour la restauration des menuiseries de la façade sud de l’hôtel de Matignon (2,6 M€ au total, dont 0,2 M€ en AE et 0,1 M€ en CP ont été consommés en 2021), pour l’aménagement de l’accueil et de la sécurité au 58, rue de Varenne (0,9 M€ au total, aucune consommation n’a eu lieu en 2021) et pour la réhabilitation du treillage ouest dans le jardin de l'hôtel de Matignon (1,5 M€ au total, aucune consommation ne s’est produite en 2021).
 
@@ -1059,10 +1033,8 @@ Le montant des subventions versées aux opérateurs du programme 129 s’élève
 <!-- p. 51 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 51 -->
 
-###### Tableau n° 14 : Plafond d’emplois des opérateurs de la mission
-
 <!-- tableau id=p051-t186 pages=51 -->
-Tableau n° 14 :  Plafond d’emplois des opérateurs de la mission
+- **Titre** : Tableau n° 14 :  Plafond d’emplois des opérateurs de la mission
 
 | Opérateurs de la mission | 2019 | 2020 | 2021 | Évolution 2021/2020 |
 | --- | --- | --- | --- | --- |
@@ -1078,9 +1050,9 @@ Tableau n° 14 :  Plafond d’emplois des opérateurs de la mission
 | GCLH | -64 | -65 | -64,61 | 0,39 |
 | IHEDN | -8 | 0 | -2,8 | -2,8 |
 | OFDT | -2 | -2 | -1 | 1 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le plafond d’emplois des opérateurs de la mission, à périmètre 2021, est en baisse depuis 2019 de 20,4 ETPT.
 
@@ -1138,10 +1110,8 @@ Sans objet
 
 MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 55
 
-### Annexe n° 3 : Du PLF aux crédits consommés
-
 <!-- tableau id=p055-t216 pages=55 -->
-Annexe n° 3 : Du PLF aux crédits consommés
+- **Titre** : Annexe n° 3 : Du PLF aux crédits consommés
 
 | 2021 | Programme 129 › AE | Programme 129 › CP | Programme 129 › T2 | Programme 308 › AE | Programme 308 › CP | Programme 308 › T2 | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1162,7 +1132,7 @@ Annexe n° 3 : Du PLF aux crédits consommés
 <!-- p. 56 -->
 
 <!-- tableau id=p056-t166 pages=56 -->
-56 COUR DES COMPTES
+- **Titre** : 56 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

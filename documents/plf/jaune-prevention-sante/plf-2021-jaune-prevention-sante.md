@@ -28,7 +28,6 @@ errata: []
 # PRÉVENTION ET PROMOTION DE LA SANTÉ
 
 <!-- p. 3 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 3 sur 277 -->
 
 # Table des matières
 
@@ -68,7 +67,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 4 sur 277 -->
 
 <!-- sommaire -->
   - 3.1.24. PRODUITS CHIMIQUES / SUBSTANCE CHIMIQUE — p. 121
@@ -116,7 +114,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 5 sur 277 -->
 
 <!-- sommaire -->
     - 3.2.28. SANTE POPULATION — p. 208
@@ -157,7 +154,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 6 sur 277 -->
 
 #### 5.2. Annexe 2 : Grille budgétaire e à l’attention des « DAC/ORGANISMES étant PORTEURS » avec
 
@@ -170,7 +166,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 7 sur 277 -->
 
 # Note explicative
 
@@ -193,7 +188,6 @@ La justification au premier euro ainsi que le volet « performance » des élém
 Tels sont les enjeux et pistes d’évolution identifiés à la date d’édition de ce document de synthèse et d’informa-tion inédit.
 
 <!-- p. 8 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 8 sur 277 -->
 
 # 1. Introduction
 
@@ -213,7 +207,6 @@ Il est à noter que le niveau d’engagement des pouvoirs publics décrit dans c
 - Les indicateurs de performance retenus et les valeurs associées (quantitatives ou monétaires).
 
 <!-- p. 9 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 9 sur 277 -->
 
 Qu’est-ce que la prévention en santé ? Selon l’Organisation mondiale de la santé (OMS), la notion de prévention en santé décrit l'ensemble des actions, des attitudes, des comportements et des environnements de vie qui tendent à éviter la survenue de maladies ou de traumatismes ou à maintenir et à améliorer la santé. Il convient de distinguer :
 
@@ -226,7 +219,6 @@ Qu’est-ce que la prévention en santé ? Selon l’Organisation mondiale de la
 Qu’est-ce que la promotion de la santé ? Selon l’article L1411-1-2 du code de la santé publique, les actions de promotion de la santé reposent sur la concertation et la coordination de l'ensemble des politiques publiques pour favoriser à la fois le développement des compétences individuelles et la création d'environnements physiques, sociaux et économiques favorables à la santé. Des actions tendant à rendre les publics cibles acteurs de leur propre santé sont favorisées. Elles visent, dans une démarche de responsabilisation, à permettre l'appropriation des outils de prévention et d'éducation à la santé.
 
 <!-- p. 10 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 10 sur 277 -->
 
 ### Zoom sur les crédits de l’Assurance Maladie
 
@@ -253,7 +245,6 @@ La création de Fonds d’assurance maladie tels que par exemple le Fonds de lut
 [^1]: 1 FNPEIS : Fonds national de prévention, d'éducation et d'information sanitaire
 
 <!-- p. 11 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 11 sur 277 -->
 
 ### Méthode de recueil et de consolidation des données
 
@@ -280,7 +271,6 @@ Le présent rapport résulte d’une démarche lourde d’accompagnement par un 
 ### Ainsi la présentation proposée permet une lecture par thématique Santé en gardant une vision « Valorisa-tion budgétaire, valorisation des démarches et valorisation des résultats » pour les différentes actions.
 
 <!-- p. 12 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 12 sur 277 -->
 
 # 2. Acteurs « Porteurs Responsables » d’actions
 
@@ -292,10 +282,8 @@ Les acteurs « Porteurs Responsables » de l’action sont les entités ou DAC2 
 
 rattachée au ministère des Solidarités et de la Santé furent en mesure d’accompagner la DGS dans cette mission.
 
-## 2.2. Liste des services ayant contribué à la rédaction du présent document
-
 <!-- tableau id=p012-t315 pages=12 -->
-2.2. Liste des services ayant contribué à la rédaction du présent document
+- **Titre** : 2.2. Liste des services ayant contribué à la rédaction du présent document
 
 | Caisses nationales, Agences régionales et nationales et CSA | Caisses nationales, Agences régionales et nationales et CSA |
 | --- | --- |
@@ -326,7 +314,6 @@ rattachée au ministère des Solidarités et de la Santé furent en mesure d’a
 [^2]: 2 DAC : Directions en Administration Centrale
 
 <!-- p. 13 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 13 sur 277 -->
 
 <!-- tableau id=p013-t074 pages=13 -->
 | Ministère de la Transition écologique et solidaire / MTES | Ministère de la Transition écologique et solidaire / MTES |
@@ -357,7 +344,7 @@ DGESCO Direction générale de l'enseignement scolaire
 ### Ministère de lʼEnseignement supérieur, de la Recherche et de lʼInnovation / MESRI
 
 <!-- tableau id=p013-t507 pages=13 -->
-DGESIP Direction générale de l'enseignement supérieur et de l’insertion professionnelle
+- **Titre** : DGESIP Direction générale de l'enseignement supérieur et de l’insertion professionnelle
 
 | Ministère de l’Intérieur | / MI |
 | --- | --- |
@@ -373,7 +360,6 @@ DGESIP Direction générale de l'enseignement supérieur et de l’insertion pro
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 14 sur 277 -->
 
 <!-- tableau id=p014-t057 pages=14 -->
 | Ministère des Solidarités et de la Santé / MSS | Ministère des Solidarités et de la Santé / MSS | Ministère des Solidarités et de la Santé / MSS |
@@ -394,12 +380,9 @@ DGESIP Direction générale de l'enseignement supérieur et de l’insertion pro
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 15 sur 277 -->
-
-## 2.3. Liste des programmes budgétaires contribuant à la politique de transversale
 
 <!-- tableau id=p015-t107 pages=15-18 -->
-2.3. Liste des programmes budgétaires contribuant à la politique de transversale
+- **Titre** : 2.3. Liste des programmes budgétaires contribuant à la politique de transversale
 
 | Programme | Responsable de programme |
 | --- | --- |
@@ -505,10 +488,8 @@ DGESIP Direction générale de l'enseignement supérieur et de l’insertion pro
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 18 sur 277 -->
 
 <!-- p. 19 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 19 sur 277 -->
 
 # 3. Des thématiques Santé permettant de mesurer l’ampleur et la variété des actions conduites par les différents acteurs de la prévention en France
 
@@ -529,7 +510,6 @@ L’action 21 « Politiques publiques - Accès aux droits » du programme porte 
 - La plate-forme d’orientation vers un hébergement d’urgence a facilité l’éviction des conjoints violents, en subsidiarité de l’hébergement de droit commun, en traitant plus de 300 demandes et en hébergeant plus de 150 auteurs. Cette mesure bénéficie égale-ment de crédits supplémentaires à hauteur de 1,2 M€ pour 2020. - Le renforcement des subventions attribuées aux associations de terrain durant le confinement à hauteur de 0,5 M€ afin qu’elles puissent réorganiser leurs modalités d’intervention auprès des femmes et depuis la fin de la période d’urgence sanitaire afin qu’elles puissent répondre à l’afflux de demande de prises en charge (2 M€). - La création des premiers 15 centres de prise en charge pour les auteurs de violences conjugales dont l’ouverture avait été annoncée à l’issu du Grenelle des violences conjugales en novembre 2019 (0,8 M€)
 
 <!-- p. 20 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 20 sur 277 -->
 
 ### Pour 2021, les moyens du programme devraient être fortement augmentés : + 11,3 M€ par rapport à la LFI 2020, soit un budget de 41,5 M€.
 
@@ -550,7 +530,6 @@ Actions et dépenses contribuant à la politique transversale : Dans les quartie
 #### Hors QPV, les partenariats ont pour objet principal la prévention et la sensibilisation sur des sujets de santé sexuelle variés : mutilations sexuelles féminines, addictions, violences, sexualité, corps, contraception, précarité
 
 <!-- p. 21 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 21 sur 277 -->
 
 menstruelle, femmes incarcérées, octobre rose, périnatalité et travail, femmes migrantes, pornographie, cyber-sexisme. Sont ainsi financés des ateliers, des groupes de paroles, de l’accueil, de l’information, des formations, un hackaton, des outils, etc.
 
@@ -578,7 +557,6 @@ MSS / DGS Mise en œuvre de la Stratégie nationale sport santé (SNSS) 2019-202
 Les données de l’étude « Esteban » (2014-2016) publiées en septembre 2017 ont révélé une progression de l’inactivité physique et de la sédentarité préoccupante. Le niveau global d’activité physique a plus particulière-ment diminué chez les femmes et chez les enfants de 6-10 ans, et la sédentarité a augmenté chez tous.
 
 <!-- p. 22 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 22 sur 277 -->
 
 La Stratégie nationale sport santé (SNSS) 2019-2024, annoncée au moment du Comité Interministériel pour la Santé de mars 2019, a comme ambition de promouvoir l’activité physique et sportive (APS) comme un élément déterminant, à part entière, de santé et de bien-être, pour toutes et tous, tout au long de la vie, en luttant contre l’inactivité physique, la sédentarité et les inégalités sociales et territoriales d’accès à la pratique d’activités phy-siques et sportives. Ses actions favoriseront notamment l’intervention en prévention primaire pour maintenir le capital santé de chacun, en prévention secondaire et tertiaire pour agir a minima en appui en cas de dégradation de l’état de santé et optimiser le parcours de soins des personnes atteintes de maladies chroniques et/ou at-teintes d’affections de longue durée.
 
@@ -600,7 +578,6 @@ Une campagne de communication et de sensibilisation à l’activité physique et
 Le programme 203 « Infrastructures et services de transports » porte à la fois sur les infrastructures et sur les services de transport routiers, ferroviaires, fluviaux, portuaires maritimes et aéroportuaires, sur la sécurité, la sûreté et la régulation des secteurs économiques concernés, à l’exception de la sécurité du transport maritime qui relève du programme 205 « Sécurité et affaires maritimes » et celle du secteur aérien qui dispose d’un bud-get annexe « Contrôle et exploitation aériens ».
 
 <!-- p. 23 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 23 sur 277 -->
 
 Le lien présenté entre le programme 203 et la politique transversale porte sur la nouvelle politique des « mobi-lités actives » qui consiste notamment à développer le vélo comme mode de déplacement.
 
@@ -624,7 +601,6 @@ Les éléments présentés figurent dans :
 - Mode de calcul : La méthodologie retenue est de compter l’ensemble des crédits relatifs à cette politique en tant que dépense valorisée.
 
 <!-- p. 24 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 24 sur 277 -->
 
 SPF • Volet sédentarité et activité physique Les données d’Esteban publiées en septembre 2017 ont révélé une progression préoccupante de l’inactivité physique et de la sédentarité. Le niveau global d’activité physique a plus particulièrement diminué chez les femmes et chez les enfants de 6-10 ans, et la sédentarité a augmenté chez tous. En vue de promouvoir l’activité physique chez les jeunes, Santé publique France a sélectionné une structure de référence, le Centre National de Déploiement en Activité physique / lutte contre la Sédentarité (CNDAPS), qui est chargée d’accompagner l’ensemble des partenaires intervenant en direction des enfants pour le déploie-ment de projets de type Icaps (Intervention centrée sur l'activité physique et la sédentarité) en région en soutien aux ARS.
 
@@ -639,7 +615,6 @@ SPF • Volet sédentarité et activité physique Les données d’Esteban publi
 -Soutenir le partage de connaissances, l’innovation, la recherche appliquée et l’évaluation des actions de prévention et de prise en charge. Le fonds de lutte contre les addictions a permis de financer en 2019 des actions à la fois nationales et régionales pour un budget total de 120 millions d’euros avec une consommation effective de 74 M€. Les actions financées en 2019 ont permis de soutenir les objectifs prioritaires suivants : poursuivre et amplifier les actions concernant le tabac (Moi(s) sans tabac), élargir le champ d’actions aux autres substances psychoac-tives, notamment l’alcool et le cannabis, marquer une attention particulière envers le public jeune (programme Tabado), favoriser des dynamiques dans les domaines des études et de la recherche (via des appels à projets portés par l’INCa et l’IRESP) et porter une attention particulière au développement d’actions concernant et im-pliquant les départements d’Outre-mer. En effet, en 2019, 20 % des projets retenus dans le cadre de l’AAP « Mobilisation de la société civile » comportaient explicitement un déploiement dans les territoires ultra-marins.
 
 <!-- p. 25 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 25 sur 277 -->
 
 Des crédits sont à nouveau engagés en 2020 pour contribuer au financement d’actions de lutte contre toutes les addictions, en cohérence avec les orientations du programme national de lutte contre le tabac 2018-2022 et du plan national de mobilisation contre les addictions. L’arrêté fixant la liste des bénéficiaires et les montants alloués a été publié.
 
@@ -674,7 +649,6 @@ Concernant les volumes mis à la consommation, la mesure a globalement produit l
 En 2019, et suite aux deux hausses de fiscalité intervenues en mars et novembre 2019, la tendance observée en 2018 se confirme puisque l’évolution des volumes de vente est de -7,5 % entre mars et décembre 2019 (par rapport à la même période en 2018).
 
 <!-- p. 26 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 26 sur 277 -->
 
 En revanche, l’amplitude de la baisse des volumes observée pour les autres produits du tabac, et notamment le tabac à rouler, est en deçà de l’objectif de santé publique affiché de la mesure qui résulte vraisemblablement d’un déport de consommation des cigarettes vers ces catégories globalement à meilleur marché.
 
@@ -697,7 +671,6 @@ Le FLCA est un fonds propre de la CNAM, pour lequel les reports de crédits sont
 L’élasticité observée suite aux deux hausses de tabac de 2019 est de -0,78 pour les cigarettes, soit à des niveaux proches de celle estimée lors des travaux du PLFSS 2018 (-0,75). En revanche, l’élasticité constatée pour le tabac à rouler et les cigares et cigarillos est plus faible qu’attendue, comme en 2018.
 
 <!-- p. 27 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 27 sur 277 -->
 
 ### MSS/DGS-SP Le plan national de mobilisation contre les addictions 2018-2022
 
@@ -726,7 +699,6 @@ Le financement de ces actions est principalement assuré par les crédits du pro
 -Déploiement de programmes validés aux niveaux national et/ou international ; Projets de recherche ;
 
 <!-- p. 28 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 28 sur 277 -->
 
 -Campagnes de communication ; - Actions de terrain en lien avec les collectivités locales (par ex. : parcs, plages, terrasses sans tabac).
 
@@ -753,7 +725,6 @@ Le renforcement de la surveillance, de la recherche et une amélioration des con
 Les actions de l’ANSES visent à améliorer et à diffuser les connaissances sur la composition des produits du tabac, des produits du vapotage et à fumer à base de plantes, à l’attention des décideurs, des professionnels de santé, des parties prenantes et du « grand public » (PNLT, axe 4, action n°26).
 
 <!-- p. 29 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 29 sur 277 -->
 
 Au-delà du tabac fumé, dont les effets sanitaires sont connus, il s’agit d’identifier et d’évaluer les risques liés aux substances chimiques auxquelles le consommateur ou son entourage sont exposés lors de l’utilisation des pro-duits connexes apparus plus récemment sur le marché (nouveau produits du tabac chauffé, vapotage, plantes).
 
@@ -776,7 +747,6 @@ Le programme « Justice judiciaire » dont le responsable est le directeur des s
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 30 sur 277 -->
 
 Source : SG-SDSE tables statistiques du Casier judiciaire national, traitement DACG-PEPP *données provisoires
 
@@ -786,12 +756,11 @@ Source : SG-SDSE tables statistiques du Casier judiciaire national, traitement D
 | Ivresse publique de personnes mineures | 280 | 215 | ND |
 | Vente d’alcool | 371 | 370 | 337 |
 | Apposition d’affiches sur la protection des mineurs | 293 | 231 | 173 |
+
+- **Source** : Infocentre Minos, traitement DACG-PEPP La peine d’interdiction d’exploiter un débit de boissons a été prononcée 11 fois en 2014, 5 en 2015, 16 en 2016, 22 en 2017 et 17 en 2018 (données provisoires). La loi de programmation 2018-2022 et de réforme pour la justice du 23 mars 2019 étend la procédure de l’amende forfaitaire délictuelle notamment aux délits de vente d’alcool dans un débit temporaire et de vente d’alcool à des mineurs. L’objectif est de renforcer les taux de poursuites dans ces domaines et de créer les conditions du respect effectif de la législation en vigueur. Cette procédure vise à permettre une application plus rapide et systématique des pénalités financières aux vendeurs et de prévenir ainsi plus efficacement la réitération de ces comportements nocifs pour la santé des mineurs. Lutte contre le tabagisme La DACG participe à la mise en œuvre du plan national de lutte contre le tabac 2018-2022 et notamment, en co-pilotage avec la MILDECA, à sensibiliser les parquets généraux pour favoriser une politique pénale adaptée con-cernant la vente de tabac aux mineurs, ainsi qu’à un groupe de travail chargé de proposer les modalités de réalisation d’un plan de lutte contre le commerce illicite de tabac.
 <!-- /tableau -->
 
-Source : Infocentre Minos, traitement DACG-PEPP La peine d’interdiction d’exploiter un débit de boissons a été prononcée 11 fois en 2014, 5 en 2015, 16 en 2016, 22 en 2017 et 17 en 2018 (données provisoires). La loi de programmation 2018-2022 et de réforme pour la justice du 23 mars 2019 étend la procédure de l’amende forfaitaire délictuelle notamment aux délits de vente d’alcool dans un débit temporaire et de vente d’alcool à des mineurs. L’objectif est de renforcer les taux de poursuites dans ces domaines et de créer les conditions du respect effectif de la législation en vigueur. Cette procédure vise à permettre une application plus rapide et systématique des pénalités financières aux vendeurs et de prévenir ainsi plus efficacement la réitération de ces comportements nocifs pour la santé des mineurs. Lutte contre le tabagisme La DACG participe à la mise en œuvre du plan national de lutte contre le tabac 2018-2022 et notamment, en co-pilotage avec la MILDECA, à sensibiliser les parquets généraux pour favoriser une politique pénale adaptée con-cernant la vente de tabac aux mineurs, ainsi qu’à un groupe de travail chargé de proposer les modalités de réalisation d’un plan de lutte contre le commerce illicite de tabac.
-
 <!-- p. 31 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 31 sur 277 -->
 
 Entre 2004 et juin 2019, 92 dossiers de contrebande de tabac ont été ouverts dans les juridictions interrégionales spécialisées (JIRS), et 11 sont toujours en cours. Ils sont principalement initiés par les douanes et comprennent pour 1/5ème d’entre eux environ une dimension internationale.
 
@@ -801,9 +770,9 @@ Entre 2004 et juin 2019, 92 dossiers de contrebande de tabac ont été ouverts d
 | Fraude douanière |  | 25 | 131 | 174 | 267 | 329 |
 | Fraude fiscale | 13 | 20 | 35 | 79 | 113 | 118 |
 | Autres délits fiscaux (Fabrication, importa-tion, vente) |  | 2 | 4 | 1 | 6 | 1 |
-<!-- /tableau -->
 
-Source : SG-SDSE tables statistiques du Casier judiciaire national, traitement DACG-PEPP
+- **Source** : SG-SDSE tables statistiques du Casier judiciaire national, traitement DACG-PEPP
+<!-- /tableau -->
 
 *données provisoires
 
@@ -811,9 +780,9 @@ Source : SG-SDSE tables statistiques du Casier judiciaire national, traitement D
 | Infractions contraventionnelles ayant fait l'objet d'une décision de culpabilité devant les tribunaux de police et les juges de proximité | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
 | Infractions prévues par le code de la santé publique (vente de tabac à un mineur) | 37 | 15 | 24 |
-<!-- /tableau -->
 
-Source : Infocentre Minos, traitement DACG-PEPP
+- **Source** : Infocentre Minos, traitement DACG-PEPP
+<!-- /tableau -->
 
 Le calcul de la part du budget du programme 166 contribuant à la politique transversale de prévention s’effectue sur la base des dépenses de l’action n°2. Le montant des crédits est calculé au regard de la part des affaires ayant donné lieu à une réponse pénale en matière d’usage et de trafic de stupéfiants.
 
@@ -826,7 +795,6 @@ Source des données : Les condamnations sont analysées à partir des données e
 Mode de calcul : Les données présentées sont issues du RAP 2019, de la LFI 2020 et du PLF 2021. Le calcul de la part du budget du programme 166 contribuant à la politique transversale de prévention s’effectue sur la base des dépenses de l’action n°2 « conduite de la politique pénale et jugement des affaires pénales ». Le montant des crédits est calculé au regard de la part des affaires ayant donné lieu à une réponse pénale en matière d’usage et de trafic de stupéfiants.
 
 <!-- p. 32 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 32 sur 277 -->
 
 La prévision des moyens consacrés par le programme à la politique transversale dans le cadre du PLF 2021 se porte à hauteur de 143,4 M€, en augmentation de 2,8 % par rapport à la LFI 2020.
 
@@ -855,7 +823,6 @@ Concernant la LFI 2020, l’évaluation des moyens consacrés par le programme s
 pour les crimes, délits et contraventions de la 5ème classe. Les tables construites à partir du ca-sier permettent de décrire précisément les décisions prononcées par les juridictions pénales à l’encontre de personnes physiques (condamnations et compositions pénales). Il convient de préciser que les années 2016 à 2018 comportent uniquement les condamnations contraven-tionnelles prononcées par les tribunaux correctionnels et non les condamnations prononcées par les tribunaux de police, en raison de retard d’enregistrement de ces condamnations au casier judiciaire national. - Mode de calcul :
 
 <!-- p. 33 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 33 sur 277 -->
 
 o Les données présentées sont issues du RAP 2019, de la LFI 2020 et du PLF 2021.
 
@@ -878,7 +845,6 @@ Le programme 207 contribue à la politique de prévention au travers de ses acti
 En 2019, 3 244 personnes ont perdu la vie dans un accident de la route en France métropolitaine. Avec 4 décès de moins qu'en 2018, la mortalité routière se stabilise en-dessous du niveau enregistré en 2013, alors qu’elle était remontée jusqu’à 3 477 tués en 2016.
 
 <!-- p. 34 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 34 sur 277 -->
 
 Lors du Comité interministériel de la sécurité routière (CISR) réuni le 9 janvier 2018, le Gouvernement a confirmé son engagement pour sauver plus de vies sur nos routes en retenant notamment parmi les 18 mesures fortes, une plus grande sévérité pour les conduites addictives.
 
@@ -919,7 +885,6 @@ Néanmoins, les premières analyses relatives aux stages de sensibilisation à l
 - 75 % des répondants reconnaissent avoir appris des choses sur la législation relative à la consommation de produits psychoactifs au volant ;
 
 <!-- p. 35 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 35 sur 277 -->
 
 - 94 %, ont appris la durée d’élimination des produits consommés par le corps ;
 
@@ -950,7 +915,6 @@ L'alcoolémie des piétons tués est connue pour la moitié d’entre eux. Il co
 Dans les accidents mortels, 16 % des conducteurs contrôlés sont positifs aux stupéfiants. Il s’agit de la même proportion qu’en 2018. Ce pourcentage varie selon le mode de transport il est de 36 % pour les cyclomotoristes, de 13 % pour les automobilistes et de 4 % pour les conducteurs de poids lourds.
 
 <!-- p. 36 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 36 sur 277 -->
 
 ##### Les conducteurs contrôlés positifs aux stupéfiants dans les accidents mortels sont :
 
@@ -989,7 +953,6 @@ Parmi les 453 conducteurs positifs aux stupéfiants impliqués dans un accident 
 - 58 % pour les conducteurs de véhicules de tourisme quel que soit l’âge.
 
 <!-- p. 37 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 37 sur 277 -->
 
 Des campagnes de prévention nationales et locales : Les actions du programme 207 « Sécurité et éducation routières » s’inscrivent dans la lutte contre la conduite sous l’emprise d’alcool et de produits stupéfiants en organisant des campagnes de communication notamment auprès des jeunes sur les multiples risques routiers (alcool, fatigue, drogue, vitesse et risques multifactoriels). Ces campagnes sont menées aux niveaux national et territorial dans le cadre des plans départementaux d’ac-tions de sécurité routière (PDASR).
 
@@ -1016,7 +979,6 @@ De plus, tirant les conséquences de la jurisprudence de la Cour de cassation, l
 2018, année pleine de référence, permet de souligner la forte hausse d’emploi des kits de prélèvements sali-vaires (+ 59 %). Les forces de sécurité intérieure ont utilisé 339 678 dépistages et 67 797 prélèvements salivaires.
 
 <!-- p. 38 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 38 sur 277 -->
 
 Le ratio prélèvements/ dépistages est toujours de 1/5, mais désormais 94 % des dépistages positifs sont traités via des prélèvements salivaires. La généralisation du prélèvement salivaire permet ainsi, en allégeant le travail des forces de l’ordre, d’augmenter le nombre de contrôles des conduites après usage de stupéfiants.
 
@@ -1049,7 +1011,6 @@ Le préfet a la possibilité, après le contrôle d’un conducteur présentant 
 4 500 euros, ce qui permettra de compenser le coût de l’installation de l’EAD.
 
 <!-- p. 39 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 39 sur 277 -->
 
 Cette mesure permet aux contrevenants de conduire et de conserver leur activité professionnelle tout en ga-rantissant la sécurité des autres usagers de la route. L’efficacité du dispositif a été amplement démontrée à l’étranger.
 
@@ -1078,7 +1039,6 @@ La police nationale a pour mission d’assurer la sécurité des personnes et de
 - L’action 2 « Sécurité et paix publiques » concourt à la politique générale de lutte contre l’insécurité et la délinquance de proximité, et regroupe les missions de surveillance et de patrouilles, de réponse aux appels des usagers, ainsi que les opérations de prévention et de sensibilisation ;
 
 <!-- p. 40 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 40 sur 277 -->
 
 - L’action 3 « Sécurité routière » vise à améliorer la sûreté des déplacements routiers par la prévention des conduites à risque, liées en particulier à la consommation de produits stupéfiants ou d’alcool ;
 - L’action 5 « Missions de police judiciaire et concours à la justice » comprend la recherche et la constatation des infractions pénales, notamment à la législation sur les stupéfiants, et œuvre au démantèlement des réseaux et à la saisie des avoirs criminels. Trois autres actions du programme police nationale contribuent d’autre part de manière indirecte à la lutte contre les addictions :
@@ -1100,7 +1060,6 @@ mobilisés dans la répression et la prévention des infractions à la législat
 - Aux effectifs et aux moyens de l’institut national de la police scientifique (INPS) mobilisés sur les activités analytiques relatives aux stupéfiants ; Sont également valorisées les conventions de service passées depuis 2017 entre l’État et des associations de médecins afin de faire réaliser les examens médicaux des personnes majeures auteurs d’ivresses publiques et manifestes (IPM) dans les locaux des commissariats et hôtels de police. Ce dispositif permet d’éviter une mobilisation des effectifs de police pour accompagner les contrevenants aux services d’urgences des hôpitaux et réaliser l’examen médical obligatoire.
 
 <!-- p. 41 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 41 sur 277 -->
 
 ### CSA
 
@@ -1130,7 +1089,6 @@ A la fin de l’opération, les éditeurs font parvenir un bilan de leurs action
 La gendarmerie nationale a pour mission d’assurer la paix et la sécurité publique, sur près de 95 % du territoire national. Acteur essentiel de la sécurité intérieure, la gendarmerie participe naturellement à la lutte contre les drogues et la toxicomanie. D’autre part, la gendarmerie nationale est très attentive à assurer la sécurité et à préserver la santé physique et mentale au travail (SST) de l’ensemble de ses personnels sans préjudice des dispositions statuaires de chacun.
 
 <!-- p. 42 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 42 sur 277 -->
 
 #### Elle y contribue à travers l’axe stratégique « appliquer la loi et lutter contre le trafic ». En effet, les militaires de la gendarmerie interviennent quotidiennement dans ce domaine, en métropole et outre-mer, de multiples façons :
 
@@ -1159,7 +1117,6 @@ en ZGN. La gendarmerie maintient donc son effort dans la lutte contre ces compor
 3 ZGN : Zone (rurale ou urbaine) liée à la Gendarmerie Nationale.
 
 <!-- p. 43 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 43 sur 277 -->
 
 #### Source des données : Pour la valorisation, les coûts de personnels et dépenses de fonctionnement et d’investis-sement sont tirés des RAP 2019, de la LFI 2020 et du PLF2021. Les effectifs des unités concernées sont obtenus via Agorha, le logiciel de gestion des ressources humaines de la Gendarmerie.
 
@@ -1184,10 +1141,9 @@ L’objectif est de faciliter l’intervention de cette dernière pour des actio
 Placé sous la responsabilité du Secrétaire Général du Gouvernement, le programme 129 « Coordination du travail gouvernemental » rassemble des entités diverses rattachées au Premier Ministre dans un ensemble budgétaire commun. Au sein de ce programme, l’action 15 regroupe les crédits permettant d’impulser et de coordonner les actions de l'État en matière de lutte contre les drogues et les conduites addictives.
 
 <!-- p. 44 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 44 sur 277 -->
 
 <!-- tableau id=p044-t097 pages=44 -->
-La question des drogues constitue un problème de société majeur et complexe qui génère des dommages im-portants, sanitaires et sociaux, tant pour l’usager que pour la collectivité dans son ensemble.
+- **Titre** : La question des drogues constitue un problème de société majeur et complexe qui génère des dommages im-portants, sanitaires et sociaux, tant pour l’usager que pour la collectivité dans son ensemble.
 
 | Numéro et intitulé de l’action | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1216,7 +1172,6 @@ Toutes les catégories de population sont concernées, quels que soient leur âg
 La MILDECA développe, en partenariat étroit avec le ministère des solidarités et de la santé et le ministère de l’Education nationale et de la jeunesse, une politique ambitieuse de prévention qui se traduit par le financement d’actions coordonnées au niveau national (à hauteur de 636 000 € en 2019 et de 600 000 € en 2020) ou menées localement sous l’égide des chefs de projet MILDECA (les directeurs de cabinet des préfets).
 
 <!-- p. 45 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 45 sur 277 -->
 
 Les chefs de projet MILDECA disposent de 75% des crédits LFI ouverts à la MILDECA, pour mettre en œuvre sur leur territoire une politique de prévention des conduites addictives qui soit adaptée aux spécificités locales. En 2019, 57% des actions conduites par le réseau territorial de la MILDECA relèvent du champ de la prévention.
 
@@ -1241,7 +1196,6 @@ La population des femmes en âge de procréer. Une campagne a été lancée pend
 [^4]: 4 Bonaldi C, Hill C. La mortalité attribuable à l’alcool en France en 2015. Bull Epidémiol Hebd.2019, (5-6): 97-108. http://invs.santepubliquefrance.fr/beh/2019/5-6/2019_5-6_2.html 5 https://www.alcool-info-service.fr/Actualites/Tous-solidaires-et-supporters-du-zero-alcool-pendant-la-grossesse
 
 <!-- p. 46 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 46 sur 277 -->
 
 La population générale avec un accent sur la population des buveurs excessifs, consommant au-delà des repères de consommation à moindre risque. Dans la continuité de la campagne lancée en février 2019 par Santé publique France afin de faire connaître les risques à moyen-long terme associés aux consommations d’alcool, et ces nouveaux repères7 ,en 2020, un partenariat avec Julien Ménielle, un influenceur qui anime une chaîne You-Tube nommée « Dans ton corps » parlera de  « c’est quoi une consommation raisonnable d’alcool ? »
 
@@ -1258,7 +1212,6 @@ Les derniers résultats sont très encourageants : l’étude Escapad, menée lo
 [^6]: 6 https://www.alcool-info-service.fr/A-lire-a-voir/Notices/Zero-alcool-pendant-la-grossesse-c-est-trop-difficile
 
 <!-- p. 47 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 47 sur 277 -->
 
 Dans ce contexte, le nouveau Programme national de lutte contre le tabac 2018-2022 a pour ambition de pro-téger prioritairement les jeunes et d’aider les enfants à devenir, dès 2032, la première « Génération d’adultes sans tabac ». La lutte contre l’entrée dans le tabagisme doit donc passer par des concepts innovants et adaptés aux jeunes et à leur communication.
 
@@ -1290,7 +1243,6 @@ Par ailleurs, Santé publique France propose un dispositif externalisé, Tabac i
 #### Le SSA réalise des actions pédagogiques au profit de son personnel lors de la formation initiale et continue, des actions préventives ainsi que des actions de dépistage et des projets de recherche. Ces actions s’inscrivent dans
 
 <!-- p. 48 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 48 sur 277 -->
 
 le cadre du soutien de santé classique, effectué par le SSA ou dans le cadre de la formation de son personnel, et ne peuvent être isolées financièrement.
 
@@ -1315,7 +1267,6 @@ Plan ministériel de prévention des risques liés à l’alcool en milieu milit
 [^10]: 10 Le SSA a fait le choix de terminer les projets initiés dans le cadre du plan 2016-2017 et pour lesquels des amendements (reports) ont été demandés. Il n’a pas demandé de financements dans le cadre du plan suivant.
 
 <!-- p. 49 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 49 sur 277 -->
 
 entre facteurs psychosociaux et environnementaux (santé mentale, traits de personnalité, environne-ment social, familial et professionnel) et conduites à risques (usages de substances psychoactives, com-portements sexuels à risque, non adhésion aux mesures de prévention chimio prophylaxie anti palustre, lutte antivectorielle). Cette enquête vise également à obtenir des chiffres récents de prévalence de ces conduites dans l’armée de terre. Cette enquête a obtenu l’avis favorable du comité de protection des personnes « Ile de France 1 » le 16 mai 2017. Le recueil des données s’est terminé en janvier 2019. Le rapport final est prévu pour fin 2020 ;
 
@@ -1337,7 +1288,6 @@ Des tests de dépistage de stupéfiants ont ainsi été fournis par la direction
 Formation initiale et continue du personnel du SSA Une formation des médecins et des personnels paramédicaux du SSA au dépistage et aux risques liés à l’usage des drogues et à la prise en charge des addictions est dispensée lors de la formation initiale, et à chaque occasion en formation continue. A titre d’exemple, le « stage A » correspond à une formation professionnelle centralisée intervenant deux ans après la sortie d’école des praticiens et des commissaires d’ancrage santé.
 
 <!-- p. 50 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 50 sur 277 -->
 
 Il comprend des réunions des médecins des forces organisées par les directions régionales du SSA et un sémi-naire médico-militaire de l’école du Val-de-Grâce.
 
@@ -1354,7 +1304,6 @@ Depuis 2019, mise en place d’un programme de prévention de la santé bucco-de
 L’Anses finance des projets de recherche dans le cadre du Programme National de Recherche en Environnement-Santé-Travail (PNR EST). Ce programme est financé par l'Anses et plusieurs co-financeurs impliqués dans la pro-motion et le soutien de la recherche dans les domaines santé-environnement et santé-travail. Le PNR EST s'ins-crit dans la mise en œuvre des plans nationaux santé-environnement et santé-travail. Une partie des projets qu’il suscite traitant du lien cancer et environnement, ce programme s’inscrit également dans le volet recherche du plan Cancer. L'ITMO Cancer participe au financement d’appels à projets de recherche du PNR EST dans ce cadre, délègue à l’Anses le subventionnement et le suivi des projets sélectionnés. Comme l’illustre un examen rapide de l’implication de l’Anses dans le PNSE3 (3ème plan national santé environ-nement) où elle contribue à l’avancée de près de 50% des actions du plan, l’agence est un acteur majeur de la santé environnement. Ses leviers d’action au service de cette importante politique publique sont variés : avis scientifiques en évalua-tion de risques sur des sujets à fortes attentes et présentant de fortes incertitudes, contribution au financement de la recherche finalisée, implication dans la recherche à caractère méthodologique et sur des sujets front de vague (approche « One health », effets « cocktails », approche « exposome », biosurveillance coordonnée au niveau européen, ...), des actions d'observation et de collecte de données (dans les eaux de conso humaine, des enquêtes alimentaires), la contribution aux travaux européens réglementaires européens (évaluations de subs-tances présentant des préoccupations sanitaires fortes, restrictions de leurs présences dans des produits de grande distribution, construction des référentiels scientifiques comme les annexes de règlements relatives aux PE ou aux nanomatériaux).
 
 <!-- p. 51 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 51 sur 277 -->
 
 Enfin, par la publication de ses avis, ses interactions avec les parties prenantes dans ses comités de dialogue et ses comités d’orientation thématique, elle contribue à la démocratie sanitaire. Les travaux de recherche et d’observatoire qu’elle mène ou finance, ainsi que les travaux d’expertises en éva-luation de risques de l’Agence contribuent, par les conclusions et recommandations produites et l’avancée des connaissances qu’elle favorise, à conseiller les ministères gestionnaires de risques à adopter les politiques de prévention ou de limitation des risques et partant, d’améliorer la situation de la population en matière de santé environnement. Pour ce qui concerne plus précisément la problématique cancer, l’Agence contribue :
 
@@ -1385,7 +1334,6 @@ S’agissant du dépistage du cancer colo rectal, de nouvelles modalités d’in
 #### Quant au plan cancer 2014-2019, il a fait l’objet d’une évaluation par l’Inspection générale des affaires sociales (IGAS) et l’Inspection générale de l'éducation, du sport et de la recherche (IGÉSR) dans l’objectif d’identifier les
 
 <!-- p. 52 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 52 sur 277 -->
 
 avancées mais aussi les manques qui permettront ainsi de guider la future stratégie décennale de lutte contre le cancer. Le rapport final d’évaluation est attendu au second semestre 2020, intégrant un focus particulier sur l’Outre-mer.
 
@@ -1414,7 +1362,6 @@ par les régimes d’assurance maladie.
 Le renouvellement du marché relatif à la fourniture des kits de dépistage et de la solution d’analyse a été notifié par la CNAM le 13 janvier 2020 au groupement Cerba/Daklapack (pour une durée de 5 ans). Le renouvellement n’entraîne pas de changement pour les assurés, les professionnels de santé et les CRCDC. Le test immunologique reste identique au précédent.
 
 <!-- p. 53 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 53 sur 277 -->
 
 Les centres régionaux de coordination des dépistages des cancers sont en charge de la formation des profes-sionnels conformément aux dispositions de l'arrêté du 23 mars 2018 portant modification de l’arrêté du 29 septembre 2006, relatif au programme de dépistage des cancers.
 
@@ -1427,7 +1374,7 @@ mis à disposition par l'INCa ;
 -Donner des explications sur les modalités pratiques de réalisation du test ;
 
 <!-- tableau id=p053-t227 pages=53 -->
--Bien identifier le médecin à qui le résultat devra être transmis.
+- **Titre** : -Bien identifier le médecin à qui le résultat devra être transmis.
 
 | Contribuer au dépistage des cancers | Prendre en charge les invitations aux dépistages organisés du cancer en inter régimes (Expérimentation) | Le premier palier d’IDOC a vocation à être mis en œuvre au |
 | --- | --- | --- |
@@ -1444,7 +1391,6 @@ Après une année 2019 de transition, l’année 2020 doit permettre d’affirme
 Sur les dépenses FIR : Les régions se sont fortement investies dans la lutte contre les inégalités de santé et notamment sur la mise en œuvre d’actions de prévention des cancers. Le déploiement du dépistage organisé du cancer du col de l’utérus a eu lieu dès 2019 en Occitanie ; et se poursuit sur tout le territoire national. La régionalisation se poursuit avec l’accompagnement et la montée en compétence du CRCDC en matière RH et financière (ex : élaboration d’un plan de formation) (HDF, IDF, PDL). Un travail d’efficience du CRCDC a parfois été nécessaire en lien avec l’Assurance Maladie (ex : réalisation d’audits) (PACA, Réunion). Les ARS ont travaillé à améliorer l’accès aux dépistages organisés des personnes qui en sont le plus éloignées et à réduire les inégali-tés sociales et territoriales de santé (Normandie, Occitanie, Nouvelle Aquitaine, PDL). Ainsi, un dispositif ren-forcé d’animation territoriale a été mis en place dans les territoires (voir cantons) prioritaires (HDF, Occitanie).
 
 <!-- p. 54 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 54 sur 277 -->
 
 <!-- tableau id=p054-t092 pages=54 -->
 |  | France | ARA | BFC | Bretag. | CVL | Corse | Grand-Est | HDF | IDF | Norma. | N.velle Aqui. | Occita. | PDL | PACA | Guade. | Marti. | Guya. | Réun. | Mayot. |
@@ -1463,7 +1409,6 @@ Sur les dépenses FIR : Les régions se sont fortement investies dans la lutte c
 Concernant les centres régionaux de coordination de dépistages des cancers, la régionalisation de telles structures a été réalisée sous l’égide du plan Cancer III, stratégie pilotée par l’INCa, l’Assurance Maladie et le ministère des solidarités et de la santé.
 
 <!-- p. 55 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 55 sur 277 -->
 
 ### INCa Poursuite et amélioration des actions structurantes de prévention engagées par l’Institut En matière de prévention primaire, l’Institut national du cancer s’engage à :
 
@@ -1490,7 +1435,6 @@ Si ces financements ne sont pas alloués, les objectifs chiffrés précités ser
 Notre ambition est de mettre en place une stratégie opérationnelle, complète, durable et forte mobilisant tous les leviers, en appui du PNSP permettant d’augmenter significativement l’impact de nos messages et de nos actions. Dans ce cadre, seront proposées des campagnes de communication rénovées dont l’écho pourra être renforcé par la mobilisation de relais d’opinion sur des enjeux majeurs (ex : plan de sortie du tabac). Un dispo-sitif de lutte contre les fake-news sera également créé.
 
 <!-- p. 56 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 56 sur 277 -->
 
 En matière de prévention primaire, en complément des programmes de recherche ambitieux qui seront lancés, sont prévues :
 
@@ -1507,7 +1451,6 @@ En matière de dépistage, les actions envisagées sont également ambitieuses, 
 Cette proposition de stratégie décennale s’inscrit en pleine articulation avec les politiques du Gouvernement, pour les potentialiser, les compléter, et décliner encore plus efficacement l’ensemble des stratégies, plan na-tionaux et priorités portés par les différents ministères.
 
 <!-- p. 57 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 57 sur 277 -->
 
 Ainsi sont prises en compte, au-delà de la stratégie nationale de santé et du plan national de santé publique, les politiques relatives notamment à la lutte contre le tabac, à la nutrition, à l’environnement et aux perturba-teurs endocriniens, au sport, …
 
@@ -1530,7 +1473,6 @@ L’unique action financée par le Plan Cancer 3 géré par l’Inserm en 2019 c
 #### Source des données : Pour répondre à cette enquête, l’institut a travaillé sur la Thématique Cancer afin de déterminer les actions mises en place par l’Inserm dans le cadre de la prévention du Cancer. Sur cette base, ces informations littéraires
 
 <!-- p. 58 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 58 sur 277 -->
 
 ont été recoupées avec les données financières présentes dans l’outil financier Inserm Safir, et son outil de pilotage financier et comptable BIapps, afin d’en connaître l’exécution 2019. Enfin, les prévisions sur les années à venir ont été déterminées sur la base des conventions, documents et données financières à notre disposition, Mode de calcul : Les prévisions et la consommation AE et CP sont calculées sur la base du budget dédié à l’AAP relatif à l’amé-lioration du taux de couverture de la vaccination par le vaccin contre le papillomavirus (HPV).
 
@@ -1555,7 +1497,6 @@ Actions financées par le FIR : Au total, les crédits dépensés s’élèvent 
 #### Financement du Service sanitaire : 649 363 €
 
 <!-- p. 59 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 59 sur 277 -->
 
 Lancé depuis la rentrée 2018, le service sanitaire concerne les étudiants en santé et l'objectif est de for-mer tous les futurs professionnels de santé aux enjeux de la prévention par la participation à la réalisation d’actions concrètes de prévention auprès de publics identifiés comme prioritaires. Ce sont 47 000 étudiants qui sont intervenus auprès d’établissements scolaires ou d’entreprises sur des thèmes prioritaires de la santé publique, comme la lutte contre les addictions ou l’activité physique et sportive.
 
@@ -1574,7 +1515,6 @@ L’amélioration du suivi sanitaire des étudiants, le développement d’actio
 Les services travaillent dans une approche à la fois globale et positive de la santé comme rapport dyna-mique à l’environnement. Ils combinent l’éducation à la santé, la prévention des risques en les abordant de façon individualisée et collective. Ils intègrent la participation des étudiants à la stratégie et aux actions de prévention. Ils garantissent l’équité en luttant contre les inégalités de santé et contre toutes formes de discrimination. Les services de santé remplissent des missions de prévention et de veille sanitaire, offrent un accès aux soins de premier recours et sont chargés d’assurer au cours du cursus de l’étudiant un examen de santé dans la continuité de la politique de santé assurée en faveur des élèves dans l’enseignement sco-laire. Ce contrôle permet d'effectuer des repérages précoces de difficultés particulières ou de dépendances. De même, le rôle de veille sanitaire, de conseil, de relais dans le cadre de programmes de prévention et de plans régionaux en santé publique conduit les services à prendre une part active dans la réalisation de campagnes de prévention et d’éducation à la santé portant notamment sur les conduites addictives, la santé mentale, la santé sexuelle et la nutrition. Ces priorités thématiques sont discutées par la conférence de prévention étudiante, instance de concertation issue de la loi du 8 mars 2018 relative à l'orientation et à la réussite des étudiants. La dernière a eu lieu le 21 janvier 2020. Des groupes de travail sont créés sous son égide, ils portent sur les thématiques de santé citées, sur les supports de prévention, outils ou méthodes, notamment par le vecteur de la santé par les pairs. Le décret n° 2019-112 du 18 février 2019 relatif aux services universitaires et interuniversitaires de médecine préventive et de promotion de la santé leur permet la prescription de spécialités pharmaceutiques, ouvrant ainsi les missions des services non centres de santé. Une circulaire élaborée conjointement par les ministres en charge de l’enseignement supérieur et de la santé, publiée le 12 mars 2020 permet d’accompagner les services de santé dans l’élargissement de leurs missions.
 
 <!-- p. 60 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 60 sur 277 -->
 
 Les champs d’action de ce programme touchent à tous les aspects de la prévention et de la santé par l’accès au droit, la prévention et l’accès au soin. Ils contribuent à l’amélioration de la qualité de vie des étudiants. Ils s’appuient notamment sur les priorités définies en conférence de prévention ainsi que sur les études concernant la santé des étudiants qui ont été menées par une mutuelle partenaire, la LMDE en 2019 et par l’observatoire de la vie étudiante.
 
@@ -1590,7 +1530,6 @@ A l’université de Lyon 1, une réflexion sur les violences sexuelles et sur l
 - Le Centre national d’appui à la qualité de vie des étudiants en santé (CNA) a pour objectif d'améliorer le bien-être des étudiants, il développe une expertise, propose des recommandations, favorise l'échange des bonnes pratiques et leur évaluation. La DGESIP finance, par une convention avec l’université Paris Est Créteil, la création du site internet du CNA.
 
 <!-- p. 61 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 61 sur 277 -->
 
 - Les orientations nationales de la politique de prévention des conduites à risques comportent un axe qui porte sur les soirées étudiantes et les événements d’intégration : guide de sensibilisation à destination des chefs d’établissement, formation des associations étudiantes organisatrices d’événements, développement de la prévention par les pairs par l’intervention d’étudiants relais-santé. La signature de la charte « Événements festifs et d’intégration étudiants : Vers une démarche de responsabilité partagée » par l’ensemble des acteurs de la vie étudiante a pour ambition de mobiliser les acteurs et de mobiliser leurs réseaux. Ces actions, communications et réseaux sont mobilisés à chaque rentrée universitaire et une communication nationale est menée en lien avec les services de santé universitaires et associations. La déclinaison opérationnelle est prise en charge par les services de santé universitaires, les dis-positifs d’ERS et les partenaires associatifs notamment « avenir santé »
 - En matière de prévention contre les conduites addictives, la collaboration entre la Mission Inter-ministérielle de Lutte contre la Drogue et les Conduites Addictives (MILDECA) et la Direction géné-rale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP) se traduit par le finan-cement d‘actions de prévention sur les conduites addictives menées par les services de médecine préventive universitaire. Un appel à projets est lancé annuellement auprès de ces services. 15 ser-vices de santé ont ainsi reçu des financements dans ce cadre en 2019 et des expérimentations d’action de prévention ont été menées. Ces actions ont vocation à être déployées et les bonnes pratiques diffusées en 2019-2020.
@@ -1611,7 +1550,6 @@ En matière de santé sexuelle, les SSU disposent de médecins gynécologues, g�
 - Financement MILDECA
 
 <!-- p. 62 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 62 sur 277 -->
 
 ##### Source des données :
 
@@ -1636,7 +1574,6 @@ Par ailleurs en 2020, le programme a également contribué au financement du Cen
 - Un service public, placé sous la responsabilité du ministre chargé de la santé, a pour mission la diffusion gratuite et la plus large des informations relatives à la santé et aux produits de santé, notamment à
 
 <!-- p. 63 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 63 sur 277 -->
 
 l’offre sanitaire, médico-sociale et sociale auprès du public. Les informations diffusées sont adaptées et accessibles aux personnes handicapées.
 
@@ -1666,7 +1603,6 @@ La Stratégie Nationale de Santé (SNS) : Santé.fr s’inscrit dans plusieurs o
 Santé.fr a été présenté comme mesure phare des Comités interministériels pour la santé de 2018 et 2019 avec pour objectif de « Donner à toutes et à tous la capacité de faire des choix favorables à leur santé. Pour cela, améliorer l’information des personnes pour faire connaître et comprendre les enjeux de prévention, les accompagner dans leurs choix en prenant en compte les spécificités liées à l’âge, au sexe et au contexte territorial. »
 
 <!-- p. 64 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 64 sur 277 -->
 
 L’espace Numérique de Santé : Dans le cadre de l’ENS, Santé.fr a été identifié pour offrir à l’usager des outils lui permettant d’être acteur de sa santé, grâce notamment à des informations référencées.
 
@@ -1687,7 +1623,6 @@ En matière de promotion de la santé, les établissements d’enseignement scol
 - La mise en place d’un environnement scolaire favorable à la santé ; ➢ L’élaboration, la mise en œuvre et l'évaluation de programmes d'éducation à la santé destinés à déve- lopper les connaissances des élèves à l'égard de leur santé et de celle des autres et à l'égard des ser-vices de santé ; ➢ La participation à la politique de prévention sanitaire mise en œuvre au niveau national, régional et départemental et la promotion des liens entre services de santé scolaire, services de prévention terri-torialisée, services de santé ambulatoire et services hospitaliers ; ➢ La réalisation des examens médicaux et des bilans de santé définis dans le cadre de la politique de la santé en faveur des enfants et des adolescents ; ➢ La participation à la veille épidémiologique par le recueil et l’exploitation de données statistiques.
 
 <!-- p. 65 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 65 sur 277 -->
 
 La circulaire n°2015-117 du 10 novembre 2015 énonce les orientations générales de la politique éducative sociale et de santé en faveur des élèves et la gouvernance aux échelons national, académique et départemen-tal. Cette politique vise aussi à réduire les inégalités sociales pour permettre la réussite de tous les élèves et promouvoir une école de la confiance plus juste et plus équitable.
 
@@ -1718,7 +1653,6 @@ La loi fixe deux jalons du parcours éducatif de santé des enfants de 0 à 6 an
 \1. L’éducation à la santé, fondée sur le socle commun de connaissances, de compétences et de culture qui s’appuie sur les enseignements disciplinaires et interdisciplinaires afin d’acquérir les compétences, no-tamment psychosociales ; 2. La prévention en partenariat avec les acteurs locaux (agences régionales de santé, collectivités territo-riales, associations, etc.) en référence aux priorités de santé publique afin de mettre en place des actions à dimensions éducatives et sociales (conduites addictives, alimentation et activité physique, éducation à
 
 <!-- p. 66 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 66 sur 277 -->
 
 #### la sexualité, etc.) et pouvant donner lieu à des temps forts qui s’inscrivent dans la vie des écoles et des établissements ;
 
@@ -1741,7 +1675,6 @@ L’indicateur 2.1 sur la proportion d’élèves des écoles en éducation prio
 En 2018, l’enquête HBSC qui cible les adolescents de 11 à 15 ans et l’enquête european school survey project on alcohol and other drugs (ESPAD) sur les adolescents au lycée sont regroupées au sein de l’enquête nationale en collège et lycée chez les adolescents sur la santé et les substances (EnCLASS). Les résultats de l’enquête 2018 révèlent que 13 % des élèves en classe de 3e déclarent aimer beaucoup leur collège, 21 % trouvent les
 
 <!-- p. 67 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 67 sur 277 -->
 
 #### exigences scolaires excessives et 35 ,5 % des élèves non porteurs de handicap déclarent avoir été brimés au collège au cours des deux derniers mois.
 
@@ -1764,7 +1697,6 @@ L’Education nationale participe à des expérimentations pilotes de programmes
 Il s’agit de programmes validés scientifiquement, réalisés par une communauté enseignante et de santé for-mée à la promotion du développement des compétences psychosociales, et comprenant des ressources péda-gogiques permettant leurs mises en place. Ces programmes sont adaptés au besoin du public cible et mis en œuvre dans le cadre des CESC.
 
 <!-- p. 68 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 68 sur 277 -->
 
 ### 3.1.8. HABITAT ARS Actions financées par le FIR :
 
@@ -1783,17 +1715,14 @@ Source des données : États financier des ARS et rapport d’activité du FIR M
 | Code de la santé publique (L.1337-4) | 24 | 31 | 31 | 30 | 31 | 25 |
 | Code pénal (225-14 et 225-15) | 48 | 54 | 44 | 48 | 45 | 50 |
 | Total | 90 | 106 | 96 | 99 | 90 | 94 |
+
+- **Source** : SG-SDSE tables statistiques du Casier judiciaire national, traitement DACG-PEPP *données provisoires
 <!-- /tableau -->
 
-Source : SG-SDSE tables statistiques du Casier judiciaire national, traitement DACG-PEPP *données provisoires
-
 <!-- p. 69 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 69 sur 277 -->
-
-### MTES/DGALN Santé Environnement Contribution du programme 113 « Paysages, eau et biodiversité »
 
 <!-- tableau id=p069-t102 pages=69 -->
-MTES/DGALN Santé Environnement Contribution du programme 113 « Paysages, eau et biodiversité »
+- **Titre** : MTES/DGALN Santé Environnement Contribution du programme 113 « Paysages, eau et biodiversité »
 
 | Numéro et intitulé de l’ac-tion | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1816,7 +1745,6 @@ Le programme 113 « Paysages, eau et biodiversité » n’intervient que margina
 - Le gouvernement a donc fixé des objectifs de réduction de 50% de leur usage d’ici 2025 et a même initié le 28 avril 2018 un plan d’actions sur les produits phytopharmaceutiques et une agriculture moins dépendante aux pesticides qui traite de ces sujets de façon transversale entre les ministères en charge de l’agriculture, de l’environnement, de la santé et de la recherche.
 
 <!-- p. 70 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 70 sur 277 -->
 
 - En réponse à l’obligation européenne fixée par la directive 2009/128/CE instaurant un cadre d’action communautaire pour parvenir à une utilisation des pesticides compatible avec le développement du-rable, qui prévoit que les États membres « adoptent des plans d’action nationaux pour fixer leurs ob-jectifs quantitatifs, leurs cibles, leurs mesures et leurs calendriers en vue de réduire les risques et les effets de l’utilisation des pesticides sur la santé humaine et l’environnement et d’encourager l’élabo-ration et l’introduction de la lutte intégrée contre les ennemis des cultures et des méthodes ou des techniques de substitution en vue de réduire la dépendance à l’égard de l’utilisation des pesticides. » a été lancé le plan Ecophyto 2+.
 - Ce dispositif constitue un instrument de lutte pour réduire l’exposition à ces substances par l’accom-pagnement des agriculteurs vers des pratiques culturales différentes (retrait des substances les plus préoccupantes, utilisation des produits de biocontrôle et des préparations naturelles peu préoccu-pantes). Il vise également à améliorer la protection des utilisateurs des produits et la connaissance, notamment sur les risques liés à l’exposition à ces produits.
@@ -1841,7 +1769,6 @@ Par ailleurs, dans le cadre de la directive cadre « stratégie pour le milieu m
 - Les questions sanitaires regroupent la qualité sanitaire des produits de la pêche (contaminations chi-miques, microbiologiques et par les biotoxines marines)
 
 <!-- p. 71 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 71 sur 277 -->
 
 ### MJ / DACG Lutte contre l’habitat indigne
 
@@ -1854,9 +1781,9 @@ La circulaire commune du ministère de la justice et du ministère du logement d
 | Code de la santé publique (L.1337-4) | 24 | 31 | 31 | 30 | 31 | 25 |
 | Code pénal (225-14 et 225-15) | 48 | 54 | 44 | 48 | 45 | 50 |
 | Total | 90 | 106 | 96 | 99 | 90 | 94 |
-<!-- /tableau -->
 
-Source : SG-SDSE tables statistiques du Casier judiciaire national, traitement DACG-PEPP *Données provisoires
+- **Source** : SG-SDSE tables statistiques du Casier judiciaire national, traitement DACG-PEPP *Données provisoires
+<!-- /tableau -->
 
 ### MSS / DGCS
 
@@ -1865,7 +1792,6 @@ Le souhait exprimé par la grande majorité des français est de pouvoir vieilli
 -Faire du passage à la retraite un moment privilégié d’information et de conseil - Améliorer le parcours « client » vers les aides et simplifier leur distribution pour accélérer l’adaptation du parc de logement privé - Développer les réponses aux besoins dans le parc locatif social - Engager les acteurs de l’aménagement urbain et du logement dans une approche globale et collective
 
 <!-- p. 72 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 72 sur 277 -->
 
 ### 3.1.9. HANDICAP MESRI / DGESIP
 
@@ -1886,7 +1812,6 @@ Le MESRI participe également à la Stratégie Nationale pour l’autisme afin d
 -Poursuivre l’amélioration de l’accompagnement des candidats lors de la procédure Parcoursup, - Accompagner les établissements pour améliorer l’accessibilité des formations et poursuivre la forma-tion des acteurs de l’accompagnement des étudiants en situation de handicap, - Améliorer l’accessibilité des services communs de la documentation et l’accès aux ressources et aux services des bibliothèques universitaires, - Inciter les établissements à s’emparer du dispositif « Contribution de Vie Etudiante et de Campus » (CVEC) pour favoriser l’accès aux services de santé et de la vie étudiante.
 
 <!-- p. 73 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 73 sur 277 -->
 
 Le MESRI est également engagé dans le cadre de la feuille de route interministérielle pour un état exemplaire, notamment pour mieux informer tous les publics sur l’accessibilité des ERP, mettre en accessibilité les moda-lités de communication numérique ou encore les services téléphoniques des établissements.
 
@@ -1909,7 +1834,6 @@ Source des données : Chaque année et pour ce qui concerne le suivi de la prise
 -Recensement des étudiants en situation de handicap, - Rapport d’activité des services handicap.
 
 <!-- p. 74 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 74 sur 277 -->
 
 Mode de calcul :  Les établissements qui perçoivent des aides spécifiques pour l’accompagnement direct des étudiants en situation de handicap effectuent une déclaration des dépenses effectuées à ce sujet. Le ministère attribue les aides spécifiques en tenant compte de ces déclarations et de la nécessité de répartir les délégations entre tous les établissements.
 
@@ -1938,7 +1862,6 @@ L’isolement social est un facteur aggravant dans les situations de fragilité 
 L’État participe à cet enjeu en soutenant la participation sociale et la participation citoyenne des aînés et en organisant la mobilisation citoyenne avec l’implication de bénévoles et le développement d’actions de lien social.
 
 <!-- p. 75 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 75 sur 277 -->
 
 En 2010, l’Organisation Mondiale de la Santé a incité les villes à mieux s’adapter aux besoins de leurs aînés, de façon à bénéficier du potentiel que représentent les personnes âgées pour l’humanité. Le RFVAA, association engagée dans cette démarche depuis janvier 2013, a réussi à fédérer à ce jour 140 adhérents (villes, munici-palités et EPCI) représentant 12 millions de citoyens. La DGCS soutient le RFVAA depuis 2014. En 2018, une subvention de 20 000 € a été accordé sur le programme 157.
 
@@ -1953,7 +1876,6 @@ Suite au lancement de la stratégie globale de prévention de la perte d’auton
 [^11]: 11 En février 2018, 414 signataires de la Charte MONALISA et 40 coopérations départementales. 12 Cette démarche était promue dans le rapport annexé au projet de loi. Puis de nombreux rapport l’ont rappelée dont le rapport Taquet-Serres « Plus simple la vie » en 2018
 
 <!-- p. 76 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 76 sur 277 -->
 
 ### 3.1.12. LUTTE ANTI-VECTORIELLE ANSES
 
@@ -1972,7 +1894,6 @@ Les dépenses relatives à la LAV se composent principalement de dépenses de pe
 13 L’Anses a la charge de délivrer les autorisations de mise sur le marché (AMM) des produits biocides utilisés en lutte antivectorielle (LAV).
 
 <!-- p. 77 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 77 sur 277 -->
 
 L’Anses finance également des projets de recherche « lutte antivectorielle » dans le cadre de l’APR PNR-EST depuis 2018. Au total, le montant versé à l’Anses à ce titre sur le P204 représente un montant de 540 000€ par an.
 
@@ -1999,7 +1920,6 @@ Cette situation rend particulièrement nécessaire le renforcement des actions m
 -Améliorer l’état de santé des populations des Outre-mer, par le développement d’actions d’informa-tion et de prévention auprès des populations, de prise en charge des patients et la garantie d’un accès à une offre de soins de qualité - Améliorer les conditions de vie des populations d’outre-mer par l’offre d’une protection sociale adap-tée, et par le développement des moyens de prévention et de lutte contre les exclusions, les discrimi-nations et les addictions.
 
 <!-- p. 78 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 78 sur 277 -->
 
 En 2019, le ministère des outre-mer a financé le tissu associatif local, qui porte des actions de prévention en santé pour un montant de 252 500 €. Celles-ci ont porté sur les thématiques suivantes :
 
@@ -2026,7 +1946,6 @@ Le MCTRCT n’engage pas de crédits correspondant aux politiques publiques sér
 En premier lieu, elle a participé aux travaux de mise à jour du guide à l’attention des collectivités souhaitant mettre en œuvre une lutte contre les moustiques urbains vecteurs de dengue, de Chikungunya et de zika.
 
 <!-- p. 79 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 79 sur 277 -->
 
 Elle a également collaboré à la mission IGA/IGAS sur la lutte antivectorielle en Martinique et en Guyane.
 
@@ -2063,7 +1982,6 @@ Le programme de prévention des épidémies de maladies transmises par les insec
 Dans le cadre du Plan Priorités Prévention, l’État a organisé la recentralisation à compter de 2020 des missions de surveillance entomologique et d’intervention autour des nouvelles implantations de moustiques et cas sus-pects, celles-ci étant exercées jusqu’à présent par les conseils départementaux. Les missions des départements se trouvent ainsi recentrées sur leur compétence historique en matière de lutte contre les nuisances liées aux proliférations de moustiques conformément à la loi du 16 décembre 1964. Le nouveau dispositif place le Maire en acteur essentiel de de la lutte contre les moustiques. Dans une démarche « OneHealth », le dispositif pré-voit aussi la coopération entre les Agences Régionale de santé, les agences sanitaires et les services de santé animale. La conduite de l’expertise scientifique sur ce sujet a été confié à l’ANSES, alors que la veille épidémio-logique est assurée par les Agences Régionales de Santé et Santé Publique France.
 
 <!-- p. 80 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 80 sur 277 -->
 
 ### Pour la prévention des risques de maladies vectorielles
 
@@ -2078,7 +1996,6 @@ Dans le cadre du Plan Priorités Prévention, l’État a organisé la recentral
 \1. Développement de l’expertise sur les vecteurs, confiée à l’ANSES avec une augmentation du finance-ment de l’Agence abondé par la DGS et la DGAL 2. Développement d’un outil informatique de gestion de la lutte antivectorielle, prévu par le réglementa-tion CSP) et utilisé par les ARS et leurs opérateurs de démoustication, et également à disposition des communes qui le souhaitent (BOP 204) 3. Soutien aux opérateurs publics de démoustication par une convention ayant financé le suivi de la résis-tance aux insecticides, l’expérimentation de techniques innovantes de capture et de lutte (BOP204) 4. Développement d’un projet de cartographie prédictive des densités de populations d’Aedes vecteurs « ARBOCARTO » pour les ARS et leurs opérateurs de démoustication (BOP 204), avec fournitures des don-nées météo quotidiennes nécessaires au modèle (Budget Météo-France)
 
 <!-- p. 81 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 81 sur 277 -->
 
 \5. Augmentation du FIR des ARS pour mettre en place la recentralisation de la LAV à compter du 1er janvier 2020 6. Soutien à l’IRD pour le développement de la technique de l’insecte stérile (TIS) à La Réunion par conven-tion (BOP 204) Mode de calcul :
 
@@ -2095,7 +2012,6 @@ C’est le centre de lutte antituberculeuse (CLAT) de chaque département qui es
 Source des données : États financier des ARS et rapport d’activité du FIR.
 
 <!-- p. 82 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 82 sur 277 -->
 
 ### 3.1.15. MALADIES RARES MSS/DGS - SP
 
@@ -2128,7 +2044,6 @@ Dans le même objectif, trois projets spécifiques aux maladies rares pour une p
 #### Les pictogrammes « femme enceinte », apposés depuis 2017 sur les boites des médicaments tératogènes et/ou foetotoxiques, visent dans un premier temps à alerter les patientes sur les risques d’une utilisation de
 
 <!-- p. 83 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 83 sur 277 -->
 
 ces produits nocifs pendant une grossesse et dans un second temps à inciter la patiente enceinte à la consul-tation d’un médecin ou d’un pharmacien pour adapter le traitement.
 
@@ -2151,7 +2066,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 4 M€ sont alloués aux comités de protection des personnes (CPP), dont la mission est de veiller à la protection des personnes participant aux recherches impliquant la personne humaine en s’assurant du bien-fondé d’un projet de recherche d’un point de vue scientifique et éthique.
 
 <!-- p. 84 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 84 sur 277 -->
 
 Le périmètre d’intervention des CPP concerne :
 
@@ -2176,7 +2090,6 @@ Face à la mondialisation des échanges, à l’apparition de nouveaux modes de 
 La sécurité sanitaire des aliments et les questions nutritionnelles sont, plus que jamais aujourd’hui, un enjeu majeur de société, de par les conséquences en termes économiques et sanitaires, et du fait des fortes attentes de nombreux citoyens à l’égard d’une alimentation plus saine et plus durable. Les débats des États généraux de l’alimentation au cours de cette dernière année ont montré toute l’importance accordée au plus haut ni-veau de l’État en faveur du renforcement de la qualité de notre alimentation. De plus, de nouvelles tendances de consommation s’affirment et, plus que jamais le lien entre santé et alimentation est questionné au point de parfois en devenir une quête quasi existentielle. L’alimentation reste donc un objet social essentiel et très particulier dont tout un chacun s’empare car il touche tout le monde puisque vital par définition. Ce regard extérieur porté sur les pratiques de production concourt à promouvoir la notion d’alimentation à la fois « saine, sûre et durable », concept intégratif de toutes les dimensions que peut revêtir l’alimentation. L’Anses, dans ces débats complexes, est dotée de capacités scientifiques, y compris en sciences humaines et sociales, et d’outils propres à construire une source objective et reconnue d’information dans un contexte de société où les affirmations fausses, souvent dangereuses, fleurissent et se diffusent via les media sociaux. etc. Pour cela, un enjeu essentiel, un défi que l’Anses s’emploie à relever, est de demeurer un acteur scientifique crédible de l’évaluation des risques sanitaires des aliments et des risques nutritionnels, par un niveau d’exigence adapté et une capacité prospective et intégrative forte et un dialogue affirmé avec les parties prenantes, ainsi qu’une participation active aux travaux au niveau européen et international.
 
 <!-- p. 85 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 85 sur 277 -->
 
 L’Anses déploie ses actions contribuant à la politique transversale selon les axes suivants : AXE 1 - Renforcer la maîtrise des risques sanitaires liés aux dangers pour une alimentation sûre Documenter les dangers: identifier et caractériser les dangers avec des techniques de pointe L’Anses poursuivra donc activement ses missions de référence analytique, avec 18 mandats en sécurité sani-taire des aliments, y compris l’eau destinée à la consommation. Une stratégie forte de déploiement des nou-velles techniques analytiques sera poursuivie et amplifiée : techniques génomiques dont tout particulièrement le séquençage complet des génomes (WGS) et haut débit, pour les dangers biologiques et techniques à haute résolution, et multirésidus pour la chimie. L’Anses contribuera ainsi activement à l’identification des dangers et à leur description (données de prévalence ou de contamination…) grâce à l’amélioration constante des mé-thodes analytiques, à la fois en termes de performances (spécificité, diminution des limites de détection et de quantification - LOD et LOQ, spéciation en chimie…) et en termes d’adaptation à l’identification de tous les dangers, notamment nouveaux ou émergents (virus alimentaires14, substances non réglementées dans les eaux telles que les métabolites de médicaments ou de produits phytosanitaires…) mais également à de nou-velles matrices alimentaires.
 
@@ -2191,7 +2104,6 @@ Cette structuration passera aussi par le renforcement de la bancarisation correc
 [^14]: 14 Dont depuis 2018 le nouveau mandat de LNR sur les virus des aliments exercés en partenariat avec l’Ifremer et le SCL (DGCCRF / DGDDII).
 
 <!-- p. 86 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 86 sur 277 -->
 
 ### Documenter les expositions et évaluer les risques
 
@@ -2208,7 +2120,6 @@ Les recommandations du Comité interministériel de modernisation de l’action 
 [^15]: 15 Produits phytopharmaceutiques. 16 Matériaux au contact des denrées (emballages…).
 
 <!-- p. 87 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 87 sur 277 -->
 
 ### AXE 3 - Anticiper les nouveaux risques et les nouvelles tendances pour une évaluation évolutive et intégrée
 
@@ -2236,7 +2147,6 @@ jour au lendemain. Et cela continue aujourd’hui. Il s’agit par exemples des 
 Il a donc été nécessaire dès le début du confinement d’apporter des réponses immédiates à des besoins en croissance soudaine avec une mobilisation et une réactivité importantes des acteurs associatifs et des collec-tivités locales (notamment pour pallier aux fermetures de centres d’aide alimentaire, trouver des solutions pour continuer les distributions tout en respectant les gestes barrières, déployer de nouveaux dispositifs pour répondre à la hausse rapide de la demande).
 
 <!-- p. 88 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 88 sur 277 -->
 
 Aujourd’hui il est essentiel de renforcer l’action des acteurs de lutte contre la précarité alimentaire, qui doivent continuer à faire face - dès maintenant - à une hausse importante et durable des besoins.
 
@@ -2249,7 +2159,6 @@ L’article L. 266-1 du CASF consacré à la lutte contre la précarité aliment
 [^17]: 17 L’article L. 266-1 peut également être rapproché de l’article 11 du Pacte international relatif aux droits économiques, sociaux et culturels (PIDESC) du 16 décembre 1966, ratifié par la France, dont le paragraphe 1 stipule que « Les Etats parties au présent Pacte reconnaissent le droit de toute personne à un niveau de vie suffisant pour elle-même et sa famille, y compris une nourriture, un vêtement et un logement suffisants ... Les Etats parties prendront des mesures appropriées pour assurer la réalisation de ce droit ». La notion de « nourriture ... suffisante » semble pouvoir recouvrir celle d’« alimentation sûre, diversifiée ... et en quantité suffisante » du CASF.
 
 <!-- p. 89 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 89 sur 277 -->
 
 Les crédits du programme 304 financent pour l’essentiel l’achat de denrées destinées à être distribuées par les associations habilitées, soit au titre du marché centralisé cofinancé par le Fonds Européen d’aide au plus démunis, soit au titre des crédits nationaux aux épiceries sociales. Le solde permet de subventionner au niveau national le travail d’animation des têtes de réseau ainsi que des projets d’approvisionnement spécifiques (fruits et légumes, produits de la mer), 0,2% des crédits sont consacrés à des projets lauréats de l’appel à projet du Programme National pour l’Alimentation, et qui relèvent d’approches systémiques, c’est-à-dire répondant à la fois à des enjeux agro-alimentaires, environnementaux et sociaux. Des crédits sont aussi délégués aux services déconcentrés chargés de la cohésion sociale pour l’appui à la gestion locale de l’aide alimentaire, au fonctionnement des lieux de stockage et de distribution et au repérage de projets innovants sur les territoires. Ces crédits doivent aussi permettre de favoriser l’accès à une alimentation de qualité pour les personnes en situation de précarité alimentaire et de soutenir les actions contribuant au développement des capacités des personnes à agir pour elles-mêmes et dans leur environnement, tout en assurant une bonne couverture du territoire et en appuyant les actions de coopération qui permettent de mieux répondre aux besoins. En outre, au titre des crédits de la stratégie nationale de prévention et de lutte contre la pauvreté (Programme 304 Action 19), deux mesures ont été mis en place :
 
@@ -2264,7 +2173,6 @@ Selon le bilan CFPPA 2018, les actions de prévention en nutrition représente 7
 .   Signature et publication fin mars 2017 de la Charte nationale pour une alimentation responsable et durable dans les établissements médico-sociaux.
 
 <!-- p. 90 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 90 sur 277 -->
 
 Source des données : Il est choisi de valoriser 20% uniquement des crédits des actions qui sont considérées comme contribuant indirectement aux politiques de prévention en santé (les actions 14 « aide alimentaire » et l’action 19 « Stra-tégie interministérielle de prévention et de lutte contre la pauvreté »).
 
@@ -2293,7 +2201,6 @@ Le renforcement de l’éducation à l’alimentation en milieu scolaire fait é
 #### L’éducation à l’alimentation implique les élèves au sein des CESC par leur participation à l’élaboration du projet sur les actions éducatives de l’établissement d’enseignement scolaire et au sein du conseil de vie collégienne (CVC) ou lycéenne (CVL).
 
 <!-- p. 91 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 91 sur 277 -->
 
 Des ressources éducatives ont été mises en ligne sur le nouveau portail Eduscol (https://eduscol.education.fr/pid32788/education-a-l-alimentation-et-au-gout.html) dédié à l’édu-cation à l’alimentation et au goût et un vadémécum sera diffusé pour la rentrée de septembre 2020 à l’en-semble des équipes éducatives des écoles, collèges et lycées.
 
@@ -2316,7 +2223,6 @@ L’article 9.4 de la directive précitée dispose également : « Les États me
 #### L’article 9.5 ajoute que « Les États membres et la Commission peuvent, aux fins du présent article, promouvoir l'autorégulation au moyen des codes de conduite de l'Union visés à l'article 4 bis, paragraphe 2. »
 
 <!-- p. 92 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 92 sur 277 -->
 
 ### Rappel du cadre national
 
@@ -2341,7 +2247,6 @@ Cette initiative répond à l’article 9 de la nouvelle directive SMA, qui enco
 [^19]: 19 Syndicat des auteurs et compositeurs dramatiques. 20 Union des marques (ex Union des annonceurs), Syndicat national de la publicité télévisée et Association nationale des industries alimentaires. 21 Association des Agences-Conseil en Communication.
 
 <!-- p. 93 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 93 sur 277 -->
 
 Les conclusions des États généraux de l’alimentation, fin 2017, ont conforté l’approche initiée dès 2009 dans la charte signée sous l’égide du CSA : privilégier une démarche pédagogique à l’égard des jeunes publics et encourager les engagements volontaires des acteurs de l’audiovisuel en faveur d’une alimentation saine et durable. L’échéance de la dernière Charte, fixée à la fin de l’année 2018, a été l’occasion pour les autorités publiques d’encourager la conclusion d’une charte plus ambitieuse. Les acteurs du secteur audiovisuel ont ainsi entamé au deuxième semestre 2018 l’élaboration d’un nouveau texte qui introduit des engagements supplémentaires à ceux déjà pris dans la précédente Charte.
 
@@ -2367,7 +2272,6 @@ La Charte 2020 - 2024 vient compléter les mesures de la politique nutritionnell
 - La fixation d’objectifs de réduction de sucre, sel et gras et d’augmentation de fibres afin que les acteurs économiques s'engagent dans l'amélioration de la qualité nutritionnelle de leurs produits ;
 
 <!-- p. 94 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 94 sur 277 -->
 
 - Le déploiement du Nutri-Score, afin de permettre à chacun de faire un choix éclairé et encourager les acteurs économiques à améliorer les recettes des produits mis sur le marché ;
 - La conduite de campagnes d’information grand-public sur les nouvelles recommandations nutrition-nelles pour les adultes, afin d’améliorer l’information des Français et de permettre à chacun d’adopter des comportements favorables à la santé.
@@ -2394,7 +2298,6 @@ A titre d’exemple, ce texte impose que la publicité ne doit pas inciter à s�
 -En 2019, les ARS ont dépensé 12 777 317 € sur le FIR pour financer des actions relatives à la nutri-tion.
 
 <!-- p. 95 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 95 sur 277 -->
 
 Les actions relatives à la nutrition menées par les ARS revêtent une dimension partenariale forte. Les ARS coopèrent, notamment dans le cadre de conventions de partenariat, avec d’autres entités régionales, les rec-torats et DRJSCS principalement, DRAAF et conseils régionaux et généraux. La mobilisation des communes est réalisée dans plusieurs régions atour de la labellisation « villes PNNS » et dans le cadre des contrats locaux de santé. Les actions menées ciblent principalement les publics enfants et jeunes autour d’actions de sensibilisa-tion et de promotion de la nutrition et de l’activité physique. Les publics précaires, victimes d’inégalités sociales en matière de nutrition sont aussi priorisés. Certaines ARS mentionnent par ailleurs des actions pour réduire la dénutrition des personnes âgées. La sensibilisation en faveur de l’allaitement maternel est développée par plusieurs régions ainsi que des actions d’éducation à destination des personnes obèses ou souffrant de dia-bète.
 
@@ -2419,7 +2322,6 @@ Source des données : Les données proviennent principalement :
 -Du bilan de la COG État CNAM 2018-2022 établi par la Caisse nationale d’Assurance Maladie - Des états financiers du FIR - Des rapports d’activités des ARS - Du bilan des CPOM État ARS établi par le Ministère des Solidarités et de la Santé - Bilan annuel du FIS CSA Dans le cadre de ses missions définies à l'article 3-1 de la loi n°86-1067 du 30 septembre 1986, le Conseil supérieur de l'audiovisuel veille à ce que « le développement du secteur de la communication audiovisuelle s’accompagne d’un niveau élevé de protection de la santé de la population ». Dès 2009, sous la supervision du Conseil, les éditeurs, annonceurs, producteurs et agences se sont engagés dans une démarche volontaire de soutien à la politique nationale de santé publique. Ils ont alors signé, le 18 février 2009, une première charte visant à promouvoir une alimentation et une activité physique favorables à la santé dans les programmes et les publicités diffusés à la télévision, suivie d’une deu-xième en 2014 venant renforcer les engagements en matière de lutte contre l’obésité. Chaque année, le Conseil rend compte de la bonne application de la charte en cours à travers un bilan détaillé transmis au Parlement. Depuis le 30 janvier 2020, une troisième Charte a été adoptée avec un périmètre élargi aux acteurs radiopho-niques, à la publicité extérieure et aux acteurs du numérique au travers des régies numériques ainsi que du Syndicat des régies internet, et contient, par ailleurs, d’autres nouveautés et avancées (ajout des repères nu-tritionnels ; augmentation des volumes de programmes venant promouvoir une bonne hygiène de vie, etc.). Sur proposition du Conseil, la Charte contient désormais des dispositions sur la mise en place d’un système d’évaluation de la pertinence et de l’effectivité des engagements pris dans le texte au regard des objectifs de santé publique poursuivis. Le CSA sera ainsi chargé d’apprécier si l'exposition des enfants aux communications commerciales audiovi-suelles relatives à des denrées alimentaires ou des boissons contenant des nutriments ou des substances, dont la présence en quantités excessives dans le régime alimentaire global n'est pas recommandée, a été réduite efficacement. Une partie de l’étude portant sur l’analyse des programmes et publicités diffusés pendant les tranches « jeu-nesse » et les premières parties de soirée ; afin d’inclure les émissions d’écoute conjointe parents/enfants sur plusieurs chaînes et sur quatre semaines, sera réalisée en interne. Une deuxième partie de l’étude portant sur l’impact de ces messages sur le public sera réalisée par un presta-taire extérieur. L’ensemble de ces éléments donnera lieu à un rapport rédigé par le Conseil, présenté chaque année au Conseil national de l’alimentation puis, transmis au Parlement. Cette évaluation sera rendue pu-blique à chaque exercice. La mise en œuvre de la charte devrait participer à la réduction efficace de l'exposition des enfants aux com-munications commerciales audiovisuelles relatives à des denrées alimentaires ou des boissons contenant des nutriments ou des substances, dont la présence en quantités excessives dans le régime alimentaire global n'est pas recommandée MAA / DGAL Au sein de la mission Agriculture, alimentation, forêt et affaires rurales, le programme 206 finance l’action de l’État en faveur de la sécurité et de la qualité sanitaires de l’alimentation. Il permet de mobiliser des dispositifs contribuant à renforcer la sécurité et la qualité sanitaires des aliments, ainsi que des filières de production animale et végétale, au service de la santé et de la sécurité des consom-mateurs, dans le respect du bien-être des animaux et du développement durable des filières agricoles, agroa-limentaires, piscicoles et forestières. Contribution à la politique transversale : Le programme 206 vise également à assurer l’accès de la population à une alimentation sûre, diversifiée, en quantité suffisante, de bonne qualité gustative et nutritionnelle, et produite dans des conditions durables.
 
 <!-- p. 97 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 97 sur 277 -->
 
 Actions et dépenses contribuant à la politique transversale : L’action 08 « qualité de l’alimentation et offre alimentaire » vise à assurer l’accès de la population à une alimentation sûre, diversifiée, en quantité suffisante, de bonne qualité gustative et nutritionnelle, et produite dans des conditions durables. Elle est mise en œuvre de façon opérationnelle par le programme national pour l’alimentation (PNA) qui repose sur trois axes : la justice sociale, l’éducation à l’alimentation et la lutte contre le gaspillage alimentaire et deux leviers transversaux : la restauration collective et les projets alimentaires ter-ritoriaux. Le PNA a été rénové en 2019 pour traduire les orientations de la feuille de route 2018-2022 de la politique de l’alimentation issue des États généraux de l’alimentation. Il accompagne en particulier l’applica-tion des dispositions de la loi dite EGalim qui sont relatives à la restauration collective, à l’alimentation favo-rable à la santé et au renforcement des dynamiques locales au service d’une meilleure alimentation.
 
@@ -2438,7 +2340,6 @@ Est imputée sur l’action 04 « actions transversales » la subvention pour ch
 L’Anses est également sollicitée par le Ministère de l’agriculture et de l’alimentation sur la thématique « ali-mentation-nutrition », notamment pour déterminer les seuils de reformulation de produits transformés pour moins de sel, sucre, gras et plus de fibres, pour orientation les travaux du groupe de travail Nutrition du Conseil national de la restauration collective sur la composition des menus végétariens ou l’actualisation des repères de consommation en restauration collective.
 
 <!-- p. 98 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 98 sur 277 -->
 
 ##### Source des données :
 
@@ -2462,7 +2363,6 @@ Néanmoins, concernant plus spécifiquement les territoires d’outre-mer, la DG
 Un volet outre-mer du PNNS 4 sera co-construit en 2020 sur la base, notamment, de cette expertise collective et des rapports d’expertise et d’évaluation publiés en 2019. Rôle des agences sanitaires dans le domaine de la Nutrition et de la sécurité sanitaire des aliments : L’Anses L’évaluation des risques, dans le domaine de l’alimentation et de l’activité physique, pour informer et préve-nir : Face à la mondialisation des échanges, à l’apparition de nouveaux modes de consommation et à la diver-sité de l’offre, une grande vigilance s’impose pour prévenir de nouveaux risques dans le champ alimentaire.
 
 <!-- p. 99 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 99 sur 277 -->
 
 Ceux-ci doivent être évalués, sans laisser de côté les risques « classiques » physico-chimiques ou microbiolo-giques (contaminations par des bactéries, salmonelles...) ainsi que certains risques liés aux contaminants de l’environnement. Ainsi, l’Anses produits de nombreux avis dans plusieurs domaines (révision des recommandations nutrition-nelles du PNNS, le bisphénol A, l’activité physique, etc.) Par ailleurs, l’Anses prend en charge l’évaluation de l’impact sur l’environnement et la santé publique de l’utilisation des OGM et autres biotechnolo-gies utilisés en alimentation et en médecine. Santé publique France (SpF) Les dispositifs du programme Nutrition de SpF s’inscrivent dans le cadre du Programme national nutrition santé (PNNS) qui prend en compte l’alimentation, l’état nutritionnel, l’activité physique et la sédentarité. Il est cons-titué d’un volet surveillance et d’un volet prévention. Afin de promouvoir les nouvelles recommandations alimentaires pour les adultes, une action de marketing social a été réalisée fin 2019. Elle sera reconduite fin 2020.L’objectif est de valoriser l’image de l’alimentation bonne pour la santé en l’asso-ciant au plaisir. Le dispositif valorise la progressivité vers une alimentation plus équilibrée, avec des recom-mandations articulées autour de 3 grandes notions : Aller vers / Augmenter / Réduire, et à travers un slogan invitant les personnes à améliorer leur alimentation, petit à petit : « Commencez par améliorer un plat que vous aimez déjà ». Depuis fin 2017, SpF participe au déploiement du Nutri-Score par l’accompagnement des entreprises et le développement de la notoriété du NutriScore à travers les actions de communication.
 
@@ -2474,7 +2374,6 @@ Les dispositifs du programme Nutrition de Santé publique France s’inscrivent 
 - Volet alimentation En 2018, les résultats de l’étude Esteban 2014-2016 sur les consommations alimentaires ont été publiés, ainsi que les nouvelles recommandations du PNNS pour les adultes sur l’alimentation, l’activité physique et la sé-dentarité. Afin de promouvoir les nouvelles recommandations alimentaires pour les adultes, une action de marketing social a été réalisée en octobre/novembre 2019. L’objectif était de valoriser l’image de l’alimenta-tion bonne pour la santé en l’associant au plaisir. Le dispositif valorise la progression vers une alimentation plus équilibrée, avec des recommandations articulées autour de 3 grandes notions : Aller vers / Augmenter / Réduire. Un slogan invite les personnes à améliorer petit à petit leur alimentation (« Commencez par améliorer un plat que vous aimez déjà ») et renvoie sur la nouvelle version du site mangerbouger.fr. Une communication spécifique auprès des professionnels de santé a été mise en place en amont afin de les informer sur les nou-velles recommandations et les inviter à se rendre sur le site web dédié aux professionnels mangerbou-ger.fr/pro/sante. En 2020, est prévue la rediffusion de la campagne « Commencez par » en octobre (cible 25-49ans). Une campagne à destination des 18-25ans aura lieu mi-octobre en partenariat avec le Centre national des œuvres universitaires et scolaires (CNOUS), la Fédération des associations générales étudiantes (FAGE) et l’Assurance maladie (programme jeunes). Les recommandations nutritionnelles pour les 0-3ans se font en lien avec le projet de recherche Edulia (en attente de l’avis du HCSP). Les recommandations pour les 4-17 ans seront également terminées après la publication du rapport du Haut Conseil de la Santé publique. Depuis fin 2017, Santé publique France participe au déploiement du Nutri-Score par l’accompagnement des entreprises et le développement de la notoriété du Nutri-Score à travers les actions de communication. L’Agence a favorisé l’évolution des messages sanitaires devant accompagner les publicités de certains aliments et boissons ainsi que celle des préconisations concernant l'encadrement du marketing des produits gras, su-crés, salés en direction des enfants.
 
 <!-- p. 100 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 100 sur 277 -->
 
 ### 3.1.18. OBESITE MSS / DSS - CNAM
 
@@ -2499,7 +2398,6 @@ Ces bilans et consultations de suivi sont mises en œuvre par des professionnels
 #### Cette expérimentation se déroule dans 4 départements : le Nord, le Pas-De-Calais, la Seine-Saint-Denis et la Réunion, jusqu’à fin 2020. Elle est financée par le FNPEIS et le FIS. Depuis son lancement, à fin 2017 jusqu’à fin
 
 <!-- p. 101 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 101 sur 277 -->
 
 2019, près de 500.000 euros ont été dépensés pour la rémunération de professionnels des structures, assurant la prise en charge des enfants, pour le financement des actions de communication et de promotion de l’expé-rimentation dans les territoires, ainsi que le développement de l’outil de recueil des données d’évaluation. Cette expérimentation fait l’objet d’une évaluation financée sur le FIS. Le rapport d’évaluation doit être remis au Ministère des Solidarités et de la Santé avant le 30 juin 2021. - Action locale sur la prévention du support chez les enfants et les adolescents :
 
@@ -2527,7 +2425,6 @@ Afin de favoriser le suivi des patients résidant en EHPAD, l’avenant 7 a pré
 - La création du Bilan Soins Infirmiers (BSI), permettant de favoriser le maintien à domicile des pa-tients dépendants et la prise en charge coordonnée de ces patients. En fonction de l’état du patient, un forfait de prise en charge est appliqué (légère, intermédiaire, lourde), permettant une approche plus adaptée aux besoins du patient.
 
 <!-- p. 102 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 102 sur 277 -->
 
 Ce forfait est rémunéré entre 13 euros et 28,7 euros par jour en fonction de la prise en charge nécessaire. Le BSI est en œuvre depuis le 1er janvier 2020 pour les patients âgés de 90 ans et plus. Il sera ensuite étendu aux 85 ans et plus à partir du 1er janvier 2021, aux 78 ans et plus à partir du 1er janvier 2022 puis enfin sera géné-ralisé auprès de l’ensemble des patients dépendants à partir du 1er janvier 2023. La valorisation du BSI est estimée à 100,8 M€ sur la période 2020 - 2023.
 
@@ -2552,7 +2449,6 @@ L’assurance maladie finance de nombreuses actions de prévention non instituti
 Le FNPEIS est doté d’un budget prévisionnel de près de 445M€ pour l’année 2020, en augmentation par rap-port à 2019 ou l’exécuté a été de 364M€. Cette hausse s’explique en grande partie par l’affectation des reli-quats de crédits mais également par le transfert du budget prévention du RSI vers le FNPEIS.
 
 <!-- p. 103 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 103 sur 277 -->
 
 Parmi les principales actions financées, le FNPEIS participe à la politique de vaccination nationale à hauteur de plus de 40 millions d’euros annuels dont 35M€ ont été consacrés à la vaccination contre la grippe en 2020 : ce montant regroupe le ticket modérateur des vaccins pour les publics-cibles et les dépenses liées aux campagnes de communication. Le taux de couverture vaccinale en 2019 est en légère augmentation (48% contre 47,2% en 2018) ce qui incite à poursuivre les efforts en ce sens.
 
@@ -2579,7 +2475,6 @@ Enfin, le FNPEIS accorde des subventions (3M€) visant à permettre le financem
 - Mesures en faveur des jeunes : Le plan prévention jeunes a été présenté au Conseil de la Cnam en septembre 2019. De nombreuses actions sont en cours de mise en œuvre sur les thèmes des addic-tions, de la santé sexuelle, de la santé mentale et de la nutrition.
 
 <!-- p. 104 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 104 sur 277 -->
 
 - Mesures en faveur des personnes âgées : La feuille de route pour l’amélioration de l’accompagnement des personnes âgées et de la perte d’autonomie engage des actions fortes à court et moyen terme pour promouvoir le vieillissement en bonne santé et assurer des améliorations concrètes dans l’ac-compagnement des personnes en perte d’autonomie, dans l’appui à leurs aidants et aux profession-nels intervenant à domicile ou en établissement. L’élargissement des visites longues au public âgé, l’instauration du BSI, la rémunération des IDE participant à la téléconsultation et la lutte contre l’iatro-génie sont chacune des actions qui contribuent à la réalisation de ces objectifs.
 
@@ -2606,7 +2501,6 @@ Pour les données relatives au FNPEIS : Documents de l’assurance maladie prés
 Mode de calcul : Données fournies par les documents cités au-dessus.
 
 <!-- p. 105 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 105 sur 277 -->
 
 ### Justification des prévisions et des cibles
 
@@ -2629,7 +2523,6 @@ Le déploiement est prévu pour le 2ème semestre 2020 et un premier bilan en 20
 Le décret n° 2019-112 du 18 février 2019 relatif aux services universitaires et interuniversitaires de mé-decine préventive et de promotion de la santé leur permet la prescription de spécialités pharmaceutiques, ouvrant ainsi les missions des services non centres de santé. Une circulaire élaborée conjointement par les ministres en charge de l’enseignement supérieur et de la santé, publiée le 12 mars 2020 relative aux services de santé universitaires permet d’accompagner les services de santé dans l’élargissement de leurs missions. En matière de santé sexuelle, le décret suscité du 18 février 2019 donne aux services de santé universi-taires non érigés en centre de santé un droit de prescription en santé sexuelle ; outre la contraception d’urgence, la contraception régulière est prescrite par la majorité des services qui se sont emparés des dispositions réglementaires, assurent des actes gynécologiques ou s’appuient sur des réseaux et des par- tenaires. Ils sont également autorisés à prescrire des traitements de substitution nicotinique, des radio-graphies du thorax, le dépistage, le diagnostic et le traitement ambulatoire des infections sexuellement transmissibles ainsi que la prescription et la réalisation des vaccinations. La circulaire précitée publiée le 12 mars 2020 permet d’accompagner les services de santé dans l’élargis-sement de leurs missions. En outre, la circulaire n° 2019-029 du 20-3-2019 relative à la contribution de vie étudiante et de campus fixe la prévention au service de la santé des étudiants comme orientation prioritaire à prendre en compte dans la programmation des actions engagées sur les ressources allouées au titre de la contribution de vie étudiante et de campus pour les années universitaires 2018-2019 et 2019-2020. Les établissements affectataires sont incités à mener des actions fortes visant à prévenir les comporte-ments des étudiants en matière d'alcoolisation, de santé mentale, de santé sexuelle et de pratiques taba-giques et à améliorer leur l'accès aux soins. Les services de santé universitaires assurent des actions de prévention notamment par l’examen de santé qui consiste en une évaluation globale du besoin de santé de l'étudiant. Il s'intègre dans une approche globale de la santé et du bien-être. Les services de santé universitaires organisent au moins un examen de santé au cours de la scolarité de l'étudiant dans l'enseignement supérieur. Accessible à tout étudiant, il est proposé de manière prioritaire aux étudiants nécessitant un accompagnement spécifique en raison des risques durant leur cursus, aux étudiants en situation de handicap, aux étudiants primo-arrivants hors UE dans le cadre du suivi sanitaire préventif, aux étudiants isolés ou en difficulté comme mentionné dans la circulaire n°2020-050 du 12 mars 2020. En outre, le programme national de santé publique (PNSP), prévoyait d’étendre les missions des médecins des SSU, et leur permettre de réaliser certaines prescrip-tions remboursées par l’assurance maladie (contraception, dépistage et traitement court des IST, vacci-nation, substituts nicotiniques). Cet objectif est atteint. Actions et dépenses contribuant à la politique transversale : Il s’agit de prendre en compte le nombre d’actes en gynécologie assurés par les services, le nombre de vaccinations ainsi que le nombre de SSU assurant des consultations ou actions sur le champ de l’addictologie. Source des données : Ces données s’appuient sur l’enquête menée dans les services de santé universi-taires au 1er semestre 2020. Cette enquête, adressée à l’ensemble des universités, recueille les indica-teurs relatifs à la santé des étudiants. Elle est pilotée par la DGESIP en lien étroit avec la conférence des présidents d’université et l’association des directeurs des services de santé universitaires. Mode de calcul : Nombre d’actes en gynécologie et nombre de praticiens et de services en mesure d’as-surer la prise en charge préventive ou clinique. Justification des prévisions et des cibles : Il s’agit d’accompagner les services dans l’application des dispo-sitions du décret sur les différents champs de la prévention notamment par des partenariats et des con-ventions (Accompagner la création de nouveaux centres de santé).
 
 <!-- p. 106 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 106 sur 277 -->
 
 ### MSS / SGMAS
 
@@ -2640,7 +2533,6 @@ Le décret n° 2019-112 du 18 février 2019 relatif aux services universitaires 
 Afin de donner à toutes et à tous la capacité de faire des choix favorables à leur santé, le site Santé.fr héberge désormais un widget (raccourci) de conseils de prévention personnalisés en fonction de critères d’âge et de sexe. L’application permet d’accéder à des informations fiables et personnalisées pour rester en bonne santé tout au long de sa vie. Site de référence des pouvoirs publics sur la santé, Santé.fr offre une information certi-fiée et vérifiée. Grâce au widget « J’agis pour ma santé » de Santé.fr, chacun peut trouver des informations et conseils relatifs à sa situation et à celle de ses proches, filtrés selon le profil indiqué. Ces informations sont issues des plus de 7 000 contenus produits par des acteurs publics de santé (l’Agence de la biomédecine, les agences régionales de santé, l’Assurance maladie, l’Institut National du Cancer, l’Inserm, Santé publique France…) et par des partenaires privés labélisés (associations d’usagers, sociétés savantes, etc.).
 
 <!-- p. 107 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 107 sur 277 -->
 
 ### Les Périples (Parcours de santé)
 
@@ -2659,7 +2551,6 @@ Groupe de Travail Fractures numériques du Conseil du Numérique en Santé : Dan
 Le programme 111, dont le DGT assure la responsabilité, ne porte pas de crédits budgétaires consacrés à cette thématique. Les dépenses exposées relèvent du titre II Programme 155 « Conception, gestion et évaluation des politiques du travail et de l’emploi », Action 16 « Personnels mettant en œuvre les politiques d’amélioration de la qualité de l’emploi et des relations au travail ». Une contribution à la politique transversale : Permettre aux médecins scolaires de prescrire, à titre pré-ventif, des actes et produits remboursables par l’Assurance maladie et selon cette modalité, aux médecins du travail de prescrire des vaccins
 
 <!-- p. 108 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 108 sur 277 -->
 
 La résurgence de certaines maladies (comme la rougeole) a jeté une lumière sur l’extension de la couver-ture vaccinale, enjeu majeur de santé publique qui doit mobiliser l’ensemble des professionnels de santé, dans le respect des compétences de chacun. Celle-ci a fait l’objet d’un traitement particulier lors du Co-mité Interministériel pour la Santé Publique du 26 mars 2019 : le Gouvernement a décidé de promouvoir la participation des médecins du travail à l’effort vaccinal national et a souhaité assurer la prise en charge par l’Assurance maladie, dans le cadre du droit commun, des vaccins prescrits par les médecins du travail. Par ailleurs, la crise sanitaire liée à la Covid-19 laisse présager un besoin massif de vaccination de l’en-semble de la population dans un futur proche, dès la mise au point d’une solution vaccinale efficace.
 
@@ -2670,7 +2561,6 @@ La direction générale du travail a élaboré une circulaire qui rappelle le ca
 Le pilotage et la participation à ces actions mobilisent 0,25 ETP à la DGT, les crédits de masse salariale sont imputés sur le programme 155 / action 16. « Personnels mettant en œuvre les politiques d’amélio-ration de la qualité de l’emploi et des relations au travail ». 3.1.20. PARCOURS MESRI / DGESIP Actions et dépenses contribuant à la politique transversale : La transformation du besoin de soins des étudiants et l’augmentation du nombre moyen de consultations par étudiant (0,46 consultation par étudiant en 2019 contre 0,33 en 2018) témoignent de l’attractivité des services de santé et de l’évolution de leur l’activité vers des actions plus curatives. A la suite d’une modification du code de l’éducation en 2019, l'examen préventif a été remplacé par « l’examen de santé » à effectuer au cours de la scolarité de l'étudiant dans l'enseignement supérieur. Cette évolution répond au besoin des étudiants qui bénéficient d’un examen de santé inscrit dans une approche globale du besoin de santé. Cet examen répond davantage aux besoins formulés par les étu-diants et ajoute à la mission de prévention les aspects curatifs et sociaux. Ainsi, l’objectif en termes de politique publique est davantage de répondre aux besoins des étudiants que de couvrir la totalité de la population. En conséquence, le remplacement de l’indicateur « Pourcentage des étudiants de(s) l'univer-sité(s) vus au SUMPPS à titre individuel » par un indicateur « Nombre moyen de consultations en SUMPPS par étudiant inscrit à l’université » s’inscrit dans l’évolution de la réglementation et du besoin des étu-diants. Ceci s’explique par les suivis d’étudiants présentant des besoins de santé dans plusieurs spécialités médicales, des suivis psychologiques réguliers ou ayant désigné le SSU comme étant leur médecin traitant. Ces évolutions, augmentation du nombre d’étudiants, de leurs besoins de santé, évolution des missions des SSU vers le curatif, complément du préventif, et expérimentation de la santé par les pairs qui contri-buent à porter les messages de santé publique (services sanitaire en santé, étudiants relais santé, secou-ristes en santé mentale ...) expliquent le virage qui s’amorce en terme à la fois de prestation, de méthode et de ressources médicales, paramédicales et de prévention.
 
 <!-- p. 109 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 109 sur 277 -->
 
 ##### Source des données : Via :
 
@@ -2699,7 +2589,6 @@ L’ARS de Bretagne note une progression de la pertinence des orientations et no
 ### Le Plan Maladies Neurodégénératives (PMND) 2014-2019, qui visait à consolider les actions menées par les précédents Plans Alzheimer et à en élargir le bénéfice à d’autres maladies neurodégénératives, principale-ment la maladie de Parkinson et la sclérose en plaques (SEP), est arrivé à échéance.
 
 <!-- p. 110 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 110 sur 277 -->
 
 Une nouvelle approche préventive, plus globale, a été enclenchée dans le cadre de la stratégie pour prévenir la perte d’autonomie pour la période 2020-2022.
 
@@ -2730,7 +2619,6 @@ Le financement de nouvelles actions reposera sur le fonds d’intervention régi
 Les travaux de mise en œuvre de la stratégie de prévention de la perte d’autonomie seront poursuivis avec :
 
 <!-- p. 111 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 111 sur 277 -->
 
 -Le nouveau dispositif de marketing social « Agir à mi vie pour une Avancée en âge en santé » construit par Santé publique France. Il se concrétisera par le lancement d’un site offrant une auto-évaluation de ses besoins, des conseils opérationnels et des orientations personnalisées. Une première version est attendue en septembre 2021 ; - La montée en puissance du rendez-vous prévention jeunes retraités (objectif de 200 000 personnes reçues par an en rendez-vous de prévention d’ici 2022) ;
 
@@ -2753,7 +2641,6 @@ Parmi les nombreuses actions menées par la mission antibiorésistance, en lien 
 \1. Mettre en œuvre une campagne de marketing social, dans le cadre d’un programme de commu-nication pluriannuel centré sur l’antibiorésistance, ses déterminants et ses conséquences et ciblant à la fois les professionnels de santé et le grand public. Santé publique France est le pilote de cette action.
 
 <!-- p. 112 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 112 sur 277 -->
 
 \2. Renforcer l’éducation à la santé des populations via :
 
@@ -2775,7 +2662,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 - Initiation par le pharmacien : une réalisation directe du test par le pharmacien, qui oriente le patient vers son médecin en cas de test positif. En cas de résultat négatif, le pharmacien délivre des conseils.
 
 <!-- p. 113 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 113 sur 277 -->
 
 - Initiation par le médecin : le TROD est prescrit par le médecin (s’il le souhaite), et les antibio-tiques sont alors délivrés sous réserve de la positivité du test réalisé en pharmacie. Le prescrip-teur pourra avoir recours à une ordonnance dite de dispensation conditionnelle
 
@@ -2800,7 +2686,6 @@ cateurs ROSP au total concernent la prescription d’antibiotiques, ce qui a per
 \8. Dispositif Incitation financière à l’amélioration de la qualité (IFAQ) : La qualité et la sécurité des soins est l’une des priorités inscrites dans la stratégie nationale de santé 2017-22. Pour la traduire, l’évolution partielle du mode de financement hospitalier a été identifiée comme un levier d’amélioration en continu des prises en charge des patients dans les établissements de santé, publics comme privés. Pour faciliter le pilotage du dispositif par les établissements de santé, le classement et la rémunération se font indicateur par indicateur. Le nombre d’indicateurs obliga-toires auquel est soumis un établissement de santé est déterminé chaque année par arrêté en fonction de son activité. Dans ce cadre, des indicateurs sur les infections associées aux soins et le bon usage des antibiotiques existent et certains sont en cours d’étude.
 
 <!-- p. 114 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 114 sur 277 -->
 
 \9. Partenariat associatif : Dans le cadre de la prévention de l’antibiorésistance, la DGS soutient 4 asso-ciations : Le Collège de médecine générale, la société française de microbiologie, l’association Antibio-clic et la société de pathologie infectieuse de langue française. 10. Actions Recherche • Call franco-allemand : Le premier appel à projets franco-allemand 2019-2020 sur la résis-tance antimicrobienne avait pour objectif de permettre aux scientifiques français et alle-mands de poursuivre ou de mettre en place des collaborations de recherche dans le domaine de la résistance aux antimicrobiens centrées sur les infections humaines. Huit projets ont été sélectionnés dont la qualité de trois d’entre eux a été soulignée.
 
@@ -2810,7 +2695,6 @@ cateurs ROSP au total concernent la prescription d’antibiotiques, ce qui a per
 - Financement en 2019 dans le cadre d’un accord de don à l’OMS d’un projet à hauteur de 50 000 euros pour l’optimisation de l’usage des antimicrobiens dans les hôpitaux, en renforçant la sur-veillance de l’usage et sur les programmes de bon usage des antimicrobiens dans le cadre d’une approche intégrée. Les actions de prévention des infections et de l’antibiorésistance sont en cohérence avec la politique transver-sale sur plusieurs aspects : - La Stratégie Nationale de santé (SNS) 2018-2022 mentionne explicitement l’antibiorésistance dans le 1er axe « mettre en place une politique de promotion de la santé, incluant la prévention, dans tous les milieux et tout au long de la vie. Pour ce faire, les actions menées sont aussi en lien avec le 3ème axe de la SNS « garantir la qualité, la sécurité et la pertinence des prises en charge à chaque étape du parcours de santé ». Le 4ème axe « innover pour transformer notre système de santé en réaffirmant la place des usagers » est aussi en cohérence avec les actions recherche ainsi que celles au niveau européen et sur la scène interna-tionale. - Le plan national de santé publique (PNSP) 2018-2022, « priorité prévention » contient plusieurs actions en lien avec les actions prévention des infections et de l’antibiorésistance. L’outil e-bug s’inscrit dans l’action n°7 « L’école promotrice de santé » tandis que le développement de ressources sur antibiotiques, infections et antibiorésistance sur le site Santé.fr et l’inclusion de dimension prévention des infections communau-taires dans le Service Sanitaire des étudiants en santé s’inscrivent respectivement dans le 4ème et 5ème volet du PNSP. - Le programme 204 contient l’action n°16 « veille et sécurité sanitaire » qui mentionne la question du risque infectieux posé par les infections associées aux soins et l’antibiorésistance, ce qui est en lien direct avec nos actions sur la prévention des infections (communautaires comme associées aux soins) et la surveillance de l’antibiorésistance. Le TROD angine est une mesure phare du programme 204 en 2019. - La feuille de route gouvernementale interministérielle pour la maîtrise de l’antibiorésistance se compose de 40 actions réparties en 13 mesures phares et regroupées en 5 axes. Elle a pour objectif de réduire l’an-tibiorésistance et ses conséquences sanitaires. Il est attendu une réduction de la consommation d’antibio-tiques de 25 % d’ici 2024 de manière à rejoindre la moyenne européenne. - Le programme national d’actions de prévention des infections associées aux soins (PROPIAS 2015) dont l’axe 2 a intégré, en mars 2018, le volet humain de la feuille de route interministérielle. Il est consacré au renforcement de la prévention des infections associées aux soins et de l’antibiorésistance dans l’ensemble des secteurs de l’offre de soins (ville, établissements de santé et médico-sociaux).
 
 <!-- p. 115 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 115 sur 277 -->
 
 ### MSS / DGS-PP Résistance aux antibiotiques et infections liées aux soins (0,08 M€ en AE et en CP pour 2021) :
 
@@ -2829,7 +2713,6 @@ La direction de la protection judiciaire de la jeunesse (DPJJ) est chargée au s
 En liaison avec les directions compétentes, elle en conçoit les normes et les cadres d’organisation. Depuis le décret du 25 avril 2017, elle anime et contrôle l'action du ministère public en matière de protection de l'en-fance.
 
 <!-- p. 116 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 116 sur 277 -->
 
 Elle garantit et assure, directement ou par les associations qu’elle habilite et finance, d’une part, la prise en charge des mineurs et jeunes majeurs qui lui sont confiés par les magistrats et, d’autre part, une aide aux décisions de l’autorité judiciaire en matière civile et pénale. Elle contrôle et évalue l’ensemble des structures publiques et associatives accueillant les mineurs sous mandat judiciaire.
 
@@ -2856,7 +2739,6 @@ De fait, pour intégrer, dans l’élaboration des projets et la mise en œuvre 
 Elle contribue à éviter de nouvelles ruptures notamment en s’appuyant sur les ressources des familles et en tissant les liens nécessaires avec les structures de droit commun de santé (soins somatiques et psychiques, en addictologie, dispositifs de prévention, maison des Adolescents…). En n’étant pas exclusivement orientée sur le versant sanitaire, cette démarche permet à chaque professionnel d’être acteur de la santé-bien-être des jeunes. Promouvoir la santé à la PJJ ne peut en aucun cas reposer uniquement sur les professionnels de santé, la mobilisation de toute l’institution, et en premier lieu les équipes éducatives soutenues par toute la ligne hiérarchique en est l’essence même.
 
 <!-- p. 117 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 117 sur 277 -->
 
 Grâce à une appropriation par les directions des ressources humaines, elle permet également une synergie entre promotion de la santé des jeunes et qualité de vie au travail des professionnels. La santé et le bien-être des professionnels sont posés comme facteurs déterminants de la qualité de la prise en charge éducative et donc du mieux-être des jeunes. Cette démarche bénéficie de l'appui d’experts extérieurs nombreux, notam-ment associatifs, et parmi eux tout particulièrement la fédération nationale d’éducation et de promotion de la santé, qui fédère les instances régionales d’éducation et de promotion de la santé (IREPS).
 
@@ -2877,14 +2759,11 @@ Mode de calcul : Une convention pluriannuelle d’objectifs et de moyens FNES PJ
 L’étude de faisabilité, conduite par Quadrant conseils, a été financée dans l’intégralité par la DPJJ (12 060 € TTC). Afin de renouveler l’évaluation de la démarche PJJ promotrice de santé et suivre ainsi son inscription dans les politiques publiques, une étude de faisabilité est en cours par Quadrant Conseil, le rapport est en phase de finalisation. Elle permettra ainsi d’affiner le cahier des charges et d’optimiser la réalisation de l’éva-luation. La recherche de financement doit être menée à la suite de la réception de l’étude de faisabilité.
 
 <!-- p. 118 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 118 sur 277 -->
 
 ### MA / SSA
 
-#### Préparation et emploi des forces (Issu du programme 178)
-
 <!-- tableau id=p118-t141 pages=118 -->
-Préparation et emploi des forces (Issu du programme 178)
+- **Titre** : Préparation et emploi des forces (Issu du programme 178)
 
 | Numéro et intitulé de l’action | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2908,7 +2787,6 @@ Il constitue le cœur de l’activité du ministère des armées.
 -Pour l’armée de l’air, par la hausse très importante d’élèves bénéficiant de la formation « Préven-tion du risque de circulation routière niveau 1 ».
 
 <!-- p. 119 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 119 sur 277 -->
 
 ### La médecine de prévention au sein du ministère des armées
 
@@ -2926,10 +2804,8 @@ Par ailleurs, la mission du service de protection radiologique des armées (SPRA
 
 Enfin, les armées, dans le cadre de la formation continue, mettent en place des formations aux premiers secours et HSCT au profit de leur personnel.
 
-#### Contribution du programme 212 « soutien de la politique de défense »
-
 <!-- tableau id=p119-t469 pages=119 -->
-Contribution du programme 212 « soutien de la politique de défense »
+- **Titre** : Contribution du programme 212 « soutien de la politique de défense »
 
 | Numéro et | Exécution 2019 | Exécution 2019 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2943,7 +2819,6 @@ Le programme 212 « Soutien de la politique de la défense », sous la responsab
 - Des prestations de service (réalisation des infrastructures, action sociale, reconversion) ;
 
 <!-- p. 120 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 120 sur 277 -->
 
 - La mission générale de modernisation de l’administration du ministère en examinant l’ensemble des questions attachées aux projets relevant des responsabilités fonctionnelles du SGA.
 
@@ -2957,10 +2832,8 @@ Ces emplois peuvent être occupés par du personnel civil ou militaire relevant 
 
 Les effectifs pris en compte sont ceux recensés en organisation (1 571 personnels – Référentiel en organisa-tion).
 
-### Méthode : Le périmètre des métiers retenus dans la valorisation est le suivant :
-
 <!-- tableau id=p120-t352 pages=120-121 -->
-Méthode : Le périmètre des métiers retenus dans la valorisation est le suivant :
+- **Titre** : Méthode : Le périmètre des métiers retenus dans la valorisation est le suivant :
 
 | Libellé Filière | Description Filière |
 | --- | --- |
@@ -2981,7 +2854,6 @@ Méthode : Le périmètre des métiers retenus dans la valorisation est le suiva
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 121 sur 277 -->
 
 ### 3.1.24. PRODUITS CHIMIQUES / SUBSTANCE CHIMIQUE ANSES
 
@@ -3000,7 +2872,6 @@ Les travaux de recherche et d’observatoire qu’elle mène ou finance, ainsi q
 et de CLP o Evaluation des substances ;
 
 <!-- p. 122 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 122 sur 277 -->
 
 #### o Préparation de dossiers réglementaires faisant suite aux évaluations (dossiers d’options de gestion, dossiers de restriction, dossier d’autorisation) ; o A ces différentes étapes, l’Agence peut selon le cas être le pilote du dossier et de son rappor-
 
@@ -3021,7 +2892,6 @@ Les perturbateurs endocriniens (PE) : Deuxième stratégie nationale sur les per
 La 3e Etude Alimentation Totale (EAT3), pilotée par l’Anses et en cours de préparation, permettra de mieux connaître l’exposition des consommateurs aux perturbateurs endocriniens.
 
 <!-- p. 123 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 123 sur 277 -->
 
 ### Les pesticides : Protéger la population de l’exposition aux pesticides
 
@@ -3046,7 +2916,6 @@ Par ailleurs, l’Anses est le coordonnateur national de la toxicovigilance. Dan
 Enfin, l’Agence évalue également l’efficacité des produits phytopharmaceutiques, matières fertilisantes, sup-ports de culture, adjuvants, substances actives et produits biocides, ainsi que les risques liés à leur utilisation.
 
 <!-- p. 124 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 124 sur 277 -->
 
 ### 3.1.25. RISQUES AUDITIFS MI /DGPN
 
@@ -3083,7 +2952,6 @@ La police nationale a relevé 107 256 infractions pour tapages diurnes et noctur
 Sur le premier semestre 2020, les services de police ont constaté une hausse des tapages nocturnes ou diurnes de + 22 % (65 144 faits en 2020 contre 53 254 en 2019). Cette augmentation est liée au confinement.
 
 <!-- p. 125 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 125 sur 277 -->
 
 ##### Les services de police relèvent également sur la voie publique des infractions pour nuisances sonores. Ainsi, le bilan pour la DCSP s’établit comme suit :
 
@@ -3104,7 +2972,6 @@ Evaluation des risques en santé-environnement pour une meilleure prévention. S
 L’Anses soutient également la production de connaissances en santé-environnement via le Programme Natio-nal de Recherche en Environnement-Santé-Travail (PNR EST).
 
 <!-- p. 126 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 126 sur 277 -->
 
 Ce programme est financé par l’Anses sur des budgets délégués par les ministères chargés de l’environnement, de l’agriculture et du travail, et associe plusieurs co-financeurs : l’ADEME, l’ITMO Cancer de l’alliance AVIESAN sur des fonds gérés par l’Inserm.
 
@@ -3131,7 +2998,6 @@ Chaque ARS établit un Plan régional Santé Environnement (PRSE) qui constitue 
 Les ARS s’occupent de la prévention et de la gestion des risques liés à l’environnement extérieur comme les impacts liés aux activités humaines passées, présentes et futures, la qualité de l’air extérieur, rayonnements non ionisants, déchets d’activités de soins à risques infectieux, etc.
 
 <!-- p. 127 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 127 sur 277 -->
 
 Elles s’occupent également des risques, pour la santé humaine, liés à l’eau et cela concernant notamment la protection de la ressource en eau, alimentation en eau potable, légionnelles, eaux conditionnées, eaux ther-males, eaux de baignade, eaux de piscine, etc.
 
@@ -3153,7 +3019,6 @@ Comme chaque année l’agence a actualisé les supports de prévention pour les
 - L’acquisition de connaissances en matière d’exposition de la population aux fibres d’amiante : le Plan d’action interministériel amiante (PAIA) a pour ambition d’améliorer la prévention des risques liés à l’amiante et de rendre visible la politique interministérielle sur ce sujet ;
 
 <!-- p. 128 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 128 sur 277 -->
 
 - Les actions de prévention menées par Fredon France concernant les espèces nuisibles à la santé hu-maine ; le financement du réseau national de surveillance aérobiologique (RNSA) et de l’Association des Pollinariums Sentinelles de France (APSF) qui délivrent des messages d’alerte et des recomman-dations sur les pollens et les allergies polliniques ;
 - La lutte contre l’insalubrité et de la promotion d’un habitat favorable à la santé et la prévention des expositions au monoxyde de carbone et du saturnisme restent indispensables ;
@@ -3176,7 +3041,6 @@ Le PNSE 4 sera un plan « resserré » autour de quelques actions concrètes. Il
 Plan chlordécone aux Antilles : Depuis 2008, le ministère chargé de la santé a piloté trois plans chlordécone successifs avec une mobilisation renforcée des services de l’État et opérateurs au niveau national et régional. Ils ont permis d’améliorer les connaissances sur la contamination des milieux, l’exposition de la population et les effets sur la santé, mais aussi de renforcer le contrôle des aliments, les mesures de prévention des expositions ou encore l’accompa-gnement des professionnels fortement impactés par cette pollution.
 
 <!-- p. 129 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 129 sur 277 -->
 
 Le plan chlordécone III 2014-2020 est piloté conjointement par le ministère chargé de la santé (DGS) et le ministère chargé des Outre-mer (DGOM).
 
@@ -3205,7 +3069,6 @@ La feuille de route pour la santé mentale et la psychiatrie lancée en 2018 por
 -Appui aux semaines d‘information en santé mentale et au développement des conseils locaux de santé mentale ; - Finalisation du « GPS anti-stigma » permettant ainsi d’outiller les acteurs qui interviennent dans le champ de la santé mentale, à mener des actions réellement efficaces dans la lutte contre la stigmatisa-tion des maladies mentales.
 
 <!-- p. 130 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 130 sur 277 -->
 
 ### Au titre de la promotion de la santé mentale et du repérage de la souffrance psychique
 
@@ -3226,7 +3089,6 @@ L’expérimentation de la prise en charge des thérapies non médicamenteuses e
 L’expérimentation « Ecout’émoi » a pour objectif principal de mieux repérer des jeunes de 11 à 21 ans pré-sentant des signes de souffrance psychique et de leur proposer une prise en charge adaptée et facilitée. Le dispositif prévoit une consultation médicale d’évaluation et la prescription d’un forfait de prise en charge au-près d’un psychologue libéral (sur la base d’un forfait de 12 séances pour le jeune et/ou les titulaires de l’auto-rité parentale).
 
 <!-- p. 131 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 131 sur 277 -->
 
 Le renforcement de la formation en santé mentale, pour les professionnels, et l’inclusion dans un parcours de soins, pour les jeunes, sont coordonnés par les Maisons des Adolescents (MDA) de chaque territoire concerné. Elle est menée dans les régions Ile-de-France, Grand Est et Pays de la Loire. Cette expérimentation intégrée dans les expérimentations dites « article 51 » est financé sur le FIR des trois régions concernées.
 
@@ -3260,7 +3122,6 @@ Pour répondre aux enjeux et dans le cadre de Feuille de route de la santé ment
 - Mettre en réseau les acteurs des champs social, médico-social et sanitaire pour apporter une réponse globale et pluridisciplinaire ou pluri professionnelle : il s’agit de sortir de la logique des organisations
 
 <!-- p. 132 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 132 sur 277 -->
 
 pour s’adapter aux besoins de la personne, ce qui revient à adapter l’offre d’accueil et d’accompagne-ment en fonction des besoins de la personne. Cette réponse doit être aussi globale que possible.
 
@@ -3271,7 +3132,6 @@ pour s’adapter aux besoins de la personne, ce qui revient à adapter l’offre
 -Les groupements d’entraide mutuelle, créés après la loi handicap 2005, sont des dispositifs souples, non soumis à orientation CDAPH, non médico-sociaux, où les personnes sont accueillies de manière inconditionnelle. Leur ’intérêt a été largement démontré. Ils voient aujourd’hui leur nombre fortement augmenter grâce à une politique volontariste du gouvernement, qui se traduit au niveau national. Il est à noter 3,1 M€ de mesures nouvelles en 2018 et la création de 39 GEM de plus qu’en 2017. Ils leur permettent de recréer du lien social, de sortir de chez soi, de s’investir dans un collectif à la mesure de leurs besoins et de leurs souhaits. Plus de 500 GEM sont recensés à ce jour. - Les médiateurs-pairs. Différentes expérimentations sont en cours sur le territoire national, portées par des acteurs de la santé mentale (FNAPSY, CHS, CCOMS, Université Paris VIII, DiHal…) pour des pu-blics divers, notamment en situation de précarité. Des outils et des guides ont été ou sont en cours d’élaboration, de même que des évaluations des expérimentations, afin d’appuyer le déploiement des médiateurs-pairs dans des dispositifs sanitaires, sociaux ou médico-sociaux. Le but étant qu’ils exer-cent dans les meilleures conditions, en toute sécurité et sérénité, et puissent apporter un réel service rendu aux personnes bénéficiaires de leurs interventions. C’est un chantier prioritaire identifié par la Délégation à la santé mentale et à la psychiatrie et annoncé au Comité national du 23 janvier 2020 afin de définir un cadre d’intervention national de la pair-aidance, - Les dispositifs d’emploi accompagné : Ce dispositif, piloté par la DGCS, permet l’accompagnement vers et dans l’emploi ordinaire des travailleurs reconnus handicapés tout au long du parcours profes-sionnel et offre également un soutien adapté aux besoins des employeurs. A cet effet, il combine un accompagnement médico-social et un accompagnement à visée d’insertion professionnelle des tra-vailleurs handicapés. Le dispositif est cofinancé par l’État, l’association générale du fonds pour l'inser-tion professionnelle des personnes handicapées (AGEFIPH) et le fonds d’insertion des personnes han-dicapées dans la fonction publique (FIPHFP). En 2020, les crédits inscrits au PLF sont portés de 7 M€ à 10 M€ conformément à la stratégie nationale pour l’autisme qui prévoit un doublement des crédits affectés à ce dispositif pour améliorer l’insertion et le maintien en emploi en milieu ordinaire des adultes autistes. Au 30 juin 2019, 1 992 personnes étaient entrées en emploi accompagné pour 685 employeurs. Les personnes avec des troubles psychiques, des déficiences intellectuelles ou des troubles du spectre autistique représentent 81% des personnes accompagnées au 30 juin 2019. - La possibilité d’un recours aux soins et aux aides pour tous est un objectif difficile mais ambi-tieux et légitime au regard de la souffrance des personnes. Il va nécessiter dans un premier temps de mieux connaitre et comprendre la diversité des situations et des publics concernés, afin d’y apporter des solutions adaptées. C’est pourquoi la HAS a inscrit cette question dans son programme psychiatrie et santé mentale 2018-2023, « Handicap psychique : prévention et réduction des situations de non recours aux soins et aux accompagnements ainsi que des risques de rupture dans les parcours de soins et de vie ». - Sur le champ de la lutte contre les exclusions, la commission « précarité et vulnérabilités » pilotée par la DGCS a lancé ses travaux en janvier 2019.  La prise en charge des publics en situation de précarité présentant des troubles en santé mentale est très complexe tant pour les professionnels des structures sociales que celles relevant du soin. Composés de professionnels mobilisés et intéressés, issus des trois secteurs, les travaux de la Commission visent à répondre à ces enjeux. La précarité ne désigne pas un public particulier avec des besoins spécifiques, mais plutôt des moments ou des lieux où les personnes atteintes de troubles psychiques sont plus vulnérables et où les personnes en situa-tion de précarité sont plus exposées aux troubles mentaux. Ces populations sont particulièrement vul-nérables à la segmentation des dispositifs, et plus généralement des politiques publiques, parce qu’elles cumulent les problématiques sociales, administratives et de santé. De ce fait, il importe moins de proposer des dispositifs spécifiques au sein du système de droit commun, mais plutôt d’appuyer les professionnels du sanitaire et du social (formation initiale, continue, croisée, groupe de travail...). Pour les personnes éloignées du système de santé, la médiation, notamment linguistique, apparait comme un levier à promouvoir afin de réduire les inégalités de santé. Les Projets territoriaux de santé mentale sont l’aboutissement de cette double logique de décloisonnement et de parcours. Le Tour de France de la Délégation ministérielle Santé mentale et psychiatrie a permis une rencontre avec les acteurs de terrain et de rappeler l’importance du lien avec les autres schémas de prise en charge des personnes les plus vulnérables. - Sur ce champ de lutte contre l’exclusion, la préservation de la citoyenneté active des personnes âgées et la lutte contre l’isolement social sont des priorités de la politique de prévention de la perte d’auto-nomie. La solitude et l’isolement social qui touchent encore plus de 1.2 millions de personnes de plus de 75 ans a pour répercussion des souffrances psychiques et la perte d’autonomie. Pour répondre à cet enjeu, deux objectifs ont été inscrit dans la stratégie de prévention de la perte d’autonomie 2020-2022, la lutte contre l’âgisme et l’inclusion des personnes dans la cité en encourageant le vieillissement actif et la mobilisation des bénévoles contre l’isolement social en favorisant l’engagement citoyen et solidaire des acteurs locaux. - Concernant le secteur de la protection de l’enfance et de la pédopsychiatrie, plusieurs initiatives sou-tenues par le Ministère sont lancées, notamment dans le cadre d’expérimentations financées par l’art 51 de la PLFSS 2018 et visant à l’organisation des soins psychiques et en psychomotricité auprès des enfants lorsque cela s’avère nécessaire.
 
 <!-- p. 133 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 133 sur 277 -->
 
 MESRI / DGESIP Les étudiants sont près de 20% à présenter les signes d’une détresse psychologique et 37% à présenter une période d’au moins deux semaines consécutives pendant laquelle ils se sont sen-tis tristes, déprimés, sans espoir, au cours des 12 derniers mois (ce dernier signe constituant le premier critère d’évaluation de l’épisode dépressif caractérisé ou majeur), 60,8% souffrent d’épuisement, 59,4% de stress, 45,4% de problèmes de sommeil. (Source enquête santé de l’obser-vatoire de la vie étudiante 2017).
 
@@ -3280,7 +3140,6 @@ Le repérage des étudiants en difficulté se fait bien quand le réseau social 
 Le programme de formation s’adresse dans un premier temps aux étudiants, dans une logique d’aide par les pairs. En 2019, PSSM France a formé 12 formateurs dans 4 universités. Ces formateurs ont engagé les formations des étudiants et les universités de Lorraine, Bordeaux, Clermont-Ferrand et Sorbonne Univer-sité. Les formations ont été interrompues pendant la période de crise sanitaire et un déploiement dans 8 universités est prévu en 2020.
 
 <!-- p. 134 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 134 sur 277 -->
 
 Le programme « premiers secours en santé mentale » a été financé en 2019 par les agences régionales de santé dans le cadre du fonds d’intervention régionale (50 000 euros par ARS). Ces fonds sont reconduits en 2020. Une convention est établie entre l’ARS et l’université.
 
@@ -3297,7 +3156,6 @@ Ces prestations sont associées à la prévention par des actions visant à renf
 - Le Centre national d’appui à la qualité de vie des étudiants en santé (CNA) a pour objectif d'améliorer le bien-être des étudiants, il développe une expertise, propose des recommandations, favorise l'échange des bonnes pratiques et leur évaluation. La DGESIP finance, par une convention avec l’université Paris Est Créteil, la création du site internet du CNA.
 
 <!-- p. 135 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 135 sur 277 -->
 
 ##### Actions et dépenses contribuant à la politique transversale :
 
@@ -3328,7 +3186,6 @@ La DPJJ se donne pour ambition de garantir la continuité du parcours éducatif 
 #### Elle positionne le service intervenant dans l’environnement naturel du mineur (service de milieu ouvert) comme garant de la cohérence de l’intervention éducative et affirme le nécessaire travail d’articulation entre
 
 <!-- p. 136 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 136 sur 277 -->
 
 les différents intervenants au bénéfice des jeunes confiés. Elle affirme, en outre, l’importance d’une gouver-nance rénovée et à ce titre confirme la place et le rôle des directions interrégionales (DIR) et territoriales (DT) dans le pilotage et la participation aux politiques transversales en faveur de la jeunesse dans les champs judi-ciaire, social ou éducatif.
 
@@ -3347,7 +3204,6 @@ La prise en compte de la santé mentale s’inscrit dans la démarche plus globa
 Dans le cadre du développement des liens avec les agences régionales de santé (ARS), des conventions sont signées dans la grande majorité des territoires entre les ARS et les DIRPJJ. Dans l’ensemble des conventions sont inscrites dans leurs priorités communes des actions dédiées à la prise en compte de la souffrance psy-chique et à la réduction du risque suicidaire. Elles comprennent toutes des objectifs de partenariats avec les maisons des adolescents, l’offre de soins pédopsychiatrique (service hospitalier, unité d’hospitalisation pour les adolescents, centre médico-psychologique, équipes mobiles) et de mise en place de commissions partena-riales « cas complexes ».
 
 <!-- p. 137 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 137 sur 277 -->
 
 La lutte contre le suicide des personnes détenues est une priorité de la politique menée par le ministère de la justice qui s’est traduite par la mise en place d’un plan national d’action de prévention du suicide des per-sonnes détenues en 2009. Pour répondre à cet enjeu, la PJJ porte un ensemble d’actions de prévention du suicide qui promeut une approche pluridisciplinaire et pluri institutionnelle, à la fois en milieu carcéral et en milieu ouvert, qui concerne à la fois les champs de la protection de l’enfance, de l’éducation, du judicaire, du médicosocial et de la santé. En complément de l’approche éducative, peuvent être notées des mesures sur les territoires, notamment :
 
@@ -3362,7 +3218,6 @@ Source des données : Parmi les jeunes suivis par la PJJ, figure une catégorie 
 Un état des lieux, réalisé en 2019 auprès des 9 directions interrégionales de la PJJ, a mis en évidence une insuffisance de structures d’accueil et de prises en charge adaptées dédiées aux adolescents présentant des troubles du comportement majeurs et récidivants, mais également la complexité des articulations avec le sec-teur pédopsychiatrique. Il met en lumière les difficultés rencontrées dans la mise en œuvre des prises en charge croisées entre la mesure judiciaire et la nécessité des relais de soins en pédopsychiatrie (service hospi-talier, unité d’hospitalisation pour les adolescents, centre médico-psychologique, équipes mobiles, maisons des adolescents …). Par ailleurs, l’étude médico-psychologique, menée par le Professeur Bronsard en centre éducatif fermé, met en exergue le taux important de jeunes présentant des troubles psychiques (46 %). La complexité de ces situations rend difficile la mise en œuvre des prises en charge croisées pour des jeunes ayant des mesures judiciaires et nécessitant des soins en pédopsychiatrie.
 
 <!-- p. 138 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 138 sur 277 -->
 
 Mode de calcul : Une convention triennale 2020/2022 avec l’association nationale des maisons des adoles-cents (ANMDA) est en cours d’élaboration (10 000 € par an). La PJJ bénéficie ainsi d’un soutien au sein du réseau des MDA qui permet de conforter les partenariats, afin d’inscrire les MDA parmi les « dispositifs res-sources », en particulier pour accompagner le personnel de la PJJ sur les situations complexes.
 
@@ -3389,7 +3244,6 @@ conseil départemental.
 SPF Santé mentale : Le programme Santé mentale repose sur trois axes de travail : - La promotion de la santé mentale positive avec des travaux sur le développement des compétences psy-chosociales chez les enfants et les jeunes et ceux sur les évaluations d’interventions probantes comme le programme (Unplugged) et le soutien à leur déploiement. Dans ce cadre, Santé publique France participe aux travaux de l’Education nationale autour du concept d’écoles bienveillantes. Un référentiel sur le dé-veloppement des compétences psychosociales à destination des partenaire institutionnels (en particulier les ARS) est en développement. L’évaluation du programme de prévention GBG en classe primaire a été repoussée au troisième trimestre. - La prévention du suicide avec l’évaluation du projet Vigilans qui consiste à rappeler les patients qui ont consulté aux urgences pour une tentative de suicide et le soutien aux opérateurs de la téléphonie santé ;
 
 <!-- p. 139 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 139 sur 277 -->
 
 -L’agence s’appuie sur des partenaires comme le Psycom pour diffuser une information validée et de bonne qualité sur la santé mentale.
 
@@ -3416,7 +3270,6 @@ La DPJJ a signé, en décembre 2018, la 1ère convention avec la Fédération Fr
 #### A la PJJ, les questions relatives à la sexualité sont très souvent abordées sous le prisme de l’infraction à carac-tère sexuel sur le versant auteur et le versant victime. Mais, les mineurs pris en charge par la PJJ sont avant
 
 <!-- p. 140 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 140 sur 277 -->
 
 tout des enfants comme les autres. Bien que leurs trajectoires plus complexes nécessitent une attention toute particulière, elles correspondent dans les grandes lignes aux problématiques de tous les autres enfants ; l’ado-lescence est bien une étape cruciale pour tous les mineurs dans le développement de la vie affective et sexuelle et plus largement dans le rapport aux autres. Cette période de la puberté, avec toutes les modifications phy-siologiques, biologiques, affectives, relationnelles, tient un rôle essentiel dans le développement de chacun et influe sur une grande part de la vie.
 
@@ -3439,7 +3292,6 @@ Concernant l’hépatite virale C, l’arrivée de nouveaux outils de préventio
 [^22]: 22 Ils présentent plus de 49 % des condamnés pour viol sur mineurs de moins de quinze ans. (Rapport d’information du Senat : protéger les mineurs victimes d’infractions sexuelles - 7 février 2018). 23 Données Ministère de l’Education Nationale.
 
 <!-- p. 141 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 141 sur 277 -->
 
 ### Les actions réalisées en 2020 En termes de santé sexuelle :
 
@@ -3454,7 +3306,6 @@ Concernant l’hépatite virale C, l’arrivée de nouveaux outils de préventio
 -Le Comité interministériel du Handicap a annoncé la mise en œuvre de 22 nouvelles mesures destinées à faciliter le quotidien des personnes handicapées, dont la création dans chaque ré-gion de centre de ressources « Vie intime, sexuelle et accompagnement à la parentalité » pour les personnes en situation de handicap, leurs proches et les professionnels. La mesure a fait l’objet d’un abondement d’un million € dans le FIR et un cahier des charges est en cours d’élaboration.
 
 <!-- p. 142 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 142 sur 277 -->
 
 ### Concernant les hépatites virales en 2020
 
@@ -3477,7 +3328,6 @@ Financé par le FIR : En matière de lutte contre le VIH et des hépatites viral
 -- La prévention des autres risques liés à la sexualité dans une approche globale de santé sexuelle, notamment par la prescription de contraception.
 
 <!-- p. 143 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 143 sur 277 -->
 
 S’agissant des modes d’action, les ARS présentent de manière générale comme axe de développement l’inten-sification des actions de prévention menées auprès des publics ciblés comme « à risque », à savoir les jeunes, homosexuels, migrants et personnes prostituées. Il s’agit de développer les actions au plus près de ces publics.
 
@@ -3508,7 +3358,6 @@ Dans ce contexte, les actions portées par le programme 137 apportent une spéci
 En outre, les actions financées par le programme 137 s’inscrivent en complémentarité des autres actions de santé sexuelle porté par le Gouvernement, notamment en terme de sensibilisation et d’information ; de sur-croit dans le contexte particulier, en 2020, de la crise sanitaire qui a impliqué l’engagement de tous les acteurs et de tous les dispositifs pour assurer la continuité des services rendus aux usagers et usagères.
 
 <!-- p. 144 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 144 sur 277 -->
 
 Enfin, le programme 137, grâce à ses crédits leviers, permet d’impulser des travaux sur de nouveaux sujets. C’est par exemple le cas en matière de précarité menstruelle.
 
@@ -3541,7 +3390,6 @@ Les crédits sont désormais délégués, sous l’autorité du préfet de régi
 L’évolution du dispositif permet d’enrichir le cadre du dispositif et la qualité des informations délivrées.
 
 <!-- p. 145 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 145 sur 277 -->
 
 Agréés par le Préfet, les EICCF doivent dorénavant proposer obligatoirement l’intégralité des missions fixées par le décret du 7 mars 2018 (informations sur les droits liés à la personne en matière de santé sexuelle et de sexualité, entretiens préalables à l’interruption volontaire de grossesse, éducation à la vie affective, relation-nelle et sexuelle dans une approche globale, neutre et bienveillante, promotion de l'égalité entre les filles et les garçons et entre les femmes et les hommes, etc.).
 
@@ -3566,7 +3414,6 @@ L’association fibrome France devrait actualiser un outil de communication et �
 - Expérimentation précarité menstruelle 300 000 € du programme 137 sont dédiés en 2020 à la mise en place d’une expérimentation de mise à dispo-sition de protections menstruelles dans les établissements scolaires. Cette expérimentation de lutte contre la précarité menstruelle, lancée conjointement par le ministère de l’éducation nationale et de la jeunesse, vise à mettre à disposition gracieusement des protections périodiques dans les établissements scolaires du second degré pour l’année scolaire 2020-2021. Les enjeux de cette expérimentation relèvent des champs de l’éducation à la santé (en particulier de l’éduca-tion à la sexualité), de la justice sociale (précarité) et de la déconstruction des préjugés.
 
 <!-- p. 146 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 146 sur 277 -->
 
 Source des données : Réponse après analyse aux demandes de subventions des associations ; plusieurs s’ins-crivent dans des CPO. SPF Poursuite des actions de prévention et de promotion de la santé sexuelle
 
@@ -3582,7 +3429,6 @@ Pour chacun de ces axes sont développées des activités de surveillance (épid
 - « Amélioration de la santé reproductive » : l’action menée par Santé publique France repose sur le principe que la contraception la plus efficace doit être choisie selon les besoins de chaque femme dans le dialogue avec le médecin. A cette fin, elle anime le site « choisir sa contraception » qui a été enrichi en 2020 avec la mise en ligne d’un outil d’aide au choix contraceptif pour les femmes. Cette année, l’accent a été mis sur la contraception d’urgence (CU) suite à la publication des données du
 
 <!-- p. 147 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 147 sur 277 -->
 
 Baromètre santé 2016 qui ont montré que si les jeunes avaient une bonne connaissance de la CU, elles n’en maitrisaient souvent pas les conditions d’utilisation.
 
@@ -3607,7 +3453,6 @@ En santé physique et mentale au travail, la gendarmerie nationale est très att
 - Les instances représentatives des personnels militaires et civils en SST auxquelles s’ajoute la chaîne de concertation pour les militaires.
 
 <!-- p. 148 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 148 sur 277 -->
 
 2/ Sur l’aspect prévention des risques psychosociaux. Le dispositif de prévention des risques psychosociaux et d’amélioration de la qualité de vie au travail repose sur la commission nationale de prévention (CNP) au niveau central, et 52 commissions locales de prévention (CLP) présentes au sein de l’ensemble des formations administratives. La section qualité de vie au travail (DPMGN/SDAP/BSST/SQVT), est chargée de participer à la conception et à l’animation de la politique de prévention des RPS et d’amélioration de la QVT. L‘objectif est d’identifier les situations professionnelles fragilisantes auxquelles sont exposés les personnels afin de mettre en œuvre des mesures préventives pour supprimer/réduire leur exposition et les impacts potentiels sur leur santé. Ces mesures sont inscrites dans un plan de prévention des RPS et font l’objet d’un suivi et d’une mise à jour annuelle. Un bilan de ces travaux sera présenté dans le cadre de 9 journées régionales organisées sur l’ensemble du territoire au second semestre 2020 au profit des CLP.
 
@@ -3621,7 +3466,6 @@ Tous ces acteurs et, en premier lieu les personnels directement impliqués, part
 - La valorisation financière est réalisée en coûts moyens complets sur la base des effectifs agissant en faveur de la politique transversale. Ils sont obtenus à partir des dépenses de personnel auxquelles sont ajoutés, sur une base forfaitaire par ETPT, des coûts de fonctionnement et des crédits d’investissement tels que définis par l’exécution 2019, la LFI 2020 et le PLF 2021.
 
 <!-- p. 149 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 149 sur 277 -->
 
 - Concernant la santé et la sécurité au travail, les ETPT correspondent aux effectifs employés de la gendarmerie en qualité de psychologues conseillers techniques et à ceux officiant dans ses services de santé ainsi que dans les sections « Santé et sécurité au travail » de l’échelon central et des échelons régionaux. La mise en œuvre d’une politique de prévention efficace nécessite un accompagnement des échelons locaux. En complément, le recrutement de personnels disposant de compétences solides en SST, formées aux spécificités de l’institution est un préalable indispensable.
 
@@ -3650,7 +3494,6 @@ L’action 01 du programme 111 regroupe l’ensemble des actions ministérielles
 La contribution du programme 111 à la politique transversale de prévention est inscrite dans l’action 01 du programme : « santé et sécurité au travail ». Les dépenses qui y sont consacrées concernent :
 
 <!-- p. 150 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 150 sur 277 -->
 
 Le financement de conventions d’études et de recherche conclues par l’administration centrale ou les services déconcentrés avec des organismes ayant un rôle d’appui des pouvoirs publics dans le domaine de la santé et la sécurité au travail (organismes certificateurs ou organismes compétents en matière de santé et sécurité).
 
@@ -3683,7 +3526,6 @@ Le financement du fonds d’amélioration des conditions de travail (Fact), dont
 Il s’agit du seul dispositif d’aide aux entreprises et aux branches professionnelles du ministère du travail en matière de santé et sécurité au travail.
 
 <!-- p. 151 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 151 sur 277 -->
 
 La gestion de ce dispositif est déléguée à l’Anact. La mobilisation du Fact permet de toucher spécifiquement les petites et moyennes entreprises et les très petites entreprises (TPE-PME) qui sont les cibles prioritaires des politiques de prévention des risques professionnels, de la qualité de vie au travail et de la prévention de l’usure professionnelle et du maintien en emploi.
 
@@ -3710,7 +3552,6 @@ Les travaux de recherche et d’observatoire qu’elle mène ou finance, ainsi q
 \1. Soutien aux registres de morbidité 2. Soutien et développement du registre national des causes de décès et de la certification électro-nique des décès 3. Soutien aux grandes enquêtes en population (cohortes) 4. Épidémies : Développement de l’étude EpiCov et soutien au projet SAPRIS
 
 <!-- p. 152 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 152 sur 277 -->
 
 \5. Expertises collectives sur des thématiques de santé publique 6. Étude de l’exposome de la population française, lien avec la santé et aspects méthodologiques 7. Liens entre changement climatique et santé des populations 8. Appels à projets en santé publique de l’IReSP (Institut pour la Recherche en Santé Publique)
 
@@ -3725,7 +3566,6 @@ Ces actions viennent en complémentarité des recherches menées dans les unité
 3) Les cohortes jouent un rôle majeur dans le monde de l'épidémiologie et de la santé publique, notam-ment à des fins de recherche et surveillance. Ce sont des outils d'observation couvrant des pans de la po-pulation générale ou de populations spécifiques (patients atteints d'une maladie ou d'une affection parti-culière, nouveau-nés, sujets âgés, etc.) et qui soutiennent la recherche biologique, médicale, environne-mentale, de santé publique et en sciences sociales. Le Plan Investissement d’Avenir a permis la constitution de grandes cohortes nationales, de qualité reconnue, sur des thématiques diverses, comme les cancers du sein ou de la vessie, les cancers de l’enfants, d’insuffisance rénale chronique, d’infection par le virus de l’hépatite B, de désordres bipolaires et schizophrénie, ou encore de maladies rares. D’autres cohortes ont été constituées en population générale, voire sur plusieurs générations familiales, ou chez des enfants. Les informations collectées peuvent provenir à la fois de questionnaires sociodémographiques, comportemen-taux et cliniques, de mesures de caractéristiques physiques, biomédicales, psychométriques ou/et d’atti-tudes, d’examens cliniques et paracliniques, et de prélèvements biologiques. L’intérêt des cohortes est grand pour la surveillance, la connaissance, le suivi et l’évaluation des actions dans le domaine de la santé, pour mieux comprendre les conditions d’émergence et d’évolution des maladies et produire des connais-sances nouvelles indispensables à leur prévention et à leur prise en charge.
 
 <!-- p. 153 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 153 sur 277 -->
 
 4) Sous l’impulsion et avec le soutien de l’IT Santé publique, deux grandes études nationales sur l’épi-démie SARS-CoV-2 ont été lancées au printemps 2020 afin de décrire la prévalence de l’exposition au virus, la santé et les conditions de vie durant la période de confinement et au-delà : SAPRIS, qui s’appuie sur quatre grandes cohortes existantes (Constances, Elfe, E3N-E4N, Nutrinet), et EpiCOV, une cohorte repré-sentative s’appuyant sur la base des foyers de l’Insee, visant notamment à décrire finement la situation sanitaire et sociale et la fréquence de l’infection à l’échelle de chaque département. Plusieurs objectifs de ces programmes répondent à des axes de politiques transversales (incidence des symptômes du Covid-19 et d’autres problèmes de santé, recours ou le renoncement aux soins pour d’autres pathologies, la percep-tion du risque pour soi-même et en général, les effets des mesures de prévention sur la vie quotidienne, les relations sociales et le travail, ainsi que la prise en charge des enfants). Ces projets doivent continuer à être soutenus et accompagnés sur les prochaines années pour connaître les conséquences à long terme de l’in-fection par SARS-CoV-2, permettre la surveillance de l’infection et, en collaboration avec les agences sani-taires concernées, permettre de valider un système réactif de surveillance épidémique à l’échelle du terri-toire.
 
@@ -3736,7 +3576,6 @@ Ces actions viennent en complémentarité des recherches menées dans les unité
 [^24]: 24 « La politique de santé comprend : 1° La surveillance et l'observation de l'état de santé de la population et l'identifica-tion de ses principaux déterminants, notamment ceux liés à l'éducation et aux conditions de vie et de travail. L'identifica-tion de ces déterminants s'appuie sur le concept d'exposome, entendu comme l'intégration sur la vie entière de l'en-semble des expositions qui peuvent influencer la santé humaine ; » (code de Santé publique)
 
 <!-- p. 154 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 154 sur 277 -->
 
 7) Le changement climatique (CC, ou changement global) constitue un défi planétaire complexe qui per-turbe les équilibres et le fonctionnement de l'écosystème planétaire et menace de nombreux comparti-ments de l'environnement et des sociétés humaines. Du fait des conséquences globales attendues à court et long terme et des intérêts politiques et économiques majeurs en jeu, il est crucial que la science joue un rôle central dans l'identification des perturbations induites et des solutions à apporter à ce problème. Le CC a et aura des impacts majeurs sur la santé, via la modification des températures (beaucoup de scénarios prédisent, pour la France autour de 2100, une forte intensification des vagues de chaleur, avec, pour l’été, des maxima dépassant de 6 à 13°C les maxima historiques), la montée du niveau des océans, la modification de la répartition de l’aire de vie des vecteurs de maladies infectieuses et de la biodiversité… Étant donné que les principaux secteurs émetteurs de gaz à effet de serre (transport, agriculture, production d’énergie) sont liés à des facteurs de risque majeurs pour la santé (activité physique, alimentation, exposition aux polluants atmosphériques…), les mesures d’adaptation et de lutte contre le CC constituent une opportunité unique d’améliorer la santé publique tout autant qu’un risque de la détériorer. En effet, de nombreuses stratégies de lutte contre le Changement climatique pourraient avoir des co-bénéfices conséquents pour la santé, en permettant une augmentation de l’activité physique, une amélioration de l’alimentation et une diminution des émissions de particules fines et autres produits de combustion des énergies fossiles. Elles pourraient aussi contribuer à la réduction des inégalités sociales entre pays, en favorisant les solutions les plus équitables. Un enjeu majeur est donc que la question de la santé des populations soit placée au premier plan dans ce processus d’adaptation et de lutte contre le Changement global. Ceci implique des efforts de surveillance et de recherche conséquents.
 
@@ -3749,7 +3588,6 @@ Concernant les registres, les dépenses sont fléchées vers le fonctionnement d
 Des investissements importants vont pourtant être nécessaires auprès de nombreux registres afin de les mettre en conformité avec les règlements sur la protection des données personnelles, développer des pas-serelles entre registres isolés, consolider des postes et des carrières ou encore assurer une visibilité forte, tout cela en lien avec les propositions faites dans le rapport remis par l’ITMO Santé publique aux directions générales de la santé et de la recherche et de l’innovation. Cette politique autour des registres devra éga-lement intégrer les registres de maladies rares qui sont actuellement des outils bénéficiant d’un soutien plus limité, qui devront s’articuler avec les initiatives maladies rares déjà existantes (BDMR, plateforme Ra-DiCo…).
 
 <!-- p. 155 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 155 sur 277 -->
 
 L’ensemble des besoins de fonctionnement pour le CépiDC et le déploiement de l’application CertDC néces-siteront des investissements humains et matériels de l’ordre de 3 à 3,5 M€/an.
 
@@ -3776,7 +3614,6 @@ France Cohortes ambitionne d’aider et pérenniser les grandes infrastructures 
 - Un soutien règlementaire et administratif depuis la conception jusqu’à la fin du suivi de la cohorte (auto-risations réglementaires CNIL, CPP… appui au développement de plans de partage des données, déve-loppement des partenariats industriels via Inserm Transfert…).
 
 <!-- p. 156 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 156 sur 277 -->
 
 Le système informatique de France Cohortes a commencé à se déployer en 2020, et les premières cohortes intégreront l’unité en 2021, avec la volonté d’accueillir une douzaine de cohortes d’ici à 2024, dont celles soutenues par le PIA, et d’offrir ses services à l’ensemble de la communauté des cohortes des porteurs du projet.
 
@@ -3790,7 +3627,6 @@ Le système informatique de France Cohortes a commencé à se déployer en 2020,
 Précisions méthodologiques Il a d’abord été fait appel à l’Institut thématique Inserm santé Publique afin de circonscrire le périmètre des actions Inserm dans le cadre de la prévention en Santé Publique et ainsi nourrir l’approche littéraire deman-dée. Sur cette base, ces informations littéraires ont été recoupées avec les données financières présentes dans l’outil financier INSERM Safir, et son outil de pilotage financier et comptable BIapps, afin d’en connaître l’exé-cution 2019. Enfin, les prévisions sur les années à venir ont été déterminées sur la base des conventions, documents et données financières à notre disposition. Mode de calcul : Comme exprimé ci-dessus, une fois les projets/actions identifiés, les données financières ont été extraites des outils financiers Inserm afin d’en connaître la consommation en AE/CP, l’origine financière des financements attachés (Subvention d’État ou Ressources propres), ainsi que le financeur.
 
 <!-- p. 157 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 157 sur 277 -->
 
 L’Institut thématique de santé publique de l’Inserm va continuer de soutenir le fonctionnement, la structu-ration et la valorisation d’outils générant des données de qualité et plus puissance que des bases de don-nées recueillies à d’autres fins et juxtaposées par couches, dans des environnements dédiés à la recherche.
 
@@ -3821,7 +3657,6 @@ Le dimensionnement de cette action sera fait lors de la préparation de notre bu
 Le plan national maladies rares prévoit d’ajouter une 6ème maladie aux maladies dont le dépistage est organisé au plan national : le déficit en MCAD. L’organisation de ce nouveau dépistage a nécessité au cours de la période 2019-2020 l’équipement des centres régionaux du dépistage néonatal en appareils spécifiques et dédiés : les spectromètres de masse en tandem. Dix-sept sont en cours d’installation dans 12 régions pour assurer une couverture totale des besoins et permettre la mise en œuvre du nouveau dépistage au 1er décembre 2020.  La mise en œuvre de ce nouveau dépistage permettra d’identifier précocement les nouveau-nés porteurs de cette maladie et de les prendre en charge, prévenant ainsi les complications graves de la maladie. La maladie peut en effet, faute de dépistage, se manifester très tôt après la naissance par des crises d’hypo-glycémie ou à l’occasion d’une infection banale. Les crises peuvent conduire au coma voire au décès ou laisser des séquelles graves. Si la maladie est dépistée, il est possible de prévenir ces complications graves grâce à une alimentation bien contrôlée en évitant les périodes de jeûne prolongé. La prévalence du déficit en MCAD (nombre de cas dans une population donnée à un moment précis) est comprise entre 1/8 000 et 1/25 000 dans les pays européens. L’accompagnement de ce projet a conduit à la délégation par la DGOS de finance-ments issus de l’ONDAM sanitaire (financement FIR et AC) à l’appui de deux types de mesures :
 
 <!-- p. 158 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 158 sur 277 -->
 
 - Le soutien à l’acquisition d’appareils de spectrométrie de masse, appareils requis pour la réalisation de ce dépistage, à hauteur d’un montant total de 5,096 M€ sur la période 2019-2020 - La mise en œuvre du nouveau dépistage à partir du 1er décembre 2020 conduira à la délégation à partir de cette date d’un financement de l’activité réalisée qui s’élèvera à hauteur d’1,9 M€ annuels.
 
@@ -3842,7 +3677,6 @@ Dans chaque région, le dépistage néonatal est assuré par un centre de dépis
 Source des données : Bilan 2019 de la COG - États financier des ARS et rapport d’activité du FIR MSS / DGOS L’allaitement à la naissance et au cours des premiers mois de la vie du nouveau-né présente des bienfaits aujourd’hui démontrés et conformément aux recommandations de la HAS ainsi que des actions du plan natio-nal nutrition santé 2019-2023 (PNNS4), cette pratique fait l’objet d’actions de formation des professionnels hospitaliers et d’information des familles.
 
 <!-- p. 159 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 159 sur 277 -->
 
 La technique « peau à peau », intégrée dans les soins de développement, permet de procurer aux nouveau-nés, notamment de petits poids ou nés prématurément, l'environnement sensoriel optimal à leur développe-ment et de favoriser les liens de parentalité et est soutenue au plan national et intégrée dans les pratiques des professionnels des maternités, notamment au travers des recommandations de la HAS25.
 
@@ -3871,7 +3705,6 @@ riode périnatale et a pour mission d’accompagner au niveau inter-régional, y
 [^25]: 25 Fiche mémo HAS « Accueil du nouveau-né en salle de naissance », issue de la recommandation de bonne pratique « Accouchement normal : accompagnement de la physiologie et interventions médicales », décembre 2017. Recommandations de la HAS, « Qualité et sécurité des soins dans le secteur de naissance », mars 2014
 
 <!-- p. 160 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 160 sur 277 -->
 
 ### certains publics fragiles comme les femmes en situation de vulnérabilité et de précarité et les enfants vulnérables. ➢ La dématérialisation du carnet de santé de l’enfant
 
@@ -3894,7 +3727,6 @@ Enfin, des crédits sont alloués par la DGS à l’association SPARADRAP qui pe
 SPF a une approche originale visant à soutenir les parents et futurs parents dans une période particulière de leur vie afin de faire de cette période une opportunité pour adopter des comportements plus favorables à la santé. Il s’appuie sur des données scientifiques issues de la littérature et de la surveillance et ainsi que sur les données issues d’études psycho-comportementales. L’approche populationnelle qu’il privilégie permet de cibler les actions : l’Agence soutient ainsi les actions dé-veloppées par la PMI, notamment les interventions précoces à domicile avec une évaluation de l’intervention Panjo (promotion de la santé et de l’attachement des nouveau-nés et de leurs jeunes parents : outils de ren-forcement des services de protection maternelle et infantile). Dans le cadre du soutien à la parentalité, l’Agence évalue des interventions qui s’adressent à des enfants plus âgés et à leurs parents et a noué un par-tenariat avec le site Mpédia géré par l’Association française des pédiatres ambulatoires afin de développer une rubrique parentalité.
 
 <!-- p. 161 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 161 sur 277 -->
 
 Le site Agir pour bébé a été créé à la suite de la saisine interministérielle du 8 juin 2018, il s’appuie sur la connaissance des besoins fondamentaux de l’enfant pour développer une information relative aux enjeux de promotion de la santé dans cette population :
 
@@ -3917,7 +3749,6 @@ Elle réalise des interventions éducatives collectives auprès de jeunes mineur
 Source des données : En 2018, 35 CPAM ont conventionné avec les services de la PJJ, ce partenariat est actuel-lement couvert à environ 30 %, la volonté des 2 parties est de couvrir jusqu’à 100 % du territoire. Le parcours santé jeunes, proposé dans les CPAM, fait partie d’un dispositif large « PLANIR », pas uniquement réservé aux jeunes pris en charge par la PJJ, qui a la volonté d’accompagner les populations fragiles vers leurs droits et à travailler sur le renoncement aux soins… L’examen de prévention permet d’aborder de façon neutre les diffé-rentes thématiques avec les jeunes. Il répond à des objectifs de santé publique : faire le point avec la personne sur son état de santé, réaliser des tests de dépistage en fonction de l’âge, des antécédents pour les mineurs, regarder les problématiques priori-tés (addiction, santé mentale, santé sexuelle, nutrition et prévention de la « mal bouffe »), s’inscrire dans un parcours de soins, notamment en développant des partenariats (CJC ANPAA...). Ce dispositif est une aide dans l’accompagnement éducatif vers un changement de comportement, une prise de conscience de sa santé, de l’intérêt du bien-être.
 
 <!-- p. 162 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 162 sur 277 -->
 
 Mode de calcul : L’étude de prévalence sur la santé des jeunes est sur un financement tripartite. Le montant global estimé est de 551 564 € pour 2 500 enquêtés. Les quotes-parts financières seront les suivantes : 130 000 € pour la DGS ; 291 564 € pour la DPJJ ; 130 000 € pour la MILDECA.
 
@@ -3944,7 +3775,6 @@ Corriger les inégalités et garantir pour tous les meilleures chances face à l
 En cohérence avec ces objectifs et dans le cadre de conventions pluriannuelles, la direction générale de la santé (DGS) soutient des associations et structures têtes de réseau qui contribuent notamment à l’observation des problématiques de santé auxquelles sont confrontées ces populations et à la mise en place d’outils et démarches favorisant leur accès à la prévention et aux soins.
 
 <!-- p. 163 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 163 sur 277 -->
 
 ### Ces partenariats nationaux permettant de relayer les politiques nationales et de les adapter con-cernent les opérateurs suivants :
 
@@ -3967,7 +3797,6 @@ En cohérence avec ces objectifs et dans le cadre de conventions pluriannuelles,
 -La promotion de l’interprétariat professionnel par téléphone comme outil de communication utile aux professionnels de santé recevant des personnes pas ou insuffisamment francophones en centres de dépistage ou en consultations de maladies infectieuses, en leur facilitant le recours, en aidant à le faire connaître et en formant des interprètes, - Le soutien au recours aux interprètes professionnels par des centres de soins qui représentent la porte d’entrée à la prévention et aux soins pour des étrangers primo arrivants, en leur permettant d’aborder systématiquement dans leurs consultations les questions de prévention, de dépistage et de diagnostic relatives au VIH, IST, tuberculose et hépatites.
 
 <!-- p. 164 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 164 sur 277 -->
 
 ### La Cimade pour :
 
@@ -3990,7 +3819,6 @@ Lors du comité interministériel de sécurité routière du 9 janvier 2018, le 
 Conformément au décret n° 2018-487 du 15 juin 2018, cette mesure est devenue effective le 1er juillet 2018.
 
 <!-- p. 165 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 165 sur 277 -->
 
 Parallèlement, le gouvernement a souhaité améliorer la prise en charge sanitaire et médico-sociale des acci-dentés de la route en abondant le Fonds d'investissement pour la modernisation des structures sanitaires et médico-sociales (FMESPP), du surplus des recettes radars perçues par l'État lié à l'abaissement des vitesses maximales de 90 à 80 km/h depuis le 1er juillet 2018.
 
@@ -4021,7 +3849,6 @@ Trois autres actions du programme police nationale contribuent d’autre part de
 - Et l’action 6 « Commandement, ressources humaines et logistique ». Les crédits dédiés à la politique transversale par le programme 176 correspondent à une partie des actions 02 « Sécurité et paix publiques », 03 « Sécurité routière », 05 « Missions de police judiciaire et concours à la justice » et 06 « Commandement, ressources humaines et logistique ». La valorisation financière est réalisée en coûts moyens complets sur la base des effectifs agissant en faveur de la politique transversale. Ils sont obtenus à partir des dépenses de personnel, auxquelles sont ajoutés les coûts de fonctionnement et les crédits d’investissement. Les crédits consacrés à cette politique transversale correspondent :
 
 <!-- p. 166 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 166 sur 277 -->
 
 -Aux effectifs et aux moyens de la direction centrale de la sécurité publique (DCSP) agissant contre les trafics de produits stupéfiants et les conduites addictives (actions de prévention et de formations anti-drogue, lutte contre les infractions à la législation sur les stupéfiants, contrôles routiers relatif à l’imprégnation alcoolique et à l’usage de stupéfiants, contrôles des débits de boissons, unités cynophiles) ; - Aux effectifs et aux moyens de la direction centrale de la police judiciaire (DCPJ), chargée de la lutte contre la criminalité organisée et plus spécifiquement la lutte contre le trafic de produits stupéfiants ; - Aux effectifs et aux moyens de la direction centrale des compagnies républicaines de sécurité (DCCRS) mobilisés dans la répression et la prévention des infractions à la législation des stupéfiants et des infractions d’alcoolémie ; - Aux effectifs et aux moyens de la direction de la coopération internationale (DCI) contribuant à la coopération internationale en matière de lutte contre le narcotrafic ; - Aux effectifs et aux moyens de l’institut national de la police scientifique (INPS) mobilisés sur les activités analytiques relatives aux stupéfiants ; Sont également valorisées les conventions de service passées depuis 2017 entre l’État et des associations de médecins afin de faire réaliser les examens médicaux des personnes majeures auteurs d’ivresses publiques et manifestes (IPM) dans les locaux des commissariats et hôtels de police. Ce dispositif permet d’éviter une mobilisation des effectifs de police pour accompagner les contrevenants aux services d’urgences des hôpitaux et réaliser l’examen médical obligatoire.
 
@@ -4036,7 +3863,6 @@ Cette mission « sécurité routière » comprend :
 - La surveillance, le contrôle et la régulation, qui concerne les interventions consécutives à des accidents de la route et les contrôles routiers (vitesse, alcoolémie, conduite sous l’emprise de stupé-fiants, port de la ceinture, téléphones portables).
 
 <!-- p. 167 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 167 sur 277 -->
 
 L’action répressive des services de police est axée sur les priorités nationales (alcool, produits stupéfiants, vitesse), qu’il s’agisse de contrôles réalisés d’initiative par les services locaux ou d’opérations coordonnées de plus grande envergure.
 
@@ -4057,7 +3883,6 @@ Parmi les actions menées au niveau central, en lien avec la CNAM et la DSR dans
 Elle participe, par ailleurs, aux actions concourant à la mobilisation des branches professionnelles identifiées comme prioritaires car particulièrement concernées par le risque (rencontre des organisations profession-nelles, formalisation de leur engagement dans une charte).  Les services déconcentrés du ministère du travail sont également mobilisés : dans le cadre des dialogues de gestion, la DGT a demandé aux services de contrôle de s’assurer systématiquement de la prise en compte du risque routier professionnel dans le document unique d’évaluation des risques lors de contrôles des entreprises du secteur du transport routier.
 
 <!-- p. 168 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 168 sur 277 -->
 
 Une attention particulière a été apportée à la bonne coordination des actions menées par les différents acteurs de prévention au niveau local, à travers notamment la publication, en janvier 2019, de l’instruction interminis-térielle DGT/DSR du 17 décembre 2018 visant à coordonner les actions menées ou à venir et de stimuler la mise en place de partenariats au niveau local. Enfin, la DGT participe aux actions de sensibilisation et de mo-bilisation des entreprises menées par la DSR.
 
@@ -4084,12 +3909,10 @@ Il s’agit particulièrement de développer le signalement et les vigilances vi
 En vertu de l’article 16-1 de la loi du 30 septembre 2020 relative à la liberté de communication, le CSA est sollicité dans le cadre du plan de diffusion des alertes sanitaires dans les médias audiovisuels. Il a pour mission de veiller, auprès des services audiovisuels concernés, à la bonne diffusion des messages de sensibilisation et de prévention du ministère chargé de la santé. A la suite de chaque alerte, il évalue le suivi par les éditeurs de leur obligation légale.
 
 <!-- p. 169 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 169 sur 277 -->
 
 La programmation des alertes sanitaires consiste en la diffusion d’un court spot TV ou d’un message radiopho-nique rappelant les risques encourus durant une période d’épidémie, de canicule ou de grand froid, les pré-cautions à prendre et les gestes à suivre en cas de danger. Cet exercice est amené à être renouvelé par les diffuseurs chaque année ou en cas de situation exceptionnelle, selon une procédure précise. Au niveau national, France Télévisions (art. 51 du cahier des charges de France Télévisions), les télévisions hertziennes privées et Radio France (art. 11 du cahier des charges de Radio France) sont tenues de diffuser des messages sanitaires. Les radios privées et les télévisions non hertziennes, bien que non soumises au dispositif, sont invitées à y contribuer sur la base du volontariat. Le CSA mobilise également des médias locaux : chacun des 16 comités territoriaux de l’audiovisuel (CTA) ré-partis dans les régions transmet les coordonnées des radios et des télévisions locales autorisées dans leur ressort aux ARS, afin qu’elles leur relaient les spots sanitaires à diffuser. Généralement, le nombre de messages quotidiens est fixé par le Conseil à six et les messages doivent être mis à l’antenne avec une régularité horaire, deux le matin, deux le midi et deux le soir, aux emplacements permettant l’exposition la plus large possible et hors écran publicitaire sur les antennes. La contribution du CSA participe au plan de protection de santé publique. En tant qu’interlocuteur privilégié des médias audiovisuels, le Conseil permet la meilleure interaction entre le Ministère et les acteurs média-tiques relayant massivement les informations officielles sur les gestes à adopter en période d’épidémie, de canicule ou de grand froid. Conformément à l’article 16-1 de la loi n° 86-1067 du 30 septembre 1986, le CSA fixe les conditions de diffusion de messages d’alerte sanitaire à la télévision et à la radio. Avant tout déclenchement d’une alerte, les services du Conseil reçoivent, par l’intermédiaire de la Délégation à l’information et à la communication du ministère de la santé (DICOM) des données sur la situation épidémiologique ou des informations météorologiques, four-nies par le ministère chargé de la santé au moment de l’alerte. Le CSA est également informé, via un lien de téléchargement, des spots qui devront être diffusés en cas de déclenchement d’une alerte. Après avoir été sollicité, le Conseil transmet à la DICOM la liste opérationnelle des personnes à contacter au sein des entre-prises audiovisuelles en cas de déclenchement d’une alerte. Lors du déclenchement d’une alerte, récurrente ou exceptionnelle, la DICOM informe les services du Conseil puis les éditeurs du déclenchement d’une alerte et du type de médias concernés pour la diffusion (télévision et / ou radio). Elle transmet une copie de la saisine du ministre chargé de la santé ou du directeur général de la santé visant à indiquer le déclenchement d’une alerte. Les services du Conseil envoient un courriel de mobilisation aux diffuseurs concernés en les informant que les spots à diffuser seront envoyés par le ministère. Il peut s’agir de spots TV, de spots radio ou des deux, qui sont visionnés et / ou écoutés au préalable par les services du Conseil pour avis. Par ailleurs, les modalités de diffusion des spots sont précisées. La DICOM contacte ensuite les diffuseurs et les invite à télécharger les spots à diffuser via un lien de téléchargement. Pour sécuriser le dispositif, les médias sont invités à contacter la DICOM par retour de courriel pour en confir-mer la bonne réception. Parfois, à la demande de la Direction générale de la santé, le Conseil peut inviter les diffuseurs à faire leurs meilleurs efforts pour anticiper ou compléter la diffusion des spots TV et radio envoyés par Santé Publique France, en diffusant sur les antennes (par exemple dans les journaux d’information et les bulletins météorologiques) des messages spécifiques de prévention. Dès le retour à une situation normale, la DICOM adresse un courrier électronique aux diffuseurs (en mettant en copie les services du Conseil) pour les informer de la levée du dispositif.
 
 <!-- p. 170 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 170 sur 277 -->
 
 ### SPF La contribution de SpF à la lutte contre la Covid-19. SpF a conduit des études de santé publique en lien avec la Covid-19.
 
@@ -4117,7 +3940,6 @@ L’objectif était aussi d’aider les populations à mieux vivre la situation 
 [^26]: 26 https://www.santepubliquefrance.fr/presse/2020/confinement-quelles-consequences-sur-les-habitudes-alimentaires
 
 <!-- p. 171 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 171 sur 277 -->
 
 ### Outils de prévention du coronavirus pour les professionnels et le grand public
 
@@ -4152,7 +3974,6 @@ Ils s’adressent aux publics vulnérables, notamment aux personnes qui vivent e
 -Aux effectifs et aux moyens de la direction centrale de la sécurité publique (DCSP) et de la préfecture de police. - La police nationale apporte son appui aux services de contrôle spécialisés (autorités sanitaires et de répression des fraudes) dans le cadre de la répression des délits définis par le code pénal en matière d’hygiène et de santé publique (obstacles ou entraves aux fonctions des agents en charge des con-trôles, inexécution de mesures administratives, violation de la réglementation relative aux médica-ments ou aux denrées alimentaires, falsifications, etc.).
 
 <!-- p. 172 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 172 sur 277 -->
 
 -En 2019, 342 atteintes à l’hygiène et à la salubrité ont été relevées par les services de police en France métropolitaine.
 
@@ -4181,7 +4002,6 @@ Le bilan (arrêté au 11 mai) des gardes à vue et mis en cause pour le délit d
 -5 114 690 personnes dont 445 033 verbalisées pour déplacement sur la voie publique en dehors de cinq cadres prévus ; - 40 418 établissements dont 1 943 verbalisés pour non justification d’une autorisation d’ouverture.
 
 <!-- p. 173 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 173 sur 277 -->
 
 ### 3.1.35. TROUBLE SENSORIEL MSS / DSS - CNAM
 
@@ -4206,7 +4026,6 @@ La perception favorable de l’extension des obligations vaccinales dans la popu
 Le bilan inédit effectué couvre plusieurs années avant la mise en place de l’extension des obligations vaccinales (bilan 2012-2017 publié en juin 2019) et la première année de mise en œuvre (2018), afin de permettre des comparaisons dans le temps. Les résultats de ces analyses de pharmacovigilance confirment la sécurité d’emploi des vaccins utilisés. Aucun signal ou alerte particulier n’a été mis en évidence depuis le 1er janvier 2018. Les enquêtes effectuées des professionnels engagés sur le terrain et en charge, en particulier, du contrôle des vaccinations exigibles lors de l’accueil dans les collectivités des enfants concernés par la mesure sont globalement positives.
 
 <!-- p. 174 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 174 sur 277 -->
 
 ### L’ensemble de ce rapport et sa synthèse sont disponibles sur le site du Ministère des Solidarités et de la Santé : https://solidarites-sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/vaccins-obligatoires/article/bilan-de-la-premiere-annee-de-l-extension-des-obligations-vaccinales
 
@@ -4229,7 +4048,6 @@ Le montant des crédits dépensés en 2019 s’élève à :
 -34 604 446 € pour le FNPEIS sur la vaccination antigrippale - 18 896 371 € pour le FIR sur les centres de vaccination - 2 322 743 € pour le FIR sur les autres actions relatives à la vaccination La convention d’objectifs et de gestion (COG) 2018-2022 signée entre l’État et la Caisse nationale d’Assurance Maladie s’engage sur le renforcement de la protection vaccinale de la population. Elle prévoit la promotion de la vaccination par des actions ciblées vers les assurés et les professionnels de santé. En 2019, une nouvelle campagne de communication sur la vaccination anti grippale a été lancée. La CNAM a aussi repris la campagne de promotion des gestes barrières.
 
 <!-- p. 175 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 175 sur 277 -->
 
 En France métropolitaine, le taux de couverture vaccinale contre la grippe pour la population invitée du régime général d’Assurance Maladie est de 48,7% (+2 points) en France métropolitaine et de 47,7 % en France entière.
 
@@ -4258,7 +4076,6 @@ Source des données : Les données proviennent principalement :
 - Bilan annuel du FNPEIS SPF Santé publique France accompagne le Plan de rénovation de la politique vaccinale. La communication conduite depuis 2016 à destination du grand public et des professionnels au sens large (professionnels de santé, de la petite enfance, élus) vise à rétablir la confiance dans la vaccination, à lutter contre les informations fausses et à terme améliorer la couverture vaccinale.
 
 <!-- p. 176 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 176 sur 277 -->
 
 Toute la communication s’appuie sur le site Vaccination info service qui est devenu le véritable site de réfé-rence tant pour le grand public (12 millions de visiteurs depuis l’ouverture en mars 2017 dont 1,6 millions en 2020 (jusqu’au 20 juillet) que les professionnels (600 000 visites depuis l’ouverture en avril 2018, et 136 000 en 2020 (jusqu’au 20 juillet).
 
@@ -4279,7 +4096,6 @@ projets suivants : - Développer et promouvoir l’interprétariat professionnel
 -Promouvoir une prise en charge adaptée des effets de la torture et de la violence politique afin de soulager les souffrances physiques et psychiques de personnes exilées réfugiées en France souf-frant de traumatismes causés par des violences vécues dans leur pays d’origine par le renforce-ment des capacités des professionnels et bénévoles du secteur médico-social amenés à prendre en charge des exilés (adultes ou mineurs) victimes de violence politique. MSS / DGCS - SDFE Pour l’année 2020, des actions ont été mises en place pendant la crise sanitaire et sont pérennisées à l’issue de cette période.
 
 <!-- p. 177 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 177 sur 277 -->
 
 Ainsi, compte tenu du contexte très particulier du confinement, avec un risque redoublé d’exposition à des violences conjugales, de nouvelles actions de prévention et de lutte contre les violences ont été lan-cées. La pertinence de plusieurs de ces dispositifs a conduit à la décision de les prolonger pour 2020 (et potentiellement durant le triennal), dans le cadre de mesures budgétaires adoptées en loi de finances rectificative (LFR) et de la levée attendue de la réserve de précaution, soit un total de 5,2M€ (4M€+1,2M€).
 
@@ -4304,7 +4120,6 @@ Les priorités portées par la ministre déléguée auprès du Premier ministre,
 #### Les actions financées par le programme 137 sont conformes aux orientations portées par le ministre des Soli-darités et de la Santé en ce qui concerne la prévention, la promotion de la santé, l’accès à l’information et
 
 <!-- p. 178 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 178 sur 277 -->
 
 l’accompagnement des personnes en matière de vie affective, relationnelle et sexuelle, et l’accompagnement des parents dans l’exercice de leur parentalité.
 
@@ -4325,14 +4140,11 @@ Au travers de la CPO négociée pour la période 2020-2022, l’administration a
 Source des données : Réponse après analyse aux demandes de subventions des associations ; plusieurs s’ins-crivent dans des CPO.
 
 <!-- p. 179 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 179 sur 277 -->
 
 ## 3.2. Synthèse et source des crédits consacrés à chaque action (par Thématique Santé)
 
-### 3.2.1. ACCES AUX DROITS
-
 <!-- tableau id=p179-t122 pages=179 -->
-3.2.1. ACCES AUX DROITS
+- **Titre** : 3.2.1. ACCES AUX DROITS
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4342,10 +4154,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.2. ACTIVITE PHYSIQUE ET SPORTIVE
-
 <!-- tableau id=p179-t354 pages=179-180 -->
-3.2.2. ACTIVITE PHYSIQUE ET SPORTIVE
+- **Titre** : 3.2.2. ACTIVITE PHYSIQUE ET SPORTIVE
 
 | ACTIONS / PROJETS › Montant du bud-get AFITF (Agence de financement des infrastructures | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE › Budget AFITF (Agence de finan- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4355,14 +4165,11 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 180 sur 277 -->
 
 #### « Données non-exhaustives »
 
-### 3.2.3. ADDICTION
-
 <!-- tableau id=p180-t273 pages=180-183 -->
-3.2.3. ADDICTION
+- **Titre** : 3.2.3. ADDICTION
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4393,17 +4200,13 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 183 sur 277 -->
 
 #### « Données non-exhaustives »
 
 <!-- p. 184 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 184 sur 277 -->
-
-### 3.2.4. CANCER
 
 <!-- tableau id=p184-t101 pages=184-185 -->
-3.2.4. CANCER
+- **Titre** : 3.2.4. CANCER
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4419,14 +4222,11 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 185 sur 277 -->
 
 #### « Données non-exhaustives »
 
-### 3.2.5. CHLORDECONE
-
 <!-- tableau id=p185-t329 pages=185 -->
-3.2.5. CHLORDECONE
+- **Titre** : 3.2.5. CHLORDECONE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4438,12 +4238,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 186 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 186 sur 277 -->
-
-### 3.2.6. CRISE SANITAIRE / SECURITE SANITAIRE
 
 <!-- tableau id=p186-t075 pages=186 -->
-3.2.6. CRISE SANITAIRE / SECURITE SANITAIRE
+- **Titre** : 3.2.6. CRISE SANITAIRE / SECURITE SANITAIRE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4460,12 +4257,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 187 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 187 sur 277 -->
-
-### 3.2.7. DIABETE
 
 <!-- tableau id=p187-t075 pages=187 -->
-3.2.7. DIABETE
+- **Titre** : 3.2.7. DIABETE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécu-tion) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4475,10 +4269,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.8. EDUCATION POUR LA SANTE
-
 <!-- tableau id=p187-t352 pages=187-188 -->
-3.2.8. EDUCATION POUR LA SANTE
+- **Titre** : 3.2.8. EDUCATION POUR LA SANTE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4491,14 +4283,11 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 188 sur 277 -->
 
 #### « Données non-exhaustives »
 
-### 3.2.9. ENVIRONNEMENT SANTE
-
 <!-- tableau id=p188-t373 pages=188-189 -->
-3.2.9. ENVIRONNEMENT SANTE
+- **Titre** : 3.2.9. ENVIRONNEMENT SANTE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4512,14 +4301,11 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 189 sur 277 -->
 
 #### « Données non-exhaustives »
 
-### 3.2.10. HABITAT
-
 <!-- tableau id=p189-t392 pages=189 -->
-3.2.10. HABITAT
+- **Titre** : 3.2.10. HABITAT
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4530,12 +4316,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 190 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 190 sur 277 -->
-
-### 3.2.11. HEPATITE
 
 <!-- tableau id=p190-t072 pages=190 -->
-3.2.11. HEPATITE
+- **Titre** : 3.2.11. HEPATITE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4545,10 +4328,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.12. LUTTE ANTI-VECTORIELLE
-
 <!-- tableau id=p190-t253 pages=190 -->
-3.2.12. LUTTE ANTI-VECTORIELLE
+- **Titre** : 3.2.12. LUTTE ANTI-VECTORIELLE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4558,10 +4339,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.13. LUTTE CONTRE ISOLEMENT
-
 <!-- tableau id=p190-t415 pages=190 -->
-3.2.13. LUTTE CONTRE ISOLEMENT
+- **Titre** : 3.2.13. LUTTE CONTRE ISOLEMENT
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4572,12 +4351,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 191 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 191 sur 277 -->
-
-### 3.2.14. MALADIE CARDIONEUROVASCULAIRE
 
 <!-- tableau id=p191-t101 pages=191 -->
-3.2.14. MALADIE CARDIONEUROVASCULAIRE
+- **Titre** : 3.2.14. MALADIE CARDIONEUROVASCULAIRE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4587,10 +4363,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.15. MALADIES RARES
-
 <!-- tableau id=p191-t307 pages=191 -->
-3.2.15. MALADIES RARES
+- **Titre** : 3.2.15. MALADIES RARES
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4601,12 +4375,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 192 sur 277 -->
-
-### 3.2.16. MALADIES CHRONIQUES
 
 <!-- tableau id=p192-t075 pages=192 -->
-3.2.16. MALADIES CHRONIQUES
+- **Titre** : 3.2.16. MALADIES CHRONIQUES
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4620,12 +4391,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 193 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 193 sur 277 -->
-
-### 3.2.17. NUTRITION / ALIMENTATION
 
 <!-- tableau id=p193-t075 pages=193 -->
-3.2.17. NUTRITION / ALIMENTATION
+- **Titre** : 3.2.17. NUTRITION / ALIMENTATION
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4639,12 +4407,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 194 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 194 sur 277 -->
-
-### 3.2.18. OBESITE
 
 <!-- tableau id=p194-t075 pages=194 -->
-3.2.18. OBESITE
+- **Titre** : 3.2.18. OBESITE
 
 | ACTIONS / PROJETS › Outre-mer : Des priorités natio-nales supplémentaires : Adapter et soutenir la filière obésité dans les outre mers notamment en développant la collaboration | DAC ou OPE › DGOM | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE › Programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4657,12 +4422,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 195 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 195 sur 277 -->
-
-### 3.2.19. OFFRE DE PREVENTION
 
 <!-- tableau id=p195-t075 pages=195-198 -->
-3.2.19. OFFRE DE PREVENTION
+- **Titre** : 3.2.19. OFFRE DE PREVENTION
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4695,17 +4457,13 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 198 sur 277 -->
 
 #### « Données non-exhaustives »
 
 <!-- p. 199 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 199 sur 277 -->
-
-### 3.2.20. PERTE D’AUTONOMIE / VIEILLISSEMENT
 
 <!-- tableau id=p199-t075 pages=199 -->
-3.2.20. PERTE D’AUTONOMIE / VIEILLISSEMENT
+- **Titre** : 3.2.20. PERTE D’AUTONOMIE / VIEILLISSEMENT
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4722,12 +4480,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 200 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 200 sur 277 -->
-
-### 3.2.21. PREVENTION DES INFECTIONS ET DE L’ANTIBIORESISTANCE
 
 <!-- tableau id=p200-t075 pages=200-201 -->
-3.2.21. PREVENTION DES INFECTIONS ET DE L’ANTIBIORESISTANCE
+- **Titre** : 3.2.21. PREVENTION DES INFECTIONS ET DE L’ANTIBIORESISTANCE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4748,17 +4503,13 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 201 sur 277 -->
 
 #### « Données non-exhaustives »
 
 <!-- p. 202 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 202 sur 277 -->
-
-### 3.2.22. PREVENTION & PROMOTION DE LA SANTE
 
 <!-- tableau id=p202-t075 pages=202 -->
-3.2.22. PREVENTION & PROMOTION DE LA SANTE
+- **Titre** : 3.2.22. PREVENTION & PROMOTION DE LA SANTE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4782,7 +4533,6 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 203 sur 277 -->
 
 <!-- tableau id=p203-t057 pages=203-204 -->
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
@@ -4803,17 +4553,13 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 204 sur 277 -->
 
 #### « Données non-exhaustives »
 
 <!-- p. 205 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 205 sur 277 -->
-
-### 3.2.23. SANTE PERINATALE / SANTE ENFANT / SOUTIEN A LA PARENTALITE / PROTECTION MATERNELLE ET INFANTILE / MATERNITE
 
 <!-- tableau id=p205-t075 pages=205 -->
-3.2.23. SANTE PERINATALE / SANTE ENFANT / SOUTIEN A LA PARENTALITE / PROTECTION MATERNELLE ET INFANTILE / MATERNITE
+- **Titre** : 3.2.23. SANTE PERINATALE / SANTE ENFANT / SOUTIEN A LA PARENTALITE / PROTECTION MATERNELLE ET INFANTILE / MATERNITE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4829,12 +4575,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 206 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 206 sur 277 -->
-
-### 3.2.24. RISQUE AUDITIF
 
 <!-- tableau id=p206-t075 pages=206 -->
-3.2.24. RISQUE AUDITIF
+- **Titre** : 3.2.24. RISQUE AUDITIF
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4847,10 +4590,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.25. RISQUES ASSOCIES AUX SOINS
-
 <!-- tableau id=p206-t305 pages=206 -->
-3.2.25. RISQUES ASSOCIES AUX SOINS
+- **Titre** : 3.2.25. RISQUES ASSOCIES AUX SOINS
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4861,12 +4602,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 207 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 207 sur 277 -->
-
-### 3.2.26. S.I. SANTE
 
 <!-- tableau id=p207-t075 pages=207 -->
-3.2.26. S.I. SANTE
+- **Titre** : 3.2.26. S.I. SANTE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4877,10 +4615,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.27. SANTE MENTALE
-
 <!-- tableau id=p207-t277 pages=207-208 -->
-3.2.27. SANTE MENTALE
+- **Titre** : 3.2.27. SANTE MENTALE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4893,14 +4629,11 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 208 sur 277 -->
 
 #### « Données non-exhaustives »
 
-### 3.2.28. SANTE POPULATION
-
 <!-- tableau id=p208-t342 pages=208 -->
-3.2.28. SANTE POPULATION
+- **Titre** : 3.2.28. SANTE POPULATION
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4912,12 +4645,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 209 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 209 sur 277 -->
-
-### 3.2.29. SANTE POPULATION VULNERABLE
 
 <!-- tableau id=p209-t075 pages=209 -->
-3.2.29. SANTE POPULATION VULNERABLE
+- **Titre** : 3.2.29. SANTE POPULATION VULNERABLE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4929,10 +4659,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.30. SANTE SEXUELLE
-
 <!-- tableau id=p209-t358 pages=209-210 -->
-3.2.30. SANTE SEXUELLE
+- **Titre** : 3.2.30. SANTE SEXUELLE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4949,17 +4677,13 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 210 sur 277 -->
 
 #### « Données non-exhaustives »
 
 <!-- p. 211 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 211 sur 277 -->
-
-### 3.2.31. SANTE TRAVAIL
 
 <!-- tableau id=p211-t075 pages=211 -->
-3.2.31. SANTE TRAVAIL
+- **Titre** : 3.2.31. SANTE TRAVAIL
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4974,12 +4698,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 212 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 212 sur 277 -->
-
-### 3.2.32. SECURITE ROUTIERE (Sous thématique : ADDICTION)
 
 <!-- tableau id=p212-t075 pages=212-214 -->
-3.2.32. SECURITE ROUTIERE (Sous thématique : ADDICTION)
+- **Titre** : 3.2.32. SECURITE ROUTIERE (Sous thématique : ADDICTION)
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4992,17 +4713,13 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 214 sur 277 -->
 
 #### « Données non-exhaustives »
 
 <!-- p. 215 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 215 sur 277 -->
-
-### 3.2.33. SOUTIEN AUX AGENTS
 
 <!-- tableau id=p215-t075 pages=215 -->
-3.2.33. SOUTIEN AUX AGENTS
+- **Titre** : 3.2.33. SOUTIEN AUX AGENTS
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5014,12 +4731,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 216 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 216 sur 277 -->
-
-### 3.2.34. SUBSTANCE CHIMIQUE
 
 <!-- tableau id=p216-t075 pages=216 -->
-3.2.34. SUBSTANCE CHIMIQUE
+- **Titre** : 3.2.34. SUBSTANCE CHIMIQUE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5030,10 +4744,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.35. TRAUMASTISMES ET VIOLENCES
-
 <!-- tableau id=p216-t333 pages=216 -->
-3.2.35. TRAUMASTISMES ET VIOLENCES
+- **Titre** : 3.2.35. TRAUMASTISMES ET VIOLENCES
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5045,12 +4757,9 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 #### « Données non-exhaustives »
 
 <!-- p. 217 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 217 sur 277 -->
-
-### 3.2.36. TUBERCULOSE
 
 <!-- tableau id=p217-t075 pages=217 -->
-3.2.36. TUBERCULOSE
+- **Titre** : 3.2.36. TUBERCULOSE
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5061,10 +4770,8 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 
 #### « Données non-exhaustives »
 
-### 3.2.37. VACCINS
-
 <!-- tableau id=p217-t354 pages=217-218 -->
-3.2.37. VACCINS
+- **Titre** : 3.2.37. VACCINS
 
 | ACTIONS / PROJETS | DAC ou OPE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5079,17 +4786,13 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 218 sur 277 -->
 
 #### « Données non-exhaustives »
 
 <!-- p. 219 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 219 sur 277 -->
-
-### 3.2.38. VALORISATION DES ETPT DEDIES AUX POLITIQUES DE PREVENTION EN SANTE AU SEIN DU MSS
 
 <!-- tableau id=p219-t075 pages=219 -->
-3.2.38. VALORISATION DES ETPT DEDIES AUX POLITIQUES DE PREVENTION EN SANTE AU SEIN DU MSS
+- **Titre** : 3.2.38. VALORISATION DES ETPT DEDIES AUX POLITIQUES DE PREVENTION EN SANTE AU SEIN DU MSS
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5099,7 +4802,6 @@ Source des données : Réponse après analyse aux demandes de subventions des as
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 220 sur 277 -->
 
 ## 3.3. Synthèse par financeur des moyens consacrés à la prévention (toutes thématiques confondues)
 
@@ -5114,7 +4816,7 @@ D’autres actions de prévention diverses sont également menées par l’étab
 L’année 2020 a en outre été marquée par la mobilisation des équipes de prévention pour contribuer à la lutte contre l’épidémie de Covid-19, que ce soit en termes d’études ou d’actions de communication et d’information auprès du public. Ces dernières se sont faites en lien étroit avec des équipes de recherche pour les études et en lien avec la Direction de la communication des ministères sociaux et le Service d’information du gouvernement pour les actions d’in-formation du public.
 
 <!-- tableau id=p220-t336 pages=220-224 -->
-L’équipe de prévention a également apporté son soutien aux cellules de crise, sur le plan épidémiologique et bibliographique.
+- **Titre** : L’équipe de prévention a également apporté son soutien aux cellules de crise, sur le plan épidémiologique et bibliographique.
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5134,10 +4836,8 @@ L’équipe de prévention a également apporté son soutien aux cellules de cri
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 224 sur 277 -->
 
 <!-- p. 225 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 225 sur 277 -->
 
 <!-- tableau id=p225-t057 pages=225 -->
 | ACTIONS / PROJETS | + | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
@@ -5155,12 +4855,9 @@ L’équipe de prévention a également apporté son soutien aux cellules de cri
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 226 sur 277 -->
-
-### 3.3.2. MJ (Ministère de la Justice) / DACG
 
 <!-- tableau id=p226-t121 pages=226 -->
-3.3.2.  MJ (Ministère de la Justice) / DACG
+- **Titre** : 3.3.2.  MJ (Ministère de la Justice) / DACG
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5168,10 +4865,8 @@ L’équipe de prévention a également apporté son soutien aux cellules de cri
 | Total |  | 142 622 882,71 € | 142 622 882,71 € | 139 441 810,47 € | 139 441 810,47 € | 143 405 909,77 € | 143 405 909,77 € |  |
 <!-- /tableau -->
 
-### 3.3.3. MTES (Ministère de la Transition écologique et solidaire) / DGALN
-
 <!-- tableau id=p226-t429 pages=226-227 -->
-3.3.3. MTES (Ministère de la Transition écologique et solidaire) / DGALN
+- **Titre** : 3.3.3. MTES (Ministère de la Transition écologique et solidaire) / DGALN
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5180,12 +4875,9 @@ L’équipe de prévention a également apporté son soutien aux cellules de cri
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 227 sur 277 -->
-
-### 3.3.4. MSS (Ministère des Solidarités et de la Santé) / DFAS
 
 <!-- tableau id=p227-t191 pages=227 -->
-3.3.4. MSS (Ministère des Solidarités et de la Santé) / DFAS
+- **Titre** : 3.3.4. MSS (Ministère des Solidarités et de la Santé) / DFAS
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5194,12 +4886,9 @@ L’équipe de prévention a également apporté son soutien aux cellules de cri
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 228 sur 277 -->
-
-### 3.3.5. MSS (Ministère des Solidarités et de la Santé) / DGCS / SDFE
 
 <!-- tableau id=p228-t075 pages=228 -->
-3.3.5. MSS (Ministère des Solidarités et de la Santé) / DGCS / SDFE
+- **Titre** : 3.3.5. MSS (Ministère des Solidarités et de la Santé) / DGCS / SDFE
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5210,12 +4899,9 @@ L’équipe de prévention a également apporté son soutien aux cellules de cri
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 229 sur 277 -->
-
-### 3.3.6. MENJ (Ministère de l'Education Nationale et de la Jeunesse) / DGESCO
 
 <!-- tableau id=p229-t075 pages=229 -->
-3.3.6. MENJ (Ministère de l'Education Nationale et de la Jeunesse) / DGESCO
+- **Titre** : 3.3.6. MENJ (Ministère de l'Education Nationale et de la Jeunesse) / DGESCO
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | Source Budgétaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5225,10 +4911,8 @@ L’équipe de prévention a également apporté son soutien aux cellules de cri
 | Total |  | 348 317 140 € | 348 317 140 € | 345 831 574 € | 345 831 574 € | 346 082 631 € | 346 082 631 € |  |
 <!-- /tableau -->
 
-### 3.3.7. MTES (Ministère de la Transition écologique et solidaire) / DGITM
-
 <!-- tableau id=p229-t343 pages=229 -->
-3.3.7. MTES (Ministère de la Transition écologique et solidaire) / DGITM
+- **Titre** : 3.3.7. MTES (Ministère de la Transition écologique et solidaire) / DGITM
 
 | ACTIONS / PROJETS › Montant du budget AFITF (Agence de finan- | THEMATIQUE "SANTE" › ACTIVITE | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE › Budget AFITF (Agence de finan- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5237,7 +4921,6 @@ L’équipe de prévention a également apporté son soutien aux cellules de cri
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 230 sur 277 -->
 
 ### 3.3.8. MOM (Ministère des outre-mer) / DGOM
 
@@ -5262,12 +4945,9 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 232 sur 277 -->
-
-### 3.3.9. MI (Ministère de l'Intérieur) / DGPN
 
 <!-- tableau id=p232-t243 pages=232-233 -->
-3.3.9. MI (Ministère de l'Intérieur) / DGPN
+- **Titre** : 3.3.9. MI (Ministère de l'Intérieur) / DGPN
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5283,10 +4963,8 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 233 sur 277 -->
 
 <!-- p. 234 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 234 sur 277 -->
 
 ### 3.3.10. MSS (Ministère des Solidarités et de la Santé) / DGS
 
@@ -5332,15 +5010,11 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 241 sur 277 -->
 
 <!-- p. 242 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 242 sur 277 -->
-
-### 3.3.11. MT (Ministère du travail) / DGT
 
 <!-- tableau id=p242-t075 pages=242 -->
-3.3.11. MT (Ministère du travail) / DGT
+- **Titre** : 3.3.11. MT (Ministère du travail) / DGT
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5359,12 +5033,9 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 243 sur 277 -->
-
-### 3.3.12. MJ (Ministère de la Justice) / DPJJ
 
 <!-- tableau id=p243-t075 pages=243-244 -->
-3.3.12. MJ (Ministère de la Justice) / DPJJ
+- **Titre** : 3.3.12. MJ (Ministère de la Justice) / DPJJ
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCES BUDGETAIRES |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5380,12 +5051,9 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 244 sur 277 -->
-
-### 3.3.13. MI (Ministère de l'Intérieur) / DSR - « Addiction » Drogue/Alcool en « Sécurité routière »
 
 <!-- tableau id=p244-t341 pages=244-246 -->
-3.3.13. MI (Ministère de l'Intérieur) / DSR - « Addiction » Drogue/Alcool en « Sécurité routière »
+- **Titre** : 3.3.13. MI (Ministère de l'Intérieur) / DSR - « Addiction » Drogue/Alcool en « Sécurité routière »
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5397,12 +5065,9 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 246 sur 277 -->
-
-### 3.3.14. MSS (Ministère des Solidarités et de la Santé) / DSS - CNAM - Caisse Nationale d’Assurance Maladie - ARS (Agences Régionales de Santé)
 
 <!-- tableau id=p246-t280 pages=246-256 -->
-3.3.14. MSS (Ministère des Solidarités et de la Santé) / DSS - CNAM - Caisse Nationale d’Assurance Maladie - ARS (Agences Régionales de Santé)
+- **Titre** : 3.3.14. MSS (Ministère des Solidarités et de la Santé) / DSS - CNAM - Caisse Nationale d’Assurance Maladie - ARS (Agences Régionales de Santé)
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5485,15 +5150,11 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 256 sur 277 -->
 
 <!-- p. 257 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 257 sur 277 -->
-
-### 3.3.15. INCA (Institut National Du Cancer)
 
 <!-- tableau id=p257-t075 pages=257 -->
-3.3.15. INCA (Institut National Du Cancer)
+- **Titre** : 3.3.15. INCA (Institut National Du Cancer)
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5503,12 +5164,9 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 258 sur 277 -->
-
-### 3.3.16. INSERM (Institut national de la santé et de la recherche médicale)
 
 <!-- tableau id=p258-t075 pages=258-267 -->
-3.3.16. INSERM (Institut national de la santé et de la recherche médicale)
+- **Titre** : 3.3.16. INSERM (Institut national de la santé et de la recherche médicale)
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5537,15 +5195,11 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 267 sur 277 -->
 
 <!-- p. 268 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 268 sur 277 -->
-
-### 3.3.17. PM (Services du Premier Ministre) / MILDECA
 
 <!-- tableau id=p268-t121 pages=268 -->
-3.3.17.   PM (Services du Premier Ministre) / MILDECA
+- **Titre** : 3.3.17.   PM (Services du Premier Ministre) / MILDECA
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | Source budgétaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5554,12 +5208,9 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 269 sur 277 -->
-
-### 3.3.18. MJ (Ministère de la Justice) / SG
 
 <!-- tableau id=p269-t075 pages=269 -->
-3.3.18. MJ (Ministère de la Justice) / SG
+- **Titre** : 3.3.18. MJ (Ministère de la Justice) / SG
 
 | ACTIONS / PROJETS | THEMATIQUE "SANTE" | 2019 (Exécution) AE | 2019 (Exécution) CP | 2020 (LFI) AE | 2020 (LFI) CP | 2021 (PLF) AE | 2021 (PLF) CP | SOURCE BUDGETAIRE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5569,7 +5220,6 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 270 sur 277 -->
 
 ### 3.3.19. MA (Ministère des Armées) / SSA
 
@@ -5591,14 +5241,11 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 271 sur 277 -->
 
 # 4. Montant des crédits consacrés en 2019 (en CP)
 
-## 4.1. Total par détail des THEMATIQUES SANTE
-
 <!-- tableau id=p271-t167 pages=271 -->
-4.1. Total par détail des THEMATIQUES SANTE
+- **Titre** : 4.1. Total par détail des THEMATIQUES SANTE
 
 | Thématiques SANTE | EXECUTE 2019 /CP |
 | --- | --- |
@@ -5628,7 +5275,6 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 272 sur 277 -->
 
 <!-- tableau id=p272-t060 pages=272 -->
 | Thématiques SANTE | EXECUTE 2019 /CP | EXECUTE 2019 /CP |
@@ -5657,14 +5303,12 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 273 sur 277 -->
 
 # 5. Annexes
 
 ## 5.1. Annexe 1 : Sources Budgétaires des actions liées à des MESURES PHARES du « PNSP / PRIORITE PREVENTION » : Par rapport aux données budgétaires recueillies en Octobre - Novembre - Décembre 2019
 
 <!-- p. 274 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 274 sur 277 -->
 
 ### Abréviations liées au tableau budgétaire de la page précédente :
 
@@ -5673,12 +5317,9 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 - MIG : Missions d’Intérêt Général : Les missions d’intérêt général (MIG) recouvrent des activités spécifiques et bien identifiées qui ne peuvent être financées à l’activité soit en raison de l’absence d’une classification adaptée soit compte tenu de leur rattachement impossible à un patient donné. Ces activités peuvent être classées en deux grandes catégories : Les missions d’enseignement, de recherche, de référence et d’innovation (MERRI) ; et d’autres missions spécifiques comme, par exemple, les missions de vigilance et de veille épidémiologique, la veille sanitaire, la préven-tion et la gestion des risques, l’intervention d’équipes pluridisciplinaires et la coordination pour certaines pathologies spécifiques - FNPEIS : Fonds national de prévention, d'éducation et d'information sanitaire. L'article L. 262-1 du Code de la sécurité sociale issu de la loi du 5 janvier 1988, mentionne les actions de prévention qui appartiennent aux caisses de Sécurité sociale. C'est sur cette base juridique qu'a été créé le FNPEIS. Il est géré depuis le 1er janvier 2001 par la CNAMTS selon les termes d'un avenant à la convention d'objectifs et de gestion, est alimenté par les centres de Sécurité sociale, finance les actions de lutte contre l'alcoolisme proposées par les différentes associations constituées à cet effet (Croix-Bleue, Croix-Marine, etc.), mais aussi des actions d'éducation et d'informations sanitaires et de dépistage de différentes maladies génétiques, cancéreuses… - ONDAM : Objectif national des dépenses d'assurance maladie. L’objectif national des dépenses d'assurance maladie (ONDAM) constitue le montant des dépenses d’assurance maladie remboursées par la collectivité compatible avec le niveau des recettes prévues, à niveau de solde donné. Il est fixé chaque année dans la LFSS / loi de financement de la Sécurité sociale. - PROGRAMME 204 : Programme sur la « Prévention, sécurité sanitaire et offre de soins » finançant les opérateurs de l'État participant à la mise en œuvre des politiques nationales de prévention et de sécurité sanitaire, ainsi qu'une centaine d’associations - ANSP : Agence nationale de santé publique (appelée aussi SPF / Santé Publique France). Agence ayant pour objectif de connaître, expliquer, préser-ver, protéger et promouvoir l’état de santé de la population française.
 
 <!-- p. 275 -->
-<!-- pied-page: Prévention et promotion de la santé − Page 275 sur 277 -->
-
-## 5.2. Annexe 2 : Grille budgétaire e à l’attention des « DAC/ORGANISMES étant PORTEURS » avec les « THEMATIQUES SANTE DE L’ACTION » et leurs différents projets / actions mises en place sur la période 2019/2020/2021
 
 <!-- tableau id=p275-t119 pages=275 -->
-5.2. Annexe 2 : Grille budgétaire e à l’attention des « DAC/ORGANISMES étant PORTEURS » avec les « THEMATIQUES SANTE DE L’ACTION » et leurs différents projets / actions mises en place sur la période 2019/2020/2021
+- **Titre** : 5.2. Annexe 2 : Grille budgétaire e à l’attention des « DAC/ORGANISMES étant PORTEURS » avec les « THEMATIQUES SANTE DE L’ACTION » et leurs différents projets / actions mises en place sur la période 2019/2020/2021
 
 | PREVENTION SANTE - Présentation des crédits et des programmes concourant à la politique transversale | PREVENTION SANTE - Présentation des crédits et des programmes concourant à la politique transversale | PREVENTION SANTE - Présentation des crédits et des programmes concourant à la politique transversale | PREVENTION SANTE - Présentation des crédits et des programmes concourant à la politique transversale | PREVENTION SANTE - Présentation des crédits et des programmes concourant à la politique transversale | PREVENTION SANTE - Présentation des crédits et des programmes concourant à la politique transversale | PREVENTION SANTE - Présentation des crédits et des programmes concourant à la politique transversale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5695,7 +5336,6 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- pied-page: Page 276 sur 277 -->
 
 ## 5.3. Annexe 3 : Grille littéraire à l’attention des « DAC/ORGANISMES étant PORTEURS » avec les « THEMATIQUES SANTE DE L’ACTION » et leurs différents projets / actions mises en place sur la période 2019/2020/2021 :
 
@@ -5712,12 +5352,9 @@ Les montants prévisionnels 2021 consacrés à la prévention en santé n’éta
 -Description en quelques lignes
 
 <!-- p. 277 -->
-<!-- pied-page: Page 277 sur 277 -->
-
-## 5.4. Annexe 4 : Présentation des BUDGETS sur les ACTIONS PNSP liées aux MESURES PHARES (en date du 01/01/2020) : avant lancement du « JAUNE / PREVENTION SANTE » de Mai 2020
 
 <!-- tableau id=p277-t146 pages=277 -->
-5.4. Annexe 4 : Présentation des BUDGETS sur les ACTIONS PNSP liées aux MESURES PHARES (en date du 01/01/2020) : avant lancement du « JAUNE / PREVENTION SANTE » de Mai 2020
+- **Titre** : 5.4. Annexe 4 : Présentation des BUDGETS sur les ACTIONS PNSP liées aux MESURES PHARES (en date du 01/01/2020) : avant lancement du « JAUNE / PREVENTION SANTE » de Mai 2020
 
 | Une grossesse en pleine santé et les 1000 premiers jours garants de la |  |
 | --- | --- |

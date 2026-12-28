@@ -151,10 +151,8 @@ Déjà en croissance avant la crise sanitaire, le secteur privé à but lucratif
 
 La répartition des heures d’intervention (hors congés payés) des organismes de services à la personne est globalement stable entre 2017 et 2020. Près de 60 % des heures, qu’elles soient effectuées en mode prestataire ou mandataire, concernent les services aux personnes âgées et handicapées (graphique 2). Viennent ensuite les activités de la vie quotidienne, dont l’entretien
 
-#### TABLEAU 1 | Nombre d’heures rémunérées en mode prestataire et nombre d’organismes prestataires actifs*, entre 2019 et 2021
-
 <!-- tableau id=p003-t468 pages=3 -->
-TABLEAU 1 | Nombre d’heures rémunérées en mode prestataire et nombre d’organismes prestataires actifs*, entre 2019 et 2021
+- **Titre** : TABLEAU 1 | Nombre d’heures rémunérées en mode prestataire et nombre d’organismes prestataires actifs*, entre 2019 et 2021
 
 |  | 2019 | 2020 | 2021 | Évolution 2019-2021 (en %) | 2019 | Répartition 2020 | en % 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -171,14 +169,12 @@ TABLEAU 1 | Nombre d’heures rémunérées en mode prestataire et nombre d’
 | › Micro-entrepreneurs | 9 312 | 9 424 | 10 693 | 14,8 | 31,8 | 32,1 | 34,0 |
 | › Ensemble | 29 311 | 29 358 | 31 414 | 7,2 | 100,0 | 100,0 | 100,0 |
 
+- **Lecture** : en 2021, les associations rémunèrent 176,2 millions d’heures en mode prestataire, soit 45,3 % de l’ensemble des heures prestataires rémunérées dans les services à la personne. En 2021, chaque mois en moyenne, 4 852 associations sont actives en mode prestataire dans le secteur des services à la personne. Ces dernières représentent 15,4 % des organismes prestataires actifs.
+- **Champ** : France.
+- **Source** : DGE, Nova, données en date du 07/09/2022 - traitement Dares.
+
 *Sont considérés comme actifs, les organismes (ici comptabilisés au niveau du siret) effectuant au moins une heure ou déclarant au moins un intervenant ou un particulier en mode prestataire durant l'année considérée.
 <!-- /tableau -->
-
-Lecture : en 2021, les associations rémunèrent 176,2 millions d’heures en mode prestataire, soit 45,3 % de l’ensemble des heures prestataires rémunérées dans les services à la personne. En 2021, chaque mois en moyenne, 4 852 associations sont actives en mode prestataire dans le secteur des services à la personne. Ces dernières représentent 15,4 % des organismes prestataires actifs.
-
-Champ : France.
-
-Source :  DGE, Nova, données en date du 07/09/2022 - traitement Dares.
 
 du domicile, qui représentent environ 35 % des heures prestataires et autour de 30 % des heures mandataires depuis 2017. 5 % environ des heures d’intervention, qu’elles soient prestataires ou mandataires, sont consacrées à la garde d’enfant. Les activités de support (assistance administrative et informatique, soutien scolaire) représentent 1 % des heures prestataires, contre 6 % à 8 % des heures mandataires.
 
@@ -239,7 +235,7 @@ DARES RÉSULTATS N°28 • AVRIL 2024 3
 #### TABLEAU 2 |  Répartition des heures d'intervention prestataires par activité et par type d'organismes en 2019 et 2020 *
 
 <!-- tableau id=p004-t072 pages=4 -->
-En %
+- **Titre** : En %
 
 | Catégorie d'activités | Activités | Association › 2019 | Association › 2020 | Organismes publics › 2019 | Organismes publics › 2020 | Entreprises › 2019 | Entreprises › 2020 | Micro-entrepreneurs › 2019 | Micro-entrepreneurs › 2020 | Ensemble › 2019 | Ensemble › 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

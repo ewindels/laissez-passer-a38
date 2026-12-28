@@ -28,7 +28,6 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 REVENUS III
 
@@ -49,7 +48,6 @@ Le CPO peut être chargé, à la demande du Premier ministre ou des commissions 
 Le CPO est indépendant. A cette fin, les membres du Conseil jouissent d’un mandat qui a été porté de deux à trois ans par la loi du 6 décembre 2021 portant diverses dispositions relatives au Haut Conseil des finances publiques et à l'information du Parlement sur les finances publiques, mandat qui est renouvelable une fois. Ils « ne peuvent solliciter ou recevoir aucune instruction du Gouvernement ou de toute autre personne publique ou privée ». Le secret professionnel s’impose à eux (article L.411-12 du CJF).
 
 <!-- p. 3 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Le CPO est pluridisciplinaire dans sa composition et collégial dans son mode de délibération. Il entend en audition des représentants de la société civile et du monde économique.
 
@@ -65,14 +63,11 @@ Le rapport général comme les rapports particuliers, sont rendus publics et son
 
 <!-- p. 4 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 REVENUS V
 
-## Les rapports du Conseil des prélèvements obligatoires
-
 <!-- tableau id=p004-t230 pages=4-5 -->
-Les rapports du Conseil des prélèvements obligatoires
+- **Titre** : Les rapports du Conseil des prélèvements obligatoires
 
 |  |  |
 | --- | --- |
@@ -99,12 +94,9 @@ Les rapports du Conseil des prélèvements obligatoires
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
-
-## Les études et avis à la demande du Premier ministre et du Parlement
 
 <!-- tableau id=p005-t357 pages=5 -->
-Les études et avis à la demande du Premier ministre et du Parlement
+- **Titre** : Les études et avis à la demande du Premier ministre et du Parlement
 
 |  |  |
 | --- | --- |
@@ -133,10 +125,9 @@ Note n° 5 - La fiscalité nutritionnelle
 
 <!-- p. 6 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p006-t178 pages=6 -->
-REVENUS VII
+- **Titre** : REVENUS VII
 
 |  |  |
 | --- | --- |
@@ -146,10 +137,8 @@ REVENUS VII
 | › Juillet 2021 | Note n° 1 - Quel taux pour l’impôt sur les sociétés en France ? |
 <!-- /tableau -->
 
-## Les rapports du Conseil des impôts
-
 <!-- tableau id=p006-t410 pages=6 -->
-Les rapports du Conseil des impôts
+- **Titre** : Les rapports du Conseil des impôts
 
 |  |  |  |
 | --- | --- | --- |
@@ -166,7 +155,6 @@ Les rapports du Conseil des impôts
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p007-t190 pages=7 -->
 |  |  |
@@ -189,7 +177,6 @@ Les rapports du Conseil des impôts
 
 <!-- p. 8 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 REVENUS IX
 
@@ -234,7 +221,6 @@ En étaient membres lors de l’adoption de ce rapport :
 -M. Jacques CREYSSEL, délégué national de la fédération des entreprises du commerce et de la distribution
 
 <!-- p. 9 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Ont participé à la première phase des travaux sur ce rapport en tant que membres du CPO jusqu’à l’expiration de leur mandat,
 
@@ -272,7 +258,6 @@ Les études préliminaires au rapport (« rapports particuliers ») ont été ef
 
 <!-- p. 10 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 REVENUS XI
 
@@ -296,7 +281,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 12 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 1 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 # Sommaire
 
@@ -323,7 +307,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 <!-- sommaire -->
     - 2.1. Une imposition fortement progressive et cohérente entre salaires et régimes d’indépendants — p. 53
@@ -349,7 +332,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 14 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 3 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 #### CHAPITRE IV – UN « PACTE FISCAL » REMIS EN CAUSE
 
@@ -368,7 +350,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 16 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 5 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 # Synthèse du rapport
 
@@ -388,7 +369,6 @@ Dans ce cadre, le Conseil des prélèvements obligatoires a analysé notamment :
 
 <!-- p. 17 -->
 <!-- entete-page: 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 -D’autre part, le quotient familial (enfants à charge et demi-parts supplémentaires). Le Conseil recommande un relèvement du plafond pour les enfants à charge et un recentrage des autres demi-parts sur la prise en compte des charges effectivement supportées.
 
@@ -412,7 +392,6 @@ Enfin, ces différents types de revenus sont pris en compte dans le revenu fisca
 
 <!-- p. 18 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 7 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Dans son troisième chapitre, le rapport analyse les dépenses fiscales appliquées après détermination du revenu global, à savoir les réductions et crédits d’impôt (RI-CI).
 
@@ -434,7 +413,6 @@ Le Conseil des prélèvements obligatoires relève que malgré des progrès, il 
 
 <!-- p. 19 -->
 <!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 -L’encadrement de la concurrence entre Etats pour attirer la résidence fiscale des contribuables aisés, qui nécessite le lancement de nouveaux travaux au niveau de l’OCDE pour lutter contre les pratiques fiscales dommageables.
 
@@ -444,7 +422,6 @@ Les procédures juridictionnelles nécessitent également une meilleure coordina
 
 <!-- p. 20 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 9 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 # Synthèse des recommandations
 
@@ -472,7 +449,6 @@ Recommandation n° 9 : Réintégrer au revenu fiscal de référence, sauf except
 
 <!-- p. 21 -->
 <!-- entete-page: 10 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Orientation 3 : Limiter la concentration sur certains contribuables des crédits et réductions d’impôts sur le revenu
 
@@ -498,7 +474,6 @@ Recommandation n° 18 : En matière répressive, assurer une meilleure coordinat
 
 <!-- p. 22 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 11 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 # Introduction
 
@@ -514,16 +489,13 @@ Ils se divisent en plusieurs prélèvements : la contribution sociale générali
 
 <!-- p. 23 -->
 <!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La jurisprudence du Conseil constitutionnel a légitimé cette dualité. Celui-ci considère que pour assurer la conformité à l’article 13 de la Déclaration des droits de l’homme et du citoyen (DDHC), un impôt progressif doit tenir compte des charges appréciées au niveau du foyer fiscal compte tenu de la solidarité de ses membres. Une telle exigence ne s’applique, en revanche, pas à un impôt proportionnel7.
 
 Ces impositions représentent une part croissante des prélèvements obligatoires : 262,8 Md€ de recettes en 2023, soit 9,3% du PIB et 21,5% des prélèvements obligatoires, contre 150,1 Md€ (7,5% du PIB) en 2010.
 
-##### Tableau n°1 : Recettes des impositions sur le revenu (2010-2023)
-
 <!-- tableau id=p023-t387 pages=23 -->
-Tableau n°1 : Recettes des impositions sur le revenu (2010-2023)
+- **Titre** : Tableau n°1 : Recettes des impositions sur le revenu (2010-2023)
 
 | Imposition | Recettes 2010 › En Md€ | Recettes 2010 › En % du PIB | Recettes 2023 › En Md€ | Recettes 2023 › En % du PIB |
 | --- | --- | --- | --- | --- |
@@ -533,15 +505,14 @@ Tableau n°1 : Recettes des impositions sur le revenu (2010-2023)
 | › CRDS | 6.6 | 0,3% | 8,9 | 0,3% |
 | › CASA/CSA | 2,4 | 0,1% | 3,1 | 0,1% |
 | TOTAL | 143,7 | 7,2% | 262,8 | 9,3% |
-<!-- /tableau -->
 
-Source : Insee, base 2020. Recettes nettes des crédits d’impôt.
+- **Source** : Insee, base 2020. Recettes nettes des crédits d’impôt.
+<!-- /tableau -->
 
 [^4]: 4 Les recettes de la CSG devraient être affectées, en 2024, pour 56 Md€, à la caisse nationale d’assurance maladie (CNAM), pour 37 Md€ à la caisse nationale de solidarité pour l’autonomie (CNSA), pour 22 Md€ au fonds de solidarité pour la vieillesse (FSV), pour 17 Md€ aux organismes d’assurance chômage, pour 14 Md€ à la caisse nationale d’allocations familiales (CNAF) et pour 8 Md€ à la caisse d’amortissement de la dette sociale (CADES). La CRDS est affectée à la CADES et la CSA à la CNSA. 5 CJUE 26 février 2015, Ministre de l’économie contre De Ruyter, C-623/13 6 La CSG sur les revenus du capital est seulement affectée au fonds de solidarité vieillesse (FSV), à l’assurance-chômage (UNEDIC) et à la Caisse d’amortissement de la dette sociale (CADES). Le prélèvement de solidarité sur les revenus du capital est affecté au budget général de l’Etat. 7 Conseil constitutionnel, décision n° 2000-437 DC du 19 décembre 2000.
 
 <!-- p. 24 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 13 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Ainsi, entre 2010 et 2023, la part de l’imposition des revenus dans le PIB a augmenté de 1,8 point. La hausse des prélèvements obligatoires de 41,4% du PIB en 2010 à 43,2% en 2023 (+ 1,8 point) a été supportée par l’imposition des revenus, les autres prélèvements demeurant, dans l’ensemble, stables. Cet effet s’explique par l’augmentation spontanée de la part des recettes de l’IR dans le PIB, liée à la mécanique du barème8. Il reflète aussi des mesures nouvelles, notamment la hausse des taux de CSG associée à une baisse des cotisations sociales en 2017 et la montée en puissance des prélèvements sociaux sur les revenus du capital dont le taux est passé de 3,1% en 20109 à 7,5% pour le prélèvement de solidarité aujourd’hui. En revanche, l’instauration du prélèvement forfaitaire unique (PFU) en 2017 n’a pas entraîné sur le court terme de pertes pour les finances publiques (cf. Chapitre II).
 
@@ -553,7 +524,6 @@ Source : A. Besly, M. Legros, La comparaison internationale des systèmes d’im
 
 <!-- p. 25 -->
 <!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Malgré cette augmentation, le niveau des recettes fiscales issues de l’impôt sur les revenus, les profits et le capital et payées par les personnes physiques en France (9,5%) restait proche de la moyenne de l’OCDE (8,3%) en 2021 et inférieur à celui de la plupart de ses principaux partenaires européens : Allemagne (10,5%), Belgique (11,3%), Italie (11%), Royaume-Uni (10%) et même Luxembourg (10,1%). Seules l’Espagne et la Suisse présentaient un niveau inférieur (8,6%).
 
@@ -571,7 +541,6 @@ De même, l’IS est une imposition sur les revenus des sociétés qui pèse sur
 
 <!-- p. 26 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 15 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Certaines impositions pèsent sur la masse salariale mais échappent au champ du présent rapport compte tenu de leur objet et de leur paiement par l’employeur. Il s’agit de la taxe sur les salaires, du versement au fonds national d’aide au logement (FNAL), de la participation des employeurs à l’effort de construction, de la contribution patronale au dialogue social, du versement mobilité, ou encore de la contribution unique à la formation et à l’alternance.
 
@@ -585,7 +554,6 @@ Enfin, les impositions visant à taxer plus lourdement les revenus non soumis au
 
 <!-- p. 27 -->
 <!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 -L’égalité verticale passe par une évaluation de la capacité contributive des contribuables. Elle trouve son fondement juridique dans le principe constitutionnel d’égalité devant les charges publiques, affirmé par l’article 13 de la DDHC : « une contribution commune est indispensable : elle doit être également répartie entre tous les citoyens, en raison de leurs facultés ». Il s’agit de garantir que les impositions sur les revenus des ménages respectent une exigence de progressivité globale et de prise en compte du foyer, et que le taux retenu n’a pas un caractère confiscatoire.
 
@@ -597,7 +565,6 @@ En 1990, la CSG avait pour objectif de constituer un impôt cohérent assurant u
 
 <!-- p. 28 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 17 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La France fait donc partie des pays pour lesquels la mise en œuvre du principe d’égalité dans ses différentes dimensions constitue un objectif cardinal de l’imposition des revenus. Les principes d’égalité devant l’impôt et de progressivité sont également centraux en Italie ou en Espagne, où ils sont inscrits dans la Constitution. En Suède, les principes d’égalité, de justice fiscale et d’équité sont reconnus par les lois fondamentales, sans toutefois aller jusqu’à une reconnaissance constitutionnelle du principe de progressivité. Pour autant, ces principes ne sont pas les seuls à guider la politique fiscale en Europe : certains Etats assignent à l’impôt sur le revenu des objectifs tels que l’augmentation du taux d’emploi au Danemark, la recherche d’une croissance économique durable en Estonie, ou encore ces deux principes combinés à la lutte contre l’inflation en Suède14.
 
@@ -615,7 +582,6 @@ Dans son rapport de 2015, le CPO identifiait deux scénarios de fusion de l’IR
 
 <!-- p. 29 -->
 <!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 À défaut d’une fusion, le rapport appelait à assurer une imposition plus cohérente, notamment sur le sujet de la déductibilité de la CSG. Originellement, elle n’était pas déductible de l’assiette de l’IR, mais l’est devenue à compter de 1997 pour les nouvelles parts de CSG. En 2024, pour les revenus soumis à la CSG au taux plein, 70% de la CSG est déductible de l’IR17. Le rapport soulignait aussi la complexité et la relative incompréhension qui en résultaient pour les citoyens. Le rapport privilégiait le passage à une non-déductibilité totale, présentée comme une solution conforme à la règle fiscale de droit commun selon laquelle les impôts de même nature ne sont pas déductibles entre eux18.
 
@@ -627,7 +593,6 @@ Dans un contexte marqué par l’absence de perspective de court ou moyen terme 
 
 <!-- p. 30 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 19 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Le rapport plaide pour des ajustements des impositions des revenus, à la fois à la hausse et à la baisse, destinés à rendre plus équitables ces prélèvements dans leur ensemble.
 
@@ -641,7 +606,6 @@ Enfin le chapitre IV montre que les exigences d’égalité horizontale et verti
 
 <!-- p. 32 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 21 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 # Chapitre I - Un système progressif prenant en compte la structure familiale
 
@@ -657,7 +621,6 @@ La progressivité de l’imposition des revenus constitue l’un des éléments 
 
 <!-- p. 33 -->
 <!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ### 1.1. L’impôt sur le revenu prévoit l’application d’un barème progressif, là où les prélèvements sociaux sont en principe fondés sur des taux proportionnels
 
@@ -683,14 +646,11 @@ La progressivité de l’imposition est donc affectée par divers mécanismes pr
 
 <!-- p. 34 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 23 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Dans l’ensemble, le calcul de l’IR repose sur un barème « réel », constitué pour un célibataire, de sept tranches. En plus du barème « apparent » de l’IR23, il faut en effet tenir compte de la CEHR qui a pour effet pratique24 de créer deux tranches supplémentaires en haut de barème (à 250 000 € et 500 000 €). Par ailleurs, le mécanisme de la décote, qui avait initialement pour objet de retarder l’entrée dans le barème de l’IR des célibataires qui ne pouvaient bénéficier du quotient familial, modifie les taux et les seuils des tranches applicables en bas de barème (cf. section 2.3 du présent chapitre).
 
-##### Tableau n° 2 : Présentation simplifiée du barème résultant de l’application de l’IR, incluant la décote, et de la CEHR, applicable en 2024 pour les revenus 2023
-
 <!-- tableau id=p034-t393 pages=34 -->
-Tableau n° 2 : Présentation simplifiée du barème résultant de l’application de l’IR, incluant la décote, et de la CEHR, applicable en 2024 pour les revenus 2023
+- **Titre** : Tableau n° 2 : Présentation simplifiée du barème résultant de l’application de l’IR, incluant la décote, et de la CEHR, applicable en 2024 pour les revenus 2023
 
 | Individu célibataire sans enfants › Seuil d’entrée | Individu célibataire sans enfants › Taux marginal | Couple soumis à imposition commune sans enfants › Seuil d’entrée (revenus du foyer) | Couple soumis à imposition commune sans enfants › Seuil d’entrée (par part fiscale) | Couple soumis à imposition commune sans enfants › Taux marginal |
 | --- | --- | --- | --- | --- |
@@ -702,11 +662,10 @@ Tableau n° 2 : Présentation simplifiée du barème résultant de l’applicati
 | › 177 106 € | 45 % | 354 212 € | 177 106 € | 45 % |
 | › 250 000 € | 48 % | 500 000 € | 250 000 € | 48 % |
 | 500 000 € | 49 % | 1 000 000 € | 500 000 € | 49 % |
+
+- **Source** : Melot, Repetti-Deiana (2024), CPO, RP1, op. cit.
+- **Lecture** : Le taux appliqué aux couples soumis à imposition commune est de 15,98% sur la part des revenus comprise entre 15 812 € et 25 799 € et de 11% sur la part des revenus comprise entre 25 799 € et 28 797 €, du fait du mécanisme de la décote (cf. section 2.3 du présent chapitre).
 <!-- /tableau -->
-
-Source : Melot, Repetti-Deiana (2024), CPO, RP1, op. cit.
-
-Note de lecture : Le taux appliqué aux couples soumis à imposition commune est de 15,98% sur la part des revenus comprise entre 15 812 € et 25 799 € et de 11% sur la part des revenus comprise entre 25 799 € et 28 797 €, du fait du mécanisme de la décote (cf. section 2.3 du présent chapitre).
 
 Si les prélèvements sociaux sont acquittés dès le premier euro et sont en principe proportionnels au revenu, ce principe est tempéré par l’existence de taux réduits sur les revenus de remplacement25.
 
@@ -714,14 +673,11 @@ Si les prélèvements sociaux sont acquittés dès le premier euro et sont en pr
 
 <!-- p. 35 -->
 <!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 L’éligibilité à ces taux est fonction du revenu fiscal de référence (RFR)26, après prise en compte de la structure familiale. Ainsi, en 2024, un taux de CSG de 0% s’applique aux revenus de remplacement perçus par un célibataire dont le RFR était inférieur en 2022 à 15 331 €. Il s’y ajoute deux taux dérogatoires (« réduit » et « médian ») soumis à conditions de ressources selon les mêmes modalités : ainsi, le taux médian de CSG de 6,6% s’applique à un retraité célibataire dont le RFR ne dépassait pas 24 812 € en 2022.
 
-##### Tableau n° 3 : Taux de CSG applicable, par type de revenu assujetti et niveau de RFR
-
 <!-- tableau id=p035-t327 pages=35 -->
-Tableau n° 3 : Taux de CSG applicable, par type de revenu assujetti et niveau de RFR
+- **Titre** : Tableau n° 3 : Taux de CSG applicable, par type de revenu assujetti et niveau de RFR
 
 | Assiette | + | Taux de CSG | Seuils de RFR (pour › 1 part fiscale) | Seuils de RFR (pour › 2 parts fiscales) |
 | --- | --- | --- | --- | --- |
@@ -741,11 +697,10 @@ Tableau n° 3 : Taux de CSG applicable, par type de revenu assujetti et niveau d
 | ›› |  |  |  | 24 525€ |
 | ›› | Exonération | 0,0% | < 12 230€ | < 18 760€ |
 | › Revenus du capital |  | 9,2% | - | - |
+
+- **Source** : Melot, Repetti-Deiana (2024), CPO, RP1, op. cit.
+- **Lecture** : Lorsque le revenu fiscal de référence d’un célibataire dépasse 24 812€ annuels, l’ensemble de ses pensions de retraite sont assujetties à la CSG au taux plein de 8,3%.
 <!-- /tableau -->
-
-Source : Melot, Repetti-Deiana (2024), CPO, RP1, op. cit.
-
-Note de lecture : Lorsque le revenu fiscal de référence d’un célibataire dépasse 24 812€ annuels, l’ensemble de ses pensions de retraite sont assujetties à la CSG au taux plein de 8,3%.
 
 ### 1.2. L’IR ne concerne qu’une minorité de foyers fiscaux, mais la grande majorité d’entre eux sont mis à contribution par les prélèvements sociaux
 
@@ -755,7 +710,6 @@ Sur 40,2 millions de foyers fiscaux, seuls 18,5 millions ont été effectivement
 
 <!-- p. 36 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 25 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Ce phénomène n’a au demeurant rien de nouveau : la « taxe progressive complémentaire » créée par la loi du 15 juillet 1914 sur l’impôt sur le revenu ne touchait que les revenus supérieurs à 5 000 francs, soit seulement 500 000 foyers fiscaux sur les 11 millions que comptait la France28.
 
@@ -767,16 +721,13 @@ Ce système d’imposition au premier euro, lorsqu’on prend en compte l’impo
 
 <!-- p. 37 -->
 <!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ### 1.3. Les très hauts revenus sont soumis à des taux d’imposition élevés du fait de la structure du barème de l’IR
 
 L’impôt sur le revenu français se caractérise par l’application des tranches les plus hautes aux seuls contribuables aux revenus particulièrement élevés. Ainsi, on peut estimer qu’en 2023, sur 18,5 millions de foyers fiscaux effectivement imposés, 12,7 millions étaient situés dans la première tranche à 11%30. Seuls 5,5 millions de foyers étaient imposés dans la tranche à 30% (14% de l’ensemble des foyers fiscaux) et seulement 300 000 dans la tranche à 41% (1% des foyers fiscaux). L’application de la tranche la plus haute de la CEHR aboutit à un taux supérieur statutaire de 49%, lequel n’est atteint que pour un niveau de salaire de 14,2 fois le salaire moyen 2022, soit environ 450 000 euros par an. À l’inverse, chez nos voisins européens, les tranches supérieures d’impôt sur le revenu sont généralement atteintes entre 1 et 5 fois le salaire moyen : seule l’Espagne se rapproche à cet égard de la France en prévoyant que le taux marginal de 45% est atteint à un multiple de 10,8 fois le salaire moyen31.
 
-##### Tableau n° 4 : Impôt sur le revenu avant CI, par dixième de revenu déclaré par unité de consommation (UC)
-
 <!-- tableau id=p037-t468 pages=37 -->
-Tableau n° 4 : Impôt sur le revenu avant CI, par dixième de revenu déclaré par unité de consommation (UC)
+- **Titre** : Tableau n° 4 : Impôt sur le revenu avant CI, par dixième de revenu déclaré par unité de consommation (UC)
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -784,9 +735,9 @@ Tableau n° 4 : Impôt sur le revenu avant CI, par dixième de revenu déclaré 
 | Impôt total du |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › dixième (en | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 1,3 | 3,2 | 6,8 | 14,3 | 72,1 | 57,5 | 31,9 | 98,1 |
 | Md€) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Belkhir, Garrigue (2024), CPO, RP2, op. cit. Données et calculs : Modèle de micro-simulation de la DG Trésor, POTE 2021
+- **Source** : Belkhir, Garrigue (2024), CPO, RP2, op. cit. Données et calculs : Modèle de micro-simulation de la DG Trésor, POTE 2021
+<!-- /tableau -->
 
 En conséquence, 73,5 % de l’impôt sur le revenu avant crédits d’impôt32 (soit 72,1 Md€) était acquitté par le dixième le plus aisé en 2023, et même 32,5 % (soit 31,9 Md€) par le centième le plus aisé. La concentration se poursuit, à une maille plus fine, aux niveaux supérieurs de la distribution : 13% de l’impôt total est acquitté par le millième le plus aisé (99,9%) et même 5% par le dix-millième le plus aisé (99,99%)33.
 
@@ -794,7 +745,6 @@ En conséquence, 73,5 % de l’impôt sur le revenu avant crédits d’impôt32 
 
 <!-- p. 38 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 27 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Le taux marginal maximal cumulé résultant du barème et des prélèvements sociaux est élevé sans être confiscatoire. Le Conseil constitutionnel évalue l’existence d’une imposition confiscatoire sur la base d’un taux d'imposition cumulé, qualifié de « taux marginal maximal d'imposition », lequel correspond à celui que paierait le contribuable qui devrait acquitter le maximum de chacune des impositions pesant sur son revenu34. Pour les revenus d’activité des contribuables aux revenus les plus élevés, ce taux marginal d’imposition, appliqué au revenu net de charges professionnelles, peut dépasser 56%35 Dans un avis rendu le 21 mars 2013, le Conseil d’État a estimé que le taux marginal maximal d’imposition susceptible de déclencher la censure du Conseil constitutionnel correspondait aux deux tiers des revenus perçus, soit 66%36.
 
@@ -808,7 +758,6 @@ Le poids économique du seul IR est resté comparable, puisqu’entre 1965 et 19
 
 <!-- p. 39 -->
 <!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Durant l’ensemble des années 1960, le barème de l’IR était constitué de 8 tranches, contre 7 aujourd’hui (avec le CEHR). Le taux applicable à la tranche la plus élevée était situé entre 60 et 70%, contre 49% en 2024. En revanche, les revenus du capital bénéficiaient alors d’un traitement plus favorable : ainsi les plus-values, et notamment les plus-values mobilières, n’étaient pas imposées. Or, elles représentent près du quart du revenu déclaré total des 0,01% des foyers les plus aisés en 2024.
 
@@ -822,7 +771,6 @@ La progressivité de l’imposition des revenus (IR-CEHR et PS) est forte au sei
 
 <!-- p. 40 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 29 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 2 : Taux moyen d’imposition par dixième de revenu déclaré par UC, pour l’IR seul, les prélèvements sociaux (PS) et pour l’ensemble IR & PS
 
@@ -836,7 +784,6 @@ Les calculs effectués par le CPO39 sur les revenus salariaux bruts pour différ
 
 <!-- p. 41 -->
 <!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 3 : Évolution du taux moyen de prélèvements obligatoires acquitté par les personnes physiques, selon le niveau de salaire, dans les pays cibles (2022)
 
@@ -846,7 +793,6 @@ Le constat d’une progressivité intermédiaire à l’échelle internationale 
 
 <!-- p. 42 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 31 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ## 2. L’impôt sur le revenu est aussi le vecteur principal de la prise en compte de la structure familiale
 
@@ -862,7 +808,6 @@ En revanche, en matière de prélèvements sociaux, l’impôt est acquitté à 
 
 <!-- p. 43 -->
 <!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La conjugalisation de l’IR s’opère à titre principal par l’application du quotient conjugal (QC) au revenu global des deux membres du foyer. Le principe du QC est resté le même depuis son instauration en 1946 : l’imposition unique due par le foyer est calculée en appliquant le barème de l’IR à la moitié des revenus des deux déclarants, et en multipliant l’imposition ainsi obtenue par deux. En cas d’écart entre les revenus des deux membres du couple, et compte tenu de l’effet du barème progressif, il en résulte une économie d’impôt par rapport à une situation d’imposition individuelle de chaque membre du foyer. Cette économie d’impôt atteint un plafond naturel à 35 355 € lorsque le revenu du premier apporteur de revenus est égal à deux fois le seuil de la tranche supérieure (en tenant compte de la CEHR), c’est-à-dire 1 000 000 €, et que le revenu du second est nul44.
 
@@ -878,7 +823,6 @@ Une étude de 202146 estime que dans l’ensemble, sur près de 10 millions de m
 
 <!-- p. 44 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 33 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La prise en compte du couple dans l’imposition des revenus varie largement au sein même de l’Union européenne. Ainsi, l’Italie ou la Suède prévoient une imposition individuelle sans aucun mécanisme de transfert d’allocations ou de combinaison des revenus. Le Royaume-Uni et l’Estonie prévoient une imposition individuelle, mais permettent, sous certaines conditions, le transfert entre époux ou partenaires civils de « l’exonération de base » non utilisée, ce qui revient à accorder un avantage aux couples seulement lorsque les revenus du second apporteur de revenus ne seraient pas suffisants pour qu’il entre seul dans le barème de l’IR. Enfin, l’Allemagne, la Belgique, l’Espagne ou les Pays-Bas prévoient la possibilité de combiner les revenus du couple pour calculer l’impôt dû47.
 
@@ -892,7 +836,6 @@ Source : Besly, Legros (2024), CPO, RP3, op. cit., d’après données OCDE. Not
 
 <!-- p. 45 -->
 <!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La conjugalisation réduit le taux moyen d’imposition de 7,9 points en France. L’effet est ainsi inférieur au quotient conjugal belge (- 11 points)49 ou au mécanisme d’exemption élargie d’impôt pour les couples (Mariage Allowance) au Royaume-Uni (- 8,7 points). Il est plus favorable qu’en Espagne qui offre une diminution de la pression fiscale de 7,6 points et a fortiori au Danemark (-6,7 points) qui pratique la taxation individuelle mais prévoit un transfert possible pour les couples mariés des déductions et crédits d’impôts non utilisés par le conjoint, qui sont nombreuses pour les travailleurs de la classe moyenne50.
 
@@ -908,14 +851,11 @@ Le QC bénéficie fortement aux ménages les plus aisés. Dans l’hypothèse mo
 
 <!-- p. 46 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 35 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 1,9 Md€ pour ceux du dernier centième53. Il convient néanmoins de souligner que le mécanisme du QC ne procure de gains qu’aux seuls ménages les plus aisés dont les revenus sont hétérogènes et est sans effet pour les ménages aisés dont les revenus sont homogènes. En effet, le QC vise à garantir l’équité horizontale : deux ménages ayant des revenus similaires acquitteront le même montant d’IR quelle que soit la contribution respective des membres du couple au revenu global du ménage.
 
-##### Tableau n° 5 : Économie d’impôt associée à l’application du quotient conjugal
-
 <!-- tableau id=p046-t327 pages=46 -->
-Tableau n° 5 : Économie d’impôt associée à l’application du quotient conjugal
+- **Titre** : Tableau n° 5 : Économie d’impôt associée à l’application du quotient conjugal
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,9 +871,9 @@ Tableau n° 5 : Économie d’impôt associée à l’application du quotient co
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | 0,4 | 0,8 | 0,9 | 1,0 | 1,1 | 1,3 | 1,6 | 1,8 | 2,1 | 2,3 | 1,2 | 0,3 | 13,3 |
 | › couples (en M) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Belkhir, Garrigue (2024), CPO, RP2, op.cit. Données et calculs :  Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023.
+- **Source** : Belkhir, Garrigue (2024), CPO, RP2, op.cit. Données et calculs : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023.
+<!-- /tableau -->
 
 ### 2.2. La prise en compte des autres charges de famille manque de cohérence
 
@@ -945,7 +885,6 @@ L’avantage résultant de l’application du quotient familial (QF) pour les pa
 
 <!-- p. 47 -->
 <!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Toutefois, depuis 1982, le bénéfice apporté par chaque demi-part au foyer fiscal est plafonné. Aux termes de la loi de finances pour 2014, il a été fixé à 1 500 € et est depuis lors revalorisé en fonction de l’inflation. Ainsi, pour un couple avec un enfant, il est atteint lorsque les revenus du couple atteignent 70 641 €, soit 35 320 € par personne, c’est-à-dire un foyer fiscal appartenant au 8e dixième de la distribution.
 
@@ -959,7 +898,6 @@ En revanche, à un même niveau de revenu, le système français est très favor
 
 <!-- p. 48 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 37 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### 2.2.2. Les autres demi-parts additionnelles relèvent de choix historiques sans logique d’ensemble
 
@@ -975,7 +913,6 @@ Introduite en 1981, la décote avait initialement pour objet de retarder l’ent
 
 <!-- p. 49 -->
 <!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Pour un célibataire sans enfants, l’application de la décote n’a pas d’autre effet que l’application d’un barème « réel » distinct du barème affiché par le code général des impôts (CGI). Pour les revenus 2023, la première tranche « apparente » applicable à un célibataire se situe à un niveau de 11 294 € avec un taux marginal de 11%. Toutefois, en tenant compte de la décote, un célibataire sans enfants n’est imposé que lorsque ses revenus atteignent 16 764 €. S’ils sont situés entre ce seuil et celui de l’entrée dans la deuxième tranche (28 797 €), ces revenus sont, en revanche, taxés à un taux marginal plus élevé que le taux apparent (15,98%)57. La décote s’annule exactement à l’entrée dans cette même deuxième tranche et n’a donc aucun effet pour les revenus situés dans les tranches supérieures. Autrement dit, pour un célibataire sans enfants, de façon parfaitement neutre, la décote pourrait être supprimée et remplacée par une augmentation du seuil d’entrée dans la première tranche (16 764 €), avec un taux marginal rehaussé à 15,98% : c’est le « barème réel ».
 
@@ -985,7 +922,6 @@ A contrario, l’application de la décote au lieu d’un « barème réel » p�
 
 <!-- p. 50 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 39 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 6 : Décote plutôt que barème réel – cas-types
 
@@ -1003,7 +939,6 @@ Source : Belkhir, Garrigue (2024), CPO, RP2, op. cit.
 
 <!-- p. 51 -->
 <!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ### 2.4. Une mise en cohérence du système est souhaitable
 
@@ -1025,7 +960,6 @@ Par ailleurs, l’individualisation de l’impôt, qu’elle soit obligatoire ou
 
 <!-- p. 52 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 41 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Il n’en reste pas moins que les modalités de prise en compte du couple dans l’IR sont aujourd’hui plus favorables pour les foyers aux revenus élevés mais hétérogènes, que pour ceux positionnés à l’entrée dans le barème. Les premiers bénéficient en effet de l’application du quotient conjugal sans mécanisme d’atténuation en haut de barème : dans leur cas, la prise en compte des charges de famille, c’est-à-dire des obligations civiles réciproques résultant du mariage ou du PACS, aboutit, par rapport à une imposition séparée, à un traitement fiscal plus favorable qui peut atteindre 35 355 € par foyer fiscal. A l’inverse, 3 millions de foyers fiscaux, essentiellement issus des « classes moyennes, » sont perdants à la conjugalisation du fait du mécanisme de la décote.
 
@@ -1035,7 +969,6 @@ La conjugalisation complète de la décote permettrait de remédier, pour une la
 
 <!-- p. 53 -->
 <!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 4,9 millions de foyers fiscaux gagnants situés entre le 6e et le 9e dixièmes de la distribution62.
 
@@ -1051,7 +984,6 @@ D’un point de vue opérationnel, le plafonnement de l’effet du QC s’entend
 
 <!-- p. 54 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 43 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Ainsi conçu, ce plafonnement permettrait de générer 1,1 Md€ avec un plafond de 10 000€66. Ce supplément d’impôt serait concentré sur le dernier dixième des ménages et concernerait environ 200 000 foyers fiscaux.
 
@@ -1067,7 +999,6 @@ Le traitement relativement favorable des couples contraste avec celui des famill
 
 <!-- p. 55 -->
 <!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La réintégration de la décote dans un « barème réel » de l’IR, au-delà de sa seule conjugalisation, permettrait donc d’avantager les familles situées dans la tranche à 11%. Cette réforme concernerait notamment les parents isolés et les familles nombreuses, pour lesquelles le quotient familial est en principe conçu comme un instrument significatif de réduction de la charge fiscale – mais qui se trouvent relativement perdants à se voir appliquer le « barème apparent » de l’article 197 du CGI plutôt que le « barème réel » appliqué aux célibataires. La suppression totale de la décote serait toutefois coûteuse pour les finances publiques, puisqu’elle peut être estimée à 2,8 Md€ (y inclus le coût de sa conjugalisation examinée ci-dessus, soit 1,3 Md€).
 
@@ -1079,7 +1010,6 @@ Enfin, l’attribution d’une demi-part de quotient familial devrait être harm
 
 <!-- p. 56 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 45 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Recommandation n° 3 : Supprimer la demi-part supplémentaire bénéficiant aux personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge, car elle ne correspond à aucune charge effective assurée par le foyer fiscal au moment du paiement de l’impôt.
 
@@ -1088,7 +1018,7 @@ Recommandation n° 3 : Supprimer la demi-part supplémentaire bénéficiant aux 
 Au total, les trois propositions précédentes permettent à la fois de renforcer la progressivité de l’impôt sur le revenu et d’améliorer la prise en compte des charges familiales. Leur coût net pour les finances publiques serait compris entre 1,9 et 3,2 Md€, en fonction de l’hypothèse retenue pour le plafond du quotient familial. Les gagnants seraient essentiellement concentrés entre les 7e et 9e dixièmes de la distribution, les perdants dans le dernier dixième.
 
 <!-- tableau id=p056-t455 pages=56 -->
-Tableau n° 6 : Synthèse financière des recommandations (chapitre I)
+- **Titre** : Tableau n° 6 : Synthèse financière des recommandations (chapitre I)
 
 | Public | Mesure | Impact finances publiques (en Md€) |
 | --- | --- | --- |
@@ -1101,7 +1031,6 @@ Tableau n° 6 : Synthèse financière des recommandations (chapitre I)
 
 <!-- p. 57 -->
 <!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 # Chapitre II – Des écarts d’imposition entre types de revenus
 
@@ -1125,7 +1054,6 @@ Pour l’IR, le législateur distingue huit principales catégories de revenus, 
 
 <!-- p. 58 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 47 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 -les traitements, salaires, pensions et rentes viagères (V), auxquels se rattachent les rémunérations allouées aux gérants et associés de certaines sociétés (III) ;
 
@@ -1189,7 +1117,6 @@ Source : Melot, Repetti-Deiana (2024), CPO, RP1 , op. cit.
 
 <!-- p. 59 -->
 <!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 7 : Quel périmètre de revenu considérer ?
 
@@ -1209,7 +1136,6 @@ Ont été déclarés, en 2023, pour être soumis à l’IR, 841 Md€ de revenus
 
 <!-- p. 60 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 49 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 7 : Composition du revenu déclaré, par dixième de revenu déclaré par unité de consommation (UC), en pourcentage
 
@@ -1219,7 +1145,6 @@ Les foyers les plus aisés se caractérisent par une part des revenus du capital
 
 <!-- p. 61 -->
 <!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 8 : Revenus déclarés par dix-millième de revenu déclaré par UC dans le dernier millième de la distribution
 
@@ -1235,7 +1160,6 @@ Les travaux préparatoires du présent rapport70 ont permis d’étudier les tau
 
 <!-- p. 62 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 51 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Tableau n° 8 : Echelle des revenus (2022)
 
@@ -1259,7 +1183,6 @@ Cette différence s’atténue mais ne disparaît pas lorsqu’on élargit l’a
 
 <!-- p. 63 -->
 <!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 9 : Taux d’imposition des dividendes, des revenus fonciers, des revenus du travail salarié et des revenus d’indépendants
 
@@ -1275,7 +1198,6 @@ Aucun principe juridique ou économique ne commande que les différentes catégo
 
 <!-- p. 64 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 53 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 - Sous un angle économique, la littérature économique ne recommande pas nécessairement que les taux d’imposition sur des catégories de revenus différentes, telles que le travail et le capital, soient alignés, car leur imposition relève de logiques différentes.
 
@@ -1291,7 +1213,6 @@ Les revenus du travail salarié sont soumis à des taux d’imposition cumulés 
 
 <!-- p. 65 -->
 <!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 8 : Comment calculer les taux « d’imposition économique »
 
@@ -1315,7 +1236,6 @@ En pratique, le taux « d’imposition économique » moyen des salaires évolue
 
 <!-- p. 66 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 55 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 précédemment, cette comparaison est difficile, compte tenu des différents modèles de financement de la protection sociale, certains par l’impôt, d’autres par des cotisations sociales. Toutefois, les données de l’OCDE74 montrent que le taux effectif cumulé de prélèvements en France est égal à 45% du salaire super-brut au niveau d’un salaire moyen (contre 35% en Espagne, au Royaume-Uni ou au Danemark) et dépasse même 60% au niveau de 20 salaires moyens75. Parmi les Etats étudiés dans les travaux préparatoires au présent rapport, seule la Belgique applique un taux de prélèvements obligatoires plus élevé sur les hauts revenus du travail.
 
@@ -1329,7 +1249,6 @@ Les revenus nets de charge des indépendants sont soumis à des taux « d’impo
 
 <!-- p. 67 -->
 <!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ### 2.2. Le développement des compléments de salaire exonérés fragilise l’égalité devant l’impôt
 
@@ -1393,12 +1312,9 @@ D’une part, certains revenus salariaux annexes ou complémentaires bénéficie
 
 <!-- p. 68 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 57 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 10 : Évolution du coût des exonérations d’impôt sur le revenu des compléments de salaire hors PPV, 2011 – 2022
 
 <!-- tableau id=p068-t266 pages=68 -->
-Tableau n° 10 : Évolution du coût des exonérations d’impôt sur le revenu des compléments de salaire hors PPV, 2011 – 2022
+- **Titre** : Tableau n° 10 : Évolution du coût des exonérations d’impôt sur le revenu des compléments de salaire hors PPV, 2011 – 2022
 
 | € constants 2022, IRPP | 2011 | 2022 | Évolution |
 | --- | --- | --- | --- |
@@ -1408,9 +1324,9 @@ Tableau n° 10 : Évolution du coût des exonérations d’impôt sur le revenu 
 | Épargne retraite, actions gratuites | nc | 351 |  |
 | Rupture contrat de travail | 24 | 279 | \+1045% |
 | Total | 3435 | 5656 | \+65% |
-<!-- /tableau -->
 
-Source : Mazeau, Suard (2024), CPO, RP5, op.cit. d’après Voies et moyens PLF 2012 et 2024.
+- **Source** : Mazeau, Suard (2024), CPO, RP5, op.cit. d’après Voies et moyens PLF 2012 et 2024.
+<!-- /tableau -->
 
 D’autre part, une partie d’entre eux font également l’objet d’exemption de prélèvements sociaux pour un coût d’1,5 Md€ (hors PPV). Tel est le cas des indemnités de rupture du contrat de travail et des différents compléments de rémunération (tickets restaurant, chèque vacances, versement transport, chèques emploi service), avec des montants significatifs et une augmentation globale encore plus importante que pour l’IR78.
 
@@ -1422,7 +1338,6 @@ Il s’y ajoute la prime de partage de la valeur (PPV), dispositif borné au 31 
 
 <!-- p. 69 -->
 <!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 10 : Répartition des salariés bénéficiaires des avantages fiscaux par niveau de salaire, 2022
 
@@ -1436,7 +1351,6 @@ Ces avantages ne s’adressent pas tous au même public. Il ressort des travaux 
 
 <!-- p. 70 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 59 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 dépassant 5 salaires moyens. Le CPO a reconstitué les taux d’imposition d’un salarié pour lequel l’employeur aurait composé la rémunération de façon à maximiser ces différents avantages (ou « salarié optimisé ») Ainsi, pour un salaire égal à 1,25 SMIC annuel (soit 26 504 € en brut et 20 980 € en net au 1er janvier 2024), les compléments de salaire peuvent, en droit, représenter jusqu’à 46 % des revenus totaux. Les gains d’une telle optimisation sont maximaux autour d’un salaire moyen82, où ils permettent de réduire le taux d’imposition économique cumulé (y compris cotisations non-contributives) de 12 points, soit près du tiers. Entre 0,75 et 1 salaire moyen, un salarié dont la composition du salaire serait ainsi optimisée se verrait soumettre à des niveaux « d’imposition économique » également inférieurs à celui d’un indépendant disposant des mêmes revenus.
 
@@ -1450,7 +1364,6 @@ Or, le cumul de ces avantages fiscaux peut avoir d’autres effets non désirabl
 
 <!-- p. 71 -->
 <!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Un plafonnement global de ces avantages serait complexe à mettre en œuvre. Sans doute un tel plafonnement (en valeur ou en pourcentage du salaire) permettrait-il de faire obstacle à ce qu’une part substantielle de la rémunération échappe à toute contribution au financement des charges publiques. Pour l’IR, cette mesure serait néanmoins complexe à mettre en œuvre et soumise à des risques juridiques. La jurisprudence du Conseil constitutionnel exclut en principe, dans le cadre d’un mécanisme de plafonnement global, les avantages affectant l’assiette de l’impôt, pour leur complexité et le caractère imprévisible de leurs effets pour le contribuable84. Le montant final de ces avantages est en effet fonction du taux moyen d’imposition, lequel dépend à son tour du montant de revenus, qui n’est pas nécessairement connu ex ante.
 
@@ -1460,7 +1373,6 @@ Un plafonnement global de ces avantages serait complexe à mettre en œuvre. San
 
 <!-- p. 72 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 61 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La suppression du dispositif d’exonération en matière d’IR et de prélèvements sociaux, aujourd’hui borné au 31 décembre 2026, serait susceptible de générer des recettes fiscales supplémentaires entre 220 et 330 M€86 - hors impact en matière de cotisations sociales.
 
@@ -1478,7 +1390,6 @@ De longue date, s’agissant des impositions sur le revenu, les indépendants b�
 
 <!-- p. 73 -->
 <!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 travailleurs des plateformes. Tel est le cas lorsque l’activité économique est de taille réduite, génère peu de charges et qu’un arbitrage est possible entre contrat de travail et création d’une activité d’autoentreprise87. Dans ces configurations, l’option pour le régime micro-BNC permet de déduire des revenus 34 % du chiffre d’affaires brut, contre 10 % du salaire lorsque l’activité est salariée – à la seule condition d’un plafond de chiffre d’affaires de 77 700 €, ce qui représente, en l’absence de charges, près de 4 SMIC. D’autre part, l’application d’un taux global couvrant les prélèvements sociaux et les cotisations sociales de 21,2% est inférieur au taux cumulé des prélèvements sociaux et des cotisations sociales pesant sur un salaire de même niveau (45,4%), en contrepartie, il est vrai, d’une perte de droits sociaux pour le travailleur indépendant88.
 
@@ -1492,7 +1403,6 @@ Les prélèvements sur les revenus de remplacement sont particuliers des lors qu
 
 <!-- p. 74 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 63 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La France a fait le choix de ne taxer que les prestations sociales constitutives de revenus différés et financées par des cotisations contributives. Sont ainsi intégrés au revenu imposable à l’impôt sur le revenu, et taxés aux prélèvements sociaux, les pensions de retraite et d’invalidité ainsi que les allocations chômage, les indemnités journalières de sécurité sociale (IJSS), les indemnités d’activité partielle et d’activité partielle de longue durée. En revanche, sont exemptés de ces impositions les prestations en argent ou en nature versées par les branches maladie ou famille89.
 
@@ -1506,14 +1416,11 @@ En France, les revenus de remplacement sont par ailleurs taxés selon des modali
 
 <!-- p. 75 -->
 <!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 bénéficie en quasi-totalité à la moitié supérieure de la distribution des revenus. Contrairement aux salaires qui bénéficient d’un abattement de 10% en apparence similaire, il ne se justifie pas par la prise en compte de frais professionnels et constitue une dépense fiscale. À sa création le dispositif d’abattement en 1977 était justifié par « l’accroissement de la pression fiscale consécutive au départ à la retraite (…) ressenti comme une injustice92 ». Dans les documents budgétaires actuels, la justification du dispositif est limitée à la finalité d’« aider les personnes retraitées »93.
 
-##### Tableau n° 11 : Gain fiscal résultant de l’abattement de 10% sur les pensions de retraite, par dixième de revenu déclaré par UC
-
 <!-- tableau id=p075-t351 pages=75 -->
-Tableau n° 11 : Gain fiscal résultant de l’abattement de 10% sur les pensions de retraite, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 11 : Gain fiscal résultant de l’abattement de 10% sur les pensions de retraite, par dixième de revenu déclaré par UC
 
 | Décile | 0-10% | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1530,15 +1437,14 @@ Tableau n° 11 : Gain fiscal résultant de l’abattement de 10% sur les pension
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › | 0,0 | 0,0 | 0,0 | 0,1 | 0,8 | 1,2 | 1,6 | 1,6 | 1,6 | 1,4 | 8,4 |
 | › bénéficiaires (en M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Belkhir, Garrigue (2024), CPO, RP2, op. cit., Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023
+- **Source** : Belkhir, Garrigue (2024), CPO, RP2, op. cit., Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023
+<!-- /tableau -->
 
 alimentaires ainsi que les rentes viagères constituées à titre gratuit (par exemple les prestations compensatoires à la suite de divorces). 92Journal officiel de la République française, débats parlementaires, Assemblée nationale, première session ordinaire de 1977-1978, compte rendu intégral de la deuxième session du mardi 18 octobre 1977 (15e séance, n° 86 AN du 19 octobre 1977), p. 6 222 sq. Intervention de M. Maurice Papon, rapporteur général, à l’origine de l’amendement (p. 6225). 93 Tome II du rapport sur les Voies et Moyens annexé au projet de loi de finances.
 
 <!-- p. 76 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 65 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient de l’abattement de 10% sur les pensions de retraite retirent de cette déduction forfaitaire un gain fiscal de 900€ en moyenne.
 
@@ -1550,21 +1456,18 @@ Or, l’absence de ciblage de cet avantage pose question. D’une part, la mise 
 
 <!-- p. 77 -->
 <!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 12 : Comparaison du taux de pauvreté et de l’intensité de la pauvreté des ménages retraités et de l’ensemble des ménages
 
 <!-- tableau id=p077-t212 pages=77 -->
-Tableau n° 12 : Comparaison du taux de pauvreté et de l’intensité de la pauvreté des ménages retraités et de l’ensemble des ménages
+- **Titre** : Tableau n° 12 : Comparaison du taux de pauvreté et de l’intensité de la pauvreté des ménages retraités et de l’ensemble des ménages
 
 | Catégorie de ménage | Taux de pauvreté | Intensité de la pauvreté |
 | --- | --- | --- |
 | Ensemble de la population | 14,6 % | 19,7 % |
 | › Ménages comptant un retraité | 8,7 % | 11,6 % |
 | › Ménages constitués de deux retraités | 3,9 % | 9,7 % |
-<!-- /tableau -->
 
-Source : DREES, Les retraites et les retraités, édition 2022, fiche 9 (données 2019). Note : Le taux de pauvreté est la proportion des personnes vivant dans un foyer dont le niveau de vie est inférieur à 60 % du revenu médian. L’intensité de la pauvreté désigne l’écart entre le niveau de vie moyen des personnes pauvres et ce seuil.
+- **Source** : DREES, Les retraites et les retraités, édition 2022, fiche 9 (données 2019). Note : Le taux de pauvreté est la proportion des personnes vivant dans un foyer dont le niveau de vie est inférieur à 60 % du revenu médian. L’intensité de la pauvreté désigne l’écart entre le niveau de vie moyen des personnes pauvres et ce seuil.
+<!-- /tableau -->
 
 Ce mécanisme coexiste avec un autre dispositif fiscal, l’abattement d’assiette bénéficiant aux contribuables âgés de plus de 65 ans ou invalides. Cet abattement forfaitaire s’applique à la totalité du revenu global imposable et non aux seuls revenus de pensions et retraites97. Destiné à aider les contribuables modestes âgés et invalides, il s’applique aux foyers selon le nombre de contribuables placés dans cette situation et sous condition que leur revenu net global soit inférieur à 27 670 € (pour un célibataire). Contrairement à l’abattement de 10% soumis à un simple plafonnement d’assiette, ce mécanisme ne bénéficie donc pas en principe aux retraités les plus aisés98.
 
@@ -1574,7 +1477,6 @@ S’agissant de la CSG, les revenus de remplacement bénéficient de taux dérog
 
 <!-- p. 78 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 67 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Le traitement fiscal favorable des retraités aisés par rapport aux actifs ne correspond en pratique à aucune justification identifiée de politique publique.
 
@@ -1588,7 +1490,6 @@ Pour la CSG, un recentrage du taux réduit sur les seuls foyers modestes et inte
 
 <!-- p. 79 -->
 <!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Recommandation n° 5 : Placer sous condition de ressources les avantages fiscaux accordés aux bénéficiaires de pensions.
 
@@ -1600,7 +1501,6 @@ Les revenus du capital se caractérisent à la fois par leur forte concentration
 
 <!-- p. 80 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 69 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 12 : Revenus du capital, par dixième de revenu déclaré par UC (en M€)
 
@@ -1616,7 +1516,6 @@ Les dépenses fiscales et sociales associées à l’épargne réglementée s’
 
 <!-- p. 81 -->
 <!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La fiscalité des revenus du capital en France se traduit par la fragmentation des assiettes taxées et par la diversité des régimes d’imposition. C’est ce qui explique qu’à 20 salaires moyens, les revenus du capital puissent être soumis à des taux d’imposition totaux effectifs très divers, sans compter l’application de nombreux mécanismes dérogatoires plus favorables. Comme le montrent les travaux préparatoires au présent rapport, cette situation se retrouve plus largement en Europe et au sein de l’OCDE, malgré les recommandations de cette institution104.
 
@@ -1636,7 +1535,6 @@ En France, cette diversité des taux d’imposition résulte principalement de d
 
 <!-- p. 82 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 71 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 10 : Panorama des taux d’imposition sur les revenus réels du capital (corrigés de l’inflation)105
 
@@ -1652,7 +1550,6 @@ Les travaux préparatoires au présent rapport permettent d’éclairer les taux
 
 <!-- p. 83 -->
 <!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p083-t179 pages=83 -->
 |  |  |
@@ -1671,7 +1568,6 @@ Toutefois, la pratique en la matière est variable, peu pilotée et déconnecté
 
 <!-- p. 84 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 73 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ### 4.2. Les revenus du capital immobilier sont caractérisés par le maintien d’avantages fiscaux spécifiques pour la location meublée
 
@@ -1687,7 +1583,6 @@ Les revenus locatifs ne sont en principe pas soumis au PFU mais au barème de l�
 
 <!-- p. 85 -->
 <!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 En 2017, la non-intégration de ces revenus au PFU s’expliquait par un choix de politique publique destiné à favoriser l’investissement mobilier. Il s’agit d’un choix à la main du législateur, car si la majorité des Etats intègrent les revenus locatifs au revenu imposable au barème, certains comme la Finlande ou la Suède leur appliquent le même prélèvement unique que sur les revenus du capital112.
 
@@ -1699,7 +1594,6 @@ Parmi les revenus locatifs directement soumis à l’IR, les revenus fonciers re
 
 <!-- p. 86 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 75 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Les revenus de la location meublée bénéficient d’un autre régime. Ils sont en effet taxés au barème de l’IR dans la catégorie des bénéfices industriels et commerciaux (BIC). Contrairement aux revenus fonciers, les revenus de la location meublée peuvent être réduits, pour le calcul de l’impôt, par l’application d’un amortissement du bien immobilier loué, c’est-à-dire d’un montant supposé refléter sa perte de valeur.
 
@@ -1725,7 +1619,6 @@ revitalisation rurale » (ZRR), le Besson ancien, le Borloo ancien, le Cosse, le
 
 <!-- p. 87 -->
 <!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p087-t185 pages=87 -->
 |  |  |  |  |  |
@@ -1745,7 +1638,6 @@ Les données présentées par le rapport Le Meur (2024)120 montrent que 68% des 
 
 <!-- p. 88 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 77 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 13 : Revenus de la location meublée, par dixième de revenu déclaré (en M€)
 
@@ -1759,7 +1651,6 @@ Afin de ne pas modifier la rentabilité d’investissements déjà réalisés, c
 
 <!-- p. 89 -->
 <!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Recommandation n° 6 : Supprimer pour l’avenir la faculté de procéder à des amortissements sur le bien immobilier dans le cadre de la taxation à l’impôt sur le revenu de la location meublée.
 
@@ -1773,7 +1664,6 @@ Au premier rang de ces mécanismes figure l’exonération des plus-values réal
 
 <!-- p. 90 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 79 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Vient ensuite la non-réintégration des amortissements pratiqués dans le cadre de la location meublée non professionnelle (LMNP). Ainsi qu’il a été dit ci-dessus, les revenus de la location meublée peuvent se voir réduits par des amortissements traduisant la perte de valeur théorique du bien. Leur contrepartie est normalement de réduire la valeur comptable du bien et donc d’augmenter la plus-value imposable. Toutefois, le régime de la LMNP125 permet de ne pas réintégrer les amortissements constatés et donc de pratiquer une double déduction.
 
@@ -1783,7 +1673,6 @@ Enfin, les PVI se voient appliquer des abattements pour durée de détention qui
 
 <!-- p. 91 -->
 <!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ### 4.3. Les revenus mobiliers bénéficient du prélèvement fiscal unique auquel s’ajoutent d’autres mécanismes favorables
 
@@ -1797,7 +1686,6 @@ Pour les revenus élevés, le PFU aboutit, lorsqu’on tient compte de l’impos
 
 <!-- p. 92 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 81 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Les données de l’OCDE font apparaître que malgré le PFU le taux d’imposition marginal cumulé des dividendes en France, à un niveau égal à 5 salaires moyens, reste parmi les plus élevés de l’OCDE. Seuls deux pays membres de l’OCDE pratiquent un taux d’imposition marginal cumulé sur les dividendes plus élevé (le Danemark et l’Espagne). Cette position de la France ne s’explique pas nécessairement par le taux d’imposition des dividendes en lui-même, c’est-à-dire par le niveau du PFU, mais par sa combinaison avec le taux d’IS en amont : ainsi, plusieurs pays pratiquent un taux marginal supérieur plus élevé que la France sur les dividendes : 35,2% en Norvège, 39,75% au Royaume-Uni, voire même 52% en Irlande (contre 34% en France), mais ont en contrepartie un taux d’IS plus faible131.
 
@@ -1809,7 +1697,6 @@ cas d’interposition d’une holding, il faut ajouter une strate intermédiaire
 
 <!-- p. 93 -->
 <!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Pour autant, compte tenu du niveau élevé d’imposition des salaires, la France fait partie des Etats qui taxent relativement moins le capital que le travail, les taux d’imposition marginaux cumulés sur les salaires atteignant 60%. A cet égard, la France se situe dans la moyenne européenne. Les données de l’OCDE permettent d’établir à cet égard qu’une majorité de pays taxe plus les salaires que les dividendes au niveau de 5 salaires moyens, avec un écart supérieur à 10% en Italie, en Suède et en Belgique. Toutefois, cet écart n’est pas systématique. La charge fiscale globale132 entre salaires et dividendes est quasi-égale dans des pays tels que le Royaume-Uni, le Mexique, ou le Japon. Les dividendes se trouvent même soumis à une charge fiscale plus lourde en Suisse ou en Espagne (cf. graphique n° 14)133.
 
@@ -1819,7 +1706,6 @@ Les premières évaluations de la réforme montrent que sa mise en place a coïn
 
 <!-- p. 94 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 83 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Ces mêmes évaluations ont montré que la réforme n’a pas entraîné de pertes fiscales sur ses premières années de mise en œuvre, l’élargissement de l’assiette compensant la diminution des taux applicables. Certes, l’imposition au PFU plutôt qu’au barème génère pour les contribuables concernés une économie d’impôt, à revenus constants, de 8,7 Md€ concentrée à 91% sur le centième le plus aisé de la population. Mais, en pratique, l’instauration du PFU a conduit à une très forte augmentation des dividendes. De 14 Md€ par an en 2017, le montant de dividendes versés atteint 36 Md€ en 2022. L’élargissement de l’assiette a ainsi compensé la baisse des taux. Selon France stratégie, sur les premières années de mise en œuvre du PFU, cet élargissement de l’assiette ne traduit pas principalement une redénomination de revenus précédemment versés comme des salaires et imposés aux barèmes mais la distribution de bénéfices qui étaient retenues dans les sociétés depuis la soumission des dividendes au barème en 2013136.
 
@@ -1835,7 +1721,6 @@ Contrairement au taux d’IS137, le taux d’imposition des revenus du capital m
 
 <!-- p. 95 -->
 <!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 - Un contribuable résident fiscal étranger est dans une situation symétrique inverse. Lorsqu’une convention fiscale internationale s’applique, s’il perçoit des dividendes de source française, il n’est soumis qu’à une retenue à la source de 15% sur ces dividendes. Celle-ci est en principe complétée par une imposition dans son pays d’origine, des « frottements » étant aussi possibles
 
@@ -1851,7 +1736,6 @@ Les retraits de contrats d’assurance-vie correspondant à des versements réal
 
 <!-- p. 96 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 85 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Cet avantage, consistant en une réduction d’IR à hauteur de 5 points, reste modeste en comparaison des autres dispositifs incitatifs pour l’épargne (exonération de l’IR et des prélèvements sociaux pour l’épargne réglementée, exonération du seul IR pour les produits de PEA ou les fonds communs de placement à risque).
 
@@ -1867,7 +1751,6 @@ Le régime fiscal des PER est marqué par l’existence d’un schéma d’optim
 
 <!-- p. 97 -->
 <!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 juridique142. La réintégration immédiate au revenu de l’héritier des montants reçus au titre d’un PER ainsi transmis constituerait une imposition sur un « revenu » non disponible, et présenterait un caractère prohibitif si cet héritier se trouvait bénéficier de revenus inhabituellement élevés l’année de l’héritage. Moins punitive, la taxation au moment de la liquidation (choisie par l’héritier) serait tout aussi inconstitutionnelle, car elle reviendrait à appliquer un régime de transfert de sursis d’imposition sur l’héritier143.
 
@@ -1885,7 +1768,6 @@ La prise de valeur des parts sociales d’une société permet, à certaines con
 
 <!-- p. 98 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 87 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 L’augmentation de la valeur d’actif d’une société imposée à l’IS145 n’entraîne, par elle-même, aucune imposition de la personne physique qui la contrôle, conformément au principe de séparation du patrimoine de la personne morale et de celle de ses associés ou actionnaires. Dans certains cas146, cette prise de valeur permet de dégager un revenu « pilotable », dont l’assiette et la composition peuvent être ajustées en fonction de différents paramètres. Tel est le cas d’une société bénéficiaire, disposant de liquidités effectivement distribuables, et contrôlée par une personne physique ou plusieurs agissant de concert.
 
@@ -1895,7 +1777,6 @@ Le pilotage du revenu disponible est facilité par l’interposition d’une soc
 
 <!-- p. 99 -->
 <!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 d’autres, elle peut être éligible au mécanisme des plus-values de long terme sur titres de participation150, entraînant une imposition réduite.
 
@@ -1911,7 +1792,6 @@ Note de lecture : Pour les foyers fiscaux du dernier millième de la distributio
 
 <!-- p. 100 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 89 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Dès lors, certains contribuables ne sont taxés que sur une assiette réduite, déconnectée d’une conception « économique » du revenu. En effet, certaines composantes de leur patrimoine présentent une liquidité suffisante, pour que leur flux positif apparaisse semblable, en termes économiques, à un « revenu » épargné, lequel serait à la disposition de fait des contribuables. Une étude de l’Institut des politiques publiques (2023)151 propose une estimation de ce « revenu économique » en agrégeant au revenu des personnes physiques, imposable au sens strict, celui des sociétés dont ces personnes détiennent des parts, lorsqu’un certain niveau de participation est atteint. Cette étude, qui constitue un majorant du « revenu économique » effectif compte tenu du niveau très bas de contrôle retenu (5%), conclut que l’imposition globale cumulée sur ce « revenu », deviendrait régressive à partir des 0,01% les plus riches de la distribution, et serait portée quasi-exclusivement par l’IS.
 
@@ -1927,7 +1807,6 @@ Note de lecture : Le taux effectif total d’imposition sur les revenus des soci
 
 <!-- p. 101 -->
 <!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 box ». En effet, il résulte clairement de la jurisprudence du Conseil constitutionnel que la prise de valeur d’une société (l’existence de « plus-values latentes ») n’augmente pas en principe les capacités contributives de la personne physique qui la contrôle, et ne justifie pas une imposition de cette personne physique à l’IR. L’intégration dans l’assiette de l’impôt sur le revenu d’éléments du patrimoine d’une société à concurrence du pourcentage détenu dans cette dernière par le contribuable méconnaîtrait donc l’exigence de prise en compte des capacités contributives, « alors même qu’il n’est pas établi que ces biens sont, dans les faits, à la disposition de l’actionnaire ou de l’associé »152.
 
@@ -1941,7 +1820,6 @@ La jurisprudence du Conseil constitutionnel sur la prise en compte des capacité
 
 <!-- p. 102 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 91 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Fiscalité des sociétés. Comme le relève l’IPP156, aux Etats-Unis, le mécanisme des « cash box » est combattu par l’application d’une taxe spécifique de 20 % sur les revenus non distribués de holdings lorsqu’elles sont contrôlées par un petit nombre de personnes physiques et que leurs revenus sont principalement constitués de revenus financiers. Toutefois, au sein de l’Union européenne, la directive européenne « mères-filles » 157, fait obstacle à ce qu’une telle taxe s’applique à certains dividendes issus de sociétés européennes. Cette limitation entraînerait des risques juridiques et inciterait à des stratégies européennes de planification fiscale.
 
@@ -1955,7 +1833,6 @@ Le Conseil des prélèvements obligatoires consacrera de prochains travaux aux p
 
 <!-- p. 103 -->
 <!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### 4.4.2. Les stratégies patrimoniales permises par le régime de l’apport-cession justifient un durcissement des conditions de ce régime
 
@@ -1971,7 +1848,6 @@ L’asymétrie des flux « entrants » et « sortants » illustre cette réalit�
 
 <!-- p. 104 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 93 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 17 : Plus-values (PV) en report d’imposition et PV dont le report a expiré au cours de l’année, déclarées par le dernier millième de la distribution des revenus, par dix-millième de revenu déclaré par UC (en Md€)
 
@@ -1985,7 +1861,6 @@ La finalité du mécanisme de l’apport-cession n’est pas clairement définie
 
 <!-- p. 105 -->
 <!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 De facto, l’apport-cession est devenu une incitation fiscale au réinvestissement par des personnes physiques. En effet, en cédant des titres par l’intermédiaire d’une holding d’apport-cession, une personne physique a la faculté d’employer la plus-value ainsi réalisée pour procéder à de nouveaux investissements par l’intermédiaire de cette holding, y compris sans lien avec l’entreprise initiale, et sans que cette ressource soit réduite par l’impôt sur la plus-value163. Une étude récente montre que le recours à un mécanisme d’apport-cession augmente fortement la probabilité de réinvestissement de la plus-value dans une société, et particulièrement dans une jeune société164. L’apport-cession s’est ainsi transformé en un mécanisme de soutien à l’investissement, (i) bien plus puissant que les mécanismes existants (4 Md€ par an contre 75 M€ par an pour la réduction d‘impôt pour souscription au capital d’une PME), (ii) qui n’est ni piloté ni ciblé par exemple sur certaines sociétés ou types d’activité, (iii) qui est limité au réinvestissement, c’est-à-dire ne bénéficiant pas aux premiers investissements en parts sociales d’entreprises. Ces effets de l’apport-cession sur les comportements de réinvestissement gagneraient à être mieux évalués.
 
@@ -1995,7 +1870,6 @@ L’apport-cession peut également être employé sans aucune perspective de ré
 
 <!-- p. 106 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 95 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Le CPO recommande donc d’élargir les cas de fin automatique du report lorsque la société bénéficiaire de l’apport cède les titres reçus en échange : (i) en allongeant significativement le délai pendant lequel la condition de réinvestissement est vérifiée, actuellement fixé à 3 ans, (ii) en posant la règle que le report n’est maintenu qu’au prorata des sommes réinvesties – là où dans le cadre actuel, un réinvestissement de 60% des sommes suffit à maintenir 100% du report.
 
@@ -2009,7 +1883,6 @@ Dans d’autres pays européens, l’enrichissement est bien traité par l’imp
 
 <!-- p. 107 -->
 <!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Ce choix fiscal a nécessairement une incidence économique. Le modèle français crée une incitation à la conservation de biens avant la transmission (puisque leur cession donnerait lieu à une double taxation), et à la cession des biens après la transmission (laquelle n’est pas découragée par la perspective d’acquitter un impôt sur une plus-value passée). Il avantage également la transmission du capital plutôt que de sommes gagnées par le travail – ces dernières ayant bien été soumises à l’IR en amont, les DMTG s’appliquant au reliquat transmis. Pour autant, et dans une perspective de finances publiques, le modèle français se justifie dès lors que les taux de DMTG aboutissent, dans l’ensemble, à une imposition plus élevée que celle qui aurait résulté de la taxation du seul enrichissement entre les mains du donateur ou défunt. Il présente également une simplicité de gestion plus grande pour l’administration comme pour les contribuables167.
 
@@ -2019,7 +1892,6 @@ L’équité fiscale d’ensemble est toutefois mise à mal lorsque les DMTG son
 
 <!-- p. 108 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 97 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 14 : DMTG ou IR ?
 
@@ -2043,7 +1915,6 @@ La réponse à apporter à ce problème nécessite toutefois une approche global
 
 <!-- p. 109 -->
 <!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ## 5. Le revenu fiscal de référence est loin de prendre en compte les capacités contributives des redevables
 
@@ -2057,7 +1928,6 @@ Toutefois le RFR ne reflète pas l’universalité des revenus, et donc des capa
 
 <!-- p. 110 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 99 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Pour remplir pleinement son office qui est de mesurer les capacités contributives effectives des contribuables, le RFR devrait intégrer l’ensemble des revenus nets de charges, quels que soient le type de revenu et son traitement au regard de l’IR. Cette recommandation appelle cependant trois atténuations. En premier lieu, seules les ressources constituant des revenus effectifs devraient être intégrées au RFR ; tel n’est pas le cas, par exemple, des indemnités visant simplement à couvrir des charges professionnelles ou à compenser une perte. Ensuite, cette règle n’aurait pas vocation à s’appliquer aux types de revenus de faible montant pour ne pas créer par elle-même une obligation déclarative disproportionnée. Enfin, l’intégration des prestations sociales au RFR peut également se heurter à des difficultés, dès lors que certaines prestations sociales sont elles-mêmes conditionnées au non-dépassement d’un seuil de RFR. Il sera donc nécessaire, pour les organismes concernés, de spécifier si le dépassement du seuil de RFR s’apprécie hors cette prestation sociale ou en incluant par anticipation le bénéfice de cette dernière.
 
@@ -2071,16 +1941,13 @@ Dans l’ensemble les mesures envisagées visent à limiter au sein de chaque gr
 
 <!-- p. 111 -->
 <!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 -suppression des avantages fiscaux liés à la prime de partage de la valeur (PPV) et évaluation des exonérations bénéficiant aux autres compléments de salaires ; - recentrage sur les ménages modestes et intermédiaires des mécanisme de soutien au revenu des personnes retraitées ; - correction de mécanismes sources de distorsions et non justifiés économiquement en matière de fiscalité du capital : amortissements en matière de location meublée, PER en déshérence, utilisations abusives du régime de l’apport-cession. Les deux dernières mesures qui visent à prévenir des comportements d’évitement de l’impôt mais ne poursuivent pas d’objectif de rendement sont difficilement chiffrables, car elles peuvent conduire à des réallocations de portefeuille importantes.
 
 Enfin, la réintégration des revenus exonérés dans le RFR de référence permet de consolider la connaissance statistique des revenus et d’améliorer l’équité des prélèvements et prestations fondés sur le RFR mais n’a pas en soi de conséquence financière.
 
-##### Tableau n° 13 : Synthèse financière des recommandations (chapitre II)
-
 <!-- tableau id=p111-t490 pages=111 -->
-Tableau n° 13 : Synthèse financière des recommandations (chapitre II)
+- **Titre** : Tableau n° 13 : Synthèse financière des recommandations (chapitre II)
 
 | Catégorie de revenu | Mesure | Impact finances publiques (en Md€) |
 | --- | --- | --- |
@@ -2090,7 +1957,6 @@ Tableau n° 13 : Synthèse financière des recommandations (chapitre II)
 
 <!-- p. 112 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 101 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p112-t176 pages=112 -->
 | Capital | Introduction d’un taux de CSG supplémentaire à 9,2% pour les retraites élevées › Suppression pour l’avenir de l’amortissement du bien loué pour les locations meublées › Âge limite de liquidation des PER › Durcissement des conditions de l’apport-cession | De +0,1 à +0,5 en fonction du seuil ɛ à court terme, jusqu’à +0,7 à long terme › Non chiffrable |
@@ -2102,7 +1968,6 @@ Tableau n° 13 : Synthèse financière des recommandations (chapitre II)
 
 <!-- p. 113 -->
 <!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 # Chapitre III – Des dépenses fiscales aux justifications parfois incertaines et fortement concentrées sur certains contribuables
 
@@ -2118,7 +1983,6 @@ Les réductions et crédits d’impôt (RI-CI) constituent une catégorie partic
 
 <!-- p. 114 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 103 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Tableau n° 14 : réductions et crédits d’impôt
 
@@ -2134,7 +1998,6 @@ Hors imposition des revenus de source étrangère, les RI ont un coût total de 
 
 <!-- p. 115 -->
 <!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Les CI ont un coût total de 8,4 Md€, dont 39% bénéficient au dixième le plus aisé175. Les principaux CI concernent le recours à l’emploi d’un salarié à domicile (à lui seul 5,9 Md€), et la garde d’enfants (1,5 Md€). Ces dispositifs s’apparentent, compte tenu de leur caractère restituable, à des mécanismes de subvention. La concentration du gain associé aux crédits d’impôt sur les foyers fiscaux des dixièmes supérieurs résulte par conséquent de la plus forte capacité à réaliser les dépenses subventionnées.
 
@@ -2150,21 +2013,18 @@ Le CI pour l’emploi d’un salarié à domicile (5,9 Md€ en 2023) et le CI p
 
 <!-- p. 116 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 105 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 16 : Présentation des RI-CI pour services à la personne
 
 <!-- tableau id=p116-t200 pages=116 -->
-Tableau n° 16 : Présentation des RI-CI pour services à la personne
+- **Titre** : Tableau n° 16 : Présentation des RI-CI pour services à la personne
 
 |  | Dépenses financées | Taux | Plafond de dépenses éligibles | Coût (2023) |
 | --- | --- | --- | --- | --- |
 | CI pour l’emploi d’un salarié à domicile | Dépenses liées à l’emploi d’un salarié à domicile, y compris pour : - Garde d’enfants - Aide aux personnes âgées et handicapées. | 50% | De 12 000 à 20 000 euros selon composition du foyer fiscal | 5,9 Md€ |
 | › CI pour garde d'enfant hors du domicile | Garde d’enfants hors du domicile (assistante maternelle agréée, établissement d'accueil des enfants de moins de 6 ans) | 50% | 3 500 euros | 1,5 Md€ |
 | ›› RI frais d’accueil liés à la dépendance | Dépenses liées à la dépendance et à l'hébergement en EHPAD ou établissement de soins de longue durée. | 25% | 10 000 euros | 0,3 Md€ |
-<!-- /tableau -->
 
-Source : Mazeau, Suard (2024), CPO, RP5, op. cit.
+- **Source** : Mazeau, Suard (2024), CPO, RP5, op. cit.
+<!-- /tableau -->
 
 Le CI au titre de l’emploi d’un salarié à domicile ne porte, en général, pas sur des dépenses contraintes. Ainsi, 50% des montants déclarés concernaient l’entretien de la maison et les travaux ménagers, 15% des travaux de jardinage et de bricolage. Il en va différemment lorsqu’il intervient pour couvrir le reste à charge de dépenses contraintes déjà couvertes par d’autres aides sociales (allocation personnelle d’autonomie, prestation d’accueil du jeune enfant) : 19% des montants concernaient l’aide aux personnes âgées et handicapées, 8% la garde d’enfants178.
 
@@ -2174,7 +2034,6 @@ Ce CI se concentre également sur les revenus les plus aisés. Le taux de recour
 
 <!-- p. 117 -->
 <!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 18 : Montants moyens déclarés parmi les réduction et crédit d’impôts les plus importantes de l'impôt sur le revenu
 
@@ -2188,7 +2047,6 @@ Dans son rapport consacré au soutien de l’Etat aux services à la personne (2
 
 <!-- p. 118 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 107 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 15 : L’avance immédiate du CI au titre de l’emploi à domicile
 
@@ -2208,7 +2066,6 @@ L’aide fiscale aux services à la personne repose excessivement sur une distin
 
 <!-- p. 119 -->
 <!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Distinguer, au sein du CI emploi d’un salarié à domicile, les activités qui relèvent des politiques sociales constituerait une première étape pour redonner de la cohérence au système. Conformément aux recommandations de la Cour des comptes, il serait opportun de ramener le soutien aux activités de la vie quotidienne à un niveau suffisant pour lutter contre le travail dissimulé, tout en préservant les activités liées à l’autonomie ou à la garde d’enfant. La première catégorie de dépenses pourrait voir le taux du CI ramené à 40%, là où la seconde continuerait à bénéficier d’un taux d’aide renforcé. Pour les activités liées à l’autonomie ou à la garde d’enfant, deux options seraient envisageables : (i) une transformation en prestation sociale ; (ii) le maintien d’une logique de RI-CI. Dans le second cas, il serait préférable de prévoir un CI unique par type de politique sociale (garde d’enfants et autonomie).
 
@@ -2226,7 +2083,6 @@ La réduction d’impôt pour frais de scolarité, dont le coût total pour l’
 
 <!-- p. 120 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 109 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 d’une aide symbolique et redondante avec celles-ci : la RI pour frais de scolarité représente 15 % du montant de l’allocation de rentrée scolaire (ARS) pour un collégien, 35 % de l’ARS pour un lycéen, 2 à 10 % du montant d’une bourse de l’enseignement supérieur, en fonction des échelons.
 
@@ -2242,7 +2098,6 @@ Cette dépense fiscale est en outre très concentrée sur le haut de la distribu
 
 <!-- p. 121 -->
 <!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Redondante avec d’autres dispositifs et mal ciblée, cette dépense fiscale peut être supprimée.
 
@@ -2264,7 +2119,6 @@ Malgré la mise en extinction du dispositif prévue pour la fin de 2024, la RI P
 
 <!-- p. 122 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 111 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Pour le reste, les seuls RI-CI dont le coût dépasse 100 M€ concernent des dispositifs désormais éteints, mais continuant de produire des effets fiscaux, notamment le Scellier et le Scellier intermédiaire (380 M€). Les autres dispositifs en vigueur concernent des montants plus faibles (Censi-Bouvard 62 M€, Malraux 38 M€).
 
@@ -2282,7 +2136,6 @@ Lecture : Le dernier dixième de revenu concentre la plupart des foyers ayant in
 
 <!-- p. 123 -->
 <!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La réduction d'impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités d'outre-mer se distingue à cet égard par son coût budgétaire. Avec 589 M€ en 2023 il est près de 10 fois supérieur au second RI-CI pour investissements hors immobilier. Les investissements éligibles réalisés, directement par des personnes physiques ou indirectement, donnent lieu à une réduction d’impôt située entre 38,25 % et 63,42 % de leur montant.
 
@@ -2296,7 +2149,6 @@ De surcroît, il coexiste avec le mécanisme de CI bénéficiant directement aux
 
 <!-- p. 124 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 113 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Le gain attendu pour les finances publiques (0,3 Md€) serait donc inférieur au coût de la dépense fiscale (589 M€ en 2023), compte tenu d’un probable effet de report sur le CI existant et bénéficiant directement aux sociétés réalisant des investissements productifs.
 
@@ -2310,7 +2162,6 @@ pas en les exploitant en propre mais en louant les biens d’investissement à d
 
 <!-- p. 125 -->
 <!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 21 : Nombre de ménages bénéficiaires de la « RI dons »
 
@@ -2326,7 +2177,6 @@ Le dispositif proposé par la France est généreux en comparaison international
 
 <!-- p. 126 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 115 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 S’il répond à une logique d’équité, un plafonnement en valeur serait susceptible d’entraîner une baisse substantielle des dons accordés par les hauts revenus. S’agissant d’une réduction (et non d’un crédit d’impôt), l’avantage fiscal afférent aux dons effectués à une association de son choix ne bénéficie qu’aux personnes susceptibles de payer l’IR, soit moins de la moitié des foyers fiscaux. De surcroît, la RI dons constitue le seul RI-CI à ne pas faire l’objet d’un plafonnement en valeur, et n’est pas incluse dans le plafonnement global (cf. infra). En outre, les travaux préparatoires du présent rapport montrent que les dons aux organismes d’intérêt général, qui concernent 9,4 % des contribuables en 2020, n’atteignent 5 % des contribuables qu’à partir du 5e dixième, puis 10 % au 7e dixième, 15 % au 8e, 20 % au 9e, et 30 % au dernier dixième. Toutefois un plafonnement en valeur du dispositif ferait peser un risque sur les ressources des associations et organismes d'intérêt général : ainsi, un plafonnement à 2 000 € de l’effet de la RI dons, pour un gain budgétaire de 0,5 Md€, aurait pour effet de retirer l’avantage fiscal à 25% de l’ensemble des dons déclarés par les ménages201.
 
@@ -2338,7 +2188,6 @@ La RI pourrait être complétée par un mécanisme de « gift aid » pour les m�
 
 <!-- p. 127 -->
 <!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Recommandation n° 13 : Ramener le taux de la réduction d’impôt sur les dons de 66 % à 50% de la valeur des dons versés et combiner cette réduction d’avantage avec le versement d’une subvention publique modulée en fonction du montant des dons reçus de personnes physiques résidentes n’ayant pas bénéficié d’une réduction d’impôt.
 
@@ -2354,7 +2203,6 @@ Depuis la loi de finances pour 2009, il existe un « plafonnement global » de l
 
 <!-- p. 128 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 117 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Il est difficile, voire impossible, de trouver une justification à la différence de traitement entre les RI-CI incluses dans le plafonnement global et celles qui y échappent. Si la doctrine administrative207 précise que le plafonnement s’applique aux avantages fiscaux « qui sont accordés en contrepartie d'un investissement ou d'une prestation dont bénéficie le contribuable », cette logique ne se retrouve pas dans les faits, puisqu’échappent au plafonnement global tant des RI-CI liés à des dépenses d’investissement (Malraux, Denormandie ancien…) qu’à des dépenses liées à une prestation (RI pour dépenses supportées pour l’accueil dans un établissement social et médico-social, RI pour frais de scolarité).
 
@@ -2366,7 +2214,6 @@ En apparence, l’impact budgétaire du plafonnement global est assez limité. P
 
 <!-- p. 129 -->
 <!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Il paraît légitime, dans ces conditions, que le plafonnement global des avantages fiscaux puisse être modulé pour tenir compte de la composition du foyer fiscal, comme cela était prévu dans la première « mouture » du dispositif, annulée en 2005 par le Conseil constitutionnel pour un autre motif210. Comme pour les plafonds applicables à certaines dépenses fiscales (ex. le CI Services à la personne), ce mécanisme pourrait tenir compte de l’existence de personnes dépendantes dans le foyer ou d’enfants à charge. La règle fiscale pourrait ainsi tenir compte de l’existence de dépenses contraintes justifiant la mobilisation de RI-CI.
 
@@ -2382,7 +2229,6 @@ Eu égard à ces normes structurelles, une dépense fiscale de l’IR n’en est
 
 <!-- p. 130 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 119 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La définition des dépenses fiscales est susceptible de présenter une marge d’appréciation. Ainsi, s’agissant de l’IR, 94 dépenses fiscales ont été « déclassées » entre 2006 et 2011, y compris les demi-parts de quotient familial pour enfants à charge ou l’exonération des plus-values de cession des résidences principales212 , leur périmètre étant depuis lors stabilisé. Les deux plus importants déclassements concernent les cotisations d’épargne individuelle (PERP et assimilés) pour 1,6 Md€ et les cotisations de retraite versées par les non-salariés pour 1,3 Md€. 16 autres DF supprimées ne font pas l’objet d’une estimation, plusieurs d’entre elles correspondant aux reports d’imposition des plus-values.
 
@@ -2400,7 +2246,6 @@ Selon les prévisions du PLF 2024, l’IR devrait concentrer 47,1 % du montant d
 
 <!-- p. 131 -->
 <!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Le suivi des dépenses fiscales de l’IR peut être amélioré. Celui-ci est effectué à l’annexe 2 du rapport sur les Voies et Moyens des projets de loi de finances. Toutefois, sur les 170 dépenses fiscales inscrites au PLF 2024 pour l’IR, il en reste 13 pour lesquelles le montant n’est pas estimé217, et une part beaucoup plus importante - 39 % représentant 9,7 Md€218 - sans estimation du nombre de bénéficiaires. Enfin, aucune information n’est donnée sur la répartition des différents avantages fiscaux par décile de revenu, hormis pour les huit premières dépenses fiscales, tous impôts confondus. En comparaison, le Danemark évalue l’effet des dépenses fiscales et des projets de réforme fiscale sur le coefficient de Gini219.
 
@@ -2410,7 +2255,6 @@ Un mouvement de rationalisation des dépenses fiscales s’esquisse en Europe. A
 
 <!-- p. 132 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 121 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ***
 
@@ -2424,10 +2268,8 @@ Les mesures envisagées visent :
 
 Les seules mesures chiffrables en l’état des données accessibles sont susceptibles de procurer des recettes supplémentaires d’environ 1,5 Md€.
 
-##### Tableau n° 17 : Synthèse financière des recommandations (chapitre III)
-
 <!-- tableau id=p132-t400 pages=132 -->
-Tableau n° 17 : Synthèse financière des recommandations (chapitre III)
+- **Titre** : Tableau n° 17 : Synthèse financière des recommandations (chapitre III)
 
 | Type | Mesure | Impact finances publiques (Md€) |
 | --- | --- | --- |
@@ -2441,7 +2283,6 @@ donations, les intérêts payés pour le logement, les dépenses de formation et
 
 <!-- p. 133 -->
 <!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 # Chapitre IV – Un « pacte fiscal » remis en cause par l’évasion et la fraude fiscales
 
@@ -2461,16 +2302,13 @@ Les travaux de l’OCDE ont conduit les États à développer les échanges auto
 
 <!-- p. 134 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 123 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 L’OCDE a également travaillé à établir d’autres normes de transmission automatique de données pour appréhender les montages transfrontaliers impliquant des sociétés (dans le cadre du plan d’action « BEPS »), les revenus obtenus par le biais de plateformes de commerce en ligne (« DPI ») ou les échanges de crypto-actifs (« CARF »).
 
 Entre États membres de l’Union européenne, ces échanges d’information sont rendus obligatoires par des directives « DAC ». Outre l’obligation de transmission de données selon les normes de l’OCDE (cf. supra), ces règles européennes prévoient notamment la transmission automatique d’informations sur les bénéficiaires effectifs des sociétés (« directive DAC 5 »).
 
-##### Tableau n° 18 : Résumé des différentes versions de la directive « DAC » et des mesures équivalentes à l’échelle de l’OCDE
-
 <!-- tableau id=p134-t399 pages=134 -->
-Tableau n° 18 : Résumé des différentes versions de la directive « DAC » et des mesures équivalentes à l’échelle de l’OCDE
+- **Titre** : Tableau n° 18 : Résumé des différentes versions de la directive « DAC » et des mesures équivalentes à l’échelle de l’OCDE
 
 | Version de la directive | Numéro de la version de la directive | Données faisant l’objet de l’échange d’informations › Revenus salariés, pensions, jetons de | Mesure OCDE équivalente |
 | --- | --- | --- | --- |
@@ -2482,15 +2320,14 @@ Tableau n° 18 : Résumé des différentes versions de la directive « DAC » et
 | ››› DAC 6 | Directive n° 2018/822 | Divulgation obligatoire des montages transfrontaliers d'optimisation fiscale par leurs intermédiaires | Action 12 du plan BEPS |
 | ›››› DAC 7 | Directive n° 2021/514 | Revenus obtenus par le biais de plateformes de commerce en ligne | DPI |
 | ››› DAC 8 | Directive n° 2023/2226 | Revenus obtenus sur le fondement d’échanges de crypto-actifs réalisés via des plateformes dédiées | CARF |
-<!-- /tableau -->
 
-Source : C. Jehan, C. Puechbrussou, Fraude et évitement en matière d’imposition des revenus des personnes physiques, Conseil des prélèvements obligatoires, « Conforter l’égalité des citoyens devant l’imposition des revenus », rapport particulier n° 4, octobre 2024
+- **Source** : C. Jehan, C. Puechbrussou, Fraude et évitement en matière d’imposition des revenus des personnes physiques, Conseil des prélèvements obligatoires, « Conforter l’égalité des citoyens devant l’imposition des revenus », rapport particulier n° 4, octobre 2024
+<!-- /tableau -->
 
 [^222]: 222 Identité du contribuable, numéro de compte bancaire, identité de l’entité financière fournissant les informations, solde du compte et montant brut des intérêts et dividendes reçus.
 
 <!-- p. 135 -->
 <!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Ce renforcement de la transparence a permis aux Etats d’imposer des revenus auparavant dissimulés.
 
@@ -2506,7 +2343,6 @@ Les États ont ainsi non seulement la possibilité d’imposer les revenus du ca
 
 <!-- p. 136 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 125 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Le partage de l’information sur les bénéficiaires effectifs constitue l’une des dimensions essentielles de ces échanges de renseignements. En la matière, les bénéficiaires effectifs sont définis comme les personnes physiques qui possèdent ou contrôlent228 en dernier lieu une entité juridique (société, trust, fondation, etc.). La constitution d’une chaîne d’entités supplémentaires entre le bénéficiaire effectif et l’entité contrôlée peut être effectuée afin de masquer l’identité d’un bénéficiaire effectif229. La transparence des bénéficiaires effectifs est importante, s’agissant de l’imposition des revenus pour de multiples raisons : (i) une entité étrangère peut bénéficier de revenus « passifs » de source française, qui sont taxables en France si le bénéficiaire effectif de ces revenus est français ; (ii) une entité étrangère peut percevoir des revenus d’activité d’une personne qui les a en réalité réalisés depuis la France et qui sont taxables en France ; (iii) une entité étrangère peut être amenée à distribuer des revenus de revenus de source française ou étrangère (cf. encadré n° 18). Enfin, l’identification des bénéficiaires effectifs est également importante pour la lutte contre le blanchiment des capitaux et le financement du terrorisme (LCB-FT).
 
@@ -2516,7 +2352,6 @@ C’est la raison pour laquelle le Forum mondial de l’OCDE et le Groupe d’ac
 
 <!-- p. 137 -->
 <!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 17 : L’importance de disposer d’informations sur les bénéficiaires effectifs
 
@@ -2532,7 +2367,6 @@ Pour autant, l’information sur les bénéficiaires effectifs n’est pas parta
 
 <!-- p. 138 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 127 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La transparence des bénéficiaires effectifs ne figure pas encore parmi les critères d’inscription sur la « liste noire » de l’Union européenne Toutefois, les travaux à ce sujet n’ont toujours pas abouti au sein de l’institution en charge de les mener, le groupe du Code de conduite235.
 
@@ -2542,7 +2376,6 @@ Sans attendre, la France pourrait d’elle-même modifier la « liste noire » p
 
 <!-- p. 139 -->
 <!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 18 : La « liste noire » des États et territoires non coopératifs
 
@@ -2558,7 +2391,6 @@ Recommandation n° 15 : Finaliser l’inclusion de l’obligation de transparenc
 
 <!-- p. 140 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 129 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ### 1.2. Pour l’imposition des personnes physiques, la concurrence fiscale se concentre en large partie sur la modification de la résidence fiscale des personnes
 
@@ -2574,7 +2406,6 @@ Le critère de la résidence, pour l’imposition des personnes physiques, devai
 
 <!-- p. 141 -->
 <!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 19 : Les enjeux de la résidence fiscale
 
@@ -2586,7 +2417,6 @@ Certains enjeux pourraient conduire toutefois à renforcer le pouvoir de taxatio
 
 <!-- p. 142 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 131 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### 1.2.3. On assiste néanmoins en Europe au développement de régimes préférentiels ayant pour objet de modifier la résidence fiscale des personnes physiques
 
@@ -2600,7 +2430,6 @@ La France n’est pas exempte de mécanismes similaires, le premier d’entre eu
 
 <!-- p. 143 -->
 <!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### 1.2.4. D’autres régimes, parmi lesquels l’exonérations des plus-values mobilières, ont pour effet d’inciter les contribuables à modifier leur résidence fiscale
 
@@ -2612,7 +2441,6 @@ Au sein même de l’UE, de nombreux Etats membres exonèrent les plus-values mo
 
 <!-- p. 144 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 133 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Bien que les États membres de l’UE aient la possibilité d’instaurer un mécanisme défensif pour lutter contre cette concurrence dommageable, l’exit tax peine à trouver en France une incarnation durable et effective. Celle-ci conduit à imposer les plus-values latentes à l'IR et aux prélèvements sociaux au titre des revenus du patrimoine lors du transfert par les contribuables de leur domicile fiscal hors de France. Robuste d’un point de vue constitutionnel et au regard du droit de l’Union, dès lors notamment que le fait générateur de l’imposition est constitué par le transfert de domicile, l’exit tax est pratiquée par plusieurs États en matière d’imposition sur le revenu (États-Unis, Espagne, Italie)250. La mise en œuvre d’une telle taxe impose des démarches complexes pour tous les investisseurs déplaçant leur résidence fiscale, en leur imposant d’acquitter un impôt ou, s’ils obtiennent un sursis de paiement, un suivi administratif complexe. C’est la raison pour laquelle l’exit tax introduite en France en 2011 a été assouplie par la loi de finances pour 2019 : la contrepartie en est que ses effets sont désormais plus aisément contournables, par le caractère automatique de l’obtention du sursis d’imposition, et la faible durée nécessaire pour bénéficier d’un effacement complet de l’exit tax (2 à 5 ans), sans pour autant pleinement parvenir à une simplification des modalités d’application du dispositif251.
 
@@ -2624,7 +2452,6 @@ Le premier chantier est la définition des pratiques fiscales dommageables en ma
 
 <!-- p. 145 -->
 <!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Au niveau de l’Union européenne, les travaux sur les pratiques fiscales potentiellement dommageables sont menés au sein du Code de conduite, créé le 1er décembre 1997. Toutefois, son mandat est limité à la seule fiscalité des entreprises. C’est pourquoi la démarche de définition des pratiques dommageables pourrait être initiée au sein du Cadre inclusif de l’OCDE, à l’exemple de ce qui a été fait dans le cadre de l’action 5 du programme BEPS. Pour garantir une large adhésion internationale, ces travaux pourraient être réalisés – en lien étroit avec le G20 – au sein du Cadre inclusif de l’OCDE, qui rassemble plus de 125 pays qui collaborent à la mise en œuvre des mesures issues du projet BEPS, au-delà des seuls pays membres de l’OCDE.
 
@@ -2636,7 +2463,6 @@ Par analogie avec la fiscalité des entreprises, ces travaux pourraient prépare
 
 <!-- p. 146 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 135 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 20 : Le système Box 3 des Pays-Bas
 
@@ -2654,7 +2480,6 @@ Le chantier piloté par l’OCDE pourrait être complété, dans un second temps
 
 <!-- p. 147 -->
 <!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Recommandation n° 16 : Encourager la mise en place de travaux internationaux sur les pratiques dommageables relatives à l’imposition des personnes physiques.
 
@@ -2668,7 +2493,6 @@ Pour autant, la simplicité de la déclaration des revenus n’exclut pas l’ac
 
 <!-- p. 148 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 137 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ### 2.1. Mesurer la fraude à l’imposition des revenus
 
@@ -2680,7 +2504,6 @@ La fraude fiscale constitue l’une des composantes de situations d’évitement
 
 <!-- p. 149 -->
 <!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 23 : Pourcentage de pays déclarant procéder à l’évaluation de l’écart fiscal au niveau mondial en 2017, par type d’impôt
 
@@ -2694,7 +2517,6 @@ Ainsi estimé, cet écart fiscal diffère fortement selon les États, mais se co
 
 <!-- p. 150 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 139 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 21 : Le travail illégal et la sous-déclaration des travailleurs des plateformes
 
@@ -2708,7 +2530,6 @@ De même, la part de l’absence de déclaration ou de la minoration déclarativ
 
 <!-- p. 151 -->
 <!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ### 2.2. Mieux coordonner les contrôles de la fraude à l’imposition des revenus
 
@@ -2728,7 +2549,6 @@ La programmation des contrôles est susceptible d’être mieux ciblée, dès lo
 
 <!-- p. 152 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 141 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 22 : Les nouveaux outils dont dispose l’administration
 
@@ -2744,7 +2564,6 @@ S’agissant des contrôles menés par la DGFiP (impôt sur le revenu et prélè
 
 <!-- p. 153 -->
 <!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 La dynamique des rectifications fiscales en matière d’IR est toutefois relancée depuis cette date, avec des droits nets notifiés en augmentation, dépassant les 2 Md€ par an en 2023, sans toutefois retrouver leur niveau de 2015-2016.
 
@@ -2758,7 +2577,6 @@ S’agissant des cotisations et prélèvements sociaux, on assiste à un recentr
 
 <!-- p. 154 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 143 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 25 : Montants redressés par le réseau des Urssaf par type d’actions sur la période 2013-2023 (en M€)
 
@@ -2772,7 +2590,6 @@ Source : HCFiPS, Les nouveaux enjeux du contrôle et de la lutte contre les frau
 
 <!-- p. 155 -->
 <!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Le taux de recouvrement des opérations de lutte contre le travail illégal est en revanche significativement plus faible que pour les autres opérations de contrôle. Il se situe, selon les années, entre 4% et 10% à deux ans contre 60% à 80% pour les autres opérations de contrôle. De surcroît, les résultats du recouvrement d’opérations de lutte contre le travail illégal tendent à diminuer au fil du temps. Un an après le redressement par les Urssaf, ce taux n’était ainsi que de 8 % pour les redressements de 2014, 4 % pour ceux de 2015, 2 % pour ceux de 2019 et de 2022. Plusieurs années après le redressement, ce taux plafonnait à 11 % pour les redressements de 2014 et 6 % pour ceux de 2017275.
 
@@ -2786,7 +2603,6 @@ Cette baisse du taux de recouvrement sur créances de lutte contre le travail il
 
 <!-- p. 156 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 145 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### 2.2.3. Une nécessité de mieux coordonner les services de contrôle en matière fiscale et sociale
 
@@ -2802,7 +2618,6 @@ Comme le propose le HCFiPS278, des délégations de contrôle pourraient être e
 
 <!-- p. 157 -->
 <!-- entete-page: 146 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Recommandation n° 17 : Améliorer la coordination entre DGFiP et URSSAF sur les contrôles, les rectifications et le recouvrement des créances fiscales.
 
@@ -2818,7 +2633,6 @@ Cette évolution a conduit à une augmentation significative du stock d’affair
 
 <!-- p. 158 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 147 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 Les sanctions en matière de fraude fiscale et de fraude fiscale aggravée peuvent se révéler particulièrement dissuasives, mais sont appliquées avec sélectivité. Elles peuvent atteindre dans le second cas 7 ans d’emprisonnement, 3 000 000 €d’amende ou deux fois le produit de l’infraction, et l’interdiction des droits civiques, civils et de famille. En pratique, les entretiens menés en juridiction au cours des travaux préparatoires au présent rapport ont révélé que le prononcé de peines de prison ferme était extrêmement rare282.
 
@@ -2830,7 +2644,6 @@ Cette coordination implique que le juge de l’impôt soit enclin à favoriser l
 
 <!-- p. 159 -->
 <!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### 2.3.2. La simplification du contentieux du recouvrement
 
@@ -2838,18 +2651,16 @@ Les règles procédurales relatives au contentieux du recouvrement de l’impôt
 
 Une rationalisation du contentieux du recouvrement serait également souhaitable. Dans ce contexte, le rapport Fouquet285 avait préconisé d’unifier ce contentieux autour du juge de l’impôt pour la totalité des créances de nature fiscale, selon les règles de compétences définies à l’article L. 199 du Livre des procédures fiscales. Cette réforme, qui constituerait une mesure de simplification tant pour les contribuables que pour les magistrats, n’engendrerait pour ces derniers qu’une surcharge de travail limitée, le nombre de contentieux du recouvrement étant assez réduit, de l’ordre de 3 000 par an en moyenne.
 
-##### Tableau n° 17 : Contentieux du recouvrement des impôts des particuliers (2013 – 2023)
-
 <!-- tableau id=p159-t548 pages=159 -->
-Tableau n° 17 : Contentieux du recouvrement des impôts des particuliers (2013 – 2023)
+- **Titre** : Tableau n° 17 : Contentieux du recouvrement des impôts des particuliers (2013 – 2023)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Oppositions à poursuites | 3043 | 3010 | 3114 | 3429 | 3596 | 3582 | 3857 | 2193 | 2789 | 2582 | 2457 |
 | Autres contestations | 458 | 315 | 273 | 257 | 271 | 261 | 184 | 158 | 142 | 124 | 159 |
-<!-- /tableau -->
 
-Source : Jehan, Puechbrussou, (2024), CPO, RP4, op. cit.
+- **Source** : Jehan, Puechbrussou, (2024), CPO, RP4, op. cit.
+<!-- /tableau -->
 
 Cette unification, détaillée dans le tableau suivant, permettrait de rassembler le contentieux fiscal autour du seul juge de l’impôt (administratif ou judiciaire). La compétence du juge de l’exécution serait cependant préservée pour les créances non fiscales.
 
@@ -2857,7 +2668,6 @@ Cette unification, détaillée dans le tableau suivant, permettrait de rassemble
 
 <!-- p. 160 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 149 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 ##### Tableau n° 18 : Proposition de simplification du contentieux du recouvrement
 
@@ -2867,7 +2677,6 @@ Recommandation n° 18 : En matière répressive, assurer une meilleure coordinat
 
 <!-- p. 161 -->
 <!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 # Conclusion
 
@@ -2883,12 +2692,9 @@ En termes budgétaires, les mesures proposées ont un impact pour les finances p
 
 <!-- p. 162 -->
 <!-- entete-page: CONFORTER L’ÉGALITÉ DES CITOYENS DEVANT L’IMPOSITION DES REVENUS 151 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 19 : Synthèse financière des recommandations
 
 <!-- tableau id=p162-t200 pages=162 -->
-Tableau n° 19 : Synthèse financière des recommandations
+- **Titre** : Tableau n° 19 : Synthèse financière des recommandations
 
 | Reco. | Mesure | Impact finances publiques |
 | --- | --- | --- |

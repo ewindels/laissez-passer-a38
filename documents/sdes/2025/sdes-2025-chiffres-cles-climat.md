@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: ÉDITION 2025 -->
 
 # D A
 
@@ -29,7 +28,6 @@ errata: []
 ### Chiffres clés du climat France, Europe et Monde
 
 <!-- p. 2 -->
-<!-- pied-page: 2 – Chiffres clés du climat – France, Europe et Monde -->
 
 ##### Chiffres clés du climat France, Europe et Monde
 
@@ -48,7 +46,6 @@ Cartographie : Antea Infographie : Bertrand Gaillet Maquettage et réalisation
 L’arrondi de la somme n’est pas toujours égal à la somme des arrondis.
 
 <!-- p. 3 -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 3 -->
 
 avant-propos
 
@@ -64,7 +61,6 @@ Lorsqu’elles sont disponibles, des statistiques provisoires d’émissions pou
 
 <!-- p. 4 -->
 <!-- entete-page: sommaire -->
-<!-- pied-page: 4 – Chiffres clés du climat – France, Europe et Monde -->
 
 <!-- sommaire -->
 - Données clés — p. 5
@@ -108,7 +104,6 @@ Lorsqu’elles sont disponibles, des statistiques provisoires d’émissions pou
 
 <!-- p. 6 -->
 <!-- entete-page: données clés -->
-<!-- pied-page: 6 – Chiffres clés du climat – France, Europe et Monde Sources : AEE, 2025 ; EDGAR, 2024 -->
 
 ### Émissions de gaz à effet de serre* en 2023
 
@@ -146,7 +141,6 @@ Monde (estimation EDGAR)
 
 <!-- p. 7 -->
 <!-- entete-page: données clés -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 7 -->
 
 ### Objectifs climatiques
 
@@ -192,7 +186,6 @@ Source : AEE, 2025
 
 <!-- p. 8 -->
 <!-- entete-page: données clés -->
-<!-- pied-page: * Les valeurs 2023 sont utilisées pour 2024. 8 – Chiffres clés du climat – France, Europe et Monde Source : Format Secten, Citepa -->
 
 ### Émissions de gaz à effet de serre en France par secteur
 
@@ -252,7 +245,6 @@ UTCATF* (utilisation des terres, changement d’affectation des terres et forest
 
 <!-- p. 9 -->
 <!-- entete-page: données clés -->
-<!-- pied-page: * Estimation provisoire fondée sur des données moins détaillées. Chiffres clés du climat – France, Europe et Monde – 9 Source : SDES-Insee -->
 
 ### Empreinte carbone des Français en 2023
 
@@ -298,7 +290,6 @@ L’empreinte 2024* est estimée à
 
 <!-- p. 10 -->
 <!-- entete-page: données clés -->
-<!-- pied-page: 10 – Chiffres clés du climat – France, Europe et Monde Sources : SDES, d'après EDGAR ; Banque mondiale, Insee, Douanes, Citepa, Eurostat (FIGARO), ONU -->
 
 ### Comparaisons internationales
 
@@ -374,7 +365,6 @@ tonnes équivalent CO2 par habitant
 
 <!-- p. 12 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 12 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Causes du changement climatique
 
@@ -450,7 +440,6 @@ L’augmentation de la concentration atmosphérique de GES par les émissions an
 
 <!-- p. 13 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 13 -->
 
 GAZ À EFFET DE SERRE (GES)
 
@@ -463,14 +452,13 @@ Le principal gaz à effet de serre est la vapeur d’eau, qui fluctue entre 0,4 
 | Origine des émissions anthropiques | Combustion dʼénergie fossile, procédés industriels, déforestation | Agriculture (élevage), procédés énergétiques, décharges | Agriculture (engrais), procédés industriels | Sprays, réfrigération, procédés industriels |  |  | Fabrication de composants électroniques |
 | Modification du forçage radiatif en 2024 depuis 1750 par les émissions anthropiques (W/m2) (en 2011 entre parenthèses)* | \+ 2,33 (+ 1,8282) | \+ 0,57 (+ 0,4848) | \+ 0,23 (+ 0,177) | \+ 0,05 (+ 0,02) |  |  |  |
 
-* En 2019 (et 2005) pour les gaz HFC, PFC, SF6, NF3. Note : ppm = partie par million ; ppb = partie par milliard ; ppt = partie par millier de milliards. Sources : Giec, 2021 ; Indicators of Global Climate Change, 2025 ; NOAA, 2025
+- **Note** : * En 2019 (et 2005) pour les gaz HFC, PFC, SF6, NF3. Note : ppm = partie par million ; ppb = partie par milliard ; ppt = partie par millier de milliards. Sources : Giec, 2021 ; Indicators of Global Climate Change, 2025 ; NOAA, 2025
 <!-- /tableau -->
 
 Le pouvoir de réchauffement global (PRG, voir glossaire) est le rapport entre l’énergie renvoyée vers le sol par 1 kg de gaz et celle que renverrait 1 kg de CO2 sur une période donnée. Il dépend des propriétés radiatives et des durées de vie des gaz dans l’atmosphère. Par exemple, 1 kg de méthane (CH4) réchauffera autant l’atmosphère que 28 kg de CO2 au cours du siècle qui suit leur émission, et autant que 84 kg de CO2 durant les vingt premières années. Si le CO2 est le gaz qui a le plus petit pouvoir de réchauffement global, il est celui qui a contribué le plus au réchauffement climatique depuis 1750 du fait des importantes quantités émises.
 
 <!-- p. 14 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 14 – Chiffres clés du climat – France, Europe et Monde -->
 
 CONCENTRATION DE DIOXYDE DE CARBONE (CO2) ATMOSPHÉRIQUE
 
@@ -508,7 +496,6 @@ La concentration atmosphérique moyenne du méthane en 2025 est de 1,94 ppm (1�
 
 <!-- p. 15 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 15 -->
 
 FLUX ANNUELS NETS MOYENS DE CO2 D’ORIGINE ANTHROPIQUE DEPUIS 2014
 
@@ -551,7 +538,6 @@ Au cours de la dernière décennie (2014-2023), sur les 40 Gt CO2 générées 
 
 <!-- p. 16 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 16 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Observations du changement climatique et de ses effets
 
@@ -587,7 +573,6 @@ En 2024, l’augmentation mondiale de la température moyenne a atteint 1,6 °C
 
 <!-- p. 17 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 17 -->
 
 ÉVOLUTION DU NIVEAU MOYEN DES MERS DU GLOBE DEPUIS 1999
 
@@ -615,7 +600,6 @@ Le niveau moyen de la mer s’est élevé de 3,7 mm/an depuis 1999, menant à u
 
 <!-- p. 18 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 18 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉVOLUTION DE LA TEMPÉRATURE MOYENNE ANNUELLE EN FRANCE MÉTROPOLITAINE DEPUIS 1900
 
@@ -649,7 +633,6 @@ Comme à l’échelle mondiale, l’évolution des températures moyennes annuel
 
 <!-- p. 19 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 19 -->
 
 TEMPÉRATURES ET PRÉCIPITATIONS EN FRANCE MÉTROPOLITAINE DEPUIS 1960
 
@@ -757,7 +740,6 @@ Si 2024 figure parmi les cinq années les plus chaudes jamais enregistrées en F
 
 <!-- p. 20 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 20 – Chiffres clés du climat – France, Europe et Monde -->
 
 VARIATION D’ÉPAISSEUR D’UNE SÉLECTION DE GLACIERS TEMPÉRÉS EN FRANCE MÉTROPOLITAINE DEPUIS 1950
 
@@ -821,7 +803,6 @@ La forte perte de masse des glaciers enregistrée depuis 1982 est le résultat d
 
 <!-- p. 21 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 21 -->
 
 NOMBRE DE FEUX ET SURFACE BRÛLÉE EN FRANCE MÉTROPOLITAINE DEPUIS 2006
 
@@ -875,7 +856,6 @@ On constate depuis plusieurs années une extension des zones sensibles aux feux 
 
 <!-- p. 22 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 22 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉVOLUTION DE LA DATE DU DÉBUT DES VENDANGES POUR UN PANEL DE VIGNOBLES FRANÇAIS DEPUIS 1970
 
@@ -901,7 +881,6 @@ En moyenne, pour les vignobles représentés ci-dessus, les vendanges ont eu lie
 
 <!-- p. 23 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 23 -->
 
 #### Scénarios et projections climatiques
 
@@ -923,7 +902,6 @@ Un ensemble de cinq scénarios socioéconomiques (SSP – Shared Socioeconomic 
 
 <!-- p. 24 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 24 – Chiffres clés du climat – France, Europe et Monde -->
 
 PROJECTIONS DES ÉMISSIONS DE CO2 SUIVANT LES SCÉNARIOS DU GIEC
 
@@ -995,7 +973,6 @@ Source : Giec, 1er groupe de travail, 2021
 
 <!-- p. 25 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 25 -->
 
 ÉVOLUTION DES TEMPÉRATURES SUIVANT LES SCÉNARIOS DU GIEC
 
@@ -1045,7 +1022,6 @@ Les scénarios SSP1-1.9 et SSP1-2.6 correspondent à des modes de développement
 
 <!-- p. 26 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 26 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉVOLUTION DU NIVEAU DES MERS SUIVANT LES SCÉNARIOS DU GIEC
 
@@ -1079,7 +1055,6 @@ L’augmentation du niveau des mers sera probablement à l’origine de fortes m
 
 <!-- p. 27 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 27 -->
 
 BUDGETS CARBONE RESTANT PERMETTANT DE LIMITER LA HAUSSE DES TEMPÉRATURES À 1,5 °C ET 2 °C
 
@@ -1113,12 +1088,11 @@ Si les émissions de CO2 continuent de croître à ce rythme, le budget carbone 
 
 <!-- p. 28 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 28 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Conséquences pour la France
 
 <!-- tableau id=p028-t110 pages=28 -->
-TRAJECTOIRE DE RÉCHAUFFEMENT DE RÉFÉRENCE POUR L’ADAPTATION AU CHANGEMENT CLIMATIQUE (TRACC) ET EFFETS SUR LE CLIMAT
+- **Titre** : TRAJECTOIRE DE RÉCHAUFFEMENT DE RÉFÉRENCE POUR L’ADAPTATION AU CHANGEMENT CLIMATIQUE (TRACC) ET EFFETS SUR LE CLIMAT
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1129,9 +1103,9 @@ TRAJECTOIRE DE RÉCHAUFFEMENT DE RÉFÉRENCE POUR L’ADAPTATION AU CHANGEMENT C
 | Cumul annuel de précipitations (réf. 1976-2005) | \+ 4 % | \+ 4 % | \+ 2 % |
 | Cumul estival de précipitations (réf. 1976-2005) | - 4 % | - 8 % | - 19 % |
 | Températures caniculaires (température maximum supérieure à 35 °C) (réf. 1976-2005) | \+ 1,2 jour | \+ 3,1 jours | \+ 7,7 jours |
-<!-- /tableau -->
 
-Source : Météo-France, 2024
+- **Source** : Météo-France, 2024
+<!-- /tableau -->
 
 À partir des scénarios du Giec, et dans le cadre de l’élaboration de sa politique d’adaptation au changement climatique (voir p. 79), la France a choisi depuis 2023 de retenir la trajectoire tendancielle d’évolution des températures, prenant en compte les politiques climatiques mondiales actuelles et les engagements des États. Cette trajectoire de réchauffement de référence pour l’adaptation au changement climatique (TRACC, voir glossaire) projette un réchauffement mondial de 1,5 °C en 2030, 2 °C en 2050 et 3 °C en 2100 par rapport à l’ère préindustrielle. Elle correspond à un réchauffement moyen de 2 °C en 2030, 2,7 °C en 2050 et 4 °C en 2100 pour la France métropolitaine.
 
@@ -1139,7 +1113,6 @@ Les conséquences pour la France peuvent être simulées pour chaque niveau de r
 
 <!-- p. 29 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 29 -->
 
 NOMBRE DE NUITS TROPICALES PASSÉ ET FUTUR EN FRANCE MÉTROPOLITAINE
 
@@ -1159,12 +1132,11 @@ Dans l’hypothèse d’un réchauffement de + 4 °C en France à l’horizon 
 
 <!-- p. 30 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
-<!-- pied-page: 30 – Chiffres clés du climat – France, Europe et Monde -->
 
 CYCLE ANNUEL D’HUMIDITÉ DU SOL
 
 <!-- tableau id=p030-t102 pages=30 -->
-Moyenne 1961-1990, records et simulations climatiques pour deux horizons temporels (scénario d’évolution correspondant à la trajectoire actuelle)
+- **Titre** : Moyenne 1961-1990, records et simulations climatiques pour deux horizons temporels (scénario d’évolution correspondant à la trajectoire actuelle)
 
 |  |
 | --- |
@@ -1172,9 +1144,9 @@ Moyenne 1961-1990, records et simulations climatiques pour deux horizons tempore
 | SOL HUMIDE |
 | SOL SEC |
 | Janvier Février Mars Juillet Septembre Novembre Avril Mai Juin Août Octobre Décembre Moyenne 1961-1990 Records secs Records humides Moyenne 2021-2050 scénario tendanciel Moyenne 2071-2100 scénario tendanciel |
-<!-- /tableau -->
 
-Champ : France métropolitaine. Source : Météo-France, 2025
+- **Champ** : France métropolitaine. Source : Météo-France, 2025
+<!-- /tableau -->
 
 La comparaison du cycle annuel d’humidité du sol sur la France entre la période de référence climatique 1961-1990 et les horizons temporels proches (2021-2050) ou lointains (2071-2100) sur le XXIe siècle (selon un scénario correspondant à la trajectoire actuelle) annonce un assèchement important en toute saison.
 
@@ -1190,7 +1162,6 @@ En termes d’impact potentiel pour la végétation et les cultures non irrigué
 
 <!-- p. 32 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: 32 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Panorama mondial des émissions de GES
 
@@ -1222,7 +1193,6 @@ En 2023, les émissions mondiales de gaz à effet de serre (hors UTCATF) atteign
 
 <!-- p. 33 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 33 -->
 
 ÉMISSIONS DE GES PAR COMBUSTIBLE DANS LE MONDE
 
@@ -1262,7 +1232,6 @@ Depuis 1971, les émissions mondiales de GES liées à la combustion d’énergi
 
 <!-- p. 34 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: 34 – Chiffres clés du climat – France, Europe et Monde -->
 
 BOUQUET ÉNERGÉTIQUE PRIMAIRE DANS LE MONDE
 
@@ -1302,7 +1271,6 @@ Le pétrole demeure la première source d’énergie dans le monde, même si sa 
 
 <!-- p. 35 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 35 -->
 
 RÉPARTITION SECTORIELLE DES ÉMISSIONS DE GES DUES À LA COMBUSTION DʼÉNERGIE EN 2023
 
@@ -1370,14 +1338,13 @@ En 2023, la production d’électricité reste le premier secteur émetteur de G
 
 <!-- p. 36 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: 36 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Répartition géographique et évolution des émissions de GES
 
 RÉPARTITION GÉOGRAPHIQUE DES ÉMISSIONS DE GES DANS LE MONDE (HORS UTCATF)
 
 <!-- tableau id=p036-t132 pages=36 -->
-En Mt CO2 éq
+- **Titre** : En Mt CO2 éq
 
 |  | 1990 | 2022 | 2023 | Part 2023 (%) | Évolution 2022-2023 (%) | Évolution 1990-2023 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1404,15 +1371,14 @@ En Mt CO2 éq
 | Soutes aériennes internationales | 264 | 417 | 498 | 0,9 | \+ 19,5 | \+ 88,5 |
 | Soutes maritimes internationales | 395 | 739 | 747 | 1,4 | \+ 1,1 | \+ 88,9 |
 | Monde | 32 726 | 51 969 | 52 963 | 100,0 | \+ 1,9 | \+ 61,8 |
-<!-- /tableau -->
 
-Note : il s’agit ici des émissions de GES d’un territoire, estimées selon une méthodologie différente des inventaires nationaux officiels. Les soutes internationales correspondent aux émissions des transports internationaux maritimes et aériens qui sont exclues des totaux nationaux (voir glossaire). Source : EDGAR, 2024
+- **Note** : il s’agit ici des émissions de GES d’un territoire, estimées selon une méthodologie différente des inventaires nationaux officiels. Les soutes internationales correspondent aux émissions des transports internationaux maritimes et aériens qui sont exclues des totaux nationaux (voir glossaire). Source : EDGAR, 2024
+<!-- /tableau -->
 
 Selon les chiffres de la base EDGAR (voir glossaire), les émissions mondiales de GES augmentent en 2023 (+ 1,9 %, après + 0,8 % en 2022) du fait de la croissance des émissions sur tous les continents, à l’exception de l’Union européenne et de l’Amérique du Nord. Le transport international aérien poursuit sa reprise (+ 19,5 %) mais reste sous le niveau de 2019, tandis que le maritime augmente de 1,1 %. En 2024, les émissions mondiales de GES augmentent de 1,3 % (EDGAR, 2025).
 
 <!-- p. 37 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 37 -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES DANS LE MONDE ENTRE 1970 ET 2023
 
@@ -1452,7 +1418,6 @@ Sur la même période, les émissions des États-Unis ont amorcé une décrue (-
 
 <!-- p. 38 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: 38 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉMISSIONS CUMULÉES DE CO2 DEPUIS 1750 PAR GRANDE RÉGION DU MONDE
 
@@ -1484,12 +1449,11 @@ Depuis le début de l’ère industrielle, l’Europe et la Russie ont contribu�
 
 <!-- p. 39 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 39 -->
 
 ÉMISSIONS DE GES PAR HABITANT DANS LE MONDE (HORS UTCATF)
 
 <!-- tableau id=p039-t087 pages=39 -->
-En t CO2 éq/habitant
+- **Titre** : En t CO2 éq/habitant
 
 |  | 1990 | 2022 | 2023 | Évolution 2022-2023 (%) | Évolution 1990-2023 (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -1519,9 +1483,9 @@ En t CO2 éq/habitant
 | Pays de l’OCDE (voir glossaire) | 13,8 | 10,7 | 10,3 | - 3,3 | - 25,3 |
 | Pays hors OCDE | 4,0 | 5,5 | 5,6 | \+ 2,6 | \+ 39,5 |
 | Monde | 6,2 | 6,5 | 6,6 | \+ 1,0 | \+ 6,3 |
-<!-- /tableau -->
 
-Note : il s’agit ici des émissions de GES d’un territoire (estimées selon une méthodologie différente des inventaires nationaux officiels) divisées par sa population. Les émissions qu’un habitant cause en moyenne par sa consommation relèvent d’une approche différente (approche dite empreinte, voir p. 65). Sources : SDES, d’après EDGAR, 2024 ; Banque mondiale, 2024
+- **Note** : il s’agit ici des émissions de GES d’un territoire (estimées selon une méthodologie différente des inventaires nationaux officiels) divisées par sa population. Les émissions qu’un habitant cause en moyenne par sa consommation relèvent d’une approche différente (approche dite empreinte, voir p. 65). Sources : SDES, d’après EDGAR, 2024 ; Banque mondiale, 2024
+<!-- /tableau -->
 
 En 2023, les émissions de GES dans le monde sont de 6,6 t CO2 éq par habitant en moyenne, un niveau en hausse par rapport à 2022 (+ 1,0 %) mais qui reste en dessous de celui de 2019 (- 0,4 %). Alors que la croissance démographique reste à un niveau similaire à celui de l’année précédente (+ 0,9 %), les émissions mondiales continuent à augmenter plus rapidement (+ 1,9 %).
 
@@ -1529,7 +1493,6 @@ Les émissions par habitant présentent d’importantes disparités géographiqu
 
 <!-- p. 40 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: 40 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES PAR HABITANT DANS LE MONDE ENTRE 1990 ET 2023
 
@@ -1559,12 +1522,11 @@ Dans le détail, les émissions par habitant en Asie ont crû de 105,5 % entre 
 
 <!-- p. 41 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 41 -->
 
 ÉMISSIONS DE GES RAPPORTÉES AU PIB DANS LE MONDE (HORS UTCATF)
 
 <!-- tableau id=p041-t087 pages=41 -->
-En t CO2 éq/million de $2017 PPA
+- **Titre** : En t CO2 éq/million de $2017 PPA
 
 |  | 1990 | 2022 | 2023 | Évolution 2022-2023 (%) | Évolution 1990-2023 (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -1594,15 +1556,14 @@ En t CO2 éq/million de $2017 PPA
 | Pays de l’OCDE (voir glossaire) | 416 | 205 | 196 | - 4,4 | - 52,9 |
 | Pays hors OCDE | 735 | 399 | 395 | - 1,1 | - 46,3 |
 | Monde | 550 | 321 | 316 | - 1,5 | - 42,6 |
-<!-- /tableau -->
 
-Note : il s’agit ici des émissions de GES d’un territoire, estimées selon une méthodologie différente des inventaires nationaux officiels. PIB en volume, converti en dollars des États-Unis en parité de pouvoir d’achat (PPA), pour l’année 2017 (voir glossaire). Sources : SDES, d’après EDGAR, 2024 ; Banque mondiale, 2024
+- **Note** : il s’agit ici des émissions de GES d’un territoire, estimées selon une méthodologie différente des inventaires nationaux officiels. PIB en volume, converti en dollars des États-Unis en parité de pouvoir d’achat (PPA), pour l’année 2017 (voir glossaire). Sources : SDES, d’après EDGAR, 2024 ; Banque mondiale, 2024
+<!-- /tableau -->
 
 Bien que moins dispersés que les niveaux d’émissions par habitant, les ratios des émissions au PIB varient fortement entre pays, autour d’une moyenne mondiale de 316 t CO2 éq/million $. Des valeurs parmi les plus élevées sont atteintes en Chine (491 t CO2 éq/million $) ou en Russie (458). À l’inverse, les niveaux sont bien inférieurs au Japon (182), aux États-Unis (239) ou encore dans l’Union européenne (134), en particulier en France (108).
 
 <!-- p. 42 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
-<!-- pied-page: 42 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES RAPPORTÉES AU PIB DANS LE MONDE ENTRE 1990 ET 2023
 
@@ -1644,14 +1605,13 @@ Depuis 1990, la quantité de GES émise par unité de PIB a diminué de plus d�
 
 <!-- p. 44 -->
 <!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
-<!-- pied-page: 44 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Panorama européen des émissions de GES
 
 ÉMISSIONS DE GES DANS LʼUE À 27 EN 2023
 
 <!-- tableau id=p044-t125 pages=44 -->
-En Mt CO2 éq
+- **Titre** : En Mt CO2 éq
 
 | Source | Années | CO2 | CH4 | N2O | Gaz fluorés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1677,14 +1637,13 @@ En Mt CO2 éq
 | Total* |  |  |  |  |  |  |
 |  | 2023 | 2 266,4 | 402,7 | 176,2 | 62,3 | 2 907,2 |
 
-* CO2 indirect inclus. Ces émissions ne sont pas estimées par tous les pays. Note : le secteur des déchets exclut l’incinération avec récupération d’énergie (incluse dans « Utilisation d’énergie »). Contrairement à la partie 2, les données utilisées dans cette partie proviennent des inventaires nationaux officiels rapportés par les pays européens à la CCNUCC et compilés par l’Agence européenne de l’environnement. Source : Format CCNUCC – AEE, 2025
+- **Note** : * CO2 indirect inclus. Ces émissions ne sont pas estimées par tous les pays. Note : le secteur des déchets exclut l’incinération avec récupération d’énergie (incluse dans « Utilisation d’énergie »). Contrairement à la partie 2, les données utilisées dans cette partie proviennent des inventaires nationaux officiels rapportés par les pays européens à la CCNUCC et compilés par l’Agence européenne de l’environnement. Source : Format CCNUCC – AEE, 2025
 <!-- /tableau -->
 
 En 2023, les émissions de GES de l’Union européenne, hors UTCATF, s’élèvent à 3,1 Gt CO2 éq. Le CO2 représente 80 % de ces émissions, tandis que 12 % d’entre elles sont dues au méthane (CH4). Après un rebond à la suite de la crise sanitaire en 2021 (+ 5 %), elles baissent fortement (- 3 % en 2022, - 8 % en 2023). Sur le plus long terme, elles sont en baisse de 36 % par rapport à 1990.
 
 <!-- p. 45 -->
 <!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 45 -->
 
 ÉMISSIONS DE GES (HORS UTCATF) DES PAYS MEMBRES DE LʼUE EN 2023 ET ÉVOLUTION DEPUIS 1990
 
@@ -1768,7 +1727,6 @@ Parmi les autres pays membres, le niveau de la baisse est très variable, certai
 
 <!-- p. 46 -->
 <!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
-<!-- pied-page: 46 – Chiffres clés du climat – France, Europe et Monde -->
 
 RÉPARTITION PAR SOURCE DES ÉMISSIONS DE GES DANS LʼUE À 27 ENTRE 1990 ET 2023
 
@@ -1834,7 +1792,6 @@ Sur le plus long terme, les émissions ont baissé depuis 1990 dans l’ensemble
 
 <!-- p. 47 -->
 <!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 47 -->
 
 #### Focus sectoriels : électricité, transports et UTCATF
 
@@ -1882,7 +1839,6 @@ Depuis 1990, les émissions de CO2 pour la production d’1 kWh d’électricit
 
 <!-- p. 48 -->
 <!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
-<!-- pied-page: 48 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉMISSIONS DE GES DES TRANSPORTS DANS LʼUE À 27
 
@@ -1936,7 +1892,6 @@ En intégrant le transport international, l’augmentation des émissions de GES
 
 <!-- p. 49 -->
 <!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 49 -->
 
 ÉMISSIONS DE GES DUES À LʼUTCATF DANS LʼUE À 27
 
@@ -1994,14 +1949,13 @@ Le total des émissions liées à l’utilisation des terres, au changement d’
 
 <!-- p. 52 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: 52 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Panorama français des gaz à effet de serre
 
 ÉMISSIONS DE GES EN FRANCE EN 2024 (ESTIMATION PROVISOIRE)
 
 <!-- tableau id=p052-t125 pages=52 -->
-En Mt CO2 éq
+- **Titre** : En Mt CO2 éq
 
 | Source | Années | CO2 | CH4 | N2O | Gaz fluorés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2036,13 +1990,12 @@ En Mt CO2 éq
 |  | 1990 | 374,7 | 82,5 | 55,8 | 11,2 | 524,2 |
 | Total |  |  |  |  |  |  |
 |  | 2024 | 234,4 | 60,5 | 27,8 | 9,0 | 331,8 |
-<!-- /tableau -->
 
-Note : les données utilisées dans cette partie sont présentées au format Secten, qui propose une ventilation sectorielle fine et permet un suivi des objectifs nationaux, et notamment de la stratégie nationale bas-carbone (SNBC). Il permet également d’avoir des données estimées plus récentes que dans les formats de rapportage officiel comme celui de la CCNUCC. Pour plus de détails sur les formats d’inventaire, voir annexes. Les données 2024 provenant du Citepa sont donc une estimation préliminaire. Pour certains secteurs comme les déchets ou l’UTCATF, la valeur de l’année précédente est utilisée. Transports - hors total : émissions maritimes, fluviales et aériennes internationales. Émissions naturelles - hors total : émissions naturelles d’origine non anthropique (volcanisme, foudre, etc.), estimation non exhaustive. Champ : sauf mention contraire, dans cette partie, les émissions en « France » correspondent au périmètre du Protocole de Kyoto : métropole et outre-mer inclus dans l’UE (Guadeloupe, Guyane, La Réunion, Martinique, Mayotte et Saint-Martin). Source : Format Secten – Citepa, 2025
+- **Note** : les données utilisées dans cette partie sont présentées au format Secten, qui propose une ventilation sectorielle fine et permet un suivi des objectifs nationaux, et notamment de la stratégie nationale bas-carbone (SNBC). Il permet également d’avoir des données estimées plus récentes que dans les formats de rapportage officiel comme celui de la CCNUCC. Pour plus de détails sur les formats d’inventaire, voir annexes. Les données 2024 provenant du Citepa sont donc une estimation préliminaire. Pour certains secteurs comme les déchets ou l’UTCATF, la valeur de l’année précédente est utilisée. Transports - hors total : émissions maritimes, fluviales et aériennes internationales. Émissions naturelles - hors total : émissions naturelles d’origine non anthropique (volcanisme, foudre, etc.), estimation non exhaustive. Champ : sauf mention contraire, dans cette partie, les émissions en « France » correspondent au périmètre du Protocole de Kyoto : métropole et outre-mer inclus dans l’UE (Guadeloupe, Guyane, La Réunion, Martinique, Mayotte et Saint-Martin). Source : Format Secten – Citepa, 2025
+<!-- /tableau -->
 
 <!-- p. 53 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 53 -->
 
 En 2024, les émissions de GES sur le territoire français, hors UTCATF, représentent 369,2  Mt  CO2  éq, dont 74  % sont du CO2 et 16  % du méthane (CH4). Elles sont en baisse de 1,8 % par rapport à 2023 et de 32 % par rapport à 1990.
 
@@ -2078,7 +2031,6 @@ Note : les données 2024 sont une estimation préliminaire. Source : Format Sect
 
 <!-- p. 54 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: 54 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES EN FRANCE PAR SECTEUR ENTRE 1990 ET 2024
 
@@ -2112,7 +2064,6 @@ Sur le plus long terme, la baisse des émissions est de 32 % par rapport à 1990
 
 <!-- p. 55 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 55 -->
 
 #### Émissions de GES de lʼindustrie de lʼénergie
 
@@ -2154,7 +2105,6 @@ Entre 1990 et 2024, les émissions liées à la production d’électricité ont
 
 <!-- p. 56 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: 56 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Émissions de GES des transports
 
@@ -2192,7 +2142,6 @@ Le transport international (maritime et aérien), particulièrement affecté par
 
 <!-- p. 57 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 57 -->
 
 INTENSITÉ DʼÉMISSIONS DE GES DES TRANSPORTS EN FRANCE MÉTROPOLITAINE Indice base 100 en 1990
 
@@ -2228,7 +2177,6 @@ Depuis les années 1990, l’intensité d’émissions de GES du transport inté
 
 <!-- p. 58 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: 58 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Émissions de GES de lʼindustrie
 
@@ -2268,7 +2216,6 @@ Sur la période 1990-2024, les émissions du secteur diminuent fortement (- 55�
 
 <!-- p. 59 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 59 -->
 
 INTENSITÉ DʼÉMISSIONS DE GES DANS LʼINDUSTRIE MANUFACTURIÈRE ET LA CONSTRUCTION EN FRANCE
 
@@ -2304,7 +2251,6 @@ Entre 1990 et 2024, l’intensité d’émissions de GES de l’industrie manufa
 
 <!-- p. 60 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: 60 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Émissions de GES du résidentiel et du tertiaire
 
@@ -2354,7 +2300,6 @@ Le résidentiel représente environ deux tiers des émissions du secteur et le t
 
 <!-- p. 61 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 61 -->
 
 INTENSITÉ DʼÉMISSIONS DE GES DU RÉSIDENTIEL ET DU TERTIAIRE EN FRANCE
 
@@ -2394,7 +2339,6 @@ Cette baisse de l’intensité d’émissions s’explique majoritairement par u
 
 <!-- p. 62 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: 62 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Émissions de GES liées à lʼagriculture
 
@@ -2436,7 +2380,6 @@ Entre 1990 et 2024, les émissions du secteur ont diminué de 18 %. L’élevag
 
 <!-- p. 63 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 63 -->
 
 #### Émissions de GES dues à lʼUTCATF
 
@@ -2474,7 +2417,6 @@ Comme dans l’ensemble de l’UE (voir p. 49), le total des émissions liées 
 
 <!-- p. 64 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
-<!-- pied-page: 64 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Émissions de GES dues au traitement centralisé des déchets
 
@@ -2514,7 +2456,6 @@ Avertissement : par rapport à la publication de l’année précédente, le niv
 
 <!-- p. 66 -->
 <!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
-<!-- pied-page: 66 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Empreinte carbone et émissions territoriales
 
@@ -2526,7 +2467,6 @@ Deux méthodes complémentaires permettent d’apprécier les pressions d’un p
 
 <!-- p. 67 -->
 <!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 67 -->
 
 COMPARAISON DE L’EMPREINTE CARBONE DE LA FRANCE ET DE L’INVENTAIRE NATIONAL EN 2024
 
@@ -2567,7 +2507,6 @@ Le niveau de l’empreinte carbone de la France est sensiblement supérieur à c
 
 <!-- p. 68 -->
 <!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
-<!-- pied-page: 68 – Chiffres clés du climat – France, Europe et Monde -->
 
 COMPARAISON INTERNATIONALE DES ÉMISSIONS DE CO2 SELON LES APPROCHES
 
@@ -2633,7 +2572,6 @@ Entre 1990 et 2022, les émissions de CO2 des pays de l’OCDE sont restées glo
 
 <!-- p. 69 -->
 <!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 69 -->
 
 COMPARAISON INTERNATIONALE D’EMPREINTE CARBONE EN 2022
 
@@ -2693,7 +2631,6 @@ Ainsi, en moyenne, le mode de vie d’un Américain a un impact sur le climat pr
 
 <!-- p. 70 -->
 <!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
-<!-- pied-page: 70 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉVOLUTION DE L’EMPREINTE CARBONE DE LA FRANCE
 
@@ -2758,7 +2695,6 @@ Rapportée au nombre d’habitants, l’empreinte carbone est estimée à 8,2 t
 
 <!-- p. 71 -->
 <!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 71 -->
 
 L’EMPREINTE CARBONE DE LA DEMANDE FINALE DE LA FRANCE PAR POSTE DE CONSOMMATION EN 2023
 
@@ -2801,7 +2737,6 @@ Se déplacer, se nourrir et se loger agrègent 68 % des émissions de GES de l�
 
 <!-- p. 74 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: 74 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### La tarification du carbone dans le monde
 
@@ -2837,7 +2772,6 @@ Les instruments de tarification du carbone ont généré 102 milliards de dolla
 
 <!-- p. 75 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 75 -->
 
 ÉVOLUTION DE LA PART DES ÉMISSIONS MONDIALES DE GES COUVERTES PAR UN INSTRUMENT DE TARIFICATION CARBONE
 
@@ -2883,7 +2817,6 @@ Le système d’échange européen couvre 40 % des émissions de GES de l’Uni
 
 <!-- p. 76 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: 76 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Engagements de lʼUnion européenne
 
@@ -2901,7 +2834,6 @@ Avec l’adoption du nouvel objectif européen de réduction des émissions de 5
 
 <!-- p. 77 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 77 -->
 
 PART DES ÉNERGIES RENOUVELABLES DANS LA CONSOMMATION ÉNERGÉTIQUE FINALE BRUTE DES ÉTATS MEMBRES
 
@@ -2986,7 +2918,7 @@ Note : cet indicateur est calculé selon les normes définies dans la directive 
 ÉMISSIONS DE GES DES INSTALLATIONS FIXES COUVERTES PAR LʼEU ETS PAR TYPE DʼACTIVITÉ (2015-2024)
 
 <!-- tableau id=p077-t262 pages=77 -->
-En Mt CO2 éq
+- **Titre** : En Mt CO2 éq
 
 |  |  |
 | --- | --- |
@@ -3019,7 +2951,6 @@ Note : « Autre » inclut notamment la production de verre, de chaux, de papie
 
 <!-- p. 78 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: 78 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉVOLUTION DES ÉMISSIONS DE GES DANS L’UE À 27 ET OBJECTIFS 2020 ET 2030
 
@@ -3089,7 +3020,6 @@ Note : la flèche bleue correspond à l’évolution de la consommation énergé
 
 <!-- p. 79 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 79 -->
 
 #### Politiques françaises de lutte contre le changement climatique
 
@@ -3105,20 +3035,19 @@ En parallèle de la SNBC, une programmation pluriannuelle de l’énergie (PPE),
 
 <!-- p. 80 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: Secten, Citepa, juin 2025 80 – Chiffres clés du climat – France, Europe et Monde -->
 
 <!-- tableau id=p080-t084 pages=80 -->
-BUDGETS CARBONE NATIONAUX En Mt CO2 éq
+- **Titre** : BUDGETS CARBONE NATIONAUX En Mt CO2 éq
 
 | Émissions annuelles moyennes | 1er budget carbone 2015-2018 SNBC 1 | 2e budget carbone 2019-2023 SNBC 2 (ajusté)* | 3e budget carbone 2024-2028 › SNBC 2 | 3e budget carbone 2024-2028 › SNBC 3 (provisoire)** | 4e budget carbone 2029-2033 › SNBC 2 | 4e budget carbone 2029-2033 › SNBC 3 (provisoire)** |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total hors UTCATF | 442 | 425 | 359 | 333 | 300 | 255 |
 
-* Chaque année les inventaires d’émissions sont révisés pour tenir compte des améliorations méthodologiques. Ces révisions annuelles nécessitent d’ajuster les budgets carbone fondés sur la méthodologie d’inventaire de l’année 2018. Les données sont ici ajustées par le ministère de la Transition écologique dans le cadre de son suivi de la SNBC en juin 2025 (https://www.ecologie.gouv.fr/sites/default/files/ documents/20260616-Ajustement_BC-2019-2023_vF_0.pdf). ** En juillet 2025, date de rédaction de l’article, la SBNC n’a pas été définitivement approuvée par le Gouvernement mais les premières orientations, les grands enjeux et les budgets carbone provisoires font l’objet d’un rapport provisoire en ligne (https://concertation-strategie-energie-climat.gouv.fr/les-grands-enjeux-de-la-snbc-3). Sources : SBNC 1 : décret n° 2015-1491 du 18 novembre 2021 ; SNBC 2 : décret n° 2020-457 du 21 avril 2020 et ajustements techniques de juin 2025 ; SNBC 3 (provisoire) : Projet de stratégie nationale bas-carbone n° 3 - Premières grandes orientations à l’horizon 2030 et enjeux à l’horizon 2050, ministère de la Transition écologique, novembre 2024
+- **Note** : * Chaque année les inventaires d’émissions sont révisés pour tenir compte des améliorations méthodologiques. Ces révisions annuelles nécessitent d’ajuster les budgets carbone fondés sur la méthodologie d’inventaire de l’année 2018. Les données sont ici ajustées par le ministère de la Transition écologique dans le cadre de son suivi de la SNBC en juin 2025 (https://www.ecologie.gouv.fr/sites/default/files/ documents/20260616-Ajustement_BC-2019-2023_vF_0.pdf). ** En juillet 2025, date de rédaction de l’article, la SBNC n’a pas été définitivement approuvée par le Gouvernement mais les premières orientations, les grands enjeux et les budgets carbone provisoires font l’objet d’un rapport provisoire en ligne (https://concertation-strategie-energie-climat.gouv.fr/les-grands-enjeux-de-la-snbc-3). Sources : SBNC 1 : décret n° 2015-1491 du 18 novembre 2021 ; SNBC 2 : décret n° 2020-457 du 21 avril 2020 et ajustements techniques de juin 2025 ; SNBC 3 (provisoire) : Projet de stratégie nationale bas-carbone n° 3 - Premières grandes orientations à l’horizon 2030 et enjeux à l’horizon 2050, ministère de la Transition écologique, novembre 2024
 <!-- /tableau -->
 
 <!-- tableau id=p080-t222 pages=80 -->
-COMPARAISON DES ÉMISSIONS AU BUDGET CARBONE 2019-2023 En Mt CO2 éq
+- **Titre** : COMPARAISON DES ÉMISSIONS AU BUDGET CARBONE 2019-2023 En Mt CO2 éq
 
 |  | 2e budget carbone SNBC n° 2* (moyenne annuelle 2019-2023) | Émissions réalisées (moyenne annuelle 2019-2023) | Solde du budget carbone (total 2019-2023)** |
 | --- | --- | --- | --- |
@@ -3132,12 +3061,11 @@ COMPARAISON DES ÉMISSIONS AU BUDGET CARBONE 2019-2023 En Mt CO2 éq
 | Total hors UTCATF | 425 | 406 | - 91 |
 | Total avec UTCATF | 380 | 370 | - 48 |
 
-* Chaque année, les inventaires d’émissions sont révisés pour tenir compte des améliorations méthodologiques. Ces révisions annuelles nécessitent d’ajuster les budgets carbone fondés sur la méthodologie d’inventaire de l’année 2018. Les données sont ici ajustées par le ministère de la Transition écologique dans le cadre de son suivi de la SNBC en juin 2025 (https://www.ecologie.gouv.fr/sites/default/files/ documents/20260616-Ajustement_BC-2019-2023_vF_0.pdf). ** La clôture du budget carbone permet d’arrêter le solde (positif ou négatif) constaté sur la période entre le plafond défini, et ajusté, et les émissions réelles. La clôture du budget carbone 2019-2023 est disponible en ligne (https://www.ecologie.gouv.fr/politiques-publiques/suivi-strategie-nationale-bas-carbone#cloture-des-budgets-carbone-2). Sources : décret n° 2020-457 du 21 avril 2020 et ajustements techniques de juin 2025 ; inventaire au format
+- **Note** : * Chaque année, les inventaires d’émissions sont révisés pour tenir compte des améliorations méthodologiques. Ces révisions annuelles nécessitent d’ajuster les budgets carbone fondés sur la méthodologie d’inventaire de l’année 2018. Les données sont ici ajustées par le ministère de la Transition écologique dans le cadre de son suivi de la SNBC en juin 2025 (https://www.ecologie.gouv.fr/sites/default/files/ documents/20260616-Ajustement_BC-2019-2023_vF_0.pdf). ** La clôture du budget carbone permet d’arrêter le solde (positif ou négatif) constaté sur la période entre le plafond défini, et ajusté, et les émissions réelles. La clôture du budget carbone 2019-2023 est disponible en ligne (https://www.ecologie.gouv.fr/politiques-publiques/suivi-strategie-nationale-bas-carbone#cloture-des-budgets-carbone-2). Sources : décret n° 2020-457 du 21 avril 2020 et ajustements techniques de juin 2025 ; inventaire au format
 <!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 81 -->
 
 La comparaison des émissions de la France au budget carbone de la période considérée constitue un indicateur clé du suivi de la mise en œuvre de la SNBC. Ces budgets carbone sont établis soit pour le total brut des émissions nationales (hors UTCATF), soit pour le total net des émissions nationales (UTACTF inclus), ou répartis par secteur économique ou encore par substance gazeuse. L’année 2023 a marqué la fin du deuxième budget carbone de la France. Les émissions constatées pour la période 2019-2023 peuvent ainsi être comparées au budget sur la même période arrêtée par décret au moment de l’adoption de la SNBC 2 puis ajusté pour tenir compte des évolutions méthodologiques des inventaires d’émissions intervenues depuis l’adoption du budget carbone en valeur absolue.
 
@@ -3147,7 +3075,6 @@ Le secteur UTCATF constitue un puits net de carbone car il absorbe davantage de 
 
 <!-- p. 82 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: 82 – Chiffres clés du climat – France, Europe et Monde -->
 
 ÉVOLUTION DES INVESTISSEMENTS CLIMAT EN FRANCE
 
@@ -3179,7 +3106,6 @@ Source : I4CE, Panorama des financements climat, édition 2025
 
 <!-- p. 83 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 83 -->
 
 INVESTISSEMENTS CLIMAT EN FRANCE PAR SECTEUR EN 2024
 
@@ -3217,7 +3143,6 @@ Le Panorama des financements climat couvre trois secteurs : le bâtiment, les t
 
 <!-- p. 84 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: 84 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Politiques d’adaptation au changement climatique
 
@@ -3231,7 +3156,6 @@ Le 3e plan national d’adaptation au changement climatique (PNACC 3), publié
 
 <!-- p. 85 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 85 -->
 
 LA TRAJECTOIRE DE RÉCHAUFFEMENT DE RÉFÉRENCE POUR L’ADAPTATION AU CHANGEMENT CLIMATIQUE
 
@@ -3247,7 +3171,6 @@ Les données relatives au climat futur selon la TRACC sont progressivement amél
 
 <!-- p. 88 -->
 <!-- entete-page: annexes -->
-<!-- pied-page: 88 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Les différents formats dʼinventaire de GES
 
@@ -3317,7 +3240,6 @@ Champ : périmètre Kyoto (métropole et outre-mer appartenant à lʼUE). Source
 
 <!-- p. 89 -->
 <!-- entete-page: annexes -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 89 -->
 
 Bien qu’équivalents en masse totale, les inventaires aux formats CCNUCC et Secten présentent une répartition sectorielle des émissions légèrement différente.
 
@@ -3327,20 +3249,19 @@ L’inventaire au format Secten privilégie la cohérence sectorielle (exemple 
 
 <!-- p. 90 -->
 <!-- entete-page: annexes -->
-<!-- pied-page: Source : Base Empreinte – Ademe 90 – Chiffres clés du climat – France, Europe et Monde -->
 
 #### Quelques facteurs dʼémissions
 
 <!-- tableau id=p090-t107 pages=90 -->
-FACTEURS D’ÉMISSIONS DE CO2 DE LA COMBUSTION DES PRINCIPAUX COMBUSTIBLES FOSSILES
+- **Titre** : FACTEURS D’ÉMISSIONS DE CO2 DE LA COMBUSTION DES PRINCIPAUX COMBUSTIBLES FOSSILES
 
 | Lignite (charbon pauvre en énergie) | 4,2 t CO2/tep | Charbon (à coke, sous-bitumeux ou autres bitumeux) | 4,0 t CO2/tep |
 | --- | --- | --- | --- |
 | Gazole/diesel ou pétrole brut | 3,1 t CO2/tep | Essence | 2,9 t CO2/tep |
 | › Gaz de pétrole liquéfié (GPL) | 2,6 t CO2/tep | Gaz naturel (méthane) | 2,3 t CO2/tep |
-<!-- /tableau -->
 
-Note : PRG à 100 ans, facteurs dʼaprès le 4e rapport du Giec (AR 4). Source : Giec, 2019
+- **Note** : PRG à 100 ans, facteurs dʼaprès le 4e rapport du Giec (AR 4). Source : Giec, 2019
+<!-- /tableau -->
 
 Les facteurs d’émissions de CO2 indiquent la quantité de CO2 émise lors de la combustion d’un combustible donné et pour une unité d’énergie (ici en tep). Le cas de la biomasse n’est pas traité ici : on considère que les émissions directes de CO2 liées à la combustion de biomasse sont compensées par l’absorption du CO2 lors de la croissance de la plante. Si ce n’est pas le cas, les émissions non compensées sont enregistrées dans le secteur UTCATF.
 
@@ -3358,13 +3279,12 @@ Le bilan GES est construit sur une analyse du cycle de vie (ACV) qui intègre le
 | › | ~ 0,8 t CO2/tonne de ciment Portland |
 | › Agriculture et forêts | ~ 28 kg éq CO2/kg de poids net de bœuf cru |
 | › | ~ 0,9 kg éq CO2/kg de poids net de lentilles sèches |
-<!-- /tableau -->
 
-Champ : France continentale.
+- **Champ** : France continentale.
+<!-- /tableau -->
 
 <!-- p. 91 -->
 <!-- entete-page: annexes -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 91 -->
 
 #### Glossaire
 
@@ -3384,7 +3304,6 @@ EDGAR : base de données mondiale sur les émissions anthropiques de gaz à effe
 
 <!-- p. 92 -->
 <!-- entete-page: annexes -->
-<!-- pied-page: 92 – Chiffres clés du climat – France, Europe et Monde -->
 
 ESR : Effort Sharing Regulation. Adopté en 2018, le règlement sur la répartition de l’effort (RRE) fixe des objectifs nationaux en matière de réduction des émissions dues à des secteurs qui ne relèvent pas du système d’échange de quotas d’émission de l’Union européenne : transport routier, chauffage des bâtiments, agriculture, petites installations industrielles et gestion des déchets.
 
@@ -3400,7 +3319,6 @@ OCDE : Organisation de coopération et de développement économiques, créée e
 
 <!-- p. 93 -->
 <!-- entete-page: annexes -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 93 -->
 
 PIB : produit intérieur brut. Mesure de la richesse créée par un pays sur une période. Sa mesure en parité de pouvoir d’achat (PPA) permet de réaliser des comparaisons entre les pays.
 
@@ -3420,7 +3338,6 @@ Scénario Baseline 2007 : ce scénario, préparé pour la Commission européenn
 
 <!-- p. 94 -->
 <!-- entete-page: annexes -->
-<!-- pied-page: 94 – Chiffres clés du climat – France, Europe et Monde -->
 
 Soutes internationales : émissions liées aux transports internationaux par voies aérienne et maritime.
 
@@ -3432,7 +3349,6 @@ UTCATF : utilisation des terres, changement d’affectation des terres et forest
 
 <!-- p. 95 -->
 <!-- entete-page: annexes -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 95 -->
 
 #### Sites utiles
 
@@ -3462,7 +3378,6 @@ HCC Haut conseil pour le climat www.hautconseilclimat.fr
 
 <!-- p. 96 -->
 <!-- entete-page: annexes -->
-<!-- pied-page: 96 – Chiffres clés du climat – France, Europe et Monde -->
 
 I4CE Institute for Climate Economics www.i4ce.org
 
@@ -3479,7 +3394,6 @@ Université Paris-Dauphine - CGEMP
 Centre de géopolitique de lʼénergie et des matières premières www.cgemp.dauphine.fr Chaire Économie du climat www.chaireeconomieduclimat.org
 
 <!-- p. 99 -->
-<!-- pied-page: Chiffres clés du climat – France, Europe et Monde – 99 -->
 
 Dépôt légal : novembre 2025 ISSN : 2555-7580 (imprimé)
 
@@ -3488,7 +3402,6 @@ Dépôt légal : novembre 2025 ISSN : 2555-7580 (imprimé)
 © SDES – Reproduction partielle autorisée sous réserve de la mention de la source et de l’auteur.
 
 <!-- p. 100 -->
-<!-- pied-page: Contact : dceea.dgec@developpement-durable.gouv.fr www.statistiques.developpement-durable.gouv.fr -->
 
 Cette publication, par son organisation et le choix des thèmes abordés, a pour ambition d’informer un public le plus large possible sur le changement climatique, ses mécanismes, causes et effets ainsi que sur les dispositifs mis en place pour le circonscrire, aux échelles internationale, européenne et nationale.
 

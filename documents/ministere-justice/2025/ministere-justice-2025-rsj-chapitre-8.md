@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 82 RÉFÉRENCES STATISTIQUES JUSTICE ÉDITION 2025 RÉFÉRENCES STATISTIQUES JUSTICE ÉDITION 2025 83 -->
 
 # JUSTICE CIVILE ET COMMERCIALE
 
@@ -26,7 +25,6 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: JUSTICE CIVILE ET COMMERCIALE RÉFÉRENCES STATISTIQUES JUSTICE LE CONTENTIEUX DU TRAVAIL JUSTICE CIVILE ET COMMERCIALE 8.1 LES AFFAIRES PRUD’HOMALES LE CONTENTIEUX DU TRAVAIL -->
-<!-- pied-page: 84 RÉFÉRENCES STATISTIQUES JUSTICE ÉDITION 2025 RÉFÉRENCES STATISTIQUES JUSTICE ÉDITION 2025 85 -->
 
 # 8.1 LES AFFAIRES PRUD’HOMALES
 
@@ -161,7 +159,7 @@ Autres fins
 - le bureau de jugement, composé de deux conseillers employeurs et de deux conseillers salariés, dont la mission est de trancher le litige en cas d’échec de la tentative de conciliation.
 
 <!-- tableau id=p002-t493 pages=2 -->
-(1) hors interprétation de jugement et jonction
+- **Titre** : (1) hors interprétation de jugement et jonction
 
 | 5. Affaires selon la formation de jugement en 2024 | unité : affaire |
 | --- | --- |

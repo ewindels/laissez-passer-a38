@@ -116,7 +116,7 @@ Pour les recettes non fiscales, dont les déterminants sont très variés, des d
 Pour chacune des recettes, le document comprend trois éléments : le retour sur l’exécution 2018, la révision de l’évaluation pour l’année 2019 et les prévisions associées au projet de loi de finances pour 2020.
 
 <!-- tableau id=p008-t373 pages=8 -->
-Les prévisions de recettes de l’État pour 2019 et 2020 s’établissent comme suit dans le présent PLF.
+- **Titre** : Les prévisions de recettes de l’État pour 2019 et 2020 s’établissent comme suit dans le présent PLF.
 
 | En Md€ | Exécution 2018 | LFI 2019 | Révisé 2019 | Écart révisé 2019 / LFI 2019 | PLF 2020 | Écart 2020 / révisé 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ Les prévisions de recettes de l’État pour 2019 et 2020 s’établissent comm
 <!-- /tableau -->
 
 <!-- tableau id=p008-t604 pages=8 -->
-Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
+- **Titre** : Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
 
 |  | PIB en valeur | PIB en volume | IPC hors tabac* | Évolution spontanée des RFN (2) | Élasticité des RFN (2)/(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -252,7 +252,9 @@ En 2020, les mesures de périmètre et de transfert ont un impact total de -5,1 
 
 ## TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
-<!-- tableau id=p012-t212 pages=12 unite="(en milliers d'euros)" -->
+<!-- tableau id=p012-t212 pages=12 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Mesure de périmètre | Collectivités territoriales | Mesure de transfert Sécurité sociale | Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales |  | 737 000 000 | -6 460 000 000 | 634 000 000 | -5 089 000 000 |
@@ -287,7 +289,9 @@ En 2020, les mesures de périmètre et de transfert ont un impact total de -5,1 
 
 ## TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES AU PRÉSENT PLF
 
-<!-- tableau id=p013-t212 pages=13 unite="(en milliers d'euros)" -->
+<!-- tableau id=p013-t212 pages=13 -->
+- **Unité** : (en milliers d'euros)
+
 | Mesures nouvelles du présent PLF |  |
 | --- | --- |
 | Recettes fiscales | -2 596 000 |
@@ -332,7 +336,9 @@ En 2020, les mesures de périmètre et de transfert ont un impact total de -5,1 
 
 ## ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
-<!-- tableau id=p014-t198 pages=14 unite="(en millions d'euros)" -->
+<!-- tableau id=p014-t198 pages=14 -->
+- **Unité** : (en millions d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A Recettes fiscales | 421 119 | 409 415 | 421 160 | 14 025 | 5 283 | -2 596 | -5 089 | 432 784 |
@@ -374,7 +380,9 @@ En 2020, les mesures de périmètre et de transfert ont un impact total de -5,1 
 
 ## IMPÔT NET SUR LE REVENU
 
-<!-- tableau id=p016-t201 pages=16 unite="(en milliers d'euros)" -->
+<!-- tableau id=p016-t201 pages=16 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2019 et 2020 Mesures nouvelles du présent PLF | proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur le revenu | 73 009 838 | 70 426 322 | 72 607 751 | 2 383 505 | 5 517 743 | -5 010 000 |  | 75 499 000 |
@@ -414,7 +422,7 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 - bénéfices agricoles.
 
 <!-- tableau id=p016-t708 pages=16 -->
-Le barème proposé dans le cadre du présent PLF est le suivant (par rapport à 2019, les seuils des tranches sont revalorisés avec l’inflation) :
+- **Titre** : Le barème proposé dans le cadre du présent PLF est le suivant (par rapport à 2019, les seuils des tranches sont revalorisés avec l’inflation) :
 
 | Revenu imposable par part | Taux |
 | --- | --- |
@@ -588,7 +596,9 @@ Enfin, d’autres mesures comme la défiscalisation et l'exonération de cotisat
 | Impôt net sur le revenu | 73,0 | 72,6 | 75,5 |
 <!-- /tableau -->
 
-<!-- tableau id=p021-t371 pages=21-22 unite="(en milliers d'euros)" -->
+<!-- tableau id=p021-t371 pages=21-22 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 5 558 897 |
@@ -664,7 +674,9 @@ Enfin, d’autres mesures comme la défiscalisation et l'exonération de cotisat
 <!-- p. 23 -->
 <!-- entete-page: PLF 2020 IMPÔT NET SUR LE REVENU Recettes fiscales Voies et Moyens I 23 -->
 
-<!-- tableau id=p023-t118 pages=23 unite="(en milliers d'euros)" -->
+<!-- tableau id=p023-t118 pages=23 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Loi de finances initiale pour 2011 |  | 17 000 |
@@ -691,7 +703,9 @@ Enfin, d’autres mesures comme la défiscalisation et l'exonération de cotisat
 
 ## AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES
 
-<!-- tableau id=p024-t215 pages=24 unite="(en milliers d'euros)" -->
+<!-- tableau id=p024-t215 pages=24 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d'émission de rôles | 3 407 499 | 3 415 000 | 3 268 000 | 119 000 |  |  |  | 3 387 000 |
@@ -725,7 +739,9 @@ Cette prévision tient compte de l'évolution spontanée à +3,0 % des frais d'a
 
 ## IMPÔT NET SUR LES SOCIÉTÉS
 
-<!-- tableau id=p025-t201 pages=25 unite="(en milliers d'euros)" -->
+<!-- tableau id=p025-t201 pages=25 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2019 2020 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur les sociétés | 27 386 290 | 31 445 274 | 31 795 674 | 4 554 100 | 9 604 128 | 2 226 000 |  | 48 179 902 |
@@ -847,7 +863,9 @@ Cette prévision tient compte des mesures antérieures, votées avant le PLF pou
 
 - le contrecoup de la modification des règles de calcul du cinquième acompte (1,5Md€ votés en loi de finances pour 2019).
 
-<!-- tableau id=p028-t346 pages=28-29 unite="(en milliers d'euros)" -->
+<!-- tableau id=p028-t346 pages=28-29 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 2 788 390 |
@@ -917,7 +935,9 @@ Cette prévision tient compte des mesures antérieures, votées avant le PLF pou
 
 ## CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
-<!-- tableau id=p030-t215 pages=30 unite="(en milliers d'euros)" -->
+<!-- tableau id=p030-t215 pages=30 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution sociale nette sur les bénéfices des sociétés | 1 118 969 | 1 076 805 | 1 169 000 | 55 000 |  |  |  | 1 224 000 |
@@ -933,10 +953,8 @@ Les recettes de la ligne 1302 « contribution sociale nette sur les bénéfices
 
 La prévision de la loi de finances initiale s’établit à 1 280 M€ en 2019. Les encaissements s’établissent à 755 M€ à la fin du mois de juillet 2019, contre 730 M€ à fin juillet 2018. La prévision est donc révisée à la hausse à 1  388 M€ afin de tenir compte du surcroît d’encaissements constatés à fin juillet en 2019.
 
-#### ÉVALUATION PROPOSÉE POUR 2020
-
 <!-- tableau id=p030-t568 pages=30 -->
-ÉVALUATION PROPOSÉE POUR 2020
+- **Titre** : ÉVALUATION PROPOSÉE POUR 2020
 
 | La prévision s’établit à 1 445 M€ en 2020, en hausse par rapport à la prévision révisée pour 2019. | (en milliers d'euros) |
 | --- | --- |
@@ -950,7 +968,9 @@ La prévision de la loi de finances initiale s’établit à 1 280 M€ en 2019
 
 ## AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
-<!-- tableau id=p031-t201 pages=31 unite="(en milliers d'euros)" -->
+<!-- tableau id=p031-t201 pages=31 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs et taxes assimilées | 11 234 973 | 18 375 331 | 20 343 000 | - 639 000 | 244 000 | 30 000 |  | 19 978 000 |
@@ -994,8 +1014,9 @@ Les encaissements sont en ligne avec cette prévision : ils s’établissent à
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p032-t293 pages=32 unite="(en milliers d'euros)" -->
-La prévision s’établit à 1 010 M€ en 2020, en hausse de 2,3 % par rapport à la prévision révisée pour 2019, soit une évolution légèrement inférieure à la croissance en valeur du PIB .
+<!-- tableau id=p032-t293 pages=32 -->
+- **Titre** : La prévision s’établit à 1 010 M€ en 2020, en hausse de 2,3 % par rapport à la prévision révisée pour 2019, soit une évolution légèrement inférieure à la croissance en valeur du PIB .
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1076,7 +1097,9 @@ La prévision s’établit à 1,9 M€ en 2020 et se décompose de la manière s
 
 - 400 M€ au titre du contrôle fiscal, soit un niveau identique à celui de l’année précédente, et au regard des derniers encaissements.
 
-<!-- tableau id=p034-t330 pages=34 unite="(en milliers d'euros)" -->
+<!-- tableau id=p034-t330 pages=34 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 119 000 |
@@ -1186,8 +1209,9 @@ La prévision est révisée à 102 M€ afin de tenir compte des derniers niveau
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p037-t184 pages=37 unite="(en milliers d'euros)" -->
-La prévision s’établit à 105 M€ en 2020, en hausse de 2,6 % par rapport à la prévision révisée pour 2019 (hypothèse d'élasticité unitaire à la croissance du PIB en valeur).
+<!-- tableau id=p037-t184 pages=37 -->
+- **Titre** : La prévision s’établit à 105 M€ en 2020, en hausse de 2,6 % par rapport à la prévision révisée pour 2019 (hypothèse d'élasticité unitaire à la croissance du PIB en valeur).
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1214,8 +1238,9 @@ La prévision est très légèrement révisée à 203,0 M€ afin de tenir compt
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p037-t637 pages=37 unite="(en milliers d'euros)" -->
-La prévision s’établit à 208 M€ en 2020, en hausse de 2,5 % par rapport à la prévision révisée pour 2019, soit une hausse légèrement inférieure à la croissance en valeur du PIB.
+<!-- tableau id=p037-t637 pages=37 -->
+- **Titre** : La prévision s’établit à 208 M€ en 2020, en hausse de 2,5 % par rapport à la prévision révisée pour 2019, soit une hausse légèrement inférieure à la croissance en valeur du PIB.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1261,8 +1286,9 @@ La prévision est révisée à 10 442 M€ en cohérence avec les remontées co
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p038-t617 pages=38 unite="(en milliers d'euros)" -->
-La prévision s’établit à 10 493 M€ en 2020, en légère hausse de 0,5 % par rapport à la prévision révisée pour 2019.
+<!-- tableau id=p038-t617 pages=38 -->
+- **Titre** : La prévision s’établit à 10 493 M€ en 2020, en légère hausse de 0,5 % par rapport à la prévision révisée pour 2019.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1284,8 +1310,9 @@ La recette est estimée à 352 M€. Les encaissements sont encore nuls à fin j
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p039-t214 pages=39 unite="(en milliers d'euros)" -->
-La prévision s’établit à 459 M€ en 2020, en hausse de 107 M€ par rapport à la prévision révisée pour 2019.
+<!-- tableau id=p039-t214 pages=39 -->
+- **Titre** : La prévision s’établit à 459 M€ en 2020, en hausse de 107 M€ par rapport à la prévision révisée pour 2019.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1355,7 +1382,9 @@ La prévision s’établit à 843 M€ en 2020. Cette prévision tient compte de
 | 1499-Recettes diverses | 1 047 | 891 | 880 |
 <!-- /tableau -->
 
-<!-- tableau id=p040-t513 pages=40 unite="(en milliers d'euros)" -->
+<!-- tableau id=p040-t513 pages=40 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | - 360 000 |
@@ -1378,7 +1407,9 @@ La prévision s’établit à 843 M€ en 2020. Cette prévision tient compte de
 
 ## TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
-<!-- tableau id=p041-t215 pages=41 unite="(en milliers d'euros)" -->
+<!-- tableau id=p041-t215 pages=41 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure de consommation sur les produits énergétiques | 13 678 000 | 13 245 199 | 13 053 000 | -57 450 | 19 450 | 200 000 | 1 326 000 | 14 541 000 |
@@ -1467,7 +1498,9 @@ La part de TICPE de l’État augmenterait également en raison de mesures de tr
 | TICPE brute État | 13,7 | 13,1 | 14,5 |
 <!-- /tableau -->
 
-<!-- tableau id=p043-t278 pages=43 unite="(en milliers d'euros)" -->
+<!-- tableau id=p043-t278 pages=43 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -57 450 |
@@ -1492,7 +1525,9 @@ La part de TICPE de l’État augmenterait également en raison de mesures de tr
 
 ## TAXE SUR LA VALEUR AJOUTÉE
 
-<!-- tableau id=p044-t201 pages=44 unite="(en milliers d'euros)" -->
+<!-- tableau id=p044-t201 pages=44 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2019 2020 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe sur la valeur ajoutée | 156 728 929 | 129 181 719 | 129 216 350 | 3 681 960 | - 239 443 | - 120 000 | -6 460 000 | 126 078 868 |
@@ -1572,7 +1607,9 @@ Depuis le 1er janvier 2018, une fraction de 2,45 % de la TVA est affectée aux r
 
 Enfin, cette prévision tient compte d’une admission en non-valeur liée à un contentieux individuel de 1 Md€, compensée par une dépense d’un même montant sur la sous-action 200-13-07 du programme 200 « Remboursements et dégrèvements d’impôts d’État ». Cette opération majore les recettes nettes de TVA sans majorer le montant total des recettes fiscales nettes.
 
-<!-- tableau id=p046-t451 pages=46 unite="(en milliers d'euros)" -->
+<!-- tableau id=p046-t451 pages=46 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 5 421 113 |
@@ -1602,7 +1639,9 @@ Enfin, cette prévision tient compte d’une admission en non-valeur liée à un
 
 ## ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
-<!-- tableau id=p047-t215 pages=47-48 unite="(en milliers d'euros)" -->
+<!-- tableau id=p047-t215 pages=47-48 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes | 36 607 607 | 35 049 417 | 36 631 000 | 777 530 | - 269 770 | 78 000 | 45 000 | 37 261 760 |
@@ -1754,7 +1793,9 @@ La prévision s’établit à  11 949 M€ en 2020, en progression de plus de 0
 | 1706 - Successions | 13 492 | 11 806 | 11 949 |
 <!-- /tableau -->
 
-<!-- tableau id=p050-t389 pages=50 unite="(en milliers d'euros)" -->
+<!-- tableau id=p050-t389 pages=50 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 365 760 |
@@ -1806,8 +1847,9 @@ La prévision est révisée à la baisse à 443 M€, au vu des derniers encaiss
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p051-t383 pages=51 unite="(en milliers d'euros)" -->
-La prévision s’établit à 455 M€ en 2020, soit une hausse de +2,6 % (hors STDR) qui est égale à la croissance du PIB en valeur.
+<!-- tableau id=p051-t383 pages=51 -->
+- **Titre** : La prévision s’établit à 455 M€ en 2020, soit une hausse de +2,6 % (hors STDR) qui est égale à la croissance du PIB en valeur.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1857,7 +1899,9 @@ La prévision est revue à la hausse à 284 M€.
 
 La prévision s’établit à 298 M€ en 2020, au-dessus de la prévision révisée pour 2019, tenant compte notamment d’une mesure nouvelle relative à la rebudgétisation de la taxe sur les conventions d’assurance affectée jusqu’ici au conseil national du barreau (45 M€) portée par l’article 27 du présent projet de loi de finances.
 
-<!-- tableau id=p052-t403 pages=52 unite="(en milliers d'euros)" -->
+<!-- tableau id=p052-t403 pages=52 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 19 000 |
@@ -1910,8 +1954,9 @@ La prévision est revue à la baisse à 365 M€, au regard de l’exécution de
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p053-t485 pages=53 unite="(en milliers d'euros)" -->
-La prévision s’établit à 375 M€ en 2020, en hausse de +2,7 % par rapport à la prévision révisée pour 2019 (hypothèse d’élasticité unitaire à la croissance).
+<!-- tableau id=p053-t485 pages=53 -->
+- **Titre** : La prévision s’établit à 375 M€ en 2020, en hausse de +2,7 % par rapport à la prévision révisée pour 2019 (hypothèse d’élasticité unitaire à la croissance).
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1937,7 +1982,9 @@ La prévision s’établit à 550 M€ contre une prévision de 610 M€ en LFI 
 
 La prévision s’établit à 686 M€ en 2020, en cohérence avec la réforme du malus automobile portée dans l’article 18 du présent projet de loi de finances.
 
-<!-- tableau id=p054-t209 pages=54 unite="(en milliers d'euros)" -->
+<!-- tableau id=p054-t209 pages=54 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 545 000 |
@@ -1974,7 +2021,9 @@ La prévision s’établit à 10 499 M€ en 2020. En particulier, la prévision
 <!-- p. 55 -->
 <!-- entete-page: PLF 2020 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 55 -->
 
-<!-- tableau id=p055-t125 pages=55 unite="(en milliers d'euros)" -->
+<!-- tableau id=p055-t125 pages=55 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 165 770 |
@@ -2003,8 +2052,9 @@ En conséquence, la prévision est revue à la hausse à 13 M€.
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p055-t533 pages=55 unite="(en milliers d'euros)" -->
-La prévision s’établit à 14 M€ en 2020.
+<!-- tableau id=p055-t533 pages=55 -->
+- **Titre** : La prévision s’établit à 14 M€ en 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2050,8 +2100,9 @@ Les encaissements s’établissent à 1 507 M€ à fin juillet 2019, contre 51
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p056-t502 pages=56 unite="(en milliers d'euros)" -->
-La prévision s’établit à 780 M€ en 2020.
+<!-- tableau id=p056-t502 pages=56 -->
+- **Titre** : La prévision s’établit à 780 M€ en 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2080,8 +2131,9 @@ La prévision est maintenue à 184 M€.
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p057-t207 pages=57 unite="(en milliers d'euros)" -->
-La prévision s’établit à 189 M€ en 2020, en hausse de +2,6 % (hypothèse d’élasticité unitaire à la croissance du PIB en valeur).
+<!-- tableau id=p057-t207 pages=57 -->
+- **Titre** : La prévision s’établit à 189 M€ en 2020, en hausse de +2,6 % (hypothèse d’élasticité unitaire à la croissance du PIB en valeur).
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2106,7 +2158,9 @@ La prévision est révisée à la hausse à 74 M€ au regard de l’exécution 
 
 La prévision s’établit à 76 M€ en 2020.
 
-<!-- tableau id=p057-t553 pages=57 unite="(en milliers d'euros)" -->
+<!-- tableau id=p057-t553 pages=57 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 2 000 |
@@ -2149,8 +2203,9 @@ La prévision pour 2019 à 54 M€, au regard des encaissements de 2018.
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p058-t473 pages=58 unite="(en milliers d'euros)" -->
-La prévision s’établit à 55 M€ en 2020.
+<!-- tableau id=p058-t473 pages=58 -->
+- **Titre** : La prévision s’établit à 55 M€ en 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2178,7 +2233,9 @@ La prévision est nulle pour 2020, cette taxe étant supprimée dans le cadre du
 <!-- p. 59 -->
 <!-- entete-page: PLF 2020 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 59 -->
 
-<!-- tableau id=p059-t125 pages=59 unite="(en milliers d'euros)" -->
+<!-- tableau id=p059-t125 pages=59 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -1 000 |
@@ -2245,8 +2302,9 @@ La prévision pour 2019 s’établit à 2 423 M€, au regard des encaissements
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p060-t426 pages=60 unite="(en milliers d'euros)" -->
-La prévision s’établit à 2 488 M€ en 2020, soit une hausse de +2,7% par rapport à la prévision révisée pour 2019, en cohérence avec les projections financières réalisées par l’entreprise.
+<!-- tableau id=p060-t426 pages=60 -->
+- **Titre** : La prévision s’établit à 2 488 M€ en 2020, soit une hausse de +2,7% par rapport à la prévision révisée pour 2019, en cohérence avec les projections financières réalisées par l’entreprise.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2269,8 +2327,9 @@ La prévision est revue à la baisse à 766 M€.
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p060-t730 pages=60 unite="(en milliers d'euros)" -->
-La prévision s’établit à 787 M€ en 2020, en hausse de +2,7% par rapport à la prévision révisée pour 2019, en cohérence avec le rythme d’augmentation tendancielle des encaissements de cette recette.
+<!-- tableau id=p060-t730 pages=60 -->
+- **Titre** : La prévision s’établit à 787 M€ en 2020, en hausse de +2,7% par rapport à la prévision révisée pour 2019, en cohérence avec le rythme d’augmentation tendancielle des encaissements de cette recette.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2320,7 +2379,9 @@ La prévision est revue à la hausse à 585 M€, au regard des encaissements co
 
 La prévision s’établit à 586 M€ en 2020. Cette prévision tient compte d’une mesure antérieure de réforme de la fiscalité applicable aux paris sportifs qui a un impact sur le niveau des recettes attendues (-40 M€). L’évolution spontanée est cohérente avec le dynamisme observé ces dernières années sur le marché des paris sportifs, suivant une évolution spontanée à +6,8 % en 2020.
 
-<!-- tableau id=p061-t701 pages=61 unite="(en milliers d'euros)" -->
+<!-- tableau id=p061-t701 pages=61 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 41 000 |
@@ -2347,8 +2408,9 @@ La prévision est revue à la baisse à 64 M€, compte tenu de la dynamique des
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p062-t359 pages=62 unite="(en milliers d'euros)" -->
-La prévision s’établit à  66 M€ en 2020, en hausse de +3 % par rapport à la prévision révisée pour 2019.
+<!-- tableau id=p062-t359 pages=62 -->
+- **Titre** : La prévision s’établit à  66 M€ en 2020, en hausse de +3 % par rapport à la prévision révisée pour 2019.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2373,8 +2435,9 @@ La prévision est revue à la baisse à 915 M€, pour tenir compte notamment du
 
 #### L’ÉVALUATION PROPOSÉE POUR 2020
 
-<!-- tableau id=p062-t772 pages=62 unite="(en milliers d'euros)" -->
-La prévision s’établit à 1 130 M€ en 2020. Il est fait l’hypothèse que l’effet négatif observé en 2019 n’est pas pérenne, du fait du rebond des cours boursiers survenu courant 2019.
+<!-- tableau id=p062-t772 pages=62 -->
+- **Titre** : La prévision s’établit à 1 130 M€ en 2020. Il est fait l’hypothèse que l’effet négatif observé en 2019 n’est pas pérenne, du fait du rebond des cours boursiers survenu courant 2019.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2419,7 +2482,9 @@ La prévision s’établit à 780 M€ en 2020. La forte évolution par rapport
 
 ## RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
-<!-- tableau id=p066-t201 pages=66-67 unite="(en milliers d'euros)" -->
+<!-- tableau id=p066-t201 pages=66-67 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts entre Effet de l'évolution spontanée | les évaluations proposées pour Mesures antérieures au présent PLF | pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et 200 dégrèvements d'impôts d'État (crédits évaluatifs) | 110 021 501 | 116 024 665 | 123 768 641 | 17 399 974 | -9 593 150 | 70 000 | 70 000 | 117 968 325 |
@@ -2523,10 +2588,9 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
-###### Impôts sur les sociétés (200-11-01)
-
-<!-- tableau id=p069-t700 pages=69 unite="(en milliers d'euros)" -->
-Impôts sur les sociétés (200-11-01)
+<!-- tableau id=p069-t700 pages=69 -->
+- **Titre** : Impôts sur les sociétés (200-11-01)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2547,10 +2611,8 @@ Impôts sur les sociétés (200-11-01)
 
 Évolution spontanée 9 614 751
 
-### Remboursements et dégrèvements liées à des politiques publiques
-
 <!-- tableau id=p070-t203 pages=70 -->
-Remboursements et dégrèvements liées à des politiques publiques
+- **Titre** : Remboursements et dégrèvements liées à des politiques publiques
 
 | Prime pour l'emploi (200-12-01) (en milliers d'euros) Impôt sur le revenu (200-12-02) (en milliers d'euros) | Prime pour l'emploi (200-12-01) (en milliers d'euros) Impôt sur le revenu (200-12-02) (en milliers d'euros) |
 | --- | --- |
@@ -2570,10 +2632,9 @@ Remboursements et dégrèvements liées à des politiques publiques
 | Évolution spontanée | 450 000 |
 <!-- /tableau -->
 
-### Remboursements et dégrèvements liés à la gestion des produits de l’État
-
-<!-- tableau id=p070-t654 pages=70-71 unite="(en milliers d'euros)" -->
-Remboursements et dégrèvements liés à la gestion des produits de l’État
+<!-- tableau id=p070-t654 pages=70-71 -->
+- **Titre** : Remboursements et dégrèvements liés à la gestion des produits de l’État
+- **Unité** : (en milliers d'euros)
 
 | Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues (200-13-01) | (en milliers d'euros) |
 | --- | --- |
@@ -2645,10 +2706,9 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2020 
 
 ### Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle
 
-###### Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (201-01-01)
-
-<!-- tableau id=p073-t176 pages=73 unite="(en milliers d'euros)" -->
-Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (201-01-01)
+<!-- tableau id=p073-t176 pages=73 -->
+- **Titre** : Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (201-01-01)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2666,10 +2726,9 @@ Taxe professionnelle et contribution économique territoriale et autres impôts 
 
 ### Taxe d'habitation
 
-###### Taxe d'habitation (201-03-01)
-
-<!-- tableau id=p073-t374 pages=73 unite="(en milliers d'euros)" -->
-Taxe d'habitation (201-03-01)
+<!-- tableau id=p073-t374 pages=73 -->
+- **Titre** : Taxe d'habitation (201-03-01)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2696,7 +2755,9 @@ Taxe d'habitation (201-03-01)
 
 ##### TABLEAU RÉCAPITULATIF
 
-<!-- tableau id=p076-t191 pages=76 unite="(en milliers d'euros)" -->
+<!-- tableau id=p076-t191 pages=76 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 Dividendes et recettes assimilées | 5 557 310 | 6 243 446 | 6 051 340 | 53 431 |  |  |  | 6 104 770 |
@@ -2809,7 +2870,9 @@ Les recettes non fiscales s’établiraient à 14,4 Md€ en 2020, en baisse de 
 
 ## DIVIDENDES ET RECETTES ASSIMILÉES
 
-<!-- tableau id=p079-t201 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t201 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées | 5 557 310 | 6 243 446 | 6 051 340 | 53 431 |  |  |  | 6 104 770 |
@@ -2857,7 +2920,7 @@ La prévision pour 2019 s’établit à 192 M€ contre une prévision en LFI 2
 Pour 2020, le montant prévisionnel de la CRIS devrait s’établir à 449 M€. Ce montant s’explique par l’anticipation de l’amélioration du résultat comptable de la CDC et d’un contexte boursier favorable. Toutefois, ces chiffres doivent être traités avec prudence compte tenu des incertitudes liées aux rapprochements en cours entre la CDC, La Poste et SFIL, dans le cadre de la constitution du grand pôle financier public.
 
 <!-- tableau id=p080-t656 pages=80 -->
-Au total, la contribution globale de la CDC (dividende, contribution représentative de l’impôt sur les sociétés et prélèvements sur les fonds d’épargne) s’établit à 1,7 Md€ en 2019 et en 2020.
+- **Titre** : Au total, la contribution globale de la CDC (dividende, contribution représentative de l’impôt sur les sociétés et prélèvements sur les fonds d’épargne) s’établit à 1,7 Md€ en 2019 et en 2020.
 
 | Contribution globale de la CDC (en M€) | Exécution 2018 | Prévision 2019 | Prévision 2020 |
 | --- | --- | --- | --- |
@@ -2882,7 +2945,9 @@ La prévision révisée pour 2019 s’établit à 1,7 Md€ contre 1,9 Md€ en 
 
 La prévision pour 2020 s’établit à 1,5 Md€, soit -0,2 Md€ par rapport à la prévision révisée pour 2019. Cette prévision repose sur l’hypothèse de la poursuite d’un versement par EDF de son dividende sous forme de titres, ainsi, que sur la baisse du dividende versé par certaines entreprises.
 
-<!-- tableau id=p081-t338 pages=81 unite="(en milliers d'euros)" -->
+<!-- tableau id=p081-t338 pages=81 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | - 219 100 |
@@ -2897,7 +2962,9 @@ La prévision de 4 M€ en LFI pour 2019 est révisée à la hausse à 32 M€
 
 ## PRODUITS DU DOMAINE DE L'ÉTAT
 
-<!-- tableau id=p082-t201 pages=82 unite="(en milliers d'euros)" -->
+<!-- tableau id=p082-t201 pages=82 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l'État | 2 277 421 | 662 856 | 798 026 | 679 974 |  |  | -89 000 | 1 389 000 |
@@ -2936,7 +3003,9 @@ Cette ligne comptabilise des recettes liées à des indemnités d’affectation 
 
 Les recettes prévues pour 2019 s’établissent à 216 M€, contre 60 M€ en LFI 2019, en raison des encaissements constatés au premier semestre 2019 et de l’actualisation des comptes budgétaires des redevances domaniales. Une prévision de 120 M€ est retenue pour 2020.
 
-<!-- tableau id=p083-t442 pages=83 unite="(en milliers d'euros)" -->
+<!-- tableau id=p083-t442 pages=83 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -95 930 |
@@ -2967,7 +3036,9 @@ A compter du 1er janvier 2019, le dispositif de facturation des loyers budgétai
 
 La prévision de la LFI pour 2019 à 94 M€ n’est pas modifiée. Pour 2020, la suppression totale du dispositif de facturation des loyers budgétaires (-89 M€) est traitée en mesure de périmètre car elle s’accompagne d’une moindre dépense d’un montant identique.
 
-<!-- tableau id=p084-t473 pages=84 unite="(en milliers d'euros)" -->
+<!-- tableau id=p084-t473 pages=84 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -5 000 |
@@ -2979,8 +3050,9 @@ La prévision de la LFI pour 2019 à 94 M€ n’est pas modifiée. Pour 2020, l
 
 Cette ligne, créée en 2009, a pour vocation de mieux retracer les produits de cessions d’actifs, à l’exclusion de ceux relatifs au patrimoine immobilier. Il pourra s’agir par exemple de produits de la cession de biens appartenant à l'État réalisée dans le cadre des opérations de délocalisation, ou encore de ventes d'actifs non immobilisés (matériels ou autres…) dans le cadre des procédures dérogatoires.
 
-<!-- tableau id=p084-t693 pages=84 unite="(en milliers d'euros)" -->
-Aucun produit n’est prévu pour 2019. Pour 2020, un produit de 400 M€ est prévu au titre des diverses opérations de cession d’actifs programmées en 2020.
+<!-- tableau id=p084-t693 pages=84 -->
+- **Titre** : Aucun produit n’est prévu pour 2019. Pour 2020, un produit de 400 M€ est prévu au titre des diverses opérations de cession d’actifs programmées en 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2998,7 +3070,9 @@ La prévision de 11 M€ retenue en LFI pour 2019 est revue à la baisse à 6 M�
 
 ## PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
-<!-- tableau id=p085-t379 pages=85 unite="(en milliers d'euros)" -->
+<!-- tableau id=p085-t379 pages=85 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services | 1 527 684 | 1 314 072 | 1 710 960 | 95 915 |  |  |  | 1 806 874 |
@@ -3035,8 +3109,9 @@ La prévision de 811 M€ retenue en LFI pour 2019 est légèrement revue à la 
 
 Les sommes enregistrées sur cette ligne correspondent principalement à la rémunération des prestations assurées par le Trésor public au titre de la collecte de l’épargne (recettes définies principalement par la convention établie avec la Caisse des dépôts et consignations - CDC), aux produits issus de l’activité « commerçant et porteur » du Trésor public et, de manière résiduelle, aux produits versés par Natixis AM au titre des placements effectués en parts ou actions d'organismes de placement collectif en valeur mobilières (OPCVM) et par Natixis CIB.
 
-<!-- tableau id=p086-t602 pages=86 unite="(en milliers d'euros)" -->
-La prévision de la LFI pour 2019 de 64 M€ est revu à la baisse à 40 M€, compte du niveau des encaissements au cours du premier semestre. Pour 2020, cette prévision est reconduite.
+<!-- tableau id=p086-t602 pages=86 -->
+- **Titre** : La prévision de la LFI pour 2019 de 64 M€ est revu à la baisse à 40 M€, compte du niveau des encaissements au cours du premier semestre. Pour 2020, cette prévision est reconduite.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3064,8 +3139,9 @@ Le niveau des recettes enregistré sur cette ligne était affecté notamment par
 
 Cela conduit par exemple les collectivités territoriales à un moindre recours aux services de l’État pour se faire assister dans la maîtrise d’ouvrage de leurs travaux de voirie.
 
-<!-- tableau id=p087-t401 pages=87 unite="(en milliers d'euros)" -->
-La révision de la LFI pour 2019 de 4 M€ est revu à la baisse à 3M€, compte tenu du niveau des encaissements au premier semestre 2019. Cette prévision est reconduite pour 2020.
+<!-- tableau id=p087-t401 pages=87 -->
+- **Titre** : La révision de la LFI pour 2019 de 4 M€ est revu à la baisse à 3M€, compte tenu du niveau des encaissements au premier semestre 2019. Cette prévision est reconduite pour 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3082,7 +3158,9 @@ La ligne 2399 accueille également les produits issus des attributions de tonnag
 
 La prévision de 15 M€ retenue en LFI pour 2019 est revue à la hausse à 445  M€ pour tenir compte notamment du reversement au budget général de la partie des recettes des enchères des quotas carbone excédant le plafond fixé à l’Agence nationale de l’habitat pour cette ressource. Pour 2020, la prévision de recettes s’établit à 500 M€.
 
-<!-- tableau id=p087-t705 pages=87 unite="(en milliers d'euros)" -->
+<!-- tableau id=p087-t705 pages=87 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 55 000 |
@@ -3093,7 +3171,9 @@ La prévision de 15 M€ retenue en LFI pour 2019 est revue à la hausse à 445 
 
 ## REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
-<!-- tableau id=p088-t215 pages=88 unite="(en milliers d'euros)" -->
+<!-- tableau id=p088-t215 pages=88 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 520 969 | 488 083 | 928 312 | 272 244 |  |  |  | 1 200 555 |
@@ -3169,8 +3249,9 @@ La prévision de la LFI pour 2019 de 31 M€ est revue à la baisse à 13 M€, 
 
 - l'absence d'avance au budget annexe « Contrôle et exploitation aériens » en 2018, qui contribue à diminuer les intérêts perçus en 2019.
 
-<!-- tableau id=p090-t247 pages=90 unite="(en milliers d'euros)" -->
-Pour 2020, la prévision s’établit à 12 M€ notamment en raison du faible niveau des taux d’intérêts.
+<!-- tableau id=p090-t247 pages=90 -->
+- **Titre** : Pour 2020, la prévision s’établit à 12 M€ notamment en raison du faible niveau des taux d’intérêts.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3183,8 +3264,9 @@ Cette ligne vient compléter la ligne 2402 pour tous les intérêts des autres p
 
 Ces prêts incluent notamment les prêts d’actionnaires décaissés (capital) par le compte d’affectation spéciale « Participations financières de l’État ».
 
-<!-- tableau id=p090-t445 pages=90 unite="(en milliers d'euros)" -->
-La prévision de la LFI pour 2019 à 45 M€ est révisée à 49 M€, compte tenu des encaissements constatés au premier semestre. La prévision pour 2020 s’établit à 45 M€.
+<!-- tableau id=p090-t445 pages=90 -->
+- **Titre** : La prévision de la LFI pour 2019 à 45 M€ est révisée à 49 M€, compte tenu des encaissements constatés au premier semestre. La prévision pour 2020 s’établit à 45 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3253,7 +3335,9 @@ Pour 2020, la prévision s’établit à 750 M€. Elle intègre la hausse des r
 
 ## AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
-<!-- tableau id=p092-t201 pages=92 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t201 pages=92 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites | 1 503 248 | 1 376 506 | 2 095 402 | - 565 898 |  |  |  | 1 529 504 |
@@ -3297,7 +3381,9 @@ La ligne 2503 est complémentaire à la ligne 2502. Elle a, par conséquent, voc
 
 La prévision de la LFI pour 2019 à 84 M€ est révisée à la hausse à 114 M€, du fait du niveau des encaissements au premier semestre et de l’exécution des années passées. Pour 2020, la prévision s’établit à 41M€, en ligne avec l’exécution 2018.
 
-<!-- tableau id=p093-t594 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t594 pages=93 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -73 004 |
@@ -3330,7 +3416,9 @@ Le guichet de régularisation du Service de traitement des déclarations rectifi
 
 La prévision de la LFI pour 2019 à 460 M€ est largement révisée à la hausse à 970 M€ compte tenu des versements liés à la convention judiciaire d'intérêt public signée le 12 septembre 2019 avec la société Google. En 2020, la prévision s’établit à 519 M€.
 
-<!-- tableau id=p094-t437 pages=94 unite="(en milliers d'euros)" -->
+<!-- tableau id=p094-t437 pages=94 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | - 451 000 |
@@ -3342,8 +3430,9 @@ Cette ligne comprend l’ensemble des paiements de frais émis dans le cadre de 
 
 Le produit de cette ligne est en baisse depuis 2013, du fait principalement de la réforme des procédures de recouvrement des produits locaux et plus particulièrement de la suppression, en 2012, des frais de commandement, suite à l’instauration de la mise en demeure sans frais.
 
-<!-- tableau id=p094-t635 pages=94 unite="(en milliers d'euros)" -->
-La prévision de la LFI de 11 M€ pour 2019 est maintenue et est reconduite pour 2020.
+<!-- tableau id=p094-t635 pages=94 -->
+- **Titre** : La prévision de la LFI de 11 M€ pour 2019 est maintenue et est reconduite pour 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3367,8 +3456,9 @@ La prévision de la LFI de 11 M€ pour 2019 est maintenue et est reconduite pou
 
 Cette ligne comprend l’ensemble des paiements sur les intérêts moratoires liquidés durant l’action en recouvrement forcé des comptables publics sur les restes à recouvrer des créances de toute nature inscrites dans leurs comptes. Ces encaissements sont par nature très volatils.
 
-<!-- tableau id=p095-t306 pages=95 unite="(en milliers d'euros)" -->
-Les encaissements attendus sur cette ligne en 2019 et en 2020 sont très faibles.
+<!-- tableau id=p095-t306 pages=95 -->
+- **Titre** : Les encaissements attendus sur cette ligne en 2019 et en 2020 sont très faibles.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3390,7 +3480,9 @@ La prévision de la LFI de 2 M€ pour 2019 est maintenue et est reconduite pour
 
 ## DIVERS
 
-<!-- tableau id=p096-t201 pages=96 unite="(en milliers d'euros)" -->
+<!-- tableau id=p096-t201 pages=96 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers | 2 499 035 | 2 402 149 | 2 947 146 | - 611 077 |  |  |  | 2 336 069 |
@@ -3469,8 +3561,9 @@ Cette ligne intègre le produit des rémunérations versées par les entités b�
 
 Elle retrace notamment la rémunération des garanties octroyées à la banque Dexia, au Crédit immobilier de France (CIF) ou aux garanties à la construction navale gérées par la Caisse française de développement industriel.
 
-<!-- tableau id=p098-t235 pages=98 unite="(en milliers d'euros)" -->
-La prévision de la LFI pour 2019 de 210 M€ est revue légèrement à la hausse de 218 M€. Pour 2020, la prévision de recette sur cette ligne s’élève à 210 M€.
+<!-- tableau id=p098-t235 pages=98 -->
+- **Titre** : La prévision de la LFI pour 2019 de 210 M€ est revue légèrement à la hausse de 218 M€. Pour 2020, la prévision de recette sur cette ligne s’élève à 210 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3485,7 +3578,9 @@ La prévision de la LFI à 272 M€ pour 2019 est revue à la baisse à 251 M€
 
 La prévision pour 2020 s’établit à 276 M€, dans la lignée de la LFI pour 2019. Elle tient compte de la poursuite des efforts en matière de promotion de la destination France entrepris par le ministère de l’Europe et des affaires étrangères, ainsi que par l’opérateur Atout France.
 
-<!-- tableau id=p098-t489 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t489 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 24 864 |
@@ -3541,18 +3636,17 @@ Les encaissements attendus sur cette ligne en 2019 et en 2020 sont très faibles
 
 Cette ligne est notamment alimentée par les reversements provenant des droits d’inscription pour les examens organisés par les différents ministères, les droits de diplômes, les droits de scolarité perçus dans les différentes écoles du Gouvernement. Elle enregistre également les frais d’inscription au registre du commerce s’agissant des tribunaux de grande instance (TGI) à compétence commerciale.
 
-<!-- tableau id=p100-t261 pages=100 unite="(en milliers d'euros)" -->
-La prévision de la LFI de 8 M€ pour 2019 est revue à la hausse à 12 M€ du fait de l’exécution de l’année passée. Cette nouvelle prévision de 12 M€ est reconduite pour 2020.
+<!-- tableau id=p100-t261 pages=100 -->
+- **Titre** : La prévision de la LFI de 8 M€ pour 2019 est revue à la hausse à 12 M€ du fait de l’exécution de l’année passée. Cette nouvelle prévision de 12 M€ est reconduite pour 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
 | Évolution spontanée | 301 |
 <!-- /tableau -->
 
-### Recouvrement des indemnisations versées par l'État au titre des expulsions locatives (ligne 2617)
-
 <!-- tableau id=p100-t354 pages=100 -->
-Recouvrement des indemnisations versées par l'État au titre des expulsions locatives (ligne 2617)
+- **Titre** : Recouvrement des indemnisations versées par l'État au titre des expulsions locatives (ligne 2617)
 
 | La prévision de la LFI de 8 M€ pour 2019 est maintenue. Pour 2020, la prévision s’élève à 9 M€. | (en milliers d'euros) |
 | --- | --- |
@@ -3565,8 +3659,9 @@ Cette ligne retrace les versements au titre des frais de pension et de trousseau
 
 Les remboursements de frais de scolarité, de pension et de trousseau, par les anciens élèves des écoles du Gouvernement qui quittent prématurément le service de l’État, font également l’objet d’une imputation sur cette ligne de recettes.
 
-<!-- tableau id=p100-t558 pages=100 unite="(en milliers d'euros)" -->
-La prévision de la LFI de 6 M€ pour 2019 est maintenue et reconduite pour 2020.
+<!-- tableau id=p100-t558 pages=100 -->
+- **Titre** : La prévision de la LFI de 6 M€ pour 2019 est maintenue et reconduite pour 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3586,7 +3681,9 @@ Le secteur des prestations sociales est concerné par ce mécanisme de reverseme
 
 La prévision de la LFI de 32 M€ pour 2019 est revue à la hausse à 106 M€ compte tenu des encaissements du premier semestre. Pour 2020, la prévision s'établit à 51 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p101-t163 pages=101 unite="(en milliers d'euros)" -->
+<!-- tableau id=p101-t163 pages=101 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -55 000 |
@@ -3598,7 +3695,9 @@ Les recettes enregistrées sur cette ligne correspondent aux recouvrements spont
 
 La prévision de la LFI de 147 M€ pour 2019 est revue à la baisse à 133 M€, du fait de l’exécution de l’année passée. Pour 2020, la prévision s’établit à 137 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p101-t393 pages=101 unite="(en milliers d'euros)" -->
+<!-- tableau id=p101-t393 pages=101 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 3 468 |
@@ -3612,8 +3711,9 @@ Cette ligne est alimentée par des reversements provenant de la BEI (Banque euro
 
 Ces prêts, mis en œuvre par la BEI ou la Commission, sont consentis dans le cadre des conventions entre l’Union européenne et les pays ACP, conventions dites de Yaoundé et de Lomé, I, II et III (soit du 2e au 8e FED).
 
-<!-- tableau id=p101-t643 pages=101 unite="(en milliers d'euros)" -->
-La prévision de la LFI de 14 M€ pour 2019 est révisée à la baisse à 6 M€, du fait de l’exécution de l'année passée. Cette prévision est reconduite pour 2020.
+<!-- tableau id=p101-t643 pages=101 -->
+- **Titre** : La prévision de la LFI de 14 M€ pour 2019 est révisée à la baisse à 6 M€, du fait de l’exécution de l'année passée. Cette prévision est reconduite pour 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3627,8 +3727,9 @@ Les reversements de fonds sont affectés à des dépenses au profit d'un ordonna
 <!-- p. 102 -->
 <!-- entete-page: 102 Recettes non fiscales Voies et Moyens I DIVERS PLF 2020 -->
 
-<!-- tableau id=p102-t145 pages=102 unite="(en milliers d'euros)" -->
-La prévision de la LFI de 31 M€ pour 2019 est révisée à la hausse à 42 M€, au vu des encaissements constatés sur le premier semestre de l’année. En 2020, la prévision s’établit à 43 M€.
+<!-- tableau id=p102-t145 pages=102 -->
+- **Titre** : La prévision de la LFI de 31 M€ pour 2019 est révisée à la hausse à 42 M€, au vu des encaissements constatés sur le premier semestre de l’année. En 2020, la prévision s’établit à 43 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3641,7 +3742,9 @@ Cette ligne accueille le produit des intérêts servis aux comptables de la dire
 
 La prévision de la LFI de 32M€ pour 2019 est révisée à la baisse à 27 M€, du fait de l’exécution de l’année passée. Pour 2020, la prévision s'établit à 28 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p102-t339 pages=102 unite="(en milliers d'euros)" -->
+<!-- tableau id=p102-t339 pages=102 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 702 |
@@ -3651,8 +3754,9 @@ La prévision de la LFI de 32M€ pour 2019 est révisée à la baisse à 27 M�
 
 Les opérations enregistrées sur cette ligne correspondent à des recettes en provenance d’États étrangers ou d’organismes internationaux, à l’exclusion des produits émanant des instances communautaires de l’Union européenne ou des produits issus des chancelleries diplomatiques et consulaires, pour lesquels existent des lignes d’imputations spécifiques (il s’agit plus particulièrement des lignes de recettes non fiscales 2301, 2611, 2614, 2622).
 
-<!-- tableau id=p102-t539 pages=102 unite="(en milliers d'euros)" -->
-La prévision de la LFI de 2 M€ pour 2019 est maintenue. Pour 2020, la prévision s’établit à 3 M€.
+<!-- tableau id=p102-t539 pages=102 -->
+- **Titre** : La prévision de la LFI de 2 M€ pour 2019 est maintenue. Pour 2020, la prévision s’établit à 3 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3682,7 +3786,9 @@ La ligne enregistre aussi la contribution forfaitaire représentative des frais 
 
 La prévision de la LFI de 310 M€ pour 2019 est révisée à la baisse à 305 M€, du fait de l’exécution de l’année passée. Pour 2020, la prévision s’établit à 313 M€, au vu de l’évolution des années antérieures.
 
-<!-- tableau id=p103-t436 pages=103 unite="(en milliers d'euros)" -->
+<!-- tableau id=p103-t436 pages=103 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 7 933 |
@@ -3694,8 +3800,9 @@ Cette ligne retrace principalement le produit des prélèvements sur fonds de ro
 
 La prévision de la LFI pour 2019 de 53 M€ est révisée à 272 M€ pour tenir compte notamment des retours prévus au budget général.
 
-<!-- tableau id=p103-t644 pages=103 unite="(en milliers d'euros)" -->
-Pour 2020, la prévision s’établit à 181 M€. Ce chiffrage prend notamment en compte, un prélèvement sur les ressources accumulées de la Caisse nationale des autoroutes à hauteur de 2,8 M€.
+<!-- tableau id=p103-t644 pages=103 -->
+- **Titre** : Pour 2020, la prévision s’établit à 181 M€. Ce chiffrage prend notamment en compte, un prélèvement sur les ressources accumulées de la Caisse nationale des autoroutes à hauteur de 2,8 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3728,7 +3835,9 @@ La prévision de la LFI de 179 M€ pour 2020 est révisée à la hausse à 229 
 
 ## PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p106-t215 pages=106 unite="(en milliers d'euros)" -->
+<!-- tableau id=p106-t215 pages=106 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales | 40 324 810 | 40 575 360 | 40 691 091 | 352 609 |  | -35 441 | - 110 039 | 40 898 219 |
@@ -3773,8 +3882,9 @@ Le montant de la DGF pour 2020 a été évalué comme suit à partir du montant 
 
 - une majoration de +1,5 M€ afin d’abonder le fonds d’aide au relogement d’urgence (FARU). Le niveau des crédits de ce fonds, qui avait été abondé une première fois en 2006 et une seconde fois en 2018 par prélèvement sur la DGF, ne permettra plus de faire face aux subventions qui devraient être accordées en 2020.
 
-<!-- tableau id=p107-t445 pages=107 unite="(en milliers d'euros)" -->
-Ainsi, en projet de loi de finances pour 2020, la DGF s’élève à 26 802 M€.
+<!-- tableau id=p107-t445 pages=107 -->
+- **Titre** : Ainsi, en projet de loi de finances pour 2020, la DGF s’élève à 26 802 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3813,7 +3923,9 @@ Pour répondre notamment aux conséquences financières de la fermeture programm
 
 La dotation en PLF 2020 s’élève à 50 M€, soit une diminution de 23,5 M€ par rapport à la LFI 2019 (et une augmentation de 21,9 M€ par rapport à la prévision révisée 2019). Cette évolution tient compte à la fois de la sous-exécution du PSR sur l’année 2018 et des prévisions d’exécution pour 2019 et 2020 et du surcoût anticipé des nouvelles mesures introduites en LFI 2019.
 
-<!-- tableau id=p108-t460 pages=108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t460 pages=108 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 21 930 |
@@ -3827,7 +3939,9 @@ La prévision 2019 du FCTVA s’établit à 5 749 M€, soit une hausse de +10
 
 Pour le PLF 2020, la prévision d’exécution du FCTVA s’élève à 6 000 M€, soit une hausse de +351 M€ par rapport à la LFI 2019 (et de +251 M€ par rapport à la prévision révisée 2019), sous l’effet de la reprise de l’investissement public local constatée depuis 2017, soutenue par le cycle électoral des communes.
 
-<!-- tableau id=p108-t733 pages=108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t733 pages=108 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 251 134 |
@@ -3844,7 +3958,9 @@ Le périmètre de ce PSR a évolué en 2012. Il comprend désormais les montants
 
 Le montant ouvert en PLF 2020 s’élève à 2 433 M€, soit une hausse de +123 M€ par rapport à la LFI 2019 (et +78,7 M€ par rapport à la prévision révisée 2019). Ce montant tient compte de l’évolution spontanée de ces allocations, notamment de la compensation de l’exonération de CFE pour les entreprises réalisant un faible chiffre d’affaires, créée en LFI 2019, et l’allocation compensatrice d’exonération de taxe d’habitation à destination des personnes de condition modeste.
 
-<!-- tableau id=p109-t344 pages=109 unite="(en milliers d'euros)" -->
+<!-- tableau id=p109-t344 pages=109 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 78 664 |
@@ -3856,7 +3972,9 @@ La dotation particulière « élu local » (DPEL), définie à l’article L. 23
 
 Le PLF 2020 prévoit une hausse de +10 M€ sur cette dotation par rapport à la LFI 2019, pour un montant total de 75 M€, afin de mettre en œuvre les nouvelles dispositions à destination des communes rurales proposées dans le projet de loi « Engagement et proximité ».
 
-<!-- tableau id=p109-t558 pages=109 unite="(en milliers d'euros)" -->
+<!-- tableau id=p109-t558 pages=109 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | 10 000 |
@@ -3896,8 +4014,9 @@ La LFR 2006 a porté la dotation du fonds à 500 M€ par an en 2006, 2007, 2008
 
 Le PLF 2020 diminue ce prélèvement sur recettes de -25,1 M€ par rapport à la LFI 2019 afin de tirer les conséquences de la recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA). Le montant inscrit en 2020 s’établit à 467 M€.
 
-<!-- tableau id=p110-t591 pages=110 unite="(en milliers d'euros)" -->
-Cette mesure de périmètre est analogue à celle introduite en LFI 2019 concernant le département de Mayotte (-8,1 M€).
+<!-- tableau id=p110-t591 pages=110 -->
+- **Titre** : Cette mesure de périmètre est analogue à celle introduite en LFI 2019 concernant le département de Mayotte (-8,1 M€).
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3935,8 +4054,9 @@ Il a été créé, à compter de 2011, un prélèvement sur les recettes de l’
 
 Dans le PLF pour 2020, la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) sera minorée dans le cadre du mécanisme des variables d’ajustement afin de maîtriser la hausse tendancielle des concours financiers de l’État aux collectivités territoriales, hors FCTVA et hors TVA des régions, par rapport au niveau des crédits fixé par la loi de finances pour 2019.
 
-<!-- tableau id=p111-t699 pages=111 unite="(en milliers d'euros)" -->
-Cette minoration est de -10 M€ pour le bloc communal et de -35 M€ pour les régions. La DCRTP atteindra ainsi 2 932 M€ en PLF 2020.
+<!-- tableau id=p111-t699 pages=111 -->
+- **Titre** : Cette minoration est de -10 M€ pour le bloc communal et de -35 M€ pour les régions. La DCRTP atteindra ainsi 2 932 M€ en PLF 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3956,8 +4076,9 @@ Depuis 2011, seules certaines allocations compensatrices composant la dotation p
 
 A l’instar de ce qui est pratiqué sur la DCRTP, la dot² se voit minorée dans le cadre du mécanisme des variables d’ajustement à hauteur de 30 M€ par rapport à la LFI 2019 (-10 M€ pour les départements et -20 M€ pour les régions). Par ailleurs, une correction technique de - 4M€ par rapport à la LFI 2019 est opérée sur la part départementale de la dot².
 
-<!-- tableau id=p112-t395 pages=112 unite="(en milliers d'euros)" -->
-Ainsi, le montant à verser au titre de la dot² en 2020 s’élève à 465 M€.
+<!-- tableau id=p112-t395 pages=112 -->
+- **Titre** : Ainsi, le montant à verser au titre de la dot² en 2020 s’élève à 465 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4017,7 +4138,9 @@ Le montant prévu en PLF 2020 est de 48 M€, soit une diminution de 42 M€ p
 
 Cette minoration en 2020 se justifie, d’une part, par le niveau peu élevé des compensations, la moitié des bénéficiaires percevant une attribution inférieure à 67 000 € et, d’autre part, par la faible part de cette compensation dans les recettes réelles de fonctionnement des autorités organisatrices de la mobilité (AOM) (0,2% en moyenne et 0,65% au maximum). Par ailleurs, il convient de rappeler que les AOM bénéficient du produit fiscal résultant du versement transport (VT), qui s’est élevé à 8,9 Md€ en 2018, et dont le dynamisme fiscal important (supérieur à 3 %/an depuis 2015) est supérieur à la perte de recettes résultant de la réduction du champ des assujettis. En effet, dès 2016, année de mise en œuvre du relèvement du seuil d’assujettissement, les recettes de VT ont augmenté de près de 400  M€, soit un montant largement supérieur aux 82 M€ de manque à gagner liés à la mesure. En outre, cette baisse permet d’alléger l’effort, reposant sur les variables d’ajustement traditionnelles, de maîtrise de la trajectoire des concours financiers de l’État aux collectivités territoriales.
 
-<!-- tableau id=p114-t296 pages=114 unite="(en milliers d'euros)" -->
+<!-- tableau id=p114-t296 pages=114 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 2 128 |
@@ -4033,7 +4156,9 @@ Le PLF 2020 prévoit la suppression de ce PSR et sa transformation en une dotati
 
 Le Gouvernement entend mettre en œuvre une recommandation de la Cour des comptes visant à prolonger le versement de cette compensation à hauteur du montant versé en 2019 (27 M€) en contrepartie de l’amélioration de la situation financière de la collectivité. Un prélèvement sur recettes ne peut pas être conditionné à des critères de gestion : seule une dotation budgétaire permettrait d’atteindre le but visé de manière efficace.
 
-<!-- tableau id=p114-t611 pages=114 unite="(en milliers d'euros)" -->
+<!-- tableau id=p114-t611 pages=114 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | -27 000 |
@@ -4053,7 +4178,9 @@ Conformément à l’engagement pris par le Premier ministre auprès des région
 
 Pour les régions présentant un montant de ressources compensatrices de la compétence apprentissage supérieur au montant des dépenses d’apprentissage constatées lors du transfert de la compétence, il est institué un prélèvement sur recettes à hauteur de 72,6 M€ qui se verra complété par une part de TICPE fixe de 157 M€.
 
-<!-- tableau id=p115-t302 pages=115 unite="(en milliers d'euros)" -->
+<!-- tableau id=p115-t302 pages=115 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | 72 582 |
@@ -4066,8 +4193,9 @@ Le PLF 2020 institue, via la création d’un prélèvement sur recettes de 90 �
 
 Cette dotation est destinée à couvrir les charges liées, pour cette collectivité d’outre-mer, à la perte, d’une part, des recettes fiscales et douanières perçues par le territoire de la Polynésie française et, d’autre part, des dépenses ayant un impact économique effectuées sur le territoire, qui résultaient de l’activité du centre d’expérimentation du Pacifique.
 
-<!-- tableau id=p115-t532 pages=115 unite="(en milliers d'euros)" -->
-Il s’agit d’une mesure de périmètre, ce PSR résultant de la transformation de la dotation budgétaire « dotation globale d’autonomie » inscrite sur le programme 123 de la mission « Outre-mer ».
+<!-- tableau id=p115-t532 pages=115 -->
+- **Titre** : Il s’agit d’une mesure de périmètre, ce PSR résultant de la transformation de la dotation budgétaire « dotation globale d’autonomie » inscrite sur le programme 123 de la mission « Outre-mer ».
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4080,7 +4208,9 @@ Il s’agit d’une mesure de périmètre, ce PSR résultant de la transformatio
 
 ## PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE
 
-<!-- tableau id=p116-t215 pages=116 unite="(en milliers d'euros)" -->
+<!-- tableau id=p116-t215 pages=116 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2018 | Évaluation initiale pour 2019 | Évaluation révisée pour 2019 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2020 Mesures nouvelles du présent PLF | 2019 et Mesures de périmètre et de transfert | Évaluation proposée pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État au profit de l'Union européenne | 20 645 062 | 21 443 000 | 21 194 000 | 143 000 |  |  |  | 21 337 000 |
@@ -4145,7 +4275,9 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 
 ## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
-<!-- tableau id=p120-t198 pages=120-122 unite="(en milliers d'euros)" -->
+<!-- tableau id=p120-t198 pages=120-122 -->
+- **Unité** : (en milliers d'euros)
+
 | Mission / Programme | Autorisations LFI 2019 | d’engagement PLF 2019 | Crédits de LFI 2020 | paiement PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 10 632 | 9 490 | 10 632 | 13 040 |
@@ -4420,7 +4552,7 @@ Dans le prolongement des orientations de la loi de programmation des finances pu
 Le même article indique qu’à compter du 1er janvier 2018 le niveau de plafond de taxes affectées résultant de la loi de finances initiale de l’année ne peut excéder de plus de 5 % le rendement de l’imposition prévue dans l’annexe relative aux évaluations des voies et moyens du projet de loi de finances de l’année. Un bilan de cet article est réalisé chaque année dans le cadre du rapport préparatoire au débat d'orientation des finances publiques (DOFP).
 
 <!-- tableau id=p127-t225 pages=127 -->
-L’impact du plafonnement des taxes pour 2020
+- **Titre** : L’impact du plafonnement des taxes pour 2020
 
 |  |  |
 | --- | --- |
@@ -4509,7 +4641,7 @@ Les montants figurant dans les tableaux sont arrondis au millier d’euros le pl
 Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en regard.
 
 <!-- tableau id=p129-t408 pages=129 -->
-(recettes nettes en milliers d'euros)
+- **Titre** : (recettes nettes en milliers d'euros)
 
 | Secteur / Catégorie juridique | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -4545,7 +4677,7 @@ Avertissement
 Le tableau suivant est un extrait de la "Liste des taxes affectées" dématérialisée qui intègre les voies et moyens. Cet extrait restitue la prévision des affectations plafonnées en 2019 et 2020 réparties selon l'ordre chronologique de la mise en place de la mesure de plafonnement. La même information pour 2018 est disponible dans la liste dématérialisée.
 
 <!-- tableau id=p130-t245 pages=130-134 -->
-(recettes nettes en milliers d'euros)
+- **Titre** : (recettes nettes en milliers d'euros)
 
 | Loi fixant le plafonnement Taxe et bénéficiaire | + | Produit | 2019 Plafond | Reverse-ment | Produit | 2020 Plafond | Reverse-ment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4683,10 +4815,8 @@ Les symboles ou abréviations suivants signifient :
 
 Une case est grisée quand la taxe n'existe pas.
 
-### Organismes d'administration centrale
-
 <!-- tableau id=p135-t453 pages=135 -->
-Organismes d'administration centrale
+- **Titre** : Organismes d'administration centrale
 
 | Description | Execution 2018 | (recettes Prévision 2019 | nettes en milliers d'euros) Prévision 2020 |
 | --- | --- | --- | --- |
@@ -4806,10 +4936,8 @@ Contribution des employeurs publics au fonds pour l'insertion des personnes hand
 | ACPR - Autorité de contrôle prudentiel et de résolution Contributions pour frais de contrôle Art. L612-20 du Code monétaire et financier (créé par l'art.1 de l'ordonnance n°2010-76 du 21 janvier 2010) | 197 900 | 205 247 | 209 354 |
 <!-- /tableau -->
 
-### Secteur social
-
 <!-- tableau id=p141-t643 pages=141 -->
-Secteur social
+- **Titre** : Secteur social
 
 | Description | Execution 2018 | (recettes Prévision 2019 | nettes en milliers d'euros) Prévision 2020 |
 | --- | --- | --- | --- |
@@ -4851,10 +4979,8 @@ Contribution tarifaire d'acheminement (CTA) Art. 18 de la loi n°2004-803 du 9 a
 
 Cotisation au profit des caisses d’assurances d’accidents agricoles d’Alsace-Moselle -
 
-### Secteur local
-
 <!-- tableau id=p143-t322 pages=143 -->
-Secteur local
+- **Titre** : Secteur local
 
 | Description | Execution 2018 | (recettes nettes Prévision 2019 | en milliers d'euros) Prévision 2020 |
 | --- | --- | --- | --- |
@@ -4936,10 +5062,8 @@ Droit d'octroi de mer et droit d'octroi de mer régional Loi du 2 juillet 2004 n
 
 Taxe additionnelle à la taxe foncière sur les propriétés non baties, pour frais de chambres d'agriculture (TCA-TFPNB) Art. 1604 du CGI
 
-### Autres bénéficiaires
-
 <!-- tableau id=p147-t558 pages=147 -->
-Autres bénéficiaires
+- **Titre** : Autres bénéficiaires
 
 | Description | Execution 2018 | (recettes nettes Prévision 2019 | en milliers d'euros) Prévision 2020 |
 | --- | --- | --- | --- |
@@ -5087,7 +5211,9 @@ Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C
 <!-- p. 156 -->
 <!-- entete-page: 156 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I TAXES AFFECTÉES PLAFONNÉES PLF 2020 -->
 
-<!-- tableau id=p156-t136 pages=156 unite="(en milliers d'euros)" -->
+<!-- tableau id=p156-t136 pages=156 -->
+- **Unité** : (en milliers d'euros)
+
 | Impôt / Loi /Mesure fiscale | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | 1101 Impôt sur le revenu |  |  |  |  |  |

@@ -141,10 +141,8 @@ Pour la quatrième année consécutive, la sous-exécution constatée en 2020 a 
 
 Pour autant, à nouveau en 2021, de nombreux projets financés par les programmes ont pris du retard et les procédures de sélection des nouveaux lauréats ont été adaptées. Hors programme 148, seuls 50 % des AE et 63,8 % des CP ouverts en LFI pour 2021 et reportés de 2020 vers 2021 ont ainsi été consommés. Ainsi que l’avait déjà relevé la Cour, le contexte sanitaire n’explique pas à lui seul cette situation déjà constatée en 2020 : la mission est demeurée, en 2021, assise sur des hypothèses particulièrement volontaristes au regard du rythme d’avancement des projets lauréats et des risques de glissement calendaire inhérents à la plupart d’entre eux, indépendamment du contexte économique et sanitaire.
 
-###### Tableau n° 1 : Crédits ouverts en LFI pour 2021 (titre 2 et hors titre 2)
-
 <!-- tableau id=p010-t498 pages=10 -->
-Tableau n° 1 :  Crédits ouverts en LFI pour 2021 (titre 2 et hors titre 2)
+- **Titre** : Tableau n° 1 :  Crédits ouverts en LFI pour 2021 (titre 2 et hors titre 2)
 
 | En M€ | AE | Évolution LFI 2020/2021 | CP | Évolution LFI 2020/2021 |
 | --- | --- | --- | --- | --- |
@@ -156,9 +154,9 @@ Tableau n° 1 :  Crédits ouverts en LFI pour 2021 (titre 2 et hors titre 2)
 | Mission (périmètre TFP 2021) | 323,4 | -15,8 | 691,5 | \+256,7 |
 | Mission (périmètre ATP 2020) |  | -225,7 |  | \+46,7 |
 | Mission (périmètre ATP 2020 hors 148) | 89,9 | -249,3 | 467 | \+32,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après lois de finances.
+- **Source** : Cour des comptes d’après lois de finances.
+<!-- /tableau -->
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION TRANSFORMATION ET FONCTION PUBLIQUES 11 -->
@@ -336,10 +334,8 @@ Les dépenses exécutées à ce titre en 2021 ont été de 72,3 M€, dont 31,7 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Financement des écoles de formation des fonctionnaires (CP en exécution)
-
 <!-- tableau id=p024-t201 pages=24 -->
-Tableau n° 2 :  Financement des écoles de formation des fonctionnaires (CP en exécution)
+- **Titre** : Tableau n° 2 :  Financement des écoles de formation des fonctionnaires (CP en exécution)
 
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -356,9 +352,9 @@ Tableau n° 2 :  Financement des écoles de formation des fonctionnaires (CP en 
 | Total |  |  |  |  |
 | ETPT sous plafond | 1 257 | 1 120 | 1 042 | 1 032 |
 | Subventions (en M€) | 77,2 | 75,4 | 71 | 72,3 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFR
+- **Source** : secrétariat général du MEFR
+<!-- /tableau -->
 
 Alors que les moyens de l’ENA étaient globalement en baisse depuis 2018, l’INSP, qui s’est substitué à l’ENA au 1er janvier 2022, voit ses ressources croître fortement. La LFI pour 2022 a en effet adopté un amendement du Gouvernement prévoyant 5,75 M€ supplémentaires de dotation à l’INSP dont 1,75 M€ pour financer 20 emplois supplémentaires (10 pour un corps professoral permanent, 10 pour accompagner le développement de l’offre de formation continue), 2 M€ pour financer des actions de formation continue, 1 M€ pour la recherche et 1 M€ pour le renforcement des actions internationales27. Cette hausse de la subvention pour charge de service public de l’INSP correspond à un surcroît de moyens budgétaires de 20 % par rapport à l’ENA, à effectif d’élèves constant.
 
@@ -696,15 +692,13 @@ Cour des comptes, Améliorer le fonctionnement de la justice – point d’étap
 
 MISSION TRANSFORMATION ET FONCTION PUBLIQUES 45
 
-### Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p045-t195 pages=45 -->
-Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’analyse de l’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | Supprimer le FAIRH ou, à défaut, le rattacher au programme 148 Fonction publique (recommandation reformulée | Le FAIRH est rattaché au programme 148 à compter du 1er janvier 2022. | À défaut de supprimer le FAIRH, l’administration a choisi de le rattacher le programme 148, ce qui était l’alternative préconisée par la Cour. | Totalement mise en œuvre |
 | 2 | Rattacher les actions portées par le programme 352 Fonds d’accélération des startups d’État au programme 129 Coordination du travail gouvernemental (recommandation nouvelle) | Une réflexion relative à un changement de maquette budgétaire a été menée en juin 2021, dans le but de réunir tous les crédits relatifs à la transformation et à la fonction publiques sur un programme unique. Dans ce cadre, la préconisation de la Cour des comptes de rattachement du programme 352 au 129 (formulée dans sa NEB 2020) a été une des pistes approfondies. Compte-tenu des risques et opportunités qu’une intégration des crédits du programme 352 au sein d’un programme unique MTFP présenterait, ce scénario n’a pas été retenu par le cabinet de la ministre. Le statu quo permet en effet de préserver le positionnement interministériel de la DINUM, tel que formalisé dans le décret n°2019-1088 du 25 octobre 2019, et dont le rayonnement bénéficie a priori de la proximité des services du Premier ministre. | L’administration indique avoir réfléchi à la recommandation de la Cour mais a finalement maintenu un statu quo afin de conforter le caractère interministériel de la DINUM. | Refus |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

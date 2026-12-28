@@ -395,10 +395,8 @@ La majeure partie des crédits transférés entrants proviennent du programme 36
 
 Des transferts entrants importants sur le programme 155 ont également eu lieu en provenance du programme 124 Conduite et soutien des politiques sanitaires et sociales (8 M€, dont 6 M€ hors CAS) au titre de la solidarité budgétaire entre programmes du ministère de la santé, du travail et des solidarités afin de faire face aux tensions sur les dépenses de personnel.
 
-###### Tableau n° 2 : transferts de crédits relatifs aux programmes de la mission Travail et emploi pour l’exercice 2024
-
 <!-- tableau id=p021-t435 pages=21-22 -->
-Tableau n° 2 :  transferts de crédits relatifs aux programmes de la mission Travail et emploi pour l’exercice 2024
+- **Titre** : Tableau n° 2 :  transferts de crédits relatifs aux programmes de la mission Travail et emploi pour l’exercice 2024
 
 | P 103 | AE | CP | Référence du décret | Objet › Couverture des restes à payer des dispositifs de la relance |
 | --- | --- | --- | --- | --- |
@@ -462,7 +460,7 @@ Transfert de crédits sortant au profit du P175 "Patrimoine" -1 000 000 -118 000
 ANALYSE DE L’EXECUTION BUDGETAIRE
 
 <!-- tableau id=p023-t096 pages=23 -->
-23
+- **Titre** : 23
 
 | P155 (hors T2) | AE | CP | Référence du décret | Objet |
 | --- | --- | --- | --- | --- |
@@ -475,9 +473,9 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 | Transfert de crédits sortant au profit du P124 "politiques sanitaires" | -3 089 704 | -2 222 771 | Décret de transfert n° 2024-1077 du 28 novembre 2024 | Plan eau Mayotte |
 | Transfert de crédits entrants en provenance du P124 "conduite et soutien des politiques sanitaires et sociales" | 693 219 | 691 704 | Décret de transfert n° 2024-1077 du 28 novembre 2024 | Mutualisation des crédits des services déconcentrés |
 | Total | -6 590 275 | -4 013 420 |  |  |
-<!-- /tableau -->
 
-Source : DB, CBCM
+- **Source** : DB, CBCM
+<!-- /tableau -->
 
 ### II - Une gestion heurtée par les annulations de crédits
 
@@ -490,10 +488,8 @@ Dans ses observations du 21 mai 2024, le CBCM relève que « les éléments four
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 3 : annulations de crédits sur le champ de la mission Travail et emploi 2024
-
 <!-- tableau id=p024-t134 pages=24 -->
-Tableau n° 3 :  annulations de crédits sur le champ de la mission Travail et emploi 2024
+- **Titre** : Tableau n° 3 :  annulations de crédits sur le champ de la mission Travail et emploi 2024
 
 | En M € | P102 › AE | P102 › CP | P103 › AE | P103 › CP | P155 › AE | P155 › CP | P111 › AE | P111 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,9 +498,9 @@ Tableau n° 3 :  annulations de crédits sur le champ de la mission Travail et e
 | Décret n°2025-103 du 4 février 2025 portant annulation de crédits | 0,00 | 0,00 | 0,00 | 0,00 | 0,02 | 0,02 | 0,00 | 0,00 | 0,02 | 0,02 |
 | Total | 227,95 | 227,95 | 1 113,55 | 1 113,55 | 3,51 | 3,51 | 5,00 | 5,00 | 1 350,02 | 1 350,02 |
 | Part des crédits annulés sur le total des crédits de la mission inscrits en LFI | 3,0 % | 3,0 % | 7,7 % | 7,8 % | 0,5 % | 0,5 % | 2,7 % | 4,5 % | 5,9 % | 6,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2024, le total des crédits ouverts en CP est supérieur à celui observé en 2023 (22 942 M€ dont 563 M€ en FDC et ADP en 2024, contre 22 040 M€ dont 62 M€ en FDC et ADP l’an passé) et a permis de couvrir les besoins en dépenses sur la mission. Ce total de crédits ouverts en CP s’explique par le niveau des crédits de paiement reportés (864,9 M€), transférés (137,6 M€) et ouverts en LFG (65,5 M€) qui doivent être mis en regard des 1 350 M€ en AE et en CP annulés par décret sur le champ de la mission. En sus, d’importantes sous-exécutions relatives principalement aux versements à France compétences, aux pactes régionaux d’investissement dans les compétences (PRIC) et aux aides à l’apprentissage ont conduit à un écart de 0,8 Md€ entre les crédits disponibles et les crédits consommés (contre 1,09 Md€ en 2023 et 2,4 Md€ en 2022). La sous-consommation est ainsi décomposée :
 
@@ -625,10 +621,8 @@ Selon la direction du budget, au total, 0,98 Md€ en AE et 0,67 Md€ en CP d�
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 5 : mesures d’économies prises en gestion sur le champ du programme 103 en 2024.
-
 <!-- tableau id=p030-t129 pages=30 -->
-Tableau n° 5 :  mesures d’économies prises en gestion sur le champ du programme 103 en 2024.
+- **Titre** : Tableau n° 5 :  mesures d’économies prises en gestion sur le champ du programme 103 en 2024.
 
 | P 103 › En M€ | + | Mesures d'économies attendues (CRG1) › AE | Mesures d'économies attendues (CRG1) › CP | Réalisation des mesures d'économies › AE | Réalisation des mesures d'économies › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -641,9 +635,9 @@ Tableau n° 5 :  mesures d’économies prises en gestion sur le champ du progra
 |  | FNE Formation | -96,0 | -42,8 | -99,5 | -42,5 |
 | Promotion de l’activité | FCS | -5,0 | -5,0 | -5,0 | -5,0 |
 | Total |  | -987,4 | -755,2 | -1 667,8 | -1 719,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données CBCM. Les mesures d’économies attendues correspondent à celles qui ont été identifiées par le responsable de programme à l’occasion du compte rendu de gestion n°1, en mai 2024. Les économies attendues sont calculées, pour chaque mesure, par différence entre un tendanciel d’évolution de la dépense hors économies et une cible révisée incluant les mesures d’économies. La réalisation des mesures d’économies correspond à la différence, en fin d’exercice, entre l’exécution des dépenses concernées et le tendanciel des dépenses arrêté en CRG1.
+- **Source** : Cour des comptes à partir des données CBCM. Les mesures d’économies attendues correspondent à celles qui ont été identifiées par le responsable de programme à l’occasion du compte rendu de gestion n°1, en mai 2024. Les économies attendues sont calculées, pour chaque mesure, par différence entre un tendanciel d’évolution de la dépense hors économies et une cible révisée incluant les mesures d’économies. La réalisation des mesures d’économies correspond à la différence, en fin d’exercice, entre l’exécution des dépenses concernées et le tendanciel des dépenses arrêté en CRG1.
+<!-- /tableau -->
 
 Les mesures d’économies associées à la diminution de la dotation de France compétences
 
@@ -694,10 +688,8 @@ La sous-exécution correspond aux mesures d’économies prises à la suite des 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 6 : mesures d’économies prises en gestion sur le champ du programme 102 en 2024.
-
 <!-- tableau id=p032-t171 pages=32 -->
-Tableau n° 6 :  mesures d’économies prises en gestion sur le champ du programme 102 en 2024.
+- **Titre** : Tableau n° 6 :  mesures d’économies prises en gestion sur le champ du programme 102 en 2024.
 
 | P 102 › En M€ | + | Mesures d'économies attendues (CRG1) › AE | Mesures d'économies attendues (CRG1) › CP | Réalisation des mesures d'économies › AE | Réalisation des mesures d'économies › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -717,9 +709,9 @@ Tableau n° 6 :  mesures d’économies prises en gestion sur le champ du progra
 |  | Total | -167,1 | -135,6 | -177,3 | -156,5 |
 | › Opérateurs | Expé France Travail (bénéficiaires du RSA, CALPAE) | -2,0 | -2,0 | -22,2 | -21,3 |
 | Total |  | -256,1 | -213,4 | -204,0 | -159,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données CBCM. Les mesures d’économies attendues correspondent à celles qui ont été identifiées par le responsable de programme à l’occasion du compte rendu de gestion n°1, en mai 2024. Les économies attendues sont calculées, pour chaque mesure, par différence entre un tendanciel d’évolution de la dépense hors économies et une cible révisée incluant les mesures d’économies. La réalisation des mesures d’économies correspond à la différence, en fin d’exercice, entre l’exécution des dépenses concernées et le tendanciel des dépenses arrêté en CRG1.
+- **Source** : Cour des comptes à partir des données CBCM. Les mesures d’économies attendues correspondent à celles qui ont été identifiées par le responsable de programme à l’occasion du compte rendu de gestion n°1, en mai 2024. Les économies attendues sont calculées, pour chaque mesure, par différence entre un tendanciel d’évolution de la dépense hors économies et une cible révisée incluant les mesures d’économies. La réalisation des mesures d’économies correspond à la différence, en fin d’exercice, entre l’exécution des dépenses concernées et le tendanciel des dépenses arrêté en CRG1.
+<!-- /tableau -->
 
 Les crédits consommés sur le programme 111 s’élèvent à 173 M€ en AE et 99 M€ en CP, soit un taux de consommation inférieur de 6,5 % en AE et 10,5 % en CP par rapport aux crédits inscrits en LFI et une hausse de 111 M€ en AE et 9 M€ en CP par rapport à 2023. Le programme a fait l’objet de 5 M€ d’économies en AE et en CP lors du décret du 21 février 2024, qui a donné lieu à des mesures d’économies qui ont été respectées.
 
@@ -741,9 +733,9 @@ La direction du budget indique que la ventilation du décret d’annulation - en
 | Dspositifs ANSES ANACT FACT Action 1 - Santé et sécurité au travail Formation des conseillers prud'hommes Défenseur syndical Action 2 - Qualité et effectivité du droit Représentativités syndicale et patronale Action 3 - Dialogue social et démocratie sociale TOTAL PROGRAMME 111 | Mesures d'économie AE CP 130 490 130 490 228 939 228 939 1 080 000 1 080 000 1 439 429 1 439 429 1 332 403 1 332 403 100 000 100 000 1 432 403 1 432 403 -1 230 596 0 -1 230 596 2 871 832 1 641 236 |
 | --- | --- |
 |  | 100 000 1 432 403 -1 230 596 -1 230 596 1 641 236 |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 L’exécution de la dépense sur le programme 155 s’établit à 714 M€ en AE et 715 M€ en CP, en hausse de respectivement 17 M€ et 19 M€ par rapport à 2023, avec un taux d’exécution de 98,7 % en AE et 98 % en CP. Ce programme connait une sur-exécution par rapport aux crédits votés en LFI, de 14,1 M€ en AE et 15,7 M€ en CP, liée aux tensions sur les dépenses de personnels (voir Chapitre II-IV).
 
@@ -1029,17 +1021,15 @@ Hormis le taux de prise en charge par rapport au SMIC, la durée de prise en cha
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 9 : modalités de prise en charge des contrats PEC et CIE en 2024
-
 <!-- tableau id=p042-t116 pages=42 -->
-Tableau n° 9 :  modalités de prise en charge des contrats PEC et CIE en 2024
+- **Titre** : Tableau n° 9 :  modalités de prise en charge des contrats PEC et CIE en 2024
 
 | Volumes durée moyenne du contrat en mois taux moyen de prise en charge du SMIC durée hebdomadaire en heures part des contrats financés par les conseils départementaux | CIE Tous publics Notifié Réalisé Notifié Réalisé Réalisé 60 885 51 739 9 181 8 406 2 144 9,9 mois 9,9 mois 8,3 mois 8 mois 7,7 mois 50% en métropole et 60% en OM (51% au niveau national) 50,9% 35,0% 33,8% 39,2% 25 h 23,6 h 28,3 h 15% 16% / PEC CIE Jeunes 2024 | 28,2 h | 29,1 h |
 | --- | --- | --- | --- |
 |  |  | / | 26,6% |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 À la fin de l’année 2024, 51 739 PEC et 10 550 CIE ont été réalisés (dont 8 406 CIE Jeunes et 2 144 CIE tous publics) selon la DGEFP, soit respectivement un taux de réalisation de 77,6 % et 70,3 % (contre 96,8 % en 2023) par rapport à l’objectif cible du début d’année. La DGEFP explique cette sous-consommation par l’application de la mise en réserve qui réduit de facto la capacité à faire. De plus, l’application d’une mesure d’économie dans le cadre du décret d’annulation de février 2024 a réduit le volume de CIE (notification réduite à 9 181 CIE) et les mouvements de fongibilité en faveur des CIE jeunes ont limité le nombre de PEC.
 
@@ -1067,10 +1057,8 @@ L’année 2024 a été marquée par deux revalorisations des aides au poste en 
 
 Depuis 2020, l’accroissement du nombre de postes devait être facilité par des projets de développement financés par le fonds de développement de l’inclusion (FDI). En 2022, la stratégie de croissance de l’offre était articulée autour du suivi par les Dreets de la mise en œuvre effective des créations d’emplois prévues via les appels à projets nationaux du FDI et d’une nouvelle doctrine de mise en œuvre des conventions (annuelle ou pluriannuelle, sans plafonnement ab initio des volumes d’ETP, etc.). Cette stratégie s’est poursuivie en 2023 et 2024, sans texte ou dispositif nouveau, mais avec des moyens budgétaires toujours importants.
 
-###### Tableau n° 10 : évolution entre 2018 et 2024 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
-
 <!-- tableau id=p043-t566 pages=43 -->
-Tableau n° 10 : évolution entre 2018 et 2024 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
+- **Titre** : Tableau n° 10 : évolution entre 2018 et 2024 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
 
 |  | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022 › LFI | 2022 › réalisé | 2023 › LFI | 2023 › réalisé | 2024 › LFI | 2024 › réalisé* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,7 +1092,7 @@ Tableau n° 10 : évolution entre 2018 et 2024 des réalisations en matière d�
 | ETP conventionnés |  | 70 319 |  | 74 718 |  | 77 881 |  | 89 093 |  | 98 530 | 93 908 |  | 94 782 | 93 268 | 100 227 |  | 91 225 |
 | ETP réalisés |  | 68 691 |  | 70 970 |  | 63 206 |  | 79 430 |  |  | 75 431 |  |  | 85 065 |  |  | 84 614 |
 
-* Les données pour l’année 2024 correspondent aux données arrêtées en février 2025 Source : Cour des comptes, d’après données de la DGEFP
+- **Note** : * Les données pour l’année 2024 correspondent aux données arrêtées en février 2025 Source : Cour des comptes, d’après données de la DGEFP
 <!-- /tableau -->
 
 ###### 5 - La pérennisation du contrat d’engagement jeune (CEJ) comme pilier des mesures en faveur de l’emploi des jeunes
@@ -1197,10 +1185,8 @@ La DGEFP indique également que les contrats d’apprentissage ont fait l’obje
 
 La Cour rappelle également sa recommandation aux ministères chargés du travail et des finances faite en 2024 concernant les lois de financement de la Sécurité sociale21 de « mettre en place un pilotage interministériel des exemptions et exonérations de cotisations sociales qui tienne compte de leur soutenabilité financière, des enjeux économiques associés, et de l’équité du prélèvement social » et d’« évaluer les effets de substitution entre salaire et compléments de salaire induits par les taux de prélèvements non homogènes ».
 
-###### Tableau n° 11 : écart entre prévision et exécution des crédits compensant des exonérations de cotisations sociales – hors alternance (CP, en M€)
-
 <!-- tableau id=p048-t400 pages=48 -->
-Tableau n° 11 :  écart entre prévision et exécution des crédits compensant des exonérations de cotisations sociales – hors alternance (CP, en M€)
+- **Titre** : Tableau n° 11 :  écart entre prévision et exécution des crédits compensant des exonérations de cotisations sociales – hors alternance (CP, en M€)
 
 | Dispositifs | 2022 › LFI | 2022 › Exéc. | 2022 › Écart | 2022 › en % | 2023 › LFI | 2023 › Exéc. | 2023 › Écart | 2023 › en % | 2024 › LFI | 2024 › Exéc. | 2024 › Écart | 2024 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1210,9 +1196,9 @@ Tableau n° 11 :  écart entre prévision et exécution des crédits compensant 
 | Déduction forfaitaire services à la personne | 401 | 389 | -12 | -3,0% | 407 | 382 | -25 | -6,1% | 383 | 383 | 0 | 0,0% |
 | Exonérations territoriales | 116 | 113 | -3 | -2,6% | 89 | 98 | 9 | 10,1% | 74 | 89 | 15 | 20,3% |
 | Total | 3 422 | 3 555 | 133 | 3,9% | 3 601 | 3 758 | 157 | 4,4% | 3 820 | 3 787 | -33 | -0,9% |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ###### 2 - L’alternance
 
@@ -1234,10 +1220,8 @@ L’année 2024 est marquée par la suppression au 1er mai22 de l’aide à l’
 
 D’autre part, la clôture au 31 décembre 2024 du programme budgétaire 364 Cohésion, support du plan de relance, conduit à une réallocation de la trésorerie entre les différents dispositifs existants, dans le respect d’une comptabilité de caisse à l’équilibre.
 
-###### Tableau n° 12 : dépenses totales d’alternance des programmes de la mission Travail et emploi et de la mission Plan de relance (en M€)
-
 <!-- tableau id=p049-t377 pages=49-50 -->
-Tableau n° 12 :  dépenses totales d’alternance des programmes de la mission Travail et emploi et de la mission Plan de relance (en M€)
+- **Titre** : Tableau n° 12 :  dépenses totales d’alternance des programmes de la mission Travail et emploi et de la mission Plan de relance (en M€)
 
 |  | AE | Exécution 2022 | Exécution 2022 › CP | AE | Exécution 2023 | Exécution 2023 › CP | AE | Exécution 2024 › AE | Exécution 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1280,10 +1264,8 @@ Le décret n° 2023-1353 du 29 décembre 2023 prolongeait les emplois francs pou
 
 L’année 2024 a été marquée par la réduction du délai de transmission par l'employeur des pièces justificatives relatives au recrutement d'un emploi franc à un mois et par un léger ralentissement des entrées. Depuis le lancement du dispositif, le nombre cumulé de demandes d’aides acceptées est de 142 964. Les entrées réalisées au 29 décembre 2024 atteignent 21 857 contre 22 888 entrées à la même date en 2023. Certaines demandes au titre de 2024 seront transmises en 2025 et la DGEFP estime que le nombre définitif d’entrées pour l’année 2024 devrait être d’environ 24 500.
 
-###### Tableau n° 13 : nombre de demandes d’emplois francs acceptées depuis 2018
-
 <!-- tableau id=p050-t617 pages=50 -->
-Tableau n° 13 :  nombre de demandes d’emplois francs acceptées depuis 2018
+- **Titre** : Tableau n° 13 :  nombre de demandes d’emplois francs acceptées depuis 2018
 
 | Années | Nb de demandes acceptées selon l’adresse de l’employeur | Dont « emplois francs + »23 | Dont Plan Pétrel24 |
 | --- | --- | --- | --- |
@@ -1298,7 +1280,7 @@ Tableau n° 13 :  nombre de demandes d’emplois francs acceptées depuis 2018
 POINTS D’ATTENTION PAR PROGRAMME
 
 <!-- tableau id=p051-t080 pages=51 -->
-51 51
+- **Titre** : 51 51
 
 | Années | Nb de demandes acceptées selon l’adresse de l’employeur | Dont « emplois francs + »23 | Dont Plan Pétrel24 |
 | --- | --- | --- | --- |
@@ -1308,9 +1290,9 @@ POINTS D’ATTENTION PAR PROGRAMME
 | 2023 | 24 709 | / | 18 |
 | 2024 | 21 857 |  |  |
 | Cumul | 142 964 | 5 016 | 621 |
-<!-- /tableau -->
 
-Source : DGEFP, données au 29 décembre 2024.
+- **Source** : DGEFP, données au 29 décembre 2024.
+<!-- /tableau -->
 
 ###### 4 - Les autres dépenses
 
@@ -1392,10 +1374,8 @@ La Cour avait relevé dans ses notes d’exécution budgétaire depuis 2019 que 
 
 La mission Travail et emploi a, en l’absence de LFR, respecté le plafond d’emplois défini en LFI (7 787 ETPT) avec 7 730 ETPT exécutés. On constate en 2024 une légère augmentation du plafond d’emplois à hauteur de 20 ETPT. Une lecture pluriannuelle permet de constater que le plafond d’emploi reste inférieur à celui de 2021 à hauteur de 17 ETPT25.
 
-###### Tableau n° 14 : plafond d’emplois de 2019 à 2024 en ETPT
-
 <!-- tableau id=p054-t290 pages=54 -->
-Tableau n° 14 :  plafond d’emplois de 2019 à 2024 en ETPT
+- **Titre** : Tableau n° 14 :  plafond d’emplois de 2019 à 2024 en ETPT
 
 | en ETPT | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1405,9 +1385,9 @@ Tableau n° 14 :  plafond d’emplois de 2019 à 2024 en ETPT
 | Plafond d'emploi actualisé (LFI + LFR + gestion) | 8 865 | 8 692 | 8 250 | 7 896 | 7 775 | 7 793,5 | 19 |
 | Exécution du plafond d'emplois | 8 769 | 8 643 | 8 215 | 7 731 | 7 717 | 7 730 | 13 |
 | Écart entre plafond et exécution | - 96 | - 49 | - 35 | - 165 | - 58 | -64 | -6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données CBCM et DFAS
+- **Source** : Cour des comptes, données CBCM et DFAS
+<!-- /tableau -->
 
 Le plafond d’emplois fixé en LFI 2024 à 7 787 ETPT. Il est actualisé à 7 793,5 ETPT par les deux décrets n°2024-602 du 26 juin 2024 et n°2024-1077 du 28 novembre 2024 portant transfert de crédits : + 8 ETPT entrants au bénéfice des délégués du préfet, 1,5 ETPT sortant au profit de la délégation interministérielle à l’accueil et à l’intégration des réfugiés et -0,5 ETPT au titre de l’autorité nationale d’audit pour les fonds européens.
 
@@ -1470,10 +1450,8 @@ Ainsi, les recrutements externes ont été fortement réduits lors du second sem
 
 Les données relatives à l’exécution du schéma d’emplois26 2024 permettent de constater l’effort important de maitrise de l’évolution des effectifs qui a été opéré en cours d’année 2024. En effet, alors que l’exécution du schéma d’emploi s’était établie à + 190 ETP en 2023 (contre + 60 ETP prévus en LFI pour 2023), l’exécution du schéma d’emploi s’est établie en 2024 à – 123 ETP (contre + 7 ETP prévus en LFI pour 2024). Cela représente un écart de – 130 ETP par rapport à la LFI. Cet écart s’explique par les mesures prises pour garantir la soutenabilité des dépenses de personnel, le ministère ayant priorisé les entrées et certains services ayant renoncé à des recrutements. La baisse du nombre de départs à la retraite constatée l’an passé se poursuit.
 
-###### Tableau n° 15 : schéma d’emplois de 2019 à 2024, en ETP - effectifs physiques
-
 <!-- tableau id=p056-t240 pages=56 -->
-Tableau n° 15 : schéma d’emplois de 2019 à 2024, en ETP - effectifs physiques
+- **Titre** : Tableau n° 15 : schéma d’emplois de 2019 à 2024, en ETP - effectifs physiques
 
 | Schéma d'emplois en ETP | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 | Exécution 2023 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1481,9 +1459,9 @@ Tableau n° 15 : schéma d’emplois de 2019 à 2024, en ETP - effectifs physiqu
 | dont sorties pour retraite | 469 | 475 | 454 | 416 | 355 | 301 |
 | Entrées | 655 | 630 | 666 | 986 | 1 089 | 940 |
 | Variation des ETP (entrées moins sorties totales) | - 185 | - -274 | - 319 | - 78 | 190 | - 123 |
-<!-- /tableau -->
 
-Source : DFAS et CBCM
+- **Source** : DFAS et CBCM
+<!-- /tableau -->
 
 Plusieurs autres mesures ont été prises en gestion en matière de maitrise des dépenses de personnel hors CAS (renonciation intégrale à la revalorisation de certains agents contractuels de la filière numérique) et d’ajustement des ressources.
 
@@ -1505,10 +1483,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 Au total, les dépenses hors T2 exécutées sur le programme 155 se sont élevées à 108,6 M€ en AE et 107,5 M€ en CP contre 108,6 M€ en AE et 106,5 M€ en CP en 2023, marquant une stabilisation des dépenses après les augmentations observées les années précédentes (l’exécution était de 94,8 M€ en AE et 95,8 M€ en CP en 2022).
 
-###### Tableau n° 16 : ventilation par action des dépenses hors titre 2 du programme 155 (en €)
-
 <!-- tableau id=p057-t238 pages=57 -->
-Tableau n° 16 :  ventilation par action des dépenses hors titre 2 du programme 155 (en €)
+- **Titre** : Tableau n° 16 :  ventilation par action des dépenses hors titre 2 du programme 155 (en €)
 
 | Numéro et intitulé de l’action | 2023 LFI Exécution › AE | CP | AE | CP | 2024 LFI Exécution › AE | CP | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1520,9 +1496,9 @@ Tableau n° 16 :  ventilation par action des dépenses hors titre 2 du programme
 | 12- Etudes, statistiques, évaluation et recherche | 8 146 925 | 7 752 003 | 5 576 163 | 6 958 590 | 8 646 925 | 8 252 003 | 6 498 640 | 5 298 567 |
 | 13 - Politique des ressources humaines | 28 647 124 | 27 717 882 | 28 465 863 | 27 096 368 | 28 586 697 | 27 657 455 | 29 222 997 | 29 325 009 |
 | TOTAL | 103 652 625 | 98 116 413 | 108 630 040 | 106 528 835 | 102 679 251 | 101 406 586 | 108 592 135 | 107 522 176 |
-<!-- /tableau -->
 
-Source : DFAS - tableau retraité des REJB (retraits d’engagements juridiques basculés).
+- **Source** : DFAS - tableau retraité des REJB (retraits d’engagements juridiques basculés).
+<!-- /tableau -->
 
 Les dépenses hors T2 exécutées sur le programme 155 et relevant de crédits budgétaires (98,4 M€ en AE et 98,2 M€ en CP) sont inférieures aux crédits votés en LFI (102,7 M€ en AE et 101,4 M€ en CP). L’évolution concerne à nouveau les dépenses de systèmes d’information avec une exécution à 44,9 M€ en CP contre 41,2 M€ l’an dernier et 41,7 M€ en LFI.
 
@@ -1559,10 +1535,8 @@ Le nombre de dépenses fiscales rattachées à la mission Travail et emploi affi
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Tableau n° 17 : dépenses fiscales supprimées (2018-2024)
-
 <!-- tableau id=p060-t120 pages=60 -->
-Tableau n° 17 :  dépenses fiscales supprimées (2018-2024)
+- **Titre** : Tableau n° 17 :  dépenses fiscales supprimées (2018-2024)
 
 | N° de la dépense fiscale | Libellé | Référence légale de la suppression ou du bornage | Impôt | Base légale |
 | --- | --- | --- | --- | --- |
@@ -1570,9 +1544,9 @@ Tableau n° 17 :  dépenses fiscales supprimées (2018-2024)
 | 210311 | Crédit d'impôt apprentissage | Article 27 (loi n° 2018-771) | IR/IS | Articles 244 quater G, 199 ter F, 220 H, 223 O (1 - h) du CGI |
 | 120306 | Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an | 6° du I de l'article 30 (LFI pour 2019) | IR | Article 83 du CGI (3° - 3e alinéa) |
 | 210320 | Crédit d’impôt en faveur de l’intéressement | Périmé par Décret n°2019-559 du 6 juin 2019 - art. 1 | IR et IS | CGI, art. 244 quater T et 199 ter R |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DLF
+- **Source** : Cour des comptes, données DLF
+<!-- /tableau -->
 
 Une autre dépense fiscale, le crédit d'impôt au titre des dépenses engagées pour la formation du chef d'entreprise, a fait l’objet d’un bornage dans le temps, à fin 2024.
 
@@ -1641,15 +1615,15 @@ Source : Cour des comptes, d’après données budgétaires.
 0,0
 
 <!-- tableau id=p061-t674 pages=61 -->
-P. 155 P. 111 P. 102 P. 103
+- **Titre** : P. 155 P. 111 P. 102 P. 103
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Dépenses fiscales | 0,00 | 1,09 | 0,02 | 8,60 |
 | Dépenses budgétaires | 0,71 | 0,08 | 7,10 | 13,60 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données budgétaires
+- **Source** : Cour des comptes d’après données budgétaires
+<!-- /tableau -->
 
 Leur coût est relativement stable par rapport à 2023 (+1,1 %), et en hausse de 5,5 % par rapport à 2022 (9 475 M€).
 
@@ -1854,10 +1828,8 @@ Source : DGEFP, d’après France Travail.
 
 Le contexte politique a éloigné le scénario d’une diminution du plafond d’emploi à hauteur de 500 ETPT qui était envisagé dans le PLF 2025.
 
-###### Tableau n° 19 : programmation et consommation des emplois hors plafond et sous plafond de Pôle emploi (en ETPT), 2020-2024
-
 <!-- tableau id=p070-t397 pages=70 -->
-Tableau n° 19 :  programmation et consommation des emplois hors plafond et sous plafond de Pôle emploi (en ETPT), 2020-2024
+- **Titre** : Tableau n° 19 :  programmation et consommation des emplois hors plafond et sous plafond de Pôle emploi (en ETPT), 2020-2024
 
 | en ETPT | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1865,9 +1837,9 @@ Tableau n° 19 :  programmation et consommation des emplois hors plafond et sous
 | Exécution | 47 661 | 48 727 | 48 852 | 48 845 | 49 122 |
 | Écart | - 283 | - 51 | - 26 | - 2 | - 25 |
 | Hors plafond (exécution) | 2 183 | 3 690 | 4 055 | 4 463 | 4 094 |
-<!-- /tableau -->
 
-Source : France Travail
+- **Source** : France Travail
+<!-- /tableau -->
 
 Depuis cinq ans, des moyens humains très importants ont été attribués à France Travail pour faire face à l’augmentation du nombre de demandeurs d’emploi pendant la crise sanitaire, comme désormais pour mettre en œuvre la réforme France Travail et le suivi renforcé de l’ensemble des personnes sans emploi. La présente note n’a pas pour objet de se prononcer sur la mobilisation de l’opérateur ou l’efficacité des dispositifs concernés ; elle alerte cependant à nouveau sur l’amplification de ses moyens, dans un contexte de finances publiques dégradées.
 
@@ -1910,10 +1882,8 @@ En 2023, le déficit de France compétences s’est élevé à 1,7 Md€, après
 
 En 2024, l’État a maintenu son soutien à France compétences et a prévu une dotation de 2,36 Md€ après mise en réserve (2,5 Md€ en loi de finances 2024). Cette somme a été calculée pour permettre à l’opérateur d’assurer ses missions avec un recours limité à l’emprunt. Dans le cadre du décret n° 2024-124 du 21 février 2024 portant annulation de crédits, une série de mesures d’économies a été arbitrée sur le champ d’action de l’opérateur France compétences, conduisant à une réduction de 312 M€ de la dotation de l’État.
 
-###### Tableau n° 20 : mesures d’économies issues du décret d’annulation du 21 février 2024 (en M€)
-
 <!-- tableau id=p072-t237 pages=72 -->
-Tableau n° 20 : mesures d’économies issues du décret d’annulation du 21 février 2024 (en M€)
+- **Titre** : Tableau n° 20 : mesures d’économies issues du décret d’annulation du 21 février 2024 (en M€)
 
 |  | 2024 › AE | 2024 › CP |
 | --- | --- | --- |
@@ -1925,9 +1895,9 @@ Tableau n° 20 : mesures d’économies issues du décret d’annulation du 21 f
 | Baisse complémentaire des dépenses discrétionnaires de FC (enveloppe régions) | 50,0 | 50,0 |
 | Projet de transition professionnelle | 65,0 | 65,0 |
 | Total | 312 | 312 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Enfin, dans le cadre du projet de loi de fin de gestion, un rabot de 700,5 M€ a été apporté au financement versé à France compétences. Aussi, le dernier versement n’ayant pas été effectué, l’opérateur a emprunté 500 M€ afin d’assurer une trésorerie positive. Un budget rectificatif n° 2 a été voté lors du conseil d’administration de France compétences du 28 novembre 2024 affichant un déficit de -1 273 M€ au 31 décembre 2024.
 
@@ -2310,10 +2280,8 @@ ANNEXES
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p086-t143 pages=86 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -2326,7 +2294,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 ANNEXES
 
 <!-- tableau id=p087-t080 pages=87 -->
-87 87
+- **Titre** : 87 87
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -2380,10 +2348,8 @@ Concrètement, l’article 16 de la LFSS pour 2024 modifie le code de la sécuri
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
 
-###### Tableau n° 23 : montants de la minoration de la fraction de TVA versée à l’Acoss au titre des pertes de recettes liées aux exonérations de cotisation sociales, fixés par l’arrêté du 27 décembre 2023 (en Md€)
-
 <!-- tableau id=p092-t184 pages=92 -->
-Tableau n° 23 :  montants de la minoration de la fraction de TVA versée à l’Acoss au titre des pertes de recettes liées aux exonérations de cotisation sociales, fixés par l’arrêté du 27 décembre 2023 (en Md€)
+- **Titre** : Tableau n° 23 :  montants de la minoration de la fraction de TVA versée à l’Acoss au titre des pertes de recettes liées aux exonérations de cotisation sociales, fixés par l’arrêté du 27 décembre 2023 (en Md€)
 
 | 2023 | Exercice budgétaire › 2023 | 2 ,00 | Montant prélevé › 2 ,00 |
 | --- | --- | --- | --- |
@@ -2391,9 +2357,9 @@ Tableau n° 23 :  montants de la minoration de la fraction de TVA versée à l�
 | 2025 |  |  | 3,35 |
 | 2026 |  |  | 4,10 |
 | Total sur la période |  |  | 12,05 |
-<!-- /tableau -->
 
-Source : Légifrance
+- **Source** : Légifrance
+<!-- /tableau -->
 
 Par ce prélèvement de plus de 12 Md€ en quatre ans sur les ressources de l’Unédic, l’État ajoute un mécanisme budgétaire complexe au financement des politiques d’emploi et de formation, nuisant encore à lisibilité de l’ensemble.
 
@@ -2527,10 +2493,8 @@ ANNEXES
 
 97 97
 
-###### Tableau n° 24 : coût de l’alternance pour le budget de l’État en 2023 et 2024 (en M€)
-
 <!-- tableau id=p097-t118 pages=97 -->
-Tableau n° 24 : coût de l’alternance pour le budget de l’État en 2023 et 2024 (en M€)
+- **Titre** : Tableau n° 24 : coût de l’alternance pour le budget de l’État en 2023 et 2024 (en M€)
 
 | en M€ | 2023 | 2024 |
 | --- | --- | --- |
@@ -2546,14 +2510,12 @@ Tableau n° 24 : coût de l’alternance pour le budget de l’État en 2023 et 
 | Aide aux contrats de professionnalisation (CP exécutés) | 0 | -158 |
 | Programme 364 | 436 | -80 |
 | Total | 7 525 | 7 318 |
+
+- **Note** : la subvention exceptionnelle à France compétences est considérée comme étant motivée uniquement par le développement de l’apprentissage, comme présenté par le Gouvernement. Source : Cour des comptes
 <!-- /tableau -->
 
-Note : la subvention exceptionnelle à France compétences est considérée comme étant motivée uniquement par le développement de l’apprentissage, comme présenté par le Gouvernement. Source : Cour des comptes
-
-###### Tableau n° 25 : coût total de l’alternance pour les finances publiques en 2023 et 2024
-
 <!-- tableau id=p097-t463 pages=97 -->
-Tableau n° 25 : coût total de l’alternance pour les finances publiques en 2023 et 2024
+- **Titre** : Tableau n° 25 : coût total de l’alternance pour les finances publiques en 2023 et 2024
 
 | Financeur | 2023 (en M€) | 2024 (en M€) |
 | --- | --- | --- |
@@ -2564,9 +2526,9 @@ Tableau n° 25 : coût total de l’alternance pour les finances publiques en 20
 | dont dotation au CNFPT (fonction publique territoriale) | 13 | 10 |
 | dont frais de formation et fonctionnement (pour l’essentiel via les Opco) | 9 916 | 9 442 |
 | Total | 17 810 | 17 076 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données d’exécution du budget de l’État et les données d’exécution prévisionnelles du budget 2024 de France compétence, actualisées à novembre 2024.
+- **Source** : Cour des comptes, d’après les données d’exécution du budget de l’État et les données d’exécution prévisionnelles du budget 2024 de France compétence, actualisées à novembre 2024.
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
@@ -2622,10 +2584,8 @@ ANNEXES
 
 101 101
 
-###### Tableau n° 26 : baisses de dépenses budgétaires
-
 <!-- tableau id=p101-t104 pages=101 -->
-Tableau n° 26 :  baisses de dépenses budgétaires
+- **Titre** : Tableau n° 26 :  baisses de dépenses budgétaires
 
 | Mesure d’économie proposée par la Cour | Travaux de la Cour |  | Revue de dépenses Igas- | Budget Mission Travail Emploi Exécution 2024 | Budget Mission Travail Emploi Exécution 2025 en cours |
 | --- | --- | --- | --- | --- | --- |
@@ -2657,10 +2617,8 @@ ANNEXES
 
 103 103
 
-###### Tableau n° 27 : baisses de dépenses fiscales
-
 <!-- tableau id=p103-t104 pages=103 -->
-Tableau n° 27 :  baisses de dépenses fiscales
+- **Titre** : Tableau n° 27 :  baisses de dépenses fiscales
 
 | Mesure d’économie proposée par la Cour | Travaux de la Cour | Revue de dépenses Igas-IGF mars 2024 | Budget Mission Travail Emploi Exécution 2024 | Budget Mission Travail Emploi Exécution 2025 en cours |
 | --- | --- | --- | --- | --- |
@@ -2679,10 +2637,8 @@ ANNEXES
 
 105 105
 
-##### Annexe n° 8 : ventilation des dépenses associées aux Jeux olympiques et paralympiques du programme 155.
-
 <!-- tableau id=p105-t128 pages=105 -->
-Annexe n° 8 :  ventilation des dépenses associées aux Jeux olympiques et paralympiques du programme 155.
+- **Titre** : Annexe n° 8 :  ventilation des dépenses associées aux Jeux olympiques et paralympiques du programme 155.
 
 | Nom du dispositif | AE 2024 (M€) | CP 2024 (M€) |
 | --- | --- | --- |
@@ -2695,17 +2651,15 @@ Annexe n° 8 :  ventilation des dépenses associées aux Jeux olympiques et para
 | › DRIEETS IDF – Communication, Études, Statiques | 0,05 | 0,01 |
 | Total HT2 | 1,19 | 1,14 |
 | Total P155 | 1,27 | 1,22 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
 
-##### Annexe n° 9 : exécution du plafond d'emplois des opérateurs de la mission Travail et emploi, 2017-2024 (en ETPT)
-
 <!-- tableau id=p106-t143 pages=106 -->
-Annexe n° 9 :  exécution du plafond d'emplois des opérateurs de la mission Travail et emploi, 2017-2024 (en ETPT)
+- **Titre** : Annexe n° 9 :  exécution du plafond d'emplois des opérateurs de la mission Travail et emploi, 2017-2024 (en ETPT)
 
 |  | en ETPT | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 2024/23 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2749,6 +2703,6 @@ Annexe n° 9 :  exécution du plafond d'emplois des opérateurs de la mission Tr
 |  | Exécution | 47 732 | 54 782 | 53 853 | 54 947 | 56 232 | 55 794 | 55 509 | 55 938 | -0,1% |
 | Total | Ecart | -414 | -776 | -236 | 500 | -335 | -263 | -532 | -403 |  |
 |  | Hors plafond (exé) | 3 185 | 2 138 | 2 225 | 2 198 | 4 112 | 4 946 | 4 010 | 4 559 | 13,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->

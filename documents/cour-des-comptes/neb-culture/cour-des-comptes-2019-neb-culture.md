@@ -485,10 +485,8 @@ En vertu de l’article 51 de la LOLF, une réserve de précaution a été const
 
 Pour les organismes et opérateurs de l’État, la circulaire du ministre chargé du budget DF-2B2O-18-3117 du 9 juillet 2018 est venue préciser la réserve de précaution qui leur était applicable : 0,5 % pour la part de la SCSP assimilée à la couverture des dépenses de personnel, 3 % pour le reste de la subvention.
 
-###### Tableau n° 1 : Evolution de la réserve de précaution (en M€)
-
 <!-- tableau id=p030-t339 pages=30 -->
-Tableau n° 1 : Evolution de la réserve de précaution (en M€)
+- **Titre** : Tableau n° 1 : Evolution de la réserve de précaution (en M€)
 
 | Mouvements sur crédits gelés | P 224 HT2 › AE | P 224 HT2 › CP | P 224 T2 › AE | P 224 T2 › CP | P 131 › AE | P 131 › CP | P175 › AE | P175 › CP | AE | Total › Mission Culture › AE | Total › Mission Culture › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,9 +496,9 @@ Tableau n° 1 : Evolution de la réserve de précaution (en M€)
 | Dégel / Surgel de fin de gestion | 10,00 | 10,00 | - 3,52 | - 3,52 | -5,86 | -5,81 | -25,41 | -21,30 |  | -24,79 | -20,62 |
 | Annulation LFR | -14,52 | -13,67 |  |  |  |  |  |  |  | -14,52 | -13,66 |
 | Total | 10,00 | 10,00 | 0 | 0 | 0 | 0 | 0 | 0 |  | 10,00 | 10,00 |
-<!-- /tableau -->
 
-Source : Ministère de la Culture – retraitement Cour des comptes
+- **Source** : Ministère de la Culture – retraitement Cour des comptes
+<!-- /tableau -->
 
 Pour le programme 131 Création, la ventilation de la réserve de précaution, d’un montant initial de 19 253 915 € en AE 19 206 451 € en CP était la suivante :
 
@@ -595,10 +593,8 @@ Ce sont donc 77,3 + 41 = 118,4 ETPT qui ont fait l’objet d’un rétro-transfe
 
 L’accélération du calendrier d’examen et d’adoption de la LFR n’a pas perturbé la gestion 2019. En effet écrit le ministère « si l’absence de décret d’avance en fin de gestion a eu pour conséquence de repousser légèrement le règlement de la fin de gestion, cela n’a pas posé de difficulté car le ministère a pris ses dispositions, dans l’attente et sous réserve du vote par les parlementaires de la LFR, dès les arbitrages rendus par le Premier ministre en novembre 2019. Par ailleurs, le règlement de la fin de gestion par la LFR permet de confier à la représentation nationale, en miroir du vote de la loi de finances initiale, l’examen de l’exécution budgétaire ministérielle ».
 
-###### Tableau n° 2 : Effets de la LFR sur le niveau des crédits (en M€)
-
 <!-- tableau id=p035-t490 pages=35 -->
-Tableau n° 2 : Effets de la LFR sur le niveau des crédits (en M€)
+- **Titre** : Tableau n° 2 : Effets de la LFR sur le niveau des crédits (en M€)
 
 |  | Mission Culture Hors T2 › AE | Mission Culture Hors T2 › CP | P. 224-T2 › AE | P. 224-T2 › CP |
 | --- | --- | --- | --- | --- |
@@ -634,10 +630,8 @@ Le montant global des attributions de produits (ADP) progresse depuis 2017 (1,78
 <!-- p. 37 -->
 <!-- entete-page: MISSION CULTURE 37 -->
 
-###### Tableau n° 3 : Attributions de produits 2019 intervenus en gestion
-
 <!-- tableau id=p037-t198 pages=37 -->
-Tableau n° 3 : Attributions de produits 2019 intervenus en gestion
+- **Titre** : Tableau n° 3 : Attributions de produits 2019 intervenus en gestion
 
 | Programme | Origine des fonds | T2/HT2 | Rattachement total en AE | Rattachement total en CP |
 | --- | --- | --- | --- | --- |
@@ -645,9 +639,9 @@ Tableau n° 3 : Attributions de produits 2019 intervenus en gestion
 | › P175 | prestations fournies par la direction générale des patrimoines (DGPAT). | HT2 | 1 847 337 € | 1 847 337 € |
 | ›› P224 | rémunération de services rendus par le ministère (Hors titre 2 et Titre 2) produits de cessions de biens mobiliers | HT2/T2 | 286 433 € | 286 433 € |
 | Total |  |  | 2211 111 € | 3211 111 € |
-<!-- /tableau -->
 
-Source : Ministère de la Culture et Chorus (MAJ au 07-02-2020)
+- **Source** : Ministère de la Culture et Chorus (MAJ au 07-02-2020)
+<!-- /tableau -->
 
 ##### 1.2.2.2 Le contrôle budgétaire et son évolution
 
@@ -709,10 +703,8 @@ Pour l’essentiel cette différence tient au programme 175 (+ 151,7M€ en AE, 
 <!-- p. 41 -->
 <!-- entete-page: MISSION CULTURE 41 -->
 
-###### Tableau n° 4 : Des crédits disponibles supérieurs aux crédits votés en LFI (en M€)
-
 <!-- tableau id=p041-t211 pages=41 -->
-Tableau n° 4 : Des crédits disponibles supérieurs aux crédits votés en LFI (en M€)
+- **Titre** : Tableau n° 4 : Des crédits disponibles supérieurs aux crédits votés en LFI (en M€)
 
 |  |  | AE › LFI | AE › LFI | CP › LFI | CP › LFI | AE › Crédits disponibles | AE › Crédits disponibles | CP › Crédits disponibles | CP › Crédits disponibles |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -791,10 +783,8 @@ Les crédits consommés en 2019 sont inférieurs aux crédits disponibles à hau
 <!-- p. 43 -->
 <!-- entete-page: MISSION CULTURE 43 -->
 
-###### Tableau n° 5 : L’exécution des crédits en 2018 et 2019 (AE, M€)
-
 <!-- tableau id=p043-t198 pages=43 -->
-Tableau n° 5 : L’exécution des crédits en 2018 et 2019 (AE, M€)
+- **Titre** : Tableau n° 5 : L’exécution des crédits en 2018 et 2019 (AE, M€)
 
 | AE en M€ | 2019 › P175 | 2019 › P131 | 2019 › P224 | 2019 › Total Mission Culture | 2018 › Total Mission Culture |
 | --- | --- | --- | --- | --- | --- |
@@ -803,14 +793,12 @@ Tableau n° 5 : L’exécution des crédits en 2018 et 2019 (AE, M€)
 | crédits consommés | 1 063,07 | 790,68 | 1 266,90 | 3 120,65 | 2 975,51 |
 | LFI-crédits consommés | -16,78 | -8,22 | \+1,16 | -23,84 | \+126,58 |
 | crédits disponibles - crédits consommés | 134,93 | 11,62 | 13,4 | 159,85 | 95,02 |
+
+- **Source** : Chorus MAJ 21 janvier 2020 et RAP 2018
 <!-- /tableau -->
 
-Source : Chorus MAJ 21 janvier 2020 et RAP 2018
-
-###### Tableau n° 6 : L’exécution des crédits en 2018 et 2019 (CP, M€)
-
 <!-- tableau id=p043-t434 pages=43 -->
-Tableau n° 6 : L’exécution des crédits en 2018 et 2019 (CP, M€)
+- **Titre** : Tableau n° 6 : L’exécution des crédits en 2018 et 2019 (CP, M€)
 
 | CP en M€ | 2019 › P175 | 2019 › P131 | 2019 › P224 | 2019 › Total Mission Culture | 2018 › Total Mission Culture |
 | --- | --- | --- | --- | --- | --- |
@@ -819,9 +807,9 @@ Tableau n° 6 : L’exécution des crédits en 2018 et 2019 (CP, M€)
 | crédits consommés | 946,76 | 779,46 | 1 221,04 | 2 947,26 | 2 912,99 |
 | LFI- crédits consommés | -37,15 | \+1,42 | \+18,55 | -17,18 | \+24,09 |
 | crédits disponibles - crédits consommés | 61,44 | 6,24 | 17,46 | 85,24 | \+24,09 |
-<!-- /tableau -->
 
-Source : Chorus MAJ 21 janvier 2020 et RAP 2018
+- **Source** : Chorus MAJ 21 janvier 2020 et RAP 2018
+<!-- /tableau -->
 
 L’année 2018 avait déjà été marquée par une augmentation sensible des crédits consommés tant en AE qu’en CP. L’exécution de 2019 confirme l’évolution à la hausse des crédits consommés en AE (+ 145,14M€) et en CP (+ 34,27M€) qui sont pour la première fois supérieurs aux crédits votés en LFI. On peut noter en effet une tendance
 
@@ -830,23 +818,21 @@ L’année 2018 avait déjà été marquée par une augmentation sensible des cr
 
 ###### ininterrompue depuis 2015 à la hausse des crédits consommés en AE et CP, qui a fait suite à un mouvement inverse entre 2012 et 2014.
 
-###### Tableau n° 7 : Évolution des crédits consommés, d’une année sur l’autre, entre 2014 et 2019
-
 <!-- tableau id=p044-t252 pages=44 -->
-Tableau n° 7 : Évolution des crédits consommés, d’une année sur l’autre, entre 2014 et 2019
+- **Titre** : Tableau n° 7 : Évolution des crédits consommés, d’une année sur l’autre, entre 2014 et 2019
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des AE consommées | -1,94 % | \+3,4 % | \+5,48 % | \+6,52 % | \+2,06% | \+ 4,88% |
 | › Evolution des CP consommés | -2,42 % | \+1,82 % | \+5,35 % | \+3,96 % | \+2,1 % | \+ 1,18% |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données Chorus
+- **Source** : Cour des comptes, à partir des données Chorus
+<!-- /tableau -->
 
 ##### 1.3.1.4 Les taux d’exécution des programmes de la mission
 
 <!-- tableau id=p044-t442 pages=44 -->
-En 2019, les taux d’exécution, calculés hors AENE et fonds de concours sur les programmes de la mission Culture, par rapport aux crédits disponibles, sont les suivants :
+- **Titre** : En 2019, les taux d’exécution, calculés hors AENE et fonds de concours sur les programmes de la mission Culture, par rapport aux crédits disponibles, sont les suivants :
 
 | Programmes | Taux de consommation* › AE | Taux de consommation* › CP |
 | --- | --- | --- |
@@ -893,10 +879,8 @@ Source : ministère de la Culture –retraitement Cour des comptes
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 8 : Exécution des crédits de la mission Culture depuis 2014 en AE (y compris fonds de concours)
-
 <!-- tableau id=p046-t211 pages=46 -->
-Tableau n° 8 : Exécution des crédits de la mission Culture depuis 2014 en AE (y compris fonds de concours)
+- **Titre** : Tableau n° 8 : Exécution des crédits de la mission Culture depuis 2014 en AE (y compris fonds de concours)
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | var° 2019/2018 | var° 2019/2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -907,14 +891,12 @@ Tableau n° 8 : Exécution des crédits de la mission Culture depuis 2014 en AE 
 | Titre 7 - dépenses d'opérations | 101,28 | 138,14 | 146,57 | 183,17 | 212,53 | 262,56 |  |  |
 | financières |  |  |  |  |  |  | 23,5% | 159,2% |
 | Total | 2 502,93 | 2 588,14 | 2 729,89 | 2 908,02 | 2 975,53 | 3 120,65 | 4,9% | 24,7% |
+
+- **Source** : ministère de la Culture
 <!-- /tableau -->
 
-Source : ministère de la Culture
-
-###### Tableau n° 9 : Exécution des crédits de la mission Culture depuis 2014 en CP (y compris fonds de concours)
-
 <!-- tableau id=p046-t404 pages=46 -->
-Tableau n° 9 : Exécution des crédits de la mission Culture depuis 2014 en CP (y compris fonds de concours)
+- **Titre** : Tableau n° 9 : Exécution des crédits de la mission Culture depuis 2014 en CP (y compris fonds de concours)
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Var° 2019/ 2018 | var°2019 /2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -924,9 +906,9 @@ Tableau n° 9 : Exécution des crédits de la mission Culture depuis 2014 en CP 
 | Titre 6 - dépenses d'intervention | 842,54 | 788,24 | 840,53 | 870,05 | 895,07 | 935,43 | 4,5% | 11,0% |
 | Titre 7 - dépenses d'opérations financières | 86,01 | 127,98 | 148,72 | 165,03 | 195,41 | 165,53 | -15,3% | 92,5% |
 | Total | 2 554,82 | 2 601,29 | 2 740,62 | 2 849,11 | 2913,01 | 2947,28 | 1,2% | 15,4% |
-<!-- /tableau -->
 
-Source : ministère de la Culture
+- **Source** : ministère de la Culture
+<!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: MISSION CULTURE 47 -->
@@ -1014,10 +996,8 @@ Source : ministère de la Culture – retraitement Cour des comptes 25
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 10 : Les plafonds d’emplois ministériels et des opérateurs de la mission Culture entre 2015 et 2019 (en ETPT)
-
 <!-- tableau id=p050-t211 pages=50 -->
-Tableau n° 10 : Les plafonds d’emplois ministériels et des opérateurs de la mission Culture entre 2015 et 2019 (en ETPT)
+- **Titre** : Tableau n° 10 : Les plafonds d’emplois ministériels et des opérateurs de la mission Culture entre 2015 et 2019 (en ETPT)
 
 |  | en ETPT | en ETPT | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1029,9 +1009,9 @@ Tableau n° 10 : Les plafonds d’emplois ministériels et des opérateurs de la
 |  |  |  | Hors Sauvadet | Sauvadet inclus | Hors Sauvadet | Sauvadet inclus | Hors Sauvadet | Sauvadet inclus | Hors Sauvadet | Sauvadet inclus | Sauvadet inclus |
 | › Emplois sous plafond rémunérés par les opérateurs culturels |  | Plafond d’emplois en LFI | 14 597 |  | 14 539 |  | 14 470 |  | 14 223 |  | 14 461 porté en LFR à 14 302 |
 | › | données d'exécution |  | 14 901 |  | 13 955 |  | 13 867 |  | 13 849 |  | 13 945 (donnée RAP 2019) |
-<!-- /tableau -->
 
-Source : ministère de la Culture – retraitement Cour des Comptes *Ecart entre plafond et exécution (plafond d'emplois + transferts en gestion - exécution)
+- **Source** : ministère de la Culture – retraitement Cour des Comptes *Ecart entre plafond et exécution (plafond d'emplois + transferts en gestion - exécution)
+<!-- /tableau -->
 
 Le plafond d’emplois ministériels autorisé par la LFI était de 10 670 ETPT, son exécution est de 10 633 ETPT alors que les effectifs ministériels ont dû intégrer 144 ETPT en raison de transferts en gestion exécutés selon la prévision. Soit un écart total de 181 ETPT entre le plafond et son exécution.
 
@@ -1076,10 +1056,8 @@ Les sorties ont été plus importantes en 2019 que prévues, 884 au lieu des 813
 
 Le ministère de la Culture souhaite réformer en conséquence « son mode de pilotage en 2020 pour mettre un terme au contingentement des entrées ayant un impact sur le plafond pour ne plus piloter que par le plafond lui-même ».
 
-###### Tableau n° 11 : Evolution du schéma d’emplois depuis 2015
-
 <!-- tableau id=p053-t388 pages=53 -->
-Tableau n° 11 : Evolution du schéma d’emplois depuis 2015
+- **Titre** : Tableau n° 11 : Evolution du schéma d’emplois depuis 2015
 
 | Schéma d'emplois en ETP | Exécution 2015 | Exécution 2016 | Exécution 2017 | Exécution 2018 | LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1087,9 +1065,9 @@ Tableau n° 11 : Evolution du schéma d’emplois depuis 2015
 | dont sorties pour retraite | 313 | 340 | 307,5 | 339,9 | 342 | 351,6 |
 | Entrées | 795 | 767 | 793 | 740,9 | 763 | 820,4 |
 | Variation des ETP (entrées moins sorties totales) | -50 | 4 | 3 | -110,5 | -50 | -63,229 |
-<!-- /tableau -->
 
-Source : ministère de la Culture.
+- **Source** : ministère de la Culture.
+<!-- /tableau -->
 
 Les délais de recrutement élevés de la part des services ministériels expliquent également la sous-exécution du plafond des ETPT, le mois moyen d’entrée dans l’emploi correspond à septembre, alors que l’objectif ministériel serait de le ramener à juin. L’attractivité du ministère pourrait aussi être en cause selon le Service des Ressources Humaines, en raison d’un niveau de primes faible au regard des autres ministères.
 
@@ -1129,19 +1107,17 @@ De plus aucun repyramidage significatif n’a eu lieu, le ministère est resté 
 
 Les dépenses de catégories 31 correspondent à toutes les dépenses de fonctionnement autres que les dépenses de personnel. Les dépenses de catégorie 32 correspondent aux subventions pour charges de service public. Sont examinées ici les dépenses de catégorie 31.
 
-###### Tableau n° 12 : Evolution des dépenses de fonctionnement entre 2015 et 2019 (cat.31) en CP et en M€
-
 <!-- tableau id=p055-t571 pages=55 -->
-Tableau n° 12 : Evolution des dépenses de fonctionnement entre 2015 et 2019 (cat.31) en CP et en M€
+- **Titre** : Tableau n° 12 : Evolution des dépenses de fonctionnement entre 2015 et 2019 (cat.31) en CP et en M€
 
 |  | Exéc. 2015 | Exéc. 2016 | Exéc. 2017 | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 138,44 | 145,77 | 145,9 | 122,44 | 146,75 | 102,93 | 130,46 |
 | Dépenses à périmètre constant hors loyers budgétaires | 119,68 | 126,92 | 127,01 | 102,22 | 127,61 | 102,93 | 130,46 |
 | Loyers budgétaires | 18,72 | 18,85 | 18,89 | 20,22 | 19,14 | - | - |
-<!-- /tableau -->
 
-Source : ministère de la Culture
+- **Source** : ministère de la Culture
+<!-- /tableau -->
 
 [^31]: 31 Données projet de RAP 2019 avril 2020
 
@@ -1169,10 +1145,8 @@ Les dépenses d’intervention ont progressé de 4,5% de 2018 à 2019. Cette aug
 
 Sur la période 2014/2019, les dépenses d’intervention augmentent de 11% : en effet après une période de baisse en 2013-2015 afin de respecter la trajectoire de réduction des dépenses publiques, ces dépenses augmentent à nouveau de près de 150 Millions entre 2015 et 2019. Pour le programme 224, la progression est de +62,1% et provient pour l’essentiel de l’action 2 « Soutien à la démocratisation artistique et culturelle » dont les crédits alloués ont augmenté de 103,54 M€ entre la LFI 2015 et la LFI 2019 (pour plus de détails cf. annexe n°8).
 
-###### Tableau n° 13 : Evolution des dépenses d'intervention à périmètre constant entre 2009 et 2019, en CP
-
 <!-- tableau id=p057-t364 pages=57 -->
-Tableau n° 13 : Evolution des dépenses d'intervention à périmètre constant entre 2009 et 2019, en CP
+- **Titre** : Tableau n° 13 : Evolution des dépenses d'intervention à périmètre constant entre 2009 et 2019, en CP
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Var° 2019/2018 | Var° 2019/2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1180,28 +1154,26 @@ Tableau n° 13 : Evolution des dépenses d'intervention à périmètre constant 
 | Programme 131 | 465,1 | 433,2 | 426,5 | 440,2 | 440,2 | 445,3 | 1,2% | -4,3% |
 | Programme 224 | 166,6 | 173,6 | 192,7 | 203,7 | 235,5 | 270,0 | 14,6% | \+62,1% |
 | Mission Culture | 842,5 | 788,2 | 840,5 | 870,0 | 895,1 | 935,4 | 4,5% | 11,0% |
-<!-- /tableau -->
 
-Source : ministère de la Culture.
+- **Source** : ministère de la Culture.
+<!-- /tableau -->
 
 Selon le ministère « ces dépenses sont primordiales et apparaissent particulièrement contraintes : elles ont vocation à assurer un maillage culturel optimal du territoire, pour garantir l’accès de tous à la culture et soutenir la diversité de la création et le renouvellement des talents. Les dépenses d’intervention du ministère jouent également un rôle économique déterminant, en soutenant des acteurs diversifiés au sein de secteurs à la structure économique particulière (faibles économies d’échelle, coûts fixes prépondérants, économie dite « prototypique ») mais qui sont pour autant facteurs de croissance et d’emploi. C’est pour l’ensemble de ces raisons qu’il n’a pas été envisagé de réaliser des économies sur ces dépenses ».
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Composantes des dépenses d’intervention (CP en M€)
-
 <!-- tableau id=p058-t198 pages=58 -->
-Tableau n° 14 : Composantes des dépenses d’intervention (CP en M€)
+- **Titre** : Tableau n° 14 : Composantes des dépenses d’intervention (CP en M€)
 
 | Catégorie | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 30,14 | 0,00 | 35,68 | 25,65 | 35,55 |
 | Dépenses discrétionnaires | 758,10 | 840,53 | 834,37 | 869,43 | 899,88 |
 | Total des dépenses d'intervention | 788,24 | 840,53 | 870,05 | 895,07 | 935,43 |
-<!-- /tableau -->
 
-Source : ministère de la Culture
+- **Source** : ministère de la Culture
+<!-- /tableau -->
 
 On note cependant que l’essentiel de ces dépenses tous programmes confondus, ont un caractère discrétionnaire, cette catégorie de dépenses a progressé de 142 M€ depuis 2015. Dans le même temps, les dépenses de guichet qui ont un caractère obligatoire ne progressaient que de 5M€ : bourses pour les étudiants de l’enseignement supérieur artistique, compensation de l’augmentation de la CSG (18M€) et crédits FONPEPS (12M€). Pour plus de détail cf. annexe n°9.
 
@@ -1218,10 +1190,8 @@ En 2018, l’exécution des opérations d’investissement (titres 5 et 7 confon
 <!-- p. 59 -->
 <!-- entete-page: MISSION CULTURE 59 -->
 
-###### Tableau n° 15 : Exécution 2019 des opérations d’investissement
-
 <!-- tableau id=p059-t198 pages=59 -->
-Tableau n° 15 : Exécution 2019 des opérations d’investissement
+- **Titre** : Tableau n° 15 : Exécution 2019 des opérations d’investissement
 
 | Programme/titre | AE en M€ | AE en M€ | CP en M€ | CP en M€ |
 | --- | --- | --- | --- | --- |
@@ -1238,9 +1208,9 @@ Tableau n° 15 : Exécution 2019 des opérations d’investissement
 | Total mission Culture |  | 443,54 |  | 328,07 |
 | Dont T5 Rappel LFI Total LFI + FDC/ADP | 229,62 242,57 | 180,99 | 151,81 167,26 | 162,54 |
 | Dont T7 | 152,35 | 262,69 | 91,35 | 165,58 |
-<!-- /tableau -->
 
-Source : ministère de la Culture – retraitement Cour des comptes
+- **Source** : ministère de la Culture – retraitement Cour des comptes
+<!-- /tableau -->
 
 Comme en 2018, et dans des proportions encore plus élevées, la répartition entre Titre 5 et Titre 7 n’a pas été respectée. L’exécution en crédits de paiements du titre 7 excédait de 57,5 M€ en AE et de 42 M€ en CP les crédits votés en LFI35en 2018, elle excède la budgétisation de 110,3 M€ en AE et de 74,23 M€ en CP en 2019.
 
@@ -1283,10 +1253,8 @@ Il n’apparaît pas réaliste que les différents chantiers puissent être ache
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### Tableau n° 16 : Programmation des grands travaux (>20M€) (HT)
-
 <!-- tableau id=p062-t199 pages=62 -->
-Tableau n° 16 : Programmation des grands travaux (>20M€) (HT)
+- **Titre** : Tableau n° 16 : Programmation des grands travaux (>20M€) (HT)
 
 |  | Prog. | début | fin | Coût global en M€ |  | Coût MC (hors EP) | Exécuté avant 2019 | Exécuté avant 2019 | Exécuté avant 2019 | Exécuté 2019 | Exécuté 2019 | Exécuté 2019 | Exécuté 2019 | Crédits restant à mobiliser | Crédits restant à mobiliser | Crédits restant à mobiliser |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1321,9 +1289,9 @@ Tableau n° 16 : Programmation des grands travaux (>20M€) (HT)
 | › Traitement des façades CND* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › |  |  |  | 1279,14 | 722,89 |  | 410,78 | 260,57 |  | 145,34 |  | 77,79 |  | 157,78 | 365,53 |  |
 | Total |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : ministère de la Culture – retraitement Cour des comptes
+- **Source** : ministère de la Culture – retraitement Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 63 -->
 <!-- entete-page: MISSION CULTURE 63 -->
@@ -1370,10 +1338,8 @@ Les charges à payer (CAP)39 de la mission Culture correspondent aux futures dé
 <!-- p. 65 -->
 <!-- entete-page: MISSION CULTURE 65 -->
 
-###### Tableau n° 17 : Les charges à payer en fin d’exercice de 2012 à 2018 (en M€)
-
 <!-- tableau id=p065-t279 pages=65 -->
-Tableau n° 17 : Les charges à payer en fin d’exercice de 2012 à 2018 (en M€)
+- **Titre** : Tableau n° 17 : Les charges à payer en fin d’exercice de 2012 à 2018 (en M€)
 
 | Source : montants des dépenses obligatoires transmis par l'AIFE | Fin 2012 | Fin 2013 | Fin 2014 | Fin 2015 | Fin 2016 | Fin 2017 | Fin 2018 | Fin 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1383,9 +1349,9 @@ Tableau n° 17 : Les charges à payer en fin d’exercice de 2012 à 2018 (en M�
 | Mission Culture | 44,107 | 21,03 | 29,21 | 24,58 | 20,72 | 12,88 | 15,73 | 13,67 |
 | › Central | 6,982 | 4,21 | 16,56 | 15,36 | 9,29 | 2,61 | 4,63 | 3,50 |
 | › Déconcentré | 37,124 | 16,81 | 12,65 | 9,22 | 12,67 | 10,27 | 11,1 | 10,16 |
-<!-- /tableau -->
 
-Source : Montant des dépenses obligatoires retraitées par le ministère de la Culture
+- **Source** : Montant des dépenses obligatoires retraitées par le ministère de la Culture
+<!-- /tableau -->
 
 des dépenses obligatoires par l’Agence pour l'Informatique Financière de l'État (AIFE) car, si elles ont bien été enregistrées en 2019, elles ne seront pas nécessairement payées en totalité ou même en partie en 2020. C’est le cas notamment des dotations en fonds propre des opérateurs, comptabilisées, à la demande de la DGFIP comme des charges à payer automatiques, alors qu’il s’agit en réalité de restes à payer.  Ce travail de retraitement est mené chaque année dans le cadre de la programmation initiale en lien avec les services du contrôleur ministériel ainsi que ceux des directions générales du ministère afin de garantir une estimation la plus fine possible des dépenses qui seront réellement obligatoires lors de l’année 2020 ».
 
@@ -1396,10 +1362,8 @@ Depuis 2014, la gestion de l’administration centrale tend à faire diminuer ne
 
 ##### 1.4.1.3 Les restes à payer (RAP) progressent nettement depuis 2016
 
-###### Tableau n° 18 : Evolution des Restes à payer en fin d’exercice de 2012 à 2018 (en M€)
-
 <!-- tableau id=p066-t330 pages=66 -->
-Tableau n° 18 : Evolution des Restes à payer en fin d’exercice de 2012 à 2018 (en M€)
+- **Titre** : Tableau n° 18 : Evolution des Restes à payer en fin d’exercice de 2012 à 2018 (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1407,9 +1371,9 @@ Tableau n° 18 : Evolution des Restes à payer en fin d’exercice de 2012 à 20
 | Programme 131 | 142,84 | 111,95 | 79,23 | 61,15 | 55,8 | 52,09 | 106,58 | 117,75 |
 | Programme 224 | 101,89 | 72,08 | 62,75 | 73,08 | 54,13 | 59,47 | 65,57 | 111,25 |
 | Mission Culture | 893,18 | 775,49 | 718,78 | 705,37 | 694,83 | 750,31 | 808,43 | 981,52 |
-<!-- /tableau -->
 
-Source : ministère de la Culture - restitution Chorus INF-BUD-42 "État des restes à payer (06/01/2020) "
+- **Source** : ministère de la Culture - restitution Chorus INF-BUD-42 "État des restes à payer (06/01/2020) "
+<!-- /tableau -->
 
 Fin 2019, les restes à payer (RAP)40 qui correspondent au solde des engagements (AE) n’ayant pas donné lieu à consommation de crédits de paiements (CP) au 31 décembre, sont estimés à 981,52 M€ soit une progression de 21,4% en un an.
 
@@ -1520,10 +1484,8 @@ Les écarts entre les crédits ouverts en LFI 2019 et les montants prévus dans 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-###### Tableau n° 19 : Différence constatée entre la LPFP et l’exécution 2019
-
 <!-- tableau id=p072-t253 pages=72 -->
-Tableau n° 19 : Différence constatée entre la LPFP et l’exécution 2019
+- **Titre** : Tableau n° 19 : Différence constatée entre la LPFP et l’exécution 2019
 
 | en M€ › Programme | Annuité 2019 de la LPFP 2018-2022 › AE | Annuité 2019 de la LPFP 2018-2022 › CP | Transferts PLF 2019 › AE | Transferts PLF 2019 › CP | Amendements 2019 › AE | Amendements 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1532,9 +1494,9 @@ Tableau n° 19 : Différence constatée entre la LPFP et l’exécution 2019
 | P224 "Transmission des savoirs et démocratisation de la culture" | 645,38 | 571,43 | -0,43 | -0,43 | -5,01 | -5,01 | 559,57 | 513,71 |
 | P224 - Dépenses de personnel | 720,05 | 720,05 | 0,91 | 0,91 | -17,40 | -17,40 | 707,33 | 707,33 |
 | Mission Culture | 3 152,56 | 2 950,69 | -3,04 | -3,04 | -6,28 | -7,88 | 3 120,65 | 2 947,26 |
-<!-- /tableau -->
 
-Source : ministère de la Culture
+- **Source** : ministère de la Culture
+<!-- /tableau -->
 
 L’exécution 2019 est assez proche globalement de l’annuité de la LPFP, on note cependant une progression supérieure à la projection pluriannuelle du programme 175 contrebalancée par la moindre progression du programme 224.
 
@@ -1666,10 +1628,8 @@ Pour 2019, la LFI a inscrit à nouveau des AE (43 M€) sensiblement supérieurs
 
 En l’espace de deux ans, les crédits de soutien à la professionnalisation de l’emploi dans le spectacle ont évolué. On constate que toute marge budgétaire a disparu, l’exécution s’avérant supérieure au montant voté.
 
-###### Tableau n° 20 : Evolution des crédits de soutien à l’emploi et à la structuration des professions (en M€)
-
 <!-- tableau id=p080-t433 pages=80 -->
-Tableau n° 20 : Evolution des crédits de soutien à l’emploi et à la structuration des professions (en M€)
+- **Titre** : Tableau n° 20 : Evolution des crédits de soutien à l’emploi et à la structuration des professions (en M€)
 
 |  | Action 8 du P 224 › LFI 2018 › AE | Action 8 du P 224 › LFI 2018 › CP | Action 8 du P 224 › Exéc.18 › CP | Action 8 du P 224 › LFI 2019 › AE | Action 8 du P 224 › LFI 2019 › CP | Action 8 du P 224 › Exéc.19 › CP | Action 6 du P131 › PLF 2020 › AE | Action 6 du P131 › PLF 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1677,9 +1637,9 @@ Tableau n° 20 : Evolution des crédits de soutien à l’emploi et à la struct
 | Dont FONPEPS, et GIP Café Culture, collectif Culture Bar-bar | 90 | 25,88 | 3,32 | 25 | 12 | 14,39 | 17 | 17 |
 | Dont fonds de professionnalisation |  |  | 2,3 |  |  | 2,91 | 3,02 | 3,02 |
 | Dont Indemnité compensatrice CSG Artistes Auteurs |  |  | 13,08 | 18 | 18 | 17,46 | 18 | 18 |
-<!-- /tableau -->
 
-Source : ministère de la Culture – retraitement Cour des comptes (PAP 2019 et RAP 2018) (tableau établi hors remboursement par l’ASP de 2,96 M€ en AE=CP mentionné dans le projet de RAP 2019 d’avril 2020 qui ramène l’exécution globale à 31,99 M€)
+- **Source** : ministère de la Culture – retraitement Cour des comptes (PAP 2019 et RAP 2018) (tableau établi hors remboursement par l’ASP de 2,96 M€ en AE=CP mentionné dans le projet de RAP 2019 d’avril 2020 qui ramène l’exécution globale à 31,99 M€)
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: MISSION CULTURE 81 -->
@@ -1709,18 +1669,16 @@ Les travaux financés par le ministère sur titre 5 et sur 7 dans les établisse
 
 - Il est aisé de constater que le pilotage en est très erratique (voir tableau 21 et graphiques 11 et 12). Il n’y a pas de correspondance entre le vote en LFI et la réalisation des AE et des CP. Les données des RAP confirment une tendance à sous-budgéter les dépenses de titre 7 (voir supra 1.3.2.5). Quant aux dépenses du titre 5, il est difficile d’en retrouver la logique ; les différents RAP 2015 à 2017 mentionnant de plus à trois reprises des erreurs d’imputation entre les différents titres.
 
-###### Tableau n° 21 : Suivi des dépenses d’investissement et de dotations pour travaux destinées aux établissements d’enseignement supérieur (en M€)
-
 <!-- tableau id=p082-t506 pages=82 -->
-Tableau n° 21 : Suivi des dépenses d’investissement et de dotations pour travaux destinées aux établissements d’enseignement supérieur (en M€)
+- **Titre** : Tableau n° 21 : Suivi des dépenses d’investissement et de dotations pour travaux destinées aux établissements d’enseignement supérieur (en M€)
 
 | Action 1 | LFI › 2015 › AE | LFI › 2015 › CP | Exé. › 2015 › AE | Exé. › 2015 › CP | LFI › 2016 › AE | LFI › 2016 › CP | Exé. › 2016 › AE | Exé. › 2016 › CP | LFI › 2017 › AE | LFI › 2017 › CP | Exé. › 2017 › AE | Exé. › 2017 › CP | LFI › 2018 › AE | LFI › 2018 › CP | Exé. › 2018 › AE | Exé. › 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | dépenses d'investissement | 14,8 | 27,5 | 37,2 | 29,9 | 30,5 | 19,4 | 7,4 | 26,5 | 14,8 | 25,4 | 27,9 | 22,8 | 20,2 | 24,2 | 6,8 | 7 |
 | dépenses d'opérations financières | 8 | 8 | 12,8 | 10,8 | 8,2 | 8,2 | 19,7 | 21,8 | 8,9 | 8,9 | 23,8 | 18,3 | 8,9 | 8,9 | 19,1 | 16,9 |
-<!-- /tableau -->
 
-Source : RAP 2015 à 2018  - retraitement Cour des comptes
+- **Source** : RAP 2015 à 2018 - retraitement Cour des comptes
+<!-- /tableau -->
 
 [^47]: 47 Les données chiffrées portent sur les années 2015 à 2018, faute de disposer de données détaillées par école sur l’exécution 2019
 
@@ -1810,9 +1768,9 @@ Source : RAP 2015 à 2018 - retraitement Cour des comptes
 | › ENSArt de Cergy | 12 M€ en AE et 1,25 M€ en CP versés fin 2019 | 32 M€ TTC TDC dont 12 M€ pour le MCC |
 | ›› ENSArt de Limoges | 0,4M€ | Fonds de roulement : 1mois à l’issue des travaux réalisés à hauteur de 3,4 M€ TDC |
 | ›› Villa Arson à Nice | 0,64 M€ versés en 2019/20 | 7 M€ |
-<!-- /tableau -->
 
-Source : ministère de la Culture
+- **Source** : ministère de la Culture
+<!-- /tableau -->
 
 <!-- p. 85 -->
 <!-- entete-page: MISSION CULTURE 85 -->
@@ -1836,10 +1794,8 @@ La montée en puissance est relativement lente, 35 000 jeunes se sont inscrits e
 
 Cette mesure nouvelle a représenté en 2019 des coûts de mise en œuvre élevés par rapport aux premiers résultats. Dans la dotation de la SAS et pour l’ingénierie UO du Pass, ne rentrent pas en effet les sommes dédiées au remboursement des offreurs.
 
-###### Tableau n° 22 : Crédits exécutés pour le Pass Culture en 2019 (en €)
-
 <!-- tableau id=p086-t443 pages=86 -->
-Tableau n° 22 : Crédits exécutés pour le Pass Culture en 2019 (en €)
+- **Titre** : Tableau n° 22 : Crédits exécutés pour le Pass Culture en 2019 (en €)
 
 |  | En euros |  | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- |
@@ -1854,9 +1810,9 @@ Tableau n° 22 : Crédits exécutés pour le Pass Culture en 2019 (en €)
 |  | Frais de mission /représentation | T3 | 183 216 | 183 216 |
 |  | Remboursements aux offreurs | T6 | 1 711 337 | 1 711 337 |
 |  | Total consommation prévisionnelle 2019 |  | 11 445 085 | 11 913 057 |
-<!-- /tableau -->
 
-Source : ministère de la Culture
+- **Source** : ministère de la Culture
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: MISSION CULTURE 87 -->
@@ -2088,10 +2044,8 @@ Le nombre d’opérateurs de la Mission est passé de 71 en 2018 à 69 fin 2019 
 
 Le financement des opérateurs n’est pas affecté en revanche par la disparition au 1er janvier 2020 du Centre national de la chanson, des variétés et du jazz (CNV) absorbé par le Centre National de la Musique (financé par le programme 334 Livres et industries culturelles), car le CNV était financé par le produit de la taxe sur les variétés.
 
-###### Tableau n° 23 : Evolution des moyens alloués aux Opérateurs de la mission Culture, à périmètre courant (CP en M€)
-
 <!-- tableau id=p098-t326 pages=98 -->
-Tableau n° 23 : Evolution des moyens alloués aux Opérateurs de la mission Culture, à périmètre courant (CP en M€)
+- **Titre** : Tableau n° 23 : Evolution des moyens alloués aux Opérateurs de la mission Culture, à périmètre courant (CP en M€)
 
 | Tous opérateurs de la mission | Exécution › 2015 | Exécution. › 2016 | Exécution › 2017 | Exécution › 2018 | Exécution › 2019 | Variation 19/18 | Variation 19/15 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,10 +2099,8 @@ Ces stratégies de recherche de nouveaux modèles économiques sont souvent favo
 
 Les données de 2019 sont encourageantes quoique contrastées. Les contrats de performance couvrent 79% des subventions versées pour charge de service public et représentent un montant inégalé depuis 2015 (652,3 M€). Cette évolution traduit la couverture par un contrat de performance des plus grands opérateurs. Il reste qu’un tiers des opérateurs (23 sur 69) ne sont pas engagés dans une démarche de performance.
 
-###### Tableau n° 24 : Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2015 et 2019
-
 <!-- tableau id=p101-t364 pages=101 -->
-Tableau n° 24 : Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2015 et 2019
+- **Titre** : Tableau n° 24 : Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2015 et 2019
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -2159,9 +2111,9 @@ Tableau n° 24 : Evolution des dispositifs de pilotage des opérateurs de la mis
 | Part des opérateurs inclus dans une démarche de performance | 60% | 51% | 75% | 63% | 67% |
 | › Montant des SCSP couvertes par un contrat de performance en cours d’exécution | 262,65 M€ | 448,5 M€ | 615,6 M€ | 549,64M€ | 652,30M€ |
 | Part des SCSP couvertes par un contrat de performance en cours d’exécution | 35% | 55% | 77% | 68% | 79% |
-<!-- /tableau -->
 
-Source : ministère de la Culture.
+- **Source** : ministère de la Culture.
+<!-- /tableau -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
@@ -2195,10 +2147,8 @@ Sur moyenne période, les dépenses fiscales représentent un enjeu d’envergur
 
 ###### MISSION CULTURE 105
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire
-
 <!-- tableau id=p105-t226 pages=105 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -2441,10 +2391,8 @@ Ce comité doit a minima réunir une fois par an, les membres du COPROG et le CB
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
 
-##### Annexe n° 4 : Programmation et exécution des crédits en 2019
-
 <!-- tableau id=p122-t205 pages=122 -->
-Annexe n° 4 : Programmation et exécution des crédits en 2019
+- **Titre** : Annexe n° 4 : Programmation et exécution des crédits en 2019
 
 | En M€ | Programme 131 › AE | Programme 131 › CP | Programme 175 › AE | Programme 175 › CP | Programme 224 › AE | Programme 224 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2488,7 +2436,7 @@ Ce « rétro-transfert » s’est matérialisé par l’ouverture de crédits su
 #### Annexe n° 6 : Mouvements de crédit du titre 2
 
 <!-- tableau id=p124-t233 pages=124 -->
-Tableau transmis par le ministère de la Culture
+- **Titre** : Tableau transmis par le ministère de la Culture
 
 | Gestion 2019 | + |  | T2 › AE | T2 | T2 › CP |  | Dont T2 hors CAS › AE=CP |  | Dont T2 CAS › AE=CP | Justification |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2525,9 +2473,9 @@ Tableau transmis par le ministère de la Culture
 | › Arrêté du 29 |  |  |  |  | Transfert à destination du programme 224 « |
 | › octobre 2019 - Mesures RDV Salarial CET | 317 061 | 317 061 | 317 061 |  | Transmission des savoirs et démocratisation de la culture » pour abonder les crédits destinés à financer le compte épargne temps. |
 | Total crédits ouverts | 708 475 556 | 708 475 556 | 498 703 389 | 209 772 167 |  |
-<!-- /tableau -->
 
-Source : Ministère de la Culture
+- **Source** : Ministère de la Culture
+<!-- /tableau -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
@@ -2537,7 +2485,7 @@ Source : Ministère de la Culture
 Note transmise par le ministère de la Culture
 
 <!-- tableau id=p126-t277 pages=126 -->
-L’enveloppe de crédits disponibles en 2019 pour le financement des mesures catégorielles s’élevait à 6,5 M€. Les principales mesures sont présentées ci-dessous :
+- **Titre** : L’enveloppe de crédits disponibles en 2019 pour le financement des mesures catégorielles s’élevait à 6,5 M€. Les principales mesures sont présentées ci-dessous :
 
 | Intitulé de la mesure | Intitulé de la mesure | Intitulé de la mesure | Catégorie et corps concernés | Coût 2019 | Coût 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -2548,9 +2496,9 @@ L’enveloppe de crédits disponibles en 2019 pour le financement des mesures ca
 | ›› | Plan de rattrapage indemnitaire |  | Tous les corps de catégorie A, B et C ayant adhéré au RIFSEEP | 5 472 572€ |  |
 | › |  | Autres mesures indemnitaires | Tous les corps de catégorie A, B et C |  | 100 000€ |
 | TOTAL DES MESURES CATEGORIELLES : |  |  |  |  | 6 525 083€ |
-<!-- /tableau -->
 
-Source : Ministère de la Culture
+- **Source** : Ministère de la Culture
+<!-- /tableau -->
 
 A l’instar de 2018, l’enveloppe catégorielle 2019 n’a pas été impactée par un effet d’extension en année pleine et n’en engendrera pas. En raison du report de la réforme spécifique des grilles des corps des enseignants des écoles nationales supérieures d'architecture et d'arts, les crédits initialement prévus à ce titre (1,1 M€) ont été redéployés sur le plan de rattrapage indemnitaire, d’un commun accord avec le contrôle budgétaire et la direction du budget, du fait du retard pris dans la parution du décret relatif à la revalorisation des personnels enseignants des écoles supérieures Culture. 1 M€ sera redéployé en sens inverse en 2020 pour financer le retard pris en 2019.
 
@@ -2580,7 +2528,7 @@ Source Ministère de la Culture
 #### Annexe n° 9 : Dépenses d’intervention 2019 par catégories
 
 <!-- tableau id=p129-t230 pages=129 -->
-Tableau transmis par le ministère de la Culture
+- **Titre** : Tableau transmis par le ministère de la Culture
 
 | Catégorie | Dispositifs | Bénéficiaires | Montant 2019 |
 | --- | --- | --- | --- |
@@ -3008,10 +2956,8 @@ Dans le cadre de son plan de formation triennal et du COP 2019-2022, l’établi
 <!-- p. 149 -->
 <!-- entete-page: MISSION CULTURE 149 -->
 
-#### Annexe n° 12 : Dépenses fiscales 2019 relevant à titre principal de la Mission Culture
-
 <!-- tableau id=p149-t219 pages=149 -->
-Annexe n° 12 : Dépenses fiscales 2019 relevant à titre principal de la Mission Culture
+- **Titre** : Annexe n° 12 : Dépenses fiscales 2019 relevant à titre principal de la Mission Culture
 
 | numéro | libellé législatif | Prévision Exécution 2019 M€ | Prévision 2020 M€ | catégorie de bénéficiaires | Nombre de bénéficiaires | Montant moyen |
 | --- | --- | --- | --- | --- | --- | --- |

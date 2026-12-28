@@ -822,7 +822,7 @@ Les « SMIC multiples » étaient nés, à l’origine non seulement de difficul
 <!-- entete-page: — 32 — -->
 
 <!-- tableau id=p032-t139 pages=32 -->
-REMUNERATIONS MINIMALES DES SALARIES SELON LA DATE DE LEUR PASSAGE AUX 35 HEURES
+- **Titre** : REMUNERATIONS MINIMALES DES SALARIES SELON LA DATE DE LEUR PASSAGE AUX 35 HEURES
 
 | Date du passage aux 35 heures › Salariés passés aux 35 heures entre le 15 juin 1998 et le 30 juin 1999 › Salariés passés aux 35 heures entre le 1er juillet 1999 et le 30 juin 2000 | Garanties mensuelles de rémunération applicables › GMR 1 (valeur du SMIC horaire au 1er juillet 1998 : 40,22 F) › GMR 2 (valeur du SMIC horaire au 1er juillet 1999 : 40,72 F) | Rémunérations au 1er janvier 2000 › 6 797,18 F › 6 881,68 F | Rémunérations au 1er juillet 2000 › 6 895,74 F › 6 981, 46 F | Rémunérations au 1er juillet 2001 › 1 081,21 € soit 7 092,27 F › 1 094,65 € soit 7 180,43 F | Rémunérations au 1er juillet 2002 › 1 100,67 € soit 7 219,92 F Cette GMR est inférieure de 4,9 % à la GMR 5 › 1 114,35 € soit 7 309,66 F Cette GMR est inférieure de 3,6 % à la GMR 5 |
 | --- | --- | --- | --- | --- | --- |
@@ -833,9 +833,9 @@ REMUNERATIONS MINIMALES DES SALARIES SELON LA DATE DE LEUR PASSAGE AUX 35 HEURES
 | › Salariés restés aux 39 heures (169 heures/mois) | – | 6 881,68 F | 7 101,38 F | 1 127,23 € soit, 7 388,68 F | 1 154,27 € soit 7 571,51 F |
 | SMIC pour les salariés passés aux 35 heures et ne bénéficiant pas de la garantie de rémunération |  |  |  |  |  |
 | › Salariés travaillant à 35 heures et rémunérés sur la base de 35 heures (151,67 heures/mois) | – | 6 176 F (avec un SMIC horaire de 40,72 F) | 6 373,17 F (avec un SMIC horaire de 6,67 €, soit 42,02 F) | 1 010,89 € soit 6 631,01 F (avec un SMIC horaire de 6,67 € soit 43,72 F) | 1 035,9 € (avec un SMIC horaire de 6,83 € soit 44,80 F) |
-<!-- /tableau -->
 
-Source : rapport de M. Pierre Morange (n° 231) au nom de la commission des affaires culturelles, familiales et sociales sur le projet de loi relatif aux salaires, au temps de travail et au développement de l’emploi, Assemblée nationale, 2002.
+- **Source** : rapport de M. Pierre Morange (n° 231) au nom de la commission des affaires culturelles, familiales et sociales sur le projet de loi relatif aux salaires, au temps de travail et au développement de l’emploi, Assemblée nationale, 2002.
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: — 33 — -->
@@ -947,7 +947,7 @@ Finalement, la loi Fillon n’aura pu entièrement revenir sur l’infinie compl
 - 40 —
 
 <!-- tableau id=p040-t124 pages=40 -->
-TABLEAU 1 : LE BENEFICE DES ALLEGEMENTS DANS LES DIFFERENTES LOIS RELATIVES A LA REDUCTION DU TEMPS DE TRAVAIL
+- **Titre** : TABLEAU 1 : LE BENEFICE DES ALLEGEMENTS DANS LES DIFFERENTES LOIS RELATIVES A LA REDUCTION DU TEMPS DE TRAVAIL
 
 |  | Loi de Robien Loi Aubry I (1998) (1996) | Loi Aubry II (2000) | Loi Fillon (2003) |
 | --- | --- | --- | --- |
@@ -960,7 +960,7 @@ TABLEAU 1 : LE BENEFICE DES ALLEGEMENTS DANS LES DIFFERENTES LOIS RELATIVES A LA
 <!-- p. 41 -->
 
 <!-- tableau id=p041-t110 pages=41 -->
-— 41 —
+- **Titre** : — 41 —
 
 | Contingent conven-tionnel des heures supplémentaires | ╪ S’il existe, déclenchement de l’autorisation de l’inspection du travail | ╪ S’il existe, déclenchement de l’autorisation de l’inspection du travail | ╪ S’il existe, déclenchement de l’autorisation de l’inspection du travail | ╪ S’il existe, déclenchement de l’autorisation de l’inspection du travail et de la majoration du repos compensateur |
 | --- | --- | --- | --- | --- |
@@ -973,7 +973,7 @@ TABLEAU 1 : LE BENEFICE DES ALLEGEMENTS DANS LES DIFFERENTES LOIS RELATIVES A LA
 - 42 —
 
 <!-- tableau id=p042-t133 pages=42 -->
-TABLEAU 2 : MODULATION, TEMPS DE TRAVAIL DES CADRES ET POLITIQUE SALARIALE DANS LES DIFFERENTES LOIS RELATIVES A LA REDUCTION DU TEMPS DE TRAVAIL
+- **Titre** : TABLEAU 2 : MODULATION, TEMPS DE TRAVAIL DES CADRES ET POLITIQUE SALARIALE DANS LES DIFFERENTES LOIS RELATIVES A LA REDUCTION DU TEMPS DE TRAVAIL
 
 |  | Loi de Robien (1996) | Loi Aubry I (1998) | Loi Aubry II (2000) | Loi Fillon (2003) |
 | --- | --- | --- | --- | --- |
@@ -1007,7 +1007,7 @@ De nombreuses personnes entendues par la mission ont relevé l’ampleur des né
 Dénombrer plus précisément les accords de réduction du temps de travail n’est toutefois pas chose aisée. Sans doute des chiffres sont-ils disponibles : 3 000 accords d’entreprise environ ont été signés en application de la loi de Robien, près de 40 000 en application de la loi Aubry I, et plus de 20 000 en application de la loi Aubry II, ainsi que l’illustre le tableau présenté ci-après. Le nombre d’accords de branche s’élève à plusieurs centaines.
 
 <!-- tableau id=p044-t330 pages=44 -->
-NOMBRE D’ENTREPRISES ET DE SALARIES PASSES AUX 35 HEURES ET ACCORDS D’ENTREPRISES SIGNES SUR LE THEME DE LA REDUCTION DU TEMPS DE TRAVAIL
+- **Titre** : NOMBRE D’ENTREPRISES ET DE SALARIES PASSES AUX 35 HEURES ET ACCORDS D’ENTREPRISES SIGNES SUR LE THEME DE LA REDUCTION DU TEMPS DE TRAVAIL
 
 | Année de signature et type de dispositif | 1996-1998 (loi de Robien) | 1998 (loi Aubry I) | 1999 (loi Aubry I) | 2000 (lois Aubry I et II) | 2001 (lois Aubry I et II) 1 | 2002 (loi Aubry II) | 2003 (loi Aubry II) 2 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1027,8 +1027,9 @@ De plus, le nombre des accords ne constitue pas nécessairement l’élément le
 
 REPARTITION DES ENTREPRISES PASSEES AUX 35 HEURES PAR DATE DE MISE EN ŒUVRE
 
-<!-- tableau id=p045-t347 pages=45 unite="(en %)" -->
-ET PAR TYPE D’ACCES AUX ALLEGEMENTS, SELON LA TAILLE DE L’ENTREPRISE
+<!-- tableau id=p045-t347 pages=45 -->
+- **Titre** : ET PAR TYPE D’ACCES AUX ALLEGEMENTS, SELON LA TAILLE DE L’ENTREPRISE
+- **Unité** : (en %)
 
 |  | 20 salariés ou moins › Accord d’entreprise | 20 salariés ou moins › Accès direct | 20 salariés ou moins › Ensemble | Plus de 20 salariés › Accord d’entreprise | Plus de 20 salariés › Accès direct | Plus de 20 salariés › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1037,9 +1038,9 @@ ET PAR TYPE D’ACCES AUX ALLEGEMENTS, SELON LA TAILLE DE L’ENTREPRISE
 | 2001 | 19 | 81 | 100 | 50,6 | 49,4 | 100 |
 | 2002 | 10,2 | 89,8 | 100 | 35,5 | 64,5 | 100 |
 | 2003 | 10,2 | 89,8 | 100 | 43,4 | 56,6 | 100 |
-<!-- /tableau -->
 
-Source : DARES
+- **Source** : DARES
+<!-- /tableau -->
 
 Par ailleurs, une même entreprise peut avoir signé plusieurs accords : un premier accord en application de la loi Aubry I, puis un second accord, précisant le premier, pour en compléter certains points, par exemple en étendre l’application à d’autres catégories de personnels. C’est ainsi que la moitié des entreprises qui avaient négocié en 1999, dans le cadre de la loi Aubry I, ont précisé, au 1er semestre 2000, dans un nouvel accord passé en application de la deuxième loi, les modalités de l’accord initial.
 
@@ -1249,14 +1250,14 @@ REPARTITION DES SALARIES A TEMPS COMPLET PAR TRANCHE DE DUREE AU 4EME TRIMESTRE 
 | 100 à 249 | 5,6 | 76,5 | 9,2 | 2,8 | 3,7 | 2,2 | 35,88 | 35,59 | 35,56 |
 | 250 à 499 | 7,5 | 79,4 | 7,6 | 1,8 | 2,2 | 1,4 | 35,52 | 35,30 | 35,35 |
 | 500 ou plus | 8,2 | 81,8 | 6,4 | 1,4 | 1,4 | 0,7 | 35,22 | 35,11 | 35,15 |
-<!-- /tableau -->
 
-Source : enquête trimestrielle sur l’activité et les conditions d’emploi de la main-d’œuvre (ACEMO) - DARES
+- **Source** : enquête trimestrielle sur l’activité et les conditions d’emploi de la main-d’œuvre (ACEMO) - DARES
+<!-- /tableau -->
 
 DUREE HEBDOMADAIRE DU TRAVAIL DES SALARIES A TEMPS COMPLET, PROPORTION DE SALARIES A TEMPS PARTIEL ET EN CDD
 
 <!-- tableau id=p049-t336 pages=49 -->
-AU 4EME TRIMESTRE 2003
+- **Titre** : AU 4EME TRIMESTRE 2003
 
 |  | Répartition des salariés à temps complet par tranche de durée (en %) › Entre 32 et moins de 35 heures | Répartition des salariés à temps complet par tranche de durée (en %) › Entre 35 et moins de 36 heures | Répartition des salariés à temps complet par tranche de durée (en %) › Entre 36 et moins de 38 heures | Répartition des salariés à temps complet par tranche de durée (en %) › Entre 38 et moins de 39 heures | Répartition des salariés à temps complet par tranche de durée (en %) › Entre 39 et moins de 40 heures | Répartition des salariés à temps complet par tranche de durée (en %) › 40 heures ou plus | Durée moyenne des salariés à temps complet (en heures) › 4ème trim. 2001 | Durée moyenne des salariés à temps complet (en heures) › 4ème trim. 2002 | Durée moyenne des salariés à temps complet (en heures) › 4ème trim. 2003 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1275,9 +1276,9 @@ AU 4EME TRIMESTRE 2003
 | Services aux entreprises | 1,4 | 87,3 | 5,5 | 1,5 | 4,2 | 0,1 | 35,66 | 35,27 | 35,31 |
 | Services aux particuliers | 6,8 | 56,3 | 4,2 | 1,6 | 18,9 | 12,2 | 37,42 | 36,63 | 36,61 |
 | Education, santé, action sociale | 2,5 | 91,6 | 1,4 | 0,3 | 4 | 0,1 | 35,84 | 35,20 | 35,16 |
-<!-- /tableau -->
 
-Source : enquête trimestrielle sur l’activité et les conditions d’emploi de la main-d’œuvre (ACEMO) - DARES
+- **Source** : enquête trimestrielle sur l’activité et les conditions d’emploi de la main-d’œuvre (ACEMO) - DARES
+<!-- /tableau -->
 
 Ce résultat global cache une diversité de situations, selon, par exemple, que les accords ont procédé ou non à une redéfinition du temps de travail affiché. Alors même que la loi Aubry I avait conditionné l’octroi de l’aide incitative à l’absence de modifications dans le décompte du temps de travail, si l’on se réfère aux déclarations des employeurs, il s’avère que deux salariés sur cinq, dans ces entreprises, ont vu leur temps de travail redéfini, le plus souvent du fait de l’exclusion de pauses et de jours préalablement octroyés. Avec la loi Aubry II, qui rend possibles ces nouveaux décomptes, ce sont environ les deux tiers des salariés qui subissent ce type de modifications.
 
@@ -1975,8 +1976,9 @@ Les contributions visaient à financer deux catégories de dépenses :
 <!-- p. 88 -->
 <!-- entete-page: — 88 — -->
 
-<!-- tableau id=p088-t137 pages=88 unite="(en millions d’euros)" -->
-COMPTE DE RESULTAT DU FOREC DEPUIS 2001
+<!-- tableau id=p088-t137 pages=88 -->
+- **Titre** : COMPTE DE RESULTAT DU FOREC DEPUIS 2001
+- **Unité** : (en millions d’euros)
 
 |  | 2000* | 2001 | 2002 | 2003 (estimation) |
 | --- | --- | --- | --- | --- |
@@ -2028,8 +2030,9 @@ En 2003, le FOREC a pris en charge 15,9 milliards d’euros de cotisations corre
 <!-- p. 90 -->
 <!-- entete-page: — 90 — -->
 
-<!-- tableau id=p090-t198 pages=90 unite="(en %)" -->
-STRUCTURE DES ALLEGEMENTS PRIS EN CHARGE PAR LE FOREC EN 2003
+<!-- tableau id=p090-t198 pages=90 -->
+- **Titre** : STRUCTURE DES ALLEGEMENTS PRIS EN CHARGE PAR LE FOREC EN 2003
+- **Unité** : (en %)
 
 |  |  |
 | --- | --- |
@@ -2040,9 +2043,9 @@ STRUCTURE DES ALLEGEMENTS PRIS EN CHARGE PAR LE FOREC EN 2003
 | Exonération de cotisations d’allocations familiales en faveur de certains régimes spéciaux et des régimes agricoles | 0,4 |
 | Allègement unique (Fillon) | 42,1 |
 | Total | 100 |
-<!-- /tableau -->
 
-Source : Assemblée nationale – commission des finances – PLF 2004
+- **Source** : Assemblée nationale – commission des finances – PLF 2004
+<!-- /tableau -->
 
 Pour 2003, les aides Aubry I et Aubry II représentent donc 41 % du total des allègements de charges.
 
@@ -2050,8 +2053,9 @@ Il est en outre intéressant de souligner que le montant global des allégements
 
 Le tableau ci-dessous présente l’évolution, depuis 1997, des allègements de charges spécifiquement dédiés à la réduction du temps de travail. De 1997 à 2003, leur montant total a été multiplié par plus de 70, passant de 194 à 13 762 millions d’euros.
 
-<!-- tableau id=p090-t527 pages=90 unite="(en millions d’euros)" -->
-COUT DES ALLEGEMENTS LIE A LA REDUCTION DU TEMPS DE TRAVAIL
+<!-- tableau id=p090-t527 pages=90 -->
+- **Titre** : COUT DES ALLEGEMENTS LIE A LA REDUCTION DU TEMPS DE TRAVAIL
+- **Unité** : (en millions d’euros)
 
 |  | 1997 (1) | 1998 (1) | 1999 (1) | 2000 (2) | 2001 (2) | 2002 (2) | 2003 (2) (estimation) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2071,8 +2075,9 @@ Cependant, l’examen des charges du FOREC, même en ce qui concerne les lignes 
 
 Selon ce scénario de référence fictif sans réduction du temps de travail, établi par la direction du Budget, le coût des allègements généraux de charges liés à la réduction du temps de travail, évalué par différence entre les dépenses totales du FOREC et ce qu’auraient coûté la ristourne sur les bas salaires et les allègements de Robien en l’absence de réduction du temps de travail, est de l’ordre de 8 milliards d’euros en 2003, sur un total d’allégements de 15,9 milliards.
 
-<!-- tableau id=p091-t254 pages=91 unite="(en milliards d’euros courants)" -->
-COUT DES ALLEGEMENTS DE CHARGES LIES A LA REDUCTION DU TEMPS DE TRAVAIL
+<!-- tableau id=p091-t254 pages=91 -->
+- **Titre** : COUT DES ALLEGEMENTS DE CHARGES LIES A LA REDUCTION DU TEMPS DE TRAVAIL
+- **Unité** : (en milliards d’euros courants)
 
 |  | 1999 | 2000 | 2001 | 2002 | 2003 |
 | --- | --- | --- | --- | --- | --- |
@@ -2081,9 +2086,9 @@ COUT DES ALLEGEMENTS DE CHARGES LIES A LA REDUCTION DU TEMPS DE TRAVAIL
 | Coût total des allègements de charges dans le scénario de référence sans RTT 1 | 6,9 | 7,2 | 7,4 | 7,7 | 7,9 |
 | Coût total des allègements généraux de charges (y compris allègements liés à la RTT) 2 | 7,4 | 12,2 | 14,4 | 15,4 | 15,9 |
 | Estimation du coût des allègements liés à la RTT (2 – 1) | 0,5 | 5 | 7 | 7,7 | 8 |
-<!-- /tableau -->
 
-Source : direction du Budget
+- **Source** : direction du Budget
+<!-- /tableau -->
 
 En outre, il convient de tenir compte du mode de financement du FOREC et d’estimer le montant des allégements qui n’ont pas été financés par des recettes nouvelles, et qui ont ainsi pesé directement sur le déficit public.
 
@@ -2175,7 +2180,7 @@ En outre, souligne la Fédération, de nombreux coûts « annexes » n’ont pas
 BILAN DE L’IMPACT BUDGETAIRE DE LA RTT SUR LES DEPENSES DE PERSONNELS
 
 <!-- tableau id=p096-t160 pages=96 -->
-DANS LA FONCTION PUBLIQUE D’ETAT ET DANS LA FONCTION PUBLIQUE HOSPITALIERE (2002-2005)
+- **Titre** : DANS LA FONCTION PUBLIQUE D’ETAT ET DANS LA FONCTION PUBLIQUE HOSPITALIERE (2002-2005)
 
 |  | 2002 | 2003 | 2004 | 2005 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2196,9 +2201,9 @@ DANS LA FONCTION PUBLIQUE D’ETAT ET DANS LA FONCTION PUBLIQUE HOSPITALIERE (20
 | › annuel | 931,2 | 1 085,4 | 481,2 | 50 | 2 547,8 |
 | › cumulé | 931,2 | 2 016,6 | 2 497,8 | 2 547,8 | 2 547,8 |
 | › CET (fonction publique hospitalière et personnels médicaux) 1 | 400 | 321 | 321 | 322 | 1 364 |
-<!-- /tableau -->
 
-Source : direction du Budget
+- **Source** : direction du Budget
+<!-- /tableau -->
 
 Il convient de noter toutefois que le chiffrage ci-dessus est cependant certainement surestimé. Il se heurte en effet à deux difficultés majeures pouvant minorer l’estimation initiale : les crédits devant financer les jours ni pris ni épargnés sont financés sur les vacances d’emploi et devraient donc être soustraits du fonds, tandis que l’estimation repose sur des hypothèses de comportements d’épargne supérieurs à ceux observés à ce jour. En outre, une partie de ces dépenses se substitue aux dépenses liées aux créations d’emplois non pourvues.
 
@@ -2245,7 +2250,9 @@ ESTIMATION DU COUT DES ALLEGEMENTS LIES A LA REDUCTION DU TEMPS DE TRAVAIL (2003
 <!-- p. 99 -->
 <!-- entete-page: — 99 — -->
 
-<!-- tableau id=p099-t122 pages=99 unite="(en milliards d’euros courants)" -->
+<!-- tableau id=p099-t122 pages=99 -->
+- **Unité** : (en milliards d’euros courants)
+
 |  | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Reconstitution du coût de la ristourne sur les bas salaires (y compris les exonérations d’allocations familiales) | 7,3 | 7,6 | 7,9 | 8,2 | 8,5 |
@@ -2253,9 +2260,9 @@ ESTIMATION DU COUT DES ALLEGEMENTS LIES A LA REDUCTION DU TEMPS DE TRAVAIL (2003
 | Coût total des allègements de charge dans le scénario de référence sans RTT | 7,9 | 8 | 7,9 | 8,2 | 8,5 |
 | Coût total des allègements généraux de charges (y compris allègements liés à la RTT) | 15,9 | 17,1 | 20,4 | 22,7 | 23,4 |
 | Estimation du coût des allègements liés à la RTT | 8 | 9,1 | 12,5 | 14,5 | 14,9 |
-<!-- /tableau -->
 
-Source : direction du Budget
+- **Source** : direction du Budget
+<!-- /tableau -->
 
 # Au total, on aboutit à un coût pour les finances publiques de la RTT de 10 milliards d’euros, hors fonction publique territoriale et hors entreprises publiques, en 2003, et de 15 milliards d’euros en 2005.
 
@@ -2263,17 +2270,18 @@ Ces résultats sont inquiétants car cette progression des dépenses va peser lo
 
 IMPACT DE LA REDUCTION DU TEMPS DE TRAVAIL POUR LES FINANCES PUBLIQUES
 
-<!-- tableau id=p099-t485 pages=99 unite="(en milliards d’euros courants)" -->
-(HORS FONCTION PUBLIQUE TERRITORIALE ET ENTREPRISES PUBLIQUES)
+<!-- tableau id=p099-t485 pages=99 -->
+- **Titre** : (HORS FONCTION PUBLIQUE TERRITORIALE ET ENTREPRISES PUBLIQUES)
+- **Unité** : (en milliards d’euros courants)
 
 |  | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- |
 | Coût total des 35 heures dans les fonctions publiques hors fonction publique territoriale | 0,9 | 2 | 2,5 | 2,5 |
 | Coût des allègements liés à la RTT | 7,7 | 8 | 9,1 | 12,5 |
 | Coût global des 35 heures | 8,6 | 10,1 | 11,6 | 15 |
-<!-- /tableau -->
 
-Source : direction du Budget
+- **Source** : direction du Budget
+<!-- /tableau -->
 
 Dans ce contexte, et comme l’a indiqué M. Henri Rouilleault à la mission, alors que le financement de la RTT a pesé uniquement sur l’Etat, il « reste à comparer le coût relatif des gains en emplois obtenus par la réduction du temps de travail et ce qui a été obtenu par d’autres mesures1. »
 
@@ -2991,9 +2999,9 @@ DUREE HEBDOMADAIRE DU TRAVAIL DANS LES PAYS DE L’UNION EUROPEENNE
 | Pays-Bas | 37 |
 | France | 35,7 |
 | Moyenne | 38,5 |
-<!-- /tableau -->
 
-Source : Rapport de la fondation européenne pour l’amélioration des conditions de vie et de travail - 2003
+- **Source** : Rapport de la fondation européenne pour l’amélioration des conditions de vie et de travail - 2003
+<!-- /tableau -->
 
 Plus encore, si l’on pousse, ainsi que le fait M. Gilles Saint-Paul, le raisonnement plus loin, en comparant l’évolution de la durée du travail avec celle de l’emploi, il s’avère que « sur la période 1980-2000, le nombre total d’heures travaillées rapporté à la population en âge de travailler a baissé de 16 % en France, qui a la performance la plus mauvaise avec l’Allemagne. De plus, entre 2000 et 2001, le nombre d’heures travaillées par employé devait encore baisser de près de 4 % sous l’effet de la loi sur les 35 heures, ce qui implique une baisse du nombre total d’heures travaillées de plus de 3 % (…) »1.
 
@@ -3033,7 +3041,7 @@ Le tableau ci-après met bien en évidence ce qui, là aussi, constitue une bien
 <!-- entete-page: — 141 — -->
 
 <!-- tableau id=p141-t133 pages=141 -->
-TAUX DE CROISSANCE ANNUELS MOYENS DE LA PRODUCTIVITE PAR HEURE TRAVAILLEE ET PAR ACTIF OCCUPE
+- **Titre** : TAUX DE CROISSANCE ANNUELS MOYENS DE LA PRODUCTIVITE PAR HEURE TRAVAILLEE ET PAR ACTIF OCCUPE
 
 |  | Productivité par heure travaillée › 1970-1980 | Productivité par heure travaillée › 1980-1990 | Productivité par heure travaillée › 1990-2002 | Productivité par heure travaillée › 1990-1996 | Productivité par heure travaillée › 1996-2002 | Productivité par tête › 1970-1980 | Productivité par tête › 1980-1990 | Productivité par tête › 1990-2002 | Productivité par tête › 1990-1996 | Productivité par tête › 1996-2002 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3060,9 +3068,9 @@ TAUX DE CROISSANCE ANNUELS MOYENS DE LA PRODUCTIVITE PAR HEURE TRAVAILLEE ET PAR
 | Amérique du Nord (a) | 1,61 | 1,32 | 1,68 | 1,35 | 2 | 1,12 | 1,28 | 1,64 | 1,34 | 1,95 |
 | Asie (a) | – | 3,61 | 2,19 | 2,33 | 2,05 | – | 3,18 | 1,43 | 1,44 | 1,41 |
 | OCDE (a) | 2,46 | 2,13 | 1,95 | 1,95 | 1,95 | 1,91 | 1,81 | 1,56 | 1,58 | 1,54 |
-<!-- /tableau -->
 
-Source : base de données de l’OCDE sur la productivité Champ : emploi total (a) : Moyenne pondérée, calculée sur les pays figurant ci-dessus
+- **Source** : base de données de l’OCDE sur la productivité Champ : emploi total (a) : Moyenne pondérée, calculée sur les pays figurant ci-dessus
+<!-- /tableau -->
 
 De ce fait, la diminution du temps de travail, a souligné M. John Martin, a pu avoir un impact négatif sur les perspectives de croissance, comme l’atteste également la contribution écrite de l’OCDE : « à long terme, les différents exercices de simulation mettaient en avant un risque de dégradation des finances publiques (…) et soulignaient que le dispositif de réduction du temps de travail risquait de mettre en danger le potentiel de croissance ».
 
@@ -3138,7 +3146,7 @@ Tout en reconnaissant que toute politique tendant à accroître de façon import
 Mise en cause dans son principe, la théorie de l’enrichissement de la croissance en emplois n’est pas dénuée de limites pour ce qui concerne ses effets chiffrés. A cet égard, certaines données publiées par l’OCDE sont d’un intérêt tout particulier. Evoquées lors de leur audition tant par M. Denis Gautier-Sauvagnac que par M. Ernest-Antoine Seillière, elles consistent à mettre en parallèle l’évolution du PIB et du taux d’emploi, en France et dans la zone euro, sur la période 1997-2002. Il est frappant de constater, ainsi que le met en évidence le tableau présenté ci-après, qu’en France, alors que la variation du PIB annuelle moyenne, sur la période 1997-2002, a été supérieure à celle de la moyenne de la zone euro (2,9 % contre 2,4 %), la variation annuelle moyenne du taux d’emploi a été identique à celle de l’ensemble de la zone (1,7 %).
 
 <!-- tableau id=p146-t333 pages=146 -->
-EVOLUTION DU PIB REEL ET DE L’EMPLOI EN FRANCE ET DANS LA ZONE EURO ENTRE 1997 ET 2002
+- **Titre** : EVOLUTION DU PIB REEL ET DE L’EMPLOI EN FRANCE ET DANS LA ZONE EURO ENTRE 1997 ET 2002
 
 |  |  | Emploi › Milliers d’actifs occupés | Emploi › Variation annuelle (%) | PIB réel › Variation annuelle (%) | PIB réel › Indice base 100 = 1996 |
 | --- | --- | --- | --- | --- | --- |
@@ -3158,9 +3166,9 @@ EVOLUTION DU PIB REEL ET DE L’EMPLOI EN FRANCE ET DANS LA ZONE EURO ENTRE 1997
 |  | 2001 | 129 274 | 1,5 | 1,7 | 114,1 |
 |  | 2002 | 129 858 | 0,5 | 0,9 | 115,2 |
 |  | 1997-2002 |  | 1,7 | 2,4 |  |
-<!-- /tableau -->
 
-Source : Perspectives économiques de l’OCDE, n° 74, décembre 2003
+- **Source** : Perspectives économiques de l’OCDE, n° 74, décembre 2003
+<!-- /tableau -->
 
 Ces chiffres de l’OCDE parlent d’eux-mêmes. Si, indéniablement, il est possible d’évoquer l’enrichissement de la croissance en emplois en France au cours de la période considérée, et si tant est que la réduction du temps de travail ait eu sa part dans cet enrichissement – hypothèse qu’on ne peut écarter –, il faut reconnaître qu’à l’étranger, d’autres politiques économiques ont été conduites avec des résultats plus importants en termes de création d’emplois.
 
@@ -3189,7 +3197,7 @@ Dans ce même ordre d’idées, M. Michel Didier a cosigné avec M. Michel Marti
 En comparant le coût pour les finances publiques des allègements de charges sociales, sans réduction contrainte de la durée du travail, et le coût pour les finances publiques des allègements supplémentaires ayant accompagné la réduction de la durée du travail à 35 heures, ainsi que le montre le tableau ci-après, on obtient le résultat suivant : avec une estimation moyenne pour l’effet emploi des baisses de charges pures à durée du travail inchangé, « les seules baisses de charges liées aux lois Aubry, si elles avaient été appliquées sans les 35 heures, dont le coût est à peu près égal au double des précédentes, auraient dû conduire à 620 000 emplois, soit 75 % de plus que ce qui est avancé aujourd’hui dans les évaluations les plus optimistes des effets des lois Aubry (350 000) ». Et les auteurs de conclure : « cela signifie que la diminution de la durée du travail (…) a largement neutralisé les effets favorables des baisses de charges ».
 
 <!-- tableau id=p148-t347 pages=148 -->
-COMPARAISON DES EFFETS DES BAISSES DE CHARGES SANS ET AVEC REDUCTION DE LA DUREE DU TRAVAIL
+- **Titre** : COMPARAISON DES EFFETS DES BAISSES DE CHARGES SANS ET AVEC REDUCTION DE LA DUREE DU TRAVAIL
 
 | Coût pour les finances publiques › Nombre d’emplois « créés » | Effets de baisses de charges antérieures à 1997 (sans réduction de durée du travail) › 7,2 milliards d’euros 1 › 200 000 à 460 000 | Effets de baisses de charges postérieures à 1998 (liées à la réduction de la durée du travail) › 13,5 milliards d’euros 2 › 0 à 350 000 |
 | --- | --- | --- |
@@ -4031,7 +4039,7 @@ Le schéma suivant présente ainsi l’évolution de l’organisation du travail
 UNE ORGANISATION TRADITIONNELLE DES SOINS JUSQU’EN 1993
 
 <!-- tableau id=p196-t262 pages=196 -->
-ORGANISATION A 39 HEURES : 3 POSTES DE 8 HEURES
+- **Titre** : ORGANISATION A 39 HEURES : 3 POSTES DE 8 HEURES
 
 |  |
 | --- |
@@ -4236,8 +4244,9 @@ Concernant les voyages, les 35 heures ont introduit des modifications réelles m
 <!-- p. 210 -->
 <!-- entete-page: — 210 — -->
 
-<!-- tableau id=p210-t140 pages=210 unite="(en %)" -->
-IMPACT DE LA RTT SUR LES DEPARTS
+<!-- tableau id=p210-t140 pages=210 -->
+- **Titre** : IMPACT DE LA RTT SUR LES DEPARTS
+- **Unité** : (en %)
 
 |  | Ensemble des salariés bénéficiant de la loi | Dont : › Cadres | Dont : › Réside à Paris et dans son agglomération | Dont : › Non Cadre | Dont : › Dispose dans son foyer de moins de 1 500 euros/mois |
 | --- | --- | --- | --- | --- | --- |
@@ -4247,21 +4256,22 @@ IMPACT DE LA RTT SUR LES DEPARTS
 | › A davantage fait du shopping, visité un parc à thèmes ou de loisirs ou visité un musée, un site culturel au cours des trois derniers mois | 12 | 16 | 22 | 9 | 9 |
 | Concernant les départs en général : A davantage eu l’occasion de partir de façon non planifiée, c'est-à-dire au dernier moment A davantage eu l’occasion de décaler les heures de départ ou d’arrivée pour les vacances ou les week-ends | 16 14 | 22 20 | 21 26 | 13 10 | 16 8 |
 | › A davantage eu l’occasion de recourir à Internet pour consulter des offres de séjour | 10 | 18 | 18 | 4 | 3 |
+
+- **Source** : CREDOC – Enquête « Conditions de vie et Aspirations des Français » - juin 2002 Champ : salariés bénéficiant de la RTT, soit 26 % de la population
 <!-- /tableau -->
 
-Source : CREDOC – Enquête « Conditions de vie et Aspirations des Français » - juin 2002 Champ : salariés bénéficiant de la RTT, soit 26 % de la population
-
-<!-- tableau id=p210-t671 pages=210 unite="(en %)" -->
-EVOLUTION DE LA FREQUENCE DES SEJOURS DEPUIS LA RTT
+<!-- tableau id=p210-t671 pages=210 -->
+- **Titre** : EVOLUTION DE LA FREQUENCE DES SEJOURS DEPUIS LA RTT
+- **Unité** : (en %)
 
 |  | Week-ends et séjours courts › Plus souvent | Week-ends et séjours courts › Inchangé | Week-ends et séjours courts › Moins souvent | Séjours longs › Plus souvent | Séjours longs › Inchangé | Séjours longs › Moins souvent |
 | --- | --- | --- | --- | --- | --- | --- |
 | Cadres | 49,9 | 43,4 | 1,3 | 28,5 | 68,7 | 0,9 |
 | Professions intermédiaires | 32,7 | 56,3 | 1,8 | 15,9 | 76,5 | 1,1 |
 | Employés et ouvriers | 20,3 | 60,6 | 2,9 | 9,7 | 75,8 | 1,3 |
-<!-- /tableau -->
 
-Source :  La réduction du temps de travail, des politiques aux pratiques – La Documentation française – juin 2003
+- **Source** : La réduction du temps de travail, des politiques aux pratiques – La Documentation française – juin 2003
+<!-- /tableau -->
 
 <!-- p. 211 -->
 <!-- entete-page: — 211 — -->
@@ -4315,8 +4325,9 @@ Certes, les promoteurs de la loi en espéraient aussi un investissement massif d
 
 POURCENTAGE D’INDIVIDUS DECLARANT CONSACRER PLUS DE TEMPS AUX ACTIVITES SUIVANTES
 
-<!-- tableau id=p214-t141 pages=214 unite="(en %)" -->
-SUITE AU PASSAGE AUX 35 HEURES
+<!-- tableau id=p214-t141 pages=214 -->
+- **Titre** : SUITE AU PASSAGE AUX 35 HEURES
+- **Unité** : (en %)
 
 | Modalités classées par ordre décroissant des activités auxquelles on consacre plus de temps | Ensemble des bénéficiaires de la RTT | Dont : › Réside à Paris et dans son agglo-mération | Dont : › Cadre | Dont : › Non cadre |
 | --- | --- | --- | --- | --- |
@@ -4332,9 +4343,9 @@ SUITE AU PASSAGE AUX 35 HEURES
 | Partir en voyage | 16 | 33 | 27 | 9 |
 | Avoir des activités créatives ou artistiques (dessin, musique, écriture, …) | 11 | 21 | 13 | 9 |
 | Vous investir dans une association | 10 | 18 | 12 | 8 |
-<!-- /tableau -->
 
-Source : CREDOC - Enquête « Conditions de vie et Aspirations des Français » – juin 2002 Champ : Salariés bénéficiant de la RTT, soit 26 % de la population Exemple de lecture : alors qu’en moyenne 47 % des salariés bénéficiaires de la RTT disent consacrer, grâce à elle, plus de temps à se reposer et à dormir, c’est le cas de 61 % des habitants de Paris et de son agglomération.
+- **Source** : CREDOC - Enquête « Conditions de vie et Aspirations des Français » – juin 2002 Champ : Salariés bénéficiant de la RTT, soit 26 % de la population Exemple de lecture : alors qu’en moyenne 47 % des salariés bénéficiaires de la RTT disent consacrer, grâce à elle, plus de temps à se reposer et à dormir, c’est le cas de 61 % des habitants de Paris et de son agglomération.
+<!-- /tableau -->
 
 B.— VERS UNE « RTT-ISATION » DE LA SOCIETE FRANÇAISE ?
 
@@ -4463,8 +4474,9 @@ En effet, les différences d’impact sur la vie quotidienne des salariés provi
 
 - l’ampleur de la modération salariale, enfin : le sentiment d’une dégradation de la vie quotidienne est d’autant plus fort que les salariés ont eu à souffrir d’un gel des salaires ou de modération salariale.
 
-<!-- tableau id=p221-t358 pages=221 unite="(en %)" -->
-BILAN DE LA RTT ET CONDITIONS DE MISE EN ŒUVRE
+<!-- tableau id=p221-t358 pages=221 -->
+- **Titre** : BILAN DE LA RTT ET CONDITIONS DE MISE EN ŒUVRE
+- **Unité** : (en %)
 
 |  | Vie quotidienne › Amélioration | Vie quotidienne › Dégradation | Vie quotidienne › Sans changement | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -4480,9 +4492,9 @@ BILAN DE LA RTT ET CONDITIONS DE MISE EN ŒUVRE
 | RTT avec modulation | 53,6 | 17 | 29,4 | 100 |
 | Journées accordées de façon régulière | 70,7 | 9,5 | 19,7 | 100 |
 | Ensemble | 59,2 | 12,8 | 28 | 100 |
-<!-- /tableau -->
 
-Lecture : 62,1 % des salariés qui ont été consultés au moment de la négociation de l’accord ont connu une amélioration de leur vie quotidienne (au travail et en dehors). Source : RTT et Modes de vie – DARES – mai 2001
+- **Lecture** : 62,1 % des salariés qui ont été consultés au moment de la négociation de l’accord ont connu une amélioration de leur vie quotidienne (au travail et en dehors). Source : RTT et Modes de vie – DARES – mai 2001
+<!-- /tableau -->
 
 Concernant la situation particulière des parents de jeunes enfants, une autre enquête de la DARES1 a mis en lumière de réelles disparités. Si 60 % des parents concernés par les 35 heures estiment que celles-ci leur ont permis de mieux concilier vie familiale et vie professionnelle, un tiers d’entre eux ont une appréciation négative sur ce point, ce qui demeure une proportion importante. Ceux qui perçoivent une amélioration passent avec leurs enfants plus de temps (jours de vacances, mercredi), et notamment les femmes qui ont des enfants de moins de douze ans.
 
@@ -4510,8 +4522,9 @@ Les difficultés de conciliation entre temps professionnel, temps familial, de l
 <!-- p. 223 -->
 <!-- entete-page: — 223 — -->
 
-<!-- tableau id=p223-t131 pages=223 unite="(en %)" -->
-JUGEMENT DES SALARIES DU PRIVE SUR LEUR TEMPS LIBERE SELON LA FORME DE LEUR RTT
+<!-- tableau id=p223-t131 pages=223 -->
+- **Titre** : JUGEMENT DES SALARIES DU PRIVE SUR LEUR TEMPS LIBERE SELON LA FORME DE LEUR RTT
+- **Unité** : (en %)
 
 |  | Par semaines de congés supplémentaires | Par jour ou ½ jour périodique | Par réduction de la durée journalière | Par combinaison entre les formes précédentes | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4520,9 +4533,9 @@ JUGEMENT DES SALARIES DU PRIVE SUR LEUR TEMPS LIBERE SELON LA FORME DE LEUR RTT
 | Ca ne change pas tant que ça | 37,46 | 31,69 | 48,17 | 41,8 | 39,16 |
 | Ce n’est pas de plus de temps libre dont j’avais besoin | 8,73 | 8,21 | 6,81 | 9,44 | 8,51 |
 | Total | 100 | 100 | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Source : Jean Viard – Le sacre du temps libre
+- **Source** : Jean Viard – Le sacre du temps libre
+<!-- /tableau -->
 
 B.— LES 35 HEURES ONT RENFORCE LES LIGNES DE FRACTURE AU SEIN DU MONDE DU TRAVAIL
 
@@ -4721,8 +4734,9 @@ La charge de travail s’est trouvée alourdie par les 35 heures, chaque catégo
 <!-- p. 236 -->
 <!-- entete-page: — 236 — -->
 
-<!-- tableau id=p236-t175 pages=236 unite="(en %)" -->
-IMPACT DES 35 HEURES
+<!-- tableau id=p236-t175 pages=236 -->
+- **Titre** : IMPACT DES 35 HEURES
+- **Unité** : (en %)
 
 |  | Très positif | Assez positif | Peu négatif | Très négatif |
 | --- | --- | --- | --- | --- |
@@ -4743,7 +4757,7 @@ IMPACT DES 35 HEURES
 | Salariés intérimaires | 11 | 37 | 29 | 10 |
 | Dirigeants | 6 | 30 | 47 | 12 |
 
-Source : La relation au travail des salariés : constat et attentes – CSA pour le syndicat des entreprises de travail temporaire (mars 2004)
+- **Source** : La relation au travail des salariés : constat et attentes – CSA pour le syndicat des entreprises de travail temporaire (mars 2004)
 <!-- /tableau -->
 
 Les 35 heures ont donc été un facteur aggravant des difficultés préexistantes. L’intensification des conditions de travail a été d’autant plus durement ressentie que les travailleurs étaient ou non formés, en bonne santé, contraints par leur vie familiale, bien placés dans la hiérarchie de l’entreprise. Pour celui qui a dû faire face à un accroissement de sa charge de travail sans bénéfice en termes de latitude horaire, voire même au contraire avec des contraintes d’organisation accrues du fait de la modulation des horaires, les 35 heures ont pu devenir source, au mieux de mécontentement, et au pire de souffrance. M. Michel Gollac a souligné que « certaines personnes vivent ainsi des situations de souffrance, mais les vivent comme des situations individuelles. En outre, elles ont beaucoup de mal à les faire reconnaître de leur hiérarchie, à les faire passer par le canal syndical, à les faire reconnaître par leurs collègues de travail qui, après tout, peuvent soutenir qu'elles sont paresseuses ou pas très compétentes, voire dépressives »1.
@@ -4831,8 +4845,9 @@ D’une part, l’impact des 35 heures sur la conciliation entre vie privée et 
 
 D’autre part, ces disparités sont encore plus fortes concernant l’impact des 35 heures sur l’évolution des conditions de travail.
 
-<!-- tableau id=p241-t340 pages=241 unite="(en %)" -->
-EVOLUTION DES CONDITIONS DE TRAVAIL SELON LE SEXE ET LA CATEGORIE SOCIOPROFESSIONNELLE
+<!-- tableau id=p241-t340 pages=241 -->
+- **Titre** : EVOLUTION DES CONDITIONS DE TRAVAIL SELON LE SEXE ET LA CATEGORIE SOCIOPROFESSIONNELLE
+- **Unité** : (en %)
 
 |  | Catégorie socioprofessionnelle | Conditions de travail › Amélioration | Conditions de travail › Sans changement | Conditions de travail › Dégradation |
 | --- | --- | --- | --- | --- |
@@ -4847,9 +4862,9 @@ EVOLUTION DES CONDITIONS DE TRAVAIL SELON LE SEXE ET LA CATEGORIE SOCIOPROFESSIO
 | › | Non qualifié | 20,9 | 43,7 | 35,4 |
 | › | Ensemble | 25,1 | 47,7 | 27,2 |
 | Ensemble |  | 26,4 | 45,6 | 28 |
-<!-- /tableau -->
 
-Lecture : 29,2 % des cadres du sexe masculin ont constaté une amélioration de leurs conditions de travail depuis la mise en œuvre de la RTT. Source : RTT et Modes de Vie - DARES
+- **Lecture** : 29,2 % des cadres du sexe masculin ont constaté une amélioration de leurs conditions de travail depuis la mise en œuvre de la RTT. Source : RTT et Modes de Vie - DARES
+<!-- /tableau -->
 
 Ainsi, bien que les femmes soient plus nombreuses que les hommes à se déclarer satisfaites des 35 heures, elles ne constituent toutefois pas un groupe homogène, et les clivages entre les différentes catégories de salariés se reproduisent au sein de la population féminine. Au-delà de la satisfaction des femmes cadres, qui étaient celles qui souffraient le plus, avant la mise en place des 35 heures, d’un manque de temps pour leur vie personnelle, demeure la déception des autres femmes salariées, et notamment des femmes non qualifiées, pour qui les 35 heures sont finalement venues introduire plus de contraintes que de souplesse, tant dans la vie au travail que dans la vie privée. Ces dernières ont en effet subi de plein fouet les contraintes de la flexibilité, qui s’est souvent soldée pour elles par une désarticulation de leurs différents temps de vie, alors même que leur temps de travail est fortement contraint par les impératifs de la vie familiale et domestique. De fait, « les femmes sont souvent déçues des nouveaux aménagements horaires et organisationnels en raison de l’accroissement des contraintes qu’impose la RTT1 ». Les propos tenus par une ancienne déléguée syndicale rencontrée par les membres de la mission à la polyclinique de Courlancy de Reims, qui regrettait que l’aménagement du temps de travail se soit finalement soldé par une augmentation de l’amplitude horaire quotidienne sans bénéfice pour les infirmières (du fait de l’augmentation de la pause à l’heure du déjeuner, non comptée dans le temps de travail), pourraient sans doute être tenus dans bien d’autres structures. En effet, la modulation du temps de travail est source d’une irrégularité particulièrement préjudiciable pour les femmes qui ont, dans leur grande majorité, même si les choses évoluent pour les jeunes générations, la charge de l’organisation de la vie familiale.
 
@@ -6311,7 +6326,7 @@ Au 31 janvier 2004, 184 des 900 entreprises interrogées avaient répondu, soit 
 L’échantillon obtenu se caractérise par une sur-représentation des activités industrielles ou de construction, présentes à 58 %, contre 27 % au niveau de la région Centre et 28 % au niveau de la France, et, logiquement, une sous-représentation des secteurs d’activité de service et commerciaux, correspondant à 42 % des réponses, contre respectivement 73 % et 77 % aux niveaux régional et national. Les résultats obtenus tendent à majorer les préoccupations des entreprises des secteurs de la construction et de l’industrie, par rapport aux secteurs du commerce et des services.
 
 <!-- tableau id=p328-t569 pages=328 -->
-En revanche, la représentation des différentes tailles d’entreprises est bien assurée. Ces entreprises comptent en moyenne 88 salariés, avec une sur-représentation des grandes et moyennes entreprises.
+- **Titre** : En revanche, la représentation des différentes tailles d’entreprises est bien assurée. Ces entreprises comptent en moyenne 88 salariés, avec une sur-représentation des grandes et moyennes entreprises.
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |

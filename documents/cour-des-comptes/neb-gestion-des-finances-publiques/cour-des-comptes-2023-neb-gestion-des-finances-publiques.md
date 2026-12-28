@@ -160,10 +160,8 @@ INTRODUCTION
 
 11
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
-
 <!-- tableau id=p011-t133 pages=11 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2023/LFI 2022 | CP | Évolution LFI 2023/LFI 2022 |
 | --- | --- | --- | --- | --- |
@@ -171,9 +169,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre c
 | Programme 218 | 1 085,93 | \+26,6% | 965,56 | \+9,1% |
 | Programme 302 | 1 610,78 | \+2,1% | 1 602,53 | \+2,4% |
 | Mission | 10 929,13 | \+9,1% | 10 536,97 | \+5,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Mission gestion des finances publiques
 
@@ -373,10 +371,8 @@ Grâce aux économies dégagées par des schémas d’emplois sous-exécutés, l
 
 L’impact budgétaire pour la mission des mesures générales du « Rendez-vous salarial 2023 » est estimé à 107,6 M€ dont 86,8 M€ hors CAS Pensions.
 
-###### Tableau n° 2 : incidence budgétaire du « Rendez-vous salarial 2023 » (en M€)
-
 <!-- tableau id=p018-t260 pages=18 -->
-Tableau n° 2 :  incidence budgétaire du « Rendez-vous salarial 2023 » (en M€)
+- **Titre** : Tableau n° 2 :  incidence budgétaire du « Rendez-vous salarial 2023 » (en M€)
 
 |  | Impact 2023 |
 | --- | --- |
@@ -386,23 +382,21 @@ Tableau n° 2 :  incidence budgétaire du « Rendez-vous salarial 2023 » (en M�
 | Reconduction de la GIPA | 20,8 |
 | Augmentation de la prise en charge des frais de transport au 1er septembre 2023 | 2,1 |
 | TOTAL | 107,6 |
-<!-- /tableau -->
 
-Source :  SG MESFIN, DGFIP et DGDDI
+- **Source** : SG MESFIN, DGFIP et DGDDI
+<!-- /tableau -->
 
 Malgré ces mesures non-budgétées, le programme 156 a pu bénéficier de deux mouvements de fongibilité asymétrique (38 M€ en juin et 16,87 M€ en décembre) pour un montant total de 54,87 M€ en AE et CP.
 
-###### Tableau n° 3 : mouvements de fongibilité asymétrique du programme 156
-
 <!-- tableau id=p018-t515 pages=18 -->
-Tableau n° 3 :  mouvements de fongibilité asymétrique du programme 156
+- **Titre** : Tableau n° 3 :  mouvements de fongibilité asymétrique du programme 156
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Montants en M€ (AE=CP) | 19,60 | 49,15 | 48,31 | 50,00 | 54,87 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Le caractère récurrent de ces opérations de fongibilité asymétrique depuis 2020, même si leur proportion reste inférieure à 1 % du titre 2, traduit une sur-budgétisation du titre 2 de ce programme qu’il conviendrait de rectifier au profit d’un rebasage des dépenses informatiques qui sont systématiquement bénéficiaires de cette fongibilité. Dans ce contexte, une réflexion sur le rebasage du titre 2 du programme 156 devrait être engagée. La DGFIP a indiqué avoir l’intention de mettre en œuvre cette recommandation de la Cour.
 
@@ -420,10 +414,8 @@ en 2023 présente une diminution de 1 004 ETP, soit 324 ETP au-delà de la cible
 
 Par rapport à la prévision en LFI, les flux de sortie observés sur la mission sont plus importants (+ 2,4 %), en dépit de départs à la retraite moins nombreux qu’anticipé (- 2 %) en lien avec la réforme des retraites mise en place par la loi de financement rectificative de la sécurité sociale du 14 avril 2023. Les entrées ont également été plus faibles que prévu (- 1,8 %) en raison du décalage des dates et des difficultés de recrutement dans des métiers en tension comme l’informatique. La suspension du contrôle budgétaire a priori des recrutements de la DGFIP en vigueur depuis 20214 n’a donc pas permis à celle-ci d’améliorer son pilotage des recrutements, alors même qu’elle fait désormais appel à un nombre conséquent de contractuels (1 418 recrutements en 2023) grâce aux possibilités offertes par la loi du 6 août 2019 de transformation de la fonction publique.
 
-###### Tableau n° 4 : schéma d’emplois de la mission Gestion des finances publiques (périmètre courant, en ETP)
-
 <!-- tableau id=p019-t371 pages=19 -->
-Tableau n° 4 :  schéma d’emplois de la mission Gestion des finances publiques (périmètre courant, en ETP)
+- **Titre** : Tableau n° 4 :  schéma d’emplois de la mission Gestion des finances publiques (périmètre courant, en ETP)
 
 | En ETP | Exécution 2021 | Exécution 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- |
@@ -431,9 +423,9 @@ Tableau n° 4 :  schéma d’emplois de la mission Gestion des finances publique
 | dont sorties pour retraite | 5 189,1 | 5 026,4 | 4 890,0 | 4 790,6 |
 | Entrées | 6 284,7 | 6 879,0 | 7 402,0 | 7 272,4 |
 | Variation des ETP (entrées moins sorties) | -1 981,2 | -1 549,1 | -680,0 | -1 004,3 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN
+- **Source** : secrétariat général du MEFSIN
+<!-- /tableau -->
 
 [^4]: 4 Arrêté du 22 décembre 2020 modifiant l'arrêté du 26 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de l'économie et des finances.
 
@@ -510,18 +502,16 @@ règlement, corrigée de l'incidence des schémas d'emplois, des mesures de tran
 
 Source : Cour des comptes
 
-###### Tableau n° 5 : écart entre plafond d’emploi et exécution sur la période 2020-2023
-
 <!-- tableau id=p021-t442 pages=21 -->
-Tableau n° 5 : écart entre plafond d’emploi et exécution sur la période 2020-2023
+- **Titre** : Tableau n° 5 : écart entre plafond d’emploi et exécution sur la période 2020-2023
 
 |  | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
 | Écart entre plafond et exécution (en ETPT) | -2 468 | -2 560 | -2 236 | -2 225 |
 | Écart en % | -2,0% | -2,1% | -1,9% | -1,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### C - Des dépenses de fonctionnement en forte augmentation
 
@@ -593,10 +583,8 @@ Les crédits d’investissement (titre 5) étaient passés de 176,84 M€ en LFI
 
 En 2023, la sous-consommation des crédits de paiement par rapport à la LFI résulte du programme 218 à concurrence de 21,2 M€ et du programme 302 à concurrence de 29,6 M€, tandis qu’elle n’est que de 0,7 M€ sur le programme 156.
 
-###### Tableau n° 6 : crédits de paiement en investissement (titre 5), en M€
-
 <!-- tableau id=p023-t576 pages=23 -->
-Tableau n° 6 : crédits de paiement en investissement (titre 5), en M€
+- **Titre** : Tableau n° 6 : crédits de paiement en investissement (titre 5), en M€
 
 | Programme | LFI 2023 | Exécution 2023 (CP) | Écart (M€) | Écart % |
 | --- | --- | --- | --- | --- |
@@ -604,9 +592,9 @@ Tableau n° 6 : crédits de paiement en investissement (titre 5), en M€
 | P 302 | 57,15 | 27,55 | - 29,55 | - 52 % |
 | P 218 | 49,63 | 28,43 | - 21,20 | - 43 % |
 | Total de la mission | 243,26 | 191,86 | - 51,40 | - 21 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En revanche, la sous-consommation en autorisations d’engagement est très marquée en 2023, avec 247 M€ engagés pour 330 M€ ouverts, soit une sous-consommation de 83 M€.
 
@@ -645,10 +633,8 @@ En 2023, les charges à payer connaissent une augmentation contenue (+ 9 M€) t
 
 Les charges à payer, qui résultent des engagements ayant donné lieu à la constatation du service fait avant le 31 décembre 2023 mais pas à mandatement, s’élèvent à 83,7 M€ fin 2023 (+ 9 M€ par rapport à celles constatées fin 2022). Leur hausse est portée pour moitié par le programme 156 comme en 2022 (opérations informatiques, difficultés de facturation rencontrées par certains fournisseurs). Le secrétariat général qui, l’an dernier, souhaitait réduire les charges à payer enregistre une forte progression de cette année (+ 28 %), ce qui accentue leur poids au sein des crédits ouverts sur le programme 218 (5 % des crédits hors titre 2 ouverts en LFI pour 2024).
 
-###### Tableau n° 7 : charges à payer par programme (en M€)
-
 <!-- tableau id=p025-t389 pages=25 -->
-Tableau n° 7 :  charges à payer par programme (en M€)
+- **Titre** : Tableau n° 7 :  charges à payer par programme (en M€)
 
 | Programme | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -656,16 +642,14 @@ Tableau n° 7 :  charges à payer par programme (en M€)
 | P 218 | 24,7 | 22 | 22,6 | 22,1 | 20,2 | 25,8 |
 | P 302 | 14,6 | 13,5 | 17,5 | 12 | 10,7 | 13,8 |
 | Total de la mission | 65,3 | 60 | 76,6 | 73,7 | 74,7 | 83,7 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN
+- **Source** : secrétariat général du MEFSIN
+<!-- /tableau -->
 
 Les restes à payer, qui résultent des engagements non couverts par des paiements en fin d’exercice, ont augmenté de 238 M€ entre 2022 et 2023, pour atteindre 1 454,1 M€. Leur hausse relève à 80 % de la progression des restes à payer sur le programme 156 en conséquence des marchés informatiques et immobiliers, ainsi que pour les fluides. Les autres programmes enregistrent aussi des hausses liées à des marchés pluriannuels tels que le renouvellement des marchés de fluides ou la location de deux hélicoptères aux Antilles.
 
-###### Tableau n° 8 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p025-t632 pages=25 -->
-Tableau n° 8 :  restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 8 :  restes à payer en fin d’exercice (en M€)
 
 | Programme | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -673,9 +657,9 @@ Tableau n° 8 :  restes à payer en fin d’exercice (en M€)
 | P 218 | 301,5 | 301,7 | 295,9 | 283,2 | 276,3 | 301,8 |
 | P 302 | 139,1 | 166,8 | 174,9 | 169,9 | 185,3 | 208,8 |
 | Total de la mission | 901,1 | 1 002,8 | 1 085,8 | 1 128,3 | 1 216,1 | 1 454,1 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN
+- **Source** : secrétariat général du MEFSIN
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -695,7 +679,7 @@ Conformément aux recommandations de la Cour, le secrétariat général du minis
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 <!-- tableau id=p027-t069 pages=27 -->
-27
+- **Titre** : 27
 
 |  |
 | --- |
@@ -714,10 +698,8 @@ Le programme 156, dont le responsable est la directrice générale des finances 
 
 Les dépenses du programme 156 s’élèvent à 7,87 Md€ en CP en 2023 (+ 2,9 % par rapport à 2022) et à 8,06 Md€ en AE (+ 4,3 %). Elles se décomposent en 6,69 Md€ de crédits de titre 2 (+ 1,1 %) et 1,18 Md€ de crédits hors titre 2 (+ 14,7 %), dont 1,05 Md€ de dépenses de fonctionnement (+ 12,46 %).
 
-###### Tableau n° 9 : évolution des dépenses du programme 156 – exécution (M€ en CP)
-
 <!-- tableau id=p029-t484 pages=29 -->
-Tableau n° 9 : évolution des dépenses du programme 156 – exécution (M€ en CP)
+- **Titre** : Tableau n° 9 : évolution des dépenses du programme 156 – exécution (M€ en CP)
 
 |  | Exécution 2022 | Exécution 2023 | Écart (M€) | Écart (%) |
 | --- | --- | --- | --- | --- |
@@ -728,9 +710,9 @@ Tableau n° 9 : évolution des dépenses du programme 156 – exécution (M€ e
 | titre 5 | 98,64 | 133,66 | \+ 35,02 | \+ 35,50 |
 | titre 6 | 0,55 | 1,25 | \+ 0,7 | \+ 127,27 |
 | TOTAL P 156 | 7 648,11 | 7 870,46 | \+ 222,35 | \+ 2,91 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN
+- **Source** : secrétariat général du MEFSIN
+<!-- /tableau -->
 
 En 2022, tous les titres de dépenses avaient été sur-exécutés par rapport à la prévision initiale (7,55 Md€ en CP), en raison notamment des mesures générales et catégorielles de rémunération adoptées en gestion et des grands chantiers de transformation territoriale et informatique menés par la direction. Suite au rebasage des crédits, tous les titres de dépenses6 sont au contraire en sous-exécution par rapport à la LFI en 2023 (7,97 Md€ en CP), le taux de consommation des crédits de paiements s’élevant à 98,7 %.
 
@@ -833,10 +815,8 @@ Le tableau de suivi des grands projets de la DGFiP pour 2023 fait apparaître un
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 10 : évolution des coûts et délais des principaux projets informatiques de la DGFiP12
-
 <!-- tableau id=p034-t146 pages=34 -->
-Tableau n° 10 :  évolution des coûts et délais des principaux projets informatiques de la DGFiP12
+- **Titre** : Tableau n° 10 :  évolution des coûts et délais des principaux projets informatiques de la DGFiP12
 
 | Nom du projet | Coût complet (M€) › Référence validée DINUM | Coût complet (M€) › Actua-lisation | Coût complet (M€) › Variation (%) | Durée totale (mois) › Référence DINUM | Durée totale (mois) › Actua-lisation | Durée totale (mois) › Variation (%) | Calendrier › Début | Calendrier › Fin estimée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -851,9 +831,9 @@ Tableau n° 10 :  évolution des coûts et délais des principaux projets inform
 | Foncier innovant | 29,9 | 34,2 | 14% | 36 | 39 | 8% | novembre-20 | février-24 |
 | Ciblage de la fraude et valorisation requêtes | 27,6 | 34,5 | 25% | 115 | 114 | -1% | juillet-13 | décembre-22 |
 | TOTAL | 419,4 | 486,5 |  | 639 | 631 |  |  |  |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Déjà identifiés par la Cour en 201913, ces dépassements ont été soulignés à nouveau dans un rapport de l’Inspection générale des finances sur le COM de la DGFiP14.
 
@@ -943,25 +923,23 @@ Les effectifs identifiés au sein de la DGDDI se sont élevés à 494 ETP. Les b
 
 Cependant, la DGDDI doit faire face à des désistements de ses agents qui ne suivent pas leurs missions une fois transférées et continuent de peser sur la masse salariale du programme 302 alors que les crédits de personnel ont été transférés. La DGDDI précise à cet égard que les agents sont redéployés sur d’autres missions.
 
-###### Tableau n° 11 : chronique des transferts d’effectifs à la DGFiP au titre des missions fiscales
-
 <!-- tableau id=p038-t335 pages=38 -->
-Tableau n° 11 :  chronique des transferts d’effectifs à la DGFiP au titre des missions fiscales
+- **Titre** : Tableau n° 11 :  chronique des transferts d’effectifs à la DGFiP au titre des missions fiscales
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | ETP | -144 | -35 | -52 | -108 | -11 | -350 |
 | Titre 2 (en M€) | -9,68 | -2,14 | -3,24 |  |  |  |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 Pour 2023, la loi de finances a limité les transferts aux seules amendes judiciaires, avec prise d’effet au 1er avril 2023. Elle prévoit également, en matière de TICPE, une gestion partagée de la taxe entre les deux administrations, avec report du transfert au 1er janvier 2025.
 
 Le transfert du recouvrement des contributions indirectes a été réalisé le 1er janvier 2024, mais il n’inclura pas la gestion des garanties, qui reste dans le domaine de compétence des services de la DGDDI. Par dérogation, la DGDDI reste également compétente dans certains cas limitativement énumérés.
 
 <!-- tableau id=p038-t536 pages=38 -->
-Le calendrier des transferts prévu par les lois de finances est le suivant :
+- **Titre** : Le calendrier des transferts prévu par les lois de finances est le suivant :
 
 | Taxes déjà transférées |  | Année |
 | --- | --- | --- |
@@ -1021,10 +999,8 @@ Les dépenses pour 2023 au titre du nouveau protocole s’élèvent à 25,1 M€
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 12 : aides en faveur des buralistes (Me)
-
 <!-- tableau id=p040-t138 pages=40 -->
-Tableau n° 12 :  aides en faveur des buralistes (Me)
+- **Titre** : Tableau n° 12 :  aides en faveur des buralistes (Me)
 
 | Protocole 2018-2022 | LFI 2023 › AE=CP | Exécution 2023 › AE | Exécution 2023 › CP |
 | --- | --- | --- | --- |
@@ -1035,9 +1011,9 @@ Tableau n° 12 :  aides en faveur des buralistes (Me)
 | Indemnité de fin d'activité | 1,2 | 0,28 | 0,28 |
 | Dispositif d’appui à la reprise d’activité | 0 | 3,2 | 3,2 |
 | Total | 25,3 | 25,13 | 18,83 |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 En sus de ces aides, la DGFiP verse aux buralistes des remises pour la vente de timbres fiscaux à hauteur de 20 M€ et finance via un marché avec les buralistes le « paiement de proximité » à hauteur de 13 M€ en 2023, auxquels s’ajoutent 3 M€ d’aide exceptionnelle suite aux violences urbaines de l’été 2023.
 
@@ -1207,19 +1183,17 @@ La seconde dépense fiscale (DF n° 710109 « Exclusion de la base d’impositio
 
 Le coût estimé à 95 M€ jusqu’au PLF 2023 a brusquement été revu à 25 M€ pour 2022 sans explication ni modification législative. La Cour demandait l’an dernier une fiabilisation du mode de calcul. La forte révision en 2023 de son coût devra être expliquée dans les documents budgétaires.
 
-###### Tableau n° 13 : coût budgétaire des dépenses fiscales rattachées à la mission 2021-2024 (M€)
-
 <!-- tableau id=p048-t250 pages=48 -->
-Tableau n° 13 :  coût budgétaire des dépenses fiscales rattachées à la mission 2021-2024 (M€)
+- **Titre** : Tableau n° 13 :  coût budgétaire des dépenses fiscales rattachées à la mission 2021-2024 (M€)
 
 | Dépense fiscale | Objectif | Réalisation 2021 | Réalisation 2022 | Prévision 2023 PLF2023 | Prévision 2023 PLF2024 | Prévision 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | DF 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréée | Orienter certains contribuables vers les centres de gestion ou une association agréée (art. 199 quater B du CGI) | 112 | 122 | 123 | 126 | 126 |
 | DF 710109 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion | Exclure de la base d’imposition de la TVA les marges commerciales postérieures à la fabrication ou à l’importation des tabacs manufacturés dans les départements d’outre-mer (art. 298 sexdecies du CGI) | 90 | 25 | 95 | 25 | 25 |
 | TOTAL |  | 202 | 147 | 218 | 151 | 151 |
-<!-- /tableau -->
 
-Source : annexes au PLF 2023 et 2024, Évaluation des voies et moyens (tome 2)
+- **Source** : annexes au PLF 2023 et 2024, Évaluation des voies et moyens (tome 2)
+<!-- /tableau -->
 
 ### II - Le financement des programmes de la mission par les différents fonds et plans
 
@@ -1308,10 +1282,8 @@ ANNEXES
 
 53
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p053-t143 pages=53 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

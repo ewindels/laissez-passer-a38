@@ -25,13 +25,11 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 2 -->
 
 # Som­ maire
 
 <!-- p. 3 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 3 -->
 
 ###### L’Assurance retraite, aux côtés des assurés
 
@@ -48,13 +46,11 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 4 -->
 
 L’Assurance retraite, aux côtés des assurés tout au long de leur vie
 
 <!-- p. 5 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 5 -->
 
 ##### Début de la carrière professionnelle
 
@@ -66,7 +62,6 @@ Premier emploi
 
 <!-- p. 6 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 6 -->
 
 ##### Milieu de la carrière professionnelle
 
@@ -96,7 +91,6 @@ Si, un jour, je constate que certaines périodes de ma carrière n’apparaissen
 
 <!-- p. 7 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 7 -->
 
 ##### Fin de la carrière professionnelle
 
@@ -131,13 +125,11 @@ Je vais être hospitalisé ou je suis confronté à un événement de vie diffic
 Je remplis un formulaire de demande d’aide téléchargeable sur www.lassuranceretraite.fr.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 # L’Assurance retraite
 
 <!-- p. 9 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 9 -->
 
 Le réseau de l’Assurance retraite est constitué de la Caisse nationale, des 15 caisses d’assurance retraite et de la santé au travail (Carsat), des quatre caisses générales de Sécurité sociale (CGSS) dans les départements d’Outre-mer et de la caisse de Sécurité sociale (CSSM) de Mayotte.
 
@@ -150,13 +142,11 @@ En Île-de-France, la Caisse nationale de l’Assurance retraite tient le rôle 
 ###### Organiser et gérer la retraite du régime général de la Sécurité sociale. »
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 # Re-gards croisés
 
 <!-- p. 11 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Regards croisés Retour sommaire -->
-<!-- pied-page: 11 -->
 
 Comment qualifier l’année 2025 pour l’Assurance retraite ?
 
@@ -182,7 +172,6 @@ Renaud VILLARD, directeur général de la Caisse nationale de l’Assurance retr
 
 <!-- p. 12 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Regards croisés Retour sommaire -->
-<!-- pied-page: 12 -->
 
 Éric BLACHON : « Cette réussite montre aussi que l’on ne peut pas durablement demander à un service public de faire toujours plus avec moins. Le dialogue avec l’État a permis de réaffirmer cette réalité : pour garantir un service de qualité, il faut des moyens à la hauteur des missions, notamment pour accompagner les publics les plus fragiles. »
 
@@ -196,7 +185,6 @@ Pour les 80 ans de la Sécurité sociale, l’Assurance retraite réaffirme son 
 
 <!-- p. 13 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Regards croisés Retour sommaire -->
-<!-- pied-page: 13 -->
 
 Nous voulons être présents à chaque étape du parcours des assurés, avec des services plus simples, plus lisibles et plus fiables. »
 
@@ -215,19 +203,16 @@ Renaud VILLARD : « Continuer à progresser, sans relâcher l’exigence et en
 Éric BLACHON : « Notre priorité reste la même : garantir un service public de qualité, accessible à tous. Dans un contexte de transformation et d’incertitude, maintenir cette exigence de proximité, d’écoute et de fiabilité est essentiel. Alors que s’achève la mandature débutée en 2022, ces quatre années consacrées à la fonction de Président du conseil d’administration de la Cnav ont constitué pour moi autant de moments riches en échanges et débats d’idées. Je tiens à saluer l’engagement des administratrices et administrateurs et, bien entendu, de l’ensemble des équipes de la Caisse nationale et du réseau des Carsat. Je suivrai avec un grand intérêt l’évolution de notre institution. »
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 1 Performance : sécuriser et moderniser le cœur de mission
 
 <!-- p. 15 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 15 -->
 
 Après plusieurs années de transformation profonde, liées à la mise en place de la réforme des retraites de 2023, mais aussi au mouvement de modernisation sans précédent des outils et des pratiques internes, l’Assurance retraite est entrée en 2025 dans une phase de stabilisation, dont les enjeux sont considérables : assurer un fonctionnement optimal et tirer parti des évolutions technologiques pour améliorer la conduite de notre mission. Le tout en portant une attention renforcée au maintien de la proximité et de l’accessibilité de nos services aux usagers. La performance au service de l’intérêt général.
 
 <!-- p. 16 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 -->
-<!-- pied-page: 16 -->
 
 Retour sommaire
 
@@ -259,7 +244,6 @@ attributions d’Aspa
 
 <!-- p. 17 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 -->
-<!-- pied-page: 17 -->
 
 Retour sommaire Retour sommaire
 
@@ -286,13 +270,11 @@ de consultations des derniers paiements en ligne
 [^1]: [1] Baromètre Moaï pour l’Assurance retraite 2025
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 Paola, téléconseillère technique
 
 <!-- p. 19 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 19 -->
 
 ### Absorber la réforme et stabiliser la production
 
@@ -300,7 +282,6 @@ Première année pleine de mise en œuvre de la réforme des retraites, 2025 ren
 
 <!-- p. 20 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 20 -->
 
 Le réseau au rendez-vous des départs en retraite
 
@@ -316,7 +297,6 @@ La Commission de recours amiable du Conseil d’administration de la Caisse nati
 
 <!-- p. 21 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 21 -->
 
 ##### 874 000 dossiers ont été traités au cours de l’année, soit 100 000 de plus qu’en 2024
 
@@ -326,7 +306,6 @@ Soizic, technicienne conseil contrôle
 
 <!-- p. 22 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 22 -->
 
 Une simplification progressive des processus
 
@@ -346,7 +325,6 @@ L’Assurance retraite a revu et simplifié ses méthodes de mise en paiement, a
 
 <!-- p. 23 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 -->
-<!-- pied-page: 23 -->
 
 Retour sommaire Retour sommaire
 
@@ -362,7 +340,6 @@ ont pu bénéficier d’un rendez-vous
 
 <!-- p. 24 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 24 -->
 
 Une semaine d’information pour les travailleurs indépendants
 
@@ -370,7 +347,6 @@ Du lundi 17 au samedi 22 novembre 2025, l’Assurance retraite, la Cipav (Caisse
 
 <!-- p. 25 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 25 -->
 
 Des pratiques harmonisées : l’exemple de l’Outre-mer
 
@@ -386,7 +362,6 @@ Identifié comme un point d’attention prioritaire par les caisses ultramarines
 
 <!-- p. 27 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 27 -->
 
 ### Simplifier les parcours et sécuriser les données
 
@@ -394,7 +369,6 @@ L’Assurance retraite poursuit la modernisation de ses systèmes et infrastruct
 
 <!-- p. 28 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 28 -->
 
 De nouveaux services en ligne au bénéfice des assurés
 
@@ -414,7 +388,6 @@ L’Assurance retraite a poursuivi en 2025 une transformation profonde de son mo
 
 <!-- p. 29 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 29 -->
 
 RGCU : vers une couverture complète des régimes
 
@@ -422,7 +395,6 @@ Mis en production en 2020, le RGCU poursuit son déploiement. Nouvelle vague d�
 
 <!-- p. 30 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 30 -->
 
 En 2025, le service « Compléter ma carrière et déclarer mes enfants » a été ouvert aux assurés de moins de 55 ans, avec la possibilité de déclarer l’ensemble des éléments de carrière susceptibles d’ouvrir des droits à la retraite (activités salariées et non salariées, périodes validées dans d’autres régimes, périodes effectuées à l’étranger, etc.). Plus de 30 000 opérations ont ainsi été réalisées directement par les assurés en 2025. Ce service a également été ouvert aux demandeurs d’emploi de plus de 55 ans indemnisés par France Travail, facilitant ainsi la mise à jour de leurs droits et la délivrance des attestations qu’ils doivent produire afin de maintenir le versement de leur indemnité chômage (plus de 2 000 démarches en ligne enregistrées en 2025, soit plus de 20 % du total des attestations fournies). L’ouverture plus large à d’autres publics, en particulier les plus de 55 ans, se poursuivra en 2026.
 
@@ -434,7 +406,6 @@ C’est dans cet esprit qu’en 2025, le nouveau référentiel national LIFA (de
 
 <!-- p. 31 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 31 -->
 
 Renforcement de l’accessibilité numérique
 
@@ -456,7 +427,6 @@ Depuis 2025, les personnes sourdes et malentendantes ont accès à un service d�
 
 <!-- p. 32 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 32 -->
 
 Flora, UX designer au studio de création numérique
 
@@ -464,7 +434,6 @@ Camille, Lead Design System Castor au studio de création numérique
 
 <!-- p. 33 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 33 -->
 
 Une expérience utilisateur plus homogène
 
@@ -478,7 +447,6 @@ Depuis 2023, la Caisse nationale de l’Assurance retraite a lancé des travaux 
 
 <!-- p. 34 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 34 -->
 
 Plusieurs pistes d’optimisation basées sur l’IAG sont en cours :
 
@@ -494,7 +462,6 @@ Plusieurs pistes d’optimisation basées sur l’IAG sont en cours :
 
 <!-- p. 35 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 35 -->
 
 La cybersécurité, priorité stratégique
 
@@ -505,13 +472,11 @@ Le niveau de risque de cyberattaque est resté élevé en 2025 dans un contexte 
 Thomas, expert sécurité
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Clémence, responsable d’agence
 
 <!-- p. 37 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 37 -->
 
 Éclairer la décision publique, mieux connaître nos assurés et informer efficacement
 
@@ -519,7 +484,6 @@ Capitalisant sur la richesse des informations dont elle est détentrice et sur l
 
 <!-- p. 38 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 38 -->
 
 Des analyses renforcées pour mieux éclairer la décision publique
 
@@ -539,7 +503,6 @@ La Celav est la commission du conseil d’administration de l’Assurance retrai
 
 <!-- p. 39 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 39 -->
 
 Un site de référence sur les statistiques retraite et la recherche sur le vieillissement
 
@@ -555,7 +518,6 @@ Le 1er décembre 2025, le colloque annuel du Conseil d’orientation des retrait
 
 <!-- p. 40 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 40 -->
 
 Accessible au grand public, ce site reflète aussi les travaux réalisés par l’Unité de recherche sur le vieillissement (URV) de la Caisse nationale de l’Assurance retraite, qui édite deux revues scientifiques :
 
@@ -573,7 +535,6 @@ ELVIS nuance la notion de « fracture numérique » : 69 % des plus de 60 an
 
 <!-- p. 41 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 41 -->
 
 Poursuite du projet Hilauseniors
 
@@ -583,7 +544,6 @@ Le principe : trois enquêtes réalisées auprès d’un panel de 15 000 retr
 
 <!-- p. 42 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 42 -->
 
 Analyser les retours d’expérience des assurés pour progresser
 
@@ -603,7 +563,6 @@ Elle s’est ainsi adressée à eux dès l’annonce - faite par le Premier mini
 
 <!-- p. 43 -->
 <!-- entete-page: Performance : sécuriser et moderniser le cœur de mission RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Retour sommaire -->
-<!-- pied-page: 43 -->
 
 ##### Plus de 90 millions de visites sur le site internet www.lassuranceretraite.fr en 2025. »
 
@@ -618,19 +577,16 @@ Priorité croissante des pouvoirs publics, la lutte contre la désinformation et
 Une campagne de communication pour lutter contre la désinformation
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 2 Accompa­ gnement : prévenir et agir dans la durée
 
 <!-- p. 45 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 45 -->
 
 Le vieillissement démographique est en passe de modifier durablement le visage de la France : dès 2030, les plus de 60 ans seront - pour la première fois – plus nombreux que les moins de 15 ans. Ce basculement générationnel va s’accélérer, avec une augmentation des plus de 80 ans d’environ 300 000 personnes chaque année. L’arrivée au grand âge des générations du baby-boom pose ainsi plus que jamais le défi d’améliorer l’espérance de vie en bonne santé. Dans ce contexte, l’Assurance retraite affirme son rôle d’acteur pivot du bien vieillir, en lien étroit avec l’ensemble des partenaires de l’autonomie. Un engagement qui repose sur une organisation tout entière animée par sa mission d’intérêt général, elle-même traversée par des évolutions importantes liées aux mutations du travail.
 
 <!-- p. 46 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée -->
-<!-- pied-page: 46 -->
 
 Retour sommaire Retour sommaire
 
@@ -650,7 +606,6 @@ ont choisi un programme centré sur la mémoire
 
 <!-- p. 47 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée -->
-<!-- pied-page: 47 -->
 
 Retour sommaire Retour sommaire
 
@@ -672,7 +627,6 @@ d’un dispositif d’assistance et de sécurité à domicile
 
 <!-- p. 48 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée -->
-<!-- pied-page: 48 -->
 
 Retour sommaire Retour sommaire
 
@@ -696,7 +650,6 @@ ont un revenu inférieur à 1 427 €
 
 <!-- p. 49 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée -->
-<!-- pied-page: 49 -->
 
 Retour sommaire Retour sommaire
 
@@ -726,7 +679,6 @@ habitats intermédiaires financés par des prêts sans intérêt pour un montant
 
 <!-- p. 51 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 51 -->
 
 ### Accompagner la vie à la retraite, prévenir la perte d’autonomie
 
@@ -736,7 +688,6 @@ En cohérence avec la loi du 8 avril 2024 portant mesures pour bâtir la sociét
 
 <!-- p. 52 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 52 -->
 
 Renforcer le plan d’aides à destination des plus fragiles
 
@@ -754,7 +705,6 @@ Brochure destinée aux coordonnateurs des plans d'aides OSCAR
 
 <!-- p. 53 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 53 -->
 
 ##### Consolider l’autonomie et les capacités des bénéficiaires
 
@@ -772,7 +722,6 @@ Issu de la loi « Bien vieillir » de 2024, le Service public départemental d
 
 <!-- p. 54 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 54 -->
 
 Cette démarche d’évaluation pour tous offre un temps d’écoute, de repérage des fragilités et d’orientation vers des réponses adaptées, y compris lorsque la situation ne relève pas d’un plan d’aides OSCAR. Pour accompagner cette évolution, une cartographie des aides, services et accompagnements mobilisables a été communiquée aux structures évaluatrices mandatées par l’Assurance retraite. Parmi les dispositifs proposés figurent notamment MaPrimeAdapt’, MaPrimeRénov’, Mon soutien psy ou encore les actions de prévention de l’interrégime « Pour bien vieillir ».
 
@@ -780,7 +729,6 @@ Déployée en 2025 dans plusieurs territoires pilotes de chaque région, cette o
 
 <!-- p. 55 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 55 -->
 
 Soutenir le financement de solutions d’habitat intermédiaire
 
@@ -792,7 +740,6 @@ Encourager une approche encore plus préventive du bien-vieillir. »
 
 <!-- p. 56 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 56 -->
 
 ##### Icope a franchi le cap symbolique des 100 000 participants. »
 
@@ -810,7 +757,6 @@ ICOPE est un programme qui s’adresse à toute personne de 60 ans qui souhaite 
 
 <!-- p. 57 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 57 -->
 
 ###### La démarche RADAR vise à identifier les assurés, à les informer et à les accompagner pour qu’ils puissent faire valoir leurs droits. »
 
@@ -826,7 +772,6 @@ Suivant le même principe, une campagne de détection du non-recours à l’Aspa
 
 <!-- p. 59 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 59 -->
 
 ### Renforcer les coopérations au service des assurés
 
@@ -834,7 +779,6 @@ Qu’il s’agisse de coordination des expertises ou de mutualisation des effort
 
 <!-- p. 60 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 60 -->
 
 Une dynamique de coopération via de nombreux acteurs
 
@@ -846,7 +790,6 @@ Cette dynamique de coopération couvre l’écosystème des retraites via l’in
 
 <!-- p. 61 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 61 -->
 
 L’interrégime du bien-vieillir continue de s’élargir
 
@@ -862,7 +805,6 @@ Réunissant une dizaine de futurs ou jeunes retraités, les ateliers « Bienven
 
 <!-- p. 62 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 62 -->
 
 Des référents vieillissement dans les centres sociaux
 
@@ -876,7 +818,6 @@ Pour soutenir leurs interventions, l’Assurance retraite développe des accompa
 
 <!-- p. 63 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 63 -->
 
 Nos partenaires au-delà des frontières
 
@@ -893,13 +834,11 @@ Les Journées internationales d’information retraite
 Des Journées internationales d’information retraite (JIIR) sont organisées chaque année à destination des assurés ayant travaillé à l’étranger, afin de leur fournir un accompagnement personnalisé et de faciliter le traitement de leurs dossiers retraite. En 2025, huit caisses régionales ont organisé des JIIR (Île-de-France, Alsace-Moselle, Aquitaine, Bourgogne– Franche-Comté, Hauts-de-France, Pays de la Loire, Nord-Est, et Rhône-Alpes) en collaboration avec les régimes de retraite de Belgique, des Pays-Bas, d’Allemagne, du Luxembourg, de Suisse, d’Espagne, d’Italie, des États-Unis et du Portugal.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 Mélodie, référente administration et paie
 
 <!-- p. 65 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 65 -->
 
 ### Consolider un modèle d’organisation fondé sur la capacité d’adaptation et l’écoute sociale
 
@@ -907,7 +846,6 @@ Transition démographique, énergétique, écologique ou numérique : face aux 
 
 <!-- p. 66 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 66 -->
 
 Cet engagement passe par une écoute continue des femmes et des hommes du réseau, sur les sujets liés à la santé et à la qualité de vie et des conditions de travail, à l’équilibre des temps de vie et à la recherche de sens et d’épanouissement. Dans cette perspective, l’Assurance retraite confirme son attachement à la personnalisation de organisations du travail et s’engage durablement sur la voie du télétravail raisonné et responsabilisant.
 
@@ -923,7 +861,6 @@ En 2025, 208 salariés ayant moins de six mois d’ancienneté ont été interro
 
 <!-- p. 67 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 67 -->
 
 En 2025, un nouvel accord sur le don de jours a été adopté à l’unanimité. »
 
@@ -939,7 +876,6 @@ En 2025, un nouvel accord sur le don de jours a été adopté à l’unanimité.
 
 <!-- p. 68 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 68 -->
 
 ###### Le télétravail est devenu une composante durable de l’organisation du travail. »
 
@@ -953,7 +889,6 @@ En 2025, 88 % des collaborateurs et collaboratrices ont pratiqué le télétrav
 
 <!-- p. 69 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Accompagnement : prévenir et agir dans la durée Retour sommaire -->
-<!-- pied-page: 69 -->
 
 Installer durablement la semaine en quatre jours
 
@@ -966,19 +901,16 @@ La Caisse nationale de l’Assurance retraite distinguée pour la qualité de so
 Le 2 octobre 2025, la Caisse nationale de l’Assurance retraite a reçu le Trophée du Dialogue social 2025, décerné par le groupe RH&M. Cette distinction récompense la qualité du dialogue social au sein de l’organisme et sa capacité à faire émerger des accords innovants sur les nouvelles formes de travail, la qualité de vie au travail ou encore l’accompagnement des salariés. Elle vient saluer une démarche fondée sur l’écoute, la négociation et la recherche de solutions partagées face aux évolutions du travail et aux attentes du personnel.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 3 Sobriété : transformer l’institution pour durer
 
 <!-- p. 71 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 71 -->
 
 Bâtie sur les principes de solidarité et de responsabilité sociétale des organisations (RSO), l’Assurance retraite poursuit une politique de sobriété affirmée. Celle-ci s’inscrit dans une logique de performance globale conciliant soutenabilité financière, transition écologique et intégration des enjeux sociétaux. Cette transformation irrigue la prise de décision à tous les niveaux de l’organisation et dans tous les domaines, qu’il s’agisse de gestion financière, d’empreinte immobilière ou de développement des équipes, afin d’améliorer durablement l’efficience et la qualité du service rendu aux assurés.
 
 <!-- p. 72 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer -->
-<!-- pied-page: 72 -->
 
 Retour sommaire Retour sommaire
 
@@ -996,7 +928,6 @@ contrats pro/apprentissage
 
 <!-- p. 73 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer -->
-<!-- pied-page: 73 -->
 
 Retour sommaire Retour sommaire
 
@@ -1019,13 +950,11 @@ de collaborateurs en situation de handicap (données 2024)
 ## Index égalité femmes/hommes 95/100
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 Fode, conseiller retraite
 
 <!-- p. 75 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 75 -->
 
 ### Faire évoluer les pratiques managériales et RH
 
@@ -1033,7 +962,6 @@ Avec plus de 2 000 recrutements dans le réseau en 2025, le renouvellement gé
 
 <!-- p. 76 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 76 -->
 
 Nouvelle classification des emplois et refonte de la politique salariale
 
@@ -1053,7 +981,6 @@ La mutualisation des moyens, la simplification des flux d’information et des c
 
 <!-- p. 77 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 77 -->
 
 Lancement d’un programme de transformation managériale
 
@@ -1073,7 +1000,6 @@ En 2025 67 % des salariés de l’Assurance retraite Caisse nationale ont bén�
 
 <!-- p. 78 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 78 -->
 
 En 2025, l’Assurance retraite a également renforcé l’accompagnement des agents de direction en structurant des dispositifs de soutien à leurs parcours professionnels et en développant leurs pratiques managériales, notamment à travers le parcours de formation au management de la performance durable.
 
@@ -1089,20 +1015,17 @@ En 2025, un processus d’auto-diagnostic a été mené par l’ensemble des Car
 
 <!-- p. 79 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 79 -->
 
 Sérieux ?
 
 Lancée en 2024 pour encourager une réflexion collective sur notre rapport à la diversité, la websérie participative « Sérieux ? » a été reconduite en 2025 avec le tournage d’une deuxième saison dans les Carsat Hauts-de-France et Centre-Val-de-Loire. Remarques inappropriées ou gestes déplacés : chaque épisode se réfère à une situation réelle, tirée de témoignages de collaborateurs et collaboratrices, et interpelle sur les microagressions pouvant être vécues au quotidien.
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 Adeline, Tiphaine, Anaïs et Aurélie, salariées à Tours
 
 <!-- p. 81 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 81 -->
 
 ### Piloter avec rigueur dans un contexte contraint
 
@@ -1110,7 +1033,6 @@ L’amélioration du modèle de production de l’Assurance retraite repose sur 
 
 <!-- p. 82 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 82 -->
 
 Maîtriser nos coûts de fonctionnement
 
@@ -1132,7 +1054,6 @@ L’optimisation budgétaire concerne toutes les dépenses de l’Assurance retr
 
 <!-- p. 83 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 83 -->
 
 le système de management intégré (SMI) de l’Assurance retraite est en voie de finalisation. Concrètement, il s’agit d’un outil de pilotage centralisé, déployé au niveau local et national. Il est doté de tableaux de bord qui facilitent le suivi et le repérage des écarts de performance. Au total, 15 grands domaines d’activité font l’objet d’un référentiel national de performance (ressources humaines, systèmes d’information, achat et logistique, gestion des flux, droits à la retraite...). L’essentiel de ces référentiels sont déployés ou en cours de rédaction à la fin 2025.
 
@@ -1157,13 +1078,11 @@ L’année 2025 confirme la montée en puissance de la lutte contre la fraude av
 - des outils de ciblage performants et un renforcement des contrôles à l’international, notamment grâce à la biométrie et aux coopérations consulaires.
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 Pauline et Pascal, responsables des ressources humaines (site de Tours)
 
 <!-- p. 85 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 85 -->
 
 ### Adapter l’organisation aux enjeux RSO (responsabilité sociétale des organisations)
 
@@ -1171,7 +1090,6 @@ La transformation de l’Assurance retraite passe par l’adaptation continue au
 
 <!-- p. 86 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 86 -->
 
 Une stratégie RSO aux applications concrètes
 
@@ -1191,7 +1109,6 @@ Sur le plan fonctionnel, la transformation immobilière embarque également les 
 
 <!-- p. 87 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 87 -->
 
 ##### Réduire la consommation énergétique du réseau. »
 
@@ -1203,7 +1120,6 @@ Ces réhabilitations ont contribué à réduire la consommation énergétique du
 
 <!-- p. 88 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 88 -->
 
 Une réduction globale et durable de l’empreinte carbone
 
@@ -1229,7 +1145,6 @@ La stratégie RSO de l’Assurance retraite utilise Perl’s (Plan d’éco-resp
 
 <!-- p. 89 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Sobriété : transformer l’institution pour durer Retour sommaire -->
-<!-- pied-page: 89 -->
 
 Un engagement en faveur des mobilités douces
 
@@ -1246,19 +1161,16 @@ En 2025, un nouvel outil de déclaration des liens d’intérêts a été mis au
 En 2025, la Caisse nationale de l’Assurance retraite a obtenu le label Employeur Pro-Vélo. »
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 La gouver-nance, un pilotage stratégique
 
 <!-- p. 91 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 91 -->
 
 La Caisse nationale de l’Assurance retraite est dotée d’une gouvernance composée d’un conseil d’administration, de commissions et d’une équipe de direction.
 
 <!-- p. 92 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 92 -->
 
 ##### 11 séances en 2025
 
@@ -1270,7 +1182,6 @@ Hormis les administrateurs, assistent aux séances, le représentant du contrôl
 
 <!-- p. 93 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 93 -->
 
 ### Le conseil d’administration, une instance-clé
 
@@ -1286,7 +1197,6 @@ Hormis les administrateurs, assistent aux séances, le représentant du contrôl
 
 <!-- p. 94 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 94 -->
 
 ##### Le conseil d’administration de l’Assurance retraite
 
@@ -1396,7 +1306,6 @@ Au sein des commissions figurent également des membres suppléants, non listés
 
 <!-- p. 95 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 95 -->
 
 1 3
 
@@ -1442,7 +1351,6 @@ Au sein des commissions figurent également des membres suppléants, non listés
 
 <!-- p. 96 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique -->
-<!-- pied-page: 96 -->
 
 Retour sommaire Retour sommaire
 
@@ -1466,7 +1374,6 @@ L’Assurance retraite rend hommage à Gérard RIVIÈRE, président du conseil d
 
 <!-- p. 97 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 97 -->
 
 ##### Les commissions
 
@@ -1506,7 +1413,6 @@ En plus du conseil d’administration, il existe plusieurs commissions au sein d
 
 <!-- p. 98 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 98 -->
 
 ##### La direction, instance exécutive
 
@@ -1542,7 +1448,6 @@ Camille AUDREN, directrice de missions (6)
 
 <!-- p. 99 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 99 -->
 
 1 3 4
 
@@ -1586,7 +1491,6 @@ Alain MARGALEF, directeur de la mission d’appui aux caisses d’Outre-mer (14)
 
 <!-- p. 100 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 100 -->
 
 ##### Le réseau de proximité de l’Assurance retraite en 2025
 
@@ -1712,7 +1616,6 @@ Alain MARGALEF, directeur de la mission d’appui aux caisses d’Outre-mer (14)
 
 <!-- p. 101 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 101 -->
 
 8
 
@@ -1788,7 +1691,6 @@ CSSM Mayotte
 
 <!-- p. 102 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 102 -->
 
 <!-- tableau id=p102-t176 pages=102-103 -->
 | Le réseau de l’Assurance retraite | Le réseau de l’Assurance retraite | Le réseau de l’Assurance retraite |
@@ -1819,22 +1721,18 @@ CSSM Mayotte
 
 <!-- p. 103 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 La gouvernance, un pilotage stratégique Retour sommaire -->
-<!-- pied-page: 103 -->
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 Les résultats financiers de l’Assurance retraite
 
 <!-- p. 105 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Les résultats financiers de l’Assurance retraite Retour sommaire -->
-<!-- pied-page: 105 -->
 
 La branche retraite enregistre une perte d’un montant de 6,630 milliards d’euros en 2025. Elle s’élevait à 3,647 milliards d’euros en 2024. Ce qui représente une dégradation de 2,982 milliards d’euros.
 
 <!-- p. 106 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Les résultats financiers de l’Assurance retraite Retour sommaire -->
-<!-- pied-page: 106 -->
 
 ##### Évolution des résultats de 2010-2025 de la branche retraite
 
@@ -1886,7 +1784,6 @@ La branche retraite enregistre une perte d’un montant de 6,630 milliards d’e
 
 <!-- p. 107 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Les résultats financiers de l’Assurance retraite Retour sommaire -->
-<!-- pied-page: 107 -->
 
 Cette diminution est notamment liée à plusieurs facteurs.
 
@@ -1916,14 +1813,13 @@ Enfin, le résultat financier enregistre une baisse de 95,3 millions d’euros.
 
 <!-- p. 108 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Les résultats financiers de l’Assurance retraite Retour sommaire -->
-<!-- pied-page: 108 -->
 
 ###### Les produits de la branche retraite, évolution 2025/2024
 
 (en milliards d’euros)
 
 <!-- tableau id=p108-t258 pages=108 -->
-Les produits s’élèvent à 182,635 milliards d’euros soit + 6,7 % par rapport à 2024, dont près de 62,4 % correspondent aux cotisations des assurés et des employeurs.
+- **Titre** : Les produits s’élèvent à 182,635 milliards d’euros soit + 6,7 % par rapport à 2024, dont près de 62,4 % correspondent aux cotisations des assurés et des employeurs.
 
 | Produits | 2025 | 2024 | Évolution en % | Structure 2025 |
 | --- | --- | --- | --- | --- |
@@ -1944,7 +1840,6 @@ Les produits s’élèvent à 182,635 milliards d’euros soit + 6,7 % par rapp
 
 <!-- p. 109 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Les résultats financiers de l’Assurance retraite Retour sommaire -->
-<!-- pied-page: 109 -->
 
 Les cotisations sociales comprennent principalement les cotisations des actifs. Sont également inclus les cotisations des assurés volontaires, les rachats de cotisations et les versements pour la retraite.
 
@@ -1976,7 +1871,6 @@ En contrepartie de cette nouvelle charge, la Caisse nationale de l’Assurance r
 
 <!-- p. 110 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Les résultats financiers de l’Assurance retraite Retour sommaire -->
-<!-- pied-page: 110 -->
 
 ###### Les charges de la branche retraite, évolution 2025/2024
 
@@ -1985,7 +1879,7 @@ En contrepartie de cette nouvelle charge, la Caisse nationale de l’Assurance r
 En 2025, les charges de la branche retraite s’établissent à 189, 266 milliards d’euros (+ 8,3 % par rapport à 2024), dont 88,6 % correspondent aux dépenses de prestations (vieillesse, veuvage, invalidité et action sociale).
 
 <!-- tableau id=p110-t339 pages=110 -->
-La part des charges de gestion courante représente 0,9 % du total des charges de la branche retraite. L’ensemble des charges de prestations légales versées par la branche retraite a augmenté de 4 %.
+- **Titre** : La part des charges de gestion courante représente 0,9 % du total des charges de la branche retraite. L’ensemble des charges de prestations légales versées par la branche retraite a augmenté de 4 %.
 
 | Charges | 2025 | 2024 | Évolution en % | Structure 2025 |
 | --- | --- | --- | --- | --- |
@@ -2009,7 +1903,6 @@ La part des charges de gestion courante représente 0,9 % du total des charges d
 
 <!-- p. 111 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Les résultats financiers de l’Assurance retraite Retour sommaire -->
-<!-- pied-page: 111 -->
 
 Évolution des dépenses de prestations légales de la branche retraite 2025-2024 (données clés 2025 ) :
 
@@ -2043,7 +1936,6 @@ Cette évolution est notamment le résultat de plusieurs facteurs :
 
 <!-- p. 112 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ NATIONAL DE L’ASSURANCE RETRAITE 2025 Les résultats financiers de l’Assurance retraite Retour sommaire -->
-<!-- pied-page: 112 -->
 
 Des charges de gestion maitrisées
 

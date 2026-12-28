@@ -285,7 +285,7 @@ Pour mémoire, la dotation attribuée à ARTE France pour 2024 a été arbitrée
 ##### Indicateur 1.1 : Audiences de France Télévisions (P841)
 
 <!-- tableau id=p013-t228 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -320,7 +320,7 @@ Mode de calcul : nombre de vidéos vues, toutes plateformes et tous supports. Me
 ##### Indicateur 2.1 : Audience des antennes de Radio France (P843)
 
 <!-- tableau id=p014-t186 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -634,7 +634,7 @@ Cet indicateur vise à mesurer la perception de la qualité de deux types de pro
 #### 1.1 – Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p024-t620 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -669,7 +669,7 @@ En 2024, France Télévisions diffusera les Jeux olympiques d’été de Paris e
 #### 1.2 – Qualité des programmes de fiction et d'information
 
 <!-- tableau id=p025-t688 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -689,7 +689,7 @@ Source des données : Harris et IFOP. Mode de calcul :
 - Pour la qualité de l’information, les chiffres sont issus d’une étude annuelle initiée en 2016, réalisée par l’institut IFOP auprès d’un échantillon de 2 000 individus représentatif de la population de 15 ans et plus. Les répondants ont évalué les offres d’information de France Télévisions et de ses principaux concurrents par des notes de satisfaction (note sur 10). France Télévisions mesure au premier trimestre de l’année n+1 les résultats de l’année n. L’étude de perception de la qualité de l’offre d’information du 3 au 15 mars 2022 pour 2021 et du 9 mars au 24 mars 2023 pour 2022.
 
 <!-- tableau id=p026-t279 pages=26 -->
-Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
+- **Titre** : Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -705,7 +705,7 @@ Mode de calcul :
 Nombre d’heures de fiction diffusées sur France 2 France 3, France 4, France 5 et France Ô (jusqu’en août 2020). Ce volume intègre les heures de fiction jeunesse. A noter donc les fortes évolutions de périmètre de l’indicateur (suppression de France Ô en 2020, repositionnements de France 4 en 2020 et 2021).
 
 <!-- tableau id=p026-t452 pages=26 -->
-Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d’œuvres audiovisuelles européennes et d’expression originale française
+- **Titre** : Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d’œuvres audiovisuelles européennes et d’expression originale française
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -719,7 +719,7 @@ Source des données : France Télévisions et Arcom (bilans annuels de la soci�
 Mode de calcul : Dépenses réglementaires consacrées à la production d’œuvres audiovisuelles patrimoniales françaises et européennes (fiction, documentaire, animation, spectacles vivants), intégrant les investissements dans les documentaires régionaux et ultramarins.
 
 <!-- tableau id=p026-t632 pages=26 -->
-Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
+- **Titre** : Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -798,7 +798,7 @@ Elle est mesurée à travers trois indicateurs de performance :
 #### 2.1 – Audiences de France Télévisions
 
 <!-- tableau id=p028-t586 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -837,7 +837,7 @@ Nombre d’utilisateurs mensuels des offres numériques de France Télévisions 
 Mode de calcul : moyenne mensuelle en millions de visiteurs uniques (mesure AT Internet), tous écrans hors interfaces FAI des box internet, offres France.tv, Lumni, Okoo et sites propriétaires, audiences non dédupliquées.
 
 <!-- tableau id=p029-t330 pages=29 -->
-Indicateur de suivi 2-1-1 : Audience 4 écrans
+- **Titre** : Indicateur de suivi 2-1-1 : Audience 4 écrans
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision | 2024 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -849,7 +849,7 @@ Précisions méthodologiques
 Source des données  : Médiamétrie et France Télévisions. Mode de calcul : Taux de couverture mensuelle 4 écrans.
 
 <!-- tableau id=p029-t459 pages=29 -->
-Indicateur de suivi 2-1-2 : Structure de l’audience de France Télévisions par tranche d’âge
+- **Titre** : Indicateur de suivi 2-1-2 : Structure de l’audience de France Télévisions par tranche d’âge
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -935,7 +935,7 @@ Vecteur de représentation et d’identification puissant, France Télévisions 
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p031-t534 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -951,7 +951,7 @@ Mode de calcul : Masse salariale de FTV S.A. correspondant au compte 64, y comp
 Indicateur de suivi 3.1.1 - Nombre d’ ETP
 
 <!-- tableau id=p031-t711 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision PAP 2023 | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -992,7 +992,7 @@ La maîtrise rigoureuse de la masse salariale reste un axe prioritaire pour 2024
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p032-t639 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1011,7 +1011,7 @@ La réalisation 2022 correspond à l’arrêté des comptes 2022 tel qu’approu
 <!-- entete-page: PLF 2024 Objectifs et indicateurs de performance France Télévisions Programme n° 841 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
-Indicateur de suivi 3-2-1 : Développement des recettes commerciales
+- **Titre** : Indicateur de suivi 3-2-1 : Développement des recettes commerciales
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1041,7 +1041,7 @@ Les ressources propres et les recettes commerciales prévisionnelles pour 2024 s
 #### 3.3 – Résultat d'exploitation
 
 <!-- tableau id=p033-t682 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1074,7 +1074,7 @@ Les prévisions budgétaires pour 2024 seront précisées lors de l’élaborati
 #### 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p034-t526 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1100,8 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t265 pages=35 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1113,10 +1111,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 2 523 106 868 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p035-t401 pages=35 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1129,10 +1125,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 36 -->
 <!-- entete-page: 36 France Télévisions Programme n° 841 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p036-t227 pages=36 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1146,10 +1140,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 2 609 665 464 |  | 2 609 665 464 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p036-t483 pages=36 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1168,10 +1160,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p037-t261 pages=37 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1186,10 +1176,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p038-t275 pages=38 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -1205,10 +1193,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 2 523 106 868 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p038-t620 pages=38 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -1222,10 +1208,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (100,0 %)
 
-#### 01 – France Télévisions
-
 <!-- tableau id=p039-t215 pages=39 -->
-01 – France Télévisions
+- **Titre** : 01 – France Télévisions
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1244,10 +1228,8 @@ Le budget 2024 sera présenté au Conseil d’Administration de décembre 2023.
 <!-- p. 40 -->
 <!-- entete-page: 40 France Télévisions Programme n° 841 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p040-t575 pages=40 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1334,7 +1316,7 @@ ARTE est un acteur important de la création audiovisuelle et multimédia europ�
 #### 1.1 – Part des investissements dans les programmes dans les dépenses totales
 
 <!-- tableau id=p044-t372 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,7 +1332,7 @@ Les investissements dans les programmes sont comparés au total des dépenses ho
 Faute pour ARTE France de disposer à ce jour de perspectives budgétaires pour les années 2025 et 2025, les cibles des indicateurs signalées par une astérisque (*) n’ont pu être renseignées pour ces deux années.
 
 <!-- tableau id=p044-t601 pages=44 -->
-Indicateur de suivi : engagement de production d’œuvres audiovisuelles, cinématographiques et multimédias européennes
+- **Titre** : Indicateur de suivi : engagement de production d’œuvres audiovisuelles, cinématographiques et multimédias européennes
 
 |  | 2019 › Réalisation | 2020 › Réalisation | 2021 › Réalisation | 2022 › Réalisation | 2023 › Prévision | 2024 › Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1379,7 +1361,7 @@ Enfin, l’ambition européenne d’ARTE devrait en outre se traduire, en 2024 e
 #### 1.2 – Volume horaire de programmes inédits engagés par ARTE France
 
 <!-- tableau id=p045-t498 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1410,7 +1392,7 @@ La programmation singulière et inédite d’ARTE enregistre des succès remarqu
 #### 2.1 – Audiences linéaire et non linéaire
 
 <!-- tableau id=p046-t327 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1449,7 +1431,7 @@ Les équipes d’ARTE France contribuent à la mise en œuvre de la stratégie d
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p047-t313 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1468,7 +1450,7 @@ Frais généraux : ils correspondent aux dépenses des services communs et aux 
 Source des données : ARTE France.
 
 <!-- tableau id=p047-t512 pages=47 -->
-Indicateur de suivi : Effectif d’Arte France (en équivalents temps plein)
+- **Titre** : Indicateur de suivi : Effectif d’Arte France (en équivalents temps plein)
 
 |  | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1501,7 +1483,7 @@ En 2024, les frais généraux pourraient de nouveau croître de +1,5 M€ par r
 #### 3.2 – Index égalité femmes-hommes
 
 <!-- tableau id=p048-t461 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1527,10 +1509,8 @@ Conformément aux objectifs fixés par l’avenant 2023-2024 au COM 2020-2022, A
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p049-t265 pages=49 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1540,10 +1520,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 293 602 353 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p049-t401 pages=49 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1556,10 +1534,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 50 -->
 <!-- entete-page: 50 ARTE France Programme n° 842 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p050-t227 pages=50 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1573,10 +1549,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 313 500 381 |  | 313 500 381 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p050-t483 pages=50 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1595,10 +1569,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p051-t261 pages=51 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1613,10 +1585,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p052-t275 pages=52 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -1632,10 +1602,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 293 602 353 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p052-t620 pages=52 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -1649,10 +1617,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (100,0 %)
 
-#### 01 – ARTE France
-
 <!-- tableau id=p053-t215 pages=53 -->
-01 – ARTE France
+- **Titre** : 01 – ARTE France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1686,7 +1652,7 @@ Les amortissements prévisionnels tiennent compte des investissements hors progr
 1er trimestre de l’année 2024.
 
 <!-- tableau id=p054-t198 pages=54 -->
-Le budget 2024, entendu au sens strict, ne sera présenté au conseil de surveillance de l’entreprise qu’en décembre 2023.
+- **Titre** : Le budget 2024, entendu au sens strict, ne sera présenté au conseil de surveillance de l’entreprise qu’en décembre 2023.
 
 | ARTE France (en M€) | Réel › 2022 | Budget › 2023 | Prévisions › 2024 | Écart › 24-23 | % |
 | --- | --- | --- | --- | --- | --- |
@@ -1715,10 +1681,8 @@ Le budget 2024, entendu au sens strict, ne sera présenté au conseil de surveil
 | Total RECETTES | 277,62 | 286,41 | 298,11 | 11,70 | 4,1 % |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p054-t693 pages=54 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1836,7 +1800,7 @@ Radio France souhaite continuer de s’affirmer comme un lieu unique de créatio
 #### 1.1 – Proposer une offre radiophonique et culturelle de service public
 
 <!-- tableau id=p059-t197 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1860,7 +1824,7 @@ S’agissant de France Inter et France Bleu, les prévisions 2023 reprennent les
 #### 1.2 – Nombre de concerts donnés par les formations musicales
 
 <!-- tableau id=p059-t555 pages=59 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1905,7 +1869,7 @@ L’indicateur de fréquentation des concerts produits à la Maison de la Radio 
 #### 2.1 – Audience des antennes de Radio France
 
 <!-- tableau id=p060-t695 pages=60-61 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1936,7 +1900,7 @@ Les niveaux d’audience des années 2024-2026 seront marquées par l’évoluti
 #### 2.2 – Audience des offres numériques
 
 <!-- tableau id=p061-t504 pages=61 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1966,7 +1930,7 @@ L’objectif de la société est de maintenir la hausse de la consultation de se
 #### 2.3 – Fréquentation des évènements produits à la Maison de la radio
 
 <!-- tableau id=p062-t249 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2013,7 +1977,7 @@ En tant qu’entreprise de service public qui touche chaque jour plus de 15 mill
 #### 3.1 – Charges de personnel
 
 <!-- tableau id=p063-t288 pages=63 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2027,7 +1991,7 @@ Sources des données : Radio France, comptes 2019 2020, budget 2021, COM 2020-
 Les charges de personnel totales comprennent les dépenses relatives aux personnels permanents, occasionnels et intermittents, retraitées des indemnités de départ, litiges et suppléments de cachets.
 
 <!-- tableau id=p063-t444 pages=63 -->
-Indicateur de suivi 3.1.1 - Nombre d’ ETP
+- **Titre** : Indicateur de suivi 3.1.1 - Nombre d’ ETP
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2060,7 +2024,7 @@ Les prévisions 2024 seront déterminées dans le cadre de la construction du bu
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p064-t173 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2082,7 +2046,7 @@ Les prévisions 2024 seront déterminées dans le cadre de la construction du bu
 #### 3.3 – Résultat d'exploitation
 
 <!-- tableau id=p064-t463 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2102,7 +2066,7 @@ Les prévisions 2024 seront déterminées dans le cadre de la construction du bu
 #### 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p064-t724 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2135,10 +2099,8 @@ L’entreprise prévoit de maintenir à un niveau supérieur à 93/100 en 2023 e
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p066-t265 pages=66 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2148,10 +2110,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 652 954 400 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p066-t401 pages=66 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2164,10 +2124,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 67 -->
 <!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 843 Radio France 67 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p067-t227 pages=67 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2181,10 +2139,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 676 716 778 |  | 676 716 778 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p067-t483 pages=67 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2203,10 +2159,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p068-t261 pages=68 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2221,20 +2175,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p069-t275 pages=69 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 623 406 038 | 623 406 038 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p069-t387 pages=69 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2024 |  | CP 2025 |  | CP 2026 |  | CP au-delà de 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2246,10 +2196,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 Totaux 652 954 400 0 0 0
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p069-t620 pages=69 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -2263,10 +2211,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (100,0 %)
 
-#### 01 – Radio France
-
 <!-- tableau id=p070-t215 pages=70 -->
-01 – Radio France
+- **Titre** : 01 – Radio France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2288,10 +2234,8 @@ En 2024, la société poursuivra les objectifs suivants :
 
 Les prévisions budgétaires 2024 seront déterminées d’ici à la fin de l’année par Radio France. Le budget initial de l’entreprise pour l’année 2024 sera en effet présenté au conseil d’administration de l’entreprise en décembre 2023.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t615 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2394,7 +2338,7 @@ Les ressources publiques affectées à France Médias Monde (FMM) doivent être 
 #### 1.1 – Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p074-t372 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2423,7 +2367,7 @@ En 2023, la société estime la part de ses dépenses de programmes au sein de s
 #### 1.2 – Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence
 
 <!-- tableau id=p075-t244 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2545,7 +2489,7 @@ En complément de l’indicateur de performance numérique ci-dessus, un indicat
 #### 2.1 – Volume de contacts pour France Médias Monde (audience linéaire et numérique)
 
 <!-- tableau id=p078-t251 pages=78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2569,7 +2513,7 @@ Source des données pour l’empreinte numérique  :
 L’empreinte numérique prend en compte : les visiteurs uniques sur les environnements propres (fixes ou mobiles) de FMM, la couverture YouTube (nombre de personnes atteintes chaque semaine par au moins un contenu de FMM), la couverture Facebook (nombre de personnes atteintes chaque semaine par au moins un des contenus FMM), la couverture estimée pour les contenus de FMM sur Twitter, les visiteurs uniques des contenus de FMM diffusés par les partenaires de syndication (MSN…).
 
 <!-- tableau id=p078-t605 pages=78 -->
-Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
+- **Titre** : Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
 
 | Noto Nr Notoriété totale – Populations leaders d’opinion | Unité | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2640,7 +2584,7 @@ En 2022, les résultats de notoriété de France 24 et de RFI sont globalement s
 #### 2.2 – Audience linéaire
 
 <!-- tableau id=p080-t178 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2662,7 +2606,7 @@ a) Validation et soutien à la stratégie éditoriale et/ou aux développements 
 Les résultats d’audience pour l’Afrique francophone sont issus pour l’essentiel de l’étude Africascope souscrite avec RFI, TV5 Monde, France 24, Canal + et les entités du groupe Vivendi (Havas, Théma, etc.). Elles sont réalisées par l’institut Kantar.
 
 <!-- tableau id=p080-t508 pages=80-81 -->
-Indicateur de suivi 2-2-1 : suivi des audiences broadcast (radio / TV) par zone stratégique et par média
+- **Titre** : Indicateur de suivi 2-2-1 : suivi des audiences broadcast (radio / TV) par zone stratégique et par média
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2738,7 +2682,7 @@ Pour 2023, les prévisions d’audiences « broadcast » sur les 3 médias de 
 #### 2.3 – Audience des offres numériques
 
 <!-- tableau id=p083-t178 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2762,7 +2706,7 @@ La mesure des performances de FMM sur les environnements numériques s’appuie 
 Source des données : Piano Analytics sur nos environnements propres puis YouTube Analytics, Facebook Analytics et Twitter Analytics pour le suivi de nos performances sur ces plateformes sociales.
 
 <!-- tableau id=p083-t481 pages=83 -->
-Indicateur de suivi 2-3-1 : Évolution des audiences numériques sur les environnements propres de FMM
+- **Titre** : Indicateur de suivi 2-3-1 : Évolution des audiences numériques sur les environnements propres de FMM
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2846,7 +2790,7 @@ Cet indicateur s’inscrit dans le cadre de la Loi n° 2018-771 du 5 septembre 
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p085-t454 pages=85 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2862,7 +2806,7 @@ Conformément à la méthodologie retenue dans le COM 2020-2022, les charges de 
 Source des données  : France Médias Monde
 
 <!-- tableau id=p085-t629 pages=85 -->
-Indicateur de suivi 3-1-1 : Nombre d’ ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-1-1 : Nombre d’ ETP permanents et non permanents
 
 |  |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2916,7 +2860,7 @@ Par rapport à 2019 (année de référence avant la crise sanitaire), les effect
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p087-t340 pages=87 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2949,7 +2893,7 @@ L’entreprise anticipe un niveau de ressources propres pour 2023 en progression
 #### 3.3 – Résultat opérationnel récurrent
 
 <!-- tableau id=p088-t191 pages=88 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2973,7 +2917,7 @@ En 2023, FMM prévoit un résultat opérationnel négatif de l’ordre de – 1,
 #### 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p088-t633 pages=88 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3000,10 +2944,8 @@ FMM poursuit sa politique volontariste en faveur de l’égalité entre les femm
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p090-t265 pages=90 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -3013,10 +2955,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 299 202 200 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p090-t401 pages=90 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -3029,10 +2969,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 91 -->
 <!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales France Médias Monde Programme n° 844 91 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p091-t227 pages=91 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3046,10 +2984,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 312 607 240 |  | 312 607 240 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p091-t483 pages=91 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3068,10 +3004,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p092-t261 pages=92 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3086,20 +3020,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p093-t275 pages=93 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 284 734 306 | 284 734 306 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p093-t387 pages=93 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2024 |  | CP 2025 |  | CP 2026 |  | CP au-delà de 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3111,10 +3041,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 Totaux 299 202 200 0 0 0
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p093-t620 pages=93 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -3128,10 +3056,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (100,0 %)
 
-#### 01 – France Médias Monde
-
 <!-- tableau id=p094-t215 pages=94 -->
-01 – France Médias Monde
+- **Titre** : 01 – France Médias Monde
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3146,10 +3072,8 @@ La dotation publique allouée à FMM en 2024 s’élève au total à 304,2 M€ 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2024 Justification au premier euro France Médias Monde Programme n° 844 95 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t188 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3289,7 +3213,7 @@ L’indicateur retenu pour apprécier la performance de la valorisation des arch
 #### 1.1 – Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p101-t502 pages=101 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3320,7 +3244,7 @@ De nouvelles difficultés ont été mises en évidence, notamment pour la numér
 #### 1.2 – Nombre de vidéos vues en ligne par le grand public
 
 <!-- tableau id=p102-t282 pages=102 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3369,7 +3293,7 @@ L’indicateur de performance retenu pour suivre la mise en œuvre de cet object
 #### 2.1 – Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p103-t578 pages=103 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3433,7 +3357,7 @@ Comme l’ensemble des entreprises de l’audiovisuel public, l’INA est pleine
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p105-t197 pages=105 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3452,7 +3376,7 @@ Les frais généraux correspondent à l’ensemble dépenses d’énergie, charg
 Source des données  : INA.
 
 <!-- tableau id=p105-t415 pages=105 -->
-Indicateur de suivi 3.1.1 : Nombre d’ ETP permanents et non-permanents
+- **Titre** : Indicateur de suivi 3.1.1 : Nombre d’ ETP permanents et non-permanents
 
 |  | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3482,7 +3406,7 @@ Cette stratégie a permis à l’Institut de réaliser des économies pérennes,
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p106-t192 pages=106 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3496,7 +3420,7 @@ Mode de calcul : somme des recettes commerciales de l’INA
 Source des données  : INA, rapports d’exécution du COM 5 et rapports de gestion des exercices clôturés pour les réalisations 2021 et 2022.
 
 <!-- tableau id=p106-t339 pages=106 -->
-Indicateur de suivi 3-2-1 : Chiffres d’affaires des activités de formation et de cessions des droits [1]
+- **Titre** : Indicateur de suivi 3-2-1 : Chiffres d’affaires des activités de formation et de cessions des droits [1]
 
 | provenant d’affaires Chiffre | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3524,7 +3448,7 @@ Dans la mesure où les travaux de construction du budget initial de l’INA pour
 #### 3.3 – Index égalité femmes-hommes
 
 <!-- tableau id=p107-t196 pages=107 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3550,10 +3474,8 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p108-t265 pages=108 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -3563,10 +3485,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 103 913 354 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p108-t401 pages=108 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -3579,10 +3499,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 109 -->
 <!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Institut national de l'audiovisuel Programme n° 845 109 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p109-t227 pages=109 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3596,10 +3514,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 111 998 344 |  | 111 998 344 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p109-t483 pages=109 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3618,10 +3534,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p110-t261 pages=110 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3636,20 +3550,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p111-t275 pages=111 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 93 629 039 | 93 629 039 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p111-t387 pages=111 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2024 |  | CP 2025 |  | CP 2026 |  | CP au-delà de 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3661,10 +3571,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 Totaux 103 913 354 0 0 0
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p111-t620 pages=111 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -3678,10 +3586,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (100,0 %)
 
-#### 01 – Institut national de l'audiovisuel
-
 <!-- tableau id=p112-t215 pages=112 -->
-01 – Institut national de l'audiovisuel
+- **Titre** : 01 – Institut national de l'audiovisuel
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3708,10 +3614,8 @@ Le budget 2024 de l’établissement sera présenté à son Conseil d’administ
 <!-- p. 113 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 113 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p113-t188 pages=113 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3779,7 +3683,7 @@ Les ressources publiques affectées à TV5 Monde doivent être prioritairement d
 #### 1.1 – Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p117-t391 pages=117 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3841,7 +3745,7 @@ Cet indicateur mesure le nombre de vidéos de TV5 Monde vues sur les sites de TV
 #### 2.1 – Audience réelle
 
 <!-- tableau id=p119-t192 pages=119 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3862,7 +3766,7 @@ Sources des données
 Europe – Eurodata TV (Médiamétrie) Afrique – Kantar Africascope ; études adhoc
 
 <!-- tableau id=p119-t553 pages=119 -->
-Afrique du Nord et Moyen Orient – Kantar Africascope Maghreb ; Ipsos Lebanon Asie – BARC India
+- **Titre** : Afrique du Nord et Moyen Orient – Kantar Africascope Maghreb ; Ipsos Lebanon Asie – BARC India
 
 | Notoriété totale › Afrique francophone (Kantar Africascope / cible 15 ans et +) | Unité › % | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Prévisions 2023 › Hausse | Prévision 2024 › Non renseigné |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3901,7 +3805,7 @@ S’agissant de la notoriété, utilisée comme indicateur de contexte pour l’
 #### 2.2 – Audience des offres numériques
 
 <!-- tableau id=p120-t582 pages=120 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3962,7 +3866,7 @@ L’objectif est de maîtriser l’évolution des frais généraux, afin de perm
 #### 3.1 – Evolution des ressources propres
 
 <!-- tableau id=p122-t296 pages=122 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3978,7 +3882,7 @@ Ces ressources propres n’intègrent pas le financement complémentaire provena
 Source des données  : TV5 Monde.
 
 <!-- tableau id=p122-t496 pages=122 -->
-Indicateur de suivi 3-1-1 : Part des « ressources propres élargies »
+- **Titre** : Indicateur de suivi 3-1-1 : Part des « ressources propres élargies »
 
 | 2019 › Réalisation | 2020 › Prévision | 2021 › Réalisation | 2022 › Réalisation | 2023 › Prévision | 2024 › Prévision |
 | --- | --- | --- | --- | --- | --- |
@@ -4009,7 +3913,7 @@ Concernant les ressources propres élargies, l’arrivée de la Principauté de 
 #### 3.2 – Maîtrise des charges
 
 <!-- tableau id=p123-t249 pages=123 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4028,7 +3932,7 @@ A partir de 2018, les frais généraux incluent les conséquences du départ de 
 Source des données : TV5 Monde
 
 <!-- tableau id=p123-t494 pages=123 -->
-Indicateur de suivi 3-2-1 : Nombre d’ ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-2-1 : Nombre d’ ETP permanents et non permanents
 
 |  | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4066,7 +3970,7 @@ En parallèle, la chaîne poursuit la modernisation de ses outils de gestion (fi
 #### 3.3 – Index égalité femmes-hommes
 
 <!-- tableau id=p124-t327 pages=124 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4090,10 +3994,8 @@ TV5 Monde entend se maintenir à un niveau supérieur à 97 points sur 100 de ma
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p125-t265 pages=125 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -4103,10 +4005,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 83 449 220 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p125-t401 pages=125 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -4119,10 +4019,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 126 -->
 <!-- entete-page: 126 TV5 Monde Programme n° 847 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p126-t227 pages=126 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -4136,10 +4034,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 85 996 628 |  | 85 996 628 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p126-t483 pages=126 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -4158,10 +4054,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p127-t261 pages=127 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4176,10 +4070,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p128-t275 pages=128 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -4195,10 +4087,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 83 449 220 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p128-t620 pages=128 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -4212,10 +4102,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (100,0 %)
 
-#### 01 – TV5 Monde
-
 <!-- tableau id=p129-t215 pages=129 -->
-01 – TV5 Monde
+- **Titre** : 01 – TV5 Monde
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4246,10 +4134,8 @@ L’année 2024 sera marquée, d’une part, par les Jeux Olympiques dont TV5 Mo
 
 Une synthèse des reprévisions à date pour 2023 est présentée ci- dessous.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p130-t439 pages=130 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4356,10 +4242,8 @@ La cible 2024 sera définie pour chacun des projets de transformation prioritair
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p135-t265 pages=135 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -4375,10 +4259,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 69 000 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p135-t465 pages=135 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -4397,10 +4279,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 136 -->
 <!-- entete-page: 136 Programme de transformation Programme n° 848 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p136-t227 pages=136 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -4412,10 +4292,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 57 000 000 |  | 57 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p136-t483 pages=136 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4431,10 +4309,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p137-t261 pages=137 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4460,10 +4336,8 @@ Les versements réalisés au titre de ces projets s’inscrivent dans une démar
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p138-t275 pages=138 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -4479,10 +4353,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 69 000 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p138-t620 pages=138 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -4496,10 +4368,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (65,2 %)
 
-#### 01 – France Télévisions
-
 <!-- tableau id=p139-t215 pages=139 -->
-01 – France Télévisions
+- **Titre** : 01 – France Télévisions
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4507,10 +4377,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 | Crédits de paiement | 0 | 45 000 000 | 45 000 000 | 0 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p139-t370 pages=139 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4519,10 +4387,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 | Total | 45 000 000 | 45 000 000 |
 <!-- /tableau -->
 
-#### ACTION 02 – ARTE France
-
 <!-- tableau id=p139-t543 pages=139 -->
-ACTION 02 – ARTE France
+- **Titre** : ACTION 02 – ARTE France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4532,10 +4398,8 @@ ACTION 02 – ARTE France
 
 #### ACTION (21,7 %)
 
-#### 03 – Radio France
-
 <!-- tableau id=p139-t716 pages=139 -->
-03 – Radio France
+- **Titre** : 03 – Radio France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4546,10 +4410,8 @@ ACTION 02 – ARTE France
 <!-- p. 140 -->
 <!-- entete-page: 140 Programme de transformation Programme n° 848 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p140-t188 pages=140 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4560,10 +4422,8 @@ ACTION 02 – ARTE France
 
 #### ACTION (7,2 %)
 
-#### 04 – France Médias Monde
-
 <!-- tableau id=p140-t361 pages=140 -->
-04 – France Médias Monde
+- **Titre** : 04 – France Médias Monde
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4571,10 +4431,8 @@ ACTION 02 – ARTE France
 | Crédits de paiement | 0 | 5 000 000 | 5 000 000 | 0 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p140-t516 pages=140 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4585,10 +4443,8 @@ ACTION 02 – ARTE France
 
 #### ACTION (5,8 %)
 
-#### 05 – Institut national de l'audiovisuel
-
 <!-- tableau id=p140-t688 pages=140 -->
-05 – Institut national de l'audiovisuel
+- **Titre** : 05 – Institut national de l'audiovisuel
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4599,10 +4455,8 @@ ACTION 02 – ARTE France
 <!-- p. 141 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Programme de transformation Programme n° 848 141 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p141-t157 pages=141 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4611,10 +4465,8 @@ ACTION 02 – ARTE France
 | Total | 4 000 000 | 4 000 000 |
 <!-- /tableau -->
 
-#### ACTION 06 – TV5 Monde
-
 <!-- tableau id=p141-t330 pages=141 -->
-ACTION 06 – TV5 Monde
+- **Titre** : ACTION 06 – TV5 Monde
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |

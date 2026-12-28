@@ -100,18 +100,16 @@ MESURE N° 730213 - Taux de 10 % pour les travaux d’amélioration, de transfor
 
 L’objectif de cette mesure est de favoriser la rénovation et la réparation de logements privés, afin notamment de dynamiser le secteur du BTP, secteur à forte intensité de main d’œuvre. Il s’agit de lutter en particulier contre le travail non déclaré qui touche beaucoup ce secteur.
 
-## ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p008-t311 pages=8 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 4 100 | 5 000 | 4 700 | 4 800 | 5 100 | 5 150 | 5 200 | 5 800 | 5040 | 5050 | 3785 | 3410 | 3450 | 3000 | 3300 | 3400 | 3500 |
 | Nombre d’entreprises en milliers | 295 | 308 | 320 | 310 | 300 | 300 | 310 | 325 | 320 | 312 | 304 | 310 | 300 | 310 | 370 | nc | nc |
-<!-- /tableau -->
 
-Source : DGFIP. La dépense liée au dispositif, créé en 1998 pour le logement social et étendu en 1999 à l’ensemble des logements, croît régulièrement depuis 2000. La forte progression de la dépense observée en 2005 est due principalement à l’anticipation de l’arrêt du dispositif en 2006, avant que celui-ci ne soit finalement reconduit jusqu’en 2010. Le 9 mars 2009, la Commission européenne a autorisé les États membres à appliquer de manière pérenne un taux réduit de TVA dans un certain nombre de secteurs, dont celui de l’entretien-rénovation et de la restauration. En 2012, la diminution de la dépense fiscale s’explique par l’augmentation du taux réduit de TVA à compter du 1er janvier 2012, de 5,5 % à 7 %. Pour 2014, la dépense est à nouveau orientée à la baisse du fait du relèvement du taux réduit de TVA de 7 % à 10 % et du transfert d’une partie de l’assiette de travaux dans la dépense fiscale 730223 (taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés). La baisse constatée entre 2016 et 2017 s’explique par un changement de méthode de chiffrage permettant de distinguer les entreprises bénéficiant du droit à déduction en matière de TVA. La hausse constatée entre 2017 et 2019 résulte de la progression du montant de travaux.
+- **Source** : DGFIP. La dépense liée au dispositif, créé en 1998 pour le logement social et étendu en 1999 à l’ensemble des logements, croît régulièrement depuis 2000. La forte progression de la dépense observée en 2005 est due principalement à l’anticipation de l’arrêt du dispositif en 2006, avant que celui-ci ne soit finalement reconduit jusqu’en 2010. Le 9 mars 2009, la Commission européenne a autorisé les États membres à appliquer de manière pérenne un taux réduit de TVA dans un certain nombre de secteurs, dont celui de l’entretien-rénovation et de la restauration. En 2012, la diminution de la dépense fiscale s’explique par l’augmentation du taux réduit de TVA à compter du 1er janvier 2012, de 5,5 % à 7 %. Pour 2014, la dépense est à nouveau orientée à la baisse du fait du relèvement du taux réduit de TVA de 7 % à 10 % et du transfert d’une partie de l’assiette de travaux dans la dépense fiscale 730223 (taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés). La baisse constatée entre 2016 et 2017 s’explique par un changement de méthode de chiffrage permettant de distinguer les entreprises bénéficiant du droit à déduction en matière de TVA. La hausse constatée entre 2017 et 2019 résulte de la progression du montant de travaux.
+<!-- /tableau -->
 
 ## EFFICIENCE DE LA DÉPENSE
 
@@ -135,19 +133,17 @@ La mesure a permis de cumuler des retombées sur le secteur d’activité et des
 
 Encourager les propriétaires bailleurs à conserver leur parc de logements locatifs en bon état d'habitabilité et à leur apporter des équipements ou éléments de confort nouveaux ou mieux adaptés aux conditions modernes de vie.
 
-## ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p010-t275 pages=10 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 800 | 850 | 880 | 950 | 820 | 900 | 960 | 1560 | 1355 | 1845 | 1840 | nc | nc |
 | Nombre de bénéficiaires (milliers de |  |  |  |  |  |  |  |  |  | 1776 | 1797 | nc | nc |
 | ménage) | 1 155 | 1 155 | 1 193 | 1 240 | 1 230 | 1 260 | 1295 | 1700 | 1675 |  |  |  |  |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Cette mesure concerne environ 50 % des bailleurs personnes physiques (soit environ 1,7 million de bailleurs pour un total estimé à environ 3 millions).
 
@@ -175,16 +171,16 @@ La réduction du parc de logements inconfortables, notamment dans le parc locati
 Réduire la consommation énergétique des logements existants du parc privé. Encourager la réalisation de travaux d’amélioration de la performance énergétique dans ces logements.
 
 <!-- tableau id=p011-t294 pages=11 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 (prévision) | 2020 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale | 0 | 30 | 72 | 94 | 108 | 122 | 108 | 74 | 56 | 46 | 39 |  |
 | (M€) |  |  |  |  |  |  |  |  |  |  |  | 35 |
 | Nombre de prêts émis | 70 000 | 80 000 | 41 000 | 34 000 | 33 000 | 31200 | 23500 | 22900 | 24315 | 18767 | nc | nc |
-<!-- /tableau -->
 
-Source : SGFGAS
+- **Source** : SGFGAS
+<!-- /tableau -->
 
 Mis en place en avril 2009, l’éco-prêt à taux zéro est un prêt sans intérêts et accessible sans conditions de ressources, pour financer des travaux d’amélioration de la performance énergétique d’un logement occupé en tant que résidence principale.
 
@@ -252,15 +248,15 @@ Les bâtiments représentent 45% de la consommation énergétique en France. Com
 Le taux réduit de TVA complète l’arsenal fiscal existant. Il vise à amplifier l’incitation des ménages à réaliser des travaux en réduisant leur coût. Il a également pour objectif de stimuler le développement de la filière verte de la construction, de soutenir l’emploi peu qualifié et de lutter contre l’économie souterraine et le travail dissimulé.
 
 <!-- tableau id=p014-t352 pages=14 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) |  |  |  |  |  | 730 | 1080 | 1180 | 1070 | 1150 | 1200 | 1250 |
 | Nombre d’entreprises en milliers |  |  |  |  |  | 280 | 310 | 310 | 310 | 315 | nc | nc |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 La loi de Finances pour 2014 a instauré un taux réduit de TVA de 5,5 % pour les travaux de rénovation ou d’amélioration énergétique. La mesure est codifiée à l’article 278-0 bis A du code général des impôts.
 
@@ -352,15 +348,15 @@ L’article 68 de la loi de finances pour 2018 proroge le dispositif pour quatre
 Par ailleurs, le dispositif a été ouvert aux communes couvertes par un contrat de redynamisation de site de défense quelle que soit leur zone d’implantation. Cela représente près de 1500 communes.
 
 <!-- tableau id=p019-t312 pages=19 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | - | 20 | 77 | 191 | 351 | 555 | 784 | 1009 |
 | Nombre de bénéficiaires (ménages) | nc | 7 106 | 25 307 | 59044 | 103334 | 64136 |  |  |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 En 2015, troisième année de déclaration relative au dispositif d’aide à l’investissement locatif, environ 16 400 contribuables ont déclaré avoir réalisé un nouvel investissement au titre du dispositif. D’après la Fédération des promoteurs immobiliers (FPI), plus de 50 000 logements auraient été vendus en 2015 à l’aide du dispositif d’investissement locatif. Cet écart entre le nombre de logements vendus et le nombre de dépenses déclarées peut s’expliquer par le nombre d’investissements par contribuable (2 logements au maximum par année d’imposition), et également par un décalage temporel. En effet, la dépense n’est déclarée qu’à compter de la première année suivant l’achèvement du logement (ou de son acquisition si elle est postérieure). Par ailleurs, le montant total des dépenses déclarées est d’environ 2,8 Md€. Le montant moyen de la dépense déclarée est donc d’environ 172 000 €. Il convient toutefois de rappeler que ce montant ne représente pas le coût moyen d’un logement puisque les souscriptions au capital de sociétés civiles de placement immobilier (SCPI) peuvent représenter un montant bien moindre et venir diminuer ce montant moyen.
 
@@ -450,16 +446,16 @@ Enfin, lorsque le propriétaire choisit de louer son bien dans le cadre d’une 
 L'intermédiaire gestionnaire, obligatoirement agréé par l’État, assure la prise en charge de toutes les démarches administratives (recherche du locataire, gestion des loyers et entretien du bien) et, dans le cadre de la location avec sous-location garantit au propriétaire le paiement du loyer conventionné.
 
 <!-- tableau id=p022-t337 pages=22 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) |  |  |  |  | - | 5 | 25 | 38 |
 | Nombre de bénéficiaires (logements engagés) CAT | 4517 | 4667 | 4630 | 5226 | 4106 | 3863 | nc | nc |
 | Nombre de bénéficiaires (conventions signées à la DPE) CST | 6277 | 6196 | 6664 | 6929 | 6111 | 5744 | nc | nc |
-<!-- /tableau -->
 
-Source : Infocentre Anah sur les données du 22/08/2019 Le dispositif « Louer abordable » ne prenant effet qu’à partir de l’imposition des revenus de 2017, les chiffres des années antérieures correspondent aux dispositifs « Borloo ancien » et « Besson ancien »
+- **Source** : Infocentre Anah sur les données du 22/08/2019 Le dispositif « Louer abordable » ne prenant effet qu’à partir de l’imposition des revenus de 2017, les chiffres des années antérieures correspondent aux dispositifs « Borloo ancien » et « Besson ancien »
+<!-- /tableau -->
 
 EFFICIENCE DE LA DÉPENSE
 
@@ -518,16 +514,16 @@ MESURE n° 210313 - Crédit d'impôt au titre d'une avance remboursable ne porta
 Aider à l’acquisition de son logement, notamment par les ménages modestes. Accroître la part des ménages propriétaires. Encourager la construction de logements neufs.
 
 <!-- tableau id=p024-t291 pages=24 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale | 686 | 888 | 1048 | 1267 | 1250 | 1162 | 1069 | 878 | 750 | 899 | 1062 |  |
 | (M€) |  |  |  |  |  |  |  |  |  |  |  | 1284 |
 | Nombre de prêts émis | 216 138 | 285 037 | 355 692 (PTZ+) | 80 565 | 44 161 | 48 096 | 59 899 | 116 745 | 123 411 | 87434 | nc | nc |
-<!-- /tableau -->
 
-Source : SGFGAS (PTZ) :
+- **Source** : SGFGAS (PTZ) :
+<!-- /tableau -->
 
 Le prêt à taux zéro mis en place en 2005, ainsi que le prêt à taux zéro plus (PTZ+) qui lui a succédé au 1 er janvier 2011, financent une première accession à la propriété des ménages. Dans le cadre de l’octroi d’un prêt à taux zéro ou d’un PTZ+ par un établissement de crédit, l’absence d’intérêt sur le montant du prêt est compensée par l’État sous la forme d’un crédit d’impôt versé à l’établissement de crédit distributeur du prêt, correspondant à l’écart à un taux de marché pondéré. Le versement de ce crédit d’impôt est étalé sur 5 ans ; il remplace, depuis 2005, une dépense budgétaire sous forme de subvention. En facilitant l’accession à la propriété, ces dispositifs répondent aux aspirations des ménages souhaitant devenir propriétaires de leur logement. Ils sont ciblés sur les ménages primo-accédants, en particulier ceux dont les revenus sont les plus modestes (le PTZ+ a conduit au renforcement de l’aide octroyée à ces ménages et est, à compter de 2012, distribué sous plafond de ressources, comme l’était le prêt à taux zéro).
 
@@ -577,10 +573,8 @@ Selon les dernières données disponibles (données au 31 juillet 2019 sur les 4
 
 Concernant le zonage, 56 % des PTZ 2018 ont été émis en zones B2 et C (contre 63 % en 2017). Dans le neuf, 34 % des PTZ ont été émis en zones B2 et C (contre 57 % en 2017).
 
-## Estimation de l'efficience (résultats sur moyens engagés)
-
 <!-- tableau id=p026-t225 pages=26 -->
-Estimation de l'efficience (résultats sur moyens engagés)
+- **Titre** : Estimation de l'efficience (résultats sur moyens engagés)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019(p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -640,7 +634,7 @@ Par ailleurs, l’article 78 de la loi n°2017-1837 du 30 décembre 2017 de fina
 Enfin, l’article 186 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 a prorogé la réduction d’impôt Censi-Bouvard jusqu’au 31 décembre 2021 dans ses deux volets résidences avec services pour personnes âgées ou handicapées et pour étudiants.
 
 <!-- tableau id=p028-t211 pages=28 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,17 +697,15 @@ MESURE N° 730210 - Taux de 5,5% pour certaines opérations (livraisons à soi-m
 
 Favoriser la construction et la rénovation de logements sociaux et notamment l'accession sociale à la propriété.
 
-## ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p032-t334 pages=32 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 750 | 950 | 1 000 | 1 130 | 850 | 1150 | 1 110 | 1 620 | 1800 | 2155 | 2450 | 2450 | 2450 | 2570 |
-<!-- /tableau -->
 
-Source : DGFIP et évaluation préalable de l’article 8 du PLF 2020.
+- **Source** : DGFIP et évaluation préalable de l’article 8 du PLF 2020.
+<!-- /tableau -->
 
 Le nombre de bénéficiaires n’est actuellement pas connu des sources fiscales. Il peut néanmoins être estimé à un peu moins d’un millier d’organismes, soit la grande majorité des 800 organismes HLM qui construisent, auxquels s’ajoutent quelques centaines de promoteurs privés, d’associations ou d’autres entités juridiques.
 
@@ -755,17 +747,15 @@ En termes de pertinence économique, l’aide de TVA a l’avantage d’être pl
 
 Faciliter le réinvestissement des profits dans l'activité pour favoriser le développement et l'amélioration du logement social. L’exonération d’impôt sur les sociétés sur le périmètre du service d’intérêt économique général (SIEG) accompli par les organismes HLM6 est la contrepartie du principe de non lucrativité ou de lucrativité limitée qui leur est appliqué et qui assure que les résultats sont réinvestis et non distribués aux actionnaires.
 
-## ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p034-t298 pages=34 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 650 | 700 | 800 | 750 | 1000 | 1 000 | 1 000 | 950 | 1 000 | 1 220 | 1180 | 1250 | 1240 | 1160 |
-<!-- /tableau -->
 
-Source : DGFIP L’article 96 de la loi de finances pour 2004 a initié l’harmonisation des dispositions applicables aux organismes HLM et aux SEM en matière d’impôt sur les sociétés : l’exonération porte depuis le 1er janvier 2006 sur les activités qui relèvent d’un service d’intérêt général défini par la loi, et ne dépend plus de la forme juridique de l’organisme (SA d’HLM, OPH ou SEM de logement social). La dépense fiscale a progressé de manière importante du fait d’une amélioration de la situation financière des organismes, en particulier grâce à la diminution des frais financiers (le taux du livret A, sur lequel est indexé la majorité de la dette, a diminué jusqu’au taux de 1,25 % en 2009, puis légèrement remonté avant de revenir à ce niveau au 1er août 2013, et d’être ramené à 1 % à compter du 1er août 2014 puis 0,75 % depuis le 1er août 2015.
+- **Source** : DGFIP L’article 96 de la loi de finances pour 2004 a initié l’harmonisation des dispositions applicables aux organismes HLM et aux SEM en matière d’impôt sur les sociétés : l’exonération porte depuis le 1er janvier 2006 sur les activités qui relèvent d’un service d’intérêt général défini par la loi, et ne dépend plus de la forme juridique de l’organisme (SA d’HLM, OPH ou SEM de logement social). La dépense fiscale a progressé de manière importante du fait d’une amélioration de la situation financière des organismes, en particulier grâce à la diminution des frais financiers (le taux du livret A, sur lequel est indexé la majorité de la dette, a diminué jusqu’au taux de 1,25 % en 2009, puis légèrement remonté avant de revenir à ce niveau au 1er août 2013, et d’être ramené à 1 % à compter du 1er août 2014 puis 0,75 % depuis le 1er août 2015.
+<!-- /tableau -->
 
 ## EFFICIENCE DE LA DÉPENSE
 

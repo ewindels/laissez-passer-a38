@@ -29,7 +29,6 @@ errata: []
 # 2027
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ### Sommaire
 
@@ -38,12 +37,10 @@ Introduction Partie I : La démarche de mise en œuvre de la budgétisation int�
 \2. Répondant à un engagement politique fort et s’appuyant sur une expertise technique, le présent Jaune budgétaire s’inscrit dans une dynamique expérimentale, itérative et incrémentale forte 2.1. Les recommandations du rapport de l’IGF-IGAS de 2024 2.2. La mise en œuvre de ces recommandations Partie II : Contributions de trois ministères : le ministère de l’Education nationale, le ministère de l'Agriculture, de l'Agro-alimentaire et de la Souveraineté alimentaire, les ministères économiques et financiers I. Contribution du ministère de l’Education nationale 1. Parcours des élèves, facteurs explicatifs et mesures correctives 1.1 Constat 1.2 Éléments explicatifs 1.3 Mesures correctives 1.3.1 Une politique éducative en faveur de l’égalité filles-garçons 1.3.2 Le plan « Filles et Maths » 1.3.3 Le plan Avenir 2. Le MEN s’engage dans la lutte contre les violences sexistes et sexuelles 2.1 Constat 2.2 Mesures correctives 3. Les personnels sont formés dans l’objectif d’assurer l’égalité entre les filles et les garçons 3.1 La formation des personnels enseignants en matière d’égalité entre les filles et les garçons a été renforcée 3.2 La sensibilisation de tous les personnels est essentielle afin d’assurer l’égalité entre les filles et les garçons
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 II. Contribution du ministère de l'Agriculture, de l'Agro-alimentaire et de la Souveraineté alimentaire : plan d’action pour favoriser la place des femmes en agriculture Axe 1 - Rendre les femmes du monde agricole plus visibles afin de favoriser les vocations 1.1 Constats et objectifs ; 1.2. Valorisation des crédits ; 1.3 Plan d’action Axe 2 - Faire de l’école le lieu de construction de l’égalité et de l’émancipation des femmes 2.1 Constats et objectifs ; 2.2. Valorisation des crédits ; 2.3. Plan d’action Axe 3 - Renforcer l’accompagnement et le soutien des agricultrices dans leur quotidien 3.1 Constats et objectifs ; 3.2 Valorisation des crédits ; 3.3 Plan d’action Axe 4 - Faciliter l’installation, la transmission et l’entrepreneuriat féminin 4.1 Constats et objectifs ; 4.2 Valorisation des crédits ; 4.3 Plan d’action Axe 5 - Sécuriser et améliorer le statut et les conditions de travail des femmes en agriculture 5.1 Constats et objectifs ; 5.2 Valorisation des crédits ; 5.3 Plan d’action Axe 6 - Développer l’engagement des femmes dans les instances de décision 6.1 Constats et objectifs ; 6.2 Valorisation des crédits ; 6.3 Plan d’action III. Contribution des ministères économiques et financiers : Incidence du système des prélèvements obligatoire sur l’Egalité entre les femmes et les hommes 1. L’individualisation par défaut du taux de prélèvement à la source de l’impôt sur le revenu pour les couples soumis à imposition commune constitue une mesure corrective du système de prélèvements obligatoire en promouvant la culture de l’égalité 2. La sécurisation de l’application des réductions d’impôt accordées au titre des dons effectués par les particuliers et les entreprises au profit des organismes d’intérêt général qui agissent en faveur de l’égalité entre les femmes et les hommes 3. Le renforcement de la réduction d’impôt accordée au titre des dons effectués par les particuliers au profit d’organismes d’intérêt général qui, à titre principal et gratuitement, accompagnent les victimes de violence domestique ou contribuent à favoriser leur relogement
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # Introduction
 
@@ -66,7 +63,6 @@ Enfin, conformément aux ambitions de la budgétisation intégrant l’égalité
 Les deux exercices du document de politique transversale (DPT) « Politique d’égalité entre les femmes et les hommes » et Jaune « Impact du budget sur l’égalité entre les femmes et les hommes » restent complémentaires : le DPT donne une photographie annuelle de l’engagement de l’Etat en faveur de l’égalité entre les femmes et les hommes, alors que le Jaune « Impact » ouvre sur une perspective de transformation grâce à l’évaluation et à l’ajustement de politiques publiques performantes et adaptées aux publics visés.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 # Partie I : La démarche de mise en œuvre de la budgétisation intégrant l’égalité
 
@@ -77,7 +73,6 @@ Les deux exercices du document de politique transversale (DPT) « Politique d’
 Prévu par l’article 128 de la loi n°2005-1720 du 30 décembre 2005 de finances rectificative pour 2005, le document de politique transversale « Égalité entre les femmes et les hommes » retrace l’ensemble des mesures concourant à la mise en œuvre de la politique transversale, ainsi que les moyens mobilisés par programme budgétaire. Il met en lumière la cohérence et la complémentarité de l’action de chacun des ministères, au bénéfice de la réduction des inégalités entre les femmes et les hommes dans toutes les sphères de la société. Il comporte une présentation détaillée des dispositifs mis en place, pour l’année à venir, l’année en cours et l’année précédente. Le ministère chargé de l’Egalité entre les femmes et les hommes contribue à cet exercice à la fois au titre du programme 137 – Egalité entre les femmes et les hommes, et par sa mission de conception, d’impulsion, de pilotage et de mise en œuvre de la politique interministérielle. L’élaboration de ce DPT est pilotée par le service des droits des femmes et de l’égalité entre les femmes et les hommes de la direction générale de la cohésion sociale (DGCS-SDFE), en lien étroit avec la direction du Budget (DB). Le DPT Égalité est structuré en sept axes stratégiques : le premier est dédié au programme 137 porté par le ministère chargé de l’Egalité entre les femmes et les hommes. Les quatre suivants reprennent les axes du Plan interministériel pour l’égalité entre les femmes et les hommes « Toutes et Tous Égaux » 2023-2027 : combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive ; améliorer la santé des femmes ; promouvoir l’égalité professionnelle et l’autonomisation économique des femmes ; construire la culture de l’égalité dès le plus jeune âge. Le sixième axe porte sur l’inclusion sociale et le septième sur l’impact de la diplomatie féministe de la France. Le DPT présente un recensement des crédits établi de manière globale et déclarative par chaque responsable de programme, la DGCS-SDFE et la DB accompagnant chaque ministère dans l’identification des crédits concourant à la politique transversale. L’exercice est précisé par l’annexe 1 à la circulaire NOR CPPB2618407C relative au projet de loi de finances pour 2027 - Élaboration des annexes générales Jaunes et des documents de politique transversale. Les dispositifs et actions valorisés relèvent des politiques publiques portées par les programmes, ainsi que de la politique interne des ministères. Les crédits afférents concernent des actions conduites par l’administration centrale et les services déconcentrés. Les crédits affectés aux opérateurs de l’Etat au titre d’actions concourant à l’égalité entre les femmes et les hommes peuvent également être valorisés. Pour 2027, 69 programmes (contre 64 en 2026) participent à l’élaboration du DPT au titre du PLF 2027, dont 56 valorisent leurs crédits (contre 53 en 2026). L’évaluation des crédits du DPT Égalité entre les femmes et les hommes, au titre du PLF 2027, atteint 5,6 milliards d’euros en CP. En outre, les indicateurs figurant au DPT sont repris des projets annuels de performances (PAP), en cohérence avec la poursuite de l’intégration à la maquette de performance d’indicateurs permettant d’évaluer la performance de la dépense à l’aune de son impact sur l’égalité entre les femmes et les hommes. Cette démarche de performance budgétaire permet d’orienter, de mesurer et d’améliorer l’efficacité de la dépense publique. Les circulaires annuelles de performance budgétaire invitent depuis plusieurs années les ministères à décliner de manière sexuée les indicateurs des projets (PAP) et rapports (RAP) annuels de performance. Le DPT donne ainsi une photographie de l’engagement de l’Etat, avec certaines limites (risque de sur ou sous-estimation, méthodologie encore à affiner, etc.). S’il n’a pas directement d’effet transformatif sur le réel, le DPT Egalité concoure à la mise en œuvre de la BIE en ce qu’il permet de dresser un panorama des dépenses identifiées par les ministères comme favorable à l’égalité entre les femmes et les hommes, d’en mesurer l’évolution dans le temps et d’apprécier leur contribution à la politique interministérielle.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 #### 1.2. Les études d’impact des projets de loi
 
@@ -88,7 +83,6 @@ Depuis la loi organique du 15 avril 2009, les projets de loi sont précédés d�
 1 Circulaires du 21 mai 2025 et du 29 mai 2026 relatives à la transmission des articles budgétaires et fiscaux PLF 2027
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ### dans une dynamique expérimentale, itérative et incrémentale forte
 
@@ -99,7 +93,6 @@ Dans le sillage de nombreux pays de l’OCDE et de l’Union européenne et de c
 Dans son rapport remis aux ministres en juin 2024, la mission IGF-IGAS formule des recommandations qui s’articulent autour de six piliers :
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 - L’application de l’obligation d’études d’impact ex ante aux mesures affectant la situation individuelle de personnes, couplée à une amélioration de leur qualité, telles que prévues par différents textes (voir supra) ;
 
@@ -124,7 +117,6 @@ Sur le fondement de ces recommandations, les ministres chargées de l’Educatio
 - Une analyse qualitative des dépenses de l’État est menée pour identifier et corriger les biais en défaveur de l’égalité entre les femmes et les hommes. Le premier secteur concerné a été l’éducation. Les services du ministère de l’Education nationale, avec l’appui de la direction du budget et du SDFE, ont ainsi élaboré un premier Jaune « Impact du budget sur l’égalité entre les femmes et les hommes » centré notamment sur la thématique « Filles et Maths », annexé au PLF 2026. Une première évaluation du Jaune 2026 a permis d’étendre et d’approfondir les études présentées dans le Jaune 2027 :
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 - Le ministère de l’Education nationale (MEN) approfondit cette année la thématique déjà testée en 2026 par une contribution littéraire élargie ;
 
@@ -135,14 +127,12 @@ Sur le fondement de ces recommandations, les ministres chargées de l’Educatio
 Enfin, à ce stade, les deux exercices, DPT « Politique d’égalité entre les femmes et les hommes » et Jaune « Impact du budget sur l’égalité entre les femmes et les hommes » restent complémentaires : le DPT donne une photographie annuelle de l’engagement de l’Etat en faveur de l’égalité entre les femmes et les hommes, alors que le Jaune « Impact » ouvre sur une perspective de transformation grâce à l’évaluation et à l’ajustement de politiques publiques performantes et adaptées aux publics visés.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Partie II : Contributions de trois ministères : le ministère de l’Education nationale, le ministère de l'Agriculture, de l'Agro-alimentaire et de la Souveraineté alimentaire, les ministères économiques et financiers
 
 #### NB : ces éléments sont complémentaires de ceux publiés dans le document de politique transversal « La politique d’égalité entre les femmes et les hommes », annexé au PLF 2027.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 ## I. Contribution du ministère de l’Education nationale :
 
@@ -169,14 +159,11 @@ Les choix de spécialités au lycée, ainsi que les diplômes préparés conduis
 [^2]: 2 Eteve Y., Garnero M., Paillet V., 2025, "Évolution des écarts de performances entre filles et garçons en mathématiques, au fil du temps et de la scolarité", Note d'Information, n° 25-04, DEPP. https://www.education.gouv.fr/evolution-des-ecarts-de-performances-entre-filles-et-garcons-en-mathematiques-au-fil-du-temps-et-de-416485
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 À l’échelle nationale, l’enseignement de spécialité « mathématiques » est celui qui est le plus choisi par les filles en classe de première, et le deuxième en classe de terminale. Néanmoins, les écarts demeurent importants : 57,2 % des filles choisissent cette spécialité en première, contre 77,1 % des garçons, et seules 33,7 % d’entre elles la conservent en terminale, contre 58,8 % des garçons. La spécialité « mathématiques » est celle qui connait le plus fort différentiel d’abandon dans les choix de spécialités entre la classe de 1ère et celle de terminale entre les filles et les garçons avec 18 points d’écart. Ces différents éléments expliquent que les filles ne représentent que 48,4 % des élèves ayant choisi la spécialité mathématiques en première et 41,8 % en terminale.
 
-##### Abandon dans les choix de spécialité entre la 1re générale et la Terminale à la rentrée scolaire 2025
-
 <!-- tableau id=p013-t303 pages=13 -->
-Abandon dans les choix de spécialité entre la 1re générale et la Terminale à la rentrée scolaire 2025
+- **Titre** : Abandon dans les choix de spécialité entre la 1re générale et la Terminale à la rentrée scolaire 2025
 
 |  | Filles | Garçons |
 | --- | --- | --- |
@@ -185,10 +172,8 @@ Abandon dans les choix de spécialité entre la 1re générale et la Terminale �
 | › Part de l’abandon de la spécialité sciences de l’ingénieur et sciences physiques (SI) entre la 1re générale et la Tle générale | 72,1 % | 67,4 % |
 <!-- /tableau -->
 
-##### Part des filles dans les enseignements de spécialité à la rentrée scolaire 2025
-
 <!-- tableau id=p013-t534 pages=13-14 -->
-Part des filles dans les enseignements de spécialité à la rentrée scolaire 2025
+- **Titre** : Part des filles dans les enseignements de spécialité à la rentrée scolaire 2025
 
 |  | Part des élèves | Part des filles |
 | --- | --- | --- |
@@ -204,20 +189,15 @@ Part des filles dans les enseignements de spécialité à la rentrée scolaire 2
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 [^3]: 3 Leduc A., Miconnet N., 2026, « Les choix d’enseignements de spécialité et d’enseignements optionnels à la rentrée 2025 », Note d'Information, n° 26-06, DEPP
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
-
-##### Part des filles dans les enseignements optionnels au lycée général à la rentrée scolaire 2025
 
 <!-- tableau id=p014-t282 pages=14 -->
-Part des filles dans les enseignements optionnels au lycée général à la rentrée scolaire 2025
+- **Titre** : Part des filles dans les enseignements optionnels au lycée général à la rentrée scolaire 2025
 
 |  | Part d’élèves | Part des filles |
 | --- | --- | --- |
@@ -231,10 +211,8 @@ La présence de femmes parmi les enseignants offre aux élèves des modèles aux
 
 En première générale, alors que les femmes représentent 57 % de l’ensemble des enseignants, elles ne représentent que 39 % des enseignants dans la discipline « mathématiques » et 42 % de la discipline « physique-chimie ». Elles sont encore moins nombreuses dans les spécialités « numérique et sciences informatiques » et « sciences de l’ingénieur » (15 % et 9 %).
 
-##### Part de femmes dans les matières scientifiques à la rentrée 2025 parmi les enseignants titulaires en lycée hors CPGE et STS
-
 <!-- tableau id=p014-t560 pages=14 -->
-Part de femmes dans les matières scientifiques à la rentrée 2025 parmi les enseignants titulaires en lycée hors CPGE et STS
+- **Titre** : Part de femmes dans les matières scientifiques à la rentrée 2025 parmi les enseignants titulaires en lycée hors CPGE et STS
 
 | Matière enseignée | Part des enseignantes |
 | --- | --- |
@@ -243,12 +221,11 @@ Part de femmes dans les matières scientifiques à la rentrée 2025 parmi les en
 | ›› Sciences physiques | 42,3 % |
 | ›› Numérique sciences informatiques | 14,8 % |
 | › Ensemble des enseignants des matières ci-dessus | 39,1 % |
+
+- **Source** : DGRH, annuaire EPP, décembre 2025
 <!-- /tableau -->
 
-Source : DGRH, annuaire EPP, décembre 2025
-
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 ### 1.2. Éléments explicatifs
 
@@ -269,7 +246,6 @@ L’égalité est inscrite dans les programmes d’enseignement, notamment dans 
 La mise en œuvre du programme d’enseignement moral et civique (EMC), publié en juin 2024 s’applique désormais à tous les niveaux de classe et fixe les contenus d’enseignement pour chaque année à partir du CP. La thématique de l’égalité entre les femmes et les hommes figure dans le référentiel d’éducation à la citoyenneté qui est inscrite en préambule et est clairement identifiée comme un sujet d’études dans les premier et second degrés (en CM1, 5e et première notamment). Pour l’école élémentaire, une attention particulière est portée au développement des compétences psychosociales (empathie, lutte contre les préjugés), en articulation avec l’éducation à la vie affective et relationnelle. Au cycle 4, les projets d’éducation à la citoyenneté, aux médias et à l’information offrent également un cadre pour éduquer contre le sexisme et les agissements à caractère discriminatoire. Le ministère publie des livrets pédagogiques d’accompagnement pour chaque niveau de classe.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 Soutien aux associations œuvrant pour l’égalité entre les filles et les garçons complémentaires de l’enseignement public, par des subventions et la délivrance d’agréments nationaux et/ou académiques : des subventions ont été accordées, au niveau national, à des associations spécialisées sur l’égalité entre les filles et les garçons et la prévention du sexisme. S’y ajoutent une part des moyens accordés aux grandes associations généralistes, dont l’une des priorités d’intervention, fixée par le ministère, est celle de l’égalité entre les filles et les garçons.
 
@@ -288,7 +264,6 @@ Trois leviers sont activés pour atteindre ces objectifs :
 -la sensibilisation aux biais de genre de l’ensemble des personnels depuis la rentrée 2025 et des formations ciblées à l’enseignement des mathématiques dans le premier degré et au collège (cf. partie n°3) ;
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 -le renforcement de la place des filles dans les enseignements qui mènent aux formations supérieures de l’ingénierie et du numérique, à travers notamment la mise en place d’objectifs cibles dès le lycée et la création de classes à horaires aménagés en quatrième et en troisième en mathématiques et en sciences (CHAMS) ; - la systématisation des rencontres avec des rôles modèles de la troisième à la terminale pour ouvrir les horizons et susciter des vocations.
 
@@ -315,7 +290,6 @@ Les CHAMS poursuivent les objectifs structurants suivants :
 -étudier avec des chercheurs, professionnels et étudiants pour découvrir les métiers et les enjeux des sciences ; s’engager dans un projet collectif ancré dans un questionnement scientifique concret ; apprendre dans un environnement valorisant la réussite, la diversité et l’égalité entre les filles et les garçons.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 ##### Susciter des vocations par la rencontre systématique de rôles modèles
 
@@ -336,37 +310,29 @@ Ainsi, le plan Avenir donne une nouvelle dimension à l’accompagnement à l’
 ### 2. Le MEN s’engage dans la lutte contre les violences sexistes et sexuelles
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 #### 2.1. Constat
 
 Les inégalités entre les filles et les garçons se mesurent également à l’aune de leur exposition au sexisme et aux violences sexuelles. Les dernières enquêtes de climat scolaire et de victimation, menées au collège en 2021-2022 et au lycée en 2022-2023, montrent que les filles sont davantage victimes d’insultes sexistes. Parmi les violences subies par les filles, les violences sexuelles ou à caractère sexuel sont surreprésentées.
 
-##### Tableau 1 : proportion d’élèves de CM1 et CM2 déclarant avoir été victimes d’atteintes à caractère sexiste ou sexuel au cours de l’année scolaire 2020-2021 (en %)
-
 <!-- tableau id=p019-t242 pages=19 -->
-Tableau 1 : proportion d’élèves de CM1 et CM2 déclarant avoir été victimes d’atteintes à caractère sexiste ou sexuel au cours de l’année scolaire 2020-2021 (en %)
+- **Titre** : Tableau 1 : proportion d’élèves de CM1 et CM2 déclarant avoir été victimes d’atteintes à caractère sexiste ou sexuel au cours de l’année scolaire 2020-2021 (en %)
 
 |  | École (CM1 et CM2) › Filles | École (CM1 et CM2) › Garçons | École (CM1 et CM2) › Ensemble |
 | --- | --- | --- | --- |
 | Atteintes sexuelles |  |  |  |
 | › Voyeurisme dans les toilettes | 14 | 16 | 15 |
 | › Embrassade forcée | 9 | 8 | 8 |
+
+- **Lecture** : 14 % des filles de CM1-CM2 déclarent avoir été victimes de voyeurisme dans les toilettes
+- **Champ** : élèves de CM1-CM2 des écoles publiques et privées sous contrat en France.
+- **Source** : DEPP, enquête nationale de climat scolaire et de victimation auprès des élèves de CM1-CM2 en 2020-2021.
 <!-- /tableau -->
 
-Lecture : 14 % des filles de CM1-CM2 déclarent avoir été victimes de voyeurisme dans les toilettes
-
-Champ : élèves de CM1-CM2 des écoles publiques et privées sous contrat en France.
-
-Source : DEPP, enquête nationale de climat scolaire et de victimation auprès des élèves de CM1-CM2 en 2020-2021.
-
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
-
-##### Tableau 2 : proportion de collégiens et collégiennes déclarant avoir été victimes d’atteintes à caractère sexiste ou sexuel au cours de l’année scolaire 2021-2022 (en %)
 
 <!-- tableau id=p020-t131 pages=20 -->
-Tableau 2 : proportion de collégiens et collégiennes déclarant avoir été victimes d’atteintes à caractère sexiste ou sexuel au cours de l’année scolaire 2021-2022 (en %)
+- **Titre** : Tableau 2 : proportion de collégiens et collégiennes déclarant avoir été victimes d’atteintes à caractère sexiste ou sexuel au cours de l’année scolaire 2021-2022 (en %)
 
 |  | Collège › Filles | Collège › Garçons | Collège › Ensemble |
 | --- | --- | --- | --- |
@@ -376,17 +342,14 @@ Tableau 2 : proportion de collégiens et collégiennes déclarant avoir été vi
 | › Voyeurisme | 10 | 7 | 8 |
 | › Caresse forcée | 7 | 6 | 6 |
 | › Baiser forcé | 3 | 3 | 3 |
+
+- **Lecture** : 10 % des collégiennes déclarent avoir été victimes d’insultes sexistes Champ : élèves des collèges publics et privés sous contrat en France. Source : DEPP, enquête nationale de climat scolaire et de victimation auprès des collégiens en 2021-2022.
 <!-- /tableau -->
 
-Lecture : 10 % des collégiennes déclarent avoir été victimes d’insultes sexistes Champ : élèves des collèges publics et privés sous contrat en France. Source : DEPP, enquête nationale de climat scolaire et de victimation auprès des collégiens en 2021-2022.
-
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
-
-##### Tableau 3 : proportion de lycéens et lycéennes déclarant avoir été victimes d’atteintes à caractère sexiste ou sexuel au cours de l’année scolaire 2022-2023 (en %)
 
 <!-- tableau id=p021-t109 pages=21 -->
-Tableau 3 : proportion de lycéens et lycéennes déclarant avoir été victimes d’atteintes à caractère sexiste ou sexuel au cours de l’année scolaire 2022-2023 (en %)
+- **Titre** : Tableau 3 : proportion de lycéens et lycéennes déclarant avoir été victimes d’atteintes à caractère sexiste ou sexuel au cours de l’année scolaire 2022-2023 (en %)
 
 |  | Lycée › Filles | Lycée › Garçons | Lycée › Ensemble |
 | --- | --- | --- | --- |
@@ -396,13 +359,11 @@ Tableau 3 : proportion de lycéens et lycéennes déclarant avoir été victimes
 | › Comportement déplacé à caractère sexuel | 14 | 3 | 9 |
 | ›› Intimidation ou offense à caractère sexuel | 8 | 2 | 5 |
 | ›› Violence à caractère sexuel | 4 | 2 | 3 |
+
+- **Lecture** : 8 % des lycéennes déclarent avoir été victimes d’insultes sexistes
+- **Champ** : élèves des lycées publics et privés sous contrat en France.
+- **Source** : DEPP, enquête nationale de climat scolaire et de victimation auprès des lycéens en 2022-2023.
 <!-- /tableau -->
-
-Lecture : 8 % des lycéennes déclarent avoir été victimes d’insultes sexistes
-
-Champ : élèves des lycées publics et privés sous contrat en France.
-
-Source : DEPP, enquête nationale de climat scolaire et de victimation auprès des lycéens en 2022-2023.
 
 Ces données permettent de montrer que les VSS sont plus souvent faites aux filles et aux femmes. L’enquête Sivis (Système d’information et de vigilance sur la sécurité scolaire) sur l’année scolaire 2023-2024 permet de montrer que les VSS sont le plus souvent le fait des garçons et des hommes :
 
@@ -417,7 +378,6 @@ Du côté des formations, deux séminaires nationaux ont été organisés depuis
 -un premier en mars 2025, à destination des équipes académiques de pilotage en éducation à la sexualité, afin de réfléchir collectivement aux enjeux pédagogiques et organisationnels liés à la mise en œuvre du programme ; - un second, en mars 2026, à destination des personnels d’inspection du premier degré, avec l’objectif de les outiller pour déployer, sur leur territoire, la formation des personnels.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 En complément de ces formations nationales en présentiel, deux modules d’auto-formation, déclinés pour le premier degré, ont été mis en ligne sur la plateforme dédiée du ministère, Magistère. Par ailleurs, des livrets pédagogiques, proposant trois séances spécifiques pour chaque niveau de classe, chacune visant des objectifs d’apprentissage du programme, sont également produits afin d’accompagner les personnels dans la compréhension des grandes intentions du programme et de leur mise en œuvre. À ce jour, le livret pédagogique « Avant 4 ans » ainsi que ceux pour les classes de CP, CE1 et CM2 ont été publiés sur le portail Éducation.
 
@@ -440,7 +400,6 @@ Pour accompagner la mise en œuvre d’un module de sensibilisation de deux heur
 La formation des formateurs visant à développer la pédagogie égalitaire dans toutes les disciplines s’inscrit dans le cadre d’un dispositif intégré au programme national de formation (PNF) 2025-2026 intitulé « Lab formatif égalité filles-garçons dans les enseignements ». Chaque séance de cette formation, composée d’apports institutionnels, de contenus issus de la recherche et de témoignages de professionnels de terrain, outille les participants pour observer, expérimenter et diffuser des pratiques favorisant l’égalité filles-garçons dans différents champs de l’enseignement : la gestion équilibrée des prises de parole, l’utilisation d’un langage égalitaire, le choix des supports pédagogiques, les modalités de travail coopératives, le statut de l’erreur, le retour que les enseignants font aux élèves sur leurs apprentissages et les appréciations. Les formateurs, formés dans le cadre de ce Lab formatif, pourront contribuer aux programmes académiques de formation (PAF) des trois prochaines années. À l’automne 2025, près de 200 conseillers et conseillères pédagogiques ont suivi cette formation de six semaines, articulée autour d’un webinaire et d’un atelier de mise en pratique hebdomadaires. Les webinaires ont également été ouverts à environ 2 200 participantes et participants, dont près de la moitié issue du premier degré.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Plan de formation pluriannuel à la prévention des biais de genre et des stéréotypes dans l’apprentissage des mathématiques  est en cours de déploiement. Ce plan a permis de renforcer la prise en compte des enjeux d’égalité dans les formations nationales consacrées à l’apprentissage des mathématiques notamment dans le cadre du Plan mathématiques premier degré destiné à former les conseillers pédagogiques référents mathématiques de circonscription. Dans le second degré, près de 200 enseignants et enseignantes du second degré, formateurs et formatrices disciplinaires, ont suivi cette formation de six semaines, articulée autour d’un webinaire et d’un atelier de mise en pratique hebdomadaires. Les webinaires ont également été ouverts à environ 2 200 participantes et participants, dont près de la moitié issue du second degré.
 
@@ -455,7 +414,6 @@ Le ministère a ainsi renforcé la formation des cadres, personnels d’inspecti
 Une charte rappelant le rôle des gestes professionnels dans la promotion de l’égalité, déclinée pour le premier et le second degrés, a été mise à disposition afin d’être affichée dans les salles des personnels. Elle constitue un support de sensibilisation et de formation aux enjeux de pédagogie égalitaire. Il s’agit d’un support à destination des enseignantes et des enseignants, qui par leurs pratiques et gestes professionnels, contribuent, au sein de la classe et l’établissement scolaire, à garantir et mettre en œuvre l’égalité filles-garçons. La charte est composée de sept articles autour de trois thématiques, avec une déclinaison pour le premier et le second degrés :
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 - agir pour l’égalité filles-garçons au quotidien dans l’école/l’établissement : culture du respect mutuel et lutte contre les propos et comportements sexistes, langage égalitaire, organisation des espaces scolaires ;
 
@@ -466,7 +424,6 @@ Une charte rappelant le rôle des gestes professionnels dans la promotion de l�
 Le document peut également servir de support à la formation des personnels sur les enjeux de pédagogie égalitaire. Il est disponible sur le portail Éducation et a été diffusé dans le cadre du « Lab formatif égalité filles-garçons dans les enseignements » s’agissant également d’un support à la formation des personnels sur les enjeux de pédagogie égalitaire.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ## II. Contribution du ministère de l'Agriculture, de l'Agro- alimentaire et de la Souveraineté alimentaire : Plan d’action pour favoriser la place des femmes en agriculture
 
@@ -478,10 +435,8 @@ La consultation citoyenne fait ressortir trois freins majeurs à l’orientation
 
 %) et la méconnaissance des métiers (14 %). Le premier axe vise donc à renforcer la visibilité des femmes dans les métiers agricoles et à valoriser leurs parcours. Malgré leur contribution essentielle au développement des territoires et des filières, elles restent insuffisamment représentées dans les campagnes de communication, les événements professionnels et les instances de représentation. Les actions conduites doivent promouvoir des modèles inspirants, lutter contre les stéréotypes de genre et faire connaître la diversité des parcours professionnels féminins. Elles mobilisent les outils de communication ministériels, les établissements d’enseignement agricole, les partenaires institutionnels et les réseaux professionnels. Cet axe contribue ainsi à renforcer l’attractivité des métiers agricoles et à encourager les jeunes filles à envisager une carrière dans les secteurs du vivant.
 
-#### 1.2. Valorisation des financements
-
 <!-- tableau id=p025-t467 pages=25 -->
-1.2. Valorisation des financements
+- **Titre** : 1.2. Valorisation des financements
 
 | Programme ou financement | Service pilote | Actions concernées | Crédits |
 | --- | --- | --- | --- |
@@ -492,7 +447,6 @@ La consultation citoyenne fait ressortir trois freins majeurs à l’orientation
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 Programme 143 – Enseignement
 
@@ -510,10 +464,8 @@ DGER
 
 féminin
 
-#### 1.3 Plan d’action
-
 <!-- tableau id=p026-t187 pages=26 -->
-1.3 Plan d’action
+- **Titre** : 1.3 Plan d’action
 
 |  |  |  |  | Indicate |  |  |  | Atteinte de | Trajectoire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -550,7 +502,6 @@ féminin
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 <!-- tableau id=p027-t072 pages=27 -->
 | Axe 1 3. Expérime ntation d’une indicatio n / logo « Femmes Agri » | DICO M DGPE | P215 (communicati on) avec contribution P149Compéti tivité et durabilité de l’agriculture | Valoriser les productions réalisées par des femmes et accroître leur visibilité économique. | Nombre de départe ments ou territoir es | 2026-2027. | 10 départeme nts en 2026 ; 20 en 2027. | Cadrage de l’expérimentat ion et identification des territoires pilotes en année N. | Dispositif en préparatio n ; cadrage et identificati on des territoires pilotes à finaliser. | Lancement expériment al en 2027, puis extension progressive en fonction du retour d’expérienc e. |
@@ -586,14 +537,11 @@ La consultation citoyenne a montré que les femmes sont encore confrontées, dan
 Par exemple, pour 44 % des répondants, les raisons évoquées pour expliquer les difficultés particulières pour les femmes au moment de s’installer serait les préjugés. Or la culture de l’égalité et la lutte contre les stéréotypes s’apprend dès le plus jeune âge, et c’est pourquoi l’enseignement agricole développe depuis des années des mesures en ce sens.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 L’enseignement agricole accueille environ 219 000 apprenants, dont 171 000 élèves et étudiants et 48 000 apprentis. Les filles représentent 46 % des effectifs, mais leur présence demeure très variable selon les filières et les métiers préparés. Les choix d’orientation se construisent tôt et restent marqués par des stéréotypes de genre qui peuvent limiter les ambitions et concentrer les jeunes filles dans certaines spécialités. Le deuxième axe vise à garantir un accès égal aux formations agricoles et aux parcours de qualification. Il agit sur la formation des personnels, la sensibilisation des apprenants, la mixité des formations, le mentorat et la valorisation de l’entrepreneuriat féminin. L’objectif est de faire de l’enseignement agricole un levier du renouvellement des générations et de l’émancipation professionnelle.
 
-#### 2.2. Valorisation des financements
-
 <!-- tableau id=p028-t272 pages=28 -->
-2.2. Valorisation des financements
+- **Titre** : 2.2. Valorisation des financements
 
 | Programme 143 Enseignement technique agricole | DGER | Formation des personnels éducatifs à l’orientation et aux stéréotypes ; Sensibilisation de tous les apprenants à l’égalité ; Mentorat « Une agricultrice / une élève » ; Accompagnement renforcé des filles dans la recherche de stage ; Promotion de l’accès des filles de 3e et de 2nde aux stages de découverte ; Temps spécifiques sur l’entrepreneuriat féminin dans les formations ; Partenariat avec 100 000 Entrepreneurs | DPT P143 T2 et HT2 |
 | --- | --- | --- | --- |
@@ -603,7 +551,6 @@ L’enseignement agricole accueille environ 219 000 apprenants, dont 171 000 él
 #### 2.3. Plan d’action
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 <!-- tableau id=p029-t014 pages=29 -->
 | Axe / mesure | Pilote | Program me budgétai re | Objectif d’égalité | Indicateur de suivi | Calendri er | Cible du plan | Cible année N | Atteinte de la cible année N | Trajectoire pluriannuelle |
@@ -633,7 +580,6 @@ L’enseignement agricole accueille environ 219 000 apprenants, dont 171 000 él
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 Finalisati on de la platefor me, de la conventi
 
@@ -822,7 +768,6 @@ s concerné es à partir de
 2026/2027 ; suivi annuel des interventions
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 2026/202
 
@@ -907,7 +852,6 @@ COG MSA 2026-2030
 MSA
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 <!-- tableau id=p032-t086 pages=32 -->
 | Programme 149 / COG MSA 2026-2030 | SG/SAFSL, avec CCMSA et services remplacement | SG/SAFSL, avec CCMSA et services remplacement | la les de | Adapter le remplacement aux contraintes horaires des agricultrices | MSA et SRF |
@@ -1034,7 +978,6 @@ Déploie ment progressi
 [^80]: 80 % des remplace ments
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 <!-- tableau id=p033-t072 pages=33 -->
 | le | et les | COG | congé | s avec | CCMS | répondan | opération | du 8 juin | f après |
@@ -1077,7 +1020,6 @@ Déploie ment progressi
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 handicap
 
@@ -1138,7 +1080,6 @@ DGPE Rubriques dédiées dans le système d’information FSA
 À compléter
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 Programme 149 –
 
@@ -1150,10 +1091,8 @@ Bilan annuel des CRIT sur les actions femmes À compléter
 
 les CRIT et les DRAAF
 
-#### 4.3 Plan d’action
-
 <!-- tableau id=p035-t200 pages=35 -->
-4.3 Plan d’action
+- **Titre** : 4.3 Plan d’action
 
 | Axe / | Pilote | Programm e | Objectif | Indicateur | Calen | Cible du | Cible année | Atteinte de la | Trajectoir e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1186,7 +1125,6 @@ les CRIT et les DRAAF
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 <!-- tableau id=p036-t072 pages=36-37 -->
 | Axe 4 |  |  | l’entrepren euriat féminin. | accompag nement dédiés. |  |  | Banque Populai re et Crédit Mutuel. | des finance ments ; campag ne transmis sion exposée à 90 % des 25-59 ans. › FSA en préparat ion ; | à des critères d’entrepre neuriat féminin. › Mise en |
@@ -1247,7 +1185,6 @@ les CRIT et les DRAAF
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 ### Axe 5 - Sécuriser et améliorer le statut et les conditions de travail des femmes en agriculture
 
@@ -1258,7 +1195,6 @@ La sécurisation du statut professionnel conditionne l’autonomie économique e
 #### 5.2 Valorisation des financements
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 <!-- tableau id=p038-t073 pages=38 -->
 | Programme ou |  |  |  |
@@ -1275,12 +1211,9 @@ La sécurisation du statut professionnel conditionne l’autonomie économique e
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
-
-#### 5.3 Plan d’action
 
 <!-- tableau id=p039-t104 pages=39 -->
-5.3 Plan d’action
+- **Titre** : 5.3 Plan d’action
 
 | Axe / | Pilote | Program me | Object if | Indicat eur de | Cale ndrie r | Cible du | Cible | Atteinte de la cible | Trajectoi re |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1321,7 +1254,6 @@ La sécurisation du statut professionnel conditionne l’autonomie économique e
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 <!-- tableau id=p040-t072 pages=40-41 -->
 | Axe 5 29. Exonérat ion dégressiv e de cotisatio ns sociales pour les conjoints collabor ateurs devenan t chefs d’exploit ation | SG/S AFSL avec la DSS et la CCM SA | Program me 149 / mesure relevant du PLFSS | Lever le frein financi er au passag e vers un statut de cheffe d’expl oitatio n. | Nombr e de femme s concer nées. | PLFS S 2026. | Entrée en vigueur au 1er janvier 2027. | Préparati on de la mise en œuvre. | Mesure adoptée dans le cadre de la loi de financem ent de la sécurité sociale pour 2026 ; entrée en vigueur prévue au 1er janvier 2027. | Suivi des bénéficia ires à partir de 2027 ; premier bilan en 2027. |
@@ -1384,10 +1316,8 @@ La sécurisation du statut professionnel conditionne l’autonomie économique e
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 <!-- tableau id=p042-t072 pages=42 -->
 |  |  |  | Prendr |  | 2025 - 2030. |  |  | L’analyse |  |
@@ -1426,16 +1356,13 @@ La sécurisation du statut professionnel conditionne l’autonomie économique e
 ### Axe 6 - Développer l’engagement des femmes dans les instances de décision
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 #### 6.1 Constats et objectifs
 
 Les femmes restent sous-représentées dans de nombreuses instances professionnelles et administratives du monde agricole. Cette situation réduit leur participation aux décisions qui structurent les filières et les territoires. Le sixième axe vise à faire progresser la parité dans les commissions administratives agricoles et les organismes sous tutelle, à rendre la représentation des femmes plus transparente, à élargir le vivier de candidates et à lever les freins organisationnels à l’exercice des responsabilités. Les actions portent sur les règles de composition, la publication d’un index, la formation, la communication lors des renouvellements et la diffusion d’une charte des temps.
 
-#### 6.2 Valorisation des financements
-
 <!-- tableau id=p043-t244 pages=43 -->
-6.2 Valorisation des financements
+- **Titre** : 6.2 Valorisation des financements
 
 | Programme ou |  |  |  |
 | --- | --- | --- | --- |
@@ -1452,7 +1379,6 @@ Les femmes restent sous-représentées dans de nombreuses instances professionne
 #### 6.3 Plan d’action
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 <!-- tableau id=p044-t073 pages=44 -->
 |  | Pilote | Programm |  |  |  |  |  | Atteinte | Trajectoir |
@@ -1491,7 +1417,6 @@ Les femmes restent sous-représentées dans de nombreuses instances professionne
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 Actions de sensibilis ation et valorisat
 
@@ -1666,7 +1591,6 @@ l’axe 6.
 [^50]: 50 % en 2026 ; 100
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 ## III. Contribution des ministères économiques et financiers :
 
@@ -1693,7 +1617,6 @@ Pour ouvrir droit aux réductions d’impôt, les organismes d’intérêt gén�
 Si les dons effectués par les particuliers et les entreprises au profit d’organismes d’intérêt général qui concourent à l’égalité entre les femmes et les hommes étaient déjà éligibles aux réductions d’impôt prévues aux articles 200 et 238 bis du code général des impôts, l’article 16 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 a permis de conforter leur éligibilité en inscrivant expressément ce caractère dans la loi.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 Cette mesure, qui avait été également annoncée par la Première ministre, le 8 mars 2023 dans le cadre de la présentation du plan interministériel pour l’égalité entre les femmes et les hommes (2023-2027), est destinée à encourager les dons au profit de ces organismes.
 

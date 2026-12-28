@@ -20,7 +20,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 ## CONSEIL DES PRELEVEMENTS OBLIGATOIRES
 
@@ -41,7 +40,6 @@ Mai 2015 (Ce rapport a été établi sous la seule responsabilité de son auteur
 Il n’engage pas le Conseil des prélèvements obligatoires).
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 <!-- sommaire -->
 - SYNTHESE — p. 5
@@ -71,7 +69,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires).
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 ### 2.1.3. L’incidence de la fiscalité sur les prix peut dépendre du degré et du
 
@@ -97,7 +94,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires).
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 ## Synthèse
 
@@ -114,7 +110,6 @@ La première partie de ce rapport présente ainsi une décomposition fine des re
 [^1]: 1 Le terme de « neutralité » s’entend ici au sens de « neutralité vis-à-vis de l’efficacité productive », concept qui sera détaillé dans le rapport.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Une part importante des dépenses des ménages n’est cependant pas soumise à la TVA, et les biens taxés bénéficient substantiellement des taux réduits (près de 40% de l’assiette taxée). Alors que le taux normal de TVA est de 20% en 2014, le taux moyen estimé sur les transactions monétaires effectives des ménages est de 15%, et de 10 % sur l’ensemble de la consommation des ménages au sens des comptes nationaux.
 
@@ -139,7 +134,6 @@ Les études économiques théoriques montrent en effet que l’incidence réelle
 [^2]: 2 Selon Carbonnier (2008).
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 À long terme, la part de la TVA effectivement supportée par les consommateurs est probablement supérieure à ce que montre sa répartition comptable ou ce qui ressort des analyses empiriques sur les modifications de taux. En effet, l’offre s’ajuste plus fortement à long terme, notamment par l’entrée ou la sortie d’entreprises du marché ou par l’adaptation du stock de capital des entreprises en place, ce qui tend à augmenter la capacité qu’ont les entreprises à répercuter la TVA sur le consommateur. Mais ces effets de long terme d’une variation de TVA sont délicats à évaluer empiriquement.
 
@@ -154,12 +148,10 @@ Enfin, dresser un panorama de l’incidence économique de la TVA serait incompl
 De ce fait, à long terme, dans le contexte français où l’essentiel des prestations sont indexées sur l’inflation, on s’attend à des effets modérés mais positifs des modifications de la fiscalité de type TVA sociale ou dévaluation fiscale consistant à transférer une part de la fiscalité pesant sur le travail vers la TVA. Ceci tend à être confirmé par la littérature économique sur le sujet, même si les résultats restent très sensibles aux spécifications des modèles utilisés. De plus, un transfert de la TVA vers la CVAE serait plutôt récessif à long terme car cette dernière pèse davantage sur le capital productif et les exportations.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 Par ailleurs, de telles substitutions de fiscalité peuvent avoir des effets transitoires importants. En effet, les dynamiques d’ajustement des différentes variables sont hétérogènes : par exemple, les salaires peuvent réagir avec retard aux variations de prix. Ainsi, à l’instar des dévaluations monétaires, les dévaluations fiscales de type TVA sociale stimulent la compétitivité, mais ces effets dépendent également de la réaction des partenaires commerciaux de la France.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ## Introduction
 
@@ -203,7 +195,6 @@ Ce regain d’intérêt pour les recettes de TVA en Europe masque en réalité d
 [^3]: 3 Commission européenne, Taxation trends in the European Union, 2014. Les données relatives aux années 2013 et 2014 ne sont pas disponibles lors de la rédaction de ce rapport. 4 Andrivon J.-A. (2014), « La taxe sur la valeur ajoutée dans l’Union européenne », Trésor Éco n°148.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 Or, l’incidence économique de la TVA, qui a déjà fait l’objet d’un rapport particulier à l’occasion des travaux du Conseil des impôts sur la TVA en 20015, est une question particulièrement complexe. En effet, l’assiette de la TVA, en raison de son mode de collecte, n’est ni égale à la consommation des ménages, ni égale à la valeur ajoutée des entreprises. Afin de réaliser des analyses microéconomique ou macroéconomique, il convient donc dans un premier temps de préciser cette assiette. En effet, les résultats des modèles macro économétriques peuvent être sensibles aux hypothèses retenues sur la part de la TVA qui pèse sur le capital ou sur les administrations publiques, et ces données ne sont pas disponibles directement.
 
@@ -216,7 +207,6 @@ Il convient enfin de préciser que les analyses présentées dans ce rapport ne 
 [^5]: 5 Bensmail S., « La taxe sur la valeur ajoutée : enjeux de politique économique », XIXème rapport du Conseil des Impôts, 2001. 6 Cette décomposition par agent permet notamment d’estimer le rendement du « point TVA », c’est-à-dire le rendement d’une hausse de 1% des taux de TVA à comportements inchangés.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 ## 1. Comptablement, la TVA porte sur l'ensemble des agents de l'économie, mais les ménages en sont les principaux contributeurs (70%)
 
@@ -233,7 +223,6 @@ Les principes fondateurs de la TVA, posés par la loi du 10 décembre 1954, visa
 La TVA est donc due par les consommateurs, c’est-à-dire les acheteurs des biens. Pourtant, en pratique, ce ne sont pas ces contribuables qui reversent la taxe au Trésor public, mais les assujettis (les vendeurs de biens et prestataires de services), via le mécanisme des paiements fractionnés. En ce sens, la situation est quelque peu analogue à celles des cotisations sociales salariales : celles-ci sont dues par les salariés mais comme elles sont directement prélevées à la source, les « bénéficiaires » ne sont pas chargés de les verser à l’État ou aux administrations de sécurité sociale.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 Ainsi, les entreprises assujetties doivent collecter de la TVA sur l’ensemble de leurs ventes : à chaque fois qu’une entreprise vend un bien, elle collecte de la TVA, dont le taux peut dépendre de la nature du bien vendu (cf. 1.2.3). En contrepartie, ces mêmes entreprises ont le droit de déduire la TVA qu’elles ont acquittée sur leurs achats7. Une entreprise devra donc, à intervalles réguliers, reverser au Trésor public la TVA collectée sur ses ventes, nette de la TVA acquittée sur ses achats. Si le taux de TVA est identique sur ses achats et ses ventes, et que les achats ne sont que des consommations intermédiaires, le montant de TVA reversé à l’État est donc proportionnel à la valeur ajoutée de l’entreprise.
 
@@ -252,7 +241,6 @@ De ce fait, l’assiette de la TVA est différente de l’assiette de la CVAE. E
 [^7]: 7 Si la TVA acquittée sur les achats est supérieure à la TVA collectée sur les ventes, ou encore si l’entreprise réalise une part significative de son chiffre d’affaires à l’exportation, l’entreprise peut demander le remboursement de l’excédent ou le reporter à la période suivante. Cette situation peut se produire par exemple si durant la période de référence l’entreprise a dû acheter de grande quantité de matières premières mais qu’elle n’a pas encore vendu les produits finis, ou si le taux de TVA applicable à ses ventes est inférieur au taux de TVA qu’elle acquitte sur ses achats. 8 On néglige la variation des stocks, et à ce stade l’existence d’impôts et de subventions sur les produits.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 #### Encadré 1 : L’ équilibre « emplois-ressources » dans les comptes nationaux
 
@@ -351,7 +339,6 @@ déductibles
 [^9]: 9 Cette vision est légèrement simplificatrice, dans la mesure où les ménages s’acquittent également de dépenses d’investissement, voire de consommations intermédiaires.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 #### 1.1.2. Le processus de collecte de la TVA, diffus tout au long de la chaîne de valeur, l’éloigne d’autres taxes sur les ventes ou le chiffre d’affaires
 
@@ -374,7 +361,6 @@ L’État observe donc uniquement la somme des montants de TVA reversés par les
 [^10]: 10 On néglige ici la question des acquisitions intra-communautaires, lors desquelles la TVA est collectée par le preneur et non le vendeur. Pour plus de détails sur le sujet, on pourra se référer au premier rapport particulier sur le cadre juridique de la TVA. 11 Cette TVA « super-brute » n’est pas collectée par l’État car les entreprises peuvent déduire la TVA sur leurs intrants avant de reverser la TVA. En revanche, cette TVA « super-brute » peut être calculée comme la somme des TVA collectées déclarées par les entreprises. 12 Ce chiffre a été évalué à partir de l’agrégation des déclarations de TVA (source DGFiP – GF3C) déposées par les entreprises, qui mentionnent les montants de TVA collectée, avant soustraction de la TVA déductible. 13 Néanmoins, selon le rapport particulier n°1 (point 44), un remboursement exceptionnel pour une entreprise non structurellement créditrice de TVA fait généralement l’objet d’une vérification en amont par l’administration fiscale. 14 Source DGFiP, GF3-C.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Enfin, les recettes fiscales nettes de TVA correspondent à cette TVA brute (187,9 Md€ en 2014) minorée des remboursements et dégrèvements (49,6 Md€ en 2014).15
 
@@ -443,7 +429,6 @@ En conséquence, via le mécanisme de déductions et remboursements, la TVA port
 [^15]: 15 Ces recettes fiscales nettes correspondent ici seulement aux recettes pour l’État : elles n’incluent pas la part des recettes de TVA reversée aux administrations de sécurité sociale. Les données sont publiées dans les documents annexés au projet de loi de finances pour 2016. 16 Ceci n’est valable que s’il est fait abstraction de la partie de la TVA nette correspondant aux reports de crédits. 17 On entend par “consommateurs domestiques” les agents consommant des biens sur le territoire français : en pratique, les biens consommés en France par des étrangers sont certes des exportations au sens des comptes nationaux, mais supportent la TVA. Pour ce rapport, on inclut donc dans la consommation domestique la consommation des étrangers sur le territoire français. 18 Diamond, P.A. et Mirrlees J.A., “Optimal Taxation and Public Production I: Production Efficiency” et “II: Tax Rules”, American Economic Review, 1971.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 En effet, on peut se convaincre de cette propriété en considérant un modèle simple où trois entreprises sont intégrées verticalement pour produire un bien destiné à la consommation finale. On suppose dans un premier temps que ces trois entreprises sont assujetties (le taux de TVA qui leur est appliqué peut en revanche varier). De plus, la première entreprise est supposée ne pas avoir recours à des consommations intermédiaires : on peut par exemple considérer qu’elle fournit de la main-d’œuvre de sous-traitance à la deuxième entreprise.
 
@@ -490,7 +475,6 @@ Ce modèle simplifié montre que la TVA dans son principe fondateur est bien une
 [^19]: 19 Sauf pour ce qui est de l’effet sur la trésorerie évoqué dans l’encadré 4.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 Même si d’un point de vue économique la TVA se rapproche d’une taxe sur les ventes (sales-tax), comme celle appliquée par exemple aux États-Unis et au Canada, sa mise en place pratique lui confère certains avantages. Ce type d’impôt est, comme la TVA, prélevé lors des transactions, mais les consommateurs intermédiaires, sous réserve de production d’un certificat de revente, ne sont pas concernés. Il n’y a donc pas de système de déduction ou de remboursements comme pour la TVA. A priori, une taxe sur les ventes « simple » présente l’avantage de réduire le nombre de redevables et de simplifier le système. Cependant, des analyses empiriques ont pu montrer que ce mécanisme ne permettait pas de cibler correctement la consommation finale : selon Ring (1999)20, 40% des recettes des taxes sur les ventes de détail provenaient en réalité d’achats réalisés par des entreprises. En outre, le mécanisme de déductions en chaîne qui caractérise la TVA rend cet impôt plus complexe à frauder puisque le remboursement des charges est conditionné par la déclaration du chiffre d’affaires, réduisant donc les incitations à dissimuler une part de l’activité21.
 
@@ -513,7 +497,6 @@ Dans le cas d’une livraison de bien, la TVA est exigible à la livraison (le p
 [^20]: 20 Ring R., "Consumers' share and producers' share of the General Sales Tax", National Tax Journal, 1999. 21 Cf. rapport particulier n°1. 22 Dans le cadre du Pacte de responsabilité et de solidarité, la suppression de la C3S a été annoncée à l’horizon 2017.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 L’effet de la TVA sur la trésorerie des entreprises est donc a priori ambigu et peut dépendre de la nature de l’activité, qui détermine les taux applicables sur les ventes et les intrants, de la longueur du cycle de production, des comportements de dépôts de demande de remboursement, ainsi que des délais de traitement par l’administration fiscale des remboursements.
 
@@ -532,7 +515,6 @@ Les avantages du processus de collecte de la TVA rendent cependant difficile l�
 Pour autant, une telle décomposition est possible grâce à la mobilisation des tableaux des « entrées-sorties » des comptes nationaux24, assortie d’une analyse de la législation. Elle nécessite par ailleurs des calculs statistiques visant à prendre en compte la capacité qu’ont les entreprises à déduire la TVA sur leurs intrants. L’ensemble de ce travail est réalisé grâce 23 Il s’agit de l’indicateur « 1.1 : Taux de demandes de remboursement de crédit de TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours » du programme n°200 (« Remboursements et dégrèvements »). 24 Le tableau d'entrées-sorties (TES) des comptes nationaux analyse chacun des produits selon son origine (production nationale ou importations) et sa destination (consommation finale, exportations, investissements).  Pour chaque produit, le TES établit l'équilibre comptable ressources-emploi. Pour chaque branche, le TES établit la valeur ajoutée (brute).
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 au « modèle TVA » de la direction générale du Trésor (DG Trésor), qui fonde les résultats présentés dans le présent rapport. Son fonctionnement, détaillé en annexe, peut être succinctement résumé ainsi :
 
@@ -549,7 +531,6 @@ Dès lors, en décomposant les recettes de TVA selon la typologie présentée pl
 [^25]: 25 Sauf mention contraire explicite, les chiffres présentés reposent sur les résultats de l’analyse de la TVA sur le compte semi-définitif 2012 en base 2010 à législation 2014, élaborée par la DG du Trésor. 26 Une analyse détaillée de la fraude à la TVA sera menée dans le rapport particulier n°6.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 #### Figure 1 : Décomposition sommaire par agent de la TVA théorique 2014 (en %).
 
@@ -584,12 +565,9 @@ Conventionnellement en comptabilité nationale, l’investissement des ménages 
 Une part importante de la TVA des ménages porte sur leurs dépenses en produits issus de l’industrie manufacturière (agro-alimentaire, textile, carburants) et leurs dépenses de construction. Ces deux secteurs représentent à eux seuls plus des deux tiers (71,3%) de la TVA des ménages.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
-
-#### Tableau 1 : Part de la TVA théorique payée directement par les ménages en 2012 selon la législation 2014 (en %).
 
 <!-- tableau id=p021-t097 pages=21 -->
-Tableau 1 : Part de la TVA théorique payée directement par les ménages en 2012 selon la législation 2014 (en %).
+- **Titre** : Tableau 1 : Part de la TVA théorique payée directement par les ménages en 2012 selon la législation 2014 (en %).
 
 | Consommation finale et investissement des ménages | Répartition de la TVA |
 | --- | --- |
@@ -604,9 +582,9 @@ Tableau 1 : Part de la TVA théorique payée directement par les ménages en 201
 | ›› Activités spécialisées, scientifiques et techniques et activités de services admin. et de soutien | 4,2% |
 | ›› Administration publique, enseignement, santé humaine et action sociale | 0,9% |
 | › Autres activités de services | 3,3% |
-<!-- /tableau -->
 
-Source : Insee, modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014), calculs du rapporteur.
+- **Source** : Insee, modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014), calculs du rapporteur.
+<!-- /tableau -->
 
 #### 1.2.2. L’assiette de la consommation des ménages assujettie à la TVA est différente de la consommation des ménages en comptabilité nationale
 
@@ -621,16 +599,13 @@ Par ailleurs, certaines transactions monétaires ne donnent pas lieu à des vers
 [^27]: 27 Source : Insee. 28 Les branches non marchandes regroupent les administrations publiques et les ISBLSM (Institutions Sans But Lucratif au Service des Ménages) qui regroupent l'ensemble des unités privées dotées de la personnalité juridique qui produisent des biens et services non marchands au profit des ménages.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 - d’opérations réalisées par des assujettis mais exonérées de TVA. C’est par exemple le cas de la plupart des services bancaires et d’assurance (cf. 1.5.2), des services de fourniture d’eau dans les communes de moins de 3 000 habitants exerçant ce service en régie directe, des prestations de traitement des déchets lorsque le service est financé par la taxe d’enlèvement sur les ordures ménagères (TEOM), ou encore des pourboires donnés aux employés dans le secteur de l’hôtellerie-restauration.
 
 Au total, près d’un tiers de la consommation et de l’investissement des ménages enregistré dans les comptes nationaux ne fait pas partie de l’assiette de l’impôt (cf. tableau 2). En conséquence, le taux moyen de TVA sur les assiettes correspondant à des transactions monétaires effectives supporté par les ménages avoisine 15% (pour mémoire, il est égal à 10% si on rapporte la TVA à l’ensemble de la consommation des comptes nationaux).
 
-#### Tableau 2 : Passage de la consommation et l’investissement des ménages à l’assiette de la TVA des ménages (Md€).
-
 <!-- tableau id=p022-t315 pages=22 -->
-Tableau 2 : Passage de la consommation et l’investissement des ménages à l’assiette de la TVA des ménages (Md€).
+- **Titre** : Tableau 2 : Passage de la consommation et l’investissement des ménages à l’assiette de la TVA des ménages (Md€).
 
 |  |  |
 | --- | --- |
@@ -655,12 +630,11 @@ Tableau 2 : Passage de la consommation et l’investissement des ménages à l�
 | Activités de poste | 1,3 |
 | Autres | 11,4 |
 | Assiette TVA pour les ménages | 769,1 |
+
+- **Source** : Insee, modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014), calculs du rapporteur.
 <!-- /tableau -->
 
-Source : Insee, modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014), calculs du rapporteur.
-
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 #### 1.2.3. Les dépenses des ménages bénéficient de l’application de taux réduits sur certains produits.
 
@@ -681,12 +655,9 @@ En 2014, la part des dépenses des ménages effectivement soumises à la TVA con
 [^29]: 29 Les travaux de rénovation dans les logements non éligibles au taux de 5,5% sont passibles du taux intermédiaire (7% depuis le 1er janvier 2012, et 10% depuis le 1er janvier 2014). Ceux pour lesquels un acompte avait été versé avant 2014 ont pu bénéficier de l’ancien taux (7%) sur l’intégralité de la facture : c’est pour cela qu’une partie de l’assiette reste soumise au taux de 7% en 2014. Il s’agit donc uniquement d’un effet transitoire.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
-
-#### Tableau 3 : Répartition de l’assiette effective et des recettes de TVA des ménages entre les différents taux.30
 
 <!-- tableau id=p024-t097 pages=24 -->
-Tableau 3 : Répartition de l’assiette effective et des recettes de TVA des ménages entre les différents taux.30
+- **Titre** : Tableau 3 : Répartition de l’assiette effective et des recettes de TVA des ménages entre les différents taux.30
 
 | Total | Répartition de Répartition de la l'assiette TVA 100,0% 100,0% |
 | --- | --- |
@@ -697,10 +668,8 @@ Tableau 3 : Répartition de l’assiette effective et des recettes de TVA des m�
 
 L’ensemble de ces éléments permet donc de documenter l’écart entre une situation fictive où l’ensemble des dépenses des ménages serait soumise au taux normal et la situation réelle. On fait ainsi apparaître que l’existence d’assiettes non taxées31 explique plus de 65% de l’écart entre taux normal et taux réel (cf. tableau 4). Parmi les taux réduits, la contribution du taux de 5,5% excède sensiblement celle du taux intermédiaire (21,7% contre 10,2%).
 
-#### Tableau 4 : Décomposition de l’écart entre taux réel et taux théorique pour la demande des ménages et contributions à l’écart.
-
 <!-- tableau id=p024-t359 pages=24 -->
-Tableau 4 : Décomposition de l’écart entre taux réel et taux théorique pour la demande des ménages et contributions à l’écart.
+- **Titre** : Tableau 4 : Décomposition de l’écart entre taux réel et taux théorique pour la demande des ménages et contributions à l’écart.
 
 |  | Part du facteur Écart de taux dans l'écart au taux normal |
 | --- | --- |
@@ -725,7 +694,6 @@ Plus de la moitié de la TVA collectée à taux super-réduit sur les dépenses 
 [^30]: 30 Bien que proches de ceux présentés dans le rapport particulier n°3, les chiffres du tableau en diffèrent légèrement. Cela résulte du recours à deux sources différentes pour réaliser la décomposition : le modèle Ines de la Drees dans le cas précédent, le modèle TVA de la DG Trésor dans ce rapport. 31 On rappelle que ces assiettes peuvent correspondre à des transactions monétaires effectives ou à des constructions des comptes nationaux.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Les dépenses des ménages soumises au taux réduit (5,5%) consistent surtout en consommation de produits issus des industries et de l’agriculture (86,5% au total). Les branches de la construction et de l’hôtellerie-restauration représentent pour leur part, la fraction majoritaire des recettes assises sur le taux intermédiaire (84,0%).
 
@@ -733,10 +701,8 @@ Les dépenses des ménages soumises au taux réduit (5,5%) consistent surtout en
 
 La distribution des taux de TVA n’est pas uniforme entre les différents produits consommés par les ménages. Les dépenses de santé et plus de 80% des dépenses en produits agricoles et en services de restauration et d’hôtellerie ne sont pas taxées au taux normal (mais par exemple, les achats d’alcool au restaurant le sont). À l’inverse, l’industrie dans son ensemble est soumise à taux normal à près de 70% : le taux réduit provient essentiellement de l’industrie agroalimentaire.
 
-#### Tableau 5 : Répartition des dépenses des ménages entrant dans le champ de la TVA, par produit et par taux.
-
 <!-- tableau id=p025-t313 pages=25 -->
-Tableau 5 : Répartition des dépenses des ménages entrant dans le champ de la TVA, par produit et par taux.
+- **Titre** : Tableau 5 : Répartition des dépenses des ménages entrant dans le champ de la TVA, par produit et par taux.
 
 | Consommation finale et investissement des ménages | Assiette totale | Part à Part à Part à 7% Part à Part non taxée 2,1% 5,5% [*] 10% | Taux moyen Taux moyen sur assiette sur assiette taxable taxée |
 | --- | --- | --- | --- |
@@ -757,7 +723,6 @@ La comptabilité nationale définit deux types de consommations finales des APU 
 [^32]: 32 Source : Insee.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 - la consommation finale collective, qui correspond aux « fonctions souveraines des administrations : justice, défense, police. En effet, on ne peut pas attribuer le bénéfice de ces services publics à un ou des ménages en particulier (contrairement au service public de santé par exemple) : ils profitent à la collectivité dans son ensemble »33. Ainsi, on ne peut identifier précisément à quel individu la production d’éclairage public profite. Et même si elle n’est pas valorisée par un prix de marché puisqu’elle est fournie gratuitement, les comptes nationaux estiment toutefois sa valeur à partir des coûts nécessaires à sa production. C’est de la consommation finale collective des administrations publiques.
 
@@ -778,12 +743,9 @@ Comme pour les ménages, une part importante de la consommation finale des APU n
 [^33]: 33 Source : Insee.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
-
-#### Tableau 6 : Décomposition de l’assiette de consommation finale individualisable des administrations publiques non taxée
 
 <!-- tableau id=p027-t103 pages=27 -->
-Tableau 6 : Décomposition de l’assiette de consommation finale individualisable des administrations publiques non taxée
+- **Titre** : Tableau 6 : Décomposition de l’assiette de consommation finale individualisable des administrations publiques non taxée
 
 | Consommation finale individualisable des administrations publiques | Niveaux | Proportions |
 | --- | --- | --- |
@@ -802,16 +764,14 @@ Tableau 6 : Décomposition de l’assiette de consommation finale individualisab
 | dont produits liés à l'action sociale | 4,8 | 1,5% |
 | dont autres | 0,9 | 0,3% |
 | Assiette taxée | 39,9 | 12,5% |
-<!-- /tableau -->
 
-Source : Insee, modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014), calculs du rapporteur.
+- **Source** : Insee, modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014), calculs du rapporteur.
+<!-- /tableau -->
 
 La partie taxée (39,9 Md€) l’est très majoritairement (61,2%) à taux super réduit. Il s’agit en effet du taux en vigueur pour les médicaments remboursables. On estime ainsi la TVA théorique acquittée par les administrations publiques sur leur consommation finale à 1,7 Md€, ce qui correspond à un taux moyen de 0,5% par rapport à l’assiette totale, ou 4,1% si on rapporte les recettes à la seule assiette taxée.
 
-#### Tableau 7 : Décomposition de l’assiette de consommation finale individualisable des administrations publiques effectivement soumise à la TVA
-
 <!-- tableau id=p027-t455 pages=27 -->
-Tableau 7 : Décomposition de l’assiette de consommation finale individualisable des administrations publiques effectivement soumise à la TVA
+- **Titre** : Tableau 7 : Décomposition de l’assiette de consommation finale individualisable des administrations publiques effectivement soumise à la TVA
 
 |  | Répartition Répartition de l'assiette de la TVA |
 | --- | --- |
@@ -828,7 +788,6 @@ Par définition, comme il s’agit d’une construction comptable visant à int�
 Pour autant, les administrations publiques acquittent de la TVA sur leurs consommations intermédiaires et leur investissement pour produire les services publics qu’elles « consomment » via cette consommation collective. Comme elles constituent un secteur non assujetti34, elles ne peuvent donc pas, au contraire des entreprises, déduire les charges de TVA sur leurs intrants (consommation intermédiaire et investissement). Le constat est à nuancer en ce qui concerne l’investissement des collectivités locales qui bénéficient via le FCTVA d’une compensation de la TVA sur leurs dépenses d’investissement (cf. encadré 5).
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 #### Encadré 5 : Le fonds de compensation pour la TVA (FCTVA)
 
@@ -861,16 +820,13 @@ En 2012, les consommations intermédiaires des administrations publiques peuvent
 [^34]: 34 Article 256B du code général des impôts : « Les personnes morales de droit public ne sont pas assujetties à la taxe sur la valeur ajoutée pour l'activité de leurs services administratifs, sociaux, éducatifs, culturels et sportifs lorsque leur non-assujettissement n'entraîne pas de distorsions dans les conditions de la concurrence. » 35 L’estimation précise des consommations intermédiaires hors taxes des administrations publiques n’est pas réalisée dans les comptes nationaux. En effet, seules les consommations intermédiaires des branches non marchandes sont évaluées hors taxes. Or, d’une part, les branches non marchandes incluent également les ISBLSM, qui ne font pas partie des administrations publiques et d’autre part, les administrations publiques comprennent des branches marchandes. Ainsi, comme les comptes nationaux ne réalisent le partage entre CI des APU et des ISBLSM les données hors taxes déductibles (donc y compris TVA rémanente), on fait l’hypothèse que la structure des consommations intermédiaires par produit est la même dans les deux secteurs institutionnels pour estimer la CI hors taxes des APU seules, comme le montre le tableau ci-dessous.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 Au total, la TVA non récupérable versée par les administrations publiques s’élève en 2014 à 22,6 Md€, le taux normal de TVA contribuant pour 95% à ces recettes. In fine, le taux effectif de TVA supporté par les APU pour les dépenses entrant dans leur processus de production est de 13,6% par rapport à l’ensemble des assiettes et 18,3% sur le champ des assiettes effectivement taxées.
 
 On reviendra sur les conséquences économiques de cette TVA restant à la charge des APU dans la seconde partie du présent rapport.
 
-#### Tableau 8 : Décomposition des consommations intermédiaires et de l’investissement des administrations publiques selon les différents taux de TVA en 2014
-
 <!-- tableau id=p029-t315 pages=29 -->
-Tableau 8 : Décomposition des consommations intermédiaires et de l’investissement des administrations publiques selon les différents taux de TVA en 2014
+- **Titre** : Tableau 8 : Décomposition des consommations intermédiaires et de l’investissement des administrations publiques selon les différents taux de TVA en 2014
 
 | Consommation intermédiaire et investissement des APU | Répartition Répartition de l'assiette de la TVA |
 | --- | --- |
@@ -895,7 +851,6 @@ Le secteur associatif (institutions sans but lucratif au service des ménages �
 [^36]: 36 Rapport du 13 mars 2014 du HCVA sur « le financement privé du secteur associatif ».
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 éducatif, culturel ou sportif (cf. article 261-7-1° paragraphes a) et b) du CGI). Par ailleurs, la doctrine fiscale indique qu’un assujettissement à la TVA implique d’être également redevable de l’impôt sur les sociétés (IS) et de la contribution économique territoriale (CET).
 
@@ -920,7 +875,6 @@ Au total, le coefficient de déduction associé à une transaction correspond au
 [^37]: 37 Cf. rapport particulier n°1 pour la définition précise des coefficients d’admission, de taxation et d’assujettissement. 38 On pourra être amené dans ce rapport à évoquer le prorata de non-déductibilité (PND) d’une entreprise ou d’une branche. Il correspond à la part de la production de ladite entreprise qui est exonérée et est égal au complémentaire du
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Les activités non soumises à la TVA sont précisément encadrées par la législation européenne. Par exemple, les activités de santé sont exonérées de TVA en Europe. Certaines exonérations sont cependant spécifiques à certains pays, notamment lorsqu’elles existaient déjà au moment de l’entrée en vigueur de la directive TVA. Le champ des activités exonérées en France est ainsi relativement standard en Europe.
 
@@ -939,7 +893,6 @@ Le rapport du CPO envisageait plus globalement les éventualités d’assujettis
 produit du coefficient d’assujettissement et du coefficient de taxation (PND = 1 – Cassujettissement ∗ Ctaxation). Contrairement au coefficient de déduction, il ne dépend pas de la nature du bien échangé. 39 Le champ « entreprises » retenu ici consiste : - pour la CI, en la somme des branches marchandes ; - pour la FBCF, en la somme des FBCF des différents secteurs institutionnels hors APU, ménages et ISBLSM 40 L‘étude réalisée en 2011 par le cabinet Price Waterhouse Coopers ne portait que sur un échantillon non représentatif d’établissements bancaires et ne concernait pas l’ensemble du secteur financier (assurances notamment).
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 nécessiterait soit de définir des opérations imposables et déductibles, soit de définir une valeur ajoutée fiscale, mais le fonctionnement d’une telle imposition serait alors éloigné de la TVA, qui s’applique à des opérations et non des soldes comptables. On ne revient pas ici en détail sur ces questions qui dépassent le cadre du présent rapport.
 
@@ -956,20 +909,17 @@ Les rémanences de TVA concernent également le secteur des activités immobili�
 Enfin, certaines prestations sanitaires ou sociales, exonérées de TVA, sont exercées non pas dans les administrations publiques ou le secteur associatif, mais dans le secteur privé, (cliniques privées par exemple). Dès lors, ces prestataires non assujettis ne peuvent déduire la TVA sur leurs charges, au même titre que les administrations publiques exerçant les mêmes actions. C’est pour cela que près de 14% des rémanences des entreprises privées portent sur les branches principalement non marchandes  « administration, enseignement, santé humaine et action sociale ». 41 À l’inverse, pour les locaux à usage professionnel, un droit d’option existe. Si les loyers sont assujettis, alors la TVA sur la livraison du bâtiment devient déductible.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
-
-#### Tableau 9 : Décomposition par branche des dépenses de TVA non récupérable des entreprises (branches marchandes) et part de la production exonérée dans les produits correspondants en 2014
 
 <!-- tableau id=p033-t116 pages=33 -->
-Tableau 9 : Décomposition par branche des dépenses de TVA non récupérable des entreprises (branches marchandes) et part de la production exonérée dans les produits correspondants en 2014
+- **Titre** : Tableau 9 : Décomposition par branche des dépenses de TVA non récupérable des entreprises (branches marchandes) et part de la production exonérée dans les produits correspondants en 2014
 
 | Part de la TVA TVA TVA rémanente de rémanente de rémanente Prod. exo. du la branche la branche dans la produit (%) (Md €) production de la branche | Part de la TVA TVA TVA rémanente de rémanente de rémanente Prod. exo. du la branche la branche dans la produit (%) (Md €) production de la branche |
 | --- | --- |
 | Total | 100,0% 22,6 0,6% 19,7% |
 | › Agriculture, sylviculture et pêche Industrie manufacturière, industries extractives et autres Construction Commerce de gros et de détail, transports, hébergement et restauration Information et communication Activités financières et d'assurance Activités immobilières Activités spécialisées, scientifiques et techniques et activités de services admin. et de soutien Administration publique, enseignement, santé humaine et action sociale Autres activités de services | 1,7% 0,4 0,4% 1,2% 6,5% 1,5 0,1% 0,7% 1,5% 0,3 0,1% 0,0% 10,4% 2,4 0,9% 6,0% 1,8% 0,4 0,2% 0,3% 30,9% 7,0 3,4% 87,9% 25,9% 5,9 2,0% 68,2% 3,5% 0,8 0,2% 0,0% 13,7% 3,1 0,9% 90,5% 4,0% 0,9 1,0% 54,2% |
-<!-- /tableau -->
 
-NB : les montants de TVA indiqués correspondent à de la TVA « théorique » selon les concepts des comptes nationaux. Source : Insee, modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014), calculs du rapporteur.
+- **Note** : les montants de TVA indiqués correspondent à de la TVA « théorique » selon les concepts des comptes nationaux. Source : Insee, modèle DG Trésor (compte semi-définitif 2012 en base 2010, modèle selon législation 2014), calculs du rapporteur.
+<!-- /tableau -->
 
 #### 1.5.3. Les principaux produits concernés par les rémanences de TVA
 
@@ -977,10 +927,8 @@ L’analyse de la TVA non récupérable par les entreprises peut être complét�
 
 Pour les raisons précédemment évoquées, une partie des dépenses des entreprises ne donne pas lieu à collecte de TVA. On estime à 16,8% le taux moyen de TVA sur les assiettes rémanentes des entreprises (135 Md€) : elles sont en effet pour les trois quart taxées à taux normal.
 
-#### Tableau 10 : Décomposition par taux des assiettes de TVA rémanente des entreprises (branches marchandes) en 2014 (Md€ pour l’assiette, % pour les taux)
-
 <!-- tableau id=p033-t528 pages=33 -->
-Tableau 10 : Décomposition par taux des assiettes de TVA rémanente des entreprises (branches marchandes) en 2014 (Md€ pour l’assiette, % pour les taux)
+- **Titre** : Tableau 10 : Décomposition par taux des assiettes de TVA rémanente des entreprises (branches marchandes) en 2014 (Md€ pour l’assiette, % pour les taux)
 
 |  | Assiettes rémanentes |
 | --- | --- |
@@ -998,12 +946,9 @@ Tableau 10 : Décomposition par taux des assiettes de TVA rémanente des entrepr
 L’assiette totale donnant lieu à des rémanences de TVA à taux réduit pour les entreprises (34 Md€) est concernée à 44% par le taux intermédiaire. En effet, le secteur de la construction tient une part prépondérante l’assiette totale des taux réduits (61,8%), suivi par le secteur des industries (18,7%) et du commerce, hébergement et restauration (14,3%).
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
-
-#### Tableau 11 : Répartition par secteur des assiettes de TVA rémanente des entreprises (branches marchandes) à taux réduits en 2014 (Md€ pour les assiettes, % pour les taux) 42
 
 <!-- tableau id=p034-t116 pages=34 -->
-Tableau 11 : Répartition par secteur des assiettes de TVA rémanente des entreprises (branches marchandes) à taux réduits en 2014 (Md€ pour les assiettes, % pour les taux) 42
+- **Titre** : Tableau 11 : Répartition par secteur des assiettes de TVA rémanente des entreprises (branches marchandes) à taux réduits en 2014 (Md€ pour les assiettes, % pour les taux) 42
 
 | Assiette à Assiette à Assiette à Assiette à 2,1% 5,5% 7% [*] 10% Total 1,4 17,7 2,6 12,3 | Assiette à Assiette à Assiette à Assiette à 2,1% 5,5% 7% [*] 10% Total 1,4 17,7 2,6 12,3 | Répartition Assiette à des taux taux réduit réduits 34,0 100,0% | Répartition Assiette à des taux taux réduit réduits 34,0 100,0% |
 | --- | --- | --- | --- |
@@ -1019,7 +964,6 @@ Le schéma de la figure 2 résume donc la décomposition comptable des recettes 
 [^42]: 42 Il convient de noter que la TVA acquittée sur les produits financiers inclut, selon les conventions des comptes nationaux, la TVA sur les loyers du crédit-bail. En effet, l’achat d’un bien en crédit-bail est comptabilisé, lors de l’acquisition du bien, en FBCF. Par nature, cette acquisition ne s’accompagne pas d’un versement global, mais elle est suivie de loyers échelonnés dans le temps, sur lesquels la TVA est due. Ces loyers sont considérés comme des consommations intermédiaires, et la TVA collectée sur ces loyers est comptabilisée par l’Insee en TVA sur les produits financiers.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 #### Figure 2 : Décomposition comptable par agent et par origine de la TVA théorique en 2014.
 
@@ -1062,19 +1006,16 @@ Ce point TVA est une estimation statique qui ne tient pas compte d’éventuels 
 [^43]: 43 Ce recalage consiste simplement à appliquer aux différents montants issus du modèle TVA le ratio TVA théorique sur TVA collectée. 44 Le rapport particulier n°5 sur la TVA et les finances publiques reviendra plus en détail sur ce sujet. 45 Davantage de détails sur la méthode utilisée pour déterminer la valeur du « point TVA sur les imports » sont présentés dans l’annexe 3.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
-
-#### Tableau 12 : Estimation du point TVA pour 2015 sous-jacente à la trajectoire de finances publiques du programme de stabilité 2015
 
 <!-- tableau id=p036-t103 pages=36 -->
-Tableau 12 : Estimation du point TVA pour 2015 sous-jacente à la trajectoire de finances publiques du programme de stabilité 2015
+- **Titre** : Tableau 12 : Estimation du point TVA pour 2015 sous-jacente à la trajectoire de finances publiques du programme de stabilité 2015
 
 | 2015 (Md€) | 2,1% 5,5% 10,0% 20,0% | Total |
 | --- | --- | --- |
 | Point TVA total | 1/2 2 1 1/4 6 1/4 | 10 |
-<!-- /tableau -->
 
-Source : DG Trésor.
+- **Source** : DG Trésor.
+<!-- /tableau -->
 
 Quelques limites fragilisent les estimations présentées dans cette partie. En effet, le modèle TVA sur lequel reposent les résultats présentés ci-dessus n’exerce aucun traitement spécifique pour tenir compte des entreprises et professions libérales exerçant sous le régime de la franchise en base. Celui-ci permet en effet aux personnes concernées (c’est-à-dire des entreprises dont le chiffre d’affaires n’excède pas un certain seuil, réévalué chaque année) de ne pas facturer de TVA à leurs clients. En contrepartie, ils ne peuvent pas déduire la TVA sur leurs charges. Cela se rapproche donc du régime de l’exonération. Pour autant, les professionnels concernés représentent souvent des petites structures, peu comparables au reste des acteurs économiques. En général, l’assujettissement à la TVA représenterait pour eux un coût administratif non négligeable, qui excèderait très probablement le bénéfice retiré de la déductibilité de la TVA sur les intrants.
 
@@ -1083,7 +1024,6 @@ De même, le régime du remboursement forfaitaire agricole n’est pas pris en c
 En conclusion, on a montré que le mécanisme de paiements fractionnés de la TVA ne permettait pas de reporter intégralement la charge comptable de la TVA sur les ménages. En effet, une part de la TVA porte comptablement sur les entreprises et le secteur non marchand ce qui peut limiter la neutralité de la TVA. De plus, même lorsqu’elle porte sur les consommateurs finaux, elle n’est pas nécessairement sans conséquences sur les comportements de marge des entreprises. La seconde partie du présent rapport s’attachera ainsi à détailler l’incidence économique, et non plus comptable, de cet impôt.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 ## 2. L’incidence économique de la TVA en équilibre partiel et en équilibre général dépend de l’horizon temporel considéré
 
@@ -1108,7 +1048,6 @@ Si on a vu dans la première partie que la TVA était un impôt pesant comptable
 Cette question de l’incidence des taxes sur la consommation est très dépendante de l’horizon temporel considéré :
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 - à court terme, les analyses théoriques comme les études empiriques tendent à montrer que ce ne sont pas nécessairement les consommateurs qui supportent les variations de taux de TVA ;
 
@@ -1125,7 +1064,6 @@ Dans un cadre économique simple en l’absence de fiscalité, le prix de vente 
 [^46]: 46 On pourra également se référer au manuel de référence suivant : Salanié B., « Théorie économique de la fiscalité », Economica, 2002.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 Si désormais on introduit une taxe sur les biens échangés, alors le prix de vente vu par le producteur sera strictement inférieur au prix d’achat pour le consommateur, l’écart entre ces deux quantités coïncidant avec le montant de la taxe. Comme le rappelle Stiglitz (1988)47, cette modification peut être considérée, de manière équivalente, comme une réduction de la demande, à prix « du producteur » donné (déplacement de la courbe rouge vers le bas et la gauche), ou par une réduction de l’offre, à prix « du consommateur » donné (déplacement de la courbe verte vers le haut et la gauche). En définitive, la fiscalité – quelle que soit la taxe considérée - conduit à réduire les quantités échangées, à augmenter les prix pour les consommateurs, et à réduire les prix pour les producteurs. La figure 4 indique la nouvelle situation d’équilibre et matérialise la perte de surplus, dite « perte sèche », découlant de l’introduction de la taxe. Cette dernière est égale à l’aire du triangle bleu (dit de « Harberger », cf. encadré 7).
 
@@ -1138,7 +1076,6 @@ C’est ce constat qui conduit à formuler la recommandation traditionnelle de p
 [^47]: 47 Stiglitz J., « Economics of the public sector », 1988.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 #### Encadré 7 : Incidence économique des taxes indirectes en équilibre partiel.
 
@@ -1187,7 +1124,6 @@ L’introduction d’une taxe ad valorem (taux t) sur la consommation crée un �
 [^48]: 48 Le modèle de concurrence pure et parfaite repose sur cinq hypothèses fondamentales : - la libre-entrée des producteurs sur le marché ; - l’atomicité (c’est-à-dire l’existence d’une infinité) de consommateurs et de producteurs ; - l’homogénéité des produits, supposés donc parfaitement identiques et substituables ; - l’absence d’asymétrie d’information ; - la mobilité parfaite des facteurs de production.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 Cette modification des prix perçus par chacun des agents va conduire à une réduction des quantités échangées pour deux raisons :
 
@@ -1274,7 +1210,6 @@ Ainsi, pour un rendement-cible en termes de recettes fiscales, il est plus effic
 [^49]: 49 Dupuit J., « De la mesure de l’utilité des travaux publics », Annales des ponts et chaussées, 1844.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 #### 2.1.2. Le partage du poids de l’impôt entre consommateur et producteur peut dépendre de la sensibilité de l’offre et de la demande au prix
 
@@ -1291,7 +1226,6 @@ Cas d’une offre très élastique Cas d’une demande très élastique
 En concurrence pure et parfaite, la libre-entrée des producteurs, assortie d’une absence de limitation du recours aux facteurs de production, implique une offre infiniment élastique à long terme (offre horizontale, cf. figure 6). En effet, les entreprises peuvent entrer sur le marché tant qu’il existe un profit strictement positif à réaliser. Ainsi, à l’équilibre de long terme, la TVA devrait donc être totalement supportée par le consommateur final.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 #### Figure 6 : Cas limite de la concurrence pure et parfaite à long terme sans restriction d’accès aux facteurs de production
 
@@ -1308,7 +1242,6 @@ D’une façon générale, plus la concurrence est faible, moins les entreprises
 [^50]: 50 Laffeter Q. et Sillard P., « L’addition est-elle moins salée ? La réponse des prix à la biasse de TVA dans la restauration en France », Document de travail de l’Insee, 2014.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 #### Encadré 8 : Effet de la structure de concurrence sur la répercussion des taxes sur la consommation dans les prix
 
@@ -1325,7 +1258,6 @@ Source : Stiglitz  (1988) - si l’élasticité de la demande est décroissante 
 Les conclusions tirées en concurrence pure et parfaite demeurent parfois inchangées dans d’autres cas. Par exemple, en cas de concurrence imparfaite par les prix à la Bertrand, les interactions répétées entre concurrents les mènent tous à facturer leur production au coût marginal, sous peine de se voir privés de clientèle : par un mécanisme certes différent, le prix de vente est en définitive le même qu’en concurrence pure et parfaite et l’introduction de la TVA a le même effet. 51 En effet, la quantité d’équilibre en cas de monopole est définie non plus à l’intersection du coût marginal et de la demande, mais à l’intersection du coût marginal et du revenu marginal, qui tient compte de la réponse de la demande à une variation de prix. 52 Cf. Stiglitz (2014), chapitre 18, pour une démonstration de ce résultat.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 Le modèle de concurrence monopolistique développé par Dixit et Stiglitz aboutit, selon Stern (1997)53 et Delipalla et Keen (1992)54 aux mêmes conclusions en supposant que le marché est constitué de producteurs agissant comme des monopoles sur leur segment, mais dont les biens produits sont considérés comme substituables par les consommateurs.
 
@@ -1342,12 +1274,9 @@ Ainsi, durant les dernières décennies, la législation française a été amen
 [^53]: 53 Stern N., “The effects of taxation price control and government contracts in oligopoly and monopolistic competition”, Journal of Public Economics, 1987. 54 Delipalla S. et Keen M., “The comparison between ad valorem and specific taxation under imperfect competition”, Journal of Public Economics, 1992. 55 Carbonnier C., « Différence des ajustements de prix à des hausses ou baisses des taux de la TVA : un examen empirique à partir des réformes françaises de 1995 et 2000 », Économie et statistique, 2008.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
-
-#### Tableau 13 : Résultats de plusieurs études empiriques sur les modifications des taux de TVA en France
 
 <!-- tableau id=p046-t103 pages=46 -->
-Tableau 13 : Résultats de plusieurs études empiriques sur les modifications des taux de TVA en France
+- **Titre** : Tableau 13 : Résultats de plusieurs études empiriques sur les modifications des taux de TVA en France
 
 | Effet Effet Effet Effet mécanique Hausse / mesuré sur mécanique mesuré sur Date Mesure sur Taux de transmission Baisse l'inflation sur les prix les prix du l'inflation totale du secteur secteur totale | + | Source |
 | --- | --- | --- |
@@ -1368,7 +1297,6 @@ L’impact des hausses et des baisses de TVA est asymétrique (les baisses ayant
 [^56]: 56 Houel M., « Rapport d’information » de la commission de l’économie, du développement durable et de l’aménagement du territoire n°42, 2010. 57 Les divergences d’estimation de la baisse attendue en cas de répercussion intégrale peuvent tenir à l’incertitude entourant la part des boissons alcoolisées dans les recettes du secteur.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 - au contraire, en 2000, la baisse de TVA a davantage été répercutée sur les secteurs plus intensifs en capital (-152%) qu’en main-d’œuvre (-16%).
 
@@ -1381,7 +1309,6 @@ Enfin, cette littérature économique identifie empiriquement des effets de cour
 [^58]: 58 Gautier E. et Lalliard A., « Quels sont les effets sur l’inflation des changements de TVA en France ? », Bulletin de la Banque de France, 4ème trimestre 2013.
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 #### Encadré 9 : Justification théorique des asymétries de répercussion des hausses et baisses de TVA
 
@@ -1406,7 +1333,6 @@ Carbonnier (2008) montre empiriquement que :
 - si le capital est le principal facteur de production des entreprises, comme dans le cas d’une industrie intensive en capital, alors leurs coûts fixes à court terme seront élevés et la structure du marché est plus susceptible de correspondre à un oligopole du fait des rendements croissants et des difficultés d’entrée liées aux coûts fixes. On est donc dans un cas de concurrence imparfaite, ce qui renforce l’effet lié à la forme de la fonction de demande et le fait dominer celui de la forme de la fonction d’offre : dans ce cas, la répercussion des hausses de TVA sur les prix devrait être faible alors que celle des baisses sera élevée. Concrètement, le pouvoir de marché conféré aux entreprises par la structure d’oligopole leur permet d’absorber une partie des hausses d’impôts dans leurs marges et de répercuter fortement les baisses, pour tenter de capter des parts de marché supplémentaires ;
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 - la situation est renversée pour les entreprises dont la production repose surtout sur la main-d’œuvre : ici, on se rapproche de la concurrence pure et parfaite évoquée précédemment et la hausse de TVA sera davantage répercutée sur les prix à la consommation que la baisse, puisque c’est la forme de la fonction d’offre (élastique en cas de hausse de TVA, peu élastique en cas de baisse de TVA) qui domine. Au total, les hausses de TVA seront fortement répercutées sur les prix contrairement aux baisses. En effet, la tarification au coût marginal qui prévaut dans un marché concurrentiel laisse peu de marges de manœuvre à la baisse des prix et à l’absorption de la fiscalité dans les marges.
 
@@ -1423,7 +1349,6 @@ Comme discuté dans la première partie, le système réel de TVA, via les exon�
 La hausse du coût marginal de production à quantité de production donnée qui résulte de la TVA déplace la courbe d’offre. L’impact en termes de variations de prix et de quantités échangées dépend, comme pour les variations de taux de TVA sur la consommation finale, des élasticités respectives de l’offre et de la demande et des conditions de concurrence dans le secteur concerné. Ainsi, en concurrence pure et parfaite à long terme et avec libre accès aux facteurs de production, la répercussion des rémanences de TVA sur les clients de l’entreprise serait totale. Dans des cadres de concurrence plus réalistes et à court ou moyen terme, cette répercussion ne serait que partielle (cf. 2.1).
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 Si le client de l’entreprise exonérée est un consommateur final, par exemple un ménage, l’exonération de TVA conduit à une baisse du prix de vente ce qui bénéficie au consommateur et au producteur. En effet, même si le producteur répercute l’intégralité des rémanences de TVA dans le prix de vente, la valeur ajoutée créée par la dernière entreprise de la chaîne de valeur, celle qui subit les rémanences, est exonérée de TVA, mais le consommateur continue d’acquitter indirectement de la TVA sur la valeur créée en amont59. Ce cas s’applique par exemple à l’exonération des loyers : la TVA rémanente présentée comptablement à la charge des sociétés qui achètent des logements, est in fine répercutée dans le prix des loyers si bien que ce sont les ménages qui l’acquittent, bien que les loyers soient exonérés. À l’inverse, si les entreprises disposent d’un pouvoir de marché, elles ne répercuteront pas nécessairement l’intégralité des rémanences de TVA dans les prix à la consommation et les rémanences permettent dans ce cas de récupérer une partie de la rente de monopole ou d’oligopole.
 
@@ -1464,7 +1389,6 @@ Les TVA collectées par les entreprises valent désormais :
 [^59]: 59 En effet, les rémanences de la dernière entreprise sont égales à une fraction de cette valeur ajoutée et font partie de l’assiette de la TVA payée par le consommateur final.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 - pour l’entreprise 2 : TVA2 = −𝟎 ⏟
 
@@ -1519,7 +1443,7 @@ L’exemple numérique présenté dans le tableau ci-dessous considère deux cha
 -l’entreprise exonérée vend sa production TTC moins cher que lorsqu’elle est assujettie (170 contre 180) ;
 
 <!-- tableau id=p051-t455 pages=51 -->
--mais le fait que ce prix TTC n’inclue pas de TVA réductible pour la dernière entreprise renchérit le prix facturé au consommateur final (324 contre 300).
+- **Titre** : -mais le fait que ce prix TTC n’inclue pas de TVA réductible pour la dernière entreprise renchérit le prix facturé au consommateur final (324 contre 300).
 
 |  | Aucune Entreprise 2 entreprise exonérée éxonérée | Écarts |
 | --- | --- | --- |
@@ -1545,7 +1469,6 @@ son prix HT)
 [^60]: 60 La hausse de TVA est liée au fait que l’exonération ait lieu en milieu de chaîne de production.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 On peut conclure que :
 
@@ -1570,7 +1493,6 @@ Ainsi, si les taux réduits en milieu de chaîne sont sans impact sur la TVA tot
 On peut reprendre pour s’en convaincre l’exemple numérique de l’encadré 8 (en présence d’exonération), en comparant cette fois la situation où les CI de l’entreprise 2 (exonérée) peuvent être soumises au taux réduit ou au taux normal. Les taux réduits sur les intrants des entreprises exonérées atténuent donc l’effet de taxation en cascade des rémanences.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 <!-- tableau id=p053-t072 pages=53 -->
 | Entreprise 1 › CI TVA (rémanente) sur CI Salaires et rémunération du capital Ventes HT TVA sur ventes Ventes TTC › Entreprise 2 › CI HT TVA (rémanente) sur CI Salaires et rémunération du capital Ventes HT TVA sur ventes Ventes TTC | Taux normal Taux réduit › 0 0 0 0 100 100 100 100 20 5,5 120 105,5 › 100 100 20 5,5 50 50 170 155,5 0 0 170 155,5 | Écarts › 0 0 0 0 -14,5 -14,5 › 0 -14,5 0 -14,5 0 -14,5 | Diminution de la TVA doublement taxée Diminution de la TVA sur la TVA |
@@ -1599,7 +1521,6 @@ Toutefois, certaines activités exercées par l’autorité publique sont expres
 [^61]: 61 En pratique une condition supplémentaire s’applique : ce n’est le cas que si les activités concernées sont menées sur une échelle « non négligeable» (cf. article 13 de la Directive TVA). 62 Elles sont listées à l’annexe I de la Directive TVA.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 La directive TVA laisse dans une certaine mesure une marge d’appréciation aux États membres pour évaluer les secteurs d’activité où le public est en concurrence avec le privé puisqu’elle ne donne pas de critères d’évaluation du niveau de concurrence qui doit entraîner l’assujettissement à la TVA des administrations publiques. La Cour de justice européenne a pu statuer au cas par cas63. Ainsi, certaines activités (soins hospitaliers, musées, prestations culturelles et sportives, etc.) sont présumées non-concurrentes64 par le droit français alors même que des entreprises privées fournissent des biens et services semblables mais sont assujetties à la TVA.
 
@@ -1624,7 +1545,6 @@ Même si comptablement la TVA payée par les APU est neutre sur le déficit publ
 D’une part, l’exonération de TVA des administrations publiques peut distordre les choix des consommateurs en faveur des biens et des services qu’elles produisent. En effet, comme la doctrine fiscale présume la non-concurrence pour certaines activités65, la définition 63 Cf. la discussion de la jurisprudence par De la Feria (2009), “The EU VAT treatment of public sector bodies : slowing moving in the wrong direction”, Intertax. 64 Comme établi par la doctrine de l’administration fiscale (BOI-TVA-CHAMP-10-20-10-10-20150204). 65 BOI-TVA-CHAMP-10-20-10-10-20150204.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 du champ des activités publiques exonérées ne permet pas nécessairement d’éviter toute distorsion de concurrence entre le public et le privé. Dans certains cas, il semble pouvoir exister une ambiguïté quant au caractère de non-concurrence entre public et privé. Par exemple :
 
@@ -1647,7 +1567,6 @@ Le FCTVA tel qu’il est défini actuellement (c’est-à-dire qu’il compense 
 [^66]: 66 TC, 26 mai 2003, Ville de Paris c/ M. Deruelle, n°C3346.
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 #### Encadré 12 : Exemple d’incitation à l’internalisation des fonctions support pour les APU
 
@@ -1688,7 +1607,6 @@ En 2011, la Commission européenne a publié un Livre vert sur l’avenir de la 
 [^67]: 67 Afin de simplifier la présentation, on suppose que l’investissement est égal à la dépréciation du capital et donc que la valeur ajoutée brute est égale à la valeur ajoutée nette plus l’investissement. 68 On suppose pour simplifier que le FCTVA rembourse l’intégralité de la TVA sur l’investissement. En pratique, le taux de remboursement est inférieur. 69 Commission européenne, « Vers un système de TVA plus simple, plus robuste et plus efficace, adapté au marché unique », 2011.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 - l’assujettissement « complet » du secteur des administrations publiques, ou ;
 
@@ -1717,7 +1635,6 @@ Comme l’a indiqué la partie 1, les taux de TVA sont au nombre de quatre en Fr
 [^70]: 70 Rapport final pour la Commission européenne, Copenhagen Economics (2013), « VAT in the public sector and exemptions in the public interest ».
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 - l’alimentation représente environ 70 % de l’assiette à taux réduit (dont 10 % pour les produits de l’agriculture et de la pêche et 60 % pour les produits de l’industrie agroalimentaire). La construction représente environ 11 % de l’assiette du fait de la construction de logement sociaux et des travaux de rénovation énergétique. Le reste provient notamment des livres, des services à la personne en faveur des publics fragiles ou encore des entrées dans les cinémas ;
 
@@ -1771,7 +1688,6 @@ La question de la structure optimale des taux de TVA est relativement ancienne d
 [^71]: 71 Ramsey F. P., “A contribution to the Theory of Taxation”, The Economic Journal, 1927.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 La conclusion de Ramsey a été complétée par Boiteux72 en 1956 qui s’est intéressé au cas de la recherche de l’équilibre budgétaire pour les monopoles naturels. En effet, la régulation des monopoles consistant à les forcer à tarifier au coût marginal n’est pas réalisable en pratique puisqu’elle les oblige à vendre à perte. Ainsi, un optimum de second rang doit être recherché pour parvenir à l’équilibre budgétaire, tout en réduisant la perte de bien-être associée à la fiscalité. Boiteux montre donc, par une méthode dite des « surplus », que « l’écart entre prix et coût marginal doit être proportionnel à la variation de prix qui entraînerait un même accroissement relatif de la demande de tous les biens produits par l’entreprise ». En pratique, cela revient à fixer un taux d’imposition inversement proportionnel à l’élasticité compensée de la demande. Ainsi, dans le cas extrême où il existe un bien pour lequel la demande est totalement insensible au prix, il serait optimal de ne taxer que ce bien.
 
@@ -1788,7 +1704,6 @@ De façon générale, la littérature économique tend désormais à recommander
 [^72]: 72 Boiteux M., « Sur la gestion des Monopoles Publics astreints à l’équilibre budgétaire », Econometrica, 1956. 73 Belan P., Gauthier S., et Laroque G., « The optimal grouping of commodities for the sales tax », Journal of Public Economics, 2008. 74 À l’inverse, les droits sur le tabac et l’alcool, au-delà de l’objectif de santé publique qu’on peut leur assigner aujourd’hui, trouvent également leur justification historique dans la faible réponse de la demande à leur prix. 75 Pour l’étude détaillée des effets distributifs de la TVA, on pourra se rapporter au rapport particulier n°2 intitulé « Les effets redistributifs de la taxe sur la valeur ajoutée ». 76 Atkinson, A. B.et Stiglitz, J. E., "The Design of Tax Structure: Direct versus Indirect Taxation", Journal of Public Economics, 1976.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 - d’autre part, la modification des prix relatifs à la consommation crée une distorsion entre le biens qui conduit à éloigner l’équilibre de l’optimum de premier rang en modifiant la structure de la consommation des ménages, et donc celle de la production.
 
@@ -1803,7 +1718,6 @@ Enfin, Pigou (1920)79 a montré que la fiscalité pouvait se voir attribuer le r
 [^77]: 77 Cf. rapport particulier n°2. 78 Crawford I., Keen M. et Smith S., “Value Added Tax and Excises”, Mirrlees Review, 2011. 79 Pigou A., The Economics of Welfare 80 Sandmo A., “Optimal taxation in the presence of externalities”, Swedish Journal of Economics, 1975.
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 Ainsi, il peut apparaître justifié a priori de taxer moins les biens qui présentent un impact positif sur l’environnement (en France, par exemple les travaux d’amélioration de la performance énergétique réalisés dans des logements sont soumis au taux de TVA 5,5% tandis que les autres travaux de rénovation sont taxés à 10%). Pour autant, la fiscalité pigouvienne doit être égale à l’écart entre le coût marginal environnemental et le prix de marché, et les contraintes européennes pesant sur les taux de TVA ne permettent pas nécessairement de le faire. De plus, la TVA ne porte que sur la consommation finale alors que l’externalité est la même quel que soit l’usage.  Par exemple, si on souhaite décourager la consommation de biens polluants, on souhaite probablement le faire également sur les consommations intermédiaires.
 
@@ -1822,7 +1736,6 @@ Afin d’illustrer les effets macroéconomiques de la TVA, on présente dans cet
 [^81]: 81 Musgrave R., “A Multiple Theory of Budget Determination", Finanzarchiv, 1957. 82 On présentera ici les effets d’une hausse globale de la TVA, non différenciée en fonction des taux, et on n’envisagera pas la suppression sectorielle d’un taux réduit, ou la hausse ciblée d’un seul taux réduit. En effet, les mécanismes généraux sont relativement proches et les modèles d’estimation utilisés pour les simulations ne permettent pas ce type de raffinement.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 Le choix de se concentrer sur une hausse de TVA, plutôt que sur une baisse, est conventionnel et résulte notamment du fait que la littérature sur le sujet se place généralement dans ce cas. Les effets d’une baisse de TVA ne sont donc pas détaillés ici : dans les modèles macroéconomiques, les résultats sont symétriques car ils ne tiennent en général pas compte de certaines asymétries au niveau microéconomique. Par exemple, comme on l’a vu dans la partie 2.1, les temps de diffusion des hausses et des baisses de TVA peuvent être différents à court terme et l’existence de rigidités nominales à la baisse, notamment sur les salaires, peut conduire à des dynamiques d’ajustement différentes.
 
@@ -1853,7 +1766,6 @@ où :
 [^83]: 83 On fait abstraction ici du fait que la TVA ne porte en réalité pas uniquement sur la consommation des ménages malgré les conclusions de la première partie. 84 Gauthier S., « Un exercice de TVA sociale », Économie et prévision, 2009. 85 Coupet M. et Renne J.-P., « Réformes fiscales dans un modèle DSGE France en économie ouverte », Économie et prévision, 2008. 86 Carbonnier C., « La TVA sociale peut-elle relancer l’économie ? », LIEPP Policy Brief, 2012. 87 Sterdyniak H., « TVA sociale, deux ou trois choses que je sais d'elle.... », La lettre de l'AFSE, 2007.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 - k représente le capital (la quantité de travail utilisée est normalisée à 1);
 
@@ -1896,7 +1808,6 @@ De plus, le revenu net du capital est en général positif, et donc la TVA tend 
 Les rémanences de TVA peuvent également peser sur le coût du capital (Gauthier, 2009) mais cet effet est probablement faible. Les rémanences sur les CI ne jouent pas dès lors qu’elles sont répercutées sur les prix à la consommation, mais les rémanences sur l’investissement sont assimilables à une taxe sur le capital, dont les effets distorsifs de long terme sont en général jugés importants dans la littérature économique. En effet, les impôts sur le capital tendent à réduire le stock de capital par tête, ce qui réduit l’activité. Cependant, comme on l’a vu en première partie, une part importante des rémanences de TVA sur l’investissement correspond en réalité à de la TVA sur les logements neufs des ménages ou des entreprises (notamment pour les HLM) en raison du non assujettissement des loyers. Or, les effets de l’imposition du logement sont différents de ceux de l’imposition du capital productif des entreprises : les rémanences de TVA auraient donc probablement un impact limité sur le coût du capital.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 La CVAE taxe quant à elle la valeur ajoutée brute de la dépréciation du capital. Elle taxe donc non seulement le remplacement du capital mais également l’augmentation du stock de capital, à la différence de la TVA pour laquelle l’investissement est en général déductible. La TVA pèse donc moins sur le capital que la CVAE. De ce fait, à long terme, l’effet récessif sur l’activité de la TVA lié au fait qu’elle taxe le capital est moins prononcé que celui de la CVAE qui taxe une part plus importante du capital.
 
@@ -1917,7 +1828,6 @@ Enfin, les variations de TVA peuvent modifier la répartition du patrimoine entr
 [^88]: 88 On pourra se référer au rapport particulier n°2 en ce qui concerne la dimension intergénérationnelle et cycle de vie de la TVA.
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 que les salaires se sont ajustés au nouveau niveau des prix ou que le stock de capital a retrouvé son niveau d’équilibre. Or ces processus d’ajustement ne sont pas immédiats et peuvent avoir des dynamiques différentes. Par exemple, le stock de capital s’ajuste progressivement via une modification du taux d’investissement, ce qui crée un délai. Ainsi, les modifications de TVA, financées ou non par des ajustements d’autres prélèvements, peuvent avoir des effets transitoires différents des effets de long terme présentés ci-dessus. On décrit ici les principales dynamiques d’ajustement à court et moyen termes.
 
@@ -1936,7 +1846,6 @@ Pour autant, en réponse à la faible demande, les entreprises pourraient rédui
 [^89]: 89 Selon le code du travail, le SMIC est revalorisé chaque 1er janvier, en tenant compte de l’évolution de l’indice mensuel des prix à la consommation hors tabac des ménages du premier quintile de la distribution des niveaux de vie, augmentée de la moitié du gain de pouvoir d’achat du salaire horaire moyen des ouvriers et des employés (avec possibilité, pour les pouvoirs publics, de décider d’une revalorisation supplémentaire) ; et lorsque cet indice des prix à la consommation atteint un niveau correspondant à une hausse d’au moins 2 % par rapport à l’indice constaté lors de l’établissement du SMIC immédiatement antérieur. 90 Il arrive cependant que la revalorisation des pensions soit décalée dans le temps, ce qui équivaut à une désindexation temporaire.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 #### 2.4.2.2. Le contexte international joue également un rôle
 
@@ -1955,7 +1864,6 @@ De plus, ce mécanisme peut être atténué si d’autres pays y recourent en m�
 - Dans les faits, il semble qu’un certain nombre de pays européens ait eu récemment recours à une dévaluation fiscale, ou à tout le moins à une hausse de TVA. Passet (2013)94 montre en effet que les taux normaux de TVA ont connu une tendance à la hausse en Europe (cf. figure 8). Conjointement, les taux de cotisations patronales ont plutôt connu une tendance à la baisse 91 Ce constat n’est pas spécifique à la TVA, mais valable pour tout impôt fondé sur le principe de destination. 92 Farhi E., Gopinath G. et Itskhoki O., “Fiscal Devaluations”, Review of Economic Studies, 2014. 93 Andrade P., Carré M. et Bénassy-Quéré A., « TVA et taux de marge: Une analyse empirique sur données d'entreprises », Economie et Prévisions, vol. 200-201 (2/3), pp. 1-17, 2014 94 Passet O., « Concurrence fiscale en Europe : la relance des hostilités », Xerfi Synthèse, 2013.
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 entre 2006 et 2013, mais on a également assisté à une réduction du taux d’impôt sur les sociétés (IS). Outre ces tendances sur les taux nominaux, la part de la TVA dans le PIB et les prélèvements obligatoires est faible en France par comparaison à la moyenne européenne : une étude récente95 montre que cet écart tient surtout à la faible valeur nominale des taux de TVA (normal et réduits), mais aussi à un champ relativement large des taux réduits.
 
@@ -1978,7 +1886,6 @@ L’hétérogénéité des résultats provient en premier lieu des différences 
 [^95]: 95 Andrivon (2015). 96 Fève P., Matheron J. et Sahuc J.G.., « La TVA sociale : bonne ou mauvaise idée ? », Economie et Prévision, 2010, 193.
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 Empiriquement, il semblerait que les effets d’une dévaluation fiscale soient assez conformes aux prédictions des modèles. Ainsi, de Mooij et Keen (2011)99 ont travaillé sur un panel de 30 pays de l’OCDE de 1965 à 2009 : l’effet de la baisse des taux de cotisations sociales compensée par une hausse de la TVA est positif, surtout au sein de la zone euro.
 
@@ -1993,7 +1900,6 @@ Le modèle d’équilibre général dynamique stochastique (DSGE) de Coupet et R
 [^97]: 97 Balisteri E.-J. McDaniel C.-A. et Wong Eina V., “An estimation of US Industry-Level Capital-Labor Substitution Elasticities : Support for Cobb-Douglas”, North American Journal of Economics and Finance, 2003. 98 Heyer E., Plane M. et Timbeau X., « Impact économique de la « quasi TVA sociale » - Simulations macroéconomiques et effets sectoriels », 2012. 99 de Mooij R. et Keen M., “Tax Reform and Fiscal Policy”, Washington : IMF (unpublished), 2011.
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 - à long terme, une hausse de cotisations sociales se traduit par une réduction du PIB de 0,1% tandis qu’elle atteint 1,1% à la suite d’une hausse de la fiscalité sur le capital : la réaction de l’investissement étant nettement plus marquée (-3,8% contre - 0,1% dans le second cas). Une hausse de TVA correspond en quelque sorte à une situation intermédiaire puisque la hausse de TVA renchérit le coût du travail (via l’indexation automatique des salaires) mais aussi celui du capital (du fait des rémanences de TVA portées par les entreprises, non totalement répercutées sur les consommateurs selon le modèle) : ainsi, l’effet récessif est de -0,3% ;
 
@@ -2020,7 +1926,6 @@ Les différents modèles développés font donc état de résultats assez divers
 [^100]: 100 FMI, Fiscal Monitor, 2011. 101 Bank of Portugal, “The Impact of a Tax Change Aimed at Increasing the External Competitiveness of the Portuguese Economy”, Economic Bulletin, 2011. 102 In’t Veld B.-E., “QUEST Model Simulations of a Budgetary Neutral Tax Shift from Social Security Contributions to Consumption Taxes in Portugal”, 2011. 103 BCE, “Fiscal Devaluation in Portugal : Results from Model-Based Simulations and Institutional Aspects”, 2011.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 #### 2.4.3.2. Les basculements d’assiette peuvent avoir des impacts différenciés selon les agents ou les secteurs
 
@@ -2043,7 +1948,6 @@ Les effets peuvent également dépendre du ou des taux de TVA qui sont augmenté
 [^104]: 104 Bock S., Lissot P. et Ozil S., « Matis : Une maquette d’évaluation des effets sur l’emploi de variations du coût du travail », Les cahiers de la DG Trésor, 2015. 105 Raval D., “Beyond Cobb-Douglas: Estimation of a CES Production Function with Factor Augmenting Technology”, Center for Economic Studies Working paper, 2011.
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 Au total, une réforme de TVA sociale semble pouvoir avoir des effets distributifs notables, mais difficiles à appréhender ex ante. En effet, elle implique un certain nombre de mécanismes imbriqués dont l’ampleur respective dépend à la fois de paramètres économiques difficilement observables, mais aussi de la manière dont est calibrée la réforme.
 
@@ -2060,7 +1964,6 @@ Par ailleurs, en équilibre partiel comme en équilibre général, l’incidence
 Cependant, dans la mesure où elle préserve le capital, du fait de la déductibilité de la TVA sur l’investissement, et les exportations, il est probable que la TVA soit davantage favorable à la croissance à long terme que les cotisations sociales ou la CVAE, même si comme tout impôt, elle tend à pénaliser l’activité toutes choses égales par ailleurs.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 # ANNEXE N°1
 

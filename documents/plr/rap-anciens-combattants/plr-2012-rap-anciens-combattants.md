@@ -130,10 +130,8 @@ Au cours de l’année 2012, la direction du service national (DSN), en charge d
 
 ### OBJECTIF : Sensibiliser chaque classe d’âge à l’esprit de défense par une JDC de qualité et pour un coût maîtrisé
 
-### Indicateur 167-1.1 : Taux de satisfaction de l’"usager" de la JDC
-
 <!-- tableau id=p009-t213 pages=9 -->
-Indicateur 167-1.1 : Taux de satisfaction de l’"usager" de la JDC
+- **Titre** : Indicateur 167-1.1 : Taux de satisfaction de l’"usager" de la JDC
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 167) | Unité | Réalisation 2012 |
 | --- | --- | --- |
@@ -143,10 +141,8 @@ Indicateur 167-1.1 : Taux de satisfaction de l’"usager" de la JDC
 
 ### OBJECTIF : Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles
 
-### Indicateur 169-1.1 : Délai moyen de traitement d’un dossier de pension militaire d’invalidité
-
 <!-- tableau id=p009-t342 pages=9 -->
-Indicateur 169-1.1 : Délai moyen de traitement d’un dossier de pension militaire d’invalidité
+- **Titre** : Indicateur 169-1.1 : Délai moyen de traitement d’un dossier de pension militaire d’invalidité
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 169) | Unité | Réalisation 2012 |
 | --- | --- | --- |
@@ -383,7 +379,7 @@ Le numérateur prend en compte les réponses « D’accord » ou « Plutôt d’
 ### INDICATEUR 1.2 : Coût moyen par participant
 
 <!-- tableau id=p018-t629 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -416,10 +412,8 @@ L’objectif visant à sensibiliser chaque classe d’âge à l’esprit de déf
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t254 pages=20 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,10 +428,8 @@ L’objectif visant à sensibiliser chaque classe d’âge à l’esprit de déf
 | Total des AE consommées |  |  | 83 403 200 | 28 166 363 | 0 | 11 213 192 | 122 782 755 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t456 pages=20 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,10 +449,8 @@ L’objectif visant à sensibiliser chaque classe d’âge à l’esprit de déf
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -472,10 +462,8 @@ L’objectif visant à sensibiliser chaque classe d’âge à l’esprit de déf
 | Total des AE consommées |  |  | 100 200 848 | 13 205 133 | 43 455 | 9 935 878 |  | 123 385 314 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t418 pages=21 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -507,10 +495,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 23 -->
 <!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 167 Liens entre la Nation et son armée 23 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t236 pages=23 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -535,10 +521,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p023-t639 pages=23 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2011 | Autorisations d’engagement › Prévues en LFI pour 2012 | Crédits de paiement › Ouvertes en 2012 | Crédits de paiement › Ouverts en 2011 | Crédits de paiement › Prévus en LFI pour 2012 | Crédits de paiement › Ouverts en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -552,10 +536,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p024-t274 pages=24 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -565,10 +547,8 @@ DÉCRET DE TRANSFERT
 | Total | 60 000 | 800 000 | 60 000 | 800 000 | 430 000 |  | 430 000 |  |
 <!-- /tableau -->
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p024-t415 pages=24 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -577,20 +557,16 @@ DÉCRET DE VIREMENT
 | Total |  | 624 900 |  | 624 900 | 1 700 000 |  | 1 700 000 |  |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p024-t544 pages=24 -->
-ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2012 |  | 65 132 |  | 65 132 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p024-t652 pages=24 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -600,10 +576,8 @@ ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 25 -->
 <!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 167 Liens entre la Nation et son armée 25 -->
 
-### OUVERTURE PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p025-t137 pages=25 -->
-OUVERTURE PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURE PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,10 +587,8 @@ OUVERTURE PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 157 384 | 0 | 157 384 |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p025-t278 pages=25 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -625,10 +597,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 50 000 |  | 50 000 |  | 478 000 |  | 478 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p025-t459 pages=25 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -640,10 +610,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p026-t221 pages=26 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,10 +712,8 @@ Précisions méthodologiques
 
 Les mesures de transferts correspondent aux transferts internes (hors opérateurs) à destination des autres programmes du ministère (-378). En 2012, le programme P167 n'est pas impacté par des mesures de transferts externes et de transferts internes à destination des opérateurs. Les corrections techniques correspondent à la prise en compte des mesures d'ajustements du plafond des emplois aux effectifs réalisés en gestion. La colonne dépenses réalisation 2012 correspond à l’exécution des dépenses de socle et ne comprend pas les dépenses non directement liées aux effectifs détaillées dans le référentiel d’activité.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p028-t389 pages=28 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -757,10 +723,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 763 356 | 257 604 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p028-t528 pages=28 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p028-t528 pages=28 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,10 +757,8 @@ Le programme 167 rassemble 0,5 % des effectifs du ministère de la défense. Il 
 
 - −378 ETPT au titre des transferts internes.
 
-### FLUX DE SORTIES ET D’ENTRÉES
-
 <!-- tableau id=p029-t462 pages=29 -->
-FLUX DE SORTIES ET D’ENTRÉES
+- **Titre** : FLUX DE SORTIES ET D’ENTRÉES
 
 | Personnes physiques | Sorties › Prévision PAP 2012 | Sorties › Réalisation RAP 2012 | Entrées › Prévision PAP 2012 | Entrées › Réalisation RAP 2012 |
 | --- | --- | --- | --- | --- |
@@ -817,10 +780,8 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- p. 30 -->
 <!-- entete-page: 30 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-### 1 - Réalisation de sorties en 2012
-
 <!-- tableau id=p030-t139 pages=30 -->
-1 - Réalisation de sorties en 2012
+- **Titre** : 1 - Réalisation de sorties en 2012
 
 | Personnes physiques | Sorties définitives (1) › Total des sorties définitives | Sorties définitives (1) › Total des sorties définitives | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) | Autres sorties (2) | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -844,10 +805,8 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 
 (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. Pour le personnel militaire Les sorties définitives se sont réalisés à un niveau inférieur à celui des prévisions, du fait du ralentissement des départs en retraite constaté tout au long de la gestion 2012. Les écarts constatés sur les autres sorties sont liés aux flux de mutations inter programmes et aux départs vers des positions statutaires autres que l'activité par nature difficilement prévisibles. Pour le personnel civil Les volumes de départs à la retraite sont exprimés en effectifs physiques (sans considération du temps partiel). Ils sont inférieurs aux prévisions établies dans le PAP dans toutes les catégories. Les écarts sur les autres sorties résultent des aléas de gestion.
 
-### 2 - Réalisation d’entrées en 2012
-
 <!-- tableau id=p030-t570 pages=30 -->
-2 - Réalisation d’entrées en 2012
+- **Titre** : 2 - Réalisation d’entrées en 2012
 
 | Personnes physiques | Recrutements › PAP 2012 | Recrutements › RAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Total des autres entrées › RAP 2012 | Autres entrées (1) › Dont changement de programmes › PAP 2012 | Autres entrées (1) › Dont changement de programmes › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -873,10 +832,8 @@ Pour le personnel militaire Aucun recrutement militaire n'a été réalisé en 2
 
 ### COÛTS MOYENS
 
-### 1 – Coût moyen annuel par catégorie d’emploi per capita 2012
-
 <!-- tableau id=p031-t290 pages=31 -->
-1 – Coût moyen annuel par catégorie d’emploi per capita 2012
+- **Titre** : 1 – Coût moyen annuel par catégorie d’emploi per capita 2012
 
 |  | Catégorie 21 Rémunération et indemnités | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (1) | Coût moyen per capita 2012 | Coût moyen hors pensions per capita 2012 | Rappel du coût moyen hors pensions per capita du PAP 2012 (2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -894,10 +851,8 @@ Pour le personnel militaire Aucun recrutement militaire n'a été réalisé en 2
 
 (2) Les coûts moyens par catégorie d’emplois sont des coûts moyens indiciaire, indemnitaire et de cotisations sociales hors compte d’affectation spéciale « Pensions » et hors prestations sociales et allocations diverses. Les coûts moyens des personnels militaires sont évalués à partir des coûts moyens issus du retraitement des données d’exécution à partir de divers outils (MCM + EDRH). Les coûts moyens per capita des personnels civils sont réalisés à partir des données d’exécution issues de l’EDRH.
 
-### RÉFÉRENTIEL D’ACTIVITÉ
-
 <!-- tableau id=p031-t580 pages=31 -->
-RÉFÉRENTIEL D’ACTIVITÉ
+- **Titre** : RÉFÉRENTIEL D’ACTIVITÉ
 
 | OPERATION STRATEGIQUE (OS) | OPERATION PROGRAMMEE (OP) | OPERATION BUDGETAIRE (OB) | ACTIVITE | PAP 2012 | RAP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -970,10 +925,8 @@ Afin de permettre l'adaptation du ministère de la défense aux nouvelles missio
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p034-t162 pages=34 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
@@ -988,10 +941,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 Les périmètres de l'administration centrale (définis par le décret modifié n° 2000-1178 du 4 décembre 2000) et de l'étranger (personnel permanent à l'étranger – attachés de défense et unités pré positionnées) du ministère de la défense ne correspondent à aucun budget opérationnel de programme (BOP), ni même à une action/sous action. Dès lors, la détermination d’un plafond ministériel d’emplois autorisés (PMEA) sur ces deux périmètres ne peut être qu’indicative et résulte d’un suivi manuel. Les effectifs ventilés ci-dessus constituent une estimation du volume des effectifs en équivalents temps plein.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p034-t414 pages=34 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -1001,10 +952,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Transferts de gestion |  |  | 1 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p034-t536 pages=34 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1032,7 +981,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 35 -->
 
 <!-- tableau id=p035-t130 pages=35 -->
-Autres : détails
+- **Titre** : Autres : détails
 
 | Pensions OE | −570 537 |
 | --- | --- |
@@ -1044,10 +993,8 @@ Autres : détails
 | TOTAL | −10 783 516 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p035-t269 pages=35 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1062,7 +1009,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p035-t437 pages=35 -->
-(*) y compris charges sociales hors CAS Pensions.
+- **Titre** : (*) y compris charges sociales hors CAS Pensions.
 
 |  | Coûts entrants | Coûts entrants | Coûts entrants | Coûts sortants | Coûts sortants | Coûts sortants |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1082,10 +1029,8 @@ Les coûts budgétaires présentés ci-dessus retracent le coût des agents entr
 <!-- p. 36 -->
 <!-- entete-page: 36 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-### MESURES GÉNÉRALES
-
 <!-- tableau id=p036-t139 pages=36 -->
-MESURES GÉNÉRALES
+- **Titre** : MESURES GÉNÉRALES
 
 | Mesures générales | Réalisation 2012 (€) |
 | --- | --- |
@@ -1094,10 +1039,8 @@ MESURES GÉNÉRALES
 | Total | 178 900 |
 <!-- /tableau -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p036-t234 pages=36 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2012 | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1147,10 +1090,8 @@ Au niveau ministériel, le GVT solde est de 25 M€, et se décompose en un GVT 
 
 Compte tenu des perturbations qu’a engendré le raccordement des SIRH au calculateur Louvois sur les fichiers de solde pour les annuités 2011 et 2012, cette évaluation revêt un caractère indicatif.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p037-t336 pages=37 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2011 | LFI 2012 | Réalisation 2012 |
 | --- | --- | --- | --- |
@@ -1167,7 +1108,7 @@ Les crédits liés au versement de la cotisation employeur au Fonds spécial des
 (FSPOEIE) ne sont pas intégrés dans le montant de l’enveloppe du compte d’affectation spéciale (CAS) pensions.
 
 <!-- tableau id=p037-t503 pages=37 -->
-Taux applicables en 2012 :
+- **Titre** : Taux applicables en 2012 :
 
 |  |  |  |
 | --- | --- | --- |
@@ -1185,10 +1126,8 @@ Par ailleurs, le montant de la cotisation employeur est de :
 
 - 1,73 M€ à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %).
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p037-t670 pages=37 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1219,7 +1158,7 @@ La dépense de prestations d'action sociale (crédits relevant de la catégorie 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p038-t441 pages=38 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2012 › Rappel du montant initial | Prévision 2012 › Autorisations d’engagement | Prévision 2012 › Crédits de paiement | Consommation 2012 › Autorisations d’engagement | Consommation 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -1228,7 +1167,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p038-t532 pages=38 -->
-Consommation 2012 (synthèse)
+- **Titre** : Consommation 2012 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -1238,10 +1177,8 @@ Consommation 2012 (synthèse)
 <!-- p. 39 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 39 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p039-t170 pages=39 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1252,7 +1189,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p039-t409 pages=39 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1287,10 +1224,8 @@ Le montant des engagements sur AE 2012 présenté dans la partie JPE s’élève
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Journée défense et citoyenneté
-
 <!-- tableau id=p041-t204 pages=41 -->
-ACTION n° 01 : Journée défense et citoyenneté
+- **Titre** : ACTION n° 01 : Journée défense et citoyenneté
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,30 +1235,24 @@ ACTION n° 01 : Journée défense et citoyenneté
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t353 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 30 842 855 | 25 114 035 | 19 842 855 | 18 669 793 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p041-t450 pages=41 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 68 000 | 0 | 68 000 | 15 330 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p041-t546 pages=41 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1340,7 +1269,7 @@ Les crédits de l’action 1 ont été réduits de 0,48 M€ en AE et CP au titr
 ### OPÉRATION STRATÉGIQUE : MÉMOIRE, CULTURE ET SERVICE NATIONAL
 
 <!-- tableau id=p042-t148 pages=42 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulés | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1374,20 +1303,16 @@ OB « Fonctionnement courant » La surconsommation sur cette OB s’explique par
 
 L’écart entre les AE et les CP est principalement lié au marché métropolitain de secourisme engagé en 2012 pour les années 2013 à 2015 pour un montant de 12 M€, inférieur de 4,5 M€ à la prévision LFI. COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 01
-
 <!-- tableau id=p043-t255 pages=43 -->
-SYNTHÈSE ACTION 01
+- **Titre** : SYNTHÈSE ACTION 01
 
 | Opération stratégique | AE (M€) › Prévision LFI | AE (M€) › Consommation | AE (M€) › Ecart Consommation /Prévision LFI | CP (M€) › Prévision LFI | CP (M€) › Consommation | CP (M€) › Ecart Consommation /Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mémoire, culture et service national | 30,94 | 25,47 | -5,47 | 19,94 | 18,72 | -1,23 |
 <!-- /tableau -->
 
-### ECHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
-
 <!-- tableau id=p043-t334 pages=43 -->
-ECHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
+- **Titre** : ECHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
 | OS | PLF/PLR | Engagements Eng restant à payer à fin Eng 2012 2011 | Engagements Eng restant à payer à fin Eng 2012 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1396,10 +1321,8 @@ ECHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 | Total écarts |  | -2,02 | -5,55 | -1,30 | -1,68 | -1,50 | -3,09 | -7,57 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Politique de mémoire
-
 <!-- tableau id=p043-t470 pages=43 -->
-ACTION n° 02 : Politique de mémoire
+- **Titre** : ACTION n° 02 : Politique de mémoire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1409,10 +1332,8 @@ ACTION n° 02 : Politique de mémoire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t620 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1420,10 +1341,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 56 000 |  | 56 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p043-t725 pages=43 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1434,10 +1353,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 44 -->
 <!-- entete-page: 44 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p044-t150 pages=44 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1455,7 +1372,7 @@ La réserve parlementaire sénatoriale a été inscrite en LFR pour 0,05 M€. P
 Autorisations d’engagement et crédits de paiement (en€)
 
 <!-- tableau id=p044-t406 pages=44 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulés | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation /Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1476,20 +1393,16 @@ Les dépenses au titre de la politique de mémoire recouvrent les actions mémor
 
 La consommation supplémentaire au titre de l’opération budgétaire « Subventions et transferts » s’explique ainsi par des versements accrus au profit de l’ONAC-VG, afin de mettre en œuvre dans les meilleurs délais le programme pluriannuel de rénovation des sépultures de guerre et de mise en valeur des hauts lieux de la mémoire nationale. La rénovation de plusieurs cimetières nationaux (Noviant-aux-Prés, Pargny-sur-Saulx, Villers-Marmery, Fleury-devant-Douaumont) et d’une dizaine de carrés militaires communaux, a été engagée en 2012. De même, la restauration et la mise en valeur touristique de la prison de Montluc, haut lieu de la mémoire nationale confié au ministère de la défense en 2010, a été poursuivie. Au total, pour ses actions mémorielles ainsi que pour l’entretien et la rénovation des sépultures de guerre et hauts lieux, l’ONAC-VG a bénéficié d’une dotation de 7,9 M€. En particulier, une allocation supplémentaire de 0,2 M€ a été attribuée à l’Office au titre de sa contribution au financement de travaux de rénovation des monuments aux morts menés par les communes (205 projets financés en 2012). COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 02
-
 <!-- tableau id=p045-t580 pages=45 -->
-SYNTHÈSE ACTION 02
+- **Titre** : SYNTHÈSE ACTION 02
 
 | Opération stratégique | AE (M€) › Prévision LFI | AE (M€) › Consommation | AE (M€) › Ecart Consommation /Prévision LFI | CP (M€) › Prévision LFI | CP (M€) › Consommation | CP (M€) › Ecart Consommation /Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mémoire, culture et service national | 11,31 | 14,23 | 2,92 | 11,31 | 14,04 | 2,73 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
-
 <!-- tableau id=p045-t685 pages=45 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
 | OS | PLF/PLR | Engagements › Eng restant à payer à fin 2011 | Engagements › Eng 2012 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1559,10 +1472,9 @@ du second degré
 <!-- p. 47 -->
 <!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 167 Liens entre la Nation et son armée 47 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
-<!-- tableau id=p047-t180 pages=47 unite="(en milliers d’euros)" -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+<!-- tableau id=p047-t180 pages=47 -->
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2012 Crédits directs y.c. FDC et ADP | LFI 2012 après ventilation interne | LFI 2012 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1577,7 +1489,9 @@ Note explicative
 
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
-<!-- tableau id=p047-t433 pages=47 unite="(en milliers d’euros)" -->
+<!-- tableau id=p047-t433 pages=47 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart à la prévision › 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Journée défense et citoyenneté | 101 474 | 0 | 101 474 | -4 518 | -18 579 |
@@ -1587,8 +1501,9 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 
 Modalités de déversement
 
-<!-- tableau id=p047-t608 pages=47 unite="(en milliers d’euros)" -->
-Ne possédant pas d'action de soutien, ce programme n'est affecté par aucun déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+<!-- tableau id=p047-t608 pages=47 -->
+- **Titre** : Ne possédant pas d'action de soutien, ce programme n'est affecté par aucun déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart à la prévision 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- |
@@ -1821,7 +1736,7 @@ Cette nouvelle organisation devrait permettre une meilleure fluidité et un meil
 ### INDICATEUR 2.1 : Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p055-t338 pages=55 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1848,7 +1763,7 @@ L'année 2012 a connu une légère augmentation de productivité (+3,8 %) pour l
 ### INDICATEUR 3.1 : Coût moyen (RCS et fonctionnement) par acte de solidarité
 
 <!-- tableau id=p056-t203 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1866,7 +1781,7 @@ Indicateur PLF 2012 conservé au PLF 2013. Les actes de solidarité revêtent un
 ### INDICATEUR 3.2 : Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p056-t514 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1897,7 +1812,7 @@ Le coût de fonctionnement de l’activité Solidarité a été inférieur à la
 ### INDICATEUR 4.1 : Coût de la journée d’un pensionnaire de l’INI
 
 <!-- tableau id=p057-t442 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1932,10 +1847,8 @@ En outre, la masse salariale (72 % de dépenses de fonctionnement) du centre a p
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t232 pages=59 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1980,10 +1893,8 @@ En outre, la masse salariale (72 % de dépenses de fonctionnement) du centre a p
 <!-- p. 60 -->
 <!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p060-t231 pages=60 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2030,10 +1941,8 @@ En outre, la masse salariale (72 % de dépenses de fonctionnement) du centre a p
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p061-t231 pages=61 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2076,10 +1985,8 @@ En outre, la masse salariale (72 % de dépenses de fonctionnement) du centre a p
 <!-- p. 62 -->
 <!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t231 pages=62 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2143,10 +2050,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 64 -->
 <!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p064-t236 pages=64 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2168,10 +2073,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p064-t592 pages=64 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2011 | Autorisations d’engagement › Prévues en LFI pour 2012 | Crédits de paiement › Ouvertes en 2012 | Crédits de paiement › Ouverts en 2011 | Crédits de paiement › Prévus en LFI pour 2012 | Crédits de paiement › Ouverts en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2185,40 +2088,32 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p065-t274 pages=65 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/08/2012 |  |  |  |  |  | 624 900 |  | 624 900 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p065-t382 pages=65 -->
-ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2012 |  | 2 510 |  | 2 510 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p065-t491 pages=65 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2012 |  | 35 032 759 |  | 35 115 757 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURE PAR VOIE D’ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p065-t600 pages=65 -->
-OUVERTURE PAR VOIE D’ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURE PAR VOIE D’ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2227,10 +2122,8 @@ OUVERTURE PAR VOIE D’ATTRIBUTION DE PRODUITS
 | Total | 0 | 269 342 | 0 | 269 342 |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p065-t728 pages=65-66 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2243,10 +2136,8 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- p. 66 -->
 <!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p066-t230 pages=66 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2262,10 +2153,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2012 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2012.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p067-t342 pages=67-68 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p067-t342 pages=67-68 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -2319,10 +2209,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p069-t221 pages=69 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2410,10 +2298,8 @@ Les crédits ouverts par la loi de finances initiale pour 2012 ont contribué à
 <!-- p. 71 -->
 <!-- entete-page: PLR 2012 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 71 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p071-t170 pages=71 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -2424,7 +2310,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p071-t409 pages=71 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2457,10 +2343,8 @@ L’exécution du programme s’effectuant en AE =CP, aucun reste à payer n’e
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Administration de la dette viagère
-
 <!-- tableau id=p073-t204 pages=73 -->
-ACTION n° 01 : Administration de  la dette viagère
+- **Titre** : ACTION n° 01 : Administration de  la dette viagère
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2470,10 +2354,8 @@ ACTION n° 01 : Administration de  la dette viagère
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p073-t353 pages=73 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2489,14 +2371,14 @@ Les crédits initiaux ont fait l'objet d'une annulation en loi de finances recti
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p073-t609 pages=73 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Pensions militaires d'invalidité et des victimes de guerre | 1 594 970 000 | 1 577 464 543 | -17 505 457 | 1 594 970 000 | 1 577 464 543 | -17 505 457 | 287 912* | Nombre de bénéficiaires | 5 464 |
 |  | Total | 1 594 970 000 | 1 577 464 543 | -17 505 457 | 1 594 970 000 | 1 577 464 543 | -17 505 457 |  |  |  |
 
-* Stock moyen annuel Les dépenses exécutées sont inférieures de 1,1 % à la prévision. Elles correspondent principalement aux dotations versées au compte d’affectation spéciale (CAS) « Pensions », programme 743, sur lequel est imputé le paiement des pensions. Le montant total des versements effectués par le programme 169 au programme 743, soit 1 574,2 M€, satisfait au besoin prévisionnel du CAS « Pensions » pour couvrir les charges de pensions militaires d’invalidité de l’année.
+- **Note** : * Stock moyen annuel Les dépenses exécutées sont inférieures de 1,1 % à la prévision. Elles correspondent principalement aux dotations versées au compte d’affectation spéciale (CAS) « Pensions », programme 743, sur lequel est imputé le paiement des pensions. Le montant total des versements effectués par le programme 169 au programme 743, soit 1 574,2 M€, satisfait au besoin prévisionnel du CAS « Pensions » pour couvrir les charges de pensions militaires d’invalidité de l’année.
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2509,7 +2391,7 @@ Le nombre de bénéficiaires s'établit à 280 793 au 31 décembre 2012 (-14 238
 Au 1er janvier 2012, le point PMI a été porté à 13,91€, dans le cadre de l’application du « rapport constant » entre l’évolution de la valeur du point PMI et celle des traitements de la fonction publique. L’augmentation de la valeur du point au 1er juillet 2011, non prise en compte lors de la gestion 2011 du fait de la parution tardive de l’arrêté (26 juillet 2012) a intégralement été mise en œuvre dans les versements réalisés en 2012 (avec paiement de rappels).
 
 <!-- tableau id=p074-t280 pages=74 -->
-Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de  guerre
+- **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de  guerre
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à n-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2541,17 +2423,15 @@ La gestion 2012 a été marquée d'une part par l'attribution de quatre points s
 <!-- p. 75 -->
 <!-- entete-page: PLR 2012 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 75 -->
 
-### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
-
 <!-- tableau id=p075-t135 pages=75 -->
-OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
+- **Titre** : OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 | Niveau | Intitulé | AE › Prévision LFI | AE › Consommation | AE › Ecart Consommation / Prévision LFI | CP › Prévision LFI | CP › Consommation | CP › Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activité | Retraite du combattant | 802 500 000 | 815 587 500 | 13 087 500 | 802 500 000 | 815 587 500 | 13 087 500 | 1 265 738* | Nombre de bénéficiaires | 644 |
 |  | Total | 802 500 000 | 815 587 500 | 13 087 500 | 802 500 000 | 815 587 500 | 13 087 500 |  |  |  |
 
-* Effectif moyen annuel Les dépenses exécutées correspondent aux dotations versées au compte d’affectation spéciale « pensions », programme 743, sur lequel est imputé le paiement des retraites du combattant. Le montant du versement effectué par le programme 169 au programme 743, soit 815,6 M€, satisfait au besoin prévisionnel du CAS « Pensions » pour couvrir les charges de retraite du combattant de l’année.
+- **Note** : * Effectif moyen annuel Les dépenses exécutées correspondent aux dotations versées au compte d’affectation spéciale « pensions », programme 743, sur lequel est imputé le paiement des retraites du combattant. Le montant du versement effectué par le programme 169 au programme 743, soit 815,6 M€, satisfait au besoin prévisionnel du CAS « Pensions » pour couvrir les charges de retraite du combattant de l’année.
 <!-- /tableau -->
 
 La dépense effectivement réalisée par le CAS « Pensions » en 2012 s’élève à 817,8 M€, en progression de 19  M€ par rapport à la dépense de 2011. L’excédent du programme auprès du CAS, au titre de la retraite du combattant, s’élève à 17,5 M€ à l’issue de la gestion 2012.
@@ -2565,7 +2445,7 @@ La situation des effectifs au 31 décembre 2012 s’élève à 1 244 088. Le co�
 - le coût des rappels des nouveaux entrants.
 
 <!-- tableau id=p075-t433 pages=75 -->
-Évolution des effectifs et des crédits consacrés à la retraite du combattant
+- **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à n-1 (en %) | Effectifs au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2582,10 +2462,8 @@ La situation des effectifs au 31 décembre 2012 s’élève à 1 244 088. Le co�
 
 (1) Depuis 2006, les crédits consommés correspondent à la dépense enregistrée sur le programme 743 du CAS pensions. (2) Source : Ministère du budget, des comptes publics, de la fonction publique et de la réforme de l'Etat – Service des pensions. (3) Ce ratio est obtenu en divisant les crédits par les effectifs moyens de l'année. (4) Effectif provisoire au 31/12/2012. COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 01
-
 <!-- tableau id=p075-t683 pages=75 -->
-SYNTHÈSE ACTION 01
+- **Titre** : SYNTHÈSE ACTION 01
 
 | Opération stratégique | AE (M€) › Prévision LFI | AE (M€) › Consommation | AE (M€) › Ecart Consommation /Prévision LFI | CP (M€) › Prévision LFI | CP (M€) › Consommation | CP (M€) › Ecart Consommation /Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2595,10 +2473,8 @@ SYNTHÈSE ACTION 01
 <!-- p. 76 -->
 <!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
-
 <!-- tableau id=p076-t146 pages=76 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
 | OS | PLF/PLR | Engagements › Eng restant à payer à fin 2011 | Engagements › Eng 2012 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2607,10 +2483,8 @@ SYNTHÈSE ACTION 01
 | Total écarts |  |  | -4,42 | -4,42 |  |  |  | -4,42 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Gestion des droits liés aux pensions militaires d’invalidité
-
 <!-- tableau id=p076-t300 pages=76 -->
-ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidité
+- **Titre** : ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2620,20 +2494,16 @@ ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidit�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t450 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 4 718 953 | 4 659 823 | 4 718 953 | 4 659 823 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t546 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2653,7 +2523,7 @@ Les crédits initiaux ont fait l'objet d'une annulation en loi de finances recti
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p077-t150 pages=77 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2673,7 +2543,7 @@ Les bénéficiaires potentiels de soins gratuits sont des invalides titulaires d
 Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits et au suivi sanitaire des anciens militaires
 
 <!-- tableau id=p077-t445 pages=77 -->
-(hors frais de gestion de la CNMSS)
+- **Titre** : (hors frais de gestion de la CNMSS)
 
 | Année | LFI | Evolution en % | Crédits consommés | Evolution en % | Effectif au 31 décembre (bénéficiaires actifs) | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2698,7 +2568,7 @@ La dépense globale d’appareillage est de 7,2 M€ en CP (soit -1,2 % par rapp
 <!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p078-t134 pages=78 -->
-Evolution des crédits consacrés à l'appareillage des mutilés (y compris les crédits dédiés au CERAH. (NB : la dépense CERAH est incluse dans les crédits consommés jusqu'en 2010)
+- **Titre** : Evolution des crédits consacrés à l'appareillage des mutilés (y compris les crédits dédiés au CERAH. (NB : la dépense CERAH est incluse dans les crédits consommés jusqu'en 2010)
 
 | Année | LFI | Evolution en % | Crédits consommés | Evolution en % |
 | --- | --- | --- | --- | --- |
@@ -2724,7 +2594,7 @@ Pas de mouvements sur la dotation budgétaire.
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p078-t534 pages=78 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2740,7 +2610,7 @@ Pour mémoire, la dépense 2011 avait été minorée par un avoir de 0,3 M€ po
 <!-- entete-page: PLR 2012 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 79 -->
 
 <!-- tableau id=p079-t135 pages=79 -->
-Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
+- **Titre** : Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
 
 | Année | LFI (PLF en 2008) | Evolution en % | Crédits consommés | Evolution en % | Effectif au 31 décembre N-1 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2763,7 +2633,7 @@ Les crédits de cette sous-action, sur laquelle avait été porté un amendement
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p079-t418 pages=79 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2774,7 +2644,7 @@ AE CP
 Les dépenses d’exercice de la sécurité sociale (qui correspondent aux prestations versées en 2011, facturées au ministère de la défense en 2012) se sont élevées à 118 M€, soit 12 M€ de plus que les prévisions du PAP 2012 (106 M€). Compte tenu du mécanisme de règlement des prestations à la CNAMTS, cet écart se traduit par une différence plus importante entre prévision et consommation pour les dépenses effectivement exécutées. En 2012, le dispositif a bénéficié à 15 102 assurés pensionnés de guerre, soit un coût moyen par bénéficiaire de 7 817€ (rapporté à la dépense d’exercice de 118 M€ en 2012).
 
 <!-- tableau id=p079-t596 pages=79 -->
-Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
+- **Titre** : Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
 
 | Année | Crédits LFI | Evolution | Crédits ouverts | Dépenses d'exercice (1) | Evolution | Dépenses exécutées | Evolution | Effectifs (n-1) | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2796,20 +2666,16 @@ Evolution des effectifs et des crédits consacrés au remboursement des prestati
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 02
-
 <!-- tableau id=p080-t199 pages=80 -->
-SYNTHÈSE ACTION 02
+- **Titre** : SYNTHÈSE ACTION 02
 
 | Opération stratégique | AE (M€) › Prévision LFI | AE (M€) › Consommation | AE (M€) › Ecart Consommation /Prévision LFI | CP (M€) › Prévision LFI | CP (M€) › Consommation | CP (M€) › Ecart Consommation /Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | Reconnaissance et réparation | 161,22 | 175,33 | 14,11 | 161,22 | 175,33 | 14,11 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
-
 <!-- tableau id=p080-t312 pages=80 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
 | OS | PLF/PLR | Engagements › Eng restant à payer à fin 2011 | Engagements › Eng 2012 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2818,10 +2684,8 @@ SYNTHÈSE ACTION 02
 | Total écarts |  |  | 14,11 | 14,11 |  |  |  | 14,11 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Solidarité
-
 <!-- tableau id=p080-t454 pages=80 -->
-ACTION n° 03 : Solidarité
+- **Titre** : ACTION n° 03 : Solidarité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2831,20 +2695,16 @@ ACTION n° 03 : Solidarité
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p080-t603 pages=80 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public | 70 107 817 | 70 562 309 | 70 107 817 | 70 562 309 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p080-t700 pages=80 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2866,7 +2726,7 @@ La revalorisation annuelle des majorations légales fixée par arrêté du minis
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p081-t268 pages=81 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2879,7 +2739,7 @@ La dépense d’exercice s’est élevée à 250,8 M€ en 2012 (hors 0,9 M€ d
 Sur la seule dépense d’exercice, le coût moyen par bénéficiaire s’établit à 621 €, en progression de 3,1 % depuis l'exercice 2011 (602 €). Cette hausse s’explique principalement par les versements complémentaires de souscripteurs n’ayant pas atteint le plafond du dispositif, qui se traduisent par une augmentation de leur rente. Les effectifs au 31 décembre 2011 ont pour leur part diminué de 1,75 %. Le tableau ci-dessus ne présente pas le ratio par crédirentier, car il ne serait pas pertinent rapporté à la seule consommation de crédits budgétaires à destination des sociétés mutualistes.
 
 <!-- tableau id=p081-t499 pages=81 -->
-Evolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
+- **Titre** : Evolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
 
 | Année | Crédits LFI | Evolution | Dépenses d'exercice | Evolution | Dépenses exécutées | Evolution | Effectifs (n-1) | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2907,7 +2767,7 @@ Un amendement au titre de la réserve parlementaire a augmenté la dotation pré
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p082-t238 pages=82 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2944,7 +2804,7 @@ Reconduction de la dotation 2011.
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p082-t676 pages=82 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2968,7 +2828,7 @@ Augmentation de la dotation initiale en 2012 de 0,5 M€, compte tenu notamment 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p083-t363 pages=83 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2979,7 +2839,7 @@ AE CP
 L’ONAC-VG a perçu l’intégralité de l’enveloppe prévue en loi de finances de 20,10 M€, dont 5 M€ au titre de l’aide différentielle en faveur des conjoints survivants (ADCS) créée en 2007 au profit des veuves de ressortissants justifiant de faibles ressources mensuelles. Initialement fixé à 550 € par mois, le montant de ressources garanti par le dispositif a été régulièrement revalorisé pour atteindre 900 € depuis le 1er avril 2012. En raison de la montée en puissance progressive du dispositif, l’ONAC-VG a versé 6,08 M€ à 5 114 bénéficiaires du dispositif en 2012, pour un coût annuel moyen de 1 188€. La dépense correspondante a été financée par la subvention prévue pour 2012 (5 M€) et par des crédits versés à l’Office en 2010 et 2011 qui n’avaient pas été consommés jusqu’alors.
 
 <!-- tableau id=p083-t611 pages=83 -->
-Le tableau ci-dessous retrace le montant et le nombre des allocations accordées aux veuves d'anciens combattants, hors ADCS décrite précédemment :
+- **Titre** : Le tableau ci-dessous retrace le montant et le nombre des allocations accordées aux veuves d'anciens combattants, hors ADCS décrite précédemment :
 
 | Année | Nombre de veuves aidées | Montant des dépenses (en M€) |
 | --- | --- | --- |
@@ -3008,7 +2868,7 @@ Reconduction de la dotation 2011.
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p084-t278 pages=84 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3033,7 +2893,7 @@ Les crédits de cette sous-action ont bénéficié de 0,03 M€ de reports de cr
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p084-t589 pages=84 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3051,20 +2911,16 @@ L’INI a en outre bénéficié d’un remboursement à hauteur de 0,03 M€, au
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 03
-
 <!-- tableau id=p085-t174 pages=85 -->
-SYNTHÈSE ACTION 03
+- **Titre** : SYNTHÈSE ACTION 03
 
 | Opération stratégique | AE (M€) › Prévision LFI | AE (M€) › Consommation | AE (M€) › Ecart Consommation /Prévision LFI | CP (M€) › Prévision LFI | CP (M€) › Consommation | CP (M€) › Ecart Consommation /Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | Reconnaissance et réparation | 345,91 | 341,13 | 4,79 | 345,91 | 341,13 | 4,79 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
-
 <!-- tableau id=p085-t272 pages=85 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
 | OS | PLF/PLR | Engagements › Eng restant à payer fin 2011 | Engagements › Eng 2012 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3073,10 +2929,8 @@ SYNTHÈSE ACTION 03
 | Total écarts |  |  | 4,79 | 4,79 |  |  |  |  |
 <!-- /tableau -->
 
-### ACTION n° 06 : Réparation des conséquences sanitaires des essais nucléaires français
-
 <!-- tableau id=p085-t411 pages=85 -->
-ACTION n° 06 : Réparation des conséquences sanitaires des essais nucléaires français
+- **Titre** : ACTION n° 06 : Réparation des conséquences sanitaires des essais nucléaires français
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3086,20 +2940,16 @@ ACTION n° 06 : Réparation des conséquences sanitaires des essais nucléaires 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p085-t561 pages=85 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 3 277 |  | 3 277 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p085-t657 pages=85 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3118,7 +2968,7 @@ Cette dotation mise en place en 2010 pour prendre en charge les indemnisations v
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p086-t201 pages=86 -->
-AE CP
+- **Titre** : AE CP
 
 | Niveau | Intitulé | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Prévision LFI | Consommation | Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3132,20 +2982,16 @@ Toutefois, il convient de remarquer que 817 demandes ont été reçues par le se
 
 Par ailleurs, suite à la parution du nouveau décret du 30 avril 2012 qui a élargi les zones géographiques couvertes par le dispositif, ainsi que la liste des pathologies concernées, 78 dossiers seront de nouveau instruits et réexaminés par le comité. COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 06
-
 <!-- tableau id=p086-t472 pages=86 -->
-SYNTHÈSE ACTION 06
+- **Titre** : SYNTHÈSE ACTION 06
 
 | Opération stratégique | AE (M€) › Prévision LFI | AE (M€) › Consommation | AE (M€) › Ecart Consommation /Prévision LFI | CP (M€) › Prévision LFI | CP (M€) › Consommation | CP (M€) › Ecart Consommation /Prévision LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | Reconnaissance et réparation | 10,0 | 0,3 | -9,7 | 10,0 | 0,3 | -9,7 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
-
 <!-- tableau id=p086-t575 pages=86 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
 | OS | PLF/PLR | Engagements › Eng restant à payer à fin 2011 | Engagements › Eng 2012 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3159,10 +3005,8 @@ SYNTHÈSE ACTION 06
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p087-t221 pages=87 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2011 (RAP 2011) › Autorisations d’engagement | Réalisation 2011 (RAP 2011) › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3174,10 +3018,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 La somme de 20,21 M€ versée à l’opérateur ONAC-VG  de la sous-action 34 du programme 169 « Action sociale en faveur du monde combattant ». Le montant des subventions pour charge de service public effectivement réalisé est de 70,3 M€. La compensation des heures supplémentaires (loi TEPA) a été par erreur, comptabilisée deux fois. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p087-t452 pages=87 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs › sous | Réalisation 2012 › ETP rémunérés par les opérateurs › hors | Réalisation 2012 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3190,10 +3032,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2012 fait référence aux plafonds votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificative 2012.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p087-t644 pages=87 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2011 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | 2012 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3218,10 +3058,9 @@ La mise en œuvre du schéma pluriannuel de stratégie immobilière (SPSI) de l'
 
 Enfin, l'établissement a poursuivi en 2012 la mise en œuvre des actions visant à appliquer les recommandations formulées par la Haute autorité de santé dans son rapport de certification 2011. L'Institution a également élaboré, en lien avec la DRH-MD, une cartographie des risques internes comptables et financiers, ainsi qu'un plan d'action associé, présenté devant le conseil d'administration.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p088-t498 pages=88 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p088-t498 pages=88 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2011 (RAP 2011) › Autorisations d’engagement | Réalisation 2011 (RAP 2011) › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3241,7 +3080,7 @@ En ce qui concerne les recettes, la subvention pour charges de service public, i
 ### COMPTE FINANCIER 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p089-t155 pages=89 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3258,7 +3097,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p089-t346 pages=89 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3274,8 +3113,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p089-t634 pages=89 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p089-t634 pages=89 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3286,10 +3126,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 <!-- p. 90 -->
 <!-- entete-page: 90 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLR 2012 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p090-t137 pages=90 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | Prévision 2012 (2) | Réalisation 2012 |
 | --- | --- | --- | --- |
@@ -3302,10 +3140,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 L’Office national des anciens combattants et des victimes de la guerre (ONAC-VG) a repris la mission d’entretien et de rénovation des nécropoles et hauts lieux de la mémoire nationale au 1er janvier 2010 à la suite des décisions de la révision générale des politiques publiques. Le périmètre de ces missions, aujourd’hui exercées par le pôle des sépultures de guerre et des hauts lieux de la mémoire nationale (PSGHLMN), s’est significativement développé depuis 2010 en raison de l’ampleur du programme des commémorations des deux derniers conflits mondiaux et du développement de la valorisation mémorielle des hauts lieux  de la mémoire nationale. La montée en puissance des missions du PSGHLMN au sein de l’Office s’est traduite en 2012 par la passation de 94 marchés publics de travaux de rénovation et d’entretien des nécropoles et de hauts lieux. Dans ce cadre, l’ONAC-VG a bénéficié en fin de gestion 2012 d’une subvention complémentaire de 2,6 M€ par rapport à la dotation LFI, émanant du programme 167, à partir duquel sont financées, au sein de l’action 2, les actions de mémoire et d’entretien des lieux de mémoire.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p090-t550 pages=90 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p090-t550 pages=90 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2011 (RAP 2011) › Autorisations d’engagement | Réalisation 2011 (RAP 2011) › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3329,7 +3166,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p091-t166 pages=91 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3346,7 +3183,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p091-t357 pages=91 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3379,8 +3216,9 @@ Le programme 158 verse à l’opérateur des crédits de titre 6 pour le paiemen
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p092-t506 pages=92 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p092-t506 pages=92 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3401,10 +3239,8 @@ Le parti a été pris d’afficher dans les dépenses par destination les indemn
 <!-- p. 93 -->
 <!-- entete-page: PLR 2012 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 93 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p093-t137 pages=93 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | Prévision 2012 (2) | Réalisation 2012 |
 | --- | --- | --- | --- |
@@ -3452,10 +3288,9 @@ P212 Soutien de la politique de la défense
 <!-- p. 95 -->
 <!-- entete-page: PLR 2012 Reconnaissance et réparation en faveur du monde combattant ANALYSE DES COÛTS Programme n° 169 95 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
-<!-- tableau id=p095-t180 pages=95 unite="(en milliers d’euros)" -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+<!-- tableau id=p095-t180 pages=95 -->
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2012 Crédits directs y.c. FDC et ADP | LFI 2012 après ventilation interne | LFI 2012 après ventilation externe |
 | --- | --- | --- | --- |
@@ -3472,7 +3307,9 @@ Note explicative
 
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
-<!-- tableau id=p095-t466 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t466 pages=95 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart à la prévision › 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Administration de la dette viagère | 2 393 052 | 0 | 2 393 052 | -4 418 | -110 258 |
@@ -3484,8 +3321,9 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 
 Modalités de déversement
 
-<!-- tableau id=p095-t673 pages=95 unite="(en milliers d’euros)" -->
-Ne possédant pas d'action de soutien, ce programme n'est affecté par aucun déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+<!-- tableau id=p095-t673 pages=95 -->
+- **Titre** : Ne possédant pas d'action de soutien, ce programme n'est affecté par aucun déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3610,7 +3448,7 @@ Le programme « Indemnisation des victimes des persécutions antisémites et des
 ### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p101-t280 pages=101 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3637,10 +3475,8 @@ Avant que le programme n’ait été doté d’indicateur de performance, le dé
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p102-t254 pages=102 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3655,10 +3491,8 @@ Avant que le programme n’ait été doté d’indicateur de performance, le dé
 | Total des AE consommées |  |  | 1 604 536 | 1 997 044 | 97 820 000 | 101 421 580 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p102-t483 pages=102 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3678,10 +3512,8 @@ Avant que le programme n’ait été doté d’indicateur de performance, le dé
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p103-t255 pages=103 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3693,10 +3525,8 @@ Avant que le programme n’ait été doté d’indicateur de performance, le dé
 | Total des AE consommées |  |  | 1 672 738 | 176 869 | 104 210 000 |  | 106 059 607 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p103-t445 pages=103 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3728,10 +3558,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 105 -->
 <!-- entete-page: PLR 2012 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 158 105 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p105-t236 pages=105 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3756,30 +3584,24 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p106-t250 pages=106 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2012 |  | 809 800 |  | 254 676 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p106-t358 pages=106 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2012 |  |  |  |  |  | 8 838 071 |  | 8 857 530 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p106-t467 pages=106 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3791,10 +3613,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p107-t221 pages=107 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3845,7 +3665,7 @@ Les crédits ouverts en loi de finance initiale (LFI) se sont vus appliquer une 
 Au 31 décembre 2012, le reliquat constaté sur la réserve de précaution s’élève donc à 10 136€ en AE et CP sur le titre 2. Fongibilité asymétrique
 
 <!-- tableau id=p108-t397 pages=108 -->
-Aucune mesure de fongibilité asymétrique n’a été mise en place sur la gestion 2012 pour le programme 158. DÉPENSES DE PERSONNEL
+- **Titre** : Aucune mesure de fongibilité asymétrique n’a été mise en place sur la gestion 2012 pour le programme 158. DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3870,10 +3690,8 @@ L’ensemble des crédits de titre 2, destinés à rémunérer les personnels de
 
 - 76 508 € représentent la contribution de l’employeur au compte d’affectation spéciale des pensions. Le plafond d’emplois a été consommé à hauteur de 23 ETPT, pour un plafond fixé en LFI 2011 à 32 ETPT. En LFI 2013, le plafond d’emploi a été ramené à 28 ETPT suite à une correction technique.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p108-t687 pages=108 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -3886,10 +3704,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 109 -->
 <!-- entete-page: PLR 2012 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 109 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p109-t149 pages=109 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p109-t149 pages=109 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3910,10 +3727,8 @@ Le flux des entrées et sorties correspond :
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p109-t403 pages=109 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
@@ -3926,10 +3741,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 32 | 23 | 22 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p109-t567 pages=109 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -3942,10 +3755,8 @@ L’ensemble des emplois du programme 158 est regroupé sur l’action 01 et cor
 <!-- p. 110 -->
 <!-- entete-page: 110 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p110-t137 pages=110 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -3979,10 +3790,8 @@ S’agissant des principaux facteurs d’évolution de la masse salariale, le d�
 
 - le montant négatif de 17 232 € correspond à une économie de 17 263 € liée à la moindre consommation de collaborateurs en 2012 par rapport à 2011, ainsi qu’à l’indemnisation des jours CET à hauteur de 31 €.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p110-t548 pages=110 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 |  | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -3994,10 +3803,8 @@ COÛTS ENTRÉE-SORTIE
 <!-- p. 111 -->
 <!-- entete-page: PLR 2012 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 111 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p111-t135 pages=111 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2012 | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4013,10 +3820,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 
 Le montant des mesures catégorielles représente 11 148 € en 2012.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p111-t370 pages=111 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2011 | LFI 2012 | Réalisation 2012 |
 | --- | --- | --- | --- |
@@ -4030,10 +3835,8 @@ CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 La contribution de l’employeur au compte d’affectation spéciale des pensions s’élève à 76 508 €.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p111-t550 pages=111 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -4191,10 +3994,8 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2012, d�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation
-
 <!-- tableau id=p114-t216 pages=114 -->
-ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation
+- **Titre** : ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4204,10 +4005,8 @@ ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes d
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p114-t365 pages=114 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4234,10 +4033,8 @@ Le montant des crédits de titre 3 de l’action 01, inscrits au PAP pour 2012, 
 
 Les frais de gestion versés à l'ONAC-VG ont été imputés par erreur en catégorie 32 (SCSP) au lieu de la catégorie 31 (dépenses de fonctionnement autres que celles de personnel).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p115-t188 pages=115 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4290,10 +4087,8 @@ Au 31 décembre 2012, le nombre effectif de crédirentiers est de 5 885. Enfin, 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p116-t552 pages=116 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4306,10 +4101,8 @@ Les dépenses de fonctionnement de l’action 02 correspondent aux frais de gest
 <!-- p. 117 -->
 <!-- entete-page: PLR 2012 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 117 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p117-t150 pages=117 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4360,10 +4153,9 @@ P129 Coordination du travail gouvernemental
 <!-- p. 119 -->
 <!-- entete-page: PLR 2012 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ANALYSE DES COÛTS Programme n° 158 119 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
-<!-- tableau id=p119-t178 pages=119 unite="(en milliers d’euros)" -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+<!-- tableau id=p119-t178 pages=119 -->
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2012 Crédits directs y.c. FDC et ADP | LFI 2012 après ventilation interne | LFI 2012 après ventilation externe |
 | --- | --- | --- | --- |
@@ -4378,7 +4170,9 @@ Note explicative
 
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
-<!-- tableau id=p119-t455 pages=119 unite="(en milliers d’euros)" -->
+<!-- tableau id=p119-t455 pages=119 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart à la prévision › 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 49 359 |  | 49 359 | -11 191 | -5 320 |
@@ -4386,10 +4180,9 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 | Total | 97 368 |  | 97 368 | -18 952 | -8 850 |
 <!-- /tableau -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
-<!-- tableau id=p119-t620 pages=119 unite="(en milliers d’euros)" -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+<!-- tableau id=p119-t620 pages=119 -->
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |

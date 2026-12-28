@@ -159,7 +159,6 @@ terminale générale. Elles sont surreprésentées
 
 <!-- p. 2 -->
 <!-- entete-page: dans les enseignements artistiques, en Ì 1 Les enseignements de spécialité en terminale générale en 2024 et 2025 (en %) -->
-<!-- pied-page: 2 Ministère de l’Éducation nationale, DEPP y NOTE D’INFORMATION n° 26.06 y Février 2026 -->
 
 HLP (82,2 % des élèves d’HLP en classe de
 

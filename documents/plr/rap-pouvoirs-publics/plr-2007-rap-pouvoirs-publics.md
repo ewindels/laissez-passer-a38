@@ -37,7 +37,6 @@ errata: []
 Version du 28/05/2008 à 12:20:54
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -82,7 +81,7 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 Avertissement
 
 <!-- tableau id=p008-t271 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
-L'ensemble des dépenses de la dotation du Sénat a été techniquement imputé sur l'action 1. La ventilation effective des dépenses est présentée page 13.
+- **Titre** : L'ensemble des dépenses de la dotation du Sénat a été techniquement imputé sur l'action 1. La ventilation effective des dépenses est présentée page 13.
 
 | Numéro et intitulé de la dotation et de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -204,7 +203,7 @@ Selon le paragraphe II de l'article 115 de la loi de finances pour 2002 (n°2001
 <!-- entete-page: PLR 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 19 -->
 
 <!-- tableau id=p019-t143 pages=19 -->
-Les dépenses -par grandes catégories- se répartissent de la façon suivante :
+- **Titre** : Les dépenses -par grandes catégories- se répartissent de la façon suivante :
 
 |  |  |  |
 | --- | --- | --- |
@@ -343,10 +342,8 @@ Il a été toutefois accepté, en concertation avec le Ministère de la Défense
 
 Il convient de souligner que les économies générées par le non-renouvellement partiel des personnels faisant valoir leur droit à la retraite sont généralement compensées par les augmentations des traitements de la Fonction publique.
 
-### DÉPENSES 2007 – RÉPARTITION EN ACTIONS
-
 <!-- tableau id=p024-t584 pages=24 -->
-DÉPENSES 2007 – RÉPARTITION EN ACTIONS
+- **Titre** : DÉPENSES 2007 – RÉPARTITION EN ACTIONS
 
 | Actions | Membres › Prévision | Membres › Dépense | Personnels › Prévision | Personnels › Dépense | Fonctionnement › Prévision | Fonctionnement › Dépense | Totaux › Prévision | Totaux › Dépense |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -370,10 +367,8 @@ Solde général global 141 963
 
 ## COUR DE JUSTICE DE LA RÉPUBLIQUE
 
-### DOTATION 2007 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
-
 <!-- tableau id=p025-t227 pages=25 -->
-DOTATION 2007 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
+- **Titre** : DOTATION 2007 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
 
 | Rubrique | Prévision | Dépense | Solde |
 | --- | --- | --- | --- |

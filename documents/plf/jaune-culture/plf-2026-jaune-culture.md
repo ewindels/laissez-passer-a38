@@ -150,10 +150,8 @@ Récapitulatif des dépenses de l’État destinées directement et indirectemen
 <!-- p. 9 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Tableau 1 : Synthèse des crédits de 2024 à 2026 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
-
 <!-- tableau id=p009-t160 pages=9 -->
-Tableau 1 : Synthèse des crédits de 2024 à 2026 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
+- **Titre** : Tableau 1 : Synthèse des crédits de 2024 à 2026 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2024 (crédits exécutés) › dont T2 | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2025 (crédits ouverts en LFI) › dont T2 | 2026 (crédits inscrits en PLF) › AE | 2026 (crédits inscrits en PLF) › CP | 2026 (crédits inscrits en PLF) › dont T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,10 +167,8 @@ Tableau 1 : Synthèse des crédits de 2024 à 2026 par grande politique culturel
 
 # * hors audiovisuel public
 
-# Tableau 2 : Synthèse des crédits par ministère et par programme de 2024 à 2026
-
 <!-- tableau id=p009-t600 pages=9 -->
-Tableau 2 : Synthèse des crédits par ministère et par programme de 2024 à 2026
+- **Titre** : Tableau 2 : Synthèse des crédits par ministère et par programme de 2024 à 2026
 
 | Ministère Programme (en millions d’euros) | 2024 (Crédits exécutés) › AE | 2024 (Crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (crédits inscrits en PLF) › AE | 2026 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -241,20 +237,16 @@ Tableau 2 : Synthèse des crédits par ministère et par programme de 2024 à 20
 <!-- p. 11 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2024 à 2026
-
 <!-- tableau id=p011-t270 pages=11 -->
-Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2024 à 2026
+- **Titre** : Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2024 à 2026
 
 | (en millions d’euros TTC) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (crédits inscrits en PLF) › AE | 2026 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | CCF » Avances à l’audiovisuel public » | 3 976,06 | 3 976,06 | 3 949,16 | 3 949,16 | 3 878,31 | 3 878,31 |
 <!-- /tableau -->
 
-# Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2024 à 2026
-
 <!-- tableau id=p011-t414 pages=11 -->
-Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2024 à 2026
+- **Titre** : Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2024 à 2026
 
 | (en millions d'euros) | Exécution 2024 | Prévisions 2025 | Prévisions 2026 |
 | --- | --- | --- | --- |
@@ -264,10 +256,8 @@ Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la comm
 | Centre national du cinéma et de l’image animée (CNC) | 820,10 | 875,20 | 846,40 |
 <!-- /tableau -->
 
-# Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communication, par missions et programmes, de 2024 à 2026
-
 <!-- tableau id=p011-t598 pages=11-12 -->
-Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communication, par missions et programmes, de 2024 à 2026
+- **Titre** : Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communication, par missions et programmes, de 2024 à 2026
 
 | (en millions d'euros) › Total des dépenses fiscales | Exécution 2024 › 1905 | Prévisions 2025 › 1903 | Prévisions 2026 › 2040 |
 | --- | --- | --- | --- |
@@ -286,10 +276,8 @@ Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communicati
 
 NB : les dégrèvements de TVA dont bénéficie France Télévisions sont comptabilisés à la fois en tant que dépenses fiscales et au titre du compte de concours financiers « Avances à l’audiovisuel public ». Elles ne sont toutefois retenues qu’au seul titre du compte de concours financiers dans le tableau bilan (tableau 6).
 
-# Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2024 à 2026
-
 <!-- tableau id=p012-t457 pages=12 -->
-Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2024 à 2026
+- **Titre** : Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2024 à 2026
 
 | CP (en millions d'euros) | 2024 (crédits exécutés) | 2025 (crédits ouverts en LFI) | 2026 (crédits inscrits en PLF) |
 | --- | --- | --- | --- |
@@ -308,10 +296,8 @@ Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2024 à 
 
 NB : ce tableau additionne des dépenses budgétaires, des taxes affectées et des dépenses fiscales, qui sont de nature relativement différente. Ce tableau ne comprend pas les crédits de la Mission Relance
 
-# Tableau 7 : Détail du volet Culture du plan de relance
-
 <!-- tableau id=p013-t206 pages=13 -->
-Tableau 7 : Détail du volet Culture du plan de relance
+- **Titre** : Tableau 7 : Détail du volet Culture du plan de relance
 
 | (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts) › AE | 2025 (crédits ouverts) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -342,10 +328,8 @@ Entre 2021 et 2023, l’ensemble des crédits relance (1,5 Md€ en AE=CP) a ét
 
 # Première partie : Les crédits des missions et programmes du budget général et des budgets annexes de l’État – Ventilation par ministère
 
-# Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
-
 <!-- tableau id=p014-t183 pages=14 -->
-Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
+- **Titre** : Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -381,10 +365,8 @@ LFI)
 
 AE CP AE CP AE CP Mission « Enseignement scolaire » 46,0 44,6 43,8 44,4 45,2 45,2 143 – Enseignement technique agricole 46,0 44,6 43,8 44,4 45,2 45,2 dont titre 2 46,0 44,6 43,8 44,4 45,2 45,2 dont autres titres
 
-# 1.1. Le programme 143 – Enseignement technique agricole
-
 <!-- tableau id=p014-t612 pages=14-15 -->
-1.1. Le programme 143 – Enseignement technique agricole
+- **Titre** : 1.1. Le programme 143 – Enseignement technique agricole
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -575,10 +557,8 @@ CP pour 2026.
 | dont autres titres | 2,1 | 2,0 | 1,8 | 1,8 | 2,0 | 1,8 |
 <!-- /tableau -->
 
-# 2.1. Le programme 178 – Préparation et emploi des forces
-
 <!-- tableau id=p020-t320 pages=20 -->
-2.1. Le programme 178 – Préparation et emploi des forces
+- **Titre** : 2.1. Le programme 178 – Préparation et emploi des forces
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -708,10 +688,8 @@ Elle gère un fonds moderne d’actualité composé de 130 000 documents d’ét
 <!-- p. 27 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 2.2. Le programme 212 - Soutien de la politique de la défense
-
 <!-- tableau id=p027-t169 pages=27 -->
-2.2. Le programme 212 - Soutien de la politique de la défense
+- **Titre** : 2.2. Le programme 212 - Soutien de la politique de la défense
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -822,10 +800,8 @@ Enfin, la diminution constatée sur la ligne livre et industries culturelles (-0
 <!-- p. 32 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Chapitre 3. Le ministère de la Transition Ecologique et de la Cohésion des territoires
-
 <!-- tableau id=p032-t162 pages=32 -->
-Chapitre 3. Le ministère de la Transition Ecologique et de la Cohésion des territoires
+- **Titre** : Chapitre 3. Le ministère de la Transition Ecologique et de la Cohésion des territoires
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -871,10 +847,8 @@ Chapitre 3. Le ministère de la Transition Ecologique et de la Cohésion des ter
 <!-- p. 33 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 3.1. Le programme 147 – Politique de la ville
-
 <!-- tableau id=p033-t140 pages=33 -->
-3.1. Le programme 147 – Politique de la ville
+- **Titre** : 3.1. Le programme 147 – Politique de la ville
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1014,10 +988,8 @@ Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 3.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
-
 <!-- tableau id=p040-t185 pages=40 -->
-3.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
+- **Titre** : 3.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,10 +1036,8 @@ A la suite d’une évolution réglementaire permettant de flécher prioritairem
 
 Si ces crédits sont inscrits au budget du ministère de l’aménagement du territoire et de la décentralisation, l’instruction des dossiers est conduite par les services déconcentrés du ministère de la Culture, en lien avec les préfectures de région. Les demandes de financement relatives aux trois fractions sont à adresser aux directions régionales des affaires culturelles (DRAC) ou aux directions des affaires culturelles (DAC) qui en assurent l’instruction.
 
-# 3.3. Le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
-
 <!-- tableau id=p042-t260 pages=42 -->
-3.3. Le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
+- **Titre** : 3.3. Le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,10 +1074,8 @@ Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opér
 <!-- p. 44 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 3.4. Le programme 113 – Paysages, eau et biodiversité
-
 <!-- tableau id=p044-t140 pages=44 -->
-3.4. Le programme 113 – Paysages, eau et biodiversité
+- **Titre** : 3.4. Le programme 113 – Paysages, eau et biodiversité
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1179,10 +1147,8 @@ La mission cynégétique de Chambord, autrefois centrée sur la régulation de l
 <!-- p. 49 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 3.5. Le programme 205 – Sécurité et affaires maritimes, pêche et aquaculture
-
 <!-- tableau id=p049-t253 pages=49 -->
-3.5. Le programme 205 – Sécurité et affaires maritimes, pêche et aquaculture
+- **Titre** : 3.5. Le programme 205 – Sécurité et affaires maritimes, pêche et aquaculture
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1270,10 +1236,8 @@ Le FIM (action 8), le dispositif n’a pas été reconduit en 2025. Aussi, les c
 <!-- p. 52 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 3.6. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
-
 <!-- tableau id=p052-t184 pages=52 -->
-3.6. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
+- **Titre** : 3.6. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1301,10 +1265,8 @@ La mission Mémoire, rattachée au cabinet du directeur général, rend compte d
 
 Pour 2026, il est prévu de poursuivre ces actions culturelles en coordination avec les partenaires de la DGAC.
 
-# Chapitre 4. Le ministère de la Culture
-
 <!-- tableau id=p053-t184 pages=53 -->
-Chapitre 4. Le ministère de la Culture
+- **Titre** : Chapitre 4. Le ministère de la Culture
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1355,10 +1317,8 @@ Chapitre 4. Le ministère de la Culture
 <!-- p. 54 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 4.1. Le programme 131 – Création
-
 <!-- tableau id=p054-t141 pages=54 -->
-4.1. Le programme 131 – Création
+- **Titre** : 4.1. Le programme 131 – Création
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1433,10 +1393,8 @@ Centre national des arts plastiques, le Mobilier national et la Cité de la cér
 
 -un réseau dense de structures de création et de diffusion sur l’ensemble du territoire, financé en partenariat avec les collectivités territoriales (structures labellisées et création indépendante, compagnies, ensembles).
 
-# 4.2. Le programme 175 – Patrimoines
-
 <!-- tableau id=p058-t228 pages=58 -->
-4.2. Le programme 175 – Patrimoines
+- **Titre** : 4.2. Le programme 175 – Patrimoines
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1580,10 +1538,8 @@ Outre la direction générale des patrimoines et de l’architecture, dont la mi
 
 -la mission interministérielle pour la qualité des constructions publiques (MIQCP).
 
-# 4.3. Le programme 361 – Transmission des savoirs et démocratisation de la culture
-
 <!-- tableau id=p063-t185 pages=63 -->
-4.3. Le programme 361 – Transmission des savoirs et démocratisation de la culture
+- **Titre** : 4.3. Le programme 361 – Transmission des savoirs et démocratisation de la culture
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1689,10 +1645,8 @@ Grâce à Universcience qui bénéficiera d’une subvention pour charges de ser
 
 Universcience continuera à mettre l’accent sur l’accroissement de son influence et de son rayonnement sur le territoire national et à l’international : meilleure visibilité de ses actions, en continuant à proposer et à promouvoir l’offre culturelle et scientifique française particulièrement diversifiée sur site, hors les murs et dématérialisée (expositions thématiques, activités de médiation et conférences, offre événementielle accrue, activités numériques), intensification de sa mise en réseau et du partage des informations.
 
-# 4.4. Le programme 224 – Soutien des politiques du ministère de la Culture
-
 <!-- tableau id=p072-t349 pages=72 -->
-4.4. Le programme 224 – Soutien des politiques du ministère de la Culture
+- **Titre** : 4.4. Le programme 224 – Soutien des politiques du ministère de la Culture
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1792,10 +1746,8 @@ En matière de politique de ressources humaines, les crédits de dépenses de pe
 
 Sur le titre 2, les emplois du ministère sont en diminution au regard du schéma d’emplois négatif à hauteur de -41 ETP. Le plafond s’établit à 8 926 ETPT, en baisse de -21 ETPT hors mesures de périmètre et -210 ETPT transférés aux établissements, notamment le mobilier national.
 
-# 4.5. Le programme 180 – Presse et médias
-
 <!-- tableau id=p077-t286 pages=77 -->
-4.5. Le programme 180 – Presse et médias
+- **Titre** : 4.5. Le programme 180 – Presse et médias
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1808,7 +1760,7 @@ Sur le titre 2, les emplois du ministère sont en diminution au regard du schém
 | Livre et industries culturelles |  |  |  |  |  |  |
 | Contribution à l'audiovisuel et à la diversité radiophonique* dont titre 2 |  |  |  |  |  |  |
 
-* les crédits relatifs à la diversité radiophonique sont inclus dans la ligne Presse et Médias. Les crédits relatifs au financement de l’audiovisuel public sont traités à part, dans la deuxième partie (compte de concours financiers « Avances à l’audiovisuel public »)
+- **Note** : * les crédits relatifs à la diversité radiophonique sont inclus dans la ligne Presse et Médias. Les crédits relatifs au financement de l’audiovisuel public sont traités à part, dans la deuxième partie (compte de concours financiers « Avances à l’audiovisuel public »)
 <!-- /tableau -->
 
 La vitalité, le pluralisme et le développement de la presse et des médias sous toutes leurs formes, notamment les médias locaux dont l’ancrage territorial est essentiel, constituent plus que jamais des enjeux majeurs de notre vie démocratique. Le programme 180 « Presse et médias » regroupe, dans cette perspective, les moyens budgétaires permettant de soutenir la presse et les médias dans toute leur diversité d’expression. A cette fin, ce programme comporte cinq actions respectivement consacrées aux relations financières de l’État avec l’Agence France-Presse (AFP) (action 1), aux aides directes à la presse écrite (action 2), au soutien aux médias de proximité (action 5), au soutien à l’expression radiophonique locale (action 6) et au soutien à la Compagnie internationale de radio et télévision (CIRT) (action 7).
@@ -1855,10 +1807,8 @@ Les crédits du programme 180 « Presse et médias » apportent également un so
 
 Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT) pour assurer la couverture des coûts salariaux des journalistes français travaillant à Médi1 sont reconduits à l’identique en 2026, soit 1,7 M€.
 
-# 4.6. Le programme 334 – Livre et industries culturelles
-
 <!-- tableau id=p081-t346 pages=81 -->
-4.6. Le programme 334 – Livre et industries culturelles
+- **Titre** : 4.6. Le programme 334 – Livre et industries culturelles
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1919,10 +1869,8 @@ Le programme 334 « Livre et industries culturelles » regroupe, au sein de la m
 <!-- p. 87 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 5.1. Le programme 134 – Développement des entreprises et régulation
-
 <!-- tableau id=p087-t140 pages=87 -->
-5.1. Le programme 134 – Développement des entreprises et régulation
+- **Titre** : 5.1. Le programme 134 – Développement des entreprises et régulation
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1945,10 +1893,8 @@ L’Etat verse chaque année à la Poste une contribution financière en compens
 
 La compensation suit une trajectoire dégressive visant à rejoindre la compensation du coût net évité lié à la distribution des exemplaires de presse en communes rurales, tout en limitant pour les premiers exercices la hausse du coût pour l’Etat du soutien au transport postal de la presse, entendu comme la somme de l‘aide à l’exemplaire posté et de la compensation versée à La Poste.
 
-# Compensation versée par l’Etat à La Poste au titre de la mission de transport et de distribution de la presse (en millions d’euros)
-
 <!-- tableau id=p087-t704 pages=87 -->
-Compensation versée par l’Etat à La Poste au titre de la mission de transport et de distribution de la presse (en millions d’euros)
+- **Titre** : Compensation versée par l’Etat à La Poste au titre de la mission de transport et de distribution de la presse (en millions d’euros)
 
 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- |
@@ -1987,10 +1933,8 @@ En 2025, la contribution du ministère chargé de l’économie s’élève à 0
 
 # La contribution du ministère chargé de l’économie s’élève à 0,7 M€ en 2026 au titre des derniers mois du marché EPV.
 
-# 5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
-
 <!-- tableau id=p089-t339 pages=89 -->
-5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
+- **Titre** : 5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE |  | 2024 (crédits exécutés) › CP |  | 2025 (crédits ouverts en LFI) › AE |  | 2025 (crédits ouverts en LFI) › CP |  | 2026 (prévision PLF) › AE |  | 2026 (prévision PLF) › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2029,10 +1973,8 @@ Dans le cadre de l’appel France 2030 - Compétences et métiers d’avenir (CM
 
 -le coût unitaire de formation par étudiant (21 017 € en 2024) ; - le taux d'insertion des diplômés dans les 6 mois suivant l'obtention du diplôme : pour 2024 taux de 98 % en Création industrielle et 88% pour les diplômés en Design textile ; - part des contrats de recherche et de partenariat en 2024 dans les ressources propres de l’établissement : 619 506 €, soit 50% des ressources propres. Les crédits ouverts en 2026 prévoient une subvention pour charges de service public au titre du programme 192 de 1,63 M€ en AE = CP.
 
-# 5.3. Le programme 218 – Conduite et pilotage des politiques économiques et financières
-
 <!-- tableau id=p091-t415 pages=91 -->
-5.3. Le programme 218 – Conduite et pilotage des politiques économiques et financières
+- **Titre** : 5.3. Le programme 218 – Conduite et pilotage des politiques économiques et financières
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits LFI) › AE | 2025 (crédits LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2096,10 +2038,8 @@ Axes de développements :
 <!-- p. 95 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Chapitre 6. Le ministère de l’Éducation nationale
-
 <!-- tableau id=p095-t144 pages=95 -->
-Chapitre 6. Le ministère de l’Éducation nationale
+- **Titre** : Chapitre 6. Le ministère de l’Éducation nationale
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2158,10 +2098,8 @@ Chapitre 6. Le ministère de l’Éducation nationale
 | dont autres titres | 106,2 | 106,9 | 101,0 | 101,0 | 85,6 | 85,6 |
 <!-- /tableau -->
 
-# 6.1. Le programme 139 – Enseignement privé du premier et du second degrés
-
 <!-- tableau id=p096-t324 pages=96 -->
-6.1. Le programme 139 – Enseignement privé du premier et du second degrés
+- **Titre** : 6.1. Le programme 139 – Enseignement privé du premier et du second degrés
 
 | (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2188,10 +2126,8 @@ Contribution du programmes 139 pour le PLF 2026. Le programme « Enseignement pr
 <!-- p. 97 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 6.2. Le programme 140 – Enseignement scolaire public du premier degré
-
 <!-- tableau id=p097-t302 pages=97 -->
-6.2. Le programme 140 – Enseignement scolaire public du premier degré
+- **Titre** : 6.2. Le programme 140 – Enseignement scolaire public du premier degré
 
 | (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2213,10 +2149,8 @@ Contribution du programmes 139 pour le PLF 2026. Le programme « Enseignement pr
 | Contribution à l’audiovisuel public |  |  |  |  |  |  |
 <!-- /tableau -->
 
-# 6.3. Le programme 141 – Enseignement scolaire public du second degré
-
 <!-- tableau id=p097-t666 pages=97 -->
-6.3. Le programme 141 – Enseignement scolaire public du second degré
+- **Titre** : 6.3. Le programme 141 – Enseignement scolaire public du second degré
 
 | (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2245,10 +2179,8 @@ Contribution du programmes 139 pour le PLF 2026. Le programme « Enseignement pr
 | Contribution à l’audiovisuel public |  |  |  |  |  |  |
 <!-- /tableau -->
 
-# 6.4. Le programme 214 – Soutien de la politique de l’éducation nationale
-
 <!-- tableau id=p098-t380 pages=98 -->
-6.4. Le programme 214 – Soutien de la politique de l’éducation nationale
+- **Titre** : 6.4. Le programme 214 – Soutien de la politique de l’éducation nationale
 
 | (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2273,10 +2205,8 @@ Contribution du programmes 139 pour le PLF 2026. Le programme « Enseignement pr
 <!-- p. 99 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 6.5. Le programme 230 – Vie de l’élève
-
 <!-- tableau id=p099-t118 pages=99 -->
-6.5. Le programme 230 – Vie de l’élève
+- **Titre** : 6.5. Le programme 230 – Vie de l’élève
 
 | (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2401,10 +2331,8 @@ Pour assurer le déploiement du pass Culture dans des conditions optimales, chaq
 
 En juillet 2025, 69 % des élèves éligibles à la part collective ont bénéficié d’au moins une action financée grâce au pass Culture durant l’année scolaire 2024 - 2025 et 96 % des établissements scolaires ont effectué au moins une réservation sur la même période. Les chiffres de l’année scolaire ont connu une baisse par rapport à l’année scolaire précédente, en raison de la fermeture des réservations à la fin du mois de janvier 2025, afin de respecter le budget annuel de 72 millions d’euros. À l’automne 2025, les réservations recommenceront pour permettre la réalisation de projets entre septembre et décembre 2025 et anticiper la préparation de l’année 2026, dans le respect des budgets alloués en 2026.
 
-# 6.6. Le programme 163 – Jeunesse et vie associative
-
 <!-- tableau id=p104-t413 pages=104 -->
-6.6. Le programme 163 – Jeunesse et vie associative
+- **Titre** : 6.6. Le programme 163 – Jeunesse et vie associative
 
 | (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2515,10 +2443,8 @@ En 2024, le service civique a mobilisé 149 878 jeunes. 9,2% des jeunes entrés 
 
 # Chapitre 7. Le ministère des sports et des jeux Olympiques et Paralympiques
 
-# 7.1 Le programme 219 – Sport
-
 <!-- tableau id=p109-t475 pages=109 -->
-7.1 Le programme 219 – Sport
+- **Titre** : 7.1 Le programme 219 – Sport
 
 | (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2556,10 +2482,8 @@ Le musée national du sport (MNS), opérateur de l’État, conduit la politique
 <!-- p. 111 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
-
 <!-- tableau id=p111-t142 pages=111 -->
-Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
+- **Titre** : Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts) › AE | 2025 (crédits ouverts) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2595,10 +2519,8 @@ Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
 | dont autres titres | 11,1 | 11,1 | 13,3 | 13,3 | 13,3 | 13,3 |
 <!-- /tableau -->
 
-# 8.1. Le programme 150 – Formations supérieures et recherche universitaire
-
 <!-- tableau id=p111-t636 pages=111 -->
-8.1. Le programme 150 – Formations supérieures et recherche universitaire
+- **Titre** : 8.1. Le programme 150 – Formations supérieures et recherche universitaire
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (crédits inscrits en PLF) › AE | 2026 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2688,10 +2610,8 @@ Les actions spécifiques sont principalement déployées dans le cadre d’un ap
 
 ## 8.2. Le programme 172 – Recherches scientifiques et technologiques
 
-# pluridisciplinaires
-
 <!-- tableau id=p118-t364 pages=118 -->
-pluridisciplinaires
+- **Titre** : pluridisciplinaires
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts) › AE | 2025 (crédits ouverts) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2766,10 +2686,8 @@ La collaboration entre le ministère chargé de l’enseignement supérieur et d
 <!-- p. 122 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
-
 <!-- tableau id=p122-t138 pages=122 -->
-Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
+- **Titre** : Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2815,10 +2733,8 @@ Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 <!-- p. 123 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 9.1. Le programme 105 – Action de la France en Europe et dans le monde
-
 <!-- tableau id=p123-t139 pages=123 -->
-9.1. Le programme 105 – Action de la France en Europe et dans le monde
+- **Titre** : 9.1. Le programme 105 – Action de la France en Europe et dans le monde
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2851,10 +2767,8 @@ organisations suivant 3 axes principaux :
 <!-- p. 124 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Détail des contributions internationales dans le domaine culturel :
-
 <!-- tableau id=p124-t130 pages=124 -->
-Détail des contributions internationales dans le domaine culturel :
+- **Titre** : Détail des contributions internationales dans le domaine culturel :
 
 | Organisations internationales › (en millions d'euros) | Exécution 2024 (AE=CP) | LFI 2025 (AE = CP) | PLF 2026 (AE = CP) |
 | --- | --- | --- | --- |
@@ -2886,10 +2800,8 @@ A ce stade de l’année 2025, 633 820€ ont été alloués à 15 projets cultu
 <!-- p. 126 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Détail des subventions dans le domaine culturel
-
 <!-- tableau id=p126-t132 pages=126 -->
-Détail des subventions dans le domaine culturel
+- **Titre** : Détail des subventions dans le domaine culturel
 
 | Associations › (en millions d'euros) | + | Exécution 2024 (AE=CP) | Prévision 2025 (AE=CP) |
 | --- | --- | --- | --- |
@@ -2946,10 +2858,8 @@ Détail des subventions dans le domaine culturel
 | Total | 0,875 | 0,634 |
 <!-- /tableau -->
 
-# 9.2. Le programme 185 – Diplomatie culturelle et d’influence
-
 <!-- tableau id=p127-t411 pages=127 -->
-9.2. Le programme 185 – Diplomatie culturelle et d’influence
+- **Titre** : 9.2. Le programme 185 – Diplomatie culturelle et d’influence
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3186,10 +3096,8 @@ L’IFPIM devrait organiser en octobre 2025 une conférence de reconstitution co
 <!-- p. 140 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Chapitre 10. Le ministère de l’Intérieur
-
 <!-- tableau id=p140-t140 pages=140 -->
-Chapitre 10. Le ministère de l’Intérieur
+- **Titre** : Chapitre 10. Le ministère de l’Intérieur
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3213,10 +3121,8 @@ Chapitre 10. Le ministère de l’Intérieur
 | dont autres titres | 5,7 | 6,5 | 12,2 | 10,4 | 7,8 | 10,8 |
 <!-- /tableau -->
 
-# 9.1. Le programme 354 – Administration territoriale de l’Etat
-
 <!-- tableau id=p140-t567 pages=140 -->
-9.1. Le programme 354 – Administration territoriale de l’Etat
+- **Titre** : 9.1. Le programme 354 – Administration territoriale de l’Etat
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3257,10 +3163,8 @@ Corrèze, montant global de 331 k€ ; - Des études préalables à une réhabil
 
 Ainsi, l’exécution 2024 s’établit à 5,78 M€ en AE et à 6,51 M€ en CP. Le budget prévu pour 2025 s’élève à 12,33 M€ en AE et à 10,47 M€ en CP. Le budget prévu pour 2026 s’élève à 7,84 M€ AE et 10,83 M€ CP.
 
-# Chapitre 11. Le ministère de la Justice
-
 <!-- tableau id=p142-t330 pages=142 -->
-Chapitre 11. Le ministère de la Justice
+- **Titre** : Chapitre 11. Le ministère de la Justice
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3292,10 +3196,8 @@ Chapitre 11. Le ministère de la Justice
 <!-- p. 143 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 11.1. Le programme 182 – Protection judiciaire de la jeunesse
-
 <!-- tableau id=p143-t140 pages=143 -->
-11.1. Le programme 182 – Protection judiciaire de la jeunesse
+- **Titre** : 11.1. Le programme 182 – Protection judiciaire de la jeunesse
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3379,10 +3281,8 @@ Depuis 2012, la DPJJ renouvelle de façon régulière son partenariat avec les c
 
 - Partenariat avec le ministère de la Culture et l’association « les déclencheurs » : création d’un outil pédagogique autour de l’éducation aux médias et à l’information, pour les professionnels de la PJJ. La conception de l’outil a été réalisée en associant des jeunes et des professionnels. L’ENPJJ a organisé des cycles de formation afin d’accompagner progressivement l’essaimage de l’outil. Dans le cadre des manifestations nationales de la PJJ, l’outil est également utilisé soit par les éducateurs en formation soit par les professionnels pour animer des ateliers d’éducation aux médias et à l’information.
 
-# 11.2. Le programme 107 – Administration pénitentiaire
-
 <!-- tableau id=p148-t321 pages=148 -->
-11.2. Le programme 107 – Administration pénitentiaire
+- **Titre** : 11.2. Le programme 107 – Administration pénitentiaire
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3452,10 +3352,8 @@ Pendant près de quatre mois, les PPSMJ participent à un véritable défi de le
 
 - Le Festival Vis-à-Vis dédié à la valorisation de la création artistique en milieu carcéral depuis 2015. En accueillant ces créations au théâtre, en les encadrant de façon professionnelle et en les présentant au sein de sa programmation ouverte au public, le Théâtre Paris-Villette contribue à leur donner un statut d’œuvre à part entière. Jusqu’alors organisé en Ile de France, le festival a été décliné en 2023 par la DISP de Marseille en partenariat avec la scène nationale Châteauvallon-Liberté, et s’est tenu à nouveau à Paris au printemps 2024. Il sera accueilli par une nouvelle région en 2026.
 
-# 11.3. Le programme 166 – Justice judiciaire
-
 <!-- tableau id=p153-t518 pages=153 -->
-11.3. Le programme 166 – Justice judiciaire
+- **Titre** : 11.3. Le programme 166 – Justice judiciaire
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3555,10 +3453,8 @@ En complément des travaux délégués à l’APIJ, les services du ministère d
 
 M€).
 
-# Chapitre 12. Le ministère des Outre-mer
-
 <!-- tableau id=p156-t584 pages=156 -->
-Chapitre 12. Le ministère des Outre-mer
+- **Titre** : Chapitre 12. Le ministère des Outre-mer
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3585,10 +3481,8 @@ Chapitre 12. Le ministère des Outre-mer
 | dont autres titres | 12,8 | 6,0 | 5,1 | 1,7 | 4,9 | 2,7 |
 <!-- /tableau -->
 
-# 12.1 Le programme 123 - Conditions de vie outre-mer
-
 <!-- tableau id=p157-t322 pages=157 -->
-12.1 Le programme 123 - Conditions de vie outre-mer
+- **Titre** : 12.1 Le programme 123 - Conditions de vie outre-mer
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3862,10 +3756,8 @@ polyvalente à Saint-Georges.
 <!-- p. 164 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Chapitre 13. Les services du Premier ministre
-
 <!-- tableau id=p164-t136 pages=164 -->
-Chapitre 13. Les services du Premier ministre
+- **Titre** : Chapitre 13. Les services du Premier ministre
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3897,10 +3789,8 @@ Chapitre 13. Les services du Premier ministre
 | dont autres titres | 0,4 | 0,4 | 0,3 | 0,3 | 0,3 | 0,3 |
 <!-- /tableau -->
 
-# 13.1. Le programme 165 - Conseil d’État et autres juridictions administratives
-
 <!-- tableau id=p164-t655 pages=164 -->
-13.1. Le programme 165 - Conseil d’État et autres juridictions administratives
+- **Titre** : 13.1. Le programme 165 - Conseil d’État et autres juridictions administratives
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3935,10 +3825,8 @@ Tribunal administratif de Paris (Hôtel d’Aumont, XVIIe siècle, Classé MH) :
 <!-- p. 166 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# 13.2. Le programme 137 – Égalité entre les femmes et les hommes
-
 <!-- tableau id=p166-t136 pages=166 -->
-13.2. Le programme 137 – Égalité entre les femmes et les hommes
+- **Titre** : 13.2. Le programme 137 – Égalité entre les femmes et les hommes
 
 | (en millions d'euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4014,10 +3902,8 @@ Le soutien des projets en faveur de la culture de l’égalité sera poursuivi e
 <!-- p. 169 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
-
 <!-- tableau id=p169-t144 pages=169 -->
-Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
+- **Titre** : Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
 
 | (en millions d'euros TTC) Mission « Avances à l’audiovisuel public » Patrimoine Créatio Transmission des savoirs et démocratisatio Recherche et culture scientifiqu Presse et Média Livre et industries culturelle Contribution à l'audiovisuel publi dont titre 2 | 2024 (crédits exécutés) AE CP | 2024 (crédits exécutés) AE CP › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) AE CP 3 878,3 3 878,3 3 878,3 3 878,3 › AE |  | 2026 (prévision PLF) AE CP 3 878,3 3 878,3 3 878,3 3 878,3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4279,10 +4165,8 @@ Il n’est pas prévu de crédits pour 2026.
 
 # Chapitre 1. Les taxes fiscales affectées au domaine de la culture
 
-# Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
-
 <!-- tableau id=p178-t242 pages=178 -->
-Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
+- **Titre** : Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
 
 | Programme | Recettes nettes (M€) › Exécution › 2024 | Recettes nettes (M€) › Prévisions › 2025 | Recettes nettes (M€) › Prévisions › 2026 |
 | --- | --- | --- | --- |
@@ -4424,7 +4308,7 @@ La direction générale de la création artistique accompagne l’ASTP dans le c
 # Ressources provenant de la perception de la taxe fiscale. Évolutions 2018-2024
 
 <!-- tableau id=p183-t238 pages=183 -->
-Taxe perçue par l’ASTP :
+- **Titre** : Taxe perçue par l’ASTP :
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4501,10 +4385,8 @@ Les ressources provenant de la perception de la taxe sur les spectacles de vari�
 <!-- p. 185 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Ressources provenant de la perception de la taxe fiscale. Évolutions 2016-2024
-
 <!-- tableau id=p185-t213 pages=185 -->
-Ressources provenant de la perception de la taxe fiscale. Évolutions 2016-2024
+- **Titre** : Ressources provenant de la perception de la taxe fiscale. Évolutions 2016-2024
 
 |  | 2016 2017 2018 2019 2020 2021 2022 2023 2024 |
 | --- | --- |
@@ -4563,10 +4445,8 @@ septdecies du code général des impôts.
 <!-- p. 187 -->
 <!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
-# Chapitre 2. Les dépenses fiscales
-
 <!-- tableau id=p187-t157 pages=187 -->
-Chapitre 2. Les dépenses fiscales
+- **Titre** : Chapitre 2. Les dépenses fiscales
 
 | N° | Dispositif |  |  | 2024 (données › PAP › 2026) |  | 2025 (données › PAP › 2026) |  | 2026 (données › PAP › 2026) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4661,10 +4541,8 @@ Chapitre 2. Les dépenses fiscales
 
 (1) Ce dispositif relève du programme « Développement des entreprises et régulation » du programme de la mission économie mais il est traditionnellement intégré dans le champ des dépenses fiscales relevant du ministère de la Culture et comptabilisé au titre des dépenses en faveur de la création.
 
-# Dépenses fiscales rattachées au programme 131
-
 <!-- tableau id=p192-t425 pages=192 -->
-Dépenses fiscales rattachées au programme 131
+- **Titre** : Dépenses fiscales rattachées au programme 131
 
 | Affectataire | Dépense fiscale | 2023 | 2024 actualisé | 2025 initial |  |
 | --- | --- | --- | --- | --- | --- |

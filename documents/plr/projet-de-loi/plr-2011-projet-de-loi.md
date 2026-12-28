@@ -158,10 +158,9 @@ S’agissant des comptes spéciaux : Le solde des comptes spéciaux hors FMI, ar
 
 - les comptes d’opérations monétaires (hors FMI) présentent un solde en quasi équilibre comme en prévision.
 
-##### SYNTHÈSE DE LA PREVISION A L’EXECUTION
-
-<!-- tableau id=p010-t358 pages=10 unite="(En millions €)" -->
-SYNTHÈSE DE LA PREVISION A L’EXECUTION
+<!-- tableau id=p010-t358 pages=10 -->
+- **Titre** : SYNTHÈSE DE LA PREVISION A L’EXECUTION
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale (I) | Lois de finances rectificatives (II) | Total des prévisions [I+II] (III) | Exécution Projet de loi de règlement (IV) | Ecart exécution - prévisions [IV-III] (V) |
 | --- | --- | --- | --- | --- | --- |
@@ -192,10 +191,9 @@ SYNTHÈSE DE LA PREVISION A L’EXECUTION
 <!-- p. 11 -->
 <!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 11 -->
 
-##### RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
-
-<!-- tableau id=p011-t135 pages=11 unite="(En millions €)" -->
-RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
+<!-- tableau id=p011-t135 pages=11 -->
+- **Titre** : RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
+- **Unité** : (En millions €)
 
 | Désignation des recettes | Loi de finances initiale (I) | Lois de finances rectificatives (II) | Total des prévisions [I+II] (III) | Exécution Projet de loi de règlement (IV) | Ecart exécution - prévisions [IV-III] (V) |
 | --- | --- | --- | --- | --- | --- |
@@ -218,10 +216,9 @@ RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
 | TOTAL GENERAL NET y compris fonds de concours, hors prélèvements sur recettes (A + B + C - D) | 201 402 | - 2 312 | 199 090 | 201 159 | 2 069 |
 <!-- /tableau -->
 
-##### COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
-
-<!-- tableau id=p011-t553 pages=11 unite="(En millions d’€)" -->
-COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
+<!-- tableau id=p011-t553 pages=11 -->
+- **Titre** : COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
+- **Unité** : (En millions d’€)
 
 | Catégorie de comptes spéciaux | Loi de finances initiale | Lois de finances rectificatives | Total des prévisions | Exécution Projet de loi de règlement | Ecart exécution - prévision |
 | --- | --- | --- | --- | --- | --- |
@@ -271,10 +268,9 @@ En 2011, les mécanismes transitoires prévus par la réforme de la taxe profess
 
 L’ensemble de ces faits marquants reçoit sa traduction économique et financière dans les comptes de l’Etat, qui, 10 ans après la promulgation de la LOLF, permettent de renforcer la transparence de l’information financière auprès des parlementaires et des citoyens en apportant un éclairage sur les finances publiques, enrichi d’une dimension patrimoniale.
 
-##### COMPTE DE RESULTAT 2011
-
-<!-- tableau id=p013-t413 pages=13 unite="(En millions €)" -->
-COMPTE DE RESULTAT 2011
+<!-- tableau id=p013-t413 pages=13 -->
+- **Titre** : COMPTE DE RESULTAT 2011
+- **Unité** : (En millions €)
 
 | CHARGES › Charges : | CHARGES › 2011 | CHARGES › 2010 retraité | CHARGES › 2009 retraité | PRODUITS › Produits : | PRODUITS › 2011 | PRODUITS › 2010 retraité | PRODUITS › 2009 retraité |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -293,7 +289,9 @@ L’exercice 2011 constitue la deuxième année de pleine application de la norm
 
 ##### BILAN 2011
 
-<!-- tableau id=p014-t180 pages=14 unite="(En millions €)" -->
+<!-- tableau id=p014-t180 pages=14 -->
+- **Unité** : (En millions €)
+
 |  | 2011 | 2010 retraité | 2009 retraité |
 | --- | --- | --- | --- |
 | ACTIF |  |  |  |
@@ -316,7 +314,9 @@ L’exercice 2011 constitue la deuxième année de pleine application de la norm
 
 ##### PRINCIPAUX ENGAGEMENTS HORS BILAN 2011
 
-<!-- tableau id=p014-t644 pages=14 unite="(En millions €)" -->
+<!-- tableau id=p014-t644 pages=14 -->
+- **Unité** : (En millions €)
+
 |  | 2011 | 2010 retraité | 2009 retraité |
 | --- | --- | --- | --- |
 | Engagements de retraite des fonctionnaires de l'État et des militaires | 1 192 000 | 1 200 000 | 1 143 000 |
@@ -329,10 +329,9 @@ L’exercice 2011 constitue la deuxième année de pleine application de la norm
 
 #### 3. ÉLEMENTS D’APPRECIATION SUR LES FINANCES PUBLIQUES
 
-##### LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
-
-<!-- tableau id=p015-t173 pages=15 unite="(En milliards €)" -->
-LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+<!-- tableau id=p015-t173 pages=15 -->
+- **Titre** : LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+- **Unité** : (En milliards €)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -345,20 +344,18 @@ LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
 
 (2) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-##### L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
-
-<!-- tableau id=p015-t354 pages=15 unite="(En milliards €)" -->
-L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+<!-- tableau id=p015-t354 pages=15 -->
+- **Titre** : L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+- **Unité** : (En milliards €)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
 | Solde d'exécution des lois de finances | - 38,4 | - 56,3 | - 138,0 | - 148,8 | - 90,7 |
 <!-- /tableau -->
 
-##### L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
-
-<!-- tableau id=p015-t461 pages=15 unite="(En milliards €)" -->
-L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+<!-- tableau id=p015-t461 pages=15 -->
+- **Titre** : L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+- **Unité** : (En milliards €)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -367,23 +364,21 @@ L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
 
 (1) Les données sont retraitées des changements comptables en application de la norme14 du référentiel des normes comptables de l’Etat depuis 2008.
 
-##### L’ÉVOLUTION DU DÉFICIT DES ADMINISTRATIONS PUBLIQUES
-
-<!-- tableau id=p015-t590 pages=15 unite="(En milliards €)" -->
-L’ÉVOLUTION DU DÉFICIT DES ADMINISTRATIONS PUBLIQUES
+<!-- tableau id=p015-t590 pages=15 -->
+- **Titre** : L’ÉVOLUTION DU DÉFICIT DES ADMINISTRATIONS PUBLIQUES
+- **Unité** : (En milliards €)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
 | Déficit des administrations publiques | 51,6 | 64,3 | 142,2 | 137,0 | 103,1 |
 | Déficit public en pourcentage du PIB total | 2,7 | 3,3 | 7,5 | 7,1 | 5,2 |
+
+- **Source** : Insee, Comptes Nationaux publiés le 15 mai 2012
 <!-- /tableau -->
 
-Source : Insee, Comptes Nationaux publiés le 15 mai 2012
-
-##### L’ÉVOLUTION DE LA DETTE (1) DES ADMINISTRATIONS PUBLIQUES
-
-<!-- tableau id=p015-t721 pages=15 unite="(En milliards €)" -->
-L’ÉVOLUTION DE LA DETTE (1) DES ADMINISTRATIONS PUBLIQUES
+<!-- tableau id=p015-t721 pages=15 -->
+- **Titre** : L’ÉVOLUTION DE LA DETTE (1) DES ADMINISTRATIONS PUBLIQUES
+- **Unité** : (En milliards €)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -440,7 +435,9 @@ Le total général des recettes y compris fonds de concours a été réajusté �
 
 - 803 millions € sur le budget général, + 292 millions € sur les comptes spéciaux, dont 136 millions € au titre du compte « Gestion du patrimoine immobilier » et + 3 millions € sur les budgets annexes. Les recettes fiscales nettes diminuent de 369 millions € en raison notamment de l a révision à la baisse de l’impôt net sur les sociétés et les prélèvements sur recettes augmentent de 647 millions €. Les recettes non fiscales augmentent pour leur part de 213 millions €. Au total, les prévisions de recettes rectifiées au 31 décembre 2011 ont évolué comme suit :
 
-<!-- tableau id=p017-t227 pages=17 unite="(En millions €)" -->
+<!-- tableau id=p017-t227 pages=17 -->
+- **Unité** : (En millions €)
+
 | Désignation des recettes | Loi de finances initiale | Loi de finances rectificative n° 2011-900 du 29 juillet 2011 | Loi de finances rectificative n° 2011-1117 du 19 septembre 2011 | Loi de finances rectificative n° 2011-1416 du 2 novembre 2011 | Loi de finances rectificative n° 2011-1978 du 28 décembre 2011 | Total des prévisions au 31 décembre 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | BUDGET GÉNÉRAL |  |  |  |  |  |  |
@@ -476,10 +473,8 @@ Le total général des recettes y compris fonds de concours a été réajusté �
 <!-- p. 18 -->
 <!-- entete-page: 18 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-##### 2- ÉVOLUTION DES CREDITS
-
 <!-- tableau id=p018-t124 pages=18 -->
-2- ÉVOLUTION DES CREDITS
+- **Titre** : 2- ÉVOLUTION DES CREDITS
 
 |  | Loi de finances initiale | Loi de finances rectificative n° 2011-900 du 29 juillet 2011 › Annulations | Loi de finances rectificative n° 2011-900 du 29 juillet 2011 › Ouvertures | Loi de finances rectificative n° 2011-900 du 29 juillet 2011 › Total net |
 | --- | --- | --- | --- | --- |
@@ -526,7 +521,9 @@ Cette loi de finances rectificative a procédé d’une part, à l’extension d
 <!-- p. 19 -->
 <!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 19 -->
 
-<!-- tableau id=p019-t124 pages=19 unite="(En millions €)" -->
+<!-- tableau id=p019-t124 pages=19 -->
+- **Unité** : (En millions €)
+
 | Loi de finances rectificative n° 2011-1117 du 19 septembre 2011 › Annulations | Loi de finances rectificative n° 2011-1117 du 19 septembre 2011 › Ouvertures | Loi de finances rectificative n° 2011-1117 du 19 septembre 2011 › Total net | Loi de finances rectificative n° 2011-1416 du 2 novembre 2011 › Annulations | Loi de finances rectificative n° 2011-1416 du 2 novembre 2011 › Ouvertures | Loi de finances rectificative n° 2011-1416 du 2 novembre 2011 › Total net | Loi de finances rectificative n° 2011-1978 du 28 décembre 2011 › Annulations | Loi de finances rectificative n° 2011-1978 du 28 décembre 2011 › Ouvertures | Loi de finances rectificative n° 2011-1978 du 28 décembre 2011 › Total net | Total des prévisions pour 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | -460 | 1 987 | 1 527 |  | 2 869 | 2 869 | -1 422 | 2 386 | 964 | 385 236 |
@@ -582,10 +579,9 @@ La loi de finances rectificative du 2 décembre a procédé à la ratification d
 
 Ces ouvertures ont été entièrement compensées par des annulations de crédits imputées sur le budget général.
 
-##### 3- EVOLUTION DES SOLDES
-
-<!-- tableau id=p020-t305 pages=20 unite="(En millions €)" -->
-3- EVOLUTION DES SOLDES
+<!-- tableau id=p020-t305 pages=20 -->
+- **Titre** : 3- EVOLUTION DES SOLDES
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale | Loi de finances rectificative n° 2011-900 du 29 juillet 2011 | Loi de finances rectificative n° 2011-1117 du 19 septembre 2011 | Loi de finances rectificative n° 2011-1416 du 2 novembre 2011 | Loi de finances rectificative n° 2011-1978 du 28 décembre 2011 | Total des prévisions au 31 décembre 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -633,10 +629,8 @@ Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’a
 
 Le tableau qui suit récapitule les modifications apportées aux lois de finances initiale et rectificatives par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilé entre le titre 2 « Dépenses de personnel » et les autres titres « Autres dépenses » est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
-##### MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
-
 <!-- tableau id=p022-t212 pages=22 -->
-MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
+- **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
 
 |  | Prévisions des lois de finances initiale et rectificatives | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -673,10 +667,9 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
 <!-- p. 23 -->
 <!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 23 -->
 
-##### RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
-
-<!-- tableau id=p023-t216 pages=23 unite="(En millions €)" -->
-RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
+<!-- tableau id=p023-t216 pages=23 -->
+- **Titre** : RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
+- **Unité** : (En millions €)
 
 | Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours | Modifications de crédits liées à des plus-values de recettes | Autres modifications réglementaires | Crédits ouverts | Reports à la gestion suivante | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Consommation | Projet de loi de règlement › Ajustements de crédits |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -725,7 +718,7 @@ Cette évolution recouvre : 1° une augmentation de 0,5 % du produit des recette
 <!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 25 -->
 
 <!-- tableau id=p025-t143 pages=25 -->
-1.2 Les recettes fiscales, hors R&D, s'établissent à 255 milliards € contre 253,6 milliards € en 2010 (+ 0,5 %).
+- **Titre** : 1.2 Les recettes fiscales, hors R&D, s'établissent à 255 milliards € contre 253,6 milliards € en 2010 (+ 0,5 %).
 
 |  | Total des prévisions au 31/12/2011 | Exécution au 31 décembre | Exécution au 31 décembre | Variations en % | Variations en % |
 | --- | --- | --- | --- | --- | --- |
@@ -999,10 +992,8 @@ En 2011, le budget de l’État compte deux budgets annexes : « Contrôle et ex
 <!-- p. 32 -->
 <!-- entete-page: 32 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-##### E - LES EFFECTIFS
-
 <!-- tableau id=p032-t128 pages=32 -->
-E - LES EFFECTIFS
+- **Titre** : E - LES EFFECTIFS
 
 | Ministères | Consommation des emplois 2010 (i) | Plafond d'autorisation d'emplois LFI 2011 + LFR (ii) | Transferts en gestion 2011 (iii) | Consommation des emplois 2011 (iv) | Ecarts aux plafonds d'emplois (v)=(iv)-(iii)-(ii) | Variation des emplois 2011/2010 (vi)=(iv)-(i) | Effet des mesures de décentralisation, transferts et des corrections techniques de décompte (vii) | Transferts en gestion 2010 (viii) | Variation réelle des emplois en ETPT (ix)=[(iv)-(iii)]-[(i)-(viii)]-(vii) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,8 +1236,9 @@ I – Le résultat budgétaire de l’État en 2011 est arrêté à la somme de 
 
 2
 
-<!-- tableau id=p043-t226 pages=43 unite="(En euros)" -->
-mentionnées dans le tableau ci-après :
+<!-- tableau id=p043-t226 pages=43 -->
+- **Titre** : mentionnées dans le tableau ci-après :
+- **Unité** : (En euros)
 
 |  | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- |
@@ -1364,7 +1356,7 @@ II. – Le résultat comptable de l’exercice 2011 est affecté au bilan à la 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
 <!-- tableau id=p049-t115 pages=49 -->
-4
+- **Titre** : 4
 
 | En millions € | 31/12/2011 › Brut | 31/12/2011 › Amortissements Dépréciations | 31/12/2011 › Net |
 | --- | --- | --- | --- |
@@ -1450,7 +1442,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 1
 
 <!-- tableau id=p051-t224 pages=51-55 -->
-2
+- **Titre** : 2
 
 | Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- |
@@ -1777,7 +1769,7 @@ La présente loi contient des données relatives aux autorisations d'engagement 
 I. Le montant des autorisations d’engagement engagées sur les budgets annexes au titre de l’année 2011 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p061-t224 pages=61 -->
-1
+- **Titre** : 1
 
 |  | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) › d'autorisations ' dengagement non |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1793,7 +1785,7 @@ I. Le montant des autorisations d’engagement engagées sur les budgets annexes
 II. Les résultats relatifs aux budgets annexes au titre de l’année 2011 sont arrêtés par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits ouverts sont modifiés comme indiqué dans ce tableau.
 
 <!-- tableau id=p061-t474 pages=61 -->
-3
+- **Titre** : 3
 
 | - Soutien aux prestations de l'aviation civile - Navigation aérienne - Transports aériens, surveillance et certification - Formation aéronautique augmentation du fonds de roulement (ligne d'équilibre) - Édition et diffusion - Pilotage et activités de développement des publications augmentation du fonds de roulement (ligne d'équilibre) 4 | Désignation des budgets annexes | Dépenses (en euros) | Dépenses (en euros) | Recettes (en euros) | Recettes (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes (en euros) | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1920,7 +1912,7 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2012 sont arrêtés, au 31 décembre 2011, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p065-t163 pages=65-66 -->
-3
+- **Titre** : 3
 
 | Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- | --- |
@@ -2031,7 +2023,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2012 sont arrêtés, à la date du 31 décembre 2011, aux sommes ci-après :
 
 <!-- tableau id=p068-t126 pages=68 -->
-5
+- **Titre** : 5
 
 | Désignation des comptes spéciaux | Soldes au 31 décembre 2011 › Débiteurs › (en euros) | Soldes au 31 décembre 2011 › Créditeurs › (en euros) |
 | --- | --- | --- |
@@ -2083,7 +2075,7 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2012 à l’excepti
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 69 -->
 
 <!-- tableau id=p069-t091 pages=69 -->
-Exposé des motifs : Outre le dépassement de 0,01 € relevé sur les comptes d’affectation spéciale et justifié par le fait que les dépenses sont exprimées en centimes alors que les crédits le sont en euros, l’origine des ouvertures complémentaires est détaillée ci-dessous.
+- **Titre** : Exposé des motifs : Outre le dépassement de 0,01 € relevé sur les comptes d’affectation spéciale et justifié par le fait que les dépenses sont exprimées en centimes alors que les crédits le sont en euros, l’origine des ouvertures complémentaires est détaillée ci-dessous.
 
 | N° des programmes ou comptes | Comptes spéciaux | Autorisations d’engagement complémentaires demandées | Crédits de paiement ou découverts complémentaires demandés | Explications |
 | --- | --- | --- | --- | --- |

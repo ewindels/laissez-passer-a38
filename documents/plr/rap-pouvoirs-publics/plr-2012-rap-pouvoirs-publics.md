@@ -129,7 +129,7 @@ La participation de la Présidence de la République à l'effort de réduction d
 <!-- /tableau -->
 
 <!-- tableau id=p010-t528 pages=10 -->
-Le tableau ci-après  retrace les charges et les produits dans le budget de la Présidence exécuté en 2012.
+- **Titre** : Le tableau ci-après  retrace les charges et les produits dans le budget de la Présidence exécuté en 2012.
 
 |  | LFI 2011 | EXECUTION 2011 | PLF 2012 | LFI 2012 | EXECUTION 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -369,10 +369,8 @@ La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 20
 
 ### ANALYSE DES DÉPENSES PAR ACTION
 
-### Action I : Contrôle des normes
-
 <!-- tableau id=p022-t423 pages=22 -->
-Action I : Contrôle des normes
+- **Titre** : Action I : Contrôle des normes
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -380,7 +378,7 @@ Action I : Contrôle des normes
 <!-- /tableau -->
 
 <!-- tableau id=p022-t536 pages=22 -->
-La dépense est conforme à la prévision budgétaire (-0,03 %). Action II : Élections
+- **Titre** : La dépense est conforme à la prévision budgétaire (-0,03 %). Action II : Élections
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -400,10 +398,8 @@ Les dépenses consacrées aux relations extérieures sont inférieures au budget
 <!-- p. 23 -->
 <!-- entete-page: PLR 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 23 -->
 
-### Action IV : Entretien et travaux
-
 <!-- tableau id=p023-t131 pages=23 -->
-Action IV : Entretien et travaux
+- **Titre** : Action IV : Entretien et travaux
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |

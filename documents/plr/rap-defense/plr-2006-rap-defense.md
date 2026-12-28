@@ -291,10 +291,8 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t254 pages=14 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -324,10 +322,8 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 <!-- p. 15 -->
 <!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense CRÉDITS DU PROGRAMME Programme n° 144 15 -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t254 pages=15 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -359,10 +355,8 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -381,10 +375,8 @@ Grâce aux moyens humains et aux crédits alloués au programme 144 « Environne
 | Totaux |  | 487 638 819 | 1 073 283 349 | 145 076 740 | 17 911 645 | 1 723 910 553 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t527 pages=16 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -427,10 +419,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 18 -->
 <!-- entete-page: 18 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -455,10 +445,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p018-t643 pages=18 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -472,10 +460,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p019-t274 pages=19 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -486,20 +472,16 @@ DÉCRETS DE TRANSFERT
 | 08/12/2006 |  | 5 100 000 |  | 5 100 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p019-t417 pages=19 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 |  |  |  |  | 11 392 672 |  | 11 392 672 |  |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p019-t513 pages=19 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -509,10 +491,8 @@ DÉCRETS D’AVANCE
 | 06/12/2006 |  |  |  |  | 65 000 000 |  | 65 000 000 |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT
-
 <!-- tableau id=p019-t644 pages=19 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,10 +503,8 @@ ARRÊTÉS DE REPORT
 <!-- p. 20 -->
 <!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p020-t137 pages=20 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -542,10 +520,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | 19/04/2007 | 0 | 1 240 584 | 0 | 1 240 584 |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p020-t341 pages=20 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -557,10 +533,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -670,10 +644,8 @@ Indicateur 1.1 : Taux de coopération européenne en matière de prospective Les
 
 Objectif rattaché à l’action n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France.
 
-### INDICATEUR 2.1 : Taux d’avis émis dans les délais prescrits
-
 <!-- tableau id=p024-t642 pages=24 -->
-INDICATEUR 2.1 : Taux d’avis émis dans les délais prescrits
+- **Titre** : INDICATEUR 2.1 : Taux d’avis émis dans les délais prescrits
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -685,10 +657,8 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 L'indicateur se 
 <!-- p. 25 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 25 -->
 
-### INDICATEUR 2.2 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
-
 <!-- tableau id=p025-t176 pages=25 -->
-INDICATEUR 2.2 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
+- **Titre** : INDICATEUR 2.2 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -701,10 +671,8 @@ Des motifs de protection du secret interdisent la publication des objectifs et d
 
 Objectif rattaché à l’action n° 04 : Maintien des capacités technologiques et industrielles.
 
-### INDICATEUR 3.1 : Taux de progression des capacités technologiques
-
 <!-- tableau id=p025-t630 pages=25 -->
-INDICATEUR 3.1 : Taux de progression des capacités technologiques
+- **Titre** : INDICATEUR 3.1 : Taux de progression des capacités technologiques
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -722,10 +690,8 @@ La valeur globale en fin d’année 2006 (47%) est conforme à la prévision ini
 
 Objectif rattaché à l’action n° 04 : Maintien des capacités technologiques et industrielles.
 
-### INDICATEUR 4.1 : Performance de traitement des dossiers d’investissements étrangers en France
-
 <!-- tableau id=p026-t268 pages=26 -->
-INDICATEUR 4.1 : Performance de traitement des dossiers d’investissements étrangers en France
+- **Titre** : INDICATEUR 4.1 : Performance de traitement des dossiers d’investissements étrangers en France
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -738,10 +704,8 @@ Les dossiers d’investissement sont transmis à la DGA par le ministère de l�
 
 Objectif rattaché à l’action n° 05 : Soutien aux exportations.
 
-### INDICATEUR 5.1 : Coût de la direction du développement international dans les contrats de vente à l’exportation
-
 <!-- tableau id=p026-t635 pages=26 -->
-INDICATEUR 5.1 : Coût de la direction du développement international dans les contrats de vente à l’exportation
+- **Titre** : INDICATEUR 5.1 : Coût de la direction du développement international dans les contrats de vente à l’exportation
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -759,10 +723,8 @@ Les exportations d’armement constituent à la fois l’un des leviers d’acti
 
 Objectif rattaché à l’action n° 06 : Diplomatie de défense.
 
-### INDICATEUR 6.1 : Délais de traitement des dossiers d’exportation de matériels de guerre rapportés au nombre de dossiers à traiter
-
 <!-- tableau id=p027-t482 pages=27 -->
-INDICATEUR 6.1 : Délais de traitement des dossiers d’exportation de matériels de guerre rapportés au nombre de dossiers à traiter
+- **Titre** : INDICATEUR 6.1 : Délais de traitement des dossiers d’exportation de matériels de guerre rapportés au nombre de dossiers à traiter
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -780,10 +742,8 @@ Dans le but de maintenir et développer une capacité d’influence sur l’envi
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p028-t252 pages=28 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,7 +763,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p028-t568 pages=28 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -815,10 +775,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 29 -->
 <!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 29 -->
 
-### CONSOMMATION
-
 <!-- tableau id=p029-t131 pages=29 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,10 +796,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -5 602 149 | -93 145 995 | -98 748 144 | -5 602 149 | -49 659 840 | -55 261 989 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p029-t457 pages=29 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -911,7 +867,7 @@ L'écart entre les données du SIRH et INDIA-ODE pour les personnels civils, soi
 ### LA REPARTITION DES EFFECTIFS
 
 <!-- tableau id=p031-t328 pages=31 -->
-EMR 2006 exprimé en ETPT issus du SIRH du ministère de la défense
+- **Titre** : EMR 2006 exprimé en ETPT issus du SIRH du ministère de la défense
 
 | Numéro et intitulé de l'action/sous-action | Militaires › Officiers | Militaires › Sous-officiers | Militaires › Militaires du rang | Militaires › Volontaires | Militaires › Total militaires | Civils › Cat. A | Civils › Cat. B | Civils › Cat. C | Civils › Ouvriers d'État | Civils › Total civils | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -960,10 +916,8 @@ Par rapport à ces prévisions, les entrées civiles et militaires du programme 
 <!-- p. 33 -->
 <!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 33 -->
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p033-t150 pages=33 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -1057,10 +1011,8 @@ Pour le programme 144 « Environnement et prospective de la politique de défens
 <!-- p. 36 -->
 <!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t170 pages=36 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1090,10 +1042,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Analyse stratégique
-
 <!-- tableau id=p037-t204 pages=37 -->
-ACTION n° 01 : Analyse stratégique
+- **Titre** : ACTION n° 01 : Analyse stratégique
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1103,10 +1053,8 @@ ACTION n° 01 : Analyse stratégique
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p037-t355 pages=37 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1116,10 +1064,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits de fonctionnement de cette action couvrent les besoins de la délégation aux affaires stratégiques (DAS) qui a en charge les activités d’analyse prospective de l’évolution de l’environnement international. Les études politico-militaires, économiques et sociales (EPMES) permettent d'analyser les différents paramètres stratégiques, géopolitiques, sociologiques susceptibles de concerner les intérêts de la France ou de ses partenaires. La définition des priorités en matière d'études est assurée au sein du comité de coordination des études prospectives (CCEP). La conduite des EPMES est adaptée pour répondre avec une bonne réactivité aux besoins des services de la défense en la matière, parfois dictés par l’actualité des relations internationales. Ces études contribuent également à soutenir l’activité des instituts de recherche spécialisés dans le domaine de la stratégie et des relations internationales, notamment en matière de défense. La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (CATÉGORIE 31 HLPM) (EN CP)
-
 <!-- tableau id=p037-t669 pages=37 -->
-DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (CATÉGORIE 31 HLPM) (EN CP)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (CATÉGORIE 31 HLPM) (EN CP)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation / LFI |
 | --- | --- | --- | --- | --- |
@@ -1140,10 +1086,8 @@ Dépenses liées à l’homme et à l'activité : Ces dépenses ont été prises
 
 - Études : Les montants engagés et payés en 2006 au titre des EPMES n'ont représenté que les 2/3 des montants initialement prévus (162 études pour 4,4 M€), en raison essentiellement du glissement notable dans le temps de la notification de certaines études au cours de l'année 2006 (76 commandes d'études notifiées en 2006). Cette situation résulte notamment des difficultés rencontrées en première partie d'année dans la conduite des procédures réglementaires afférentes aux marchés. Elle s'explique en partie par le transfert du bureau en charge de ces procédures de la délégation aux affaires stratégiques vers le service des moyens généraux (SMG) du secrétariat général pour l'administration (SGA). Le pilotage des EPMES a été entièrement revu à partir de l'été 2006 afin d'améliorer, d'une part, la qualité de sélection des thèmes d'études et, d'autre part, de mieux maîtriser la contractualisation des études. Ces dispositions devraient devenir opérationnelles en 2007. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p038-t399 pages=38 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 1 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1151,10 +1095,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0 | 3,73 | 3,73 | 0 | 2,88 | 2,88 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Prospective des systèmes de forces
-
 <!-- tableau id=p038-t528 pages=38 -->
-ACTION n° 02 : Prospective des systèmes de forces
+- **Titre** : ACTION n° 02 : Prospective des systèmes de forces
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1164,10 +1106,8 @@ ACTION n° 02 : Prospective des systèmes de forces
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p038-t679 pages=38 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1212,10 +1152,8 @@ Suite à des erreurs d'imputation, ces crédits prévus en titre 6 ont été ex�
 <!-- p. 40 -->
 <!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL RELEVANT DU PERIMÈTRE DE LA LPM (CATÉGORIE 31 LPM)
-
 <!-- tableau id=p040-t156 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL RELEVANT DU PERIMÈTRE DE LA LPM (CATÉGORIE 31 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL RELEVANT DU PERIMÈTRE DE LA LPM (CATÉGORIE 31 LPM)
 
 |  | Domaine | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1241,10 +1179,8 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL RELEVANT DU PERIMÈTR
 
 (1) Hors subventions à la fondation pour la recherche stratégique (FRS), comptabilisées dans la rubrique « dépenses d'intervention ». Pour la globalité des études à caractère opérationnel ou technico-opérationnel (EOTO) 20,97 M€ d'AE ont été engagées, soit un résultat de 90%.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p040-t427 pages=40 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1253,10 +1189,8 @@ DÉPENSES D’INVESTISSEMENT
 | FDC et ADP prévus | 105 600 |  | 105 600 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p040-t563 pages=40 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1267,10 +1201,8 @@ DÉPENSES D’INTERVENTION
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM) (EN CP)
-
 <!-- tableau id=p040-t709 pages=40 -->
-DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM) (EN CP)
+- **Titre** : DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM) (EN CP)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -1289,10 +1221,8 @@ Suite à des erreurs d'imputation (1 611 538 € ont été exécutés en titre 3
 
 -vers l’action 4, sous-action 44, pour un montant de 1 500 000 € (1 477 410 € de LFI 2006 et 22 590 € de reports de crédits de fin 2005 sur 2006), pour couvrir les obligations de l’État au regard du contrat d’objectifs et de moyens de l’office national d’études et de recherches aérospatiales (ONERA) ; - vers l’action 4, sous-action 43 (agrégat LPM), pour un montant de 73 000 € pour couvrir des factures en études amont.
 
-### DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
-
 <!-- tableau id=p041-t396 pages=41 -->
-DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
+- **Titre** : DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
 
 |  | Organisme | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1302,10 +1232,8 @@ DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 
 
 Les crédits d'intervention destinés à la fondation pour la recherche stratégique (FRS) ont été versés tels que prévus. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p041-t566 pages=41 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 2 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1313,10 +1241,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0 | 21,29 | 21,29 | 0 | 15,60 | 15,60 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p041-t663 pages=41 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 2 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1327,10 +1253,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 <!-- p. 42 -->
 <!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p042-t135 pages=42 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 2 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › Total | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,10 +1262,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 21,29 | 34,38 | 55,67 | 15,60 | 34,22 | 49,82 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
-
 <!-- tableau id=p042-t267 pages=42 -->
-ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
+- **Titre** : ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1349,10 +1271,8 @@ ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécu
 | Crédits de paiement | 374 663 206 | 164 313 009 | 337 892 320 | 178 428 007 | 516 320 327 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t376 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1360,10 +1280,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 15 000 |  | 15 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p042-t491 pages=42 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1416,10 +1334,8 @@ En complément de la LFI, la ressource du titre 3 HLPM comprend :
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p044-t215 pages=44 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -1429,10 +1345,8 @@ DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM 
 
 Le montant de la dépense correspond à ce qui a été dépensé sur les comptes de classe 2 (immobilisations) ou 4 (trésorerie) du plan de comptes de l'État. Cette dépense imprévue provient, pour une part, des imprécisions, maintenant corrigées, dues à la première année d’application de la nomenclature du plan comptable de l’État (PCE) et, pour une autre part, à l’utilisation du compte de classe 4 réservé aux avances.
 
-### DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p044-t389 pages=44 -->
-DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Domaine | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1525,10 +1439,8 @@ Les dépenses liées à la structure représentent 21 % des dépenses de fonctio
 <!-- p. 47 -->
 <!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 47 -->
 
-### Dépenses liées à l’activité :
-
 <!-- tableau id=p047-t142 pages=47 -->
-Dépenses liées à l’activité :
+- **Titre** : Dépenses liées à l’activité :
 
 | Catégories de coûts | Sous-catégories de coûts | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -1546,10 +1458,8 @@ Dépenses liées à l’activité :
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D'INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM) (EN CP)
-
 <!-- tableau id=p047-t487 pages=47 -->
-DÉPENSES D'INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM) (EN CP)
+- **Titre** : DÉPENSES D'INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM) (EN CP)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -1559,10 +1469,8 @@ DÉPENSES D'INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (T
 
 Les dépenses présentées dans ce tableau ont été associées par erreur à des comptes d’immobilisation du plan de comptes de l’État. Ces dépenses relevant en fait du fonctionnement, les commentaires afférents à ces dépenses figurent dans la partie relative aux dites dépenses de fonctionnement de la sous-action 32 (cf. supra). Il s’agit principalement d’un manque de maîtrise du nouveau plan comptable et ne concerne que quatorze dossiers de liquidation correspondant d’une part, à des factures sur marché de France Télécom relatives aux transmissions de données numériques pour un montant d’environ 6 500 € et, d’autre part, à des factures de matériels divers (traceurs de poche système GPS, récepteurs vidéo, antennes, petites armoires à clés, etc.).
 
-### DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p047-t714 pages=47 -->
-DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Organisme | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1575,10 +1483,8 @@ DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 
 
 Les crédits d’investissement de cette sous-action ont permis à la DPSD de réaliser 94 % des projets identifiés au titre du PAP 2006 en autorisation d’engagement. 0,122 M€ ont été transférés vers le fonctionnement pour financer un transfert externe au profit des services du Premier Ministre. Les engagements représentent 98,86 % de la LFI. Le montant de 4,35 M€ comprend 3,66 M€ d’AE engagées en 2006 et 0,69 M€ d’AE affectées en 2005 et engagées en 2005. Le surplus de paiements par rapport à la LFI s’explique par le montant important des reports de crédits de paiement qui s’élevait à 1,453 M€. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p048-t300 pages=48 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 3, | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1586,10 +1492,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0 | 131,07 | 131,07 | 0 | 140,84 | 140,84 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p048-t415 pages=48 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 3 |  | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1604,10 +1508,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | › | Consommation | 337,90 | 44,29 | 382,19 | 337,90 | 36,87 | 374,76 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p048-t571 pages=48 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 3 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1615,10 +1517,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 131,07 | 382,19 | 513,26 | 140,84 | 374,76 | 515,60 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Maintien des capacités technologiques et industrielles
-
 <!-- tableau id=p048-t702 pages=48 -->
-ACTION n° 04 : Maintien des capacités technologiques et industrielles
+- **Titre** : ACTION n° 04 : Maintien des capacités technologiques et industrielles
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1631,10 +1531,8 @@ ACTION n° 04 : Maintien des capacités technologiques et industrielles
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p049-t180 pages=49 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1657,10 +1555,8 @@ Les crédits de l’action 4 « Maintien des capacités technologiques et indust
 
 -par la contribution du programme à hauteur de 31,27 M€ au financement par décret d’avance du surcoût des opérations extérieures avec remboursement partiel de 23 M€ en LFR. Le détail de ces aménagements figure par sous-action dans les paragraphes suivants. En ce qui concerne le soutien et autres études (sous-action 44) : l’exécution de la gestion 2006 s’est déroulée conformément aux contrats d’objectifs et de moyens pour les cinq opérateurs de l’État ; quelques aménagements ont été faits sur les autres lignes budgétaires relevant de cette sous action pour tenir compte des priorités et urgences de gestion (cf. paragraphe sous-action 44 ci-après).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p050-t263 pages=50 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1675,7 +1571,7 @@ DÉPENSES D’INVESTISSEMENT
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- tableau id=p050-t506 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1709,7 +1605,7 @@ En ce qui concerne les CP : La bonne progression d’exécution de la feuille de
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- tableau id=p051-t438 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1747,7 +1643,7 @@ En ce qui concerne les AE : L’engagement de 61,96 M€  est conforme à la dir
 Cette sous-action consolide les domaines suivants : Études amont classiques, classiques subventionnées et classiques « Santé ». La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
 <!-- tableau id=p052-t523 pages=52 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1856,10 +1752,8 @@ Les crédits versés en 2006 (au total 92 182 902 €) ont été conformes aux m
 
 - ENSICA : 8 393 885 €. En ce qui concerne l’office national d’études et de recherches aérospatiales (ONERA) : Afin de respecter les engagements pris par l’État dans le contrat d’objectifs et de moyens notifié à l’ONERA, un complément de 3 562 874 € lui a été versé en 2006. Ce complément couvre l’actualisation de la subvention sur les années 2005, 2006 et 2007 (par anticipation et pour solde de tout compte sur la période). La subvention versée à l’ONERA s’élève ainsi à 54 008 805 € pour 2006. Les crédits complémentaires (3 562 874 €) à la LFI 2006 (cf. supra) proviennent de redéploiements internes à la DGA de crédits non employés dans l’année de gestion (1 500 000 € de l’action 2 sous-action 20, titre 6 et 1 500 000 € de l’action 4 sous-action 44, titre 3, catégorie 31) et d’un report de crédits de fin 2005 sur 2006 pour un montant de 562 874 €.
 
-### DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
-
 <!-- tableau id=p055-t501 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1885,10 +1779,8 @@ L’écart de - 1 M€ constaté entre l’exécution et la LFI résulte des él
 
 - reports de 2005 vers 2006 (+ 1,4 M€), - redéploiements (- 2,4 M€). COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p056-t239 pages=56 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 4 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1896,10 +1788,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0 | 806,90 | 806,90 | 0 | 692,07 | 692,07 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p056-t336 pages=56 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 4 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1907,10 +1797,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 48,73 | 149,94 | 198,67 | 48,73 | 149,44 | 198,17 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p056-t432 pages=56 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 4 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1918,10 +1806,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 806,90 | 198,67 | 1 005,57 | 692,07 | 198,17 | 890,24 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Soutien aux exportations
-
 <!-- tableau id=p056-t553 pages=56 -->
-ACTION n° 05 : Soutien aux exportations
+- **Titre** : ACTION n° 05 : Soutien aux exportations
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1931,10 +1817,8 @@ ACTION n° 05 : Soutien aux exportations
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p056-t705 pages=56 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1949,10 +1833,8 @@ Les crédits de fonctionnement de cette action, gérés par la DGA, couvrent à 
 
 -les frais prévisionnels des déménagements liés aux changements de résidence des SAA et le coût de transports pour les prises de postes, - les frais de fonctionnement d’un nouveau poste permanent à l’étranger (PPE au Koweït), - la part de fonctionnement de l’expansion économique financée. La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM) (EN CP)
-
 <!-- tableau id=p057-t314 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM) (EN CP)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM) (EN CP)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- |
@@ -1966,10 +1848,8 @@ DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (
 
 La DDI a été conduite à prendre des mesures d’économie, notamment pour ce qui concerne les services d’attachés d’armement à l’étranger des pays hors OTAN, avec un fonctionnement a minima de la direction. La DGA a opéré un redéploiement de 760 000 € en provenance de l’action 4, sous-action 44. Les frais de déplacement ont été moins importants que prévu en raison du report à 2007 de l’affectation de personnels à l’étranger (réduction des frais de transport et des frais de changements de résidence). COÛTS SYNTHÉTIQUES
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p057-t562 pages=57 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 5 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1977,10 +1857,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 11,24 | 1,50 | 12,74 | 11,24 | 1,38 | 12,62 |
 <!-- /tableau -->
 
-### ACTION n° 06 : Diplomatie de défense
-
 <!-- tableau id=p057-t683 pages=57 -->
-ACTION n° 06 : Diplomatie de défense
+- **Titre** : ACTION n° 06 : Diplomatie de défense
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1993,10 +1871,8 @@ ACTION n° 06 : Diplomatie de défense
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t180 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2048,20 +1924,16 @@ Elles représentent 0,92 M€, soit 20 % des dépenses de fonctionnement.
 
 - Achat, location et entretien des matériels : 0,27 M€.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p059-t515 pages=59 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat |  | 147 333 |  | 130 204 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t623 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2078,10 +1950,8 @@ Les dépenses d'intervention de l'action 6 ont financé, d'une part, la part hor
 <!-- p. 60 -->
 <!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p060-t263 pages=60 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 6 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2094,10 +1964,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p061-t221 pages=61 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2107,10 +1975,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 271 746 833 | 262 431 833 | 261 196 474 | 256 476 552 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p061-t396 pages=61 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2119,10 +1985,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETP) rémunérés par les opérateurs (hors plafond d’emplois du ministère) |  | 3 286 | 3 236 |
 <!-- /tableau -->
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p061-t530 pages=61 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Prévision › Rémunérés par le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2228,10 +2092,8 @@ RECHERCHE DANS LE DOMAINE DE L’ENERGIE
 <!-- p. 64 -->
 <!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 ANALYSE DES COÛTS PLR 2006 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p064-t147 pages=64 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2269,10 +2131,8 @@ L’écart avec la prévision 2006 est de - 86,5 M€. 85% de cet écart s’exp
 <!-- p. 65 -->
 <!-- entete-page: PLR 2006 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 65 -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p065-t143 pages=65 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2006 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2006 après ventilation externe | Écart à la prévision 2006 | Écart à l’exécution 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2429,10 +2289,8 @@ OPINT)
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p074-t254 pages=74-75 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2506,10 +2364,8 @@ OPINT)
 <!-- p. 76 -->
 <!-- entete-page: 76 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p076-t254 pages=76-77 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2585,10 +2441,8 @@ OPINT)
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p078-t255 pages=78-79 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2654,10 +2508,8 @@ OPINT)
 <!-- p. 80 -->
 <!-- entete-page: 80 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p080-t254 pages=80-81 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2745,10 +2597,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 83 -->
 <!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 83 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p083-t237 pages=83 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2772,10 +2622,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p083-t631 pages=83 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2789,10 +2637,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p084-t274 pages=84 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2803,20 +2649,16 @@ DÉCRETS DE TRANSFERT
 | 05/12/2006 | 0 | 1 928 | 0 | 1 928 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p084-t417 pages=84 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 |  |  |  |  | 10 300 000 |  | 10 300 000 |  |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p084-t513 pages=84 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2826,20 +2668,16 @@ DÉCRETS D’AVANCE
 | 06/12/2006 | 179 000 000 |  | 179 000 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D’ANNULATION
-
 <!-- tableau id=p084-t644 pages=84 -->
-DÉCRETS D’ANNULATION
+- **Titre** : DÉCRETS D’ANNULATION
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03/03/2007 |  |  |  |  | 10 106 686 | 16 490 216 | 10 106 686 | 16 490 216 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT
-
 <!-- tableau id=p084-t740 pages=84-85 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2850,10 +2688,8 @@ ARRÊTÉS DE REPORT
 <!-- p. 85 -->
 <!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 178 Préparation et emploi des forces 85 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p085-t209 pages=85-86 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2911,10 +2747,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 86 -->
 <!-- entete-page: 86 Préparation et emploi des forces Programme n° 178 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p086-t233 pages=86 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2930,7 +2764,9 @@ Avertissement
 
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p087-t331 pages=87 unite="(En millions d’euros)" -->
+<!-- tableau id=p087-t331 pages=87 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 120125 | Exonération du pécule d’incitation au départ anticipé versé au personnel militaire | 0 | 0 | suppression |
@@ -2946,10 +2782,8 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p088-t236 pages=88 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3055,10 +2889,8 @@ ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 Commentaires techniques : Indicateur PLF 2006 modifié en 2007 L’indicateur a été modifié pour prendre en compte la fourniture par l'UE de nouveaux critères d'évaluation des capacités des Operation Head Quarter (OHQ). Sources des données : État-major des armées / centre de planification et de conduite des opérations. Précision et fiabilité de l'évaluation et de la réalisation 2006 : Indicateur précis et fiable, mis en service en 2005.
 
-### INDICATEUR 1.2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers
-
 <!-- tableau id=p092-t523 pages=92 -->
-INDICATEUR 1.2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers
+- **Titre** : INDICATEUR 1.2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3097,10 +2929,8 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007
 
 Sources des données : État-major de l'armée de terre Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur précis et fiable L'indicateur est relatif à la capacité de réaction à temps basé sur les scénarios du livre blanc et les contrats opérationnels associés qui prévoient des engagements sur un maximum de 4  théâtres alors que les projections extérieures actuelles de l'armée de Terre se font sur une dizaine de « petits » théâtres, dans des conditions de constitution des unités et d'emploi assez éloignées des références précitées.
 
-### INDICATEUR 3.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
-
 <!-- tableau id=p094-t234 pages=94 -->
-INDICATEUR 3.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
+- **Titre** : INDICATEUR 3.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3112,10 +2942,8 @@ INDICATEUR 3.2 : Niveau de réalisation par la marine de son contrat opérationn
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des données : État-major de la marine Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur précis et fiable Le mode de construction de cet indicateur qui se réfère à la disponibilité des plates-formes masque cependant des indisponibilités ou fonctionnements dégradés des systèmes armes équipements qui réduisent la capacité à honorer qualitativement les contrats opérationnels. Il donne donc une image inexacte du niveau de réalisation par la marine de son contrat opérationnel. Ainsi, la force d’action navale (indicateurs expérimentés depuis début 2006) constate un taux de disponibilité technique de 76% pour le sous-ensemble frégates et aviso, mais un taux de 49% pour l’aptitude aux missions (c’est-à-dire la capacité militaire à couvrir les domaines d’emploi nécessaires à toutes les missions). Il s’agit donc d’un indicateur décrivant plus la satisfaction quantitative des contrats opérationnels que l’intégralité de leur satisfaction qualitative.
 
-### INDICATEUR 3.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure
-
 <!-- tableau id=p094-t556 pages=94 -->
-INDICATEUR 3.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure
+- **Titre** : INDICATEUR 3.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3129,10 +2957,8 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des donn
 <!-- p. 95 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 95 -->
 
-### INDICATEUR 3.4 : Niveau de réalisation, par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels
-
 <!-- tableau id=p095-t166 pages=95 -->
-INDICATEUR 3.4 : Niveau de réalisation, par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels
+- **Titre** : INDICATEUR 3.4 : Niveau de réalisation, par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3153,10 +2979,8 @@ La projection des forces et l'action extérieure ont structuré la conception du
 
 L’indisponibilité périodique pour entretien et réparation (IPER) programmée du porte-avion CDG et sa remise en condition, suspendent le contrat du GAN partiellement en 2007 et 2009 et complètement en 2008. Les contraintes conjoncturelles de MCO des SNA (changements de cœur) sont susceptibles d’impacter les contrats opérationnels en 2008. Indicateur 3.3 : Niveau de réalisation par l'armée de l'air de son contrat opérationnel en matière d'intervention extérieure Les objectifs sont atteints, à l’exception de celui concernant le transport, en léger retrait sur les prévisions. Il faut cependant noter que suite à la mise en service du premier airbus A340 et à la mise en œuvre d'une gestion de fin de vie optimisée de la flotte des C160 Transall, la progression des résultats a été significative par rapport à 2005. Cette tendance se confirmera en 2007 avec la mise en service d’un second airbus A340. Au-delà, l’atteinte de la cible ne peut se concevoir que dans la double perspective de la mise en service de l’A400M et du MRTT (multi-rôle transport tanker). Indicateur 3.4 : Niveau de réalisation par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels Les objectifs fixés pour l’année 2006 sont atteints. Le résultat de cet indicateur évolue de fait avec le contrat opérationnel fixé par l'état-major des armées. L’évolution vers la cible 2008 devrait se poursuivre sans difficulté. OBJECTIF n° 4 : Assurer la protection sur le territoire et dans les approches aéro-maritimes (du point de vue du citoyen)
 
-### INDICATEUR 4.1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière de protection
-
 <!-- tableau id=p096-t469 pages=96 -->
-INDICATEUR 4.1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière de protection
+- **Titre** : INDICATEUR 4.1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière de protection
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3166,10 +2990,8 @@ INDICATEUR 4.1 : Niveau de réalisation par l’armée de terre de son contrat o
 
 Commentaires techniques : Indicateur PLF2006 modifié en 2007 Le sous-indicateur « Protection du territoire : charge annuelle » n’a pas été conservé en 2007. Sources des données : État-major de l'armée de terre Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur précis et fiable
 
-### INDICATEUR 4.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer
-
 <!-- tableau id=p096-t673 pages=96 -->
-INDICATEUR 4.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer
+- **Titre** : INDICATEUR 4.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3184,10 +3006,8 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007
 
 Sources des données : État-major de la marine. Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur précis et fiable. L’indicateur de couverture des ZEE reste difficile à gérer du fait de son périmètre tant géographique (sommation de toutes les zones, ZEE « fictive » en Méditerranée) que physique (pas de prise en compte de la surveillance maritime aérienne, missions duales des bâtiments non spécifiquement dédiés à l’action de l’État en mer).
 
-### INDICATEUR 4.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
-
 <!-- tableau id=p097-t234 pages=97 -->
-INDICATEUR 4.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
+- **Titre** : INDICATEUR 4.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3203,10 +3023,8 @@ La protection sur le territoire et dans les approches aéro-maritimes recouvre l
 
 L’objectif est atteint, le taux de 2,32% reste très faible. Néanmoins, une légère dégradation est perceptible au regard des résultats 2005. Elle s’explique par des problèmes de disponibilité des moyens de plateforme (pannes intermittentes radio ou radar) ainsi que par des difficultés d’obtention des autorisations de décollage d'urgence de l’avion militaire au regard des procédures d’intégration dans le trafic civil environnant. OBJECTIF n° 5 : Pourvoir aux besoins des forces en personnel qualifié et motivé au moindre coût (du point de vue du citoyen et du contribuable)
 
-### INDICATEUR 5.1 : Effort de reconversion
-
 <!-- tableau id=p098-t282 pages=98 -->
-INDICATEUR 5.1 : Effort de reconversion
+- **Titre** : INDICATEUR 5.1 : Effort de reconversion
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3229,10 +3047,8 @@ Commentaires techniques : Indicateur PLF 2006 modifié en 2007 Seuls les trois p
 <!-- p. 99 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 99 -->
 
-### INDICATEUR 5.2 : Coût annuel de recrutement par personnel ayant été recruté
-
 <!-- tableau id=p099-t183 pages=99 -->
-INDICATEUR 5.2 : Coût annuel de recrutement par personnel ayant été recruté
+- **Titre** : INDICATEUR 5.2 : Coût annuel de recrutement par personnel ayant été recruté
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3250,10 +3066,8 @@ INDICATEUR 5.2 : Coût annuel de recrutement par personnel ayant été recruté
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007. Sources des données : Armées et services Précision et fiabilité de l'évaluation de la réalisation de 2006 : Les sous-indicateurs de coût retracent les crédits consacrés à la chaîne recrutement rapportés au nombre prévisionnel de personnel recruté. Remarque : Lorsque l'unité est le nombre de recrutés, l'intitulé des sous-indicateurs doit se lire  « Nombre de recrutements ».
 
-### INDICATEUR 5.3 : Taux de fidélisation du personnel militaire
-
 <!-- tableau id=p099-t592 pages=99 -->
-INDICATEUR 5.3 : Taux de fidélisation du personnel militaire
+- **Titre** : INDICATEUR 5.3 : Taux de fidélisation du personnel militaire
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3371,10 +3185,8 @@ Les objectifs de préparation opérationnelle ont étés fixés par la loi de pr
 
 ### OBJECTIF n° 7 : Améliorer le taux de disponibilité technique (du point de vue du citoyen et du contribuable)
 
-### INDICATEUR 7.1 : Taux global de disponibilité technique par armée
-
 <!-- tableau id=p103-t187 pages=103 -->
-INDICATEUR 7.1 : Taux global de disponibilité technique par armée
+- **Titre** : INDICATEUR 7.1 : Taux global de disponibilité technique par armée
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3387,10 +3199,8 @@ INDICATEUR 7.1 : Taux global de disponibilité technique par armée
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des données : Armées Précision et fiabilité de l'évaluation de la réalisation de 2006 : Le taux global de disponibilité technique est un indicateur créé pour disposer d’une mesure de la disponibilité technique de matériels de l’ensemble des parcs et flottes. La disponibilité technique d’un équipement détermine son aptitude technique à réaliser au moins une mission pour laquelle il a été conçu. Il s’agit dans le cadre d’une approche économique du MCO de réaliser une disponibilité au juste besoin des forces selon l’échelonnement temporel des contrats opérationnels. Enfin, mesurer un taux global sur un parc très hétérogène ne rend compte que très partiellement de l’aptitude des armées à remplir leurs contrats opérationnels. Il est en conséquence envisagé d’y substituer une mesure de la satisfaction de la préparation opérationnelle et des contrats opérationnels au regard de la disponibilité des équipements et dans une perspective future.
 
-### INDICATEUR 7.2 : Coût de la fonction maintien en condition opérationnelle
-
 <!-- tableau id=p103-t464 pages=103 -->
-INDICATEUR 7.2 : Coût de la fonction maintien en condition opérationnelle
+- **Titre** : INDICATEUR 7.2 : Coût de la fonction maintien en condition opérationnelle
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3435,10 +3245,8 @@ L’objectif de 75% en 2008 sera recherché, en même temps que la réduction de
 
 - la poursuite de la rationalisation de la durée des arrêts techniques. Des travaux sont en cours pour identifier les mesures permettant un retour à l'équilibre du service de soutien de la flotte à l'horizon 2009-2010 et constituent un objectif majeur du MCO en 2007. Indicateur 7.2 : Coût de la fonction maintien en condition opérationnelle Le coût du MCO reste pratiquement stable. Ce résultat a été obtenu grâce à d’importants efforts de rationalisation des armées, notamment dans le domaine de l’aéronautique. OBJECTIF n° 8 : Améliorer la qualité de service du soutien interarmées (du point de vue de l’usager)
 
-### INDICATEUR 8.1 : Taux de satisfaction global du soutien pétrolier
-
 <!-- tableau id=p105-t361 pages=105 -->
-INDICATEUR 8.1 : Taux de satisfaction global du soutien pétrolier
+- **Titre** : INDICATEUR 8.1 : Taux de satisfaction global du soutien pétrolier
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3448,10 +3256,8 @@ INDICATEUR 8.1 : Taux de satisfaction global du soutien pétrolier
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des données : Direction du service des essences des armées Précision et fiabilité de l'évaluation de la réalisation de 2006 : .Taux de satisfaction OPEX : Il résulte de l’évaluation du soutien pétrolier par les autorités de théâtre, sur la base d’une grille d’évaluation comportant une vingtaine de questions. La note moyenne (sur 20) caractérise l’OPEX considérée. Le taux présenté est la moyenne des notes obtenues par les différentes OPEX de l’année exprimée en pourcentage. .Taux de dysfonctionnement hors OPEX : Il repose sur le décompte par le SEA du nombre d’opérations de distribution de produits pétroliers défaillantes effectuées sous sa responsabilité. Une enquête de satisfaction auprès des principaux clients (bases aéronautiques, régiments, unités de gendarmerie, établissements de la DGA) est effectuée avec pour but la validation de l’appréciation du SEA auprès des unités bénéficiaires de la prestation.
 
-### INDICATEUR 8.2 : Taux de disponibilité des réseaux et systèmes d’information (non-interruption de service)
-
 <!-- tableau id=p105-t624 pages=105 -->
-INDICATEUR 8.2 : Taux de disponibilité des réseaux et systèmes d’information (non-interruption de service)
+- **Titre** : INDICATEUR 8.2 : Taux de disponibilité des réseaux et systèmes d’information (non-interruption de service)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3474,10 +3280,8 @@ De la qualité du soutien des forces dépend en grande partie l’efficacité op
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p107-t252 pages=107-108 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3541,7 +3345,7 @@ LOI DE FINANCES INITIALE
 <!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p108-t692 pages=108 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3553,10 +3357,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 109 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 109 -->
 
-### CONSOMMATION
-
 <!-- tableau id=p109-t157 pages=109-110 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3620,10 +3422,8 @@ CONSOMMATION
 <!-- p. 110 -->
 <!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p110-t608 pages=110 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3709,7 +3509,7 @@ Les données sur les flux d’entrées-sorties et sur les coûts moyens par cat�
 ### REPARTITION DES EFFECTIFS DU PROGRAMME
 
 <!-- tableau id=p112-t530 pages=112 -->
-EMR 2006 exprimé en ETPT issus du SIRH du ministère de la défense (1)
+- **Titre** : EMR 2006 exprimé en ETPT issus du SIRH du ministère de la défense (1)
 
 | Numéro et intitulé de l'action | Militaires › Officiers | Militaires › Sous-officiers | Militaires › Militaires du rang | Militaires › Volontaires | Militaires › Total militaires | Civils › Cat. A | Civils › Cat. B | Civils › Cat. C | Civils › Ouvriers d'État | Civils › Total civils | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3762,13 +3562,11 @@ Pour le personnel militaire, le déficit constaté est inégalement réparti ent
 | Volontaires |  | 1 303 |  | 2 193 |
 | Totaux | 13 744 | 12 362 | 13 142 | 12 577 |
 
-* La prévision du PAP 2006 était globale, sans ventilation par catégorie d'emploi.
+- **Note** : * La prévision du PAP 2006 était globale, sans ventilation par catégorie d'emploi.
 <!-- /tableau -->
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p114-t588 pages=114 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -3868,7 +3666,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p117-t349 pages=117 -->
-1 274 741 654 22 218 475 164
+- **Titre** : 1 274 741 654 22 218 475 164
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -3920,10 +3718,8 @@ sur 2007
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Planification des moyens et conduite des opérations
-
 <!-- tableau id=p118-t204 pages=118 -->
-ACTION n° 01 : Planification  des moyens et conduite des opérations
+- **Titre** : ACTION n° 01 : Planification  des moyens et conduite des opérations
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3931,20 +3727,16 @@ ACTION n° 01 : Planification  des moyens et conduite des opérations
 | Crédits de paiement | 628 476 114 | 227 477 077 | 547 163 383 | 209 852 192 | 757 015 575 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p118-t312 pages=118 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 66 739 868 | 64 578 213 | 64 028 482 | 69 017 644 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p118-t417 pages=118 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3952,10 +3744,8 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations incorporelles de l’Etat |  | 5 024 464 |  | 3 797 060 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p118-t541 pages=118 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4042,10 +3832,8 @@ Dépenses liées à l’homme : Les frais de télécommunications et de transmis
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p121-t499 pages=121 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -4055,10 +3843,8 @@ DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM 
 
 Les dépenses figurant dans le tableau ci-dessus, initialement prévues au titre 3, ont été imputées au titre 5 du fait de l'application des règles régissant les seuils d'immobilisation des logiciels.
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p121-t643 pages=121 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Écart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4075,10 +3861,8 @@ CP : L'écart de 10,629 M€  s'explique principalement par un report de CP de 2
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p122-t261 pages=122 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4150,10 +3934,8 @@ Les crédits de carburants opérationnels se rapportent aux exercices interarmé
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p124-t410 pages=124 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -4164,10 +3946,8 @@ DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM 
 
 L’imputation de dépenses au titre 5 résulte d'erreurs d'imputation, l’ensemble des dépenses de cette sous-action ne constituant, en principe, que des dépenses de fonctionnement ou d’intervention.
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p124-t578 pages=124 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4190,10 +3970,8 @@ Enfin, dans la catégorie « Achat de gros matériel », l'écart en CP est prin
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
-
 <!-- tableau id=p125-t262 pages=125 -->
-DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
+- **Titre** : DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI | Part dépenses OPEX |
 | --- | --- | --- | --- | --- | --- |
@@ -4215,10 +3993,8 @@ Si les dépenses relatives aux contributions OTAN et UE ont été exécutées en
 
 - Interventions : 91,85 M€. L’écart avec la LFI s’explique pour l’essentiel par l’augmentation des dépenses liées à la contribution française aux opérations militaires de l’UE (République démocratique du Congo) et de l’OTAN (extension des compétences de la force internationale d'assistance et de sécurité (FIAS) en Afghanistan). Les 31,134 M€ figurant en part OPEX correspondent aux contributions (titre 6) versées pour les opérations militaires de l’UE (ALTHEA, UE/RDC) et de l’OTAN (FIAS).
 
-### DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
-
 <!-- tableau id=p125-t684 pages=125 -->
-DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
+- **Titre** : DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4290,10 +4066,8 @@ Dépenses liées à l’homme :
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p128-t217 pages=128 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -4303,10 +4077,8 @@ DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM 
 
 L’écart est dû au financement du soutien de la plate-forme GCOS8 (système d’exploitation des serveurs centraux Bull du service central de traitement de l’information (SCTI) de Bordeaux et du centre des télécommunications et de l’information national (CTEIN) de Suresnes) non initialement prévu sur ce titre, mais sur le titre 3.
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p128-t382 pages=128 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4324,10 +4096,8 @@ DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 
 
 En autorisations d’engagement (AE), l’écart est dû au financement du projet AMON d'assistance à la montée en puissance de la DIRISI, non prévu initialement et par la consommation des reports d'AE affectées des années antérieures et non engagées en raison du retard pris dans la passation des marchés d'études et de fabrication de démonstrateurs. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p128-t660 pages=128 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 1 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4338,10 +4108,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 <!-- p. 129 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 129 -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p129-t135 pages=129 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 1 |  | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4367,13 +4135,11 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Total |  |  |  |  |  |  |  |
 | › | Consommation | 547,16 | 142,72 * | 689,87 | 547,16 | 142,31 | 689,47 |
 
-* Le montant total des engagements HLPM de l’action 1 s’élève en réalité à 144,75 M€, 2,04 M€ d’AE engagées ne pouvant être ventilées au sein de cette action.
+- **Note** : * Le montant total des engagements HLPM de l’action 1 s’élève en réalité à 144,75 M€, 2,04 M€ d’AE engagées ne pouvant être ventilées au sein de cette action.
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p129-t415 pages=129 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 1 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4381,10 +4147,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 75,40 | 689,87 | 765,27 | 67,81 | 689,47 | 757,28 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Préparation des forces terrestres
-
 <!-- tableau id=p129-t543 pages=129 -->
-ACTION n° 02 : Préparation des forces terrestres
+- **Titre** : ACTION n° 02 : Préparation des forces terrestres
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4394,10 +4158,8 @@ ACTION n° 02 : Préparation des forces terrestres
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p129-t694 pages=129 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4445,7 +4207,7 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 131 -->
 
 <!-- tableau id=p131-t139 pages=131 -->
-La dépense de 578,57 M€ dans le tableau ci-dessus peut se décomposer de la manière suivante :
+- **Titre** : La dépense de 578,57 M€ dans le tableau ci-dessus peut se décomposer de la manière suivante :
 
 | Type de dépense | Consommation | Part dépenses OPEX |
 | --- | --- | --- |
@@ -4530,10 +4292,8 @@ La dépense de 578,57 M€ dans le tableau ci-dessus peut se décomposer de la m
 <!-- p. 134 -->
 <!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
-
 <!-- tableau id=p134-t136 pages=134 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart › Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4549,13 +4309,11 @@ DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3
 | › |  | 796,996 | 796,996 | 658,246* | -138,75 |
 | › | Total |  |  |  |  |
 
-* Ces montants ne prennent pas en compte 139,850 M€  d’AE et 165,400 M€ de CP consommés sur l’action 4 au titre du MCO des matériels aériens de l’armée de terre mais incluent la consommation liée aux surcoûts OPEX à hauteur de 2,817 M€ en AE et en CP. La prise en compte des montants supra permettrait d’afficher les niveaux de consommation suivants : 793,985 M€ en AE et 820,829 M€ en CP, et permettrait de réduire les écarts entre consommation et prévision LFI. Entretien programmé des matériels (EPM) : En construction, la LFI (AE et CP) comprend l’ensemble des crédits EPM terrestre et aéronautique des forces terrestres. En gestion, des mouvements de crédits dédiés au maintien en condition des matériels aéronautiques ont été effectués des actions 2 et 3 vers l'action 4. La SIMMAD (Structure Intégrée du Maintien en condition des Matériels Aéronautiques du ministère de la Défense) dispose ainsi des ressources nécessaires dans le cadre de la gestion des marchés concernés. En autorisations d’engagement (AE), l’écart entre consommation et LFI s’explique principalement par la nécessité de recompléter la dotation de l'action 4 pour couvrir les engagements à passer en 2006 au titre de cette dernière action (en raison des règles de non report liées au passage en mode LOLF). Par ailleurs, en gestion, il a été nécessaire de lisser le montant des commandes pour rester en cohérence avec la ressource financière de l’action 2, telle qu'elle est prévue dans le cadre de la loi de programmation militaire (LPM). Cette baisse des engagements a porté sur toutes les catégories de coûts pour un impact physique limité à des décalages dans le temps.
+- **Note** : * Ces montants ne prennent pas en compte 139,850 M€ d’AE et 165,400 M€ de CP consommés sur l’action 4 au titre du MCO des matériels aériens de l’armée de terre mais incluent la consommation liée aux surcoûts OPEX à hauteur de 2,817 M€ en AE et en CP. La prise en compte des montants supra permettrait d’afficher les niveaux de consommation suivants : 793,985 M€ en AE et 820,829 M€ en CP, et permettrait de réduire les écarts entre consommation et prévision LFI. Entretien programmé des matériels (EPM) : En construction, la LFI (AE et CP) comprend l’ensemble des crédits EPM terrestre et aéronautique des forces terrestres. En gestion, des mouvements de crédits dédiés au maintien en condition des matériels aéronautiques ont été effectués des actions 2 et 3 vers l'action 4. La SIMMAD (Structure Intégrée du Maintien en condition des Matériels Aéronautiques du ministère de la Défense) dispose ainsi des ressources nécessaires dans le cadre de la gestion des marchés concernés. En autorisations d’engagement (AE), l’écart entre consommation et LFI s’explique principalement par la nécessité de recompléter la dotation de l'action 4 pour couvrir les engagements à passer en 2006 au titre de cette dernière action (en raison des règles de non report liées au passage en mode LOLF). Par ailleurs, en gestion, il a été nécessaire de lisser le montant des commandes pour rester en cohérence avec la ressource financière de l’action 2, telle qu'elle est prévue dans le cadre de la loi de programmation militaire (LPM). Cette baisse des engagements a porté sur toutes les catégories de coûts pour un impact physique limité à des décalages dans le temps.
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p134-t588 pages=134 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4569,10 +4327,8 @@ La justification des crédits ci-après développée est construite sur la base 
 <!-- p. 135 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 135 -->
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p135-t140 pages=135 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -4582,10 +4338,8 @@ DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM 
 
 Ces dépenses correspondent à des paiements effectués sur le titre 5 du fait d’erreurs d’imputation.
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p135-t272 pages=135 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart › Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4600,13 +4354,11 @@ DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 
 |  | Munitions | N.C | 0,559 | 0,339 |  |
 |  | Total | 193,836 | 193,836 | 205,080* | \+11,244 |
 
-* Ces montant incluent la consommation liée aux surcoûts OPEX à hauteur de 3,197 M€ en AE et en CP. En autorisations d’engagement (AE), l'écart entre LFI et consommation s'explique par le report sur 2006 d'AE affectées en 2005 qui n'avaient pas pu être engagées. Celles-ci ont permis de réaliser un niveau de commandes supérieur au montant de la LFI, pour les catégories de coût Fabrication et Munition. La catégorie de coût « fabrication » a bénéficié en particulier de commandes de citernes carburant et d'une contribution au renouvellement annuel du parc informatique. Ceci, en dépit d’un aménagement de 18 M€ d’AE au profit de l’action 4 qui a permis à l’armée de l’air de réaliser son plan d’engagement dans le domaine de l’entretien programmé des matériels aéronautiques. En catégorie de coût « Munitions », une commande du missile anti-char ERYX a été notifiée, par anticipation, fin décembre.
+- **Note** : * Ces montant incluent la consommation liée aux surcoûts OPEX à hauteur de 3,197 M€ en AE et en CP. En autorisations d’engagement (AE), l'écart entre LFI et consommation s'explique par le report sur 2006 d'AE affectées en 2005 qui n'avaient pas pu être engagées. Celles-ci ont permis de réaliser un niveau de commandes supérieur au montant de la LFI, pour les catégories de coût Fabrication et Munition. La catégorie de coût « fabrication » a bénéficié en particulier de commandes de citernes carburant et d'une contribution au renouvellement annuel du parc informatique. Ceci, en dépit d’un aménagement de 18 M€ d’AE au profit de l’action 4 qui a permis à l’armée de l’air de réaliser son plan d’engagement dans le domaine de l’entretien programmé des matériels aéronautiques. En catégorie de coût « Munitions », une commande du missile anti-char ERYX a été notifiée, par anticipation, fin décembre.
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p135-t610 pages=135 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4619,10 +4371,8 @@ La justification des crédits ci-après développée est construite sur la base 
 <!-- p. 136 -->
 <!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
-
 <!-- tableau id=p136-t135 pages=136 -->
-DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
+- **Titre** : DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -4638,23 +4388,19 @@ En complément de la LFI, la ressource du titre 6 HLPM a été impactée par :
 
 - Interventions : L’action 2, qui supportait initialement la seule quote-part française du fonctionnement de l'EUROFOR, supporte également l’ensemble des participations françaises aux états-majors internationaux (quartiers généraux des corps de réaction rapide (CRR) OTAN grec, espagnol, turc et français). La viabilité de ces structures constitue le critère clé de la participation de ces pays aux opérations de l’OTAN. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p136-t453 pages=136 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 2 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI | 0 | 1 243,62 | 1 243,62 | 0 | 990,83 | 990,83 |
 | Consommation | 0 | 883,36* | 883,36* | 0 | 863,33* | 863,33* |
 
-* Ces montants ne prennent pas en compte 139,850 M€  d’AE et 165,400 M€ de CP consommés sur l’action 4 au titre du MCO des matériels aériens de l’armée de terre mais incluent la consommation liée aux surcoûts OPEX à hauteur de 2,817 M€ en AE et en CP en titre 3 et à hauteur de 3,197 M€ en AE et en CP en titre 5.
+- **Note** : * Ces montants ne prennent pas en compte 139,850 M€ d’AE et 165,400 M€ de CP consommés sur l’action 4 au titre du MCO des matériels aériens de l’armée de terre mais incluent la consommation liée aux surcoûts OPEX à hauteur de 2,817 M€ en AE et en CP en titre 3 et à hauteur de 3,197 M€ en AE et en CP en titre 5.
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p136-t592 pages=136 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 2 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4662,10 +4408,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 7 730,29 | 934,69 | 8 664,98 | 7 730,29 | 881,63 | 8 611,92 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p136-t692 pages=136 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 2 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4676,10 +4420,8 @@ SYNTHÈSE LPM ET HLPM
 <!-- p. 137 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 137 -->
 
-### ACTION n° 03 : Préparation des forces navales
-
 <!-- tableau id=p137-t147 pages=137 -->
-ACTION n° 03 : Préparation des forces navales
+- **Titre** : ACTION n° 03 : Préparation des forces navales
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4689,10 +4431,8 @@ ACTION n° 03 : Préparation des forces navales
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p137-t299 pages=137 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4710,10 +4450,8 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 <!-- p. 138 -->
 <!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
-
 <!-- tableau id=p138-t135 pages=138 -->
-DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
 | Type de | prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI | Part dépenses OPEX |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4740,7 +4478,7 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 139 -->
 
 <!-- tableau id=p139-t139 pages=139 -->
-La dépense de fonctionnement de 210,50 M€ dans le tableau ci-dessus peut se décomposer de la manière suivante :
+- **Titre** : La dépense de fonctionnement de 210,50 M€ dans le tableau ci-dessus peut se décomposer de la manière suivante :
 
 | Type de dépense | Consommation | Part dépenses OPEX |
 | --- | --- | --- |
@@ -4827,10 +4565,8 @@ La dépense de fonctionnement de 210,50 M€ dans le tableau ci-dessus peut se d
 
 - Achat, location et entretien des matériels : 101,45 M€.
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
-
 <!-- tableau id=p141-t531 pages=141 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -4845,10 +4581,8 @@ Dépenses spécifiques :
 <!-- p. 142 -->
 <!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
-
 <!-- tableau id=p142-t136 pages=142 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart › Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4867,7 +4601,7 @@ DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3
 |  | Restructuration | N.C | 0,323 | 0,000 |  |
 |  | Total | 1056,493 | 1056,493 | 978,410* | -78,083 |
 
-* Ces montants ne prennent pas en compte 223,180 M€  d’AE et 209,400 M€ de CP consommés sur l’action 4 au titre du MCO des matériels aériens de la marine mais incluent la consommation liée aux surcoûts OPEX à hauteur de 10,874 M€ en AE et en CP. La prise en compte des montants supra permettrait d’afficher les niveaux de consommation suivants : 1104,379 M€ en AE et 1176,936 M€ en CP, et permettrait de réduire les écarts entre consommation et prévision LFI. Entretien programmé des matériels (EPM) : En construction, la LFI (AE et CP) comprend l’ensemble des crédits EPM naval et aéronautique des forces navales. En gestion, des mouvements de crédits dédiés au maintien en condition des matériels aéronautiques ont été effectués des actions 2 et 3 vers l'action 4. La SIMMAD (Structure Intégrée du Maintien en condition des Matériels Aéronautiques du ministère de la Défense) dispose ainsi des ressources nécessaires dans le cadre de la gestion des marchés concernés. En autorisations d’engagement (AE), la consommation* de l’entretien programmé des matériels (EPM) se répartit par domaine de la manière suivante :
+- **Note** : * Ces montants ne prennent pas en compte 223,180 M€ d’AE et 209,400 M€ de CP consommés sur l’action 4 au titre du MCO des matériels aériens de la marine mais incluent la consommation liée aux surcoûts OPEX à hauteur de 10,874 M€ en AE et en CP. La prise en compte des montants supra permettrait d’afficher les niveaux de consommation suivants : 1104,379 M€ en AE et 1176,936 M€ en CP, et permettrait de réduire les écarts entre consommation et prévision LFI. Entretien programmé des matériels (EPM) : En construction, la LFI (AE et CP) comprend l’ensemble des crédits EPM naval et aéronautique des forces navales. En gestion, des mouvements de crédits dédiés au maintien en condition des matériels aéronautiques ont été effectués des actions 2 et 3 vers l'action 4. La SIMMAD (Structure Intégrée du Maintien en condition des Matériels Aéronautiques du ministère de la Défense) dispose ainsi des ressources nécessaires dans le cadre de la gestion des marchés concernés. En autorisations d’engagement (AE), la consommation* de l’entretien programmé des matériels (EPM) se répartit par domaine de la manière suivante :
 <!-- /tableau -->
 
 - composante aéronautique : 314,289 M€ ;
@@ -4893,10 +4627,8 @@ DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3
 <!-- p. 143 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 143 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p143-t150 pages=143 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4907,10 +4639,8 @@ DÉPENSES D’INVESTISSEMENT
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p143-t298 pages=143 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation |  | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4923,10 +4653,8 @@ DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM 
 
 3,6 M€ ont été comptabilisés à tort en investissement. Il s’agit de dépenses de logiciels acquis et créés en interne, le mobilier, le matériel informatique appartenant à l'État, le matériel d'impression et de reprographie appartenant à l'État, etc. S'agissant des télécommunications, les justifications présentées dans le § « dépenses de fonctionnement » intègrent ces dépenses.
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p143-t498 pages=143 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Écart › Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -4953,23 +4681,19 @@ En autorisations d’engagement (AE), l’écart entre la consommation et la LFI
 
 ### COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p144-t174 pages=144 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 3 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI | 0 | 1 332,70 | 1 332,70 | 0 | 1 175,89 | 1 175,89 |
 | Consommation | 0 | 1 017,50* | 1 017,50* | 0 | 1 102,39* | 1 102,39* |
 
-* Ces montants ne prennent pas en compte 223,180 M€  d’AE et 209,400 M€ de CP consommés sur l’action 4 au titre du MCO des matériels aériens de la marine mais incluent la consommation liée aux surcoûts OPEX à hauteur de 10,874 M€ en AE et en CP.
+- **Note** : * Ces montants ne prennent pas en compte 223,180 M€ d’AE et 209,400 M€ de CP consommés sur l’action 4 au titre du MCO des matériels aériens de la marine mais incluent la consommation liée aux surcoûts OPEX à hauteur de 10,874 M€ en AE et en CP.
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p144-t308 pages=144 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 3 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4977,10 +4701,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 2 777,99 | 521,32 | 3 299,31 | 2 777,99 | 467,20 | 3 245,19 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p144-t408 pages=144 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 3 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4988,10 +4710,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 1 017,50* | 3 299,31 | 4 316,81 | 1 102,39* | 3 245,19 | 4 347,58 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Préparation des forces aériennes
-
 <!-- tableau id=p144-t539 pages=144 -->
-ACTION n° 04 : Préparation des forces aériennes
+- **Titre** : ACTION n° 04 : Préparation des forces aériennes
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5001,10 +4721,8 @@ ACTION n° 04 : Préparation des forces aériennes
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p144-t691 pages=144 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5051,7 +4769,7 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 <!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p146-t139 pages=146 -->
-La dépense de 307,88 M€ dans le tableau ci-dessus peut se décomposer de la manière suivante :
+- **Titre** : La dépense de 307,88 M€ dans le tableau ci-dessus peut se décomposer de la manière suivante :
 
 | Type de dépense | Consommation | Part dépenses OPEX |
 | --- | --- | --- |
@@ -5187,10 +4905,8 @@ Cette catégorie de coûts couvre notamment les dépenses liées au recrutement.
 
 - Fonctionnement résiduel : 14,04 M€.
 
-### DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
-
 <!-- tableau id=p150-t253 pages=150 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -5205,7 +4921,7 @@ DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3
 |  | Munitions | N.C | 16,823 | 29,094 |  |
 |  | Total | 1054,709 | 1054,709 | 1 494,408* | \+439,699 |
 
-* Ces montants incluent  139,850 M€ d’AE et 165,400 M€ de CP consommés au profit de l’armée de terre (action 2) et 223,180 M€  d’AE et 209,400 M€ de CP consommés au profit de la marine (action 3) par la SIMMAD (Structure Intégrée du Maintien en condition opérationnelle des Matériels Aéronautiques de la Défense) au sein de l’action 4 au titre du MCO de leurs matériels aériens respectifs. Par ailleurs, ces montants incluent la consommation liée aux surcoûts OPEX à hauteur de 11,754 M€ en AE et en CP. En revanche, budgétairement, les crédits afférents ont été ouverts en LFI au sein de chaque action d'armée (2,3 et 4). En autorisations d’engagement (AE), le montant des engagements nets réalisés est de 1040,63 M€* pour un engagement brut de 1220 M€ qui inclut 180M€ de retraits d’engagement (dont 26,245 M€ de part étrangère en Fabrication – sur l’opération FRUGAL). * Montant net du MCO des matériels aériens des autres armées. Les engagements relatifs à l’EPM ont principalement été destinés à :
+- **Note** : * Ces montants incluent 139,850 M€ d’AE et 165,400 M€ de CP consommés au profit de l’armée de terre (action 2) et 223,180 M€ d’AE et 209,400 M€ de CP consommés au profit de la marine (action 3) par la SIMMAD (Structure Intégrée du Maintien en condition opérationnelle des Matériels Aéronautiques de la Défense) au sein de l’action 4 au titre du MCO de leurs matériels aériens respectifs. Par ailleurs, ces montants incluent la consommation liée aux surcoûts OPEX à hauteur de 11,754 M€ en AE et en CP. En revanche, budgétairement, les crédits afférents ont été ouverts en LFI au sein de chaque action d'armée (2,3 et 4). En autorisations d’engagement (AE), le montant des engagements nets réalisés est de 1040,63 M€* pour un engagement brut de 1220 M€ qui inclut 180M€ de retraits d’engagement (dont 26,245 M€ de part étrangère en Fabrication – sur l’opération FRUGAL). * Montant net du MCO des matériels aériens des autres armées. Les engagements relatifs à l’EPM ont principalement été destinés à :
 <!-- /tableau -->
 
 - des rechanges pour moteurs d’aéronefs, pour avions, pour matériels spécifiques … - des prestations de maintenance d’aéronefs (SMA, Air France, …) - des prestations de maintenance d’équipements (radars, nacelles aéroportées, …) - des prestations de maintenance de missiles air/air. La ventilation par grandes catégories a été notamment :
@@ -5248,10 +4964,8 @@ DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3
 <!-- p. 152 -->
 <!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p152-t150 pages=152 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5259,10 +4973,8 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations incorporelles de l’Etat |  | 516 769 |  | 2 842 094 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p152-t279 pages=152 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -5272,10 +4984,8 @@ DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM 
 
 Compte tenu de leur faible montant au regard de la dépense totale, la justification des dépenses d’investissement a été intégrée à celle des dépenses de fonctionnement (cf. § « dépenses de fonctionnement » ci-dessus).
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p152-t411 pages=152 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart › Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -5304,23 +5014,19 @@ En autorisations d’engagement (AE), le montant des engagements nets réalisés
 
 -une annulation de 0,4 M€ au titre du décret 954 du 01/08/06 portant ouverture et annulation de crédits à titre d’avance. En crédits de paiement (CP), pour l'Entretien Programmé du Matériel, les derniers paiements sont intervenus sur les engagements antérieurs à 2006. L’écart entre la consommation et la LFI s’élève à –14,912 M€. Il s’explique principalement par : 1- des reports de crédits 2005 de 3 M€. 2- les déductions suivantes : - un transfert de 2,35 M€  au profit du BOP SEA au titre des paiements du marché « citernes et acquisition de systèmes d’avitaillement hélicoptères » ; - un mouvement de gestion de 12,6 M€ du titre 5 vers le titre 3. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p153-t353 pages=153 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 4 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI | 0 | 974,55 | 974,55 | 0 | 1 131,70 | 1 131,70 |
 | Consommation | 0 | 1 460,50* | 1 460,50* | 0 | 1 556,49* | 1 556,49* |
 
-* Ces montants incluent  139,850 M€ d’AE et 165,400 M€ de CP consommés au profit de l’armée de terre (action 2) et 223,180 M€  d’AE et 209,400 M€ de CP consommés au profit de la marine (action 3) par la SIMMAD (Structure Intégrée du Maintien en condition opérationnelle des Matériels Aéronautiques de la Défense) au sein de l’action 4 au titre du MCO de leurs matériels aériens respectifs. Par ailleurs, ces montants incluent la consommation liée aux surcoûts OPEX à hauteur de 11,754 M€ en AE et en CP. En revanche, budgétairement, les crédits afférents ont été ouverts en LFI au sein de chaque action d'armée (2,3 et 4).
+- **Note** : * Ces montants incluent 139,850 M€ d’AE et 165,400 M€ de CP consommés au profit de l’armée de terre (action 2) et 223,180 M€ d’AE et 209,400 M€ de CP consommés au profit de la marine (action 3) par la SIMMAD (Structure Intégrée du Maintien en condition opérationnelle des Matériels Aéronautiques de la Défense) au sein de l’action 4 au titre du MCO de leurs matériels aériens respectifs. Par ailleurs, ces montants incluent la consommation liée aux surcoûts OPEX à hauteur de 11,754 M€ en AE et en CP. En revanche, budgétairement, les crédits afférents ont été ouverts en LFI au sein de chaque action d'armée (2,3 et 4).
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p153-t501 pages=153 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 4 | Titre 2 | AE (en M€) Hors T2 | Total | Titre 2 | CP (en M€) Hors T2 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5328,10 +5034,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 3 276,12 | 751,00 | 4 027,12 | 3 276,12 | 658,46 | 3 934,58 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p153-t601 pages=153 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 4 | LPM | AE (en M€) HLPM | TOTAL | LPM | CP (en M€) HLPM | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5339,10 +5043,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 1 460,50 | 4 027,12 | 5 487,62 | 1 556,49 | 3 934,58 | 5 491,07 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Logistique interarmées
-
 <!-- tableau id=p153-t720 pages=153 -->
-ACTION n° 05 : Logistique interarmées
+- **Titre** : ACTION n° 05 : Logistique interarmées
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5353,10 +5055,8 @@ ACTION n° 05 : Logistique interarmées
 <!-- p. 154 -->
 <!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p154-t150 pages=154 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5365,10 +5065,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 230 150 150 |  | 230 150 150 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p154-t278 pages=154 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5407,7 +5105,7 @@ Compte tenu des difficultés d’imputation rencontrées au cours de la gestion 
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 155 -->
 
 <!-- tableau id=p155-t151 pages=155 -->
-Les dépenses de fonctionnement (imputées au titre 3) relatives au SSA s’élèvent à 220,75 M€ et sont analysées dans les tableaux suivants.
+- **Titre** : Les dépenses de fonctionnement (imputées au titre 3) relatives au SSA s’élèvent à 220,75 M€ et sont analysées dans les tableaux suivants.
 
 | Type de prestation |  | PLF | Prévision LFI | Consommation | Écart consommation/LFI | Part dépenses OPEX |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5521,7 +5219,7 @@ Les dépenses d’énergie concernent en grande partie l’activité hospitaliè
 <!-- /tableau -->
 
 <!-- tableau id=p157-t590 pages=157 -->
-Le poste « achat, location et entretien des matériels » est principalement relatif aux matériels biomédicaux en hôpital et dans les formations sanitaires de campagne. Dépenses spécifiques :
+- **Titre** : Le poste « achat, location et entretien des matériels » est principalement relatif aux matériels biomédicaux en hôpital et dans les formations sanitaires de campagne. Dépenses spécifiques :
 
 |  | Catégorie de coûts | Consommation |
 | --- | --- | --- |
@@ -5540,10 +5238,8 @@ La justification des crédits ci-après développée est construite sur la base 
 <!-- p. 158 -->
 <!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p158-t135 pages=158 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -5561,10 +5257,8 @@ En complément de la LFI, la ressource du titre 5 HLPM a été impactée par :
 
 - des mouvements internes au programme (- 13,5 M€). La ressource totale de l’action 3 s’élève par conséquent à 5,08 M€, soit une augmentation de 2,84 M€ par rapport à la LFI. Par ailleurs, le report de crédits 2006 sur 2007 est de 1,06 M€. Les dépenses exécutées en entretien immobilier et autres en titre 5 hors LPM correspondent aux dépenses auparavant inscrites en titre 3 et enregistrées dorénavant comptablement en investissement (classe 2 « immobilisations »). A l’image du titre 3 précédemment exposé, l’écart « consommation/LFI » correspond aux dépenses financées sur crédits de cessions, pour l’activité du SSA. Les coûts liés aux infrastructures concernent principalement les grandes implantions hospitalières du SSA, de recherche, d’enseignement ou de ravitaillement, entre lesquelles on constate de grandes disparités qualitatives d’infrastructure et de besoins. En particulier les besoins hospitaliers encadrés par des normes de santé publique sont très importants et représentent 80 % de l’enveloppe. Le SSA se conforme aux règles comptables en vigueur dans la défense et dans la santé publique, dans le but de pouvoir s’adapter au système commun de la tarification à l’activité. En particulier l’amortissement des matériels d’un coût unitaire supérieur à 600 € (critère santé publique) impose de traiter ce type d’achat comme de l’investissement. Tous les achats isolés de matériels, en particulier dans le domaine médical, entre 600 € et 18 000 € sont ainsi traités dans cette catégorie de coûts, ce qui explique le différentiel constaté.
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p158-t582 pages=158 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -5683,17 +5377,15 @@ Ces dépenses ont permis de mener environ 200 études de 3 types différents sur
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p163-t301 pages=163 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 | AE (en M€) | Fabrication | N.C. | 14,183 | 40,290* | \+26,107 |
 | CP (en M€) | Fabrication | N.C. | 16,232 | 15,695* | -0,537 |
 
-* Ces montant incluent la consommation liée aux surcoûts OPEX à hauteur de 0,332 M€ en AE et en CP. En autorisations d’engagement (AE), l’écart en exécution correspond à une ressource complémentaire en AE de 4,5 M€ provenant de l'action 4 pour la réalisation de remorques citernes, ainsi qu'à la reprise comptable sur des AE d'engagements antérieurs, compte tenu du changement de procédure (passage en gestion centralisée au 1/1/2006). Ces opérations concernaient les marchés pluriannuels suivants : 1- Renouvellement du parc des tracteurs routiers et des citernes pétrolières, dans le cadre du contrat opérationnel du SEA, soit notamment 50 semi-remorques citernes 30 m3, 10 camions citernes polyvalents de 10 m3, 32 camions citernes polyvalents de 3.5 m3 et 1 laboratoire projetable d’analyse des carburants. 2- Remplacement de matériels majeurs en approvisionnement, dont le renouvellement du matériel incendie des dépôts du service, l'approvisionnement du matériel de servitude des dépôts du service et l'approvisionnement des matériels d’analyse du laboratoire du SEA. 3- Maintenance / reconstruction de matériels, véhicules et wagons-réservoirs, concernant notamment les avitailleurs projetables de moyenne capacité. SOUS-ACTION n° 83 : Soutiens complémentaires
+- **Note** : * Ces montant incluent la consommation liée aux surcoûts OPEX à hauteur de 0,332 M€ en AE et en CP. En autorisations d’engagement (AE), l’écart en exécution correspond à une ressource complémentaire en AE de 4,5 M€ provenant de l'action 4 pour la réalisation de remorques citernes, ainsi qu'à la reprise comptable sur des AE d'engagements antérieurs, compte tenu du changement de procédure (passage en gestion centralisée au 1/1/2006). Ces opérations concernaient les marchés pluriannuels suivants : 1- Renouvellement du parc des tracteurs routiers et des citernes pétrolières, dans le cadre du contrat opérationnel du SEA, soit notamment 50 semi-remorques citernes 30 m3, 10 camions citernes polyvalents de 10 m3, 32 camions citernes polyvalents de 3.5 m3 et 1 laboratoire projetable d’analyse des carburants. 2- Remplacement de matériels majeurs en approvisionnement, dont le renouvellement du matériel incendie des dépôts du service, l'approvisionnement du matériel de servitude des dépôts du service et l'approvisionnement des matériels d’analyse du laboratoire du SEA. 3- Maintenance / reconstruction de matériels, véhicules et wagons-réservoirs, concernant notamment les avitailleurs projetables de moyenne capacité. SOUS-ACTION n° 83 : Soutiens complémentaires
 <!-- /tableau -->
 
 ### DÉPENSES DE FONCTIONNEMENT
@@ -5708,7 +5400,7 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 <!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p164-t151 pages=164 -->
-Les dépenses de fonctionnement (imputées au titre 3) relatives aux soutiens complémentaires s’élèvent à 28,04 M€ et sont analysées dans le tableau suivant.
+- **Titre** : Les dépenses de fonctionnement (imputées au titre 3) relatives aux soutiens complémentaires s’élèvent à 28,04 M€ et sont analysées dans le tableau suivant.
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -5753,10 +5445,8 @@ Les commentaires suivants portent sur une dépense totale de 28,05 M€ (28,04 M
 
 - Achat, location et entretien des matériels : 2,6 M€. Subventions, interventions, études et frais de contentieux : 1,9 M€ sont consacrés aux études réalisées par les organismes dépendant de cette sous-action. Divers : 0,1 M€.
 
-### DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
-
 <!-- tableau id=p165-t417 pages=165 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Écart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -5774,10 +5464,8 @@ Entretien programmé des matériels : Les crédits consommés dans ce domaine co
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p165-t694 pages=165 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -5790,10 +5478,8 @@ Les dépenses de la sous-action 83 imputées au titre 5 HLPM résultent d'erreur
 <!-- p. 166 -->
 <!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p166-t135 pages=166 -->
-DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -5803,23 +5489,19 @@ DÉPENSES D’INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 
 
 Ces dépenses correspondent à la réalisation d'ameublement et de véhicules au profit des OVIA (organismes à vocation interarmées), ainsi qu'à la production de données géographiques (droits IGN, licences, …). L'écart négatif entre la LFI et l'exécution en AE/CP provient essentiellement dune erreur d'imputation qui n'a pas pu être régularisée en 2006. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p166-t363 pages=166 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 5 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI | 0 | 65,31 | 65,31 | 0 | 76,55 | 76,55 |
 | Consommation | 0 | 141,81* | 141,81* | 0 | 78,30* | 78,30* |
 
-* Ces montant incluent la consommation liée aux surcoûts OPEX à hauteur de 0,332 M€ en AE et en CP.
+- **Note** : * Ces montant incluent la consommation liée aux surcoûts OPEX à hauteur de 0,332 M€ en AE et en CP.
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p166-t495 pages=166 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 5 |  | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5837,10 +5519,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | › | Consommation | 1 186,51 | 311,38 | 1 497,89 | 1 186,51 | 285,88 | 1 472,39 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p166-t673 pages=166 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 5 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5851,10 +5531,8 @@ SYNTHÈSE LPM ET HLPM
 <!-- p. 167 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 167 -->
 
-### ACTION n° 06 : Surcoûts liés aux opérations extérieures
-
 <!-- tableau id=p167-t147 pages=167 -->
-ACTION n° 06 : Surcoûts liés aux opérations extérieures
+- **Titre** : ACTION n° 06 : Surcoûts liés aux opérations extérieures
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5864,10 +5542,8 @@ ACTION n° 06 : Surcoûts liés aux opérations extérieures
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p167-t299 pages=167 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5878,10 +5554,8 @@ La justification des crédits ci-après développée est construite sur la base 
 
 ### DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM)
 
-#### Dépenses OPEX imputées sur l’action 6
-
 <!-- tableau id=p167-t454 pages=167 -->
-Dépenses OPEX imputées sur l’action 6
+- **Titre** : Dépenses OPEX imputées sur l’action 6
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -6018,17 +5692,15 @@ Ainsi, en complément des crédits ouverts par le décret d’avance, 26,59 M€
 | Total |  | 1 426 516 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
-
 <!-- tableau id=p169-t727 pages=169 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 | AE (en M€) | Surcoûts liés aux opérations extérieures | N.C. | 0,000 | 0,000* |  |
 | CP (en M€) | Surcoûts liés aux opérations extérieures | N.C. | 0,000 | 0,000* |  |
 
-* Ces montants ne prennent pas en compte les surcoûts OPEX relatifs à chaque armée : 2,817 M€ d’AE et de CP pour l’armée de terre (action 2) ; 10,874 M€ d’AE et de CP pour la marine (action 3) ; 11,754 M€ d’AE et de CP pour l’armée de l’air (action 4).
+- **Note** : * Ces montants ne prennent pas en compte les surcoûts OPEX relatifs à chaque armée : 2,817 M€ d’AE et de CP pour l’armée de terre (action 2) ; 10,874 M€ d’AE et de CP pour la marine (action 3) ; 11,754 M€ d’AE et de CP pour l’armée de l’air (action 4).
 <!-- /tableau -->
 
 <!-- p. 170 -->
@@ -6040,27 +5712,23 @@ Dans le cadre des OPEX, les armées ont consacré 25,445 M€ de crédits destin
 
 - l’Afghanistan : 10,6 M€ - le Tchad : 6,1 M€ - le Liban : 4,4 M€ - la Côte d’Ivoire : 1,6 M€
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p170-t368 pages=170 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat |  | 425 122 |  | 298 |
 <!-- /tableau -->
 
-### Dépenses d’investissement relevant du périmètre financier de la LPM (titre 5 LPM)
-
 <!-- tableau id=p170-t462 pages=170 -->
-Dépenses d’investissement relevant du périmètre financier de la LPM (titre 5 LPM)
+- **Titre** : Dépenses d’investissement relevant du périmètre financier de la LPM (titre 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Ecart Consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 | AE (en M€) | Surcoûts liés aux opérations extérieures | N.C. | 0,000 | 0,000* |  |
 | CP (en M€) | Surcoûts liés aux opérations extérieures | N.C. | 0,000 | 0,000* |  |
 
-* Ces montants ne prennent pas en compte les surcoûts OPEX suivants : 3,196 M€ d’AE et de CP pour l’armée de terre (action 2) ; 0,332 M€ d’AE et de CP pour le service des essences des armées (action 5). Les crédits relevant du titre 5 et identifiés comme surcoûts OPEX comprennent :
+- **Note** : * Ces montants ne prennent pas en compte les surcoûts OPEX suivants : 3,196 M€ d’AE et de CP pour l’armée de terre (action 2) ; 0,332 M€ d’AE et de CP pour le service des essences des armées (action 5). Les crédits relevant du titre 5 et identifiés comme surcoûts OPEX comprennent :
 <!-- /tableau -->
 
 - les fabrications de matériels spécifiques aux théâtres d’opérations pour : 0,580 M€
@@ -6078,23 +5746,19 @@ Dépenses d’investissement relevant du périmètre financier de la LPM (titre 
 
 ### COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p171-t174 pages=171 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 6 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI |  | 0,00 | 0,00 |  | 0,00 | 0,00 |
 | Consommation |  | 0,00* | 0,00* |  | 0,00* | 0,00* |
 
-* Ces montants ne prennent pas en compte les surcoûts OPEX relatifs à chaque armée : 2,817 M€ d’AE et de CP pour l’armée de terre (action 2) ; 10,874 M€ d’AE et de CP pour la marine (action 3)  et 11,754 M€ d’AE et de CP pour l’armée de l’air (action 4) en titre 3 ainsi que 3,196 M€ d’AE et de CP pour l’armée de terre (action 2)  et 0,332 M€ d’AE et de CP pour le service des essences des armées (action 5) en titre 5.
+- **Note** : * Ces montants ne prennent pas en compte les surcoûts OPEX relatifs à chaque armée : 2,817 M€ d’AE et de CP pour l’armée de terre (action 2) ; 10,874 M€ d’AE et de CP pour la marine (action 3) et 11,754 M€ d’AE et de CP pour l’armée de l’air (action 4) en titre 3 ainsi que 3,196 M€ d’AE et de CP pour l’armée de terre (action 2) et 0,332 M€ d’AE et de CP pour le service des essences des armées (action 5) en titre 5.
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p171-t313 pages=171 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 6 | Titre 2 | AE (en M€) Hors T2 | Total | Titre 2 | CP (en M€) Hors T2 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6102,10 +5766,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 219,51 | 130,71 | 350,22 | 219,51 | 128,67 | 348,18 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p171-t413 pages=171 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 6 | LPM | AE (en M€) HLPM | TOTAL | LPM | CP (en M€) HLPM | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6113,10 +5775,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 0,00 | 350,22 | 350,22 | 0,00 | 348,18 | 348,18 |
 <!-- /tableau -->
 
-### ACTION n° 07 : Surcoûts liés aux opérations intérieures
-
 <!-- tableau id=p171-t541 pages=171 -->
-ACTION n° 07 : Surcoûts liés aux opérations intérieures
+- **Titre** : ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6126,10 +5786,8 @@ ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p171-t692 pages=171 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6139,10 +5797,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 172 -->
 <!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### Dépenses de fonctionnement ne relevant pas du périmètre financier de la LPM (titre 3 HLPM)
-
 <!-- tableau id=p172-t139 pages=172 -->
-Dépenses de fonctionnement ne relevant pas du périmètre financier de la LPM (titre 3 HLPM)
+- **Titre** : Dépenses de fonctionnement ne relevant pas du périmètre financier de la LPM (titre 3 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -6157,10 +5813,8 @@ Ces dépenses correspondent à des surcoûts OPEX en matière d’alimentation s
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p173-t221 pages=173 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6170,10 +5824,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 9 339 000 | 9 090 000 | 10 274 441 | 9 931 330 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p173-t396 pages=173 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -6182,10 +5834,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETP) rémunérés par les opérateurs (hors plafond d’emplois du ministère) |  | 2 | 2 |
 <!-- /tableau -->
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p173-t530 pages=173 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Prévision › Rémunérés par le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6277,10 +5927,8 @@ RECHERCHE DANS LE DOMAINE DE L’ENERGIE
 <!-- p. 175 -->
 <!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 178 Préparation et emploi des forces 175 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p175-t147 pages=175 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -6451,10 +6099,8 @@ Le programme « Soutien de la politique de la défense » regroupe les fonctions
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p182-t254 pages=182 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6480,10 +6126,8 @@ Le programme « Soutien de la politique de la défense » regroupe les fonctions
 <!-- p. 183 -->
 <!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 212 Soutien de la politique de la défense 183 -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p183-t254 pages=183 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6519,10 +6163,8 @@ Total
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p184-t255 pages=184 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6539,10 +6181,8 @@ Total
 | Totaux |  | 794 669 866 | 915 296 814 | 987 780 698 | 22 727 275 | 2 720 474 653 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p184-t501 pages=184 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6583,10 +6223,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 186 -->
 <!-- entete-page: 186 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p186-t237 pages=186 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6613,10 +6251,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p186-t668 pages=186 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6630,10 +6266,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p187-t274 pages=187 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6646,20 +6280,16 @@ DÉCRETS DE TRANSFERT
 | 05/12/2006 |  | 1 200 000 |  | 1 200 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p187-t441 pages=187 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 | 10 000 000 |  | 10 000 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p187-t537 pages=187 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6669,10 +6299,8 @@ DÉCRETS D’AVANCE
 | 06/12/2006 |  |  |  |  | 107 000 000 |  | 107 000 000 |  |
 <!-- /tableau -->
 
-### DÉCRETS D’ANNULATION
-
 <!-- tableau id=p187-t668 pages=187 -->
-DÉCRETS D’ANNULATION
+- **Titre** : DÉCRETS D’ANNULATION
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6682,10 +6310,8 @@ DÉCRETS D’ANNULATION
 <!-- p. 188 -->
 <!-- entete-page: 188 Soutien de la politique de la défense Programme n° 212 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### ARRÊTÉS DE REPORT
-
 <!-- tableau id=p188-t137 pages=188 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6693,10 +6319,8 @@ ARRÊTÉS DE REPORT
 | 31/03/2006 |  | 7 753 299 |  | 318 560 066 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p188-t245 pages=188 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6724,10 +6348,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | 19/04/2007 | 0 | 5 231 | 0 | 5 231 |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p188-t592 pages=188 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6739,10 +6361,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p189-t236 pages=189 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -6829,10 +6449,8 @@ Commentaires techniques : Indicateur PLF 2006 non disponible et abandonné en 20
 
 Objectif rattaché à l’action n° 03 : Gestion centrale.
 
-### INDICATEUR 2.1 : Proportion des décrets, dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
-
 <!-- tableau id=p191-t475 pages=191 -->
-INDICATEUR 2.1 : Proportion des décrets, dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
+- **Titre** : INDICATEUR 2.1 : Proportion des décrets, dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6851,10 +6469,8 @@ Le calendrier des consultations relatives à l'élaboration des décrets peut su
 
 Objectif rattaché à l’action n° 04 : Politique immobilière.
 
-### INDICATEUR 3.1 : Pourcentage de dépassement de la durée prévisionnelle des projets d’infrastructure
-
 <!-- tableau id=p192-t480 pages=192 -->
-INDICATEUR 3.1 : Pourcentage de dépassement de la durée prévisionnelle des projets d’infrastructure
+- **Titre** : INDICATEUR 3.1 : Pourcentage de dépassement de la durée prévisionnelle des projets d’infrastructure
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | ND Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6863,10 +6479,8 @@ INDICATEUR 3.1 : Pourcentage de dépassement de la durée prévisionnelle des pr
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Le périmètre de l'indicateur recouvre l'ensemble des opérations de plus d'un million d'euros terminées dans l'année considérée. L'indicateur mesure la moyenne, pour l'ensemble de ces opérations, du rapport entre le délai final constaté lors de la livraison de l'ouvrage et le délai qui était prévu au stade de conception de l'opération. Le respect, du délai objectif accepté en amont par le maître d'ouvrage est une condition essentielle de stabilité et de fiabilité de la programmation pluriannuelle des investissements. Cet Indicateur a été créé en 2006, ce qui explique l’absence de cible pour 2006. L'Indicateur apparaît dans le PAP 2007 sous le libellé « Taux d'évolution de la durée prévisionnelle des opérations d'infrastructure ». La cible a été fixée à 20% en cohérence avec les objectifs imposés aux prestataires en maîtrise  d'œuvre privée et calculés par rapport à l'avant projet définitif. Pour le ministère, la référence se situe au stade de la conception, donc bien en amont de l'avant projet définitif. La cible fixée au ministère (service d’infrastructure de la défense et attributaires) intègre cette part de risque supplémentaire.
 
-### INDICATEUR 3.2 : Pourcentage de dépassement du coût initial des projets d’infrastructure
-
 <!-- tableau id=p192-t700 pages=192 -->
-INDICATEUR 3.2 : Pourcentage de dépassement du coût initial des projets d’infrastructure
+- **Titre** : INDICATEUR 3.2 : Pourcentage de dépassement du coût initial des projets d’infrastructure
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | ND Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6880,10 +6494,8 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Le périmètre d
 
 Le respect du coût objectif accepté en amont par le maître d'ouvrage est une condition essentielle de stabilité et de fiabilité de la programmation pluriannuelle, de la pertinence du processus de choix des investissements, et de la capacité de la fonction immobilière à répondre aux besoins sous contrainte budgétaire. Cet indicateur a été créé en 2006, ce qui explique l'absence de cible pour 2006. Il apparaît au PAP 2007 sous le libellé « Taux d'évolution du coût initial des opérations d'infrastructure ». La cible a été fixée à 20% en cohérence avec les objectifs imposés aux prestataires en maîtrise d'œuvre privée et calculés par rapport à l'avant projet définitif. Pour le ministère, la référence se situe au stade de la conception, donc bien en amont de l'avant projet définitif. La cible fixée au ministère (service d’infrastructure de la défense et attributaires) intègre cette part de risque supplémentaire.
 
-### INDICATEUR 3.3 : Coût du mètre carré construit et rénové
-
 <!-- tableau id=p193-t229 pages=193 -->
-INDICATEUR 3.3 : Coût du mètre carré construit et rénové
+- **Titre** : INDICATEUR 3.3 : Coût du mètre carré construit et rénové
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | ND Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6892,10 +6504,8 @@ INDICATEUR 3.3 : Coût du mètre carré construit et rénové
 
 Commentaires techniques : Indicateur PLF 2006 non disponible et abandonné en 2007
 
-### INDICATEUR 3.4 : Coût d’intervention du service d’infrastructure
-
 <!-- tableau id=p193-t356 pages=193 -->
-INDICATEUR 3.4 : Coût d’intervention du service d’infrastructure
+- **Titre** : INDICATEUR 3.4 : Coût d’intervention du service d’infrastructure
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | ND Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6904,10 +6514,8 @@ INDICATEUR 3.4 : Coût d’intervention du service d’infrastructure
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 L'indicateur a été créé en 2006, ce qui explique l'absence de cible pour 2006. Il apparaît dans le PAP 2007 avec une cible à 23%. Cet indicateur mesure la part des rémunérations et charges sociales (RCS) et du fonctionnement du service d'infrastructure de la défense (hors charges de personnels et de fonctionnement liées aux travaux d'entretien effectués par du personnel en régie) par rapport à l'ensemble des dépenses immobilières mandatées par la service d’infrastructure de la défense (SID) au titre des opérations d'infrastructures de la défense. Le dénominateur regroupe des dépenses d'investissement et de fonctionnement.
 
-### INDICATEUR 3.5 : Taux de vacance moyen des logements par armée
-
 <!-- tableau id=p193-t529 pages=193 -->
-INDICATEUR 3.5 : Taux de vacance moyen des logements par armée
+- **Titre** : INDICATEUR 3.5 : Taux de vacance moyen des logements par armée
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | ND Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6929,10 +6537,8 @@ Commentaires techniques : Indicateur PLF 2006 non disponible et abandonné en 20
 <!-- p. 194 -->
 <!-- entete-page: 194 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-### INDICATEUR 3.7 : Coût total (maintenance/exploitation/location) du mètre carré loué
-
 <!-- tableau id=p194-t154 pages=194 -->
-INDICATEUR 3.7 : Coût total (maintenance/exploitation/location) du mètre carré loué
+- **Titre** : INDICATEUR 3.7 : Coût total (maintenance/exploitation/location) du mètre carré loué
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | ND Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6941,10 +6547,8 @@ INDICATEUR 3.7 : Coût total (maintenance/exploitation/location) du mètre carr�
 
 Commentaires techniques : indicateur PLF 2006 non disponible et abandonné en 2007.
 
-### INDICATEUR 3.8 : Taux moyen de réalisation des exigences techniques pour les opérations d’infrastructure (hors logement) : exigences techniques réalisées/exigences techniques spécifiées
-
 <!-- tableau id=p194-t313 pages=194 -->
-INDICATEUR 3.8 : Taux moyen de réalisation des exigences techniques pour les opérations d’infrastructure (hors logement) : exigences techniques réalisées/exigences techniques spécifiées
+- **Titre** : INDICATEUR 3.8 : Taux moyen de réalisation des exigences techniques pour les opérations d’infrastructure (hors logement) : exigences techniques réalisées/exigences techniques spécifiées
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | ND Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6968,10 +6572,8 @@ Ce taux recouvre l'ensemble des prestations du service d'infrastructure de la d�
 
 Objectif rattaché à l’action n° 05 : Systèmes d’information, d’administration et de gestion.
 
-### INDICATEUR 4.1 : Part du budget annuel des projets de système d’information et de gestion allouée à des projets concernant au moins trois grands organismes subordonnés au ministre.
-
 <!-- tableau id=p195-t370 pages=195 -->
-INDICATEUR 4.1 : Part du budget annuel des projets de système d’information et de gestion allouée à des projets concernant au moins trois grands organismes subordonnés au ministre.
+- **Titre** : INDICATEUR 4.1 : Part du budget annuel des projets de système d’information et de gestion allouée à des projets concernant au moins trois grands organismes subordonnés au ministre.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6980,10 +6582,8 @@ INDICATEUR 4.1 : Part du budget annuel des projets de système d’information e
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Il s'agit de mesurer les engagements réalisés sur le titre 5 dans l'année considérée relatifs aux projets qui concernent au moins trois grands subordonnés (états-majors, délégation générale pour l'armement, secrétariat général pour l'administration, direction générale de la gendarmerie nationale, direction interarmées des réseaux d'infrastructure et des systèmes d'information, direction centrale du service de santé des armées, direction centrale du service des essences des armées…) par rapport au budget total d'investissement de l'année. Les données proviennent de l'observatoire des SIAG (OSIAG), outil de gestion de portefeuille d'applications informatiques. Ces données sont fiabilisées par un examen systématique des projets informatiques. De plus, ces données financières sont vérifiées trimestriellement lors des dialogues de gestion avec les unités opérationnelles et par la consultation du système Accord pour les dépenses exécutées en central.
 
-### INDICATEUR 4.2 : Pourcentage de dépassement du coût initial des projets.
-
 <!-- tableau id=p195-t562 pages=195 -->
-INDICATEUR 4.2 : Pourcentage de dépassement du coût initial des projets.
+- **Titre** : INDICATEUR 4.2 : Pourcentage de dépassement du coût initial des projets.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7005,10 +6605,8 @@ Cet indicateur, bien que pertinent et représentatif de la qualité de la condui
 
 Objectif rattaché à l’action n° 06 : Action sociale.
 
-### INDICATEUR 5.1 : Proportion des aides accordées dans un délai inférieur à 14 jours.
-
 <!-- tableau id=p196-t507 pages=196 -->
-INDICATEUR 5.1 : Proportion des aides accordées dans un délai inférieur à 14 jours.
+- **Titre** : INDICATEUR 5.1 : Proportion des aides accordées dans un délai inférieur à 14 jours.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7032,10 +6630,8 @@ Le résultat est stable par rapport à 2005. Il est nécessaire de rappeler que 
 
 Objectif rattaché à l’action n° 06 : Action sociale.
 
-### INDICATEUR 6.1 : Coût d’intervention de l’action sociale
-
 <!-- tableau id=p197-t566 pages=197 -->
-INDICATEUR 6.1 : Coût d’intervention de l’action sociale
+- **Titre** : INDICATEUR 6.1 : Coût d’intervention de l’action sociale
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7060,10 +6656,8 @@ En 2006, l'indicateur est stable par rapport à 2005 si l'on raisonne en périm�
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p199-t252 pages=199 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7081,7 +6675,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p199-t526 pages=199 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7090,10 +6684,8 @@ LOI DE FINANCES INITIALE
 | Totaux | 797 984 951 | 2 610 682 549 | 3 408 667 500 | 797 984 951 | 1 590 554 618 | 2 388 539 569 |
 <!-- /tableau -->
 
-### CONSOMMATION
-
 <!-- tableau id=p199-t678 pages=199-200 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7114,10 +6706,8 @@ CONSOMMATION
 <!-- p. 200 -->
 <!-- entete-page: 200 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p200-t332 pages=200 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7151,7 +6741,7 @@ Le tableau ci-dessus présente la consommation en emplois du programme 212 « So
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 201 -->
 
 <!-- tableau id=p201-t151 pages=201 -->
-Le tableau équivalent pour les personnels militaires issu du système d’information relatif aux ressources humaines (SIRH) du ministère de la défense est le suivant :
+- **Titre** : Le tableau équivalent pour les personnels militaires issu du système d’information relatif aux ressources humaines (SIRH) du ministère de la défense est le suivant :
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Écart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7187,7 +6777,7 @@ L'écart entre les données du SIRH et INDIA-ODE pour les personnels civils, soi
 ### LA REPARTITION DES EFFECTIFS DU PROGRAMME
 
 <!-- tableau id=p202-t150 pages=202 -->
-EMR 2006 exprimé en ETPT issus du SIRH du ministère de la défense (1)
+- **Titre** : EMR 2006 exprimé en ETPT issus du SIRH du ministère de la défense (1)
 
 | Numéro et intitulé de l'action/sous-action | Militaires › Officiers | Militaires › Sous-officiers | Militaires › Militaires du rang | Militaires › Volontaires | Militaires › Total militaires | Civils › Cat. A | Civils › Cat. B | Civils › Cat. C | Civils › Ouvriers d'État | Civils › Total civils | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7239,10 +6829,8 @@ Ce solde négatif s'explique :
 
 * La prévision du PAP 2006 était globale, sans ventilation par catégorie d'emploi.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p203-t452 pages=203 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -7364,7 +6952,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p207-t349 pages=207 -->
-723 556 043 2 388 539 569
+- **Titre** : 723 556 043 2 388 539 569
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -7416,10 +7004,8 @@ sur 2007
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Direction et pilotage
-
 <!-- tableau id=p208-t204 pages=208 -->
-ACTION n° 01 : Direction et pilotage
+- **Titre** : ACTION n° 01 : Direction et pilotage
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7429,10 +7015,8 @@ ACTION n° 01 : Direction et pilotage
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p208-t355 pages=208 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7450,10 +7034,8 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 <!-- p. 209 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 209 -->
 
-### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31 HLPM)
-
 <!-- tableau id=p209-t138 pages=209 -->
-DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31 HLPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -7468,10 +7050,8 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31 HLPM)
 
 (1) Ce montant reprend la répartition des crédits de fonctionnement détaillés dans la partie « commentaires » de la JPE du PAP 2006 (page 165). La JPE a donc porté sur un montant de crédits légèrement supérieur (4,125 M€) à celui fixé dans la répartition par programme et action des crédits du PLF (4,109 M€). Dans cette catégorie, la ressource de l'action 1 n'a pas subi de variation notable par rapport à la dotation ouverte en LFI. La mise en réserve des crédits a été levée en octobre 2006. Les crédits des organismes relevant de l’action 1 représentent 4,63 % de l’ensemble des crédits d’administration centrale de la LFI 2006 et sont destinés à couvrir en gestion des marchés à imputation multi-actions. En effet, les marchés de fonctionnement de type télématique, informatique, bureautique ou ceux qui se rapportent au fonctionnement courant sont communs aux actions 1, 2 et 3. Par conséquent, pour des raisons techniques, une partie des dépenses effectuées au titre de cette action a été exécutée sur l'action 3. Les divergences qui apparaissent entre la dotation budgétaire 2006 et l’exécuté résultent donc de la difficulté à imputer la dépense exacte à l'action correspondante. S’agissant des dépenses relatives aux 3 des 4 types de prestation mentionnés dans le PAP 2006 (« Frais de communication, documentation et relations publiques », « Télématique, bureautique, informatique » et « Fonctionnement courant »), elles concernent un effectif moyen réalisé de 732. Ce volume d’unité d’œuvre diffère de celui indiqué dans le PAP 2006 (785) et qui correspondait au plafond ministériel d’emploi autorisé (PMEA). Les crédits de formation pour la reconversion des officiers généraux, non prévus en JPE 2006, ont donné lieu à une dépense de 96 454 €. En outre, des dépenses d’intervention ont été, suite à des erreurs d’imputation, imputées au titre 3. Il s’agit de subventions allouées par le cabinet du ministre de la défense à des organismes ayant la recherche stratégique pour vocation. En 2006, ces subventions, dotées en LFI de 265 000 € (inscrits en titre 6), ont donné lieu à des versements à hauteur de 106 000 € au bénéfice de la fondation pour la recherche stratégique (FRS) (50 000 €), d’ASIA centre (10 000 €), de l’institut de relations internationales et stratégiques (IRIS) (15 000 €), de la fondation nationale des sciences politiques (FNSP) (21 000 €) et du centre d’études des conflits (10 000 €).
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32 HLPM)
-
 <!-- tableau id=p209-t704 pages=209 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32 HLPM)
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -7486,10 +7066,8 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32 HLPM)
 
 Prévus en subvention de charges pour service public en construction budgétaire, les crédits destinés au CEA pour assurer le soutien du délégué à la sûreté nucléaire de défense (DSND) ont été transférés au programme 188 « Recherche dans le domaine de l’énergie » relevant du ministère de l’industrie.  Le montant de 4 270 991 € prévu en PLF à ce titre était regroupé dans le PAP 2006 avec les crédits de subvention à l'Institut de radioprotection et de sûreté nucléaire (IRSN) qui relèvent du périmètre financier de la LPM (cf. ci-dessous) pour un montant total de 7,209 M€ en AE et 6,848 M€ en CP.
 
-### DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
-
 <!-- tableau id=p210-t270 pages=210 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Opérations ou Catégories de coût | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -7508,10 +7086,8 @@ L'IRSN exerce pour le compte des pouvoirs publics des missions d'expertise et de
 
 Le délégué à la sûreté nucléaire de défense (DSND) commande chaque année des études à des experts indépendants. Chaque année, un volume financier d'environ 0,4 M€ est consacré à ce poste de dépenses. Les reports de crédits de 2005 sur 2006 expliquent un montant légèrement supérieur aux crédits LFI.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p210-t624 pages=210 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7519,10 +7095,8 @@ DÉPENSES D’INVESTISSEMENT
 | FDC et ADP prévus | 19 400 000 |  | 19 400 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p210-t739 pages=210 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7533,10 +7107,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 211 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 211 -->
 
-### DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
-
 <!-- tableau id=p211-t174 pages=211 -->
-DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
+- **Titre** : DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -7546,10 +7118,8 @@ DÉPENSES D’INTERVENTION NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (T
 
 Suite à des erreurs d’imputation, les transferts aux autres collectivités (subventions à des associations dans le cas présent) ont été imputées au titre 3 alors que les crédits correspondant ont été ouverts au titre 6 en LFI (265 000 €). Cette dépense, d’un montant de 106 000 €, est commentée dans la partie « Dépenses de fonctionnement » ci-dessus. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p211-t357 pages=211 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 1 | Titre 2 | AE (en M€) Hors T2 | Total | Titre 2 | CP (en M€) Hors T2 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7559,10 +7129,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 L'utilisation de toute la ressource disponible (y compris les reports de CP et les AE affectées non engagées fin 2006) a permis à l’administration centrale d'atteindre les objectifs fixés en termes d'engagement et de paiement.
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p211-t481 pages=211 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 1 | Titre 2 | AE (en M€) Hors T2 | Total | Titre 2 | CP (en M€) Hors T2 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7570,10 +7138,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 83,58 | 0,35 | 83,93 | 83,58 | 3,57 | 87,15 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p211-t573 pages=211 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 1 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7581,10 +7147,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 80,46 | 83,93 | 164,39 | 80,36 | 87,15 | 167,51 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Fonction de contrôle
-
 <!-- tableau id=p211-t690 pages=211 -->
-ACTION n° 02 : Fonction de contrôle
+- **Titre** : ACTION n° 02 : Fonction de contrôle
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7597,10 +7161,8 @@ ACTION n° 02 : Fonction de contrôle
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p212-t180 pages=212 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7637,10 +7199,8 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 
 631 965 € qui ne tient pas compte de deux éléments conduisant à augmenter la dépense réelle de l’action 2 de 649 832 € : - d’une part, des dépenses ont été imputées à tort sur l'action 3 alors qu’elles concernaient en réalité les crédits destinés au fonctionnement du CGA (à hauteur de 754 896 €). Il s’agit notamment de dépenses de fonctionnement courant et d'entretien des immeubles effectuées par le service des moyens généraux ; - d’autre part, l'intégralité du montant dû au titre de la compensatrice SNCF pour le programme 212 (160 633 €) a été imputée sur l'action 2 alors que cette dépense concernait également l’action 3. Il a donc été procédé à une reventilation de ce montant ex post. La part de l'action 2 s’élève ainsi à 55 569 € (celle de l'action 3 est de 105 064 €). S’agissant plus particulièrement les dépenses de fonctionnement courant, elles concernent un effectif moyen réalisé de 211, soit un volume d’unité d’œuvre différent de celui indiqué dans le PAP (239) et correspondant au plafond ministériel d’emploi autorisé (PMEA). Par ailleurs, pour les prestations relatives aux déplacements et transports et à la formation des contrôleurs, les dépenses ont permis de financer les déplacements et la formation de 77 contrôleurs des armées (EMR 2006, soit un volume d’unité d’œuvre différent de celui affiché dans le PAP : 133). Cette différence permet d’expliquer l’écart entre la prévision et la consommation pour les dépenses de formation notamment. Le travail de contrôle du CGA implique que la part de la prestation portant sur les frais de déplacement soit importante dans sa dotation globale. Cette catégorie de coûts comprend notamment les dépenses liées à l’indemnité compensatrice SNCF à hauteur de 0,056 M€. En effet, le ministère de la défense verse à la SNCF une indemnité compensatrice en contrepartie de la réduction de 75 % dont bénéficient les militaires (système dit du « quart de place »). Cette indemnité compensatrice, calculée par la SNCF sur la base du trafic réel global des militaires, est répartie entre les programmes budgétaires au prorata des effectifs militaires. Le paiement de l'indemnité compensatrice donne lieu à des avances forfaitaires mensuelles et à un versement annuel d'ajustement du solde de la facture l'année suivante. Les avances forfaitaires pour 2006, en hausse de 9 % par rapport à 2005, sont liées à l'augmentation constatée de la consommation globale pour le ministère de la défense et à la hausse des tarifs SNCF. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p213-t558 pages=213 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 2 | Titre 2 | AE (en M€) Hors T2 | Total | Titre 2 | CP (en M€) Hors T2 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7648,10 +7208,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 22,05 | 0,64 | 22,69 | 22,05 | 0,63 | 22,68 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Gestion centrale
-
 <!-- tableau id=p213-t674 pages=213 -->
-ACTION n° 03 : Gestion centrale
+- **Titre** : ACTION n° 03 : Gestion centrale
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7664,10 +7222,8 @@ ACTION n° 03 : Gestion centrale
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p214-t180 pages=214 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7720,10 +7276,8 @@ Les dépenses d'indemnisation des accidents du travail et maladies professionnel
 
 -formations professionnelles de militaires en reconversion ; - sessions d'orientation pour les militaires souhaitant quitter les armées ; - accompagnement de militaires dans un parcours en entreprise débouchant sur un reclassement ; - préparations aux examens pour les emplois réservés et aux concours des fonctions publiques ; - financement d'indemnités d'accompagnement de la reconversion (IAR) ; - subvention de fonctionnement de l'association pour la reconversion des officiers et des sous-officiers (ARCO) au titre de l'exécution de la convention tri-annuelle d'objectifs (2005-2007) ; - actions de formation initiale et continue au profit du personnel civil et militaire affecté dans un service chargé de la reconversion dans les armées et la gendarmerie ; - maintenance et renouvellement du matériel informatique des centres interarmées de reconversion (CIR). Les dépenses relatives aux actions spécifiques de reconversion des officiers généraux figurent, quant à elles, dans l'action 1 « Direction et pilotage ».
 
-### DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
-
 <!-- tableau id=p216-t526 pages=216 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -7740,10 +7294,8 @@ Les études à caractère politique, militaire, économique et sociale (EPMES) s
 <!-- p. 217 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 217 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p217-t163 pages=217 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7752,10 +7304,8 @@ DÉPENSES D’INVESTISSEMENT
 
 La justification des crédits ci-après développée est construite sur la base de données provisoires d’exécution 2006.
 
-### DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p217-t282 pages=217 -->
-DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -7765,10 +7315,8 @@ DÉPENSES D’INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM 
 
 Les dépenses figurant dans le tableau ci-dessus, initialement prévues au titre 3, ont été imputées au titre 5 suite à des erreurs d’imputation. Leur justification est intégrée à celle des dépenses de fonctionnement.
 
-### DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p217-t411 pages=217 -->
-DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -7778,10 +7326,8 @@ DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 
 
 Les crédits d'investissement ont pour objet de financer l'acquisition des véhicules destinés à la réalisation des missions du centre automobile de la défense (CAD) à l'exception du parc des véhicules de la gamme commerciale qui ont fait l'objet d'un marché de prestations de services en 2006 d'une part et des matériels techniques nécessaires au soutien de l'administration centrale d'autre part. Dans la perspective de la passation d'un marché d'externalisation du parc de véhicules de fonction du ministère de la défense, prévu en 2007, le CAD a suspendu sa politique de renouvellement des véhicules destinés aux hautes autorités. Les crédits correspondants ont été redéployés pour financer des opérations qui manquaient de ressources et notamment celles du fonds pour les restructurations de la défense (FRED). Le niveau des paiements est légèrement supérieur à la dotation en LFI, ce qui s'explique par une démarche volontariste de la sous-direction logistique de diminuer son report de charges frictionnel en utilisant au mieux les reports de gestion 2005 sur 2006 obtenus.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p217-t678 pages=217 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7795,10 +7341,8 @@ La justification des crédits ci-après développée est construite sur la base 
 <!-- p. 218 -->
 <!-- entete-page: 218 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INTERVENTION NE RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
-
 <!-- tableau id=p218-t135 pages=218 -->
-DÉPENSES D’INTERVENTION NE RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
+- **Titre** : DÉPENSES D’INTERVENTION NE RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -7809,10 +7353,8 @@ DÉPENSES D’INTERVENTION NE RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE
 
 Les dépenses figurant dans le tableau ci-dessus, initialement prévues au titre 3, ont été imputées au titre 6 suite à des erreurs d’imputation. Leur justification est intégrée à celle des dépenses de fonctionnement.
 
-### DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
-
 <!-- tableau id=p218-t281 pages=218 -->
-DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
+- **Titre** : DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -7822,10 +7364,8 @@ DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 
 
 Les crédits d'intervention du FRED (fonds pour les restructurations de la défense) sont destinés à permettre l'accompagnement économique des zones d'emploi connaissant une diminution de l'activité militaire ou industrielle de la défense. La dotation du FRED en AE a été augmentée par redéploiement en cours de gestion de 12,8 M€ afin de maintenir un niveau d'engagements constant chaque année. Les crédits nécessaires ont été prélevés sur la dotation d'investissement et de fonctionnement de l'administration centrale. La clôture de la gestion au niveau local en fin d’année n’a pas toujours permis de consommer en intégralité les autorisations d'engagement (2 M€) déléguées aux préfectures. En ce qui concerne les CP, le niveau de reports de crédits de 2005 sur 2006 a permis à la délégation aux restructurations d'atteindre son objectif de paiement annuel de 18 M€. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p218-t554 pages=218 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 3 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7833,10 +7373,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0 | 22,20 | 22,20 | 0 | 23,26 | 23,26 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p218-t657 pages=218 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 3 |  | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7854,10 +7392,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 <!-- p. 219 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 219 -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p219-t135 pages=219 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 3 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7865,10 +7401,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 22,20 | 851,62 | 873,82 | 23,26 | 451,45 | 474,71 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Politique immobilière
-
 <!-- tableau id=p219-t253 pages=219 -->
-ACTION n° 04 : Politique immobilière
+- **Titre** : ACTION n° 04 : Politique immobilière
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7878,10 +7412,8 @@ ACTION n° 04 : Politique immobilière
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p219-t405 pages=219 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7890,10 +7422,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 3 400 000 |  | 3 400 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p219-t532 pages=219 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7902,10 +7432,8 @@ DÉPENSES D’INVESTISSEMENT
 | FDC et ADP prévus | 37 965 000 |  | 37 965 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p219-t668 pages=219 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7941,10 +7469,8 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
-
 <!-- tableau id=p220-t628 pages=220 -->
-DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
+- **Titre** : DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 LPM)
 
 |  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8011,10 +7537,8 @@ Loyers : Il a été nécessaire de transférer des crédits du titre 5 relevant 
 
 - des annulations de crédits dans le cadre de la LFR (-0,50 M€). La ressource totale titre 3 s’élève par conséquent à 18,07 M€, soit une augmentation de 1,47 M€ par rapport à la LFI. Le report de crédits de 2006 sur 2007 est de 0,50 M€.
 
-### DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
-
 <!-- tableau id=p222-t442 pages=222 -->
-DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 LPM)
 
 |  | Catégorie de coût et rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8026,10 +7550,8 @@ Cette catégorie de crédits, qui n'apparaît plus en 2007, avait été ouverte 
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### DÉPENSES D'INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
-
 <!-- tableau id=p222-t614 pages=222 -->
-DÉPENSES D'INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
+- **Titre** : DÉPENSES D'INVESTISSEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -8054,10 +7576,8 @@ L’exécution de dépenses en investissement s'explique de la façon suivante :
 
 - d'autre part, pour le SID, par un transfert de crédits du titre 5 LPM vers le titre 5 HLPM de 2,4 M€ afin de permettre l'acquisition de véhicules spéciaux, d'engins et de matériels spécifiques nécessaires à l'activité. Compte tenu de la date de mise en place des crédits en deuxième partie de gestion, seuls 2,105 M€ ont pu être engagés et 1,137 M€ payés.
 
-### DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5)
-
 <!-- tableau id=p223-t249 pages=223 -->
-DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5)
+- **Titre** : DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5)
 
 |  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8076,7 +7596,7 @@ L’écart entre le PLF et la prévision LFI s’explique par un changement de p
 ### LES PROGRAMMES D'INFRASTRUCTURE POLE STRATEGIQUE DE PARIS – ILOT SAINT-GERMAIN
 
 <!-- tableau id=p223-t595 pages=223 -->
-CALENDRIER – DATES CLES
+- **Titre** : CALENDRIER – DATES CLES
 
 | Événements | PAP | RAP |
 | --- | --- | --- |
@@ -8093,10 +7613,8 @@ CALENDRIER – DATES CLES
 
 #### ASPECTS FINANCIERS
 
-#### Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p224-t165 pages=224 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programme | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8146,7 +7664,7 @@ Le programme subit des retards qui décalent les paiements prévus en 2005-2006 
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 225 -->
 
 <!-- tableau id=p225-t165 pages=225 -->
-HOPITAL SAINTE-ANNE DE TOULON CALENDRIER – DATES CLES
+- **Titre** : HOPITAL SAINTE-ANNE DE TOULON CALENDRIER – DATES CLES
 
 | Événements | PAP | RAP |
 | --- | --- | --- |
@@ -8161,10 +7679,8 @@ Le programme supporte un décalage de 6 mois, en raison de difficultés liées d
 
 #### ASPECTS FINANCIERS
 
-#### Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p225-t357 pages=225 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programme | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8184,7 +7700,7 @@ Le chantier de construction du nouvel hôpital a accusé un ralentissement, dû 
 <!-- /tableau -->
 
 <!-- tableau id=p225-t604 pages=225 -->
-Le coût du programme est en légère augmentation, notamment en raison de la forte progression des indices du coût de la construction (> 5%) et de l'augmentation du coût des matériaux.
+- **Titre** : Le coût du programme est en légère augmentation, notamment en raison de la forte progression des indices du coût de la construction (> 5%) et de l'augmentation du coût des matériaux.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8199,7 +7715,7 @@ Le retard des paiements s'explique par les difficultés rencontrées dans l'acce
 <!-- entete-page: 226 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p226-t165 pages=226 -->
-INFRASTRUCTURE OPERATIONNELLE TIGRE CALENDRIER – DATES CLES
+- **Titre** : INFRASTRUCTURE OPERATIONNELLE TIGRE CALENDRIER – DATES CLES
 
 | Événements | PAP | RAP |
 | --- | --- | --- |
@@ -8212,10 +7728,8 @@ INFRASTRUCTURE OPERATIONNELLE TIGRE CALENDRIER – DATES CLES
 
 #### ASPECTS FINANCIERS
 
-#### Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p226-t326 pages=226 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Écart consommation/LF |
 | --- | --- | --- | --- | --- | --- |
@@ -8249,7 +7763,7 @@ Le niveau de paiements de 2006 a permis de rattraper le retard des paiements sur
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 227 -->
 
 <!-- tableau id=p227-t165 pages=227 -->
-ECOLE HELICOPTERES FRANCO-ALLEMANDE CALENDRIER – DATES CLES
+- **Titre** : ECOLE HELICOPTERES FRANCO-ALLEMANDE CALENDRIER – DATES CLES
 
 | Événements | PAP | RAP |
 | --- | --- | --- |
@@ -8260,10 +7774,8 @@ ECOLE HELICOPTERES FRANCO-ALLEMANDE CALENDRIER – DATES CLES
 
 #### ASPECTS FINANCIERS
 
-#### Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p227-t288 pages=227 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8283,7 +7795,7 @@ Les paiements doivent être ajustés régulièrement en fonction des capacités 
 <!-- /tableau -->
 
 <!-- tableau id=p227-t528 pages=227 -->
-Le programme est en phase d'achèvement.
+- **Titre** : Le programme est en phase d'achèvement.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8304,10 +7816,8 @@ Le programme est terminé, hormis une réouverture prévue en 2007 pour prendre 
 
 #### ASPECTS FINANCIERS
 
-#### Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
-
 <!-- tableau id=p228-t165 pages=228 -->
-Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8329,10 +7839,8 @@ La prévision du coût en fin de programme en 2006 a été surestimée. Les réd
 
 ### DÉPENSES D’INTERVENTION
 
-### DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
-
 <!-- tableau id=p228-t519 pages=228 -->
-DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
+- **Titre** : DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
 
 |  | Rubrique | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8349,10 +7857,8 @@ L’écart entre le PLF et la prévision LFI s’explique par un changement de p
 
 ### COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p229-t174 pages=229 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 4 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8362,10 +7868,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 En ce qui concerne les crédits de paiement, l'exécution budgétaire est supérieure à la LFI, ce qui s'explique par un montant important de reports de crédits tant en autorisations d'engagement qu'en crédits de paiement, montant exceptionnel et lié principalement aux rentrées de cessions des immeubles parisiens vendus fin 2005.
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p229-t310 pages=229 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 4 |  | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8380,10 +7884,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | › | Consommation | 247,15 | 177,23 | 424,38 | 247,15 | 170,07 | 417,22 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p229-t454 pages=229 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 4 | LPM | AE (en M€) HLPM | TOTAL | LPM | CP (en M€) HLPM | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8391,10 +7893,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 863,32 | 424,38 | 1 287,70 | 990,86 | 417,22 | 1 408,08 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Systèmes d’information, d’administration et de gestion
-
 <!-- tableau id=p229-t573 pages=229 -->
-ACTION n° 05 : Systèmes d’information, d’administration et de gestion
+- **Titre** : ACTION n° 05 : Systèmes d’information, d’administration et de gestion
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8404,10 +7904,8 @@ ACTION n° 05 : Systèmes d’information, d’administration et de gestion
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p229-t725 pages=229 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8418,10 +7916,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 230 -->
 <!-- entete-page: 230 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p230-t150 pages=230 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8430,10 +7926,8 @@ DÉPENSES D’INVESTISSEMENT
 | FDC et ADP prévus | 0 |  | 0 |  |
 <!-- /tableau -->
 
-### DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5)
-
 <!-- tableau id=p230-t294 pages=230 -->
-DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5)
+- **Titre** : DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5)
 
 |  | Opérations ou Catégories de coût | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8443,10 +7937,8 @@ DÉPENSES D'INVESTISSEMENT RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 5)
 
 L’écart entre le PLF et la prévision LFI s’explique par un changement de périmètre de l'action suite à l’amendement gouvernemental transférant les crédits relatifs aux systèmes d’information, d’administration et de gestion (SIAG) de la gendarmerie du programme 212 « Soutien de la politique de la défense » (AE : - 0,14 M€ et CP : - 6,31 M€) vers le périmètre financier de la LPM du programme 152 « Gendarmerie nationale » (AE : + 0,14M€ et CP : + 6,31M€). En AE,  la consommation excède la prévision LFI d'un montant de 8,21 M€ en raison de la consommation des reports de crédits liés aux AE affectées non engagées en 2005. De même, l’écart constaté en CP s’explique par l’utilisation des reports de crédits. La consommation globale de CP se révèle cohérente avec le rythme de consommation des AE. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p230-t568 pages=230 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 5 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8454,10 +7946,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0 | 100,98 | 100,98 | 0 | 101,74 | 101,74 |
 <!-- /tableau -->
 
-### ACTION n° 06 : Action sociale
-
 <!-- tableau id=p230-t686 pages=230 -->
-ACTION n° 06 : Action sociale
+- **Titre** : ACTION n° 06 : Action sociale
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8470,10 +7960,8 @@ ACTION n° 06 : Action sociale
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p231-t180 pages=231 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8517,10 +8005,8 @@ Compte tenu des erreurs d’imputation constatées au cours de la gestion 2006, 
 
 La ressource totale de l’action 6 s’élève par conséquent à 87,18 M€, soit une augmentation de 1,43 M€ par rapport à la LFI. Si la quasi-totalité des dépenses relatives à l’action sociale a été imputée au titre 3 (85,69 M€, cf. tableau ci-dessus), 0,018 M€ ont été imputés au titre 5 suite à des erreurs d’imputation. La dépense totale de l’action 6 s’élève donc à 85,71 M€, soit un écart de 0,05 M€ par rapport à la LFI (85,76 M€). Les dépenses d'action sociale recouvrent essentiellement des dépenses de prestations sociales au bénéfice direct des ressortissants de la défense. Elles comprennent également les dépenses liées au versement de la prestation restauration interministérielle dite « prime ASA », dont le montant individualisé vient en déduction du prix du repas payé par chaque ressortissant concerné au sein des restaurants administratifs du ministère (12,489 M€ en LFI 2006, recensés dans le tableau au titre des actions sociales collectives, soit 12 008 654 repas servis pour une prime par repas de 1,04 €). Les prestations sociales dont peuvent bénéficier les ressortissants sont soit d'ordre individuel (secours, aide ménagère à domicile), soit d'ordre collectif (réservation de berceaux en crèches, actions de prévention, action sociale culturelle). Certaines dépenses sont également assurées : suivi professionnel des agents de l'action sociale (formations, habillement pour certains agents), dépenses d'équipement en matériel informatique et bureautique, fournitures et matériels particuliers adaptés aux handicapés dans le domaine professionnel (aménagement de postes de travail). Enfin, des subventions sont versées à l'institution de gestion sociale des armées (IGeSA), ainsi qu'à des organismes associatifs à but social, sportif, culturel et artistique. A noter aussi que 2,5 M€ ont été redéployés en fin de gestion à partir des actions sociales collectives du fait des retards de consommation enregistrés pour les crédits déconcentrés (difficultés liées au passage en régime LOLF) comme pour les crédits centraux (allongement des délais de passation et d’exécution des marchés pluriannuels de crèches, en raison notamment du transfert en mars 2006 de la fonction de pouvoir adjudicateur au service des moyens généraux).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p232-t510 pages=232 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8529,10 +8015,8 @@ DÉPENSES D’INTERVENTION
 | FDC et ADP prévus | 0 |  | 0 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
-
 <!-- tableau id=p232-t638 pages=232 -->
-DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
+- **Titre** : DÉPENSES D’INTERVENTION RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 6 LPM)
 
 |  | Opérations ou Catégories de coût | PLF | Prévision LFI | Consommation | Écart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -8547,10 +8031,8 @@ En construction budgétaire 2006, la subvention accordée à l’institution de 
 
 ### COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p233-t174 pages=233 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 6 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8558,10 +8040,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0 | 0,62 | 0,62 | 0 | 0,62 | 0,62 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p233-t273 pages=233 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 6 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8569,10 +8049,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 64,69 | 87,24 | 151,93 | 64,69 | 85,59 | 150,28 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p233-t375 pages=233 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 6 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8585,10 +8063,8 @@ SYNTHÈSE LPM ET HLPM
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p234-t221 pages=234 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8716,10 +8192,8 @@ RECHERCHE DANS LE DOMAINE DE L’ENERGIE
 <!-- p. 236 -->
 <!-- entete-page: 236 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLR 2006 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p236-t147 pages=236 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -8750,10 +8224,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 2 321 913 296 | 0 | 2 321 913 296 | -49 712 296 |  |
 <!-- /tableau -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p236-t647 pages=236 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2006 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2006 après ventilation externe | Écart à la prévision 2006 | Écart à l’exécution 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -8894,10 +8366,8 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p245-t254 pages=245-247 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9003,10 +8473,8 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- p. 248 -->
 <!-- entete-page: 248 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p248-t254 pages=248-250 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9114,10 +8582,8 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p251-t255 pages=251-253 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9215,10 +8681,8 @@ La loi de finances pour 2008 correspondra à la dernière annuité de l’actuel
 <!-- p. 254 -->
 <!-- entete-page: 254 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p254-t254 pages=254-256 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9336,10 +8800,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 258 -->
 <!-- entete-page: 258 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p258-t237 pages=258 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9363,10 +8825,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p258-t631 pages=258 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9380,10 +8840,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p259-t274 pages=259 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9396,20 +8854,16 @@ DÉCRETS DE TRANSFERT
 | 05/12/2006 |  | 7 000 000 |  | 1 900 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p259-t441 pages=259 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 | 11 692 672 |  | 11 692 672 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p259-t537 pages=259 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9418,10 +8872,8 @@ DÉCRETS D’AVANCE
 | 24/10/2006 |  |  |  |  |  | 375 620 000 |  | 375 620 000 |
 <!-- /tableau -->
 
-### DÉCRETS D’ANNULATION
-
 <!-- tableau id=p259-t656 pages=259 -->
-DÉCRETS D’ANNULATION
+- **Titre** : DÉCRETS D’ANNULATION
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9431,10 +8883,8 @@ DÉCRETS D’ANNULATION
 <!-- p. 260 -->
 <!-- entete-page: 260 Équipement des forces Programme n° 146 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### ARRÊTÉS DE REPORT
-
 <!-- tableau id=p260-t137 pages=260 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9442,10 +8892,8 @@ ARRÊTÉS DE REPORT
 | 31/03/2006 |  | 4 616 198 |  | 1 300 136 143 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p260-t245 pages=260-261 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9499,10 +8947,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 261 -->
 <!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 146 Équipement des forces 261 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p261-t221 pages=261 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9514,10 +8960,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p262-t236 pages=262 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -9603,10 +9047,8 @@ ACTION n° 05 : Préparation et  conduite des opérations d’armement
 
 Commentaires techniques : Indicateur PLF2006 conservé en 2007 Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 « Équipement des forces ». L'évolution des devis concerne les programmes au stade de réalisation. Une erreur matérielle dans la prévision 2006 inscrite dans le PAP 2006 pour le sous-indicateur « Évolution annuelle moyenne des devis à terminaison des équipements de la composante interarmées » a été corrigée : il convient de lire 3 et non 2.
 
-### INDICATEUR 1.2 : Taux de réalisation des équipements principaux de l’armée de terre
-
 <!-- tableau id=p265-t547 pages=265 -->
-INDICATEUR 1.2 : Taux de réalisation des équipements principaux de l’armée de terre
+- **Titre** : INDICATEUR 1.2 : Taux de réalisation des équipements principaux de l’armée de terre
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9621,10 +9063,8 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur e
 <!-- p. 266 -->
 <!-- entete-page: 266 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-### INDICATEUR 1.3 : Taux de réalisation des équipements principaux de la marine
-
 <!-- tableau id=p266-t154 pages=266 -->
-INDICATEUR 1.3 : Taux de réalisation des équipements principaux de la marine
+- **Titre** : INDICATEUR 1.3 : Taux de réalisation des équipements principaux de la marine
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9636,10 +9076,8 @@ INDICATEUR 1.3 : Taux de réalisation des équipements principaux de la marine
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 « Équipement des forces ». L'évolution des devis concerne les programmes au stade de réalisation. Une erreur matérielle dans la prévision 2006 inscrite dans le PAP 2006 pour le sous-indicateur « Évolution annuelle moyenne des délais de réalisation des équipements de la marine » a été corrigée : il convient de lire 3 et non 2.
 
-### INDICATEUR 1.4 : Taux de réalisation des équipements principaux de l’armée de l’air
-
 <!-- tableau id=p266-t403 pages=266 -->
-INDICATEUR 1.4 : Taux de réalisation des équipements principaux de l’armée de l’air
+- **Titre** : INDICATEUR 1.4 : Taux de réalisation des équipements principaux de l’armée de l’air
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9651,10 +9089,8 @@ INDICATEUR 1.4 : Taux de réalisation des équipements principaux de l’armée 
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 « Équipement des forces ». L'évolution des devis concerne les programmes au stade de réalisation.
 
-### INDICATEUR 1.5 : Qualité de la dépense pour l’équipement des forces
-
 <!-- tableau id=p266-t639 pages=266 -->
-INDICATEUR 1.5 : Qualité de la dépense pour l’équipement des forces
+- **Titre** : INDICATEUR 1.5 : Qualité de la dépense pour l’équipement des forces
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9688,10 +9124,8 @@ quatrième système de détection et de contrôle aéroporté amélioré et d’
 
 Cet indicateur est resté inférieur au plafond 2006. Le montant d'intérêts moratoires s'explique principalement par le niveau de charges à payer fin 2005. OBJECTIF n° 2 :  Mettre à disposition les autres équipements participant à la cohérence opérationnelle en maîtrisant les coûts et les délais (du point de vue de l’usager)
 
-### INDICATEUR 2.1 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la composante interarmées
-
 <!-- tableau id=p268-t448 pages=268 -->
-INDICATEUR 2.1 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la composante interarmées
+- **Titre** : INDICATEUR 2.1 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la composante interarmées
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9700,10 +9134,8 @@ INDICATEUR 2.1 : Indice de réalisation des besoins en autres équipements parti
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA. Les transferts au CEA ne sont pas pris en compte. Comme indiqué dans le PAP 2007, les objectifs chiffrés donnés pour l'année 2004 ont été calculés sur un périmètre dont le contour était expérimental. Depuis les périmètres ont été modifiés à plusieurs reprises et ne permettent pas de donner des résultats cohérents pour l'année 2005. L'indicateur, en 2006, est calculé pou la première fois dans son nouveau périmètre. Son interprétation est problématique , car très sensible aux niveaux d'engagement, l'indicateur ne prend pas en compte la part des reports d'engagement dans la ressource disponible. Une réflexion est engagée sur ce point.
 
-### INDICATEUR 2.2 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de terre
-
 <!-- tableau id=p268-t635 pages=268 -->
-INDICATEUR 2.2 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de terre
+- **Titre** : INDICATEUR 2.2 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de terre
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9717,10 +9149,8 @@ Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur e
 <!-- p. 269 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 269 -->
 
-### INDICATEUR 2.3 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la marine
-
 <!-- tableau id=p269-t176 pages=269 -->
-INDICATEUR 2.3 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la marine
+- **Titre** : INDICATEUR 2.3 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de la marine
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9729,10 +9159,8 @@ INDICATEUR 2.3 : Indice de réalisation des besoins en autres équipements parti
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA. Les transferts au CEA ne sont pas pris en compte. L'interprétation de l'indicateur est problématique, car, très sensible aux niveaux d'engagement, il ne prend pas en compte la part des reports d'engagement dans la ressource disponible. Une réflexion est engagée sur ce point.
 
-### INDICATEUR 2.4 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de l’air
-
 <!-- tableau id=p269-t344 pages=269 -->
-INDICATEUR 2.4 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de l’air
+- **Titre** : INDICATEUR 2.4 : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle de l’armée de l’air
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9750,10 +9178,8 @@ Indicateur 2.1: « Indice de réalisation des besoins en autres équipements par
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p270-t252 pages=270-272 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9849,7 +9275,7 @@ LOI DE FINANCES INITIALE
 <!-- entete-page: 272 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p272-t606 pages=272 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9861,10 +9287,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 273 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 273 -->
 
-### CONSOMMATION
-
 <!-- tableau id=p273-t131 pages=273-275 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9960,10 +9384,8 @@ CONSOMMATION
 <!-- p. 275 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 275 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p275-t488 pages=275 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10029,7 +9451,7 @@ Ainsi, par rapport à la LFI, la ressource du titre 2 HLPM du programme 146 « �
 ### REPARTITION DES EFFECTIFS DU PROGAMME 146
 
 <!-- tableau id=p277-t230 pages=277 -->
-EMR 2006 exprimé en ETPT issus du SIRH du ministère de la défense (1)
+- **Titre** : EMR 2006 exprimé en ETPT issus du SIRH du ministère de la défense (1)
 
 | Numéro et intitulé de l'action/sous-action | Militaires › Officiers | Militaires › Sous-officiers | Militaires › Militaires du rang | Militaires › Volontaires | Militaires › Total militaires | Civils › Cat. A | Civils › Cat. B | Civils › Cat. C | Civils › Ouvriers d'État | Civils › Total civils | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10074,10 +9496,8 @@ Par rapport à ces prévisions, les entrées civiles et militaires du programme 
 
 * La prévision du PAP 2006 était globale, sans ventilation par catégorie d'emploi
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p278-t523 pages=278-280 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -10256,7 +9676,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p283-t349 pages=283 -->
-3 072 018 903 10 778 403 128
+- **Titre** : 3 072 018 903 10 778 403 128
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -10314,10 +9734,8 @@ Le montant d’engagement 2006 est à considérer avec le biais suivant :
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Équipement de la composante interarmées
-
 <!-- tableau id=p284-t204 pages=284 -->
-ACTION n° 01 : Équipement de la composante interarmées
+- **Titre** : ACTION n° 01 : Équipement de la composante interarmées
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10325,10 +9743,8 @@ ACTION n° 01 : Équipement de la composante interarmées
 | Crédits de paiement | 0 | 1 895 726 761 |  | 1 517 962 202 | 1 517 962 202 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p284-t312 pages=284 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10336,10 +9752,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | 350 000 |  | 350 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p284-t429 pages=284 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10362,7 +9776,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 285 -->
 
 <!-- tableau id=p285-t126 pages=285 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -10372,7 +9786,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p285-t269 pages=285 -->
-Le décalage de la première capacité opérationnelle significative résulte de l’optimisation de la transition entre ce système et celui en service. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Le décalage de la première capacité opérationnelle significative résulte de l’optimisation de la transition entre ce système et celui en service. 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10396,7 +9810,7 @@ Le décalage de la première capacité opérationnelle significative résulte de
 <!-- /tableau -->
 
 <!-- tableau id=p285-t584 pages=285 -->
-L’écart entre la LFI et les dépenses effectivement constatées recouvre notamment les crédits transférés au profit du CEA. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : L’écart entre la LFI et les dépenses effectivement constatées recouvre notamment les crédits transférés au profit du CEA. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -10451,7 +9865,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p286-t730 pages=286 -->
-Le décalage du 1er essai en vol du M 51 de l’été 2006 à novembre 2006 n’a pas d’incidence sur le calendrier d’ensemble de l’opération. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Le décalage du 1er essai en vol du M 51 de l’été 2006 à novembre 2006 n’a pas d’incidence sur le calendrier d’ensemble de l’opération. 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10465,7 +9879,7 @@ Le décalage du 1er essai en vol du M 51 de l’été 2006 à novembre 2006 n’
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 287 -->
 
 <!-- tableau id=p287-t175 pages=287 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -10560,7 +9974,7 @@ La mise en service opérationnelle du réseau SYDEREC a été prononcée en 2006
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 289 -->
 
 <!-- tableau id=p289-t165 pages=289 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -10580,7 +9994,7 @@ L’augmentation des engagements par rapport à la prévision correspond notamme
 <!-- /tableau -->
 
 <!-- tableau id=p289-t431 pages=289 -->
-Commentaires : Cf. § 5.1.
+- **Titre** : Commentaires : Cf. § 5.1.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10602,7 +10016,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: 290 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p290-t152 pages=290 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -10612,7 +10026,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p290-t248 pages=290 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10625,7 +10039,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p290-t389 pages=290 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -10687,7 +10101,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p291-t666 pages=291 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10703,7 +10117,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: 292 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p292-t165 pages=292 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -10716,7 +10130,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p292-t308 pages=292 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -10759,7 +10173,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 293 -->
 
 <!-- tableau id=p293-t156 pages=293 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -10768,7 +10182,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p293-t236 pages=293 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10785,7 +10199,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p293-t422 pages=293 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -10850,7 +10264,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p294-t682 pages=294 -->
-Cadence de livraison réduite du fait d’une réduction des commandes. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Cadence de livraison réduite du fait d’une réduction des commandes. 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10884,7 +10298,7 @@ La commande de 2005 a été fractionnée (3ème lot en cours de création) et le
 <!-- /tableau -->
 
 <!-- tableau id=p295-t369 pages=295 -->
-La commande de 2005 a été fractionnée (3ème lot en cours de création) et les livraisons ont été ré-échelonnées. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : La commande de 2005 a été fractionnée (3ème lot en cours de création) et les livraisons ont été ré-échelonnées. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + |  |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10918,7 +10332,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: 296 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p296-t234 pages=296 -->
-Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -10927,7 +10341,7 @@ Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par 
 <!-- /tableau -->
 
 <!-- tableau id=p296-t340 pages=296 -->
-Les livraisons sur l'année 2006 ont été de 315 stations SELTIC compte tenu du décalage de la dernière commande. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Les livraisons sur l'année 2006 ont été de 315 stations SELTIC compte tenu du décalage de la dernière commande. 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10968,7 +10382,7 @@ Les livraisons sur l'année 2006 ont été de 315 stations SELTIC compte tenu du
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 297 -->
 
 <!-- tableau id=p297-t139 pages=297 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -10985,7 +10399,7 @@ Les livraisons sur l'année 2006 ont été de 315 stations SELTIC compte tenu du
 <!-- /tableau -->
 
 <!-- tableau id=p297-t293 pages=297 -->
-La baisse des engagements a porté principalement sur le programme SSO (report de la commande du système de fédération début 2007) et sur le programme SICA.
+- **Titre** : La baisse des engagements a porté principalement sur le programme SSO (report de la commande du système de fédération début 2007) et sur le programme SICA.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11021,7 +10435,7 @@ HUS : retards industriels.
 <!-- entete-page: 298 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p298-t152 pages=298 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11044,7 +10458,7 @@ HUS : retards industriels.
 <!-- /tableau -->
 
 <!-- tableau id=p298-t373 pages=298 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -11057,7 +10471,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p298-t508 pages=298 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -11093,10 +10507,8 @@ Le décalage des engagements DNG3D s’explique par le glissement de « Kheper �
 
 ### DÉPENSES DE FONCTIONNEMENT
 
-### DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM)
-
 <!-- tableau id=p299-t247 pages=299 -->
-DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (TITRE 3 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -11106,10 +10518,8 @@ DÉPENSES DE FONCTIONNEMENT NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM (
 
 Les crédits LFI de cette sous-action (31 132 €), non identifiés dans la partie JPE du PAP 2006, ont été transférés en début de gestion sur la sous-action 89 de l’action 5 « soutien DGA ». Aucune dépense n'est donc enregistrée au titre de la sous action 20, en 2006. Ce mouvement a été consolidé lors de la construction budgétaire 2007 (ie aucun crédit à la sous-action 20 au PLF 2007). NB : Une dépense de fonctionnement (indemnité compensatrice SNCF) de 923 278 €, imputée sur la sous-action 20 par erreur car correspondant en réalité à une dépense de soutien de la DGA (action 5, sous-action 89), n'est pas reprise dans le tableau ci-dessus. Elle est rétablie dans la JPE de l'action 5, sous-action 89 ci-après. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p299-t500 pages=299 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 1 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11117,10 +10527,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0,00 | 2 845,16 | 2 845,16 | 0,00 | 1 516,88 | 1 516,88 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p299-t590 pages=299 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 1 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11128,10 +10536,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0 | 0,92 | 0,92 | 0 | 0,92 | 0,92 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p299-t681 pages=299 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 1 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11142,10 +10548,8 @@ SYNTHÈSE LPM ET HLPM
 <!-- p. 300 -->
 <!-- entete-page: 300 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### ACTION n° 02 : Équipement des forces terrestres
-
 <!-- tableau id=p300-t147 pages=300 -->
-ACTION n° 02 : Équipement des forces  terrestres
+- **Titre** : ACTION n° 02 : Équipement des forces  terrestres
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11153,20 +10557,16 @@ ACTION n° 02 : Équipement des forces  terrestres
 | Crédits de paiement | 50 282 405 | 1 734 890 726 | 49 586 025 | 1 585 277 467 | 1 634 863 492 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p300-t256 pages=300 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 56 903 864 | -428 762 736 | 31 313 735 | 151 485 872 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p300-t360 pages=300 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -11175,10 +10575,8 @@ DÉPENSES D’INVESTISSEMENT
 | FDC et ADP prévus | 15 104 991 |  | 15 104 991 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p300-t496 pages=300 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -11197,7 +10595,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 301 -->
 
 <!-- tableau id=p301-t165 pages=301 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -11208,10 +10606,8 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 | Première capacité opérationnelle significative | 2011 | 2011 |
 <!-- /tableau -->
 
-#### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p301-t286 pages=301 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11222,7 +10618,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p301-t396 pages=301 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -11231,7 +10627,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p301-t484 pages=301 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements |  |  |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11301,7 +10697,7 @@ L’écart sur les CP est dû à des retards industriels ainsi qu’aux mesures 
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 303 -->
 
 <!-- tableau id=p303-t139 pages=303 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -11318,7 +10714,7 @@ L’écart sur les CP est dû à des retards industriels ainsi qu’aux mesures 
 <!-- /tableau -->
 
 <!-- tableau id=p303-t281 pages=303 -->
-L’écart sur les engagements résulte de difficultés de négociation avec l’industrie.
+- **Titre** : L’écart sur les engagements résulte de difficultés de négociation avec l’industrie.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11356,7 +10752,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: 304 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p304-t152 pages=304 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années › Commandes Réno Cougar | PAP | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11366,7 +10762,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p304-t285 pages=304 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -11375,7 +10771,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p304-t394 pages=304 -->
-Commentaires :  Cf. § 5.2. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires :  Cf. § 5.2. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- |
@@ -11385,7 +10781,7 @@ Commentaires :  Cf. § 5.2. 5.2 – Utilisation des crédits de paiement au titr
 <!-- /tableau -->
 
 <!-- tableau id=p304-t486 pages=304 -->
-L’écart sur les engagements est dû à des décalages résultant d’ajustements de priorités.
+- **Titre** : L’écart sur les engagements est dû à des décalages résultant d’ajustements de priorités.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11408,7 +10804,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 #### III - DESCRIPTION TECHNIQUE
 
 <!-- tableau id=p305-t204 pages=305 -->
-Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | Jalons 2006 | PAP | RAP |
 | --- | --- | --- | --- |
@@ -11423,7 +10819,7 @@ Commentaires : Les efforts de l’industriel ont permis de livrer un nombre de c
 Années Avant 2003 2003 2004 2005 2006 Après 2006 Cible totale PAP 406 406 Commandes RAP 406 406 PAP 277 23 12 34 34 26 406
 
 <!-- tableau id=p305-t383 pages=305 -->
-CHAR LECLERC Livraisons RAP 277 23 12 37 44 13 406
+- **Titre** : CHAR LECLERC Livraisons RAP 277 23 12 37 44 13 406
 
 |  | Années |  | Avant 2003 | 2003 | 2004 | 2005 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11431,7 +10827,7 @@ CHAR LECLERC Livraisons RAP 277 23 12 37 44 13 406
 <!-- /tableau -->
 
 <!-- tableau id=p305-t526 pages=305 -->
-Commentaires : cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -11451,7 +10847,7 @@ Commentaires : Une partie des chars Leclerc livrés en 2006 l'a été en toute f
 <!-- entete-page: 306 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p306-t139 pages=306 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -11500,7 +10896,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 307 -->
 
 <!-- tableau id=p307-t156 pages=307 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | Jalons 2006 | PAP | RAP |
 | --- | --- | --- | --- |
@@ -11509,7 +10905,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p307-t270 pages=307 -->
-Commentaires : Cf. § 4.2. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Commentaires : Cf. § 4.2. 4.2 - Echéancier commandes-Livraisons
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11541,7 +10937,7 @@ Commentaires : VBL : livraison de 22 VBL par anticipation fin 2005, de 36 en 200
 <!-- /tableau -->
 
 <!-- tableau id=p307-t668 pages=307 -->
-L’écart en CP s’explique par les livraisons moins nombreuses que prévu d’AMX10RCR. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : L’écart en CP s’explique par les livraisons moins nombreuses que prévu d’AMX10RCR. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -11564,7 +10960,7 @@ L’écart en CP s’explique par les livraisons moins nombreuses que prévu d�
 <!-- entete-page: 308 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p308-t160 pages=308 -->
-L’écart sur les engagements résulte d’ajustements réalisés sur diverses affaires.
+- **Titre** : L’écart sur les engagements résulte d’ajustements réalisés sur diverses affaires.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11608,7 +11004,7 @@ Décalage suite à la revue de conception détaillée de mars 2006.
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 309 -->
 
 <!-- tableau id=p309-t139 pages=309 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11634,7 +11030,7 @@ Décalage suite à la revue de conception détaillée de mars 2006.
 <!-- /tableau -->
 
 <!-- tableau id=p309-t445 pages=309 -->
-Commentaires : Cf. § 4.2. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : Cf. § 4.2. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -11645,7 +11041,7 @@ Commentaires : Cf. § 4.2. 5.2 – Utilisation des crédits de paiement au titre
 <!-- /tableau -->
 
 <!-- tableau id=p309-t540 pages=309 -->
-Commentaires : cf. § 4.2.
+- **Titre** : Commentaires : cf. § 4.2.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11669,7 +11065,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant
 #### II - CONTENU PHYSIQUE
 
 <!-- tableau id=p310-t269 pages=310 -->
-Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -11680,7 +11076,7 @@ Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par 
 <!-- /tableau -->
 
 <!-- tableau id=p310-t378 pages=310 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11695,7 +11091,7 @@ Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par 
 <!-- /tableau -->
 
 <!-- tableau id=p310-t532 pages=310 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -11708,7 +11104,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p310-t667 pages=310 -->
-L’écart en AE est dû à un ajustement des priorités (report de 2006 à 2007 d’une commande de logistique série). 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : L’écart en AE est dû à un ajustement des priorités (report de 2006 à 2007 d’une commande de logistique série). 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -11756,7 +11152,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p311-t647 pages=311 -->
-En 2006, livraison de 279 VAB valorisés et de 162 VAB fiabilisés soit un total de 441 sur les 460 prévus. Les 19 restants ont été livrés en début d’année 2007. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : En 2006, livraison de 279 VAB valorisés et de 162 VAB fiabilisés soit un total de 441 sur les 460 prévus. Les 19 restants ont été livrés en début d’année 2007. 4.2 - Echéancier commandes-Livraisons
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11776,7 +11172,7 @@ Correction d’une erreur matérielle concernant ERYX (la commande relève du pr
 <!-- entete-page: 312 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p312-t191 pages=312 -->
-162 VAB fiabilisés ont par ailleurs été livrés en 2006. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 162 VAB fiabilisés ont par ailleurs été livrés en 2006. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -11793,7 +11189,7 @@ Correction d’une erreur matérielle concernant ERYX (la commande relève du pr
 <!-- /tableau -->
 
 <!-- tableau id=p312-t378 pages=312 -->
-Commentaires : cf. § 5.2 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : cf. § 5.2 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -11813,7 +11209,7 @@ Commentaires : cf. § 5.2 5.2 – Utilisation des crédits de paiement au titre 
 <!-- /tableau -->
 
 <!-- tableau id=p312-t558 pages=312 -->
-Montant des engagements 2006 revu à la baisse en raison du report en 2007 du VHM suite à un ajustement des priorités.
+- **Titre** : Montant des engagements 2006 revu à la baisse en raison du report en 2007 du VHM suite à un ajustement des priorités.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11856,7 +11252,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p313-t575 pages=313 -->
-Le décalage des jalons intermédiaires n’a pas d’incidence sur la mise en service opérationnel de la première section Terre en 2008. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Le décalage des jalons intermédiaires n’a pas d’incidence sur la mise en service opérationnel de la première section Terre en 2008. 4.2 - Echéancier commandes-Livraisons
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11876,7 +11272,7 @@ Suite à la réorganisation de la composante sol-air des armées, l’intégrali
 <!-- entete-page: 314 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p314-t165 pages=314 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -11896,7 +11292,7 @@ La baisse des engagements résulte de décalages d’essais technico-opérationn
 <!-- /tableau -->
 
 <!-- tableau id=p314-t409 pages=314 -->
-Commentaires : cf. § 5.1.
+- **Titre** : Commentaires : cf. § 5.1.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11918,7 +11314,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 315 -->
 
 <!-- tableau id=p315-t156 pages=315 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -11927,7 +11323,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p315-t236 pages=315 -->
-4.2 - Echéancier commandes-Livraisons Martha Etape 2
+- **Titre** : 4.2 - Echéancier commandes-Livraisons Martha Etape 2
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11938,7 +11334,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p315-t381 pages=315 -->
-Correction d’erreur matérielle par rapport au PAP 2006 : lire 87 au lieu de 100. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Correction d’erreur matérielle par rapport au PAP 2006 : lire 87 au lieu de 100. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -12010,7 +11406,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p316-t675 pages=316 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12026,7 +11422,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 317 -->
 
 <!-- tableau id=p317-t165 pages=317 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -12035,7 +11431,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p317-t252 pages=317 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements › COBRA |  | PAP RAP |  | Avant 2006 | Avant 2006 › 244,63 216,95 | 2006 › 19,18 31,55 | Total | Total › 263,81 248,5 |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12060,7 +11456,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: 318 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p318-t152 pages=318 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -12078,7 +11474,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p318-t306 pages=318 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12097,7 +11493,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p318-t484 pages=318 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -12119,7 +11515,7 @@ L’écart sur LRM est dû à un dégagement comptable.
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 319 -->
 
 <!-- tableau id=p319-t143 pages=319 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements › ACED › CAESAR › LRM NG › Autres | Engagements | PAP RAP |  | Avant 2006 | Avant 2006 › 164,75 165,26 › 265,86 264,15 › 77,46 70,81 › 517,42 502,12 | 2006 › 10,15 5,6 › 1,01 7,52 › 0,29 1,85 › 41,21 19,5 | Total | Total › 174,9 170,86 › 266,87 271,67 › 77,75 72,66 › 558,63 521,62 |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12177,7 +11573,7 @@ Le lancement de SGEA V1+ a été reprogrammé en 2007, compte tenu de la priorit
 <!-- /tableau -->
 
 <!-- tableau id=p320-t413 pages=320 -->
-La livraison du second système SGEA valo prévue en 2005 est intervenue en 2006 compte tenu de difficultés techniques rencontrées par l’industriel responsable du développement du système.
+- **Titre** : La livraison du second système SGEA valo prévue en 2005 est intervenue en 2006 compte tenu de difficultés techniques rencontrées par l’industriel responsable du développement du système.
 
 | SAEC |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12190,7 +11586,7 @@ La livraison du second système SGEA valo prévue en 2005 est intervenue en 2006
 <!-- /tableau -->
 
 <!-- tableau id=p320-t574 pages=320 -->
-Commentaires : cf. §4.1 ci-dessus. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : cf. §4.1 ci-dessus. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -12208,7 +11604,7 @@ L’augmentation du besoin d’AE s’explique par la commande de matériels de 
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 321 -->
 
 <!-- tableau id=p321-t139 pages=321 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -12222,7 +11618,7 @@ L’augmentation du besoin d’AE s’explique par la commande de matériels de 
 <!-- /tableau -->
 
 <!-- tableau id=p321-t278 pages=321 -->
-Pour les écarts sur les engagements en 2006, cf. commentaire § 5.1.
+- **Titre** : Pour les écarts sur les engagements en 2006, cf. commentaire § 5.1.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12249,7 +11645,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: 322 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p322-t191 pages=322 -->
-Commentaires : cf §4.1 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : cf §4.1 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -12258,7 +11654,7 @@ Commentaires : cf §4.1 V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagemen
 <!-- /tableau -->
 
 <!-- tableau id=p322-t278 pages=322 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12297,7 +11693,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 323 -->
 
 <!-- tableau id=p323-t178 pages=323 -->
-La date de fin des livraisons série est celle qui correspond à la cible révisée ci-dessous. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : La date de fin des livraisons série est celle qui correspond à la cible révisée ci-dessous. 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12323,7 +11719,7 @@ La cible totale fait l’objet d’une analyse approfondie dans le cadre global 
 <!-- /tableau -->
 
 <!-- tableau id=p323-t500 pages=323 -->
-La réduction de la commande PR4G VS4-IP a conduit à revoir à la baisse le montant des AE nécessaires. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : La réduction de la commande PR4G VS4-IP a conduit à revoir à la baisse le montant des AE nécessaires. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -12340,7 +11736,7 @@ La réduction de la commande PR4G VS4-IP a conduit à revoir à la baisse le mon
 <!-- /tableau -->
 
 <!-- tableau id=p323-t648 pages=323 -->
-Pour les écarts sur les engagements en 2006, cf. commentaire § 5.1.
+- **Titre** : Pour les écarts sur les engagements en 2006, cf. commentaire § 5.1.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12377,7 +11773,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p324-t546 pages=324 -->
-En 2006, commande de 52 systèmes et livraison de 74 VPC SIR. Un dernier lot de 20 VPC SIR présenté en décembre a été accepté en 2007. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : En 2006, commande de 52 systèmes et livraison de 74 VPC SIR. Un dernier lot de 20 VPC SIR présenté en décembre a été accepté en 2007. 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12401,7 +11797,7 @@ SIR étape 1 : Une erreur s’était glissée dans le PAP sur les livraisons 200
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 325 -->
 
 <!-- tableau id=p325-t167 pages=325 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -12441,7 +11837,7 @@ L’écart sur les AE résulte des mesures prises en gestion pour respecter les 
 <!-- /tableau -->
 
 <!-- tableau id=p325-t574 pages=325 -->
-Commentaires : cf. § 5.1.
+- **Titre** : Commentaires : cf. § 5.1.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12485,7 +11881,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p326-t600 pages=326 -->
-DRAC : retards industriels RMV Horizon : en 2006, rédaction des spécifications effectuée Rapsodie : décalage dû à des ajustements de priorités 4.2 - Echéancier commandes-Livraisons
+- **Titre** : DRAC : retards industriels RMV Horizon : en 2006, rédaction des spécifications effectuée Rapsodie : décalage dû à des ajustements de priorités 4.2 - Echéancier commandes-Livraisons
 
 |  |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12509,7 +11905,7 @@ RAPSODIE : réexamen du besoin militaire (réduction de cible).
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 327 -->
 
 <!-- tableau id=p327-t165 pages=327 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -12526,7 +11922,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p327-t352 pages=327 -->
-Commentaires : cf. IV. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : cf. IV. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -12546,7 +11942,7 @@ Commentaires : cf. IV. 5.2 – Utilisation des crédits de paiement au titre de 
 <!-- /tableau -->
 
 <!-- tableau id=p327-t519 pages=327 -->
-Commentaires : cf. IV.
+- **Titre** : Commentaires : cf. IV.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12582,7 +11978,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p328-t499 pages=328 -->
-Acquisition patrimoniale retenue 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Acquisition patrimoniale retenue 4.2 - Echéancier commandes-Livraisons
 
 |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12595,7 +11991,7 @@ Acquisition patrimoniale retenue 4.2 - Echéancier commandes-Livraisons
 <!-- /tableau -->
 
 <!-- tableau id=p328-t632 pages=328 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -12611,7 +12007,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 329 -->
 
 <!-- tableau id=p329-t152 pages=329 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -12662,7 +12058,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: 330 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p330-t139 pages=330 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12707,7 +12103,7 @@ La commande SPRAT a été réalisée fin 2005. En ce qui concerne les autres op�
 <!-- /tableau -->
 
 <!-- tableau id=p330-t682 pages=330 -->
-Commentaires : cf. § 5.1.
+- **Titre** : Commentaires : cf. § 5.1.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12744,7 +12140,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p331-t536 pages=331 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12755,7 +12151,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p331-t669 pages=331 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -12764,7 +12160,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p331-t751 pages=331 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -12778,7 +12174,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- entete-page: 332 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p332-t146 pages=332 -->
-L’écart sur les engagements est dû à des décalages résultant d’un ajustement des priorités.
+- **Titre** : L’écart sur les engagements est dû à des décalages résultant d’un ajustement des priorités.
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12819,10 +12215,8 @@ La STAT est principalement implantée à Satory où l’on trouve 6 groupements 
 
 Pour le reste du budget, la différence n’amène pas de commentaires particuliers, la différence entre LFI et exécution s’établissant à 3 % du budget. Hors carburants opérationnels, l’exécution est ainsi globalement conforme à la prévision. Les tableaux ci-dessous présentent la répartition des dépenses, par type, catégories et sous-catégories de coûts. En ce qui concerne les dépenses liées à l’homme et à l’activité, les montants de la dépense par catégories et sous-catégories de coûts reflètent la multiplicité des déplacements de personnel et de matériel entre Satory, où sont basés la majorité des groupements, et les différents camps d’entraînement, dans lesquels sont menés les programmes et opérations d’évaluation des divers matériels, tant en France, qu’en outre-mer ou à l’étranger.
 
-### Dépenses liées à l’homme :
-
 <!-- tableau id=p333-t268 pages=333 -->
-Dépenses liées à l’homme :
+- **Titre** : Dépenses liées à l’homme :
 
 | Catégorie de coûts | Sous catégorie de coûts | Prévision LFI | Consommation | Unité d'œuvre | Volume | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12838,10 +12232,8 @@ Dépenses liées à l’homme :
 | Total |  | 2 370 091 | 2 128 979 |  |  |  |
 <!-- /tableau -->
 
-### Dépenses liées à la structure :
-
 <!-- tableau id=p333-t495 pages=333 -->
-Dépenses liées à la structure :
+- **Titre** : Dépenses liées à la structure :
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévision LFI | Consommation | Unité d'œuvre | Volume | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12852,10 +12244,8 @@ Dépenses liées à la structure :
 | Total |  | 908 875 | 921 101 |  |  |  |
 <!-- /tableau -->
 
-### Dépenses liées à l’activité :
-
 <!-- tableau id=p333-t620 pages=333 -->
-Dépenses liées à l’activité :
+- **Titre** : Dépenses liées à l’activité :
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévision LFI | Consommation | Unité d'œuvre | Volume | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12875,10 +12265,8 @@ Dépenses liées à l’activité :
 
 ### COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p334-t174 pages=334 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 2 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12886,10 +12274,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0,00 | 1 227,33 | 1 227,33 | 0,00 | 1 581,55 | 1 581,55 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p334-t265 pages=334 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 2 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12897,10 +12283,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 49,59 | 4,43 | 54,02 | 49,59 | 3,62 | 53,21 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p334-t356 pages=334 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 2 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12908,10 +12292,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 1 227,33 | 54,02 | 1 281,35 | 1 581,55 | 3,62 | 1 585,17 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Équipement des forces navales
-
 <!-- tableau id=p334-t470 pages=334 -->
-ACTION n° 03 : Équipement des  forces navales
+- **Titre** : ACTION n° 03 : Équipement des  forces navales
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12919,20 +12301,16 @@ ACTION n° 03 : Équipement des  forces navales
 | Crédits de paiement | 16 426 161 | 2 400 569 514 | 14 443 402 | 2 395 100 547 | 2 409 543 949 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p334-t579 pages=334 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 45 087 815 | 745 891 336 | 44 684 114 | 237 678 315 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p334-t683 pages=334 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -12944,10 +12322,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 335 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 335 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p335-t150 pages=335 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -12974,7 +12350,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p335-t639 pages=335 -->
-Adaptation au M51 des SNLE :
+- **Titre** : Adaptation au M51 des SNLE :
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -12990,7 +12366,7 @@ La commande de la première adaptation au M51 des SNLE et le lancement de la pro
 <!-- entete-page: 336 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p336-t139 pages=336 -->
-SNLE NG :
+- **Titre** : SNLE NG :
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13003,7 +12379,7 @@ SNLE NG :
 <!-- /tableau -->
 
 <!-- tableau id=p336-t228 pages=336 -->
-Adaptation au M51 des SNLE :
+- **Titre** : Adaptation au M51 des SNLE :
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13016,7 +12392,7 @@ Adaptation au M51 des SNLE :
 <!-- /tableau -->
 
 <!-- tableau id=p336-t392 pages=336 -->
-Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13096,7 +12472,7 @@ Commentaires : Le marché de démantèlement de niveau 2 du « Foudroyant » a �
 <!-- entete-page: 338 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p338-t201 pages=338 -->
-Sans objet. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Sans objet. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13115,7 +12491,7 @@ Commentaires : L’écart sur les paiements résulte des mesures prises en gesti
 <!-- /tableau -->
 
 <!-- tableau id=p338-t436 pages=338 -->
-Commentaires : Cf. § 5.1.
+- **Titre** : Commentaires : Cf. § 5.1.
 
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13137,7 +12513,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 339 -->
 
 <!-- tableau id=p339-t204 pages=339 -->
-Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -13153,7 +12529,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- tableau id=p339-t371 pages=339 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  |  |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 |  | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13164,7 +12540,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- tableau id=p339-t621 pages=339 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13173,7 +12549,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p339-t714 pages=339 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -13186,7 +12562,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- entete-page: 340 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p340-t144 pages=340 -->
-Commentaires : L’écart sur les engagements est lié au recalage de diverses affaires relatives aux bâtiments de servitude et de service public.
+- **Titre** : Commentaires : L’écart sur les engagements est lié au recalage de diverses affaires relatives aux bâtiments de servitude et de service public.
 
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13216,7 +12592,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p340-t658 pages=340 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13234,7 +12610,7 @@ Commentaires : Le contrat de réalisation du porte avions n°2 (PA2) a été dé
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 341 -->
 
 <!-- tableau id=p341-t165 pages=341 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13253,7 +12629,7 @@ Commentaires : Le décalage d’un an de la notification du contrat PA2 induit u
 <!-- /tableau -->
 
 <!-- tableau id=p341-t395 pages=341 -->
-Commentaires : Cf. 5.1.
+- **Titre** : Commentaires : Cf. 5.1.
 
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13292,7 +12668,7 @@ Evolution par rapport au PAP : Le périmètre du programme Rafale comprend la fo
 <!-- /tableau -->
 
 <!-- tableau id=p342-t385 pages=342 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13305,7 +12681,7 @@ Evolution par rapport au PAP : Le périmètre du programme Rafale comprend la fo
 <!-- /tableau -->
 
 <!-- tableau id=p342-t538 pages=342 -->
-Commentaires : Cf. § II. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : Cf. § II. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13323,7 +12699,7 @@ Commentaires : L’augmentation de 21 M€ en AE pour le programme Rafale ACM et
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 343 -->
 
 <!-- tableau id=p343-t137 pages=343 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -13339,7 +12715,7 @@ Commentaires : L’augmentation de 21 M€ en AE pour le programme Rafale ACM et
 <!-- /tableau -->
 
 <!-- tableau id=p343-t282 pages=343 -->
-Commentaires : la baisse des engagements 2006 est liée à des ajustements de priorité, ainsi qu’aux dégagements réalisés lors de la mise en tranche conditionnelle de 2 avions.
+- **Titre** : Commentaires : la baisse des engagements 2006 est liée à des ajustements de priorité, ainsi qu’aux dégagements réalisés lors de la mise en tranche conditionnelle de 2 avions.
 
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13366,7 +12742,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: 344 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p344-t165 pages=344 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -13380,7 +12756,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p344-t301 pages=344 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13393,7 +12769,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p344-t427 pages=344 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13402,7 +12778,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p344-t510 pages=344 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -13443,7 +12819,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p345-t464 pages=345 -->
-Commentaires : Les livraisons ont été reportées de 2006 à 2007 en raison de difficultés dans le développement annoncées par l’industriel en octobre 2005. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Commentaires : Les livraisons ont été reportées de 2006 à 2007 en raison de difficultés dans le développement annoncées par l’industriel en octobre 2005. 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13456,7 +12832,7 @@ Commentaires : Les livraisons ont été reportées de 2006 à 2007 en raison de 
 <!-- /tableau -->
 
 <!-- tableau id=p345-t617 pages=345 -->
-Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13465,7 +12841,7 @@ Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engage
 <!-- /tableau -->
 
 <!-- tableau id=p345-t721 pages=345 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -13594,7 +12970,7 @@ Le nombre de livraisons d’avions Super Étendard Modernisé SEM STD 5 a été 
 <!-- /tableau -->
 
 <!-- tableau id=p348-t453 pages=348 -->
-Commentaires : L’augmentation des engagements s’explique par le montant définitif de la tranche ferme du contrat de réalisation MdCN. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : L’augmentation des engagements s’explique par le montant définitif de la tranche ferme du contrat de réalisation MdCN. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -13671,7 +13047,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: 350 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p350-t139 pages=350 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13684,7 +13060,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p350-t254 pages=350 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13706,7 +13082,7 @@ Commentaires : La diminution des paiements réalisés en 2006, par rapport aux p
 <!-- /tableau -->
 
 <!-- tableau id=p350-t505 pages=350 -->
-Commentaires : L’engagement de hausses économiques a été reporté après 2006.
+- **Titre** : Commentaires : L’engagement de hausses économiques a été reporté après 2006.
 
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13742,7 +13118,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p351-t407 pages=351 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2004 | 2004 | 2005 | 2006 | 2007 | Après 2007 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13764,7 +13140,7 @@ Commentaires : Des retards et aléas techniques ont donné lieu à un plan d’a
 <!-- /tableau -->
 
 <!-- tableau id=p351-t719 pages=351 -->
-Commentaires : Le décalage des paiements est dû au retard du programme. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : Le décalage des paiements est dû au retard du programme. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -13815,7 +13191,7 @@ Commentaires : 60 missiles à autodirecteur électromagnétique et 6 missiles d�
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 353 -->
 
 <!-- tableau id=p353-t139 pages=353 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13845,7 +13221,7 @@ Commentaires : 60 missiles à autodirecteur électromagnétique et 6 missiles d�
 <!-- /tableau -->
 
 <!-- tableau id=p353-t528 pages=353 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -13905,7 +13281,7 @@ Commentaires : L’aboutissement des négociations avec l’industrie et un ajus
 <!-- /tableau -->
 
 <!-- tableau id=p354-t730 pages=354 -->
-. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : . V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13945,7 +13321,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: 356 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p356-t165 pages=356 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -13956,7 +13332,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p356-t264 pages=356 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13969,7 +13345,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p356-t392 pages=356 -->
-. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : . V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -13978,7 +13354,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p356-t493 pages=356 -->
-Commentaires : Des crédits supplémentaires ont été ouverts par LFR, comme prévu dans le PAP 2006. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : Des crédits supplémentaires ont été ouverts par LFR, comme prévu dans le PAP 2006. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | Engagements | Engagements |  | Avant 2006 | 2006 | Total |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14027,7 +13403,7 @@ Commentaires : La qualification du système est désormais prévue en juillet 20
 <!-- /tableau -->
 
 <!-- tableau id=p357-t654 pages=357 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14036,7 +13412,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p357-t739 pages=357 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -14098,7 +13474,7 @@ Commentaires : Voir 4.1
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 359 -->
 
 <!-- tableau id=p359-t191 pages=359 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14107,7 +13483,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p359-t298 pages=359 -->
-Commentaires : Les écarts AE et CP sont justifiés par le retard du programme. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : Les écarts AE et CP sont justifiés par le retard du programme. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -14138,10 +13514,8 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- p. 360 -->
 <!-- entete-page: 360 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-#### 4.1 – Calendrier
-
 <!-- tableau id=p360-t126 pages=360 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Evénements | Dates | Dates |
 | --- | --- | --- |
@@ -14166,7 +13540,7 @@ Commentaires : La livraison de la documentation technique utilisateur a été re
 <!-- /tableau -->
 
 <!-- tableau id=p360-t390 pages=360 -->
-. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : . V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14175,7 +13549,7 @@ Commentaires : La livraison de la documentation technique utilisateur a été re
 <!-- /tableau -->
 
 <!-- tableau id=p360-t532 pages=360 -->
-Commentaires : Les écarts constatés sur les paiements sont liés à des retards industriels relatifs aux moyens de soutien (cf. § 4.1). 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : Les écarts constatés sur les paiements sont liés à des retards industriels relatifs aux moyens de soutien (cf. § 4.1). 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements en 2006 › 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -14266,7 +13640,7 @@ Le décalage des premières livraisons séries RMV Mistral ainsi que le report d
 <!-- /tableau -->
 
 <!-- tableau id=p362-t549 pages=362 -->
-Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14290,7 +13664,7 @@ Commentaires : L’écart en paiements résulte pour partie de la baisse des eng
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 363 -->
 
 <!-- tableau id=p363-t137 pages=363 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -14316,7 +13690,7 @@ Commentaires : L’écart en paiements résulte pour partie de la baisse des eng
 <!-- /tableau -->
 
 <!-- tableau id=p363-t355 pages=363 -->
-Commentaires : Cf. § 5.1.
+- **Titre** : Commentaires : Cf. § 5.1.
 
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements sur total des engagements fin 2006 › 2006 | Paiements sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14350,7 +13724,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: 364 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p364-t204 pages=364 -->
-Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -14359,7 +13733,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- tableau id=p364-t280 pages=364 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2005 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14372,7 +13746,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- tableau id=p364-t417 pages=364 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14381,7 +13755,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p364-t495 pages=364 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -14427,7 +13801,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p365-t485 pages=365 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14454,7 +13828,7 @@ Commentaires : Les réceptions des BPC 1 et 2 ont été reportées en raison de 
 <!-- entete-page: 366 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p366-t137 pages=366 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -14490,7 +13864,7 @@ Néant.
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 367 -->
 
 <!-- tableau id=p367-t165 pages=367 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14499,7 +13873,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p367-t246 pages=367 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -14529,7 +13903,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : II - CONTENU PHYSIQUE E
 <!-- entete-page: 368 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p368-t165 pages=368 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Lancement opérations : | PAP | RAP |
 | --- | --- | --- |
@@ -14549,7 +13923,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p368-t381 pages=368 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14671,7 +14045,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 371 -->
 
 <!-- tableau id=p371-t165 pages=371 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  |  | PLF | Prévision LFI | Consommation | Ecart consommation / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14680,7 +14054,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p371-t256 pages=371 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -14727,10 +14101,8 @@ Dépenses liées à l’homme : 64 333 €. Ces dépenses correspondent majorita
 
 - Achat, location et entretien des matériels : Ces dépenses de l’ordre de 45 000 € couvrent l’ensemble des besoins courants liés aux essais et études de ces deux organismes de soutien des forces navales. En outre, en 2006, des dépenses de soutien aux forces navales, non prévues en construction budgétaire ont été imputées sur cette sous-action, à hauteur de 3,997 M€ et financées par transfert interne au programme. COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p372-t492 pages=372 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 3 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14738,10 +14110,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0,00 | 3 096,47 | 3 096,47 | 0,00 | 2 391,11 | 2 391,11 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p372-t583 pages=372 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 3 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14749,10 +14119,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 14,44 | 4,16 | 18,60 | 14,44 | 4,14 | 18,58 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p372-t674 pages=372 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 3 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14763,10 +14131,8 @@ SYNTHÈSE LPM ET HLPM
 <!-- p. 373 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 373 -->
 
-### ACTION n° 04 : Équipement des forces aériennes
-
 <!-- tableau id=p373-t147 pages=373 -->
-ACTION n° 04 : Équipement des   forces aériennes
+- **Titre** : ACTION n° 04 : Équipement des   forces aériennes
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -14774,20 +14140,16 @@ ACTION n° 04 : Équipement des   forces aériennes
 | Crédits de paiement | 58 831 243 | 2 388 638 518 | 57 838 098 | 2 528 873 254 | 2 586 711 352 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p373-t256 pages=373 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 39 247 314 | -2 089 324 116 | 45 348 518 | 490 121 716 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p373-t360 pages=373 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14796,10 +14158,8 @@ DÉPENSES D’INVESTISSEMENT
 | FDC et ADP prévus | 8 124 000 |  | 8 124 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p373-t496 pages=373 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -14824,7 +14184,7 @@ Outre le programme Mirage 2000N K3 et l’adaptation à l’ASMPA du Rafale, la 
 <!-- entete-page: 374 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p374-t191 pages=374 -->
-Evolution par rapport au PAP : néant. IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant. IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Matériels | Evénements | Dates | Dates |
 | --- | --- | --- | --- |
@@ -14858,7 +14218,7 @@ Commentaires : La rénovation des ravitailleurs C135 a été scindée en deux ph
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 375 -->
 
 <!-- tableau id=p375-t165 pages=375 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14955,7 +14315,7 @@ Evolution par rapport au PAP :
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 377 -->
 
 <!-- tableau id=p377-t165 pages=377 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -14965,7 +14325,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p377-t253 pages=377 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14978,7 +14338,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p377-t390 pages=377 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -14987,7 +14347,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p377-t475 pages=377 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements |  |  |  | Avant 2006 | 2006 | Total | Total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15016,7 +14376,7 @@ L'A400M sera un avion de transport quadri moteurs à aile haute. Il disposera d'
 #### III - DESCRIPTION TECHNIQUE
 
 <!-- tableau id=p378-t280 pages=378 -->
-Evolution par rapport au PAP : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -15031,7 +14391,7 @@ Evolution par rapport au PAP : IV – CALENDRIER – DATES CLES – ECHEANCIER C
 <!-- /tableau -->
 
 <!-- tableau id=p378-t427 pages=378 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15053,7 +14413,7 @@ Commentaires : L’industriel AMSL a annoncé en mars 2007 un report de trois mo
 <!-- /tableau -->
 
 <!-- tableau id=p378-t730 pages=378 -->
-Commentaires : Voir ci-dessous pour la partie CP. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : Voir ci-dessous pour la partie CP. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -15091,7 +14451,7 @@ Les C130  assurent notamment les missions de projection inter-théâtres, de man
 #### III - DESCRIPTION TECHNIQUE
 
 <!-- tableau id=p379-t672 pages=379 -->
-Evolution par rapport au PAP : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -15103,10 +14463,8 @@ Commentaires : La notification de la rénovation C130 a été décalée de 2006 
 <!-- p. 380 -->
 <!-- entete-page: 380 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### CASA 235
-
 <!-- tableau id=p380-t152 pages=380 -->
-CASA 235
+- **Titre** : CASA 235
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15119,7 +14477,7 @@ CASA 235
 <!-- /tableau -->
 
 <!-- tableau id=p380-t291 pages=380 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -15206,7 +14564,7 @@ Le périmètre du programme Rafale comprend la fourniture de 228 avions air, ave
 <!-- entete-page: 382 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p382-t177 pages=382 -->
-Commentaire : la mise en service opérationnel du premier escadron air est intervenue avec 3 mois d’avance sur le calendrier initial. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Commentaire : la mise en service opérationnel du premier escadron air est intervenue avec 3 mois d’avance sur le calendrier initial. 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15275,7 +14633,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Biplace dérivé du 
 #### III - DESCRIPTION TECHNIQUE
 
 <!-- tableau id=p383-t620 pages=383 -->
-Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -15295,7 +14653,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- entete-page: 384 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p384-t139 pages=384 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15308,7 +14666,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- tableau id=p384-t278 pages=384 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -15317,7 +14675,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p384-t358 pages=384 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -15360,7 +14718,7 @@ Evolution par rapport au PAP : Néant III - DESCRIPTION TECHNIQUE Evolution par 
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 385 -->
 
 <!-- tableau id=p385-t165 pages=385 -->
-IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 |  | PAP | RAP |
 | --- | --- | --- |
@@ -15373,7 +14731,7 @@ IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Cal
 <!-- /tableau -->
 
 <!-- tableau id=p385-t339 pages=385 -->
-Commentaires : Les livraisons ont été reportées de 2006 à 2007 en raison de difficultés dans le développement annoncées par l’industriel en octobre 2005. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Commentaires : Les livraisons ont été reportées de 2006 à 2007 en raison de difficultés dans le développement annoncées par l’industriel en octobre 2005. 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15386,7 +14744,7 @@ Commentaires : Les livraisons ont été reportées de 2006 à 2007 en raison de 
 <!-- /tableau -->
 
 <!-- tableau id=p385-t514 pages=385 -->
-Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -15395,7 +14753,7 @@ Commentaires : Cf. § 4.1. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engage
 <!-- /tableau -->
 
 <!-- tableau id=p385-t606 pages=385 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -15435,7 +14793,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p386-t518 pages=386 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15446,7 +14804,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p386-t628 pages=386 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -15455,7 +14813,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p386-t733 pages=386 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements en 2006 › 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15523,7 +14881,7 @@ Commentaires : La réception de 10 missiles, initialement prévue en 2006 est in
 <!-- /tableau -->
 
 <!-- tableau id=p388-t233 pages=388 -->
-Commentaires : Cf. § 5.2. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : Cf. § 5.2. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements en › 2006 | Engagements en | 2006 | Total engagements | Total engagements | fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15551,7 +14909,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 #### III - DESCRIPTION TECHNIQUE
 
 <!-- tableau id=p388-t726 pages=388 -->
-Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Evénements | + | Dates | Dates |
 | --- | --- | --- | --- |
@@ -15574,7 +14932,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- tableau id=p389-t220 pages=389 -->
-. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : . V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -15595,7 +14953,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- tableau id=p389-t386 pages=389 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements en 2006 › 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15653,7 +15011,7 @@ Evolution par rapport au PAP : néant III - DESCRIPTION TECHNIQUE Evolution par 
 <!-- /tableau -->
 
 <!-- tableau id=p390-t472 pages=390 -->
-Commentaires : Le prototype (un COUGAR MK2) a été remis au standard EC725 et livré en 2005. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : Le prototype (un COUGAR MK2) a été remis au standard EC725 et livré en 2005. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/L FI |
 | --- | --- | --- | --- | --- | --- |
@@ -15662,7 +15020,7 @@ Commentaires : Le prototype (un COUGAR MK2) a été remis au standard EC725 et l
 <!-- /tableau -->
 
 <!-- tableau id=p390-t574 pages=390 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 |  | EC 725 |  | PAP (a) RAP (b) | Engagements › 189,95 201,3 | Engagements › Avant 2006 › 189,95 201,3 |  | antérieurs à 2006 | antérieurs à 2006 | Engagements en 2006 | Engagements en 2006 › 2006 › 0,24 1,01 | Engagements en 2006 |  | Total engagements fin 2006 | Total engagements fin 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total › 190,19 202,31 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15700,7 +15058,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p391-t549 pages=391 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15711,7 +15069,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p391-t642 pages=391 -->
-. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : . V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -15720,7 +15078,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- /tableau -->
 
 <!-- tableau id=p391-t744 pages=391 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements en 2006 › 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15774,7 +15132,7 @@ Néant. V – ASPECTS FINANCIERS
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 393 -->
 
 <!-- tableau id=p393-t139 pages=393 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -15801,7 +15159,7 @@ Néant. V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p393-t424 pages=393 -->
-Commentaires : Voir §5.2 pour les commentaires relatifs aux CP. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : Voir §5.2 pour les commentaires relatifs aux CP. 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements en 2006 › 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15860,10 +15218,8 @@ Evénements Dates Commentaires : 150 missiles (142 à autodirecteur électromagn
 | ›› Livraison de 192 MICA | Courant 2006 | 2006-2007 |
 <!-- /tableau -->
 
-#### 4.2 - Echéancier commandes-Livraisons
-
 <!-- tableau id=p394-t670 pages=394 -->
-4.2 - Echéancier commandes-Livraisons
+- **Titre** : 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15888,7 +15244,7 @@ Programmes PLF Prévision LFI Consommation Ecart consommation/LFI
 <!-- /tableau -->
 
 <!-- tableau id=p395-t204 pages=395 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements en 2006 › 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15947,7 +15303,7 @@ Commentaires : La réduction de cible des systèmes SAMP/T destinés à l’arm�
 <!-- /tableau -->
 
 <!-- tableau id=p396-t405 pages=396 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements en 2006 › 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15957,7 +15313,7 @@ Commentaires : La réduction de cible des systèmes SAMP/T destinés à l’arm�
 <!-- /tableau -->
 
 <!-- tableau id=p396-t529 pages=396 -->
-Commentaires : La baisse des engagements résulte de décalages d’essais technico-opérationnels (ajustement de priorités).
+- **Titre** : Commentaires : La baisse des engagements résulte de décalages d’essais technico-opérationnels (ajustement de priorités).
 
 |  |  | Paiements sur engagements antérieurs à 2006 › Avant 2006 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements 2006 › 2006 | Paiements sur engagements 2006 › Après 2006 | Paiements sur engagements 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Paiements restants › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15987,7 +15343,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 Evénements Dates Programmes Jalons 2006 PAP RAP SDCA Livraison du 4
 
 <!-- tableau id=p397-t362 pages=397 -->
-ème avion amélioré (RSIP) 2006 17/05/06 4.2 - Echéancier commandes-Livraisons
+- **Titre** : ème avion amélioré (RSIP) 2006 17/05/06 4.2 - Echéancier commandes-Livraisons
 
 | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15998,7 +15354,7 @@ Evénements Dates Programmes Jalons 2006 PAP RAP SDCA Livraison du 4
 <!-- /tableau -->
 
 <!-- tableau id=p397-t468 pages=397 -->
-. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : . V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -16017,7 +15373,7 @@ Evénements Dates Programmes Jalons 2006 PAP RAP SDCA Livraison du 4
 <!-- /tableau -->
 
 <!-- tableau id=p397-t691 pages=397 -->
-Commentaires : Pour l’écart sur les CP : voir ci-dessous 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : Commentaires : Pour l’écart sur les CP : voir ci-dessous 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements en 2006 › 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -16067,7 +15423,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE 1. Système de tél�
 #### III - DESCRIPTION TECHNIQUE
 
 <!-- tableau id=p398-t708 pages=398 -->
-Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Evénements | Dates | Dates |
 | --- | --- | --- |
@@ -16098,7 +15454,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- tableau id=p399-t253 pages=399 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -16134,7 +15490,7 @@ I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHY
 <!-- entete-page: 400 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p400-t217 pages=400 -->
-Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Evénements | Dates | Dates |
 | --- | --- | --- |
@@ -16147,7 +15503,7 @@ Commentaires : L’écart résulte d’un ajustement des priorités. Le service 
 #### 4.2 - Echéancier commandes-Livraisons
 
 <!-- tableau id=p400-t442 pages=400 -->
-Néant. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Néant. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -16181,7 +15537,7 @@ Commentaires : L’écart en AE s’explique par :
 ### RENSEIGNEMENT DES FORCES AÉRIENNES
 
 <!-- tableau id=p401-t300 pages=401 -->
-I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP :
+- **Titre** : I - BESOINS OPERATIONNELS Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rapport au PAP :
 
 | Matériel | Cible | Cible |
 | --- | --- | --- |
@@ -16194,7 +15550,7 @@ Des ajustements de priorités ont conduit à réduire de 15 à 12 le nombre de n
 #### III - DESCRIPTION TECHNIQUE
 
 <!-- tableau id=p401-t479 pages=401 -->
-Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier Evénements Dates
+- **Titre** : Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier Evénements Dates
 
 | Programme | Jalon 2006 | PAP | RAP |
 | --- | --- | --- | --- |
@@ -16202,7 +15558,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- /tableau -->
 
 <!-- tableau id=p401-t598 pages=401 -->
-Commentaires : Le report de cinq mois de la qualification fonctionnelle de la nacelle de reconnaissance de nouvelle génération n’a pas d’impact opérationnel. 4.2 - Echéancier commandes-Livraisons
+- **Titre** : Commentaires : Le report de cinq mois de la qualification fonctionnelle de la nacelle de reconnaissance de nouvelle génération n’a pas d’impact opérationnel. 4.2 - Echéancier commandes-Livraisons
 
 |  | Années |  | Avant 2002 | 2002 | 2003 | 2004 | 2005 | 2006 | Après 2006 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16259,7 +15615,7 @@ AUTRES : comprend le système de drone intérimaire MALE SIDM Commentaires : Les
 | › | RAP (b) | 351,39 | -2,46 |  | 348,93 |
 |  | Ecart (b) – (a) | 1,10 | -44,66 |  | -43,56 |
 
-* comprend le système de drone intérimaire MALE SIDM
+- **Note** : * comprend le système de drone intérimaire MALE SIDM
 <!-- /tableau -->
 
 <!-- tableau id=p402-t534 pages=402 -->
@@ -16279,7 +15635,7 @@ AUTRES : comprend le système de drone intérimaire MALE SIDM Commentaires : Les
 | › | RAP (b) | 162,66 |  |  |  |  |  |  | 35,61 | 150,66 | 348,93 |
 | › | Ecart (b) – (a) | -8,45 |  |  |  |  |  |  | -2,35 | -32,75 | -43,56 |
 
-* comprend le système de drone intérimaire MALE SIDM
+- **Note** : * comprend le système de drone intérimaire MALE SIDM
 <!-- /tableau -->
 
 <!-- p. 403 -->
@@ -16303,7 +15659,7 @@ Evolution par rapport au PAP : néant IV – CALENDRIER – DATES CLES – ECHEA
 <!-- entete-page: 404 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p404-t152 pages=404 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -16364,7 +15720,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 405 -->
 
 <!-- tableau id=p405-t139 pages=405 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Programmes |  | Engagements antérieurs à 2006 › Avant 2006 | Engagements en 2006 › 2006 | Total engagements fin 2006 | Total engagements fin 2006 › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -16488,10 +15844,8 @@ La formation et l’instruction recouvrent des dépenses de documentation, de lo
 | Total | 80 977 |  |  |  |
 <!-- /tableau -->
 
-### Dépenses liées à l’activité :
-
 <!-- tableau id=p407-t715 pages=407 -->
-Dépenses liées à l’activité :
+- **Titre** : Dépenses liées à l’activité :
 
 | Catégorie de coûts | Sous-catégorie de coûts | Consommation | Unité d'œuvre | Volume | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -16504,10 +15858,8 @@ Dépenses liées à l’activité :
 
 ### COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p408-t174 pages=408 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 4 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16515,10 +15867,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0,00 | 1 376,47 | 1 376,47 | 0,00 | 2 527,78 | 2 527,78 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p408-t265 pages=408 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 4 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16526,10 +15876,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 57,84 | 1,64 | 59,48 | 57,84 | 1,33 | 59,17 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p408-t356 pages=408 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 4 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16537,10 +15885,8 @@ SYNTHÈSE LPM ET HLPM
 | Consommation | 1 376,47 | 59,48 | 1 435,95 | 2 527,78 | 59,17 | 2 586,95 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Préparation et conduite des opérations d’armement
-
 <!-- tableau id=p408-t470 pages=408 -->
-ACTION n° 05 : Préparation et  conduite des opérations d’armement
+- **Titre** : ACTION n° 05 : Préparation et  conduite des opérations d’armement
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -16548,10 +15894,8 @@ ACTION n° 05 : Préparation et  conduite des opérations d’armement
 | Crédits de paiement | 886 457 721 | 1 271 584 367 | 898 666 183 | 434 327 581 | 1 332 993 764 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p408-t579 pages=408 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16559,10 +15903,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 55 393 594 |  | 55 393 594 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p408-t694 pages=408 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16574,10 +15916,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 409 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 409 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p409-t150 pages=409 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -16615,7 +15955,7 @@ Cette sous-action supporte notamment les marchés réalisés par le programme 14
 <!-- entete-page: 410 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p410-t139 pages=410 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements | + | Avant 2006 | 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -16667,7 +16007,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 411 -->
 
 <!-- tableau id=p411-t165 pages=411 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -16697,7 +16037,7 @@ L’écart entre l’exécution 2006 et le PAP 2006 en CP résulte de divers mou
 <!-- /tableau -->
 
 <!-- tableau id=p411-t490 pages=411 -->
-Les engagements 2006 ont été contraints du fait du montant plus élevé que prévu des paiements inéluctables en 2006 (cf. tableau ci-dessous).
+- **Titre** : Les engagements 2006 ont été contraints du fait du montant plus élevé que prévu des paiements inéluctables en 2006 (cf. tableau ci-dessous).
 
 | Paiements | + | sur engagements antérieurs à 2006 › Avant 2006 | sur engagements antérieurs à 2006 › 2006 | sur engagements antérieurs à 2006 › Après 2006 | sur engagements antérieurs à 2006 › Total | sur engagements 2006 › 2006 | sur engagements 2006 › Après 2006 | sur engagements 2006 › Total | sur total des engagements fin 2006 › 2006 | sur total des engagements fin 2006 › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16722,10 +16062,8 @@ Au cours de l’exécution 2005, l’application de la norme de paiements et des
 
 ### DÉPENSES DE FONCTIONNEMENT
 
-### 1. Dépenses de fonctionnement ne relevant pas du périmètre financier de la LPM (titre 3 HLPM)
-
 <!-- tableau id=p412-t210 pages=412 -->
-\1. Dépenses de fonctionnement ne relevant pas du périmètre financier de la LPM (titre 3 HLPM)
+- **Titre** : 1. Dépenses de fonctionnement ne relevant pas du périmètre financier de la LPM (titre 3 HLPM)
 
 | Type de prestation | PLF (en M€) | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -16779,10 +16117,8 @@ Dépenses liées à la structure :
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### Dépenses d’investissement ne relevant pas du périmètre financier de la LPM (titre 5 HLPM)
-
 <!-- tableau id=p414-t616 pages=414 -->
-Dépenses d’investissement ne relevant pas du périmètre financier de la LPM (titre 5 HLPM)
+- **Titre** : Dépenses d’investissement ne relevant pas du périmètre financier de la LPM (titre 5 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -16793,10 +16129,8 @@ Des dépenses d’investissement ont été réalisées alors que les crédits é
 
 ### DÉPENSES D’INTERVENTION
 
-### Dépenses d’intervention ne relevant pas du périmètre financier de la LPM (titre 6 HLPM)
-
 <!-- tableau id=p414-t760 pages=414 -->
-Dépenses d’intervention ne relevant pas du périmètre financier de la LPM (titre 6 HLPM)
+- **Titre** : Dépenses d’intervention ne relevant pas du périmètre financier de la LPM (titre 6 HLPM)
 
 | Type de prestation | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- |
@@ -16821,7 +16155,7 @@ Evolution par rapport au PAP : néant II - CONTENU PHYSIQUE Evolution par rappor
 #### 4.2 - Echéancier commandes-Livraisons
 
 <!-- tableau id=p415-t661 pages=415 -->
-Commentaires : En cohérence avec les besoins opérationnels. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
+- **Titre** : Commentaires : En cohérence avec les besoins opérationnels. V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2006 (M€ courants)
 
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -16835,7 +16169,7 @@ L’écart entre la LFI et les dépenses effectivement constatées recouvre nota
 <!-- entete-page: 416 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p416-t143 pages=416 -->
-5.2 – Utilisation des crédits de paiement au titre de l’année 2006
+- **Titre** : 5.2 – Utilisation des crédits de paiement au titre de l’année 2006
 
 | Engagements |  |  |  | Avant 2006 | 2006 | Total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16851,10 +16185,8 @@ L’écart entre la LFI et les dépenses effectivement constatées recouvre nota
 
 ### COÛTS SYNTHÉTIQUES
 
-### DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p416-t365 pages=416 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 5 | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16862,10 +16194,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM
 | Consommation | 0,00 | 238,34 | 238,34 | 0,00 | 277,73 | 277,73 |
 <!-- /tableau -->
 
-### DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
-
 <!-- tableau id=p416-t455 pages=416 -->
-DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
+- **Titre** : DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 
 | Action 5 |  | AE (en M€) › Titre 2 | AE (en M€) › Hors T2 | AE (en M€) › Total | CP (en M€) › Titre 2 | CP (en M€) › Hors T2 | CP (en M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16880,10 +16210,8 @@ DÉPENSES NE RELEVANT PAS DU PÉRIMÈTRE FINANCIER DE LA LPM
 | › | Consommation | 898,66 | 335,79 | 1 234,45 | 898,66 | 156,49 | 1 055,15 |
 <!-- /tableau -->
 
-### SYNTHÈSE LPM ET HLPM
-
 <!-- tableau id=p416-t608 pages=416 -->
-SYNTHÈSE LPM ET HLPM
+- **Titre** : SYNTHÈSE LPM ET HLPM
 
 | Action 5 | AE (en M€) › LPM | AE (en M€) › HLPM | AE (en M€) › TOTAL | CP (en M€) › LPM | CP (en M€) › HLPM | CP (en M€) › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16896,10 +16224,8 @@ SYNTHÈSE LPM ET HLPM
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p417-t221 pages=417 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17027,10 +16353,8 @@ L’ENERGIE
 <!-- p. 421 -->
 <!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 421 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p421-t147 pages=421 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |

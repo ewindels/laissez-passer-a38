@@ -180,10 +180,8 @@ La structure des quatre programmes n’a pas évolué entre 2011 et 2012 (pas de
 
 Les crédits non consommés s'élèvent à 278 M€ en AE (dont environ 57 %  au titre du programme 102, 30 % au titre du programme 103, 4 % au titre du programme 111 et 9 % au titre du programme 155). En CP, ils s’élèvent à 274 M€ (dont 44 % pour le programme 102 et autant pour le programme 103), ce qui est moins élevé en montant qu’en 2011 (684 M€ en AE et 334 M€ en CP). Le taux de consommation des crédits progresse pour les AE (97,5 % contre 94,7 % en 2011) et stagne pour les CP (97,4 % en 2012, 97,2 % en 2011), compte tenu de la diminution des crédits ouverts en 2012.
 
-##### Aperçu général de l’exécution des crédits
-
 <!-- tableau id=p009-t466 pages=9 -->
-Aperçu général de l’exécution des crédits
+- **Titre** : Aperçu général de l’exécution des crédits
 
 | Mission / programmes | Autorisations d’engagement (AE) en M€ › LFI | Autorisations d’engagement (AE) en M€ › Crédits disponibles* | Autorisations d’engagement (AE) en M€ › Crédits consommés |
 | --- | --- | --- | --- |
@@ -193,7 +191,7 @@ Aperçu général de l’exécution des crédits
 | P 155 | 738,31 | 773,49 | 747,38 |
 | Mission Travail et emploi (hors personnels DGEFP) | 10 071,17 | 10 909,91 | 10 631,77 |
 
-* crédits disponibles = lois de finances et décret d’avances + solde des mouvements de toute nature + fonds de concours et attribution de produits Sources : DGEFP / DAGEMO / Chorus / CBCM / RAP 2012
+- **Note** : * crédits disponibles = lois de finances et décret d’avances + solde des mouvements de toute nature + fonds de concours et attribution de produits Sources : DGEFP / DAGEMO / Chorus / CBCM / RAP 2012
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -208,7 +206,7 @@ Aperçu général de l’exécution des crédits
 | P 155 | 742,06 | 784,53 | 761,70 |
 | Mission Travail et emploi (hors personnels DGEFP) | 10 103,19 | 10 621,73 | 10 344,25 |
 
-* crédits disponibles = LF et décret d’avances + solde des mouvements + fonds de concours et attribution de produits     Sources : DGEFP / DAGEMO / Chorus / CBCM
+- **Note** : * crédits disponibles = LF et décret d’avances + solde des mouvements + fonds de concours et attribution de produits Sources : DGEFP / DAGEMO / Chorus / CBCM
 <!-- /tableau -->
 
 Les crédits non consommés dépassent les ouvertures de crédits non gagées par la mission en décret d'avance pour les CP (274 M€ pour 94 M€) comme pour les AE (278 M€ pour 260 M€)2.
@@ -217,10 +215,8 @@ L’écart entre les crédits consommés et les crédits disponibles sur la miss
 
 #### 2 - Evolution des dépenses : la baisse se poursuit sur 2012
 
-##### Evolution des dépenses sur la période 2010-2012
-
 <!-- tableau id=p010-t477 pages=10 -->
-Evolution des dépenses sur la période 2010-2012
+- **Titre** : Evolution des dépenses sur la période 2010-2012
 
 | En M€ | 2010 › AE | 2010 › CP | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -229,9 +225,9 @@ Evolution des dépenses sur la période 2010-2012
 | P 111 | 44 | 70 | 115 | 67 | 68 | 87 |
 | P 155 | 806 | 815 | 838 | 748 | 747 | 762 |
 | mission | 13 405 | 13 300 | 12 285 | 11 746 | 10 631 | 10 344 |
-<!-- /tableau -->
 
-Source : INDIA, puis Chorus, CBCM / RAP 2012
+- **Source** : INDIA, puis Chorus, CBCM / RAP 2012
+<!-- /tableau -->
 
 Entre 2010 et 2012, on observe une forte baisse des dépenses de la mission (- 21 % en AE et – 22 % en CP), due aux réductions opérées sur les programmes les plus lourds (- 23 % en CP sur le programme 102 et    – 35 % sur le programme 103).
 
@@ -248,10 +244,8 @@ Cette diminution des crédits a porté à titre principal sur les dépenses d’
 
 La LFI pour 2012 s’est inscrite dans la trajectoire triennale de réduction des dépenses publiques 2011-2013 après la mise en œuvre du plan de relance sur 2009 et 2010. Les crédits inscrits en LFI sur les programmes les plus importants de la mission diminuaient sensiblement, en autorisations d’engagement comme en crédits de paiement :
 
-##### Crédits inscrits en LFI au titre des programmes 102 et 103
-
 <!-- tableau id=p011-t383 pages=11 -->
-Crédits inscrits en LFI au titre des programmes 102 et 103
+- **Titre** : Crédits inscrits en LFI au titre des programmes 102 et 103
 
 |  | LFI 2011 › AE | LFI 2011 › CP | LFI 2012 › AE | LFI 2012 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -316,10 +310,8 @@ En avril 2012, le CBCM a estimé qu’il n’était pas « en mesure de donner u
 
 #### 1 - Une mise en réserve de crédits conforme aux instructions
 
-##### Crédits mis en réserve (y compris le surgel)
-
 <!-- tableau id=p014-t328 pages=14 -->
-Crédits mis en réserve (y compris le surgel)
+- **Titre** : Crédits mis en réserve (y compris le surgel)
 
 | En M€ | AE › LFI | AE › réserve | AE › % | CP › LFI | CP › réserve | CP › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -330,9 +322,9 @@ Crédits mis en réserve (y compris le surgel)
 | - Titre 2 | 599,77 | 2,99 | 0,5 % | 599,77 | 2,99 | 0,5 % |
 | - hors Titre 2 | 138,5 | 6,3 | 4,5 % | 138,5 | 6,3 | 4,5 % |
 | Mission | 10 071,17 | 597,57 | 5,9 % | 10 103,19 | 599,69 | 5,9 % |
-<!-- /tableau -->
 
-source : DGEFP et DAGEMO
+- **Source** : DGEFP et DAGEMO
+<!-- /tableau -->
 
 Conformément aux directives du ministère du budget6, les mises en réserve de crédits à appliquer aux subventions pour charges de service public ont été minorées pour tenir compte de la part des dépenses de personnel dans les budgets des opérateurs : ces mises en réserve ont représenté entre 2,12 % de l’enveloppe prévue en LFI pour le Centre Inffo à 3,41 % pour l’EPIDe7 , en passant par 2,68 % pour l’ASP8 et 2,85 % pour Pôle emploi par exemple.
 
@@ -437,10 +429,8 @@ Les dépenses de personnel de la mission sont intégralement retracées en créd
 
 Le plafond d’emplois de la mission est fixé en LFI à 9 899 ETPT, soit environ un cinquième des 46 763 ETP des opérateurs (hors et sous plafond), dont 45 422 pour Pôle emploi14. Les économies enregistrées sur les emplois de la mission, qui sont réelles en 2012, pèsent ainsi  peu en comparaison des variations touchant le plafond d’ETP de Pôle emploi qui a obtenu en 2012 2 000 embauches en CDI supplémentaires pour faire face à la hausse continue du chômage.
 
-##### Respect du plafond d’emplois
-
 <!-- tableau id=p019-t440 pages=19 -->
-Respect du plafond d’emplois
+- **Titre** : Respect du plafond d’emplois
 
 | Plafond d’emplois LFI 2011 | Exécution 2011 | Plafond d’emplois LFI 2012 | Exécution 2012 | Evolution 2012/2011 | Plafond – exécution 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -460,10 +450,8 @@ Ce résultat positif est d’autant plus notable que les départs à la retraite
 
 Au total, entre 2010 et 2012, le plafond d’emplois de la mission Travail et emploi, porté par le programme 155, a connu une baisse de 781 ETPT (- 8 %).
 
-##### Evolution du plafond d’emplois de la mission
-
 <!-- tableau id=p020-t336 pages=20 -->
-Evolution du plafond d’emplois de la mission
+- **Titre** : Evolution du plafond d’emplois de la mission
 
 | LFI 2010 | LFI 2011 | LFI 2012 | LFI 2013 | Prévision 2014 | Prévision 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -476,17 +464,15 @@ En ETPT  - source : DAGEMO
 
 L’exécution 2012, concernant la masse salariale, fait apparaître une quasi-saturation de la consommation des crédits. En fin d’exercice, le solde disponible de masse salariale s’établit, au regard des crédits ouverts, à 0,2 M€ hors crédits du CAS15 Pensions (pensions civiles).
 
-##### Exécution 2012 des crédits du titre 2
-
 <!-- tableau id=p020-t499 pages=20 -->
-Exécution 2012 des crédits du titre 2
+- **Titre** : Exécution 2012 des crédits du titre 2
 
 | montants en M€ | Exécution 2011 | LFI 2012 | Transferts en gestion | Fongibilité asymétrique "MDPH" | Virement P124 | Transfert P195 | Crédits ouverts en fin de gestion | Exécution 2012 | Solde 2012 hors CAS | Solde 2012 CAS |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 | 586,56 | 599,77 | 0,70 | -1,12 | -0,46 | -2,46 | 596,42 | 595,00 | 0,21 | 1,21 |
-<!-- /tableau -->
 
-Source : DAGEMO Les principaux facteurs d’évolution, à la hausse, de la dépense sur le titre 2 du programme 155 entre 2011 et 2012 sont :
+- **Source** : DAGEMO Les principaux facteurs d’évolution, à la hausse, de la dépense sur le titre 2 du programme 155 entre 2011 et 2012 sont :
+<!-- /tableau -->
 
 - l’augmentation du taux de contribution au CAS pensions civiles qui passe de 65,39 % en 2011 à 68,59 % en 2012 ;
 
@@ -556,7 +542,7 @@ Sur les dernières années, une partie de la baisse des dépenses d’interventi
 | Renouvellements | 12,24 | 9,98 | 6,92 | 6,34 | 7,70 | 6,53 | 6,75 | 6,97 |
 | Toutes conventions | 17,86 | 11,36 | 9,58 | 9,68 | 11,29 | 9,83 | 8,18 | 7,73 |
 
-Source : DGEFP - Extranet CUI pour les CUI, Eurcinet pour les contrats du plan de cohésion sociale
+- **Source** : DGEFP - Extranet CUI pour les CUI, Eurcinet pour les contrats du plan de cohésion sociale
 <!-- /tableau -->
 
 Entre 2009 et 2012, la durée moyenne d’un contrat aidé a ainsi diminué de 26 % dans le secteur non-marchand (y compris les renouvellements de conventions, comptabilisés comme des conventions distinctes) et de 32 % dans le secteur marchand.
@@ -605,7 +591,7 @@ La DGEFP, comme la DAGEMO, sont très peu impliquées dans la prévision, le pil
 <!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t246 pages=26 -->
-Le montant des dépenses fiscales, pourtant très élevé, justifierait une plus forte implication de la DGEFP sous pilotage interministériel.
+- **Titre** : Le montant des dépenses fiscales, pourtant très élevé, justifierait une plus forte implication de la DGEFP sous pilotage interministériel.
 
 | Principales dépenses fiscales sur impôts d’État contribuant aux programmes 102, 103 et 111 (d'un montant supérieur à 100 M€) | Chiffrage pour 2012 |
 | --- | --- |
@@ -621,9 +607,9 @@ Le montant des dépenses fiscales, pourtant très élevé, justifierait une plus
 | Exonération de la participation des employeurs au financement des titres-restaurant | 220 |
 | Réduction d'impôt au titre des cotisations versées aux organisations syndicales représentatives des salariés | 125 |
 | Exonération partielle de la prise en charge par l'employeur des frais de transport entre le domicile et le lieu de travail | 100 |
-<!-- /tableau -->
 
-Source : programme annuel de performance de la mission Travail et emploi pour 2012
+- **Source** : programme annuel de performance de la mission Travail et emploi pour 2012
+<!-- /tableau -->
 
 Au regard des enjeux financiers et de ses travaux sur l’apprentissage, la Cour s’est interrogée notamment sur les dispositifs fiscaux en matière d’apprentissage. Mais, dans leurs réponses, ni la DGEFP, ni la DLF n’ont précisé leur analyse de ces dispositifs :
 
@@ -665,10 +651,8 @@ Les opérateurs des programmes 155 et 111 ont appliqué ces dispositions. De 201
 
 Les opérateurs rattachés aux programmes 102 et 103 se sont également vu appliquer les objectifs de maîtrise des dépenses publiques figurant dans le budget triennal 2011-2013.
 
-##### Evolution des crédits inscrits en LFI au titre des opérateurs rattachés aux programmes 102 et 103
-
 <!-- tableau id=p028-t578 pages=28-29 -->
-Evolution des crédits inscrits en LFI au titre des opérateurs rattachés aux programmes 102 et 103
+- **Titre** : Evolution des crédits inscrits en LFI au titre des opérateurs rattachés aux programmes 102 et 103
 
 | En M€ | LFI 2010 | LFI 2011 | Evolution 2011/2010 | LFI 2012 | Evolution 2012/2011 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -733,10 +717,8 @@ De manière générale, une explicitation dans les projets d'analyse de la perfo
 
 Le budget triennal 2011-2013 demeure la référence, même si la mission Travail et emploi est très sensible à la conjoncture économique. Pour 2012, le budget initial des programmes 102 et 103 était celui prévu par le budget triennal majoré des 150 M€ de crédits de paiement, prévus pour la deuxième année du plan pour l’emploi (après 350 M€ en 2011).
 
-##### Budget triennal et programmation annuelle
-
 <!-- tableau id=p031-t357 pages=31 -->
-Budget triennal et programmation annuelle
+- **Titre** : Budget triennal et programmation annuelle
 
 | en M€ | LFI 2011 › AE | LFI 2011 › CP | Annuité 2012 LPFP › AE | Annuité 2012 LPFP › CP | PLF 2012 › AE | PLF 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -744,16 +726,14 @@ Budget triennal et programmation annuelle
 | P 103 | 4 493,1 | 4 544,3 | 3 896,4 | 3 955,9 | 3 935,0 | 3 994,5 |
 | Ss-total | 11 357,1 | 10 743,4 | 9 200,6 | 9 213,4 | 9 352,4 | 9 363,4 |
 |  |  |  |  |  | \+ 152,4 | \+ 150,0 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 L’année 2012 a été marquée par le plan de lutte contre la crise de janvier et les mesures annoncées au second semestre (cf. supra). Même à périmètre constant, la trajectoire n'est pas complètement respectée en 2012 et l’écart va croissant :
 
-##### Ecart au budget triennal sur les programmes 102 et 103
-
 <!-- tableau id=p031-t547 pages=31 -->
-Ecart au budget triennal sur les programmes 102 et 103
+- **Titre** : Ecart au budget triennal sur les programmes 102 et 103
 
 | P 102 – en M€ | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -782,9 +762,9 @@ Ecart au budget triennal sur les programmes 102 et 103
 | Ecart | - 42 | - 42 | 69 | 67 | 3 106 | 1 080 |
 | Dépenses exéc. | 11 331 | 10 931 | 9 817 | 9 495 |  |  |
 | Ecart | 76 | 290 | 616 | 281 |  |  |
-<!-- /tableau -->
 
-Source : DGEFP – RAP 2011 et 2012 – PAP 2011, 2012 et 2013 - Chorus
+- **Source** : DGEFP – RAP 2011 et 2012 – PAP 2011, 2012 et 2013 - Chorus
+<!-- /tableau -->
 
 ## IV - Les recommandations de la Cour
 

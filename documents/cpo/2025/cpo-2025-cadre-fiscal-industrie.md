@@ -65,10 +65,8 @@ Le rapport général comme les rapports particuliers, sont rendus publics et son
 
 FRANÇAISE III
 
-## Les rapports du Conseil des prélèvements obligatoires
-
 <!-- tableau id=p005-t243 pages=5 -->
-Les rapports du Conseil des prélèvements obligatoires
+- **Titre** : Les rapports du Conseil des prélèvements obligatoires
 
 |  |  |
 | --- | --- |
@@ -92,7 +90,7 @@ Les rapports du Conseil des prélèvements obligatoires
 <!-- p. 6 -->
 
 <!-- tableau id=p006-t182 pages=6 -->
-IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
+- **Titre** : IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
 |  |  |
 | --- | --- |
@@ -104,10 +102,8 @@ IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 | › Septembre 2005 | Fiscalité et environnement |
 <!-- /tableau -->
 
-## Les études et avis à la demande du Premier ministre et du Parlement
-
 <!-- tableau id=p006-t421 pages=6 -->
-Les études et avis à la demande du Premier ministre et du Parlement
+- **Titre** : Les études et avis à la demande du Premier ministre et du Parlement
 
 |  |  |
 | --- | --- |
@@ -125,10 +121,8 @@ Les études et avis à la demande du Premier ministre et du Parlement
 
 FRANÇAISE V
 
-## Les notes du Conseil des prélèvements obligatoires
-
 <!-- tableau id=p007-t228 pages=7 -->
-Les notes du Conseil des prélèvements obligatoires
+- **Titre** : Les notes du Conseil des prélèvements obligatoires
 
 |  |  |
 | --- | --- |
@@ -176,7 +170,7 @@ VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 <!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE -->
 
 <!-- tableau id=p009-t190 pages=9 -->
-FRANÇAISE VII
+- **Titre** : FRANÇAISE VII
 
 |  |  |
 | --- | --- |
@@ -523,10 +517,8 @@ Au total, selon les estimations du CPO, hors droits de douane, les principaux pr
 <!-- p. 28 -->
 <!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
-#### Tableau n° 1 : Estimation du rendement des principaux prélèvements obligatoires pour le secteur industriel en 2023
-
 <!-- tableau id=p028-t225 pages=28 -->
-Tableau n° 1 : Estimation du rendement des principaux prélèvements obligatoires pour le secteur industriel en 2023
+- **Titre** : Tableau n° 1 : Estimation du rendement des principaux prélèvements obligatoires pour le secteur industriel en 2023
 
 | Prélèvement obligatoire | Rendement en 2023 (en M€) |
 | --- | --- |
@@ -549,9 +541,9 @@ Tableau n° 1 : Estimation du rendement des principaux prélèvements obligatoir
 | › Accises sur les énergies | 2 695 |
 | › Taxes sur les ventes de produits pharmaceutiques | 1 102 |
 | Total | 90 886 |
-<!-- /tableau -->
 
-Source : De Rocca et Jehan (2025)10, d’après données Insee, DGFiP et Urssaf.
+- **Source** : De Rocca et Jehan (2025)10, d’après données Insee, DGFiP et Urssaf.
+<!-- /tableau -->
 
 [^10]: 10 De Rocca E. et Jehan A, « Les caractéristiques du secteur industrie et la structure des prélèvements obligatoires sur l’industrie », CPO, septembre 2025
 
@@ -826,10 +818,8 @@ En matière d’électricité, au sein de l’Union européenne, une comparaison
 
 En moyenne, l’industrie rémunère mieux ses salariés que le secteur des services marchands non financiers. En 2023, plus des deux tiers des salaires industriels bruts étaient supérieurs à 1,6 SMIC (68 %), contre la moitié seulement dans le secteur des services, en prenant en compte les activités financières, assurantielles et immobilières (51 %). Les disparités existent cependant entre sous-secteurs industriels : le secteur de la cokéfaction et du raffinage rémunère plus de 95 % de ses employés au-delà de 1,6 SMIC, contre 47 % pour l’industrie agroalimentaire.
 
-#### Tableau n° 2 : Répartition des salaires bruts par secteur en fonction du SMIC en 2023
-
 <!-- tableau id=p039-t393 pages=39 -->
-Tableau n° 2 : Répartition des salaires bruts par secteur en fonction du SMIC en 2023
+- **Titre** : Tableau n° 2 : Répartition des salaires bruts par secteur en fonction du SMIC en 2023
 
 |  | <1,6 › SMIC | 1,6-2,5 › SMIC | 2,5-3,5 › SMIC | >3,5 › SMIC |
 | --- | --- | --- | --- | --- |
@@ -838,9 +828,9 @@ Tableau n° 2 : Répartition des salaires bruts par secteur en fonction du SMIC 
 | › Industrie – ensemble | 32 % | 40% | 17 % | 11 % |
 | ›› Industrie manufacturière | 31% | 39 % | 17 % | 10 % |
 | › Industrie extractive, énergie, eau | 19 % | 42% | 21 % | 18 % |
-<!-- /tableau -->
 
-Source : Fermond et Lacassagne (2025)21, d’après les données de la base de l’Insee tous salariés.
+- **Source** : Fermond et Lacassagne (2025)21, d’après les données de la base de l’Insee tous salariés.
+<!-- /tableau -->
 
 Le niveau structurellement plus élevé des salaires dans l’industrie s’explique à la fois par un effet de composition, l’industrie sollicitant les compétences d’une part importante d’employés qualifiés ou très qualifiés (cf. tableau 3), et un effet sectoriel, c’est-à-dire par une rémunération plus élevée à catégorie socio-professionnelle similaire (cf. tableau 4).
 
@@ -849,10 +839,8 @@ Le niveau structurellement plus élevé des salaires dans l’industrie s’expl
 <!-- p. 40 -->
 <!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
-#### Tableau n° 3 : Catégorie socio-professionnelle des salariés suivant le secteur de l’entreprise (2023)
-
 <!-- tableau id=p040-t219 pages=40 -->
-Tableau n° 3 : Catégorie socio-professionnelle des salariés suivant le secteur de l’entreprise (2023)
+- **Titre** : Tableau n° 3 : Catégorie socio-professionnelle des salariés suivant le secteur de l’entreprise (2023)
 
 |  | Services financiers | Industrie | Services marchands | Commerce | Hébergement et restauration |
 | --- | --- | --- | --- | --- | --- |
@@ -860,14 +848,12 @@ Tableau n° 3 : Catégorie socio-professionnelle des salariés suivant le secteu
 | › Professions intermédiaires | 29% | 21% | 17% | 16% | 9% |
 | › Employés | 29% | 11% | 23% | 51% | 70% |
 | › Ouvriers | 2% | 48% | 35% | 19% | 16% |
+
+- **Source** : Fermond et Lacassagne (2025)22, d’après les données individuelles de la base « tous salariés » de l’Insee.
 <!-- /tableau -->
 
-Source : Fermond et Lacassagne (2025)22, d’après les données individuelles de la base « tous salariés » de l’Insee.
-
-#### Tableau n° 4 : Rémunération nette des salariés en 2023 selon les catégories socio-professionnelles et le secteur de l’entreprise
-
 <!-- tableau id=p040-t463 pages=40 -->
-Tableau n° 4 : Rémunération nette des salariés en 2023 selon les catégories socio-professionnelles et le secteur de l’entreprise
+- **Titre** : Tableau n° 4 : Rémunération nette des salariés en 2023 selon les catégories socio-professionnelles et le secteur de l’entreprise
 
 |  | Industrie › <30 k€/an | Industrie › 30-50 k€/an | Industrie › >50 k€/an | Services marchands › <30 k€/an | Services marchands › 30-50 k€/an | Services marchands › >50 k€/an |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -875,9 +861,9 @@ Tableau n° 4 : Rémunération nette des salariés en 2023 selon les catégories
 | › Professions intermédiaires | 40% | 49% | 25% | 56% | 31% | 21% |
 | › Employés | 68% | 18% | 14% | 69% | 16% | 15% |
 | › Ouvriers | 70% | 21% | 9% | 68% | 19% | 13% |
-<!-- /tableau -->
 
-Source : Fermond et Lacassagne (2025)23, d’après les données individuelles de la base « tous salariés » de l’Insee.
+- **Source** : Fermond et Lacassagne (2025)23, d’après les données individuelles de la base « tous salariés » de l’Insee.
+<!-- /tableau -->
 
 [^22]: 22 Ibid. 23 Ibid.
 
@@ -939,10 +925,8 @@ Ses effets sur l’emploi et la productivité font encore très largement débat
 <!-- p. 46 -->
 <!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
-#### Tableau n° 5 : Méthodologie des travaux et ordres de grandeur des emplois exposés à l'intelligence artificielle générative (IAG)
-
 <!-- tableau id=p046-t225 pages=46-47 -->
-Tableau n° 5 : Méthodologie des travaux et ordres de grandeur des emplois exposés à l'intelligence artificielle générative (IAG)
+- **Titre** : Tableau n° 5 : Méthodologie des travaux et ordres de grandeur des emplois exposés à l'intelligence artificielle générative (IAG)
 
 |  | Méthodologie | Volume des emplois potentiellement concernés | Exemples |
 | --- | --- | --- | --- |
@@ -1481,10 +1465,8 @@ En revanche, les entreprises industrielles sont fiscalement plus pénalisées pa
 
 L’impôt sur les sociétés (IS) est le premier impôt direct et le second prélèvement obligatoire65, en valeur, dont les entreprises industrielles sont redevables. En 2023, l’IS net prélevé sur les entreprises industrielles représente 13,0 Md€.
 
-#### Tableau n° 7 : Répartition du nombre et du résultat des entreprises imposées à l'IS par secteurs d'activités en 2023 et variation du résultat fiscal entre 2022 et 2023
-
 <!-- tableau id=p076-t365 pages=76 -->
-Tableau n° 7 : Répartition du nombre et du résultat des entreprises imposées à l'IS par secteurs d'activités en 2023 et variation du résultat fiscal entre 2022 et 2023
+- **Titre** : Tableau n° 7 : Répartition du nombre et du résultat des entreprises imposées à l'IS par secteurs d'activités en 2023 et variation du résultat fiscal entre 2022 et 2023
 
 | SECTEURS D'ACTIVITÉ | Résultat fiscal (en Md€) | Variation 2022/2023 (en %) | Résultat moyen par entreprise (en k€) | IS brut (en Md€) | Nombre d'entreprises (en milliers) |
 | --- | --- | --- | --- | --- | --- |
@@ -1504,9 +1486,9 @@ Tableau n° 7 : Répartition du nombre et du résultat des entreprises imposées
 | Agriculture, sylviculture et |  |  |  |  |  |
 | pêche | 2,6 | 24,7 | 81,7 | 0,8 | 31 |
 | Autres activités | 0,7 | 63,6 | 5,5 | 0,8 | 118 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 [^65]: 65 Après les cotisations sociales.
 
@@ -1580,10 +1562,8 @@ En 2023, le coût horaire du travail en France était supérieur de 20% à la mo
 <!-- p. 82 -->
 <!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
-#### Tableau n° 8 : Coût horaire du travail (en €, 2023)
-
 <!-- tableau id=p082-t212 pages=82 -->
-Tableau n° 8 : Coût horaire du travail (en €, 2023)
+- **Titre** : Tableau n° 8 : Coût horaire du travail (en €, 2023)
 
 | Pays | Coût horaire (en €) |
 | --- | --- |
@@ -1595,9 +1575,9 @@ Tableau n° 8 : Coût horaire du travail (en €, 2023)
 | Pologne | 14,2 |
 | Roumanie | 10,8 |
 | Union européenne | 31,6 |
-<!-- /tableau -->
 
-Source : Insee
+- **Source** : Insee
+<!-- /tableau -->
 
 Ces coûts salariaux élevés constituent un désavantage de compétitivité pour l’économie française, mais la structure de la valeur ajoutée de l’industrie la rend moins sensible que les services à cette situation. De plus, le niveau relativement plus élevé des rémunérations et la plus forte capacité de négociation des salaires dans l’industrie rendent les mesures d’allègements de cotisations moins pertinentes pour ce secteur.
 
@@ -1939,19 +1919,17 @@ De fait, la CVAE est défavorable aux entreprises industrielles dans la mesure o
 
 La baisse de la CVAE a été initiée, mais sa suppression totale a été repoussée et échelonnée à deux reprises dans un contexte de nécessaire maîtrise des finances publiques : initialement prévue en 2024 par la loi de finances initiale (LFI) pour 2023106, puis repoussée à 2027 par la LFI 2024107, elle est désormais prévue pour 2030 par la LFI 2025. Les lois de finances successives ont ainsi modifié le taux nominal de la CVAE à trois reprises en trois ans (cf. tableau 9).
 
-#### Tableau n° 9 : Calendriers successifs d’évolution du taux de la CVAE (pour les entreprises réalisant plus de 50 M€ de CA HT)
-
 <!-- tableau id=p098-t484 pages=98 -->
-Tableau n° 9 :  Calendriers successifs d’évolution du taux de la CVAE (pour les entreprises réalisant plus de 50 M€ de CA HT)
+- **Titre** : Tableau n° 9 :  Calendriers successifs d’évolution du taux de la CVAE (pour les entreprises réalisant plus de 50 M€ de CA HT)
 
 | LFI | Avant 2023 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2023 | 0,75 % | 0,375 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | 2024 | 0,75 % | 0,375 % | 0,28 % | 0,19 % | 0,09 % | 0 % | 0 % | 0 % | 0 % |
 | 2025 | 0,75 % | 0,375 % | 0,28 % | 0,19 % | 0,28 % | 0,28 % | 0,19 % | 0,09 % | 0 % |
-<!-- /tableau -->
 
-Source : Goutebroze et Lapierre (2025)108, d’après les données des PLF pour 2023, 2024 et 2025.
+- **Source** : Goutebroze et Lapierre (2025)108, d’après les données des PLF pour 2023, 2024 et 2025.
+<!-- /tableau -->
 
 [^105]: 105 Par comparaison, une entreprise d’un secteur à forte rentabilité mais faible valeur ajoutée (comme le secteur des activités financières, par exemple) serait redevable d’un montant de CVAE moindre qu’une entreprise industrielle, à chiffre d’affaires égal. 106 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, article 55. 107 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, article 79. 108 Goutebroze H. et Lapierre A., « Compétitivité industrielle et prélèvements obligatoires », CPO, septembre 2025.
 
@@ -1962,18 +1940,16 @@ Le taux nominal de la CVAE a diminué depuis 2022, passant de 0,75 % à 0,19 % e
 
 Du fait de ces diminutions successives de taux, le produit total de la CVAE a été amputé de 75 % en moins de cinq ans, entre 2019 et 2024, passant de 15,2 Md€ à 3,9 Md€ sur la période (cf. Tableau 10).
 
-#### Tableau n° 10 : Évolution du rendement annuel de la CVAE depuis 2019
-
 <!-- tableau id=p099-t370 pages=99 -->
-Tableau n° 10 : Évolution du rendement annuel de la CVAE depuis 2019
+- **Titre** : Tableau n° 10 : Évolution du rendement annuel de la CVAE depuis 2019
 
 | En Md€ | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rendement annuel, en Md€ | 15,2 | 15,0 | 7,5 | 9,0 | 5,2 | 3,9 |
 | Évolution par rapport à 2019 | - | -1,3 % | -50,4 % | -40,7 % | -65,7 % | -74,5 % |
-<!-- /tableau -->
 
-Source : CPO, d’après Insee, comptes nationaux.
+- **Source** : CPO, d’après Insee, comptes nationaux.
+<!-- /tableau -->
 
 Si le rendement de la CVAE a effectivement diminué fortement depuis 2019, l’écart constaté entre les annonces de suppression de la LFI 2023, d’une part, et le report de la mise en œuvre en LFI 2024 puis 2025, d’autre part, nuit à la lisibilité et à la crédibilité du cadre fiscal et, par extension, aux anticipations des entreprises industrielles.
 
@@ -2180,10 +2156,8 @@ Pour soutenir des territoires en difficulté ou en reconversion économique, le 
 
 #### Tableau n° 11 : Liste des principaux régimes zonés (hors outre-mer)
 
-#### au 1er janvier 2025
-
 <!-- tableau id=p112-t224 pages=112 -->
-au 1er janvier 2025
+- **Titre** : au 1er janvier 2025
 
 | Nom du régime zoné | Prélèvement exonéré |
 | --- | --- |
@@ -2197,9 +2171,9 @@ au 1er janvier 2025
 | ›› Zone de revitalisation des centres-villes | TFPB, CVAE, CFE |
 | ›› Zones d’aides à finalité régionale | IR/IS, TFPB, CVAE, CFE |
 | ›› Zones d’aides à l’investissement des PME | CVAE, CFE |
-<!-- /tableau -->
 
-Source : De Rocca et Jehan (2025)131.
+- **Source** : De Rocca et Jehan (2025)131.
+<!-- /tableau -->
 
 L’efficacité des régimes zonés n’est pas établie : selon un rapport interministériel, « les exonérations fiscales et sociales zonées n’ont pas démontré leur efficacité en matière de création d’entreprises et d’emploi », sauf pour les activités libérales, facilement re-localisables mais souvent peu créatrices d’emplois, créant ainsi des effets d’aubaine par rapport à l’esprit initial du dispositif132.
 
@@ -2268,10 +2242,8 @@ Compte tenu des effets ambivalents et limités des dispositifs zonés au regard 
 <!-- p. 117 -->
 <!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 105 -->
 
-#### Tableau n° 12 : Coût budgétaire (en M€) des allègements d’IR et d’IS prévus dans les principaux régimes zonés (hors outre-mer) en 2025
-
 <!-- tableau id=p117-t224 pages=117 -->
-Tableau n° 12 : Coût budgétaire (en M€) des allègements d’IR et d’IS prévus dans les principaux régimes zonés (hors outre-mer) en 2025
+- **Titre** : Tableau n° 12 : Coût budgétaire (en M€) des allègements d’IR et d’IS prévus dans les principaux régimes zonés (hors outre-mer) en 2025
 
 | Nom du régime zoné | Coût budgétaire en M€ |
 | --- | --- |
@@ -2283,9 +2255,9 @@ Tableau n° 12 : Coût budgétaire (en M€) des allègements d’IR et d’IS p
 | Bassins urbains à dynamiser | 3 |
 | Zones d’aides à finalité régionale | 56 |
 | Total | 524 |
-<!-- /tableau -->
 
-Source : CPO (données : PLF 2025, annexe Voies et moyens, tomme II)
+- **Source** : CPO (données : PLF 2025, annexe Voies et moyens, tomme II)
+<!-- /tableau -->
 
 ## 5. Un environnement international mouvant et pourtant structurant pour le cadre fiscal des industries
 
@@ -2710,10 +2682,8 @@ Le rendement d’une éventuelle suppression des allègements d’impôt sur le 
 <!-- p. 144 -->
 <!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
-#### Tableau n° 13 : coût des allègements d’IR et d’IS, liés aux principaux régimes zonés hors outre-mer (en M€)
-
 <!-- tableau id=p144-t260 pages=144 -->
-Tableau n° 13 :  coût des allègements d’IR et d’IS, liés aux principaux régimes zonés hors outre-mer (en M€)
+- **Titre** : Tableau n° 13 :  coût des allègements d’IR et d’IS, liés aux principaux régimes zonés hors outre-mer (en M€)
 
 | Régime | N° dépense fiscale | Coût total | Dont industrie |
 | --- | --- | --- | --- |
@@ -2725,9 +2695,9 @@ Tableau n° 13 :  coût des allègements d’IR et d’IS, liés aux principaux 
 | Bassins urbains à dynamiser | 230608 | 3 | Ɛ |
 | Zones de développement prioritaires | 230609 | 1 | Ɛ |
 | Total |  | 524 | 45 |
-<!-- /tableau -->
 
-Source : CPO (données : PLF pour 2025, annexe Voies et moyens, tome 2)
+- **Source** : CPO (données : PLF pour 2025, annexe Voies et moyens, tome 2)
+<!-- /tableau -->
 
 [^187]: 187 Arnal A. et Soulignac C., Panorama des dispositifs zonés d’exonération fiscale pour les entreprises, DGFIP analyses n° 5, novembre 2023.
 
@@ -2738,10 +2708,8 @@ Source : CPO (données : PLF pour 2025, annexe Voies et moyens, tome 2)
 
 Par rapport à la situation de 2025, l’orientation n° 1 conduit à un allègement des prélèvements obligatoires sur l’industrie pouvant aller jusqu’à 1,4 Md€, en fonction des choix retenus pour financer la suppression de la contribution exceptionnelle sur les grandes entreprises.
 
-#### Tableau n° 14 : effets combinés de la suppression de la contribution exceptionnelle et des mesures de rationalisation des dépenses fiscales portant sur l’impôt sur les sociétés (orientation n° 1)
-
 <!-- tableau id=p145-t345 pages=145 -->
-Tableau n° 14 :  effets combinés de la suppression de la contribution exceptionnelle et des mesures de rationalisation des dépenses fiscales portant sur l’impôt sur les sociétés (orientation n° 1)
+- **Titre** : Tableau n° 14 :  effets combinés de la suppression de la contribution exceptionnelle et des mesures de rationalisation des dépenses fiscales portant sur l’impôt sur les sociétés (orientation n° 1)
 
 | En millions d’euros | Administrations publiques | Entreprises | Industrie |
 | --- | --- | --- | --- |
@@ -2750,9 +2718,9 @@ Tableau n° 14 :  effets combinés de la suppression de la contribution exceptio
 | Suppression des exonérations d’IR et d’IS au titre des régimes zonés | -524 | 524 | 45 |
 | Autres mesures de financement | -6 907 | À déterminer | À déterminer |
 | Orientation n° 1 – effet total | 0 | Jusqu’à 6 907 M€ | Jusqu’à 1 367 M€ |
-<!-- /tableau -->
 
-Source : CPO
+- **Source** : CPO
+<!-- /tableau -->
 
 <!-- p. 146 -->
 <!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
@@ -2774,33 +2742,29 @@ Le coût budgétaire net de la suppression de la C3S ressort ainsi à 4 423 M€
 <!-- p. 147 -->
 <!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 135 -->
 
-#### Tableau n° 15 : Effets de la suppression de la C3S
-
 <!-- tableau id=p147-t212 pages=147 -->
-Tableau n° 15 :  Effets de la suppression de la C3S
+- **Titre** : Tableau n° 15 :  Effets de la suppression de la C3S
 
 | En millions d’euros | Entreprises | Dont industrie |
 | --- | --- | --- |
 | Suppression de la C3S – effet brut | -5361 | -1 244 |
 | Retour - impôt sur les sociétés | 938 | 218 |
 | Suppression de la CVAE -effet net | -4423 | -1 026 |
+
+- **Source** : CPO (données : PLFSS pour 2025, annexe 3, et Urssaf)
 <!-- /tableau -->
 
-Source : CPO (données : PLFSS pour 2025, annexe 3, et Urssaf)
-
-#### Tableau n° 16 : Effets de la suppression de la CVAE
-
 <!-- tableau id=p147-t431 pages=147 -->
-Tableau n° 16 :  Effets de la suppression de la CVAE
+- **Titre** : Tableau n° 16 :  Effets de la suppression de la CVAE
 
 | En millions d’euros | Entreprises | Dont industrie |
 | --- | --- | --- |
 | Suppression de la CVAE – effet brut | -4 025 | - 1028 |
 | Retour - impôt sur les sociétés | 704 | 180 |
 | Suppression de la CVAE -effet net | -3 321 | 848 |
-<!-- /tableau -->
 
-Source : CPO (données : PLF pour 2025, annexe Voies et moyens, tome 1, et DGFiP)
+- **Source** : CPO (données : PLF pour 2025, annexe Voies et moyens, tome 1, et DGFiP)
+<!-- /tableau -->
 
 #### Recommandation n° 5 : Supprimer les dispositifs d’exonération fiscale et sociale sur les heures supplémentaires pour financer la diminution de la C3S.
 
@@ -2813,19 +2777,17 @@ Le coût des régimes fiscaux et sociaux dérogatoires en faveur des heures supp
 
 S’agissant de l’impôt sur le revenu, il est fait l’hypothèse que son augmentation serait supportée par les salariés, sans compensation par les employeurs.
 
-#### Tableau n° 17 : Effets de la suppression de l’exonération d’impôt sur le revenu sur les heures supplémentaires
-
 <!-- tableau id=p148-t423 pages=148 -->
-Tableau n° 17 :  Effets de la suppression de l’exonération d’impôt sur le revenu sur les heures supplémentaires
+- **Titre** : Tableau n° 17 :  Effets de la suppression de l’exonération d’impôt sur le revenu sur les heures supplémentaires
 
 | En millions d’euros | Administrations publiques | Entreprises |
 | --- | --- | --- |
 | Suppression de l’exonération d‘IR sur les HS – effet brut | 1 787 | - |
 | Effet retour – TVA | -223 | - |
 | Suppression de l’exonération d‘IR sur les HS – effet net | 1 584 | - |
-<!-- /tableau -->
 
-Source : CPO (données : PLF pour 2025, annexe Voies et moyens, tome 2, et DGFiP)
+- **Source** : CPO (données : PLF pour 2025, annexe Voies et moyens, tome 2, et DGFiP)
+<!-- /tableau -->
 
 L’incidence est plus incertaine pour les cotisations salariales ou patronales. Il est généralement considéré que le salaire net est rigide à proximité du SMIC, tandis qu’une part croissante des variations des cotisations serait répercutée dans la masse salariale (via le salaire net horaire ou le temps de travail) pour les rémunérations plus élevées. En analysant la suppression des déductions de cotisations patronales pour les entreprises de plus de 20 salariés sur les heures supplémentaires réalisée en 2012 (avant leur rétablissement en 2018), Cottet (2023)189 met en évidence que cette réforme n’avait pas entraîné de baisse des heures supplémentaires, mais ne parvient pas à identifier la façon dont le surcoût a été partagé entre entreprises et salariés. Compte tenu de cette incertitude, les effets sur l’industrie ont été calculés dans les deux hypothèses extrêmes d’une incidence portant intégralement sur les salariés ou sur les entreprises.
 
@@ -2843,10 +2805,8 @@ Lorsque l’incidence porte sur les salariés, l’effet retour sur la TVA est c
 <!-- p. 150 -->
 <!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
-#### Tableau n° 18 : Effets de la suppression de la déduction de cotisations patronales sur les heures supplémentaires
-
 <!-- tableau id=p150-t224 pages=150 -->
-Tableau n° 18 :   Effets de la suppression de la déduction de cotisations patronales sur les heures supplémentaires
+- **Titre** : Tableau n° 18 :   Effets de la suppression de la déduction de cotisations patronales sur les heures supplémentaires
 
 | En millions d’euros | Administrations. publiques | Entreprises | Industrie |
 | --- | --- | --- | --- |
@@ -2856,9 +2816,9 @@ Tableau n° 18 :   Effets de la suppression de la déduction de cotisations patr
 | entreprises) |  |  | 20 |
 | Effet retour TVA (incidence : ménages) | Entre – 107 et 0 |  |  |
 | Suppression de la déduction de cotisations patronales sur les HS – effet net | Entre 710 et 753 | Entre -710 et 0 | Entre -92 et 0 |
-<!-- /tableau -->
 
-Source : CPO (données : PLFSS pour 2025, annexe 4 et Urssaf)
+- **Source** : CPO (données : PLFSS pour 2025, annexe 4 et Urssaf)
+<!-- /tableau -->
 
 <!-- p. 151 -->
 <!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 139 -->
@@ -2898,10 +2858,8 @@ Au total, une suppression de la C3S compensée par la remise en cause des régim
 <!-- p. 152 -->
 <!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
-#### Tableau n° 20 : effets combinés de la suppression de la C3S et des régimes et sociaux dérogatoire sur les heures supplémentaires (orientation n° 2)
-
 <!-- tableau id=p152-t236 pages=152 -->
-Tableau n° 20 :  effets combinés de la suppression de la C3S et des régimes et sociaux dérogatoire sur les heures supplémentaires (orientation n° 2)
+- **Titre** : Tableau n° 20 :  effets combinés de la suppression de la C3S et des régimes et sociaux dérogatoire sur les heures supplémentaires (orientation n° 2)
 
 | En millions d’euros | Administrations publiques | Entreprises | Industrie |
 | --- | --- | --- | --- |
@@ -2912,6 +2870,6 @@ Tableau n° 20 :  effets combinés de la suppression de la C3S et des régimes e
 | Suppression de l’exonération | Entre 2 040 et | Entre – 2040 | Entre -347 |
 | de cotisations salariales sur les HS – effet net | 2 119 | et 0 | et 0 |
 | Orientation n° 2 – effet total | Entre -89 et 33 | Entre 1 673 et 4 423 | Entre 587 et 1 026 |
-<!-- /tableau -->
 
-Source : CPO
+- **Source** : CPO
+<!-- /tableau -->

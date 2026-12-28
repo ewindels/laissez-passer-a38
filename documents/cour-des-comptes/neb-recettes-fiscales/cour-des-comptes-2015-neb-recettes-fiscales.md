@@ -34,10 +34,8 @@ errata: []
 
 ### Les recettes fiscales de l’État
 
-###### Prévisions et exécution des recettes fiscales de l’État en 2015
-
 <!-- tableau id=p002-t229 pages=2 -->
-Prévisions et exécution des recettes fiscales de l’État en 2015
+- **Titre** : Prévisions et exécution des recettes fiscales de l’État en 2015
 
 | Md€ | Exécution 2014 | LFI 2015 | LFR 2015 | Exécution 2015 |
 | --- | --- | --- | --- | --- |
@@ -47,9 +45,9 @@ Prévisions et exécution des recettes fiscales de l’État en 2015
 | Taxe sur la valeur ajoutée nette | 138,35 | 142,62 | 141,71 | 141,79 |
 | Autres recettes fiscales | 18,18 | 19,78 | 20,17 | 21,70 |
 | Recettes fiscales nettes | 274,31 | 279,09 | 278,76 | 280,13 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### Ventilation des recettes fiscales en 2015 (Md€)
 
@@ -299,19 +297,17 @@ L’élasticité des recettes fiscales au PIB, définie comme le rapport du taux
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Élasticité des recettes fiscales sur la période 2001-2015
-
 <!-- tableau id=p012-t220 pages=12 -->
-Tableau n° 1 : Élasticité des recettes fiscales sur la période 2001-2015
+- **Titre** : Tableau n° 1 : Élasticité des recettes fiscales sur la période 2001-2015
 
 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | \+1,8 | \+0,1 | \+0,1 | \+1,7 | \+1,5 | \+2,0 | \+1,3 | \+1,0 |
 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | \+4,5 | \+1,6 | \+1,6 | -0,2 | -1,6 | -0,4 | \+0,9 | \+1,3 |
-<!-- /tableau -->
 
-Sources : Rapport économique social et financier du PLF n+2 pour l’élasticité de l’année n ; calcul Cour des comptes pour 2015 ; PLF 2016 (Voies et moyens, tome I) pour 2016
+- **Source** : Rapport économique social et financier du PLF n+2 pour l’élasticité de l’année n ; calcul Cour des comptes pour 2015 ; PLF 2016 (Voies et moyens, tome I) pour 2016
+<!-- /tableau -->
 
 Le retour à une valeur positive et assez proche de l’unité est cohérente avec l’augmentation de la croissance économique, le PIB en valeur en 2015 ayant augmenté de 1,9 %4, plus rapidement qu’au cours des trois années précédentes (1,5 %, 1,1 %, 0,8 % de 2012 à 2014).
 
@@ -341,17 +337,15 @@ Les différentes mesures intervenues en 2015 ont eu un effet positif sur les rec
 
 ##### 1.2.1 Les mesures touchant à la législation
 
-###### Tableau n° 2 : Impact net des mesures sur les recettes fiscales en 2015 (Md€)
-
 <!-- tableau id=p014-t221 pages=14 -->
-Tableau n° 2 : Impact net des mesures sur les recettes fiscales en 2015 (Md€)
+- **Titre** : Tableau n° 2 : Impact net des mesures sur les recettes fiscales en 2015 (Md€)
 
 | Mesures antérieures à la LFI8 | Mesures nouvelles LFI et LFR | Mesures de périmètre et de transfert | Total des mesures |
 | --- | --- | --- | --- |
 | 1,30 | -0,41 | 0,23 | 1,12 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’effet des mesures (1,1 Md€ en 2015), relativement faible par rapport aux mouvements des années précédentes (-9,3 Md€ en 2014 après +20,2 Md€ en 2013), recouvre en réalité un grand nombre de mouvements, à la hausse comme à la baisse. Les principaux sont commentés ci-après.
 
@@ -362,19 +356,17 @@ La mesure ayant l’impact le plus important en 2015 est le crédit d’impôt p
 <!-- p. 15 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 15 -->
 
-###### Tableau n° 3 : Coût du CICE en 2014 et 2015 (Md€)
-
 <!-- tableau id=p015-t180 pages=15 -->
-Tableau n° 3 : Coût du CICE en 2014 et 2015 (Md€)
+- **Titre** : Tableau n° 3 : Coût du CICE en 2014 et 2015 (Md€)
 
 |  | 2014 | variation | 2015 |
 | --- | --- | --- | --- |
 | IS | 6,2 | \+5,0 | 11,2 |
 | IR | 0,4 | \+0,4 | 0,8 |
 | Total | 6,6 | \+5,4 | 12,0 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Le montant de l’impôt sur le revenu a été diminué de 2,8 Md€ par la mesure de réduction de l’impôt pour les ménages imposables modestes adoptée dans la LFI 2015. En 2014, une réduction forfaitaire était déjà intervenue au bénéfice de ces mêmes ménages, pour un coût de 1,3 Md€. La mesure de la LFI 2015 représente donc un surcoût de 1,5 Md€ en 2015.
 
@@ -396,10 +388,8 @@ Enfin, le rendement du Service de traitement des déclarations rectificatives14 
 <!-- p. 17 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 17 -->
 
-###### Tableau n° 4 : Rendement du STDR en 2014 et 2015 (droits et pénalités, Md€)
-
 <!-- tableau id=p017-t192 pages=17 -->
-Tableau n° 4 : Rendement du STDR en 2014 et 2015 (droits et pénalités, Md€)
+- **Titre** : Tableau n° 4 : Rendement du STDR en 2014 et 2015 (droits et pénalités, Md€)
 
 |  | 2014 | 2015 | Écart |
 | --- | --- | --- | --- |
@@ -411,9 +401,9 @@ Tableau n° 4 : Rendement du STDR en 2014 et 2015 (droits et pénalités, Md€)
 | Recettes non fiscales de l’État (amendes) | 0,1 | 0,3 | 0,2 |
 | Contributions sociales | 0,1 | 0,3 | 0,2 |
 | Recettes totales STDR | 1,9 | 2,7 | 0,7 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 ##### 1.2.2 Les mesures de transfert
 
@@ -432,17 +422,15 @@ Les mesures contribuent à accroître les recettes fiscales en 2015 de 1,1 Md€
 
 ## 2 Des recettes fiscales supérieures de 1 Md€ à la prévision de la LFI 2015
 
-###### Tableau n° 5 : Prévision et exécution des recettes fiscales en 2015 (Md€)
-
 <!-- tableau id=p018-t485 pages=18 -->
-Tableau n° 5 : Prévision et exécution des recettes fiscales en 2015 (Md€)
+- **Titre** : Tableau n° 5 : Prévision et exécution des recettes fiscales en 2015 (Md€)
 
 | LFI 2015 | LFR 2015 | Exécution | Écart exécution / LFI | Écart exécution / LFR |
 | --- | --- | --- | --- | --- |
 | 279,09 | 278,76 | 280,13 | 1,04 | 1,37 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 [^18]: 18 À partir de 2015, le financement de l’AFITF par l’État n’est plus assuré par une subvention sur crédits budgétaires par mais une affectation de TICPE. Voir la note d’analyse de l’exécution budgétaire de la mission Écologie, développement et mobilité durables.
 
@@ -453,10 +441,8 @@ Selon la loi de finances initiale pour 2015, les recettes fiscales de l’État 
 
 À l’échelle de l’ensemble des recettes fiscales, l’écart entre la prévision initiale et l’exécution s’explique par une exécution 2014 supérieure de 1,9 Md€ à la prévision qui était retenue dans la LFI 2015, ce gain étant partiellement compensé par une perte de 0,85 Md€ sur les effets de l’ensemble des mesures (antérieures, nouvelles, de périmètre et de transfert). L’évolution spontanée des recettes fiscales a pour sa part été conforme à la prévision retenue dans la LFI. L’analyse détaillée par impôt met toutefois en évidence quelques écarts de sens contraire (cf. partie 3).
 
-###### Tableau n° 6 : Décomposition de l’évolution des recettes fiscales en 2015, en prévision et en exécution (Md€)
-
 <!-- tableau id=p019-t376 pages=19 -->
-Tableau n° 6 : Décomposition de l’évolution des recettes fiscales en 2015, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 6 : Décomposition de l’évolution des recettes fiscales en 2015, en prévision et en exécution (Md€)
 
 |  | 2014 | Effet de l'évolution spontanée | Mesures antérieures au présent PLF | Mesures nouvelles du présent PLF | Mesures de périmètre et de transfert | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -464,7 +450,7 @@ Tableau n° 6 : Décomposition de l’évolution des recettes fiscales en 2015, 
 | Exécution | 274,31 | 4,70 | 1,30 | -0,41 | 0,23 | 280,13 |
 | Écart | 1,94 | -0,05 | -0,23 | 0,15 | -0,76 | 1,04 |
 
-*  LFR2 2014 Source : direction du budget – Cour des comptes
+- **Note** : * LFR2 2014 Source : direction du budget – Cour des comptes
 <!-- /tableau -->
 
 [^19]: 19 Cet écart à la loi de finances rectificative de fin d’année concerne essentiellement les « autres recettes fiscales ». Il est commenté dans la dernière partie consacrée à l’analyse par impôts.
@@ -515,29 +501,25 @@ En exécution, les recettes fiscales en 2014 se sont élevées à 274,3 Md€, s
 
 La prévision de recettes fiscales de la LFI 2015 reposait sur une hypothèse d’évolution spontanée (à législation constante) de 1,7 %. Compte tenu de l’hypothèse de croissance du PIB en valeur de 1,9 %, l’élasticité des recettes fiscales ressortait à 0,9. Cette valeur était nettement supérieure à celles qui figuraient dans le PLF 2015 au titre de 2013 (-1,6) et 2014 (-0,4). Elle signifiait un retour à la valeur moyenne de l’élasticité, égale à 1 (cf. Partie 1), cohérente avec l’hypothèse de croissance du PIB en valeur en 2015 (1,9 %), supposée plus forte qu’en 2013 (1,1 %) et 2014 (1,2 %).
 
-###### Tableau n° 7 : Élasticité des recettes fiscales nettes à la croissance du PIB dans le PLF 2015
-
 <!-- tableau id=p021-t357 pages=21 -->
-Tableau n° 7 : Élasticité des recettes fiscales nettes à la croissance du PIB dans le PLF 2015
+- **Titre** : Tableau n° 7 : Élasticité des recettes fiscales nettes à la croissance du PIB dans le PLF 2015
 
 |  | PIB en valeur | PIB en volume | Évolution spontanée | Élasticité |
 | --- | --- | --- | --- | --- |
 | 2013 | 1,1% | 0,3% | -1,7% | -1,6 |
 | 2014 | 1,2% | 0,4% | -0,4% | -0,4 |
 | 2015 | 1,9% | 1,0% | 1,7% | 0,9 |
-<!-- /tableau -->
 
-Source : PLF 2015, annexe Voies et moyens (tome I)
+- **Source** : PLF 2015, annexe Voies et moyens (tome I)
+<!-- /tableau -->
 
 En cours d’année, peu de révisions ont été apportées à la prévision d’évolution spontanée des recettes fiscales, et en exécution les résultats sont très proches des prévisions.
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 8 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2015
-
 <!-- tableau id=p022-t192 pages=22 -->
-Tableau n° 8 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2015
+- **Titre** : Tableau n° 8 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2015
 
 |  | PIB en valeur | PIB en volume | Évolution spontanée | Élasticité |
 | --- | --- | --- | --- | --- |
@@ -545,9 +527,9 @@ Tableau n° 8 : Révisions des hypothèses de croissance du PIB et d’évolutio
 | Programme de stabilité | 2,0 % | 1,0 % | 1,8 % | 0,9 |
 | LFR 2015 | 2,0% | 1,0% | 1,7% | 0,8 |
 | Exécution | 1,9 % | 1,3 % | 1,7 % | 0,9 |
-<!-- /tableau -->
 
-Source : projets de loi de finances pour 2015, programme de stabilité (avril 2015) – direction du budget - INSEE20 – Cour des comptes
+- **Source** : projets de loi de finances pour 2015, programme de stabilité (avril 2015) – direction du budget - INSEE20 – Cour des comptes
+<!-- /tableau -->
 
 En exécution, le taux de croissance spontanée des recettes fiscales est donc égal à celui qui était prévu en loi de finances initiale. Il en est de même pour l’élasticité (0,9). Cette conformité de l’évolution spontanée à la prévision initiale contraste avec les constats des années précédentes. L’évolution spontanée des recettes fiscales avait en effet été inférieure de 10,6 Md€ Md€ à la prévision de la LFI en 2012, de 11,6 Md€ en 2013 et de 9,0 Md€ en 2014. Au cours de ces trois années, la croissance du PIB en valeur avait été sensiblement inférieure à la prévision initiale ; il en était de même pour l’élasticité qui avait même été négative. En 2015, la prévision de croissance économique s’est révélée exacte, et celle de l’élasticité, plus prudente que lors des années précédentes, s’est confirmée en exécution.
 
@@ -556,10 +538,8 @@ En exécution, le taux de croissance spontanée des recettes fiscales est donc �
 <!-- p. 23 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 23 -->
 
-###### Tableau n° 9 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, sur les années 2012 à 2015
-
 <!-- tableau id=p023-t192 pages=23 -->
-Tableau n° 9 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, sur les années 2012 à 2015
+- **Titre** : Tableau n° 9 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, sur les années 2012 à 2015
 
 |  | LFI › PIB en valeur | LFI › Élasticité | Exécution › PIB en valeur | Exécution › Élasticité |
 | --- | --- | --- | --- | --- |
@@ -567,9 +547,9 @@ Tableau n° 9 : Croissance du PIB en valeur et élasticité des recettes fiscale
 | 2013 | 2,6 % | 1,0 | 1,1 % | -1,6 |
 | 2014 | 2,3 % | 1,3 | 0,8 % | -0,4 |
 | 2015 | 1,9 % | 0,9 | 1,9 % | 0,9 |
-<!-- /tableau -->
 
-Note : les chiffres en prévision sont repris des PLF de chaque année ; les chiffres en exécution pour 2012 à 2014 sont ceux publiés dans les PLF de l’année n+2, ils ne tiennent donc pas compte des chiffres publiés par l’INSEE en mai 2016. Source : projets de lois de finances ; direction du budget ; INSEE pour le PIB 2015en exécution ; Cour des comptes
+- **Note** : les chiffres en prévision sont repris des PLF de chaque année ; les chiffres en exécution pour 2012 à 2014 sont ceux publiés dans les PLF de l’année n+2, ils ne tiennent donc pas compte des chiffres publiés par l’INSEE en mai 2016. Source : projets de lois de finances ; direction du budget ; INSEE pour le PIB 2015en exécution ; Cour des comptes
+<!-- /tableau -->
 
 La stabilité de l’ensemble cache toutefois des écarts au niveau des impôts qui sont analysé dans la partie 3.
 
@@ -599,19 +579,17 @@ Les principales sources de cet écart sont les suivantes :
 <!-- p. 25 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 25 -->
 
-###### Tableau n° 10 : Coût des contentieux OPCVM et précompte mobilier
-
 <!-- tableau id=p025-t180 pages=25 -->
-Tableau n° 10 : Coût des contentieux OPCVM et précompte mobilier
+- **Titre** : Tableau n° 10 : Coût des contentieux OPCVM et précompte mobilier
 
 |  | Exécut ion 2014 | LFI 2015 | Prévisi on révisée du PLF 2016 | Exécut ion | Écart à la LFI | Écart 2015-2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | OPCVM | 0,8 | 1,8 | 1,8 | 0,7 | -1,0 | -0,1 |
 | Précompte (coût net des recettes) | 0,0 | 0,4 | 0,0 | -0,1 | -0,4 | -0,1 |
 | Total | 0,8 | 2,1 | 1,7 | 0,7 | -1,4 | -0,1 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 - la réforme des délais de paiement pour les droits de succession a eu un rendement supérieur de 0,5 Md€ à celui qui était prévu en LFI (1,0 Md€ au lieu de 0,5 Md€ prévu initialement) ;
 
@@ -651,31 +629,27 @@ Le rendement des recettes fiscales en 2015 a été supérieur de 1,0 Md€ à la
 
 #### 3.1 Impôt sur le revenu
 
-###### Tableau n° 11 : Prévision et exécution de l’impôt sur le revenu en 2015 (Md€)
-
 <!-- tableau id=p027-t260 pages=27 -->
-Tableau n° 11 : Prévision et exécution de l’impôt sur le revenu en 2015 (Md€)
+- **Titre** : Tableau n° 11 : Prévision et exécution de l’impôt sur le revenu en 2015 (Md€)
 
 | Exécution 2014 | LFI 2015 | LFR 2015 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2015 / 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 69,22 | 68,95 | 69,51 | 69,33 | 0,38 | -0,18 | 0,10 |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 12 : Décomposition de l’évolution de l’impôt sur le revenu en 2015, en prévision et en exécution (Md€)
-
 <!-- tableau id=p027-t391 pages=27 -->
-Tableau n° 12 : Décomposition de l’évolution de l’impôt sur le revenu en 2015, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 12 : Décomposition de l’évolution de l’impôt sur le revenu en 2015, en prévision et en exécution (Md€)
 
 |  | Montant 2014 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2015 | 68,30 | 1,77 | 1,53 | -3,02 | 0,37 | 68,95 |
 |  | 69,22 | 1,32 | 1,65 | -3,21 | 0,34 | 69,33 |
 | Écart | 0,93 | -0,45 | 0,12 | -0,18 | -0,03 | 0,38 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Le rendement de l’impôt sur le revenu devait augmenter de 0,7 Md€ en 2015 selon la prévision initiale. Cette augmentation reposait sur une croissance spontanée de 1,8 Md€, qui était partiellement compensée par l’effet globalement négatif des mesures, pour -1,1 Md€. La réduction de l’impôt sur le revenu des ménages imposables modestes devait diminuer le rendement de l’impôt de 2,7 Md€, mais elle se substituait à la réduction forfaitaire accordée en 2014 dont le coût avait été de 1,3 Md€ (soit un coût net en 2015 de 1,4 Md€). Par ailleurs, la montée en charge du CICE devait diminuer de 0,2 Md€ le rendement de l’IR. Mais la suppression du crédit d’impôt au titre des intérêts d’emprunt devait procurer un gain de 0,5 Md€.
 
@@ -690,34 +664,30 @@ Enfin, en 2013 et 2014, un prélèvement sur l’impôt sur le revenu avait ét�
 
 #### 3.2 Impôt sur les sociétés
 
-###### Tableau n° 13 : Prévision et exécution de l’impôt sur les sociétés en 2015 (Md€)
-
 <!-- tableau id=p028-t495 pages=28 -->
-Tableau n° 13 : Prévision et exécution de l’impôt sur les sociétés en 2015 (Md€)
+- **Titre** : Tableau n° 13 : Prévision et exécution de l’impôt sur les sociétés en 2015 (Md€)
 
 | Exécution 2014 | LFI 2015 | LFR 2015 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2015 / 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 35,33 | 33,73 | 33,46 | 33,55 | -0,18 | 0,09 | -1,78 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ÉTAT 29 -->
 
-###### Tableau n° 14 : Décomposition de l’évolution de l’impôt sur les sociétés en 2015, en prévision et en exécution (Md€)
-
 <!-- tableau id=p029-t192 pages=29 -->
-Tableau n° 14 : Décomposition de l’évolution de l’impôt sur les sociétés en 2015, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 14 : Décomposition de l’évolution de l’impôt sur les sociétés en 2015, en prévision et en exécution (Md€)
 
 |  | Montant 2014 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2015 | 34,56 | 0,16 | -2,08 | 1,09 | 0,00 | 33,73 |
 | Exécution | 35,33 | 0,29 | -3,78 | 1,71 | 0,00 | 33,55 |
 | Écart | 0,76 | 0,14 | -1,70 | 0,62 | 0,00 | -0,18 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 La prévision de rendement de l’IS dans la LFI pour 2015 conduisait à une baisse de 0,73 Md€ par rapport à 2014. L’évolution spontanée légèrement positive (+0,16 Md€) était plus que compensée par les effets négatifs des mesures (-0,99 Md€).
 
@@ -738,31 +708,27 @@ Les mesures ont en revanche pesé plus que prévu sur le rendement de l’IS. C�
 
 #### 3.3 TICPE
 
-###### Tableau n° 15 : Prévision et exécution de la TICPE en 2015 (Md€)
-
 <!-- tableau id=p030-t297 pages=30 -->
-Tableau n° 15 : Prévision et exécution de la TICPE en 2015 (Md€)
+- **Titre** : Tableau n° 15 : Prévision et exécution de la TICPE en 2015 (Md€)
 
 | Exécution 2014 | LFI 2015 | LFR 2015 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2015 / 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 13,23 | 14,01 | 13,91 | 13,77 | -0,24 | -0,13 | 0,55 |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 16 : Décomposition de l’évolution de la TICPE en 2015, en prévision et en exécution (Md€)
-
 <!-- tableau id=p030-t428 pages=30 -->
-Tableau n° 16 : Décomposition de l’évolution de la TICPE en 2015, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 16 : Décomposition de l’évolution de la TICPE en 2015, en prévision et en exécution (Md€)
 
 |  | Montant 2014 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2015 | 13,33 | 0,21 | 1,23 | 0,80 | -1,56 | 14,01 |
 | Exécution | 13,23 | 0,09 | 1,23 | 0,78 | -1,54 | 13,77 |
 | Écart | -0,11 | -0,13 | 0,00 | -0,02 | 0,02 | -0,24 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Selon la LFI 2015, la TICPE devait augmenter de 0,68 Md€, sous l’effet d’une évolution spontanée de 0,21 Md€ et des mesures nouvelles pour 0,47 Md€. Ce dernier montant était la résultante de plusieurs mouvements d’ampleur : le rendement de la TICPE devait être augmenté de 2 Md€ par deux hausses successives (l’introduction d’une « composante carbone » dans la LFI 2014 pour 1,2 Md€, une hausse de 2 centimes par litre sur le gazole dans la LFI 2015). Une grande partie (1,6 Md€) de ce gain devrait être affectée à des tiers, 1,1 Md€ à l’AFTIF et 0,4 Md€ pour les régions au titre de la formation professionnelle et du financement de la prime d’apprentissage.
 
@@ -773,31 +739,27 @@ En exécution, le rendement de la TICPE est très proche de la prévision initia
 
 #### 3.4 TVA
 
-###### Tableau n° 17 : Prévision et exécution de la TVA en 2015 (Md€)
-
 <!-- tableau id=p031-t254 pages=31 -->
-Tableau n° 17 : Prévision et exécution de la TVA en 2015 (Md€)
+- **Titre** : Tableau n° 17 : Prévision et exécution de la TVA en 2015 (Md€)
 
 | Exécution 2014 | LFI 2015 | LFR 2015 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2015 / 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 138,35 | 142,62 | 141,71 | 141,79 | -0,84 | 0,07 | 3,43 |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 18 : Décomposition de l’évolution de la TVA en 2015, en prévision et en exécution (Md€)
-
 <!-- tableau id=p031-t380 pages=31 -->
-Tableau n° 18 : Décomposition de l’évolution de la TVA en 2015, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 18 : Décomposition de l’évolution de la TVA en 2015, en prévision et en exécution (Md€)
 
 |  | Montant 2014 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2015 | 137,67 | 1,87 | 1,15 | 0,21 | 1,71 | 142,62 |
 | Exécution | 138,35 | 1,21 | 1,08 | 0,17 | 0,98 | 141,79 |
 | Écart | 0,68 | -0,66 | -0,08 | -0,04 | -0,74 | -0,84 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Selon la LFI 2015, le rendement de la TVA devait augmenter fortement en 2015, de près de 5 Md€. Cette augmentation provenait pour 1,9 Md€ de l’évolution spontanée (+1,4 %) et pour plus de 3 Md€ des mesures intervenant en 2015. La TVA devait en effet bénéficier d’effets reports28 des hausses intervenues en 2014 pour 0,9 Md€, ainsi que d’un gain de 0,2 Md€ consécutif à la hausse de la TICPE. Par ailleurs, les différentes mesures assurant la prise en charge par l’État du Pacte de responsabilité et de solidarité incluaient une diminution du transfert de TVA à la sécurité sociale de 1,7 Md€, les autres mesures de compensation excédant le coût pour la sécurité sociale de ce Pacte.
 
@@ -823,31 +785,27 @@ Si les deux écarts précédents (hausse de l’exécution 2014 et baisse de l�
 
 #### 3.5 Les autres recettes fiscales
 
-###### Tableau n° 19 : Prévision et exécution des autres recettes fiscales en 2015 (Md€)
-
 <!-- tableau id=p033-t224 pages=33 -->
-Tableau n° 19 : Prévision et exécution des autres recettes fiscales en 2015 (Md€)
+- **Titre** : Tableau n° 19 : Prévision et exécution des autres recettes fiscales en 2015 (Md€)
 
 | Exécution 2014 | LFI 2015 | LFR 2015 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2015 / 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 18,18 | 19,78 | 20,17 | 21,70 | 1,91 | 1,52 | 3,52 |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 20 : Décomposition de l’évolution des autres recettes fiscales en 2015, en prévision et en exécution (Md€)
-
 <!-- tableau id=p033-t354 pages=33 -->
-Tableau n° 20 : Décomposition de l’évolution des autres recettes fiscales en 2015, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 20 : Décomposition de l’évolution des autres recettes fiscales en 2015, en prévision et en exécution (Md€)
 
 |  | Montant 2014 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2015 | 18,50 | 0,75 | -0,30 | 0,37 | 0,47 | 19,78 |
 | Exécution | 18,18 | 1,79 | 1,12 | 0,15 | 0,46 | 21,70 |
 | Écart | -0,32 | 1,05 | 1,42 | -0,22 | -0,01 | 1,92 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Les autres recettes fiscales devaient s’élever en 2015 à 19,78 Md€ selon la prévision de la LFI 2015. Cette catégorie regroupe un grand nombre de mesures, ce qui rend difficile l’analyse globale de l’évolution spontanée, estimée à 0,75 Md€ en prévision initiale. De nombreuses mesures intervenaient également. En particulier un prélèvement de 0,5 Md€ sur la trésorerie des chambres de commerce et d’industrie devait être opéré, supérieur à celui effectué en 2014 (0,18 Md€).
 

@@ -106,10 +106,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### INVESTISSEMENTS D'AVENIR
-
 <!-- tableau id=p007-t331 pages=7 -->
-INVESTISSEMENTS D'AVENIR
+- **Titre** : INVESTISSEMENTS D'AVENIR
 
 |  |  |
 | --- | --- |
@@ -168,10 +166,8 @@ Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont ét
 | TOTAL | 10 000 | 1 079,5 | 1 049,5 | 1 880 | 5 991 |
 <!-- /tableau -->
 
-### POUR INFORMATION, RÉPARTITION DU PIA 3 PAR OPÉRATEUR AU 31/12/2018
-
 <!-- tableau id=p009-t689 pages=9 -->
-POUR INFORMATION, RÉPARTITION DU PIA 3 PAR OPÉRATEUR AU 31/12/2018
+- **Titre** : POUR INFORMATION, RÉPARTITION DU PIA 3 PAR OPÉRATEUR AU 31/12/2018
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Fonds propres | Total AE pour 2017 (actualisation 2018) | CP versés en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -195,7 +191,7 @@ Il englobe intégralement le troisième volet du programme d’investissements d
 Un suivi transversal sera effectué afin d’évaluer l’atteinte des objectifs et de soutenir les ministères dans la mise en œuvre des actions de transformation. De plus, en cohérence avec le principe général de réallocation des crédits du GPI, la programmation pluriannuelle présentée pourra être modifiée annuellement notamment dans le cas de réallocations vers ou depuis d’autres actions du GPI. Les premiers travaux en la matière seront effectués au cours de l’année 2019 pour tirer les enseignements de la première année de mise en œuvre 2018.
 
 <!-- tableau id=p010-t575 pages=10 -->
-La répartition des enveloppes du PIA 3 au sein des différentes initiatives du GPI est présentée dans le tableau infra.
+- **Titre** : La répartition des enveloppes du PIA 3 au sein des différentes initiatives du GPI est présentée dans le tableau infra.
 
 | Initiative | Enveloppe GPI en M€ |
 | --- | --- |
@@ -246,10 +242,8 @@ La répartition des enveloppes du PIA 3 au sein des différentes initiatives du 
 <!-- p. 12 -->
 <!-- entete-page: 12 Investissements d'avenir Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
-### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
-
 <!-- tableau id=p012-t203 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -383,10 +377,8 @@ Le montant de 142,5 M€ de crédits de paiement (CP) prévu en loi de finances 
 <!-- p. 17 -->
 <!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche RAPPORT ANNUEL DE PERFORMANCES Programme n° 421 17 -->
 
-### TABLEAU PRÉVISIONNEL ACTUALISÉ DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS.
-
 <!-- tableau id=p017-t202 pages=17 -->
-TABLEAU PRÉVISIONNEL ACTUALISÉ DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS.
+- **Titre** : TABLEAU PRÉVISIONNEL ACTUALISÉ DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS.
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -431,7 +423,7 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 ### INDICATEUR 1.1 Evolution des connaissances sur l'impact du numérique éducatif
 
 <!-- tableau id=p019-t308 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -441,7 +433,7 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 ### INDICATEUR 1.2 Déploiement d'outils numériques individuels et collectifs ("classes mobiles")
 
 <!-- tableau id=p019-t447 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,7 +471,7 @@ Selon le guide statistique « Repères et références statistiques » (RERS) 20
 ### INDICATEUR 2.1 Evolution des établissements d'enseignement supérieur français dans les classements internationaux par rapport à l'Allemagne
 
 <!-- tableau id=p020-t414 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -494,7 +486,7 @@ Source des données :classements THE, QS, Leiden, Shanghai
 ### INDICATEUR 2.2 Part de la production scientifique dans des revues à comité de lecture issues des programmes soutenus par le PIA dans la production française
 
 <!-- tableau id=p020-t655 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -527,7 +519,7 @@ S’agissant de l’indicateur 2.2., le nombre de publications soutenues par le 
 ### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p021-t475 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -553,10 +545,8 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -584,10 +574,8 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 <!-- p. 23 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien des progrès de l'enseignement et de la recherche Programme n° 421 23 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t256 pages=23 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -616,10 +604,8 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -639,10 +625,8 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 | Total des AE consommées |  |  | 1 150 000 000 | 850 000 000 |  | 2 000 000 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t544 pages=24 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -665,10 +649,8 @@ Le niveau 2018 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 <!-- p. 25 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien des progrès de l'enseignement et de la recherche Programme n° 421 25 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p025-t237 pages=25 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -691,10 +673,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p026-t274 pages=26 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,10 +683,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 900 000 000 |  |  | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p026-t406 pages=26 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,10 +696,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t224 pages=27 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -748,10 +724,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p027-t590 pages=27 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -763,10 +737,9 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 28 -->
 <!-- entete-page: 28 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p028-t165 pages=28 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p028-t165 pages=28 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -780,10 +753,8 @@ En raison d’une erreur d’imputation intervenue en 2017, les dépenses de dot
 <!-- p. 29 -->
 <!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 29 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p029-t161 pages=29 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -794,7 +765,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p029-t403 pages=29 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -820,10 +791,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Nouveaux cursus à l'université
-
 <!-- tableau id=p030-t220 pages=30 -->
-ACTION N° 01 Nouveaux cursus à l'université
+- **Titre** : ACTION N° 01 Nouveaux cursus à l'université
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -841,10 +810,8 @@ Deux vagues d’appels à projets ont été lancés en 2017 et 2018 (clôturées
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p030-t661 pages=30 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -856,10 +823,8 @@ Cette action a consommé 12,5 M€ de dotations décennales conformément à la 
 <!-- p. 31 -->
 <!-- entete-page: PLR 2018 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 31 -->
 
-### ACTION N° 02 Programmes prioritaires de recherche
-
 <!-- tableau id=p031-t162 pages=31 -->
-ACTION N° 02 Programmes prioritaires de recherche
+- **Titre** : ACTION N° 02 Programmes prioritaires de recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -902,10 +867,8 @@ Un appel à manifestations d’intérêt visant à identifier en France ces pôl
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p032-t378 pages=32 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -914,10 +877,8 @@ DÉPENSES D’INTERVENTION
 
 Cette action a consommé 20 M€ de subventions conformément à la prévision initiale.
 
-### ACTION N° 03 Équipements structurants de recherche
-
 <!-- tableau id=p032-t542 pages=32 -->
-ACTION N° 03 Équipements structurants de recherche
+- **Titre** : ACTION N° 03 Équipements structurants de recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -940,20 +901,16 @@ Le couplage de cette action avec le volet thématique de l’action « Programme
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p033-t300 pages=33 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 0 | 150 000 000 |  | 0 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p033-t409 pages=33 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -962,10 +919,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 En raison d’une erreur d’imputation intervenue en 2017, les dépenses de dotations décennales de cette action (150 M€) ont été retracées en dépenses d’opérations financières (T7), alors qu’elles auraient dû l’être en tant que dépenses d’intervention (T6). Cette erreur d’imputation est donc corrigée en 2018.
 
-### ACTION N° 04 Soutien des grandes universités de recherche
-
 <!-- tableau id=p033-t584 pages=33 -->
-ACTION N° 04 Soutien des grandes universités de recherche
+- **Titre** : ACTION N° 04 Soutien des grandes universités de recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -986,20 +941,16 @@ Les moyens consacrés à cette action soutiennent donc des projets visant à amp
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p034-t296 pages=34 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 0 | 700 000 000 | 10 000 000 | 10 000 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p034-t405 pages=34 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1008,10 +959,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 En raison d’une erreur d’imputation intervenue en 2017, les dépenses de dotations décennales de cette action (700 M€) ont été retracées en dépenses d’opérations financières (T7), alors qu’elles auraient dû apparaître en tant que dépenses d’intervention (T6). Cette erreur d’imputation est donc corrigée en 2018.
 
-### ACTION N° 05 Constitution d'écoles universitaires de recherche
-
 <!-- tableau id=p034-t594 pages=34 -->
-ACTION N° 05 Constitution d'écoles universitaires de recherche
+- **Titre** : ACTION N° 05 Constitution d'écoles universitaires de recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1032,10 +981,8 @@ Les projets doivent développer un plan d’action sur 10 ans maximum sur la pé
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p035-t311 pages=35 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1044,10 +991,8 @@ DÉPENSES D’INTERVENTION
 
 Cette action a consommé 20 M€ de dotations décennales conformément à la prévision initiale.
 
-### ACTION N° 06 Créations expérimentales de sociétés universitaires et scientifiques
-
 <!-- tableau id=p035-t458 pages=35 -->
-ACTION N° 06 Créations expérimentales de sociétés universitaires et scientifiques
+- **Titre** : ACTION N° 06 Créations expérimentales de sociétés universitaires et scientifiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1070,20 +1015,16 @@ L’appel à manifestations d’intérêt est ouvert du 23 mars 2018 au 23 mars 
 <!-- p. 36 -->
 <!-- entete-page: 36 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p036-t151 pages=36 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 0 | 400 000 000 | 50 000 000 | 50 000 000 |
 <!-- /tableau -->
 
-### ACTION N° 07 Territoires d'innovation pédagogique
-
 <!-- tableau id=p036-t289 pages=36 -->
-ACTION N° 07 Territoires d'innovation pédagogique
+- **Titre** : ACTION N° 07 Territoires d'innovation pédagogique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1114,10 +1055,8 @@ développer à l’échelle nationale des outils et des ressources numériques d
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p037-t182 pages=37 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1158,10 +1097,8 @@ Les autorisations d’engagement (AE) correspondant au PIA 3 ouvertes en 2017, e
 
 - un redéploiement de crédits à hauteur de 105 M€ d’AE du volet « Instituts hospitalo-universitaire » de l’action « Nouveaux écosystèmes d’innovation » vers le volet « Recherche hospitalo-universitaire » de l’action « Accélération du développement des écosystèmes d’innovation performants » (ADEIP).
 
-### TABLEAU PRÉVISIONNEL ACTUALISE DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS
-
 <!-- tableau id=p040-t728 pages=40 -->
-TABLEAU PRÉVISIONNEL ACTUALISE DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS
+- **Titre** : TABLEAU PRÉVISIONNEL ACTUALISE DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1204,7 +1141,7 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 ### INDICATEUR 1.1 Nombre de brevets déposés par les entreprises soutenues par le PIA
 
 <!-- tableau id=p042-t308 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1223,7 +1160,7 @@ Source des données: ANR, DGE, INPI
 ### INDICATEUR 1.2 Progression de la valeur ajoutée des entreprises soutenues par le PIA par rapport à la valeur ajoutée des entreprises françaises
 
 <!-- tableau id=p042-t594 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1242,7 +1179,7 @@ Source des données : DGE
 ### INDICATEUR 1.3 Progression de la valeur ajoutée des sociétés d'accélération du transfert de technologies (SATT)
 
 <!-- tableau id=p043-t171 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1272,7 +1209,7 @@ De même, s’agissant de l’indicateur 1.3. (évolution de la valeur ajoutée 
 ### INDICATEUR 2.1 Progression de l'investissement privé dans les investissements "verts" des entreprises soutenues
 
 <!-- tableau id=p043-t725 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1295,10 +1232,8 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p045-t255 pages=45 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1319,10 +1254,8 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 | Total des AE consommées |  | 1 300 000 000 | 1 170 000 000 | -100 000 000 | 2 370 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t535 pages=45 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1348,10 +1281,8 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t255 pages=46 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1367,10 +1298,8 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 | Total des AE consommées |  |  | 530 000 000 | 350 000 000 |  | 880 000 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t497 pages=46 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1389,10 +1318,8 @@ A titre d’information, le total du cofinancement des entreprises soutenues par
 <!-- p. 47 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 47 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p047-t237 pages=47 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1417,10 +1344,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p048-t274 pages=48 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1429,20 +1354,16 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 2 120 000 000 |  |  | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p048-t406 pages=48 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  | 250 000 000 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p048-t514 pages=48 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,10 +1375,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p049-t224 pages=49 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1480,10 +1399,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p049-t544 pages=49 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,10 +1412,9 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 50 -->
 <!-- entete-page: 50 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p050-t165 pages=50 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p050-t165 pages=50 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1516,10 +1432,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 51 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 51 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p051-t161 pages=51 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1530,7 +1444,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p051-t403 pages=51 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1556,10 +1470,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Intégration des SATT, incubateurs et accélérateurs
-
 <!-- tableau id=p052-t220 pages=52 -->
-ACTION N° 01 Intégration des SATT, incubateurs et accélérateurs
+- **Titre** : ACTION N° 01 Intégration des SATT, incubateurs et accélérateurs
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1577,20 +1489,16 @@ Le développement de start-up ambitieuses à forte intensité technologique (dee
 
 La mise en œuvre de l’action débutera à compter de 2019.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p052-t629 pages=52 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 0 | 100 000 000 | 0 | 0 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p052-t738 pages=52 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1600,10 +1508,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 53 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 53 -->
 
-### ACTION N° 02 Fonds national post-maturation "Frontier venture"
-
 <!-- tableau id=p053-t193 pages=53 -->
-ACTION N° 02 Fonds national post-maturation "Frontier venture"
+- **Titre** : ACTION N° 02 Fonds national post-maturation "Frontier venture"
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1617,20 +1523,16 @@ Le fonds « French Tech Seed » constitué sous la forme d’un fonds d’invest
 
 Un Appel à Manifestation d'Intérêt (AMI) dédié à ce nouveau fonds, pour un montant de 400 M€, visant à recueillir les candidatures des écosystèmes d’innovation (incubateurs, accélérateurs, pôles de compétitivité, SATT, organismes de recherche) qui seront les futurs prescripteurs labellisés a été lancé en 2018. Le fonds « French Tech Seed » sera déployé avec des premiers investissements en 2019.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t498 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 0 | 500 000 000 | 100 000 000 | 100 000 000 |
 <!-- /tableau -->
 
-### ACTION N° 03 Démonstrateurs et territoires d'innovation de grande ambition
-
 <!-- tableau id=p053-t637 pages=53 -->
-ACTION N° 03 Démonstrateurs et territoires d'innovation de grande ambition
+- **Titre** : ACTION N° 03 Démonstrateurs et territoires d'innovation de grande ambition
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1700,10 +1602,8 @@ En 2018 le programme Astrid portant sur la réalisation d’un prototype de réa
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t607 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1712,10 +1612,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 50 M€ en fonds propres ont été versées à l’ADEME au titre du volet « démonstrateurs »
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p055-t730 pages=55 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1728,10 +1626,8 @@ DÉPENSES D’INTERVENTION
 
 La distinction entre les opérateurs s’agissant de l’attribution des subventions n’apparaît pas supra. En l’espèce, 20 M€ ont été versés en subventions sur le compte de la CDC au titre du volet « territoires d’innovation de grande ambition », et imputées au titre de transferts aux autres collectivités plutôt que de transferts aux entreprises contrairement à la prévision de la LFI compte tenu de la nature des dépenses effectuées en l’espèce.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p056-t213 pages=56 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1742,10 +1638,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 En raison d’une erreur d’imputation intervenue en 2017, les dépenses de fonds propres de la Caisse des dépôts ont été retracées en dépenses d’opérations financières (T7) alors qu’elles auraient dû l’être en dépenses de fonctionnement (T3) pour être versés sur le CAS PFE. Par ailleurs, 200 M€ ont été consommés au titre du volet « démonstrateurs » de l’ADEME en avances remboursables.
 
-### ACTION N° 04 Nouveaux écosystèmes d'innovation
-
 <!-- tableau id=p056-t426 pages=56 -->
-ACTION N° 04 Nouveaux écosystèmes d'innovation
+- **Titre** : ACTION N° 04 Nouveaux écosystèmes d'innovation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1764,10 +1658,8 @@ S’agissant du volet relatif aux SATT, l'avenant n°5 du 27 décembre 2017 à l
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p057-t182 pages=57 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1778,10 +1670,8 @@ Dans le cadre de la loi de finances rectificative pour 2018, 105 M€ ont été 
 
 Par ailleurs, 6 M€ ont été versés à l’ANR au titre volet « IUH » des SATT, les 4 M€ initialement prévus en LFI pour le volet « expérimentation des SATT » ont également été versés à l’ANR dans le cadre de l’action infra « ADEIP » pour l’accélération des SATT.
 
-### ACTION N° 05 Accélération du développement des écosystèmes d'innovation performants
-
 <!-- tableau id=p057-t409 pages=57 -->
-ACTION N° 05 Accélération du développement des écosystèmes d'innovation performants
+- **Titre** : ACTION N° 05 Accélération du développement des écosystèmes d'innovation performants
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1806,10 +1696,8 @@ Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage 
 
 - Le volet « Transports et mobilité durable », régi par convention du 15 décembre 2017 entre l’État et l'ADEME, pour lequel 150 M€ sont destinés au financement de projets ambitieux et présentant un fort potentiel de retombées socio-économiques issus des travaux conduits par les structures de recherche et de valorisation de la recherche soutenue financièrement par l’État, dans le domaine des transports et de la mobilité, tous segments confondus, où les efforts en matière de recherche et d'innovation doivent significativement être accrus. Les dossiers relatifs à l’appel à projets, lancé début 2018, sont en cours d’instruction. 2 projets ont d’ores et déjà été sélectionnés et bénéficieront d’une aide à hauteur de 7,8 M€. Cet AAP a été prolongé pour couvrir toute l’année 2019. En raison de la parution tardive des conventions entre l’Etat et respectivement, l’ANR (200 M€) et la Caisse des dépôts (150 M€), les AE ouvertes en loi de finances 2017 ont été reportées et consommées en 2018 pour cette action. Les mouvements en cours de gestion ont affecté la programmation à hauteur de 475 M€ comme expliqué supra. Au total, un montant de 825 M€ en AE a été consommé en 2018. Les CP prévus ont été intégralement consommés en subventions : 4 M€ au profit de l’ANR pour l’accélération des SATT, 5 M€ au profit de l’ADEME pour le volet « transports et mobilité durable » et 32 M€ pour la CDC au titre du plan « Nano 2017 ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t449 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1817,10 +1705,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités |  | 625 000 000 |  | 32 000 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p058-t570 pages=58 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1859,10 +1745,8 @@ Les crédits de paiement prévus en loi de finances initiale, soit 710 M€, ont
 
 Un montant de 33,5 M€ en AE=CP a également été ouvert en loi de finances rectificative pour 2018 pour financer les « Concours d’innovation » du volet Bpifrance, et a été intégralement consommé (ce montant n’est pas repris dans le tableau ci-après).
 
-### TABLEAU PRÉVISIONNEL ACTUALISE DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS ENTRE L’ÉTAT ET LES OPÉRATEURS
-
 <!-- tableau id=p061-t253 pages=61 -->
-TABLEAU PRÉVISIONNEL ACTUALISE DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS ENTRE L’ÉTAT ET LES OPÉRATEURS
+- **Titre** : TABLEAU PRÉVISIONNEL ACTUALISE DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS ENTRE L’ÉTAT ET LES OPÉRATEURS
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total AE |
 | --- | --- | --- | --- | --- | --- |
@@ -1880,10 +1764,8 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 <!-- p. 62 -->
 <!-- entete-page: 62 Accélération de la modernisation des entreprises Programme n° 423 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p062-t182 pages=62 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -1907,7 +1789,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Taux de pérennité des entreprises soutenues
 
 <!-- tableau id=p063-t308 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1927,7 +1809,7 @@ Afin d’harmoniser les règles de calcul de la survie des entreprises soutenues
 ### INDICATEUR 1.2 Chiffre d'affaires à l'export des entreprises soutenues par rapport à celui des entreprises françaises
 
 <!-- tableau id=p063-t624 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1940,7 +1822,7 @@ Afin d’harmoniser les règles de calcul de la survie des entreprises soutenues
 ### INDICATEUR 1.3 Pour information : investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p064-t183 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1956,7 +1838,7 @@ Source des données : AFIC (capital-innovation) et INSEE (PIB)
 ### INDICATEUR 1.4 Pour information : progression de la part des entreprises innovantes en France
 
 <!-- tableau id=p064-t374 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1989,7 +1871,7 @@ Indicateur 1.4 : selon la publication « l’innovation dans les entreprises en 
 ### INDICATEUR 2.1 Ecart de taux de numérisation des entreprises soutenues par rapport au taux de numérisation des entreprises françaises
 
 <!-- tableau id=p065-t245 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2003,7 +1885,7 @@ Cet indicateur a été supprimé pour l’avenir.
 ### INDICATEUR 2.2 Taux de croissance de la valeur ajoutée des éco-activités soutenues par le PIA par rapport au taux de croissance de la valeur ajoutée des éco-activités en France
 
 <!-- tableau id=p065-t418 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2029,10 +1911,8 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p066-t255 pages=66 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2062,10 +1942,8 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- p. 67 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 67 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p067-t256 pages=67 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2097,10 +1975,8 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p068-t255 pages=68 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2125,10 +2001,8 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- p. 69 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 69 -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p069-t256 pages=69 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2153,10 +2027,8 @@ S’agissant de l’indicateur 2.2., selon les données de Bpifrance, ce taux de
 <!-- p. 70 -->
 <!-- entete-page: 70 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p070-t237 pages=70 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2180,10 +2052,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p071-t274 pages=71 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2192,20 +2062,16 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 1 900 000 000 |  |  | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p071-t406 pages=71 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  | 33 500 000 |  | 216 500 000 |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p071-t514 pages=71 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2217,10 +2083,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p072-t224 pages=72 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2249,10 +2113,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p072-t618 pages=72 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2264,10 +2126,9 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 73 -->
 <!-- entete-page: PLR 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 73 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p073-t165 pages=73 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p073-t165 pages=73 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2278,10 +2139,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 74 -->
 <!-- entete-page: 74 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p074-t161 pages=74 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -2292,7 +2151,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p074-t403 pages=74 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2318,10 +2177,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Soutien à l'innovation collaborative
-
 <!-- tableau id=p075-t220 pages=75 -->
-ACTION N° 01 Soutien à l'innovation collaborative
+- **Titre** : ACTION N° 01 Soutien à l'innovation collaborative
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2341,10 +2198,8 @@ Une nouvelle vague a été lancée début janvier 2019 pour une durée d’un an
 
 Dans le cadre de la LFR 2018, 50 M€ supplémentaires (25 M€ en subventions et 25 M€ en avances remboursables) ont été octroyés à cette action, portant son enveloppe à 600 M€, depuis l’action « action et transformation des filières ». L’intégralité des CP prévus en LFI a été consommée.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p075-t674 pages=75 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2354,20 +2209,16 @@ DÉPENSES D’INTERVENTION
 <!-- p. 76 -->
 <!-- entete-page: 76 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p076-t151 pages=76 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Prêts et avances | 0 | 25 000 000 | 30 000 000 | 30 000 000 |
 <!-- /tableau -->
 
-### ACTION N° 02 Accompagnement et transformation des filières
-
 <!-- tableau id=p076-t289 pages=76 -->
-ACTION N° 02 Accompagnement et transformation des filières
+- **Titre** : ACTION N° 02 Accompagnement et transformation des filières
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2377,10 +2228,8 @@ ACTION N° 02 Accompagnement et transformation des filières
 
 Le soutien public aux filières a pour objectif de garantir la pérennité du tissu industriel par la consolidation ou le renouvellement de ses activités, de répondre aux besoins du marché national et de conquérir des positions fortes à l’exportation tout en favorisant la prise en compte de la transition écologique et énergétique. L'action « Accompagnement et transformation des filières » est encadrée par la convention du 7 avril 2017 entre l’État et l'EPIC Bpifrance pour la partie subventionnelle, soit 500 M€ en subventions et avances remboursables. Elle a vocation à renforcer la compétitivité des filières stratégiques françaises en permettant le recours à des moyens de production ou des infrastructures de tests, d'essais ou de recherche-développement partagés. Les projets soutenus doivent démontrer un apport concret et déterminant à une filière industrielle et à sa structuration, en bénéficiant notamment à plusieurs petites et moyennes entreprises ou entreprises de taille intermédiaire issues de cette filière. Un volet régional et un volet national existent, le premier volet étant co-financé avec les régions. Le volet régional a été lancé dans la quasi-totalité des régions et 16 projets ont été sélectionnés pour un montant total de 8,7 M€ d’aides de l’Etat. Cette action n’était pas encore mise en œuvre en 2018 au niveau national ; un appel à projets a été lancé en novembre 2018. Les projets doivent être portés de manière individuelle par une l’entité qui réalisera l’ensemble des dépenses présentées, assurera la gestion des outils créés à travers le projet et sera l’unique bénéficiaire de l’aide publique. Cet appel à projets comporte en outre un volet destiné à soutenir la mise en place de plateformes numériques dans les filières du Conseil national de l’industrie (CNI). Les fonds propres de l'action, soit 500 M€ dédiés à des prises de participation, doivent abonder le fonds SPI-Société de projets industriels créé par la convention du 27 novembre 2014 entre l’État et Bpifrance relative au PIA (action « Projets industriels d’avenir (PIAVE) ». Ce volet de l’action n’a pas encore été mis en œuvre. Dans le cadre de la LFR 2018, 100 M€ ont été redéployés en AE (75 M€ en subventions et 25 M€ en avances remboursables) pour le financement du plan « Nano 2022 » de l’action ADEIP du programme 422 (50 M€) et pour abonder l’action « Soutien à l’innovation collaborative » pour 50 M€. Les CP ouverts en LFI 2018 ont été versés à Bpifrance conformément à la prévision de la LFI.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t746 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2390,20 +2239,16 @@ DÉPENSES D’INTERVENTION
 <!-- p. 77 -->
 <!-- entete-page: PLR 2018 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 77 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p077-t164 pages=77 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Prêts et avances | 0 | -25 000 000 | 10 000 000 | 10 000 000 |
 <!-- /tableau -->
 
-### ACTION N° 03 Industrie du futur
-
 <!-- tableau id=p077-t302 pages=77 -->
-ACTION N° 03 Industrie du futur
+- **Titre** : ACTION N° 03 Industrie du futur
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2415,10 +2260,8 @@ L'action « Industrie du futur » est encadrée par la convention du 29 décembr
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p077-t739 pages=77 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2428,10 +2271,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- p. 78 -->
 <!-- entete-page: 78 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ACTION N° 04 Adaptation et qualification de la main d'oeuvre
-
 <!-- tableau id=p078-t193 pages=78 -->
-ACTION N° 04 Adaptation et qualification de la main d'oeuvre
+- **Titre** : ACTION N° 04 Adaptation et qualification de la main d'oeuvre
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2441,10 +2282,8 @@ ACTION N° 04 Adaptation et qualification de la main d'oeuvre
 
 L'action « Adaptation et qualification de la main d’œuvre » est encadrée par la convention du 29 décembre 2017 entre l’État et la Caisse des dépôts et consignation, s'agissant de son volet « Ingénierie de formations professionnelles d’offres d’accompagnement innovantes [IFPAI] » doté de 85 M€. Le volet « French Tech ticket et diversité », doté de 15 M€, est encadré par la convention du 2 juillet 2018 entre l'État et Bpifrance. Les AE ouvertes en 2017 sur cette action ont ainsi été intégralement consommées en 2018. Les CP ont été consommés conformément à la prévision initiale. Le volet « Ingénierie de formations professionnelles d’offres d’accompagnement innovantes [IFPAI] » du PIA 3 vise à accompagner les entreprises et leurs dirigeants dans l’anticipation des mutations économiques et organisationnelles, en encourageant le développement de solutions innovantes s’appuyant sur un engagement conjoint et durable des entreprises et des acteurs de la formation et de l’accompagnement, soutenus par les organisations professionnelles et les collectivités territoriales. Le dispositif soutient financièrement l’ingénierie des projets partenariaux de formations innovantes répondant directement et de façon efficace à un besoin exprimé par les entreprises des filières. La mise en œuvre régionale de cette action nécessite une modification législative afin de permettre à la Caisse des dépôts et consignations de manier les fonds des conseils régionaux apportés en co-financement. Cette modification est en cours d’examen dans le cadre de loi PACTE et le volet régional n’a donc pu être lancé en 2018. Afin de coordonner les volets nationaux et régionaux, aucun AAP national n’a été ouvert en 2018. Le volet «French Tech ticket et diversité» vise à (i) attirer des talents internationaux en en leur permettant de réaliser leurs projets entrepreneuriaux en France et (ii) favoriser une plus grande diversité sociale dans l’écosystème de la French Tech. Après une édition pilote en 2016 et 2017, les modalités de mise en œuvre de cette action seront effectives à partir de 2019.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p078-t574 pages=78 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2452,10 +2291,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités |  | 85 000 000 |  | 17 000 000 |
 <!-- /tableau -->
 
-### ACTION N° 05 Concours d'innovation
-
 <!-- tableau id=p078-t726 pages=78 -->
-ACTION N° 05 Concours d'innovation
+- **Titre** : ACTION N° 05 Concours d'innovation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2478,20 +2315,16 @@ En 2018, les crédits ont été versés aux opérateurs conformément à la pré
 
 S’y ajoutent 33,5 M€ ouverts en AE=CP (28,3 M€ en subventions et 5,2 € en avances remboursables) en faveur du volet Bpifrance dans le cadre de la LFR 2018 pour utiliser des reliquats correspondant aux anciens dispositifs « Concours mondial d’innovation » (programme 343) et « Programme de soutien à l’innovation majeure » (programme 192), remplacés par les Concours d’innovation du PIA 3 pour financer les sessions 2018 et 2019.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p079-t559 pages=79 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux entreprises | 0 | 28 300 000 | 40 000 000 | 68 300 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p079-t668 pages=79 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2501,10 +2334,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- p. 80 -->
 <!-- entete-page: 80 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ACTION N° 06 Fonds national d'amorçage n° 2
-
 <!-- tableau id=p080-t162 pages=80 -->
-ACTION N° 06 Fonds national d'amorçage n° 2
+- **Titre** : ACTION N° 06 Fonds national d'amorçage n° 2
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2518,20 +2349,16 @@ Le FNA 2 a vocation à renforcer les fonds d’investissement intervenant à l�
 
 En 2018, le FNA2 a réalisé son premier investissement dans PSL Innovation Fund, un fonds deeptech dédié aux opérations de transfert technologique et d’amorçage dans des sociétés issues de l’écosystème PSL. La taille du fonds à fin 2018 est de 40 M€, dont 19,6 M€ souscrits par le FNA2.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p080-t482 pages=80 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 0 | 500 000 000 | 250 000 000 | 250 000 000 |
 <!-- /tableau -->
 
-### ACTION N° 07 Fonds à l'internationalisation des PME
-
 <!-- tableau id=p080-t621 pages=80 -->
-ACTION N° 07 Fonds à l'internationalisation des PME
+- **Titre** : ACTION N° 07 Fonds à l'internationalisation des PME
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2552,20 +2379,16 @@ La gestion du Fonds pour la croissance par l’Internationalisation, doté au to
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p081-t393 pages=81 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 0 | 200 000 000 | 100 000 000 | 100 000 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p081-t489 pages=81 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2574,10 +2397,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 En raison d’une erreur d’imputation intervenue en 2017, les dépenses de dotations décennales de cette action (150 M€) ont été retracées en dépenses d’opérations financières (T7), alors qu’elles auraient dû l’être en tant que dépenses de fonctionnement (T3). Cette erreur d’imputation est donc corrigée en 2018.
 
-### ACTION N° 08 Fonds de fonds "Multicap Croissance" n° 2
-
 <!-- tableau id=p081-t665 pages=81 -->
-ACTION N° 08 Fonds de fonds "Multicap Croissance" n° 2
+- **Titre** : ACTION N° 08 Fonds de fonds "Multicap Croissance" n° 2
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2596,20 +2417,16 @@ Le MC3 poursuit la stratégie initiée par le premier fonds Multicap Croissance 
 
 Au dernier trimestre 2018, le MC3 a réalisé ses deux premiers investissements le MC3 a souscrit 75 M€ dans deux fonds, Keensight V et Sofinnova Capital IX. Le premier investissement est dans Sofinnova Capital XI, fonds de capital-risque centré sur les sciences de la vie (biotech/biopharma). La taille du fonds à fin 2018 est de 135 M€, dont 30 M€ souscrits par le MC3 (dry closing). Le deuxième est dans Keensight V, un fonds de growth capital dédié au financement des sociétés européennes du digital ou de la santé (hors pharmaceutique) en forte croissance et rentables. La taille du fonds à fin 2018 est au-dessus de 700 M€.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t433 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 0 | 400 000 000 | 200 000 000 | 200 000 000 |
 <!-- /tableau -->
 
-### ACTION N° 09 Grands défis
-
 <!-- tableau id=p082-t571 pages=82 -->
-ACTION N° 09 Grands défis
+- **Titre** : ACTION N° 09 Grands défis
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |

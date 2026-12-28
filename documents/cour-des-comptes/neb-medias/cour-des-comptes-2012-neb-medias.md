@@ -179,10 +179,8 @@ Les crédits disponibles en AE et en CP au titre de la mission ont été supéri
 <!-- p. 9 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 9 -->
 
-#### Tableau n°1 : Synthèse de l’exécution des crédits de la mission en AE
-
 <!-- tableau id=p009-t203 pages=9 -->
-Tableau n°1 : Synthèse de l’exécution des crédits de la mission en AE
+- **Titre** : Tableau n°1 : Synthèse de l’exécution des crédits de la mission en AE
 
 | Autorisations d'engagements | programme | programme | programme | programme |  |
 | --- | --- | --- | --- | --- | --- |
@@ -203,10 +201,8 @@ Tableau n°1 : Synthèse de l’exécution des crédits de la mission en AE
 
 (1) hors retrait d'engagements sur AE.
 
-#### Tableau n°2 : Synthèse de l’exécution des crédits de la mission en CP
-
 <!-- tableau id=p009-t371 pages=9 -->
-Tableau n°2 : Synthèse de l’exécution des crédits de la mission en CP
+- **Titre** : Tableau n°2 : Synthèse de l’exécution des crédits de la mission en CP
 
 | Crédits de paiement (en M€) | programme 180 | programme 334 | programme 313 | programme 115 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -223,9 +219,9 @@ Tableau n°2 : Synthèse de l’exécution des crédits de la mission en CP
 | Fonds de concours et att. produits |  | 10,00 |  |  | 10,00 |
 | Total des crédits disponibles | 399,39 | 262,26 | 461,85 | 158,64 | 1 282,14 |
 | Crédits consommés | 384,92 | 262,09 | 461,73 | 158,64 | 1 267,37 |
-<!-- /tableau -->
 
-Sources : Chorus et DGMIC
+- **Source** : Chorus et DGMIC
+<!-- /tableau -->
 
 Le taux d’exécution des crédits de la mission est élevé (97,2 % pour les AE et 98,8 % pour les CP). Chacun des programmes a fait l’objet d’une consommation supérieure à 94 % de ses crédits. Les crédits alloués au programme 115 – Action audiovisuelle extérieure ont été consommés en totalité (AE et CP) après une ouverture de crédits de 8,55 M€ par la loi de finances rectificative du 29 décembre 2012.
 
@@ -293,18 +289,16 @@ Les crédits de l’action 1 inscrits en LFI s’élèvent à 423,9 M€ (AE/CP)
 
 S’agissant de l’action 2, le passage à la télévision numérique est désormais achevé et aucun crédit n’a été ouvert en LFI 2012. L’action a été maintenue dans l’architecture budgétaire afin d’y reporter 2,5 M€ de crédits non consommés en 2011 et assurer ainsi le financement des dernières actions résiduelles, notamment des études. Il est à noter que l’action 2 a été largement surbudgétisée entre 2009 et 2011 : seuls 101 M€ de crédits (AE/CP) ont été consommés sur les 160 M€ de crédits inscrits dans les lois de finances initiales.
 
-#### Tableau n°3 : Evolution des crédits de l’action 2 « Passage à la télévision tout numérique »
-
 <!-- tableau id=p013-t348 pages=13 -->
-Tableau n°3 : Evolution des crédits de l’action 2 « Passage à la télévision tout numérique »
+- **Titre** : Tableau n°3 : Evolution des crédits de l’action 2 « Passage à la télévision tout numérique »
 
 |  | 2009 › AE | 2009 › CP | 2010 › AE | 2010 › CP | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 15 | 15 | 40 | 40 | 105 | 105 | 0 | 0 | 160 | 160 |
 | Consommation | 50 | 50 | 40 | 40 | 10 | 10 | 1 | 1 | 101 | 101 |
-<!-- /tableau -->
 
-Sources : rapports annuels de performance et Chorus
+- **Source** : rapports annuels de performance et Chorus
+<!-- /tableau -->
 
 S’agissant de l’action 3 « Soutien à l’expression radiophonique locale », la dotation 2011 a été reconduite en 2012, complétée par des reports et des crédits de la réserve parlementaire, afin de faire face à l’augmentation du nombre des radios associatives ayant sollicité l’aide.
 
@@ -369,10 +363,8 @@ Un dégel partiel est intervenu en fin de gestion pour le programme 313 :
 
 Au niveau de la mission, 39 % des AE et 43 % des CP mis en réserve ont été annulés.
 
-#### Tableau n°4 : Utilisation des crédits mis en réserve
-
 <!-- tableau id=p016-t469 pages=16 -->
-Tableau n°4 : Utilisation des crédits mis en réserve
+- **Titre** : Tableau n°4 : Utilisation des crédits mis en réserve
 
 |  | Levée de la réserve / total des crédits mis en réserve › AE | Levée de la réserve / total des crédits mis en réserve › CP | Annulation de crédits / total des crédits mis en réserve › AE | Annulation de crédits / total des crédits mis en réserve › CP |
 | --- | --- | --- | --- | --- |
@@ -381,9 +373,9 @@ Tableau n°4 : Utilisation des crédits mis en réserve
 | ›› Programme 313 | 34% | 34% | 66% | 66% |
 | › Programme 115 | 100% | 100% | 0% | 0% |
 | › Mission | 61% | 57% | 39% | 43% |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 #### 2- Les mouvements effectués par voie réglementaire ou législative
 
@@ -459,9 +451,9 @@ Tableau n°5 : Fonds de concours (contribution exceptionnelle de la Bibliothèqu
 | 2012 |  | 3,2 |  |  |  | 10,0 |  | 10,0 | 3,2 | 0,0 |
 | 2013 (prévisionnel) |  | 3,2 |  |  | 3,2 |  | 3,2 |  | 0,0 | 0,0 |
 | Total | 12,0 |  |  | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 |  |  |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 c. Les mouvements opérés en cours d’année
 
@@ -524,17 +516,15 @@ Elles se concentrent sur le programme 180 – Presse au profit de l’agence Fra
 
 L’AFP bénéficie en 2012 d’une hausse annuelle supérieure à celle inscrite6 dans le contrat d’objectifs et de moyens qui lie l’État à l’Agence sur la période 2009-2013 au titre des abonnements souscrits par les administrations de l’État au service d’informations générales de l’AFP. L’État s’était également engagé sur le financement du projet 4XML7 à hauteur de 4 M€ par an.
 
-#### Tableau n°6 : Evolution de la dotation versée à l’AFP entre 2009 et 2012 (en M€)
-
 <!-- tableau id=p022-t282 pages=22 -->
-Tableau n°6 : Evolution de la dotation versée à l’AFP entre 2009 et 2012 (en M€)
+- **Titre** : Tableau n°6 : Evolution de la dotation versée à l’AFP entre 2009 et 2012 (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2012 / 2009 |
 | --- | --- | --- | --- | --- | --- |
 | AFP | 111,4 | 113,4 | 115,4 | 117,9 | 5,9% |
-<!-- /tableau -->
 
-Sources : Rapports annuels de performance et Chorus
+- **Source** : Rapports annuels de performance et Chorus
+<!-- /tableau -->
 
 A la suite d’une plainte déposée par l’agence de presse allemande DAPD, la Commission européenne examine la compatibilité du financement public de l’AFP avec le régime communautaire des aides d'État. Afin de clarifier la relation financière entre l'État et l'AFP, l’article 13 du statut de l’agence a été modifié par la loi n°2012-387 du 22 mars 2012  (article 100). Jusqu’alors, ses ressources étaient constituées uniquement du produit de la vente des documents et services d'information à ses clients. La loi du 22 mars 2012 introduit « une compensation financière par l'État des coûts nets générés par l'accomplissement de ses missions d'intérêt général ».
 
@@ -553,10 +543,8 @@ Les dépenses d’intervention représentent 74 % des crédits de la mission Mé
 
 Le volume des crédits d’intervention du programme 180 a été multiplié par deux entre 2008 et 2010 à la suite des états généraux de la presse et des mesures annoncées par le Président de la République le 23 janvier 2009 (200 M€ d’aides pendant 3 ans). La baisse, amorcée en 2011, se poursuit en 2012. Toutefois, les crédits consommés en 2012 restent très supérieurs aux crédits consommés en 2008 (+ 100 M€, soit + 62 %).
 
-#### Tableau n°7 : Evolution des dépenses (en CP et en M€) du programme 180 – Presse (hors AFP)
-
 <!-- tableau id=p023-t312 pages=23 -->
-Tableau n°7 : Evolution des dépenses (en CP et en M€) du programme 180 – Presse (hors AFP)
+- **Titre** : Tableau n°7 : Evolution des dépenses (en CP et en M€) du programme 180 – Presse (hors AFP)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -599,10 +587,8 @@ Les crédits d'intervention du programme 334 sont, pour une large part, mobilis�
 
 Le programme 313 ne comprend que des dépenses d’intervention, à l’exception de 116 000 € de crédits de fonctionnement pour le Fonds de soutien à l’expression radiophonique.
 
-#### Tableau n°8 : Evolution des crédits consommés sur le programme 313 (en M€)
-
 <!-- tableau id=p024-t426 pages=24 -->
-Tableau n°8 : Evolution des crédits consommés sur le programme 313 (en M€)
+- **Titre** : Tableau n°8 : Evolution des crédits consommés sur le programme 313 (en M€)
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | Variation 2009-2012 | Variation 2011-2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -610,9 +596,9 @@ Tableau n°8 : Evolution des crédits consommés sur le programme 313 (en M€)
 | Passage à la télévision tout numérique | 35 | 40 | 10,1 | -3,5 | -110% | -135% |
 | Soutien à l'expression radiophonique locale | 27,6 | 28,7 | 29,1 | 29,3 | 6% | 1% |
 | Programme 313 | 477,6 | 492 | 401,1 | 461,5 | -3% | 15% |
-<!-- /tableau -->
 
-Source : DGMIC et rapports annuels de performance et direction du budget
+- **Source** : DGMIC et rapports annuels de performance et direction du budget
+<!-- /tableau -->
 
 En 2012, les crédits consommés ont augmenté de 15 % du fait de l’augmentation des crédits de l’action 1 France Télévisions qui représente près de 94 % des crédits du programme.
 
@@ -652,10 +638,8 @@ La DGMIC explique cette évolution par :
 
 La Cour estime qu’une contre-expertise de l’évaluation du coût des travaux prévus par l’OPPIC est indispensable compte tenu de l’enjeu budgétaire.
 
-#### Tableau n°9 : Evolution du coût estimé des travaux du Quadrilatère Richelieu
-
 <!-- tableau id=p026-t246 pages=26 -->
-Tableau n°9 : Evolution du coût estimé des travaux du Quadrilatère Richelieu
+- **Titre** : Tableau n°9 : Evolution du coût estimé des travaux du Quadrilatère Richelieu
 
 | en M€ courants | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | Evolution entre 2008 et 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -721,10 +705,8 @@ La mission Médias, livre et industries culturelles compte quatre opérateurs au
 
 Comme mentionné précédemment, la Cinémathèque française est financée intégralement par le CNC qui relève de la mission Culture. S’agissant des autres opérateurs, les subventions pour charges de service public ont été maîtrisées entre 2009 et 2012.
 
-#### Tableau n° 10 : Evolution des subventions pour charge de service public (en M€) pour chaque opérateur sur 4 ans.
-
 <!-- tableau id=p028-t276 pages=28 -->
-Tableau n° 10 : Evolution des subventions pour charge de service public (en M€) pour chaque opérateur sur 4 ans.
+- **Titre** : Tableau n° 10 : Evolution des subventions pour charge de service public (en M€) pour chaque opérateur sur 4 ans.
 
 |  | 2009 | 2010 | 2011 | 2012* | 2012 / 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -733,10 +715,9 @@ Tableau n° 10 : Evolution des subventions pour charge de service public (en M�
 | CNL | 3,3 | 2,9 | 2,4 | 2,8 | 15,8% |
 | Total | 213,1 | 212,4 | 212,4 | 207,6 | -2,3% |
 
-* en exécuté pour la BnF et en prévisionnel pour la Bpi et le CNL
+- **Note** : * en exécuté pour la BnF et en prévisionnel pour la Bpi et le CNL
+- **Source** : Rapports annuels de performance et Chorus
 <!-- /tableau -->
-
-Sources: Rapports annuels de performance et Chorus
 
 ## III - Régularité, performance, soutenabilité
 
@@ -766,10 +747,8 @@ En 2012, seuls 0,4 M€ ont été consommés par le dispositif « carte musique 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-#### Tableau n°11 : Historique de la consommation des crédits sur le dispositif carte musique
-
 <!-- tableau id=p030-t203 pages=30 -->
-Tableau n°11 : Historique de la consommation des crédits sur le dispositif carte musique
+- **Titre** : Tableau n°11 : Historique de la consommation des crédits sur le dispositif carte musique
 
 |  |  |  |  |  |  |  | Disponible (ouverture + |  |  |  | Solde initial |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -778,9 +757,8 @@ Tableau n°11 : Historique de la consommation des crédits sur le dispositif car
 | ›› 2011 | 25,00 | 25,00 | -1,75 | -1,75 |  |  | 23,25 | 23,25 | 21,45 | 1,20 | 1,80 | 22,05 |  | -15,62 | 1,80 | 6,43 |
 | ››› 2012 |  |  |  |  |  | 4,68 | 0,00 | 4,68 |  | 0,39 | 0,00 | 4,29 |  | -4,29 | 0,00 | 0,00 |
 
-(1) Fongibilité 2011 au profit de l'OPPIC pour l'opération Richelieu ; fongibilité 2012 = remontée du solde de CP au niveau du programme pour annulation
-
-Source : DGMIC
+- **Note** : (1) Fongibilité 2011 au profit de l'OPPIC pour l'opération Richelieu ; fongibilité 2012 = remontée du solde de CP au niveau du programme pour annulation
+- **Source** : DGMIC
 <!-- /tableau -->
 
 Le décret n°2012-1333 du 30 novembre 2012 portant ouverture et annulation de crédits à titre d’avance a annulé 18,2 M€ en CP sur le programme 334 - Livre et industries culturelles (dont 13,9 M€ liés à l’arrêt de l’opération « Carte Musique » selon les termes de l’exposé des motifs du décret d’avance). En fait, seuls les CP non consommés de la « carte musique » ont été annulés (soit 4,3 M€). Le solde (9,4 M€) a fait l’objet notamment :
@@ -798,10 +776,8 @@ Cette opération appelle deux critiques :
 <!-- p. 31 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 31 -->
 
-#### Tableau n°12 : Annulation de CP en 2012
-
 <!-- tableau id=p031-t196 pages=31 -->
-Tableau n°12 : Annulation de CP en 2012
+- **Titre** : Tableau n°12 : Annulation de CP en 2012
 
 | Annulation de CP 2012 |  |
 | --- | --- |
@@ -816,9 +792,9 @@ Tableau n°12 : Annulation de CP en 2012
 | ** Annulation totale | -11 200 000 |
 | Réserve de précaution en CP | 10 057 774 |
 | Annulation nette en CP | -1 142 226 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 ### Une performance qui peut être améliorée B -
 
@@ -854,10 +830,8 @@ Dans le cadre du budget triennal 2011-2013, le plafond de crédits 2012 de la mi
 
 En 2012, la budgétisation et l’exécution des dépenses de la mission ont respecté les plafonds arrêtés par le budget triennal.
 
-#### Tableau n°13 : Respect du budget triennal 2011-2013 (en Md€)
-
 <!-- tableau id=p033-t399 pages=33 -->
-Tableau n°13 : Respect du budget triennal 2011-2013 (en Md€)
+- **Titre** : Tableau n°13 : Respect du budget triennal 2011-2013 (en Md€)
 
 |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
@@ -866,9 +840,9 @@ Tableau n°13 : Respect du budget triennal 2011-2013 (en Md€)
 | Ecart | 0,0 | 0,0 | 0,0 | 0,0 |
 | Dépenses exécutées | 1,4 | 1,2 | 1,3 | 1,3 |
 | Ecart | -0,1 | 0,0 | -0,1 | 0,0 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 #### 2- L’insuffisante participation de l’audiovisuel à l’effort de maîtrise des finances publiques
 
@@ -877,19 +851,17 @@ Entre 2009, date de la suppression partielle de la publicité sur les chaînes d
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-#### Tableau n°14 : Evolution de la dotation globale de France Télévisions (en millions d’€ HT)9
-
 <!-- tableau id=p034-t203 pages=34 -->
-Tableau n°14 : Evolution de la dotation globale de France Télévisions (en millions d’€ HT)9
+- **Titre** : Tableau n°14 : Evolution de la dotation globale de France Télévisions (en millions d’€ HT)9
 
 | En millions d’euros (HT) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme 313, action 1 |  |  | 415 | 423 | 362 | 436 |
 | Programme 841 | 1 880 | 1 945 | 1 997 | 2 049 | 2 102 | 2 092 |
 | Total | 1 880 | 1 945 | 2 412 | 2 472 | 2 464 | 2 527 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 - Le programme 115 - Action audiovisuelle extérieure
 
@@ -897,18 +869,16 @@ Les dépenses d’intervention du programme 115 ont fortement diminué entre 201
 
 Depuis la création d’AEF, il n’existe pas de document formalisant ses perspectives budgétaires.
 
-#### Tableau n°15 : Evolution des crédits consommés sur le programme 115
-
 <!-- tableau id=p034-t464 pages=34 -->
-Tableau n°15 : Evolution des crédits consommés sur le programme 115
+- **Titre** : Tableau n°15 : Evolution des crédits consommés sur le programme 115
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | Variation 2009-2012 |
 | --- | --- | --- | --- | --- | --- |
 | Société Audiovisuel Extérieur de la France | 245,9 | 211,3 | 249,9 | 157 | -36% |
 | Compagnie Internationale de Radio et Télévision | 1 | 1,6 | 1,6 | 1,6 | 60% |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 D’une façon générale, la dotation globale effectivement perçue par les cinq sociétés de l’audiovisuel public en 2012 s’est élevée à 3 815,6 M€ (HT)10, réparties ainsi:
 
@@ -923,10 +893,8 @@ D’une façon générale, la dotation globale effectivement perçue par les cin
 
 Elle a augmenté de 1,3 % entre 2011 et 2012 (soit + 48 M€). Ce secteur ne contribue donc pas à l’effort de maîtrise des finances publiques. La Cour recommande d’appliquer au secteur de l’audiovisuel public la norme d’évolution de la dépense.
 
-#### Tableau n°16 : Evolution de l’exécution des dotations allouées à l’audiovisuel public entre 2011 et 2012
-
 <!-- tableau id=p035-t258 pages=35 -->
-Tableau n°16 : Evolution de l’exécution des dotations allouées à l’audiovisuel public entre 2011 et 2012
+- **Titre** : Tableau n°16 : Evolution de l’exécution des dotations allouées à l’audiovisuel public entre 2011 et 2012
 
 | en M€ HT | + | Exécution 2011 | Exécution 2012 | Ecart Exécution 2011 / 2012 |
 | --- | --- | --- | --- | --- |
@@ -943,9 +911,9 @@ Tableau n°16 : Evolution de l’exécution des dotations allouées à l’audio
 | › Audiovisuelle | au CIRT) |  |  |  |
 | › | Total | 372,5 | 324,9 | -12,8% |
 | Total "audiovisuel" |  | 3 767,5 | 3 815,6 | 1,3% |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 Recommandation n°5 : Appliquer la norme d’évolution de la dépense à l’ensemble des crédits consacrés à l’audiovisuel public.
 
@@ -956,19 +924,17 @@ En effet, l’augmentation des ressources publiques allouées à France Télévi
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-#### Tableau n°17 : Evolution des recettes (ressources publiques et recettes publicitaires et parrainage) de France Télévisions
-
 <!-- tableau id=p036-t247 pages=36 -->
-Tableau n°17 : Evolution des recettes (ressources publiques et recettes publicitaires et parrainage) de France Télévisions
+- **Titre** : Tableau n°17 : Evolution des recettes (ressources publiques et recettes publicitaires et parrainage) de France Télévisions
 
 | (en millions d'€) | 2008 | 2009 | 2010 | 2011 | 2012 * |
 | --- | --- | --- | --- | --- | --- |
 | Ressources publiques | 1 945 | 2 412 | 2 472 | 2 465 | 2 526 |
 | Publicité et parrainage | 619 | 409 | 441 | 424 | 426 |
 | Total | 2 564 | 2 821 | 2 913 | 2 888 | 2 952 |
-<!-- /tableau -->
 
-Sources : rapports financiers 2009, 2010, rapport annuel 2011 de France Télévisions 2012 Ressources publiques exécutées et Publicité et parrainage inscrites dans le COM  2011-2015 de France Télévisions
+- **Source** : rapports financiers 2009, 2010, rapport annuel 2011 de France Télévisions 2012 Ressources publiques exécutées et Publicité et parrainage inscrites dans le COM 2011-2015 de France Télévisions
+<!-- /tableau -->
 
 #### 3- La soutenabilité de la trajectoire au-delà de 2012
 

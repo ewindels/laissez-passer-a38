@@ -31,7 +31,6 @@ errata: []
 #### Édition 2024
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 ## Table des matières
 
@@ -87,7 +86,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Fiches
 
@@ -95,7 +93,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 4 -->
 
 ##### Démographie
 
@@ -133,7 +130,6 @@ Au 1er janvier 2024, en France, 21,5 % des habitants ont 65 ans ou plus et 10
 
 <!-- p. 5 -->
 <!-- entete-page: Figure 1 – Population et soldes naturel et migratoire depuis 1995 -->
-<!-- pied-page: 5 -->
 
 Population au 1ᵉʳ janvier (échelle de droite) Solde migratoire Solde naturel
 
@@ -177,12 +173,9 @@ Lecture : Au 1er janvier 2024, 244 200 femmes ont 80 ans en France, soit 56 80
 
 <!-- p. 6 -->
 <!-- entete-page: Figure 3 – Répartition par âge de la population -->
-<!-- pied-page: 6 -->
-
-###### en %
 
 <!-- tableau id=p006-t070 pages=6 -->
-en %
+- **Titre** : en %
 
 | Année | Moins de 20 ans | De 20 à 59 ans | De 60 à 64 ans | 65 ans ou plus | dont 75 ans ou plus | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -210,7 +203,6 @@ Le solde migratoire est la différence entre le nombre de personnes qui sont ent
 
 <!-- p. 7 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 7 -->
 
 ##### Naissances, mariages, décès
 
@@ -260,7 +252,6 @@ En 2023, 242 000 mariages ont été célébrés, dont 7 000 entre personnes d
 
 <!-- p. 8 -->
 <!-- entete-page: Figure 1 – Fécondité, nombre de naissances et de femmes en âge de procréer depuis 1946 -->
-<!-- pied-page: 8 -->
 
 Indicateur conjoncturel de fécondité
 
@@ -318,10 +309,8 @@ Notes : L’indicateur conjoncturel de fécondité est provisoire pour les ann�
 
 ###### Figure 2 – Espérance de vie
 
-###### en années
-
 <!-- tableau id=p008-t489 pages=8 -->
-en années
+- **Titre** : en années
 
 | Année | À la naissance › Femmes | À la naissance › Hommes | À 60 ans › Femmes | À 60 ans › Hommes |
 | --- | --- | --- | --- | --- |
@@ -342,7 +331,6 @@ p : données provisoires. Note : Les données provisoires sont des estimations
 
 <!-- p. 9 -->
 <!-- entete-page: Figure 3 – Mariages et Pacs -->
-<!-- pied-page: 9 -->
 
 Mariages de personnes de sexe différent
 
@@ -382,7 +370,6 @@ L’espérance de vie à la naissance représente la durée de vie moyenne d’u
 
 <!-- p. 10 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 10 -->
 
 ##### Ménages, couples et familles
 
@@ -418,7 +405,6 @@ La part des familles monoparentales avec enfants mineurs a doublé depuis 1990, 
 
 <!-- p. 11 -->
 <!-- entete-page: Figure 1a – Part des femmes vivant en couple selon l’âge Figure 1b – Part des hommes vivant en couple selon l’âge -->
-<!-- pied-page: 11 -->
 
 1990 1999 2021
 
@@ -468,10 +454,8 @@ Lecture : En 2021, 68,6 % des hommes de 50 ans vivent en couple. Champ : Franc
 
 Lecture : En 2021, 65,2 % des femmes de 50 ans vivent en couple. Champ : France hors Mayotte, population totale. Source : Insee, recensements de la population 1990 (sondage au quart), 1999 et 2021 (exploitations complémentaires).
 
-###### Figure 2 – Ménages et population des ménages
-
 <!-- tableau id=p011-t445 pages=11 -->
-Figure 2 – Ménages et population des ménages
+- **Titre** : Figure 2 – Ménages et population des ménages
 
 | Répa Type de ménage (en 1990 19 | Ménages rtition Nombre %) (en milliers) › 99 2021 2021 | Population › Répartition (en %) › 1990 19 | Population › Répartition (en %) › 99 2021 | Population › Nombre (en milliers) › 2021 |
 | --- | --- | --- | --- | --- |
@@ -492,7 +476,6 @@ Figure 2 – Ménages et population des ménages
 
 <!-- p. 12 -->
 <!-- entete-page: Figure 3 – Familles avec enfants mineurs -->
-<!-- pied-page: 12 -->
 
 <!-- tableau id=p012-t054 pages=12 -->
 | Type de famille | Familles › Répartition (en %) › 2011 | Familles › Répartition (en %) › 2021 | Familles › Nombre (en milliers) › 2021 | Enfants de moins de 18 ans › Répartition (en %) › 2011 | Enfants de moins de 18 ans › Répartition (en %) › 2021 | Enfants de moins de 18 ans › Nombre (en milliers) › 2021 |
@@ -503,9 +486,9 @@ Figure 2 – Ménages et population des ménages
 | › Mère-enfants | 18,3 | 20,2 | 1 616 | 16,6 | 18,4 | 2 606 |
 | › Père-enfants | 3,3 | 4,5 | 356 | 2,7 | 3,7 | 519 |
 | Ensemble | 100,0 | 100,0 | 7 993 | 100,0 | 100,0 | 14 135 |
-<!-- /tableau -->
 
-Note : Certaines familles partagent leur logement avec d’autres personnes ou familles et appartiennent donc à un ménage complexe ; les chiffres présentés ici par type de famille ne sont donc pas directement comparables avec ceux de la figure 2 par type de ménage. Lecture : En 2021, 1 491 000 enfants de moins de 18 ans vivent dans 713 000 familles recomposées. Champ : France hors Mayotte, population des ménages vivant dans un logement ordinaire, familles avec au moins un enfant de moins de 18 ans. Sources : Ined-Insee, enquête Migrations, famille et vieillissement 2010 ; Insee, enquête Famille et logements 2011, recensements de la population 2011 et 2021.
+- **Note** : Certaines familles partagent leur logement avec d’autres personnes ou familles et appartiennent donc à un ménage complexe ; les chiffres présentés ici par type de famille ne sont donc pas directement comparables avec ceux de la figure 2 par type de ménage. Lecture : En 2021, 1 491 000 enfants de moins de 18 ans vivent dans 713 000 familles recomposées. Champ : France hors Mayotte, population des ménages vivant dans un logement ordinaire, familles avec au moins un enfant de moins de 18 ans. Sources : Ined-Insee, enquête Migrations, famille et vieillissement 2010 ; Insee, enquête Famille et logements 2011, recensements de la population 2011 et 2021.
+<!-- /tableau -->
 
 ###### Définitions
 
@@ -529,7 +512,6 @@ Les enfants qui vivent avec leurs parents et des demi-frères ou demi-sœurs fon
 
 <!-- p. 13 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 13 -->
 
 ##### Immigrés et descendants d’immigrés
 
@@ -573,7 +555,6 @@ Références », édition 2023.
 
 <!-- p. 14 -->
 <!-- entete-page: Figure 1 – Effectif des immigrés et part dans la population depuis 1911 -->
-<!-- pied-page: 14 -->
 
 Effectif d'immigrés Part des immigrés dans la population (échelle de droite)
 
@@ -619,10 +600,8 @@ en milliers en %
 
 Note : Données provisoires pour 2022 et 2023. Lecture : En 2023, 7,2 millions d'immigrés vivent en France hors Mayotte, soit 10,6 % de la population. Champ : France métropolitaine jusqu'en 1982, France hors Mayotte à partir de 1990. Source : Insee, recensements de la population et estimations de population.
 
-###### Figure 2 – Origine géographique des immigrés en 2023 et évolution entre 2013 et 2023
-
 <!-- tableau id=p014-t406 pages=14 -->
-Figure 2 – Origine géographique des immigrés en 2023 et évolution entre 2013 et 2023
+- **Titre** : Figure 2 – Origine géographique des immigrés en 2023 et évolution entre 2013 et 2023
 
 | Origine géographique | Effectifs (en milliers) | Répartition des Par immigrés fem (en %) (en | t de Premier quartil mes d’âge %) (en années) | Âge e médian (en années) | Troisième quartile d’âge (en années) | Évolution des efef ctifs entre 2013 et 2023 (moyenne annuelle en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -638,13 +617,12 @@ Figure 2 – Origine géographique des immigrés en 2023 et évolution entre 201
 | › Autres pays d'Europe | 624 | 8,7 | 55,5 2 | 9 43 | 59 | 3,2 |
 | Amérique, Océanie | 456 | 6,4 | 58,2 3 | 0 41 | 54 | 3,3 |
 | Ensemble | 7 174 | 100,0 | 51,5 3 | 3 46 | 61 | 2,1 |
-<!-- /tableau -->
 
-Note : Les pays d'Europe du Sud sont l'Espagne, l'Italie et le Portugal. Lecture : En 2023, 3,4 millions d’immigrés sont originaires d’Afrique, soit 46,9 % des immigrés. Un quart a moins de 33 ans et la moitié a moins de 45 ans. Champ : France hors Mayotte. Source : Insee, recensement de la population de 2013, estimations de population 2023 (données provisoires).
+- **Note** : Les pays d'Europe du Sud sont l'Espagne, l'Italie et le Portugal. Lecture : En 2023, 3,4 millions d’immigrés sont originaires d’Afrique, soit 46,9 % des immigrés. Un quart a moins de 33 ans et la moitié a moins de 45 ans. Champ : France hors Mayotte. Source : Insee, recensement de la population de 2013, estimations de population 2023 (données provisoires).
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: Figure 3 – Origine géographique des descendants d'immigrés en 2023 et évolution entre 2013 et 2023 -->
-<!-- pied-page: 15 -->
 
 <!-- tableau id=p015-t054 pages=15 -->
 | Origine géographique | Effectifs (en milliers) | Répartition des descendants d’immigrés (en %) | Part des descendants dont un seul parent est immigré (en %) | Premier quartile d’âge (en années) | Âge médian (en années) | Troisième quartile d’âge (en années) | Évolution des efef ctifs entre 2013 et 2023 (moyenne annuelle en %) |
@@ -676,7 +654,6 @@ Un descendant d’immigré (de deuxième génération) est une personne née en 
 
 <!-- p. 16 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 16 -->
 
 ##### Population par département
 
@@ -736,7 +713,6 @@ no 1972, novembre 2023.
 
 <!-- p. 17 -->
 <!-- entete-page: Figure 1 – Évolution annuelle moyenne de la population entre 2015 et 2021 -->
-<!-- pied-page: 17 -->
 
 ©
 
@@ -778,7 +754,6 @@ Lecture : Entre 2015 et 2021, dans la Creuse, la différence entre le nombre de 
 
 <!-- p. 18 -->
 <!-- entete-page: Figure 3 – Densité de population en 2021 -->
-<!-- pied-page: 18 -->
 
 ©
 
@@ -820,7 +795,6 @@ Lecture : En 2021, en Guyane, 48,6 % de la population a moins de 25 ans. Sourc
 
 <!-- p. 19 -->
 <!-- entete-page: Figure 5 – Part des 25 à 64 ans en 2021 -->
-<!-- pied-page: 19 -->
 
 ©
 
@@ -859,7 +833,6 @@ Lecture : En 2021, dans le Lot, 30,8 % de la population a 65 ans ou plus. Sour
 [^26]: 26 ou plus
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 ###### Définitions
 
@@ -870,7 +843,6 @@ Le solde migratoire est la différence entre le nombre de personnes qui sont ent
 La densité de population correspond au nombre d’habitants du département rapporté à sa surface en km².
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 # Fiches
 
@@ -878,7 +850,6 @@ La densité de population correspond au nombre d’habitants du département rap
 
 <!-- p. 22 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 22 -->
 
 ##### Population scolarisée des 1er et 2d degrés
 
@@ -914,12 +885,9 @@ hommes, l’égalité en question, coll. « Insee Références », édition 20
 
 <!-- p. 23 -->
 <!-- entete-page: Figure 1 – Population scolarisée dans les premier et second degrés par niveau -->
-<!-- pied-page: 23 -->
-
-###### en milliers
 
 <!-- tableau id=p023-t080 pages=23 -->
-en milliers
+- **Titre** : en milliers
 
 | Niveau de scolarisation | 2015 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -974,7 +942,6 @@ Note : Données 2020 et 2021 provisoires. Lecture : En 2021, les filles ont une
 
 <!-- p. 24 -->
 <!-- entete-page: Figure 3 – Orientations à la sortie de la classe de troisième selon le sexe -->
-<!-- pied-page: 24 -->
 
 en %
 
@@ -1017,7 +984,6 @@ L’espérance de scolarisation à deux ans est la somme des taux de scolarisati
 
 <!-- p. 25 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 25 -->
 
 ##### Scolarisation des jeunes de 18 à 29 ans
 
@@ -1065,7 +1031,6 @@ janvier 2023.
 
 <!-- p. 26 -->
 <!-- entete-page: Figure 1 – Taux de scolarisation de la population de 18 à 29 ans depuis 1986 -->
-<!-- pied-page: 26 -->
 
 en %
 
@@ -1104,10 +1069,8 @@ Note : Les données 2020 et 2021 sont provisoires. Elles sont calculées à part
 
 ###### Figure 2 – Situation vis-à-vis de l’activité au sens du BIT des 18-29 ans par âge et sexe en 2023
 
-###### en %
-
 <!-- tableau id=p026-t422 pages=26 -->
-en %
+- **Titre** : en %
 
 | Situation | Femmes › 18-20 ans | Femmes › 21-24 ans | Femmes › 25-29 ans | Hommes › 18-20 ans | Hommes › 21-24 ans | Hommes › 25-29 ans |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1117,13 +1080,12 @@ en %
 | Au chômage | 5,0 | 7,0 | 8,4 | 6,9 | 10,6 | 8,3 |
 | Inactivité (hors études initiales) | 7,8 | 11,6 | 14,5 | 9,3 | 11,4 | 8,2 |
 | Ensemble | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-<!-- /tableau -->
 
-Lecture : En 2023, 19,2 % des femmes âgées de 18 à 20 ans cumulent études et emploi. Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, de 18 à 29 ans. Source : Insee, enquête Emploi 2023.
+- **Lecture** : En 2023, 19,2 % des femmes âgées de 18 à 20 ans cumulent études et emploi. Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, de 18 à 29 ans. Source : Insee, enquête Emploi 2023.
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: Figure 3 – Effectifs de l’enseignement supérieur en 2023-2024 -->
-<!-- pied-page: 27 -->
 
 <!-- tableau id=p027-t054 pages=27 -->
 | Formations de l'enseignement supérieur | 2013-2014 › Effectifs (en milliers) | 2023-2024 › Effectifs (en milliers) | 2023-2024 › Femmes (en %) | 2023-2024 › Élèves de parents¹ (en %) › Cadres | 2023-2024 › Élèves de parents¹ (en %) › Ouvriers ou inactifs |
@@ -1160,7 +1122,6 @@ L’enseignement supérieur regroupe les enseignements généraux, techniques ou
 
 <!-- p. 28 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 28 -->
 
 ##### Niveau de diplôme de la population
 
@@ -1200,7 +1161,6 @@ Cette part n’atteint que 27 % pour les personnes dont les parents composent u
 
 <!-- p. 29 -->
 <!-- entete-page: Figure 1 – Diplôme le plus élevé obtenu selon l’âge et le sexe en 2023 -->
-<!-- pied-page: 29 -->
 
 <!-- tableau id=p029-t080 pages=29 -->
 | Niveau de diplôme | 25-34 ans › Femmes | 25-34 ans › Hommes | 35-44 ans › Femmes | 35-44 ans › Hommes | 45-54 ans › Femmes | 45-54 ans › Hommes | 55-64 ans › Femmes | 55-64 ans › Hommes |
@@ -1215,9 +1175,9 @@ Cette part n’atteint que 27 % pour les personnes dont les parents composent u
 | Ensemble | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
 | Part de bacheliers ou plus | 77,5 | 71,6 | 72,9 | 64,5 | 64,2 | 57,0 | 45,8 | 39,1 |
 | Part de diplômés du supérieur | 55,8 | 47,8 | 53,1 | 43,1 | 45,3 | 39,3 | 29,9 | 27,0 |
-<!-- /tableau -->
 
-Lecture : En 2023, 12,4 % des femmes âgées de 45 à 54 ans n’ont aucun diplôme ou ont un certificat d’études primaires. Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, âgées de 25 à 64 ans. Source : Insee, enquête Emploi 2023.
+- **Lecture** : En 2023, 12,4 % des femmes âgées de 45 à 54 ans n’ont aucun diplôme ou ont un certificat d’études primaires. Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, âgées de 25 à 64 ans. Source : Insee, enquête Emploi 2023.
+<!-- /tableau -->
 
 ###### Figure 2 – Proportion de bacheliers dans une génération
 
@@ -1257,12 +1217,9 @@ Note : Les données 2022 et 2023 sont provisoires. Lecture : Une génération 
 
 <!-- p. 30 -->
 <!-- entete-page: Figure 3 – Diplôme le plus élevé obtenu selon le diplôme et la catégorie socioprofessionnelle des parents -->
-<!-- pied-page: 30 -->
-
-###### en %
 
 <!-- tableau id=p030-t070 pages=30 -->
-en %
+- **Titre** : en %
 
 | Niveau de diplôme | Diplôme le plus élevé des parents › Peu ou pas diplômé¹ | Diplôme le plus élevé des parents › Diplôme du secondaire | Diplôme le plus élevé des parents › Diplôme du supérieur | Ménage des parents à dominante… › Ouvrière² ou inactive n’ayant jamais travaillé | Ménage des parents à dominante… › Employée ou petit indépendant³ | Ménage des parents à dominante… › Cadre⁴ ou intermédiaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1286,7 +1243,6 @@ La PCS Ménage est une grille d’analyse de la société du point de vue des m�
 
 <!-- p. 31 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 31 -->
 
 ##### Inégalités sociales dans l'enseignement scolaire
 
@@ -1330,7 +1286,6 @@ Bas (45 points) et qu’en Belgique (39 points), mais se situe au‑dessus de 
 
 <!-- p. 32 -->
 <!-- entete-page: Figure 1 – Proportion d’élèves présentant une maîtrise satisfaisante des mathématiques et du français en début -->
-<!-- pied-page: 32 -->
 
 ###### de CP en septembre 2023
 
@@ -1376,10 +1331,8 @@ Lecture : En début de CP, 46,7 % des élèves accueillis dans une école de REP
 
 ###### Figure 2 – Proportion d’élèves du second degré de parents ouvriers ou inactifs à la rentrée 2023
 
-###### en %
-
 <!-- tableau id=p032-t430 pages=32 -->
-en %
+- **Titre** : en %
 
 | Type de formation | Secteur de l’établissement › Public | Secteur de l’établissement › Privé sous contrat |
 | --- | --- | --- |
@@ -1398,7 +1351,6 @@ en %
 
 <!-- p. 33 -->
 <!-- entete-page: Figure 3 – Part de collégiens et nombre de collèges du secteur public en REP+ en 2023 -->
-<!-- pied-page: 33 -->
 
 ###### Part de collégiens (en %)
 
@@ -1443,7 +1395,6 @@ Finlande Suède Allemagne Belgique France UE¹ Espagne Pays-Bas Italie
 \1. Hors Chypre et Luxembourg. Lecture : En France, parmi les élèves de milieu social défavorisé, le score moyen obtenu à Pisa en culture mathématique est 457. Champ : Élèves de 15 ans scolarisés dans les pays membres de l'Union européenne participant à Pisa. Source : OCDE, données du Programme international pour le suivi des acquis des élèves (Pisa) 2022, traitement MEN-Depp.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 ###### Définitions
 
@@ -1455,7 +1406,6 @@ Le milieu social, ou statut économique, social et culturel (SESC), est défini 
 
 <!-- p. 35 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 35 -->
 
 ##### Insertion professionnelle
 
@@ -1495,12 +1445,9 @@ janvier 2023.
 
 <!-- p. 36 -->
 <!-- entete-page: Figure 1 – Situations d’activité des personnes sorties de formation initiale depuis 1 à 4 ans en 2023 -->
-<!-- pied-page: 36 -->
-
-###### en %
 
 <!-- tableau id=p036-t080 pages=36 -->
-en %
+- **Titre** : en %
 
 | Sexe et niveau de diplôme | Taux de chômage | Situation sur le marché du travail¹ › Emploi | Situation sur le marché du travail¹ › Chômage | Situation sur le marché du travail¹ › Halo autour du chômage | Situation sur le marché du travail¹ › Inactivité hors halo | Situation sur le marché du travail¹ › Ensemble | Situation dans l’emploi² › Emploi à durée limitée³ | Situation dans l’emploi² › Temps partiel | Situation dans l’emploi² › Sous-emploi |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1576,12 +1523,9 @@ CDD : contrat à durée déterminée. Note : À la suite des changements de ques
 
 <!-- p. 37 -->
 <!-- entete-page: Figure 3 – Catégorie socioprofessionnelle des personnes sorties de formation initiale depuis 1 à 4 ans selon le niveau de diplôme en 2023 -->
-<!-- pied-page: 37 -->
-
-###### en %
 
 <!-- tableau id=p037-t080 pages=37 -->
-en %
+- **Titre** : en %
 
 | Catégorie socioprofessionnelle | Diplôme du supérieur long | Diplôme du supérieur court | Baccalauréat ou équivalent | CAP, BEP ou équivalent | Aucun diplôme, brevet des collèges | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1594,9 +1538,9 @@ en %
 | Ouvriers peu qualiféi s | 1,2 | 6,5 | 13,0 | 15,1 | 25,5 | 7,2 |
 | Non déterminée | 0,4 | 0,2 | 0,8 | 0,0 | 1,5 | 0,5 |
 | Ensemble | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-<!-- /tableau -->
 
-Lecture : En 2023, 49,9 % des personnes en emploi sorties de formation initiale depuis 1 à 4 ans diplômées du supérieur long sont cadres. Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, sorties de formation initiale depuis 1 à 4 ans, en emploi. Source : Insee, enquête Emploi 2023.
+- **Lecture** : En 2023, 49,9 % des personnes en emploi sorties de formation initiale depuis 1 à 4 ans diplômées du supérieur long sont cadres. Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, sorties de formation initiale depuis 1 à 4 ans, en emploi. Source : Insee, enquête Emploi 2023.
+<!-- /tableau -->
 
 ###### Définitions
 
@@ -1616,7 +1560,6 @@ Le sous-emploi recouvre les personnes ayant un emploi à temps partiel qui souha
 
 <!-- p. 38 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 38 -->
 
 ##### Mobilité sociale
 
@@ -1654,7 +1597,6 @@ Première no 2006, juillet 2024.
 
 <!-- p. 39 -->
 <!-- entete-page: Figure 1a – Mobilité sociale observée des hommes comparés à leur père de 1977 à 2015 -->
-<!-- pied-page: 39 -->
 
 Mobilité descendante Mobilité ascendante
 
@@ -1724,7 +1666,6 @@ Lecture : En 2015, par rapport à leur mère, 39,8 % des femmes ont une mobili
 
 <!-- p. 40 -->
 <!-- entete-page: Figure 2a – Mobilité sociale des hommes selon le groupe socioprofessionnel de leur père de 1977 à 2015 -->
-<!-- pied-page: 40 -->
 
 Agriculteurs exploitants
 
@@ -1794,7 +1735,6 @@ Note : Les fortes variations entre 1977 et 1993 de la mobilité sociale des fill
 
 <!-- p. 41 -->
 <!-- entete-page: Figure 3a – Destinées sociales des hommes selon le groupe socioprofessionnel du père en 2023 -->
-<!-- pied-page: 41 -->
 
 Agriculteurs exploitants Artisans, commerçants et chefs d’entreprise
 
@@ -1859,7 +1799,6 @@ en %
 Lecture : En 2023, 4,1 % des femmes ayant une mère agricultrice exploitante sont artisanes, commerçantes ou cheffes d'entreprise. Champ : France métropolitaine, femmes de nationalité française en emploi ou ayant travaillé, âgées de 35 à 59 ans au 31 décembre de l’année d’enquête. Source : Insee, enquête Emploi 2023.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 ###### Définitions
 
@@ -1876,7 +1815,6 @@ L'enquête Emploi, sur l’emploi, le chômage et l’inactivité, vise à obser
 (BIT). Elle s’inscrit dans le cadre des enquêtes Forces de travail définies au niveau européen (Labour Force Survey).
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 # Fiches
 
@@ -1884,7 +1822,6 @@ L'enquête Emploi, sur l’emploi, le chômage et l’inactivité, vise à obser
 
 <!-- p. 44 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 44 -->
 
 ##### Population active
 
@@ -1932,7 +1869,6 @@ baisse  », Insee Première no 1987, mars 2024.
 
 <!-- p. 45 -->
 <!-- entete-page: Figure 1 – Population active et taux d’activité selon le sexe et l’âge -->
-<!-- pied-page: 45 -->
 
 <!-- tableau id=p045-t065 pages=45 -->
 | Caractéristiques | 1975 | 1985 | 1995 | 2005 | 2015 | 2020 | 2022 | 2023 |
@@ -1948,9 +1884,9 @@ baisse  », Insee Première no 1987, mars 2024.
 | › 25-49 ans | 78,9 | 84,6 | 87,9 | 88,4 | 88,4 | 87,5 | 88,3 | 88,5 |
 | › 50-64 ans, dont : | 59,4 | 49,6 | 47,8 | 57,6 | 65,3 | 68,3 | 69,7 | 70,5 |
 | › 55-64 ans | 50,2 | 37,1 | 32,6 | 41,7 | 54,1 | 58,6 | 60,3 | 61,7 |
-<!-- /tableau -->
 
-Lecture : En moyenne en 2023, 73,9 % de la population de 15 à 64 ans est active (en emploi ou au chômage). Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, âgées de 15 ans ou plus. Source : Insee, enquêtes Emploi, séries longues sur le marché du travail.
+- **Lecture** : En moyenne en 2023, 73,9 % de la population de 15 à 64 ans est active (en emploi ou au chômage). Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, âgées de 15 ans ou plus. Source : Insee, enquêtes Emploi, séries longues sur le marché du travail.
+<!-- /tableau -->
 
 ###### Figure 2a – Taux d’activité des femmes selon l’âge
 
@@ -2024,12 +1960,9 @@ Lecture : En moyenne en 2023, 72,4 % des hommes âgés de 50 à 64 ans sont ac
 
 <!-- p. 46 -->
 <!-- entete-page: Figure 3 – Taux d’activité par âge selon le statut d’immigration et le lieu de résidence -->
-<!-- pied-page: 46 -->
-
-###### en %
 
 <!-- tableau id=p046-t070 pages=46 -->
-en %
+- **Titre** : en %
 
 | Caractéristiques | 15-24 ans | 25-49 ans | 50-64 ans | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -2041,9 +1974,9 @@ en %
 | › Quartier prioritaire de la politique de la ville | 34,2 | 71,5 | 56,7 | 58,1 |
 | › Autre | 43,4 | 89,9 | 71,5 | 75,3 |
 | › Ensemble | 42,5 | 88,5 | 70,5 | 73,9 |
-<!-- /tableau -->
 
-Lecture : En moyenne en 2023, 38,3 % des immigrés âgés de 15 à 24 ans sont actifs (en emploi ou au chômage). Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, âgées de 15 à 64 ans. Source : Insee, enquête Emploi 2023.
+- **Lecture** : En moyenne en 2023, 38,3 % des immigrés âgés de 15 à 24 ans sont actifs (en emploi ou au chômage). Champ : France hors Mayotte, personnes vivant dans un logement ordinaire, âgées de 15 à 64 ans. Source : Insee, enquête Emploi 2023.
+<!-- /tableau -->
 
 ###### Définitions
 
@@ -2061,7 +1994,6 @@ Les quartiers prioritaires de la politique de la ville sont des territoires d'in
 
 <!-- p. 47 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 47 -->
 
 ##### Emploi
 
@@ -2103,12 +2035,9 @@ En 2023, 4,4 % des personnes en emploi sont en sous‑emploi, une situation qui
 
 <!-- p. 48 -->
 <!-- entete-page: Figure 1 – Taux d’emploi selon les caractéristiques des personnes -->
-<!-- pied-page: 48 -->
-
-###### en %
 
 <!-- tableau id=p048-t080 pages=48 -->
-en %
+- **Titre** : en %
 
 | Caractéristiques | 1975 | 1985 | 1995 | 2005 | 2015 | 2020 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2132,10 +2061,8 @@ nd : non disponible. Lecture : En 2023, 66,0 % des femmes de 15 à 64 ans sont
 
 ###### Figure 2 – Caractéristiques des emplois en 2023
 
-###### en %
-
 <!-- tableau id=p048-t389 pages=48 -->
-en %
+- **Titre** : en %
 
 | Caractéristiques | Ensemble | Femmes | Hommes | 15-24 ans | 25-49 ans | 50 ans ou plus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2167,7 +2094,6 @@ en %
 
 <!-- p. 49 -->
 <!-- entete-page: Figure 3 – Part de personnes à temps partiel -->
-<!-- pied-page: 49 -->
 
 Femmes Hommes Ensemble
 
@@ -2209,7 +2135,6 @@ Un descendant d’immigrés de deuxième génération est une personne née en F
 
 <!-- p. 50 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 50 -->
 
 ##### Chômage
 
@@ -2251,12 +2176,9 @@ En 2023, le taux de chômage de longue durée s’établit à 1,8 % de la popul
 
 <!-- p. 51 -->
 <!-- entete-page: Figure 1 – Chômage au sens du BIT selon les caractéristiques des personnes -->
-<!-- pied-page: 51 -->
-
-###### en %
 
 <!-- tableau id=p051-t080 pages=51 -->
-en %
+- **Titre** : en %
 
 | Caractéristiques | 1975 | 1985 | 1995 | 2005 | 2015 | 2020 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2312,12 +2234,9 @@ Lecture : En 2023, 5,5 % des personnes âgées de 15 à 64 ans sont des chôme
 
 <!-- p. 52 -->
 <!-- entete-page: Figure 3 – Taux de chômage de longue durée selon l’âge -->
-<!-- pied-page: 52 -->
-
-###### en %
 
 <!-- tableau id=p052-t070 pages=52 -->
-en %
+- **Titre** : en %
 
 | Caractéristiques | 1975 | 1985 | 1995 | 2005 | 2015 | 2020 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2348,7 +2267,6 @@ Un chômeur de longue durée est un chômeur au sens du BIT qui déclare ne pas 
 
 <!-- p. 53 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 53 -->
 
 ##### Durée et conditions de travail
 
@@ -2384,7 +2302,6 @@ portrait social, coll. « Insee Références », édition 2019.
 
 <!-- p. 54 -->
 <!-- entete-page: Figure 1 – Durée habituelle hebdomadaire du travail en 2023 -->
-<!-- pied-page: 54 -->
 
 Temps partiel Temps complet Ensemble
 
@@ -2422,10 +2339,8 @@ Note : Durée déclarée par les personnes en emploi pour une semaine normalemen
 
 ###### Figure 2 – Horaires de travail atypiques et organisation du travail en 2023
 
-###### en %
-
 <!-- tableau id=p054-t431 pages=54 -->
-en %
+- **Titre** : en %
 
 | Catégorie socioprofessionnelle (répartition en %) | A travaillé au moins une fois au cours des quatre semaines précédant l’enquête… › … le soir (20h-0h) | A travaillé au moins une fois au cours des quatre semaines précédant l’enquête… › … la nuit (0h-5h) | A travaillé au moins une fois au cours des quatre semaines précédant l’enquête… › … le samedi | A travaillé au moins une fois au cours des quatre semaines précédant l’enquête… › … le dimanche | A travaillé au moins une fois au cours des quatre semaines précédant l’enquête… › … au domicile s’il n’est pas le lieu de travail habituel | Horaires alternés : 2x8, 3x8,équipes, etc.1 | Horaires variables d’une semaine à l’autre1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2442,7 +2357,6 @@ ns : non significatif. 1. Organisation des horaires habituels dans l’emploi pr
 
 <!-- p. 55 -->
 <!-- entete-page: Figure 3 – Accidents du travail et maladies professionnelles en 2019 -->
-<!-- pied-page: 55 -->
 
 <!-- tableau id=p055-t054 pages=55 -->
 | Caractéristiques | Accidents du travail reconnus (par million d’heures rémunérées) › Ensemble | Accidents du travail reconnus (par million d’heures rémunérées) › Femmes | Accidents du travail reconnus (par million d’heures rémunérées) › Hommes | Maladies professionnelles reconnues › Ensemble | Maladies professionnelles reconnues › Femmes | Maladies professionnelles reconnues › Hommes |
@@ -2476,7 +2390,6 @@ Une maladie professionnelle est une atteinte à la santé, contractée au cour
 
 <!-- p. 56 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 56 -->
 
 ##### Revenu salarial
 
@@ -2516,7 +2429,6 @@ le rapport entre la médiane et le 1er décile (D5/D1) est de 6,6 alors qu’il
 
 <!-- p. 57 -->
 <!-- entete-page: Figure 1 – Revenu salarial annuel moyen en 2021 -->
-<!-- pied-page: 57 -->
 
 <!-- tableau id=p057-t064 pages=57 -->
 | Caractéristiques | Revenu salarial annuel moyen › (en euros) | Salaire annuel moyen en équivalent temps plein › (en euros) | Volume de travail moyen en équivalent temps plein |
@@ -2548,13 +2460,12 @@ le rapport entre la médiane et le 1er décile (D5/D1) est de 6,6 alors qu’il
 | › Secteur privé | 21 970 | 30 560 | 0,72 |
 | › Fonction publique | 24 040 | 29 440 | 0,82 |
 | › Ensemble | 22 420 | 30 290 | 0,74 |
-<!-- /tableau -->
 
-Note : La catégorie socioprofessionnelle, la condition d’emploi et le secteur sont relatifs au poste principal du salarié. Lecture : En 2021, les femmes ont un salaire annuel moyen en équivalent temps plein de 27 740 euros et travaillent en moyenne 71 % d’un temps plein annuel. Elles perçoivent ainsi un revenu salarial moyen de 19 760 euros sur l’année. Champ : France hors Mayotte, tous salariés hors apprentis, stagiaires, élus, salariés de l’agriculture et des particuliers-employeurs. Source : Insee, panel Tous salariés.
+- **Note** : La catégorie socioprofessionnelle, la condition d’emploi et le secteur sont relatifs au poste principal du salarié. Lecture : En 2021, les femmes ont un salaire annuel moyen en équivalent temps plein de 27 740 euros et travaillent en moyenne 71 % d’un temps plein annuel. Elles perçoivent ainsi un revenu salarial moyen de 19 760 euros sur l’année. Champ : France hors Mayotte, tous salariés hors apprentis, stagiaires, élus, salariés de l’agriculture et des particuliers-employeurs. Source : Insee, panel Tous salariés.
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: Figure 2 – Revenu salarial annuel moyen selon le sexe entre 1995 et 2021 -->
-<!-- pied-page: 58 -->
 
 en euros 2021
 
@@ -2594,10 +2505,8 @@ en euros 2021
 
 Notes : Les évolutions sont lissées entre 2002 et 2006. Depuis le 1er janvier 2013, les cotisations patronales de complémentaire santé obligatoire ne sont plus exonérées d’impôt sur le revenu et entrent de ce fait dans le calcul du revenu salarial. Leur montant a été estimé pour 2012, afin de permettre la comparaison du revenu salarial entre 2012 et 2013. Lecture : En 2021, les femmes perçoivent en moyenne un revenu salarial annuel de 19 760 euros. Champ : France métropolitaine jusqu’en 2001, France hors Mayotte à partir de 2002, tous salariés hors apprentis, stagiaires, élus, salariés de l’agriculture et des particuliers-employeurs. Source : Insee, panel Tous salariés.
 
-###### Figure 3 – Distribution du revenu salarial annuel selon le sexe et le niveau de diplôme en 2021
-
 <!-- tableau id=p058-t422 pages=58 -->
-Figure 3 – Distribution du revenu salarial annuel selon le sexe et le niveau de diplôme en 2021
+- **Titre** : Figure 3 – Distribution du revenu salarial annuel selon le sexe et le niveau de diplôme en 2021
 
 | Distribution du revenu salarial | Ensemble | Femmes | Hommes | Sans diplôme | CAP, BEP ou moins | Baccalauréat | Bac+2 | Diplôme supérieur à bac+2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2611,12 +2520,11 @@ Figure 3 – Distribution du revenu salarial annuel selon le sexe et le niveau d
 | › Rapport interdécile D9/D1 | 13,6 | 13,9 | 12,9 | 11,3 | 7,9 | 5,6 | 4,6 | 5,5 |
 | › rapport interdécile D9/D5 | 2,1 | 2,0 | 2,1 | 1,8 | 1,7 | 1,7 | 1,7 | 2,1 |
 | › rapport interdécile D5/D1 | 6,6 | 7,0 | 6,1 | 6,3 | 4,8 | 3,3 | 2,7 | 2,7 |
+
+- **Lecture** : En 2021, 10 % des femmes ont un revenu salarial annuel inférieur à 2 600 euros (1er décile ou D1), et 10 % des femmes ont un revenu salarial annuel supérieur à 36 120 euros (9e décile ou D9). Champ : France hors Mayotte, tous salariés hors apprentis, stagiaires, élus, salariés de l’agriculture et des particuliers-employeurs. Source : Insee, panel Tous salariés.
 <!-- /tableau -->
 
-Lecture : En 2021, 10 % des femmes ont un revenu salarial annuel inférieur à 2 600 euros (1er décile ou D1), et 10 % des femmes ont un revenu salarial annuel supérieur à 36 120 euros (9e décile ou D9). Champ : France hors Mayotte, tous salariés hors apprentis, stagiaires, élus, salariés de l’agriculture et des particuliers-employeurs. Source : Insee, panel Tous salariés.
-
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 ###### Définitions
 
@@ -2651,7 +2559,6 @@ Les déciles partagent une population d’unités statistiques classée selon un
 duquel se situent les 10 % des salaires les plus faibles (respectivement les plus élevés).
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 # Fiches
 
@@ -2659,7 +2566,6 @@ duquel se situent les 10 % des salaires les plus faibles (respectivement les pl
 
 <!-- p. 61 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 61 -->
 
 ##### Niveaux de vie
 
@@ -2709,7 +2615,6 @@ no 2004, juillet 2024.
 
 <!-- p. 62 -->
 <!-- entete-page: Figure 1 – Distribution du niveau de vie annuel et indicateurs d’inégalités de 1999 à 2022 -->
-<!-- pied-page: 62 -->
 
 <!-- tableau id=p062-t065 pages=62 -->
 | Indicateur de distribution | 1999 | 2004 | 2009 | 2014 | 2019 | 2021 | 2022 |
@@ -2730,10 +2635,8 @@ no 2004, juillet 2024.
 
 \1. La masse de niveaux de vie S20 (respectivement S50 et S80) correspond à la somme des niveaux de vie détenus par les 20 % (respectivement 50 % et 80 %) les plus modestes. Le ratio (100-S80)/S20 met en évidence les écarts entre la masse des niveaux de vie détenue par les 20 % des personnes les plus aisées et celle détenue par les 20 % des personnes les plus modestes. 2. L’indice de Gini mesure le degré d’inégalité de la distribution des niveaux de vie. Il varie entre 0 et 1, la valeur 0 correspondant à l’égalité parfaite (tout le monde a le même niveau de vie) et la valeur 1 à l’inégalité extrême (une seule personne a tout le revenu). Lecture : En 2022, les 20 % des personnes les plus modestes détiennent 8,7 % de la somme des niveaux de vie (S20), les 20 % les plus aisées perçoivent 38,3 % de la somme des niveaux de vie (complément à 100 de S80), soit 4,4 fois plus. Champ : France métropolitaine, personnes vivant dans un logement ordinaire dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources : Insee-DGI, enquêtes Revenus fiscaux et sociaux rétropolées 1999-2004 ; Insee-DGFiP-Cnaf-Cnav-CCMSA, enquêtes Revenus fiscaux et sociaux 2005-2022.
 
-###### Figure 2 – Distribution du niveau de vie annuel et indicateurs d’inégalités selon l’activité en 2022
-
 <!-- tableau id=p062-t391 pages=62 -->
-Figure 2 – Distribution du niveau de vie annuel et indicateurs d’inégalités selon l’activité en 2022
+- **Titre** : Figure 2 – Distribution du niveau de vie annuel et indicateurs d’inégalités selon l’activité en 2022
 
 | Statut d'activité | Niveau de vie (en euros) › 1er décile (D1) | Niveau de vie (en euros) › Médiane (D5) | Niveau de vie (en euros) › 9e décile (D9) | Niveau de vie (en euros) › Moyenne | Rapports interdéciles › D9/D1 | Rapports interdéciles › D9/D5 | Rapports interdéciles › D5/D1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2745,16 +2648,13 @@ Figure 2 – Distribution du niveau de vie annuel et indicateurs d’inégalité
 | Autres inactifs dont étudiants | 9 400 | 18 100 | 38 200 | 22 460 | 4,1 | 2,1 | 1,9 |
 | Enfants de moins de 18 ans | 11 750 | 22 010 | 40 200 | 25 670 | 3,4 | 1,8 | 1,9 |
 | Ensemble | 12 970 | 24 330 | 43 840 | 28 050 | 3,4 | 1,8 | 1,9 |
+
+- **Note** : La situation vis-à-vis de l’emploi est mesurée au sens du Bureau international du travail (BIT) au 4e trimestre.
+- **Lecture** : En 2022, 10 % des actifs de 18 ans ou plus ont un niveau de vie supérieur à 47 560 euros annuels (9e décile). Champ : France métropolitaine, personnes vivant dans un logement ordinaire dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Insee-DGFiP-Cnaf-Cnav-CCMSA, enquête Revenus fiscaux et sociaux 2022.
 <!-- /tableau -->
 
-Note : La situation vis-à-vis de l’emploi est mesurée au sens du Bureau international du travail (BIT) au 4e trimestre.
-
-Lecture : En 2022, 10 % des actifs de 18 ans ou plus ont un niveau de vie supérieur à 47 560 euros annuels (9e décile). Champ : France métropolitaine, personnes vivant dans un logement ordinaire dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Insee-DGFiP-Cnaf-Cnav-CCMSA, enquête Revenus fiscaux et sociaux 2022.
-
-###### Figure 3 – Distribution du niveau de vie annuel et indicateurs d’inégalités selon l’âge en 2022
-
 <!-- tableau id=p062-t627 pages=62 -->
-Figure 3 – Distribution du niveau de vie annuel et indicateurs d’inégalités selon l’âge en 2022
+- **Titre** : Figure 3 – Distribution du niveau de vie annuel et indicateurs d’inégalités selon l’âge en 2022
 
 | Âge | Niveau de vie (en euros) › 1er décile (D1) | Niveau de vie (en euros) › Médiane (D5) | Niveau de vie (en euros) › 9e décile (D9) | Niveau de vie (en euros) › Moyenne | Rapports interdéciles › D9/D1 | Rapports interdéciles › D9/D5 | Rapports interdéciles › D5/D1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2765,12 +2665,11 @@ Figure 3 – Distribution du niveau de vie annuel et indicateurs d’inégalité
 | 50-64 ans | 13 650 | 27 190 | 51 320 | 31 820 | 3,8 | 1,9 | 2,0 |
 | 65 ans ou plus | 14 260 | 23 960 | 41 590 | 27 660 | 2,9 | 1,7 | 1,7 |
 | Ensemble | 12 970 | 24 330 | 43 840 | 28 050 | 3,4 | 1,8 | 1,9 |
+
+- **Lecture** : En 2022, 10 % des personnes de 65 ans ou plus ont un niveau de vie supérieur à 41 590 euros annuels (9e décile). Champ : France métropolitaine, personnes vivant dans un logement ordinaire dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Insee-DGFiP–Cnaf-Cnav-CCMSA, enquête Revenus fiscaux et sociaux 2022.
 <!-- /tableau -->
 
-Lecture : En 2022, 10 % des personnes de 65 ans ou plus ont un niveau de vie supérieur à 41 590 euros annuels (9e décile). Champ : France métropolitaine, personnes vivant dans un logement ordinaire dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Insee-DGFiP–Cnaf-Cnav-CCMSA, enquête Revenus fiscaux et sociaux 2022.
-
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 ###### Définitions
 
@@ -2794,7 +2693,6 @@ Il varie entre 0 (égalité parfaite) et 1 (inégalité extrême). Entre 0 et 1,
 
 <!-- p. 64 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 64 -->
 
 ##### Pauvreté monétaire
 
@@ -2834,7 +2732,6 @@ Insee, Chiffres-clés, sous-thèmes « Pauvreté – Précarité », juillet�
 
 <!-- p. 65 -->
 <!-- entete-page: Figure 1 – Indicateurs de pauvreté monétaire de 1999 à 2022 -->
-<!-- pied-page: 65 -->
 
 <!-- tableau id=p065-t065 pages=65 -->
 | Indicateur de pauvreté monétaire | 1999 | 2004 | 2009 | 2014 | 2019 | 2021 | 2022 |
@@ -2844,14 +2741,12 @@ Insee, Chiffres-clés, sous-thèmes « Pauvreté – Précarité », juillet�
 | Niveau de vie mensuel médian des personnes pauvres (en euros 2022) | 823 | 874 | 928 | 913 | 960 | 972 | 981 |
 | Nombre de personnes pauvres (en milliers) | 7 572 | 7 211 | 7 991 | 8 420 | 8 921 | 9 117 | 9 145 |
 | Intensité de la pauvreté (en %) | 19,2 | 19,2 | 20,3 | 20,5 | 20,0 | 20,2 | 19,3 |
+
+- **Lecture** : En 2022, 9 145 000 personnes vivent sous le seuil de pauvreté, soit 14,4 % de la population. Champ : France métropolitaine, personnes vivant dans un logement ordinaire dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources : Insee-DGI, enquêtes Revenus fiscaux et sociaux rétropolées 1999-2004 ; Insee-DGFiP-Cnaf-Cnav-CCMSA, enquêtes Revenus fiscaux et sociaux 2005-2022.
 <!-- /tableau -->
 
-Lecture : En 2022, 9 145 000 personnes vivent sous le seuil de pauvreté, soit 14,4 % de la population. Champ : France métropolitaine, personnes vivant dans un logement ordinaire dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Sources : Insee-DGI, enquêtes Revenus fiscaux et sociaux rétropolées 1999-2004 ; Insee-DGFiP-Cnaf-Cnav-CCMSA, enquêtes Revenus fiscaux et sociaux 2005-2022.
-
-###### Figure 2 – Pauvreté monétaire selon l’activité en 2022
-
 <!-- tableau id=p065-t242 pages=65 -->
-Figure 2 – Pauvreté monétaire selon l’activité en 2022
+- **Titre** : Figure 2 – Pauvreté monétaire selon l’activité en 2022
 
 | Statut d’activité | Personnes pauvres (en milliers) | Taux de pauvreté monétaire (en %) | Intensité de la pauvreté (en %) |
 | --- | --- | --- | --- |
@@ -2865,13 +2760,12 @@ Figure 2 – Pauvreté monétaire selon l’activité en 2022
 | Autres inactifs dont étudiants | 2 002 | 33,4 | 24,4 |
 | Enfants de moins de 18 ans | 2 714 | 20,4 | 19,1 |
 | Ensemble | 9 145 | 14,4 | 19,3 |
-<!-- /tableau -->
 
-Note : La situation vis-à-vis de l’emploi est mesurée au sens du Bureau international du travail (BIT) au 4e trimestre. Lecture : En 2022, 9,7 % des actifs de 18 ans ou plus sont pauvres ; la moitié d’entre eux vivent avec un niveau de vie inférieur d’au moins 20,7 % au seuil de pauvreté. Champ : France métropolitaine, personnes vivant dans un logement ordinaire dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Insee-DGFiP-Cnaf-Cnav-CCMSA, enquête Revenus fiscaux et sociaux 2022.
+- **Note** : La situation vis-à-vis de l’emploi est mesurée au sens du Bureau international du travail (BIT) au 4e trimestre. Lecture : En 2022, 9,7 % des actifs de 18 ans ou plus sont pauvres ; la moitié d’entre eux vivent avec un niveau de vie inférieur d’au moins 20,7 % au seuil de pauvreté. Champ : France métropolitaine, personnes vivant dans un logement ordinaire dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Insee-DGFiP-Cnaf-Cnav-CCMSA, enquête Revenus fiscaux et sociaux 2022.
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: Figure 3 – Taux de pauvreté selon la composition du ménage -->
-<!-- pied-page: 66 -->
 
 2021 2022
 
@@ -2948,7 +2842,6 @@ Lecture : En 2021, 9,5 % des habitants de Haute-Savoie sont pauvres. Champ : 
 [^17]: 17 ou plus
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 ###### Définitions
 
@@ -2964,7 +2857,6 @@ Eurostat, l’Insee mesure cet indicateur comme l’écart relatif entre le nive
 
 <!-- p. 68 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 68 -->
 
 ##### Protection sociale
 
@@ -3008,7 +2900,6 @@ Social », édition 2023.
 
 <!-- p. 69 -->
 <!-- entete-page: Figure 1 – Dépenses de protection sociale, hors transferts -->
-<!-- pied-page: 69 -->
 
 <!-- tableau id=p069-t064 pages=69 -->
 | Risque de la protection sociale | Montants (en milliards d’euros courants) › 2019 | Montants (en milliards d’euros courants) › 2020 | Montants (en milliards d’euros courants) › 2021 | Montants (en milliards d’euros courants) › 2022 | Évolution 2022/2021 (en %) | Répartition des prestations en 2022 (en %) | Contribution à l’évolution des prestations en 2022 (en points) |
@@ -3028,10 +2919,8 @@ Social », édition 2023.
 
 /// : absence de résultat due à la nature des choses. 1. Frais financiers et non financiers, frais divers, emplois du compte de capital. Note : Les données pour l'année 2021 sont semi-définitives, les données pour l'année 2022 sont provisoires. Lecture : En 2022, les prestations sociales liées au risque vieillesse-survie s'élèvent à 375,6 milliards d'euros, en hausse de 4,3 % par rapport à 2021. Source : Drees, comptes de la protection sociale.
 
-###### Figure 2 – Montant et nombre de bénéficiaires des principales prestations sociales
-
 <!-- tableau id=p069-t406 pages=69 -->
-Figure 2 – Montant et nombre de bénéficiaires des principales prestations sociales
+- **Titre** : Figure 2 – Montant et nombre de bénéficiaires des principales prestations sociales
 
 | Type de prestation sociale | Montants en 20221 | Bénéficiaires au 31 décembre (en milliers) › 2019 | Bénéficiaires au 31 décembre (en milliers) › 2020 | Bénéficiaires au 31 décembre (en milliers) › 2021 | Bénéficiaires au 31 décembre (en milliers) › 2022 | Évolution du nombre de bénéficiaires (en %) › 2021 | Évolution du nombre de bénéficiaires (en %) › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3052,7 +2941,6 @@ Figure 2 – Montant et nombre de bénéficiaires des principales prestations so
 
 <!-- p. 70 -->
 <!-- entete-page: Figure 3 – Ressources hors transferts des comptes de la protection sociale -->
-<!-- pied-page: 70 -->
 
 <!-- tableau id=p070-t054 pages=70 -->
 | Ressources de la protection sociale | Montants (en milliards d’euros courants) › 2019 | Montants (en milliards d’euros courants) › 2020 | Montants (en milliards d’euros courants) › 2021 | Montants (en milliards d’euros courants) › 2022 | Évolution 2022/2021 (en %) | Répartition en 2022 (en %) | Contribution à l’évolution en 2022 (en points) |
@@ -3078,7 +2966,6 @@ France Travail, État, etc.) ou privés (mutuelles et institutions de prévoyanc
 
 <!-- p. 71 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 71 -->
 
 ##### Redistribution monétaire
 
@@ -3112,12 +2999,9 @@ Du côté des prestations sociales, les masses monétaires sont près de trois f
 
 <!-- p. 72 -->
 <!-- entete-page: Figure 1 – Montants moyens des prélèvements et prestations par unité de consommation en 2023 -->
-<!-- pied-page: 72 -->
-
-###### en euros par unité de consommation
 
 <!-- tableau id=p072-t080 pages=72 -->
-en euros par unité de consommation
+- **Titre** : en euros par unité de consommation
 
 | Caractéristiques | Niveau de vie avant redistribution1 › <D1 | Niveau de vie avant redistribution1 › <Q1 | Niveau de vie avant redistribution1 › De Q1 à Q2 | Niveau de vie avant redistribution1 › De Q2 à Q3 | Niveau de vie avant redistribution1 › De Q3 à Q4 | Niveau de vie avant redistribution1 › >Q4 | Niveau de vie avant redistribution1 › >D9 | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3145,7 +3029,6 @@ Lecture : En 2023, les 20 % des personnes situées entre les 2e et 3e quintiles
 
 <!-- p. 73 -->
 <!-- entete-page: Figure 2 – Contribution des différents transferts à la réduction des inégalités de niveau de vie en 2023 -->
-<!-- pied-page: 73 -->
 
 <!-- tableau id=p073-t054 pages=73 -->
 | Caractéristiques | Part dans le niveau de vie (en %) (A) | Progressivité1 (B) | Contribution à la réduction des inégalités1 (en %) (C) |
@@ -3179,7 +3062,6 @@ Un prélèvement est progressif si sa part dans le revenu augmente à mesure que
 L'indice (ou coefficient) de Gini est un indicateur synthétique permettant de rendre compte du niveau d'inégalité pour une variable et sur une population donnée. Il varie entre 0 (égalité parfaite) et 1 (inégalité extrême). Entre 0 et 1, l'inégalité est d'autant plus forte que l'indice de Gini est élevé.
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 # Fiches
 
@@ -3187,7 +3069,6 @@ L'indice (ou coefficient) de Gini est un indicateur synthétique permettant de r
 
 <!-- p. 75 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 75 -->
 
 ##### État de santé de la population
 
@@ -3239,7 +3120,6 @@ Résultats n° 1290, Drees, décembre 2023.
 
 <!-- p. 76 -->
 <!-- entete-page: Figure 1 – Espérance de vie et espérance de vie sans incapacité (EVSI) à la naissance entre 1995 et 2023 par sexe -->
-<!-- pied-page: 76 -->
 
 EVSI des femmes Espérance de vie des femmes EVSI des hommes Espérance de vie des hommes
 
@@ -3267,10 +3147,8 @@ Notes : Pour l'année 2023, les données des espérances de vie sont provisoires
 
 ###### Figure 2 – Personnes déclarant une limitation depuis au moins 6 mois dans les activités habituelles selon le sexe et l’âge en 2022
 
-###### en %
-
 <!-- tableau id=p076-t448 pages=76 -->
-en %
+- **Titre** : en %
 
 | Âge | Femmes › Limitées, fortement ou non, dans leurs activités habituelles | Femmes › dont : Fortement limitées | Hommes › Limités, fortement ou non, dans leurs activités habituelles | Hommes › dont : Fortement limités |
 | --- | --- | --- | --- | --- |
@@ -3280,13 +3158,12 @@ en %
 | 75 à 84 ans | 50,9 | 21,0 | 49,7 | 21,1 |
 | 85 ans ou plus | 68,2 | 35,8 | 73,0 | 36,0 |
 | Ensemble des 45 ans ou plus | 36,8 | 15,2 | 32,5 | 12,7 |
-<!-- /tableau -->
 
-Note : La question est « Êtes-vous limité(e), depuis au moins 6 mois, à cause d’un problème de santé, dans les activités que les gens font habituellement ? ». Lecture : En 2022, 25,7 % des femmes âgées de 45 à 54 ans déclarent être limitées, fortement ou non, dans leurs activités habituelles et 11,0 % des femmes âgées de 45 à 54 ans déclarent être fortement limitées. Champ : France métropolitaine, personnes vivant dans un logement ordinaire. Source : Insee, enquête Statistiques sur les ressources et les conditions de vie (SRCV 2022), calculs Drees.
+- **Note** : La question est « Êtes-vous limité(e), depuis au moins 6 mois, à cause d’un problème de santé, dans les activités que les gens font habituellement ? ». Lecture : En 2022, 25,7 % des femmes âgées de 45 à 54 ans déclarent être limitées, fortement ou non, dans leurs activités habituelles et 11,0 % des femmes âgées de 45 à 54 ans déclarent être fortement limitées. Champ : France métropolitaine, personnes vivant dans un logement ordinaire. Source : Insee, enquête Statistiques sur les ressources et les conditions de vie (SRCV 2022), calculs Drees.
+<!-- /tableau -->
 
 <!-- p. 77 -->
 <!-- entete-page: Figure 3 – Taux de patients hospitalisés pour geste auto-infligé, parmi les 10-24 ans -->
-<!-- pied-page: 77 -->
 
 Femmes hospitalisées en médecine, chirurgie et obstétrique Femmes hospitalisées en psychiatrie Hommes hospitalisés en médecine, chirurgie et obstétrique Hommes hospitalisés en psychiatrie
 
@@ -3363,7 +3240,6 @@ Taux pour 100 000 habitants
 \1. Et certains troubles du système immunitaire. Lecture : En 2022, le taux standardisé de mortalité est de 886,6 pour 100 000 habitants. Champ : Personnes décédées en France et résidant en France au moment du décès. Source : Inserm-CépiDc, 2022.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 ###### Définitions
 
@@ -3379,7 +3255,6 @@ Le taux de mortalité standardisé correspond à la proportion fictive de person
 
 <!-- p. 79 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 79 -->
 
 ##### Perte d’autonomie
 
@@ -3427,7 +3302,6 @@ Social », édition 2022.
 
 <!-- p. 80 -->
 <!-- entete-page: Figure 1a – Lieu de résidence et mode de cohabitation des femmes âgées de 65 ans ou plus en 2021 Figure 1b – Lieu de résidence et mode de cohabitation des hommes âgés de 65 ans ou plus en 2021 -->
-<!-- pied-page: Sources : Drees, enquête Aide sociale ; Insee, estimations de population au 1er janvier 2023 (données provisoires arrêtées fin 2023). 80 -->
 
 ###### Dans un logement ordinaire, en couple
 
@@ -3513,7 +3387,6 @@ Lecture : En décembre 2022, parmi les femmes âgées de 90 ans ou plus, 24,9 % 
 
 <!-- p. 81 -->
 <!-- entete-page: Figure 3a – Répartition des bénéficiaires de l’allocation personnalisée d’autonomie (APA) en établissement -->
-<!-- pied-page: 81 -->
 
 ###### selon le groupe iso‑ressources (GIR) en décembre 2022
 
@@ -3596,7 +3469,6 @@ Lecture : En décembre 2022, 10,8 % des bénéficiaires de l’APA en établisse
 Lecture : En décembre 2022, 2,2 % des bénéficiaires de l’APA à domicile sont classés en GIR 1. Champ : France hors Mayotte, personnes âgées de 65 ans ou plus. Source : Drees, enquête Aide sociale.
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 ###### Définitions
 
@@ -3609,7 +3481,6 @@ L’allocation personnalisée d’autonomie (APA) est une prestation qui permet 
 Le groupe iso‑ressources (GIR) est un indicateur du degré de perte d’autonomie, allant de 1 (personnes les plus dépendantes) à 6 (personnes les plus autonomes) et résultant de l’évaluation par un professionnel (médecin, infirmier ou travailleur social) du besoin d’aide pour les actes essentiels de la vie quotidienne.
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 # Fiches
 
@@ -3617,7 +3488,6 @@ Le groupe iso‑ressources (GIR) est un indicateur du degré de perte d’autono
 
 <!-- p. 84 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 84 -->
 
 ##### Logement
 
@@ -3651,7 +3521,6 @@ Les conditions de logement en France, coll. « Insee Références », édition
 
 <!-- p. 85 -->
 <!-- entete-page: Figure 1 – Répartition des ménages par statut d’occupation selon l’âge de la personne de référence en 2020 -->
-<!-- pied-page: 85 -->
 
 Propriétaire non accédant Propriétaire accédant Locataire du secteur social Locataire du secteur libre Logé gratuitement
 
@@ -3703,10 +3572,8 @@ Lecture : En 2020, 16,7 % des ménages dont la personne de référence a moins 
 
 ###### Figure 2 – Défauts de confort du parc de résidences principales en 2013 et en 2020
 
-###### en %
-
 <!-- tableau id=p085-t412 pages=85 -->
-en %
+- **Titre** : en %
 
 | Défaut du logement | 2013 | 2020 |
 | --- | --- | --- |
@@ -3717,16 +3584,14 @@ en %
 | Logement trop froid l’hiver à cause d’un manque d’isolation | 7,5 | 5,8 |
 | Logement trop sombre | 6,7 | 5,7 |
 | Pas de chauffage central ou électrique | 1,2 | 0,9 |
-<!-- /tableau -->
 
-Lecture : En 2020, 13,4 % des ménages déclarent que leur logement est trop difficile ou trop coûteux à bien chauffer. Champ : France métropolitaine, ménages vivant dans un logement ordinaire. Sources : Insee, enquête Logement 2013 ; CGDD-SDES, enquête Logement 2020.
+- **Lecture** : En 2020, 13,4 % des ménages déclarent que leur logement est trop difficile ou trop coûteux à bien chauffer. Champ : France métropolitaine, ménages vivant dans un logement ordinaire. Sources : Insee, enquête Logement 2013 ; CGDD-SDES, enquête Logement 2020.
+<!-- /tableau -->
 
 ###### Figure 3 – Taux d’effort en logement des ménages selon le revenu et le statut d’occupation en 2022
 
-###### en %
-
 <!-- tableau id=p085-t614 pages=85 -->
-en %
+- **Titre** : en %
 
 | Statut d’occupation du logement | Revenu disponible › Inférieur au 1er quartile | Revenu disponible › Entre le 1er et le 2e quartile | Revenu disponible › Entre le 2e et le 3e quartile | Revenu disponible › Supérieur au 3e quartile | Revenu disponible › Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -3735,18 +3600,15 @@ en %
 | Propriétaire accédant | 43,8 | 32,1 | 28,7 | 23,9 | 27,1 |
 | Propriétaire non accédant | 23,8 | 14,0 | 10,1 | 7,1 | 10,1 |
 | Ensemble | 33,6 | 23,9 | 20,6 | 16,1 | 20,5 |
-<!-- /tableau -->
 
-Note : Le millésime 2023 de l’enquête SRCV fournit les dépenses et les revenus de l’année précédente (2022). Lecture : En 2022, le taux d'effort moyen (net des aides au logement) des locataires du secteur libre est de 28,2 %. Les 25 % des locataires du secteur libre qui ont le plus faible revenu disponible (inférieur au 1er quartile) ont un taux d'effort moyen de 44,7 %. Champ : France métropolitaine, ménages vivant dans un logement ordinaire hors ménages logés gratuitement et ménages dont le revenu déclaré est négatif ou nul. Source : Insee, enquête Statistiques sur les ressources et les conditions de vie (SRCV) 2023.
+- **Note** : Le millésime 2023 de l’enquête SRCV fournit les dépenses et les revenus de l’année précédente (2022). Lecture : En 2022, le taux d'effort moyen (net des aides au logement) des locataires du secteur libre est de 28,2 %. Les 25 % des locataires du secteur libre qui ont le plus faible revenu disponible (inférieur au 1er quartile) ont un taux d'effort moyen de 44,7 %. Champ : France métropolitaine, ménages vivant dans un logement ordinaire hors ménages logés gratuitement et ménages dont le revenu déclaré est négatif ou nul. Source : Insee, enquête Statistiques sur les ressources et les conditions de vie (SRCV) 2023.
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: Figure 4 – Taux d’effort en logement selon le type de ménage en 2022 -->
-<!-- pied-page: 86 -->
-
-###### en %
 
 <!-- tableau id=p086-t069 pages=86 -->
-en %
+- **Titre** : en %
 
 | Type de ménage | Taux d’effort |
 | --- | --- |
@@ -3756,9 +3618,9 @@ en %
 | Couple avec enfants | 19,4 |
 | Autre | 19,7 |
 | Ensemble | 20,5 |
-<!-- /tableau -->
 
-Note : Le millésime 2023 de l’enquête SRCV fournit les dépenses et les revenus de l’année précédente (2022). Lecture : En 2022, le taux d'effort moyen (net des aides au logement) des familles monoparentales est de 22,1 %. Champ : France métropolitaine, ménages vivant dans un logement ordinaire hors ménages logés gratuitement et ménages dont le revenu déclaré est négatif ou nul. Source : Insee, enquête Statistiques sur les ressources et les conditions de vie (SRCV) 2023.
+- **Note** : Le millésime 2023 de l’enquête SRCV fournit les dépenses et les revenus de l’année précédente (2022). Lecture : En 2022, le taux d'effort moyen (net des aides au logement) des familles monoparentales est de 22,1 %. Champ : France métropolitaine, ménages vivant dans un logement ordinaire hors ménages logés gratuitement et ménages dont le revenu déclaré est négatif ou nul. Source : Insee, enquête Statistiques sur les ressources et les conditions de vie (SRCV) 2023.
+<!-- /tableau -->
 
 ###### Définitions
 
@@ -3772,7 +3634,6 @@ Le taux d’effort en logement rapporte les dépenses liées à l’habitation p
 
 <!-- p. 87 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 87 -->
 
 ##### Insécurité, victimation
 
@@ -3808,7 +3669,6 @@ décembre 2023.
 
 <!-- p. 88 -->
 <!-- entete-page: Figure 1 – Les atteintes aux biens des ménages en 2021 -->
-<!-- pied-page: 88 -->
 
 <!-- tableau id=p088-t064 pages=88 -->
 | Atteinte | Personnes dont le ménage a été victime › Nombre (en milliers) | Personnes dont le ménage a été victime › Proportion (en %) |
@@ -3821,16 +3681,14 @@ décembre 2023.
 | Actes de vandalisme contre la voiture | 2 512 | 5,7 |
 | Vols ou tentatives de vol de deux-roues motorisé | 184 | 0,4 |
 | Vols ou tentatives de vol de vélo | 746 | 1,7 |
-<!-- /tableau -->
 
-Note : Dans l'enquête Vécu et ressenti en matière de sécurité de 2022, les questions de victimation portent sur l'année 2021. Lecture : 1,0 % des personnes âgées de 18 à 74 ans (soit 442 milliers de personnes) déclarent que leur ménage a été victime en 2021 d'un vol ou d'une tentative de vol de voiture. Champ : France métropolitaine, personnes âgées de 18 à 74 ans vivant dans un logement ordinaire. Source : SSMSI, enquête Vécu et ressenti en matière de sécurité (VRS) 2022 (questionnaire socle).
+- **Note** : Dans l'enquête Vécu et ressenti en matière de sécurité de 2022, les questions de victimation portent sur l'année 2021. Lecture : 1,0 % des personnes âgées de 18 à 74 ans (soit 442 milliers de personnes) déclarent que leur ménage a été victime en 2021 d'un vol ou d'une tentative de vol de voiture. Champ : France métropolitaine, personnes âgées de 18 à 74 ans vivant dans un logement ordinaire. Source : SSMSI, enquête Vécu et ressenti en matière de sécurité (VRS) 2022 (questionnaire socle).
+<!-- /tableau -->
 
 ###### Figure 2 – Les atteintes aux personnes et aux biens individuels en 2021
 
-###### en %
-
 <!-- tableau id=p088-t315 pages=88 -->
-en %
+- **Titre** : en %
 
 | Atteinte | Nombre de victimes (en milliers) | Part de femmes parmi les victimes | Proportion de victimes parmi les personnes âgées de › 18 à 24 ans | Proportion de victimes parmi les personnes âgées de › 65 à 74 ans | Proportion de victimes parmi les personnes âgées de › 18 à 74 ans |
 | --- | --- | --- | --- | --- | --- |
@@ -3851,12 +3709,9 @@ en %
 
 <!-- p. 89 -->
 <!-- entete-page: Figure 3 – Satisfaction envers l'action des FSI, sentiment d'insécurité, inquiétude selon différents motifs en 2022 -->
-<!-- pied-page: 89 -->
-
-###### en %
 
 <!-- tableau id=p089-t070 pages=89 -->
-en %
+- **Titre** : en %
 
 | Opinion | Femmes | Hommes | 18 à 24 ans | 65 à 74 ans | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -3891,7 +3746,6 @@ Elles ne prennent en compte ni les violences commises dans le cadre d’un vol, 
 
 <!-- p. 90 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 90 -->
 
 ##### Justice
 
@@ -3933,12 +3787,9 @@ exécute une ou plusieurs peines fermes dont la durée cumulée est inférieure 
 
 <!-- p. 91 -->
 <!-- entete-page: Figure 1 – Justice civile : nouvelles affaires introduites au fond -->
-<!-- pied-page: 91 -->
-
-###### en milliers
 
 <!-- tableau id=p091-t080 pages=91 -->
-en milliers
+- **Titre** : en milliers
 
 | Nature d'affaire | 2015 | 2017 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3955,10 +3806,8 @@ en milliers
 
 ###### Figure 2 – Justice pénale : orientation des auteurs par les parquets
 
-###### en milliers
-
 <!-- tableau id=p091-t293 pages=91 -->
-en milliers
+- **Titre** : en milliers
 
 | Type d'orientation | 2017 | 2019 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -3977,12 +3826,9 @@ CSS : classement sans suite. 1. La composition pénale permet au procureur de la
 
 <!-- p. 92 -->
 <!-- entete-page: Figure 3 – Justice pénale : condamnations1 selon la nature d’infraction -->
-<!-- pied-page: 92 -->
-
-###### en milliers
 
 <!-- tableau id=p092-t072 pages=92 -->
-en milliers
+- **Titre** : en milliers
 
 | Nature d'infraction principale | 2017 | 2018 | 2019 | 2020 | 2021sd | 2022p |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4006,10 +3852,8 @@ en milliers
 
 sd : résultat semi définitif ; p : résultat provisoire. 1. Hors condamnations prononcées par les tribunaux de police. Lecture : En 2022, 542 milliers de condamnations ont été prononcées contre des personnes physiques, dont 122 milliers pour une affaire relative à une atteinte à la personne. Champ : France. Source : Ministère de la Justice, SG, SSER, exploitation statistique du Casier judicaire national des personnes physiques.
 
-###### Figure 4 – Nombre et caractéristiques des personnes écrouées au 1er janvier
-
 <!-- tableau id=p092-t412 pages=92 -->
-Figure 4 – Nombre et caractéristiques des personnes écrouées au 1er janvier
+- **Titre** : Figure 4 – Nombre et caractéristiques des personnes écrouées au 1er janvier
 
 | Caractéristiques | 2015 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4019,9 +3863,9 @@ Figure 4 – Nombre et caractéristiques des personnes écrouées au 1er janvier
 | Moins de 25 ans (en %) | 24 | 22 | 22 | 22 | 22 | 22 |
 | Femmes (en %) | 3 | 4 | 4 | 4 | 4 | 4 |
 | Étrangers (en %) | 19 | 21 | 22 | 23 | 23 | 23 |
-<!-- /tableau -->
 
-Lecture : Au 1er janvier 2024, 90 071 personnes sont écrouées, dont 74 618 sont détenues. Champ : France. Source : Ministère de la Justice, SG, SSER, fichier statistique Genésis.
+- **Lecture** : Au 1er janvier 2024, 90 071 personnes sont écrouées, dont 74 618 sont détenues. Champ : France. Source : Ministère de la Justice, SG, SSER, fichier statistique Genésis.
+<!-- /tableau -->
 
 ###### Définitions
 
@@ -4031,7 +3875,6 @@ En matière délictuelle, il y a récidive légale quand, après une première c
 
 <!-- p. 93 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 93 -->
 
 ##### Vie citoyenne
 
@@ -4077,7 +3920,6 @@ novembre 2022.
 
 <!-- p. 94 -->
 <!-- entete-page: Figure 1 – Nombre d’électeurs inscrits au 8 mai 2024 -->
-<!-- pied-page: 94 -->
 
 <!-- tableau id=p094-t064 pages=94 -->
 | Sexe | Sur liste communale principale | Sur listes communales complémentaires › Sur liste municipale et européenne | Sur listes communales complémentaires › Sur liste municipale seule | Sur listes communales complémentaires › Sur liste européenne seule | Sur liste consulaire | Ensemble |
@@ -4085,16 +3927,14 @@ novembre 2022.
 | Femmes | 24 779 118 | 125 692 | 28 849 | 7 594 | 788 231 | 25 729 484 |
 | Hommes | 22 666 165 | 128 162 | 30 800 | 7 679 | 777 424 | 23 610 230 |
 | Ensemble | 47 445 283 | 253 854 | 59 649 | 15 273 | 1 565 655 | 49 339 714 |
-<!-- /tableau -->
 
-Lecture : Au 8 mai 2024, parmi les 49 339 714 électeurs inscrits sur une liste électorale en France, 47 445 283 sont inscrits sur une liste communale principale. Champ : France hors Nouvelle-Calédonie. Source : Insee, Répertoire électoral unique, données du 8 mai 2024.
+- **Lecture** : Au 8 mai 2024, parmi les 49 339 714 électeurs inscrits sur une liste électorale en France, 47 445 283 sont inscrits sur une liste communale principale. Champ : France hors Nouvelle-Calédonie. Source : Insee, Répertoire électoral unique, données du 8 mai 2024.
+<!-- /tableau -->
 
 ###### Figure 2 – Taux d’inscription sur liste principale selon l’âge et le sexe
 
-###### en %
-
 <!-- tableau id=p094-t241 pages=94 -->
-en %
+- **Titre** : en %
 
 | Âge | Femmes | Hommes | Ensemble |
 | --- | --- | --- | --- |
@@ -4105,16 +3945,13 @@ en %
 | 65-79 ans | 94 | 95 | 95 |
 | 80 ans ou plus | 95 | 97 | 96 |
 | › Ensemble | 94 | 95 | 95 |
+
+- **Note** : L’âge est exprimé en âge révolu au 1er avril 2024. Sont pris en compte uniquement les inscrits ayant 18 ans ou plus à cette date. Lecture : En France métropolitaine et dans les DOM, le 8 mai 2024, 96 % des femmes âgées de 25 à 39 ans sont inscrites sur une liste électorale principale.
+- **Champ** : France métropolitaine et DOM, population de nationalité française âgée de 18 ans ou plus au 1er avril 2024. Source : Insee, estimations de population (données provisoires et arrêtées fin mars 2024) ; Répertoire électoral unique, données au 8 mai 2024.
 <!-- /tableau -->
 
-Notes : L’âge est exprimé en âge révolu au 1er avril 2024. Sont pris en compte uniquement les inscrits ayant 18 ans ou plus à cette date. Lecture : En France métropolitaine et dans les DOM, le 8 mai 2024, 96 % des femmes âgées de 25 à 39 ans sont inscrites sur une liste électorale principale.
-
-Champ : France métropolitaine et DOM, population de nationalité française âgée de 18 ans ou plus au 1er avril 2024. Source : Insee, estimations de population (données provisoires et arrêtées fin mars 2024) ; Répertoire électoral unique, données au 8 mai 2024.
-
-###### Figure 3 – Inscriptions et radiations depuis l’élection présidentielle de 2022
-
 <!-- tableau id=p094-t439 pages=94 -->
-Figure 3 – Inscriptions et radiations depuis l’élection présidentielle de 2022
+- **Titre** : Figure 3 – Inscriptions et radiations depuis l’élection présidentielle de 2022
 
 | Type d'inscription ou de radiation | Évolution depuis le 9 mars 2022 |
 | --- | --- |
@@ -4138,7 +3975,6 @@ Figure 3 – Inscriptions et radiations depuis l’élection présidentielle de
 
 <!-- p. 95 -->
 <!-- entete-page: Figure 4 – Nombre d’électeurs européens inscrits sur les listes communales complémentaires, par nationalité -->
-<!-- pied-page: 95 -->
 
 <!-- tableau id=p095-t054 pages=95 -->
 | Nationalité | Ensemble | dont : inscrits pour l’élection européenne 2024 |
@@ -4160,9 +3996,9 @@ Figure 3 – Inscriptions et radiations depuis l’élection présidentielle de
 | Bulgare | 1 161 | 1 015 |
 | Autres nationalités de l’UE | 4 423 | 3 771 |
 | Ensemble | 328 776 | 269 127 |
-<!-- /tableau -->
 
-Lecture : Parmi les 328 776 électeurs inscrits sur au moins une des deux listes complémentaires, 109 632 sont des électeurs de nationalité portugaise. Champ : France hors Nouvelle-Calédonie. Source : Insee, Répertoire électoral unique, données au 8 mai 2024.
+- **Lecture** : Parmi les 328 776 électeurs inscrits sur au moins une des deux listes complémentaires, 109 632 sont des électeurs de nationalité portugaise. Champ : France hors Nouvelle-Calédonie. Source : Insee, Répertoire électoral unique, données au 8 mai 2024.
+<!-- /tableau -->
 
 ###### Définitions
 
@@ -4176,7 +4012,6 @@ L’attache communale désigne le fait qu’une personne répond aux critères f
 
 <!-- p. 96 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 96 -->
 
 ##### Relations sociales
 
@@ -4224,12 +4059,9 @@ no 1770, septembre 2019.
 
 <!-- p. 97 -->
 <!-- entete-page: Figure 1 – Contacts au moins hebdomadaires avec la famille ou les amis en 2022 -->
-<!-- pied-page: 97 -->
-
-###### en %
 
 <!-- tableau id=p097-t080 pages=97 -->
-en %
+- **Titre** : en %
 
 | Caractéristiques | Rencontres › Famille1 | Rencontres › Amis | Communications2 › Famille | Communications2 › Amis | Contacts (rencontres ou communications) › Famille | Contacts (rencontres ou communications) › Amis |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4262,7 +4094,6 @@ en %
 
 <!-- p. 98 -->
 <!-- entete-page: Figure 2 – Sentiment de solitude selon l’âge et le niveau de vie en 2022 -->
-<!-- pied-page: 98 -->
 
 Tout le temps La plupart du temps Parfois
 
@@ -4300,7 +4131,6 @@ Lecture : En 2022, au cours des quatre dernières semaines précédant l’enqu
 
 <!-- p. 99 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 99 -->
 
 ##### Les difficultés rencontrées lors des démarches administratives
 
@@ -4334,7 +4164,6 @@ Enfin, le risque de rencontrer des difficultés face aux démarches administrati
 
 <!-- p. 100 -->
 <!-- entete-page: Figure 1 – Démarches administratives entreprises par les ménages -->
-<!-- pied-page: 100 -->
 
 <!-- tableau id=p100-t080 pages=100 -->
 | Démarche administrative | Ménages ayant entrepris la démarche | Ménages ayant connu au moins une difcfi ulté parmi ceux ayant entrepris la démarche |
@@ -4353,10 +4182,8 @@ Enfin, le risque de rencontrer des difficultés face aux démarches administrati
 
 ###### Figure 2 – Type de difficultés rencontrées dans les démarches administratives
 
-###### en %
-
 <!-- tableau id=p100-t401 pages=100 -->
-en %
+- **Titre** : en %
 
 | Type de difcfi ulté | Part¹ |
 | --- | --- |
@@ -4373,7 +4200,6 @@ en %
 
 <!-- p. 101 -->
 <!-- entete-page: Figure 3 – Individus ayant rencontré au moins une difficulté lors de démarches administratives selon l’âge et l’état de santé ressenti -->
-<!-- pied-page: 101 -->
 
 Âge
 
@@ -4441,7 +4267,6 @@ L’indicateur de privation matérielle et sociale de l’Union européenne est
 
 <!-- p. 102 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 102 -->
 
 ##### Satisfaction dans la vie et confiance envers les autres
 
@@ -4473,7 +4298,6 @@ En 2023, en France métropolitaine, les personnes estiment leur niveau de confia
 
 <!-- p. 103 -->
 <!-- entete-page: Figure 1 – Satisfaction dans la vie menée actuellement selon la configuration du ménage -->
-<!-- pied-page: 103 -->
 
 Personnes seules
 
@@ -4507,7 +4331,6 @@ Lecture : En 2023, les ouvriers évaluent à 7,4 sur 10 leur satisfaction concer
 
 <!-- p. 104 -->
 <!-- entete-page: Figure 3 – Niveau de confiance envers les inconnus selon la configuration du ménage -->
-<!-- pied-page: 104 -->
 
 Personnes seules
 
@@ -4540,7 +4363,6 @@ La satisfaction dans la vie, est évaluée sur une échelle de 0 « pas du tou
 Le niveau de confiance envers les inconnus est évalué sur une échelle de 0 « pas du tout confiance » à 10 « totalement confiance ».
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 # Fiches
 
@@ -4548,7 +4370,6 @@ Le niveau de confiance envers les inconnus est évalué sur une échelle de 0 «
 
 <!-- p. 106 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 106 -->
 
 ##### Revenu disponible brut et pouvoir d’achat des ménages
 
@@ -4592,7 +4413,6 @@ mai 2024.
 
 <!-- p. 107 -->
 <!-- entete-page: Figure 1 – Revenu disponible brut des ménages et ses composantes en 2023 -->
-<!-- pied-page: 107 -->
 
 <!-- tableau id=p107-t064 pages=107 -->
 | Composantes du revenu des ménages | Montant (en milliards d’euros) | Part dans le revenu disponible brut (en %) | Évolution 2023/2022 en valeur (en %) |
@@ -4606,14 +4426,12 @@ mai 2024.
 | Impôts courants sur le revenu et le patrimoine [4] | -273,6 | -15,4 | 2,2 |
 | Transferts courants reçus nets [5] | -16,0 | -0,9 | 0,5 |
 | Revenu disponible brut (RDB) [1+2+3+4+5] | 1 774,4 | 100,0 | 8,0 |
+
+- **Lecture** : En 2023, le revenu disponible brut s’élève à 1 774,4 milliards d’euros, en hausse de 8,0 % par rapport à 2022. Source : Insee, comptes nationaux, base 2020.
 <!-- /tableau -->
 
-Lecture : En 2023, le revenu disponible brut s’élève à 1 774,4 milliards d’euros, en hausse de 8,0 % par rapport à 2022. Source : Insee, comptes nationaux, base 2020.
-
-###### Figure 2 – Revenu disponible brut des ménages et évolution de leur pouvoir d’achat
-
 <!-- tableau id=p107-t308 pages=107 -->
-Figure 2 – Revenu disponible brut des ménages et évolution de leur pouvoir d’achat
+- **Titre** : Figure 2 – Revenu disponible brut des ménages et évolution de leur pouvoir d’achat
 
 | Évolution du revenu disponible et du pouvoir d'achat | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -4658,7 +4476,6 @@ base 100 en 1960
 Lecture : En 2023, le pouvoir d’achat du revenu disponible brut par unité de consommation a été multiplié par 3,2 par rapport à 1960. Source : Insee, comptes nationaux, base 2020.
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 ###### Définitions
 
@@ -4670,7 +4487,6 @@ Les unités de consommation (UC) sont généralement calculées selon l’échel
 
 <!-- p. 109 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 109 -->
 
 ##### Consommation et épargne des ménages
 
@@ -4722,7 +4538,6 @@ Insee Première no 2002, juillet 2024.
 
 <!-- p. 110 -->
 <!-- entete-page: Figure 1 – Évolution de la consommation finale des ménages par fonction -->
-<!-- pied-page: 110 -->
 
 <!-- tableau id=p110-t080 pages=110 -->
 | Poste de consommation | Variation en volume au prix de l’année précédente › 2021 | Variation en volume au prix de l’année précédente › 2022 | Variation en volume au prix de l’année précédente › 2023 | Variation des prix › 2021 | Variation des prix › 2022 | Variation des prix › 2023 | Coefficient budgétaire¹ › 2023 |
@@ -4756,7 +4571,6 @@ Insee Première no 2002, juillet 2024.
 
 <!-- p. 111 -->
 <!-- entete-page: Figure 2 – Part des dépenses pré-engagées dans le revenu disponible brut -->
-<!-- pied-page: 111 -->
 
 Dépenses pré-engagées Dépenses liées au logement Assurances (hors assurance-vie) et services financiers Services d'information et de communication
 
@@ -4807,7 +4621,6 @@ en %
 \1. L’épargne des ménages peut être utilisée soit pour l’investissement, soit pour des placements financiers ou des remboursements d’emprunt. La capacité de financement des ménages correspond au solde de l’épargne et de l’investissement. Le taux d’épargne financière est le rapport de la capacité de financement au revenu disponible. Lecture : En 2023, le taux d'épargne des ménages s'établit à 16,9 %, et le taux d'épargne financière à 6,6 %. Champ : France. Source : Insee, comptes nationaux, base 2020.
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 ###### Définitions
 
@@ -4825,7 +4638,6 @@ Le taux d’épargne des ménages est le rapport entre l’épargne des ménages
 
 <!-- p. 113 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 113 -->
 
 ##### Dépenses de logement
 
@@ -4871,12 +4683,9 @@ et 8 900 euros par résidence secondaire (figure 4). Pour les locataires d’
 
 <!-- p. 114 -->
 <!-- entete-page: Figure 1 – Composantes de la dépense de logement -->
-<!-- pied-page: 114 -->
-
-###### en milliards d’euros courants
 
 <!-- tableau id=p114-t080 pages=114 -->
-en milliards d’euros courants
+- **Titre** : en milliards d’euros courants
 
 | Composantes de la dépense de logement | 1990 | 2000 | 2010 | 2015 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4895,9 +4704,9 @@ en milliards d’euros courants
 | Dépenses en capital | 66,2 | 83,8 | 128,3 | 125,3 | 145,2 | 170,4 | 176,9 | 170,3 |
 | Dépenses de logement | 197,0 | 290,0 | 444,2 | 486,0 | 539,2 | 580,0 | 598,1 | 611,7 |
 | Part de la dépense de logement dans le PIB (en %) | 18,9 | 19,7 | 22,3 | 22,1 | 23,3 | 23,1 | 22,5 | 21,7 |
-<!-- /tableau -->
 
-Note : Les charges ont été révisées en lien avec le passage en base 2020 des comptes nationaux, ainsi que l'investissement en logements neufs dans le cadre d'un rebasage dans le compte satellite du logement. Lecture : En 2023, les ménages ont investi 82,0 milliards d'euros en logements neufs. Champ : France. Sources : Insee, comptes nationaux, base 2020 ; SDES, compte du logement 2023.
+- **Note** : Les charges ont été révisées en lien avec le passage en base 2020 des comptes nationaux, ainsi que l'investissement en logements neufs dans le cadre d'un rebasage dans le compte satellite du logement. Lecture : En 2023, les ménages ont investi 82,0 milliards d'euros en logements neufs. Champ : France. Sources : Insee, comptes nationaux, base 2020 ; SDES, compte du logement 2023.
+<!-- /tableau -->
 
 ###### Figure 2 – Part des principaux postes de la dépense de consommation finale des ménages
 
@@ -4952,7 +4761,6 @@ en %
 
 <!-- p. 115 -->
 <!-- entete-page: Figure 3 – Part de la dépense courante des locataires couverte par les prestations sociales liées au logement -->
-<!-- pied-page: 115 -->
 
 en %
 
@@ -4986,10 +4794,8 @@ Lecture : En 2023, les prestations sociales liées au logement couvrent 8,9 % d
 
 ###### Figure 4 – Consommation annuelle moyenne associée au service de logement selon le statut d’occupation
 
-###### en euros par logement
-
 <!-- tableau id=p115-t401 pages=115 -->
-en euros par logement
+- **Titre** : en euros par logement
 
 | Statut d'occupation | 1990 | 2000 | 2010 | 2015 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4998,12 +4804,11 @@ en euros par logement
 | Locataires du secteur privé | 4 780 | 6 765 | 9 022 | 9 827 | 10 257 | 10 556 | 10 743 | 11 149 |
 | Locataires du secteur social | 3 810 | 5 341 | 7 330 | 7 838 | 8 083 | 8 433 | 8 599 | 9 100 |
 | Résidences secondaires | 3 388 | 4 967 | 7 002 | 7 714 | 8 262 | 8 465 | 8 649 | 8 904 |
+
+- **Note** : Les dépenses de consommation associées au service de logement sont comptabilisées hors prestations sociales liées au logement. Lecture : En 2023, les ménages locataires du secteur privé consacrent en moyenne 11 149 euros au service de leur résidence principale (loyer, énergie et eau, charges). Champ : France, hors logements en collectivité (maisons de retraite, foyers, etc.). Source : SDES, compte du logement 2023.
 <!-- /tableau -->
 
-Note : Les dépenses de consommation associées au service de logement sont comptabilisées hors prestations sociales liées au logement. Lecture : En 2023, les ménages locataires du secteur privé consacrent en moyenne 11 149 euros au service de leur résidence principale (loyer, énergie et eau, charges). Champ : France, hors logements en collectivité (maisons de retraite, foyers, etc.). Source : SDES, compte du logement 2023.
-
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 ###### Définitions
 
@@ -5023,7 +4828,6 @@ Le loyer imputé recouvre le service de location que se rendent à eux-mêmes le
 
 <!-- p. 117 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 117 -->
 
 ##### Dépenses de santé
 
@@ -5063,12 +4867,9 @@ En 2023, la part de la CSBM financée par les administrations publiques (80,1 %
 
 <!-- p. 118 -->
 <!-- entete-page: Figure 1 – Consommation de soins et de biens médicaux (CSBM) -->
-<!-- pied-page: 118 -->
-
-###### en millions d’euros
 
 <!-- tableau id=p118-t080 pages=118 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | Soins et biens médicaux | 2013 | 2021 | 2022 | 2023 | Évolution 2023/2022 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -5118,7 +4919,6 @@ Lecture : En 2023, la consommation de soins et de biens médicaux augmente de 5,
 
 <!-- p. 119 -->
 <!-- entete-page: Figure 3 – Structure du financement de la consommation de soins et de biens médicaux en 2023 -->
-<!-- pied-page: 119 -->
 
 Ménages Ménages: 7,5 % : 7,5 % ​Ménages: 7,5 %
 
@@ -5158,7 +4958,6 @@ Administrations publiques¹ Administrations publiques¹: 80,1 % : 80,1 % ​Admi
 \1. Transports sanitaires, laboratoires d'analyses et cures thermales. Lecture : En 2023, le reste à charge moyen par habitant s’élève à 274 euros, dont 61 euros de dépenses de médicaments en ambulatoire. Source : Drees, comptes de la santé.
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 ###### Définitions
 
@@ -5168,7 +4967,6 @@ Mise en place progressivement entre janvier 2019 et janvier 2021, la réforme du
 
 <!-- p. 121 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 121 -->
 
 ##### Dépenses d'éducation
 
@@ -5208,7 +5006,6 @@ Le financement de l’éducation en 2023 , Document de travail - série étud
 
 <!-- p. 122 -->
 <!-- entete-page: Figure 1 – Dépense intérieure d’éducation -->
-<!-- pied-page: 122 -->
 
 <!-- tableau id=p122-t065 pages=122 -->
 | Dépenses d'éducation et structure du financement | 1980 | 1990 | 2000 | 2010 | 2020 | 2022 | 2023p |
@@ -5286,7 +5083,6 @@ Note : Les données 2023 sont provisoires. Lecture : En 2023, la DIE s’élève
 
 <!-- p. 123 -->
 <!-- entete-page: Figure 3 – Dépense moyenne par élève ou étudiant selon le niveau de formation en 2023 -->
-<!-- pied-page: 123 -->
 
 Premier degré
 
@@ -5329,7 +5125,6 @@ La dépense intérieure d'éducation (DIE) rassemble toutes les dépenses effect
 Le financement initial de la DIE représente le financement avant prise en compte des transferts entre les différents agents économiques. C’est donc ce qui est à la charge effective de chacun des agents. Par exemple, les bourses versées par l’État aux ménages sont comptées comme dépenses de l’État, financeur initial, tandis que les dépenses réalisées par les ménages avec les bourses reçues ne sont pas comptées.
 
 <!-- p. 124 -->
-<!-- pied-page: 124 -->
 
 # Fiches
 
@@ -5337,7 +5132,6 @@ Le financement initial de la DIE représente le financement avant prise en compt
 
 <!-- p. 125 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 125 -->
 
 ##### Démographie en Europe
 
@@ -5399,7 +5193,6 @@ En 2022, dans l’UE, l’espérance de vie sans incapacité à 65 ans diminue
 
 <!-- p. 126 -->
 <!-- entete-page: Figure 1 – Quelques indicateurs démographiques dans les pays de l’Union européenne -->
-<!-- pied-page: 126 -->
 
 <!-- tableau id=p126-t064 pages=126 -->
 | Pays | Population au 1er janvier 2024 (en milliers) | Évolution1 de la population entre le 1er janvier 2023 et le 1er janvier 2024 (en ‰) › Ensemble | Évolution1 de la population entre le 1er janvier 2023 et le 1er janvier 2024 (en ‰) › Dont solde naturel | Part des 65 ans ou plus dans la population au 1er janvier 2023 (en %) | Espérance de vie à la naissance en 2022 (en années) › Femmes | Espérance de vie à la naissance en 2022 (en années) › Hommes | Espérance de vie sans incapacité à 65 ans en 2022 (en années) › Femmes | Espérance de vie sans incapacité à 65 ans en 2022 (en années) › Hommes |
@@ -5438,7 +5231,6 @@ En 2022, dans l’UE, l’espérance de vie sans incapacité à 65 ans diminue
 
 <!-- p. 127 -->
 <!-- entete-page: Figure 2 – Indicateur conjoncturel de fécondité dans les pays de l’Union européenne en 2022 -->
-<!-- pied-page: 127 -->
 
 ©
 
@@ -5470,7 +5262,6 @@ L’espérance de vie sans incapacité (EVSI) à 65 ans représente le nombre m
 
 <!-- p. 128 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 128 -->
 
 ##### Éducation en Europe
 
@@ -5508,7 +5299,6 @@ d'Information, no 24.18, Depp, mai 2024.
 
 <!-- p. 129 -->
 <!-- entete-page: Figure 1 – Part des enfants accueillis dans des structures d’éducation entre 3 ans et l’âge de début de -->
-<!-- pied-page: 129 -->
 
 ###### l’enseignement élémentaire obligatoire en 2021-2022
 
@@ -5532,7 +5322,6 @@ Notes : Les données ne sont pas disponibles pour la Grèce. Les données sont p
 
 <!-- p. 130 -->
 <!-- entete-page: Figure 2 – Part des jeunes âgés de 18 à 24 ans en situation de sortie précoce de l’éducation et de la formation en 2023 -->
-<!-- pied-page: 130 -->
 
 en %
 
@@ -5616,7 +5405,6 @@ Note : PISA (Programme international pour le suivi des acquis) 2022 comporte 26 
 
 <!-- p. 131 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 131 -->
 
 ##### Emploi et chômage en Europe
 
@@ -5666,7 +5454,6 @@ Espagne (-2,0 points), en Italie (-2,2 points) et surtout en Grèce
 
 <!-- p. 132 -->
 <!-- entete-page: Figure 1a – Taux d’emploi en 2023 Figure 1b – Taux de chômage et indicateurs sur l'emploi en 2023 -->
-<!-- pied-page: 132 -->
 
 <!-- tableau id=p132-t078 pages=132 -->
 | Pays | Taux d’emploi › 15-64 ans › Ensemble | Taux d’emploi › 15-64 ans › Femmes | Taux d’emploi › 15-64 ans › Hommes | Taux d’emploi › 15-24 ans | Taux d’emploi › 55-64 ans | Taux d’emploi › 20-64 ans |
@@ -5700,14 +5487,12 @@ Espagne (-2,0 points), en Italie (-2,2 points) et surtout en Grèce
 | Tchéquie | 75,1 | 68,2 | 81,6 | 25,5 | 74,0 | 81,7 |
 | Zone euro | 70,1 | 65,6 | 74,6 | 36,8 | 64,1 | 74,8 |
 | UE | 70,4 | 65,8 | 75,1 | 35,2 | 63,9 | 75,4 |
+
+- **Lecture** : En 2023, le taux d'emploi des personnes âgées de 15 à 64 ans dans l'Union européenne est de 70,4 %. Champ : Personnes vivant dans un logement ordinaire, âgées de 15 à 64 ans. Source : Eurostat, enquêtes sur les forces de travail (extraction des données en mars 2024).
 <!-- /tableau -->
 
-Lecture : En 2023, le taux d'emploi des personnes âgées de 15 à 64 ans dans l'Union européenne est de 70,4 %. Champ : Personnes vivant dans un logement ordinaire, âgées de 15 à 64 ans. Source : Eurostat, enquêtes sur les forces de travail (extraction des données en mars 2024).
-
-###### en %
-
 <!-- tableau id=p132-t078-x309 pages=132 -->
-en %
+- **Titre** : en %
 
 | Pays | Part des personnes en emploi à temps partiel | Part de l’emploi à durée limitée1 | Taux de chômage2 › 15-24 ans | Taux de chômage2 › 15-74 ans |
 | --- | --- | --- | --- | --- |
@@ -5746,7 +5531,6 @@ en %
 
 <!-- p. 133 -->
 <!-- entete-page: Figure 2 – Évolution du taux de chômage entre 2019 et 2023 -->
-<!-- pied-page: 133 -->
 
 ©
 
@@ -5780,7 +5564,6 @@ Un chômeur au sens du BIT est une personne âgée de 15 ans ou plus qui répon
 
 <!-- p. 134 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 134 -->
 
 ##### Salaires, niveaux de vie et pauvreté en Europe
 
@@ -5814,7 +5597,6 @@ Italie, en Croatie et en Espagne (de 19 % à 20 %). Elle l’est également da
 
 <!-- p. 135 -->
 <!-- entete-page: Figure 1 – Salaire brut annuel moyen en équivalent temps plein dans l'industrie, la construction et les services -->
-<!-- pied-page: 135 -->
 
 ###### marchands en 2022
 
@@ -5836,7 +5618,6 @@ Lecture : En 2022, le salaire brut annuel moyen dans l'industrie, la constructio
 
 <!-- p. 136 -->
 <!-- entete-page: Figure 2 – Niveau de vie et pauvreté dans l'Union européenne en 2022 -->
-<!-- pied-page: 136 -->
 
 <!-- tableau id=p136-t054 pages=136 -->
 | Pays | Niveau de vie annuel moyen › En euros | Niveau de vie annuel moyen › En parité de pouvoir d'achat | Seuil de pauvreté¹ › En euros | Seuil de pauvreté¹ › En parité de pouvoir d'achat | Taux de pauvreté monétaire (en %) |
@@ -5874,7 +5655,6 @@ Lecture : En 2022, le salaire brut annuel moyen dans l'industrie, la constructio
 /// : absence de résultat due à la nature des choses. 1. Le seuil de pauvreté est fixé ici à 60 % du niveau de vie annuel médian du pays concerné. 2. France métropolitaine. Lecture : En 2022, le taux de pauvreté monétaire est de 16 % dans l'Union européenne. Champ : Population des ménages. Source : Eurostat, EU-SILC 2023 (extraction des données en octobre 2024).
 
 <!-- p. 137 -->
-<!-- pied-page: 137 -->
 
 ###### Définitions
 
@@ -5910,7 +5690,6 @@ Le taux de pauvreté monétaire correspond à la proportion d'individus (ou de m
 
 <!-- p. 138 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 138 -->
 
 ##### Protection sociale en Europe
 
@@ -5952,7 +5731,6 @@ Social », édition 2023.
 
 <!-- p. 139 -->
 <!-- entete-page: Figure 1 – Prestations sociales en 2021 -->
-<!-- pied-page: 139 -->
 
 <!-- tableau id=p139-t064 pages=139 -->
 | Pays | Répartition des prestations sociales selon le risque couvert (en % du total des prestations) › Vieillesse, survie | Répartition des prestations sociales selon le risque couvert (en % du total des prestations) › Maladie, soins de santé | Répartition des prestations sociales selon le risque couvert (en % du total des prestations) › Invalidité | Répartition des prestations sociales selon le risque couvert (en % du total des prestations) › Famille, enfance | Répartition des prestations sociales selon le risque couvert (en % du total des prestations) › Chômage | Répartition des prestations sociales selon le risque couvert (en % du total des prestations) › Logement, exclusion sociale | Dépenses totales de protection sociale (en % du PIB) |
@@ -5991,7 +5769,6 @@ Social », édition 2023.
 
 <!-- p. 140 -->
 <!-- entete-page: Figure 2 – Part des cotisations sociales dans les recettes de protection sociale en 2021 -->
-<!-- pied-page: 140 -->
 
 ©
 
@@ -6010,7 +5787,6 @@ De 60 à moins de 70
 Note : Les cotisations sociales correspondent aux cotisations des employeurs et des personnes protégées (salariés, travailleurs indépendants, retraités ou autres personnes). Lecture : En 2021, en Espagne, les cotisations sociales représentent 52,0 % des recettes de protection sociale. Source : Eurostat, Sespros (extraction des données en juin 2024).
 
 <!-- p. 141 -->
-<!-- pied-page: 141 -->
 
 ###### Définitions
 
@@ -6032,7 +5808,6 @@ Les ressources qui servent à financer la protection sociale se répartissent en
 
 <!-- p. 142 -->
 <!-- entete-page: INSEE RÉFÉRENCES France, portrait social Édition 2024 -->
-<!-- pied-page: 142 -->
 
 ##### Consommation et conditions de vie en Europe
 
@@ -6078,12 +5853,9 @@ France, 57,2 % des personnes en situation de pauvreté ne peuvent faire face à
 
 <!-- p. 143 -->
 <!-- entete-page: Figure 1 – Répartition de la consommation finale effective des ménages dans l’Union européenne en 2022 -->
-<!-- pied-page: 143 -->
-
-###### en %
 
 <!-- tableau id=p143-t080 pages=143 -->
-en %
+- **Titre** : en %
 
 | Pays | Dépense de consommation finale des ménages › Logement | Dépense de consommation finale des ménages › Transports | Dépense de consommation finale des ménages › Alimentation et boissons non alcoolisées | Dépense de consommation finale des ménages › Culture, loisirs, communications | Dépense de consommation finale des ménages › Hôtels, cafés et restaurants | Dépense de consommation finale des ménages › Autres | Dépense de consommation des APU et des ISBLSM¹ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6121,7 +5893,6 @@ p : résultats provisoires. 1. Dépenses de consommation des administrations pub
 
 <!-- p. 144 -->
 <!-- entete-page: Figure 2 – Part des personnes ne pouvant s’offrir une semaine de vacances par an loin du domicile en 2022 -->
-<!-- pied-page: 144 -->
 
 Ensemble
 

@@ -142,7 +142,7 @@ En conséquence, les exécutions 2016 et 2017 doivent être comparées « hors c
 L’exécution 2017 (s’établit à 103,73 M€ en AE et 103,19 M€ en CP). Ces dépenses auront été financées par la dotation inscrite en loi de finances 2017 (100 M€), majorée des produits propres encaissés (1,065 M€) et du prélèvement sur les réserves ajusté au nécessaire équilibre budgétaire (2,1 M€). L’évolution des dépenses résulte de différents facteurs, parmi lesquels la hausse des effectifs, la progression des dépenses de fonctionnement et la réalisation de travaux exceptionnels comptabilisés en investissement.
 
 <!-- tableau id=p011-t220 pages=11 -->
-Les charges de l’exercice 2017 sont détaillées ci-après par nature de dépense et par destination.
+- **Titre** : Les charges de l’exercice 2017 sont détaillées ci-après par nature de dépense et par destination.
 
 | Dépenses | Budget 2016 | Exécution 2016 (1) | 2017 › Budget initial | 2017 › Budget rectificatif › AE | 2017 › Budget rectificatif › CP | Exécution 2017 › AE | Exécution 2017 › CP | Exécution 2017 › Dont reprise 2016 › AE | Exécution 2017 › Dont reprise 2016 › CP | Part dans le budget › AE | Part dans le budget › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -202,7 +202,7 @@ S’agissant des dépenses de personnels, conformément à la règle budgétaire
 En comptabilité générale après comptabilisation des charges à payer, on constate une augmentation de 1,8 M€ (+2,75 %) des dépenses de personnels : 68 097 872,44 € en 2017 et 66,27 M€ en 2016. Ce montant correspond à la présentation comptable par nature de dépenses (qui intègre notamment les heures supplémentaires et les charges à payer) mais ne comprend pas une reprise sur provision de 209 253,71 €.
 
 <!-- tableau id=p012-t559 pages=12 -->
-Les frais de personnels se décomposent ainsi :
+- **Titre** : Les frais de personnels se décomposent ainsi :
 
 |  |  |
 | --- | --- |
@@ -285,7 +285,7 @@ Afin de faciliter les comparaisons, le tableau d’exécution présenté en loi 
 - en CP : 739 k€ correspondant à une reprise des dépenses 2016.
 
 <!-- tableau id=p014-t524 pages=14 -->
-Compte tenu de ces éléments, les CP consommés en 2017 (14,45 M€) traduisent une hausse des dépenses de 2,35 % par rapport à 2016.
+- **Titre** : Compte tenu de ces éléments, les CP consommés en 2017 (14,45 M€) traduisent une hausse des dépenses de 2,35 % par rapport à 2016.
 
 | Fonctionnement courant | 2016 | 2017 › AE | 2017 › CP | Evolution 2017/2016 › CP | Evolution 2017/2016 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -395,7 +395,7 @@ Les nouvelles règles de gestion budgétaire modifient également la présentati
 L’application de ces nouvelles règles expliquent les écarts entre l’exercice 2016 et l’exercice 2017, ce dernier ne faisant apparaître aucun produit calculé.
 
 <!-- tableau id=p017-t341 pages=17 -->
-Les produits « propres » autres que la dotation annuelle de 100 M€ sont récapitulés dans le tableau suivant. Ils s’élèvent à 1,065 M€.
+- **Titre** : Les produits « propres » autres que la dotation annuelle de 100 M€ sont récapitulés dans le tableau suivant. Ils s’élèvent à 1,065 M€.
 
 | Nature des produits | REC Réalisées |
 | --- | --- |
@@ -442,7 +442,7 @@ Les charges 2017 s’établissent à 102,11 M€ (contre 103,6 M€ en 2016) et 
 ### 1/ Les charges
 
 <!-- tableau id=p018-t359 pages=18 -->
-Les charges figurant au compte de résultat sont présentées par nature, selon la nomenclature du plan comptable applicable à l’Élysée.
+- **Titre** : Les charges figurant au compte de résultat sont présentées par nature, selon la nomenclature du plan comptable applicable à l’Élysée.
 
 | CHARGES DE FONCTIONNEMENT | N | N-1 | Evolution |
 | --- | --- | --- | --- |
@@ -586,7 +586,7 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 ### SITUATION D’ENSEMBLE
 
 <!-- tableau id=p026-t201 pages=26 -->
-La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 2017 s’est élevée à 13 696 974 €, répartis comme suit :
+- **Titre** : La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 2017 s’est élevée à 13 696 974 €, répartis comme suit :
 
 |  |  |
 | --- | --- |
@@ -598,7 +598,7 @@ La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 20
 <!-- /tableau -->
 
 <!-- tableau id=p026-t305 pages=26 -->
-Les dépenses arrêtées au 31 décembre 2017 se sont élevées à 11 585 960,66 €, décomposées de la façon suivante :
+- **Titre** : Les dépenses arrêtées au 31 décembre 2017 se sont élevées à 11 585 960,66 €, décomposées de la façon suivante :
 
 |  |  |
 | --- | --- |
@@ -611,10 +611,8 @@ Les dépenses arrêtées au 31 décembre 2017 se sont élevées à 11 585 960,66
 
 ### ANALYSE DES DÉPENSES PAR CHAPITRE
 
-### Chapitre I : Membres
-
 <!-- tableau id=p026-t434 pages=26 -->
-Chapitre I : Membres
+- **Titre** : Chapitre I : Membres
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -623,10 +621,8 @@ Chapitre I : Membres
 
 Les dépenses (traitements + frais de mission) sont inférieures à la prévision budgétaire (-6,47 %) du fait, entre autre, du départ en juin d'un membre et de l'arrivée de son remplaçant fin octobre.
 
-### Chapitre II : Personnels
-
 <!-- tableau id=p026-t533 pages=26 -->
-Chapitre II : Personnels
+- **Titre** : Chapitre II : Personnels
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -635,10 +631,8 @@ Chapitre II : Personnels
 
 Les dépenses sont inférieures aux prévisions (-13,81 %), ce qui s’explique principalement par la suppression des deux postes d’hôtesses d’accueil, des recrutements effectués sur la fin du second semestre, par des crédits non consommés concernant les allocations de retour à l’emploi car deux agents ont pu retrouver un emploi.
 
-### Chapitre III : Fonctionnement
-
 <!-- tableau id=p026-t645 pages=26 -->
-Chapitre III : Fonctionnement
+- **Titre** : Chapitre III : Fonctionnement
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -647,10 +641,8 @@ Chapitre III : Fonctionnement
 
 Les dépenses sont supérieures à la dotation (+10,28 %) du fait notamment de la mise en place du schéma directeur informatique, qui a nécessité un accompagnement des équipes du Conseil sous forme d’audits, et de l’acquisition de droits d’accès à des bases de données étrangères.
 
-### Chapitre IV : Investissement
-
 <!-- tableau id=p026-t758 pages=26 -->
-Chapitre IV : Investissement
+- **Titre** : Chapitre IV : Investissement
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -662,10 +654,8 @@ Chapitre IV : Investissement
 
 Les opérations de contrôle de l’élection présidentielle ont empêché la conduite des travaux prévus au titre de l’année 2017, qui ont été reportés sur l’année 2018. Ces crédits non consommés permettront en 2018 la rénovation des locaux du Conseil ainsi que sa transformation numérique.
 
-### Chapitre V : Budget annexe
-
 <!-- tableau id=p027-t182 pages=27 -->
-Chapitre V : Budget annexe
+- **Titre** : Chapitre V : Budget annexe
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -678,10 +668,8 @@ Le budget annexe avait été préparé sur la base du budget de 2012 avec une re
 
 Le solde budgétaire de 2017 est excédentaire de 2 111 013,34 €.
 
-### DÉPENSES 2017 – RÉPARTITION PAR CHAPITRE
-
 <!-- tableau id=p027-t375 pages=27 -->
-DÉPENSES 2017 – RÉPARTITION PAR CHAPITRE
+- **Titre** : DÉPENSES 2017 – RÉPARTITION PAR CHAPITRE
 
 | Chapitre | Dotation | Dépense | Solde |
 | --- | --- | --- | --- |

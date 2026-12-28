@@ -30,7 +30,6 @@ errata: []
 Avril 2021
 
 <!-- p. 3 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -64,7 +63,6 @@ Avril 2021
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -86,7 +84,6 @@ Le président de la commission des finances, de l’économie générale et du c
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette demande a été acceptée par le Premier président de la Cour des comptes, par une lettre
 
@@ -107,7 +104,6 @@ Les données relatives aux aides versées par entreprise et aux investissements 
 Le projet de rapport a été délibéré, le 8 avril 2021, par la première chambre, présidée par M. Charpy, et composée de MM. Soubeyran, Tersen, Mme Mercereau, MM. Courson, Turenne, conseillers-maîtres, ainsi que, en tant que rapporteurs, M. Angermann, Mme Lignot-Leloup, conseillers maître, et M. Sapène, rapporteur extérieur, et en tant que contre-rapporteure, Mme Bouygard, conseillère maître.
 
 <!-- p. 7 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -118,7 +114,6 @@ Il a ensuite été examiné et approuvé le 20 avril 2021 par le comité du rapp
 programmes de la Cour des comptes composé de M. Moscovici, Premier président, Mme Camby, rapporteure générale du comité, MM. Andréani et Terrien, Mme Podeur, MM. Charpy et Gautier, président(e)s de chambre, M. Viola, président de section, et Mme Hirsch de Kersauson, Procureure générale, entendue en ses avis.
 
 <!-- p. 9 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -138,7 +133,6 @@ Il est toutefois difficile d’avoir une vision exhaustive des crédits publics 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La désignation d’un acteur pivot, Bpifrance, pour faciliter
 
@@ -159,7 +153,6 @@ Les dispositifs de soutien de Bpifrance sont principalement concentrés sur les 
 [^1]: 1 La deep tech (littéralement « technologie profonde ») désigne les projets d’innovation qui repoussent les frontières technologiques actuelles grâce à des avancées scientifiques et permettent des innovations de rupture.
 
 <!-- p. 11 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -185,7 +178,6 @@ La position de la France un peu au-dessus de la moyenne européenne ne saurait s
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La France se situe seulement au 26ème rang mondial en matière de synergies entre recherche académique et entreprises, ce qui pénalise ses performances globales sur les résultats de la recherche : les performances en matière de propriété intellectuelle sont nettement moins bonnes que celles de nos partenaires en dépit de résultats proches sur la qualité de la recherche scientifique (la France dépose deux fois et demi moins de brevets que l’Allemagne par exemple) et nous fragilisent face aux progrès accomplis par certains pays d’Asie.
 
@@ -206,7 +198,6 @@ L’élaboration et la mise en œuvre de ces nouveaux moyens et de cette nouvell
 [^2]: 2 Financement de la croissance des start-ups (série C et au-delà pour des montants moyens investis supérieurs à 3 M€), après les phases d’incubation, d’amorçage puis de démarrage.
 
 <!-- p. 13 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -229,7 +220,6 @@ Le niveau européen est par ailleurs celui qui a la taille critique pour le fina
 Les coopérations entre pays européens et avec les principaux partenaires mériteraient d’être développées, au-delà des grands programmes impulsés par les États (aéronautique, batteries, hydrogène…) et intégrés dans la stratégie nationale de soutien à l’innovation.
 
 <!-- p. 15 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Recommandations
 
@@ -260,7 +250,6 @@ Les coopérations entre pays européens et avec les principaux partenaires méri
 [^3]: 3 Le principe « dites-le-nous une fois » consiste à éviter aux entreprises de fournir, lors de leurs démarches administratives, des informations ou pièces justificatives déjà détenues par d’autres administrations.
 
 <!-- p. 17 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -278,7 +267,6 @@ Le soutien public combine des aides indirectes de nature fiscale, des aides fina
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’État a en effet fait évoluer l’organisation de son intervention en confiant l’essentiel des missions à Bpifrance et en mettant en place en juillet 2018 un conseil de l’innovation et de l’industrie qui fixe des priorités stratégiques et sélectionne des Grands défis7. Le rapport examine également l’articulation des interventions de l’État et de celles des régions, qui pilotent depuis la loi NOTRé de 2015 le développement économique au niveau local et définissent leurs priorités dans un schéma régional de développement économique, d’innovation et d’internationalisation. Enfin, le rapport analyse les actions conduites au niveau européen et les moyens de mieux articuler politiques nationale et européenne : s’inscrivant dans les objectifs de Lisbonne de 3 % du PIB affecté à la recherche, l’Union européenne a renforcé son action en faveur de la recherche innovation avec le programme cadre Horizon 2020 sur la période 2014-2020. Pour la période qui s’ouvre, le programme Horizon Europe et le plan de relance font une part importante à l’innovation et au numérique.
 
@@ -289,7 +277,6 @@ La seconde partie analyse les résultats obtenus ces cinq dernières années et 
 [^7]: 7 Les Grands défis visent à répondre à des enjeux sociétaux dans des domaines stratégiques nécessitant la levée de barrières technologiques : les premiers lancés à partir de 2019 portent sur la sécurité des systèmes reposant sur l’intelligence artificielle (IA), l’amélioration des diagnostics médicaux par l’IA, la cybersécurité et la bioproduction de protéines.
 
 <!-- p. 19 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -309,7 +296,6 @@ L’appui à l’innovation des entreprises a été placé au cœur de la strat�
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 1 - Un large panel d’outils
 
@@ -323,10 +309,8 @@ Le crédit d’impôt recherche (CIR) est, depuis sa réforme en 2008, le princi
 
 Le crédit d’impôt innovation (CII) a été instauré le 1er janvier 2013 pour les PME10, étendant les dépenses éligibles au CIR à la conception de prototypes et installations pilotes de produits nouveaux. D’un taux de 20 % et avec une assiette plafonnée à 400 000 €, ce crédit d’impôt a vocation à inciter les PME à industrialiser leur innovation, en intégrant des facteurs comme le design ou l’écoconception plus proches de la commercialisation. Le montant total de CII perçu s’est établi à 195 M€ en 2019, en progression de plus de 21 % par rapport à 2018. Parmi les 8 100 PME qui en ont bénéficié en 2018, plus de la moitié (56 %) ont déclaré exclusivement des dépenses au titre du CII, sans déclarer de dépenses au titre du CIR, ce qui montre la spécificité de ce dispositif pour encourager des dépenses plus proches du marché. Les activités concernées par le CII sont également éligibles, pour la partie des dépenses de personnel, aux exonérations de cotisations sociales du dispositif « jeunes entreprises innovantes » (JEI).
 
-###### Tableau n° 1 : montants du CIR, du CII et de JEI
-
 <!-- tableau id=p020-t574 pages=20 -->
-Tableau n° 1 : montants du CIR, du CII et de JEI
+- **Titre** : Tableau n° 1 : montants du CIR, du CII et de JEI
 
 | En M€ | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -334,15 +318,14 @@ Tableau n° 1 : montants du CIR, du CII et de JEI
 | Crédit d'impôt en faveur de l'innovation | 110 | 157 | 161 | 195 | 200 |
 | Jeunes entreprises innovantes exonération fiscale | 11 | 11 | 11 | 11 | 12 |
 | Jeunes entreprises innovantes exonération sociale | 172 | 191 | 199 | 209 | 207 |
-<!-- /tableau -->
 
-Source : PLF et annexe 5 des PLFSS
+- **Source** : PLF et annexe 5 des PLFSS
+<!-- /tableau -->
 
 [^8]: 8 Les entreprises réalisent en effet 65 % des travaux de R&D et six chercheurs sur 10 exercent en entreprise. 9 France Stratégie, « Chapitre 5 - Les soutiens à l’innovation », in Les politiques industrielle en France, novembre 2020. 10 Les petites et moyennes entreprises au sens communautaire, ayant un effectif inférieur à 250 salariés et un chiffre d’affaires n’excédant pas 50 M€ ou un total de bilan n’excédant pas 43 M€.
 
 <!-- p. 21 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 21 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 CIR et CII : des entreprises bénéficiaires aux caractéristiques complémentaires
 
@@ -358,7 +341,6 @@ Le dispositif en faveur des jeunes entreprises innovantes a été prolongé, ren
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Un foisonnement des aides directes aux entreprises
 
@@ -378,7 +360,6 @@ La direction générale des entreprises (DGE) gère le régime d’appui à l’
 
 <!-- p. 23 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 23 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’Agence nationale de la recherche (ANR), orientée vers la recherche fondamentale, consacre un tiers de son budget à des projets collaboratifs entre organismes de recherche publics et entreprises, principalement au travers du Projet de Recherche Collaborative-Entreprises (PRCE) : le taux d’aide consenti aux entreprises associées à un organisme de recherche public est dégressif selon la taille de l’entreprise de 45 % à 25 %. Entre 2006 et 2019, plus de 3 400 projets ont bénéficié de 2,3 Md€ d’aides dont plus de 30 % destinées à des entreprises.
 
@@ -396,7 +377,6 @@ Compte tenu de leur rôle moteur dans l’innovation et face au manque de capita
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 1 : chaîne de financement des entreprises innovantes
 
@@ -408,7 +388,6 @@ Dix-sept fonds (sept fonds de fonds, sept fonds d’investissement directs et tr
 
 <!-- p. 25 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 25 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les fonds de fonds sont centrés sur l’amorçage et la croissance (late stage) :
 
@@ -426,7 +405,6 @@ Des fonds d’investissement direct ont été créés pour pallier les insuffisa
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Bpifrance intervient par ailleurs sur ses fonds propres, notamment par le fonds Large Venture, créé en 2013, qui prend des participations de long terme de 10 à 30 M€ dans des start-ups technologiques en phase de croissance26, toujours en co-investissement avec des fonds privés. Plus de 3 Md€ d’actifs sont ainsi gérés par les différents fonds innovation de Bpifrance en 2020, complétant les 940 M€ de fonds directs du PIA.
 
@@ -448,7 +426,6 @@ Le programme French Tech 120 est un dispositif d’accompagnement renforcé à d
 
 <!-- p. 27 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 27 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Le soutien au transfert de technologie et aux partenariats entre la recherche publique et les entreprises
 
@@ -462,7 +439,6 @@ Le dispositif Cifre participe au processus d’innovation des entreprises franç
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - Une volonté plus récente de renforcer le soutien à l’innovation de rupture et de fixer des axes prioritaires
 
@@ -482,7 +458,6 @@ Alors qu’une stratégie transversale de soutien à l’innovation s’est dév
 
 <!-- p. 29 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 29 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le rapport Potier : une volonté d’identifier 10 marchés clefs pour l’innovation
 
@@ -502,7 +477,6 @@ Les engagements financiers publics consacrés au soutien à l’innovation des e
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Il est difficile d’avoir une vision exhaustive des crédits publics affectés au soutien à l’innovation compte tenu de leur éclatement entre acteurs (État, régions, Union européenne) mais également pour l’État entre opérateurs et programmes budgétaires (mission interministérielle recherche et enseignement supérieur, programme des investissements d’avenir, fonds sans personnalité juridique).
 
@@ -516,7 +490,6 @@ Le CIR représente plus de 65 % du total des aides : en 2017, la France était a
 
 <!-- p. 31 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 31 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les aides publiques représentent 28 % de la dépense de R&D des entreprises en 2017 contre 10 % aux États-Unis et moins de 5 % en Allemagne. La répartition sectorielle des aides est hétérogène, de 23 % pour l’industrie automobile, secteur le moins aidé, à près de 40 % pour l’aéronautique, naval et ferroviaire. Les aides directes se concentrent sur les secteurs aéronautiques, navals et ferroviaires ainsi que dans les secteurs de l’électronique et de l’industrie électrique alors que les aides indirectes sont réparties plus uniformément entre les secteurs.
 
@@ -528,7 +501,6 @@ La vérification du caractère innovant du projet ou de l’entreprise soutenu n
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Un pilotage du soutien à l’innovation récemment consolidé, réactif face à la crise
 
@@ -554,7 +526,6 @@ Installé en juillet 2018 et co-présidé par le ministre de l’économie et de
 
 <!-- p. 33 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 33 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce conseil n’est pas réservé aux administrations de l’État : un conseil consultatif associe des personnalités externes ; un comité exécutif, placé sous la présidence du SGPI, doit associer trimestriellement les directions d’administration centrale concernées ainsi que les opérateurs. Des personnalités qualifiées en matière d’innovation sont par ailleurs membres du comité de surveillance des investissements d’avenir, chargé d’éclairer le CII et de donner un avis sur les priorités d’investissement. Ainsi, les stratégies d’investissement du volet dirigé du soutien à l’innovation (cf. supra) devraient être préparées par le comité exécutif41 avec une instruction associant des personnalités qualifiées puis soumises au comité de surveillance composé de huit parlementaires et de dix personnalités qualifiées dont un représentant des régions, des représentants d’entreprises et de la recherche.
 
@@ -568,7 +539,6 @@ En janvier 2021, le CII a identifié, au-delà des quatre premières stratégies
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Une rationalisation des moyens budgétaires incomplète
 
@@ -584,7 +554,6 @@ La stabilité et la pérennité dans le temps des aides à l’innovation des en
 
 <!-- p. 35 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 35 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À partir de 2021, les informations trimestrielles transmises au Parlement sur les investissements d’avenir intégreront les aides « bottom up » aux entreprises et les concours d’innovation, mais ces bilans financiers restent peu détaillés, sans répartition des financements par secteurs, types d’entreprises ou territoires et l’analyse d’impact ne tient pas compte des autres dispositifs (notamment fiscaux). En dépit d’un « jaune budgétaire » très complet sur les investissements d’avenir47 et des informations trimestrielles, le Parlement n’a aujourd’hui pas de vision synthétique et globale sur la politique de soutien à l’innovation, sur l’impact de ses différents leviers (fiscal, budgétaire) et intégrant les aspects non financiers de cette politique de soutien ainsi que la dimension territoriale de ces actions.
 
@@ -602,7 +571,6 @@ La Commission européenne intervient de manière indirecte au travers de l’enc
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le statut de projet important d’intérêt européen commun (PIIEC) permet aux États membres de combler conjointement le déficit des initiatives privées compte tenu des risques importants et de la coopération transnationale que ces projets d’intérêt stratégique impliquent : d’abord limité aux domaines de la recherche et de l’environnement, ce dispositif, soumis à l’autorisation de la Commission, a été étendu en 2014 à l’ensemble des secteurs de l’économie et la gamme des aides publiques élargie (avances récupérables, prêts, garanties ou subventions). En décembre 2019, la Commission a ainsi autorisé le projet de recherche et d’innovation dans le secteur des batteries, porté par sept pays, dont la France et l’Allemagne, pour 3,2 Md€ d’aides s’ajoutant aux 5 Md€ d’investissements privés.
 
@@ -616,7 +584,6 @@ Sur la période 2014-2020, l’Union européenne a également renforcé son acti
 
 <!-- p. 37 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 37 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un plan d’action national d’amélioration de la participation française aux dispositifs européens de financement de la recherche et innovation a été mis en place par le MESRI en 2018, suite à un rapport des inspections générales56. 14 mesures ont été identifiées selon trois axes : inciter les acteurs français à participer, accompagner mieux au niveau national, régional et local et renforcer les capacités d’influence française en recherche et innovation57. Ces travaux s’appuient sur une coordinatrice dédiée au sein du MESRI et associent l’ensemble des parties prenantes, avec une dynamique saluée par les interlocuteurs rencontrés par la Cour, au sein des administrations comme des partenaires.
 
@@ -636,7 +603,6 @@ La crise sanitaire a contraint de nombreuses entreprises à innover et accélér
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Face à l’urgence en matière d’équipements et traitements médicaux, de transports, de travail à distance, l’État a lancé plusieurs initiatives (appels à projets, appels à mobilisation, plate-forme de ressources…) afin de soutenir les entrepreneurs et chercheurs. Un site internet61 a été mis en place pour identifier les aides publiques les plus appropriées. Les délais des appels à projet récurrents ont été prolongés et de nouveaux appels à projets ont été lancés62. Un régime cadre temporaire pour les aides d’État à la RDI a été mis en place pour financer des projets liés à la pandémie63.
 
@@ -650,12 +616,9 @@ Dans le cadre du plan d’urgence, le soutien à la trésorerie des entreprises 
 
 <!-- p. 39 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 39 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 2 : dispositifs d’urgence pour les entreprises innovantes en 2020
 
 <!-- tableau id=p039-t138 pages=39 -->
-Tableau n° 2 : dispositifs d’urgence pour les entreprises innovantes en 2020
+- **Titre** : Tableau n° 2 : dispositifs d’urgence pour les entreprises innovantes en 2020
 
 | En M€ | + | Accords | Engagements (décaissements) |
 | --- | --- | --- | --- |
@@ -668,9 +631,9 @@ Tableau n° 2 : dispositifs d’urgence pour les entreprises innovantes en 2020
 | French tech bridge | OC French tech seed (réseau Bpifrance) | 23 | 13 |
 |  | OC French tech seed (société de gestion) | nc | 71 |
 | Total |  | 716 | 713 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Pour anticiper d’éventuelles difficultés de levées de fonds, les prêts d’amorçage ont été adaptés en supprimant la condition préalable de levée de fonds auprès d’investisseurs et un dispositif « French tech bridge » a été mis en place avec une enveloppe de 160 M€ pour assurer un relais de quelques mois. Globalement le marché du capital-risque a bien résisté : les levées de capitaux se sont maintenues à un niveau élevé au 1er semestre 2020, en léger repli de 7 % comparé au premier semestre 201969 et les investissements sont restés à un niveau élevé avec notamment une résistance du capital-innovation. Sur l’ensemble de l’année 2020, les investissements progressent de 7 % par rapport à 2019 atteignant 5,4 Md€, avec une augmentation très nette des opérations de plus de 50 M€ (+89 % en valeur). Cependant, le nombre d’opérations a baissé de 16 % (620 levées de fonds).
 
@@ -682,7 +645,6 @@ Le plan de relance présenté en septembre 2020 a notamment vocation à soutenir
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les plans sectoriels (plan automobile, plan aéronautique, plan secteurs critiques) ont intégré des volets de soutien à l’innovation et aux investissements de modernisation, avec un soutien à la recherche et innovation dans près d’un tiers des projets72. Le soutien aux projets industriels (fonds de 400 M€ dont 150 M€ dès 2020) dans les 148 « territoires d’industrie » a intégré une dimension innovation, tout en étant centré sur l’aide aux projets industriels de relocalisation.
 
@@ -700,7 +662,6 @@ La création de Bpifrance, par la loi du 31 décembre 2012, a permis de réunir 
 
 <!-- p. 41 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 41 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La direction de l’innovation de Bpifrance, transversale aux deux métiers, est chargée de concevoir et d’évaluer les outils d’aide à l’innovation, de gérer des concours et appels à projets nationaux et de piloter des fonds d’investissement direct. Dotée d’un effectif de 128 équivalents temps plein au niveau national, elle comprend notamment 30 experts sectoriels, qui ont été renforcés à partir de 2019 par une direction Deep tech sur l’innovation technologique de rupture (cf. infra). Elle s’appuie sur un réseau de délégations à l’innovation présentes dans chacune des 45 implantations régionales (les délégués et chargés d’affaire innovation représentent 182 équivalents temps plein) pour la gestion des aides transversales à l’innovation : l’essentiel de ces aides bottom up (subventions, avances, prêts) sont décidées au niveau local75 mais ces équipes dédiées à l’innovation n’interviennent pas sur les investissements en fonds propres qui sont gérés au niveau national76.
 
@@ -714,7 +675,6 @@ Un comité innovation, présidé par un membre du conseil d’administration78 e
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Bpifrance, un modèle intégré pour le soutien à l’innovation encore atypique en Europe
 
@@ -736,7 +696,6 @@ Jusqu’en 2020, les entreprises pouvaient avoir comme interlocuteur l’Ademe p
 
 <!-- p. 43 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 43 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À compter de 2021, Bpifrance devient l’opérateur unique du volet structurel du PIA 4, associant en tant que de besoin les autres opérateurs pour solliciter leur expertise, tandis que l’Ademe continuera de jouer le rôle d’opérateur dans le cadre du volet dirigé, dont dépendent notamment le « plan hydrogène » et les actions rattachées aux stratégies d’accélération.
 
@@ -760,7 +719,6 @@ Les premières aides peuvent intervenir dès la création d’une entreprise inn
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 2 : subventions, avances récupérables et prêts Bpifrance au différents stades de maturité d’un projet d’innovation
 
@@ -776,7 +734,6 @@ Les principaux prêts distribués par Bpifrance sont le « prêt d’amorçage82
 
 <!-- p. 45 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 45 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les dépenses de développement, d’industrialisation et de commercialisation de l’innovation peuvent être financées par une avance récupérable, un « prêt innovation R&D » ou encore un « prêt innovation FEI », en particulier pour les dépenses immatérielles83.
 
@@ -784,10 +741,8 @@ Les dépenses de développement, d’industrialisation et de commercialisation d
 
 En 2019, Bpifrance a distribué 1,1 Md€ de subventions, avances récupérables et prêts, un montant relativement stable sur la période 2016-2019.
 
-###### Tableau n° 3 : subventions, avances récupérables et prêts distribués par Bpifrance
-
 <!-- tableau id=p045-t291 pages=45 -->
-Tableau n° 3 : subventions, avances récupérables et prêts distribués par Bpifrance
+- **Titre** : Tableau n° 3 : subventions, avances récupérables et prêts distribués par Bpifrance
 
 | En M€ | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -795,9 +750,9 @@ Tableau n° 3 : subventions, avances récupérables et prêts distribués par Bp
 | Avances récupérables | 177 | 196 | 183 | 169 |
 | Prêts | 569 | 528 | 606 | 610 |
 | Total | 1 063 | 1 063 | 1 089 | 1 066 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Enfin, des dispositifs particuliers ont été mis en place pour encourager la diversité sociale dans l’écosystème des start-ups (concours French tech tremplin84), soutenir des projets de solutions innovantes pour répondre à des besoins sociaux non ou mal satisfaits (avances récupérables et prêts à taux zéro dans le cadre du fonds d’innovation sociale) ou encore pour les entreprises établies dans un département d’outre-mer.
 
@@ -809,7 +764,6 @@ Bpifrance proposent également des aides non financières, sous forme de conseil
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En 2020, Bpifrance a financé plus de 800 diagnostics au profit d’entreprises, dont la moitié de « diagnostics innovation » ciblant plus particulièrement les primo-innovants. Si la mise en œuvre de ces diagnostics n’implique pas d’obligation de suites pour les entreprises bénéficiaires, l’opérateur considère cependant que ces dispositifs atteignent globalement leur cible : à titre d’illustration, les entreprises accompagnées dans le cadre du « diagnostic Europe » ont 2,1 fois plus de chance d’obtenir un financement européen que les autres (17 % de candidats retenus contre 5 % pour l’ensemble des candidatures françaises). Les 204 entreprises accompagnées par Bpifrance dans le cadre du « diagnostic Europe » sur la période 2018-2020 pour un soutien public national total de 2,7 M€ ont obtenu 72 M€ de subventions européennes.
 
@@ -835,12 +789,9 @@ En 2019, Bpifrance a versé 78 M€ à des consortiums dans le cadre de projets 
 
 <!-- p. 47 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 47 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 4 : aides aux projets structurants pour la compétitivité (2016−2019)
 
 <!-- tableau id=p047-t138 pages=47 -->
-Tableau n° 4 : aides aux projets structurants pour la compétitivité (2016−2019)
+- **Titre** : Tableau n° 4 : aides aux projets structurants pour la compétitivité (2016−2019)
 
 | En M€ | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -848,9 +799,9 @@ Tableau n° 4 : aides aux projets structurants pour la compétitivité (2016−2
 | Subventions récupérables | - | 4,9 | 7,8 | 6,2 |
 | Avances récupérables | 36,2 | 32,0 | 30,6 | 45,7 |
 | Total | 62,1 | 58,6 | 64,1 | 77,8 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 b) Les concours d’innovation
 
@@ -864,7 +815,6 @@ Le concours mondial d’innovation trouve quant à lui son origine dans le progr
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Trois exemples de projets lauréats du concours mondial d’innovation
 
@@ -886,7 +836,6 @@ En janvier 2019, Bpifrance a annoncé le lancement d’un « plan deep tech », 
 
 <!-- p. 49 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 49 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La deep tech : de quoi parle-t-on ?
 
@@ -912,7 +861,6 @@ Afin de ne pas fragiliser le bilan de start-ups qui doivent réaliser des invest
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 3 : aides de Bpifrance aux entreprises deep tech
 
@@ -934,7 +882,6 @@ Sur la période 2016-2019, les 15 613 bénéficiaires d’aides à l’innovatio
 
 <!-- p. 51 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 51 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - 50 % ont aussi bénéficié d’une aide fiscale (crédit impôt recherche ou crédit impôt innovation) ou sociale (dispositif « jeunes entreprises innovantes ») ;
 
@@ -944,10 +891,8 @@ Sur la période 2016-2019, les 15 613 bénéficiaires d’aides à l’innovatio
 
 - 1 % ont fait l’objet d’une prise de participations directe de Bpifrance dans le cadre de ses activités d’investissement.
 
-###### Tableau n° 5 : bénéficiaires ayant bénéficié des différentes aides publiques à l’innovation (2016-2019)
-
 <!-- tableau id=p051-t280 pages=51 -->
-Tableau n° 5 : bénéficiaires ayant bénéficié des différentes aides publiques à l’innovation (2016-2019)
+- **Titre** : Tableau n° 5 : bénéficiaires ayant bénéficié des différentes aides publiques à l’innovation (2016-2019)
 
 | Intitulé de l'aide | Nombre de bénéficiaires | Proportion des bénéficiaires | Montant des aides (en M€) | Part dans le montant total des aides | Montant moyen (en €) |
 | --- | --- | --- | --- | --- | --- |
@@ -957,9 +902,9 @@ Tableau n° 5 : bénéficiaires ayant bénéficié des différentes aides publiq
 | Aides Ademe | 446 | 3 % | 501 | 4 % | 1 123 193 |
 | BPI Investissement | 160 | 1 % | 819 | 6 % | 5 119 140 |
 | Total |  |  | 14 281 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe Lecture : Sur les 15 613 bénéficiaires d’aides à l’innovation versées par Bpifrance, 446 soit 3 % ont aussi touché une aide de l’Ademe, pour un montant total de 501 M€ soit 4 % des 14 Md€ d’aides publiques cumulées. Ces aides Ademe étaient d’un montant moyen de 1 123 193 € par bénéficiaire.
+- **Source** : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe Lecture : Sur les 15 613 bénéficiaires d’aides à l’innovation versées par Bpifrance, 446 soit 3 % ont aussi touché une aide de l’Ademe, pour un montant total de 501 M€ soit 4 % des 14 Md€ d’aides publiques cumulées. Ces aides Ademe étaient d’un montant moyen de 1 123 193 € par bénéficiaire.
+<!-- /tableau -->
 
 Le montant moyen par bénéficiaire de chacune de ces catégories varie de manière très importante et illustre des modalités d’action différenciées. L’intervention de Bpifrance Investissement sous forme de prises de participations, qui ne concerne que 160 bénéficiaires sur la période soit 1 % du total, s’élève ainsi en moyenne à 5,1 M€, tandis que les aides de Bpifrance sont en moyenne de l’ordre de 300 000 € par bénéficiaire.
 
@@ -967,12 +912,9 @@ Le montant moyen par bénéficiaire de chacune de ces catégories varie de mani�
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 6 : répartition des bénéficiaires selon le nombre de catégories d’aides cumulées avec les aides de Bpifrance (2016-2019)
 
 <!-- tableau id=p052-t151 pages=52 -->
-Tableau n° 6 : répartition des bénéficiaires selon le nombre de catégories d’aides cumulées avec les aides de Bpifrance (2016-2019)
+- **Titre** : Tableau n° 6 : répartition des bénéficiaires selon le nombre de catégories d’aides cumulées avec les aides de Bpifrance (2016-2019)
 
 | Nombre de catégories d’aides cumulées avec les aides de Bpifrance | Nombre de bénéficiaires | Proportion parmi les bénéficiaires qui ont cumulé plusieurs aides |
 | --- | --- | --- |
@@ -980,9 +922,9 @@ Tableau n° 6 : répartition des bénéficiaires selon le nombre de catégories 
 | 2 | 1 840 | 20 % |
 | › 3 | 113 | 1 % |
 | 4 | 2 | 0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe Nota : les aides fiscales et sociales (CIR, CII et JEI) appartiennent à une unique catégorie. Lecture : 1 840 bénéficiaires d’une aide à l’innovation versée par Bpifrance ont aussi bénéficié de deux autres catégories d’aides publiques, soit 20 % des bénéficiaires qui ont cumulé plusieurs aides.
+- **Source** : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe Nota : les aides fiscales et sociales (CIR, CII et JEI) appartiennent à une unique catégorie. Lecture : 1 840 bénéficiaires d’une aide à l’innovation versée par Bpifrance ont aussi bénéficié de deux autres catégories d’aides publiques, soit 20 % des bénéficiaires qui ont cumulé plusieurs aides.
+<!-- /tableau -->
 
 Le recours à plusieurs types d’aides est toutefois à relativiser : parmi les bénéficiaires qui cumulent les dispositifs, 78 % ne bénéficient que d’une des quatre catégories d’aides listées ci-dessus en complément des aides de Bpifrance. Sur la période, seuls deux bénéficiaires ont cumulé l’ensemble des catégories d’aides analysées (tableau n° 6).
 
@@ -994,7 +936,6 @@ Les aides fiscales et sociales sont donc les plus sollicitées par des bénéfic
 
 <!-- p. 53 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 53 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 5 : cumul des aides BPI et des aides fiscales et sociales (en nombre de bénéficiaires)
 
@@ -1006,10 +947,8 @@ Sur les 717 opérateurs soutenus par l’Ademe sur la période 2016-2019 (dans l
 
 42 % des entreprises ne sollicitent ou n’obtiennent que les seules aides de Bpifrance. Quand il y a cumul d’aides publiques, celui-ci concerne essentiellement les aides Bpifrance et les dispositifs fiscaux (38% des bénéficiaires et 50% du montant des aides ; tableau n° 7).
 
-###### Tableau n° 7 : montant des aides et nombre de bénéficiaires des trois principaux modes de soutien financier (2016-2019)
-
 <!-- tableau id=p053-t568 pages=53 -->
-Tableau n° 7 : montant des aides et nombre de bénéficiaires des trois principaux modes de soutien financier (2016-2019)
+- **Titre** : Tableau n° 7 : montant des aides et nombre de bénéficiaires des trois principaux modes de soutien financier (2016-2019)
 
 | Profil financier | Nombre de bénéficiaires | Part dans le total des bénéficiaires | Montant des aides (en M€) | Part dans le total des aides | Montant moyen des aides (en €) |
 | --- | --- | --- | --- | --- | --- |
@@ -1017,13 +956,12 @@ Tableau n° 7 : montant des aides et nombre de bénéficiaires des trois princip
 | Aides Bpifrance et aides fiscales/sociales | 5 930 | 38 % | 7 108 | 50 % | 1 198 619 |
 | Aide Bpifrance, aides fiscales/sociales et aides régionales | 1 477 | 9 % | 2 481 | 17 % | 1 679 762 |
 | Total | 14 013 | 90 % | 10 641 | 75 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe Nota : les aides Bpifrance ne comprennent pas les prises de participations de Bpifrance Investissement.
+- **Source** : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe Nota : les aides Bpifrance ne comprennent pas les prises de participations de Bpifrance Investissement.
+<!-- /tableau -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 a) Les entreprises ou projets ayant bénéficié des seules aides de Bpifrance sur la période
 
@@ -1041,7 +979,6 @@ Les aides fiscales et sociales représentent 70 % des 7,1 Md€ d’aides dont o
 
 <!-- p. 55 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 55 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 c) Le troisième profil concerne les entreprises et projets ayant bénéficié d’aides
 
@@ -1061,14 +998,11 @@ Source : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe Not
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les interventions de Bpifrance Investissement et l’exonération JEI sont relativement concentrées (comme l’indique la proximité de la médiane et de la moyenne) et concernent des bénéficiaires relativement récents. À l’opposé, les aides régionales et de l’Ademe arrivent généralement plus tard et touchent un public plus varié en termes d’ancienneté.
 
-###### Tableau n° 8 : ancienneté médiane et moyenne des bénéficiaires par type d’aides
-
 <!-- tableau id=p056-t212 pages=56 -->
-Tableau n° 8 : ancienneté médiane et moyenne des bénéficiaires par type d’aides
+- **Titre** : Tableau n° 8 : ancienneté médiane et moyenne des bénéficiaires par type d’aides
 
 | Type d’aide | Ancienneté moyenne | Ancienneté médiane |
 | --- | --- | --- |
@@ -1080,9 +1014,9 @@ Tableau n° 8 : ancienneté médiane et moyenne des bénéficiaires par type d�
 | Crédit d’impôt recherche | 11 | 6 |
 | Aides ADEME | 17 | 8 |
 | Aides régionales | 14 | 8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe
+- **Source** : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe
+<!-- /tableau -->
 
 La nature des aides utilisées varie en fonction de leur chronologie :
 
@@ -1106,7 +1040,6 @@ Alors que Bpifrance versait des aides à environ 6 500 bénéficiaires chaque an
 
 <!-- p. 57 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 57 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au total, Bpifrance a distribué 1,44 Md€ d’aides en 2020 contre 1,17 Md€ en 2018 et 2019,
 
@@ -1130,7 +1063,6 @@ Les écarts sont plus marqués à l’échelle départementale. Au sein de la r�
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Hors Île-de-France, les aides de Bpifrance sont relativement concentrées sur un nombre réduit de départements urbains : trois départements101 concentrent ainsi le quart (24 %) du montant total des aides versées par Bpifrance hors Île-de-France alors qu’ils ne représentent que 15 % des créations d’entreprises et 11 % de l’emploi salarié.
 
@@ -1146,7 +1078,6 @@ La répartition en nombre de bénéficiaires est proche de celle en montants : a
 
 <!-- p. 59 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 59 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 2 : répartition des bénéficiaires des aides à l’innovation de Bpifrance (2016−2019)
 
@@ -1162,7 +1093,6 @@ Les écarts observés pour les aides de Bpifrance sont accentués lorsque sont c
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À l’exception de la région francilienne, la répartition régionale des aides publiques examinées est relativement conforme à l’activité économique, hormis pour les régions Auvergne-Rhône-Alpes et Occitanie qui sont nettement plus bénéficiaires que ce que leur poids dans le PIB pourrait laisser escompter.
 
@@ -1176,7 +1106,6 @@ Source : Cour des comptes d’après données Bpifrance, DGFiP, Acoss, Ademe et 
 
 <!-- p. 61 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 61 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 3 : répartition de l’ensemble des aides à l’innovation, en Île-de-France et dans les autres départements (2016-2019)
 
@@ -1194,7 +1123,6 @@ La concentration des aides participe par ailleurs au développement de clusters 
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le comité de surveillance du PIA a constaté110 que l’absence de prise en compte d’une dimension territoriale « a conduit à renforcer les effets d’agglomération en concentrant ses fonds sur les territoires les mieux dotés en capital scientifique et technologique » et notamment « renforcé les écarts de potentiel scientifique entre régions au profit de l’Île-de-France » qui accueille sept fois plus de chercheurs que la moyenne des régions et a reçu des montants en faveur de l’excellence scientifique 10 fois supérieurs à la moyenne. Le comité note que « les investissements d’avenir réalisés en région sont concentrés sur les métropoles régionales et ne conduisent pas à aménager leurs territoires. Bien au contraire, ils contribuent dans leur ensemble à accroître les disparités territoriales à l’intérieur des régions selon les mêmes mécanismes que ceux qui sont à l’œuvre au niveau national avec la région Île-de-France. »
 
@@ -1212,7 +1140,6 @@ La répartition territoriale des aides, que les données actuelles ne permettent
 
 <!-- p. 63 -->
 <!-- entete-page: DES MOYENS FORTEMENT ACCRUS, UN RÔLE PIVOT DE BPIFRANCE 63 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATION ___________________
 
@@ -1231,7 +1158,6 @@ En vue d’améliorer la lisibilité des moyens financiers consacrés à cette p
 \1. substituer au fonds pour l’innovation et l’industrie un dispositif de soutien à l’innovation inclus dans le budget général (DB, DGE, SGPI) (recommandation réitérée).
 
 <!-- p. 65 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -1247,7 +1173,6 @@ La position de la France dans les baromètres internationaux sur l’innovation 
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Une amélioration relative de la situation française
 
@@ -1267,7 +1192,6 @@ Au sein d’une Union européenne qui a consolidé ses performances en matière 
 
 <!-- p. 67 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 67 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 10 : position de la France sur l’innovation par rapport à l’UE
 
@@ -1281,7 +1205,6 @@ Nonobstant les limites de ces baromètres et des indicateurs retenus, les classe
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La position de la France – un peu au-dessus de la moyenne européenne – doit être mise en regard des progrès des pays hors Union européenne : si les performances européennes progressent de près de neuf points depuis 2012, c’est à un rythme moins rapide que celui de ses principaux compétiteurs. La Suisse est en tête des innovateurs au sein de la région européenne et plusieurs pays devancent l’Union européenne : la Corée du sud, le Canada, l’Australie et le Japon, alors que les États-Unis et la Chine sont encore derrière en 2019. Entre 2012 et 2019, les écarts se creusent avec les quatre pays qui devancent l’Union européenne et l’avance sur les États-Unis et surtout la Chine fond. La Chine progresse plus rapidement que l’Union européenne depuis 2012 et elle devrait dépasser les États-Unis dans les prochaines années selon les estimations du dernier baromètre de la Commission européenne.
 
@@ -1297,7 +1220,6 @@ Le dispositif d’évaluation des aides publiques à l’innovation a été renf
 
 <!-- p. 69 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 69 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’étude réalisée par Roland Berger sur l’impact des aides de Bpifrance
 
@@ -1321,12 +1243,9 @@ Un sondage réalisé auprès de 1080 entreprises représentatives des structures
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 9 : dispositifs (montants et bénéficiaires) évalués
 
 <!-- tableau id=p070-t138 pages=70 -->
-Tableau n° 9 : dispositifs (montants et bénéficiaires) évalués
+- **Titre** : Tableau n° 9 : dispositifs (montants et bénéficiaires) évalués
 
 |  | Montant approximatif d’aide annuel (en M€) | Nombre approximatif de bénéficiaires par an |
 | --- | --- | --- |
@@ -1337,9 +1256,9 @@ Tableau n° 9 : dispositifs (montants et bénéficiaires) évalués
 | JEI | 180 | 20 |
 | Total des dispositifs évalués | 1 330 | 4 840 |
 | Total des aides du régime 40391 | 1 500 | 8 000 |
-<!-- /tableau -->
 
-Source : Rapport final d’évaluation des aides du régime cadre d’aide d’État 40391 – octobre 2020.
+- **Source** : Rapport final d’évaluation des aides du régime cadre d’aide d’État 40391 – octobre 2020.
+<!-- /tableau -->
 
 Le rapport conclut à un effet positif de ces aides sur la dépense ou l’emploi de R&D des entreprises, sans effet d’aubaine au sens où l’aide publique ne se substitue pas à la dépense de R&D privée : les aides aux projets de R&D ont un effet positif sur la dépense privée à partir de la troisième année et les aides à l’innovation de Bpifrance au bout de deux ans116 avec en outre un effet positif sur les emplois de R&D à l’horizon de 3 ans (+10 % sur le nombre d’ingénieurs et techniciens).
 
@@ -1353,7 +1272,6 @@ Si ces aides contribuent à l’effort de R&D, leurs effets sur l’innovation s
 
 <!-- p. 71 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 71 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces effets mesurés sur une partie des aides directes et indirectes (JEI) sont convergents avec les évaluations réalisées des crédits d’impôt et des pôles de compétitivité. L’évaluation du CIR par la Cnepi confirme l’effet d’additionnalité avec un effet d’entraînement sur la dépense privée de R&D et une hausse des brevets déposés de 5 % pour les entreprises. L’évaluation du CII119 a montré que l’emploi et le chiffre d’affaires des PME bénéficiaires augmentent plus rapidement, cet écart étant plus significatif à partir de 2016 soit trois ans après le démarrage du dispositif ; les PME bénéficiaires ont plus de probabilité de déposer un brevet et créent plus de nouveaux produits que les autres dans l’industrie.
 
@@ -1365,7 +1283,6 @@ Les évaluations réalisées par l’OCDE apportent des éclairages complémenta
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OCDE conclut à un effet d’entraînement analogue entre les incitations fiscales et les dispositifs publics de soutien direct à la R&D (1,4) et à une complémentarité entre les dispositifs de soutien directs et indirects. Les mesures de soutien direct apparaissent plus adaptées pour développer la recherche, les projets risqués ou ayant des externalités positives importantes alors que les incitations fiscales sont principalement associées à un niveau plus élevé de développement expérimental et pour des projets proches du marché. L’OCDE conclut que le « policy mix » entre incitations fiscales et aides directes n’est pas toujours optimal et que la priorité donnée dans la dernière décennie aux aides indirectes pourrait être reconsidérée dans le contexte actuel, lorsqu’il s’agit d’orienter l’innovation vers des besoins sociétaux plus larges et d’inciter à l’investissement dans la connaissance à l’interface entre la recherche fondamentale et les développements de produits. L’organisation va poursuivre avec les États membres les travaux d’analyse comparée des politiques d’innovation et des différents leviers pour mieux comprendre leurs effets et guider les choix de politique publique.
 
@@ -1379,7 +1296,6 @@ Les impacts macro-économiques des aides aux entreprises sur les finances publiq
 
 <!-- p. 73 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 73 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les analyses sur le montant efficient des aides, compte tenu du risque de substitution à partir d’un certain seuil, et sur le caractère approprié de chaque instrument doivent être poursuivies. Il manque ainsi une analyse comparée des dispositifs de soutien à l’innovation pour identifier les mécanismes plus ou moins efficaces : l’étude transversale du rapport d’octobre 2020 a bien mesuré l’effet du recours commun aux dispositifs d’aide et au CIR mais n’a pas comparé les différents instruments pour juger des plus pertinents aux différents stades de l’innovation. La comparaison s’est limitée aux effets multiplicateurs sur la dépense privée de R&D et entre le CIR d’une part et les 20 aides évaluées d’autre part sans analyser les différents dispositifs, qui ont des publics et finalités distincts, et leurs interactions.
 
@@ -1397,7 +1313,6 @@ Ce niveau comparativement limité s’explique en partie par la répartition sec
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 12 : effort de R&D observé dans l’industrie et effort de R&D simulé à part de l’industrie dans l’économie inchangée (2001-2017)
 
@@ -1413,7 +1328,6 @@ Source : GII 2020
 
 <!-- p. 75 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 75 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le niveau des dépenses en innovation hors R&D130, qui recouvrent l’investissement en équipement et machine ou l’acquisition de brevets et licences, donne une image moins favorable de la diffusion des innovations, d’une nouvelle technologie ou des idées : même s’il peut y avoir un effet de classement entre les catégories R&D, la part de ces dépenses apparaît relativement faible en France, notamment par rapport à la Suisse, l’Allemagne et le Royaume-Uni.
 
@@ -1431,7 +1345,6 @@ Source : EIS 2020 – indice par rapport à l’UE à 27 sur la part des salari�
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - Pour certaines entreprises, des difficultés persistantes pour innover
 
@@ -1451,7 +1364,6 @@ Alors que 14 % des entreprises innovantes employant plus de 250 salariés décla
 
 <!-- p. 77 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 77 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 17 : obstacles à l’innovation déclarés importants par les sociétés innovantes, par tranche d’effectif
 
@@ -1461,22 +1373,19 @@ b) Des aides de Bpifrance qui profitent davantage aux start-ups technologiques
 
 Sur la période 2016-2019, Bpifrance a versé plus de 4,6 Md€ d’aides à l’innovation au profit de 15 613 bénéficiaires constitués pour l’essentiel d’entreprises et, dans une moindre mesure, d’organismes publics, en particulier universitaires et de recherche. Le montant et le nombre de bénéficiaires est relativement stable sur la période.
 
-###### Tableau n° 10 : montant des aides à l’innovation versées par Bpifrance et nombre de bénéficiaires (2016-2019)
-
 <!-- tableau id=p077-t631 pages=77 -->
-Tableau n° 10 : montant des aides à l’innovation versées par Bpifrance et nombre de bénéficiaires (2016-2019)
+- **Titre** : Tableau n° 10 : montant des aides à l’innovation versées par Bpifrance et nombre de bénéficiaires (2016-2019)
 
 |  | 2016 | 2017 | 2018 | 2019 | Total 2016-2019 |
 | --- | --- | --- | --- | --- | --- |
 | Montants d’aides versés (en M€) | 1 142 | 1 146 | 1 178 | 1 171 | 4 638 |
 | Nombre de bénéficiaires | 6 350 | 6 503 | 6 692 | 6 524 | 15 613 |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Des aides concentrées sur les petites entreprises et les huit premières années
 
@@ -1488,10 +1397,8 @@ Source : Bpifrance
 
 Plus nombreuses, les petites entreprises bénéficient d’un montant moyen d’aide inférieur : le montant moyen progresse de manière relativement linéaire d’environ 122 000 € pour un bénéficiaire employant une ou deux personnes à plus de 1,2 M€ pour les opérateurs comptant plus de 500 employés. Les 2 % des bénéficiaires employant plus de 500 personnes ont ainsi perçu 8 % du total des aides.
 
-###### Tableau n° 11 : montant des aides à l’innovation versées par Bpifrance par taille d’entreprises (2016-2019)
-
 <!-- tableau id=p078-t525 pages=78 -->
-Tableau n° 11 : montant des aides à l’innovation versées par Bpifrance par taille d’entreprises (2016-2019)
+- **Titre** : Tableau n° 11 : montant des aides à l’innovation versées par Bpifrance par taille d’entreprises (2016-2019)
 
 | Tranche d’effectifs | Nombre de bénéficiaires | Part dans le total des bénéficiaires | Montant des aides versées | Part dans le montant total des aides | Montant moyen d’aide |
 | --- | --- | --- | --- | --- | --- |
@@ -1509,7 +1416,6 @@ Nota : les calculs sont réalisés sur la base des 9 885 bénéficiaires dont le
 
 <!-- p. 79 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 79 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La moitié des aides versées sur la période 2016-2019 a bénéficié à des entreprises créées depuis moins de huit ans et l’ancienneté d’un quart des entreprises soutenues ne dépassait pas trois ans.
 
@@ -1521,10 +1427,8 @@ Source : Bpifrance
 
 Cette concentration des aides sur les entreprises de taille réduite et relativement récentes s’explique notamment par les conditions appliquées à certains dispositifs, dont le bénéfice est réservé aux TPE et aux PME mais aussi aux entreprises récemment créées.
 
-###### Tableau n° 12 : conditions de taille et d’ancienneté des principales aides à l’innovation
-
 <!-- tableau id=p079-t524 pages=79 -->
-Tableau n° 12 : conditions de taille et d’ancienneté des principales aides à l’innovation
+- **Titre** : Tableau n° 12 : conditions de taille et d’ancienneté des principales aides à l’innovation
 
 | Dispositif | TPE | PME | ETI | Ancienneté maximale (en années) |
 | --- | --- | --- | --- | --- |
@@ -1540,13 +1444,12 @@ Tableau n° 12 : conditions de taille et d’ancienneté des principales aides �
 | Aide pour le développement de l'innovation | X | X | X |  |
 | Aide aux projets collaboratifs des pôles de compétitivité | X | X | X |  |
 | Aide aux projets de recherche et développement structurants pour la compétitivité | X | X | X |  |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Des aides bénéficiant surtout aux secteurs technologiques
 
@@ -1562,12 +1465,9 @@ La moitié (51 %) du montant total va à neuf sous-secteurs essentiellement tour
 
 <!-- p. 81 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 81 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 13 : principaux bénéficiaires par sous-secteurs d’activité (montant d’aides et nombre de bénéficiaires sur la période 2016-2019)
 
 <!-- tableau id=p081-t151 pages=81 -->
-Tableau n° 13 : principaux bénéficiaires par sous-secteurs d’activité (montant d’aides et nombre de bénéficiaires sur la période 2016-2019)
+- **Titre** : Tableau n° 13 : principaux bénéficiaires par sous-secteurs d’activité (montant d’aides et nombre de bénéficiaires sur la période 2016-2019)
 
 | Sous-secteur d’activité | Montant des aides (en M€) | Part du montant total des aides | Nombre de bénéficiaires | Part du nombre de bénéficiaires |
 | --- | --- | --- | --- | --- |
@@ -1581,9 +1481,9 @@ Tableau n° 13 : principaux bénéficiaires par sous-secteurs d’activité (mon
 | Conseil pour les affaires et autres conseils de gestion | 124 | 3 % | 605 | 4 % |
 | Activités spécialisées, scientifiques et techniques diverses | 114 | 2 % | 404 | 3 % |
 | Total | 2 377 | 51 % | 7 226 | 46 % |
-<!-- /tableau -->
 
-Source : Bpifrance
+- **Source** : Bpifrance
+<!-- /tableau -->
 
 Cette priorité donnée aux entreprises récemment créées est assumée par la DGE car ce sont celles qui connaissent le plus de difficultés alors qu’elles ont un rôle important dans la création de nouveaux emplois. Bpifrance considère aussi que les secteurs concernés sont les plus susceptibles d’innover.
 
@@ -1595,21 +1495,18 @@ Sous l’impulsion des fonds de Bpifrance notamment133, le marché du capital-ri
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 14 : continuum de financement des jeunes entreprises
 
 <!-- tableau id=p082-t268 pages=82 -->
-Tableau n° 14 : continuum de financement des jeunes entreprises
+- **Titre** : Tableau n° 14 : continuum de financement des jeunes entreprises
 
 | Stade de développement | Incubation | Amorçage | Démarrage | Croissance | Sortie |
 | --- | --- | --- | --- | --- | --- |
 | Origine des fonds | Entourage des entrepreneurs (love money), concours, prêts d’honneur | Business angels, puissance publique (aides), mécanismes d’appels à l’épargne privée (crowdfunding, fonds d’amorçage) | Sociétés de capital-risque early stage | Sociétés de capital-risque late stage |  |
 | › Tour de table | Pre-Seed | Seed round | Séries A et B | Série C et au-delà |  |
 | ›› Montant moyen investi | 20 k€-50 k€ | 50 k€-500 k€ | 500 k€-3 M€ | 3 M€-10 M€ pour les Séries C et D | 10 M€-100 M€ au-delà de la Série D (On parle de « Growth equity » pour les tickets supérieurs à 100 M€) |
-<!-- /tableau -->
 
-Source : conseil d’analyse économique (2016)
+- **Source** : conseil d’analyse économique (2016)
+<!-- /tableau -->
 
 Une étude récente de la Commission européenne montre que la France enregistre des résultats globalement supérieurs à la moyenne de l’Union européenne sur les investissements en capital-risque en part de PIB pendant les phases de démarrage et de croissance mais affichait un retard en ce qui concerne les investissements lors de la phase d’amorçage des start-ups.
 
@@ -1617,7 +1514,6 @@ Une étude récente de la Commission européenne montre que la France enregistre
 
 <!-- p. 83 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 83 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 21 : conditions-cadres des entreprises en forte croissance en France
 
@@ -1631,7 +1527,6 @@ La faiblesse du financement en France sur le late stage et les phases de croissa
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Surtout, le capital-risque européen demeure sensiblement moins développé que le capital-risque américain140 à tous les niveaux, depuis l’incubation jusqu’à la phase de croissance, et plus particulièrement sur ce segment du late stage, avec des montants médians significativement plus élevés outre-Atlantique et des opérations beaucoup plus nombreuses. Les jeunes pousses innovantes sont alors tentées, à des phases clef de leur croissance, de se tourner vers des financements hors Union européenne, ce qui présente des risques de souveraineté ou fait perdre des retombées économiques après des investissements publics parfois importants sur la recherche et le développement.
 
@@ -1649,12 +1544,9 @@ Alors que la collaboration entre les PME innovantes est plutôt supérieure à l
 
 <!-- p. 85 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 85 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 15 : indicateurs de synergie public/privé sur l’innovation
 
 <!-- tableau id=p085-t138 pages=85 -->
-Tableau n° 15 : indicateurs de synergie public/privé sur l’innovation
+- **Titre** : Tableau n° 15 : indicateurs de synergie public/privé sur l’innovation
 
 | Rang mondial | Synergies sur l'innovation | Collaboration entre recherche académique et industrielle | Stade de développement des pôles d'innovation |
 | --- | --- | --- | --- |
@@ -1668,9 +1560,9 @@ Tableau n° 15 : indicateurs de synergie public/privé sur l’innovation
 | Allemagne | 13 | 8 | 3 |
 | Royaume-Uni | 14 | 11 | 14 |
 | France | 24 | 26 | 23 |
-<!-- /tableau -->
 
-Source : GII 2020
+- **Source** : GII 2020
+<!-- /tableau -->
 
 Des enquêtes plus ciblées sur les transferts de technologie ont pu relever les délais importants de négociation des contrats de partenariats (cf. enquête de France Biotech dans le secteur de la santé montrant un délai de 17,5 mois pour aboutir à la signature d’un accord avec un organisme de transfert de technologie et 12 semaines pour la signature du contrat).
 
@@ -1682,7 +1574,6 @@ C’est au travers de projets concrets d’innovation que l’impulsion au parte
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les Grands Défis : une tentative de vision intégrée de l’innovation
 
@@ -1702,7 +1593,6 @@ La démarche, holistique, tirée par un chef de projet ayant une vision transver
 
 <!-- p. 87 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 87 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un récent rapport de l’association française des entreprises privées (AFEP) sur les enjeux de la recherche privée142 souligne l’intérêt des nombreuses initiatives de partenariat entre recherche publique et entreprises (Instituts Carnot, IRT, ITE, SATT, Cifre…) mais pointe que « ce tissu assez dense de réseaux, chacun avec leurs propres règles, reste peu lisible et surtout complexe, ce qui limite le développement de partenariats nouveaux. » Il appelle à simplifier les réseaux existants en identifiant mieux les pôles majeurs d’expertises mondiaux et à faciliter les partenariats (mandataire unique, standardisation des contrats notamment pour les clauses de propriété intellectuelle). Au Royaume-Uni, les Lambert Toolkit facilitent le transfert d’innovation entre acteurs publics et privés en mettant à disposition des modèles d’accord de collaboration de recherche, de création de consortiums, des guides…L’objectif est d’aider les institutions académiques et leurs partenaires industriels qui souhaitent mettre en place des projets de recherche collaboratifs avec un dispositif simple et opérationnel qui facilite la négociation entre les partenaires, réduit le coût des accords et partage les bonnes pratiques. Diverses démarches sont en cours en France et gagneraient à mettre l’accent sur des outils simples et homogènes. Des « boîtes » à outils des accords de partenariat sont en effet proposées par les instituts Carnot, le réseau Curie, « l’Alliance Aviesan » et depuis octobre 2020 par « l’Alliance PI » de l’Institut national de la propriété industrielle. Un projet de contrat-type pour les biotechnologies produit par le ministère de la recherche en lien avec France Biotech pourrait être étendu à d’autres secteurs en fonction de son impact, notamment sur les délais de négociation. La plateforme « deep tech » en cours de création, incluant des outils pour homogénéiser les pratiques des différents organismes de transfert de technologies (contrats de licences, de prestations…), pourrait être étendue au-delà des segments à forte intensité technologique.
 
@@ -1716,7 +1606,6 @@ Alors que la qualité de son système de recherche est reconnue, les résultats 
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 22 : comparaison sur la propriété intellectuelle
 
@@ -1734,7 +1623,6 @@ L’Asie est en effet devenue un pôle mondial pour l’innovation, au détrimen
 
 <!-- p. 89 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 89 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Plusieurs mesures ont été mises en œuvre pour protéger les innovations françaises : ainsi, la loi PACTE du 22 mai 2019 a contribué à renforcer l’arsenal juridique à la disposition des entreprises.
 
@@ -1766,7 +1654,6 @@ Pour autant, le coût de la protection offerte par la propriété intellectuelle
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’entrée en vigueur très prochaine du brevet unitaire européen devrait constituer une avancée décisive : titre unique valable sur l’ensemble du territoire de l’Union européenne, avec des redevances annuelles de maintien très réduites, il sera accompagné d’une juridiction unifiée, commune aux États membres du brevet unitaire. La Commission européenne a présenté, le 25 novembre 2020, son « plan d’action en faveur de la propriété intellectuelle afin de soutenir la reprise et la résilience dans l’Union européenne »148 qui vise à développer une stratégie européenne globale de promotion de l’utilisation de la PI pour protéger et accompagner l’innovation et met en particulier l’accent sur deux points :
 
@@ -1786,7 +1673,6 @@ Dans ce contexte où des efforts ont d’ores et déjà été entrepris en Franc
 
 <!-- p. 91 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 91 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - Mieux accompagner les entreprises et projets innovants
 
@@ -1804,7 +1690,6 @@ La difficulté d’accès à l’information des chefs d’entreprise et plus g�
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les collectivités territoriales mènent également des actions de proximité, en particulier les régions, le cas échéant via leurs agences régionales d’innovation ou de développement économique, et les métropoles et intercommunalités. Elles s’appuient non seulement sur une bonne visibilité locale mais aussi sur une capacité à agir sur de nombreuses facteurs non-financiers de l’innovation comme l’aménagement, l’organisation des services publics locaux et l’accompagnement dans les démarches administratives.
 
@@ -1826,7 +1711,6 @@ La part des achats auprès d’entreprises innovantes reste cependant stable et 
 
 <!-- p. 93 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 93 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le décret de décembre 2018 sur les expérimentations n’est réellement connu des acheteurs publics que depuis peu, avec la publication par la direction des affaires juridiques d’un « Guide pratique de l’achat public innovant » en mai 2019. L’enquête de l’OECP confirme que ce dispositif est maintenant bien identifié, par 71,6 % des acheteurs publics interrogés. Il est cependant difficile d’assurer un suivi de sa mise en œuvre effective (qui doit être déclarée par les acheteurs, confrontés à la difficulté d’identifier le caractère innovant) : une centaine de procédures expérimentales ont été recensées en juin 2020154. Plus de 40 % des acheteurs déclarent qu’ils n’y auront pas recours mais seule une part très minoritaire indique que le seuil de 100 000 € n’est pas assez élevé.
 
@@ -1838,7 +1722,6 @@ La DAE a ouvert en décembre 2018 le « guichet unique des achats de l’État �
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En 2020, la préparation du plan achat de l’État et de ses opérateurs, qui porte sur 23 Md€ d’achats, a permis de dresser un diagnostic des marges de progrès pour enclencher une mobilisation plus forte et un changement de culture :
 
@@ -1860,7 +1743,6 @@ Si les normes juridiques ne sont pas un des principaux freins à l’innovation 
 
 <!-- p. 95 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 95 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un premier appel à projets, lancé en mai 2018 en amont de la loi Pacte159, a conduit à 128 demandes dont 69 de projets de niveau législatif ; 5 ont été retenus pour faire l’objet d’une expérimentation dans la loi160. Un second appel à projets thématique de niveau législatif sur les mobilités a été ouvert de septembre à mi-décembre 2018, piloté plus directement par le ministère des transports (DGITM) avec l’appui du secrétariat de France Expérimentation, pour nourrir la loi d’orientation sur les mobilités (LOM) : 45 dossiers ont été déposés dans ce cadre avec un focus principal sur le développement de lignes de co-voiturage destinées à compléter l’offre de transport collectif.
 
@@ -1874,7 +1756,6 @@ Un nouvel appel à projets de niveau législatif (France Expérimentation « Pac
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En dehors des appels à projets, le dispositif manque de visibilité avec deux ou trois demandes par mois sur les évolutions réglementaires, pour lesquelles le guichet est ouvert en continu. Le dispositif répond cependant bien à un besoin des très petites entreprises dans le secteur des services, 37 % des demandeurs dans le cadre d’appel à projets Pacte n’ayant pas de salariés et 71 % moins de 10 salariés. En pratique, le guichet France Expérimentation joue aussi un rôle d’orientation pour valider la possibilité de mener un projet sans modification du cadre juridique : dans 30 % des cas, un courrier de l’administration (« rescrit ») permet ainsi de rassurer le porteur de projet sur la faisabilité juridique avec un contact identifié. Le processus, intéressant pour identifier et lever des freins juridiques, s’avère cependant long avec 7-8 mois pour le vote de la loi et des textes d’application et peu adapté aux projets des start-ups.
 
@@ -1894,7 +1775,6 @@ Les métropoles, collectivités dont le statut a été créé en 2010163 et pré
 
 <!-- p. 97 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 97 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’élaboration du SRDEII de la région Grand Est
 
@@ -1916,7 +1796,6 @@ Les fonds régionaux d’innovation (FRI) sont mis en œuvre par Bpifrance dans 
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ainsi que les dotations apportées par la région et les co-financements de l’État. L’instruction des dossiers est réalisée par Bpifrance, qui prend la décision d’accorder une aide en concertation avec la région, par ailleurs associée au suivi des projets et régulièrement informée de la consommation du fonds.
 
@@ -1936,7 +1815,6 @@ Afin de promouvoir une approche stratégique et intégrée de l’innovation dan
 
 <!-- p. 99 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 99 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’objectif porté par la Commission européenne est moins de renforcer les secteurs économiques les plus développés que d’accompagner la diversification de l’activité dans les domaines présentant le plus de potentiels socio-économiques. Les stratégies élaborées par les régions doivent s’inscrire dans le cadre des priorités définies par la Commission européenne dans son programme Europe 2020 pour une croissance intelligente, durable et inclusive.
 
@@ -1954,7 +1832,6 @@ En 2013, le rapport Beylat/Tambourin178 constatait que « le moteur le plus effi
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Conformément à l’évaluation du programme d’investissements d’avenir remise fin 2019 180 qui recommandait de « renforcer la coordination du PIA avec l’action des conseils régionaux pour en renforcer l’impact territorial » afin notamment de « réconcilier excellence et aménagement du territoire », la gouvernance mise en place dans le cadre du PIA 4 va dans le sens d’une meilleure intégration des régions. Celles-ci ont été associées aux réunions techniques pilotées par le SGPI pour définir les paramètres des aides du PIA 4 régionalisé, même si les décisions relèvent toujours d’un conseil interministériel de l’innovation présidé par le Premier ministre et regroupant 11 ministres. Un représentant de Régions de France siège par ailleurs au sein d’un comité de surveillance de 18 membres, dont le rôle est toutefois consultatif et d’évaluation de l’exécution des investissements d’avenir.
 
@@ -1970,7 +1847,6 @@ Une seconde difficulté réside dans la centralisation de certaines procédures 
 
 <!-- p. 101 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 101 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour le volet territorial, les PSPC-régions s’adressent à des projets de moindre ampleur financière dans le cadre d’un cofinancement État-régions. La sélection est effectuée conjointement par Bpifrance et la région qui cofinance. Pour la part financée par l’État, la décision est ensuite prise par le Premier ministre sur avis du SGPI après instruction par Bpifrance et validation par un comité interministériel auquel est associé un représentant de Régions de France.
 
@@ -1994,7 +1870,6 @@ Dans le cadre du lancement de « France relance » à l’été 2020, le rôle d
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le renforcement du rôle central de Bpifrance dans la mise en œuvre du PIA 4 tire en partie les conséquences de la réforme des services économiques de l’État en région qui a été accompagnée d’une réduction de leurs effectifs dont la Cour a montré183 qu’elle avait essentiellement concerné les pôles en charge des entreprises, de l’emploi et de l’économie (pôles « 3E »). La question de leur capacité à animer le dialogue avec les réseaux économiques, les filières et les collectivités territoriales est donc clairement posée par la plupart des interlocuteurs rencontrés par la Cour qui s’interrogent sur le rôle et l’intervention des Direccte dans un processus qui leur échappe de plus en plus.
 
@@ -2012,7 +1887,6 @@ La gouvernance mise en place prévoit par ailleurs que les préfets de départem
 
 <!-- p. 103 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 103 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, il est fait appel aux « sous-préfets à la relance », rattachés au préfet de département ou au préfet de région selon les cas, pour veiller « à la mobilisation des différents services de l’État et partenaires locaux [afin de s’assurer] de la bonne exécution du plan ».
 
@@ -2030,7 +1904,6 @@ L’efficacité de la politique de soutien à l’innovation est accrue par une 
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Mieux articuler la politique française avec les aides européennes
 
@@ -2046,7 +1919,6 @@ L’accompagnement des entreprises vers les dispositifs européens implique d’
 
 <!-- p. 105 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 105 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une meilleure articulation entre les programmes européens et les dispositifs nationaux est également nécessaire pour simplifier les procédures et accroître la lisibilité des soutiens pour les entreprises. La convergence des modalités d’intervention entre l’EIC et le dispositif français offre des opportunités : l’intervention conjointe en subvention et fonds propres de l’EIC s’apparente aux modalités d’action de Bpifrance ; des gestionnaires de programme seront nommés par la Commission européenne pour une période pouvant aller jusqu’à quatre ans sur un modèle proche des directeurs de programme des Grands défis. Un programme « plug-in EIC » (passerelle), expérimenté à partir du second semestre 2021, permettra la labélisation de programmes nationaux de RDI afin de donner aux entreprises accompagnées par l’opérateur national un accès facilité à l’Accélérateur EIC : quatre programmes Bpifrance ont été proposés à la Commission européenne, French Tech Seed, les aides du plan deep tech, le concours I-Nov et le concours I-lab. Cette démarche – qui permet de mieux articuler les actions nationales et européennes en simplifiant l’accès aux entreprises – doit être étendue, notamment pour l’investissement conjoint en fonds propres par l’EIC et Bpifrance afin d’éviter les doubles procédures de due diligence pour les start-ups.
 
@@ -2058,7 +1930,6 @@ Un chantier sur l'accompagnement des entreprises labellisées « seal of excelle
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - Renforcer les écosystèmes d’innovation pour atteindre la taille critique
 
@@ -2078,7 +1949,6 @@ Les communautés de l’EIT ne sont pas toutes au même stade de maturité et n�
 
 <!-- p. 107 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 107 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Il conviendrait de définir une stratégie des partenariats de niveau européen en priorisant les thématiques et filières où la recherche et les entreprises françaises ont le plus d’enjeux et d’intérêt à agir au niveau transnational. Cette stratégie devrait être définie conjointement par la DGE et la DGRI, en s’appuyant sur les compétences de l’association des pôles de compétitivité, le réseau des SATT et les IRT/ITE.
 
@@ -2096,7 +1966,6 @@ Les coopérations en matière d’innovation se développent sur la base de prog
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La France est un des membres fondateurs du réseau inter-gouvernemental Eureka, qui rassemble désormais plus de 45 pays en Europe et dans le monde. Ce réseau, piloté par le secrétariat Eureka basé à Bruxelles, a pour objectif d’accompagner et de financer les projets de R&D collaboratifs des PME, laboratoires de recherche et grandes entreprises, via plusieurs instruments (Eureka Network Projects, Eurostars, Eureka Clusters, Invest Horizon…). Le programme Eurostars est le seul dans lequel la Commission européenne intervient pour apporter un abondement aux aides à l’innovation des États membres. Ce programme est destiné à soutenir tout particulièrement les PME innovantes à fort potentiel de croissance (consacrant au moins 10 % de leur chiffre d’affaires ou de leur effectif à la R&D), engagées dans des projets collaboratifs proches du marché195.
 
@@ -2108,7 +1977,6 @@ Les partenariats institutionnels dans le cadre d’Horizon Europe porteront, com
 
 <!-- p. 109 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 109 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Bpifrance lance, de façon intégrée à Eureka ou indépendamment, des appels à projets collaboratifs avec Vinnova (Suède), le CDTI (Espagne), Accio (Catalogne) ou encore ZIM (Zentrales Innovationsprogramm Mittlestand, programme de financement des PME en Allemagne). Ces coopérations bilatérales visent à promouvoir les partenariats technologiques entre entreprises françaises et étrangères, chaque agence d’innovation étant responsable du financement de l’innovation pour son entreprise domestique, selon ses propres règles nationales. Elles font l’objet d’actions de promotion via des séminaires en ligne, des ateliers thématiques ou des missions d’immersion à l’étranger. De 2015 à 2020, 81 projets ont ainsi été sélectionnés pour un total d’aides de 10,6 M€196, essentiellement dans les secteurs santé, transport, télécommunications, numérique et électronique. Ces appels à projets communs avec des agences à l’innovation mériteraient d’être poursuivis et intégrés dans une stratégie identifiant les cibles prioritaires (secteurs, type de projet ou d’entreprise, pays partenaires) et permettant de prévoir les co-financements et l’articulation avec les programmes nationaux.
 
@@ -2120,7 +1988,6 @@ Source : Bpifrance
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -2138,7 +2005,6 @@ Le nombre des dispositifs de soutien reflète la diversité des situations et la
 
 <!-- p. 111 -->
 <!-- entete-page: DES RÉSULTATS ENCOURAGEANTS, DES EFFORTS À POURSUIVRE 111 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les régions exercent des compétences importantes en matière d’innovation, de développement économique, mais aussi de recherche, d’enseignement supérieur et de formation professionnelle. Elles collaborent étroitement avec Bpifrance, en particulier dans le cadre des fonds régionaux d’innovation, et leur action s’inscrit désormais dans des stratégies régionales de spécialisation intelligence coordonnées à l’échelle européenne.
 
@@ -2162,7 +2028,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \7. poursuivre la simplification des procédures pour les entreprises bénéficiaires d’aides européennes en s’appuyant sur des programmes labellisés des opérateurs nationaux et en appliquant le principe du « dites-le nous une fois » (SGAE, DGE, DGRI) ;
 
@@ -2171,14 +2036,12 @@ En conséquence, la Cour formule les recommandations suivantes :
 \9. faire des partenariats transnationaux un levier stratégique d’innovation en identifiant les projets prioritaires et les moyens d’accompagnement des entreprises candidates (appui, co-financements nationaux) (DGE, DGRI, SGPI, Bpifrance).
 
 <!-- p. 113 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations utilisées
 
 Ademe .............. Agence pour le développement et la maîtrise de l’énergie ANR ................. Agence nationale de la recherche Bpifrance .......... Banque publique d’investissement Cifre ................. Convention industrielle de formation par la recherche CII .................... Crédit d’impôt innovation CIR ................... Crédit d’impôt recherche CMI .................. Concours mondial d’innovation CPME ............... Confédération des petites et moyennes entreprises DB .................... Direction du budget DIRDE.............. Dépense intérieure de recherche et développement DGE ................. Direction générale des entreprises DGT ................. Direction générale du trésor DGRI ................ Direction générale de la recherche et de l’innovation ETI ................... Entreprise de taille intermédiaire FBF ................... Fédération bancaire française FII ..................... Fonds pour l’innovation et l’industrie FNI ................... Fonds national d’innovation FUI ................... Fonds unique interministériel i-Lab ................. Concours national d’aide à la création d’entreprise IRT ................... Institut de recherche technologique ITE ................... Institut de transition énergétique JEI .................... Jeune entreprise innovante ME .................... Microentreprise Medef ............... Mouvement des entreprises de France PIA ................... Programme d’investissements d’avenir PME ................. Petite et moyenne entreprise PSPC ................ Programme structurant pour la compétitivité R&D ................. Recherche et développement RDI ................... Recherche développement et innovation SATT ................ Société d’accélération du transfert de technologies SGPI ................. Secrétariat général pour l’investissement TPE ................... Très petite entreprise U2P ................... Union des entreprises de proximité
 
 <!-- p. 115 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -2194,26 +2057,22 @@ Ademe .............. Agence pour le développement et la maîtrise de l’énerg
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : échanges de courriers
 
 <!-- p. 117 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 117
 
 <!-- p. 119 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 119
 
 <!-- p. 121 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2221,10 +2080,8 @@ ANNEXES
 
 ##### Annexe n° 2 : liste des personnes rencontrées
 
-###### Services du Premier ministre
-
 <!-- tableau id=p121-t168 pages=121 -->
-Services du Premier ministre
+- **Titre** : Services du Premier ministre
 
 |  |  |
 | --- | --- |
@@ -2240,10 +2097,8 @@ Services du Premier ministre
 | › Rémi Lallement | Chef de projet, France Stratégie |
 <!-- /tableau -->
 
-###### Ministère de l’économie, des finances et de la relance
-
 <!-- tableau id=p121-t423 pages=121 -->
-Ministère de l’économie, des finances et de la relance
+- **Titre** : Ministère de l’économie, des finances et de la relance
 
 |  |  |
 | --- | --- |
@@ -2266,22 +2121,17 @@ Ministère de l’économie, des finances et de la relance
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Ministère de l’enseignement supérieur, de la recherche et de l’innovation
 
 <!-- tableau id=p122-t138 pages=122 -->
-Ministère de l’enseignement supérieur, de la recherche et de l’innovation
+- **Titre** : Ministère de l’enseignement supérieur, de la recherche et de l’innovation
 
 | Pierre-Louis Autin | Chef du service de l’innovation, du transfert de technologie et de l’action régionale, DGRI |
 | --- | --- |
 | Estelle Dhont-Peltrault | Chargée de mission, DGRI |
 <!-- /tableau -->
 
-###### Bpifrance
-
 <!-- tableau id=p122-t240 pages=122 -->
-Bpifrance
+- **Titre** : Bpifrance
 
 |  |  |
 | --- | --- |
@@ -2305,10 +2155,8 @@ Bpifrance
 | › Christian Bodin | Président de l’établissement public Bpifrance |
 <!-- /tableau -->
 
-###### Autres opérateurs
-
 <!-- tableau id=p122-t703 pages=122 -->
-Autres opérateurs
+- **Titre** : Autres opérateurs
 
 |  |  |
 | --- | --- |
@@ -2318,7 +2166,6 @@ Autres opérateurs
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2326,10 +2173,8 @@ ANNEXES
 
 Isabelle Sannie Économiste, chargée de l’évaluation ex post, direction exécutive prospective et recherche, Ademe Pascal Faure Directeur général de l’INPI Didier Patry Directeur général de France Brevets
 
-###### Organisations européennes et internationales
-
 <!-- tableau id=p123-t227 pages=123 -->
-Organisations européennes et internationales
+- **Titre** : Organisations européennes et internationales
 
 |  |  |
 | --- | --- |
@@ -2339,10 +2184,8 @@ Organisations européennes et internationales
 | › Gilles Requena | Chief International and Legal Officer, OEB |
 <!-- /tableau -->
 
-###### Régions
-
 <!-- tableau id=p123-t367 pages=123 -->
-Régions
+- **Titre** : Régions
 
 |  |  |
 | --- | --- |
@@ -2357,10 +2200,8 @@ Régions
 | › David Figuier | Chef du service des transitions industrielles, Région Grand-Est |
 <!-- /tableau -->
 
-###### Entreprises et écosystèmes d’innovation
-
 <!-- tableau id=p123-t630 pages=123 -->
-Entreprises et écosystèmes d’innovation
+- **Titre** : Entreprises et écosystèmes d’innovation
 
 |  |  |
 | --- | --- |
@@ -2375,7 +2216,6 @@ Entreprises et écosystèmes d’innovation
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ami Reza Tofighi Vice-président en charge de l’innovation, CPME Jérôme Normand Économiste, en charge de la commission innovation de la CPME Pierre Burban Secrétaire général de l’U2P Jean-Luc Beylat Président du pôle de compétitivité Systematic Paris–Région et de l’Association française des pôles de compétitivité Caroline Dreyer Présidente du réseau des sociétés d’accélération du transfert de technologies, présidente de la SATT Conectus Pierre Dufresne Président de la SATT Toulouse tech transfer, trésorier du réseau des SATT
 
@@ -2386,7 +2226,7 @@ Maya Atig Directrice générale de la Fédération bancaire française David Ver
 ###### Personnes rencontrées lors des déplacements (hors représentants des régions déjà cités)
 
 <!-- tableau id=p124-t562 pages=124 -->
-Lille
+- **Titre** : Lille
 
 |  |  |
 | --- | --- |
@@ -2402,7 +2242,6 @@ Lille
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2422,7 +2261,6 @@ Vivien Duthoit Directeur général adjoint, développement économique et attrac
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 3 : classements internationaux sur l’innovation
 
@@ -2434,10 +2272,8 @@ Le classement de l’Organisation mondiale de la propriété intellectuelle, INS
 
 Les résultats de ces classements diffèrent, illustrant la difficulté à saisir la réalité de l’innovation et traduisant les choix opérés sur les indicateurs. Le GII s’intéressant à l’ensemble des pays, retient plus d’indicateurs généraux non spécifiques à l’innovation sur le contexte institutionnel (stabilité des institutions…), les infrastructures ou l’éducation secondaire qui sont peu discriminants, et donc moins nécessaires, dans la comparaison d’économies développées proches comme dans le classement de la Commission européenne.
 
-###### Comparaison des classements en matière d’innovation de quelques pays
-
 <!-- tableau id=p126-t448 pages=126 -->
-Comparaison des classements en matière d’innovation de quelques pays
+- **Titre** : Comparaison des classements en matière d’innovation de quelques pays
 
 | Classement | European Innovation Scoreboard 2020 › Rang au sein de l’UE | European Innovation Scoreboard 2020 › Rang région Europe et partenaires | European Innovation Scoreboard 2020 › Rang mondial ou évolution | Global Innovation Index › 2019 | Global Innovation Index › 2020 | Global Innovation Index › Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2448,14 +2284,13 @@ Comparaison des classements en matière d’innovation de quelques pays
 | Suisse |  | 1 | stable | 1 | 1 | stable |
 | Corée du Sud | - | - | 1er rang | 11 | 10 | \+ |
 | États-Unis |  |  | 6ème rang | 3 | 3 | stable |
-<!-- /tableau -->
 
-Source: EIS 2020 et GII 2020
+- **Source** : EIS 2020 et GII 2020
+<!-- /tableau -->
 
 La conception de l’innovation et de ses facteurs est également un peu différente : le GII intègre de nombreux indicateurs sur les résultats créatifs (sur internet ou sur l’industrie des médias et du divertissement) là où le classement de la Commission européenne se centre sur l’innovation industrielle et technologique et ses impacts sur les ventes et l’emploi. Ce sont d’ailleurs principalement les indicateurs sur le contexte institutionnel et sur les résultats créatifs qui expliquent la place de la Corée du sud au 10ème rang seulement dans le GII par rapport au 1er rang dans le classement européen qu’elle détient du fait de ses atouts sur les dépenses de R&D privées et la propriété intellectuelle.
 
 <!-- p. 127 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2467,12 +2302,11 @@ Source : EIS 2020 – Indice par rapport à la moyenne de l’Union européenne 
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 4 : évaluation des politiques d’aide à l’innovation
 
 <!-- tableau id=p128-t205 pages=128 -->
-Plusieurs travaux d’évaluation de l’impact des aides à l’innovation ont été réalisés ou sont en cours. Le tableau ci-dessous les recense avec les principaux résultats.
+- **Titre** : Plusieurs travaux d’évaluation de l’impact des aides à l’innovation ont été réalisés ou sont en cours. Le tableau ci-dessous les recense avec les principaux résultats.
 
 | Intitulé de l'aide Opérateur Montant de l'aide | Effets sur la R&D | Autres effets évalués Evaluateur |
 | --- | --- | --- |
@@ -2494,13 +2328,12 @@ Plusieurs travaux d’évaluation de l’impact des aides à l’innovation ont 
 | Au bout de 3 ans : +5 pts de % de CA +2 pts de % de proba. de déposer un Crédit d'Impôt Innovation (CII) DG FiP/Mesri 180 M€/an - Insee brevet Aucun impact sur l'investissement +5 pts de % d'ETP |  |  |
 | Aides individuelles DGA DGA 1450 M€/an Effet additionalité - Berkeley/MIT |  |  |
 
-* Le plan d'évaluation comprend également une évaluation des Instituts de recherche technologique IRT et des Instituts pour la transition technologiques ITE (opérés par l'ANR)
+- **Note** : * Le plan d'évaluation comprend également une évaluation des Instituts de recherche technologique IRT et des Instituts pour la transition technologiques ITE (opérés par l'ANR)
 <!-- /tableau -->
 
 Les évaluations très solides menées dernièrement sur les aides à l’innovation présentent cependant des limites liées aux méthodes, au champ et aux difficultés intrinsèques à mesurer les liens de causalité avec l’innovation sur un temps relativement court :
 
 <!-- p. 129 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2518,7 +2351,6 @@ Ces limites sont clairement identifiées dans le rapport remis à la Commission 
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 5 : de l’ANVAR à Bpifrance
 
@@ -2533,7 +2365,6 @@ Bpifrance, créée par la loi du 31 décembre 2012, est le résultat de ces nomb
 [^197]: 197 Décret n°97-152 du 19 février 1997 relatif à l'organisation et au fonctionnement de l'Agence nationale de valorisation de la recherche.
 
 <!-- p. 131 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2553,7 +2384,6 @@ Cette dynamique est relativement symétrique à l’évolution des montants vers
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 27 : décomposition du montant des aides versées aux bénéficiaires dont l’ancienneté est inférieure ou égale à 10 ans (2016-2019)
 
@@ -2570,7 +2400,6 @@ Tandis que les bénéficiaires dont l’ancienneté dépasse 50 ans ne représen
 Ce phénomène s’explique essentiellement par le financement de projets collaboratifs menés par des consortiums qui mobilisent de grandes entreprises matures ainsi que des acteurs publics de la recherche comme le commissariat à l’énergie atomique et aux énergies alternatives (créé en 1945), l’office national d’études et de recherches aérospatiales (créé en 1946) et des écoles et universités. À la différence des aides individuelles, ces projets collaboratifs sont financés essentiellement par le biais de subventions et d’avances récupérables.
 
 <!-- p. 133 -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2586,6 +2415,5 @@ Tandis que les subventions, accordées notamment dans le cadre des programmes co
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 7 : répartition régionale des aides à l’innovation (2016-2019)

@@ -33,7 +33,6 @@ errata: []
 # POUVOIRS PUBLICS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -372,7 +371,7 @@ La dotation de l’Etat qui est versée au Sénat au titre de sa mission institu
 <!-- entete-page: PLF 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 <!-- tableau id=p025-t139 pages=25 -->
-Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
+- **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
 
 |  | Budget 2010 | Exécuté 2010 | Taux d’exécution | Budget 2011 | Budget 2012 | Variation 2012 / 2011 › en valeur | Variation 2012 / 2011 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -480,7 +479,7 @@ Le projet de budget pour 2012 de la société de programme « La chaîne parleme
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p030-t165 pages=30 -->
-Le tableau suivant récapitule les crédits demandés pour 2012 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2012 par l'Assemblée nationale et le Sénat :
 
 |  | Réalisation 2010 | Dotation 2011 | Dotation 2012 | Variation 2012 / 2011 › en valeur | Variation 2012 / 2011 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -522,10 +521,8 @@ Les crédits exceptionnels portent sur :
 
 1) L’organisation de l’élection présidentielle, pour un montant de 1,733 M€ ; 2) Les dépenses de travaux, dans la poursuite du chantier de rénovation des locaux et des équipements du Conseil constitutionnel, pour 1,215 M€ (2,65 M€ en 2011).
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2012 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p034-t487 pages=34 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2012 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2012 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Total Prévision 2012 |
 | --- | --- | --- | --- | --- |
@@ -547,10 +544,8 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2012 ENTRE LES CINQ ACTIONS
 <!-- p. 38 -->
 <!-- entete-page: 38 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2012 -->
 
-### Prévisions budgétaires pour l’année 2012 : frais de fonctionnement et frais de justice
-
 <!-- tableau id=p038-t150 pages=38 -->
-Prévisions budgétaires pour l’année 2012 : frais de fonctionnement et frais de justice
+- **Titre** : Prévisions budgétaires pour l’année 2012 : frais de fonctionnement et frais de justice
 
 |  | Prévisions |
 | --- | --- |

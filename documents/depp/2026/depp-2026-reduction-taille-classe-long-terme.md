@@ -48,7 +48,6 @@ Pour citer la publication El Bah F., 2026, « Les effets à long terme de la ré
 e-ISSN 2779-3532
 
 <!-- p. 5 -->
-<!-- pied-page: Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 5 -->
 
 # SOMMAIRE
 
@@ -67,7 +66,6 @@ e-ISSN 2779-3532
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 6 Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 -->
 
 ## ↘ Introduction
 
@@ -84,7 +82,6 @@ Pour apprécier les effets de la politique sur les cohortes suivantes (les élè
 [^1]: 1 El Bah F., à paraître, « The Long Reach of Targeted Smaller Classes », Sciences Po Economics Discussion Papers, HAL.
 
 <!-- p. 7 -->
-<!-- pied-page: Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 7 -->
 
 ## ↘ Données
 
@@ -99,7 +96,6 @@ Pour les élèves qui ne restent pas dans le même réseau d’éducation priori
 Les variables d'intérêt sont les scores standardisés en français et en mathématiques (moyenne nulle, écart-type unitaire), ainsi que l'indicateur de confiance des élèves dans leur réussite en sixième, disponible à partir de 2020. L'échantillon final retient un panel d'écoles de CM2 équilibré (ou cylindré), présentes chaque année dans les données entre 2017 et 2024, afin de garantir la comparabilité des effets d'une cohorte à l'autre. Le nombre d'écoles de CM2 retenues pour l’analyse passe ainsi de 40 112 à 29 6452, une perte d’observations qui reste nettement moins marquée au niveau des collèges (effectif réduit de 7 270 à 7 219) et des élèves (effectif réduit de 6 384 198 à 6 059 165, soit une perte d'environ 5 %).
 
 <!-- p. 8 -->
-<!-- pied-page: 8 Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 -->
 
 ## ↘ Méthodologie
 
@@ -116,7 +112,6 @@ Cette approche permet de constituer un groupe de comparaison composé d'écoles 
 [^3]: 3 Par exemple, une réforme des programmes scolaires ou une modification du contenu des évaluations.
 
 <!-- p. 9 -->
-<!-- pied-page: Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 9 -->
 
 ## ↘ Résultats
 
@@ -131,7 +126,6 @@ Lecture : En 2024, l'écart en mathématiques entre les élèves issus d'écoles
 L'effet estimé pour 2022, bien que positif et significatif en spécification principale, ne résiste pas aux tests de robustesse qui confirment en revanche les effets observés pour 2023 et 2024. Pris ensemble, ces résultats rejoignent et prolongent ainsi la conclusion d'El Bah (2026) : pour la première cohorte bénéficiaire, les gains de court terme documentés par Andreu et al. (2021) se sont estompés à l'entrée en sixième en mathématiques. L’analyse des deux cohortes suivantes, à l'inverse, présente des effets croissants et statistiquement significatifs sur le score en mathématiques à l’entrée en 6e grâce à l’exposition à la politique de réduction de la taille de classe en REP+ en CP et CE1.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 -->
 
 La même analyse, menée en comparant cette fois les élèves issus d’écoles REP à ceux issus d’écoles hors EP, corrobore la croissance des effets de la réforme d’une cohorte à l’autre (Figure 2). Les écoles REP ayant bénéficié de la politique de réduction de la taille de classe un an après les écoles REP+, seules les deux premières cohortes bénéficiaires sont observées ici, c’est-à-dire celles entrées en sixième en 2023 et 2024. L'effet estimé passe de 0,015 écart-type en 2023 (p < 0,05) à 0,032 écart-type en 2024 (p < 0,01), suivant la même trajectoire ascendante d'une cohorte à l'autre. FIGURE 2 •  Évolution de l'écart en mathématiques à l’entrée en 6e entre les élèves issus des écoles REP et ceux issus des écoles hors EP
 
@@ -142,14 +136,12 @@ Lecture : En 2024, l'écart en mathématiques entre les élèves issus d'écoles
 La Figure 3 montre les estimations de l'event study pour le score de français à l’entrée au collège. Contrairement aux observations sur le score en mathématiques, l'écart entre les deux groupes d'écoles n'est pas nul avant la réforme pour la comparaison REP+ / hors EP : il est négatif et statistiquement significatif en 2017, et à nouveau, dans une moindre mesure, en 2019, ce qui remet en cause l’hypothèse de tendances parallèles pour cette comparaison. Pour la période post-réforme, les estimations restent faibles sur l'ensemble des trois cohortes : aucun effet détectable en 2022, un effet faible mais statistiquement significatif de 0,017 écart-type en 2023 (p < 0,05), et un effet de 0,013 écart-type en 2024, qui n’est pas statistiquement significatif.
 
 <!-- p. 11 -->
-<!-- pied-page: Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 11 -->
 
 #### FIGURE 3 • Évolution de l'écart en français à l’entrée en 6e entre les élèves issus des écoles REP+ et ceux issus des écoles hors EP
 
 Lecture : En 2024, l'écart en français entre les élèves issus d'écoles REP+ et ceux issus d'écoles hors éducation prioritaire est supérieur de 0,013 écart-type à celui observé en 2021, année de référence. Note : Coefficients de l'event study estimés par rapport à l'année de référence (2021), pour laquelle l'effet est fixé à 0 par construction. Erreurs-types clustérisées au niveau de l'école de CM2. Intervalles de confiance à 95 % représentés par les barres verticales. Un intervalle de confiance croisant la ligne horizontale à zéro indique que le coefficient correspondant n'est pas statistiquement différent de zéro. La zone violette (entre 2021 et 2022) correspond au passage entre la dernière cohorte d'élèves de 6e issus des écoles REP+ n'ayant pas bénéficié du dédoublement en CP-CE1, et la première cohorte des élèves de 6e en ayant bénéficié. Champ : Élèves des établissements publics et privés sous contrat en France, entrés en 6e entre 2017 et 2024, issus d'écoles de CM2 présentes chaque année sur la période (échantillon équilibré). Source : DEPP, Évaluations nationales de début de 6e, 2017-2024. La même analyse, menée en comparant les scores des élèves issus des écoles REP à ceux des élèves issus des écoles hors EP, paraît davantage valide sur le plan méthodologique car l’hypothèse de tendances parallèles n’est pas rejetée (Figure 4) : les coefficients de la période antérieure à la réforme restent faibles, l’écart le plus marqué étant observé en 2020. Les estimations postérieures à la réforme y restent également faibles et non statistiquement significatives, tant en 2023 (0,008 écart-type) qu'en 2024 (0,006 écart-type). Ces résultats suggèrent que, contrairement aux mathématiques, la réduction de la taille des classes n'a pas d'effet durable sur les acquis en français, y compris pour les cohortes bénéficiaires les plus récentes. Cette absence d'effet sur le score de français à l'entrée au collège pourrait en partie s'expliquer par l'hétérogénéité documentée par Murat et Rocher (2026), qui montrent que la réduction des écarts entre élèves d'éducation prioritaire et élèves hors éducation prioritaire est plus marquée sur certaines compétences en français dès l'élémentaire, et moindre sur d'autres, davantage mobilisées au collège.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 -->
 
 #### FIGURE 4 • Évolution de l'écart en français à l’entrée en 6e entre les élèves issus des écoles REP et ceux issus des écoles hors EP
 
@@ -162,14 +154,12 @@ Au-delà des scores mesurant les acquis à l’entrée au collège, l’étude p
 La Figure 5 présente ces résultats. Aucun effet n'est détectable pour la première cohorte en 2022, mais un effet faible, mais statistiquement significatif, émerge pour les deuxième et troisième cohortes : une hausse de 0,76 point de pourcentage en 2023 (p < 0,05) et de 0,82 point de pourcentage en 2024 (p < 0,05). Ce décalage temporel dans les effets observés fait écho à celui observé pour les mathématiques, et suggère que l'effet de la réforme sur la confiance en soi des élèves se consolide, lui aussi, progressivement, même s’il reste de faible ampleur.
 
 <!-- p. 13 -->
-<!-- pied-page: Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 13 -->
 
 #### FIGURE 5 • Évolution de l'écart de confiance dans la réussite en 6e entre les élèves issus des écoles REP+ et ceux issus des écoles hors EP
 
 Lecture : En 2023, l'écart de confiance dans la réussite entre les élèves issus d'écoles REP+ et ceux issus d'écoles hors éducation prioritaire est supérieur de 0,76 point de pourcentage à celui observé en 2021, année de référence. Note : Coefficients de l'event study estimés à partir de l'indicateur binaire de confiance dans la réussite, par rapport à l'année de référence (2021), pour laquelle l'effet est fixé à 0 par construction. Coefficients exprimés en points de pourcentage. Erreurs-types clustérisées au niveau de l'école de CM2. Intervalles de confiance à 95 % représentés par les barres verticales. Un intervalle de confiance croisant la ligne horizontale à zéro indique que le coefficient correspondant n'est pas statistiquement différent de zéro. Cet indicateur n'étant disponible qu'à partir de 2020, un seul coefficient antérieur à la réforme peut être estimé. La zone violette (entre 2021 et 2022) correspond au passage entre la dernière cohorte d'élèves de 6e issus des écoles REP+ n'ayant pas bénéficié du dédoublement en CP-CE1, et la première cohorte des élèves de 6e en ayant bénéficié. Champ : Élèves des établissements publics et privés sous contrat en France, entrés en 6e entre 2020 et 2024, issus d'écoles de CM2 présentes chaque année sur la période (échantillon équilibré). Source : DEPP, Évaluations nationales de début de 6e, 2020-2024. La Figure 6 présente les résultats relatifs à la comparaison REP vs hors éducation prioritaire. Les écarts y sont plus élevés que pour la comparaison REP+ vs hors EP (1,78 point de pourcentage en 2023, p < 0,01 ; 1,97 point en 2024, p < 0,01), mais les coefficients antérieurs à la réforme, positifs et significatifs (0,7 point en 2020, p < 0,05 ; 0,7 point en 2021, p < 0,05), indiquent une violation des tendances parallèles. L'estimation REP+ reste donc la mesure la plus crédible de l'effet de la réforme sur la confiance en soi des élèves.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 -->
 
 #### FIGURE 6 • Évolution de l'écart de confiance dans la réussite en 6e entre les élèves issus des écoles REP et ceux issus des écoles hors EP
 
@@ -182,7 +172,6 @@ En intégrant de nouvelles cohortes aux analyses d’impact de long terme de la 
 L’effet sur les compétences en mathématiques reste toutefois plus faible que celui documenté par l'évaluation de court terme, qui avait mesuré des gains de 0,12 écart-type en fin de CE1. Comme évoqué dans la section « Données », une partie de cet écart peut s'expliquer par la mobilité des élèves entre le CP et le CM2, qui dilue les groupes de bénéficiaires et de comparaison et atténue mécaniquement les effets estimés. À l’entrée au collège, l'effet réel de la réduction de la taille de classe sur les élèves qui en bénéficient réellement pourrait donc être plus proche des estimations de court terme que ne le suggèrent les résultats rapportés ici, qui constituent une borne inférieure de cet effet.
 
 <!-- p. 15 -->
-<!-- pied-page: Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 15 -->
 
 Ce résultat contraste avec une partie de la littérature, qui documente plutôt un estompement des effets de la réduction de la taille de classe sur les performances des élèves à moyen et long terme (Krueger et Whitmore, 2001 ; Blatchford et al., 2003a, 2003b ; Bressoux et al., 2019). Il pourrait s'expliquer par la nature de cette politique, qui cible spécifiquement les écoles en éducation prioritaire, caractérisées par une forte proportion d'élèves défavorisés. La littérature souligne en effet qu'une réduction de la taille de classe est d'autant plus efficace, et ses effets plus susceptibles de persister, lorsqu'elle cible les élèves qui en bénéficient le plus (Bouguen, Grenet et Gurgand, 2017).
 
@@ -193,7 +182,6 @@ Cette explication par l'adaptation progressive des pratiques rend cependant mal 
 Hippel & Broh, 2004). Dans cette perspective, une intervention centrée sur l'école, comme la réduction de la taille des classes, dispose de davantage de marge pour influencer spécifiquement les résultats en mathématiques, les apprentissages en français étant déjà façonnés de manière substantielle par l'environnement familial, ce qui peut en partie atténuer l'effet d'une intervention se limitant au cadre scolaire. Cet élément peut contribuer à expliquer pourquoi un effet durable apparaît en mathématiques, mais pas en français, à mesure que la réforme s'installe.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 -->
 
 ## ↘ Bibliographie
 
@@ -208,7 +196,6 @@ Murat, F., Rocher, T., 2026, Comment progressent les élèves de l'éducation pr
 Rambachan, A. et Roth, J., 2023, A More Credible Approach to Parallel Trends, Review of Economic Studies, 90(5), p. 2555-2591.
 
 <!-- p. 17 -->
-<!-- pied-page: Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves Document de travail n° 2026-E18 – Série Études, Octobre 2026 17 -->
 
 ### Retrouvez les travaux de la DEPP sur
 

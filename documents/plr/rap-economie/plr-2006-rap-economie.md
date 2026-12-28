@@ -293,10 +293,8 @@ L’exercice 2006 a confirmé la vocation du programme et les objectifs qui lui 
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t254 pages=15 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -318,10 +316,8 @@ L’exercice 2006 a confirmé la vocation du programme et les objectifs qui lui 
 | Totaux y.c. FDC et ADP ouverts | 259 501 093 | 1 038 449 004 | 1 297 950 097 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t591 pages=15 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -351,10 +347,8 @@ L’exercice 2006 a confirmé la vocation du programme et les objectifs qui lui 
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -368,10 +362,8 @@ L’exercice 2006 a confirmé la vocation du programme et les objectifs qui lui 
 | Totaux |  | 255 867 921 | 372 765 612 | 4 623 987 | 635 571 460 | 1 268 828 980 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t512 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -432,10 +424,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 20 -->
 <!-- entete-page: 20 Développement des entreprises Programme n° 134 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -462,10 +452,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p020-t668 pages=20 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -479,10 +467,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p021-t274 pages=21 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,10 +476,8 @@ DÉCRETS DE TRANSFERT
 | 05/12/2006 | 0 | 4 781 | 0 | 4 781 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p021-t381 pages=21 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,10 +485,8 @@ DÉCRETS D’AVANCE
 | 06/12/2006 |  |  |  |  |  | 92 295 103 |  | 60 000 000 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT
-
 <!-- tableau id=p021-t489 pages=21 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -512,10 +494,8 @@ ARRÊTÉS DE REPORT
 | 31/03/2006 |  | 175 706 919 |  | 144 989 903 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p021-t596 pages=21-22 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -552,10 +532,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 22 -->
 <!-- entete-page: 22 Développement des entreprises Programme n° 134 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p022-t377 pages=22 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -571,7 +549,9 @@ Avertissement
 
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p023-t331 pages=23-28 unite="(En millions d’euros)" -->
+<!-- tableau id=p023-t331 pages=23-28 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 100108 | Déduction des pertes en capital subies par les créateurs d’entreprises | 5 | 5 | 5 |
@@ -764,10 +744,9 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- p. 28 -->
 <!-- entete-page: 28 Développement des entreprises Programme n° 134 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p028-t274 pages=28 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p028-t274 pages=28 -->
+- **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
@@ -793,10 +772,8 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p029-t236 pages=29 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -904,10 +881,8 @@ ACTION n° 07 : Développement international de l’économie française
 
 La moyenne des taux de variation de la valeur ajoutée des entreprises de la base Diane de l’INSEE ayant un effectif inférieur à 250 entre 2002 et 2004 est de 20,7%. L’indicateur du taux de variation de la valeur ajoutée augmente sensiblement entre l’exercice 2005 et l’exercice 2006, passant de +45,4% à +58,6%. Cette augmentation semble pouvoir s’expliquer par la montée en puissance du Prêt à la création d’entreprise (PCE) sur la période 2000-2002. Le calcul du taux de variation de la valeur ajoutée est effectué hors PCE, mais les entreprises ayant bénéficié d’un prêt d’accompagnement au PCE garanti apparaissent dans le calcul. Hors prêt d’accompagnement du PCE, l’indicateur 2006 reste au niveau de celui de 2005.
 
-### INDICATEUR 1.2 : Taux de survie à trois ans des entreprises aidées
-
 <!-- tableau id=p033-t220 pages=33 -->
-INDICATEUR 1.2 : Taux de survie à trois ans des entreprises aidées
+- **Titre** : INDICATEUR 1.2 : Taux de survie à trois ans des entreprises aidées
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -925,10 +900,8 @@ Sous réserve des précisions méthodologiques apportées ci-dessus, les résult
 
 ### OBJECTIF n° 2 : Améliorer la qualité et l’efficacité du soutien aux entreprises à l’exportation (du point de vue du citoyen et de l’usager)
 
-### INDICATEUR 2.1 : Nombre d’entreprises clientes des prestations payantes du réseau international du Minéfi et d’UBIFRANCE
-
 <!-- tableau id=p034-t211 pages=34 -->
-INDICATEUR 2.1 : Nombre d’entreprises clientes des prestations payantes du réseau international du Minéfi et d’UBIFRANCE
+- **Titre** : INDICATEUR 2.1 : Nombre d’entreprises clientes des prestations payantes du réseau international du Minéfi et d’UBIFRANCE
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -937,10 +910,8 @@ INDICATEUR 2.1 : Nombre d’entreprises clientes des prestations payantes du ré
 
 Commentaires techniques : Le nombre d’entreprises bénéficiant de prestations payantes (information, opérations collectives, missions personnalisées…) mesure la capacité du dispositif public à accompagner par des prestations à valeur ajoutée les entreprises dans leur démarche de développement à l’international. L’action du programme a été notamment renforcée dans 25 pays jugés prioritaires afin d’accroître le poids de ces marchés dans les exportations françaises, insuffisamment développé en l’état. La cible de résultat traduit la volonté d’accroître le nombre d’entreprises clientes de 10% par an à compter de 2006, contre 5% auparavant. Les résultats enregistrés au 31 décembre 2006 avec 12 984 entreprises dépassent l’objectif de 12 810 défini pour l’année dans le PAP 2007 (l’objectif du PAP 2006 était inférieur à 11 865), soit un taux de progression annuel de 13,9%. Ils mettent en évidence les premiers effets positifs de la réorganisation du réseau. Les résultats sont encore plus éloquents pour les 5 pays pilotes (Etats-Unis, Chine, Inde, Russie, Japon).
 
-### INDICATEUR 2.2 : Niveau de satisfaction des entreprises clientes par rapport aux prestations payantes fournies par le réseau international du MINEFI et UBIFRANCE
-
 <!-- tableau id=p034-t437 pages=34 -->
-INDICATEUR 2.2 : Niveau de satisfaction des entreprises clientes par rapport aux prestations payantes fournies par le réseau international du MINEFI et UBIFRANCE
+- **Titre** : INDICATEUR 2.2 : Niveau de satisfaction des entreprises clientes par rapport aux prestations payantes fournies par le réseau international du MINEFI et UBIFRANCE
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -949,10 +920,8 @@ INDICATEUR 2.2 : Niveau de satisfaction des entreprises clientes par rapport aux
 
 Commentaires techniques : Le taux de satisfaction des entreprises bénéficiant de prestations payantes permet de mesurer la qualité et l’utilité des prestations à valeur ajoutée réalisées par UBIFRANCE et le réseau international du MINEFI. Cet indicateur est essentiel pour adapter l’offre de prestations à la demande et aux besoins des entreprises. Il est au cœur de la démarche qualité qui a conduit à la certification ISO 9001 de l’activité d’appui au développement international des entreprises, renouvelée chaque année depuis 2003. La satisfaction des entreprises utilisatrices d'UBIFRANCE et des Missions Economiques est mesurée par deux types d'enquêtes: Une enquête annuelle réalisée par la SOFRES pour UBIFRANCE et un examen des fiches d’évaluation transmises aux entreprises et élaborées dans le cadre de la certification ISO 9001 renouvelée en 2006. Ces enquêtes permettent de mettre en valeur une satisfaction supérieure à 95% depuis 2004. Cet objectif est atteint en 2006 avec un taux de 96,8% qui a progressé régulièrement au fil des mois.
 
-### INDICATEUR 2.3 : Différence entre la croissance des exportations françaises vers les 25 pays cibles et la croissance totale des ventes françaises à l’étranger
-
 <!-- tableau id=p034-t681 pages=34 -->
-INDICATEUR 2.3 : Différence entre la croissance des exportations françaises vers les 25 pays cibles et la croissance totale des ventes françaises à l’étranger
+- **Titre** : INDICATEUR 2.3 : Différence entre la croissance des exportations françaises vers les 25 pays cibles et la croissance totale des ventes françaises à l’étranger
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -966,10 +935,8 @@ Commentaires techniques : Les valeurs positives de cet indicateur enregistrées 
 
 ### OBJECTIF n° 3 : Contribuer de manière efficiente à une meilleure maîtrise de la consommation d’énergie (du point de vue du citoyen et du contribuable)
 
-### INDICATEUR 3.1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats)
-
 <!-- tableau id=p035-t223 pages=35 -->
-INDICATEUR 3.1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats)
+- **Titre** : INDICATEUR 3.1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1014,10 +981,8 @@ Indicateur 3.1 : la prévision 2006 a été divisée par deux entre le PAP 2006 
 
 ### OBJECTIF n° 4 : Développer l’usage des énergies renouvelables (du point de vue du citoyen)
 
-### INDICATEUR 4.1 : Effet des procédures d’appel d’offre et tarifs réglementés sur la production d’électricité d’origine renouvelable
-
 <!-- tableau id=p036-t659 pages=36 -->
-INDICATEUR 4.1 : Effet des procédures d’appel d’offre et tarifs réglementés sur la production d’électricité d’origine renouvelable
+- **Titre** : INDICATEUR 4.1 : Effet des procédures d’appel d’offre et tarifs réglementés sur la production d’électricité d’origine renouvelable
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,10 +995,8 @@ INDICATEUR 4.1 : Effet des procédures d’appel d’offre et tarifs réglement�
 
 Commentaires techniques : Cet indicateur a été supprimé dans le PAP 2007 du fait de son insuffisante imputabilité à l’action de l’Etat.
 
-### INDICATEUR 4.2 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
-
 <!-- tableau id=p037-t197 pages=37 -->
-INDICATEUR 4.2 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
+- **Titre** : INDICATEUR 4.2 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1063,10 +1026,8 @@ Précision : l’analyse porte uniquement sur l’indicateur 4.2. Sous-indicateu
 
 Sous-indicateur a : les prix de l’énergie ont permis à l’Agence de mobiliser davantage de partenaires et de réaliser des opérations avec une moindre compensation des surcoûts Sous-indicateur b : outre l’effet prix, le résultat s’explique par deux très importants projets cette année (Grenoble et Tarnos en Aquitaine) qui ont par construction un meilleur rapport en ktep. A Tarnos (40), un sécheur à gaz est remplacé par un sécheur bois énergie dans l'usine Reno SA, qui produit 250 000 tonnes d'engrais par an. La chaudière consommera 20 000 tonnes de bois par an. Le projet évite l'émission de 9 400 tonnes de CO2 par an. A Grenoble, il s'agit de transformer une chaufferie appartenant à la Compagnie de chauffage de l'agglomération de Grenoble, qui dessert des logements (l'ensemble des chaufferies de la Compagnie sont interconnectées et desservent environ 85 000 équivalents logements). La chaufferie de la Villeneuve, d'une puissance de 63 MW, consomme depuis 1994 70% de charbon et 30% de bois. Sa transformation permet d'inverser ce rapport et de consommer 70% de bois et 30% de charbon. Sous-indicateur c : Le taux de croissance pour 2006 est une estimation qui tient compte notamment de l’impact du relèvement du taux du crédit d’impôt à 50%. OBJECTIF n° 5 : Développer l’efficience et l’attractivité des formations des écoles du programme (du point de vue du citoyen et du contribuable)
 
-### INDICATEUR 5.1 : Evolution de la productivité des écoles d’ingénieurs
-
 <!-- tableau id=p038-t543 pages=38 -->
-INDICATEUR 5.1 : Evolution de la productivité des écoles d’ingénieurs
+- **Titre** : INDICATEUR 5.1 : Evolution de la productivité des écoles d’ingénieurs
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,10 +1051,8 @@ Commentaires techniques : La productivité de l’année n se calcule en faisant
 
 Commentaires techniques : a) nombre d’élèves diplômés ayant trouvé un emploi à la date de l’enquête « emploi » de l’association des anciens élèves après l’obtention de leur diplôme / nombre de diplômés ayant un emploi ou en cherchant un ; b) et c)  nombre d’anciens élèves et de stagiaires ayant trouvé un emploi dans les six mois suivant l’achèvement de leur cycle de formation initiale ou continue / nombre total d’anciens élèves et de stagiaires formés au cours de la même période.
 
-### INDICATEUR 5.3 : Proportion d’élèves étrangers diplômés dans les écoles d’ingénieurs relevant du programme
-
 <!-- tableau id=p039-t295 pages=39 -->
-INDICATEUR 5.3 : Proportion d’élèves étrangers diplômés dans les écoles d’ingénieurs relevant du programme
+- **Titre** : INDICATEUR 5.3 : Proportion d’élèves étrangers diplômés dans les écoles d’ingénieurs relevant du programme
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1109,10 +1068,8 @@ Les formations supérieures dispensées en France sont une des clés de la futur
 
 La qualité de l’enseignement et de la recherche pratiquée dans les établissements d'enseignement supérieur du programme peut être mesurée indirectement par le taux d’étudiants étrangers (indicateur n° 3). L’accueil d’élèves étrangers contribue directement à la reconnaissance internationale des écoles et à leur intégration progressive parmi les réseaux mondiaux d’excellence. En outre, les entreprises fonctionnent aujourd’hui dans une économie totalement mondialisée et cherchent à recruter de jeunes cadres parfaitement aptes à travailler au sein d’équipes multi-culturelles et à diriger des projets multi-localisés. En 2006, on constate un accroissement de 8% par rapport à 2005 de la part des élèves étrangers dans les écoles. Cette hausse est liée à une intensification des recrutements d’étudiants et enseignants étrangers et au renforcement des partenariats à l’international par la conclusion de multiples accords avec des universités et écoles étrangères de premier plan. OBJECTIF n° 6 :  Répondre aux besoins des entrepreneurs en simplifiant l’environnement administratif des entreprises (du point de vue de l’usager)
 
-### INDICATEUR 6.1 : Complexité administrative ressentie au moment de la création d’entreprise
-
 <!-- tableau id=p040-t381 pages=40 -->
-INDICATEUR 6.1 : Complexité administrative ressentie au moment de la création d’entreprise
+- **Titre** : INDICATEUR 6.1 : Complexité administrative ressentie au moment de la création d’entreprise
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1129,10 +1086,8 @@ Commentaires techniques : Les données qui alimentent cet indicateur sont issues
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p041-t252 pages=41 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1147,7 +1102,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p041-t537 pages=41 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1159,10 +1114,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 42 -->
 <!-- entete-page: 42 Développement des entreprises Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### CONSOMMATION
-
 <!-- tableau id=p042-t131 pages=42 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,10 +1130,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -3 633 172 | -25 487 945 | -29 121 117 | -3 633 172 | -11 926 264 | -15 559 436 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p042-t427 pages=42 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1213,10 +1164,8 @@ La prévision de consommation d’emplois du programme s’élevait en 2006 à 3
 
 - une logique prudentielle des recrutements.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p043-t176 pages=43 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -1237,7 +1186,7 @@ La structure des emplois du programme se caractérise ainsi par une prédominanc
 #### LES SORTIES REALISEES EN 2006
 
 <!-- tableau id=p043-t524 pages=43 -->
-Le PAP 2006 prévoyait 153 sorties. Les mouvements réellement intervenus sont récapitulés ci-dessous.
+- **Titre** : Le PAP 2006 prévoyait 153 sorties. Les mouvements réellement intervenus sont récapitulés ci-dessous.
 
 | ANNÉE 2006 | CATÉGORIE A + › P.A.P. (ETPT) | CATÉGORIE A + › R.A.P. (ETP) | CATÉGORIE A › P.A.P. (ETPT) | CATÉGORIE A › R.A.P. (ETP) | CATÉGORIE B › P.A.P. (ETPT) | CATÉGORIE B › R.A.P. (ETP) | CATÉGORIE C › P.A.P. (ETPT) | CATÉGORIE C › R.A.P. (ETP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1250,7 +1199,7 @@ Toutes catégories confondues, 227 départs sont intervenus en 2006. Les dates m
 #### LES ENTREES REALISEES EN 2006
 
 <!-- tableau id=p043-t691 pages=43 -->
-Le PAP 2006 prévoyait 104 entrées. Les mouvements réellement intervenus sont récapitulés ci-dessous.
+- **Titre** : Le PAP 2006 prévoyait 104 entrées. Les mouvements réellement intervenus sont récapitulés ci-dessous.
 
 | ANNÉE 2006 | CATÉGORIE A + › P.A.P. (ETPT) | CATÉGORIE A + › R.A.P. (ETP) | CATÉGORIE A › P.A.P. (ETPT) | CATÉGORIE A › R.A.P. (ETP) | CATÉGORIE B › P.A.P. (ETPT) | CATÉGORIE B › R.A.P. (ETP) | CATÉGORIE C › P.A.P. (ETPT) | CATÉGORIE C › R.A.P. (ETP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,10 +1287,8 @@ L’exécution de la dépense des crédits hors titre 2 du programme, pour cette
 <!-- p. 46 -->
 <!-- entete-page: 46 Développement des entreprises Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t170 pages=46 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1371,10 +1318,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Politique de l’énergie et des matières premières
-
 <!-- tableau id=p047-t204 pages=47 -->
-ACTION n° 01 : Politique de l’énergie et des matières premières
+- **Titre** : ACTION n° 01 : Politique de l’énergie et des matières premières
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1384,10 +1329,8 @@ ACTION n° 01 : Politique de l’énergie et des matières premières
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p047-t355 pages=47 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1480,10 +1423,8 @@ L’ADEME, rattachée au programme 181 « Prévention des risques et lutte contr
 
 - Enfin, 6 M€ ont couvert les engagements de l’ADEME pris dans le cadre des annexes aux contrats de plan Etat-Région pour des opérations relatives à la maîtrise de l’énergie (part relevant du ministère de l’industrie).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p050-t212 pages=50 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1507,7 +1448,7 @@ Ces transferts correspondent au remboursement de la TVA payée par la société 
 ### Transferts aux autres collectivités : s'élèvent à AE = 17 204 565 € et CP = 11 684 090 €
 
 <!-- tableau id=p050-t613 pages=50 -->
-Ces transferts correspondent aux dispositifs suivants :
+- **Titre** : Ces transferts correspondent aux dispositifs suivants :
 
 | Dispositif | Prévision AE (en €) | Prévision CP (en €) | LFI AE (en €) | LFI CP (en €) | Exécution AE(en €) | Exécution CP(en €) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1571,10 +1512,8 @@ La réserve de précaution d'environ 2,9 M€ en AE et 2,6 M€ en CP a été mi
 <!-- p. 53 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises 53 -->
 
-### ACTION n° 02 : Développement des PME, du commerce, de l’artisanat et des professions libérales
-
 <!-- tableau id=p053-t160 pages=53 -->
-ACTION n° 02 : Développement des PME, du commerce, de l’artisanat et des professions libérales
+- **Titre** : ACTION n° 02 : Développement des PME, du commerce, de l’artisanat et des professions libérales
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1584,10 +1523,8 @@ ACTION n° 02 : Développement des PME, du commerce, de l’artisanat et des pro
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t312 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1596,10 +1533,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 La consommation des crédits relatifs à l’action 02 fait apparaître l’existence de dépenses de fonctionnement, à hauteur de 4 231 429 € en AE et 4 029 321 € en CP. En effet, le ministère des PME, du commerce, de l’artisanat et des professions libérales a, dans le cadre des programmes « croissance PME » lancés par le ministre en mars 2006, engagé notamment des dépenses de communication pour la mise en place du passeport pour l’économie numérique. L’objectif de ce programme est de sensibiliser les PME aux enjeux de l’usage des nouvelles technologies de l’information et de la communication et de les ouvrir ainsi davantage aux nouvelles technologies. Ces actions ont dû être imputées comptablement sur des comptes de fonctionnement et apparaissent de ce fait dans une rubrique distincte, celle du titre 3.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p053-t526 pages=53 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1658,7 +1593,7 @@ Les crédits destinés à financer, pour le compte du ministère chargé des PME
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises 57 -->
 
 <!-- tableau id=p057-t140 pages=57 -->
-Autorisations d’engagement Crédits de paiement
+- **Titre** : Autorisations d’engagement Crédits de paiement
 
 | Catégorie | en LFI | consommées | en LFI | consommés |
 | --- | --- | --- | --- | --- |
@@ -1677,10 +1612,8 @@ L’écart entre les crédits inscrits en LFI et les crédits consommés est d�
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t486 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1714,10 +1647,8 @@ Les  dotations de fonctionnement et d’investissement versées au  Laboratoire 
 
 Des éléments de justification complémentaires figurent dans la partie « opérateurs » du rapport annuel de performance.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t546 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1784,10 +1715,8 @@ Réalisé AE =  16 079 467 €   CP = 7 517 697 € La sous consommation de ce d
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p061-t180 pages=61 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1797,10 +1726,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 La subvention pour charges de service public (catégorie 32) versée en 2006 par l’Etat à l’ANFr (Agence Nationale des Fréquences) s’élève à 31 218 654 € en AE/CP. La différence entre les prévisions LFI et le réalisé  (-1 454 126 € en AE et -1 155 926 € en CP) s’explique par l’annulation partielle de la mise en réserve légale de la dotation de cet opérateur.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t347 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1830,10 +1757,8 @@ Les dépenses de transfert aux entreprises (catégorie 62) s’élèvent en 2006
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t350 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1860,10 +1785,8 @@ ENSCI 1 433 021 1 416 541 -16 480
 
 Les écarts constatés résultent de l’annulation partielle de la mise en réserve légale pour le GET et l’ENSCI. S’agissant de SUPELEC, il a été décidé d’exonérer l’opérateur de la mise en réserve, et d’utiliser des crédits devenus sans emplois sur d’autres lignes pour abonder la dotation initialement prévue. Ces quatre groupes d’écoles sont des opérateurs principaux du programme, des éléments de justification complémentaires figurent dans la partie « opérateurs » du rapport annuel de performances.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p063-t265 pages=63 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1881,10 +1804,8 @@ L’exécution 2006 a été marquée par des annulations à hauteur de 52 K€. 
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t574 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1896,10 +1817,8 @@ Les crédits présentés dans le tableau ci-dessus correspondent au paiement pou
 <!-- p. 64 -->
 <!-- entete-page: 64 Développement des entreprises Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t150 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1947,10 +1866,8 @@ Ces dotations recouvrent  les interventions suivantes :
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p065-t725 pages=65 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1975,10 +1892,8 @@ Il s’agit des crédits alloués aux opérateurs de l’Etat, à savoir, pour l
 
 - l’agence française pour le développement international des entreprises. Ces deux opérateurs font l’objet d’un descriptif détaillé en emplois et en crédits à la rubrique « Opérateurs » du rapport annuel de performance.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p066-t479 pages=66 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1992,10 +1907,8 @@ Les dépenses d’investissement se sont élevées globalement à 4,6 M€ en AE
 <!-- p. 67 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises 67 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p067-t150 pages=67 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2017,10 +1930,8 @@ Les crédits inscrits au PLF 2006 se sont élevés globalement à 14,4 M€ en A
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p068-t221 pages=68 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2030,10 +1941,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 259 188 296 | 261 736 496 | 255 324 017 | 266 046 636 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p068-t396 pages=68 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2053,10 +1962,9 @@ La prévision 2006 des emplois (ETPT) rémunérés par les opérateurs (hors pla
 
 ### AGENCE FRANÇAISE POUR LES INVESTISSEMENTS INTERNATIONAUX
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p069-t264 pages=69 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p069-t264 pages=69 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2070,10 +1978,8 @@ FINANCEMENT DE L’ÉTAT
 | Transferts |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p069-t537 pages=69 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2085,7 +1991,7 @@ RESSOURCES DE L’OPÉRATEUR
 ### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p069-t701 pages=69 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -2098,7 +2004,7 @@ Prévision (En milliers d’euros)
 <!-- entete-page: 70 Développement des entreprises Programme n° 134 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p070-t128 pages=70 -->
-Exécution (En milliers d’euros)
+- **Titre** : Exécution (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -2107,10 +2013,8 @@ Exécution (En milliers d’euros)
 | Totaux | 9 514 | 17 555 | 830 | 27 909 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p070-t243 pages=70 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2133,20 +2037,17 @@ L’ADEME, rattachée au programme « Prévention des risques et lutte contre le
 
 - des interventions financières plus ciblées, avec le soutien aux opérations exemplaires et la mise en œuvre d’actions d’accompagnement de l’investissement, notamment l’aide à la décision. Un ensemble d’indicateurs, indicateurs de suivi des objectifs, indicateurs de contexte, tableaux de suivi annuels forme un appareil de suivi complet. En matière d’évaluation, le processus de suivi annuel du contrat sera poursuivi et un comité d’évaluation assurera le suivi du processus. AGENCE FRANÇAISE POUR LE DÉVELOPPEMENT INTERNATIONAL DES ENTREPRISES
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p071-t384 pages=71 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p071-t384 pages=71 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 07 « Développement international de l’économie française » |  |  | 34 535 | 34 535 | 34 311 | 34 311 |
 <!-- /tableau -->
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p071-t516 pages=71 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2160,7 +2061,7 @@ RESSOURCES DE L’OPÉRATEUR
 ### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p071-t719 pages=71 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -2173,7 +2074,7 @@ Prévision (En milliers d’euros)
 <!-- entete-page: 72 Développement des entreprises Programme n° 134 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p072-t128 pages=72 -->
-Exécution (En milliers d’euros)
+- **Titre** : Exécution (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -2182,10 +2083,8 @@ Exécution (En milliers d’euros)
 | Totaux | 31 531 | 93 837 | 10 803 | 136 171 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p072-t252 pages=72 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2234,10 +2133,9 @@ L’ANDRA intervient dans la mise en œuvre de l’action n°1 “Politique de l
 
 - renforcer les échanges d’information et d’expérience avec les homologues étrangers. Le contrat d'objectifs de l'ANDRA contient trois types d'indicateurs : des indicateurs de qualité pour lesquels des objectifs chiffrés sont assignés, des indicateurs de jalonnement fixant la date de réalisation d'une action donnée, et des indicateurs de suivi qui permettent de disposer d'une vision plus complète de l'activité de l’Agence.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p073-t476 pages=73 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p073-t476 pages=73 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2246,10 +2144,8 @@ FINANCEMENT DE L’ÉTAT
 | Totaux |  |  | 1 988 | 1 988 | 1 880 | 1 880 |
 <!-- /tableau -->
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p073-t641 pages=73 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2264,7 +2160,7 @@ RESSOURCES DE L’OPÉRATEUR
 ### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p074-t152 pages=74 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -2276,7 +2172,7 @@ Prévision (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p074-t274 pages=74 -->
-Exécution (En milliers d’euros)
+- **Titre** : Exécution (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -2287,10 +2183,8 @@ Exécution (En milliers d’euros)
 | Totaux | 28 800 | 64 500 | 25 000 | 147 797 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p074-t410 pages=74 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2319,10 +2213,9 @@ L‘écart constaté sur la subvention de l‘Etat à l‘ANDRA est dû à :
 
 Les écoles nationales supérieures des mines de Paris et de Saint-Étienne ainsi que les écoles nationales supérieures des techniques industrielles et des mines d'Albi-Carmaux, Alès, Douai et Nantes forment des ingénieurs entrepreneurs, possédant des compétences scientifiques, techniques, humaines et organisationnelles de haut niveau, bien préparés à l'internationalisation du management des entreprises, aptes à prendre rapidement des responsabilités dans tous les domaines de la vie des entreprises. Ces écoles développent, outre leurs formations classiques d'ingénieurs, des formations spécialisées (à bac +6) conduisant à la délivrance de mastères ainsi que de formations doctorales réputées. Les écoles de Paris, Albi-Carmaux, Alès, Douai et Nantes forment en outre des ingénieurs pour l'administration (ingénieurs des mines pour la première, ingénieurs de l'industrie et des mines pour les autres). Les écoles des mines concourent à la coopération internationale en matière d’enseignement et de recherche ; elles participent au développement économique et au développement territorial, à l’innovation et au transfert technologique. Elles contribuent ainsi directement à l’amélioration de la compétitivité des entreprises, notamment des petites et moyennes industries, avec lesquelles de nombreux partenariats sont noués. Dans les neuf régions (Aquitaine, Ile-de-France, Languedoc-Roussillon, Lorraine, Midi-Pyrénées, Nord-Pas-de-Calais, Rhône-Alpes, Pays-de-la-Loire, Provence-Alpes-Côte d'Azur) où sont implantés leurs dix-sept sites d'enseignement et de recherche, les écoles des mines développent également des actions de créations d'entreprises et d'activités. Pour accroître l'effort déjà important réalisé dans ce domaine, elles ont contribué à mettre en place des incubateurs et des pépinières d'entreprises, en liaison avec les collectivités locales, les universités et d'autres grandes écoles. Les écoles des mines et l’association ARMINES font partie des 20 premiers organismes de recherche labellisés « Instituts Carnot » dont la vocation est d’accroître et de professionnaliser la recherche partenariale. Les écoles sont également « partenaires académiques » dans 6 pôles de compétitivité mondiaux et 10 à vocation mondiale. L’opérateur « Ecoles des mines » est constitué par les six établissements (E.P.A).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p075-t518 pages=75 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p075-t518 pages=75 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Programme / action intéressé ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2337,7 +2230,7 @@ FINANCEMENT DE L’ÉTAT
 ### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p075-t750 pages=75 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -2348,7 +2241,7 @@ Prévision (En milliers d’euros)
 <!-- entete-page: 76 Développement des entreprises Programme n° 134 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p076-t128 pages=76 -->
-Exécution (En milliers d’euros)
+- **Titre** : Exécution (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -2365,10 +2258,8 @@ Ces tableaux retracent les différentes recettes encaissables des écoles des mi
 
 - Les « ressources propres » regroupent les autres recettes. Dans la comptabilité des Ecoles, ces trois derniers items sont généralement regroupés sous le terme « Ressources Propres ».
 
-### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p076-t343 pages=76 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -2377,10 +2268,8 @@ DÉPENSES DE L’OPÉRATEUR
 | › 40 531 | 33 499 | 36 987 | 111 017 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p076-t492 pages=76 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2399,10 +2288,9 @@ L’année 2006 a été marquée par un net accroissement des ressources propres
 
 Le Groupe des Écoles des Télécommunications (GET) est un établissement public administratif, placé sous la tutelle du ministre chargé des télécommunications, composée de grandes écoles (Ecole Nationale Supérieure des Télécommunications de Paris, Ecole Nationale Supérieure des Télécommunications de Bretagne, Institut National des Télécommunications d'Evry qui comprend une école d'ingénieur, Télécom INT, et une école de gestion, INT Management). Il est également membre fondateur de deux établissements d’enseignement supérieur et de recherche créés sous forme de GIE (Télécom Lille 1 avec l'Université de Lille et l'institut EURECOM à Sophia-Antipolis). Les principales missions du GET relèvent de la formation initiale d'ingénieurs, de la formation continue diplômante ou non et de la recherche académique ou appliquée, dans les domaines des télécommunications et plus largement des sciences et technologies de l'information et de la communication. En matière de formation, le GET se positionne comme une fédération d'écoles à taille humaine et complémentaires répondant à la diversité des besoins en cadres supérieurs des technologies de l'information et de la communication. Le GET conduit des activités de recherche fondamentale et appliquée, dans les domaines des télécommunications et du traitement de l'information. Le GET se positionne comme un organisme public de recherche unique, doté d'une direction scientifique au niveau du groupe, regroupant les laboratoires de ses écoles et disposant de pôles d'excellence répartis sur l'ensemble du domaine des TIC.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p077-t432 pages=77 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p077-t432 pages=77 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Programme 134 | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2415,7 +2303,7 @@ FINANCEMENT DE L’ÉTAT
 ### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p077-t615 pages=77 -->
-Prévision - hors commun (a) (En milliers d’euros)
+- **Titre** : Prévision - hors commun (a) (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -2425,20 +2313,20 @@ Prévision - hors commun (a) (En milliers d’euros)
 (a) hors budget du Concours commun (Mines, Pont, Télécom…) géré par le GET : 2,16 M€ en recettes et 2,32 M€ en dépenses prévues. (b) 24,46 M€ de ressources propres au sens strict + 0,5 M€ de produits financiers Le budget primitif 2006 était équilibré avec un prélèvement prévu de + 1,15 M€ sur le fonds de roulement (financement d’une opération immobilière exceptionnelle à Sophia Antipolis), d’où les chiffres de 26,11 M€ en ressources propres et autres et de 124,471 M€ figurant dans le PAP pour 2006.
 
 <!-- tableau id=p077-t731 pages=77 -->
-Prévision (avec concours commun géré par GET) (En milliers d’euros)
+- **Titre** : Prévision (avec concours commun géré par GET) (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
 | 96 901 | 1 460 |  | 27 111* | 125 472 |
 
-* 24,46 M€ de ressources propres au sens strict + 0,5 M€ de produits financiers + 2,16 M€ de ressources pour la gestion du Concours commun.
+- **Note** : * 24,46 M€ de ressources propres au sens strict + 0,5 M€ de produits financiers + 2,16 M€ de ressources pour la gestion du Concours commun.
 <!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Développement des entreprises Programme n° 134 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p078-t128 pages=78 -->
-Exécution (avec concours commun) (En milliers d’euros)
+- **Titre** : Exécution (avec concours commun) (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -2449,8 +2337,9 @@ Exécution (avec concours commun) (En milliers d’euros)
 
 ### DÉPENSES DE L’OPÉRATEUR
 
-<!-- tableau id=p078-t269 pages=78 unite="(En milliers d’euros)" -->
-Prévision (avec concours commun)
+<!-- tableau id=p078-t269 pages=78 -->
+- **Titre** : Prévision (avec concours commun)
+- **Unité** : (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -2460,17 +2349,15 @@ Prévision (avec concours commun)
 Les dépenses annoncées dans le PAP 2006 étaient hors concours commun (2,3 M€), soit 124,47 M€. Les investissements annoncés correspondaient aux opérations immobilières, soient 2,36 M€.
 
 <!-- tableau id=p078-t344 pages=78 -->
-Exécution (En milliers d’euros)
+- **Titre** : Exécution (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 85 558 | 35 669 | 7 507 | 128 734 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p078-t423 pages=78 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2491,10 +2378,9 @@ Supélec est une école d'ingénieurs intervenant dans le domaine des sciences d
 
 - de recherche : académique ou industrielle, la recherche est marquée par ses liens étroits avec la formation et son contenu technologique, la valorisation industrielle étant un objectif prioritaire. Conformément à son plan de développement adopté en 2000, Supélec a augmenté ses promotions de 360 à 440 élèves, créé 22 emplois d'enseignants chercheurs et 8 emplois de soutien, et a aménagé 1000 m² de surface pédagogique. L'accroissement du nombre d’étudiants s'est accompagné d'une refonte des enseignements, de l'utilisation de nouveaux outils pédagogiques (ex. ordinateur portable pour chaque élève) et d'une poursuite de l'ouverture internationale (un tiers des ingénieurs obtenant un deuxième diplôme à l'étranger).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p079-t261 pages=79 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p079-t261 pages=79 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Programme / action intéressé ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2504,10 +2390,8 @@ FINANCEMENT DE L’ÉTAT
 | Totaux |  |  | 17 153 | 17 153 | 19 220 | 19 220 |
 <!-- /tableau -->
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p079-t433 pages=79 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2515,13 +2399,11 @@ RESSOURCES DE L’OPÉRATEUR
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | › 19 220* |  |  | 16 255 | 35 475 |
 
-* 10,480  (MINEFI) + 8,740 (MENESR = 8,019 enseignement + 0,721 recherche)
+- **Note** : * 10,480 (MINEFI) + 8,740 (MENESR = 8,019 enseignement + 0,721 recherche)
 <!-- /tableau -->
 
-### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p079-t605 pages=79 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -2535,10 +2417,8 @@ La ventilation des 33,353 M€ est indicative, dans l’attente des comptes déf
 <!-- p. 80 -->
 <!-- entete-page: 80 Développement des entreprises Programme n° 134 OPÉRATEURS PLR 2006 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p080-t141 pages=80 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2558,10 +2438,8 @@ L'institut national de la propriété industrielle est un établissement public 
 
 - de prendre toute initiative en vue d'une adaptation permanente du droit national et international aux besoins des innovateurs et des entreprises ; à ce titre, il propose au ministre en charge de la propriété industrielle, toute réforme qu'il estime utile en ces matières ; il participe à l'élaboration des accords internationaux ainsi qu'à la représentation de la France dans les organisations internationales.
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p080-t660 pages=80 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2569,7 +2447,7 @@ RESSOURCES DE L’OPÉRATEUR
 | Subventions de l’État | Autres subventions et dotations * | Ressources fiscales | Ressources propres et autres | Total |
 |  | 62 |  | 180 456 | 180 518 |
 
-* Les 61 997 euros de recettes du budget définitif 2006 proviennent de partenariats avec les conseils régionaux d’Alsace, d’Aquitaine, de Lorraine et avec la principauté de Monaco pour le financement de prédiagnostics de propriété industrielle de PME.
+- **Note** : * Les 61 997 euros de recettes du budget définitif 2006 proviennent de partenariats avec les conseils régionaux d’Alsace, d’Aquitaine, de Lorraine et avec la principauté de Monaco pour le financement de prédiagnostics de propriété industrielle de PME.
 <!-- /tableau -->
 
 <!-- p. 81 -->
@@ -2578,17 +2456,17 @@ RESSOURCES DE L’OPÉRATEUR
 ### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p081-t152 pages=81 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 38 790 | 132 870 | 19 540* | 191 200 |
 
-* dont 15 M€ pour la réalisation de la première phase d’un projet immobilier financé par prélèvement sur le fonds de roulement de l’organisme. * La différence entre les ressources et les dépenses de l’opérateur qui peut être constatée dans ces tableaux résulte de différences de présentation entre les documents comptables de l’opérateur et les chiffres volontairement simplifiés du tableau de synthèse des dépenses figurant dans les projets annuels de performance.
+- **Note** : * dont 15 M€ pour la réalisation de la première phase d’un projet immobilier financé par prélèvement sur le fonds de roulement de l’organisme. * La différence entre les ressources et les dépenses de l’opérateur qui peut être constatée dans ces tableaux résulte de différences de présentation entre les documents comptables de l’opérateur et les chiffres volontairement simplifiés du tableau de synthèse des dépenses figurant dans les projets annuels de performance.
 <!-- /tableau -->
 
 <!-- tableau id=p081-t246 pages=81 -->
-Exécution (En milliers d’euros)
+- **Titre** : Exécution (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -2597,10 +2475,8 @@ Exécution (En milliers d’euros)
 
 Les investissements immobiliers prévus par l’INPI en 2006 dans ses locaux parisiens et de province ont été reportés en 2007 ce qui explique la diminution de ce poste.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p081-t347 pages=81 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2619,10 +2495,9 @@ Le LNE (Laboratoire National de métrologie et d'Essais) est un établissement �
 <!-- p. 82 -->
 <!-- entete-page: 82 Développement des entreprises Programme n° 134 OPÉRATEURS PLR 2006 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p082-t272 pages=82 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p082-t272 pages=82 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Programme / action intéressé ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2630,10 +2505,8 @@ FINANCEMENT DE L’ÉTAT
 | › Subventions pour charges de service public |  |  | 30 473 | 31 069 | 29 372 | 31 010 |
 <!-- /tableau -->
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p082-t403 pages=82 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2642,10 +2515,8 @@ RESSOURCES DE L’OPÉRATEUR
 | › 31 010 |  |  | 46 355 | 77 365 |
 <!-- /tableau -->
 
-### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p082-t582 pages=82 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -2654,10 +2525,8 @@ DÉPENSES DE L’OPÉRATEUR
 | › 38 849 | 27 844 | 10 386 | 77 079 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p082-t731 pages=82 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2674,10 +2543,9 @@ La masse salariale comprend les comptes du plan comptable général 64 et 63 (38
 
 L’AFNOR est une association loi 1901 reconnue d'utilité publique regroupant quelque 2500 adhérents dont 70 % d'entreprises. Elle dispose de 5 délégations régionales et d'un réseau de 15 implantations locales. En 2001, afin de séparer les activités relevant du domaine purement concurrentiel de celles relevant du service public, AFNOR a créé, une filiale pour les activités de certification (AFNOR-Certification), puis en 2002, une filiale pour les activités de formation-conseil (CAP-AFNOR), sous forme de sociétés anonymes. En décembre 2004, l’AFNOR a fusionné avec l’AFAQ afin de mettre en place un guichet unique pour les entreprises en matière de certification et développement international. Chargée d'une mission générale d'animation et de coordination du système français de normalisation, l’AFNOR dispose de prérogatives de puissance publique, telle que l'homologation des normes françaises. Pour assurer ses missions, l'AFNOR coordonne l'activité de 29 bureaux de normalisation (dont 5 en interne) qui élaborent les normes nationales et les positions techniques sectorielles françaises. Au total, près de 30 000 experts d'entreprises, de laboratoire, d'organisations syndicales et de consommateurs participent aux travaux de normalisation.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p083-t510 pages=83 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p083-t510 pages=83 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2685,10 +2553,8 @@ FINANCEMENT DE L’ÉTAT
 | › Subventions pour charges de service public |  |  | 18 008 | 18 008 | 17 858 | 17 858 |
 <!-- /tableau -->
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p083-t653 pages=83 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2700,10 +2566,8 @@ RESSOURCES DE L’OPÉRATEUR
 <!-- p. 84 -->
 <!-- entete-page: 84 Développement des entreprises Programme n° 134 OPÉRATEURS PLR 2006 -->
 
-### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p084-t140 pages=84 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -2712,10 +2576,8 @@ DÉPENSES DE L’OPÉRATEUR
 | › 35 900 | 47 680 | 2 300 | 85 880 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p084-t290 pages=84 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -2797,10 +2659,8 @@ INDUSTRIEL
 <!-- p. 86 -->
 <!-- entete-page: 86 Développement des entreprises Programme n° 134 ANALYSE DES COÛTS PLR 2006 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p086-t147 pages=86 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -3011,10 +2871,8 @@ DRIRE.
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p096-t254 pages=96 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3034,10 +2892,8 @@ DRIRE.
 | Totaux y.c. FDC et ADP ouverts | 221 057 011 | 128 200 122 | 349 257 133 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p096-t542 pages=96 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3062,10 +2918,8 @@ DRIRE.
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p097-t255 pages=97 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3077,10 +2931,8 @@ DRIRE.
 | Totaux |  | 211 239 802 | 55 432 770 | 6 526 469 | 66 225 419 | 339 424 460 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t462 pages=97 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3135,10 +2987,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 100 -->
 <!-- entete-page: 100 Contrôle et prévention des risques technologiques et développement industriel Programme n° 127 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p100-t237 pages=100 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3165,10 +3015,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p100-t668 pages=100 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3182,10 +3030,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p101-t274 pages=101 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3193,10 +3039,8 @@ DÉCRETS DE TRANSFERT
 | 05/12/2006 | 18 914 465 | 698 153 | 18 914 465 | 698 153 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p101-t381 pages=101 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3204,10 +3048,8 @@ DÉCRETS D’AVANCE
 | 02/08/2006 |  |  |  |  |  | 561 521 |  | 568 786 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT
-
 <!-- tableau id=p101-t489 pages=101 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3215,10 +3057,8 @@ ARRÊTÉS DE REPORT
 | 31/03/2006 |  | 1 193 472 |  | 6 164 887 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p101-t596 pages=101 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3229,10 +3069,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | 19/04/2007 | 0 | 14 262 | 0 | 14 262 |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p101-t740 pages=101 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3248,7 +3086,9 @@ Avertissement
 
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p102-t331 pages=102 unite="(En millions d’euros)" -->
+<!-- tableau id=p102-t331 pages=102 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 210107 | Amortissement exceptionnel des installations de sécurité destinées à assurer la sécurité de l’entreprise ou la protection du personnel | 0 | 0 | suppression |
@@ -3262,10 +3102,8 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p103-t236 pages=103 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3343,10 +3181,8 @@ L’objectif de prévention et de limitation du nombre d’accidents dus aux mat
 
 S’agissant de l’objectif de réduction du nombre des accidents liés au gaz, l’analyse du recensement desdits accidents pour 2006 par domaines et par types de combustibles (cf. supra) vient conforter la pertinence des axes d’amélioration de la sécurité des installations domestiques, tels que définis par l’administration : - un premier axe consiste à aboutir à l’interdiction des tubes souples de raccordement entre une alimentation et un appareil à gaz (GPL ou gaz naturel) ; - un second axe consiste à imposer un dispositif de sécurité sur les tables de cuisson permettant d’éviter une extinction accidentelle de flamme et l’accumulation de gaz combustible dans un logement. Cette réglementation ne pourra être préparée qu’en concertation avec la Commission européenne, ainsi qu’avec les autres ministères concernés, tels que celui chargé du logement. Ces choix s’inscrivent dans un objectif de suppression des sources de risques auxquels peuvent être exposés les citoyens, et de réduire ainsi sensiblement le nombre des accidents. Il convient également de rappeler l’objectif de résorption de l’ensemble des canalisations de distribution de gaz en fonte grise, dont l’achèvement est prévu le 31/12/2007. En ce qui concerne l’objectif de sécurité dans les carrières, on constate une tendance à la réduction progressive des accidents graves ou mortels dans l’industrie extractive sur les deux dernières années, qui s’accompagne d’une action soutenue des DRIRE en matière de surveillance des règles de sécurité qui s’imposent aux exploitants des 4 740 carrières actuellement en activité en France. Le nombre des contrôles (visites d’inspection du travail)  effectués est ainsi passé de 1 498 en 2005 à 1 709 en 2006. L’ objectif stratégique concernant les carrières est décliné dans les 24 BOP déconcentrés du programme 127, au travers d’un objectif opérationnel qui correspond directement à un levier d’action de l’Etat, puisqu’il fait référence au respect d’un programme annuel de visites d’inspection, au titre des missions d’inspection du travail assurées par les DRIRE (hygiène et sécurité) dans les carrières. L’éclairage opérationnel des BOP confirme le caractère soutenu de l’action des DRIRE, puisque la cible 2006 (nombre annuel d’inspections des carrières au titre de l’inspection du travail) est largement dépassée : 1 709 visites inspection ont ainsi été réalisées en 2006 par les agents des DRIRE, pour une cible fixée à 1 374 (à noter que ce résultat est inférieur au réalisé 2005, car sur le plan méthodologique, les cibles annuelles doivent être fixées en tenant compte du nombre effectif de carrières en exploitation, en diminution tendancielle). OBJECTIF n° 2 : Maintenir ou réduire le coût de l’inspection des installations classées, dans le respect des objectifs fixés par le programme "Prévention des risques et lutte contre les pollutions" de la mission "Ecologie et développement durable" (du point de vue du contribuable)
 
-### INDICATEUR 2.1 : Coût unitaire de fonctionnement d’une inspection de l’action « prévention des nuisances et des risques industriels ».
-
 <!-- tableau id=p106-t601 pages=106 -->
-INDICATEUR 2.1 : Coût unitaire de fonctionnement d’une inspection de l’action « prévention des nuisances et des risques industriels ».
+- **Titre** : INDICATEUR 2.1 : Coût unitaire de fonctionnement d’une inspection de l’action « prévention des nuisances et des risques industriels ».
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3366,10 +3202,8 @@ Commentaires techniques : Si le résultat se situe largement en deçà de la cib
 
 L’analyse du résultat peut être enrichie par les données issues de la performance du réseau des DRIRE, et notamment des composantes liées à l’objectif opérationnel d’optimisation du délai d’habilitation des inspecteurs ICPE, inscrit dans le volet performance des 24 BOP déconcentrés, avec l’idée de contribuer à l’objectif stratégique (niveau programme) de bonne gestion des crédits transférés du MEDD. Or, s’agissant de la double cible associée à l’objectif opérationnel, à savoir : - délai d’habilitation suite à une première affectation inférieur à 10 mois ; - délai d’habilitation suite à une mobilité interne au sein d’un même métier inférieur à 2 mois, elle a été atteinte à près de 90 % pour la première et 80 % pour la seconde. Ces résultats, bien que perfectibles, sont à ce jour considérés comme satisfaisants, compte tenu : - d’une part de la « jeunesse » de l’indicateur opérationnel d’optimisation des délais d’habilitation, qui a nécessité une phase de mise en place en 2006 dans les 24 DRIRE, s’agissant d’un cursus officiel d’habilitation lui-même mis en place en 2006 ; - d’autre part, des contraintes liées au calendrier de programmation des cursus des formations correspondant à l’habilitation, qui conduisent parfois à devoir attendre plusieurs mois l’ouverture d’une nouvelle session. Une analyse fine des résultats de ces indicateurs opérationnels montre qu’en tout état de cause, les dépassements de cibles observés sont limités et directement imputables à des raisons conjoncturelles, qui ne remettent pas en cause la validité des cibles visées. Un certain nombre de responsables de BOP déconcentrés considèrent que le plein déploiement de la démarche qualité, dans laquelle le réseau est collectivement engagé sous l’impulsion de la DARQSI, avec comme objectif la certification de l’ensemble des DRIRE à l’horizon 2008, permettra à terme de réduire les délais d’habilitation. Cet éclairage opérationnel tend à conforter la bonne tenue de principe de l’indicateur « coût de l’inspection », au-delà des quelques réserves explicitées plus haut. Il apparaît que la mise en place d’une méthodologie d’analyse des coûts au sein du réseau des DRIRE a porté ses fruits dans le sens d’une mise sous contrôle d’un ensemble de moyens associés au fonctionnement des DRIRE et d’une attention portée à l’impératif d’efficience de gestion. Il s’agit désormais de stabiliser précisément certains paramètres entrant dans un calcul complexe, afin de fiabiliser les restitutions issues des BOP et, le cas échéant, d’affiner la cible dans le PAP 2008. OBJECTIF n° 3 : Assurer un niveau approprié d’exactitude et de fiabilité des instruments de mesure réglementés (du point de vue du citoyen)
 
-### INDICATEUR 3.1 : Proportion des instruments trouvés conformes à la réglementation lors de leur vérification périodique pour les catégories dont le taux de vérification est d’au moins 80 %.
-
 <!-- tableau id=p107-t641 pages=107 -->
-INDICATEUR 3.1 : Proportion des instruments trouvés conformes à la réglementation lors de leur vérification périodique pour les catégories dont le taux de vérification est d’au moins 80 %.
+- **Titre** : INDICATEUR 3.1 : Proportion des instruments trouvés conformes à la réglementation lors de leur vérification périodique pour les catégories dont le taux de vérification est d’au moins 80 %.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3381,10 +3215,8 @@ Commentaires techniques : Le taux de conformité des instruments (95 %) paraît 
 <!-- p. 108 -->
 <!-- entete-page: 108 Contrôle et prévention des risques technologiques et développement industriel Programme n° 127 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-### INDICATEUR 3.2 : Réduction du préjudice financier pour les consommateurs usagers des ensembles de mesurage routier (pompes à essences), obtenu par la réduction des erreurs de mesurage grâce aux contrôles réalisés par l’Etat.
-
 <!-- tableau id=p108-t178 pages=108 -->
-INDICATEUR 3.2 : Réduction du préjudice financier pour les consommateurs usagers des ensembles de mesurage routier (pompes à essences), obtenu par la réduction des erreurs de mesurage grâce aux contrôles réalisés par l’Etat.
+- **Titre** : INDICATEUR 3.2 : Réduction du préjudice financier pour les consommateurs usagers des ensembles de mesurage routier (pompes à essences), obtenu par la réduction des erreurs de mesurage grâce aux contrôles réalisés par l’Etat.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3406,10 +3238,8 @@ Les résultats 2006 des deux indicateurs liés à la fiabilité des instruments 
 
 ### OBJECTIF n° 4 : Assurer un contrôle performant de la sûreté nucléaire et de la radioprotection (du point de vue du citoyen et de l’usager)
 
-### INDICATEUR 4.1 : Nombre d’incidents ou d’accidents (selon leur classement sur l’échelle internationale des événements nucléaires - INES).
-
 <!-- tableau id=p109-t211 pages=109 -->
-INDICATEUR 4.1 : Nombre d’incidents ou d’accidents (selon leur classement sur l’échelle internationale des événements nucléaires - INES).
+- **Titre** : INDICATEUR 4.1 : Nombre d’incidents ou d’accidents (selon leur classement sur l’échelle internationale des événements nucléaires - INES).
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3418,13 +3248,11 @@ INDICATEUR 4.1 : Nombre d’incidents ou d’accidents (selon leur classement su
 | Incidents de niveau 3 - Incident grave | Nombre | 0 | 0 | ≤ 1 | ** | 0 | ≤ 1 |
 | Accidents de niveaux 4 à 7 - Accident | Nombre | 0 | 0 | 0 | ** | 0 | 0 |
 
-* : pas de cible, le nombre d’incidents de niveau 1 n’étant pas à lui seul un indicateur de sûreté ** : données considérées comme des éléments de contexte quantitatifs de l’action de l’ASN Commentaires techniques : Les résultats de cet indicateur multiple sont satisfaisants par rapport aux cibles fixées en 2006. Il convient de rappeler que tous les évènements significatifs sont déclarés par les exploitants sous 24 heures à l’ASN avec une proposition, soumise à l’approbation de l’ASN, de classement dans l’échelle INES (International Nuclear Event Scale), échelle de gravité des évènements nucléaires utilisée par une soixantaine de pays, destinée à faciliter la perception par les médias et le grand public de l’importance des incidents et accidents nucléaires. Tous les évènements classés au niveau 1 et au dessus font systématiquement l’objet d’une information publiée sur le site internet de l’ASN. Il convient d’observer que le nombre d’incidents détectés et déclarés l’année N ne détermine pas à lui seul la probabilité que survienne un accident grave. A périmètre constant, une augmentation importante du nombre d'incidents, comme une diminution, ne signifie pas que la sûreté nucléaire et la radioprotection ont nettement régressé, ou progressé. Dans de tels cas, les pouvoirs publics doivent s'interroger sur les origines de ces variations, une diminution du nombre d'incidents pouvant être liée, par exemple, à une dégradation des capacités de leur détection par les exploitants nucléaires. Ces difficultés d’interprétations rendent cet indicateur, même s’il est particulièrement nécessaire à l’information du public et des parlementaires, peu adapté à l’évaluation de la performance de l’action de l’ASN. C’est pourquoi il est, depuis le PAP 2007, utilisé uniquement comme indicateur de contexte. Le chiffre de 114 incidents de niveau 1 est conforme à  la variabilité habituelle de ce type d’incidents. En France, une centaine d’événements environ est classée au niveau 1 chaque année ; il s’agit d’anomalies liées à la sortie du régime de fonctionnement autorisé des installations ou du déroulement normal des transports en raison de défaillances de matériel, d’erreurs humaines ou d’insuffisance dans l’application des procédures. Le seul incident de niveau 2 recensé en 2006 correspond à la mauvaise utilisation d’un broyeur de rebuts de fabrication de combustible MOX, à l’atelier de technologie du Plutonium (ATPu) sur le site de Cadarache, résultant de l’application de procédures et consignes inadaptées et non formalisées.
+- **Note** : * : pas de cible, le nombre d’incidents de niveau 1 n’étant pas à lui seul un indicateur de sûreté ** : données considérées comme des éléments de contexte quantitatifs de l’action de l’ASN Commentaires techniques : Les résultats de cet indicateur multiple sont satisfaisants par rapport aux cibles fixées en 2006. Il convient de rappeler que tous les évènements significatifs sont déclarés par les exploitants sous 24 heures à l’ASN avec une proposition, soumise à l’approbation de l’ASN, de classement dans l’échelle INES (International Nuclear Event Scale), échelle de gravité des évènements nucléaires utilisée par une soixantaine de pays, destinée à faciliter la perception par les médias et le grand public de l’importance des incidents et accidents nucléaires. Tous les évènements classés au niveau 1 et au dessus font systématiquement l’objet d’une information publiée sur le site internet de l’ASN. Il convient d’observer que le nombre d’incidents détectés et déclarés l’année N ne détermine pas à lui seul la probabilité que survienne un accident grave. A périmètre constant, une augmentation importante du nombre d'incidents, comme une diminution, ne signifie pas que la sûreté nucléaire et la radioprotection ont nettement régressé, ou progressé. Dans de tels cas, les pouvoirs publics doivent s'interroger sur les origines de ces variations, une diminution du nombre d'incidents pouvant être liée, par exemple, à une dégradation des capacités de leur détection par les exploitants nucléaires. Ces difficultés d’interprétations rendent cet indicateur, même s’il est particulièrement nécessaire à l’information du public et des parlementaires, peu adapté à l’évaluation de la performance de l’action de l’ASN. C’est pourquoi il est, depuis le PAP 2007, utilisé uniquement comme indicateur de contexte. Le chiffre de 114 incidents de niveau 1 est conforme à la variabilité habituelle de ce type d’incidents. En France, une centaine d’événements environ est classée au niveau 1 chaque année ; il s’agit d’anomalies liées à la sortie du régime de fonctionnement autorisé des installations ou du déroulement normal des transports en raison de défaillances de matériel, d’erreurs humaines ou d’insuffisance dans l’application des procédures. Le seul incident de niveau 2 recensé en 2006 correspond à la mauvaise utilisation d’un broyeur de rebuts de fabrication de combustible MOX, à l’atelier de technologie du Plutonium (ATPu) sur le site de Cadarache, résultant de l’application de procédures et consignes inadaptées et non formalisées.
 <!-- /tableau -->
 
-### INDICATEUR 4.2 : Réduction des doses de rayonnements ionisants reçues
-
 <!-- tableau id=p109-t557 pages=109 -->
-INDICATEUR 4.2 : Réduction des doses de rayonnements ionisants reçues
+- **Titre** : INDICATEUR 4.2 : Réduction des doses de rayonnements ionisants reçues
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3433,9 +3261,8 @@ INDICATEUR 4.2 : Réduction des doses de rayonnements ionisants reçues
 | Evolution des doses de rayonnements ionisants reçues par les patients, bénéficiaires d’examens de radiologie. | * | * |  | * | ** |  | * |
 | Evolution des doses de rayonnements ionisants reçues par les travailleurs intervenants en zone nucléaire. | Nombre | 100 | 51 | < 120 | ** | 40 | < 120 |
 
-* : en cours de définition (mise en place en cours des bases de données correspondantes)
-
-** : données considérées comme des éléments de contexte quantitatifs de l’action de l’ASN Commentaires techniques : Les indicateurs, tels que formalisés dans le PAP 2006, ont été adaptés dans leur suivi annuel, en fonction des données disponibles fournies par l’Institut de radioprotection et de sûreté nucléaire (IRSN), appui technique essentiel de l’ASN et à ce titre, opérateur participant au programme. L’ensemble des cibles détaillées n’a pu être totalement renseigné en 2006.
+- **Note** : * : en cours de définition (mise en place en cours des bases de données correspondantes)
+- **Note** : ** : données considérées comme des éléments de contexte quantitatifs de l’action de l’ASN Commentaires techniques : Les indicateurs, tels que formalisés dans le PAP 2006, ont été adaptés dans leur suivi annuel, en fonction des données disponibles fournies par l’Institut de radioprotection et de sûreté nucléaire (IRSN), appui technique essentiel de l’ASN et à ce titre, opérateur participant au programme. L’ensemble des cibles détaillées n’a pu être totalement renseigné en 2006.
 <!-- /tableau -->
 
 <!-- p. 110 -->
@@ -3443,10 +3270,8 @@ INDICATEUR 4.2 : Réduction des doses de rayonnements ionisants reçues
 
 C’est le cas pour la première cible, faute de données disponibles, concernant la réduction des doses de rayonnement ionisants reçues par les riverains d’installations nucléaires. S’agissant de la deuxième, relative à la réduction des doses de rayonnements ionisants reçues par les habitants des zones prioritaires, au titre des risques liés au radon, l’ASN participe à la construction du nouveau système d’information destiné à recueillir les données sur les principaux polluants de l’habitat (projet SISE-Habitat piloté par la Direction générale de la santé). Ce projet devra assurer la centralisation des résultats des mesures de radon dans les lieux recevant du public ; l’exploitation des données est prévue en 2007. Afin de mieux connaître les doses d’exposition au radon pour la population générale, une étude de faisabilité pour intégrer la mesure de radon dans le dossier sanitaire de l’habitat exigé en cas de vente ou de location afin d’améliorer l’information des acquéreurs et de futurs locataires a été prévue dans le plan national santé environnement (PNSE) ; cette étude, pilotée par l’ASN et l’IRSN, a démarré en 2006. Concernant les doses de rayonnements ionisants reçues par les patients bénéficiaires d’examens de radiologie (troisième cible), l’ASN ne dispose pas de système direct de surveillance des expositions des patients, en particulier du fait que ces expositions ne font pas l’objet d’une limitation stricte, compte tenu de leur intérêt bénéfique sur le plan médical. Il est difficile de connaître précisément l’exposition globale d’origine médicale (le nombre d’examens pratiqués et les doses délivrées pour le même examen pouvant être très variables). En Europe occidentale, pour l’imagerie de radiologie diagnostique, la dose efficace annuelle par habitant en France a été évaluée à 0,7/0,8 mSv, alors qu’elle est de 0,33 mSv au Royaume-Uni et de 1,9 mSv en Allemagne. La radiothérapie constitue un secteur prioritaire pour l’ASN en matière de contrôle et de sensibilisation, avec notamment la mise en place d’un plan d’actions relatif à la sécurité des patients en radiothérapie. Pour les travailleurs des installations nucléaires (4ème cible), il s’agit des mesures portant sur l’année qui précède l’année de l’indicateur, le résultat obtenu (40) mesure le nombre de travailleurs surveillés dont la dose annuelle a dépassé 20 mSv ; il est en nette diminution par rapport aux années précédentes (100 en 2004 ; 51 en 2005). Si chaque cas de dépassement donne lieu à une investigation particulière, en relation avec le médecin du travail, les variations observées depuis 2000 sont considérées comme relevant plus de fluctuations statistiques. Toutes ces données, dont l’établissement et la restitution présentent encore certaines difficultés à ce jour, sont intégrées dans le PAP 2007 du programme, avec les améliorations évoquées, mais comme éléments de contexte de l’action de l’ASN, et non plus comme indicateurs de sa performance.
 
-### INDICATEUR 4.3 : Maîtrise des délais de publication des décrets et arrêtés individuels et des décisions de l’Autorité de sûreté nucléaire.
-
 <!-- tableau id=p110-t388 pages=110 -->
-INDICATEUR 4.3 : Maîtrise des délais de publication des décrets et arrêtés individuels et des décisions de l’Autorité de sûreté nucléaire.
+- **Titre** : INDICATEUR 4.3 : Maîtrise des délais de publication des décrets et arrêtés individuels et des décisions de l’Autorité de sûreté nucléaire.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3456,10 +3281,8 @@ INDICATEUR 4.3 : Maîtrise des délais de publication des décrets et arrêtés 
 
 Commentaires techniques : La réglementation générale en matière de sûreté nucléaire prévoit que les grandes décisions concernant les installations nucléaires de base, notamment leur création et leur démantèlement, sont prises par décret conjoint des ministres chargés de la sûreté nucléaire ; les rejets de ces installations sont encadrés par des arrêtés pris par les mêmes ministres. En revanche, l’ASN prend directement d’autres décisions qui relèvent de sa compétence propre, concernant les évolutions des installations et l’autorisation de certaines activités liées à la radioprotection, telles que l’utilisation d’appareils médicaux ou industriels, ou la détention de sources radioactives. Pour toutes ces décisions, la performance de l’action de l’ASN doit s’analyser à la fois en termes de rigueur dans l’instruction, et de respect des délais impartis, fixés à 36 mois pour les décrets et arrêtés, et à 9 mois pour les autres décisions. Pour 2006, le premier indicateur de maîtrise des délais (décisions de l’année n prises dans le délai prévu) est atteint (91% à rapprocher de la cible de 80%). De manière plus détaillée, les dépassements de délais concernant les décrets (les arrêtés sont en trop faible nombre pour être significatifs) sont essentiellement dus à des difficultés administratives sur la fin des procédures, et qui n’avaient pas été anticipées. En ce qui concerne les autres décisions, les objectifs sont atteints, sauf pour les autorisations de sources radioactives, pour lesquelles de nombreuses demandes de compléments d’information sont restées sans réponse de la part des demandeurs, peu habitués à ce nouveau processus d’autorisation. La seconde composante de l’indicateur s’entend comme un plafond fixé pour l’ensemble des décisions rendues : cette cible corrélative est également atteinte, ce qui fait ressortir qu’in fine, seuls 5% des quelque 2 550 décisions prises par l’ASN en 2006 ont souffert d’un retard supérieur à respectivement 12 et 3 mois selon qu’il s’agit d’un décret/arrêté ou d’une autre décision.
 
-### INDICATEUR 4.4 : Ancienneté moyenne des décisions de l’Autorité de sûreté nucléaire non rendues au 31 décembre.
-
 <!-- tableau id=p110-t689 pages=110 -->
-INDICATEUR 4.4 : Ancienneté moyenne des décisions de l’Autorité de sûreté nucléaire non rendues au 31 décembre.
+- **Titre** : INDICATEUR 4.4 : Ancienneté moyenne des décisions de l’Autorité de sûreté nucléaire non rendues au 31 décembre.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3467,7 +3290,7 @@ INDICATEUR 4.4 : Ancienneté moyenne des décisions de l’Autorité de sûreté
 | Projets d’arrêté | Mois | 12 |  | 10 | ** | 18 | 9 |
 | Demandes pour une décision de l’ASN | mois | 5 |  | 4 | ** | ND | 3 |
 
-** : données considérées comme des éléments de contexte quantitatifs de l’action de l’ASN Commentaires techniques :
+- **Note** : ** : données considérées comme des éléments de contexte quantitatifs de l’action de l’ASN Commentaires techniques :
 <!-- /tableau -->
 
 <!-- p. 111 -->
@@ -3477,10 +3300,8 @@ En complément des résultats de l’indicateur, il convient de préciser que le
 
 Nonobstant les difficultés à la fois méthodologiques et techniques de mesure exacte et de restitution de certains des indicateurs relatifs à l’objectif n° 4 du programme, on peut s’appuyer sur celui relatif à la maîtrise des délais de publication des décisions pour mesurer la diligence et la performance des services de l’ASN. C’est précisément ce critère unique qui est retenu dans le PAP 2007 du programme, en ce qu’il traduit bien le fait que l’ASN se doit, vis-à-vis des exploitants, de rendre des décisions selon des délais prévisibles. OBJECTIF n° 5 :  En matière de sûreté nucléaire et de radioprotection, renforcer l’information des publics (du point de vue de l’usager)
 
-### INDICATEUR 5.1 : Taux de notoriété de l’ASN auprès du grand public et taux de satisfaction sur sa mission d’information des publics.
-
 <!-- tableau id=p111-t429 pages=111 -->
-INDICATEUR 5.1 : Taux de notoriété de l’ASN auprès du grand public et taux de satisfaction sur sa mission d’information des publics.
+- **Titre** : INDICATEUR 5.1 : Taux de notoriété de l’ASN auprès du grand public et taux de satisfaction sur sa mission d’information des publics.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3497,10 +3318,8 @@ Il ressort de cette dernière étude une hausse de la notoriété de l'ASN aupr�
 
 Le niveau de satisfaction concernant l’information perçue a également augmenté, parallèlement à une amélioration de la confiance vis à vis du nucléaire, en passant de 22 à 27%. La perception de la mission d’information  de l’ASN vis-à-vis du grand public reste néanmoins moins importante que celle de ses fonctions de contrôle ou de réglementation. OBJECTIF n° 6 : Renforcer la capacité des PME à accéder aux technologies productives, organisationnelles, et à l’information (du point de vue du citoyen et du contribuable)
 
-### INDICATEUR 6.1 : Nombre de PME impliquées dans des actions collectives régionales / nombre de PME (suivi régional).
-
 <!-- tableau id=p112-t295 pages=112 -->
-INDICATEUR 6.1 : Nombre de PME impliquées dans des actions collectives régionales / nombre de PME (suivi régional).
+- **Titre** : INDICATEUR 6.1 : Nombre de PME impliquées dans des actions collectives régionales / nombre de PME (suivi régional).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3509,10 +3328,8 @@ INDICATEUR 6.1 : Nombre de PME impliquées dans des actions collectives régiona
 
 Commentaires techniques : La cible 2006 de 20 % est largement dépassée, sans que ce très bon résultat soit directement conclusif en termes de performance de l’action des DRIRE. En effet, le retour d’expérience de 2006 a mis en évidence une difficulté qui tend à en atténuer quelque peu la portée, dans la mesure où le dénombrement précis des PME, au titre de leur implication dans des actions collectives régionales, s’est révélé un exercice difficile sur le plan méthodologique. Ainsi le contenu et la durée très variables des actions posent la question de la signification réelle d’une donnée, dès lors qu’elle mêle des actions de sensibilisation ponctuelles, impliquant un grand nombre d’entreprises, et des actions d’accompagnement plus ciblées et plus approfondies, associant un nombre restreint d’entreprises, parfois sur plusieurs années. Autre difficulté méthodologique : les modes de décomptes variables induits par la participation, la même année, de certaines entreprises à plusieurs opérations. Si cet indicateur ne constitue pas directement une mesure de la performance de  l’action 4 du programme, il doit cependant faire l’objet d’un suivi particulier, dans chaque région (le ratio figure au nombre des indicateurs opérationnels des BOP déconcentrés), et au niveau national. En effet, il permet de traduire à la fois l’adéquation des actions collectives menées avec les besoins des PME locales, et l’adhésion de celles-ci à une démarche collective de progrès, autour des enjeux nationaux définis par le ministère chargé de l’industrie. En ce sens, il constitue un outil, sinon de mesure, du moins d’approche du niveau de pénétration, au sein du tissu industriel régional,  des enjeux du développement et de la compétitivité. Cet indicateur est devenu un indicateur de contexte depuis le Programme Annuel de Performance 2007. Le retour d’expérience 2006 conduit à redéfinir précisément les modalités de calcul du ratio, de manière à en fiabiliser la restitution et le rendre pertinent et exploitable en 2007, comme élément de contexte important pour situer l’action impulsée par les DRIRE : la cible de ce ratio telle que fixée à 20 % en moyenne nationale annuelle vise à traduire l’idée qu’en quelques années, une part significative des entreprises industrielles dans chaque région aura pu bénéficier des dispositifs mis en place dans le cadre des politiques jugées prioritaires par le ministre.
 
-### INDICATEUR 6.2 : Financements totaux des actions collectives rapportés aux financements engagés par les DRIRE.
-
 <!-- tableau id=p112-t610 pages=112 -->
-INDICATEUR 6.2 : Financements totaux des actions collectives rapportés aux financements engagés par les DRIRE.
+- **Titre** : INDICATEUR 6.2 : Financements totaux des actions collectives rapportés aux financements engagés par les DRIRE.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3536,10 +3353,8 @@ Ces constats se trouvent confirmés par le contrôle de gestion au niveau des BO
 
 - mais aussi sur un nouveau volet prioritaire du métier du développement industriel, tel qu’inscrit dans la circulaire ministérielle du 23 novembre 2005, à savoir l’élaboration, par chaque DRIRE, d’études sectorielles, de diagnostics des enjeux industriels régionaux et d’analyses prospectives (par filières, thématiques ou avec une approche territoires), devant déboucher sur la mise en œuvre d’actions collectives concrètes OBJECTIF n° 7 : Optimiser la gestion des moyens, en limitant le coût de la fonction soutien des DRIRE par rapport aux autres actions (du point de vue du contribuable)
 
-### INDICATEUR 7.1 : Part des crédits du programme (hors DGSNR) consacrés aux fonctions soutien.
-
 <!-- tableau id=p113-t590 pages=113 -->
-INDICATEUR 7.1 : Part des crédits du programme (hors DGSNR) consacrés aux fonctions soutien.
+- **Titre** : INDICATEUR 7.1 : Part des crédits du programme (hors DGSNR) consacrés aux fonctions soutien.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3562,10 +3377,8 @@ L’obtention dès 2006 d’un bon résultat est à rapprocher des moyens d’ac
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p115-t252 pages=115 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3578,7 +3391,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p115-t488 pages=115 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3590,10 +3403,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 116 -->
 <!-- entete-page: 116 Contrôle et prévention des risques technologiques et développement industriel Programme n° 127 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### CONSOMMATION
-
 <!-- tableau id=p116-t131 pages=116 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3606,10 +3417,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -9 817 209 | -15 464 | -9 832 673 | -9 817 209 | -929 563 | -10 746 772 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p116-t378 pages=116 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3636,10 +3445,8 @@ La prévision de consommation d’emplois du programme s’élevait en LFI 2006 
 <!-- p. 117 -->
 <!-- entete-page: PLR 2006 Contrôle et prévention des risques technologiques et développement industriel JUSTIFICATION AU PREMIER EURO Programme n° 127 117 -->
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p117-t200 pages=117 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -3665,7 +3472,7 @@ Toutes catégories confondues, 146 départs sont intervenus en 2006, dont 48 au 
 #### LES ENTREES REALISEES EN 2006
 
 <!-- tableau id=p117-t781 pages=117 -->
-Le PAP 2006 prévoyait 113 entrées (ETPT). In fine, les mouvements réellement intervenus, en ETP, sont récapitulés ci-dessous.
+- **Titre** : Le PAP 2006 prévoyait 113 entrées (ETPT). In fine, les mouvements réellement intervenus, en ETP, sont récapitulés ci-dessous.
 
 |  | Catégorie A + | Catégorie A + | Catégorie A | Catégorie A | Catégorie B | Catégorie B | Catégorie C | Catégorie C |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3777,10 +3584,8 @@ L’exécution de la dépense des crédits hors titre 2 du programme, pour cette
 <!-- p. 121 -->
 <!-- entete-page: PLR 2006 Contrôle et prévention des risques technologiques et développement industriel JUSTIFICATION AU PREMIER EURO Programme n° 127 121 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p121-t174 pages=121 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3808,10 +3613,8 @@ Le taux de répartition des dépenses de crédits de paiement associés aux auto
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prévention des nuisances et des risques industriels
-
 <!-- tableau id=p122-t204 pages=122 -->
-ACTION n° 01 : Prévention des nuisances et des risques industriels
+- **Titre** : ACTION n° 01 : Prévention des nuisances et des risques industriels
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3819,10 +3622,8 @@ ACTION n° 01 : Prévention des nuisances et des risques industriels
 | Crédits de paiement |  |  | 76 527 061 | 119 557 | 76 646 618 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p122-t318 pages=122 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | Transfert de gestion en ETPT | EXECUTION 2006 |
 | --- | --- | --- |
@@ -3848,10 +3649,8 @@ Les Directions régionales de l’Industrie, de la recherche, et de l’environn
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p123-t180 pages=123 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3860,10 +3659,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement rattachées à l’action 1 correspondent à des dépenses de titre 3 dont l’imputation aurait due être effectuée sur l’action 5 « Soutien au réseau des DRIRE », comme indiqué ci-dessus.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p123-t319 pages=123 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3872,10 +3669,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d’investissement rattachées à l’action 1 correspondent à des dépenses dont l’imputation aurait due être effectuée sur l’action 5 « Soutien au réseau des DRIRE », comme indiqué ci-dessus.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p123-t458 pages=123 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3891,10 +3686,8 @@ Le MEDD ne transfère aucun crédit d’intervention dans le cadre de la mise en
 | Crédits de paiement | 48 619 835 | 3 090 000 | 44 513 450 | 3 122 815 | 47 636 265 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p123-t768 pages=123 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT LFI 2006 |
 | --- | --- |
@@ -3920,7 +3713,7 @@ EXECUTION 2006
 <!-- /tableau -->
 
 <!-- tableau id=p124-t202 pages=124 -->
-Le tableau ci-dessous donne la répartition des effectifs rattachés à l’action en fonction des différents métiers exercés dans le réseau des DRIRE :
+- **Titre** : Le tableau ci-dessous donne la répartition des effectifs rattachés à l’action en fonction des différents métiers exercés dans le réseau des DRIRE :
 
 |  | Nombre d'ETPT › ETPT LFI 2006 | Nombre d'ETPT › EXECUTION 2006 |
 | --- | --- | --- |
@@ -3933,10 +3726,8 @@ Le tableau ci-dessous donne la répartition des effectifs rattachés à l’acti
 
 L’écart entre l’enveloppe initiale et la consommation s’explique par les difficultés de répartition des dotations entre actions, dans un contexte de mise en place de nouveaux outils de décompte des ETPT et également par une évolution des tâches de contrôles de premier niveau vers des organismes agréés et leur remplacement par des tâches de contrôles de deuxième niveau ainsi que le renforcement du suivi du parc des appareils en service et du suivi du marché (importations/exportations). Pour 2007, cette situation a conduit à rééquilibrer l’enveloppe initiale pour 2007 en la ramenant à 806 ETPT. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p124-t484 pages=124 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3949,10 +3740,8 @@ Les dépenses de fonctionnement exécutées sur l’action correspondent à la r
 <!-- p. 125 -->
 <!-- entete-page: PLR 2006 Contrôle et prévention des risques technologiques et développement industriel JUSTIFICATION AU PREMIER EURO Programme n° 127 125 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p125-t150 pages=125 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3972,7 +3761,7 @@ Seules deux études initiées en 2005 et soldées en début d’exercice 2006 on
 ### VENTILATION DES EFFECTIFS
 
 <!-- tableau id=p125-t488 pages=125 -->
-Les effectifs de l’action 3 s’élèvent à 280 ETPT pour l’année 2006 avec un effectif de 295 ETP au 31 décembre. La ventilation par catégorie est la suivante :
+- **Titre** : Les effectifs de l’action 3 s’élèvent à 280 ETPT pour l’année 2006 avec un effectif de 295 ETP au 31 décembre. La ventilation par catégorie est la suivante :
 
 |  | ETPT LFI 2006 | EXECUTION 2006 |
 | --- | --- | --- |
@@ -3990,10 +3779,8 @@ La consommation est inférieure de 22 ETPT à la LFI, notamment, pour des raison
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p126-t180 pages=126 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4039,10 +3826,8 @@ Il convient de préciser que l’ASN bénéficie de prestations de services de l
 
 - poursuite de l’action du centre d’information et de documentation du public de l’ASN. Le soutien des porte-parole et des entités de l’ASN dans leurs relations avec le public et la presse : mise en place de la formation à la communication et des média trainings, organisation de cinq exercices de crise avec pression médiatique simulée dont un exercice majeur (Chinon en novembre) organisé avec le service d’information du Gouvernement et le SGDN, et au cours duquel était présent le ministre de l’industrie.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p127-t611 pages=127 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4055,10 +3840,8 @@ Ces dépenses inscrites en titre 5 de la LFI ont été exécutées en titre 3 et
 <!-- p. 128 -->
 <!-- entete-page: 128 Contrôle et prévention des risques technologiques et développement industriel Programme n° 127 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p128-t150 pages=128 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4078,10 +3861,8 @@ L’exécution de 2006 en titre 6 intègre les subventions versées par l’ASN 
 | Crédits de paiement | 29 800 806 | 65 860 627 | 27 274 485 | 59 697 104 | 86 971 589 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p128-t608 pages=128 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT LFI 2006 |
 | --- | --- |
@@ -4111,10 +3892,8 @@ L’écart entre l’enveloppe initiale et les consommations s’explique essent
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p129-t180 pages=129 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4136,10 +3915,8 @@ Aucun crédit de fonctionnement n’était rattaché à l’action n°4 Dévelop
 <!-- p. 130 -->
 <!-- entete-page: 130 Contrôle et prévention des risques technologiques et développement industriel Programme n° 127 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p130-t150 pages=130 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4149,10 +3926,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Le présent chapitre de dépenses est à rapprocher du précédent (fonctionnement) pour mesurer la consommation au regard des prévisions. Une partie des crédits a en effet fait l’objet de fongibilité pour permettre le paiement de dépenses  d’études relevant de la catégorie des dépenses de fonctionnement. D’autre part dans le cadre des Pôles Gestion Publique et Développement Economique (GPDE), les DRIRE ont été amenées à engager des actions visant à expliquer aux acteurs locaux publics et privés les enjeux de l’économie française (organisation de manifestations, publications…). Le montant de 119 839 € inscrit en consommation pour des dépenses en immobilisations corporelles de l’Etat concerne des dépenses imputées à tort sur cette catégorie.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p130-t386 pages=130 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4164,7 +3939,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p130-t532 pages=130 -->
-Le tableau ci-dessous retrace à partir des crédits ouverts en LFI, les mouvements intervenus en cours de gestion afin de présenter le montant des crédits réellement disponibles :
+- **Titre** : Le tableau ci-dessous retrace à partir des crédits ouverts en LFI, les mouvements intervenus en cours de gestion afin de présenter le montant des crédits réellement disponibles :
 
 |  | Autorisation d’engagement | Crédits de paiements |
 | --- | --- | --- |
@@ -4190,10 +3965,8 @@ Près de 600 actions collectives ont été lancées en 2006, pour un budget de 5
 | Crédits de paiement | 41 003 269 | 40 538 138 | 45 007 646 | 36 223 347 | 81 230 993 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p131-t649 pages=131 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT LFI 2006 | EXECUTION 2006 |
 | --- | --- | --- |
@@ -4209,10 +3982,8 @@ L’écart entre l’enveloppe initiale et la consommation s’explique essentie
 <!-- p. 132 -->
 <!-- entete-page: 132 Contrôle et prévention des risques technologiques et développement industriel Programme n° 127 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p132-t256 pages=132 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4226,10 +3997,8 @@ L’action 5 regroupe les crédits de fonctionnement mis en oeuvre dans le rése
 
 - au cadre de vie : ensemble des dépenses liées à la vie professionnelle des agents (mobilier, fournitures de bureau, abonnements…). Cette unité de justification correspond à 6 M€, soit 20,2 % dépenses globales de fonctionnement. à l’exercice des missions : ensemble des dépenses liées aux métiers (matériels et fournitures spécifiques, affranchissement, formation…). Cette unité de justification correspond à 10,3 M€, soit 34,8 % des dépenses globales de fonctionnement. On relève que les frais de déplacement liés à l’exercice des missions des DRIRE à l’échelon régional s’élèvent à 2,76 M€ et que les frais de formation des agents représentent un montant de 1,35 M€.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p132-t605 pages=132 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4249,10 +4018,8 @@ Le parc de véhicules du réseau des DRIRE se compose uniquement de véhicules d
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p134-t221 pages=134 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4407,10 +4174,8 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- p. 139 -->
 <!-- entete-page: PLR 2006 Contrôle et prévention des risques technologiques et développement industriel ANALYSE DES COÛTS Programme n° 127 139 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p139-t171 pages=139 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -4642,10 +4407,8 @@ La stratégie du programme, présentée dans le PAP 2006, repose sur 3 axes : - 
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p149-t254 pages=149 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4672,10 +4435,8 @@ La stratégie du programme, présentée dans le PAP 2006, repose sur 3 axes : - 
 <!-- p. 150 -->
 <!-- entete-page: 150 Régulation et sécurisation des échanges de biens et services Programme n° 199 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p150-t131 pages=150 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4704,10 +4465,8 @@ La stratégie du programme, présentée dans le PAP 2006, repose sur 3 axes : - 
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p151-t255 pages=151 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4723,10 +4482,8 @@ La stratégie du programme, présentée dans le PAP 2006, repose sur 3 axes : - 
 | Totaux |  | 1 234 341 788 | 598 043 446 | 62 036 641 | 9 549 981 | 1 903 971 856 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p151-t545 pages=151 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4793,10 +4550,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 154 -->
 <!-- entete-page: 154 Régulation et sécurisation des échanges de biens et services Programme n° 199 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p154-t237 pages=154 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4823,10 +4578,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p154-t668 pages=154 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4840,10 +4593,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p155-t274 pages=155 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4852,10 +4603,8 @@ DÉCRETS DE TRANSFERT
 | 16/12/2006 |  | 486 000 |  | 486 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p155-t393 pages=155 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4864,10 +4613,8 @@ DÉCRETS D’AVANCE
 | 06/12/2006 |  |  |  |  |  |  |  | 6 000 000 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT
-
 <!-- tableau id=p155-t513 pages=155 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4875,10 +4622,8 @@ ARRÊTÉS DE REPORT
 | 31/03/2006 |  | 13 240 066 |  | 15 135 714 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p155-t620 pages=155-156 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4955,10 +4700,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 157 -->
 <!-- entete-page: PLR 2006 Régulation et sécurisation des échanges de biens et services CRÉDITS DU PROGRAMME Programme n° 199 157 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p157-t150 pages=157 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4970,10 +4713,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p158-t236 pages=158 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -5058,10 +4799,8 @@ ACTION n° 09 : Soutien
 
 Commentaires techniques : La valeur des contrefaçons est obtenue en multipliant le nombre d'articles contrefaisants par la valeur marchande unitaire du produit de marque correspondant. Cet indicateur est disponible trimestriellement et annuellement. L'insuffisante harmonisation au niveau national de l'estimation de la valeur des produits authentiques contrefaits constitue un biais persistant de l'indicateur. La cible 2008 a été réévaluée dans le PAP 2007 à 340 M€.
 
-### INDICATEUR 1.2 : Taux de mise en conformité après contrôles effectués à la suite de rappels à règlementation
-
 <!-- tableau id=p161-t451 pages=161 -->
-INDICATEUR 1.2 : Taux de mise en conformité après contrôles effectués à la suite de rappels à règlementation
+- **Titre** : INDICATEUR 1.2 : Taux de mise en conformité après contrôles effectués à la suite de rappels à règlementation
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5071,7 +4810,7 @@ INDICATEUR 1.2 : Taux de mise en conformité après contrôles effectués à la 
 Commentaires techniques : Les valeurs absolues, qui permettent de vérifier que le volume d’activité n’a pas varié de façon excessive, sont les suivantes : Le souci d’avoir rapidement des mises en conformité a conduit, tout en suivant à titre interne cet indicateur, à retenir désormais dans le PAP 2007 un indicateur qui traduit bien la mise en conformité en matière de suites données aux contrôles, à savoir le taux de mesures administratives dans les suites.
 
 <!-- tableau id=p161-t562 pages=161 -->
-Données associées à l'indicateur
+- **Titre** : Données associées à l'indicateur
 
 |  | Unités | 2003 › Réalisation | 2004 › Réalisation | 2005 › Réalisation | 2006 › Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -5080,10 +4819,8 @@ Données associées à l'indicateur
 | ›› Nombre d’actions de contrôle mettant en évidence une mise en conformité après le rappel à réglementation initial | Nombre | 14.897 | 24.087 | 37.237 | 37.358 |
 <!-- /tableau -->
 
-### INDICATEUR 1.3 : Taux de suite opérationnelle des indices transmis aux services spécialisés
-
 <!-- tableau id=p161-t736 pages=161 -->
-INDICATEUR 1.3 : Taux de suite opérationnelle des indices transmis aux services spécialisés
+- **Titre** : INDICATEUR 1.3 : Taux de suite opérationnelle des indices transmis aux services spécialisés
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5104,10 +4841,8 @@ Commentaires techniques : Cet indicateur est complété par la mention des valeu
 | Nombre d’indices transmis aux services spécialisés | 287 | 144 | 201 |
 <!-- /tableau -->
 
-### INDICATEUR 1.4 : Nombre d’indices de pratiques anticoncurrentielles dans un secteur défini/nombre total d’indices recueillis (comparé à la part de ce secteur dans le PIB)
-
 <!-- tableau id=p162-t260 pages=162 -->
-INDICATEUR 1.4 : Nombre d’indices de pratiques anticoncurrentielles dans un secteur défini/nombre total d’indices recueillis (comparé à la part de ce secteur dans le PIB)
+- **Titre** : INDICATEUR 1.4 : Nombre d’indices de pratiques anticoncurrentielles dans un secteur défini/nombre total d’indices recueillis (comparé à la part de ce secteur dans le PIB)
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | (*) Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5137,10 +4872,8 @@ En ce qui concerne l’indicateur 1.1, le résultat de l'année 2006 exprimé en
 
 - la part des contrefaçons destinées au marché français ne cesse d'augmenter (plus de 50 % en 2006, contre 5 % en 2001). En outre, il est probable que les efforts d'information et de prévention auprès du public conduisent à un changement de comportement des voyageurs informés des risques liés à l'achat de contrefaçon, action dont l'impact se situe plutôt sur les produits de luxe, avec des conséquences directes sur l'évaluation du résultat en valeur. En ce qui concerne l’indicateur 1.2, l’objectif du taux de mise en conformité est d’obtenir, de la part des opérateurs économiques, le retour à une situation licite après le constat d’anomalies lors d’une première vérification. Cet objectif est atteint, avec un flux d’actions de contrôle suite à rappel de réglementation qui augmente de 1,2 % entre 2005 et 2006. La baisse du nombre d’actions de contrôle avec rappel de réglementation est à relier au développement des notifications d’information réglementaire, destinées aux infractions constatées les plus mineures, et qui ne justifient pas un suivi particulier. En 2007, cet indicateur est remplacé par le taux des mesures administratives dans les suites, afin d’orienter vers ce type de procédures les suites engagées après contrôle par la DGCCRF. En ce qui concerne l’indicateur 1.3, le taux de suites opérationnelles des indices permet de mesurer la qualité des indices de pratiques anticoncurrentielles recueillis par les enquêteurs. L’objectif est atteint avec le maintien d’une activité soutenue : 539 indices ont été détectés en 2006 (contre 540 en 2005). Les écarts observés sur les valeurs de 2005 sont dus à la réorganisation de la chaîne de traitement des indices de pratiques anticoncurrentielles. Cette réforme a permis un raccourcissement important des délais de traitement des indices ce qui explique que le résultat 2005 s’écarte sensiblement de la prévision, établie avant la réorganisation. Le mode de calcul de cet indicateur est modifié en 2007 afin de prendre en compte l’ensemble des indices détectés par les unités déconcentrées, et non seulement ceux transmis par les services interrégionaux spécialisés à l’administration centrale. Il vise à mettre en évidence la capacité des services à détecter des indices pouvant générer des suites. En ce qui concerne l’indicateur 1.4, les objectifs visent à éviter une concentration disproportionnée des indices de pratiques anticoncurrentielles sur certains secteurs d’activité économique. En effet, les marchés publics sont une source d’indices de pratiques anticoncurrentielles. Ils ont tendance à induire une surreprésentation du secteur du BTP dans les indices, alors que d’autres secteurs économiques de même importance sont moins représentés. La démarche visait à orienter, à coté du BTP, la recherche d’indices vers les secteurs à enjeux de la santé et des télécommunications. Cet objectif est atteint, mais le poids du BTP reste important. En 2007, cet indicateur est étendu aux services aux entreprises, aux secteurs de l’éducation, de la santé, des activités immobilières et du commerce, l’ensemble de ces secteurs représentant 50% du PIB. Le but poursuivi est de rapprocher la part d’indices détectés dans l’ensemble de ces secteurs, de leurs poids économiques. OBJECTIF n° 2 : Rendre des décisions de qualité dans les délais (du point de vue de l’usager)
 
-### INDICATEUR 2.1 : Délai moyen de réponse aux demandes d’avis
-
 <!-- tableau id=p163-t652 pages=163 -->
-INDICATEUR 2.1 : Délai moyen de réponse aux demandes d’avis
+- **Titre** : INDICATEUR 2.1 : Délai moyen de réponse aux demandes d’avis
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5153,10 +4886,8 @@ INDICATEUR 2.1 : Délai moyen de réponse aux demandes d’avis
 <!-- p. 164 -->
 <!-- entete-page: 164 Régulation et sécurisation des échanges de biens et services Programme n° 199 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-### INDICATEUR 2.2 : Délai de traitement des différends et plaintes
-
 <!-- tableau id=p164-t168 pages=164 -->
-INDICATEUR 2.2 : Délai de traitement des différends et plaintes
+- **Titre** : INDICATEUR 2.2 : Délai de traitement des différends et plaintes
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5188,10 +4919,8 @@ Les délais de traitement des différends à la CRE sont principalement détermi
 
 - indicateur Conseil de la Concurrence L'objectif 2006 de 15 mois était une simulation d'un régime de croisière possible. Il n'a pas été atteint en 2006, essentiellement à cause des contraintes procédurales. Cet objectif de 15 mois peut être maintenu à titre indicatif comme cible 2008, à la place du délai de 12 mois qui n'apparaît pas réaliste. Il est constaté une évolution favorable continue depuis 2004, puisque le délai moyen d'attente est passé de plus de deux ans en 2004, à 20 mois en 2005 puis 18 mois en 2006 - indicateur ARCEP La réalisation 2006 n’appelle pas d’observation particulière. OBJECTIF n° 3 : Améliorer la réactivité des services aux signalements de produits présentant des risques pour le consommateur (du point de vue du citoyen)
 
-### INDICATEUR 3.1 : Taux de fiches de conclusion transmises à l’unité d’alerte dans les 30 jours et taux de contre-visites chez les entreprises déclarant le signalant
-
 <!-- tableau id=p165-t421 pages=165 -->
-INDICATEUR 3.1 : Taux de fiches de conclusion transmises à l’unité d’alerte dans les 30 jours et taux de contre-visites chez les entreprises déclarant le signalant
+- **Titre** : INDICATEUR 3.1 : Taux de fiches de conclusion transmises à l’unité d’alerte dans les 30 jours et taux de contre-visites chez les entreprises déclarant le signalant
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5206,10 +4935,8 @@ L’indicateur a été mis en place à la suite d’une directive communautaire 
 <!-- p. 166 -->
 <!-- entete-page: 166 Régulation et sécurisation des échanges de biens et services Programme n° 199 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-### INDICATEUR 4.1 : Montant des saisies de stupéfiants, de tabacs et d’alcools de contrebande (valeur des marchandises saisies).
-
 <!-- tableau id=p166-t257 pages=166 -->
-INDICATEUR 4.1 : Montant des saisies de stupéfiants, de tabacs et d’alcools de contrebande (valeur des marchandises saisies).
+- **Titre** : INDICATEUR 4.1 : Montant des saisies de stupéfiants, de tabacs et d’alcools de contrebande (valeur des marchandises saisies).
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5235,10 +4962,8 @@ Commentaires techniques : Ces indicateurs sont calculés de manière automatisé
 
 ### OBJECTIF n° 5 : Augmenter la vitesse de passage en douane (du point de vue de l’usager)
 
-### INDICATEUR 5.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
-
 <!-- tableau id=p167-t187 pages=167 -->
-INDICATEUR 5.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
+- **Titre** : INDICATEUR 5.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5265,10 +4990,8 @@ Commentaires techniques : Pour la DGDDI, la mesure automatisée de l'indicateur 
 <!-- p. 168 -->
 <!-- entete-page: 168 Régulation et sécurisation des échanges de biens et services Programme n° 199 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-### INDICATEUR 6.2 : Taux de satisfaction des usagers
-
 <!-- tableau id=p168-t154 pages=168 -->
-INDICATEUR 6.2 : Taux de satisfaction des usagers
+- **Titre** : INDICATEUR 6.2 : Taux de satisfaction des usagers
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5284,10 +5007,8 @@ En ce qui concerne l’indicateur 6.1, pour la DGDDI, le résultat obtenu sur l�
 
 - un appel à candidature pour le renforcement des effectifs. En ce qui concerne l’indicateur 6.2, le résultat très positif du sondage annuel de satisfaction des usagers des services de la Douane souligne l’intérêt porté par les services à la qualité de la relation à l’usager. Le taux de satisfaction des publics de la DGCCRF est mesuré sur la base d’un questionnaire envoyé à la suite d’une demande écrite du public, pour qu’il exprime son avis. Le nombre de ces fiches d’avis envoyées aux publics augmente de 34,2% entre 2005 et 2006, avec un taux de retour en recul de 3,4 points (46,3% en 2005 contre 42,9% en 2006). C’est la baisse de ce taux de retour qui est principalement responsable de la dégradation du résultat. OBJECTIF n° 7 : Renforcer la présence des agents sur le terrain (du point de vue du contribuable)
 
-### INDICATEUR 7.1 : Taux de disponibilité opérationnelle des unités de surveillance (DGDDI).
-
 <!-- tableau id=p168-t741 pages=168 -->
-INDICATEUR 7.1 : Taux de disponibilité opérationnelle des unités de surveillance (DGDDI).
+- **Titre** : INDICATEUR 7.1 : Taux de disponibilité opérationnelle des unités de surveillance (DGDDI).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5299,10 +5020,8 @@ INDICATEUR 7.1 : Taux de disponibilité opérationnelle des unités de surveilla
 
 Commentaires techniques : Le calcul de l’indicateur repose sur le traitement automatisé de données de la gestion des activités des agents des unités de la surveillance. Ces données sont régulièrement contrôlées à travers leur confrontation avec les informations des rapports de mission, qui retracent au jour le jour l’emploi du temps des unités. L’indicateur rapporte le nombre d’heures opérationnelles au nombre d’heures dues (hors congés annuels). Le temps complémentaire (hors heures opérationnelles) correspond aux activités d’encadrement ou de gestion et aux activités de formation professionnelle ou d’entretien de matériel. Pour information, la cible a été révisée à la hausse dans le PAP 2007 (70 %).
 
-### INDICATEUR 7.2 : Temps consacré aux enquêtes (concurrence et marchés publics, protection économique du consommateur, qualité loyauté, sécurité du consommateur) rapporté au temps total travaillé (DGCCRF)
-
 <!-- tableau id=p169-t243 pages=169 -->
-INDICATEUR 7.2 : Temps consacré aux enquêtes (concurrence et marchés publics, protection économique du consommateur, qualité loyauté, sécurité du consommateur) rapporté au temps total travaillé (DGCCRF)
+- **Titre** : INDICATEUR 7.2 : Temps consacré aux enquêtes (concurrence et marchés publics, protection économique du consommateur, qualité loyauté, sécurité du consommateur) rapporté au temps total travaillé (DGCCRF)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5313,10 +5032,8 @@ INDICATEUR 7.2 : Temps consacré aux enquêtes (concurrence et marchés publics,
 
 En ce qui concerne l’indicateur 7.1, pour la DGDDI, la cible 2006 est atteinte ; ce résultat traduit la poursuite de la démarche managériale collectivement engagée visant à organiser au mieux des services de façon à augmenter la présence sur le terrain du plus grand nombre d’agents en service. En ce qui concerne l’indicateur 7.2, cet objectif vise à assurer une présence effective maximale du service sur le terrain (y compris des agents sédentaires de catégorie C pour réaliser des enquêtes simples) pour mieux surveiller les pratiques et comportements du marché. Il est atteint notamment en raison de la réforme conduite sur la  régionalisation des services. Celle-ci permet, en effet, un regroupement des tâches de gestion à ce niveau et une mutualisation des compétences, en particulier des enquêteurs. Pour information, dans le PAP 2007, la cible 2008 est révisée (73,2 %). OBJECTIF n° 8 : Mieux cibler les contrôles douaniers, à partir d’un dispositif d’évaluation du risque (du point de vue du contribuable)
 
-### INDICATEUR 8.1 : Montant moyen des droits ou taxes redressés par agent.
-
 <!-- tableau id=p169-t591 pages=169 -->
-INDICATEUR 8.1 : Montant moyen des droits ou taxes redressés par agent.
+- **Titre** : INDICATEUR 8.1 : Montant moyen des droits ou taxes redressés par agent.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5325,10 +5042,8 @@ INDICATEUR 8.1 : Montant moyen des droits ou taxes redressés par agent.
 
 Commentaires techniques : L’indicateur est calculé automatiquement à partir de données provenant d’une part de l’application nationale de gestion du contentieux douanier, et d’autre part, de l’application de gestion de l’activité des services. Il est disponible trimestriellement et annuellement, au niveau central et déconcentré. Pour information, la cible a été révisée à la hausse dans le PAP 2007 (115 000 €).
 
-### INDICATEUR 8.2 : Montant moyen des droits redressés par enquête.
-
 <!-- tableau id=p169-t746 pages=169 -->
-INDICATEUR 8.2 : Montant moyen des droits redressés par enquête.
+- **Titre** : INDICATEUR 8.2 : Montant moyen des droits redressés par enquête.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5342,20 +5057,16 @@ Commentaires techniques : L’indicateur est calculé automatiquement à partir 
 
 En ce qui concerne l’indicateur 8.1, l’écart entre le résultat et la cible de l’indicateur « Montant des droits ou taxes redressés par agent » n’est pas lié à une baisse de l’intensité de contrôle, qui est stable par rapport aux années précédentes. Il semble davantage provenir de la diminution dans le résultat global de la part des constatations d’infraction portant sur des sommes fraudées importantes. En ce qui concerne l’indicateur 8.2 relatif au "montant moyen des droits redressés par enquête", l’atteinte de la cible traduit la qualité du ciblage des dossiers à enjeu et la bonne maîtrise par les agents des réglementations douanières et fiscales dont ils sont chargés de contrôler la correcte application. OBJECTIF n° 9 : Optimiser les contributions au service public de l’électricité, de la poste et des télécommunications (du point de vue du citoyen et du contribuable)
 
-### INDICATEUR 9.1 : Taux de recouvrement des différentes taxes et redevances perçues par l’ARCEP
-
 <!-- tableau id=p170-t432 pages=170 -->
-INDICATEUR 9.1 : Taux de recouvrement des différentes taxes et redevances perçues par l’ARCEP
+- **Titre** : INDICATEUR 9.1 : Taux de recouvrement des différentes taxes et redevances perçues par l’ARCEP
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 96,79 | Indicateur abandonné en 2007 | 97 | Indicateur abandonné en 2007 | Indicateur abandonné en 2007 | 97 |
 <!-- /tableau -->
 
-### INDICATEUR 9.2 : Délai moyen de relance des contributeurs déclarés à la contribution au service public de l’électricité (CSPE) en défaut de paiement
-
 <!-- tableau id=p170-t567 pages=170 -->
-INDICATEUR 9.2 : Délai moyen de relance des contributeurs déclarés à la contribution au service public de l’électricité (CSPE) en défaut de paiement
+- **Titre** : INDICATEUR 9.2 : Délai moyen de relance des contributeurs déclarés à la contribution au service public de l’électricité (CSPE) en défaut de paiement
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5373,10 +5084,8 @@ L'objectif n° 9 et ses deux indicateurs associés ont été abandonnés dans le
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p171-t252 pages=171 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5393,7 +5102,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p171-t562 pages=171 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5405,10 +5114,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 172 -->
 <!-- entete-page: 172 Régulation et sécurisation des échanges de biens et services Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### CONSOMMATION
-
 <!-- tableau id=p172-t131 pages=172 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5425,10 +5132,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -8 101 318 | -33 982 457 | -42 083 775 | -8 101 318 | -19 171 629 | -27 272 947 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p172-t452 pages=172 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5459,10 +5164,8 @@ La prévision de consommation d’emplois du programme s’élevait en 2006 à 2
 
 - des départs à la retraite plus nombreux que prévu qui n’ont été compensés que partiellement en gestion 2006.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p173-t214 pages=173 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -5485,7 +5188,7 @@ La structure des emplois du programme se caractérise ainsi par une prédominanc
 #### LES SORTIES REALISEES EN 2006
 
 <!-- tableau id=p173-t568 pages=173 -->
-CATÉGORIE A + CATÉGORIE A CATÉGORIE B CATÉGORIE C
+- **Titre** : CATÉGORIE A + CATÉGORIE A CATÉGORIE B CATÉGORIE C
 
 | ANNÉE 2006 | P.A.P. (ETPT) | R.A.P. (ETP) | P.A.P. (ETPT) | R.A.P. (ETP) | P.A.P. (ETPT) | R.A.P. (ETP) | P.A.P. (ETPT) | R.A.P. (ETP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5498,7 +5201,7 @@ CATÉGORIE A + CATÉGORIE A CATÉGORIE B CATÉGORIE C
 #### LES ENTREES REALISEES EN 2006
 
 <!-- tableau id=p173-t768 pages=173 -->
-Le PAP 2006 prévoyait 1 273 entrées. In fine, les mouvements réellement intervenus sont récapitulés ci-dessous. CATÉGORIE A + CATÉGORIE A CATÉGORIE B CATÉGORIE C
+- **Titre** : Le PAP 2006 prévoyait 1 273 entrées. In fine, les mouvements réellement intervenus sont récapitulés ci-dessous. CATÉGORIE A + CATÉGORIE A CATÉGORIE B CATÉGORIE C
 
 | ANNÉE 2006 | P.A.P. (ETPT) | R.A.P. (ETP) | P.A.P. (ETPT) | R.A.P. (ETP) | P.A.P. (ETPT) | R.A.P. (ETP) | P.A.P. (ETPT) | R.A.P. (ETP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5623,7 +5326,7 @@ Crédits consommés en 2006 (exécution retraitée) – DGDDI action 9 – hors 
 <!-- /tableau -->
 
 <!-- tableau id=p177-t178 pages=177 -->
-Crédits consommés en 2006 (exécution retraitée) – DGDDI et DGCCRF action 9 – hors titre 2
+- **Titre** : Crédits consommés en 2006 (exécution retraitée) – DGDDI et DGCCRF action 9 – hors titre 2
 
 |  | Hors titre 2 |
 | --- | --- |
@@ -5642,7 +5345,7 @@ Dépenses par nature Les données indiquées pour les jours enquêteurs et les a
 <!-- /tableau -->
 
 <!-- tableau id=p177-t456 pages=177 -->
-Les coûts présentés dans le tableau ci-dessus sont calculés à partir des crédits consommés pour 2006 (soit 55 007 775 €). Déterminants physiques de la dépense de l’action 3
+- **Titre** : Les coûts présentés dans le tableau ci-dessus sont calculés à partir des crédits consommés pour 2006 (soit 55 007 775 €). Déterminants physiques de la dépense de l’action 3
 
 | Action 3 | Affichés en PAP 2006 | Constatés au cours de l'exercice 2006 |
 | --- | --- | --- |
@@ -5689,7 +5392,7 @@ Déterminants physiques de la dépense action 4
 <!-- /tableau -->
 
 <!-- tableau id=p178-t577 pages=178 -->
-Les coûts présentés dans le tableau ci-dessus sont calculés à partir des crédits consommés pour 2006 (soit 38 736 680 €).
+- **Titre** : Les coûts présentés dans le tableau ci-dessus sont calculés à partir des crédits consommés pour 2006 (soit 38 736 680 €).
 
 | Actions n°1, 2, 5 et 9 | Nombre d'unités d'oeuvre | Coût unitaire moyen |
 | --- | --- | --- |
@@ -5708,10 +5411,8 @@ Les coûts présentés dans le tableau ci-dessus sont calculés à partir des cr
 <!-- p. 180 -->
 <!-- entete-page: 180 Régulation et sécurisation des échanges de biens et services Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p180-t170 pages=180 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -5741,10 +5442,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Régulation concurrentielle des marchés
-
 <!-- tableau id=p181-t204 pages=181 -->
-ACTION n° 01 : Régulation concurrentielle des marchés
+- **Titre** : ACTION n° 01 : Régulation concurrentielle des marchés
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5752,10 +5451,8 @@ ACTION n° 01 : Régulation concurrentielle des marchés
 | Crédits de paiement | 55 088 527 | 0 | 55 007 775 | 3 464 | 55 011 239 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p181-t320 pages=181 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT Prévisions | ETPT consommés |
 | --- | --- | --- |
@@ -5768,10 +5465,8 @@ VENTILATION DES EFFECTIFS
 
 La répartition des effectifs est conforme à la prévision figurant dans le projet annuel de performance. Les variations d'effectifs entre A et A + résultent d'une modification de la répartition des grades entre ces 2 catégories. La consommation totale inférieure à la prévision est liée aux vacances d'emploi constatées en 2006 par rapport au plafond d'emploi de la DGCCRF. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p181-t528 pages=181 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5780,10 +5475,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits communs aux trois actions de la DGCCRF ("régulation concurrentielle des marchés", "protection économique du consommateur" et "sécurité du consommateur") correspondant aux dépenses locatives, aux véhicules de services des enquêteurs, à la formation, à la communication, à l'informatique et au pilotage sont inscrits à l'action n°9 " soutien". Des dépenses de fonctionnement ont été imputées par erreur sur cette action.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p181-t720 pages=181 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5816,10 +5509,8 @@ Les crédits d'investissement de l'action n°1 sont inscrits dans l'action n°9 
 
 La répartition des effectifs est conforme à la prévision figurant dans le projet annuel de performance. Les variations d'effectifs entre A et A + résultent d'une modification de la répartition des grades entre ces 2 catégories. La consommation totale inférieure à la prévision est liée aux vacances d'emploi constatées en 2006 par rapport au plafond d'emploi de la DGCCRF. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p182-t550 pages=182 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5833,7 +5524,7 @@ Les dépenses de fonctionnement figurant à l’action 2 correspondent exclusive
 <!-- entete-page: PLR 2006 Régulation et sécurisation des échanges de biens et services JUSTIFICATION AU PREMIER EURO Programme n° 199 183 -->
 
 <!-- tableau id=p183-t141 pages=183 -->
-La présentation de l'exécution retraitée pour les dépenses de fonctionnement de l'action 2 est la suivante :
+- **Titre** : La présentation de l'exécution retraitée pour les dépenses de fonctionnement de l'action 2 est la suivante :
 
 |  | Prévision | Réalisation retraitée |
 | --- | --- | --- |
@@ -5841,10 +5532,8 @@ La présentation de l'exécution retraitée pour les dépenses de fonctionnement
 | CP | 3 811 225 | 3 811 225 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p183-t240 pages=183 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5869,10 +5558,8 @@ Les consommations constatées correspondent sensiblement aux prévisions. Des co
 | Crédits de paiement | 339 988 962 | 411 239 110 | 324 113 458 | 351 533 361 | 675 646 819 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p183-t698 pages=183 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT Prévisions |
 | --- | --- |
@@ -5900,10 +5587,8 @@ ETPT Consommés
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p184-t193 pages=184 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5933,10 +5618,8 @@ Les crédits de fonctionnement consommés au titre de l’action 3 ont été app
 <!-- p. 185 -->
 <!-- entete-page: PLR 2006 Régulation et sécurisation des échanges de biens et services JUSTIFICATION AU PREMIER EURO Programme n° 199 185 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p185-t201 pages=185 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5955,10 +5638,8 @@ Compte tenu du mode d’organisation de la dépense entre les trois actions du s
 
 Les crédits d’investissement (CP) consacrés en 2006 à l’action n°3 ont été inférieurs au niveau initialement prévu. L’écart constaté provient du fait que le montant inscrit en LFI comportait une provision pour opérations d’entretien d'urgence qui n’a pas été consommée en totalité. Les crédits consommés ont permis de réhabiliter plusieurs bâtiments occupés par des services relevant de cette action, d’améliorer l’équipement scientifique des laboratoires des douanes et de renouveler le parc automobile des services participant à cette action.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p185-t516 pages=185 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5998,10 +5679,8 @@ Les dépenses d’intervention de l’action 3 comportent un montant de crédits
 | Crédits de paiement | 448 069 490 | 80 341 776 | 441 595 799 | 18 890 967 | 460 486 766 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p186-t509 pages=186 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT Prévisions | ETPT Consommés |
 | --- | --- | --- |
@@ -6014,10 +5693,8 @@ VENTILATION DES EFFECTIFS
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p186-t683 pages=186 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6047,10 +5724,8 @@ Les dépenses de fonctionnement relatives à l’action n°4 correspondent sensi
 
 - du renchérissement du coût des carburants consommés par les flottes de véhicules automobiles, d'aéronefs et de navires de la DGDDI.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p187-t503 pages=187 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6088,10 +5763,8 @@ Elles ont également concerné la poursuite des chantiers de construction des bu
 
 - la mise en œuvre d’un important plan d’accompagnement immobilier de la réorganisation des services de la surveillance. Il est à souligner que les nouvelles règles d’imputation comptable liées à la LOLF conduisent à considérer comme relevant de l’investissement des dépenses jusqu’à présent qualifiées de fonctionnement.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p188-t538 pages=188 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6113,10 +5786,8 @@ Ces dépenses comportent la part, pour un montant de 806 545 euros, de la subven
 <!-- p. 189 -->
 <!-- entete-page: PLR 2006 Régulation et sécurisation des échanges de biens et services JUSTIFICATION AU PREMIER EURO Programme n° 199 189 -->
 
-### ACTION n° 05 : Sécurité du consommateur
-
 <!-- tableau id=p189-t185 pages=189 -->
-ACTION n° 05 : Sécurité du consommateur
+- **Titre** : ACTION n° 05 : Sécurité du consommateur
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6124,10 +5795,8 @@ ACTION n° 05 : Sécurité du consommateur
 | Crédits de paiement | 38 769 069 | 250 000 | 38 736 680 | 275 177 | 39 011 857 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p189-t301 pages=189 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT Prévisions | ETPT consommés |
 | --- | --- | --- |
@@ -6140,10 +5809,8 @@ VENTILATION DES EFFECTIFS
 
 La répartition des effectifs est conforme à la prévision figurant dans le projet annuel de performance. Les variations d'effectifs entre A et A + résultent d'une modification de la répartition des grades entre ces 2 catégories en application d’une convention ministérielle de gestion. La consommation totale inférieure à la prévision est liée aux vacances d'emploi constatées en 2006 par rapport au plafond d'emploi de la DGCCRF. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p189-t536 pages=189 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6171,10 +5838,8 @@ Les crédits consommés correspondent à la réalisation des études menées par
 | Crédits de paiement | 8 889 178 | 2 527 526 | 7 053 454 | 2 763 557 | 9 817 011 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p190-t386 pages=190 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT LFI 2006 (PAP › 2006) |
 | --- | --- |
@@ -6197,10 +5862,8 @@ EXECUTION 2006
 
 112 JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p190-t566 pages=190 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6233,10 +5896,8 @@ Les dépenses d’informatiques sont sensiblement supérieures à celles prévue
 | Crédits de paiement | 10 269 819 | 7 360 734 | 9 022 495 | 6 054 051 | 15 076 546 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p191-t402 pages=191 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT LFI 2006 (PAP › 2006) | EXECUTION 2006 |
 | --- | --- | --- |
@@ -6252,10 +5913,8 @@ VENTILATION DES EFFECTIFS
 
 Le niveau des effectifs atteint ainsi que celui de la consommation des crédits de personnel sont le résultat de l’important turn-over des effectifs de la CRE au cours de l’exercice 2006. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p191-t641 pages=191 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6268,10 +5927,8 @@ Les dépenses immobilières au sens large (loyer, charges, maintenance, nettoyag
 <!-- p. 192 -->
 <!-- entete-page: 192 Régulation et sécurisation des échanges de biens et services Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p192-t150 pages=192 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6287,10 +5944,8 @@ Les crédits inscrits au titre de l’investissement en loi de finances initiale
 | Crédits de paiement | 13 420 852 | 7 667 576 | 12 783 933 | 7 309 705 | 20 093 638 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p192-t418 pages=192 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT LFI 2006 (PAP 2006) | EXECUTION 2006 |
 | --- | --- | --- |
@@ -6303,10 +5958,8 @@ VENTILATION DES EFFECTIFS
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p192-t600 pages=192 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6331,10 +5984,8 @@ Les dépenses ordonnancées sur ce poste s’élèvent à 79 K€ (dont 18,8 K�
 
 - les honoraires d’avocats, qui progressent (267 K€ contre 154 K€ en 2005) suite aux contentieux de plus en plus nombreux et dont la tendance devrait se poursuivre en 2007.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p193-t726 pages=193 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6346,10 +5997,8 @@ Les crédits correspondent à des dépenses de mobilier (cf supra)
 <!-- p. 194 -->
 <!-- entete-page: 194 Régulation et sécurisation des échanges de biens et services Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### ACTION n° 09 : Soutien
-
 <!-- tableau id=p194-t160 pages=194 -->
-ACTION n° 09 : Soutien
+- **Titre** : ACTION n° 09 : Soutien
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6357,10 +6006,8 @@ ACTION n° 09 : Soutien
 | Crédits de paiement | 240 853 995 | 111 691 643 | 252 081 629 | 204 959 031 | 457 040 660 |
 <!-- /tableau -->
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p194-t276 pages=194 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT Prévisions | ETPT Consommés |
 | --- | --- | --- |
@@ -6373,10 +6020,8 @@ VENTILATION DES EFFECTIFS
 
 La répartition des effectifs est conforme à la prévision figurant dans le projet annuel de performance. Les variations d'effectifs entre A et A + résultent d'une comptabilisation plus précise des effectifs de ces deux catégories. La consommation totale inférieure à la prévision est liée aux vacances d'emploi constatées en 2006 par rapport au plafond d'emploi des deux directions (Douanes et DGCCRF). JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p194-t520 pages=194 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6404,10 +6049,8 @@ Les dépenses de fonctionnement de la DGDDI correspondent aux dépenses des serv
 <!-- p. 196 -->
 <!-- entete-page: 196 Régulation et sécurisation des échanges de biens et services Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p196-t150 pages=196 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6427,10 +6070,8 @@ Compte tenu du mode d’organisation de la dépense entre les trois actions du s
 
 Les dépenses d’investissement décrites ci-dessous regroupent les opérations de la DGDDI et de la DGCCRF Pour la DGDDI Les dépenses d’investissement relevant de l’action n°9 s’élèvent à 8,16 M€ en AE et 9,84 M€ en CP Les dépenses immobilières s’élèvent à 5,16 M€ en AE et à 6,85 M€ en CP. Elles ont permis de poursuivre des opérations immobilières déjà engagées, notamment liées à la réorganisation des services de l’administration générale (regroupement des fonctions budgétaires et logistiques au sein des directions interrégionales des douanes), et de faire face aux dépenses d’entretien que nécessite la conservation du patrimoine domanial occupé par les services douaniers. Les deux principales opérations ainsi financées ont été la poursuite de la rénovation de la cité domaniale de La Joliette à Marseille (4,23 M€) et l’acquisition de bâtiments appartenant à Aéroports de Paris sur les plate-formes de Roissy et du Bourget (1,36 M€). Dans les dépenses d’investissement figurent également celles consacrées à l'acquisition de véhicules automobiles (crédits inscrits en titre 3 en LFI 2006) pour un montant de 1,6 M€. Pour la DGCCRF Les dépenses d'investissement de la DGCCRF s'élèvent à 7,6 M d'€ en 2006. L'écart très important entre les montants inscrits en prévision et l'exécution réelle s'explique par l'achèvement de la construction du laboratoire de Pessac et l'acquisition des premiers matériels scientifiques pour lesquelles la direction a bénéficié de financements exceptionnels. Ces dépenses correspondent également à le poursuite d'opérations immobilières déjà engagées, les principales étant la réhabilitation des laboratoires de Massy et de Strasbourg. Dans les dépenses d'investissement figurent également celles consacrées à l'acquisition de matériels spécifiques pour les laboratoires.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p196-t715 pages=196 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6456,10 +6097,8 @@ Compte tenu du mode d’organisation de la dépense entre les trois actions du s
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p198-t221 pages=198 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6469,10 +6108,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 3 811 225 | 3 811 225 | 2 964 987 | 1 905 613 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p198-t396 pages=198 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -6484,7 +6121,7 @@ CONSOLIDATION DES EMPLOIS
 ### ANALYSE DES RÉSULTATS
 
 <!-- tableau id=p198-t573 pages=198 -->
-Compte tenu d'erreurs d'imputation, l'exécution 2006 doit être retraitée comme suit :
+- **Titre** : Compte tenu d'erreurs d'imputation, l'exécution 2006 doit être retraitée comme suit :
 
 | Nature de la dépense | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6559,10 +6196,8 @@ Soutien
 <!-- p. 201 -->
 <!-- entete-page: PLR 2006 Régulation et sécurisation des échanges de biens et services ANALYSE DES COÛTS Programme n° 199 201 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p201-t147 pages=201 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -6783,10 +6418,8 @@ Responsable du programme 174 jusqu’en février 2007. Pierre-Franck CHEVET lui 
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p211-t254 pages=211 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6805,10 +6438,8 @@ Responsable du programme 174 jusqu’en février 2007. Pierre-Franck CHEVET lui 
 | Totaux y.c. FDC et ADP ouverts | 0 | 648 262 736 | 648 262 736 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p211-t521 pages=211 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6832,10 +6463,8 @@ Responsable du programme 174 jusqu’en février 2007. Pierre-Franck CHEVET lui 
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p212-t255 pages=212 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -6846,10 +6475,8 @@ Responsable du programme 174 jusqu’en février 2007. Pierre-Franck CHEVET lui 
 | Totaux |  | 47 685 956 | 29 014 816 | 556 647 484 | 633 348 256 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p212-t442 pages=212 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -6901,10 +6528,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 215 -->
 <!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 174 Passifs financiers miniers 215 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p215-t237 pages=215 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6925,10 +6550,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p215-t591 pages=215 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6942,20 +6565,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT
-
 <!-- tableau id=p216-t274 pages=216 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 12 800 000 |  | 11 058 198 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p216-t369 pages=216 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6967,10 +6586,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p217-t236 pages=217 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -7060,10 +6677,8 @@ Les résultats sont conformes aux attentes et traduisent les efforts menés par 
 
 ### OBJECTIF n° 2 : Maîtriser le coût et le délai de la mise en sécurité (du point de vue de l’usager et du contribuable)
 
-### INDICATEUR 2.1 : Ecart moyen entre les devis et le coût des travaux in fine pour les chantiers achevés dans l’année.
-
 <!-- tableau id=p221-t211 pages=221 -->
-INDICATEUR 2.1 : Ecart moyen entre les devis et le coût des travaux in fine pour les chantiers achevés dans l’année.
+- **Titre** : INDICATEUR 2.1 : Ecart moyen entre les devis et le coût des travaux in fine pour les chantiers achevés dans l’année.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7072,10 +6687,8 @@ INDICATEUR 2.1 : Ecart moyen entre les devis et le coût des travaux in fine pou
 
 Commentaires techniques : Mode de calcul : Indicateur = 100 x (Σ coûts – Σ devis) / (Σ devis). Le symbole Σ désigne la somme totale sur tous les chantiers.
 
-### INDICATEUR 2.2 : Ecart moyen entre le nombre de mois prévus et le nombre de mois constatés pour la réalisation des travaux pour les chantiers achevés dans l’année
-
 <!-- tableau id=p221-t360 pages=221 -->
-INDICATEUR 2.2 : Ecart moyen entre le nombre de mois prévus et le nombre de mois constatés pour la réalisation des travaux pour les chantiers achevés dans l’année
+- **Titre** : INDICATEUR 2.2 : Ecart moyen entre le nombre de mois prévus et le nombre de mois constatés pour la réalisation des travaux pour les chantiers achevés dans l’année
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7091,30 +6704,24 @@ L’objectif est d’améliorer la qualité de l’action de l’administration 
 
 ### OBJECTIF n° 3 : Réduire le coût des expropriations, tout en maintenant la qualité du service à l’usager (du point de vue du citoyen, de l’usager et du contribuable)
 
-### INDICATEUR 3.1 : Délai moyen d’indemnisation des expropriés.
-
 <!-- tableau id=p222-t199 pages=222 -->
-INDICATEUR 3.1 : Délai moyen d’indemnisation des expropriés.
+- **Titre** : INDICATEUR 3.1 : Délai moyen d’indemnisation des expropriés.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mois | 10 | 7,5 | 8 | 8 | 6,5 | 7 |
 <!-- /tableau -->
 
-### INDICATEUR 3.2 : Pourcentage des expropriations réglées à l’amiable.
-
 <!-- tableau id=p222-t306 pages=222 -->
-INDICATEUR 3.2 : Pourcentage des expropriations réglées à l’amiable.
+- **Titre** : INDICATEUR 3.2 : Pourcentage des expropriations réglées à l’amiable.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 100 | 100 | 100 | 100 | 96 | 100 |
 <!-- /tableau -->
 
-### INDICATEUR 3.3 : Ecart moyen entre l’indemnisation effectivement versée aux expropriés, dans le cadre d’expropriations réglées à l’amiable, et l’estimation des domaines.
-
 <!-- tableau id=p222-t425 pages=222 -->
-INDICATEUR 3.3 : Ecart moyen entre l’indemnisation effectivement versée aux expropriés, dans le cadre d’expropriations réglées à l’amiable, et l’estimation des domaines.
+- **Titre** : INDICATEUR 3.3 : Ecart moyen entre l’indemnisation effectivement versée aux expropriés, dans le cadre d’expropriations réglées à l’amiable, et l’estimation des domaines.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7130,10 +6737,8 @@ Ces bons résultats globaux montrent que le processus d’expropriation, très d
 
 ### OBJECTIF n° 4 : Améliorer l’efficience de la gestion en maintenant la qualité de service, dans le versement aux mineurs des droits et prestations qui leur sont dus (du point de vue de l’usager et du contribuable)
 
-### INDICATEUR 4.1 : Coût de gestion/encours des prestations
-
 <!-- tableau id=p223-t199 pages=223 -->
-INDICATEUR 4.1 : Coût de gestion/encours des prestations
+- **Titre** : INDICATEUR 4.1 : Coût de gestion/encours des prestations
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7144,10 +6749,8 @@ INDICATEUR 4.1 : Coût de gestion/encours des prestations
 
 Commentaires techniques : Les coûts de gestion  regroupent : salaires et charges de personnel - personnel au statut ANGDM, CDD, Intérimaires, etc. -, dépenses de fonctionnement - affranchissement, télécom, fournitures, électricité, entretien, maintenance informatique, locations, honoraires, services bancaires, déplacements, missions, voyages, réception, etc. - impôts, taxes et assurances, amortissements, charges exceptionnelles, charges financières sur investissements.
 
-### INDICATEUR 4.2 : Pourcentage des bénéficiaires dont les prestations de logement et de chauffage en espèce ont été ordonnancées dans le trimestre de leur cessation d’activité.
-
 <!-- tableau id=p223-t405 pages=223 -->
-INDICATEUR 4.2 : Pourcentage des bénéficiaires dont les prestations de logement et de chauffage en espèce ont été ordonnancées dans le trimestre de leur cessation d’activité.
+- **Titre** : INDICATEUR 4.2 : Pourcentage des bénéficiaires dont les prestations de logement et de chauffage en espèce ont été ordonnancées dans le trimestre de leur cessation d’activité.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7162,10 +6765,8 @@ Commentaires techniques : Cet indicateur a été remplacé en octobre 2006 par l
 | % | _ | 82 | _ | _ | 77 | 85 |
 <!-- /tableau -->
 
-### INDICATEUR 4.3 : Pourcentage des personnels entrant en congé charbonnier de fin de carrière dont le paiement des prestations a été ordonnancé dans les trente jours suivant l’obtention de ce droit.
-
 <!-- tableau id=p223-t732 pages=223 -->
-INDICATEUR 4.3 : Pourcentage des personnels entrant en congé charbonnier de fin de carrière dont le paiement des prestations a été ordonnancé dans les trente jours suivant l’obtention de ce droit.
+- **Titre** : INDICATEUR 4.3 : Pourcentage des personnels entrant en congé charbonnier de fin de carrière dont le paiement des prestations a été ordonnancé dans les trente jours suivant l’obtention de ce droit.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7175,10 +6776,8 @@ INDICATEUR 4.3 : Pourcentage des personnels entrant en congé charbonnier de fin
 <!-- p. 224 -->
 <!-- entete-page: 224 Passifs financiers miniers Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-### INDICATEUR 4.4 : Taux de recouvrement des créances (créances recouvrées/créances constatées).
-
 <!-- tableau id=p224-t154 pages=224 -->
-INDICATEUR 4.4 : Taux de recouvrement des créances (créances recouvrées/créances constatées).
+- **Titre** : INDICATEUR 4.4 : Taux de recouvrement des créances (créances recouvrées/créances constatées).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7198,10 +6797,8 @@ L’année 2006 a constitué pour l’ANGDM une année de transition. Les résul
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p225-t252 pages=225 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7213,7 +6810,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p225-t459 pages=225 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7222,10 +6819,8 @@ LOI DE FINANCES INITIALE
 | Totaux | 0 | 648 262 736 | 648 262 736 | 0 | 639 337 817 | 639 337 817 |
 <!-- /tableau -->
 
-### CONSOMMATION
-
 <!-- tableau id=p225-t611 pages=225 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7262,7 +6857,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p227-t349 pages=227 -->
-9 827 863 639 337 817
+- **Titre** : 9 827 863 639 337 817
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -7314,10 +6909,8 @@ sur 2007
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Gestion de l’après-mines
-
 <!-- tableau id=p228-t204 pages=228 -->
-ACTION n° 01 : Gestion de l’après-mines
+- **Titre** : ACTION n° 01 : Gestion de l’après-mines
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7327,10 +6920,8 @@ ACTION n° 01 : Gestion de l’après-mines
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p228-t355 pages=228 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7365,10 +6956,8 @@ Les dépenses ont été imputées sur la catégorie 32 au lieu de la catégorie 
 
 - des dépenses d’un montant de 1,3 M€ pour le financement de la filiale STOCAMINE relatif au plan social et aux travaux de confinement ont été reportées sur 2007, - la liquidation de la filiale MSCA s’est soldée par un bonus de 0,5 M€, - les dépenses environnementales, notamment dans le domaine des réparations des dégâts de surface, ont été minorées de 2,6 M€, - des subventions environnementales d’un montant de 0,2 M€ ont été reçues par avance, - des dépenses relatives à la réhabilitation des carreaux miniers d’un montant de 0,3 M€ ont été retardées, - les dépenses de loyers pour le logement des ayants droit ont été moins importantes que prévu (0,5 M€), - une recette supplémentaire d’un montant de 0,6 M€ provenant de cessions immobilières a été enregistrée. D’autres dépenses non prévues ont été constatées : une dépense supplémentaire de 0,2 M€ liées aux installations minières de la direction technique, et le paiement à la CANSSM d’une somme de 0,7 M€, initialement prévu en 2005, correspondant à la péréquation logement de l’exercice 2002.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p229-t729 pages=229 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7409,10 +6998,8 @@ Bénéficiaire : GISOS : AE = CP = 0 € Les dépenses ont été imputées par e
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p231-t180 pages=231 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7428,10 +7015,8 @@ Une dépense de AE= 324 258 € relative à de l’accompagnement social a été
 
 Une dépense de AE= 332 451€ a été imputée par erreur dans la catégorie « dépenses pour immobilisations incorporelles de l’Etat » mais concerne une opération initiée en 2003 qui aurait due être imputée sur l’action 3 catégorie 51.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p231-t445 pages=231 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7455,10 +7040,8 @@ Les transferts aux ménages versés au titre des dépenses d’accompagnement so
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p232-t180 pages=232 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7483,10 +7066,8 @@ Dépenses de fonctionnement autres que celles de personnel : AE = 7 747 932 € 
 
 Quelques dossiers ont également été imputés sur ce titre à la demande des contrôleurs financiers locaux. Les montants exécutés sur ce titre s’élèvent à AE = 79 € et CP = 8 327 €.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p232-t642 pages=232 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7524,10 +7105,8 @@ LFI 2006 (en M€) Réalisation (en M€)
 <!-- p. 234 -->
 <!-- entete-page: 234 Passifs financiers miniers Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-### ACTION n° 04 : Prestations à certains retraités des mines
-
 <!-- tableau id=p234-t147 pages=234 -->
-ACTION n° 04 : Prestations à certains retraités des mines
+- **Titre** : ACTION n° 04 : Prestations à certains retraités des mines
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7537,10 +7116,8 @@ ACTION n° 04 : Prestations à certains retraités des mines
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p234-t299 pages=234 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7550,7 +7127,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### Subventions pour charges de services publics : AE = CP = 7 442 333 € Bénéficiaire : ANGDM : AE = CP = 7 442 333 €
 
 <!-- tableau id=p234-t461 pages=234 -->
-L’Agence nationale pour la garantie des droits des mineurs (ANGDM) fait l’objet d’un descriptif détaillé à la rubrique opérateurs de ce projet annuel de performance. Justification des dépenses :
+- **Titre** : L’Agence nationale pour la garantie des droits des mineurs (ANGDM) fait l’objet d’un descriptif détaillé à la rubrique opérateurs de ce projet annuel de performance. Justification des dépenses :
 
 | Dépenses fonctionnement Dont personnel Dont Autres charges fonct Dépenses Investissement | Prévu (PAP 2006) › 13 927 000 8 627 000 5 300 000 500 000 | Réalisé › 11 203 665 8 108 596 3 095 069 454 903 | Ecart › -2 723 335 : Réalisation inférieure à la prévision due notamment à des retards dans les recrutements et de nouvelles locations de locaux. -45 097 |
 | --- | --- | --- | --- |
@@ -7563,10 +7140,8 @@ L’Agence nationale pour la garantie des droits des mineurs (ANGDM) fait l’ob
 | Investissement | 0 | \+ 3 430 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p234-t730 pages=234 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7648,10 +7223,8 @@ La somme versée à la CSAO en 2006 a concerné le remboursement à cet organism
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p237-t221 pages=237 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7661,10 +7234,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 527 598 000 | 527 598 000 | 508 053 018 | 512 873 485 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p237-t396 pages=237 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -7697,10 +7268,9 @@ Les  crédits inscrits en LFI sont ceux qui ont été alloués à l’ANGDM, l�
 
 L’Agence Nationale pour la Garantie des Droits des Mineurs, établissement public administratif créé par la loi n° 2004-105 du 3 février 2004, est entrée en activité le 1er janvier 2005. L'Agence est placée sous la tutelle des ministres chargés des mines et du budget. Son conseil d'administration comprend, outre son Président, un représentant du ministre chargé des mines, un représentant du ministre chargé du budget, un représentant du ministre chargé de la sécurité sociale et un représentant du ministre chargé du logement, ainsi que 5 représentants des anciens mineurs et ardoisiers et 5 personnes désignées en raison de leur compétence en matière économique et sociale. La Directrice des ressources énergétiques et minérales (responsable d’UO) est commissaire du gouvernement. L’ANGDM a pour mission de garantir au nom de l’État l’application des droits sociaux des anciens mineurs des mines fermées. Elle peut de plus gérer les mêmes droits pour le compte d’entreprises minières et ardoisières en activité. Ses prestations concernent 185 000 bénéficiaires, dont 175 000 pour le compte de l’État. L’agence intervient dans le cadre de l’action 4 du programme « passifs financiers miniers ». Cette action a bénéficié en 2006 de 533,64 M€ de crédits dont 475,84 M€ pour l’ANGDM. L’activité de l’ANGDM poursuit directement l’objectif 4 du programme, « Améliorer l’efficience de la gestion en maintenant la qualité de service, dans le versement aux mineurs des droits et prestations qui leur sont dus ». Sa performance est mesurée par 4 indicateurs, repris dans le contrat d’objectifs et de performance signé le 8 février 2007 entre l’Etat et l’Agence. Les indicateurs décrits dans la partie performance de ce RAP ont été construits afin de mesurer tant la qualité de service (indicateurs 2 et 3) que l’efficience de la gestion (indicateurs 1 et 4) de l’agence.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p238-t511 pages=238 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p238-t511 pages=238 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7710,10 +7280,8 @@ FINANCEMENT DE L’ÉTAT
 | Totaux | 545 696 | 545 696 | 524 186 | 524 186 | 475 837 | 475 837 |
 <!-- /tableau -->
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p238-t625 pages=238 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -7728,33 +7296,31 @@ RESSOURCES DE L’OPÉRATEUR
 ### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p239-t154 pages=239 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 | Dépenses d’exploitation (y compris personnel) | 9 300* | 4 627 | 500 | 14 427 |
 | Totaux | 9 300* | 4 627 | 500 | 14 427 |
 
-* masse salariale globale de l’ANGDM, dont personnel de l’Agence, personnel de l’Agence mis à disposition de Charbonnages de France, personnel de l’Etat mis à disposition de l’Agence, personnel de Charbonnages de France mis à disposition de l’Agence et intérimaires. A noter que la prévision est égale à 8 627 000 € sur le périmètre retenu dans le tableau exécution.
+- **Note** : * masse salariale globale de l’ANGDM, dont personnel de l’Agence, personnel de l’Agence mis à disposition de Charbonnages de France, personnel de l’Etat mis à disposition de l’Agence, personnel de Charbonnages de France mis à disposition de l’Agence et intérimaires. A noter que la prévision est égale à 8 627 000 € sur le périmètre retenu dans le tableau exécution.
 <!-- /tableau -->
 
 <!-- tableau id=p239-t273 pages=239 -->
-Exécution (En milliers d’euros)
+- **Titre** : Exécution (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
 | Dépenses d’exploitation (y compris personnel) | 8 109* | 2 733 | 455 | 11 297 |
 | Totaux | 8 109* | 2 733 | 455 | 11 297 |
 
-* charges de personnel de l’ANGDM, sauf personnel de charbonnages de France mis à disposition de l’Agence et intérimaires. En 2006, l’ANGDM a distribué 696,3 M€ de prestations aux anciens mineurs des mines fermées et en activité dont :
+- **Note** : * charges de personnel de l’ANGDM, sauf personnel de charbonnages de France mis à disposition de l’Agence et intérimaires. En 2006, l’ANGDM a distribué 696,3 M€ de prestations aux anciens mineurs des mines fermées et en activité dont :
 <!-- /tableau -->
 
 - 468,4 M€ pour le compte de l'Etat aux anciens mineurs, financés par le programme, - 41,4 M€ pour le compte de l'Etat aux anciens mineurs, financés par le versement par CDF des soultes minières, - 10,5 M€ pour le compte de l'Etat aux anciens mineurs, financés par l’excédent de l’exercice 2006, - 176 M€ pour le compte de mines en activité à leurs mineurs actifs ou retraités.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p239-t477 pages=239 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -7772,10 +7338,8 @@ L‘écart constaté entre les ressources prévues (15,627 M€) et les ressourc
 <!-- p. 240 -->
 <!-- entete-page: 240 Passifs financiers miniers Programme n° 174 OPÉRATEURS PLR 2006 -->
 
-### BUREAU DE RECHERCHES GÉOLOGIQUES ET MINIÈRES (BRGM)
-
 <!-- tableau id=p240-t126 pages=240 -->
-BUREAU DE RECHERCHES GÉOLOGIQUES ET MINIÈRES (BRGM)
+- **Titre** : BUREAU DE RECHERCHES GÉOLOGIQUES ET MINIÈRES (BRGM)
 
 |  |
 | --- |
@@ -7797,10 +7361,9 @@ GEODERIS, créé fin 2001, est un GIP associant le BRGM et l’INERIS. Il est l�
 
 - Étude approfondie des zones à risque de fontis ; Regroupement des informations obtenues sur une base de données des sites miniers en cours de développement. Le programme de travail de GEODERIS est élaboré à partir de l’identification des besoins en région réalisée par les DRIRE avec l’appui des coordonnateurs de pôle après-mine. Ces besoins sont priorisés en tenant compte des capacités de GEODERIS et d’une coordination nationale sous la supervision de la sous direction de la sécurité industrielle et de la métrologie (SDSIM) de la DARQSI. Aux opérations locales s’ajoutent les prestations réalisées à la demande de l’administration centrale pour répondre à des besoins intéressant plusieurs régions. GEODERIS intervient directement dans le cadre de l’action 1 du programme « Gestion de l’après-mines » et de l’action 3 « Travaux de sécurité dans les mines et expropriations sur les sites miniers ».
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p240-t588 pages=240 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p240-t588 pages=240 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7812,17 +7375,17 @@ FINANCEMENT DE L’ÉTAT
 ### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p240-t707 pages=240 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 | Subventions | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
 | 8 970* | 0 | 0 | 0 | 8 970 |
 
-* dont 3 200 000€ pour charge de service publics et 5 770 000 € de subvention pour réalisation d’investissements pour l’État.
+- **Note** : * dont 3 200 000€ pour charge de service publics et 5 770 000 € de subvention pour réalisation d’investissements pour l’État.
 <!-- /tableau -->
 
 <!-- tableau id=p240-t773 pages=240 -->
-Exécution (En milliers d’euros)
+- **Titre** : Exécution (En milliers d’euros)
 
 | Subventions | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -7837,7 +7400,7 @@ Exécution (En milliers d’euros)
 ### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p241-t188 pages=241 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -7846,7 +7409,7 @@ Prévision (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p241-t265 pages=241 -->
-Exécution (En milliers d’euros)
+- **Titre** : Exécution (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -7854,10 +7417,8 @@ Exécution (En milliers d’euros)
 | Totaux | 2687 | 8235 | 45 | 10967 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p241-t381 pages=241 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -7925,10 +7486,8 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- p. 244 -->
 <!-- entete-page: 244 Passifs financiers miniers Programme n° 174 ANALYSE DES COÛTS PLR 2006 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p244-t147 pages=244 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -7957,10 +7516,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 
 ### ANALYSE DES RÉSULTATS
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p244-t676 pages=244 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2006 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2006 après ventilation externe | Écart à la prévision 2006 | Écart à l’exécution 2005 |
 | --- | --- | --- | --- | --- | --- |

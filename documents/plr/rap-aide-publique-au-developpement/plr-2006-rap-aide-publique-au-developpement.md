@@ -235,10 +235,8 @@ Par ailleurs, l’aide budgétaire globale est aujourd’hui pleinement considé
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t254 pages=14 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -256,10 +254,8 @@ Par ailleurs, l’aide budgétaire globale est aujourd’hui pleinement considé
 | Totaux y.c. FDC et ADP ouverts | 0 | 4 206 039 460 | 4 206 039 460 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p014-t507 pages=14 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -282,10 +278,8 @@ Par ailleurs, l’aide budgétaire globale est aujourd’hui pleinement considé
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -295,10 +289,8 @@ Par ailleurs, l’aide budgétaire globale est aujourd’hui pleinement considé
 | Totaux |  | 41 679 206 | 4 070 329 933 | 1 683 200 | 4 113 692 339 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t428 pages=15 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -347,10 +339,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 18 -->
 <!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -371,10 +361,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p018-t583 pages=18 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -388,40 +376,32 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## DÉCRETS DE DÉPENSES ACCIDENTELLES
-
 <!-- tableau id=p019-t274 pages=19 -->
-DÉCRETS DE DÉPENSES ACCIDENTELLES
+- **Titre** : DÉCRETS DE DÉPENSES ACCIDENTELLES
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/11/2006 |  | 75 914 325 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## DÉCRETS D’AVANCE
-
 <!-- tableau id=p019-t369 pages=19 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2006 |  |  |  |  |  | 1 193 373 |  | 1 193 373 |
 <!-- /tableau -->
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p019-t465 pages=19 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 251 053 |  | 2 958 432 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p019-t560 pages=19 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,10 +413,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -486,10 +464,8 @@ Commentaires techniques :
 
 Les résultats atteints en 2006 n’ont pu être mesurés faute d’une nomenclature sectorielle cohérente entre les différentes institutions. Cet indicateur de concentration sectorielle a été supprimé dans le PAP 2007 de même que le ministère des affaires étrangères a supprimé un indicateur analogue sur son programme 209. En effet, le grand nombre de secteurs prioritaires retenus rendait cet indicateur peu lisible et peu significatif.
 
-## INDICATEUR 1.2 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
-
 <!-- tableau id=p022-t467 pages=22 -->
-INDICATEUR 1.2 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
+- **Titre** : INDICATEUR 1.2 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -529,13 +505,11 @@ Comme l’illustre le tableau ci-dessus, les évolutions constatées en 2006 son
 | Fonds multilatéral du protocole de Montréal** | 2005 | 2,1% | 1,3% | 4,8% |
 | + | 2006 | 4,9% | 3,5% | 9,9% |
 
-*  hors fonds d’urgence pour le tremblement de terre au Pakistan (900 M$) et fonds pour le tsunami (570 M$) ** hors projets régionaux et globaux OBJECTIF n° 2 : Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement (du point de vue du contribuable)
+- **Note** : * hors fonds d’urgence pour le tremblement de terre au Pakistan (900 M$) et fonds pour le tsunami (570 M$) ** hors projets régionaux et globaux OBJECTIF n° 2 : Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement (du point de vue du contribuable)
 <!-- /tableau -->
 
-## INDICATEUR 2.1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
-
 <!-- tableau id=p023-t526 pages=23 -->
-INDICATEUR 2.1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
+- **Titre** : INDICATEUR 2.1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -559,10 +533,8 @@ Un bilan quantitatif et qualitatif des aides budgétaires globales 2006 fait app
 <!-- p. 24 -->
 <!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 3.1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat.
-
 <!-- tableau id=p024-t380 pages=24 -->
-INDICATEUR 3.1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat.
+- **Titre** : INDICATEUR 3.1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -571,10 +543,8 @@ INDICATEUR 3.1 : Montant d’aide au développement apportée par l’AFD sous f
 
 Commentaires techniques : L’effet de levier est un ratio d’efficience de l’activité de prêt et de garantie dans les Etats étrangers. Il permet de comparer le coût relatif pour l’Etat d’un niveau d’activité donné.
 
-## INDICATEUR 3.2 : Part des projets de l’AFD et de la Banque mondiale qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement
-
 <!-- tableau id=p024-t538 pages=24 -->
-INDICATEUR 3.2 : Part des projets de l’AFD et de la Banque mondiale qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement
+- **Titre** : INDICATEUR 3.2 : Part des projets de l’AFD et de la Banque mondiale qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,10 +558,8 @@ S’agissant de l’AFD, afin de disposer d'une cohorte de projets suffisante, l
 
 L’indicateur de la Banque mondiale prend en compte les données tous guichets confondus, calculées en moyenne triennale glissante. Ce mode de calcul permet de lisser la volatilité des résultats annuels et rend donc mieux compte de la tendance générale.
 
-## INDICATEUR 3.3 : Part des projets de l’AFD et de la Banque mondiale qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes à l’exécution
-
 <!-- tableau id=p024-t733 pages=24 -->
-INDICATEUR 3.3 : Part des projets de l’AFD et de la Banque mondiale qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes à l’exécution
+- **Titre** : INDICATEUR 3.3 : Part des projets de l’AFD et de la Banque mondiale qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes à l’exécution
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -647,20 +615,16 @@ Commentaires techniques :
 
 L'indicateur ressources propres ADETEF/ dotation budgétaire s'établit en 2006 à 2,59. Ce ratio traduit la forte croissance de l'activité sur financement multilatéral, notamment de l'Union Européenne. Cet indicateur a été supprimé dans le cadre du PAP 2007.
 
-## INDICATEUR 4.3 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet d’investissement.
-
 <!-- tableau id=p026-t496 pages=26 -->
-INDICATEUR 4.3 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet d’investissement.
+- **Titre** : INDICATEUR 4.3 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet d’investissement.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 20 |  | 20 | 20 | 19 | 22 |
 <!-- /tableau -->
 
-## INDICATEUR 4.4 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française
-
 <!-- tableau id=p026-t625 pages=26 -->
-INDICATEUR 4.4 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française
+- **Titre** : INDICATEUR 4.4 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -683,10 +647,8 @@ Pour l’année 2006, l’indicateur s’établit à un niveau estimé à 19% po
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p028-t252 pages=28 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -697,7 +659,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p028-t439 pages=28 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -706,10 +668,8 @@ LOI DE FINANCES INITIALE
 | Totaux | 0 | 4 206 039 460 | 4 206 039 460 | 0 | 947 825 936 | 947 825 936 |
 <!-- /tableau -->
 
-## CONSOMMATION
-
 <!-- tableau id=p028-t590 pages=28 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -738,7 +698,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p029-t349 pages=29 -->
-158 690 947 825 936
+- **Titre** : 158 690 947 825 936
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -790,10 +750,8 @@ sur 2007
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Aide économique et financière multilatérale
-
 <!-- tableau id=p030-t204 pages=30 -->
-ACTION n° 01 : Aide économique et financière multilatérale
+- **Titre** : ACTION n° 01 : Aide économique et financière multilatérale
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -803,10 +761,8 @@ ACTION n° 01 : Aide économique et financière multilatérale
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p030-t355 pages=30 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -815,10 +771,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le programme 110 a supporté 50% (soit 240 216 €), du coût de la conférence internationale de Paris sur les financements innovants. Cette conférence a permis d’élargir le soutien à la facilité financière internationale pour la vaccination (IFFIm), dont la première émission est financée par la taxe sur les billets d’avion.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p030-t514 pages=30 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -839,10 +793,8 @@ L'AID, guichet concessionnel de la Banque Mondiale, est reconstitué tous les tr
 <!-- p. 31 -->
 <!-- entete-page: PLR 2006 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 31 -->
 
-## FMI – bonification FRPC
-
 <!-- tableau id=p031-t135 pages=31 -->
-FMI – bonification FRPC
+- **Titre** : FMI – bonification FRPC
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -895,10 +847,8 @@ En 2006, la France a versé au Fonds asiatique de développement la seconde (30 
 <!-- p. 32 -->
 <!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## AGRICULTURE ET DEVELOPPEMENT RURAL Fonds international de développement agricole (FIDA)
-
 <!-- tableau id=p032-t161 pages=32 -->
-AGRICULTURE ET DEVELOPPEMENT RURAL Fonds international de développement agricole (FIDA)
+- **Titre** : AGRICULTURE ET DEVELOPPEMENT RURAL Fonds international de développement agricole (FIDA)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -909,7 +859,7 @@ AGRICULTURE ET DEVELOPPEMENT RURAL Fonds international de développement agricol
 (*) AE issues d’AP reconstituées
 
 <!-- tableau id=p032-t258 pages=32 -->
-Le versement de 8 M€ effectué en 2006 a soldé la participation de la France à la 6° reconstitution du FIDA. Mécanisme international temporaire au profit des territoires palestiniens
+- **Titre** : Le versement de 8 M€ effectué en 2006 a soldé la participation de la France à la 6° reconstitution du FIDA. Mécanisme international temporaire au profit des territoires palestiniens
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -951,10 +901,8 @@ Au Sommet d’Evian en 2003, le G8 est convenu avec les dirigeants du Nouveau Pa
 <!-- p. 33 -->
 <!-- entete-page: PLR 2006 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
-## SANTE Fonds de lutte poliomyélite
-
 <!-- tableau id=p033-t161 pages=33 -->
-SANTE Fonds de lutte poliomyélite
+- **Titre** : SANTE Fonds de lutte poliomyélite
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1022,10 +970,8 @@ Le versement de 0,5 M€ prévu initialement a été porté à 0,75 M€ (par re
 
 ## ENVIRONNEMENT
 
-## Fonds pour l'environnement mondial (FEM)
-
 <!-- tableau id=p034-t353 pages=34 -->
-Fonds pour l'environnement mondial (FEM)
+- **Titre** : Fonds pour l'environnement mondial (FEM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1046,10 +992,8 @@ La France a acquitté sa quote-part, soit 41 M€ au titre de la dernière anné
 
 La reconstitution du fonds multilatéral du Protocole de Montréal pour la période 2006/2008 a été conclue en décembre 2005 pour un montant total de 24,36 M€. La participation de la France est finalement inférieure au montant anticipé au moment de la préparation du projet de loi de finances 2006.
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p034-t612 pages=34 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1060,7 +1004,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 ## Participation aux groupes des Banques régionales
 
 <!-- tableau id=p034-t756 pages=34 -->
-Pour ce titre, l’écart entre la prévision, la réalisation restituée et la JPE est du à l’imputation d’une partie des dépenses en dépenses d’intervention. Banque africaine de développement (BAD)
+- **Titre** : Pour ce titre, l’écart entre la prévision, la réalisation restituée et la JPE est du à l’imputation d’une partie des dépenses en dépenses d’intervention. Banque africaine de développement (BAD)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1095,10 +1039,8 @@ La contribution versée par la France s’est élevée en 2006 à 1,516 M€ au 
 
 En 2006, la France a payé, pour un montant total de 1,097 M€, les annuités 2006 et 2005 destinées à l’augmentation de capital survenue en 2003 et étalée sur quatre ans. L’échéance 2005, qui n'avait pas pu être payée pour des raisons techniques, a été acquittée en 2006 grâce aux reports 2005/2006.
 
-## ACTION n° 02 : Aide économique et financière bilatérale
-
 <!-- tableau id=p035-t433 pages=35 -->
-ACTION n° 02 : Aide économique et financière bilatérale
+- **Titre** : ACTION n° 02 : Aide économique et financière bilatérale
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1108,10 +1050,8 @@ ACTION n° 02 : Aide économique et financière bilatérale
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p035-t585 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1121,10 +1061,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ## DEPENSES DE FONCTIONNEMENT COURANT
 
-## 1 - Interventions d’aide bilatérale relevant de l’Agence française de développement (AFD) Rémunération de l'AFD
-
 <!-- tableau id=p035-t761 pages=35 -->
-1 - Interventions d’aide bilatérale relevant de l’Agence française de développement (AFD) Rémunération de l'AFD
+- **Titre** : 1 - Interventions d’aide bilatérale relevant de l’Agence française de développement (AFD) Rémunération de l'AFD
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1145,7 +1083,7 @@ Estimée en PLF 2006 à 21,5 M€, la rémunération de l’AFD s’est finaleme
 <!-- /tableau -->
 
 <!-- tableau id=p036-t323 pages=36 -->
-L'évaluation de projets RPE prévue en 2006 a été reportée en 2007, ce qui explique une moindre consommation des crédits (AE et CP). 2 - Gestion des opérations de prêts RPE Rémunération de Natixis
+- **Titre** : L'évaluation de projets RPE prévue en 2006 a été reportée en 2007, ce qui explique une moindre consommation des crédits (AE et CP). 2 - Gestion des opérations de prêts RPE Rémunération de Natixis
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1167,7 +1105,7 @@ Chaque dossier soumis au Comité interministériel d'examen des projets pour un 
 ## SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- tableau id=p036-t607 pages=36 -->
-Coopération technique et ingénierie Dotation GIP ADETEF
+- **Titre** : Coopération technique et ingénierie Dotation GIP ADETEF
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1180,10 +1118,8 @@ Au cours des dernières années, les modes d’intervention de l’ADETEF, opér
 <!-- p. 37 -->
 <!-- entete-page: PLR 2006 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p037-t150 pages=37 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1196,10 +1132,8 @@ C’est à la suite d’erreurs d’imputation, que dans le tableau ci-dessus, a
 
 ## TRANSFERTS AUX COLLECTIVITES TERRITORIALES
 
-## Bonifications Outre-mer
-
 <!-- tableau id=p037-t367 pages=37 -->
-Bonifications Outre-mer
+- **Titre** : Bonifications Outre-mer
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1215,10 +1149,8 @@ L’écart existant entre la prévision et l’exécution en autorisation d’en
 
 ## TRANSFERTS AUX AUTRES COLLECTIVITES
 
-## 1 - Interventions d’aide bilatérale relevant de l’AFD Bonifications États étrangers
-
 <!-- tableau id=p037-t613 pages=37 -->
-1 - Interventions d’aide bilatérale relevant de l’AFD Bonifications États étrangers
+- **Titre** : 1 - Interventions d’aide bilatérale relevant de l’AFD Bonifications États étrangers
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1273,10 +1205,8 @@ Les termes de la convention signée début 2006 entre la DGTPE et l’AFD engage
 
 Un versement de 5 M€ a été effectué au profit de l’Institut Pasteur de Montevideo, au titre de l'accord franco-uruguayen visant à financer cet institut. Ces crédits, non prévus au PAP 2006, ont été ouverts par loi de finances rectificative.
 
-## ACTION n° 03 : Traitement de la dette des pays pauvres
-
 <!-- tableau id=p038-t701 pages=38 -->
-ACTION n° 03 : Traitement de la dette des pays pauvres
+- **Titre** : ACTION n° 03 : Traitement de la dette des pays pauvres
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1289,10 +1219,8 @@ ACTION n° 03 : Traitement de la dette des pays pauvres
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p039-t180 pages=39 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1304,10 +1232,8 @@ C’est à la suite d’erreurs d’imputation, que dans le tableau ci-dessus, a
 
 ## TRANSFERTS AUX AUTRES COLLECTIVITES
 
-## Indemnisation de l’AFD au titre du traitement de la dette (Dakar I et II, La Baule, indemnisation du Club de Paris)
-
 <!-- tableau id=p039-t347 pages=39 -->
-Indemnisation de l’AFD au titre du traitement de la dette (Dakar I et II, La Baule, indemnisation du Club de Paris)
+- **Titre** : Indemnisation de l’AFD au titre du traitement de la dette (Dakar I et II, La Baule, indemnisation du Club de Paris)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1337,10 +1263,8 @@ Les négociations sur la prochaine reconstitution du fonds fiduciaire ont pris d
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p040-t221 pages=40 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,10 +1274,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 4 550 000 | 4 550 000 | 4 550 000 | 4 550 000 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p040-t396 pages=40 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -1386,10 +1308,9 @@ Au cours de l’année 2006, l’ADETEF a connu une forte progression de son act
 
 ## Opérateur financé par un seul programme.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p041-t715 pages=41-42 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p041-t715 pages=41-42 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1403,10 +1324,8 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 42 -->
 <!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 OPÉRATEURS PLR 2006 -->
 
-## RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p042-t241 pages=42 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -1415,10 +1334,8 @@ RESSOURCES DE L’OPÉRATEUR
 | › 4 550 | 4 550 |  | 12 581 | 17 131 |
 <!-- /tableau -->
 
-## DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p042-t406 pages=42 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Destination | Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -1433,10 +1350,8 @@ DÉPENSES DE L’OPÉRATEUR
 | Totaux | 4 956 | 11 947 | 19 | 16 923 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p042-t631 pages=42 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -1538,10 +1453,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 939 572 857 | 0 | 939 572 857 | -26 488 020 |  |
 <!-- /tableau -->
 
-## DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p044-t403 pages=44 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2006 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2006 après ventilation externe | Écart à la prévision 2006 | Écart à l’exécution 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -1734,10 +1647,8 @@ nombre de projets bénéficiant de la meilleure note possible / nombre de projet
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t254 pages=54 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,10 +1669,8 @@ nombre de projets bénéficiant de la meilleure note possible / nombre de projet
 | Totaux y.c. FDC et ADP ouverts | 249 750 278 | 1 947 676 152 | 2 197 426 430 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t594 pages=54 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1790,10 +1699,8 @@ nombre de projets bénéficiant de la meilleure note possible / nombre de projet
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p056-t255 pages=56 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1806,10 +1713,8 @@ nombre de projets bénéficiant de la meilleure note possible / nombre de projet
 | Totaux |  | 246 504 993 | 65 384 111 | 493 756 | 1 949 036 343 | 2 261 419 203 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p056-t515 pages=56 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1867,10 +1772,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 59 -->
 <!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 59 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p059-t237 pages=59 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1897,10 +1800,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p059-t668 pages=59 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1914,10 +1815,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p060-t274 pages=60 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1925,10 +1824,8 @@ DÉCRETS DE TRANSFERT
 | 27/12/2006 |  |  |  |  |  | 175 750 |  | 175 750 |
 <!-- /tableau -->
 
-## DÉCRETS D’AVANCE
-
 <!-- tableau id=p060-t381 pages=60 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1937,20 +1834,16 @@ DÉCRETS D’AVANCE
 | 06/12/2006 | 4 197 000 |  | 4 197 000 |  |  | 26 864 857 |  | 20 447 357 |
 <!-- /tableau -->
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p060-t501 pages=60 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 2 770 808 |  | 16 990 855 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-## OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p060-t596 pages=60 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1971,10 +1864,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 61 -->
 <!-- entete-page: PLR 2006 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 61 -->
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p061-t137 pages=61 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1990,7 +1881,9 @@ Avertissement
 
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p062-t331 pages=62 unite="(En millions d’euros)" -->
+<!-- tableau id=p062-t331 pages=62 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 210105 | Amortissement exceptionnel des matériels consacrés à la recherche sur les maladies infectieuses touchant gravement les pays en développement | 5 | 4 | suppression |
@@ -2004,10 +1897,8 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p063-t236 pages=63 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2117,14 +2008,12 @@ ACTION n° 06 : Aide aux populations touchées par les crises
 | Afrique sub-saharienne | % | 48 | 45,8 |  | 52,0 |  |  |
 | PMA | % | 43,4 | 43,1 |  | 46,0 |  |  |
 | ZSP | % | 65,4 | 63,9 |  | 67,0 |  |  |
+
+- **Source** : Déclaration d’aide publique au développement. Ces chiffres prennent en compte l’aide projet de l’Agence française de développement. Commentaires techniques : Ces ratios ne comprennent pas les projets mobilisateurs du Fonds de solidarité prioritaire (FSP) qui ne sont pas affectés par pays. En les comptabilisant, le ratio « part de la ZSP » s’élèverait à 71,2% en 2004 et 70,3% en 2005. La même approche devrait être adoptée pour l’Afrique sub-saharienne et les PMA mais une ventilation précise des FSP mobilisateurs est impossible à mettre en œuvre. Ces pourcentages sont également minorés du fait qu’ils ne comprennent pas d’autres dépenses hors FSP (de l’ordre de 10% de l’aide bilatérale MAE) qui ne peuvent être réparties par pays. Pour 2006, les chiffres provisoires seront disponibles en juillet 2007 et les chiffres définitifs ne seront connus qu’en septembre 2007 lorsque la déclaration d'APD 2006 sera définitivement arrêtée.
 <!-- /tableau -->
 
-Source : Déclaration d’aide publique au développement. Ces chiffres prennent en compte l’aide projet de l’Agence française de développement. Commentaires techniques : Ces ratios ne comprennent pas les projets mobilisateurs du Fonds de solidarité prioritaire (FSP) qui ne sont pas affectés par pays. En les comptabilisant, le ratio « part de la ZSP » s’élèverait à 71,2% en 2004 et 70,3% en 2005. La même approche devrait être adoptée pour l’Afrique sub-saharienne et les PMA mais une ventilation précise des FSP mobilisateurs est impossible à mettre en œuvre. Ces pourcentages sont également minorés du fait qu’ils ne comprennent pas d’autres dépenses hors FSP (de l’ordre de 10% de l’aide bilatérale MAE) qui ne peuvent être réparties par pays. Pour 2006, les chiffres provisoires seront disponibles en juillet 2007 et les chiffres définitifs ne seront connus qu’en septembre 2007 lorsque la déclaration d'APD 2006 sera définitivement arrêtée.
-
-## INDICATEUR 1.2 : Proportion de l’aide gérée par le MAE affectée aux principales priorités sectorielles françaises définies au CICID
-
 <!-- tableau id=p066-t551 pages=66 -->
-INDICATEUR 1.2 : Proportion de l’aide gérée par le MAE affectée aux principales priorités sectorielles françaises définies au CICID
+- **Titre** : INDICATEUR 1.2 : Proportion de l’aide gérée par le MAE affectée aux principales priorités sectorielles françaises définies au CICID
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,10 +2034,8 @@ Commentaires techniques : Indicateur non disponible en 2006 et abandonné dans l
 <!-- p. 67 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 67 -->
 
-## INDICATEUR 1.3 : Amélioration de l’accès à l’éducation de base
-
 <!-- tableau id=p067-t154 pages=67 -->
-INDICATEUR 1.3 : Amélioration de l’accès à l’éducation de base
+- **Titre** : INDICATEUR 1.3 : Amélioration de l’accès à l’éducation de base
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2177,10 +2064,8 @@ S’agissant de l’indicateur 1-1, la proportion en « réalisé 2005 », de l'
 
 ## OBJECTIF n° 2 : Contribuer à la gouvernance démocratique et à la consolidation de l’État de droit (du point de vue du citoyen)
 
-## INDICATEUR 2.1 : Amélioration de la gouvernance de certains pays
-
 <!-- tableau id=p068-t199 pages=68 -->
-INDICATEUR 2.1 : Amélioration de la gouvernance de certains pays
+- **Titre** : INDICATEUR 2.1 : Amélioration de la gouvernance de certains pays
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2194,10 +2079,8 @@ Pour la première fois, les indices CPIA ont été rendus publics pour l’anné
 
 Il est apparu que le calcul de la moyenne des indices CPIA à partir d’un échantillon d’une douzaine de pays, qui avait été retenu pour le PAP 2006, n’était pas significatif car la moyenne arithmétique gomme les évolutions de sens contraire. C’est pourquoi, il a été décidé pour le projet annuel de performance (PAP) 2007 de présenter les indices CPIA pour un échantillon de 6 pays dans lesquels la France intervient de façon préférentielle en matière de gouvernance.
 
-## INDICATEUR 2.2 : Taux de projets associant des ONG et des collectivités territoriales françaises à des partenaires étrangers
-
 <!-- tableau id=p068-t499 pages=68 -->
-INDICATEUR 2.2 : Taux de projets associant des ONG et des collectivités territoriales françaises à des partenaires étrangers
+- **Titre** : INDICATEUR 2.2 : Taux de projets associant des ONG et des collectivités territoriales françaises à des partenaires étrangers
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2220,10 +2103,8 @@ A partir de 2007, cet indicateur affichera des valeurs inférieures aux valeurs 
 
 Pour le sous-indicateur 1 de l’indicateur 2-2 « taux de projets associant des ONG et des collectivités territoriales françaises à des partenaires étrangers », l‘écart de l’ordre de 1,1 % entre la prévision 2006 et le réalisé 2006 est trop faible pour donner lieu à une justification rationnelle. En effet, cette variation est sans doute la résultante de la montée en puissance de la thématique "éducation au développement" qui, par construction, intervient exclusivement en France et, partant, sans partenaire étranger. OBJECTIF n° 3 : Promouvoir le développement par la culture, la formation et la recherche (du point de vue du citoyen)
 
-## INDICATEUR 3.1 : Nombre d’élèves inscrits dans les sections scolaires bilingues
-
 <!-- tableau id=p069-t324 pages=69 -->
-INDICATEUR 3.1 : Nombre d’élèves inscrits dans les sections scolaires bilingues
+- **Titre** : INDICATEUR 3.1 : Nombre d’élèves inscrits dans les sections scolaires bilingues
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2238,10 +2119,8 @@ Commentaires techniques :
 
 - par section bilingue, on entend un cursus (plusieurs niveaux successifs, par exemple dans le système français : 6ème, 5ème, 4ème...) qui dans un même établissement propose au moins une DNL en français. Une section qui a ouvert à la rentrée dernière et qui ne comporte qu'un seul niveau (6ème par exemple) sera prise en compte. Un établissement peut héberger une ou plusieurs sections bilingues. A noter que les établissements relevant de l'AEFE ne sont pas concernés.
 
-## INDICATEUR 3.2 : Nombre d’élèves inscrits dans les filières bilingues universitaires
-
 <!-- tableau id=p069-t533 pages=69 -->
-INDICATEUR 3.2 : Nombre d’élèves inscrits dans les filières bilingues universitaires
+- **Titre** : INDICATEUR 3.2 : Nombre d’élèves inscrits dans les filières bilingues universitaires
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2254,10 +2133,8 @@ Commentaires techniques : Les données consolidées concernant l'exécution 2006
 
 Entre 2004 et 2006, le périmètre pour la prise en compte des filières a évolué : les filières directement prises en charge par l’Agence Universitaire de la Francophonie (AUF) sont désormais recensées. Deux raisons pour cela : depuis 2004, l’AUF fonctionne sur un budget accru de 10 M€, ce qui porte la contribution française à 30 M€ (85 % de son budget de fonctionnement).
 
-## INDICATEUR 3.3 : Nombre d’élèves et d’étudiants inscrits dans les établissements culturels
-
 <!-- tableau id=p069-t749 pages=69-70 -->
-INDICATEUR 3.3 : Nombre d’élèves et d’étudiants inscrits dans les établissements culturels
+- **Titre** : INDICATEUR 3.3 : Nombre d’élèves et d’étudiants inscrits dans les établissements culturels
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2271,10 +2148,8 @@ INDICATEUR 3.3 : Nombre d’élèves et d’étudiants inscrits dans les établi
 
 Commentaires techniques : Par « réinscrits », on entend  le nombre d’étudiants différents, un étudiant pouvant souscrire plusieurs inscriptions dans une année. Ce sous-indicateur n’a pas été repris dans le PAP 2007.
 
-## INDICATEUR 3.4 : Nombre de candidats aux diplômes et certifications de français
-
 <!-- tableau id=p070-t278 pages=70 -->
-INDICATEUR 3.4 : Nombre de candidats aux diplômes et certifications de français
+- **Titre** : INDICATEUR 3.4 : Nombre de candidats aux diplômes et certifications de français
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2289,10 +2164,8 @@ Commentaires techniques : De façon générale, les évolutions négatives appar
 
 La différence entre la prévision en 2006 (116 000) et le réalisé 2006 (102 556) tient aux effets cumulés des deux phénomènes présentés en introduction.
 
-## INDICATEUR 3.5 : Nombre des étrangers inscrits dans les 2ème et 3ème cycles de l’enseignement supérieur français
-
 <!-- tableau id=p070-t615 pages=70 -->
-INDICATEUR 3.5 : Nombre des étrangers inscrits dans les 2ème et 3ème cycles de l’enseignement supérieur français
+- **Titre** : INDICATEUR 3.5 : Nombre des étrangers inscrits dans les 2ème et 3ème cycles de l’enseignement supérieur français
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2311,10 +2184,8 @@ Les données pour 2006 devraient être connues au mois de juin 2007.
 
 L’évolution prévue en 2006 est basée sur une prévision d’augmentation de 3% des effectifs pour le niveau M et de 2 % pour le niveau D et devrait atteindre le chiffre de 87 395 étudiants. Cette évolution correspond à la croissance des flux attendue dans les niveaux retenus comme prioritaires dans la politique d’attractivité mise en œuvre par le gouvernement que sont le Master et le Doctorat. En 2005, ces niveaux totalisaient 52 % des effectifs d’étudiants étrangers.
 
-## INDICATEUR 3.6 : Qualité des programmes de recherche associant des chercheurs français et étrangers : nombre de projets bénéficiant de la meilleure note possible / nombre de projets éligibles à la notation
-
 <!-- tableau id=p071-t228 pages=71 -->
-INDICATEUR 3.6 : Qualité des programmes de recherche associant des chercheurs français et étrangers : nombre de projets bénéficiant de la meilleure note possible / nombre de projets éligibles à la notation
+- **Titre** : INDICATEUR 3.6 : Qualité des programmes de recherche associant des chercheurs français et étrangers : nombre de projets bénéficiant de la meilleure note possible / nombre de projets éligibles à la notation
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2351,10 +2222,8 @@ Les mesures adoptées plus récemment, l’adoption de la charte de qualité pou
 
 Commentaires techniques : Les données 2006 fournies par le Comité d’aide au développement de l’OCDE ne seront disponibles qu’en décembre 2007. Concernant l’aide multilatérale, il est à noter que le réalisé 2005, pour les 3 zones concernées, a dépassé les prévisions 2005, qui s’élevaient respectivement à 40%, 48% et 50%, en raison notamment de la concentration des décaissements plus forte de la Banque mondiale dans ces zones d’intervention et de la montée en puissance du fonds mondial SIDA. La prévision 2006 indiquée dans le PAP 2007 a probablement été sous-estimée.
 
-## INDICATEUR 4.2 : Proportion de l’aide bilatérale française consentie à des organisations régionales en Afrique subsaharienne
-
 <!-- tableau id=p072-t690 pages=72 -->
-INDICATEUR 4.2 : Proportion de l’aide bilatérale française consentie à des organisations régionales en Afrique subsaharienne
+- **Titre** : INDICATEUR 4.2 : Proportion de l’aide bilatérale française consentie à des organisations régionales en Afrique subsaharienne
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2368,10 +2237,8 @@ Données non disponibles en 2006. Indicateur écarté du PAP 2007
 
 ## OBJECTIF n° 5 : Assurer un service culturel et de coopération de qualité (du point de vue du contribuable)
 
-## INDICATEUR 5.1 : Ratio d’efficience du réseau de coopération et d’action culturelle
-
 <!-- tableau id=p073-t187 pages=73 -->
-INDICATEUR 5.1 : Ratio d’efficience du réseau de coopération et d’action culturelle
+- **Titre** : INDICATEUR 5.1 : Ratio d’efficience du réseau de coopération et d’action culturelle
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2393,10 +2260,8 @@ Il ne peut, pour l’instant, être procédé à une analyse des résultats (Cf.
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p074-t252 pages=74 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2410,7 +2275,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p074-t541 pages=74 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2422,10 +2287,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 75 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 75 -->
 
-## CONSOMMATION
-
 <!-- tableau id=p075-t131 pages=75 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2439,10 +2302,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -3 245 285 | \+67 238 058 | \+63 992 773 | -3 245 285 | -4 085 251 | -7 330 536 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p075-t430 pages=75 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2513,10 +2374,8 @@ La surconsommation des catégories G1 et G2 (titulaires et CDI, respectivement e
 
 En conséquence, et du fait également de l'anticipation de transferts d'assistants techniques à l'AFD, la consommation de la catégorie G3, qui représente 73% du programme 209, est inférieure au plafond (96%, soit 2 179 ETPT pour 2 270 autorisés). En raison de l'anticipation de ces mouvements au moment des relèves à l'été, la consommation d'ETP est nettement plus basse en fin d'année 2006 qu'en début d'année, ce qui permet également d'aborder la gestion 2007 dans de bonnes conditions.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p077-t659 pages=77 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -2566,7 +2425,7 @@ Le montant de la contribution du programme 209 au compte d’affectation spécia
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
-Le montant des prestations sociales s’élève à 4 025 184 €, dont 3 947 492 € consacrés à des dépenses d’administration centrale qui se répartissent comme suit :
+- **Titre** : Le montant des prestations sociales s’élève à 4 025 184 €, dont 3 947 492 € consacrés à des dépenses d’administration centrale qui se répartissent comme suit :
 
 |  | Nombre de bénéficiaires | Prestation moyenne par bénéficiaire | Exécution 2006 |
 | --- | --- | --- | --- |
@@ -2609,10 +2468,8 @@ Observations : La restitution des consommations d’AE en 2006 dont dispose le m
 <!-- p. 80 -->
 <!-- entete-page: 80 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p080-t170 pages=80 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2642,10 +2499,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Animation et coordination de l’aide au développement
-
 <!-- tableau id=p081-t204 pages=81 -->
-ACTION n° 01 : Animation et coordination de l’aide au développement
+- **Titre** : ACTION n° 01 : Animation et coordination de l’aide au développement
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2655,10 +2510,8 @@ ACTION n° 01 : Animation et coordination de l’aide au développement
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p081-t355 pages=81 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2681,10 +2534,8 @@ Sur cette action il a été consommé en centrale :
 <!-- p. 82 -->
 <!-- entete-page: 82 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p082-t150 pages=82 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2693,10 +2544,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Non prévue en LFI, une somme de 199 613 € (AE=CP) a été consacrée à des investissements informatiques (crédits fongibilisés).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p082-t280 pages=82 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2717,10 +2566,8 @@ Des subventions à hauteur de 1 176 511 € (AE=CP), initialement prévues à ha
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t686 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2738,10 +2585,8 @@ Sur l’action 2, ont été principalement imputées les dotations pour fonction
 
 -dans le PAP, les frais de voyage pour installation, les indemnités de changement de résidence, les frais de voyage pour congés annuels, ainsi que pour ruptures d’établissement des assistants techniques (AT) et personnels expatriés des Alliances Françaises et de leurs ayants-droit étaient répartis dans chaque action concernée par la politique menée par ces personnels. Toutefois, du fait que le seul compte PCE « transport » se trouvait dans l’action 1, ces frais ont ensuite été regroupés en gestion sur cette dernière action, dont, en provenance de l’action 2, 1 355 856 € au titre des AE et 1 635 400 € au titre des CP.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p083-t384 pages=83 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2750,10 +2595,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Une petite partie des crédits prévus en LFI a été consommée en 2006 (294 143 € en AE et 220 742 € en CP) notamment pour l’Algérie, le Cameroun et le Congo. L’écart avec la prévision s’explique par le fait que les dépenses d’investissement (travaux dans les EAF) ont été prises en 2006 sur le CAS (compte d‘affectation spécial) sur lequel sont reversés les produits des ventes des biens immobiliers appartenant à l’Etat.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p083-t577 pages=83 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2781,10 +2624,8 @@ Ont également été financés sur cette action des projets d’appui aux cultur
 
 -une sous-consommation de 145 789 € (CP) et des remontées de fonds libres pour un montant de 688 130 € (CP).
 
-## ACTION n° 03 : Promotion de l’enseignement supérieur et recherche au service du développement
-
 <!-- tableau id=p084-t355 pages=84 -->
-ACTION n° 03 : Promotion de l’enseignement supérieur et recherche au service du développement
+- **Titre** : ACTION n° 03 : Promotion de l’enseignement supérieur et recherche au service du développement
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2794,10 +2635,8 @@ ACTION n° 03 : Promotion de l’enseignement supérieur et recherche au service
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p084-t507 pages=84 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2810,10 +2649,8 @@ Les centres de recherche à l’étranger ont bénéficié d’une dotation de 6
 <!-- p. 85 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 85 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p085-t150 pages=85 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2842,10 +2679,8 @@ Enfin, sur l’action 3, il y a eu une sous-consommation de 150 554 € et des r
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p085-t722 pages=85 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2858,10 +2693,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Une subvention de 600 000 €  été versée à l’Association des volontaires du progrès (AFVP) pour la seconde phase de son plan de restructuration conformément au contrat d’objectif et de moyens signé en 2006 avec cette association de volontariat. Les écarts s’expliquent par le fait que, dans le PAP, les crédits relatifs aux frais de voyage pour installation, indemnités de changement de résidence, frais de voyage pour congés annuels, ainsi que pour ruptures d’établissement des assistants techniques (AT) et personnels expatriés des Alliances Françaises et de leurs ayants-droit étaient répartis dans chaque action concernée par la politique menée par ces personnels. En gestion, du fait de la localisation dans l’action 1 du seul compte PCE « transport », ces crédits ont été regroupés dans cette dernière action, à hauteur, pour l’action 4, de 6 966 634 € au titre des AE et de 6 344 207 € au titre des CP. L’écart entre ces crédits et ceux prévus est du à une sous-évaluation initiale de la consommation des indemnités sur les changements de résidence, alors que cette action compte le plus grand nombre d’assistants techniques.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p086-t310 pages=86 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2904,10 +2737,8 @@ Les crédits de l’action 4 ont également été abondés de 7 957 494 € (AE=
 
 Enfin, 11 893 328 € (AE=CP) de crédits provenant par fongibilité de l’action 5, ont été répartis sur l’ensemble des opérations de l’action 4.
 
-## ACTION n° 05 : Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement
-
 <!-- tableau id=p087-t239 pages=87 -->
-ACTION n° 05 : Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement
+- **Titre** : ACTION n° 05 : Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2917,10 +2748,8 @@ ACTION n° 05 : Participation aux débats sur les enjeux globaux et aux disposit
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p087-t391 pages=87 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2947,10 +2776,8 @@ Les crédits sur cette action ont été utilisés de la façon suivante :
 <!-- p. 88 -->
 <!-- entete-page: 88 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## ACTION n° 06 : Aide aux populations touchées par les crises
-
 <!-- tableau id=p088-t147 pages=88 -->
-ACTION n° 06 : Aide aux populations touchées par les crises
+- **Titre** : ACTION n° 06 : Aide aux populations touchées par les crises
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2960,10 +2787,8 @@ ACTION n° 06 : Aide aux populations touchées par les crises
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p088-t299 pages=88 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2972,10 +2797,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Cette ligne à servi au financement de missions de personnels de l’administration, notamment lors de la crise du Liban. Il restait en fin de gestion des remboursements à effectuer, ce qui explique l’écart de consommation entre les AE et les CP.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p088-t453 pages=88 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2997,10 +2820,8 @@ Les crédits ont été utilisés comme suit :
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p089-t221 pages=89 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3010,10 +2831,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 80 146 842 | 80 136 842 | 2 322 495 | 2 322 051 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p089-t396 pages=89 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -3022,10 +2841,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) |  | 288 | 279 |
 <!-- /tableau -->
 
-## EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p089-t530 pages=89 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Prévision › Rémunérés par le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3053,7 +2870,7 @@ FCI se rattache d’une part à l’action « aide en faveur du développement d
 ## RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p090-t358 pages=90 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -3068,7 +2885,7 @@ Commentaire : L’écart constaté s’agissant de la subvention de l’Etat est
 ## DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p090-t540 pages=90 -->
-Prévision (En milliers d’euros)
+- **Titre** : Prévision (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3079,10 +2896,8 @@ Prévision (En milliers d’euros)
 
 Commentaire : L’écart constaté en matière de dépenses de personnel résulte de la modification du tableau d’emploi et de la transformation de recrutements de direction « coûteux » en emplois de gestion de moindre rémunération. A noter également que 95% des dépenses inscrites au titre du fonctionnement relèvent en fait des « opérations » (7 302 K€).
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p090-t708 pages=90 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -3105,10 +2920,8 @@ EGIDE, centre français pour l’accueil et les échanges internationaux, est un
 
 - à l’action « audiovisuel extérieur » du programme éponyme.
 
-## RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p091-t369 pages=91 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -3119,10 +2932,8 @@ RESSOURCES DE L’OPÉRATEUR
 
 Commentaires : EGIDE ne reçoit pas de subvention de l’Etat mais perçoit des frais de gestion pour les opérations qui lui sont confiées. L’écart entre prévision et exécution (+994 k€) s’explique par l’intégration des recettes exceptionnelles non prises en compte en prévision (+778 k€) et par des recettes supplémentaires (+216 k€).
 
-## DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p091-t564 pages=91 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -3136,10 +2947,8 @@ Commentaires : Personnel :            Réintégration des charges du compte 63 (
 <!-- p. 92 -->
 <!-- entete-page: 92 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2006 -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p092-t141 pages=92 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -3219,10 +3028,8 @@ Aide aux populations touchées par les crises
 <!-- p. 94 -->
 <!-- entete-page: 94 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2006 -->
 
-## VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p094-t147 pages=94 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |

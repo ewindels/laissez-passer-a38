@@ -30,7 +30,6 @@ errata: []
 ##### Juin 2022
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Sommaire
 
@@ -70,7 +69,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 <!-- sommaire -->
 - Chapitre III Les dépenses du budget général de l’État — p. 103
@@ -111,7 +109,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Procédures et méthodes
 
@@ -131,7 +128,6 @@ Ces travaux et leurs suites sont réalisés par les six chambres thématiques qu
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Trois principes fondamentaux gouvernent l’organisation et l’activité
 
@@ -148,7 +144,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 Le projet de rapport soumis à la chambre du conseil a été préparé par une formation interchambres présidée par M. Charpy, président de chambre, et composée de MM. Guibert, Viola, Laboureix, Glimet, Mme Périn, M. Rolland, Mme Soussia, MM. Giannesini, Bouvard, Boullanger, Mme Lignot-Leloup, M. Fourrier, conseillers maîtres. Mme Bossière, avocat général, représentait la Procureure générale.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 SYNTHÈSE
 
@@ -173,7 +168,6 @@ Le rapport de la Cour des comptes sur le budget de l’État est accessible en l
 Il est également diffusé par La Documentation française.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Délibéré
 
@@ -187,7 +181,6 @@ Ont participé au délibéré : M. Moscovici, Premier président, M. Andréani, 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Ont été entendus :
 
@@ -204,7 +197,6 @@ Mme Wirgin, secrétaire générale, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 9 mai 2022.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Synthèse
 
@@ -222,7 +214,6 @@ En 2021, les dépenses nettes du budget général de l’État, y compris fonds 
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 - l’année 2021 a vu la montée en charge du plan de relance, engagé dès l’été 2020 mais qui n’avait donné lieu cette année-là qu’à un faible montant de décaissements (2,2 Md€). Elle s’est traduite en 2021 par une nette augmentation des dépenses de relance, qui s’élèvent à 19,6 Md€, en progression de 17,5 Md€ par rapport à 2020. Ces dépenses sont en grande partie portées par la nouvelle mission Plan de relance (15,1 Md€) ;
 
@@ -239,7 +230,6 @@ Principale composante des recettes de l’État, les recettes fiscales se sont �
 L’évolution spontanée des recettes fiscales a été très partiellement contrebalancée par un effet global à la baisse (‑ 6,3 Md€) des mesures nouvelles intervenant en 2021. Elles incluent notamment la poursuite de la baisse de la taxe d’habitation et du taux de l’impôt sur les sociétés, et la baisse des impôts de production. En sens inverse, le budget de l’État a bénéficié d’un gain de TICPE du fait de la rebudgétisation du CAS Transition énergétique.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 SYNTHÈSE
 
@@ -259,7 +249,6 @@ Le déficit constaté (170,7 Md€) est très proche de la prévision de la LFI 
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Le niveau très élevé du déficit en 2021 s’est traduit par une nouvelle augmentation significative de l’endettement de l’État. Le besoin de financement s’est élevé à 285 Md€, en baisse de seulement 24 Md€ par rapport au niveau très élevé constaté en 2020 (310 Md€).
 
@@ -276,7 +265,6 @@ La mise à disposition des crédits nécessaires au financement des mesures d’
 [^2]: 2 L’inflation influence la charge d’intérêts via les obligations indexées. 3 Sur la période 2010-2020, le montant des crédits reportés s’est situé entre 1,4 Md€ et 3,5 Md€ par an.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 SYNTHÈSE
 
@@ -296,7 +284,6 @@ En outre, la gestion budgétaire 2021 a été marquée par plusieurs cas d’uti
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Au total, ces entorses constatées aux principes d’annualité et de spécialité budgétaire affectent la portée de l’autorisation parlementaire et nuisent à la lisibilité des lois de finances.
 
@@ -311,7 +298,6 @@ La Cour fait cette année encore le constat d’un pilotage insuffisant des dép
 Enfin, les ressources et les dépenses des fonds sans personnalité juridique, véhicules financiers contrôlés par l’État et dont la gestion est confiée à des tiers, échappent le plus souvent au contrôle de l’État, du Parlement et même parfois des instances de décision des organismes qui en sont pourtant gestionnaires. Ces fonds ne font l’objet ni d’un suivi précis, ni d’une stratégie de remise en ordre. Le Fonds de solidarité pour le développement illustre la porosité entre ces fonds et le budget de l’État, avec un risque croissant pour l’État de devoir prendre en charge une partie des dépenses lorsque le rendement des taxes affectées au fonds n’est pas à la hauteur attendue. Par ailleurs, l’insuffisance du suivi s’observe particulièrement dans le cas des fonds sans personnalité juridique (FSPJ) mobilisés pour la mise en œuvre des programmes d’investissement d’avenir, qui ne font l’objet que d’une information limitée.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 SYNTHÈSE
 
@@ -324,7 +310,6 @@ Comme dans le RBDE 2020, la Cour s’est attachée à réduire le nombre de ses 
 Les recommandations qu’elle formule cette année visent à renforcer le respect du principe d’annualité budgétaire, à améliorer la qualité des prévisions de recettes fiscales et le pilotage des dépenses de l’État, et à engager, dans le cadre de la prochaine loi de programmation des finances publiques un programme d’évaluation des dépenses fiscales.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Récapitulatif des recommandations
 
@@ -337,7 +322,6 @@ Les recommandations qu’elle formule cette année visent à renforcer le respec
 \4. Élaborer un programme d’évaluation des dépenses fiscales à mettre en œuvre au cours de la prochaine loi de programmation des finances publiques, en vue d’en réduire le nombre et leur impact sur les recettes publiques (recommandation reformulée).
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Introduction
 
@@ -357,7 +341,6 @@ Une analyse détaillée de l’exécution budgétaire en 2021 est présentée da
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Le premier chapitre analyse les résultats de l’année. Il examine l’évolution du solde budgétaire et de ses grandes composantes, recettes et dépenses du budget général, budgets annexes et comptes spéciaux. Conséquence du niveau élevé du déficit budgétaire, la dette de l’État de nouveau progressé fortement en 2021. Ce chapitre souligne enfin les entorses constatées aux principes d’annualité et de spécialité que doivent respecter les lois de finances.
 
@@ -370,7 +353,6 @@ Le quatrième chapitre examine, au-delà des crédits du budget général, les a
 Ces développements conduisent la Cour à formuler au cours du rapport quatre recommandations.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Chapitre I
 
@@ -386,12 +368,9 @@ L’examen de la gestion budgétaire en 2021 conduit la Cour à constater plusie
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
-
-###### Tableau n° 1 : formation du solde budgétaire 2021 (en M€)
 
 <!-- tableau id=p024-t198 pages=24 -->
-Tableau n° 1 : formation du solde budgétaire 2021 (en M€)
+- **Titre** : Tableau n° 1 : formation du solde budgétaire 2021 (en M€)
 
 | En M€ | Exécution 2020 | PLF 2021 | LFR 2021 | LFR 1 2021 | LFR 2 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -419,12 +398,11 @@ Tableau n° 1 : formation du solde budgétaire 2021 (en M€)
 | Solde comptes d’opérations monétaires | 23 | 51 | 51 | 51 | 51 | 94 |
 | Solde comptes spéciaux (l) | - 5 421 | - 89 | - 943 | - 1 743 | - 5 117 | 786 |
 | Solde général (j + k + l) | - 178 068 | - 152 804 | - 173 337 | - 220 073 | - 205 147 | - 170 748 |
+
+- **Source** : Cour des comptes – données direction du budget et projet de loi de finances pour 2021 Dans ce tableau, comme dans le reste du rapport, une totalisation peut légèrement différer de l’addition de ses composantes, du fait d’arrondis
 <!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget et projet de loi de finances pour 2021 Dans ce tableau, comme dans le reste du rapport, une totalisation peut légèrement différer de l’addition de ses composantes, du fait d’arrondis
-
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -450,7 +428,6 @@ Par ailleurs, d’importantes modifications ont été apportées aux prévisions
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 La prévision de déficit pour 2021 intégrait dès le PLF les dépenses liées au plan de relance présenté par le Gouvernement à l’automne 2020 : en particulier, sur les 100 Md€ prévus sur deux ans, 22 Md€ de crédits de paiement étaient prévus sur 2021 sur la nouvelle mission Plan de relance, et 10 Md€ de baisse des impôts de production étaient pris en compte sous la forme de moindres recettes.
 
@@ -469,7 +446,6 @@ Depuis 2006, date de mise en œuvre de la Lolf, aucun décret d’avance n’ava
 [^6]: 6 Décret n° 2021-620 du 19 mai 2021 portant ouverture et annulation de crédits à titre d'avance.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -505,7 +481,6 @@ Elle a également ouvert 16,6 Md€ de crédits nouveaux pour des mesures d’ur
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 - 2,0 Md€ sur le nouveau programme 367 – Financement des opérations patrimoniales envisagées en 2021 de la mission Économie.
 
@@ -528,7 +503,6 @@ La LFR 2 ouvrait également 3,6 Md€ de crédits sur trois missions budgétaire
 - 0,1 Md€ sur la mission Recherche et enseignement supérieur, pour transférer les fonds nécessaires aux centres régionaux des œuvres universitaires et scolaires (Crous), en vue d’assurer le versement de l’indemnité aux étudiants boursiers.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -554,7 +528,6 @@ Le solde budgétaire de l’État en 2021 s’élève en exécution à ‑ 170,7
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 1 : solde budgétaire de l’État 2008-2021 (Md€)
 
@@ -567,7 +540,6 @@ Le maintien du montant du déficit à un niveau proche de celui de 2020, malgré
 Source : lois de règlement de 2009 à 2020 ; données direction du budget pour 2021 BG : budget général ; BA : budgets annexes ; CS : comptes spéciaux Note : le graphique montre l’effet de chaque composante sur la variation du solde budgétaire ; une augmentation des recettes ou une diminution de dépenses ont un effet positif sur le solde.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -577,10 +549,8 @@ b) Un solde budgétaire en définitive proche de la prévision de la loi de fina
 
 En s’établissant à ‑ 170,7 Md€ en exécution, le solde budgétaire de l’État est en définitive très proche de celui prévu dans la loi de finances initiale (‑ 173,3 Md€). Il est en revanche moins dégradé que ce que prévoyaient les deux lois de finances rectificatives : il est ainsi inférieur de 49,3 Md€ à la prévision de la première LFR publiée le 19 juillet 2021 et de 34,4 Md€ à la prévision de la seconde LFR publiée le 1er décembre 2021.
 
-###### Tableau n° 2 : solde budgétaire de l’État en 2021 dans les lois de finances et en exécution (Md€)
-
 <!-- tableau id=p031-t340 pages=31 -->
-Tableau n° 2 : solde budgétaire de l’État en 2021 dans les lois de finances et en exécution (Md€)
+- **Titre** : Tableau n° 2 : solde budgétaire de l’État en 2021 dans les lois de finances et en exécution (Md€)
 
 |  | LFI 2021 | LFR 1 2021 | LFR 2 2021 | Exéc. 2021 | Écart exéc. - LFI | Écart exéc. - LFR 2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -595,15 +565,14 @@ Tableau n° 2 : solde budgétaire de l’État en 2021 dans les lois de finances
 | Solde des budgets annexes | 0,0 | 0,0 | - 0,1 | 0,0 | 0,0 | 0,1 |
 | Solde comptes spéciaux | - 0,9 | - 1,7 | - 5,1 | 0,8 | 1,7 | 5,9 |
 | Solde général | - 173,3 | - 220,1 | - 205,1 | - 170,7 | 2,6 | 34,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget PSR : prélèvements sur recettes
+- **Source** : Cour des comptes – données direction du budget PSR : prélèvements sur recettes
+<!-- /tableau -->
 
 Le faible écart à la loi de finances initiale recouvre toutefois deux écarts de prévisions importants qui se compensent. Les recettes fiscales sont en effet très supérieures (+ 37,9 Md€) à la prévision de la loi de finances initiale. Cet écart est principalement lié à une forte sous-estimation de l’évolution spontanée des recettes fiscales. Ce gain en recettes est presque totalement compensé par une exécution des dépenses du budget général très supérieure à la prévision initiale (+ 36,1 Md€) : cette dernière ne tenait pas compte des reports de crédits de 2020 d’un niveau très élevé (28,8 Md€ pour la mission Plan d’urgence face à la crise sanitaire), auxquels se sont ajoutés des crédits supplémentaires votés dans les lois de finances rectificatives.
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 L’amélioration significative du solde par rapport à la seconde loi de finances rectificative (+ 34,4 Md€) s’explique principalement par trois effets qui jouent dans le même sens : un rendement des recettes fiscales supérieur à la prévision (+ 18,2 Md€), pour plus de la moitié du fait d’un cinquième acompte d’impôt sur les sociétés particulièrement élevé (10,1 Md€) ; des dépenses du budget général moins élevées que prévu (- 8,7 Md€), avec une sous-consommation importante sur la mission Plan de relance (6,2 Md€)9 ; un solde des comptes spéciaux légèrement positif alors que la seconde loi de finances rectificative prévoyait un solde fortement négatif (amélioration de 5,9 Md€).
 
@@ -620,7 +589,6 @@ En comptabilité nationale, le classement en opérations financières (sans infl
 [^9]: 9 S’agissant de la mission Plan d’urgence face à la crise sanitaire, l’écart entre la LFR 2 et l’exécution n’est que de 2,3 Md€. Il est inférieur à la sous-consommation des crédits sur cette mission parce la prévision de la LFR 2 intégrait déjà une part importante de cette sous-consommation. 10 La comptabilité en droits constatés prend en compte une opération lorsqu’intervient son fait générateur, indépendamment du moment où interviennent les encaissements ou les décaissements. 11 Insee, Complément à l'Informations Rapides n° 081 du 29 mars 2022. 12 Il s’agit notamment de la plupart des prises de participations (3,0 Md€), et des prêts accordés par l’État (4,0 Md€) nets des remboursements (2,0 Md€).
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -644,7 +612,6 @@ Le résultat de l’État en 2021 en comptabilité générale qui, comme la comp
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 - certaines opérations de comptabilité générale n’ont pas d’impact en comptabilité budgétaire : il s’agit des opérations d’inventaire qui améliorent le résultat comptable de 23,5 Md€18, et d’» autres opérations à impact patrimonial » qui pèsent sur le résultat comptable pour 20,6 Md€.
 
@@ -652,10 +619,8 @@ Le résultat de l’État en 2021 en comptabilité générale qui, comme la comp
 
 En 2021, les recettes du budget général (y compris fonds de concours et attributions de produits) se sont élevées à 255,2 Md€, en augmentation de 38,2 Md€ par rapport à 2020, et supérieures de 37,0 Md€ à la prévision de la loi de finances initiale.
 
-###### Tableau n° 3 : les recettes du budget général en 2021 (Md€)
-
 <!-- tableau id=p034-t364 pages=34 -->
-Tableau n° 3 : les recettes du budget général en 2021 (Md€)
+- **Titre** : Tableau n° 3 : les recettes du budget général en 2021 (Md€)
 
 |  | Exéc. 2019 | Exéc. 2020 | LFI 2021 | Exéc. 2021 | Écart exéc. 2021-2020 | Écart exéc. - LFI 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -666,9 +631,9 @@ Tableau n° 3 : les recettes du budget général en 2021 (Md€)
 | PSR au profit des collectivités territoriales | - 40,9 | - 42,0 | - 43,4 | - 43,4 | - 1,4 | 0,0 |
 | Fonds de concours et att. de produits | 5,8 | 12,0 | 5,7 | 8,0 | - 4,0 | 2,3 |
 | Recettes nettes, après PSR et y compris fonds de concours et attributions de produits | 239,2 | 217,0 | 218,3 | 255,2 | 38,2 | 37,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget PSR : prélèvements sur recettes
+- **Source** : Cour des comptes – données direction du budget PSR : prélèvements sur recettes
+<!-- /tableau -->
 
 ##### 1 - Des recettes fiscales qui bénéficient du rebond de l’économie
 
@@ -677,7 +642,6 @@ Les recettes fiscales de l’État se sont élevées à 295,7 Md€ en 2021, en 
 [^18]: 18 Dont 10,1 Md€ pour les produits à recevoir, 7,6 Md€ pour les charges à payer et 5,7 Md€ pour les dotations et reprises sur provisions, amortissements et dépréciations.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -693,7 +657,6 @@ L’évolution spontanée des recettes fiscales, particulièrement dynamique en 
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 3 : prévisions et exécution des recettes fiscales en 2021 (Md€)
 
@@ -710,7 +673,6 @@ Le rendement des recettes non fiscales en 2021 intègre également quelques opé
 [^22]: 22 Ces versements résultent notamment de la convention judiciaire d’intérêt public signée par Airbus et d’amendes prononcées par l’Autorité de la concurrence.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -738,7 +700,6 @@ Du fait de la poursuite de crise sanitaire en 2021, les dépenses de soutien (ou
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 La diminution des dépenses de soutien a été plus que compensée par deux facteurs d’augmentation :
 
@@ -757,7 +718,6 @@ L’écart à la loi de finances initiale provient en grande partie de la missio
 [^24]: 24 Cette augmentation des dépenses est compensée par la réaffectation à l’État d’un montant équivalent de TICPE (cf. supra). 25 La mission Plan d’urgence face à la crise sanitaire a vu ses crédits réduits en cours d’année de 0,4 Md€ par des transferts et virements vers d’autres missions budgétaires.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -771,10 +731,8 @@ Outre cet écart sur la mission Plan d’urgence, la différence entre la prévi
 
 - en sens inverse, les rattachements de fonds de concours et attributions de produits ont été un peu plus élevés que prévu (+ 2,3 Md€).
 
-###### Tableau n° 4 : prévisions et exécution des dépenses du budget général (Md€)
-
 <!-- tableau id=p039-t440 pages=39 -->
-Tableau n° 4 : prévisions et exécution des dépenses du budget général (Md€)
+- **Titre** : Tableau n° 4 : prévisions et exécution des dépenses du budget général (Md€)
 
 |  | LFI 2021 | LFR 1 2021 | LFR 2 2021 | Exéc. 2021 | Exéc.-LFI | Exéc.-LFR 2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -783,15 +741,14 @@ Tableau n° 4 : prévisions et exécution des dépenses du budget général (Md�
 | Dépenses hors fonds de concours et attributions de produits | 384,9 | 433,9 | 429,8 | 418,8 | \+ 33,8 | - 11,0 |
 | Fonds de concours et attributions de produits | 5,7 | 5,7 | 5,7 | 8,0 | \+ 2,3 | \+ 2,3 |
 | Dépenses y compris fonds de concours et attributions de produits | 390,6 | 439,6 | 435,4 | 426,7 | \+ 36,1 | - 8,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget
+- **Source** : Cour des comptes – données direction du budget
+<!-- /tableau -->
 
 [^26]: 26 soit la somme des crédits ouverts après la LFR 1 (15,8 Md€) et de la totalité des reports (28,8 Md€). 27 soit la somme des crédits ouverts après la LFR 2 (13,7 Md€) et d’une partie des reports (22,9 Md€). 28 Les crédits disponibles en fin d’année sur cette mission sont légèrement inférieurs (6,2 Md€), en raison d’une consommation de crédits pour un transfert (1,9 Md€) partiellement compensée par un report de crédits entrant (0,3 Md€).
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 #### D - Une nette amélioration du solde des comptes spéciaux
 
@@ -799,10 +756,8 @@ En 2021, le solde des budgets annexes est resté proche de l’équilibre (-16 M
 
 Celui des comptes spéciaux s’est établi à + 0,8 Md€, en amélioration de 1,7 Md€ par rapport à la prévision de loi de finances initiale, et de 6,2 Md€ par rapport à 2020.
 
-###### Tableau n° 5 : solde des budgets annexes et des comptes spéciaux (M€)
-
 <!-- tableau id=p040-t300 pages=40 -->
-Tableau n° 5 : solde des budgets annexes et des comptes spéciaux (M€)
+- **Titre** : Tableau n° 5 : solde des budgets annexes et des comptes spéciaux (M€)
 
 |  | Exéc. 2020 | LFI 2021 | LFR 1 2021 | LFR 2 2021 | Exéc. 2021 | Écart exéc. - LFI 2021 | Écart exéc 2021 - 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -812,16 +767,15 @@ Tableau n° 5 : solde des budgets annexes et des comptes spéciaux (M€)
 | Comptes de commerce | 51 | - 19 | - 19 | 80 | 407 | 427 | 356 |
 | Comptes d'opérations monétaires | 23 | 51 | 51 | 51 | 94 | 43 | 70 |
 | Comptes spéciaux | - 5 421 | - 943 | - 1 743 | - 5 117 | 786 | 1 728 | 6 206 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget
+- **Source** : Cour des comptes – données direction du budget
+<!-- /tableau -->
 
 L’amélioration de 1,7 Md€ du solde des comptes spéciaux par rapport à la prévision de la loi de finances initiale est la résultante de différents écarts, dont deux relativement importants. Ainsi, le solde du compte de concours financiers Avances aux collectivités territoriales s’est amélioré de 3,0 Md€ (1,6 Md€ en recettes sous l’effet de l’amélioration de la conjoncture économique et 1,4 Md€ en dépenses du fait de moindres versements de fiscalité locale et d’avances remboursables au titre des droits de mutation à titre onéreux29). En sens inverse le solde du compte de concours financiers Avances à divers services de l’État et organismes gérant des services publics est dégradé de 1,4 Md€ par rapport à la LFI, en raison du versement d’avances non prévues à Île-de-France mobilité et aux autres autorités organisatrices de mobilité30.
 
 [^29]: 29 La consommation de crédits est même négative, du fait de remboursements d’avances indues (cf. Cour des comptes, Note d’analyse de l’exécution budgétaire 2021 du compte de concours financiers Avances aux collectivités territoriales, juin 2022). 30 Dont 0,8 Md€ sur le programme 827 – Avances remboursables destinées à soutenir Île-de-France mobilité à la suite des conséquences de l'épidémie de la covid-19, et 0,6 Md€ sur le programme 828 – Avances remboursables destinées à soutenir les autorités organisatrices de mobilité à la suite des conséquences de l’épidémie de la covid 19.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -845,7 +799,6 @@ Au sein des dépenses du budget général (cf. chapitre III), comme en 2020, ces
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 S’agissant des comptes spéciaux, l’incidence de la crise est évaluée à - 3,2 Md€. Cet effet résulte principalement (pour - 2,6 Md€) du compte de concours financiers Avances à divers services de l’État ou organismes gérant des services publics, qui a pris en charge d’importantes aides pour le secteur des transports (autorités organisatrices de la mobilité, aéroports) et de nouvelles aides au budget annexe Contrôle et exploitation aériens. La crise a dans, une moindre mesure, pesé sur quelques autres comptes spéciaux, dont le compte de concours financiers Prêts et avances à des particuliers ou à des organismes privés (- 0,4 Md€32) ou le compte de commerce Soutien financier au commerce extérieur (- 0,3 Md€) du fait de moindres recettes. À l’inverse, la surmortalité constatée en 2020 s’est traduite par une diminution de 0,2 Md€ des dépenses du CAS Pensions.
 
@@ -856,16 +809,13 @@ L’incidence de la crise sur le solde budgétaire de l’État est ainsi évalu
 [^32]: 32 notamment pour des prêts du Fonds de développement économique et social (FDES) à des entreprises touchées par la crise sanitaire.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
 43
 
-###### Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde du budget général de l’État en 2020 et 2021 (Md€)
-
 <!-- tableau id=p043-t210 pages=43 -->
-Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde du budget général de l’État en 2020 et 2021 (Md€)
+- **Titre** : Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde du budget général de l’État en 2020 et 2021 (Md€)
 
 |  | 2020 | 2021 |
 | --- | --- | --- |
@@ -883,7 +833,7 @@ Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde d
 | Solde des comptes spéciaux | - 5,7 | - 3,2 |
 | Solde budgétaire de l’État | - 92,7 | - 47,9 |
 
-* : ce montant inclut 3,7 Md€ de la mission Plan de relance pour l’activité partielle d’urgence. Source : Cour des comptes
+- **Note** : * : ce montant inclut 3,7 Md€ de la mission Plan de relance pour l’activité partielle d’urgence. Source : Cour des comptes
 <!-- /tableau -->
 
 ##### 2 - Des mesures de relance qui pèsent sur le budget de l’État pour 23,6 Md€ en 2021
@@ -892,14 +842,11 @@ D’un montant total de 100 Md€, le plan de relance doit, selon la ventilation
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Le plan de relance, initié à l’automne 2020, a connu une montée en charge progressive au cours de l’année 202133. Son incidence sur le budget général de l’État s’élève à 23,6 Md€. La moitié du coût du plan en 2021 (28,7 Md€) relève de la mission Plan de relance (15,1 Md€), et un tiers de la baisse des impôts de production (8,6 Md€34). Ce coût est partiellement compensé par le premier versement de l'Union européenne (5,1 Md€) au titre du financement du plan national de relance et de résilience (PNRR) présenté par la France à l’été 2021.
 
-###### Tableau n° 7 : incidence du plan de relance sur le solde budgétaire de l’État en 2021 (Md€)
-
 <!-- tableau id=p044-t312 pages=44 -->
-Tableau n° 7 : incidence du plan de relance sur le solde budgétaire de l’État en 2021 (Md€)
+- **Titre** : Tableau n° 7 : incidence du plan de relance sur le solde budgétaire de l’État en 2021 (Md€)
 
 |  | 2021 |
 | --- | --- |
@@ -916,7 +863,7 @@ Tableau n° 7 : incidence du plan de relance sur le solde budgétaire de l’Ét
 | Solde des comptes spéciaux | - 0,3 |
 | Solde budgétaire de l’État | - 23,6 |
 
-* après déduction de 3,7 Md€ ayant financé l’activité partielle d’urgence, reportés dans les dépenses de crise Source : Cour des comptes – données direction du budget
+- **Note** : * après déduction de 3,7 Md€ ayant financé l’activité partielle d’urgence, reportés dans les dépenses de crise Source : Cour des comptes – données direction du budget
 <!-- /tableau -->
 
 Les décaissements au titre du plan de relance se poursuivront en 2022. Sur la mission Plan de relance, la loi de finances initiale pour 2022 a ouvert 13 Md€ en crédits de paiement, auxquels s’ajouteront les reports de 6,2 Md€ en provenance de 2021. Les décaissements devraient toutefois se poursuivre au-delà de 2022, la mise en œuvre de certaines mesures étant étalée sur plusieurs années.
@@ -924,7 +871,6 @@ Les décaissements au titre du plan de relance se poursuivront en 2022. Sur la m
 [^33]: 33 Cour des comptes, La préparation et la mise en œuvre du plan de relance, communication à la commission des finances du Sénat, mars 2022. 34 La diminution des impôts de production, d’un montant total de 10 Md€, a pour conséquence une augmentation du bénéfice fiscal des entreprises, et se traduit donc par une hausse du rendement de l’impôt sur les sociétés. L’incidence retenue ici pour la baisse des impôts de production (- 8,6 Md€ sur les recettes du budget général) intègre cet « effet retour » sur l’impôt sur les sociétés.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -946,7 +892,6 @@ En 2021, le besoin de financement de l’État36, qui dépend essentiellement du
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 4 : besoin de financement de l’État (en Md€)
 
@@ -957,16 +902,13 @@ Le besoin de financement constaté en exécution (285,2 Md€) est inférieur à
 La prévision de déficit à financer retenue en LFI 2021 a été fortement réévaluée en cours d’exercice, puisqu’elle a d’abord été révisée à 220,1 Md€ dans la LFR 1 (+ 46,8 Md€), avant d’être abaissée de 15 Md€, à 205,1 Md€, dans la LFR 2. Toutefois, le niveau de déficit finalement constaté en exécution s’est avéré significativement inférieur (170,7 Md€). Ces variations du déficit à financer expliquent quasiment à elles seules les évolutions du besoin de financement attendu en cours d’exercice.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
 47
 
-###### Tableau n° 8 : Financement de l’État (Md€)
-
 <!-- tableau id=p047-t198 pages=47 -->
-Tableau n° 8 : Financement de l’État (Md€)
+- **Titre** : Tableau n° 8 : Financement de l’État (Md€)
 
 |  | Exéc. › 2019 | Exéc. › 2020 | LFI › 2021 | LFR 1 › 2021 | LFR 2 › 2021 | Exéc. › 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -986,9 +928,9 @@ Tableau n° 8 : Financement de l’État (Md€)
 |  |  |  | 6,5 | 6,5 | 13,8 | 17,2 |
 | Autres ressources de trésorerie | 0,8 | 0,3 |  |  |  |  |
 | Total | 220,5 | 309,5 | 293,0 | 338,3 | 321,0 | 285,2 |
-<!-- /tableau -->
 
-Source : Agence France Trésor Nota bene : (1) un signe négatif traduit une hausse de la trésorerie de l’État
+- **Source** : Agence France Trésor Nota bene : (1) un signe négatif traduit une hausse de la trésorerie de l’État
+<!-- /tableau -->
 
 S’agissant des ressources de financement, le montant en exécution des émissions de dette à moyen et long terme, nettes des rachats, a été conforme à la prévision inscrite en LFI et identique au niveau de l’année précédente, soit 260 Md€. En revanche, la mobilisation des autres ressources de financement a connu des variations différentes des prévisions initiales.
 
@@ -996,7 +938,6 @@ D’une part, le faible niveau des taux de moyen-long terme et la réémission d
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 D’autre part, l’AFT a recouru à une diminution des émissions de titres d’État de court terme (baisse de 6,2 Md€ de l’encours net de BTF en 2021, après une augmentation de 54,7 Md€ en 2020) alors qu’une hausse de près de 20 Md€ était prévue en LFI.
 
@@ -1013,7 +954,6 @@ En 2021, ces opérations de rachats ont par ailleurs été effectuées à un ryt
 [^38]: 38 Cf. l’ordonnance n° 2020-1496 du 2 décembre 2020 relative à la centralisation des disponibilités de certains organismes au Trésor et, pris en application de cette dernière, le décret n° 2021-29 du 14 janvier 2021 (entré en vigueur le 1er octobre 2021). Les nouveaux correspondants dont la trésorerie est centralisée sont : l’Institut de France et les cinq académies qui le constituent, l’EPIC BPI France, l’Agence nationale pour la gestion des déchets radioactifs, l’IFP-Énergies Nouvelles et le Fonds de garantie de dépôts et de résolution (FGDR). 39 Les rachats très élevés observés en 2015 s’expliquent par les rachats de titres arrivant à échéance l’année en cours (pour 20 Md€, dont 12 Md€ de BTF). Ces rachats de titres arrivant à échéance en année N s’apparentent à des placements de la trésorerie. Ils s’insèrent donc dans la stratégie générale de placement de la trésorerie de l’État. Selon l’AFT, ces rachats infra-annuels étaient en 2015 intéressants dans un contexte où les taux sur titres d’État à court terme restaient supérieurs à la rémunération des liquidités. 40 Par ailleurs, aucun montant prévisionnel n’est transmis à ce titre aux SVT.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1031,7 +971,6 @@ La maturité moyenne de la dette française était de 8,4 ans en 2021 après 8,2
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 En 2020, la durée de vie moyenne de la dette française se situait au-dessus de celle des pays de la zone euro comparables à la France comme l’Allemagne (6,7 ans), l’Espagne (7,7 ans), l’Italie (7 ans) et les Pays-Bas (7 ans et 3 mois). Elle est en revanche nettement inférieure à celles de l’Autriche (10,1 ans) et du Royaume-Uni (17,8 ans). Tous les pays européens ont vu cette durée de vie moyenne augmenter depuis 20 ans.
 
@@ -1046,7 +985,6 @@ Source : Agence France Trésor
 En 2021, la part de la dette de l’État détenue par les non-résidents a diminué, poursuivant une tendance observée depuis 2014. Cette baisse est en réalité la conséquence des achats de titres publics par la BCE dans le cadre de ses opérations de politique monétaire non conventionnelle
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1066,7 +1004,6 @@ Les émissions de titres donnent lieu à l’encaissement de primes ou de décot
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 En raison de la baisse tendancielle des taux d’intérêt au cours des dernières années, l’État a enregistré des montants importants de primes (et versé des montants limités de décotes). Dans ce contexte de baisse des taux, l’émission de titres de souches anciennes se traduit en effet mécaniquement par des primes à l’émission, dans la mesure où le taux de coupon est supérieur au taux de marché actuel. L’apparition de primes est également liée au contexte de taux négatifs : le taux de coupon ne pouvant être inférieur à zéro, les titres émis à taux négatifs génèrent mécaniquement des primes à l’émission, même lors de l’émission inaugurale du titre.
 
@@ -1079,16 +1016,13 @@ En 2021, 18,8 Md€ de primes et 1,9 Md€ de décotes ont été enregistrées �
 [^42]: 42 Ce montant, relatif aux seules primes nettes des décotes encaissées à l’émission, s’écarte du montant figurant dans le tableau de financement (17,2 Md€ en 2021) qui prend également en compte les primes et décotes sur les rachats de titres.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
 53
 
-###### Tableau n° 9 : primes, nettes des décotes, à l’émission (Md€)
-
 <!-- tableau id=p053-t198 pages=53 -->
-Tableau n° 9 : primes, nettes des décotes, à l’émission (Md€)
+- **Titre** : Tableau n° 9 : primes, nettes des décotes, à l’émission (Md€)
 
 |  | Souches de référence | Souches anciennes | Titres indexés | Primes nettes des décotes |
 | --- | --- | --- | --- | --- |
@@ -1098,9 +1032,9 @@ Tableau n° 9 : primes, nettes des décotes, à l’émission (Md€)
 | 2019 | 7,8 | 11,2 | 2,2 | 21,2 |
 | 2020 | 6,9 | 21,4 | 2,4 | 30,7 |
 | 2021 | 1,3 | 11,4 | 4,2 | 16,9 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 L’encaissement de primes a pour conséquence de réduire, de manière temporaire, le ratio de la dette publique rapportée au PIB43. Selon les estimations réalisées par l’AFT à la demande de la Cour, l’ensemble des primes reçues par l’État jusqu’en 2020 net de leur amortissement a conduit, toutes choses égales par ailleurs, à diminuer l’encours de la dette publique d’environ 4,3 points de PIB fin 2020.44 Cet effet mécanique est la conséquence de la stratégie de suivi de la demande du marché. Il ne résulte pas, selon l’analyse de la Cour45, d’une volonté de l’AFT de réduire en apparence le niveau de la dette.
 
@@ -1108,7 +1042,6 @@ L’encaissement de primes a pour conséquence de réduire, de manière temporai
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 #### B - Pour la première fois depuis 2011, un ressaut de la charge de la dette dû à l’augmentation de l’inflation
 
@@ -1123,7 +1056,6 @@ La charge de la dette (36,3 Md€) a augmenté de 2,0 Md€ entre 2020 et 2021. 
 [^46]: 46 Pour évaluer l’effet volume, l’AFT considère l’accroissement de l’encours de dette au cours de l’année précédant l’année évaluée, en y appliquant le taux de coupon des titres émis cette même année. L’accroissement de la dette à moyen-long terme pris en compte dans le calcul est de 129,5 Md€ (260 Md€ émis net des rachats, moins 130,5 Md€ amortis en 2020). Sur la base d’un coupon moyen de 0,69 % pour les titres émis en 2020, cela représente une charge d’intérêt supplémentaire de 0,9 Md€ en 2021.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1141,7 +1073,6 @@ De ce fait, le taux apparent de la dette, c’est-à-dire le rapport entre la ch
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 11 : encours de dette de l’État (% du PIB), charge de la dette (Md€) et taux apparent associés
 
@@ -1154,7 +1085,6 @@ Ce solde négatif résulte aussi, comme les années précédentes, des condition
 La forte croissance de la dette de l’État entre 2008 et 2019 (+ 98 %) l’a rendu très vulnérable à une hausse des taux. La hausse observée en 2020 et 2021 a renforcé à nouveau cette sensibilité. L’AFT estime qu’une hausse d’un point des taux d’intérêt renchérirait la charge d’intérêts de 2,5 Md€ la première année, 6,1 Md€ la deuxième année et 29,5 Md€ à l’horizon
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1170,7 +1100,6 @@ Source : PAP du programme 117 – Charge de la dette et trésorerie de l’État
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ## III - Une gestion en 2021 qui soulève des questions quant au respect des principes budgétaires
 
@@ -1187,7 +1116,6 @@ La forte augmentation en 2020 est liée principalement aux crédits non consomm�
 [^52]: 52 L’article 15 de la Lolf autorise, sous certaines conditions et dans certaines limites, le report de crédits non consommés en fin d’année sur l’année suivante. 53 Y compris fonds de concours.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1207,7 +1135,6 @@ La plus grande partie des crédits non-consommés en 2020 a été reportée vers
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Une grande partie des reports de 2020 sur 2021 (28,8 Md€) concerne la mission Plan d’urgence face à la crise sanitaire qui, dans le même temps, n’a bénéficié que d’un montant limité de crédits ouverts en loi de finances initiale pour 2021 (6,0 Md€56). La Cour avait souligné dans le RBDE 2020 « une certaine confusion des exercices budgétaires, en contradiction avec le principe d’annualité budgétaire ». Il aurait en effet été plus conforme à ce principe d’annuler les crédits non consommés en 2020 et d’ouvrir dans la loi de finances initiale pour 2021 des crédits à hauteur des dépenses prévisibles à cette date pour l’année.
 
@@ -1218,7 +1145,6 @@ Le choix de reporter les crédits non consommés en 2020 et de limiter les ouver
 [^56]: 56 Ces crédits ont été demandés par le Gouvernement au cours du débat parlementaire, le projet de loi de finances ne comportait aucun crédit pour la mission. 57 Décret n° 2022-512 du 7 avril 2022 portant ouverture et annulation de crédits à titre d'avance. 58 Dans les lois de finances rectificatives, les tableaux d’équilibre présentent les variations par rapport à la précédente loi de finances. 59 Ce qui revient implicitement à supposer que les consommations de reports de crédits de l’année antérieure seront compensées par des sous-consommations de crédits de l’année.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1226,10 +1152,8 @@ LES RÉSULTATS DE L’ANNÉE
 
 Pour l’année 2021, compte tenu du montant très élevé de reports, les crédits ouverts dans les lois de finances de l’année (LFI et LFR) ne reflétaient qu’imparfaitement la prévision de dépenses de l’année, même si les exposés des motifs des LFR présentaient des prévisions tenant compte des reports de crédit (y compris sur les comptes spéciaux60) et mentionnaient donc des montants de dépenses plus élevés et des soldes plus dégradés. Ces écarts ne se seraient pas produits en l’absence de reports de crédits de 2020, puisque les ouvertures de crédits dans les lois de finances pour 2021 auraient dû correspondre aux prévisions de dépenses. Si des éléments d’information lui ont bien été communiqués dans l’exposé des motifs et lors de la discussion budgétaire, il n’en demeure pas moins que le Parlement s’est prononcé, lors de l’examen des trois lois de finances de l’année 2021, sur un article d’équilibre qui ne correspondait pas à la réalité des prévisions de dépenses et de solde.
 
-###### Tableau n° 10 : prévisions de dépenses du budget général (y compris fonds de concours) et de solde de l’État dans les lois de finances et après prise en compte des reports de crédits (Md€)
-
 <!-- tableau id=p061-t386 pages=61 -->
-Tableau n° 10 : prévisions de dépenses du budget général (y compris fonds de concours) et de solde de l’État dans les lois de finances et après prise en compte des reports de crédits (Md€)
+- **Titre** : Tableau n° 10 : prévisions de dépenses du budget général (y compris fonds de concours) et de solde de l’État dans les lois de finances et après prise en compte des reports de crédits (Md€)
 
 | montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFI montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFR 1 montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFR 2 montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) |
 | --- | --- | --- | --- |
@@ -1241,15 +1165,14 @@ Tableau n° 10 : prévisions de dépenses du budget général (y compris fonds d
 | solde du budget général | - 172,4 | - 218,3 | - 199,9 |
 | solde des comptes spéciaux | - 0,9 | - 1,7 | - 5,1 |
 | solde État | - 173,3 | - 220,1 | - 205,1 |
-<!-- /tableau -->
 
-Source : lois de finances initiale et rectificatives 2021 – données directions du budget
+- **Source** : lois de finances initiale et rectificatives 2021 – données directions du budget
+<!-- /tableau -->
 
 [^60]: 60 La prévision de solde des comptes spéciaux après la LFR 2 (-5,1 Md€) s’écarte du solde ressortant du tableau d’équilibre (-4,1 Md€) pour deux raisons : la prise en compte d’une prévision de consommations de crédits reportés de 2020 (2,3 Md€) et, en sens inverse, une prévision de sous-consommation des crédits ouverts en 2021 (-1,2 Md€) notamment sur le CAS Participations financières de l’État.
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 #### B - Des entorses à la spécialité des crédits
 
@@ -1266,7 +1189,6 @@ Par ailleurs, en 2021, pour compenser l’insuffisance des recettes du CAS Parti
 [^61]: 61 L’État a racheté à Areva l’ensemble de sa participation dans Orano pour un montant total de 1,782 Md€, sur les crédits du CAS PFE financés par le programme 367.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1280,7 +1202,6 @@ Au total, ces entorses constatées au principe de spécialité budgétaire nuise
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### ____________CONCLUSION ET RECOMMANDATION__________
 
@@ -1299,7 +1220,6 @@ Les dépenses nettes du budget général de l’État, y compris les fonds de co
 Le besoin de financement de l’État s’est élevé en 2021 à 285,2 Md€, en diminution (- 24,2 Md€) par rapport au montant atteint en 2020, mais néanmoins à un niveau largement supérieur à celui constaté sur la décennie 2010-2019 (191 Md€ en moyenne), ainsi que lors du précédent pic relevé lors de la crise de 2009 (246,4 Md€).
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1320,7 +1240,6 @@ Constatant la succession d’opération ne respectant pas les principes budgéta
 \1. Conformément au principe d’annualité budgétaire, n’ouvrir en lois de finances initiale et rectificative que les crédits nécessaires à l’exercice en cours et veiller à limiter strictement les reports de crédits sur l’exercice suivant (recommandation reformulée).
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Chapitre II
 
@@ -1328,10 +1247,8 @@ Constatant la succession d’opération ne respectant pas les principes budgéta
 
 En 2021, les recettes du budget général de l’État se sont élevées à 255,2 Md€. Elles sont constituées des recettes fiscales de l’État, nettes des remboursements et dégrèvements (295,7 Md€) et des recettes non fiscales (21,3 Md€). Sont déduits de ces recettes les prélèvements au profit de l’Union européenne (26,4 Md€) et au profit des collectivités territoriales (43,4 Md€). Enfin, les fonds de concours et attributions de produits sont rattachés en cours d’année aux recettes de l’État (8,0 Md€).
 
-###### Tableau n° 11 : recettes du budget général de l’État en 2020 (Md€)
-
 <!-- tableau id=p067-t485 pages=67 -->
-Tableau n° 11 : recettes du budget général de l’État en 2020 (Md€)
+- **Titre** : Tableau n° 11 : recettes du budget général de l’État en 2020 (Md€)
 
 |  | Exéc. 2020 | LFI 2021 | LFR 1 2021 | LFR 2 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1348,7 +1265,6 @@ Cour des comptes – données direction du budget
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Les recettes du budget général de l’État ont augmenté de 38,2 Md€ par rapport à 2020, année au cours de laquelle elles avaient au contraire diminué de 22,2 Md€. Cette augmentation provient des recettes fiscales (+ 39,8 Md€) et des recettes non fiscales (+ 6,5 Md€), dont la croissance est partiellement compensée par celle des prélèvements sur recettes au profit de l’Union européenne (+ 2,7 Md€) et des collectivités territoriales (+ 1,4 Md€), et par la diminution des fonds de concours et attributions de produits rattachés en cours d’année (- 4,0 Md€).
 
@@ -1359,7 +1275,6 @@ Source : Cour des comptes – données direction du budget
 Dans ce chapitre sont successivement examinés les recettes fiscales (I), les recettes non fiscales (II), les fonds de concours et attributions de produits (III) et les prélèvements sur recettes (IV).
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1381,7 +1296,6 @@ Deux grands impôts, TVA et TICPE sont donc désormais partagés, avec les colle
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 16 : part État dans les recettes de TVA et de TICPE
 
@@ -1394,7 +1308,6 @@ Source : direction du budget
 L’année 2021 a été marquée par de grandes incertitudes au plan sanitaire et macroéconomique, qui ont conduit à revoir sensiblement les prévisions de recettes fiscales (A). Bien supérieure aux estimations, la croissance des recettes fiscales nettes de l’État est exceptionnelle, malgré des transferts importants aux collectivités locales (B). Une partie de cette croissance pourrait s’expliquer par les à-coups liés à la crise et par des effets comportementaux (C).
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1414,7 +1327,6 @@ Source : ministère de l’économie, des finances et de la relance
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Au cours des débats parlementaires du PLF 2021, d’importantes modifications ont été apportées aux prévisions macroéconomiques afin de tenir compte de l’allongement de la crise sanitaire fin 2020 et de son impact sur 2021. Les prévisions de recettes fiscales du projet de loi de finances (271,2 Md€) ont alors été abaissées de plus de 13 Md€ en loi de finances initiale (257,9 Md€).
 
@@ -1433,7 +1345,6 @@ Les recettes de TVA sont également bien supérieures aux montants inscrits dans
 La prévision des recettes fiscales repose sur trois éléments : (i) la « base », c’est-à-dire le montant des recettes perçu au cours de l’année précédente, qui n’est connue définitivement que dans le courant de l’année suivante, (ii) l’impact des mesures antérieures, nouvelles et de périmètre et transferts, et (iii) l’évolution spontanée à législation constante. En 2021, l’écart entre la LFI et l’exécution (+ 37,9 Md€) relève pour l’essentiel de la troisième composante.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1451,7 +1362,6 @@ L’évolution spontanée des recettes fiscales a donc in fine été nettement s
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ##### 3 - Un écart substantiel à la dernière loi de finances rectificative
 
@@ -1464,7 +1374,6 @@ Source : Cour des comptes, ministère de l’économie, des finances et de la re
 Même si la LFR 2 a été publiée au début du mois de décembre 2021, la prévision de recettes fiscales du projet de loi, présenté par le Gouvernement un mois plus tôt et préparé au cours du mois d’octobre, reposait sur les montants de recettes encaissées au plus tard à fin septembre 2021. Plusieurs évènements postérieurs sont susceptibles d’être à l’origine de l’écart observé.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1484,7 +1393,6 @@ Source : ministère de l’économie, des finances et de la relance.
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 De nombreuses mesures nouvelles sont intervenues en 2021, avec une incidence globale négative sur le montant des recettes fiscales (‑ 6,3 Md€).
 
@@ -1493,16 +1401,13 @@ L’année 2021 est tout d’abord caractérisée par un grand nombre de mesures
 En parallèle, d’autres mesures nouvelles ont réduit le rendement des impôts en 2021, de 2,3 Md€. Elles concernent majoritairement l’impôt sur les sociétés : son rendement pâtit de la baisse de son taux (- 3,7 Md€) et de l’incidence sur son assiette de la transformation du CICE en allègements de cotisations sociales (- 2,3 Md€) ; en contrepartie, la baisse des impôts de production améliore le rendement de impôt sur les sociétés (lors du 5ème acompte) de + 1,4 Md€ et le coût des crédits d’impôts diminue, avec l’extinction du CICE (+ 1,5 Md€) et du crédit d’impôt de transition énergétique (+ 0,6 Md€).
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 77
 
-###### Tableau n° 12 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2021 (Md€)
-
 <!-- tableau id=p077-t211 pages=77 -->
-Tableau n° 12 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2021 (Md€)
+- **Titre** : Tableau n° 12 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2021 (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -1520,9 +1425,9 @@ Tableau n° 12 : mesures nouvelles et de transfert dans le champ des recettes fi
 | › | IS | Baisse du taux d'IS de 33 % à 25 % | - 3,7 |
 | › | IS | Contrecoup du retour IS en 2019 et 2020 de la bascule CICE-cotisations | - 2,3 |
 | Total |  |  | - 6,3 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 En neutralisant ces mesures nouvelles, l’évolution spontanée des recettes fiscales nettes en 2021 ressort à + 18,0 % : un tel taux de croissance n’a pas été atteint au cours des quinze dernières années, même en sortie de crise financière de 2008-2009. L’élasticité des recettes fiscales nettes s’élève ainsi à 2,2 en 2021 et atteint un niveau exceptionnel par rapport à sa valeur de long terme, proche de 1. En 2017, l’élasticité avait cependant déjà dépassé 2, tirée par une évolution de la TVA plus forte que la croissance économique71.
 
@@ -1530,7 +1435,6 @@ En neutralisant ces mesures nouvelles, l’évolution spontanée des recettes fi
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 21 : élasticité des recettes fiscales nettes (2001-2021)
 
@@ -1545,7 +1449,6 @@ Après un repli de 6,5 % en 2020, proche de celui du PIB en valeur (- 5,5 %), l�
 [^72]: 72 Ces effets sont appelés « effets de structure ». En 2020, du fait des confinements, la part dans la consommation des ménages des produits de première nécessité (loyers, alimentation, abonnements au gaz et à l’électricité…) a augmenté. Ces produits bénéficient d’un taux réduit de TVA ou ne sont pas taxés. En 2021, un mouvement inverse s’est produit, conduisant à une diminution de la part des produits bénéficiant d’un taux réduit de TVA, et donc à une augmentation du taux moyen de TVA sur l’ensemble des emplois taxables.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1563,7 +1466,6 @@ Elle serait alors comparable à ce qui a été constaté sur certaines années r
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ##### 2 - Des recettes d’IS dont les facteurs d’explication ne sont que partiellement identifiés
 
@@ -1580,7 +1482,6 @@ En parallèle, la hausse des recouvrements en 2021 a été portée par un dernie
 [^76]: 76 Les entreprises ont pu autolimiter leurs acomptes dès les premiers acomptes en 2020 mais aussi reporter le paiement de leurs acomptes.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1606,7 +1507,6 @@ Corrigée d’effets transitoires, la croissance spontanée du rendement de la T
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 L’évolution de la TICPE totale, de 11 % environ79, est cohérente avec celle des consommations (+ 10 %).
 
@@ -1625,7 +1525,6 @@ La forte croissance des autres recettes fiscales nettes résulte aussi d’un ef
 [^79]: 79 En neutralisant des effets transitoires. 80 Les grandes entreprises ayant bénéficié d’un report d’échéances fiscales et sociales ou d’un prêt garanti par l’État se sont en effet engagées à ne pas verser de dividendes à leurs actionnaires : les retenues à la source sur dividendes distribués à des non-résidents ont baissé de - 1,4 Md€ entre 2019 et 2020. 81 En tenant compte de la réforme des paiements fractionnés et différés qui date de 2015 mais dont la montée en charge aurait été progressive si bien qu’un contrecoup de - 0,3 Md€ serait encore observé en 2021.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1645,7 +1544,6 @@ Après être restées stables pendant près de dix ans83, les recettes non fisca
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 22 : évolution des recettes non fiscales de l’État
 
@@ -1655,10 +1553,8 @@ Source : Cour des comptes
 
 Les recettes non fiscales perçues par l’État, soit 21,2 Md€, ont été inférieures de 4,1 Md€ (- 16 %) à la prévision initiale. Cet écart tient principalement à la prévision des recettes diverses qui, même si elle a été très sensiblement corrigée dans la LFR 2, est restée supérieure à l’exécution.
 
-###### Tableau n° 13 : comparaison des prévisions de recettes non fiscales des différentes lois de finances et de l’exécution pour 2021
-
 <!-- tableau id=p084-t525 pages=84 -->
-Tableau n° 13 : comparaison des prévisions de recettes non fiscales des différentes lois de finances et de l’exécution pour 2021
+- **Titre** : Tableau n° 13 : comparaison des prévisions de recettes non fiscales des différentes lois de finances et de l’exécution pour 2021
 
 | En Md€ | LFI 2021 | LFR 1 (juil.2021) | LFR 2 (nov. 2021) | Exécution 2021 |
 | --- | --- | --- | --- | --- |
@@ -1669,12 +1565,11 @@ Tableau n° 13 : comparaison des prévisions de recettes non fiscales des diffé
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 0,9 | 0,8 | 0,9 | 0,4 |
 | Amendes, sanctions, pénalités et frais de poursuite | 1,7 | 2,3 | 2,8 | 2,8 |
 | Divers | 14,5 | 15,9 | 10,2 | 9,5 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1706,7 +1601,6 @@ Après s’être maintenues à un niveau relativement stable depuis 2013, les re
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 23 : évolution des recettes non fiscales depuis 2013
 
@@ -1721,7 +1615,6 @@ Les versements de l’Union européenne se sont élevés à 5,1 Md€ en 2021. C
 Pour la suite, les autres versements de la contribution européenne au plan de relance sont échelonnés et conditionnés à la bonne atteinte des cibles et jalons prévus dans le Plan national de relance et de résilience (PNRR) français. Une subvention de 7,4 Md€ a ainsi été reçue le 4 mars 2022 après la première demande formulée par l’État fin 2021.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1729,18 +1622,16 @@ LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 L’échéancier prévisionnel des versements est présenté ci-dessous.
 
-###### Tableau n° 14 : PNRR français – Échéancier prévisionnel des versements
-
 <!-- tableau id=p087-t232 pages=87 -->
-Tableau n° 14 : PNRR français – Échéancier prévisionnel des versements
+- **Titre** : Tableau n° 14 : PNRR français – Échéancier prévisionnel des versements
 
 | En Md€ | Versement 2021 | Première tranche (demande fin 2021) | Deuxième tranche (demande fin 2022) | Troisième tranche (demande fin 2023) | Quatrième tranche (demande fin 2024) | Cinquième tranche (demande mi 2026) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Versements attendus avant préfinancement | 5,1 | 7,4 | 12,7 | 6,9 | 3,3 | 4 | 39,4 |
 | Cibles et jalons PNRR associés |  | Cibles et jalons 2021 | Cibles et jalons 2022 | Cibles et jalons 2023 | Cibles et jalons 2024 | Cibles et jalons 2025-2026 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de la décision d'exécution du Conseil n° 10162/21du 6 juillet 2021 relative à l’approbation de l’évaluation du PNRR pour la France
+- **Source** : Cour des comptes à partir de la décision d'exécution du Conseil n° 10162/21du 6 juillet 2021 relative à l’approbation de l’évaluation du PNRR pour la France
+<!-- /tableau -->
 
 ##### 2 - Les produits de la rémunération de la garantie de l'État
 
@@ -1756,7 +1647,6 @@ Ces éléments ont rendu la prévision difficile à réaliser. Initialement éva
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ##### 3 - Les dividendes des entreprises financières
 
@@ -1777,7 +1667,6 @@ Cette modalité de règlement a eu une incidence significative sur les recettes 
 [^85]: 85 EDF, Communiqué de presse sur les résultats financiers annuels de 2020, 18 février 2021. 86 À l’exception d’un acompte de 0,3 Md€ sur les dividendes au titre des résultats de 2018, payé en numéraire en décembre 2018.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1801,7 +1690,6 @@ Il est attendu de la mise en œuvre des programmes d’investissements d’aveni
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Les données d’exécution de ces retours sont publiées depuis le PLF pour 2015 dans le document d’information (« jaune ») relatif aux investissements d’avenir. Ils représentent au total 2,7 Md€ depuis 2011 et 0,8 Md€ en 2021.
 
@@ -1822,7 +1710,6 @@ Ainsi, des attributions de produits ont été enregistrées sur les programmes 1
 [^89]: 89 La Cour formule une recommandation à ce sujet dans la note d’analyse de l’exécution budgétaire des recettes non fiscales en 2021.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1844,7 +1731,6 @@ Le prélèvement sur recettes en faveur de l’Union européenne (PSR-UE) attein
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 25 : prélèvement sur recettes en faveur de l’Union européenne en 2020 et 2021 (Md€)
 
@@ -1859,7 +1745,6 @@ Contrairement à l’année 2020 qui avait été marquée par un prélèvement s
 Source : direction du budget
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1881,7 +1766,6 @@ La contribution nette de la France au financement de l’UE, calculée par la Co
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Pour les prochaines années, l’évolution de la contribution nette dépendra aussi de la capacité de la France à utiliser les fonds européens disponibles, notamment lorsque ceux-ci sont répartis sur la base d’appels à projets.
 
@@ -1898,7 +1782,6 @@ Si aucun accord n’est trouvé sur de nouvelles ressources propres, les États 
 [^91]: 91 Décision (UE, EURATOM) 2020/2053 du Conseil.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1926,7 +1809,6 @@ Ces réformes sont financièrement neutres pour les collectivités locales, leur
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Elles modifient en profondeur les modalités de financement des administrations publiques locales. À cet égard, leur incidence ne se limite pas aux transferts de l’État, tels que définis dans l’annexe aux projets de loi de finances qui leur est consacrée. Elle porte également sur les ressources propres des collectivités, parmi lesquelles sont comptabilisées, outre les produits de fiscalité locale, les nouvelles fractions de TVA.
 
@@ -1941,7 +1823,6 @@ Source : Cour des comptes, d’après des données de la direction du budget
 Les transferts financiers de l’État à destination des collectivités territoriales regroupent une grande diversité de financements relevant à la fois de prélèvements sur recettes de l’État, de crédits de missions
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1969,7 +1850,6 @@ Ces hausses ont été atténuées par des diminutions modérées d’autres tran
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ##### 3 - Les prélèvements sur recettes au profit des collectivités territoriales : une moindre mobilisation des mesures de soutien, une nouvelle hausse du FCTVA
 
@@ -1986,7 +1866,6 @@ La diminution des PSR après neutralisation des réformes fiscales (- 214 M€) 
 Reposant sur un principe de garantie du niveau d’un panier de recettes, ces mécanismes impliquent le versement d’un acompte la première année puis d’un ajustement en début d’année suivante, une fois les comptes arrêtés et les
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2010,7 +1889,6 @@ Dans un rapport publié en 2020 consacré au cadre organique et à la gouvernanc
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Les récentes réformes fiscales contribuent à l’accroissement de la complexité de la contribution de l’État au financement des collectivités locales, préjudiciable à l’appréhension et au contrôle par les parlementaires et les citoyens des moyens alloués au secteur public local.
 
@@ -2019,7 +1897,6 @@ La loi organique du 28 décembre 2021 prévoit, à compter du PLF 2023, la tenue
 Ces évolutions offrent l’opportunité d’améliorer la présentation des transferts financiers de l’État aux collectivités territoriales dans le sens d’une meilleure lisibilité et d’une exhaustivité des flux financiers concernés.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2041,7 +1918,6 @@ Le prélèvement sur recettes au profit de l’Union européenne (26,4 Md€) a 
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Sur le champ plus large des transferts de l’État aux collectivités territoriales, les montants perçus par ces dernières en 2021 ont diminué de 9,2 Md€ mais cette réduction n’est qu’apparente car elle est en partie liée à la suppression de transferts qui sont compensés par une affectation de TVA. En excluant ces transferts du calcul, le montant reçu par les collectivités augmente en réalité de 3,7 Md€ en 2021.
 
@@ -2050,7 +1926,6 @@ Au regard de l’importance des écarts de recettes constatés en 2021 entre pr�
 \2. Présenter, dans l’annexe Voies et moyens des projets de loi de finances initiale, l’origine des écarts entre les recettes fiscales encaissées pour le dernier exercice clos et les prévisions des lois de finances initiale et rectificatives afférentes à cet exercice (recommandation nouvelle).
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Chapitre III
 
@@ -2066,7 +1941,6 @@ Source : Cour des comptes
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 L’exercice budgétaire 2021 a été marqué par une hausse soutenue des dépenses (I) et plus particulièrement des dépenses d’intervention et d’investissement (II). De même qu’en 2020, il a également présenté une forte sous-consommation des crédits (III).
 
@@ -2078,10 +1952,8 @@ La progression marquée des dépenses de l’État découle de dépenses de sout
 
 Les mesures d’urgence prises en 2020 en réponse au déclenchement de la crise sanitaire de la covid 19 ont été prolongées en 2021 pour continuer à soutenir les agents économiques en fonction de l’évolution de la situation de la pandémie. Si les sommes décaissées à cette fin en 2021 (41,0 Md€) n’ont pas atteint le niveau de 2020 (49,7 Md€), elles sont restées fortes et ont pesé très significativement sur le solde budgétaire.
 
-###### Tableau n° 15 : impact de la crise sur les dépenses de soutien (Md€)
-
 <!-- tableau id=p104-t508 pages=104 -->
-Tableau n° 15 : impact de la crise sur les dépenses de soutien (Md€)
+- **Titre** : Tableau n° 15 : impact de la crise sur les dépenses de soutien (Md€)
 
 |  | 2020 | 2021 |
 | --- | --- | --- |
@@ -2092,14 +1964,13 @@ Tableau n° 15 : impact de la crise sur les dépenses de soutien (Md€)
 | Effet net de la crise | 49,7 | 41,0 |
 | dont mission urgence | 41,8 | 34,4 |
 | dont autres | 7,9 | 6,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La mission Plan d’urgence face à la crise sanitaire, créée en première loi de finances rectificative pour 2020 pour rassembler dans un support unique les dépenses relatives aux principaux dispositifs de soutien, a de nouveau regroupé en 2021 l’essentiel des dépenses en réponse à la crise (34,4 Md€ après 41,8 Md€ en 2020).
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2111,10 +1982,8 @@ Source : Chorus
 
 Le maintien à un haut niveau des dépenses de la mission s’explique notamment par l’augmentation des dépenses du fonds de solidarité (+ 15,0 Md€), compensé par le recul des dépenses d’activité partielle (‑ 15,2 Md€)99. Les compensations à la sécurité sociale des allégements de prélèvements se sont maintenues en 2021 à 4,0 Md€ après 3,9 Md€ en 2020. La nette diminution du financement de participations financières de l’État, passé de 8,3 Md€ en 2020 à seulement 0,7 Md€ en 2021, a limité les dépenses de la mission en 2021 par rapport à 2020.
 
-###### Tableau n° 16 : dépenses des programmes de la mission Plan d’urgence face à la crise sanitaire (Md€)
-
 <!-- tableau id=p105-t538 pages=105 -->
-Tableau n° 16 : dépenses des programmes de la mission Plan d’urgence face à la crise sanitaire (Md€)
+- **Titre** : Tableau n° 16 : dépenses des programmes de la mission Plan d’urgence face à la crise sanitaire (Md€)
 
 |  | 2020 | 2021 |
 | --- | --- | --- |
@@ -2124,15 +1993,14 @@ Tableau n° 16 : dépenses des programmes de la mission Plan d’urgence face à
 | Programme 360 (compensation à la sécurité sociale des allégements de prélèvements) | 3,9 | 4,0 |
 | Programme 366 (matériels sanitaires) | 0,0 | 0,3 |
 | Total mission | 41,8 | 34,4 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 [^99]: 99 En 2021, une partie des dépenses au titre de l’activité partielle d’urgence (3,7 Md€) a été portée par le programme 364 – Cohésion de la mission Plan de relance.
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Au cours de l’année 2021, les décaissements du Fonds de solidarité ont été massifs durant le premier semestre (près de 80 % des dépenses annuelles) avant de décroître sensiblement au second semestre avec l’amélioration de la situation sanitaire.
 
@@ -2149,7 +2017,6 @@ Le fonds de solidarité, créé par l’ordonnance du 25 mars 2020100 et le déc
 [^100]: 100 Ordonnance n° 2020-317 du 25 mars 2020 portant création d'un fonds de solidarité à destination des entreprises particulièrement touchées par les conséquences économiques, financières et sociales de la propagation de l'épidémie de covid-19 et des mesures prises pour limiter cette propagation. 101 Décret n° 2020-371 du 30 mars 2020 relatif au fonds de solidarité à destination des entreprises particulièrement touchées par les conséquences économiques, financières et sociales de la propagation de l'épidémie de covid-19 et des mesures prises pour limiter cette propagation.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2171,7 +2038,6 @@ Les dépenses de crise prises en charge sur d’autres missions que la mission P
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 2 Md€ à France compétences pour compenser ses moindres recettes dues à la crise mais également son sous-financement structurel104, la dotation de 1 Md€ au CAS Participations financières de l’État105 pour financer le rachat à Areva de ses participations dans Orano106, le coût de l’ouverture de places d’hébergement d’urgence et de la veille sociale (0,6 Md€) et celui des appels de garantie (0,2 Md€) pour les prêts garantis par l’État mis en place au début de la crise sanitaire.
 
@@ -2186,16 +2052,13 @@ Les dépenses de relance ont fortement pesé sur l’évolution des consommation
 [^104]: 104 Cette aide, votée en LFR 2 pour 2021 s’ajoute à celle (0,75 Md€) votée en LFI au titre du plan de relance. 105 Cette dotation est portée par un nouveau programme (367) qui se distingue de celui créé en 2020 (358) pour financer les prises de participation dans des entreprises affectées par la crise. 106 Si cette opération de rachat est sans rapport avec la crise, c’est la difficulté pour le CAS de générer suffisamment de recettes dans un contexte de crise pour couvrir l’opération qui a conduit à considérer que cette dépense du programme 367 est en lien avec la crise. 107 L’intégralité de cette somme n’est pas portée par le budget général de l’État, une partie résidant dans la baisse des impôts de production (20 Md€) et une autre est portée par les comptes spéciaux et les prélèvements sur recettes.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 109
 
-###### Tableau n° 17 : dépenses de relance du budget général de l’État (Md€)
-
 <!-- tableau id=p109-t198 pages=109 -->
-Tableau n° 17 : dépenses de relance du budget général de l’État (Md€)
+- **Titre** : Tableau n° 17 : dépenses de relance du budget général de l’État (Md€)
 
 |  |  | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2206,9 +2069,9 @@ Tableau n° 17 : dépenses de relance du budget général de l’État (Md€)
 | Mission Investissements d'avenir |  |  |  | 9,6 | 2,1 |
 | Autres missions |  | 3,7 | 2,2 | 5,2 | 2,4 |
 | Total |  | 3,7 | 2,2 | 49,8 | 23,4 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 Les décaissements de la mission Plan de relance ont principalement été portés par le programme 364 – Cohésion qui regroupe notamment les dépenses d’aide exceptionnelle pour les alternants (contrats d’apprentissage et de professionnalisation) pour 4,4 Md€, la prime à l’embauche des jeunes (0,8 Md€) et le financement de l’activité partielle (4,5 Md€). Les trois quarts de cette somme (3,7 Md€) ont financé des dépenses d’activité partielle de crise qui avaient vocation à être financés par la mission Plan d’urgence face à la crise sanitaire.
 
@@ -2220,7 +2083,6 @@ La mission Investissements d’avenir a également porté 2,1 Md€ de crédits 
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 #### C - Une progression encore très soutenue des autres dépenses
 
@@ -2235,7 +2097,6 @@ Cette croissance soutenue des dépenses hors crise entre 2020 et 2021 résulte p
 [^108]: 108 Loi n° 2018-607 du 13 juillet 2018 relative à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense. 109 Ce versement constitue la première tranche du reversement à SNCF Réseau d’un fonds de concours de 4,05 Md€ reçu par l’État en 2020 de la SNCF (société mère), à la suite de l’opération de recapitalisation de cette dernière qui avait conduit l’État à lui verser cette même somme.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2261,20 +2122,17 @@ Les dépenses dans le champ de la norme pilotable ont excédé de 3,0 Md€ l’
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
-
-###### Tableau n° 18 : dépenses de l’État dans le champ des normes pilotable et totale en 2021 (en Md€ hors fonds de concours et attributions de produits)
 
 <!-- tableau id=p112-t223 pages=112 -->
-Tableau n° 18 : dépenses de l’État dans le champ des normes pilotable et totale en 2021 (en Md€ hors fonds de concours et attributions de produits)
+- **Titre** : Tableau n° 18 : dépenses de l’État dans le champ des normes pilotable et totale en 2021 (en Md€ hors fonds de concours et attributions de produits)
 
 |  | 2020 | 2021 › LFI | 2021 › Exécution | Écart 2020-2021 › En Md€ | Écart 2020-2021 › En % |
 | --- | --- | --- | --- | --- | --- |
 | Norme de dépenses pilotables | 285,8 | 290,3 | 293,3 | 7,5 | 2,6 % |
 | Norme de dépenses totales | 490,5 | 495,1 | 529,1 | 38,6 | 7,9 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La progression des dépenses de la norme totale (+ 7,9 %) s’explique principalement par la mise en place du plan de relance (21,2 Md€) et à un moindre degré par d’autres dépenses : progression des investissements d’avenir (1,8 Md€), versement à SNCF Réseau (1,6 Md€), augmentation du prélèvement sur recettes à destination de l’Union européenne (+ 2,7 Md€), hausse de la charge de la dette (+ 2,0 Md€)
 
@@ -2289,7 +2147,6 @@ L’exclusion de la norme pilotable de certains dispositifs à vocation environn
 [^111]: 111 Seules sont exclues de la norme les dépenses portées par la mission Plan de relance. Celles portées par la mission Écologie, développement et mobilité durables sont bien comptabilisées.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2309,7 +2166,6 @@ En ce qui concerne la dépense pilotable, l’écart entre la programmation et l
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 33 : programmation et exécution de la dépense pilotable (à champ constant 2021, Md€)
 
@@ -2322,7 +2178,6 @@ La loi organique relative à la modernisation de la gestion des finances publiqu
 [^113]: 113 Loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques. 114 Ou leur prévision figurant dans la dernière loi de finances relative à l’exercice considéré.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2350,16 +2205,13 @@ La loi organique du 28 décembre 2021 consacre aux dépenses d’investissement 
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 - le tableau d’équilibre des lois de finances distingue ressources et charges de fonctionnement et d’investissement.
 
 En 2021, la progression des dépenses du budget général par rapport à 2020 (+ 30,2 Md€ à champ constant) s’explique pour presque les trois-quarts (+ 22,4 Md€) par la croissance des dépenses d’intervention115. L’investissement (+ 2,5 Md€, soit + 18,4 %) et la charge de la dette (+ 2,3 Md€, soit + 6,4 %) se sont également fortement accrus.
 
-###### Tableau n° 19 : dépenses du budget général de l’État par nature
-
 <!-- tableau id=p116-t310 pages=116 -->
-Tableau n° 19 : dépenses du budget général de l’État par nature
+- **Titre** : Tableau n° 19 : dépenses du budget général de l’État par nature
 
 |  | Exec. | 2020 | Exec. | 2020-2021 | 2020-2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2373,9 +2225,9 @@ Tableau n° 19 : dépenses du budget général de l’État par nature
 | Titre 6 : Intervention | 139,3 | 146,1 | 168,6 | 22,5 | 15,4 % |
 | Titre 7 : Opérations financières | 1,7 | 1,7 | 3,0 | 1,3 | 76,5 % |
 | Total | 389,7 | 396,5 | 426,7 | 30,2 | 7,6 % |
-<!-- /tableau -->
 
-Source : Chorus, Cour des comptes
+- **Source** : Chorus, Cour des comptes
+<!-- /tableau -->
 
 #### A - Des dépenses d’intervention soutenues par le plan de relance
 
@@ -2384,16 +2236,13 @@ Les dépenses d’intervention ont très fortement progressé (+ 22,4 Md€) en 
 [^115]: 115 Dans cette partie, les dépenses sont analysées par nature selon la nomenclature budgétaire.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 117
 
-###### Tableau n° 20 : missions dont les dépenses d’intervention ont le plus varié en 2021 (à périmètre constant)
-
 <!-- tableau id=p117-t210 pages=117 -->
-Tableau n° 20 : missions dont les dépenses d’intervention ont le plus varié en 2021 (à périmètre constant)
+- **Titre** : Tableau n° 20 : missions dont les dépenses d’intervention ont le plus varié en 2021 (à périmètre constant)
 
 |  | 2020 périmètre 2021 | 2021 | Évolution (Md€) | Évolution (%) |
 | --- | --- | --- | --- | --- |
@@ -2407,9 +2256,9 @@ Tableau n° 20 : missions dont les dépenses d’intervention ont le plus varié
 | Cohésion des territoires | 17,5 | 16,9 | - 0,6 | - 3,5 % |
 | Autres | 65,1 | 65,5 | 0,4 | 0,6 % |
 | Total | 146,1 | 168,6 | 22,5 | 15,4 % |
-<!-- /tableau -->
 
-Source : Chorus, direction du budget
+- **Source** : Chorus, direction du budget
+<!-- /tableau -->
 
 Les investissements d’avenir ont également contribué à la croissance des dépenses d’intervention (+ 1,7 Md€) en raison de la mise en place du PIA 4 qui s’est traduite par la création de deux nouveaux programmes budgétaires (cf. encadré).
 
@@ -2421,7 +2270,6 @@ Le PIA 4 est porté par les programmes budgétaires 424 – Financement des inve
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 La mise en place d’une nouvelle doctrine d’investissement dans la
 
@@ -2436,7 +2284,6 @@ Le reversement à SNCF Réseau d’une fraction (1,6 Md€) du fonds de concours
 [^116]: 116 Note d’exécution budgétaire 2019 de la mission Investissements d’avenir, mai 2020, Le programme d’investissement d’avenir : un acquis à consolider, un rôle spécifique à mieux définir, exercices 2010-2020, observations définitives, octobre 2021. 117 Exprimées dans les notes d’exécution budgétaire de la mission Investissements d’avenir des dernières années.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2454,7 +2301,6 @@ Le recul des dépenses d’intervention de la mission Cohésion des territoires 
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 #### B - Un rebond des dépenses d’investissement
 
@@ -2473,7 +2319,6 @@ Tirées par la construction, l’entretien et la régénération des routes, les
 Enfin, la montée en charge du plan de construction de 15 000 places de prison explique la hausse des investissements immobiliers de la mission Justice (+ 0,1 Md€).
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2493,7 +2338,6 @@ Comme en 2019, l’exercice 2021 est marqué par une baisse des effectifs. La LF
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 35 : évolution du nombre de postes en exécution entre 2012 et 2021
 
@@ -2506,7 +2350,6 @@ En exécution, les effectifs ont diminué de 3 750 ETP en 2021 (‑ 0,2 %). Ces 
 Hors CAS Pensions, la progression de la masse salariale au périmètre de l’année précédente pour l’exercice 2021 est de 1,9 %, en accélération par rapport aux trois dernières années, et s’établit à un niveau supérieur à la moyenne des 10 années précédentes (autour de + 1,1 %).
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2526,7 +2369,6 @@ Source : Cour des Comptes (données Direction du Budget)
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Une part importante de la hausse de la masse salariale en 2021 (1 670 M€ à périmètre constant) s’explique par les mesures catégorielles (+ 727 M€). Si le protocole « parcours professionnels, carrières et rémunérations » (PPCR)122 signé en novembre 2015 ne produit désormais plus que des effets résiduels (moins de 100 M€ en 2021), des mesures catégorielles ciblées ont été mises en œuvre en 2021 dans plusieurs ministères, notamment ceux de l’Éducation nationale (162 M€ au titre du versement de la prime d’attractivité) et des armées (nouvelle politique de rémunération des militaires, + 38 M€).
 
@@ -2541,7 +2383,6 @@ Le reste de l’évolution de la masse salariale en 2021 s’explique par des me
 [^122]: 122 Le protocole PPCR signé en novembre 2015, prévoit une refonte progressive des grilles indiciaires et l’incorporation dans le traitement principal (et donc la soumission aux cotisations sociales) de certaines primes. 123 Le calcul du GVT négatif suppose un remplacement systématique des départs en retraite. L’effet sur la masse salariale de l’écart entre le nombre des départs et celui des recrutements est mesuré par le schéma d’emplois.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2563,7 +2404,6 @@ L’évolution de la masse salariale en 2021 n’est pas uniforme d’un minist�
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### Graphique n° 38 : évolution de la masse salariale par ministère entre 2012 et 2021 (Md€)
 
@@ -2576,7 +2416,6 @@ En 2021, les effectifs du ministère de l’Éducation nationale sont repartis �
 [^124]: 124 814 ruptures conventionnelles ont été enregistrées en 2020-2021, ce dispositif ayant été introduit par la loi de transformation de la fonction publique de 2019 (loi n° 2019-828 du 6 août 2019).
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2594,7 +2433,6 @@ Source : RAP 2012 à 2020 et MEN pour 2021 – données en ETP depuis la LFR 2 2
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 b) Ministères de la justice et de l’intérieur
 
@@ -2609,7 +2447,6 @@ Au ministère de la justice, les créations nettes d’emplois représentent en 
 Source : RAP 2012 à 2020 et NEB pour 2021
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2627,7 +2464,6 @@ Les créations nettes d’emplois de la mission Justice ont atteint 1 900 ETP, s
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 c) Ministère des armées
 
@@ -2646,7 +2482,6 @@ En 2021, les suppressions d’emplois au ministère des comptes publics se sont 
 [^126]: 126 Lors des exercices antérieurs, la DGFiP faisait en sorte d’exécuter son schéma à l’emploi près en recrutant en fin d’année, principalement des agents de catégorie C. Cette pratique avait été critiquée par la Cour dans le rapport sur le budget de l’État relatif à l’année 2017.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2668,16 +2503,13 @@ La succession d’exercices excédentaires depuis 2013 (solde de + 0,36 Md€ en
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 #### D - Une stabilité des dépenses de fonctionnement
 
 Les dépenses de fonctionnement de l’État ont été stables (- 0,1 Md€) en 2021. La croissance soutenue des dépenses de plusieurs missions a ainsi été compensée par le repli des dépenses de la mission Plan d’urgence face à la crise sanitaire (- 7,3 Md€, dont 7,6 Md€ de moindres dépenses de renforcement exceptionnel des participations financières de l’État127).
 
-###### Tableau n° 21 : missions dont les dépenses de fonctionnement ont le plus varié en 2021 (Md€)
-
 <!-- tableau id=p132-t396 pages=132 -->
-Tableau n° 21 : missions dont les dépenses de fonctionnement ont le plus varié en 2021 (Md€)
+- **Titre** : Tableau n° 21 : missions dont les dépenses de fonctionnement ont le plus varié en 2021 (Md€)
 
 |  | 2020 | 2021 | Évolution (Md€) | Évolution (%) |
 | --- | --- | --- | --- | --- |
@@ -2693,16 +2525,15 @@ Tableau n° 21 : missions dont les dépenses de fonctionnement ont le plus vari�
 | Écologie, développement et mobilité durables | 2,7 | 2,4 | - 0,3 | - 12,6 % |
 | Autres | 13,6 | 13,9 | 0,3 | 2,2 % |
 | Total | 64,9 | 64,8 | - 0,1 | - 0,1 % |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 La progression des dépenses de fonctionnement de la mission Travail et emploi résulte du versement d’une subvention à France compétences (2,0 Md€) pour compenser les pertes de l’opérateur dues à la crise et son sous-financement structurel.
 
 [^127]: 127 Programme 358 – Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2720,7 +2551,6 @@ La hausse des dépenses de fonctionnement de la mission Économie de 0,6 Md€ r
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 La non reconduction de l’achat de masques en 2020 (0,4 Md€) sur la mission Économie atténue la progression de ses dépenses de fonctionnement.
 
@@ -2739,7 +2569,6 @@ Le Gouvernement publie depuis 2020, une annexe au projet de loi de finances port
 [^133]: 133 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l'enseignement supérieur. 134 Notamment le château de Versailles, le Louvre, le Centre des monuments nationaux, l’Opéra de Paris, la Cité des sciences et le Palais de la découverte (Universcience).
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2749,19 +2578,17 @@ Reprenant la méthode proposée par le Conseil général de l’environnement et
 
 La répartition des cotations pour le PLF 2022 est indiquée dans le tableau ci- dessous.
 
-###### Tableau n° 22 : impact des crédits ouverts sur l’environnement (montants inscrits au PLF 2022)
-
 <!-- tableau id=p135-t373 pages=135 -->
-Tableau n° 22 : impact des crédits ouverts sur l’environnement (montants inscrits au PLF 2022)
+- **Titre** : Tableau n° 22 : impact des crédits ouverts sur l’environnement (montants inscrits au PLF 2022)
 
 | En Md€ | Favorable | Mixte | Défavorable | Neutre | Non coté | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits budgétaires et taxes affectées plafonnées | 34,8 | 4,0 | 3,2 | 354,7 | 98,5 | 495,2 |
 | Dépenses fiscales136 | 3,4 | 0,4 | 7,6 | 78,4 | 1,6 | 91,4 |
 | Total | 38,2 | 4,4 | 10,8 | 433 1 | 100,1 | 586,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du « Rapport sur l’impact environnemental du budget de l’État » annexé au PLF 2022
+- **Source** : Cour des comptes à partir du « Rapport sur l’impact environnemental du budget de l’État » annexé au PLF 2022
+<!-- /tableau -->
 
 Les dépenses favorables137 à l’environnement concernent notamment :
 
@@ -2775,7 +2602,6 @@ Les dépenses favorables137 à l’environnement concernent notamment :
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 - la recherche scientifique et technologique en matière d’environnement et d ’énergie (2,0 Md€) ;
 
@@ -2802,7 +2628,6 @@ La démarche reste cependant encore expérimentale et de nouveaux progrès sont 
 [^138]: 138 OCDE, Green Budgeting in OECD countries, 2020.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2822,7 +2647,6 @@ L’exercice budgétaire 2021 a bénéficié de reports de crédits d’une ampl
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Deux lois de finances rectificatives ont également majoré les crédits de la LFI de presque 22 Md€, soit des niveaux très sensiblement supérieurs à ceux observés hors période de crise.
 
@@ -2837,7 +2661,6 @@ Les crédits votés dans la LFR de fin de gestion atteignent des montants plus i
 [^139]: 139 Programme 367 – Financement des opérations patrimoniales envisagées en 2021 dont les dépenses abondent les recettes du compte d’affectation spéciale Participations financières de l’État.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2857,12 +2680,9 @@ Si les crédits non consommés sont principalement concentrés sur les deux nouv
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
-
-###### Tableau n° 23 : sous-consommation des crédits en 2021 (Md€)
 
 <!-- tableau id=p140-t199 pages=140 -->
-Tableau n° 23 : sous-consommation des crédits en 2021 (Md€)
+- **Titre** : Tableau n° 23 : sous-consommation des crédits en 2021 (Md€)
 
 |  | Crédits › disponibles | Crédits › consommés | Écart › Md€ | Écart › % |
 | --- | --- | --- | --- | --- |
@@ -2875,16 +2695,15 @@ Tableau n° 23 : sous-consommation des crédits en 2021 (Md€)
 | Agriculture, alimentation, forêt et affaires rurales | 4,1 | 3,6 | - 0,5 | - 11,2 % |
 | Autres | 309,6 | 306,6 | - 3,0 | - 1,0 % |
 | Total | 451,4 | 426,7 | - 24,6 | - 5,5 % |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 La sous-consommation des crédits de la mission Plan d’urgence face à la crise sanitaire a été importante (7,8 Md€), mais  bien moindre qu’en 2020 (28,8 Md€). Elle s’explique essentiellement par la sous-consommation des programmes 358 – Renforcement exceptionnel des participations financières de l‘État dans le cadre de la crise sanitaire (3,4 Md€) et 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire (2,5 Md€).
 
 Si la prudence face aux incertitudes sur la situation sanitaire pouvait justifier de conserver un volant de crédits du fonds de solidarité en LFR 2, il aurait été possible et souhaitable d’annuler plus que 0,4 Md€ en LFR 2 sur le programme 358, les opérations devant nécessiter un soutien massif de l’État avant la fin de l’année 2021 devant être connues au mois de novembre, au moment de la discussion parlementaire.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2896,10 +2715,8 @@ Source : Chorus
 
 Les trois programmes de la mission Plan de relance n’ont pas non plus consommé tous leurs crédits : seuls 57,1 % des crédits du programme Écologie ont été dépensés, pour un peu plus des deux- tiers pour le programme Compétitivité et 85,8 % pour les actions consacrées à la cohésion.
 
-###### Tableau n° 24 : consommation des CP des programmes de la mission Plan de relance (Md€)
-
 <!-- tableau id=p141-t458 pages=141 -->
-Tableau n° 24 : consommation des CP des programmes de la mission Plan de relance (Md€)
+- **Titre** : Tableau n° 24 : consommation des CP des programmes de la mission Plan de relance (Md€)
 
 |  | 362 Écologie | 363 Compétitivité | 364 Cohésion | Mission |
 | --- | --- | --- | --- | --- |
@@ -2907,9 +2724,9 @@ Tableau n° 24 : consommation des CP des programmes de la mission Plan de relanc
 | Crédits consommés | 3,8 | 2,9 | 12,1 | 18,8 |
 | Sous-consommation (Md€) | 2,9 | 1,4 | 2,0 | 6,2 |
 | Consommation (% crédits disponibles) | 57,1 % | 67,8 % | 85,8 % | 75,1 % |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 La consommation moindre que prévu sur le programme 362 – Écologie résulte d’inscriptions volontaristes notamment au regard des calendriers de sélection des projets.
 
@@ -2917,7 +2734,6 @@ La sous-consommation du programme 363 – Compétitivité porte principalement s
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Le coût moindre de l’activité partielle de longue durée prise en charge par le programme 364 – Cohésion explique la plus grande partie de sa sous-consommation (1,9 Md€).
 
@@ -2938,7 +2754,6 @@ Le report en 2021 de la totalité des crédits ouverts pour le fonds de concours
 [^141]: 141 Programme renommé en LFI 2021 Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire. 142 Crédits du programme 356 non consommés en 2020 et reportés sur le programme 357 en 2021, pour 2,3 Md€.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2958,7 +2773,6 @@ La sous-consommation des crédits de la mission Cohésion des territoires résul
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ##### 2 - Des dépenses d’investissement à nouveau moins fortes qu’anticipé
 
@@ -2970,10 +2784,8 @@ Source : Chorus et direction du budget
 
 La sous-consommation a été particulièrement élevée sur le programme Écologie de la mission Plan de relance puisque seulement 0,3 Md€ ont été consommés sur les 2,2 Md€ inscrits en LFI. Sur ce programme, les dépenses de rénovation énergétique (0,1 Md€ pour 1,6 Md€ attendus) se sont fortement écartées de la prévision du fait d’une durée de sélection des projets plus longue qu’attendu, notamment lorsque les collectivités territoriales sont chargées d’opérer la sélection.
 
-###### Tableau n° 25 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (CP en Md€, y compris fonds de concours et attributions de produits)
-
 <!-- tableau id=p144-t606 pages=144 -->
-Tableau n° 25 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (CP en Md€, y compris fonds de concours et attributions de produits)
+- **Titre** : Tableau n° 25 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (CP en Md€, y compris fonds de concours et attributions de produits)
 
 |  | LFI 2021 | Exécution 2021 | Écart (Md€) | Écart (%) |
 | --- | --- | --- | --- | --- |
@@ -2981,12 +2793,11 @@ Tableau n° 25 : missions dont les dépenses d’investissement ont été signif
 | Défense | 13,0 | 12,5 | - 0,5 | - 3,8 % |
 | Justice | 1,0 | 0,7 | - 0,3 | - 32,3 % |
 | Transformation et fonction publiques | 0,3 | 0,1 | - 0,2 | - 68,6 % |
+
+- **Source** : Chorus et direction du budget
 <!-- /tableau -->
 
-Source : Chorus et direction du budget
-
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3010,23 +2821,20 @@ Les crédits mis en réserve se sont élevés à 5,2 Md€ en 2021144, résultan
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Une partie des crédits mis en réserve (0,1 Md€) provient des gels supplémentaires (surgels) décidés en cours d’exécution.
 
-###### Tableau n° 26 : mises en réserve de crédits (Md€)
-
 <!-- tableau id=p146-t229 pages=146 -->
-Tableau n° 26 : mises en réserve de crédits (Md€)
+- **Titre** : Tableau n° 26 : mises en réserve de crédits (Md€)
 
 |  | T2 | Hors T2 | Total |
 | --- | --- | --- | --- |
 | Gel initial | 0,7 | 4,4 | 5,1 |
 | Surgels | 0,0 | 0,1 | 0,1 |
 | Total | 0,7 | 4,5 | 5,2 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Près de 70 % de la réserve de précaution a donné lieu à des dégels (3,7 Md€), le solde (1,6 Md€) ayant été annulé.
 
@@ -3043,7 +2851,6 @@ Abondée de 124 M€ en loi de finances initiale, cette réserve a été consid�
 [^147]: 147 Cette procédure est prévue à l’article 11 de la Lolf. 148 Les mouvements de crédits de 7,2 Md€ opérés par le décret d’avance du 19 mai 2021 ont saturé le plafond de 1 % des crédits ouverts sur le budget général, les budgets annexes et les comptes spéciaux.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3065,7 +2872,6 @@ Note : de 2021 vers 2022, le montant de 7,8 Md€ est celui des crédits report�
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Ces reports massifs résultent d’une disposition de la loi de finances pour 2022 qui permet de s’affranchir du plafond de report de crédits de droit commun de 3 %150. En LFI pour 2022, 46 programmes sont ainsi concernés par le déplafonnement, soit un niveau très élevé au regard des exemptions accordées ces dernières années : 24 en moyenne entre 2015 et 2020 avant la survenue de la crise sanitaire. Cette situation qui s’explique en partie par la persistance de la crise aurait pu être évitée si davantage de crédits avaient été annulés à l’occasion de la seconde LFR.
 
@@ -3080,7 +2886,6 @@ Après avoir progressé de 9,4 Md€ en 2019 puis 6,9 Md€ en 2020, ils se sont
 [^150]: 150 L’article 65 de la LFI pour 2022 permet aux reports sur certains programmes de déroger à la limite de 3 % des crédits initiaux inscrits sur les mêmes titres du programme à partir duquel les crédits sont reportés (hors titre 2 – article 15 de la Lolf). 151 Hormis les crédits ouverts par fonds de concours.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3100,7 +2905,6 @@ La mise en place du PIA 4 a conduit à une consommation d’autorisations d’en
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Enfin, la progression des restes à payer de la mission Travail et emploi (+ 2,5 Md€) s’explique notamment par les engagements pluriannuels dans le cadre du plan d’investissement dans les compétences.
 
@@ -3117,7 +2921,6 @@ Les engagements hors bilan (165,8 Md€), en très forte hausse par rapport à 2
 Les restes à payer sont donc constitués en grande majorité (92,9 %) d’engagements hors bilan à échéance longue, insusceptibles d’entraîner une sortie de ressources à court terme.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3141,7 +2944,6 @@ Si cette opération permet d’identifier la dette « covid » et son amortissem
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Si la hausse particulièrement prononcée des restes à payer témoigne d’une volonté de renforcer les dépenses d’investissement, elle induira des décaissements ultérieurs importants qui obéreront significativement les budgets des années à venir. Les restes à payer constituent un indicateur de soutenabilité utile qu’il convient de mieux prendre en compte et de davantage mettre en évidence dans la conduite de la politique budgétaire.
 
@@ -3156,7 +2958,6 @@ Comme la Cour l’a déjà souligné158, certaines mesures de relance ont déjà
 [^155]: 155 Loi n° 2021-1031 du 4 août 2021 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales. 156 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur. 157 Loi n° 2018-607 du 13 juillet 2018 relative à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense. 158 Cour des comptes, La préparation et la mise en œuvre du plan de relance, communication à la commission des finances du Sénat, mars 2022. 159 Ce fonds finance des opérations de recyclage des friches urbaines et industrielles.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3176,7 +2977,6 @@ Les instruments de pilotage que constituent la norme de dépense et la trajectoi
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 L’année 2021 a été marquée par des ouvertures de crédits à l’occasion de deux lois de finances rectificatives et du report de crédits non consommés en 2020. Les crédits ouverts ont ainsi excédé de plus de 60 Md€ les crédits votés en LFI. Pour la seconde année consécutive, une partie importante (24,6 Md€) de ces crédits n’a pas été consommée. Une fraction significative (un tiers environ) de cette sous-consommation n’a pas de lien avec la crise.
 
@@ -3189,7 +2989,6 @@ En conséquence, la Cour formule la recommandation suivante :
 \3. Fixer, pour l’ensemble de la période couverte par la prochaine loi de programmation des finances publiques, une norme de dépenses pilotables de l’État n’excluant que les seuls crédits dont le Gouvernement n’a pas la maîtrise (crédits évaluatifs, dépenses de pensions…) et présenter annuellement dans les documents budgétaires l’exécution et l’analyse des écarts éventuels à l’objectif (recommandation nouvelle).
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Chapitre IV
 
@@ -3207,14 +3006,11 @@ En outre, les moyens consacrés par l’État à la conduite de politiques publi
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Le champ étendu des moyens financiers de l’État consacrés à la mise en œuvre de ses missions peut être évalué à au moins 571,3 Md€ en 2021, soit 5,4 % de plus qu’en 2020.
 
-###### Tableau n° 27 : synthèse des moyens de l’État pour la mise en œuvre des politiques publiques (Md€, à champ courant)
-
 <!-- tableau id=p156-t289 pages=156 -->
-Tableau n° 27 : synthèse des moyens de l’État pour la mise en œuvre des politiques publiques (Md€, à champ courant)
+- **Titre** : Tableau n° 27 : synthèse des moyens de l’État pour la mise en œuvre des politiques publiques (Md€, à champ courant)
 
 |  | 2010 | 2020 | 2021 | Variation › 2020/2021 › Md € | Variation › 2020/2021 › % | Variation › 2010/2021 › Md € | Variation › 2010/2021 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3243,7 +3039,6 @@ Le travail entrepris par les notes d’analyse de l’exécution budgétaire 201
 [^161]: 161 Source : PLF pour 2022.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3261,7 +3056,6 @@ L’importance des montants des budgets annexes et comptes spéciaux justifie la
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ## I - Les budgets annexes et les comptes spéciaux :
 
@@ -3269,10 +3063,8 @@ L’importance des montants des budgets annexes et comptes spéciaux justifie la
 
 Les budgets annexes retracent, selon l’article 18 de la Lolf, les opérations des services de l’État dépourvus de la personnalité morale résultant de leur activité de production de biens ou de prestations de services donnant lieu au paiement de redevances lorsqu’elles sont effectuées à titre principal par lesdits services. Ils ont représenté 2,3 Md€ de dépenses en 2021 soit 0,2 Md€ de plus qu’en 2020. Les comptes spéciaux retracent diverses opérations ne figurant pas dans le budget général (article 19 de la Lolf) et totalisaient 238,6 Md€ de dépenses. Sur un champ plus restreint neutralisant notamment les doubles comptes, les dépenses des comptes spéciaux ont atteint 11,0 Md€ en 2021.
 
-###### Tableau n° 28 : dépenses des budgets annexes et des comptes spéciaux en 2021 (Md€)
-
 <!-- tableau id=p158-t393 pages=158 -->
-Tableau n° 28 : dépenses des budgets annexes et des comptes spéciaux en 2021 (Md€)
+- **Titre** : Tableau n° 28 : dépenses des budgets annexes et des comptes spéciaux en 2021 (Md€)
 
 |  | Exéc. 2020 | Exéc. 2021 | Écart exéc. 2020/2021 |
 | --- | --- | --- | --- |
@@ -3285,14 +3077,13 @@ Tableau n° 28 : dépenses des budgets annexes et des comptes spéciaux en 2021 
 | Total comptes d'opérations monétaires (4) | 0,2 | 0,2 | - 9,3 % |
 | TOTAL COMPTES SPECIAUX | 17,4 | 11,0 | - 36,7 % |
 | TOTAL GÉNÉRAL | 19,6 | 13,4 | - 31,7 % |
-<!-- /tableau -->
 
-Source : direction du budget 1 hors comptes spéciaux Pensions, Participations financières de l’État et Participation de la France au désendettement de la Grèce 2 hors comptes spéciaux d’Avances aux collectivités territoriales et Avances à divers services de l’État et organismes chargés d’un service public 3 hors comptes spéciaux Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire et Exploitations industrielles des ateliers aéronautiques de l’État 4 hors compte spécial Opérations avec le fonds monétaire international.
+- **Source** : direction du budget 1 hors comptes spéciaux Pensions, Participations financières de l’État et Participation de la France au désendettement de la Grèce 2 hors comptes spéciaux d’Avances aux collectivités territoriales et Avances à divers services de l’État et organismes chargés d’un service public 3 hors comptes spéciaux Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire et Exploitations industrielles des ateliers aéronautiques de l’État 4 hors compte spécial Opérations avec le fonds monétaire international.
+<!-- /tableau -->
 
 Les dépenses des budgets annexes et comptes spéciaux ont sensiblement reculé en 2021 (- 31,7 %) en raison de la rebudgétisation de deux comptes d’affectation spéciale en 2021 : Transition énergétique (6,7 Md€ de dépenses en 2020) et Services nationaux de transport conventionnés de voyageurs (0,3 Md€ de dépenses en 2020). Ce
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3314,7 +3105,6 @@ Source : Cour des comptes à partir de données de la direction du budget Note :
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Compte tenu de leur caractère dérogatoire aux principes budgétaires d’unité et d’universalité, les budgets annexes et comptes spéciaux affectent potentiellement la lisibilité et l’examen des moyens mis en œuvre par l’État pour conduire les politiques publiques. En dépit de rebudgétisations récentes (en 2020, deux comptes d’affectation spéciale avaient été supprimés167 en plus des deux déjà mentionnés, clos en 2021), la Cour recommande de poursuivre ce mouvement.
 
@@ -3333,7 +3123,6 @@ La Cour recommande dans ses notes d’exécution budgétaire de supprimer les co
 [^167]: 167 Comptes spéciaux Aides à l’acquisition de véhicules propres et Financement national du développement et de la modernisation de l’apprentissage.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3355,7 +3144,6 @@ Source : Fascicule Voies et moyens, Tome I annexé au PLF pour 2022
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Le poids prépondérant des taxes affectées au secteur social résulte de l’importance de la contribution sociale généralisée (CSG) et à un degré moindre de la fraction de TVA affectée à la sécurité sociale. Les droits de mutation à titre onéreux (DMTO) et la TICPE constituent les principales impositions affectées au secteur local.
 
@@ -3372,7 +3160,6 @@ Ce plafonnement a ensuite été pérennisé par les lois de finances successives
 S'agissant des opérateurs de l’État, leurs ressources fiscales sont très majoritairement plafonnées. Sur leur produit de 15,9 Md€ en 2021, 1,2 Md€, soit 7,6 % n’est pas plafonné. Il s’agit principalement de taxes perçues par le centre national du cinéma et de l’image animée (CNC) pour 0,6 Md€ et de cotisations versées par les organismes HLM et les SEM à la caisse de garantie du logement locatif social (CGLLS) pour 0,5 Md€.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3394,7 +3181,6 @@ Si le plafonnement de certaines taxes affectées constitue un progrès, il gagne
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 -le plafond d’une taxe affectée à l’un de ces bénéficiaires ne puisse excéder de plus de 5 % le rendement attendu de l’imposition. Cette disposition n’est pas respectée puisque, selon le Gouvernement170, « sur la base des plafonds et des rendements évalués par le projet de loi de finances (PLF) pour 2021, il apparaît qu’en 2020 sur 78 affectations, 15 étaient plafonnées à un niveau supérieur de 5 % au rendement prévisionnel ».
 
@@ -3413,7 +3199,6 @@ Malgré le nombre important des dépenses fiscales (471 mesures recensées pour 
 [^170]: 170 Rapport préparatoire au débat d’orientation des finances publiques – Juin 2021. 171 Conseil des prélèvements obligatoires, Les taxes affectées : un instrument à mieux encadrer, juillet 2018. 172 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, op.cit.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3425,19 +3210,17 @@ LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
 Selon le PLF 2022, le coût des dépenses fiscales s’élevait à 90,3 Md€ en 2021, soit une baisse de 2,4 Md€ par rapport à 2020 (- 2,6 % à périmètre courant)173. Le coût estimé des dépenses fiscales s’établit à 3,7 % du PIB en 2021, le montant des dépenses fiscales en pourcentage des recettes fiscales nettes (RFN) s’établissant à 32,4 %. La baisse de près de quatre points de ce ratio entre 2020 et 2021 s’explique essentiellement par la forte hausse des recettes fiscales (due à un effet de rattrapage en sortie de crise), les dépenses fiscales diminuant peu.
 
-###### Tableau n° 29 : coût des dépenses fiscales depuis 2013
-
 <!-- tableau id=p165-t400 pages=165 -->
-Tableau n° 29 : coût des dépenses fiscales depuis 2013
+- **Titre** : Tableau n° 29 : coût des dépenses fiscales depuis 2013
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72,1 | 78,3 | 85,1 | 87,6 | 93,4 | 99,0 | 99,9 | 92,7 | 90,3 |
 | Coût (% PIB) | 3,4 | 3,6 | 3,9 | 3,9 | 4,1 | 4,2 | 4,1 | 4,0 | 3,7 |
 | Coût (% RFN) | 25,4 | 28,6 | 30,4 | 30,8 | 31,6 | 33,5 | 35,5 | 36,2 | 32,4 |
-<!-- /tableau -->
 
-Source : PIB courant, PLF pour 2014 à 2022 * estimation PLF pour 2022
+- **Source** : PIB courant, PLF pour 2014 à 2022 * estimation PLF pour 2022
+<!-- /tableau -->
 
 La baisse des dépenses fiscales en 2021 est due pour les deux tiers à l’extinction progressive du CICE (- 1,6 Md€). Hors CICE, les dépenses fiscales ont diminué de 0,8 Md€ en 2021.
 
@@ -3447,16 +3230,13 @@ Entre 2014 et 2021, les dépenses fiscales hors CICE ont progressé de 11,4 Md�
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ##### 2 - Des dispositifs nombreux et hétérogènes
 
 Sur les 471 dispositifs existant, le nombre de dépenses fiscales ayant eu un impact budgétaire en 2021 est estimé par l’administration à 418. Leur coût est particulièrement concentré : les 15  dispositifs les plus coûteux représentent 47,5 Md€, soit 52,6 % du total (contre 52,7 % en 2020) et les 27 mesures d’un montant supérieur à 1 Md€ représentent 61,8 Md€ (68,4 % du total).
 
-###### Tableau n° 30 : les 15 principales dépenses fiscales en 2021 (M€)
-
 <!-- tableau id=p166-t295 pages=166 -->
-Tableau n° 30 : les 15 principales dépenses fiscales en 2021 (M€)
+- **Titre** : Tableau n° 30 : les 15 principales dépenses fiscales en 2021 (M€)
 
 | N° DF | Impôt | Dispositif | Montant (PLF 2022) |
 | --- | --- | --- | --- |
@@ -3480,12 +3260,11 @@ Tableau n° 30 : les 15 principales dépenses fiscales en 2021 (M€)
 |  |  | Tarif réduit (remboursement) pour le gazole, le fioul |  |
 | 800229 | TICPE | lourd et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers | 1420 |
 | Total (en M€) |  |  | 47 522 |
+
+- **Source** : PLF pour 2022
 <!-- /tableau -->
 
-Source : PLF pour 2022
-
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3509,12 +3288,9 @@ La LPFP pour 2018-2022 rompt avec cette logique : son article 20 fixe aussi un p
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
-
-###### Tableau n° 31 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
 
 <!-- tableau id=p168-t210 pages=168 -->
-Tableau n° 31 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
+- **Titre** : Tableau n° 31 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- |
@@ -3536,7 +3312,6 @@ Outre les difficultés liées au chiffrage, le nombre de bénéficiaires n’est
 [^175]: 175 Pour rappel, en valeur absolue, le montant annuel des dépenses fiscales prévu en LPFP 2014-2019 ne pouvait excéder 80,6 Md€ en 2015, 81,8 milliards d'euros Md€ en 2016 et 86 Md€ en 2017. Les montants de dépenses fiscales ont été, dans le cadre de l’actuelle LPFP, bien supérieurs : 99 Md€ en 2018, 99,9 Md€ en 2019, 92,7 Md€ en 2020 et 90,3 Md€ en 2021, principalement sous l’effet de l’extinction du CICE. 176 Le nombre de dépenses fiscales non chiffrées s’établit à 89 en 2021. Toutefois, la convention consistant à reprendre le coût estimé pour 2020 ou 2019 s’il est connu permet de ramener à 65 le nombre des dépenses fiscales sans chiffrage en 2021.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3558,7 +3333,6 @@ Ces décalages traduisent l’absence d’intégration des mesures fiscales dans
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ##### 3 - Une programmation des évaluations à conduire, une efficience des dépenses fiscales mal connue
 
@@ -3575,7 +3349,6 @@ Si plusieurs évaluations portant sur des dispositifs à fort enjeu financier on
 [^178]: 178 En outre, ces nouvelles dépenses fiscales ne sont en principe applicables que pour une durée maximale de quatre ans. Or cette disposition n’a pas été parfaitement respectée : sur 76 dépenses fiscales créées depuis 2018, seules 42 sont effectivement bornées dans le temps.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3601,7 +3374,6 @@ Quelques fonds ont été supprimés en 2021, tels que le fonds d’aide à la r�
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Certains fonds sont par ailleurs maintenus alors qu’ils ne remplissent pas les missions assignées lors de leur création. C’est le cas du fonds d’innovation sociale n° 2 (Fiso 2), qui n’a accordé aucune aide depuis sa création en 2019181.
 
@@ -3620,7 +3392,6 @@ Le FSD a ainsi perçu 738 M€ de taxes affectées en 2017, 2018 et 2019. En par
 [^181]: 181 Cour des comptes, Note d’analyse de l’exécution budgétaire 2021 de la mission Économie, juin 2022. 182 Compte général de l’État annexé au projet de loi de règlement du budget et d’approbation des comptes 2020, p. 53, valeur provisoire pour 2021. En plus des fonds valorisés selon leur situation nette, les mouvements affectant les actifs et les passifs de certains fonds ainsi que leurs charges et produits sont comptabilisés dans les comptes de l’État. La Cour considère en outre que le Fonds d’épargne est un FSPJ. 183 Art. 22 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005 184 Décret n° 2016-1684 du 5 décembre 2016 portant modification du décret n° 2006-1139 du 12 septembre 2006 sur le Fonds de solidarité pour le développement.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3640,7 +3411,6 @@ L’ordonnance du 21 décembre 2021 a mis fin cette affectation partielle de la 
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Enfin, la nature des dépenses du FSD ne justifie pas leur exécution en dehors du budget de l’État, comme en atteste la prise en charge récurrente de ces dépenses par des crédits budgétaires. La Cour préconise donc d’achever la réintégration des recettes et des dépenses du FSD au sein du budget de l’État188. Elle souligne d’ailleurs que loi organique du 28 décembre 2021 interdit, à compter de 2025, l’affectation d’une taxe à un tiers non doté de la personnalité morale (cf. supra).
 
@@ -3655,16 +3425,13 @@ Alors que les autorisations d’engagement concernant ces FSPJ ont été ouverte
 [^188]: 188 Cour des comptes, Note d’analyse de l’exécution budgétaire 2021 de la mission Aide publique au développement, juin 2022, pp. 31-32. 189 Cour des comptes, Le programme d’investissement d’avenir : un acquis à consolider, un rôle spécifique à mieux définir, rapport publique thématique, octobre 2021, pp. 6 et 53.
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
 175
 
-###### Tableau n° 32 : situation des crédits versés aux FSPJ depuis le budget de l’État dans le cadre du PIA 3 à fin 2021 (M€)
-
 <!-- tableau id=p175-t210 pages=175 -->
-Tableau n° 32 : situation des crédits versés aux FSPJ depuis le budget de l’État dans le cadre du PIA 3 à fin 2021 (M€)
+- **Titre** : Tableau n° 32 : situation des crédits versés aux FSPJ depuis le budget de l’État dans le cadre du PIA 3 à fin 2021 (M€)
 
 | Intitulé et programmes de rattachement des fonds | AE confiées aux opérateurs | montants contractualisés | montants contractualisés | montant versés aux bénéficiaires | montant versés aux bénéficiaires |
 | --- | --- | --- | --- | --- | --- |
@@ -3678,9 +3445,9 @@ Tableau n° 32 : situation des crédits versés aux FSPJ depuis le budget de l�
 | › Fonds à l’internationalisation des PME | 4 | fonds clôturé en 2021 |  |  | 0 % |
 | › Fonds « french tech souveraineté » (action grand défis) | 150 | 0 | 0 % | 0 | 0 % |
 | Total | 2 570 | 800 | 31 % | 321 | 12 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI. SATT : Sociétés d’Accélération du Transfert de Technologies, SPI : sociétés de projets industriels. Données au 31 décembre 2021 pour les autorisations d’engagement (AE) versées aux opérateurs, données au 30 septembre 2021 concernant les montants contractualisés et versés par les opérateurs.
+- **Source** : Cour des comptes d’après données du SGPI. SATT : Sociétés d’Accélération du Transfert de Technologies, SPI : sociétés de projets industriels. Données au 31 décembre 2021 pour les autorisations d’engagement (AE) versées aux opérateurs, données au 30 septembre 2021 concernant les montants contractualisés et versés par les opérateurs.
+<!-- /tableau -->
 
 Cette mise en œuvre limitée s’explique en partie par la temporalité de certaines opérations en fonds propres, mais résulte aussi du retard pris dans la signature de certaines conventions190.
 
@@ -3690,7 +3457,6 @@ Les redéploiements de crédits entre les fonds ont aussi contribué à ralentir
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Par ailleurs, la précision des informations communiquées au Parlement concernant la mise en œuvre des crédits confiés à ces FSPJ peut encore être améliorée. En effet, les versements des crédits depuis le budget de l’État sont présentés dans les documents annexés aux lois de finances, tandis que l’utilisation effective des crédits par les opérateurs est retracée dans un rapport annuel193 et dans des bilans financiers trimestriels distincts. Ces bilans trimestriels mentionnent pour chaque fonds une « enveloppe », sans indiquer l’origine des crédits qui la composent, ni la distinction en autorisations d’engagement et en crédits de paiement. Les dispositifs, dont les FSPJ, y sont présentés selon des « finalités » constituant un référentiel sui generis qui n’est pas articulé avec la nomenclature des lois de finances (mission, programme, action). Par ailleurs, un même fonds peut être présenté plusieurs fois lorsqu’il est utilisé pour différentes actions. Le rapprochement entre les données budgétaires et les états de consommation des crédits par les opérateurs reste donc difficile.
 
@@ -3701,7 +3467,6 @@ Ces améliorations sont d’autant plus nécessaires que les fonds existants dev
 [^193]: 193 Rapport prévu par l’article 8 de la loi de finances rectificative du 9 mars 2010. 194 Cour des comptes, Le programme d’investissement d’avenir : un acquis à consolider, un rôle spécifique à mieux définir, op. cit. pp. 78-84. 195 Il s’agit du fonds national d’amorçage, du fonds « multicap croissance », du fonds « écotech » et du fonds « french tech souveraineté ». 196 Projet annuel de performance de la mission Investissements d’avenir annexé au PLF pour 2022, p. 98. 197 Idem. Le projet annuel de performance ajoute qu’ « il est possible de considérer que cette enveloppe devra pouvoir servir à des sujets d’industrialisation ou d’infrastructures portés par le fonds Sociétés de projets industriels (SPI) de Bpifrance et la société Ademe ».
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 LES MOYENS FINANCIERS AU-DELÀ DU BUDGET GÉNÉRAL
 
@@ -3721,14 +3486,12 @@ Enfin, les ressources et les dépenses des fonds sans personnalité juridique, v
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 À l’issue de l’examen des différents moyens autres que les crédits du budget général, la Cour formule la recommandation suivante :
 
 \4. Élaborer un programme d’évaluation des dépenses fiscales à mettre en œuvre au cours de la prochaine loi de programmation des finances publiques, en vue d’en réduire le nombre et leur impact sur les recettes publiques (recommandation reformulée).
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Suivi des recommandations
 
@@ -3740,10 +3503,8 @@ Le suivi des recommandations du rapport annuel de la Cour sur le budget de l’�
 
 Le suivi porte sur la mise en œuvre des cinq recommandations formulées dans le RBDE portant sur 2020, dont deux étaient reconduites du RBDE précédent, deux avaient été reformulées et une recommandation était nouvelle. Le tableau ci-dessous précise également le degré de mise en œuvre des dix recommandations formulées dans le RBDE 2019.
 
-###### Tableau n° 33 : cotation de la mise en œuvre des recommandations des RBDE 2019 et 2020
-
 <!-- tableau id=p179-t534 pages=179 -->
-Tableau n° 33 : cotation de la mise en œuvre des recommandations des RBDE 2019 et 2020
+- **Titre** : Tableau n° 33 : cotation de la mise en œuvre des recommandations des RBDE 2019 et 2020
 
 |  | RBDE 2019 – suivi par le RBDE 2020 | RBDE 2019 – suivi par le présent RBDE 2021 | RBDE 2020 – suivi par le présent RBDE 2021 |
 | --- | --- | --- | --- |
@@ -3754,13 +3515,12 @@ Tableau n° 33 : cotation de la mise en œuvre des recommandations des RBDE 2019
 | Refus | 0 | 0 | 0 |
 | Devenues sans objet | 0 | 0 | 0 |
 | Total | 10 | 10 | 5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ##### 1 - Recommandation relative au principe d’annualité budgétaire
 
@@ -3777,7 +3537,6 @@ La recommandation n° 2 du RBDE pour 2020, relative au traitement des remboursem
 [^198]: 198 Loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, article 8.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 SUIVI DES RECOMMANDATIONS
 
@@ -3801,7 +3560,6 @@ La recommandation n° 5 du RBDE 2020 relative au fonds pour l’innovation et l�
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 #### B - Le suivi des recommandations des NEB pour 2020
 
@@ -3809,10 +3567,8 @@ Lors de l’analyse de l’exécution budgétaire de l’exercice 2020, 169 reco
 
 Parmi les 169 recommandations formulées sur l’exécution 2020, la Cour a décidé de reconduire ou de reformuler 121 d’entre elles au titre de l’exécution en 2021.
 
-###### Tableau n° 34 : suivi des recommandations des NEB pour 2020
-
 <!-- tableau id=p182-t384 pages=182 -->
-Tableau n° 34 : suivi des recommandations des NEB pour 2020
+- **Titre** : Tableau n° 34 : suivi des recommandations des NEB pour 2020
 
 | Recommandations des NEB | Suivi 2021 | (en %) |
 | --- | --- | --- |
@@ -3823,12 +3579,11 @@ Tableau n° 34 : suivi des recommandations des NEB pour 2020
 | Refus | 10 | 5,9 % |
 | Devenues sans objet | 4 | 2,4 % |
 | Total | 169 | 100 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Liste des abréviations
 
@@ -3836,12 +3591,10 @@ AE ....................... Autorisation d'engagement AFD ..................... A
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Missint ................. Mission intérieure, réalisée par les forces armées sur le territoire national NEB ..................... Note d’exécution budgétaire OAT .................... Obligations assimilables du Trésor ODAC ................. Organismes divers d’administration centrale Odete ................... Objectif de dépenses totales de l’État Opex .................... Opération extérieure PAP ..................... Projet annuel de performances PIA ...................... Programme d’investissements d’avenir PLF ...................... Projet de loi de finances PPCR ................... Protocole sur les parcours professionnels, les carrières et les rémunérations RAP ..................... Rapport annuel de performances RBDE ..................... Rapport annuel de la Cour des comptes sur le budget de l’État prévu par le 4° de l’article 58 de la Lolf (présent rapport) RSPFP ................. Rapport annuel de la Cour des comptes sur la situation et les perspectives des finances publiques, prévu par le 3° de l’article 58 de la Lolf SGPI .................... Secrétariat général pour l’investissement T2 ........................ Titre 2 (dépenses de personnel) TICPE ................. Taxe intérieure de consommation sur les produits énergétiques
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Annexes
 
@@ -3849,7 +3602,6 @@ Annexe n° 1 : les subventions exceptionnelles accordées aux communes .........
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ### Annexe n° 1 : les subventions exceptionnelles accordées aux communes
 
@@ -3857,10 +3609,8 @@ En application de l’article L. 132- 2 du code des juridictions financières, �
 
 Les articles L. 2335-2 et D. 2335-3 du code général des collectivités territoriales (CGCT) prévoient que des subventions exceptionnelles de fonctionnement peuvent être attribuées, par arrêté conjoint des ministres de l’intérieur et de l’économie et des finances, aux communes « dans lesquelles des circonstances anormales entraînent des difficultés particulières ». En 2021, dix- neuf collectivités ont bénéficié d’une subvention exceptionnelle, dont dix- sept communes et deux établissements publics de coopération intercommunale (une communauté de communes et un syndicat intercommunal). L’article L. 2335-2 du CGCT est en effet applicable aux EPCI par renvoi à l’article L. 5211-36.
 
-###### Tableau n° 35 : communes ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT)
-
 <!-- tableau id=p186-t477 pages=186 -->
-Tableau n° 35 : communes ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT)
+- **Titre** : Tableau n° 35 : communes ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT)
 
 | Collectivité | Département | Montant de la subvention exceptionnelle |
 | --- | --- | --- |
@@ -3877,12 +3627,11 @@ Tableau n° 35 : communes ayant reçu une subvention exceptionnelle (article L. 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ANNEXES
 
 <!-- tableau id=p187-t176 pages=187 -->
-187
+- **Titre** : 187
 
 | Collectivité | Département | Montant de la subvention exceptionnelle |
 | --- | --- | --- |
@@ -3896,36 +3645,31 @@ ANNEXES
 | ›› Pamandzi | Mayotte | 300 000 € |
 | ››› Sada | Mayotte | 82 000 € |
 | Total |  | 4 826 711 € |
-<!-- /tableau -->
 
-Source : Direction générale des collectivités locales
+- **Source** : Direction générale des collectivités locales
+<!-- /tableau -->
 
 En application de l’article L. 2335- 2-1 du code général des collectivités territoriales (CGCT), un fonds de soutien aux communes touchées par le redéploiement territorial des armées (FSCT) a été institué. Destiné aux communes, le fonds constitue l’une des mesures complémentaires du dispositif d’accompagnement économique et territorial des restructurations de défense prévues par la circulaire du Premier ministre du 25 juillet 2008. Les conditions d’attribution d’une subvention au titre du FSCT sont exposées par la circulaire IOCB0924084C du 12 Novembre 2009. Sont concernées de plein droit, les communes situées dans le périmètre d’un contrat de redynamisation de site de défense (CRSD). La circulaire prévoit que l’aide est ponctuelle et que le lien de causalité avec la restructuration militaire doit être démontré. Afin d’éviter de pérenniser l’aide, il a été ultérieurement décidé qu’une commune ayant déjà bénéficié de l’aide au moins trois fois voyait le montant octroyé divisé par deux.
 
-###### Tableau n° 36 : communes ayant reçu une subvention exceptionnelle (article L. 2335-2-1 CGCT)
-
 <!-- tableau id=p187-t606 pages=187 -->
-Tableau n° 36 : communes ayant reçu une subvention exceptionnelle (article L. 2335-2-1 CGCT)
+- **Titre** : Tableau n° 36 : communes ayant reçu une subvention exceptionnelle (article L. 2335-2-1 CGCT)
 
 | Commune | Département | Montant de la subvention |
 | --- | --- | --- |
 | Varennes-sur-Allier | Allier | 15 000 € |
 | › Drachenbronn-Birlenbach | Bas-Rhin | 89 600 € |
 | ›› Papeete | Polynésie française | 135 800 € |
-<!-- /tableau -->
 
-Source : Direction générale des collectivités locales
+- **Source** : Direction générale des collectivités locales
+<!-- /tableau -->
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ### Annexe n° 2 : les relations financières entre l’État et la protection sociale
 
-###### Tableau n° 37 : recettes fiscales recouvrées par l'État et affectées à la sécurité sociale (montants en droits constatés comptabilisés par les organismes de sécurité sociale)
-
 <!-- tableau id=p188-t275 pages=188 -->
-Tableau n° 37 : recettes fiscales recouvrées par l'État et affectées à la sécurité sociale (montants en droits constatés comptabilisés par les organismes de sécurité sociale)
+- **Titre** : Tableau n° 37 : recettes fiscales recouvrées par l'État et affectées à la sécurité sociale (montants en droits constatés comptabilisés par les organismes de sécurité sociale)
 
 | en M€ | 2020 | 2021 | Évolution 2021-2020 |
 | --- | --- | --- | --- |
@@ -3944,21 +3688,18 @@ Tableau n° 37 : recettes fiscales recouvrées par l'État et affectées à la s
 | TVA nette affectée à la compensation des allègements de cotisations (ACOSS) | 8 457 | 9 773 | 16 % |
 | Taxe sur les salaires affectée à la compensation des allègements de cotisations (ACOSS) | - | - |  |
 | Total général | 81 071 | 91 030 | 12 % |
+
+- **Source** : Cour des comptes, d’après les données de la DGFiP ; montants en droits constatés pour les recettes versées à l’ACOSS, données provisoires pour les recettes versées à la MSA (alcools, boissons et huiles), hors CSG et CRDS recouvrés par l'État
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la DGFiP ; montants en droits constatés pour les recettes versées à l’ACOSS, données provisoires pour les recettes versées à la MSA (alcools, boissons et huiles), hors CSG et CRDS recouvrés par l'État
-
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ANNEXES
 
 189
 
-###### Tableau n° 38 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
-
 <!-- tableau id=p189-t210 pages=189 -->
-Tableau n° 38 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
+- **Titre** : Tableau n° 38 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
 
 | Dispositifs (en M€) | Coût total de la mesure en 2020 | Coût total de la mesure en 2021 | Variation % | Versements État 2021 au titre de 2021 |
 | --- | --- | --- | --- | --- |
@@ -3980,12 +3721,9 @@ Tableau n° 38 : les principales prestations de sécurité sociale prises en cha
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
-
-###### Tableau n° 39 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
 
 <!-- tableau id=p190-t210 pages=190 -->
-Tableau n° 39 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
+- **Titre** : Tableau n° 39 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
 
 | Dispositifs (en M€) | Coût total de la mesure en 2020 | Coût total de la mesure en 2021 | Variation % | Versements État 2021 au titre de 2021 |
 | --- | --- | --- | --- | --- |
@@ -4004,12 +3742,11 @@ Tableau n° 39 : les principales exonérations de cotisations sociales prises en
 | Aide au paiement de cotisations | 1 047 | 2 259 | 116 % | 2 400 |
 | Exonérations de cotisations - plan d'urgence | 1 147 | 2 060 | 80 % | 1 510 |
 | Activité partielle des particuliers employeurs | 308 | 13 | - 96 % | 16 |
+
+- **Source** : Cour des comptes à partir de l’état semestriel des relations financières entre l’État et la sécurité sociale au 31 décembre 2021 (champ : tous régimes de base). * Le coût 2021 est celui supporté par les régimes au titre des mesures faisant l’objet d’une compensation. Les versements budgétaires de l’État au titre de 2021 permettent d’apprécier le respect du principe de neutralité en trésorerie fixé par l’art. L. 139-2 du code de la sécurité sociale.
 <!-- /tableau -->
 
-Source : Cour des comptes à partir de l’état semestriel des relations financières entre l’État et la sécurité sociale au 31 décembre 2021 (champ : tous régimes de base). * Le coût 2021 est celui supporté par les régimes au titre des mesures faisant l’objet d’une compensation. Les versements budgétaires de l’État au titre de 2021 permettent d’apprécier le respect du principe de neutralité en trésorerie fixé par l’art. L. 139-2 du code de la sécurité sociale.
-
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ANNEXES
 
@@ -4034,14 +3771,12 @@ En 2021, 40,9 Md€ ont été affectés à des tiers autres que les collectivit�
 [^199]: 199 Les chiffres, issus de l’annexe Voies et moyens au PLF pour 2022 sont prévisionnels. La présentation reprend celle de l’annexe budgétaire, la catégorie des « établissements publics nationaux (non opérateurs) » n’est pas reprise car elle recouvre très majoritairement les produits fiscaux reçus par le Fonds de solidarité vieillesse (FSV) qui est classée dans les administrations de sécurité sociale en comptabilité nationale.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 # Réponse commune du ministre
 
 # de l’économie, des finances et de la relance et du ministre délégué chargé des comptes public
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE,
 
@@ -4059,7 +3794,6 @@ Concernant le Plan de relance, les efforts constants de lisibilité des mesures 
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Sur la forme et sur la procédure, nous avons maintenu la plus grande transparence vis-à-vis du Parlement et opéré dans le respect constant du droit budgétaire. Nous avons ainsi présenté deux projets de lois de finances rectificatives qui ont été adoptés. Le Gouvernement a aussi été amené à recourir à un décret d'avance, pleinement motivé et justifié par l'urgence : la priorité était alors de prendre les mesures budgétaires immédiatement nécessaires à éviter toute rupture de trésorerie, sur des dispositifs vitaux pour les entreprises et protecteurs pour les salariés.
 
@@ -4072,7 +3806,6 @@ Sur le principe de spécialité, nous ne pouvons que réitérer la teneur des é
 - pour ce qui concerne le programme 367 « Financement des opérations patrimoniales envisagées en 2021 », la Cour plaide pour un rattachement à la mission « Écologie, développement et mobilité durables », compte tenu du fait que la seule opération intervenue soit rattachable à cette politique publique. Or, ce programme a été créé afin d'accroître de façon indifférenciée la capacité à prendre des participations financières, dans un contexte de difficulté conjoncturelle, où diverses opérations auraient
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉES
 
@@ -4092,7 +3825,6 @@ En dehors de ces points de désaccord, peu nombreux mais significatifs, nous sou
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
 Au-delà de cette réponse budgétaire inédite à la crise, nous partageons le point d'attention de la Cour pour l'avenir: une fois la crise sanitaire définitivement surmontée et la relance de l'économie assurée, il conviendra, dans un contexte de hausse des taux d'intérêt, de porter une attention particulière à la soutenabilité de notre dette publique, ce qui doit conduire à éviter tout effet de cliquet sur le poids de la dépense publique dans le PIB et à engager, dans les périodes de croissance plus favorable, un réel effort d'examen de la qualité et de la pertinence de la dépense publique. En ce sens, la loi organique du 28 décembre 2021, qui constitue une évolution notable du cadre juridique budgétaire, est de nature à renforcer pleinement notre capacité de pilotage de l'exécution.
 

@@ -1364,7 +1364,7 @@ COMPTE RENDU DES VERIFICATIONS SUR LES COMPTES DE 2008 69
 \347. Au terme des vérifications finales sur les comptes de l’Etat de l’exercice 2008, 283 observations d’audit – dont 148 portant sur des demandes de modification du compte général de l’Etat – ont été formulées, soit 12 de plus qu’au cours de l’exercice précédent.
 
 <!-- tableau id=p078-t481 pages=78 -->
-\348. L’incidence des 86 observations qui ont fait l’objet d’une prise en compte satisfaisante par le producteur des comptes est la suivante :
+- **Titre** : 348. L’incidence des 86 observations qui ont fait l’objet d’une prise en compte satisfaisante par le producteur des comptes est la suivante :
 
 | En Md€ | Sens des écritures corrigées › Amélioration | Sens des écritures corrigées › Dégradation | Net |
 | --- | --- | --- | --- |
@@ -1380,7 +1380,7 @@ COMPTE RENDU DES VERIFICATIONS SUR LES COMPTES DE 2008 69
 COMPTE RENDU DES VERIFICATIONS SUR LES COMPTES DE 2008 71
 
 <!-- tableau id=p079-t210 pages=79 -->
-\349. L’incidence des 36 observations qui font l’objet d’un désaccord avec le producteur des comptes est la suivante :
+- **Titre** : 349. L’incidence des 36 observations qui font l’objet d’un désaccord avec le producteur des comptes est la suivante :
 
 | En Md€ | Modifications demandées | Modifications comptabilisées | Ecart |
 | --- | --- | --- | --- |
@@ -1409,7 +1409,7 @@ Le jeu complet des états financiers composant le compte général de l’Etat, 
 <!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t191 pages=82 -->
-\352. Le bilan au 31 décembre 2008.
+- **Titre** : 352. Le bilan au 31 décembre 2008.
 
 | En millions € | 31-12-2008 › Brut | 31-12-2008 › Amortissements Dépréciations | 31-12-2008 › Net | 31-12-2007 Net | 31-12-2006 › Net |
 | --- | --- | --- | --- | --- | --- |
@@ -1468,7 +1468,7 @@ Le jeu complet des états financiers composant le compte général de l’Etat, 
 ANNEXE : ETATS FINANCIERS DE L’ETAT EN 2008 75
 
 <!-- tableau id=p083-t209 pages=83 -->
-\353. Le compte de résultat de 2008 : Tableau des charges nettes.
+- **Titre** : 353. Le compte de résultat de 2008 : Tableau des charges nettes.
 
 | En millions € | + | 2008 | 2007 | 2006 |
 | --- | --- | --- | --- | --- |
@@ -1506,7 +1506,7 @@ ANNEXE : ETATS FINANCIERS DE L’ETAT EN 2008 75
 <!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t203 pages=84 -->
-\354. Le compte de résultat de 2008 : Tableau des produits régaliens net.
+- **Titre** : 354. Le compte de résultat de 2008 : Tableau des produits régaliens net.
 
 | En millions € | 2008 | 2007 | 2006 |
 | --- | --- | --- | --- |
@@ -1527,7 +1527,7 @@ ANNEXE : ETATS FINANCIERS DE L’ETAT EN 2008 75
 <!-- /tableau -->
 
 <!-- tableau id=p084-t426 pages=84 -->
-\355. Le compte de résultat de 2008 : Tableau de détermination du solde des opérations de l’exercice.
+- **Titre** : 355. Le compte de résultat de 2008 : Tableau de détermination du solde des opérations de l’exercice.
 
 | En millions € | 2008 | 2007 | 2006 |
 | --- | --- | --- | --- |
@@ -1548,7 +1548,7 @@ ANNEXE : ETATS FINANCIERS DE L’ETAT EN 2008 75
 ANNEXE : ETATS FINANCIERS DE L’ETAT EN 2008 77
 
 <!-- tableau id=p085-t203 pages=85 -->
-\356. Le tableau des flux de trésorerie.
+- **Titre** : 356. Le tableau des flux de trésorerie.
 
 | 31-12-2008 En millions € › ENCAISSEMENTS 458 620 Ventes de produits et prestations de service encaissées 1 663 Autres recettes de fonctionnement 7 649 Impôts et taxes encaissées 345 093 L'ACTIVITE Autres recettes régaliennes 4 624 Recettes d'intervention 9 285 Intérêts et dividendes reçus 14 481 A Autres encaissements 75 825 LIES TRESORERIE DECAISSEMENTS 497 792 Dépenses de personnel 123 819 Achats et prestations externes payés 17 695 Remboursements et restitutions sur impôts et taxes 66 715 DE FLUX Autres dépenses de fonctionnement 6 498 Subventions pour charges de service public versées 16 134 Dépenses d'intervention 133 383 Versements résultant de la mise en jeu de la garantie de l'Etat 234 Intérêts payés 44 539 Autres décaissements 88 775 | 31-12-2007 › 455 362 1 742 7 546 344 940 4 689 8 216 13 035 75 195 480 519 124 473 18 282 59 666 6 427 15 216 129 909 363 42 302 83 881 | 31-12-2006 › 444 929 1 417 7 769 337 299 3 044 11 528 12 806 71 066 459 734 119 446 16 683 51 885 6 911 16 374 128 304 185 40 945 79 001 |
 | --- | --- | --- |

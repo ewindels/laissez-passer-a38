@@ -1167,7 +1167,7 @@ L’article 15 de la loi n° 2018-32 du 22 janvier 2018 de programmation des fin
 Le présent article prévoit l’évolution des crédits de paiement de la mission « Justice », hors pensions, en milliards d’euros, sur la période 2018-2022 :
 
 <!-- tableau id=p051-t144 pages=51 -->
-ÉVOLUTION DES CRÉDITS DE PAIEMENT – PROJET DE LOI INITIAL
+- **Titre** : ÉVOLUTION DES CRÉDITS DE PAIEMENT – PROJET DE LOI INITIAL
 
 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -1179,7 +1179,7 @@ Cette trajectoire pluriannuelle correspond à une augmentation annuelle moyenne 
 Sur la même période quinquennale, la progression des créations nettes d’emplois du ministère de la justice, en équivalents temps pleins, se décline comme suit :
 
 <!-- tableau id=p051-t338 pages=51 -->
-ÉVOLUTION DES CRÉATIONS D’EMPLOIS – PROJET DE LOI INITIAL
+- **Titre** : ÉVOLUTION DES CRÉATIONS D’EMPLOIS – PROJET DE LOI INITIAL
 
 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -1189,7 +1189,7 @@ Sur la même période quinquennale, la progression des créations nettes d’emp
 Ces créations d’emplois s’élèvent par conséquent à 6 500 entre 2018 et 2022, soit un rythme de progression annuel là encore supérieur à celui constaté, en moyenne, sur la décennie précédente. À la demande des rapporteurs du Sénat, le Gouvernement a rendu publique la ventilation qu’il envisage des crédits de la mission « Justice » pour l’année cible 2022 :
 
 <!-- tableau id=p051-t459 pages=51 -->
-CRÉDITS DE LA MISSION JUSTICE POUR 2022
+- **Titre** : CRÉDITS DE LA MISSION JUSTICE POUR 2022
 
 |  | Loi de finances initiale 2017 | Cible 2022 | Évolution 2022-2017 en valeur € | Évolution 2022-2017 en % |
 | --- | --- | --- | --- | --- |
@@ -1227,7 +1227,7 @@ contre 13 728 envisagées par l’amendement adopté en commission sur la pério
 <!-- entete-page: — 53 — -->
 
 <!-- tableau id=p053-t087 pages=53 -->
-TEXTE MODIFIÉ PAR LE SÉNAT
+- **Titre** : TEXTE MODIFIÉ PAR LE SÉNAT
 
 | Programmation des crédits de la mission « Justice » en milliards d’euros › 2019 | Programmation des crédits de la mission « Justice » en milliards d’euros › 2020 | Programmation des crédits de la mission « Justice » en milliards d’euros › 2021 | Programmation des crédits de la mission « Justice » en milliards d’euros › 2022 | Programmation des créations nettes d’emplois › 2019 | Programmation des créations nettes d’emplois › 2020 | Programmation des créations nettes d’emplois › 2021 | Programmation des créations nettes d’emplois › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1287,7 +1287,7 @@ Lors de son audition par vos rapporteurs, la Fédération nationale des concilia
 Par un amendement adopté en commission à l’initiative des rapporteurs, le Sénat a établi une programmation pluriannuelle du nombre de conciliateurs de justice, en fixant ce nombre à 3 420 en activité en 2022 (1).
 
 <!-- tableau id=p055-t199 pages=55 -->
-NOMBRE DE CONCILIATEURS DE JUSTICE – SÉNAT
+- **Titre** : NOMBRE DE CONCILIATEURS DE JUSTICE – SÉNAT
 
 |  | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -1945,7 +1945,7 @@ En 2016, le législateur a renforcé les pouvoirs des caisses d’allocations fa
 <!-- entete-page: — 83 — -->
 
 <!-- tableau id=p083-t087 pages=83 -->
-LES MODALITÉS DE FIXATION ET DE RÉVISION DE LA PENSION ALIMENTAIRE
+- **Titre** : LES MODALITÉS DE FIXATION ET DE RÉVISION DE LA PENSION ALIMENTAIRE
 
 |  | Séparation des parents non mariés | Divorce des parents après mariage |
 | --- | --- | --- |
@@ -1955,9 +1955,9 @@ LES MODALITÉS DE FIXATION ET DE RÉVISION DE LA PENSION ALIMENTAIRE
 | ›› Modalités de révision de la pension alimentaire | Si accord amiable : révision amiable | Saisine du juge par un des parents ou par le ministère public (6) |
 | › | Si homologation par le directeur de la caisse d’allocations familiales : communication à l’organisme de tout changement de situation |  |
 | › | Si décision judiciaire : saisine du juge par un des parents ou par le ministère public (4) |  |
-<!-- /tableau -->
 
-Source : commission des Lois.
+- **Source** : commission des Lois.
+<!-- /tableau -->
 
 Toutefois, hormis dans les cas d’un accord amiable non homologué ou d’une convention homologuée par le directeur de la caisse d’allocation familiale,
 
@@ -2311,7 +2311,7 @@ Le tuteur pourra, sans autorisation du conseil de famille ou du juge, accepter p
 Pour ce faire, il devra disposer « après recueil d’une attestation du notaire (1) chargé du règlement de la succession » (4°). Seules les successions réalisées par un notaire seront donc concernées par cette mesure de simplification (2).
 
 <!-- tableau id=p098-t336 pages=98 -->
-EFFET DU PROJET DE LOI SUR LE RÉGIME APPLICABLE AUX ACTES DE GESTION PATRIMONIALE DES BIENS DES MINEURS ET MAJEURS PROTÉGÉS
+- **Titre** : EFFET DU PROJET DE LOI SUR LE RÉGIME APPLICABLE AUX ACTES DE GESTION PATRIMONIALE DES BIENS DES MINEURS ET MAJEURS PROTÉGÉS
 
 |  | Avant la réforme | Après la réforme |
 | --- | --- | --- |
@@ -4313,7 +4313,7 @@ Suivant l’avis favorable de la rapporteure, la Commission a adopté plusieurs 
 Parmi les 78 397 régimes de protection ouverts en 2016, 56 % l’ont été sous la forme d’une gestion professionnelle, la gestion familiale intervenant à hauteur de 44 %. Toutefois, la répartition entre gestion professionnelle et familiale varie selon le type de mesure : la gestion professionnelle est largement majoritaire pour les curatelles (75 %) tandis qu’il est davantage fait appel à la gestion familiale en cas de tutelle (59 %) et de sauvegarde de justice (88 %).
 
 <!-- tableau id=p181-t315 pages=181 -->
-RÉGIMES DE PROTECTION OUVERTS EN 2016
+- **Titre** : RÉGIMES DE PROTECTION OUVERTS EN 2016
 
 |  |  |
 | --- | --- |
@@ -4328,9 +4328,9 @@ RÉGIMES DE PROTECTION OUVERTS EN 2016
 | › – gestion professionnelle | 137 |
 | › – sans mandataire spécial | 37 |
 | Total | 78 397 |
-<!-- /tableau -->
 
-Source : ministère de la Justice
+- **Source** : ministère de la Justice
+<!-- /tableau -->
 
 I.  L’OBLIGATION FAITE AU TUTEUR DE DRESSER L’INVENTAIRE DES
 
@@ -5971,7 +5971,7 @@ La présente sous-section vise à simplifier et harmoniser les règles applicabl
 TECHNIQUES SUSCEPTIBLES D’ÊTRE MISES EN ŒUVRE POUR LA RECHERCHE ET LA
 
 <!-- tableau id=p245-t096 pages=245 -->
-POURSUITE DES AUTEURS D’INFRACTIONS
+- **Titre** : POURSUITE DES AUTEURS D’INFRACTIONS
 
 | Disposition du code de procédure pénale | Procédure | Techniques |
 | --- | --- | --- |
@@ -6136,7 +6136,7 @@ Dans les mêmes conditions, elle a modifié le plafond de la durée de mise en �
 ÉVOLUTION DES POSSIBILITÉS DE RECOURS AUX INTERCEPTIONS DE
 
 <!-- tableau id=p251-t091 pages=251 -->
-CORRESPONDANCES ÉLECTRONIQUES ET À LA GÉOLOCALISATION
+- **Titre** : CORRESPONDANCES ÉLECTRONIQUES ET À LA GÉOLOCALISATION
 
 |  | Droit actuel | Droit actuel | Projet de loi initial | Projet de loi initial | Projet de loi adopté par le Sénat | Projet de loi adopté par le Sénat |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6196,7 +6196,7 @@ En tout état de cause, ces actes ne sauraient, à peine de nullité, constituer
 Cette technique d’enquête peut être mise en œuvre pour la poursuite d’une grande diversité d’infractions dont la liste s’est élargie au fil des années depuis son introduction dans le code de procédure pénale en 2007. Les règles applicables au recours à cette technique figurent, de manière éparse et dans des rédactions hétérogènes, au sein d’une dizaine de dispositions du code de procédure pénale, de codes spécialisés et de lois.
 
 <!-- tableau id=p253-t360 pages=253 -->
-LISTE DES INFRACTIONS POUR LESQUELLES L’ENQUÊTE SOUS PSEUDONYME PEUT ÊTRE UTILISÉE
+- **Titre** : LISTE DES INFRACTIONS POUR LESQUELLES L’ENQUÊTE SOUS PSEUDONYME PEUT ÊTRE UTILISÉE
 
 |  | Infractions |  | Dispositions |
 | --- | --- | --- | --- |
@@ -6299,7 +6299,7 @@ communication…
 Les règles applicables à ces techniques sont le fruit de la sédimentation de dispositifs issus de lois successivement adoptées entre 2004 et 2016. Si elles sont toutes possibles durant l’enquête comme l’information judiciaire, sur autorisation préalable, selon le cas, du juge des libertés et de la détention ou du juge d’instruction, les durées pendant lesquelles ces mesures peuvent être autorisées ne sont pas homogènes.
 
 <!-- tableau id=p257-t237 pages=257 -->
-DURÉE D’AUTORISATION DE MISE EN ŒUVRE DE CERTAINES TECHNIQUES SPÉCIALES D’ENQUÊTE
+- **Titre** : DURÉE D’AUTORISATION DE MISE EN ŒUVRE DE CERTAINES TECHNIQUES SPÉCIALES D’ENQUÊTE
 
 | Technique spéciale d’enquête | Durée d’autorisation | Durée d’autorisation |
 | --- | --- | --- |
@@ -6812,7 +6812,7 @@ Parmi les cadres d’enquête, l’enquête de flagrance se caractérise par l�
 <!-- entete-page: — 279 — -->
 
 <!-- tableau id=p279-t087 pages=279 -->
-POUVOIRS DES ENQUÊTEURS EN ENQUÊTE PRÉLIMINAIRE ET EN FLAGRANCE
+- **Titre** : POUVOIRS DES ENQUÊTEURS EN ENQUÊTE PRÉLIMINAIRE ET EN FLAGRANCE
 
 |  | Flagrance | Préliminaire |
 | --- | --- | --- |
@@ -6821,9 +6821,9 @@ POUVOIRS DES ENQUÊTEURS EN ENQUÊTE PRÉLIMINAIRE ET EN FLAGRANCE
 | ›› Perquisition nocturne dans des locaux d’habitation | Autorisation du juge des libertés et de la détention en matière de criminalité et délinquance organisées et de terrorisme (4) | Autorisation du juge des libertés et de la détention en matière de terrorisme (5) |
 | ›› Réquisitions, prélèvements, examens scientifiques | D’initiative (6) | Autorisation judiciaire (7) |
 | ›› Prérogative particulière | Faire défense à une personne de quitter le lieu de l’infraction (8) | Néant |
-<!-- /tableau -->
 
-Sources : étude d’impact jointe au projet de loi et commission des Lois de l’Assemblée nationale.
+- **Source** : étude d’impact jointe au projet de loi et commission des Lois de l’Assemblée nationale.
+<!-- /tableau -->
 
 L’enquête de flagrance est soumise à deux limitations :
 
@@ -7930,16 +7930,16 @@ Encore faut-il, cependant, que le droit au recours effectif devant un juge indé
 L’article 37 applique à trois nouveaux délits le mécanisme de l’amende forfaitaire. Il s’agit du transport routier en violation des règles relatives au chronotachygraphe (2), de la vente d’alcool à un mineur et d’offre à titre gratuit à des mineurs de moins de 16 ans de boissons alcooliques à consommer sur place ou à emporter (3), et de l’usage illicite de stupéfiants (4).
 
 <!-- tableau id=p327-t224 pages=327 -->
-PROCÉDURE DE L’AMENDE FORFAITAIRE
+- **Titre** : PROCÉDURE DE L’AMENDE FORFAITAIRE
 
 |  | Peine actuelle | Dispositions du projet de loi › Amende forfaitaire | Dispositions du projet de loi › Amende minorée | Dispositions du projet de loi › Amende majorée |
 | --- | --- | --- | --- | --- |
 | Vente et offre de boissons alcooliques à des mineurs | 3 750 € | 300 € | 250 € | 600 € |
 | › Usage illicite de stupéfiants | Un an de prison et 3 750 € | 300 € | 250 € | 600 € |
 | ›› Transport routier non conforme | Six mois de prison et 3 750 € | 800 € | 640 € | 1 600 € |
-<!-- /tableau -->
 
-Source : droit en vigueur et projet de loi.
+- **Source** : droit en vigueur et projet de loi.
+<!-- /tableau -->
 
 Par ailleurs, l’article 37 opère diverses modifications dans le droit en vigueur :
 
@@ -9768,7 +9768,7 @@ Cette situation a pu s’expliquer, au départ, par des difficultés conjoncture
 RÉPARTITION DES PEINES PRINCIPALES DANS LES CONDAMNATIONS
 
 <!-- tableau id=p399-t096 pages=399 -->
-PRONONCÉES EN MATIÈRE DÉLICTUELLE EN 2016
+- **Titre** : PRONONCÉES EN MATIÈRE DÉLICTUELLE EN 2016
 
 | Nature de la peine principale | Condamnations prononcées › Nombre | Condamnations prononcées › Taux |
 | --- | --- | --- |
@@ -9790,9 +9790,9 @@ PRONONCÉES EN MATIÈRE DÉLICTUELLE EN 2016
 | Sanctions éducatives | 1 771 | 0,3 % |
 | Dispenses de peine | 4 180 | 0,8 % |
 | Total | 548 649 | 100 % |
-<!-- /tableau -->
 
-Source : ministère de la justice, exploitation statistique du casier judiciaire national.
+- **Source** : ministère de la justice, exploitation statistique du casier judiciaire national.
+<!-- /tableau -->
 
 B.  LE DISPOSITIF PROPOSÉ
 
@@ -9822,7 +9822,7 @@ pénale, (…) par une fusion de ces deux mesures ou (…) par un rapprochement 
 Le présent article traduit dans notre droit ces recommandations.
 
 <!-- tableau id=p400-t289 pages=400 -->
-ÉVOLUTION DE L’ÉCHELLE DES PEINES CORRECTIONNELLES
+- **Titre** : ÉVOLUTION DE L’ÉCHELLE DES PEINES CORRECTIONNELLES
 
 | Avant le projet de loi | Après le projet de loi |
 | --- | --- |
@@ -10102,10 +10102,8 @@ L’état de récidive légale constitue une cause aggravante de la peine, ce qu
 
 - l’augmentation du délai d’attente avant de pouvoir demander une libération conditionnelle.
 
-# Les articles 132-8 à 132-11 prévoient plusieurs cas de récidive légale :
-
 <!-- tableau id=p411-t210 pages=411 -->
-Les articles 132-8 à 132-11 prévoient plusieurs cas de récidive légale :
+- **Titre** : Les articles 132-8 à 132-11 prévoient plusieurs cas de récidive légale :
 
 | Références du code pénal | Première infraction commise | Nouvelle infraction commise | Quantum de la peine encourue |
 | --- | --- | --- | --- |
@@ -10876,7 +10874,7 @@ p. 13-14.
 sursis–travail d’intérêt général et 5 000 conversions en jour-amende. 1 000 libérations conditionnelles avaient été accordées, 500 placements en extérieur et un nombre réduit de semi-libertés.
 
 <!-- tableau id=p429-t145 pages=429 -->
-ÉVOLUTION DES AMÉNAGEMENTS DE PEINE DANS LE CADRE DE L’ARTICLE 723-15 DU CODE DE PROCÉDURE PÉNALE (2014-2016)
+- **Titre** : ÉVOLUTION DES AMÉNAGEMENTS DE PEINE DANS LE CADRE DE L’ARTICLE 723-15 DU CODE DE PROCÉDURE PÉNALE (2014-2016)
 
 | Mesures | 2014 | 2015 | 2016 | Évolution 2014-2016 |
 | --- | --- | --- | --- | --- |
@@ -10887,9 +10885,9 @@ sursis–travail d’intérêt général et 5 000 conversions en jour-amende. 1 
 | Conversion jour-amende | 4 602 | 4 720 | 4 941 | \+ 7 % |
 | Libération conditionnelle | 852 | 929 | 948 | \+ 11 % |
 | Total | 36 836 | 36 488 | 38 198 | \+ 4 % |
-<!-- /tableau -->
 
-Source : étude d’impact annexée au projet de loi, p. 572.
+- **Source** : étude d’impact annexée au projet de loi, p. 572.
+<!-- /tableau -->
 
 Le primat de la prison dans l’échelle des peines correctionnelles est le résultat de plusieurs lois de lutte contre la récidive adoptées entre 2005 et 2012 (1), qui ont érigé l’emprisonnement comme peine de référence, et du développement insuffisant, dans notre pays, de la culture du milieu ouvert. C’est à cette problématique que la loi du 15 août 2014 relative à l’individualisation des peines a tenté de répondre, en renforçant les mécanismes d’individualisation de la peine, sans toutefois s’attaquer à la question spécifique posée par la recrudescence des courtes peines de prison ni parvenir à améliorer significativement la mise à exécution des sanctions pénales.
 
@@ -11438,7 +11436,7 @@ Ces trois peines probatoires présentent de fortes similitudes, eu égard au cha
 OBLIGATIONS ET INTERDICTIONS SUSCEPTIBLES D’ÊTRE IMPOSÉES DANS LE CADRE
 
 <!-- tableau id=p451-t366 pages=451 -->
-D’UN SME, D’UN SURSIS-TIG ET D’UNE CONTRAINTE PÉNALE
+- **Titre** : D’UN SME, D’UN SURSIS-TIG ET D’UNE CONTRAINTE PÉNALE
 
 | Obligations et interdictions | Peines de probation |
 | --- | --- |
@@ -12610,10 +12608,8 @@ peuvent p
 
 prendre 12
 
-# 0 jours :
-
 <!-- tableau id=p490-t397 pages=490 -->
-0 jours :
+- **Titre** : 0 jours :
 
 |  |
 | --- |

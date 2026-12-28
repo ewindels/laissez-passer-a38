@@ -25,7 +25,6 @@ errata: []
 #### Gestion administrative, comptable et financière
 
 <!-- p. 3 -->
-<!-- pied-page: 1 -->
 
 # LE MOT DE LA DIRECTRICE DES POLITIQUES SOCIALES
 
@@ -48,7 +47,6 @@ Marianne Kermoal-Berthomé
 Directrice des politiques sociales de la Caisse des Dépôts
 
 <!-- p. 5 -->
-<!-- pied-page: 3 -->
 
 # LE MOT DU DELEGUE GENERAL A L’EMPLOI ET A LA FORMATION PROFESSIONNELLE
 
@@ -67,7 +65,6 @@ L’année 2024 fut l’année du développement de nouveaux services associés 
 Enfin, et parce que la politique de l’emploi et de la formation professionnelle reste partenariale, nos travaux sur l’année 2024 avec la Caisse des Dépôts avaient pour objectif de faire progresser l’engagement des co-financeurs. En 2024, de nouvelles régions ont rejoint la dynamique de co- financement des parcours, et les entreprises commencent à se saisir plus massivement de la possibilité de doter les comptes de leurs salariés via l’espace des employeurs et des financeurs que nous rénovons avec la Caisse des Dépôts afin de correspondre aux besoins de ces co-financeurs. Grâce à leur engagement, ces co-financeurs ont renforcé le rôle central du CPF dans la réponse aux besoins de compétences nouvelles pour les salariés, d’employabilité des demandeurs d’emplois, et de réponse aux métiers en tension, notamment à l’échelle locale. Je tiens à les remercier sincèrement pour leur engagement. Cette stratégie de co-financement des parcours de formation restera également au cœur de nos axes de développement dans les prochaines années.
 
 <!-- p. 6 -->
-<!-- pied-page: 4 -->
 
 Dix ans après le lancement du CPF et cinq ans après le lancement de Mon Compte Formation, l’ensemble du chemin parcouru, que nous avons pu célébrer le 21 novembre 2024 avec l’ensemble des ministres du travail qui ont participé à cette belle aventure, démontre le caractère toujours très actuel et agile de cette politique publique, qui évolue et s’adapte en permanence, mais toujours dans le même but : le développement d’une société de compétences.
 
@@ -80,7 +77,6 @@ Benjamin Maurice
 Délégué général à l'emploi et à la formation professionnelle
 
 <!-- p. 7 -->
-<!-- pied-page: 5 -->
 
 ## Table des matières
 
@@ -130,7 +126,6 @@ Délégué général à l'emploi et à la formation professionnelle
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: 6 -->
 
 <!-- sommaire -->
   - 3.2. L’enrichissement de Mon Compte Formation — p. 41
@@ -145,7 +140,6 @@ Délégué général à l'emploi et à la formation professionnelle
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: 7 -->
 
 # INTRODUCTION
 
@@ -164,7 +158,6 @@ Initialement qualifié par de nombreux observateurs de véritable révolution su
 [^1]: 1 Astrid Panosyan-Bouvet à l’occasion des 10 ans du Compte personnel de formation 2 Astrid Panosyan-Bouvet à l’occasion des 10 ans du Compte personnel de formation 3 La proportion de demandeurs d’emploi ayant réalisé une formation a progressé au cours de l’année 2024, passant de 30 % au premier trimestre à 40 % au dernier trimestre, la mise en œuvre de la participation forfaitaire obligatoire dont ils sont exonérés ayant eu pour effet d’accroitre la part relative des demandeurs d’emploi
 
 <!-- p. 11 -->
-<!-- pied-page: 9 -->
 
 ## 1. Le Compte personnel de formation : un dispositif pleinement inscrit dans la politique publique de la formation professionnelle
 
@@ -187,14 +180,12 @@ Le prix moyen des formations proposées au catalogue est de 2 300 €, en progre
 [^4]: 4 Données observées au 01/01/2025 5 https://of.moncompteformation.gouv.fr/actualites/aides-aux-permis-une-offre-de-formation-elargie
 
 <!-- p. 12 -->
-<!-- pied-page: 10 -->
 
 ##### Top 10 des domaines de formation proposés au catalogue
 
 Les dix certifications les plus représentées sur le catalogue, parmi les 3 480 disponibles, regroupent 46 % des formations proposées, dont plus de la moitié pour le seul permis de conduire catégorie B (25 % des formations). Concernant cette dernière certification, proposée en moyenne à 1 260 € pour 25 heures, son poids en nombre de formations a augmenté de 4 points par rapport à 2023. Au deuxième rang se trouvent les formations relevant du bilan de compétences et de l’accompagnement à la validation des acquis de l’expérience, ou VAE (représentant chacune 4 % des certifications recensées dans le catalogue) à respectivement 1 790 € et 2 160 € pour 19 heures et 20 heures de formation. Ces deux catégories devancent désormais les certifications en langue anglaise (test TOEIC, English 360, CLOE anglais). Le permis de conduire A2 (moto), proposé à un prix moyen de 1 240 € pour 24 heures de formation, fait son entrée en 2024 dans le top 10 des certifications proposées sur la plateforme. Top 10 des certifications proposées au catalogue
 
 <!-- p. 13 -->
-<!-- pied-page: 11 -->
 
 ##### 1.1.2. 1,4 million de dossiers CPF souscrits6 en 2024
 
@@ -225,7 +216,6 @@ Quant à la mise en place de la participation financière obligatoire, elle a eu
 [^6]: 6 La notion de souscription est préférée à celle de validation utilisée lors des éditions précédentes pour éviter les confusions avec la terminologie de gestion des dossiers dans laquelle la validation correspond à un moment spécifique du parcours d’achat. 7 déduction faite des dossiers annulés 8 https://www.moncompteformation.gouv.fr/espace-public/une-participation-financiere-obligatoire-pour-mobiliser-vos-droits-cpf
 
 <!-- p. 14 -->
-<!-- pied-page: 12 -->
 
 Si l’ouverture aux formations permis moto puis leur régulation ont également concerné les demandeurs d’emploi, ces derniers sont en revanche exemptés de la participation financière obligatoire. Par conséquent, leur consommation apparait en hausse sur l’année 2024, leur poids relatif ayant augmenté.
 
@@ -264,7 +254,6 @@ Mise en place de la participation financière obligatoire (PFO) Le décret n° 2
 9 https://www.moncompteformation.gouv.fr/espace-public/eligibilite-du-permis-de-conduire-au-cpf-nouvelles-regles 10 Indexée sur l'inflation, cette participation forfaitaire obligatoire a été revalorisée au 1er janvier 2025. Son montant est fixé à 102,23 €, conformément à l'arrêté du 26 décembre 2024 qui fixe le taux de revalorisation de la participation pour 2025.
 
 <!-- p. 15 -->
-<!-- pied-page: 13 -->
 
 ##### 1.1.3. Caractéristiques des bénéficiaires du CPF et de leur consommation
 
@@ -274,10 +263,8 @@ L’âge moyen des bénéficiaires du CPF est de 38,8 ans, soit une donnée rela
 
 Les demandeurs d’emploi, qui représentent un utilisateur sur trois, sont en moyenne plus jeunes et moins diplômés que les actifs occupés.
 
-##### Principales caractéristiques des bénéficiaires du CPF en 2024
-
 <!-- tableau id=p015-t260 pages=15 -->
-Principales caractéristiques des bénéficiaires du CPF en 2024
+- **Titre** : Principales caractéristiques des bénéficiaires du CPF en 2024
 
 | 2024 | Ensemble | Demandeurs d’emploi | Actifs occupés |
 | --- | --- | --- | --- |
@@ -300,10 +287,8 @@ Principales caractéristiques des bénéficiaires du CPF en 2024
 
 En 2024, le coût moyen des formations souscrites est de 1 590 € pour 66 heures de formation en moyenne soit une augmentation de 2 % du coût et de 5 heures de la durée par rapport à 2023. Ces évolutions découlent principalement de l’effet de l’exonération de la participation forfaitaire obligatoire des demandeurs d’emploi, dont la part relative augmente. En effet, les formations suivies par les demandeurs d’emploi sont en moyenne plus longues que celles suivies par les actifs occupés (92 heures contre 53 heures). En outre, le coût moyen des formations suivies par les demandeurs d’emploi a augmenté de 100 € entre 2023 et 2024. Bien que celui-ci reste moins élevé que celui des actifs occupés (1 530 € contre 1 620 €), cela contribue mécaniquement à faire progresser le coût moyen de l’ensemble des formations.
 
-##### Caractéristiques des formations souscrites selon l’année de validation et le type de bénéficiaire
-
 <!-- tableau id=p015-t699 pages=15 -->
-Caractéristiques des formations souscrites selon l’année de validation et le type de bénéficiaire
+- **Titre** : Caractéristiques des formations souscrites selon l’année de validation et le type de bénéficiaire
 
 |  | 2023 › Coût moyen | 2023 › Durée moyenne | 2024 › Coût moyen | 2024 › Durée moyenne |
 | --- | --- | --- | --- | --- |
@@ -313,7 +298,6 @@ Caractéristiques des formations souscrites selon l’année de validation et le
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- pied-page: 14 -->
 
 Que ce soit chez les demandeurs d’emploi ou les actifs occupés, la part des formations exclusivement à distance recule au profit des formations entièrement en présentiel et mixtes (partiellement en présentiel et à distance). Les demandeurs d’emploi bénéficient à 47 % de formations entièrement en présentiel, 28 % à distance et 26 % mixte. Chez les actifs occupés, les écarts sont moins marqués entre les différentes modalités : ils privilégient néanmoins eux aussi les formations en présentiel à 37 %, à 32 % en mixte et à 31 % entièrement à distance.
 
@@ -358,7 +342,6 @@ Les formations liées à la réalisation d’un bilan de compétences représent
 [^11]: 11 Permis auto (B), permis moto (A), permis professionnels (C et D) et permis remorque (E)
 
 <!-- p. 17 -->
-<!-- pied-page: 15 -->
 
 ##### Typologie des formations souscrites en 2023 et 2024
 
@@ -463,7 +446,6 @@ Volume de dossiers
 [^0]: 0 €
 
 <!-- p. 18 -->
-<!-- pied-page: 16 -->
 
 ##### 1.1.5. Une offre de formation qui répond aux attentes des usagers
 
@@ -482,7 +464,6 @@ En lien avec une offre de formation grandissante en 2024, le domaine des transpo
 ##### Top 10 des domaines de formations souscrites en 2024
 
 <!-- p. 19 -->
-<!-- pied-page: 17 -->
 
 ### 1.2. Les volumes financiers
 
@@ -499,7 +480,6 @@ Avec l'instauration de la participation financière obligatoire, la part de fina
 La présente partie du rapport s'attache aux données financières relevant du périmètre de France compétences.
 
 <!-- p. 20 -->
-<!-- pied-page: 18 -->
 
 ##### 1.2.2. Les montants financiers sur l’année 2024
 
@@ -518,7 +498,6 @@ Les frais de gestion Caisse des Dépôts et autres charges évaluatives payés e
 Le montant des frais de gestion prévisionnels au titre de l’année 2024 s’établissent à 72,3 millions d’euros. Ces frais représentent 3,5 % du budget engagé du fonds des contributions obligatoires pour 2024. Cette part s’inscrit par conséquent dans le budget autorisé plafonné à 3.6 %.
 
 <!-- p. 21 -->
-<!-- pied-page: 19 -->
 
 ##### 1.2.3. Le bilan depuis l’ouverture du dispositif
 
@@ -527,12 +506,10 @@ Le montant des frais de gestion prévisionnels au titre de l’année 2024 s’�
 Afin de conférer davantage de profondeur aux données, les indicateurs détaillés ci-après sont présentés à compter du lancement de Mon Compte Formation, le 21 novembre 2019. Au 31 décembre 2024, le nombre de dossiers souscrits (déduction faite des annulations) par 5,75 millions d’usagers est de 7,6 millions depuis l’ouverture de la plateforme.
 
 <!-- p. 22 -->
-<!-- pied-page: 20 -->
 
 Depuis l’ouverture du dispositif, le montant total engagé net atteint 10 940,59 millions d’euros, dont 10 099,12 millions d’euros financés par France compétences.
 
 <!-- p. 23 -->
-<!-- pied-page: 21 -->
 
 ##### Les montants décaissés
 
@@ -547,7 +524,6 @@ France compétences a versé 8 876,98 millions d’euros depuis le démarrage du
 Pour l’année 2024, les ressources disponibles présentées dans le tableau ci-après comprennent les appels de fonds des mois d’octobre, de novembre et de décembre destinés à payer toutes les dépenses jusqu’à fin décembre inclus. Elles intègrent également la constitution d’une réserve de nature à éviter toute rupture de paiements, dont le montant équivaut à deux semaines de trésorerie.
 
 <!-- p. 24 -->
-<!-- pied-page: 22 -->
 
 ##### Bilan de trésorerie au 31 décembre 2024
 
@@ -569,10 +545,8 @@ Cette modélisation est actualisée mensuellement pour tenir compte des évoluti
 
 Au 4 mars 2025, sur la base des dépenses observées à fin février 2025 et avec une incertitude quant à l’impact effectif de la suppression du financement des actions de formation à la création et reprise d'entreprise (ACRE)12 intervenue en février 2025, la prévision de dépenses s’élèverait entre 1,850 Md€ et 1,900 Md€ en 2025 en fonction du taux de report vers des certifications similaires.
 
-#### Dépenses annuelles CPF en milliards d’euros
-
 <!-- tableau id=p024-t640 pages=24 -->
-Dépenses annuelles CPF en milliards d’euros
+- **Titre** : Dépenses annuelles CPF en milliards d’euros
 
 | Réalisé › 2020 | Réalisé › 2021 | Réalisé › 2022 | Réalisé › 2023 | Réalisé › 2024 | Prévision › 2025 | Prévision › 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -583,7 +557,6 @@ Dépenses annuelles CPF en milliards d’euros
 [^12]: 12 La loi de finances 2025 a fait évoluer, à compter du 16 février 2025, l’éligibilité des actions de formation à la création et reprise d'entreprise (ACRE) au Compte personnel de formation. Désormais, dans ce domaine, seules les formations menant à une certification enregistrée au Répertoire National des Certifications Professionnelles (RNCP) ou au Répertoire Spécifique (RS), sont éligibles au Compte personnel de formation (CPF), et donc financées par ce biais.
 
 <!-- p. 25 -->
-<!-- pied-page: 23 -->
 
 ### 1.3. La Caisse des Dépôts au cœur d’une logique partenariale, au service des usagers
 
@@ -614,7 +587,6 @@ de travail dans le cadre de l’application d’un accord de performance collect
 [^13]: 13 Espace des employeurs et des financeurs (EDEF) : il s’agit de l’espace sécurisé accessible par la saisie d’un identifiant et d’un mot de passe, dont disposent les financeurs, et notamment les employeurs de droit privé, pour verser des dotations sur les comptes des titulaires, régulariser les données qu’ils ont déclarées dans le cadre de la déclaration sociale nominative et qui servent au calcul et à l’inscription des droits des titulaires des comptes. Cet espace permet également d’accéder à un reporting sur les dossiers de formation financés dans le cadre d’Agora.
 
 <!-- p. 26 -->
-<!-- pied-page: 24 -->
 
 Caisse des Dépôts se charge d’alimenter les comptes des salariés et en informe ces derniers. En parallèle, la Caisse des Dépôts prévient l’employeur quand la dotation est effectuée et lui fournit un justificatif de paiement.
 
@@ -622,10 +594,8 @@ Caisse des Dépôts se charge d’alimenter les comptes des salariés et en info
 
 ##### Dotations versées sur les compteurs (de toute typologie)
 
-##### Entreprises Dotations Bénéficiaires
-
 <!-- tableau id=p026-t193 pages=26 -->
-Entreprises Dotations Bénéficiaires
+- **Titre** : Entreprises Dotations Bénéficiaires
 
 |  |  | Nombre de | Montant des |  |
 | --- | --- | --- | --- | --- |
@@ -654,14 +624,11 @@ Entreprises Dotations Bénéficiaires
 Au 31 décembre 2024, 67 854 482 € de dotations ont été mobilisés par les titulaires pour venir financer des formations en complément de leurs droits CPF. Au global, le taux d’utilisation des dotations représente 24 %.
 
 <!-- p. 27 -->
-<!-- pied-page: 25 -->
 
 De 2020 à 2024, les dotations volontaires représentent 28,7 % de l’alimentation sur les compteurs et s’élèvent à 80 317 792 €. Elles ont été consommées à hauteur de 56 875 176 €14, soit un taux d’utilisation de 71 %. Les dotations correctives comptent, pour leur part, pour 65 % de l’alimentation des compteurs ce qui représente un montant de 182 067 000 €. Leur consommation sur cette même période est de 8 428 745 €, soit un taux d’utilisation de 4,6 %. Plus spécifiquement, en 2024, la consommation relative aux dotations volontaires est de 14 454 315 € tandis que celle des dotations correctives atteint seulement 2 188 782 €.
 
-##### Consommation – dotations - hors annulations
-
 <!-- tableau id=p027-t221 pages=27 -->
-Consommation – dotations - hors annulations
+- **Titre** : Consommation – dotations - hors annulations
 
 |  | Date Chargement / Date Accord Titulaire › 01-janv-25 | Date Chargement / Date Accord Titulaire › 01-janv-25 | Date Chargement / Date Accord Titulaire › 01-janv-25 | Date Chargement / Date Accord Titulaire › 01-janv-25 | Date Chargement / Date Accord Titulaire › 01-janv-25 | Date Chargement / Date Accord Titulaire › 01-janv-25 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -684,7 +651,6 @@ Le graphique ci-dessous illustre la forte mobilisation des dotations volontaires
 [^14]: 14 Les montants présentés ici s’entendent « hors annulations ».
 
 <!-- p. 28 -->
-<!-- pied-page: 26 -->
 
 <!-- tableau id=p028-t067 pages=28 -->
 | index | Intitule Certification (groupe) | Nb de formations | Nb de titulaires | Cout Pedagogique moy. | Euros Dotations Entreprises moy. |
@@ -723,7 +689,6 @@ D’autres conventions de partenariats, non financières, sont également mises 
 Au titre du CPF par exemple, l’objectif pour l’avenir est de d’accroître les co-financements, notamment par les employeurs, pour permettre la co-construction des projets de formation au service du développement des parcours professionnels et de l’adéquation des formations aux besoins en compétences. Les partenariats avec les co-financeurs constituent un levier privilégié de cette démarche, et vont s’inscrire au cœur de l’action des mois à venir, en corrélation avec le développement de nouvelles fonctionnalités sur la plateforme, facilitant les démarches de co-financements de la part des employeurs.
 
 <!-- p. 29 -->
-<!-- pied-page: 27 -->
 
 Ces partenariats ont également pour objectif d’accompagner les partenaires dans l’utilisation de SOLTéA pour en faire un véritable outil de pilotage du choix d’affectation par les employeurs du solde de la taxe d’apprentissage, autre mandat dont la Caisse des Dépôts a la charge. Il s’agit aussi de favoriser les échanges sur les évolutions potentielles de cette plateforme, mise en service en 2023, pour les prochaines campagnes de répartition de la taxe d’apprentissage. Des partenariats ont ainsi été signés avec le MEDEF en 2021, avec l’U2P en 2022 et avec la CPME et l’UIMM en 2023. Cette logique partenariale s’est poursuivie en 2024 et servira d’appui au lancement du Passeport de prévention et du Passeport de compétences à partir de 2025.
 
@@ -740,14 +705,11 @@ Les demandeurs d’emploi peuvent réaliser leur parcours d’achat de formation
 Sur ces 2,8 millions de dossiers, 161 026 dossiers ont été abondés par France Travail, pour un montant total de 277 472 223 d’euros (y compris les annulations), soit un montant moyen pris en charge par France Travail à hauteur de 1 723 euros. Sur l’année 2024, plus de 25 300 dossiers ont été abondés par France Travail.
 
 <!-- p. 30 -->
-<!-- pied-page: 28 -->
 
 ##### Volume des dossiers France Travail par statut (en cumulé depuis juillet 2021)
 
-##### Répartition des formations validées par France Travail 15
-
 <!-- tableau id=p030-t336 pages=30 -->
-Répartition des formations validées par France Travail 15
+- **Titre** : Répartition des formations validées par France Travail 15
 
 | Index | Libellé Formacode principal | Nb de formations | Cout Pedagogique moy. | Montant CPF moy. | Montant abondement FT engagé moyen |
 | --- | --- | --- | --- | --- | --- |
@@ -783,7 +745,6 @@ Les formations qui font l’objet d’un refus sont souvent celles qui figurent 
 [^16]: 16 Programme Régional de Formation
 
 <!-- p. 31 -->
-<!-- pied-page: 29 -->
 
 ##### 1.3.4. Les abondements automatisés : des abondements en lien avec les politiques de formation et d’emploi
 
@@ -808,7 +769,6 @@ L’année 2024 a été marquée par la signature ou le renouvellement de nombre
 [^17]: 17 Ces avenants peuvent concerner le même financeur.
 
 <!-- p. 32 -->
-<!-- pied-page: 30 -->
 
 Les abondements des Régions françaises Au 31 décembre 2024, quatre conseils régionaux ont des conventions actives avec la Caisse des Dépôts. Les conseils régionaux Pays de la Loire et Hauts-de-France ont renouvelé leurs conventions dès le début de l’année 2024. Les conventions avec la Bourgogne-Franche-Comté et la Guadeloupe se poursuivent pour leur part. Evolution (2023-2024) des abondements annuels nets des régions
 
@@ -831,14 +791,11 @@ Les abondements des Régions françaises Au 31 décembre 2024, quatre conseils r
 La convention financière signée en 2023 avec Pays de la Loire, qui était dédiée à la transition écologique, se poursuit en 2024 et porte ses fruits. En effet, 47 % de l'enveloppe budgétaire régionale a été consommée à fin 2024. Elle a permis le financement de 107 dossiers de formation pour un prix moyen de formation de 8 295 € abondé en moyenne à hauteur de 5 253 €. Une autre convention a été orientée vers les jeunes de moins de 26 ans et les seniors de plus de 50 ans ce qui constitue aussi un tournant dans la politique publique de cette Région qui est aujourd’hui très diversifiée. Les conventions avec les autres Régions sont plus larges et ciblent aussi les salariés (Guadeloupe). La convention avec Hauts-de-France couvre presque tout le champ des formations éligibles au CPF à l’exception des formations incluses dans le PRF (Programme Régional de Formation). La Région Bourgogne-Franche-Comté s’investit sur des formations plus longues. Les abondements des Opco et des branches professionnelles En 2024, deux branches professionnelles ont poursuivi des politiques d’abondements avec la Caisse des Dépôts : la branche « sport » en partenariat avec l’État et la branche des « Établissements d’Enseignement Privé » avec AKTO. Par ailleurs, une convention a été signée avec ATLAS.
 
 <!-- p. 33 -->
-<!-- pied-page: 31 -->
 
 Le budget annuel pour 2024 est le suivant :
 
-##### Abondements prévisionnels nets des annulations des OPCO
-
 <!-- tableau id=p033-t112 pages=33 -->
-Abondements prévisionnels nets des annulations des OPCO
+- **Titre** : Abondements prévisionnels nets des annulations des OPCO
 
 |  | Raison Sociale Financeur | Raison Sociale Financeur | Nombre de dossiers | Nombre de dossiers |  | Dont nombre de dossiers | Coût Prévisionnel TTC | Coût Prévisionnel TTC | Cout prévisionnel TTC moy. | Cout prévisionnel TTC moy. | Montant abondement engagé | Montant abondement engagé | Montant Aa prév. moy. | Montant Aa prév. moy. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -870,12 +827,10 @@ L’Opco Santé et la Branche du Secteur sanitaire, social et médico-social à 
 La DGEFP et la branche Sport ont décidé en 2023 de mettre en œuvre une politique d’abondements en droits complémentaires pour faciliter à la fois l’insertion dans les métiers en tension dans le sport, l'évolution professionnelle et le renforcement des compétences des salariés de la branche. Afin d’encadrer la mise en œuvre dans Mon Compte Formation de cette politique d’abondement, une convention a été signée en avril 2024 pour un budget alloué de 5 millions d’euros qui a fait l’objet de deux avenants. L’enveloppe a été entièrement consommée en septembre 2024.
 
 <!-- p. 34 -->
-<!-- pied-page: 32 -->
 
 Enfin, une convention d’abondements automatisés existe aussi avec l’entreprise VEOLIA. Elle était active en 2024 mais n’a donné lieu à aucune consommation.
 
 <!-- p. 35 -->
-<!-- pied-page: 33 -->
 
 ## 2. Mesures et actions de coopération pour réguler les usages et améliorer la qualité de l’offre de formation sur Mon Compte Formation
 
@@ -894,7 +849,6 @@ Les modalités d’encadrement ont été instruites par la Caisse des Dépôts a
 [^18]: 18 Indexée sur l'inflation, cette participation forfaitaire obligatoire a été revalorisée au 1er janvier 2025. Son montant est fixé à 102,23 €, comme l'indique l'arrêté du 26 décembre 2024. 19 Les permis moto A1 et A2, le permis aux voiturettes B1, les permis autorisant les titulaires de permis B à tracter des remorques plus lourdes BE. 20 Bus, transports routiers et remorques associées. 21 Voiture + remorque d’un poids supérieur à 4,25 tonnes.
 
 <!-- p. 36 -->
-<!-- pied-page: 34 -->
 
 ##### 2.1.3. L’encadrement de la sous-traitance
 
@@ -913,7 +867,6 @@ Les titulaires de compte peuvent signaler, via un formulaire accessible sur la p
 ##### 2.2.3. La régulation des offres sur Mon Compte Formation
 
 <!-- p. 37 -->
-<!-- pied-page: 35 -->
 
 La régulation des offres de formation proposées par les organismes de formation demeure un axe essentiel d’action.
 
@@ -934,7 +887,6 @@ Concernant les motifs de rejet, 12 087 (76 %) demandes ont été rejetées pour 
 [^22]: 22 Cumul chiffré depuis le 6 octobre 2022.
 
 <!-- p. 38 -->
-<!-- pied-page: 36 -->
 
 Plusieurs mesures ont été déployées en 2024 pour prendre en charge le nombre élevé de demandes reçues provenant d’un même organisme de formation ou encore d’un organisme sanctionné, ou en dette vis-à-vis de la Caisse des Dépôts.
 
@@ -973,7 +925,6 @@ Depuis le 1er septembre 2024, la Caisse des Dépôts a simplifié la procédure 
 Afin de limiter la durée du blocage des organismes de formation, un nouveau processus a été mis en place. Il consiste à permettre une activation de l’accès après une vérification de 1er niveau (notamment vérification de la non-condamnation du responsable légal, absence de procédure de contrôle en cours sur l’ancienne immatriculation…).
 
 <!-- p. 39 -->
-<!-- pied-page: 37 -->
 
 Néanmoins, la Caisse des Dépôts procède au contrôle d’éligibilité à posteriori et non plus à priori de l’organisme. Si la Caisse des Dépôts constate, in fine, que les conditions d’éligibilité ne sont pas respectées, une procédure contradictoire est ouverte et des sanctions sont prises. Le contrôle opéré est identique à celui mis en œuvre pour la vérification des conditions de référencement.
 
@@ -1006,7 +957,6 @@ Les conséquences financières de ces contrôles sont les suivantes :
 L’ensemble de ces chiffres est en baisse, conséquence des démarches vertueuses engagées par les organismes de formation pour se mettre en conformité.
 
 <!-- p. 40 -->
-<!-- pied-page: 38 -->
 
 ##### 2.3.2. Contrôles et sanctions engagés à l’égard des organismes de formation
 
@@ -1035,7 +985,6 @@ La Caisse des Dépôts poursuit son engagement pour apporter une réponse sous u
 À cela s’ajoutent les demandes de droit de communication adressées par TRACFIN. En 2024, ce sont 18 demandes qui ont été reçues et qui ont fait l’objet d’une réponse dans un délai très court.
 
 <!-- p. 41 -->
-<!-- pied-page: 39 -->
 
 Le décret applicatif du 30 décembre 2024  relatif au système d'information du Compte personnel de formation et à l'accès de la Caisse des Dépôts à diverses données, paru dans la continuité de la loi n°2022-1587 du 19 décembre 2022, prévoit de renforcer les échanges via la mise en œuvre de traitements automatisés de données, notamment entre les traitements automatisés du SI CPF, du SI Mon activité formation (dédié aux formalités administratives des organismes de formation) et des organismes de sécurité sociale et de l’administration fiscale.
 
@@ -1066,7 +1015,6 @@ La correspondance bancaire a notamment permis d’identifier l’ensemble des ba
 L’organisation d'ateliers de travail avec ces banques met en évidence l’apport élevé d’une identification d’un interlocuteur dédié auprès des banques notamment pour :
 
 <!-- p. 42 -->
-<!-- pied-page: 40 -->
 
 -accroitre la connaissance client respective des organismes de formation entre la Caisse des Dépôts et la banque ;
 
@@ -1095,7 +1043,6 @@ La sécurisation des données à caractère personnel présente également un en
 En 2024, la plateforme Mon Compte Formation a connu des avancées significatives sur le volet technique, notamment pour ce qui concerne l’optimisation des processus et l’amélioration de l’expérience utilisateur. Parmi les chantiers majeurs, la gestion électronique des documents (GED) a joué un rôle central dans la modernisation et la dématérialisation des échanges avec les usagers. La GED a été intégrée de manière transversale, permettant une meilleure traçabilité des documents, une automatisation des flux et une sécurisation accrue des échanges. Cette approche a facilité la gestion des demandes, réduit les délais de traitement et amélioré la qualité du service rendu aux usagers.
 
 <!-- p. 43 -->
-<!-- pied-page: 41 -->
 
 Ces évolutions témoignent d’une volonté de moderniser durablement la plateforme en s’appuyant sur des briques technologiques robustes et éprouvées. En 2025, cette dynamique se poursuivra en explorant de nouvelles optimisations et en renforçant encore davantage la résilience et la disponibilité des services.
 
@@ -1112,7 +1059,6 @@ Le Compte personnel de formation continue de s’adapter face à un marché du t
 L’une des priorités fortes de l’année 2024 a été de répondre aux besoins des employeurs et de lever les freins qu’ils pouvaient rencontrer en matière de co-financement des parcours de formation de leurs salariés. Sous l’impulsion des pouvoirs publics, le CPF est devenu un outil au service des besoins des entreprises et des territoires. Il reste à l'initiative du salarié mais les évolutions initiées en 2024 et qui se poursuivront en 2025 vont permettre de soutenir davantage les employeurs dans leurs actions de soutien au développement des compétences et à la formation des salariés. Depuis septembre 2020, les employeurs ou autres financeurs pouvaient déjà verser des abondements qui viennent alimenter les compteurs des salariés, via un espace dédié et sécurisé : l’Espace des employeurs et des financeurs (EDEF). Depuis septembre 2024, ils peuvent également cibler la certification pour laquelle ils souhaitent que leurs salariés se forment. Les employeurs bénéficient en outre d’une information dédiée lors de l’utilisation des fonds par le salarié. De nouveaux services seront déployés courant 2025 pour donner aux financeurs une meilleure visibilité sur l'utilisation qui est faite de ce co-financement, et se voir rembourser le cas échéant dans certaines situations spécifiques. De plus, les salariés ne pourront utiliser la dotation versée que pour la certification identifiée par l'employeur.
 
 <!-- p. 44 -->
-<!-- pied-page: 42 -->
 
 ##### 3.2.2. Le Passeport de compétences
 
@@ -1139,7 +1085,6 @@ Un simulateur a également été développé en 2024 pour faciliter l’identifi
 Enfin, 2024 a été marquée par le développement de l’espace Prévention dédié aux organismes de formation et aux employeurs, permettant d’acter sur 2025 l’ouverture du service aux organismes de formation.  Depuis le 28 avril 2025, chaque organisme de formation délivrant des formations en SST, peut à travers ses accès Net-entreprises, accéder à sa nouvelle interface pour déclarer et mettre à jour les formations SST pour l’ensemble des stagiaires qu’il forme.
 
 <!-- p. 45 -->
-<!-- pied-page: 43 -->
 
 Sur les années à venir, en cohérence avec le calendrier des ouvertures de services pour les employeurs et les travailleurs, le Passeport de prévention s’enrichira de nouvelles fonctionnalités.
 
@@ -1166,7 +1111,6 @@ Agora est la plateforme de référence d’échange et de partage de données de
 Agora repose sur le décret n° 2019-1386 du 17 décembre 2019, relatif à l'information des organismes financeurs de la formation professionnelle par les organismes de formation sur les entrées et les sorties de formation, et sur le décret n° 2017-772 du 4 mai 2017, relatif à l'organisation de l'échange de données dématérialisées portant sur la formation professionnelle, qui précise les modalités du partage des données ainsi que leur nature.
 
 <!-- p. 46 -->
-<!-- pied-page: 44 -->
 
 Ce projet d’une ampleur inédite est conçu comme un espace de partage et de circulation d’informations dédiées au suivi des parcours de formation de chaque individu, qu’il soit salarié ou demandeur d’emploi, et qu’il bénéficie ou non d’un accompagnement en conseil en évolution professionnelle. Il permet à la fois de simplifier les démarches des différents acteurs du secteur en matière de reporting, de faciliter la circulation de l’information et d’éclairer l’analyse et la conduite de la politique publique de la formation professionnelle. Agora constitue un puissant outil de pilotage et d’orientation des politiques publiques en matière de formation professionnelle et de compétences, et fait désormais référence pour le pilotage des dispositifs de formation.
 
@@ -1191,7 +1135,6 @@ La plateforme AGORA est officiellement devenue la source de données de référe
 13 nouvelles fonctionnalités ont également été développées, parmi lesquelles figurent l’identification des bénéficiaires du RSA (application de la loi Plein emploi du 18 décembre 2023), la mise en œuvre de la VAE inversée, et de nombreux enrichissements comme l’appartenance du stagiaire à un zonage géographique pour les publics cibles de la politique de la ville et des zones de revitalisation économique.
 
 <!-- p. 47 -->
-<!-- pied-page: 45 -->
 
 Ce dynamisme est également visible dans les volumes consolidés par Agora : 30 millions de dossiers de formation chargés depuis le lancement de la plateforme, dont 8 millions en 2024 ; ou encore 11,5 millions de périodes d'accompagnement en évolution professionnelle, dont 3,2 millions pour le même exercice.
 
@@ -1208,7 +1151,6 @@ L’enrichissement des données va se poursuivre, notamment par l’instruction 
 La qualité des données cont inuera à progresser, notamment sur le zonage des stagiaires en format ion (Quartier Prioritaire de la Ville, France Ruralité Revitalisation) ou encore la transmission par France Travail des périodes d’accompagnement liées aux entretiens pénibilité dans le cadre de l’achat de formation sur le Compte professionnel de prévention (C2P).
 
 <!-- p. 49 -->
-<!-- pied-page: 47 -->
 
 # CONCLUSION
 
@@ -1227,7 +1169,6 @@ Par ailleurs, la Caisse des Dépôts a mis en œuvre des mesures de régulation 
 Le Compte personnel de formation continue de s’enrichir de nouveaux services et fonctionnalités mis en lumière à l’occasion de la célébration de son dixième anniversaire. Ainsi, l’avenir du dispositif sera marqué par le développement de la co-construction des parcours de formation entre les employeurs et leurs salariés. De nouveaux services seront déployés courant 2025 pour donner aux financeurs une meilleure visibilité sur l'utilisation qui est faite de ce co-financement et pour flécher la dotation versée au salarié sur la certification identifiée par l'employeur.
 
 <!-- p. 50 -->
-<!-- pied-page: 48 -->
 
 Enfin, le dispositif du Compte personnel de formation est désormais une référence internationale dans le domaine de la formation professionnelle. La France partage cette expertise avec ses partenaires étrangers, lors de colloques ou de séminaires d’échanges de pratiques.
 
@@ -1246,7 +1187,6 @@ GED : gestion électronique des documents IBAN : international bank account numb
 UIMM :  Union des industries et métiers de la métallurgie U2P : Union des entreprises de proximité VAE : validation des acquis professionnels VMDTR : véhicules motorisés à deux ou trois roues VTC : voitures de transport avec chauffeu
 
 <!-- p. 56 -->
-<!-- pied-page: Août 2025 — Caisse des Dépôts – Politiques sociales - Impression : Imprimerie Caisse des Dépôts -->
 
 Rendez-vous sur : moncompteformation.gouv.fr of.moncompteformation.gouv.fr
 

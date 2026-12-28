@@ -153,10 +153,8 @@ La réforme du Facé se poursuit en 2023. Elle vise à répondre à des besoins 
 
 L’indicateur se décline en deux sous-indicateurs.
 
-##### Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
-
 <!-- tableau id=p010-t251 pages=10 -->
-Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
+- **Titre** : Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -365,7 +363,7 @@ L’objectif est mesuré par deux indicateurs, l’un ciblé sur la part de fils
 #### 1.1 – Résorption des départs mal alimentés (DMA)
 
 <!-- tableau id=p017-t407 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +391,7 @@ Il est prévu en 2024 une amélioration à 20 % des DMA résorbés grâce aux s
 #### 1.2 – Sécurisation des réseaux basse tension en fils nus
 
 <!-- tableau id=p018-t173 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -418,10 +416,8 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p019-t265 pages=19 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -443,10 +439,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 800 000 | 356 200 000 | 357 000 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p019-t530 pages=19 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -471,10 +465,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 20 -->
 <!-- entete-page: 20 Électrification rurale Programme n° 793 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p020-t227 pages=20 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -492,10 +484,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 357 000 000 |  | 357 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p020-t520 pages=20 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -518,10 +508,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p021-t261 pages=21 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -542,10 +530,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p022-t275 pages=22 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -561,10 +547,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 357 000 000 | 355 759 119 | 201 742 054 | 116 779 485 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p022-t620 pages=22 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -584,10 +568,8 @@ Les restes à payer au 31 décembre 2023 sont estimés à 674,28 M€ et prenne
 
 #### ACTION (50,7 %)
 
-#### 03 – Renforcement des réseaux
-
 <!-- tableau id=p023-t215 pages=23 -->
-03 – Renforcement des réseaux
+- **Titre** : 03 – Renforcement des réseaux
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -601,10 +583,8 @@ Les départs mal alimentés sont définis notamment par des valeurs de tension d
 
 Le renforcement des réseaux représente la principale mesure de l’électrification rurale.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p023-t449 pages=23 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -618,10 +598,8 @@ La dotation 2024 est en augmentation par rapport à la LFI 2023. Le besoin est e
 
 #### ACTION (8,4 %)
 
-#### 04 – Extension des réseaux
-
 <!-- tableau id=p023-t663 pages=23 -->
-04 – Extension des réseaux
+- **Titre** : 04 – Extension des réseaux
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -636,10 +614,8 @@ Les travaux relatifs à l’extension des réseaux relèvent de l’application 
 <!-- p. 24 -->
 <!-- entete-page: 24 Électrification rurale Programme n° 793 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p024-t174 pages=24 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -651,10 +627,8 @@ Les travaux relatifs à l’extension des réseaux relèvent de l’application 
 
 #### ACTION (12,6 %)
 
-#### 05 – Enfouissement et pose en façade
-
 <!-- tableau id=p024-t361 pages=24 -->
-05 – Enfouissement et pose en façade
+- **Titre** : 05 – Enfouissement et pose en façade
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -664,10 +638,8 @@ Les travaux relatifs à l’extension des réseaux relèvent de l’application 
 
 Cette action a pour objet d’aider les travaux réalisés pour des raisons esthétiques (enfouissement ou pose en façade), en complément d’autres travaux de renforcement ou d’extension. En effet, la mesure constitue avant tout un soutien à la résilience dans les zones rurales à plus forte densité de consommation d’électricité.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p024-t541 pages=24 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -684,10 +656,8 @@ Dans certains départements, le sous-programme rencontre un fort succès et perm
 
 #### ACTION (0,2 %)
 
-#### 08 – Fonctionnement
-
 <!-- tableau id=p025-t180 pages=25 -->
-08 – Fonctionnement
+- **Titre** : 08 – Fonctionnement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -699,10 +669,8 @@ Les frais de fonctionnement du CAS comprennent les frais logistiques liés aux c
 
 Les frais de fonctionnement permettent notamment de financer la conception du système d’information du CAS Facé (SI-Facé) destiné à gérer l’ensemble des crédits du CAS. Une première étape a permis en 2021 de disposer des fonctions de base de l’outil (gestion des décisions attributives de paiement et des décisions de versement). Plusieurs nouvelles versions ont permis d’apporter des améliorations de fonctionnement et de nouvelles fonctionnalités. L’outil poursuit son évolution afin d’intégrer une numérisation accrue des données.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p025-t422 pages=25 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -715,10 +683,8 @@ Les besoins pour 2024 sont conséquents pour rendre opérationnel un ensemble de
 
 #### ACTION (0,1 %)
 
-#### 09 – Déclaration d'utilité publique (Très haute tension)
-
 <!-- tableau id=p025-t647 pages=25 -->
-09 – Déclaration d'utilité publique (Très haute tension)
+- **Titre** : 09 – Déclaration d'utilité publique (Très haute tension)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -733,10 +699,8 @@ Les demandes d’aides au titre de cette action doivent être présentées par l
 <!-- p. 26 -->
 <!-- entete-page: 26 Électrification rurale Programme n° 793 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p026-t174 pages=26 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -750,10 +714,8 @@ La dotation est en diminution par rapport à la LFI 2023, en lien avec une deman
 
 #### ACTION (1,4 %)
 
-#### 10 – Intempéries
-
 <!-- tableau id=p026-t375 pages=26 -->
-10 – Intempéries
+- **Titre** : 10 – Intempéries
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -765,10 +727,8 @@ Cette action a pour objet d’aider au renforcement anticipé de départs de ré
 
 L’aide porte sur le coût relatif au rétablissement, à la mise en sécurité, au renforcement ou à l’enfouissement des portions de réseaux ayant subi des aléas climatiques ou étant en situation de grande sensibilité vis-à-vis de ces risques.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p026-t607 pages=26 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -785,10 +745,8 @@ L’enveloppe de la mesure est en diminution. Afin d’éviter l’immobilisatio
 
 #### ACTION (26,6 %)
 
-#### 11 – Sécurisation de fils nus
-
 <!-- tableau id=p027-t161 pages=27 -->
-11 – Sécurisation de fils nus
+- **Titre** : 11 – Sécurisation de fils nus
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -804,10 +762,8 @@ Sont éligibles aux aides relevant de cette action, les travaux portant sur des 
 
 Cette action constitue la seconde mesure de l’électrification rurale par son importance après le renforcement.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p027-t437 pages=27 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -851,10 +807,8 @@ Le bien-fondé des opérations à financer fait l’objet d’un examen au cas p
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p031-t265 pages=31 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -872,10 +826,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 3 000 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p031-t487 pages=31 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -896,10 +848,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 32 -->
 <!-- entete-page: 32 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p032-t227 pages=32 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -913,10 +863,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 3 000 000 |  | 3 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p032-t483 pages=32 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -936,10 +884,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p033-t261 pages=33 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -958,20 +904,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p034-t248 pages=34 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 26 495 638 | 0 | 14 398 601 | 38 456 142 | 31 180 280 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p034-t363 pages=34 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2023 | CP 2024 › CP demandés sur AE antérieures à 2024 CP PLF CP FdC et AdP | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2024 | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2024 | CP au-delà de 2026 › Estimation des CP au-delà de 2026 sur AE antérieures à 2024 |
 | --- | --- | --- | --- | --- |
@@ -983,10 +925,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 3 000 000 | 20 588 224 | 8 506 329 | 2 085 727 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p034-t590 pages=34 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -1008,10 +948,8 @@ La répartition des CP prend pour hypothèse que la consommation de CP se concen
 
 #### ACTION (16,7 %)
 
-#### 02 – Sites isolés
-
 <!-- tableau id=p035-t215 pages=35 -->
-02 – Sites isolés
+- **Titre** : 02 – Sites isolés
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1027,10 +965,8 @@ L’aide porte sur le coût de l’investissement initial, comprenant les équip
 
 La justification économique est appréciée par le comité restreint à l’électrification rurale.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t462 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1044,10 +980,8 @@ La dotation est en diminution par rapport à celle de 2023, de par une faible de
 
 #### ACTION (16,7 %)
 
-#### 03 – Installations de proximité en zone non interconnectée
-
 <!-- tableau id=p035-t675 pages=35 -->
-03 – Installations de proximité en zone non interconnectée
+- **Titre** : 03 – Installations de proximité en zone non interconnectée
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1062,10 +996,8 @@ Cette action a pour objet d’aider à la réalisation d’opérations de produc
 
 Les installations concernées ne doivent pas dépasser le seuil de puissance fixé par le décret n° 2004-46 du 6 janvier 2004 fixant le seuil mentionné à l’article L. 2224-33 du code général des collectivités territoriales (1 mégawatt en France métropolitaine et 2 mégawatts en Guadeloupe, en Guyane, en Martinique, à la Réunion et à Saint-Pierre-et-Miquelon).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t225 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1079,10 +1011,8 @@ La dotation est en diminution forte par rapport à celle de 2023. Ce sont princi
 
 #### ACTION (16,7 %)
 
-#### 04 – Maîtrise de la demande d'énergie
-
 <!-- tableau id=p036-t491 pages=36 -->
-04 – Maîtrise de la demande d'énergie
+- **Titre** : 04 – Maîtrise de la demande d'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1092,10 +1022,8 @@ La dotation est en diminution forte par rapport à celle de 2023. Ce sont princi
 
 Cette action a pour objet d’aider à la réalisation d’opérations susceptibles d’éviter ou de différer dans des conditions économiques avantageuses, le renforcement du réseau public de distribution.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t658 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1112,10 +1040,8 @@ La dotation prévue se situe à la même hauteur que celle de 2023.
 
 #### ACTION (33,3 %)
 
-#### 07 – Transition énergétique
-
 <!-- tableau id=p037-t161 pages=37 -->
-07 – Transition énergétique
+- **Titre** : 07 – Transition énergétique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1125,10 +1051,8 @@ La dotation prévue se situe à la même hauteur que celle de 2023.
 
 Cette action finance l’installation sur les réseaux en basse tension de dispositifs intelligents de gestion de la demande en puissance ou de stockage. Ces dispositifs ont pour objet d’éviter directement ou indirectement des extensions ou des renforcements de réseau de distribution d’électricité qui se révéleraient plus coûteux en vue d’assurer une qualité d’alimentation conforme à l’article 4 de l’arrêté du 24 décembre 2007.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t354 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1142,10 +1066,8 @@ Le volume de l’action est en diminution par rapport à 2023. Malgré une deman
 
 #### ACTION (16,7 %)
 
-#### 08 – Appel à projets innovants
-
 <!-- tableau id=p037-t580 pages=37 -->
-08 – Appel à projets innovants
+- **Titre** : 08 – Appel à projets innovants
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1158,10 +1080,8 @@ Cette action a pour objet d’aider à la réalisation d’opérations exception
 <!-- p. 38 -->
 <!-- entete-page: 38 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t157 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

@@ -169,10 +169,8 @@ Les recettes fiscales nettes se calculent par différence entre les recettes fis
 
 ###### Recettes fiscales de l’État
 
-###### Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’État en 2023
-
 <!-- tableau id=p012-t268 pages=12 -->
-Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’État en 2023
+- **Titre** : Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’État en 2023
 
 | Md€ | Exéc. 2022 | PLF 2023 | LFI 2023 | Révisé 2023* | LFG 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -182,9 +180,9 @@ Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’É
 | Taxe sur la valeur ajoutée nette | 100,8 | 97,4 | 94,7 | 96,3 | 96,6 | 95,2 |
 | Autres recettes fiscales | 60,3 | 62,6 | 74,3 | 67,4 | 66,3 | 65,5 |
 | Recettes fiscales nettes | 330,3 | 318,9 | 328,2 | 332,1 | 330,6 | 322,9 |
-<!-- /tableau -->
 
-Note de lecture : en cohérence avec la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes correspondent désormais à la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’État uniquement. Les remboursements et dégrèvements d’impôts locaux sont comptabilisés en dépenses. *Prévisions 2023 retenues par l’administration au moment de la présentation du projet de loi de finances pour 2024. Source : direction du budget
+- **Lecture** : en cohérence avec la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes correspondent désormais à la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’État uniquement. Les remboursements et dégrèvements d’impôts locaux sont comptabilisés en dépenses. *Prévisions 2023 retenues par l’administration au moment de la présentation du projet de loi de finances pour 2024. Source : direction du budget
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -215,10 +213,8 @@ L’évolution des recettes fiscales nettes au cours d’une année s’analyse 
 
 Le rendement de tous les grands impôts baisse. Tandis que l’IS est affecté par le ralentissement de la croissance du bénéfice fiscal en 2022, la baisse des recettes d’IR est contenue. La TVA et la TICPE pâtissent de nouveaux transferts : en particulier, l’État perd 10,5 Md€ de TVA supplémentaires dans le cadre de la suppression de la CVAE, si bien que plus de la moitié de cette taxe, dont l’évolution est corrélée au PIB, est affectée à d’autres tiers que l’État. Dès lors, ce dernier voit ses recettes fiscales baisser, alors que le PIB s’accroît en valeur (+6,4 %) et en volume (+0,9 %), situation singulière même si elle n’est pas inédite.
 
-###### Tableau n° 2 : recettes fiscales nettes de l’État (Md€)
-
 <!-- tableau id=p016-t245 pages=16 -->
-Tableau n° 2 :  recettes fiscales nettes de l’État (Md€)
+- **Titre** : Tableau n° 2 :  recettes fiscales nettes de l’État (Md€)
 
 | Md€ | Exécution 2022 | Exécution 2023 | Écart 2023-2022 |
 | --- | --- | --- | --- |
@@ -228,9 +224,9 @@ Tableau n° 2 :  recettes fiscales nettes de l’État (Md€)
 | Taxe sur la valeur ajoutée nette | 100,8 | 95,2 | -5,6 |
 | Autres recettes fiscales | 60,3 | 65,5 | 5,2 |
 | Recettes fiscales nettes | 330,3 | 322,9 | -7,4 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les autres recettes fiscales nettes croissent, essentiellement grâce au transfert de la CVAE des communes et départements à l’État.
 
@@ -355,10 +351,8 @@ UNE NETTE BAISSE DES ENCAISSEMENTS EN 2023
 
 21
 
-###### Tableau n° 3 : croissance des principaux impôts en 2023 (en Md€ sauf indication contraire)
-
 <!-- tableau id=p021-t152 pages=21 -->
-Tableau n° 3 :  croissance des principaux impôts en 2023 (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 3 :  croissance des principaux impôts en 2023 (en Md€ sauf indication contraire)
 
 |  | 2022 | 2022 |  | Évolution spontanée › Md€ | Évolution spontanée | Évolution spontanée › % | Mesures nouvelles | Mesures nouvelles | 2023 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -374,9 +368,9 @@ Tableau n° 3 :  croissance des principaux impôts en 2023 (en Md€ sauf indica
 | Dont successions |  | 15,3 |  | 1,1 |  | 7,2 % |  | -0,3 |  | 16,6 |
 | Dont contribution sur les rentes infra-marginales sur la production d’électricité | 0 |  | 0 |  | 0 % |  | 0,6 |  | 0,6 |  |
 | Total |  | 330,3 |  | -3,6 |  | -1,1 % |  | -3,7 |  | 322,9 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -411,10 +405,8 @@ Suite aux nombreux transferts de TVA depuis plusieurs années, l’État ne per�
 
 D’autres mesures de périmètre affectent également le budget de l’État. La TICPE affectée à l’AFITF croît, ce qui pèse à hauteur de 0,7 Md€ sur les recettes de l’État. Dans le cadre du bouclier tarifaire, les taxes locales de fourniture d’électricité ont été budgétisées (mesure de +1,5 Md€ en 2023 après +0,7 Md€ en 2022). La compensation de cette budgétisation s’est traduite en 2022 par un transfert de recettes de la part de l’État (-0,7 Md€) mais passe par le compte d’avance aux collectivités locales en 2023, induisant un contrecoup positif de +0,7 Md€ sur les recettes fiscales nettes en 2023.
 
-###### Tableau n° 4 : mesures de périmètre et de transfert en 2023 (Md€)
-
 <!-- tableau id=p023-t437 pages=23-24 -->
-Tableau n° 4 :  mesures de périmètre et de transfert en 2023 (Md€)
+- **Titre** : Tableau n° 4 :  mesures de périmètre et de transfert en 2023 (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -466,10 +458,8 @@ UNE NETTE BAISSE DES ENCAISSEMENTS EN 2023
 
 25
 
-###### Tableau n° 5 : mesures nouvelles dans le champ des recettes fiscales nettes en 2022 (Md€)
-
 <!-- tableau id=p025-t152 pages=25 -->
-Tableau n° 5 :  mesures nouvelles dans le champ des recettes fiscales nettes en 2022 (Md€)
+- **Titre** : Tableau n° 5 :  mesures nouvelles dans le champ des recettes fiscales nettes en 2022 (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -496,9 +486,9 @@ Tableau n° 5 :  mesures nouvelles dans le champ des recettes fiscales nettes en
 | › | IS | Effet retour sur l’IS de la suppression de la CVAE | 0,6 |
 | › | IS | Mise en conformité avec le droit européen du CIR et du CII | 0,2 |
 | Total |  |  | -6,6 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+<!-- /tableau -->
 
 Le nombre élevé de mesures, leur complexité et les interactions qu’elles impliquent entre les différentes entités publiques témoignent de l’enjeu que représente leur suivi étroit de la part de l’administration et de la nécessité de disposer, en exécution, d’un bilan détaillé de leur impact.
 
@@ -556,10 +546,8 @@ Après ces révisions pendant les débats parlementaires du PLF 2023, les prévi
 
 À cette occasion, les évaluations des grands impôts ont toutes été relevées, à l’exception de la TICPE, abaissée de -0,4 Md€ au regard des remontées comptables alors disponibles. Notamment, les prévisions d’IS ont été réhaussées de +6,0 Md€, compte-tenu d’une révision de la croissance du bénéfice fiscal entre 2021 et 2022 (+2,0 % contre une prévision de -3,0 % au moment de la confection du PLF 2023) ainsi que d’une révision de la prévision de croissance du bénéfice fiscal entre 2022 et 2023 (+14 % contre une prévision de +8,0 % en PLF 2023).
 
-###### Tableau n° 6 : prévision et exécution des recettes fiscales nettes en 2023 (Md€)
-
 <!-- tableau id=p029-t430 pages=29-30 -->
-Tableau n° 6 :  prévision et exécution des recettes fiscales nettes en 2023 (Md€)
+- **Titre** : Tableau n° 6 :  prévision et exécution des recettes fiscales nettes en 2023 (Md€)
 
 |  | PLF | LFI | LFG | Exécution |
 | --- | --- | --- | --- | --- |
@@ -626,10 +614,8 @@ Jusqu’en 2016, l’élasticité des recettes fiscales nettes au PIB était inf
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 7 : croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2023
-
 <!-- tableau id=p032-t152 pages=32 -->
-Tableau n° 7 :  croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2023
+- **Titre** : Tableau n° 7 :  croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2023
 
 |  | PLF › PIB en valeur | PLF › Élasticité | Exécution › PIB en valeur | Exécution › Élasticité |
 | --- | --- | --- | --- | --- |
@@ -644,9 +630,9 @@ Tableau n° 7 :  croissance du PIB en valeur et élasticité des recettes fiscal
 | 2021 | 8,3 % | 1,5 | 7,9 % | 2,3 |
 | › 2022 | 5,5% | 1,1 | 5,7% | 2,2 |
 | 2023 | 4,6% | 0,0 | -1,1 % | -0,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données des documents budgétaires
+- **Source** : Cour des comptes, à partir des données des documents budgétaires
+<!-- /tableau -->
 
 La moins-value de -7,7 Md€ par rapport à la prévision de LFG n’est donc pas liée à un contexte macro-économique plus dégradé qu’anticipé puisque la croissance du PIB en valeur s’est révélée très proche des prévisions retenues par le Gouvernement.
 
@@ -666,10 +652,8 @@ DES RECETTES FISCALES DE NOUVEAU ÉLOIGNÉES DES PRÉVISIONS
 
 utilisée pour les prévisions, ce qui aurait dû inciter l’administration à davantage d’ajustements en LFG.
 
-###### Tableau n° 8 : estimation des révisions en 2023 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
-
 <!-- tableau id=p033-t199 pages=33 -->
-Tableau n° 8 :  estimation des révisions en 2023 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
+- **Titre** : Tableau n° 8 :  estimation des révisions en 2023 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
 
 |  | PIB vol. | PIB val. | évolution spontanée › Total RFN | évolution spontanée › IR net | évolution spontanée › IS net | évolution spontanée › TICPE nette | évolution spontanée › TVA nette | évolution spontanée › Autres RFN | Élasticité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -680,9 +664,9 @@ Tableau n° 8 :  estimation des révisions en 2023 des hypothèses d’évolutio
 | Révisé 2023 | 1,0% | 6,8% | 1,6% | 3,3% | -10,2% | -2,7% | 4,7% | 7,3% | 0,2 |
 | LFG 2023 | 1,0% | 6,8% | 1,4% | 2,5% | -10,3% | -2,5% | 5,1% | 6,9% | 0,2 |
 | Exécution 2023 | 1,0 % | 6,4 % | -1,1% | 1,2% | -17,9% | -2,4% | 3,0% | 6,3% | -0,2 |
-<!-- /tableau -->
 
-Source : direction du budget, direction générale du Trésor et direction générale des finances publiques, Cour des comptes, à partir des données des documents budgétaires
+- **Source** : direction du budget, direction générale du Trésor et direction générale des finances publiques, Cour des comptes, à partir des données des documents budgétaires
+<!-- /tableau -->
 
 #### C - Des mesures nouvelles dont l’impact global est négatif
 
@@ -769,10 +753,8 @@ Enfin, la mise en œuvre du dispositif temporaire de plafonnement des revenus in
 
 Les transferts jouent globalement positivement, l’affectation de CVAE à l’État dans le cadre de sa suppression (plus de 5 Md€) compensant largement l’impact de la suppression de la taxe d’habitation (-2,8 Md€). La réforme de la contribution à l’audiovisuel public avait entraîné un surcroît de recettes en 2022, avec l’affectation de l’excédent de recettes du compte de concours financiers « Avances à l’audiovisuel public » vers le budget général : ce surcroît de recettes était temporaire, ce qui explique un contrecoup négatif en 2023 de l’ordre de 0,6 Md€.
 
-###### Tableau n° 9 : produit des principales autres recettes fiscales nettes
-
 <!-- tableau id=p038-t288 pages=38 -->
-Tableau n° 9 :  produit des principales autres recettes fiscales nettes
+- **Titre** : Tableau n° 9 :  produit des principales autres recettes fiscales nettes
 
 |  | 2022 | 2022 | 2023 | 2023 |  | Évolution spontanée › Md€ | Évolution spontanée | Évolution spontanée › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -790,9 +772,9 @@ Tableau n° 9 :  produit des principales autres recettes fiscales nettes
 | (hors paris sportifs) |  |  |  |  |  |  |  |  |
 | Prélèvements sur le produit des jeux dans les casinos |  | 0,9 |  | 0,9 |  | 0,1 |  | 7,7 % |
 | Total |  | 53,4 |  | 60,4 |  | 2,2 |  | 9,1 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+<!-- /tableau -->
 
 <!-- p. 39 -->
 
@@ -821,10 +803,8 @@ Par ailleurs, la multiplication des mesures sur les taxes énergétiques ainsi q
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exercice budgétaire 2022
-
 <!-- tableau id=p042-t161 pages=42 -->
-Annexe n° 1 : suivi des recommandations formulées au titre de l’exercice budgétaire 2022
+- **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exercice budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -843,31 +823,27 @@ ANNEXES
 
 ##### Annexe n° 2 : l’impôt sur le revenu
 
-###### Tableau n° 10 : prévision et exécution de l’impôt sur le revenu en 2023 (en Md€)
-
 <!-- tableau id=p043-t174 pages=43 -->
-Tableau n° 10 :   prévision et exécution de l’impôt sur le revenu en 2023 (en Md€)
+- **Titre** : Tableau n° 10 :   prévision et exécution de l’impôt sur le revenu en 2023 (en Md€)
 
 | Exéc.20 22 | PLF 2023 | LFI 2023 | LFG 2023 | Exéc. 2023 | Écart à la LFI | En % | Écart à la LFG | En % | Écart 2023/2022 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 89,0 | 86,9 | 87,3 | 90,0 | 88,6 | 1,2 | 1,4 % | -1,4 | -1,6 % | -0,4 | -0,4 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 11 : décomposition de l’évolution de l’impôt sur le revenu en 2023 en prévision et en exécution (Md€)
-
 <!-- tableau id=p043-t296 pages=43 -->
-Tableau n° 11 :   décomposition de l’évolution de l’impôt sur le revenu en 2023 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 11 :   décomposition de l’évolution de l’impôt sur le revenu en 2023 en prévision et en exécution (Md€)
 
 | IR | 2022 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2023 | 87,4 | 3,0 | -3,0 | -3,0 | 0 | 87,3 |
 | Exécution | 89,0 | 1,1 | -1,5 | -1,5 | 0 | 88,6 |
 | Écart | 1,6 | -1,9 | \+1,5 | \+1,5 | 0 | \+1,3 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Tel que prévu en LFI 2023, le rendement de l’impôt sur le revenu devait rester stable entre 2022 et 2023. Cette évolution reposait sur une croissance spontanée modérée de l’IR net, de +2,0 Md€ soit +2,3 %, inférieure à l’évolution de la masse salariale en 2023 (+5,0 % prévue en RESF 2023, page 56). Le Gouvernement anticipait en effet une forte hausse des remboursements de prélèvement à la source 2022 du fait d’une revalorisation importante du barème, de +5,4 %.
 
@@ -904,10 +880,8 @@ ANNEXES
 
 Au total, les principales mesures nouvelles sont donc les suivantes :
 
-###### Tableau n° 12 : mesures nouvelles relatives à l’IR net en 2023 (Md€)
-
 <!-- tableau id=p045-t172 pages=45 -->
-Tableau n° 12 :   mesures nouvelles relatives à l’IR net en 2023 (Md€)
+- **Titre** : Tableau n° 12 :   mesures nouvelles relatives à l’IR net en 2023 (Md€)
 
 | Mesures |  | Montant |
 | --- | --- | --- |
@@ -920,9 +894,9 @@ Tableau n° 12 :   mesures nouvelles relatives à l’IR net en 2023 (Md€)
 | Effet sur l’IR du relèvement de la valeur faciale des titres restaurants | -0,1 |  |
 | Demi-part veuves anciens combattants après 60 ans |  | -0,1 |
 | Total |  | -1,5 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+<!-- /tableau -->
 
 ###### Graphique n° 10 : recettes budgétaires d’IR depuis 2007 (Md€)
 
@@ -967,31 +941,27 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ##### Annexe n° 3 : l’impôt sur les sociétés
 
-###### Tableau n° 13 : prévision et exécution de l’impôt sur les sociétés en 2023 (en Md€)
-
 <!-- tableau id=p046-t174 pages=46 -->
-Tableau n° 13 :   prévision et exécution de l’impôt sur les sociétés en 2023 (en Md€)
+- **Titre** : Tableau n° 13 :   prévision et exécution de l’impôt sur les sociétés en 2023 (en Md€)
 
 | Exéc.20 22 | PLF 2023 | LFI 2023 | LFG 2023 | Exéc. 2023 | Écart à la LFI | En % | Écart à la LFG | En % | Écart 2023/2022 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 62,1 | 55,2 | 55,3 | 61,3 | 56,8 | 1,6 | 2,8 % | -4,4 | -7,3% | -5,3 | -8,5% |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 14 : décomposition de l’évolution de l’impôt sur les sociétés en 2023 en prévision et en exécution (Md€)
-
 <!-- tableau id=p046-t299 pages=46 -->
-Tableau n° 14 :   décomposition de l’évolution de l’impôt sur les sociétés en 2023 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 14 :   décomposition de l’évolution de l’impôt sur les sociétés en 2023 en prévision et en exécution (Md€)
 
 | IS | 2022 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2023 | 59,0 | -9,6 | 5,9 | 5,9 | 0 | 55,3 |
 | Exécution | 62,1 | -11,1 | 5,8 | 5,8 | 0 | 56,8 |
 | Écart | 3,2 | -1,5 | \+0,1 | \+0,1 | 0 | \+1,5 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 La LFI pour 2023 anticipait une baisse de 3,7 Md€ des recettes de l’impôt sur les sociétés par rapport à l’évaluation de LFR II pour 2022. L’évolution du bénéfice fiscal, en PLF 2023, était prévue à -3,0 % en 2022 et +8,0 % en 2023. Les prévisions ont été légèrement réhaussées en cours de débat parlementaire (+0,03 Md€) d’une part pour tenir compte de la mise en place d’une contribution temporaire de solidarité applicable aux entreprises du secteur du pétrole, du charbon, du raffinage et du gaz (+0,2 Md€) et d’autre part du relèvement du plafond des bénéfices imposables taxables aux taux réduits d’impôt sur les sociétés (- 0,17 Md€).
 
@@ -1009,10 +979,8 @@ fiscal de -3,0 %, il était finalement estimé qu’il avait crû de +2,0 %. Mal
 
 En exécution, l’IS 2023 est en moins-value de 4,4 Md€ par rapport aux prévisions de LFG (mais en plus-value de +1,6 Md€ par rapport aux prévisions de LFI). Cet écart est principalement imputable à des ajustements massifs à la baisse en fin d’année 2023, ce qui suggère que l’évolution du bénéfice fiscal entre 2022 et 2023 serait négative ou faiblement positive, alors que le Gouvernement anticipait en LFG, au regard des données conjoncturelles, une croissance des résultats soumis à l’IS de +14 % entre 2022 et 2023. L’évolution réelle de l’assiette de l’IS ne sera cependant connue définitivement qu’à l’été 2024, lors de la liquidation définitive du solde par les entreprises.
 
-###### Tableau n° 15 : mesures nouvelles à l’impôt sur les sociétés (Md€)
-
 <!-- tableau id=p047-t371 pages=47 -->
-Tableau n° 15 :   mesures nouvelles à l’impôt sur les sociétés (Md€)
+- **Titre** : Tableau n° 15 :   mesures nouvelles à l’impôt sur les sociétés (Md€)
 
 | Mesure nouvelle |  | Montant |
 | --- | --- | --- |
@@ -1024,9 +992,9 @@ Tableau n° 15 :   mesures nouvelles à l’impôt sur les sociétés (Md€)
 | Effet retour IS de la suppression de la CVAE |  | 0,6 |
 | Mise en conformité avec le droit européen du CIR et du CII | 0,2 |  |
 | Total |  | \+5,8 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+<!-- /tableau -->
 
 L’impôt sur les sociétés
 
@@ -1087,31 +1055,27 @@ ANNEXES
 
 ##### Annexe n° 4 : la TICPE
 
-###### Tableau n° 16 : prévision et exécution de la TICPE en 2023 (en Md€)
-
 <!-- tableau id=p049-t174 pages=49 -->
-Tableau n° 16 :   prévision et exécution de la TICPE en 2023 (en Md€)
+- **Titre** : Tableau n° 16 :   prévision et exécution de la TICPE en 2023 (en Md€)
 
 | Exéc.2 022 | PLF 2023 | LFI 2023 | LFG 2023 | Exéc. 2023 | Écart à la LFI | En % | Écart à la LFG | En % | Écart 2023/2022 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 18,0 | 16,8 | 16,6 | 16,4 | 16,8 | 0,2 | 1,2 % | 0,4 | 2,2% | -1,2 | -6,6 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 17 : décomposition de l’évolution de la TICPE en 2023 en prévision et en exécution (Md€)
-
 <!-- tableau id=p049-t296 pages=49 -->
-Tableau n° 17 :   décomposition de l’évolution de la TICPE en 2023 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 17 :   décomposition de l’évolution de la TICPE en 2023 en prévision et en exécution (Md€)
 
 | TICPE | 2022 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2023 | 18,0 | -0,2 | -1,1 | 0 | -1,1 | 16,6 |
 | Exécution | 18,0 | -0,4 | - 0,7 | 0 | -0,7 | 16,8 |
 | Écart | 0 | -0,2 | \+0,3 | 0 | \+0,3 | \+0,2 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Selon la LFI 2023, la TICPE devait diminuer de 1,3 Md€ pour la part État et de -0,1 Md€ pour la TICPE brute au sens de la comptabilité nationale pour toutes les administrations publiques, sous l’effet cumulé :
 
@@ -1128,10 +1092,8 @@ Au final en exécution, l’évolution spontanée in fine constatée est un peu 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 18 : mesures nouvelles et de transfert de TICPE en 2023 (Md€)
-
 <!-- tableau id=p050-t138 pages=50 -->
-Tableau n° 18 :   mesures nouvelles et de transfert de TICPE en 2023 (Md€)
+- **Titre** : Tableau n° 18 :   mesures nouvelles et de transfert de TICPE en 2023 (Md€)
 
 |  | Mesure | Montant |
 | --- | --- | --- |
@@ -1139,9 +1101,9 @@ Tableau n° 18 :   mesures nouvelles et de transfert de TICPE en 2023 (Md€)
 |  | Transferts de TICPE aux collectivités locales | -0,4 |
 | › Transferts | Transferts fictifs de TICPE aux affectataires | 0,3 |
 |  | Total | -0,7 |
-<!-- /tableau -->
 
-Note de lecture : une partie des transferts ne reposent pas sur des fractions mais sont figés en niveau, si bien que cela conduit à obtenir des évolutions spontanées différentes entre les sous-secteurs de comptabilité nationale et décorrélées des évolutions macroéconomiques. Les « transferts fictifs » sont donc des mesures « conventionnelles » qui ne constituent en aucun cas des transferts mais permettent d’égaliser les évolutions spontanées et de les rendre cohérentes avec les indicateurs économiques. Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+- **Lecture** : une partie des transferts ne reposent pas sur des fractions mais sont figés en niveau, si bien que cela conduit à obtenir des évolutions spontanées différentes entre les sous-secteurs de comptabilité nationale et décorrélées des évolutions macroéconomiques. Les « transferts fictifs » sont donc des mesures « conventionnelles » qui ne constituent en aucun cas des transferts mais permettent d’égaliser les évolutions spontanées et de les rendre cohérentes avec les indicateurs économiques. Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+<!-- /tableau -->
 
 ###### Graphique n° 12 : part État de la TICPE- Recettes budgétaires depuis 2008 (Md€)
 
@@ -1189,31 +1151,27 @@ ANNEXES
 
 ##### Annexe n° 5 : la TVA
 
-###### Tableau n° 19 : prévision et exécution de la TVA en 2023 (Md€)
-
 <!-- tableau id=p051-t203 pages=51 -->
-Tableau n° 19 :  prévision et exécution de la TVA en 2023 (Md€)
+- **Titre** : Tableau n° 19 :  prévision et exécution de la TVA en 2023 (Md€)
 
 | Exéc. 2022 | PLF 2023 | LFI 2023 | LFG 2023 | Exéc. 2023 | Écart à la LFI | En % | Écart à la LFG | En % | Écart 2023/ 2022 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100,8 | 97,4 | 94,7 | 96,6 | 95,2 | 0,5 | 0,5 % | -1,4 | -1,5 % | —5,6 | -5,6 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 20 : décomposition de l’évolution de la TVA en 2023 en prévision et en exécution (Md€)
-
 <!-- tableau id=p051-t356 pages=51 -->
-Tableau n° 20 :  décomposition de l’évolution de la TVA en 2023 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 20 :  décomposition de l’évolution de la TVA en 2023 en prévision et en exécution (Md€)
 
 | TVA | 2022 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2023 | 100,6 | 4,7 | -10, 6 | -0,3 | -10,4 | 98,4 |
 | Exécution | 100,8 | 3,0 | -8,7 | -0,3 | -8,4 | 95,2 |
 | Écart | 0,2 | -1,7 | \+1,9 | 0 | \+1,9 | 0,8 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 La LFI 2023 prévoyait une baisse des recettes de TVA nette affectée à l’État de - 7,0 Md€ par rapport à la prévision de LFR II pour 2022, principalement liée :
 
@@ -1234,10 +1192,8 @@ Si elles bénéficient encore de l’inflation (+4,9 % - après +5,2 %), cette d
 
 L’investissement en volume est affecté par la remontée des taux d’intérêt tandis que la consommation des ménages a pâti de la hausse des prix. La structure de la consommation et de l’investissement varie peu cependant entre 2022 et 2023 si bien que les « effets de structure » sont limités en 2023.
 
-###### Tableau n° 21 : mesures nouvelles et de transfert relatives à la TVA en 2023
-
 <!-- tableau id=p052-t335 pages=52 -->
-Tableau n° 21 :  mesures nouvelles et de transfert relatives à la TVA en 2023
+- **Titre** : Tableau n° 21 :  mesures nouvelles et de transfert relatives à la TVA en 2023
 
 | Mesure | Montant |
 | --- | --- |
@@ -1249,23 +1205,21 @@ Tableau n° 21 :  mesures nouvelles et de transfert relatives à la TVA en 2023
 | Effet sur la TVA du bouclier tarifaire | -0,2 |
 | Transferts fictifs de TVA aux administrations publiques locales et aux administrations de sécurité sociale | 1,2 |
 | Total | -8,7 |
+
+- **Lecture** : une partie des transferts ne reposent pas sur des fractions mais sont figés en niveau, si bien que cela conduit à obtenir des évolutions spontanées différentes entre les sous-secteurs de comptabilité nationale et décorrélées des évolutions macroéconomiques. Les « transferts fictifs » sont donc des mesures « conventionnelles » qui ne constituent en aucun cas des transferts mais permettent d’égaliser les évolutions spontanées et de les rendre cohérentes avec les indicateurs économiques. Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
 <!-- /tableau -->
 
-Note de lecture : une partie des transferts ne reposent pas sur des fractions mais sont figés en niveau, si bien que cela conduit à obtenir des évolutions spontanées différentes entre les sous-secteurs de comptabilité nationale et décorrélées des évolutions macroéconomiques. Les « transferts fictifs » sont donc des mesures « conventionnelles » qui ne constituent en aucun cas des transferts mais permettent d’égaliser les évolutions spontanées et de les rendre cohérentes avec les indicateurs économiques. Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
-
-###### Tableau n° 22 : sous-jacents à la TVA
-
 <!-- tableau id=p052-t649 pages=52 -->
-Tableau n° 22 :  sous-jacents à la TVA
+- **Titre** : Tableau n° 22 :  sous-jacents à la TVA
 
 |  | LFI 2023 | Exécution 2023 |
 | --- | --- | --- |
 | Croissance spontanée des recettes de TVA | \+ 4,9% | \+5,8% |
 | › dont croissance des emplois taxables hors effets de structure | \+4,9 % | \+5,8 % |
 | › Effets de structure | 0 % | 0 % |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 53 -->
 
@@ -1313,31 +1267,27 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ##### Annexe n° 6 : les autres recettes fiscales
 
-###### Tableau n° 23 : prévision et exécution des autres recettes fiscales en 2023
-
 <!-- tableau id=p054-t174 pages=54 -->
-Tableau n° 23 :  prévision et exécution des autres recettes fiscales en 2023
+- **Titre** : Tableau n° 23 :  prévision et exécution des autres recettes fiscales en 2023
 
 | Exéc. 2022 | PLF 2023 | LFI 2023 | LFG 2023 | Exéc. 2023 | Écart à la LFI | En % | Écart à la LFG | En % | Écart 2023/2022 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 53,4 | 58,0 | 69,4 | 62,8 | 60,4 | -9,4 | -13,4% | -1,3 | -2,1 % | 7,0 | 13,2 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 24 : décomposition de l’évolution des autres recettes fiscales nettes en 2023, en prévision et en exécution (Md€)
-
 <!-- tableau id=p054-t324 pages=54 -->
-Tableau n° 24 :  décomposition de l’évolution des autres recettes fiscales nettes en 2023, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 24 :  décomposition de l’évolution des autres recettes fiscales nettes en 2023, en prévision et en exécution (Md€)
 
 | Autres RFN | 2022 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2023 | 57,9 | 1,0 | 14,9 | 3,8 | 11,0 | 74,3 |
 | Exécution | 60,3 | 3,8 | 1,4 | -10,6 | 12,0 | 60,4 |
 | Écart | 2,4 | -1,9 | -9,8 | -10,7 | \+1,0 | -9,3 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Les autres recettes fiscales devaient s’élever en 2023 à 74,3 Md€ selon la prévision de la LFI 2023. Leur évolution spontanée s’établissait à +2,7 %, portée par la progression du prélèvement de solidarité et des recettes de taxe sur les transactions financières.
 
@@ -1374,10 +1324,8 @@ Un seul nouveau contentieux de série a été identifié en 2023 mais les enjeux
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 25 : mesures nouvelles autres RFN (Md€)
-
 <!-- tableau id=p056-t185 pages=56 -->
-Tableau n° 25 :  mesures nouvelles autres RFN (Md€)
+- **Titre** : Tableau n° 25 :  mesures nouvelles autres RFN (Md€)
 
 | Mesure nouvelle |  | LFI 2023 |
 | --- | --- | --- |
@@ -1390,9 +1338,9 @@ Tableau n° 25 :  mesures nouvelles autres RFN (Md€)
 | Contentieux |  | 0,2 |
 | Autres |  | 0,5 |
 | Total |  | 1,4 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+<!-- /tableau -->
 
 L’évolution spontanée constatée s’établit à +6,3 % contre +2,7 % en LFI 2023 et +7,5 % en LFG. Cette évolution spontanée positive est portée par la progression du prélèvement de solidarité (+7,2 % en spontané pour les recettes brutes), des retenues à la source sur les revenus distribués (+23,2 %) ainsi que des droits de donation (+27,9 %) et de succession (+10,7 %). La taxe générale sur les activités polluante croît nettement (+0,6 Md€) en raison d’une recette exceptionnelle enregistrée au titre de la taxe incitative relative à l’utilisation de l’énergie renouvelable dans les transports (TIRUERT).
 
@@ -1409,7 +1357,7 @@ ANNEXES
 ###### Tableau n° 26 : principales autres recettes fiscales (en Md€ sauf indication contraire)
 
 <!-- tableau id=p057-t150 pages=57 -->
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+- **Titre** : Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
 
 | Libellé | 2022 | 2022 | 2023 | 2023 |  | Évolution spontanée › En Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1426,23 +1374,21 @@ Source : ministère de l’économie, des finances et de la souveraineté indust
 | (hors paris sportifs) |  |  |  |  |  |  |  |  |
 | Prélèvements sur le produit des jeux dans les casinos |  | 0,9 |  | 0,9 |  | 0,1 |  | 7,7 % |
 | Total |  | 53,4 |  | 60,4 |  | 4,9 |  | 9,1 % |
+
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
 <!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
-
-###### Tableau n° 27 : autres recettes fiscales nettes (en Md€ sauf indication contraire)
-
 <!-- tableau id=p057-t543 pages=57 -->
-Tableau n° 27 :  autres recettes fiscales nettes (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 27 :  autres recettes fiscales nettes (en Md€ sauf indication contraire)
 
 |  | 2022 | 2022 | 2023 | 2023 |  | Évolution › Md€ | Évolution | Évolution › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres recettes fiscales brutes (1) |  | 67,8 |  | 73,9 |  | 6,1 |  | 9,0 % |
 | Remboursements et dégrèvement des autres impôts d'État (2) | 7,5 |  | 8,4 |  | 1,0 |  | 12,8 % |  |
 | Autres recettes fiscales nettes = (1) - (2) - (3) |  | 60,3 |  | 65,5 |  | 5,2 |  | 8,6 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique Note bene : les remboursements et dégrèvements d’impôts d’État excluent les remboursements et dégrèvements sur la TVA, l’IR, l’IS et la TICPE.
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique Note bene : les remboursements et dégrèvements d’impôts d’État excluent les remboursements et dégrèvements sur la TVA, l’IR, l’IS et la TICPE.
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->

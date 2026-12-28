@@ -232,7 +232,7 @@ Le pilotage de la masse salariale représente le principal enjeu de la mission, 
 En 2013, l’exécution des dépenses de la mission GFPRH est restée contenue dans l’enveloppe prévue en LFI, tant en AE qu’en CP. La consommation de crédits de paiement s’est élevée à 11 395,6 M€, pour une ouverture de crédits en LFI de 11 624,6 M€ et un total de crédits disponibles de 11 518,9 M€. La mission a fait l’objet de plusieurs vagues d’annulations de crédits, portant sur le titre 2 comme le hors titre 2, pour un montant total de 281 M€ en CP (dont 143,6 M€ sur le titre 2 et 137,4 M€ sur le hors titre 2).
 
 <!-- tableau id=p011-t409 pages=11 -->
-Aperçu général de l’exécution 2013  sur l’ensemble de la mission
+- **Titre** : Aperçu général de l’exécution 2013  sur l’ensemble de la mission
 
 | (M€) | AE | CP |
 | --- | --- | --- |
@@ -246,9 +246,9 @@ Aperçu général de l’exécution 2013  sur l’ensemble de la mission
 | Fonds de concours et att. produits | 39,2 | 39,2 |
 | Total des crédits disponibles | 11 627,7 | 11 518,9 |
 | Crédits consommés | 11 338,7 | 11 395,6 |
-<!-- /tableau -->
 
-Source : secrétariat des ministères économique et financier.
+- **Source** : secrétariat des ministères économique et financier.
+<!-- /tableau -->
 
 Tous les programmes de la mission ont respecté les crédits de la LFI, à l’exception du programme 302. Ce dernier a dépassé l’enveloppe initiale tant en AE (+ 4,4 M€) qu’en CP (+ 0,5 M€).
 
@@ -260,7 +260,7 @@ Tous les programmes de la mission ont respecté les crédits de la LFI, à l’e
 A périmètre constant7, la consommation totale des crédits de la mission a été inférieure, en 2013, à celle de l’année 2012 (- 1,1 % en AE et – 0,7 % en CP). Les dépenses de titre 2 ont augmenté entre 2012 et 2013 (+ 0,8 %), tandis que les autres dépenses ont diminué sensiblement (- 6,9 % en AE et – 5,5 % en CP). Au sein de la mission, deux programmes se distinguent par une évolution de leurs dépenses différentes de celles des autres programmes : le programme 302 dont la consommation de crédits augmente tant en AE qu’en CP par rapport à 2012 (respectivement +0,78 % et +0,73 %) et le programme 218 dont la consommation de CP en 2013 est supérieure à 2012 (+ 1,11 % en CP).
 
 <!-- tableau id=p012-t348 pages=12 -->
-Comparaison entre les exécutions 2012 et 2013 à périmètre constant
+- **Titre** : Comparaison entre les exécutions 2012 et 2013 à périmètre constant
 
 | en M€ | LFI 2012 | Exéc. 2012 | LFI 2013 | Exéc. 2013 | Exé.2013 /LFI 2013 | Exé.2013/ exé. 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -274,9 +274,9 @@ Comparaison entre les exécutions 2012 et 2013 à périmètre constant
 | Hors | 2 863 | 2 811 | 2 716 | 2 656 |  |  |
 | titre 2 |  |  |  |  | -2,2 % | -5,5 % |
 | Total | 11 551 | 11 481 | 11 625 | 11 396 | -2,0 % | -0,7 % |
-<!-- /tableau -->
 
-Source : secrétariat des ministères économique et financier.
+- **Source** : secrétariat des ministères économique et financier.
+<!-- /tableau -->
 
 #### B - Une programmation marquée par des difficultés persistantes
 
@@ -303,7 +303,7 @@ Alors qu’en 2012 le nombre prévisionnel de départs à la retraite au niveau 
 <!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t189 pages=14 -->
-Prévisions de départs à la retraite pour la mission GFPRH
+- **Titre** : Prévisions de départs à la retraite pour la mission GFPRH
 
 | (ETP) › PROG | 2012 › PLF | 2012 › Exécution | 2012 › Exe/PLF | 2013 › PLF | 2013 › Exécution | 2013 › Exe /PLF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -312,9 +312,9 @@ Prévisions de départs à la retraite pour la mission GFPRH
 | 218 | 177 | 167 | -5,6 % | 197 | 199 | 1,0 % |
 | 22111 | 6 | 11 | 83,3 % | 16 | 10 | -37,5 % |
 | TOTAL | 4 483 | 4 108 | -8,4 % | 3 873 | 4 419 | 14,1 % |
-<!-- /tableau -->
 
-Source : secrétariat des ministères économique et financier
+- **Source** : secrétariat des ministères économique et financier
+<!-- /tableau -->
 
 Ce constat d’ensemble masque néanmoins de fortes divergences selon les programmes, avec en particulier une forte sous-évaluation du nombre de départs à la retraite à la DGFIP et à l’inverse, une évaluation trop élevée à la DGDDI.
 
@@ -332,7 +332,7 @@ Sans méconnaître que l’estimation précise des flux de départs, qui repose 
 Départs à la retraite : prévisions et réalisations
 
 <!-- tableau id=p015-t372 pages=15 -->
-pour les programmes 156 et 302
+- **Titre** : pour les programmes 156 et 302
 
 | Prog. | (en ETP) | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -342,9 +342,9 @@ pour les programmes 156 et 302
 | › | Départs en retraite prévus (PAP) | 651 | 616 | 603 | 600 | 600 | 660 |
 | › 302 | Départs en retraite réalisés | 684 | 598 | 605 | 676 | 512 | 492 |
 |  | Réalisation/prév | 5,1% | -2,9% | 0,3% | 12,7% | -14,8% | -25,5% |
-<!-- /tableau -->
 
-Source : PAP et RAP
+- **Source** : PAP et RAP
+<!-- /tableau -->
 
 ##### 3 - Un risque sur l’exécution du titre 2 de la DGDDI, identifié par le CBCM dès le début de l’année 2013
 
@@ -373,16 +373,16 @@ Contrairement aux deux années précédentes, la mission n’a pas eu besoin, en
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 17 -->
 
 <!-- tableau id=p017-t192 pages=17 -->
-Prévisions et exécution du titre 2 de la mission GFPRH15
+- **Titre** : Prévisions et exécution du titre 2 de la mission GFPRH15
 
 | (CP en M€) | LFI 2012 | Exec. 2012 | Exe/LFI | LFI 2013 | Exec. 2013 | Exe/LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | CAS Pensions | 2564,4 | 2529,8 | -1,3 % | 2773,3 | 2625,7 | -5,3 % |
 | Hors CAS | 6122,1 | 6139,3 | 0,3 % | 6134,7 | 6113,3 | -0,3 % |
 | Total titre 2 | 8686,4 | 8669,1 | -0,2 % | 8908,1 | 8739,1 | -1,9 % |
-<!-- /tableau -->
 
-Source : secrétariat des ministères économique et financier
+- **Source** : secrétariat des ministères économique et financier
+<!-- /tableau -->
 
 Une partie de la sous-exécution des crédits de titre 2 s’explique par l’annulation intervenue à hauteur de 82,1 M€ à la suite de l’abattement technique exceptionnel de 30 points du taux de contribution des personnels civils au CAS Pensions réalisé au mois de décembre 2013 (loi du 29 décembre 2013 de finances rectificatives pour 2013), qui n’a pas été utilisée pour financer des dépenses hors titre 2. Pour le reste, elle reflète une surévaluation de la contribution au CAS Pensions (65,5 M€), principalement constatée sur le programme 156, et un excédent d’exécution sur le titre 2 hors CAS Pensions (21,4 M€). Ces « excédents » de crédits ont fait l’objet d’une annulation à hauteur de 61,5 M€ par décret du 23 décembre 2013 portant annulation de crédits.
 
@@ -392,7 +392,7 @@ Une partie de la sous-exécution des crédits de titre 2 s’explique par l’an
 <!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t185 pages=18 -->
-Exécution 2013 du titre 2
+- **Titre** : Exécution 2013 du titre 2
 
 | CP en M€ | + | Prog 156 | Prog 221 | Prog 218 | Prog 302 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -412,9 +412,9 @@ Exécution 2013 du titre 2
 | Ecarts en | de l'exéc. du titre 2 | -2 % | -3 % | -2 % | 0,3 % | -2 % |
 | % par rapport à la LFI | de l'exéc. du CAS | -6 % | -8 % | -2 % | -2 % | -5 % |
 |  | de l'exéc. du hors CAS | -0,5 % | -2 % | -2 % | 1 % | -0,3 % |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères économiques et financiers.
+- **Source** : secrétariat général des ministères économiques et financiers.
+<!-- /tableau -->
 
 Le respect de l’autorisation budgétaire initiale masque néanmoins un dépassement des crédits de titre 2 inscrits en LFI pour le programme 302 (voir infra), en raison notamment du nombre sensiblement moins élevé que prévu de départs à la retraite. A l’inverse, l’exécution des crédits de titre 2 des autres programmes (156, 221 et 218) a été inférieure à la programmation en LFI, s’agissant tant des besoins de financement hors CAS Pensions que des contributions au CAS Pensions.
 
@@ -433,10 +433,8 @@ Des annulations sont intervenues sur le hors titre 2, en LFR pour 2013, à haute
 
 Les gestionnaires soulignent la forte contrainte exercée en 2013 sur les dépenses hors titre 2 en cours d’exécution, compte tenu des gels complémentaires intervenus en début d’année, d’autant plus que les crédits inscrits en LFI 2013 étaient eux-mêmes en retrait, à périmètre constant, de 1,6 % en AE et de 5,1 % en CP par rapport à la LFI 2012.
 
-###### Création et emplois de la réserve de précaution hors titre 2
-
 <!-- tableau id=p019-t530 pages=19 -->
-Création et emplois de la réserve de précaution hors titre 2
+- **Titre** : Création et emplois de la réserve de précaution hors titre 2
 
 |  | (en M€) | AE | CP |
 | --- | --- | --- | --- |
@@ -447,9 +445,9 @@ Création et emplois de la réserve de précaution hors titre 2
 |  | LFR du 30/12/2013 | 135 | 137 |
 |  | Réserve résiduelle | -36 | -32 |
 |  | % des gels n'ayant pas servi à la gestion infra-annuelle de la mission | 60,0 % | 60,2 % |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 [^17]: 17 Décret du 9 décembre 2013 portant virement de crédits au profit du programme 302.
 
@@ -465,7 +463,7 @@ Source : secrétariat général
 Le plafond d’emplois fixé à la mission au sein du plafond d’emplois ministériel18 est, comme les années précédentes, respecté (134 397 ETPT19 en exécution, contre 137 239 ETPT en LFI 2013). L’exécution est depuis plusieurs années inférieure de 1 à 2 % au plafond de sorte que celui-ci ne constitue pas une réelle contrainte pour contenir le titre 2, contrairement à la norme de dépense et dans une moindre mesure au schéma d’emplois (qui détermine un objectif de réduction d’emplois en ETP alors que le plafond d’emplois définit une enveloppe maximale de crédits de personnel et se mesure en ETPT).
 
 <!-- tableau id=p020-t407 pages=20 -->
-Exécution du plafond d’emplois en 2013
+- **Titre** : Exécution du plafond d’emplois en 2013
 
 | (ETPT) | Autorisé | Exécuté | Ecart | Ecart en % |
 | --- | --- | --- | --- | --- |
@@ -474,9 +472,9 @@ Exécution du plafond d’emplois en 2013
 | programme 218 | 4 939 | 4 904 | 35 | -0,7 % |
 | programme 302 | 16 870 | 16 775 | 95 | -0,6 % |
 | Total | 137 239 | 134 397 | 2 842 | -2,1 % |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 En 2013, l’exécution est inférieure à la quote-part de la mission dans le plafond d’emplois ministériel à hauteur de 2,1 %, soit une sous-exécution supérieure à celle constatée en 2011 et 2012 (respectivement 1,5 % et 1,7 %). La DGFIP a apporté la plus forte contribution à la sous-exécution du plafond, compte tenu de son poids budgétaire dans la mission et du respect de ses objectifs de réduction d’emplois. A l’inverse, les programmes 302 et 218 ont vu, en 2013, leur consommation de jours de travail se rapprocher sensiblement du plafond autorisé, l’écart se réduisant dans les deux cas fortement par rapport aux exercices précédents. Pour ces deux programmes, cette situation s’explique par le non-respect du schéma d’emplois. Elle est plus particulièrement préoccupante dans le cas du programme 302 (voir infra).
 
@@ -486,7 +484,7 @@ En 2013, l’exécution est inférieure à la quote-part de la mission dans le p
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
 <!-- tableau id=p021-t215 pages=21 -->
-Plafond d'emploi, écart relatif au nombre d'ETPT autorisé
+- **Titre** : Plafond d'emploi, écart relatif au nombre d'ETPT autorisé
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -495,9 +493,9 @@ Plafond d'emploi, écart relatif au nombre d'ETPT autorisé
 | ›› programme 218 | -1,17 % | -1,65 % | -0,71 % |
 | ›› programme 302 | -1,61 % | -1,51 % | -0,56 % |
 | Total | -1,51 % | -1,74 % | -2,07 % |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 ##### 2 - Des difficultés à respecter les objectifs de réductions d’emplois
 
@@ -506,7 +504,7 @@ Si l’on s’en tient aux objectifs de réductions d’emplois fixés par la LF
 Prévision et réalisation du schéma d’emplois
 
 <!-- tableau id=p021-t473 pages=21 -->
-de la mission en 2013 (ETP)
+- **Titre** : de la mission en 2013 (ETP)
 
 | Programme | Réductions d'emplois LFI | Réductions d'emplois révisées | Réductions d'emplois réalisées |
 | --- | --- | --- | --- |
@@ -515,9 +513,9 @@ de la mission en 2013 (ETP)
 | 218 | -102 | -102 | -82,8 |
 | 302 | -61 | -144 | -109,0 |
 | TOTAL | -2 198 | -2 281 | -2 222,6 |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -546,10 +544,8 @@ Les programmes 218 et 221 n’ont pas respecté le nombre de réductions d’emp
 
 Les réductions d’emplois réalisées ont été inférieures de 19 ETP par rapport aux prévisions pour le programme 218, alors même que les départs ont été plus importants que prévus (+ 44 ETP). Les objectifs de réductions d’emplois de ce programme sont sous-exécutés depuis trois exercices. En 2012, le nombre de membres de cabinets ministériels a été plus important que prévu. En 2013, les facteurs d’explication sont plus divers et tiennent à des aléas de gestion inhérents au programme (allers et retours d’agents du ministère détachés ou mis à disposition et transitant par ce programme support de l’administration centrale, rattachement de nombreuses petites structures au programme). Il est regrettable que ces aléas de gestion n’aient pas été mieux anticipés dans la programmation.
 
-###### Schéma d'emplois du programme 218
-
 <!-- tableau id=p024-t324 pages=24 -->
-Schéma d'emplois du programme 218
+- **Titre** : Schéma d'emplois du programme 218
 
 | (En ETP) | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -557,9 +553,9 @@ Schéma d'emplois du programme 218
 | Réalisation | -196 | -106 | -50 | -83 |
 | Prév – Réalisation | \+81 | -19 | -31 | -19 |
 | Ecart en % | \+70,4 % | -15,2 % | -38,3 % | -18,6 % |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 Les réductions d’emplois réalisées ont été inférieures de quatre ETP par rapport aux prévisions pour le programme 221, l’écart étant principalement constaté sur les effectifs de la direction du budget (+ 9 ETP au lieu de – 5 ETP).
 
@@ -593,10 +589,8 @@ Comme en 2012, ce programme a dû faire appel à des crédits supplémentaires p
 
 En tenant compte d’un solde de crédits de 2,6 M€ non consommés en fin d’exercice, l’insuffisance des crédits alloués en LFI à ce programme était donc de 10,3 M€ en titre 2 hors CAS et de 3,3 M€ pour les contributions au CAS (abattement technique du taux de contribution au CAS Pensions en LFR 2013 déduit).
 
-###### Programme 302, décomposition des crédits du titre 2 en 2013
-
 <!-- tableau id=p026-t372 pages=26 -->
-Programme 302, décomposition des crédits du titre 2 en 2013
+- **Titre** : Programme 302, décomposition des crédits du titre 2 en 2013
 
 | Montants en M€ | Crédits ouverts | Correction technique | Virement du prg. | Total des crédits | Crédits | Crédits non |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -604,9 +598,9 @@ Programme 302, décomposition des crédits du titre 2 en 2013
 | T2 hors CAS | 788,1 |  | 12,0 | 800,1 | 798,4 | 1,7 |
 | CAS | 343,3 | -10,5 | 4,2 | 337,0 | 336,1 | 0,9 |
 | Total T2 | 1 131,4 | -10,5 | 16,2 | 1 137,1 | 1 134,5 | 2,6 |
-<!-- /tableau -->
 
-Source : secrétaire général des ministères économiques et financiers, retraitement Cour des comptes.
+- **Source** : secrétaire général des ministères économiques et financiers, retraitement Cour des comptes.
+<!-- /tableau -->
 
 L’insuffisance des crédits du titre 2 hors CAS s’explique principalement par l’impact d’un nombre moins élevé que prévu de départs à la retraite (GVT négatif moins élevé que prévu à hauteur de 4,6 M€ ; économies liées aux suppressions d’emplois inférieures de 1,8 M€ à la prévision, en dépit du dépassement de l’objectif initial) et par une sous-évaluation du solde d’exécution 2012 en programmation 2013 d’environ 3,1 M€, déduction faite des mesures exceptionnelles non reconductibles. Divers autres écarts expliquent l’insuffisance des crédits pour 0,8 M€. Le dépassement des contributions au CAS Pensions de 3,3 M€ par rapport aux crédits ouverts en LFI après correction technique en LFR témoigne également d’une mauvaise évaluation des besoins. Sans ignorer les difficultés liées à la présence dans les effectifs de cette administration de personnels à statuts diversifiés, singulièrement entre les branches de la surveillance et des opérations commerciales, ce constat invite, comme la Cour l’avait déjà noté en 2012, à une amélioration de la prévision et du pilotage de la masse salariale à la Douane26.
 
@@ -619,18 +613,16 @@ L’insuffisance des crédits du titre 2 hors CAS s’explique principalement pa
 
 L’exécution 2013 pour les dépenses de fonctionnement (autres que les dépenses de personnel) et les dépenses d’investissement ressort à 2 318 M€ en AE et 2 368 M€ en CP contre une prévision de LFI de 2 482 M€ en AE et de 2 426 M€ en CP. Les moyens de fonctionnement courant et d’investissement diminuent en valeur absolue par rapport à l’exécution 2012 (- 159 M€ en AE et - 131 M€ en CP).
 
-###### Exécution 2013 des titres 3 et 5 (à périmètre constant)
-
 <!-- tableau id=p027-t385 pages=27 -->
-Exécution 2013 des titres 3 et 5 (à périmètre constant)
+- **Titre** : Exécution 2013 des titres 3 et 5 (à périmètre constant)
 
 | (M€) | Exéc 2013 | Exéc 2013 - LFI 2013 | Exéc 2013 - exéc 2012 |
 | --- | --- | --- | --- |
 | AE | 2 318 | -165 | -159 |
 | CP | 2 368 | -58 | -131 |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 En 2013, des gains d’efficience ont pu être trouvés grâce à la poursuite de chantiers de modernisation engagés de longue date (dématérialisation des procédures, optimisation des achats notamment informatiques, etc.).
 
@@ -656,10 +648,8 @@ Cette amélioration provient en partie d’importantes annulations de crédits (
 
 Les dépenses d’intervention sont en diminution de 10,8 % en AE et de 7,8 % en CP par rapport à l’exercice précédent. Les aides aux débitants de tabacs (253,7 M€ en CP y compris les secours financiers en 2013), sont en diminution de 6,1 % par rapport à l’exercice 2012. Ce montant inclut toutefois, à hauteur de 1,46 M€, une charge de l’exercice 2013, ordonnancée sur les crédits de paiement ouverts en 2014 et engagée par anticipation sur cet exercice en fin d’année 2013 dans les conditions autorisées par l’article 9 de la LOLF et l’article 108 de la loi de finances pour 2005 (n° 2004-1484 du 30 décembre 2004), pour pallier l’insuffisance des autorisations d’engagement du programme en 2013.
 
-###### Dépenses du titre 6
-
 <!-- tableau id=p029-t339 pages=29 -->
-Dépenses du titre 6
+- **Titre** : Dépenses du titre 6
 
 | Montants en M€ | Autorisations d'engagement › 2012 | Autorisations d'engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
 | --- | --- | --- | --- | --- |
@@ -670,9 +660,9 @@ Dépenses du titre 6
 | Programme 309 | 3,9 | 0,9 | 4,3 | 1,1 |
 | Programme 148 | 21,4 | 12,8 | 23,7 | 13,5 |
 | Mission | 316,2 | 281,9 | 312,9 | 288,7 |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 #### D - Un financement budgétaire des opérateurs en diminution
 
@@ -701,14 +691,14 @@ En 2013, les subventions aux IRA et à l’ENA se sont élevées à 66,8 M€ en
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 31 -->
 
 <!-- tableau id=p031-t198 pages=31 -->
-Evolution des subventions versées aux opérateurs de la mission (en M€)
+- **Titre** : Evolution des subventions versées aux opérateurs de la mission (en M€)
 
 | RAP 2010 | RAP 2011 | RAP 2012 | Exéc. 2013 |
 | --- | --- | --- | --- |
 | 75,5 M€ | 75,9 M€ | 73,5 M€ | 66,8 M€ |
-<!-- /tableau -->
 
-Source : secrétariat général
+- **Source** : secrétariat général
+<!-- /tableau -->
 
 #### E - Un coût des dépenses fiscales en augmentation régulière, un faible enjeu budgétaire
 
@@ -717,16 +707,16 @@ Les deux dépenses fiscales rattachées à la mission représentent un enjeu bud
 Evolution du coût budgétaire des dépenses fiscales rattachées à la
 
 <!-- tableau id=p031-t383 pages=31 -->
-mission
+- **Titre** : mission
 
 | Dépense fiscale | Objectif | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | DF 160302 Déduction forfaitaire de 3 % déclarée par les médecins conventionnés | Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables | 10 | 12 | 12 |
 | DF110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | Orienter certains contribuables vers les centres de gestion agréés | 34 | 38 | 42 |
 | TOTAL |  | 44 | 50 | 54 |
-<!-- /tableau -->
 
-Source : Fascicules Voies et Moyens II
+- **Source** : Fascicules Voies et Moyens II
+<!-- /tableau -->
 
 Ces dépenses fiscales n’ont pas fait l’objet, en 2013, d’une évaluation au titre de l’article 18 de la loi de programmation des finances publiques pour les années 2012 à 2017.
 
@@ -814,7 +804,7 @@ matière de performance,  ponctuellement entamée dans les PAP 2013 et 2014, doi
 Les « restes à payer », c’est-à-dire les autorisations d’engagement n’ayant pas encore donné lieu à paiement, sont en baisse depuis 2008, au niveau de la mission (- 21 % entre 2008 et 2013)43.
 
 <!-- tableau id=p036-t331 pages=36 -->
-Evolution des restes à payer entre 2008 et 2013 (M€)
+- **Titre** : Evolution des restes à payer entre 2008 et 2013 (M€)
 
 | Programmes | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -826,9 +816,9 @@ Evolution des restes à payer entre 2008 et 2013 (M€)
 | 309 | 0 | 132 | 106 | 114 | 103 | 110 |
 | TOTAL | 1229 | 1202 | 1106 | 1056 | 1040 | 967 |
 | Evolution N/N-1 |  | -2 % | -8 % | -5 % | -2 % | -7 % |
-<!-- /tableau -->
 
-Source : RAP, secrétariat général
+- **Source** : RAP, secrétariat général
+<!-- /tableau -->
 
 ##### 2 - Les risques pesant sur les dépenses
 

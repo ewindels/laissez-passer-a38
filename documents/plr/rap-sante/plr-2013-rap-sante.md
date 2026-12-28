@@ -137,10 +137,8 @@ L’année 2013 est le premier exercice complet du Fonds d’intervention régio
 
 ### OBJECTIF : Améliorer l’état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-### Indicateur 204-2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
-
 <!-- tableau id=p010-t200 pages=10 -->
-Indicateur 204-2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
+- **Titre** : Indicateur 204-2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 204) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -148,10 +146,8 @@ Indicateur 204-2.1 : Proportion de découvertes de séropositivité diagnostiqu�
 | › Proportion de découvertes de séropositivité à un stade SIDA dans les départements d’outre-mer | % | ND |
 <!-- /tableau -->
 
-### Indicateur 204-2.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
-
 <!-- tableau id=p010-t311 pages=10 -->
-Indicateur 204-2.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
+- **Titre** : Indicateur 204-2.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 204) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -159,10 +155,8 @@ Indicateur 204-2.2 : Taux de participation au dépistage organisé du cancer du 
 | › Ecart type à la moyenne des régions | % | 7,9 (données provisoires) |
 <!-- /tableau -->
 
-### Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
-
 <!-- tableau id=p010-t419 pages=10 -->
-Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
+- **Titre** : Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 204) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -329,10 +323,8 @@ Dans le cadre du BOP « modernisation de l’offre de soins », le programme 204
 <!-- p. 20 -->
 <!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p020-t177 pages=20 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -369,7 +361,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 : Taux de participation des associations aux instances de santé publique
 
 <!-- tableau id=p021-t261 pages=21 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -517,7 +509,7 @@ Le réalisé 2012 montre une diminution par rapport au réalisé 2011. Si la vit
 ### INDICATEUR 3.1 : Taux de reconnaissance des campagnes de l’INPES portant sur la nutrition
 
 <!-- tableau id=p026-t203 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -542,7 +534,7 @@ Le Programme national nutrition santé (PNNS) a pour objectif d’améliorer l�
 ### INDICATEUR 4.1 : Pourcentage d’unités de distribution d’eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité
 
 <!-- tableau id=p027-t215 pages=27 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -564,7 +556,7 @@ Sur les 26 ARS interrogées, 21 ont répondu mais seulement 17 ont transmis des 
 ### INDICATEUR 4.2 : Nombre de logements ayant fait l’objet d’une évaluation sanitaire ayant conduit à une procédure d’insalubrité
 
 <!-- tableau id=p027-t485 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -612,7 +604,7 @@ Sont considérés comme habitats indignes les locaux ou les installations utilis
 ### INDICATEUR 5.1 : Pourcentage cumulé des plans nationaux et des procédures ayant fait l’objet d’une révision ou d’un retour d’expérience sur une période de 3 ans
 
 <!-- tableau id=p029-t266 pages=29 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -647,7 +639,7 @@ La direction générale de la santé a pour objectif le déploiement de la polit
 ### INDICATEUR 6.1 : Nombre annuel de donneurs d’organes décédés et prélevés / nombre annuel de donneurs décédés à l’hôpital et recensés dans Cristal Action
 
 <!-- tableau id=p030-t215 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -672,7 +664,7 @@ La pénurie de greffons reste un enjeu majeur de santé publique. En 2013, 18 97
 ### INDICATEUR 7.1 : Délai de traitement des autorisations de mise sur le marché (AMM)
 
 <!-- tableau id=p031-t203 pages=31 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -700,7 +692,7 @@ Pour les AMM nationales, l’écart entre la prévision 2013 à 150 jours et le 
 ### INDICATEUR 8.1 : Qualité de la projection annuelle réalisée chaque mois par l’Agence technique de l’information sur l’hospitalisation (ATIH)
 
 <!-- tableau id=p032-t215 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -720,7 +712,7 @@ Le pilotage des systèmes d’information apparaît comme un des éléments esse
 ### INDICATEUR 9.1 : Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours
 
 <!-- tableau id=p032-t637 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -751,10 +743,8 @@ La poursuite du développement des stages financés au sein du programme 204 pou
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t254 pages=34 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -786,10 +776,8 @@ La poursuite du développement des stages financés au sein du programme 204 pou
 <!-- p. 35 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 35 -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -823,10 +811,8 @@ La poursuite du développement des stages financés au sein du programme 204 pou
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -855,10 +841,8 @@ La poursuite du développement des stages financés au sein du programme 204 pou
 <!-- p. 37 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 37 -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -911,10 +895,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 39 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 39 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p039-t236 pages=39 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -937,10 +919,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p040-t274 pages=40 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -950,30 +930,24 @@ DÉCRETS  DE TRANSFERT
 | Total |  | 32 000 |  | 32 000 |  | 130 057 |  | 130 057 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p040-t415 pages=40 -->
-DÉCRETS  DE VIREMENT
+- **Titre** : DÉCRETS  DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/12/2013 |  |  |  |  |  | 100 000 |  | 100 000 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p040-t523 pages=40 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 15 000 |  | 2 629 389 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p040-t632 pages=40 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -983,10 +957,8 @@ LOIS DE FINANCES RECTIFICATIVES
 <!-- p. 41 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 41 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p041-t137 pages=41 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,10 +974,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2013 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2013.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (7)
-
-<!-- tableau id=p042-t342 pages=42-43 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
+<!-- tableau id=p042-t342 pages=42-43 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1063,10 +1034,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1069,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 <!-- p. 45 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 45 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p045-t170 pages=45 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1114,7 +1081,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p045-t409 pages=45 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1147,10 +1114,8 @@ Les CP consommés en 2013 sur des engagements antérieurs à 2013 s’élèvent 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 11 : Pilotage de la politique de santé publique
-
 <!-- tableau id=p047-t204 pages=47 -->
-ACTION n° 11 : Pilotage de la politique de santé publique
+- **Titre** : ACTION n° 11 : Pilotage de la politique de santé publique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1160,10 +1125,8 @@ ACTION n° 11 : Pilotage de la politique de santé publique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p047-t353 pages=47 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1192,10 +1155,8 @@ Jakob et à financer des indemnisations suite à des décisions de justice (2,8 
 
 La subvention versée à l’INVS s’élève à 53,68 M€ en AE et CP. Des crédits complémentaires ont été versés à l’opérateur pour la mise en œuvre d’actions précises. Ainsi, l’INVS a reçu 0,55 M€ pour financer la mise en œuvre du volet périnatalité de la stratégie nationale de la bio-surveillance (par erreur, le versement est imputé en catégorie 31 alors qu’il relève de la catégorie 64). Des subventions en titre 6 viennent s’ajouter pour un montant de 0,42 M€ afin de financer des projets spécifiques. La subvention versée à l’EHESP s’élève à 10,34 M€ en AE et CP ; 0,72 M€ en AE et CP ont été versés en titre 6.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t278 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1225,10 +1186,8 @@ Une convention a été conclue avec l’Inserm pour contribuer au développement
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p049-t571 pages=49 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1249,10 +1208,8 @@ Santé de la mère et de l’enfant : 0,005 M€ en AE et en CP Ces crédits ont
 
 Le montant versé à l’INPES s’est élevé à 12,89 M€ en AE et CP. Outre la prise en compte de la réserve de précaution, le montant de la SCSP résulte de la mise en réserve complémentaire de 10 M€, actée par décision modificative budgétaire votée le 18 juin 2013, dans le cadre des mesures de régulation interministérielle de février 2013.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p050-t315 pages=50 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1266,10 +1223,8 @@ Santé des populations en difficulté : 0,92 M€ en AE et 0,91 M€ en CP Ces c
 <!-- p. 51 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 51 -->
 
-### ACTION n° 13 : Prévention des risques infectieux et des risques liés aux soins
-
 <!-- tableau id=p051-t147 pages=51 -->
-ACTION n° 13 : Prévention des risques infectieux et des risques liés aux soins
+- **Titre** : ACTION n° 13 : Prévention des risques infectieux et des risques liés aux soins
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1279,10 +1234,8 @@ ACTION n° 13 : Prévention des risques infectieux et des risques liés aux soin
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p051-t297 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1296,10 +1249,8 @@ VIH/SIDA/IST/Hépatites : 0,015 M€ en AE et 0,016 M€ en CP L’exécution 20
 <!-- p. 52 -->
 <!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p052-t150 pages=52 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1313,10 +1264,8 @@ VIH/SIDA/IST/Hépatites : 6,51 M€ en AE et 6,53 M€ en CP L’exécution 2013
 <!-- p. 53 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 53 -->
 
-### ACTION n° 14 : Prévention des maladies chroniques et qualité de vie des malades
-
 <!-- tableau id=p053-t147 pages=53 -->
-ACTION n° 14 : Prévention des maladies chroniques et qualité de vie des malades
+- **Titre** : ACTION n° 14 : Prévention des maladies chroniques et qualité de vie des malades
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1326,10 +1275,8 @@ ACTION n° 14 : Prévention des maladies chroniques et qualité de vie des malad
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t297 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1348,10 +1295,8 @@ La subvention pour charge de service public versée à l’Institut National du 
 <!-- p. 54 -->
 <!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p054-t150 pages=54 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1365,10 +1310,8 @@ Cancer : 0,25 M€ en AE et 0,19 M€ en CP Ces dépenses non prévues sont dues
 <!-- p. 55 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 55 -->
 
-### ACTION n° 15 : Prévention des risques liés à l’environnement, au travail et à l’alimentation
-
 <!-- tableau id=p055-t160 pages=55 -->
-ACTION n° 15 : Prévention des risques liés à l’environnement, au travail et à l’alimentation
+- **Titre** : ACTION n° 15 : Prévention des risques liés à l’environnement, au travail et à l’alimentation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1378,10 +1321,8 @@ ACTION n° 15 : Prévention des risques liés à l’environnement, au travail e
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t310 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1402,10 +1343,8 @@ Ces crédits correspondent à la subvention pour charges de service public octro
 <!-- p. 56 -->
 <!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p056-t150 pages=56 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1435,10 +1374,8 @@ Environnement et santé : 4,01 M€ en AE et 3,98 M€ en CP Des crédits suppl�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t553 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1459,20 +1396,16 @@ L’écart entre la prévision et l’exécution s’explique par l’annulation
 
 Le montant de la subvention versée à l’EPRUS s’élève à 15,19 M€. La diminution s’explique par l’annulation en LFR des crédits préalablement gelés au titre de la réserve initiale et de la mise en réserve complémentaire de février 2013. Dans le cas de l’EPRUS elle est rendue soutenable par un prélèvement supplémentaire sur le fonds de roulement de l’opérateur. Outre le financement du fonctionnement de l’établissement et des actions liées au fonctionnement et à l’intervention de la réserve sanitaire (missions en outre-mer suite aux épidémies de dengue et zika), la subvention aura permis la remise à niveau des stocks stratégiques de l’Etat, notamment par le renouvellement des antibiotiques et antidotes arrivant à péremption, mais également des masques chirurgicaux. L’année 2013 représente également l’une des principales phases de financement de la future plateforme centrale de stockage.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t463 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 0 |  | 0 |  |
 <!-- /tableau -->
 
-### ACTION n° 17 : Qualité, sécurité et gestion des produits de santé et du corps humain
-
 <!-- tableau id=p058-t569 pages=58 -->
-ACTION n° 17 : Qualité, sécurité et gestion des produits de santé et du corps humain
+- **Titre** : ACTION n° 17 : Qualité, sécurité et gestion des produits de santé et du corps humain
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1482,10 +1415,8 @@ ACTION n° 17 : Qualité, sécurité et gestion des produits de santé et du cor
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t719 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1504,10 +1435,8 @@ Actions relatives à la politique des pratiques et des produits de santé : 0,14
 
 Une subvention pour charge de service public de 13,59 M€ a été versée à l’ABM. Une subvention pour charge de service public de 116,36 M€ a été versée à l’ANSM. Outre la prise en compte de la réserve de précaution, le montant de la SCSP résulte de la mise en réserve complémentaire de 8,3 M€, actée par décision modificative budgétaire votée le 25 mai 2013, dans le cadre des mesures de régulation interministérielle de février 2013.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t353 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1530,10 +1459,8 @@ Actions relatives à la politique des pratiques et des produits de santé : 1,31
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p060-t206 pages=60 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1549,10 +1476,8 @@ Le Fonds d’intervention régional (FIR), créé par l’article L. 1435-8 du c
 <!-- p. 61 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 61 -->
 
-### ACTION n° 19 : Modernisation de l’offre de soins
-
 <!-- tableau id=p061-t147 pages=61 -->
-ACTION n° 19 : Modernisation de l’offre de soins
+- **Titre** : ACTION n° 19 : Modernisation de l’offre de soins
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1562,10 +1487,8 @@ ACTION n° 19 : Modernisation de l’offre de soins
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p061-t297 pages=61 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1588,7 +1511,7 @@ Pour l’exercice 2013, les subventions versées aux opérateurs de l’État s�
 - Le centre national de gestion (CNG) La subvention pour charges de service public attribuée au CNG pour l’année 2013 s’établit à 3 188 524 € en AE et en CP.
 
 <!-- tableau id=p061-t692 pages=61 -->
-Le tableau présenté ci-dessous récapitule par opérateur les subventions pour charges de service public versées au titre de l’année 2013 :
+- **Titre** : Le tableau présenté ci-dessous récapitule par opérateur les subventions pour charges de service public versées au titre de l’année 2013 :
 
 | Subventions pour charges de service public | ATIH | CNG | Titre 3 – catégorie 2 |
 | --- | --- | --- | --- |
@@ -1599,10 +1522,8 @@ Le tableau présenté ci-dessous récapitule par opérateur les subventions pour
 <!-- p. 62 -->
 <!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p062-t150 pages=62 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1618,7 +1539,7 @@ A l’instar de la rémunération des internes reversée aux CHU pour leur rembo
 Les crédits destinés à l’ensemble de ces dispositifs en LFI 2013 s’élevaient à 127 001 230 € en AE et CP. En 2013, les crédits versés aux ARS pour la prise en charge des différents stages organisés pour les internes et les externes à l’occasion des deux semestres universitaires s’élèvent au total à 126 464 092 € en AE et en CP. La montée en charge de ces stages se poursuit et la consommation enregistrée au titre de cet exercice traduit une augmentation de 13,83 % par rapport à 2012. Les dépenses enregistrées pour la formation médicale initiale ont été pour partie financées, pour un montant de 7 082 936 €, par fongibilité interne au programme 204. La formation médicale des internes, des étudiants de 2e cycle et l’indemnisation des maîtres de stage (126,46 M€ en AE et CP)
 
 <!-- tableau id=p062-t621 pages=62 -->
-Des crédits à hauteur de 99,91 M€ ont permis de prendre en charge les indemnités des stagiaires participant aux différents stages suivants :
+- **Titre** : Des crédits à hauteur de 99,91 M€ ont permis de prendre en charge les indemnités des stagiaires participant aux différents stages suivants :
 
 |  | Coût total | Nombre de stages |
 | --- | --- | --- |
@@ -1643,10 +1564,8 @@ L’indemnisation et la formation des maîtres de stage (20,70 M€ en AE et en 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p064-t221 pages=64 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,10 +1586,8 @@ L’écart constaté entre le montant des crédits inscrits en loi de finances i
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p065-t288 pages=65 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1708,10 +1625,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- p. 66 -->
 <!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2013 -->
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p066-t150 pages=66 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | opérateur / programme chef de file | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1722,10 +1637,8 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013. (4) Selon les informations fournies dans le RAP du programme chef de file
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p066-t366 pages=66 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2012 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Vacances de poste | Abattements techniques | Solde net des créations ou suppressions d'emplois | 2013 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1763,10 +1676,9 @@ Les avis favorables du ministère chargé de la santé et de France Domaine ont 
 
 Concernant la rationalisation de la dépense publique, l’Agence de la biomédecine a appliqué pour 2013, conformément aux instructions reçues, la réduction de 7 % de ses dépenses de fonctionnement (hors loyer et amortissements). Pour ce faire, l’agence maintient sa politique de maîtrise des coûts de fonctionnement dans une démarche de développement durable (économie d’énergie, diminution de la consommation de papier et de fournitures consommables, optimisation des techniques de l’information) et de recours à l’UGAP.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p068-t692 pages=68 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p068-t692 pages=68 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1783,7 +1695,7 @@ Le montant perçu par l’ABM au titre de la subvention pour charges de service 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p069-t216 pages=69 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1800,7 +1712,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p069-t407 pages=69 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1823,8 +1735,9 @@ Les charges : En 2013, et par rapport au budget initial, les dépenses de l’AB
 
 Avertissement
 
-<!-- tableau id=p070-t380 pages=70 unite="(en milliers d’euros)" -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p070-t380 pages=70 -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1838,10 +1751,8 @@ L’écart de consommation constaté au niveau des frais de personnel est exclus
 
 En conclusion, après exclusion des 2 mois d’engagement complémentaire du registre FGM, le niveau de consommation des frais de fonctionnement s’établit à 99 %.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p070-t670 pages=70 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1874,7 +1785,7 @@ Des cibles et des indicateurs d’activité sont également intégrés aux docum
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p071-t618 pages=71 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1894,7 +1805,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 72 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p072-t131 pages=72 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1916,8 +1827,9 @@ Les ressources propres correspondent aux produits financiers et aux remboursemen
 
 Avertissement
 
-<!-- tableau id=p072-t421 pages=72 unite="(en milliers d’euros)" -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p072-t421 pages=72 -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1940,10 +1852,9 @@ L’ANSM a succédé à l’Agence Française de Sécurité Sanitaire et des Pro
 
 Lettre de mission au dirigeant Le directeur général a reçu une lettre de mission de la ministre des affaires sociales et de la santé en date du 17 septembre 2012. Rendez-vous stratégiques Différentes réunions stratégiques ont lieu entre la DGS et l’Agence. Outre les réunions entre le directeur général de la santé et le directeur général de l’Agence, les réunions bilatérales entre les responsables de l’opérateur et la sous-direction de tutelle se tiennent 4 à 5 fois par an. Depuis mai 2013, une audioconférence technique mensuelle permet de faire le point sur des questions relatives à la sécurité sanitaire des produits de santé. Politique immobilière L’ANSM s’inscrit dans la poursuite de la mise en œuvre du schéma pluriannuel de stratégie immobilière (SPSI) 2010-2015 qui s’appuie d’une part, sur le regroupement des implantations des espaces de bureau sur le site principal, et d’autre part, sur la réduction globale des surfaces avec pour cible le respect du ratio moyen d’occupation de 12 m² de surface utile nette par agent. Le SPSI a été adopté par le Conseil d’administration de l’Agence et validé par France Domaine. Sa mise en œuvre a conduit à restituer en 2012 les locaux de la Tour Pleyel, puis en 2013, à poursuivre les travaux de modernisation et de rationalisation. Ce projet permet en outre de réaliser des économies de gestion notables. Au final, les surfaces utiles brutes (SUB) occupées par l’ANSM, sur les sites de Paris, Lyon et Vendargues, passeront de 32 343 m² en 2012 à 31 482 m² en milieu d’année 2014 (soit une diminution de près de 3 % des surfaces occupées). Rationalisation des fonctions supports Dans un souci de performance, l’Agence développe sa politique des achats visant l’anticipation de ses besoins et leur meilleure définition. Ces dispositifs permettent d’améliorer le pilotage des achats, de maitriser leurs coûts et de renforcer le service rendu aux utilisateurs. Cette approche est structurée autour d’un réseau interne de correspondants achats et budget qui est complété depuis quelques mois par un réseau de la commande publique. Par ailleurs, l’Agence intensifie encore son plan de développement du contrôle interne comptable et financier, qui fait l’objet d’une cartographie des processus dont plusieurs sont dotés de grilles de cotation des risques et de procédures rénovées garantissant la qualité comptable et financière. Enfin, le schéma directeur des systèmes d’information 2014-2018 va intégrer des refontes majeures des infrastructures « systèmes et réseaux » avec pour axes stratégiques le renforcement de la sécurité, le partage d’informations et la performance, enjeux déterminants pour la modernisation de l’Agence.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p074-t608 pages=74 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p074-t608 pages=74 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1960,7 +1871,7 @@ Le montant perçu par l’ANSM au titre de la subvention pour charges de service
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p075-t155 pages=75 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1977,7 +1888,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p075-t346 pages=75 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2000,8 +1911,9 @@ Les charges: Les dépenses de personnel s’élèvent à 80,6 M€ et constituen
 
 Avertissement
 
-<!-- tableau id=p076-t669 pages=76 unite="(en milliers d’euros)" -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p076-t669 pages=76 -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2012,10 +1924,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 <!-- p. 77 -->
 <!-- entete-page: PLR 2013 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 77 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p077-t137 pages=77 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2034,10 +1944,9 @@ L’ANSES est placée sous la tutelle des ministres chargés de l’agriculture,
 <!-- p. 78 -->
 <!-- entete-page: 78 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2013 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p078-t159 pages=78 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p078-t159 pages=78 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2058,10 +1967,8 @@ FINANCEMENT DE L’ÉTAT
 
 Le montant perçu par l’ANSES au titre de la subvention pour charges de service public (SCSP) du programme 204 correspond au montant ouvert en LFI 2013, déduction faite de la mise en réserve initiale. L’ANSES a par ailleurs bénéficié, au titre du programme 204, de subventions en titre 6 à hauteur de 1,96 M€ en 2013.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p078-t482 pages=78 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2093,10 +2000,9 @@ Optimiser le management interne L’année 2013 a été marquée par la concrét
 <!-- p. 81 -->
 <!-- entete-page: PLR 2013 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 81 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p081-t159 pages=81 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p081-t159 pages=81 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2110,7 +2016,7 @@ Le montant perçu par l’ATIH au titre de la subvention pour charges de service
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p081-t348 pages=81 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2127,7 +2033,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p081-t539 pages=81 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2150,8 +2056,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p082-t321 pages=82 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p082-t321 pages=82 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2159,10 +2066,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | + | Consommation | 8 327 | 7 052 | 0 | 1 027 | 16 406 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p082-t424 pages=82 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2193,10 +2098,9 @@ En 2013, le CNG a soutenu activement les actions prévues pour sa dernière ann�
 <!-- p. 85 -->
 <!-- entete-page: PLR 2013 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 85 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p085-t172 pages=85 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p085-t172 pages=85 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2208,7 +2112,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p085-t323 pages=85 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2225,7 +2129,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p085-t514 pages=85 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2248,8 +2152,9 @@ Une analyse détaillée du compte financier anticipé 2013 permet de souligner q
 
 Avertissement
 
-<!-- tableau id=p086-t333 pages=86 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p086-t333 pages=86 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2257,10 +2162,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | + | Consommation | 20 495 | 22 578 | 0 | 330 | 43 403 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p086-t436 pages=86 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2279,10 +2182,9 @@ Gouvernance et pilotage stratégique L’année 2013 a été marquée par l’ar
 
 Politique immobilière Les travaux de rénovation du bâtiment de l’école se sont poursuivis en 2013 avec la livraison de l’avant dernière phase (accueil et grand amphithéâtre) en novembre. Les travaux seront achevés définitivement au cours du 1er semestre 2014. Le plan de financement de l’Institut de Recherche sur la Santé, l’Environnement et le Travail (IRSET) a été révisé en 2013 avec une participation complémentaire de 1 M€ de la Région Bretagne et de 200 K€ de Rennes Métropole. La participation de l’EHESP est maintenue à 5,8 M€, intégrant une subvention complémentaire de 1, 5 M€ accordée par le Ministère des affaires sociales et de la santé. La maitrise d’ouvrage assurée par le rectorat de Rennes a permis en 2013 de désigner l’architecte de ces travaux. Rationalisation des fonctions supports La direction du contrôle interne et de la certification des comptes, créée fin 2012, a été opérationnelle en 2013. Une réflexion a été menée au sein de la direction des finances et du contrôle de gestion sur la chaîne financière : elle devrait aboutir à une réorganisation des circuits financiers et du contrôle de gestion en 2014. L’école a poursuivi la modernisation de son système d’information avec deux chantiers majeurs : la gestion de la scolarité et de la formation (Sisccole) et le SI-RH avec le changement du logiciel de paie, incluant le passage aux normes SEPA. Une priorité a été donnée par le nouveau Directeur au déploiement de l’expérimentation numérique adaptée à la pédagogie. La stratégie de l’école en la matière a été définie avec les services de la communauté Sorbonne Paris Cité (SPC) et en partenariat avec le campus numérique breton.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p087-t420 pages=87 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p087-t420 pages=87 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2304,7 +2206,7 @@ Le montant de la subvention pour charges de service public (SCSP) correspond au 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p088-t155 pages=88 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2321,7 +2223,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p088-t346 pages=88 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2342,8 +2244,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p089-t182 pages=89 unite="(en milliers d’euros)" -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p089-t182 pages=89 -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2351,10 +2254,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | publique" - sous action n°11.4 : "EHESP" | 38 796 | 14 095 | 0 | 4 523 | 57 414 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p089-t285 pages=89 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2383,10 +2284,9 @@ Les travaux de construction de la plateforme centralisée ont débuté en 2013 s
 <!-- p. 91 -->
 <!-- entete-page: PLR 2013 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 91 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p091-t159 pages=91 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p091-t159 pages=91 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2400,7 +2300,7 @@ Le montant perçu par l’EPRUS au titre de la subvention pour charges de servic
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p091-t348 pages=91 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2417,7 +2317,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p091-t539 pages=91 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2437,7 +2337,7 @@ Tableau de financement abrégé (en milliers d’euros)
 Les ressources autres que la SCSP sont : - la contribution versée par l’Assurance maladie s’élevant à 32,2 M€. Conformément à la loi de financement de la sécurité sociale de 2014, elle a augmenté de 10 M€ par rapport à la dotation initiale (22,2 M€) pour compenser les effets de la régularisation de la parité de financement Etat/Assurance maladie pour 2010/2012; - les autres ressources (1 M€), liées aux prestations de service facturées auprès du ministère des affaires étrangères, notamment dans le cadre de remboursement des missions effectuées par les réservistes sanitaires (Lybie, Congo…) ; - les ventes de certains produits pharmaceutiques auprès des établissements de santé (41 K€) ; - des produits exceptionnels correspondant à des opérations de régularisation. Les charges. L’écart constaté entre les prévisions de dépenses et leur exécution est lié, d’une part, à la variation des stocks prévue initialement pour 76,7 M€ pour une exécution finale de 135,3 M€ et, d’autre part, à la régularisation relative à la contribution de l’assurance maladie couvrant la période triennale de 2010 à 2012, soit 27,6 M€. Sur le volet acquisition des produits de santé, les écarts s’expliquent par le coût de plusieurs commandes de produits de santé réalisées en fin d’année et dont la livraison est reportée sur 2014, compte tenu des contraintes de production des laboratoires fournisseurs (cf. tableau par destination).
 
 <!-- tableau id=p092-t352 pages=92 -->
-Hors gestion des stocks et hors provisions, les dépenses exécutées (avec intégration de la régularisation de l’assurance maladie) se répartissent ainsi :
+- **Titre** : Hors gestion des stocks et hors provisions, les dépenses exécutées (avec intégration de la régularisation de l’assurance maladie) se répartissent ainsi :
 
 | En € | Budget 2013 + DM | Consommation des AE | Mandaté 2013 | Exécution / budget | Mandaté/ budget |
 | --- | --- | --- | --- | --- | --- |
@@ -2453,8 +2353,9 @@ La variation des stocks Au titre de l’exercice 2013, la variation des stocks s
 
 Avertissement
 
-<!-- tableau id=p092-t558 pages=92 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p092-t558 pages=92 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2479,10 +2380,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 <!-- p. 93 -->
 <!-- entete-page: PLR 2013 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 93 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p093-t150 pages=93 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2505,10 +2404,9 @@ L’INCa poursuit ses efforts de maîtrise des dépenses de fonctionnement, nota
 <!-- p. 94 -->
 <!-- entete-page: 94 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2013 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p094-t159 pages=94 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p094-t159 pages=94 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2523,7 +2421,7 @@ Le montant perçu par l’INCa au titre de la subvention pour charge de service 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p094-t373 pages=94 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2540,7 +2438,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p094-t564 pages=94 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2563,8 +2461,9 @@ Les produits : Outre la SCSP versée par l’Etat au titre du programme 204, l�
 
 Avertissement
 
-<!-- tableau id=p095-t578 pages=95-96 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p095-t578 pages=95-96 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2597,10 +2496,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 <!-- p. 96 -->
 <!-- entete-page: 96 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2013 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p096-t295 pages=96 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2622,10 +2519,9 @@ Lettre de mission Une lettre annuelle, élaborée par la DGS, fixe des objectifs
 
 Rendez-vous stratégiques Outre les deux dialogues de gestion calés sur le processus budgétaire (mai et octobre), un rendez-vous stratégique s’est tenu le 5 novembre 2013 pour valider les orientations prioritaires du programme de travail de l’Institut. Politique immobilière. Le schéma pluriannuel de stratégie immobilière a été approuvé par le CA du 15 juin 2011. L’INPES a réalisé une économie annuelle de 0,4 M€ HT en renouvelant son bail à effet du 1er avril 2011 pour une durée minimale de 6 ans ferme, soit jusqu’au 30 mars 2017. Rationalisation des fonctions supports Un marché d’achat d’espace, coordonné par le Service d’Information du Gouvernement, a été passé entre l’Agence nationale des services à la personne (ANSP), l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Institut national du cancer (INCa). L’INPES a mis en place un plan d’action achat en planifiant mieux les dépenses et en achetant dans des conditions optimisées (création d’un comité des achats, négociation lors du renouvellement des marchés, convention de «client privilégié» avec l’Union des groupements d’achats publics (UGAP), sollicité notamment pour les dépenses d’informatiques et de consommables). En outre, les salles de réunions, les places de parking, les locaux techniques, l’accueil, la sécurité, le standard téléphonique et la navette avec le Ministère sont mutualisées avec l’ANSM
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p097-t396 pages=97 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p097-t396 pages=97 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2639,7 +2535,7 @@ Le montant perçu par l’INPES au titre de la subvention pour charges de servic
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p097-t585 pages=97 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2659,7 +2555,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 98 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p098-t131 pages=98 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2680,8 +2576,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p099-t182 pages=99 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p099-t182 pages=99 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2701,10 +2598,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | Total des crédits consommés |  | 10 728 | 3 740 | 74 181 | 1 911 | 90 560 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p099-t424 pages=99 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2722,10 +2617,9 @@ BILAN DE L’APPLICATION DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE
 
 Outre les dialogues de gestion calés sur le processus budgétaire (mai et octobre), un rendez-vous stratégique s’est tenu le 11 octobre 2013 pour valider les priorités du programme de travail pour 2014. Une lettre annuelle d’objectifs est envoyée par le DGS à la directrice générale. Rationalisation des fonctions supports Le parc automobile a été réduit d’un véhicule supplémentaire en 2013 et se limite désormais à 4 véhicules. En outre, le recours à des conventions avec l’UGAP est privilégié afin de concentrer les moyens de l’Institut sur ses marchés « métiers ».
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p100-t272 pages=100 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p100-t272 pages=100 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2751,7 +2645,7 @@ Les subventions d’Etat versées diffèrent des prévisions sur les points suiv
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p101-t155 pages=101 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2768,7 +2662,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p101-t346 pages=101 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2803,8 +2697,9 @@ Le montant global des produits de l’exercice est de 62 193 K€ pour une prév
 
 Avertissement
 
-<!-- tableau id=p102-t357 pages=102 unite="(en milliers d’euros)" -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p102-t357 pages=102 -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2812,10 +2707,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | publique" - sous action n°11-2 "Veille, surveillance, évaluation et expertise". | 31 371 | 4 074 | 20 820 | 1 582 | 57 847 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p102-t465 pages=102 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2880,10 +2773,9 @@ P309 Entretien des bâtiments de l’Etat
 <!-- p. 104 -->
 <!-- entete-page: 104 Prévention, sécurité sanitaire et offre de soins Programme n° 204 ANALYSE DES COÛTS PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p104-t196 pages=104 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p104-t196 pages=104 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -2905,7 +2797,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p104-t561 pages=104 unite="(en milliers d’euros)" -->
+<!-- tableau id=p104-t561 pages=104 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Pilotage de la politique de santé publique | 80 305 |  | \+16 235 | 96 540 | \+20,2 % |
@@ -2923,7 +2817,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 105 -->
 <!-- entete-page: PLR 2013 Prévention, sécurité sanitaire et offre de soins ANALYSE DES COÛTS Programme n° 204 105 -->
 
-<!-- tableau id=p105-t123 pages=105 unite="(en milliers d’euros)" -->
+<!-- tableau id=p105-t123 pages=105 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -125 589 |
@@ -2933,10 +2829,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 124 / Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | -125 475 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p105-t296 pages=105 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p105-t296 pages=105 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2013 Crédits complets (2) | Exécution 2013 Dépenses complètes (5) | Exécution 2012 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2013 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2013 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre dépenses complètes 2012-2013 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2980,7 +2875,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p107-t257 pages=107 unite="(en milliers d’euros)" -->
+<!-- tableau id=p107-t257 pages=107 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -2996,7 +2893,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 | Total | 636 750 |  | \+127 753 | 764 503 | \+20,1 % | 801 003 | -36 500 | -4,6 % |
 <!-- /tableau -->
 
-<!-- tableau id=p107-t550 pages=107 unite="(en milliers d’euros)" -->
+<!-- tableau id=p107-t550 pages=107 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -127 753 |
@@ -3016,7 +2915,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p108-t197 pages=108 unite="(en milliers d’euros)" -->
+<!-- tableau id=p108-t197 pages=108 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 0 | 0 | 0 | 0 % |
@@ -3102,7 +3003,7 @@ Enfin, il convient de souligner la forte implication du réseau de la CNAMTS sur
 ### INDICATEUR 1.1 : Accès aux soins des personnes disposant de faibles ressources
 
 <!-- tableau id=p112-t256 pages=112 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3120,7 +3021,7 @@ L’intitulé de l’indicateur vise désormais l’accès aux soins des personn
 ### INDICATEUR 1.2 : Pourcentage des dossiers contrôlés et ayant conduit à un refus du droit à la CMUC
 
 <!-- tableau id=p112-t626 pages=112 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3168,7 +3069,7 @@ L’indicateur permettant d’évaluer le pourcentage des dossiers contrôlés e
 ### INDICATEUR 2.1 : Délai moyen d’attribution de l’AME
 
 <!-- tableau id=p114-t660 pages=114 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3190,7 +3091,7 @@ La CNAMTS a mis en place, dans le cadre de ses travaux d’harmonisation de la g
 ### INDICATEUR 2.2 : Contrôle des ressources déclarées des bénéficiaires de l’AME
 
 <!-- tableau id=p115-t280 pages=115 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3224,7 +3125,7 @@ Le pourcentage de dossiers contrôlés et ayant conduit à un refus, après modi
 ### INDICATEUR 3.1 : Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p116-t552 pages=116 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3245,7 +3146,7 @@ Les offres « présentées » correspondent aux demandes transmises au FIVA, tra
 ### INDICATEUR 3.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p117-t148 pages=117 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3276,10 +3177,8 @@ Subsistent toutefois des facteurs déjà connus d’allongement des délais de p
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p118-t254 pages=118 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3294,10 +3193,8 @@ Subsistent toutefois des facteurs déjà connus d’allongement des délais de p
 | Total des AE consommées |  |  | 164 879 | 743 815 526 | 743 980 405 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p118-t479 pages=118 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3317,10 +3214,8 @@ Subsistent toutefois des facteurs déjà connus d’allongement des délais de p
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p119-t255 pages=119 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3334,10 +3229,8 @@ Subsistent toutefois des facteurs déjà connus d’allongement des délais de p
 | Total des AE consommées |  |  | 530 278 | 633 960 157 |  | 634 490 435 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p119-t441 pages=119 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3371,10 +3264,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 121 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 121 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p121-t236 pages=121 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3398,20 +3289,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p122-t274 pages=122 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  | 156 000 000 |  | 156 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p122-t382 pages=122 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3427,10 +3314,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2013 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2013.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (3)
-
-<!-- tableau id=p123-t342 pages=123 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+<!-- tableau id=p123-t342 pages=123 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -3458,10 +3344,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p124-t221 pages=124 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3481,10 +3365,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- p. 125 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 125 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p125-t170 pages=125 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -3495,7 +3377,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p125-t409 pages=125 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3528,10 +3410,8 @@ L’exécution de ce programme s’effectuant en AE=CP, aucun reste à payer n�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Accès à la protection maladie complémentaire
-
 <!-- tableau id=p127-t204 pages=127 -->
-ACTION n° 01 : Accès à la protection maladie complémentaire
+- **Titre** : ACTION n° 01 : Accès à la protection maladie complémentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3541,10 +3421,8 @@ ACTION n° 01 : Accès à la protection maladie complémentaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p127-t353 pages=127 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3565,10 +3443,8 @@ Le montant de dépense de 46 euros enregistré sur l’action 1 en dépense de f
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p128-t193 pages=128 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3577,10 +3453,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 En 2013, les crédits de l’action « Aide médicale de l’État » (AME) recouvrent exclusivement des dépenses de « transferts indirects aux ménages » (titre 6). Les 164 833 € en AE et en CP ayant été consommés en titre 3 correspondent en réalité à des dépenses d’intervention d’AME du titre 6, qui ont fait l’objet d’une imputation budgétaire et comptable erronée.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p128-t351 pages=128 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3632,10 +3506,8 @@ Depuis 2004, une dotation forfaitaire est versée par l’État à la CNAMTS au 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p130-t499 pages=130 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3643,7 +3515,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p130-t612 pages=130 -->
-Aucune dotation de l’Etat n’a été versée au FIVA en 2013. Comptes du FIVA : Réalisations PAP 2013 PAP 2014 Réalisation
+- **Titre** : Aucune dotation de l’Etat n’a été versée au FIVA en 2013. Comptes du FIVA : Réalisations PAP 2013 PAP 2014 Réalisation
 
 |  | 2011 | 2012 | 2013 | 2013 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -3678,10 +3550,8 @@ En 2013, le montant total des dépenses du FIVA atteint ainsi 556 M€ alors que
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p132-t247 pages=132 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3692,10 +3562,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p132-t447 pages=132 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2012 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Vacances de poste | Abattements techniques | Solde net des créations ou suppressions d'emplois | 2013 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3726,7 +3594,7 @@ Les recettes du Fonds sont constituées depuis 2013 : - du produit de la taxe de
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p134-t155 pages=134 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3743,7 +3611,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p134-t346 pages=134 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3757,10 +3625,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 (1) soumis à l’approbation du conseil d’administration Le budget prévisionnel ci-dessus intègre les décisions modificatives.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p134-t531 pages=134 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3788,7 +3654,7 @@ MISSION SANTE
 DES CHANCES P183 Protection maladie
 
 <!-- tableau id=p135-t365 pages=135 -->
-MISSION SOLIDARITE, INSERTION ET EGALITE
+- **Titre** : MISSION SOLIDARITE, INSERTION ET EGALITE
 
 |  |
 | --- |
@@ -3815,10 +3681,9 @@ P333 Moyens mutualisés des administrations déconcentrées
 
 P309 Entretien des bâtiments de l’Etat
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p135-t618 pages=135 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p135-t618 pages=135 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -3837,7 +3702,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p136-t218 pages=136 unite="(en milliers d’euros)" -->
+<!-- tableau id=p136-t218 pages=136 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Accès à la protection maladie complémentaire | 0 |  | \+30 413 | 30 413 | \+66 115 528,3 % |
@@ -3846,7 +3713,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 743 980 |  | \+50 910 | 794 891 | \+6,8 % |
 <!-- /tableau -->
 
-<!-- tableau id=p136-t352 pages=136 unite="(en milliers d’euros)" -->
+<!-- tableau id=p136-t352 pages=136 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -50 910 |
@@ -3858,10 +3727,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 124 / Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | -48 088 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p136-t542 pages=136 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p136-t542 pages=136 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3899,7 +3767,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p138-t257 pages=138 unite="(en milliers d’euros)" -->
+<!-- tableau id=p138-t257 pages=138 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -3910,7 +3780,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 | Total | 1 006 771 |  | \+51 766 | 1 058 537 | \+5,1 % | 626 883 | \+431 654 | \+68,9 % |
 <!-- /tableau -->
 
-<!-- tableau id=p138-t410 pages=138 unite="(en milliers d’euros)" -->
+<!-- tableau id=p138-t410 pages=138 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -51 766 |  |
@@ -3929,7 +3801,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p138-t640 pages=138 unite="(en milliers d’euros)" -->
+<!-- tableau id=p138-t640 pages=138 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 0 | 0 | 0 | 0 % |

@@ -419,19 +419,17 @@ Dans la loi de finances initiale (LFI) pour 2025, les crédits de la mission « 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 1 : la programmation initiale des crédits en 2025 (CP, en M€)
-
 <!-- tableau id=p018-t136 pages=18 -->
-Tableau n° 1 :  la programmation initiale des crédits en 2025 (CP, en M€)
+- **Titre** : Tableau n° 1 :  la programmation initiale des crédits en 2025 (CP, en M€)
 
 |  | LFI 2024 | Mesures de périmètres et de transfert | Tendanciel | Mesures nouvelles | LFI 2025 | Ecart (M€) | Ecart (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P119 | 3 712 | 1 | 34 | -138 | 3 608 | - 104 | -2,8 % |
 | P122 | 250 | 0 | 62 | 42 | 354 | 105 | 42,0 % |
 | Total mission RCT | 3 961 | 1 | 96 | -95 | 3 963 | 1 | 0,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Graphique n° 6 : construction de la LFI pour 2025 (CP, en M€)
 
@@ -451,19 +449,17 @@ La circulaire du 22 janvier 2025 de la direction du budget a décliné ce cadre 
 
 Dès lors, si les crédits relatifs aux services votés pour 2025 de la mission « Relations avec les collectivités territoriales » se sont élevés à 4 095,7 M€ en AE et à 3 961,4 M€ en CP, la ressource disponible était, au 1er janvier 2025, de 1 023,9 M€ en AE et de 990,4 M€ en CP une fois pris en compte le blocage à 75 % de la ressource ouverte par le contrôleur budgétaire et comptable ministériel (CBCM).
 
-###### Tableau n° 2 : crédits disponibles dans le cadre des services votés
-
 <!-- tableau id=p019-t423 pages=19 -->
-Tableau n° 2 : crédits disponibles dans le cadre des services votés
+- **Titre** : Tableau n° 2 : crédits disponibles dans le cadre des services votés
 
 |  | LFI 2024 › AE | LFI 2024 › CP | Décret "services votés" › AE | Décret "services votés" › CP | Crédits disponibles après blocage à 25% › AE | Crédits disponibles après blocage à 25% › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | P119 | 3 798,2 | 3 711,8 | 3 798,2 | 3 711,8 | 949,6 | 928,0 |
 | P122 | 297,5 | 249,6 | 297,5 | 249,6 | 74,4 | 62,4 |
 | Mission RCT | 4 095,7 | 3 961,4 | 4 095,7 | 3 961,4 | 1 023,9 | 990,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Une régulation budgétaire renforcée a été mise en œuvre dans le cadre des services votés, afin que la consommation des crédits ne préempte pas les autorisations budgétaires relevant de la loi de finances. A ce titre, l’analyse des dépenses du programme opérée par le CBCM n’a pas uniquement porté sur leur soutenabilité au regard des ressources disponibles, mais aussi sur leur stricte conformité au régime juridique des services votés qui, sauf exception, n’autorise aucune dépense nouvelle.
 
@@ -562,18 +558,16 @@ Source : Cour des comptes
 
 Au niveau de la mission, les reports sur l’exercice 2025 de crédits disponibles et non consommés en 2024 se sont élevés à 97 M€ en AE et à 142 M€ en CP, ce qui marque une baisse significative par rapport à ceux intervenus en 2024 au titre de l’exercice 2023 (-133 M€ en AE et -142 M€ en CP).
 
-###### Tableau n° 3 : reports de crédits 2024 sur l’exercice 2025 (en M€)
-
 <!-- tableau id=p024-t232 pages=24 -->
-Tableau n° 3 :  reports de crédits 2024 sur l’exercice 2025 (en M€)
+- **Titre** : Tableau n° 3 :  reports de crédits 2024 sur l’exercice 2025 (en M€)
 
 |  | Programme 119 › AE | Programme 119 › CP | Programme 122 › AE | Programme 122 › CP | Total mission RCT › AE | Total mission RCT › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits disponibles fin 2024 | 202 | 83 | 151 | 160 | 353 | 243 |
 | Reports sur 2025 | 11 | 18 | 86 | 124 | 97 | 142 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les reports de CP vers le programme 119 ont principalement porté sur des dotations de soutien à l’investissement, pour un montant total de 16,3 M€. Ils comprennent 10 M€ correspondant à une fraction du fonds de soutien à l’entretien du réseau routier local, votée en loi de fin de gestion pour 2024, ainsi que 6,3 M€ au titre d’un reliquat de DSIL exceptionnelle, destiné à être transférée vers le programme 123 afin de financer un dispositif de relance outre-mer.
 
@@ -597,10 +591,8 @@ Au total, parmi les deux programmes de la mission, le programme 122 a été dest
 
 En 2025, le montant total des crédits mis en réserve s’est élevé à 245,2 M€ en AE et à 264,5 M€ en CP. Ces mises en réserve se sont dénouées en des dégels à hauteur de 129,6 M€ en AE et de 148,7 M€ en CP et en des annulations pour des montants de 115,7 M€ en AE et de 84,6 M€ en CP. Si l’ensemble des crédits mis en réserve ont été ainsi consommés en AE, 31,2 M€ de crédits de CP n’ont pas été exécutés et sont soumis à arbitrage pour report sur 2026.
 
-###### Tableau n° 4 : montant des crédits mis en réserve et utilisation (en AE et en CP, en M€)
-
 <!-- tableau id=p025-t349 pages=25 -->
-Tableau n° 4 :  montant des crédits mis en réserve et utilisation (en AE et en CP, en M€)
+- **Titre** : Tableau n° 4 :  montant des crédits mis en réserve et utilisation (en AE et en CP, en M€)
 
 |  | Mission | Programme | Programme | Mission | Programme | Programme |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -614,9 +606,9 @@ Tableau n° 4 :  montant des crédits mis en réserve et utilisation (en AE et e
 | › Dégels en gestion | 130 | 101 | 29 | 149 | 146 | 2 |
 | › Annulations | 116 | 111 | 5 | 85 | 62 | 22 |
 | › Réserve en fin de gestion | 0 | 0 | 0 | 31 | 6 | 25 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données communiquées par la direction du budget
+- **Source** : Cour des comptes d’après des données communiquées par la direction du budget
+<!-- /tableau -->
 
 [^12]: 12 Cette disposition énumère les programmes pour lesquels les CP disponibles peuvent être reportés, au-delà de la limite globale de 3 % de l'ensemble des crédits initiaux inscrits sur les mêmes titres du programme prévue par la LOLF. Le montant global de report des crédits des programmes bénéficiant de cette dérogation, incluant le programme 122, ne peut cependant excéder 5 % des crédits de paiement ouverts en LFI pour 2024.
 
@@ -690,10 +682,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 29
 
-###### Tableau n° 5 : mouvements de fin de gestion adoptés en LFFG (en M€)
-
 <!-- tableau id=p029-t136 pages=29 -->
-Tableau n° 5 : mouvements de fin de gestion adoptés en LFFG (en M€)
+- **Titre** : Tableau n° 5 : mouvements de fin de gestion adoptés en LFFG (en M€)
 
 |  | AE | Programme 119 › AE | Programme 119 › CP | AE | Programme 122 › AE | Programme 122 › CP | AE | Total mission RCT | Total mission RCT › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,9 +693,9 @@ Tableau n° 5 : mouvements de fin de gestion adoptés en LFFG (en M€)
 | › DSEC |  | 0 | 0 |  | 13,6 | 0 |  | 14 | 0 |
 | › Fonds de reconstruction "tempête Alex" |  | 0 | 0 |  | 0 | -17 |  |  | - 17 |
 | › Aides exceptionnelles (centres municipaux de santé) |  | 0 | 0 |  | 8 | 0 |  | 8 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données communiquées par la DGCL
+- **Source** : Cour des comptes d’après des données communiquées par la DGCL
+<!-- /tableau -->
 
 S’agissant du programme 119, ont été annulés 40 M€ de CP correspondant à l’annulation partielle des crédits mis en réserve sur les dotations d’investissement. Le gestionnaire de programme a de nouveau demandé le report du reliquat de 6,3 M€ de CP sur la DSIL exceptionnelle, en vue d’un transfert au programme 123, le transfert n’ayant pas pu aboutir en 2025 (cf. supra II.A).
 
@@ -748,10 +738,8 @@ S’agissant du programme 122, les CP de la DSEC ont été fortement sollicités
 
 Les crédits de la mission Relations avec les collectivités territoriales ont été consommés à hauteur de 3 805 M€ en AE et de 3 930 M€ en CP, soit respectivement 95 % et 96 % des crédits disponibles. Ces taux d’exécution sont en progression par rapport à ceux constatés en 2024 (92 % en AE et 94 % en CP). Ils diffèrent à l’échelle des deux programmes de la mission : les crédits du programme 119 ont été consommés à hauteur de 96 % en AE et de 99,9 % en CP, tandis que ceux du programme 122 l’ont été respectivement à hauteur de 86 % et de 69 %. Comme c’est le cas depuis 2024, le taux d’exécution du programme 122 a cependant continué à croître en 2025 (+ 15 points de pourcentage en AE, + 7 points en CP).
 
-###### Tableau n° 6 : montant des crédits mis en réserve et utilisation (en AE et en CP, en M€)
-
 <!-- tableau id=p031-t470 pages=31-32 -->
-Tableau n° 6 :  montant des crédits mis en réserve et utilisation (en AE et en CP, en M€)
+- **Titre** : Tableau n° 6 :  montant des crédits mis en réserve et utilisation (en AE et en CP, en M€)
 
 |  | AE | Programme 119 › AE | Programme 119 › CP | AE | Programme 122 › AE | Programme 122 › CP | AE | Total mission RCT | Total mission RCT › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,19 +848,17 @@ Fin 2025, les restes à payer sur AE consommées atteignaient 5,9 Md€, contre 
 
 La diminution des restes à payer en 2025 recouvre des mouvements de sens opposés entre les deux programmes : une baisse de 143 M€ sur le programme 119 et une hausse de 18 M€ sur le programme 122.
 
-###### Tableau n° 7 : restes à payer au 31 décembre 2025 (en Md€)
-
 <!-- tableau id=p035-t286 pages=35 -->
-Tableau n° 7 : restes à payer au 31 décembre 2025 (en Md€)
+- **Titre** : Tableau n° 7 : restes à payer au 31 décembre 2025 (en Md€)
 
 |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (1) | AE consommés 2025 (2) | CP consommés 2025 (3) | Engagements non couverts par des paiements au 31/12/2024 (4) = (1)+(2)-(3) | Variation = (4)-(1) |
 | --- | --- | --- | --- | --- | --- |
 | Total mission RCT | 6 006 | 3 805 | 3 930 | 5 881 | -125 |
 | P119 | 5 698 | 3 464 | 3 607 | 5 556 | -143 |
 | P122 | 307 | 341 | 323 | 325 | 18 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Sur le programme 119, l’année 2025 s’inscrit dans la trajectoire de diminution engagée en 2023 et poursuivie en 2024 (- 2,5 % après - 1,3 % en 2024). Entre fin 2017 et fin 2022, les restes à payer ont connu une trajectoire ascendante, passant de 3,5 Md€ à 5,7 Md€. Depuis 2023, ils connaissent une diminution continue, quoique de moindre ampleur que la hausse précédente. Ce retournement de tendance tient au fait que le montant des CP exécutés au titre des dotations de soutien à l’investissement dépasse celui des AE engagées : pour la première fois à hauteur de 124 M€ en 2023, puis de 31 M€ en 2024 et en dernier lieu de 102 M€ en 2025. Le stock des restes à payer sur ce programme continue toutefois à s’inscrire à un niveau élevé, représentant 1,5 fois le montant total des CP ouverts en LFI pour 2025 sur le programme.
 
@@ -887,19 +873,17 @@ Le gestionnaire de programmes a demandé le report de 2025 à 2026 de l’intég
 
 Les reports de crédits de 2025 à 2026 effectivement arbitrés s’élèvent à 21 M€ en AE et à 164 M€ en CP, en diminution de 76 M€ en AE (-78,3 %) et en progression de 22 M€ (+15,6 %) en CP par comparaison aux reports de 2024 sur 2025.
 
-###### Tableau n° 8 : reports de crédits de 2025 sur 2026 (en M€)
-
 <!-- tableau id=p036-t189 pages=36 -->
-Tableau n° 8 : reports de crédits de 2025 sur 2026 (en M€)
+- **Titre** : Tableau n° 8 : reports de crédits de 2025 sur 2026 (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
 | Total mission RCT | 21 | 164 |
 | P119 | 1 | 7 |
 | P122 | 20 | 157 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les reports obtenus pour le programme 119 s’élèvent à 1 M€ en AE et à 7 M€ en CP.
 
@@ -982,10 +966,8 @@ La Cour formule la recommandation suivante :
 
 Le périmètre des dépenses de guichet du programme 119 est globalement stable, à l’exception du concours « instruction obligatoire », intégré à la DGD des communes (+ 48 M€ en AE et en CP à partir de 2025).
 
-###### Tableau n° 9 : dépenses discrétionnaires et de guichet du programme 119 (en M€)
-
 <!-- tableau id=p041-t437 pages=41 -->
-Tableau n° 9 : dépenses discrétionnaires et de guichet du programme 119 (en M€)
+- **Titre** : Tableau n° 9 : dépenses discrétionnaires et de guichet du programme 119 (en M€)
 
 |  | AE › 2024 | AE › 2025 | AE › 2025-2024 | CP › 2024 | CP › 2025 | CP › 2025-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -995,9 +977,9 @@ Tableau n° 9 : dépenses discrétionnaires et de guichet du programme 119 (en M
 | Programme 119 (en %) |  |  |  |  |  |  |
 | › Dépenses discrétionnaires | 49 % | 46 % | -3 % | 50 % | 48 % | - 2 % |
 | Dépenses de guichet | 51 % | 54 % | 3 % | 50 % | 52 % | 2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En AE comme en CP, les dépenses discrétionnaires marquent un net repli en raison de la diminution des crédits alloués et exécutés aux dotations de soutien à l’investissement.
 
@@ -1030,10 +1012,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 43
 
-###### Tableau n° 10 : dotations de soutien à l’investissement (AE consommées, en M€)
-
 <!-- tableau id=p043-t136 pages=43 -->
-Tableau n° 10 : dotations de soutien à l’investissement (AE consommées, en M€)
+- **Titre** : Tableau n° 10 : dotations de soutien à l’investissement (AE consommées, en M€)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 | Variation 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1043,16 +1023,14 @@ Tableau n° 10 : dotations de soutien à l’investissement (AE consommées, en 
 | DSIL exceptionnelle | 377,4 | -5,1 | -9,2 | -7,9 | -7,8 | 0,1 |
 | DSID part "projets" | 150,7 | 199,8 | 199,9 | 194,5 | 151,2 | -43,3 |
 | Dotations à l'investissement | 2 089,9 | 2 058,6 | 1 775,6 | 1 742,5 | 1 579,6 | -162,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2025, la consommation des CP a elle aussi, quoique dans une moindre mesure, baissé (- 91,3 M€, soit - 5,1 %) et s’est maintenue à un niveau supérieur à celui des AE consommées.
 
-###### Tableau n° 11 : dotations de soutien à l’investissement (CP consommés, en M€)
-
 <!-- tableau id=p043-t351 pages=43 -->
-Tableau n° 11 : dotations de soutien à l’investissement (CP consommés, en M€)
+- **Titre** : Tableau n° 11 : dotations de soutien à l’investissement (CP consommés, en M€)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 | Variation 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1062,9 +1040,9 @@ Tableau n° 11 : dotations de soutien à l’investissement (CP consommés, en M
 | DSIL exceptionnelle | 158,2 | 184,4 | 166,5 | 104,9 | 106,8 | 2,0 |
 | DSID part "projets" | 77,7 | 102,1 | 132,7 | 124,6 | 140,0 | 15,4 |
 | Dotations à l'investissement | 1 704,5 | 1 756,6 | 1 899,5 | 1 773,4 | 1 682,1 | -91,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Sur la période 2016-2025, les consommations d’AE et de CP, exprimées en cumul, se sont respectivement élevées à 18,4 Md€ et à 14,6 Md€, conduisant à un reste à payer de 3,84 Md€ à fin 2025, après 3,94 Md€ fin 2024, 3,97 Md€ fin 2023 et 4,10 Md€ fin 2022 (voir graphique infra).
 
@@ -1229,10 +1207,8 @@ Depuis 2021, trois réformes de la fiscalité locale se sont succédées42 :  la
 
 Ces réformes se sont accompagnées de mesures de compensation pour les collectivités (voir chapitre III infra), dont une part minoritaire émarge sur la mission « Relations avec les collectivités territoriales ». D’autres réformes de la fiscalité locale emportent de même des conséquences sur cette mission. Aucune disposition nouvelle n’est intervenue à ce titre pour la mission « Relations avec les collectivités territoriales » en 2025.
 
-###### Tableau n° 12 : impacts des réformes de la fiscalité locale – mission RCT (CP consommés en M€)
-
 <!-- tableau id=p049-t410 pages=49 -->
-Tableau n° 12 : impacts des réformes de la fiscalité locale – mission RCT (CP consommés en M€)
+- **Titre** : Tableau n° 12 : impacts des réformes de la fiscalité locale – mission RCT (CP consommés en M€)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2024 -2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1243,9 +1219,9 @@ Tableau n° 12 : impacts des réformes de la fiscalité locale – mission RCT (
 | Dotation frais de gestion CVAE/CFE (régions) |  | 107 | 194 | 543 | 0 | -5 |
 | Dotation de compensation DCP (départements) |  | 52 | 0 | 0 | 0 | 0 |
 | Total | 312 | 571 | 515 | 33 | 30 | - 3 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^42]: 42 Voir communication de la Cour à la commission des finances de l’Assemblée nationale en application de l’article 58-2 de la LOLF : l'évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l'impôt, janvier 2025. 43 Des CP ont été consommés à hauteur de 4,7 M€ en 2024, issus de crédits 2023 ayant été reportés car certains arrêtés de versement n’avaient pas pu être exécutés localement avant la fin de gestion.
 
@@ -1276,10 +1252,8 @@ L’article 133 de la LFI pour 2024 a refondu les différentes modalités de fin
 
 En 2024, l’évolution des crédits consommés sur le programme 122 a connu des évolutions divergentes entre les AE (- 25 M€) et les CP (+ 66 M€).
 
-###### Tableau n° 13 : composantes des dépenses du programme 122
-
 <!-- tableau id=p051-t433 pages=51 -->
-Tableau n° 13 : composantes des dépenses du programme 122
+- **Titre** : Tableau n° 13 : composantes des dépenses du programme 122
 
 |  | AE › 2024 | AE › 2025 | AE › 2025-2024 | CP › 2024 | CP › 2025 | CP › 2025-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1295,9 +1269,9 @@ Tableau n° 13 : composantes des dépenses du programme 122
 | › Dépenses de guichet | 41% | 44% | 3% | 58% | 47% | -12% |
 | › Dépenses de fonctionnement | 0,2 % | 0,3 % | 0,1 % | 0,3 % | 0,2 % | 0,0 % |
 | Dépenses d'investissement | 2 % | 2 % | 0 % | 2 % | 2 % | 0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^50]: 50 Auparavant, la compensation de la compétence des régions dans le domaine de la formation professionnelle était assurée par : une part du produit de l’accise sur les énergies (ex-TICPE), le produit des frais de gestion de la CFE, une dotation budgétaire compensant la perte des frais de gestion de la TH (instituée en LFI pour 2021), une dotation budgétaire compensant la perte des frais de gestion de la CVAE (instituée en LFI pour 2023), une dotation budgétaire compensant la baisse des impôts de production (laquelle a entraîné une baisse des frais de gestion de CFE et de CVAE).
 
@@ -1328,10 +1302,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 En novembre 2023, la tempête Ciaran, qui a frappé le nord-ouest de la France, puis des épisodes de pluie importants en janvier 2024 ont entraîné des inondations dans le Nord et le Pas-de-Calais qui ont également impacté la consommation de crédits exceptionnels en 2025.
 
-###### Tableau n° 14 : les incidences des tempêtes Alex, Ciaran et des inondations dans le Nord de la France sur les dépenses d’intervention discrétionnaires (en M€)
-
 <!-- tableau id=p053-t211 pages=53 -->
-Tableau n° 14 : les incidences des tempêtes Alex, Ciaran et des inondations dans le Nord de la France sur les dépenses d’intervention discrétionnaires (en M€)
+- **Titre** : Tableau n° 14 : les incidences des tempêtes Alex, Ciaran et des inondations dans le Nord de la France sur les dépenses d’intervention discrétionnaires (en M€)
 
 |  | AE › 2020 | AE › 2021 | AE › 2022 | AE › 2023 | AE › 2024 | AE › 2025 | AE › 2025 -2024 | CP › 2020 | CP › 2021 | CP › 2022 | CP › 2023 | CP › 2024 | CP › 2025 | CP › 2025 -2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1345,9 +1317,9 @@ Tableau n° 14 : les incidences des tempêtes Alex, Ciaran et des inondations da
 | Total Ciaran et inondations Bretagne et Hauts-de-France | 0,0 | 0,0 | 0,0 | 0,0 | 121,3 | 37,8 | - 83,5 | 0,0 | 0,0 | 0,0 | 0,0 | 39,7 | 39,7 | 0,0 |
 | Total général | 25,7 | 122,9 | 135,3 | 12,0 | 138,3 | 57,8 | - 80,5 | 25,7 | 20,9 | 67,3 | 61,0 | 53,6 | 54,7 | 1,1 |
 | En % des dépenses discrétionnaires du P122 | 87,1 % | 99,2 % | 95,7 % | 31,0 % | 66,1 % | 31,6 % | -34,5% | 39,3 % | 38,4 % | 75,8 % | 63,7 % | 53,7 % | 33,3 % | - 20,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Deux dispositifs exceptionnels sont intervenus en complément des crédits provenant de la ligne DSEC pour faire face aux conséquences de la tempête Alex.
 
@@ -1647,10 +1619,8 @@ En 2025, la TVA reste le premier transfert financier de l’État aux collectivi
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 15 : évolution des recettes de TVA transférées par l’État aux collectivités entre 2021 et 2025 (en M€)
-
 <!-- tableau id=p066-t150 pages=66 -->
-Tableau n° 15 : évolution des recettes de TVA transférées par l’État aux collectivités entre 2021 et 2025 (en M€)
+- **Titre** : Tableau n° 15 : évolution des recettes de TVA transférées par l’État aux collectivités entre 2021 et 2025 (en M€)
 
 |  |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,11 +1636,10 @@ Tableau n° 15 : évolution des recettes de TVA transférées par l’État aux 
 | Total TVA |  | 37 412 | 40 926 | 52 085 | 52 100 | 52 716 |
 | Total des transferts financiers (en CP) |  | 137 743 | 142 391 | 152 194 | 151 315 | 156 868 |
 | Part de la TVA dans les transferts |  | 27,2 % | 28,7 % | 34,2 % | 34,4 % | 33,6 % |
+
+- **Source** : Cour des comptes d’après des données communiquées par la direction générale des finances publiques et la direction du budget
+- **Note** : la TVA versée aux départements au titre de la suppression de la THRP compense aux départements la réaffectation aux communes de la part départementale de la taxe foncière sur les propriétés bâties, en compensation pour ces dernières de la suppression de la THRP.
 <!-- /tableau -->
-
-Source : Cour des comptes d’après des données communiquées par la direction générale des finances publiques et la direction du budget
-
-Note : la TVA versée aux départements au titre de la suppression de la THRP compense aux départements la réaffectation aux communes de la part départementale de la taxe foncière sur les propriétés bâties, en compensation pour ces dernières de la suppression de la THRP.
 
 Par ailleurs, la part des prélèvements sur recettes dans le total des transferts financiers atteint 29,4 % en 2025, soit un niveau un peu moins élevé qu’en 2024 ou 2023 (29,6 %).
 
@@ -1752,10 +1721,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT AU FINANCEMENT DES COLLECTIVITÉS TERRITORIA
 
 Entre 2020 et 2025, les transferts financiers de l’État aux collectivités territoriales ont progressé, en CP, de 42,5 Md€, soit de 37,1 %.
 
-###### Tableau n° 16 : évolution des transferts financiers entre 2020 et 2025 (en Md€)
-
 <!-- tableau id=p067-t220 pages=67 -->
-Tableau n° 16 : évolution des transferts financiers entre 2020 et 2025 (en Md€)
+- **Titre** : Tableau n° 16 : évolution des transferts financiers entre 2020 et 2025 (en Md€)
 
 |  |  |
 | --- | --- |
@@ -1764,9 +1731,9 @@ Tableau n° 16 : évolution des transferts financiers entre 2020 et 2025 (en Md�
 | Baisse des contreparties de dégrèvements | - 18,3 |
 | Autres transferts | \+ 13,5 |
 | Transferts financiers en 2025 | 156,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données communiquées par la direction générale des finances publiques et la direction du budget
+- **Source** : Cour des comptes, d’après des données communiquées par la direction générale des finances publiques et la direction du budget
+<!-- /tableau -->
 
 Cette évolution résulte principalement de la montée en charge, à compter de 2021, des fractions de TVA transférées aux collectivités territoriales, en compensation des réformes de la taxe d’habitation sur les résidences principales et de la cotisation sur la valeur ajoutée des entreprises (+47,3 Md€ entre 2020 et 2025). Corrélativement, les contreparties de dégrèvements ont baissé de 18,3 Md€.
 
@@ -1779,10 +1746,8 @@ En 2025, la « TVA transférée depuis 2021 » (47,3 Md€) correspond, sur ce p
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### Tableau n° 17 : comparaison des recettes de TVA 2025 avec les recettes de THRP et de CVAE de 2020 (en Md€)
-
 <!-- tableau id=p068-t149 pages=68 -->
-Tableau n° 17 : comparaison des recettes de TVA 2025 avec les recettes de THRP et de CVAE de 2020 (en Md€)
+- **Titre** : Tableau n° 17 : comparaison des recettes de TVA 2025 avec les recettes de THRP et de CVAE de 2020 (en Md€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1796,9 +1761,9 @@ Tableau n° 17 : comparaison des recettes de TVA 2025 avec les recettes de THRP 
 | TVA de compensation CVAE (communes, EPCI, départements, régions) |  | \+21,5 |
 | Fraction supplémentaire de TVA pour les départements |  | \+0,25 |
 | Écart |  | \+ 6,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Sur ce périmètre, la comparaison entre le total de référence 2020 (41 Md€) et les fractions de TVA de compensation THRP/CVAE en 2025 (47,5 Md€) fait apparaître un écart positif de + 6,1 Md€, soit + 15,9 % en faveur des collectivités. Cet écart est exprimé en valeur nominale et ne tient pas compte de l’inflation intervenue entre 2020 et 2025. Après déduction de l’inflation, il se réduit à une augmentation de 0,5 point en euros constants.
 
@@ -1841,10 +1806,8 @@ Au niveau des programmes, les évolutions sont elles aussi concentrées. La plus
 
 Le montant de 46,6 Md€ de TVA versée aux collectivités en 2024 en compensation de la suppression de la THRP et de la CVAE intégrait une régularisation négative de 409,6 M€ au titre de l’année 2023 (en raison d’une TVA 2023 définitive inférieure à la prévision initiale et à l’actualisation de fin d’année), ainsi qu’une régularisation négative de 1,9 Md€ pour les collectivités au titre de l’année 2024. Cette régularisation a été effectuée lors de la liquidation de novembre 2024 en raison du constat d’une surestimation de la prévision initiale lors de l’actualisation réalisée fin 2024. Toutefois, la TVA 2024 définitive ayant été supérieure à l’actualisation de la fin de l’année 2024, un reversement a été effectué aux collectivités en 2025 à hauteur de 128,6 M€. Les régularisations intervenues en 2024 et 2025 expliquent la hausse de la TVA versée aux collectivités en 2025 par rapport à 2024.
 
-###### Tableau n° 18 : TVA dues au titre de 2024 et de 2025 et versées en 2024 et en 2025 (en M€)
-
 <!-- tableau id=p070-t362 pages=70 -->
-Tableau n° 18 : TVA dues au titre de 2024 et de 2025 et versées en 2024 et en 2025 (en M€)
+- **Titre** : Tableau n° 18 : TVA dues au titre de 2024 et de 2025 et versées en 2024 et en 2025 (en M€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1858,9 +1821,9 @@ Tableau n° 18 : TVA dues au titre de 2024 et de 2025 et versées en 2024 et en 
 | Versement en 2025 aux collectivités de la régularisation positive au titre de 2024 |  | \+ 128,6 |
 | Non-versement en 2025 de l’incrémentation de la dynamique positive entre 2023 et 2025 du forfait de 250 M€ attribué aux départements |  | - 65,5 |
 |  | TVA versée en 2025 | 52 716,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données communiquées par la direction générale des finances publiques et la direction du budget
+- **Source** : Cour des comptes, d’après des données communiquées par la direction générale des finances publiques et la direction du budget
+<!-- /tableau -->
 
 [^66]: 66 Si elle est intervenue en 2024, elle se rattache à la TVA due au titre de 2023. 67 Si elle est intervenue en 2025, elle se rattache à la TVA due au titre de 2024.
 
@@ -2038,10 +2001,8 @@ ANNEXES
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p080-t161 pages=80 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- |

@@ -270,8 +270,9 @@ Cette diminution tient toutefois du trompe l’œil : à périmètre constant, l
 
 Les crédits des programmes de la mission « Solidarité, insertion
 
-<!-- tableau id=p013-t150 pages=13 unite="(en millions d’euros et en pourcentage)" -->
-et égalité des chances » en LFI 2024 et en PLF 2025
+<!-- tableau id=p013-t150 pages=13 -->
+- **Titre** : et égalité des chances » en LFI 2024 et en PLF 2025
+- **Unité** : (en millions d’euros et en pourcentage)
 
 | Programme | LFI 2024 › AE | LFI 2024 › CP | PLF 2025 › AE | PLF 2025 › CP | Variation 2025/2024 › AE | Variation 2025/2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -281,9 +282,9 @@ et égalité des chances » en LFI 2024 et en PLF 2025
 | TOTAL (périmètre constant) | 29 743,1 | 29 744,2 | 30 377,2 | 30 373,6 | \+ 2,13 % | \+ 2,12 % |
 | Programme 124 « Conduite et soutien des politiques sanitaires et sociales » (programme supprimé) | 1 257,9 | 1 354,7 | 0,0 | 0,0 | - 100,00 % | - 100,00 % |
 | TOTAL (périmètre courant) | 31 001,0 | 31 098,9 | 30 377,2 | 30 373,6 | - 2,01 % | - 2,33 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 Les rapporteurs spéciaux relèvent également que, et ce n’est pas un hasard, la consolidation des fonctions support s’est fait au profit de la mission « Travail et emploi », qui enregistre une forte diminution de ces crédits à périmètre constant, et non au profit de la mission « Solidarité » dont les crédits augmentent à périmètre constant, alors qu’au dire de l’administration le choix de la mission récipiendaire importait peu. La rationnalisation administrative rejoint donc le souci de l’affichage : au lieu d’afficher une mission en très forte hausse et une mission en très forte baisse, le PLF pour 2025 donne à voir des variations atténuées par rapport à la LFI pour 2024.
 
@@ -300,8 +301,9 @@ En 2024, la mission a connu, selon le directeur général de la cohésion social
 
 Cette somme, qui correspond aux seuls crédits annulés sur les trois programmes restants de la mission (à l’exclusion donc des 20 millions d’euros annulés sur le programme 124 depuis supprimé), a porté principalement sur le programme 157 « Handicap et dépendance », mais a également touché les programmes 304 et 137.
 
-<!-- tableau id=p014-t238 pages=14 unite="(en millions d’euros)" -->
-Récapitulatif de l’exécution du premier semestre 2024
+<!-- tableau id=p014-t238 pages=14 -->
+- **Titre** : Récapitulatif de l’exécution du premier semestre 2024
+- **Unité** : (en millions d’euros)
 
 | Programme | + | LFI 2024 | Reports entrants de 2023 | Annulations premier semestre | Crédits gelés premier semestre | Autres mouvements premier semestre | Crédits engagés au 30 juin | Crédits disponibles au 30 juin |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,9 +315,9 @@ Récapitulatif de l’exécution du premier semestre 2024
 |  | CP | 77,4 | 0,9 | 7,0 | 0,0 | 0,0 | 17,0 | 54,3 |
 | Total mission | AE | 29 743,1 | 58,6 | 287,0 | 241,0 | - 17,1 | 27 288,3 | 1 968,2 |
 |  | CP | 29 744,2 | 91,1 | 287,0 | 241,0 | - 17,1 | 15 072,8 | 14 217,4 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 a) Le programme « Inclusion sociale et protection des personnes » (P304),
 
@@ -369,8 +371,9 @@ Au second semestre 2024, de nouvelles mises en réserve (« surgels ») ont ét�
 
 Récapitulatif des mises en réserve, hors titre 2, appliquées en 2024
 
-<!-- tableau id=p016-t150 pages=16 unite="(en millions d’euros et en pourcentages)" -->
-sur les trois programmes restants de la mission
+<!-- tableau id=p016-t150 pages=16 -->
+- **Titre** : sur les trois programmes restants de la mission
+- **Unité** : (en millions d’euros et en pourcentages)
 
 | Programme | + | LFI 2024 | Réserve initiale | Réserve au 8 avril 2024 | Réserve au 14 août 2024 | Part des crédits initialement budgétés mis en réserve |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -382,9 +385,9 @@ sur les trois programmes restants de la mission
 |  | CP | 77,4 | 4,2 | 0,0 | 0,0 | 0,0 % |
 | Total mission | AE | 29 743,1 | 152,5 | 244,3 | 688,9 | 4,7 % |
 |  | CP | 29 744,2 | 152,5 | 244,3 | 688,9 | 4,7 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 Ces surgels se sont principalement concentrés sur le programme 304, dont la mise en réserve a été portée à 539,6 millions d’euros (soit 3,8 % des crédits) et le programme 157 à hauteur de 149,3 millions d’euros (soit 1 % des crédits).
 
@@ -628,8 +631,9 @@ S’il est heureux que certaines moindres dépenses permettent à peu de frais d
 
 Les rapporteurs spéciaux prennent acte de l’augmentation des crédits, à périmètre constant, de la mission « Solidarité, insertion et égalité des chances ».
 
-<!-- tableau id=p028-t348 pages=28 unite="(en millions d’euros et en pourcentage)" -->
-Évolution des crédits consacrés aux principaux dispositifs portés par la mission
+<!-- tableau id=p028-t348 pages=28 -->
+- **Titre** : Évolution des crédits consacrés aux principaux dispositifs portés par la mission
+- **Unité** : (en millions d’euros et en pourcentage)
 
 |  |  | PLF 2024 | PLF 2024 › AE | PLF 2024 | PLF 2024 › CP | PLF 2025 | PLF 2025 › AE | PLF 2025 | PLF 2025 › CP |  | Évolution › 2025/2024 › AE | Évolution › 2025/2024 | Évolution › 2025/2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,9 +660,9 @@ Les rapporteurs spéciaux prennent acte de l’augmentation des crédits, à pé
 |  | Lutte contre les violences et la prostitution |  | 38,1 |  | 38,1 |  | 38,4 |  | 38,4 |  | \+ 0,8 % |  | \+ 0,8 % |
 |  | dont allocation financière d’insertion sociale (AFIS) |  | 1,8 |  | 1,8 |  | 2,1 |  | 2,1 |  | \+ 16,7 % |  | \+ 16,7 % |
 |  | Aide universelle d’urgence pour les victimes de violences conjugales | 13,0 |  | 13,0 |  | 20,4 |  | 20,4 |  | \+ 56,9 % |  | \+ 56,9 % |  |
-<!-- /tableau -->
 
-Source : commission de finances du Sénat, d’après les documents budgétaires
+- **Source** : commission de finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: - 29 - -->
@@ -733,7 +737,7 @@ pour l’État
 Pour l’État, le coût de la recentralisation peut paraître important au regard des crédits inscrits en dépenses sur la mission « Solidarité, insertion et égalité des chances » : 690,2 millions d’euros en 2022 et 746,8 millions d’euros en 2023. Toutefois, en tenant compte des reprises de recettes réalisée en vertu du droit à compensation, le coût net pour l’État de la recentralisation apparaît très maîtrisé : 35 millions d’euros en 2022 et 68 millions d’euros en 2023.
 
 <!-- tableau id=p032-t317 pages=32 -->
-Coût financier théorique de l’État au titre de la recentralisation
+- **Titre** : Coût financier théorique de l’État au titre de la recentralisation
 
 |  | 2022 | 2023 |
 | --- | --- | --- |
@@ -746,9 +750,9 @@ Coût financier théorique de l’État au titre de la recentralisation
 | ›› Pyrénées-Orientales | 136 934 363 € | 136 856 744 € |
 | ›› Seine-Saint-Denis | 518 240 541 € | 503 645 349 € |
 | › Gain (+) ou perte (-) théorique pour l’État | - 35 020 314 € | - 68 184 079 € |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les données transmises par la DGCL
+- **Source** : commission des finances du Sénat, d’après les données transmises par la DGCL
+<!-- /tableau -->
 
 Surtout, la recentralisation permet de protéger efficacement les départements expérimentateurs contre « l’effet ciseau » qu’implique à la fois les dépenses de RSA en continue augmentation et la volatilité des recettes de droits de mutations à titre onéreux (DMTO).
 
@@ -891,8 +895,9 @@ Les crédits à destination des départements connaissent une hausse significati
 
 Évolution des dépenses de l’État en soutien aux politiques départementales
 
-<!-- tableau id=p039-t325 pages=39 unite="(en millions d’euros et en pourcentage)" -->
-de l’enfance entre la LFI 2024 et le PLF 2025
+<!-- tableau id=p039-t325 pages=39 -->
+- **Titre** : de l’enfance entre la LFI 2024 et le PLF 2025
+- **Unité** : (en millions d’euros et en pourcentage)
 
 |  | LFI 2024 | PLF 2025 | Évolution 2025/2024 |
 | --- | --- | --- | --- |
@@ -906,9 +911,9 @@ de l’enfance entre la LFI 2024 et le PLF 2025
 | dont Ségur PMI | 20,0 | 20,0 | 0 % |
 | dont soulte Castex | 14,0 | 14,0 | 0 % |
 | Total | 323,7 | 305,3 | - 5,7 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 Si l’on prend en compte cet amendement, les crédits dédiés à la prise en charge des MNA augmentent toujours par rapport à la LFI pour 2024 (+ 1,6 %). Toutefois, les crédits dédiés à la stratégie nationale de protection de l’enfance passent de 140 à 120 millions d’euros (- 14,3 %). Si le Gouvernement mentionne que cette baisse tient simplement compte du niveau de consommation constaté, il omet de mentionné, comme l’a indiqué l’ADF aux rapporteurs spéciaux, que les financements sont décaissés à l’été ce qui ne laisse guère de temps aux départements pour les consommer. Enfin, les crédits dédiés aux actions nationales (plan visant à éviter les sorties « sèches » de l’ASE des jeunes majeurs, compensation du Ségur dans les centres de protection maternelle infnatile (PMI) et compensation des revalorisations salariales via la « soulte Castex ») n’évoluent pas. Ainsi, les crédits proposés dans le PLF pour 2025 sont inférieurs de 5,7 % aux crédits ouverts en LFI pour 2024, soit bien en deçà des besoins.
 
@@ -992,8 +997,9 @@ Le projet de loi de finances pour 2025 prévoit d’ouvrir 147,4 millions d’eu
 
 Évolution des crédits nationaux en faveur de l’aide alimentaire
 
-<!-- tableau id=p043-t343 pages=43 unite="(en millions d’euros)" -->
-entre la LFI 2024 et le PLF 2025
+<!-- tableau id=p043-t343 pages=43 -->
+- **Titre** : entre la LFI 2024 et le PLF 2025
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2024 | PLF 2025 | Évolution |
 | --- | --- | --- | --- |
@@ -1005,9 +1011,9 @@ entre la LFI 2024 et le PLF 2025
 | dont aide alimentaire déconcentrée | 19,3 | 19,3 | \+ 0,0 % |
 | dont subvention pour charge de service public à FranceAgriMer | 2,9 | 3,5 | \+ 20,7 % |
 | dont Fonds pour les nouvelles solidarités alimentaires et Programme "Mieux manger pour tous" | 70,0 | 80,0 | \+ 14,3 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 Cette hausse est bien plus modeste que la hausse proposée dans la LFI pour 2023 (+ 21,6 %). Elle dissimule toutefois des avancées notables. En effet, alors que dans le PLF pour 2024 l’augmentation des crédits était particulièrement sensible s’agissant de la participation de l’État aux refus d’apurement au titre du FEAD (+ 14,3 millions d’euros)2, cette dépense connait une importante diminution dans le PLF pour 2025 (- 13,9 millions d’euros).
 
@@ -1034,17 +1040,18 @@ En 2024, les crédits supplémentaires annoncés dans le Pacte des solidarités,
 
 Répartition des crédits du programme « Mieux manger pour tous »
 
-<!-- tableau id=p044-t693 pages=44 unite="(en millions d’euros)" -->
-entre 2023 et 2025
+<!-- tableau id=p044-t693 pages=44 -->
+- **Titre** : entre 2023 et 2025
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2023 | LFI 2024 | PLF 2025 |
 | --- | --- | --- | --- |
 | dont volet national | 40 | 40 | 40 |
 | dont volet local | 20 | 30 | 40 |
 | Programme Mieux manger pour tous | 60 | 70 | 80 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après la DGCS
+- **Source** : commission des finances du Sénat, d’après la DGCS
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: - 45 - -->
@@ -1205,16 +1212,17 @@ Au sein du programme 137, les financements spécifiquement alloués aux politiqu
 
 Évolution des crédits destinés spécifiquement à la lutte
 
-<!-- tableau id=p053-t346 pages=53 unite="(en millions d’euros)" -->
-contre les violences faites aux femmes
+<!-- tableau id=p053-t346 pages=53 -->
+- **Titre** : contre les violences faites aux femmes
+- **Unité** : (en millions d’euros)
 
 |  | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2024 › AE | 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits ouverts en LFI | 13,5 | 13,8 | 29,5 | 22,3 | 24,9 | 28 | 35,2 | 38,4 | 51,1 | 51,1 | 58,8 | 58,8 |
 | Crédits consommés | 19,9 | 20,1 | 32,1 | 25,5 | 30 | 33,2 | 40,5 | 43,5 |  |  |  |  |
-<!-- /tableau -->
 
-Source :commission des finances du Sénat, d’après les documents budgétaires et les réponses au questionnaire des rapporteurs spéciaux
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires et les réponses au questionnaire des rapporteurs spéciaux
+<!-- /tableau -->
 
 Cette progression a été particulièrement rapide lors de la mise en œuvre de plusieurs mesures.
 
@@ -1257,7 +1265,7 @@ Barème de l’aide universelle d’urgence pour les victimes de violences conju
 du 1er avril 2024 au 31 mars 2025
 
 <!-- tableau id=p055-t472 pages=55 -->
-(Métropole, DOM, hors Mayotte)
+- **Titre** : (Métropole, DOM, hors Mayotte)
 
 | Ressources nettes mensuelles |  | Nombre d’enfant de moins de 21 ans à charge › Pas d’enfant | Nombre d’enfant de moins de 21 ans à charge › 1 enfant | Nombre d’enfant de moins de 21 ans à charge › 2 enfants | Nombre d’enfant de moins de 21 ans à charge › 3 enfants | Nombre d’enfant de moins de 21 ans à charge | Nombre d’enfant de moins de 21 ans à charge › par enfant supplémentaire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1275,11 +1283,10 @@ du 1er avril 2024 au 31 mars 2025
 | › 4615,67€ |  |  |  |  |  |  |  |
 | Supérieures ou égales |  |  |  |  | 559,42 € | 101,71 € |  |
 | à 4615,68€ |  |  |  |  |  |  |  |
+
+- **Note** : en bleu, les cas où l’AUU est attribuée sous forme de prêt.
+- **Source** : réponses au questionnaire des rapporteurs spéciaux
 <!-- /tableau -->
-
-Note : en bleu, les cas où l’AUU est attribuée sous forme de prêt.
-
-Source : réponses au questionnaire des rapporteurs spéciaux
 
 [^1]: 1 Décret n° 2023-1088 du 24 novembre 2023 relatif à l’aide universelle d’urgence pour les personnes victimes de violences conjugales.
 
@@ -1301,7 +1308,7 @@ Cette montée en charge abrupte du dispositif s’explique compte tenu des modal
 Le recours à cette nouvelle aide a ensuite connu une diminution progressive : le taux de recours s’est ainsi élevé à plus de 30 % en décembre 2023, mais il était de 14 % en juin et juillet 2024, pour un nombre total de bénéficiaires potentiels estimé à environ 220 000 par an1.
 
 <!-- tableau id=p056-t540 pages=56 -->
-Nombre de bénéficiaires de l’aide universelle d’urgence à mi-2024
+- **Titre** : Nombre de bénéficiaires de l’aide universelle d’urgence à mi-2024
 
 | Nombre de bénéficiaires AUUVV | Décembre 2023 | Janvier-Juillet 2024 | Total |
 | --- | --- | --- | --- |
@@ -1312,9 +1319,9 @@ Nombre de bénéficiaires de l’aide universelle d’urgence à mi-2024
 | dont aides non-remboursables | 37 | 266 | 303 |
 | dont prêts | 0 | 0 | 0 |
 | Total | 5 723 | 20 802 | 26 525 |
-<!-- /tableau -->
 
-Source : réponses au questionnaire budgétaire
+- **Source** : réponses au questionnaire budgétaire
+<!-- /tableau -->
 
 [^1]: 1 Sur la base du nombre de dépôts de plainte pour violences conjugales, des ordonnances de protection, des signalements au parquet pour violences conjugales.
 
@@ -1333,16 +1340,17 @@ Comme les rapporteurs spéciaux le craignaient, les dépenses au titre de l’ai
 
 Pour 2024 en année pleine, le total des aides versées peut être estimé à ce stade à 26 millions d’euros.
 
-<!-- tableau id=p057-t616 pages=57 unite="(en euros)" -->
-Exécution des dépenses au titre de l’AUU au premier semestre 2024
+<!-- tableau id=p057-t616 pages=57 -->
+- **Titre** : Exécution des dépenses au titre de l’AUU au premier semestre 2024
+- **Unité** : (en euros)
 
 | Aide universelle d’urgence | LFI 2024 | Annulations premier semestre | Crédits gelés premier semestre | Autres mouvements premier semestre | Crédits engagés au 30 juin | Crédits disponibles au 30 juin |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 13 028 547 | 3 294 092 | 0 | - 3 000 000 | 8 051 777 | - 1 317 322 |
 | CP | 13 028 547 | 3 294 092 | 0 | - 3 000 000 | 4 635 690 | 2 098 765 |
-<!-- /tableau -->
 
-Source : commission des fnances du Sénat, d’après les réponses au questionnaire budgétaire
+- **Source** : commission des fnances du Sénat, d’après les réponses au questionnaire budgétaire
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: - 58 - -->

@@ -118,7 +118,6 @@ Malgré le très net ralentissement du commerce international, les échanges ext
 
 <!-- p. 9 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 9 -->
-<!-- pied-page: d’article liminaire, la loi organique précitée n’étant pas encore en vigueur. -->
 
 ## II. ÉLÉMENTS CARACTERISTIQUES DE L’EXERCICE 2012
 
@@ -136,7 +135,6 @@ En 2012, le déficit budgétaire de l’Etat (hors FMI) s’est élevé à - 87,
 
 <!-- p. 10 -->
 <!-- entete-page: 10 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: l’Etat au compte d’affectation spéciale « Pensions ». -->
 
 Conformément à l’article 23 de la loi organique, le Haut Conseil des finances publiques (HCFP) s’est prononcé sur le respect des objectifs fixés pour l’année 2012 par la loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques. Le HCFP a pris acte du fait que l’ajustement structurel 2012 avait été en ligne avec les prévisions. Les principaux écarts par rapport aux prévisions de la dernière loi de finances rectificative du 28 décembre 2012 sont les suivants : S’agissant du budget général :
 
@@ -207,10 +205,9 @@ Les faits majeurs de l’année 2012 sont marqués par les actions de soutien de
 | SOLDE DES OPÉRATIONS DE L'EXERCICE (III = II - I) |  |  |  |  | -92 770 | -80 966 | -107 175 |
 <!-- /tableau -->
 
-##### BILAN 2012
-
-<!-- tableau id=p014-t292 pages=14 unite="(En millions €)" -->
-BILAN 2012
+<!-- tableau id=p014-t292 pages=14 -->
+- **Titre** : BILAN 2012
+- **Unité** : (En millions €)
 
 | ACTIF | 2012 | 2011 retraité | 2010 retraité |
 | --- | --- | --- | --- |
@@ -231,10 +228,9 @@ BILAN 2012
 | SITUATION NETTE (III = I - II) | -909 747 | -827 986 | -774 542 |
 <!-- /tableau -->
 
-##### PRINCIPAUX ENGAGEMENTS HORS BILAN 2012
-
-<!-- tableau id=p014-t593 pages=14 unite="(En milliards €)" -->
-PRINCIPAUX ENGAGEMENTS HORS BILAN 2012
+<!-- tableau id=p014-t593 pages=14 -->
+- **Titre** : PRINCIPAUX ENGAGEMENTS HORS BILAN 2012
+- **Unité** : (En milliards €)
 
 |  | 2012 | 2011 retraité | 2010 retraité |
 | --- | --- | --- | --- |
@@ -252,10 +248,9 @@ PRINCIPAUX ENGAGEMENTS HORS BILAN 2012
 
 #### 3. ÉLÉMENTS D’APPRÉCIATION SUR LES FINANCES PUBLIQUES
 
-##### LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
-
-<!-- tableau id=p015-t143 pages=15 unite="(En milliards €)" -->
-LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+<!-- tableau id=p015-t143 pages=15 -->
+- **Titre** : LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+- **Unité** : (En milliards €)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -268,20 +263,18 @@ LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
 
 (2) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-##### L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
-
-<!-- tableau id=p015-t305 pages=15 unite="(En milliards €)" -->
-L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+<!-- tableau id=p015-t305 pages=15 -->
+- **Titre** : L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+- **Unité** : (En milliards €)
 
 | Solde d'exécution des lois de finances | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
 |  | - 56,3 | - 138,0 | - 148,8 | - 90,7 | - 87,1 |
 <!-- /tableau -->
 
-##### L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
-
-<!-- tableau id=p015-t400 pages=15 unite="(En milliards €)" -->
-L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+<!-- tableau id=p015-t400 pages=15 -->
+- **Titre** : L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+- **Unité** : (En milliards €)
 
 | Résultat patrimonial | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -299,14 +292,13 @@ L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
 | --- | --- | --- | --- | --- | --- |
 | Déficit des administrations publiques | 64,3 | 142,2 | 136,8 | 105,4 | 98,2 |
 | Déficit public en pourcentage du PIB total | 3,3 | 7,5 | 7,1 | 5,3 | 4,8 |
+
+- **Source** : Insee, Comptes Nationaux publiés le 15 mai 2013
 <!-- /tableau -->
 
-Source : Insee, Comptes Nationaux publiés le 15 mai 2013
-
-##### L’ÉVOLUTION DE LA DETTE (1) DES AMINISTRATIONS PUBLIQUES
-
-<!-- tableau id=p015-t637 pages=15 unite="(En milliards €)" -->
-L’ÉVOLUTION DE LA DETTE (1) DES AMINISTRATIONS PUBLIQUES
+<!-- tableau id=p015-t637 pages=15 -->
+- **Titre** : L’ÉVOLUTION DE LA DETTE (1) DES AMINISTRATIONS PUBLIQUES
+- **Unité** : (En milliards €)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -355,7 +347,9 @@ S’agissant des comptes spéciaux, les recettes sont diminuées de 7 154 millio
 
 Le total général des recettes y compris fonds de concours a été réajusté à la baisse de 987 millions € se décomposant en - 3 947 millions € sur le budget général et + 2 960 millions € sur les comptes spéciaux. Les recettes fiscales nettes diminuent de 2 392 millions € en raison de l’augmentation des remboursements et dégrèvements (R&D) de 6 033 millions € en AE et en CP et les prélèvements sur recettes augmentent de 184 millions €. Les recettes non fiscales diminuent pour leur part de 1 371 millions €. Au total, les prévisions de recettes rectifiées au 31 décembre 2012 ont évolué comme suit :
 
-<!-- tableau id=p017-t204 pages=17 unite="(En millions €)" -->
+<!-- tableau id=p017-t204 pages=17 -->
+- **Unité** : (En millions €)
+
 | Désignation des recettes | Loi de finances initiale | Loi de finances rectificative n° 2012-354 du 14 mars 2012 | Loi de finances rectificative n° 2012-958 du 16 août 2012 | Loi de finances rectificative n° 2012-1510 du 29 décembre 2012 | Total des prévisions au 31 décembre 2012 |
 | --- | --- | --- | --- | --- | --- |
 | BUDGET GÉNÉRAL |  |  |  |  |  |
@@ -439,7 +433,6 @@ Ces ouvertures ont été entièrement compensées par des annulations de crédit
 
 <!-- p. 21 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 21 -->
-<!-- pied-page: recettes du compte mentionné au I du présent article, qui reprend l’ensemble des droits et obligations de ce fonds.» -->
 
 <!-- tableau id=p021-t103 pages=21 -->
 | B - LES MESURES RÉGLEMENTAIRES |
@@ -789,10 +782,8 @@ En 2012, le budget de l’État compte deux budgets annexes : « Contrôle et ex
 <!-- p. 31 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 EXPOSÉ GÉNÉRAL DES MOTIFS 31 -->
 
-##### E - LES EFFECTIFS
-
 <!-- tableau id=p031-t134 pages=31 -->
-E - LES EFFECTIFS
+- **Titre** : E - LES EFFECTIFS
 
 | Ministères › Affaires étrangères et européennes Agriculture, alimentation, pêche, ruralité et aménagement du territoire Budget, comptes publics, fonction publique et réforme de l'État Culture et communication Défense et anciens combattants Écologie, développement durable, transports et logement Économie, finances et industrie Éducation nationale, jeunesse et vie associative Enseignement supérieur et recherche Intérieur, outre-mer, collectivités territoriales et immigration Justice et libertés Services du Premier ministre Travail, emploi et santé | Co dn ess o 2em 0m 1m p 1la ot ii son Ld F'a Id uP 2'et 0l moa 1rf 2po is ln +oad it Lsi o Fn T gr ea sn ts iofe nr 2ts 0 1e 2n Co dn ess o 2em 0m 1m p 2la ot ii son R (i) (ii) (iii) (iv) › 14.888 15.024 0 14.552 32.361 31.806 79 31.723 140.295 139.495 4 137.048 10.923 10.995 -43 10.773 296.653 293.198 5 287.640 61.420 59.566 -17 58.873 13.714 14.005 1 13.564 958.979 954.860 37 945.694 22.234 17.298 1 12.414 280.337 280.474 97 279.474 75.089 76.887 40 75.526 8.776 9.239 20 8.946 22.027 21.182 -224 20.760 | Ecarts aux plafonds d'emplois (v)=(iv)-(iii)-(ii) › -472 -162 -2.451 -179 -5.563 -676 -442 -9.203 -4.885 -1.097 -1.401 -313 -198 | Variation des emplois 2012/2011 (vi)=(iv)-(i) › -336 -638 -3.247 -150 -9.013 -2.547 -150 -13.285 -9.820 -863 437 170 -1.267 | Effet des mesures de périmètre, des transferts et des Transferts en corrections gestion 2011 techniques de décompte (viii) (vii) › -209 -1 -24 98 -253 1 -29 -56 -286 3 -854 342 -219 -363 414 21 -9.804 2 -184 110 249 37 19 25 -706 -219 | Impact des schémas d'emplois en ETPT (ix)=[(iv)-(iii)]-[(i)-(viii)]-(vii) › -128 -595 -2.997 -134 -8.729 -1.334 -295 -13.715 -15 -666 185 156 -556 |
 | --- | --- | --- | --- | --- | --- |
@@ -1022,7 +1013,9 @@ Le solde structurel et le solde effectif de l’ensemble des administrations pub
 
 1
 
-<!-- tableau id=p041-t245 pages=41 unite="(En points de produit intérieur brut)" -->
+<!-- tableau id=p041-t245 pages=41 -->
+- **Unité** : (En points de produit intérieur brut)
+
 |  |  | Exécution 2012 | Soldes prévus par la loi de programmation des finances publiques | Ecart avec les soldes prévus par la loi de programmation des finances publiques |
 | --- | --- | --- | --- | --- |
 | Solde structurel (1) |  | - 3,9 | - 3,6 | - 0,3 |
@@ -1063,7 +1056,7 @@ I – Le résultat budgétaire de l’État en 2012 est arrêté à la somme de 
 2
 
 <!-- tableau id=p043-t215 pages=43 -->
-sommes mentionnées dans le tableau ci-après :
+- **Titre** : sommes mentionnées dans le tableau ci-après :
 
 |  | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- |
@@ -1116,7 +1109,7 @@ Exposé des motifs : Le I de l’article 37 de la loi organique n°2001-692 du 1
 Le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année 2012 est arrêté aux sommes présentées dans le tableau de financement ci-après :
 
 <!-- tableau id=p045-t197 pages=45 -->
-1
+- **Titre** : 1
 
 |  | BESOIN DE FINANCEMENT | Exécution 2012 (en milliards €) |  |
 | --- | --- | --- | --- |
@@ -1211,7 +1204,7 @@ Exposé des motifs : Conformément au III de l’article 37 de la loi organique 
 Le montant des autorisations d’engagement engagées sur le budget général au titre de l’année 2012 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p051-t188 pages=51 -->
-1
+- **Titre** : 1
 
 | Désignation des missions et des programmes | + | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1531,7 +1524,7 @@ I. Le montant des autorisations d’engagement engagées sur les budgets annexes
 1
 
 <!-- tableau id=p061-t206 pages=61 -->
-2
+- **Titre** : 2
 
 | Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non |
 | --- | --- | --- | --- | --- |
@@ -1594,7 +1587,7 @@ Exposé des motifs : L’origine des ouvertures complémentaires par programme e
 I. Le montant des autorisations d’engagement engagées sur les comptes spéciaux dont les opérations se poursuivent en 2013 est arrêté, au 31 décembre 2012, par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p063-t222 pages=63-65 -->
-1
+- **Titre** : 1
 
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées (en euros) |
 | --- | --- | --- | --- |
@@ -1690,7 +1683,7 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2013 sont arrêtés, au 31 décembre 2012, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p065-t412 pages=65-67 -->
-3
+- **Titre** : 3
 
 | Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
 | --- | --- | --- | --- | --- |
@@ -1807,7 +1800,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2013 sont arrêtés, à la date du 31 décembre 2012, aux sommes ci-après :
 
 <!-- tableau id=p068-t380 pages=68-69 -->
-5
+- **Titre** : 5
 
 | Désignation des comptes spéciaux | Soldes au 31 décembre 2012 › Débiteurs (en euros) | Soldes au 31 décembre 2012 › Créditeurs (en euros) |
 | --- | --- | --- |
@@ -1870,7 +1863,7 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2013 à l’excepti
 <!-- /tableau -->
 
 <!-- tableau id=p069-t600 pages=69 -->
-L’origine des majorations du découvert est détaillée ci-dessous.
+- **Titre** : L’origine des majorations du découvert est détaillée ci-dessous.
 
 | N° des programmes ou comptes | Comptes spéciaux | Découverts complémentaires demandés | Explications |
 | --- | --- | --- | --- |

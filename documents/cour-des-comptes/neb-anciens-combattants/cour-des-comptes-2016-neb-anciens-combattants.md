@@ -176,7 +176,7 @@ Enfin, la Cour recommande que les dépenses afférentes aux exonérations des in
 ## Introduction
 
 <!-- tableau id=p010-t254 pages=10 -->
-A/ Présentation budgétaire des programmes de la mission Anciens combattants, mémoire et liens avec la nation en 2016 (LFI 2016) en M€ :
+- **Titre** : A/ Présentation budgétaire des programmes de la mission Anciens combattants, mémoire et liens avec la nation en 2016 (LFI 2016) en M€ :
 
 | Intitulé du programme | + | AE | CP | % |
 | --- | --- | --- | --- | --- |
@@ -242,10 +242,8 @@ Si l’année 2016 ne comporte pas de mesures nouvelles en revanche le PLF 2017 
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
-### 1.1 La programmation des crédits initiaux
-
 <!-- tableau id=p014-t255 pages=14 -->
-1.1 La programmation des crédits initiaux
+- **Titre** : 1.1 La programmation des crédits initiaux
 
 | M€ | LFI 2015 | Tendanciel | Mesures de périmètres et de transfert | Mesures nouvelles | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -324,7 +322,7 @@ Le programme 158 ne présente pas de mesures d’économie en raison de la parti
 ###### Passage de la LFI 2015 à la LFI 2016
 
 <!-- tableau id=p018-t410 pages=18 -->
-♦ Passage de la LFI 2015 à la LFI 2016
+- **Titre** : ♦ Passage de la LFI 2015 à la LFI 2016
 
 |  | Mesures | Montants (M€) |
 | --- | --- | --- |
@@ -356,7 +354,7 @@ Aucune dépense relevant de l’Etat n’a été transférée à un tiers.
 <!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t201 pages=20 -->
-Tableau de présentation de la gestion des crédits en 2016.
+- **Titre** : Tableau de présentation de la gestion des crédits en 2016.
 
 | M€ |  | AE | P 167 | P 167 › CP | AE | P 169 | P 169 › CP | AE | P 158 › AE | P 158 › CP | AE | Total | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -489,7 +487,7 @@ Le programme 158 n’appelle pas de remarques particulières.
 ###### C/ Les impayés en fin d’exercice
 
 <!-- tableau id=p025-t478 pages=25 -->
-Les impayés en fin d’exercice, au sens budgétaire c’est-à-dire les dettes exigibles et qui auraient dû être payées en 2016), atteignent les montants suivants :
+- **Titre** : Les impayés en fin d’exercice, au sens budgétaire c’est-à-dire les dettes exigibles et qui auraient dû être payées en 2016), atteignent les montants suivants :
 
 | Programmes | Crédits disponibles | Report de charge budgétaire | Report de charge |
 | --- | --- | --- | --- |
@@ -672,10 +670,8 @@ Les programmes158, 167 et 169 ne comportaient aucune dépense d’investissement
 
 ### 2.5 Le financement des opérateurs
 
-###### Subvention des opérateurs
-
 <!-- tableau id=p034-t255 pages=34 -->
-Subvention des opérateurs
+- **Titre** : Subvention des opérateurs
 
 | SCSP – M€ | LFI 2016 | Exécution 2016 | LFI 2017 |
 | --- | --- | --- | --- |

@@ -122,10 +122,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### ENSEIGNEMENT SCOLAIRE
-
 <!-- tableau id=p007-t331 pages=7 -->
-ENSEIGNEMENT SCOLAIRE
+- **Titre** : ENSEIGNEMENT SCOLAIRE
 
 |  |  |
 | --- | --- |
@@ -240,7 +238,7 @@ L’appropriation par les élèves de ces principes et valeurs, énoncés dans l
 ### Indicateur P139.1.2 : Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine
 
 <!-- tableau id=p011-t316 pages=11 -->
-1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+- **Titre** : 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -251,7 +249,7 @@ L’appropriation par les élèves de ces principes et valeurs, énoncés dans l
 ### Indicateur P141.1.1 : Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine
 
 <!-- tableau id=p011-t479 pages=11 -->
-1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+- **Titre** : 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -279,7 +277,7 @@ Au regard des intervalles de confiance spécifiant la marge d'incertitude autour
 ### OBJECTIF MEC.2 : Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants
 
 <!-- tableau id=p012-t396 pages=12 -->
-Indicateur MEC.2.1 : Taux d'accès au diplôme national du brevet (DNB) (du point de vue du citoyen)
+- **Titre** : Indicateur MEC.2.1 : Taux d'accès au diplôme national du brevet (DNB) (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -295,7 +293,7 @@ Source des données : MENJ – DEPP. Champ : enseignements public et privé, Fra
 - dénominateur : population répartie selon les mêmes tranches d’âge. Il s’agit d’un indicateur conjoncturel, qui mesure le taux d’accès d’une population théorique, et non le taux d’accès d’une génération réelle, lequel ne peut être calculé que lorsque celle-ci a atteint 18 ans. En particulier, si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d’accès véritable d’une génération. La population par âge est issue des estimations publiées chaque année par l’INSEE. Les deux dernières années sont soumises à révision ainsi, en 2018, les taux des sessions 2016 et 2017 sont encore provisoires.
 
 <!-- tableau id=p012-t646 pages=12-13 -->
-Indicateur MEC.2.2 : Taux d'accès au baccalauréat (champs public et privé) (du point de vue du citoyen)
+- **Titre** : Indicateur MEC.2.2 : Taux d'accès au baccalauréat (champs public et privé) (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -334,7 +332,7 @@ Mode de calcul : Il s’agit de la proportion de bacheliers dans une génératio
 ### Indicateur MEC.2.3 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus
 
 <!-- tableau id=p014-t149 pages=14 -->
-élevé et qui ne poursuivent ni études, ni formation (champs public et privé) (du point de vue du citoyen)
+- **Titre** : élevé et qui ne poursuivent ni études, ni formation (champs public et privé) (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -388,7 +386,7 @@ Le premier objectif étant dépassé, il n’en reste pas moins que la proportio
 ### OBJECTIF MEC.3 : Favoriser la poursuite d’études des jeunes à l’issue de la scolarité secondaire
 
 <!-- tableau id=p015-t645 pages=15-16 -->
-Indicateur MEC.3.1 : Poursuite d’études des nouveaux bacheliers issus de l’enseignement public et privé (du point de vue du citoyen)
+- **Titre** : Indicateur MEC.3.1 : Poursuite d’études des nouveaux bacheliers issus de l’enseignement public et privé (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -836,7 +834,7 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie p
 ### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p030-t332 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,7 +870,7 @@ Les réalisations de 2014 concernant les anciennes évaluations de fin de CE1 re
 ### INDICATEUR 1.2 Taux de redoublement
 
 <!-- tableau id=p031-t415 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -899,7 +897,7 @@ Dénominateur : effectif de ce niveau scolarisé dans le secteur public à la re
 ### INDICATEUR 1.3 Proportion d'élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p032-t158 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -924,7 +922,7 @@ Mode de calcul :
 ### INDICATEUR 1.4 Scolarisation des élèves du 1er degré en situation de handicap
 
 <!-- tableau id=p032-t479 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -975,7 +973,7 @@ Le sous-indicateur « pourcentage de postes spécialisés en ULIS écoles occup�
 ### INDICATEUR 2.1 Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p034-t534 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,7 +1002,7 @@ La dotation en moyens d’enseignement d’une académie est dite équilibrée l
 ### INDICATEUR 2.2 Écarts de taux d’encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- tableau id=p035-t222 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,10 +1067,8 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1096,8 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 <!-- p. 39 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 39 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t256 pages=39 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,10 +1127,8 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1158,10 +1150,8 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 | Total des AE consommées |  | 21 537 025 821 | 27 039 517 | 9 746 441 |  | 21 573 811 779 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t537 pages=40 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1186,10 +1176,8 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 <!-- p. 41 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 41 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p041-t237 pages=41 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1215,10 +1203,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p041-t651 pages=41 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1232,10 +1218,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p042-t250 pages=42 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1244,30 +1228,24 @@ DÉCRETS DE TRANSFERT
 | Total | 726 300 | 1 147 917 | 726 300 | 1 147 917 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p042-t382 pages=42 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21/03/2018 |  | 243 490 |  | 243 490 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p042-t490 pages=42 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2018 |  | 288 981 |  | 783 385 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p042-t598 pages=42 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1281,10 +1259,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 43 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 43 -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p043-t138 pages=43 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1292,20 +1268,16 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 | Total | 0 | 23 625 | 0 | 23 625 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p043-t257 pages=43 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  |  |  | 2 370 000 |  | 2 370 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p043-t366 pages=43 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1317,10 +1289,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t224 pages=44 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1346,17 +1316,15 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- /tableau -->
 
 <!-- tableau id=p044-t534 pages=44 -->
-(*) hors FDC et ADP pour les montants de la LFI
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI
 
 |  |
 | --- |
 | Total des autorisations de fongibilité asymétrique délivrées au programme : |
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p044-t601 pages=44 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1392,10 +1360,8 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 
 - pour 38 259 € sur le fonds de concours 1-2-00884 « Participations diverses aux dépenses dans le domaine de l’éducation », – pour 23 625 € sur l’attribution de produits 2-2-00088 « Recettes provenant de la rémunération de prestations fournies par l’ensemble des services ».
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p045-t565 pages=45 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1417,10 +1383,9 @@ Hors titre 2, la mise en réserve initiale, calculée sur la base d’un taux de
 
 Concernant le titre 2, la mise en réserve initiale sur le programme hors CAS (70 137 438 €) et CAS (39 841 654 €) a fait l’objet d’un dégel intégral en fin de gestion.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p046-t273 pages=46 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p046-t273 pages=46 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2017 1 | Réalisation 2017 2 | LFI + LFR 2018 3 | Transferts de gestion 2018 4 | Réalisation 2018 5 | Écart à LFI + LFR 2018 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1431,7 +1396,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 | Total | \+17 | 333 708 | 338 535 | \+12 | 336 789 | -1 758 |
 <!-- /tableau -->
 
-<!-- tableau id=p046-t410 pages=46 unite="(en ETPT)" -->
+<!-- tableau id=p046-t410 pages=46 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2018 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2017 sur 2018 (9) | dont impact du schéma d’emplois 2018 sur 2018 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  | -113 | -222 | \+3 809 | \+1 837 | \+1 972 |
@@ -1452,10 +1419,9 @@ L'écart à LFI + LFR est de -1 758 ETPT. Il s'explique par l'EAP de la sous con
 <!-- p. 47 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 47 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p047-t163 pages=47 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p047-t163 pages=47 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1498,10 +1464,8 @@ Le solde des entrées-sorties sur ce programme est de +3 684 ETP. L’écart par
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p048-t189 pages=48 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2018 |
 | --- | --- | --- | --- |
@@ -1518,10 +1482,8 @@ Par convention, la rubrique « Services régionaux » a été complétée avec l
 
 Dans la rubrique « Autres » figurent les enseignants affectés à un poste adapté au centre national d’enseignement à distance (CNED) payés par les rectorats.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p048-t442 pages=48 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -1545,10 +1507,8 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 446
 <!-- p. 49 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 49 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p049-t138 pages=49 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2017 | Prévision LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -1573,10 +1533,9 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 
 Le montant de « l’allocation pour perte d’emplois » s’élève à 13,1 M€. Le raccourcissement du délai de versement de l’allocation de retour à l’emploi aux bénéficiaires du fait du transfert à Pôle emploi de la gestion de cette indemnisation, a généré un dépassement du socle pris en compte pour la construction de la LFI (+9,5 M€).
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p049-t478 pages=49 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p049-t478 pages=49 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -1616,10 +1575,8 @@ La ligne « Débasage de dépenses au profil atypique » correspond à la dépen
 
 La ligne « Autres variations de personnels » correspond principalement à l’économie réalisée au titre du « jour de carence » (-19,3 M€), à l’augmentation des dépenses de l’allocation de retour à l’emploi (+4,6 M€ par rapport à l’exécution 2017 et +9,5 par rapport à la LFI 2018), à la création de l’indemnité compensatrice de l’augmentation de la CSG (+104,0 M€) et aux variations de diverses dépenses (indemnités). Le GVT solde (hors CAS Pensions) s’élève à 107,2 M€ soit 0,76 % des dépenses de la masse salariale hors CAS Pensions, dont -143,4 M€ de GVT négatif et +250,6 M€ de GVT positif.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p050-t312 pages=50 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1631,10 +1588,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts globaux sont calculés à partir du plafond d’emplois de chaque catégorie sur l’ensemble des dépenses constatée en 2018, hors prestations sociales et hors dispositif spécifique à l’apprentissage. S’agissant des coûts d’entrée et des coûts de sortie, la méthode de calcul tient compte des indemnités perçues en moyenne par l’ensemble des agents de la catégorie d’emplois. En 2018, a été introduite l’indemnité compensatoire au titre de la hausse de la CSG versée à l’ensemble des personnels.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p050-t506 pages=50 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1671,7 +1626,7 @@ Les dépenses pédagogiques (6 519 976 €) sont supérieures aux prévisions (1
 Certaines actions pédagogiques liées aux besoins éducatifs particuliers dans l’enseignement du premier degré sont également financées sur ces crédits.
 
 <!-- tableau id=p051-t729 pages=51 -->
-Ces dépenses, qui s’élèvent à 6 519 976 €, sont réparties comme suit :
+- **Titre** : Ces dépenses, qui s’élèvent à 6 519 976 €, sont réparties comme suit :
 
 |  | Titre 3 | Titre 5 | Titre 6 | Total |
 | --- | --- | --- | --- | --- |
@@ -1714,10 +1669,8 @@ Ces dépenses de fonctionnement ont permis le remboursement des frais de déplac
 <!-- p. 53 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 53 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p053-t161 pages=53 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1728,7 +1681,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p053-t403 pages=53 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1761,10 +1714,8 @@ L’essentiel des consommations de ce programme s’effectue en AE = CP. Néanmo
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Enseignement pré-élémentaire
-
 <!-- tableau id=p055-t220 pages=55 -->
-ACTION N° 01 Enseignement pré-élémentaire
+- **Titre** : ACTION N° 01 Enseignement pré-élémentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1774,10 +1725,8 @@ ACTION N° 01 Enseignement pré-élémentaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t375 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1790,10 +1739,8 @@ Prévues en LFI à hauteur de 330 475 €, les dépenses de fonctionnement ont �
 
 Frais de déplacement : 146 244 € (140 000 € prévus en LFI) (cf. autres coûts synthétiques).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p055-t638 pages=55 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1806,10 +1753,8 @@ Des dépenses d’intervention ont été réalisées pour un montant de 93 076 �
 <!-- p. 56 -->
 <!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ACTION N° 02 Enseignement élémentaire
-
 <!-- tableau id=p056-t162 pages=56 -->
-ACTION N° 02 Enseignement élémentaire
+- **Titre** : ACTION N° 02 Enseignement élémentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1819,10 +1764,8 @@ ACTION N° 02 Enseignement élémentaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p056-t318 pages=56 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1834,10 +1777,8 @@ Les crédits de fonctionnement consommés sur cette action concernent les crédi
 
 Frais de déplacement : 2 046 942 € (2 000 000 € prévus en LFI) (cf. autres coûts synthétiques).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p056-t606 pages=56 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1849,10 +1790,8 @@ Des dépenses d’investissement ont été réalisées pour un montant de 16 800
 <!-- p. 57 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 57 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p057-t151 pages=57 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1878,10 +1817,8 @@ Le solde (576 551 €) correspond à des subventions accordées à des associati
 <!-- p. 58 -->
 <!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ACTION N° 03 Besoins éducatifs particuliers
-
 <!-- tableau id=p058-t162 pages=58 -->
-ACTION N° 03 Besoins éducatifs particuliers
+- **Titre** : ACTION N° 03 Besoins éducatifs particuliers
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1891,10 +1828,8 @@ ACTION N° 03 Besoins éducatifs particuliers
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t318 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1905,10 +1840,8 @@ Les crédits de fonctionnement de l’action 03 « Besoins éducatifs particulie
 
 Crédits pédagogiques : 306 215 € (213 592 € prévus en LFI) (cf. autres coûts synthétiques). Frais de déplacement : 3 371 696 € (2 990 000 € prévus en LFI) (cf. autres coûts synthétiques).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t555 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1921,10 +1854,8 @@ Des dépenses d’intervention ont été réalisées pour un montant de 65 853 �
 <!-- p. 59 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 59 -->
 
-### ACTION N° 04 Formation des personnels enseignants
-
 <!-- tableau id=p059-t162 pages=59 -->
-ACTION N° 04 Formation des personnels enseignants
+- **Titre** : ACTION N° 04 Formation des personnels enseignants
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1934,10 +1865,8 @@ ACTION N° 04 Formation des personnels enseignants
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t318 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1953,10 +1882,8 @@ Les crédits de fonctionnement de l’action 04 « Formation des personnels ense
 
 Au titre des subventions pour charges de service public (386 000 €) : Un montant de 386 000 € a été versé à l’institut national supérieur de formation et de recherche pour l’éducation des jeunes handicapés et les enseignements adaptés (INS-HEA) pour l’organisation de formations dans le domaine de l'ASH.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t688 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1970,10 +1897,8 @@ DÉPENSES D’INTERVENTION
 
 Les crédits consommés sur le titre 6 pour un montant de 829 952 € en AE et en CP correspondent à la subvention versée à la Polynésie française (179 750 €) ainsi qu’à des dépenses d’organisation et de déplacement liées à la formation des enseignants du 1er degré (650 202 €).
 
-### ACTION N° 05 Remplacement
-
 <!-- tableau id=p060-t230 pages=60 -->
-ACTION N° 05 Remplacement
+- **Titre** : ACTION N° 05 Remplacement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1981,10 +1906,8 @@ ACTION N° 05 Remplacement
 | Crédits de paiement | 1 851 045 469 | 0 | 1 851 045 469 | 1 757 680 871 | 0 | 1 757 680 871 |
 <!-- /tableau -->
 
-### ACTION N° 06 Pilotage et encadrement pédagogique
-
 <!-- tableau id=p060-t371 pages=60 -->
-ACTION N° 06 Pilotage et encadrement pédagogique
+- **Titre** : ACTION N° 06 Pilotage et encadrement pédagogique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1994,10 +1917,8 @@ ACTION N° 06 Pilotage et encadrement pédagogique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p060-t526 pages=60 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2007,10 +1928,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de l’action 06 « Pilotage et encadrement pédagogique » portent sur les frais de déplacement des personnels de direction et d’inspection et des conseillers pédagogiques (cf. autres coûts synthétiques). Prévues en LFI à hauteur de 6 470 000 €, les dépenses se sont élevées à 6 545 011 € en CP.
 
-### ACTION N° 07 Personnels en situations diverses
-
 <!-- tableau id=p060-t728 pages=60 -->
-ACTION N° 07 Personnels en situations diverses
+- **Titre** : ACTION N° 07 Personnels en situations diverses
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2092,10 +2011,8 @@ Enfin, pour soutenir l’effort d’optimisation des taux d’encadrement, le «
 <!-- p. 65 -->
 <!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Enseignement scolaire public du second degré Programme n° 141 65 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p065-t187 pages=65 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2128,7 +2045,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 mission Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p066-t332 pages=66 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2172,7 +2089,7 @@ Le changement du niveau de l’évaluation (6 e au lieu de CM2) et de son conten
 ### INDICATEUR 1.2 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p067-t454 pages=67 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2202,7 +2119,7 @@ L’évaluation de fin de 3e (fin de cycle 4) sera conduite en 2019. Les résult
 ### INDICATEUR 1.3 Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p068-t508 pages=68 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2224,7 +2141,7 @@ Champ : enseignement public, France métropolitaine + DROM hors Mayotte. Mode de
 ### INDICATEUR 1.4 Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
 <!-- tableau id=p069-t171 pages=69 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,7 +2164,7 @@ Mode de calcul : Pour les premier et troisième sous-indicateurs, il s’agit du
 ### INDICATEUR 1.5 Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p069-t549 pages=69 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2277,7 +2194,7 @@ Mode de calcul : Taux d’accès à un baccalauréat général ou technologique 
 ### INDICATEUR 1.6 Taux de redoublement
 
 <!-- tableau id=p070-t409 pages=70 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2301,7 +2218,7 @@ L’indicateur porte, d’une part, sur les quatre niveaux du collège, d’autr
 ### INDICATEUR 1.7 Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p070-t702 pages=70 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2329,7 +2246,7 @@ Indicateur construit à partir du stock d’élèves en 3e à la rentrée N dans
 ### INDICATEUR 1.8 Scolarisation des élèves du second degré en situation de handicap
 
 <!-- tableau id=p071-t332 pages=71 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2384,7 +2301,7 @@ A cet égard, la formation au certificat d'aptitude professionnelle aux pratique
 ### INDICATEUR 2.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p076-t245 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2472,7 +2389,7 @@ Mode de calcul : Numérateur : bacheliers professionnels, par voie scolaire ou p
 ### INDICATEUR 2.2 Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d'emploi
 
 <!-- tableau id=p078-t170 pages=78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2524,7 +2441,7 @@ Le taux de poursuite d'études des nouveaux bacheliers dans l'enseignement supé
 ### INDICATEUR 3.1 Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p080-t374 pages=80 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2559,7 +2476,7 @@ Les académies pour lesquelles l’écart à la dotation théorique est supérie
 ### INDICATEUR 3.2 Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d’ancienneté et plus en EP
 
 <!-- tableau id=p081-t183 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2585,7 +2502,7 @@ Proportion d’enseignants avec 5 ans et plus d’ancienneté dans un collège e
 ### INDICATEUR 3.3 Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés)
 
 <!-- tableau id=p081-t622 pages=81 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2619,7 +2536,7 @@ Les causes des heures d’enseignement non assurées sont également liées aux 
 ### INDICATEUR 3.4 Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p082-t308 pages=82 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2668,10 +2585,8 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p084-t255 pages=84 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2711,10 +2626,8 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- p. 85 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 85 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p085-t256 pages=85 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2756,10 +2669,8 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p086-t255 pages=86 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2796,10 +2707,8 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- p. 87 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 87 -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p087-t256 pages=87 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2836,10 +2745,8 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- p. 88 -->
 <!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p088-t237 pages=88 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2865,10 +2772,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p088-t651 pages=88 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2882,10 +2787,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p089-t250 pages=89 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2895,30 +2798,24 @@ DÉCRETS DE TRANSFERT
 | Total | 1 374 000 | 2 062 500 | 1 374 000 | 2 062 500 | 206 436 |  | 206 436 |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p089-t393 pages=89 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21/03/2018 | 1 822 678 | 16 119 659 | 1 822 678 | 16 325 693 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p089-t502 pages=89 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2018 |  | 370 180 |  | 1 730 319 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p089-t610 pages=89 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2939,10 +2836,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 90 -->
 <!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p090-t164 pages=90 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2960,20 +2855,16 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 | Total | 22 919 | 151 133 | 22 919 | 151 133 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p090-t402 pages=90 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 | 163 296 194 |  | 163 296 194 |  |  | 5 846 547 |  | 5 846 547 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p090-t511 pages=90 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2989,10 +2880,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2018 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2018.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p091-t352 pages=91 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p091-t352 pages=91 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -3010,10 +2900,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p092-t224 pages=92 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3051,7 +2939,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 <!-- /tableau -->
 
 <!-- tableau id=p092-t673 pages=92 -->
-(*) hors FDC et ADP pour les montants de la LFI
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI
 
 |  |
 | --- |
@@ -3063,10 +2951,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 <!-- p. 93 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 93 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p093-t151 pages=93 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3116,10 +3002,8 @@ Sur le hors titre 2, à hauteur de 1 510 895 € en AE et CP, répartis :
 
 - pour 151 133 € sur l’attribution de produits 06.2.2.262 « Recettes provenant de la rémunération de prestations fournies par l’ensemble des services ».
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p094-t378 pages=94 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3143,10 +3027,9 @@ Concernant le titre 2, la mise en réserve initiale sur le programme hors CAS (1
 <!-- p. 95 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 95 -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p095-t157 pages=95 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p095-t157 pages=95 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2017 1 | Réalisation 2017 2 | LFI + LFR 2018 3 | Transferts de gestion 2018 4 | Réalisation 2018 5 | Écart à LFI + LFR 2018 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3161,7 +3044,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 | Total | \+1 | 451 893 | 461 692 | \+20 | 453 966 | -7 746 |
 <!-- /tableau -->
 
-<!-- tableau id=p095-t368 pages=95 unite="(en ETPT)" -->
+<!-- tableau id=p095-t368 pages=95 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2018 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2017 sur 2018 (9) | dont impact du schéma d’emplois 2018 sur 2018 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  | \+27 | -3 | -49 | -35 | -14 |
@@ -3190,10 +3075,9 @@ L'écart à la LFI+LFR est de -7 746 ETPT soit  1,68 % du plafond du programme (
 <!-- p. 96 -->
 <!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p096-t163 pages=96 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p096-t163 pages=96 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3241,10 +3125,8 @@ Le solde des entrées-sorties sur ce programme s’établit à -2 490 ETP, infé
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p097-t484 pages=97 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2018 |
 | --- | --- | --- | --- |
@@ -3264,10 +3146,8 @@ Le nombre d’ETP au 31/12/2018 est supérieur de 326 ETP à celui constaté au 
 <!-- p. 98 -->
 <!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p098-t136 pages=98 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -3292,10 +3172,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Nombre d’apprentis pour l’année scolaire 2017-2018 791
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p098-t474 pages=98 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2017 | Prévision LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -3325,10 +3203,9 @@ Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 79 M�
 <!-- p. 99 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 99 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p099-t141 pages=99 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p099-t141 pages=99 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -3369,10 +3246,8 @@ Le GVT solde (hors CAS Pensions) s’élève à 142,6 M€ soit 0,65 % des dépe
 
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008, a été versée a 5 300 agents du ministère pour un coût de 2,6 M€.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p099-t713 pages=99-100 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3389,10 +3264,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts globaux sont calculés à partir du plafond d’emplois de chaque catégorie, sur l’ensemble des dépenses exécutées en 2018, hors prestations sociales et hors heures supplémentaires et vacations du dispositif de l’accompagnement qui peuvent être versées à des personnels émargeant sur les autres programmes de la mission.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p100-t267 pages=100 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3449,7 +3322,7 @@ La quasi-totalité de ces dépenses relève du titre 6. Sur les titres 3 et 5, 4
 La Polynésie française est compétente pour l’ensemble de l’enseignement scolaire en application de la loi organique n° 2004-192 du 27 février 2004 et reçoit, à ce titre, une subvention globale de fonctionnement. Cette subvention recouvre des crédits pédagogiques et des crédits de fonctionnement. La dépense a été exécutée pour le montant correspondant à la somme inscrite en LFI 2018 à laquelle se sont ajoutés des crédits issus du fonds de concours INEE.
 
 <!-- tableau id=p102-t346 pages=102 -->
-Elle a été répartie de la façon suivante :
+- **Titre** : Elle a été répartie de la façon suivante :
 
 | Actions | LFI 2018 | Consommé 2018 |
 | --- | --- | --- |
@@ -3493,10 +3366,9 @@ L’augmentation du nombre de services partagés, notamment en collège, a une i
 
 Les dépenses imputées sur les actions 08 et 12 correspondent à des frais de déplacement de personnels exerçant des missions itinérantes (personnels d'orientation et d'inspection) et s’élèvent à 9 280 818 €. Les dépenses imputées sur les autres actions, soit 633 241 €, concernent des missions ponctuelles qui ont fait l’objet de remboursement auprès des personnels.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p103-t228 pages=103 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p103-t228 pages=103 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3540,10 +3412,8 @@ Des subventions ont, en outre, été versées à l'Université Grenoble Alpes au
 <!-- p. 105 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 105 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p105-t161 pages=105 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -3554,7 +3424,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p105-t403 pages=105 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3587,10 +3457,8 @@ L’essentiel des consommations de ce programme s’effectue en AE = CP. Néanmo
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Enseignement en collège
-
 <!-- tableau id=p107-t220 pages=107 -->
-ACTION N° 01 Enseignement en collège
+- **Titre** : ACTION N° 01 Enseignement en collège
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3600,10 +3468,8 @@ ACTION N° 01 Enseignement en collège
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p107-t375 pages=107 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3617,10 +3483,8 @@ Les autres dépenses de fonctionnement, soit 1 743 286 €, correspondent notamm
 
 Par ailleurs, des subventions pour charges de service public ont été versées pour un montant de 220 335 € dont 209 472 € aux opérateurs.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p107-t591 pages=107 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3639,10 +3503,8 @@ Les transferts aux autres collectivités recouvrent les droits d’auteur à hau
 
 Par ailleurs, des subventions ont été versées à hauteur de 1 256 868 € à des associations, à des établissements publics et à des GIP qui apportent localement leur concours à des activités pédagogiques.
 
-### ACTION N° 02 Enseignement général et technologique en lycée
-
 <!-- tableau id=p108-t260 pages=108 -->
-ACTION N° 02 Enseignement général et technologique en lycée
+- **Titre** : ACTION N° 02 Enseignement général et technologique en lycée
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3652,10 +3514,8 @@ ACTION N° 02 Enseignement général et technologique en lycée
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p108-t416 pages=108 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3669,10 +3529,8 @@ Les autres dépenses de fonctionnement, soit 2 150 770 €, correspondent notamm
 
 En outre, des subventions pour charges de service public ont été versées pour un montant global de 191 140 €, dont 100 000 € à l'IEP de Lille et 44 842 € au CIEP.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p108-t652 pages=108 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3684,10 +3542,8 @@ Des dépenses d’investissement ont été réalisées pour un montant de 37 804
 <!-- p. 109 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 109 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p109-t151 pages=109 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3700,10 +3556,8 @@ La consommation au titre des transferts aux ménages correspond à des dépenses
 
 Les transferts aux collectivités territoriales correspondent, d’une part, à la subvention versée à la Polynésie française à hauteur de 776 970 € pour ce qui concerne les dépenses liées à l’enseignement général et technologique en lycée (cf. autres coûts synthétiques transversaux), aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 16 782 490 € et au versement de subventions aux communes et aux départements à hauteur de 4 422 €. Les transferts aux autres collectivités correspondent à des subventions versées à des associations, à des établissements publics, à des GIP et à des organismes étrangers, notamment dans le cadre d’actions internationales.
 
-### ACTION N° 03 Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p109-t464 pages=109 -->
-ACTION N° 03 Enseignement professionnel sous statut scolaire
+- **Titre** : ACTION N° 03 Enseignement professionnel sous statut scolaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3713,10 +3567,8 @@ ACTION N° 03 Enseignement professionnel sous statut scolaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p109-t620 pages=109 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3730,10 +3582,8 @@ Les autres dépenses de fonctionnement, soit 980 585 €, correspondent à des m
 <!-- p. 110 -->
 <!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p110-t151 pages=110 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3743,10 +3593,8 @@ DÉPENSES D’INTERVENTION
 
 Les transferts aux collectivités territoriales correspondent, d’une part, à la subvention versée à la Polynésie française à hauteur de 1 601 678 € pour ce qui concerne les dépenses liées à l’enseignement professionnel sous statut scolaire (cf. autres coûts synthétiques transversaux), aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 8 713 775 € et au versement de subventions aux communes et aux départements à hauteur de 10 000 €. Les transferts aux autres collectivités, à hauteur de 96 711 €, correspondent à des subventions versées à des associations et à des GIP qui apportent localement leur concours à des activités pédagogiques.
 
-### ACTION N° 04 Apprentissage
-
 <!-- tableau id=p110-t414 pages=110 -->
-ACTION N° 04 Apprentissage
+- **Titre** : ACTION N° 04 Apprentissage
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3756,10 +3604,8 @@ ACTION N° 04 Apprentissage
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p110-t570 pages=110 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3774,10 +3620,8 @@ Les autres dépenses correspondent principalement à une subvention versée au R
 <!-- p. 111 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 111 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p111-t151 pages=111 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3787,10 +3631,8 @@ DÉPENSES D’INTERVENTION
 
 Les transferts aux collectivités territoriales : 71 850 € Ces crédits participent au financement des centres de formation d’apprentis (CFA) et des sections d’apprentissage implantées dans 782 EPLE. Au 31 décembre 2017, 38 803 apprentis étaient scolarisés dans ces structures. Les transferts aux autres collectivités : 312 305 € La consommation correspond pour l’essentiel à des subventions versées à des GIP, à des opérateurs et à des associations, majoritairement à un CFA à recrutement national : le CFA des compagnons du devoir qui a accueilli 139 apprentis (effectif au 20 décembre 2017).
 
-### ACTION N° 05 Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p111-t416 pages=111 -->
-ACTION N° 05 Enseignement post-baccalauréat en lycée
+- **Titre** : ACTION N° 05 Enseignement post-baccalauréat en lycée
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3800,10 +3642,8 @@ ACTION N° 05 Enseignement post-baccalauréat en lycée
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p111-t572 pages=111 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3814,10 +3654,8 @@ Frais de déplacement : 1 643 € (cf. coûts synthétiques transversaux).
 
 Les autres dépenses de fonctionnement correspondent à des dépenses pédagogiques.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p111-t733 pages=111 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3830,10 +3668,8 @@ DÉPENSES D’INTERVENTION
 
 Les transferts aux collectivités territoriales correspondent, d’une part, à la subvention versée à la Polynésie française à hauteur de 388 000 € pour ce qui concerne les dépenses liées à l’enseignement professionnel sous statut scolaire (cf. autres coûts synthétiques transversaux) et aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 690 431 €. Les transferts aux autres collectivités correspondent à des subventions versées à des établissements publics et à des associations qui apportent localement leur concours à des activités pédagogiques.
 
-### ACTION N° 06 Besoins éducatifs particuliers
-
 <!-- tableau id=p112-t293 pages=112 -->
-ACTION N° 06 Besoins éducatifs particuliers
+- **Titre** : ACTION N° 06 Besoins éducatifs particuliers
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3843,10 +3679,8 @@ ACTION N° 06 Besoins éducatifs particuliers
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p112-t449 pages=112 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3857,10 +3691,8 @@ Frais de déplacement : 320 117 € (cf. coûts synthétiques transversaux).
 
 Les autres dépenses de fonctionnement correspondent à diverses dépenses pédagogiques.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p112-t610 pages=112 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3875,10 +3707,8 @@ Cette action regroupe les crédits consacrés aux besoins éducatifs dans le cad
 
 Les autres transferts correspondent à des actions pour l’intégration des élèves primo-arrivants, la scolarisation des élèves malades ou handicapés et l’enseignement extérieur à l’EPLE. Le niveau de consommation de crédits constaté sur la seule action 06 ne reflète pas la réalité des moyens effectivement consacrés à l’ensemble de ces dispositifs, la dépense liée aux classes relais et aux SEGPA étant en grande partie intégrée à l’enveloppe globalisée versée aux établissements supports, notamment sur l’action 01 « Enseignement en collège ».
 
-### ACTION N° 07 Aide à l'insertion professionnelle
-
 <!-- tableau id=p113-t280 pages=113 -->
-ACTION N° 07 Aide à l'insertion professionnelle
+- **Titre** : ACTION N° 07 Aide à l'insertion professionnelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3888,10 +3718,8 @@ ACTION N° 07 Aide à l'insertion professionnelle
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t436 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3902,10 +3730,8 @@ Frais de déplacement : 149 198 €  (cf. coûts synthétiques transversaux).
 
 Les autres dépenses de fonctionnement, soit 156 982 €, correspondent à diverses dépenses pédagogiques.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p113-t597 pages=113 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3927,10 +3753,8 @@ Mission de lutte contre le décrochage scolaire : Les dépenses réalisées au t
 
 Ingénieurs pour l’école : Le dispositif « Ingénieurs pour l’école » (IPE) a bénéficié d’une subvention de 1 800 000 €. Ce dispositif, cofinancé par l’État et par des entreprises publiques et privées, a pour objet de permettre à des élèves de bénéficier de l’expérience professionnelle apportée par des ingénieurs et cadres d’entreprises. Le montant versé correspond à celui prévu en LFI. De même, l’association « Réseau national des entreprises au service de l’égalité des chances dans l’éducation » a bénéficié d’une subvention de 108 000 €.
 
-### ACTION N° 08 Information et orientation
-
 <!-- tableau id=p114-t281 pages=114 -->
-ACTION N° 08 Information et orientation
+- **Titre** : ACTION N° 08 Information et orientation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3940,10 +3764,8 @@ ACTION N° 08 Information et orientation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p114-t437 pages=114 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3954,10 +3776,8 @@ Frais de déplacement : 1 849 747 € (cf. coûts synthétiques transversaux).
 
 Les autres dépenses de fonctionnement correspondent à des frais relevant de l’information et de l’orientation.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p114-t598 pages=114 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3971,10 +3791,8 @@ Transfert à une collectivité territoriale au titre de frais de déplacement : 
 <!-- p. 115 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 115 -->
 
-### ACTION N° 09 Formation continue des adultes et validation des acquis de l'expérience
-
 <!-- tableau id=p115-t162 pages=115 -->
-ACTION N° 09 Formation continue des adultes et validation des acquis de l'expérience
+- **Titre** : ACTION N° 09 Formation continue des adultes et validation des acquis de l'expérience
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3984,10 +3802,8 @@ ACTION N° 09 Formation continue des adultes et validation des acquis de l'expé
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p115-t318 pages=115 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3998,10 +3814,8 @@ Frais de déplacement : 158 152 € (cf. coûts synthétiques transversaux).
 
 Les autres dépenses correspondent à des frais de formation relevant de la formation continue des adultes.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p115-t479 pages=115 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4017,10 +3831,8 @@ Les dépenses d'intervention se répartissent entre les dispositifs suivants :
 
 Au titre des transferts aux autres collectivités, il s’agit essentiellement des subventions versées aux GIP et des charges de fonctionnement indirectes relatives aux non opérateurs.
 
-### ACTION N° 10 Formation des personnels enseignants et d'orientation
-
 <!-- tableau id=p115-t712 pages=115 -->
-ACTION N° 10 Formation des personnels enseignants et d'orientation
+- **Titre** : ACTION N° 10 Formation des personnels enseignants et d'orientation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4037,10 +3849,8 @@ L’écart entre la prévision et la consommation s’explique notamment par la 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p116-t245 pages=116 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4058,10 +3868,8 @@ Les dépenses de fonctionnement, qui intègrent les subventions pour charges de 
 
 - fournitures et consommables (643 612 €).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p116-t457 pages=116 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4074,10 +3882,8 @@ Polynésie française : 278 416 € (cf. coûts synthétiques transversaux).
 
 Les autres dépenses d'intervention (682 223 €) correspondent pour l'essentiel à des subventions versées aux EPLE au titre de la formation.
 
-### ACTION N° 11 Remplacement
-
 <!-- tableau id=p116-t684 pages=116 -->
-ACTION N° 11 Remplacement
+- **Titre** : ACTION N° 11 Remplacement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4088,10 +3894,8 @@ ACTION N° 11 Remplacement
 <!-- p. 117 -->
 <!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 117 -->
 
-### ACTION N° 12 Pilotage, administration et encadrement pédagogique
-
 <!-- tableau id=p117-t162 pages=117 -->
-ACTION N° 12 Pilotage, administration et encadrement pédagogique
+- **Titre** : ACTION N° 12 Pilotage, administration et encadrement pédagogique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4101,10 +3905,8 @@ ACTION N° 12 Pilotage, administration et encadrement pédagogique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p117-t318 pages=117 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4114,10 +3916,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 7 431 070 € (cf. coûts synthétiques transversaux).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p117-t464 pages=117 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4129,10 +3929,8 @@ Polynésie française : 13 500 € (cf. coûts synthétiques transversaux).
 
 Transfert à un GIP au titre de frais de déplacement : 10 000 €.
 
-### ACTION N° 13 Personnels en situations diverses
-
 <!-- tableau id=p117-t668 pages=117 -->
-ACTION N° 13 Personnels en situations diverses
+- **Titre** : ACTION N° 13 Personnels en situations diverses
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4207,7 +4005,7 @@ La qualité de vie scolaire de près de 338 000 élèves en situation de handica
 ### INDICATEUR 1.1 Taux d’absentéisme des élèves
 
 <!-- tableau id=p123-t320 pages=123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4233,7 +4031,7 @@ Il s’agit de moyennes dont le niveau et l’évolution doivent être interpré
 ### INDICATEUR 1.2 Proportion d’actes de violence grave signalés
 
 <!-- tableau id=p123-t644 pages=123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4262,7 +4060,7 @@ LP : lycées professionnels.
 ### INDICATEUR 1.3 Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL)
 
 <!-- tableau id=p124-t275 pages=124 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4332,7 +4130,7 @@ Les représentants des élèves au conseil d’administration sont élus, depuis
 ### INDICATEUR 2.1 Proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6ème année
 
 <!-- tableau id=p126-t674 pages=126 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4358,7 +4156,7 @@ Cet indicateur est établi en rapportant le nombre d’élèves ayant bénéfici
 ### INDICATEUR 2.2 Qualité de vie perçue des élèves de troisième
 
 <!-- tableau id=p127-t269 pages=127 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4396,7 +4194,7 @@ Les valeurs de réalisation de 2018 correspondent à l'enquête quadriennale HBS
 ### INDICATEUR 2.3 Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- tableau id=p128-t225 pages=128 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4460,10 +4258,8 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p130-t255 pages=130 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4486,10 +4282,8 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 | Total des AE consommées |  | 2 525 080 722 | 41 610 375 | 2 851 651 518 | 5 418 342 615 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p130-t541 pages=130 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4517,10 +4311,8 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p131-t255 pages=131 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4540,10 +4332,8 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 | Total des AE consommées |  | 2 248 385 473 | 40 716 671 | 45 552 | 2 879 940 282 |  | 5 169 087 978 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p131-t514 pages=131 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4566,10 +4356,8 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- p. 132 -->
 <!-- entete-page: 132 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p132-t237 pages=132 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4595,10 +4383,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p132-t651 pages=132 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4612,50 +4398,40 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p133-t274 pages=133 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/11/2018 | 180 000 |  | 180 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p133-t383 pages=133 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 | 3 000 000 |  | 3 000 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p133-t491 pages=133 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21/03/2018 |  | 631 182 |  | 647 107 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p133-t600 pages=133 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2018 |  | 1 858 287 |  | 3 480 870 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p133-t708 pages=133-134 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4676,20 +4452,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 134 -->
 <!-- entete-page: 134 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p134-t305 pages=134 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 | 23 061 482 |  | 23 061 482 |  |  | 16 568 194 |  | 16 568 194 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p134-t413 pages=134 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4705,10 +4477,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2018 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2018.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p135-t352 pages=135 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p135-t352 pages=135 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -4716,10 +4487,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Coût total des dépenses fiscales4 | 170 | 180 | 165 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p135-t522 pages=135 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p135-t522 pages=135 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -4736,10 +4506,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p136-t224 pages=136 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4763,17 +4531,15 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 <!-- /tableau -->
 
 <!-- tableau id=p136-t511 pages=136 -->
-(*) hors FDC et ADP pour les montants de la LFI
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI
 
 |  |
 | --- |
 | Total des autorisations de fongibilité asymétrique délivrées au programme : |
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p136-t578 pages=136 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4817,10 +4583,8 @@ Divers mouvements réglementaires ont modifié le montant des crédits ouverts.
 
 Concernant le hors titre 2, des arrêtés de rattachement de fonds de concours ont abondé les crédits à hauteur de 1 825 270 € en AE et CP au titre du fonds de concours 1-2-00275 « Participations diverses aux dépenses dans le domaine de l’éducation » et du fonds de concours 1-3-00355 « Participations diverses de tiers étrangers à des dépenses dans le domaine de l’éducation ». Ces rattachements correspondent notamment au financement de la formation civique et citoyenne des volontaires et à la mise en œuvre de la convention « Olympiades Internationales de Chimie » (IChO).
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p137-t636 pages=137 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4840,10 +4604,9 @@ Sur le titre 2, la réserve de précaution (CAS et hors CAS Pensions), soit un m
 
 Un mouvement de fongibilité asymétrique a été réalisé pour un montant de 83 900 € au titre de la convention du 19 septembre 2018 conclue entre l’académie de Créteil et la Maison départementale des personnes handicapées (MDPH) de Seine et Marne. Le montant couvre la rémunération de personnel médical (0,6 ETPT) et d’assistant social (1 ETPT) mis à disposition auprès de la MDPH de Seine et Marne. L’académie de Rennes a procédé à un mouvement identique d’un montant de 55 800 €. Ce mouvement correspond à la valorisation de la mise à disposition de 0,9 ETP au profit de la MDPH d’Ille-et-Vilaine tel que prévu par l’avenant annuel à la convention constitutive du GIP MDPH 35 du 28 décembre 2005.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p138-t381 pages=138 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p138-t381 pages=138 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2017 1 | Réalisation 2017 2 | LFI + LFR 2018 3 | Transferts de gestion 2018 4 | Réalisation 2018 5 | Écart à LFI + LFR 2018 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4853,7 +4616,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 | Total | \+2 | 46 577 | 55 598 | \+3 | 54 759 | -842 |
 <!-- /tableau -->
 
-<!-- tableau id=p138-t520 pages=138 unite="(en ETPT)" -->
+<!-- tableau id=p138-t520 pages=138 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2018 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2017 sur 2018 (9) | dont impact du schéma d’emplois 2018 sur 2018 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants stagiaires |  |  |  | -43 | -31 | -12 |
@@ -4877,10 +4642,9 @@ Précisions méthodologiques - Les réalisations retracées dans ces tableaux, e
 
 - Le « Total schéma d'emplois », correspond à la somme de la réalisation de l'EAP du schéma d’emplois 2017 sur 2018 (colonne 9) et de la réalisation de l'impact du schéma d'emplois 2018 sur 2018 (colonne10).
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p139-t192 pages=139 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p139-t192 pages=139 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4919,10 +4683,8 @@ Le solde des entrées et des sorties sur ce programme est inférieur de – 9 ET
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p140-t176 pages=140 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2018 |
 | --- | --- | --- | --- |
@@ -4937,10 +4699,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 Le nombre d’ETP au 31/12/2018 est supérieur de 4959 ETP à celui constaté au 31/12/2017. Cet écart est la conséquence du schéma d’emplois (-9 ETP), des corrections techniques, des mesures de périmètre et d’un réajustement technique du nombre de personnel non concerné par le paiement sans ordonnancement préalable.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p140-t390 pages=140 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -4966,10 +4726,8 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 17
 <!-- p. 141 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 141 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p141-t138 pages=141 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2017 | Prévision LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -4994,10 +4752,9 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 
 Le montant de l'allocation de retour à l’emploi (ARE) s'élève à 14,5 M€. La réalisation de +0,5 M€ au-delà de la prévision s'explique par un raccourcissement du délai de versement de l'allocation de retour à l'emploi aux bénéficiaires du fait du transfert de la gestion de cette indemnisation à Pôle Emploi.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p141-t478 pages=141 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p141-t478 pages=141 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -5051,10 +4808,8 @@ L’indemnité dite de « garantie individuelle de pouvoir d’achat (GIPA) pré
 
 Les mesures bas salaires ont été versées à 4 349 agents pour un montant de 0,7 M€.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p142-t452 pages=142 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5065,10 +4820,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts globaux sont calculés à partir du plafond d’emplois de chaque catégorie, sur l’ensemble des dépenses exécutées en 2018, hors prestations sociales et hors heures supplémentaires et vacations du dispositif de l’accompagnement qui peuvent être versées à des personnels émargeant sur les autres programmes de la mission.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p142-t625 pages=142 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5101,7 +4854,7 @@ Le montant des dépenses s’élève, pour 2018, à 5 038 488 € et se réparti
 - 1 677 631 € ont été nécessaires pour assurer les déplacements des assistants de service social.
 
 <!-- tableau id=p143-t344 pages=143 -->
-Action 01 : Vie scolaire et éducation à la responsabilité 92 865
+- **Titre** : Action 01 : Vie scolaire et éducation à la responsabilité 92 865
 
 |  |
 | --- |
@@ -5123,10 +4876,9 @@ Action 01 : Vie scolaire et éducation à la responsabilité 92 865
 
 Deux catégories de personnels assurant des missions d’accompagnement des élèves en situation de handicap sont concernées : les contrats aidés et les accompagnants des élèves en situation de handicap (AESH). Les autres contrats aidés assurent des missions d’aide aux directeurs d’écoles et d’aide à la vie scolaire. En 2018, plus de 90 % des contrats aidés sont chargés de l’aide humaine aux élèves en situation de handicap. Outre les actions de formation nécessaires à l’adaptation à l’emploi, l’employeur est tenu d’accompagner les personnels recrutés en contrat aidé dans un parcours de formation visant à une réinsertion durable dans l’emploi à l’issue du contrat.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p143-t578 pages=143 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p143-t578 pages=143 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5150,10 +4902,8 @@ Les crédits versés à l’Agence de services et de paiement (ASP) en 2018, soi
 <!-- p. 145 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 145 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p145-t161 pages=145 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -5164,7 +4914,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p145-t403 pages=145 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5197,10 +4947,8 @@ L’essentiel des consommations sur ce programme s’effectue en AE=CP. Néanmoi
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Vie scolaire et éducation à la responsabilité
-
 <!-- tableau id=p147-t220 pages=147 -->
-ACTION N° 01 Vie scolaire et éducation à la responsabilité
+- **Titre** : ACTION N° 01 Vie scolaire et éducation à la responsabilité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5212,10 +4960,8 @@ Les dépenses hors titre 2 exécutées au titre de l’action 01, retraitées de
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p147-t413 pages=147 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5251,10 +4997,8 @@ Autres dépenses de fonctionnement : 2 131 767 €. Ces autres dépenses corresp
 
 - Frais de gestion versés à l’ASP : 208 121 € Ces dépenses de fonctionnement concernent les frais de gestion payés à l’ASP au titre de la gestion financière du dispositif du service civique.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p148-t593 pages=148 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5305,10 +5049,8 @@ Les crédits ainsi affectés permettent de financer des actions d’information 
 
 Il s’agit de la participation de l’État à la rémunération des agents de la fonction publique territoriale exerçant des fonctions de surveillance dans les établissements publics territoriaux d’enseignement de la Polynésie française, conformément aux dispositions de la convention du 4 avril 2007.
 
-### ACTION N° 02 Santé scolaire
-
 <!-- tableau id=p150-t372 pages=150 -->
-ACTION N° 02 Santé scolaire
+- **Titre** : ACTION N° 02 Santé scolaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5320,10 +5062,8 @@ Les dépenses hors titre 2 exécutées au titre de l’action 02, retraitées de
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p150-t541 pages=150 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5334,10 +5074,8 @@ Les dépenses de fonctionnement concernent les frais de déplacement des personn
 
 Un montant de -10 570 € a été imputé par erreur sur cette catégorie.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p150-t714 pages=150 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5358,10 +5096,8 @@ En vertu de cette loi, l’État a institué le principe du versement annuel d�
 
 En 2018, 8 villes ont été destinataires de cette subvention versée par les académies concernées : Bordeaux (BORDEAUX), Grenoble (GRENOBLE), Lyon, Villeurbanne (LYON), Nantes (NANTES), Nice (NICE), Paris (PARIS), Strasbourg (STRASBOURG).
 
-### ACTION N° 03 Inclusion scolaire des élèves en situation de handicap
-
 <!-- tableau id=p151-t410 pages=151 -->
-ACTION N° 03 Inclusion scolaire des élèves en situation de handicap
+- **Titre** : ACTION N° 03 Inclusion scolaire des élèves en situation de handicap
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5373,10 +5109,8 @@ Les dépenses hors titre 2 exécutées au titre de l’action 03, retraitées de
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p151-t596 pages=151 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5402,10 +5136,8 @@ Formation des auxiliaires de vie scolaire : 829 476 € portés à 2 968 590 €
 
 Le ministère verse des frais de gestion à l’ASP en exécution des conventions concernant les contrats aidés. Ces frais de gestion sont imputés en fonctionnement, alors que les subventions correspondantes relèvent du titre 6. La dépense s’élève au total à 2 719 628 €, soit 1,2 % des sommes versées par l’ASP aux EPLE.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p152-t499 pages=152 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5438,10 +5170,8 @@ Les assistants d’éducation – auxiliaires de vie scolaire, placés auprès d
 
 Les subventions de fonctionnement versées aux MDPH se sont élevées à 173 431 € en 2018.
 
-### ACTION N° 04 Action sociale
-
 <!-- tableau id=p153-t488 pages=153 -->
-ACTION N° 04 Action sociale
+- **Titre** : ACTION N° 04 Action sociale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5453,10 +5183,8 @@ Les dépenses hors titre 2 exécutées au titre de l’action 04, retraitées de
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p153-t673 pages=153 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5468,10 +5196,8 @@ Les dépenses de fonctionnement corrigées des erreurs d'imputation s’élèven
 <!-- p. 154 -->
 <!-- entete-page: 154 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p154-t151 pages=154 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5510,10 +5236,8 @@ Les bourses attribuées aux familles en 2018 se répartissent comme suit entre l
 
 En gestion 2018, les versements de subvention aux établissements publics au titre des fonds sociaux se sont élevés à 52 911 531 €.
 
-### ACTION N° 05 Politique de l'internat et établissements à la charge de l'État
-
 <!-- tableau id=p154-t684 pages=154 -->
-ACTION N° 05 Politique de l'internat et établissements à la charge de l'État
+- **Titre** : ACTION N° 05 Politique de l'internat et établissements à la charge de l'État
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5528,10 +5252,8 @@ Les dépenses hors titre 2 exécutées au titre de l’action 05, retraitées de
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p155-t182 pages=155 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5540,10 +5262,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 L’exécution retracée en dépenses de fonctionnement correspond à des erreurs d’imputation.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p155-t317 pages=155 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5562,7 +5282,7 @@ En LFI, la prévision de dépense au titre des frais de fonctionnement était de
 - les établissements du second degré de Saint-Pierre-et-Miquelon, Mayotte et Wallis-et-Futuna et deux lycées de la Nouvelle-Calédonie (situés sur les communes de Pouembot et du Mont-Dore).
 
 <!-- tableau id=p155-t603 pages=155 -->
-En gestion 2018, une dépense de 9 551 249 € est constatée pour un effectif total de 50 644 élèves, soit un coût moyen total de 188 € par élève.
+- **Titre** : En gestion 2018, une dépense de 9 551 249 € est constatée pour un effectif total de 50 644 élèves, soit un coût moyen total de 188 € par élève.
 
 |  | Nombre d’établissements | Effectifs d’élèves |
 | --- | --- | --- |
@@ -5596,10 +5316,8 @@ Les subventions allouées en 2018 correspondent à :
 
 Conformément aux dispositions de la convention du 14 novembre 2011, il est prévu de rembourser à la collectivité départementale de Mayotte la rémunération des 50 agents du département mis à disposition des lycées et collèges exerçant les fonctions de TOS. En 2018, cette dépense s’est élevée à 2 351 234 €.
 
-### ACTION N° 06 Actions éducatives complémentaires aux enseignements
-
 <!-- tableau id=p156-t354 pages=156 -->
-ACTION N° 06 Actions éducatives complémentaires aux enseignements
+- **Titre** : ACTION N° 06 Actions éducatives complémentaires aux enseignements
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5611,10 +5329,8 @@ Les dépenses hors titre 2 exécutées au titre de l’action 06, retraitées de
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p156-t535 pages=156 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5631,10 +5347,8 @@ Les dépenses de fonctionnement s’élèvent à 547 142 €concernent principal
 <!-- p. 157 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 157 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p157-t151 pages=157 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5659,7 +5373,7 @@ Depuis l’année scolaire 2015-2016, cet accompagnement financier est subordonn
 - le solde correspondant aux deux tiers de l’aide totale est versé à la fin du 1er trimestre n+1. De plus, un ajustement est effectué sur la base des effectifs d’élèves définitifs de l’année scolaire en cours. L’Agence de services et de paiement (ASP) assure le versement de ces aides pour le compte de l’État. En gestion 2018, une subvention de 183 376 064 € a été versée à l’ASP pour financer ces aides. Ces crédits ont permis de verser le solde de la campagne d'aides 2017-2018 ainsi que l’acompte de la campagne d’aides 2018-2019.
 
 <!-- tableau id=p157-t670 pages=157 -->
-Les moyens financiers mobilisés pour l’acompte au titre de la campagne d’aides 2018-2019 s’élèvent à 16 680 750 € :
+- **Titre** : Les moyens financiers mobilisés pour l’acompte au titre de la campagne d’aides 2018-2019 s’élèvent à 16 680 750 € :
 
 | Bilan versement acompte 2018-2019 | Montant (€) | Nombre élèves | Nombre bénéficiaires |
 | --- | --- | --- | --- |
@@ -5812,10 +5526,8 @@ Enfin, la loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et 
 <!-- p. 164 -->
 <!-- entete-page: 164 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p164-t182 pages=164 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -5849,7 +5561,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p165-t332 pages=165 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5874,7 +5586,7 @@ L’évaluation standardisée des niveaux scolaires CE1, CM2, troisième, dans c
 ### Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p165-t704 pages=165 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5910,7 +5622,7 @@ Bien que ces résultats 2015 reposent sur une méthodologie différente, ceux de
 ### INDICATEUR 1.3 Taux de redoublement
 
 <!-- tableau id=p166-t430 pages=166 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5957,7 +5669,7 @@ Cet indicateur a été supprimé au PAP 2019.
 ### INDICATEUR 1.4 Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p167-t171 pages=167 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5993,7 +5705,7 @@ Les indicateurs 1.3 (taux de redoublement) et 1.4 (proportion d’élèves venan
 ### INDICATEUR 2.1 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p167-t686 pages=167 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6023,7 +5735,7 @@ La réalisation 2016 rend compte de l’évaluation standardisée effectuée en 
 ### INDICATEUR 2.2 Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
 <!-- tableau id=p168-t426 pages=168 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6059,7 +5771,7 @@ ST2S : sciences et technologies de la santé et du social.
 ### INDICATEUR 2.3 Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p169-t170 pages=169 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6094,7 +5806,7 @@ En ce qui concerne l’apprentissage, les réalisations de l’année N ne sont 
 ### INDICATEUR 2.4 Taux de redoublement
 
 <!-- tableau id=p169-t690 pages=169 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6121,7 +5833,7 @@ L’indicateur porte, d’une part sur les quatre niveaux du collège, d’autre
 ### INDICATEUR 2.5 Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p170-t282 pages=170 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6181,7 +5893,7 @@ Dans les établissements d’enseignement privés sous contrat, la fluidité des
 ### INDICATEUR 3.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p172-t245 pages=172 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6264,7 +5976,7 @@ Numérateur : bacheliers professionnels, par voie scolaire ou par voie d'apprent
 ### INDICATEUR 3.2 Ecarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et les 25-49 ans en situation d'emploi
 
 <!-- tableau id=p173-t697 pages=173 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6310,7 +6022,7 @@ Par ailleurs, le niveau de formation et de diplôme demeure toujours déterminan
 ### INDICATEUR 4.1 Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p175-t323 pages=175 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6346,7 +6058,7 @@ Sous-indicateurs 3, 6, 7 et 8 : les proportions d’élèves en situation de han
 ### INDICATEUR 4.2 Taux de remplacement (des congés maladie ou maternité)
 
 <!-- tableau id=p176-t171 pages=176 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6366,7 +6078,7 @@ Cet indicateur recense le nombre de journées d’absence effectivement remplac�
 ### INDICATEUR 4.3 Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- tableau id=p176-t386 pages=176 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6413,10 +6125,8 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p178-t255 pages=178 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6454,10 +6164,8 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- p. 179 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 179 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p179-t256 pages=179 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6497,10 +6205,8 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p180-t255 pages=180 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6535,10 +6241,8 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- p. 181 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 181 -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p181-t256 pages=181 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6573,10 +6277,8 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- p. 182 -->
 <!-- entete-page: 182 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p182-t237 pages=182 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6598,10 +6300,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p182-t591 pages=182 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6615,40 +6315,32 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p183-t274 pages=183 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21/03/2018 |  | 962 560 |  | 1 045 690 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p183-t383 pages=183 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2018 |  |  |  | 177 767 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p183-t491 pages=183 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 | 19 020 145 |  | 19 020 145 |  |  | 5 229 193 |  | 5 229 193 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p183-t600 pages=183 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6660,10 +6352,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p184-t224 pages=184 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6699,7 +6389,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- /tableau -->
 
 <!-- tableau id=p184-t650 pages=184 -->
-(*) hors FDC et ADP pour les montants de la LFI
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI
 
 |  |
 | --- |
@@ -6711,10 +6401,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- p. 185 -->
 <!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 185 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p185-t138 pages=185 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6735,10 +6423,8 @@ En dépenses de personnel, l’écart entre le PLF et la LFI, soit -159 589 € 
 
 - la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative 2018 a annulé 5 229 193 € en AE et en CP sur la mise en réserve initiale.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p185-t497 pages=185 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6756,10 +6442,9 @@ En 2018, une mesure de fongibilité asymétrique, du titre 2 vers le hors-titre 
 <!-- p. 186 -->
 <!-- entete-page: 186 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p186-t157 pages=186 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p186-t157 pages=186 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2017 1 | Réalisation 2017 2 | LFI + LFR 2018 3 | Transferts de gestion 2018 4 | Réalisation 2018 5 | Écart à LFI + LFR 2018 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6769,7 +6454,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 | Total |  | 132 417 | 134 728 |  | 132 717 | -2 011 |
 <!-- /tableau -->
 
-<!-- tableau id=p186-t281 pages=186 unite="(en ETPT)" -->
+<!-- tableau id=p186-t281 pages=186 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2018 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2017 sur 2018 (9) | dont impact du schéma d’emplois 2018 sur 2018 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  |  | -108 | \+110 | \+131 | -21 |
@@ -6788,10 +6475,9 @@ Les principaux facteurs d’explication de l’écart à la LFI (-2010 ETPT, soi
 
 - Une sous-consommation d’origine frictionnelle qui s’explique principalement par le décalage entre le constat d’une vacance de poste et le recrutement effectif d’un agent non titulaire. Cela résulte du fait que les postes occupés par des maîtres délégués sont souvent libérés durant les périodes de vacances scolaires et que le recrutement n’intervient qu’à la prochaine rentrée scolaire.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p186-t635 pages=186 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p186-t635 pages=186 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6826,10 +6512,8 @@ Globalement, les entrées réalisées sont inférieures de 531 ETP aux prévisio
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p187-t613 pages=187 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2018 |
 | --- | --- | --- | --- |
@@ -6847,10 +6531,8 @@ Les enseignants affectés dans des établissements d’enseignement qui ne const
 <!-- p. 188 -->
 <!-- entete-page: 188 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p188-t136 pages=188 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -6868,10 +6550,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Certains enseignants interviennent au titre de plusieurs actions. Les systèmes d’information ne permettent pas de prendre en compte ces situations dans les ventilations par actions. Par exemple, il est fréquent que des enseignants qui enseignent dans les sections de BTS interviennent à la fois en enseignement général et en enseignement post-baccalauréat. Les écarts par actions ne sont de ce fait pas significatifs. Sur les 2 666 ETPT de l’action 10 « Formation initiale et continue des enseignants », 2 227 ETPT font partie de la catégorie d’emplois « enseignant stagiaires » dont la rémunération s’impute sur cette action.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p188-t436 pages=188 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2017 | Prévision LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -6897,10 +6577,9 @@ Le montant correspondant aux allocations de retour à l’emploi (ARE) s’élè
 <!-- p. 189 -->
 <!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 189 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p189-t167 pages=189 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p189-t167 pages=189 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -6954,10 +6633,8 @@ L’indemnité de garantie individuelle du pouvoir d’achat (GIPA), prévue par
 <!-- p. 190 -->
 <!-- entete-page: 190 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p190-t136 pages=190 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6968,10 +6645,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts globaux sont calculés, à partir de l’exécution des emplois de chaque catégorie, sur l’ensemble des crédits exécutés pour 2018 hors prestations sociales et hors régime temporaire de retraite pour les enseignants du privé (RETREP).
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p190-t306 pages=190 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6994,10 +6669,8 @@ Par ailleurs, le  taux de promotion à la hors classe des professeurs des école
 <!-- p. 191 -->
 <!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 191 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p191-t161 pages=191 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -7008,7 +6681,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p191-t403 pages=191 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7041,10 +6714,8 @@ L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoin
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Enseignement pré-élémentaire
-
 <!-- tableau id=p193-t220 pages=193 -->
-ACTION N° 01 Enseignement pré-élémentaire
+- **Titre** : ACTION N° 01 Enseignement pré-élémentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7052,10 +6723,8 @@ ACTION N° 01 Enseignement pré-élémentaire
 | Crédits de paiement | 481 570 872 | 0 | 481 570 872 | 434 111 734 | 0 | 434 111 734 |
 <!-- /tableau -->
 
-### ACTION N° 02 Enseignement élémentaire
-
 <!-- tableau id=p193-t360 pages=193 -->
-ACTION N° 02 Enseignement élémentaire
+- **Titre** : ACTION N° 02 Enseignement élémentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7063,10 +6732,8 @@ ACTION N° 02 Enseignement élémentaire
 | Crédits de paiement | 1 280 575 380 | 0 | 1 280 575 380 | 1 260 712 994 | 0 | 1 260 712 994 |
 <!-- /tableau -->
 
-### ACTION N° 03 Enseignement en collège
-
 <!-- tableau id=p193-t501 pages=193 -->
-ACTION N° 03 Enseignement en collège
+- **Titre** : ACTION N° 03 Enseignement en collège
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7074,10 +6741,8 @@ ACTION N° 03 Enseignement en collège
 | Crédits de paiement | 1 969 346 095 | 0 | 1 969 346 095 | 2 038 632 900 | 0 | 2 038 632 900 |
 <!-- /tableau -->
 
-### ACTION N° 04 Enseignement général et technologique en lycée
-
 <!-- tableau id=p193-t642 pages=193 -->
-ACTION N° 04 Enseignement général et technologique en lycée
+- **Titre** : ACTION N° 04 Enseignement général et technologique en lycée
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7088,10 +6753,8 @@ ACTION N° 04 Enseignement général et technologique en lycée
 <!-- p. 194 -->
 <!-- entete-page: 194 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ACTION N° 05 Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p194-t162 pages=194 -->
-ACTION N° 05 Enseignement professionnel sous statut scolaire
+- **Titre** : ACTION N° 05 Enseignement professionnel sous statut scolaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7099,10 +6762,8 @@ ACTION N° 05 Enseignement professionnel sous statut scolaire
 | Crédits de paiement | 790 593 967 | 0 | 790 593 967 | 684 739 780 | 0 | 684 739 780 |
 <!-- /tableau -->
 
-### ACTION N° 06 Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p194-t303 pages=194 -->
-ACTION N° 06 Enseignement post-baccalauréat en lycée
+- **Titre** : ACTION N° 06 Enseignement post-baccalauréat en lycée
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7110,10 +6771,8 @@ ACTION N° 06 Enseignement post-baccalauréat en lycée
 | Crédits de paiement | 270 937 000 | 0 | 270 937 000 | 171 556 848 | 0 | 171 556 848 |
 <!-- /tableau -->
 
-### ACTION N° 07 Dispositifs spécifiques de scolarisation
-
 <!-- tableau id=p194-t444 pages=194 -->
-ACTION N° 07 Dispositifs spécifiques de scolarisation
+- **Titre** : ACTION N° 07 Dispositifs spécifiques de scolarisation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7121,10 +6780,8 @@ ACTION N° 07 Dispositifs spécifiques de scolarisation
 | Crédits de paiement | 159 539 120 | 0 | 159 539 120 | 175 130 128 | 0 | 175 130 128 |
 <!-- /tableau -->
 
-### ACTION N° 08 Actions sociales en faveur des élèves
-
 <!-- tableau id=p194-t584 pages=194 -->
-ACTION N° 08 Actions sociales en faveur des élèves
+- **Titre** : ACTION N° 08 Actions sociales en faveur des élèves
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7134,10 +6791,8 @@ ACTION N° 08 Actions sociales en faveur des élèves
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p194-t740 pages=194 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7149,10 +6804,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 La consommation retracée ici correspond à une erreur d’imputation.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p195-t190 pages=195 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7177,10 +6830,8 @@ L’exécution, conforme à la prévision inscrite en LFI, prend en compte, outr
 
 Ces dépenses ont progressé de 22 % par rapport à 2017 (4 423 585  €).
 
-### ACTION N° 09 Fonctionnement des établissements
-
 <!-- tableau id=p195-t679 pages=195 -->
-ACTION N° 09 Fonctionnement des établissements
+- **Titre** : ACTION N° 09 Fonctionnement des établissements
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7193,10 +6844,8 @@ ACTION N° 09 Fonctionnement des établissements
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p196-t182 pages=196 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7205,10 +6854,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 La consommation retracée ici correspond à une erreur d’imputation. Ces crédits sont détaillés dans les crédits pédagogiques des dépenses d’intervention ci-dessous.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p196-t329 pages=196 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7264,7 +6911,7 @@ Cette participation a également couvert, à hauteur de 3 548 056 € en CP, le 
 - l’achat de documents pédagogiques destinés aux élèves des lycées professionnels.
 
 <!-- tableau id=p197-t510 pages=197 -->
-Ce financement, hors manuels scolaires, se répartit de la façon suivante :
+- **Titre** : Ce financement, hors manuels scolaires, se répartit de la façon suivante :
 
 | Dépenses pédagogiques | Consommation 2018 |
 | --- | --- |
@@ -7327,10 +6974,8 @@ Lorsque l’enseignement est interrompu du fait d’une grève, l’accueil des 
 <!-- p. 199 -->
 <!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 199 -->
 
-### ACTION N° 10 Formation initiale et continue des enseignants
-
 <!-- tableau id=p199-t162 pages=199 -->
-ACTION N° 10 Formation initiale et continue des enseignants
+- **Titre** : ACTION N° 10 Formation initiale et continue des enseignants
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7340,10 +6985,8 @@ ACTION N° 10 Formation initiale et continue des enseignants
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p199-t318 pages=199 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7372,10 +7015,8 @@ Ainsi, les associations de formation des maîtres ont bénéficié d’une subve
 <!-- p. 200 -->
 <!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ACTION N° 11 Remplacement
-
 <!-- tableau id=p200-t162 pages=200 -->
-ACTION N° 11 Remplacement
+- **Titre** : ACTION N° 11 Remplacement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7383,10 +7024,8 @@ ACTION N° 11 Remplacement
 | Crédits de paiement | 180 573 953 | 0 | 180 573 953 | 174 288 506 | 0 | 174 288 506 |
 <!-- /tableau -->
 
-### ACTION N° 12 Soutien
-
 <!-- tableau id=p200-t303 pages=200 -->
-ACTION N° 12 Soutien
+- **Titre** : ACTION N° 12 Soutien
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7396,10 +7035,8 @@ ACTION N° 12 Soutien
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p200-t458 pages=200 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7435,10 +7072,8 @@ Ces dépenses d’action sociale financent les aides mises en place au bénéfic
 
 Les visites médicales obligatoires de contrôle, d’expertise et d’embauche des enseignants des établissements privés sous contrat (hors accidents de service et maladies professionnelles) effectuées par un médecin sans lien juridique avec l’État sont assimilées à des prestations de service.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p201-t256 pages=201 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7597,7 +7232,7 @@ Les principales mesures conduites en 2018 sont les suivantes :
 ### INDICATEUR 1.1 Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
 <!-- tableau id=p208-t320 pages=208 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7615,7 +7250,7 @@ Champ : France métropolitaine + DOM (enseignement public) Mode de calcul : Pour
 ### INDICATEUR 1.2 Coût des examens des élèves et des concours de personnels enseignants par candidat présent
 
 <!-- tableau id=p208-t595 pages=208 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7699,7 +7334,7 @@ Pour le second degré, l’augmentation du coût des concours 2018 par rapport �
 ### Améliorer la qualité de la gestion des ressources humaines
 
 <!-- tableau id=p211-t223 pages=211 -->
-INDICATEUR 2.1 transversal Part des bénéficiaires de l'obligation d'emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
+- **Titre** : INDICATEUR 2.1 transversal Part des bénéficiaires de l'obligation d'emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
 | (du point de vue du citoyen) | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7715,7 +7350,7 @@ Depuis l’année 2010, le principe d’une campagne annuelle de recensement a �
 En ce qui concerne les établissements d’enseignement supérieur, les données sont recueillies, à compter de 2016, par voie d’enquêtes automatisées via le portail Galaxie et non plus d’enquêtes manuelles. Il convient de préciser que les personnels relevant des universités et établissements passés en responsabilités et compétences élargies (loi n° 2007-1199 du 10 août 2007 relative aux libertés et responsabilités des universités), sont exclus du périmètre de l’indicateur (ces établissements effectuent depuis 2015 leur propre déclaration). Dans un souci d’harmonisation entre l’ensemble des ministères, les taux portés pour chaque année N figurant dans le tableau correspondent bien à la réalisation de l’année N (les données d’une année N ne peuvent être complétées qu’en juillet de l’année N+1).
 
 <!-- tableau id=p211-t559 pages=211 -->
-INDICATEUR 2.2 transversal Efficience de la gestion des ressources humaines
+- **Titre** : INDICATEUR 2.2 transversal Efficience de la gestion des ressources humaines
 
 | (du point de vue du contribuable) | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7738,7 +7373,7 @@ Source des données : MENJ - SG-SAAM / SG-DGRH / SG-DAF Champ : France métropol
 ### INDICATEUR 2.3 Part des surnombres disciplinaires
 
 <!-- tableau id=p212-t171 pages=212 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7754,7 +7389,7 @@ Champ : France métropolitaine + DOM Mode de calcul : Sont considérés comme su
 ### INDICATEUR 2.4 Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés public
 
 <!-- tableau id=p212-t424 pages=212 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7842,7 +7477,7 @@ Pour le second degré, l’efficacité de l’utilisation du potentiel de rempla
 ### INDICATEUR 3.1 Dépense de fonctionnement par agent
 
 <!-- tableau id=p215-t233 pages=215 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7865,7 +7500,7 @@ Champ : France métropolitaine (hors SIEC et ESENESR) + DOM + COM (hors Nouvelle
 Les prévisions actualisées 2018 et prévisions 2019 sont élaborées suite à une évolution méthodologique appliquées aux dépenses de téléphonie et d’informatique (deux des trois composantes du sous indicateur « fonctionnement courant »). Ces dépenses sont réparties au prorata de l’ensemble des effectifs des services centraux et déconcentrés afin de gommer le biais constaté pour l’administration centrale en charge de dépenses transversales pour l’ensemble du système éducatif. Les réalisations 2016 et 2017 ont été recalculées suite à cette modification de périmètre.
 
 <!-- tableau id=p215-t619 pages=215 -->
-INDICATEUR 3.2 transversal Ratio d'efficience bureautique
+- **Titre** : INDICATEUR 3.2 transversal Ratio d'efficience bureautique
 
 | (du point de vue du contribuable) | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7899,7 +7534,7 @@ Depuis le PAP 2017, la méthode de calcul du ratio d’efficience bureautique é
 ### INDICATEUR 3.3 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p216-t414 pages=216 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7940,7 +7575,7 @@ Ratio Entretien lourd / SUB (uniquement immobilier de bureaux en domanial) Dépe
 ### INDICATEUR 3.4 transversal Respect des coûts et délais des grands projets
 
 <!-- tableau id=p217-t268 pages=217 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7969,7 +7604,7 @@ Le projet OP@LE (Outil de pilotage, financier et d’analyse des EPLE) concerne 
 Le projet OPER@ (Outil de pilotage et de rémunération en EPLE)(ex- SI Paie en EPLE) remplace « GOSPEL » et les autres applications de paie en EPLE pour assurer la paie des contrats aidés, des assistants d’éducation, des contractuels et des intervenants rémunérés à la vacation.
 
 <!-- tableau id=p217-t651 pages=217 -->
-Projets immobiliers
+- **Titre** : Projets immobiliers
 
 | Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7987,7 +7622,7 @@ La réhabilitation des bâtiments pérennes de l’administration centrale du ME
 ### INDICATEUR 3.5 transversal Efficience de la fonction achat
 
 <!-- tableau id=p218-t367 pages=218 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8182,10 +7817,8 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p224-t255 pages=224 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8219,10 +7852,8 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- p. 225 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 225 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p225-t256 pages=225 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8258,10 +7889,8 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p226-t255 pages=226 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8292,10 +7921,8 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- p. 227 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 227 -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p227-t256 pages=227 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8326,10 +7953,8 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- p. 228 -->
 <!-- entete-page: 228 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p228-t237 pages=228 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8361,10 +7986,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- p. 229 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 229 -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p229-t237 pages=229 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8378,10 +8001,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p230-t239 pages=230 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8394,10 +8015,8 @@ DÉCRETS DE TRANSFERT
 | Total | 79 800 | 6 028 519 | 79 800 | 6 028 519 | 80 525 | 1 319 623 | 80 525 | 1 319 623 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p230-t418 pages=230 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8406,20 +8025,16 @@ DÉCRETS DE VIREMENT
 | Total |  | 173 000 |  | 173 000 | 3 000 000 |  | 3 000 000 |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p230-t550 pages=230 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21/03/2018 |  | 81 311 914 |  | 101 945 144 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p230-t658 pages=230 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8431,10 +8046,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 <!-- p. 231 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 231 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p231-t138 pages=231 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8453,10 +8066,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 86 986 | 4 850 808 | 86 986 | 4 850 808 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p231-t380 pages=231 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8475,20 +8086,16 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 | Total | 0 | 2 859 616 | 0 | 2 859 616 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p231-t623 pages=231 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  |  |  | 23 396 200 |  | 21 281 881 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p231-t732 pages=231 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8500,10 +8107,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p232-t224 pages=232 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8535,17 +8140,15 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- /tableau -->
 
 <!-- tableau id=p232-t604 pages=232 -->
-(*) hors FDC et ADP pour les montants de la LFI
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI
 
 |  |
 | --- |
 | Total des autorisations de fongibilité asymétrique délivrées au programme : |
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p232-t670 pages=232 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8634,10 +8237,8 @@ Les attributions de produits se sont élevés à 2 859 618 € en AE=CP :
 
 - 2-3-00699 « produits de cession de biens mobiliers » :15 764 €
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p234-t688 pages=234 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8669,10 +8270,9 @@ L’annexe du 23 novembre 2017 à la convention du 2 septembre 2011 conclue entr
 
 Pour assurer la gestion de ces dossiers, Pôle emploi facture au ministère de l’éducation nationale et de la jeunesse des frais correspondant à 1,6 % des montants versés pour la première année d’entrée en vigueur de l’annexe à la convention puis 1,1 % pour les années suivantes. Estimés à 1,89 M€ pour 2018, et correspondant à l’activité de 35 emplois ATSS repris sur les BOP du programme 214, un mouvement de fongibilité a été réalisé le 29 juin 2018 pour ce même montant.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p235-t548 pages=235 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p235-t548 pages=235 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2017 1 | Réalisation 2017 2 | LFI + LFR 2018 3 | Transferts de gestion 2018 4 | Réalisation 2018 5 | Écart à LFI + LFR 2018 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8688,7 +8288,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 <!-- p. 236 -->
 <!-- entete-page: 236 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-<!-- tableau id=p236-t126 pages=236 unite="(en ETPT)" -->
+<!-- tableau id=p236-t126 pages=236 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2018 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2017 sur 2018 (9) | dont impact du schéma d’emplois 2018 sur 2018 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  |  | \+2 | 0 |  | 0 |
@@ -8714,10 +8316,9 @@ L’écart à la LFI est de -1 497 ETPT soit -5,4 % du plafond du programme. Il 
 
 - Une sous-consommation d’origine frictionnelle liée au rythme de recrutement des contractuels.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p236-t576 pages=236 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p236-t576 pages=236 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8746,10 +8347,8 @@ Le solde des entrées / sorties constaté sur la catégorie ‘personnels d’en
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p237-t388 pages=237 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2018 |
 | --- | --- | --- | --- |
@@ -8764,10 +8363,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 Dans la rubrique ‘autres’ figurent les emplois de l’institut des hautes études de l’éducation et de la formation (IH2EF, ex-ESENESR), service à compétence nationale, dont les personnels sont rémunérés par l’administration centrale. La réalisation en ETPT intègre également les vacations à hauteur de 381 ETPT.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p237-t616 pages=237 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -8790,10 +8387,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Nombre d’apprentis pour l’année scolaire 2017-2018 2 504
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p238-t225 pages=238 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2017 | Prévision LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -8814,10 +8409,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le montant de la contribution au compte d’affectation spécial des pensions s’est élevé à 426,9 M€, dont 426 M€ au titre des pensions civiles (taux de 74,28 %) y compris 1,8 M€ au titre des allocations temporaires d’invalidité, et 0,9 M€ au titre des pensions militaires. . L’écart de 33, 3 M€ à la LFI correspond principalement à une sous-consommation liée à de moindres titularisations de contractuels par le dispositif de déprécarisation des agents non-titulaires (loi Sauvadet). En effet, la répartition entre les différents programmes des lauréats de ces concours est effectuée conventionnellement lors de l’élaboration de la LFI. Le montant correspondant aux allocations de retour à l’emploi (ARE) s’élève à 9,4 M€. La réalisation de 4,7 M€ au-delà de la prévision s’explique par un raccourcissement du délai de versement de l’allocation de retour vers l’emploi aux bénéficiaires du fait du transfert de la gestion de cette indemnisation à Pôle emploi.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p238-t588 pages=238-239 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p238-t588 pages=238-239 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -8865,10 +8459,8 @@ Le montant des mesures bas salaires versées à 956 bénéficiaires s’élève 
 
 Le GVT solde hors CAS pensions s’est élevé à 4,7 M€ et a représenté 0,4 % de la masse salariale hors CAS du programme, contre une prévision de 5,6 M€ en LFI 2018. Le GVT négatif a été de -6,3 M€ soit 0,5 % et le GVT positif a été de 11,1 M€ soit 1 %.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p239-t608 pages=239 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8882,10 +8474,8 @@ Les coûts globaux sont calculés à partir du plafond d’emplois de chaque cat
 <!-- p. 240 -->
 <!-- entete-page: 240 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p240-t136 pages=240 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8947,7 +8537,7 @@ La nouvelle trajectoire de développement de 2018 à 2021 prévoit de :
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p241-t273 pages=241 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2015 et années précédentes › AE | 2015 et années précédentes › CP | 2016 Exécution › AE | 2016 Exécution › CP | 2017 Exécution › AE | 2017 Exécution › CP | 2018 Prévision › AE | 2018 Prévision › CP | 2018 Exécution › AE | 2018 Exécution › CP | 2019 Prévision PAP 2019 › AE | 2019 Prévision PAP 2019 › CP | 2020 et années suivantes › AE | 2020 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8957,7 +8547,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p241-t387 pages=241 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9010,7 +8600,7 @@ La procédure article 3 du décret n° 2014-879 du 1er août 2014 a reçu un avi
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p242-t394 pages=242 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2015 et années précédentes › AE | 2015 et années précédentes › CP | 2016 Exécution › AE | 2016 Exécution › CP | 2017 Exécution › AE | 2017 Exécution › CP | 2018 Prévision › AE | 2018 Prévision › CP | 2018 Exécution › AE | 2018 Exécution › CP | 2019 Prévision PAP 2019 › AE | 2019 Prévision PAP 2019 › CP | 2020 et années suivantes › AE | 2020 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9020,7 +8610,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p242-t508 pages=242 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9081,7 +8671,7 @@ Parmi les réalisations 2018, on peut noter :
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p243-t594 pages=243 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2015 et années précédentes › AE | 2015 et années précédentes › CP | 2016 Exécution › AE | 2016 Exécution › CP | 2017 Exécution › AE | 2017 Exécution › CP | 2018 Prévision › AE | 2018 Prévision › CP | 2018 Exécution › AE | 2018 Exécution › CP | 2019 Prévision PAP 2019 › AE | 2019 Prévision PAP 2019 › CP | 2020 et années suivantes › AE | 2020 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9091,7 +8681,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p243-t708 pages=243 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9145,7 +8735,7 @@ Les scénarios cibles doivent considérer les invariants suivants :
 ### GAINS DU PROJET
 
 <!-- tableau id=p244-t638 pages=244 -->
-Évaluation des gains quantitatifs en cible
+- **Titre** : Évaluation des gains quantitatifs en cible
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -9174,7 +8764,7 @@ L’application de gestion financière et comptable OP@LE (ex-Refonte GFC) conce
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p245-t437 pages=245 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2015 et années précédentes › AE | 2015 et années précédentes › CP | 2016 Exécution › AE | 2016 Exécution › CP | 2017 Exécution › AE | 2017 Exécution › CP | 2018 Prévision › AE | 2018 Prévision › CP | 2018 Exécution › AE | 2018 Exécution › CP | 2019 Prévision PAP 2019 › AE | 2019 Prévision PAP 2019 › CP | 2020 et années suivantes › AE | 2020 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9184,7 +8774,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p245-t551 pages=245 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9209,10 +8799,9 @@ Les bénéfices attendus du projet OP@LE sont :
 <!-- p. 246 -->
 <!-- entete-page: 246 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p246-t178 pages=246 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p246-t178 pages=246 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9247,10 +8836,8 @@ En sus des versements aux opérateurs de l’enseignement scolaire, plusieurs su
 <!-- p. 247 -->
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 247 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p247-t161 pages=247 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -9261,7 +8848,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p247-t403 pages=247 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9287,10 +8874,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Pilotage et mise en oeuvre des politiques éducatives
-
 <!-- tableau id=p248-t220 pages=248 -->
-ACTION N° 01 Pilotage et mise en oeuvre des politiques éducatives
+- **Titre** : ACTION N° 01 Pilotage et mise en oeuvre des politiques éducatives
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9300,10 +8885,8 @@ ACTION N° 01 Pilotage et mise en oeuvre des politiques éducatives
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p248-t375 pages=248 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9313,10 +8896,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses de fonctionnement correspondent à un rétablissement de crédits sur des dépenses d’énergies et fluides lié à une convention de mandat entre la chancellerie et le rectorat de Caen imputées à tort sur l’action 1 en lieu et place de l’action 8.
 
-### ACTION N° 02 Évaluation et contrôle
-
 <!-- tableau id=p248-t576 pages=248 -->
-ACTION N° 02 Évaluation et contrôle
+- **Titre** : ACTION N° 02 Évaluation et contrôle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9326,10 +8907,8 @@ ACTION N° 02 Évaluation et contrôle
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p248-t731 pages=248 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9363,10 +8942,8 @@ Enfin, le développement et la maintenance des systèmes d’information décisi
 <!-- p. 250 -->
 <!-- entete-page: 250 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p250-t151 pages=250 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9384,10 +8961,8 @@ Les dépenses d’intervention s’élèvent à 304 723 € en AE=CP. Elles se d
 
 - des dépenses diverses liées au développement des relations internationales du ministère pour un montant de 5 574 €.
 
-### ACTION N° 03 Communication
-
 <!-- tableau id=p250-t472 pages=250 -->
-ACTION N° 03 Communication
+- **Titre** : ACTION N° 03 Communication
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9397,10 +8972,8 @@ ACTION N° 03 Communication
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p250-t628 pages=250 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9447,10 +9020,8 @@ Les dépenses effectuées sur cette action couvrent l’ensemble des opérations
 | TOTAL | 3 940 629 € |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p251-t636 pages=251 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9464,10 +9035,8 @@ Les dépenses d’intervention réalisées sur l’action 3 correspondent à div
 <!-- p. 252 -->
 <!-- entete-page: 252 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ACTION N° 04 Expertise juridique
-
 <!-- tableau id=p252-t162 pages=252 -->
-ACTION N° 04 Expertise juridique
+- **Titre** : ACTION N° 04 Expertise juridique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9477,10 +9046,8 @@ ACTION N° 04 Expertise juridique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p252-t318 pages=252 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9488,7 +9055,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p252-t428 pages=252 -->
-Les dépenses de fonctionnement liées aux activités d’expertise juridique s’élèvent à 5 912 564 € en AE et 5 942 804  € en CP. Elles se décomposent de la manière suivante :
+- **Titre** : Les dépenses de fonctionnement liées aux activités d’expertise juridique s’élèvent à 5 912 564 € en AE et 5 942 804  € en CP. Elles se décomposent de la manière suivante :
 
 | Opérations réalisées en 2018 | Montant en CP |
 | --- | --- |
@@ -9501,10 +9068,8 @@ Les dépenses de fonctionnement liées aux activités d’expertise juridique s�
 | TOTAL | 5 942 804 € |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p252-t601 pages=252 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9518,10 +9083,8 @@ Ces dépenses, du fait de leur nature, ne sont pas budgétées en LFI. C’est c
 <!-- p. 253 -->
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 253 -->
 
-### ACTION N° 05 Action internationale
-
 <!-- tableau id=p253-t162 pages=253 -->
-ACTION N° 05 Action internationale
+- **Titre** : ACTION N° 05 Action internationale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9531,10 +9094,8 @@ ACTION N° 05 Action internationale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p253-t318 pages=253 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9561,10 +9122,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 254 -->
 <!-- entete-page: 254 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p254-t201 pages=254 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9619,10 +9178,8 @@ Actions de promotion linguistique et de mobilité en Europe (945 481 € en CP) 
 
 - célébration de la semaine de la langue française et de la francophonie à Aix-Marseille, dans le cadre du programme « La langue française en partage ».
 
-### ACTION N° 06 Politique des ressources humaines
-
 <!-- tableau id=p255-t546 pages=255 -->
-ACTION N° 06 Politique des ressources humaines
+- **Titre** : ACTION N° 06 Politique des ressources humaines
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9637,10 +9194,8 @@ Corrigée des erreurs d’imputations, l’exécution hors dépenses de personne
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p256-t182 pages=256 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9655,10 +9210,8 @@ Les dépenses de fonctionnement se sont élevées, après correction des erreurs
 
 Les dépenses relatives aux frais de changement de résidence, aux congés administratifs et aux congés bonifiés s’élèvent à 32 968 409 € (contre 36 137 663 € en 2017), pour un montant de crédits inscrits en LFI 2018 de 40 750 000 €.
 
-### Synthèse des dépenses exécutées en 2018
-
 <!-- tableau id=p256-t430 pages=256 -->
-Synthèse des dépenses exécutées en 2018
+- **Titre** : Synthèse des dépenses exécutées en 2018
 
 |  | Nombre de dossiers traités | Coût moyen d'un dossier (en €) | Coût total en € |
 | --- | --- | --- | --- |
@@ -9734,7 +9287,7 @@ Les dépenses se répartissent comme suit :
 En 2018, 36 472 journées-stagiaires ont été dispensées auprès de 8 875 stagiaires au titre de la formation initiale (personnels d’encadrement notamment), de la formation continue et des autres dispositifs de formation soit une baisse de 7 % par rapport à 2017.
 
 <!-- tableau id=p258-t369 pages=258 -->
-Le coût moyen de la journée-stagiaire constaté en 2018 s’élève à 77 €, au même niveau que celui de 2017 (78 €).
+- **Titre** : Le coût moyen de la journée-stagiaire constaté en 2018 s’élève à 77 €, au même niveau que celui de 2017 (78 €).
 
 |  | Stagiaires | Journées-stagiaires | Coût 2018 en € | Coût de la journée-stagiaire en € |
 | --- | --- | --- | --- | --- |
@@ -9759,10 +9312,8 @@ Le dispositif réglementaire concernant les apprentis prévoit que leur recrutem
 
 En 2018, les dépenses totales d’action sociale de l’ensemble des personnels de l’éducation nationale se sont élevées à 43 709 098 € en AE et 44 240 999 € en CP répartis entre le titre 2 et le hors titre 2.
 
-### A/ Aides sociales relevant du titre 2 (23 430 266 € en AE et CP)
-
 <!-- tableau id=p259-t204 pages=259 -->
-A/ Aides sociales relevant du titre 2 (23 430 266 € en AE et CP)
+- **Titre** : A/ Aides sociales relevant du titre 2 (23 430 266 € en AE et CP)
 
 | Type de prestation | Nature de l’aide | Nombre de bénéficiaires | Montant en € |
 | --- | --- | --- | --- |
@@ -9829,10 +9380,8 @@ La dépense en CP est en augmentation de 3,9 % par rapport à 2017, mais en dimi
 
 - 13 860 € en CP pour le marché de labellisation égalité diversité (2017-2018), la totalité du marché ayant été engagée sur l’année 2017.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p260-t663 pages=260 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9862,10 +9411,8 @@ Cet écart aux données exécutées dans Chorus s’explique par deux points (le
 
 - 212 685 € en AE et 215 971 € en CP correspondent à des transferts directs à des associations ou des ménages au titre de l’action sociale des personnels.
 
-### ACTION N° 07 Établissements d'appui de la politique éducative
-
 <!-- tableau id=p261-t395 pages=261 -->
-ACTION N° 07 Établissements d'appui de la politique éducative
+- **Titre** : ACTION N° 07 Établissements d'appui de la politique éducative
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9875,10 +9422,8 @@ ACTION N° 07 Établissements d'appui de la politique éducative
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p261-t577 pages=261 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9908,10 +9453,8 @@ Le montant des subventions versées aux opérateurs de l’enseignement scolaire
 
 - le débasage, en gestion, de la subvention attribuée à Réseau Canopé au titre de la participation de l’opérateur à deux opérations immobilières portées par d’autres acteurs relevant du MENJ et du MESRI (-0,21 M€).
 
-### ACTION N° 08 Logistique, système d'information, immobilier
-
 <!-- tableau id=p262-t293 pages=262 -->
-ACTION N° 08 Logistique, système d'information, immobilier
+- **Titre** : ACTION N° 08 Logistique, système d'information, immobilier
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9923,10 +9466,8 @@ Après réimputations, l’exécution hors dépenses de personnel de l’action 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p262-t512 pages=262 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9955,7 +9496,7 @@ L’évolution du nombre de missions est liée à la mise en œuvre de plusieurs
 Les efforts de rationalisation ont été poursuivis, notamment en développant le recours aux visioconférences (1 130 en 2018, contre 692 en 2017 pour les directions d’administration centrale) et aux conférences téléphoniques, ainsi qu’à l’harmonisation des pratiques de gestion liée au déploiement de l’application métier Chorus-DT (depuis le 1er janvier 2015).
 
 <!-- tableau id=p263-t264 pages=263 -->
-Les frais de déplacement des personnels de l’administration centrale s’élèvent à 692 705 € pour 2 663 missions.
+- **Titre** : Les frais de déplacement des personnels de l’administration centrale s’élèvent à 692 705 € pour 2 663 missions.
 
 | Hors financement FIPHFP | Nombre de missions | Coût moyen (€) | Coût total (€) |
 | --- | --- | --- | --- |
@@ -10301,10 +9842,8 @@ Une part de ces dépenses correspond à des dépenses imputées à tort sur l’
 <!-- p. 272 -->
 <!-- entete-page: 272 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p272-t151 pages=272 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10337,10 +9876,8 @@ Les dépenses au titre des opérations immobilières se déclinent de la manièr
 
 Ces dépenses ont porté sur  les travaux de réhabilitation/restructuration du lycée Jean Zay et du lycée autogéré de Paris, les travaux de maintenance du lycée Comte de Foix d’Andorre, la déconstruction des modulaires de l’internat de la réussite de Marly-le-Roi, la participation du P214 au projet d’internat à Saint-Pierre-et-Miquelon, les travaux d’entretien de l’internat de Châtel-Saint-Germain. Il est à noter qu’un retrait à hauteur de 182 880 € en AE relevant de l’administration centrale a été exécuté à tort sur l’action 8 au titre des établissements à la charge de l’État.
 
-### B/ Dépenses du propriétaire dans les bâtiments des services déconcentrés et de l’administration centrale (21 479 929 € en AE et 17 170 819 € en CP dont 15 294 445 € en AE et 11 371 607 € en CP au titre 5)
-
 <!-- tableau id=p273-t288 pages=273 -->
-B/ Dépenses du propriétaire dans les bâtiments des services déconcentrés et de l’administration centrale (21 479 929 € en AE et 17 170 819 € en CP dont 15 294 445 € en AE et 11 371 607 € en CP au titre 5)
+- **Titre** : B/ Dépenses du propriétaire dans les bâtiments des services déconcentrés et de l’administration centrale (21 479 929 € en AE et 17 170 819 € en CP dont 15 294 445 € en AE et 11 371 607 € en CP au titre 5)
 
 | (en €) | Titre 3 › AE | Titre 3 › CP | Titre 5 › AE | Titre 5 › CP | Titre 7 › AE | Titre 7 › CP | Total général › AE | Total général › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10386,10 +9923,8 @@ Cf. « Dépenses de fonctionnement –5/ Dépenses informatiques ».
 
 - Des dépenses d’établissement à la charge de l’État du titre 6 vers le titre 5 à hauteur de 5 102 € en AE et CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p274-t342 pages=274 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10433,10 +9968,8 @@ Cf. « Numérique pour l’éducation- 5/ Dépenses informatiques »
 <!-- p. 275 -->
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 275 -->
 
-### ACTION N° 09 Certification
-
 <!-- tableau id=p275-t175 pages=275 -->
-ACTION N° 09 Certification
+- **Titre** : ACTION N° 09 Certification
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10456,10 +9989,8 @@ Corrigée des erreurs d’imputation, l’exécution 2018 hors titre 2 s'élève
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p275-t532 pages=275 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10478,16 +10009,14 @@ Les réformes pédagogiques, notamment pour la voie professionnelle, ainsi que l
 | › BAC | 72.8 |
 | › BTS | 86.9 |
 
-* champ : France métropolitaine
+- **Note** : * champ : France métropolitaine
 <!-- /tableau -->
 
 <!-- p. 276 -->
 <!-- entete-page: 276 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p276-t152 pages=276 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10496,10 +10025,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Corrigée des erreurs d’imputation, les dépenses d’investissement de l’action 9 s’élèvent à 2 078 156 € en AE=CP. Il s’agit de l’acquisition de scanneurs dans le cadre de l’expérimentation de la dématérialisation des épreuves anticipées du baccalauréat format 2021 (imputées, dans Chorus, sur l’action 8).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p276-t311 pages=276 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10512,10 +10039,8 @@ Le total des dépenses d’intervention exécutées sur l’action 9 est de 2 88
 
 Ces dépenses, budgétées en titre 3, correspondent à des subventions versées dans le cadre du remboursement des frais d’organisation d’examens pris en charge par des EPLE, des établissements privés ou des collectivités.
 
-### ACTION N° 10 Transports scolaires
-
 <!-- tableau id=p276-t543 pages=276 -->
-ACTION N° 10 Transports scolaires
+- **Titre** : ACTION N° 10 Transports scolaires
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10525,10 +10050,8 @@ ACTION N° 10 Transports scolaires
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p276-t703 pages=276 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10540,10 +10063,8 @@ Ces dépenses de fonctionnement correspondent à une  erreur d’imputation de c
 <!-- p. 277 -->
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 277 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p277-t151 pages=277 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10567,7 +10088,7 @@ Corrigée d’erreurs d’imputation, l’exécution des dépenses d’intervent
 - Saint-Pierre-et-Miquelon : 17 000 € en AE et CP.
 
 <!-- tableau id=p277-t500 pages=277 -->
-Indicateur : coûts moyens par élève selon le type de transport (constat 2018)
+- **Titre** : Indicateur : coûts moyens par élève selon le type de transport (constat 2018)
 
 |  | Transport aérien › Effectif estimé | Transport aérien › Coût moyen /élève | Transport maritime › Effectif estimé | Transport maritime › Coût moyen /élève | Transport terrestre › Effectif estimé | Transport terrestre › Coût moyen /élève |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10582,10 +10103,9 @@ Indicateur : coûts moyens par élève selon le type de transport (constat 2018)
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p278-t233 pages=278 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p278-t233 pages=278 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10640,10 +10160,9 @@ Le programme 150 « Formations supérieures et recherche universitaire » a attr
 
 Le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » finance le CEREQ à hauteur de 0,91 M€.
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p279-t329 pages=279 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p279-t329 pages=279 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -10654,10 +10173,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p279-t501 pages=279 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2018 (3) › ETPT rémunérés par ce programme (2) | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2018 › ETPT rémunérés par ce programme (2) | Réalisation 2018 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2018 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2018 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10674,10 +10191,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 280 -->
 <!-- entete-page: 280 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p280-t138 pages=280 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -10740,10 +10255,9 @@ Le déménagement du CEREQ permettra de progresser dans la rationalisation des f
 <!-- p. 282 -->
 <!-- entete-page: 282 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p282-t158 pages=282 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p282-t158 pages=282 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10769,7 +10283,7 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
 <!-- tableau id=p282-t518 pages=282 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -10790,7 +10304,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 283 -->
 
 <!-- tableau id=p283-t131 pages=283 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -10809,8 +10323,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p283-t372 pages=283 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p283-t372 pages=283 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10826,10 +10341,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p283-t588 pages=283 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p283-t588 pages=283 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -10844,7 +10358,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 284 -->
 <!-- entete-page: 284 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
-<!-- tableau id=p284-t126 pages=284 unite="(en milliers d’euros)" -->
+<!-- tableau id=p284-t126 pages=284 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 8 653 | 8 601 |
@@ -10866,10 +10382,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 284
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p284-t396 pages=284 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p284-t396 pages=284 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -10884,7 +10399,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 284
 | Total des besoins | 572 | 427 |
 <!-- /tableau -->
 
-<!-- tableau id=p284-t576 pages=284 unite="(en milliers d’euros)" -->
+<!-- tableau id=p284-t576 pages=284 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 205 |
@@ -10905,10 +10422,9 @@ En comptabilité budgétaire, le compte financier 2018 du CEREQ fait apparaître
 
 Le taux d’exécution des dépenses de personnel est de 95 %. Cet écart s’explique notamment par l’arrivée de la directrice le 15 mars 2018 et la vacance des postes de secrétaire général et de directeur scientifique pendant les derniers mois de l’année 2018. Avec un taux d’exécution de 83 %, la sous-consommation de l’enveloppe de fonctionnement est liée à un décalage sur 2019 du décaissement de plusieurs dépenses et une surestimation des dépenses relatives aux activités d’études et de recherches et immobilières. Les dépenses en matière d’investissement ont été réalisées à hauteur de 88 % (-0,04 M€ par rapport au budget initial) du fait d’une surestimation de la dépense. Avec un taux d’exécution proche de 100 %, le montant des recettes réalisé est conforme aux prévisions. La sous-exécution des dépenses et l’exécution, conforme aux attentes, des recettes conduisent à une amélioration du solde budgétaire par rapport au budget initial (+0,5 M€). Le solde budgétaire devient excédentaire et s’établit à 0,2 M€. Cet excédent s’explique essentiellement par l’absence de dépenses relatives à l’enquête Génération (dépenses à caractère cyclique), et par la vacance de 3 postes de direction pendant quelques mois. Au 31 décembre 2018, après un apport de 0,03 M€, le fonds de roulement s’établit à 6,9 M€. Après un apport de 0,2 M€, la trésorerie s’établit 6,7 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p285-t426 pages=285 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p285-t426 pages=285 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -10956,10 +10472,9 @@ L’établissement poursuit la professionnalisation de la fonction achat, avec n
 
 En 2018, la poursuite de la dématérialisation des procédures contribueà réduire les coûts de l’établissement, notamment pour les certifications (développement d’un nouveau logiciel pour la gestion des diplômes).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p286-t645 pages=286 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p286-t645 pages=286 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10989,7 +10504,7 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
 <!-- tableau id=p287-t294 pages=287 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -11007,7 +10522,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p287-t507 pages=287 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11029,8 +10544,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p288-t184 pages=288 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p288-t184 pages=288 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11050,10 +10566,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p288-t444 pages=288 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p288-t444 pages=288 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -11065,7 +10580,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- tableau id=p288-t570 pages=288 unite="(en milliers d’euros)" -->
+<!-- tableau id=p288-t570 pages=288 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 26 173 | 26 567 |
@@ -11090,10 +10607,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 227
 <!-- p. 289 -->
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 289 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p289-t151 pages=289 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p289-t151 pages=289 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -11108,7 +10624,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 227
 | Total des besoins | 1 227 | 2 645 |
 <!-- /tableau -->
 
-<!-- tableau id=p289-t332 pages=289 unite="(en milliers d’euros)" -->
+<!-- tableau id=p289-t332 pages=289 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 2 645 |
@@ -11137,10 +10655,9 @@ L’augmentation du fonds de roulement (+3,6 M€) de l’établissement et de s
 <!-- p. 290 -->
 <!-- entete-page: 290 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p290-t149 pages=290 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p290-t149 pages=290 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -11188,10 +10705,9 @@ Des actions de rationalisation des surfaces sont menées sur l’ensemble des si
 
 En 2018, des économies substantielles ont pu être dégagées notamment grâce à une maîtrise des coûts concernant l’hébergement et la maintenance des plateformes et applications. Les frais de carburants et de mission ont également été réduits.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p291-t294 pages=291 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p291-t294 pages=291 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11218,7 +10734,7 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
 <!-- tableau id=p291-t615 pages=291 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -11239,7 +10755,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 292 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p292-t138 pages=292 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11258,8 +10774,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p292-t380 pages=292 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p292-t380 pages=292 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11281,10 +10798,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p292-t663 pages=292 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p292-t663 pages=292 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -11299,7 +10815,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 293 -->
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 293 -->
 
-<!-- tableau id=p293-t126 pages=293 unite="(en milliers d’euros)" -->
+<!-- tableau id=p293-t126 pages=293 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 82 968 | 77 651 |
@@ -11321,10 +10839,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 255 1 300
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p293-t396 pages=293 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p293-t396 pages=293 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -11339,7 +10856,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 255 1 300
 | Total des besoins | 2 835 | 1 380 |
 <!-- /tableau -->
 
-<!-- tableau id=p293-t576 pages=293 unite="(en milliers d’euros)" -->
+<!-- tableau id=p293-t576 pages=293 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -11366,10 +10885,9 @@ En revanche, les encaissements de recettes propres sont en repli de 12 % (-6,46 
 
 Au 31 décembre 2018, après un abondement de 2,9 M€, le fonds de roulement s’élève à 29,57 M€. Ce fonds de roulement reste grevé par un besoin en fonds de roulement structurellement élevé (23,46 M€ en 2018).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p294-t487 pages=294 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p294-t487 pages=294 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -11426,10 +10944,9 @@ En 2018, les effets de la maîtrise de la politique d’achats de l’établisse
 <!-- p. 296 -->
 <!-- entete-page: 296 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p296-t158 pages=296 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p296-t158 pages=296 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11456,7 +10973,7 @@ L’écart entre le montant inscrit en loi de finances initiale 2018 au titre de
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
 <!-- tableau id=p296-t506 pages=296 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -11477,7 +10994,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 297 -->
 
 <!-- tableau id=p297-t131 pages=297 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11498,8 +11015,9 @@ L’établissement mouvemente le compte correspondant aux financements de l’ac
 
 Avertissement
 
-<!-- tableau id=p297-t428 pages=297 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p297-t428 pages=297 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11519,10 +11037,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p297-t680 pages=297 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p297-t680 pages=297 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -11537,7 +11054,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 298 -->
 <!-- entete-page: 298 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
-<!-- tableau id=p298-t126 pages=298 unite="(en milliers d’euros)" -->
+<!-- tableau id=p298-t126 pages=298 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 38 206 | 36 581 |
@@ -11559,10 +11078,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 355
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p298-t396 pages=298 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p298-t396 pages=298 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -11577,7 +11095,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 355
 | Total des besoins | 2 109 | 11 549 |
 <!-- /tableau -->
 
-<!-- tableau id=p298-t576 pages=298 unite="(en milliers d’euros)" -->
+<!-- tableau id=p298-t576 pages=298 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 151 |
@@ -11612,10 +11132,9 @@ Compte tenu des efforts de maîtrise des coûts réalisés par l’établissemen
 
 La trésorerie s’établit à 9,5 M€ au 31 décembre après un abondement de 0,7 M€. L’établissement enregistre une augmentation du fonds de roulement de +0,4 M€ portant celui-ci à 11 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p299-t507 pages=299 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p299-t507 pages=299 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -11676,10 +11195,9 @@ En 2018, l’établissement a identifié plusieurs pistes d’économie sur ses 
 <!-- p. 301 -->
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 301 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p301-t158 pages=301 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p301-t158 pages=301 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11710,7 +11228,7 @@ L’écart constaté entre le total des subventions du tableau de financement de
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
 <!-- tableau id=p301-t573 pages=301 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -11731,7 +11249,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 302 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p302-t131 pages=302 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11752,8 +11270,9 @@ La ligne enregistrée au titre du financement de l’actif par l’État au comp
 
 Avertissement
 
-<!-- tableau id=p302-t410 pages=302 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p302-t410 pages=302 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11771,10 +11290,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p302-t648 pages=302 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p302-t648 pages=302 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -11789,7 +11307,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 303 -->
 <!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 303 -->
 
-<!-- tableau id=p303-t126 pages=303 unite="(en milliers d’euros)" -->
+<!-- tableau id=p303-t126 pages=303 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 112 259 | 112 295 |
@@ -11811,10 +11331,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 117 3 331
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p303-t396 pages=303 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p303-t396 pages=303 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -11829,7 +11348,9 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 117 3 331
 | Total des besoins | 2 141 | 4 223 |
 <!-- /tableau -->
 
-<!-- tableau id=p303-t576 pages=303 unite="(en milliers d’euros)" -->
+<!-- tableau id=p303-t576 pages=303 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -11858,10 +11379,9 @@ S’agissant des recettes, les autres financements publics sont inférieurs de 5
 
 Le niveau d’exécution des recettes propres (13,6 M€ si l’on exclut une recette exceptionnelle relative à la vente d’un immeuble pour 6 M€) est conforme à la prévision (13 M€) et supérieur au niveau atteint en 2017. En raison de la sur-exécution constatée au niveau des dépenses et de la sous-exécution constatée au niveau des recettes, le solde budgétaire se dégrade par rapport au budget initial 2018 (-1,2 M€) pour s’établir à -3,3 M€. Au 31 décembre 2018, après un prélèvement de 3,8 M€, la trésorerie s’élève à 20,7 M€. Le fonds de roulement s’établit à 8,59 M€ après un prélèvement de -0,4 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p304-t440 pages=304 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p304-t440 pages=304 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -11943,7 +11463,7 @@ Enfin, la volonté que l’appareil de formation agricole s’adapte, innove et 
 ### INDICATEUR 1.1 Taux de réussite aux examens
 
 <!-- tableau id=p309-t320 pages=309 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11961,7 +11481,7 @@ Source des données : base nationale de données des examens (DéciEA en juin et
 ### INDICATEUR 1.2 Taux d’insertion professionnelle
 
 <!-- tableau id=p309-t627 pages=309 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12007,7 +11527,7 @@ Ces résultats positifs, tant en matière de réussite aux examens que, plus imp
 ### INDICATEUR 2.1 Coût unitaire de formation par élève pour l'État (enseignement agricole public)
 
 <!-- tableau id=p310-t719 pages=310 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12026,7 +11546,7 @@ Mode de calcul : l’indicateur est calculé en totalisant les crédits du BOP d
 ### INDICATEUR 2.2 Taux d'heures d'enseignement devant des groupes de 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
 <!-- tableau id=p311-t283 pages=311 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12060,10 +11580,8 @@ Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p312-t255 pages=312 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12084,10 +11602,8 @@ Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et
 | Total des AE consommées |  | 919 062 036 | 11 969 977 | 497 631 997 | 1 513 235 | 1 430 177 245 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p312-t545 pages=312 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12113,10 +11629,8 @@ Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p313-t255 pages=313 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12134,10 +11648,8 @@ Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et
 | Total des AE consommées |  | 904 486 562 | 8 798 447 | 482 813 545 | 310 000 |  | 1 396 408 554 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p313-t497 pages=313 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12158,10 +11670,8 @@ Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et
 <!-- p. 314 -->
 <!-- entete-page: 314 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p314-t237 pages=314 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12192,40 +11702,32 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p315-t274 pages=315 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/07/2018 |  | 35 417 |  | 35 417 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p315-t383 pages=315 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2018 |  | 61 637 |  | 86 002 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p315-t491 pages=315 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  |  | 2 060 688 | 4 261 896 | 2 060 688 | 4 686 261 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p315-t600 pages=315 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12241,10 +11743,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2018 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2018.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p316-t352 pages=316 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p316-t352 pages=316 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -12261,10 +11762,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p317-t224 pages=317 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12286,7 +11785,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 <!-- /tableau -->
 
 <!-- tableau id=p317-t488 pages=317 -->
-(*) hors FDC et ADP pour les montants de la LFI
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI
 
 |  |
 | --- |
@@ -12297,10 +11796,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 L'écart constaté entre les crédits consommés hors titre 2 en AE (511 115 209 €) et la consommation réelle des crédits hors titre 2 en AE (511 154 819 € ) correspond au montant des retraits d'engagements juridiques d'années antérieures basculés (REJB) à hauteur de 39 610 €, toutes actions confondues. La justification au premier euro s'effectuera en prenant pour référence la consommation réelle des crédits.
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p317-t616 pages=317 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12330,10 +11827,8 @@ S'agissant des dégels et annulations effectués en fin de gestion:
 
 - annulation de crédits HT2 de – 4 261 896 € en AE et -4 686 261 € en CP par la loi n°2018-1104 du 10 décembre 2018 de finances rectificative pour 2018.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p318-t368 pages=318 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12348,10 +11843,9 @@ Un mouvement de fongibilité asymétrique a abondé les crédits hors titre 2 de
 
 Les crédits du titre 2 n'ont fait l'objet d'aucun dégel ou gel complémentaire avant la mise en place du schéma de fin de gestion. Un gel complémentaire de 5 824 503 € (dont 4 052 072 € hors CAS Pensions) en AE et en CP a été effectué le 7 décembre 2018 dans le cadre de la fin de gestion.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
-<!-- tableau id=p318-t664 pages=318 unite="(en ETPT)" -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+<!-- tableau id=p318-t664 pages=318 -->
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Transferts de gestion 2017 1 | Réalisation 2017 2 | LFI + LFR 2018 3 | Transferts de gestion 2018 4 | Réalisation 2018 5 | Écart à LFI + LFR 2018 (après transferts de gestion) 5 - (3 + 4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12366,7 +11860,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 <!-- p. 319 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 319 -->
 
-<!-- tableau id=p319-t126 pages=319 unite="(en ETPT)" -->
+<!-- tableau id=p319-t126 pages=319 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d’emplois | Mesures de périmètre en LFI 6 | Mesures de transfert en LFI 7 | Corrections techniques 8 | Impact des schémas d’emplois pour 2018 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine des schémas d’emplois 2017 sur 2018 (9) | dont impact du schéma d’emplois 2018 sur 2018 (10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | A administratifs |  |  | \+9 | -23 | -11 | -12 |
@@ -12381,10 +11877,9 @@ Le plafond d’emplois du programme 143 « Enseignement technique agricole » mi
 
 Cette consommation intègre les agents décomptés dans l'outil CHORUS auxquels s’ajoutent 466 ETPT correspondant à la fongibilité asymétrique réalisée au titre de l’enseignement privé (dite « article 44 ») et 85 ETPT liés à la comptabilisation tardive des recrutements de la rentrée 2018. La colonne « Corrections techniques » permet de prendre en compte les éléments ayant une conséquence sur la consommation du plafond d'emplois mais qui ne relèvent pas de l'impact des schémas d'emplois 2017 et 2018 tels que des recrutements d'apprentis. La consommation du plafond d'emplois liée aux apprentis représente 14 ETPT en 2018 sur le programme 143. Ces emplois étaient intégralement portés par le plafond d'emplois du programme 215 en LFI.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p319-t480 pages=319 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p319-t480 pages=319 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12413,10 +11908,8 @@ Les entrées réalisées ont été supérieures aux prévisions (1 118 entrées 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p320-t176 pages=320 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2018 |
 | --- | --- | --- | --- |
@@ -12431,10 +11924,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 La ligne « Autres » correspond aux effectifs affectés dans les établissements publics locaux d’enseignement et de formation professionnelle agricole (EPLEFPA), aux enseignants et personnels de documentation de l’enseignement technique agricole privé dit du « temps plein » et aux apprentis. Ces derniers représentent 14 ETPT en 2018 et 9 ETP au 31/12/2018.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p320-t388 pages=320 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -12449,10 +11940,8 @@ Les agents rémunérés sur le programme 143 sont tous affectés dans des établ
 
 Nombre d’apprentis pour l’année scolaire 2017-2018 17
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p320-t614 pages=320 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2017 | Prévision LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -12478,10 +11967,9 @@ En ce qui concerne le titre 2, l'écart constaté entre l'exécution et la prév
 
 Des allocations d'aide au retour à l'emploi (ARE) ont été versées à hauteur de 3,39 M€ et ont concerné 715 bénéficiaires (contre 3,1 M€ pour 569 bénéficiaires prévus en LFI 2018).
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p321-t234 pages=321 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p321-t234 pages=321 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -12527,10 +12015,8 @@ La ligne « Autres » de la catégorie « Autres variations des dépenses de per
 <!-- p. 322 -->
 <!-- entete-page: 322 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p322-t136 pages=322 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12543,10 +12029,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les écarts constatés entre la prévision et la réalisation s'expliquent notamment par la faiblesse des flux d'entrée et de sortie et donc par l'impact des corps d'appartenance des agents concernés. En outre, une part importante de ces flux s'effectuant par la voie de la mobilité, les coûts moyens varient en fonction de la situation individuelle des agents concernés.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p322-t330 pages=322 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12585,10 +12069,9 @@ Les autres mesures catégorielles sont gérées suivant des orientations minist�
 <!-- p. 323 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 323 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p323-t178 pages=323 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p323-t178 pages=323 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -12600,10 +12083,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 324 -->
 <!-- entete-page: 324 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p324-t161 pages=324 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -12614,7 +12095,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p324-t403 pages=324 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12647,10 +12128,8 @@ Depuis 2013, les subventions allouées aux établissements privés ont été cal
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Mise en oeuvre de l'enseignement dans les établissements publics
-
 <!-- tableau id=p326-t220 pages=326 -->
-ACTION N° 01 Mise en oeuvre de l'enseignement dans les établissements publics
+- **Titre** : ACTION N° 01 Mise en oeuvre de l'enseignement dans les établissements publics
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12660,10 +12139,8 @@ ACTION N° 01 Mise en oeuvre de l'enseignement dans les établissements publics
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p326-t375 pages=326 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -12678,7 +12155,7 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL    AE =  571 184 € 
 ### Actions d'appui à l'enseignement agricole : AE = 571 184 € CP = 565 041 €
 
 <!-- tableau id=p326-t580 pages=326 -->
-Ces crédits ont permis de compléter le financement de projets pédagogiques dans les établissements publics d'enseignement agricole.
+- **Titre** : Ces crédits ont permis de compléter le financement de projets pédagogiques dans les établissements publics d'enseignement agricole.
 
 |  |  |
 | --- | --- |
@@ -12688,10 +12165,8 @@ Ces crédits ont permis de compléter le financement de projets pédagogiques da
 
 Ces crédits ont permis de financer diverses actions pédagogiques développées par des établissements d’enseignement supérieur publics (innovation pédagogique et création d’outils multimédias, technologies de l’information et de la communication, etc.).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p326-t715 pages=326 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -12754,10 +12229,8 @@ Les établissements publics agricoles des COM et du département de Mayotte dép
 
 Au total, 602 élèves  (soit + 31 % par rapport à l'année scolaire 2017-2018) ont été scolarisés dans ces trois lycées agricoles. Des crédits supplémentaires d’un montant de 0,51 M€ ont été versés à l’EPN de Mayotte pour le gardiennage indispensable à la sécurisation du site. Ceci explique le dépassement par rapport à la prévision de la LFI.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p328-t591 pages=328 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -12785,10 +12258,8 @@ En 2018, les subventions allouées ont été les suivantes :
 
 Des crédits supplémentaires d’un montant de 0,54 M€ ont été versés à Mayotte pour financer des équipements de sécurité, notamment une clôture pour le site principal. Il a par ailleurs été versé 0,04 M€ de crédits supplémentaires à la Polynésie pour financer du mobilier et du matériel pédagogique.
 
-### ACTION N° 02 Mise en oeuvre des enseignements dans les établissements privés
-
 <!-- tableau id=p329-t289 pages=329 -->
-ACTION N° 02 Mise en oeuvre des enseignements dans les établissements privés
+- **Titre** : ACTION N° 02 Mise en oeuvre des enseignements dans les établissements privés
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12798,10 +12269,8 @@ ACTION N° 02 Mise en oeuvre des enseignements dans les établissements privés
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p329-t445 pages=329 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -12811,10 +12280,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 L’exécution retracée ici correspond principalement à des erreurs d’imputation ; seuls les opérateurs de l’État peuvent prétendre à une subvention pour charges de service public.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p329-t604 pages=329 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -12836,7 +12303,7 @@ Un nouveau protocole du privé temps plein a été signé le 30 juillet 2018 pou
 Dans ce cadre, les taux de subvention appliqués aux différentes catégories d’élèves (interne, externe, demi pensionnaire) sont les suivants :
 
 <!-- tableau id=p330-t228 pages=330 -->
-Taux de subvention à l’élève pour l'année civile 2018 (arrêté interministériel du 28 novembre 2018):
+- **Titre** : Taux de subvention à l’élève pour l'année civile 2018 (arrêté interministériel du 28 novembre 2018):
 
 |  |  |
 | --- | --- |
@@ -12872,10 +12339,8 @@ La subvention « article 44 » fait l'objet en cours d'année d'un mouvement de 
 <!-- p. 331 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 331 -->
 
-### ACTION N° 03 Aide sociale aux élèves (enseignement public et privé)
-
 <!-- tableau id=p331-t193 pages=331 -->
-ACTION N° 03 Aide sociale aux élèves (enseignement public et privé)
+- **Titre** : ACTION N° 03 Aide sociale aux élèves (enseignement public et privé)
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12885,10 +12350,8 @@ ACTION N° 03 Aide sociale aux élèves (enseignement public et privé)
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p331-t349 pages=331 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -12900,10 +12363,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces crédits correspondent, pour l'essentiel, aux frais de gestion versés par le MAA au CNOUS (soit 511 889 €), en application de la convention de mandat signée entre ces deux organismes.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p331-t526 pages=331 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -12924,7 +12385,7 @@ En 2018, 46 984 élèves de l'enseignement secondaire agricole et 9 702 étudian
 <!-- entete-page: 332 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p332-t152 pages=332 -->
-Les engagements relatifs aux bourses sur critères sociaux se déclinent, toute nature de dépense confondue, de la façon suivante :
+- **Titre** : Les engagements relatifs aux bourses sur critères sociaux se déclinent, toute nature de dépense confondue, de la façon suivante :
 
 | Supérieur court | Nombre de bénéficiaires | Total en euros |  |
 | --- | --- | --- | --- |
@@ -12938,7 +12399,7 @@ Les engagements relatifs aux bourses sur critères sociaux se déclinent, toute 
 <!-- /tableau -->
 
 <!-- tableau id=p332-t343 pages=332 -->
-Pour les bourses sur critères sociaux du secondaire, suite à la réforme engagée à la rentrée scolaire 2016, la coexistence de deux dispositifs s'est achevée à la rentrée scolaire 2018.
+- **Titre** : Pour les bourses sur critères sociaux du secondaire, suite à la réforme engagée à la rentrée scolaire 2016, la coexistence de deux dispositifs s'est achevée à la rentrée scolaire 2018.
 
 | Enseignement secondaire | Nombre de bénéficiaires | Total en euros | Le nouveau dispositif comprend maintenant 6 échelons définis selon deux |
 | --- | --- | --- | --- |
@@ -12958,7 +12419,7 @@ Contrat à impact social : AE= 400 000 € et CP=0 €
 Le ministère de l'agriculture et de l'alimentation a répondu favorablement au projet déposé par Articl e 1, association régie par la loi de 1901, dans le cadre du contrat à impact social. Ce projet a pour objectif d'accompagner environ 1 000 lycéens de milieux modestes issus de filières professionnelles agricoles, dans deux régions  (Hauts de France et Occitanie) sur une période de 5 ans afin de prévenir le décrochage scolaire et de favoriser la poursuite d'étude et l'insertion professionnelle. Le ministère participe à cette action à hauteur de 400 000 €.
 
 <!-- tableau id=p332-t637 pages=332 -->
-Le tableau récapitule les principales dépenses engagées en 2018 sur la ligne « bourses sur critères sociaux » :
+- **Titre** : Le tableau récapitule les principales dépenses engagées en 2018 sur la ligne « bourses sur critères sociaux » :
 
 |  |  |
 | --- | --- |
@@ -12991,10 +12452,8 @@ En application des dispositions de la loi n° 2005-102 du 11 février 2005 pour 
 
 En 2018, 1 933 élèves en situation de handicap scolarisés dans des lycées d'enseignement agricole ont bénéficié d'une aide humaine ou de matériels pédagogiques conformément aux notifications des maisons départementales des personnes handicapées (MDPH). La dépense a été exécutée en tant que transferts aux ménages (0,31 M€ en AE=CP), transferts aux collectivités territoriales (3,54 M€ en AE=CP) et transferts aux autres collectivités (4,41 M€).
 
-### ACTION N° 04 Évolution des compétences et dynamique territoriale
-
 <!-- tableau id=p333-t506 pages=333 -->
-ACTION N° 04 Évolution des compétences et dynamique territoriale
+- **Titre** : ACTION N° 04 Évolution des compétences et dynamique territoriale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13004,10 +12463,8 @@ ACTION N° 04 Évolution des compétences et dynamique territoriale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p333-t662 pages=333 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13024,10 +12481,8 @@ Ces subventions ont été allouées à des opérateurs de l’État dans le cadr
 <!-- p. 334 -->
 <!-- entete-page: 334 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p334-t151 pages=334 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13074,10 +12529,8 @@ En 2018, ces crédits ont permis de financer :
 <!-- p. 335 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 335 -->
 
-### ACTION N° 05 Moyens communs à l'enseignement technique agricole, public et privé
-
 <!-- tableau id=p335-t193 pages=335 -->
-ACTION N° 05 Moyens communs à l'enseignement technique agricole, public et privé
+- **Titre** : ACTION N° 05 Moyens communs à l'enseignement technique agricole, public et privé
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13087,10 +12540,8 @@ ACTION N° 05 Moyens communs à l'enseignement technique agricole, public et pri
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p335-t349 pages=335 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13123,10 +12574,8 @@ La sous-exécution constatée (-0,10 M€) est liée à une optimisation du proc
 <!-- p. 336 -->
 <!-- entete-page: 336 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p336-t164 pages=336 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

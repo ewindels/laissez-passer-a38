@@ -142,10 +142,8 @@ Trois points particuliers ont marqué la gestion 2019 : l’absence de mesures d
 
 # L’analyse de l’exécution budgétaire
 
-###### Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
-
 <!-- tableau id=p008-t268 pages=8 -->
-Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
+- **Titre** : Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
 | En M€ | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Programme 333 › AE | Programme 333 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -168,9 +166,9 @@ Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et d
 | Annulation de crédits gelés en LFR( d ) | -11,66 | -8,99 | -1,18 | -1,22 | -14,99 | -11,56 | -27,83 | -21,76 |
 | Crédits disponibles (=1+2) | 668,49 | 683,55 | 97,90 | 98,30 | 651,87 | 543,15 | 1 418,26 | 1 324,99 |
 | Crédits consommés | 603,69 | 612,15 | 94,68 | 94,44 | 591,44 | 536,36 | 1 289,81 | 1 242,95 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de CHORUS (avec un retraitement pour le programme 333)
+- **Source** : Cour des comptes à partir de CHORUS (avec un retraitement pour le programme 333)
+<!-- /tableau -->
 
 ## I - La programmation initiale
 
@@ -298,18 +296,16 @@ En comparaison de la LFI 2018, les crédits de paiement de mission ont diminué 
 <!-- p. 14 -->
 <!-- entete-page: COUR DES COMPTES 14 -->
 
-###### Graphique n° 2 : passage de la LFI 2018 à la LFI 2019 (CP, en M€)
-
 <!-- tableau id=p014-t165 pages=14 -->
-Graphique n° 2 : passage de la LFI 2018 à la LFI 2019 (CP, en M€)
+- **Titre** : Graphique n° 2 : passage de la LFI 2018 à la LFI 2019 (CP, en M€)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | 165,0 | 2,7 | 7,9 |  |
 | 1 480,4 |  |  |  | 1 326 |
-<!-- /tableau -->
 
-Source : Direction des services administratifs et financiers (DSAF)
+- **Source** : Direction des services administratifs et financiers (DSAF)
+<!-- /tableau -->
 
 ## II - La gestion des crédits et sa régularité
 
@@ -353,10 +349,8 @@ En fin de gestion, la réserve de précaution sur les crédits de titre 2 a ét�
 
 De surcroît, la LFR a annulé 2 008 828 € en AE/CP sur le programme 129.
 
-###### Graphique n° 3 : Utilisation de la réserve du PGR 129 (CP)
-
 <!-- tableau id=p016-t394 pages=16 -->
-Graphique n° 3 : Utilisation de la réserve du PGR 129 (CP)
+- **Titre** : Graphique n° 3 : Utilisation de la réserve du PGR 129 (CP)
 
 |  |  |
 | --- | --- |
@@ -365,9 +359,9 @@ Graphique n° 3 : Utilisation de la réserve du PGR 129 (CP)
 | 13,06 M€ |  |
 |  | Dégel en gestion 2,92 M€ |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour le programme 308, la réserve de précaution initiale des crédits s’est élevée à 229 636 € pour les crédits de titre 2 et à 949 011 € en AE et 985 413 € en CP de crédits hors titre 2.
 
@@ -376,35 +370,31 @@ La totalité de la réserve de précaution (titre 2 et hors titre 2) a été ann
 <!-- p. 17 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 17 -->
 
-###### Graphique n° 4 : Utilisation de la réserve du PGR 308 (CP)
-
 <!-- tableau id=p017-t165 pages=17 -->
-Graphique n° 4 : Utilisation de la réserve du PGR 308 (CP)
+- **Titre** : Graphique n° 4 : Utilisation de la réserve du PGR 308 (CP)
 
 |  |  |
 | --- | --- |
 | Réserve initiale | Annulations |
 | › 1,22 M€ | 1,22 M€ en LFR |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour le programme 333, la réserve initiale de précaution s'est élevée à 913 450 € en crédits de titre 2 et 14 077 293 € en AE et 10 643 030 € en CP hors titre 2. La LFR a annulé les crédits de la réserve de précaution en titre 2 et hors titre 2. Elle a même été au-delà en annulant en plus 1 597 498 € en AE/CP.
 
-###### Graphique n° 5 : Utilisation de la réserve du PGR 333 (CP)
-
 <!-- tableau id=p017-t482 pages=17 -->
-Graphique n° 5 : Utilisation de la réserve du PGR 333 (CP)
+- **Titre** : Graphique n° 5 : Utilisation de la réserve du PGR 333 (CP)
 
 |  |  |
 | --- | --- |
 | Réserve initiale | Annulations |
 | › 11,56 M€ | 11,56 M€ en LFR |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: COUR DES COMPTES 18 -->
@@ -579,10 +569,8 @@ Entre 2018 et 2019, la consommation en AE et CP du programme 333 enregistre une 
 
 ##### 1 - Le plafond d’emplois et le schéma d’emplois
 
-###### Tableau n° 2 : évolution du plafond d’emplois et de son exécution
-
 <!-- tableau id=p026-t220 pages=26 -->
-Tableau n° 2 : évolution du plafond d’emplois et de son exécution
+- **Titre** : Tableau n° 2 : évolution du plafond d’emplois et de son exécution
 
 |  | PRG | 2017 | 2018 | 2019 | Évolution 2019/2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -596,9 +584,9 @@ Tableau n° 2 : évolution du plafond d’emplois et de son exécution
 | › | Plafond d'emplois en ETPT | 1 979 | 2 015 | 2 006 | -9 |
 | › | Exécution du plafond d'emplois en ETPT | 1 919 | 1 964 | 1 957 | -7 |
 | Total mission (Exécution du plafond d'emplois) |  | 5 215 | 5 265 | 5 315 | 50 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Pour le programme 129, le plafond d’emplois s’élève à 2 944 ETPT, soit une baisse de 47 ETPT. Cette baisse résulte en partie de l’application de l’article 11 de la LPFP 2018-20226 dont l’effet a été de retirer 20 ETPT sur le BOP « SGDSN » (-10 ETPT) et le BOP Soutien (-10 ETPT). Des transferts sont intervenus en gestion (-36 ETPT sur le BOP « Soutien » ainsi que +6 ETPT7 sur le BOP « Commissariat général à la Stratégie et à la Prospective »), pour un solde - 30 ETPT sur le programme 129, portant le plafond d’emplois autorisé à 2 914 ETPT.
 
@@ -626,10 +614,8 @@ Le schéma d’emplois est de -10,8 ETP. Il est conforme aux dispositions de la 
 
 ##### 2 - La gestion des crédits de titre 2
 
-###### Tableau n °3 : décomposition de l’évolution de la masse salariale hors CAS « Pensions » par programme
-
 <!-- tableau id=p028-t194 pages=28 -->
-Tableau n °3 : décomposition de l’évolution de la masse salariale hors CAS « Pensions » par programme
+- **Titre** : Tableau n °3 : décomposition de l’évolution de la masse salariale hors CAS « Pensions » par programme
 
 | en M€ hors CAS "Pensions" | PGR 129 | PGR 308 | PGR 333 |
 | --- | --- | --- | --- |
@@ -642,9 +628,9 @@ Tableau n °3 : décomposition de l’évolution de la masse salariale hors CAS 
 | GVT positif (mesures individuelles) | 2,18 | 0,31 | 1,29 |
 | Mesures diverses | -5,34 | 0,10 | -0,17 |
 | Exécution 2019 | 185 ,12 | 39,44 | 128,14 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 En 2019, les dépenses de personnels s’élèvent à 443,5 M€ en AE et CP, soit 34 % des crédits consommés en AE et 36 % des crédits consommés en CP de la mission. La consommation entre 2018 et 2019 a augmenté de 1,4 M€, soit 0,3 %.
 
@@ -659,19 +645,17 @@ Pour le programme 333, les dépenses de personnel se sont élevées à 178 M€ 
 <!-- p. 29 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 29 -->
 
-###### Graphique n° 7 : évolution de la masse salariale de la mission hors CAS « Pensions »
-
 <!-- tableau id=p029-t177 pages=29 -->
-Graphique n° 7 : évolution de la masse salariale de la mission hors CAS « Pensions »
+- **Titre** : Graphique n° 7 : évolution de la masse salariale de la mission hors CAS « Pensions »
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | \+2 | \+2 | \+3 | -5 |  |
 |  | \+4 |  |  |  |  |  |
 | 349 |  |  |  |  |  | 353 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données DSAF
+- **Source** : Cour des comptes à partir de données DSAF
+<!-- /tableau -->
 
 #### D - Les dépenses de fonctionnement
 
@@ -682,10 +666,8 @@ En 2019, la consommation des crédits de fonctionnement est de 718,7 M€ en AE 
 <!-- p. 30 -->
 <!-- entete-page: COUR DES COMPTES 30 -->
 
-###### Tableau n° 3 : dépenses de fonctionnement
-
 <!-- tableau id=p030-t154 pages=30 -->
-Tableau n° 3 : dépenses de fonctionnement
+- **Titre** : Tableau n° 3 : dépenses de fonctionnement
 
 | En M€ | Exéc. 2018 › AE | Exéc. 2018 › CP | Exéc. 2018 retraitée › AE | Exéc. 2018 retraitée › CP | LFI 2019 › AE | LFI 2019 › CP | Exéc. 2019 › AE | Exéc. 2019 › CP | Écart › 2019/2018 › AE | Écart › 2019/2018 › CP | Écart › 2019/LFI › AE | Écart › 2019/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,9 +675,9 @@ Tableau n° 3 : dépenses de fonctionnement
 | PGR 308 | 12,3 | 13,3 | 12,3 | 13,3 | 13,5 | 14,7 | 13,0 | 12,7 | 0,7 | -0,6 | -0,5 | -2,0 |
 | PGR 333 | 439,8 | 469,0 | 303,7 | 332,8 | 454,0 | 339,5 | 400,4 | 344,6 | 96,7 | 11,9 | -53,6 | 5,1 |
 | Total mission | 757,3 | 811,5 | 594,3 | 648,5 | 745,5 | 641,8 | 718,7 | 668,9 | 124,3 | 20,4 | -26,9 | 27,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de CHORUS et de données de la DSAF
+- **Source** : Cour des comptes à partir de CHORUS et de données de la DSAF
+<!-- /tableau -->
 
 #### E - Les dépenses d’intervention
 
@@ -708,10 +690,8 @@ Concernant le programme 129, quasiment toutes les dépenses d’intervention de 
 <!-- p. 31 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 31 -->
 
-###### Tableau n° 4 : dépenses d’intervention
-
 <!-- tableau id=p031-t154 pages=31 -->
-Tableau n° 4 : dépenses d’intervention
+- **Titre** : Tableau n° 4 : dépenses d’intervention
 
 | En M€ | Exéc. 2018 › AE | Exéc. 2018 › CP | AE | Exéc. 2018 retraitée | Exéc. 2018 retraitée › CP | LFI 2019 › AE | LFI 2019 › CP | Exéc. 2019 › AE | Exéc. 2019 › CP | 2019/2018 › AE | Écart › 2019/2018 | Écart › 2019/2018 › CP | 2019/LFI › AE | Écart › 2019/LFI | Écart › 2019/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -719,9 +699,9 @@ Tableau n° 4 : dépenses d’intervention
 | PGR 308 | 37,1 | 37,1 |  | 37,1 | 37,1 | 37,5 | 37,5 | 38,3 | 38,3 |  | 1,2 | 1,2 |  | 0,8 | 0,8 |
 | PGR 333 | 0,7 | 0,7 |  | 0,7 | 0,7 | 0,0 | 0,0 | 0,4 | 0,4 |  | -0,3 | -0,2 |  | 0,4 | 0,4 |
 | Total mission | 93,2 | 92,2 |  | 82,2 | 81,2 | 84,2 | 84,3 | 86,1 | 85,3 |  | 3,9 | 4,1 |  | 1,9 | 1,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de CHORUS et de données de la DSAF
+- **Source** : Cour des comptes à partir de CHORUS et de données de la DSAF
+<!-- /tableau -->
 
 #### F - Les dépenses d’investissement
 
@@ -733,10 +713,8 @@ Pour le programme 129, les dépenses d’investissement sur 2019 ont été de 17
 
 Pour le programme 333, les investissements se répartissent principalement entre les activités d’acquisitions de véhicules (65 % d’AE, 73 % de CP), de travaux courants du locataire (21 % d’AE, 14 % de CP) ou d’aménagement et rénovation des locaux (8 % d’AE et 8 % de CP).
 
-###### Tableau n° 5 : dépenses d’investissement de la mission
-
 <!-- tableau id=p031-t594 pages=31 -->
-Tableau n° 5 : dépenses d’investissement de la mission
+- **Titre** : Tableau n° 5 : dépenses d’investissement de la mission
 
 | En M€ | Exéc. 2018 › AE | Exéc. 2018 › CP | AE | Exéc. 2018 retraitée › AE | Exéc. 2018 retraitée › CP | LFI 2019 › AE | LFI 2019 › CP | Exéc. 2019 › AE | Exéc. 2019 › CP | Écart › 2019/2018 › AE | Écart › 2019/2018 › CP | 2019/LFI › AE | Écart › 2019/LFI | Écart › 2019/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,9 +722,9 @@ Tableau n° 5 : dépenses d’investissement de la mission
 | PGR 308 | 0,2 | 0,1 |  | 0,2 | 0,1 | 0,1 | 0,1 | 0,2 | 0,2 | 0,0 | 0,1 |  | 0,0 | 0,1 |
 | PGR 333 | 12,0 | 10,9 |  | 12,0 | 10,9 | 15,3 | 15,3 | 12,6 | 13,3 | 0,6 | 2,4 |  | -2,6 | -2,0 |
 | Total mission | 42,5 | 38,3 |  | 42,5 | 38,3 | 124,9 | 123,1 | 39,2 | 43,0 | -3,3 | 4,7 |  | -85,7 | -80,1 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: COUR DES COMPTES 32 -->
@@ -759,10 +737,8 @@ Les restes à payer8 pour l’ensemble de la mission s’élèvent à 947,4 M€
 
 Pour le programme 129, le montant des restes à payer est de 412,2 M€, contre 421,4 M€ au 31 décembre 2018. Cette baisse des restes à payer par rapport à 2018 (-9,2 M€) s’explique en particulier par le paiement d’une année de loyer du bâtiment Ségur-Fontenoy (-29,7 M€ en CP) et la prise à bail de la Tour Mercure pour l’ANSSI (+20 M€). Les restes à payer correspondent essentiellement aux décaissements futurs attendus dans le cadre du bail en l’état de futur achèvement conclu avec la société de valorisation foncière et immobilière au titre de l’opération Ségur-Fontenoy.
 
-###### Tableau n° 6 : évolution des restes à payer du programme 129 (en M€)
-
 <!-- tableau id=p032-t416 pages=32 -->
-Tableau n° 6 : évolution des restes à payer du programme 129 (en M€)
+- **Titre** : Tableau n° 6 : évolution des restes à payer du programme 129 (en M€)
 
 | Intitulé | Restes à payer au 31/12/2018 | Restes à payer au 31/12/2019 |
 | --- | --- | --- |
@@ -775,9 +751,9 @@ Tableau n° 6 : évolution des restes à payer du programme 129 (en M€)
 | MILDECA | 7,2 | 7,9 |
 | DINUM | 16,0 | 13,0 |
 | Total | 421,4 | 412,2 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Pour le programme 308, les restes à payer s’élèvent à 3,1 M€ en 2019 (2,8 M€ en 2018).
 
@@ -836,10 +812,8 @@ Les opérateurs ont élaboré des indicateurs internes de suivi de la performanc
 
 #### A - Les subventions versées
 
-###### Tableau n° 7 : Montant des subventions versées aux opérateurs
-
 <!-- tableau id=p035-t406 pages=35 -->
-Tableau n° 7 : Montant des subventions versées aux opérateurs
+- **Titre** : Tableau n° 7 : Montant des subventions versées aux opérateurs
 
 | Programme 129 | En M€ | En % du montant total théorique |
 | --- | --- | --- |
@@ -849,9 +823,9 @@ Tableau n° 7 : Montant des subventions versées aux opérateurs
 | Crédits annulés | 0 | 0,00% |
 | Crédits effectivement versés aux opérateurs | 41,5 | 99,40% |
 | Crédits restés sans emploi au terme de la gestion | 0 | 0,00% |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les subventions notifiées aux opérateurs sont nettes de la mise en réserve. Celle-ci fait l’objet d’un calcul de réduction pour chaque opérateur, conformément aux modalités décrites dans la circulaire annuelle de la direction du budget relative au cadre budgétaire et comptable des opérateurs de l’État et des établissements publics nationaux et selon la maquette du document de répartition initiale des crédits et des emplois. Les subventions pour charges de service public, versées aux opérateurs sur le titre 3, catégorie de dépense 32, se voient ainsi appliquer un taux de mise en réserve réduit par rapport au taux de mise en réserve applicable aux crédits hors titre 2. Le montant total versé en 2019 a été de 41,2 M€ (41,1 M€ en 2018).
 
@@ -866,10 +840,8 @@ S’agissant de la CHLH, la subvention pour charge de service public s’élevai
 
 Sur le programme 129, les dépenses de fonctionnement évoluent comme suit de 2016 à 2018 :
 
-###### Tableau n° 8 : évolution des dépenses des opérateurs (en K€)
-
 <!-- tableau id=p036-t361 pages=36 -->
-Tableau n° 8 : évolution des dépenses des opérateurs (en K€)
+- **Titre** : Tableau n° 8 : évolution des dépenses des opérateurs (en K€)
 
 | Opérateurs | Exécution 2017 › Pers. | Exécution 2017 › Fonct. Invest. | Exécution 2017 › Inter. | Exécution 2018 › Pers. | Exécution 2018 › Fonct. Invst. | Exécution 2018 › Inter. | Budget initial 2019 › Pers. | Budget initial 2019 › Fonct. Invest. | Budget initial 2019 › Inter. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -879,25 +851,23 @@ Tableau n° 8 : évolution des dépenses des opérateurs (en K€)
 | INHESJ | 4 969 | 2 725 |  | 5 160 | 2 569 |  | 5 300 | 2 870 |  |
 | OFDT | 1 950 | 1 215 |  | 1 967 | 1 362 |  | 2 134 | 1 245 |  |
 | Total | 34 855 | 12 671 | 81 | 34 978 | 15 984 | 87 | 36 424 | 16 383 | 80 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Entre 2017 et 2018, les dépenses de personnel ont stagné tandis que les dépenses de fonctionnement et d’investissement ont augmenté de 3,3 M€ (26 %).
 
 #### B - La gestion des emplois
 
-###### Tableau n ° 9 : évolution de l’exécution du plafond d’emplois (en ETPT)
-
 <!-- tableau id=p036-t622 pages=36 -->
-Tableau n ° 9 : évolution de l’exécution du plafond d’emplois (en ETPT)
+- **Titre** : Tableau n ° 9 : évolution de l’exécution du plafond d’emplois (en ETPT)
 
 | Opérateurs de la mission | Exéc. 2017 | Exéc. 2018 | Exéc. 2019 |
 | --- | --- | --- | --- |
 | Plafond d’emplois | 531 | 521,7 | 528 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 37 -->
@@ -969,10 +939,8 @@ Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), 
 <!-- p. 42 -->
 <!-- entete-page: COUR DES COMPTES 42 -->
 
-###### Tableau n° 7 : résultats du programme 129
-
 <!-- tableau id=p042-t154 pages=42 -->
-Tableau n° 7 : résultats du programme 129
+- **Titre** : Tableau n° 7 : résultats du programme 129
 
 | P129 › OBJECTIF 1 | P129 › Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes | Cibles › 2017 | Cibles › 2018 | Cibles › 2019 | Résultats › 2017 | Résultats › 2018 | Résultats › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -998,18 +966,15 @@ Tableau n° 7 : résultats du programme 129
 | › INDICATEUR 7.5 | Efficience de la fonction achat (gains relatifs aux actions achat (DAE + actions ministérielles propres) en M€) | 10,6 | 10 | NR | 8,6 | 6,2 | 2,2 |
 | › INDICATEUR 7.6 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 | 6 | 6 | 6 | 3,82 | 3,87 | 4,6 |
 
-* Indicateurs 7.1 et 7.3 SGMAP (partie DITP) hors Prog 129
+- **Note** : * Indicateurs 7.1 et 7.3 SGMAP (partie DITP) hors Prog 129
+- **Source** : DSAF
 <!-- /tableau -->
-
-Source : DSAF
 
 <!-- p. 43 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 43 -->
 
-###### Tableau n° 8 : résultats du programme 308
-
 <!-- tableau id=p043-t154 pages=43 -->
-Tableau n° 8 : résultats du programme 308
+- **Titre** : Tableau n° 8 : résultats du programme 308
 
 | P 308 › OBJECTIF 1 | P 308 › Défendre et protéger efficacement les droits et les libertés | Cibles › 2017 | Cibles › 2018 | Cibles › 2019 | Résultats › 2017 | Résultats › 2018 | Résultats › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1038,17 +1003,15 @@ Tableau n° 8 : résultats du programme 308
 | › INDICATEUR 3.4 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 DDD (en %) | 7,53 | 6,14 | 5,94 | 6,60 | 6,80 | 5,90 |
 | › INDICATEUR 3.4 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 CSA (en %) | 4,58 | 4,93 | 4,93 | 4,66 | 4,68 | 5,07 |
 | › INDICATEUR 3.4 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 CNIL (en %) | 4 | 2,50 | 2,9 | 2,60 | 2,50 | 2,90 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: COUR DES COMPTES 44 -->
 
-###### Tableau n° 9 : Résultats du programme 333
-
 <!-- tableau id=p044-t154 pages=44 -->
-Tableau n° 9 : Résultats du programme 333
+- **Titre** : Tableau n° 9 : Résultats du programme 333
 
 | P 333 › OBJECTIF 1 | P 333 › Améliorer l'efficience de la gestion des services déconcentrés de l'État | Cibles › 2017 | Cibles › 2018 | Cibles › 2019 | Résultats › 2017 | Résultats › 2018 | Résultats › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1060,9 +1023,9 @@ Tableau n° 9 : Résultats du programme 333
 | › INDICATEUR 2.2 | Taux de mutualisation des véhicules | 12 | 12 | 12 | 7 | 8 | 12,5 |
 | OBJECTIF 3 | Assurer la parité des emplois de DDI et de secrétaires généraux aux affaires régionales |  |  |  |  |  |  |
 | › INDICATEUR 3.1 | Taux de féminisation des postes de direction | 40 | 35 | 40 | 45 | 40 | 41 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 45 -->

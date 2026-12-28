@@ -186,10 +186,8 @@ En dépit de ces évolutions, la mission ne constitue qu’une faible part des d
 <!-- p. 11 -->
 <!-- entete-page: LES POLITIQUES PUBLIQUES 11 -->
 
-###### crédits ouverts en LFI, CAS Pensions compris, pour 2024 à périmètre constant en M€
-
 <!-- tableau id=p011-t134 pages=11 -->
-crédits ouverts en LFI, CAS Pensions compris, pour 2024 à périmètre constant en M€
+- **Titre** : crédits ouverts en LFI, CAS Pensions compris, pour 2024 à périmètre constant en M€
 
 | Programme - En M€ | AE | Évolution LFI 2024 / LFI 2023 | CP | Évolution LFI 2024 / LFI 2023 |
 | --- | --- | --- | --- | --- |
@@ -200,9 +198,9 @@ crédits ouverts en LFI, CAS Pensions compris, pour 2024 à périmètre constant
 | P310 - conduite et pilotage de la politique de la justice | 768 | 0,5% | 747 | 9,5% |
 | P335 - conseil supérieur de la magistrature | 4 | 13,6% | 6 | 15,0% |
 | Mission « Justice » | 14 234 | 13,7% | 12 162 | 5,1% |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 ###### Graphique n° 1 : exécution 2024 (CP, en Md€)
 
@@ -247,10 +245,8 @@ Le ministère a bénéficié de 365 M€ de crédits de titre 2 supplémentaires
 
 La mission a également bénéficié de 192 M€ en AE=CP pour financer des mesures catégorielles : l’évolution de la filière de surveillance de la direction de l’administration pénitentiaire (passage des surveillants pénitentiaires en catégorie B et des officiers en catégorie A), le passage en année pleine de la revalorisation des magistrats entrée en vigueur au 1er octobre 2023 et les revalorisations indemnitaires et indiciaires en faveur de la filière des métiers du greffe.
 
-###### tendanciel en CP de la mission « Justice » en M€
-
 <!-- tableau id=p013-t541 pages=13 -->
-tendanciel en CP de la mission « Justice » en M€
+- **Titre** : tendanciel en CP de la mission « Justice » en M€
 
 | En CP | LFI 2023 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -259,9 +255,9 @@ tendanciel en CP de la mission « Justice » en M€
 | Hors titre 2 | 4 891 | -0,2 | 4 835 | 195 | 5 029 |
 | Total mission hors CAS Pensions | 9 579 | -0,5 | 9 882 | 203 | 10 084 |
 | Total mission | 11 570 | -0,7 | 11 960 | 203 | 12 163 |
-<!-- /tableau -->
 
-Source : ministère de la justice en date du 5 février 2025.
+- **Source** : ministère de la justice en date du 5 février 2025.
+<!-- /tableau -->
 
 Tous les programmes ont connu une augmentation de leurs crédits en AE et en CP par rapport à 2023. En 2024, les crédits de paiement en plus forte progression en pourcentage sont ceux du programme 166 – Justice judiciaire, du programme 310 – Conduite et pilotage de la politique de la justice.
 
@@ -291,10 +287,8 @@ Enfin pour le programme 166 – Justice judiciaire, la CBCM a rappelé que les f
 
 ###### construction de la LFI 2024 - détail des mesures nouvelles (CP)
 
-###### en 2024
-
 <!-- tableau id=p015-t134 pages=15 -->
-en 2024
+- **Titre** : en 2024
 
 | Construction de la LFI 2024 - détail des mesures nouvelles en 2024 | Construction de la LFI 2024 - détail des mesures nouvelles en 2024 | Construction de la LFI 2024 - détail des mesures nouvelles en 2024 |
 | --- | --- | --- |
@@ -308,9 +302,9 @@ en 2024
 | › nouvelles en 2024 | Économies structurelles | 0 |
 |  | Économies non reconductibles | 0 |
 |  | LFI 2024 | 12 162 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 ###### Graphique n° 2 : de la LFI 2023 à la LFI 2024 (CP en Md€)
 
@@ -327,10 +321,8 @@ Le taux de consommation des AE hors titre 2 s’élève à 82,3 % des montants v
 
 Les mouvements intervenus en gestion ont fait évoluer à la baisse la ressource disponible de 218 M€ d’AE hors titre 2 et de 221 M€ de CP hors titre 2. Cette baisse a représenté 3 % des AE et 4,4 % des montants votés par le Parlement. Alors que la progression des crédits ouverts en LFI 2024 traduisait la priorité reconnue à la mission justice dans un contexte budgétaire difficile, l’annulation et les gels qui lui ont été appliqués, très tôt dans l’année, ont réduit les marges de manœuvre qui lui étaient données pour la conduite de ses chantiers prioritaires.
 
-###### crédits hors titre 2 consommés par rapport aux crédits votés en LFI en M€
-
 <!-- tableau id=p016-t407 pages=16 -->
-crédits hors titre 2 consommés par rapport aux crédits votés en LFI en M€
+- **Titre** : crédits hors titre 2 consommés par rapport aux crédits votés en LFI en M€
 
 | Programm e | LFI 2024 › AE | LFI 2024 › CP | Disponible › AE | Disponible › CP | Exécuté › AE | Exécuté › CP | % Exécuté/LFI › AE | % Exécuté/LFI › CP | % Exécuté/Disponible › AE | % Exécuté/Disponible › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,9 +333,9 @@ crédits hors titre 2 consommés par rapport aux crédits votés en LFI en M€
 | P310 | 523 | 501 | 499 | 456 | 432 | 453 | 82,6% | 90,4% | 86,6% | 99,3% |
 | P335 | 1 | 2 | 1 | 2 | 1 | 2 | 100,0% | 100,0% | 100,0% | 100,0% |
 | Hors titre 2 | 7 107 | 5 029 | 6 889 | 4 809 | 5 847 | 4 799 | 82,3% | 95,5% | 84,9% | 99,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes – chorus – ministère de la justice
+- **Source** : Cour des comptes – chorus – ministère de la justice
+<!-- /tableau -->
 
 Une réserve (cf. infra) d’un taux de 5,5 % hors opérateurs et 0,5 % pour les opérateurs a été appliquée (423,2 M€ en AE et 309 M€ en CP).
 
@@ -368,10 +360,8 @@ De surcroît, une réserve interne représentant 1 % des crédits HT2 de la LFI,
 
 Enfin, lors de l’avis du CBCM, un blocage à titre conservatoire de 150,9 M€ en AE a été réalisé sur les dépenses de titre 5 liées à l’immobilier du propriétaire du programme 107, dans l’attente d’arbitrages définitifs sur les opérations de construction de deux établissements pénitentiaires à Magnanville et Saint-Saulve.
 
-###### montants des crédits mis en réserve et utilisation (en CP, M€)
-
 <!-- tableau id=p017-t612 pages=17-18 -->
-montants des crédits mis en réserve et utilisation (en CP, M€)
+- **Titre** : montants des crédits mis en réserve et utilisation (en CP, M€)
 
 |  | Mission | Prog 101 | Prog 107 | Prog 166 | Prog 182 | Prog 310 | Prog 335 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -581,10 +571,8 @@ Ces évolutions d’ajustement de la vacance structurelle du plafond d’emplois
 <!-- p. 23 -->
 <!-- entete-page: LES POLITIQUES PUBLIQUES 23 -->
 
-###### constitution du plafond d’emplois 2024 en ETPT
-
 <!-- tableau id=p023-t120 pages=23 -->
-constitution du plafond d’emplois 2024 en ETPT
+- **Titre** : constitution du plafond d’emplois 2024 en ETPT
 
 | Programme | Plafond d’emplois 2023 | Transfert | Amendement de la LFG 2023 | Impact schéma 2024 | Plafond PAP 2024 | Amendement de coordination ENAP | LFI 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -594,16 +582,14 @@ constitution du plafond d’emplois 2024 en ETPT
 | 310 | 2 629 | 0 | 0 | 137 | 2 766 | 0 | 2 766 |
 | 335 | 24 | 0 | 0 | 0 | 24 | 0 | 24 |
 | Total | 92 753 | -10 | - 5 | 2173 | 94 916 | -213 | 94 698 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Au total le plafond d’emplois de la mission approuvé par le Parlement a bénéficié, en 2024, de 1 945 ETPT supplémentaires par rapport à l’année précédente, soit +2 %. Mais ce plafond n’a, à nouveau, pu être complètement exécuté, la sous exécution atteignant presque le même niveau qu’en 2023, en dépit de l’abattement réalisé.
 
-###### exécution du plafond d’emplois en ETPT
-
 <!-- tableau id=p023-t440 pages=23 -->
-exécution du plafond d’emplois en ETPT
+- **Titre** : exécution du plafond d’emplois en ETPT
 
 | en ETPT | 2022 | 2023 | 2024 | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- |
@@ -611,9 +597,9 @@ exécution du plafond d’emplois en ETPT
 | Transferts prévus en gestion | 16 | 29 | 24 | -5 |
 | Exécution du plafond d’emplois | 90 223 | 91 176 | 93 126 | 1 950 |
 | Écart entre plafond et exécution | -444 | -1 577 | -1 572 | 5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la justice
+- **Source** : Cour des comptes d’après ministère de la justice
+<!-- /tableau -->
 
 Récurrente depuis 2020, cette situation traduit les difficultés persistantes de la mission à recruter des personnels en dépit de l’autorisation et de la priorité qui lui sont données par le Parlement. Le ministère de la justice indique que ces retards créent mécaniquement une vacance du plafond d’emplois.
 
@@ -664,10 +650,8 @@ Source : Cour des comptes - Chorus
 
 ###### Le schéma d’emploi
 
-###### exécution du schéma d’emploi hors opérateurs 2022-2024
-
 <!-- tableau id=p024-t592 pages=24 -->
-exécution du schéma d’emploi hors opérateurs 2022-2024
+- **Titre** : exécution du schéma d’emploi hors opérateurs 2022-2024
 
 | En ETP | Exécution 2022 | Exécution 2023 | LFI 2024 | Exécution provisoire 2024 |
 | --- | --- | --- | --- | --- |
@@ -675,9 +659,9 @@ exécution du schéma d’emploi hors opérateurs 2022-2024
 | dont sorties pour retraite | -2 033 | -2 083 | -2 107 | 1 388 |
 | Entrées | 9 833 | 11 340 | 9 534 | 10 270 |
 | Variation des ETP (entrées moins sorties totales) | 1 334 | 2 249 | 1 925 | 2 071 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Le schéma d’emploi de la mission en LFI prévoyait une hausse de 1 925 ETP pour l’année 2024. Les éléments transmis par le ministère de la justice à la date de dépôt du présent rapport indiquent que ce schéma a été réalisé à hauteur de 2 071 ETP, soit + 146 ETP par rapport à l’objectif prévu en LFI issus du rattrapage de 149 ETP autorisés en fin de gestion 2024, et du transfert de deux emplois à l’APIJ.
 
@@ -707,10 +691,8 @@ En 2024, le montant des crédits exécutés en intégrant le CAS Pensions s’é
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### facteurs d’évolution de la masse salariale hors CAS Pensions entre 2023 et 2024 (en M€)
-
 <!-- tableau id=p026-t123 pages=26 -->
-facteurs d’évolution de la masse salariale hors CAS Pensions entre 2023 et 2024 (en M€)
+- **Titre** : facteurs d’évolution de la masse salariale hors CAS Pensions entre 2023 et 2024 (en M€)
 
 |  | Facteurs | Montants |
 | --- | --- | --- |
@@ -726,9 +708,9 @@ facteurs d’évolution de la masse salariale hors CAS Pensions entre 2023 et 20
 | Rebasages de dépenses au profil atypique |  | 0,9 |
 | Autres variations de dépenses |  | 51,5 |
 | Dépenses de personnel 2024 |  | 4 996,6 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Les mesures catégorielles d’un montant total de 192 M€ concernent majoritairement les deux principaux programmes de la mission :
 
@@ -743,19 +725,17 @@ En 2024, la LFI a prévu des CP à hauteur de 2 966,64 M€, soit +252,95 M€ p
 <!-- p. 27 -->
 <!-- entete-page: LES POLITIQUES PUBLIQUES 27 -->
 
-###### évolution des dépenses de fonctionnement (CP en M€)
-
 <!-- tableau id=p027-t168 pages=27 -->
-évolution des dépenses de fonctionnement (CP en M€)
+- **Titre** : évolution des dépenses de fonctionnement (CP en M€)
 
 | En M€ | LFI 2023 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement de l'État (catégorie 31) | 2 614,64 | 2 824,49 | 2 853,97 | 2 881,27 |
 | Subventions pour charge de service public (catégorie 32) | 99,05 | 99,24 | 112,67 | 112,27 |
 | Total dépenses de fonctionnement de l'État | 2 713,69 | 2 923,73 | 2 966,64 | 2 993,54 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 ###### Programme 107 – Administration pénitentiaire
 
@@ -826,18 +806,16 @@ En dépit de l’engagement et de la conduite de programmes lourds de constructi
 
 De fait, avant même les mesures de gestion au cours de l’année 2024, la mission justice avait connu une très forte diminution de sa trajectoire d’investissement.
 
-###### évolution des dépenses d’investissement (en M€)
-
 <!-- tableau id=p030-t458 pages=30 -->
-évolution des dépenses d’investissement (en M€)
+- **Titre** : évolution des dépenses d’investissement (en M€)
 
 |  | LFI 2023 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- |
 | AE | 1 573,55 | 1 097,97 | 1 300,36 | 662,22 |
 | CP | 1 136,00 | 782,45 | 997,32 | 735,32 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Les mesures de gestion au cours de l’année 2024 ont amplifié plus encore cette très forte décrue :
 
@@ -936,10 +914,8 @@ En 2024 le montant des dépenses réalisées par la mission au titre des partena
 <!-- p. 35 -->
 <!-- entete-page: LES POLITIQUES PUBLIQUES 35 -->
 
-###### exécution des crédits relatifs aux opérations immobilières réalisées dans le cadre des PPP en 2024 (en M€)
-
 <!-- tableau id=p035-t134 pages=35 -->
-exécution des crédits relatifs aux opérations immobilières réalisées dans le cadre des PPP en 2024 (en M€)
+- **Titre** : exécution des crédits relatifs aux opérations immobilières réalisées dans le cadre des PPP en 2024 (en M€)
 
 | PPP | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Financement › AE | Financement › CP | Travaux supplémentaires › AE | Travaux supplémentaires › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -948,9 +924,9 @@ exécution des crédits relatifs aux opérations immobilières réalisées dans 
 |  |  |  |  |  |  |  |  |  | 7 | 5 |
 | Prog 166 –Paris | 27,11 | 27,11 | -6,58 | 20,52 | 26,79 | 26,79 | 4,23 | 2,06 | 51,55 | 76,48 |
 | Prog 166 – Caen | 1,51 | 1,51 | -0,15 | 0,94 | 1,67 | 1,67 | 0,05 | 0 | 3,08 | 4,12 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Comme lors des exercices précédents, le ministère effectue sa programmation annuelle des dépenses de fonctionnement et de financement relatives aux PPP en AE=CP, en application des prescriptions de la direction du budget6. S’agissant des dépenses liées à la maintenance des ouvrages réalisés en PPP, elles n’ont de caractère ferme ni à la signature du marché, ni à la date de livraison des ouvrages. En outre, leur engagement doit se faire annuellement en tenant compte des indices de révision de prix et le cas échéant du dédit potentiel. Ces dépenses doivent donc être engagées à hauteur de la quotepart de l’annuité liée au fonctionnement et au financement qui s’effectue également en crédits de titre 3.
 
@@ -971,19 +947,17 @@ Depuis 2014, aucun nouveau contrat de partenariat n’a été conclu par le mini
 
 Les crédits du titre 6 de la mission Justice ont connu une hausse de 3,04 % entre 2023 et 2024 en LFI, passant de 1 033,59 M€ à 1 064,98 M€. En outre, à la différence de l’an passé qui avait vu une sous-exécution de 0,94 %, on constate une sur-exécution de 0,30%, avec 1068,19 M€.
 
-###### évolution des dépenses d’intervention (CP en M€)
-
 <!-- tableau id=p036-t311 pages=36 -->
-évolution des dépenses d’intervention (CP en M€)
+- **Titre** : évolution des dépenses d’intervention (CP en M€)
 
 | En CP, en M€ | LFI 2023 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 934,80 | 930,10 | 983,26 | 964,45 |
 | Dépenses discrétionnaires | 98,79 | 93,79 | 81,72 | 103,74 |
 | Total des dépenses d'intervention | 1 033,59 | 1 023,89 | 1 064,98 | 1 068,19 |
-<!-- /tableau -->
 
-Source : données –chorus - LFI - ministère de la justice
+- **Source** : données –chorus - LFI - ministère de la justice
+<!-- /tableau -->
 
 Ces dépenses relèvent principalement du programme 101 (aide juridictionnelle pour les dépenses de guichet, 66,89 %) et du programme 182 (prise en charge des mineurs délinquants, 26,97 %), de manière stable de 2023 à 2024.
 
@@ -1041,10 +1015,8 @@ Elles s’élèvent en 2024 à 265,4 M€ dont 137 M€ pour le programme 166 �
 
 Elles n’ont pas significativement progressé par rapport à 2023.
 
-###### programme 166 - charges à payer par poste de dépenses (en M€)
-
 <!-- tableau id=p038-t734 pages=38-39 -->
-programme 166 - charges à payer par poste de dépenses (en M€)
+- **Titre** : programme 166 - charges à payer par poste de dépenses (en M€)
 
 | Charges à payer | 2023 | 2024 | Évolution |
 | --- | --- | --- | --- |
@@ -1063,10 +1035,8 @@ Source : ministère de la justice
 
 Les restes à payer correspondent à la part des autorisations d’engagement engagées sur l’exercice n’ayant pas donné lieu à consommation de crédits avant la clôture de la gestion. Le montant des restes à payer estimé fin 2024 est de 11,4 Md€.
 
-###### programme 166 - restes à payer (en M€)
-
 <!-- tableau id=p039-t297 pages=39 -->
-programme 166 - restes à payer (en M€)
+- **Titre** : programme 166 - restes à payer (en M€)
 
 | Restes à payer | 2023 | 2024 | Évolution |
 | --- | --- | --- | --- |
@@ -1075,9 +1045,9 @@ programme 166 - restes à payer (en M€)
 | Immobilier occupant | 242,1 | 206,9 | -15% |
 | Immobilier propriétaire | 1 952,6 | 2 173,1 | 11% |
 | Total | 2 299,9 | 2 483,4 | 8% |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Le programme 107 est concerné pour ses dépenses d’investissement à hauteur de 4,5 Md€ au titre des dépenses du propriétaire liées au plan 15 000. L’administration pénitentiaire indique que ces restes à payer ont cependant diminué en 2024 de 228 M€ du fait de décaissements intervenus auprès de l’APIJ (268,7 M€) et de retraits d’engagement (81 M€) sur des quitus d’opérations achevées. Le paiement des obligations contractuelles des partenariats publics privés a impliqué un montant de 662,4 M€ pour couvrir la part d’investissement et les intérêts intercalaires de ces opérations.
 
@@ -1132,10 +1102,8 @@ L’exécution a été très supérieure à la budgétisation, comme cela a ét�
 
 Au surplus, le ministère fait état de ce qu’il qualifie de « dette économique », constituée notamment de mémoires et factures en instance, mais également de prestations achevées mais non payées. Le reste à payer au titre des frais de justice serait ainsi passé de 254,4 M€ au 31/12/2023 à 318,4 M€ au 31/12/2024, soit 64 M€ de dette supplémentaire.
 
-###### évolution des crédits relatifs aux frais de justice (en CP et M€)
-
 <!-- tableau id=p042-t361 pages=42 -->
-évolution des crédits relatifs aux frais de justice (en CP et M€)
+- **Titre** : évolution des crédits relatifs aux frais de justice (en CP et M€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1144,9 +1112,9 @@ Au surplus, le ministère fait état de ce qu’il qualifie de « dette économi
 | Crédits exécutés | 470 | 475 | 550 | 495,5 | 527,9 | 531,81 | 544 | 613,18 | 648,7 | 715,9 | 715,98 |
 | Évolution |  | 1,06% | 15,79% | -9,91% | 6,54% | 0,74% | 2,29% | 12,72% | 5,79% | 10,36% | 0% |
 | Écart | 15 | 26 | 88 | 27,5 | 49,4 | 26,58 | 53,2 | -5,05 | 0,25 | 55,5 | 41,65 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Graphique n° 7 : évolution des frais de justice (2014-2024)
 
@@ -1216,10 +1184,8 @@ En raison de cet arbitrage, dès le début de la gestion, des mesures ont été 
 
 L’analyse des données fournies par la CBCM et confirmées par la direction des services judiciaires, montre que les écarts les plus importants entre les prévisions d’exécution et la dépense effective concernent prioritairement les frais de procédures, les interceptions judiciaires, les indemnisations et, enfin, les frais d’intermédiaires.
 
-###### écart entre la prévision et l’exécution des frais de justice en 2024 (par catégorie)
-
 <!-- tableau id=p044-t278 pages=44 -->
-écart entre la prévision et l’exécution des frais de justice en 2024 (par catégorie)
+- **Titre** : écart entre la prévision et l’exécution des frais de justice en 2024 (par catégorie)
 
 | Catégorie de frais de justice | Écart entre la prévision et l’exécution en 2024 |
 | --- | --- |
@@ -1235,9 +1201,9 @@ L’analyse des données fournies par la CBCM et confirmées par la direction de
 | ›› Médecine légale | -5,1 % |
 | ›› Scellés gardiennage | 5,4 % |
 | › Traduction interprétariat | -8,0 % |
-<!-- /tableau -->
 
-Sources : Cour des comptes – SCBCM – Ministère de la Justice
+- **Source** : Cour des comptes – SCBCM – Ministère de la Justice
+<!-- /tableau -->
 
 En exécution, les analyses médicales ont constitué près du quart des dépenses qui sont très diversifiées.
 
@@ -1291,10 +1257,8 @@ Les ouvertures d’établissements pénitentiaires prévues dans le cadre du pla
 
 Dans un contexte où elle peine à pourvoir tous ses postes, la direction de l’administration pénitentiaire a mis en place depuis 2023 des mesures d’amélioration des carrières, notamment pour accroître l’attractivité en faveur du personnel de surveillance. Ces dispositions portent sur environ 70% du personnel de l’administration pénitentiaire.
 
-###### taux de réussite aux concours de la direction de l’administration pénitentiaire
-
 <!-- tableau id=p046-t672 pages=46-47 -->
-taux de réussite aux concours de la direction de l’administration pénitentiaire
+- **Titre** : taux de réussite aux concours de la direction de l’administration pénitentiaire
 
 | Corps | Places offertes | Places pourvues | % |
 | --- | --- | --- | --- |
@@ -1350,17 +1314,15 @@ Certaines juridictions de taille importante se déclarent en difficulté pour re
 <!-- p. 49 -->
 <!-- entete-page: LES POLITIQUES PUBLIQUES 49 -->
 
-###### délais procéduraux liés au CJPM (2023-2024)
-
 <!-- tableau id=p049-t120 pages=49 -->
-délais procéduraux liés au CJPM (2023-2024)
+- **Titre** : délais procéduraux liés au CJPM (2023-2024)
 
 | Entre la poursuite et l’audience d’examen de la culpabilité › Entre le jugement sur la culpabilité et la date de prononcé de la sanction › Entre la poursuite et la date de prononcé de la sanction › Entre la poursuite et la date d’audience unique | 15 mois | 2019 › 15 mois | 18 mois | 2020 › 18 mois | 2,4 mois › 6,5 mois › 9,4 mois › 1,3 mois | 2023 › 2,4 mois › 6,5 mois › 9,4 mois › 1,3 mois | 3 mois et 19 jours › 7 mois et 7 jours › 10 mois et 16 jours › 4 mois et 6 jours | 2024 › 3 mois et 19 jours › 7 mois et 7 jours › 10 mois et 16 jours › 4 mois et 6 jours |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Entre la poursuite et la date d’audience unique en cas de placement en détention provisoire |  |  |  |  |  | - | 27 jours |  |
-<!-- /tableau -->
 
-Source : Cour des comptes - DPJJ
+- **Source** : Cour des comptes - DPJJ
+<!-- /tableau -->
 
 Comme l’a souligné le rapport d’évaluation remis au Parlement en octobre 2023, la charge de travail pour l’ensemble de la chaîne de la justice pénale des mineurs s’est accrue, parfois à moyens constants et avec un applicatif métier à moderniser. La DPJJ a créé des groupes de travail dédiés à cette problématique et bénéficie d’un accompagnement de la DITP pour approfondir une réflexion sur l’impact de la réforme sur les gestes professionnels.
 
@@ -1578,10 +1540,8 @@ Le coût de la franchise de base fourni par la direction générale des finances
 
 Le ministère de la justice exerce la tutelle directe sur cinq opérateurs. Trois d’entre eux sont rattachés au programme 310 – Conduite et pilotage de la politique de la justice : l’Agence publique pour l’immobilier de la justice (APIJ), l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC), le GIP Institut des études et de la recherche sur le droit et la justice (IERDJ). Deux écoles relèvent par ailleurs de la tutelle des programmes 166 – Justice judiciaire (l’École nationale de la magistrature - ENM) et 107 - Administration pénitentiaire (l’École nationale d’administration pénitentiaire - ENAP).
 
-###### ressources et dépenses en M€ des opérateurs
-
 <!-- tableau id=p059-t606 pages=59-60 -->
-ressources et dépenses en M€ des opérateurs
+- **Titre** : ressources et dépenses en M€ des opérateurs
 
 | En CP, en M€ | LFI 2023 | Exéc. 2023 | LFI 2023 format 2024 | Exéc. 2023 format 2024 | LFI 2024 | Exéc. 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1609,10 +1569,8 @@ ressources et dépenses en M€ des opérateurs
 
 Source : ministère de la justice
 
-###### subvention pour charge de service public par opérateur exécutée en M€
-
 <!-- tableau id=p060-t357 pages=60 -->
-subvention pour charge de service public par opérateur exécutée en M€
+- **Titre** : subvention pour charge de service public par opérateur exécutée en M€
 
 | En CP/M€ | 2023 | 2024 |
 | --- | --- | --- |
@@ -1622,9 +1580,9 @@ subvention pour charge de service public par opérateur exécutée en M€
 | ENAP | 36,3 | 36,9 |
 | ENM | 35,8 | 45,8 |
 | Total | 100,8 | 113,1 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 #### A - Agence publique pour l’immobilier de la justice (APIJ)
 
@@ -1700,10 +1658,8 @@ ANNEXES
 
 65
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p065-t144 pages=65-66 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | ° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Proposition de cotation |
 | --- | --- | --- | --- | --- |
@@ -1719,7 +1675,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 ANNEXES
 
 <!-- tableau id=p067-t096 pages=67-68 -->
-67
+- **Titre** : 67
 
 | ° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Proposition de cotation |
 | --- | --- | --- | --- | --- |
@@ -1736,7 +1692,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p069-t096 pages=69 -->
-69
+- **Titre** : 69
 
 | ° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Proposition de cotation |
 | --- | --- | --- | --- |

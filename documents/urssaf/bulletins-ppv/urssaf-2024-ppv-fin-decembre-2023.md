@@ -25,10 +25,8 @@ errata: []
 
 Des jeux de données, comprenant des croisements secteurs x zones géograhiques, sont disponibles sur open.urssaf.fr.
 
-# dbeaver
-
 <!-- tableau id=p002-t001 feuille=dbeaver plage=A1:O20 -->
-dbeaver
+- **Titre** : dbeaver
 
 | annee | antrim | champ | mt_dadi_total | ppv | b52_pri_mt902 | b52_pri_mt904 | b52_pri_mt905 | da_510 | nbetab_dadi | nbetab_ind_510ppv3p | nbetab_ind_510ppv3m | nbindiv_510 | nbindiv_510ppv3m | nbindiv_510ppv3p |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -60,7 +58,7 @@ dbeaver
 choix trimestre (liste déroulante)
 
 <!-- tableau id=p003-t005 feuille="cadrage an" plage=A5:D9 -->
-2023
+- **Titre** : 2023
 
 | champ | Montant de la PPV * | en % | Nombre d'établissements versant la prime |
 | --- | --- | --- | --- |
@@ -81,10 +79,8 @@ choix trimestre (liste déroulante)
 
 ** DI = données individuelles par salarié
 
-# source cadrage 1
-
 <!-- tableau id=p004-t001 feuille="source cadrage 1" plage=A1:M7 -->
-source cadrage 1
+- **Titre** : source cadrage 1
 
 | Année | champ | Montant prime PPV | Nombre établissements prime PPV | Nombre individus prime PPV | Montant DI total PPV | Montant PPV moyen par indiv | Taux de couverture des DI | Total établissements actifs | Part établissements avec primes | liste_an |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -100,8 +96,9 @@ source cadrage 1
 
 choix année (liste déroulante)
 
-<!-- tableau id=p005-t004 feuille=secteurs plage=A4:AF42 unite="Montants en euros" -->
-2023
+<!-- tableau id=p005-t004 feuille=secteurs plage=A4:AF42 -->
+- **Titre** : 2023
+- **Unité** : Montants en euros
 
 | Montants en euros › Secteur d'activité (nace38) | Montant de PPV | Nombre d'établissements versant la PPV | Part des établissements versant la PPV | Nombre de salariés bénéficiaires de la PPV | Montant de la PPV (DI* seule) | Montant moyen PPV | Assiette salariale | Structure assiette | Intensité recours structure prime / structure assiette | Nombre d'établissements actifs | % prime | rang part etab | rang montant moyen | rang intensité recours | rang | Montant moyen PPV | secteur | rang | part etab/versant | secteur | rang | intensité du recours | secteur |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -159,10 +156,8 @@ choix année (liste déroulante)
 
 * DI = données individuelles par salarié
 
-# source n38
-
 <!-- tableau id=p006-t001 feuille="source n38" plage=A1:K73 -->
-source n38
+- **Titre** : source n38
 
 | Année | Secteur NA38i | Grand secteur d'activité | Montant prime PPV | Nombre établissement prime PPV | Nombre individus prime PPV | Montant DI total PPV | Montant PPV moyen par indiv | Taux de couverture des DI | Total établissements actifs | Part établissements avec primes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -246,8 +241,9 @@ choix année (liste déroulante)
 
 2023
 
-<!-- tableau id=p007-t005 feuille=régions plage=A5:X23 unite="Montants en euros" -->
-Montants en euros
+<!-- tableau id=p007-t005 feuille=régions plage=A5:X23 -->
+- **Titre** : Montants en euros
+- **Unité** : Montants en euros
 
 | Région | Montant de PPV | Nombre d'établissements versant la PPV | Part des établissements versant la PPV | Nombre de salariés bénéficiaires de la PPV | Montant de la PPV (DI seule) | Montant moyen PPV | Nombre d'établissements actifs | rang part etab | rang montant moyen | rang | Montant moyen PPV | région | rang | part etab/versant | région |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -303,10 +299,8 @@ Montants en euros
 | Total | 5 271 999 008 | 519 292 | 24,0 % | 5 888 839 | 5 213 574 384 | 885 | 2 167 207 |
 <!-- /tableau -->
 
-# source région
-
 <!-- tableau id=p008-t001 feuille="source région" plage=A1:M27 -->
-source région
+- **Titre** : source région
 
 | Année | Code région | Région | Code ancienne région | Ancienne région | Montant prime PPV | Nombre établissement prime PPV | Nombre individus prime PPV | Montant DI total PPV | Montant PPV moyen par indiv | Taux de couverture des DI | Total établissements actifs | Part établissements avec primes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -373,8 +367,9 @@ source région
 
 choix an (liste déroulante)
 
-<!-- tableau id=p009-t004 feuille="Tranche d'effectifs" plage=A4:AA14 unite="Montants en euros" -->
-2023
+<!-- tableau id=p009-t004 feuille="Tranche d'effectifs" plage=A4:AA14 -->
+- **Titre** : 2023
+- **Unité** : Montants en euros
 
 | Montants en euros › Région | Montant de PPV | Nombre d'établissements versant la PPV | Part des établissements versant la PPV | Nombre de salariés bénéficiaires de la PPV | Montant de la PPV (DI seule) | Montant moyen PPV | Assiette salariale | Structure assiette | Intensité recours structure prime / structure assiette | Nombre d'établissements actifs | rang part etab | rang montant moyen | rang | Montant moyen PPV | région | rang | part etab/versant | région |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -389,10 +384,8 @@ choix an (liste déroulante)
 | Total | 5 271 999 008 | 519 292 | 24,0 % | 5 888 839 | 5 213 574 384 | 885 | 702 635 216 712 | 100,0 % | 1,00 | 2 167 207 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-# source tranche eff
-
 <!-- tableau id=p010-t001 feuille="source tranche eff" plage=A1:N17 -->
-source tranche eff
+- **Titre** : source tranche eff
 
 | Année | Tranche EMA | Libellé tranche EMA | Montant prime PPV | Nombre établissement prime PPV | Nombre individus prime PPV | Montant DI total PPV | Montant PPV moyen par indiv | Taux de couverture des DI | Total établissements actifs | Part établissements avec primes |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -414,10 +407,8 @@ source tranche eff
 | 2023 | 2000-plus | 2000 et plus | 1 017 771 554 | 32 608 | 1 184 208 | 1 012 552 142 | 855 | 99 | 78 960 | 41 |  |
 <!-- /tableau -->
 
-# âge et sexe
-
 <!-- tableau id=p011-t003 feuille="âge et sexe" plage=A3:J17 -->
-âge et sexe
+- **Titre** : âge et sexe
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,10 +429,8 @@ source tranche eff
 |  |  |  |  | Total | 5 213 574 384 | 5 888 839 | 885 |
 <!-- /tableau -->
 
-# source age et sexe
-
 <!-- tableau id=p012-t001 feuille="source age et sexe" plage=A1:M178 -->
-source age et sexe
+- **Titre** : source age et sexe
 
 | sexe | libellé du sexe | tr_age | libellé de l'âge | an_prime | nbindiv_510 | nbindiv_510ppv3m | nbindiv_510ppv3p | prime_tot | prime_tot3m | prime_tot3p |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -648,10 +637,8 @@ source age et sexe
 
 0
 
-# assiette sala
-
 <!-- tableau id=p013-t001 feuille="assiette sala" plage=A1:K73 -->
-assiette sala
+- **Titre** : assiette sala
 
 | periode | secteur_NA38_i | ass_sala |  |  | treff_ema | ass_sala | an |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -729,10 +716,8 @@ assiette sala
 | 2023 | SZ autres activités de services | 12783436925 |  |  |  |  |  |
 <!-- /tableau -->
 
-# distribution de la prime
-
 <!-- tableau id=p014-t004 feuille="distribution de la prime" plage=B4:D4 -->
-distribution de la prime
+- **Titre** : distribution de la prime
 
 |  |  |
 | --- | --- |

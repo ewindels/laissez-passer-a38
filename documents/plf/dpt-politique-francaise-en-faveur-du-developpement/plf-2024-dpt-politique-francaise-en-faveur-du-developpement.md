@@ -483,7 +483,7 @@ Le FSD est alimenté par deux taxes affectées, à hauteur de montants plafonné
 En 2023, le plafond des ressources du FSD s’élève, comme en 2022, à 738 M€. La loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales de 2021 prévoit que le produit de la TTF versé au FSD ne peut être inférieur à 528 M€ par an. L’amélioration de l’utilisation du produit de la TTF fera l’objet d’un rapport du gouvernement remis au Parlement.
 
 <!-- tableau id=p022-t442 pages=22 -->
-La programmation de l’aide financée par les taxes affectées pour les années 2022 à 2024 est présentée dans le tableau suivant :
+- **Titre** : La programmation de l’aide financée par les taxes affectées pour les années 2022 à 2024 est présentée dans le tableau suivant :
 
 | PROGRAMMATION ANNUELLE DU FSD › en M€ › Recettes | PROGRAMMATION ANNUELLE DU FSD › Exécution 2022 | LFI 2023 | PLF 2024 |
 | --- | --- | --- | --- |
@@ -673,10 +673,8 @@ Note : pour un détail de la part des prêts et des dons pour l’APD bilatéra
 
 Source : base de données ouverte data.aide-developpement.gouv.fr
 
-##### Tableau 1 : principaux pays bénéficiaires de l’APD totale de la France en 2021 (en millions d’euros)
-
 <!-- tableau id=p030-t442 pages=30 -->
-Tableau 1 : principaux pays bénéficiaires de l’APD totale de la France en 2021 (en millions d’euros)
+- **Titre** : Tableau 1 : principaux pays bénéficiaires de l’APD totale de la France en 2021 (en millions d’euros)
 
 |  | Récipiendaires | APD nette (en millions d’euros) |
 | --- | --- | --- |
@@ -700,9 +698,9 @@ Tableau 1 : principaux pays bénéficiaires de l’APD totale de la France en 2
 | 18 | Kenya | 165,4 |
 | 19 | Ukraine | 160,8 |
 | 20 | Niger | 155,3 |
-<!-- /tableau -->
 
-Source : OCDE, CAD2a
+- **Source** : OCDE, CAD2a
+<!-- /tableau -->
 
 *APD bilatérale nette + APD multilatérale imputée (versée indirectement aux pays récipiendaires via les organisations multilatérales et imputable à la France).
 
@@ -750,10 +748,8 @@ Enfin, au niveau multilatéral, les volumes consacrés aux pays fragiles ou en c
 
 reconstitution de l’AID. La contribution de la France à cette reconstitution faite en 2022 s’élève à 1,45 Md€.
 
-##### Tableau 2a – Répartition géographique de l’aide humanitaire française en 2022 (APD bilatérale, provisoire )
-
 <!-- tableau id=p032-t362 pages=32 -->
-Tableau 2a – Répartition géographique de l’aide humanitaire française en 2022 (APD bilatérale, provisoire )
+- **Titre** : Tableau 2a – Répartition géographique de l’aide humanitaire française en 2022 (APD bilatérale, provisoire )
 
 | équivalent-don, millions d’euros | 2022 | % |
 | --- | --- | --- |
@@ -771,7 +767,7 @@ Tableau 2a – Répartition géographique de l’aide humanitaire française en 
 ##### Tableau 2b – Principaux pays bénéficiaires de l’aide humanitaire française en 2022 (APD bilatérale, provisoire )
 
 <!-- tableau id=p032-t557 pages=32 -->
-10 pays concentrent près de 78 % de l’APD bilatérale brute de la France dans le secteur humanitaire :
+- **Titre** : 10 pays concentrent près de 78 % de l’APD bilatérale brute de la France dans le secteur humanitaire :
 
 | Rang | Pays | M€ | % |
 | --- | --- | --- | --- |
@@ -785,9 +781,9 @@ Tableau 2a – Répartition géographique de l’aide humanitaire française en 
 | 8 | Éthiopie | 8,6 | 3,0 % |
 | › 9 | Niger | 8,1 | 2,9 % |
 | 10 | RDC | 7,6 | 2,7 % |
-<!-- /tableau -->
 
-NB : Seuls les décaissements d’APD qui peuvent être ventilés sont représentés ici (code secteur de la base SNPC de l’OCDE : 700 - aide humanitaire).
+- **Note** : Seuls les décaissements d’APD qui peuvent être ventilés sont représentés ici (code secteur de la base SNPC de l’OCDE : 700 - aide humanitaire).
+<!-- /tableau -->
 
 ##### 3.3) L’éducation
 
@@ -931,10 +927,8 @@ La France a consacré 1 519 M€ d’APD bilatérale au secteur de la gouverna
 | › Gouvernance | Code CAD 151 : Gouvernement et société civile - général |
 <!-- /tableau -->
 
-##### Tableau 3.a : APD française bilatérale par secteur entre 2016 et 2021 (versements bruts)
-
 <!-- tableau id=p037-t668 pages=37-38 -->
-Tableau 3.a : APD française bilatérale par secteur entre 2016 et 2021 (versements bruts)
+- **Titre** : Tableau 3.a : APD française bilatérale par secteur entre 2016 et 2021 (versements bruts)
 
 | millions d’euros, versements bruts | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -959,10 +953,8 @@ Tableau 3.a : APD française bilatérale par secteur entre 2016 et 2021 (versem
 
 Source : OECD.Stat, SNPC.
 
-##### Tableau 3.b : APD française multilatérale par secteur entre 2016 et 2021 (versements bruts)
-
 <!-- tableau id=p038-t289 pages=38 -->
-Tableau 3.b : APD française multilatérale par secteur entre 2016 et 2021 (versements bruts)
+- **Titre** : Tableau 3.b : APD française multilatérale par secteur entre 2016 et 2021 (versements bruts)
 
 | millions d’euros, versements bruts | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -980,9 +972,9 @@ Tableau 3.b : APD française multilatérale par secteur entre 2016 et 2021 (ver
 | › Services économiques | 1 024 | 1 021 | 1 157 | 941 | 906 | 1 056 |
 | › Production | 95 | 158 | 161 | 136 | 154 | 251 |
 | › Autres | 670 | 735 | 716 | 694 | 750 | 1 418 |
-<!-- /tableau -->
 
-Source : OECD.Stat, SNPC.
+- **Source** : OECD.Stat, SNPC.
+<!-- /tableau -->
 
 Méthodologie de calcul  : L’APD multilatérale imputée à un secteur particulier se calcule en trois étapes : 1- Pour chaque organisation multilatérale (OM) à laquelle la France contribue, calculer la part d’APD de cette OM dans ce secteur, en % de l’APD totale. 2- Pour chaque OM, appliquer ce % à la contribution brute de la France reçue par cette OM. 3- Additionner les chiffres obtenus pour chaque OM.
 
@@ -990,10 +982,8 @@ Points d’attention : 1- Ici, il s’agit bien d’APD multilatérale au sens 
 
 *Note : Au moment de la rédaction de ce DPT, seules des données provisoires d’APD bilatérale 2022 sont disponibles pour la France. Les données d’APD multilatérale 2022 seront disponibles dès la publication des donnés d’APD par l’OCDE.
 
-##### Tableau 3.c : APD française totale* par secteur entre 2016 et 2021 (versements bruts)
-
 <!-- tableau id=p038-t693 pages=38-39 -->
-Tableau 3.c : APD française totale* par secteur entre 2016 et 2021 (versements bruts)
+- **Titre** : Tableau 3.c : APD française totale* par secteur entre 2016 et 2021 (versements bruts)
 
 | millions d’euros, versements bruts | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,10 +1014,8 @@ Méthodologie : L’APD totale résulte de la somme entre l’APD bilatérale b
 
 Comme précisé dans l’encadré n° 10 ci-dessus (équivalences entre les secteurs CICID et les secteurs CAD), l’égalité femmes-hommes et le climat et l’environnement, qui sont des priorités CICID, sont mesurés via les marqueurs de l’OCDE (transversaux) et non des codes secteurs. Dès lors, ces priorités ne peuvent être cumulées avec les autres priorités sectorielles et sont présentés de manière différenciée dans les tableaux ci-dessous (Tableau 4a et 4b).
 
-##### Tableau 4a : Engagements d’aide bilatérale de la France en faveur du genre depuis 2016 (en M€)
-
 <!-- tableau id=p039-t352 pages=39 -->
-Tableau 4a : Engagements d’aide bilatérale de la France en faveur du genre depuis 2016 (en M€)
+- **Titre** : Tableau 4a : Engagements d’aide bilatérale de la France en faveur du genre depuis 2016 (en M€)
 
 | en millions d’euros | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1036,10 +1024,8 @@ Tableau 4a : Engagements d’aide bilatérale de la France en faveur du genre d
 | Total Genre | 1 316 | 1 992 | 1 071 | 3 950 | 5 523 | 5 617 | 5 288 |
 <!-- /tableau -->
 
-##### Tableau 4b : Engagements d’aide bilatérale de la France en faveur de l’environnement, du climat et de la biodiversité depuis 2016 (en M€)
-
 <!-- tableau id=p039-t470 pages=39 -->
-Tableau 4b : Engagements d’aide bilatérale de la France en faveur de l’environnement, du climat et de la biodiversité depuis 2016 (en M€)
+- **Titre** : Tableau 4b : Engagements d’aide bilatérale de la France en faveur de l’environnement, du climat et de la biodiversité depuis 2016 (en M€)
 
 | en millions d’euros | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1146,7 +1132,7 @@ P117 Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 #### Part des versements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p044-t334 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1240,7 +1226,7 @@ Il convient par ailleurs de noter que le pilier thématique de l’instrument ND
 #### Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID
 
 <!-- tableau id=p047-t319 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1336,7 +1322,7 @@ Un rééquilibrage entre les soutiens d’ordre bilatéral et multilatéral est 
 #### Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- tableau id=p049-t684 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1382,7 +1368,7 @@ D’un point de vue général, parmi la trentaine de pays ayant bénéficié de 
 #### Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p052-t352 pages=52 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1397,7 +1383,7 @@ Sources des données  : DG Trésor / Banques multilatérales de développement
 Le calcul de l’indicateur intègre les dons et comptabilise l’élément concessionnel des prêts accordés de manière à pouvoir obtenir un indicateur global de répartition géographique. Afin d’obtenir un indicateur agrégé, l’indicateur est ensuite pondéré en fonction de la contribution française à chacun de ces fonds (part en % à la dernière reconstitution du fonds).
 
 <!-- tableau id=p052-t532 pages=52 -->
-Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds sont des estimations pour l’année 2023)
+- **Titre** : Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds sont des estimations pour l’année 2023)
 
 | Institutions | Année | Pays les moins avancés (PMA) | Afrique subsaharienne (ASS) |
 | --- | --- | --- | --- |
@@ -1432,7 +1418,7 @@ La détermination de cible pour cet indicateur doit tenir compte du fait que son
 #### Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- tableau id=p053-t396 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1465,7 +1451,7 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 #### Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p054-t294 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,7 +1498,7 @@ La prévision 2024 est fixée à 75 % (sur les 8 signés au total).
 #### Effet de levier de l'activité de prêts de l'AFD
 
 <!-- tableau id=p056-t338 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1547,7 +1533,7 @@ La prévision 2022 et 2023 de baisse de cet indicateur prend donc en compte l’
 #### Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- tableau id=p057-t248 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1590,7 +1576,7 @@ Pour rappel, le CICID de juillet 2023, sous l’autorité de la Première minist
 #### Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p058-t248 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1614,7 +1600,7 @@ En 2024, les crédits alloués aux OSC devraient progresser à la marge. Si l’
 #### Evolution de l'APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p058-t654 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1674,7 +1660,7 @@ Enfin, une réflexion est menée sur la mise en place de nouvelles formes de sou
 #### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 
 <!-- tableau id=p062-t218 pages=62 -->
-Mission : Aide publique au développement Responsable du programme : Aurélien LECHEVALLIER, Directeur général de la mondialisation, de la culture, de l'enseignement et du développement international
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Aurélien LECHEVALLIER, Directeur général de la mondialisation, de la culture, de l'enseignement et du développement international
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1787,7 +1773,7 @@ Le 11e FED est arrivé à son terme à la fin de l’année 2020 et le nouveau c
 #### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p065-t377 pages=65 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1839,7 +1825,7 @@ Par ailleurs, Campus France, opérateur sous la double tutelle du MEAE et du MES
 #### PROGRAMME P110 – Aide économique et financière au développement
 
 <!-- tableau id=p067-t190 pages=67 -->
-Mission : Aide publique au développement Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1947,7 +1933,7 @@ Le programme 110 est mis en œuvre par le service des affaires multilatérales 
 #### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p071-t190 pages=71 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2004,7 +1990,7 @@ Par convention, les SCSP versées par le MESR au CIRAD et à l’IRD via le P172
 #### PROGRAMME P231 – Vie étudiante
 
 <!-- tableau id=p072-t715 pages=72 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l'enseignement supérieur et de l'insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l'enseignement supérieur et de l'insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2083,7 +2069,7 @@ Les principaux opérateurs du programme sont le réseau des œuvres universitair
 #### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
 <!-- tableau id=p075-t351 pages=75 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2112,7 +2098,7 @@ Le pilotage de ces actions est assuré par la direction générale de l’enseig
 #### PROGRAMME P851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
 <!-- tableau id=p076-t392 pages=76 -->
-Mission : Prêts à des États étrangers Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
+- **Titre** : Mission : Prêts à des États étrangers Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2157,7 +2143,7 @@ La responsable du programme est le directeur général du Trésor.
 #### PROGRAMME P853 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- tableau id=p077-t646 pages=77 -->
-Mission : Prêts à des États étrangers Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
+- **Titre** : Mission : Prêts à des États étrangers Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2195,7 +2181,7 @@ Le programme 853 ne présente pas de nouvelles autorisations d’engagements dep
 #### PROGRAMME P852 – Prêts à des États étrangers pour consolidation de dettes envers la France
 
 <!-- tableau id=p079-t301 pages=79 -->
-Mission : Prêts à des États étrangers Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
+- **Titre** : Mission : Prêts à des États étrangers Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,7 +2233,7 @@ Le responsable du programme est la directrice générale du Trésor.
 #### PROGRAMME P185 – Diplomatie culturelle et d'influence
 
 <!-- tableau id=p081-t415 pages=81 -->
-Mission : Action extérieure de l'État Responsable du programme : Aurélien LECHEVALLIER, Directeur général de la mondialisation, de la culture, de l'enseignement et du développement international
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Aurélien LECHEVALLIER, Directeur général de la mondialisation, de la culture, de l'enseignement et du développement international
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2282,7 +2268,7 @@ Le programme 185 participe à la politique transversale d’aide publique au dé
 Les deux actions parmi les crédits du programme 185 qui concourent le plus fortement à l’aide publique au développement (APD) sont l’action 4 « Enseignement supérieur et de recherche » ainsi que l’action 5 « AEFE ».
 
 <!-- tableau id=p082-t430 pages=82 -->
-Le tableau ci-dessous détaille la contribution par action du programme 185 à la politique transversale de solidarité en faveur des pays en développement :
+- **Titre** : Le tableau ci-dessous détaille la contribution par action du programme 185 à la politique transversale de solidarité en faveur des pays en développement :
 
 |  | Exécution 2022 › AE=CP | % APD par rapport à conso. 2022 | LFI 2023 › AE=CP | PLF 2024 › AE=CP |
 | --- | --- | --- | --- | --- |
@@ -2354,7 +2340,7 @@ Le MEAE s’appuie en outre sur les opérateurs suivants :
 #### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
 <!-- tableau id=p084-t316 pages=84 -->
-Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2434,7 +2420,7 @@ La mise en œuvre des crédits du programme 105 concourant à la politique en fa
 #### PROGRAMME P303 – Immigration et asile
 
 <!-- tableau id=p086-t666 pages=86 -->
-Mission : Immigration, asile et intégration Responsable du programme : Eric JALON, Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : Eric JALON, Directeur général des étrangers en France
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2502,7 +2488,7 @@ L’OFII participe au fonctionnement des guichets uniques avec les préfectures.
 #### PROGRAMME P731 – Opérations en capital intéressant les participations financières de l'État
 
 <!-- tableau id=p088-t426 pages=88 -->
-Mission : Participations financières de l'État Responsable du programme : Alexis ZAJDENWEBER, Commissaire aux participations de l'État
+- **Titre** : Mission : Participations financières de l'État Responsable du programme : Alexis ZAJDENWEBER, Commissaire aux participations de l'État
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2584,7 +2570,7 @@ Le responsable du programme est le commissaire aux participations de l’État.
 #### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p090-t476 pages=90 -->
-Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2681,7 +2667,7 @@ Cependant, à compter du PLF 2024, suite à une revue du périmètre à retenir 
 #### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p093-t468 pages=93 -->
-Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2749,7 +2735,7 @@ Pour 2024, un montant comparable à 2023 est prévu au titre de l’effort de so
 #### PROGRAMME P124 – Conduite et soutien des politiques sanitaires et sociales
 
 <!-- tableau id=p095-t190 pages=95 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2812,7 +2798,7 @@ L’agence de coopération technique internationale Expertise France regroupe de
 #### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p096-t575 pages=96 -->
-Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2843,7 +2829,7 @@ Le pilotage de ces actions est assuré par la direction générale de l’enseig
 #### PROGRAMME P219 – Sport
 
 <!-- tableau id=p097-t586 pages=97 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2870,7 +2856,7 @@ Ces crédits sont imputés sur l’action 01 « Promotion du sport pour le plus
 #### PROGRAMME P163 – Jeunesse et vie associative
 
 <!-- tableau id=p098-t420 pages=98 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Thibaut de SAINT POL, Directeur de la jeunesse, de l’éducation populaire et de la vie associative
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Thibaut de SAINT POL, Directeur de la jeunesse, de l’éducation populaire et de la vie associative
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2915,7 +2901,7 @@ Ces crédits sont imputés sur l’action 2 « Actions en faveur de la jeunesse
 #### PROGRAMME P181 – Prévention des risques
 
 <!-- tableau id=p099-t584 pages=99 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2965,7 +2951,7 @@ Le 21 décembre 2019, un nouvel accord de coopération monétaire a été signé
 #### PROGRAMME P365 – Renforcement des fonds propres de l'Agence française de développement
 
 <!-- tableau id=p101-t210 pages=101 -->
-Mission : Aide publique au développement Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2998,7 +2984,7 @@ Le responsable du programme est le directeur général du Trésor
 #### PROGRAMME P149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
 <!-- tableau id=p102-t190 pages=102 -->
-Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Philippe Duclaud, Directeur général de la performance économique et environnementale des entreprises
+- **Titre** : Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Philippe Duclaud, Directeur général de la performance économique et environnementale des entreprises
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3256,7 +3242,7 @@ Le COM 2024-2026 est en cours de finalisation afin de refléter les conclusions 
 ##### RESSOURCES DE L’AFD
 
 <!-- tableau id=p113-t260 pages=113 -->
-Les tableaux ci-après présentent (i) les ressources propres et les ressources de marché de l’AFD depuis 2013 et (ii) les ressources (budgétaires et hors budget) apportées par l’État.
+- **Titre** : Les tableaux ci-après présentent (i) les ressources propres et les ressources de marché de l’AFD depuis 2013 et (ii) les ressources (budgétaires et hors budget) apportées par l’État.
 
 | Ressources (en M€) |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Prévisions 2022 | Prévisions 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3274,7 +3260,7 @@ Les tableaux ci-après présentent (i) les ressources propres et les ressources 
 <!-- /tableau -->
 
 <!-- tableau id=p113-t506 pages=113-114 -->
-Source : AFD et DG-Trésor
+- **Titre** : Source : AFD et DG-Trésor
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3402,10 +3388,8 @@ Les dotations en capital des banques de développement, qui interviennent à par
 
 ##### Le tableau ci-dessous retrace les crédits prévus en PLF 2024.
 
-##### Dépenses budgétaires comptabilisables en APD* - prévisions pour 2023-2024 (en M€)
-
 <!-- tableau id=p118-t322 pages=118 -->
-Dépenses budgétaires comptabilisables en APD* - prévisions pour 2023-2024 (en M€)
+- **Titre** : Dépenses budgétaires comptabilisables en APD* - prévisions pour 2023-2024 (en M€)
 
 | Dépenses du budget général › Missions et programmes | 2023 › CP LFI | 2023 › APD (1) | 2023 › % | 2024 › CP PLF | 2024 › APD (2) | % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3436,9 +3420,9 @@ Dépenses budgétaires comptabilisables en APD* - prévisions pour 2023-2024 (en
 | Participations financières de l’État |  |  |  |  |  |  |
 | › 731-opérations en capital intéressant les participations de l’État |  | 127 | 1 % |  | 76 | <1 % |
 | TOTAL des dépenses budgétaires comptabilisables en APD |  | 10 878 | 100 % |  | 10 857 | 100 % |
-<!-- /tableau -->
 
-Sources : DG-Trésor, MEAE.
+- **Source** : DG-Trésor, MEAE.
+<!-- /tableau -->
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme DPT 119 -->
@@ -3507,17 +3491,15 @@ Les services de la direction générale du Trésor ont proposé d’élargir l�
 
 Les prêts concessionnels du Trésor, qui financent des projets contribuant au développement des pays emprunteurs et qui comportent un élément don minimum, sont qualifiables en prêts APD selon les règles du CAD de l’OCDE. La comptabilisation en APD des prêts concessionnels du Trésor suit les mêmes règles que pour l’ensemble des prêts (cf. supra, « Réforme des règles d’éligibilité et de comptabilisation »).
 
-##### Impact APD et budgétaire des prêts concessionnels du Trésor (en M€)
-
 <!-- tableau id=p121-t339 pages=121 -->
-Impact APD et budgétaire des prêts concessionnels du Trésor (en M€)
+- **Titre** : Impact APD et budgétaire des prêts concessionnels du Trésor (en M€)
 
 | Programme | CP LFI 2023 | Estimation APD 2023 | CP PLF 2024 | Estimation APD 2024 |
 | --- | --- | --- | --- | --- |
 | 851 - Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 648 | 173 | 762 | 177 |
-<!-- /tableau -->
 
-Source : DG Trésor (août 2023).
+- **Source** : DG Trésor (août 2023).
+<!-- /tableau -->
 
 \2. Les prêts portés par l’AFD
 
@@ -3546,17 +3528,15 @@ Les prêts très concessionnels étaient précédemment adossés à la RCS. À l
 
 En application de la nouvelle méthode de comptabilisation des prêts en APD, seul l’équivalent-don des prêts est comptabilisé en APD au moment de chaque décaissement. Plus un prêt est concessionnel, plus le niveau d’élément don est élevé et plus l’équivalent-don mesuré également (l’équivalent-don est le produit du montant décaissé et de l’élément don du prêt considéré). Deux canaux de financement des prêts de l’AFD (programmes 110 et 853) contribuent conjointement à rendre possible la mise en place de prêts aux conditions financières de l’APD. Dans ce contexte, le volume d’APD engendré par les activités de prêts de l’AFD est agrégé au niveau de l’ensemble des deux programmes.
 
-##### Impact APD et budgétaire des prêts de l’AFD (en M€)
-
 <!-- tableau id=p122-t344 pages=122 -->
-Impact APD et budgétaire des prêts de l’AFD (en M€)
+- **Titre** : Impact APD et budgétaire des prêts de l’AFD (en M€)
 
 | Programme | LFI 2023 | Estimation APD › 2023 en équivalent don | PLF 2024 déposé | Estimation APD 2024 en équivalents-dons |
 | --- | --- | --- | --- | --- |
 | 110 - Aide économique et financière au développement | 310 |  | 380 |  |
 | 853 – Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 150 | 2 072 | 150 | 2 1 72 |
 
-Source : DG Trésor et AFD (2023).
+- **Source** : DG Trésor et AFD (2023).
 <!-- /tableau -->
 
 \3. Les prêts mis en œuvre par l’AFD pour le compte de l’État
@@ -3605,17 +3585,15 @@ Seuls les traitements de dette portés directement par l’État, par l’AFD, p
 
 Lorsque le traitement conduit à des annulations de créances : (i) soit des crédits budgétaires sont inscrits au programme 110 (action 3) pour indemniser l’AFD de ses créances, comme prévu dans le cadre de la convention du 20 juin 1989 ; (ii) soit la créance est apurée en loi de règlement — pour les prêts du Trésor (programme 851) ou les créances déjà refinancées sur le programme 852.
 
-##### Impact budgétaire des opérations d’annulation de dette (indemnisation de l’AFD) inscrites à l’action 3 du programme 110 (en M€)
-
 <!-- tableau id=p124-t510 pages=124 -->
-Impact budgétaire des opérations d’annulation de dette (indemnisation de l’AFD) inscrites à l’action 3 du programme 110 (en M€)
+- **Titre** : Impact budgétaire des opérations d’annulation de dette (indemnisation de l’AFD) inscrites à l’action 3 du programme 110 (en M€)
 
 | Programme | Exécution 2022 | LFI 2023 | PLF 2024 |
 | --- | --- | --- | --- |
 | 110 - 03 - Traitement de la dette des pays pauvres | 0 | 1,3 | 0 |
-<!-- /tableau -->
 
-Source : DG Trésor (2023).
+- **Source** : DG Trésor (2023).
+<!-- /tableau -->
 
 En mars 2020, les pays créanciers du Club de Paris sont convenus avec les autorités de la République fédérale de Somalie d’un accord de restructuration de sa dette publique extérieure, après l’atteinte par le pays du point de décision de l’initiative PPTE. Cela a conduit à l’annulation immédiate d’1,4 Md$ de dette non-APD de la part des membres du Club de Paris. Cet allégement de dette est un effort intérimaire qui sera complété si le pays poursuit ses efforts et atteint le point d’achèvement — prévue d’ici la fin 2023 selon le FMI. Le montant des créances AFD non-APD qui seront annulées et qui devront donc être compensées suite à l’atteinte du point d’achèvement par la Somalie s’élève à 1,3 M€.
 
@@ -3624,19 +3602,16 @@ Lorsque le traitement conduit à des rééchelonnements (c’est-à-dire que les
 <!-- p. 125 -->
 <!-- entete-page: PLF 2024 Politique française en faveur du développement Présentation des crédits par programme 125 DPT -->
 
-##### Impact budgétaire des opérations de refinancement de dette inscrites dans le programme 852 (en M€)
-
 <!-- tableau id=p125-t142 pages=125 -->
-Impact budgétaire des opérations de refinancement de dette inscrites dans le programme 852 (en M€)
+- **Titre** : Impact budgétaire des opérations de refinancement de dette inscrites dans le programme 852 (en M€)
 
 | Programme | Exécution 2022 | LFI 2023 | PLF 2024 |
 | --- | --- | --- | --- |
 | 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 11 | 217 | 96 |
+
+- **Note** : Des traitements initialement prévus lors de la confection du PLF 2022 sont désormais repoussés en 2023 ou à une date indéterminée.
+- **Source** : DG Trésor (2023).
 <!-- /tableau -->
-
-Note : Des traitements initialement prévus lors de la confection du PLF 2022 sont désormais repoussés en 2023 ou à une date indéterminée.
-
-Source : DG Trésor (2023).
 
 En 2022, 11 M€ ont été consommés en AE et CP sur le programme 852. Cette somme correspond à la première tranche du refinancement mettant en œuvre l’accord de restructuration conclu entre le Club de Paris et le Suriname le 24 juin 2022 (voir encadré ci-dessous).
 
@@ -3658,21 +3633,18 @@ Le montant d’AE et CP demandé dans le PLF 2024 s’élève à 96 M€. Ce mo
 
 En conclusion, un traitement de dette, comprenant une annulation et/ou un rééchelonnement, peut affecter un ou plusieurs programmes budgétaires :
 
-##### Comptabilisation des annulations et des rééchelonnements de dettes en 2022, selon la nature des créances
-
 <!-- tableau id=p125-t673 pages=125 -->
-Comptabilisation des annulations et des rééchelonnements de dettes en 2022, selon la nature des créances
+- **Titre** : Comptabilisation des annulations et des rééchelonnements de dettes en 2022, selon la nature des créances
 
 | Nature des créances | Organisme titulaire de la créance | Comptabilisation des annulations (part annulée d’une créance) | Comptabilisation des refinancements (rééchelonnement de créances) |
 | --- | --- | --- | --- |
 | Prêts AFD accordés dans le cadre de son activité pour compte propre ou aux risques de l’État | AFD | Programme 110 (action 3) 0 M€ | Programme 852 11 M€ |
 | › Prêts du Trésor gérés par Natixis | État (programme 851) | Apurement par voie législative 0 M€ | Programme 852 0 M€ |
 | ›› Prêts du Trésor issus de consolidation | État (programme 852) |  |  |
+
+- **Note** : Une opération unique a été réalisée en 2022, correspondant au traitement de la dette du Suriname qui s’est traduit par le rééchelonnement de créances AFD.
+- **Source** : DG Trésor (2023).
 <!-- /tableau -->
-
-Note : Une opération unique a été réalisée en 2022, correspondant au traitement de la dette du Suriname qui s’est traduit par le rééchelonnement de créances AFD.
-
-Source : DG Trésor (2023).
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
@@ -3687,20 +3659,17 @@ L’article 64 de la loi de finances rectificative pour 1991 prévoit un plafond
 
 Depuis 2013, le relèvement de ces plafonds en loi de finances est annuel, sur la base d’une évaluation des annulations prévues au cours de l’année et en préservant les marges de manœuvre nécessaires lors des négociations avec les pays débiteurs. L’article 213 de la loi de finances pour 2022 a rehaussé le plafond des annulations bilatérales additionnelles pour atteindre 5 780 M€, afin de prendre en compte la signature d’un nouveau C2D en 2021 avec la Côte d’Ivoire pour un montant de 1 145 M€.
 
-##### Annulations bilatérales additionnelles (en M€)
-
 <!-- tableau id=p126-t538 pages=126 -->
-Annulations bilatérales additionnelles (en M€)
+- **Titre** : Annulations bilatérales additionnelles (en M€)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Annulations réalisées | 165 | 1481 | 279 | 753 | 7 | 0 | 65 | 0 | 1 145 | 0 |
 | Cumul | 2047 | 3527 | 3 806 | 4 559 | 4 566 | 4 566 | 4 631 | 4 631 | 5 775 | 5 775 |
+
+- **Source** : DG Trésor (2023).
+- **Note** : Depuis 2014, le montant des annulations comprend le montant total de chaque C2D signé, conformément à une évolution des normes comptables, qui impose de prendre en compte le montant du C2D en totalité à sa signature (et non plus échéance après échéance). Aucune annulation bilatérale additionnelle n’a été octroyée en 2022 et 2023. Si la Somalie atteint le point d’achèvement PPTE d’ici fin 2023 comme anticipé, cela pourrait conduire à la signature d’un C2D en 2024, pour un montant estimé à environ 3,5 M€.
 <!-- /tableau -->
-
-Source : DG Trésor (2023).
-
-Notes : Depuis 2014, le montant des annulations comprend le montant total de chaque C2D signé, conformément à une évolution des normes comptables, qui impose de prendre en compte le montant du C2D en totalité à sa signature (et non plus échéance après échéance). Aucune annulation bilatérale additionnelle n’a été octroyée en 2022 et 2023. Si la Somalie atteint le point d’achèvement PPTE d’ici fin 2023 comme anticipé, cela pourrait conduire à la signature d’un C2D en 2024, pour un montant estimé à environ 3,5 M€.
 
 Ces dernières années, les annulations bilatérales additionnelles ont concerné :
 
@@ -3748,18 +3717,16 @@ Depuis 2013, le relèvement de ces plafonds d’annulation en loi de finances es
 
 L’utilisation de ces plafonds est retracée ci-dessous :
 
-##### Annulations multilatérales (en M€)
-
 <!-- tableau id=p128-t156 pages=128 -->
-Annulations multilatérales (en M€)
+- **Titre** : Annulations multilatérales (en M€)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Annulations réalisées | 173 | 325 | 20 | 69 | 89 | 107 | 0 | 258 | 0 |
 | Cumul | 16 565 | 16 890 | 16 910 | 16 979 | 17 068 | 17 175 | 17 175 | 17 433 | 17 433 |
-<!-- /tableau -->
 
-Source : DG Trésor
+- **Source** : DG Trésor
+<!-- /tableau -->
 
 Les annulations multilatérales ont concerné :
 
@@ -3803,14 +3770,14 @@ Ces chiffres excluent ainsi les fonds qu’elles peuvent recevoir de l’État o
 L’APD des collectivités territoriales pour 2022 s’est élevée à 174 M€, soit +38 % par rapport à 2021, notamment en raison d’une forte hausse des frais d’accueil des réfugiés.
 
 <!-- tableau id=p129-t493 pages=129 -->
-APD des collectivités territoriales (en M€)
+- **Titre** : APD des collectivités territoriales (en M€)
 
 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 57 | 83 | 101 | 116 | 121 | 122 | 127 | 174 |
-<!-- /tableau -->
 
-Source : DG Trésor, APD des collectivités territoriales sur leurs fonds propres.
+- **Source** : DG Trésor, APD des collectivités territoriales sur leurs fonds propres.
+<!-- /tableau -->
 
 *Les données 2022 sont en cours de validation à l’OCDE.
 
@@ -3821,10 +3788,8 @@ Le montant d’APD des collectivités territoriales figurant ci-dessus est const
 
 ### États et territoires éligibles à l’APD
 
-##### Liste des États bénéficiaires de l’APD établie par le CAD (pour la notification des apports de 2022 et 2023)4 :
-
 <!-- tableau id=p130-t216 pages=130 -->
-Liste des États bénéficiaires de l’APD établie par le CAD (pour la notification des apports de 2022 et 2023)4 :
+- **Titre** : Liste des États bénéficiaires de l’APD établie par le CAD (pour la notification des apports de 2022 et 2023)4 :
 
 | Pays les moins avancés | Pays à faible revenu hors PMA (RNB par habitant <= $ 1 045 en 2020) | Pays et territoires à revenu intermédiaire tranche inférieure, hors PMA (RNB par habitant $1 046 - $4 095 en 2020) | Pays et territoires à revenu intermédiaire tranche supérieure, hors PMA (RNB par habitant $4 096 – $12 695 en 2020) |
 | --- | --- | --- | --- |
@@ -3897,7 +3862,7 @@ Total général
 et sécurité alimentaire
 
 <!-- tableau id=p131-t484 pages=131 -->
-CICID
+- **Titre** : CICID
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3970,10 +3935,8 @@ Source : DG Trésor, données 2022 en cours de validation par l’OCDE.
 <!-- p. 132 -->
 <!-- entete-page: 132 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
-##### Répartition de l’APD par zones d’intervention et type de financement
-
 <!-- tableau id=p132-t156 pages=132 -->
-Répartition de l’APD par zones d’intervention et type de financement
+- **Titre** : Répartition de l’APD par zones d’intervention et type de financement
 
 | Pays Prioritaires CICID 2018 : APD en équivalent-don en millions d’euros | + | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- |
@@ -4036,7 +3999,7 @@ Pays Méditerranéens jusqu’en 2018 : Algérie, Cisjordanie et bande de Gaza,
 <!-- /tableau -->
 
 <!-- tableau id=p133-t321 pages=133 -->
-Liste des pays fragiles de l’OCDE.
+- **Titre** : Liste des pays fragiles de l’OCDE.
 
 | Pays du Sahel : APD en équivalent-don en millions d’euros | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- |
@@ -4058,10 +4021,8 @@ Source : SNPCs, DG Trésor et CAD2a (site de l’OCDE) ; les données 2022 son
 <!-- p. 134 -->
 <!-- entete-page: 134 Politique française en faveur du développement DPT Présentation des crédits par programme PLF 2024 -->
 
-##### Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
-
 <!-- tableau id=p134-t157 pages=134 -->
-Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
+- **Titre** : Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
 
 | PMA et autres PFR : APD en équivalent-don en millions d’euros | + | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- |
@@ -4102,9 +4063,9 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 | APD multilatérale imputée | 662 | 607 | 1 061 | ND |
 | APD totale à destination des PRITS | 1 840 | 2 036 | 2 515 | ND |
 | Part des PRITS dans l’APD totale | 17 % | 16 % | 19 % | ND |
-<!-- /tableau -->
 
-Source : SNPCs, site OCDE/ CAD 2a et DG Trésor ; les données 2022 sont en cours de validation par l’OCDE ; conformément aux directives de l’OCDE, si les prêts au secteur public sont désormais comptabilisés en équivalent-don depuis 2018, les instruments d’aide au secteur privé sont toujours comptabilisés en flux nets.
+- **Source** : SNPCs, site OCDE/ CAD 2a et DG Trésor ; les données 2022 sont en cours de validation par l’OCDE ; conformément aux directives de l’OCDE, si les prêts au secteur public sont désormais comptabilisés en équivalent-don depuis 2018, les instruments d’aide au secteur privé sont toujours comptabilisés en flux nets.
+<!-- /tableau -->
 
 a : Par don, l’OCDE entend un transfert en espèces ou en nature qui n’entraîne pas d’obligation juridique de remboursement pour le bénéficiaire. Dans les statistiques du CAD, sont considérés comme des dons, les subventions projets, la coopération technique (dont les écolages), l’aide alimentaire à des fins de développement, l’aide humanitaire, les remises de dettes, les aides consenties à des organisations non-gouvernementales, les frais administratifs, et le coût des réfugiés dans le pays donneur. Par souci de clarté, les remises de dettes ont été exclues des dons dans les tableaux supra.
 

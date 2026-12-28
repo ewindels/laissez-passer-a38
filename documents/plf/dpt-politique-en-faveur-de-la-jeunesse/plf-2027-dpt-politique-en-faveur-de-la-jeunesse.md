@@ -552,7 +552,9 @@ OBJECTIF DPT-112 : Protéger les jeunes dans toutes leurs activités quotidienne
 
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p022-t213 pages=22 unite="(en millions d'euros)" -->
+<!-- tableau id=p022-t213 pages=22 -->
+- **Unité** : (en millions d'euros)
+
 | Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire Bénéficiaires 2025 : 3233249 Ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1992 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 quater F | 226 | 229 | 229 |
@@ -687,7 +689,7 @@ Pour rendre ce principe d’accessibilité effectif, l’Agence développe une s
 ### Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL)
 
 <!-- tableau id=p029-t460 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -734,7 +736,7 @@ Dans ce contexte, l’inscription d’une trajectoire ascendante pour cet indica
 ### Taux de satisfaction des jeunes au regard de la JDC
 
 <!-- tableau id=p030-t510 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -774,7 +776,7 @@ Les leviers d’action mis en œuvre concernent essentiellement l’indicateur d
 ### DPT-Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
 <!-- tableau id=p031-t393 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -813,7 +815,7 @@ Par JAMO, on entend des jeunes peu ou pas diplômés, des jeunes issus des quart
 ### Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS + France Jeunesse & Sport (AEFJS)
 
 <!-- tableau id=p032-t562 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -892,7 +894,7 @@ Enfin, l’indicateur 2.3 mesure l’effort en faveur des territoires prioritair
 ### Efforts en faveur de la mobilisation et de la diversification des pratiques culturelles des jeunes via le pass Culture
 
 <!-- tableau id=p035-t386 pages=35 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -912,7 +914,7 @@ L’indicateur de diversité des pratiques est le taux de bénéficiaires de la 
 ### Mesure de l'effort en faveur des territoires prioritaires (% des crédits)
 
 <!-- tableau id=p035-t680 pages=35 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -953,7 +955,7 @@ La mesure de cet indicateur pour l’année 2025 permet de relever un taux de 27
 ### DPT-Fréquentation des lieux subventionnés
 
 <!-- tableau id=p036-t505 pages=36 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1010,7 +1012,7 @@ Pour les arts visuels, la cible de fréquentation est revue à la hausse et pass
 ### DPT-Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p037-t525 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1072,7 +1074,7 @@ L’indicateur 4.1 mesure ainsi le taux de licence des jeunes de 14 à 20 ans.
 ### Pratique sportive des publics prioritaires
 
 <!-- tableau id=p039-t383 pages=39 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1176,7 +1178,7 @@ L’amélioration de l’inclusion scolaire des élèves en situation de handica
 ### Proportion d'élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p046-t242 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1228,7 +1230,7 @@ La cible fixée traduit le maintien de cette ambition, cohérente avec les effet
 ### Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p047-t242 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1265,7 +1267,7 @@ Les dispositions du décret n° 2024-228 du 16 mars 2024 relatif à l’accompag
 ### Scolarisation des élèves du 1er degré en situation de handicap
 
 <!-- tableau id=p048-t177 pages=48 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1339,10 +1341,8 @@ L’amélioration de l’inclusion scolaire des élèves en situation de handica
 
 ### INDICATEUR P141-325-14691
 
-### Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en 6e
-
 <!-- tableau id=p050-t518 pages=50 -->
-Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en 6e
+- **Titre** : Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en 6e
 
 | (du point de vue du citoyen) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,10 +1350,10 @@ Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamenta
 |  |  | Réalisation | Réalisation | (Cible) | (Cible) | (Cible) | (Cible) |
 | Précisions méthodologiques |  |  |  |  |  |  |  |
 
+- **Champ** : élèves de 6e des établissements de l’enseignement public dépendant du MEN en France métropolitaine + DROM (y/c Saint-Martin et Saint-Barthélemy pour l’académie de Guadeloupe). Les élèves concernés par l’évaluation sont scolarisés en classes de sixième générale, de Segpa (Section d’enseignement général ou professionnel adapté) ou spécifiques (UPE2A, EREA, ULIS).
+
 Source des données : MEN – DEPP
 <!-- /tableau -->
-
-Champ : élèves de 6e des établissements de l’enseignement public dépendant du MEN en France métropolitaine + DROM (y/c Saint-Martin et Saint-Barthélemy pour l’académie de Guadeloupe). Les élèves concernés par l’évaluation sont scolarisés en classes de sixième générale, de Segpa (Section d’enseignement général ou professionnel adapté) ou spécifiques (UPE2A, EREA, ULIS).
 
 Mode de calcul : Le score de fluence correspond au nombre de mots lus en 1 minute par les élèves. Trois groupes de maîtrise ont été déterminés selon les attendus de fin de CM2 :
 
@@ -1392,10 +1392,8 @@ Par ailleurs, la dynamique engagée est poursuivie, au travers notamment de la f
 
 ### INDICATEUR P139-359-10098
 
-### Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en 6e
-
 <!-- tableau id=p051-t509 pages=51 -->
-Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en 6e
+- **Titre** : Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en 6e
 
 | (du point de vue du citoyen) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1403,10 +1401,10 @@ Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamenta
 |  |  | Réalisation | Réalisation | (Cible) | (Cible) | (Cible) | (Cible) |
 | Précisions méthodologiques |  |  |  |  |  |  |  |
 
+- **Champ** : élèves de 6e des établissements privés sous contrat en France métropolitaine + DROM (y/c Saint-Martin et Saint-Barthélemy pour l’académie de Guadeloupe). Les élèves concernés par l’évaluation sont scolarisés en classes de sixième générale, de section d’enseignement général ou professionnel adapté (SEGPA) ou spécifiques (UPE2A, EREA, ULIS).
+
 Source des données : MENESR – DEPP
 <!-- /tableau -->
-
-Champ : élèves de 6e des établissements privés sous contrat en France métropolitaine + DROM (y/c Saint-Martin et Saint-Barthélemy pour l’académie de Guadeloupe). Les élèves concernés par l’évaluation sont scolarisés en classes de sixième générale, de section d’enseignement général ou professionnel adapté (SEGPA) ou spécifiques (UPE2A, EREA, ULIS).
 
 Mode de calcul : Le score de fluence correspond au nombre de mots lus en 1 minute par les élèves. Trois groupes de maîtrise ont été déterminés selon les attendus de fin de CM2 :
 
@@ -1433,10 +1431,8 @@ Au regard des dispositifs mis en œuvre dès la maternelle ainsi que de l’évo
 
 ### INDICATEUR P141-325-10095
 
-### Résultats des élèves aux épreuves écrites de français et de mathématiques au DNB
-
 <!-- tableau id=p052-t425 pages=52 -->
-Résultats des élèves aux épreuves écrites de français et de mathématiques au DNB
+- **Titre** : Résultats des élèves aux épreuves écrites de français et de mathématiques au DNB
 
 | (du point de vue du citoyen) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1471,10 +1467,8 @@ De plus, 800 « collèges en progrès », confrontés aux plus grandes difficult
 
 ### INDICATEUR P139-362-10099
 
-### Résultats des élèves aux épreuves écrites de français et de mathématiques au DNB
-
 <!-- tableau id=p053-t339 pages=53 -->
-Résultats des élèves aux épreuves écrites de français et de mathématiques au DNB
+- **Titre** : Résultats des élèves aux épreuves écrites de français et de mathématiques au DNB
 
 | (du point de vue du citoyen) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1482,10 +1476,10 @@ Résultats des élèves aux épreuves écrites de français et de mathématiques
 |  |  | Réalisation | Réalisation | (Cible) | (Cible) | (Cible) | (Cible) |
 | Précisions méthodologiques |  |  |  |  |  |  |  |
 
+- **Champ** : enseignement privé sous contrat, France métropolitaine + DROM hors Mayotte. Ne prend pas en compte les candidats sous statut individuel. Mode de calcul : Nombre de candidats présents au DNB avec une note supérieure ou égale à 10 en français ou en mathématiques divisé par le nombre total de candidats dans le champ.
+
 Source des données : MENESR – DEPP
 <!-- /tableau -->
-
-Champ  : enseignement privé sous contrat, France métropolitaine + DROM hors Mayotte. Ne prend pas en compte les candidats sous statut individuel. Mode de calcul  : Nombre de candidats présents au DNB avec une note supérieure ou égale à 10 en français ou en mathématiques divisé par le nombre total de candidats dans le champ.
 
 Les sous-indicateurs « pour information » donnent des indications sur le pourcentage d’élèves ayant une maîtrise satisfaisante de la compétence au regard de leur genre (fille ou garçon).
 
@@ -1517,7 +1511,7 @@ Une révision du mode de notation aux épreuves du brevet est intervenue en 2026
 ### Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p054-t359 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1561,7 +1555,7 @@ Ces cibles s’appuient sur une prise en compte renforcée des contextes locaux,
 ### Scolarisation des élèves du second degré en situation de handicap
 
 <!-- tableau id=p055-t255 pages=55 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1599,7 +1593,7 @@ Cet indicateur rend compte de la capacité du système éducatif à répondre au
 ### Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p056-t177 pages=56 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1664,7 +1658,7 @@ Ces politiques s’enrichissent d’outils mis à disposition des proviseurs dep
 ### Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p058-t423 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1715,7 +1709,7 @@ Le renforcement de la pédagogie de l’orientation doit conduire à une reprise
 ### Mesures de la réussite étudiante
 
 <!-- tableau id=p059-t647 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1787,7 +1781,7 @@ Pour le doctorat, l’objectif est d’améliorer les délais de soutenance selo
 ### DPT-Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
 <!-- tableau id=p061-t244 pages=61 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1983,7 +1977,7 @@ Sur un pas de temps plus long, les données d’insertion professionnelle à 18 
 ### Taux d’emploi après la sortie de formation selon le diplôme préparé
 
 <!-- tableau id=p070-t662 pages=70-71 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2028,7 +2022,7 @@ La création de bureaux des entreprises, les plans Avenir pro et Avenir pro + d�
 ### Taux d’emploi après la sortie de formation selon le diplôme préparé
 
 <!-- tableau id=p072-t251 pages=72 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | Unité | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2111,7 +2105,7 @@ Enfin, le développement de l’apprentissage dans les années à venir, qui con
 ### Taux d'insertion des diplômés
 
 <!-- tableau id=p075-t204 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2140,7 +2134,7 @@ Les formations de l’enseignement supérieur agronomique, vétérinaire et de p
 ### Taux d'insertion des diplômés dans les 6 mois suivant l'obtention du diplôme
 
 <!-- tableau id=p075-t605 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2165,7 +2159,7 @@ La cible des années 2027 à 2029 est fixée à 90 %, en recul par rapport aux v
 ### Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p076-t278 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2196,7 +2190,7 @@ La réévaluation des cibles intervenue dans le cadre du PLF 2027 tient compte d
 ### DPT-Insertion professionnelle des diplômés en formation initiale en N-1
 
 <!-- tableau id=p076-t734 pages=76-77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2272,7 +2266,7 @@ Le Gouvernement s’est également efforcé de mettre en place un système de fi
 ### Taux de présence en emploi 6 mois après la sortie des salariés ayant bénéficié d'un contrat d'apprentissage
 
 <!-- tableau id=p079-t489 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2313,7 +2307,7 @@ Des travaux sont également en cours pour élargir ces indicateurs à l’enseig
 ### Contrats d’apprentissage ayant débuté au cours de l’année considérée dans les secteurs privé et public
 
 <!-- tableau id=p080-t534 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2382,7 +2376,7 @@ En 2025, 62 535 jeunes de moins de 26 ans rencontrant des difficultés ont été
 ### Taux de présence en emploi durable 6 mois après la sortie des jeunes ayant bénéficié d’un contrat d’engagement jeune (CEJ)
 
 <!-- tableau id=p082-t619 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2422,7 +2416,7 @@ La cible 2027 est issue d’une concertation avec chacun des opérateurs : l’U
 ### Taux d’accès à l’emploi 6 mois après l’entrée en PACEA
 
 <!-- tableau id=p083-t567 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2457,7 +2451,7 @@ La cible fixée au titre de 2027 est issue d’une concertation avec l’Union n
 ### Taux de présence en emploi et en emploi durable 6 mois après la sortie d'un contrat aidé
 
 <!-- tableau id=p084-t342 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2505,7 +2499,7 @@ Toutefois, il est à noter que la réduction du nombre de contrats et le recentr
 ### Taux de présence en emploi et en emploi durable 6 mois après la sortie des structures d'insertion par l'activité économique
 
 <!-- tableau id=p085-t400 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2660,7 +2654,7 @@ Afin d’atteindre cet objectif, le MESRE a demandé aux recteurs d’académie 
 ### Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p094-t295 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2686,7 +2680,7 @@ Les aides directes permettent également de réduire la proportion d’étudiant
 ### DPT-Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p094-t737 pages=94-95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2753,7 +2747,7 @@ L’indicateur 13.1 permet de mesurer l’atteinte de l’objectif par le taux d
 ### Nombre de jeunes (hors investigation, TIG, réparations et stages) scolarisés, en situation d’emploi, inscrits dans un dispositif d’insertion hors PJJ, inscrits en UEAJ PJJ / nombre total de jeunes en fin de mesure
 
 <!-- tableau id=p097-t342 pages=97 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2817,7 +2811,7 @@ L’accompagnement des jeunes vers l’emploi durable constitue un enjeu majeur 
 ### Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p099-t191 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2869,7 +2863,7 @@ Le taux d’insertion global ayant une tendance baissière, le taux d’insertio
 ### Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p100-t426 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2984,7 +2978,7 @@ Le programme a contribué en 2025 au financement de la ligne d’écoute, d’ac
 ### Proportion d’élèves ayant bénéficié de visites médicales et de dépistage obligatoires
 
 <!-- tableau id=p108-t394 pages=108 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3022,7 +3016,7 @@ Dans ce cadre, le rythme de progression de l’indicateur doit être apprécié 
 ### Nombre moyen de consultations en SSE par étudiant inscrit à l'université
 
 <!-- tableau id=p109-t357 pages=109 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3103,7 +3097,7 @@ Le taux d’appels transmis aux conseils départementaux : Toute information pr�
 ### Taux d'absentéisme des élèves
 
 <!-- tableau id=p112-t386 pages=112 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3148,7 +3142,7 @@ Dans ce contexte, la cible retenue traduit la trajectoire d’amélioration glob
 ### Taux d'incidents graves pour 1 000 élèves
 
 <!-- tableau id=p113-t396 pages=113 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3251,7 +3245,7 @@ Les renforts en effectifs du réseau jeunesse, engagement et sports en 2024 ont 
 ### Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED)
 
 <!-- tableau id=p115-t230 pages=115 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3349,7 +3343,7 @@ Les moyens consacrés en 2026 correspondent ici aux crédits LFI 2026. Le dispos
 ### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p119-t501 pages=119 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3398,7 +3392,7 @@ Tous les crédits du programme participent à la politique en faveur de la jeune
 ### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p121-t190 pages=121 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3465,7 +3459,7 @@ Tous les crédits du programme participent à la politique en faveur de la jeune
 ### PROGRAMME P139 – Enseignement privé du premier et du second degrés
 
 <!-- tableau id=p123-t190 pages=123 -->
-Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3506,7 +3500,7 @@ La mise en œuvre du programme, placé sous la responsabilité de la directrice 
 ### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p124-t330 pages=124 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3555,7 +3549,7 @@ Dans le domaine de l’éducation artistique et culturelle, le pilotage territor
 ### PROGRAMME P214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports
 
 <!-- tableau id=p126-t204 pages=126 -->
-Mission : Enseignement scolaire Responsable du programme : Mélanie JODER, Secrétaire générale
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Mélanie JODER, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3620,7 +3614,7 @@ Les crédits de soutien (comprenant le titre 2 et le hors titre 2) sont représe
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p128-t190 pages=128 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3681,7 +3675,7 @@ Les chiffres du tableau correspondent à l’intégralité des crédits (T2 et H
 ### PROGRAMME P231 – Vie étudiante
 
 <!-- tableau id=p130-t190 pages=130 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l'enseignement supérieur et de l'insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l'enseignement supérieur et de l'insertion professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3726,7 +3720,7 @@ Le réseau des œuvres (CNOUS et CROUS) est l’opérateur du programme 231 et i
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p131-t369 pages=131 -->
-Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3787,7 +3781,7 @@ L’ensemble des crédits du programme 143 concourent à la politique en faveur 
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
 <!-- tableau id=p133-t327 pages=133 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3818,7 +3812,7 @@ L’évaluation des crédits consacrés à la politique transversale en faveur d
 ### PROGRAMME P192 – Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- tableau id=p134-t584 pages=134 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3869,7 +3863,7 @@ Méthode de calcul : GMT + ENSCI + Groupe ENSAE-ENSAI (anciennement GENES).
 ### PROGRAMME P102 – Accès et retour à l'emploi
 
 <!-- tableau id=p136-t265 pages=136 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3910,7 +3904,7 @@ Réseau des Écoles de la Deuxième Chance Structures d’insertion par l’acti
 ### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- tableau id=p137-t552 pages=137 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3945,7 +3939,7 @@ DREETS, DDETS, Réseau pour l’emploi (dont France Travail, Réseau des mission
 ### PROGRAMME P155 – Soutien des ministères sociaux
 
 <!-- tableau id=p139-t190 pages=139 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3986,7 +3980,7 @@ Utilisation des résultats de l’enquête activité « Enquête sur les Affecta
 ### PROGRAMME P304 – Inclusion sociale et protection des personnes
 
 <!-- tableau id=p140-t484 pages=140 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4056,10 +4050,8 @@ Le Programme 304 « Inclusion sociale et protection des personnes » porte les d
 
 Associations, collectivités territoriales, départements, métropoles, ARS, branche famille.
 
-#### PRECISIONS CONCERNANT LE MODE DE CALCUL ET D’EVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
-
 <!-- tableau id=p142-t549 pages=142-143 -->
-PRECISIONS CONCERNANT LE MODE DE CALCUL ET D’EVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
+- **Titre** : PRECISIONS CONCERNANT LE MODE DE CALCUL ET D’EVALUATION POUR RENDRE COMPTE DE LA CONTRIBUTION DU PROGRAMME
 
 | Programmes du DPT 2027 Crédits d’intervention › P304 – Inclusion sociale et | Action du programme › Action 11 – RSA | Exécution 2025 › AE (en €) | Exécution 2025 › CP (en €) | LFI 2026 › AE (en €) | LFI 2026 › CP (en €) | PLF 2027 › AE (en €) | PLF 2027 › CP (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4102,7 +4094,7 @@ PRECISIONS CONCERNANT LE MODE DE CALCUL ET D’EVALUATION POUR RENDRE COMPTE DE 
 ### PROGRAMME P137 – Égalité entre les femmes et les hommes
 
 <!-- tableau id=p144-t190 pages=144 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4141,7 +4133,7 @@ L’ensemble des dépenses d’intervention du P137 (titre 6) relevant des actio
 ### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
 <!-- tableau id=p145-t608 pages=145 -->
-Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4177,7 +4169,7 @@ Il n’est pas possible de distinguer au sein du programme 177 « Hébergement, 
 ### PROGRAMME P157 – Handicap et dépendance
 
 <!-- tableau id=p147-t190 pages=147 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4228,7 +4220,7 @@ Les partenariats sont multiples : Caisse nationale de solidarité pour l’auton
 ### PROGRAMME P109 – Aide à l'accès au logement
 
 <!-- tableau id=p148-t434 pages=148 -->
-Mission : Cohésion des territoires Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4272,7 +4264,7 @@ Bien que les actions relevant du programme 109 concourent à aider la jeunesse �
 ### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p150-t190 pages=150 -->
-Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4313,7 +4305,7 @@ Au niveau local, le pilotage relève des préfets de département qui s’appuie
 ### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p151-t457 pages=151 -->
-Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4426,7 +4418,7 @@ A titre d’illustration, les principales opérations engagées au cours de l’
 ### PROGRAMME P138 – Emploi outre-mer
 
 <!-- tableau id=p154-t643 pages=154 -->
-Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4507,7 +4499,7 @@ En LFI 2026, 1,9 M€ en AE=CP de crédits ont été ouverts au titre de ces mes
 ### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
 <!-- tableau id=p157-t438 pages=157 -->
-Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
+- **Titre** : Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4667,7 +4659,7 @@ L’Institut national de la santé et de la recherche médicale (Inserm) pilote 
 ### PROGRAMME P206 – Sécurité et qualité sanitaires de l'alimentation
 
 <!-- tableau id=p165-t190 pages=165 -->
-Mission : Agriculture et alimentation Responsable du programme : Marie-Christine LE GAL, Directrice générale de l'alimentation
+- **Titre** : Mission : Agriculture et alimentation Responsable du programme : Marie-Christine LE GAL, Directrice générale de l'alimentation
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4724,7 +4716,7 @@ Collectivités, CNFPT, Association pour l’éducation au goût des jeunes (ANEG
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p166-t567 pages=166 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4813,9 +4805,9 @@ Les crédits du programme 219 sont imputés sur les actions en faveur de la prom
 | › Union Nationale du Sport Scolaire | 780 000 € |
 | › Union sportive de l’enseignement du premier degré | 250 000 € |
 | Total FF scolaires/universitaires | 2 228 000 € |
-<!-- /tableau -->
 
-NB : ces crédits incluent l’accompagnement à la conduite des campagnes PSF (projets sportifs fédéraux) d’un montant forfaitaire de 0,03 M€ pour chacune de ces fédérations.
+- **Note** : ces crédits incluent l’accompagnement à la conduite des campagnes PSF (projets sportifs fédéraux) d’un montant forfaitaire de 0,03 M€ pour chacune de ces fédérations.
+<!-- /tableau -->
 
 En dehors des fédérations scolaires/universitaires, 33 fédérations ont intégré la thématique du sport à l’école dans leur contrat de développement 2025-2028 (49 actions au total) pour un total de 1,7 M€ :
 
@@ -4894,7 +4886,7 @@ L’appel à candidatures 2026 s’articule autour de quatre thématiques priori
 ### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p171-t610 pages=171 -->
-Mission : Culture Responsable du programme : Isabelle CHARDONNIER, Directrice générale de la démocratie culturelle, des enseignements et de la recherche
+- **Titre** : Mission : Culture Responsable du programme : Isabelle CHARDONNIER, Directrice générale de la démocratie culturelle, des enseignements et de la recherche
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5007,7 +4999,7 @@ Enfin, au sein de l’action 4, sont valorisés l’ensemble des crédits consac
 ### PROGRAMME P131 – Création
 
 <!-- tableau id=p176-t190 pages=176 -->
-Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
+- **Titre** : Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5060,7 +5052,7 @@ Compte tenu de l’amendement de début 2026 et des difficultés programmatiques
 ### PROGRAMME P175 – Patrimoines
 
 <!-- tableau id=p177-t562 pages=177 -->
-Mission : Culture Responsable du programme : Delphine Christophe, Directrice générale des patrimoines et de l'architecture
+- **Titre** : Mission : Culture Responsable du programme : Delphine Christophe, Directrice générale des patrimoines et de l'architecture
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5118,7 +5110,7 @@ Ratio R appliqué aux montants exécutés ou prévus en PLF en titre 6. Calcul R
 ### PROGRAMME P334 – Livre et industries culturelles
 
 <!-- tableau id=p179-t190 pages=179 -->
-Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
+- **Titre** : Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5155,7 +5147,7 @@ L’estimation pour l’exercice 2027 est indicative. Une programmation fine est
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p180-t278 pages=180 -->
-Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5188,7 +5180,7 @@ La totalité des crédits du programme 182 " Protection judiciaire de la jeuness
 ### PROGRAMME P207 – Sécurité et éducation routières
 
 <!-- tableau id=p182-t190 pages=182 -->
-Mission : Sécurités Responsable du programme : Estelle BALIT, Déléguée à la sécurité routière
+- **Titre** : Mission : Sécurités Responsable du programme : Estelle BALIT, Déléguée à la sécurité routière
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5245,7 +5237,7 @@ ACTION 1 : estimation des dépenses consacrées aux études portant sur les jeun
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p184-t203 pages=184 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5310,7 +5302,7 @@ Pour l’exécution 2025, les pourcentages ont été calculés à partir des ré
 ### PROGRAMME P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- tableau id=p186-t204 pages=186 -->
-Mission : Monde combattant, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
+- **Titre** : Mission : Monde combattant, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5462,7 +5454,7 @@ Les données relatives à l’exécution 2025 concernent les montants spécifiqu
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p191-t190 pages=191 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5589,7 +5581,7 @@ Au PLF 2027, les crédits budgétaires prévus s’élèvent à 28,9 M€ en AE 
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p194-t506 pages=194 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5651,7 +5643,7 @@ Par ailleurs, la gendarmerie est forte de sa réserve opérationnelle : en 2025,
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p197-t190 pages=197 -->
-Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5736,7 +5728,7 @@ Les moyens consacrés sont obtenus en multipliant le coût moyen ETP par le nomb
 ### PROGRAMME P151 – Français à l'étranger et affaires consulaires
 
 <!-- tableau id=p200-t190 pages=200 -->
-Mission : Action extérieure de l'État Responsable du programme : Pauline CARMONA, Directrice des Français à l’étranger et de l'administration consulaire (DFAE)
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Pauline CARMONA, Directrice des Français à l’étranger et de l'administration consulaire (DFAE)
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5776,7 +5768,7 @@ Moyens consacrés en 2026 (LFI 2026).
 ### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 
 <!-- tableau id=p201-t369 pages=201 -->
-Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5818,7 +5810,7 @@ Les politiques publiques en matière de jeunesse mises en œuvre par le MEAE son
 ### PROGRAMME P185 – Diplomatie culturelle et d'influence
 
 <!-- tableau id=p203-t190 pages=203 -->
-Mission : Action extérieure de l'État Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5890,7 +5882,7 @@ Pour le programme de bourses MEAE/Hauts-de-France : Région Hauts-de-France.
 ### PROGRAMME P203 – Infrastructures et services de transports
 
 <!-- tableau id=p205-t458 pages=205 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

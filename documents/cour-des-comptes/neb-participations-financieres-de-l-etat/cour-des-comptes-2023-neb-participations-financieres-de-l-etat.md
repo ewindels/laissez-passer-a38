@@ -226,10 +226,8 @@ P731 P732 Total mission
 
 Source : Cour des comptes
 
-###### Tableau n° 1 : évolution du solde comptable en 2023
-
 <!-- tableau id=p013-t428 pages=13 -->
-Tableau n° 1 :  évolution du solde comptable en 2023
+- **Titre** : Tableau n° 1 :  évolution du solde comptable en 2023
 
 |  | Exécution (M€) |
 | --- | --- |
@@ -238,9 +236,9 @@ Tableau n° 1 :  évolution du solde comptable en 2023
 | Solde budgétaire | - 2 359 |
 | Solde comptable d'entrée | 6 747 |
 | Solde comptable de sortie | 4 388 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données budgétaires
+- **Source** : Cour des comptes d’après Chorus et données budgétaires
+<!-- /tableau -->
 
 <!-- p. 15 -->
 
@@ -292,10 +290,8 @@ Source : APE, traitement Cour des comptes
 
 L’état A de la loi de finances initiale pour 2023 (LFI pour 2023) avait prévu 17,12 Md€ de recettes sur le CAS PFE, s’appuyant principalement sur des versements du budget général (12,89 Md€ soit 75 %) dont une part significative (4,08 Md€ soit 24 % des recettes totales) de reports de crédits du programme 367 - Financement des opérations patrimoniales en 2024 sur le compte d’affectation spéciale « Participations financières de l’État » de la mission Économie. Les recettes non budgétaires étaient prévues à 4,23 Md€, en forte hausse par rapport à 2022, sous l’effet essentiellement de la reprise de la dotation en numéraire du Fonds pour l’innovation et l’industrie (cf infra). Le solde comptable du CAS constaté à fin 2022, dont le report est de droit9, s’y ajoute.
 
-###### Tableau n° 2 : recettes prévues et exécutées du CAS PFE en 2023
-
 <!-- tableau id=p018-t320 pages=18 -->
-Tableau n° 2 :  recettes prévues et exécutées du CAS PFE en 2023
+- **Titre** : Tableau n° 2 :  recettes prévues et exécutées du CAS PFE en 2023
 
 | Opérations relevant du périmètre de l'APE | Prévision (M€) | Exécution (M€) |
 | --- | --- | --- |
@@ -334,9 +330,9 @@ UN FINANCEMENT MOINS DÉPENDANT DU BUDGET GÉNÉRAL MAIS TOUJOURS COMPLEXE ET PE
 | Opérations relevant du périmètre de l'APE | Prévision (M€) | Exécution (M€) |
 | --- | --- | --- |
 | TOTAL Recettes CAS PFE | 17 117 | 13 215 |
-<!-- /tableau -->
 
-Source : programme annuel de performance, APE, traitement Cour des comptes
+- **Source** : programme annuel de performance, APE, traitement Cour des comptes
+<!-- /tableau -->
 
 Les recettes en provenance du budget général ont toutefois connu une sous-exécution significative en 2023, avec 8,78 Md€ versés (soit un taux d’exécution de 68 %). À l’inverse de 2022, aucune ouverture complémentaire de crédits n’est intervenue en loi de finances rectificative. Si sur 2015-2020 la consommation des recettes budgétaires a été systématiquement supérieure à la programmation en loi de finances initiale, une sous-exécution massive avait été constatée en 2021, du fait de besoins liées aux opérations covid largement inférieurs aux prévisions initiales. En 2022, une sous-exécution importante avait aussi été constatée en prenant compte l’ensemble des crédits disponibles (LFI + LFR) en raison du décalage temporel de l’opération EDF (v. infra).
 
@@ -562,19 +558,17 @@ UN FINANCEMENT MOINS DÉPENDANT DU BUDGET GÉNÉRAL MAIS TOUJOURS COMPLEXE ET PE
 
 27
 
-###### Tableau n° 3 : prévision et exécution des retours des PIA et des fonds divers (en M€)
-
 <!-- tableau id=p027-t138 pages=27 -->
-Tableau n° 3 : prévision et exécution des retours des PIA et des fonds divers (en M€)
+- **Titre** : Tableau n° 3 : prévision et exécution des retours des PIA et des fonds divers (en M€)
 
 |  | Prévision 2023 | Exécution 2023 |
 | --- | --- | --- |
 | Total PIA | 160 | 190,7 |
 | Fonds divers (FFT3, FPCR 2000, FNA) | 40 | 8,7 |
 | Total PIA et fonds divers | 200 | 199,4 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Par comparaison, les retours financiers constatés en 2022 s’étaient élevés à 121 M€ contre une prévision initiale de 160 M€ et à 345 M€ pour une prévision initiale de 20 M€ en 2021. L’écart entre les montants prévus en LFI pour 2023 et l’exécution est donc plus faible qu’en 2022 et surtout 2021. Néanmoins, si le niveau des retours est en hausse par rapport à 2022 (+ 79 M€), il demeure encore nettement inférieur à celui de 2021.
 
@@ -618,9 +612,9 @@ UN FINANCEMENT MOINS DÉPENDANT DU BUDGET GÉNÉRAL MAIS TOUJOURS COMPLEXE ET PE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 6 345 | 6 956 | 6 880 | 6 797 | 5 830 | 5 180 |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 571 | 4 550 | 4 490 | 4 499 | 4 449 | 4 388 |
-<!-- /tableau -->
 
-Source : agence des participations de l’État, traitement Cour des comptes
+- **Source** : agence des participations de l’État, traitement Cour des comptes
+<!-- /tableau -->
 
 Au 31 décembre 2023, le solde du compte s’établit à 4 388 M€ dont 196,9 M€, issus d’abondements par le programme 358 et dédiés au financement d’opérations covid (cf infra). Au total, le solde du CAS est en recul de 2,36 Md€ sur l’année, soit une diminution de 35 %. Cette baisse est néanmoins à nuancer. D’une part, le solde demeure significativement supérieur à la moyenne 2017-2020 (2,54 Md€), ce qui témoigne de la persistance de marges importantes même en l’absence de recettes de cession. D’autre part, le solde particulièrement élevé fin 2022 s’expliquait par le report en 2023 de la fin de l’opération EDF.
 
@@ -644,9 +638,9 @@ Alors que le désendettement, porté par le programme 732, demeure alimenté qua
 | 2 924 |  |  | 2 455 |  |  |  |
 |  | 1 544 |  |  | 1 686 |  |  |
 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
-<!-- /tableau -->
 
-Source : RAP pour 2017-2022 et APE pour 2023, traitement Cour des comptes. Solde au 31 décembre.
+- **Source** : RAP pour 2017-2022 et APE pour 2023, traitement Cour des comptes. Solde au 31 décembre.
+<!-- /tableau -->
 
 <!-- p. 31 -->
 
@@ -725,10 +719,8 @@ Le principal volume concerne les programmes d’investissements d’avenir (PIA)
 
 La LFI pour 2023 prévoyait une dépense liée aux PIA d’un montant de 2 Md€ en AE et CP. En exécution, la quasi-totalité de ces dépenses ont été réalisées, avec 1 990 M€ versés au titre des PIA (soit un taux d’exécution de 99 %). Le seul écart, modeste, concerne l’action « Accélération de la croissance » du PIA 4 avec 440 M€ versés en AE et CP contre 450 M€ prévus en LFI.
 
-###### Tableau n° 4 : dépenses prévisionnelles et exécution des fonds relevant des PIA (en M€)
-
 <!-- tableau id=p034-t423 pages=34 -->
-Tableau n° 4 :  dépenses prévisionnelles et exécution des fonds relevant des PIA (en M€)
+- **Titre** : Tableau n° 4 :  dépenses prévisionnelles et exécution des fonds relevant des PIA (en M€)
 
 | Action | Montant prévu en LFI pour 2023 | Montant exécuté en 2023 | Écart |
 | --- | --- | --- | --- |
@@ -736,9 +728,9 @@ Tableau n° 4 :  dépenses prévisionnelles et exécution des fonds relevant des
 | Accélération de la croissance – PIA 4 et France 2030 | 450 | 440 | -10 |
 | Aides à l’innovation bottom up – PIA 4 et France 2030 | 1 500 | 1 500 |  |
 | Total | 2 000 | 1 990 | -10 |
-<!-- /tableau -->
 
-Source : SGPI et APE, retraitement Cour des comptes
+- **Source** : SGPI et APE, retraitement Cour des comptes
+<!-- /tableau -->
 
 Par ailleurs, la LFI pour 2023 prévoyait le financement par le CAS de fonds dans lesquels l’État investit au titre de diverses politiques sectorielles pour lesquelles l’APE apporte un appui aux ministères compétents. Il s’agit des véhicules suivants :
 
@@ -756,26 +748,22 @@ DES DÉPENSES AU TITRE DES OPÉRATIONS CONFIDENTIELLES SENSIBLEMENT INFÉRIEURES
 
 souscription à hauteur de 50 M€ a été autorisée en 2022, avec un premier appel de fonds en 2023 pour 10 M€.
 
-###### Tableau n° 5 : prévision et exécution des fonds sectoriels du CAS PFE en 2023 (en M€)
-
 <!-- tableau id=p035-t190 pages=35 -->
-Tableau n° 5 :  prévision et exécution des fonds sectoriels du CAS PFE en 2023 (en M€)
+- **Titre** : Tableau n° 5 :  prévision et exécution des fonds sectoriels du CAS PFE en 2023 (en M€)
 
 |  | Programme budgétaire de financement | LFI pour 2023 | Exécution 2023 | Écart |
 | --- | --- | --- | --- | --- |
 | Fonds innovation défense | 144 | 35 | 20 | -15 |
 | Definvest | 144 | 10 | 10 |  |
 | Total | - | 45 | 30 | -15 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Le CAS a également continué à financer en 2023 des fonds sectoriels à partir de reliquats du programme 358. La LFI pour 2023 prévoyait la poursuite du financement des prises de participation de l’État au Fonds Ace Aéro Partenaires, au Fonds France Nucléaire ainsi qu’au Fonds Avenir Automobile 2. Ces interventions, financées en recettes et en crédits par le report du solde comptable du CAS précédemment abondé par le programme 358, ne nécessitaient pas d’ouverture de crédits supplémentaire en dépenses. Les dépenses financées en 2023 par le solde du CAS au titre des fonds d’urgence ont été les suivantes :
 
-###### Tableau n° 6 : financement par le solde du CAS PFE des fonds d’urgence (en M€)
-
 <!-- tableau id=p035-t454 pages=35 -->
-Tableau n° 6 :  financement par le solde du CAS PFE des fonds d’urgence (en M€)
+- **Titre** : Tableau n° 6 :  financement par le solde du CAS PFE des fonds d’urgence (en M€)
 
 | Financements par le programme 358 | Prévision LFI pour 2023 | Exécution 2023 | En % |
 | --- | --- | --- | --- |
@@ -783,9 +771,9 @@ Tableau n° 6 :  financement par le solde du CAS PFE des fonds d’urgence (en M
 | Fonds Ace Aéro Partenaires (Tikehau Ace Capital) | 50 | 28 | 56 % |
 | Fonds Avenir Automobile n°2 (FAA 2) | 30 | 0 | 0 % |
 | Total | 120 | 38 | 31,6 % |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes
+- **Source** : APE, traitement Cour des comptes
+<!-- /tableau -->
 
 Le solde de crédits et de recette affectés à ces opérations s’élève à 196,9 M€ en 2024. Ce montant correspond, selon l’APE, aux dépenses globales restant à financer en 2024 et au-delà au titre de souscriptions déjà effectives ou à venir29. Le gel en début d’année de ces crédits positionnés sur le solde du CAS, comme le recommandait déjà la Cour dans son analyse de l’exécution en 2022, serait souhaitable. S’il est susceptible de complexifier le pilotage du CAS, le gel faciliterait le suivi de ces dépenses, qui, compte tenu d’une exécution inférieure aux prévisions, pourraient se poursuivre bien au-delà de 2023. Seuls 38 M€ sur les 120 M€ de crédits prévus en LFI pour 2023 ont été consommés et les dépenses cumulées ne représentent encore que 45 % des souscriptions prévues.
 
@@ -794,10 +782,8 @@ Le solde de crédits et de recette affectés à ces opérations s’élève à 1
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 7 : paiement des engagements du programme 358 (en M€)
-
 <!-- tableau id=p036-t138 pages=36 -->
-Tableau n° 7 :  paiement des engagements du programme 358 (en M€)
+- **Titre** : Tableau n° 7 :  paiement des engagements du programme 358 (en M€)
 
 |  | Déjà souscrit | Dépense | Reste à dépenser | Souscription attendue en 2024 et au-delà | Total à dépenser en 2024 et au-delà | Dépense en % de la souscription prévue |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -805,9 +791,9 @@ Tableau n° 7 :  paiement des engagements du programme 358 (en M€)
 | FFN | 50 | 20 | 30 | 50 | 80 | 20 % |
 | Fonds Ace Aéro | 150 | 106,6 | 43,4 | 0 | 43,4 | 71 % |
 | Montant total | 305 | 158,1 | 146,9 | 50 | 196,9 | 45 % |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes
+- **Source** : APE, traitement Cour des comptes
+<!-- /tableau -->
 
 À l’instar des recettes issues des fonds PIA gérés par des opérateurs, les dépenses à destination de véhicules financiers peuvent connaitre des écarts en gestion, mais qui restent modérés à l’échelle du CAS PFE. En revanche, le CAS étant géré en AE=CP, les crédits des programmes budgétaires concernés peuvent être soit envoyés sur le CAS PFE au moment de la souscription des fonds, et y rester à travers le solde comptable pour être dépensés au fur et à mesure des appels de fonds, soit faire l’objet d’abondement au CAS PFE uniquement lors des appels de fonds alors même que l’engagement juridique de souscription par l’État justifierait que les montants soient déjà versés au CAS. Cette solution, qui se substitue à une gestion plus proche des engagements réels en AE≠CP nécessite un suivi fin du solde du CAS.
 
@@ -838,10 +824,8 @@ Unique véhicule financier des opérations patrimoniales, le CAS PFE retrace ég
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 8 : opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
-
 <!-- tableau id=p038-t138 pages=38 -->
-Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
+- **Titre** : Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
 
 |  | Opérations | Prévision | Exécution |
 | --- | --- | --- | --- |
@@ -851,9 +835,9 @@ Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement
 | Banque africaine de développement | Libération de capital | 28,1 | 28,1 |
 | Banque ouest africaine de développement | Libérations de capital | 7,5 | 7,5 |
 | Total |  | 294,8 | 286,4 |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes
+- **Source** : APE, traitement Cour des comptes
+<!-- /tableau -->
 
 Comme en 2021 et en 202233, le CAS a financé le renforcement en fonds propres de l’Agence française de développement (AFD). Des opérations similaires étaient déjà intervenues entre 2015 et 2017. Ces dépenses (150 M€ en 2023) appellent plusieurs observations. Elles visent à répondre au durcissement en juin 2021 du cadre prudentiel européen appliqué à l’AFD34. Les ressources à conditions spéciales (RCS), des prêts aux conditions très préférentielles octroyés par l’État à l’agence, sont désormais exclues des fonds propres pris en compte pour le calcul des ratios de risques. En conséquence, des dotations en fonds propres versées à l’AFD via le CAS viennent remplacer dans le bilan de l’agence les RCS qui font l’objet d’un remboursement anticipé sur le programme 853 - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers. Ces dotations sont financées en recettes par un versement sur le CAS à due concurrence du programme 365, créé à cet effet. Outre leur complexité, et malgré leur nature patrimoniale, l’utilisation du CAS pour ces opérations, neutres pour le budget de l’État, interroge. Ces dotations, dont le montant cumulé depuis 2021 est de 1,76 Md€, ne visent pas un retour sur investissement pour l’État mais une restructuration du bilan de l’AFD à des fins de mise en conformité réglementaire. Une nouvelle dotation de 150 M€ est prévue pour 2024.
 
@@ -873,10 +857,8 @@ DES DÉPENSES AU TITRE DES OPÉRATIONS CONFIDENTIELLES SENSIBLEMENT INFÉRIEURES
 
 Pour l’année 2023, un nombre record d’opérations confidentielles a fait l’objet d’une sollicitation de recettes de la part de l’APE. Au sein du programme annuel de performance annexé au PLF pour 2023, la justification au premier euro faisait état de 7,9 Md€ d’opérations confidentielles sur les 8 Md€ de dépenses envisagées. En se limitant au seul périmètre APE, ce sont ainsi 98 % d’opérations dites confidentielles qui composaient la prévision de dépenses du CAS.
 
-###### Tableau n° 9 : part des opérations confidentielles dans les crédits du CAS PFE au PLF
-
 <!-- tableau id=p039-t325 pages=39 -->
-Tableau n° 9 :  part des opérations confidentielles dans les crédits du CAS PFE au PLF
+- **Titre** : Tableau n° 9 :  part des opérations confidentielles dans les crédits du CAS PFE au PLF
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -884,9 +866,9 @@ Tableau n° 9 :  part des opérations confidentielles dans les crédits du CAS P
 | Prévision d’opérations du champ APE | 0 | 381,2 | 1 796 | 8 036 | 1 877 |
 | dont opérations confidentielles | 0 | 210 | 1 311 | 7 860 | 1 828 |
 | % d’opérations confidentielles | 0 | 55,1 % | 73 % | 97,8 % | 97,4 % |
-<!-- /tableau -->
 
-Source : programmes annuels de performance, traitement Cour des comptes
+- **Source** : programmes annuels de performance, traitement Cour des comptes
+<!-- /tableau -->
 
 S’il est normal que l’APE ne puisse ni connaître ni annoncer la totalité des opérations à venir pour une année dès l’automne précédent dans le PLF, le caractère confidentiel des opérations est en revanche injustifié lorsqu’il se rattache à des engagements antérieurs à la rédaction du programme annuel de performance. Cela a été notamment le cas de plusieurs opérations menées en 2023, connues de l’APE lors de la rédaction du PAP à l’été 2022.
 
@@ -919,18 +901,16 @@ DES DÉPENSES AU TITRE DES OPÉRATIONS CONFIDENTIELLES SENSIBLEMENT INFÉRIEURES
 
 transactions financières de 7,5 M€. À la clôture provisoire de l’opération publique d’achat simplifiée le 7 février 2023, le concert détenait désormais 3 502 millions d’actions et 215,3 millions d’Océanes, pour un coût estimé à 4,97 Md€ pour l’acquisition de titres et de plus de 8 M€ de taxe. Une fois rendu le jugement de la Cour d’appel de Paris rejetant les demandes formulées par les requérants, l’État a décidé de rouvrir l’OPAS entre le 4 et le 17 mai et détenait alors 97,69 % du capital. Le 23 mai, l’État a demandé à l’AMF la mise en œuvre du retrait obligatoire. Constatant que les conditions en étaient réunies, la procédure de retrait obligatoire a été mise en œuvre le 8 juin37 . La sortie de cote est alors effective et EDF n’a plus que l’État pour actionnaire unique.
 
-###### Tableau n° 10 : coût de la renationalisation d’EDF en 2022 et 2023, hors taxe sur les transactions financières et frais divers
-
 <!-- tableau id=p041-t296 pages=41 -->
-Tableau n° 10 : coût de la renationalisation d’EDF en 2022 et 2023, hors taxe sur les transactions financières et frais divers
+- **Titre** : Tableau n° 10 : coût de la renationalisation d’EDF en 2022 et 2023, hors taxe sur les transactions financières et frais divers
 
 | Actions (12 €) | Offre publique › 472 539 659 (5 670 M€) | Réouverture › 70 263 390 (843 M€) | Retrait obligatoire › 91 454 896 (1 097 M€) | EPIC Bpifrance › 27 870 994 (208 M€)* | Total › 662 128 939 (7 820 M€) |
 | --- | --- | --- | --- | --- | --- |
 | Océanes (15,52 €) | 130 784 645 (2 030 M€) | 44 898 (0,7 M€) | 35 400 (0,5 M€) | - | 130 864 943 (2 031 M€) |
 | › Total | 7 700 M€ | 844 M€ | 1 098 M€ | 209 M€ | 9 851 M€ |
-<!-- /tableau -->
 
-Source : Chorus, traitement Cour des comptes. Note : les deux rachats d’actions de l’État à l’EPIC Bpifrance intervenues en 2022 et 2023 sont réalisées à un prix de 7,54 € par action en 2022 et 7,44 € par action en 2023.
+- **Source** : Chorus, traitement Cour des comptes. Note : les deux rachats d’actions de l’État à l’EPIC Bpifrance intervenues en 2022 et 2023 sont réalisées à un prix de 7,54 € par action en 2022 et 7,44 € par action en 2023.
+<!-- /tableau -->
 
 Au total, la renationalisation d’EDF a ainsi coûté à l’État près de 9,9 Md€ : 8 544 M€ ont été destinés à l’achat des actions et Océanes à travers l’offre publique d’achat, 1 098 M€ à l’occasion de l’acquisition des actions lors du retrait obligatoire, et 209 M€ pour obtenir les actions détenues par Bpifrance. Le montant désengagé le 30 décembre 2022 (5,21 Md€) a été presque suffisant pour réaliser en 2023 la finalisation de l’opération, hors deuxième rachat des actions détenues par Bpifrance.
 
@@ -978,10 +958,8 @@ Le CAS PFE prévoyait dans la documentation budgétaire pour 2023 quatre opérat
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 11 : opérations du périmètre APE (en M€)
-
 <!-- tableau id=p044-t138 pages=44 -->
-Tableau n° 11 : opérations du périmètre APE (en M€)
+- **Titre** : Tableau n° 11 : opérations du périmètre APE (en M€)
 
 |  | Opérations | Prévision | Exécution |
 | --- | --- | --- | --- |
@@ -995,9 +973,9 @@ Tableau n° 11 : opérations du périmètre APE (en M€)
 | Echo 1 | Achat d'une action Exxelia International | 0 | 0* |
 | Orano SA | Compléments de prix | 126 | - |
 | Total |  | 440 | 264,4 |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes. Note : l’action Exxelia International (3,51 €) est arrondie à zéro.
+- **Source** : APE, traitement Cour des comptes. Note : l’action Exxelia International (3,51 €) est arrondie à zéro.
+<!-- /tableau -->
 
 Annoncé dans la documentation budgétaire, le versement des compléments de prix pour l’acquisition des titres Orano ne s’est pas matérialisé en 2023. L’État a acquis depuis 2020 des titres ORANO SA auprès d’Areva SA, de Natixis ainsi que de la Caisse des dépôts et consignations pour un total de 2 421 M€ : comme indiqué dans la précédente note d’exécution budgétaire, ces opérations ne répondaient pas à un besoin spécifique à la société Orano SA, mais un moyen pour l’État de fournir un financement à la société Areva SA alors que les prêteurs d’Areva ne souhaitaient plus financer les engagements contentieux avec EDF et la société d’énergie finlandaise TVO. Toutefois, ces 2 421 M€ étaient accompagnés de différents compléments de prix qui n’ont jamais été versés ni apurés, laissant ces derniers comme une potentielle dépense du CAS PFE. Or, 91,6 M€ de ces compléments de prix ont une date limite de versement au 30 septembre 2024 mais ne sont pas inscrits en dépenses dans le PAP pour 2024 : sauf à considérer que les vendeurs renoncent à ces versements, il convient de rétablir dans la documentation budgétaire cette information pour l’avenir.
 
@@ -1019,10 +997,8 @@ L’article 125 de la loi de finances pour 2003 dispose que la Caisse de la dett
 
 À l’origine, ce programme 732 avait pour objectif, à partir d’une valorisation efficace des participations financières de l’État et de l’apport financier résultants de cessions, de contribuer au désendettement de l’État et de ses établissements publics. Ceci a été constaté lors des exercices précédents, lorsque des montants ont été affectés aux opérations de désendettement43. En 2022 et 2023, la logique est toute différente puisque les dotations à la CDP ont été financées intégralement par le budget général, et non par les ressources propres du CAS.
 
-###### Tableau n° 12 : couverture des opérations de désendettement par des produits de cessions (en M€)
-
 <!-- tableau id=p045-t471 pages=45 -->
-Tableau n° 12 : couverture des opérations de désendettement par des produits de cessions (en M€)
+- **Titre** : Tableau n° 12 : couverture des opérations de désendettement par des produits de cessions (en M€)
 
 |  | 2007 | 2008 | 2014 | 2015 | 2017 | 2018 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1032,9 +1008,9 @@ Tableau n° 12 : couverture des opérations de désendettement par des produits 
 | Désendettement ramené aux produits de cessions | 45,6 % | 6,8 % | 80,8 % | 30,3 % | 1,6 % | 5,8 % | - | 155,8 % |
 | Cumul désendettement | 3 526 | 3 667 | 5 167 | 5 967 | 6 067 | 6 167 | 8 052 | 14 640 |
 | Dont État | 100 | 100 | 1 600 | 2 400 | 2 400 | 2 400 | 4 285 | 10 871 |
-<!-- /tableau -->
 
-Source : rapports annuels de performance, APE, traitement Cour des comptes
+- **Source** : rapports annuels de performance, APE, traitement Cour des comptes
+<!-- /tableau -->
 
 [^42]: 42 En comptabilisant les montants exécutés, le versement de 6 588 M€ représente ainsi 45 % de l’exécution de ce programme depuis 2006 et la création du CAS. Cette part atteint 57,9 % en y ajoutant le versement de 1 885 M€ de 2022. 43 En 2007, l’ERAP a fait l’objet d’une opération de désendettement à hauteur de 3 386 M€ ainsi que Charbonnage de France pour 40 M€. En 2008, seul l’ERAP a fait l’objet d’une opération de désendettement par dotation. Enfin, en 2017 et 2018, le désendettement à hauteur de 200 M€ a fait l’objet d’une dotation au CEA depuis le programme 732.
 
@@ -1345,10 +1321,8 @@ ANNEXES
 
 59
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p059-t161 pages=59 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

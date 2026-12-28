@@ -144,10 +144,9 @@ La structure des programmes n’a évolué qu’à la marge dans le PLF 2011 : u
 
 Le tableau ci-dessous offre une vue synthétique des moyens alloués à la mission Enseignement scolaire. :
 
-##### Plafonds de crédits et d’emplois de la MIES pour 2011
-
-<!-- tableau id=p012-t301 pages=12 unite="(En Md€)" -->
-Plafonds de crédits et d’emplois de la MIES pour 2011
+<!-- tableau id=p012-t301 pages=12 -->
+- **Titre** : Plafonds de crédits et d’emplois de la MIES pour 2011
+- **Unité** : (En Md€)
 
 |  | Montant des crédits (CP) | Dont titre 2 | Effectifs (en ETPT) |
 | --- | --- | --- | --- |
@@ -159,9 +158,9 @@ Plafonds de crédits et d’emplois de la MIES pour 2011
 | s/total ministère de l'éducation nationale | 60,50 | 56,71 | 968 184 |
 | 143 - Enseignement technique agricole | 1,29 | 0,82 | 14 876 |
 | Total mission | 61,79 | 57,53 | 983 060 |
-<!-- /tableau -->
 
-Source : LFI et PAP 2011
+- **Source** : LFI et PAP 2011
+<!-- /tableau -->
 
 Ce tableau montre le déséquilibre entre les programmes relevant du ministère de l’éducation nationale qui concentrent 98 % des crédits et des effectifs et l’unique programme relevant du ministère de l’agriculture. Le schéma ci-dessous donne une vue synoptique des responsables de programmes et des montants en jeu.
 
@@ -282,10 +281,9 @@ Recommandation n°3 : Organiser à moyen terme, comme cela est fait pour l'ensei
 
 ### CREDITS DE LA MISSION EN 2011
 
-##### Exécution budgétaire en AE/CP
-
-<!-- tableau id=p017-t567 pages=17 unite="(En euros)" -->
-Exécution budgétaire en AE/CP
+<!-- tableau id=p017-t567 pages=17 -->
+- **Titre** : Exécution budgétaire en AE/CP
+- **Unité** : (En euros)
 
 | Programmes | + | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -311,18 +309,17 @@ Exécution budgétaire en AE/CP
 | n°214 | Soutien | 2 076 578 640 | 2 095 378 861 | 2 093 572 722 |
 | n°143 | Enseignement agricole | 1 290 980 179 | 1 286 495 014 | 1 285 576 624 |
 | MIES |  | 61 794 432 593 | 61 712 230 400 | 61 694 775 199 |
-<!-- /tableau -->
 
-Source : LFI 2011, PAP 2012, RAP 2011
+- **Source** : LFI 2011, PAP 2012, RAP 2011
+<!-- /tableau -->
 
 Les mouvements de crédits en cours de gestion 2011 ont modifié à la marge les crédits ouverts en LFI : les autorisations d’engagement ont été abondées de 72,90 M€ (soit une hausse de 0,12 %) tandis que les crédits de paiement ont été réduits de 77,89 M€ (soit une baisse de 0,13 %). Le programme 143 a bénéficié à hauteur de 57,1 M€ des reports d’AE en raison de problèmes de comptabilisation des engagements sur les sous-actions gérées en année scolaire, et non en année budgétaire.
 
 Alors que la gestion 2010 avait nécessité l’ouverture de crédits de titre 2 par voie de décret d’avance pour un montant de 378 M€, en 2011, les dépenses nettes en AE comme en CP ont été inférieures aux crédits ouverts en LFI.
 
-##### Evolution des dépenses en AE/CP
-
-<!-- tableau id=p018-t509 pages=18 unite="(En Euros)" -->
-Evolution des dépenses en AE/CP
+<!-- tableau id=p018-t509 pages=18 -->
+- **Titre** : Evolution des dépenses en AE/CP
+- **Unité** : (En Euros)
 
 | Programmes | + | Autorisations d'engagement (AE) en M€ › Exécution 2010 | Autorisations d'engagement (AE) en M€ › Exécution 2011 | Autorisations d'engagement (AE) en M€ › Evolution |
 | --- | --- | --- | --- | --- |
@@ -348,9 +345,9 @@ Evolution des dépenses en AE/CP
 | n°214 | Soutien | 2 121 139 274 | 2 093 572 722 | -1,30 % |
 | n°143 | Enseignement agricole | 1 270 601 840 | 1 285 576 624 | 1,18 % |
 | Total |  | 61 111 387 899 | 61 694 775 199 | 0,95 % |
-<!-- /tableau -->
 
-Source : RAP 2010 et RAP 2011
+- **Source** : RAP 2010 et RAP 2011
+<!-- /tableau -->
 
 La hausse des dépenses sur le programme 230-Vie de l’élève est portée par la progression des dépenses d’intervention. La hausse des engagements sur le programme 143-Enseignement technique agricole est liée aux problèmes de comptabilisation des engagements évoqués ci-dessus.
 
@@ -452,10 +449,8 @@ L’analyse des dépenses de 2011 est réalisée infra.
 
 <!-- p. 24 -->
 
-##### Crédits ouverts (AE et CP) et consommation de crédits par programme
-
 <!-- tableau id=p024-t160 pages=24 -->
-Crédits ouverts (AE et CP) et consommation de crédits par programme
+- **Titre** : Crédits ouverts (AE et CP) et consommation de crédits par programme
 
 | AE en € › Progr amme | LFI › Total | LFI › Dont titre 2 | Reports › Total | Reports › Dont titre 2 | LFR › Total | LFR › Dont titre 2 | Mouvements administratifs en gestion (transferts, virements, annulations) › Total | Mouvements administratifs en gestion (transferts, virements, annulations) › Dont titre 2 | Fonds de concours et attributions de produits › Total | Fonds de concours et attributions de produits › Dont titre 2 | Fongibilité asymétrique › Titre 2 | Crédits ouverts › Total | Crédits ouverts › Dont titre 2 | Exécution (y/c fonds de concours) › Total | Exécution (y/c fonds de concours) › Dont titre 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -649,10 +644,8 @@ La réserve de précaution a été complétée par un gel de crédits au titre d
 
 <!-- p. 34 -->
 
-##### Mise en réserve des crédits pour 2011
-
 <!-- tableau id=p034-t166 pages=34 -->
-Mise en réserve des crédits pour 2011
+- **Titre** : Mise en réserve des crédits pour 2011
 
 |  | AE (en €) › Programme | Crédits | Titre 2 › Mise en réserve | Annulations | Autres titres › Mise en Crédits réserve | Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -670,9 +663,9 @@ Mise en réserve des crédits pour 2011
 |  | Enseignement privé | 6 339 469 799 | 31 677 349 | -31 677 349 | 746 732 830 9 090 105 | 4 058 252 |
 | › n°214 | Soutien | 1 343 465 021 | 6 717 325 | -6 717 325 | 733 113 619 31 779 116 | 3 832 949 |
 |  | Total | 56 708 733 642 | 283 293 668 | -283 293 668 | 3 794 718 772 92 308 751 | 14 214 378 |
-<!-- /tableau -->
 
-Source : LFI 2011 et tableau MENJVA
+- **Source** : LFI 2011 et tableau MENJVA
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: 35 -->
@@ -708,10 +701,9 @@ Les mouvements de fongibilité effectués sur les programmes 140 et 139, au titr
 
 En revanche, les mesures de fongibilité observées depuis plusieurs années (20 M€ et 2,28 M€ sur le programme 230 et 23,4 M€ sur le programme 143 en 2011) et destinées à la rémunération des contrats aidés et des auxiliaires de vie scolaire, ne se justifient pas, comme on l’a vu supra.
 
-##### Principaux mouvements de fongibilité asymétrique réalisés en 2011
-
-<!-- tableau id=p036-t363 pages=36 unite="(En euros)" -->
-Principaux mouvements de fongibilité asymétrique réalisés en 2011
+<!-- tableau id=p036-t363 pages=36 -->
+- **Titre** : Principaux mouvements de fongibilité asymétrique réalisés en 2011
+- **Unité** : (En euros)
 
 | Programme | Programme › 1er degré | Montant | Motif › Transfert vers les collectivités territoriales en application |
 | --- | --- | --- | --- |
@@ -724,9 +716,9 @@ Principaux mouvements de fongibilité asymétrique réalisés en 2011
 | n°214 | Soutien | 2 000 000 | Abondement des frais de déplacement (accord interministériel du 9 novembre 2011). |
 |  | Enseignement |  | Transfert au titre de l'article L. 813-40 du code rural |
 | n°143 | agricole | 23 400 000 | (article 44 du décret n° 88-922 du décret du 14 septembre 1988) qui autorise dans la limite de 15 % le paiement d’heures d’enseignement des classes sous contrat. |
-<!-- /tableau -->
 
-Source : MENJVA, MAAPRAT
+- **Source** : MENJVA, MAAPRAT
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: 37 -->
@@ -735,10 +727,8 @@ Source : MENJVA, MAAPRAT
 
 #### 1 - Le plafond d’emplois
 
-##### Construction du plafond d’emplois 2011
-
 <!-- tableau id=p037-t243 pages=37 -->
-Construction du plafond d’emplois 2011
+- **Titre** : Construction du plafond d’emplois 2011
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -749,9 +739,9 @@ Construction du plafond d’emplois 2011
 | Schéma d’emplois | -2 989 | -1 667 | 0 | -544 | -143 | -68 | -5 411 |
 | Extension 2011des mesures 2010 | -4 506 | -4 377 | -224 | -933 | -387 | -149 | -10 576 |
 | Total | 326 271 | 451 706 | 33 860 | 132 205 | 24 142 | 14 876 | 983 060 |
-<!-- /tableau -->
 
-Source : PAP 2011
+- **Source** : PAP 2011
+<!-- /tableau -->
 
 Les incertitudes sur le plafond d’emplois ont fait l’objet de recommandations de la Cour maintes fois réitérées et ont alerté le Sénat qui observe dans son rapport sur le PLF 2011 que « les « corrections techniques » apportées au plafond d’emplois du MEN représentent 2 % du plafond d’emplois 2010. De tels ordres de grandeur ne peuvent que laisser sceptique sur le pilotage du plafond d’emplois du premier employeur de l’Etat. Si l’on admet que les corrections opérées en 2011 relèvent bel et bien, dans leur totalité, d’un effort de sincérité budgétaire, elles invalident rétrospectivement les plafonds soumis au vote du Parlement au cours des dernières années, compromettent la crédibilité des précédents schémas d’emplois et rendent impossible une réelle appréciation objective de l’effort du ministère en matière de réduction de ses effectifs ».
 
@@ -788,10 +778,9 @@ Ces différents ajustements ont eu pour effet de mettre un terme aux déphasages
 
 Pour pouvoir mesurer l’évolution du plafond d’emplois entre 2010 et 2011, il est donc nécessaire de raisonner à périmètre constant. Le tableau ci-dessous reconstitue le plafond 2011 en neutralisant les effets des corrections :
 
-##### Construction du plafond d’emplois 2011
-
-<!-- tableau id=p038-t574 pages=38 unite="(En ETPT)" -->
-Construction du plafond d’emplois 2011
+<!-- tableau id=p038-t574 pages=38 -->
+- **Titre** : Construction du plafond d’emplois 2011
+- **Unité** : (En ETPT)
 
 |  |  |
 | --- | --- |
@@ -817,10 +806,9 @@ En ce qui concerne les programmes du ministère chargé de l’éducation la ré
 
 Le taux de non remplacement d’un départ en retraite sur deux a été respecté pour les cinq programmes du MENJVA. Il a été appliqué de manière allégée au programme 143 en 2010, 50 ETPT lui ayant été transférés des autres programmes de la MIES lors de la discussion du projet de loi de finances 2010. Sur 2011 le schéma d’emplois du programme 143 a été pratiquement respecté (-138 au lieu de -145).
 
-##### Schéma d’emplois prévu et réalisé en 2011
-
-<!-- tableau id=p039-t439 pages=39 unite="(En ETP)" -->
-Schéma d’emplois prévu et réalisé en 2011
+<!-- tableau id=p039-t439 pages=39 -->
+- **Titre** : Schéma d’emplois prévu et réalisé en 2011
+- **Unité** : (En ETP)
 
 | LFI | Entrées prévues | Sorties prévues | Dont départs en retraite | Schéma d'emplois prévu |
 | --- | --- | --- | --- | --- |
@@ -855,9 +843,9 @@ Schéma d’emplois prévu et réalisé en 2011
 | 139 - 1er & 2nd degrés privés | 507 | 290 | 290 | -217 |
 | 214 - soutien | 210 | 145 | 185 | -65 |
 | Total | -316 | 495 | 1 149 | 811 |
-<!-- /tableau -->
 
-Source : PAP 2012 et données d’exécution du ministère
+- **Source** : PAP 2012 et données d’exécution du ministère
+<!-- /tableau -->
 
 #### 3 - Le respect du plafond d’emplois
 
@@ -879,9 +867,9 @@ De même, l’exécution des cinq programmes relevant du MENJVA fait apparaître
 | 214 - soutien | 24 139 | -1 | 24 138 | 23 836 | -302 |
 | 143 - enseignement agricole | 14 876 |  | 14 876 | 14 750 | -126 |
 | S/total MEN | 983 057 | 21 | 983 078 | 973 729 | -9 349 |
-<!-- /tableau -->
 
-Source : PAP 2011 et réponse du MEN
+- **Source** : PAP 2011 et réponse du MEN
+<!-- /tableau -->
 
 En première analyse, le ministère explique cette sous-consommation par :
 
@@ -910,10 +898,8 @@ nationale
 
 Les six programmes de la MIES comportent en 2011 un total de 23 objectifs auxquels sont associés 92 indicateurs33.
 
-##### Objectifs et indicateurs des programmes de la MIES
-
 <!-- tableau id=p041-t541 pages=41-42 -->
-Objectifs et indicateurs des programmes de la MIES
+- **Titre** : Objectifs et indicateurs des programmes de la MIES
 
 | Programme | Nombre d’object ifs | Nombre d’indica teurs PAP 2010 | Nombre d’indicateurs PAP 2011 | % indicateurs renseignés en 2010 | % indicateurs renseignés en 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -961,10 +947,8 @@ Néanmoins certaines difficultés subsistent.
 
 Ainsi les cibles de certains objectifs ont été baissées entre 2009 et 2011, l’écart avec les résultats constatés paraissant de ce fait moindre (proportion d’élèves maîtrisant en fin d’école primaire les compétences de base en français – de 95 à 93,5 %- ; taux d’accès au brevet –de 84 à 81 %- ; taux d’accès à un bac général ou technologique des élèves de seconde GT). Il en va de même pour l’indicateur « nombre d’académies bénéficiant d’une dotation globale équilibrée » du programme 230, dont la cible a constamment diminué jusqu’au PAP 2012.
 
-##### Evolution de la cible de l’indicateur relatif aux académies
-
 <!-- tableau id=p043-t545 pages=43 -->
-Evolution de la cible de l’indicateur relatif aux académies
+- **Titre** : Evolution de la cible de l’indicateur relatif aux académies
 
 |  |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -976,9 +960,9 @@ Evolution de la cible de l’indicateur relatif aux académies
 | + | prévision PAP 2011 |  |  |  |  |  | 20 |  | cible 21 |
 | + | prévision PAP 2012 |  |  |  |  |  |  | 20 | cible 21 |
 | + | réalisation | 17 | 18 | 18 | 18 | 17 | nc |  |  |
-<!-- /tableau -->
 
-sources : PAP 2006 à 2012
+- **Source** : PAP 2006 à 2012
+<!-- /tableau -->
 
 De même, certains indicateurs ne prennent en compte qu’une part limitée de la réalité qu’ils décrivent : ainsi pour le programme 141-Enseignement scolaire public du second degré l’indicateur relatif au taux de remplacement ne reflète que les suppléances et remplacements réalisés après une durée de carence de 15 jours, les absences de moins de quinze jours devant normalement être prises en charge au sein de l’établissement scolaire par des enseignants volontaires. Or ces absences 36 Objectif 3 : contribuer à l’amélioration de la qualité de vie des élèves en général et des élèves à besoins éducatifs particuliers.
 
@@ -1070,10 +1054,8 @@ Les plafonds retenus dans le cadre de la LPFP ont fait l’objet de différents 
 
 Le plafond fixé pour l’exercice 2011 a été revu à la baisse dans le cadre de la loi de programmation des finances publiques pour les années 2011 à 201441, passant de 62,81 Md€ à 61,91 Md€ en AE et de 62,78 M€ à 61,80 Md€ en CP.
 
-##### Ecart entre exécution et budget triennal 2009-2011
-
 <!-- tableau id=p047-t595 pages=47-48 -->
-Ecart entre exécution et budget triennal 2009-2011
+- **Titre** : Ecart entre exécution et budget triennal 2009-2011
 
 | Mission "Enseignement scolaire" › En Md€ | Autorisations d'engagement (AE) › 2009 | Autorisations d'engagement (AE) › 2010 | Autorisations d'engagement (AE) › 2011 |
 | --- | --- | --- | --- |
@@ -1103,9 +1085,9 @@ Ecart entre exécution et budget triennal 2009-2011
 | Ecart cumulé 2009-2011 entre crédits ouverts et plafonds du triennal (3)=(2)-(1) |  |  | -1,30 |
 | Dépenses de la mission hors fonds de concours (4) | 59,95 | 61,10 | 61,69 |
 | Ecart cumulé 2009-2011 entre dépenses et plafonds du triennal (5) = (4)-(1) |  |  | -1,48 |
-<!-- /tableau -->
 
-Source : Loi de programmation 2009-2012, PAP 2009 et 2010, Infocentre India Lolf
+- **Source** : Loi de programmation 2009-2012, PAP 2009 et 2010, Infocentre India Lolf
+<!-- /tableau -->
 
 Si la mission a terminé l’exécution du budget triennal en excédent, cela est essentiellement dû à la surestimation initiale des taux du CAS pensions d’environ 3 Md€.
 
@@ -1118,10 +1100,9 @@ Les dépenses hors CAS pensions ont pour leur part été supérieures à la pré
 
 ### EVOLUTION EN 2011
 
-##### Dépenses fiscales rattachées aux programmes 141 et 230
-
-<!-- tableau id=p049-t248 pages=49 unite="(En M€)" -->
-Dépenses fiscales rattachées aux programmes 141 et 230
+<!-- tableau id=p049-t248 pages=49 -->
+- **Titre** : Dépenses fiscales rattachées aux programmes 141 et 230
+- **Unité** : (En M€)
 
 | N° dispositif | Programme 141 |  | Dépenses fiscales contribuant au programme de manière principale › Réalisation | Dépenses fiscales contribuant au programme de manière principale | Dépenses fiscales contribuant au programme de manière principale › Prévision |  | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation | Dépenses fiscales contribuant au programme de manière subsidiaire | Dépenses fiscales contribuant au programme de manière subsidiaire › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1173,10 +1154,8 @@ Les dépenses hors dispositif de guichet ne représentant que 16 % des dépenses
 
 #### 1 - Le poids des opérateurs dans la mission
 
-##### Les opérateurs en LFI 2011
-
 <!-- tableau id=p051-t421 pages=51 -->
-Les opérateurs en LFI 2011
+- **Titre** : Les opérateurs en LFI 2011
 
 | Intitulé de l'opérateur | Crédits › (en M€) | Effectifs › ETP inclus dans le plafond du ministère | Effectifs › ETP sous plafond opérateur |
 | --- | --- | --- | --- |
@@ -1187,9 +1166,9 @@ Les opérateurs en LFI 2011
 | ONISEP- Office national d'information sur les enseignements et les professions | 30 139 | 16 | 567 |
 | SCEREN - Service culture, éditions, ressources pour l'éducation nationale | 95 590 | 4 | 1853 |
 | Total | 230 186 | 37 | 4 886 |
-<!-- /tableau -->
 
-Source: LFI 2011
+- **Source** : LFI 2011
+<!-- /tableau -->
 
 En LFI 2011, six opérateurs étaient rattachés au programme 214-Soutien de la politique de l’éducation nationale pour un montant total de crédits de 230 M€ et 4 641 ETPT soit respectivement 0,37 % des crédits de paiement et 0,51 % des emplois de la mission Enseignement scolaire.
 
@@ -1268,10 +1247,8 @@ Recommandation n°8 : Faire en sorte que le directeur du programme 214, en tant 
 
 ## V - ANNEXES
 
-##### Mouvements de crédits (en €)
-
 <!-- tableau id=p055-t223 pages=55 -->
-Mouvements de crédits (en €)
+- **Titre** : Mouvements de crédits (en €)
 
 | Référence du décret | Nature | Motif | Programme | T2 | HT2 |
 | --- | --- | --- | --- | --- | --- |
@@ -1289,7 +1266,7 @@ Mouvements de crédits (en €)
 <!-- p. 56 -->
 
 <!-- tableau id=p056-t146 pages=56 -->
-56 COUR DES COMPTES
+- **Titre** : 56 COUR DES COMPTES
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1308,14 +1285,14 @@ Mouvements de crédits (en €)
 | + |  |  | 139 | -44 428 000 |  |
 |  |  |  | 214 | -183 000 |  |
 | Total |  |  |  | -57 318 500 | -13 889 398 |
-<!-- /tableau -->
 
-Source : Légifrance
+- **Source** : Légifrance
+<!-- /tableau -->
 
 <!-- p. 57 -->
 
 <!-- tableau id=p057-t164 pages=57 -->
-57 Exécution détaillée par programme et par titre 2007-2011 en AE
+- **Titre** : 57 Exécution détaillée par programme et par titre 2007-2011 en AE
 
 | AE en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1329,7 +1306,7 @@ Source : Légifrance
 <!-- p. 58 -->
 
 <!-- tableau id=p058-t145 pages=58 -->
-58 COUR DES COMPTES
+- **Titre** : 58 COUR DES COMPTES
 
 |  | Titre 5 Titre 6 Titre 7 | 66 185 672 81 046 767 0 | 72 160 445 86 194 808 0 | 52 356 185 155 433 526 0 | 64 805 557 111 192 203 18 592 | 70 604 894 49 721 128 | 4 419 222 6,7 % -31 325 639 -38,7 % 0 - |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1354,7 +1331,7 @@ Source : Légifrance
 <!-- p. 60 -->
 
 <!-- tableau id=p060-t145 pages=60 -->
-60 COUR DES COMPTES
+- **Titre** : 60 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |

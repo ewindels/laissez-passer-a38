@@ -184,7 +184,7 @@ La dernière année de la mandature s’inscrit dans le droit fil de la stratég
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p010-t154 pages=10 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2015 au format du PLF 2016 | LPFP 2016 au format du PLF 2016 | PLF 2016 | LPFP 2017 au format du PLF 2016 |
 | --- | --- | --- | --- | --- |
@@ -288,7 +288,7 @@ L'indicateur 1.1 « Production intellectuelle du CESE » permet de mesurer le vo
 ### Indicateur P126.1.1 : Production intellectuelle du CESE
 
 <!-- tableau id=p013-t506 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -303,7 +303,7 @@ L'indicateur 1.1 « Production intellectuelle du CESE » permet de mesurer le vo
 ### Indicateur P164.2.1 : Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
 <!-- tableau id=p013-t668 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -320,7 +320,7 @@ L'indicateur 1.1 « Production intellectuelle du CESE » permet de mesurer le vo
 ### Indicateur P165.1.1 : Délai prévisible moyen de jugement des affaires en stock
 
 <!-- tableau id=p014-t178 pages=14 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -454,7 +454,9 @@ Les crédits complets du programme 126 sont égaux aux crédits directs.
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p019-t427 pages=19 unite="(en milliers d’euros)" -->
+<!-- tableau id=p019-t427 pages=19 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P165 – Conseil d'État et autres juridictions administratives | 387 295 | 0 | \+1 080 | 388 375 | \+0,3 % |
@@ -485,7 +487,9 @@ Les crédits complets du programme 126 sont égaux aux crédits directs.
 <!-- p. 20 -->
 <!-- entete-page: 20 Conseil et contrôle de l'État Mission ANALYSE DES COÛTS PLF 2016 -->
 
-<!-- tableau id=p020-t136 pages=20 unite="(en milliers d’euros)" -->
+<!-- tableau id=p020-t136 pages=20 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -1 783 |
@@ -621,7 +625,7 @@ La maîtrise des délais de jugement constitue la première préoccupation de la
 ### INDICATEUR 1.1 Délai prévisible moyen de jugement des affaires en stock
 
 <!-- tableau id=p025-t368 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -659,7 +663,7 @@ Concernant la CNDA, en 2015 le délai prévisible moyen devrait être proche des
 ### Proportion d’affaires en stock enregistrées depuis plus de 2 ans au Conseil d'Etat, dans les cours administratives d'appel et dans les tribunaux administratifs et depuis plus d'un an à la Cour nationale du droit d'asile
 
 <!-- tableau id=p026-t404 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -699,7 +703,7 @@ L'effort de productivité demandé à la juridiction administrative ne doit pas 
 ### INDICATEUR 2.1 Taux d’annulation des décisions juridictionnelles
 
 <!-- tableau id=p027-t420 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,7 +743,7 @@ Afin de mesurer les efforts des membres du Conseil d’État et des magistrats d
 ### INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, par magistrat des tribunaux administratifs et des cours administratives d’appel, ou par rapporteur de la Cour nationale du droit d’asile
 
 <!-- tableau id=p028-t416 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -777,7 +781,7 @@ Cependant, la cible fixée pour 2017 est un objectif très ambitieux qu’il ser
 ### INDICATEUR 3.2 Nombre d'affaires réglées par agent de greffe
 
 <!-- tableau id=p029-t343 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -819,7 +823,7 @@ La maîtrise des délais d'examen des textes soumis aux sections administratives
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'Etat
 
 <!-- tableau id=p030-t544 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -846,10 +850,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t255 pages=31 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -863,10 +865,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 | Total | 322 920 394 | 67 556 841 | 8 529 785 | 399 007 020 | 372 867 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t491 pages=31 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -885,10 +885,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -902,10 +900,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 | Total | 318 675 333 | 61 052 647 | 7 329 785 | 250 000 | 387 307 765 | 372 867 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t490 pages=32 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -922,10 +918,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 33 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p033-t237 pages=33 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -951,10 +945,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p034-t224 pages=34 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -985,10 +977,8 @@ Les crédits hors titre 2 sont en diminution (- 513 K€ de CP par rapport à la
 <!-- p. 35 -->
 <!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p035-t145 pages=35 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2015 | Emplois (ETPT) › Effet des mesures de périmètre pour 2016 | Emplois (ETPT) › Effet des mesures de transfert pour 2016 | Emplois (ETPT) › Effet des corrections techniques pour 2016 | Emplois (ETPT) › Impact des schémas d’emplois pour 2016 | Emplois (ETPT) › dont extension en année pleine des schémas d'emplois 2015 sur 2016 | Emplois (ETPT) › dont impact des schémas d'emplois 2016 sur 2016 | Emplois (ETPT) › Plafond demandé pour 2016 | Crédits › Demandés pour 2016 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1005,10 +995,9 @@ Précisions méthodologiques
 
 En 2016, le plafond d’emplois est fixé à 3 819 ETPT. Il tient compte de l’impact du schéma d’emplois 2016 (+27 ETPT pour 35 créations d’emplois), de l’extension en année pleine du schéma d’emplois 2015 (-19 ETPT) et d’une correction technique de +27 ETPT (ajustement de l’extension en année pleine du schéma d’emplois 2015).
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p035-t410 pages=35 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p035-t410 pages=35 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,10 +1013,8 @@ Le schéma d’emplois du programme est de + 35 ETP pour l’année 2016. Ces cr
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p035-t638 pages=35 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2015 ETPT | PLF 2016 ETPT |
 | --- | --- | --- |
@@ -1047,10 +1034,8 @@ Les tribunaux administratifs, les cours administratives d'appel et la Cour natio
 
 Les emplois répartis en « Administration centrale » correspondent aux membres et agents du Conseil d'Etat répartis sur les actions 1, 4, 5 et 6.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p036-t174 pages=36 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -1084,10 +1069,8 @@ Action 7 : Cour nationale du droit d’asile 367 ETPT sont affectés directement
 <!-- p. 37 -->
 <!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p037-t164 pages=37 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -1109,10 +1092,8 @@ Les agents de greffe des tribunaux administratifs et cours administratives d'app
 
 L’indicateur relatif à la gestion des effectifs hors plafond d’emplois subit une évolution significative par rapport au PAP 2015 due à la fois aux variations observées au sein de cet effectif et à un nouveau mode de calcul plus proche des réalités de gestion.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p037-t542 pages=37 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -1124,10 +1105,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Total Titre 2 (hors CAS pensions) | 233 759 320 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p037-t692 pages=37-38 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
 | --- | --- |
@@ -1164,10 +1143,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 La ligne « Débasage de dépenses au profil atypique » intègre à la rubrique « Autres » +1 M€ au titre du remboursement perçu en 2015 pour les personnels mis à disposition par le programme 165. La ligne « Rebasage de dépenses au profil atypique » intègre à la rubrique « Autres » le rebasage du remboursement des agents mis à disposition à hauteur de -1 M€.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p038-t460 pages=38 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -1193,10 +1170,8 @@ Aucune mesure catégorielle n'est prévue en 2016.
 <!-- p. 39 -->
 <!-- entete-page: PLF 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p039-t150 pages=39 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -1210,10 +1185,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant de la cotisation employeur au Fonds national d'aide au logement est de 0,66 M€. Le montant de la cotisation employeur à la Caisse nationale d'allocations familiales pour les personnes titulaires et non titulaires du programme est de  6,94 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p039-t336 pages=39 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2016 |
 | --- | --- | --- |
@@ -1226,10 +1199,8 @@ PRESTATIONS SOCIALES
 | Total |  | 1 523 615 |
 <!-- /tableau -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p039-t499 pages=39 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1253,10 +1224,8 @@ Toutefois, le programme « Conseil d'Etat et autres juridictions administratives
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p040-t182 pages=40 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Services déconcentrés | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1271,15 +1240,13 @@ INDICATEURS IMMOBILIERS
 | + | 8 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE | 109,65 | AE | 26,57 | AE | 40,16 |
 | + |  |  |  | CP | 65,11 | CP | 26,82 | CP | 33,74 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
 <!-- /tableau -->
 
 La Direction de l'équipement poursuit ses efforts en matière de recherche d'économies, d'optimisation de l'entretien de son patrimoine, tout en privilégiant les conditions de confort des occupants et d'accueil du public. Les efforts menés les exercices précédents pour poursuivre la mise en accessibilité des bâtiments seront prolongés en 2016, en association avec l'amélioration de la sûreté des juridictions, qu'il s'agisse d'équipements électroniques ou de traitement des flux public/privé. La recherche d'économies plus substantielles reste une préoccupation de la direction, à travers des opérations de travaux lourds permettant d'optimiser les consommations énergétiques. La base de données patrimoniales, dont l'enrichissement est bien avancé mais doit se poursuivre, constitue d'ores et déjà une aide précieuse pour prioriser les implantations à traiter.
 
-### RATIO D’EFFICIENCE BUREAUTIQUE
-
 <!-- tableau id=p040-t508 pages=40 -->
-RATIO D’EFFICIENCE BUREAUTIQUE
+- **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
 
 | Ratio d’efficience bureautique | Réalisation 2014 | Prévision 2015 | Prévision 2016 |
 | --- | --- | --- | --- |
@@ -1294,20 +1261,16 @@ Le renouvellement par cinquième du matériel bureautique est reconduit dans l'e
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p041-t187 pages=41 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 111 496 419 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 91 089 403 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 68 293 480 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 109 913 003 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p041-t341 pages=41 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1319,10 +1282,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 64 351 937 23 336 591 17 313 807 81 347 294
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p041-t564 pages=41 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -1338,10 +1299,8 @@ Le montant des engagements non soldés au 31/12/2015 est évalué à 109,9 M€.
 
 ACTION N° 01 6,6 %
 
-### Fonction juridictionnelle : Conseil d'État
-
 <!-- tableau id=p042-t222 pages=42 -->
-Fonction juridictionnelle : Conseil d'État
+- **Titre** : Fonction juridictionnelle : Conseil d'État
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1370,10 +1329,8 @@ Le président de la section du contentieux fixe, en liaison avec le vice-présid
 
 ACTION N° 02 12,6 %
 
-### Fonction juridictionnelle : Cours administratives d'appel
-
 <!-- tableau id=p043-t164 pages=43 -->
-Fonction juridictionnelle : Cours administratives d'appel
+- **Titre** : Fonction juridictionnelle : Cours administratives d'appel
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1389,10 +1346,8 @@ Elles sont présidées par un conseiller d’État et sont composées de présid
 
 ACTION N° 03 39,3 %
 
-### Fonction juridictionnelle : Tribunaux administratifs
-
 <!-- tableau id=p043-t510 pages=43 -->
-Fonction juridictionnelle : Tribunaux administratifs
+- **Titre** : Fonction juridictionnelle : Tribunaux administratifs
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1413,10 +1368,8 @@ Ils sont composés d’un président, de présidents de chambre, de premiers con
 
 ACTION N° 04 2,8 %
 
-### Fonction consultative
-
 <!-- tableau id=p044-t282 pages=44 -->
-Fonction consultative
+- **Titre** : Fonction consultative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1428,10 +1381,8 @@ Cette action recouvre l’ensemble de l’activité consultative du Conseil d’
 
 ACTION N° 05 4,1 %
 
-### Fonction études, expertise et services rendus aux administrations de l'État et des collectivités
-
 <!-- tableau id=p044-t710 pages=44 -->
-Fonction études, expertise et services rendus aux administrations de l'État et des collectivités
+- **Titre** : Fonction études, expertise et services rendus aux administrations de l'État et des collectivités
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1454,10 +1405,8 @@ Seuls les crédits de rémunération de ces personnels sont affectés à cette a
 
 ACTION N° 06 28,7 %
 
-### Soutien
-
 <!-- tableau id=p045-t468 pages=45 -->
-Soutien
+- **Titre** : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1467,10 +1416,8 @@ Soutien
 
 Cette action comprend les dépenses de personnel non affectées directement à une autre action, ainsi que l’ensemble des dépenses hors titre 2 exposées pour le programme au titre des fonctions support (fonctionnement courant, immobilier, informatique, formation, etc.). Elle comprend les 2 sous-actions suivantes : 06-01 « frais de justice » et 06-02 « soutien (hors frais de justice) ».
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p045-t645 pages=45 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1534,10 +1481,8 @@ Le montant prévisionnel 2016 de ces dépenses s’élève à 8,53 M€ en AE et
 
 ACTION N° 07 5,9 %
 
-### Cour nationale du droit d'asile
-
 <!-- tableau id=p047-t164 pages=47 -->
-Cour nationale du droit d'asile
+- **Titre** : Cour nationale du droit d'asile
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1632,7 +1577,7 @@ La maquette n’a pas fait l’objet d’évolution au PAP 2016.
 ### INDICATEUR 1.1 Production intellectuelle du CESE
 
 <!-- tableau id=p053-t355 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1653,7 +1598,7 @@ La prévision pour 2016 tient compte du renouvellement de l’ensemble des conse
 ### INDICATEUR 1.2 Activités partenariales
 
 <!-- tableau id=p053-t626 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1675,7 +1620,7 @@ La volonté d’ouverture du Palais d’Iéna se poursuit grâce à une stratég
 ### INDICATEUR 1.3 Diffusion des avis du CESE et mention dans la presse de l'institution et de ses travaux
 
 <!-- tableau id=p054-t365 pages=54 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1696,7 +1641,7 @@ L’actualisation des cibles de l’année 2015 tient compte du nombre de colloq
 ### INDICATEUR 2.1 Assiduité aux réunions
 
 <!-- tableau id=p054-t694 pages=54 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1720,7 +1665,7 @@ Les règles du présentéisme et le fonctionnement des plénières ont été mod
 ### INDICATEUR 2.2 Fonctionnement
 
 <!-- tableau id=p055-t321 pages=55 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1739,7 +1684,7 @@ Les deux sous-indicateurs restent stables notamment en raison, pour le premier, 
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- tableau id=p055-t612 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1773,10 +1718,8 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t255 pages=57 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1786,10 +1729,8 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 | Total | 32 594 997 | 4 692 082 | 2 100 000 | 39 387 079 | 1 700 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t408 pages=57 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1804,10 +1745,8 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1817,10 +1756,8 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 | Total | 32 594 998 | 4 802 082 | 845 000 | 50 000 | 38 292 080 | 1 700 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t408 pages=58 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1833,10 +1770,8 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 <!-- p. 59 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 59 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p059-t237 pages=59 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1860,10 +1795,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p060-t224 pages=60 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1877,10 +1810,8 @@ Les dépenses de personnel sont réparties entre :
 
 \1.     les indemnités des membres et personnalités associées (12,2 M€), incluses dans l’action 1 ; 2.     le financement budgétaire de la Caisse de retraite (7,8 M€), inclus dans l’action 1 ; 3.     les rémunérations des personnels du CESE (12,6 M€) réparties entre les trois actions.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p060-t453 pages=60 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2015 | Emplois (ETPT) › Effet des mesures de périmètre pour 2016 | Emplois (ETPT) › Effet des mesures de transfert pour 2016 | Emplois (ETPT) › Effet des corrections techniques pour 2016 | Emplois (ETPT) › Impact des schémas d’emplois pour 2016 | Emplois (ETPT) › dont extension en année pleine des schémas d'emplois 2015 sur 2016 | Emplois (ETPT) › dont impact des schémas d'emplois 2016 sur 2016 | Emplois (ETPT) › Plafond demandé pour 2016 | Crédits › Demandés pour 2016 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1932,10 +1863,9 @@ Pour 2016, le financement budgétaire de la Caisse de retraites est prévu pour 
 
 Le CESE a mis en place au 16  novembre  2015 un certain nombre de mesures visant à stabiliser le fonds de réserve de la Caisse de retraite : augmentation des taux de cotisation, suppression de la cotisation dite du double pour un premier mandat, suppression de certains avantages familiaux, plafonnement des pensions de réversion et augmentation de la cotisation de sauvegarde.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p061-t462 pages=61 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p061-t462 pages=61 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1955,10 +1885,8 @@ Au 1er juillet 2015, l’âge moyen des personnels du Conseil économique, socia
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p062-t162 pages=62 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2015 ETPT | PLF 2016 ETPT |
 | --- | --- | --- |
@@ -1971,10 +1899,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 153 | 150 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p062-t322 pages=62 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -1984,10 +1910,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 150 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p062-t458 pages=62 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -2002,7 +1926,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 ### ÉLÉMENTS SALARIAUX
 
 <!-- tableau id=p062-t631 pages=62 -->
-Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en millions d’euros)
+- **Titre** : Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -2041,10 +1965,8 @@ Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en 
 | Total | 30,2 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p063-t307 pages=63 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -2059,10 +1981,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts d’entrée peuvent dans certains cas être supérieurs aux coûts de sortie en raison du faible nombre de mouvements et du mode de recrutement par la voie de détachement.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p063-t488 pages=63 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -2070,10 +1990,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 | Cotisation employeur FSPOEIE |  |  |
 <!-- /tableau -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p063-t635 pages=63 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2016 |
 | --- | --- | --- |
@@ -2093,10 +2011,8 @@ Les crédits consacrés aux prestations sociales de titre 2 sont estimées à 27
 
 Au cours de l’année 2015 le CESE a dû faire face à un accroissement temporaire de son activité dans certains domaines d’activité en particulier la fonction consultative, et au placement de certains agents en arrêt maladie (7 agents en congé maladie ordinaire à demi traitement, 2 agents en congé longue maladie, 2 agents en congé longue durée, 1 agent en position de temps partiel thérapeutique), et un accroissement des délais de recrutement d’agents titulaires. La combinaison de ces trois facteurs a conduit à recruter des agents non titulaires et à prévoir en 2016 les crédits correspondant au paiement des allocations « d’aide au retour à l’emploi » conformément aux dispositions de la convention UNEDIC. La ligne « Autres » intègre les indemnités de départ à la retraite et les bourses.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p064-t262 pages=64 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2111,10 +2027,8 @@ ACTION SOCIALE – HORS TITRE 2
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p064-t469 pages=64 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2129,7 +2043,7 @@ INDICATEURS IMMOBILIERS
 | + | 8 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE | 162 | AE | AE | 162 |
 | + |  |  |  | CP | 65 | CP | CP | 65 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
 <!-- /tableau -->
 
 Le coût de l'entretien lourd du CESE provient essentiellement du programme pluriannuel de rénovation immobilière du Palais d'Iéna engagé sur la période 2014-2018. Pour l'année 2015, le coût total de l'entretien lourd atteindra 2,17 M€ en AE/CP, financés par 850 000 € de crédits budgétaires et 1,32 M€ de ressources de valorisation générées par l'accueil d'événements se déroulant au Palais. Les données de surfaces du Palais sont en évolution en 2015, suite à l'établissement de mesures et de plans certifiés par un géomètre-expert en 2014 dans le cadre du programme pluriannuel de rénovation immobilière engagé sur la période 2014-2018.
@@ -2139,20 +2053,16 @@ Le coût de l'entretien lourd du CESE provient essentiellement du programme plur
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p065-t187 pages=65 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 7 392 082 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 5 702 082 | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p065-t341 pages=65 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2164,10 +2074,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 5 542 082 1 250 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p065-t560 pages=65 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2181,10 +2089,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 ACTION N° 01 66,5 %
 
-### Représentation des activités économiques et sociales
-
 <!-- tableau id=p066-t222 pages=66 -->
-Représentation des activités économiques et sociales
+- **Titre** : Représentation des activités économiques et sociales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2204,10 +2110,8 @@ Les crédits de titre 2 affectés à cette action comprennent :
 
 - La rémunération de 42 agents
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t564 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2234,10 +2138,8 @@ Cette action identifie les moyens nécessaires au bon fonctionnement de l’inst
 
 Les attributions de produits proviennent de la valorisation du Palais d’Iéna par l’accueil d’événements se déroulant au Palais.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t251 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2266,10 +2168,8 @@ Sur les dépenses d’investissement, les crédits demandés sont de 850 000 €
 
 ACTION N° 03 3,2 %
 
-### Communication et international
-
 <!-- tableau id=p067-t621 pages=67 -->
-Communication et international
+- **Titre** : Communication et international
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2300,10 +2200,8 @@ La mise en œuvre de la stratégie internationale définie par le bureau se pour
 
 Créés par la loi sur les mêmes principes que le CESE, les Conseils économiques, sociaux et environnementaux régionaux (CESER), accueillent les représentants de la société civile régionale et sont investis d’une mission consultative auprès des conseils régionaux de métropole et d’outre-mer. Par leurs avis, ils contribuent au développement des régions. Le partenariat entre le CESE et les 30 CESER est très important. Il permet à ces institutions d’échanger leurs expériences et, de plus en plus souvent, de travailler en commun.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t476 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2412,7 +2310,7 @@ La Cour des comptes garantit la qualité des comptes publics. Elle s'assure, d'u
 ### INDICATEUR 1.1 Part contrôlée des comptes tenus par les comptables publics (en masse financière)
 
 <!-- tableau id=p072-t531 pages=72 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2440,7 +2338,7 @@ La cible de l'indicateur, dans une fourchette entre 15 et 25 %, tient compte à 
 ### INDICATEUR 1.2 Effets sur les comptes des travaux de certification
 
 <!-- tableau id=p073-t171 pages=73 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2476,7 +2374,7 @@ Il s'agit, pour la Cour et les chambres régionales et territoriales des comptes
 ### INDICATEUR 2.1 Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
 <!-- tableau id=p073-t717 pages=73 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2499,7 +2397,7 @@ Les juridictions financières maintiennent l’objectif de 75 % de mise en œuvr
 ### INDICATEUR 2.2 Délais des travaux d'examen de la gestion
 
 <!-- tableau id=p074-t363 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2539,7 +2437,7 @@ La réalisation de cet objectif est mesurée de deux façons :
 ### INDICATEUR 3.1 Réalisation des travaux demandés par les pouvoirs publics dans les délais
 
 <!-- tableau id=p075-t260 pages=75 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2561,7 +2459,7 @@ La cible retenue reflète la volonté de la Cour des comptes d'apporter un conco
 ### INDICATEUR 3.2 Nombre d'auditions au Parlement
 
 <!-- tableau id=p075-t599 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2592,7 +2490,7 @@ La Cour rend publique une part importante de ses travaux. Sont disponibles en li
 ### INDICATEUR 4.1 Nombre de retombées presse
 
 <!-- tableau id=p076-t604 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2620,7 +2518,7 @@ Sélectionné à l’issue d’un appel d’offres public, un nouveau prestatair
 ### INDICATEUR 4.2 Fréquentation du site Internet des juridictions financières
 
 <!-- tableau id=p077-t386 pages=77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2649,7 +2547,7 @@ L'indicateur retenu mesure les délais de jugement pour la Cour des comptes, les
 ### INDICATEUR 5.1 Délais de jugement
 
 <!-- tableau id=p078-t196 pages=78 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2686,7 +2584,7 @@ L'indicateur mesure l'efficience de la gestion des ressources humaines.
 ### INDICATEUR 6.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p079-t171 pages=79 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2716,10 +2614,8 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p080-t255 pages=80 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2733,10 +2629,8 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 | Total | 185 526 195 | 30 328 013 | 800 000 | 50 000 | 216 704 208 | 1 257 498 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p080-t474 pages=80 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2755,10 +2649,8 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p081-t255 pages=81 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2772,10 +2664,8 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 | Total | 185 760 609 | 24 134 785 | 2 800 000 | 53 500 | 212 748 894 | 912 995 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p081-t474 pages=81 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2792,10 +2682,8 @@ Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prend
 <!-- p. 82 -->
 <!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p082-t237 pages=82 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -2821,10 +2709,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p083-t224 pages=83 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2844,10 +2730,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 Par rapport à la LFI 2015 (soit 214,08 M€), le montant total des crédits inscrit en PLF 2016 (soit 213,53 M€) sur le programme 164 est en baisse de 0,55 M€ (dont 0,23 M€ sur les crédits de personnel et 0,32 M€ sur les autres crédits) afin de contribuer aux objectifs d'économies décidés par le Gouvernement, dans le cadre de la trajectoire des finances publiques fixée par la loi n°2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019 et le programme de stabilité.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p083-t609 pages=83 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2015 | Emplois (ETPT) › Effet des mesures de périmètre pour 2016 | Emplois (ETPT) › Effet des mesures de transfert pour 2016 | Emplois (ETPT) › Effet des corrections techniques pour 2016 | Emplois (ETPT) › Impact des schémas d’emplois pour 2016 | Emplois (ETPT) › dont extension en année pleine des schémas d'emplois 2015 sur 2016 | Emplois (ETPT) › dont impact des schémas d'emplois 2016 sur 2016 | Emplois (ETPT) › Plafond demandé pour 2016 | Crédits › Demandés pour 2016 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2866,10 +2750,9 @@ Le plafond d’autorisation d’emplois (PAE) 2016 est de 1 840 ETPT. Il résult
 <!-- p. 84 -->
 <!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p084-t162 pages=84 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p084-t162 pages=84 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2960,10 +2843,8 @@ La prévision intègre également le retour de 42 magistrats (réintégration ap
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p086-t176 pages=86 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2015 ETPT | PLF 2016 ETPT |
 | --- | --- | --- |
@@ -2978,10 +2859,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les agents de la Cour des comptes figurent sur la ligne « Administration centrale » et ceux des chambres régionales et territoriales des comptes sur la ligne « Services régionaux ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p086-t373 pages=86 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -2995,10 +2874,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 1 840 |
 <!-- /tableau -->
 
-### Ventilation des ETPT et de la masse salariale par action
-
 <!-- tableau id=p086-t556 pages=86 -->
-Ventilation des ETPT et de la masse salariale par action
+- **Titre** : Ventilation des ETPT et de la masse salariale par action
 
 |  | ETPT | Coût total en M€ | Coût hors CAS pensions en M€ |
 | --- | --- | --- | --- |
@@ -3015,10 +2892,8 @@ Ventilation des ETPT et de la masse salariale par action
 <!-- p. 88 -->
 <!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p088-t138 pages=88 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -3030,10 +2905,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Total Titre 2 (hors CAS pensions) | 138 798 532 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p088-t288 pages=88 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
 | --- | --- |
@@ -3070,10 +2943,8 @@ La ligne « Débasage de dépenses au profil atypique » correspond, au titre de
 <!-- p. 89 -->
 <!-- entete-page: PLF 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 89 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p089-t136 pages=89 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -3103,10 +2974,8 @@ Il n'est pas prévu de mesures catégorielles nouvelles en 2016.
 
 Le GVT positif prévisionnel des personnels des juridictions financières est estimé à 2,38 %.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p089-t578 pages=89 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -3123,10 +2992,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale pens
 <!-- p. 90 -->
 <!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p090-t150 pages=90 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2016 |
 | --- | --- | --- |
@@ -3141,10 +3008,8 @@ PRESTATIONS SOCIALES
 
 Les crédits consacrés aux prestations sociales sont estimés à 0,75 M€ dont 70 % concernent le remboursement des trajets domicile – travail.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p090-t338 pages=90 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -3171,10 +3036,8 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p090-t636 pages=90 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Services déconcentrés | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3189,7 +3052,7 @@ INDICATEURS IMMOBILIERS
 | + | 8 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE | 9,50 | AE | 7,73 | AE | 8,35 |
 | + |  |  |  | CP | 9,50 | CP | 7,73 | CP | 8,35 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
 <!-- /tableau -->
 
 <!-- p. 91 -->
@@ -3203,10 +3066,8 @@ Sur l'occupation : Le coût de l'entretien courant (ligne 5) correspond à la pr
 
 Sur l'entretien lourd : Le coût de l’entretien lourd (ligne 7) correspond à la prévision de dépenses (en AE et CP) sur le titre 5 du programme 164 : il s'agit de la première phase de réhabilitation du parc, vieillissant, des ascenseurs situés dans les locaux domaniaux occupés par les juridictions financières ainsi que divers travaux structurants concernant les locaux de la Cour et financés sur la ressource budgétaire.
 
-### RATIO D’EFFICIENCE BUREAUTIQUE
-
 <!-- tableau id=p091-t526 pages=91 -->
-RATIO D’EFFICIENCE BUREAUTIQUE
+- **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
 
 | Ratio d’efficience bureautique | Réalisation 2014 | Prévision 2015 | Prévision 2016 |
 | --- | --- | --- | --- |
@@ -3235,20 +3096,16 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p092-t191 pages=92 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 11 748 419 |  | 33 738 723 | 35 356 197 | 9 749 278 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p092-t345 pages=92 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -3260,10 +3117,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 28 893 570 | 8 876 138 | 2 597 887 | 1 453 266 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p092-t564 pages=92 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -3284,10 +3139,8 @@ Au 31 décembre 2015, le montant des engagements non couverts par des paiements 
 
 ACTION N° 21 18,6 %
 
-### Examen des comptes publics
-
 <!-- tableau id=p094-t222 pages=94 -->
-Examen des comptes publics
+- **Titre** : Examen des comptes publics
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3299,10 +3152,8 @@ La Cour et les chambres régionales et territoriales des comptes examinent les c
 
 Le montant des crédits attendus au titre de la rémunération de services rendus par la Cour dans le cadre du commissariat aux comptes d'organisations internationales et dans le cadre de l'expertise apportée à des États étrangers pour renforcer leurs institutions de contrôle est estimé à 1,26 M€ pour 2016. Ces crédits permettront de financer les dépenses liées aux opérations d'audit menées à ce titre (frais de missions et prestations de services spécifiques).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p094-t614 pages=94 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3320,10 +3171,8 @@ Les autres crédits de fonctionnement ainsi que les crédits d’investissement 
 
 ACTION N° 22 7,3 %
 
-### Contrôle des finances publiques
-
 <!-- tableau id=p095-t164 pages=95 -->
-Contrôle des finances publiques
+- **Titre** : Contrôle des finances publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3335,10 +3184,8 @@ La Cour des comptes assiste le Parlement et le Gouvernement, aux termes de l’a
 
 ACTION N° 23 27,6 %
 
-### Contrôle des gestions publiques
-
 <!-- tableau id=p095-t547 pages=95 -->
-Contrôle des gestions publiques
+- **Titre** : Contrôle des gestions publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3353,10 +3200,8 @@ Cette action recouvre l’ensemble des contrôles effectués sur la régularité
 
 ACTION N° 24 16,0 %
 
-### Evaluation des politiques publiques
-
 <!-- tableau id=p096-t195 pages=96 -->
-Evaluation des politiques publiques
+- **Titre** : Evaluation des politiques publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3368,10 +3213,8 @@ La Cour évalue les politiques publiques. Elle apprécie notamment l’efficienc
 
 ACTION N° 25 3,3 %
 
-### Information des citoyens
-
 <!-- tableau id=p096-t417 pages=96 -->
-Information des citoyens
+- **Titre** : Information des citoyens
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3383,10 +3226,8 @@ Depuis la loi constitutionnelle du 23 juillet 2008, l’article 47-2 de la Const
 
 ACTION N° 26 2,1 %
 
-### Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics
-
 <!-- tableau id=p096-t739 pages=96 -->
-Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics
+- **Titre** : Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3401,10 +3242,8 @@ Lors des contrôles des comptes des comptables publics, la Cour et les chambres 
 
 ACTION N° 27 25,1 %
 
-### Pilotage et soutien des juridictions financières
-
 <!-- tableau id=p097-t344 pages=97 -->
-Pilotage et soutien des juridictions financières
+- **Titre** : Pilotage et soutien des juridictions financières
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3414,10 +3253,8 @@ Pilotage et soutien des juridictions financières
 
 Le Premier président est chargé de l’administration de la Cour, des chambres régionales et territoriales des comptes et de la Cour de discipline budgétaire et financière. Pour la Cour, ce pilotage est exercé par le Premier président et le secrétariat général ainsi que, pour une part de leurs attributions, par le parquet général, les présidents de chambre, dont le rapporteur général, et les missions d’inspection et de contrôle des juridictions financières. Le soutien comprend l’activité de l’ensemble des services administratifs, sauf les services du greffe et de la documentation. Ceux-ci apportent une aide au contrôle, et participent aux actions 21 à 26, aux côtés de l’ensemble des magistrats, des rapporteurs extérieurs, des experts et des assistants. Pour les chambres régionales et territoriales des comptes, la même distinction a été opérée, avec, d’une part, les activités de pilotage – président de chambre, procureur financier, président de section – et, d’autre part, les activités de soutien – services administratifs, hormis les services du greffe et de la documentation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p097-t648 pages=97 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3451,7 +3288,7 @@ Toutes les dépenses de fonctionnement indivises de la Cour des comptes et des a
 | Ressources humaines | 2,30 | 2,30 | 7,9 % | 8,9 % |
 | Total | 28,93 | 25,75 | 100 % | 100 % |
 
-* Y compris les loyers budgétaires.
+- **Note** : * Y compris les loyers budgétaires.
 <!-- /tableau -->
 
 Parmi les dépenses de titre 3, les dépenses immobilières (13,16 M€ en CP) représentent la moitié des crédits demandés. Sur ce montant, la dépense prévisionnelle relative aux loyers s’élève à 7,3 M€, y compris les loyers budgétaires qui représentent 2,5 M€. Le solde intègre notamment les crédits concernant le poste énergie et fluides pour 1 M€, le nettoyage et le gardiennage des locaux pour 1,7 M€ ainsi que les travaux d’entretien courant, la maintenance des équipements, l'aménagement et la mise aux normes des bâtiments pour 3,1 M€. Par ailleurs, le montant des AE intègre des ajustements techniques liés à la nouvelle règle, à compter du 1 er janvier 2016, d'engagement des baux comportant une clause de résiliation unilatérale (2,17 M€), au rattachement des juridictions financières au marché interministériel de fourniture d'électricité (0,38 M€) et au renouvellement du marché de gardiennage de la Cour dont la durée ferme passe d'un an à 4 ans (1,5 M€). Ces ajustements en AE sont sans incidence sur le montant des CP.
@@ -3558,7 +3395,7 @@ Le Haut Conseil des finances publiques est chargé de rendre des avis sur les pr
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- tableau id=p103-t430 pages=103 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3580,10 +3417,8 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p104-t255 pages=104 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3591,10 +3426,8 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 | Total | 372 842 | 250 000 | 622 842 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p104-t375 pages=104 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3607,10 +3440,8 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p105-t255 pages=105 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -3618,10 +3449,8 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 | Total | 366 546 | 450 000 | 816 546 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p105-t375 pages=105 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -3632,10 +3461,8 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- p. 106 -->
 <!-- entete-page: 106 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p106-t237 pages=106 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -3653,10 +3480,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p107-t224 pages=107 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3670,10 +3495,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 Par rapport à la LFI 2015 (soit 0,82 M€), le montant total des crédits inscrit en PLF 2016 (soit 0,62 M€) sur le programme 340 est en baisse de 0,20 M€. Cette diminution, qui concerne les crédits de fonctionnement, permet d'ajuster la dotation aux besoins du Haut Conseil des finances publiques, créé en 2013, et de contribuer aux objectifs d'économies décidés par le Gouvernement, dans le cadre de la trajectoire des finances publiques fixée par la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019 et le programme de stabilité.
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p107-t521 pages=107 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2015 | Emplois (ETPT) › Effet des mesures de périmètre pour 2016 | Emplois (ETPT) › Effet des mesures de transfert pour 2016 | Emplois (ETPT) › Effet des corrections techniques pour 2016 | Emplois (ETPT) › Impact des schémas d’emplois pour 2016 | Emplois (ETPT) › dont extension en année pleine des schémas d'emplois 2015 sur 2016 | Emplois (ETPT) › dont impact des schémas d'emplois 2016 sur 2016 | Emplois (ETPT) › Plafond demandé pour 2016 | Crédits › Demandés pour 2016 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3701,10 +3524,8 @@ Aucune entrée sur le programme 340 n’est prévue en 2016.
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p108-t286 pages=108 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2015 ETPT | PLF 2016 ETPT |
 | --- | --- | --- |
@@ -3717,10 +3538,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 3 | 3 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p108-t445 pages=108 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -3730,10 +3549,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 L’action unique « Haut Conseil des finances publiques » du programme 340 comprend 3 ETPT de catégorie A+.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p108-t582 pages=108 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -3748,10 +3565,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 109 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 109 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p109-t142 pages=109 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
 | --- | --- |
@@ -3781,10 +3596,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Total | 0,3 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p109-t505 pages=109 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -3797,10 +3610,8 @@ COÛTS ENTRÉE-SORTIE
 
 Le GVT positif des personnels du Haut Conseil des finances publiques est estimé à 3%. Dans le cadre de la réglementation applicable à leurs statuts respectifs, les personnels rattachés au programme 340 peuvent prétendre aux avancements de grades et de corps.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p109-t710 pages=109 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -3813,10 +3624,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant prévisionnel de la contribution employeur au compte d’affectation spéciale pensions des personnels civils est de 0,09 M€ (taux de 74,60 %). Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (taux de 5,25 %) est estimé à 5 000 €. Le montant prévisionnel de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de l’ordre de 500 € (taux de 0,5 %).
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p110-t278 pages=110 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2016 |
 | --- | --- | --- |
@@ -3840,10 +3649,8 @@ Le Haut Conseil des finances publiques est installé au sein des locaux de la Co
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p111-t187 pages=111 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3888,10 +3695,8 @@ au-delà de 2018 sur AE nouvelles en 2016
 
 Totaux 250 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p111-t564 pages=111 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -3907,10 +3712,8 @@ Au 31 décembre 2014, il n'y a pas d'engagements non couverts par des paiements 
 
 ACTION N° 01 100,0 %
 
-### Haut Conseil des finances publiques
-
 <!-- tableau id=p112-t222 pages=112 -->
-Haut Conseil des finances publiques
+- **Titre** : Haut Conseil des finances publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3920,10 +3723,8 @@ Haut Conseil des finances publiques
 
 L’intégralité des crédits du programme 340 est regroupée sur une action unique : l’action n°1 « Haut Conseil des finances publiques ». Ces crédits sont destinés à financer le fonctionnement de cette institution indépendante, et notamment la rémunération de 3 ETPT destinés à assumer les fonctions de rapporteur général et de rapporteurs généraux adjoints. En outre, le programme intègre la prise en charge des frais de déplacements des membres du Haut Conseil, les expertises, la communication des avis publics rendus par l’institution ainsi que les moyens matériels et informatiques nécessaires aux membres et au secrétariat permanent.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p112-t424 pages=112 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3933,7 +3734,7 @@ L’intégralité des crédits du programme 340 est regroupée sur une action un
 <!-- /tableau -->
 
 <!-- tableau id=p112-t526 pages=112 -->
-La prévision de dépenses de fonctionnement sur l’action (0,25 M€) est la suivante :
+- **Titre** : La prévision de dépenses de fonctionnement sur l’action (0,25 M€) est la suivante :
 
 | Unités de justification | Montant prévisionnel (AE) en M€ | Montant prévisionnel (CP) en M€ | % en AE | % en CP |
 | --- | --- | --- | --- | --- |

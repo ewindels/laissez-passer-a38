@@ -140,10 +140,8 @@ Après un exercice 2023 déjà marqué par un écart négatif significatif entre
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’État en 2024 (en Md€)
-
 <!-- tableau id=p012-t146 pages=12 -->
-Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’État en 2024 (en Md€)
+- **Titre** : Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’État en 2024 (en Md€)
 
 |  | Exécution 2023 | PLF 2024 | LFI 2024 | Révisé 2024* | LFG 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -153,9 +151,9 @@ Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’É
 | Taxe sur la valeur ajoutée nette | 95,2 | 100,4 | 100,8 | 96,1 | 95,6 | 96,8 |
 | Autres recettes fiscales nettes | 65,5 | 66,3 | 66,9 | 65,1 | 65,9 | 67,5 |
 | Recettes fiscales nettes | 322,9 | 349,4 | 348,5 | 322,5 | 323,3 | 325,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget Note de lecture : en application de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes correspondent désormais à la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’État uniquement. Les remboursements et dégrèvements d’impôts locaux sont comptabilisés en dépenses. *Prévisions 2024 retenues par l’administration au moment de la présentation du projet de loi de finances pour 2025.
+- **Source** : Cour des comptes d’après direction du budget Note de lecture : en application de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes correspondent désormais à la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’État uniquement. Les remboursements et dégrèvements d’impôts locaux sont comptabilisés en dépenses. *Prévisions 2024 retenues par l’administration au moment de la présentation du projet de loi de finances pour 2025.
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -298,10 +296,8 @@ Ce léger ressaut est nourri par l’évolution positive des recettes d’impôt
 
 - 0,7 %) et de la fraction « produits énergétiques » de l’accise sur les énergies (- 0,8 Md€, soit - 4,8 %) sont en baisse.
 
-###### Tableau n° 2 : recettes fiscales nettes de l’État (en Md€)
-
 <!-- tableau id=p016-t183 pages=16 -->
-Tableau n° 2 :  recettes fiscales nettes de l’État (en Md€)
+- **Titre** : Tableau n° 2 :  recettes fiscales nettes de l’État (en Md€)
 
 |  | Exécution 2023 | Évolution spontanée | Mesures nouvelles et de transfert | Exécution 2024 | Écart 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -311,9 +307,9 @@ Tableau n° 2 :  recettes fiscales nettes de l’État (en Md€)
 | Taxe sur la valeur ajoutée nette | 95,2 | \+ 0,9 | \+ 0,7 | 96,8 | \+ 1,6 |
 | Autres recettes fiscales nettes | 65,5 | - 1,1 | \+ 3,1 | 67,5 | \+ 2,0 |
 | Recettes fiscales nettes | 322,9 | - 0,8 | \+ 3,6 | 325,7 | \+ 2,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires et direction du budget pour l’exercice 2024
+- **Source** : Cour des comptes d’après documents budgétaires et direction du budget pour l’exercice 2024
+<!-- /tableau -->
 
 L’évolution des recettes fiscales nettes dépend de trois variables :
 
@@ -374,10 +370,8 @@ UNE LÉGÈRE AUGMENTATION DES ENCAISSEMENTS EN 2024 PORTÉE PAR DES HAUSSES D’
 
 19
 
-###### Tableau n° 3 : évolution spontanée des recettes fiscales nettes par impôt en 2024 (en Md€ et en %)
-
 <!-- tableau id=p019-t151 pages=19 -->
-Tableau n° 3 :  évolution spontanée des recettes fiscales nettes par impôt en 2024 (en Md€ et en %)
+- **Titre** : Tableau n° 3 :  évolution spontanée des recettes fiscales nettes par impôt en 2024 (en Md€ et en %)
 
 |  | En Md€ | En % |
 | --- | --- | --- |
@@ -387,9 +381,9 @@ Tableau n° 3 :  évolution spontanée des recettes fiscales nettes par impôt e
 | TVA | 0,9 | 0,9 |
 | Autres recettes fiscales nettes | -1,1 | -1,6 |
 | Recettes fiscales nettes | -0,8 | -0,2 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique, calculs Cour des comptes
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique, calculs Cour des comptes
+<!-- /tableau -->
 
 L’évolution spontanée de l’impôt sur le revenu est négative (-0,6 % en 2024, après +1,1 % en 2023). Elle serait limitée à hauteur de 6,1 Md€8 par l’indexation de son barème sur la forte inflation de l’année précédente. Celle-ci a pour objectif de préserver le pouvoir d’achat en maintenant un taux d’imposition identique si les revenus progressent en ligne avec l’inflation hors tabac. La hausse des salaires9 est toutefois restée inférieure à l’inflation en 2023, ce qui a conduit à une baisse des taux d’imposition et à un moindre solde versé en 2024 au titre des revenus de l’année 2023, dans un contexte de modulation faible par les ménages de leur taux de prélèvement à la source. L’administration signale par ailleurs un recours plus massif à des dispositifs de réduction et crédit d’impôt. À travers l’abaissement des taux de prélèvement lors de leur mise à jour automatique en septembre 2024, le recul du salaire moyen par tête réel en 202310 a également pesé sur le prélèvement à la source recouvré en 2024 ; celui-ci a également pâti d’une hausse moins forte qu’en 2023 des salaires nominaux en 202411. Enfin, les recettes d’impôt sur les plus-values immobilières ont baissé de 1,2 Md€ en 2023 à 0,9 Md€ en 2024, en lien avec la diminution simultanée des prix de l’immobilier et du nombre de transactions.
 
@@ -418,10 +412,8 @@ les entreprises auraient limité les acomptes versés à l’État17, ce qui a p
 
 La fraction « produits énergétiques » de l’accise sur les énergies (ex-TICPE) progresse spontanément de 0,3 %, en raison de l’effet favorable de la baisse des prix des produits pétroliers19 sur la consommation en volume de carburants (E10 notamment).
 
-###### Tableau n° 4 : mises à la consommation de carburant en 2023 et 2024 (en MhL)
-
 <!-- tableau id=p021-t233 pages=21 -->
-Tableau n° 4 :  mises à la consommation de carburant en 2023 et 2024 (en MhL)
+- **Titre** : Tableau n° 4 :  mises à la consommation de carburant en 2023 et 2024 (en MhL)
 
 |  | 2023 | 2024 |
 | --- | --- | --- |
@@ -429,9 +421,9 @@ Tableau n° 4 :  mises à la consommation de carburant en 2023 et 2024 (en MhL)
 | SP 95-198 | 48,3 | 50,1 |
 | E10 (ex SP95-10) | 79,9 | 88,1 |
 | GNR | 52,2 | 53,3 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique À noter : SP 95-198 : sans plomb ; E10 : mélange de sans plomb et d’éthanol ; GNR : gazole non-routier.
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique À noter : SP 95-198 : sans plomb ; E10 : mélange de sans plomb et d’éthanol ; GNR : gazole non-routier.
+<!-- /tableau -->
 
 La TVA ne progresse que faiblement à législation inchangée en 2024 (+0,9 %). Sous l’effet d’une demande intérieure peu dynamique et d’une désinflation rapide20, la croissance des emplois taxables a fléchi (+1,9 % en 2024, après +5,5 % en 2023). De surcroît, l’évolution spontanée de la TVA est restée inférieure à l’augmentation de sa base taxable, du fait notamment des remboursements par l’État de crédits de TVA aux entreprises (+1,7 %)21 qui ont crû plus rapidement que la TVA brute (+1,1%)22. La forte hausse des recettes de TVA en 2021 et en 2022, dans un contexte de rebond à la fois de la croissance et de l’inflation, a conduit à une augmentation du stock de créances de TVA. Dans un contexte de hausse des charges d’intérêts des entreprises23, et au moment-même où les recettes de TVA brutes augmentaient moins fortement du fait du tassement de l’activité, ces créances de TVA ont été mobilisées par les entreprises pour soutenir leur trésorerie, au détriment de celle de l’État. D’après le Gouvernement, des effets de composition entre les trois taux de TVA ont également pu jouer. Les données qui permettront une analyse précise des effets de structure24 ne sont pas encore disponibles.
 
@@ -547,10 +539,8 @@ compter de l’exercice 2024, une fraction de cette accise est en revanche vers�
 
 Enfin, après que les compensations aux collectivités territoriales en contrepartie de la budgétisation des taxes locales d’électricité ont été octroyées, en 2023, via le compte d’avances aux collectivités territoriales – la diminution des recettes liée à la mise en place du bouclier tarifaire faisant obstacle à ce que ces compensations soient effectuées depuis la ligne 1753 du budget de l’État – l’augmentation, en 2024, des recettes de cette ligne budgétaire, à la suite de la suppression progressive du bouclier tarifaire, a permis d’effectuer cette compensation directement, l’effet sur les recettes fiscales nettes s’élevant à - 2,4 Md€.
 
-###### Tableau n° 5 : mesures de transfert en 2024 et effets sur les recettes fiscales nettes (en Md€)
-
 <!-- tableau id=p025-t315 pages=25 -->
-Tableau n° 5 :  mesures de transfert en 2024 et effets sur les recettes fiscales nettes (en Md€)
+- **Titre** : Tableau n° 5 :  mesures de transfert en 2024 et effets sur les recettes fiscales nettes (en Md€)
 
 | Impôt | Mesure | Montant |
 | --- | --- | --- |
@@ -564,9 +554,9 @@ Tableau n° 5 :  mesures de transfert en 2024 et effets sur les recettes fiscale
 |  | Autres transferts | - 0,3 |
 | › Autres RFN | Compensation de la budgétisation des taxes locales d’électricité | - 2,4 |
 | Total |  | - 2,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget
+- **Source** : Cour des comptes d’après direction du budget
+<!-- /tableau -->
 
 [^31]: 31 XI de l’article 133 de la loi de finances pour 2024. 32 Le montant de 0,5 Md€ correspond intégralement à un ajustement technique qui vise à conserver des évolutions spontanées de TVA par sous-secteur équivalentes. En effet, les transferts de TVA étant des fractions, et les mesures nouvelles étant affectées en première approche à l’État, un ajustement de la répartition de l’effet des mesures nouvelles par sous-secteur est opéré.
 
@@ -583,10 +573,8 @@ Les modifications des règles d’assiette ou de calcul de l’impôt, ont entra
 
 - enfin, les contentieux « de série » opposant l’administration fiscale à des contribuables sont mentionnés, au sein du PLF, parmi les mesures nouvelles, affectant la catégorie des « autres recettes fiscales » (+ 0,3 Md€).
 
-###### Tableau n° 6 : incidence des modifications des règles d’assiette et de calcul de l’impôt sur les recettes fiscales nettes en 2024 (Md€)
-
 <!-- tableau id=p026-t407 pages=26 -->
-Tableau n° 6 :  incidence des modifications des règles d’assiette et de calcul de l’impôt sur les recettes fiscales nettes en 2024 (Md€)
+- **Titre** : Tableau n° 6 :  incidence des modifications des règles d’assiette et de calcul de l’impôt sur les recettes fiscales nettes en 2024 (Md€)
 
 |  | Impôt | Mesures | Véhicule législatif | Montants |
 | --- | --- | --- | --- | --- |
@@ -630,9 +618,9 @@ UNE LÉGÈRE AUGMENTATION DES ENCAISSEMENTS EN 2024 PORTÉE PAR DES HAUSSES D’
 |  |  | Contribution sur les rentes infra-marginales des producteurs d’électricité | LFI 2023 | \+ 0,5 |
 |  |  | Contentieux | Sans objet | \+ 0,3 |
 |  |  | Autres mesures | Autres | \+ 0,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget
+- **Source** : Cour des comptes d’après direction du budget
+<!-- /tableau -->
 
 Les mesures nouvelles issues de la loi de finances ou de la loi de financement de la sécurité sociale pour 2024, et ayant eu une incidence sur les recettes fiscales en 2024, sont au nombre de six.
 
@@ -774,10 +762,8 @@ DES RECETTES FISCALES NETTES DE NOUVEAU TRÈS ÉLOIGNÉES DES PRÉVISIONS
 
 33
 
-###### Tableau n° 7 : décomposition de l’écart entre l’exécution et les prévisions de la LFI pour 2024 (en Md€, sauf indication contraire)
-
 <!-- tableau id=p033-t151 pages=33-34 -->
-Tableau n° 7 :  décomposition de l’écart entre l’exécution et les prévisions de la LFI pour 2024 (en Md€, sauf indication contraire)
+- **Titre** : Tableau n° 7 :  décomposition de l’écart entre l’exécution et les prévisions de la LFI pour 2024 (en Md€, sauf indication contraire)
 
 |  | 2024 LFI 2024 (a) | 2024 Exécution (b) | Écart 2024 (c) = b - a | Écart 2024 (c) en valeur absolue rapporté à | Effet de la déviation 2023 (écart entre exécuté et révisé pour 2023) (d) | Écart 2024 hors déviation 2023 (e) = c - d |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -812,10 +798,8 @@ Source : Cour des comptes
 
 Les recettes enregistrées en 2023 ont été moins élevées qu’attendu lors de la préparation de la loi de finances pour 2024, à hauteur de 9,2 Md€.
 
-###### Tableau n° 8 : écart entre l’exécution et la prévision révisée pour 2023 en Md€
-
 <!-- tableau id=p034-t456 pages=34 -->
-Tableau n° 8 :  écart entre l’exécution et la prévision révisée pour 2023 en Md€
+- **Titre** : Tableau n° 8 :  écart entre l’exécution et la prévision révisée pour 2023 en Md€
 
 |  | Révisé 2023 (f) | Exécution 2023 (g) | Écart (d) = g - f |
 | --- | --- | --- | --- |
@@ -844,9 +828,9 @@ DES RECETTES FISCALES NETTES DE NOUVEAU TRÈS ÉLOIGNÉES DES PRÉVISIONS
 | Dont autres taxes intérieures (dont TICGN et TICFE) | 1,4 | 1,9 | 0,5 |
 | Dont autres taxes (ligne 1799) | 1,0 | 0,9 | -0,1 |
 | Recettes fiscales nettes | 332,1 | 322,9 | -9,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’écart entre la réalisation des recettes fiscales nettes pour 2023 et l’évaluation révisée utilisée lors de la préparation de la LFI 2024 s’explique principalement par un rendement inférieur aux attentes de :
 
@@ -869,10 +853,8 @@ L’écart supplémentaire enregistré en 2024 s’élève à - 13,6 Md€. Il s
 
 ###### Tableau n° 9 : décomposition de l’écart attribuable à l’année 2024 (hors déviation 2023)
 
-###### en Md€
-
 <!-- tableau id=p036-t151 pages=36 -->
-en Md€
+- **Titre** : en Md€
 
 |  | Écart 2024 hors déviation 2023 (e) | Effet de la révision des mesures nouvelles, de périmètre et de transfert (h) | Effet de la révision de la croissance spontanée (i) = e - h |
 | --- | --- | --- | --- |
@@ -890,9 +872,9 @@ en Md€
 | Dont autre taxes intérieures nettes (dont TICFE, TICGN) | 1,8 | 4,7 | -2,9 |
 | Dont autres taxes (ligne 1799) 49 | -2,3 | -2,1 | -0,2 |
 | Recettes fiscales nettes | -13,6 | 5,6 | -19,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^49]: 49 Cette catégorie est constituée de 0,2 Md€ de renforcement du malus CO2 et de 1,9 Md€ correspondant à une mesure désignée sous l’intitulé « autres taxes ». Ce montant correspond à la prévision de plus-value liée à l’augmentation des tarifs de l’accise sur les gaz naturels (ex-TICGN). Cette plus-value a ensuite été classée dans les recettes des « autres taxes intérieures » (voir supra page 30).
 
@@ -1090,10 +1072,8 @@ La Cour formule les recommandations suivantes :
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi de la recommandation formulée au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p046-t161 pages=46 -->
-Annexe n° 1 :  suivi de la recommandation formulée au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 1 :  suivi de la recommandation formulée au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -1108,31 +1088,27 @@ ANNEXES
 
 ##### Annexe n° 2 : l’impôt sur le revenu
 
-###### Tableau n° 10 : prévision et exécution de l’impôt sur le revenu (en Md€)
-
 <!-- tableau id=p047-t174 pages=47 -->
-Tableau n° 10 :  prévision et exécution de l’impôt sur le revenu (en Md€)
+- **Titre** : Tableau n° 10 :  prévision et exécution de l’impôt sur le revenu (en Md€)
 
 | Exécution 2023 | PLF 2024 | LFI 2024 | LFG 2024 | Exécution 2024 | Écart 2023-2024 | En % |
 | --- | --- | --- | --- | --- | --- | --- |
 | 88,6 | 94,1 | 93,4 | 88,2 | 88,0 | - 0,6 | - 0,7 % |
+
+- **Source** : Cour des comptes d’après documents budgétaires
 <!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
-
-###### Tableau n° 11 : décomposition de l’évolution de l’impôt sur le revenu en prévision et en exécution (en Md€)
-
 <!-- tableau id=p047-t294 pages=47 -->
-Tableau n° 11 :  décomposition de l’évolution de l’impôt sur le revenu en prévision et en exécution (en Md€)
+- **Titre** : Tableau n° 11 :  décomposition de l’évolution de l’impôt sur le revenu en prévision et en exécution (en Md€)
 
 |  | Recettes 2023 | Évolution spontanée | Total mesures | Recettes 2024 |
 | --- | --- | --- | --- | --- |
 | PLF 2024 | 90,7 | \+3,3 | \+ 0,1 | 94,1 |
 | Exécution | 88,6 | - 0,6 | 0 | 88,0 |
 | Écart | - 2,1 | - 3,9 | - 0,1 | - 6,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Graphique n° 13 : recettes budgétaires nettes d’impôt sur le revenu entre 2007 et 2024 (en Md€)
 
@@ -1175,31 +1151,27 @@ Source : Cour des comptes d’après documents budgétaires
 
 ##### Annexe n° 3 : l’impôt sur les sociétés
 
-###### Tableau n° 12 : prévision et exécution de l’impôt sur les sociétés (en Md€)
-
 <!-- tableau id=p048-t174 pages=48 -->
-Tableau n° 12 :  prévision et exécution de l’impôt sur les sociétés (en Md€)
+- **Titre** : Tableau n° 12 :  prévision et exécution de l’impôt sur les sociétés (en Md€)
 
 | Exécution 2023 | PLF 2024 | LFI 2024 | LFG 2024 | Exécution 2024 | Écart 2023-2024 | En % |
 | --- | --- | --- | --- | --- | --- | --- |
 | 56,8 | 72,2 | 72,0 | 57,7 | 57,4 | \+ 0,6 | \+ 1,1 % |
+
+- **Source** : Cour des comptes d’après documents budgétaires
 <!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
-
-###### Tableau n° 13 : décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution (en Md€)
-
 <!-- tableau id=p048-t295 pages=48 -->
-Tableau n° 13 :  décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution (en Md€)
+- **Titre** : Tableau n° 13 :  décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution (en Md€)
 
 |  | Recettes 2023 | Évolution spontanée | Total mesures | Recettes 2024 |
 | --- | --- | --- | --- | --- |
 | PLF 2024 | 61,3 | \+ 10 | \+ 0,8 | 72,2 |
 | Exécution | 56,8 | - 0,1 | \+ 0,7 | 57,4 |
 | Écart | - 4,5 | - 10,1 | - 0,1 | - 14,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Graphique n° 14 : recettes budgétaires nettes d’impôt sur les sociétés entre 2007 et 2024 (en Md€)
 
@@ -1239,31 +1211,27 @@ ANNEXES
 
 ##### Annexe n° 4 : la taxe sur la valeur ajoutée
 
-###### Tableau n° 14 : prévision et exécution de la taxe sur la valeur ajoutée (en Md€)
-
 <!-- tableau id=p049-t174 pages=49 -->
-Tableau n° 14 :  prévision et exécution de la taxe sur la valeur ajoutée (en Md€)
+- **Titre** : Tableau n° 14 :  prévision et exécution de la taxe sur la valeur ajoutée (en Md€)
 
 | Exécution 2023 | PLF 2024 | LFI 2024 | LFG 2024 | Exécution 2024 | Écart 2023-2024 | En % |
 | --- | --- | --- | --- | --- | --- | --- |
 | 95,2 | 100,4 | 100,8 | 95,6 | 96,8 | \+ 1,6 | \+1,7 % |
+
+- **Source** : Cour des comptes d’après documents budgétaires
 <!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
-
-###### Tableau n° 15 : décomposition de l’évolution de la taxe sur la valeur ajoutée en prévision et en exécution (en Md€)
-
 <!-- tableau id=p049-t294 pages=49 -->
-Tableau n° 15 :  décomposition de l’évolution de la taxe sur la valeur ajoutée en prévision et en exécution (en Md€)
+- **Titre** : Tableau n° 15 :  décomposition de l’évolution de la taxe sur la valeur ajoutée en prévision et en exécution (en Md€)
 
 |  | Recettes 2023 | Évolution spontanée | Total mesures | Recettes 2024 |
 | --- | --- | --- | --- | --- |
 | PLF 2024 | 96,3 | \+ 3,8 | \+ 0,3 | 100,4 |
 | Exécution | 95,2 | \+ 0,9 | \+ 0,7 | 96,8 |
 | Écart | - 1,1 | - 2,9 | \+0,4 | - 3,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Graphique n° 15 : recettes budgétaires nettes de taxe sur la valeur ajoutée entre 2007 et 2024 (en Md€)
 
@@ -1305,33 +1273,29 @@ Source : Cour des comptes d’après documents budgétaires
 
 ###### Tableau n° 16 : prévision et exécution de la fraction « produits énergétiques »
 
-###### de l’accise sur les énergies (en Md€)
-
 <!-- tableau id=p050-t204 pages=50 -->
-de l’accise sur les énergies (en Md€)
+- **Titre** : de l’accise sur les énergies (en Md€)
 
 | Exécution 2023 | PLF 2024 | LFI 2024 | LFG 2024 | Exécution 2024 | Écart 2023-2024 | En % |
 | --- | --- | --- | --- | --- | --- | --- |
 | 16,8 | 16,4 | 15,4 | 15,9 | 16,0 | - 0,8 | - 4,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Tableau n° 17 : décomposition de l’évolution de la fraction « produits énergétiques »
 
-###### de l’accise sur les énergies (en Md€)
-
 <!-- tableau id=p050-t324 pages=50 -->
-de l’accise sur les énergies (en Md€)
+- **Titre** : de l’accise sur les énergies (en Md€)
 
 |  | Recettes 2023 | Évolution spontanée | Total mesures | Recettes 2024 |
 | --- | --- | --- | --- | --- |
 | PLF 2024 | 16,4 | 0 | 0 | 16,4 |
 | Exécution | 16,8 | \+ 0,1 | - 0,9 | 16,0 |
 | › Écart | \+ 0,4 | \+ 0,1 | - 0,9 | - 0,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Graphique n° 16 : recettes budgétaires nettes de la fraction « produits énergétiques »
 
@@ -1379,31 +1343,27 @@ ANNEXES
 
 ##### Annexe n° 6 : les autres recettes fiscales
 
-###### Tableau n° 18 : prévision et exécution des autres recettes fiscales (en Md€)
-
 <!-- tableau id=p051-t174 pages=51 -->
-Tableau n° 18 :  prévision et exécution des autres recettes fiscales (en Md€)
+- **Titre** : Tableau n° 18 :  prévision et exécution des autres recettes fiscales (en Md€)
 
 | Exécution 2023 | PLF 2024 | LFI 2024 | LFG 2024 | Exécution 2024 | Écart 2023-2024 | En % |
 | --- | --- | --- | --- | --- | --- | --- |
 | 65,5 | 66,3 | 66,9 | 65,9 | 67,5 | \+ 2,0 | \+ 3,1 % |
+
+- **Source** : Cour des comptes d’après documents budgétaires
 <!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
-
-###### Tableau n° 19 : décomposition de l’évolution des autres recettes fiscales (en Md€)
-
 <!-- tableau id=p051-t281 pages=51 -->
-Tableau n° 19 :  décomposition de l’évolution des autres recettes fiscales (en Md€)
+- **Titre** : Tableau n° 19 :  décomposition de l’évolution des autres recettes fiscales (en Md€)
 
 |  | Recettes 2023 | Évolution spontanée | Total mesures | Recettes 2024 |
 | --- | --- | --- | --- | --- |
 | PLF 2024 | 67,4 | \+ 1,4 | - 2,5 | 66,3 |
 | Exécution | 65,5 | - 1,1 | \+ 3,1 | 67,5 |
 | Écart | - 1,9 | - 2,5 | \+ 5,6 | \+ 1,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Graphique n° 17 : recettes budgétaires nettes des autres recettes fiscales entre 2007 et 2024 (en Md€)
 

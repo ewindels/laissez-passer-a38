@@ -187,10 +187,8 @@ La qualité de la gestion des ressources humaines est un facteur clef de la mise
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
-### OBJECTIF : Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
-
 <!-- tableau id=p013-t219 pages=13 -->
-OBJECTIF : Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
+- **Titre** : OBJECTIF : Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -237,10 +235,8 @@ L’année 2013 est marquée par un taux de réussite au baccalauréat élevé :
 
 Ainsi, l’objectif reformulé en 2005 de conduire 80 % d’une génération au niveau du baccalauréat est très largement atteint puisqu’en 2013, ce sont 84 % des jeunes qui ont atteint le niveau de la terminale. Ceci masque cependant des faiblesses structurelles du système éducatif français, qui doit lutter plus efficacement contre les déterminismes sociaux et territoriaux. Le niveau global des compétences des élèves formés en France doit être amélioré pour parvenir à davantage d’équité dans la réussite scolaire et pour pouvoir inscrire le pays dans une trajectoire de croissance structurelle forte.
 
-### Indicateur 141-1.2 et indicateur 139-2.5 : Proportion de jeunes âgées de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs publics et privé)
-
 <!-- tableau id=p014-t629 pages=14 -->
-Indicateur 141-1.2 et indicateur 139-2.5 : Proportion de jeunes âgées de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs publics et privé)
+- **Titre** : Indicateur 141-1.2 et indicateur 139-2.5 : Proportion de jeunes âgées de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs publics et privé)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -261,10 +257,8 @@ Indicateur 141-1.2 et indicateur 139-2.5 : Proportion de jeunes âgées de 18 à
 
 La lutte contre le décrochage scolaire est une priorité, afin de garantir l'égalité des chances, faire en sorte que chaque jeune puisse construire son avenir professionnel et réussir sa vie en société. Trop de jeunes sortent du système scolaire sans qualification. En 2012, 11,4 % des jeunes âgés de 18 à 24 ans ont quitté le système scolaire sans diplôme ou uniquement avec le diplôme national du brevet. Si cet indicateur place la France dans une position favorable au sein de l’Union Européenne, il reste en deçà de l'objectif de réduction de l'abandon scolaire à 10 %, poursuivi dans le cadre de la stratégie « Europe 2020 » pour améliorer les niveaux d'éducation - objectif que la France s’est engagée à atteindre. Cette situation de décrochage scolaire est source de difficultés sociales et économiques majeures. C’est pourquoi, le ministère de l’éducation nationale a mis en place un dispositif « Formation-qualification-emploi » (FOQUALE) qui a permis à 20 000 décrocheurs d’être de retour en formation initiale diplômante et à 3 000 jeunes d’effectuer un service civique en 2013.
 
-### Indicateur 141-1.3 et indicateur 139-2.3 : Taux d’accès au brevet (champs publics et privés)
-
 <!-- tableau id=p015-t295 pages=15 -->
-Indicateur 141-1.3 et indicateur 139-2.3 : Taux d’accès au brevet (champs publics et privés)
+- **Titre** : Indicateur 141-1.3 et indicateur 139-2.3 : Taux d’accès au brevet (champs publics et privés)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -625,10 +619,8 @@ L’efficacité du service public de l’éducation nationale dépend en grande 
 <!-- p. 28 -->
 <!-- entete-page: 28 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p028-t203 pages=28 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -661,7 +653,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 : Proportion d’élèves maîtrisant en fin de CE1 les compétences du palier 1 du socle commun
 
 <!-- tableau id=p029-t280 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -724,7 +716,7 @@ Les taux de maîtrise de la compétence 2 (pratique d’une langue vivante étra
 ### INDICATEUR 1.3 : Proportion d’élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p030-t478 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,7 +747,7 @@ La prévision 2013 a été réactualisée pour tenir compte de la diminution, mo
 ### INDICATEUR 1.4 : Taux de redoublement
 
 <!-- tableau id=p031-t153 pages=31 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -787,7 +779,7 @@ L’indicateur 1.2 concerne l’acquisition des compétences du socle au palier 
 ### INDICATEUR 2.1 : Écarts des pourcentages d’élèves maîtrisant, en fin de CE1, les compétences 1 et 3 du palier 1 du socle commun, entre ECLAIR et hors Éducation prioritaire, et entre Réseaux réussite scolaire et hors Éducation prioritaire
 
 <!-- tableau id=p033-t239 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -833,7 +825,7 @@ Il a été décidé qu’à partir du PAP 2014, l’évaluation de chaque niveau
 ### INDICATEUR 2.2 : Écarts des pourcentages d’élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 2) entre ECLAIR et hors EP, et entre RRS et hors EP
 
 <!-- tableau id=p034-t160 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -877,7 +869,7 @@ Il a été décidé qu’à partir du PAP 2014, l’évaluation de chaque niveau
 ### INDICATEUR 2.3 : Écarts des pourcentages d’élèves entrant en 6ème avec au moins un an de retard, en ECLAIR / hors EP, et en RRS / hors EP
 
 <!-- tableau id=p035-t160 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -918,7 +910,7 @@ Le programme ÉCLAIR a remplacé à la rentrée scolaire 2011 les « réseaux am
 ### INDICATEUR 2.4 : Écarts des taux d’encadrement (nombre d’élèves par classe) entre ECLAIR, RRS, et hors EP
 
 <!-- tableau id=p035-t575 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -941,7 +933,7 @@ Cet indicateur vise à rendre compte de l’effort de compensation fait en direc
 ### INDICATEUR 2.5 : Évolution de la scolarisation des élèves handicapés du premier degré
 
 <!-- tableau id=p036-t311 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -973,7 +965,7 @@ Après avoir baissé entre 2010 et 2012, le taux de couverture des notifications
 ### INDICATEUR 3.1 : Pourcentage de postes spécialisés en CLIS occupés par des enseignants spécialisés ou en cours de spécialisation
 
 <!-- tableau id=p038-t555 pages=38 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,7 +994,7 @@ Depuis, les progrès réalisés dans la remontée et le traitement des données 
 ### INDICATEUR 3.2 : Efficacité et efficience du remplacement des personnels enseignants en congés pour maladie ou maternité
 
 <!-- tableau id=p039-t160 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1046,7 +1038,7 @@ Dans le cadre des mesures d'urgence adoptées pour la rentrée 2012, 181 postes 
 ### INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p040-t432 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,7 +1061,7 @@ Cet indicateur est construit à partir des taux d'encadrement des 30 académies 
 ### INDICATEUR 4.2 : Part du potentiel enseignant en responsabilité d’une classe
 
 <!-- tableau id=p041-t148 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1109,10 +1101,8 @@ L’indicateur 4.2 mesure la part du potentiel enseignant en responsabilité eff
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p042-t254 pages=42 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,10 +1130,8 @@ L’indicateur 4.2 mesure la part du potentiel enseignant en responsabilité eff
 <!-- p. 43 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 140 Enseignement scolaire public du premier degré 43 -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t254 pages=43 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1173,10 +1161,8 @@ L’indicateur 4.2 mesure la part du potentiel enseignant en responsabilité eff
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t255 pages=44 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1198,10 +1184,8 @@ L’indicateur 4.2 mesure la part du potentiel enseignant en responsabilité eff
 | Total des AE consommées |  |  | 18 263 636 270 | 29 784 863 | 90 973 | 16 996 704 |  | 18 310 508 810 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t534 pages=44 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1248,10 +1232,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 46 -->
 <!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p046-t236 pages=46 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1278,10 +1260,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p046-t672 pages=46 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2012 | Autorisations d’engagement › Prévues en LFI pour 2013 | Crédits de paiement › Ouvertes en 2013 | Crédits de paiement › Ouverts en 2012 | Crédits de paiement › Prévus en LFI pour 2013 | Crédits de paiement › Ouverts en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1295,10 +1275,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p047-t250 pages=47 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1307,10 +1285,8 @@ DÉCRETS  DE TRANSFERT
 | Total | 1 209 600 |  | 1 209 600 |  |  | 1 105 741 |  | 1 105 741 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p047-t379 pages=47 -->
-DÉCRETS  DE VIREMENT
+- **Titre** : DÉCRETS  DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1319,30 +1295,24 @@ DÉCRETS  DE VIREMENT
 | Total | 12 600 000 |  | 12 600 000 |  |  | 730 312 |  | 730 312 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p047-t508 pages=47 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 51 067 |  | 51 067 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p047-t616 pages=47 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 1 677 965 |  | 1 166 696 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p047-t725 pages=47-48 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1358,10 +1328,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 48 -->
 <!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p048-t266 pages=48 -->
-OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1373,20 +1341,16 @@ OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 | Total | 0 | 57 505 | 0 | 57 505 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p048-t431 pages=48 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  |  |  |  | 123 584 555 |  | 123 584 555 |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p048-t540 pages=48 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1398,10 +1362,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p049-t221 pages=49 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1515,10 +1477,8 @@ Les consommations en ETPT intègrent l’effet en 2013 des mesures intervenues �
 <!-- p. 52 -->
 <!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p052-t137 pages=52 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -1528,10 +1488,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 30 600 000 | 29 558 720 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p052-t277 pages=52 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p052-t277 pages=52 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1560,10 +1519,8 @@ Les sorties du programme sont inférieures à la prévision : 9 671 départs ré
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p053-t507 pages=53 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -1581,10 +1538,8 @@ Commentaires : Par convention, la rubrique « Services régionaux » a été com
 <!-- p. 54 -->
 <!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p054-t135 pages=54 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -1599,10 +1554,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Transferts de gestion |  |  | 21 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p054-t321 pages=54 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1632,10 +1585,8 @@ La ligne « Débasage de dépenses au profil atypique » correspond à la dépen
 <!-- p. 55 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 55 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p055-t135 pages=55 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1650,10 +1601,8 @@ COÛTS ENTRÉE-SORTIE
 
 L’indemnité de garantie individuelle du pouvoir d’achat (GIPA), prévue par le décret n° 2008-539 du 6 juin 2008 modifié, a été versée à 7 930 enseignants du premier degré pour un coût de 10 M€, cotisations au régime additionnel de la fonction publique (RAFP) comprises.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p055-t362 pages=55 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1679,10 +1628,8 @@ Les coûts des mesures catégorielles figurant dans le tableau s’entendent hor
 
 Le GVT solde s’élève 175 M€ (dont 106 M€ hors CAS et 69 M€ au titre de la contribution au CAS «  Pensions ») contre une prévision en LFI de 62,7 M€ (dont 35,9 M€ hors CAS « Pensions » et 26,8 M€ de CAS « Pensions »).
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p056-t210 pages=56 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -1702,10 +1649,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère a été de 482,9 M€. Le montant de la cotisation au titre du Fonds national d’aide au logement (FNAL) a été de 46,7 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p056-t651 pages=56 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1732,7 +1677,7 @@ L’exécution 2013 révèle un taux de consommation très élevé : 97,84 % des
 Les dépenses pédagogiques recouvrent des activités complémentaires à l’enseignement et des partenariats dans les domaines artistique, littéraire, culturel et scientifique, l’enseignement des langues vivantes et le développement des technologies de l’information et de la communication pour l’enseignement (TICE) à l’école. Elles concernent également des actions plus spécifiques comme l’éducation à la santé (hygiène, lutte contre l’obésité…), à la sécurité (premiers secours, sécurité domestique ou dans l’espace routier, risques majeurs…), à l’environnement (tri des déchets, écologie, développement durable…), ou encore la connaissance du patrimoine (monuments, jardins, archives diverses…). Certaines actions pédagogiques liées aux besoins éducatifs particuliers dans l’enseignement du premier degré sont également financées sur ces crédits.
 
 <!-- tableau id=p057-t671 pages=57 -->
-Ces dépenses, qui s’élèvent à 5 230 827 €, sont réparties comme suit :
+- **Titre** : Ces dépenses, qui s’élèvent à 5 230 827 €, sont réparties comme suit :
 
 |  | titre 3 | titre 5 | titre 6 | total |
 | --- | --- | --- | --- | --- |
@@ -1763,10 +1708,8 @@ Ces dépenses de fonctionnement correspondent au remboursement des frais de dép
 <!-- p. 59 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 59 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p059-t170 pages=59 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1777,7 +1720,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p059-t409 pages=59 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1810,10 +1753,8 @@ L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoin
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Enseignement pré-élémentaire
-
 <!-- tableau id=p061-t207 pages=61 -->
-ACTION n° 01 : Enseignement pré-élémentaire
+- **Titre** : ACTION n° 01 : Enseignement pré-élémentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1821,10 +1762,8 @@ ACTION n° 01 : Enseignement pré-élémentaire
 | Crédits de paiement 4 860 458 102 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 486 013 | 4 860 944 115 | 4 882 476 660 | 572 926 | 4 883 049 586 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p061-t353 pages=61 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1833,10 +1772,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement courant imputées sur cette action correspondent au financement des actions pédagogiques et des frais de déplacement des enseignants de l’enseignement pré-élémentaire. Crédits pédagogiques : 0,29 M€ (0,25 M€ prévus en LFI) (cf. autres coûts synthétiques). Frais de déplacement : 0,14 M€ (0,16 M€ prévus en LFI) (cf. autres coûts synthétiques).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t565 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1849,10 +1786,8 @@ Les crédits d’intervention prévus en LFI concernaient la réserve parlementa
 <!-- p. 62 -->
 <!-- entete-page: 62 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 02 : Enseignement élémentaire
-
 <!-- tableau id=p062-t147 pages=62 -->
-ACTION n° 02 : Enseignement élémentaire
+- **Titre** : ACTION n° 02 : Enseignement élémentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1862,10 +1797,8 @@ ACTION n° 02 : Enseignement élémentaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t297 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1879,10 +1812,8 @@ Crédits pédagogiques : 3,88 M€ (0,87 M€ prévus en LFI) (cf. autres coûts
 
 Frais de déplacement : 1,79  M€ (1,81 M€ prévus en LFI) (cf. autres coûts synthétiques).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p062-t492 pages=62 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1891,10 +1822,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d’investissement (0,66 M€) concernent l’achat de matériels informatiques dont la dépense unitaire est supérieure à 10 000 € (seuil d’immobilisation) dans le cadre d’actions pédagogiques relevant des TICE. Ce montant est comptabilisé dans les crédits pédagogiques (cf. autres coûts synthétiques).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p062-t626 pages=62 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1924,10 +1853,8 @@ Un protocole d’accord, pour la période 2012-2013, a été signé le 1er déce
 | Crédits de paiement 1 704 169 908 3 451 345 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 1 707 621 253 | 1 372 431 274 | 3 198 302 | 1 375 629 576 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t607 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1939,10 +1866,8 @@ Les crédits de fonctionnement de l’action 03 « Besoins éducatifs particulie
 <!-- p. 64 -->
 <!-- entete-page: 64 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t150 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1961,10 +1886,8 @@ Les crédits d’intervention prévus en LFI concernaient la réserve parlementa
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p064-t482 pages=64 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1976,10 +1899,8 @@ Les crédits de fonctionnement de l’action 04 « Formation des personnels ense
 <!-- p. 65 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 65 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t150 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1997,10 +1918,8 @@ Les crédits consommés sur le titre 6 correspondent à la subvention versée à
 | Crédits de paiement 1 587 549 009 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 1 587 549 009 | 1 382 103 886 | 1 868 | 1 382 105 754 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p065-t469 pages=65 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2021,10 +1940,8 @@ Il s’agit d’imputations erronées. Ces dépenses concernent essentiellement 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p066-t193 pages=66 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2043,10 +1960,8 @@ Les dépenses de l’action 06 « Pilotage et encadrement pédagogique » porten
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p066-t496 pages=66 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2117,10 +2032,9 @@ déconcentrées
 <!-- p. 68 -->
 <!-- entete-page: 68 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p068-t157 pages=68 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p068-t157 pages=68 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -2139,7 +2053,7 @@ PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 Note explicative
 
 <!-- tableau id=p068-t415 pages=68 -->
-Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
+- **Titre** : Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
 
 | Date de signature | Numéro de décret de transfert | Impact total en CP du DT sur le programme | Part considérée en analyse des coûts | Commentaire |
 | --- | --- | --- | --- | --- |
@@ -2153,7 +2067,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p068-t638 pages=68 unite="(en milliers d’euros)" -->
+<!-- tableau id=p068-t638 pages=68 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 4 883 050 | \+780 393 | \+206 089 | 5 869 531 | \+20,2 % |
@@ -2169,7 +2085,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 69 -->
 <!-- entete-page: PLR 2013 Enseignement scolaire public du premier degré ANALYSE DES COÛTS Programme n° 140 69 -->
 
-<!-- tableau id=p069-t123 pages=69 unite="(en milliers d’euros)" -->
+<!-- tableau id=p069-t123 pages=69 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -649 299 |
@@ -2186,10 +2104,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 309 / Entretien des bâtiments de l’État | -3 685 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p069-t380 pages=69 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p069-t380 pages=69 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2013 Crédits complets (2) | Exécution 2013 Dépenses complètes (5) | Exécution 2012 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2013 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2013 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre dépenses complètes 2012-2013 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2227,7 +2144,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p071-t606 pages=71 unite="(en milliers d’euros)" -->
+<!-- tableau id=p071-t606 pages=71 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -2244,7 +2163,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- p. 72 -->
 <!-- entete-page: 72 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLR 2013 -->
 
-<!-- tableau id=p072-t123 pages=72 unite="(en milliers d’euros)" -->
+<!-- tableau id=p072-t123 pages=72 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -641 877 |  |
@@ -2268,7 +2189,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p072-t410 pages=72 unite="(en milliers d’euros)" -->
+<!-- tableau id=p072-t410 pages=72 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 32 | 58 | 26 | 81,2 % |
@@ -2333,10 +2256,8 @@ La valorisation de l’enseignement professionnel et la modernisation de l’off
 <!-- p. 77 -->
 <!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 141 Enseignement scolaire public du second degré 77 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p077-t177 pages=77-78 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2465,7 +2386,7 @@ Source des données : MEN – DEPP Mode de calcul : Champ : Enseignements public
 ### INDICATEUR 1.4 : Proportion d’élèves maîtrisant en fin de troisième les compétences du socle commun
 
 <!-- tableau id=p080-t606 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2502,7 +2423,7 @@ Il a été décidé, qu’à partir du PAP 2014, l’évaluation de chaque nivea
 ### INDICATEUR 1.5 : Proportion des jeunes de 15 ans "ayant d’importantes difficultés de lecture" (dont le niveau 1 de lecture est inférieur ou égal à 1 aux tests de PISA)
 
 <!-- tableau id=p081-t372 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2528,7 +2449,7 @@ Source des données : MEN –DEPP Mode de calcul : Champ : enseignements public 
 ### INDICATEUR 1.6 : Taux d’accès à un bac général ou technologique des élèves de 2nde générale et technologique (GT)
 
 <!-- tableau id=p082-t160 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2544,7 +2465,7 @@ Mode de calcul : Champ : Établissements du second degré public et privé dépe
 ### INDICATEUR 1.7 : Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves et apprentis de 1ère année des cycles de formation correspondants
 
 <!-- tableau id=p082-t405 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2566,7 +2487,7 @@ Source des données : MEN – DEPP Mode de calcul : Champ : enseignements public
 ### INDICATEUR 1.8 : Proportions d’élèves en classes terminales des filières scientifiques et techniques
 
 <!-- tableau id=p083-t148 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2604,7 +2525,7 @@ L'indicateur 1.8. a été supprimé au PAP 2014 car il vient désormais en contr
 ### INDICATEUR 1.9 : Taux de redoublement
 
 <!-- tableau id=p083-t658 pages=83 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2627,7 +2548,7 @@ Mode de calcul : Champ : Enseignement public, hors SEGPA (section d’enseigneme
 ### INDICATEUR 1.10 : Proportion d’élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p084-t210 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2662,7 +2583,7 @@ La proportion d’élèves maîtrisant en fin de troisième les compétences du 
 ### INDICATEUR 2.1 : Réussite des élèves issus de familles appartenant aux PCS défavorisées
 
 <!-- tableau id=p087-t215 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2683,7 +2604,7 @@ Source des données : MEN – DEPP (et MESR – SIES pour le sous-indicateur 2) 
 ### INDICATEUR 2.2 : Écarts des pourcentages d’élèves maîtrisant, en fin de troisième, les compétences 1 et 3 du socle commun (palier 3) entre ECLAIR et hors Éducation prioritaire et entre Réseaux de réussite scolaire et hors Éducation prioritaire
 
 <!-- tableau id=p088-t172 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2707,7 +2628,7 @@ Source des données : MEN – DEPP Mode de calcul : Champ : Enseignement public,
 ### INDICATEUR 2.3 : Écart des taux de réussite au brevet, en ECLAIR - hors EP et en RRS - hors EP
 
 <!-- tableau id=p089-t148 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2726,7 +2647,7 @@ Mode de calcul : Champ : Enseignement public, France métropolitaine + DOM Cet i
 ### INDICATEUR 2.4 : Écart des taux d’encadrement en collège (Élèves par division) en ECLAIR - hors EP et en RRS - hors EP
 
 <!-- tableau id=p089-t484 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2744,7 +2665,7 @@ Source des données : MEN – DEPP Mode de calcul : Champ : Enseignement public,
 ### INDICATEUR 2.5 : Évolution de la scolarisation des élèves handicapés du second degré
 
 <!-- tableau id=p090-t148 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2771,7 +2692,7 @@ L’indicateur 2.4, qui mesure l’effort consenti au bénéfice des collèges d
 ### INDICATEUR 3.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur
 
 <!-- tableau id=p091-t566 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2790,7 +2711,7 @@ Source des données : MEN – DEPP, MESR – SIES Mode de calcul : Champ : Bache
 ### INDICATEUR 3.2 : Taux de poursuite des bacheliers technologiques vers un BTS ou vers un DUT
 
 <!-- tableau id=p092-t148 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2805,7 +2726,7 @@ Source des données : MEN – DEPP, MESR – SIES Mode de calcul : Champ : Ensei
 ### INDICATEUR 3.3 : Taux de poursuite des bacheliers professionnels vers un BTS
 
 <!-- tableau id=p092-t373 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2819,7 +2740,7 @@ Source des données : MEN – DEPP, MESR – SIES Mode de calcul : Champ : Ensei
 ### INDICATEUR 3.4 : Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d’emploi
 
 <!-- tableau id=p092-t571 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2849,7 +2770,7 @@ Le taux de poursuite des nouveaux bacheliers 2012 dans l’enseignement supérie
 ### INDICATEUR 4.1 : Taux de certification des bénéficiaires du dispositif validation des acquis de l’expérience (VAE)
 
 <!-- tableau id=p094-t215 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2875,7 +2796,7 @@ Les résultats de validation varient fortement avec le diplôme visé. Cinq dipl
 ### INDICATEUR 5.1 : Efficacité et efficience du remplacement des personnels enseignants en congés pour maladie ou maternité
 
 <!-- tableau id=p095-t374 pages=95 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2890,7 +2811,7 @@ Source des données : MEN – DGRH Mode de calcul : Champ : Second degré de l�
 ### INDICATEUR 5.2 : Pourcentage de postes spécialisés (coordonnateurs ULIS) occupés par des enseignants spécialisés ASH ou en cours de spécialisation
 
 <!-- tableau id=p095-t703 pages=95 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2907,7 +2828,7 @@ Source des données : MEN - DGESCO Mode de calcul : Champ : Enseignement public,
 ### INDICATEUR 5.3 : Proportion des personnels qui enseignent au collège au moins deux matières
 
 <!-- tableau id=p096-t221 pages=96 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2930,7 +2851,7 @@ L’efficacité de l’utilisation du potentiel de remplacement (indicateur 5.1)
 ### INDICATEUR 6.1 : Nombre d’académies bénéficiant d’une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p097-t215 pages=97 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2946,7 +2867,7 @@ Cet indicateur est construit à partir de la situation relative de la dotation e
 ### INDICATEUR 6.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
 
 <!-- tableau id=p097-t627 pages=97 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2965,7 +2886,7 @@ Dénominateur = potentiel total des moyens exprimé en heures : ce potentiel en 
 ### INDICATEUR 6.3 : Pourcentage d’heures d’enseignement non assurées (pour indisponibilité des locaux, absence d’enseignants non remplacés)
 
 <!-- tableau id=p098-t209 pages=98 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2980,7 +2901,7 @@ Source des données : MEN – DEPP Mode de calcul : Champ : Enseignement public,
 ### INDICATEUR 6.4 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p098-t534 pages=98 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3011,10 +2932,8 @@ La poursuite des efforts afin d’optimiser les moyens alloués permet désormai
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p100-t254 pages=100 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3054,10 +2973,8 @@ La poursuite des efforts afin d’optimiser les moyens alloués permet désormai
 <!-- p. 101 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 141 Enseignement scolaire public du second degré 101 -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p101-t254 pages=101 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3099,10 +3016,8 @@ La poursuite des efforts afin d’optimiser les moyens alloués permet désormai
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p102-t255 pages=102 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3139,10 +3054,8 @@ La poursuite des efforts afin d’optimiser les moyens alloués permet désormai
 <!-- p. 103 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 141 Enseignement scolaire public du second degré 103 -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p103-t254 pages=103 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3207,10 +3120,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 105 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 141 Enseignement scolaire public du second degré 105 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p105-t236 pages=105 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3237,10 +3148,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p105-t672 pages=105 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2012 | Autorisations d’engagement › Prévues en LFI pour 2013 | Crédits de paiement › Ouvertes en 2013 | Crédits de paiement › Ouverts en 2012 | Crédits de paiement › Prévus en LFI pour 2013 | Crédits de paiement › Ouverts en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3254,10 +3163,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p106-t250 pages=106 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3268,10 +3175,8 @@ DÉCRETS  DE TRANSFERT
 | Total | 698 707 | 92 022 | 698 707 | 92 022 |  | 1 710 544 |  | 1 710 544 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p106-t403 pages=106 -->
-DÉCRETS  DE VIREMENT
+- **Titre** : DÉCRETS  DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3280,30 +3185,24 @@ DÉCRETS  DE VIREMENT
 | Total |  |  |  |  | 21 860 200 | 2 705 213 | 21 860 200 | 2 705 213 |
 <!-- /tableau -->
 
-### DÉCRETS D’ANNULATION
-
 <!-- tableau id=p106-t532 pages=106 -->
-DÉCRETS D’ANNULATION
+- **Titre** : DÉCRETS D’ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 23/12/2013 |  |  |  |  | 168 000 000 |  | 168 000 000 |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p106-t640 pages=106 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 28 568 |  | 28 568 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p106-t749 pages=106 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3313,10 +3212,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUI
 <!-- p. 107 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 141 Enseignement scolaire public du second degré 107 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p107-t163 pages=107 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3328,10 +3225,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 598 846 | 0 | 598 846 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p107-t328 pages=107 -->
-OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3345,20 +3240,16 @@ OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 | Total | 0 | 456 651 | 0 | 456 651 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p107-t517 pages=107 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  |  |  |  | 300 292 290 |  | 300 292 290 |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p107-t625 pages=107 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3374,10 +3265,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2013 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2013.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p108-t342 pages=108 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p108-t342 pages=108 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -3388,10 +3278,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | Coût total des dépenses fiscales2 |  | 38 | 35 | 38 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p108-t518 pages=108-109 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p108-t518 pages=108-109 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -3420,10 +3309,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p110-t221 pages=110 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3550,10 +3437,8 @@ Les consommations en ETPT, intègrent l’effet en 2013 des mesures intervenues 
 
 -une sous consommation des emplois d’assistants étrangers de 420 ETPT, - l’effet de la sur réalisation du schéma d’emplois 2012, à hauteur de 730 ETP qui se poursuit sur les huit premiers mois de l’année ; - une sous consommation, à compter de la rentrée scolaire 2013, des emplois de stagiaires créés par la loi de finances. Une partie des admissibles de la session exceptionnelle des concours 2014 organisée en 2013 n'a pas signé de contrat ; - une sous consommation liée à des vacances de poste en cours d’année qui ne sont pas immédiatement pourvus par des recrutements d’agents non titulaires.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p113-t282 pages=113 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -3564,10 +3449,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | FDC et ADP prévus | 10 000 |  |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p113-t432 pages=113 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p113-t432 pages=113 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3602,10 +3486,8 @@ Les sorties du programme 141 réalisées en 2013 (16 667 ETP) sont supérieures 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p115-t162 pages=115 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -3620,10 +3502,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 Les enseignants du second degré, les personnels de direction et les personnels non enseignants affectés dans des établissements scolaires qui ne constituent pas des opérateurs de l'État sont imputés dans la rubrique « services régionaux ». Dans la rubrique « Autres » figurent les enseignants rémunérés par les rectorats et affectés sur un poste adapté au centre national d'enseignement à distance (CNED).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p115-t389 pages=115 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -3675,10 +3555,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 La ligne « Débasage de dépenses au profil atypique » correspond à la dépense en 2012 liée au paiement de l’indemnité de garantie individuelle du pouvoir d’achat (GIPA) (-44,0 M€), aux retenues pour fait de grève (15,5 M€), à l’abrogation de la loi TEPA (-91,8 M€), à la mise en œuvre du jour de carence (23,3 M€) et aux rétablissements de crédits (7,8 M€) et à l’économie liée à la sous-consommation des emplois de Master 2 (15,7 M€). La ligne « Rebasage de dépenses au profil atypique hors GIPA » correspond à l’économie en 2013 liée aux retenues pour fait de grève (-6,9 M€), à la mise en œuvre du jour de carence (-30,1 M€) et aux rétablissements de crédits (-1,6 M€), ainsi qu’au reliquat de la dépense occasionnée par la loi TEPA (+0,2 M€). La ligne « Autres variations de dépenses de personnel » correspond principalement à la variation 2013/2012 des dépenses effectuées au titre des indemnités hors GIPA et mesures catégorielles indemnitaires (-8,0 M€), des heures supplémentaires (13,4 M€), des vacations de formation (7,9 M€), des rémunérations accessoires pour activités pédagogiques (12,5 M€), des prestations sociales (7,1 M€) et des variations sur diverses autres dépenses.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p116-t499 pages=116 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 |  | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -3700,10 +3578,8 @@ L’indemnité de garantie individuelle du pouvoir d’achat (GIPA), prévue par
 
 Afin de tenir compte des augmentations au 1er janvier 2013 du salaire minimum de croissance, le décret n° 2013-33 du 10 janvier 2013 a modifié le minimum de traitement de la fonction publique. Ce relèvement s’est traduit par une dépense supplémentaire de 2,2 M€ hors CAS « Pensions ».
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p117-t199 pages=117 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3733,10 +3609,8 @@ Le GVT solde s’élève 143 M€ (dont 88,2 M€ hors CAS « Pensions » et 54,
 <!-- p. 118 -->
 <!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p118-t137 pages=118 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -3756,10 +3630,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %) a été de 728,5 M€. Le montant de la cotisation au titre du Fonds national d’aide au logement (FNAL) a été de 70,7 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p118-t571 pages=118 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -3798,7 +3670,7 @@ Les effectifs d’élèves de la rentrée scolaire 2013-2014 (métropole, DOM et
 ### Crédits pédagogiques destinés aux EPLE : 72,13 M€
 
 <!-- tableau id=p119-t508 pages=119 -->
-Le montant total des crédits pédagogiques destinés aux EPLE s’est élevé à 72,13 M€ selon la répartition suivante :
+- **Titre** : Le montant total des crédits pédagogiques destinés aux EPLE s’est élevé à 72,13 M€ selon la répartition suivante :
 
 | Actions | Consommation 2013 | dont transferts directs aux EPLE |
 | --- | --- | --- |
@@ -3832,7 +3704,7 @@ Outre l’achat de manuels scolaires, les subventions versées aux EPLE permette
 <!-- /tableau -->
 
 <!-- tableau id=p120-t390 pages=120 -->
-Dépenses par destination - Année 2012
+- **Titre** : Dépenses par destination - Année 2012
 
 |  |  |
 | --- | --- |
@@ -4019,10 +3891,8 @@ L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoin
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Enseignement en collège
-
 <!-- tableau id=p124-t204 pages=124 -->
-ACTION n° 01 : Enseignement en collège
+- **Titre** : ACTION n° 01 : Enseignement en collège
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4032,10 +3902,8 @@ ACTION n° 01 : Enseignement en collège
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p124-t353 pages=124 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4046,20 +3914,16 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 7,70 M€ (cf. coûts synthétiques transversaux). Les autres dépenses de fonctionnement, soit 3,58 M€, correspondent au versement de subventions pour charges de service public, dont 1,97 M€ à l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé) dans le cadre de la contribution de l’État au fonds interministériel de prévention de la délinquance (FIPD), ainsi qu’à l’achat et à la maintenance de matériels informatiques (micro-ordinateurs, serveurs…). Conformément aux directives du ministère de l’économie et des finances, les versements aux opérateurs de l’État ont été comptabilisés en subventions pour charges de service public alors qu’en LFI ces dépenses étaient prévues sous forme de transferts directs aux opérateurs.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p124-t596 pages=124 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État |  | -2 804 |  | -2 804 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p124-t692 pages=124 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4083,10 +3947,8 @@ Les transferts aux collectivités territoriales correspondent, d’une part, à 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p125-t447 pages=125 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4096,10 +3958,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 2,52 M€ (cf. coûts synthétiques transversaux). Les autres dépenses de fonctionnement, soit 2,7 M€, correspondent à des dépenses pédagogiques à hauteur de 1,96 M€ (notamment achats de micro-ordinateurs, serveurs, logiciels et maintenance de matériels informatiques), aux dépenses relatives à la certification en anglais et en espagnol (0,63 M€) et au financement, sous forme de subvention pour charges de service public au niveau central, de la convention avec les Instituts d’études politiques (IEP) dans le cadre du programme d’études intégrées en faveur des jeunes issus de milieux modestes ou défavorisés (0,1 M€).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p125-t656 pages=125 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4112,10 +3972,8 @@ Cette dépense correspond à l’acquisition de matériels techniques et informa
 <!-- p. 126 -->
 <!-- entete-page: 126 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p126-t150 pages=126 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4128,10 +3986,8 @@ Les transferts aux collectivités territoriales correspondent, d’une part, à 
 
 Les transferts aux autres collectivités correspondent à des subventions versées à des associations, à des établissements publics, à des GIP et à des organismes étrangers, notamment dans le cadre d’actions internationales.
 
-### ACTION n° 03 : Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p126-t378 pages=126 -->
-ACTION n° 03 : Enseignement professionnel sous statut scolaire
+- **Titre** : ACTION n° 03 : Enseignement professionnel sous statut scolaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4141,10 +3997,8 @@ ACTION n° 03 : Enseignement professionnel sous statut scolaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p126-t528 pages=126 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4157,10 +4011,8 @@ Frais de déplacement : 0,86 M€ (cf. coûts synthétiques transversaux).
 
 Les autres dépenses de fonctionnement, soit 0,84 M€, correspondent à des marchés et conventions d’études, ainsi qu’à l’achat de matériels informatiques.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p126-t689 pages=126 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4172,10 +4024,8 @@ Cette dépense correspond à l’acquisition de logiciels.
 <!-- p. 127 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 127 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p127-t150 pages=127 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4187,10 +4037,8 @@ Les transferts aux collectivités territoriales correspondent, d’une part, à 
 
 Les transferts aux autres collectivités, à hauteur de 0,03 M€, correspondent à des subventions versées à des GIP, associations qui apportent localement leur concours à des activités pédagogiques.
 
-### ACTION n° 04 : Apprentissage
-
 <!-- tableau id=p127-t366 pages=127 -->
-ACTION n° 04 : Apprentissage
+- **Titre** : ACTION n° 04 : Apprentissage
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4200,10 +4048,8 @@ ACTION n° 04 : Apprentissage
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p127-t516 pages=127 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4211,10 +4057,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | 29 270 |  | 29 270 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p127-t624 pages=127 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4230,10 +4074,8 @@ Les transferts aux collectivités territoriales : Ces crédits participent au fi
 
 Les transferts aux autres collectivités : Pour satisfaire les besoins particuliers en structures d’apprentissage, l’État finance les CFA à recrutement national créés dans les cas suivants : formations à faibles effectifs, dispersion des apprentis sur tout le territoire, nécessité d’une infrastructure lourde particulière, formations spécifiques. Pour l’année 2013, compte tenu de la poursuite de la régionalisation des CFA à recrutement nationaux, seuls deux CFA ont été subventionnés et ont accueilli 431 apprentis. La consommation 2013, soit 0,76 M€, correspond à des subventions versées à des GIP et à des associations, pour l’essentiel les CFA nationaux.
 
-### ACTION n° 05 : Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p128-t278 pages=128 -->
-ACTION n° 05 : Enseignement post-baccalauréat en lycée
+- **Titre** : ACTION n° 05 : Enseignement post-baccalauréat en lycée
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4243,10 +4085,8 @@ ACTION n° 05 : Enseignement post-baccalauréat en lycée
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p128-t428 pages=128 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4256,10 +4096,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement correspondent à des dépenses pédagogiques.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p128-t550 pages=128 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4272,10 +4110,8 @@ Les transferts aux collectivités territoriales correspondent, d’une part, à 
 <!-- p. 129 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 129 -->
 
-### ACTION n° 06 : Besoins éducatifs particuliers
-
 <!-- tableau id=p129-t147 pages=129 -->
-ACTION n° 06 : Besoins éducatifs particuliers
+- **Titre** : ACTION n° 06 : Besoins éducatifs particuliers
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4285,10 +4121,8 @@ ACTION n° 06 : Besoins éducatifs particuliers
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p129-t297 pages=129 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4298,10 +4132,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 0,20 M€ (cf. coûts synthétiques transversaux). La dépense effectuée au titre des subventions pour charges de service public correspond au versement, au niveau central, d’une subvention au Centre régional de documentation pédagogique de Lille dans le cadre d’une convention relative au service édition adaptée qui a pour objet de transcrire, d’adapter et de produire en braille des ouvrages, des manuels scolaires, etc…
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p129-t494 pages=129 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4314,10 +4146,8 @@ Cette action regroupe les crédits consacrés aux besoins éducatifs dans le cad
 <!-- p. 130 -->
 <!-- entete-page: 130 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 07 : Aide à l’insertion professionnelle
-
 <!-- tableau id=p130-t147 pages=130 -->
-ACTION n° 07 : Aide à l’insertion professionnelle
+- **Titre** : ACTION n° 07 : Aide à l’insertion professionnelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4327,10 +4157,8 @@ ACTION n° 07 : Aide à l’insertion professionnelle
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p130-t297 pages=130 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4339,10 +4167,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 0,11 M€ (cf. coûts synthétiques transversaux).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p130-t419 pages=130 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4366,10 +4192,8 @@ Elles ont été réparties ainsi : - transferts aux collectivités territoriales
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p131-t206 pages=131 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4378,10 +4202,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 1,21 M€ (cf. coûts synthétiques transversaux).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p131-t328 pages=131 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4389,7 +4211,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p131-t460 pages=131 -->
-Polynésie française : 0,01 M€ (cf. coûts synthétiques transversaux). ACTION n° 09 : Formation continue des adultes et validation des acquis de l’expérience
+- **Titre** : Polynésie française : 0,01 M€ (cf. coûts synthétiques transversaux). ACTION n° 09 : Formation continue des adultes et validation des acquis de l’expérience
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4399,10 +4221,8 @@ Polynésie française : 0,01 M€ (cf. coûts synthétiques transversaux). ACTIO
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p131-t610 pages=131 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4415,10 +4235,8 @@ Frais de déplacement : 0,08 M€ (cf. autres coûts synthétiques transversaux)
 <!-- p. 132 -->
 <!-- entete-page: 132 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p132-t150 pages=132 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4429,7 +4247,7 @@ DÉPENSES D’INTERVENTION
 Les dépenses d’intervention réalisées sous forme de subventions versées aux GIP-FCIP se répartissent entre les dispositifs suivants :
 
 <!-- tableau id=p132-t325 pages=132 -->
--validation des acquis de l’expérience : 1,58 M€ ; - formation continue des adultes : 0,68 M€. ACTION n° 10 : Formation des personnels enseignants et d’orientation
+- **Titre** : -validation des acquis de l’expérience : 1,58 M€ ; - formation continue des adultes : 0,68 M€. ACTION n° 10 : Formation des personnels enseignants et d’orientation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4439,10 +4257,8 @@ Les dépenses d’intervention réalisées sous forme de subventions versées au
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p132-t474 pages=132 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4456,10 +4272,8 @@ Les dépenses de fonctionnement, soit 16,26 M€, se répartissent de la manièr
 
 L’écart entre la prévision et la consommation s’explique notamment par la poursuite des efforts de rationalisation des frais d’organisation liées aux priorités retenues par les académies en matière de frais de déplacement et de crédits pédagogiques (cf. autres coûts synthétiques transversaux).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p132-t695 pages=132 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4471,10 +4285,8 @@ Cette dépense correspond à l’acquisition de matériels informatiques.
 <!-- p. 133 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 133 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p133-t150 pages=133 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4492,10 +4304,8 @@ Polynésie française : 0,11 M€ (cf. coûts synthétiques transversaux). Les a
 | Crédits de paiement 1 391 154 239 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  | 0 | 1 391 154 239 | 1 334 710 124 | 4 121 | 1 334 714 245 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p133-t507 pages=133 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4503,7 +4313,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p133-t639 pages=133 -->
-Il s’agit d’imputations erronées qui concernent les frais de déplacement des personnels. ACTION n° 12 : Pilotage, administration et encadrement pédagogique
+- **Titre** : Il s’agit d’imputations erronées qui concernent les frais de déplacement des personnels. ACTION n° 12 : Pilotage, administration et encadrement pédagogique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4516,10 +4326,8 @@ Il s’agit d’imputations erronées qui concernent les frais de déplacement d
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p134-t193 pages=134 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4528,10 +4336,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 6,15 M€ (cf. coûts synthétiques transversaux). Polynésie française : 0,02 M€ (cf. coûts synthétiques transversaux).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p134-t341 pages=134 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4539,7 +4345,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p134-t473 pages=134 -->
-Il s’agit de dépenses pédagogiques. ACTION n° 13 : Personnels en situations diverses
+- **Titre** : Il s’agit de dépenses pédagogiques. ACTION n° 13 : Personnels en situations diverses
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4547,10 +4353,8 @@ Il s’agit de dépenses pédagogiques. ACTION n° 13 : Personnels en situations
 | Crédits de paiement | 54 436 470 | 0 | 54 436 470 | 119 852 556 | 121 | 119 852 677 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p134-t580 pages=134 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4645,10 +4449,9 @@ déconcentrées
 <!-- p. 136 -->
 <!-- entete-page: 136 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p136-t182 pages=136 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p136-t182 pages=136 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -4673,7 +4476,7 @@ PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 Note explicative
 
 <!-- tableau id=p136-t555 pages=136 -->
-Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
+- **Titre** : Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
 
 | Date de signature | Numéro de décret de transfert | Impact total en CP du DT sur le programme | Part considérée en analyse des coûts | Commentaire |
 | --- | --- | --- | --- | --- |
@@ -4690,7 +4493,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p137-t218 pages=137 unite="(en milliers d’euros)" -->
+<!-- tableau id=p137-t218 pages=137 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement en collège | 10 682 699 | \+2 193 292 | \+450 219 | 13 326 211 | \+24,7 % |
@@ -4709,7 +4514,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 29 880 939 | 0 | -507 673 | 29 373 266 | -1,7 % |
 <!-- /tableau -->
 
-<!-- tableau id=p137-t502 pages=137 unite="(en milliers d’euros)" -->
+<!-- tableau id=p137-t502 pages=137 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) | \+507 673 |  |
@@ -4732,10 +4539,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 138 -->
 <!-- entete-page: 138 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2013 -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p138-t143 pages=138 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p138-t143 pages=138 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4845,7 +4651,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p142-t456 pages=142 unite="(en milliers d’euros)" -->
+<!-- tableau id=p142-t456 pages=142 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -4868,7 +4676,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- p. 143 -->
 <!-- entete-page: PLR 2013 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 143 -->
 
-<!-- tableau id=p143-t123 pages=143 unite="(en milliers d’euros)" -->
+<!-- tableau id=p143-t123 pages=143 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | \+521 650 |
@@ -4894,7 +4704,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p143-t437 pages=143 unite="(en milliers d’euros)" -->
+<!-- tableau id=p143-t437 pages=143 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 187 | 270 | 83 | 44,4 % |
@@ -4992,7 +4804,7 @@ Cet indicateur vise à sensibiliser l’ensemble de la communauté éducative à
 ### INDICATEUR 1.1 : Taux d’absentéisme des élèves
 
 <!-- tableau id=p149-t256 pages=149 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5008,7 +4820,7 @@ Source des données : MEN - DEPP Mode de calcul : Champ : enseignement public, F
 ### INDICATEUR 1.2 : Proportion d’actes de violence grave signalés
 
 <!-- tableau id=p149-t546 pages=149 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5034,7 +4846,7 @@ Le sous-indicateur relatif au premier degré n’étant pas renseigné, il a ét
 ### INDICATEUR 1.3 : Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL)
 
 <!-- tableau id=p150-t160 pages=150 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5077,7 +4889,7 @@ Après une participation en hausse, de 38,2 % à 41,3 % aux élections d’octob
 ### INDICATEUR 2.1 : Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année
 
 <!-- tableau id=p153-t623 pages=153 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5130,7 +4942,7 @@ S’agissant de l’éducation à la santé et aux comportements responsables, l
 ### INDICATEUR 3.1 : Qualité de vie perçue des élèves de troisième
 
 <!-- tableau id=p155-t215 pages=155 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5168,7 +4980,7 @@ Les données présentées permettent de distinguer les réponses des élèves ne
 ### INDICATEUR 3.2 : Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves handicapés
 
 <!-- tableau id=p156-t160 pages=156 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5212,10 +5024,8 @@ L’indicateur 3.1 mesure la qualité de vie perçue des élèves de classes de 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p158-t254 pages=158 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5238,10 +5048,8 @@ L’indicateur 3.1 mesure la qualité de vie perçue des élèves de classes de 
 | Total des AE consommées |  |  | 1 855 332 332 | 37 215 546 | 29 159 | 2 335 192 655 | 4 227 769 692 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p158-t530 pages=158 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5269,10 +5077,8 @@ L’indicateur 3.1 mesure la qualité de vie perçue des élèves de classes de 
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p159-t255 pages=159 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5292,10 +5098,8 @@ L’indicateur 3.1 mesure la qualité de vie perçue des élèves de classes de 
 | Total des AE consommées |  |  | 1 771 800 414 | 37 234 349 | 2 143 646 623 |  | 3 952 681 386 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p159-t516 pages=159 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5339,10 +5143,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 161 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l’élève 161 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p161-t236 pages=161 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5368,10 +5170,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p161-t652 pages=161 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2012 | Autorisations d’engagement › Prévues en LFI pour 2013 | Crédits de paiement › Ouvertes en 2013 | Crédits de paiement › Ouverts en 2012 | Crédits de paiement › Prévus en LFI pour 2013 | Crédits de paiement › Ouverts en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5385,10 +5185,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p162-t274 pages=162 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5398,40 +5196,32 @@ DÉCRETS  DE TRANSFERT
 | Total | 300 000 | 67 007 000 | 300 000 | 67 007 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p162-t415 pages=162 -->
-DÉCRETS  DE VIREMENT
+- **Titre** : DÉCRETS  DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/12/2013 |  | 9 198 992 |  | 9 198 992 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D’ANNULATION
-
 <!-- tableau id=p162-t523 pages=162 -->
-DÉCRETS D’ANNULATION
+- **Titre** : DÉCRETS D’ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 23/12/2013 |  |  |  |  | 500 000 |  | 500 000 |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p162-t632 pages=162 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 345 516 |  | 345 516 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p162-t740 pages=162 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5441,10 +5231,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUI
 <!-- p. 163 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l’élève 163 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p163-t163 pages=163 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5453,20 +5241,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 4 817 105 | 0 | 4 817 105 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p163-t292 pages=163 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  | 5 200 |  | 5 200 | 15 198 729 |  | 15 198 729 |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p163-t401 pages=163 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5482,10 +5266,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2013 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2013.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p164-t342 pages=164 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p164-t342 pages=164 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -5497,10 +5280,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | Coût total des dépenses fiscales4 |  | 230 | 235 | 235 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p164-t510 pages=164 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p164-t510 pages=164 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -5519,10 +5301,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p165-t221 pages=165 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5589,10 +5369,8 @@ Concernant le titre 2, la réserve de précaution, calculée sur la base d’un 
 <!-- p. 167 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 167 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p167-t143 pages=167 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5617,10 +5395,8 @@ Précisions méthodologiques
 
 La mesure de périmètre de 58 ETPT sur la catégorie personnels d'accompagnement et de suivi des élèves correspond aux assistants d’éducation chargés de l’accompagnement des élèves en situation de handicap, qui à l’issue de leur contrat de 6 ans, ont bénéficié depuis le 1er septembre 2013 d’un contrat rémunéré sur les crédits du titre 2. Durant leur contrat à durée déterminée, ces personnels étaient rémunérés par les établissements publics locaux d’enseignement sur des crédits autres titres. Les consommations en ETPT intègrent l’effet 2013 des mesures intervenues à la rentrée scolaire 2012 (2/3 d’année), l’effet des mesures intervenues à la rentrée scolaire 2013 (1/3 d’année), ainsi que l’impact des mesures intervenues en janvier 2013 en année pleine (créations, suppressions, transferts). La sous-consommation du plafond d’emplois du programme (-573 ETPT soit 1,6 % des emplois du programme), s’explique principalement par : - la sous-consommation d’emplois de stagiaires master 2 en responsabilité (62 ETPT) ; - des vacances d’emplois de personnels médico-sociaux en diminution par rapport à 2012 ; - un effet frictionnel concernant la catégorie « personnels d’accompagnement », qui s’explique par le renouvellement des contrats d’AVS-i arrivés à échéance (effet « cycle »). En effet, les effectifs d’AVS-i diminuent chaque année à la rentrée et se reconstituent progressivement tout au long de l’année scolaire ; - par ailleurs, les assistants d’éducation chargés de l’accompagnement des élèves en situation de handicap, qui à l’issue de leur contrat de 6 ans, ont bénéficié d’un contrat à durée indéterminée, sont rémunérés sur les crédits du titre 2, depuis le 1er septembre 2013 (58 ETPT). Durant leur contrat à durée déterminée, ces personnels étaient rémunérés par les établissements publics locaux d’enseignement sur des crédits hors titre 2.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p167-t632 pages=167 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -5633,10 +5409,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 168 -->
 <!-- entete-page: 168 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p168-t149 pages=168 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p168-t149 pages=168 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5662,10 +5437,8 @@ Les sorties du programme sont supérieures aux prévisions LFI (écart de +76 ET
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p169-t162 pages=169 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -5680,10 +5453,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 Les personnels affectés dans des établissements scolaires qui ne font pas partie des opérateurs de l’État sont imputés sur la rubrique « Services régionaux ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p169-t365 pages=169 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -5739,10 +5510,8 @@ L’indemnité de garantie individuelle du pouvoir d’achat, prévue par le dé
 
 Afin de tenir compte des augmentations au 1er janvier 2013 du salaire minimum de croissance, le décret n° 2013-33 du 10 janvier 2013 a modifié le minimum de traitement de la fonction publique. Ce relèvement s’est traduit par une dépense supplémentaire de 4,0 M€ dont 2,9 M€ hors CAS et 1,1 M€ au titre du CAS « Pensions ».
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p170-t613 pages=170 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 |  | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -5755,10 +5524,8 @@ COÛTS ENTRÉE-SORTIE
 <!-- p. 171 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 171 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p171-t135 pages=171 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5785,10 +5552,8 @@ Les coûts des mesures catégorielles figurant dans le tableau s’entendent hor
 
 Le GVT solde est de 12,0 M€ (dont 7,3 M€ hors CAS « Pensions » et 4,7 M€ au titre du CAS « Pensions »), contre une prévision de 5,0 M€ en LFI 2013.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p171-t696 pages=171 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -5811,10 +5576,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires (taux de 5,4 %) s’est élevé à 44,78 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) s’est élevé à 4,26 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p172-t449 pages=172 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -5842,7 +5605,9 @@ En 2013, une dotation de 0,3 M€ était inscrite en LFI 2013 pour les personnel
 
 Le montant des dépenses s’élève à 5,1 M€ et se répartit comme suit : - une dépense de 0,1 M€ a été réalisée pour les personnels d’accompagnement ; - les déplacements des personnels de santé s’élèvent à 2,3 M€, dont 1,2 M€ pour les médecins et 1,1 M€ pour les infirmières ; - 1,2 M€ ont été mobilisés pour les déplacements des auxiliaires de vie scolaire en charge de l’accompagnement individuel des élèves handicapés ; - 1,4 M€ ont été nécessaires pour assurer les déplacements des assistants de service social.
 
-<!-- tableau id=p173-t356 pages=173 unite="(en M€)" -->
+<!-- tableau id=p173-t356 pages=173 -->
+- **Unité** : (en M€)
+
 |  |  |
 | --- | --- |
 | Action 01 - Vie scolaire et éducation à la responsabilité | 0,1 |
@@ -5999,10 +5764,8 @@ L’essentiel de ces consommations sur ce programme s’effectue en AE=CP. Cepen
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Vie scolaire et éducation à la responsabilité
-
 <!-- tableau id=p176-t204 pages=176 -->
-ACTION n° 01 : Vie scolaire et éducation à la responsabilité
+- **Titre** : ACTION n° 01 : Vie scolaire et éducation à la responsabilité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6012,10 +5775,8 @@ ACTION n° 01 : Vie scolaire et éducation à la responsabilité
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p176-t353 pages=176 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6028,10 +5789,8 @@ Les dépenses de fonctionnement, autres que celles de personnel prévues à haut
 
 -les cotisations : 5,3 M€ ont été payés à l’URSSAF au titre des cotisations pour assurer les élèves au titre des accidents du travail pendant le temps scolaire.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p176-t692 pages=176 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6085,10 +5844,8 @@ Il s’agit de la participation de l’État à la rémunération de 141 maître
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p178-t666 pages=178 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6100,10 +5857,8 @@ Les dépenses de fonctionnement concernent principalement les frais de déplacem
 <!-- p. 179 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 179 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p179-t150 pages=179 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6126,10 +5881,8 @@ C’est dans le cadre de ces dispositifs que 2,5 M€ ont permis de couvrir les 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p179-t552 pages=179 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6160,20 +5913,16 @@ Les frais de déplacement : 1,2 M€ (cf. coûts synthétiques transversaux).
 
 Le ministère de l’éducation nationale verse des frais de gestion à l’ASP en exécution des conventions concernant les contrats aidés. Ces frais de gestion sont imputés en fonctionnement alors que les subventions correspondantes relèvent du titre 6. La dépense s’élève au total à 2 M€ et représente 1,2 % des sommes versées par l’ASP aux EPLE.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p180-t365 pages=180 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État |  | 29 159 |  | 29 159 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p180-t462 pages=180 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6218,10 +5967,8 @@ Les subventions de fonctionnement versées aux maisons départementales des pers
 <!-- p. 182 -->
 <!-- entete-page: 182 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 04 : Action sociale
-
 <!-- tableau id=p182-t160 pages=182 -->
-ACTION n° 04 : Action sociale
+- **Titre** : ACTION n° 04 : Action sociale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6231,10 +5978,8 @@ ACTION n° 04 : Action sociale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p182-t310 pages=182 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6244,10 +5989,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement autres que celles de personnel (1,4 M€) correspondent aux frais de déplacement des assistants de service social (cf. coûts synthétiques transversaux).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p182-t453 pages=182 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6298,10 +6041,8 @@ En gestion 2013, la dépense relative aux fonds sociaux (29,9 M€) est inférie
 <!-- p. 184 -->
 <!-- entete-page: 184 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 05 : Internats d’excellence et établissements à la charge de l’Etat
-
 <!-- tableau id=p184-t147 pages=184 -->
-ACTION n° 05 : Internats d’excellence et établissements à la charge de l’Etat
+- **Titre** : ACTION n° 05 : Internats d’excellence et établissements à la charge de l’Etat
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6311,10 +6052,8 @@ ACTION n° 05 : Internats d’excellence et établissements à la charge de l’
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p184-t297 pages=184 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6324,10 +6063,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement, pour un montant de 0,5 M€, auraient dû être imputées en dépenses d’intervention.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p184-t417 pages=184 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6379,10 +6116,8 @@ Conformément aux dispositions de la convention du 14 novembre 2011, il est pré
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p185-t675 pages=185 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6395,10 +6130,8 @@ Les dépenses de fonctionnement pour un montant total de 0,5 M€ auraient dû �
 <!-- p. 186 -->
 <!-- entete-page: 186 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p186-t150 pages=186 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6546,10 +6279,9 @@ déconcentrées
 <!-- p. 190 -->
 <!-- entete-page: 190 Vie de l’élève Programme n° 230 ANALYSE DES COÛTS PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p190-t182 pages=190 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p190-t182 pages=190 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -6567,7 +6299,7 @@ PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 Note explicative
 
 <!-- tableau id=p190-t451 pages=190 -->
-Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
+- **Titre** : Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
 
 | Date de signature | Numéro de décret de transfert | Impact total en CP du DT sur le programme | Part considérée en analyse des coûts | Commentaire |
 | --- | --- | --- | --- | --- |
@@ -6582,7 +6314,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p190-t703 pages=190-191 unite="(en milliers d’euros)" -->
+<!-- tableau id=p190-t703 pages=190-191 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Vie scolaire et éducation à la responsabilité | 2 221 025 |  | \+96 914 | 2 317 939 | \+4,4 % |
@@ -6597,7 +6331,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 191 -->
 <!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 230 Vie de l’élève 191 -->
 
-<!-- tableau id=p191-t244 pages=191 unite="(en milliers d’euros)" -->
+<!-- tableau id=p191-t244 pages=191 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -98 421 |
@@ -6615,10 +6351,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 102 / Accès et retour à l’emploi | \+67 000 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p191-t516 pages=191 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p191-t516 pages=191 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2013 Crédits complets (2) | Exécution 2013 Dépenses complètes (5) | Exécution 2012 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2013 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2013 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre dépenses complètes 2012-2013 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6673,7 +6408,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p193-t270 pages=193 unite="(en milliers d’euros)" -->
+<!-- tableau id=p193-t270 pages=193 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -6686,7 +6423,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 | Total | 4 347 321 |  | \+99 530 | 4 446 850 | \+2,3 % | 4 146 353 | \+300 498 | \+7,2 % |
 <!-- /tableau -->
 
-<!-- tableau id=p193-t477 pages=193 unite="(en milliers d’euros)" -->
+<!-- tableau id=p193-t477 pages=193 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -99 530 |
@@ -6714,7 +6453,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p194-t197 pages=194 unite="(en milliers d’euros)" -->
+<!-- tableau id=p194-t197 pages=194 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 132 | 111 | -21 | -15,9 % |
@@ -6800,10 +6541,8 @@ Enfin, l’objectif 5 du programme, « disposer d’un potentiel d’enseignants
 
 Ainsi, la réforme de la formation initiale des enseignants s’applique aussi bien aux futurs enseignants des écoles publiques et des EPLE qu’aux futurs maîtres du privé qui passent les mêmes concours et bénéficient de la même formation continue. Ainsi, à la rentrée scolaire de septembre 2013, la LFI pour 2013 avait-elle prévu l’arrivée dans les établissements privés sous contrat de contractuels admissibles dont la rémunération, à la charge de l’État, représentait 876 ETP. Ces moyens nouveaux ont notamment permis l’accroissement du nombre d’académies bénéficiant d’une dotation en personnels équilibrée (indicateur 5.2).
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p198-t336 pages=198 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -6853,7 +6592,7 @@ INDICATEUR 4.4 Ecarts de pourcentages entre les jeunes en situation d’emploi 7
 ### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les compétences du palier 1 du socle commun
 
 <!-- tableau id=p200-t280 pages=200 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6919,7 +6658,7 @@ Les prochaines valeurs de réalisation pour le palier 2 seront donc renseignées
 ### INDICATEUR 1.3 : Proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p201-t442 pages=201 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6946,7 +6685,7 @@ Mode de calcul : Cet indicateur apprécie globalement la « fluidité » des par
 ### INDICATEUR 1.4 : Taux de redoublement
 
 <!-- tableau id=p202-t153 pages=202 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6987,7 +6726,7 @@ Les indicateurs 1.3 (proportion d’élèves en retard à l’entrée de la sixi
 ### INDICATEUR 2.1 : Proportion d’élèves maîtrisant en fin de 3ème les compétences du socle commun
 
 <!-- tableau id=p203-t215 pages=203 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7022,7 +6761,7 @@ Les valeurs obtenues sont assorties d’intervalles de confiance, calculés au s
 ### INDICATEUR 2.2 : Proportion des jeunes de 15 ans "ayant d’importantes difficultés de lecture" (dont le niveau 1 de lecture est inférieur ou égal à 1 aux tests de PISA)
 
 <!-- tableau id=p204-t160 pages=204 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7082,7 +6821,7 @@ Il s’agit d’un indicateur conjoncturel qui mesure le taux d’accès d’une
 ### INDICATEUR 2.4 : Proportion d’élèves en classes terminales des filières scientifiques et techniques
 
 <!-- tableau id=p205-t148 pages=205 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7181,7 +6920,7 @@ Tous les sous-indicateurs sont calculés selon le même procédé.
 ### INDICATEUR 2.7 : Taux d’accès à un baccalauréat général ou technologique des élèves de 2nde générale ou technologique
 
 <!-- tableau id=p206-t640 pages=206 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7206,7 +6945,7 @@ Il ne s’agit pas du taux d’accès au baccalauréat d’une promotion d’él
 ### INDICATEUR 2.8 : Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves et apprentis de 1ère année des cycles de formation correspondants
 
 <!-- tableau id=p207-t220 pages=207 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | Taux d’accès au diplôme de CAP des élèves de première année de CAP | Unité › % | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7241,7 +6980,7 @@ En ce qui concerne l’apprentissage, les réalisations de l’année N sont con
 ### INDICATEUR 2.9 : Taux de redoublement
 
 <!-- tableau id=p207-t632 pages=207 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7268,7 +7007,7 @@ L’indicateur porte, d’une part sur les quatre niveaux du collège, d’autre
 ### INDICATEUR 2.10 : Proportion d’élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p208-t201 pages=208 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7334,7 +7073,7 @@ S’agissant de la proportion d’élèves entrant en troisième avec au moins u
 ### INDICATEUR 3.1 : Réussite des élèves issus de familles appartenant aux PCS défavorisées
 
 <!-- tableau id=p210-t215 pages=210 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7369,7 +7108,7 @@ Il s’agit du rapport entre le nombre d’enfants de familles appartenant aux P
 ### INDICATEUR 3.2 : Evolution de la scolarisation des élèves handicapés dans l’enseignement primaire et secondaire
 
 <!-- tableau id=p211-t160 pages=211 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7415,7 +7154,7 @@ La proportion d’élèves handicapés scolarisés est en légère progression d
 ### INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur
 
 <!-- tableau id=p212-t289 pages=212 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7447,7 +7186,7 @@ La synthèse de toutes les données recueillies concernant l’année scolaire N
 ### INDICATEUR 4.2 : Taux de poursuite des bacheliers technologiques vers un BTS ou vers un DUT
 
 <!-- tableau id=p212-t577 pages=212 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7475,7 +7214,7 @@ L’exploitation des différentes sources comporte des risques de doubles compte
 ### INDICATEUR 4.3 : Taux de poursuite des bacheliers professionnels vers un BTS
 
 <!-- tableau id=p213-t148 pages=213 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7497,7 +7236,7 @@ L’exploitation des différentes sources comporte des risques de doubles compte
 ### INDICATEUR 4.4 : Ecarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et les 25-49 ans en situation d’emploi
 
 <!-- tableau id=p213-t366 pages=213 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7546,7 +7285,7 @@ Les écarts de pourcentages entre les jeunes en situation d’emploi 7 mois apr�
 ### INDICATEUR 5.1 : Taux de remplacement (des congés maladie ou maternité)
 
 <!-- tableau id=p214-t473 pages=214 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7566,7 +7305,7 @@ Cet indicateur recense le nombre de journées d’absence effectivement remplac�
 ### INDICATEUR 5.2 : Nombre d’académies bénéficiant d’une dotation en personnels équilibrée
 
 <!-- tableau id=p214-t686 pages=214 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7617,10 +7356,8 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p216-t254 pages=216 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7658,10 +7395,8 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- p. 217 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 139 Enseignement privé du premier et du second degrés 217 -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p217-t254 pages=217 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7701,10 +7436,8 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p218-t255 pages=218 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7739,10 +7472,8 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- p. 219 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 139 Enseignement privé du premier et du second degrés 219 -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p219-t254 pages=219 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7804,10 +7535,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 221 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 139 Enseignement privé du premier et du second degrés 221 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p221-t236 pages=221 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7836,10 +7565,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p222-t274 pages=222 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7850,10 +7577,8 @@ DÉCRETS  DE TRANSFERT
 | Total | 6 572 | 3 031 078 | 6 572 | 3 031 078 |  | 494 013 |  | 494 013 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p222-t427 pages=222 -->
-DÉCRETS  DE VIREMENT
+- **Titre** : DÉCRETS  DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7862,20 +7587,16 @@ DÉCRETS  DE VIREMENT
 | Total | 9 260 200 |  | 9 260 200 |  |  | 5 763 467 |  | 5 763 467 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p222-t556 pages=222 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 1 559 520 |  | 1 034 190 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p222-t664 pages=222 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7885,10 +7606,8 @@ LOIS DE FINANCES RECTIFICATIVES
 <!-- p. 223 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 139 Enseignement privé du premier et du second degrés 223 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p223-t137 pages=223 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7900,10 +7619,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p224-t221 pages=224 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8012,10 +7729,8 @@ Précisions méthodologiques
 
 Les consommations exprimées en ETPT, intègrent l’effet en 2013 des mesures intervenues à la rentrée scolaire 2012 (2/3 d’année), l’effet des mesures intervenues à la rentrée scolaire 2013 (1/3 d’année), ainsi que l’impact des mesures intervenues en janvier 2013 en année pleine (créations, suppressions, transferts). Les principaux facteurs d'explication de l'écart à la LFI (-1 036 ETPT soit 0,8 % des moyens du programme) sont : - une sous consommation, à compter de la rentrée scolaire 2013, des emplois de stagiaires liée au fait qu’une partie des admissibles de la session exceptionnelle des concours 2014 organisée en 2013 n'a pas signé de contrat ; - une sous consommation liée principalement à la libération des postes occupés par des maitres délégués durant les périodes de vacances scolaires et aux vacances de postes en cours d’année qui ne sont pas immédiatement pourvues par un recrutement.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p226-t564 pages=226 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -8025,10 +7740,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 38 100 000 | 35 189 636 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p226-t704 pages=226 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p226-t704 pages=226 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8058,10 +7772,8 @@ Les départs en retraite sont légèrement inférieurs aux prévisions (écart d
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p228-t162 pages=228 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -8076,10 +7788,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 Les enseignants affectés dans des établissements d’enseignement, qui ne constituent pas des opérateurs de l’État, sont imputés dans la rubrique « Services régionaux ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p228-t352 pages=228 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -8128,10 +7838,8 @@ Certains enseignants interviennent au titre de plusieurs actions. Les systèmes 
 
 La ligne « Débasage de dépenses au profil atypique» correspond à la dépense 2012 liée au versement de l’indemnité de garantie individuelle de pouvoir d’achat (GIPA) (-9,2 M€), aux retenues pour grèves (+0,6 M€), aux rétablissements de crédits (+2,6 M€), à la mise en œuvre du jour de carence (+4,7 M€), à l’exonération de cotisations sociales sur les heures supplémentaires (-1,0 M€), à l’arriéré AGFF (2006 et 2007) payé en 2012 (-6,2 M€), ainsi qu’à l’économie liée à la sous consommation des emplois de master 2 (3,0 M€). La ligne « Rebasage de dépenses au profil atypique hors GIPA » correspond à l’économie en 2013 liée aux retenues pour fait de grève (-0,4 M€), à la mise en œuvre du jour de carence (-6,4 M€), aux rétablissements de crédits (-1,5 M€) et à la dépense due au solde de l’arriéré AGFF payé en 2013 (4,4 M€). La ligne « Autres » correspond aux variations de la dépense entre 2012 et 2013 au titre des cotisations pour le régime temporaire de retraite des enseignants du privé (RETREP) pour -12,1 M€, à l’augmentation du taux de cotisation employeur au régime additionnel de retraite (+1,5 M€) et du taux de cotisation d’assurance vieillesse des personnels non titulaires de l’enseignement privé (+11,2 M€), aux heures supplémentaires (-1,0 M€), aux vacations (+1,1 M€), aux prestations sociales (-0,8 M€, dont -0,2 M€ au titre des prestations chômage, et -0,6 M€ au titre des allocations décès), ainsi qu’à la variation de diverses dépenses.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p229-t536 pages=229 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8148,10 +7856,8 @@ L’indemnité de garantie individuelle du pouvoir d’achat (GIPA), prévue par
 <!-- p. 230 -->
 <!-- entete-page: 230 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p230-t135 pages=230 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8172,10 +7878,8 @@ Les coûts des mesures catégorielles figurant dans le tableau s’entendent hor
 
 Le GVT solde s’élève à 11,8 M€ hors CAS « Pensions », contre une prévision en LFI de 14,5 M€.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p230-t614 pages=230 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -8202,10 +7906,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère a été de 230,8 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) a été de 21,4 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p231-t516 pages=231 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -8238,10 +7940,8 @@ Par ailleurs, les crédits d’intervention concernant la réserve parlementaire
 <!-- p. 233 -->
 <!-- entete-page: PLR 2013 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 233 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p233-t170 pages=233 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -8252,7 +7952,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p233-t409 pages=233 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8285,10 +7985,8 @@ L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoin
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Enseignement pré-élémentaire
-
 <!-- tableau id=p235-t204 pages=235 -->
-ACTION n° 01 : Enseignement pré-élémentaire
+- **Titre** : ACTION n° 01 : Enseignement pré-élémentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8296,20 +7994,16 @@ ACTION n° 01 : Enseignement pré-élémentaire
 | Crédits de paiement | 442 309 684 | 2 000 | 442 311 684 | 392 947 245 |  | 0 | 392 947 245 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p235-t310 pages=235 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 2 000 |  | 2 000 |  |
 <!-- /tableau -->
 
-### ACTION n° 02 : Enseignement élémentaire
-
 <!-- tableau id=p235-t416 pages=235 -->
-ACTION n° 02 : Enseignement élémentaire
+- **Titre** : ACTION n° 02 : Enseignement élémentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8317,30 +8011,24 @@ ACTION n° 02 : Enseignement élémentaire
 | Crédits de paiement | 1 167 021 732 | 101 000 | 1 167 122 732 | 1 192 964 551 |  | 9 508 | 1 192 974 059 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p235-t523 pages=235 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 9 508 |  | 9 508 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p235-t619 pages=235 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 101 000 |  | 101 000 |  |
 <!-- /tableau -->
 
-### ACTION n° 03 : Enseignement en collège
-
 <!-- tableau id=p235-t725 pages=235 -->
-ACTION n° 03 : Enseignement en collège
+- **Titre** : ACTION n° 03 : Enseignement en collège
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8351,20 +8039,16 @@ ACTION n° 03 : Enseignement en collège
 <!-- p. 236 -->
 <!-- entete-page: 236 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p236-t150 pages=236 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 20 000 |  | 20 000 |  |
 <!-- /tableau -->
 
-### ACTION n° 04 : Enseignement général et technologique en lycée
-
 <!-- tableau id=p236-t256 pages=236 -->
-ACTION n° 04 : Enseignement général et technologique en lycée
+- **Titre** : ACTION n° 04 : Enseignement général et technologique en lycée
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8372,20 +8056,16 @@ ACTION n° 04 : Enseignement général et technologique en lycée
 | Crédits de paiement | 1 199 003 197 | 1 000 | 1 199 004 197 | 1 419 546 405 | 0 | 1 419 546 405 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p236-t363 pages=236 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 1 000 |  | 1 000 |  |
 <!-- /tableau -->
 
-### ACTION n° 05 : Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p236-t469 pages=236 -->
-ACTION n° 05 : Enseignement professionnel sous statut scolaire
+- **Titre** : ACTION n° 05 : Enseignement professionnel sous statut scolaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8393,10 +8073,8 @@ ACTION n° 05 : Enseignement professionnel sous statut scolaire
 | Crédits de paiement | 758 503 784 | 0 | 758 503 784 | 639 570 659 | 0 | 639 570 659 |
 <!-- /tableau -->
 
-### ACTION n° 06 : Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p236-t586 pages=236 -->
-ACTION n° 06 : Enseignement post-baccalauréat en lycée
+- **Titre** : ACTION n° 06 : Enseignement post-baccalauréat en lycée
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8404,10 +8082,8 @@ ACTION n° 06 : Enseignement post-baccalauréat en lycée
 | Crédits de paiement | 258 868 833 | 0 | 258 868 833 | 145 583 777 | 0 | 145 583 777 |
 <!-- /tableau -->
 
-### ACTION n° 07 : Dispositifs spécifiques de scolarisation
-
 <!-- tableau id=p236-t702 pages=236 -->
-ACTION n° 07 : Dispositifs spécifiques de scolarisation
+- **Titre** : ACTION n° 07 : Dispositifs spécifiques de scolarisation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8418,10 +8094,8 @@ ACTION n° 07 : Dispositifs spécifiques de scolarisation
 <!-- p. 237 -->
 <!-- entete-page: PLR 2013 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 237 -->
 
-### ACTION n° 08 : Actions sociales en faveur des élèves
-
 <!-- tableau id=p237-t147 pages=237 -->
-ACTION n° 08 : Actions sociales en faveur des élèves
+- **Titre** : ACTION n° 08 : Actions sociales en faveur des élèves
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8431,10 +8105,8 @@ ACTION n° 08 : Actions sociales en faveur des élèves
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p237-t297 pages=237 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8471,7 +8143,7 @@ Par dispositif, les crédits de bourses se répartissent ainsi :
 <!-- entete-page: 238 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p238-t142 pages=238 -->
-Les principaux déterminants de cette dépense sont :
+- **Titre** : Les principaux déterminants de cette dépense sont :
 
 | Dispositif de bourses | Effectifs 2012/2013 | effectifs 2013/2014 (Métropole et DOM yc Mayotte) | Montant annuel des aides | Coûts prévisionnels PLF 2013 | Coûts constatés en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -8502,10 +8174,8 @@ Fonds sociaux : 2,5 M€ en AE et en CP (3 M€ prévus en LFI) Les fonds sociau
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p239-t193 pages=239 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8517,10 +8187,8 @@ Les « dépenses de fonctionnement autres que celles de personnel » corresponde
 
 Les autres dépenses, soit 0,5 M€, concernent le versement de subventions pour charges de service public à l’Agence nationale pour la cohésion sociale (Acsé) dans le cadre de la contribution de l’État au fonds interministériel de prévention de la délinquance (FIPD).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p239-t369 pages=239 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8639,10 +8307,8 @@ Dans le cadre de la convention n° HC 56-07 du 4 avril 2007 modifiée par avenan
 <!-- p. 242 -->
 <!-- entete-page: 242 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 10 : Formation initiale et continue des enseignants
-
 <!-- tableau id=p242-t147 pages=242 -->
-ACTION n° 10 : Formation initiale et continue des enseignants
+- **Titre** : ACTION n° 10 : Formation initiale et continue des enseignants
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8652,20 +8318,16 @@ ACTION n° 10 : Formation initiale et continue des enseignants
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p242-t297 pages=242 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 35 |  | 35 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p242-t393 pages=242 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8698,10 +8360,8 @@ Par ailleurs, 0,23 M€ ont été destinés au financement de la formation conti
 <!-- p. 243 -->
 <!-- entete-page: PLR 2013 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 243 -->
 
-### ACTION n° 11 : Remplacement
-
 <!-- tableau id=p243-t160 pages=243 -->
-ACTION n° 11 : Remplacement
+- **Titre** : ACTION n° 11 : Remplacement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8709,10 +8369,8 @@ ACTION n° 11 : Remplacement
 | Crédits de paiement | 167 148 407 | 0 | 167 148 407 | 163 389 586 |  | 0 | 163 389 586 |
 <!-- /tableau -->
 
-### ACTION n° 12 : Soutien
-
 <!-- tableau id=p243-t277 pages=243 -->
-ACTION n° 12 : Soutien
+- **Titre** : ACTION n° 12 : Soutien
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8722,10 +8380,8 @@ ACTION n° 12 : Soutien
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p243-t426 pages=243 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8759,10 +8415,8 @@ Ces dépenses d’action sociale financent les aides mises en place au bénéfic
 
 Les visites médicales obligatoires de contrôle, d’expertise et d’embauche des enseignants des établissements privés sous contrat (hors accidents de service et maladies professionnelles) effectuées par un médecin sans lien juridique avec l’État sont assimilées à des prestations de service.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p244-t216 pages=244 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8853,10 +8507,9 @@ déconcentrées
 <!-- p. 246 -->
 <!-- entete-page: 246 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p246-t157 pages=246 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p246-t157 pages=246 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -8880,7 +8533,7 @@ PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 Note explicative
 
 <!-- tableau id=p246-t494 pages=246 -->
-Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
+- **Titre** : Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
 
 | Date de signature | Numéro de décret de transfert | Impact total en CP du DT sur le programme | Part considérée en analyse des coûts | Commentaire |
 | --- | --- | --- | --- | --- |
@@ -8894,7 +8547,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p246-t717 pages=246-247 unite="(en milliers d’euros)" -->
+<!-- tableau id=p246-t717 pages=246-247 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 392 947 | \+29 498 | \+16 285 | 438 730 | \+11,7 % |
@@ -8915,7 +8570,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 247 -->
 <!-- entete-page: PLR 2013 Enseignement privé du premier et du second degrés ANALYSE DES COÛTS Programme n° 139 247 -->
 
-<!-- tableau id=p247-t332 pages=247 unite="(en milliers d’euros)" -->
+<!-- tableau id=p247-t332 pages=247 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -76 554 |
@@ -8933,10 +8590,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 102 / Accès et retour à l’emploi | \+3 000 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p247-t603 pages=247 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p247-t603 pages=247 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2013 Crédits complets (2) | Exécution 2013 Dépenses complètes (5) | Exécution 2012 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2013 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2013 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre dépenses complètes 2012-2013 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8953,7 +8609,9 @@ TABLEAU DE SYNTHÈSE DES RÉSULTATS
 <!-- p. 248 -->
 <!-- entete-page: 248 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2013 -->
 
-<!-- tableau id=p248-t113 pages=248 unite="(en milliers d’euros)" -->
+<!-- tableau id=p248-t113 pages=248 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | [(1) et (2)] | [(4) et (5)] | [(2) et (5)] | [(2) et (5)] | [(7) et (5)] |
@@ -9029,7 +8687,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p250-t686 pages=250-251 unite="(en milliers d’euros)" -->
+<!-- tableau id=p250-t686 pages=250-251 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -9052,7 +8712,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- p. 251 -->
 <!-- entete-page: PLR 2013 Enseignement privé du premier et du second degrés ANALYSE DES COÛTS Programme n° 139 251 -->
 
-<!-- tableau id=p251-t353 pages=251 unite="(en milliers d’euros)" -->
+<!-- tableau id=p251-t353 pages=251 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -59 639 |
@@ -9077,7 +8739,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p251-t654 pages=251 unite="(en milliers d’euros)" -->
+<!-- tableau id=p251-t654 pages=251 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 0 | 0 | 0 | 0 % |
@@ -9210,7 +8874,7 @@ Les résultats 2013 offrent une vision de la politique de maîtrise de la dépen
 ### INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
 <!-- tableau id=p258-t268 pages=258 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9228,7 +8892,7 @@ Champ : France métropolitaine + DOM (enseignement public). Mode de calcul : Pou
 ### INDICATEUR 1.2 : Coût des examens des élèves et des concours de personnels par candidat présent
 
 <!-- tableau id=p258-t548 pages=258 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9303,7 +8967,7 @@ Commentaires techniques
 ### INDICATEUR 2.2 : Taux de stabilité des enseignants en établissement du réseau de l’éducation prioritaire
 
 <!-- tableau id=p262-t148 pages=262 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9342,7 +9006,7 @@ Source des données : SG-SAAM /SG-DGRH / SG-DAF Champ : France métropolitaine +
 ### INDICATEUR 2.4 : Part des surnombres disciplinaires
 
 <!-- tableau id=p263-t148 pages=263 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9401,7 +9065,7 @@ Un sureffectif frictionnel, totalisant 571 ETP et représentant 38 % de l’ense
 ### INDICATEUR 3.1 : Dépense de fonctionnement par agent
 
 <!-- tableau id=p266-t352 pages=266 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9462,7 +9126,7 @@ Source des données : SG-SAAM Champ : France métropolitaine + DOM Mode de calcu
 ### INDICATEUR 3.4 : Respect des coûts et délais des grands projets
 
 <!-- tableau id=p267-t558 pages=267 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9589,10 +9253,8 @@ La fonction achat ministérielle s’articule autour de trois axes : la rational
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p274-t254 pages=274 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9626,10 +9288,8 @@ La fonction achat ministérielle s’articule autour de trois axes : la rational
 <!-- p. 275 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 214 Soutien de la politique de l’éducation nationale 275 -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p275-t254 pages=275 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9665,10 +9325,8 @@ La fonction achat ministérielle s’articule autour de trois axes : la rational
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p276-t255 pages=276 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9699,10 +9357,8 @@ La fonction achat ministérielle s’articule autour de trois axes : la rational
 <!-- p. 277 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 214 Soutien de la politique de l’éducation nationale 277 -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p277-t254 pages=277 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9758,10 +9414,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 279 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 214 Soutien de la politique de l’éducation nationale 279 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p279-t236 pages=279 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9793,10 +9447,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- p. 280 -->
 <!-- entete-page: 280 Soutien de la politique de l’éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p280-t237 pages=280 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2012 | Autorisations d’engagement › Prévues en LFI pour 2013 | Autorisations d’engagement › Ouvertes en 2013 | Crédits de paiement › Ouverts en 2012 | Crédits de paiement › Prévus en LFI pour 2013 | Crédits de paiement › Ouverts en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9810,10 +9462,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p281-t239 pages=281 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9824,30 +9474,24 @@ DÉCRETS  DE TRANSFERT
 | Total | 120 000 | 1 856 | 120 000 | 1 856 |  | 675 000 |  | 675 000 |
 <!-- /tableau -->
 
-### DÉCRETS D’ANNULATION
-
 <!-- tableau id=p281-t392 pages=281 -->
-DÉCRETS D’ANNULATION
+- **Titre** : DÉCRETS D’ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 23/12/2013 |  |  |  |  | 4 000 000 |  | 4 000 000 |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p281-t500 pages=281 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 2 358 389 |  | 2 358 389 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p281-t609 pages=281 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9856,10 +9500,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUI
 | Total |  | 109 250 611 |  | 10 490 088 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p281-t738 pages=281-282 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9880,10 +9522,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 282 -->
 <!-- entete-page: 282 Soutien de la politique de l’éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p282-t338 pages=282 -->
-OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9901,20 +9541,16 @@ OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 | Total | 0 | 3 628 343 | 0 | 3 628 343 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p282-t575 pages=282 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  | 16 500 |  | 16 500 | 12 428 508 |  | 12 428 508 |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p282-t683 pages=282 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9926,10 +9562,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p283-t221 pages=283 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10053,10 +9687,8 @@ Les consommations en ETPT intègrent l’effet en 2013 des mesures intervenues �
 <!-- p. 286 -->
 <!-- entete-page: 286 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p286-t137 pages=286 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -10067,10 +9699,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | FDC et ADP prévus | 200 000 |  |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p286-t288 pages=286 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p286-t288 pages=286 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10097,10 +9728,8 @@ Les sorties sont supérieures aux prévisions de 43 ETP. Le nombre de départs �
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p287-t162 pages=287 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -10115,10 +9744,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 La rubrique « Autres » correspond aux emplois de l'école supérieure de l'éducation nationale, de l’enseignement supérieur et de la recherche, service à compétence nationale dont les personnels sont rémunérés par l'administration centrale.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p287-t377 pages=287 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -10165,10 +9792,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 La ligne « Débasage de dépenses au profil atypique » correspond à la dépense en 2012 liée au paiement de l’indemnité de garantie individuelle du pouvoir d’achat (GIPA) (-2,2 M€), aux retenues pour fait de grèves (+0,05 M€), à la mise en œuvre du jour de carence (+0,62 M€, hors CAS pensions) et aux rétablissements de crédits (+2,5 M€). La ligne « Rebasage de dépenses au profil atypique hors GIPA » correspond à l’économie en 2013 liée aux retenues pour fait de grève (-0,05 M€), à la mise en œuvre du jour de carence (-0,7 M€) et aux rétablissements de crédits (-2,5 M€). La ligne « Autres variations de dépenses de personnel » correspond principalement à la hausse entre 2012 et 2013 des dépenses effectuées au titre des indemnités de jury et concours (+3,6 M€), de diverses autres indemnités hors GIPA (+1,9 M€), des vacations (+0,4 M€), des prestations sociales (+1,0 M€) et des variations sur diverses dépenses.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p288-t410 pages=288 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 |  | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -10186,10 +9811,8 @@ L’indemnité de garantie individuelle du pouvoir d’achat (GIPA), prévue par
 <!-- p. 289 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 289 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p289-t135 pages=289 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10224,10 +9847,8 @@ Le GVT solde s’élève à 3,7 M€ (dont 2,3 M€ hors CAS « Pensions » et 1
 <!-- p. 290 -->
 <!-- entete-page: 290 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p290-t137 pages=290 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -10253,10 +9874,8 @@ L’écart à la LFI correspond à une sous-consommation de 25,6 M€, qui repr�
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %) a été de 30,99 M€. Le montant de la cotisation au titre du Fonds national d’aide au logement (FNAL) a été de 2,98 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p290-t541 pages=290 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -10278,10 +9897,8 @@ La ligne « autres » correspond pour l’essentiel au paiement des allocations 
 <!-- p. 291 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 291 -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p291-t150 pages=291 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -10429,10 +10046,8 @@ Au 31 décembre 2013, le montant des engagements non couverts par des paiements 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Pilotage et mise en oeuvre des politiques éducatives
-
 <!-- tableau id=p294-t204 pages=294 -->
-ACTION n° 01 : Pilotage et mise en oeuvre des politiques éducatives
+- **Titre** : ACTION n° 01 : Pilotage et mise en oeuvre des politiques éducatives
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10440,30 +10055,24 @@ ACTION n° 01 : Pilotage et mise en oeuvre des politiques éducatives
 | Crédits de paiement | 372 625 444 | 239 500 | 372 864 944 | 410 127 497 | 12 710 | 410 140 207 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p294-t310 pages=294 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 12 598 |  | 12 710 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p294-t407 pages=294 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 239 500 |  | 239 500 |  |
 <!-- /tableau -->
 
-### ACTION n° 02 : Évaluation et contrôle
-
 <!-- tableau id=p294-t513 pages=294 -->
-ACTION n° 02 : Évaluation et contrôle
+- **Titre** : ACTION n° 02 : Évaluation et contrôle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10473,10 +10082,8 @@ ACTION n° 02 : Évaluation et contrôle
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p294-t662 pages=294 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10494,10 +10101,8 @@ Les frais de déplacement des inspections générales (IGEN et IGAENR) s’élè
 
 Ces dépenses concernent : - la réalisation et la publication d’études et d’ouvrages sur le monde éducatif : 1 M€ ; - la conduite des évaluations, telles que les évaluations CEDRE en sciences et en mathématiques en fin d'école et en fin de collège, l’évaluation des compétences du socle commun ainsi que l'expérimentation des exercices devant servir aux évaluations nationales de 5e : 0,7 M€ ; - le développement et la maintenance des systèmes d’information décisionnelle et des bases de données : 1,63 M€. Un accent tout particulier a été porté sur la numérisation des évaluations, ainsi que sur la dématérialisation des publications, permettant de réaliser des économies sur ces deux postes de dépenses. En 2013, 18 enquêtes relatives à l'évaluation des acquis des élèves ont été réalisées. Elles ont porté sur 121 945 élèves de la grande section de maternelle à la classe de troisième répartis dans 4 331 établissements et ont nécessité l'élaboration de 80 « documents élèves » différents et de 25 guides différents destinés aux enseignants. Ces évaluations ont également entraîné l'impression d'environ 116 000 livrets élèves et 5 600 guides de consignes.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p295-t467 pages=295 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10507,10 +10112,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Ces dépenses concernent principalement des immobilisations incorporelles (logiciels acquis, redevances logicielles et développement d’applications).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p295-t612 pages=295 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10523,10 +10126,8 @@ Ces dépenses concernent notamment le financement de deux conventions entre la d
 <!-- p. 296 -->
 <!-- entete-page: 296 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 03 : Communication
-
 <!-- tableau id=p296-t151 pages=296 -->
-ACTION n° 03 : Communication
+- **Titre** : ACTION n° 03 : Communication
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres |  | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10534,10 +10135,8 @@ ACTION n° 03 : Communication
 | Crédits de paiement 8 767 658 5 151 642 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 13 919 300 | 10 241 460 | 6 120 448 | 16 361 908 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p296-t297 pages=296 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10564,10 +10163,8 @@ La campagne « handicap » a été financée à hauteur de 0,51 M€ par fonds d
 <!-- p. 297 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 297 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p297-t150 pages=297 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10586,10 +10183,8 @@ Les dépenses d’intervention réalisées correspondent à divers versements : 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p297-t512 pages=297 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Autorisations d’engagement › Catégorie Prévision LFI | Autorisations d’engagement | Autorisations d’engagement › Consommation | Crédits de paiement | Crédits de paiement › Prévision LFI | Consommation |
 | --- | --- | --- | --- | --- | --- |
@@ -10607,10 +10202,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 298 -->
 <!-- entete-page: 298 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p298-t150 pages=298 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10630,10 +10223,8 @@ Les dépenses d’intervention correspondent aux versements effectués au fonds 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p298-t481 pages=298 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10648,10 +10239,8 @@ Les dépenses de titre 3 couvrent : - la subvention pour charges de service publ
 <!-- p. 299 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 299 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p299-t150 pages=299 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10687,10 +10276,8 @@ PISA et INES, indicateurs de l’éducation, l’agence européenne pour le dév
 <!-- p. 300 -->
 <!-- entete-page: 300 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 06 : Politique des ressources humaines
-
 <!-- tableau id=p300-t147 pages=300 -->
-ACTION n° 06 : Politique des ressources humaines
+- **Titre** : ACTION n° 06 : Politique des ressources humaines
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10700,10 +10287,8 @@ ACTION n° 06 : Politique des ressources humaines
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p300-t297 pages=300 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10746,10 +10331,8 @@ L’ESEN assure la formation initiale et continue des personnels d’encadrement
 <!-- p. 302 -->
 <!-- entete-page: 302 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### Indicateurs d’activité pour l’ESEN au titre de l’année scolaire 2012-2013
-
 <!-- tableau id=p302-t148 pages=302 -->
-Indicateurs d’activité pour l’ESEN au titre de l’année scolaire 2012-2013
+- **Titre** : Indicateurs d’activité pour l’ESEN au titre de l’année scolaire 2012-2013
 
 |  | Stagiaires | Journées-stagiaire | Coût 2013 en € | Coût de la journée-stagiaire en € |
 | --- | --- | --- | --- | --- |
@@ -10819,10 +10402,8 @@ En 2013, le nombre total de repas subventionnés s’est élevé à 1 481 719 (d
 <!-- p. 304 -->
 <!-- entete-page: 304 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p304-t150 pages=304 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10857,10 +10438,8 @@ Cf. partie opérateurs
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p305-t193 pages=305 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10871,10 +10450,8 @@ Les versements effectués au titre des subventions pour charges de service publi
 
 Un versement complémentaire de 6,8 M€ a été réalisé en fin de gestion.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p305-t433 pages=305 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10882,7 +10459,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p305-t552 pages=305 -->
-La réserve parlementaire budgétée sur cette action a été dépensée sur l’action 08. ACTION n° 08 : Logistique, système d’information, immobilier
+- **Titre** : La réserve parlementaire budgétée sur cette action a été dépensée sur l’action 08. ACTION n° 08 : Logistique, système d’information, immobilier
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10892,10 +10469,8 @@ La réserve parlementaire budgétée sur cette action a été dépensée sur l�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p305-t702 pages=305 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10922,9 +10497,9 @@ L’augmentation du nombre de missions a été compensée par une réduction de 
 | Convocations des personnels des services académiques à l'initiative de l'administration centrale | 9 983 | 259 € | 2 586 656 € |
 | Déplacements des personnels de l'administration centrale (hors IG) | 1 928 | 318 € | 612 186 € |
 | TOTAL | 44 978 | 137 € | 6 168 234 € |
-<!-- /tableau -->
 
-NB : les frais de déplacement des membres des inspections générales s’élèvent à 1,06 M€ et figurent à l’action 2.
+- **Note** : les frais de déplacement des membres des inspections générales s’élèvent à 1,06 M€ et figurent à l’action 2.
+<!-- /tableau -->
 
 ### 2/ Dépenses de fonctionnement courant (35,49 M€ en AE et 36,53 M€ en CP)
 
@@ -10954,10 +10529,8 @@ La dépense est inférieure à la prévision (40,70 M€) en raison de la moindr
 <!-- p. 308 -->
 <!-- entete-page: 308 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### - Fonctionnement immobilier :
-
 <!-- tableau id=p308-t130 pages=308 -->
-\- Fonctionnement immobilier :
+- **Titre** : - Fonctionnement immobilier :
 
 |  | Dépenses en € | Surfaces en m² (SUB) | Coût en €/ m² |
 | --- | --- | --- | --- |
@@ -10987,10 +10560,8 @@ Les dépenses informatiques imputées sur le titre 3 s’élèvent à 70,46 M€
 <!-- p. 309 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 309 -->
 
-### A) Les grands projets :
-
 <!-- tableau id=p309-t126 pages=309 -->
-A) Les grands projets :
+- **Titre** : A) Les grands projets :
 
 | en M€ | Rappel PAP 2013 › AE | Rappel PAP 2013 › CP | Réalisé 2013 › AE | Réalisé 2013 › CP |
 | --- | --- | --- | --- | --- |
@@ -11024,10 +10595,8 @@ En 2013, le ministère a investi particulièrement dans les SI de scolarité et 
 <!-- p. 310 -->
 <!-- entete-page: 310 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### C) Les activités récurrentes d'infrastructure et d'exploitation :
-
 <!-- tableau id=p310-t139 pages=310 -->
-C) Les activités récurrentes d'infrastructure et d'exploitation :
+- **Titre** : C) Les activités récurrentes d'infrastructure et d'exploitation :
 
 | en M€ | Rappel PAP 2013 › AE | Rappel PAP 2013 › CP | Réalisé 2013 › AE | Réalisé 2013 › CP |
 | --- | --- | --- | --- | --- |
@@ -11065,10 +10634,8 @@ La stratégie numérique portée par le ministère depuis décembre 2012 a condu
 <!-- p. 311 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 311 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p311-t150 pages=311 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -11116,10 +10683,8 @@ Outre ces opérations, 4,65 M€ en CP ont été consacrés à l’entretien lou
 
 Cf. « Dépenses de fonctionnement – 4/ Dépenses informatiques » 3/ Autres immobilisations (1,45 M€ en AE et 1,37 M€ en CP) Ces dépenses correspondent à des immobilisations corporelles concernant le fonctionnement courant (véhicules ou autres).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p313-t359 pages=313 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -11141,10 +10706,8 @@ l’information et de la communication (TICE) et des systèmes d’information :
 <!-- p. 314 -->
 <!-- entete-page: 314 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 09 : Certification
-
 <!-- tableau id=p314-t147 pages=314 -->
-ACTION n° 09 : Certification
+- **Titre** : ACTION n° 09 : Certification
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11154,10 +10717,8 @@ ACTION n° 09 : Certification
 
 Cette action recense les dépenses afférentes aux examens des élèves. Le règlement des vacations et indemnités de jury (titre 2) a représenté 62,8 M€. Les dépenses indemnitaires relevant du titre 2 et les dépenses hors titre 2 représentent respectivement 67 % et 33 % de la dépense afférente aux examens (contre 64 % et 36 % au PLF). L’exécution totale en hors titre 2, qui s’élève à 30,46 M€ en CP, est supérieure de 1,82 M€ à la prévision inscrite en LFI (28,64 M€). En effet, la dotation prévue en LFI a été complétée des fonds de concours perçus (1,5 M€) au titre de prestations de service réalisées principalement par le service interacadémique des examens et concours (location de salles, prestations logistiques, reprographie,…). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p314-t435 pages=314 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -11179,10 +10740,8 @@ Les dépenses en titre 3 s’élèvent à 26,44 M€ (dont 3,62 M€ pour le SIE
 <!-- p. 315 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 315 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p315-t150 pages=315 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -11202,10 +10761,8 @@ Ces dépenses, budgétées en titre 3, correspondent à des subventions versées
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p315-t482 pages=315 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -11213,10 +10770,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | 55 386 |  | 55 386 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p315-t591 pages=315 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -11251,10 +10806,8 @@ La consommation, qui s’élève à 0,37 M€, résulte de l’achat des billets
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p317-t221 pages=317 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11271,10 +10824,8 @@ La consolidation des subventions pour charges de service public (SCSP) des créd
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p318-t184 pages=318 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11297,10 +10848,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p318-t473 pages=318 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2012 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Vacances de poste | Abattements techniques | Solde net des créations ou suppressions d'emplois | 2013 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11340,10 +10889,9 @@ Le recours à des marchés de prestations externalisées a permis de dégager de
 <!-- p. 320 -->
 <!-- entete-page: 320 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2013 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p320-t159 pages=320 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p320-t159 pages=320 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11363,7 +10911,7 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p320-t458 pages=320 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11380,7 +10928,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p320-t649 pages=320 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11401,8 +10949,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p321-t195 pages=321 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p321-t195 pages=321 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11418,10 +10967,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | Total des crédits consommés |  | 6 751 | 2 974 |  | 20 | 9 745 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p321-t390 pages=321 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11460,10 +11007,9 @@ Le CIEP dispose d’un schéma pluriannuel de stratégie immobilière (SPSI). Le
 
 Une renégociation systématique des marchés a permis de réaliser des gains financiers (jusqu’à 20 % du total), notamment pour l’impression et l’acheminement des documents relatifs aux tests de français, la traduction, la gestion du transport et la téléphonie.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p322-t539 pages=322 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p322-t539 pages=322 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11481,7 +11027,7 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p323-t155 pages=323 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11498,7 +11044,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p323-t346 pages=323 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11516,8 +11062,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p323-t554 pages=323 unite="(en milliers d’euros)" lignes="Prévision|Consommation" -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p323-t554 pages=323 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11525,10 +11072,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | + | Consommation | 13 332 | 9 087 |  | 259 | 22 678 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p323-t643 pages=323 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11567,10 +11112,9 @@ La centralisation des fonctions de pilotage, ainsi qu’une meilleure politique 
 <!-- p. 325 -->
 <!-- entete-page: PLR 2013 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 325 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p325-t159 pages=325 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p325-t159 pages=325 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11586,7 +11130,7 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p325-t446 pages=325 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11603,7 +11147,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p325-t637 pages=325 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11624,8 +11168,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p326-t187 pages=326 unite="(en milliers d’euros)" lignes="Prévision|Consommation" -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p326-t187 pages=326 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11643,10 +11188,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | Total des crédits consommés |  | 101 188 | 25 392 |  | 5 034 | 131 614 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p326-t391 pages=326 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11690,10 +11233,9 @@ L’établissement a reporté à l’exercice 2014 la vente d’un local parisie
 
 L’établissement a entrepris en 2013 la rénovation de son dialogue de gestion avec les vingt-huit délégations régionales de l’ONISEP (DRONISEP). La répartition de la subvention pour charges de service public entre les délégations s’en est trouvée améliorée, permettant de dégager 0,3 M€ consacrés à l'étude de projets au niveau central.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p327-t422 pages=327 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p327-t422 pages=327 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11717,7 +11259,7 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p328-t155 pages=328 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11734,7 +11276,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p328-t346 pages=328 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11752,8 +11294,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p328-t563 pages=328 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p328-t563 pages=328 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11774,10 +11317,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 <!-- p. 329 -->
 <!-- entete-page: PLR 2013 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 329 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p329-t137 pages=329 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11815,10 +11356,9 @@ La réorganisation du réseau s’accompagnera d’une redéfinition de la strat
 
 La réorganisation du réseau s’accompagnera d’une rationalisation des fonctions supports générant des économies d’échelle.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p330-t425 pages=330 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p330-t425 pages=330 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11844,7 +11384,7 @@ Par ailleurs, la subvention versée depuis le programme 150 a servi au financeme
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p331-t155 pages=331 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11861,7 +11401,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p331-t346 pages=331 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11881,8 +11421,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p331-t644 pages=331 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p331-t644 pages=331 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11893,10 +11434,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 <!-- p. 332 -->
 <!-- entete-page: 332 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2013 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p332-t137 pages=332 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11986,10 +11525,9 @@ P193 Recherche spatiale
 <!-- p. 334 -->
 <!-- entete-page: 334 Soutien de la politique de l’éducation nationale Programme n° 214 ANALYSE DES COÛTS PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p334-t157 pages=334 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p334-t157 pages=334 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -12011,7 +11549,7 @@ PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 Note explicative
 
 <!-- tableau id=p334-t469 pages=334 -->
-Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
+- **Titre** : Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
 
 | Date de signature | Numéro de décret de transfert | Impact total en CP du DT sur le programme | Part considérée en analyse des coûts | Commentaire |
 | --- | --- | --- | --- | --- |
@@ -12025,7 +11563,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p334-t692 pages=334-335 unite="(en milliers d’euros)" -->
+<!-- tableau id=p334-t692 pages=334-335 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage et mise en oeuvre des politiques éducatives | 410 140 |  | -376 379 | 33 761 | -91,8 % |
@@ -12044,7 +11584,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 335 -->
 <!-- entete-page: PLR 2013 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 335 -->
 
-<!-- tableau id=p335-t274 pages=335 unite="(en milliers d’euros)" -->
+<!-- tableau id=p335-t274 pages=335 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | \+2 114 507 |
@@ -12063,10 +11605,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 231 / Vie étudiante | \+8 063 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p335-t554 pages=335 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p335-t554 pages=335 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2013 Crédits complets (2) | Exécution 2013 Dépenses complètes (5) | Exécution 2012 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2013 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2013 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre dépenses complètes 2012-2013 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12103,7 +11644,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p337-t257 pages=337 unite="(en milliers d’euros)" -->
+<!-- tableau id=p337-t257 pages=337 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -12120,7 +11663,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 | Total | 2 151 390 |  | -2 117 629 | 33 761 | -98,4 % | 29 604 | \+4 157 | \+14 % |
 <!-- /tableau -->
 
-<!-- tableau id=p337-t506 pages=337 unite="(en milliers d’euros)" -->
+<!-- tableau id=p337-t506 pages=337 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | \+2 117 629 |
@@ -12149,7 +11694,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p338-t197 pages=338 unite="(en milliers d’euros)" -->
+<!-- tableau id=p338-t197 pages=338 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 16 296 | 13 570 | -2 726 | -16,7 % |
@@ -12228,7 +11775,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 ### INDICATEUR 1.1 : Taux de réussite aux examens
 
 <!-- tableau id=p342-t268 pages=342 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12289,7 +11836,7 @@ Les diplômés du CAPA éprouvent davantage de difficultés à s’insérer prof
 ### INDICATEUR 2.1 : Conventionnement pour l’animation des territoires et le développement agricole
 
 <!-- tableau id=p344-t331 pages=344 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12305,7 +11852,7 @@ Explications sur la construction de l’indicateur : l’indicateur donne, en mo
 ### INDICATEUR 2.2 : Taux de satisfaction des usagers et des stagiaires de l’enseignement agricole
 
 <!-- tableau id=p344-t550 pages=344 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12337,7 +11884,7 @@ Le taux de satisfaction des stagiaires à l’étranger est en baisse de 0,6 poi
 ### INDICATEUR 3.1 : Coût unitaire de formation par élève
 
 <!-- tableau id=p345-t637 pages=345 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12356,7 +11903,7 @@ Explications sur la construction de l’indicateur : l’indicateur est calculé
 ### INDICATEUR 3.2 : Pourcentage de structures pédagogiques comportant 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
 <!-- tableau id=p346-t160 pages=346 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12387,10 +11934,8 @@ L’augmentation du coût unitaire de formation par élève (CUFE) de 559 € en
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p347-t254 pages=347 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12411,10 +11956,8 @@ L’augmentation du coût unitaire de formation par élève (CUFE) de 559 € en
 | Total des AE consommées |  |  | 823 950 984 | 9 693 422 | 482 296 213 | 1 315 940 619 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p347-t530 pages=347 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12440,10 +11983,8 @@ L’augmentation du coût unitaire de formation par élève (CUFE) de 559 € en
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p348-t255 pages=348 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12461,10 +12002,8 @@ L’augmentation du coût unitaire de formation par élève (CUFE) de 559 € en
 | Total des AE consommées |  |  | 806 271 522 | 8 024 995 | 195 793 343 |  | 1 010 089 860 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p348-t493 pages=348 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12505,10 +12044,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 350 -->
 <!-- entete-page: 350 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p350-t236 pages=350 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12537,50 +12074,40 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p351-t274 pages=351 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 05/11/2013 | 40 200 |  | 40 200 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p351-t382 pages=351 -->
-DÉCRETS  DE VIREMENT
+- **Titre** : DÉCRETS  DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/12/2013 | 11 000 000 |  | 11 000 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p351-t491 pages=351 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 60 000 |  | 79 026 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p351-t600 pages=351 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  |  |  |  | 6 440 021 |  | 6 440 021 |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p351-t708 pages=351 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12596,10 +12123,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2013 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2013.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p352-t342 pages=352 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p352-t342 pages=352 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -12618,10 +12144,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p353-t221 pages=353 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12692,10 +12216,8 @@ Précisions méthodologiques
 
 Le plafond d’emplois, en équivalent temps plein travaillé ( ETPT), du programme 143 – « Enseignement technique agricole » mis en œuvre par le ministère de l’agriculture, de l'agroalimentaire et de la forêt a été exécuté à hauteur de 100,5 %, avec une consommation de 14 676 ETPT pour un plafond de LFI de 14 597 ETPT majoré du transfert d'1 ETPT au titre du plan Espoir banlieues, soit une surconsommation de 79 ETPT. Cette consommation intègre les agents décomptés par l'outil spécifique CHORUS auxquels s’ajoutent notamment  +605 ETPT correspondant à la fongibilité asymétrique réalisée au titre de l’enseignement privé (dite « article 44 »). Une mesure de transfert, neutre entre programmes du ministère (-42 ETPT), a été réalisée pour assurer la cohérence entre transferts de crédits et consommations d’ETPT.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p355-t289 pages=355 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -12705,10 +12227,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 3 836 452 | 5 872 462 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p355-t428 pages=355 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p355-t428 pages=355 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12735,10 +12256,8 @@ En 2013, le nombre d'entrées réalisées s’est élevé à 955 ETP, soit un vo
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p356-t162 pages=356 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -12753,10 +12272,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 Ce programme correspond d’une part aux effectifs affectés dans les établissements publics locaux d’enseignement et de formation professionnel agricole (EPLEFPA) et d’autre part aux enseignants et personnels de documentation de l’enseignement technique agricole privé dit du « temps plein », tous classés dans la rubrique « autres ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p356-t364 pages=356 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -12768,10 +12285,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Les agents rémunérés sur le programme 143 sont tous affectés dans des établissements d'enseignement technique agricole locaux publics ou privés.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p356-t511 pages=356 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -12803,10 +12318,8 @@ Le rebasage de dépenses au profil atypique comprend la monétisation des jours 
 
 Enfin, la catégorie « Autres » regroupe essentiellement : la minoration de dépenses liée aux rétablissements de crédits (-2,7 M€) et aux reports (-0,1 M€), l’augmentation des prestations sociales (+1,0 M€) ; un rappel d’heures supplémentaires sur année antérieure ; et des heures d’interrogation supplémentaires liées à l’organisation des concours de déprécarisation (0,9 M€).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p357-t288 pages=357 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -12827,10 +12340,8 @@ S'agissant des coûts de sortie, la baisse constatée par rapport à 2012 pour l
 
 Le point d’indice n’a pas varié en 2013, la garantie individuelle de pouvoir d’achat 2013 (GIPA) a été versée début 2014.  L’effet de la mesure « bas salaire » est estimé à 0,1 M€.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p357-t613 pages=357-358 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12864,10 +12375,8 @@ En outre, la première année de mise en œuvre du plan de déprécarisation s'e
 
 L’estimation du poids induit par le glissement vieillesse technicité (GVT +) sur les dépenses de masse salariale hors CAS pensions est de 7,7 M€. L’économie générée par l’écart entre le coût des départs et le coût des arrivées (GVT -) est évaluée à 5,1 M€.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p358-t614 pages=358 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -12884,10 +12393,8 @@ La baisse du taux de contribution au CAS Pensions des personnels civils employé
 <!-- p. 359 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 359 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p359-t150 pages=359 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -13039,10 +12546,8 @@ Les subventions allouées aux établissements privés ont été calibrées en 20
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Mise en oeuvre de l’enseignement dans les établissements publics
-
 <!-- tableau id=p362-t204 pages=362 -->
-ACTION n° 01 : Mise en oeuvre de l’enseignement dans les établissements publics
+- **Titre** : ACTION n° 01 : Mise en oeuvre de l’enseignement dans les établissements publics
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13052,10 +12557,8 @@ ACTION n° 01 : Mise en oeuvre de l’enseignement dans les établissements publ
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p362-t353 pages=362 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13065,10 +12568,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses de fonctionnement auraient dû être imputées en catégorie 63 « Transferts aux collectivités territoriales » ou en catégorie 64 « Transferts aux autres collectivités ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p362-t500 pages=362 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13079,7 +12580,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p362-t643 pages=362 -->
-Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
+- **Titre** : Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
 
 | Libellé | AE | CP |
 | --- | --- | --- |
@@ -13137,10 +12638,8 @@ Le ministère chargé de l’agriculture rembourse aux caisses de la Mutualité 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p365-t523 pages=365 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13150,10 +12649,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses de fonctionnement auraient dû être imputées en catégorie 64 « Transferts aux autres collectivités ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p365-t658 pages=365 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13167,7 +12664,7 @@ DÉPENSES D’INTERVENTION
 <!-- entete-page: 366 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p366-t155 pages=366 -->
-Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
+- **Titre** : Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
 
 | Libellé | AE | CP |
 | --- | --- | --- |
@@ -13227,10 +12724,8 @@ Les articles L. 813-10-2 et R. 813-56 à 59 du code rural et de la pêche mariti
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p368-t562 pages=368 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13240,10 +12735,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses de fonctionnement auraient dû être imputées en catégorie 61 « Transferts aux ménages ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p368-t696 pages=368 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13257,7 +12750,7 @@ DÉPENSES D’INTERVENTION
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 369 -->
 
 <!-- tableau id=p369-t155 pages=369 -->
-Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
+- **Titre** : Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
 
 | Libellé | AE | CP |  |
 | --- | --- | --- | --- |
@@ -13271,7 +12764,7 @@ Les bourses d’études et les aides financières diverses prévues aux articles
 En 2013, les crédits affectés aux bourses d'études et aides financières diverses ont permis d'aider 49 532 élèves de l'enseignement secondaire agricole et 11 599 étudiants de l'enseignement supérieur court agricole. Les élèves boursiers représentent 29 % des effectifs scolarisés. Ils sont internes à 56,2 % dans l'enseignement secondaire technique.
 
 <!-- tableau id=p369-t401 pages=369 -->
-Dans l’enseignement supérieur court, les bourses sur critères sociaux ont représenté une dépense moyenne (en CP) de 2 384 € par étudiant boursier.
+- **Titre** : Dans l’enseignement supérieur court, les bourses sur critères sociaux ont représenté une dépense moyenne (en CP) de 2 384 € par étudiant boursier.
 
 | Supérieur court | Nombre de bénéficiaires | Montant moyen unitaire | Total en euros | Observations |
 | --- | --- | --- | --- | --- |
@@ -13284,7 +12777,7 @@ Dans l’enseignement supérieur court, les bourses sur critères sociaux ont re
 <!-- /tableau -->
 
 <!-- tableau id=p369-t599 pages=369-370 -->
-Dans l’enseignement technique, les bourses sur critères sociaux ont représenté une dépense moyenne (en CP) de 982 € par élève boursier.
+- **Titre** : Dans l’enseignement technique, les bourses sur critères sociaux ont représenté une dépense moyenne (en CP) de 982 € par élève boursier.
 
 | Secondaire | Nombre de bénéficiaires | Nombre moyen de parts par élève | Montant unitaire de la part | Montant moyen par boursier | Total en euros | Observations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13341,10 +12834,8 @@ L’écart entre la LFI (4,3 M€ en AE et en CP) et la consommation fait appara
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p371-t651 pages=371 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13357,10 +12848,8 @@ Ces dépenses de fonctionnement auraient dû être imputées en catégorie 63 «
 <!-- p. 372 -->
 <!-- entete-page: 372 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p372-t150 pages=372 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13371,7 +12860,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p372-t294 pages=372 -->
-Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
+- **Titre** : Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
 
 | Libellé | AE | CP |
 | --- | --- | --- |
@@ -13411,10 +12900,8 @@ En 2013, chaque établissement support d’un réseau a reçu en moyenne, 6 710 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p373-t512 pages=373 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13422,7 +12909,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p373-t614 pages=373 -->
-Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses de fonctionnement telle qu’elle aurait dû être réalisée :
+- **Titre** : Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses de fonctionnement telle qu’elle aurait dû être réalisée :
 
 | Libellé | AE | CP |
 | --- | --- | --- |
@@ -13446,10 +12933,8 @@ Au titre des moyens de fonctionnement, les crédits ont permis de financer, d’
 
 Les crédits alloués à l'ONEA en 2013 ont permis de disposer des moyens logistiques nécessaires pour organiser les réunions régulières des membres de l’Observatoire (frais de déplacement), assurer la publication du rapport annuel et réaliser les enquêtes sur l’insertion.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p374-t418 pages=374 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -13509,10 +12994,9 @@ P309 Entretien des bâtiments de l’Etat
 <!-- p. 376 -->
 <!-- entete-page: 376 Enseignement technique agricole Programme n° 143 ANALYSE DES COÛTS PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p376-t196 pages=376 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p376-t196 pages=376 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -13530,7 +13014,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p376-t503 pages=376 unite="(en milliers d’euros)" -->
+<!-- tableau id=p376-t503 pages=376 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Mise en oeuvre de l’enseignement dans les établissements publics | 669 422 | -74 569 | \+36 413 | 631 267 | -5,7 % |
@@ -13541,7 +13027,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 1 328 534 | 0 | \+142 155 | 1 470 689 | \+10,7 % |
 <!-- /tableau -->
 
-<!-- tableau id=p376-t685 pages=376 unite="(en milliers d’euros)" -->
+<!-- tableau id=p376-t685 pages=376 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) | -142 155 |  |
@@ -13557,10 +13045,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 377 -->
 <!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 143 Enseignement technique agricole 377 -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p377-t192 pages=377 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p377-t192 pages=377 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2013 Crédits complets (2) | Exécution 2013 Dépenses complètes (5) | Exécution 2012 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2013 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2013 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre dépenses complètes 2012-2013 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13597,7 +13084,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p378-t257 pages=378 unite="(en milliers d’euros)" -->
+<!-- tableau id=p378-t257 pages=378 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -13609,7 +13098,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 | Total | 1 481 224 | 0 | \+140 728 | 1 621 952 | \+9,5 % | 1 387 089 | \+234 863 | \+16,9 % |
 <!-- /tableau -->
 
-<!-- tableau id=p378-t460 pages=378 unite="(en milliers d’euros)" -->
+<!-- tableau id=p378-t460 pages=378 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -140 728 |  |
@@ -13628,7 +13119,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p378-t681 pages=378 unite="(en milliers d’euros)" -->
+<!-- tableau id=p378-t681 pages=378 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements |  |  | 0 | 0 % |

@@ -147,10 +147,8 @@ Avec 26 282 M€, la mission représente 5,5 % des crédits de paiement du budge
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-##### Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
-
 <!-- tableau id=p010-t255 pages=10 -->
-Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
+- **Titre** : Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
 
 | CP (en M€) | LFI 2020 | Part (%) des CP LFI | Exécution 2020 | Part (%) des CP exécutés |
 | --- | --- | --- | --- | --- |
@@ -159,9 +157,9 @@ Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
 | Programme 157 | 12 536,83 | 47,7% | 13 067,19 | 45,0% |
 | Programme 304 | 12 410,75 | 47,2% | 14 590,79 | 50,3% |
 | Total mission | 26 282,15 | 100,0% | 29 019,18 | 100,0% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et Chorus
+- **Source** : Cour des comptes d’après LFI et Chorus
+<!-- /tableau -->
 
 Les dépenses fiscales 20201 rattachées à la mission sont évaluées à 13 696 M€ et représentent 47,2 % du montant des dépenses 2020 (CP).
 
@@ -176,10 +174,8 @@ Les dépenses fiscales 20201 rattachées à la mission sont évaluées à 13 696
 
 L’exécution budgétaire de la mission Solidarité est présentée dans le tableau ci-dessous.
 
-##### Tableau n° 2 : Gestion 2020 des programmes de la mission Solidarité
-
 <!-- tableau id=p011-t280 pages=11 -->
-Tableau n° 2 : Gestion 2020 des programmes de la mission Solidarité
+- **Titre** : Tableau n° 2 : Gestion 2020 des programmes de la mission Solidarité
 
 | En M€ LFI | Programme AE 1 332,68 | 124 CP 1 304,40 | Programme AE 30,17 | 137 CP 30,17 | Programme AE 12 536,83 | 157 CP 12 536,83 | Programme AE 12 410,75 | 304 CP 12 410,75 | Total AE 26 310,42 | mission CP 26 282,15 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -200,9 +196,9 @@ Tableau n° 2 : Gestion 2020 des programmes de la mission Solidarité
 | Annulation de crédits gelés ( d ) | 0,79 | 0,79 |  |  |  |  | 0,01 | 0,01 | 0,80 | 0,80 |
 | Crédits disponibles | 1 402,58 | 1 345,29 | 36,00 | 36,98 | 13 069,48 | 13 070,29 | 14 612,84 | 14 615,95 | 29 120,89 | 29 068,50 |
 | Crédits consommés | 1 383,07 | 1 324,69 | 35,78 | 36,51 | 13 068,52 | 13 067,19 | 14 595,59 | 14 590,79 | 29 082,95 | 29 019,18 |
-<!-- /tableau -->
 
-Source : LFI, direction des finances, des achats et des services, direction générale de la cohésion sociale, infocentre Chorus. V
+- **Source** : LFI, direction des finances, des achats et des services, direction générale de la cohésion sociale, infocentre Chorus. V
+<!-- /tableau -->
 
 ### 1.1 La programmation initiale
 
@@ -317,10 +313,8 @@ Au total, la mission Solidarité a vu ses crédits augmenter de 3,2 % entre l’
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-##### Tableau n° 3 : Écart entre la loi de finances et l’exécution 2019, la programmation initiale et la loi de finances 2020 (en M€ et en CP)
-
 <!-- tableau id=p016-t204 pages=16 -->
-Tableau n° 3 : Écart entre la loi de finances et l’exécution 2019, la programmation initiale et la loi de finances 2020 (en M€ et en CP)
+- **Titre** : Tableau n° 3 : Écart entre la loi de finances et l’exécution 2019, la programmation initiale et la loi de finances 2020 (en M€ et en CP)
 
 | Programme | LFI 2019 | Exécution 2019 | PLF 2020 | Ecart PLF 2020 - Exécution 2019 › en M€ | Ecart PLF 2020 - Exécution 2019 › en % | LFI 2020 | Ecart LFI 2020 - Exécution 2019 › en M€ | Ecart LFI 2020 - Exécution 2019 › en % | Ecart LFI 2020 - PLF 2020 › en M€ | Ecart LFI 2020 - PLF 2020 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -329,9 +323,9 @@ Tableau n° 3 : Écart entre la loi de finances et l’exécution 2019, la progr
 | 137 | 30 | 30 | 30 | - 0,0 | 0,0% | 30 | 0 | 1% | 0,3 | 1,1% |
 | 124 | 1 479 | 1 447 | 1 306 | - 141,0 | -9,7% | 1 304 | - 142 | -10% | - 1,2 | -0,1% |
 | Mission | 23 899 | 24 711 | 25 492 | 781,8 | 3,2% | 26 282 | 1 572 | 6% | 789,8 | 3,1% |
-<!-- /tableau -->
 
-Sources : LFI 2019 et 2020, PLF 2020 et RAP 2019
+- **Source** : LFI 2019 et 2020, PLF 2020 et RAP 2019
+<!-- /tableau -->
 
 #### 1.1.3 Des nouvelles mesures concentrées sur le programme 304 – Inclusion sociale et protection des personnes et une économie contestable sur le programme 157 – Handicap et dépendance
 
@@ -402,10 +396,8 @@ Le taux a été porté à 4 % pour le programme 137. S’agissant du programme 1
 
 Au total, la réserve de précaution initiale s’est élevée à 141,86 M€ en AE et à 140,73 M€ en CP, soit 0,54 % des crédits ouverts en LFI.
 
-##### Tableau n° 4 : Mise en réserve en gestion 2020 des quatre programmes de la mission (en M€ et en CP)
-
 <!-- tableau id=p019-t320 pages=19 -->
-Tableau n° 4 : Mise en réserve en gestion 2020 des quatre programmes de la mission (en M€ et en CP)
+- **Titre** : Tableau n° 4 : Mise en réserve en gestion 2020 des quatre programmes de la mission (en M€ et en CP)
 
 | Réserve › En M€ et en CP | Réserve › Programme | Réserve › Programme | Réserve › Programme | Réserve › Programme | Réserve › total | Utilisation › En M€ et en CP | Utilisation › Programme | Utilisation › Programme | Utilisation › Programme | Utilisation › Programme | Utilisation › total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -414,9 +406,9 @@ Tableau n° 4 : Mise en réserve en gestion 2020 des quatre programmes de la mis
 | Surgel des reports | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | Dégels en gestion | 14,00 | 1,21 | 62,68 | 62,04 | 139,93 |
 | Surgels éventuels | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | Annulations | 0,79 | 0,00 | 0,00 | 0,01 | 0,80 |
 | Réserve initiale / crédits ouverts en LFI | 1,1% | 4,0% | 0,5% | 0,5% | 0,5% | Réserve en fin de gestion | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-<!-- /tableau -->
 
-Source : DGCS et DFAS
+- **Source** : DGCS et DFAS
+<!-- /tableau -->
 
 Au cours de la gestion, un dégel de 7,5 M€ en AE de la réserve de précaution du programme 157 a permis d’engager des mesures d’urgence liées à la gestion de la crise sanitaire : les plateformes téléphoniques « 360 » et « La Croix-Rouge chez vous » et une dotation complémentaire pour le dispositif d’emploi accompagné (cf. infra).
 
@@ -576,10 +568,8 @@ En raison de la crise sanitaire, la création des secrétariats généraux commu
 
 En conséquence, le plafond d’emplois a été actualisé pour être porté à 7 721 ETPT et tenir compte de ces 271 ETPT.
 
-##### Tableau n° 5 : Évolution du plafond d’emplois et de son exécution
-
 <!-- tableau id=p027-t386 pages=27 -->
-Tableau n° 5 : Évolution du plafond d’emplois et de son exécution
+- **Titre** : Tableau n° 5 : Évolution du plafond d’emplois et de son exécution
 
 | En ETPT | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (PLF) | Evolution 2020/2019 | Evolution 2020/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,9 +578,9 @@ Tableau n° 5 : Évolution du plafond d’emplois et de son exécution
 | Total plafond et transferts prévus | 10 339 | 10 264 | 10 256 | 9 967 | 9 547 | 7 721 |  | -1 826 | -2 618 |
 | Exécution du plafond d'emploi | 10 326 | 10 137 | 10 070 | 9 858 | 9 467 | 7 646 |  | -1 821 | -2 680 |
 | Ecart entre plafond transferts/exécution | -13 | -127 | -186 | -109 | -80 | -75 |  |  |  |
-<!-- /tableau -->
 
-Source : RAP, LFI et direction des finances, des achats et des services
+- **Source** : RAP, LFI et direction des finances, des achats et des services
+<!-- /tableau -->
 
 En exécution, le plafond d’emplois enregistre une baisse de 1 821 ETPT par rapport à 2019. Comme les années précédentes et malgré la suppression de 199 ETPT liée à l’effort de maîtrise des effectifs de l’État, le plafond d’emplois reste sous-consommé à hauteur de 75 ETPT.
 
@@ -607,10 +597,8 @@ Le schéma d’emplois qui devait s’établir à – 203 ETP par rapport à 201
 
 En exécution, le schéma d’emplois présente un solde négatif de – 264 ETP, contre – 203 ETP fixé en LFI principalement du fait du nombre de sorties hors départ à la retraite supérieur aux estimations initiales.
 
-##### Tableau n° 6 : Le schéma d’emplois 2016-2020
-
 <!-- tableau id=p028-t340 pages=28 -->
-Tableau n° 6 : Le schéma d’emplois 2016-2020
+- **Titre** : Tableau n° 6 : Le schéma d’emplois 2016-2020
 
 | Schéma d'emplois en ETP | Exécution 2016 | Exécution 2017 | Exécution 2018 | Exécution 2019 | LFI 2020 | Exécution 2020 | Ecart exécution 2020/LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -618,9 +606,9 @@ Tableau n° 6 : Le schéma d’emplois 2016-2020
 | dont sorties pour retraite | 388 | 395 | 390 | 367 | 418 | 323 | -95 |
 | Entrées | 990 | 1 094 | 980 | 952 | 946 | 980 | 34 |
 | Variation des ETP (entrées - sorties totales) | -127 | -188 | -274 | -270 | -203 | -264 | -61 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ###### 1.3.1.3 Les dépenses de personnel
 
@@ -631,26 +619,22 @@ Les dépenses de personnel (Titre 2) s’élèvent en 2020 à 579,56 M€, dont 
 <!-- p. 29 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 29 -->
 
-##### Tableau n° 7 : Évolution des dépenses de personnel
-
 <!-- tableau id=p029-t192 pages=29 -->
-Tableau n° 7 : Évolution des dépenses de personnel
+- **Titre** : Tableau n° 7 : Évolution des dépenses de personnel
 
 | En M€ (AE=CP) | LFI 2019 | Exécution 2019 | LFI 2020 | Exécution 2020 | Exé. 2020 / Exé. 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Total titre 2 | 718,68 | 716,26 | 577,74 | 579,56 | -19% |
 | dont crédits hors CAS Pensions | 515,14 | 518,73 | 419,75 | 426,90 | -18% |
 | dont crédits CAS Pensions | 203,54 | 197,53 | 157,99 | 152,66 | -23% |
-<!-- /tableau -->
 
-Source : DFAS et DGCS
+- **Source** : DFAS et DGCS
+<!-- /tableau -->
 
 Les éléments relatifs à la décomposition de l’évolution de la masse salariale pour 2020 sont détaillés dans le tableau ci-dessous.
 
-##### Tableau n° 8 : Facteurs d’évolution de la masse salariale
-
 <!-- tableau id=p029-t336 pages=29 -->
-Tableau n° 8 : Facteurs d’évolution de la masse salariale
+- **Titre** : Tableau n° 8 : Facteurs d’évolution de la masse salariale
 
 | En M€ (CP) | 2019 | 2020 |
 | --- | --- | --- |
@@ -676,9 +660,9 @@ Tableau n° 8 : Facteurs d’évolution de la masse salariale
 | › Prestations sociales et allocations diverses | -0,4 |  |
 | › Autres | -3,4 | 15,1 |
 | Exécution année n | 516,8 | 425,8 |
-<!-- /tableau -->
 
-Source : RAP 2020
+- **Source** : RAP 2020
+<!-- /tableau -->
 
 #### 1.3.2 Les dépenses de fonctionnement
 
@@ -689,10 +673,8 @@ Elles sont concentrées au sein du programme 124 (804,61 M€ en AE et 746,22 M�
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Tableau n° 9 : Exécution des dépenses de fonctionnement du programme 124
-
 <!-- tableau id=p030-t204 pages=30 -->
-Tableau n° 9 : Exécution des dépenses de fonctionnement du programme 124
+- **Titre** : Tableau n° 9 : Exécution des dépenses de fonctionnement du programme 124
 
 | en CP et en M€ › Libellé action | Exécution 2019 › AE | Exécution 2019 › CP | Exécution 2020 › AE | Exécution 2020 › CP | Evolution 2019/2020 › AE | Evolution 2019/2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -705,9 +687,9 @@ Tableau n° 9 : Exécution des dépenses de fonctionnement du programme 124
 | Politiques des RH | 22,61 | 19,77 | 22,40 | 19,67 | -1% | -1% |
 | Financement des ARS (SCSP) | 567,05 | 566,95 | 574,93 | 574,93 | 1% | 1% |
 | Total | 716,79 | 732,25 | 804,61 | 746,22 | 12% | 2% |
-<!-- /tableau -->
 
-Source : Direction des finances, des achats et des services
+- **Source** : Direction des finances, des achats et des services
+<!-- /tableau -->
 
 La consommation des autorisations d’engagement enregistre une augmentation de 12 % par rapport à 2019, principalement du fait du renouvellement du bail de l’Avenue de France et d’un plan pluriannuel de 2 M€ engagé en 2020 pour l’entretien et la réparation du site Duquesne.
 
@@ -792,10 +774,8 @@ Les moindres dépenses liées à la crise sanitaire sont de faible ampleur (17,6
 <!-- p. 35 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 35 -->
 
-##### Tableau n° 10 : Impact de la crise sanitaire sur le budget de la mission
-
 <!-- tableau id=p035-t216 pages=35 -->
-Tableau n° 10 : Impact de la crise sanitaire sur le budget de la mission
+- **Titre** : Tableau n° 10 : Impact de la crise sanitaire sur le budget de la mission
 
 | (en CP) | Montant estimé (en M€) | Montant estimé / LFI | Montant estimé / exécution (en %) | Montant estimé / (exécution - LFI) |
 | --- | --- | --- | --- | --- |
@@ -817,9 +797,9 @@ Tableau n° 10 : Impact de la crise sanitaire sur le budget de la mission
 | Programme 137 | 5,20 | 17,2% | 14,2% | 82,0% |
 | Programme 124 | 40,91 | 3,1% | 3,1% | 201,6% |
 | Total mission | 2 410,04 | 9,2% | 8,3% | 88,1% |
-<!-- /tableau -->
 
-Sources : DGCS et DFAS
+- **Source** : DGCS et DFAS
+<!-- /tableau -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -847,10 +827,8 @@ Sur les autres programmes, les restes à payer sont résiduels en raison de la s
 <!-- p. 37 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 37 -->
 
-##### Tableau n° 12 : Les restes à payer de la mission
-
 <!-- tableau id=p037-t192 pages=37 -->
-Tableau n° 12 : Les restes à payer de la mission
+- **Titre** : Tableau n° 12 : Les restes à payer de la mission
 
 | Programmes | Restes à payer au 31 décembre en € et en CP › 2019 | Restes à payer au 31 décembre en € et en CP › 2020 |
 | --- | --- | --- |
@@ -859,9 +837,9 @@ Tableau n° 12 : Les restes à payer de la mission
 | 157 | 1 415 123 | 2 743 676 |
 | 304 | 4 867 295 | 9 673 279 |
 | Total | 119 208 449 | 182 718 802 |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 #### 1.4.3 Programmation des crédits en LFI 2021 et risques implicites connus
 
@@ -882,10 +860,8 @@ Par rapport à l’exécution de la dépense en 2020, les crédits votés pour 2
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-##### Tableau n° 13 : Évolution des dépenses de la mission en 2021 (à périmètre constant)
-
 <!-- tableau id=p038-t279 pages=38 -->
-Tableau n° 13 : Évolution des dépenses de la mission en 2021 (à périmètre constant)
+- **Titre** : Tableau n° 13 : Évolution des dépenses de la mission en 2021 (à périmètre constant)
 
 | En M€ LFI | Programme AE 1 332,68 | 124 CP 1 304,40 | Programme AE 30,17 | 137 CP 30,17 | Programme AE 12 536,83 | 157 CP 12 536,83 | Programme AE 12 410,75 | 304 CP 12 410,75 | Total AE 26 310,42 | mission CP 26 282,15 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -894,9 +870,9 @@ Tableau n° 13 : Évolution des dépenses de la mission en 2021 (à périmètre 
 | Ecart LFI 2021 / Exécution 2020 (format 2021) | -5% | 1% | 36% | 14% | -1% | -1% | -15% | -15% | -8% | -8% |
 | LFI 2020 (format 2021) | 1 154,58 | 1 126,30 | 30,17 | 30,17 | 12 267,12 | 12 267,12 | 12 462,29 | 12 462,29 | 25 914,16 | 25 885,89 |
 | Exe 2020 (format 2021) | 1 204,97 | 1 146,59 | 35,78 | 36,51 | 12 798,81 | 12 797,49 | 14 647,13 | 14 642,33 | 28 686,69 | 28 622,92 |
-<!-- /tableau -->
 
-Source : LFI 2020 et 2021, Infocentre Chorus.
+- **Source** : LFI 2020 et 2021, Infocentre Chorus.
+<!-- /tableau -->
 
 [^27]: 27 En 2020, 2 027 M€ ont été ouverts en LFR et 2 017 M€ ont été consommés. Cette action n’a pas été maintenue en 2021.
 
@@ -1104,10 +1080,8 @@ Les efforts déployés depuis 2017 pour améliorer l’éligibilité des dépens
 
 Les dépenses s’élèvent à 170,8 M€ en AE et 169,9 M€ en CP, soit une progression de + 287,9 % en AE et + 289,22 % en CP par rapport à l’exécution 2019. Le taux de consommation des CP s’élève à 99,46 %. Les crédits mobilisés représentent un dépassement de 97,4 M€ en AE et 97 M€ en CP par rapport aux montants inscrits en LFI 2020 (72,64 M€), soit une augmentation d’environ 234 %.
 
-##### Tableau n° 14 : Décomposition de la dépense d’aide alimentaire
-
 <!-- tableau id=p050-t315 pages=50 -->
-Tableau n° 14 : Décomposition de la dépense d’aide alimentaire
+- **Titre** : Tableau n° 14 : Décomposition de la dépense d’aide alimentaire
 
 | Action 14 - Aide alimentaire | + | LFI 2020 › AE | LFI 2020 › AE | LFI 2020 › CP | LFI 2020 › CP | Exécution 2020 › AE | Exécution 2020 › AE | Exécution 2020 › CP | Exécution 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1127,9 +1101,9 @@ Tableau n° 14 : Décomposition de la dépense d’aide alimentaire
 |  | Sous-total Aide alimentaire |  | 17 959 362 |  | 17 959 362 |  | 70 054 501 |  | 69 785 829 |
 |  | Enveloppe déconcentrée |  |  |  |  |  |  |  |  |
 |  | Total action 14 |  | 72 645 438 |  | 72 645 437 |  | 170 898 197 |  | 169 988 475 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 L’écart en exécution de 98,2 M€ par rapport à l’autorisation initiale correspond en quasi-totalité à des mesures prises dans le cadre de la gestion de la crise sanitaire (97,2 M€).
 
@@ -1268,19 +1242,17 @@ Le référé du Premier président adressé en juillet 2017 au ministre de l’a
 
 L’année 2018 avait marqué une rupture : c’était la première année depuis 2006 qu’aucune ouverture de crédits n’avait été nécessaire pour le financement de l’AAH. En effet, pour la première fois, les prévisions techniques de la CNAF avaient été prises en compte dès la LFI. L’année 2019 a confirmé ce changement de pratique et, si une ouverture de crédit est intervenue en cours de gestion, l’écart en exécution par rapport à l’autorisation initiale est resté faible (0,39 %) et même inférieur à celui constaté en 2018 (0,46 %)
 
-##### Tableau n° 15 : Budgétisation et consommation de l’AAH (en M€, CP)
-
 <!-- tableau id=p059-t476 pages=59 -->
-Tableau n° 15 : Budgétisation et consommation de l’AAH (en M€, CP)
+- **Titre** : Tableau n° 15 : Budgétisation et consommation de l’AAH (en M€, CP)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 6234 | 6938 | 7515 | 8155 | 8400 | 8513 | 8605 | 9052 | 9735 | 10285 | 10863 |
 | Exécution | 6625 | 7150 | 7806 | 8165 | 8482 | 8831 | 9052 | 9390 | 9690 | 10326 | 11241 |
 | Écart | -391 | -212 | -291 | -10 | -82 | -318 | -447 | -338 | \+45 | -41 | - 378 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’année 2020 en revanche ne s’inscrit pas dans la continuité des deux précédentes. Lors de la programmation, le PLF n’a pas pris en compte les prévisions techniques de la CNAF de mai 2019 (10,72 Md€), le montant de crédits prévu étant de 10,56 Md€. La LFI 2020 a fixé un niveau de dépenses supérieur à celui du PLF (10,86 Md€) mais inférieur à la prévision de la CNAF d’octobre 2019 (10,98 Md€). Cet écart de 117 M€, expliqué par une économie attendue de la mise en place prochaine d’une mission d’audit et de contrôle des MDPH, avait été analysé dans la NEB 2019 comme un risque de sous-budgétisation, qui s’est en effet réalisé. Par ailleurs, le remboursement de dette auprès de la Sécurité sociale, intervenu à la demande de la direction du budget en fin de gestion, n’avait pas été prévu en LFI. Ces deux facteurs ont contribué, avec l’évolution des consommations au-delà des prévisions techniques de la CNAF, à un écart en exécution par rapport à l’autorisation initiale de 3,48 %.
 
@@ -1550,18 +1522,16 @@ Le budget principal des ARS progresse de 756,5 M€ en 2019 à 773,5 M€ en 202
 
 Le montant des crédits inscrits en LFI 2020 pour la subvention pour charges de service public (562,1 M€) étaient inférieurs de 4,7 % par rapport au montant de la LFI 2019 (590 M€) et de 0,8 % par rapport à l’exécution 2019. Cette évolution correspondait à la réduction du schéma d’emplois (9,65 M€) et à un prélèvement sur la trésorerie des ARS (20 M€).
 
-##### Tableau n° 16 : Subvention pour charges de service public aux ARS
-
 <!-- tableau id=p075-t382 pages=75 -->
-Tableau n° 16 : Subvention pour charges de service public aux ARS
+- **Titre** : Tableau n° 16 : Subvention pour charges de service public aux ARS
 
 | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | LFI | 604,3 | 594,8 | 590 | 562,1 | 594,1 |
 | Exécution | 552,9 | 584,1 | 567 | 574,9 |  |
-<!-- /tableau -->
 
-Sources : Cour des comptes à partir des RAP 2019, réponses DFAS et PAP 2021
+- **Source** : Cour des comptes à partir des RAP 2019, réponses DFAS et PAP 2021
+<!-- /tableau -->
 
 Après mise en réserve (4,7 M€) et mouvements internes notamment vers le système d’information mutualisé (5 M€), la dotation initiale des ARS a été fixée à 552,3 M€.
 
@@ -1585,10 +1555,8 @@ La loi de finances initiale pour 2020 a fixé le plafond d’emplois du groupe A
 <!-- p. 77 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 77 -->
 
-##### Tableau n° 17 : Plafond et schéma d’emplois des ARS
-
 <!-- tableau id=p077-t201 pages=77 -->
-Tableau n° 17 : Plafond et schéma d’emplois des ARS
+- **Titre** : Tableau n° 17 : Plafond et schéma d’emplois des ARS
 
 | en ETPT | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -1599,9 +1567,9 @@ Tableau n° 17 : Plafond et schéma d’emplois des ARS
 | Exécution | 8 245 | 8 032 | 8029 |  |
 | Écart entre plafond d’emplois et exécution (année n) | -93 | -136 | \+127 |  |
 | hors plafond* | 202 | 214 | 95 |  |
-<!-- /tableau -->
 
-Sources : Cour des comptes à partir des RAP 2018 et 2019 et des réponses DFAS * ETPT mis à disposition et contrats aidés
+- **Source** : Cour des comptes à partir des RAP 2018 et 2019 et des réponses DFAS * ETPT mis à disposition et contrats aidés
+<!-- /tableau -->
 
 Pour faire face à la crise sanitaire, notamment déployer le dispositif de « tracing » des cas contacts Covid, le plafond d’emplois a été augmenté de 125 ETPT, correspondant à 500 ETP sur le dernier trimestre 2020, et porté au niveau de 8 122, soit une croissance de + 1,56 %. Sur la période de 2017 à 2019, le plafond d’emplois en année N avait diminué de 5 %.
 
@@ -1614,10 +1582,8 @@ Le plafond d’emplois de l’AFA est maintenu à 30 ETPT depuis 2018. La subven
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-##### Tableau n° 18 : Subvention versée à l’AFA et plafond d’emplois (en ETPT)
-
 <!-- tableau id=p078-t204 pages=78 -->
-Tableau n° 18 : Subvention versée à l’AFA et plafond d’emplois (en ETPT)
+- **Titre** : Tableau n° 18 : Subvention versée à l’AFA et plafond d’emplois (en ETPT)
 
 | En M€ et en ETPT | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -1627,9 +1593,9 @@ Tableau n° 18 : Subvention versée à l’AFA et plafond d’emplois (en ETPT)
 | Exécution | 25 | 24 | 25 | 23,8 |
 | Hors plafond (LFI) | 18 | 15 | 15 | 15 |
 | Hors plafond | 10,6 | 10,2 | 9,6 | 9 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses de la DGCS.
+- **Source** : Cour des comptes à partir des réponses de la DGCS.
+<!-- /tableau -->
 
 Suite à la réticence de nombreuses associations intervenant dans le secteur de l’adoption internationale et à l’absence de support législatif pour porter la fusion de l’AFA et du GIP pour l’enfance en danger71, le gouvernement a décidé au début 2019 d’abandonner ce projet pourtant lancé depuis 2016. Dans le cadre de la stratégie nationale de prévention et de protection de l’enfance 2020-2022 présentée fin 2019, il est prévu la création d’un nouvel organisme de protection de l’enfance en charge de missions opérationnelles, notamment dans les domaines de l’adoption internationale et nationale : les travaux de préfiguration ont débuté en 2020, l’objectif étant une mise en œuvre au 1er janvier 2022. Dans l’attente, une nouvelle convention pluriannuelle portant sur la période 2020-2022 72a été conclue avec l’agence.
 
@@ -1721,10 +1687,8 @@ https://www.ccomptes.fr/fr/publications/la-gouvernance-nationale-de-la-protectio
 
 MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 85
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p085-t201 pages=85 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1732,7 +1696,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 | 2 | (DGCS, DGFIP, DB) : Mieux partager entre les administrations concernées les données relatives aux dépenses fiscales de la mission et produire une évaluation de l’efficacité et de l’efficience des trois plus importantes. (Nouvelle recommandation) | Idem supra : la survenue de la crise sanitaire n'a pas permis de mettre en œuvre ces échanges. | La crise sanitaire explique l’absence de mise en œuvre | Non mise en œuvre |
 | 3 | (DGCS) : Supprimer le fonds national de financement de la protection de l’enfance. (Nouvelle recommandation) | Aucune décision n’a été prise. L’expertise des prérequis juridiques et comptables à son éventuelle suppression, qui devait être engagée en 2020, n’a pas pu l’être dans le contexte de gestion de crise | L’absence de décision de suppression du fond est expliquée par le contexte de gestion de crise. | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 86 -->
@@ -1740,10 +1704,8 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 
 #### Annexe n° 3 : Comparaison entre les prévisions de la
 
-#### CNAF, le PLF, la LFI et les crédits exécutés pour les dépenses de prime d’activité et d’AAH (en M€)
-
 <!-- tableau id=p086-t237 pages=86 -->
-CNAF, le PLF, la LFI et les crédits exécutés pour les dépenses de prime d’activité et d’AAH (en M€)
+- **Titre** : CNAF, le PLF, la LFI et les crédits exécutés pour les dépenses de prime d’activité et d’AAH (en M€)
 
 | Prime d'activité (en M€) | 2020 › Hors frais de gestion | 2020 › y cp frais de gestion | 2021 › Hors frais de gestion | 2021 › y cp frais de gestion |
 | --- | --- | --- | --- | --- |
@@ -1786,9 +1748,9 @@ Les estimations CNAF sont calculées hors frais de gestion, les crédits budgét
 | dont remboursement dette Etat / Sécurité sociale | 88 |  |
 | PLF 2021 |  | 11 090 |
 | LFI 2021 |  | 11 220 |
-<!-- /tableau -->
 
-Source : Notes de la CNAF, PLF, LFI, LFR et infocentre Chorus
+- **Source** : Notes de la CNAF, PLF, LFI, LFR et infocentre Chorus
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 87 -->
@@ -1800,10 +1762,8 @@ Source : DFAS
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
 
-#### Annexe n° 5 : Les transferts et les virements en gestion
-
 <!-- tableau id=p088-t200 pages=88 -->
-Annexe n° 5 : Les transferts et les virements en gestion
+- **Titre** : Annexe n° 5 : Les transferts et les virements en gestion
 
 | TRANSFERTS (en CP et en €) | Prog source / cible | HT2 | T2 | ETPT | Financement |
 | --- | --- | --- | --- | --- | --- |
@@ -1840,9 +1800,9 @@ Annexe n° 5 : Les transferts et les virements en gestion
 | SORTANT | 354 | - 2 5 750 |  |  | Extension aux territoires ultramarins des crédits des directions régionales aux droits des femmes et à l’égalité (DRDFE). |
 | PROGRAMME 304 |  | - 5 000 000 |  |  |  |
 | › SORTANT | 230 | - 5 000 000 |  |  | Petits déjeuners à l'école dans le cadre de la stratégie nationale de lutte contre la pauvreté |
-<!-- /tableau -->
 
-Sources : Décrets n°2020-1015 et 2020-1448
+- **Source** : Décrets n°2020-1015 et 2020-1448
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 89 -->
@@ -1860,9 +1820,9 @@ Sources : Décrets n°2020-1015 et 2020-1448
 | › SORTANT | 162 | - 200 000 | Financement du contrat de convergence et de transformation de la Guyane |
 | PROGRAMME 304 |  | - 100 000 |  |
 | › SORTANT | 124 | - 100 000 | Evaluation et approfondissement de la connaissance des situations sociales générales dans le cadre de la stratégie de lutte contre la pauvreté et notamment en lien avec la question du revenu universel |
-<!-- /tableau -->
 
-Sources : Décrets n°2020-1016 et 2020-1449
+- **Source** : Décrets n°2020-1016 et 2020-1449
+<!-- /tableau -->
 
 <!-- p. 90 -->
 
@@ -1890,7 +1850,7 @@ Annexe n° 6 : L’impact de la crise sur les dépenses de la mission
 <!-- p. 91 -->
 
 <!-- tableau id=p091-t175 pages=91 -->
-MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 91
+- **Titre** : MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 91
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1914,7 +1874,7 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 91
 <!-- p. 92 -->
 
 <!-- tableau id=p092-t175 pages=92 -->
-92 COUR DES COMPTES
+- **Titre** : 92 COUR DES COMPTES
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1936,6 +1896,6 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 91
 | › 124 | Systèmes d'information | - 0,02 | Forte |  |
 | › 124 | Politique des ressources humaines (HT2) | - 0,53 | Forte |  |
 | Total mission |  | - 17,60 |  |  |
-<!-- /tableau -->
 
-Source : DGCS et DFAS
+- **Source** : DGCS et DFAS
+<!-- /tableau -->

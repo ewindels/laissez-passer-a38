@@ -354,10 +354,8 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t255 pages=20 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -367,10 +365,8 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 | Totaux |  | 13 840 011 | 175 672 000 | 355 431 000 | 1 000 000 | 545 943 011 | 2 222 000 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t427 pages=20 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -385,10 +381,8 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -398,10 +392,8 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 | Totaux |  | 14 097 000 | 379 469 354 | 467 481 000 | 30 262 000 | 891 309 354 | 1 947 900 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t426 pages=21 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -414,10 +406,8 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 <!-- p. 22 -->
 <!-- entete-page: 22 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p022-t237 pages=22 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -444,10 +434,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p023-t236 pages=23 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -552,10 +540,8 @@ Objectif concourant à la politique transversale « Sécurité routière ». La 
 
 - le troisième rend compte de la perception du niveau de service ressentie par les usagers.
 
-### INDICATEUR 1.1 : Nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur le réseau routier national rapporté au nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur l’ensemble des réseaux
-
 <!-- tableau id=p028-t475 pages=28 -->
-INDICATEUR 1.1 : Nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur le réseau routier national rapporté au nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur l’ensemble des réseaux
+- **Titre** : INDICATEUR 1.1 : Nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur le réseau routier national rapporté au nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur l’ensemble des réseaux
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -570,10 +556,8 @@ Précisions méthodologiques : Sources des données : Fichier accidents géré p
 
 - compte tenu de la modification importante du réseau intervenant en 2006 et 2007, les données prévisionnelles figurant dans le tableau ci-dessus sont fondées sur des extrapolations et non sur une analyse de l’accidentalité sur le réseau conservé par l’Etat. Ces valeurs sont donc à considérer avec précaution et seront ajustées dans le PAP annexé au PLF 2008 ; Champs : Réseau non concédé et concédé.
 
-### INDICATEUR 1.2 : Nombre de vies « épargnées » par les aménagements de sécurité, rapporté au million d’euros investi
-
 <!-- tableau id=p028-t750 pages=28 -->
-INDICATEUR 1.2 : Nombre de vies « épargnées » par les aménagements de sécurité, rapporté au million d’euros investi
+- **Titre** : INDICATEUR 1.2 : Nombre de vies « épargnées » par les aménagements de sécurité, rapporté au million d’euros investi
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -585,10 +569,8 @@ INDICATEUR 1.2 : Nombre de vies « épargnées » par les aménagements de sécu
 
 Précisions méthodologiques : Sources des données : Fichier accidents géré par le SETRA pour le calcul du taux de tués par catégorie de voies. Explication sur la construction de l’indicateur : L’objectif de cet indicateur est de privilégier dans la programmation les opérations les plus efficaces sur le plan de la sécurité. Compte tenu du rendement décroissant des opérations visées (on commence en général par réaliser les opérations qui permettent d’épargner le plus grand nombre de vies pour le coût le plus faible), la fixation comme cible 2010 de la valeur 2005 est particulièrement ambitieuse. Le périmètre de cet indicateur recouvre les aménagements de sécurité, notamment les opérations relevant des plans régionaux d’aménagement de sécurité (PRAS) et de la démarche SURE. Il est calculé à partir de ratios théoriques par le réseau technique du ministère selon la nature des aménagements. Le gain entre la situation «avant» et «après» aménagement est calculé pour une année pleine en s’affranchissant de la date de mise en service. Champ : Réseau non concédé.
 
-### INDICATEUR 1.3 : Satisfaction des usagers
-
 <!-- tableau id=p029-t253 pages=29 -->
-INDICATEUR 1.3 : Satisfaction des usagers
+- **Titre** : INDICATEUR 1.3 : Satisfaction des usagers
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -609,10 +591,8 @@ L’Etat doit veiller au développement du réseau routier pour répondre aux be
 <!-- p. 30 -->
 <!-- entete-page: 30 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 2.1 : Coût kilométrique de construction.
-
 <!-- tableau id=p030-t179 pages=30 -->
-INDICATEUR 2.1 : Coût kilométrique de construction.
+- **Titre** : INDICATEUR 2.1 : Coût kilométrique de construction.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -621,10 +601,8 @@ INDICATEUR 2.1 : Coût kilométrique de construction.
 
 Précisions méthodologiques : Sources des données : Système d’information du SETRA sur le coût des ouvrages. Explication sur la construction de l’indicateur : Cet indicateur reflète le coût kilométrique des opérations d’investissement mises en service dans l’année sur le réseau non concédé. Il n’est pas réaliste de retenir, pour le calcul de cet indicateur, les opérations mises en service dans l’année sans correction. En effet, suivant la typologie des opérations concernées, les coûts kilométriques peuvent être très différents. Ils sont par exemple très élevés quand elles comportent des tunnels ou des grands ouvrages d’art. L’indicateur doit soit exclure les opérations dont le programme technique est spécifique, soit reconstituer, à partir des éléments fonctionnels de l’ensemble des investissements, une opération de référence dont le coût serait calculé chaque année. C’est cette deuxième option qui a été retenue. Chaque année sera ainsi reconstitué le coût kilométrique moyen d’une section de neuve à 2 fois 2 voies de 10 km de longueur réalisée en plaine et comportant un échangeur, neuf rétablissements de communication sans échange et le franchissement d’une brèche de 50 mètres. Bien qu’en légère progression par rapport à 2007, l’objectif 2010 reste ambitieux, compte tenu de l’augmentation du coût des matériaux et du renchérissement des mesures liées à la protection de l’environnement. La nature des marchés passés par les sociétés concessionnaires ne permettant pas d'obtenir les données analytiques qui rendent possible ce calcul sur le réseau concédé, il a été décidé d'abandonner cet indicateur pour le réseau concédé. Champs : Réseau non concédé
 
-### INDICATEUR 2.2 : Maîtrise des coûts: variation des coûts de construction des opérations par rapport aux prévisions.
-
 <!-- tableau id=p030-t430 pages=30 -->
-INDICATEUR 2.2 : Maîtrise des coûts: variation des coûts de construction des opérations par rapport aux prévisions.
+- **Titre** : INDICATEUR 2.2 : Maîtrise des coûts: variation des coûts de construction des opérations par rapport aux prévisions.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -633,10 +611,8 @@ INDICATEUR 2.2 : Maîtrise des coûts: variation des coûts de construction des 
 
 Précisions méthodologiques : Sources des données : Système d’information DGR. Explication sur la construction de l’indicateur : Cet indicateur mesure, pour l’ensemble des projets mis en service au cours de l’année, le taux d’évolution moyen du coût de construction entre la déclaration d’utilité publique (DUP) et la mise en service. Il est tenu compte de l’inflation par application de l’indice du coût de la construction sur les mandatements annuels de l’opération. Compte tenu du délai qui s’écoule entre la DUP et la mise en service d’une opération routière, de trois à cinq ans au minimum, les actions qui seront engagées au titre de la maîtrise des coûts grâce à la mise en place des nouveaux services routiers et au dialogue de gestion, n’auront pas d’effet à très court terme. Si la cible à 2010 est fixée à 10%, la prévision 2007 a été maintenue au niveau de la prévision 2006. Champs : Réseau non concédé.
 
-### INDICATEUR 2.3 : Mesure de la congestion
-
 <!-- tableau id=p030-t609 pages=30 -->
-INDICATEUR 2.3 : Mesure de la congestion
+- **Titre** : INDICATEUR 2.3 : Mesure de la congestion
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,10 +631,8 @@ Les valeurs fournies ont été calculées sur le périmètre du réseau routier 
 
 - indicateur 3.2 : pourcentage de temps « gêné » sur les corridors principaux de circulation : Cet indicateur rend compte du niveau de service offert par les grands corridors de circulation dont le bon fonctionnement est indispensable aux échanges économiques nationaux et internationaux. Il est calculé sur un réseau constitué par les autoroutes A1 (Paris-Belgique), A4 (Paris-Strasbourg), A10 et A63 (Paris-Bordeaux-Espagne), A6, A7, A8 et A9 (Paris-Lyon-Espagne/Italie), A13 (Paris-Cherbourg) et A31 (Allemagne/Luxembourg-Lyon) en considérant les flux PL empruntant chaque section. Les itinéraires pris en compte dans le calcul de cet indicateur font partie du nouveau périmètre du réseau routier national. Il est égal, pour l’ensemble des sections concernées et des usagers les parcourant, au rapport de la somme des temps pendant lesquels les usagers ont été gênés à la somme des temps de parcours totaux. Les valeurs 2010 sont le résultat d’une simulation fondée sur une hypothèse de croissance des trafics intégrant le ralentissement de la croissance et la mise en service (toutes les mises en service étant supposées être réalisées sur des sections présentant un niveau de service dégradé). Champs : Réseau non concédé et concédé.
 
-### INDICATEUR 2.4 : Mesure de l’intérêt socio-économique des opérations routières
-
 <!-- tableau id=p031-t253 pages=31 -->
-INDICATEUR 2.4 : Mesure de l’intérêt socio-économique des opérations routières
+- **Titre** : INDICATEUR 2.4 : Mesure de l’intérêt socio-économique des opérations routières
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -674,10 +648,8 @@ Le réseau routier national représente un patrimoine important dont la préserv
 
 - l’état des ouvrages d’art. Les leviers d’actions pour améliorer les résultats de cette action à budget constant résident dans la mise en place de nouvelles organisations et de nouveaux modes de fonctionnement (travail par itinéraire dans le cadre de services routiers interdépartementaux, mise en place d’un contrôle de gestion renforcé) avec un objectif d’amélioration du professionnalisme et de l’efficience des interventions des services déconcentrés.
 
-### INDICATEUR 3.1 : État des structures de chaussées.
-
 <!-- tableau id=p031-t703 pages=31 -->
-INDICATEUR 3.1 : État des structures de chaussées.
+- **Titre** : INDICATEUR 3.1 : État des structures de chaussées.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,10 +663,8 @@ INDICATEUR 3.1 : État des structures de chaussées.
 
 Précisions méthodologiques : Sources des données : Système d’information Image Qualité du Réseau National (IQRN) géré par le SETRA. Explication sur la construction de l’indicateur : Cet indicateur reflète l’état structurel des chaussées sur le réseau non concédé. Il s’agit ici d’adopter l’approche du gestionnaire, dont le souci permanent est de préserver le capital investi pour maintenir la valeur d’usage de la route. La démarche « image qualité des chaussées du réseau routier national (IQRN) » mise en œuvre depuis plus de 10 ans par la direction des routes permet d’évaluer tous les ans (avec une mise à jour annuelle par tiers) la performance de l’entretien des chaussées. IQRN permet entre autres, pour ce qui est spécifiquement de la structure de la chaussée, de calculer à partir d’un relevé visuel des dégradations de chaussée (hors simples dégradations de surface et défauts d’adhérence), une note patrimoine Np. Cette note, de 0 à 20, rend compte de l’état structurel de la chaussée : 20 pour une chaussée idéale et 0 pour les chaussées les plus dégradées. L'indicateur est la proportion de surface de chaussées pouvant être considérée comme en "bon" état structurel, c'est-à-dire pour laquelle la note patrimoine Np est supérieure à un seuil fixé. Cet indicateur est décliné en fonction des trois principales catégories de voies du réseau routier national après transfert. Les valeurs cibles sur le réseau routier national actuel sont obtenues par extrapolation des courbes d’évolution observées au cours des dernières années sur l’ensemble du réseau, en intégrant l’objectif de parvenir à un état structurel des chaussées relativement homogène dans toutes les catégories. Champs : Réseau non concédé. Les valeurs de l’indicateur sont relatives au réseau routier national avant transfert pour les années 2004 et 2005 et dans son périmètre après transfert pour les années 2006 et ultérieures. Des tests sont en cours pour une extension de cet indicateur aux chaussées béton (environ 200 km) aujourd’hui exclues. La transposition sur le réseau concédé a commencé avec les sociétés concessionnaires pour fournir un indicateur dont les données devraient être disponibles dans le PAP annexé au PLF 2008.
 
-### INDICATEUR 3.2 : État des ouvrages d’art.
-
 <!-- tableau id=p032-t310 pages=32 -->
-INDICATEUR 3.2 : État des ouvrages d’art.
+- **Titre** : INDICATEUR 3.2 : État des ouvrages d’art.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -710,10 +680,8 @@ Précisions méthodologiques : Le libellé complet de cet indicateur est « Etat
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p033-t221 pages=33 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -723,10 +691,8 @@ Précisions méthodologiques : Le libellé complet de cet indicateur est « Etat
 | Totaux |  | 13 840 011 | 532 103 000 | 545 943 011 | 13 840 011 | 485 800 000 | 499 640 011 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p033-t410 pages=33 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -760,10 +726,8 @@ Le PLF 2007 a été construit avec l’hypothèse d’une valeur de point foncti
 
 Les mesures catégorielles prévues au programme comprennent d’une part 0,013 M€ (coût en année pleine hors contribution au CAS pensions) au titre des mesures du protocole d’accord sur l’amélioration des carrières conclu dans la fonction publique le 25 janvier 2006, et d’autre part 0,04 M€, hors contribution au CAS pensions, au titre de mesures ministérielles propres. Celles-ci correspondent aux mesures portées par la Direction générale du personnel et de l’administration pour le compte de l’ensemble des programmes du ministère de l’équipement et appliquées uniformément à l’ensemble des agents, des corps et catégories de personnel concernés. Les principales mesures statutaires et indemnitaires envisagées sont décrites au programme « Soutien et pilotage des politiques de l’équipement ».
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p034-t522 pages=34 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -778,10 +742,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Développement des infrastructures routières
-
 <!-- tableau id=p035-t206 pages=35 -->
-ACTION n° 01 : Développement des infrastructures routières
+- **Titre** : ACTION n° 01 : Développement des infrastructures routières
 
 |  |
 | --- |
@@ -809,30 +771,24 @@ Les crédits de masse salariale correspondant à l’entretien du réseau routie
 
 « Soutien et pilotage des politiques de l’équipement », et pour la direction générale des routes, sur l’action 3 « Politique technique action internationale et soutien » du programme « Réseau routier national ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p036-t222 pages=36 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 161 053 000 | 161 053 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p036-t310 pages=36 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat | 355 431 000 | 309 128 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p036-t406 pages=36 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1005,10 +961,8 @@ Par souci de simplification, les effectifs du programme sont regroupés depuis l
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t529 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1028,10 +982,8 @@ Elles comprennent le contentieux, les frais de déplacements, la formation, la c
 <!-- p. 43 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 43 -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p043-t147 pages=43 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,10 +1042,8 @@ L’ÉQUIPEMENT
 <!-- p. 45 -->
 <!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 203 Réseau routier national 45 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p045-t184 pages=45 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1232,10 +1182,8 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t255 pages=52 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,10 +1194,8 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 | Totaux |  | 12 978 330 | 52 479 729 | 14 783 100 | 25 920 000 | 106 161 159 | 1 620 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t447 pages=52 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1265,10 +1211,8 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p053-t255 pages=53 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1280,10 +1224,8 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 | Totaux |  | 13 124 000 | 40 330 000 | 57 321 377 | 14 299 000 | 125 074 377 | 15 520 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t459 pages=53 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1298,10 +1240,8 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 <!-- p. 54 -->
 <!-- entete-page: 54 Sécurité routière Programme n° 207 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p054-t237 pages=54 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1330,10 +1270,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p055-t236 pages=55 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1464,10 +1402,8 @@ Objectif concourant à la politique transversale « Sécurité routière ». Cet
 
 - le nombre annuel de personnes blessées hospitalisées à plus de 24 heures : Cet indicateur d’accidentologie interministériel a été introduit à partir de janvier 2005 pour s’aligner sur les standards européens. Il présente en plus l’avantage d’être beaucoup plus fiable que l’indicateur du nombre d’accidents corporels qui dépend fortement de la qualité du recueil, un certain nombre d’unités des forces de l’ordre ayant tendance à déclasser les accidents corporels légers en accidents matériels.
 
-### INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine et départements d’outre-mer)
-
 <!-- tableau id=p061-t527 pages=61 -->
-INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine et départements d’outre-mer)
+- **Titre** : INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine et départements d’outre-mer)
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1476,10 +1412,8 @@ INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine et d
 
 Précisions méthodologiques : Les prévisions réalisées en 2005 ont été extrapolées à partir du nombre de tués à six jours en utilisant un coefficient correcteur de 1,057. Ce coefficient correcteur ayant été récemment revu à 1,069, la prévision 2005 a été corrigée en conséquence. Source des données : Tout accident corporel de la circulation routière doit faire l’objet d’un bulletin d’analyse d’accident corporel de la circulation (BAAC), rempli par le service de police ou de gendarmerie compétent géographiquement. Les BAAC centralisés par les services de la police et de la gendarmerie nationales sont ensuite envoyés à l’ONISR (Observatoire national interministériel de sécurité routière) pour de nouveaux contrôles s’ajoutant à ceux déjà intégrés aux logiciels de saisie utilisés par les forces de l’ordre. Le fichier national des accidents corporels de la circulation routière est ainsi constitué et géré par l’Observatoire national interministériel de sécurité routière.
 
-### INDICATEUR 1.2 : Nombre annuel de blessés hospitalisés à plus de 24 heures (France métropolitaine et départements d’outre-mer)
-
 <!-- tableau id=p061-t753 pages=61 -->
-INDICATEUR 1.2 : Nombre annuel de blessés hospitalisés à plus de 24 heures (France métropolitaine et départements d’outre-mer)
+- **Titre** : INDICATEUR 1.2 : Nombre annuel de blessés hospitalisés à plus de 24 heures (France métropolitaine et départements d’outre-mer)
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1503,10 +1437,8 @@ Objectif concourant à la politique transversale « Sécurité routière ». Les
 
 - Un indicateur sur l’évolution des accidents routiers mortels du travail dans les entreprises ayant signé une charte de prévention du risque routier est en cours de création en liaison avec la Caisse Nationale d’Assurance Maladie des Travailleurs Salariés (CNAMTS) et les caisses régionales d’assurances maladies (CRAM). Il vise à mesurer l’efficacité du partenariat conduit avec les entreprises ayant signé une charte de prévention du risque routier encouru par les salariés. En expérimentation sur 2007, il devrait être opérationnel pour 2008.
 
-### INDICATEUR 2.1 : Evolution de l’opinion et des comportements (baromètre gouvernemental).
-
 <!-- tableau id=p062-t713 pages=62 -->
-INDICATEUR 2.1 : Evolution de l’opinion et des comportements (baromètre gouvernemental).
+- **Titre** : INDICATEUR 2.1 : Evolution de l’opinion et des comportements (baromètre gouvernemental).
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1531,10 +1463,8 @@ Précisions méthodologiques : Sources des données : enquête « baromètre gou
 
 - question n°1 : « souvent, de temps en temps » - question n°2 : « oui » - question n°3 : « systématiquement, le plus souvent, parfois » - question n°4 : « très bien, assez bien » - question n°5 : « oui » - question n°6 : « très efficaces, assez efficaces » - question n°7 : « oui, tout à fait, oui, un peu, très peu »
 
-### INDICATEUR 2.2 : Evolution des accidents routiers mortels du travail dans les entreprises ayant signé une charte de prévention du risque routier
-
 <!-- tableau id=p063-t470 pages=63 -->
-INDICATEUR 2.2 : Evolution des accidents routiers mortels du travail dans les entreprises ayant signé une charte de prévention du risque routier
+- **Titre** : INDICATEUR 2.2 : Evolution des accidents routiers mortels du travail dans les entreprises ayant signé une charte de prévention du risque routier
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1570,10 +1500,8 @@ Objectif concourant à la politique transversale « Sécurité routière ». Il 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 65 -->
 
-### INDICATEUR 3.1 : Pourcentage des auto-écoles ayant un taux de réussite en première présentation au permis de conduire B inférieur à 50 %.
-
 <!-- tableau id=p065-t155 pages=65 -->
-INDICATEUR 3.1 : Pourcentage des auto-écoles ayant un taux de réussite en première présentation au permis de conduire B inférieur à 50 %.
+- **Titre** : INDICATEUR 3.1 : Pourcentage des auto-écoles ayant un taux de réussite en première présentation au permis de conduire B inférieur à 50 %.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1582,10 +1510,8 @@ INDICATEUR 3.1 : Pourcentage des auto-écoles ayant un taux de réussite en prem
 
 Précisions méthodologiques : Pour 2003, le taux de réussite pour le permis B en 1re présentation à l’examen s’élève à 55,1% Pour 2004, le taux de réussite pour le permis B en 1re  présentation à l’examen s’élève à 53,3%. 41%  des auto-écoles (4 334 auto-écoles) sur les 10 571 recensés ont un taux de réussite inférieur à 50% du nombre des reçus à l’examen en première présentation. De fin 2003 à mai 2006, le déploiement du nouvel examen pratique de la conduite à 35 minutes (directive de l’Union Européenne) a également des conséquences sur le taux de réussite en première présentation. Compte tenu de ce facteur, il convient d’ajuster les prévisions. Sources des données : Données issues de la DSCR à partir du système d’information « Euclide-Aurige », renseigné par les IPCSR en DDE, assurant un suivi d’activité en temps réel de l’ensemble du domaine du permis de conduire.
 
-### INDICATEUR 3.2 : Dépense moyenne d’un examen pratique du permis de conduire pour l’administration relevant du Ministère des Transports
-
 <!-- tableau id=p065-t373 pages=65 -->
-INDICATEUR 3.2 : Dépense moyenne d’un examen pratique du permis de conduire pour l’administration relevant du Ministère des Transports
+- **Titre** : INDICATEUR 3.2 : Dépense moyenne d’un examen pratique du permis de conduire pour l’administration relevant du Ministère des Transports
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1594,10 +1520,8 @@ INDICATEUR 3.2 : Dépense moyenne d’un examen pratique du permis de conduire p
 
 Précisions méthodologiques : Sources des données : DSCR et DDE. Le coût moyen intègre la part de la masse salariale correspondant aux activités d’examen, les frais de déplacement, de fonctionnement et de formation initiale et continue. Il est calculé sur l’ensemble des permis moto, lourd et permis B.
 
-### INDICATEUR 3.3 : Nombre de conducteurs ayant moins de 2 ans de permis impliqués dans un accident corporel sur le nombre de conducteurs impliqués dans un accident corporel
-
 <!-- tableau id=p065-t541 pages=65 -->
-INDICATEUR 3.3 : Nombre de conducteurs ayant moins de 2 ans de permis impliqués dans un accident corporel sur le nombre de conducteurs impliqués dans un accident corporel
+- **Titre** : INDICATEUR 3.3 : Nombre de conducteurs ayant moins de 2 ans de permis impliqués dans un accident corporel sur le nombre de conducteurs impliqués dans un accident corporel
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1606,10 +1530,8 @@ INDICATEUR 3.3 : Nombre de conducteurs ayant moins de 2 ans de permis impliqués
 
 Précisions méthodologiques : Le calcul a été effectué sur l'ensemble des conducteurs de voiture de tourisme impliqués dans un accident corporel. Les conducteurs sans permis et les conducteurs dont la date d'obtention du permis n'est pas renseignée ne sont pas comptabilisés comme conducteurs débutants.
 
-### INDICATEUR 3.4 : Ecart entre le taux de réussite en première présentation au permis de conduire des écoles de conduite participant au dispositif du permis à 1 euro par jour (écoles conventionnées), et le taux de réussite en première présentation au permis de conduire des écoles de conduite
-
 <!-- tableau id=p065-t703 pages=65 -->
-INDICATEUR 3.4 : Ecart entre le taux de réussite en première présentation au permis de conduire des écoles de conduite participant au dispositif du permis à 1 euro par jour (écoles conventionnées), et le taux de réussite en première présentation au permis de conduire des écoles de conduite
+- **Titre** : INDICATEUR 3.4 : Ecart entre le taux de réussite en première présentation au permis de conduire des écoles de conduite participant au dispositif du permis à 1 euro par jour (écoles conventionnées), et le taux de réussite en première présentation au permis de conduire des écoles de conduite
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1629,10 +1551,8 @@ Objectif concourant à la politique transversale « Sécurité routière ». L�
 
 - Rapport des taux de satisfaction comparés des usagers sur les actions de gestion du trafic et d’information routière sur les autoroutes gratuites et à péage.
 
-### INDICATEUR 4.1 : Temps perdu dans les encombrements sur les réseaux de voies rapides urbaines des deux principales agglomérations françaises
-
 <!-- tableau id=p066-t548 pages=66 -->
-INDICATEUR 4.1 : Temps perdu dans les encombrements sur les réseaux de voies rapides urbaines des deux principales agglomérations françaises
+- **Titre** : INDICATEUR 4.1 : Temps perdu dans les encombrements sur les réseaux de voies rapides urbaines des deux principales agglomérations françaises
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1645,10 +1565,8 @@ Précisions méthodologiques : Cet indicateur ne peut être calculé que lorsqu�
 <!-- p. 67 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 67 -->
 
-### INDICATEUR 4.2 : Rapport des taux de satisfaction comparés des usagers sur les actions de gestion de trafic et d’information routière sur les autoroutes gratuites et à péage.
-
 <!-- tableau id=p067-t155 pages=67 -->
-INDICATEUR 4.2 : Rapport des taux de satisfaction comparés des usagers sur les actions de gestion de trafic et d’information routière sur les autoroutes gratuites et à péage.
+- **Titre** : INDICATEUR 4.2 : Rapport des taux de satisfaction comparés des usagers sur les actions de gestion de trafic et d’information routière sur les autoroutes gratuites et à péage.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1662,10 +1580,8 @@ Précisions méthodologiques : Les usagers expriment une attente pour des servic
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p068-t221 pages=68 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1676,10 +1592,8 @@ Précisions méthodologiques : Les usagers expriment une attente pour des servic
 | Totaux |  | 12 978 330 | 93 182 829 | 106 161 159 | 12 978 330 | 98 882 829 | 111 861 159 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p068-t430 pages=68 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1711,10 +1625,8 @@ Le PLF 2007 a été construit avec l’hypothèse d’une valeur de point foncti
 
 Les mesures catégorielles prévues au programme comprennent d’une part 0,014 M€ (coût en année pleine hors contribution au CAS Pensions) au titre des mesures du protocole d’accord sur l’amélioration des carrières conclu dans la fonction publique le 25 janvier 2006, et d’autre part 0,03 M€, hors contribution au CAS Pensions, au titre de mesures ministérielles propres. Celles-ci correspondent aux mesures portées par la Direction générale du personnel et de l’administration pour le compte de l’ensemble des programmes du MTETM, et appliquées uniformément à l’ensemble des agents, des corps et catégories concernés. Les principales mesures statutaires et indemnitaires envisagées sont décrites au programme « Soutien et Pilotage des Politiques de l’Équipement ».
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p069-t572 pages=69 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1733,7 +1645,7 @@ Les personnels du programme sécurité routière sont intégralement imputés su
 <!-- entete-page: 70 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p070-t139 pages=70 -->
-La répartition entre action des effectifs du programme, établie de façon analytique, est la suivante :
+- **Titre** : La répartition entre action des effectifs du programme, établie de façon analytique, est la suivante :
 
 | Actions du programme 207 | Cat. A | Cat. B | Cat. C | Total ETPT |
 | --- | --- | --- | --- | --- |
@@ -1749,10 +1661,8 @@ La répartition entre action des effectifs du programme, établie de façon anal
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Observation, prospective, réglementation et soutien au programme
-
 <!-- tableau id=p071-t231 pages=71 -->
-ACTION n° 01 : Observation, prospective, réglementation et soutien au programme
+- **Titre** : ACTION n° 01 : Observation, prospective, réglementation et soutien au programme
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1762,10 +1672,8 @@ ACTION n° 01 : Observation, prospective, réglementation et soutien au programm
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p071-t369 pages=71 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1789,10 +1697,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 72 -->
 <!-- entete-page: 72 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p072-t141 pages=72 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1820,10 +1726,8 @@ Les crédits d’intervention de cette action couvrent les études et expertises
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p072-t719 pages=72 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1843,10 +1747,8 @@ La communication grand public de la sécurité routière est centrée sur des ca
 
 - Enfin, pour l’évaluation et les enquêtes sur l’impact de ces actions, 0,6 M€ en AE = CP sont prévus. b. à l’animation et au fonctionnement d’animations locales : un montant de 3,29 M€ en AE = CP est prévu pour financer la formation des acteurs locaux de la sécurité routière (chefs de projets, coordinateurs, intervenants départementaux de la sécurité routière) et la communication de proximité, tandis que l’animation de ces réseaux locaux requiert l’activité de chargés de mission pour un montant évalué à 0,4 M€ en AE = CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p073-t378 pages=73 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1878,10 +1780,8 @@ Le montant des crédits prévus à ce titre en 2007 est de 11,02 M€ en AE = CP
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p074-t171 pages=74 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1894,10 +1794,8 @@ Ces crédits de fonctionnement se décomposent en moyens consacrés notamment à
 
 Il s’agit de crédits de fonctionnement liés à la formation des personnels de l’éducation routière. Ces crédits sont ventilés selon 2 axes : 1- Animation des réseaux. Il s’agit des dépenses se rapportant à l’animation des réseaux des délégués et des inspecteurs du permis de conduire et de celles dédiées à l’organisation de réunions, de colloques et de congrès dans le cadre de réunions européennes (CIECA), ainsi que celles liées à la mise en œuvre d’outils de gestion en réseaux. Le montant prévu s’élève à 1,05 M€ en AE = CP. 2- Actions à destination des écoles de conduite. Il s’agit de dépenses liées à l’organisation des examens du permis de conduire (location de salle, de matériel, production des sujets…). Un montant prévisionnel de 0,4 M€ en AE = CP est évalué au titre des crédits affectés aux préfectures et aux DDE dans le cadre de l’organisation des examens du BEPECASER (Brevet professionnel pour l’enseignement de la conduite automobile et de la sécurité routière).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p074-t590 pages=74 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1924,10 +1822,8 @@ Ces crédits d’équipement se décomposent en moyens consacrés à la créatio
 
 De plus, 2 projets d’acquisition foncière sont envisagés en 2007 pour un montant prévisionnel de 0,4635 M€ en AE = CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p075-t266 pages=75 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1962,10 +1858,8 @@ Les crédits liés aux formations initiale et continue des personnels des servic
 <!-- p. 76 -->
 <!-- entete-page: 76 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### ACTION n° 04 : Gestion du trafic et information des usagers
-
 <!-- tableau id=p076-t151 pages=76 -->
-ACTION n° 04 : Gestion du trafic et information des usagers
+- **Titre** : ACTION n° 04 : Gestion du trafic et information des usagers
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1975,10 +1869,8 @@ ACTION n° 04 : Gestion du trafic et information des usagers
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t289 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2014,7 +1906,7 @@ Les crédits présentés pour l’action tiennent compte de la décentralisation
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 77 -->
 
 <!-- tableau id=p077-t152 pages=77 -->
-Pour le reste du réseau routier national
+- **Titre** : Pour le reste du réseau routier national
 
 |  | Nombre total d'équipements | Coût unitaire fonctionnement maintenance en euro | Total coûts fonctionnement maintenance |
 | --- | --- | --- | --- |
@@ -2031,10 +1923,8 @@ Pour le reste du réseau routier national
 |  | Total |  | 5.434.762 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p077-t399 pages=77 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2082,10 +1972,8 @@ Ces investissements visent  à améliorer les dispositifs de gestion de trafic (
 | › Opération de renouvellement de l’informatique des CIR datant du début des années 90 et devenue complètement obsolète pour répondre à la demande croissante des usagers et aux nouvelles missions de gestion de trafic engagée en 2004 et devant se poursuivre en 2007 | 2 M€ | 1,4 M€. |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p078-t582 pages=78 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2146,10 +2034,8 @@ L’ÉQUIPEMENT
 <!-- p. 80 -->
 <!-- entete-page: 80 Sécurité routière Programme n° 207 ANALYSE DES COÛTS PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p080-t184 pages=80 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2277,10 +2163,8 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p088-t255 pages=88 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2293,10 +2177,8 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 | Totaux |  | 26 613 994 | 72 573 700 | 6 493 000 | 2 284 475 662 | 2 390 156 356 | 506 790 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t497 pages=88 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2314,10 +2196,8 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p089-t255 pages=89 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2330,10 +2210,8 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 | Totaux |  | 25 454 000 | 234 408 915 | 9 708 000 | 2 359 174 792 | 2 628 745 707 | 395 340 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t496 pages=89 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2349,10 +2227,8 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 <!-- p. 90 -->
 <!-- entete-page: 90 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p090-t237 pages=90 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2382,10 +2258,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p091-t254 pages=91 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p091-t254 pages=91 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -2396,20 +2271,18 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 | 800404 | Remboursement d’une fraction de TIPP sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs | 17 | 18 | 19 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p091-t444 pages=91 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p091-t444 pages=91 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 080201 | Dégrèvement en faveur des entreprises disposant de véhicules routiers ou de bateaux | 111 | 241 | 241 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p091-t557 pages=91 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p091-t557 pages=91 -->
+- **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -2423,10 +2296,8 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p092-t236 pages=92 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2658,10 +2529,8 @@ L’objectif vise à s’assurer que les investissements de transports sont réa
 
 - un deuxième indicateur synthétique évalue l’intérêt global pour la collectivité des grands projets d’infrastructures de transports par le bénéfice socio-économique actualisé des projets (différence entre les avantages socio-économiques pour la collectivité intégrant notamment les effets en termes de temps de transports, de bruit, de pollution atmosphérique, et les coûts d’investissement et d’entretien) rapporté aux fonds publics investis.
 
-### INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions
-
 <!-- tableau id=p105-t397 pages=105 -->
-INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions
+- **Titre** : INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2711,10 +2580,8 @@ La prévision d ‘un  dépassement de 10,2% pour 2007 est lié au dépassement 
 
 - la modification ou la création des dessertes routières et ferrées internes au projet suite aux études paysagères, de sécurité et de trafic. Des sources d’économies ayant été identifiées par le Port, le surcoût net est ramené à 11,2%. Source des données : RFF, port autonome du Havre.
 
-### INDICATEUR 1.2 : Somme des bénéfices actualisés des opérations ferroviaires, fluviales, maritimes et portuaires par euro public investi
-
 <!-- tableau id=p106-t375 pages=106 -->
-INDICATEUR 1.2 : Somme des bénéfices actualisés des opérations ferroviaires, fluviales, maritimes et portuaires par euro public investi
+- **Titre** : INDICATEUR 1.2 : Somme des bénéfices actualisés des opérations ferroviaires, fluviales, maritimes et portuaires par euro public investi
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2766,10 +2633,8 @@ La modernisation des réseaux et des infrastructures de transports terrestres et
 
 - Taux de disponibilité du réseau fluvial (nombre de jours disponibles rapporté au nombre de jours d’ouverture) - Evolution du coût de dragage dans les ports autonomes : il s‘agit d’une nouvel indicateur se référant à une activité essentielle à la bonne marche des ports et pour la mise en œuvre de laquelle l’Etat consacre des crédits importants. Il est donc important de pouvoir suivre les gains de productivité enregistrés sur cette activité.
 
-### INDICATEUR 2.1 : Coût kilométrique moyen des opérations de régénération (coût total des opérations de régénération des voies rapporté au nombre de kilomètres concernés)
-
 <!-- tableau id=p108-t392 pages=108 -->
-INDICATEUR 2.1 : Coût kilométrique moyen des opérations de régénération (coût total des opérations de régénération des voies rapporté au nombre de kilomètres concernés)
+- **Titre** : INDICATEUR 2.1 : Coût kilométrique moyen des opérations de régénération (coût total des opérations de régénération des voies rapporté au nombre de kilomètres concernés)
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2788,10 +2653,8 @@ Précisions méthodologiques : Source des données : Réseau Ferré de France.
 
 Précisions méthodologiques : Le périmètre sur lequel la SNCF exerce sa mission de surveillance, d’entretien régulier, de réparations, de dépannages et autres mesures nécessaires au fonctionnement du réseau et de l’ensemble des installations techniques évolue en fonction des mises en service de nouvelles lignes. L’impact de cette évolution de périmètre sera précisé pour permettre la comparaison entre deux années successives du montant de la rémunération acquittée par RFF. Source des données : Réseau Ferré de France.
 
-### INDICATEUR 2.3 : Taux de disponibilité du réseau ferroviaire
-
 <!-- tableau id=p108-t729 pages=108 -->
-INDICATEUR 2.3 : Taux de disponibilité du réseau ferroviaire
+- **Titre** : INDICATEUR 2.3 : Taux de disponibilité du réseau ferroviaire
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2805,10 +2668,8 @@ Précisions méthodologiques :
 
 La disponibilité du réseau ferroviaire était mesurée, dans le projet annuel de performance annexé au projet de loi de finances pour 2006, par le délai de remise en état après incident. L’indicateur mesure désormais le nombre moyen de minutes perdues par train suivi pour l’ensemble des incidents ayant pour origine la qualité de l’infrastructure ferroviaire hors caténaire. La modification de l’indicateur présentée dans le projet annuel de performance annexé au projet de loi de finances pour 2007 constitue une première étape dans la description fidèle et complète du réseau ferroviaire. La montée en puissance des systèmes d’information permet en effet, depuis 2006, de suivre la quasi-totalité des circulations des trains sur le réseau (environ 15 000 trains par jour). Les minutes perdues dues à des incidents liés à l’infrastructure dont RFF a la charge (installations et équipements physiques hors caténaires ou exploitation des circulations), sont ainsi recensés quotidiennement. La réflexion se poursuit avec la SNCF et RFF pour élaborer un indicateur plus représentatif de l’impact de l’état de l’infrastructure sur la qualité de service en fonction du trafic (pondération du temps perdu par les trafics). Sources des données : SNCF et RFF
 
-### INDICATEUR 2.4 : Taux de disponibilité du réseau fluvial (nombre de jours disponibles rapporté au nombre de jours d’ouverture)
-
 <!-- tableau id=p109-t309 pages=109 -->
-INDICATEUR 2.4 : Taux de disponibilité du réseau fluvial (nombre de jours disponibles rapporté au nombre de jours d’ouverture)
+- **Titre** : INDICATEUR 2.4 : Taux de disponibilité du réseau fluvial (nombre de jours disponibles rapporté au nombre de jours d’ouverture)
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2817,10 +2678,8 @@ INDICATEUR 2.4 : Taux de disponibilité du réseau fluvial (nombre de jours disp
 
 Précisions méthodologiques : Le nombre de jours d’ouverture prévus est établi à 360 (nombre de jours calendaires moins cinq jours fériés). Le nombre de jours réels correspond à la moyenne du nombre de jours d’ouverture constatés par itinéraire, compte tenu des chômages pour entretien et des éventuels incidents de fonctionnement des ouvrages,  un itinéraire regroupant plusieurs sections. Les méthodes de collecte des données ont été affinées depuis l'année dernière ce qui conduit à une légère érosion des résultats et des cibles par rapport au projet annuel de performance annexés au projet de loi de finances pour 2006. Sources des données : Voies navigables de France.
 
-### INDICATEUR 2.5 : Evolution du coût du dragage dans les ports autonomes
-
 <!-- tableau id=p109-t483 pages=109 -->
-INDICATEUR 2.5 : Evolution du coût du dragage dans les ports autonomes
+- **Titre** : INDICATEUR 2.5 : Evolution du coût du dragage dans les ports autonomes
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2842,10 +2701,8 @@ La sécurité et la sûreté correspondent à des missions fondamentales de l’
 
 Le nombre d’accidents graves ou mortels dans les transports terrestres et fluviaux demeure globalement peu élevé par rapport au risque des accidents de la route, mais ces accidents sont suffisamment graves dans certains cas pour mobiliser l’attention des pouvoirs publics. Il convient de noter que les mesures de sécurité concernent aussi les personnels des entreprises (conducteurs, chauffeurs, personnels d’exploitation, manutentionnaires) qui constituent un maillon essentiel de la chaîne de sécurité et qui, à ce titre, doivent recevoir une formation adéquate. L’indicateur retenu est l’intensité du contrôle des transports routiers de matières dangereuses représenté par le rapport entre le nombre d’unités de transport  routier transportant des matières dangereuses contrôlées et le nombre total d’unités de transport contrôlées. Le pourcentage de véhicules transportant des matières dangereuses par rapport à la totalité des véhicules est de 5 % (source : service économique et statistique du ministère chargé des transports – base de données transports routiers de marchandises). Dans l’avenir, cet indicateur pourra être amélioré par le nombre et le type d’infractions relevées lors des contrôles selon les catégories de risque définies par la directive 2004/112/CE qui est en cours de transposition.
 
-### INDICATEUR 3.1 : Intensité du contrôle des transports routiers de matières dangereuses
-
 <!-- tableau id=p110-t314 pages=110 -->
-INDICATEUR 3.1 : Intensité du contrôle des transports routiers de matières dangereuses
+- **Titre** : INDICATEUR 3.1 : Intensité du contrôle des transports routiers de matières dangereuses
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2863,10 +2720,8 @@ Deux indicateurs sont retenus :
 <!-- p. 111 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 111 -->
 
-### INDICATEUR 4.1 : Taux de respect par les entreprises de transports de leurs obligations en matière d’évaluation / prévention des risques professionnels
-
 <!-- tableau id=p111-t155 pages=111 -->
-INDICATEUR 4.1 : Taux de respect par les entreprises de transports de leurs obligations en matière d’évaluation / prévention des risques professionnels
+- **Titre** : INDICATEUR 4.1 : Taux de respect par les entreprises de transports de leurs obligations en matière d’évaluation / prévention des risques professionnels
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2876,10 +2731,8 @@ INDICATEUR 4.1 : Taux de respect par les entreprises de transports de leurs obli
 
 Précisions méthodologiques : Sources des données : Données issues des rapports de contrôle des inspecteurs et contrôleurs du travail des transports.
 
-### INDICATEUR 4.2 : Infractions à la réglementation sociale européenne constatées lors des contrôles
-
 <!-- tableau id=p111-t293 pages=111 -->
-INDICATEUR 4.2 : Infractions à la réglementation sociale européenne constatées lors des contrôles
+- **Titre** : INDICATEUR 4.2 : Infractions à la réglementation sociale européenne constatées lors des contrôles
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2895,10 +2748,8 @@ L’objectif s’inscrit dans une logique de développement durable et dans le c
 <!-- p. 112 -->
 <!-- entete-page: 112 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 5.1 : Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné
-
 <!-- tableau id=p112-t204 pages=112 -->
-INDICATEUR 5.1 : Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné
+- **Titre** : INDICATEUR 5.1 : Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2908,10 +2759,8 @@ INDICATEUR 5.1 : Volume de transport combiné par fer, voie fluviale et cabotage
 
 Précisions méthodologiques : UTI = unité de transport intermodal type conteneur ou semi-remorque. 1) Il convient tout d’abord de signaler que les aides de l’Etat pour chacun des modes ne constituent pas le seul levier du développement du transport combiné. D’autres facteurs importants interviennent, comme la conjoncture économique. Ensuite, il faut préciser que le volume des trafics comprend également les trafics de transport combiné non éligibles à une aide de l’Etat (par exemple, pour le maritime, les vracs solides). Enfin, l’indicateur ne comprend que le montant de l’aide au transport combiné. Il ne fait donc pas état des autres aides de l’Etat aux modes de transport alternatifs. 2) En tout état de cause, il n’est pas pertinent de comparer les données disponibles pour chacun des modes. 3) Pour ce qui concerne le transport fluvial, une baisse importante du trafic sur le Rhin (non couvert par l'aide) explique en grande partie la baisse du ratio en 2005 4) Il convient de noter une évolution dans les aides à compter de 2006 par un renforcement du soutien à la massification qui augmente le niveau des subventions sans produire de façon immédiate une augmentation des trafics proportionnelle. Sources des données : direction générale de la mer et des transports – données SNCF et données transmises par Voies navigables de France.
 
-### INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives
-
 <!-- tableau id=p112-t474 pages=112 -->
-INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives
+- **Titre** : INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2930,10 +2779,8 @@ Précisions méthodologiques : Sources des données : Les données proviennent d
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p113-t221 pages=113 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2946,10 +2793,8 @@ Précisions méthodologiques : Sources des données : Les données proviennent d
 | Totaux |  | 26 613 994 | 2 363 542 362 | 2 390 156 356 | 26 613 994 | 2 366 107 429 | 2 392 721 423 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p113-t485 pages=113 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2984,10 +2829,8 @@ Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point foncti
 
 Les mesures catégorielles prévues au programme comprennent d’une part 0,02 M€ (coût en année pleine hors contribution au CAS pensions) au titre des mesures du protocole d’accord sur l’amélioration des carrières conclu dans la fonction publique le 25 janvier 2006, et d’autre part 0,2 M€, hors contribution au CAS Pensions, au titre de mesures ministérielles propres. Celles-ci correspondent aux mesures portées par la Direction générale du personnel et de l’administration pour le compte de l’ensemble des programmes du ministères de l’Equipement, et appliquées uniformément à l’ensemble des agents, des corps et catégories de personnel concernés. Les principales mesures statutaires et indemnitaires envisagées sont décrites au programme « Soutien et pilotage des politiques de l’équipement ».
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p114-t633 pages=114 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3012,10 +2855,8 @@ Les effectifs imputés sur ce programme correspondent aux ETPT de la Direction g
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Infrastructures de transports collectifs et ferroviaires
-
 <!-- tableau id=p116-t231 pages=116 -->
-ACTION n° 01 : Infrastructures de transports collectifs et ferroviaires
+- **Titre** : ACTION n° 01 : Infrastructures de transports collectifs et ferroviaires
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3029,10 +2870,8 @@ ACTION n° 01 : Infrastructures de transports collectifs et ferroviaires
 
 La prévision de fonds de concours venant abonder les moyens de l’action « Infrastructures de transports collectifs et ferroviaires » s’élève à 434,2 M€ en AE et 429,2 M€ en CP. Ces fonds de concours proviennent pour l'essentiel de l’AFITF (404,2 M€ en AE et 399,2 M€ en CP). Ces montants correspondent à la part de l’État aux contrats de plan État – régions pour les volets ferroviaire, combiné et transports collectifs ; ils intègrent en outre le financement des transports collectifs en site propre et des infrastructures de transport combiné qui relevaient jusqu’en 2006 de l’action « Infrastructures de transports collectifs et ferroviaires ». Les autres fonds de concours correspondent à diverses participations de collectivités locales ou internationales aux projets conduits ou subventionnés par l’État.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p116-t531 pages=116 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie › Transferts aux entreprises | Autorisations d’engagement › 2 096 500 000 Autorisations d’engagement | Crédits de paiement › 2 097 000 000 Crédits de paiement |
 | --- | --- | --- |
@@ -3148,10 +2987,8 @@ Ce programme vise à résorber les points noirs « bruit » rencontrés le long 
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p120-t171 pages=120 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3196,20 +3033,16 @@ Observation et analyse 3,343 M€ en AE et 2,723 M€ en CP sont prévus pour l�
 
 - l’environnement.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p121-t180 pages=121 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat | 3 108 000 | 3 108 000 |
 <!-- /tableau -->
 
-### Équipement du contrôle routier
-
 <!-- tableau id=p121-t261 pages=121 -->
-Équipement du contrôle routier
+- **Titre** : Équipement du contrôle routier
 
 | Équipement des contrôleurs des transports terrestres | Titre 5 |
 | --- | --- |
@@ -3220,7 +3053,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p121-t372 pages=121 -->
-3,108 M€ en AE et en CP sont prévus pour les équipements spécifiques des contrôleurs des transports terrestres
+- **Titre** : 3,108 M€ en AE et en CP sont prévus pour les équipements spécifiques des contrôleurs des transports terrestres
 
 | Objet de la dépense (AE) | Coût unitaire | Coût moyen | Nombre | Crédits |
 | --- | --- | --- | --- | --- |
@@ -3240,10 +3073,8 @@ Cette politique d’investissement présente deux faits notables :
 
 - la poursuite de la mise en place d’équipements permettant d’assurer l’efficacité et la sécurité des opérations de contrôle sur route : mise en place de stations de mesure des charges (pesage des véhicules) et achat d’équipements dynamiques (signalisation). Ces équipements sont pour la plus grande partie payés dans l’année.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p121-t613 pages=121 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3252,10 +3083,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 1 681 000 | 1 681 000 |
 <!-- /tableau -->
 
-### 1. Soutien au transport combiné (ferroviaire)
-
 <!-- tableau id=p121-t727 pages=121 -->
-\1. Soutien au transport combiné (ferroviaire)
+- **Titre** : 1. Soutien au transport combiné (ferroviaire)
 
 | Soutien au transport combiné | Titre 6 – catégorie 2 |
 | --- | --- |
@@ -3305,10 +3134,8 @@ Ces crédits recouvrent différentes utilisations :
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p123-t670 pages=123 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3343,20 +3170,16 @@ Les crédits de fonctionnement inscrits sur cette action sont destinés à couvr
 
 - 0,586 M€ en AE et CP sont prévus pour assurer l’entretien des maisons éclusières. , - enfin, 3,5 M€ en CP sont prévus en 2007 pour le règlement d'un différent entre Voies Navigables de France et la Compagnie Nationale du Rhône en matière de prises d'eau, lié à des décisions de l’État. Le règlement total de 7 M€, engagé en 2006, sera terminé en 2007 (3,5 M€ de CP sur chacune des deux années).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p124-t601 pages=124 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat | 2 700 000 | 4 940 000 |
 <!-- /tableau -->
 
-### 1. Investissements fluviaux hors VNF
-
 <!-- tableau id=p124-t684 pages=124 -->
-\1. Investissements fluviaux hors VNF
+- **Titre** : 1. Investissements fluviaux hors VNF
 
 | Investissements fluviaux hors VNF | Titre 5 |
 | --- | --- |
@@ -3371,10 +3194,8 @@ L’État conserve la charge de 700 km environ de voies navigables qui n’ont p
 <!-- p. 125 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 125 -->
 
-### 2. Infrastructures portuaires et aménagement du littoral
-
 <!-- tableau id=p125-t156 pages=125 -->
-\2. Infrastructures portuaires et aménagement du littoral
+- **Titre** : 2. Infrastructures portuaires et aménagement du littoral
 
 | Infrastructures portuaires | Titre 5 |
 | --- | --- |
@@ -3386,10 +3207,8 @@ L’État conserve la charge de 700 km environ de voies navigables qui n’ont p
 
 1,7 M€ en AE et 2,34 M€ en CP sont prévus essentiellement pour réaliser des travaux d’urgence en cas de désordres survenus aux ouvrages portuaires, hors contrats de projet, l’investissement contractualisé relevant de l’AFITF. S’agissant de l’aménagement du littoral, les crédits correspondants sont dorénavant inscrits également sur le budget de l'AFITF.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p125-t330 pages=125 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3403,10 +3222,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 126 -->
 <!-- entete-page: 126 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### ACTION n° 04 : Régulation et contrôle dans les domaines des transports fluviaux et maritimes
-
 <!-- tableau id=p126-t151 pages=126 -->
-ACTION n° 04 : Régulation et contrôle dans les domaines des transports fluviaux et maritimes
+- **Titre** : ACTION n° 04 : Régulation et contrôle dans les domaines des transports fluviaux et maritimes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3416,10 +3233,8 @@ ACTION n° 04 : Régulation et contrôle dans les domaines des transports fluvia
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p126-t289 pages=126 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3430,10 +3245,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 2,025 M€ en AE et 1,63 M€ en CP sont prévus pour le financement d’études dans les domaines fluviaux et maritimes, études qui s‘inscrivent dans le dispositif général présenté pour l’action « Régulation, contrôle, sécurité et sûreté des services de transports terrestres » ci-dessus.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p126-t455 pages=126 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3448,10 +3261,8 @@ Ces dépenses couvrent deux postes :
 
 - le développement du volet portuaire de l’application informatique « Trafic 2000 », qui résulte de l’application de la directive du 27 juin 2002 de l’Union européenne relative à la mise en place d’un système communautaire de suivi du trafic maritime. Un montant de 0,567 M€ en AE et CP est prévu en 2007. Le coût total du projet s’élève à un peu plus de 1,5 M€.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p126-t695 pages=126 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3463,10 +3274,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 127 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 127 -->
 
-### 1. Soutien au transport combiné (maritime et fluvial)
-
 <!-- tableau id=p127-t144 pages=127 -->
-\1. Soutien au transport combiné (maritime et fluvial)
+- **Titre** : 1. Soutien au transport combiné (maritime et fluvial)
 
 | Développement du transport combiné | Titre 6 – catégorie 2 |
 | --- | --- |
@@ -3496,10 +3305,8 @@ Les moyens spécifiques à l’exercice des missions d’Inspection du travail d
 <!-- p. 128 -->
 <!-- entete-page: 128 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### ACTION n° 06 : Soutien au programme
-
 <!-- tableau id=p128-t151 pages=128 -->
-ACTION n° 06 : Soutien au programme
+- **Titre** : ACTION n° 06 : Soutien au programme
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3544,10 +3351,8 @@ L’Inspection générale du travail des transports anime le réseau d’inspect
 
 Les effectifs affectés sur l’action 6 recouvrent l’équipe de direction, le secrétariat général de la DGMT en charge des questions financières et ressources humaines. Les déterminants de la dépense de masse salariale sont explicités dans le programme « Soutien et pilotage des politiques de l’Équipement ». Fonds de concours : La prévision de fonds de concours venant abonder les moyens de l’action s’élève à 3,26 M€ en AE et CP. 0,6 M€ correspondent à des remboursements attendus de personnels rémunérés par le programme et mis à disposition d’organisme extérieur (AFITF). Les autres fonds reviennent pour l'essentiel à des organismes rattachés au programme (2,5 M€ en AE et CP) pour leur fonctionnement. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p129-t439 pages=129 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3592,10 +3397,8 @@ La différence entre les autorisations d'engagement et les crédits de paiement 
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p131-t221 pages=131 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3605,10 +3408,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 207 956 707 | 207 956 707 | 54 900 000 | 58 400 000 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p131-t398 pages=131 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3618,10 +3419,8 @@ CONSOLIDATION DES EMPLOIS
 
 L’évolution des effectifs est essentiellement liée à la montée en régime de l’Établissement public de sécurité ferroviaire, créé en 2006.
 
-### 2005 / EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p131-t587 pages=131 -->
-2005 / EMPLOIS DES OPÉRATEURS
+- **Titre** : 2005 / EMPLOIS DES OPÉRATEURS
 
 |  | ETPT Rémunérés directement | ETPT Mis à disposition |
 | --- | --- | --- |
@@ -3666,10 +3465,9 @@ Les grands chantiers qui se dérouleront grâce à ce financement concernent not
 <!-- p. 134 -->
 <!-- entete-page: 134 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLF 2007 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p134-t150 pages=134 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p134-t150 pages=134 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3685,7 +3483,7 @@ Aucun financement direct à partir des programmes de la mission « Transports »
 ### 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (DECISION MODIFICATIVE N° 2)
 
 <!-- tableau id=p134-t418 pages=134 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État (a) | Autres subventions et dotations (b) | Ressources affectées (c) | Ressources propres (produits financiers) | Total |
 | --- | --- | --- | --- | --- |
@@ -3695,7 +3493,7 @@ Ressources de l’opérateur (En milliers d’euros)
 (a) Subvention attendue du budget général de l’État (programmes « Réseau routier national » et « Transports terrestres et maritimes ») (b) L'Agence bénéficie en outre d'une dotation en capital provenant de la cession du capital de l’État dans les sociétés concessionnaires d’autoroutes, pour un montant total de 4 Mds€ : 450 M€ ont été engagés en 2005, 963 M€ sont consommés en 2006 pour financer les interventions de l'agence dans le financement des infrastructures de transport ainsi que quelques immobilisations propres (pour 44 630 €). (c) Produit de la redevance domaniale versée par les sociétés d'autoroutes (160 M€), de la taxe d'aménagement du territoire (510 M€) et de la fraction du produit des amendes du dispositif de contrôle-sanction (100 M€)
 
 <!-- tableau id=p134-t625 pages=134 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- | --- |
@@ -3709,10 +3507,8 @@ Le budget de l'AFITF est orienté vers le financement des grands projets d'infra
 <!-- p. 135 -->
 <!-- entete-page: PLF 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 135 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p135-t147 pages=135 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3727,10 +3523,9 @@ L'AFITF bénéficie d'une convention de mise à disposition du ministère prévo
 <!-- p. 136 -->
 <!-- entete-page: 136 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLF 2007 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p136-t150 pages=136 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p136-t150 pages=136 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3746,17 +3541,17 @@ Sont mentionnées les dotations de l'État (Ministère chargé des transports) a
 ### 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR
 
 <!-- tableau id=p136-t447 pages=136 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
 | 54 866 | 66 004 | 123 700 | 53 065 | 297 635 |
+
+- **Source** : EPRD 2006 et COM 2005-2008 Les autres subventions et dotations retracent les subventions reçues d’autres financeurs que l'État directement (collectivités locales, Union européenne, autres organismes dont l'AFITF), ainsi que les éventuelles dotations en capital (ou subventions analogues). Au titre du projet Seine-Nord, la participation de l'État est apportée par l'AFITF qui a prévu à son budget 2006 3,237 M€. Les ressources fiscales correspondent exclusivement à la taxe hydraulique Les ressources propres incluent 20,9M€ de redevances domaniales, 12,3 M€ de péages, 0,7 M€ de produits de cession d’actifs et 19,2 M€ d'autres recettes.
 <!-- /tableau -->
 
-Source : EPRD 2006 et COM 2005-2008 Les autres subventions et dotations retracent les subventions reçues d’autres financeurs que l'État directement (collectivités locales, Union européenne, autres organismes dont l'AFITF), ainsi que les éventuelles dotations en capital (ou subventions analogues). Au titre du projet Seine-Nord, la participation de l'État est apportée par l'AFITF qui a prévu à son budget 2006 3,237 M€. Les ressources fiscales correspondent exclusivement à la taxe hydraulique Les ressources propres incluent 20,9M€ de redevances domaniales, 12,3 M€ de péages, 0,7 M€ de produits de cession d’actifs et 19,2 M€ d'autres recettes.
-
 <!-- tableau id=p136-t647 pages=136 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- | --- |
@@ -3764,17 +3559,15 @@ Dépenses de l’opérateur (En milliers  d’euros)
 | Infrastructures | 0 | 74 538 | 180 206 | 254 744 |
 | Développement | 0 | 18 853 | 24 670 | 43 523 |
 | Totaux | 20 285 | 111 816 | 214 226 | 346 327 |
-<!-- /tableau -->
 
-NB : l’écart entre les ressources et les emplois est assuré par prélèvement sur le fonds de roulement.
+- **Note** : l’écart entre les ressources et les emplois est assuré par prélèvement sur le fonds de roulement.
+<!-- /tableau -->
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 137 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p137-t147 pages=137 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3793,7 +3586,7 @@ Il n'y a pas de financement direct de l'État à l'EPSF. Pour sa mise en place e
 ### 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 <!-- tableau id=p137-t741 pages=137 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3806,7 +3599,7 @@ Ressources de l’opérateur (En milliers d’euros)
 La ressource essentielle de l'établissement est la perception d'un « droit de sécurité ferroviaire » dont le taux est de 0.5% et le produit attendu 11 848 k€ en 2006, auxquels s'ajoutent 330 k€ de redevances.
 
 <!-- tableau id=p138-t170 pages=138 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3815,10 +3608,8 @@ Dépenses de l’opérateur (En milliers  d’euros)
 
 L'exercice 2006 constitue le premier exercice de l'établissement, créé en début d'année. Il a fonctionné selon un budget provisoire puis un budget définitif une fois son conseil d'administration constitué et installé. Ce budget prévoit essentiellement le rythme de montée en puissance de son personnel. L'excédent de fonctionnement de cette première année a permis un certain nombre d'immobilisations corporelles et incorporelles de démarrage (pour 835 k€) et surtout de constituer le fonds de roulement qui sera nécessaire pour absorber l'écart entre les recettes perçues en fin de trimestre et les charges plus continues. Il permettra également de rembourser l’avance de 2,5 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p138-t374 pages=138 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3886,10 +3677,8 @@ L’ÉQUIPEMENT
 <!-- p. 140 -->
 <!-- entete-page: 140 Transports terrestres et maritimes Programme n° 226 ANALYSE DES COÛTS PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p140-t184 pages=140 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3981,10 +3770,8 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p147-t255 pages=147 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -3993,10 +3780,8 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 | Totaux 1 357 200 000 |  |  |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p147-t390 pages=147 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -4010,10 +3795,8 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p148-t255 pages=148 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -4022,10 +3805,8 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 | Totaux 1 357 200 000 |  |  |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p148-t390 pages=148 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -4037,10 +3818,8 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 <!-- p. 149 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 149 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p149-t237 pages=149 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4054,10 +3833,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p150-t236 pages=150 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4137,10 +3914,8 @@ Précisions méthodologiques RFF : L’indicateur est la moyenne du taux de chaq
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p154-t221 pages=154 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4162,10 +3937,8 @@ Ces crédits sont versés directement aux établissements, qui assurent eux-mêm
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Désendettement de RFF
-
 <!-- tableau id=p155-t231 pages=155 -->
-ACTION n° 01 : Désendettement de RFF
+- **Titre** : ACTION n° 01 : Désendettement de RFF
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4175,10 +3948,8 @@ ACTION n° 01 : Désendettement de RFF
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p155-t369 pages=155 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4196,10 +3967,8 @@ DÉPENSES D’INTERVENTION
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p155-t648 pages=155 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4211,10 +3980,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 156 -->
 <!-- entete-page: 156 Passifs financiers ferroviaires Programme n° 173 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p156-t147 pages=156 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4318,10 +4085,8 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p162-t255 pages=162 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4333,10 +4098,8 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 | Totaux |  | 15 318 161 | 32 753 625 | 20 062 498 | 82 826 680 | 150 960 964 | 3 429 120 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p162-t436 pages=162 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4353,10 +4116,8 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p163-t255 pages=163 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4368,10 +4129,8 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 | Totaux |  | 15 414 000 | 24 762 400 | 20 306 285 | 80 789 118 | 141 271 803 | 4 510 699 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p163-t435 pages=163 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4386,10 +4145,8 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 <!-- p. 164 -->
 <!-- entete-page: 164 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p164-t237 pages=164 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4417,20 +4174,18 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p165-t254 pages=165 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p165-t254 pages=165 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
 | 320119 | Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires | 115 | 155 | 155 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p165-t378 pages=165 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p165-t378 pages=165 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -4444,10 +4199,8 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p166-t236 pages=166 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4645,10 +4398,8 @@ L’action « Soutien au programme » regroupe des crédits qui contribuent au d
 
 Renforcer la sécurité maritime dans le cadre des obligations internationales contractées par la France (convention de Hambourg) implique d’améliorer la surveillance du trafic maritime, d’assurer un haut niveau de fonctionnement des aides à la navigation et des moyens de surveillance, d’assurer les contrôles de navires sous pavillon français mais aussi sous pavillon étranger au titre des contrôles de l’Etat du Port. S’agissant des contrôles de sécurité, les gouvernements de la plupart des pays européens unissent leurs efforts pour développer le contrôle de la sécurité des navires étrangers au titre de leurs prérogatives d’Etat du port aux termes d’un accord intergouvernemental : le Mémorandum de Paris sur le contrôle par l’Etat du port (MOU). La réglementation du MOU de Paris et la directive européenne 95/21 imposent l’inspection globalement d’au moins 25 % des navires étrangers et ciblent plus particulièrement les navires classés à risque : navires à passagers, pétroliers, chimiquiers, vraquiers de plus de 10 à 15 ans en fonction des types et des antécédents de chaque navire. A ces actions préventives des accidents maritimes s’ajoutent des actions de sauvetage des personnes et des biens que l’administration des affaires maritimes est chargée de coordonner grâce aux CROSS, ainsi que des tâches d’identification des navires contrevenants aux règles de circulation des navires et du transport des marchandises. En matière de lutte contre les pollutions marines, les affaires maritimes centralisent les informations, assurent le contrôle opérationnel des moyens dépêchés pour le constat et agissent avec les autorités décisionnaires (procureurs de la République et préfets maritimes) pour que les contrevenants identifiés soient poursuivis. Ce dispositif permet à la fois d'assurer la sécurité des personnes et de protéger l'environnement des atteintes causées par les rejets illicites de navires.
 
-### INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
-
 <!-- tableau id=p174-t517 pages=174 -->
-INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
+- **Titre** : INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4662,10 +4413,8 @@ Source des données : Direction des affaires maritimes (DAM) à partir des stati
 <!-- p. 175 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 175 -->
 
-### INDICATEUR 1.2 : Taux de disponibilité des aides à la navigation et des moyens de surveillance.
-
 <!-- tableau id=p175-t154 pages=175 -->
-INDICATEUR 1.2 : Taux de disponibilité des aides à la navigation et des moyens de surveillance.
+- **Titre** : INDICATEUR 1.2 : Taux de disponibilité des aides à la navigation et des moyens de surveillance.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4677,10 +4426,8 @@ Précisions méthodologiques : Source des données : Direction des affaires mari
 
 - des techniciens des services des affaires maritimes soumis à une permanence, - le centre d'études techniques maritimes et fluviales du ministère de l'équipement (CETMEF) qui assure la maîtrise d’œuvre de l’investissement et de la maintenance technique des aides à la navigation et des moyens de surveillance électronique, - un tissu d'industriels. Elle permet aux services des affaires maritimes d’avoir des objectifs de performance en termes de réactivité et d’efficacité de la combinaison des moyens pour la maintenance des aides à la navigation et des moyens de surveillance et de garantir un haut niveau de sécurité maritime. Par ailleurs, les services phares et balises gèrent en métropole et outre-mer un parc de 8500 aides visuelles. L’objectif est d’augmenter le taux de disponibilité des aides de 5% au moins par an, en mettant en oeuvre les méthodes appropriées de pilotage des services et en valorisant les progrès techniques : solarisation, aérogénérateurs, diodes électroluminescentes, télé contrôle, etc.
 
-### INDICATEUR 1.3 : Taux d’identification des navires à l’origine de rejets illicites et polluants en mer.
-
 <!-- tableau id=p175-t572 pages=175 -->
-INDICATEUR 1.3 : Taux d’identification des navires à l’origine de rejets illicites et polluants en mer.
+- **Titre** : INDICATEUR 1.3 : Taux d’identification des navires à l’origine de rejets illicites et polluants en mer.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4694,10 +4441,8 @@ Précisions méthodologiques La donnée significative est l’identification de 
 <!-- p. 176 -->
 <!-- entete-page: 176 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 1.4 : Taux de contrôle de navires étrangers faisant escale dans les ports français
-
 <!-- tableau id=p176-t143 pages=176 -->
-INDICATEUR 1.4 : Taux de contrôle de navires étrangers faisant escale dans les ports français
+- **Titre** : INDICATEUR 1.4 : Taux de contrôle de navires étrangers faisant escale dans les ports français
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4711,10 +4456,8 @@ La situation de l'emploi des marins est caractérisée aujourd'hui par un défic
 <!-- p. 177 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 177 -->
 
-### INDICATEUR 2.1 : Taux des actifs maritimes (c’est à dire employés dans les domaines maritime et para maritime) parmi les anciens élèves des établissements d’enseignement maritime aprés 5 ans d’activité.
-
 <!-- tableau id=p177-t155 pages=177 -->
-INDICATEUR 2.1 : Taux des actifs maritimes (c’est à dire employés dans les domaines maritime et para maritime) parmi les anciens élèves des établissements d’enseignement maritime aprés 5 ans d’activité.
+- **Titre** : INDICATEUR 2.1 : Taux des actifs maritimes (c’est à dire employés dans les domaines maritime et para maritime) parmi les anciens élèves des établissements d’enseignement maritime aprés 5 ans d’activité.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4725,10 +4468,8 @@ INDICATEUR 2.1 : Taux des actifs maritimes (c’est à dire employés dans les d
 
 Précisions méthodologiques Le taux d’activité des personnes formées par les établissements d’enseignement professionnel maritime peut être sensible à la conjoncture économique. Il montre cependant que la qualité de la formation est reconnue par les armements, mais également par l’ensemble des activités maritimes ou para maritimes, où le nombre de reconversions à moyen terme est important. Le taux 2003 était une estimation. Les taux 2004 et 2005 résultent d'une enquête annuelle de suivi des élèves sortis respectivement en 1999 et 2000 des lycées et des écoles, avec un taux très satisfaisant de réponses (plus de 50 %). Le résultat est nettement supérieur aux estimations antérieures : il prend en compte évidemment (mais c’est la nouveauté) les anciens marins qui ont quitté la profession mais qui sont restés dans le secteur. Il reste cependant partiel, la qualité du suivi des anciens élèves restant inégale d'un établissement à l'autre, eu égard à leurs moyens, ils surestiment de ce fait le nombre de marins. L’étude a également montré que, tous secteurs maritimes et terrestres confondus, 97 % des élèves ont un emploi ou poursuivent des études cinq ans après leur sortie. Ce taux montre que l’enseignement maritime contribue à une très bonne insertion des élèves sur le marché du travail.
 
-### INDICATEUR 2.2 : Taux d’accidents du travail pour 1 000 équivalents temps plein (ETP) affiliés à l’établissement national des invalides de la marine (ENIM).
-
 <!-- tableau id=p177-t407 pages=177 -->
-INDICATEUR 2.2 : Taux d’accidents du travail pour 1 000 équivalents temps plein (ETP) affiliés à l’établissement national des invalides de la marine (ENIM).
+- **Titre** : INDICATEUR 2.2 : Taux d’accidents du travail pour 1 000 équivalents temps plein (ETP) affiliés à l’établissement national des invalides de la marine (ENIM).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4744,10 +4485,8 @@ Les dispositifs d'aide à la flotte de commerce (allègements de charges sociale
 <!-- p. 178 -->
 <!-- entete-page: 178 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 3.1 : Evolution de l’emploi dans la filière du transport maritime
-
 <!-- tableau id=p178-t143 pages=178 -->
-INDICATEUR 3.1 : Evolution de l’emploi dans la filière du transport maritime
+- **Titre** : INDICATEUR 3.1 : Evolution de l’emploi dans la filière du transport maritime
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4757,10 +4496,8 @@ INDICATEUR 3.1 : Evolution de l’emploi dans la filière du transport maritime
 
 Précisions méthodologiques Mode de calcul : Le recensement des marins (titulaires d’un titre professionnel maritime) français et étrangers naviguant sur des navires battant pavillon français est effectué annuellement sur la base d’un panel comprenant les principaux armements français. Le recensement des emplois directs dans le secteur du transport maritime est issu des données DADS (Déclaration Automatisée des Données Sociales) exploitées par l'INSEE. Le panel « emplois directs dans les transports maritimes » est basé sur une sélection d'activités relatives au secteur du transport maritime dans la nomenclature NAF 700. A titre de comparaison, l’Institut français de la mer évalue, pour un périmètre plus large, incluant notamment la pêche et l’industrie nautique, le nombre d’emplois directs à 315 000 en 2006. Les données 2004 sont définitives, les données 2005 sont extrapolées sur la base du ratio du nombre de marins par rapport à l’emploi dans la filière en 2004 et du nombre de marins en 2005. Sources des données : Direction des affaires maritimes, INSEE.
 
-### INDICATEUR 3.2 : Expérimentation fiscale : Evolution du nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pourla taxe au tonnage comparée au nombre total de navires de commerce sous pavillon français
-
 <!-- tableau id=p178-t438 pages=178 -->
-INDICATEUR 3.2 : Expérimentation fiscale : Evolution du nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pourla taxe au tonnage comparée au nombre total de navires de commerce sous pavillon français
+- **Titre** : INDICATEUR 3.2 : Expérimentation fiscale : Evolution du nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pourla taxe au tonnage comparée au nombre total de navires de commerce sous pavillon français
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4777,10 +4514,8 @@ Le dispositif de contrôle et de surveillance des affaires maritimes (270 agents
 
 Les ULAM réalisent tant en mer qu’à terre des contrôles sur la réglementation des pêches et de la plaisance ainsi que des visites de sécurité de navires de moins de 24 mètres. Les patrouilleurs (PAM) et les vedettes régionales (VR) des affaires maritimes réalisent essentiellement des contrôles des pêches à la mer. Comme l’ensemble des moyens nautiques de l’Etat, les moyens d’intervention du dispositif de contrôle et de surveillance sont également appelés à intervenir dans le cadre de la recherche, du sauvetage et de l’assistance en mer, de la police du pavillon, de la surveillance et de la police de la navigation et de la recherche et la constatation des délits de pollution. L’indicateur retenu permet d’évaluer l’effort des services des affaires maritimes dans le domaine du contrôle des pêches compte tenu des enjeux communautaires dans ce domaine. L’objectif de renforcement de la qualité et de l’efficacité des contrôles devrait se traduire par une augmentation de la proportion d’infractions sanctionnées dans les premières années, avant que l’effet dissuasif conduise à une diminution des infractions. Le rapport du nombre d’infractions constatées à la pêche/nombre total de contrôles des pêches : l'augmentation de 50% du nombre de contrôles dans le domaine des pêches est très supérieure à la progression attendue. Cette augmentation est liée à l’effort important consenti par l’administration des affaires maritimes  dans le domaine des pêches dans le cadre du contentieux du « poisson sous taille » ouvert par la commission européenne devant la Cour de Justice de l’Union . L’effort a été encore renforcé après la condamnation de la France sous astreinte le 12 juillet 2005. L’évolution est particulièrement nette dans le domaine du contrôle des pêches à terre dont le nombre a augmenté de 60% en 2005 ; le contrôle à terre, et notamment au débarquement, est dans le cadre du programme interministériel piloté par la direction des pêches maritimes et de l’aquaculture, la priorité affichée du contrôle des pêches. Les chiffres présentés ici traduisent donc bien les orientations données dans la conduite de la politique de contrôle. Si le ratio de 6,6% est inférieur à la prévision (13,5%), c’est bien en grande partie du fait de l’augmentation sensible du nombre de contrôles, qui progresse davantage que le nombre d’infractions constatées. La mobilisation constante de l’ensemble des administrations habilitées pour le contrôle des pêches, le renforcement du caractère dissuasif des sanctions, les campagnes d’information des usagers et le développement d’actions de formation ciblées ont sans aucun doute conduit, et conduiront à une baisse de l’occurrence délictuelle. A terme, l’objectif poursuivi est également celui d’un tassement du nombre d’infractions, conséquence des efforts de police mais aussi de formation fournis. C’est pourquoi le ratio est fixé à 6% en 2010.
 
-### INDICATEUR 4.1 : Rapport du nombre d’infractions constatées à la pêche / nombre total de contrôles des pêches.
-
 <!-- tableau id=p179-t534 pages=179 -->
-INDICATEUR 4.1 : Rapport du nombre d’infractions constatées à la pêche / nombre total de contrôles des pêches.
+- **Titre** : INDICATEUR 4.1 : Rapport du nombre d’infractions constatées à la pêche / nombre total de contrôles des pêches.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4796,10 +4531,8 @@ Les affaires maritimes s’engagent sur la mise en œuvre d’un pilotage par le
 <!-- p. 180 -->
 <!-- entete-page: 180 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 5.1 : Pourcentage des personnes affectées à des missions opérationnelles par rapport au nombre de personnes affectées à des missions de gestion administrative.
-
 <!-- tableau id=p180-t390 pages=180 -->
-INDICATEUR 5.1 : Pourcentage des personnes affectées à des missions opérationnelles par rapport au nombre de personnes affectées à des missions de gestion administrative.
+- **Titre** : INDICATEUR 5.1 : Pourcentage des personnes affectées à des missions opérationnelles par rapport au nombre de personnes affectées à des missions de gestion administrative.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4836,10 +4569,8 @@ Précisions méthodologiques Source des données : direction des affaires mariti
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p181-t221 pages=181 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4851,10 +4582,8 @@ Précisions méthodologiques Source des données : direction des affaires mariti
 | Totaux |  | 15 318 161 | 135 642 803 | 150 960 964 | 15 318 161 | 132 422 803 | 147 740 964 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p181-t427 pages=181 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4890,10 +4619,8 @@ Le montant de la contribution employeur au compte d’affection spéciale « Pen
 
 Les mesures catégorielles prévues au programme comprennent d’une part 0,015 M€ (cout en année pleine hors contribution au CAS Pensions) au titre des mesures du protocole d’accord sur l’amélioration des carrières conclu dans la fonction publique le 25 janvier 2006, et d’autre part 0,1 M€, hors contribution au CAS pensions, au titre de mesures ministérielles propres. Celles-ci correspondent aux mesures portées par la Direction générale du personnel et de l’administration pour le compte de l’ensemble des programmes du ministère de l’équipement, et appliquées uniformément à l’ensemble des agents, des corps et catégories de personnel concernés. Les principales mesures statutaires et indemnitaires envisagées sont décrites au programme 217.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p182-t562 pages=182 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -4910,10 +4637,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Sécurité et sûreté maritimes
-
 <!-- tableau id=p183-t231 pages=183 -->
-ACTION n° 01 : Sécurité et sûreté maritimes
+- **Titre** : ACTION n° 01 : Sécurité et sûreté maritimes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4923,10 +4648,8 @@ ACTION n° 01 : Sécurité et sûreté maritimes
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p183-t369 pages=183 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4999,10 +4722,8 @@ Un budget de fonctionnement prévisionnel de 0,246 M€ en AE et en CP est envis
 <!-- p. 185 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 185 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p185-t179 pages=185 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5041,7 +4762,7 @@ Signalisation maritime 5,8 M€ en AE et 6,675 M€ en CP sont prévus en 2007 p
 <!-- entete-page: 186 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p186-t139 pages=186 -->
--remise à niveau des établissements de signalisation maritime (ESM).
+- **Titre** : -remise à niveau des établissements de signalisation maritime (ESM).
 
 |  | AE 2007 | CP 2007 | nombre | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -5059,10 +4780,8 @@ Signalisation maritime 5,8 M€ en AE et 6,675 M€ en CP sont prévus en 2007 p
 | Total | 5 800 000 | 6 675 000 |  |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p186-t369 pages=186 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5080,10 +4799,8 @@ DÉPENSES D’INTERVENTION
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p186-t710 pages=186 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5103,10 +4820,8 @@ Le budget de fonctionnement alloué au service de santé des gens de mer corresp
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p187-t439 pages=187 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5161,10 +4876,8 @@ Les dépenses d’intervention qui sont réalisées pour les gens de mer corresp
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p188-t746 pages=188 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5187,10 +4900,8 @@ Les crédits de cette action correspondent à des transferts aux entreprises qu'
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p189-t628 pages=189 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5200,7 +4911,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### Dispositif de contrôle et de surveillance
 
 <!-- tableau id=p189-t742 pages=189 -->
-Un montant de 5,17 M€ en AE = CP est prévu en 2007 pour les dépenses de fonctionnement du dispositif de contrôle et de surveillance :
+- **Titre** : Un montant de 5,17 M€ en AE = CP est prévu en 2007 pour les dépenses de fonctionnement du dispositif de contrôle et de surveillance :
 
 |  | Coût total en M€ (AE = CP) |
 | --- | --- |
@@ -5263,10 +4974,8 @@ Les crédits consacrés à la préparation à la lutte contre les pollutions mar
 
 - de faire réaliser des études par le Cedre ou le CETMEF pour l’amélioration des techniques d’intervention.. Au total, 0,9 M€ en AE et en CP seront consacrés au fonctionnement du dispositif Polmar-terre.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p191-t316 pages=191 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5323,10 +5032,8 @@ Le reste des crédits d'investissement, soit 0,54 M€ en AE et en CP, permettra
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p192-t577 pages=192 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5352,10 +5059,8 @@ Le montant des crédits prévus à ce titre est de 9,74 M€ en AE et en CP en 2
 
 - fonctionnement courant des services déconcentrés des affaires maritimes prévu pour 3,13 M€. Ces dépenses couvrent les fluides, le téléphone, le fonctionnement du parc automobile et du parc informatique, les déplacements des agents et les quelques actions de formation menées localement. Le ratio dépenses par ETPT est de 1983€ pour un effectif des services déconcentrés évalué à 1578.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p193-t229 pages=193 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5448,10 +5153,8 @@ PÊCHE ET DÉVELOPPEMENT DURABLE
 <!-- p. 195 -->
 <!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 195 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p195-t184 pages=195 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5578,10 +5281,8 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p202-t255 pages=202 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5593,10 +5294,8 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 | Totaux |  | 59 433 992 | 28 710 000 | 17 990 000 | 83 692 500 | 189 826 492 | 750 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p202-t444 pages=202 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5613,10 +5312,8 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p203-t255 pages=203 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5628,10 +5325,8 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 | Totaux |  | 54 404 563 | 29 500 000 | 23 500 000 | 38 602 500 | 146 007 063 | 1 500 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p203-t443 pages=203 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5646,10 +5341,8 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 <!-- p. 204 -->
 <!-- entete-page: 204 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p204-t237 pages=204 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5677,10 +5370,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p205-t254 pages=205 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p205-t254 pages=205 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -5695,10 +5387,8 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p206-t236 pages=206 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -5851,10 +5541,8 @@ Composée de huit membres dont un président, nommés en raison de leur compéte
 
 Le transport aérien doit pouvoir se développer en respectant l’environnement et des conditions de vie des populations riveraines des aéroports. Un indicateur est retenu afin de vérifier la satisfaction de cet objectif : le taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction. Cet indicateur représente, dans une année considérée, la part des infractions qui constituent des récidives, plus de douze mois après la première infraction constatée. Il permet d’évaluer le caractère dissuasif du dispositif de sanction en vigueur. Cependant, il convient de souligner que certains comportements récidivistes peuvent tenir à des difficultés particulières et temporaires que peuvent rencontrer certaines compagnies aériennes, en fonction de la conjoncture ou de leur santé financière, pour se mettre en conformité avec la réglementation, surtout lorsque ces mises en conformité se traduisent par des renouvellements d’aéronefs. Ces comportements récidivistes augmentent la valeur de l’indicateur sans toutefois que le dispositif de sanction ne soit seul en cause. De plus, durant les premiers mois suivant l’introduction de nouvelles restrictions d’exploitation sur une plate-forme, la commission nationale de prévention des nuisances peut faire preuve d’indulgence dans ses propositions de sanction (du fait du délai d’information des compagnies étrangères, et du délai d’ajustement des programmations de vols des compagnies aériennes). Ceci se traduit naturellement par une baisse du caractère dissuasif de la sanction. La valeur prévisionnelle de l’indicateur en 2007 est en conséquence identique à celle de 2006 qui est déjà ambitieuse.
 
-### INDICATEUR 1.1 : Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction.
-
 <!-- tableau id=p213-t517 pages=213 -->
-INDICATEUR 1.1 : Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction.
+- **Titre** : INDICATEUR 1.1 : Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5870,10 +5558,8 @@ Le règlement communautaire n°2408/92 concernant l’accès des transporteurs a
 
 La demande en transport rapide reliant les principales collectivités entre elles est croissante. L'intervention des collectivités publiques, vise à pallier les imperfections du marché en permettant l’établissement de liaisons aériennes adaptées, et économiquement pertinentes, au profit de collectivités dont le désenclavement est insuffisamment assuré par les autres modes de transports. Afin d’apprécier la pertinence de l’intervention de l’État pour le désenclavement de collectivités par le transport aérien, l’indicateur retenu est le montant moyen de l’intervention de l’État pour faire gagner une heure de trajet aux passagers utilisant les liaisons d’aménagement du territoire.
 
-### INDICATEUR 2.1 : Montant moyen de l’intervention de l’Etat pour faire gagner une heure de trajet aux passagers utilisant les liaisons d’aménagement du territoire
-
 <!-- tableau id=p214-t275 pages=214 -->
-INDICATEUR 2.1 : Montant moyen de l’intervention de l’Etat pour faire gagner une heure de trajet aux passagers utilisant les liaisons d’aménagement du territoire
+- **Titre** : INDICATEUR 2.1 : Montant moyen de l’intervention de l’Etat pour faire gagner une heure de trajet aux passagers utilisant les liaisons d’aménagement du territoire
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5891,10 +5577,8 @@ Le transport aérien est une activité de plus en plus concurrentielle. La DGAC 
 
 Indicateur 3 : Taux de négociations aéronautiques internationales conclusives impliquant la France par rapport au nombre des accords aériens bilatéraux ou communautaires. Cet indicateur traduit le rythme de modernisation des accords aériens concernant la France. Les négociations ont pour objectifs d'accroître les droits de trafic en faveur des transporteurs aériens français afin d’accompagner le développement de la demande de transport aérien intéressant la France et de mettre les accords bilatéraux en conformité avec le droit communautaire. Cet indicateur tient compte de l'ensemble des négociations des droits de trafic avec les pays tiers menées par la France ainsi que de celles menées dans le cadre communautaire auxquelles la France participe.
 
-### INDICATEUR 3.1 : Taux annuel de récidive des transporteurs aériens dont le comportement a fait l’objet d’une mise en demeure à la suite d’infractions à la réglementation relative au transport aérien (hors réglementation technique et environnementale).
-
 <!-- tableau id=p215-t302 pages=215 -->
-INDICATEUR 3.1 : Taux annuel de récidive des transporteurs aériens dont le comportement a fait l’objet d’une mise en demeure à la suite d’infractions à la réglementation relative au transport aérien (hors réglementation technique et environnementale).
+- **Titre** : INDICATEUR 3.1 : Taux annuel de récidive des transporteurs aériens dont le comportement a fait l’objet d’une mise en demeure à la suite d’infractions à la réglementation relative au transport aérien (hors réglementation technique et environnementale).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5903,10 +5587,8 @@ INDICATEUR 3.1 : Taux annuel de récidive des transporteurs aériens dont le com
 
 Sources des données : Absence de sanctions administratives en 2003 et 2004.
 
-### INDICATEUR 3.2 : Rapidité de traitement des réclamations des clients du transport aérien
-
 <!-- tableau id=p215-t420 pages=215 -->
-INDICATEUR 3.2 : Rapidité de traitement des réclamations des clients du transport aérien
+- **Titre** : INDICATEUR 3.2 : Rapidité de traitement des réclamations des clients du transport aérien
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5915,10 +5597,8 @@ INDICATEUR 3.2 : Rapidité de traitement des réclamations des clients du transp
 
 Précisions méthodologiques : Sources des données : courriers reçus, appels téléphoniques et méls émanant des clients estimant que leurs droits n’ont pas été respectés par les transporteurs aériens. La multiplication par trois du nombre de plaintes reçues entre 2004 et 2005 en raison de l’entrée en vigueur de nouveaux textes a conduit en 2006 à renforcer les effectifs et à mettre en œuvre de nouvelles procédures. Le délai de traitement des réclamations est complété par un indicateur complémentaire sur le délai d’attente des réclamations non traitées. Au 30 mars 2006, ce délai était de 41 jours (pour les réclamations arrivées depuis le 01/01/06).
 
-### INDICATEUR 3.3 : Taux de négociations aéronautiques internationales conclusives impliquant la France par rapport au nombre total d’accords aériens bilatéraux ou communautaires.
-
 <!-- tableau id=p215-t598 pages=215 -->
-INDICATEUR 3.3 : Taux de négociations aéronautiques internationales conclusives impliquant la France par rapport au nombre total d’accords aériens bilatéraux ou communautaires.
+- **Titre** : INDICATEUR 3.3 : Taux de négociations aéronautiques internationales conclusives impliquant la France par rapport au nombre total d’accords aériens bilatéraux ou communautaires.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5934,10 +5614,8 @@ Précisions méthodologiques : Le nombre de négociations conclusives pour une a
 
 Les enquêtes techniques déterminent les causes et circonstances des accidents et des incidents d’aviation civile et, s’il y a lieu, établissent des recommandations de sécurité pour empêcher leur répétition. La directive 94/56 CE du Conseil du 21 novembre 1994 prévoit que l’organisme d’enquête rend public le rapport d’accident final dans les meilleurs délais, et si possible, dans les douze mois suivant la date de l’accident. Elle prévoit en outre que les États membres prennent les mesures nécessaires pour s’assurer que les recommandations de sécurité formulées par l’organisme d’enquête sont dûment prises en considération et, le cas échéant, suivies d’effet. Deux indicateurs sont retenus pour évaluer la performance de la conduite des enquêtes techniques. Ils déclinent directement ces deux exigences. Indicateur 1 : Ratio du nombre d’enquêtes clôturées dans l’année dans le délai de douze mois à compter de la survenance de l’accident ou de l’incident rapporté au nombre d’enquêtes clôturées dans l’année, c'est-à-dire dont les conclusions sont rendues publiques. Indicateur 2 : Ratio du nombre de recommandations de sécurité émises dans l’année qui ont été dûment prises en considération par un acte d’approbation ou une mesure concrète de leur destinataire rapporté au nombre de recommandations de sécurité émises dans l’année.
 
-### INDICATEUR 4.1 : Ratio du nombre d’enquêtes clôturées dans l’année dans le délai de douze mois à compter de la survenance de l’accident ou de l’incident rapporté au nombre d’enquêtes clôturées dans l’année.
-
 <!-- tableau id=p216-t445 pages=216 -->
-INDICATEUR 4.1 : Ratio du nombre d’enquêtes clôturées dans l’année dans le délai de douze mois à compter de la survenance de l’accident ou de l’incident rapporté au nombre d’enquêtes clôturées dans l’année.
+- **Titre** : INDICATEUR 4.1 : Ratio du nombre d’enquêtes clôturées dans l’année dans le délai de douze mois à compter de la survenance de l’accident ou de l’incident rapporté au nombre d’enquêtes clôturées dans l’année.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5946,10 +5624,8 @@ INDICATEUR 4.1 : Ratio du nombre d’enquêtes clôturées dans l’année dans 
 
 Précisions méthodologiques : Sources des données : Bureau d’Enquêtes et d’Analyses pour la Sécurité de l’Aviation Civile (BEA).
 
-### INDICATEUR 4.2 : Ratio du nombre de recommandations de sécurité émises dans l’année qui ont été prises en considération par un acte d’approbation de leur destinataire rapporté au nombre de recommandations de sécurité émises dans l’année.
-
 <!-- tableau id=p216-t598 pages=216 -->
-INDICATEUR 4.2 : Ratio du nombre de recommandations de sécurité émises dans l’année qui ont été prises en considération par un acte d’approbation de leur destinataire rapporté au nombre de recommandations de sécurité émises dans l’année.
+- **Titre** : INDICATEUR 4.2 : Ratio du nombre de recommandations de sécurité émises dans l’année qui ont été prises en considération par un acte d’approbation de leur destinataire rapporté au nombre de recommandations de sécurité émises dans l’année.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5963,10 +5639,8 @@ Précisions méthodologiques : Sources des données : personnes morales ou physi
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p217-t221 pages=217 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5978,10 +5652,8 @@ Précisions méthodologiques : Sources des données : personnes morales ou physi
 | Totaux |  | 59 433 992 | 130 392 500 | 189 826 492 | 59 433 992 | 111 312 500 | 170 746 492 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p217-t435 pages=217 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6032,10 +5704,8 @@ Une enveloppe pour les mesures catégorielles de 0,4 M€, hors contribution au 
 <!-- p. 219 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 219 -->
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p219-t137 pages=219 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -6048,7 +5718,7 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 <!-- /tableau -->
 
 <!-- tableau id=p219-t287 pages=219 -->
-La répartition par catégorie d’emploi et par action des effectifs du programme est présentée ci-dessous :
+- **Titre** : La répartition par catégorie d’emploi et par action des effectifs du programme est présentée ci-dessous :
 
 | Programme n° 225 Transports aériens | Nombre d'ETPT | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -6079,10 +5749,8 @@ Les crédits d’action sociale du titre 2 (et des autres titres) du programme �
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Affaires techniques, prospective et soutien au programme
-
 <!-- tableau id=p220-t231 pages=220 -->
-ACTION n° 01 : Affaires techniques, prospective et soutien au programme
+- **Titre** : ACTION n° 01 : Affaires techniques, prospective et soutien au programme
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6092,10 +5760,8 @@ ACTION n° 01 : Affaires techniques, prospective et soutien au programme
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p220-t369 pages=220 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6193,10 +5859,8 @@ Parallèlement à la mission sûreté - défense, la DGAC a en charge la règlem
 
 - 110 000 € au titre de diverses dépenses. d - Moyens de l’inspection générale de l’aviation civile (IGAC) : 200 000 € en AE et en CP, couvrant les frais de déplacement (120 000 €) et divers frais de représentation (80 000 €). e - Représentation française à Washington : 100 000 € en AE et en CP, couvrant les charges communes d’occupation des locaux de l’ambassade (50 000 €) et diverses dépenses d’achats ou de prestations de services (50 000 €).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p222-t480 pages=222 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6215,10 +5879,8 @@ La direction des affaires stratégiques et techniques poursuivra un programme de
 <!-- p. 223 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 223 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p223-t141 pages=223 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6236,10 +5898,8 @@ DÉPENSES D’INTERVENTION
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p223-t445 pages=223 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6257,10 +5917,8 @@ Les autres applications existantes Système IMAT, veille Economique et système 
 
 - la documentation technique (8 500 €) - le fonctionnement (hébergement et maintenance) du serveur « emploi-aviation ». Ce serveur, dont la gestion fait l’objet d’une convention entre la DGAC et l’agence nationale pour l’emploi, héberge en permanence 1000 candidatures de navigants techniques et commerciaux et constitue un outil de recherche et de prospection, facile d’emploi, apprécié des navigants demandeurs d’emploi, des compagnies et des employeurs du travail aérien. Pour 2007, le coût maximal de la convention est de 49 800 € pour la DGAC, dont 22 800 € au titre du fonctionnement.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p224-t428 pages=224 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6271,10 +5929,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Elles concernent  principalement en 2007 le futur système statistiques dont les enjeux et fonctionnalités ont été décrits ci-dessus. b - Le serveur « emploi-aviation » : 27 000 € en AE et en CP Le coût maximal pour l’année 2007 de la convention pour le serveur est de 49 800 € pour la DGAC dont 27 000 € au titre de l’ouverture du serveur aux mécaniciens aéronautiques.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p224-t635 pages=224 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6319,10 +5975,8 @@ Ces crédits sont  destinés à financer des associations rassemblant des victim
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p226-t171 pages=226 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6331,10 +5985,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 1 - Moyens des services : 2 300 000 € en AE et en CP a - Etudes : 300 000 € en AE et en CP Les études qui seront lancées portent sur le suivi de l’application du cahier des charges par Aéroports de Paris (100 000 €), les audits comptables et financiers liés à des problèmes de remboursement d’avances (50 000 €), les audits de sûreté de plusieurs aéroports régionaux (150 000 €). b - Dépenses de fonctionnement des unités opérationnelles déconcentrées : 2 000 000 € en AE et en CP sont prévus pour les services déconcentrés de l’aviation civile. 2 - Dépenses d’infrastructures : 3 100 000 € en AE et en CP a - Fonctionnement des aéroports d’Etat gérés en régie : Saint Pierre-et-Miquelon : 600 000 €, Mayotte : 600 000 €, Wallis : 300 000 €. b - Fonctionnement des ESBA intervenant sur les aéroports métropolitains : ESBA de Haute-Garonne (31), du Haut-Rhin (68), du Rhône (69) et du service technique de l’aviation civile (STAC)  de Bonneuil-sur-Marne (94) : 1 600 000 €.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p226-t478 pages=226 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6364,10 +6016,8 @@ Dépenses d’infrastructures : 8 320 000 € en AE et 7 110 000 € en CP a - C
 | Total | 4 800 000 |
 <!-- /tableau -->
 
-### c - Opérations nouvelles sur les aérodromes en régie : 4 360 000 € en AE et 1 400 000 € en CP sont prévus pour :
-
 <!-- tableau id=p227-t363 pages=227 -->
-c - Opérations nouvelles sur les aérodromes en régie : 4 360 000 € en AE et 1 400 000 € en CP sont prévus pour :
+- **Titre** : c - Opérations nouvelles sur les aérodromes en régie : 4 360 000 € en AE et 1 400 000 € en CP sont prévus pour :
 
 | Opérations : | AE 2007 (€) | CP 2007 (€) |
 | --- | --- | --- |
@@ -6383,10 +6033,8 @@ c - Opérations nouvelles sur les aérodromes en régie : 4 360 000 € en AE et
 
 d - Opérations nouvelles sur les autres aéroports demeurant sous la responsabilité de l’État : 1 320 000 € en AE et 510 000 € en CP 510 000 € en AE et en CP sont prévus pour l’entretien des digues (qui ne sont pas dans la concession) et la surveillance sismique de la plate-forme de l’aérodrome de Nice. 810 000 € en AE sont par ailleurs prévus pour le programme d’acquisitions foncières pour l’extension de l’emprise de Lyon-Saint-Exupéry.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p227-t622 pages=227 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6416,10 +6064,8 @@ Selon les données prévisionnelles communiquées par les exploitants d’aérod
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p228-t639 pages=228 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6439,10 +6085,8 @@ Le BEA est un service de taille réduite mais en forte croissance depuis 2002, d
 | Soutien aux enquêtes (équipement des enquêteurs) | 60 000 | 62 000 |
 <!-- /tableau -->
 
-### b) dépenses indexées sur la revalorisation des contrats de prestations de service (+4%)
-
 <!-- tableau id=p229-t327 pages=229 -->
-b) dépenses indexées sur la revalorisation des contrats de prestations de service (+4%)
+- **Titre** : b) dépenses indexées sur la revalorisation des contrats de prestations de service (+4%)
 
 |  | AE 2006 | CP 2006 | AE = CP 2007 |
 | --- | --- | --- | --- |
@@ -6453,10 +6097,8 @@ b) dépenses indexées sur la revalorisation des contrats de prestations de serv
 | Total | 1 159 000 | 903 000 | 940 000 |
 <!-- /tableau -->
 
-### c) dépenses indexées sur la croissance des effectifs et la revalorisation des contrats (+7%)
-
 <!-- tableau id=p229-t455 pages=229 -->
-c) dépenses indexées sur la croissance des effectifs et la revalorisation des contrats (+7%)
+- **Titre** : c) dépenses indexées sur la croissance des effectifs et la revalorisation des contrats (+7%)
 
 |  | AE = CP 2006 | AE = CP 2007 |
 | --- | --- | --- |
@@ -6468,10 +6110,8 @@ c) dépenses indexées sur la croissance des effectifs et la revalorisation des 
 
 d) autres dépenses : 551 000 € en AE = CP sont prévus pour les moyens généraux et réseaux informatiques, la maintenance des infrastructures et des équipements.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p229-t604 pages=229 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6491,10 +6131,8 @@ a) Le BEA doit aménager des zones d’examens et des aires de stockage des épa
 <!-- p. 230 -->
 <!-- entete-page: 230 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### d) dépenses pour équipements de laboratoires indexées sur la revalorisation annuelle des contrats de prestations de service (+4%)
-
 <!-- tableau id=p230-t213 pages=230 -->
-d) dépenses pour équipements de laboratoires indexées sur la revalorisation annuelle des contrats de prestations de service (+4%)
+- **Titre** : d) dépenses pour équipements de laboratoires indexées sur la revalorisation annuelle des contrats de prestations de service (+4%)
 
 |  | AE 2006 | CP 2006 | AE = CP 2007 |
 | --- | --- | --- | --- |
@@ -6503,10 +6141,8 @@ d) dépenses pour équipements de laboratoires indexées sur la revalorisation a
 | Total | 380 000 | 368 000 | 383 000 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
-
 <!-- tableau id=p230-t336 pages=230 -->
-ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
+- **Titre** : ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6516,10 +6152,8 @@ ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (AC
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p230-t474 pages=230 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6531,10 +6165,8 @@ Le montant des crédits de fonctionnement courant de l’ACNUSA (déplacements, 
 <!-- p. 231 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 231 -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p231-t147 pages=231 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6629,10 +6261,8 @@ L’ÉQUIPEMENT ET DE L’HABITAT
 <!-- p. 233 -->
 <!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 225 Transports aériens 233 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p233-t184 pages=233 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6756,10 +6386,8 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p240-t255 pages=240 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -6768,10 +6396,8 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 | Totaux 166 283 893 |  |  |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p240-t406 pages=240 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -6785,10 +6411,8 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p241-t255 pages=241 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -6797,10 +6421,8 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 | Totaux 155 383 527 |  |  |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p241-t406 pages=241 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -6812,10 +6434,8 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 <!-- p. 242 -->
 <!-- entete-page: 242 Météorologie Programme n° 170 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p242-t237 pages=242 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6829,10 +6449,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p243-t236 pages=243 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -6930,10 +6548,8 @@ Cette action comprend toutes les activités de Météo-France destinées à l’
 
 Cet objectif illustre la performance du service public de la météorologie sur son activité centrale qui est la prévision. Utile au grand public et aux différents secteurs économiques dans la vie courante, elle participe aussi à la protection des populations et des biens en cas de situation météorologique exceptionnelle. La prévision mobilise l’ensemble des compétences et des moyens de Météo-France depuis la recherche et la climatologie jusqu’à l’expertise humaine, indispensable à l’interprétation des modèles numériques et qui tient compte des particularités géographiques et climatologiques locales. Plusieurs actions concrètes prévues par le contrat d’objectifs contribuent directement à cet objectif, notamment l’amélioration des capacités de calcul, le développement d’un nouveau modèle de prévision numérique et l’amélioration des capacités d’observation. Au-delà de ces aspects techniques, les actions de modernisation du management comme la certification qualité, la formation ou la mise en place d’une gestion prévisionnelle des emplois et des compétences y contribuent également, tandis que les efforts de réduction des dépenses se retrouvent dans l’indicateur de productivité dont l’évolution pourra être mesurée à compter de l’exercice 2006. Les indicateurs retenus traduisent de façon directe la performance atteinte en identifiant la contribution de la modélisation numérique et la qualité des prévisions expertisées : bulletins départementaux, prévisions sur la France ou bulletins spécifiques au secteur de la marine. L’analyse des performances passées montre que la mobilisation de moyens de plus en plus modernes d’observation, de calcul ainsi que l’effort de recherche ont permis de gagner un jour de fiabilité dans les prévisions tous les dix ans. L’évolution récente des indicateurs est positive puisqu’on notera notamment que Météo-France dispose sur l’année 2005 du meilleur modèle de prévision numérique au niveau européen.
 
-### INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures.
-
 <!-- tableau id=p248-t532 pages=248 -->
-INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures.
+- **Titre** : INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6950,10 +6566,8 @@ Nota : Les résultats atteints par les autres services météorologiques nationa
 
 La qualité des prévisions à 24 heures des meilleurs modèles est maintenant proche de celle des observations disponibles. Ce n’est pas encore le cas pour les prévisions à 48 heures d’échéance retenues ici. Compte tenu des variations saisonnières de ce type de scores, les résultats sont présentés sous la forme d’une moyenne glissante réalisée sur 12 mois (365 prévisions). La performance du modèle de Météo-France est comparée sur l’Europe à la moyenne des résultats des modèles disponibles et au meilleur d’entre eux. Parmi les modèles suivis, on peut citer ceux des principaux services météorologiques nationaux (Royaume-Uni, Allemagne, Canada, Japon, Etats-Unis). Les résultats du Centre européen de prévision à moyen terme (CEPMMT) qui est un partenaire de Météo-France sont présentés de façon spécifique. Les performances atteintes par le CEPMMT qui n’est pas soumis aux contraintes opérationnelles des services météorologiques nationaux ne peuvent pas en effet être atteintes par ces services. Elles constituent néanmoins une référence intéressante. Les données de prévision ne sont pas disponibles pour les autres services météorologiques. La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement.
 
-### INDICATEUR 1.2 : Indicateur de productivité
-
 <!-- tableau id=p249-t247 pages=249 -->
-INDICATEUR 1.2 : Indicateur de productivité
+- **Titre** : INDICATEUR 1.2 : Indicateur de productivité
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6964,10 +6578,8 @@ INDICATEUR 1.2 : Indicateur de productivité
 
 Précisions méthodologiques : Trois sous-indicateurs sont mis en place à compter de l’exercice 2005 pour évaluer l’évolution de la productivité de Météo-France. Le premier évalue l’évolution en euros constants du coût de la mission de service public de l’établissement, en prenant pour référence l’exercice 2005 et pour inflation l’indice des prix à la consommation hors tabac. Le deuxième évalue l’évolution de la productivité des produits et services vendus par Météo-France en calculant l’évolution par rapport à la référence de 2005 (indice 100) du ratio entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. Ces données sont fournies par la comptabilité analytique de l’établissement. Le dernier évalue l’évolution de la productivité des produits et services échangés par Météo-France avec ses filiales en calculant l’évolution par rapport à la référence de 2005 (indice 100) de la différence entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. Le terme de filiale est à prendre au sens large en intégrant aussi les sociétés dans lesquelles Météo-France a une participation non majoritaire. Les sociétés concernées par cet indicateur sont les suivantes : Météo-France International, Météorage, Predict Services. Ces données sont fournies par la comptabilité analytique de l’établissement. La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement.
 
-### INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine)
-
 <!-- tableau id=p249-t575 pages=249 -->
-INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine)
+- **Titre** : INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6986,10 +6598,8 @@ Nota : Indicateur mis en place en 2006 Précisions méthodologiques : Cet indica
 
 Plusieurs événements exceptionnels récents ont contribué à une véritable prise de conscience du risque météorologique et de ses conséquences potentielles parfois dramatiques. La procédure de la vigilance météorologique a été mise en place par Météo-France à la fin de l’année 2001, en partenariat avec les services de l’Etat en charge de la sécurité civile, des transports et de l’environnement, pour prévenir la population de l’arrivée de tels événements. La carte de vigilance à quatre couleurs (vert, jaune, orange, rouge) et les conseils de comportement qui l’accompagnent permettent de diffuser de façon large et efficace cette information et de sensibiliser le grand public sur les comportements à adopter dans de telles circonstances. Aujourd’hui plus de 80% des français connaissent la carte de vigilance et 77% de ces personnes en suivent les conseils. L’indicateur retenu porte sur la pertinence des informations données au niveau départemental (taux d’événements non détectés et de fausses alarmes), ainsi que sur le délai de détection des événements. Ces données sont complétées par une information relative à la pertinence des bulletins de sécurité marine (en cours de construction et disponible fin 2006). La prévision pour 2007 sur ce sous-indicateur est reconduite au niveau de 2006 dans l’attente d’une valeur annuelle de référence. La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement. Les actions d’accroissement de la capacité de calcul et des moyens d’observation de Météo-France et le développement en coopération internationale d’un nouveau modèle de prévision numérique AROME, destiné plus particulièrement à la prévision et au suivi des phénomènes dangereux sont les principaux axes développés pour améliorer la performance. On notera tout particulièrement sur les résultats 2005 l’amélioration du délai d’anticipation de l’arrivée des événements exceptionnels, l’ensemble des indicateurs évoluant par ailleurs dans le bon sens. L’objectif cible est maintenu à 5% pour le taux de non-détection car une valeur plus ambitieuse pourrait élever le taux de fausse-alarme et conduire à une mobilisation excessive des moyens de la sécurité civile ou des services de l’équipement.
 
-### INDICATEUR 2.1 : Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité
-
 <!-- tableau id=p250-t456 pages=250 -->
-INDICATEUR 2.1 : Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité
+- **Titre** : INDICATEUR 2.1 : Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7012,10 +6622,8 @@ L’amélioration continue de la fiabilité et de la précision spatiale et temp
 
 - l’évolution des recettes propres de l’établissement et leur part relative par rapport à la subvention de l’Etat, qui met en évidence la performance de l’établissement tout en illustrant le développement des utilisations de la météorologie. Le bon résultat atteint en 2005 sur les recettes de Météo-France montre les effets positifs des actions d’amélioration de la qualité des prestations, de développement de nouveaux services et d’écoute des usagers, dans un contexte général de décroissance de l’activité des serveurs kiosques qui devrait encore s’accentuer dans l’avenir.
 
-### INDICATEUR 3.1 : Taux de confiance et de satisfaction des usagers dans les prestations météorologiques.
-
 <!-- tableau id=p251-t421 pages=251 -->
-INDICATEUR 3.1 : Taux de confiance et de satisfaction des usagers dans les prestations météorologiques.
+- **Titre** : INDICATEUR 3.1 : Taux de confiance et de satisfaction des usagers dans les prestations météorologiques.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7027,10 +6635,8 @@ INDICATEUR 3.1 : Taux de confiance et de satisfaction des usagers dans les prest
 
 Précisions méthodologiques : Les trois premiers résultats sont issus d’une enquête détaillée réalisée annuellement au mois de janvier par le CREDOC (Centre de recherche pour l’étude et l’observation des conditions de vie) sur les Français et les prévisions météorologiques. Le dernier résultat est issu d’une enquête réalisée par un Institut spécialisé externe à l’établissement auprès des clients de Météo-France. Cette enquête qui a été réalisée en 2002 (note de 7,2) et en 2004 n’a pu être reconduite en 2005. Elle le sera dans le cadre d’un marché pluriannuel permettant d’assurer une continuité de la méthode utilisée sur la période 2006-2008 La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement.
 
-### INDICATEUR 3.2 : Evolution des recettes propres de l’établissement.
-
 <!-- tableau id=p251-t671 pages=251 -->
-INDICATEUR 3.2 : Evolution des recettes propres de l’établissement.
+- **Titre** : INDICATEUR 3.2 : Evolution des recettes propres de l’établissement.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7052,10 +6658,8 @@ La recherche est un élément clé de l’amélioration de la qualité des prév
 
 - avec nos partenaires européens dans différents projets soutenus par l’Union européenne, et dans le cadre du consortium international ALADIN pour le développement des futurs modèles de prévision numérique. La qualité des travaux conduits au sein du Centre de recherche de Météo-France se traduit d’abord directement sur la fiabilité de la prévision météorologique évaluée dans le cadre du premier indicateur de l’objectif n° 1 du programme et tout particulièrement le premier qui concerne de façon spécifique la prévision numérique opérationnelle. Par ailleurs, le Centre national de recherche météorologique fait l’objet de façon régulière d’une évaluation scientifique rigoureuse par le Comité scientifique consultatif de l’établissement présidé par une haute personnalité externe à Météo-France et dans le cadre de l’évaluation par le CNRS des équipes communes à Météo-France et à cet organisme. Sans naturellement pouvoir donner un éclairage complet sur le niveau des travaux de recherche conduits au sein de Météo-France, les deux indicateurs retenus permettent d’illustrer deux aspects de ces travaux, la production scientifique au travers des publications dans des revues de niveau international et la place de Météo-France dans la communauté scientifique nationale et internationale en indiquant le nombre de contrats et de partenariats. Les valeurs attendues pour 2005 ayant été largement dépassées, l’objectif pour 2007 est supérieur aux valeurs cibles qui correspondent à celles retenues dans le cadre du contrat d’objectifs en cours sur 2005-2008.
 
-### INDICATEUR 4.1 : Nombre de publications de niveau international par les chercheurs de l’établissement public.
-
 <!-- tableau id=p252-t654 pages=252 -->
-INDICATEUR 4.1 : Nombre de publications de niveau international par les chercheurs de l’établissement public.
+- **Titre** : INDICATEUR 4.1 : Nombre de publications de niveau international par les chercheurs de l’établissement public.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7069,10 +6673,8 @@ Précisions méthodologiques : Seules sont retenues les publications, dont un de
 <!-- p. 253 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 253 -->
 
-### INDICATEUR 4.2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé.
-
 <!-- tableau id=p253-t166 pages=253 -->
-INDICATEUR 4.2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé.
+- **Titre** : INDICATEUR 4.2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7087,10 +6689,8 @@ Précisions méthodologiques : Le nombre de contrats correspond au nombre de con
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p254-t221 pages=254 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7104,10 +6704,8 @@ Précisions méthodologiques : Le nombre de contrats correspond au nombre de con
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Observation et prévision météorologiques
-
 <!-- tableau id=p255-t231 pages=255 -->
-ACTION n° 01 : Observation et prévision météorologiques
+- **Titre** : ACTION n° 01 : Observation et prévision météorologiques
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7117,10 +6715,8 @@ ACTION n° 01 : Observation et prévision météorologiques
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p255-t369 pages=255 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7138,10 +6734,8 @@ La justification des crédits correspond à l’application du contrat d’objec
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p255-t648 pages=255 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7182,10 +6776,8 @@ Des éléments complémentaires relatifs au budget de Météo-France figurent da
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p257-t221 pages=257 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7204,10 +6796,8 @@ Commentaires : L’établissement public administratif Météo-France, opérateu
 | Emplois (ETP) rémunérés par les opérateurs hors plafond d’emplois du ministère |  | 3 710 | 3 692 |
 <!-- /tableau -->
 
-### 2005 / EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p257-t597 pages=257 -->
-2005 / EMPLOIS DES OPÉRATEURS
+- **Titre** : 2005 / EMPLOIS DES OPÉRATEURS
 
 |  | ETPT | ETP (à défaut) | Effectifs employés (à défaut) |
 | --- | --- | --- | --- |
@@ -7243,10 +6833,9 @@ Météo-France a été créé en 1994 par transformation de l’ancienne directi
 <!-- p. 259 -->
 <!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 170 Météorologie 259 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p259-t226 pages=259 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p259-t226 pages=259 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7264,7 +6853,7 @@ FINANCEMENT DE L’ÉTAT
 ### 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 <!-- tableau id=p259-t540 pages=259 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -7275,7 +6864,7 @@ Ressources de l’opérateur (En milliers d’euros)
 <!-- entete-page: 260 Météorologie Programme n° 170 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p260-t132 pages=260 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- | --- |
@@ -7291,10 +6880,8 @@ Dépenses de l’opérateur (En milliers  d’euros)
 | Totaux | 212 685 | 101 390 | 17 162 | 332 637 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p260-t388 pages=260 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -7350,10 +6937,8 @@ L’ÉQUIPEMENT
 <!-- p. 262 -->
 <!-- entete-page: 262 Météorologie Programme n° 170 ANALYSE DES COÛTS PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p262-t184 pages=262 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7477,10 +7062,8 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p268-t255 pages=268-269 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7514,10 +7097,8 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- p. 270 -->
 <!-- entete-page: 270 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p270-t131 pages=270-271 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7553,10 +7134,8 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p272-t255 pages=272-273 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7590,10 +7169,8 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- p. 274 -->
 <!-- entete-page: 274 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p274-t131 pages=274-275 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7627,10 +7204,8 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- p. 276 -->
 <!-- entete-page: 276 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p276-t237 pages=276 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7659,10 +7234,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p277-t236 pages=277 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -8134,10 +7707,8 @@ Action miroir créée pour accueillir les personnels mis à disposition des coll
 
 Le programme « Soutien et pilotage des politiques de l’équipement » est au service des politiques publiques de l’équipement auxquelles il apporte les moyens nécessaires à leur bonne mise en œuvre. En cela, il est un levier essentiel à l’atteinte de la performance recherchée affichée dans les projets annuels de performance des programmes de politiques publiques. La  direction générale du personnel et de l’administration, responsable de la mise en œuvre du programme, est garante, en relation avec le secrétariat général, de la mobilisation des ressources nécessaires à la bonne exécution des politiques publiques mises en œuvre par notre ministère. L’objectif poursuivi est de contribuer également à apporter les ressources nécessaires à la réussite des réformes entreprises par le service public et plus précisément la dynamisation de l’achat public et la diminution des délais globaux de paiements de l’État à ses différents fournisseurs afin de soutenir le tissu économique. Il se décline aussi, par ailleurs, à travers un indicateur portant sur la transposition en droit interne des textes communautaires.
 
-### INDICATEUR 1.1 : Part des paiements globaux réalisés en dessous du plafond cible de 40 jours
-
 <!-- tableau id=p292-t395 pages=292 -->
-INDICATEUR 1.1 : Part des paiements globaux réalisés en dessous du plafond cible de 40 jours
+- **Titre** : INDICATEUR 1.1 : Part des paiements globaux réalisés en dessous du plafond cible de 40 jours
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8146,10 +7717,8 @@ INDICATEUR 1.1 : Part des paiements globaux réalisés en dessous du plafond cib
 
 Précisions méthodologiques : À organisation constante pour 2007, l’indicateur mesure la phase de délai global de paiement  (ordonnateur et comptable). Pour tous les paiements réalisés en administration centrale, il résulte de l’exploitation de la base Accord LOLF et il est calculé de la manière suivante : différence entre la date de paiement réelle et la date d'exigibilité de la créance (service fait ou date de réception de la facture) exprimée en nombre de jours (avec éventuellement, suivant la disponibilité des données, décomposition des sous-délais par acteur intervenant dans la chaîne de dépenses). Par ailleurs, cette performance pourrait être améliorée avec la mise en place du département comptable ministériel (DCM) en 2007. Enfin, il sera possible de l’étendre à terme, à l’ensemble des dépenses d’administration centrale et des services déconcentrés avec le développement du progiciel CHORUS. Source de données : Accord-LOLF
 
-### INDICATEUR 1.2 : Nombre de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours
-
 <!-- tableau id=p292-t621 pages=292 -->
-INDICATEUR 1.2 : Nombre de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours
+- **Titre** : INDICATEUR 1.2 : Nombre de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8165,10 +7734,8 @@ Précisions méthodologiques Par rapport au stock de textes en cours, l’indica
 
 La maîtrise des dépenses des fonctions de gestion des moyens nécessite de parvenir à des économies d’échelle par mutualisation des services, mise en place de procédures communes et, dans certains cas, centralisation de la gestion. Elle implique aussi une professionnalisation des intervenants. Les prestations de service, de conseil, d’assistance ou la délivrance de produits effectuées pour les directions sectorielles  sont directement liées au fonctionnement propre de ces directions dans l’exercice de leurs missions. L’objectif constant des services support est de garantir l’efficience des dépenses engagées, notamment la réduction des coûts des dépenses par l’homogénéisation des pratiques, la mutualisation des activités ou pour celles afférentes à l’immobilier par le regroupement des services. Par ailleurs, dans le cadre de la politique ministérielle de développement durable, deux objectifs intermédiaires, suivis en interne, compléteront cet objectif : « Diminuer la consommation électrique par agent (KWh/nombre agents) » et « Réduire le nombre de véhicules de liaison en accentuant le recours aux véhicules propres (% de véhicules propres/nombre de véhicules) ».
 
-### INDICATEUR 2.1 : Dépenses liées à la fonction immobilière par m² rapportées à l’indice de référence des loyers
-
 <!-- tableau id=p293-t345 pages=293 -->
-INDICATEUR 2.1 : Dépenses liées à la fonction immobilière par m² rapportées à l’indice de référence des loyers
+- **Titre** : INDICATEUR 2.1 : Dépenses liées à la fonction immobilière par m² rapportées à l’indice de référence des loyers
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8181,10 +7748,8 @@ INDICATEUR 2.1 : Dépenses liées à la fonction immobilière par m² rapportée
 
 Précisions méthodologiques : Dans un contexte général de tension sur les prix du marché locatif immobilier et de certaines matières premières ainsi que de la main d’œuvre, la performance se situe au niveau de la maîtrise des coûts. Elle est mesurée en comparant l’évolution des dépenses d’entretien et d’exploitation qui doivent rester égales voire inférieures à celui de l’indice de référence des loyers (INSEE). Sources des données : Extraction de la nomenclature budgétaire et comptable ;Tableau général des propriétés de l’État et des bâtiments occupés par les services ; Progiciel GPI2 ; Bases de données INSEE.
 
-### INDICATEUR 2.2 : Frais de gestion de ressources humaines - ETP gestionnaire de personnel / ETP gérés
-
 <!-- tableau id=p293-t640 pages=293 -->
-INDICATEUR 2.2 : Frais de gestion de ressources humaines - ETP gestionnaire de personnel / ETP gérés
+- **Titre** : INDICATEUR 2.2 : Frais de gestion de ressources humaines - ETP gestionnaire de personnel / ETP gérés
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8196,10 +7761,8 @@ Précisions méthodologiques : La décentralisation va induire un changement imp
 <!-- p. 294 -->
 <!-- entete-page: 294 Soutien et pilotage des politiques de l’équipement Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 2.3 : Coût de la formation initiale d’un élève diplômé des écoles (ENTE, ENPC)
-
 <!-- tableau id=p294-t164 pages=294 -->
-INDICATEUR 2.3 : Coût de la formation initiale d’un élève diplômé des écoles (ENTE, ENPC)
+- **Titre** : INDICATEUR 2.3 : Coût de la formation initiale d’un élève diplômé des écoles (ENTE, ENPC)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8211,10 +7774,8 @@ Précisions méthodologiques : Pour les ingénieurs des ponts et chausées, il s
 
 La mise en œuvre de la LOLF a modifié les responsabilités respectives du programme « Soutien et pilotage des politiques de l’équipement » et des responsables de programmes de politiques publiques. Ces derniers, afin d’atteindre au mieux leurs objectifs spécifiques, doivent contractualiser avec la direction générale du personnel et de l’administration un certain nombre de postes à pourvoir en précisant les compétences attendues. Le programme est jugé sur sa capacité à pourvoir ces postes par les différents moyens dont il dispose: recrutement (et notamment recrutements spécifiques tels que travailleurs handicapés,…), formation initiale et continue, et promotion en liaison avec les directions de programme. L’objectif assigné est par voie de conséquence de répondre à cette demande en terme de compétences et de délai d’affectation ou de recrutement.
 
-### INDICATEUR 3.1 : Ecart moyen, en ETPT, rapporté aux arbitrages opérés par programme, dans le schéma des emplois et des recrutements ministériel, par catégorie d’agents (A,B,C)
-
 <!-- tableau id=p294-t605 pages=294 -->
-INDICATEUR 3.1 : Ecart moyen, en ETPT, rapporté aux arbitrages opérés par programme, dans le schéma des emplois et des recrutements ministériel, par catégorie d’agents (A,B,C)
+- **Titre** : INDICATEUR 3.1 : Ecart moyen, en ETPT, rapporté aux arbitrages opérés par programme, dans le schéma des emplois et des recrutements ministériel, par catégorie d’agents (A,B,C)
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8226,20 +7787,16 @@ Précisions méthodologiques : L’indicateur, dont le socle initial correspond 
 <!-- p. 295 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 Soutien et pilotage des politiques de l’équipement 295 -->
 
-### INDICATEUR 3.2 : Ecart moyen en masse salariale
-
 <!-- tableau id=p295-t143 pages=295 -->
-INDICATEUR 3.2 : Ecart moyen en masse salariale
+- **Titre** : INDICATEUR 3.2 : Ecart moyen en masse salariale
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % masse salariale |  |  | 0 | 1 | Inférieure à 1% | Inférieure à 1% |
 <!-- /tableau -->
 
-### INDICATEUR 3.3 : Nombre de journées-stagiaire rapporté à l’euro dépensé pour la formation
-
 <!-- tableau id=p295-t250 pages=295 -->
-INDICATEUR 3.3 : Nombre de journées-stagiaire rapporté à l’euro dépensé pour la formation
+- **Titre** : INDICATEUR 3.3 : Nombre de journées-stagiaire rapporté à l’euro dépensé pour la formation
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8250,10 +7807,8 @@ Précisions méthodologiques : Cet indicateur permet de rapporter la capacité d
 
 Les études de stratégie, de prospective et d’évaluation qui définissent cette action ne peuvent faire l’objet d’une mesure objective simple. Les pouvoirs publics, les citoyens et les acteurs économiques utilisent l’information sur les secteurs des transports, de la construction et de l’habitat qui est mise à leur disposition à des fins très diverses. Cette utilisation dépend de la nature de l’information fournie (données statistiques nationales ou locales ; analyses et comparaisons statistiques ; prévisions ; évaluations ; suivi ; prospective). Ainsi, la valeur de l’information fournie dépend fortement de sa nature et de son utilisateur. De plus, les attentes des utilisateurs d’information dans ces secteurs évoluent rapidement, du fait d’évolutions structurelles des marchés, notamment liées à l’ouverture internationale, de l’évolution du cadre européen, des modifications des attentes des citoyens notamment en matière d’informations sociales et environnementales, du renforcement des rôles des collectivités territoriales dans ces politiques publiques.
 
-### INDICATEUR 4.1 : Croissance du nombre de consultations des informations publiées
-
 <!-- tableau id=p295-t639 pages=295 -->
-INDICATEUR 4.1 : Croissance du nombre de consultations des informations publiées
+- **Titre** : INDICATEUR 4.1 : Croissance du nombre de consultations des informations publiées
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 (/2005) Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8273,10 +7828,8 @@ Secrétariat général, DAEI, Service économie, statistiques et prospective.
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p297-t221 pages=297-298 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8307,10 +7860,8 @@ Secrétariat général, DAEI, Service économie, statistiques et prospective.
 <!-- p. 298 -->
 <!-- entete-page: 298 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p298-t477 pages=298 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8413,10 +7964,8 @@ Afin de poursuivre, dans la continuité des actions engagées dès le PLF 2004, 
 
 Le ministère des transports, de l’équipement, du tourisme et de la mer connaît depuis 2006 et pour plusieurs années, de grandes transformations dans le cadre de la mise en œuvre de la deuxième phase de la décentralisation (loii « Libertés et responsabilités locales » du 13 août 2004). La réorganisation profonde des services déconcentrés du ministère, liée à la décentralisation et à la restruc-turation de l’exploitation du réseau routier national, conduit un nombre important d’agents à devoir changer de poste et de lieu d’affectation géographique. Une indemnité spéciale de mobilité, versée aux agents dont le déplacement du lieu de travail impose un éloignement significatif par rapport au lieu de résidence, a donc été créée en vue de compenser les surcoûts de cette mobilité imposée aux agents. Le nombre d’agents concernés au terme des redéploiements est estimé à 8 000. Le coût de l’indemnité en 2007 est évalué à 9 M€, soit le montant budgété à ce titre en loi de finances 2006.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p302-t522 pages=302-303 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT |
 | --- | --- | --- |
@@ -8479,10 +8028,8 @@ Les besoins pour les prestations interministérielles (allocations aux enfants h
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Stratégie et fonctions d’état-major
-
 <!-- tableau id=p305-t231 pages=305 -->
-ACTION n° 01 : Stratégie et fonctions d’état-major
+- **Titre** : ACTION n° 01 : Stratégie et fonctions d’état-major
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8492,10 +8039,8 @@ ACTION n° 01 : Stratégie et fonctions d’état-major
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p305-t369 pages=305 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8556,10 +8101,8 @@ Le financement de ces applications souscrit aux objectifs suivants :
 
 - Campagnes, et opérations de communication et de relations publiques du ministère, - Développement éditorial de l’Internet du ministère, - Production des revues de presse écrite et audiovisuelle, et versements des droits de copie afférents, - Coordination et animation des réseaux de communicants de l’administration centrale et des services déconcentrés, - Édition et diffusion des publications, dont la revue Équipement Magazine destinée à l’ensemble des agents du ministère.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p307-t371 pages=307 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8568,10 +8111,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d’investissement de l’action « Stratégie et fonctions d’état-major » concourent à la conception d’outils informatiques utilisés pour la production et à la diffusion de données économiques et statistiques. En 2007, la réforme du droit des sols va nécessiter la refonte des outils informatiques qui assurent la remontée des données de construction neuve. En effet, la réforme du code de l’urbanisme introduite par l’ordonnance de simplification du 8 décembre 2005 va avoir un impact sur le champ du permis de construire lui-même et sur le formulaire de demande, donc sur le contenu en information. La refonte de l’application SITADEL est nécessaire pour assurer la continuité statistique du suivi des politiques du logement ; le suivi statistique de la construction neuve fait partie des grands indicateurs utilisés pour le suivi de la politique de l’habitat, le diagnostic conjoncturel, les comptes nationaux et les prévisions économiques. Pour assurer la continuité des statistiques sans rupture de série, il est indispensable de reconstruire l’ensemble de l’application informatique qui élabore les statistiques et qui se situe en aval des logiciels d’instruction des demandes d’autorisations de construire.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p307-t611 pages=307 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8602,10 +8143,8 @@ Les crédits d’intervention de cette action ont vocation à favoriser les acti
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p308-t462 pages=308 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8627,10 +8166,8 @@ Crédits accidents de la circulation et assistance juridique aux agents (2,15 M�
 <!-- p. 309 -->
 <!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 309 -->
 
-### ACTION n° 03 : Politique et programmation de l’immobilier et des moyens généraux
-
 <!-- tableau id=p309-t151 pages=309 -->
-ACTION n° 03 : Politique et programmation de l’immobilier et des moyens généraux
+- **Titre** : ACTION n° 03 : Politique et programmation de l’immobilier et des moyens généraux
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8640,10 +8177,8 @@ ACTION n° 03 : Politique et programmation de l’immobilier et des moyens gén�
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p309-t289 pages=309 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8671,10 +8206,8 @@ Les dépenses d’immobilier de l’administration centrale sont évaluées à 5
 
 - Loyers : La réorganisation des directions départementales et régionales a entraîné le regroupement des agents au siège et dans les antennes territoriales conservées (2 à 3 en moyenne par département) et s’est traduit par un besoin immédiat supplémentaire de surfaces de bureau sur les sites conservés. La poursuite de la réorganisation en 2007 va induire de nouvelles prises à bail dont le montant est estimé à 2 000 000 €. Parallèlement, la création des 11 directions interdépartementales des routes (DIR), mises en place de façon opérationnelle au 1er janvier 2007, génère de nouveaux besoins de locations s’élevant à 5 000 000 € en année pleine. C’est au total un besoin supplémentaire en location de 7 000 000 € par rapport à l’année 2006 qui est constaté. Le budget location pour 2007 s’élève à 24 000 000 €.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p310-t267 pages=310 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8709,10 +8242,8 @@ Les dépenses d’investissement de l’administration centrale pour 2007 sont �
 | Crédits de paiement à ouvrir après 2007 | 2 640 000 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Politique et gestion des systèmes d’information et des réseaux informatiques
-
 <!-- tableau id=p311-t366 pages=311 -->
-ACTION n° 04 : Politique et gestion des systèmes d’information et des réseaux informatiques
+- **Titre** : ACTION n° 04 : Politique et gestion des systèmes d’information et des réseaux informatiques
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8722,10 +8253,8 @@ ACTION n° 04 : Politique et gestion des systèmes d’information et des résea
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p311-t504 pages=311 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8810,10 +8339,8 @@ Pour le système d’information documentation et archives, les crédits ouverts
 
 - des prestations de maintenance et/ou d'assistance utilisateurs, des outils du domaine, - de nouveaux projets ou des projets en cours : refonte du système d’informations archivistiques global, numérisation des fonds photographiques et filmiques des services et constitution du patrimoine informationnel numérique des services.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p314-t230 pages=314 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8848,10 +8375,8 @@ Les dépenses de personnel inscrites à l’action 5 visent trois types de dépe
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p315-t171 pages=315 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8942,10 +8467,8 @@ Les moyens de fonctionnement de l’action 5 « Politique des ressources humaine
 
 - Les moyens nécessaires à la mise en œuvre par les deux ENTE des formations des techniciens supérieurs de l’équipement (examen professionnel) et secrétaires administratifs internes et externes, formations qui accompagnent l’entrée en fonction des agents ayant réussi un concours, un examen professionnel ou promus par liste d’aptitude pour un montant global de 446 000 €.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p318-t608 pages=318 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8956,10 +8479,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Une dotation de 237 000 € est prévue pour l’acquisition et le renouvellement d’équipements destinés aux laboratoires de recherche de l’ENTPE.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p318-t748 pages=318 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8986,10 +8507,8 @@ Le logement occupe une place essentielle dans le cadre de la politique d’actio
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p319-t505 pages=319 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9007,10 +8526,8 @@ Les dépenses de fonctionnement de l’action européenne et internationale s’
 <!-- p. 320 -->
 <!-- entete-page: 320 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p320-t141 pages=320 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9031,7 +8548,7 @@ Les dépenses d’intervention de cette action recouvrent essentiellement la sub
 L’action « Personnels œuvrant pour les politiques du programme ‘Soutien et Pilotage des Politiques de l’équipement’ » regroupe 11 475 ETPT provenant des effectifs d’administration centrale (pour 22%) et de services déconcentrés (pour 78%). Il s’agit de personnels exerçant à temps plein ou pour une part de leur temps des activités de nature transversale, non rattachables directement à un programme de politique. Les domaines d’activité de ces personnels sont ventilées comme indiqué ci-après :
 
 <!-- tableau id=p320-t543 pages=320 -->
-Répartition des effectifs par action
+- **Titre** : Répartition des effectifs par action
 
 | Actions : | en Administration Centrale | en Services Déconcentrés |
 | --- | --- | --- |
@@ -9167,10 +8684,8 @@ Le programme « Sécurité routière » s’inscrit dans les priorités du minis
 <!-- p. 326 -->
 <!-- entete-page: 326 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### ACTION n° 10 : Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes"
-
 <!-- tableau id=p326-t147 pages=326 -->
-ACTION n° 10 : Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes"
+- **Titre** : ACTION n° 10 : Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes"
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9248,10 +8763,8 @@ Dans le cadre du programme triennal de modernisation et d’extension du périm�
 <!-- p. 329 -->
 <!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 329 -->
 
-### ACTION n° 13 : Personnels oeuvrant pour les politiques du programme "aménagement, urbanisme et ingéniérie publique"
-
 <!-- tableau id=p329-t172 pages=329 -->
-ACTION n° 13 : Personnels oeuvrant pour les politiques du programme "aménagement, urbanisme et ingéniérie publique"
+- **Titre** : ACTION n° 13 : Personnels oeuvrant pour les politiques du programme "aménagement, urbanisme et ingéniérie publique"
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9309,10 +8822,8 @@ Cette action n’est pas dotée en PLF mais est dotée en gestion par transfert 
 <!-- p. 331 -->
 <!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 331 -->
 
-### ACTION n° 16 : Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable"
-
 <!-- tableau id=p331-t163 pages=331 -->
-ACTION n° 16 : Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable"
+- **Titre** : ACTION n° 16 : Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable"
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9334,7 +8845,7 @@ Cette action n’est pas dotée en PLF mais elle est dotée en gestion par trans
 ### VENTILATION DES EFFECTIFS
 
 <!-- tableau id=p331-t549 pages=331 -->
-Cette action n’est pas dotée en PLF mais elle est dotée en gestion par transfert. ACTION n° 18 : Personnels relevant du programme "patrimoines" de la mission "culture"
+- **Titre** : Cette action n’est pas dotée en PLF mais elle est dotée en gestion par transfert. ACTION n° 18 : Personnels relevant du programme "patrimoines" de la mission "culture"
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9381,7 +8892,7 @@ Cette action n’est pas dotée en PLF mais elle est dotée en gestion par trans
 ### VENTILATION DES EFFECTIFS
 
 <!-- tableau id=p332-t641 pages=332 -->
-Cette action n’est pas dotée en PLF mais elle est dotée en gestion par transfert. ACTION n° 22 : Personnels des services transférés aux collectivités territoriales
+- **Titre** : Cette action n’est pas dotée en PLF mais elle est dotée en gestion par transfert. ACTION n° 22 : Personnels des services transférés aux collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9432,10 +8943,8 @@ Le tableau ci-dessous présentent une synthèse comportant les crédits LFI 2006
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p335-t221 pages=335 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9445,10 +8954,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  |  |  | 29 320 585 | 29 320 585 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p335-t398 pages=335 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -9501,10 +9008,9 @@ L’ENPC est un EPSCP qualifié d’opérateur de l’État ; dans ce cadre, ell
 
 - de la masse salariale : La subvention prend en compte la masse salariale du personnel du ministère des transports, de l’équipement, du tourisme et de la mer en poste à l’ENPC et rémunéré par celle-ci, à hauteur de 20 520 585 €.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p338-t201 pages=338 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p338-t201 pages=338 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9517,7 +9023,7 @@ FINANCEMENT DE L’ÉTAT
 ### 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 <!-- tableau id=p338-t406 pages=338 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -9525,17 +9031,15 @@ Ressources de l’opérateur (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p338-t492 pages=338 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 23 968 | 14 639 | 1 199 | 39 806 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p338-t597 pages=338 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -9880,10 +9384,8 @@ PÊCHE ET DÉVELOPPEMENT RURAL
 <!-- p. 341 -->
 <!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 341 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p341-t171 pages=341-342 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

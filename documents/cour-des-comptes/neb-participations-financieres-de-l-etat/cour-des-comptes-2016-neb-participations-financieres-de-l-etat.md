@@ -257,17 +257,15 @@ En 2016, la part des dépenses ne relevant pas du champ de l’APE s’élève �
 <!-- p. 17 -->
 <!-- entete-page: CAS PARTICIPATIONS FINANCIÈRES DE L’ETAT 17 -->
 
-###### Tableau n° 1 : Part des dépenses du CAS ne relevant pas de l’APE
-
 <!-- tableau id=p017-t202 pages=17 -->
-Tableau n° 1 : Part des dépenses du CAS ne relevant pas de l’APE
+- **Titre** : Tableau n° 1 : Part des dépenses du CAS ne relevant pas de l’APE
 
 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 90 % | 10 % | 68 % | 93 % | 88 % | 46 % | 77 % |
-<!-- /tableau -->
 
-Source : données APE - retraitement et calculs Cour des comptes
+- **Source** : données APE - retraitement et calculs Cour des comptes
+<!-- /tableau -->
 
 Cette différence de périmètre affecte la lisibilité du compte, qui ne distingue pas de façon explicite les dépenses relevant ou non de l’APE. C’est également le cas s’agissant des recettes : celles qui résultent d’opérations concernant des entités relevant de l’APE ne sont pas explicitement présentées.
 
@@ -307,19 +305,17 @@ Les prévisions de recettes et les crédits ouverts en loi de finances sur le CA
 
 Les recettes du compte ne font pas l’objet d’une affectation entre les deux programmes (731 et 732), elles sont mutualisées.
 
-###### Tableau n° 2 : Prévision de recettes et de crédits en 2016 (en M€)
-
 <!-- tableau id=p019-t467 pages=19 -->
-Tableau n° 2 :  Prévision de recettes et de crédits en 2016 (en M€)
+- **Titre** : Tableau n° 2 :  Prévision de recettes et de crédits en 2016 (en M€)
 
 | Programme/ Action | Crédits reportés en 2016 | Prévisions de Recettes LFI 2016 | Prévisions de recettes LFR 2016* | Prévisions de dépenses LFI 2016 | Prévisions de dépenses LFR 2016* |
 | --- | --- | --- | --- | --- | --- |
 | Programme 731 | 2 399 | 5 000 | 7 408 | 2 679 | 5 725 |
 | Programme 732 | 0 |  |  | 2 000 | 0 |
 | TOTAL | 2 399 | 5 000 | 7 408 | 4 679 | 5 725 |
-<!-- /tableau -->
 
-Note : * loi n° 2016-1918 de finances rectificative pour 2016 Source : APE (retraité Cour des comptes)
+- **Note** : * loi n° 2016-1918 de finances rectificative pour 2016 Source : APE (retraité Cour des comptes)
+<!-- /tableau -->
 
 En recettes, le montant inscrit en LFI pour 2016 de 5 Md€ se composait presque intégralement de produits de cessions, par l’État, de titres ou droits de sociétés détenus directement (plus de 99 % des recettes escomptées). Le solde de recettes anticipées (1 %) portait sur des remboursements de créances rattachées à des participations financières22 ainsi que des remboursements de créances liées à d’autres investissements, de l’État, de nature patrimoniale23. Aucun versement du budget général n’était inscrit dans la programmation initiale.
 
@@ -334,10 +330,8 @@ La loi n° 2016-1918 de finances rectificative pour 2016 a majoré ce montant pr
 
 En dépenses, les crédits votés en LFI pour 2016 (4 679 M€) étaient consacrés à 53 % au programme 731 et 47 % au programme 732. Cette répartition initiale était sensiblement plus équilibrée que celle envisagée pour 2015 (25 % pour le programme 731 et 75 % pour le programme 732).
 
-###### Tableau n° 3 : Synthèse exécution CAS PFE (AE et CP)
-
 <!-- tableau id=p020-t445 pages=20 -->
-Tableau n° 3 :  Synthèse exécution CAS PFE (AE et CP)
+- **Titre** : Tableau n° 3 :  Synthèse exécution CAS PFE (AE et CP)
 
 | Autorisation d’engagement AE en M€ | Programme 731 | Programme 732 | Mission |
 | --- | --- | --- | --- |
@@ -348,9 +342,9 @@ Tableau n° 3 :  Synthèse exécution CAS PFE (AE et CP)
 | Loi de finances initiale (LFI) | 2 679 | 2 000 | 4 679 |
 | Crédits disponibles* | 8 124 | 0 | 8 124 |
 | Crédits consommés | 4 005 | 0 | 4 005 |
-<!-- /tableau -->
 
-Note : * LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits Source : APE - retraitement Cour des comptes
+- **Note** : * LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits Source : APE - retraitement Cour des comptes
+<!-- /tableau -->
 
 [^22]: 22 Il s’agit des remboursements en principal des avances d’actionnaire. 23 Il s’agit des retours sur investissement pour l’État de plusieurs fonds de capital-risque. 24 Au 31 décembre.
 
@@ -359,10 +353,8 @@ Note : * LFI + solde des mouvements de toutes natures + fonds de concours et att
 
 # 2. Une exécution erratique, sans contribution au désendettement
 
-###### Tableau n° 4 : Exécution et solde du CAS de 2010 à 2016
-
 <!-- tableau id=p021-t246 pages=21 -->
-Tableau n° 4 : Exécution et solde du CAS de 2010 à 2016
+- **Titre** : Tableau n° 4 : Exécution et solde du CAS de 2010 à 2016
 
 |  | En M€ |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -371,9 +363,9 @@ Tableau n° 4 : Exécution et solde du CAS de 2010 à 2016
 | Crédits consommés |  |  | 6 710 |  | 716 |  | 10 223 |  | 9 871 |  | 7 286 |  | 3 419 |  | 4 005 |
 | Solde de l’exercice |  |  | -3 727 |  | -82 |  | -494 |  | 1 220 |  | -418 |  | 30 |  | 1 276 |
 |  | Solde cumulé | 2 143 |  | 2 061 |  | 1 567 |  | 2 787 |  | 2 369 |  | 2 399 |  | 3 675 |  |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Le solde disponible sur le CAS PFE cumule les soldes annuels (positifs ou négatifs) enregistrés depuis la création du compte, en agrégeant des opérations de natures très différentes25.
 
@@ -384,10 +376,8 @@ Sur l’exercice 2016, le CAS PFE affiche un solde positif de 1 276 M€, soit l
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Programmation et exécution des crédits en 2016
-
 <!-- tableau id=p022-t195 pages=22 -->
-Tableau n° 5 : Programmation et exécution des crédits en 2016
+- **Titre** : Tableau n° 5 : Programmation et exécution des crédits en 2016
 
 | Autorisations d'engagements (en €) | Programme 731 | Programme 732 | Mission |
 | --- | --- | --- | --- |
@@ -417,9 +407,9 @@ Tableau n° 5 : Programmation et exécution des crédits en 2016
 | Fonds de concours et att. produits |  |  | 0 |
 | Total des crédits disponibles | 8 124 342 172 | 0 | 8 124 342 172 |
 | Crédits consommés | 4 004 886 346 | 0 | 4 004 886 346 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 L’exécution 2016 du CAS PFE a été largement affectée par les besoins qui sont apparus en exécution sur le budget général de l’État, en dehors du périmètre des participations publiques et sans lien avec l’exercice de la fonction de l’État actionnaire. En effet, pour la première fois depuis l’entrée en vigueur de la LOLF, une fraction des crédits par les deux premiers décrets d’avance a été gagée par des annulations d’AE, sur le CAS PFE26 à hauteur de 468 M€ pour le décrets d’avance de juin et 894 M€ pour celui d’octobre, minorant d’autant les crédits disponibles en fin de gestion 2016 sur le programme 731 (cf. point 3.1.1.).
 
@@ -620,9 +610,9 @@ Concernant l’objectif 1- Veiller à l’augmentation de la valeur des particip
 | INDICATEUR 1.2 : Suivi et maîtrise de l’endettement – Soutenabilité de l’endettement (ratio dette nette / EBITDA (Exercice comptable) * | 4,41 | ND | ND |
 | INDICATEUR 1.2 : Suivi et maîtrise de l’endettement – Dynamique de la dette sur 4 ans * | 0,300 | ND | ND |
 | INDICATEUR 1.3 : taux de rendement de l’actionnaire | -9,82 | -5 | -9,92 |
-<!-- /tableau -->
 
-Note : * Pour les indicateurs 1.1 et 1.2, le résultat net 2016 n’est pas connu à ce stade puisque les comptes combinés 2016 de l’APE ne seront établis qu’à la fin juin 2017.
+- **Note** : * Pour les indicateurs 1.1 et 1.2, le résultat net 2016 n’est pas connu à ce stade puisque les comptes combinés 2016 de l’APE ne seront établis qu’à la fin juin 2017.
+<!-- /tableau -->
 
 Le taux de rendement de l’actionnaire est négatif. Ce rendement total du portefeuille reflète les évolutions du secteur énergie, en particulier la baisse tendancielle des cours de bourse (effet prix) d’EDF, Engie et
 
@@ -634,7 +624,7 @@ Areva. Hors énergie, en 2016 comme en 2015, le rendement total pour l’actionn
 Source : APE
 
 <!-- tableau id=p034-t342 pages=34 -->
-Concernant l’objectif 2 - Assurer le succès des opérations de cession des participations financières - les indicateurs font apparaître un résultat positif.
+- **Titre** : Concernant l’objectif 2 - Assurer le succès des opérations de cession des participations financières - les indicateurs font apparaître un résultat positif.
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision actualisée |
 | --- | --- | --- | --- | --- |

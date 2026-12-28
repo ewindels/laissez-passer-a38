@@ -282,7 +282,7 @@ Dans le cadre des conférences de performance 2020, il s'est avéré pertinent d
 ### Indicateur 1.1 : Contribution du PIA 3 à l'effort de R&D national
 
 <!-- tableau id=p011-t270 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -308,7 +308,7 @@ Les engagements au titre du PIA 3 ont vocation à diminuer progressivement jusqu
 ### Indicateur 2.1 : Coûts de gestion du PIA
 
 <!-- tableau id=p011-t663 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -508,7 +508,7 @@ La maquette de performance du programme 421 n'a pas été modifiée par rapport 
 ### INDICATEUR 1.1 – Part des établissements scolaires/écoles impliqués dans des projets collaboratifs
 
 <!-- tableau id=p020-t357 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -540,7 +540,7 @@ Par ailleurs, il faut noter que la part des établissements augmente progressive
 ### INDICATEUR 2.1 – Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden
 
 <!-- tableau id=p021-t240 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -576,7 +576,7 @@ L'indicateur 2.1.2 en net recul est le résultat de l’évolution de 2 universi
 ### INDICATEUR 2.2 – Evolution de la part de la production scientifique issue des IDEX et ISITE
 
 <!-- tableau id=p022-t289 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -602,7 +602,7 @@ Cette évolution traduit deux tendances : (i) la montée en puissance de la rec
 ### INDICATEUR 3.1 – Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p022-t716 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,10 +633,8 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p024-t262 pages=24 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -650,10 +648,8 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 | Total | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t481 pages=24 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -672,10 +668,8 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p025-t263 pages=25 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -689,10 +683,8 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 | Total | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t481 pages=25 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -709,10 +701,8 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 <!-- p. 26 -->
 <!-- entete-page: 26 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t226 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -730,10 +720,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p027-t286 pages=27 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -754,10 +742,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p028-t280 pages=28 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -773,10 +759,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 | Totaux |  | 380 000 000 | 370 000 000 | 282 000 000 | 918 000 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p028-t632 pages=28 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -792,10 +776,8 @@ Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont ét
 
 ### ACTION %
 
-### 01 – Nouveaux cursus à l'université
-
 <!-- tableau id=p029-t242 pages=29 -->
-01 – Nouveaux cursus à l'université
+- **Titre** : 01 – Nouveaux cursus à l'université
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -816,10 +798,8 @@ Un appel à projets intitulé "Hybridation des formations de l’enseignement su
 <!-- p. 30 -->
 <!-- entete-page: 30 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t150 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -830,10 +810,8 @@ Un appel à projets intitulé "Hybridation des formations de l’enseignement su
 
 ### ACTION %
 
-### 02 – Programmes prioritaires de recherche
-
 <!-- tableau id=p030-t314 pages=30 -->
-02 – Programmes prioritaires de recherche
+- **Titre** : 02 – Programmes prioritaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -882,10 +860,8 @@ Ces 4 instituts 3IA sont labellisés pour une période initiale de quatre ans, a
 
 - enfin, vont être lancés des PPR à dominante "Sciences humaines et sociales", tel que le PPR éducation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t456 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -896,10 +872,8 @@ Ces 4 instituts 3IA sont labellisés pour une période initiale de quatre ans, a
 
 ### ACTION %
 
-### 03 – Équipements structurants de recherche
-
 <!-- tableau id=p031-t611 pages=31 -->
-03 – Équipements structurants de recherche
+- **Titre** : 03 – Équipements structurants de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -920,10 +894,8 @@ Le financement d’équipements structurants pour la recherche répond aux défi
 
 Le couplage de cette action avec le volet thématique de l’action « Programmes prioritaires de recherche » du PIA3, sera recherché autant que possible afin de renforcer l’impact de ces deux actions. Un appel à manifestation d'intérêt, doté de 224 M€, a été publié en décembre 2019. Il s'articule autour de deux axes : un premier axe «  numérique » (services et infrastructures) et un second axe générique. En raison de l'impact de la crise sanitaire sur la capacité des porteurs de projets à déposer des candidatures, la date de clôture de cet AAP a été reportée à l'été, les résultats sont donc en cours d'exploitation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t336 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -934,10 +906,8 @@ Le couplage de cette action avec le volet thématique de l’action « Programm
 
 ### ACTION %
 
-### 04 – Soutien des grandes universités de recherche
-
 <!-- tableau id=p032-t491 pages=32 -->
-04 – Soutien des grandes universités de recherche
+- **Titre** : 04 – Soutien des grandes universités de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -964,10 +934,8 @@ Elle apporte également un soutien à l’initiative européenne « Université
 
 Les CP demandés pour 2021 s'élèvent à 70 M€ conformément à la trajectoire prévue en dotations décennales.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t268 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -978,10 +946,8 @@ Les CP demandés pour 2021 s'élèvent à 70 M€ conformément à la trajectoi
 
 ### ACTION %
 
-### 05 – Constitution d'écoles universitaires de recherche
-
 <!-- tableau id=p033-t434 pages=33 -->
-05 – Constitution d'écoles universitaires de recherche
+- **Titre** : 05 – Constitution d'écoles universitaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1008,10 +974,8 @@ Les CP demandés pour 2021 s'élèvent à 30 M€ conformément à la trajectoi
 <!-- p. 34 -->
 <!-- entete-page: 34 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t150 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1022,10 +986,8 @@ Les CP demandés pour 2021 s'élèvent à 30 M€ conformément à la trajectoi
 
 ### ACTION %
 
-### 06 – Créations expérimentales de sociétés universitaires et scientifiques
-
 <!-- tableau id=p034-t314 pages=34 -->
-06 – Créations expérimentales de sociétés universitaires et scientifiques
+- **Titre** : 06 – Créations expérimentales de sociétés universitaires et scientifiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1052,10 +1014,8 @@ Compte tenu du redéploiement de 150 M€ en AE effectué depuis cette action d
 
 ### ACTION %
 
-### 07 – Territoires d'innovation pédagogique
-
 <!-- tableau id=p035-t164 pages=35 -->
-07 – Territoires d'innovation pédagogique
+- **Titre** : 07 – Territoires d'innovation pédagogique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1084,10 +1044,8 @@ Les CP demandés pour 2021 s'élèvent à 90 M€, dont 10 M€ de dotations d
 <!-- p. 36 -->
 <!-- entete-page: 36 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t162 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1101,10 +1059,9 @@ Les CP demandés pour 2021 s'élèvent à 90 M€, dont 10 M€ de dotations d
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p037-t240 pages=37 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p037-t240 pages=37 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1118,10 +1075,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p037-t485 pages=37 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1135,10 +1090,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 38 -->
 <!-- entete-page: 38 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p038-t140 pages=38 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -1233,7 +1186,7 @@ Ces modifications ont pour objectif de recentrer l'information sur le périmètr
 ### INDICATEUR 1.1 – Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres et de la propriété intellectuelle
 
 <!-- tableau id=p042-t509 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1273,7 +1226,7 @@ Le montant des recettes issues du transfert est en augmentation d’un peu moins
 ### INDICATEUR 1.2 – Capacité à faire travailler les acteurs de l'innovation territoriale ensemble
 
 <!-- tableau id=p043-t498 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,7 +1253,7 @@ Lors de l'appel à candidatures au titre de l'action "Territoires d'innovation d
 ### INDICATEUR 2.1 – Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- tableau id=p044-t240 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1330,10 +1283,8 @@ Les volumes d’engagement et de décaissement continuent parallèlement à s’
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p045-t262 pages=45 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1345,10 +1296,8 @@ Les volumes d’engagement et de décaissement continuent parallèlement à s’
 | Total | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t465 pages=45 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1365,10 +1314,8 @@ Les volumes d’engagement et de décaissement continuent parallèlement à s’
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p046-t263 pages=46 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1380,10 +1327,8 @@ Les volumes d’engagement et de décaissement continuent parallèlement à s’
 | Total | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t466 pages=46 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1398,10 +1343,8 @@ Les volumes d’engagement et de décaissement continuent parallèlement à s’
 <!-- p. 47 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 47 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p047-t226 pages=47 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1422,10 +1365,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p048-t286 pages=48 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1444,20 +1385,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p049-t276 pages=49 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 2 575 000 000 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 0 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 620 325 000 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 1 954 675 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p049-t392 pages=49 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1469,10 +1406,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 660 000 000 1 094 675 000 200 000 000 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p049-t632 pages=49 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -1488,10 +1423,8 @@ Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont ét
 
 ### ACTION %
 
-### 01 – Intégration des SATT, incubateurs et accélérateurs
-
 <!-- tableau id=p050-t242 pages=50 -->
-01 – Intégration des SATT, incubateurs et accélérateurs
+- **Titre** : 01 – Intégration des SATT, incubateurs et accélérateurs
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1507,10 +1440,8 @@ Le développement de start-up ambitieuses à forte intensité technologique (dee
 
 - 100 M€ de fonds propres dans le prolongement de l’action « French tech Accélération » du PIA 2, pour permettre d’une part de poursuivre l’action engagée dans le PIA 2 pour le financement d’accélérateurs de startups et de fonds associés, et d’autre part d’approfondir de nouveaux modèles. Le fonds est en cours de structuration, un versement de 20 M€ est prévu en 2021.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t681 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1526,10 +1457,8 @@ Le développement de start-up ambitieuses à forte intensité technologique (dee
 
 ### ACTION %
 
-### 02 – Fonds national post-maturation "Frontier venture"
-
 <!-- tableau id=p051-t185 pages=51 -->
-02 – Fonds national post-maturation "Frontier venture"
+- **Titre** : 02 – Fonds national post-maturation "Frontier venture"
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1562,10 +1491,8 @@ L'objectif d'engagement du volet "French Teh Seed" est de 56,5 M€ en 2020 et 
 
 ### ACTION %
 
-### 03 – Démonstrateurs et territoires d'innovation de grande ambition
-
 <!-- tableau id=p052-t164 pages=52 -->
-03 – Démonstrateurs et territoires d'innovation de grande ambition
+- **Titre** : 03 – Démonstrateurs et territoires d'innovation de grande ambition
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1631,10 +1558,8 @@ Ce volet de l’action vise à terminer la construction du réacteur Jules Horow
 
 Au regard des versements effectués depuis 2018 sur cette action, il n'est pas prévu de verser de CP en 2021.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p054-t466 pages=54 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1650,10 +1575,8 @@ Au regard des versements effectués depuis 2018 sur cette action, il n'est pas p
 
 ### ACTION %
 
-### 04 – Nouveaux écosystèmes d'innovation
-
 <!-- tableau id=p054-t679 pages=54 -->
-04 – Nouveaux écosystèmes d'innovation
+- **Titre** : 04 – Nouveaux écosystèmes d'innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1672,10 +1595,8 @@ S’agissant du volet relatif aux SATT, l'avenant n°5 du 27 décembre 2017 à l
 
 Les CP proposés en 2021 sur cette action s'élèvent à 45 M€, 24 M€ étant dédiés à l'action IHU 2 et 21 M€ aux expérimentations des SATT comme le prévoit la trajectoire actualisée dans le cadre de la convention du 4 mars 2020 portant avenant n°1 à la convention du 19 août 2019 entre l'État et l'ANR relative au FNV.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t472 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1686,10 +1607,8 @@ Les CP proposés en 2021 sur cette action s'élèvent à 45 M€, 24 M€ éta
 
 ### ACTION %
 
-### 05 – Accélération du développement des écosystèmes d'innovation performants
-
 <!-- tableau id=p055-t617 pages=55 -->
-05 – Accélération du développement des écosystèmes d'innovation performants
+- **Titre** : 05 – Accélération du développement des écosystèmes d'innovation performants
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1725,10 +1644,8 @@ Un montant de 50 M€ est demandé sur 2021 (32 M€ en subventions et 18 M�
 <!-- p. 57 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 57 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p057-t150 pages=57 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1745,10 +1662,9 @@ Un montant de 50 M€ est demandé sur 2021 (32 M€ en subventions et 18 M�
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p058-t240 pages=58 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p058-t240 pages=58 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1766,10 +1682,8 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p058-t569 pages=58 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1783,10 +1697,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 59 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 59 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p059-t140 pages=59 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -1873,7 +1785,7 @@ Il convient de signaler une évolution dans la maquette du programme 423 avec la
 ### INDICATEUR 1.1 – Qualité du soutien à l'innovation
 
 <!-- tableau id=p064-t405 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1902,7 +1814,7 @@ Dans ce cadre, il apparaît pertinent d'établir un lien entre le nombre d'entre
 ### INDICATEUR 1.2 – Investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p065-t158 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1930,7 +1842,7 @@ Les dernières données disponibles publiées par France Invest en juin 2020 s'a
 ### INDICATEUR 2.1 – Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- tableau id=p065-t675 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1961,10 +1873,8 @@ Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p067-t262 pages=67 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1980,10 +1890,8 @@ Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de 
 | Total | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p067-t511 pages=67 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2004,10 +1912,8 @@ Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de 
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p068-t263 pages=68 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2022,10 +1928,8 @@ Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de 
 | Total | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t490 pages=68 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2043,10 +1947,8 @@ Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 69 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p069-t226 pages=69 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2067,10 +1969,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p070-t286 pages=70 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2093,20 +1993,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p071-t287 pages=71 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 2 561 000 000 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 150 000 000 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 1 020 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 1 691 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p071-t403 pages=71 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2143,10 +2039,8 @@ Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont ét
 
 ### ACTION %
 
-### 01 – Soutien à l'innovation collaborative
-
 <!-- tableau id=p072-t242 pages=72 -->
-01 – Soutien à l'innovation collaborative
+- **Titre** : 01 – Soutien à l'innovation collaborative
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2167,10 +2061,8 @@ Enfin, une seconde vague spécifique en collaboration avec les régions (PSPC-R�
 <!-- p. 73 -->
 <!-- entete-page: PLF 2021 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 73 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p073-t150 pages=73 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2183,10 +2075,8 @@ Enfin, une seconde vague spécifique en collaboration avec les régions (PSPC-R�
 
 ### ACTION %
 
-### 02 – Accompagnement et transformation des filières
-
 <!-- tableau id=p073-t344 pages=73 -->
-02 – Accompagnement et transformation des filières
+- **Titre** : 02 – Accompagnement et transformation des filières
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2217,10 +2107,8 @@ Les CP proposés pour 2021 sur le volet "aides d'État"  s'élèvent à 304 M�
 
 L’action « Accompagnement et transformation des filières » comprend également une partie de fonds propres à hauteur de 300 M€ (après redéploiement) dédiés à des prises de participation. Ces fonds propres doivent abonder le fonds SPI-Société de projets industriels créé par la convention du 27 novembre 2014 entre l’État et Bpifrance relative au PIA (action « Projets industriels d’avenir (PIAVE) »). Le fonds SPI n'a pas encore fait l'objet d'une prolongation. Un versement de 130 M€ est prévu en 2021 qui transite par le compte d'affectation spéciale "Participations financières de l'État".
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t510 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2235,10 +2123,8 @@ L’action « Accompagnement et transformation des filières » comprend égal
 
 ### ACTION %
 
-### 03 – Industrie du futur
-
 <!-- tableau id=p074-t709 pages=74 -->
-03 – Industrie du futur
+- **Titre** : 03 – Industrie du futur
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2255,10 +2141,8 @@ En outre, les crédits du volet « Industrie du futur », initialement doté 
 
 ### ACTION %
 
-### 04 – Adaptation et qualification de la main d'œuvre
-
 <!-- tableau id=p075-t302 pages=75 -->
-04 – Adaptation et qualification de la main d'œuvre
+- **Titre** : 04 – Adaptation et qualification de la main d'œuvre
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2285,10 +2169,8 @@ Le volet « French Tech ticket et diversité », rebaptisé « tremplin » dans 
 <!-- p. 76 -->
 <!-- entete-page: 76 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p076-t162 pages=76 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2299,10 +2181,8 @@ Le volet « French Tech ticket et diversité », rebaptisé « tremplin » dans 
 
 ### ACTION %
 
-### 05 – Concours d'innovation
-
 <!-- tableau id=p076-t328 pages=76 -->
-05 – Concours d'innovation
+- **Titre** : 05 – Concours d'innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2325,10 +2205,8 @@ Au 30 juin 2020, 240 M€ avaient été engagés au total sur cette action, don
 <!-- p. 77 -->
 <!-- entete-page: PLF 2021 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 77 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p077-t150 pages=77 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2341,10 +2219,8 @@ Au 30 juin 2020, 240 M€ avaient été engagés au total sur cette action, don
 
 ### ACTION %
 
-### 06 – Fonds national d'amorçage n° 2
-
 <!-- tableau id=p077-t344 pages=77 -->
-06 – Fonds national d'amorçage n° 2
+- **Titre** : 06 – Fonds national d'amorçage n° 2
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2365,10 +2241,8 @@ Il n'est pas prévu de CP en 2021, les capacités d'engagement étant suffisante
 
 ### ACTION %
 
-### 07 – Fonds à l'internationalisation des PME
-
 <!-- tableau id=p078-t164 pages=78 -->
-07 – Fonds à l'internationalisation des PME
+- **Titre** : 07 – Fonds à l'internationalisation des PME
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2388,10 +2262,8 @@ Aucun CP n'est prévu en PLF en 2021.
 
 ### ACTION %
 
-### 08 – Fonds de fonds "Multicap Croissance" n° 2
-
 <!-- tableau id=p078-t596 pages=78 -->
-08 – Fonds de fonds "Multicap Croissance" n° 2
+- **Titre** : 08 – Fonds de fonds "Multicap Croissance" n° 2
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2412,10 +2284,8 @@ A l’instar de son prédécesseur, MC3 a rencontré un fort succès dès son la
 
 Au 30 juin 2020, le MC3 a engagé 230 M€ et souscrit 220 M€ dans 7 fonds, ces derniers ont investi 485 M€ dans près de 29 sociétés (contre 186 M€ dans 17 sociétés fin 2019). Une nouvelle souscription à hauteur de 35 M€ est attendue au 3ème trimestre 2020.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p079-t364 pages=79 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2426,10 +2296,8 @@ Au 30 juin 2020, le MC3 a engagé 230 M€ et souscrit 220 M€ dans 7 fonds, 
 
 ### ACTION %
 
-### 09 – Grands défis
-
 <!-- tableau id=p079-t530 pages=79 -->
-09 – Grands défis
+- **Titre** : 09 – Grands défis
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2448,10 +2316,8 @@ Les premiers travaux ont été lancés au premier semestre 2020 selon procédure
 
 Par ailleurs, un nouveau volet dédié à la souveraineté technologique sera introduit dans la convention à la suite du redéploiement de 150 M€ en AE autorisé dans la loi du 30 juillet 2020 de finances rectificative pour 2020 (LFR III). Il se traduira par la création d'un véhicule d'investissement dénommé « French Tech souveraineté (FTS) », en cours d'élaboration, afin de renforcer l’autonomie de notre pays sur des technologies d’avenir et de sécuriser le développement de futurs leaders technologiques de rang mondial en capacité de renforcer la souveraineté française. Un montant de 100 M€ est dès lors proposé pour 2021 sur cette action.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p080-t236 pages=80 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2465,10 +2331,9 @@ Par ailleurs, un nouveau volet dédié à la souveraineté technologique sera in
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p081-t240 pages=81 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p081-t240 pages=81 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2484,10 +2349,8 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p081-t532 pages=81 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2501,10 +2364,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 82 -->
 <!-- entete-page: 82 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p082-t140 pages=82 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -2585,7 +2446,7 @@ Enfin, un instrument en fonds propres est également prévu dans ce programme, p
 ### INDICATEUR 1.1 – Croissance du chiffre d’affaires des entreprises soutenues par le PIA 4
 
 <!-- tableau id=p086-t302 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2613,7 +2474,7 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 ### INDICATEUR 2.1 – Effet de levier du PIA 4 sur des cofinancements publics et privés
 
 <!-- tableau id=p086-t718 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2640,10 +2501,8 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p088-t262 pages=88 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -2655,10 +2514,8 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 | Total | 2 500 000 000 | 10 000 000 000 | 12 500 000 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t462 pages=88 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -2675,20 +2532,16 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p089-t263 pages=89 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t363 pages=89 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
@@ -2698,10 +2551,8 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- p. 90 -->
 <!-- entete-page: 90 Financement des investissements stratégiques Programme n° 424 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p090-t226 pages=90 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2720,10 +2571,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p091-t286 pages=91 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2742,10 +2591,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p092-t321 pages=92 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- |
@@ -2771,10 +2618,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 ### ACTION 24,0 %
 
-### 01 – Programmes et équipements prioritaires de recherche
-
 <!-- tableau id=p093-t242 pages=93 -->
-01 – Programmes et équipements prioritaires de recherche
+- **Titre** : 01 – Programmes et équipements prioritaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2794,10 +2639,8 @@ Cette action vise à consolider l’excellence de la recherche française au sei
 
 Cette action s'inscrit dans la continuité des actions menées dans le PIA 3 dans le cadre des projets prioritaires de recherche.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p093-t611 pages=93 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2811,10 +2654,8 @@ Cette action s'inscrit dans la continuité des actions menées dans le PIA 3 dan
 
 ### ACTION 12,0 %
 
-### 02 – Maturation de technologies, R&D, valorisation de la recherche
-
 <!-- tableau id=p094-t164 pages=94 -->
-02 – Maturation de technologies, R&D, valorisation de la recherche
+- **Titre** : 02 – Maturation de technologies, R&D, valorisation de la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2834,10 +2675,8 @@ Elle sera opérée conjointement par l'ANR et Bpifrance.
 
 Un montant de 150 M€ est prévu en CP dès 2021 pour le lancement des premières procédures.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p094-t472 pages=94 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2848,10 +2687,8 @@ Un montant de 150 M€ est prévu en CP dès 2021 pour le lancement des premiè
 
 ### ACTION 20,0 %
 
-### 03 – Démonstration en conditions réelles, amorçage et premières commerciales
-
 <!-- tableau id=p094-t623 pages=94 -->
-03 – Démonstration en conditions réelles, amorçage et premières commerciales
+- **Titre** : 03 – Démonstration en conditions réelles, amorçage et premières commerciales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2886,10 +2723,8 @@ Cette action s'inscrit dans le prolongement d’actions du PIA 3 telles que « 
 
 ### ACTION 24,0 %
 
-### 04 – Soutien au déploiement
-
 <!-- tableau id=p095-t435 pages=95 -->
-04 – Soutien au déploiement
+- **Titre** : 04 – Soutien au déploiement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2910,10 +2745,8 @@ Elle sera opérée, selon les secteurs et les stratégies considérés, par Bpif
 <!-- p. 96 -->
 <!-- entete-page: 96 Financement des investissements stratégiques Programme n° 424 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p096-t162 pages=96 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2924,10 +2757,8 @@ Elle sera opérée, selon les secteurs et les stratégies considérés, par Bpif
 
 ### ACTION 20,0 %
 
-### 05 – Accélération de la croissance (fonds propres)
-
 <!-- tableau id=p096-t303 pages=96 -->
-05 – Accélération de la croissance (fonds propres)
+- **Titre** : 05 – Accélération de la croissance (fonds propres)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2949,10 +2780,8 @@ A ce stade, les besoins sont identifiés dans les domaines suivants :
 
 Enfin, une enveloppe, dont le montant reste à déterminer, constituera une dotation de flexibilité sur les cinq ans du PIA qui peuvent voir émerger un besoin qui n’est pas identifiable aujourd’hui, en lien avec les grandes priorités du PIA 4. A ce jour, il est possible de considérer que cette enveloppe devra pouvoir servir à des sujets d’industrialisation ou d’infrastructures portés par le fonds Sociétés de projets industriels (SPI) de Bpifrance et la société Ademe Investissements, si le rythme d’investissement de ces deux véhicules s’accélérait.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p096-t710 pages=96 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2966,10 +2795,9 @@ Enfin, une enveloppe, dont le montant reste à déterminer, constituera une dota
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p097-t240 pages=97 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p097-t240 pages=97 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2985,10 +2813,8 @@ Ce tableau est renseigné sur la base d'éléments disponibles à date. Le PIA 4
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p097-t511 pages=97 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3002,10 +2828,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 98 -->
 <!-- entete-page: 98 Financement des investissements stratégiques Programme n° 424 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p098-t140 pages=98 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -3053,10 +2877,8 @@ C'est l'objet du présent programme qui se traduit en l'espèce par deux actions
 
 Sur le programme, un montant de 562,5 M€ en CP est proposé en 2021 afin de faire face aux besoins immédiats des acteurs de ce volet.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p100-t660 pages=100 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -3074,7 +2896,7 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 – Nombre de start-ups accompagnées par le PIA 4
 
 <!-- tableau id=p101-t306 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3096,10 +2918,8 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p102-t262 pages=102 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -3108,10 +2928,8 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 | Total | 4 062 500 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p102-t397 pages=102 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -3125,20 +2943,16 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p103-t263 pages=103 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p103-t363 pages=103 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
@@ -3148,10 +2962,8 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- p. 104 -->
 <!-- entete-page: 104 Financement structurel des écosystèmes d'innovation Programme n° 425 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p104-t226 pages=104 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3168,10 +2980,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p105-t286 pages=105 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3182,10 +2992,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE PÉRIMÈTRE
-
 <!-- tableau id=p105-t515 pages=105 -->
-MESURES DE PÉRIMÈTRE
+- **Titre** : MESURES DE PÉRIMÈTRE
 
 |  | T2 T2 Total T2 Hors Cas CAS pensions pensions | AE CP Hors T2 Hors T2 | Total AE Total CP |
 | --- | --- | --- | --- |
@@ -3201,10 +3009,8 @@ MESURES DE PÉRIMÈTRE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p106-t321 pages=106 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -3230,10 +3036,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 ### ACTION 30,8 %
 
-### 01 – Financements de l'écosystème ESRI et valorisation
-
 <!-- tableau id=p107-t242 pages=107 -->
-01 – Financements de l'écosystème ESRI et valorisation
+- **Titre** : 01 – Financements de l'écosystème ESRI et valorisation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3255,10 +3059,8 @@ Le PIA4, dans sa logique structurelle d’intervention, contribuera au financeme
 
 Ces objectifs seront financés au sein de la mission "Investissements d'avenir" à hauteur de 1,25 Md€ sur cinq ans et 125 M€ en CP dès 2021. L'ANR et la Banque des territoires seront les opérateurs de ces financements pour le PIA.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p107-t719 pages=107 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3272,10 +3074,8 @@ Ces objectifs seront financés au sein de la mission "Investissements d'avenir" 
 
 ### ACTION 69,2 %
 
-### 02 – Aides à l'innovation « bottom-up »
-
 <!-- tableau id=p108-t198 pages=108 -->
-02 – Aides à l'innovation « bottom-up »
+- **Titre** : 02 – Aides à l'innovation « bottom-up »
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3293,10 +3093,8 @@ Le soutien structurel apporté par le PIA4 vise les entreprises innovantes qui, 
 
 A ce jour, il convient de signaler que ces aides sont portées par différents instruments : le PIA 3 dont une partie est régionalisée, les budgets ministériels et les intérêts du fonds pour l'innovation et d'industrie (FII). A travers cette nouvelle action, il est proposé de simplifier l'architecture de ces aides pour l'avenir au sein d'une enveloppe unifiée, de réorganiser une partie de leur financement pour mieux les articuler et de permettre une plus grande lisibilité et flexibilité dans la politique publique de soutien à l'innovation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p108-t695 pages=108 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3310,10 +3108,9 @@ A ce jour, il convient de signaler que ces aides sont portées par différents i
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p109-t240 pages=109 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p109-t240 pages=109 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3329,10 +3126,8 @@ Ce tableau est renseigné sur la base d'éléments disponibles à date. Le PIA 4
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p109-t511 pages=109 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3346,10 +3141,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 110 -->
 <!-- entete-page: 110 Financement structurel des écosystèmes d'innovation Programme n° 425 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p110-t140 pages=110 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |

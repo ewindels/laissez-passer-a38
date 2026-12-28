@@ -671,18 +671,16 @@ Le programme 356 a pour objet exclusif de porter les crédits budgétaires corre
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 1 : supports budgétaires des dispositifs de financement de l’activité partielle en 2022
-
 <!-- tableau id=p028-t152 pages=28 -->
-Tableau n° 1 :  supports budgétaires des dispositifs de financement de l’activité partielle en 2022
+- **Titre** : Tableau n° 1 :  supports budgétaires des dispositifs de financement de l’activité partielle en 2022
 
 | Activité partiel Activité partielle de crise duré | le de longue Activité partielle de droit e commun |
 | --- | --- |
 | Programme 356 | Programme 364 |
 | Mission Plan d’urgence | Mission Plan de relance |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’activité partielle de crise a principalement été mobilisée au plus fort de l’épidémie de covid-19, en 2020 et, dans une moindre mesure, au premier semestre 2021. L’évolution des dépenses d’activité partielle entre mars 2020 et décembre 2021 révélait ainsi une tendance incontestable à l’extinction des demandes, ainsi qu’en atteste le graphique ci-dessous. La loi de finances pour 2022 faisait donc l’hypothèse d’une extinction progressive du dispositif dans l’année. Le programme 356 devait encore financer :
 
@@ -741,10 +739,8 @@ Les crédits exécutés sont bien inférieurs aux crédits disponibles en fin de
 <!-- p. 31 -->
 <!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 31 -->
 
-###### Tableau n° 2 : niveau de consommation des crédits du programme 356 en 2022 (M€)
-
 <!-- tableau id=p031-t138 pages=31 -->
-Tableau n° 2 :  niveau de consommation des crédits du programme 356 en 2022 (M€)
+- **Titre** : Tableau n° 2 :  niveau de consommation des crédits du programme 356 en 2022 (M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -752,9 +748,9 @@ Tableau n° 2 :  niveau de consommation des crédits du programme 356 en 2022 (M
 | Indemnisation des congés payés | 0,17 | 0,17 |
 | Aide aux permittents | 1,77 | 7,26 |
 | Total | 95,42 | 100,90 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 Les annulations réalisées en LFR 2 auraient donc pu être plus importantes que celles effectivement réalisées.
 
@@ -764,10 +760,8 @@ La dépense totale de l’État au titre de l’activité partielle de crise en 
 
 L’effort total de l’État au titre de l’activité partielle de crise s’élève, sur la période 2020-2022, à près de 22 Md€.
 
-###### Tableau n° 3 : coût total de l’activité partielle de crise depuis 2020, pour l’État (en M€)
-
 <!-- tableau id=p031-t522 pages=31 -->
-Tableau n° 3 :  coût total de l’activité partielle de crise depuis 2020, pour l’État (en M€)
+- **Titre** : Tableau n° 3 :  coût total de l’activité partielle de crise depuis 2020, pour l’État (en M€)
 
 | En M€ | Mission Travail emploi | Programme 356 – Mission Plan d’urgence | Programme 364 - Mission Plan de relance | Total |
 | --- | --- | --- | --- | --- |
@@ -775,9 +769,9 @@ Tableau n° 3 :  coût total de l’activité partielle de crise depuis 2020, po
 | 2021 | 0 | 1 060 | 3 740 | 4 800 |
 | 2022 | 0 | 94 | 0 | 101 |
 | Total 2020-2022 | 17 086 | 1 154 | 3 740 | 21 980 |
-<!-- /tableau -->
 
-Source : Cour des comptes Note : en 2021, les crédits du programme 364 ont irrégulièrement financé l’activité partielle de crise à hauteur de 3,74 Md€, qui auraient normalement dû être imputés sur le programme 356.
+- **Source** : Cour des comptes Note : en 2021, les crédits du programme 364 ont irrégulièrement financé l’activité partielle de crise à hauteur de 3,74 Md€, qui auraient normalement dû être imputés sur le programme 356.
+<!-- /tableau -->
 
 En tenant compte de la contribution de l’Unédic sur la même période 2020-2022 (environ 10,8 Md€), le coût total de l’activité partielle de crise s’établit à environ 32,8 Md€.
 
@@ -844,10 +838,8 @@ La diminution particulièrement importante des dépenses est liée à la levée 
 
 Le nombre de dossiers payés en 2022 ne constitue plus que 0,9 % des dossiers payés en 2021. Les aides versées en 2022 s’élèvent à 2,3 Md€.
 
-###### Tableau n° 4 : nombre de dossiers payés et montants versés en 2021 et en 2022 (en Md€)31
-
 <!-- tableau id=p034-t425 pages=34-35 -->
-Tableau n° 4 :  nombre de dossiers payés et montants versés en 2021 et en 2022 (en Md€)31
+- **Titre** : Tableau n° 4 :  nombre de dossiers payés et montants versés en 2021 et en 2022 (en Md€)31
 
 | Volet/aide | Nombre de dossiers payés 2021 | Montant versés en 2021 | Nombre de dossiers payés 2022 | Montant versés en 2022 |
 | --- | --- | --- | --- | --- |
@@ -885,10 +877,8 @@ Source : DGFiP, traitement Cour des comptes
 
 Les contrôles a posteriori conduits par la DGFiP en 2022 ont donné lieu à l’émission de 78 280 titres de recouvrement à destination de 15 800 entreprises, pour un montant total de 186 M€. 72,9 M€ ont été recouvrés en 2021 et 2022, ce qui représente moins de 0,2 % du total des 41,14 Md€ d’aides versées. À ces montants s’ajoutent 161,8 M€ de reversements spontanés d’entreprises ayant perçu des aides à tort. Les contrôles a posteriori ont conduit à des rétablissements de crédits intervenus en 2020 (9,5 M€), en 2021 (108,5 M€) et jusqu’en août 2022 (61,3 M€) sur le programme 357.
 
-###### Tableau n° 5 : résultats des contrôles sur des aides versées au titre du fonds de solidarité en 2021 et 2022 (nombres et montants en M€)
-
 <!-- tableau id=p035-t502 pages=35 -->
-Tableau n° 5 :  résultats des contrôles sur des aides versées au titre du fonds de solidarité en 2021 et 2022 (nombres et montants en M€)
+- **Titre** : Tableau n° 5 :  résultats des contrôles sur des aides versées au titre du fonds de solidarité en 2021 et 2022 (nombres et montants en M€)
 
 | Résultats | 2021 | 2022 |
 | --- | --- | --- |
@@ -900,9 +890,9 @@ Tableau n° 5 :  résultats des contrôles sur des aides versées au titre du fo
 | Montant payé spontanément | 96 | 66 |
 | Plaintes et articles 40 : nombre | 3 000 | 4 000 |
 | Plaintes et articles 40 : montants | 67 | 85 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -959,10 +949,8 @@ Source : DGFiP, données au 22 mai 2022, traitement Cour des comptes
 
 Si le montant total moyen d’aides versées aux entreprises s’établit à 20 154 €, la distribution des versements est le reflet de l’hétérogénéité des bénéficiaires. Ainsi, 48 % des bénéficiaires ont reçu moins de 7 % des versements en valeur, pour des aides d’un montant total inférieur ou égal à 5 000 €, mais un peu plus de 2 % des entreprises ont bénéficié de versements de montants supérieur ou égal à 100 000 € et totalisent à elles seules près de 33 % des versements en valeur.
 
-###### Tableau n° 6 : nombre d’entreprises et montants reçus par tranche de montant total d’aides versées (en M€)
-
 <!-- tableau id=p038-t515 pages=38 -->
-Tableau n° 6 :  nombre d’entreprises et montants reçus par tranche de montant total d’aides versées (en M€)
+- **Titre** : Tableau n° 6 :  nombre d’entreprises et montants reçus par tranche de montant total d’aides versées (en M€)
 
 | Tranche de montant total versé par entreprise | Nombre d'entreprises en milliers | Montant versé en M€ |
 | --- | --- | --- |
@@ -971,9 +959,9 @@ Tableau n° 6 :  nombre d’entreprises et montants reçus par tranche de montan
 | De 50 001 à 100 000 € | 151,9 | 10 932,5 |
 | Plus de 100 000€ | 44 | 13 895,6 |
 | Total | 2 041,3 | 41 141,4 |
-<!-- /tableau -->
 
-Source : DGFiP, données au 13 juillet 2022, traitement Cour des comptes
+- **Source** : DGFiP, données au 13 juillet 2022, traitement Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 39 -->
@@ -1049,10 +1037,8 @@ Les dépenses susceptibles d’intervenir à compter de 2023 et au-delà, qui é
 
 À partir de 2023, elles ont vocation à être financées à partir de la part du solde liées aux ressources issues du programme 358 jusqu’en 2022 (soit 234,7 M€).
 
-###### Tableau n° 7 : opérations restant à financer en 2023 et au-delà au titre de souscriptions aux fonds déjà effectives ou à venir abondés initialement par le programme 358 (en M€)
-
 <!-- tableau id=p042-t246 pages=42 -->
-Tableau n° 7 :  opérations restant à financer en 2023 et au-delà au titre de souscriptions aux fonds déjà effectives ou à venir abondés initialement par le programme 358 (en M€)
+- **Titre** : Tableau n° 7 :  opérations restant à financer en 2023 et au-delà au titre de souscriptions aux fonds déjà effectives ou à venir abondés initialement par le programme 358 (en M€)
 
 | Étapes | Fonds Avenir Auto | Fonds France Nucléaire | Fonds Ace Aéro Partenaire s | Montant total |
 | --- | --- | --- | --- | --- |
@@ -1061,9 +1047,9 @@ Tableau n° 7 :  opérations restant à financer en 2023 et au-delà au titre de
 | Reste à dépenser au titre de la 1ère souscription | 73,5 | 40 | 71,2 | 184,7 |
 | 2nde souscription | 0 | 50 | 0 | 50 |
 | Total à dépenser en 2023 et au-delà | 73,5 | 40 | 71,2 | 234,7 |
-<!-- /tableau -->
 
-Source : APE et direction du budget
+- **Source** : APE et direction du budget
+<!-- /tableau -->
 
 Le solde des crédits restants sur le P358 à la fin de l’année 2022 est de 0,13 M€. Ce solde sera annulé en loi de règlement.
 
@@ -1143,10 +1129,8 @@ Les travailleurs indépendants ont également bénéficié des quatre dispositif
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 8 : montants des réductions de prélèvements sociaux exigibles appliquées aux travailleurs indépendants
-
 <!-- tableau id=p046-t147 pages=46 -->
-Tableau n° 8 :  montants des réductions de prélèvements sociaux exigibles appliquées aux travailleurs indépendants
+- **Titre** : Tableau n° 8 :  montants des réductions de prélèvements sociaux exigibles appliquées aux travailleurs indépendants
 
 | Secteurs |  | LFR3 2020 |  | LFSS 2021 |  | LFSS 2021 |  | LFR1 2021 |  | Loi 2022-46 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1160,9 +1144,9 @@ Tableau n° 8 :  montants des réductions de prélèvements sociaux exigibles ap
 | ››› |  |  |  | /ou mars 2021) |  |  |  |  |  |  |
 | ››› Cotisations concernées | Cotisations 2020, pas de report possible sur 2021 |  |  | Cotisations 2020, reliquat imputable sur les cotis 2021 | Cotis 2021, pas de report possible sur 2022 |  |  |  | Cotisations pour les mois éligibles, réductions imputables sur les cotisations des deux premiers trimestres 2022 |  |
 | ›› |  |  |  | Pour les TI ayant débutéleur activité au 1er trim 2021, réduction imputée sur les cotis 2021 | Pour les mois éligibles aux deux dispositifs, application du dispositif le plus favorable |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Acoss, Cour des comptes
+- **Source** : Acoss, Cour des comptes
+<!-- /tableau -->
 
 Sous réserve de leur imputation anticipée sur les montants provisionnels de prélèvements sociaux appelés courant 2020, les réductions 2020 ont été appliquées aux montants de prélèvements sociaux appelés à la suite des déclarations de revenus professionnels au titre de 2020, effectuées en mai 2021, qui ont permis de régulariser les montants dus au titre de 2020. De même, les réductions 2021, en dehors de celles des mois de janvier et février, qui ont été intégrées à la régularisation de mai 2021, ont pris effet à la suite de la déclaration des revenus professionnels au titre de 2021, en mai 2022.
 
@@ -1207,10 +1191,8 @@ Les montants totaux déclarés pour ces trois années par les employeurs du sect
 <!-- p. 49 -->
 <!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 49 -->
 
-###### Tableau n° 9 : Total des allègements de prélèvements sociaux Covid déclarés (en M€)
-
 <!-- tableau id=p049-t133 pages=49 -->
-Tableau n° 9 :  Total des allègements de prélèvements sociaux Covid déclarés (en M€)
+- **Titre** : Tableau n° 9 :  Total des allègements de prélèvements sociaux Covid déclarés (en M€)
 
 | Au titre de périodes d'emploi de : | 2020 | 2021 | 2022 | Total |
 | --- | --- | --- | --- | --- |
@@ -1222,9 +1204,9 @@ Tableau n° 9 :  Total des allègements de prélèvements sociaux Covid déclar�
 | Régimes Aide au paiement agricoles | 45 | 73 | 9 | 127 |
 | Réductions forfaitaires | 29 | 32 | 6 | 67 |
 | Total général | 5 836 | 2 974 | 233 | 9 042 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DSS / * Les réductions des travailleurs indépendants au titre de revenus de 2022 seront définitivement constatées en 2023 / ** dont 296 M€ déclarés mais non imputés au 2 février 2023.
+- **Source** : Cour des comptes d’après DSS / * Les réductions des travailleurs indépendants au titre de revenus de 2022 seront définitivement constatées en 2023 / ** dont 296 M€ déclarés mais non imputés au 2 février 2023.
+<!-- /tableau -->
 
 Toutefois, au 16 janvier 2023, 385 M€ d’aide au paiement déclarée n’avaient pas été imputés par les déclarants. De surcroît, 58 M€ de réduction forfaitaire consentis aux travailleurs indépendants au titre des revenus déclarés de 2022 ne pourront formellement être imputés d’un point de vue budgétaire qu’en 2023, après que ces réductions auront été appliquées aux prélèvements des déclarants.
 
@@ -1251,10 +1233,8 @@ Pour les 3,7 Md€ d’exonérations de cotisations et de contributions sociales
 
 Le tableau ci-après donne la répartition des crédits versés selon cette clé prévisionnelle.
 
-###### Tableau n° 10 : répartition entre organismes des crédits budgétaires versés pour la compensation des exonérations et réductions de prélèvements sociaux (en M€)
-
 <!-- tableau id=p050-t535 pages=50-51 -->
-Tableau n° 10 : répartition entre organismes des crédits budgétaires versés pour la compensation des exonérations et réductions de prélèvements sociaux (en M€)
+- **Titre** : Tableau n° 10 : répartition entre organismes des crédits budgétaires versés pour la compensation des exonérations et réductions de prélèvements sociaux (en M€)
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -1445,10 +1425,8 @@ Placée sous la responsabilité du ministre en charge des comptes publics, la mi
 
 Au total, sur les exercices budgétaires de 2020, 2021 et 2022, 79 Md€ ont été dépensés pour financer cinq grands dispositifs : l’activité partielle, le fonds de solidarité, le renforcement exceptionnel des participations de l’État, la compensation à la sécurité sociale des allègements de prélèvements sociaux et l’achat de matériels sanitaires.
 
-###### Tableau n° 11 : coût pour l’État des dispositifs d’urgence en M€ (CP)
-
 <!-- tableau id=p059-t537 pages=59 -->
-Tableau n° 11 :  coût pour l’État des dispositifs d’urgence en M€ (CP)
+- **Titre** : Tableau n° 11 :  coût pour l’État des dispositifs d’urgence en M€ (CP)
 
 | Dispositifs | 2022 | 2020-2022 |
 | --- | --- | --- |
@@ -1458,9 +1436,9 @@ Tableau n° 11 :  coût pour l’État des dispositifs d’urgence en M€ (CP)
 | Compensation à la sécurité sociale des allègements de prélèvements (P360) | 1 250,0 | 9 150,0 |
 | Matériels sanitaires pour faire face à la crise de la Covid-19 (P366) | 55,41 | 363,0 |
 | TOTAL | 3 274,2 | 79 446,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
@@ -1623,10 +1601,8 @@ Elle concerne les commerces multi-activités en zone rurale et est gérée par l
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-##### Annexe n° 3. reports de crédits de la mission Plan d’urgence face à la crise sanitaire
-
 <!-- tableau id=p068-t156 pages=68 -->
-Annexe n° 3. reports de crédits de la mission Plan d’urgence face à la crise sanitaire
+- **Titre** : Annexe n° 3. reports de crédits de la mission Plan d’urgence face à la crise sanitaire
 
 | Mission | Prog. | Annulations › AE | Annulations › CP | Ouvertures › AE | Ouvertures › CP |
 | --- | --- | --- | --- | --- | --- |

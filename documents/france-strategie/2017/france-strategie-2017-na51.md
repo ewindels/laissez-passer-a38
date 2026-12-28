@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: www.strategie.gouv.fr -->
 
 # Peut-on éviter une société d’héritiers ?
 
@@ -70,7 +69,6 @@ Note : le patrimoine moyen par âge évolue au même rythme que le PIB par actif
 
 <!-- p. 2 -->
 <!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
-<!-- pied-page: 2 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 # INTRODUCTION
 
@@ -111,7 +109,6 @@ La hausse récente de la valeur des biens immobiliers en France a largement foca
 \1. Selon un sondage BVA datant de janvier 2011, 40 % des Français pensaient que le taux d’imposition des successions entre conjoints mariés était supérieur à 45 %, alors qu’il est égal à 0 % depuis 2007. Selon ce même sondage, seuls 13 % des Français connaissent leurs droits en matière d’héritage. 2. Dans cette note, tous les montants en euros constants sont calculés en prenant comme indice de prix le déflateur de la dépense de consommation des ménages. 3. Les chiffres de la comptabilité nationale mobilisés ici n’incluent ni les véhicules, ni les équipements de la maison, ni les œuvres d’art, ni les bijoux. Si on les prenait en compte, le patrimoine des ménages serait rehaussé d’environ 10 % en 2015 (Insee, 2016, calculs France Stratégie), soit environ une année supplémentaire de revenu disponible net. Selon l’enquête Patrimoine de l’Insee, le patrimoine net au sens de la comptabilité nationale est de 214 900 euros par ménage, mais les actifs hors ce champ seraient de 21 000 euros par ménage.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 La valeur du patrimoine par rapport au revenu a augmenté dans l’ensemble des pays riches. Mais la France est un de ceux où le patrimoine est le plus élevé par rapport au revenu, du fait d’une évolution favorable du prix des actifs, derrière le Japon et l’Italie et devant le Royaume-Uni4. À l’opposé, l’Allemagne est un des pays où le patrimoine privé a le moins progressé : il représentait 6,3 années de revenu disponible net en 2015 contre environ 4 années en 1991 (d’après le Statistisches Bundesamt). La valeur du patrimoine de l’en-semble des ménages est aujourd’hui comparable en France et en Allemagne, alors que la population allemande compte 82 millions d’habitants (66 millions en France) et que le revenu disponible net total est 38 % plus élevé outre-Rhin.
 
@@ -129,10 +126,8 @@ La première consiste à partir du patrimoine net des ménages W et à le multip
 
 La seconde méthode consiste à partir des données de l’admi-nistration, en les corrigeant de la non-déclaration (actifs exonérés, transmissions exonérées de déclaration). Les deux méthodes ont donné dans le cas français des résultats relati-vement convergents. Piketty (2011) estime que l’écart entre les deux méthodes varie entre 5 % et 22 % sur les années 1980 et 1990 et entre 5 % et 15 % sur les années 2000. La deuxième méthode n’a pas été utilisée pour cette note, faute de données administratives récentes.
 
-#### Tableau 2 — Revenu courant* moyen des ménages, par âge et montant de patrimoine hérité
-
 <!-- tableau id=p003-t585 pages=3 -->
-Tableau 2 — Revenu courant* moyen des ménages, par âge et montant de patrimoine hérité
+- **Titre** : Tableau 2 — Revenu courant* moyen des ménages, par âge et montant de patrimoine hérité
 
 | Âge de la | Proportion de | Héritage moyen | Héritage moyen | Âge de la Revenu courant* | Revenu courant* |
 | --- | --- | --- | --- | --- | --- |
@@ -150,7 +145,6 @@ Tableau 2 — Revenu courant* moyen des ménages, par âge et montant de patrimo
 
 <!-- p. 4 -->
 <!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
-<!-- pied-page: 4 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 Le poids croissant des flux de transmissions relativement au revenu risque de conduire à ce que les positions sociales soient moins déterminées par l’effort mis par chacun à se former puis à travailler que par des rentes de situations héritées d’une génération à l’autre.
 
@@ -238,7 +232,6 @@ Du seul fait de l’évolution de la structure de la population et de l’augmen
 \7. Masson A. (2015), « Comment justifier une augmentation impopulaire des droits de succession », Revue de l’OFCE, n° 139, p. 267-326. 8. Piketty (2011), op. cit. Des exonérations ponctuelles subsistent, notamment sur les transmissions d’entreprise. 9. Les femmes nées en 1960 ont eu en moyenne 2,1 enfants au cours de leur vie, contre 2,7 pour celles nées en 1930. Voir Robert-Bobée I. (2015), « 2,1 enfants par femme pour les générations nées entre 1947 et 1963 », Insee Focus, n° 25, avril.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 patrimoine net moyen par âge croît au même rythme qu’entre 1990 et 201210, les transmissions représenteront plus de 31 % du revenu disponible en 205011. Vers un âge des enfants au décès des parents de 60 ans en 2070
 
@@ -298,7 +291,6 @@ La taxe sur les transmissions d’assurance-vie. Depuis 1998, les assurances-vie
 
 <!-- p. 6 -->
 <!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
-<!-- pied-page: 6 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 La structure globale de la fiscalité des transmissions est restée relativement stable depuis une trentaine d’années, même si son barème a fait l’objet d’ajustements répétés. Le nombre de tranches et les taux pratiqués sont les mêmes depuis 1983, à l’exception des taux des deux dernières tranches qui ont été relevés en juillet 2011 (de 35 % à 40 % et de 40 % à 45 %). Le niveau des abatte-ments, soit le montant transmissible sans paiement d’impôt, a été revu à la hausse ou à la baisse par les différents gouver-nements (voir infra).
 
@@ -363,7 +355,6 @@ Note : les héritages ne sont pas taxés s’ils sont inférieurs à 1 594 euros
 \13. En présence d’enfants, le conjoint survivant peut hériter de 25 % des biens du défunt en pleine propriété, ou obtenir un droit d’usage (l’usufruit) sur la totalité des biens du défunt, les enfants héritant alors de la nue-propriété des biens. Pour le paiement des droits, la valeur de l’usufruit et de la nue-propriété est déterminée en fonction de l’âge du conjoint survivant, selon un barème réformé en 2004. La transmission de l’usufruit au décès du deuxième parent n’est pas imposée.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 #### Graphique 6 — Estimation du taux d’imposition effectif moyen sur les actifs transmis
 
@@ -477,7 +468,6 @@ C40-50 C50-60 C60-70 C70-80 C80-90 C90-95 C95-99 C99-99,5 C99,5-99,9 > C99,9
 
 <!-- p. 8 -->
 <!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
-<!-- pied-page: 8 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 ### Des exonérations coûteuses qui profitent aux grosses transmissions
 
@@ -584,7 +574,6 @@ En ligne directe, aujourd’hui, seuls les 10 % des transmis-sions les plus éle
 [^5]: 5 520 000 €
 
 <!-- p. 9 -->
-<!-- pied-page: 9 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 #### Graphique 11 — Taux d’imposition effectif par montant d’héritage reçu et selon la ligne de transmission (législation 2012)
 
@@ -632,7 +621,6 @@ Plus généralement, la progressivité des droits de muta-tion est myope, car el
 
 <!-- p. 10 -->
 <!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
-<!-- pied-page: 10 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 Le système actuel des droits de mutation souffre donc de nombreuses limites. Il est peu redistributif. Il fait porter la moitié du prélèvement sur les individus sans enfant, avec des taux très élevés y compris pour des transmissions de montant faible. Il incite peu aux transmissions anticipées et la progressivité de l’impôt est mal construite. Compte tenu des enjeux économiques et démographiques des décennies à venir, il est souhaitable de réfléchir à une réforme structurelle de cette fiscalité.
 
@@ -655,7 +643,6 @@ Le principe d’une fiscalité sur le patrimoine hérité au cours de la vie a �
 \20. Farhi E. et Werning I. (2010), « Progressive estate taxation », Quarterly Journal of Economics, 125(2), p. 635-673. 21. On peut considérer que le principe de subvention des petites successions existe déjà dans la plupart des pays, du fait de la possibilité pour les héritiers de refuser l’héritage de patrimoines négatifs. 22. Piketty T. et Saez E. (2013), « A theory of optimal inheritance taxation », Econometrica, 81(5), p. 1851-1886. 23. Brülhart M. et Parchet R. (2014), « Alleged tax competition: The mysterious death of bequest taxes in Switzerland », Journal of Public Economics, vol. 111, mars, p. 63-78. 24. Glogowsky U. (2016), « Behavioral responses to wealth transfer taxation: Bunching evidence from Germany » ; Goupille-Lebret J. et Infante J. (2015), « Behavioral responses to inheritance tax: Evidence from notches in France ». 25. Masson A. (2015), op. cit. 26. Meade J. (1978), The Structure and Reform of Direct Taxation, Allen and Unwin, London. Atkinson A. (2015), Inequality, What Can Be Done?, Harvard University Press, mai.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 En outre, parce que les individus ayant peu hérité au cours de leur vie sont souvent des jeunes, ce principe devrait conduire une plus large partie de la population à trans-mettre du patrimoine aux jeunes générations. Ce dernier effet n’a néanmoins jamais été mesuré empiriquement. C’est pourquoi il peut être souhaitable de créer un avan-tage fiscal spécifique à la donation aux jeunes. Une manière de procéder pourrait consister à abaisser forte-ment, voire à supprimer l’abattement existant sur les sommes transmises, et à le remplacer par une réduction d’impôt sur les sommes reçues avant l’âge de 40 ans. Les détenteurs de patrimoine auraient donc un intérêt à faire une donation ou un legs à des individus jeunes par testa-ment27. La réduction d’impôt avant 40 ans serait fixe ou dégressive, afin de ne pas remettre en cause la progressi-vité générale de la fiscalité sur l’héritage.
 
@@ -710,7 +697,6 @@ Lecture : un individu ayant reçu 200 000 euros sera taxé au taux de 10 % s’i
 \27. La liberté de léguer et de donner est très encadrée par le système de la réserve héréditaire créé en 1791 et toujours inscrit dans le Code civil. Cette réserve avait pour vocation de protéger les enfants de toute spoliation de leur héritage (un enfant unique a droit à 50 % du patrimoine de ses parents, une fratrie de deux à 66 % et une fratrie de trois et plus à 75 %), mais elle représente aujourd’hui un frein à la transmission vers les jeunes, notamment des grands-parents aux petits-enfants. Une réforme fiscale visant à accélérer les transmissions en début de vie active aurait d’autant plus d’effet qu’elle serait accompagnée d’une plus grande liberté de transmettre, et donc d’une réforme du Code civil.
 
 <!-- p. 12 -->
-<!-- pied-page: FRANCE STRATÉGIE - 18, RUE DE MARTIGNAC - 75700 PARIS SP 07 -TÉL. 01 42 75 60 00 -->
 
 se faire de deux façons. La première est la subvention par l’État des dons réalisés par des individus au patrimoine faible à des donataires de moins de 40 ans (pour chaque euro transmis, un euro est donné par l’État). Cette mesure qui vise à favoriser les comportements altruistes a été mise en place en Angleterre sous la forme du Child Trust Fund, mais pour des montants limités (250 livres). Elle nécessite de discriminer entre familles riches et pauvres, ce qui peut avoir un coût administratif important.
 

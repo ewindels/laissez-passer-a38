@@ -34,7 +34,6 @@ errata: []
 ## Mai 2015
 
 <!-- p. 3 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### Table des matières
 
@@ -60,7 +59,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La certification des comptes de l’État par la Cour des comptes
 
@@ -81,7 +79,6 @@ La contradiction implique que toutes les constatations et appréciations ressort
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 <!-- p. 6 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 II COUR DES COMPTES
 
@@ -100,7 +97,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 L’acte de certification des comptes de l’État, comme les autres rapports sur les finances publiques, sont accessibles en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Ils sont diffusés par La documentation Française.
 
 <!-- p. 7 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -115,7 +111,6 @@ Ont été entendus :
 ‐ en sa présentation, M. Briet, président de la formation interchambres chargée des travaux sur lesquels l’acte de certification est fondé et de la préparation du projet d’acte de certification ;
 
 <!-- p. 8 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 IV COUR DES COMPTES
 
@@ -128,7 +123,6 @@ M. Filippini, secrétaire général, assurait le secrétariat de la chambre du c
 Fait à la Cour, le 20 mai 2015.
 
 <!-- p. 9 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DÉLIBÉRÉ V
 
@@ -143,7 +137,6 @@ Les rapporteurs étaient :
 Le projet d’acte de certification a été examiné et approuvé le 5 mai 2015 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Migaud, Premier président, MM. Durrleman, Briet, Mme Ratte, MM. Vachia, Paul, rapporteur général du comité, Duchadeuil, Piolé, Mme Moati, présidents de chambre, et M. Johanet, procureur général, entendu en ses avis.
 
 <!-- p. 11 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -165,7 +158,6 @@ La certification est une opinion écrite et motivée que la Cour formule sous sa
 
 <!-- p. 12 -->
 <!-- entete-page: 2 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour exprimer cette opinion, la Cour se fonde sur son jugement professionnel et se conforme aux modalités de présentation généralement applicables en matière d’audit d’états financiers, qui prévoient notamment qu’une certification assortie d’une ou plusieurs réserves, voire une impossibilité ou un refus de certifier, est formulée si des difficultés significatives – désaccords avec le producteur des comptes ou limitations dans l’étendue des vérifications – sont identifiées et non résolues à l’issue de l’audit.
 
@@ -182,7 +174,6 @@ Conformément à l’article 27 de la loi organique, l’État tient depuis l’
 Cette comptabilité décrit l’ensemble des opérations de ce dernier, c’est-à-dire aussi bien celles touchant à ses recettes et à ses dépenses que celles relatives à son patrimoine, à ses créances et ses dettes, et à ses engagements hors bilan.
 
 <!-- p. 13 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION 3
 
@@ -200,7 +191,6 @@ Ces documents sont joints, avec le présent acte de certification, au projet de 
 
 <!-- p. 14 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Depuis 2006, des progrès significatifs ont été réalisés chaque année dans la tenue d’une comptabilité en droits constatés des opérations de l’État. Ils ont conduit, en huit ans, à la levée de treize réserves (cf. annexe B), grâce à une importante mobilisation de l’administration et au dialogue constant entre celle-ci et la Cour.
 
@@ -213,7 +203,6 @@ La poursuite nécessaire des progrès au cours des prochains exercices suppose n
 ˗ la mise en place d’un plan d’action pluriannuel pour simplifier et sécuriser les échanges de données au sein du système d’information financière ; ˗ la sélection de processus de gestion significatifs pour lesquels les risques sont susceptibles d’être maîtrisés ; ˗ la fixation d’un calendrier pluriannuel assorti d’échéances précises de réalisation des travaux visant à améliorer la comptabilité des produits régaliens ; ˗ la définition d’une trajectoire pour achever par étapes la fiabilisation de la comptabilité des stocks, des matériels et des biens immobiliers gérés par le ministère de la défense ; ˗ un programme d’accompagnement ciblé par l’État des entités qu’il contrôle pour renforcer la fiabilité de leurs comptes.
 
 <!-- p. 15 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - La position de la Cour sur les comptes de l’exercice 2014
 
@@ -231,7 +220,6 @@ Les parties de réserves sur les comptes de l’exercice 2013 levées en 2014
 
 <!-- p. 16 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les réserves formulées sur les comptes de l’exercice 2014
 
@@ -244,7 +232,6 @@ Les autres vérifications
 \6. La Cour constate que le rapport de présentation, celui sur le contrôle interne et la plaquette de communication financière ne comportent pas d’anomalie ni de discordance significative avec le compte général de l’État, que ces documents accompagnent.
 
 <!-- p. 17 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## II - Les motivations détaillées de la position
 
@@ -264,7 +251,6 @@ Au titre de la réserve n° 1 sur les comptes de 2013 relative au système d’i
 
 <!-- p. 18 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au titre de la réserve n° 2 sur les comptes de 2013 relative au contrôle interne et à l’audit interne ministériels
 
@@ -284,7 +270,6 @@ Au titre de la réserve n° 3 sur les comptes de 2013 relative aux produits rég
 
 <!-- p. 19 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 9 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au titre de la réserve n° 4 sur les comptes de 2013 relative aux actifs et passifs du ministère de la défense
 
@@ -302,7 +287,6 @@ Au titre de la réserve n° 4 sur les comptes de 2013 relative aux actifs et pas
 
 <!-- p. 20 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \24. Le défaut de provisionnement des obligations de dépollution d’une partie des installations du ministère de la défense classées pour la protection de l’environnement (§ 299 à 302) : depuis 2014, le ministère ne restreint plus la comptabilisation d’une provision aux seuls cas où les sites concernés font l’objet d’une vente immobilière, d’une cession à une autre administration ou d’une réaffectation des locaux. Le montant de la provision a ainsi été porté à 0,7 Md€ pour l’ensemble des sites concernés fin 2014, contre 0,2 Md€ fin 2013.
 
@@ -316,7 +300,6 @@ Au titre de la réserve n° 5 sur les comptes de 2013 relative aux immobilisatio
 
 <!-- p. 21 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 11 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \28. L’évaluation des fonds de garantie gérés par Bpifrance Financement (ex-Oséo) réalisée sans tenir compte des risques probables auxquels ceux-ci sont exposés (§ 361) : l’information en annexe des comptes de l’État de l’exercice 2014 a été complétée pour indiquer au lecteur les raisons qui conduisent à écarter une évaluation des fonds à partir des comptes de Bpifrance Financement établis en normes IFRS et le montant, inférieur à celui finalement retenu à l’actif du bilan de l’État, auquel cette évaluation aboutirait.
 
@@ -324,7 +307,6 @@ Au titre de la réserve n° 5 sur les comptes de 2013 relative aux immobilisatio
 
 <!-- p. 23 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 13 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Les réserves sur les comptes de l’exercice 2014
 
@@ -338,7 +320,6 @@ Au titre de la réserve n° 5 sur les comptes de 2013 relative aux immobilisatio
 
 <!-- p. 25 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 15 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 1 - Le système d’information financière
 
@@ -354,7 +335,6 @@ Au titre de la réserve n° 5 sur les comptes de 2013 relative aux immobilisatio
 
 <!-- p. 26 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le progiciel Chorus et son raccordement aux autres applications du système d’information financière
 
@@ -374,7 +354,6 @@ Le progiciel Chorus et son raccordement aux autres applications du système d’
 
 <!-- p. 27 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 17 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \45. Enfin, les contraintes liées à l’arrêté mi-janvier de la comptabilité budgétaire de l’État dans Chorus imposent d’interrompre le processus automatique d’évaluation et d’enregistrement des charges à payer. Pour compléter celles-ci, de multiples écritures manuelles sont alors nécessaires, qui rendent plus difficiles encore le contrôle des comptes et leur justification.
 
@@ -392,7 +371,6 @@ Le progiciel Chorus et son raccordement aux autres applications du système d’
 
 <!-- p. 28 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \52. En outre, quand des erreurs sont identifiées sur les écritures produites par le système de traduction placé entre les applications remettantes et Chorus, des corrections en masse sont opérées qui augmentent de manière significative le nombre des enregistrements comptables et rendent plus difficile la compréhension des comptes.
 
@@ -410,7 +388,6 @@ Le progiciel Chorus et son raccordement aux autres applications du système d’
 
 <!-- p. 29 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 19 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \58. L’administration a, jusqu’à présent, examiné l’opportunité de recourir au CRE sur un plan strictement technique, en se fondant sur une analyse au cas par cas des coûts et des avantages informatiques. Elle n’a pas recueilli les besoins fonctionnels des gestionnaires et des comptables, ce qui ne permet pas d’identifier les bénéfices en gestion susceptibles de résulter de ce recours et limite la portée de l’analyse réalisée.
 
@@ -428,7 +405,6 @@ Les autres applications du système d’information financière de l’État
 
 <!-- p. 30 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \64. Dans le cas de l’application Érica, qui permet de suivre les litiges liés à l'impôt, les données relatives au dénouement des contentieux ne peuvent pas être rapprochées des montants comptabilisés dans Chorus.
 
@@ -444,7 +420,6 @@ Les autres applications du système d’information financière de l’État
 
 <!-- p. 31 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 21 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \70. En raison de la persistance des graves dysfonctionnements du système d’information Louvois et à défaut d’un contrôle interne suffisamment efficace, la Cour constate une incertitude sur les comptes de charges de personnel relatifs à la solde des militaires en 2014.
 
@@ -462,7 +437,6 @@ Les autres applications du système d’information financière de l’État
 
 <!-- p. 33 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 23 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Le contrôle interne et l’audit interne ministériels
 
@@ -478,7 +452,6 @@ Les autres applications du système d’information financière de l’État
 
 <!-- p. 34 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \82. Les vérifications de la Cour en 2014 font ainsi apparaître des faiblesses significatives de contrôle interne sur plusieurs processus à enjeux, mais la dynamique qui s’amorce dans la majorité des ministères pour étendre la démarche de maîtrise des risques au-delà du seul domaine comptable laisse entrevoir pour les prochains exercices des évolutions positives.
 
@@ -498,7 +471,6 @@ La démarche ministérielle de renforcement du contrôle interne et de l’audit
 
 <!-- p. 35 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 25 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \87. Les processus de gestion ayant une incidence significative sur les comptes de l’État ne sont pas suffisamment décrits et documentés pour fonder une démarche efficace de maîtrise des risques.
 
@@ -518,7 +490,6 @@ La démarche ministérielle de renforcement du contrôle interne et de l’audit
 
 <!-- p. 36 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \95. La démarche actuelle de l’administration conduit toutefois à séparer nettement l’analyse des risques réalisée par les ordonnateurs de celle des comptables, ce qui, outre la redondance des exercices, nuit à l’obtention d’une vision transversale et partagée des risques pouvant avoir une incidence sur les comptes de l’État.
 
@@ -536,7 +507,6 @@ La démarche ministérielle de renforcement du contrôle interne et de l’audit
 
 <!-- p. 37 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 27 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \102. Les ministères ne sont pas encore en mesure de porter une appréciation suffisamment étayée sur leur degré de maîtrise des risques sur les processus ayant une incidence significative sur les comptes de l’État.
 
@@ -556,7 +526,6 @@ La démarche ministérielle de renforcement du contrôle interne et de l’audit
 
 <!-- p. 38 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \110. L’appréciation que portent les ministères de leur degré de maîtrise des risques ne peut pas encore être suffisamment confortée par les missions d’audit interne mises en place en application des dispositions du décret du 28 juin 2011.
 
@@ -572,7 +541,6 @@ La démarche ministérielle de renforcement du contrôle interne et de l’audit
 
 <!-- p. 39 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 29 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’efficacité du contrôle interne de certains processus des ministères économiques et financiers examinés en 2014
 
@@ -596,7 +564,6 @@ L’efficacité du contrôle interne de certains processus des ministères écon
 
 <!-- p. 40 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Caisse nationale de prévoyance pour les contrats souscrits avant le 1er août 1991. Le montant d’encours de ces garanties à la clôture de l’exercice n’est pas connu.
 
@@ -616,7 +583,6 @@ Caisse nationale de prévoyance pour les contrats souscrits avant le 1er août 1
 
 <!-- p. 41 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 31 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \132. Le contrôle interne des immobilisations financières de l’État ne fournit pas une assurance suffisante sur la fiabilité des données produites et sur la maîtrise des risques inhérents à ces actifs.
 
@@ -636,7 +602,6 @@ Caisse nationale de prévoyance pour les contrats souscrits avant le 1er août 1
 
 <!-- p. 42 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’efficacité du contrôle interne de certains processus d’autres ministères examinés en 2014
 
@@ -656,7 +621,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 43 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 33 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \147. Les incertitudes relatives aux encours immobiliers anciens concernent 12 % de la valeur du parc contrôlé par l’État fin 2014 (contre 13 % fin 2013 et 15 % fin 2012). La procédure de fiabilisation des encours et de suivi des mises en service établie par l’administration reste insuffisamment efficace. Il en résulte un risque que ces travaux figurent au bilan de l’État de façon erronée, soit parce qu’ils sont déjà pris en compte dans la valeur de marché des biens constituant le parc de l’État, soit parce qu’ils sont achevés et donc déjà contrôlés par un tiers lorsque l’État a été le maître d’ouvrage pour le compte de celui-ci.
 
@@ -672,7 +636,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 44 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \153. Les modalités actuelles de suivi des travaux réalisés par les concessionnaires ou par les services de l’État ne permettent pas d’assurer une comptabilisation exhaustive de ces éléments, et le cas échéant de les rattacher précisément à des actifs existants.
 
@@ -690,7 +653,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 45 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 35 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \160. De plus, certaines analyses font encore trop fréquemment l’objet de changements, conduisant à modifier parfois substantiellement le traitement comptable des dispositifs concernés, comme dans le cas par exemple des allocations de solidarité spécifique et d’équivalent retraite, au titre desquelles l’engagement hors bilan a été réévalué de 0,8 Md€ à 6,1 Md€ entre fin 2013 et fin 2014.
 
@@ -706,7 +668,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 47 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 3 - Les produits régaliens
 
@@ -722,7 +683,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 48 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \171. Ces résultats sont encourageants mais néanmoins insuffisants ; les ateliers mis en place devront se poursuivre au cours des prochains exercices afin d’examiner de nouveaux impôts et taxes, en commençant par la TVA qui concentre les enjeux financiers les plus significatifs.
 
@@ -740,7 +700,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 49 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 39 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \177. Les données extraites des déclarations fiscales et, plus globalement, les informations transmises par les gestionnaires ne sont pas suffisamment contrôlées pour en valider la qualité et l’intégrité préalablement à leur utilisation pour déterminer les écritures à enregistrer en comptabilité. C’est notamment le cas des données relatives aux crédits d’impôt reportés ou imputés par les redevables (respectivement 31 Md€ et 24 Md€ fin 2014) au titre de la taxe sur la valeur ajoutée (TVA) et de l’impôt sur les sociétés (IS).
 
@@ -754,7 +713,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 50 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \182. La Cour relève une incertitude significative sur l’exhaustivité du recensement des créances fiscales et leur correcte évaluation à la clôture de l’exercice.
 
@@ -772,7 +730,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 51 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 41 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \189. Les comptes de l’État ne présentent pas de manière satisfaisante sa situation au regard de certains risques ou de certaines opérations à caractère fiscal.
 
@@ -790,7 +747,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 52 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \196. Chaque année, les obligations de l’État envers les redevables qui résultent de ces dispositions devraient être analysées et, le cas échéant, mentionnées parmi les engagements hors bilan donnés, à chaque fois que les enjeux financiers qui s’y attachent sont significatifs.
 
@@ -802,7 +758,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 53 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 4 - Les actifs et passifs du ministère de la défense
 
@@ -820,7 +775,6 @@ L’efficacité du contrôle interne de certains processus d’autres ministère
 
 <!-- p. 54 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ˗ la fiabilisation des immobilisations dites anciennes, acquises antérieurement à l’exercice 2006 ; ˗ le rapprochement entre les données issues de Chorus relatives au matériel immobilisé et celles figurant dans les systèmes d’information logistique des services gestionnaires de biens ; ˗ le recensement et le traitement comptable des biens immobiliers ; ˗ le recensement des biens mis à disposition des industriels. 205. Ces travaux s’inscrivent dans une trajectoire pluriannuelle d’amélioration sur laquelle le ministère progresse avec détermination, dans le contexte difficile de sa réorganisation.
 
@@ -838,7 +792,6 @@ Les stocks
 
 <!-- p. 55 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 45 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \211. La majeure partie des opérations de fiabilisation en valeur des stocks des principaux services gestionnaires de biens du ministère reste à réaliser au 31 décembre 2014.
 
@@ -862,7 +815,6 @@ Les stocks
 
 <!-- p. 56 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \221. Par ailleurs, certains de ces systèmes d’information ne sont pas interfacés avec Chorus. Dans ce cas, l’évaluation à la clôture de l’exercice des stocks concernés est déterminée extra-comptablement, en appliquant les derniers prix unitaires connus aux quantités recensées, et non les coûts d’acquisition ou de production constatés au moment de leur entrée dans le patrimoine de l’État. Cette méthode n’est pas conforme à la norme comptable applicable.
 
@@ -884,7 +836,6 @@ Les matériels
 
 <!-- p. 57 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 47 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \229. L’inventaire des matériels détenus par le ministère n’est pas exhaustif au 31 décembre 2014, en particulier sur le périmètre de la SIMMT où la mise en place trop tardive du contrôle interne logistique en 2014 rend impossible le suivi des inventaires réalisés sur la même période.
 
@@ -906,7 +857,6 @@ Les matériels
 
 <!-- p. 58 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \238. Ces matériels, d’une valeur brute de 1,5 Md€ en comptabilité, auraient dû être reclassés en immobilisations, conformément à la norme comptable applicable.
 
@@ -932,7 +882,6 @@ Les terrains et constructions
 
 <!-- p. 59 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 49 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \248. Or, les biens immobiliers sont évalués à leur valeur vénale en prenant notamment en compte leur état d’entretien, qui dépend la plupart du temps des travaux réalisés.
 
@@ -950,13 +899,11 @@ Les terrains et constructions
 
 <!-- p. 60 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ˗ des sites militaires visés par la loi n° 2014-366 du 24 mars 2014 pour l'accès au logement et un urbanisme rénové (ALUR) et destinés à être cédés avec une décote importante ; ˗ des sites inoccupés visés par le protocole sur la biodiversité conclu entre le ministère de la défense et le ministère de l’écologie, du développement durable et de l’énergie, en raison des contraintes liées à ce protocole, ou de ceux faisant l’objet d’un classement « Natura 2000 » (réseau européen institué par la directive 92/43/CEE sur la conservation des habitats naturels de la faune et de la flore sauvages).
 
 <!-- p. 61 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 51 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 5 - Les immobilisations financières
 
@@ -974,7 +921,6 @@ Les terrains et constructions
 
 <!-- p. 62 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les participations financières dans des entités contrôlées par l’État
 
@@ -990,7 +936,6 @@ Les participations financières dans des entités contrôlées par l’État
 
 <!-- p. 63 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \265. Au 31 décembre 2014, une part significative des entités contrôlées par l’État produit des comptes insuffisamment fiables ou sur la fiabilité desquels aucune assurance raisonnable n’a pu être obtenue par la Cour.
 
@@ -1008,7 +953,6 @@ Les participations financières dans des entités contrôlées par l’État
 
 <!-- p. 64 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \272. En dépit des progrès constatés, les vérifications réalisées par la Cour témoignent de la persistance de certains problèmes transversaux au sein du périmètre des entités contrôlées. Ceux-ci compromettent la correcte évaluation de ces entités dans les comptes de l’État.
 
@@ -1024,7 +968,6 @@ Les participations financières dans des entités contrôlées par l’État
 
 <!-- p. 65 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 55 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \278. Le recensement et la comptabilisation des autres actifs incorporels et corporels de 145 entités ayant fait l’objet de vérifications de la part de la Cour, représentant une valeur totale de 12,2 Md€, présentent également des insuffisances, relevées notamment par les commissaires aux comptes, les auditeurs internes et d’autres enquêtes.
 
@@ -1040,7 +983,6 @@ Les participations financières dans des entités contrôlées par l’État
 
 <!-- p. 66 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \282. Au 31 décembre 2014, les comptes de 10 universités ayant fait l’objet de vérifications de la part de la Cour, évaluées à 2,3 Md€, présentent des insuffisances en matière de rattachement des charges et des produits à l’exercice. Ces insuffisances portent principalement sur les contrats de recherche pluriannuels conclus avec des tiers et sur les procédures de contrôle interne qui s’attachent au suivi de ces contrats.
 
@@ -1060,7 +1002,6 @@ Les autres immobilisations financières
 
 <!-- p. 67 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 57 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \289. La persistance de ce désaccord a conduit l’administration à saisir début 2015 le Conseil de normalisation des comptes publics des difficultés d’application de la norme n° 7 aux entités publiques relevant du domaine de la sécurité sociale. Celui-ci a décidé la constitution d’un groupe de travail ad hoc sur cette question.
 
@@ -1078,7 +1019,6 @@ Les autres immobilisations financières
 
 <!-- p. 68 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \296. Le Fonds d’épargne devrait donc être reclassé parmi les autres fonds sans personnalité morale sur lesquels l’État détient des droits et, en conséquence, être évalué au 31 décembre 2014 à hauteur de sa situation nette comptable à cette date, soit 8,7 Md€, plutôt qu’à la date de son entrée dans le patrimoine de l’État, soit 7,7 Md€.
 
@@ -1091,7 +1031,6 @@ Les autres immobilisations financières
 \300. Par ailleurs, la méthode de calcul de la valeur actuelle des prêts aux États étrangers retenue par l’administration conduit à minorer le coût des bonifications et à sous-évaluer la dépréciation de ces actifs au 31 décembre 2014 d’au moins 0,7 Md€. Cette méthode devrait être aménagée en 2015.
 
 <!-- p. 69 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Le compte-rendu des vérifications
 
@@ -1107,7 +1046,6 @@ Les autres immobilisations financières
 
 <!-- p. 70 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ˗ ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ; ˗ ISA 570 « Continuité de l’exploitation », cette notion étant inapplicable à l’État ; ˗ ISA 800 « Aspects particuliers : audits d'états financiers établis conformément à des référentiels à caractère spécifique », ISA 805 « Aspects particuliers : audits d'états financiers pris isolément et d'éléments, de comptes ou de rubriques spécifiques d'un état financier » et ISA 810 « Missions ayant pour but d'émettre un rapport sur des états financiers résumés », ces trois normes concernant des missions sans équivalent dans le cadre de la certification des comptes de l’État. 305. La Cour mène des vérifications dites « intermédiaires » puis des vérifications dites « finales ». Au cours de ces deux phases, les échanges entre la Cour, la direction générale des finances publiques (DGFiP) et les principales administrations concernées ont été continus, dans le cadre d’une instance technique et d’un comité de suivi coprésidé par le président de la formation interchambres « Exécution du budget et comptes de l’État » de la Cour et le directeur général des finances publiques.
 
@@ -1120,7 +1058,6 @@ Les autres immobilisations financières
 \308. Les vérifications ont ainsi consisté à évaluer la démarche de maîtrise des risques des ministères, en examinant notamment les leviers dont ils disposent pour piloter le contrôle interne et les moyens qu’ils mettent en œuvre pour en évaluer l’efficacité, parmi lesquels en particulier la fonction d’audit interne.
 
 <!-- p. 71 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS 61
 
@@ -1138,7 +1075,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS 61
 
 <!-- p. 72 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \314. Certains sujets significatifs, nouveaux ou récurrents, ont donné lieu à des vérifications approfondies, parmi lesquels :
 
@@ -1149,7 +1085,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS 61
 ˗ la trésorerie des collectivités et établissements publics territoriaux ; ˗ les immobilisations et les stocks à caractère militaire mis à la disposition de partenaires industriels et la double comptabilisation de certains matériels en stocks et en immobilisations ; ˗ le contrôle par l’État des biens immobiliers inscrits à l’actif de son bilan, la remise en état ou aux normes de certains d’entre eux et les modalités de leur évaluation à la clôture de l’exercice ; ˗ la comptabilisation des droits détenus par l’État sur certains fonds sans personnalité morale ; ˗ les contentieux fiscaux de série et les passifs non financiers résultant d’accords bien définis ; ˗ l’évaluation de certains passifs d’intervention et de plusieurs autres provisions pour risques et charges et engagements hors bilan.
 
 <!-- p. 73 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS 63
 
@@ -1167,7 +1102,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS 63
 
 <!-- p. 74 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \321. Ces vérifications ont été complétées par une analyse des données de comptabilité générale, conduite sur la totalité des comptes de gestion des postes comptables centralisateurs en collaboration avec le bureau « Contrôle de la qualité des comptes » de la direction générale des finances publiques. Cette analyse a consisté à identifier des écritures comptables présentant une nature particulière ou un montant significatif et à collecter ensuite des éléments probants permettant d’en justifier le bien-fondé.
 
@@ -1180,7 +1114,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS 63
 \324. Par ailleurs, les résultats de l’enquête qui avait été réalisée au cours de la phase intermédiaire sur la fiabilité des comptes des entités contrôlées par l’État ont été actualisés compte tenu des éléments probants obtenus pendant l’arrêté des comptes de l’État. Son champ a, en outre, été étendu à 66 entités supplémentaires, représentant une valeur de 9,6 Md€ à l’actif du bilan de l’État.
 
 <!-- p. 75 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS 65
 
@@ -1189,7 +1122,7 @@ LE COMPTE-RENDU DES VÉRIFICATIONS 65
 ˗ la norme n° 6 « Les immobilisations corporelles », s’agissant de la définition des catégories d’immobilisations et de l’évaluation de celles-ci à la date de clôture ; ˗ la norme n° 8 « Les stocks », compte tenu de la clarification de certaines de ses dispositions et des précisions apportées s’agissant des stocks à vocation militaire ; ˗ la norme n° 11 « Les dettes financières et les instruments financiers à terme », suite à la suppression de ses dispositions relatives à la comptabilité de gestion de l’Agence France Trésor ; ˗ la norme n° 18 « Les contrats concourant à la réalisation d’un service public », au titre de sa première application ; ˗ la norme n° 21 « Les quotas d’émissions de gaz à effet de serre », au titre de sa première application. 326. Au terme de ses vérifications sur la balance des comptes de l’exercice 2014 arrêtés provisoirement au 26 février 2015, 67 observations d’audit ont été formulées, soit 47 de moins que sur les comptes provisoires de l’exercice précédent.
 
 <!-- tableau id=p075-t484 pages=75 -->
-\327. L’incidence des 7 observations qui ont conduit à une modification satisfaisante des comptes est la suivante :
+- **Titre** : 327. L’incidence des 7 observations qui ont conduit à une modification satisfaisante des comptes est la suivante :
 
 | En Md€ | Incidence des corrections comptabilisées › Ajustement à la hausse | Incidence des corrections comptabilisées › Ajustement à la baisse | Incidence des corrections comptabilisées › Net |
 | --- | --- | --- | --- |
@@ -1204,7 +1137,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS 65
 
 <!-- p. 76 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \329. Par la suite, la Cour a disposé de trois jours francs pour examiner l’annexe des comptes de l’État de l’exercice 2014, obtenir les éléments justificatifs nécessaires et faire part, le cas échéant, de ses demandes de modification.
 
@@ -1221,7 +1153,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS 65
 \335. La Cour a examiné l’incidence sur les comptes de l’État de l’exercice 2014 des événements significatifs intervenus entre le 31 décembre 2014 et le 20 mai 2015, date d’approbation de l’acte de certification par la chambre du conseil.
 
 <!-- p. 77 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -1233,14 +1164,12 @@ Source : compte général de l’État
 
 <!-- p. 78 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le compte de résultat de 2014 : tableau des charges nettes (en M€)
 
 Source : compte général de l’État
 
 <!-- p. 79 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 69
 
@@ -1250,14 +1179,12 @@ Source : compte général de l’État
 
 <!-- p. 80 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le tableau des flux de trésorerie de 2014 (en M€)
 
 Source : compte général de l’État
 
 <!-- p. 81 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 71
 
@@ -1267,14 +1194,12 @@ Source : compte général de l’État
 
 <!-- p. 82 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le tableau de synthèse des principaux engagements hors bilan au 31 décembre 2014 (suite)
 
 Source : compte général de l’État
 
 <!-- p. 83 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 73
 
@@ -1282,7 +1207,6 @@ ANNEXES 73
 
 <!-- p. 84 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p084-t191 pages=84 -->
 | n° | Intitulé des réserves sur les comptes de 2006 | Intitulé des réserves sur les comptes de 2007 | Intitulé des réserves sur les comptes de 2008 | Intitulé des réserves sur les comptes de 2009 | Catégorie |
@@ -1300,12 +1224,11 @@ ANNEXES 73
 | › 11 | Les obligations fiscales | Les provisions pour risques | Les autres immobilisations financières de l’État | - |  |
 | 12 | Les passifs d’intervention | Autres inventaires d’actifs et de passifs | Les concessions de service public | - |  |
 | 13 | Les comptes des Pouvoirs publics | - | - | - |  |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 85 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2014 – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 75
 

@@ -20,7 +20,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1/6 -->
 
 # ANNEXE 2
 
@@ -36,7 +35,6 @@ Tous les résultats sont arrondis à une décimale (la plus proche) dans le corp
 
 <!-- p. 2 -->
 <!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
-<!-- pied-page: 2/6 -->
 
 # 1. Contexte et rappel des dispositifs
 
@@ -52,7 +50,6 @@ La CRE évalue par la présente délibération les charges de service public de 
 
 <!-- p. 3 -->
 <!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
-<!-- pied-page: 3/6 -->
 
 # 2. Charges liées aux boucliers tarifaires électricité et amortisseurs électricité
 
@@ -88,7 +85,6 @@ Le montant des charges constatées au titre du bouclier tarifaire électricité 
 
 <!-- p. 4 -->
 <!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
-<!-- pied-page: 4/6 -->
 
 ### Délibérations prises en 2024 sur les dispositifs de boucliers tarifaires 2022 et 2023 et d’amortisseurs 2023
 
@@ -132,7 +128,6 @@ Dans le cadre de cette délibération, les charges constatées au titre du monta
 
 <!-- p. 5 -->
 <!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
-<!-- pied-page: 5/6 -->
 
 ### Montant des charges
 
@@ -160,7 +155,6 @@ A noter par ailleurs que par application du décret 2023-880 du 15 septembre 202
 
 <!-- p. 6 -->
 <!-- entete-page: Délibération n°2024-216 – Annexe 2 5 décembre 2024 -->
-<!-- pied-page: 6/6 -->
 
 Sur cette base, la CRE a ensuite procédé aux retraitements complémentaires suivants, pour un total de 30,9 M€, concernant 27 fournisseurs, soit :
 

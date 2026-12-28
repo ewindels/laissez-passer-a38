@@ -148,10 +148,8 @@ La mission interministérielle Enseignement scolaire (MIES) est composée de six
 
 ###### Le tableau ci-dessous offre une vue synthétique des moyens alloués à la mission interministérielle Enseignement scolaire.
 
-###### Tableau n° 1 : Plafonds de crédits et d’emplois adoptés en LFI 2018
-
 <!-- tableau id=p009-t510 pages=9 -->
-Tableau n° 1 : Plafonds de crédits et d’emplois adoptés en LFI 2018
+- **Titre** : Tableau n° 1 : Plafonds de crédits et d’emplois adoptés en LFI 2018
 
 | en M€ | Crédits (CP) | % des CP | Dont titre 2 | % du titre 2 | T2/Total des crédits | Effectifs (en ETPT) | % du total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -163,9 +161,9 @@ Tableau n° 1 : Plafonds de crédits et d’emplois adoptés en LFI 2018
 | s/total ministère de l'éducation nationale | 70 109,94 | 98,0% | 65 493,44 | 98,6% | 93,4% | 1 021 721 | 98,5% |
 | 143-Enseignement technique agricole | 1 448,35 | 2,0% | 951,49 | 1,4% | 65,7% | 15 355 | 1,5% |
 | Total mission | 71 558,29 |  | 66 444,94 |  | 92,9% | 1 037 076 |  |
-<!-- /tableau -->
 
-Source : LFI 2018
+- **Source** : LFI 2018
+<!-- /tableau -->
 
 ###### Avec 71 558,29 M€ de crédits de paiement, la mission interministérielle enseignement scolaire est le premier poste de dépenses pour l’État1 en LFI 2018. Elle représente 21,9 % des crédits de paiement
 
@@ -189,10 +187,8 @@ Les six programmes de la mission financent essentiellement des dépenses de rém
 
 Le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique établit la liste des documents de programmation et de suivi budgétaire qui doivent être adressés par les ministères au CBCM et fixe le calendrier de transmission de ces documents. En 2018, on relève la transmission tardive des comptes rendus de gestion (délai dépassé de plus d’un mois).
 
-###### Tableau n° 2 : Transmission des documents de programmation et de suivi au CBCM du ministère de l’éducation nationale
-
 <!-- tableau id=p011-t408 pages=11 -->
-Tableau n° 2 :  Transmission des documents de programmation et de suivi au CBCM du ministère de l’éducation nationale
+- **Titre** : Tableau n° 2 :  Transmission des documents de programmation et de suivi au CBCM du ministère de l’éducation nationale
 
 |  | Date prévisionnelle de transmission au CBCM | Date d'envoi par le ministère |
 | --- | --- | --- |
@@ -201,9 +197,9 @@ Tableau n° 2 :  Transmission des documents de programmation et de suivi au CBCM
 | › Document prévisionnel de gestion des emplois et des crédits de personnels (DPEGCP) | 01/03/2018 | 09/03/2018 |
 | › Compte rendu de gestion | 15/05/2018 | 19/06/2018 |
 | › | 15/09/2018 | 22/10/2018 |
-<!-- /tableau -->
 
-Source : réponse du CBCM
+- **Source** : réponse du CBCM
+<!-- /tableau -->
 
 Le document de répartition initiale des crédits et des emplois a été visé par le CBCM le 5 janvier 2018 qui a noté le respect global de la procédure (respect des crédits votés en LFI, calcul de la réserve de précaution), a relevé avec satisfaction la baisse des crédits de titre 2 non répartis par rapport à l’exercice précédent (241 M€ contre 498,7 M€ en 2017) et a renvoyé à l’examen du DPGECP l’analyse approfondie de l’exécution prévisionnelle des crédits de titre 2.
 
@@ -263,10 +259,8 @@ Au 31 décembre 2018, les AENE se montent à 153,4 M€, soit une augmentation d
 
 #### 1.2.1 La réserve de précaution
 
-###### Tableau n° 3 : Mise en réserve de crédits pour 2018 (en M€)
-
 <!-- tableau id=p015-t254 pages=15 -->
-Tableau n° 3 : Mise en réserve de crédits pour 2018 (en M€)
+- **Titre** : Tableau n° 3 : Mise en réserve de crédits pour 2018 (en M€)
 
 | AE Programme | + | Titre 2 › Crédits | Titre 2 › Réserve initiale (a) | Titre 2 › Surgels (b) | Titre 2 › Dégels ( c ) | Titre 2 › Annulations de crédits gelés (d) | Titre 2 › Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) | Autres titres › Crédits | Autres titres › Réserve initiale (a) | Autres titres › Surgels (b) | Autres titres › Dégels ( c ) | Autres titres › Annulations de crédits gelés (d) | Autres titres › Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -289,7 +283,7 @@ Tableau n° 3 : Mise en réserve de crédits pour 2018 (en M€)
 | n°143 | Enseignement technique agricole | 951,49 | 4,8 | - | - | 2,1 | 2,7 | 496,85 | 13,8 | - | 9,1 | 4,7 | - |
 | Total mission |  | 66 444,94 | 332,2 | - | 327,5 | 2,1 | 2,7 | 5 113,35 | 88,0 | 5,1 | 37,1 | 56,0 | - |
 
-Source : MENJ et MAA
+- **Source** : MENJ et MAA
 <!-- /tableau -->
 
 ##### 1.2.1.1 La réserve de précaution sur les programmes relevant du ministère de l’éducation nationale
@@ -378,10 +372,8 @@ Sept décrets de transfert ont été pris en cours de gestion pour un solde posi
 
 #### 1.2.3 Globalisation et fongibilité asymétrique
 
-###### Tableau n° 4 : Mouvements de fongibilité asymétrique
-
 <!-- tableau id=p021-t222 pages=21 -->
-Tableau n° 4 : Mouvements de fongibilité asymétrique
+- **Titre** : Tableau n° 4 : Mouvements de fongibilité asymétrique
 
 | Programme | + | Montant en € | Motif |
 | --- | --- | --- | --- |
@@ -403,7 +395,7 @@ Tableau n° 4 : Mouvements de fongibilité asymétrique
 | + |  | 19 150 000 |  |
 | Total mission |  | 26 974 262 |  |
 
-Source : MENJ et MAA
+- **Source** : MENJ et MAA
 <!-- /tableau -->
 
 Au regard du montant total des crédits de la mission Enseignement scolaire, les mouvements de fongibilité asymétrique (26,97 M€) sont peu significatifs. Ces mouvements constituent des mesures de fongibilité technique : elles correspondent à des dépenses budgétées en titre 2 et exécutées sur d’autres titres.
@@ -428,10 +420,8 @@ Pour le programme rattaché au ministère de l’agriculture et de l’alimentat
 
 #### 1.3.1 La dépense totale
 
-###### Tableau n° 5 : Exécution budgétaire en AE/CP
-
 <!-- tableau id=p023-t280 pages=23 -->
-Tableau n° 5 : Exécution budgétaire en AE/CP
+- **Titre** : Tableau n° 5 : Exécution budgétaire en AE/CP
 
 | Programmes | + | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
@@ -458,19 +448,17 @@ Tableau n° 5 : Exécution budgétaire en AE/CP
 | Mission " Enseignement scolaire " |  | 71 558,29 | 71 874,30 | 71 661,10 |
 | (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits |  |  |  |  |
 | (b) Dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements |  |  |  |  |
-<!-- /tableau -->
 
-Source : LFI 2018, Chorus
+- **Source** : LFI 2018, Chorus
+<!-- /tableau -->
 
 Au cours de la gestion 2018, les AE ont été abondés de 360,8 M€ et les CP de 316 M€, soit une hausse 0,5 % des crédits disponibles (l’augmentation était plus marquée en 2017 : 0,8 %). Les crédits ouverts en loi de finance rectificative pour un montant total de 205,4 M€ constituent l’essentiel de cette hausse. Les crédits ouverts ont été consommés dans leur quasi-totalité : 99,5 % des AE et 99,7 % des CP.
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Évolution des dépenses en AE/CP
-
 <!-- tableau id=p024-t220 pages=24 -->
-Tableau n° 6 : Évolution des dépenses en AE/CP
+- **Titre** : Tableau n° 6 : Évolution des dépenses en AE/CP
 
 | Programmes | + | Autorisations d'engagement (AE) en M€ › LFI 2017 | Autorisations d'engagement (AE) en M€ › LFI 2018 | Autorisations d'engagement (AE) en M€ › Evolution | Autorisations d'engagement (AE) en M€ › Exécution 2017 | Autorisations d'engagement (AE) en M€ › Exécution 2018 | Autorisations d'engagement (AE) en M€ › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -493,7 +481,7 @@ Tableau n° 6 : Évolution des dépenses en AE/CP
 | › 143 | Enseignement agricole | 1 417,67 | 1 448,35 | 2,2% | 1 396,40 | 1 429,68 | 2,4% |
 | Total mission |  | 70 011,76 | 71 558,29 | 2,2% | 70 328,78 | 71 661,10 | 1,9% |
 
-Sources : LFI, RAP 2017, Infocentre Chorus
+- **Source** : LFI, RAP 2017, Infocentre Chorus
 <!-- /tableau -->
 
 En 2018 et à périmètre constant, les crédits de la mission ont progressé de 2,2 % par rapport aux crédits votés en LFI 2017. Cette augmentation est légèrement inférieure à la progression annuelle moyenne constatée lors de la mandature 2012-2017 (2,4 %), période caractérisée par l’objectif de création de 54 000 emplois pour le MENJ et 1 000 emplois pour le MAA.
@@ -514,10 +502,8 @@ Le plafond d’emplois de la mission Enseignement scolaire pour 2018 adopté en 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Plafond d’emplois 2018 par programme, en ETPT
-
 <!-- tableau id=p026-t220 pages=26 -->
-Tableau n° 7 : Plafond d’emplois 2018 par programme, en ETPT
+- **Titre** : Tableau n° 7 : Plafond d’emplois 2018 par programme, en ETPT
 
 |  | 140 1er degré public | 141 2nd degré public | 230 Vie de l'élève | 139 Enseigne-ment privé | 214 Soutien | S/Total MEN | 143 Enseigne-ment agricole | Total MIES |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,9 +521,9 @@ Tableau n° 7 : Plafond d’emplois 2018 par programme, en ETPT
 | Ecart hors corrections techniques | 3 693 | 2 097 | 1 201 | 667 | 80 | 7 738 | 81 | 7 819 |
 | Evolution plafond LFI 2017 et LFI 2018 hors corrections techniques | 1,10% | 0,45% | 2,50% | 0,50% | 0,29% | 0,77% | 0,53% | 0,76% |
 | Poids relatif hors corrections techniques | 47,23% | 26,82% | 15,36% | 8,53% | 1,02% | 98,96% | 1,04% | 100,00% |
-<!-- /tableau -->
 
-Sources : PAP 2018
+- **Source** : PAP 2018
+<!-- /tableau -->
 
 Les corrections techniques représentent 45 % de cette augmentation (6 404 ETPT). Elles correspondent pour l’essentiel à une mesure de périmètre correspondant à l’engagement pris devant le CNH (Conseil national du handicap) de basculer les AESH créés par transformation de contrats aidés sous plafond d’emplois en Titre 2 (6 400 ETPT).
 
@@ -550,10 +536,8 @@ Une fois neutralisées les mesures techniques, la progression du plafond d’emp
 
 ###### Le plafond d’emploi a été pour la première fois abaissé en fin d’exercice. En effet, on observait depuis plusieurs années une sous-consommation.
 
-###### Tableau n° 8 : Évolution du plafond d’emplois depuis 2012
-
 <!-- tableau id=p027-t255 pages=27 -->
-Tableau n° 8 : Évolution du plafond d’emplois depuis 2012
+- **Titre** : Tableau n° 8 : Évolution du plafond d’emplois depuis 2012
 
 | en ETPT | 2012 | 2017 | Δ 2017/2012 en ETPT | Δ 2017/2012 en % | 2018 | Δ 2018/2017 en ETPT | Δ 2018/2017 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -565,9 +549,9 @@ Tableau n° 8 : Évolution du plafond d’emplois depuis 2012
 | Δ en % |  | 1,65% |  |  | 1,37% |  |  |
 | Ecart plafond LFI / Exécution | -9 179 | -16 814 | -7 635 | 83,18% | -17 226 | -412 | 2,45% |
 | Δ en ETPT |  | -4 112 |  |  | -412 |  |  |
-<!-- /tableau -->
 
-Sources : NEB MIES 2012 à 2017 et MENJ / MAA pour 2018
+- **Source** : NEB MIES 2012 à 2017 et MENJ / MAA pour 2018
+<!-- /tableau -->
 
 ###### Graphique n° 4 : Évolution du plafond d’emplois voté / exécuté depuis 2012
 
@@ -587,10 +571,8 @@ En 2018, l’exécution est de nouveau marquée par une sous-réalisation du pla
 <!-- p. 29 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 29 -->
 
-###### Tableau n° 9 : Consommation du plafond d’emplois 2017 et 2018
-
 <!-- tableau id=p029-t205 pages=29 -->
-Tableau n° 9 : Consommation du plafond d’emplois 2017 et 2018
+- **Titre** : Tableau n° 9 : Consommation du plafond d’emplois 2017 et 2018
 
 | Programmes | 2017 › LFI 2017 | 2017 › Réalisation | LFI 2018 | Mvts en gestion | 2018 › LFR Total | Réalisation | Ecart à la LFI | Δ2017-2018 › Prévision | Δ2017-2018 › Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -659,7 +641,7 @@ Concernant le programme 141, la bonne réalisation du schéma est largement due 
 Schéma d'emplois de la mission, toutes catégories de personnels Les enseignants Les enseignants stagiaires Personnels non enseignants
 
 <!-- tableau id=p032-t240 pages=32 -->
-(en ETP) (en ETP) (en ETP) (en ETP)
+- **Titre** : (en ETP) (en ETP) (en ETP) (en ETP)
 
 |  |
 | --- |
@@ -718,7 +700,7 @@ prévu
 prévu
 
 <!-- tableau id=p032-t257 pages=32 -->
-prévu
+- **Titre** : prévu
 
 |  |  |
 | --- | --- |
@@ -775,10 +757,8 @@ En 2018, les crédits votés en loi de finances initiale sur le titre 2 ont ét�
 
 Après prise en compte de l’ensemble des mouvements intervenus en cours d’année, y compris les crédits nouveaux de la LFR 2018, le niveau d’exécution des crédits de T2 est très proche de 100% (99,86 %, soit 66,53 Md€ sur 66,66 Md€).
 
-###### Tableau n° 11 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
-
 <!-- tableau id=p033-t403 pages=33 -->
-Tableau n° 11 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
+- **Titre** : Tableau n° 11 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
 
 | en M€ | P 140 | P 141 | P 230 | P 139 | P 214 | S / to ta l m inis tè re de l'é duc a tio n na tio na le | P 143 T | o ta l m is s io n |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,35 +774,31 @@ Tableau n° 11 : Prévision LFI et consommation des crédits T2, CAS et hors CAS
 | Taux d'exécutio n T2 | 99,84% | 99,97% | 99,85% | 99,96% | 97,92% | 9 9 ,8 7 % | 98,79% | 9 9 ,8 6 % |
 | Taux d'exécutio n CA S | 99,60% | 100,02% | 100,16% | 96,97% | 92,75% | 9 9 ,6 8 % | 98,68% | 9 9 ,6 7 % |
 | Taux d'exécutio n T2 ho rs CA | S 99,98% | 99,95% | 99,76% | 99,98% | 99,99% | 9 9 ,9 6 % | 98,83% | 9 9 ,9 4 % |
-<!-- /tableau -->
 
-Sources : Cour des comptes, d’après MENJ et MAA
+- **Source** : Cour des comptes, d’après MENJ et MAA
+<!-- /tableau -->
 
 Entre les exercices 2017 et 2018, la masse salariale a progressé de 2,1 % (1,36 Md€), contre +4,3 % (+2,67 Md€) en 2017. Après l’évolution encore très soutenue enregistrée en 2017 sous l’effet de l’ensemble des mesures adoptées pendant la précédente législature (programme de création d’emplois, revalorisations des carrières avec le PPCR et catégorielles avec notamment l’amélioration du régime indemnitaire en éducation prioritaire), l’année 2018 est caractérisée par un très net ralentissement du rythme de cette progression, qui a été divisé par deux.
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 12 : Évolution des crédits T2 de la mission entre 2016 et 2018
-
 <!-- tableau id=p034-t233 pages=34 -->
-Tableau n° 12 : Évolution des crédits T2 de la mission entre 2016 et 2018
+- **Titre** : Tableau n° 12 : Évolution des crédits T2 de la mission entre 2016 et 2018
 
 | en Md€ | 2016 | 2017 | Δ en Mds € | Δ en % | 2018 | Δ en Mds € | Δ en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | 62,50 | 65,17 | 2,67 | 4,3% | 66,53 | 1,36 | 2,1% |
 | dont hors CAS pensions | 43,42 | 45,36 | 1,94 | 4,5% | 46,54 | 1,18 | 2,6% |
 | dont CAS pensions | 19,08 | 19,81 | 0,73 | 3,8% | 19,99 | 0,19 | 0,9% |
-<!-- /tableau -->
 
-Sources : NEB 2016, MENJ et MAA
+- **Source** : NEB 2016, MENJ et MAA
+<!-- /tableau -->
 
 L’évolution de la masse salariale reste très supérieure à celle des emplois consommés, qui n’ont progressé que de 1,4 %. Ce différentiel est plus ou moins marqué selon les programmes : les programmes 139, 140 et 141 voient la masse salariale progresser à un rythme de trois à six fois supérieur à celui des emplois.
 
-###### Tableau n° 13 : Évolution des emplois et de la masse salariale entre 2017 et 2018
-
 <!-- tableau id=p034-t436 pages=34 -->
-Tableau n° 13 : Évolution des emplois et de la masse salariale entre 2017 et 2018
+- **Titre** : Tableau n° 13 : Évolution des emplois et de la masse salariale entre 2017 et 2018
 
 | Programmes | Emplois en ETPT › 2017 | Emplois en ETPT › 2018 | Emplois en ETPT › Δ en ETPT | Emplois en ETPT › Δ en % | Masse salariale (Crédits T2 hors CAS Pensions) › 2017 2018 Δ en M€ Δ en % | Masse salariale (Crédits T2 hors CAS Pensions) › 2017 2018 Δ en M€ Δ en % | Masse salariale (Crédits T2 hors CAS Pensions) › 2017 2018 Δ en M€ Δ en % | Masse salariale (Crédits T2 hors CAS Pensions) › 2017 2018 Δ en M€ Δ en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -835,7 +811,7 @@ Tableau n° 13 : Évolution des emplois et de la masse salariale entre 2017 et 2
 | P 143 | 15 352 | 15 414 | 62 | 0,4% | 682,1 | 681,5 | -0,5 | -0,1% |
 | Total mission | 1 006 039 | 1 019 850 | 13 811 | 1,4% | 45 361,6 | 46 526,3 | 1 164,7 | 2,6% |
 
-Sources : NEB 2017, MENJ et MAA
+- **Source** : NEB 2017, MENJ et MAA
 <!-- /tableau -->
 
 ###### Comme entre 2012 et 2017, la masse salariale de la mission a progressé plus vite que le nombre d’emplois en 2018. Ce différentiel signale une augmentation du niveau de rémunération de l’emploi moyen.
@@ -893,10 +869,8 @@ L’écart observé entre la prévision et l’exécution 2018 s’explique éga
 
 En 2018, les dépenses d’intervention se sont élevées à 4 292 M€, dont 3 794,8 M€ pour les dépenses relevant du MENJ, en baisse de 1,9 % par rapport à 2017, et 497,2 M€ pour les dépenses relevant du MAA, en progression de 3 % par rapport à 2017. Au total, les dépenses d’intervention de la mission Enseignement scolaire sont en baisse de 58,4 M€ par rapport à 2017, soit une diminution de 1,3 %. Elles s’établissent par ailleurs à 70,1 M€ au-delà de l’autorisation donnée en LFI.
 
-###### Tableau n° 15 : Dépenses d’intervention
-
 <!-- tableau id=p037-t478 pages=37 -->
-Tableau n° 15 : Dépenses d’intervention
+- **Titre** : Tableau n° 15 : Dépenses d’intervention
 
 | LFI 2017 | Exec. 2017 | LFI 2018 | Exec. 2018 |
 | --- | --- | --- | --- |
@@ -920,18 +894,16 @@ Les crédits dédiés aux constructions scolaires du second degré à Mayotte et
 
 Les crédits exécutés en 2018, inférieurs aux crédits ouverts en LFI, s’élèvent à 94,6 M€ en AE et 85 M€ en CP. Les principaux postes de dépenses d’investissement concernent les grands projets informatiques et les systèmes d’information (43,5 M€ en AE et 37,1 M€ en CP), les constructions scolaires outre-mer (30,5 M€ en AE et 31,8 M€ en CP) et l’immobilier administratif (15,1 M€ en AE et 11,2 M€ en CP).
 
-###### Tableau n° 16 : Dépenses d’investissement
-
 <!-- tableau id=p038-t435 pages=38 -->
-Tableau n° 16 : Dépenses d’investissement
+- **Titre** : Tableau n° 16 : Dépenses d’investissement
 
 | En M€ | LFI 2017 | Exécution 2017 | LFI 2017 format 2018 | Exécution 2017 format 2018 | LFI 2018 | c. 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 24,03 | -54,6* | 24,03 | -54,62 | 129,61 | 94,65 |
 | CP | 33,89 | 98,75 | 33,89 | 98,79 | 98,30 | 85,05 |
-<!-- /tableau -->
 
-Source : réponse du MENJ (*): Opérations de réimputation de comptes d’immobilisation en cours en comptes de charges ayant conduit à réaffecter des AE engagées au titre d’années antérieures à hauteur de 127,5 M€ depuis le titre 5 vers le titre 3 dans le cadre du programme VISALTO (rectorat de Paris)
+- **Source** : réponse du MENJ (*): Opérations de réimputation de comptes d’immobilisation en cours en comptes de charges ayant conduit à réaffecter des AE engagées au titre d’années antérieures à hauteur de 127,5 M€ depuis le titre 5 vers le titre 3 dans le cadre du programme VISALTO (rectorat de Paris)
+<!-- /tableau -->
 
 ###### La sous-consommation des crédits s’explique par le retard pris dans certaines opérations immobilières (bâtiments administratifs dans les services déconcentrés et constructions scolaires outre-mer).
 
@@ -955,10 +927,8 @@ L’exécution budgétaire 2018, avec un montant de 161,52 M€ se situe au-del�
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
-###### Tableau n° 17 : LPFP et exécution des crédits pour la MIES
-
 <!-- tableau id=p040-t268 pages=40 -->
-Tableau n° 17 : LPFP et exécution des crédits pour la MIES
+- **Titre** : Tableau n° 17 : LPFP et exécution des crédits pour la MIES
 
 | 2014* | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -1025,10 +995,8 @@ Les effectifs réellement alloués au programme vont bien au-delà des seuls 54 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 18 : Répartition des crédits, emplois et dépenses de personnel par action
-
 <!-- tableau id=p042-t223 pages=42 -->
-Tableau n° 18 : Répartition des crédits, emplois et dépenses de personnel par action
+- **Titre** : Tableau n° 18 : Répartition des crédits, emplois et dépenses de personnel par action
 
 |  | Crédits › LFI | Crédits › consommés | Personnel › sous plafond (ETPT) › LFI | Personnel › sous plafond (ETPT) › réalisés | Personnel › sous plafond (ETPT) › crédits consommés | Personnel › hors plafond › ETPT › LFI | Personnel › hors plafond › ETPT › réalisés | Personnel › hors plafond › Contrats › LFI | Personnel › hors plafond › Contrats › réalisés | Personnel › hors plafond › crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1041,7 +1009,7 @@ Tableau n° 18 : Répartition des crédits, emplois et dépenses de personnel pa
 | Total | 5 413,2 | 5 418,01 | 55 598 | 54 759 | 2 525,1 | 57 652 | 54 699 | 70 000 | 56 568 | 1 823,6 |
 | 1La différence provient de dépenses non ventilées à hauteur 189,9 K€ en T2 |  |  |  |  |  |  |  |  |  |  |
 
-Source : Cour des comptes d’après MEN
+- **Source** : Cour des comptes d’après MEN
 <!-- /tableau -->
 
 2La durée hebdomadaire de la mission de Service civique représente entre 24 heures et 48 heures, réparties au maximum sur six jours. 3Dans le cadre d’un parcours emploi compétences (PEC), le salarié est recruté par l’Éducation nationale pour une durée hebdomadaire de 20 heures.
@@ -1059,10 +1027,8 @@ En revanche, une relative stabilité caractérise les crédits hors titre 2 du p
 
 ###### 6,08 M€ en AE et 5,77 M€ en CP. Le taux de consommation est donc supérieur à 99,8 % tant en AE qu’en CP.
 
-###### Tableau n° 19 : Présentation des crédits par titre
-
 <!-- tableau id=p043-t233 pages=43 -->
-Tableau n° 19 : Présentation des crédits par titre
+- **Titre** : Tableau n° 19 : Présentation des crédits par titre
 
 |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1130,10 +1096,8 @@ Le plafond d’emplois du programme 230 pour 2018 adopté en loi de finances ini
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 20 : Répartition du plafond d’emplois par action (ETPT)
-
 <!-- tableau id=p046-t210 pages=46 -->
-Tableau n° 20 : Répartition du plafond d’emplois par action (ETPT)
+- **Titre** : Tableau n° 20 : Répartition du plafond d’emplois par action (ETPT)
 
 |  |  | 01 - Vie scolaire et éducation à la responsabilité | 02 - Santé scolaire | 03 - Inclusion scolaire des élèves en situation de handicap | 04 - Action sociale | 05 – Politique de l’internat et établissements à la charge de l’État | Total ETPT | Transferts de gestion | ETP au 31/12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1166,10 +1130,8 @@ Le schéma d'emplois du programme 230 « Vie de l'élève » reste stable en 201
 <!-- p. 47 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 47 -->
 
-###### Tableau n° 21 : Évolution des AESH en CDD et en CDI entre 2017 et 2018
-
 <!-- tableau id=p047-t206 pages=47 -->
-Tableau n° 21 : Évolution des AESH en CDD et en CDI entre 2017 et 2018
+- **Titre** : Tableau n° 21 : Évolution des AESH en CDD et en CDI entre 2017 et 2018
 
 |  | en ETPT › 2017 | en ETPT › 2018 | en ETPT › Évolution 2017/2018 | en ETP au 31 décembre › 2017 | en ETP au 31 décembre › 2018 | en ETP au 31 décembre › Évolution 2017/2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1182,10 +1144,8 @@ Tableau n° 21 : Évolution des AESH en CDD et en CDI entre 2017 et 2018
 
 Pour le ministère, le plafond d’emplois inscrit au projet de loi de finances pour 2018 fixé à 29 009 ETPT pour l’action 3 « inclusion scolaire des élèves en situation de handicap » n’est pas réparti a priori entre AESH en CDD et CDI compte tenu des incertitudes sur le rythme de CDIsation, à la fois des contrats déjà rémunérés sur le titre 2 (AESH-i) et de ceux rémunérés sur le HT2 (AESH-co et AESH-m).
 
-###### Tableau n° 22 : Évolution des emplois et dépenses de personnel
-
 <!-- tableau id=p047-t446 pages=47 -->
-Tableau n° 22 : Évolution des emplois et dépenses de personnel
+- **Titre** : Tableau n° 22 : Évolution des emplois et dépenses de personnel
 
 |  |  | Enseignants stagiaires | Personnels d’accompagnement et de suivi des élèves et étudiants | Personnels administratif, technique et de service | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1214,10 +1174,8 @@ Les crédits de titre 2 ouverts en LFI 2018 se sont élevés à 2 502,8 M€, en
 
 Le programme 230 se caractérise par un nombre de personnels rémunérés ne relevant ni du plafond d’emplois du ministère, ni du plafond d’emplois des opérateurs supérieur à celui des agents rémunérés par le titre 2, ce qui ne facilite pas la compréhension des actions du programme.
 
-###### Tableau n° 23 : Répartition Hors titre 2 par action en 2018
-
 <!-- tableau id=p048-t491 pages=48 -->
-Tableau n° 23 : Répartition Hors titre 2 par action en 2018
+- **Titre** : Tableau n° 23 : Répartition Hors titre 2 par action en 2018
 
 | Numéro et intitulé de l’action |  | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1279,10 +1237,8 @@ Dans un contexte de forte croissance des effectifs d’élèves en situation de 
 <!-- p. 51 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 51 -->
 
-###### Tableau n° 24 : Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap (indicateur 2.3)
-
 <!-- tableau id=p051-t218 pages=51 -->
-Tableau n° 24 :  Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap (indicateur 2.3)
+- **Titre** : Tableau n° 24 :  Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap (indicateur 2.3)
 
 |  | 2014 réalisation | 2015 Réalisation | 2016 réalisation | 2017 réalisation | 2018 réalisation | 2020 cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1332,10 +1288,8 @@ Le projet annuel de performance ne comporte qu’un seul indicateur se rapportan
 
 e année, à l’effectif total des élèves dont l’âge se situe entre 5 et 6 ans, d’une part, dans les écoles appartenant à un réseau d’éducation prioritaire renforcé (REP+) – premier sous-indicateur -, d’autre part, dans les écoles appartenant à un réseau d’éducation prioritaire (REP) – second sous-indicateur -. Il ne prend pas en compte les élèves ayant seulement bénéficié à cet âge d’une visite de dépistage par un infirmier, à la différence de l’indicateur « bilan de santé » présenté jusqu’au PAP 2017 : les valeurs de réalisation du nouvel indicateur sont dès lors inférieures à celles de l'indicateur « bilan de santé », retracées dans les RAP (la dernière valeur de réalisation, indiquée dans le RAP 2017 était de 71,7 % pour tous les élèves et 78,8 % pour les élèves de REP + en 2015).
 
-###### Tableau n° 25 : Proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur sixième année
-
 <!-- tableau id=p053-t419 pages=53 -->
-Tableau n° 25 : Proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur sixième année
+- **Titre** : Tableau n° 25 : Proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur sixième année
 
 |  | 2015 réalisation | 2016 réalisation | 2017 réalisation | 2018 prévision PAP | 2018 prévision actualisée | 2020 cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1430,10 +1384,8 @@ Instauré par l'article 67 de la loi du 8 juillet 2013 d’orientation et de pro
 
 Selon les chiffres communiqués par le ministère de l'éducation nationale, à la rentrée 2017, 41 % des communes correspondant à 36 % des élèves avaient fait le choix d'un retour à la semaine de quatre jours. À la rentrée 2018, seuls 15 % des communes représentant 20 % des élèves n’avaient pas formulé une telle option.
 
-###### Tableau n° 26 : Évolution du fonds de soutien au développement des activités périscolaires
-
 <!-- tableau id=p058-t506 pages=58 -->
-Tableau n° 26 : Évolution du fonds de soutien au développement des activités périscolaires
+- **Titre** : Tableau n° 26 : Évolution du fonds de soutien au développement des activités périscolaires
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2018/2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1469,10 +1421,8 @@ Les dépenses fiscales contribuant aux programmes de la MIES de manière princip
 
 Le montant des dépenses fiscales pour 2018 est de 165 M€ pour les dépenses à titre principal, correspondant à la réduction d’impôt pour frais de scolarité dans l’enseignement secondaire, en baisse de 3 % depuis 2017 (170 M€). Le montant des dépenses à titre subsidiaire en 2018 est de 1760 M€, en hausse de 2,7 % depuis 2017 (1713 M€).
 
-###### Tableau n° 27 : Dépenses fiscales en 2017 et 2018
-
 <!-- tableau id=p061-t434 pages=61 -->
-Tableau n° 27 :  Dépenses fiscales en 2017 et 2018
+- **Titre** : Tableau n° 27 :  Dépenses fiscales en 2017 et 2018
 
 | en M€ › N° dispositif | en M€ › Programme 141 | Dépenses fiscales contribuant au programme de manière principale › Réalisation 2016 | Dépenses fiscales contribuant au programme de manière principale › Réalisation 2017 | Dépenses fiscales contribuant au programme de manière principale › Prévision 2018 | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation 2016 | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation 2017 | Dépenses fiscales contribuant au programme de manière subsidiaire › Prévision 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1623,10 +1573,8 @@ Bien que la mobilisation des crédits des PIA créés en 2010 et 2014 soit confo
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-###### Tableau n° 28 : Évolution des dépenses par titre depuis 2012
-
 <!-- tableau id=p070-t211 pages=70 -->
-Tableau n° 28 : Évolution des dépenses par titre depuis 2012
+- **Titre** : Tableau n° 28 : Évolution des dépenses par titre depuis 2012
 
 | Titre | 2012 › CP | 2013 › CP | 2014 › CP | 2015 › CP | 2016 › CP | 2017 › CP | 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1642,10 +1590,8 @@ Tableau n° 28 : Évolution des dépenses par titre depuis 2012
 
 Cette progression est caractérisée par deux phénomène marquant : elle a beaucoup plus profité aux programmes qui financent le secteur public que le secteur privé sous contrat (11,4 et 20,1 contre 7%), et elle s’est faite davantage au profit du premier degré, dont le rythme de progression des crédits a été deux fois plus soutenu pendant la période.
 
-###### Tableau n° 29 : Évolution des dépenses par programme depuis 2012
-
 <!-- tableau id=p070-t407 pages=70 -->
-Tableau n° 29 : Évolution des dépenses par programme depuis 2012
+- **Titre** : Tableau n° 29 : Évolution des dépenses par programme depuis 2012
 
 | Programme | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2012 ‐2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1796,10 +1742,8 @@ Dans un cadre d’évaluation renouvelée, les établissements et les académies
 <!-- p. 79 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 79 -->
 
-#### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p079-t249 pages=79 -->
-Annexe n° 1 :  Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : Annexe n° 1 :  Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 | Titre de la publication | Date de la publication |
 | --- | --- |
@@ -1821,10 +1765,8 @@ Annexe n° 1 :  Liste des publications récentes de la Cour des comptes en lien 
 
 80
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p080-t219 pages=80 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1836,10 +1778,8 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 
 81
 
-###### MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE
-
 <!-- tableau id=p081-t176 pages=81 -->
-MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE
+- **Titre** : MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE
 
 |  |  | recruter et de gérer « au plus près des besoins » les personnels dédiés à des fonctions d’encadrement et de surveillance des élèves, à l’accompagnement pédagogique et à l’aide à l’utilisation des technologies de l'information et de la communication pour l'enseignement (TICE) ». Ce dispositif mis en œuvre dans la gestion des AED demeure également appliqué aux AESH recrutés en CDD. Les ministères indiquent que seule la rémunération des AESH recrutés en CDI est transférée sur le titre 2. |  |
 | --- | --- | --- | --- |
@@ -1863,10 +1803,8 @@ MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE
 
 83
 
-###### MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE
-
 <!-- tableau id=p083-t176 pages=83 -->
-MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE
+- **Titre** : MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE
 
 |  |  | service rendu, conduisant à un pilotage vers le moins disant et non vers le meilleur arbitrage qualité/prix. De plus, le principal élément des coûts est le ratio d'encadrement des élèves, une fois fixée la rémunération du personnel. Enfin, les coûts approchés par la moyenne, comme ce sera inévitablement le cas, ne peuvent rendre compte de la diversité des situations et des impératifs du pilotage, qui doit se faire à partir de prix marginaux pour le service rendu. |  |
 | --- | --- | --- | --- |
@@ -1878,10 +1816,9 @@ MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
-#### Annexe n° 3 : Les décrets de transfert et de virement
-
-<!-- tableau id=p084-t219 pages=84 unite="(en euros)" -->
-Annexe n° 3 :  Les décrets de transfert et de virement
+<!-- tableau id=p084-t219 pages=84 -->
+- **Titre** : Annexe n° 3 :  Les décrets de transfert et de virement
+- **Unité** : (en euros)
 
 | Référence du décret › Décret n° 2018- | Nature | Motif transfert à destination du programme 302 Facilitation et sécurisation des échanges de la | Programme | T2 | HT2 |
 | --- | --- | --- | --- | --- | --- |
@@ -1917,7 +1854,7 @@ Annexe n° 3 :  Les décrets de transfert et de virement
 ###### Tableau n° 30 : Évolution des dépenses fiscales depuis 2008
 
 <!-- tableau id=p085-t270 pages=85 -->
-en M€
+- **Titre** : en M€
 
 | Nom du dispositif | Programme | Mode de contribution au programme | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 | Réalisation 2017 | Prévision 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1936,10 +1873,8 @@ en M€
 
 #### Annexe n° 5 : Dépenses hors titre 2
 
-###### Tableau n° 31 : Les dépenses de fonctionnement
-
 <!-- tableau id=p086-t281 pages=86 -->
-Tableau n° 31 : Les dépenses de fonctionnement
+- **Titre** : Tableau n° 31 : Les dépenses de fonctionnement
 
 | En M€ | LFI 2017 | Exéc. 2017 | LFI 2017 format 2018 | Exéc. 2017 format 2018 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2018,10 +1953,8 @@ FDC 1-2-00387 (HT2) au titre du financement de projets innovants destinés à si
 
 #### Annexe n° 8 : Les opérateurs
 
-###### Tableau n° 32 : Le financement des opérateurs
-
 <!-- tableau id=p091-t222 pages=91 -->
-Tableau n° 32 : Le financement des opérateurs
+- **Titre** : Tableau n° 32 : Le financement des opérateurs
 
 | En M€ | LFI 2017 | Exéc. 2017 | LFI 2017 format 2018 | Exéc. 2017 format 2018 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2041,10 +1974,8 @@ Tableau n° 32 : Le financement des opérateurs
 
 ###### Source : MENJ
 
-###### Tableau n° 33 : Crédits des opérateurs en LFI et en exécution
-
 <!-- tableau id=p091-t435 pages=91 -->
-Tableau n° 33 : Crédits des opérateurs en LFI et en exécution
+- **Titre** : Tableau n° 33 : Crédits des opérateurs en LFI et en exécution
 
 | Tous opérateurs de la mission | LFI 2017 | Exéc. 2017 | LFI 2017 format 2018 | Exéc. 2017 format 2018 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2062,10 +1993,8 @@ Tableau n° 33 : Crédits des opérateurs en LFI et en exécution
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
 
-###### Tableau n° 34 : Emplois des opérateurs sous plafond
-
 <!-- tableau id=p092-t221 pages=92 -->
-Tableau n° 34 : Emplois des opérateurs sous plafond
+- **Titre** : Tableau n° 34 : Emplois des opérateurs sous plafond
 
 | Tous opérateurs de la mission | LFI 2017 | Exéc. 2017 | LFI 2017 format 2018 | Exéc. 2017 format 2018 | LFI 2018 | Correctio n LFR 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2079,10 +2008,8 @@ Tableau n° 34 : Emplois des opérateurs sous plafond
 
 ###### Source : MENJ
 
-###### Tableau n° 35 : Évolution de l’emploi des opérateurs depuis 2016
-
 <!-- tableau id=p092-t398 pages=92 -->
-Tableau n° 35 : Évolution de l’emploi des opérateurs depuis 2016
+- **Titre** : Tableau n° 35 : Évolution de l’emploi des opérateurs depuis 2016
 
 |  |  | RAP 2016 | RAP 2017 | 2018 | écart 2018-2016 | variation % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2101,10 +2028,8 @@ Tableau n° 35 : Évolution de l’emploi des opérateurs depuis 2016
 
 #### Annexe n° 9 : Présentations stratégiques des PAP 2019 et 2018
 
-###### Tableau n° 36 : Objectifs et indicateurs représentatifs de la mission dans le PAP 2019
-
 <!-- tableau id=p093-t290 pages=93 -->
-Tableau n° 36 : Objectifs et indicateurs représentatifs de la mission dans le PAP 2019
+- **Titre** : Tableau n° 36 : Objectifs et indicateurs représentatifs de la mission dans le PAP 2019
 
 | Objectif › Objectif MEC.1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun jusqu'en fin de 3ème | Indicateurs dits « représentatifs » de la mission › Proportion d’élèves maîtrisant, à chaque fin de cycle d'enseignement, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (champ enseignement public) › Proportion d’élèves maîtrisant, à chaque fin de cycle d'enseignement, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (champ enseignement privé) | Référence (PAP 2019) › MEC.1.1 Indicateur de mission › MEC.1.2 Indicateur de mission | Réalisation 2017 › Langue française CE2 :79,1 Langue française 6e : NR* Langue française 3e : NR Langages mathématiques…CE2 : 77,3 Langages mathématiques…6e : NR Langages mathématiques…3e : NR › Langue française CE2 : 87,2(+/-2,4) Langue française 6e : NR* Langue française 3e : NR Langages mathématiques…CE2 : 84,5(+/-2,6) Langages mathématiques…6e : NR Langages mathématiques…3e : NR | Cible 2020 (PAP 2019) › Langue française CE2 : 89 Langue française 6e : NR* Langue française 3e : NR Langages mathématiques…CE2 : 89 Langages mathématiques…6e : NR Langages mathématiques…3e : NR › Langue française CE2 : 97 Langue française 6e : NR* Langue française 3e : 92 Langages mathématiques…CE2 : 95 Langages mathématiques…6e : NR Langages mathématiques…3e : 95 |
 | --- | --- | --- | --- | --- |
@@ -2113,7 +2038,7 @@ Tableau n° 36 : Objectifs et indicateurs représentatifs de la mission dans le 
 | › | Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études ni formation (public et privé) | MEC.2.3 Indicateur de mission | 8,9 | 6 |
 | › Objectif MEC.3 Favoriser la poursuite d'études des jeunes à l'issue de la scolarité secondaire | Poursuite des nouveaux bacheliers issus de l'enseignement public et privé | MEC.3.1 Indicateur de mission. | 80 | 86 |
 
-* : Non renseigné
+- **Note** : * : Non renseigné
 <!-- /tableau -->
 
 ###### Source : PAP 2019 publié en 2018.
@@ -2121,10 +2046,8 @@ Tableau n° 36 : Objectifs et indicateurs représentatifs de la mission dans le 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
 
-###### Tableau n° 37 : Objectifs et indicateurs représentatifs de la mission dans le PAP 2018
-
 <!-- tableau id=p094-t223 pages=94 -->
-Tableau n° 37 : Objectifs et indicateurs représentatifs de la mission dans le PAP 2018
+- **Titre** : Tableau n° 37 : Objectifs et indicateurs représentatifs de la mission dans le PAP 2018
 
 | Objectif › Objectif MEC.1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire | Indicateurs dits « représentatifs » de la mission › Proportion d’élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun – enseignement privé › Proportion d’élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun dans l'enseignement public | Référence (PAP 2018) › P139.1.2 › P141.1.1 | Réalisation 2016 non renseigné | Cible 2020 (PAP 2018) non renseigné |
 | --- | --- | --- | --- | --- |

@@ -38,7 +38,6 @@ Cette estimation n’intègre pas la modification des seuils des étiquettes DPE
 
 <!-- p. 2 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
-<!-- pied-page: 2 -->
 
 ## 4,2 MILLIONS DE RÉSIDENCES PRINCIPALES SONT DES PASSOIRES ÉNERGÉTIQUES
 
@@ -134,7 +133,6 @@ Au total, sur les 37 millions de logements de l’ensemble du parc (résidences 
 
 <!-- p. 3 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
-<!-- pied-page: 3 -->
 
 ## DAVANTAGE DE PASSOIRES DANS LES PETITES SURFACES ET LES LOGEMENTS ANCIENS
 
@@ -200,7 +198,6 @@ par leurs propriétaires, contre respectivement dans ces trois parcs 134 000, 34
 
 <!-- p. 4 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
-<!-- pied-page: 4 -->
 
 Encadré 1 - IMPACT DE LA MODIFICATION DES SEUILS DES LOGEMENTS DE PETITES SURFACES (MOINS DE 40 M2)
 
@@ -212,10 +209,8 @@ Avec les critères de calcul du DPE en vigueur au début de l’année 2024, la 
 
 Le tableau 1 présente l’estimation du nombre et du taux de passoires énergétiques au 1er janvier 2024, selon certaines caractéristiques (surface, type de logement, statut d’occupation), avec et sans l’application de la modification des seuils sur les petites surfaces. Selon les estimations, avec l’application des nouveaux seuils, environ 120 000 résidences principales de moins de 40 m2 sortiraient du statut de passoire, ce qui conduirait à une baisse du taux de passoires au sein des résidences principales de 0,4 point, soit un taux de 13,5 % au lieu de 13,9 % au 1er janvier 2024. Il s’agit essentiellement d’appartements et de logements du parc locatif privé, les petites surfaces étant sur-représentées dans ces deux segments du parc.
 
-#### Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2024 avant et après la réforme des DPE pour les petites surfaces selon les caractéristiques du logement
-
 <!-- tableau id=p004-t348 pages=4 -->
-Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2024 avant et après la réforme des DPE pour les petites surfaces selon les caractéristiques du logement
+- **Titre** : Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2024 avant et après la réforme des DPE pour les petites surfaces selon les caractéristiques du logement
 
 |  |  | Avant réforme › Nombre de passoires en milliers | Avant réforme › Taux de passoires en % | Après réforme › Nombre de passoires en milliers | Après réforme › Taux de passoires en % |
 | --- | --- | --- | --- | --- | --- |
@@ -231,9 +226,9 @@ Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er jan
 | › Locataire (parc privé) |  | 1 303 | 15,9 | 1 215 | 14,8 |
 | › Locataire (parc social) |  | 351 | 7,4 | 336 | 7,1 |
 | › Propriétaire occupant |  | 2 588 | 14,6 | 2 567 | 14,5 |
-<!-- /tableau -->
 
-Note : statut d’occupation au 1er janvier 2022. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2023-mars 2024. Calculs SDES
+- **Note** : statut d’occupation au 1er janvier 2022. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2023-mars 2024. Calculs SDES
+<!-- /tableau -->
 
 ## UNE PART DE LOGEMENTS ÉNERGIVORES VARIABLE SELON LES RÉGIONS
 
@@ -271,7 +266,6 @@ Champs : résidences principales au 1er janvier 2024, France métropolitaine. So
 
 <!-- p. 5 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
-<!-- pied-page: 5 -->
 
 ### Encadré 2 – ZOOM SUR LE PARC LOCATIF PRIVÉ
 
@@ -361,7 +355,6 @@ Champs : résidences principales aux 1er janvier 2023 et 2024, France métropoli
 
 <!-- p. 6 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
-<!-- pied-page: 6 -->
 
 # >>>
 
@@ -415,7 +408,6 @@ Des données complémentaires sur le parc locatif privé sont téléchargeables 
 
 <!-- p. 7 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
-<!-- pied-page: 7 -->
 
 ### MÉTHODOLOGIE D’ESTIMATION
 
@@ -461,10 +453,8 @@ L’évolution du nombre de passoires énergétiques est toutefois à interprét
 
 <!-- p. 8 -->
 
-#### Tableau 2 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2022 (données révisées), au 1er janvier 2023 et au 1er janvier 2024 selon les caractéristiques du logement
-
 <!-- tableau id=p008-t126 pages=8 -->
-Tableau 2 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2022 (données révisées), au 1er janvier 2023 et au 1er janvier 2024 selon les caractéristiques du logement
+- **Titre** : Tableau 2 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2022 (données révisées), au 1er janvier 2023 et au 1er janvier 2024 selon les caractéristiques du logement
 
 |  | Parc au 1er janvier 2022 › Nombre de passoires en milliers | Parc au 1er janvier 2022 › Taux de passoires en % | Parc au 1er janvier 2023 › Nombre de passoires en milliers | Parc au 1er janvier 2023 › Taux de passoires en % | Parc au 1er janvier 2024 › Nombre de passoires en milliers | Parc au 1er janvier 2024 › Taux de passoires en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -482,9 +472,9 @@ Tableau 2 : comparaison des taux de passoires énergétiques estimés au 1er jan
 | dont maison | 2 492 | 18,7 | 2 358 | 17,4 | 2 130 | 15,6 |
 | Résidences secondaires | 1 174 | 32,0 | 1 087 | 29,5 | 975 | 26,6 |
 | Logements vacants | 798 | 26,5 | 731 | 24,1 | 601 | 20,4 |
-<!-- /tableau -->
 
-Note : statuts d’occupation aux 1er janvier 2020, 2021 et 2022. Sources : Fidéli 2020-2021-2022 ; Ademe, base des DPE décembre 2021- mars 2022, octobre 2022-mars 2023 et octobre 2023-2024. Calculs SDES
+- **Note** : statuts d’occupation aux 1er janvier 2020, 2021 et 2022. Sources : Fidéli 2020-2021-2022 ; Ademe, base des DPE décembre 2021- mars 2022, octobre 2022-mars 2023 et octobre 2023-2024. Calculs SDES
+<!-- /tableau -->
 
 Auteurs : Wissem BABA-MOUSSA et Olivier RIBON (SDES)
 

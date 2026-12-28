@@ -260,10 +260,8 @@ La mission représente 2 901,4 M€ en AE et 2 923,44 M€ en CP. Par rapport à
 <!-- p. 11 -->
 <!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 11 -->
 
-#### Tableau n° 1 : Masses budgétaires de la mission Action extérieure de l’Etat
-
 <!-- tableau id=p011-t213 pages=11 -->
-Tableau n° 1 : Masses budgétaires de la mission Action extérieure de l’Etat
+- **Titre** : Tableau n° 1 : Masses budgétaires de la mission Action extérieure de l’Etat
 
 | Programmes | LFI AE | LFI CP | Part de la mission (AE %) |
 | --- | --- | --- | --- |
@@ -272,9 +270,9 @@ Tableau n° 1 : Masses budgétaires de la mission Action extérieure de l’Etat
 | 185 | 751,7 | 751,7 | 26 % |
 | 332 | 0 | 20,00 |  |
 | Total | 2901,4 | 2923,4 |  |
-<!-- /tableau -->
 
-Source : Chorus retraité Cour.
+- **Source** : Chorus retraité Cour.
+<!-- /tableau -->
 
 ###### 4. Ressources extrabudgétaires et comptes spéciaux :
 
@@ -283,7 +281,7 @@ Le total des fonds de concours et attributions de produits s’est élevé à 16
 En ce qui concerne les comptes spéciaux, en dehors du CAS Pensions et du CAS 781 clos au 31 décembre 2012, la mission Action extérieure de l’Etat n’est concernée que par le CAS 723.02 Gestion du patrimoine immobilier de l’État et le programme 309 – Entretien des bâtiments de l’Etat. Moyen unique de financement des opérations immobilières du MAE à l’étranger, le CAS 723 est alimenté par les produits de cession des bâtiments et retrace les dépenses qui y sont associées.
 
 <!-- tableau id=p011-t524 pages=11 -->
-Tableau n° 2 :  CAS 723.02 (M€)
+- **Titre** : Tableau n° 2 :  CAS 723.02 (M€)
 
 | AE ouvertes | AE consommées | CP ouverts | CP consommés |
 | --- | --- | --- | --- |
@@ -304,7 +302,7 @@ Cependant, le décalage entre CHORUS et COREGE fait apparaitre comme disponibles
 Le programme 309 est un programme budgétaire destiné à financer les travaux d’entretien des bâtiments relevant du propriétaire. En ce qui concerne le MAE, seuls les travaux sur des bâtiments situés en France sont concernés par ce programme.
 
 <!-- tableau id=p012-t354 pages=12 -->
-En 2012, les ressources perçues sur le BOP du MAE s’élèvent à :
+- **Titre** : En 2012, les ressources perçues sur le BOP du MAE s’élèvent à :
 
 | AE ouvertes | AE consommées | CP ouverts | CP consommés |
 | --- | --- | --- | --- |
@@ -347,10 +345,8 @@ La réduction des dépenses de la mission entre 2011 et 2012 est particulièreme
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-#### Tableau n° 3 : Comparaison 2011-2012
-
 <!-- tableau id=p014-t242 pages=14 -->
-Tableau n° 3 : Comparaison 2011-2012
+- **Titre** : Tableau n° 3 : Comparaison 2011-2012
 
 | Programme € › N° | Programme € › Intitul é | LFI 2011 | Autorisations d’engagement 2011 | Autorisations d’engagement 2011 › Crédits disponible s5 | Autorisations d’engagement 2011 › Dépenses nettes6 | LFI 2012 | Autorisations d’engagement 2012 | Autorisations d’engagement 2012 › Crédits disponible s | Autorisations d’engagement 2012 › Dépenses nettes | Ecart dépenses 2011/201 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -365,9 +361,9 @@ Tableau n° 3 : Comparaison 2011-2012
 | › | CP |  | 49 955 901 | 64 017 224 | 47 348 |  | 20 000 000 | 45 754 | 45 754 |  |
 | ›› AEE | AE | 2 962 704 001 |  | 3 140 302 62 3 | 2 956 622 04 3 | 2 901 404 524 |  | 3 049 927 72 1 | 2 713 315 345 | - 8 |
 | ›› | CP | 2 965 547 550 |  | 3 039 050 59 6 | 2 975 875 02 7 |  |  | 2 949 364 40 2 | 2 751 821 853 | - 9 |
-<!-- /tableau -->
 
-Source : CHORUS retraité Cour.
+- **Source** : CHORUS retraité Cour.
+<!-- /tableau -->
 
 [^5]: 5 LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits (idem pour les CP) – idem pour 2012. 6 Dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements (idem pour les CP)- idem pour 2012.
 
@@ -597,19 +593,17 @@ L’exécution a, en outre, été impactée par l’insuffisance de crédits pou
 
 Enfin, la contribution au CAS pensions civiles et militaires a été légèrement sous-estimée en LFI : elle s’est élevée à 158 M€ en 2012 (dont 129,1 M€ au CAS pensions civiles et 28,9 M€ au CAS pensions militaires) pour une dotation prévue de 157,8 M€. La progression de la dépense (158 M€ en 2012 contre 148,9 M€ en 2011 soit 6  % d’augmentation, +9,1 M€) concerne principalement le CAS pensions militaires (129,1 M€ en 2012, contre 124,3 M€ en 2011).
 
-#### Tableau n° 4 : Consommation T2 par programmes
-
 <!-- tableau id=p024-t494 pages=24 -->
-Tableau n° 4 :  Consommation T2 par programmes
+- **Titre** : Tableau n° 4 :  Consommation T2 par programmes
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | 2012 | 105 | 151 | 185 | Total |
 | LFI | 555 081 597 | 200 450 297 | 83 971 135 | 839 503 029 |
 | Exécution | 595 207 053 | 211 718 548 | 85 045 091 | 891 970 692 |
-<!-- /tableau -->
 
-Source : CHORUS retraité Cour
+- **Source** : CHORUS retraité Cour
+<!-- /tableau -->
 
 La masse salariale consommée au titre de la mission s’élève à 891,97 M€. L’écart avec la dotation LFI est de 56,5 M€, soit une consommation de 106 % de la dotation. La masse salariale représente plus de 30 % de l’exécution en CP de la mission. L’évolution de la masse salariale reste toujours régulière. Elle est de 2 % entre 2011 et 2012 (en consommation) et de 7 % entre 2008 et 2012.
 
@@ -635,10 +629,8 @@ Le ministère rappelle que les budgets de fonctionnement des postes sont rigides
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-#### Tableau n° 5 : Dépenses de fonctionnement à périmètre courant (CP)
-
 <!-- tableau id=p026-t213 pages=26 -->
-Tableau n° 5 : Dépenses de fonctionnement à périmètre courant (CP)
+- **Titre** : Tableau n° 5 : Dépenses de fonctionnement à périmètre courant (CP)
 
 | Dépenses de fonctionnement | LFI 2011 | Exécution 2011 | LFI 2012 | Exécution 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -646,9 +638,9 @@ Tableau n° 5 : Dépenses de fonctionnement à périmètre courant (CP)
 | Programme 151 | 13,34 | 14,19 | 22,28 | 24,17 | 14,36 |
 | Programme 185 | 515,42 | 484,1 | 523,5 | 527,34 | 525,30 |
 | Total | 857,44 | 830,77 | 878,47 | 882,85 | 888,81 |
-<!-- /tableau -->
 
-Source : MAE / Chorus retraité Cour – RAP 2011.
+- **Source** : MAE / Chorus retraité Cour – RAP 2011.
+<!-- /tableau -->
 
 La dotation en LFI 2012 de la mission connaît une progression de 2,9 %, qui s’impute essentiellement sur les programmes 151 (préparation des élections – Cf. ci-après) et 185 (dotations complémentaires aux EAF).
 
@@ -676,7 +668,7 @@ En LFI 2012, le titre 6 représente 40 % de la mission (40,6 % en 2011) Le titre
 Tableau n° 6 : Consommation titre 6 et part de la consommation du titre
 
 <!-- tableau id=p027-t519 pages=27 -->
-6 dans l’exécution de la mission
+- **Titre** : 6 dans l’exécution de la mission
 
 | Titre 6 (M€) |  | LFI (T6) | Consommation 2012 | Part du T6 dans l’exécution |
 | --- | --- | --- | --- | --- |
@@ -692,19 +684,17 @@ Tableau n° 6 : Consommation titre 6 et part de la consommation du titre
 | › | AE | 1 162,51 | 942,335 | 35 % |
 | TOTAL |  |  |  |  |
 | › | CP | 1 166,67 | 946,943 | 34 % |
-<!-- /tableau -->
 
-Source : Chorus retraité Cour.
+- **Source** : Chorus retraité Cour.
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Exécution des dépenses d’intervention du programme 105 :
 
-#### Tableau n° 7 : Principales dépenses d’intervention du programme 105 (*)
-
 <!-- tableau id=p028-t249 pages=28 -->
-Tableau n° 7 : Principales dépenses d’intervention du programme 105 (*)
+- **Titre** : Tableau n° 7 : Principales dépenses d’intervention du programme 105 (*)
 
 | Actions et sous actions | Intitulé | Consommation en CP (M€) |
 | --- | --- | --- |
@@ -715,9 +705,9 @@ Tableau n° 7 : Principales dépenses d’intervention du programme 105 (*)
 | 105- 05-01 | Formation des élites | 11,01 |
 | 105- 07-03 | Crédits d’intervention des postes | 0,186 |
 | TOTAL |  | 673,736 |
-<!-- /tableau -->
 
-Source : CHORUS – retraité Cour.
+- **Source** : CHORUS – retraité Cour.
+<!-- /tableau -->
 
 (*) N’ont pas été intégrées dans ce tableau, les dépenses d’état-major d’un montant total de 4,29 M€ en CP.
 
@@ -756,7 +746,7 @@ Le ministère précise cependant que le nombre des organisations bénéficiaires
 #### Tableau n° 8 : Dépenses rigides d’intervention du programme
 
 <!-- tableau id=p030-t213 pages=30 -->
-105
+- **Titre** : 105
 
 | Dotations réglementées | Liste | AE | CP |
 | --- | --- | --- | --- |
@@ -788,9 +778,9 @@ Le ministère précise cependant que le nombre des organisations bénéficiaires
 | Contributions en |  |  |  |
 | › devises | Autres | 52,47 | 52,47 |
 | Total des dépenses d'intervention |  | 662,86 | 662,86 |
-<!-- /tableau -->
 
-Source : MAE.
+- **Source** : MAE.
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 31 -->
@@ -799,27 +789,23 @@ Source : MAE.
 
 La Cour note que, malgré ses observations dans la note d’exécution budgétaire 2011, le ministère considère toujours les bourses du programme 185, pourtant sous enveloppe, comme des dépenses de guichet. Ce choix est d’autant plus singulier que le ministère, en réponse au questionnaire de la Cour (Cf. supra, l’exécution des dépenses d’intervention du programme 185), a indiqué avoir voulu maintenir le niveau des dépenses en matière de bourses et donc sanctuariser ce domaine. Par ailleurs, outre le fait que le ministère se prive ainsi d’une marge de manœuvre à l’égard de dépenses qui restent discrétionnaires, il apparaît également, que les montants de crédits budgétaires des bourses, fixés en administration centrale, privent les postes d’une marge de manœuvre. En effet, ces derniers ne peuvent optimiser leur recherche d’autofinancement, l’essentiel de leurs priorités étant tourné vers la mobilité étudiante.
 
-#### Tableau n° 9 : Dépenses d’intervention du programme 185
-
 <!-- tableau id=p031-t432 pages=31 -->
-Tableau n° 9 :  Dépenses d’intervention du programme 185
+- **Titre** : Tableau n° 9 :  Dépenses d’intervention du programme 185
 
 | Catégorie P185 | Liste | AE | CP |
 | --- | --- | --- | --- |
 | Dépenses de guichet | Bourses | 62,1 | 62,1 |
 | Dépenses discrétionnaires | Autres dépenses d’intervention | 73,6 | 73,6 |
 | Total des dépenses d’intervention |  | 135,7 | 135,7 |
-<!-- /tableau -->
 
-Source : MAE.
+- **Source** : MAE.
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-#### Tableau n° 10 : Dépenses d’intervention du programme 151
-
 <!-- tableau id=p032-t235 pages=32 -->
-Tableau n° 10 :  Dépenses d’intervention du programme 151
+- **Titre** : Tableau n° 10 :  Dépenses d’intervention du programme 151
 
 | Programme 151 | LFI AE | Consommation AE | LFI CP | Consommation CP |
 | --- | --- | --- | --- | --- |
@@ -827,9 +813,9 @@ Tableau n° 10 :  Dépenses d’intervention du programme 151
 | Action 2 | 125 500 000 | 116 666 071 | 125 500 000 | 116 666 071 |
 | Action 3 * |  | 200 |  | 200 |
 | Total | 145 666 700 | 134 053 193 | 145 666 700 | 134 053 474 |
-<!-- /tableau -->
 
-Source : Chorus, retraité Cour.
+- **Source** : Chorus, retraité Cour.
+<!-- /tableau -->
 
 (*) En prévision 2012, un fonds de concours de 2,2 M€ en AE =CP devait abonder l’action 3. Il n’a rapporté qu’1 M€ dans les faits.
 
@@ -846,17 +832,15 @@ Avec une consommation totale en 2012 de 946 M€ en CP, contre une consommation 
 <!-- p. 33 -->
 <!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 33 -->
 
-#### Tableau n° 11 : Evolution des dépenses du programme 105
-
 <!-- tableau id=p033-t217 pages=33 -->
-Tableau n° 11 :  Evolution des dépenses du programme 105
+- **Titre** : Tableau n° 11 :  Evolution des dépenses du programme 105
 
 | Programme 105 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
 | Dotations réglementées | 814,74 | 851,31 | 662,86 |
-<!-- /tableau -->
 
-Source : MAE
+- **Source** : MAE
+<!-- /tableau -->
 
 L’exécution 2012 est marquée par le caractère exceptionnel de l’exécution des contributions internationales : en effet, une partie des dépenses liées aux contributions pour le budget des opérations de maintien de la paix, qui auraient, en année normale, été payées sur 2012, ne le seront que début 2013 en raison de la révision du barème des contributions aux budgets de l’ONU et des opérations de maintien de la paix adopté fin décembre et entré en vigueur au 1er janvier 2013.
 
@@ -865,26 +849,22 @@ La baisse affichée ne reflète donc pas la réalité de l’évolution des cont
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-#### Tableau n° 12 : Evolution des dépenses d’intervention du programme 185
-
 <!-- tableau id=p034-t213 pages=34 -->
-Tableau n° 12 :  Evolution des dépenses d’intervention du programme 185
+- **Titre** : Tableau n° 12 :  Evolution des dépenses d’intervention du programme 185
 
 | Catégorie P185 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
 | Dépenses de guichet Bourses9 | 8,8 | 63,6 | 62,1 |
 | Dépenses discrétionnaires | 42,1 | 80,7 | 73,6 |
 | Total | 49,6 | 144,3 | 135,7 |
-<!-- /tableau -->
 
-Source : MAE.
+- **Source** : MAE.
+<!-- /tableau -->
 
 Dans sa globalité, le programme 185 connaît une forte réduction de ses dépenses d’intervention : -23 % en consommation (par rapport à la consommation 2011) et -7,6 % en dotation LFI 2012, par rapport à celle de 2011. Le cas des dépenses de bourse est particulier et la croissance très forte de ce poste s’explique surtout par la modification de périmètre du P185, résultant du changement de maquette budgétaire intervenu en 2011.
 
-#### Tableau n° 13 : Evolution des dépenses du programme 151
-
 <!-- tableau id=p034-t436 pages=34 -->
-Tableau n° 13 : Evolution des dépenses du programme 151
+- **Titre** : Tableau n° 13 : Evolution des dépenses du programme 151
 
 |  | 2011 | 2012 |
 | --- | --- | --- |
@@ -910,9 +890,9 @@ Les dépenses d’investissement ne constituent qu’un poste faible de dépense
 | € | LFI 2012 › AE | LFI 2012 › CP | Réalisation Chorus › AE | Réalisation Chorus › CP |
 | --- | --- | --- | --- | --- |
 | Total | 13 730 000 | 18 790 000 | 71 353 714 | 25 992 233 |
-<!-- /tableau -->
 
-Source : Chorus retraité Cour.
+- **Source** : Chorus retraité Cour.
+<!-- /tableau -->
 
 Les montants de consommation indiqués dans le tableau ci-dessus proviennent des restitutions CHORUS et montrent un écart considérable que le ministère explique pour des raisons techniques et erreurs d’imputation comptable10.
 
@@ -970,7 +950,7 @@ Le principe de non remplacement d’un départ à la retraite sur deux n’a pas
 <!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t232 pages=38 -->
-Tableau n° 14 : Nombre d’emplois en ETP en 2011
+- **Titre** : Tableau n° 14 : Nombre d’emplois en ETP en 2011
 
 |  | Sous plafond | Hors plafond | Total |
 | --- | --- | --- | --- |
@@ -978,9 +958,9 @@ Tableau n° 14 : Nombre d’emplois en ETP en 2011
 | Exécution 2012 | 6640 | 4374 | 11 014 |
 | LFI 2011 | 6 720 | 4 351 | 11 071 |
 | Exécution 2011 | 6 560 | 4 358 | 10 918 |
-<!-- /tableau -->
 
-Source : Annexe au PLF 2012 Opérateurs – Exécution 2012, source CBCM (DPG) – MAE
+- **Source** : Annexe au PLF 2012 Opérateurs – Exécution 2012, source CBCM (DPG) – MAE
+<!-- /tableau -->
 
 ##### 4 - La contribution des opérateurs à la stratégie de performance
 
@@ -1061,10 +1041,8 @@ La Cour rappelle néanmoins sa préoccupation à l’égard de l’évolution su
 
 ## IV - Les recommandations de la Cour
 
-### A - Le suivi des recommandations formulées par la Cour au titre de 2011
-
 <!-- tableau id=p041-t451 pages=41-42 -->
-A - Le suivi des recommandations formulées par la Cour au titre de 2011
+- **Titre** : A - Le suivi des recommandations formulées par la Cour au titre de 2011
 
 |  | Recommandations | Réponse de l’administration |
 | --- | --- | --- |
@@ -1096,10 +1074,8 @@ A - Le suivi des recommandations formulées par la Cour au titre de 2011
 
 ###### Synthèse de l’exécution par action
 
-#### Tableau n° 15 : Exécution par action 2011/2012 HT2
-
 <!-- tableau id=p043-t301 pages=43 -->
-Tableau n° 15 : Exécution par action 2011/2012 HT2
+- **Titre** : Tableau n° 15 : Exécution par action 2011/2012 HT2
 
 |  | LFI 2011 › AE | LFI 2011 › CP | Exécuté 2011 (HT2) › AE | Exécuté 2011 (HT2) › CP | LFI 2012 › AE | LFI 2012 › CP | Exécuté 2012(HT2) › AE | Exécuté 2012(HT2) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

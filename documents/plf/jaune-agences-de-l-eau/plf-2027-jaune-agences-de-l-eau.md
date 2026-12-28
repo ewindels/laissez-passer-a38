@@ -29,7 +29,6 @@ errata: []
 # 2027
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -70,7 +69,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
 - 9.2. Les taxes affectées aux agences de l’eau — p. 92
@@ -78,7 +76,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # 1. Présentation générale
 
@@ -95,7 +92,6 @@ La loi n° 2016- 1087 du 8 août 2016 pour la reconquête de la biodiversité, d
 L’action des agences de l’eau au sein des territoires repose sur des interventions financières dont le cadre est défini par des programmes d’intervention pluriannuels, véritables outils de solidarité entre les territoires visant à accompagner la transition écologique des territoires en réponse aux défis majeurs de restauration du bon état des eaux, de la reconquête de la biodiversité et de l’adaptation au changement climatique. Les 12es programmes pluriannuels d’intervention, au nombre de sept (un pour chaque bassin hydrographique ou groupement de bassins), portant sur la période 2025-2030 sont entrés en vigueur au 1er janvier 2025. Chaque programme respecte :
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 - Le cadrage budgétaire fixé par la loi de finances pour 2024 (plafond de recettes de 2,348 Md€ par an devant évoluer durant la période conformément au Plan Eau) ;
 
@@ -126,7 +122,6 @@ Présentés en détail en annexe 1, ces 12es programmes font l’objet d’un pl
 Les redevances des agences de l’eau (présentées en annexe 2 du présent document) sont perçues auprès des usagers (industriels, agriculteurs et usagers domestiques). Jusque fin 2024, elles portaient sur les pollutions de l’eau (industrielles, agricoles, domestiques), les prélèvements d’eau (industriels, agricoles, domestiques, énergétiques), la modernisation des réseaux de collecte, la chasse (redevances cynégétiques), la pêche (redevance protection du milieu aquatique) et le stockage en période d’étiage. Dans le cadre de la mise en œuvre du Plan eau, la réforme de la fiscalité de l’eau, adoptée en loi de finances pour 2024, visant à améliorer l’équilibre des contributions entre les différents usages de l’eau, est entrée en vigueur au 1er janvier 2025. Elle consiste à remplacer les redevances « pollution domestique » et « modernisation des réseaux de collecte » et le dispositif des « primes pour performance épuratoire », supprimé fin 2024, par la création de trois nouvelles redevances : une redevance sur la consommation d’eau potable due par chaque usager final (domestique et industriel)  et deux redevances pour la performance des réseaux d’eau potable et des systèmes d’assainissement collectif, dues par les communes ou leurs établissements publics compétents en matière de distribution d’eau et/ou d’épuration des eaux usées et modulables en fonction des performances des services d’eau et d’assainissement.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 L’article 46 de la loi de finances pour 2012 prévoit, d’une part, un plafonnement global annuel de l’ensemble des redevances perçues par les six agences de l’eau (2,483 Md€ en 20261), et, d’autre part, des plafonds individuels pour chaque agence de l’eau définis par arrêté annuel interministériel. Les recettes annuelles encaissées au-delà de ce plafond sont reversées au budget général de l’État, comme pour l’ensemble des opérateurs affectataires de taxes plafonnées. Face à l’accélération du changement climatique, en phase avec l’ambition portée par le Plan Eau (besoins estimés à 475 M€ par an), le Gouvernement a procédé à un premier relèvement du plafond annuel de redevances de +150 M€ en loi de finances pour 2024, ainsi porté à 2,348 Md€, en complément des 150 M€ par an provenant du redéploiement des primes pour performance épuratoire supprimées à la fin des 11es programmes d'intervention. Ce plafond a été rehaussé de +135 M€ en loi de finances pour 2026, et s’élève à 2,483 Md€ en 2026.
 
@@ -143,7 +138,6 @@ Dès lors, les agences de l’eau poursuivent l’accompagnement des collectivit
 [^1]: 1 Le plafond annuel, fixé à 2,3 Md€ en LFI 2012, est passé à 2,105 Md€ en LFI 2018, puis a été augmenté successivement de +51,62 M€ (produit de la redevance cynégétique et du droit de timbre associé perçus par les agences de l’eau) en LFI 2020, de +41 M€ (part de redevances pour pollutions diffuses dédiée au programme Ecophyto, reversée à l’OFB) en LFI 2021, puis, dans le cadre de la mise en œuvre du Plan Eau, de +150 M€ en LFI 2024 et +135 M€ en LFI 2026.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 Face à l’accélération des phénomènes climatiques extrêmes (comme la sécheresse de 2022, les inondations et les crues), le gouvernement a présenté le 10 mars 2025 le Plan National d’Adaptation au Changement Climatique (PNACC 3), qui vise à l’adaptation de la France à un réchauffement de +4°C d’ici 2100. Chaque bassin s’est doté d’une stratégie d’adaptation au changement climatique faisant de la sobriété en eau la priorité pour tous les acteurs.
 
@@ -162,7 +156,6 @@ Le périmètre de l’« Acte 2 » du plan de mutualisation, est constitué de 1
 1 – « Redevances » piloté par Artois-Picardie (ARAMIS, Portail, Auto surveillance) 2 – « Ressources humaines » piloté par Rhône Méditerranée Corse (CERF) 3 – « Aides » piloté par Adour-Garonne (RIVAGE) 4 – « Coopération internationale » piloté par Adour-Garonne 5 – « Achats » piloté par Loire-Bretagne 6 – « Juridique » co-piloté par Artois-Picardie et Rhin-Meuse 7 – « Communication nationale » piloté par Rhin-Meuse (Internet) 8 – « Groupement comptable » piloté par Seine-Normandie
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 9 – « Fonctions financières » piloté par Rhône Méditerranée Corse (REFLET) 10 – « DSIUN » piloté par Seine-Normandie (DC57, DC69, GED, ENT365) 11 – « Connaissance » co-piloté par Adour-Garonne et Loire-Bretagne (MDM, DREAM, Cyclope) 12 – « Appui aux politiques publiques » co-piloté par Rhin-Meuse et Seine-Normandie
 
@@ -189,7 +182,6 @@ Après un travail de convergence et de préparation tout au long de l’année 2
 Ainsi, ces chantiers, avec la DSIUN et les grands outils communs, constituent l’ossature du plan de mutualisation 2025-2030, qui vise à consolider la transformation numérique, la convergence des pratiques et la coopération opérationnelle entre les six agences de l’eau.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 # 2. Activité de l’année 2025 des six agences de l’eau
 
@@ -212,7 +204,6 @@ Les projets de COP 2025-2030, présentés aux conseils d’administration fin 20
 À travers leurs actions, les agences de l’eau soutiennent les politiques de gestion de l’eau au niveau local, la recherche des équilibres quantitatifs, la préservation et la restauration des milieux aquatiques ainsi que leur biodiversité, et la protection de la qualité de l’eau. Elles contribuent ainsi activement aux objectifs des Schémas Directeurs d’Aménagement et de Gestion des Eaux (SDAGE) et du Plan eau. Les résultats en termes de gestion de l’eau et des milieux aquatiques restent néanmoins tributaires d’autres politiques que celles portées par les agences de l’eau.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 ## De plus, sur la période 2025-2030, les agences de l’eau contribuent à la mise en œuvre dans les territoires de la planification écologique, notamment le plan eau, la stratégie nationale pour la biodiversité et le plan national de restauration de la nature.
 
@@ -247,7 +238,6 @@ Pour améliorer l’état des eaux et des milieux aquatiques dans un contexte de
 - Garantir une relation de qualité avec tous les acteurs du territoire (collectivités, agriculteurs, entreprises, usagers, ...) au travers, notamment, du bon fonctionnement des comités de bassin, avec un taux de participation de 66,44 % observé à l ‘échelle de tous les bassins en 2025 ;
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 - Soutenir l'émergence de gouvernances locales de l'eau associant l'ensemble des acteurs et accompagner la couverture nationale de CLE ou structures équivalentes, notamment pour assurer le partage des ressources en eau, qui se traduit par 73,42 % de la surface de six bassins couverte par des instances de dialogue en 2025 ;
 
@@ -278,7 +268,6 @@ Pour mémoire, au socle des interventions des 11es programmes s’ajoutent les m
 ## Les arbitrages intervenus au niveau national sur les redevances agricoles (report de l’augmentation de la redevance pour pollutions diffuses et de l’instauration de tarifs planchers pour les usages d’irrigation de la redevance prélèvement) ont remis en cause certaines
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 hypothèses de financement des interventions des agences pour les 12es programmes dans la mesure où, pour l’instant, une partie des recettes qui devaient provenir des acteurs agricoles suite au vote de la loi de finances pour 2024 n’est plus garantie, soit un manque d’environ 37 M€ par an.
 
@@ -301,14 +290,12 @@ Ce nouveau dispositif, intégré dans la loi de finances pour 2024 adoptée en f
 La réforme des redevances doit ainsi conforter dans la durée les ressources des agences de l’eau et renforcer leur capacité à financer les 12es programmes d’intervention (2025-2030). Elle devrait conduire à une hausse limitée des redevances acquittées par les ménages, plafonnée selon l’objectif affiché lors de son adoption, à environ 10 € par ménage et par an.  Cet ordre de grandeur constitue toutefois une moyenne nationale : l’impact réel sur la facture dépend des tarifs fixés par chaque agence et de la performance des services d’eau et d’assainissement. En outre, l’effet réel de la réforme sur les ménages ne pourra être pleinement apprécié qu’une fois que les trois nouvelles redevances auront été perçues sur une année pleine et que les soldes des deux redevances supprimées auront été apurés.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 La mise en œuvre de cette réforme en 2025 a, comme en 2024, fortement mobilisé les experts redevances des agences, animés par le groupe inter-agences « redevances » piloté par l’agence de l’eau Artois-Picardie. L’agence de l’eau Rhône Méditerranée Corse a assuré la coordination de l’expertise technique en appui à la DEB. Des documents de communication communs ont été produits, avec l’appui de l’agence de l’eau Rhin-Meuse en charge de la communication inter agences, et des webinaires d’information animés auprès des différents acteurs concernés. Les procédures, outils et les organisations internes ont également été adaptés, et des plans de formation proposés pour les instructeurs. Une large concertation a également été conduite avec les instances de bassin et les parties prenantes à l’échelle nationale afin d’identifier des pistes d’adaptation susceptibles d’améliorer la mise en œuvre de la réforme.
 
 Au-delà de ce travail à l’échelle national, le travail pédagogique engagé en 2024 sur les motivations et les modalités de la réforme auprès des redevables a été poursuivi dans chaque bassin.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 TABLEAU Suivi des indicateurs des COP 2025-2030 des six agences de l’eau – Bilan 2025_Cibles 2026-2030 (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
@@ -428,7 +415,6 @@ TABLEAU Suivi des indicateurs des COP 2025-2030 des six agences de l’eau – B
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 ## 2.2. Exécution budgétaire
 
@@ -453,7 +439,6 @@ De 2024 à 2025, les recettes totales sont en baisse de -230,1 M€, principalem
 [^2]: 2 Pour mémoire, le plafond de taxes affectées aux agences de l’eau, instauré par l’article 46 de la loi de finances pour 2012, était fixé à 2 105 M€ en loi de finances pour 2019. Il a été relevé à 2 156,62 M€ par la loi de finances pour 2020, avec la mise sous plafond de la redevance cynégétique et du droit de timbre associé, puis à 2 197,62 M€ en loi de finances pour 2021 pour intégrer la fraction de redevance pour pollutions diffuses reversée à l’OFB pour le financement du plan national Ecophyto, et enfin à 2 347,62 M€ par la loi de finances pour 2024 pour franchir la première marche de relèvement (+ 150 M€) du plafond dédié à la mise en œuvre du Plan « eau ». En 2025, il demeure au même niveau qu’en 2024.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 130 M€), et des recettes fléchées de -75,7 M€ (issues pour l’essentiel du fonds vert), les recettes propres étant en hausse de +14 M€.
 
@@ -474,7 +459,6 @@ L’enveloppe « intervention » représente l’essentiel des dépenses des age
 L’enveloppe « personnel », réalisée à 94,8 % en AE et CP, atteint 132,1 M€ en 2025. Elle est quasi équivalente à celle de 2024 (131,2 M€), tenant compte des effets mécaniques du glissement-vieillesse-technicité (GVT) et de la prise en compte de l’impact en année pleine des recrutements opérés au cours de 2024 suite à l’augmentation du plafond d’emplois en 2024 de 66 ETP au titre du Plan Eau et de la stratégie Nationale Biodiversité, engendrant une augmentation de la masse salariale et des charges patronales liée aux recrutements. La période de services votés début 2025 d’une part, et la notification tardive du plafond d’emplois 2025 d’autre part, a également impacté la réalisation du schéma d’emplois et retardé, de fait, le lancement des recrutements.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 ### Focus sur l’évolution des effectifs des agences de l’eau
 
@@ -503,7 +487,6 @@ En complément, des décaissements font également l’objet d’opérations non
 - Les avances remboursables, versées au titre des aides octroyées sous cette forme, de 92,2 M€ (111 M€ prévus), inférieures à l’exécution 2024 (111 M€) du fait d’une diminution des aides allouées sous forme d’avances ;
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 - Le reversement des redevances mutualisées (cynégétique, protection du milieu, pollutions diffuses et élevage) par les agences de l’eau Adour-Garonne, Artois-Picardie et Loire-Bretagne perçues pour le compte des autres agences, comptabilisées en comptes de tiers ;
 
@@ -511,10 +494,8 @@ En complément, des décaissements font également l’objet d’opérations non
 
 - Le prélèvement sur la trésorerie des agences de l’eau en 2025 est ici neutre, étant comptabilisé à la fois en encaissements et en décaissements, puisqu’il est préalablement déduit directement des recettes de redevances budgétaires.
 
-## Le tableau ci-après illustre les recettes et dépenses budgétaires 2025 des six agences de l’eau.
-
 <!-- tableau id=p021-t275 pages=21 -->
-Le tableau ci-après illustre les recettes et dépenses budgétaires 2025 des six agences de l’eau.
+- **Titre** : Le tableau ci-après illustre les recettes et dépenses budgétaires 2025 des six agences de l’eau.
 
 | Dépenses | BI 2025 AE | CP | BR1 2025 AE | CP | BR2/BR1 ajusté 2025 AE | CP | CF 2025 AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -547,7 +528,6 @@ Le solde budgétaire global des six agences est déficitaire à hauteur de 275,3
 La situation patrimoniale traduisant l’exécution des budgets 2025 rectifiés en comptabilité générale, soit en droits constatés, à la fois en charges et produits et en emplois et ressources ainsi que les incidences sur le fonds de roulement (FDR) des établissements est présentée dans le tableau ci-après :
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 <!-- tableau id=p022-t071 pages=22 -->
 | En M€ | Situation patrimoniale 2025 › 6 agences › Réel | Situation patrimoniale 2025 › 6 agences › Prévu | Situation patrimoniale 2025 › AEAG › Réel | Situation patrimoniale 2025 › AEAG › Prévu | Situation patrimoniale 2025 › AEAP › Réel | Situation patrimoniale 2025 › AEAP › Prévu | Situation patrimoniale 2025 › AELB › Réel | Situation patrimoniale 2025 › AELB › Prévu | Situation patrimoniale 2025 › AERM › Réel | Situation patrimoniale 2025 › AERM › Prévu | Situation patrimoniale 2025 › AERMC › Réel | Situation patrimoniale 2025 › AERMC › Prévu | Situation patrimoniale 2025 › AESN › Réel | Situation patrimoniale 2025 › AESN › Prévu |
@@ -573,7 +553,6 @@ Les restes à payer (RAP), en nette progression fin 2024 suite aux engagements s
 Peuvent s’y ajouter les restes à décaisser sur les aides consenties sous forme d’avances remboursables non budgétaires, de l’ordre de 83,4 M€, couverts par les retours d’avances à venir. À souligner que les RAP non fléchés sont couverts à plus de 10 % par la trésorerie non fléchée (et près de 22 % par le fonds de roulement), les RAP fléchés étant, quant à eux, couverts par les recettes fléchées correspondantes.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 ## 2.3. Mise en œuvre des 12es programmes pluriannuels d’intervention 2025-2030
 
@@ -608,7 +587,6 @@ Les engagements relatifs aux interventions réalisés en 2025 se répartissent c
 ## Sont également inclues dans les interventions un reliquat de primes à la performance épuratoire (agences de l’eau Rhône-Méditerranée-Corse et Seine-Normandie) de 0,3 M€
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 ## (66,2 M€ en 2024, dernière année de ce dispositif).
 
@@ -651,7 +629,6 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 Les redevances perçues par les agences de l’eau sont listées et définies en annexe 2 du présent document, qui inclut également les montants des redevances encaissées par chaque agence.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Les encaissements par type de redevance toutes agences confondues, à la fois en prévision et exécution 2025 et en projection 2026-2030 sont présentés dans le tableau 3 ci-après.
 
@@ -672,7 +649,6 @@ Le rendement des redevances perçues par les agences de l’eau se trouve modifi
 - Le rendement de la redevance pour pollutions diffuses atteint 208,8 M€ en 2025 (montant supérieur à celui de 2024 de 190,8 M€, de 174,8 M€ en 2023, 187,1 M€ en 2022 et 188,7 M€ en 2021 dont la part de 41 M€ dédiée au programme Ecophyto, 96,9 M€ en 2020 et 139,2 M€ en 2019, hors Ecophyto). Le rendement de cette taxe est très fluctuant, principalement de fait de la météorologie de l’année qui a un impact direct sur les décisions d’achats de produits phytosanitaires.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 - Les redevances « pollution de l’eau d’origine industrielle » et « modernisation des réseaux de collecte » acquittées par les usagers industriels s’élèvent à 64,3 M€ en 2025 (80,1 M€ en 2024, 67,6 M€ en 2023, 68,1 M€ en 2022, 71,1 M€ en 2021, 86 M€ en 2020 et 73,1 M€ en 2019) et constituent 3 % du total des redevances.
 
@@ -685,12 +661,9 @@ Comme évoqué précédemment, avec l’entrée en vigueur de la réforme des re
 Aussi, la baisse globale observée de 2024 à 2025 à hauteur de -37 M€ (Pour mémoire, une hausse de 101 M€ de 2023 à 2024 était intervenue à la suite de la modification de certains taux de redevances en 2023, notamment pour la mise en œuvre du plan « eau » dès 2024, et avait produit ses premiers effets via les acomptes versés en 2024) tient compte des soldes des redevances supprimées au 1er janvier 2025 et des premiers acomptes de la redevance pour consommation d’eau potable, variables suivant les conventions ayant pu être signées entre les agences et les contribuables fin 2024 pour une mise en œuvre en 2025.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
-
-# TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) au titre des 12es programmes d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p027-t107 pages=27 -->
-TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) au titre des 12es programmes d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) au titre des 12es programmes d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION | + | 2025 (exécuté) › AE | 2026 (BI AG+LB+SN + BR1 AP+RM+RMC) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -731,10 +704,9 @@ TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’enga
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 <!-- tableau id=p028-t103 pages=28 -->
-TABLEAU 2 – Suivi des engagements et des paiements relatifs aux 12es programmes en cours au 31 décembre 2025 (en M€) (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : TABLEAU 2 – Suivi des engagements et des paiements relatifs aux 12es programmes en cours au 31 décembre 2025 (en M€) (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION › 41 42 43 | en M EUROS › DESTINATION › Fonctionnement, hors amortissements, hors personnel Immobilisations Personnel | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 12e Programme › A = 6 ans › 189,77 M€ 132,24 M€ 902,91 M€ | Autorisations d'Engagement (AE) › Engagements des exercices antérieurs à l'année N soit au 31/12/2024 › C = juste années passées du programme en cours › - M€ - M€ - M€ | Autorisations d'Engagement (AE) › Engagements de l'année 2025 › D (*) › 28,93 M€ 15,93 M€ 132,12 M€ | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2025 › E = C+D › 28,93 M€ 15,93 M€ 132,12 M€ | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2024 › G › - M€ - M€ - M€ | Retraits d'AE non restituées › Annulations - Réductions de l'année 2025 › H (**) › - M€ - M€ - M€ | Retraits d'AE non restituées › Cumul des retraits d'engagement au 31/12/2025 › I = G+H › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2024 › J › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › CP de l'année 2025 › K › 24,20 M€ 12,61 M€ 132,12 M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP au 31/12/2025 › L = J+K › 24,20 M€ 12,61 M€ 132,12 M€ | Restes à payer › Situation au 31/12/2025 › M = E-I-L › 4,73 M€ 3,33 M€ 0,00 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -754,12 +726,9 @@ TABLEAU 2 – Suivi des engagements et des paiements relatifs aux 12es programme
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
-
-# TABLEAU 3 – Suivi des redevances encaissées – Réalisations 2025_Prévisions 2026-2030 (en M€) - (Source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p029-t113 pages=29 -->
-TABLEAU 3 – Suivi des redevances encaissées – Réalisations 2025_Prévisions 2026-2030 (en M€) - (Source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : TABLEAU 3 – Suivi des redevances encaissées – Réalisations 2025_Prévisions 2026-2030 (en M€) - (Source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | en M d'EUROS | 2025 (BI) | 2025 (dernier BR ajusté) | 2025 (exécuté) | 2026 (BI) | 2026 (projection BI/BR1) | 2027 (projection) | 2028 (projection) | 2029 (projection) | 2030 (projection) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -804,7 +773,6 @@ TABLEAU 3 – Suivi des redevances encaissées – Réalisations 2025_Prévision
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 # 3. Agence de l’eau Adour-Garonne
 
@@ -823,7 +791,6 @@ Selon l’état des lieux actualisé en 2025 et adopté à l’unanimité par le
 Le SDAGE 2022-2027 définit quatre catégories d’objectifs majeurs : instaurer des conditions de gouvernance favorables, réduire les pollutions, agir pour assurer l’équilibre quantitatif de la ressource en eau, et préserver ainsi que restaurer les fonctionnalités des milieux aquatiques et humides. L’objectif est d’atteindre, en 2027 : 70 % des cours d’eau en bon état écologique et 98 % en bon état chimique (sans molécules ubiquistes), et 72 % des masses d’eau souterraines en bon état chimique (94 % en bon état quantitatif).
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Au regard de l’état des lieux 2025, l’objectif de 70 % de masses d’eau superficielles en bon état écologique à l’horizon 2027 ne devrait toutefois pas être atteint. L’actualisation de l’état des lieux ouvre parallèlement le nouveau cycle de planification : les travaux préparatoires du SDAGE et du PDM 2028-2033 sont engagés, avec une adoption du nouveau SDAGE prévue en décembre 2027.
 
@@ -852,7 +819,6 @@ En 2025, l’agence a également perçu 8,9 M€ (22,3 M€ prévus en BR1) de r
 [^3]: 3 https://eau-grandsudouest.fr/actualites/rapport-activite-2025
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 Par ailleurs, les encaissements font également l’objet des opérations non budgétaires ci-après, ayant un impact sur la trésorerie :
 
@@ -879,7 +845,6 @@ Pour mémoire, au titre de la mutualisation inter-agences, l’agence Adour Garo
 [^4]: 4 La comparaison directe avec 2024 doit être relativisée : depuis le 1er janvier 2025, certaines dépenses engagées pour réaliser les missions d’intervention sous maitrise d’ouvrage agence sont imputées en fonctionnement et non plus en intervention. Les dépenses de fonctionnement proprement dites de l’agence (ligne 41) s’établissent à 4,53 M€ en CP, soit 68,2 % des 6,64 M€ prévus.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 « protection du milieu aquatique » (PMA), « stockage d’eau en période d’étiage » et « cynégétique ».
 
@@ -912,14 +877,13 @@ En effet, les RAP atteignent 749,6 M€ fin 2025, dont 733,3 M€ sur subvention
 Le niveau élevé des RAP reflète les engagements importants pris en fin de 11e programme et la dynamique de la première année du 12e programme. Si la comparaison des RAP fait ressortir une légère diminution de 2024 à 2025, ces montants doivent tenir compte des dégagements de 22,5 M€ opérés en 2025. À périmètre ainsi retraité, les RAP augmentent de 20,6 M€ en 2025, maintenant un besoin élevé de crédits de paiement et de trésorerie pour les exercices suivants.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 Enfin, le fonds de roulement s’établit à 176 M€ fin 2025, contre 253,8 M€ fin 2024, soit une diminution de 77,8 M€ (- 31 %). Il est également inférieur de 7,8 M€ à la prévision du BR1 ajusté (183,7 M€). Cette évolution résulte notamment, du prélèvement opéré par l’État, des recettes fléchées moins élevées qu’attendu et du niveau des paiements. Il représente ainsi environ 5 mois de dépenses du budget exécuté 2025.
 
 Le taux de couverture des RAP par le fonds de roulement est ainsi ramené à 23 % (contre 33 % fin 2024). Ce ratio amène à une vigilance particulière sur la trajectoire du 12e programme puisque, sur la base des données du compte financier 2025, il s’établirait à 18,1 % fin 2026. En effet, il doit permettre de soutenir dans la durée les engagements et les demandes de paiement nécessaires à l’équilibre financier de l’agence, et garantir sa solvabilité.
 
 <!-- tableau id=p034-t289 pages=34 -->
-Le tableau ci-après illustre les données 2025 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Adour-Garonne :
+- **Titre** : Le tableau ci-après illustre les données 2025 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Adour-Garonne :
 
 | Dépenses | BI 2025 › AE | BI 2025 › CP | BR1 2025 › AE | BR1 2025 › CP | BR1 2025 ajusté › AE | BR1 2025 ajusté › CP | CF 2025 › AE | CF 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -948,7 +912,6 @@ Les engagements en matière d’interventions s’élèvent en 2025 à 357,6 M�
 Les interventions hors contributions aux opérateurs de l’eau et de la biodiversité, d’un montant global d’AE de 322,5 M€, pour 333 M€ prévus initialement, se répartissent comme suit en 2025 :
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 - 19,5 M€ (16 M€ prévus), dans le domaine 1 « actions de connaissance, de planification et de gouvernance », sur un total de 39,8 M€ (20,3 M€ en fonctionnement), soit 17,5 % des dotations prévues sur 6 ans ;
 
@@ -977,7 +940,6 @@ Les paiements des interventions correspondent aux versements relatifs aux engage
 - 103,9 M€ (77,2 M€ initialement prévus) dans le domaine 2,
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 - 165,1 M€ (170,7 M€ initialement prévus) dans le domaine 3, dont 51,4 M€ (pour 48 M€ prévus) pour la restauration et gestion des milieux, sur un total de 167,5 M€ (2,4 M€ en fonctionnement),
 
@@ -1006,19 +968,15 @@ Le montant total de redevances encaissées sur le bassin Adour-Garonne (Cf. Tabl
 Toutefois, la comparaison avec les années précédentes demeure délicate suite à l’entrée en vigueur de la réforme des redevances au 1er janvier 2025, avec notamment la création de la redevance sur la consommation d’eau potable. Aussi, considérant les recettes de redevances avant prélèvement, le principal facteur d’écart à la prévision (13,4 M€) réside dans la mise en place échelonnée des conventions de versement pour la nouvelle redevance consommation d’eau potable, et dans le rendement effectif des acomptes versés, en vertu de ces conventions, inférieur de 13 M€ à ce qu’il était pour la redevance pollution domestique. Seuls les soldes de cette dernière désormais supprimée ont été perçus en 2025.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 Enfin, l’agence poursuit sa politique ambitieuse en matière de contrôle fiscal qui a porté, en 2025, sur 10,1 % du montant total des redevances perçues (pour une cible de 5 %) et 2,1 % du nombre total de redevables (pour une cible de 1 %).
 
 Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 12e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
-
-## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Adour-Garonne au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p038-t104 pages=38 -->
-Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Adour-Garonne au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Adour-Garonne au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1063,12 +1021,9 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
-
-## Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Adour-Garonne au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p039-t104 pages=39 -->
-Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Adour-Garonne au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Adour-Garonne au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION › 41 42 43 | en M EUROS › DESTINATION › Fonctionnement, hors amortissements, hors personnel Immobilisations Personnel | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 12e Programme › A = 6 ans › 35,53 M€ 26,74 M€ 137,73 M€ | Autorisations d'Engagement (AE) › Engagements des exercices antérieurs à l'année N soit au 31/12/2024 › C = juste années passées du programme en cours › - M€ - M€ - M€ | Autorisations d'Engagement (AE) › Engagements de l'année 2025 › D (*) › 4,70 M€ 1,93 M€ 20,15 M€ | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2025 › E = C+D › 4,70 M€ 1,93 M€ 20,15 M€ | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2024 › G › - M€ - M€ - M€ | Retraits d'AE non restituées › Annulations - Réductions de l'année 2025 › H (**) › - M€ - M€ - M€ | Retraits d'AE non restituées › Cumul des retraits d'engagement au 31/12/2025 › I = G+H › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2024 › J › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › CP de l'année 2025 › K › 3,71 M€ 1,66 M€ 20,15 M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP au 31/12/2025 › L = J+K › 3,71 M€ 1,66 M€ 20,15 M€ | Restes à payer › Situation au 31/12/2025 › M = E-I-L › 0,99 M€ 0,27 M€ 0,00 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,7 +1045,6 @@ Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 # 4. Agence de l’eau Artois-Picardie
 
@@ -1113,7 +1067,6 @@ Par ailleurs, l’hiver 2023/2024 a été marqué par les conséquences catastro
 [^5]: 5 L’agence de l’eau lance son nouveau plan d’adaptation au changement climatique | Agence de l'Eau Artois-Picardie
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 Le siège de l’agence de l’eau est à Douai. L’agence comporte deux autres implantations à Boulogne et à Amiens.
 
@@ -1144,7 +1097,6 @@ Par ailleurs, les encaissements font l’objet d’opérations non budgétaires,
 [^6]: 6 https://www.eau-artois-picardie.fr/lagence-de-leau/compte-rendu-dactivite-2025
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 - La perception de la redevance pour pollutions diffuses (188,3 M€ pour 189,1 M€ prévus) pour le compte des autres agences.
 
@@ -1177,7 +1129,6 @@ Le solde budgétaire déficitaire s’établit à 57,1 M€, contre un déficit 
 [^7]: 7 La comparaison directe avec 2024 doit être relativisée : depuis le 1er janvier 2025, certaines dépenses engagées pour réaliser les missions d’intervention sous maitrise d’ouvrage agence sont imputées en fonctionnement et non plus en intervention. Elles intègrent notamment certaines prestations spécifiques liées aux programmes d’intervention, à la suite d’un changement de méthode comptable Les dépenses de fonctionnement proprement dites de l’agence (ligne 41) s’établissent à 2,7 M€ en CP, soit 79 % des 3,4 M€ prévus.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 En fin d’exercice, le niveau de la trésorerie s’élève ainsi à 65,4 M€, après un prélèvement de 42 M€ sur l’exercice (67,4 M€ prévus intégrant le prélèvement de l’Etat de 52,3 M€). L’écart de -25,4 M€ s’explique par le solde budgétaire exposé supra (-38,3 M€), minimisé par les avances versées inférieures (-12,2 M€) à celles attendues. À noter que 4,4 M€ du niveau de trésorerie correspondent à des encaissements réalisés en toute fin d’année au titre de la redevance mutualisée pour pollutions diffuses perçue pour le compte des cinq autres agences de l’eau. Par ailleurs, le niveau total de trésorerie se décompose en 59,6 M€ de trésorerie non fléchée (dont 4,4 M€ dédiés aux autres agences) et 5,8 M€ de trésorerie fléchée (2,2 M€ au titre des opérations du plan de relance, 6,5 M€ du dispositif de rénovation des réseaux d’alimentation en eau potable pour la réduction des fuites et de -2,9 M€ du Fonds vert). Au niveau infra-annuel, l’analyse du plan de trésorerie fait apparaitre un niveau contenu entre 65,4 M€ et 164,5 M€.
 
@@ -1190,7 +1141,6 @@ Enfin, le fonds de roulement s’établit à 91,1 M€ fin 2025, en diminution d
 Le tableau ci-après illustre les données 2025 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Artois-Picardie.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 <!-- tableau id=p044-t071 pages=44 -->
 | Dépenses | BI 2025 › AE | BI 2025 › CP | BR1 2025 › AE | BR1 2025 › CP | CF 2025 › AE | CF 2025 › CP |
@@ -1232,7 +1182,6 @@ Ainsi, les interventions d’un total de 143,1 M€ (181,5 M€ prévus initiale
 - 35,9 M€ (80,7 M€ prévus) dans le domaine 2 « mesures générales de gestion de l’eau », sur un total de 36,2 M€ (0,2 M€ en investissement), soit 9 % des prévisions 2025-2030 ;
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 - 104 M€ (97,7 M€ prévus) dans le domaine 3 « mesures territoriales de gestion de l’eau et de la biodiversité », soit 20,4 % des ambitions du 12e programme, et dont 35,6 M€ (contre 30,9 M€ prévus) pour la restauration et gestion des milieux (20,8 % des engagements prévus sur six ans).
 
@@ -1269,7 +1218,6 @@ Le niveau des crédits de paiement, variable suivant les domaines d’interventi
 - La restauration et gestion des milieux, habitats et écosystèmes (LP24) de 24,9 M€, liés au rythme soutenu des engagements depuis le début du 11e programme qui se confirme en ce début de 12e programme, et qui se manifeste par un volume élevé de paiements, dont 1,5 M€ de décaissements sont effectués sur des marchés au titre de la restauration de la continuité écologique.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 ## 4.3.3. Recettes de redevances encaissées
 
@@ -1290,12 +1238,9 @@ Enfin, l’agence a poursuivi sa politique ambitieuse en matière de contrôle f
 Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements du 12e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
-
-## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Artois-Picardie au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p047-t104 pages=47 -->
-Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Artois-Picardie au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Artois-Picardie au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2026 (projection = BR1 2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1334,12 +1279,9 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
-
-## Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Artois-Picardie au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p048-t105 pages=48 -->
-Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Artois-Picardie au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Artois-Picardie au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION › 41 42 43 | en M EUROS › DESTINATION › Fonctionnement, hors amortissements, hors personnel Immobilisations Personnel | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 12e Programme › A = 6 ans › 15,60 M€ 11,10 M€ 78,30 M€ | Autorisations d'Engagement (AE) › Engagements des exercices antérieurs à l'année N soit au 31/12/2024 › C = juste années passées du programme en cours › - M€ - M€ - M€ | Autorisations d'Engagement (AE) › Engagements de l'année 2025 › D (*) › 2,68 M€ 2,27 M€ 12,24 M€ | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2025 › E = C+D › 2,68 M€ 2,27 M€ 12,24 M€ | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2024 › G › - M€ - M€ - M€ | Retraits d'AE non restituées › Annulations - Réductions de l'année 2025 › H (**) › - M€ - M€ - M€ | Retraits d'AE non restituées › Cumul des retraits d'engagement au 31/12/2025 › I = G+H › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2024 › J › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › CP de l'année 2025 › K › 1,83 M€ 1,22 M€ 12,24 M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP au 31/12/2025 › L = J+K › 1,83 M€ 1,22 M€ 12,24 M€ | Restes à payer › Situation au 31/12/2025 › M = E-I-L › 0,85 M€ 1,05 M€ - 0,00 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1570,12 +1512,9 @@ Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des pa
 56
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
-
-## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Loire-Bretagne au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p057-t104 pages=57 -->
-Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Loire-Bretagne au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Loire-Bretagne au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1618,12 +1557,9 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
-
-## Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Loire-Bretagne au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p058-t104 pages=58 -->
-Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Loire-Bretagne au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Loire-Bretagne au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION › 41 42 43 | en M EUROS › DESTINATION › Fonctionnement, hors amortissements, hors personnel Immobilisations Personnel | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 12e Programme + Actualisation des AE hors plafond › A = 6 ans › 27,50 M€ 20,60 M€ 180,90 M€ | Autorisations d'Engagement (AE) › Engagements des exercices antérieurs à l'année N soit au 31/12/2024 › C = juste années passées du programme en cours › - M€ - M€ - M€ | Autorisations d'Engagement (AE) › Engagements de l'année 2025 › D (*) › 4,20 M€ 2,27 M€ 24,75 M€ | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2025 › E = C+D › 4,20 M€ 2,27 M€ 24,75 M€ | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2024 › G › - M€ - M€ - M€ | Retraits d'AE non restituées › Annulations - Réductions de l'année 2025 › H (**) › - M€ - M€ - M€ | Retraits d'AE non restituées › Cumul des retraits d'engagement au 31/12/2025 › I = G+H › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2024 › J › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › CP de l'année 2025 › K › 3,58 M€ 1,93 M€ 24,75 M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP au 31/12/2025 › L = J+K › 3,58 M€ 1,93 M€ 24,75 M€ | Restes à payer › Situation au 31/12/2025 › M = E-I-L › 0,62 M€ 0,34 M€ - M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1651,7 +1587,6 @@ Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 # 6. Agence de l’eau Rhin-Meuse
 
@@ -1680,7 +1615,6 @@ Le 12e programme d’intervention portant sur la période 2025-2030 prévoit un 
 En termes de gouvernance, le comité de bassin Rhin-Meuse a mis en place, en son sein, des commissions spécialisées pour préparer ses travaux et élargir la concertation au plus près des territoires. Par délégation du conseil d’administration, la commission des aides financières, composée des administrateurs, délibère sur l’attribution des aides financières accordées aux personnes publiques et privées. La commission des programmes, commission mixte du conseil d’administration et du comité de bassin, est chargée, quant à elle, de faire des propositions sur la préparation ou la révision du programme pluriannuel d’activité de l’agence de l’eau Rhin-Meuse.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 Le siège de l’Agence de l’eau Rhin-Meuse est situé à Rozérieulles, dans l’agglomération messine.
 
@@ -1713,7 +1647,6 @@ En complément, des opérations non budgétaires font l’objet d’encaissement
 [^10]: 10 https://cdi.eau-rhin-meuse.fr/GEIDEFile/Rapport_d_activi.pdf?Archive=264072408225&File=Rapport_d_activite_2026_pdf
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 ## 6.2.2. Dépenses
 
@@ -1744,7 +1677,6 @@ L’équilibre financier de l’agence, tenant compte du déficit budgétaire ai
 [^11]: 11 La comparaison directe avec 2024 doit être relativisée : depuis le 1er janvier 2025, certaines dépenses engagées pour réaliser les missions d’intervention sous maitrise d’ouvrage agence sont imputées en fonctionnement et non plus en intervention, à la suite d’un changement de méthode comptable. Cela augmente facialement ces dépenses de fonctionnement de 8,1 M€ et limite la comparaison directe avec 2024. Les dépenses de fonctionnement proprement dites de l’agence (ligne 41) s’établissent à 3 M€ en CP, soit 93 % des 3,3 M€ prévus.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 Le fonds de roulement s’établit à 36,7 M€ fin 2025, en diminution de 30,6 M€ sur l’exercice. Il convient de souligner que le niveau du fonds de roulement et de la trésorerie revient ainsi à un ordre de grandeur comparable à celui observé avant 2019 (à la fin du 10e programme). Une vigilance renforcée est mise en place pour veiller à ne pas exposer l’agence à une nouvelle dégradation dans les années à venir qui constituerait un risque pour faire face aux demandes de paiement présentées.
 
@@ -1757,7 +1689,6 @@ A ces RAP, s’ajoutent 0,4 M€ de restes à décaisser au titre des avances re
 Le tableau ci-après illustre les données 2025 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Rhin-Meuse.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 <!-- tableau id=p063-t071 pages=63 -->
 | Dépenses Personnel (AE=CP) dont charges de pensions civiles (AE=CP) Fonctionnement Intervention Investissement Total des dépenses AE et CP SOLDE BUDGETAIRE (excédent) Recettes Recettes globalisées Subventions pour charges de service public Autres financements de l'Etat Fiscalité affectée | BI 2025 AE CP 15 004 000 15 004 000 215 100 215 100 13 946 000 15 108 000 189 514 000 168 248 000 2 400 000 3 400 000 220 864 000 201 760 000 177 500 000 | BR1 2025 AE CP 15 004 000 15 004 000 | BR1 2025 AE CP 15 004 000 15 004 000 | BR2 2025 AE CP 14 300 000 14 300 000 215 100 215 100 13 946 000 15 108 000 192 844 394 158 028 394 1 900 000 2 600 000 222 990 394 190 036 394 163 035 422 | CF 2025 AE CP 13 759 321 13 759 321 284 463 284 463 13 552 287 12 794 095 191 885 016 154 166 961 1 433 693 2 115 635 220 630 316 182 836 011 162 601 530 |
@@ -1791,7 +1722,6 @@ L’agence s’est engagée en matière d’interventions à hauteur de 167,4 M�
 - 49,7 M€ (pour 62,3 M€ prévus initialement) dans le domaine 2 « mesures générales de gestion de l’eau », soit 13,3 % des prévisions 2025-2030 ;
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 - 107,5 M€ (pour 95 M€ prévus initialement) dans le domaine 3 « mesures territoriales de gestion de l’eau et de la biodiversité », soit 18,5 % ambitions du 12e programme, et dont 32,4 M€ (pour 28 M€ prévus initialement) pour la restauration et gestion des milieux ;
 
@@ -1830,7 +1760,6 @@ La consommation des CP spécifiques aux interventions à hauteur de 129,6 M€ (
 A périmètre constant, le paiement des aides est en diminution de 16 % en 2025 (129,6 M€) par rapport à 2024 (154,2 M€). Afin de garantir une trésorerie minimum nécessaire au début d’année 2026, durant lequel peu d’encaissements de redevances sont escomptés, 5 M€ ont été désinscrits en budget rectificatif. Cependant, les dépenses 2025 suivent les tendances observées sur les années 2021 et 2022, les exercices 2023 et 2025 ayant été exceptionnels en raison de l’application de taux de 1er acompte attractifs facilitant la mise en œuvre des travaux dans un contexte économique difficile. En outre, le rythme des demandes de paiement dépend des maitres d’ouvrage et de la conduite de leurs projets aidés, ainsi que de leur célérité dans les demandes de versements des aides en fonction de l’état d’avancement des travaux.
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 ## 6.3.3. Recettes de redevances encaissées
 
@@ -1845,12 +1774,9 @@ Par ailleurs, l’agence poursuit sa politique ambitieuse en matière de contrô
 Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 12e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
-
-## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhin-Meuse au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p066-t104 pages=66 -->
-Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhin-Meuse au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhin-Meuse au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2026 (projection = BR1 2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1895,12 +1821,9 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
-
-## Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Rhin-Meuse au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p067-t104 pages=67 -->
-Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Rhin-Meuse au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Rhin-Meuse au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION › 41 42 43 | en M EUROS › DESTINATION › Fonctionnement, hors amortissements, hors personnel Immobilisations Personnel | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 12e Programme › A = 6 ans › 18,30 M€ 15,10 M€ 94,13 M€ | Autorisations d'Engagement (AE) › Engagements des exercices antérieurs à l'année N soit au 31/12/2024 › C = juste années passées du programme en cours › - M€ - M€ - M€ | Autorisations d'Engagement (AE) › Engagements de l'année 2025 › D (*) › 3,05 M€ 1,43 M€ 13,76 M€ | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2025 › E = C+D › 3,05 M€ 1,43 M€ 13,76 M€ | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2024 › G › - M€ - M€ - M€ | Retraits d'AE non restituées › Annulations - Réductions de l'année 2025 › H (**) › - M€ - M€ - M€ | Retraits d'AE non restituées › Cumul des retraits d'engagement au 31/12/2025 › I = G+H › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2024 › J › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › CP de l'année 2025 › K › 2,12 M€ 1,24 M€ 13,76 M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP au 31/12/2025 › L = J+K › 2,12 M€ 1,24 M€ 13,76 M€ | Restes à payer › Situation au 31/12/2025 › M = E-I-L › 0,93 M€ 0,20 M€ - M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1922,7 +1845,6 @@ Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 # 7. Agence de l’eau Rhône-Méditerranée Corse
 
@@ -1963,7 +1885,6 @@ Le SDAGE 2022-2027 du bassin de Corse fixe six orientations fondamentales :
 - Anticiper et s’adapter au changement climatique ;
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 - Assurer l’équilibre quantitatif de la ressource en eau,
 
@@ -2000,7 +1921,6 @@ Les redevances collectées en 2025 correspondent principalement aux assiettes et
 [^12]: 12 https://www.eaurmc.fr/upload/docs/application/pdf/2026-07/aermc-2026-rapport-activites-2025-v8-bigbang-web.pdf
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 Aucun reversement au budget général de l’État au titre du plafond annuel de redevances, en application de l’article 46 de loi de finances pour 2012, n’a par ailleurs été effectué en 2025 malgré des recettes de redevances encaissées nettes supérieures au plafond annuel fixé pour l’agence de l’eau Rhône-Méditerranée-Corse. En effet, ce dépassement n’a toutefois pas engendré de reversement au budget général de l’État du fait que le plafond global des taxes affectées aux agences de l’eau n’a pas été atteint.
 
@@ -2033,7 +1953,6 @@ Ces dépenses se répartissent par enveloppes présentées dans le tableau ci-ap
 - L’enveloppe « fonctionnement » (dont le périmètre a changé par rapport à celui de
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 2024 comme précédemment expliqué13), exécutée à 92,6 % en AE et 87,2 % en CP des prévisions rectifiées, atteint 28,7 M€ en CP (32,9 M€ prévus). Il convient de préciser que les charges de régularisation de 3,8 M€ (5 M€ prévus), inclues dans cette enveloppe, non maitrisables et variables d’une année sur l’autre, concernent essentiellement des annulations ou réductions de redevances sur exercices antérieurs ;
 
@@ -2062,7 +1981,6 @@ Après prise en compte des opérations non budgétaires, le prélèvement sur la
 [^13]: 13 La comparaison directe avec 2024 doit être relativisée : depuis le 1er janvier 2025, certaines dépenses engagées pour réaliser les missions d’intervention sous maitrise d’ouvrage agence sont imputées en fonctionnement et non plus en intervention. Les dépenses de fonctionnement proprement dites de l’agence (ligne 41) s’établissent à 6,1 M€ en CP, soit 86,2 % des 7,1 M€ prévus.
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 Il convient de souligner ici que la forte baisse de la trésorerie durant les 4 premiers mois de l’année, avec un point bas à 30,3 M€ en avril, s’explique par différents facteurs et notamment un niveau de trésorerie au 1er janvier 2025 inférieur de 62,8 M€ par rapport à celui du 1er janvier 2024, tout en maintenant des décaissements importants sur le 1er trimestre (170,3 M€), notamment celui de février de 20 M€ de contribution à l’OFB. À fin avril, les décaissements d’aides supérieurs (+21,6 M€) et les encaissements de redevances inférieurs (-3,7 M€) expliquent le décrochage de l’évolution de la trésorerie. Afin de permettre les forts décaissements prévus en juillet, notamment le versement du 1er acompte du prélèvement de l’Etat (5,9 M€) et le 2nd acompte de contribution OFB à l’OFB (33,7 M€), il a été décidé en mars d’anticiper l’émission de 40 M€ de redevances traduisant le pic de trésorerie au 30 juin. À compter du mois d’août, l’exécution demeure assez proche des prévisions. Comme évoqué supra, l’émission de 15 M€ supplémentaires liés à la redevance consommation d’eau potable a permis de minimiser l’impact du prélèvement de l’Etat de 16 M€ sur la trésorerie. Les recettes fléchées (France relance, Fonds vert et Fonds éolien en mer) inférieures de 14,6 M€ aux prévisions n’ont pas d’impact réel, les dépenses fléchées correspondantes étant également inférieures de 13,7 M€.
 
@@ -2075,7 +1993,6 @@ Le niveau final des restes à payer (RAP) au 31/12/2025 s’établis à 1 106,9 
 Le tableau ci-après illustre les données 2025 relatives aux recettes et dépenses budgétaires de l’agence de l’eau Rhône-Méditerranée-Corse.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 <!-- tableau id=p073-t071 pages=73 -->
 | Dépenses Personnel (AE=CP) dont charges de pensions civiles (AE=CP) Fonctionnement Intervention Investissement Total des dépenses AE et CP SOLDE BUDGETAIRE (excédent) Recettes Recettes globalisées Subventions pour charges de service public Autres financements de l'Etat Fiscalité affectée | BI 2025 AE CP 31 542 174 31 542 174 1 186 569 1 186 569 29 774 591 29 776 351 618 416 788 558 670 156 4 713 058 5 493 058 684 446 611 625 481 739 571 618 594 | BR1 2025 AE CP 31 397 552 31 397 552 | BR1 2025 AE CP 31 397 552 31 397 552 | BR1 2025 ajusté AE CP 31 397 552 31 397 552 1 186 569 1 186 569 32 822 691 32 904 076 618 477 088 560 007 325 4 713 058 5 493 058 687 410 389 629 802 011 577 650 841 | CF 2025 AE CP 29 536 751 29 536 751 1 307 958 1 307 958 30 394 083 28 703 039 613 444 352 557 917 916 3 051 851 3 771 792 676 427 037 619 929 498 580 242 557 |
@@ -2114,7 +2031,6 @@ L’agence s’est ainsi engagée en matière d’interventions à hauteur de 50
 - 6,8 M€ (2,8 M€ prévus initialement) au titre du Fonds vert pour la renaturation en villes ;
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 - 1,6 M€ (6 M€ prévus initialement) pour la stratégie nationale biodiversité.
 
@@ -2153,7 +2069,6 @@ Ces paiements se caractérisent par une forte consommation sur les subventions c
 - Le domaine 3 représente la moitié des CP sur les aides, là encore supérieurs à ceux de 2024 (227,1 M€). On observe notamment des paiements élevés sur les destinations LP24 - Milieux aquatiques (87,8 M€), LP16 - Pluvial (55,4 M€) et LP21 - Gestion ressource (46,2 M€), et à l’inverse une importante sous consommation sur la destination LP18 - Agriculture avec 19,8 M€ bien inférieure aux prévisions 2025 de 28,6 M€, due aux modalités de gestion particulières des conventions de mandat.
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 ## 7.3.3. Recettes de redevances encaissées
 
@@ -2182,12 +2097,9 @@ Par ailleurs, l’agence poursuit sa politique ambitieuse en matière de contrô
 Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 12e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
-
-## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhône-Méditerranée-Corse au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p076-t104 pages=76 -->
-Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhône-Méditerranée-Corse au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhône-Méditerranée-Corse au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI 2026) › AE | 2026 (projection = BR1 2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2231,12 +2143,9 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
-
-## Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Rhône-Méditerranée-Corse au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p077-t104 pages=77 -->
-Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Rhône-Méditerranée-Corse au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Rhône-Méditerranée-Corse au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION › 41 42 43 | en M EUROS › DESTINATION › Fonctionnement, hors amortissements, hors personnel Immobilisations Personnel | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 12e Programme › A = 6 ans › 40,80 M€ 24,70 M€ 202,50 M€ | Autorisations d'Engagement (AE) › Engagements des exercices antérieurs à l'année N soit au 31/12/2024 › C = juste années passées du programme en cours › - M€ - M€ - M€ | Autorisations d'Engagement (AE) › Engagements de l'année 2025 › D (*) › 6,00 M€ 3,05 M€ 29,54 M€ | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2025 › E = C+D › 6,00 M€ 3,05 M€ 29,54 M€ | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2024 › G › - M€ - M€ - M€ | Retraits d'AE non restituées › Annulations - Réductions de l'année 2025 › H (**) › - M€ - M€ - M€ | Retraits d'AE non restituées › Cumul des retraits d'engagement au 31/12/2025 › I = G+H › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2024 › J | Crédits de paiement (CP) du 12ème Programme › CP de l'année 2025 › K › 4,87 M€ 2,82 M€ 29,54 M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP au 31/12/2025 › L = J+K › 4,87 M€ 2,82 M€ 29,54 M€ | Restes à payer › Situation au 31/12/2025 › M = E-I-L › 1,13 M€ 0,23 M€ - M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2258,7 +2167,6 @@ Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 # 8. Agence de l’eau Seine-Normandie
 
@@ -2279,7 +2187,6 @@ Le comité de bassin s’appuie sur une commission permanente des programmes et 
 Le siège de l’agence de l’eau est à Courbevoie, et l’agence dispose d’implantations également à Sens, Châlons-en-Champagne, Compiègne, Rouen, Hérouville-Saint-Clair (près de Caen).
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 ## 8.1. Bilan du contrat d’objectifs et de performance 2025-2030
 
@@ -2312,7 +2219,6 @@ Ces dépenses se répartissent par enveloppes présentées dans le tableau ci-ap
 [^14]: 14 https://www.calameo.com/agence-de-l-eau-seine-normandie/read/0040019135342f4874d26
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 - L’enveloppe « personnel », exécutée à hauteur de 99,5 % des prévisions en AE et CP, atteint 31,7 M€ en CP (31,9 M€ prévus) ;
 
@@ -2339,7 +2245,6 @@ Le tableau ci-après illustre les données 2025 relatives aux recettes et dépen
 [^15]: 15 La comparaison directe avec 2024 doit être relativisée : depuis le 1er janvier 2025, certaines dépenses engagées pour réaliser les missions d’intervention sous maitrise d’ouvrage agence sont imputées en fonctionnement et non plus en intervention. Les dépenses de fonctionnement proprement dites de l’agence (ligne 41) s’établissent à 8,1 M€ en CP, soit 89 % des 9,1 M€ prévus.
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 <!-- tableau id=p081-t071 pages=81 -->
 | Dépenses Personnel (AE=CP) dont charges de pensions civiles (AE=CP) Fonctionnement Intervention Investissement Total des dépenses AE et CP SOLDE BUDGETAIRE (excédent) Recettes Recettes globalisées Subventions pour charges de service public Autres financements de l'Etat | BI 2025 AE CP 35 616 482 35 616 482 1 714 295 1 714 295 24 239 729 24 497 074 706 904 754 687 404 575 8 079 840 7 088 388 774 840 805 754 606 519 588 584 300 | BR1 2025 AE CP 35 616 482 35 616 482 | BR1 2025 AE CP 35 616 482 35 616 482 | BR2 2025 AE CP 31 856 443 31 856 443 1 627 888 1 627 888 43 887 051 44 379 046 682 406 178 695 895 813 5 805 036 4 801 887 763 954 709 776 933 189 635 523 041 | CF 2025 AE CP 31 682 571 31 707 256 1 631 761 1 631 761 42 522 842 41 120 740 673 534 631 700 260 830 4 970 647 3 731 738 752 710 691 776 820 564 643 068 119 |
@@ -2374,7 +2279,6 @@ Cette année 2025 constituait la première année du 12e programme et les taux d
 Ainsi, les interventions d’un montant global d’autorisations d’engagement 514,8 M€ (548,2 M€ prévus initialement), hors contribution à l’OFB de 158,7 M€, se répartissent comme suit :
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 - 23,9 M€ dans le domaine 1 « actions de connaissance, de planification et de gouvernance », sur un total de 40,7 M€ (16,8 M€ en fonctionnement) pour 39,9 M€ prévus initialement, soit 17,3 % des dotations totales prévues sur 6 ans ;
 
@@ -2403,7 +2307,6 @@ L’analyse de l’exécution des engagements permet de dégager les points sail
 À ces interventions sous forme de subventions, consommant des autorisations d’engagement, s’ajoutent les aides octroyées sous forme d’avances remboursables de 28,1 M€ (46,2 M€ prévus) en 2025, tous domaines d’intervention confondus.
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 ## 8.3.2. Paiements relatifs aux interventions
 
@@ -2438,7 +2341,6 @@ Le montant total de redevances encaissées par l’agence de l’eau Seine-Norma
 Ces produits sont constitués de l'ensemble des redevances encaissées au cours de l’exercice 2025 (du 1er janvier au 31 décembre 2025), quelle que soit l’année d’activité à laquelle elles correspondent. Ces encaissements de redevances au titre de l’exercice 2025 de 656,5 M€ (hors majorations) sont légèrement inférieurs à ceux constatés en 2024 (– 17,7 M€, soit – 4,1 %) mais très légèrement supérieurs aux prévisions du budget rectificatif (+ 7,5 M€, soit + 1,15 %). Ce bilan, présenté sur l’exercice comptable, est à distinguer de celui des redevances encaissées entre le 20 décembre 2024 et le 19 décembre 2025, au titre du respect du plafond de recettes fixé pour les six agences de l’eau et de la cible fixée pour chaque agence, en application de l’article 46 de la loi de finances pour 2012. Ce montant, calculé entre le 20 décembre 2024 et le 19 janvier 2025, atteint 656,2 M€ hors majorations, remboursements de redevances et rémunérations des distributeurs, alors que le plafond fixé pour 2025 était de 685,1 M€.
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 Comme explicité précédemment, la comparaison des recettes de redevances entre 2024 et 2025 s’avère délicate suite à l’entrée en vigueur de la réforme au 1er janvier 2025. Dès lors, on constate une évolution de la répartition des encaissements de redevances par usage dès 2025 pour cette raison. Ainsi, les soldes des redevances pollution et collecte domestiques ne représentent plus que 36 % des redevances encaissées, au profit des encaissements constatés au titre de la nouvelle redevance consommation d’eau potable représentant également 36 % des encaissements. Il convient ici de souligner l’effet positif de la politique de conventionnement liée à la nouvelle redevance « consommation d’eau potable » ainsi qu’un tarif élevé de cette dernière pour cette 1ère année d’application de la réforme qui conduisent à constater un niveau d’encaissement en année 2025 des redevances 2025 de 50,4 % (contre 48,9 % au budget 2024).
 
@@ -2461,7 +2363,6 @@ Ces anticipations peuvent s’expliquer notamment par les deux facteurs suivants
 - L’ensemble des redevances concernant les industriels ont été instruites et émises en 2025, mais avec des échéances de paiement fixées en 2026. Cependant de nombreux redevables avaient prévu cette charge pour l’exercice 2025 et ont en conséquence réglé les sommes dues en 2025 en anticipant la date limite de paiement ;
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 - Dans le contexte de la fin effective, au 1er janvier 2026, de transferts de compétences « eau » et « assainissement », plusieurs collectivités ont anticipé le règlement de leurs redevances à échéance 2026 afin d’éviter le transfert des dettes aux structures repreneuses.
 
@@ -2472,12 +2373,9 @@ Par ailleurs, l’agence a poursuivi sa politique en matière de contrôle fisca
 Les tableaux 1 et 2 ci-après présentent la synthèse des engagements et des paiements relatifs au 12e programme, ainsi que les restes à payer et à décaisser sur le programme en cours.
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
-
-## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Seine-Normandie au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p086-t104 pages=86 -->
-Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Seine-Normandie au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Seine-Normandie au titre du 12e programme d’intervention – Réalisations 2025_Prévisions 2026-2030 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION | + | 2025 (exécuté) › AE | 2026 (projection = BI2026) › AE | 2027 (projection) › AE | 2028 (projection) › AE | 2029 (projection) › AE | 2030 (projection) › AE | Total › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2521,12 +2419,9 @@ Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engage
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
-
-## Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Seine-Normandie au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 <!-- tableau id=p087-t104 pages=87 -->
-Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Seine-Normandie au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en cours de l’agence Seine-Normandie au 31 décembre 2025 (en M€) - (source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | DESTINATION › 41 42 43 | en M EUROS › DESTINATION › Fonctionnement, hors amortissements, hors personnel Immobilisations Personnel | Autorisations d'Engagement (AE) › Total des dotations d'AE initiales du 12e Programme › A = 6 ans › 52,04 M€ 34,00 M€ 209,36 M€ | Autorisations d'Engagement (AE) › Engagements des exercices antérieurs à l'année N soit au 31/12/2024 › C = juste années passées du programme en cours › - M€ - M€ - M€ | Autorisations d'Engagement (AE) › Engagements de l'année 2025 › D (*) › 8,30 M€ 4,97 M€ 31,68 M€ | Autorisations d'Engagement (AE) › Cumul des AE au 31/12/2025 › E = C+D › 8,30 M€ 4,97 M€ 31,68 M€ | Retraits d'AE non restituées › Cumul des retraits d'engagment des années antérieures à l'année N soit au 31/12/2024 › G › - M€ - M€ - M€ | Retraits d'AE non restituées › Annulations - Réductions de l'année 2025 › H (**) › - M€ - M€ - M€ | Retraits d'AE non restituées › Cumul des retraits d'engagement au 31/12/2025 › I = G+H › - M€ - M€ - M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP des années antérieures à l'année N soit au 31/12/2024 › J | Crédits de paiement (CP) du 12ème Programme › CP de l'année 2025 › K › 8,09 M€ 3,73 M€ 31,68 M€ | Crédits de paiement (CP) du 12ème Programme › Cumul des CP au 31/12/2025 › L = J+K › 8,09 M€ 3,73 M€ 31,68 M€ | Restes à payer › Situation au 31/12/2025 › M = E-I-L › 0,22 M€ 1,24 M€ 0,00 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2548,7 +2443,6 @@ Tableau 2 : Suivi des engagements et des paiements relatifs au 12e programme en 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 # 9. Annexes
 
@@ -2585,7 +2479,6 @@ Ils intègrent par ailleurs les mesures annoncées par le Président de la Répu
 Ces programmes portent une ambition renouvelée et des moyens renforcés. Dotés d’une capacité d’aide de plus de 2 milliards d’euros par an, ils visent à accompagner la transition écologique des territoires en réponse aux défis majeurs de la restauration du bon état des eaux, de la reconquête de la biodiversité et de l’adaptation au changement climatique. Aussi, le plafond global encadrant le montant pluriannuel des dépenses des 12es programmes d’intervention des agences de l’eau, sur la période 2025-2030, a fait l’objet d’un arrêté interministériel du 23 mai 2025, publié au Journal Officiel le 7 juin 2025.
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 Les engagements au titre des avances remboursables ont ainsi été plafonnés à hauteur de 0,688 Md€ et les autorisations d’engagement à hauteur de 13,979 Md€ réparties suivant leur nature :
 
@@ -2631,7 +2524,6 @@ Les domaines d’intervention sont définis selon une nomenclature par ligne pro
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 <!-- tableau id=p091-t071 pages=91 -->
 | Domaines / Lignes Programme | Contenu (items principaux) |
@@ -2657,7 +2549,6 @@ Les domaines d’intervention sont définis selon une nomenclature par ligne pro
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 ## 9.2. Les taxes affectées aux agences de l’eau
 
@@ -2698,7 +2589,6 @@ II ter. - (Abrogé).
 III. Le seuil mentionné au II bis est fixé par décret, dans les limites suivantes :
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 <!-- tableau id=p093-t071 pages=93 -->
 | Eléments constitutifs de la pollution | Unité | Seuils de suivi régulier des rejets › Minimal | Seuils de suivi régulier des rejets › Maximal |
@@ -2717,7 +2607,7 @@ III. Le seuil mentionné au II bis est fixé par décret, dans les limites suiva
 <!-- /tableau -->
 
 <!-- tableau id=p093-t467 pages=93-94 -->
-IV.- Pour chaque élément constitutif de la pollution, le tarif maximum de la redevance et le seuil au-dessous duquel la redevance n'est pas due sont fixés comme suit :
+- **Titre** : IV.- Pour chaque élément constitutif de la pollution, le tarif maximum de la redevance et le seuil au-dessous duquel la redevance n'est pas due sont fixés comme suit :
 
 | Eléments constitutifs de la pollution | Tarif (en euros par unité) | Seuils |
 | --- | --- | --- |
@@ -2741,7 +2631,6 @@ IV.- Pour chaque élément constitutif de la pollution, le tarif maximum de la r
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 Ces tarifs maximums sont indexés sur l'inflation dans les conditions prévues à l'article L. 213-10-1 A.
 
@@ -2774,7 +2663,6 @@ Toutefois, la redevance ne s'applique pas :
 II. L'assiette de la redevance est la masse des substances perfluoroalkylées et polyfluoroalkylées contenues dans l'eau rejetée par le redevable au cours d'une année civile, déduction faite de la masse de ces substances contenue dans l'eau prélevée par le redevable pour la réalisation de son activité au cours de cette période.
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 Il appartient au redevable de justifier de la masse des substances taxables déjà présente dans l'eau prélevée pour la réalisation de son activité.
 
@@ -2809,11 +2697,12 @@ Selon l’article L. 213-10-3 du code de l’environnement, dans sa version en v
 Les activités d'élevage s'entendent de celles portant sur des animaux d'élevage, au sens de l'article 3 du règlement (CE) n° 1069/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et abrogeant le règlement (CE) n° 1774/2002 du 3 octobre 2002 (règlement relatif aux sous-produits animaux), et dont le chargement est supérieur à 1,4 unité de gros bétail par hectare de surface agricole.
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 II. L’assiette de la redevance est égale au nombre des unités de gros bétail détenues. La conversion des effectifs animaux en unités de gros bétail s'effectue dans des conditions déterminées par arrêté conjoint des ministres chargés de l'environnement et de l'agriculture. III. Le montant de l'assiette est réputé nul lorsque le nombre des unités de gros bétail est inférieur au seuil suivant, déterminé en fonction de la zone considérée :
 
-<!-- tableau id=p096-t166 pages=96 unite="(En nombre d'unités de gros bétail.)" -->
+<!-- tableau id=p096-t166 pages=96 -->
+- **Unité** : (En nombre d'unités de gros bétail.)
+
 | Zones | Seuil minimal |
 | --- | --- |
 | Zones mentionnées aux articles 3 et 4 de la loi n° 85-30 du 9 janvier 1985 relative au développement et à la protection de la montagne | 150 |
@@ -2855,7 +2744,6 @@ Pour les personnes visées au 2° du I du présent article, l'assiette de la red
 Lorsque la tarification de l'eau ne comporte pas de terme proportionnel au volume d'eau consommé, et en l'absence de comptage de l'eau distribuée, l'assiette de la redevance est calculée sur la base d'un forfait par habitant déterminé par décret.
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 III. L'agence de l'eau fixe, dans la limite de 0,5 euro par mètre cube, un taux par unité géographique cohérente définie en tenant compte :
 
@@ -2898,7 +2786,6 @@ VI. Par dérogation à la sous-section 4 de la présente section 3 :
 1° La redevance est perçue par l'agence de l'eau auprès de l'exploitant du service qui assure la facturation de l'eau potable mentionnée à l'article L. 2224-12-4 du code général des collectivités territoriales ;
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 2° L'exploitant inclut la redevance dans le prix appliqué aux personnes abonnées au service d'eau potable. Les modalités de cette inclusion et les modalités de facturation sont déterminées par décret ;
 
@@ -2935,7 +2822,6 @@ B. - Pour l'application du a du 3° du A, le coefficient de modulation de chaque
 1° Le coefficient de performance, modulé entre 0 et 0,55, déterminé en fonction de la somme des pertes par fuites et des volumes d'eau consommés sur le réseau de distribution qui ne font pas l'objet d’un comptage rapporté à la longueur du réseau de distribution et, le cas échéant, à la densité d'abonnés ;
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 2° Le coefficient de gestion patrimoniale, modulé entre 0 et 0,25, déterminé en fonction du niveau de connaissance du réseau de transport et de distribution d'eau potable et de la programmation d'actions visant à améliorer et pérenniser ses performances.
 
@@ -2972,7 +2858,6 @@ IV. A. - Le montant de la redevance est égal au produit des facteurs suivants :
 a) Au numérateur, la somme des produits de la charge entrante en demande chimique en oxygène pendant la deuxième année précédant l'année civile mentionnée au II du présent article de chaque système d'assainissement collectif géré par le redevable par le coefficient de modulation de ce même système d'assainissement collectif déterminé, pour cette même année, dans les conditions prévues au B du présent IV ;
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 b) Au dénominateur, la somme de la charge entrante en demande chimique en oxygène, pendant cette même année, de chaque système d'assainissement collectif géré par le redevable sur la même période.
 
@@ -3005,7 +2890,6 @@ Son taux est fixé par l'agence de l'eau en fonction des priorités et des besoi
 Selon l’article R. 213-48-10 du code de l’environnement, l'assiette de la redevance prévue à l'article L. 213-10-5 est, sauf en cas d'application du troisième alinéa de cet article, le volume d'eau prélevé sur le réseau d'eau potable ou sur toute autre source retenu pour le calcul du montant de la redevance d'assainissement collectif mentionnée à l'article R. 2224-19-1 du code général des collectivités territoriales, avant application des abattements éventuels des volumes prélevés définis par un barème arrêté par la collectivité ou par une convention passée entre le service d'assainissement et l'établissement raccordé.
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 Lorsque le volume d'eaux usées rejetées au réseau d'assainissement est retenu pour le calcul de la contribution aux charges du service d'assainissement, l'assiette de la redevance est, en l'absence de transmission à l'agence des résultats de mesure de ce volume, calculée selon les dispositions de l'alinéa précédent.
 
@@ -3032,7 +2916,6 @@ II. L’assiette de la redevance est la masse de substances contenues dans les p
 2° Appartenant, en raison de leur toxicité aiguë de catégorie 1,2 ou 3 ou en raison de leur toxicité spécifique pour certains organes cibles, de catégorie 1, à la suite d'une exposition unique ou après une exposition répétée, soit en raison de leurs effets sur ou via l'allaitement, à une classe de danger prévue par le règlement (CE) n° 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 précité ;
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 3° Appartenant, en raison de leur toxicité aiguë pour le milieu aquatique de catégorie 1 ou de leur toxicité chronique pour le milieu aquatique de catégorie 1 ou 2, à une classe de danger prévue par le règlement (CE) n° 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 précité ;
 
@@ -3045,7 +2928,7 @@ II. L’assiette de la redevance est la masse de substances contenues dans les p
 Un arrêté conjoint des ministres chargés de l'environnement et de l'agriculture fixe la liste des substances relevant des 1° à 6° du présent II. ;
 
 <!-- tableau id=p102-t363 pages=102 -->
-III. Le taux de la redevance, exprimé en euros par kilogramme, est fixé selon le tableau suivant :
+- **Titre** : III. Le taux de la redevance, exprimé en euros par kilogramme, est fixé selon le tableau suivant :
 
 | Substances | Taux (en euros par kg) |
 | --- | --- |
@@ -3068,7 +2951,6 @@ Lorsqu'une substance relève d'une ou de plusieurs catégories mentionnées aux 
 Pour chacun des produits mentionnés au I, la personne détentrice de l'autorisation de mise sur le marché, responsable de la mise sur le marché, met les informations relatives à ce produit nécessaires au calcul de la redevance à la disposition des agences et offices de l'eau, des distributeurs et des prestataires de service réalisant un traitement de semences au moyen de ce produit ainsi que des responsables de la mise en marché de semences traitées au moyen de ce produit. Le responsable de la mise sur le marché de semences traitées au moyen de ce même produit met les informations relatives à ces semences nécessaires au calcul de la redevance à la disposition des agences et offices de l'eau et des distributeurs de ces semences.
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 IV. La redevance est exigible :
 
@@ -3107,7 +2989,6 @@ II. Sont exonérés de la redevance :
 7° Dans la limite d'un maximum de 5 000 mètres cubes par fontaine, les prélèvements destinés exclusivement à l'alimentation en eau des fontaines patrimoniales situées en zone de montagne, à partir d'une ressource classée en catégorie 1, ainsi que la part plafonnée de même manière, destinée à ce même usage, des prélèvements dans une ressource de cette même catégorie pour plusieurs usages. Les fontaines patrimoniales sont celles existant avant 1950 ;
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 8° Les prélèvements liés à la production d'énergie osmotique.
 
@@ -3123,8 +3004,9 @@ V. A. Pour la fixation du tarif de la redevance, les ressources en eau de chaque
 
 Le montant de la redevance est égal au produit de l'assiette d'imposition et du tarif déterminé dans les conditions prévues à l'article L. 213-9-1 par l'agence de l'eau en fonction de la catégorie des ressources en eau prélevées et de l'usage auquel donne lieu le prélèvement parmi celles et ceux mentionnés au B du présent V.
 
-<!-- tableau id=p104-t506 pages=104 unite="(En centimes d'euro par mètre cube.)" -->
-B. 1. Le tarif relatif à chaque usage, autre que l'hydroélectricité, auquel donne lieu le prélèvement est déterminé en centimes d'euros par mètre cube entre les minima et maxima suivants :
+<!-- tableau id=p104-t506 pages=104 -->
+- **Titre** : B. 1. Le tarif relatif à chaque usage, autre que l'hydroélectricité, auquel donne lieu le prélèvement est déterminé en centimes d'euros par mètre cube entre les minima et maxima suivants :
+- **Unité** : (En centimes d'euro par mètre cube.)
 
 | Usages | Catégorie 1 › Minimum | Catégorie 1 › Maximum | Catégorie 2 › Minimum | Catégorie 2 › Maximum |
 | --- | --- | --- | --- | --- |
@@ -3139,7 +3021,6 @@ B. 1. Le tarif relatif à chaque usage, autre que l'hydroélectricité, auquel d
 \2. Lorsque le prélèvement est destiné au fonctionnement d'une installation hydroélectrique, le montant de la redevance est égal au produit de l'assiette d'imposition, calculée dans les conditions prévues au 3° du VI, et du tarif déterminé, en euros par millions de mètres cube par mètre de chute, par l'agence de l'eau entre le minimum de 0,71 et le maximum de 2,52.
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 \3. Les minima et maxima mentionnés aux 1 et 2 du présent B sont indexés sur l'inflation dans les conditions prévues à l'article L. 213-10-1 A.
 
@@ -3166,7 +3047,6 @@ V ter. Le tarif de la redevance est majoré :
 V quater. Dans la limite du doublement des tarifs plafonds fixés par le présent article, les établissements publics territoriaux de bassin mentionnés à l'article L. 213-12 peuvent demander à l'agence de l'eau d'appliquer, dans le périmètre du schéma d'aménagement et de gestion des eaux sur lequel ils interviennent à la suite soit de la mise en œuvre de la procédure de reconnaissance prévue par l'arrêté du 7 février 2005 relatif à la délimitation du périmètre d'intervention de l'établissement public territorial de bassin, soit d'une création postérieure à l'adoption de la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l'environnement, une majoration du tarif des redevances pour prélèvement sur la ressource en eau mentionnées au I du présent article, les sommes ainsi recouvrées étant reversées à l'établissement public territorial de bassin sans frais de gestion.
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 La majoration du tarif de la redevance ne peut pas être supérieure à 25 % du tarif applicable dans l'unité géographique considérée. Les sommes à reverser à l'établissement ne peuvent représenter plus de 50 % des dépenses de fonctionnement de l'établissement pour le suivi et la mise en œuvre des actions à réaliser dans le périmètre du schéma.
 
@@ -3201,7 +3081,6 @@ II. L'assiette de la redevance est le volume d'eau stocké pendant la période d
 L'agence de l'eau fixe, dans chaque bassin, la période d'étiage en fonction du régime des cours d'eau.
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 III. Le taux de la redevance est fixé par l'agence dans la limite d'un plafond de 0,01 euro par mètre cube.
 
@@ -3246,14 +3125,11 @@ Un décret détermine les modalités du versement du produit de cette redevance 
 ## Tableaux de suivi des recettes de redevances encaissées – Réalisations 2025_Prévisions 2026-2030 de chaque agence de l’eau
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 ## Suivi des redevances encaissées de l’Agence de l’eau Adour-Garonne – Réalisations 2025_Prévisions 2026-2030 (en M€)
 
-## (Source : MTE/DGALN/DEB/CASP-Opérateurs)
-
 <!-- tableau id=p108-t110 pages=108 -->
-(Source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : (Source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | en Millions d'EUROS › Redevances pour pollution de l'eau d'origine non domestique Industries Elevage | 2025 (BI) › 5,80 M€ 0,20 M€ | 2025 (dernier BR ajusté) › 5,80 M€ 0,20 M€ | 2025 (exécuté) › 5,75 M€ 0,16 M€ | 2026 (BI) › 5,40 M€ 0,20 M€ | 2026 (projection = BI2026 ajusté non voté) › 5,40 M€ 0,20 M€ | 2027 (projection) › 5,80 M€ 0,20 M€ | 2028 (projection) › 5,80 M€ 0,20 M€ | 2029 (projection) › 5,80 M€ 0,20 M€ | 2030 (projection) › 5,80 M€ 0,20 M€ | Total › 34,35 M€ 1,16 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3291,14 +3167,11 @@ Un décret détermine les modalités du versement du produit de cette redevance 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 ## Suivi des redevances encaissées de l’Agence de l’eau Artois-Picardie – Réalisations 2025_Prévisions 2026-2030 (en M€)
 
-## (Source : MTE/DGALN/DEB/CASP-Opérateurs)
-
 <!-- tableau id=p109-t110 pages=109 -->
-(Source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : (Source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | en Millions d'EUROS › Redevances pour pollution de l'eau d'origine non domestique Industries Elevage | 2025 (BI) › 4,31 M€ 0,25 M€ | 2025 (dernier BR ajusté) › 4,31 M€ 0,25 M€ | 2025 (exécuté) › 5,31 M€ 0,27 M€ | 2026 (BI) › 3,15 M€ 0,26 M€ | 2026 (projection = BR1) › 3,15 M€ 0,26 M€ | 2027 (projection) › 3,03 M€ 0,25 M€ | 2028 (projection) › 2,92 M€ 0,25 M€ | 2029 (projection) › 2,82 M€ 0,25 M€ | 2030 (projection) › 2,73 M€ 0,25 M€ | Total › 19,96 M€ 1,53 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3334,14 +3207,11 @@ Un décret détermine les modalités du versement du produit de cette redevance 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 ## Suivi des redevances encaissées de l’Agence de l’eau Loire-Bretagne – Réalisations 2025_Prévisions 2026-2030 (en M€)
 
-## (Source : MTE/DGALN/DEB/CASP-Opérateurs)
-
 <!-- tableau id=p110-t110 pages=110 -->
-(Source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : (Source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | en Millions d'EUROS › Redevances pour pollution de l'eau d'origine non domestique Industries Elevage | 2025 (BI) › 9,60 M€ 2,60 M€ | 2025 (dernier BR ajusté) › 8,55 M€ 2,51 M€ | 2025 (exécuté) › 8,92 M€ 2,27 M€ | 2026 (BI) › 6,95 M€ 2,20 M€ | 2027 (projection) › 7,06 M€ 2,59 M€ | 2028 (projection) › 7,06 M€ 2,59 M€ | 2029 (projection) › 7,06 M€ 2,59 M€ | 2030 (projection) › 7,06 M€ 2,59 M€ | Total › 44,12 M€ 14,84 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3377,14 +3247,11 @@ Un décret détermine les modalités du versement du produit de cette redevance 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 ## Suivi des redevances encaissées de l’Agence de l’eau Rhin-Meuse – Réalisations 2025_Prévisions 2026-2030 (en M€)
 
-## (Source : MTE/DGALN/DEB/CASP-Opérateurs)
-
 <!-- tableau id=p111-t130 pages=111 -->
-(Source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : (Source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | en Millions d'EUROS › Redevances pour pollution de l'eau d'origine non domestique Industries Elevage | 2025 (BI) › 5,50 M€ 0,09 M€ | 2025 (dernier BR ajusté) › 5,21 M€ 0,09 M€ | 2025 (exécuté) › 4,99 M€ 0,10 M€ | 2026 (BI) › 3,36 M€ 0,09 M€ | 2026 (projection = BR1) › 3,36 M€ 0,09 M€ | 2027 (projection) › 4,21 M€ 0,09 M€ | 2028 (projection) › 4,05 M€ 0,09 M€ | 2029 (projection) › 3,86 M€ 0,08 M€ | 2030 (projection) › 3,76 M€ 0,08 M€ | Total › 24,23 M€ 0,52 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3420,14 +3287,11 @@ Un décret détermine les modalités du versement du produit de cette redevance 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 ## Suivi des redevances encaissées de l’Agence de l’eau Rhône-Méditerranée-Corse – Réalisations 2025_Prévisions 2026-2030 (en M€)
 
-## (Source : MTE/DGALN/DEB/CASP-Opérateurs)
-
 <!-- tableau id=p112-t130 pages=112 -->
-(Source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : (Source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | en Millions d'EUROS › Redevances pour pollution de l'eau d'origine non domestique Industries Elevage | 2025 (BI) › 10,68 M€ 0,09 M€ | 2025 (dernier BR ajusté) › 11,00 M€ 0,09 M€ | 2025 (exécuté) › 11,13 M€ 0,09 M€ | 2026 (BI) › 9,00 M€ 0,09 M€ | 2026 (projection = BR1) › 9,00 M€ 0,09 M€ | 2027 (projection) › 9,00 M€ - M€ | 2028 (projection) › 9,00 M€ - M€ | 2029 (projection) › 9,00 M€ - M€ | 2030 (projection) › 9,00 M€ - M€ | Total › 56,13 M€ 0,17 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3463,14 +3327,11 @@ Un décret détermine les modalités du versement du produit de cette redevance 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 ## Suivi des redevances encaissées de l’Agence de l’eau Seine-Normandie – Réalisations 2025_Prévisions 2026-2030 (en M€)
 
-## (Source : MTE/DGALN/DEB/CASP-Opérateurs)
-
 <!-- tableau id=p113-t110 pages=113 -->
-(Source : MTE/DGALN/DEB/CASP-Opérateurs)
+- **Titre** : (Source : MTE/DGALN/DEB/CASP-Opérateurs)
 
 | en Millions d'EUROS › Redevances pour pollution de l'eau d'origine non domestique Industries Elevage | 2025 (BI) › 13,69 M€ 0,46 M€ | 2025 (dernier BR ajusté) › 13,67 M€ 0,46 M€ | 2025 (exécuté) › 12,91 M€ 0,65 M€ | 2026 (BI) › 13,75 M€ 0,46 M€ | 2027 (projection) › 13,10 M€ 0,46 M€ | 2028 (projection) › 12,71 M€ 0,46 M€ | 2029 (projection) › 12,33 M€ 0,46 M€ | 2030 (projection) › 11,96 M€ 0,46 M€ | Total › 76,74 M€ 2,95 M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3506,7 +3367,6 @@ Un décret détermine les modalités du versement du produit de cette redevance 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
 
 ## 9.3. Les contrats d’objectifs et de performance 2025-2030 : objectifs de performance, projets stratégiques et indicateurs
 
@@ -3547,7 +3407,6 @@ Répondant aux priorités des pouvoirs publics ci-après :
 Répondant aux priorités des pouvoirs publics ci-après :
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
 
 - Accroître l’efficacité et l’efficience de l’action collective au service de la reconquête de la qualité des eaux et de la biodiversité, avec les services déconcentrés et les autres opérateurs, sous le pilotage du préfet coordonnateur de bassin en matière de politique de l’eau, du préfet de région en matière de biodiversité et du préfet coordonnateur de façade sur la mer,
 
@@ -3586,7 +3445,6 @@ Répondant aux priorités des pouvoirs publics ci-après :
 - Préserver une qualité de vie au travail pour renforcer la performance des agents.
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 ## 9.3.2. Projets stratégiques et indicateurs quantifiés / commentaires qualitatifs
 
@@ -3623,7 +3481,6 @@ Ces objectifs de performance ont été développés et déclinés sous la forme 
 - l'appui aux politiques portées par les préfets de département,
 
 <!-- p. 117 -->
-<!-- pied-page: 117 -->
 
 - l'élaboration et la mise en œuvre des PAOT "
 
@@ -3662,19 +3519,15 @@ Ces objectifs de performance ont été développés et déclinés sous la forme 
 8- Piloter une politique RH dynamique au service des agents et des missions
 
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
 
 ## 9.3.3. Bilan du contrat d’objectifs et de performance 2025-2030 par bassin hydrographique
 
 ## Tableaux de suivi des indicateurs des COP 2025-2030 de chaque agence de l’eau – Bilan 2025_Cibles 2026-2030
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
-
-## Agence de l’eau Adour-Garonne
 
 <!-- tableau id=p119-t091 pages=119-121 -->
-Agence de l’eau Adour-Garonne
+- **Titre** : Agence de l’eau Adour-Garonne
 
 | Objectifs de performance | Projets stratégiques | n° | Indicateurs de performance | Cible 2025 | Réalisation 2025 › Valeur | Cible 2026 | Cible 2027 | Cible 2028 | Cible 2029 | Cible 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3761,15 +3614,11 @@ Agence de l’eau Adour-Garonne
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- pied-page: 121 -->
 
 <!-- p. 122 -->
-<!-- pied-page: 122 -->
-
-## Agence de l’eau Artois-Picardie
 
 <!-- tableau id=p122-t091 pages=122-124 -->
-Agence de l’eau Artois-Picardie
+- **Titre** : Agence de l’eau Artois-Picardie
 
 | Objectifs de performance | Projets stratégiques | n° | Indicateurs de performance | Cible 2025 | Réalisation 2025 › Valeur | Cible 2026 | Cible 2027 | Cible 2028 | Cible 2029 | Cible 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3856,15 +3705,11 @@ Agence de l’eau Artois-Picardie
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- pied-page: 124 -->
 
 <!-- p. 125 -->
-<!-- pied-page: 125 -->
-
-## Agence de l’eau Loire-Bretagne
 
 <!-- tableau id=p125-t091 pages=125-127 -->
-Agence de l’eau Loire-Bretagne
+- **Titre** : Agence de l’eau Loire-Bretagne
 
 | Objectifs de performance | Projets stratégiques | n° | Indicateurs de performance | Cible 2025 | Réalisation 2025 › Valeur | Cible 2026 | Cible 2027 | Cible 2028 | Cible 2029 | Cible 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3954,15 +3799,11 @@ Agence de l’eau Loire-Bretagne
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- pied-page: 127 -->
 
 <!-- p. 128 -->
-<!-- pied-page: 128 -->
-
-## Agence de l’eau Rhin-Meuse
 
 <!-- tableau id=p128-t091 pages=128-130 -->
-Agence de l’eau Rhin-Meuse
+- **Titre** : Agence de l’eau Rhin-Meuse
 
 | Objectifs de performance | Projets stratégiques | n° | Indicateurs de performance | Cible 2025 | Réalisation 2025 › Valeur | Cible 2026 | Cible 2027 | Cible 2028 | Cible 2029 | Cible 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4049,15 +3890,11 @@ Agence de l’eau Rhin-Meuse
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- pied-page: 130 -->
 
 <!-- p. 131 -->
-<!-- pied-page: 131 -->
-
-## Agence de l’eau Rhône-Méditerranée-Corse
 
 <!-- tableau id=p131-t091 pages=131-133 -->
-Agence de l’eau Rhône-Méditerranée-Corse
+- **Titre** : Agence de l’eau Rhône-Méditerranée-Corse
 
 | Objectifs de performance | Projets stratégiques | n° | Indicateurs de performance | Cible 2025 | Réalisation 2025 › Valeur | Cible 2026 | Cible 2027 | Cible 2028 | Cible 2029 | Cible 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4142,15 +3979,11 @@ Agence de l’eau Rhône-Méditerranée-Corse
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- pied-page: 133 -->
 
 <!-- p. 134 -->
-<!-- pied-page: 134 -->
-
-## Agence de l’eau Seine-Normandie
 
 <!-- tableau id=p134-t091 pages=134-136 -->
-Agence de l’eau Seine-Normandie
+- **Titre** : Agence de l’eau Seine-Normandie
 
 | Objectifs de performance | Projets stratégiques | n° | Indicateurs de performance | Cible 2025 | Réalisation 2025 › Valeur | Cible 2026 | Cible 2027 | Cible 2028 | Cible 2029 | Cible 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4237,4 +4070,3 @@ Agence de l’eau Seine-Normandie
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- pied-page: 136 -->

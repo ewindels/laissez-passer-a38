@@ -260,7 +260,7 @@ Elles peuvent être classées en deux catégories, en fonction de leur caractèr
 # Depuis 2006, cinq dispositifs de primes exceptionnelles ont été créés.
 
 <!-- tableau id=p013-t265 pages=13 -->
-LES DISPOSITIFS DE PRIMES EXONÉRÉES ANTÉRIEURS À 2019
+- **Titre** : LES DISPOSITIFS DE PRIMES EXONÉRÉES ANTÉRIEURS À 2019
 
 | Intitulé | Source | Montant maximum exonéré de cotisations sociales | Champ de l’exonération | Modalités d’application |
 | --- | --- | --- | --- | --- |
@@ -269,9 +269,9 @@ LES DISPOSITIFS DE PRIMES EXONÉRÉES ANTÉRIEURS À 2019
 | ›› Prime exceptionnelle | Loi du 3 décembre 2008 en faveur des revenus du travail | 1 500 euros par salarié* | Exonération d’impôt sur le revenu lorsque la somme est affectée, en tout ou partie, à un plan d’épargne salariale | Le versement devait intervenir avant le 30 septembre 2009. |
 | ››› Bonus exceptionnel outre-mer | Loi du 27 mai 2009 pour le développement économique des outre-mer | 1 500 euros par an et par salarié | Exonération de l’ensemble des cotisations sociales | Le versement devait intervenir avant le 31 décembre 2013. |
 | ›››› Prime de partage des profits | Loi de financement rectificative de la sécurité sociale pour 2011 | 1 200 euros par an et par salarié | Exonération de l’ensemble des cotisations sociales | Négociation obligatoire dans les entreprises de plus de cinquante salariés ayant augmenté la part de rémunération du capital attribuée aux actionnaires, facultative si moins de cinquante salariés. |
-<!-- /tableau -->
 
-Source : Assemblée nationale, rapport fait au nom de la commission des affaires sociales sur le projet de loi portant mesures d’urgence économiques et sociales, par M. Olivier Véran, 19 décembre 2018.
+- **Source** : Assemblée nationale, rapport fait au nom de la commission des affaires sociales sur le projet de loi portant mesures d’urgence économiques et sociales, par M. Olivier Véran, 19 décembre 2018.
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: — 14 — -->
@@ -376,8 +376,9 @@ D’après les données fournies par l’étude d’impact du présent projet de
 
 MONTANT TOTAL ET MOYEN DE PRIME PEPA VERSÉS EN 2021 ET 2022 EN FONCTION DU
 
-<!-- tableau id=p018-t447 pages=18 unite="(en euros)" -->
-NOMBRE DE SALARIÉS DANS L’ENTREPRISE
+<!-- tableau id=p018-t447 pages=18 -->
+- **Titre** : NOMBRE DE SALARIÉS DANS L’ENTREPRISE
+- **Unité** : (en euros)
 
 | Tranche d’effectifs salariés | 2021 › Montant total de prime PEPA versé | 2021 › Montant moyen prime PEPA | 2022 › Montant total de prime PEPA versé | 2022 › Montant moyen prime PEPA |
 | --- | --- | --- | --- | --- |
@@ -389,9 +390,9 @@ NOMBRE DE SALARIÉS DANS L’ENTREPRISE
 | 250 à 499 | 101 326 748 | 463 | 65 254 099 | 423 |
 | 500 à 1 999 | 175 979 252 | 469 | 142 290 176 | 465 |
 | 2 000 et plus | 272 197 597 | 337 | 237 335 004 | 391 |
-<!-- /tableau -->
 
-Source : étude d’impact.
+- **Source** : étude d’impact.
+<!-- /tableau -->
 
 # Toujours d’après l’étude d’impact, le montant moyen de la PEPA a varié entre 2019 et 2022, s’échelonnant entre 66 et 572 euros par bénéficiaire en fonction des années.
 
@@ -401,7 +402,7 @@ Source : étude d’impact.
 MONTANTS DE PEPA VERSÉS, NOMBRE D’ÉTABLISSEMENTS L’AYANT VERSÉE ET DE
 
 <!-- tableau id=p019-t096 pages=19 -->
-BÉNÉFICIAIRES PAR AN
+- **Titre** : BÉNÉFICIAIRES PAR AN
 
 |  | Montant de la PEPA versée (en milliards d’euros) | Nombre d’établissements ayant versé une PEPA | Nombre de bénéficiaires d’une PEPA | Montant moyen de PEPA par bénéficiaire (en euros) |
 | --- | --- | --- | --- | --- |
@@ -410,9 +411,9 @@ BÉNÉFICIAIRES PAR AN
 | 2021 | 1,94 | 431 785 | 3 384 058 | 572 |
 | 2022 | 0,89 | 145 742 | 1 800 694 | 494 |
 | Total | 8,3 | 1 633 491 | 15 307 184 | 542 |
-<!-- /tableau -->
 
-Source : étude d’impact.
+- **Source** : étude d’impact.
+<!-- /tableau -->
 
 PEPA MOYENNE PAR SALARIÉ EN 2020 (EUROS)
 
@@ -756,7 +757,7 @@ Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 
 COTISATIONS ACQUITTÉES PAR LES TRAVAILLEURS INDÉPENDANTS COTISANT
 
 <!-- tableau id=p036-t135 pages=36 -->
-AU RÉEL (1), HORS LIBÉRAUX, POUR UN REVENU ÉGAL AU SMIC
+- **Titre** : AU RÉEL (1), HORS LIBÉRAUX, POUR UN REVENU ÉGAL AU SMIC
 
 |  | Taux réglementaires (%) | Taux effectifs après exonérations (%) | Montant (en euros) |
 | --- | --- | --- | --- |
@@ -771,7 +772,7 @@ AU RÉEL (1), HORS LIBÉRAUX, POUR UN REVENU ÉGAL AU SMIC
 COTISATIONS ACQUITTÉES PAR LES PROFESSIONNELS LIBÉRAUX POUR UN REVENU
 
 <!-- tableau id=p036-t270 pages=36 -->
-ÉGAL AU SMIC
+- **Titre** : ÉGAL AU SMIC
 
 | Risques | Taux réglementaires (%) | Taux effectifs après exonérations (%) | Montant en euros |
 | --- | --- | --- | --- |
@@ -787,7 +788,7 @@ COTISATIONS ACQUITTÉES PAR LES PROFESSIONNELS LIBÉRAUX POUR UN REVENU
 COTISATIONS ACQUITTÉES PAR LES CHEFS D’EXPLOITATION OU D’ENTREPRISE
 
 <!-- tableau id=p036-t412 pages=36 -->
-AGRICOLE À TITRE PRINCIPAL OU EXCLUSIF POUR UN REVENU ÉGAL AU SMIC
+- **Titre** : AGRICOLE À TITRE PRINCIPAL OU EXCLUSIF POUR UN REVENU ÉGAL AU SMIC
 
 | Risques | Taux réglementaires (%) | Taux effectifs après exonérations (%) | Montant en euros |
 | --- | --- | --- | --- |
@@ -799,9 +800,9 @@ AGRICOLE À TITRE PRINCIPAL OU EXCLUSIF POUR UN REVENU ÉGAL AU SMIC
 | Vieillesse complémentaire obligatoire | 4,00 | 4,92 | 769 |
 | Famille | 3,10 | 0,00 | 0 |
 | AT-MP (cotisation pivot) | Forfaitaire modulable | 3,02 | 472 |
-<!-- /tableau -->
 
-Source : étude d’impact.
+- **Source** : étude d’impact.
+<!-- /tableau -->
 
 ### B. LES EXONÉRATIONS DE COTISATIONS SOCIALES
 
@@ -909,7 +910,7 @@ Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 
 TAUX DE COTISATION POUR LES MICRO-ENTREPRENEURS BÉNÉFICIAIRES DU
 
 <!-- tableau id=p041-t249 pages=41 -->
-DISPOSITIF ACRE EN FONCTION DU TYPE D’ACTIVITÉ
+- **Titre** : DISPOSITIF ACRE EN FONCTION DU TYPE D’ACTIVITÉ
 
 | Activité | Taux de cotisation jusqu’à la fin du 3e trimestre suivant la date d’inscription | Taux plein en régime de croisière |
 | --- | --- | --- |
@@ -917,9 +918,9 @@ DISPOSITIF ACRE EN FONCTION DU TYPE D’ACTIVITÉ
 | › Prestations de services (BIC ou BNC) ou professions libérales non règlementées (BNC) | 11 % | 22 % |
 | › Professions libérales relevant de la Cipav (BNC) | 12,10 % | 22,20 % |
 | › Location de meublés de tourisme classés | 3 % | 6 % |
-<!-- /tableau -->
 
-Source : URSSAF.
+- **Source** : URSSAF.
+<!-- /tableau -->
 
 # L’Acre n’exonère pas du paiement de la CSG, de la CRDS, de la contribution à la formation professionnelle, de la Curps (1) (pour les professionnels de santé) et de la retraite complémentaire obligatoire (pour les artisans et commerçants).
 
@@ -1040,7 +1041,7 @@ correspondant à 60 % (1) du PASS, soit l’équivalent du niveau actuel de coti
 - une baisse de la cotisation au titre des indemnités journalières, de 0,85 % à 0,50 % pour les artisans commerçants (3).
 
 <!-- tableau id=p047-t160 pages=47 -->
-– une baisse de la cotisation au titre des indemnités journalières, de 0,85 % à 0,50 % pour les artisans commerçants (3).
+- **Titre** : – une baisse de la cotisation au titre des indemnités journalières, de 0,85 % à 0,50 % pour les artisans commerçants (3).
 
 |  | Situation actuelle | Situation proposée |
 | --- | --- | --- |
@@ -1221,14 +1222,14 @@ Sous la précédente législature, la majorité présidentielle s’est employé
 ÉVOLUTION DU NOMBRE D’ACCORDS D’INTÉRESSEMENT
 
 <!-- tableau id=p055-t481 pages=55 -->
-CONCLUS ENTRE 2017 ET 2020
+- **Titre** : CONCLUS ENTRE 2017 ET 2020
 
 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
 | 18 540 | 20 630 | 23 690 | 27 790 |
-<!-- /tableau -->
 
-Source : direction générale du travail.
+- **Source** : direction générale du travail.
+<!-- /tableau -->
 
 (1) Article L. 136-1-1 du code de la sécurité sociale. (2) Article 231 du code général des impôts. (3) Article L. 3315-1 du code du travail. (4) Article L. 3315-2 du code du travail. (5) Étude d’impact du projet de loi, p. 6.
 
@@ -1275,8 +1276,9 @@ Ce frémissement ne suffit pas à battre en brèche le constat selon lequel ce d
 
 PART DES SALARIÉS AYANT ACCÈS À UN DISPOSITIF DE PARTICIPATION,
 
-<!-- tableau id=p058-t106 pages=58 unite="(En %)" -->
-D’INTÉRESSEMENT OU D’ÉPARGNE SALARIALE EN 2020
+<!-- tableau id=p058-t106 pages=58 -->
+- **Titre** : D’INTÉRESSEMENT OU D’ÉPARGNE SALARIALE EN 2020
+- **Unité** : (En %)
 
 | Taille d’entreprise | Participation | Intéressement | PEE | Perco | Au moins un dispositif |
 | --- | --- | --- | --- | --- | --- |
@@ -1288,9 +1290,9 @@ D’INTÉRESSEMENT OU D’ÉPARGNE SALARIALE EN 2020
 | 500 à 999 salariés | 67,6 | 54,1 | 65,0 | 35,6 | 77,8 |
 | 1 000 salariés ou plus | 70,0 | 69,2 | 82,8 | 56,4 | 88,5 |
 | Ensemble | 39,2 | 34,4 | 44,3 | 25,1 | 52,8 |
-<!-- /tableau -->
 
-Champ : ensemble des entreprises privées hors agriculture, particuliers employeurs et activités extraterritoriales ; France, hors Mayotte. Source : Dares, enquêtes ACEMO-PIPA et ACEMO-TPE 2021.
+- **Champ** : ensemble des entreprises privées hors agriculture, particuliers employeurs et activités extraterritoriales ; France, hors Mayotte. Source : Dares, enquêtes ACEMO-PIPA et ACEMO-TPE 2021.
+<!-- /tableau -->
 
 ### B. UN OBJECTIF RÉAFFIRMÉ À L’AUBE DE LA NOUVELLE LÉGISLATURE
 
@@ -1751,8 +1753,9 @@ De façon plus générale, on notera que la rédaction retenue permet d’appliq
 <!-- p. 79 -->
 <!-- entete-page: — 79 — -->
 
-<!-- tableau id=p079-t096 pages=79 unite="(en euros)" -->
-IMPACT DE LA MESURE POUR LES ALLOCATAIRES DE MINIMA SOCIAUX
+<!-- tableau id=p079-t096 pages=79 -->
+- **Titre** : IMPACT DE LA MESURE POUR LES ALLOCATAIRES DE MINIMA SOCIAUX
+- **Unité** : (en euros)
 
 |  | Prestations dont bénéficie le foyer actuellement | Après revalorisation de 4 % | Impact de la revalorisation de 4 % au 1er juillet |
 | --- | --- | --- | --- |
@@ -1763,9 +1766,9 @@ IMPACT DE LA MESURE POUR LES ALLOCATAIRES DE MINIMA SOCIAUX
 | AVFS | 635 | 661 | 26 |
 | RSO | 542 | 564 | 22 |
 | Prime d’activité | 564 | 586 | 22 |
-<!-- /tableau -->
 
-Note de lecture : le gain mensuel maximal potentiel pour un allocataire de l’AAH induit par la mesure est de 37 euros. Les montants indiqués ne tiennent pas compte des éventuels cumuls de prestations. Le gain peut donc être supérieur. Source : étude d’impact.
+- **Lecture** : le gain mensuel maximal potentiel pour un allocataire de l’AAH induit par la mesure est de 37 euros. Les montants indiqués ne tiennent pas compte des éventuels cumuls de prestations. Le gain peut donc être supérieur. Source : étude d’impact.
+<!-- /tableau -->
 
 - La hausse prévue au présent article correspond à une avance permettant d’anticiper la revalorisation des prestations pour augmenter immédiatement le pouvoir d’achat des ménages concernés et non d’une mesure ponctuelle exceptionnelle
 
@@ -1912,15 +1915,15 @@ Le calcul des APL présente certains éléments de complexité et ses modalités
 # Cette carence est préjudiciable à la bonne compréhension de cette prestation par les administrations gestionnaires elles-mêmes, par les opérateurs publics, par les parlementaires et par les bénéficiaires de ce dispositif.
 
 <!-- tableau id=p085-t317 pages=85 -->
-TABLEAU DE SYNTHÈSE DES ÉVOLUTIONS RÉCENTES DES PARAMÈTRES DES APL
+- **Titre** : TABLEAU DE SYNTHÈSE DES ÉVOLUTIONS RÉCENTES DES PARAMÈTRES DES APL
 
 | Paramètres | 1er janv. 2019 | 1er oct. 2019 | 1er janv. 2020 | 1er oct. 2020 | 1er janv. 2021 | 1er oct. 2021 | 1er janv. 2022 | 1er oct. 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | – Loyers-plafonds – Mensualités-plafonds – Redevances équivalentes au loyer et aux charges en foyers APL – Forfait charges – Terme constant de la participation personnelle |  | \+0,3 % |  | \+0,3 % |  | \+0,42 % |  | \+0,90 % |
 | › Forfait R0 | \+0,3 % |  | \+0,3 % |  | \+0,0 % |  | \+1,0 % |  |
-<!-- /tableau -->
 
-Source : direction de l’habitat, de l’urbanisme et des paysages (ministère de la transition écologique et de la cohésion des territoires).
+- **Source** : direction de l’habitat, de l’urbanisme et des paysages (ministère de la transition écologique et de la cohésion des territoires).
+<!-- /tableau -->
 
 (1) L’APL n’est plus versée en secteur d’accession depuis 2020, en application de l’article 126 de la loi n° 2017-
 
@@ -1999,7 +2002,7 @@ Lors des auditions menées par votre rapporteure, les positions ont divergé sur
 # possibles par l’IRL. Cette possibilité a été récemment explicitée par le législateur à l’occasion de la loi dite « 3DS » du 22 février 2022 (1).
 
 <!-- tableau id=p089-t122 pages=89 -->
-INDICES PUBLIÉS PAR L’INSEE DEPUIS 2017
+- **Titre** : INDICES PUBLIÉS PAR L’INSEE DEPUIS 2017
 
 | Année, trimestre et date de l’avis de l’Insee | + | Niveau | Évolution T/T-4 (en %) |
 | --- | --- | --- | --- |
@@ -4111,7 +4114,7 @@ L’Union des industries utilisatrices d’énergie (UNIDEN) montre, dans le tab
 | › coût d'approvisionnement pour l'industrie dans son ensemble (M€) |  |  | 115 TWh | 115 TWh | 115 TWh | 115 TWh | 115 TWh |
 | › |  |  | 5 367 | 15 853 | 10 323 | 20 747 | 14 186 |
 
-* lendemain de l'annonce par la CRE du résultat du guichet ARENH pour l'année N+1
+- **Note** : * lendemain de l'annonce par la CRE du résultat du guichet ARENH pour l'année N+1
 <!-- /tableau -->
 
 Selon les calculs de l’UNIDEN, les 20 TWh supplémentaires ont permis aux industries françaises d’économiser 5,5 milliards d’euros sur leurs factures d’électricité – montant qui serait à reverser si le décret était annulé. Non seulement la facture serait donc très lourde eu égard au niveau des prix atteints par l’électricité, aggravant des situations économiques et sociales déjà fragilisées, mais cette régularisation serait également très complexe, voire impossible, à mettre en œuvre, car elle exigerait de regarder précisément chaque situation individuelle – et ferait vraisemblablement l’objet de contestations en retour.
@@ -8575,8 +8578,9 @@ Un coût supplémentaire de 1,4 milliard d’euros est également attendu au tit
 <!-- p. 373 -->
 <!-- entete-page: — 373 — -->
 
-<!-- tableau id=p373-t099 pages=373 unite="(en milliards d’euros)" -->
-INCIDENCES BUDGÉTAIRES DE LA MESURE DE REVALORISATION ANTICIPÉE POUR 2022
+<!-- tableau id=p373-t099 pages=373 -->
+- **Titre** : INCIDENCES BUDGÉTAIRES DE LA MESURE DE REVALORISATION ANTICIPÉE POUR 2022
+- **Unité** : (en milliards d’euros)
 
 | Prestations concernées par la revalorisation anticipée | Sécurité sociale | État et collectivités territoriales |
 | --- | --- | --- |
@@ -8590,9 +8594,9 @@ INCIDENCES BUDGÉTAIRES DE LA MESURE DE REVALORISATION ANTICIPÉE POUR 2022
 | Bourses nationales du second degré | s. o. | 0,05 |
 |  | 4,62 | 1,95 |
 | TOTAUX |  | 6,57 |
-<!-- /tableau -->
 
-Source : commission des finances à partir de l’étude d’impact du projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat.
+- **Source** : commission des finances à partir de l’étude d’impact du projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat.
+<!-- /tableau -->
 
 # L’article 6 comporte deux mesures principales : la revalorisation anticipée des aides personnelles au logement (APL) et le plafonnement de la réévaluation annuelle des loyers liée à l’inflation.
 
@@ -9563,10 +9567,8 @@ La commission émet un avis favorable à l’adoption de l’ensemble des dispos
 <!-- p. 415 -->
 <!-- entete-page: — 415 — -->
 
-### ANNEXE N° 3 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI PORTANT MESURES D’URGENCE POUR LA PROTECTION DU POUVOIR D’ACHAT
-
 <!-- tableau id=p415-t144 pages=415 -->
-ANNEXE N° 3 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI PORTANT MESURES D’URGENCE POUR LA PROTECTION DU POUVOIR D’ACHAT
+- **Titre** : ANNEXE N° 3 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI PORTANT MESURES D’URGENCE POUR LA PROTECTION DU POUVOIR D’ACHAT
 
 | Projet de loi › Article | Dispositions en vigueur modifiées › Codes et lois | Dispositions en vigueur modifiées › Numéro d’article |
 | --- | --- | --- |

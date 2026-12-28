@@ -115,7 +115,7 @@ Pour les recettes non fiscales, dont les déterminants sont très variés, des d
 Pour chacune des recettes, le document comprend trois éléments : le retour sur l’exécution 2021, la révision de l’évaluation pour l’année 2022 et les prévisions associées au projet de loi de finances pour 2023.
 
 <!-- tableau id=p008-t450 pages=8 -->
-Les prévisions de recettes de l’État pour 2022 et 2023 s’établissent comme suit dans le présent PLF.
+- **Titre** : Les prévisions de recettes de l’État pour 2022 et 2023 s’établissent comme suit dans le présent PLF.
 
 | En Md€ | Exécution 2021 | LFI 2022 | LFR1 2022 | Révisé 2022 | Écart révisé 2022 / LFR1 2022 | PLF 2023 | Écart 2023 / révisé 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ Les prévisions de recettes de l’État pour 2022 et 2023 s’établissent comm
 <!-- /tableau -->
 
 <!-- tableau id=p008-t695 pages=8 -->
-Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
+- **Titre** : Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
 
 |  | PIB en valeur | PIB en volume | IPC hors tabac* | Évolution spontanée des RFN (2) | Élasticité des RFN (2)/(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1059,9 +1059,9 @@ La prévision de TVA nette État budgétaire pour 2023 s’établit à 97,4 Md�
 | Transferts aux collectivités territoriales* | -37,4 | -41,0 | -52,7 |
 | Compensation CAP | 0 | -3,6 | -3,8 |
 | TVA nette État (en comptabilité budgétaire) | 95,5 | 102,1 | 97,4 |
-<!-- /tableau -->
 
-Note : (*) Le taux d’évolution annuelle de transferts aux collectivités territoriales retenu est de 9,6 % en prévision 2022 et de 5,1 % en prévision 2023.
+- **Note** : (*) Le taux d’évolution annuelle de transferts aux collectivités territoriales retenu est de 9,6 % en prévision 2022 et de 5,1 % en prévision 2023.
+<!-- /tableau -->
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2023 Enregistrement, timbre, autres contributions et taxes indirectes Recettes fiscales Voies et Moyens I 41 -->
@@ -2978,7 +2978,9 @@ Le PLF pour 2023 prévoit un montant de 400 M€.
 
 ## Prélèvements sur les recettes de l'État au profit des collectivités territoriales
 
-<!-- tableau id=p098-t213 pages=98-99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t213 pages=98-99 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2021 | Évaluation initiale pour 2022 LFI LFI+LFR * | Évaluation révisée pour 2022 | Évaluation proposée pour 2023 |
 | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales 3101 – Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement 3103 – Prélèvement sur les recettes de l'État au titre de la dotation spéciale pour le logement des instituteurs 3104 – Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements 3106 – Prélèvement sur les recettes de l'État au profit du Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) 3107 – Prélèvement sur les recettes de l'État au titre de la compensation d'exonérations relatives à la fiscalité locale 3108 – Dotation élu local 3109 – Prélèvement sur les recettes de l'État au profit de la collectivité de Corse 3111 – Fonds de mobilisation départementale pour l'insertion 3112 – Dotation départementale d'équipement des collèges 3113 – Dotation régionale d'équipement scolaire 3118 – Dotation globale de construction et d'équipement scolaire 3122 – Dotation de compensation de la réforme de la taxe professionnelle 3123 – Dotation pour transferts de compensations d'exonérations de fiscalité directe locale 3126 – Prélèvement sur les recettes de l'État au titre de la Dotation unique des compensations spécifiques à la taxe professionnelle 3130 – Dotation de compensation de la réforme de la taxe sur les logements vacants pour les communes et les établissements publics de coopération intercommunale percevant la taxe d'habitation sur les logements vacants 3131 – Dotation de compensation liée au processus de départementalisation de Mayotte 3133 – Fonds de compensation des nuisances aéroportuaires 3134 – Dotation de garantie des reversements des fonds départementaux de taxe professionnelle 3135 – Prélèvement sur les recettes de l'État au titre de la compensation des pertes de recettes liées au relèvement du seuil d'assujettissement des entreprises au versement transport 3136 – Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane 3137 – Prélèvement sur les recettes de l'État au profit des régions au titre de la neutralisation financière de la réforme de l'apprentissage 3138 – Prélèvement sur les recettes de l'État au profit de la Polynésie française 3141 – Soutien exceptionnel de l’Etat au profit des collectivités du bloc communal confrontées à des pertes de recettes fiscales et domaniales du fait de la crise sanitaire 3142 – Soutien exceptionnel de l’Etat au profit des régions d’outre-mer confrontées à des pertes de recettes d’octroi de mer et de taxe spéciale de consommation du fait de la crise sanitaire 3143 – Soutien exceptionnel de l'État au profit de la collectivité territoriale de Corse confrontée à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire 3144 – Soutien exceptionnel de l'État au profit de St-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélémy et Wallis-et-Futuna confrontées à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire 3145 – Prélèvement sur les recettes de l'Etat au titre de la compensation de la réduction de 50% des valeurs locatives de TFPB et de CFE des locaux industriels 3146 – Prélèvement sur les recettes de l'État au titre de la compensation des communes et EPCI contributeurs au fonds national de garantie individuelle des ressources (FNGIR) subissant une perte de base de cotisation foncière des entreprises 3147 – Prélèvement exceptionnel sur les recettes de l’État de compensation du Fonds national de péréquation des droits de mutation à titre onéreux (DMTO) 3148 – Prélèvement sur les recettes de l’État au titre du soutien exceptionnel de compensation aux départements de la revalorisation du revenu de solidarité active | 43 371 081 26 758 405 6 032 31 090 6 703 950 560 687 100 643 37 881 465 890 325 056 661 187 2 686 2 911 787 434 419 15 877 107 000 6 822 283 105 48 021 122 559 90 552 154 048 21 758 333 3 519 831 745 | 43 241 282 43 809 282 26 814 434 5 738 50 000 6 500 000 580 633 101 006 57 471 440 432 326 317 661 186 2 686 2 880 214 388 004 4 000 107 000 6 822 284 278 48 021 27 000 122 559 90 552 100 000 3 641 930 1 000 120 000 | 43 809 282 26 814 434 5 738 50 000 6 500 000 580 633 101 006 57 471 440 432 326 317 661 186 2 686 2 880 214 388 004 4 000 107 000 6 822 284 278 48 021 27 000 122 559 90 552 100 000 3 641 930 1 000 120 000 | 43 710 636 26 611 985 5 274 50 000 6 700 000 598 110 108 506 42 947 433 824 326 317 661 186 2 686 2 861 019 362 199 4 000 107 000 6 822 284 278 48 021 27 000 122 559 90 552 3 825 352 1 000 |
@@ -2988,7 +2990,7 @@ Le PLF pour 2023 prévoit un montant de 400 M€.
 | › 3157 – Prélèvement sur les recettes de l’État au titre de la compensation exceptionnelle pour la revalorisation des rémunérations versées aux stagiaires de la formation professionnelle |  |  | 18 000 |  |
 | + |  | 18 000 |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 <!-- p. 99 -->
@@ -3273,7 +3275,9 @@ Le montant de ce PSR est évalué, par la première loi de finances rectificativ
 
 ## Prélèvement sur les recettes de l'État au profit de l'Union européenne
 
-<!-- tableau id=p110-t195 pages=110 unite="(en milliers d'euros)" -->
+<!-- tableau id=p110-t195 pages=110 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2021 | Évaluation initiale pour 2022 | Évaluation révisée pour 2022 | Évaluation proposée pour 2023 |
 | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État au profit de l'Union européenne | 26 368 305 | 26 359 000 | 24 942 000 | 24 586 000 |
@@ -3344,7 +3348,9 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 
 ## Fonds de concours et attributions de produits
 
-<!-- tableau id=p114-t195 pages=114-117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p114-t195 pages=114-117 -->
+- **Unité** : (en milliers d'euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2022 | Autorisations d’engagement › PLF 2023 | Crédits de paiement › LFI 2022 | Crédits de paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 10 708 | 7 120 | 10 708 | 7 120 |
@@ -3623,7 +3629,7 @@ Cette évolution s’explique notamment par :
 <!-- entete-page: 124 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Présentation PLF 2023 -->
 
 <!-- tableau id=p124-t130 pages=124 -->
-Taxes dont le plafond augmente aux termes du PLF 2023
+- **Titre** : Taxes dont le plafond augmente aux termes du PLF 2023
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -3646,7 +3652,7 @@ Taxes dont le plafond augmente aux termes du PLF 2023
 <!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et Moyens I 125 -->
 
 <!-- tableau id=p125-t145 pages=125 -->
-Taxes dont le plafond diminue aux termes du PLF 2023
+- **Titre** : Taxes dont le plafond diminue aux termes du PLF 2023
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -3697,8 +3703,9 @@ Parmi les bénéficiaires, la CADES, le Fonds de financement de la CMU et les é
 
 Les montants figurant dans les tableaux sont arrondis au millier d’euros le plus proche. Par conséquent, un montant de recettes inférieur à 0,5  k€ n'y apparaît pas. Les montants affichés sont les cumuls des montants disponibles. Il faut se reporter aux listes détaillées (liste des taxes affectées dématérialisée ou une des listes aux chapitres plus loin).
 
-<!-- tableau id=p126-t410 pages=126 unite="(en milliers d'euros)" -->
-Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en regard.
+<!-- tableau id=p126-t410 pages=126 -->
+- **Titre** : Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en regard.
+- **Unité** : (en milliers d'euros)
 
 | Secteur / Catégorie juridique | Exécution 2021 | Prévision 2022 | Prévision 2023 |
 | --- | --- | --- | --- |
@@ -3733,8 +3740,9 @@ Avertissement
 
 Le tableau suivant est un extrait de la "Liste des taxes affectées" dématérialisée qui intègre les voies et moyens. Cet extrait restitue la prévision des affectations plafonnées en 2022 et 2023 réparties selon l'ordre chronologique de la mise en place de la mesure de plafonnement. La même information pour 2021 est disponible dans la liste dématérialisée.
 
-<!-- tableau id=p127-t276 pages=127-133 unite="(en milliers d'euros)" -->
-Chaque total partiel et le total général d'un produit cumulent le produit des taxes avec un plafond pour l'année (un produit sans plafond n'est pas totalisé).
+<!-- tableau id=p127-t276 pages=127-133 -->
+- **Titre** : Chaque total partiel et le total général d'un produit cumulent le produit des taxes avec un plafond pour l'année (un produit sans plafond n'est pas totalisé).
+- **Unité** : (en milliers d'euros)
 
 | Loi fixant le plafonnement Taxe et bénéficiaire | 2022 › Produit | 2022 › Plafond | 2022 › Reversement | 2023 › Produit | 2023 › Plafond | 2023 › Reversement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3854,10 +3862,9 @@ Les symboles ou abréviations suivants signifient :
 
 Une case est grisée quand la taxe n'existe pas.
 
-### Organismes d'administration centrale
-
-<!-- tableau id=p134-t431 pages=134-138 unite="(en milliers d'euros)" -->
-Organismes d'administration centrale
+<!-- tableau id=p134-t431 pages=134-138 -->
+- **Titre** : Organismes d'administration centrale
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2021 | Prévision 2022 | Prévision 2023 |
 | --- | --- | --- | --- |
@@ -3987,10 +3994,9 @@ Organismes d'administration centrale
 <!-- p. 139 -->
 <!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et Moyens I 139 -->
 
-### Secteur social
-
-<!-- tableau id=p139-t147 pages=139-141 unite="(en milliers d'euros)" -->
-Secteur social
+<!-- tableau id=p139-t147 pages=139-141 -->
+- **Titre** : Secteur social
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2021 | Prévision 2022 | Prévision 2023 |
 | --- | --- | --- | --- |
@@ -4068,10 +4074,9 @@ Secteur social
 <!-- p. 142 -->
 <!-- entete-page: 142 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Taxes affectées classées par bénéficiaire PLF 2023 -->
 
-### Secteur local
-
-<!-- tableau id=p142-t159 pages=142-146 unite="(en milliers d'euros)" -->
-Secteur local
+<!-- tableau id=p142-t159 pages=142-146 -->
+- **Titre** : Secteur local
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2021 | Prévision 2022 | Prévision 2023 |
 | --- | --- | --- | --- |
@@ -4174,10 +4179,9 @@ Secteur local
 <!-- p. 146 -->
 <!-- entete-page: 146 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Taxes affectées classées par bénéficiaire PLF 2023 (en milliers d'euros) -->
 
-### Autres bénéficiaires
-
-<!-- tableau id=p146-t504 pages=146-151 unite="(en milliers d'euros)" -->
-Autres bénéficiaires
+<!-- tableau id=p146-t504 pages=146-151 -->
+- **Titre** : Autres bénéficiaires
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2021 | Prévision 2022 | Prévision 2023 |
 | --- | --- | --- | --- |

@@ -152,7 +152,7 @@ En matière d’amélioration des conditions de vie des habitants et de cohésio
 ### ÉVOLUTION DES CRÉDITS POUR 2019
 
 <!-- tableau id=p009-t643 pages=9 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2018 constant | LPFP 2019 constant | PLF 2019 constant | Mesures de périmètre et de transfert | PLF 2019 courant |
 | --- | --- | --- | --- | --- | --- |
@@ -171,7 +171,7 @@ Plafonds de la mission * (en millions d’euros)
 ### Indicateur P138.1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des
 
 <!-- tableau id=p010-t205 pages=10 -->
-effectifs salariés dans les DOM (du point de vue du citoyen)
+- **Titre** : effectifs salariés dans les DOM (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -182,7 +182,7 @@ effectifs salariés dans les DOM (du point de vue du citoyen)
 ### OBJECTIF MOA.2 (P138.2) : Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
 
 <!-- tableau id=p010-t445 pages=10 -->
-Indicateur P138.2.1 : Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
+- **Titre** : Indicateur P138.2.1 : Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -193,7 +193,7 @@ Indicateur P138.2.1 : Taux d'insertion des volontaires du SMA en fin de contrat 
 ### OBJECTIF MOA.3 (P123.1) : Mieux répondre au besoin de logement social
 
 <!-- tableau id=p010-t601 pages=10 -->
-Indicateur P123.1.1 : Fluidité du parc de logements sociaux (du point de vue du citoyen)
+- **Titre** : Indicateur P123.1.1 : Fluidité du parc de logements sociaux (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -363,7 +363,7 @@ L’indicateur retenu permet de mesurer l’effet des exonérations de cotisatio
 ### Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p018-t429 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -428,7 +428,7 @@ L’indicateur 2.1 (qui est également indicateur de la mission) mesure l’inse
 ### INDICATEUR 2.1 mission Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p020-t171 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -460,7 +460,7 @@ Concernant le taux de sorties anticipées (sous-indicateur 2.1.2), il atteint po
 ### INDICATEUR 2.2 Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p021-t183 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -494,10 +494,8 @@ LADOM doit dès lors poursuivre sa stratégie, développée autourdes quatre axe
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -508,10 +506,8 @@ LADOM doit dès lors poursuivre sa stratégie, développée autourdes quatre axe
 | Total | 159 681 065 | 42 950 000 | 14 186 130 | 1 469 142 963 | 2 300 000 | 1 688 260 158 | 16 400 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t424 pages=22 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -527,10 +523,8 @@ LADOM doit dès lors poursuivre sa stratégie, développée autourdes quatre axe
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -540,10 +534,8 @@ LADOM doit dès lors poursuivre sa stratégie, développée autourdes quatre axe
 | Total | 154 170 286 | 43 375 000 | 17 206 000 | 1 091 815 495 | 1 306 566 781 | 16 400 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t408 pages=23 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -556,10 +548,8 @@ LADOM doit dès lors poursuivre sa stratégie, développée autourdes quatre axe
 <!-- p. 24 -->
 <!-- entete-page: 24 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p024-t237 pages=24 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -592,10 +582,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
-
-<!-- tableau id=p025-t352 pages=25-26 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+<!-- tableau id=p025-t352 pages=25-26 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -628,10 +617,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t224 pages=27 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -650,10 +637,8 @@ La maquette du programme 138 intègre une action supplémentaire, à savoir l’
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p027-t600 pages=27 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2018 (1) | Effet des mesures de périmètre pour 2019 (2) | Effet des mesures de transfert pour 2019 (3) | Effet des corrections techniques pour 2019 (4) | Impact des schémas d’emplois pour 2019 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2018 sur 2019 (7) | dont impact des schémas d'emplois 2019 sur 2019 (8) | Plafond demandé pour 2019 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -668,10 +653,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 <!-- p. 28 -->
 <!-- entete-page: 28 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p028-t149 pages=28 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p028-t149 pages=28 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -704,10 +688,8 @@ Volontaires : Les flux d’entrées-sorties des volontaires du SMA ne génèrent
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p029-t163 pages=29 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2018 ETPT | PLF 2019 ETPT |
 | --- | --- | --- |
@@ -722,10 +704,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les emplois de l’administration centrale correspondent aux postes de l’état-major du commandement du SMA à Paris. Les emplois des services régionaux correspondent à l’encadrement civil et militaire des formations militaires du SMA, dont 98,4 % d'entre eux sont localisés outre-mer et 1,6 % à Périgueux. Les emplois classés dans la catégorie « Autres » correspondent aux volontaires bénéficiaires du dispositif SMA.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p029-t373 pages=29 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -735,10 +715,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le plafond d’emplois ministériel indiqué pour le programme 138 « Emploi Outre-mer » correspond à celui du SMA, soit 5 548 ETPT pour 2019. Les dépenses de personnel civil et militaire de ce programme sont intégralement imputées sur l’action 02 « Aide à l’insertion et à la qualification professionnelle ».
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p029-t512 pages=29 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -763,10 +741,8 @@ Les effectifs consacrés à la gestion des ressources humaines (RH), à l’orga
 
 Cet indicateur permet de singulariser la gestion et l’administration RH directement effectuées en régie par le SMA (engagés volontaires et volontaires du SMA) de celles partiellement et indirectement partagées avec le ministère des armées (cadres militaires et personnel civil).
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p030-t188 pages=30 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -797,10 +773,9 @@ L’assiette du CAS Pensions est déterminée à partir du traitement indiciaire
 
 Aucun crédit destiné à l’allocation d’aide au retour à l’emploi (ARE) n’est consommé sur ce programme car elle est portée par le programme 212 « Soutien de la politique de défense » du ministère des armées.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p030-t684 pages=30-31 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p030-t684 pages=30-31 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -849,10 +824,8 @@ De même, compte tenu du faible nombre de sorties et d’entrées du personnel c
 
 La masse salariale hors CAS Pensions progresse ainsi de 2,5 % entre 2018 et 2019 ce qui représente un montant de 2,5 M€.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p031-t693 pages=31 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -870,10 +843,8 @@ Précisions méthodologiques :Ces coûts moyens ont été déterminés à partir
 
 Pour des raisons d’emplois fonctionnels, le personnel qui entre et sort des formations du SMA détient en moyenne le même niveau de grade et d’ancienneté. Les coûts moyens d’entrée et de sortie sont donc identiques.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p032-t220 pages=32 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2019 | Coût 2019 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -901,10 +872,8 @@ Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L�
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p032-t654 pages=32 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -927,15 +896,14 @@ INDICATEURS IMMOBILIERS
 |  | 8 | Ratio entretien lourd/SUB* (parc domanial et quasi-propriété) | €/m² | AE | 0 | AE | 9 | AE | 9 |
 |  |  |  |  | CP | 0 | CP | 26 | CP | 26 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État".
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État".
 <!-- /tableau -->
 
 Le commandement du SMA en administration centrale, intégré au sein des locaux de la DGOM, est entièrement soutenu par le ministère des Outre-mer. Les items inscrits dans la colonne « services déconcentrés » correspondent aux dépenses effectuées au profit des régiments du SMA.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p033-t352 pages=33 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p033-t352 pages=33 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -964,20 +932,16 @@ Par ailleurs, les crédits indiqués supra ne relèvent que du programme 138, ce
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p034-t191 pages=34 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 59 342 469 |  | 1 188 326 833 | 1 207 935 043 | 39 734 259 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p034-t308 pages=34 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -1008,10 +972,8 @@ Les restes à payer inscrits au programme 138 « emploi outre-mer » portent pou
 
 ACTION N° 01 81,5 %
 
-### Soutien aux entreprises
-
 <!-- tableau id=p035-t222 pages=35 -->
-Soutien aux entreprises
+- **Titre** : Soutien aux entreprises
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1025,10 +987,8 @@ Le dispositif d’allègement et d’exonération de cotisations de sécurité s
 
 Au titre de l’exercice 2019, le dispositif d’allègements et d’exonérations de charges patronales de sécurité sociale spécifique aux outre-mer est modifié afin de répondre entièrement aux dispositions de l’article 86 de la loi de finances pour 2018 qui acte la suppression du CICE (crédit d'impôt pour la compétitivité et l'emploi)au 1er janvier 2019 et sa compensation par un renforcement des exonérations de charges patronales. Cela se traduit par une prise en charge budgétaire, par le programme 138, des exonérations de cotisations dont bénéficient les entreprises relevant des dispositifs LODEOM au profit de la branche assurance maladie, pour un montant de 296M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t545 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1077,10 +1037,8 @@ Les montants alloués pour 2019 aux compensations des exonérations de charges s
 
 ACTION N° 02 15,1 %
 
-### Aide à l'insertion et à la qualification professionnelle
-
 <!-- tableau id=p037-t253 pages=37 -->
-Aide à l'insertion et à la qualification professionnelle
+- **Titre** : Aide à l'insertion et à la qualification professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1105,10 +1063,8 @@ Cette action bénéficie de 4 M€ en AE et 4 M€ en CP issus de la rebudgétis
 <!-- p. 38 -->
 <!-- entete-page: 38 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t156 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1371,10 +1327,8 @@ L’applicatif SIAM, mis en place dans les années 90 et dédié au dispositif �
 
 ACTION N° 03 0,1 %
 
-### Pilotage des politiques des outre-mer
-
 <!-- tableau id=p046-t164 pages=46 -->
-Pilotage des politiques des outre-mer
+- **Titre** : Pilotage des politiques des outre-mer
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1386,10 +1340,8 @@ Cette dotation de fonctionnement des services est inscrite au budget de la missi
 
 Dans une logique de mutualisation et de rationalisation, les dépenses d’infrastructures, de réseaux de communication et informatiques ainsi que les dépenses immobilières continuent toutefois à être portées par les crédits du ministère de l’intérieur. Une convention de gestion passée entre les deux ministères détermine les conditions de fonctionnement global du ministère des outre-mer, s’agissant des domaines non transférés.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t401 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1419,10 +1371,8 @@ Les dépenses générées par la démarche des Assises des Outre-mer, qui ont pe
 
 ACTION N° 04 3,3 %
 
-### Financement de l’économie
-
 <!-- tableau id=p047-t220 pages=47 -->
-Financement de l’économie
+- **Titre** : Financement de l’économie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1452,10 +1402,8 @@ Par ailleurs, une aide au fret spécifique aux entreprises situées dans les tro
 
 Le financement de diverses actions engagées antérieurement à 2018 notamment en faveur du développement à l’export des entreprises d’outre-mer sera poursuivi en 2019 et permettra de solder les restes à payer des deux expérimentations (2016 et 2017) réalisées au titre du développement de l’économie sociale et solidaire,
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t700 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1543,17 +1491,17 @@ Ce soutien est en cohérence avec les initiatives prises récemment par le Gouve
 <!-- p. 51 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Emploi outre-mer Programme n° 138 51 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p051-t127 pages=51 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p051-t267 pages=51 unite="(en milliers d’euros)" -->
+<!-- tableau id=p051-t267 pages=51 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 7 500 | 7 500 | 7 200 | 7 200 |
@@ -1577,10 +1525,8 @@ Par ailleurs, la mission outre-mer complétera par un financement exceptionnel (
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p052-t186 pages=52 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1590,10 +1536,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p052-t363 pages=52 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1675,10 +1619,9 @@ S’agissant de son financement, LADOM poursuivra la sécurisation de ses relati
 
 S’agissant de son activité, LADOM améliorera l’analyse des besoins territoriaux de qualification pour renforcer l’efficience de son offre de parcours de formation en mobilité et visera un accroissement de son offre de parcours en alternance, dispositif à fort potentiel d’insertion professionnelle.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p055-t222 pages=55 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p055-t222 pages=55 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1692,10 +1635,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 57 001 | 55 584 | 58 713 | 59 437 | 61 300 | 61 662 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p055-t433 pages=55 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p055-t433 pages=55 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -1795,7 +1737,7 @@ L’indicateur relatif à la « fluidité du parc de logements sociaux », mesur
 ### INDICATEUR 1.1 mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p060-t381 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1857,7 +1799,7 @@ Cet objectif est transversal à plusieurs actions du programme. L’aménagement
 ### INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- tableau id=p061-t648 pages=61 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1890,10 +1832,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1908,10 +1848,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 | Total | 916 101 | 887 189 856 | 888 105 957 | 250 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t487 pages=63 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1931,10 +1869,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p064-t255 pages=64 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -1949,10 +1885,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 | Total | 2 516 101 | 794 087 467 | 796 603 568 | 150 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t487 pages=64 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -1970,10 +1904,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 <!-- p. 65 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 65 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p065-t237 pages=65 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1998,10 +1930,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (19)
-
-<!-- tableau id=p066-t352 pages=66-68 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (19)
+<!-- tableau id=p066-t352 pages=66-68 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (19)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -2043,10 +1974,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (19)
 <!-- p. 69 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 69 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
-
-<!-- tableau id=p069-t162 pages=69 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
+<!-- tableau id=p069-t162 pages=69 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts locaux, prises en charge par l'État, contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -2063,10 +1993,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p070-t224 pages=70 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2083,10 +2011,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p070-t520 pages=70 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2103,7 +2029,7 @@ Conformément aux annonces du Président de la République lors de son déplacem
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p071-t164 pages=71 -->
-CPER 2007-2014
+- **Titre** : CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -2112,7 +2038,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p071-t259 pages=71 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2121,17 +2047,16 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p071-t353 pages=71 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2019 | CP sur engagements à couvrir après 2019 |
 | --- | --- |
 | 49 660 284 | 101 646 419 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p071-t472 pages=71 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p071-t472 pages=71 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -2148,20 +2073,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p072-t191 pages=72 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 1 515 520 599 |  | 817 551 810 | 735 179 089 | 1 597 893 320 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p072-t308 pages=72 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -2173,10 +2094,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 799 406 048 | 418 409 371 | 349 061 440 | 919 372 418 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p072-t522 pages=72 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -2196,10 +2115,8 @@ Les restes à payer inscrits au programme 123 « Conditions de vie outre-mer » 
 
 ACTION N° 01 25,4 %
 
-### Logement
-
 <!-- tableau id=p073-t222 pages=73 -->
-Logement
+- **Titre** : Logement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2244,10 +2161,8 @@ Les départements d’outre-mer se caractérisent par un double phénomène de p
 
 La Guadeloupe et la Martinique sont fortement exposées au risque sismique. C’est la raison pour laquelle, dans le cadre du Plan Séismes Antilles, l’État incite les bailleurs sociaux à évaluer la résilience de leur parc, puis à procéder, au vu de ce diagnostic, au confortement ou à la reconstruction des logements inadaptés. Il participe, sous forme de subventions ou par des mesures d’incitation fiscale, à la mise à niveau de ce parc.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t542 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2372,10 +2287,8 @@ Par ailleurs, il convient de rappeler que certaines opérations globales de RHI 
 
 ACTION N° 02 21,3 %
 
-### Aménagement du territoire
-
 <!-- tableau id=p078-t574 pages=78 -->
-Aménagement du territoire
+- **Titre** : Aménagement du territoire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2408,10 +2321,8 @@ Les crédits relatifs aux travaux d’études et d’évaluation des politiques 
 
 Cette action bénéficie de 26 M€ en AE et 16 M€ en CP issus de la rebudgétisation de la tva non perçue récupérable (NPR) et de la réforme de l’abattement de l’impôt sur revenu dans les départements d’outre-mer.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p079-t433 pages=79 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2574,10 +2485,8 @@ La participation du ministère des outre-mer à cette recapitalisation est de 83
 
 ACTION N° 03 4,7 %
 
-### Continuité territoriale
-
 <!-- tableau id=p083-t527 pages=83 -->
-Continuité territoriale
+- **Titre** : Continuité territoriale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2592,10 +2501,8 @@ Cette action bénéficie de 2 M€ en AE et 2 M€ en CP issus de la rebudgétis
 <!-- p. 84 -->
 <!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p084-t156 pages=84 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2641,7 +2548,7 @@ Elle permet également aux résidents ultramarins de se présenter aux épreuves
 Le passeport pour la mobilité en stage professionnel (PMSP) est destiné aux élèves et étudiants inscrits en terminale professionnelle, en institut universitaire de technologie, en licence professionnelle ou en master qui, dans le cadre de leurs études, doivent effectuer un stage pour lequel le référentiel de formation impose une mobilité hors du territoire de la collectivité ou l’intéressé réside ou que le tissu économique local n’offre pas le stage recherché dans le champ d’activité et le niveau de responsabilité correspondant a la formation. Elle n’est pas cumulable avec le PME ni avec le PMFP.
 
 <!-- tableau id=p085-t225 pages=85 -->
-Le tableau ci-dessous recense les différents critères d’éligibilité du fonds de continuité territoriale:
+- **Titre** : Le tableau ci-dessous recense les différents critères d’éligibilité du fonds de continuité territoriale:
 
 |  | Aide à la continuité territoriale (ACT) | Passeport pour la mobilité des études (PME) | Passeport pour la m obilité de la formation professionnelle (PMFP) | Passeport pour la mobilité en stage professionnel (PMSP) | Transport de corps |
 | --- | --- | --- | --- | --- | --- |
@@ -2718,10 +2625,8 @@ En 2019, les crédits destinés à ces 3 dispositifs s’élèvent à 2,04M€ e
 
 ACTION N° 04 2,2 %
 
-### Sanitaire, social, culture, jeunesse et sports
-
 <!-- tableau id=p087-t306 pages=87 -->
-Sanitaire, social, culture, jeunesse et sports
+- **Titre** : Sanitaire, social, culture, jeunesse et sports
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2764,10 +2669,8 @@ Dans ces domaines, cette action recouvre principalement :
 
 Cette action bénéficie de 4 M€ en AE et 4 M€ en CP issus de la rebudgétisation de la tva non perçue récupérable (NPR) et de la réforme de l’abattement de l’impôt sur revenu dans les départements d’outre-mer.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p088-t324 pages=88 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2830,10 +2733,8 @@ Soutien aux projets en faveur de la jeunesse et manifestations sportives Le mini
 
 ACTION N° 06 29,5 %
 
-### Collectivités territoriales
-
 <!-- tableau id=p090-t164 pages=90 -->
-Collectivités territoriales
+- **Titre** : Collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2859,10 +2760,8 @@ L’action recouvre donc trois types de crédits concernant :
 
 Cette action bénéficie de 4 M€ en CP issus de la rebudgétisation de la tva non perçue récupérable (NPR) et de la réforme de l’abattement de l’impôt sur revenu dans les départements d’outre-mer.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p090-t518 pages=90 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2970,10 +2869,8 @@ Cette dotation prévue par la trajectoire à 150 000 € en AE et CP bénéficie
 
 ACTION N° 07 0,1 %
 
-### Insertion économique et coopération régionales
-
 <!-- tableau id=p094-t164 pages=94 -->
-Insertion économique et coopération régionales
+- **Titre** : Insertion économique et coopération régionales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2985,10 +2882,8 @@ Cette action vise à favoriser l’intégration et l’insertion économique des
 
 La loi n° 2016-1657 du 5 décembre 2016 relative à l’action extérieure des collectivités territoriales et à la coopération des outre-mer dans leur environnement régional, s'inscrit dans cette perspective. Les collectivités ultramarines ont l’ambition d’apporter leurs savoir-faire et expérience pour contribuer, dans leur zone géographique, au rayonnement de la France et de l’Union européenne. L’État encourage et accompagne cet objectif en permettant un cadre juridique adapté et en accompagnant les collectivités concernées.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p094-t426 pages=94 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3026,10 +2921,8 @@ Saint-Pierre-et-Miquelon, la Polynésie française et Wallis-et-Futuna disposent
 
 ACTION N° 08 12,4 %
 
-### Fonds exceptionnel d'investissement
-
 <!-- tableau id=p095-t406 pages=95 -->
-Fonds exceptionnel d'investissement
+- **Titre** : Fonds exceptionnel d'investissement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3041,10 +2934,8 @@ L’objet du fonds exceptionnel d’investissement (FEI) est d’apporter une ai
 
 A la suite des Assises des outre-mer et afin de mettre en œuvre les orientations du Livre bleu, le ministère prévoit un effort majeur en 2019 sur ce dispositif, au profit d’investissements structurants nécessaires aux territoires ultra-marins.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t635 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3098,10 +2989,8 @@ Outre ce dispositif, il convient de rappeler que le FEI constitue le vecteur de 
 
 ACTION N° 09 4,4 %
 
-### Appui à l'accès aux financements bancaires
-
 <!-- tableau id=p096-t598 pages=96 -->
-Appui à l'accès aux financements bancaires
+- **Titre** : Appui à l'accès aux financements bancaires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3114,10 +3003,8 @@ L’objet du dispositif porté par cette action est de favoriser les investissem
 <!-- p. 97 -->
 <!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 97 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p097-t156 pages=97 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

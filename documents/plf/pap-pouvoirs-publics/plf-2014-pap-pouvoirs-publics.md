@@ -207,7 +207,7 @@ La présentation du budget 2014 de la Présidence s’inscrit dans le souci de t
 * après transfert en provenance des services du Premier ministre en PLF 2014                                         260 000 Tout en intégrant les aléas importants qui caractérisent la prévision et l’exécution du budget de la Présidence de la République, les efforts réalisés depuis 2012 se poursuivront sur l’exercice 2014 sur les principaux postes de dépense. CHARGES
 
 <!-- tableau id=p013-t684 pages=13 -->
-La présentation qui suit expose les charges ventilées en 5 grandes catégories :
+- **Titre** : La présentation qui suit expose les charges ventilées en 5 grandes catégories :
 
 |  |  |
 | --- | --- |
@@ -538,7 +538,7 @@ Les charges nettes de la section de fonctionnement ressortent à 316 741 420 €
 La section d’investissement totalise quant à elle 18 403 500 €, soit une hausse de 197,44 % par rapport au prévisionnel de l’année précédente. Les comparaisons avec les budgets exécutés de 2011 (8 636 074 €) et 2012 (3 839 854 €) ne sont pas pleinement pertinentes compte tenu des annulations d’opérations exceptionnelles déjà mentionnées qui ont eu un impact de 9 500 000 € en 2011 et 15 000 000 € en 2012.
 
 <!-- tableau id=p027-t358 pages=27 -->
-Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
+- **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
 
 |  | Budget 2012 | Exécuté 2012 | Taux d’exécution | Budget 2013 | Budget 2014 | Variation 2014 / 2013 › en valeur | Variation 2014 / 2013 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -728,7 +728,7 @@ La masse salariale permanente est en croissance de 6 %. Cette évolution  est la
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p034-t181 pages=34 -->
-Le tableau suivant récapitule les crédits demandés pour 2014 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2014 par l'Assemblée nationale et le Sénat :
 
 |  | Réalisation 2012 | Dotation 2013 | Dotation 2014 | Variation 2014 / 2013 › en valeur | Variation 2014 / 2013 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -767,10 +767,8 @@ Les dépenses de travaux s’élèvent à 2,106 M€ (2,519 M€ en 2013).
 
 Les dépenses de travaux correspondent à la poursuite du chantier de rénovation des locaux et des équipements du Conseil constitutionnel.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2014 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p036-t431 pages=36 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2014 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2014 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Total Prévision 2014 |
 | --- | --- | --- | --- | --- |
@@ -791,10 +789,8 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2014 ENTRE LES CINQ ACTIONS
 <!-- p. 38 -->
 <!-- entete-page: 38 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2014 -->
 
-### Prévisions budgétaires pour l’année 2014 : frais de fonctionnement et frais de justice
-
 <!-- tableau id=p038-t150 pages=38 -->
-Prévisions budgétaires pour l’année 2014 : frais de fonctionnement et frais de justice
+- **Titre** : Prévisions budgétaires pour l’année 2014 : frais de fonctionnement et frais de justice
 
 |  | Prévisions |
 | --- | --- |

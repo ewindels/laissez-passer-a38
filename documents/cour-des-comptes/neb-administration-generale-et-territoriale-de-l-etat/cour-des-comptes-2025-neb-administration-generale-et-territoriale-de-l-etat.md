@@ -275,10 +275,8 @@ Ce niveau d’AE 2025 ne constitue qu’un retour à une norme de dépenses plus
 
 En revanche, les CP inscrits en LFI 2025 à hauteur de 4947,93 M€ sont en hausse de 8,3% par rapport à 2024 (où ils s’établissaient à 4657,12 M€), dans la suite logique des engagements précités en 2024 pour payer les travaux de la DGSI, mais également financer l’opération de déménagement d’une partie des services du ministère de l’intérieur de Paris vers Saint – Denis.
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme à périmètre courant
-
 <!-- tableau id=p017-t234 pages=17 -->
-Tableau n° 1 :  crédits ouverts en LFI pour 2025 par programme à périmètre courant
+- **Titre** : Tableau n° 1 :  crédits ouverts en LFI pour 2025 par programme à périmètre courant
 
 | En M€ | AE | Évolution 2024⇨2025 | CP | Évolution 2024⇨2025 |
 | --- | --- | --- | --- | --- |
@@ -476,10 +474,8 @@ Le programme 216 bénéficie d’une attribution de produits dont le but est de 
 
 Après une baisse en 2024, il est constaté une augmentation des effectifs ainsi que du montant exécuté (+13%) en 2025.
 
-###### Tableau n° 3 : effectifs et masse salariale du CFL et de l’OFCGL*
-
 <!-- tableau id=p027-t303 pages=27 -->
-Tableau n° 3 :  effectifs et masse salariale du CFL et de l’OFCGL*
+- **Titre** : Tableau n° 3 :  effectifs et masse salariale du CFL et de l’OFCGL*
 
 | En € | 2022 › Effectifs physiques présents au 31/12 | 2022 › Masse salariale | 2023 › Effectifs physiques présents au 31/12 | 2023 › Masse salariale | 2024 › Effectifs physiques présents au 31/12 | 2024 › Masse salariale | 2025 › Effectifs physiques présents au 31/12 | 2025 › Masse salariale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -676,10 +672,8 @@ Source : Cour des comptes d’après les données des responsables de programme
 
 Le plafond d’emplois des opérateurs est stable à l’échelle de la mission, mais il recouvre une évolution contrastée, avec une baisse pour le conseil national des activités privées de sécurité (CNAPS) et une hausse pour l’agence nationale des titres sécurisés (ANTS)23. Son exécution est en hausse, du fait de la meilleure saturation du plafond d’emplois de l’ANTS en 2025.
 
-###### Tableau n° 4 : schéma d’emploi de la mission de 2023 à 2025 (en ETP)
-
 <!-- tableau id=p035-t435 pages=35 -->
-Tableau n° 4 :  schéma d’emploi de la mission de 2023 à 2025 (en ETP)
+- **Titre** : Tableau n° 4 :  schéma d’emploi de la mission de 2023 à 2025 (en ETP)
 
 |  | Exécution 2023 | Exécution 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- |
@@ -687,9 +681,9 @@ Tableau n° 4 :  schéma d’emploi de la mission de 2023 à 2025 (en ETP)
 | › Programme 216 | 45 | 120 | 0 | 0 |
 | › Programme 232 | 0 | 0 | 0 | 0 |
 | › Programme 354 | 58 | 157 | -1 | -1 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 Après deux années 2023 et 2024 marquées par un schéma d’emploi positif, le schéma d’emploi 2025 de la mission AGTE est légèrement négatif. Dans le cadre des arbitrages du projet de loi de finances 2025, le ministère de l’intérieur indique que les schémas d'emplois ont été ramenés à zéro sur l'ensemble des programmes du ministère de l'intérieur.
 
@@ -719,10 +713,8 @@ En conclusion, la réalité n’en demeure pas moins que le schéma d’emploi f
 
 ###### 2 - Les dépenses de personnels et la gestion des crédits de titre 2
 
-###### Tableau n° 5 : dépenses de personnel en 2025 (CAS compris)
-
 <!-- tableau id=p037-t160 pages=37 -->
-Tableau n° 5 :  dépenses de personnel en 2025 (CAS compris)
+- **Titre** : Tableau n° 5 :  dépenses de personnel en 2025 (CAS compris)
 
 | CP en M€ | Exéc. 2023 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
@@ -730,18 +722,16 @@ Tableau n° 5 :  dépenses de personnel en 2025 (CAS compris)
 | P 232 | 6,41 | 24,82 | 5,34 | 6,71 |
 | P 354 | 1989,18 | 2024,77 | 2075,47 | 2052,63 |
 | Mission AGTE | 2799,99 | 2883,55 | 2 958,08 | 2919,93 |
-<!-- /tableau -->
 
-Source : Cour des comptes et responsables de programmes
+- **Source** : Cour des comptes et responsables de programmes
+<!-- /tableau -->
 
 L’exécution des crédits de la mission augmente de manière résiduelle entre 2024 et 2025 (+1,26 %), et reste corrélée aux facteurs d’évolution tendancielle (notamment le « GVT »).
 
 ###### Tableau n° 6 : structure de la variation des dépenses de personnel (hors CAS pension)
 
-###### en 2025
-
 <!-- tableau id=p037-t347 pages=37 -->
-en 2025
+- **Titre** : en 2025
 
 |  | Mission AGTE | en M€ |
 | --- | --- | --- |
@@ -757,9 +747,9 @@ en 2025
 | Rebasages de dépenses au profil atypique |  | 9,47 |
 | Autres variations de dépenses |  | 5,79 |
 | Dépenses de personnel 2025 |  | 2120,62 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après les données des responsables de programme
+- **Source** : Cour des Comptes, d’après les données des responsables de programme
+<!-- /tableau -->
 
 Pour le programme 216, l’écart constaté entre la LFI 2025 et l’exécution 2025 (hors compte d’affectation spéciale (CAS)) s’explique principalement par une moindre consommation de certaines primes et indemnités (primes versées dans le cadre des examens supplémentaires du permis de conduire de la délégation à la sécurité routière, allocation versée au titre de l’aide aux parents d’enfants handicapés, indemnité de sujétion spécifique pour les personnels administratifs, techniques et spécialisés26 affectés dans les SGAMI et pour les primes liées à la « démétropolisation »).
 
@@ -800,10 +790,8 @@ Les deux programmes 216 et 354 ont eu recours de manière croissante aux personn
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 7 : effectifs des contractuels et masse salariale – programmes 216 et 354
-
 <!-- tableau id=p040-t133 pages=40 -->
-Tableau n° 7 :  effectifs des contractuels et masse salariale – programmes 216 et 354
+- **Titre** : Tableau n° 7 :  effectifs des contractuels et masse salariale – programmes 216 et 354
 
 |  |  | 2024 | 2025 | évolution 24/25 |
 | --- | --- | --- | --- | --- |
@@ -813,9 +801,9 @@ Tableau n° 7 :  effectifs des contractuels et masse salariale – programmes 21
 |  | Programme 216 | 1709 | 1859 | 8,78% |
 | › ETPT | Programme 354 | 4403 | 4629 | 5,13% |
 |  | TOTAL | 6112 | 6488 | 6,15% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données des responsables de programme
+- **Source** : Cour des comptes, d’après les données des responsables de programme
+<!-- /tableau -->
 
 Les personnels contractuels du programme 216 sont principalement recrutés sur des postes non pourvus par des personnels titulaires ou sur des métiers spécifiques (numériques et/ou techniques). Pour le programme 354, les missions sur lesquelles l’évolution du volume d’ETPT a le plus augmenté entre l’exécution 2024 et l’exécution 2025 sont la politique de la ville, le « management stratégique », le traitement des demandes de titre de séjour et des dossiers de contentieux étrangers, les affaires réservées et le protocole ; à l’inverse, le volume d’ETPT affectés à plusieurs missions a diminué entre 2024 et 2025, dont l’ordre public, l’appui et le support informatique, la conduite de véhicules de fonction et le pilotage régional des politiques publiques.
 
@@ -826,10 +814,8 @@ Les dépenses de fonctionnement représentent de façon structurelle une part im
 <!-- p. 41 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
-###### Tableau n° 8 : dépenses de fonctionnement de la mission par programme 2023 – 2025
-
 <!-- tableau id=p041-t136 pages=41 -->
-Tableau n° 8 :  dépenses de fonctionnement de la mission par programme 2023 – 2025
+- **Titre** : Tableau n° 8 :  dépenses de fonctionnement de la mission par programme 2023 – 2025
 
 | En CP en M€* | Exécution 2023 | Exécution 2024 | Prévisionnel 2025 (projet annuel de performance) | Exécution 2025 | Évolution Exécution 2024 - 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -838,7 +824,7 @@ Tableau n° 8 :  dépenses de fonctionnement de la mission par programme 2023 �
 | P 354 | 535,14 | 496,08 | 496,71 | 502,77 | \+ 1,35 % |
 | Mission AGTE | 1371,50 | 1332,10 | 1045,51 | 1124,55 | -15,58 % |
 
-* La somme des arrondis peut différer de l’arrondi de la somme. Source : Cour des comptes, d’après les données des responsables de programme, du RAP 2024 et du PAP 2025.
+- **Note** : * La somme des arrondis peut différer de l’arrondi de la somme. Source : Cour des comptes, d’après les données des responsables de programme, du RAP 2024 et du PAP 2025.
 <!-- /tableau -->
 
 Les dépenses de fonctionnement de la mission d’un montant total de 1 124,55 M€ sont en baisse de 15 % par rapport à 2024.
@@ -867,10 +853,8 @@ Les dépenses d’investissement qui représentent habituellement une faible par
 <!-- p. 43 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
-###### Tableau n° 9 : dépenses d’investissement de la mission 2023 - 2025
-
 <!-- tableau id=p043-t133 pages=43 -->
-Tableau n° 9 :  dépenses d’investissement de la mission 2023 - 2025
+- **Titre** : Tableau n° 9 :  dépenses d’investissement de la mission 2023 - 2025
 
 | En M€* | + | Exé.2023 | Exé.2024 | Prévisionnel 2025 (projet annuel de performance) | Exé.2025 | Taux d’exécution 2025 | Évolution exécution 2024 - 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,7 +867,7 @@ Tableau n° 9 :  dépenses d’investissement de la mission 2023 - 2025
 | Mission | AE | 174,69 | 979,18 | 428,12 | 256,68 | 59,60 % | -73,79 % |
 | AGTE | CP | 152,24 | 263,51 | 779,04 | 565,54 | 72,31 % | 114,62 % |
 
-* La somme des arrondis peut différer de l’arrondi de la somme. Source : Cour des comptes, d’après les données des responsables de programme, du RAP 2024 et du PAP 2025.
+- **Note** : * La somme des arrondis peut différer de l’arrondi de la somme. Source : Cour des comptes, d’après les données des responsables de programme, du RAP 2024 et du PAP 2025.
 <!-- /tableau -->
 
 Le programme 216 concentre toujours la majorité des crédits d’investissement en 2025 en AE (74% de la mission AGTE) et en CP (89%), principalement en raison des grands projets immobiliers (site unique de la DGSI et relogement des services sur le site Universeine35). Ces projets expliquent aussi les fortes évolutions conjoncturelles en AE et en CP constatées entre 2024 et 2025.
@@ -916,10 +900,8 @@ Les crédits d’intervention relèvent des programmes 216 - Conduite et pilotag
 <!-- p. 45 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
-###### Tableau n° 10 : dépenses d’intervention de la mission 2023 – 2025
-
 <!-- tableau id=p045-t133 pages=45 -->
-Tableau n° 10 :  dépenses d’intervention de la mission 2023 – 2025
+- **Titre** : Tableau n° 10 :  dépenses d’intervention de la mission 2023 – 2025
 
 | En CP, en M€* | Exé. 2023 | Exé. 2024 | Prévisionnel 2025 (projet annuel de performance) | Exé. 2025 |
 | --- | --- | --- | --- | --- |
@@ -933,7 +915,7 @@ Tableau n° 10 :  dépenses d’intervention de la mission 2023 – 2025
 | Attribution de produits (programme 354) | 33,5 | 26,7 | 30,5 | 29,8 |
 | Total | 196,4 | 182,8 | 195,7 | 168,1 |
 
-* La somme des arrondis peut différer de l’arrondi de la somme. Source : Cour des comptes, d’après les données des responsables de programme, du RAP 2024 et du PAP 2025. (a) dépenses Action 7 « Cultes » au titre de subventions aux communes pour la réalisation de travaux sur des édifices cultuels et, d'autre part, aux cultes catholique, protestant et israélite pour leurs frais d'administration dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle uniquement - Action 4 «action sociale» (dépenses de partenariat social auprès d'associations et fondations dans le domaine de l'action sociale ministérielle) - Action 1 « EM et services centraux » (subventions à des associations à la suite de convention avec le MI, versements de contributions du MI à la suite de décisions interministérielles). Source : ministère de l’intérieur
+- **Note** : * La somme des arrondis peut différer de l’arrondi de la somme. Source : Cour des comptes, d’après les données des responsables de programme, du RAP 2024 et du PAP 2025. (a) dépenses Action 7 « Cultes » au titre de subventions aux communes pour la réalisation de travaux sur des édifices cultuels et, d'autre part, aux cultes catholique, protestant et israélite pour leurs frais d'administration dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle uniquement - Action 4 «action sociale» (dépenses de partenariat social auprès d'associations et fondations dans le domaine de l'action sociale ministérielle) - Action 1 « EM et services centraux » (subventions à des associations à la suite de convention avec le MI, versements de contributions du MI à la suite de décisions interministérielles). Source : ministère de l’intérieur
 <!-- /tableau -->
 
 Le montant des restes à payer du programme 216 au titre des crédits du secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation (« SG-CIPDR ») au 31 décembre 2025 s’élève à 9,3 M€ (contre 13,6 en 2024), en baisse de 31 % par rapport à 2024 en raison, selon le responsable de programme, de l’effort des services centraux et déconcentrés dans la fiabilisation des restes à payer. C’est une évolution positive à relever, ce sujet ayant fait l’objet d’une attention particulière de la Cour dans les dernières notes d’analyse de l’exécution budgétaire de la mission AGTE.
@@ -1166,10 +1148,8 @@ En premier lieu, un sous-indicateur spécifique au taux de réussite du contenti
 
 En second lieu, est créé un sous-indicateur Durée moyenne de recrutement sur les postes au sein de l’indicateur Efficience de la gestion des ressources humaines. Le programme 216 expérimente ainsi la mise en place d'un indicateur de vacance de poste. À cet effet, la direction des ressources humaines a déployé un outil (« MOB-MI ») permettant d'assurer le suivi et la traçabilité des offres de recrutement publiées dans le cadre des mouvements de mobilité. L'exploitation des restitutions de l'outil permet de déterminer un délai moyen de recrutement des postes, global pour le programme dans le cadre de la mobilité au fil de l’eau (délai entre publication du poste / fin de publication-mouvement validé).
 
-###### Tableau n° 11 : résultats de certains indicateurs PAP du programme 216
-
 <!-- tableau id=p059-t536 pages=59-60 -->
-Tableau n° 11 :   résultats de certains indicateurs PAP du programme 216
+- **Titre** : Tableau n° 11 :   résultats de certains indicateurs PAP du programme 216
 
 | Indicateurs |  | Résultats › 2021 |  | Résultats › 2022 |  | Résultats › 2023 |  | Résultats › 2024 |  | Résultats › 2025 |  | Cibles 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1226,10 +1206,8 @@ L’indicateur Délai de délivrance des renouvellements de titres de séjour da
 
 L’indicateur Taux d'équipement des sous-préfectures et des préfectures en point d'accueil numérique (PAN) disparaît dans le PAP 202554.
 
-###### Tableau n° 12 : résultats de certains indicateurs du programme 354
-
 <!-- tableau id=p062-t206 pages=62 -->
-Tableau n° 12 :  résultats de certains indicateurs du programme 354
+- **Titre** : Tableau n° 12 :  résultats de certains indicateurs du programme 354
 
 | Indicateur › Nombre et pourcentage de postes non pourvus au niveau national | Résultats 2022 › Non disponible | Résultats 2023 › 1291 soit 5,4 % | Résultats 2024 › 1289,5 soit 5 % | Cible 2025 › 670 soit 3 % | Données 2025 › 1034 soit 4,12 % |
 | --- | --- | --- | --- | --- | --- |
@@ -1257,9 +1235,9 @@ LES POLITIQUES PUBLIQUES : POINTS D’ATTENTION PAR PROGRAMME
 | Taux de contrôle des actes prioritaires reçus en préfecture | 83,8 % | 84,5 % | 83,2 % | 90 % | 81,29 % |
 | Taux de contrôle des actes budgétaires des collectivités locales et établissements publics | 57 % | 59,8 % | 61 % | 61 % | 65,03 % |
 | Taux d’actes transmis via le système d’information @ctes | 79 % | 85,2 % | 89,4 % | 85 | 93,81 % |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur /* résultats sur les trois premiers trimestres
+- **Source** : ministère de l’intérieur /* résultats sur les trois premiers trimestres
+<!-- /tableau -->
 
 #### E - Les revues des dépenses
 
@@ -1323,18 +1301,16 @@ Le financement de ces trois opérateurs est différent63. Le CNAPS et l’ACMOSS
 
 ###### Tableau n° 13 : ressources et dépenses des trois opérateurs de la mission AGTE
 
-###### (en CP, en M€)
-
 <!-- tableau id=p067-t214 pages=67 -->
-(en CP, en M€)
+- **Titre** : (en CP, en M€)
 
 | En CP, en M€ | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 | Evolution Exéc. 24/25 |
 | --- | --- | --- | --- | --- | --- |
 | Ressources | 444,67 | 410,29 | 451,29 | 438,97 | \+ 6,99 % |
 | Dépenses | 539,90 | 477,69 | 473,11 | 428,48 | -10,30 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du ministère de l’intérieur.
+- **Source** : Cour des comptes d’après les données du ministère de l’intérieur.
+<!-- /tableau -->
 
 #### B - Le Conseil national des activités privées de sécurité (CNAPS)
 
@@ -1355,10 +1331,8 @@ La trésorerie prévisionnelle du CNAPS au 31 décembre 2025 s’établit à 6,7
 
 En matière de personnel, l’établissement a été principalement confronté à des vacances de postes de longue durée, touchant surtout des postes d’encadrement (- 600 000 € en AE/CP). Le recrutement du CNAPS est toutefois demeuré soutenu avec 78 recrutements réalisés en 2025, dont 34 sur des emplois permanents, à comparer aux 83 recrutements opérés en 2024, exercice marqué par l’organisation des jeux olympiques. Le CNAPS compte 214 ETPT en 2025 (contre 220 en 2024), son plafond d’emplois ayant été abaissé à 217 ETPT en raison du transfert de 4 ETPT au service national des enquêtes administratives de sécurité (SNEAS)68.
 
-###### Tableau n° 14 : ressources et dépenses du CNAPS (en CP, en M€)
-
 <!-- tableau id=p068-t304 pages=68 -->
-Tableau n° 14 :  ressources et dépenses du CNAPS (en CP, en M€)
+- **Titre** : Tableau n° 14 :  ressources et dépenses du CNAPS (en CP, en M€)
 
 |  | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
@@ -1371,9 +1345,9 @@ Tableau n° 14 :  ressources et dépenses du CNAPS (en CP, en M€)
 | › Dépenses | 20,26 | 18,91 | 21,75 | 19,91 |
 | dont personnels (titre 2) | 14,20 | 14,08 | 14,20 | 13,60 |
 | dont autres (hors titre 2) | 6,06 | 4,83 | 7,55 | 6,31 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 #### C - L’Agence des communications mobiles opérationnelles
 
@@ -1405,10 +1379,8 @@ L’ACMOSS dispose d’un niveau de trésorerie, au 31 décembre 2025, de 37,46 
 
 L’établissement a enregistré une progression de ses effectifs qui sont passés de 50 en 2024 à 68,2 en 2025 (dont 10,7 agents mis à disposition).Le plafond d’emplois est de 76 ETPT en 2025, comme en 2024).
 
-###### Tableau n° 15 : ressources et dépenses de l’ACMOSS (en CP, en M€)
-
 <!-- tableau id=p069-t639 pages=69-70 -->
-Tableau n° 15 :  ressources et dépenses de l’ACMOSS (en CP, en M€)
+- **Titre** : Tableau n° 15 :  ressources et dépenses de l’ACMOSS (en CP, en M€)
 
 |  | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
@@ -1467,10 +1439,8 @@ Le niveau de trésorerie au 31 décembre 2025 est de 68,90 M€ contre 35,80 M�
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-###### Tableau n° 16 : ressources et dépenses de l’ANTS (en CP, en M€)
-
 <!-- tableau id=p072-t133 pages=72 -->
-Tableau n° 16 :  ressources et dépenses de l’ANTS (en CP, en M€)
+- **Titre** : Tableau n° 16 :  ressources et dépenses de l’ANTS (en CP, en M€)
 
 | ANTS | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
@@ -1483,9 +1453,9 @@ Tableau n° 16 :  ressources et dépenses de l’ANTS (en CP, en M€)
 | Dépenses | 384,73 | 393,57 | 340,34 | 322,86 |
 | dont personnels (titre 2) | 10,8 | 10,4 | 10,95 | 11,87 |
 | dont autres (hors titre 2) | 373,93 | 383,17 | 329,39 | 310,99 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 #### E - Les dépenses fiscales
 
@@ -1521,10 +1491,8 @@ ANNEXES
 
 ##### Annexe n° 2 : suivi des recommandations formulées
 
-##### au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p075-t161 pages=75 -->
-au titre de l’exécution budgétaire 2024
+- **Titre** : au titre de l’exécution budgétaire 2024
 
 |  | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |
@@ -1558,10 +1526,8 @@ ANNEXES
 
 ##### du 24 janvier 2023 d’orientation et de programmation
 
-##### du ministère de l’intérieur (LOPMI)
-
 <!-- tableau id=p077-t193 pages=77 -->
-du ministère de l’intérieur (LOPMI)
+- **Titre** : du ministère de l’intérieur (LOPMI)
 
 |  | LFI 2022 + Plan de relance › AE | LFI 2022 + Plan de relance › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | 2026 › CP | 2027 › CP | TOTAL 2023-2027 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1577,9 +1543,9 @@ du ministère de l’intérieur (LOPMI)
 | Titre 2 | 541 | 541 | 592 | 592 | 605 | 605 | 612 | 612 | 619 | 625 | 3 053 |
 | Hors titre 2 | 884 | 918 | 1 127 | 1 041 | 2 206 | 1 245 | 1 273 | 1 787 | 1 867 | 2 148 | 8 088 |
 | TOTAL | 1 425 | 1 459 | 1 719 | 1 633 | 2 811 | 1 850 | 1 885 | 2 399 | 2 486 | 2 773 | 11 141 |
-<!-- /tableau -->
 
-Source : Journal officiel de la République française du 23 janvier 2023 – Point 4 « Programmation budgétaire » du rapport annexé à la loi
+- **Source** : Journal officiel de la République française du 23 janvier 2023 – Point 4 « Programmation budgétaire » du rapport annexé à la loi
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
@@ -1627,10 +1593,8 @@ Mise en œuvre de la première vague 2025/2027 du dispositif d’indemnité temp
 
 Relèvement du CIA interministériel des préfets (0,56 M€) et trois mesures issues des "Rencontres de l'ATE", souhaitées par le ministre de l'intérieur pour valoriser l'engagement des agents de l'administration territoriale : revalorisation de l'IFSE et du CIA des assistants des services sociaux (0,09 M€), revalorisation des astreintes pour la gestion de crise (0,05 M€) et la revalorisation de l'IFSE des personnels d'accueil (0,3 M€).
 
-###### Tableau n° 17 : mesures Rencontres de l’administration territoriale de l’État (arbitrées lors de la réunion interministérielle du 2 septembre 2025)
-
 <!-- tableau id=p080-t641 pages=80 -->
-Tableau n° 17 :  mesures Rencontres de l’administration territoriale de l’État (arbitrées lors de la réunion interministérielle du 2 septembre 2025)
+- **Titre** : Tableau n° 17 :  mesures Rencontres de l’administration territoriale de l’État (arbitrées lors de la réunion interministérielle du 2 septembre 2025)
 
 | Programme | Mesure | Coût 2025 | Coût 2026 | Coût 2027 | Coût année pleine |
 | --- | --- | --- | --- | --- | --- |
@@ -1652,9 +1616,9 @@ ANNEXES
 | 354 | Datéisation des directeurs de SGC-D | - | 250 000 | 495 846 | 745 846 |
 | 216 | revalorisation de l'IFSE/CIA des ASS | 1 145 |  |  | 1 145 |
 | Total rencontres de l'ATE |  | 575 111 | 1 698 888 | 495 846 | 2 769 845 |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
@@ -1675,10 +1639,8 @@ ANNEXES
 
 83
 
-##### Annexe n° 8 : prévision et exécution des dépenses contentieuses en 2025 par type de litige
-
 <!-- tableau id=p083-t161 pages=83 -->
-Annexe n° 8 : prévision et exécution des dépenses contentieuses en 2025 par type de litige
+- **Titre** : Annexe n° 8 : prévision et exécution des dépenses contentieuses en 2025 par type de litige
 
 | CP, en euros | Exécution 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- |
@@ -1690,5 +1652,5 @@ Annexe n° 8 : prévision et exécution des dépenses contentieuses en 2025 par 
 | Litiges droit des étrangers* | 31 359 440 | 18 716 875 | 37 794 223 |
 | Total | 125 356 903 | 73 588 189 | 126 464 855 |
 
-* Cumul des litiges réglés par voie amiables et contentieuse, cette dernière part représentant la quasi-totalité des dépenses sauf pour la catégories composite « autres mises en cause ». Source : Cour des comptes, d’après les données du ministère de l’intérieur.
+- **Note** : * Cumul des litiges réglés par voie amiables et contentieuse, cette dernière part représentant la quasi-totalité des dépenses sauf pour la catégories composite « autres mises en cause ». Source : Cour des comptes, d’après les données du ministère de l’intérieur.
 <!-- /tableau -->

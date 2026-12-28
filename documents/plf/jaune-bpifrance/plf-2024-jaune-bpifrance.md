@@ -32,7 +32,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -76,7 +75,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
   - 1.6.2. Activité 2022 du métier International — p. 37
@@ -112,7 +110,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 5 -->
 
 <!-- sommaire -->
   - 6.2. Performance souscripteur des fonds gérés au titre du PIA et pour le compte d’autres tiers publics à fin 2022 (en M€) — p. 59
@@ -142,13 +139,11 @@ errata: []
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 6 -->
 
 # Introduction générale
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 7 -->
 
 ## INTRODUCTION GÉNÉRALE
 
@@ -156,7 +151,6 @@ L’article 185 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 20
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 8 -->
 
 ## A. Bpifrance : des métiers diversifiés, une activité en croissance continue depuis 2012
 
@@ -176,7 +170,6 @@ Bpifrance est une banque publique instituée par la loi n° 2012-1559 du 31 déc
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 9 -->
 
 -CDC Entreprises, devenu Bpifrance Investissement, société de gestion agréée par l’AMF, filiale à 100 % de la CDC, chargée d’une activité d’investissement dans les PME, notamment dans des segments présentant des défaillances de marché (capital-risque, notamment amorçage, et capital développement). CDC Entreprises détenait une filiale, Avenir Entreprises (devenue Fonds stratégique d’investissement-Régions), dédiée au renforcement des fonds propres des petites et moyennes entreprises (PME) et déployée en région ;
 
@@ -198,7 +191,6 @@ Afin de lever les freins au développement de son activité, le groupe Bpifrance
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 10 -->
 
 Structure capitalistique de Bpifrance après la fusion de 2020
 
@@ -212,7 +204,6 @@ Comme c’était le cas lors de la création de la banque publique, l’établis
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 11 -->
 
 ## 3. Un bilan de plus de dix ans, largement positif
 
@@ -234,7 +225,6 @@ L’impact de l’action de Bpifrance sur l’économie a été documenté par p
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 12 -->
 
 Cette partie présente de façon succincte les métiers de Bpifrance ainsi que les lignes directrices de l’intervention de la banque dans chacun de ces domaines d’activité. Chaque métier est présenté dans le détail dans la suite du rapport.
 
@@ -254,7 +244,6 @@ Les financements en crédit de court terme Ils regroupent divers instruments sou
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 13 -->
 
 -par le passé, Bpifrance a également proposé, sur le même modèle, le préfinancement du crédit d’impôt pour la compétitivité et l’emploi (CICE), ayant permis aux entreprises de disposer d’une avance de trésorerie en anticipation de leur activation du crédit d’impôt. Les deux types d’activité de financement ont connu des dynamiques contrastées depuis 2013, qui traduisent une évolution des modalités d’intervention. Les montants distribués en financement de court, moyen-long terme ont progressé respectivement de près de 40 % et de 90 % entre 2013 et 2021. Ces évolutions sont notamment dues à l’augmentation du volume annuel des prêts sans garanties (PSG) octroyés (+230 % entre 2013 et 2021) qui se sont imposés comme l’outil central de réponse à la crise sanitaire en 2020.
 
@@ -276,7 +265,6 @@ Bpifrance a la double mission de soutenir le développement des entreprises par 
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 14 -->
 
 ## 4. Le métier de l’innovation (voir la partie 1.4)
 
@@ -286,7 +274,6 @@ Ce métier regroupe l’ensemble des instruments de prêts et garanties (financ�
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 15 -->
 
 ## 5. L’export (voir partie 1.6)
 
@@ -302,7 +289,6 @@ Depuis le 1er janvier 2023, Bpifrance AE assure également au nom et pour compte
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 16 -->
 
 -les crédits acheteur et fournisseur. Le crédit acheteur est directement octroyé au client étranger d’une entreprise française exportatrice. Le montant peut aller de 5 à 25 M€ si Bpifrance agit en prêteur seul et jusqu’à 75 M€ si Bpifrance agit en cofinancement avec d’autres financeurs. Le crédit fournisseur est initialement octroyé par l’exportateur à son client puis racheté par Bpifrance à l’entreprise exportatrice. Le montant concerné peut aller de 1 à 25 M€. Les garanties des crédits octroyés par les partenaires bancaires dans le cadre de projets d’internationalisation et les garanties couvrant le déploiement de filiales à l’étranger (Garantie de projet à l’international) sont également incluses dans le panorama des soutiens à l’international.
 
@@ -318,7 +304,6 @@ Au 1er janvier 2019, Bpifrance reprend l'Agence France Entrepreneur (AFE) et l�
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 17 -->
 
 Ce métier se concrétise par le financement des réseaux d’accompagnement à la création d’entreprises (1 900 implantations) et l’octroi de prêts d’honneur (8 000 octroyés en 2021, à taux zéro et sans garantie ni caution personnelle) aux porteurs de projet.
 
@@ -333,7 +318,7 @@ Bpifrance a bénéficié depuis sa création de concours financiers publics impo
 Sur le programme 134, le financement des activités de Bpifrance Le programme 134 « Développement des entreprises et régulation » de la mission « Économie » porte les crédits du budget de l’État qui ont initialement doté les fonds de garantie de Bpifrance. Dans le cadre du plan France Relance, 409 M€ sont venus renforcer la dotation des fonds de garantie en 2021 et 2022.
 
 <!-- tableau id=p017-t485 pages=17 -->
-Les dotations du budget de l’État aux fonds de garantie de Bpifrance (voir encadré)
+- **Titre** : Les dotations du budget de l’État aux fonds de garantie de Bpifrance (voir encadré)
 
 | Dotation budgétaire des fonds de garantie (M€) | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -345,7 +330,6 @@ Malgré un volume de garanties octroyées en croissance, il n’a pas été néc
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 18 -->
 
 ## Le rôle et le financement de Bpifrance pendant la crise sanitaire
 
@@ -355,14 +339,13 @@ Les principaux financeurs externes sont l’EPIC Bpifrance via le retour de divi
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 19 -->
 
 Une dotation budgétaire de 323,9 M€ en AE et 79,9 M€ en CP est prévue dans le projet de loi de finances pour 2024 au titre des prestations réalisées par Bpifrance Assurance Export pour le compte de l’État. Elle correspond à la rémunération de Bpifrance Assurance Export au titre de la gestion des garanties publiques et d’autres outils de soutien financier à l’export. Le montant de 323,9 M€ en AE correspond à l’engagement de la totalité des dotations annuelles contractualisées (en intégrant la TVA déductible au taux de 20 %), dans le cadre de la convention pluriannuelle 2023-2028 signée entre l’État et Bpifrance Assurance Export ; les 79,9 M€ en CP correspondent au versement prévu pour 2024 dans la convention. Sur le programme 114, la compensation des déficits de l’activité d’assurance-export de Bpifrance Le financement de l’activité d’assurance-export, hors rémunération de Bpifrance AE, est intégralement porté par le programme 114 « Appels en garantie de l’État (crédits évaluatifs) » de la mission « Engagements financiers de l’État ». Ce programme porte les dotations budgétaires qui viennent compenser les procédures déficitaires de l’assurance-export. En loi de finances initiale, ce programme aux crédits évaluatifs retrace une sorte de « provisions » comptables à des charges probables (et pas seulement éventuelles) qu'il convient de rattacher à l'exercice comptable. Ainsi, lorsque des déficits sont constatés à l’année N pour un instrument de l’assurance-export, en année N+1 des dotations budgétaires sont prévues sur le P114 et viennent abonder le compte de commerce 915 « Soutien financier au commerce extérieur » qui a supporté le déficit l’année N.
 
 Dotations budgétaires prévues dans le PLF pour 2024 pour couvrir les déficits
 
 <!-- tableau id=p019-t396 pages=19 -->
-des instruments d’assurance-export
+- **Titre** : des instruments d’assurance-export
 
 | Type d’instrument d’assurance-export | Dotations budgétaires prévues pour 2024 (en M€) |
 | --- | --- |
@@ -373,9 +356,9 @@ des instruments d’assurance-export
 | Stabilisation de taux | 0 |
 | Garantie pour la construction navale | 0 |
 | Total | 111 |
-<!-- /tableau -->
 
-Source : Projet annuel de performances pour 2024 du programme 114 « Appels en garantie de l’État (crédits évaluatifs) » Sur la mission Investir pour la France pour 2030, le financement de l’activité innovation de Bpifrance Les aides octroyées par Bpifrance pour le soutien à l’innovation sont financées sur les crédits budgétaires de la mission « Investir pour la France de 2030 » et plus particulièrement par les deux programmes suivants3 :
+- **Source** : Projet annuel de performances pour 2024 du programme 114 « Appels en garantie de l’État (crédits évaluatifs) » Sur la mission Investir pour la France pour 2030, le financement de l’activité innovation de Bpifrance Les aides octroyées par Bpifrance pour le soutien à l’innovation sont financées sur les crédits budgétaires de la mission « Investir pour la France de 2030 » et plus particulièrement par les deux programmes suivants3 :
+<!-- /tableau -->
 
 -le programme 424 « Financement des investissements stratégiques » qui porte le volet destiné à structurer des filières ciblées dont le développement est jugé prioritaire pour l’économie française (énergies renouvelables, agriculture et alimentation, santé, matériaux, composants électroniques, etc.). Bpifrance est un des quatre opérateurs de ce programme avec la CDC, l’Ademe ou l’Agence nationale de la recherche. Il permet à Bpifrance de lancer les appels à projets thématiques de France 2030 pour octroyer des subventions et avances remboursables à des projets d’innovation ou d’industrialisation ; - le programme 425 « Financement structurel des écosystèmes d’innovation » qui porte le volet structurel des aides à l’innovation, c’est-à-dire les aides guichet distribuées par le réseau de Bpifrance et les aides octroyées dans le cadre de concours ou programmes nationaux tels que les concours d’innovation ou le dispositif i-Démo. Auparavant, les aides à l’innovation distribuées par Bpifrance étaient portées par le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » pour près de 250 M€ par an. Désormais, l’ensemble des financements de l’État en matière d’aide à l’innovation sont unifiés au sein d’une même mission budgétaire à visibilité pluriannuelle (« Investir pour la France de 2030 »).
 
@@ -383,12 +366,11 @@ Source : Projet annuel de performances pour 2024 du programme 114 « Appels en g
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 20 -->
 
 Financements pluriannuels de l’activité de soutien à l’innovation de Bpifrance sur crédits budgétaires
 
 <!-- tableau id=p020-t286 pages=20 -->
-(Md€)
+- **Titre** : (Md€)
 
 | Programme budgétaire | Action concernant Bpifrance | Enveloppe pluriannuelle d’engagements (2021-2027) | Enveloppe affectée à Bpifrance au 31 décembre 2022 | Catégories d’aides à l’innovation financées par l’action |
 | --- | --- | --- | --- | --- |
@@ -399,16 +381,15 @@ Financements pluriannuels de l’activité de soutien à l’innovation de Bpifr
 |  | 6. Industrialisation et déploiement | 12,9 | 5,8 | Appels à projets stratégies d’accélération France 2030 |
 | 425 | 2. Aides à l’innovation « bottom up » subventions et prêts | 5,3 | 3,6 | N.A. |
 |  | 3. Aides à l’innovation (fonds propres) | 3,0 | 1,1 | Subventions innovation Avances remboursables Prêts innovation R&D Concours d’innovation Projets collaboratifs R&D |
-<!-- /tableau -->
 
-Source : PLF 2023 – PAP « Investir pour la France de 2030 » ; SGPI
+- **Source** : PLF 2023 – PAP « Investir pour la France de 2030 » ; SGPI
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 21 -->
 
 <!-- tableau id=p021-t105 pages=21 -->
-Évolution de la part de l’enveloppe pluriannuelle des PIA confiée à Bpifrance
+- **Titre** : Évolution de la part de l’enveloppe pluriannuelle des PIA confiée à Bpifrance
 
 | Vague de PIA | Enveloppe totale | Enveloppe sous gestion Bpifrance | Part opérateur Bpifrance |
 | --- | --- | --- | --- |
@@ -417,9 +398,9 @@ Source : PLF 2023 – PAP « Investir pour la France de 2030 » ; SGPI
 | PIA 3 | 10,5 | 4,3 | 41,2% |
 | PIA 4/France 2030 | 50,5 | 21,6 | 42,8% |
 | Total | 107,0 | 32,9 | 30,7% |
-<!-- /tableau -->
 
-Source : PLF 2023 – Jaune « Investissements d’avenir » ; SGPI
+- **Source** : PLF 2023 – Jaune « Investissements d’avenir » ; SGPI
+<!-- /tableau -->
 
 ## 3. La mobilisation d’une partie des dividendes perçus par l’EPIC Bpifrance
 
@@ -435,12 +416,9 @@ L’utilisation des reliquats de fonds de garantie a été l’une des principal
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 22 -->
-
-### Résultat net des fonds de garantie pour compte propre de Bpifrance
 
 <!-- tableau id=p022-t147 pages=22 -->
-Résultat net des fonds de garantie pour compte propre de Bpifrance
+- **Titre** : Résultat net des fonds de garantie pour compte propre de Bpifrance
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Cumulé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,13 +435,11 @@ Bpifrance Participations agit en qualité d’investisseur avisé. La rentabilit
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 24 -->
 
 # Liens financiers entre l’État et le Groupe Bpifrance
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 25 -->
 
 ## 1. PRÉSENTATION DES MISSIONS ET MÉTIERS
 
@@ -475,7 +451,6 @@ Groupe public au service du financement et du développement des entreprises, Bp
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 26 -->
 
 ## ncement
 
@@ -493,14 +468,11 @@ Des financements spécifiques en partenariat avec les Régions, la Banque des Te
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 27 -->
 
 ## 1.2.2. Activité 2022 du métier Financement
 
-## Répartition par nature de concours
-
 <!-- tableau id=p027-t128 pages=27 -->
-Répartition par nature de concours
+- **Titre** : Répartition par nature de concours
 
 | (en M€) › Financement | 2021 | 2022 | Évolution en (%) |
 | --- | --- | --- | --- |
@@ -536,7 +508,6 @@ Le financement à court terme affiche une croissance de près de 15 % avec 8 Md�
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 28 -->
 
 ## 1.3. Garantie
 
@@ -546,7 +517,6 @@ Directement corrélée aux financements accordés par ses partenaires, la garant
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 29 -->
 
 <!-- tableau id=p029-t102 pages=29 -->
 |  | 2021 | 2022 | Evolution en % |
@@ -584,7 +554,6 @@ La forte croissance en nombre des concours garantis +30 000 (fonds externe et in
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 30 -->
 
 Le PGE classique est en effet resté distribué par la place bancaire jusqu’au 30 juin 2022 et enregistre donc une baisse significative, le PGE Résilience créé en réponse au conflit en Ukraine reste opérationnel et a été prorogé jusqu’à fin 2023.
 
@@ -604,12 +573,9 @@ La mission du financement de l’innovation de Bpifrance est d’apporter une r�
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 31 -->
-
-## 1.4.2. Activité 2022 du métier innovation
 
 <!-- tableau id=p031-t099 pages=31 -->
-1.4.2. Activité 2022 du métier innovation
+- **Titre** : 1.4.2. Activité 2022 du métier innovation
 
 | (en M€) | 2021 | 2022 |
 | --- | --- | --- |
@@ -628,7 +594,6 @@ L’activité de financement de l’innovation a encore atteint un niveau except
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 32 -->
 
 ## 1.5. Investissement
 
@@ -650,7 +615,6 @@ Dans toutes ses décisions d’investissement, Bpifrance accorde une place signi
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 33 -->
 
 ## Les métiers de l’investissement
 
@@ -666,7 +630,6 @@ Le métier du capital développement investit directement en fonds propres, quas
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 34 -->
 
 Ce métier inclut les activités :
 
@@ -700,7 +663,6 @@ Le métier du Fonds de fonds souscrit, aux côtés d’autres investisseurs publ
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 35 -->
 
 -Les fonds Tourisme ont déployé plus de 52 M€ (43 M€ d’investissements et 9 M€ de réinvestissements) dans 28 entreprises (Groupe Pierre et Vacances, Pozeo, …) ;
 
@@ -726,7 +688,6 @@ Après des exercices en croissance de 2013 à 2021, l’activité Fonds de fonds
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 36 -->
 
 ## 1.6.1. Présentation du métier international
 
@@ -742,7 +703,6 @@ Dans un environnement international toujours plus concurrentiel, les entreprises
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 37 -->
 
 Quel que soit le secteur d’activité (transport, énergie, eau, défense, équipements industriels…) et le continent de destination, la Direction des Financements Export de Bpifrance propose des crédits exports, avec la couverture de Bpifrance Assurance Export, sous forme de :
 
@@ -770,7 +730,6 @@ Cette activité permet aux chefs entreprises (PME et ETI) de bénéficier d’un
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 38 -->
 
 ## 1.7.2. Activité 2022 du métier accompagnement
 
@@ -792,7 +751,6 @@ En pratique, Bpifrance coordonne l’action et co-finance les interventions des 
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 39 -->
 
 -observer l’évolution de la création d’entreprise et professionnaliser les réseaux d’accompagnement pour mieux répondre aux besoins des créateurs.
 
@@ -820,7 +778,6 @@ Afin d’encourager la création, la reprise ou le développement d’entreprise
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 40 -->
 
 -Les personnes en situation d’exclusion accompagnées par des personnes morales dans le champ de l’économie sociale et solidaire.
 
@@ -842,7 +799,6 @@ Le Fonds de Cohésion Sociale garantit aussi les microcrédits personnels de 16 
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 41 -->
 
 ## 2. ACTIONS PORTÉES PAR BPIFRANCE DANS LE CADRE DE FRANCE 2030 ET DU PLAN DE
 
@@ -870,7 +826,6 @@ Les aides à l’innovation de Bpifrance, dites « Aides Guichet » constituent 
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 42 -->
 
 ## Dotations perçues en 2022 par Bpifrance
 
@@ -888,10 +843,9 @@ Dans ce contexte, pour l’année 2022, les dotations affectées12 aux « Aides 
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 43 -->
 
 <!-- tableau id=p043-t114 pages=43 -->
-Pour chacun des dispositifs de financement des « Aides Guichet », ces dotations ont été consommées en 2022 comme suit :
+- **Titre** : Pour chacun des dispositifs de financement des « Aides Guichet », ces dotations ont été consommées en 2022 comme suit :
 
 | 2022 - DOTATIONS CONSOMMEES AVANCE RECUPERABLE PRÊT A TAUX ZERO INNOVATION PRÊT FEDER INNOVATION PRÊT INNOVATION R&D SUBVENTION BOURSE FRENCH TECH EUROSTARS SRC DIAGNOSTICS ST AIDES A L'INNOVATION BOURSE FRENCH TECH EMERGENCE AIDE AU DEV. DEEPTECH SUB AIDE AU DEV. DEEPTECH AR | PIA4 16 536 333 € 845 100 € 991 167 € 37 567 759 € 16 139 796 € 15 616 308 € 6 514 658 € 447 400 € 1 121 560 € 95 780 081 € 14 936 000 € 16 827 500 € 20 996 250 € 52 759 750 € 148 539 831 € | FRANCE 2030 90 000 € 68 966 € - € 8 499 741 € - € - € - € - € - € 8 658 707 € - € 4 305 000 € 4 972 500 € 9 277 500 € 17 936 207 € | FII 2 386 169 € - € - € 34 197 443 € 8 947 600 € 6 874 970 € - € 2 552 600 € - € 54 958 782 € 8 439 000 € | TOOTAL DOTATIONS CONSOMMEES 19 012 502 € 914 066 € 991 167 € 80 264 943 € 25 087 396 € 22 491 278 € 6 514 658 € 3 000 000 € 1 121 560 € 159 397 570 € 14 936 000 € 21 132 500 € 42 459 698 € 78 528 198 € 237 925 768 € |
 | --- | --- | --- | --- | --- |
@@ -917,10 +871,9 @@ Ces dotations ont permis de déployer 743,5 M€ de financement auprès des entr
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 44 -->
 
 <!-- tableau id=p044-t105 pages=44 -->
-En nombre d’aides, cette activité se ventile de la façon suivante par dispositif :
+- **Titre** : En nombre d’aides, cette activité se ventile de la façon suivante par dispositif :
 
 | 2022 - NOMBRE D'AIDES ACCORDEES | PIA4 | FRANCE 2030 | FII | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -952,7 +905,6 @@ En 2022, Bpifrance a aussi continué à déployer certaines actions rattachées 
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 45 -->
 
 Les données relatives à l’état d’avancement des dispositifs portés par Bpifrance dans le cadre des programmes d’investissements d’avenir (PIA) et du plan France 2030 sont disponibles en annexe 2. 2.3. État d’avancement des dispositifs portés par Bpifrance dans le cadre du plan de Relance financés par la mission Relance (hors PIA4) au 31 décembre 2022 (voir Annexe 3)
 
@@ -960,7 +912,6 @@ Le plan France Relance, qui permet d’accélérer les transformations écologiq
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 46 -->
 
 Au 31 décembre 2022, les PGE ont été accordés à plus de 685 600 bénéficiaires, ils représentent en encours restant un montant de 144 Md€ de prêts environ (128 Md€ à destination des PME et ETI (aussi appelés PGE de masse) et 16 Md€ à destination des grandes entreprises. Au 31 décembre 2022, le montant de capital restant dû (encours) est de 82Md€ environ pour les PGE de masse et d’environ 8Md€ pour les PGE Grandes entreprises. Le montant des indemnisations versées aux banques en 2022 est de 1,3Md€ environ. Le montant des commissions prélevées pour le compte de l’État en 2022 est de 564 M€ environ (ceci correspond à une inversion par rapport à 2021, on a en effet désormais moins de dossiers qui se mettent en place et un important stock de dossiers mis en place les années précédentes).
 
@@ -968,7 +919,6 @@ Au 31 décembre 2022, les PGE ont été accordés à plus de 685 600 bénéficia
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 47 -->
 
 ## 3. SYNTHESE DES FLUX FINANCIERS AU 31 DÉCEMBRE 2022
 
@@ -986,7 +936,6 @@ Sont désignés par :
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 48 -->
 
 16 3.2. Synthèse des flux financiers (autres que ceux relatifs aux dotations) entre Bpifrance et l’État
 
@@ -1004,7 +953,6 @@ Lorsqu’un fonds d’investissement PIA / France 2030 cède une participation, 
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 49 -->
 
 ## 4. SITUATION DES FONDS DE GARANTIE AU 31 DÉCEMBRE 2022
 
@@ -1048,7 +996,6 @@ Les règles de fonctionnement du Fonds de garantie précisent les éléments sui
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 50 -->
 
 - Le schéma comptable du Fonds (débit et crédit) – le fonctionnement comptable des fonds de garantie est exposé ci-après ;
 
@@ -1086,7 +1033,6 @@ Les actifs comptables des fonds de garantie correspondent au solde du fonds duqu
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 51 -->
 
 ## 4.1.3. Résultat du fonds/compte de résultat du fonds
 
@@ -1120,13 +1066,11 @@ Les éléments relatifs aux fonds de garantie d’intervention actifs et bénéf
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 52 -->
 
 Les ressources nettes des fonds de garantie à l’innovation peuvent être appréhendées au moyen de deux réalités comptables : le bilan et le compte de résultat. Voici comment sont constitués ces deux agrégats/annexes pour les fonds de garantie innovation en gestion pour compte propre.
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 53 -->
 
 Pour connaître le solde comptable d’un fonds par exemple au 31 décembre de l’année N. Au solde comptable en N-1 :
 
@@ -1196,7 +1140,6 @@ Dans les deux tableaux, l’ensemble des dispositifs Innovation gérés dans les
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 54 -->
 
 ## FGI
 
@@ -1224,7 +1167,6 @@ Dans les deux tableaux, l’ensemble des dispositifs Innovation gérés dans les
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 55 -->
 
 ## 5. RÉMUNÉRATION PERÇUE PAR BPIFRANCE EN 2022 POUR LA GESTION DES DISPOSITIFS
 
@@ -1258,7 +1200,6 @@ o La rémunération versée par l’État pour l’activité de Garantie est con
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 56 -->
 
 -A la mise en place, une dotation forfaitaire lors de la création et à la mise en place du fonds (à partir de crédits au titre de l’enseignement supérieur et de la recherche) ;
 
@@ -1284,16 +1225,13 @@ o Bpifrance n’est que marginalement rémunéré par l’État pour son activit
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 57 -->
 
 ## 6. ÉTATS FINANCIERS SYNTHÉTIQUES AU 31 DÉCEMBRE 2022 DES FONDS D’INVESTISSEMENT
 
 ## FINANCÉS PAR DOTATION PUBLIQUE
 
-## 6.1. Flux souscripteurs des fonds PIA et gestion pour compte de tiers publics à fin 2022 (en M€)
-
 <!-- tableau id=p057-t160 pages=57 -->
-6.1. Flux souscripteurs des fonds PIA et gestion pour compte de tiers publics à fin 2022 (en M€)
+- **Titre** : 6.1. Flux souscripteurs des fonds PIA et gestion pour compte de tiers publics à fin 2022 (en M€)
 
 | Fonds Origine des dotations | Millésimes | Taille | Appels | Amortissements | Distributions de PMVR / résultats | Appels cumulés | Amortissements cumulés | Distributions de PMVR / résultats cumulées | Souscriptions non libérées |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1355,7 +1293,6 @@ o Bpifrance n’est que marginalement rémunéré par l’État pour son activit
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 58 -->
 
 ## Définitions des indicateurs présentés
 
@@ -1363,12 +1300,9 @@ Millésimes : Année de création des fonds. Taille : La taille d’un fonds cor
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 59 -->
-
-## 6.2. Performance souscripteur des fonds gérés au titre du PIA et pour le compte d’autres tiers publics à fin 2022 (en M€)
 
 <!-- tableau id=p059-t127 pages=59 -->
-6.2. Performance souscripteur des fonds gérés au titre du PIA et pour le compte d’autres tiers publics à fin 2022 (en M€)
+- **Titre** : 6.2. Performance souscripteur des fonds gérés au titre du PIA et pour le compte d’autres tiers publics à fin 2022 (en M€)
 
 | Fonds Origine des dotations Millésimes Taille 1 FRPME PIA 2020 94 2 Definvest DGA 2018 50 3 FIT2 CDC 2020 187 2 - 4 FAA 2 APE 2021 264 5 Lac1 CDC 2020 3 898 2 French Tech Souveraineté PIA 2022 150 | DPI net RVPI net TVPI net - 0,8 0,8 - 0,8 0,8 - 1,0 1,0 - 0,8 0,8 0,0 1,1 1,1 nd nd nd |
 | --- | --- |
@@ -1386,20 +1320,16 @@ dont total fonds PIA 6 419 0,25 0,98 1,23 dont total fonds souscrits par l'Etat 
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 60 -->
 
 Définitions des indicateurs présentés : TVPI (Total Value To Paid-In) Net : (Distributions versées + valeur de l’actif net des fonds) / Capitaux appelés. Cet indicateur concentre donc la performance réalisée et latente du fonds. Si le TVPI Net > 1 alors la somme de la valeur de l’actif net du fonds et des distributions réalisées est supérieure aux appels cumulés ; le souscripteur du fonds est donc en position de gain en capital. DPI (Distribution to Paid-In) Net est le taux de retour effectif, c'est-à-dire la somme réellement versée aux investisseurs rapportés aux capitaux appelés. RVPI (Residual Value to Paid-In) Net : (Actif Net du fonds / Appels cumulés) est le taux de retour espéré, c'est-à-dire la valeur estimative du fonds rapporté aux capitaux appelés. A fin 2022, les capitaux déployés font ressortir un TVPI Net de 1,17x le montant investi, soit un gain latent, à ce stade, de c.+17%.
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 61 -->
 
 ## 7. LISTE DES PARTICIPATIONS FINANCIÈRES SIGNIFICATIVES DÉTENUES DANS DES
 
-## ENTREPRISES AU SEIN DU PORTEFEUILLE DU GROUPE AU 31 DÉCEMBRE 2022
-
 <!-- tableau id=p061-t146 pages=61-62 -->
-ENTREPRISES AU SEIN DU PORTEFEUILLE DU GROUPE AU 31 DÉCEMBRE 2022
+- **Titre** : ENTREPRISES AU SEIN DU PORTEFEUILLE DU GROUPE AU 31 DÉCEMBRE 2022
 
 | Ligne | Fonds | Secteur GICS | Par ordre de taille au › bilan › Participations au 31/12/2022 | Par ordre de taille au › de Bpifrance › Participations au 31/12/2022 › Taux de | Par ordre de taille au › bilan de Bpifrance › Participations au 31/12/2021 | Par ordre de taille au › bilan de Bpifrance › Participations au 31/12/2021 › Taux de |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1435,17 +1365,14 @@ ENTREPRISES AU SEIN DU PORTEFEUILLE DU GROUPE AU 31 DÉCEMBRE 2022
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 62 -->
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 64 -->
 
 # Annexes
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 65 -->
 
 ## 1. Annexe 1 – Glossaire
 
@@ -1453,13 +1380,11 @@ AAP : Appel à Projet Acteur de place : employé ici pour évoquer le fait que B
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 66 -->
 
 Prêts bonifiés : un prêt bonifié est un prêt dont le taux d’intérêt est subventionné par l'État, par une collectivité locale ou un autre organisme. Quotité : part du financement garantie. Rachat de crédit fournisseur : il s’agît d’un rachat du crédit accordé par l’exportateur à son client, qu’il soit un État, un organisme public ou parapublic, une banque ou une entreprise étrangère.
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 67 -->
 
 \2. Annexe 2 – État d’avancement des dispositifs portés par Bpifrance dans le cadre de l’action « Aides à l’innovation bottom-up », du volet « Aides guichet » de France 2030, au 31 décembre 2022
 
@@ -1473,7 +1398,6 @@ Sujets rattachés :
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 68 -->
 
 Bpifrance est uniquement en charge des sujets nucléaires. Décisions en 2022 : 68 637K€
 
@@ -1511,7 +1435,6 @@ Bpifrance est impliqué sur les différents sujets. Les projets portent sur de l
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 69 -->
 
 ## Décisions en 2022 : 275 426K€
 
@@ -1551,7 +1474,6 @@ Bpifrance est en charge des AAP concernant les SA ADFS et SADEA, ainsi que de co
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 70 -->
 
 ## Décisions en 2022 : 78 474K€
 
@@ -1581,7 +1503,6 @@ Sujets rattachés :
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 71 -->
 
 Actions initiées en 2022 sans engagement 2022 ou initiées en 2023 :
 
@@ -1611,7 +1532,6 @@ Bpifrance est en charge des Appels à projets sur les différentes briques techn
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 72 -->
 
 Actions initiées en 2022 sans engagement 2022 :
 
@@ -1653,7 +1573,6 @@ Les projets relevés dans cet AMI sont réorientés vers d’autres AAP.
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 73 -->
 
 ## Levier 2 – Composants électroniques et Robotique
 
@@ -1701,7 +1620,6 @@ Numérique AMI-Startup Studio - Grand Défi Cybersécurité 5 5 750
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 74 -->
 
 Actions initiées sans engagement 2022 :
 
@@ -1743,7 +1661,6 @@ Ces sujets sont ouverts de façon générique, avec une reconduction dans la dur
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 75 -->
 
 ## Autres dispositifs.
 
@@ -1757,7 +1674,6 @@ En 2022, des décisions ont été prises par ailleurs sur des dispositifs PIA 3 
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 76 -->
 
 ## Décisions 2022 : 17 134K€
 
@@ -1773,7 +1689,6 @@ Ces projets ont été financés à hauteur de :
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 77 -->
 
 ## 3. Annexe 3 – État d’avancement des dispositifs portés par Bpifrance dans le cadre du plan de relance financés par la mission Relance (hors PIA4) au 31 décembre 2022
 
@@ -1825,7 +1740,6 @@ Description : Fonds d’investissement aéronautique notamment co-financé par l
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 78 -->
 
 ## Soutien à la filière nucléaire
 
@@ -1873,7 +1787,6 @@ Les projets d'investissements portés par les entreprises positionnées sur la c
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 79 -->
 
 ## ii. Axe compétitivité (programme 363 du budget de l’État)
 
@@ -1927,7 +1840,6 @@ Description : Hausse de la quotité (à 60%) et baisse du coût de la garantie p
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 80 -->
 
 ### Indicateurs :
 
@@ -1995,7 +1907,6 @@ Description : Garantie pour les prêts des PME souhaitant financer un programme 
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 81 -->
 
 - Montant garanti : 9,95M€
 
@@ -2065,7 +1976,6 @@ Description : Prêt permettant aux créateurs ou repreneurs accompagnés et remp
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 82 -->
 
 ## Prêt d’honneur création/reprise
 
@@ -2103,6 +2013,5 @@ Programme inclusion par le travail indépendant des personnes en difficulté d�
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2024 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
-<!-- pied-page: 83 -->
 
 ## 4. Annexe 4 – Situation des fonds de garantie au 31 décembre 2022

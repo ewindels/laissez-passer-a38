@@ -284,10 +284,8 @@ Les dépenses financées en 2022 par le programme 358 via le CAS ont été les s
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 1 : utilisation des crédits consommés sur le programme 358 en 2022 (en M€)
-
 <!-- tableau id=p020-t138 pages=20 -->
-Tableau n° 1 :  utilisation des crédits consommés sur le programme 358 en 2022 (en M€)
+- **Titre** : Tableau n° 1 :  utilisation des crédits consommés sur le programme 358 en 2022 (en M€)
 
 | Financements par le programme 358 | Prévision LFI 2022 | Exécution 2022 | En % |
 | --- | --- | --- | --- |
@@ -297,9 +295,9 @@ Tableau n° 1 :  utilisation des crédits consommés sur le programme 358 en 202
 | Fonds de transition entreprises en difficulté | 1 500 | 78 | 5,2 % |
 | Non défini | 1 500 | 0 | 0 % |
 | Total | 3 130 | 128 | 4,1 % |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes Note* : Le fonds Ace Aéro Partenaires a bien été abondé en 2022, à hauteur de 66 M€ mais pas via des crédits issus de reports du P358, mais via le solde comptable du CAS.
+- **Source** : APE, traitement Cour des comptes Note* : Le fonds Ace Aéro Partenaires a bien été abondé en 2022, à hauteur de 66 M€ mais pas via des crédits issus de reports du P358, mais via le solde comptable du CAS.
+<!-- /tableau -->
 
 À l’occasion de son rapport sur le budget de l’État en 2020 puis dans l’analyse de l’exécution budgétaire 2021 du CAS PFE, la Cour avait souligné l’entorse au principe de spécialité budgétaire qui résultait des reports croisés réalisés sur le programme 358 et avait recommandé la suppression de ce dernier. En 2022, du fait de la sortie de la crise sanitaire, le programme a été éteint en LFI pour 2023.
 
@@ -313,10 +311,8 @@ UN FINANCEMENT DU COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES D
 
 21
 
-###### Tableau n° 2 : paiement des engagements du programme 358 (en M€)
-
 <!-- tableau id=p021-t138 pages=21 -->
-Tableau n° 2 :  paiement des engagements du programme 358 (en M€)
+- **Titre** : Tableau n° 2 :  paiement des engagements du programme 358 (en M€)
 
 |  | Déjà souscrit | Dépense | Reste à dépenser | Souscriptio n attendue en 2023 | Total à dépenser en 2023 et au-delà |
 | --- | --- | --- | --- | --- | --- |
@@ -324,9 +320,9 @@ Tableau n° 2 :  paiement des engagements du programme 358 (en M€)
 | FFN | 50 | 10 | 40 | 50 | 90 |
 | Fonds Ace Aéro | 150 | 78,8 | 71,2 | 0 | 71,2 |
 | Montant total | 305 | 120,3 | 184,7 | 50 | 234,7 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 #### B - Un programme 367 de la mission Économie toujours prépondérant dans les recettes du CAS
 
@@ -466,19 +462,17 @@ Source : Euronext
 
 Les retours financiers issus des fonds mobilisés pour les programmes d’investissement d’avenir (« retours PIA ») et des fonds divers étaient estimés à hauteur de 160 M€ en LFI 2022. Ils se sont finalement élevés à 121 M€ pour abonder le CAS en 2022.
 
-###### Tableau n° 3 : prévision et exécution des retours des PIA et des fonds divers (en M€)
-
 <!-- tableau id=p026-t495 pages=26 -->
-Tableau n° 3 :  prévision et exécution des retours des PIA et des fonds divers (en M€)
+- **Titre** : Tableau n° 3 :  prévision et exécution des retours des PIA et des fonds divers (en M€)
 
 |  | Prévision 2022 | Exécution 2022 |
 | --- | --- | --- |
 | Total PIA |  | 73 |
 | Fonds divers (FFT3, FNA) | 160 | 48 |
 | Total PIA et fonds divers | 160 | 121 |
-<!-- /tableau -->
 
-Source : SGPI, APE
+- **Source** : SGPI, APE
+<!-- /tableau -->
 
 Par comparaison, les retours financiers constatés en 2021 s’étaient élevés à 345 M€ contre une prévision initiale de 20 M€. L’écart entre les montants prévus en LFI 2022 et l’exécution est donc plus faible qu’en 2021 (- 39 M€ en 2022 contre + 325 M€ en 2021), mais en revanche, l’écart à l’exécution 2021 est élevé (- 224 M€). En 2020, les retours avaient atteint 88 M€.
 
@@ -502,17 +496,15 @@ Au 31 décembre 2021, le solde du CAS PFE était de 1 686 M€, intégralement r
 
 Si le solde n’a jamais été négatif en cours de gestion avant l’intervention de la première loi de finances rectificatives, la Cour constate que plusieurs opérations annoncées auraient dû être reportées faute de disponibilités sans la première recette issue de l’opération Air France-KLM. Comme indiqué par le contrôleur budgétaire et comptable ministériel (CBCM) lors du premier compte rendu de gestion du 30 avril 2022, « les dépenses globales sont estimées en hausse de 3 146 M€ par rapport à la programmation, soit un dépassement de la ressource disponible de 948 M€ ». Dès avril 2022, seule une loi de finances rectificative pouvait couvrir le besoin de financement exprimé par l’APE.
 
-###### Tableau n° 4 : évolution mensuelle du solde comptable réel sur 2022
-
 <!-- tableau id=p027-t597 pages=27 -->
-Tableau n° 4 :  évolution mensuelle du solde comptable réel sur 2022
+- **Titre** : Tableau n° 4 :  évolution mensuelle du solde comptable réel sur 2022
 
 | Janvier | Février | Mars | Avril | Mai | Juin | Juillet | Août | Septembre | Octobre | Novembre | Décembre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 628 | 1 612 | 3 166 | 523 | 514 | 1 400 | 791 | 1 273 | 1 187 | 10 882 | 8 511 | 6 747 |
-<!-- /tableau -->
 
-Source : agence des participations de l’État
+- **Source** : agence des participations de l’État
+<!-- /tableau -->
 
 La recapitalisation d’EDF intervenue en avril 2022 (v. infra) a en effet consommé 2,65 Md€ tandis que le décret d’avance du 7 avril 2022 supprimait 1,924 Md€ - soit davantage que la totalité des dépenses non fléchées du CAS et du solde comptable16. À la fin du mois d’avril, l’APE ne pouvait donc plus réaliser la totalité des dépenses prévues dans la documentation budgétaire annexée au PLF pour 2022. Ce n’est que grâce à la recette exceptionnelle d’Air France que le solde comptable a pu s’améliorer et couvrir, hors OPAS EDF, la totalité des engagements prévus en LFI 2022 au premier semestre.
 
@@ -596,10 +588,8 @@ DES DÉPENSES AYANT LARGEMENT EXCÉDÉ LA PRÉVISION INITIALE DU FAIT DE L’OP�
 
 31
 
-###### Tableau n° 5 : évolution de la constitution et de la rémunération du FII
-
 <!-- tableau id=p031-t138 pages=31 -->
-Tableau n° 5 : évolution de la constitution et de la rémunération du FII
+- **Titre** : Tableau n° 5 : évolution de la constitution et de la rémunération du FII
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -615,9 +605,9 @@ Tableau n° 5 : évolution de la constitution et de la rémunération du FII
 | Compte rémunéré à 2,5 % | 12 | 40 | 59,7 | 87,5 | 87,5 | 286,7 |
 | Frais de gestion | 0 | - 0,3 | - 0,3 | - 0,3 | - 0,3 | - 1,2 |
 | Total | 276,9 | 260,4 | 125,4 | 183,2 | 344,4 | 1 190,3 |
-<!-- /tableau -->
 
-Source : SGPI, traitement Cour des comptes. Note : Les 15,5 M d’actions EDF ont fait l’objet d’une vente pour 117 M€ en mars 2022.
+- **Source** : SGPI, traitement Cour des comptes. Note : Les 15,5 M d’actions EDF ont fait l’objet d’une vente pour 117 M€ en mars 2022.
+<!-- /tableau -->
 
 Depuis le lancement du PIA 4 en 2021, les actions financées par le FII ont été modifiées du fait d’une nouvelle articulation entre le FII et le PIA.
 
@@ -650,10 +640,8 @@ DES DÉPENSES AYANT LARGEMENT EXCÉDÉ LA PRÉVISION INITIALE DU FAIT DE L’OP�
 
 33
 
-###### Tableau n° 6 : dépenses prévisionnelles et exécution des fonds relevant des PIA (en M€)
-
 <!-- tableau id=p033-t138 pages=33 -->
-Tableau n° 6 :  dépenses prévisionnelles et exécution des fonds relevant des PIA (en M€)
+- **Titre** : Tableau n° 6 :  dépenses prévisionnelles et exécution des fonds relevant des PIA (en M€)
 
 | Action | Montant prévu en LFI 2022 | Montant exécuté en 2022 | Écart |
 | --- | --- | --- | --- |
@@ -670,9 +658,9 @@ Tableau n° 6 :  dépenses prévisionnelles et exécution des fonds relevant des
 | Accélération des implantations de start-ups industrielles | 150 | 600 | - 60 |
 | Entreprises porteuses de projets agricoles d’avenir | 60 |  |  |
 | Total | 2 280 | 1 780 | - 500 |
-<!-- /tableau -->
 
-Source : SGPI et APE, retraitement Cour des comptes
+- **Source** : SGPI et APE, retraitement Cour des comptes
+<!-- /tableau -->
 
 Le principal écart porte sur l’action « Accélération de la croissance », pour laquelle 500 M€ avaient été ouverts en LFI 2022 au cas où cette dépense prévue pour 2021 serait décalée, anticipant de fait sur les reports en 2022. Alors que la dépense a finalement été réalisée en 2021, les crédits correspondants n’ont pas été annulés à due concurrence, ni gelés en début de gestion. La capacité d’engagement du responsable de programme était donc supérieure aux crédits disponibles de 500 M€ au moins jusqu’à l’annulation de 2 Md€ de crédits sur le programme 731, réalisée en LFR 2 pour 2022 à l’initiative du Sénat.
 
@@ -693,10 +681,8 @@ Par ailleurs, le CAS PFE voit transiter les financements des fonds dans lesquels
 
 Automobile n° 2 pour un montant total de 105 M€. À ce jour 31,5 M€ ont été libérés, appelés en une seul fois en 2021.
 
-###### Tableau n° 7 : prévision et exécution des fonds sectoriels du CAS PFE en 2022 (en M€)
-
 <!-- tableau id=p034-t349 pages=34 -->
-Tableau n° 7 :  prévision et exécution des fonds sectoriels du CAS PFE en 2022 (en M€)
+- **Titre** : Tableau n° 7 :  prévision et exécution des fonds sectoriels du CAS PFE en 2022 (en M€)
 
 |  | Programme budgétaire de financement | LFI 2022 | Exécution 2022 |
 | --- | --- | --- | --- |
@@ -706,9 +692,9 @@ Tableau n° 7 :  prévision et exécution des fonds sectoriels du CAS PFE en 202
 | Fonds Ace Aero | 358 | 50 | 66,5 |
 | Fonds Automobile 2 | 358 | 30 | 0 |
 | Total | - | 135 | 111,5 |
-<!-- /tableau -->
 
-Source : APE. Note : la nouvelle souscription de 50 M€ du fonds DEFINVEST n’est pas retracée en 2022.
+- **Source** : APE. Note : la nouvelle souscription de 50 M€ du fonds DEFINVEST n’est pas retracée en 2022.
+<!-- /tableau -->
 
 À l’instar des recettes issues des fonds PIA gérés par des opérateurs, les dépenses à destination de véhicules financiers peuvent connaitre des écarts en gestion, mais qui restent modérés à l’échelle du CAS PFE. En revanche, le CAS étant géré en AE=CP, les crédits des programmes budgétaires concernés peuvent être soit envoyés sur le CAS PFE au moment de la souscription des fonds, et y rester à travers le solde comptable pour être dépensés au fur et à mesure des appels de fonds22, soit faire l’objet d’abondement au CAS PFE uniquement lors des appels de fonds alors même que l’engagement juridique de souscription par l’État justifierait que les montants soient déjà versés au CAS23. Cette solution, qui se substitue à une gestion plus proche des engagements réels en AE≠CP nécessite un suivi fin du solde du CAS.
 
@@ -757,10 +743,8 @@ DES DÉPENSES AYANT LARGEMENT EXCÉDÉ LA PRÉVISION INITIALE DU FAIT DE L’OP�
 
 37
 
-###### Tableau n° 8 : opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
-
 <!-- tableau id=p037-t138 pages=37 -->
-Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
+- **Titre** : Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
 
 |  | Opérations | Prévision | Exécution |
 | --- | --- | --- | --- |
@@ -776,9 +760,9 @@ Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement
 | Pass Culture | Libération d’une souscription au capital | 0 | 0,4 |
 | Société publique des écoles marseillaises | Souscription | 0 | 0,1 |
 | Total |  | 321,1 | 352,8 |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes.
+- **Source** : APE, traitement Cour des comptes.
+<!-- /tableau -->
 
 ### II - Des opérations du périmètre APE dont la confidentialité alléguée rend inopérante toute prévision
 
@@ -789,10 +773,8 @@ Pour l’année 2022, un nombre record d’opérations confidentielles a fait l�
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 9 : part des opérations confidentielles dans les crédits du CAS PFE au PLF
-
 <!-- tableau id=p038-t185 pages=38 -->
-Tableau n° 9 :  part des opérations confidentielles dans les crédits du CAS PFE au PLF
+- **Titre** : Tableau n° 9 :  part des opérations confidentielles dans les crédits du CAS PFE au PLF
 
 |  | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -800,9 +782,9 @@ Tableau n° 9 :  part des opérations confidentielles dans les crédits du CAS P
 | Prévision d’opérations du champ APE | 0 | 381,2 | 1 796 | 8 036 |
 | dont opérations confidentielles | 0 | 210 | 1 311 | 7 860 |
 | % d’opérations confidentielles | 0 | 55,1 % | 73 % | 97,8 % |
-<!-- /tableau -->
 
-Source : programmes annuels de performance, traitement Cour des comptes
+- **Source** : programmes annuels de performance, traitement Cour des comptes
+<!-- /tableau -->
 
 La Cour ne peut pas retracer les consommations de crédits issues de ces prévisions d’opérations confidentielles.
 
@@ -876,10 +858,8 @@ Le CAS PFE prévoyait dans la documentation budgétaire pour 2022 quatre opérat
 
 Le CAS voit également transiter un certain nombre d’opérations d’envergure beaucoup plus faible, qui correspondent notamment à des opérations de protection d’entreprises jugées stratégiques.
 
-###### Tableau n° 10 : opérations du périmètre APE (en M€)
-
 <!-- tableau id=p042-t348 pages=42 -->
-Tableau n° 10 :  opérations du périmètre APE (en M€)
+- **Titre** : Tableau n° 10 :  opérations du périmètre APE (en M€)
 
 |  | Opérations | Prévision | Exécution |
 | --- | --- | --- | --- |
@@ -895,9 +875,9 @@ Tableau n° 10 :  opérations du périmètre APE (en M€)
 | Eramet Holding Alliages | Achat d'une action Aubert & Duval | 0 | 0* |
 | ArianeGroup SAS | Achat d'une action CILAS | 0 | 0* |
 | Total |  | 440 | 264,4 |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes Note : les actions Aubert & Duval (16 €) et CILAS (2,47 €) sont arrondis à zéro.
+- **Source** : APE, traitement Cour des comptes Note : les actions Aubert & Duval (16 €) et CILAS (2,47 €) sont arrondis à zéro.
+<!-- /tableau -->
 
 <!-- p. 43 -->
 
@@ -913,10 +893,8 @@ L’article 125 de la loi de finances pour 2003 dispose que la Caisse de la dett
 
 À l’origine, ce programme avait pour objectif, à partir d’une valorisation efficace des participations financières de l’État et de l’apport financier résultants de cessions, de contribuer au désendettement de l’État et de ses établissements publics. Ceci a été constaté lors des exercices précédents, lorsque des montants ont été affectés aux opérations de désendettement38.
 
-###### Tableau n° 11 : couverture des opérations de désendettement par des produits de cessions (en M€)
-
 <!-- tableau id=p043-t468 pages=43 -->
-Tableau n° 11 :  couverture des opérations de désendettement par des produits de cessions (en M€)
+- **Titre** : Tableau n° 11 :  couverture des opérations de désendettement par des produits de cessions (en M€)
 
 |  | 2007 | 2008 | 2014 | 2015 | 2017 | 2018 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,9 +904,9 @@ Tableau n° 11 :  couverture des opérations de désendettement par des produits
 | Part des produits de cessions | 45,6 % | 6,8 % | 80,8 % | 30,3 % | 1,6 % | 5,8 % | - |
 | Cumul | 3 526 | 3 667 | 5 167 | 5 967 | 6 067 | 6 167 | 8 052 |
 | Dont État | 100 | 100 | 1 600 | 2 400 | 2 400 | 2 400 | 4 285 |
-<!-- /tableau -->
 
-Source : rapports annuels de performance, APE, traitement Cour des comptes
+- **Source** : rapports annuels de performance, APE, traitement Cour des comptes
+<!-- /tableau -->
 
 [^37]: 37 En 2007, 3 526 M€ avait été exécuté sur le programme 732. En comptabilisant les montants exécutés, les 1 885 M€ représentent ainsi 23,4 % de l’exécution de ce programme depuis 2006 et la création du CAS. 38 En 2007, l’ERAP a fait l’objet d’une opération de désendettement à hauteur de 3 386 M€ ainsi que Charbonnage de France pour 40 M€. En 2008, seul l’ERAP a fait l’objet d’une opération de désendettement par dotation. Enfin, en 2017 et 2018, le désendettement à hauteur de 200 M€ a fait l’objet d’une dotation au CEA depuis le programme 732.
 
@@ -992,10 +970,8 @@ En LFR 2, 297 M€ sont annulés sur le 358 en recettes et 2 Md€ sur le 731 en
 
 Cette chronique peut être retracée dans le tableau ci-dessous, qui montre que jusqu’au remboursement par Air France d’une partie de la dette et l’annulation de 2 Md€ de dépenses en octobre 2022, c’est-à-dire d’avril à octobre 2022, les autorisations de dépenses accordées au titre du CAS sont supérieures aux prévisions de recettes.
 
-###### Tableau n° 12 : évolution du solde budgétaire en cours d’année et effets potentiels sur le solde comptable
-
 <!-- tableau id=p047-t512 pages=47 -->
-Tableau n° 12 :  évolution du solde budgétaire en cours d’année et effets potentiels sur le solde comptable
+- **Titre** : Tableau n° 12 :  évolution du solde budgétaire en cours d’année et effets potentiels sur le solde comptable
 
 | P ro grammes, | Executio n |
 | --- | --- |
@@ -1005,9 +981,9 @@ Tableau n° 12 :  évolution du solde budgétaire en cours d’année et effets 
 |  | 12 361 |
 | Recettes Hors BG 179 179 179 179 1801,499 1801,499 1801,499 1923 dont PIA 179 179 179 179 121 dont Air France 1801 1801 1801 1801 équilibre budgétaire 0 -1 421 -1 421 -3 345 -1 722 -19 -19 5 060 solde entrée 1686 1686 1686 1686 1686 1686 1686 1686 solde sortie théorique 1 686 265 265 -1 659 -36 1 667 1 667 6 746 |  |
 | solde hors edf 1 686 265 265 -1 659 -36 1 667 1 667 1 788 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
@@ -1196,10 +1172,8 @@ ANNEXES
 
 59
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p059-t156 pages=59 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

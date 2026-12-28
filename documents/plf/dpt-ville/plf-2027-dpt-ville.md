@@ -449,7 +449,7 @@ Les parcours personnalisés peuvent comprendre des actions de différentes natur
 ### Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p020-t674 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,7 +502,7 @@ Les indicateurs mesurant les écarts de taux d’encadrement à l’école prima
 ### Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- tableau id=p022-t230 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,7 +551,7 @@ Le dédoublement des classes en Rep+ et Rep a logiquement accru les écarts de t
 ### Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants avec 5 ans d'ancienneté et plus en EP
 
 <!-- tableau id=p023-t436 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -619,7 +619,7 @@ S’agissant par ailleurs des crédits liés aux projets sportifs territoriaux (
 ### Pratique sportive des publics prioritaires
 
 <!-- tableau id=p025-t485 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,7 +658,7 @@ Concernant les sous-indicateurs relatifs au nombre de clubs garantissant l’acc
 ### Proportion des crédits déconcentrés de l'agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p026-t590 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,7 +691,7 @@ Au-delà de la politique de l'éducation artistique et culturelle (EAC) qui vise
 ### Mesure de l'effort en faveur des territoires prioritaires (% des crédits)
 
 <!-- tableau id=p027-t437 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -737,7 +737,7 @@ L’écart à la cible, en forte réduction par rapport à celui constaté en 20
 ### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p029-t273 pages=29 -->
-Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -752,7 +752,7 @@ L’action 01 regroupe l’ensemble des crédits du programme à destination des
 ### PROGRAMME P139 – Enseignement privé du premier et du second degrés
 
 <!-- tableau id=p029-t624 pages=29 -->
-Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -795,7 +795,7 @@ Par ailleurs, l’enseignement privé sous contrat est, depuis l’année 2023, 
 ### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p031-t283 pages=31 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -836,7 +836,7 @@ Les modalités de calcul de la contribution de l’éducation nationale à la po
 ### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p032-t531 pages=32 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -880,7 +880,7 @@ Les modalités de calcul de la contribution du MEN à la politique de la ville c
 ### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p034-t190 pages=34 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1114,7 +1114,7 @@ En 2024, de nouveaux axes de développement du Plan « Esprit d’entreprise » 
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p042-t715 pages=42 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1337,7 +1337,7 @@ Les crédits dédiés maintiennent l’effort de restauration du patrimoine mém
 ### PROGRAMME P148 – Fonction publique
 
 <!-- tableau id=p049-t547 pages=49 -->
-Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l’administration et de la fonction publique
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l’administration et de la fonction publique
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1415,7 +1415,7 @@ La liste de ces structures est accessible via la cartographie des Prépas Talent
 ### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p052-t361 pages=52 -->
-Mission : Culture Responsable du programme : Isabelle CHARDONNIER, Directrice générale de la démocratie culturelle, des enseignements et de la recherche
+- **Titre** : Mission : Culture Responsable du programme : Isabelle CHARDONNIER, Directrice générale de la démocratie culturelle, des enseignements et de la recherche
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1525,7 +1525,7 @@ Une cellule de coordination opérationnelle du partenariat (CCOP) conduit des ac
 ### DPT-Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police dans les communes comptant au moins un QPV
 
 <!-- tableau id=p058-t204 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1566,7 +1566,7 @@ Afin d’orienter à la baisse le nombre de victimes de violences physiques crap
 ### DPT-Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police dans les communes comptant au moins un QPV
 
 <!-- tableau id=p059-t191 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1630,7 +1630,7 @@ Les adultes-relais ne peuvent pas intervenir pour exercer des fonctions d’anim
 ### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p061-t273 pages=61 -->
-Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,7 +1649,7 @@ Au sein de l’action 1 du programme 147, le dispositif « adultes-relais » fav
 ### PROGRAMME P101 – Accès au droit et à la justice
 
 <!-- tableau id=p061-t586 pages=61 -->
-Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1718,7 +1718,7 @@ Cours d’appel Conseils départementaux de l’accès au droit et conseils de l
 ### PROGRAMME P107 – Administration pénitentiaire
 
 <!-- tableau id=p063-t607 pages=63 -->
-Mission : Justice Responsable du programme : Pascal COURTADE, Directeur général de l'administration pénitentiaire
+- **Titre** : Mission : Justice Responsable du programme : Pascal COURTADE, Directeur général de l'administration pénitentiaire
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1783,7 +1783,7 @@ Sur les 13 auditeurs de la CPT 05[1], 6 ont été reçus à plusieurs concours p
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p066-t244 pages=66 -->
-Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1834,7 +1834,7 @@ Au 31 décembre 2025, la DPJJ comptait 13 personnels (soit 11,75 équivalents te
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p068-t460 pages=68 -->
-Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1952,7 +1952,7 @@ La coordination nationale de ce dispositif est assurée par le secrétariat gén
 ### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p073-t282 pages=73 -->
-Mission : Défense Responsable du programme : Général d'armée aérienne Fabien Mandon, Chef d'état-major des Armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée aérienne Fabien Mandon, Chef d'état-major des Armées
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1990,7 +1990,7 @@ De plus les armées participent au dispositif du service militaire volontaire (S
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p074-t203 pages=74 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2046,7 +2046,7 @@ Au-delà du dispositif des intervenants sociaux dans les unités, la gendarmerie
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p076-t424 pages=76 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2097,7 +2097,7 @@ Il est assuré par le SCN ASA et géré par l’IGéSA, ce dispositif couvre sp�
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p077-t667 pages=77 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,7 +2247,7 @@ Des dispositifs pédagogiques apportent un soutien personnalisé aux élèves. L
 ### Taux d'incidents graves pour 1 000 élèves
 
 <!-- tableau id=p086-t408 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2343,7 +2343,7 @@ Les orientations gouvernementales visant à accélérer le développement de l�
 ### Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p090-t218 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2383,7 +2383,7 @@ Les prévisions du tableau intègrent les effets du décret n° 2026-43 du 29 ja
 ### Pourcentage de logements locatifs sociaux agréés
 
 <!-- tableau id=p091-t177 pages=91 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2433,7 +2433,7 @@ Afin de garantir un accès au logement aux ménages les plus modestes et de pré
 ### Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain ou d’une opération de requalification de copropriétés dégradées
 
 <!-- tableau id=p092-t205 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2487,7 +2487,7 @@ Sur la totalité de l’année 2025, l’Anah a versé 789 M€ d’aides pour l
 ### Couverture des enjeux de l'habitat privé liés à l’habitat indigne et aux copropriétés dégradées par les dispositifs de l’ANAH
 
 <!-- tableau id=p094-t619 pages=94 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2540,7 +2540,7 @@ L’objectif de l’indicateur « Taux de logements financés au titre d’opér
 ### Suivi de la reconstitution de l'offre de logements locatifs sociaux NPNRU
 
 <!-- tableau id=p096-t257 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2579,7 +2579,7 @@ L’articulation renforcée des programmations et la mise en œuvre du plan d’
 ### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p098-t273 pages=98 -->
-Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2610,7 +2610,7 @@ L’Agence nationale pour la rénovation urbaine (ANRU), créée par l’article
 ### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p099-t203 pages=99 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Étienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Étienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2651,7 +2651,7 @@ L’ensemble des dépenses de hors titre 2 afférentes à ces agents sont intég
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p100-t424 pages=100 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2677,7 +2677,7 @@ Crédits contribuant à la politique transversale (mode de calcul et d’évalua
 ### PROGRAMME P135 – Urbanisme, territoires et amélioration de l'habitat
 
 <!-- tableau id=p101-t547 pages=101 -->
-Mission : Cohésion des territoires Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2720,7 +2720,7 @@ La date limite des engagements sera prorogée jusqu’en 2027 (au lieu de 2026),
 ### PROGRAMME P203 – Infrastructures et services de transports
 
 <!-- tableau id=p102-t684 pages=102 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2760,9 +2760,9 @@ Ainsi, les crédits financés sur le P203 pour cette politique de la ville sont 
 | › Action 30 « Infrastructure ferroviaire », sous-action 30-01 « Infrastructures ferroviaires » (sous-partie CPER SERM) | 77 | 44 | 89 | Non disponible * | Non disponible * | Non disponible * |
 | › Action 44 « Transports collectifs et mobilités actives », sous-action 44-01 « Infrastructures transport collectif urbain » | 524 | 338 | 176 | 280 | 171 | 272 |
 | Total | 601 | 383 | 265 | Non disponible * | Non disponible * | Non disponible * |
-<!-- /tableau -->
 
-Source : DGITM. * la programmation des CP 2026 de la sous-action 30-01 est globalisée, la sous-partie SERM n’est donc pas disponible. Pour 2027, la programmation spécifique en AE et en CP des SERM n’est pas disponible au stade du PLF. Elle ne sera disponible qu’en fin d’année.
+- **Source** : DGITM. * la programmation des CP 2026 de la sous-action 30-01 est globalisée, la sous-partie SERM n’est donc pas disponible. Pour 2027, la programmation spécifique en AE et en CP des SERM n’est pas disponible au stade du PLF. Elle ne sera disponible qu’en fin d’année.
+<!-- /tableau -->
 
 Les crédits mis en place sur le P203 ne sont pas dotations régulières annuelles, ils correspondent à des opérations d’investissement dont les montants diffèrent d’une année sur l’autre en fonction de la programmation des opérations.
 
@@ -2908,7 +2908,7 @@ Le ministère chargé de la Culture poursuit une politique active dans ce domain
 ### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
 <!-- tableau id=p109-t190 pages=109 -->
-Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
+- **Titre** : Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2958,7 +2958,7 @@ L’évolution du nombre de centres et maisons de santé implantés dans et à p
 ### PROGRAMME P112 – Impulsion et coordination de la politique d'aménagement du territoire
 
 <!-- tableau id=p111-t190 pages=111 -->
-Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3007,7 +3007,7 @@ Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opér
 ### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p112-t620 pages=112 -->
-Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3154,7 +3154,7 @@ Le réseau déconcentré aux droits des femmes et à l’égalité participe act
 ### PROGRAMME P155 – Soutien des ministères sociaux
 
 <!-- tableau id=p117-t641 pages=117 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3255,7 +3255,7 @@ Par ailleurs, 11,5 % des contrats de professionnalisation conclus en 2023 concer
 ### Taux d'accès à l'emploi à 6 mois de tous les publics
 
 <!-- tableau id=p124-t327 pages=124 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3304,7 +3304,7 @@ Les cibles tiennent compte des effets du déploiement de l’accompagnement inte
 ### Taux de présence en emploi et en emploi durable 6 mois après la sortie d'un contrat aidé
 
 <!-- tableau id=p125-t271 pages=125 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3343,7 +3343,7 @@ Les nouvelles cibles sont donc construites sur la base du résultat précédent 
 ### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p126-t273 pages=126 -->
-Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3369,7 +3369,7 @@ Le Contrat d’objectifs et de performance (COP) 2025-2027, signé le 30 juin 20
 ### PROGRAMME P102 – Accès et retour à l'emploi
 
 <!-- tableau id=p127-t190 pages=127 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3438,7 +3438,7 @@ En 2027, l’objectif d’augmentation du taux d’emploi des 16-25 ans, priorit
 ### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- tableau id=p130-t190 pages=130 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3817,10 +3817,8 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 
 - 3 M€ au titre de la contribution économique territoriale (CET), qui rassemble la CVAE et la CFE.
 
-#### Régime des différentes aides ainsi que les montants estimés des exonérations
-
 <!-- tableau id=p149-t271 pages=149 -->
-Régime des différentes aides ainsi que les montants estimés des exonérations
+- **Titre** : Régime des différentes aides ainsi que les montants estimés des exonérations
 
 |  |  |
 | --- | --- |
@@ -3832,9 +3830,9 @@ Régime des différentes aides ainsi que les montants estimés des exonérations
 | ›› | - sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ;<br>- dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu’au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
 | › | Coût estimé pour l’État |
 | › | 107 M€ en 2024, 89 M€ en 2025 et 2026 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 #### REPARTITION DES IMPOTS EXONERES PAR SECTEUR D’ACTIVITE
 
@@ -3899,7 +3897,7 @@ Source : DGFIP
 - Pour l’article 44 octies A du CGI (DFI n° 220102) :
 
 <!-- tableau id=p151-t181 pages=151 -->
-Montants en millions d’euros
+- **Titre** : Montants en millions d’euros
 
 | Secteurs d’activité A10 | Nombre d’entreprises bénéficiaires | Déduction ZFU pour les entreprises bénéficiaires | Coût IS - IR (BIC-BNC) | Effectif total de personnel |
 | --- | --- | --- | --- | --- |

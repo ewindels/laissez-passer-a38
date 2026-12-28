@@ -128,10 +128,8 @@ Les crédits exécutés de la mission s’élèvent à 1,44 Md€ en AE (soit un
 
 # 1 LA MAÎTRISE DES DÉPENSES
 
-###### Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
-
 <!-- tableau id=p009-t233 pages=9 -->
-Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
+- **Titre** : Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
 | en M€ | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Programme 333 › AE | Programme 333 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -147,9 +145,9 @@ Synthèse des crédits initiaux, des mouvements de crédits et des crédits cons
 | Fonds de concours et attributions de produits | 20,32 | 20,32 | 0 | 0 | 10,9 | 10,9 | 31,22 | 31,22 |
 | Total des crédits disponibles | 651,2 | 674,23 | 97,18 | 92,35 | 806,4 | 663,5 | 1 554,78 | 1 430,08 |
 | Crédits consommés | 605,82 | 619,39 | 84,82 | 90,15 | 746,1 | 655,9 | 1 436,74 | 1 365,44 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 ### 1.1 La programmation des crédits initiaux
 
@@ -406,10 +404,8 @@ Pour le programme 333, les dépenses de nature incompressible à court terme, qu
 
 ##### 2.1.1 Le plafond d’emploi et le schéma d’emploi
 
-###### Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
-
 <!-- tableau id=p026-t293 pages=26 -->
-Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
+- **Titre** : Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
 
 | en ETPT | + | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -422,9 +418,9 @@ Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
 |  | Schéma d'emploi | -3 | -8 | -11 |
 | › Programme 333 | Plafond d'emploi (ETPT) | 837 | 1976 | 1979 |
 |  | Exécution du plafond d'emploi (ETPT) | 807 | 1910 | 1919 |
-<!-- /tableau -->
 
-Source : DSAF * Plafond initial de 2 504 ETPT au PLF 2015 minoré de 4 ETPT dans le cadre du rattachement de la Délégation interministérielle à la Méditerranée au ministère des affaires étrangères.
+- **Source** : DSAF * Plafond initial de 2 504 ETPT au PLF 2015 minoré de 4 ETPT dans le cadre du rattachement de la Délégation interministérielle à la Méditerranée au ministère des affaires étrangères.
+<!-- /tableau -->
 
 Pour le programme 129, le plafond d’emploi s’élève à 2 862 ETPT4, soit une hausse de 223 équivalents temps plein travaillé (ETPT) par rapport à 2016. L’évolution du plafond d’emplois entre 2016 et 2017 résulte de l'impact sur 2017 des schémas d'emplois à hauteur de 58 ETPT, incluant l'extension en année pleine du schéma d'emplois 2016 (18 ETPT), ainsi que l'effet du schéma d'emplois 2017 (40 ETPT). Le programme a connu des corrections techniques de 62 ETPT correspondant principalement à la prise en charge des deux nouveaux secrétariats d'État suite au remaniement ministériel du 11 février 2016, et au recrutement d'apprentis. Enfin, le solde des transferts entrants et sortants est de + 103 ETPT, dont + 74 ETPT depuis le programme 212 « Soutien de la politique de la défense » afin de poursuivre le rattachement progressif au groupement interministériel de contrôle (GIC) de l’intégralité de ses effectifs, dans le cadre de la mise en œuvre de la loi n° 2015-912 du 24 juillet 2015 relative au renseignement.
 
@@ -478,10 +474,8 @@ Le schéma d’emplois (hors transferts) est de - 10,8 ETP, et est conforme à l
 
 ##### 2.1.2 La gestion des crédits de titre 2
 
-###### Tableau n ° 3 : Décomposition de l’évolution de la masse salariale
-
 <!-- tableau id=p030-t208 pages=30 -->
-Tableau n ° 3 : Décomposition de l’évolution de la masse salariale
+- **Titre** : Tableau n ° 3 : Décomposition de l’évolution de la masse salariale
 
 | en M€ | P. 129 | P. 308 | P. 333 |
 | --- | --- | --- | --- |
@@ -492,9 +486,9 @@ Tableau n ° 3 : Décomposition de l’évolution de la masse salariale
 | › Mesures catégorielles | 0,68 | 0,05 | 0 |
 | › Mesures diverses | 0,08 | -0,22 | 0,6 |
 | › Exécution 2017 | 218,65 | 40,88 | 176,2 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les dépenses de personnel sont apparues soutenables et maîtrisées sur les trois programmes de la mission. La consommation des crédits de titre 2 est, ainsi, restée en dessous, mais très proche, de la prévision en LFI (95,6 %), soit 435,73 M€ consommés en CP sur les 455,8 M€ votés. Le programme 333 a consommé plus de 99 % des crédits votés en LFI. En outre, sur l’ensemble de la mission, aucun mouvement entre crédits du compte d’affectation spéciale (CAS) Pensions et crédits hors CAS Pensions n’a eu lieu. Un mouvement de fongibilité asymétrique a eu lieu sur le programme 129 au titre du CGSP (France stratégie), pour un montant de 0,4 M€, afin de permettre le remboursement à un organisme extérieur à l’Etat d’un personnel mis à disposition. En effet, ce remboursement a été réalisé sur le titre 3, alors que les crédits correspondants avaient été ouverts en LFI pour 2017 sur les crédits de rémunération du programme 129.
 
@@ -526,10 +520,8 @@ Un décret de transfert est intervenu en cours de l’année pour augmenter les 
 
 A périmètre constant, les dépenses de fonctionnement de la mission ont augmenté entre 2016 et 2017. Ces dernières sont, ainsi, passées, à périmètre constant, de 781,8 M€ en 2015 à 820,6 M€, soit une augmentation de 4,7 %. Malgré cette légère augmentation, tous les programmes de la mission se sont inscrits dans une logique de maîtrise de leurs dépenses de fonctionnement courantes.
 
-###### Tableau n° 1 : Dépenses de fonctionnement de l’Etat (périmètre constant)
-
 <!-- tableau id=p032-t385 pages=32 -->
-Tableau n° 1 :  Dépenses de fonctionnement de l’Etat (périmètre constant)
+- **Titre** : Tableau n° 1 :  Dépenses de fonctionnement de l’Etat (périmètre constant)
 
 | En M€ | LFI 2016 | Exéc. 2016 | LFI 2016 format 2017 | Exéc. 2016 format 2017 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -537,9 +529,9 @@ Tableau n° 1 :  Dépenses de fonctionnement de l’Etat (périmètre constant)
 | Programme 308 | 23,1 | 19,3 | 14,1 | 10,2 | 14,5 | 12,0 |
 | Programme 333 | 405,3 | 394,39 | 485,2 | 474,2 | 470,5 | 466,6 |
 | Total mission | 710,1 | 709,0 | 782,9 | 781,8 | 805,8 | 820,6 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 L’exécution 2017 des crédits de fonctionnement de la mission dépasse le montant alloué en LFI de plus de 14,8 M€, soit 1,8 % de dépassement. Ce dépassement trouve son origine dans le programme 129 qui présente une hausse de consommation par rapport à 2016 de plus de 13,6 % et dépasse la LFI de 21,22 M€, soit 6,6 % de plus que les crédits votés.
 
@@ -558,19 +550,17 @@ Les dépenses d’intervention de la mission sont de 77,55 M€. Elles provienne
 
 Concernant le programme 129, quasiment toutes les dépenses d’intervention de la mission sont des subventions accordées à des associations, des fondations ou des instituts de recherche et, depuis 2016, des dépenses d’indemnisation des victimes d’essais nucléaires (CIVEN).
 
-###### Tableau n° 2 : Dépenses d’intervention du programme 129
-
 <!-- tableau id=p033-t589 pages=33 -->
-Tableau n° 2 :  Dépenses d’intervention du programme 129
+- **Titre** : Tableau n° 2 :  Dépenses d’intervention du programme 129
 
 | En M€ | LFI 2016 | Exéc. 2016 | LFI 2016 format 2017 | Exéc. 2016 format 2017 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 4,89 | 1,51 | 4,89 | 1,51 | 4,84 | 4,61 |
 | Dépenses discrétionnaires | 33,75 | 60,82 | 33,75 | 29,03 | 32,09 | 35,10 |
 | Total des dépenses d'intervention | 38,63 | 62,34 | 38,63 | 30,55 | 36,93 | 39,71 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 [^10]: 10 Périmètre constant en format 2016
 
@@ -601,10 +591,8 @@ Le programme 333 connaît des paiements de titre 6 qui progressent de 0,09 M€ 
 
 Les dépenses d’investissement ont été peu importantes sur l’ensemble de la mission. Elles n’ont représenté que 29,8 M€ en AE et 29,2 M€ en CP en forte augmentation par rapport à l’éxécuté 2016 (+ 19,7% de CP consommés). La budgétisation initiale avait prévu des crédits très nettement supérieurs à la consommation constatée. Ces derniers correspondent, principalement à la part importante de transferts sortants du SGDSN (87,5 M€ en AE et 86,5 M€ en CP12). Ce phénomène avait déjà eu lieu sur la gestion 2016 avec des transferts sortants du programme 129 (SGDSN) vers la mission Défense (notamment pour les projets interministériels concourant à la défense et à la sécurité nationale (69,3 M€ en AE et 71,8 M€ en CP) et vers la mission Sécurités pour la réalisation d’un data center de haute sécurité (18,2 M€ en AE et 5,4 M€ en CP). Ceci peut altérer la sincérité budgétaire présentée lors du vote au Parlement.
 
-###### Tableau n° 3 : Dépenses d’investissement (en M€)
-
 <!-- tableau id=p036-t407 pages=36 -->
-Tableau n° 3 :  Dépenses d’investissement (en M€)
+- **Titre** : Tableau n° 3 :  Dépenses d’investissement (en M€)
 
 |  | LFI 2016 | Exéc. 2016 | LFI 2016 format 2017 | Exéc. 2016 format 2017 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -616,9 +604,9 @@ Tableau n° 3 :  Dépenses d’investissement (en M€)
 | Programme 333 (CP) | 9,5 | 10,9 | 11,1 | 12,5 | 14,4 | 12,4 |
 | Total mission (AE) | 133,0 | 24,4 | 134,3 | 25,7 | 136,2 | 29,8 |
 | Total mission (CP) | 122,7 | 24,4 | 124,2 | 26,0 | 126,3 | 29,2 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 [^12]: 12 Décrets n° 2017-806 et 2017-807 du 5 mai 2017 portant transfert de crédits du programme 129 vers plusieurs programmes (missions Défense, Sécurités et Administration générale et territoriale de l’État) à hauteur de 73,4 M€ en AE et 74,6 M€ en CP ; décret de transfert sortant n° 2017-1599 du 22 novembre 2017 portant transfert de crédits du programme 129 vers plusieurs programmes (missions Défense, Sécurités, Santé et Administration générale et territoriale de l’État) à hauteur de 12,6 M€ en AE et 8,9 M€ en CP, notamment.
 
@@ -658,10 +646,8 @@ La soutenabilité des investissements, pour la mission, est parfaitement suivie.
 
 Pour le programme 129, le montant total des restes à payer au 31 décembre 2017 s’élève à 445,2 M€, dont 3,9 M€ correspondant à des restes à payer sur tranches fonctionnelles, soit moins de 1 % du total. Un suivi des engagements sur tranches fonctionnelles est réalisé au niveau du responsable de programme à partir de restitutions Chorus permettant de connaître le montant des restes à payer sur chaque tranche fonctionnelle. Au niveau des responsables de BOP, les tableaux de programmation des dépenses, remis au contrôleur budgétaire dans le cadre des travaux de programmation initiale et des comptes rendus de gestion en cours d’exercice, permettent de connaître les montants de dépenses d’investissement. Le seul point d’attention concerne l’échéancier des restes à payer qui n’est pas disponible au niveau de l’ordonnateur.
 
-###### Tableau n° 4 : Restes à payer au 31 décembre 2017 (en €)
-
 <!-- tableau id=p038-t478 pages=38 -->
-Tableau n° 4 : Restes à payer au 31 décembre 2017 (en €)
+- **Titre** : Tableau n° 4 : Restes à payer au 31 décembre 2017 (en €)
 
 | BOP | Total | dont restes à payer sur tranches fonctionnelles |
 | --- | --- | --- |
@@ -674,9 +660,9 @@ Tableau n° 4 : Restes à payer au 31 décembre 2017 (en €)
 | MILDECA | 10 436 713 | 1 444 102 |
 | SGMAP | 15 545 084 |  |
 | Total | 445 152 810 | 3 883 865 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 39 -->
@@ -702,10 +688,8 @@ Les opérateurs ont élaboré des indicateurs internes de suivi de la performanc
 
 ##### 2.5.1 Les subventions versées
 
-###### Tableau n° 7 : Montant des subventions versées aux opérateurs
-
 <!-- tableau id=p040-t515 pages=40 -->
-Tableau n° 7 : Montant des subventions versées aux opérateurs
+- **Titre** : Tableau n° 7 : Montant des subventions versées aux opérateurs
 
 | Programme 129 | En M€ | En % du montant total théorique des SCSP |
 | --- | --- | --- |
@@ -716,9 +700,9 @@ Tableau n° 7 : Montant des subventions versées aux opérateurs
 | Crédits annulés | 0,5 | 1,1% |
 | Crédits effectivement versés aux opérateurs | 40,1 | 96,7% |
 | Crédits restés sans emploi au terme de la gestion | 0,0 | 0,0% |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les subventions notifiées aux opérateurs sont nettes de la mise en réserve. Celle-ci fait l’objet d’un calcul de réduction pour chaque opérateur, conformément aux modalités décrites dans la circulaire annuelle de la direction du budget relative au cadre budgétaire et comptable des opérateurs de l’État et des établissements publics nationaux et selon la maquette du document de répartition initiale des crédits et des emplois. Les subventions pour charges de service public, versées aux opérateurs sur le titre 3, catégorie de dépense 32, se voient ainsi appliquer un taux de mise en réserve réduit par rapport au taux de mise en réserve applicable aux crédits hors titre 2 prévu dans l’exposé des motifs du projet de loi de finances. Le montant total versé en 2017 a été de 40,1 M€.
 
@@ -737,7 +721,7 @@ Sur le programme 129, les dépenses de fonctionnement évoluent comme suit de 20
 ###### Tableau n° 8 : Evolution des dépenses de fonctionnement des opérateurs
 
 <!-- tableau id=p042-t217 pages=42 -->
-En M€
+- **Titre** : En M€
 
 | Opérateur | 2015 - exécution | 2016 - exécution | 2017 - budget prévisionnel | Évolution 2015-2017 |
 | --- | --- | --- | --- | --- |
@@ -747,9 +731,9 @@ En M€
 | OFDT | 1,374 | 1,197 | 1,289 | -6% |
 | CIFAD | 0,396 | 0,369 | 0,339 | -14% |
 | Total | 15,730 | 13,231 | 12,779 | -19% |
-<!-- /tableau -->
 
-Source : DSAF (consommation réalisée en 2015 et 2016, budget prévisionnel en 2017)
+- **Source** : DSAF (consommation réalisée en 2015 et 2016, budget prévisionnel en 2017)
+<!-- /tableau -->
 
 Sur le programme 129, les dépenses de fonctionnement des opérateurs diminuent de 19 % sur la période 2015-2017.
 
@@ -769,9 +753,9 @@ Sur la période 2015-2017, les dépenses de fonctionnement (hors amortissement e
 | --- | --- | --- | --- | --- |
 | Emplois sous plafond à périmètre courant | 552 | 543 | 531 | 611 |
 | Emplois sous plafond à périmètre constant | 552 | 543 | 531 | 611 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Concernant les emplois exécutés, ils sont passés de 543 ETPT en 2016 à 531 ETPT en 2017, soit une sous-consommation importante du plafond d’emploi, 10 % de moins. L’essentiel de cette sous-consommation provient des effectifs de l’OLH, dont le plafond d’emploi, de 405 ETPT en 2017, a été exécuté à 355,4. L’IHEDN et l’INHESJ avaient un plafond d’emploi à 165 ETPT pour une utilisation à 157,1 lors de l’exercice 2017.
 

@@ -150,7 +150,6 @@ Un tel report ne serait toutefois acceptable que s’il était accompagné d’u
 5
 
 <!-- p. 6 -->
-<!-- pied-page: Commission des affaires sociales ✉ contact.sociales@senat.fr -->
 
 ### Philippe Mouiller
 

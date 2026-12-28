@@ -164,10 +164,8 @@ Fin 2025, la mission comptait 72 opérateurs, qui ont reçu au total 1,120 Md€
 
 ###### Programme 361 – Transmission des savoirs et démocratisation de la culture
 
-###### Tableau n° 1 : crédits ouverts en loi de finances initiale (LFI) pour 2025 par programme à périmètre courant
-
 <!-- tableau id=p010-t350 pages=10 -->
-Tableau n° 1 :  crédits ouverts en loi de finances initiale (LFI) pour 2025 par programme à périmètre courant
+- **Titre** : Tableau n° 1 :  crédits ouverts en loi de finances initiale (LFI) pour 2025 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2025/LFI 2024 | CP | Évolution LFI 2025/LFI 2024 |
 | --- | --- | --- | --- | --- |
@@ -176,9 +174,9 @@ Tableau n° 1 :  crédits ouverts en loi de finances initiale (LFI) pour 2025 pa
 | Programme 224 – Soutien aux politiques du ministère | 865,8 | \+ 2,3 % | 863,1 | \+ 2,2 % |
 | Programme 361 – Transmission des savoirs et démocratisation de la culture | 810,8 | - 2,3 % | 759,9 | - 7,8 % |
 | Total mission Culture | 4 028,7 | - 3,8 % | 3 918,0 | \+ 0,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 11 -->
 
@@ -265,10 +263,8 @@ Les programmes de la mission Culture (hors titre 2) ont pu disposer de 863,6 M�
 
 La consommation des programmes de la mission pour la période des services votés s’élève à 154 M€ en AE et 129 M€ en CP soit 55 % et 45 % des crédits programmés et 17 % et 16 % des crédits disponibles.
 
-###### Tableau n° 2 : programmation et exécution des crédits en période de services votés (en M€)
-
 <!-- tableau id=p015-t413 pages=15 -->
-Tableau n° 2 :  programmation et exécution des crédits en période de services votés (en M€)
+- **Titre** : Tableau n° 2 :  programmation et exécution des crédits en période de services votés (en M€)
 
 |  | Janvier 2025 › Programmation › AE | Janvier 2025 › Programmation › CP | Janvier 2025 › Consommation › AE | Janvier 2025 › Consommation › CP | Janvier 2025 › taux › %AE | Janvier 2025 › taux › %CP | Février 2025 › Programmation › AE | Février 2025 › Programmation › CP | Février 2025 › Consommation › AE | Février 2025 › Consommation › CP | Février 2025 › taux › %AE | Février 2025 › taux › %CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -277,9 +273,9 @@ Tableau n° 2 :  programmation et exécution des crédits en période de service
 | P224 | 3,27 | 6,03 | 3,12 | 7,41 | 95% | 123 % | 20,75 | 9,36 | 10,46 | 11,69 | 50% | 125 % |
 | P361 | 94,97 | 95,06 | 84,47 | 84,40 | 89% | 89 % | 107,38 | 107,76 | 91,00 | 86,90 | 80% | 79 % |
 | TOTAL | 130,36 | 147,87 | 100,18 | 111,76 | 77% | 76 % | 269,50 | 286,75 | 154,37 | 128,72 | 55% | 45 % |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 La programmation s’établissait au mois le mois sur le premier trimestre, ce qui explique les dépassements de consommation par rapport à la programmation.
 
@@ -400,10 +396,8 @@ Dans le cadre du débat parlementaire du PLF 2025, les crédits des programmes d
 
 Les programmes de la mission Culture ont été concernés par deux décrets de transfert (décrets n° 2025-624 du 9 juillet 2025 et n° 2025-1158 du 3 décembre 2025) qui présentent un solde de – 3,21 M€ en AE et de + 9,04 M€ en CP.
 
-###### Tableau n° 3 : modifications de périmètre de la mission Culture intervenues en gestion 2025
-
 <!-- tableau id=p019-t312 pages=19 -->
-Tableau n° 3 : modifications de périmètre de la mission Culture intervenues en gestion 2025
+- **Titre** : Tableau n° 3 : modifications de périmètre de la mission Culture intervenues en gestion 2025
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -423,9 +417,9 @@ Tableau n° 3 : modifications de périmètre de la mission Culture intervenues e
 | 361 | 3 604 879 | 4 395 121 |
 | 180*5 | 0 | 0 |
 | 334* | 2 756 752 | 2 756 752 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 Les objets visés en décret de transfert n’ont eu aucune incidence sur la bonne marche de la gestion.
 
@@ -549,10 +543,8 @@ Le maintien d’un taux de gel de la réserve de précaution a ralenti les capac
 
 Comme l’année dernière, les mesures de gel n’ont pas entraîné de retards d’exécution ou de reports de charges pour les programmes 175, 131, 224 et 361.
 
-###### Tableau n° 4 : évolution de la réserve de précaution au cours de l’année 2025 (en CP, en M€)
-
 <!-- tableau id=p025-t278 pages=25 -->
-Tableau n° 4 : évolution de la réserve de précaution au cours de l’année 2025 (en CP, en M€)
+- **Titre** : Tableau n° 4 : évolution de la réserve de précaution au cours de l’année 2025 (en CP, en M€)
 
 | Mouvements sur crédits gelés | P131 › CP | P224 HT2 › CP | P175 › CP | P361 › CP | CP | TOTAL mission › Culture › HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -563,9 +555,9 @@ Tableau n° 4 : évolution de la réserve de précaution au cours de l’année 
 | Utilisation | 87,0 | 7,0 | 99,5 | 34,0 |  | 227,5 |
 | Annulations | 57,5 | 7,0 | 65,1 | 13,0 |  | 142,6 |
 | Réserve en fin de gestion pour utilisation ou reports | 29,5 | 0 | 34,4 | 21,0 |  | 84,9 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 Au titre de l’année 2025, la ventilation de la réserve de précaution du programme 131 s’élevait à un montant initial de 48,6 M€ en AE et de 47 M€ en CP. Le décret du 25 avril 2025 a procédé à l’annulation de l’intégralité de la réserve du programme et à un surgel complémentaire à hauteur de 40 M€ en AE et en CP portant le montant mis en réserve à 40 M€ en AE et 40 M€ CP. La loi de finances de fin de gestion du 8 décembre 2025 a procédé à l’annulation de 37 M€ en AE et 10,5 M€ en CP et au dégel du reliquat de crédits.
 
@@ -702,9 +694,9 @@ Source : Chorus, retraitement Cour des comptes
 |  |  | 3835 3717,9 3611 3460,4 |  |
 | 2947,3 2930,1 | 3163,1 2961,2 | 3201,2 |  |
 | 2019 | 2020 | 2021 2022 2023 2024 LFI Exécution | 2025 |
-<!-- /tableau -->
 
-Source : Chorus, retraitement Cour des comptes
+- **Source** : Chorus, retraitement Cour des comptes
+<!-- /tableau -->
 
 Les dépenses exécutées de la mission Culture ont progressé de 22 % en AE et de 22 % en CP depuis 2020 confirmant la tendance à l’augmentation du budget de la mission après les années de diminution du début de la décennie 2010.
 
@@ -715,10 +707,8 @@ Les dépenses exécutées de la mission Culture ont progressé de 22 % en AE et 
 
 En 2025, si les crédits votés en LFI ont légèrement progressé de + 0.33 %, passant de 3 905 M€ à 3 918 M€ en CP, les crédits disponibles diminuent de – 0.73 % entre 2024 et 2025 passant de 3 956 M€ à 3 927 M€ en CP.
 
-###### Tableau n° 5 : crédits votés en LFI et crédits disponibles (en M€)
-
 <!-- tableau id=p031-t215 pages=31 -->
-Tableau n° 5 :  crédits votés en LFI et crédits disponibles (en M€)
+- **Titre** : Tableau n° 5 :  crédits votés en LFI et crédits disponibles (en M€)
 
 |  |  | LFI 2024 CP | Crédits disponible s 2024 CP | LFI 2025 AE | LFI 2025 CP | Crédits disponible s 2025 AE | Crédits disponible s 2025 CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -727,9 +717,9 @@ Tableau n° 5 :  crédits votés en LFI et crédits disponibles (en M€)
 | Patrimoines | 175 | 1 194 | 1 338 | 1 280 | 1 251 | 1 366 | 1 332 |
 | Soutien aux politiques du ministère de la culture | 224 | 844 | 835 | 866 | 863 | 855 | 853 |
 | Transmission des savoirs et démocratisation de la culture | 361 | 824 | 808 | 811 | 760 | 784 | 758 |
-<!-- /tableau -->
 
-Source : Chorus, retraitement Cour des comptes
+- **Source** : Chorus, retraitement Cour des comptes
+<!-- /tableau -->
 
 Le détail par programme permet de constater qu’à l’exception des programmes 175 (+ 81 M€ en CP entre crédits votés en LFI 2025 et crédits disponibles 2025), les autres programmes sont concernés par la baisse entre les crédits votés en LFI 2025 et les crédits disponibles 2025 (– 60 M€ en CP pour le programme 131, – 2 M€ en CP pour le programme 361 et – 10 M€ en CP pour le programme 224).
 
@@ -760,10 +750,8 @@ Pour information, les rétablissements de crédits s’élevaient à 26,59 M€ 
 
 Le taux d’exécution des crédits 2025, en CP, de la mission Culture dépasse légèrement les 100 % dans le contexte de l’annulation de crédits 2025. Calculé hors reports AENE, fonds de concours (FDC) et autorisations de produits (ADP), il dépasse les 100 % en AE et CP pour le programme 175, notamment du fait des reports des fonds de concours de la restauration de la cathédrale Notre-Dame de Paris. La consommation totale des crédits ne pourrait laisser subsister que des reports marginaux sur les autres programmes de la mission Culture.
 
-###### Tableau n° 6 : taux d’exécution des programmes de la Mission Culture en 2025
-
 <!-- tableau id=p032-t336 pages=32 -->
-Tableau n° 6 : taux d’exécution des programmes de la Mission Culture en 2025
+- **Titre** : Tableau n° 6 : taux d’exécution des programmes de la Mission Culture en 2025
 
 | Programme | Taux de consommation › AE | Taux de consommation › CP | Taux de consommation (Hors reports AENE et FDC ) › AE | Taux de consommation (Hors reports AENE et FDC ) › CP |
 | --- | --- | --- | --- | --- |
@@ -772,9 +760,9 @@ Tableau n° 6 : taux d’exécution des programmes de la Mission Culture en 2025
 | › P224 – Soutien aux politiques du ministère de la culture | 99,74 % | 99,80 % | 99,74 % | 99,80 % |
 | › P361 – Transmission des savoirs et démocratisation de la culture | 98,49 % | 99,72 % | 98,98 % | 99,85 % |
 | Total mission Culture | 96,83 % | 98,49 % | 100,00 % | 100,60 % |
-<!-- /tableau -->
 
-Source : ministère de la culture et retraitement Chorus, Cour des comptes.
+- **Source** : ministère de la culture et retraitement Chorus, Cour des comptes.
+<!-- /tableau -->
 
 ###### 4 - Les impacts de la période des services votés sur l’exécution des programmes
 
@@ -805,10 +793,8 @@ Titre 2 : dépenses de personnel Titre 3 : dépenses de fonctionnement Titre 5 :
 
 Source : ministère de la culture, retraitement Cour des comptes
 
-###### Tableau n° 7 : exécution des crédits de la mission Culture depuis 2019 (en M€, CP, y compris fonds de concours)
-
 <!-- tableau id=p033-t567 pages=33 -->
-Tableau n° 7 : exécution des crédits de la mission Culture depuis 2019 (en M€, CP, y compris fonds de concours)
+- **Titre** : Tableau n° 7 : exécution des crédits de la mission Culture depuis 2019 (en M€, CP, y compris fonds de concours)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Variation 2025/2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -818,9 +804,9 @@ Tableau n° 7 : exécution des crédits de la mission Culture depuis 2019 (en M�
 | Titre 6 : dépenses d'intervention | 935 | 1086 | 1284 | 1375 | 1473 | 1 410 | 1 321 | 41,3% |
 | Titre 7 : dépenses d'opérations financières | 166 | 237 | 393 | 228 | 0,3 | - 11,66 | 6,5 | -96,1% |
 | Total | 2947 | 3166 | 3835 | 3610 | 3866.3 | 3 864,7 | 3 867,5 | 31,2% |
-<!-- /tableau -->
 
-Source : ministère de la culture, retraitement Cour des comptes
+- **Source** : ministère de la culture, retraitement Cour des comptes
+<!-- /tableau -->
 
 Deux titres représentent une part prépondérante des crédits consommés, les dépenses de fonctionnement (Titre 3), dont les subventions pour charge de service public des opérateurs du ministère, et les dépenses d’intervention (Titre 6) qui, entre 2019 et 2025, ont augmenté respectivement de + 32,5 % et + 41,3 %.
 
@@ -881,10 +867,8 @@ Pour mémoire, les dépenses du titre 2 des missions Culture et Médias, livres 
 <!-- p. 35 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 35 -->
 
-###### Tableau n° 8 : dépenses de personnel (Titre 2) de la mission Culture en CP, en M€
-
 <!-- tableau id=p035-t136 pages=35 -->
-Tableau n° 8 :  dépenses de personnel (Titre 2) de la mission Culture en CP, en M€
+- **Titre** : Tableau n° 8 :  dépenses de personnel (Titre 2) de la mission Culture en CP, en M€
 
 | Prog. | Catégorie de dépense | LFI 2024 | Exécution 2024 | LFI 2024 format 2025 | Exécution 2024 format 2025 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -892,9 +876,9 @@ Tableau n° 8 :  dépenses de personnel (Titre 2) de la mission Culture en CP, e
 |  | Prestations sociales et allocations diverses (catégorie 22) | 275,0 | 271,3 | 275,0 | 271,3 | 276,5 | 282,3 |
 | 224 | Cotisations et contributions sociales (catégorie 23) | 7,1 | 8,1 |  |  | 7,3 | 8,7 |
 |  | Total dépenses de personnel | 733,8 | 730,4 | 726,6 | 722,2 | 754,1 | 746,8 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 Le mouvement de transfert de gestion des fonctionnaires rémunérés sur titre 2 vers les Établissements publics (EP), initié en 2018, a pour objectif de renforcer l’autonomie de gestion des établissements et de permettre une gestion des ressources humaines au plus proche des agents.
 
@@ -941,10 +925,8 @@ a) Plafond d’emplois autorisés et exécutés
 
 Source : ministère de la culture, février 2026, mise à jour RAP 2025, avril 2026
 
-###### Tableau n° 9 : évolution et exécution du plafond d'emplois ministériels 2024-2025 (en ETPT)
-
 <!-- tableau id=p036-t374 pages=36 -->
-Tableau n° 9 : évolution et exécution du plafond d'emplois ministériels 2024-2025 (en ETPT)
+- **Titre** : Tableau n° 9 : évolution et exécution du plafond d'emplois ministériels 2024-2025 (en ETPT)
 
 | En ETPT | Exécution 2024 | Exécution 2025 | Évolution exécution 2025/2024 |
 | --- | --- | --- | --- |
@@ -952,16 +934,14 @@ Tableau n° 9 : évolution et exécution du plafond d'emplois ministériels 2024
 | Transferts prévus en gestion | - 4 | 1 | \+ 5 |
 | Exécution du plafond d’emplois | 8 997 | 9 002 | \+ 5 |
 | Écart entre plafond et exécution | - 160 | - 156 | \+ 4 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026, mise à jour RAP 2025, avril 2026
+- **Source** : ministère de la culture, février 2026, mise à jour RAP 2025, avril 2026
+<!-- /tableau -->
 
 Le plafond d’emplois ministériel11 autorisé en LFI 2025 était de 9 157 ETPT. Avec une consommation moyenne annuelle de 9 002 ETPT, le plafond autorisé a été respecté. Le plafond exécuté présente une situation comparable à celle des trois années précédentes de sous-exécution de l’objectif législatif, l’écart étant de – 157 ETPT.
 
-###### Tableau n° 10 : répartition du plafond d’emplois
-
 <!-- tableau id=p036-t575 pages=36-37 -->
-Tableau n° 10 :  répartition du plafond d’emplois
+- **Titre** : Tableau n° 10 :  répartition du plafond d’emplois
 
 |  | LFI 2023 - emplois | RAP 2023 | LFI 2024 - emplois | RAP 2024 | LFI 2025 - emplois | RAP 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -986,19 +966,17 @@ Tableau n° 10 :  répartition du plafond d’emplois
 
 Source : ministère de la culture, données brutes Chorus, février 2026 mise à jour RAP 2025, avril 2026
 
-###### Tableau n° 11 : évolution et exécution du plafond d'emplois des opérateurs 2023-2024 (en ETPT)
-
 <!-- tableau id=p037-t239 pages=37 -->
-Tableau n° 11 : évolution et exécution du plafond d'emplois des opérateurs 2023-2024 (en ETPT)
+- **Titre** : Tableau n° 11 : évolution et exécution du plafond d'emplois des opérateurs 2023-2024 (en ETPT)
 
 | En ETPT | Exécution 2024 | Exécution 2025 | Évolution exécution 2025/2024 |
 | --- | --- | --- | --- |
 | Plafond d’emploi opérateurs LFI | 16 916 | 16 872c | - 0,3 % |
 | Exécution du plafond d’emplois | 16 627 | nc | nc |
 | Écart entre plafond et exécution | - 289 | nc | nc |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 L’écart entre les emplois autorisés et réalisés constaté en 2025 n’est pas communiqué (il était de – 289 en 2024, – 311 en 2023 et – 350 en 2022). Pour 2025, les données ne sont pas disponibles.
 
@@ -1021,10 +999,8 @@ Depuis plusieurs années, la Cour rappelle qu’il est indispensable que le mini
 
 b) L’exécution du schéma d’emplois
 
-###### Tableau n° 12 : évolution du schéma d’emplois depuis 2021
-
 <!-- tableau id=p038-t280 pages=38 -->
-Tableau n° 12 : évolution du schéma d’emplois depuis 2021
+- **Titre** : Tableau n° 12 : évolution du schéma d’emplois depuis 2021
 
 | Schéma d’emplois en ETP | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1032,9 +1008,9 @@ Tableau n° 12 : évolution du schéma d’emplois depuis 2021
 | dont retraites | 285 | 303 | 292 | 367 | 350 | 326 | 300,5 | 274,6 | 332,4 | 332,43 |
 | Entrées | 743 | 831 | 727 | 950 | 902,5 | 925 | 850,7 | 921 | 829,1 | 806,36 |
 | Variation des ETP | - 30 | - 34 | - 15 | - 12 | 7 | 6,5 | 21,9 | 22,1 | 0 | -0.6 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026, mise à jour RAP 2025, avril 2026
+- **Source** : ministère de la culture, février 2026, mise à jour RAP 2025, avril 2026
+<!-- /tableau -->
 
 Le schéma d’emplois prévu en LFI 2025 s’établissait à un solde de 0 ETP (valorisé à + 9 ETPT au titre de l’impact des flux sur 2025). À la demande du contrôleur budgétaire et comptable ministériel (CBCM), la cible du schéma d’emplois 2025 a été arrêté à hauteur de – 1 ETP afin de régulariser un transfert d’emploi vers l’établissement public du musée d’Orsay et du musée de l’Orangerie.
 
@@ -1065,10 +1041,8 @@ Comme cela a été souligné dans les notes d’exécution budgétaire 2023 et 2
 
 La Cour réitère sa préoccupation à l’égard de cette perte d’attractivité. Les grands chantiers patrimoniaux exigent un contrôle scientifique et technique accru, que les services déconcentrés de l’État peinent aujourd’hui à fournir. Dans le même temps, les emplois administratifs continuent à progresser, du fait de l’imputation sur cette filière de l’ensemble des mouvements liés aux contractuels à l’exception des enseignants des écoles d’architecture. Il convient néanmoins de fiabiliser ces imputations afin d’accroître la lisibilité du schéma d’emplois ministériels et la traçabilité des effectifs par filière.
 
-###### Tableau n° 13 : exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
-
 <!-- tableau id=p039-t633 pages=39-40 -->
-Tableau n° 13 :  exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
+- **Titre** : Tableau n° 13 :  exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
 
 | Filière LOLF | Solde ETP LFI 2024 | Solde ETP exécuté | Solde ETPT LFI 2024 | Solde ETPT exécuté | Solde ETP LFI 2025 | Solde ETP exécuté | Solde ETPT LFI 2025 | Solde ETPT exécuté |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1119,10 +1093,8 @@ L’exécution 2025 du titre 2 s’est élevée finalement à 546,60 M€ en AE 
 
 La variation sur le débasage des dépenses non reconductibles, principalement les rétablissements de crédits au titre des remboursements de mise à disposition, s’explique par les ajustements intervenus au cours de la gestion 2024 (mouvements de crédits de personnels) et non prévus dans la construction de la loi de finances initiale 2025.
 
-###### Tableau n° 14 : facteurs d'évolution de la masse salariale hors CAS Pensions
-
 <!-- tableau id=p041-t502 pages=41-42 -->
-Tableau n° 14 : facteurs d'évolution de la masse salariale hors CAS Pensions
+- **Titre** : Tableau n° 14 : facteurs d'évolution de la masse salariale hors CAS Pensions
 
 |  | Prévision 2025 (LFI) | Exécution 2025 |
 | --- | --- | --- |
@@ -1192,19 +1164,17 @@ Les dépenses de catégorie 31 correspondent à toutes les dépenses de fonction
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 15 : évolution des dépenses de fonctionnement (Titre 3) (CP, M€)
-
 <!-- tableau id=p044-t136 pages=44 -->
-Tableau n° 15 : évolution des dépenses de fonctionnement (Titre 3) (CP, M€)
+- **Titre** : Tableau n° 15 : évolution des dépenses de fonctionnement (Titre 3) (CP, M€)
 
 | En CP, en M€ | LFI 2024* | Exécution. 2024* | LFI 2025 | Exécution. 2025 |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement de l’État (catégorie 31) | 141,90 | 178,39 | 133,03 | 172,29 |
 | Subventions pour charges de service public (catégorie 32) | 1 129,25 | 1 110,02 | 1 121,73 | 1 120,64 |
 | Total dépenses de fonctionnement de l'État | 1 271,15 | 1 288,41 | 1 254,76 | 1 292,93 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026 *Les données de LFI 2024 et d’exécution 2024 ont été corrigées par rapport aux données présentées dans la NEB 2024. Ces correctifs s’expliquent par les évolutions de périmètre, notamment dans le cadre des transferts en base du PLF N+1 qui font varier la budgétisation de la LFI N et l’imputation des dépenses d’une année sur l’autre.
+- **Source** : ministère de la culture, février 2026 *Les données de LFI 2024 et d’exécution 2024 ont été corrigées par rapport aux données présentées dans la NEB 2024. Ces correctifs s’expliquent par les évolutions de périmètre, notamment dans le cadre des transferts en base du PLF N+1 qui font varier la budgétisation de la LFI N et l’imputation des dépenses d’une année sur l’autre.
+<!-- /tableau -->
 
 Entre 2024 et 2025, l’exécution des dépenses de fonctionnement est quasiment stable + 0,3 % pour le titre 3 (format 2025) soit une baisse de – 3,3 % pour les dépenses de fonctionnement de l’État (catégorie 31) et + 0,8 % pour les dépenses de subventions pour charges de service public (SCSP) versées aux opérateurs (catégorie 32).
 
@@ -1219,17 +1189,15 @@ Cette méthodologie n’a pas évolué par rapport à l’année précédente.
 
 ###### Tableau n° 16 : sur-exécution des crédits de fonctionnement ministériels (catégorie 31)
 
-###### en M€ et CP
-
 <!-- tableau id=p045-t149 pages=45 -->
-en M€ et CP
+- **Titre** : en M€ et CP
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sur-exécution | \+ 24,4 | \+ 27,6 | \+ 18,8 | \+ 26,1 | \+ 26,9 | \+ 38,1 | \+ 36,5 | \+39,3 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 Le ministère justifie cette augmentation en indiquant que les dépenses relevant des opérations d’investissement, immobilier et hors immobilier, sont budgétisées en titre 5 mais exécutées en grande partie en titre 3, pour le volet portant sur les études et l’entretien. Les programmes budgétisent une enveloppe pour les dépenses d’investissements (Titre 5) puis réalisent une fongibilité entre les titres pour payer les opérations liées à ces projets.
 
@@ -1239,26 +1207,22 @@ Les dépenses d’intervention ont augmenté entre 2021 et 2025 de + 46 M€ en 
 
 Le ministère indique poursuivre son exercice de rationalisation des crédits dévolus à l’intervention, notamment sur les montants de subventions versées sans mettre en péril le tissu culturel français. Il souligne que cet effort se matérialise en 2025 par la mise en place de réformes successives sur le Pass Culture, le FONPEPS et les aides aux structures internationales. Le recentrage des dépenses d’intervention du ministère a conduit à une très forte déconcentration des crédits d’interventions pour agir au plus près du terrain.
 
-###### Tableau n° 17 : composantes des dépenses d’intervention (CP, M€)
-
 <!-- tableau id=p045-t461 pages=45 -->
-Tableau n° 17 : composantes des dépenses d’intervention (CP, M€)
+- **Titre** : Tableau n° 17 : composantes des dépenses d’intervention (CP, M€)
 
 | En M€ | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 353,28 | 368,55 | 312,0 | 346,4 |
 | Dépenses discrétionnaires | 1 111,20 | 1 059,38 | 1 058,8 | 983,4 |
 | Total des dépenses d'intervention | 1 464,48 | 1 427,93 | 1 370,8 | 1 329,8 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 Les dépenses de guichet représentent, en exécution, 28 % des dépenses du titre 6.
 
-###### Tableau n° 18 : évolution des dépenses d’intervention entre 2021 et 2025 (CP, M€)
-
 <!-- tableau id=p045-t610 pages=45 -->
-Tableau n° 18 : évolution des dépenses d’intervention entre 2021 et 2025 (CP, M€)
+- **Titre** : Tableau n° 18 : évolution des dépenses d’intervention entre 2021 et 2025 (CP, M€)
 
 | En M€ | 2021 | 2022 | 2023 | 2024 | 2025 | Variation 2025/2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1267,9 +1231,9 @@ Tableau n° 18 : évolution des dépenses d’intervention entre 2021 et 2025 (C
 | Programme 224 | 7,6 | 10,4 | 15,4 | 18,31 | 13,5 | 77,55 % |
 | Programme 361 | 355,2 | 475,5 | 533 | 507,7 | 443,9 | 24,97 % |
 | Mission Culture | 1 284 | 1 375,4 | 1 471,6 | 1 427,9 | 1 329,8 | 3,55 % |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
@@ -1312,18 +1276,16 @@ Cette sous-exécution des dépenses relevant des opérations d’investissement,
 
 ###### Tableau n° 19 : une sous-exécution élevée de l’investissement ministériel (Titre 5)
 
-###### (en M€)
-
 <!-- tableau id=p048-t230 pages=48 -->
-(en M€)
+- **Titre** : (en M€)
 
 | En M€ | LFI 2024* | Exécution 2024* | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- |
 | Investissements (AE) | 703,76 | 511,39 | 611,60 | 467,24 |
 | Investissements (CP) | 433,31 | 447,83 | 535,68 | 500,39 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026 *Données révisées selon le format 2025 - Les changements d’imputation budgétaires et les modifications des périmètres des programmes expliquent les mises à jour des données 2024 suivant le format LFI 2025.
+- **Source** : ministère de la culture, février 2026 *Données révisées selon le format 2025 - Les changements d’imputation budgétaires et les modifications des périmètres des programmes expliquent les mises à jour des données 2024 suivant le format LFI 2025.
+<!-- /tableau -->
 
 L’importance croissante des grands travaux
 
@@ -1358,10 +1320,8 @@ Bien que les autorisations d’engagement aient diminué de – 4,65 M€ entre 
 
 La capacité à réaliser ce programme de grands travaux dans les années à venir mérite d’être examinée. La Cour s’interroge sur le processus de décisions, notamment sur l’échéancier des priorités.
 
-###### Tableau n° 20 : programmation non exhaustive et prévisionnelle des grands travaux (> 20 M€ HT)
-
 <!-- tableau id=p049-t315 pages=49-50 -->
-Tableau n° 20 : programmation non exhaustive et prévisionnelle des grands travaux (> 20 M€ HT)
+- **Titre** : Tableau n° 20 : programmation non exhaustive et prévisionnelle des grands travaux (> 20 M€ HT)
 
 | Opérations | Prog. | Début | Coût global en M€ | Coût MC (hors EP) | Exécuté avant 31/12/2024 › AE | Exécuté avant 31/12/2024 › CP | Exécuté 2025 › AE | Exécuté 2025 › CP | AE | Crédits restants à mobiliser après › 2025 › AE | Crédits restants à mobiliser après › 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1462,10 +1422,8 @@ Fin 2025, il est de 12,02 M€ et sensiblement identique à celui de fin 2024.
 <!-- p. 53 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 53 53 -->
 
-###### Tableau n° 21 : charges à payer en fin d’exercice de 2017 à 2025 (en M€)
-
 <!-- tableau id=p053-t136 pages=53 -->
-Tableau n° 21 : charges à payer en fin d’exercice de 2017 à 2025 (en M€)
+- **Titre** : Tableau n° 21 : charges à payer en fin d’exercice de 2017 à 2025 (en M€)
 
 | Programme | Fin 2017 | Fin 2018 | Fin 2019 | Fin 2020 | Fin 2021 | Fin 2022 | Fin 2023 | Fin 2024 | Fin 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,9 +1432,9 @@ Tableau n° 21 : charges à payer en fin d’exercice de 2017 à 2025 (en M€)
 | Programme 224 | 1,03 | 3,18 | 2,08 | 2,01 | 2,24 | 2,29 | nc | 3,1 | 0,09 |
 | Programme 361 |  |  |  |  | 0,60 | 0,20 | nc | 0,41 | 0,17 |
 | Total de la mission | 12,88 | 15,73 | 13,66 | 22,38 | 19,34 | 11,54 | nc | 11,4 | 12,02 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 ###### 3 - Les restes à payer (RAP)
 
@@ -1484,10 +1442,8 @@ Fin 2025, les restes à payer (RAP), qui correspondent au solde des autorisation
 
 La hausse de l’agrégat observée depuis 2017 traduit la reprise des grands chantiers patrimoniaux : l’essentiel des restes à payer sont constitués d’engagements anciens du programme 175 - Patrimoines.
 
-###### Tableau n° 22 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p053-t450 pages=53 -->
-Tableau n° 22 :  restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 22 :  restes à payer en fin d’exercice (en M€)
 
 | Programme | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1496,9 +1452,9 @@ Tableau n° 22 :  restes à payer en fin d’exercice (en M€)
 | Programme 224 | 59,80 | 66,34 | 112,20 | 109,75 | 33,84 | 36,73 | 37,22 | 38,20 | 37,82 |
 | Programme 361 | 0,00 | 0,00 | 0,00 | 0,00 | 74,99 | 63,91 | 58,24 | 58,23 | 74,41 |
 | Total de la mission | 746,78 | 809,23 | 982,46 | 980,04 | 1 012,76 | 1 034,34 | 1 023,56 | 1 275,92 | 1 271,21 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 Entre 2017 et 2025, les restes à payer de la mission Culture ont progressé de 524,4 M€, soit une augmentation de 70 %. Le ministère explique que cette hausse relève principalement :
 
@@ -1532,10 +1488,8 @@ Toutefois, il peut déjà être évoqué sur le programme 175 le report de droit
 <!-- p. 55 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 55 55 -->
 
-###### Tableau n° 23 : exécution de la mission Culture en 2025 (en M€)
-
 <!-- tableau id=p055-t136 pages=55 -->
-Tableau n° 23 :  exécution de la mission Culture en 2025 (en M€)
+- **Titre** : Tableau n° 23 :  exécution de la mission Culture en 2025 (en M€)
 
 |  | Crédits disponibles › AE | Crédits disponibles › CP | Consommation › AE | Consommation › CP | Taux de consommation › AE | Taux de consommation › CP | Crédits éligibles aux reports › AE | Crédits éligibles aux reports › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1544,18 +1498,16 @@ Tableau n° 23 :  exécution de la mission Culture en 2025 (en M€)
 | P224 - Soutien aux politiques du ministère de la culture | 854,80 | 853,38 | 852,60 | 851,66 | 100% | 100% | 2,21 | 1,73 |
 | P361 - Transmission des savoirs et démocratisation de la culture" | 784,07 | 758,10 | 772,25 | 755,96 | 98% | 100% | 11,83 | 2,14 |
 | Total | 3 990,35 | 3 926,84 | 3 864,21 | 3 867,55 | 97% | 98% | 126,14 | 59,29 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 #### B - La trajectoire annuelle au regard des projections pluriannuelles
 
 Pour le PLF 2025, l’évolution tendancielle des crédits de la mission Culture s’est élevée à – 316,1 M€ en AE et + 19 M€ en CP.
 
-###### Tableau n° 24 : construction de la LFI 2025, détail des nouvelles mesures en 2025, (CP)
-
 <!-- tableau id=p055-t484 pages=55 -->
-Tableau n° 24 :  construction de la LFI 2025, détail des nouvelles mesures en 2025, (CP)
+- **Titre** : Tableau n° 24 :  construction de la LFI 2025, détail des nouvelles mesures en 2025, (CP)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1569,9 +1521,9 @@ Tableau n° 24 :  construction de la LFI 2025, détail des nouvelles mesures en 
 | › | économies structurelles | - 53 366 908 € |
 | ›› | économies non reconductibles | 0 € |
 | › | LFI 2025 | 3 918 028 319 € |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
@@ -1595,10 +1547,8 @@ Ainsi, le décret n° 2025-1397 du 29 décembre 2025 portant répartition des cr
 <!-- p. 57 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 57 57 -->
 
-###### Tableau n° 25 : crédits ouverts par décret n° 2025-1397 – Mission Culture (en M€)
-
 <!-- tableau id=p057-t136 pages=57 -->
-Tableau n° 25 :  crédits ouverts par décret n° 2025-1397 – Mission Culture (en M€)
+- **Titre** : Tableau n° 25 :  crédits ouverts par décret n° 2025-1397 – Mission Culture (en M€)
 
 | Programmes | AE | CP |
 | --- | --- | --- |
@@ -1607,16 +1557,14 @@ Tableau n° 25 :  crédits ouverts par décret n° 2025-1397 – Mission Culture
 | P224 Soutien aux politiques du ministère de la culture | 865,79 | 863,15 |
 | P361 Transmission des savoirs et démocratisation de la culture | 810,78 | 759,91 |
 | Total | 4 028,74 | 3 918,03 |
-<!-- /tableau -->
 
-Source : décret n° 2025-1397 du 29 décembre 2025 portant répartition des crédits relatifs aux services votés pour 2026
+- **Source** : décret n° 2025-1397 du 29 décembre 2025 portant répartition des crédits relatifs aux services votés pour 2026
+<!-- /tableau -->
 
 La loi de finances initiale 2026, adoptée le 2 février 2026 par l’Assemblée nationale, prévoit une baisse des autorisations d’engagement de la mission Culture de – 276 M€ (- 6,85 %) et une légère augmentation des crédits de paiement de – 173 M€ (– 4,42 %).
 
-###### Tableau n° 26 : crédits ouverts en LFI 2026 – Mission Culture (en M€)
-
 <!-- tableau id=p057-t371 pages=57 -->
-Tableau n° 26 :  crédits ouverts en LFI 2026 – Mission Culture (en M€)
+- **Titre** : Tableau n° 26 :  crédits ouverts en LFI 2026 – Mission Culture (en M€)
 
 | Programme | AE | CP |
 | --- | --- | --- |
@@ -1625,9 +1573,9 @@ Tableau n° 26 :  crédits ouverts en LFI 2026 – Mission Culture (en M€)
 | P224 Soutien aux politiques du ministère de la culture | 869 | 868 |
 | P361 Transmission des savoirs et démocratisation de la culture | 756 | 741 |
 | Total | 3 753 | 3 745 |
-<!-- /tableau -->
 
-Source : LFI 2026
+- **Source** : LFI 2026
+<!-- /tableau -->
 
 ### VI - L’incidence des dépenses sur l’environnement
 
@@ -1672,10 +1620,8 @@ Le nombre d’établissement intégrant des indicateurs liés à la transition �
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Tableau n° 27 : proportion d‘établissements publics ayant un COP intégrant au moins un indicateur de transition écologique
-
 <!-- tableau id=p060-t150 pages=60 -->
-Tableau n° 27 : proportion d‘établissements publics ayant un COP intégrant au moins un indicateur de transition écologique
+- **Titre** : Tableau n° 27 : proportion d‘établissements publics ayant un COP intégrant au moins un indicateur de transition écologique
 
 | Programme budgétaire | Nombre d‘établissements publics disposant d’un COP | Nombre d‘établissements publics ayant un COP contenant au moins un indicateur relatif à la transition écologique |
 | --- | --- | --- |
@@ -1685,9 +1631,9 @@ Tableau n° 27 : proportion d‘établissements publics ayant un COP intégrant 
 | P224 | 1 | 1 |
 | P334 | 5 | 3 |
 | Total | 58 | 39 |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 Les domaines couverts par les indicateurs sont très variés, allant de la sobriété énergétique à la formation, en passant par la gestion des ressources et les mobilités. La formalisation d’une démarche interne (28 %), les efforts en faveur de la sobriété énergétique (26 %), la formation des personnels et étudiants à la transition écologique (14 %) et l’éco-conception (11 %) constituent les trois-quarts des actions suivies et évaluées dans le cadre des indicateurs inscrits dans les COP signés avec l’État.
 
@@ -1758,10 +1704,8 @@ Par ailleurs, l’exécution de la mission a de nouveau été contrainte par des
 
 La vision d’ensemble, couvrant l’ensemble du périmètre du ministère de la culture, a, une nouvelle fois, guidé les travaux de préparation du PLF 2026. Ceux-ci ont débuté à l’automne 2025 pour s’achever le 29 janvier 2026 avec l’adoption de la loi de finances 2026.
 
-###### Tableau n° 28 : amendements apportés au PLF 2026
-
 <!-- tableau id=p063-t401 pages=63 -->
-Tableau n° 28 : amendements apportés au PLF 2026
+- **Titre** : Tableau n° 28 : amendements apportés au PLF 2026
 
 | M€ › Mission Culture | PLF 2026 Dépôt le 14 octobre 2025 › AE 3 736 | PLF 2026 Dépôt le 14 octobre 2025 › CP 3 748 | Amendements votés au Sénat, séance publique des 11 et 12 décembre 2025 (Accompagnement social, imprimerie, réforme Soriano, FSER) › AE - | Amendements votés au Sénat, séance publique des 11 et 12 décembre 2025 (Accompagnement social, imprimerie, réforme Soriano, FSER) › CP - | Petite loi LFI 2026 (Sénat) › AE 3 736 | Petite loi LFI 2026 (Sénat) › CP 3 748 | Total des amendements gouvernmentaux › AE 17 | Total des amendements gouvernmentaux › CP - 3 | LFI 2026 votée le 29 janvier 2026 › AE 3 753 | LFI 2026 votée le 29 janvier 2026 › CP 3 745 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1777,9 +1721,9 @@ Tableau n° 28 : amendements apportés au PLF 2026
 | Total Mission Culture + Mission Médias, livre et industries culturelles | 4 444 | 4 438 | 21 | 21 | 4 465 | 4 459 | 9 | - 1 1 | 4 474 | 4 448 |
 | Mission Avances à l'Audiovisuel public | 3 878 | 3 878 | - | - | 3 878 | 3 878 | - 1 5 | - 1 5 | 3 863 | 3 863 |
 | TOTAL budget Ministère de la Culture | 8 323 | 8 316 | 21 | 21 | 8 343 | 8 337 | - 6 | - 2 6 | 8 337 | 8 311 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 En décembre 2025, les amendements parlementaires adoptés par le Sénat au cours des séances publiques des 11 et 12 décembre reconnaissaient :
 
@@ -1835,19 +1779,17 @@ La présentation de la créance fiscale mentionnée dans le tome II « Évaluati
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 29 : dépenses fiscales par programme (en M€)
-
 <!-- tableau id=p066-t136 pages=66 -->
-Tableau n° 29 : dépenses fiscales par programme (en M€)
+- **Titre** : Tableau n° 29 : dépenses fiscales par programme (en M€)
 
 | Programme | Chiffrage 2024 PLF 2024 (M€) | Chiffrage 2025 PLF 2025 (M€) | Chiffrage 2026 PLF 2026 (M€) |
 | --- | --- | --- | --- |
 | P 175 | 193 | 326 | 359 |
 | P 131 | 588 | 706 | 823 |
 | Prévision total | 781 | 1 032 | 1 182 |
-<!-- /tableau -->
 
-Source : Voies et Moyens Tome II, PLF 2024, 2025 et 2026
+- **Source** : Voies et Moyens Tome II, PLF 2024, 2025 et 2026
+<!-- /tableau -->
 
 La comparaison entre ces trois sources a peu de sens, compte tenu du fait que les ministères économiques et financiers rectifient et affinent, à chaque édition du tome II « Évaluation des voies et moyens » annexé au projet de loi de finances (PLF), les données relatives aux exercices antérieurs15.
 
@@ -1877,10 +1819,8 @@ déclarative complémentaire des entreprises, créée par l’article 149 de la 
 
 Il n’existe pas de données disponibles permettant d’estimer la part du mécénat spécifiquement culturel des particuliers.
 
-###### Tableau n° 30 : hiérarchie des dépenses fiscales par montant (en M€)
-
 <!-- tableau id=p067-t325 pages=67 -->
-Tableau n° 30 : hiérarchie des dépenses fiscales par montant (en M€)
+- **Titre** : Tableau n° 30 : hiérarchie des dépenses fiscales par montant (en M€)
 
 | Classement des dépenses fiscales | Nombre | Montant de la prévision d’exécution 2023 PLF 2025 |
 | --- | --- | --- |
@@ -1889,9 +1829,9 @@ Tableau n° 30 : hiérarchie des dépenses fiscales par montant (en M€)
 | 50M€ < prévision d'exécution < ou = 100 M€ | 3 | 249 |
 | Prévision d'exécution supérieure à 100 M€ | 3 | 730 |
 | Total | 25 | 1 182 |
-<!-- /tableau -->
 
-Source : Évaluation voies et moyens T2 - PLF 2025 et PLF 2026
+- **Source** : Évaluation voies et moyens T2 - PLF 2025 et PLF 2026
+<!-- /tableau -->
 
 Les dépenses fiscales supérieures ou égales à 100 M€
 
@@ -2024,27 +1964,23 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA CULTURE
 
 Le tableau ci-dessous met en évidence la progression des crédits budgétaires versés aux opérateurs depuis 2021 : les subventions pour charges de service public (catégorie 32) ont diminué de – 8,11 % tandis que les subventions pour charges d’investissement (catégorie 53, anciennement « dotation en fonds propres » catégorie 72) ont baissé de – 11,53 %.
 
-###### Tableau n° 31 : évolution des moyens alloués aux opérateurs de la mission Culture, à périmètre courant en 2025 (CP en M€)
-
 <!-- tableau id=p073-t244 pages=73 -->
-Tableau n° 31 : évolution des moyens alloués aux opérateurs de la mission Culture, à périmètre courant en 2025 (CP en M€)
+- **Titre** : Tableau n° 31 : évolution des moyens alloués aux opérateurs de la mission Culture, à périmètre courant en 2025 (CP en M€)
 
 | Tous opérateurs de la mission | 2021 | Exécution › 2021 | 2022 | Exécution › 2022 | 2023 | Exécution › 2023 | 2024 | Exécution › 2024 | 2025 | Exécution › 2025 | Variation 2025/2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SCSP (cat.32) |  | 1 219,5 |  | 1 042 |  | 1 065,5 |  | 1 110 |  | 1 121 | - 8,11 % |
 | Subventions pour charges d’investissement (cat. 53) |  | 392,5 |  | 227 |  | 315 |  | 300 |  | 347 | - 11,53 % |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 Les crédits sont versés aux opérateurs sous forme de subventions pour charge de service publique (SCSP – compte budgétaire 32) et de subventions pour charge d’investissement (SCI – compte budgétaire 53 et 72). Le montant total versé en 2025 s’élève à 1 120 638 813 € au titre des SCSP et à 347 269 474 € au titre des SCI.
 
 Ces subventions ne sont pas fléchées et servent à couvrir une partie des différentes enveloppes de dépenses des établissements (dépenses de personnel, dépenses de fonctionnement, dépenses d’investissement ou dépenses d’intervention). À ce titre, il n’est pas possible de connaître l’exécution exacte réalisée par les opérateurs. Pour ce faire, il faut attendre les comptes financier 2025 qui transmis courant février-mars.
 
-###### Tableau n° 32 : ressources et dépenses des opérateurs de la mission Culture en CP, en M€
-
 <!-- tableau id=p073-t543 pages=73 -->
-Tableau n° 32 :  ressources et dépenses des opérateurs de la mission Culture en CP, en M€
+- **Titre** : Tableau n° 32 :  ressources et dépenses des opérateurs de la mission Culture en CP, en M€
 
 |  |  | LFI 2024 | Exécution 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -2053,9 +1989,9 @@ Tableau n° 32 :  ressources et dépenses des opérateurs de la mission Culture 
 |  | dont ressources propres | 973 | 1 135 | 997 | nc |
 |  | dont personnels (Titre 2) |  | 258 |  | 267 |
 | › Dépenses | dont autres (Hors titre 2) | 2 848 | 2 562 | 2 876 | nc |
-<!-- /tableau -->
 
-Source : ministère de la culture, février 2026
+- **Source** : ministère de la culture, février 2026
+<!-- /tableau -->
 
 En 2025, la mise en réserve a été appliquée à l’ensemble des opérateurs sous tutelle du ministère de la culture. La méthodologie de calcul est identique pour l’ensemble des établissements et conforme aux modalités décrites dans le Vademecum de novembre 2023 de la direction du Budget et de la direction générale des finances publiques relatif à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État. Le taux de gel de 5,5 % a été appliqué aux subventions pour charges de services publics (SCSP) et d’investissement (SCI). Un gel réduit à 0,5 % a été appliqué à la SCSP au prorata du poids des dépenses de personnel dans le budget global de l’établissement en prenant en compte le dernier budget initial voté, soit 2024. Les notifications transmises aux établissements détaillaient à la fois les montants de subventions brutes et nettes de la mise en réserve.
 
@@ -2068,10 +2004,8 @@ Les concours exceptionnels octroyés aux opérateurs culturels leur ont permis d
 
 Le ministère assure un suivi de l’évolution de la trésorerie des opérateurs. Deux d’entre eux (Ensemble intercontemporain et Cinémathèque française) ainsi que la société du Palais de Tokyo, ne relèvent pas du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP) et ne sont pas tenus de produire les documents budgétaires prévisionnels. Le ministère s’attache, dans une démarche d’amélioration continue, à renforcer le suivi budgétaire et financier de ces organismes au moyen d’outils et d’échanges adaptés, qui seront mis en œuvre en 2026.
 
-###### Tableau n° 33 : équilibre financier des principaux opérateurs soutenus durant la crise (en M€)
-
 <!-- tableau id=p074-t446 pages=74 -->
-Tableau n° 33 : équilibre financier des principaux opérateurs soutenus durant la crise (en M€)
+- **Titre** : Tableau n° 33 : équilibre financier des principaux opérateurs soutenus durant la crise (en M€)
 
 |  | Aides exceptionnelles octroyées (2020-2022) | Variation du solde budgétaire (2019-2023) | Capacité d’autofinanceme nt 2019 | Capacité d’autofinanceme nt 2025 |
 | --- | --- | --- | --- | --- |
@@ -2090,9 +2024,9 @@ Tableau n° 33 : équilibre financier des principaux opérateurs soutenus durant
 | Centre Pompidou | \+ 22,2 | - 2,8 | - 1,9 | - 10,9 |
 | INRAP | \+ 20 | - 6 | \+ 12,4 | - 8 |
 | Universcience | \+ 13,75 | - 13,5 | \+ 7,1 | - 5,7 |
-<!-- /tableau -->
 
-Source : ministère de la culture, sur la base des CF 2019, CF 2023, derniers BR 2025 - *Non communiqué dans les liasses (organisme non soumis au GBCP), février 2026
+- **Source** : ministère de la culture, sur la base des CF 2019, CF 2023, derniers BR 2025 - *Non communiqué dans les liasses (organisme non soumis au GBCP), février 2026
+<!-- /tableau -->
 
 La Cour rappelle, comme les années précédentes, qu’il est indispensable que ces établissements, en particulier ceux dont la capacité d’autofinancement est négative ou a fortement réduit, s’engagent dans un réexamen de leurs plans d’affaires. Dans un contexte
 
@@ -2127,10 +2061,8 @@ ANNEXES
 
 79 79
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire
-
 <!-- tableau id=p079-t161 pages=79 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire
 
 | N° |  | Recommandatio n formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2162,10 +2094,8 @@ ANNEXES
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-##### Annexe n° 3 : montant des crédits ouverts et consommés 2025
-
 <!-- tableau id=p082-t139 pages=82 -->
-Annexe n° 3 : montant des crédits ouverts et consommés 2025
+- **Titre** : Annexe n° 3 : montant des crédits ouverts et consommés 2025
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2203,10 +2133,8 @@ ANNEXES
 
 83 83
 
-##### Annexe n° 4 : dépenses fiscales relevant à titre principal de la mission Culture
-
 <!-- tableau id=p083-t161 pages=83-84 -->
-Annexe n° 4 : dépenses fiscales relevant à titre principal de la mission Culture
+- **Titre** : Annexe n° 4 : dépenses fiscales relevant à titre principal de la mission Culture
 
 | Numéro | Libellé législatif | PLF 2024 (M€) | Chiffrage › 2024 › PLF 2024 (M€) | PLF 2025 (M€) | Chiffrage › 2025 › PLF 2025 (M€) | PLF 2026 (M€) | Chiffrage › 2026 › PLF 2026 (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |

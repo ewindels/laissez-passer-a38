@@ -857,10 +857,8 @@ La décorrélation entre la performance du portefeuille coté de l’APE et des 
 <!-- p. 37 -->
 <!-- entete-page: 40 -->
 
-###### Figure 7. Décomposition du portefeuille coté et performance par entité au 30 juin 2025
-
 <!-- tableau id=p037-t137 pages=37 -->
-Figure  7. Décomposition du portefeuille coté et performance par entité au 30 juin 2025
+- **Titre** : Figure  7. Décomposition du portefeuille coté et performance par entité au 30 juin 2025
 
 |  |  | % du capital détenu par l’État | 30-juin-25 › % des droits de vote théoriques | Valeur de participa-tion (M€) | déc. 2024 - juin 2025 › Variation du titre en % | déc. 2024 - juin 2025 › Variation en % du benchmark sectoriel européen* | juin 2024 - juin 2025 › Variation du titre en % | juin 2024 - juin 2025 › Variation en % du benchmark sectoriel européen* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -878,7 +876,7 @@ Figure  7. Décomposition du portefeuille coté et performance par entité au 
 | TÉLÉCOM | Orange | 13,4 % | 21,0 % | 4 600 | \+34,1 % | \+11,6 % | \+38,1 % | \+24,3 % |
 | SERVICES | FDJ | 21,1 % | 28,6% | 1 301 | (10,5%) | (3,6%) | \+4,7% | \+11,8% |
 
-* Les indices sectoriels pris en références sont : le Stoxx Europe 600 Industrial Goods & Services (pour ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thales), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
+- **Note** : * Les indices sectoriels pris en références sont : le Stoxx Europe 600 Industrial Goods & Services (pour ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thales), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
 <!-- /tableau -->
 
 Thales est la meilleure performance du portefeuille sur la période entre le 30 juin 2024 et le 30 juin 2025, avec une hausse de +67 %, à comparer avec une hausse de +71,2 % pour l’indice de référence européen (Stoxx Europe 600 Aerospace & Defense). Les valeurs du secteur de la défense en Europe ont en général été très recherchées tout au long de l’année écoulée, toutefois le mouvement s’est accéléré depuis le mois de février 2025 et le changement de politique internationale aux Etats-Unis, qui a entraîné de multiples annonces de hausse des dépenses publiques d’armement, des pays membres de l’OTAN en particulier, ce qui devrait se traduire favorablement dans les carnets de commande des entreprises du secteur.
@@ -902,10 +900,8 @@ Finalement, Eramet est la performance la plus difficile du portefeuille coté en
 
 ###### L’État actionnaire a continué de promouvoir une politique de dividendes responsable
 
-###### Figure 8. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
-
 <!-- tableau id=p038-t279 pages=38 -->
-Figure  8. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
+- **Titre** : Figure  8. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
 
 |  | 2014 | 2015 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -914,10 +910,8 @@ Figure  8. Dividendes perçus par l’État des entreprises cotées et non cot
 | TOTAL | 4,1 | 3,9 | 2,8 | 2,4 | 2,3 | 0,3 | 2,1 | 2,3 | 2,3 | 2,5 |
 <!-- /tableau -->
 
-###### Figure 9. Dividendes perçus par l’État des entreprises cotées du portefeuille* (Md€)
-
 <!-- tableau id=p038-t373 pages=38 -->
-Figure  9. Dividendes perçus par l’État des entreprises cotées du portefeuille* (Md€)
+- **Titre** : Figure  9. Dividendes perçus par l’État des entreprises cotées du portefeuille* (Md€)
 
 |  | 2014 | 2015 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,10 +920,8 @@ Figure  9. Dividendes perçus par l’État des entreprises cotées du portefe
 | TOTAL | 3,6 | 3,4 | 2,5 | 2,0 | 1,8 | 0,2 | 1,8 | 1,6 | 1,6 | 1,9 |
 <!-- /tableau -->
 
-###### Figure 10. Portefeuille coté* de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
-
 <!-- tableau id=p038-t467 pages=38 -->
-Figure  10. Portefeuille coté* de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
+- **Titre** : Figure  10. Portefeuille coté* de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
 
 |  | 2014 | 2015 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -956,10 +948,8 @@ Global Ratings, Moody’s, Fitch Ratings) intègrent depuis plusieurs années le
 
 Le lien stratégique entre l’État et ses participations est pris en compte aussi au niveau des notations de crédit des sociétés, ce qui est resté utile cette année dans un environnement qui est resté volatile pour les émetteurs de dette. Les agences de notation financière les plus reconnues (S&P
 
-###### Figure 11. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE au 1er octobre 2025
-
 <!-- tableau id=p039-t277 pages=39 -->
-Figure  11. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE au 1er octobre 2025
+- **Titre** : Figure  11. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE au 1er octobre 2025
 
 | SNCF | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | Notation de crédit finale A+ | Notation de crédit sans soutien A3 | Moody’s Nombre de crans de soutien 2 | Notation de crédit finale A1 | Notation de crédit sans soutien A- | Fitch Ratings Nombre de crans de soutien 2 | Notation de crédit finale A+ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,10 +1006,8 @@ consiste à utiliser les comptes combinés en réintégrant les quotes-parts de 
 
 ###### Le détail par entreprise de ces données est présenté en Annexe 1 du rapport.
 
-###### Les principales évolutions des chiffres « Méthode combinée » sont commentées ci-dessous.
-
 <!-- tableau id=p041-t407 pages=41 -->
-Les principales évolutions des chiffres « Méthode combinée » sont commentées ci-dessous.
+- **Titre** : Les principales évolutions des chiffres « Méthode combinée » sont commentées ci-dessous.
 
 | m€ Méthode combinée | m€ Méthode combinée | 2023 Méthode économique | Méthode aggrégée | Méthode combinée | 2024 Méthode économique | Méthode aggrégée |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1044,10 +1032,8 @@ Les comptes combinés présentés infra, résultant d’une mise en commun d’i
 
 ###### Compte de résultat
 
-###### Figure 12. Compte de résultat des 3 derniers exercices
-
 <!-- tableau id=p042-t171 pages=42 -->
-Figure  12. Compte de résultat des 3 derniers exercices
+- **Titre** : Figure  12. Compte de résultat des 3 derniers exercices
 
 |  | 31/12/2022 | "31/12/2022 pro forma" | 31/12/2023 | "31/12/2023 pro forma" | 31/12/2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1070,10 +1056,8 @@ Au 31 décembre 2024, le chiffre d’affaires du périmètre combiné est en dim
 
 chiffre d’affaires d’EDF (-20,4 Md€ sur la période) partiellement compensée par (ii) une croissance générale dans les autres participations.
 
-###### Figure 13. Chiffre d’affaires par secteur
-
 <!-- tableau id=p042-t466 pages=42 -->
-Figure  13. Chiffre d’affaires par secteur
+- **Titre** : Figure  13. Chiffre d’affaires par secteur
 
 |  |  | 31/12/2022 | 31/12/2023 | 31/12/2024 |
 | --- | --- | --- | --- | --- |
@@ -1124,10 +1108,8 @@ Le résultat financier est en forte amélioration (+2,9 Md€) et s’établit �
 
 - à la RATP (+0,6 Md€) : une dynamique de croissance tirée par l’augmentation de l’offre de transport et l’amélioration de la production en Île-de-France, et le développement des filiales en France et à l’international (démarrage commercial du métro de Riyadh, croissance organique des contrats en portefeuille et nouveaux contrats, en France et aux Etats-Unis).
 
-###### Figure 14. Résultat financier des 3 derniers exercices
-
 <!-- tableau id=p043-t542 pages=43 -->
-Figure  14. Résultat financier des 3 derniers exercices
+- **Titre** : Figure  14. Résultat financier des 3 derniers exercices
 
 |  | 31 dé-cembre 2022 | 31 dé-cembre 2023 | 31/12/ 2024 |
 | --- | --- | --- | --- |
@@ -1345,10 +1327,8 @@ Le cadre réglementaire ambitieux de la CSRD a représenté une véritable march
 <!-- p. 47 -->
 <!-- entete-page: 50 -->
 
-###### Figure 18. Chiffres clés sur les publications CSRD des 15 entreprises APE soumises en 2025
-
 <!-- tableau id=p047-t134 pages=47 -->
-Figure  18. Chiffres clés sur les publications CSRD des 15 entreprises APE soumises en 2025
+- **Titre** : Figure  18. Chiffres clés sur les publications CSRD des 15 entreprises APE soumises en 2025
 
 | CSRD Thématique | Indicateur | 2024 | % | % du CA |
 | --- | --- | --- | --- | --- |
@@ -1365,10 +1345,8 @@ Si la directive Omnibus, proposée en 2025 prévoit un allègement des exigences
 
 intégrés dans leur stratégie. Fidèle à son rôle d’actionnaire de long terme, l’APE veillera à ce que la dynamique engagée autour de la transparence, du pilotage extra-financier et de la création de valeur durable et sociétale, ne faiblisse pas.
 
-###### Figure 19. Tableaux de pilotage de la performance extra-financière du portefeuille APE 2025
-
 <!-- tableau id=p047-t385 pages=47 -->
-Figure  19. Tableaux de pilotage de la performance extra-financière du portefeuille APE 2025
+- **Titre** : Figure  19. Tableaux de pilotage de la performance extra-financière du portefeuille APE 2025
 
 | Transition Ecologique › Thématique | Indicateur | 2023 › nb entr. | 2023 › entr. | 2024 › nb entr. | 2024 › entr. | % du CA | 23/24 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1645,10 +1623,8 @@ taux de gravité) pour piloter les enjeux de santé et sécurité à travers une
 
 La santé et la sécurité au travail constituent des enjeux majeurs pour les entreprises du portefeuille de l’APE, en particulier dans les secteurs exposés comme les transports, l’énergie, les réseaux ou l’industrie. Dans le cadre du 4e Plan Santé au Travail (2021–2025), coordonné par le ministère du Travail, et dont l’une des priorités est de lutter contre les accidents graves et mortels en s’attaquant à leurs causes racines, l’État actionnaire souhaite inscrire ses recommandations dans une dynamique de prévention active. Cette ambition s’étend également à la santé mentale, Grande Cause nationale du gouvernement pour 2025. En gouvernance, l’APE appelle les entreprises à dépasser le suivi des indicateurs ex-post (taux de fréquence et
 
-###### Figure 20. Extraits du tableau de bord RSE de l’APE – Santé & Sécurité
-
 <!-- tableau id=p059-t534 pages=59 -->
-Figure  20. Extraits du tableau de bord RSE de l’APE – Santé & Sécurité
+- **Titre** : Figure  20. Extraits du tableau de bord RSE de l’APE – Santé & Sécurité
 
 | Énergie Taux de fréquence (TF) | Énergie Taux de fréquence (TF) | Industrie | Services & Finance | Transport | Porte-feuille APE |
 | --- | --- | --- | --- | --- | --- |
@@ -3703,10 +3679,8 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 
 ### Annexe 1 Participations directes de l’État
 
-###### (en M€, en 2024)
-
 <!-- tableau id=p115-t196 pages=115 -->
-(en M€, en 2024)
+- **Titre** : (en M€, en 2024)
 
 | Entreprises Areva | % détenu par l’État 99,88 % | Chiffre d’affaires 16 | Résultat opé-rationnel 219 | Résultat net part du groupe 267 | Capitaux propres part du groupe 435 | Dettes financières nettes - 245 | Capacité d’autofinan-cement - 47 | Dividendes versés 2024 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3905,7 +3879,7 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 | ›› Commissaires aux comptes | Marie SCOAZEC |  |
 | ›› KPMG | Autres administrateurs nommés par l’AG Daniel ARGENSON ; Olivier TRAVERT ; Pascale SOURISSE ; Florent DULEUX ; Richard LAVAUD ; Arnaud MONTALVO ; Marie-Laure BOURGEOIS ; Dominique FOURNIER |  |
 
-** Dans le REA 2022-2023, Clare Chatfield a par erreur été listée parmi les Administrateurs nommés par l’AG sur proposition de l’État, alors qu’elle aurait dû être mentionnée dans les Autres administrateurs nommés par l’AG.
+- **Note** : ** Dans le REA 2022-2023, Clare Chatfield a par erreur été listée parmi les Administrateurs nommés par l’AG sur proposition de l’État, alors qu’elle aurait dû être mentionnée dans les Autres administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 120 -->
@@ -4303,10 +4277,8 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 <!-- p. 133 -->
 <!-- entete-page: 140 -->
 
-### Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2025
-
 <!-- tableau id=p133-t229 pages=133 -->
-Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2025
+- **Titre** : Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2025
 
 | Entreprises Aéroports de Paris (ADP) | Prénom Philippe | Nom Pascal | Fonction PDG | Rémunération décidée en 2025 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2026) 350 000 100 000 450 000 | Rémunération décidée en 2025 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2026) 350 000 100 000 450 000 | Rémunération décidée en 2025 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2026) 350 000 100 000 450 000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4490,9 +4462,8 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 | › |  | – Augmentation de capital d’IN Groupe avec libération totale de 625 M€ (juin) |
 |  |  | – Augmentation de capital de Radio France avec libération totale de 0,29 M€ (juin) |
 
-* À ces montants s’ajoute l’ensemble des frais (frais de centralisation, frais de courtage, frais d’exécution) à hauteur de 4,87 M €.
-
-** Opérations jusqu’au 30 juin 2025.
+- **Note** : * À ces montants s’ajoute l’ensemble des frais (frais de centralisation, frais de courtage, frais d’exécution) à hauteur de 4,87 M €.
+- **Note** : ** Opérations jusqu’au 30 juin 2025.
 <!-- /tableau -->
 
 <!-- p. 139 -->
@@ -4503,10 +4474,8 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 
 ### Annexe 6 Recettes et emplois du CAS PFE
 
-###### Recettes
-
 <!-- tableau id=p140-t243 pages=140 -->
-Recettes
+- **Titre** : Recettes
 
 | Année 2015 | Produits de cessions, par l'État, de titres, parts ou droits de sociétés détenus directement ou indirecte-ment 2 350 | Reversement de dota-tions en capital et de produits de réduction de capital ou de liqui-dation 169 | Remboursement des avances d'actionnaires et créances assimilé 9 | Remboursements de créances liées à d'autres investisse-ments, de l'État de nature patrimoniale 118 | Versement du budget général 804 | TOTAL 3 450 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4528,10 +4497,8 @@ Recettes
 <!-- p. 141 -->
 <!-- entete-page: 148 -->
 
-###### Emplois
-
 <!-- tableau id=p141-t141 pages=141 -->
-Emplois
+- **Titre** : Emplois
 
 | Année 2015 | Augmentations de capital, do-tations en fonds propres, avances d'ac-tionnaire et prêts assimilés 1 272 | Achats ou sous-criptions de titres, parts ou droits de société 1 295 | Autres investisse-ments financiers de nature patri-moniale 4 | Prestations de services : Commis-sions bancaires frais juridiques et frais liés aux opérations 49 | Versements au profit du Méca-nisme européen de stabilité 0 | Désendettement de l’État ou d’éta-blissements publics de l’État 800 | TOTAL 3 420 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4583,10 +4550,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises périmètre de l’APE après les AG 2025
 
-###### (Hors administrateurs salariés et censeurs )
-
 <!-- tableau id=p142-t280 pages=142 -->
-(Hors administrateurs salariés et censeurs )
+- **Titre** : (Hors administrateurs salariés et censeurs )
 
 | Taux de féminisation des administrateurs Global – Portefeuille APE 43 % |
 | --- |
@@ -4595,10 +4560,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises cotées du périmètre de l’APE après les AG 2025 (10 entreprises)
 
-###### (Hors administrateurs représentant les salariés et censeurs)
-
 <!-- tableau id=p142-t405 pages=142 -->
-(Hors administrateurs représentant les salariés et censeurs)
+- **Titre** : (Hors administrateurs représentant les salariés et censeurs)
 
 | Entreprises Représentants de l'État (RE/AE) | Taux de féminisation des admi-nistrateurs 52 % | Nombre d’administrateurs (hors RS) 27 | Nombre de femmes 14 |
 | --- | --- | --- | --- |
@@ -4626,10 +4589,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 202 5 (51 entreprises)
 
-###### (Hors administrateurs salariés et censeurs)
-
 <!-- tableau id=p143-t174 pages=143 -->
-(Hors administrateurs salariés et censeurs)
+- **Titre** : (Hors administrateurs salariés et censeurs)
 
 | Représentants de l’État (RE/AE/PQ) | Taux de fémi-nisation des administrateurs 42 % | Collège parité 333 | Nombre de femmes 140 |
 | --- | --- | --- | --- |

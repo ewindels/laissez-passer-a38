@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1/6 -->
 
 APRÈS ART. 13 N° 123 ASSEMBLÉE NATIONALE
 
@@ -64,14 +63,13 @@ b) Le premier alinéa du II est supprimé ;
 
 <!-- p. 2 -->
 <!-- entete-page: APRÈS ART. 13 N° 123 -->
-<!-- pied-page: 2/6 -->
 
 « Sont exclus du périmètre de cette contribution les laits infantiles premier et deuxième âges, les laits de croissance, les produits de nutrition entérale pour les personnes malades et les boissons à base de soja avec au minimum 2,9 % de protéines issues de la graine de soja.
 
 « II. – Lorsque la boisson mentionnée au I ne contient aucun édulcorant de synthèse, le montant de la contribution est calculé conformément au tableau ci-après :
 
 <!-- tableau id=p002-t210 pages=2 -->
-«
+- **Titre** : «
 
 | Quantité de sucres ajoutés | Montant de la contribution (en euros/ hL) |
 | --- | --- |
@@ -85,7 +83,7 @@ b) Le premier alinéa du II est supprimé ;
 « III. – Lorsque la boisson mentionnée au I contient des édulcorants de synthèses, le montant de la contribution est calculé conformément au tableau ci-après :
 
 <!-- tableau id=p002-t496 pages=2 -->
-«
+- **Titre** : «
 
 | Quantité de sucres ajoutés | Montant de la contribution (en euros/ hL) |
 | --- | --- |
@@ -100,7 +98,6 @@ b) Le premier alinéa du II est supprimé ;
 
 <!-- p. 3 -->
 <!-- entete-page: APRÈS ART. 13 N° 123 -->
-<!-- pied-page: 3/6 -->
 
 « V. – Pour son application à Mayotte, le montant de la contribution mentionnée au I est fixé à 7,31 euros par hectolitre au-dessus de 5 kilogrammes de sucres ajoutés par hectolitre.
 
@@ -124,7 +121,6 @@ II. – Le I entre en vigueur le 1er avril 2018.
 
 <!-- p. 4 -->
 <!-- entete-page: APRÈS ART. 13 N° 123 -->
-<!-- pied-page: 4/6 -->
 
 III. – Les pertes de recettes pour les organismes de sécurité sociale sont compensées à due concurrence par la majoration des droits mentionnés aux articles 575 et 575 A du code général des impôts.
 
@@ -152,7 +148,6 @@ Un seuil de 2,5 grammes, utilisé par l’observatoire de la qualité de l’ali
 
 <!-- p. 5 -->
 <!-- entete-page: APRÈS ART. 13 N° 123 -->
-<!-- pied-page: 5/6 -->
 
 Le seuil de 5 grammes permet ainsi de distinguer les boissons aromatisées (en moyenne 3,6 g/100mL) et des boissons fortement sucrées se situant légèrement au-dessus de ce seuil (thés glacés, boissons pour le sport). C’est également celui qui déclenche la taxation au Royaume-Uni.
 
@@ -176,6 +171,5 @@ Cette mesure témoigne s’il en était besoin, que la réflexion qui soutient c
 
 <!-- p. 6 -->
 <!-- entete-page: APRÈS ART. 13 N° 123 -->
-<!-- pied-page: 6/6 -->
 
 [1] L’OQALI a produit un rapport en 2015 (Etude du secteur des Boissons rafraîchissantes sans alcool – Oqali – Comparaison 2010/2013-Edition 2015) sur lequel s’appuie l’exposé des motifs.

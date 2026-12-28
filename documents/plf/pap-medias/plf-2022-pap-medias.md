@@ -162,10 +162,9 @@ Enfin, le ministère de la Culture continue de développer le soutien à l’ent
 <!-- p. 10 -->
 <!-- entete-page: 10 Médias livre et industries culturelles Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
-### TAXES AFFECTÉES PLAFONNÉES
-
-<!-- tableau id=p010-t150 pages=10 unite="(en millions d'euros)" -->
-TAXES AFFECTÉES PLAFONNÉES
+<!-- tableau id=p010-t150 pages=10 -->
+- **Titre** : TAXES AFFECTÉES PLAFONNÉES
+- **Unité** : (en millions d'euros)
 
 | Programme | Taxe | Plafond 2021 | Plafond 2022 |
 | --- | --- | --- | --- |
@@ -217,7 +216,7 @@ Aboutissement d’une démarche initiée par le président de la République au 
 ### Indicateur 1.1 : Diffusion de la presse (P180)
 
 <!-- tableau id=p012-t215 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -230,7 +229,7 @@ Aboutissement d’une démarche initiée par le président de la République au 
 ### Indicateur 2.1 : Fréquentation des bibliothèques (P334)
 
 <!-- tableau id=p012-t404 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,7 +433,7 @@ Le deuxième indicateur est un indicateur de gestion mesurant la croissance des 
 ### INDICATEUR 1.1 – Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p022-t450 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -478,7 +477,7 @@ Dans l’ensemble, ces résultats sont l’effet de l’ensemble des efforts acc
 ### INDICATEUR 1.2 – Croissance des charges
 
 <!-- tableau id=p023-t556 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -517,7 +516,7 @@ Cet objectif est décliné à travers un indicateur qui vise, d’une part à me
 ### INDICATEUR mission 2.1 – Diffusion de la presse
 
 <!-- tableau id=p024-t498 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -564,7 +563,7 @@ L’indicateur 3.2 mesure la part des aides attribuées chaque année aux titres
 ### INDICATEUR 3.1 – Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p026-t172 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -586,7 +585,7 @@ Le plan de filière et le plan de relance doivent permettre de stimuler l’inci
 ### INDICATEUR 3.2 – Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p026-t591 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,7 +643,7 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 ### INDICATEUR 4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p028-t385 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,10 +669,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p029-t262 pages=29 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -685,10 +682,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 | Total | 21 782 374 | 328 976 989 | 350 759 363 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t430 pages=29 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -705,10 +700,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p030-t263 pages=30 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -720,10 +713,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 | Total | 21 782 374 | 265 576 989 | 287 359 363 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t430 pages=30 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -738,10 +729,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- p. 31 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 31 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p031-t226 pages=31 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -771,10 +760,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p032-t405 pages=32 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p032-t405 pages=32 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -790,10 +778,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 <!-- p. 33 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 33 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p033-t150 pages=33 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p033-t150 pages=33 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -802,10 +789,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 | Total |  | 10 | 8 | 8 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p033-t418 pages=33 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p033-t418 pages=33 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -813,10 +799,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | Total |  | 1 | 1 | 1 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p033-t591 pages=33 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p033-t591 pages=33 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -832,10 +817,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p034-t286 pages=34 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -849,10 +832,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p034-t550 pages=34 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -868,20 +849,16 @@ TRANSFERTS EN CRÉDITS
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p035-t318 pages=35 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 50 743 898 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 318 712 532 | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | 324 912 525 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 48 410 873 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p035-t434 pages=35 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -893,10 +870,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 350 759 363 12 020 858 8 419 824 27 970 191
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p035-t669 pages=35 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,7 +890,7 @@ Dans le cadre du nouveau fonds de soutien à l’émergence et à l’innovation
 Le montant des CP 2022 demandés sur AE antérieures à 2022 (12,35 M€) correspond aux crédits estimés nécessaires en 2022 pour couvrir des engagements antérieurs relatifs aux ex-fonds d’aide à la modernisation de la presse et d’aide aux services de presse en ligne avant 2012, et aux trois ex-sections du FSDP jusqu’en 2013 puis au fonds stratégique unifié à partir de 2014, ainsi que pour couvrir des engagements antérieurs relatifs au fonds de soutien à l’émergence et à l'innovation dans la presse.
 
 <!-- tableau id=p036-t342 pages=36 -->
-Les estimations de CP pour 2023, 2024 et au-delà de 2024 sur les engagements non couverts au 31  décembre 2021 se ventilent de la façon suivante :
+- **Titre** : Les estimations de CP pour 2023, 2024 et au-delà de 2024 sur les engagements non couverts au 31  décembre 2021 se ventilent de la façon suivante :
 
 | En M€ | Estimation des CP 2023 sur engagements non couverts au 31/12/2021 | Estimation des CP 2024 sur engagements non couverts au 31/12/2021 | Estimation du montant maximal de CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2021 |
 | --- | --- | --- | --- |
@@ -935,10 +910,8 @@ La différence importante observée entre les « Engagements sur années antér
 
 ### ACTION 38,5 %
 
-### 01 – Relations financières avec l'AFP
-
 <!-- tableau id=p037-t242 pages=37 -->
-01 – Relations financières avec l'AFP
+- **Titre** : 01 – Relations financières avec l'AFP
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -956,10 +929,8 @@ Le financement total des MIG de l’AFP (incluant les montants votés en LFI et 
 
 Le versement au titre de la convention d’abonnement reste stable (21,7 M€).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t645 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -977,10 +948,8 @@ La compensation des MIG relève de la catégorie 62 (transferts aux entreprises
 
 ### ACTION 51,1 %
 
-### 02 – Aides à la presse
-
 <!-- tableau id=p038-t175 pages=38 -->
-02 – Aides à la presse
+- **Titre** : 02 – Aides à la presse
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -996,10 +965,8 @@ Les « aides au pluralisme » comprennent l’aide aux quotidiens et aux publi
 
 Les « aides à la modernisation » regroupent les dispositifs destinés à favoriser la modernisation du secteur pour répondre à ses faiblesses structurelles, à savoir l’importance des coûts de fabrication, les contraintes propres au circuit de distribution et le sous-investissement dans la modernisation industrielle ou numérique. Ces dispositifs sont  : l’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, l’aide à la modernisation de la distribution de la presse quotidienne nationale, l’aide à la modernisation des diffuseurs de presse, le fonds stratégique pour le développement de la presse (FSDP) et depuis 2016 le fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t606 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1109,7 +1076,7 @@ En complément de l’aide au portage, le souhait de renforcer le soutien au dé
 Les bénéficiaires sont les VCP ou porteurs de presse effectuant sur la voie publique ou par portage à domicile la vente de publications quotidiennes et assimilées, au sens de l’article 39 bis A du code général des impôts, ainsi que d’hebdomadaires d’information politique et générale (depuis 2014). L’exonération est applicable aux employeurs pour les porteurs de presse payante et pour les porteurs de presse gratuite, au titre de leur rémunération effective relative à l’activité de portage de presse. Il s’agit ainsi d’une dépense de « guichet », versée automatiquement aux acteurs remplissant les conditions. L’organisme gestionnaire en est l’Agence centrale des organismes de sécurité sociale (ACOSS).
 
 <!-- tableau id=p041-t694 pages=41 -->
-Le montant nécessaire pour compenser cette exonération est estimé pour 2022 par l’ACOSS à 12  887 903 € (v. ci-dessous) :
+- **Titre** : Le montant nécessaire pour compenser cette exonération est estimé pour 2022 par l’ACOSS à 12  887 903 € (v. ci-dessous) :
 
 |  | Estimation des effectifs | Estimation du nombre moyen d’exemplaires portés mensuellement par porteurs | Montant mensuel de l’exonération | Prévision montant de l’exonération 2022 |
 | --- | --- | --- | --- | --- |
@@ -1146,7 +1113,7 @@ L’aide attribuée au titre de la 2e section bénéficie à des quotidiens qui
 L’aide attribuée au titre de la 3e section bénéficie à des quotidiens qui ont bénéficié d’une aide au titre de la première section pendant au moins trois années, mais ne peuvent plus en bénéficier du fait de leur prix ou de leurs recettes publicitaires et dont les recettes de publicité représentent moins de 35 % des recettes totales de l’entreprise.
 
 <!-- tableau id=p042-t632 pages=42 -->
-Le montant total de crédits alloués en 2022 aux trois sections du fonds relatif aux quotidiens est inscrit en reconduction par rapport à la LFI 2021 soit 9,16 M€.
+- **Titre** : Le montant total de crédits alloués en 2022 aux trois sections du fonds relatif aux quotidiens est inscrit en reconduction par rapport à la LFI 2021 soit 9,16 M€.
 
 |  | Nombre de bénéficiaires 2020 | Aide versée en 2020 | Montant moyen de l’aide en 2020 |
 | --- | --- | --- | --- |
@@ -1177,7 +1144,7 @@ L’aide attribuée au titre de la 1ère section du fonds bénéficie aux publi
 L’aide attribuée au titre de la 2e section bénéficie à des publications qui ont perçu une aide au titre de la première section pendant au moins trois années, mais ne peuvent plus en bénéficier du fait de leurs recettes publicitaires et dont les recettes de publicité représentent moins de 35 % des recettes totales de l’entreprise.
 
 <!-- tableau id=p043-t319 pages=43 -->
-Le montant de crédits alloués en totalité en 2022 aux deux sections du fonds relatif aux publications hors quotidiens est inscrit en reconduction par rapport aux crédits 2021 à 4 M€.
+- **Titre** : Le montant de crédits alloués en totalité en 2022 aux deux sections du fonds relatif aux publications hors quotidiens est inscrit en reconduction par rapport aux crédits 2021 à 4 M€.
 
 |  | Nombre de bénéficiaires en 2020 | Aide versée en 2020 | Montant moyen de l’aide en 2020 |
 | --- | --- | --- | --- |
@@ -1201,7 +1168,7 @@ L’aide attribuée au titre de la 2e section bénéficie à des quotidiens loc
 Le total des crédits pour financer l’aide aux QFRPA est fixé à 1,40 M€ en 2022, comme les années précédentes.
 
 <!-- tableau id=p043-t699 pages=43 -->
-Le nombre de titres bénéficiaires s’est établi à 13 en 2020, comme en 2019. Le montant moyen de l’aide est de 107 692 €, comme en 2019.
+- **Titre** : Le nombre de titres bénéficiaires s’est établi à 13 en 2020, comme en 2019. Le montant moyen de l’aide est de 107 692 €, comme en 2019.
 
 |  | Nombre de bénéficiaires en 2020 | Aide versée en 2020 | Montant moyen de l’aide en 2020 |
 | --- | --- | --- | --- |
@@ -1347,10 +1314,8 @@ En 2021, un quatrième dispositif a été créé dans le cadre du plan de relanc
 
 ### ACTION 0,5 %
 
-### 05 – Soutien aux médias de proximité
-
 <!-- tableau id=p048-t164 pages=48 -->
-05 – Soutien aux médias de proximité
+- **Titre** : 05 – Soutien aux médias de proximité
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1366,10 +1331,8 @@ Compte tenu du succès rencontré par l’appel à projets « médias de proxim
 
 En 2021, 247 demandes ont été instruites et 152 ont obtenu une subvention, soit un taux de sélection supérieur à 60  % (soit une proportion identique à 2020, avec 224 dossiers reçus et 141 subventions accordées). La dotation du fonds pour 2022 reste stable par rapport à 2021 (suite à une augmentation de 0,25 M€ par rapport à 2020).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t557 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1385,10 +1348,8 @@ Les dossiers de candidature des structures aidées au titre du fonds de soutien 
 
 ### ACTION 9,4 %
 
-### 06 – Soutien à l'expression radiophonique locale
-
 <!-- tableau id=p049-t164 pages=49 -->
-06 – Soutien à l'expression radiophonique locale
+- **Titre** : 06 – Soutien à l'expression radiophonique locale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1411,10 +1372,8 @@ Depuis le 28 février 2007, l’aide publique aux radios locales associatives es
 <!-- p. 50 -->
 <!-- entete-page: 50 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t150 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1456,10 +1415,8 @@ Pour 2022, le montant des crédits alloués à l’action « Soutien à l’exp
 
 ### ACTION 0,5 %
 
-### 07 – Compagnie internationale de radio et télévision (CIRT)
-
 <!-- tableau id=p051-t274 pages=51 -->
-07 – Compagnie internationale de radio et télévision (CIRT)
+- **Titre** : 07 – Compagnie internationale de radio et télévision (CIRT)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1469,10 +1426,8 @@ Pour 2022, le montant des crédits alloués à l’action « Soutien à l’exp
 
 Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Internationale) est détenue à 86,3  % par les partenaires marocains (à 43,15 % par la Banque marocaine du commerce extérieur et à 43,15 % par la société financière de gestion et de placement) et à 13,7 % par la France, par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT). Cette radio bilingue diffuse au Maghreb des programmes d’information et de divertissement francophones et arabophones. En 2020, RMI est la deuxième station d’information généraliste au Maroc en audience cumulée.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p051-t487 pages=51 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1598,7 +1553,7 @@ Cet objectif peut se mesurer à travers deux indicateurs :
 ### INDICATEUR mission 1.1 – Fréquentation des bibliothèques
 
 <!-- tableau id=p057-t460 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1641,7 +1596,7 @@ Du fait de la crise sanitaire et de la reprise d’activité très progressive d
 ### INDICATEUR 1.2 – Amélioration de l'accès au document écrit
 
 <!-- tableau id=p058-t744 pages=58 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1685,7 +1640,7 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 ### INDICATEUR 2.1 – Renouvellement de la création éditoriale
 
 <!-- tableau id=p060-t177 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1710,7 +1665,7 @@ Sources des données :
 ### INDICATEUR 2.2 – Part de marché des librairies indépendantes
 
 <!-- tableau id=p060-t721 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,10 +1700,8 @@ La combinaison de ces actions suggère que la part de marché des librairies ind
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p062-t262 pages=62 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1757,10 +1710,8 @@ La combinaison de ces actions suggère que la part de marché des librairies ind
 | Total | 263 682 995 | 0 | 20 109 375 | 63 665 595 | 347 457 965 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t392 pages=62 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1774,10 +1725,8 @@ La combinaison de ces actions suggère que la part de marché des librairies ind
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p063-t263 pages=63 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,10 +1735,8 @@ La combinaison de ces actions suggère que la part de marché des librairies ind
 | Total | 246 322 947 | 0 | 31 270 084 | 58 135 595 | 335 728 626 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t393 pages=63 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1801,10 +1748,8 @@ La combinaison de ces actions suggère que la part de marché des librairies ind
 <!-- p. 64 -->
 <!-- entete-page: 64 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p064-t226 pages=64 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1839,10 +1784,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p065-t425 pages=65-66 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p065-t425 pages=65-66 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1865,10 +1809,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p067-t286 pages=67 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1879,10 +1821,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p067-t493 pages=67 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1894,10 +1834,8 @@ TRANSFERTS EN CRÉDITS
 | Transfert des crédits de la Hadopi | ► 308 |  |  |  | -8 301 469 | -8 301 469 | -8 301 469 | -8 301 469 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p067-t670 pages=67 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1920,20 +1858,16 @@ Le plafond d’emploi du programme bénéficie, pour 2022, d’une mesure de pé
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p069-t318 pages=69 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 19 502 003 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 344 816 949 | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | 333 421 866 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 33 547 608 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p069-t434 pages=69 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1945,10 +1879,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 324 433 311 17 810 000 18 120 000 20 642 262
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p069-t669 pages=69 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1969,7 +1901,7 @@ L’évaluation des engagements non couverts par des paiements au 31/12/2021, so
 Ce montant sera couvert en CP 2022 à hauteur de 7,6 M€, en CP 2023 à hauteur de 6 M€, en CP 2024 à hauteur de 10 M€ et en CP au-delà de 2024 à hauteur de 10 M€. Les CP 2022 demandés sur AE nouvelles s’établissent ainsi à 316,9 M€ sur un montant total de CP de 324,4 M€.
 
 <!-- tableau id=p070-t307 pages=70 -->
-L’estimation des CP pour 2023, 2024 et au-delà de 2024 sur AE nouvelles en 2022 se décompose comme suit :
+- **Titre** : L’estimation des CP pour 2023, 2024 et au-delà de 2024 sur AE nouvelles en 2022 se décompose comme suit :
 
 | En € | Estimation des CP 2023 sur engagements non couverts au 31/12/2022 | Estimation des CP 2024 sur engagements non couverts au 31/12/2022 | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2022 |
 | --- | --- | --- | --- |
@@ -1986,10 +1918,8 @@ L’estimation des CP pour 2023, 2024 et au-delà de 2024 sur AE nouvelles en 20
 
 ### ACTION 92,0 %
 
-### 01 – Livre et lecture
-
 <!-- tableau id=p071-t242 pages=71 -->
-01 – Livre et lecture
+- **Titre** : 01 – Livre et lecture
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2079,10 +2009,8 @@ Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et de
 
 - au droit de prêt en bibliothèque (9,9 M€). Le droit de prêt en bibliothèque constitue l’un des principaux dispositifs de l’action en faveur de l’économie du livre. La loi du 18 juin 2003 relative à la rémunération au titre du prêt en bibliothèque et renforçant la protection sociale des auteurs a mis en place une rémunération des auteurs et des éditeurs pour le prêt de leurs livres en bibliothèque. Cette rémunération est financée par l’État, sur la base d’un forfait par lecteur inscrit, et par les bibliothèques de prêt, sous la forme d’un versement de 6 % du prix des livres achetés par ces dernières. Ce dispositif permet également le financement d’un régime de retraite complémentaire au profit des écrivains et traducteurs, ainsi qu’aux illustrateurs de livres depuis le 1er janvier 2010 (art. 45 de la loi du 12 mai 2009). Ces dépenses, précédemment inscrites en dépenses d’intervention, sont exécutées depuis 2017 en dépenses de fonctionnement.
 
-### Subventions pour charges de service public et dotations en fonds propres (290,2 M€ en AE et 267,2 M€ en CP)
-
 <!-- tableau id=p074-t731 pages=74-75 -->
-Subventions pour charges de service public et dotations en fonds propres (290,2 M€ en AE et 267,2 M€ en CP)
+- **Titre** : Subventions pour charges de service public et dotations en fonds propres (290,2 M€ en AE et 267,2 M€ en CP)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2125,7 +2053,7 @@ Le projet de rénovation, dont le coût total actualisé est estimé à 247,6 M
 <!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p076-t140 pages=76 -->
-S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération est le suivant :
+- **Titre** : S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération est le suivant :
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -2142,7 +2070,7 @@ S’agissant des interventions dans le domaine du livre et de la lecture, depuis
 Les crédits d’intervention restant inscrits au programme 334, prévus à hauteur de 19,2 M€ en AE=CP au total pour 2022, contribuent à la mise en œuvre de la sous-action 3 « Développement de la lecture et des collections » d’une part et de la sous-action 4 « Édition, librairie et professions du livre » d’autre part.
 
 <!-- tableau id=p076-t422 pages=76 -->
-Des crédits centraux (11,9 M€) et déconcentrés (7,3 M€) contribuent à la mise en œuvre de cette politique.
+- **Titre** : Des crédits centraux (11,9 M€) et déconcentrés (7,3 M€) contribuent à la mise en œuvre de cette politique.
 
 | Synthèse des dépenses d’intervention de l’action 01 “ Livre et lecture ” | AE | CP |
 | --- | --- | --- |
@@ -2230,10 +2158,8 @@ Ces crédits ont principalement vocation à :
 <!-- p. 79 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 79 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p079-t160 pages=79 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2253,10 +2179,8 @@ Ces crédits ont principalement vocation à :
 
 ### ACTION 8,0 %
 
-### 02 – Industries culturelles
-
 <!-- tableau id=p079-t428 pages=79 -->
-02 – Industries culturelles
+- **Titre** : 02 – Industries culturelles
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2322,10 +2246,8 @@ L’établissement a achevé sa structuration en 2021, en accueillant les person
 
 Par ailleurs, la dotation du CNM est complétée des crédits, à hauteur de 8  280 €, afin de financer la protection sociale complémentaire des établissements publics.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p081-t683 pages=81 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2342,10 +2264,8 @@ Par ailleurs, la dotation du CNM est complétée des crédits, à hauteur de 8 �
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p082-t212 pages=82 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2370,10 +2290,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p082-t580 pages=82 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2391,10 +2309,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 83 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 83 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p083-t165 pages=83 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2432,10 +2348,9 @@ Le mandat actuel de la présidente de l’établissement, Laurence Engel, a ét�
 
 En 2022, la BnF poursuivra l’achèvement du chantier de rénovation du quadrilatère Richelieu, entré depuis 2017 dans la phase 2 de ses travaux. Cet achèvement prévoit notamment la conduite d’un important transfert des collections et des services en vue de la réouverture complète du site au public. Par ailleurs, en lien avec la saturation de ses espaces de conservation et dans le cadre de son schéma directeur immobilier, la BnF devra retenir le site d’implantation du futur pôle regroupant un conservatoire national de la presse et un centre de conservation pour ses collections, à l’issue de la procédure d’appel à manifestation d’intérêt lancé le 29 juin 2020. La BnF poursuivra ses démarches de transformation numérique de ses processus (développement du dépôt légal numérique des collections audiovisuelles et cinématographiques mutualisé avec le CNC, dématérialisation intégrale des services d’inscription...) et de gestion prévisionnelle de ses ressources (redéploiement des effectifs nécessaires au fonctionnement de Richelieu à sa réouverture, pilotage exigeant des dépenses).
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p084-t685 pages=84 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p084-t685 pages=84 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2457,7 +2372,9 @@ Par ailleurs, s’agissant du financement du futur centre de stockage, la BnF a 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p085-t380 pages=85 unite="(en ETPT)" -->
+<!-- tableau id=p085-t380 pages=85 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 212 | 2 212 |
@@ -2497,10 +2414,9 @@ En 2022, la Bpi maintiendra son investissement dans l’éducation artistique et
 
 Concernant la programmation culturelle, la Bpi organisera, du 24 au 28 février 2022, la troisième édition de son festival de littérature contemporaine Effractions et, du 11 au 20 mars 2022, la 44 e édition du Cinéma du réel, festival international du film documentaire. La programmation du Cinéma du documentaire se poursuivra en 2022, offrant au public 350 séances de films, de débats et de rencontres ouverts à tous.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p086-t493 pages=86 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p086-t493 pages=86 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2522,7 +2438,9 @@ L’investissement courant (0,38 M€) demeure stable par rapport à 2021. Le 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p087-t190 pages=87 unite="(en ETPT)" -->
+<!-- tableau id=p087-t190 pages=87 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 68 | 67 |
@@ -2596,10 +2514,9 @@ Afin de poursuivre cette politique de soutien à la filière musicale dans son e
 <!-- p. 89 -->
 <!-- entete-page: PLF 2022 Livre et industries culturelles OPÉRATEURS Programme n° 334 89 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p089-t150 pages=89 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p089-t150 pages=89 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2616,7 +2533,9 @@ Pour les tableaux du budget initial 2021, l'écart du niveau de SCSP avec le tab
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p089-t515 pages=89 unite="(en ETPT)" -->
+<!-- tableau id=p089-t515 pages=89 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 116 | 111 |
@@ -2656,10 +2575,9 @@ Enfin, à la suite d’une évaluation des contrats de filière en région auque
 
 Dans le prolongement des crédits déjà délégués en 2021, le CNL bénéficiera de nouveau pour 2022 d’une enveloppe de 5 M€ pour financer les acquisitions de livres imprimés en bibliothèques. Les reliquats éventuels constatés à fin 2021, pourront être également mobilisés par le CNL.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p090-t667 pages=90 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p090-t667 pages=90 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2679,7 +2597,9 @@ La dotation en fonds propres est reconduite à l’identique des années précé
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p091-t302 pages=91 unite="(en ETPT)" -->
+<!-- tableau id=p091-t302 pages=91 -->
+- **Unité** : (en ETPT)
+
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | LFI 2021 (1) › 49 49 | PLF 2022 › 65 65 |
 | --- | --- | --- |
 | Autres emplois en fonction dans l’opérateur : | 16 |  |
@@ -2736,10 +2656,9 @@ L’adoption du décret relatif aux services de médias audiovisuels à la deman
 
 - enfin, il est urgent de reconquérir les jeunes qui délaissent les films et œuvres français et européens au profit des blockbusters américains ou aux contenus proposés par les plateformes étrangères, en adaptant le modèle français et sa régulation, y compris la chronologie des médias, aux nouvelles habitudes de consommation du public, en ouvrant davantage les soutiens du CNC aux créations innovantes et aux nouvelles générations de talents, et enfin en renforçant les vocations et les talents par un développement de la formation.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p093-t314 pages=93 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p093-t314 pages=93 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2754,7 +2673,9 @@ Pour l'année 2021, les dotations exceptionnelles de l'État au CNC dans le cadr
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p093-t567 pages=93 unite="(en ETPT)" -->
+<!-- tableau id=p093-t567 pages=93 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 465 | 460 |
@@ -2774,10 +2695,9 @@ En PLF 2022, le CNC intégrera dans ses effectifs le personnel (7 salariés) de 
 
 ### CINÉMATHÈQUE FRANÇAISE
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p094-t215 pages=94 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p094-t215 pages=94 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2792,7 +2712,9 @@ La Cinémathèque française ne perçoit pas de subvention pour charges de servi
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p094-t467 pages=94 unite="(en ETPT)" -->
+<!-- tableau id=p094-t467 pages=94 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 213 | 213 |

@@ -139,10 +139,8 @@ Sont analysés les évolutions entre les exécutions 2024 et 2025 (1) et les éc
 
 Les recettes fiscales nettes de l’État s’établissent à 356,4 Md€2 en 2025, en progression de 30,7 Md€ (+ 9,4 %). Entre 2024 et 2025, les recettes fiscales brutes ont augmenté de 26,0 Md€ (+ 5,6 %) tandis que les remboursements et dégrèvements diminuaient de 4,7 Md€ (- 3,3 %).
 
-###### Tableau n° 1 : évolution des recettes fiscales de l’État entre 2024 et 2025 (en Md€)
-
 <!-- tableau id=p011-t443 pages=11-12 -->
-Tableau n° 1 :  évolution des recettes fiscales de l’État entre 2024 et 2025 (en Md€)
+- **Titre** : Tableau n° 1 :  évolution des recettes fiscales de l’État entre 2024 et 2025 (en Md€)
 
 | En Md€, sauf indication contraire | Exécution 2024 | Exécution 2025 | Écart 2025-2024 | Écart 2025-2024 (en %) |
 | --- | --- | --- | --- | --- |
@@ -240,10 +238,8 @@ finances. Ces cas présentent la même fragilité juridique que la non-applicati
 
 Les recettes nettes d’impôt sur le revenu représentent 94,9 Md€ en 2025, en hausse de 7,0 Md€. Entre 2024 et 2025, les recettes brutes d’impôt sur le revenu ont augmenté de 5,1 Md€ et les remboursements et dégrèvements sur l’impôt ont baissé de 1,9 Md€.
 
-###### Tableau n° 2 : évolution des recettes fiscales d’impôt sur le revenu entre 2024 et 2025
-
 <!-- tableau id=p014-t357 pages=14 -->
-Tableau n° 2 : évolution des recettes fiscales d’impôt sur le revenu entre 2024 et 2025
+- **Titre** : Tableau n° 2 : évolution des recettes fiscales d’impôt sur le revenu entre 2024 et 2025
 
 | En Md€, sauf indication contraire | Exécution 2024 | Exécution 2025 | Écart 2025-2024 | Écart 2025-2024 (en %) |
 | --- | --- | --- | --- | --- |
@@ -256,19 +252,17 @@ Tableau n° 2 : évolution des recettes fiscales d’impôt sur le revenu entre 
 | Dont dégrèvements et restitutions de sommes indûment perçues | 3,7 | 3,3 | - 0,4 | - 11,2 |
 | Dont R&D liés au prélèvement à la source | 0,1 | 0,1 | 0 | - 26,4 |
 | Impôt sur le revenu net (a-b) | 88,0 | 94,9 | \+ 7,0 | \+ 7,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 La progression des recettes brutes entre 2024 et 2025 se décompose comme suit :
 
 <!-- p. 15 -->
 <!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 15 -->
 
-###### Tableau n° 3 : évolution entre 2024 et 2025 des recettes brutes d’impôt sur le revenu
-
 <!-- tableau id=p015-t136 pages=15 -->
-Tableau n° 3 :   évolution entre 2024 et 2025 des recettes brutes d’impôt sur le revenu
+- **Titre** : Tableau n° 3 :   évolution entre 2024 et 2025 des recettes brutes d’impôt sur le revenu
 
 | En Md€ | 2024 | 2025 |
 | --- | --- | --- |
@@ -280,9 +274,9 @@ Tableau n° 3 :   évolution entre 2024 et 2025 des recettes brutes d’impôt s
 | Exercice précédent | 1,4 | 1,6 |
 | Exercices antérieurs | 2,2 | 1,9 |
 | Total des recettes brutes | 114,5 | 119,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 Les recettes de retenue à la source (RAS) ont augmenté de 2,6 % en 2025. Les recettes d’acomptes ont augmenté faiblement de 0,6 % entre 2024 et 2025. Les recettes d’impôt sur les plus-values immobilières de 2025 sont stables par rapport à 2024 malgré une reprise du marché immobilier, qui se traduit par une augmentation de 12,5 % du nombre de transactions dans l’ancien et une stabilisation des prix (+ 0,4 % en variation annuelle à la fin du quatrième trimestre 2025). Les recettes du prélèvement forfaitaire unique ont augmenté de 5 % entre 2024 et 2025 en raison du dynamisme des intérêts versés, en hausse de 15 %, partiellement compensé par des dividendes en repli (- 2 % par rapport à 2024).
 
@@ -316,10 +310,8 @@ La hausse de 2,5 Md€ de l’impôt sur les sociétés net (59,9 Md€ en 2025)
 
 La baisse des remboursements et dégrèvements est notamment due au recul des remboursements et restitutions liés à la mécanique de l’impôt. La moindre dispersion des bénéfices fiscaux 2024 a conduit à des remboursements inférieurs à ceux restitués au titre de l’exercice 2023.
 
-###### Tableau n° 4 : évolution des recettes fiscales d’impôt sur les sociétés entre 2024 et 2025
-
 <!-- tableau id=p017-t203 pages=17 -->
-Tableau n° 4 : évolution des recettes fiscales d’impôt sur les sociétés entre 2024 et 2025
+- **Titre** : Tableau n° 4 : évolution des recettes fiscales d’impôt sur les sociétés entre 2024 et 2025
 
 | En Md€, sauf indication contraire | Exécution 2024 | Exécution 2025 | Écart 2025-2024 | Écart 2025-2024 (en %) |
 | --- | --- | --- | --- | --- |
@@ -329,9 +321,9 @@ Tableau n° 4 : évolution des recettes fiscales d’impôt sur les sociétés e
 | Dont R&D liés à des politiques publiques | 6,6 | 6,2 | - 0,4 | - 6,0 |
 | Dont dégrèvements et restitutions de sommes indûment perçues | 1,2 | 1,3 | \+ 0,1 | \+ 8,7 |
 | Impôt sur les sociétés net (a-b) | 57,4 | 59,9 | \+ 2,5 | \+ 4,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 L’administration fiscale est donc invitée à engager des travaux d’analyse des causes de la dispersion des bénéfices taxables. Cette recommandation est intégrée dans la recommandation n° 5 infra qui porte spécifiquement sur l’impôt sur les sociétés.
 
@@ -346,10 +338,8 @@ Les recettes nettes totales de TVA (211,7 Md€ en 2025) résultent de la diffé
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 5 : évolution de l’ensemble des recettes de TVA entre 2024 et 2025
-
 <!-- tableau id=p018-t189 pages=18 -->
-Tableau n° 5 : évolution de l’ensemble des recettes de TVA entre 2024 et 2025
+- **Titre** : Tableau n° 5 : évolution de l’ensemble des recettes de TVA entre 2024 et 2025
 
 | En Md€, sauf indication contraire | Exécution 2024 | Exécution 2025 | Écart 2025 2024 | Écart 2025 2024 (en %) |
 | --- | --- | --- | --- | --- |
@@ -360,9 +350,9 @@ Tableau n° 5 : évolution de l’ensemble des recettes de TVA entre 2024 et 202
 | › Affectation aux collectivités territoriales (e) | 52,1 | 52,811 | \+ 0,7 | \+ 1,3 |
 | › Compensation audiovisuel public (f) | 4,0 | 4,0 | 0,0 | - 0,4 |
 | TVA nette État budget général (c-d-e-f) | 96,8 | 98,1 | \+ 1,3 | \+ 1,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 Ces évolutions ont modifié la ventilation des recettes nettes totales de TVA au cours de la période récente (cf. graphique infra), au détriment de l’État, qui n’en perçoit désormais plus que 46 %. Cette part (98,1 Md€) est cependant en légère progression en 2025 en raison de la légère baisse de la fraction affectée à la sécurité sociale et de la stabilisation de celle affectée aux collectivités territoriales et à l’audiovisuel public.
 
@@ -407,19 +397,17 @@ Source : Cour des comptes, d’après direction du budget et direction général
 
 L’État supporte l’intégralité des remboursements et dégrèvements au titre de la TVA, qui sont en repli de 1,4 Md€ en 2025.
 
-###### Tableau n° 6 : évolution des remboursements et dégrèvements de TVA entre 2024 et 2025
-
 <!-- tableau id=p019-t433 pages=19 -->
-Tableau n° 6 : évolution des remboursements et dégrèvements de TVA entre 2024 et 2025
+- **Titre** : Tableau n° 6 : évolution des remboursements et dégrèvements de TVA entre 2024 et 2025
 
 | En Md€, sauf indication contraire | Exécution 2024 | Exécution 2025 | Écart 2025 2024 | Écart 2025 2024 (en %) |
 | --- | --- | --- | --- | --- |
 | Remboursements et dégrèvements de TVA | 78,5 | 77,2 | - 1,4 | - 1,7 |
 | Dont remboursements et restitutions liés à la mécanique de l’impôt (200-11-02) | 75,2 | 74,0 | - 1,2 | - 1,6 |
 | Dont dégrèvements et restitutions de sommes indûment perçues (200-13-04) | 3,3 | 3,1 | - 0,1 | - 4,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 Le repli des remboursements et restitutions liés à la mécanique de l’impôt en 2025 (-1,2 Md€) résulte d’une baisse des montants demandés en remboursement par les contribuables, estimée à ce stade à -2,3 Md€, partiellement compensée par une hausse du rythme de traitement des demandes par les services de la DGFiP, à hauteur de 1,1 Md€ environ. Ce tassement des remboursements et dégrèvements de crédits de TVA pourrait refléter un retour à une situation plus normale, après une phase marquée par des niveaux inhabituellement élevés. Le rebond de l’activité à la sortie de la crise sanitaire en 2021, puis l’épisode de forte inflation en 2022, ont entraîné une accumulation de crédits de TVA12. Ce stock important de crédits de
 
@@ -443,26 +431,22 @@ La hausse des recettes de TVA est, de plus, restée inférieure à celle des emp
 <!-- p. 21 -->
 <!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 21 -->
 
-###### Tableau n° 7 : décomposition de l’évolution des recettes nettes de TVA de l’État entre 2024 et 2025
-
 <!-- tableau id=p021-t189 pages=21 -->
-Tableau n° 7 : décomposition de l’évolution des recettes nettes de TVA de l’État entre 2024 et 2025
+- **Titre** : Tableau n° 7 : décomposition de l’évolution des recettes nettes de TVA de l’État entre 2024 et 2025
 
 | En Md€ | Exécution 2024 | Évolution spontanée | Mesures nouvelles, de périmètre et de transfert | Exécution 2025 |
 | --- | --- | --- | --- | --- |
 | TVA nette État (comptabilité budgétaire) | 96,8 | 0,4 | 0,9 | 98,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 ### IV - Une légère hausse du rendement de l’accise nette sur les carburants pour l’État, décorrélée de la baisse de la consommation de carburants
 
 Les recettes nettes retirées de la fraction de l’accise perçue en métropole sur les produits énergétiques, hors gaz naturel et charbons (ex-TICPE, plus couramment dénommée « accise sur les carburants ») s’élèvent à 16,3 Md€ en 2025, en hausse de 0,3 Md€ à périmètre courant18.
 
-###### Tableau n° 8 : évolution des recettes de l’accise sur les carburants entre 2024 et 2025 (part revenant à l’État)
-
 <!-- tableau id=p021-t466 pages=21 -->
-Tableau n° 8 : évolution des recettes de l’accise sur les carburants entre 2024 et 2025 (part revenant à l’État)
+- **Titre** : Tableau n° 8 : évolution des recettes de l’accise sur les carburants entre 2024 et 2025 (part revenant à l’État)
 
 | En Md€, sauf indication contraire | Exécution | Exécution | Écart | Écart 2025 |
 | --- | --- | --- | --- | --- |
@@ -470,9 +454,9 @@ Tableau n° 8 : évolution des recettes de l’accise sur les carburants entre 2
 | Accise brute sur les carburants (a) | 18,0 | 18,0 | \+ 0 | - 0,1 |
 | Remboursements et dégrèvements sur l’accise sur les carburants (b) | 2 | 1,7 | - 0,3 | - 16,5 |
 | Accise nette sur les carburants (a-b) | 16,0 | 16,3 | \+ 0,3 | \+ 1,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 La hausse de cette fraction d’accise n’est pas liée à une progression de la consommation de carburants. Au contraire, son rendement spontané diminue de 0,3 Md€ entre 2024 et 2025, en cohérence avec un recul des livraisons de produits pétroliers de 1 % en 2025 par rapport à 202419. Ce repli de l’évolution spontanée de l’accise n’est pas nouveau, les recettes de l’accise nette sur les carburants ayant diminué de 2 Md€ depuis 2021 (soit une baisse de 12 % en cinq ans), parallèlement au repli de la consommation20.
 
@@ -481,10 +465,8 @@ La hausse de cette fraction d’accise n’est pas liée à une progression de l
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 9 : évolution de la consommation de carburants et de l’ensemble des recettes de l’accise sur les carburants entre 2024 et 2025
-
 <!-- tableau id=p022-t189 pages=22 -->
-Tableau n° 9 : évolution de la consommation de carburants et de l’ensemble des recettes de l’accise sur les carburants entre 2024 et 2025
+- **Titre** : Tableau n° 9 : évolution de la consommation de carburants et de l’ensemble des recettes de l’accise sur les carburants entre 2024 et 2025
 
 | En Md€, sauf indication contraire | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -498,9 +480,9 @@ Tableau n° 9 : évolution de la consommation de carburants et de l’ensemble d
 | Accise brute État sur les carburants (a) | 20,2 | 20,1 | 18,7 | 18,0 | 18,0 |
 | Remboursements et dégrèvements (b) | 1,9 | 2,2 | 1,9 | 2,0 | 1,7 |
 | Accise nette État sur les carburants (a-b) | 18,3 | 18,0 | 16,8 | 16,0 | 16,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les chiffrages du tome I du Voies et moyens annexés aux PLF 2023, 2024, 2025 et 2026 et, pour la consommation totale de produits pétroliers raffinés, le bilan énergétique de la France établi par le service des données et études statistiques (SDES), rattaché notamment au ministère en charge de l’énergie. Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis. Les données de consommation sont corrigées des variations climatiques et excluent les biocarburants, les soutes maritimes et les soutes aériennes internationales. Pour les années 2024 et 2025, les montants suivis d’un astérisque sont prévisionnels, le reste est en exécuté. Le sigle n.d. signifie « non disponible ».
+- **Source** : Cour des comptes, d’après les chiffrages du tome I du Voies et moyens annexés aux PLF 2023, 2024, 2025 et 2026 et, pour la consommation totale de produits pétroliers raffinés, le bilan énergétique de la France établi par le service des données et études statistiques (SDES), rattaché notamment au ministère en charge de l’énergie. Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis. Les données de consommation sont corrigées des variations climatiques et excluent les biocarburants, les soutes maritimes et les soutes aériennes internationales. Pour les années 2024 et 2025, les montants suivis d’un astérisque sont prévisionnels, le reste est en exécuté. Le sigle n.d. signifie « non disponible ».
+<!-- /tableau -->
 
 D’autres facteurs expliquent cette évolution à la hausse en 2025. D’une part, les transferts de l’accise sur les carburants vers l’Agence de financement des infrastructures de transport de France (AFITF) ont baissé de 0,4 Md€, ce qui explique la stabilisation des recettes brutes revenant à l’État, alors que les recettes brutes totales (avant transferts) ont diminué. D’autre part, le montant des remboursements et dégrèvements sur l’accise sur les carburants recule de 0,3 Md€ entre 2024 et 2025. Cette évolution s’explique notamment par la possibilité ouverte depuis 2025 aux personnes consommant du gazole non routier en vue de réaliser de travaux agricoles ou forestiers de s’approvisionner au tarif d’accise net de remboursement auprès d’un fournisseur ou d’un distributeur autorisé. Enfin, le tarif normal de l’accise sur les carburants a été révisé à compter du 1er août 202523 pour y intégrer la majeure partie des anciennes majorations régionales.
 
@@ -515,19 +497,17 @@ La hausse de 0,3 Md€ de l’accise en 2025 est ainsi exclusivement liée à de
 
 Les recettes fiscales nettes autres que l’impôt sur le revenu, l’impôt sur les sociétés, la TVA et l’accise sur les carburants (« autres recettes fiscales nettes ») atteignent 87,2 Md€ en 2025, en augmentation de 29,1 %, soit une hausse de 19,6 Md€. Elles expliquent ainsi près des deux tiers de la hausse de 30,7 Md€ de l’ensemble des recettes nettes entre 2024 et 2025.
 
-###### Tableau n° 10 : évolution des autres recettes fiscales entre 2024 et 2025
-
 <!-- tableau id=p023-t310 pages=23 -->
-Tableau n° 10 : évolution des autres recettes fiscales entre 2024 et 2025
+- **Titre** : Tableau n° 10 : évolution des autres recettes fiscales entre 2024 et 2025
 
 | En Md€, sauf indication contraire | Exécution 2024 | Exécution 2025 | Écart 2025 2024 | Écart 2025 2024 (en %) |
 | --- | --- | --- | --- | --- |
 | Autres recettes fiscales brutes (État) (a) | 76,3 | 96 | \+ 19,7 | \+ 25,8 |
 | Remboursements et dégrèvements sur les autres recettes fiscales (b) | 8,7 | 8,8 | \+ 0,1 | \+ 1,1 |
 | Autres recettes fiscales nettes (État) (a-b) | 67,5 | 87,2 | \+ 19,6 | \+ 29,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 Sur ces 19,6 Md€ de hausse, environ un quart s’explique par la révision de l’accise sur l’énergie, hors fraction sur les carburants (A), la moitié par les autres mesures nouvelles et le solde par l’évolution spontanée des autres recettes (B).
 
@@ -538,10 +518,8 @@ Au total, le rendement net pour l’État de l’accise sur l’énergie, hors f
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 11 : décomposition de l’évolution de l’exécution de l’accise nette sur l’énergie, hors fraction sur les carburants – part revenant à l’État
-
 <!-- tableau id=p024-t149 pages=24 -->
-Tableau n° 11 : décomposition de l’évolution de l’exécution de l’accise nette sur l’énergie, hors fraction sur les carburants – part revenant à l’État
+- **Titre** : Tableau n° 11 : décomposition de l’évolution de l’exécution de l’accise nette sur l’énergie, hors fraction sur les carburants – part revenant à l’État
 
 | En Md€ | Écart 2025 2024 | Dont mesures nouvelles | Dont mesures de transfert | Dont spontané |
 | --- | --- | --- | --- | --- |
@@ -549,18 +527,16 @@ Tableau n° 11 : décomposition de l’évolution de l’exécution de l’accis
 | Fraction nette État sur les gaz naturels | \+ 0,8 | \+ 0,8 | 0 | 0 |
 | Autres (fraction sur les charbons et pénalités relatives à l’accise) | 0 | 0 | 0 | 0 |
 | TOTAL | \+ 4,7 | \+ 5,4 | - 0,4 | - 0,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 Le rendement total de l’accise sur l’électricité a doublé, passant de 4,0 Md€ à 8,2 Md€, soit une hausse de 4,2 Md€, dont 3,9 Md€ au bénéfice de l’État. L’article 20 de la LFI 2025 prévoit en effet d’importantes modifications de la structure de l’accise sur l’électricité, avec deux mesures principales : d’une part, la normalisation des prix de l’électricité des ménages (fin du « bouclier tarifaire » : + 4,6 Md€), d’autre part, le financement de divers dispositifs de politique de l’énergie par affectation de l’accise, partiellement compensée par une hausse de ses tarifs normaux.
 
 Le financement du mécanisme de péréquation tarifaire au profit des zones non interconnectées (ZNI) et des aides à l’électrification rurale par une affectation d’accise sur l’énergie ont conduit à une hausse de 0,4 Md€ de la part de l’accise sur l’électricité transférée, cette dernière passant de 2,4 Md€ à 2,8 Md€ entre 2024 et 202524. Les transferts aux collectivités déjà existants – au titre des anciennes taxes départementales et communales sur la consommation finale d’électricité (TDCFE et TCCFE, cf. encadré) – restent quant à eux stables, à 2,4 Md€.
 
-###### Tableau n° 12 : évolution des montants exécutés et prévisionnels des recettes de la fraction d’accise sur l’électricité (ex-TICFE) entre 2024 et 2025
-
 <!-- tableau id=p024-t571 pages=24-25 -->
-Tableau n° 12 : évolution des montants exécutés et prévisionnels des recettes de la fraction d’accise sur l’électricité (ex-TICFE) entre 2024 et 2025
+- **Titre** : Tableau n° 12 : évolution des montants exécutés et prévisionnels des recettes de la fraction d’accise sur l’électricité (ex-TICFE) entre 2024 et 2025
 
 | En Md€ | Fraction sur l’électricité › Exécution › 2024 | Fraction sur l’électricité › Prévision › LFI 2025 | Fraction sur l’électricité › Exécution › 2025 |
 | --- | --- | --- | --- |
@@ -609,10 +585,8 @@ D’une part, les mesures nouvelles, avec la création de nouveaux impôts (cont
 
 D’autre part, plusieurs mesures de budgétisation ont été engagées pour assurer une mise en conformité du cadre fiscal existant avec la loi organique relative aux lois de finances29 (LOLF). Depuis 2021, l’article 2 de la LOLF conditionne en effet la création et le maintien de taxes affectées à des tiers autres que les collectivités territoriales, leurs établissements publics et les organismes de sécurité sociale à un double critère : le fait que ce tiers soit doté de la personnalité morale et l’existence d’un lien entre la taxe affectée et les missions de service public confiées au tiers concerné. Ces mesures de budgétisation, d’un montant total de 3,2 Md€, ont concerné la participation des employeurs à l’effort de construction, dite « 1 % logement » (auparavant affectée au fonds national d’aide au logement, le FNAL), ainsi qu’une part de la contribution de solidarité sur les billets d’avion et de la taxe sur les transactions financières, toutes deux auparavant affectées au fonds de solidarité pour le développement (FSD). Par ailleurs, le plafond de la taxe sur les paris sportifs affectée à l’Agence nationale du sport a été révisé (-0,1 Md€). Au total, ces mesures de transfert ont augmenté les recettes fiscales de l’État de 3,1 Md€, mais ont un effet neutre sur l’ensemble des recettes des administrations publiques confondues.
 
-###### Tableau n° 13 : rendement des mesures nouvelles et de transfert, hors accise sur l’énergie
-
 <!-- tableau id=p026-t536 pages=26-27 -->
-Tableau n° 13 :  rendement des mesures nouvelles et de transfert, hors accise sur l’énergie
+- **Titre** : Tableau n° 13 :  rendement des mesures nouvelles et de transfert, hors accise sur l’énergie
 
 | En Md€ | Dont mesures nouvelles | Dont mesures de transfert | Total |
 | --- | --- | --- | --- |
@@ -647,10 +621,8 @@ L’évolution spontanée des autres recettes fiscales hors accise durant l’an
 
 Au total, les autres recettes fiscales hors accise ont ainsi augmenté de 15 Md€ entre 2024 et 2025, dont 10,6 Md€ au titre des mesures nouvelles et de transfert et 4,4 Md€ au titre de l’évolution spontanée. Les mesures nouvelles affectant les recettes fiscales brutes s’élèvent à 12,5 Md€, dont il faut déduire 1,8 Md€ au titre des remboursements et dégrèvements.
 
-###### Tableau n° 14 : évolution des autres recettes fiscales brutes entre 2024 et 2025, hors accise sur l’énergie
-
 <!-- tableau id=p027-t575 pages=27-28 -->
-Tableau n° 14 :  évolution des autres recettes fiscales brutes entre 2024 et 2025, hors accise sur l’énergie
+- **Titre** : Tableau n° 14 :  évolution des autres recettes fiscales brutes entre 2024 et 2025, hors accise sur l’énergie
 
 | En Md€ | Exécution 2024 | Exécution 2025 | Différenc e 2024-25 | Dont mesures | Dont spontané |
 | --- | --- | --- | --- | --- | --- |
@@ -676,10 +648,8 @@ Les remboursements et dégrèvements relatifs aux autres recettes fiscales hors 
 
 ###### Tableau n° 15 : évolution des remboursements et dégrèvements sur les autres recettes
 
-###### fiscales, hors accise, entre l’exécution 2024 et l’exécution 2025
-
 <!-- tableau id=p028-t459 pages=28-29 -->
-fiscales, hors accise, entre l’exécution 2024 et l’exécution 2025
+- **Titre** : fiscales, hors accise, entre l’exécution 2024 et l’exécution 2025
 
 | En Md€, sauf indication contraire | Exécution | Exécution | Écart 2025 | Écart 2025 - |
 | --- | --- | --- | --- | --- |
@@ -835,10 +805,8 @@ DES RECETTES FISCALES NETTES SUPÉRIEURES DE PRÈS DE 7,0 MD€ À LA PRÉVISION
 
 35
 
-###### Tableau n° 16 : prévisions des recettes fiscales de l’État (en Md€)
-
 <!-- tableau id=p035-t136 pages=35 -->
-Tableau n° 16 : prévisions des recettes fiscales de l’État (en Md€)
+- **Titre** : Tableau n° 16 : prévisions des recettes fiscales de l’État (en Md€)
 
 |  | LFI 2025 | Exécution 2025 | Écart 2025 Exécution versus LFI |
 | --- | --- | --- | --- |
@@ -853,9 +821,9 @@ Tableau n° 16 : prévisions des recettes fiscales de l’État (en Md€)
 | Impôt sur les sociétés net | 53,0 | 59,9 | \+ 6,9 |
 | Fraction nette « produits énergétiques » (ex-TICPE) de l’accise sur les énergies | 16,5 | 16,3 | -0,2 |
 | Autres recettes fiscales nettes | 84,1 | 87,2 | 3,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget et direction générale du Trésor
+- **Source** : Cour des comptes d’après direction du budget et direction générale du Trésor
+<!-- /tableau -->
 
 ### I - Des remboursements et dégrèvements sur les impôts d’État plus faibles qu’attendu en loi de finances, dans le sillage des remboursements de crédits de TVA
 
@@ -890,19 +858,17 @@ Enfin, les remboursements et dégrèvements sur les impôts d’État liés à d
 
 Ainsi, alors que les années récentes se caractérisaient par un impact négatif récurrent des révisions de remboursements et dégrèvements d’impôts d’État sur les recettes fiscales nettes, 2025 s’inscrit en rupture, ces révisions ayant contribué positivement à l’exécution.
 
-###### Tableau n° 17 : écarts entre la prévision en LFI et l’exécution des remboursements et dégrèvements d’impôts d’État (en Md€)
-
 <!-- tableau id=p037-t489 pages=37 -->
-Tableau n° 17 : écarts entre la prévision en LFI et l’exécution des remboursements et dégrèvements d’impôts d’État (en Md€)
+- **Titre** : Tableau n° 17 : écarts entre la prévision en LFI et l’exécution des remboursements et dégrèvements d’impôts d’État (en Md€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 104,8 | 116,0 | 117,7 | 122,4 | 124,0 | 127,1 | 136,2 | 143,6 |
 | Exécution | 110,0 | 121,2 | 128,1 | 122,3 | 125,8 | 137,3 | 141,6 | 136,8 |
 | Écart | 5,3 | 5,2 | 10,4 | -0,2 | 1,8 | 10,2 | 5,4 | -6,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Au total, si l’exécution des recettes fiscales brutes a été, au niveau global, conforme à la prévision initiale, l’écart observé sur les remboursements et dégrèvements d’État a conduit à un écart similaire sur les recettes fiscales nettes. Cet écart favorable témoigne d’une évolution spontanée plus dynamique qu’attendu, le rendement des mesures nouvelles et de transfert s’étant révélé inférieur aux attentes.
 
@@ -913,19 +879,17 @@ Au total, si l’exécution des recettes fiscales brutes a été, au niveau glob
 
 ###### Tableau n° 18 : écart entre l’exécution et la prévision initiale des recettes fiscales de l’État
 
-###### et estimation de sa décomposition (en Md€)
-
 <!-- tableau id=p038-t189 pages=38 -->
-et estimation de sa décomposition (en Md€)
+- **Titre** : et estimation de sa décomposition (en Md€)
 
 |  | Total | TVA | IR | IS | Accise sur les carburants (ex-TICPE) | Autres |
 | --- | --- | --- | --- | --- | --- | --- |
 | Écart à la prévision sur les recettes fiscales nettes | 6,8 | -3,4 | 0,4 | 6,9 | -0,2 | 3,1 |
 | dont écart sur l'évolution spontanée | 7,7 | -1,6 | 0,5 | 7,0 | -0,1 | 1,9 |
 | dont écart sur les mesures nouvelles et de transfert | -0,9 | -1,7 | -0,1 | -0,2 | -0,1 | 1,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget et direction générale du Trésor À noter : les données en italique dans le tableau ci-dessus n’ont pas été fournies par les administrations, mais ont été recalculées sur la base d’informations publiques et d’informations transmises par les administrations.
+- **Source** : Cour des comptes d’après direction du budget et direction générale du Trésor À noter : les données en italique dans le tableau ci-dessus n’ont pas été fournies par les administrations, mais ont été recalculées sur la base d’informations publiques et d’informations transmises par les administrations.
+<!-- /tableau -->
 
 ### II - Une évolution spontanée plus forte qu’attendu, en particulier de l’impôt sur les sociétés
 
@@ -1119,32 +1083,28 @@ ANNEXES
 
 ##### L’impôt sur le revenu
 
-###### Tableau n° 19 : prévision et exécution de l’impôt sur le revenu (en Md€)
-
 <!-- tableau id=p047-t164 pages=47 -->
-Tableau n° 19 : prévision et exécution de l’impôt sur le revenu (en Md€)
+- **Titre** : Tableau n° 19 : prévision et exécution de l’impôt sur le revenu (en Md€)
 
 |  | Exécution 2024 | PLF initial 2025 | PLF amendé 2025 | LFI 2025 | LFG 2025 | Exécution 2025 | Écart exécuté 2024-2025 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | IR brut | 114,5 | 120,2 | 120,6 | 120,7 | 120,3 | 119,5 | \+ 5,1 | \+ 4 % |
 | R&D IR | - 26,5 | - 26,4 | - 26,1 | - 26,1 | - 25,4 | - 24,6 | \+ 1,9 | - 7 % |
 | IR net | 88,0 | 93,8 | 94,5 | 94,5 | 94,9 | 94,9 | \+ 6,9 | \+ 8 % |
+
+- **Source** : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
-
-###### Tableau n° 20 : décomposition de l’évolution de l’impôt sur le revenu net en prévision et en exécution (en Md€)
-
 <!-- tableau id=p047-t326 pages=47 -->
-Tableau n° 20 : décomposition de l’évolution de l’impôt sur le revenu net en prévision et en exécution (en Md€)
+- **Titre** : Tableau n° 20 : décomposition de l’évolution de l’impôt sur le revenu net en prévision et en exécution (en Md€)
 
 |  | Recettes 2024 | Évolution spontanée | Total mesures | Recettes 2025 |
 | --- | --- | --- | --- | --- |
 | Exécution | 88,0 | \+ 5,9 | \+1,0 | 94,9 |
 | Écart à la prévision initiale | 0,0 | \+0,5 | -0,1 | \+0,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Graphique n° 8 : recettes budgétaires nettes d’impôt sur le revenu entre 2007 et 2025 (en Md€)
 
@@ -1188,32 +1148,28 @@ Source : Cour des comptes d’après documents budgétaires
 
 ##### L’impôt sur les sociétés
 
-###### Tableau n° 21 : prévision et exécution de l’impôt sur les sociétés (en Md€)
-
 <!-- tableau id=p048-t164 pages=48 -->
-Tableau n° 21 : prévision et exécution de l’impôt sur les sociétés (en Md€)
+- **Titre** : Tableau n° 21 : prévision et exécution de l’impôt sur les sociétés (en Md€)
 
 |  | Exécution 2024 | PLF initial 2025 | PLF amendé 2025 | LFI 2025 | LFG 2025 | Exécution 2025 | Écart exécuté 2024-2025 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | IS brut | 83,3 | 79,8 | 76,9 | 76,9 | 83,4 | 84,5 | \+ 1,2 | \+ 5 % |
 | R&D IS | - 25,8 | - 23,5 | - 23,8 | - 23,8 | - 25,2 | - 24,6 | \+ 1,2 | - 5 % |
 | IS net | 57,4 | 56,2 | 53,0 | 53,0 | 58,2 | 60,0 | \+ 2,6 | \+ 5 % |
+
+- **Source** : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
-
-###### Tableau n° 22 : décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution (en Md€)
-
 <!-- tableau id=p048-t353 pages=48 -->
-Tableau n° 22 : décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution (en Md€)
+- **Titre** : Tableau n° 22 : décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution (en Md€)
 
 |  | Recettes 2024 | Évolution spontanée | Total mesures | Recettes 2025 |
 | --- | --- | --- | --- | --- |
 | Exécution | 57,4 | \+ 3,0 | - 0,4 | 59,9 |
 | Écart à la prévision initiale | 0,0 | \+7,0 | -0,2 | \+6,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Graphique n° 9 : recettes budgétaires nettes d’impôt sur les sociétés entre 2007 et 2025 (en Md€)
 
@@ -1253,32 +1209,28 @@ ANNEXES
 
 ###### La taxe sur la valeur ajoutée
 
-###### Tableau n° 23 : prévision et exécution de la part État de la taxe sur la valeur ajoutée (en Md€)
-
 <!-- tableau id=p049-t176 pages=49 -->
-Tableau n° 23 : prévision et exécution de la part État de la taxe sur la valeur ajoutée (en Md€)
+- **Titre** : Tableau n° 23 : prévision et exécution de la part État de la taxe sur la valeur ajoutée (en Md€)
 
 |  | Exécution 2024 | PLF initial 2025 | PLF amendé 2025 | LFI 2025 | LFG 2025 | Exécution 2025 | Écart exécuté 2024-2025 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TVA brute | 175,3 | 189,9 | 187,1 | 183,1 | 174,7 | 175,2 | - 0,1 | - 0,1 % |
 | R&D TVA | - 78,5 | - 83,7 | - 81,6 | - 81,6 | - 78,2 | - 77,2 | \+ 1,3 | - 1,7 % |
 | TVA nette | 96,8 | 106,2 | 105,5 | 101,4 | 96,5 | 98,1 | \+ 1,3 | \+1,3 % |
+
+- **Source** : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
-
-###### Tableau n° 24 : décomposition de l’évolution de la part État de la taxe sur la valeur ajoutée en prévision et en exécution (en Md€)
-
 <!-- tableau id=p049-t380 pages=49 -->
-Tableau n° 24 :  décomposition de l’évolution de la part État de la taxe sur la valeur ajoutée en prévision et en exécution (en Md€)
+- **Titre** : Tableau n° 24 :  décomposition de l’évolution de la part État de la taxe sur la valeur ajoutée en prévision et en exécution (en Md€)
 
 |  | Recettes 2024 | Évolution spontanée | Total mesures | Recettes 2025 |
 | --- | --- | --- | --- | --- |
 | Exécution | 96,8 | \+ 0,4 | \+ 0,9 | 98,1 |
 | Écart à la prévision initiale | 0,0 | -1,6 | -1,7 | -3,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Graphique n° 10 : recettes budgétaires nettes de la part État de la taxe sur la valeur ajoutée entre 2007 et 2025 (en Md€)
 
@@ -1318,32 +1270,28 @@ Source : Cour des comptes d’après documents budgétaires
 
 ###### L’accise sur les carburants (ex-TICPE)
 
-###### Tableau n° 25 : prévision et exécution de la part État de l’accise sur les carburants (en Md€)
-
 <!-- tableau id=p050-t176 pages=50 -->
-Tableau n° 25 : prévision et exécution de la part État de l’accise sur les carburants (en Md€)
+- **Titre** : Tableau n° 25 : prévision et exécution de la part État de l’accise sur les carburants (en Md€)
 
 |  | Exécution 2024 | PLF initial 2025 | PLF amendé 2025 | LFI 2025 | LFG 2025 | Exécution 2025 | Écart exécuté 2024-2025 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ex-TICPE brute | 18,0 | 18,1 | 17,9 | 18,0 | 18,1 | 18,0 | 0 | 0 % |
 | R&D ex-TICPE | 2,0 | 1,6 | 1,6 | 1,6 | 1,6 | 1,7 | - 0,3 | - 18 % |
 | Ex-TICPE nette | 16,0 | 16,5 | 16,4 | 16,5 | 16,5 | 16,3 | \+ 0,3 | \+ 2 % |
+
+- **Source** : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
-
-###### Tableau n° 26 : décomposition de l’évolution de la part État de l’accise sur les carburants (en Md€)
-
 <!-- tableau id=p050-t371 pages=50 -->
-Tableau n° 26 :  décomposition de l’évolution de la part État de l’accise sur les carburants (en Md€)
+- **Titre** : Tableau n° 26 :  décomposition de l’évolution de la part État de l’accise sur les carburants (en Md€)
 
 |  | Recettes 2024 | Évolution spontanée | Total mesures | Recettes 2025 |
 | --- | --- | --- | --- | --- |
 | Exécution | 16,0 | - 0,3 | \+ 0,6 | 16,3 |
 | Écart à la prévision initiale | 0,0 | -0,1 | -0,1 | -0,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Graphique n° 11 : recettes budgétaires nettes de la part État de l’accise sur les carburants entre 2007 et 2025 (en Md€)
 
@@ -1389,19 +1337,17 @@ ANNEXES
 
 ###### Les autres recettes fiscales
 
-###### Tableau n° 27 : prévision et exécution des autres recettes fiscales (en Md€)
-
 <!-- tableau id=p051-t163 pages=51 -->
-Tableau n° 27 : prévision et exécution des autres recettes fiscales (en Md€)
+- **Titre** : Tableau n° 27 : prévision et exécution des autres recettes fiscales (en Md€)
 
 |  | Exécution 2024 | PLF initial 2025 | PLF amendé 2025 | LFI 2025 | LFG 2025 | Exécution 2025 | Écart exécuté 2024-2025 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ARF brutes | 76,3 | 92,4 | 93,0 | 94,6 | 97,3 | 96,0 | \+ 19,7 | \+ 26 % |
 | R&D ARF | - 8,7 | - 7,6 | - 10,4 | - 10,4 | - 10,1 | - 8,8 | - 0,1 | \+ 1 % |
 | ARF nettes | 67,5 | 84,8 | 82,6 | 84,1 | 87,2 | 87,2 | \+ 19,6 | \+ 29 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
+- **Source** : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
+<!-- /tableau -->
 
 ###### Tableau n° 28 : décomposition de l’évolution des autres recettes fiscales (en Md€)
 
@@ -1503,19 +1449,17 @@ Source : Cour des comptes d’après documents budgétaires
 
 De 2019 à 2024, l’exécution a toujours été supérieure à la prévision. En 2025, en revanche, l’exécution est inférieure à la prévision.
 
-###### Tableau n° 29 : écarts entre la prévision en LFI et l’exécution (en Md€ - P200 et P201)
-
 <!-- tableau id=p052-t626 pages=52 -->
-Tableau n° 29 : écarts entre la prévision en LFI et l’exécution (en Md€ - P200 et P201)
+- **Titre** : Tableau n° 29 : écarts entre la prévision en LFI et l’exécution (en Md€ - P200 et P201)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 135,9 | 140,8 | 129,3 | 130,6 | 131,6 | 140,5 | 148,3 |
 | Exécution | 140,1 | 151 | 130,4 | 132,8 | 142,4 | 146,5 | 141,4 |
 | Écart | 4,2 | 10,2 | 1,1 | 2,2 | 10,8 | 6 | -6,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 53 -->
 
@@ -1529,10 +1473,8 @@ Les remboursements et dégrèvements sur les impôts d’État se décomposent e
 
 En 2025, les remboursements et dégrèvements liés à la mécanique de l’impôt se sont élevés à 103,8 Md€, en baisse de 4,2 Md€ par rapport à 2024. Ce montant s’explique en majeure partie par les remboursements aux entreprises de leurs crédits de TVA51 (74 Md€, contre 75,2 Md€ en 2024), par les restitutions d’excédents d’acomptes liés à la mécanique de l’impôt sur les sociétés52 (17,1 Md€, contre 18 Md€ en 2024) et par les trop-perçus d’impôt sur le revenu (11,7 Md€, contre 13,5 Md€ en 2024)53.
 
-###### Tableau n° 30 : décomposition de l’évolution des remboursements et dégrèvements liés à la mécanique de l’impôt
-
 <!-- tableau id=p053-t383 pages=53 -->
-Tableau n° 30 : décomposition de l’évolution des remboursements et dégrèvements liés à la mécanique de l’impôt
+- **Titre** : Tableau n° 30 : décomposition de l’évolution des remboursements et dégrèvements liés à la mécanique de l’impôt
 
 |  | Exécution 2024 | PLF initial 2025 | PLF amendé 2025 | LFI 2025 | LFG 2025 | Exécution 2025 | Écart exécuté 2024-2025 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1542,9 +1484,9 @@ Tableau n° 30 : décomposition de l’évolution des remboursements et dégrèv
 | Dont autres R&D liés à la mécanique de l’impôt (200-11-04) | 0,7 | 0,5 | 0,6 | 0,6 | 0,5 | 0,5 | - 0,2 | - 40 % |
 | Dont IR (200-11-05) | 13,5 | 13,3 | 13,3 | 13,3 | 11,8 | 11,7 | - 1,8 | - 13 % |
 | Dont restitutions de prélèvement de solidarité (200-11-06) | 0,5 | 0,5 | 0,6 | 0,6 | 0,6 | 0,5 | 0 | 0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
+- **Source** : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
+<!-- /tableau -->
 
 Les remboursements et dégrèvements liés à des politiques publiques se sont quant à eux élevés à 17,7 Md€ en 2025, en baisse de 0,3 Md€ par rapport à 2024. Ils correspondent à des crédits d’impôt bénéficiant aux entreprises (notamment les créances de crédit d’impôt en faveur de la recherche) et aux particuliers (notamment les créances de crédit d’impôt pour l’emploi d’un salarié à domicile) ainsi qu’à des remboursements et restitutions liés à l’application de tarifs réduits ou d’exonérations sur l’accise, principalement celle sur les carburants54. L’évolution à la baisse entre 2024 et 2025 résulte notamment de la suppression progressive du tarif réduit d’accise sur les carburants en faveur du secteur du BTP et d’une moindre mobilisation du crédit d’impôt recherche. Les avances contemporaines au titre du crédit d’impôt service à la personne (CISAP) poursuivent en revanche leur augmentation.
 
@@ -1553,10 +1495,8 @@ Les remboursements et dégrèvements liés à des politiques publiques se sont q
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-###### Tableau n° 31 : décomposition de l’évolution des remboursements et dégrèvements liés à des politiques publiques
-
 <!-- tableau id=p054-t272 pages=54 -->
-Tableau n° 31 : décomposition de l’évolution des remboursements et dégrèvements liés à des politiques publiques
+- **Titre** : Tableau n° 31 : décomposition de l’évolution des remboursements et dégrèvements liés à des politiques publiques
 
 |  | Exécution 2024 | PLF initial 2025 | PLF amendé 2025 | LFI 2025 | LFG 2025 | Exécution 2025 | Écart exécuté 2024-2025 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1568,9 +1508,9 @@ Tableau n° 31 : décomposition de l’évolution des remboursements et dégrèv
 | Dont acomptes de RI-CI sur le revenu (200-12-08) | 5,8 | 5,7 | 5,7 | 5,7 | 5,8 | 5,8 | 0 | 0 % |
 | Dont fraction d’accise sur l’électricité (200-12-09) | 0,1 | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 | 0 | 0 % |
 | Dont contemporéanisation du CISAP (200-12-10) | 1,3 | 2,4 | 2,1 | 2,1 | 1,8 | 1,7 | \+ 0,4 | \+ 32 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
+- **Source** : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
+<!-- /tableau -->
 
 Enfin, les remboursements et dégrèvements liés à la gestion des produits de l’État se sont élevés à 15,4 Md€ en 2025, en baisse de 0,3 Md€ par rapport à 2024. Ils concernent principalement les rectifications de trop-perçus (sur initiative de l’administration fiscale ou à la suite de réclamations contentieuses) mais recouvrent aussi les remboursements d’amendes, les
 
@@ -1584,10 +1524,8 @@ ANNEXES
 
 décaissements de certains droits liés aux contentieux de série, les admissions en non-valeur, le montant des dations en paiement, les intérêts moratoires et les remises de débets.
 
-###### Tableau n° 32 : décomposition de l’évolution des remboursements et dégrèvements liés à la gestion des produits de l’État
-
 <!-- tableau id=p055-t189 pages=55 -->
-Tableau n° 32 : décomposition de l’évolution des remboursements et dégrèvements liés à la gestion des produits de l’État
+- **Titre** : Tableau n° 32 : décomposition de l’évolution des remboursements et dégrèvements liés à la gestion des produits de l’État
 
 |  | Exécution 2024 | PLF initial 2025 | PLF amendé 2025 | LFI 2025 | LFG 2025 | Exécution 2025 | Écart exécuté 2024-2025 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1601,9 +1539,9 @@ Tableau n° 32 : décomposition de l’évolution des remboursements et dégrèv
 | Dont admissions en non-valeur (200-13-07) | 2,7 | 2,3 | 3,2 | 3,2 | 3,2 | 3,7 | \+ 1,1 | \+ 41 % |
 | Dont dations en paiement, intérêts moratoires et remises de débets (200-13-08) | 0,4 | 0,5 | 0,6 | 0,6 | 0,4 | 0,3 | - 0,1 | - 37 % |
 | Dont DRISIP au titre du prélèvement à la source (200-13-09) | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0 | - 26 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
+- **Source** : Cour des comptes d’après documents budgétaires. Arrondi à la centaine de millions près. Les sommes des sous-composantes peuvent être différentes du total en raison des arrondis. R&D signifie remboursements et dégrèvements.
+<!-- /tableau -->
 
 Trois indicateurs concernent le programme 200. Ils mesurent la qualité du service offert aux contribuables et les délais de traitement des dépenses concernées.
 
@@ -1612,10 +1550,8 @@ L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de cr�
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 33 : valeur de l’indicateur 1.1 du programme 200
-
 <!-- tableau id=p056-t136 pages=56 -->
-Tableau n° 33 : valeur de l’indicateur 1.1 du programme 200
+- **Titre** : Tableau n° 33 : valeur de l’indicateur 1.1 du programme 200
 
 | Exécuté › 2022 | Exécuté › 2023 | Exécuté › 2024 |  | Cible › 2025 | Exécuté › 2025 | Cible › 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1664,17 +1600,15 @@ Source : Cour des comptes d’après la direction générale des finances publiq
 
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » s’améliore par rapport à 2024, de 0,8 jours. La cible n’est pas atteinte.
 
-###### Tableau n° 34 : valeur de l’indicateur 1.2 du programme 200
-
 <!-- tableau id=p056-t572 pages=56 -->
-Tableau n° 34 : valeur de l’indicateur 1.2 du programme 200
+- **Titre** : Tableau n° 34 : valeur de l’indicateur 1.2 du programme 200
 
 | Exécuté › 2022 | Exécuté › 2023 | Exécuté › 2024 |  | Cible › 2025 | Exécuté › 2025 | Cible › 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 65,4 | 64,0 |  | 67,1 | 60,0 | 66,3 | 60,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction générale des finances publiques
+- **Source** : Cour des comptes d’après direction générale des finances publiques
+<!-- /tableau -->
 
 L’indicateur 1.3 « Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux » a augmenté en 2025 de + 0,2 point par rapport à 2024 pour les raisons suivantes :
 
@@ -1692,17 +1626,15 @@ ANNEXES
 
 - la suppression de la contribution à l’audiovisuel public en 2022 a conduit à un tarissement progressif des réclamations contentieuses en la matière : à peine plus de 300 affaires ont été traitées en 2025.
 
-###### Tableau n° 35 : valeur de l’indicateur 1.3 du programme 200
-
 <!-- tableau id=p057-t234 pages=57 -->
-Tableau n° 35 : valeur de l’indicateur 1.3 du programme 200
+- **Titre** : Tableau n° 35 : valeur de l’indicateur 1.3 du programme 200
 
 | Exécuté › 2022 | Exécuté › 2023 | Exécuté › 2024 | Cible › 2025 |  | Exécuté › 2025 | Cible › 2026 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 95,3% | 94,8% | 95,9% |  | 94,0% | 96,1% |  | 94,0% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction générale des finances publiques
+- **Source** : Cour des comptes d’après direction générale des finances publiques
+<!-- /tableau -->
 
 ###### Des remboursements et dégrèvements d’impôts locaux qui baissent de 9 % entre 2024 et 2025 et qui, en 2025, sont proches de la prévision
 
@@ -1714,10 +1646,8 @@ rapport à 2024
 
 Les remboursements et dégrèvements d’impôts locaux ont atteint 4,5 Md€ en 2025, en diminution de 0,4 Md€ par rapport à 2024 (- 8,8 %).
 
-###### Tableau n° 36 : programme 201 – évolution des remboursements et dégrèvements d’impôts locaux entre 2024 et 2025
-
 <!-- tableau id=p057-t548 pages=57 -->
-Tableau n° 36 : programme 201 – évolution des remboursements et dégrèvements d’impôts locaux entre 2024 et 2025
+- **Titre** : Tableau n° 36 : programme 201 – évolution des remboursements et dégrèvements d’impôts locaux entre 2024 et 2025
 
 | Action | Intitulé | Exécution 2024 | Exécution 2025 | Évolution 2024-2025 › (en M€) | Évolution 2024-2025 › (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -1727,9 +1657,9 @@ Tableau n° 36 : programme 201 – évolution des remboursements et dégrèvemen
 | 201-04 | Admission en non-valeur d’impôts locaux | 490 | 608 | 118 | 24,1 |
 | Total | Total | 4 955 | 4 520 | -435 | -8,8 |
 | P. 201 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1780,10 +1710,8 @@ Une exécution 2025 proche de la prévision sur les impôts locaux
 
 Les remboursements et dégrèvements d’impôts locaux ont atteint 4,5 Md€ en 2025, en diminution de 0,2 Md€ par rapport à la LFI 2025 (- 4,4 %).
 
-###### Tableau n° 37 : programme 201 – écart des remboursements et dégrèvements entre la prévision en LFI et LFG 2025 et l’exécution 2025
-
 <!-- tableau id=p059-t456 pages=59 -->
-Tableau n° 37 : programme 201 – écart des remboursements et dégrèvements entre la prévision en LFI et LFG 2025 et l’exécution 2025
+- **Titre** : Tableau n° 37 : programme 201 – écart des remboursements et dégrèvements entre la prévision en LFI et LFG 2025 et l’exécution 2025
 
 | Action | Intitulé | LFI 2025 | LFG 2025 | Exécution › 2025 | Écart à la LFI › (en Md€) | Écart à la LFI › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1792,9 +1720,9 @@ Tableau n° 37 : programme 201 – écart des remboursements et dégrèvements e
 | 201-03 | TH | 771 | 792 | 754 | -17 | -2,2 |
 | 201-04 | ANV | 467 | 490 | 608 | 141 | 30,2 |
 | Total P. 201 |  | 4 729 | 4 610 | 4 520 | -209 | -4,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires
+- **Source** : Cour des comptes d’après documents budgétaires
+<!-- /tableau -->
 
 En 2025, l’écart à la prévision est faible. Il est quasi nul sur la TH, de l’ordre de 10 % sur le CET et la TF. Il parait fort sur les ANV mais leur montant brut est faible (13 % des dépenses du programme en 2025).
 
@@ -1811,17 +1739,15 @@ Concernant l’indicateur 2.1 du programme 201 « Taux net de réclamations cont
 
 Les réclamations refluent en matière de TH (- 48 % par rapport à 2024) compte tenu de la baisse des difficultés rencontrées lors de la mise en œuvre de GMBI qui avaient maintenu un haut niveau de contentieux en THS et THLV jusqu’en 2024. Ce n’est donc que depuis 2025 que l’effet de la suppression de la TH sur les résidences principales se fait ressentir sur le nombre de réclamations.
 
-###### Tableau n° 38 : valeur de l’indicateur 2.1 du programme 201
-
 <!-- tableau id=p060-t250 pages=60 -->
-Tableau n° 38 : valeur de l’indicateur 2.1 du programme 201
+- **Titre** : Tableau n° 38 : valeur de l’indicateur 2.1 du programme 201
 
 | Exécuté › 2022 | Exécuté › 2023 | Exécuté › 2024 | Cible › 2025 | Exécuté › 2025 | Cible › 2026 |
 | --- | --- | --- | --- | --- | --- |
 | 97,3 % | 97,6 % | 97,3 % | 95,0 % | 97,4 % | 95,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction générale des finances publiques
+- **Source** : Cour des comptes d’après direction générale des finances publiques
+<!-- /tableau -->
 
 <!-- p. 61 -->
 
@@ -1831,10 +1757,8 @@ ANNEXES
 
 ##### Annexe n° 3 : suivi des recommandations formulées au titre de 2024
 
-###### Tableau n° 39 : recettes fiscales nettes
-
 <!-- tableau id=p061-t167 pages=61 -->
-Tableau n° 39 : recettes fiscales nettes
+- **Titre** : Tableau n° 39 : recettes fiscales nettes
 
 | N° | Recommandation formulée dans la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -1852,10 +1776,8 @@ Par ailleurs, et comme prévu au plan d’action ministériel de mars 2025, la D
 
 Source : Cour des comptes d’après direction générale des finances publiques.
 
-###### Tableau n° 40 : remboursements et dégrèvements
-
 <!-- tableau id=p062-t388 pages=62 -->
-Tableau n° 40 : remboursements et dégrèvements
+- **Titre** : Tableau n° 40 : remboursements et dégrèvements
 
 | N° | Recommandation formulée dans la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |

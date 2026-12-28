@@ -32,7 +32,6 @@ errata: []
 ##### Mai 2016
 
 <!-- p. 3 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -55,7 +54,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La certification des comptes de l’État par la Cour des comptes
 
@@ -77,7 +75,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les vérifications sont confiées à des équipes d’experts et de
 
@@ -94,7 +91,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 L’acte de certification des comptes de l’État, comme les autres rapports sur les finances publiques, sont accessibles en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Ils sont diffusés par La Documentation Française.
 
 <!-- p. 7 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -110,7 +106,6 @@ Ont été entendus :
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - en son rapport, M. Paul, rapporteur général, rapporteur du projet devant la chambre du conseil, assisté de MM. Belluteau, conseiller maître, Vareille, conseiller référendaire et Zérah, expert, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Laboureix, conseiller maître, contre-rapporteur devant cette même formation ;
 
@@ -123,7 +118,6 @@ M. Filippini, secrétaire général, assurait le secrétariat de la chambre du c
 Fait à la Cour, le 18 mai 2016.
 
 <!-- p. 9 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DÉLIBÉRÉ
 
@@ -154,7 +148,6 @@ Le contre-rapporteur était M. Laboureix, conseiller maître.
 Le projet d’acte de certification a été examiné et approuvé le 3 mai 2016 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Migaud, Premier président, MM. Durrleman, Briet, Mme Ratte, MM. Vachia, Paul, rapporteur général du comité, Duchadeuil, Piolé, Mme Moati, présidents de chambre, et M. Johanet, procureur général, entendu en ses avis.
 
 <!-- p. 11 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -176,7 +169,6 @@ La certification est une opinion écrite et motivée que la Cour formule sous sa
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour exprimer cette opinion, la Cour se fonde sur son jugement professionnel et se conforme aux modalités de présentation généralement applicables en matière d’audit d’états financiers, qui prévoient notamment qu’une certification assortie d’une ou plusieurs réserves, voire une impossibilité ou un refus de certifier, est formulée si des difficultés significatives – désaccords avec le producteur des comptes ou limitations dans l’étendue des vérifications – sont identifiées et non résolues à l’issue de l’audit.
 
@@ -193,7 +185,6 @@ Conformément à l’article 27 de la loi organique, l’État tient depuis l’
 Cette comptabilité décrit l’ensemble des opérations de l’État, c’est-à-dire aussi bien celles touchant à ses produits et à ses charges que celles relatives à son patrimoine, à ses créances et ses dettes, et à ses engagements hors bilan.
 
 <!-- p. 13 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -213,7 +204,6 @@ Ces documents sont joints, avec le présent acte de certification, au projet de 
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le bilan1 dressé par la Cour de la tenue par l’État d’une comptabilité générale, dix ans après son entrée en vigueur, permet d’en mesurer les apports, notamment dans la connaissance de sa situation patrimoniale et la modernisation de ses services, en particulier financiers. Il montre aussi que d’importants progrès ont été réalisés grâce au dialogue soutenu entre la Cour et les administrations (cf. annexe no 2), mais aussi que l’utilisation des comptes – par le Gouvernement lui-même, par le Parlement comme par les autres parties prenantes – reste limitée.
 
@@ -234,7 +224,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 [^1]: 1 Cf. Cour des comptes, Rapport public thématique – La comptabilité générale de l’État, dix ans après : une nouvelle étape à engager. La Documentation Française, février 2016, 142 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 15 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # I - La position sur les comptes
 
@@ -261,7 +250,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 \5. La Cour constate que le rapport de présentation, celui sur le contrôle interne et la plaquette de communication financière ne comportent pas d’anomalie ni de discordance significative avec le compte général de l’État, que ces documents accompagnent.
 
 <!-- p. 17 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # II - Les motivations détaillées
 
@@ -283,7 +271,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Au titre de la réserve no 2 sur les comptes de 2014 relative au contrôle interne et à l’audit interne ministériels
 
@@ -303,7 +290,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 
 <!-- p. 19 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 19 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \18. La proportion anormalement élevée d’encours immobiliers civils qui présentent une forte ancienneté (§ 147) : l’administration a examiné en 2015 ces encours et a procédé, le cas échéant, aux régularisations nécessaires pour la plus grande partie d’entre eux. Ceux qui subsistent encore fin 2015 concernent des travaux antérieurs au passage de la comptabilité générale dans Chorus ou à de multiples chantiers de faible importance ; leur apurement devrait être achevé au cours du prochain exercice.
 
@@ -317,7 +303,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Au titre de la réserve no 4 sur les comptes de 2014 relative aux actifs et passifs du ministère de la défense
 
@@ -335,7 +320,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 
 <!-- p. 21 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 21 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \27. L’absence de comptabilisation de passifs sociaux (congés, comptes épargne-temps) dans les comptes d’un nombre significatif d’entités contrôlées par l’État (§ 279) : les vérifications réalisées sur les comptes des entités concernées montrent que les corrections appropriées ont été comptabilisées et que le risque de non-comptabilisation n’est plus significatif fin 2015.
 
@@ -350,7 +334,6 @@ L’effort prioritaire doit être porté aujourd’hui sur l’amélioration des
 \32. Les modalités inadaptées d’évaluation des prêts aux États étrangers (§ 300) : la méthode de calcul a été revue en 2015 et tient désormais compte des conditions préférentielles auxquelles ces prêts sont accordés, ce qui a conduit à comptabiliser une dépréciation de 2,2 Md€ au 1er janvier 2015 puis à reprendre celle-ci à hauteur de 0,3 Md€ à la clôture de l’exercice.
 
 <!-- p. 23 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## B - Les réserves sur les comptes de l’exercice 2015
 
@@ -376,7 +359,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 25 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 25 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 1 - Le système d’information financière
 
@@ -398,7 +380,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \43. Dans ces conditions, le risque d’erreurs est d’autant plus élevé que le nombre d’utilisateurs ayant accès à Chorus est important. Or, les contrôles d’habilitations réalisés par certains ministères souffrent de l’absence d’une supervision centralisée qui permettrait de s’assurer de leur efficacité.
 
@@ -414,7 +395,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 27 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 27 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \49. Cette situation est rendue plus compliquée encore par le nombre de schémas comptables utilisés, près de 20 000, faisant appel à de nombreux comptes intermédiaires. L’instabilité et l’insuffisante documentation de ces schémas – qui sont antérieurs pour la plupart à la mise en place du progiciel et n’ont pas été réexaminés depuis – empêchent de s’assurer de leur cohérence et de leur bien-fondé.
 
@@ -432,7 +412,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \56. Les flux de trésorerie ainsi reconstitués ne peuvent pas davantage faire l’objet de rapprochements de concordance avec les données de comptabilité générale ou avec les flux constatés sur les comptes d’opérations du Trésor à la Banque de France. La fiabilité des informations présentées dans le tableau des flux de trésorerie n’est, dès lors, pas garantie.
 
@@ -448,7 +427,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 29 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 29 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \61. En matière de trésorerie, l’application Cep, utilisée pour la tenue des comptes de dépôt des correspondants du Trésor, ne dispose pas d’un chemin de révision utilisable pour les contrôles. Par ailleurs, les ressaisies manuelles, au niveau déconcentré, des situations de trésorerie des collectivités territoriales et des établissements publics locaux issues du progiciel Hélios, font peser un risque d’erreurs important.
 
@@ -466,7 +444,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 31 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 31 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Le contrôle interne et l’audit interne ministériels
 
@@ -490,7 +467,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \74. Pour qu’il soit remédié aux constats qui ont justifié la formulation d’une réserve par la Cour, constante depuis 2006, les ministères doivent en effet être en mesure de s’engager sur l’efficacité des dispositifs de maîtrise des risques relatifs aux processus de gestion à enjeux financiers significatifs. Afin qu’il soit possible d’attester de son bien-fondé, cet engagement doit reposer sur des éléments probants de documentation et d’analyse, évalués périodiquement par l’audit interne.
 
@@ -514,7 +490,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 33 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 33 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \80. Si les ministères ont tous établi leur carte des risques, celle-ci n’offre pas aux instances de gouvernance une vision exhaustive et hiérarchisée des risques susceptibles d’avoir une incidence significative sur les comptes, afin d’en déduire les actions propres à les maîtriser.
 
@@ -534,7 +509,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \88. L’appréciation des ministères sur leur degré de maîtrise des risques n’est pas encore suffisamment confortée par les missions d’audit interne.
 
@@ -556,7 +530,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 35 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 35 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \96. L’efficacité du contrôle interne de certains engagements hors bilan pris par l’État est insuffisante.
 
@@ -576,7 +549,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \104. Pour leur part, les outils actuels de gestion des prêts par les ministères économiques et financiers ne sont pas communs à l’ensemble des acteurs concernés – comptables, ordonnateurs et mandataires – et ils sont, en outre, obsolètes. Pour tous les autres prêts, il n’existe pas de suivi formalisé.
 
@@ -594,7 +566,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 37 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \110. Évalué selon la méthode du coût de remplacement déprécié, le parc pénitentiaire représente une valeur de 6,8 Md€ fin 2015. Les informations relatives aux montants estimés des travaux de remise en état et aux superficies des établissements n’apparaissent pas suffisamment fiables. Les données d’un nombre important d’établissements n’ont fait l’objet d’aucune actualisation depuis 2010, ce qui entraîne une incertitude sur leur évaluation dans les comptes de l’État.
 
@@ -614,7 +585,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \118. Ainsi, au ministère de l’éducation nationale, les vérifications réalisées dans huit académies ont fait apparaître une mise en œuvre hétérogène du contrôle interne et confirmé la persistance des principales faiblesses déjà identifiées en 2014 : lacunes en termes de formalisation, notamment des contrôles de supervision, absence de tests d’efficacité, défaut de pilotage et de reporting.
 
@@ -634,7 +604,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 39 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 39 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - en matière de contrats de plan État-région, le solde des engagements hors bilan de l’État (5,7 Md€ fin 2015) est sous-évalué de 8 Md€ environ ;
 
@@ -656,13 +625,11 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \128. En 2015, l’insuffisante fiabilité des données présentes dans le système d’information et la persistance de dysfonctionnements dans les traitements informatiques empêchent d’évaluer correctement les prises en charge de mesures d’exonérations ciblées de cotisations sociales facturées à l’État par l’Agence centrale des organismes de sécurité sociale.
 
 <!-- p. 41 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 41 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 3 - Les produits régaliens
 
@@ -684,7 +651,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \133. Les travaux engagés par ailleurs concernant la TVA devraient s’achever au cours du prochain exercice, ce qui permettrait d’examiner d’autres impôts et taxes présentant des enjeux financiers significatifs, notamment l’IS.
 
@@ -708,7 +674,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 43 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \140. En bout de chaîne, les travaux de justification des comptes ne portent que sur un périmètre limité. La plupart des comptes de charges et de produits, tout comme ceux de bilan par lesquels transitent les flux relatifs à la gestion des impositions et taxes affectées, ne font ainsi l’objet d’aucune revue formalisée de la part de l’administration. Lorsque c’est effectivement le cas, cette revue n’est, le plus souvent, pas suffisante pour justifier le solde en fin d’exercice, faute de réaliser des contrôles pourtant indispensables ou d’expliquer les écarts identifiés. Ainsi, en matière de TVA ou d’IS, les montants bruts des impositions issus des déclarations ne sont pas systématiquement rapprochés de celui des produits enregistrés sur l’exercice.
 
@@ -724,7 +689,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \146. De même, l’information permettant d’identifier les créances fiscales en situation de litige n’est pas disponible en comptabilité. Cela ne permet pas de les déprécier pour tenir compte du risque qu’un contentieux en cours au moment d’arrêter les comptes de l’État connaisse une issue défavorable pour celui-ci.
 
@@ -740,7 +704,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 45 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 45 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \152. Par ailleurs, la CRIS, qui constitue une imposition de toute nature entrant dans le champ de l’article 34 de la Constitution, est présentée dans les comptes de l’État comme un produit financier alors qu’il s’agit, en réalité, d’un produit régalien (0,5 Md€ en 2015).
 
@@ -752,7 +715,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 47 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 47 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 4 - Les immobilisations et les stocks du ministère de la défense
 
@@ -780,7 +742,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \160. Ces travaux s’inscrivent dans une trajectoire pluriannuelle d’amélioration sur laquelle le ministère continue de progresser. Toutefois, au 31 décembre 2015, des difficultés importantes demeurent relatives aux stocks, aux matériels et aux biens immobiliers gérés par le ministère, ainsi qu’aux passifs qui s’y attachent.
 
@@ -800,7 +761,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 49 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 49 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \167. Les stocks du service de soutien de la flotte (SSF) font l’objet de travaux de fiabilisation suivis et documentés ; ceux-ci ont permis de justifier, fin 2015, 83 % de la valeur des stocks gérés par le service. Une incertitude demeure toutefois sur la valeur brute des stocks du SSF qui ne sont pas fiabilisés et qui représentent 0,5 Md€.
 
@@ -820,7 +780,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \175. La politique de dépréciation des stocks n’est toujours pas mise en œuvre de manière complète et homogène.
 
@@ -840,7 +799,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 51 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 51 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Les terrains et les constructions
 
@@ -860,7 +818,6 @@ au 31 décembre 2015 de 2,8 Md€.
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \190. L’absence de prise en compte de certains indices de perte de valeur comptable ou de dégradation des biens immobiliers gérés par le ministère de la défense pour déterminer leur valeur vénale dans les comptes de l’État fait peser une incertitude sur celle-ci.
 
@@ -879,7 +836,6 @@ au 31 décembre 2015 de 2,8 Md€.
 - aux sites inoccupés visés par le protocole sur la biodiversité conclu entre les ministères chargés de la défense et de l’écologie, en raison des contraintes liées à ce protocole, ou de ceux faisant l’objet d’un classement « Natura 2000 » (réseau européen institué par la directive 92/43/CEE sur la conservation des habitats naturels de la faune et de la flore sauvages).
 
 <!-- p. 53 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 
@@ -899,7 +855,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Les participations financières de l’État dans les entités qu’il contrôle
 
@@ -917,7 +872,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 
 <!-- p. 55 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 55 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \206. À défaut de certification externe, la Cour exploite les rapports d’audit interne disponibles, ses propres travaux de contrôle et les réponses aux questionnaires qu’elle adresse directement à un échantillon d’entités ou qui sont, dans d’autres cas, envoyés par la DGFiP.
 
@@ -941,7 +895,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \211. Fin 2015, la presque totalité des 547 entités qualifiées d’opérateur de l’État concernées par le chantier, en cours depuis 2009, de fiabilisation de leur patrimoine immobilier a déclaré avoir mené celui-ci à son terme. Pourtant, s’agissant de 81 d’entre elles, les vérifications réalisées continuent de faire apparaître des insuffisances significatives. Par ailleurs, s’agissant des 72 autres entités contrôlées par l’État, en dehors de celles dont les comptes sont soumis à la certification d’un commissaire aux comptes, aucune information n’est disponible pour apprécier le recensement et l’évaluation de leurs actifs immobiliers dans leurs comptes.
 
@@ -965,7 +918,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 
 <!-- p. 57 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 57 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - de l’Établissement de préparation et de réponse aux urgences sanitaires (ÉPRUS), qui n’est pas en mesure, selon son commissaire aux comptes, de justifier de l’existence et de l’exhaustivité de ses stocks, en l’absence d’inventaire physique annuel de l’ensemble de ses sites de stockage.
 
@@ -985,7 +937,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \222. Les comptes de l’État ne donnent pas une image fidèle des droits qu’il détient au 31 décembre 2015 sur plusieurs entités.
 
@@ -998,7 +949,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 \226. Enfin, les prêts accordés par l’État à des organismes publics ou à des entreprises installées sur le territoire français ne sont pas évalués de manière à tenir compte du coût de leur bonification, c’est-à-dire du fait que certains d’entre eux ont été consentis à des conditions préférentielles. Une incertitude affecte ainsi l’évaluation au 31 décembre 2015 de cinq dispositifs de ce type, représentant un encours de prêts d’environ 1,5 Md€.
 
 <!-- p. 59 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # III - Le compte-rendu des vérifications
 
@@ -1020,7 +970,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ;
 
@@ -1039,7 +988,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 53
 \234. Les vérifications ont ainsi porté sur la démarche de maîtrise des risques des ministères, notamment les leviers de pilotage du contrôle interne et les moyens mis en œuvre pour en évaluer l’efficacité, parmi lesquels en particulier la fonction d’audit interne.
 
 <!-- p. 61 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -1069,7 +1017,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les engagements hors bilan.
 
@@ -1106,7 +1053,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 \243. Au terme des vérifications intermédiaires, la Cour a notamment adressé, sur le fondement de l’article R. 143-9 du code des juridictions financières :
 
 <!-- p. 63 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -1128,7 +1074,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \247. Ces vérifications ont été complétées par une analyse des données de comptabilité générale, conduite sur la totalité des comptes de gestion des postes comptables centralisateurs en collaboration avec le bureau « Contrôle de la qualité des comptes » de la direction générale des finances publiques. Cette analyse a consisté à identifier des écritures comptables qui présentent une nature particulière ou un montant significatif et à collecter ensuite des éléments probants permettant d’en justifier le bien-fondé.
 
@@ -1147,7 +1092,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 \251. La Cour a porté une attention particulière aux évolutions du référentiel normatif comptable de l’État et, pour celles d’entre elles applicables aux comptes de l’exercice clos le 31 décembre 2015, à leur correcte application. Ont ainsi été concernées :
 
 <!-- p. 65 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -1163,10 +1107,8 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 \253. L’incidence des 9 observations qui ont conduit à une modification satisfaisante des comptes est la suivante :
 
-##### Tableau n° 1 : incidence des corrections comptabilisées
-
 <!-- tableau id=p065-t407 pages=65 -->
-Tableau n° 1 :  incidence des corrections comptabilisées
+- **Titre** : Tableau n° 1 :  incidence des corrections comptabilisées
 
 | En Md€ | Ajustement à la hausse | Ajustement à la baisse | Net |
 | --- | --- | --- | --- |
@@ -1175,15 +1117,14 @@ Tableau n° 1 :  incidence des corrections comptabilisées
 | Engagements hors bilan | 26,1 | -1,2 | 24,9 |
 | Reclassements au compte de résultat | N/A | N/A | 15,4 |
 | Reclassements au bilan | N/A | N/A | 0,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 \254. Les anomalies détectées dans les comptes dont l’enjeu individuel ne dépassait pas 100 M€ et qui n’avaient pas d’incidence significative de manière cumulée n’ont pas fait l’objet d’observations d’audit, mais ont néanmoins été signalées à la DGFiP.
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \255. Par la suite, la Cour a disposé de cinq jours francs pour examiner l’annexe des comptes de l’État de l’exercice 2015, obtenir les éléments justificatifs nécessaires et faire part, le cas échéant, de ses demandes de modification.
 
@@ -1200,21 +1141,17 @@ Source : Cour des comptes
 \261. Enfin, la Cour a examiné l’incidence sur les comptes de l’État de l’exercice 2015 des événements significatifs intervenus entre le 31 décembre 2015 et le 18 mai 2016, date d’approbation de l’acte de certification par la chambre du conseil.
 
 <!-- p. 67 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
 Annexe n° 1 : les comptes de l’exercice 2015 (hors annexe) .........................69 Annexe n° 2 : la position de la Cour sur les comptes des exercices 2006 à 2014 ....................................................................................................74
 
 <!-- p. 69 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : les comptes de l’exercice 2015 (hors annexe)
 
-##### Le bilan au 31 décembre 2015 (en M€)
-
 <!-- tableau id=p069-t266 pages=69 -->
-Le bilan au 31 décembre 2015 (en M€)
+- **Titre** : Le bilan au 31 décembre 2015 (en M€)
 
 |  | 31/12/2015 › Brut | 31/12/2015 › Amortissements Dépréciations | 31/12/2015 › Net | 31/12/2014 Retraité Net | 31/12/2013 Retraité Net |
 | --- | --- | --- | --- | --- | --- |
@@ -1269,12 +1206,9 @@ Le bilan au 31 décembre 2015 (en M€)
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-##### Le compte de résultat de 2015 (en M€)
 
 <!-- tableau id=p070-t194 pages=70 -->
-Le compte de résultat de 2015 (en M€)
+- **Titre** : Le compte de résultat de 2015 (en M€)
 
 |  | 2015 | 2014 retraité | 2013 retraité |
 | --- | --- | --- | --- |
@@ -1320,12 +1254,11 @@ Le compte de résultat de 2015 (en M€)
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p071-t176 pages=71 -->
-71
+- **Titre** : 71
 
 |  | 2015 | 2014 retraité | 2013 retraité |
 | --- | --- | --- | --- |
@@ -1360,12 +1293,9 @@ ANNEXES
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-##### Le tableau des flux de trésorerie de 2015 (en M€)
 
 <!-- tableau id=p072-t194 pages=72 -->
-Le tableau des flux de trésorerie de 2015 (en M€)
+- **Titre** : Le tableau des flux de trésorerie de 2015 (en M€)
 
 |  | 2015 | 2014 retraité | 2013 retraité |
 | --- | --- | --- | --- |
@@ -1414,16 +1344,13 @@ Le tableau des flux de trésorerie de 2015 (en M€)
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 73
 
-##### Les principaux engagements hors bilan au 31 décembre 2015 (en Md€)
-
 <!-- tableau id=p073-t207 pages=73 -->
-Les principaux engagements hors bilan au 31 décembre 2015 (en Md€)
+- **Titre** : Les principaux engagements hors bilan au 31 décembre 2015 (en Md€)
 
 | Engagements donnés | 2015 | 2014 retraité 2013 retraité |
 | --- | --- | --- |
@@ -1445,7 +1372,6 @@ Les principaux engagements hors bilan au 31 décembre 2015 (en Md€)
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 2 : la position de la Cour sur les comptes des exercices 2006 à 2014
 
@@ -1468,7 +1394,6 @@ Les principaux engagements hors bilan au 31 décembre 2015 (en Md€)
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2015 – mai 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

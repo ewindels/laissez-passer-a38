@@ -35,7 +35,6 @@ errata: []
 # VILLE ET LOGEMENT
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -199,7 +198,9 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » prévus à l'article 6 de la loi n°2009-135 du 9 février 2009 de programmation des finances publiques pour les années 2009-2012.
 
-<!-- tableau id=p011-t254 pages=11 unite="(en milliards d’euros)" -->
+<!-- tableau id=p011-t254 pages=11 -->
+- **Unité** : (en milliards d’euros)
+
 |  | LFI 2009 / LPFP 2009 hors CAS Pensions | LPFP 2010 hors CAS Pensions | LPFP 2011 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 7,58 | 7,24 | 7,22 |
@@ -208,7 +209,9 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 
 #### 2010 / PLAFOND DE LA MISSION
 
-<!-- tableau id=p011-t409 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t409 pages=11 -->
+- **Unité** : (en millions d’euros)
+
 |  | PLF 2010 au format LPFP (1) hors CAS Pensions | PLF 2010 (2) hors CAS Pensions | PLF 2010 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 7 854 | 7 705 | 7 705 |
@@ -375,10 +378,8 @@ L’année 2010 sera marquée par :
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -389,10 +390,8 @@ L’année 2010 sera marquée par :
 | Total |  | 1 681 620 | 1 097 728 430 | 1 099 410 050 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t426 pages=18 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -408,10 +407,8 @@ L’année 2010 sera marquée par :
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -422,10 +419,8 @@ L’année 2010 sera marquée par :
 | Total |  | 1 681 620 | 1 117 102 358 | 1 118 783 978 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t426 pages=19 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -439,10 +434,8 @@ L’année 2010 sera marquée par :
 <!-- p. 20 -->
 <!-- entete-page: 20 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -464,10 +457,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p021-t342 pages=21 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p021-t342 pages=21 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -478,10 +470,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | Coût total des dépenses fiscales3 |  | 15 | 15 | 30 |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (1)
-
-<!-- tableau id=p021-t506 pages=21 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+<!-- tableau id=p021-t506 pages=21 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -497,10 +488,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- p. 22 -->
 <!-- entete-page: 22 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (11)
-
-<!-- tableau id=p022-t137 pages=22-23 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (11)
+<!-- tableau id=p022-t137 pages=22-23 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (11)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -570,10 +560,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (11)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p024-t236 pages=24 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -726,7 +714,7 @@ La stratégie de prévention de l’exclusion et d’insertion des personnes vul
 #### INDICATEUR 1.1 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi
 
 <!-- tableau id=p031-t384 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,7 +732,7 @@ Sous-Indicateur 1 : Le public visé par ce sous-indicateur concerne les personne
 #### INDICATEUR 1.2 : Proportion des personnes hébergées suite à un appel au 115 et ayant reçu une réponse adaptée à leur demande d’hébergement
 
 <!-- tableau id=p032-t160 pages=32 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -758,7 +746,7 @@ Les « 115 » constituent une porte d'entrée parmi d'autres dans le dispositif 
 #### INDICATEUR 1.3 : Proportion de places en logement adapté par rapport au nombre de places d’hébergement (HI + HS)
 
 <!-- tableau id=p032-t432 pages=32 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -775,7 +763,7 @@ Ce sous-indicateur (nouveau) vise à observer et mesurer l’évolution du passa
 #### INDICATEUR 1.4 : Proportion de la dépense d’hôtel par rapport aux dépenses d’hébergement d’urgence (HU) et par rapport aux dépenses d’hébergement (HU - HI - HS)
 
 <!-- tableau id=p033-t160 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -790,7 +778,7 @@ Cet indicateur qui ne préjuge pas de l’effort global nécessaire en matière 
 #### INDICATEUR 1.5 : Ecart des coûts moyens régionaux de l’hébergement, pour chaque type d’hébergement (HS + HI)
 
 <!-- tableau id=p033-t445 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -804,7 +792,7 @@ Cet indicateur est stratégique mais son renseignement bute sur deux types de di
 #### INDICATEUR 1.6 : Part des ménages hébergés grâce à l’ALT1 (Allocation logement temporaire) dont le séjour est inférieur à six mois
 
 <!-- tableau id=p033-t696 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -823,7 +811,7 @@ Cet objectif procédait de la volonté de mettre en œuvre un plan d’action vi
 #### INDICATEUR 2.1 : Pourcentage des enfants de harkis inscrits dans le dispositif qui bénéficient d’un retour vers l’emploi
 
 <!-- tableau id=p034-t354 pages=34 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -839,10 +827,8 @@ Cet indicateur est calculé à partir des données remontées trimestriellement 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p035-t221 pages=35 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -862,10 +848,8 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- p. 36 -->
 <!-- entete-page: 36 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t173 pages=36 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -881,7 +865,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 1 000 000 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 200 000 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision de solde des engagements non couverts par des CP renvoie à des autorisations de programme engagées entre 2000 et 2006 qui n'ont pas encore fait l'objet de début de travaux. Un recensement est en cours auprès des services pour procéder si nécessaire à leur clôture comptable. La case (3) présente un montant d’engagements sur années antérieures n'intégrant pas les opérations dormantes ou clôturées au 23/09/09 ; à cette date, sur les 8 644 888 € initialement recensées au 31 décembre 2008 et mentionnées au RAP 2008, seul subsiste un montant de 4 567 408 € qui intègre les restes à payer sur opérations d'investissement et sur les engagements effectués par la Mission Interministérielle des Rapatriés (MIR). Pour ces derniers, un apurement des crédits en gestion sera réalisé. Le montant de la case (8) s’explique en partie (pour un montant de 2 281 888 €) par des opérations d'investissements qui font l'objet d'un examen en vue de leur paiement ou de leur clôture
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision de solde des engagements non couverts par des CP renvoie à des autorisations de programme engagées entre 2000 et 2006 qui n'ont pas encore fait l'objet de début de travaux. Un recensement est en cours auprès des services pour procéder si nécessaire à leur clôture comptable. La case (3) présente un montant d’engagements sur années antérieures n'intégrant pas les opérations dormantes ou clôturées au 23/09/09 ; à cette date, sur les 8 644 888 € initialement recensées au 31 décembre 2008 et mentionnées au RAP 2008, seul subsiste un montant de 4 567 408 € qui intègre les restes à payer sur opérations d'investissement et sur les engagements effectués par la Mission Interministérielle des Rapatriés (MIR). Pour ces derniers, un apurement des crédits en gestion sera réalisé. Le montant de la case (8) s’explique en partie (pour un montant de 2 281 888 €) par des opérations d'investissements qui font l'objet d'un examen en vue de leur paiement ou de leur clôture
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -889,10 +873,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Prévention de l’exclusion
-
 <!-- tableau id=p037-t207 pages=37 -->
-ACTION n° 01 : Prévention de l’exclusion
+- **Titre** : ACTION n° 01 : Prévention de l’exclusion
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -902,10 +884,8 @@ ACTION n° 01 : Prévention de l’exclusion
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p037-t346 pages=37 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -951,10 +931,8 @@ Ce financement de l'État équivaut au financement d’environ un tiers du budge
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p038-t616 pages=38 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1063,10 +1041,8 @@ En effet, l’AGLS est une aide mise en œuvre par l’État pour aider les gest
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t197 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1076,10 +1052,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu une subvention pour charges de service public à l’Institut de formation aux carrières administratives, sanitaires et sociales (IFCASS) de Dieppe d’un montant de 1,68 M€ en autorisations d’engagement et en crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « opérateurs » du projet annuel de performances. Un montant de 2 000 € est inscrit au titre des frais de justice du programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p042-t372 pages=42 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1134,10 +1108,8 @@ Les investissements dans les établissements de formation en travail social : 22
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p044-t338 pages=44 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1176,10 +1148,8 @@ Les mesures en faveur des harkis et de leurs familles ont  fait l’objet de la 
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p046-t221 pages=46 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1194,7 +1164,7 @@ La subvention pour charges de service public d’un montant de 1,68 M€ concern
 Avertissement
 
 <!-- tableau id=p046-t513 pages=46 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -1213,10 +1183,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p047-t165 pages=47 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1295,10 +1263,8 @@ Rapatriés
 
 Rapatriés
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p048-t617 pages=48 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1402,10 +1368,8 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t254 pages=54 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1414,10 +1378,8 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 | Total |  | 5 369 700 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t400 pages=54 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1431,10 +1393,8 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t255 pages=55 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1443,10 +1403,8 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 | Total |  | 4 945 372 500 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p055-t393 pages=55 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1458,10 +1416,8 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 <!-- p. 56 -->
 <!-- entete-page: 56 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p056-t237 pages=56 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1480,10 +1436,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p057-t342 pages=57 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p057-t342 pages=57 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1507,10 +1462,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p058-t236 pages=58 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1589,10 +1542,8 @@ Les aides personnelles au logement sont versées mensuellement aux bénéficiair
 
 Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés concernant les aides personnelles au logement.
 
-##### Tableau 1 : financement des aides personnelles au logement en 2008 (compte financier du FNAL arrêté au 31/12/2008)
-
 <!-- tableau id=p062-t175 pages=62 -->
-Tableau 1 : financement des aides personnelles au logement en 2008 (compte financier du FNAL arrêté au 31/12/2008)
+- **Titre** : Tableau 1 : financement des aides personnelles au logement en 2008 (compte financier du FNAL arrêté au 31/12/2008)
 
 |  |  | En M€ | En % |
 | --- | --- | --- | --- |
@@ -1608,10 +1559,8 @@ Tableau 1 : financement des aides personnelles au logement en 2008 (compte finan
 | › | dont régimes sociaux | 7 669 | 50,05 |
 <!-- /tableau -->
 
-##### Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2008
-
 <!-- tableau id=p062-t355 pages=62 -->
-Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2008
+- **Titre** : Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2008
 
 |  | Bénéficiaires (en milliers) |
 | --- | --- |
@@ -1621,10 +1570,8 @@ Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2008
 | Total | 6 314 |
 <!-- /tableau -->
 
-##### Tableau 3 : montants moyens mensuels des aides versées en décembre 2008
-
 <!-- tableau id=p062-t481 pages=62 -->
-Tableau 3 : montants moyens mensuels des aides versées en décembre 2008
+- **Titre** : Tableau 3 : montants moyens mensuels des aides versées en décembre 2008
 
 | En € | Montant moyen en locatif | Montant moyen en accession |
 | --- | --- | --- |
@@ -1676,7 +1623,7 @@ Objectif concourant aux politiques transversales suivantes :
 #### INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
 <!-- tableau id=p064-t546 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1716,7 +1663,7 @@ L’État doit également veiller à ce que les populations en grande difficult�
 #### INDICATEUR 2.1 : Pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement social
 
 <!-- tableau id=p065-t356 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1743,7 +1690,7 @@ La participation financière de l’État est essentielle pour le fonctionnement
 #### INDICATEUR 3.1 : Taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL)
 
 <!-- tableau id=p066-t267 pages=66 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1763,10 +1710,8 @@ Même si les demandes de renseignements et d'informations par téléphone demeur
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p067-t221 pages=67 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1780,10 +1725,8 @@ Le logement constituant désormais une attribution du ministre de l’écologie,
 <!-- p. 68 -->
 <!-- entete-page: 68 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p068-t170 pages=68 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1821,10 +1764,8 @@ non couverts par des paiements au 31/12/2008
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Aides personnelles
-
 <!-- tableau id=p069-t207 pages=69 -->
-ACTION n° 01 : Aides personnelles
+- **Titre** : ACTION n° 01 : Aides personnelles
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1834,10 +1775,8 @@ ACTION n° 01 : Aides personnelles
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p069-t343 pages=69 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1892,7 +1831,7 @@ L’évolution des prestations supportées par le FNAL dépend du niveau d’aug
 L’évolution des recettes du FNAL a été revue à la baisse par rapport aux prévisions initiales de 2009 pour tenir compte des effets de la crise économique et financière sur la masse salariale servant de base au calcul des cotisations employeurs.
 
 <!-- tableau id=p070-t387 pages=70 -->
-Les modalités d’équilibre du FNAL pour 2010 sont détaillées dans le tableau ci-après :
+- **Titre** : Les modalités d’équilibre du FNAL pour 2010 sont détaillées dans le tableau ci-après :
 
 |  | En M€ |
 | --- | --- |
@@ -1909,10 +1848,8 @@ Les modalités d’équilibre du FNAL pour 2010 sont détaillées dans le tablea
 | Contribution de l'État | 5 361 |
 <!-- /tableau -->
 
-#### ACTION n° 02 : Information relative au logement et accompagnement des publics en difficulté
-
 <!-- tableau id=p070-t630 pages=70 -->
-ACTION n° 02 : Information relative au logement et accompagnement des publics en difficulté
+- **Titre** : ACTION n° 02 : Information relative au logement et accompagnement des publics en difficulté
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1925,10 +1862,8 @@ ACTION n° 02 : Information relative au logement et accompagnement des publics e
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t197 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1990,10 +1925,8 @@ Information relative au logement et accompagnement des publics en difficulté
 
 Information relative au logement et accompagnement des publics en difficulté
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p072-t603 pages=72 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2142,10 +2075,8 @@ L’adaptation des logements aux besoins des personnes âgées et des personnes 
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p081-t254 pages=81 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2157,10 +2088,8 @@ L’adaptation des logements aux besoins des personnes âgées et des personnes 
 | Total |  | 22 825 300 | 492 000 000 | 514 825 300 | 130 000 |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p081-t446 pages=81 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2177,10 +2106,8 @@ L’adaptation des logements aux besoins des personnes âgées et des personnes 
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p082-t255 pages=82 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2192,10 +2119,8 @@ L’adaptation des logements aux besoins des personnes âgées et des personnes 
 | Total |  | 23 474 719 | 584 108 702 | 607 583 421 | 130 000 |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p082-t446 pages=82 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2210,10 +2135,8 @@ L’adaptation des logements aux besoins des personnes âgées et des personnes 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Développement et amélioration de l’offre de logement 83 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p083-t237 pages=83 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -2239,10 +2162,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (40)
-
-<!-- tableau id=p084-t342 pages=84-88 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (40)
+<!-- tableau id=p084-t342 pages=84-88 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (40)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -2463,10 +2385,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (40)
 <!-- p. 89 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Développement et amélioration de l’offre de logement 89 -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (2)
-
-<!-- tableau id=p089-t150 pages=89 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
+<!-- tableau id=p089-t150 pages=89 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -2482,10 +2403,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 | Coût total des dépenses fiscales |  | 21 | 23 | 24 |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p089-t381 pages=89 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p089-t381 pages=89 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -2507,10 +2427,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p090-t236 pages=90 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2706,7 +2624,7 @@ Par ailleurs, tout particulièrement dans les zones tendues, il convient d’agi
 #### INDICATEUR 1.1 : Fluidité du parc de logements sociaux
 
 <!-- tableau id=p099-t514 pages=99 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | 1-1-1 Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue | Unité › % | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2738,7 +2656,7 @@ Pour mémoire, on peut rappeler que le parc privé, qui comporte une proportion 
 #### INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux (en PLUS, PLAI et PLS) en zone tendue, moyennement tendue et détendue
 
 <!-- tableau id=p100-t393 pages=100 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2760,7 +2678,7 @@ Source des données : MEEDDM/DGALN
 #### INDICATEUR 1.3 : Pourcentage de logements privés conventionnés par l’Anah par zone (en zone tendue, moyennement tendue et détendue)
 
 <!-- tableau id=p100-t639 pages=100 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2785,7 +2703,7 @@ Source des données : Agence nationale de l’habitat (Anah).
 #### INDICATEUR 1.4 : Part des personnes relogées parmi les personnes désignées prioritaires par les commissions de médiation DALO et n’ayant pas refusé l’offre (en année civile)
 
 <!-- tableau id=p101-t229 pages=101 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2809,7 +2727,7 @@ Objectif concourant aux politiques transversales suivantes :
 #### INDICATEUR 2.1 : Pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches
 
 <!-- tableau id=p101-t740 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2840,7 +2758,7 @@ Objectif concourant aux politiques transversales suivantes :
 #### INDICATEUR 3.1 : Pourcentage des subventions accordées par l’Anah pour sortir d’une situation d’indignité par rapport au total des subventions accordées par l’Anah
 
 <!-- tableau id=p102-t625 pages=102 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2863,7 +2781,7 @@ Pour information : le nombre de logements ayant bénéficié de subventions Anah
 #### INDICATEUR 3.2 : Taux de logements aidés par l’Anah en vue d’une adaptation aux besoins des personnes âgées ou handicapées
 
 <!-- tableau id=p103-t189 pages=103 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2902,7 +2820,7 @@ Le dispositif permet d’aider à l’achat de la résidence principale des mén
 #### INDICATEUR 4.1 : Part des ménages primo-accédants sur le total des accédants
 
 <!-- tableau id=p104-t213 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2920,7 +2838,7 @@ Sources des données : ministère de l’écologie, de l’énergie, du dévelop
 #### INDICATEUR 4.2 : Part des bénéficiaires du PTZ à revenus modestes
 
 <!-- tableau id=p104-t448 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2949,7 +2867,7 @@ Les mesures prises par les pouvoirs publics pour enrayer l’évolution tendanci
 #### INDICATEUR 5.1 : Consommation énergétique globale des bâtiments
 
 <!-- tableau id=p105-t411 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2976,10 +2894,8 @@ Sources des données : observatoire de l’énergie - ministère de l’économi
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p106-t221 pages=106 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2996,10 +2912,8 @@ Le logement constituant désormais une attribution du ministre de l’écologie,
 <!-- p. 107 -->
 <!-- entete-page: PLF 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 107 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p107-t173 pages=107 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3015,7 +2929,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 530 000 000 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 1 699 260 900 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le total des AE engagées et non soldées par des CP s’élève à environ 3,2 Mds€ au 31 décembre 2008. Ce montant correspond aux restes à payer sur engagements antérieurs et ne doit pas être confondu avec la notion de dette. Il est issu du rapport annuel de performances du programme pour 2008. L’existence de tels restes à payer est essentiellement due à l’échelonnement des paiements inhérent à la réalisation de travaux. Cet échelonnement a tendance à s’étaler dans le temps du fait de la complexité croissante des opérations (mobilisation du foncier, normes techniques…). Ces restes à payer sont constitués notamment par le financement des aides à la pierre par l’État et par les opérations engagées par l’Agence nationale de l’habitat (Anah) avant 2009. Les CP demandés pour 2010 s’élèvent à 633,51 M€. Sur ce total, 570,88 M€ seront consacrés à la couverture des AE engagées antérieurement. Il convient de noter, à cet égard, qu’un certain nombre de dépenses (moyens de fonctionnement notamment) font l’objet, compte tenu de leur nature, d’une inscription en AE=CP. Concernant les actions pour lesquelles le montant des AE demandées diffère de celui des CP, le versement des CP est fonction du rythme d’avancement réel des opérations. Des indications plus précises sont fournies dans le volet justification des crédits par action avec notamment, le détail par sous-action présentant un paiement pluriannuel de ce reste à payer prévisionnel. Le montant des restes à payer au 31 décembre 2010 (cellule (8)) tient compte des crédits mentionnés ci-dessus mais aussi du transfert en 2009 et en 2010 de 400 M€ d’AE et de 313 M€ de CP depuis le programme 317 « Effort exceptionnel en faveur du logement et de la solidarité » de la mission « Plan de relance de l’économie » au titre des aides à la pierre pour le parc public, de l’humanisation des centres d’hébergement et du dispositif institué en faveur du développement du Pass-Foncier. Comme annoncé dans le projet annuel de performances pour 2009 du programme, l’Union d’économie sociale du logement (UESL) se substituant en grande partie à l’État pour le financement de l’Anah en conséquence de la loi n°2009-323 du 25 mars 2009, ce montant tient également compte du retrait et de l’annulation, à la clôture de l’exercice 2009, de 350 M€ d’AE correspondant aux paiements effectués par l’Anah en 2009 sur des engagements antérieurs au 1er janvier 20099. Par ailleurs, la reprise par l'Anah des opérations engagées par l'État au titre du transfert de compétences en matière de résorption de l’habitat insalubre et de l'humanisation des centres d'hébergement aura également pour conséquence de diminuer le montant des restes à payer au 31 décembre 2010 d’un montant estimé à 50 M€. Enfin, le montant de ces restes à payer intègre les AE qui ont été annulées dans le système d’information NDL depuis 2006, mais qui n’ont pas été prises en compte dans les rapports annuels de performances annexés aux lois de règlement puisque ces AE ne peuvent être réparties par actions et catégories. Leur montant, soit 220,5 M€, correspond aux différences constatées entre les AE figurant dans les rapports annuels de performances et les AE inscrites dans les lois de règlement, soit :
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le total des AE engagées et non soldées par des CP s’élève à environ 3,2 Mds€ au 31 décembre 2008. Ce montant correspond aux restes à payer sur engagements antérieurs et ne doit pas être confondu avec la notion de dette. Il est issu du rapport annuel de performances du programme pour 2008. L’existence de tels restes à payer est essentiellement due à l’échelonnement des paiements inhérent à la réalisation de travaux. Cet échelonnement a tendance à s’étaler dans le temps du fait de la complexité croissante des opérations (mobilisation du foncier, normes techniques…). Ces restes à payer sont constitués notamment par le financement des aides à la pierre par l’État et par les opérations engagées par l’Agence nationale de l’habitat (Anah) avant 2009. Les CP demandés pour 2010 s’élèvent à 633,51 M€. Sur ce total, 570,88 M€ seront consacrés à la couverture des AE engagées antérieurement. Il convient de noter, à cet égard, qu’un certain nombre de dépenses (moyens de fonctionnement notamment) font l’objet, compte tenu de leur nature, d’une inscription en AE=CP. Concernant les actions pour lesquelles le montant des AE demandées diffère de celui des CP, le versement des CP est fonction du rythme d’avancement réel des opérations. Des indications plus précises sont fournies dans le volet justification des crédits par action avec notamment, le détail par sous-action présentant un paiement pluriannuel de ce reste à payer prévisionnel. Le montant des restes à payer au 31 décembre 2010 (cellule (8)) tient compte des crédits mentionnés ci-dessus mais aussi du transfert en 2009 et en 2010 de 400 M€ d’AE et de 313 M€ de CP depuis le programme 317 « Effort exceptionnel en faveur du logement et de la solidarité » de la mission « Plan de relance de l’économie » au titre des aides à la pierre pour le parc public, de l’humanisation des centres d’hébergement et du dispositif institué en faveur du développement du Pass-Foncier. Comme annoncé dans le projet annuel de performances pour 2009 du programme, l’Union d’économie sociale du logement (UESL) se substituant en grande partie à l’État pour le financement de l’Anah en conséquence de la loi n°2009-323 du 25 mars 2009, ce montant tient également compte du retrait et de l’annulation, à la clôture de l’exercice 2009, de 350 M€ d’AE correspondant aux paiements effectués par l’Anah en 2009 sur des engagements antérieurs au 1er janvier 20099. Par ailleurs, la reprise par l'Anah des opérations engagées par l'État au titre du transfert de compétences en matière de résorption de l’habitat insalubre et de l'humanisation des centres d'hébergement aura également pour conséquence de diminuer le montant des restes à payer au 31 décembre 2010 d’un montant estimé à 50 M€. Enfin, le montant de ces restes à payer intègre les AE qui ont été annulées dans le système d’information NDL depuis 2006, mais qui n’ont pas été prises en compte dans les rapports annuels de performances annexés aux lois de règlement puisque ces AE ne peuvent être réparties par actions et catégories. Leur montant, soit 220,5 M€, correspond aux différences constatées entre les AE figurant dans les rapports annuels de performances et les AE inscrites dans les lois de règlement, soit :
 <!-- /tableau -->
 
 <!-- p. 108 -->
@@ -3034,10 +2948,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Construction locative et amélioration du parc
-
 <!-- tableau id=p109-t207 pages=109 -->
-ACTION n° 01 : Construction locative et amélioration du parc
+- **Titre** : ACTION n° 01 : Construction locative et amélioration du parc
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3047,10 +2959,8 @@ ACTION n° 01 : Construction locative et amélioration du parc
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p109-t346 pages=109 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3059,10 +2969,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 L’action « Construction locative et amélioration du parc » regroupe les crédits que l’État consacre à l’Agence nationale de l’habitat (Anah), au développement et à l’amélioration du parc locatif social et à l’accueil des gens du voyage. Amélioration du parc privé : Il est prévu une subvention pour charges de service public à l’Anah d’un montant de 4,22 M€ en AE=CP. Cette dotation est destinée à couvrir une partie des dépenses de fonctionnement de l’Agence, opérateur principal du présent programme. Une description détaillée de ses missions et de son budget est présentée dans la partie « Opérateurs » du présent document. La dotation prévue est inférieure au niveau de la dotation prévue en LFI 2009 (6 M€) puisqu’elle a été minorée de la masse salariale correspondant à 20 ETP transférés du plafond d’emploi de l’opérateur au plafond d’emploi du programme  217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». Ce transfert traduit l’évolution du pilotage régional de la politique de l’habitat privé, auparavant assuré par l’Anah au moyen de ses délégués régionaux et désormais pris en charge par le préfet de région.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p109-t608 pages=109 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3126,7 +3034,7 @@ En application de la loi n°2000-614 du 5 juillet 2000 relative à l'accueil et 
 <!-- /tableau -->
 
 <!-- tableau id=p111-t626 pages=111 -->
-Sur les 40 M€ de CP prévus pour 2010, 2 M€ (soit 5 %) devraient s’imputer sur des engagements opérés en 2010. Le solde, soit 38 M€, permettra le paiement d’opérations engagées antérieurement.
+- **Titre** : Sur les 40 M€ de CP prévus pour 2010, 2 M€ (soit 5 %) devraient s’imputer sur des engagements opérés en 2010. Le solde, soit 38 M€, permettra le paiement d’opérations engagées antérieurement.
 
 |  | Accueil des gens du voyage | Titre 6 – catégorie 63 |
 | --- | --- | --- |
@@ -3139,10 +3047,8 @@ Sur les 40 M€ de CP prévus pour 2010, 2 M€ (soit 5 %) devraient s’imputer
 <!-- p. 112 -->
 <!-- entete-page: 112 Développement et amélioration de l’offre de logement Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### ACTION n° 02 : Soutien à l’accession à la propriété
-
 <!-- tableau id=p112-t151 pages=112 -->
-ACTION n° 02 : Soutien à l’accession à la propriété
+- **Titre** : ACTION n° 02 : Soutien à l’accession à la propriété
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3152,10 +3058,8 @@ ACTION n° 02 : Soutien à l’accession à la propriété
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p112-t290 pages=112 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3177,10 +3081,8 @@ Depuis la suppression du fonds de garantie de l’accession sociale à la propri
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p112-t709 pages=112 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3202,10 +3104,8 @@ La loi n°2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t352 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3218,10 +3118,8 @@ Dans le domaine de l’habitat, peuvent être source de frais de contentieux :
 
 - la mise en œuvre du droit au logement opposable, - les recours de bénéficiaires de l’aide personnalisée au logement (APL), - l’application des réglementations en vigueur. Ces affaires génèrent le plus souvent peu de dépenses contentieuses, mais certaines d’entre elles comportent un risque plus sérieux pour le budget de l’État. L’évaluation du risque sur ces contentieux conduit à maintenir la dotation habituelle de 0,7 M€.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p113-t567 pages=113 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3256,7 +3154,7 @@ Par ailleurs, le ministère chargé du logement contribuera à la mise en œuvre
 Ces expérimentations ont pour objectif d’amener les professionnels de la construction à mettre au point des solutions techniques propres à favoriser la maîtrise de l’énergie dans les logements et les bâtiments. Pour mémoire, le secteur du bâtiment représente 45% de la consommation de l’énergie en France et 25% des émissions de CO2 liées à l’activité humaine. Au total, une dotation de 7 M€ en AE sera consacrée en 2010 au financement des démarches liées à la politique technique et à la qualité de la construction.
 
 <!-- tableau id=p114-t499 pages=114 -->
-En CP, la dotation prévue s'élève à 7 M€. Elle permettra de couvrir, à hauteur d'environ 20% les engagements 2010. Le solde sera consacré à la couverture des engagements antérieurs.
+- **Titre** : En CP, la dotation prévue s'élève à 7 M€. Elle permettra de couvrir, à hauteur d'environ 20% les engagements 2010. Le solde sera consacré à la couverture des engagements antérieurs.
 
 | Qualité de la construction | Titre 6 – catégorie 62 |
 | --- | --- |
@@ -3266,10 +3164,8 @@ En CP, la dotation prévue s'élève à 7 M€. Elle permettra de couvrir, à ha
 | Crédits de paiement à ouvrir après 2009 | 5 600 000 |
 <!-- /tableau -->
 
-#### ACTION n° 05 : Soutien
-
 <!-- tableau id=p114-t646 pages=114 -->
-ACTION n° 05 : Soutien
+- **Titre** : ACTION n° 05 : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3284,10 +3180,8 @@ Le logement constituant désormais une attribution du ministre de l’écologie,
 <!-- p. 115 -->
 <!-- entete-page: PLF 2010 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 115 -->
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p115-t258 pages=115 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3386,10 +3280,8 @@ Enfin, les frais de déplacement des membres des commissions sont remboursés gr
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p119-t221 pages=119 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3404,7 +3296,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p119-t427 pages=119 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -3420,10 +3312,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p119-t637 pages=119 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3502,7 +3392,7 @@ Auxquelles viennent s’ajouter l’humanisation des centres d’hébergement et
 | › Ingeniérie (dont MOUS insalubrité) |  |  |  |  |  |  |  | 11,00 M€ |
 | Fonctionnement |  |  |  |  |  |  |  | 21,0M€ |
 
-* Ces chiffres n’incluent pas les logements traités au titre de l’habitat indigne qui font, en général, l’objet d’un conventionnement social ou très social. Au total, le nombre total de logements conventionnés (social ou très social) devrait s’élever à plus de 14 000.
+- **Note** : * Ces chiffres n’incluent pas les logements traités au titre de l’habitat indigne qui font, en général, l’objet d’un conventionnement social ou très social. Au total, le nombre total de logements conventionnés (social ou très social) devrait s’élever à plus de 14 000.
 <!-- /tableau -->
 
 #### Lutte contre l’habitat indigne, insalubre et très dégradé
@@ -3555,10 +3445,9 @@ Les ressources annuelles de l’Anah sont donc majoritairement affectées à cou
 
 La fixation des capacités annuelles d’engagement tient compte des engagements contractés vis-à-vis des propriétaires et des collectivités et de leur soutenabilité financière par l’Anah pour les trois prochaines années au regard des ressources de l’Agence pour 2010 alimentées par une subvention de l’UESL de 480 M€ (le décret du 22 juin 2009 relatif aux emplois de la participation des employeurs à l’effort de construction pris en application de l’article L.313-3 du CCH résultant de la loi de mobilisation pour le logement et la lutte contre l’exclusion fait bénéficier l’agence d’un versement annuel de 480 M€ pour la période 2009-2011, l’UESL se substituant à l’État dans le financement de l’Anah), le produit de la taxe sur les logements vacants (TLV) estimée à 18 M€, une subvention de l’État de 4,2 M€ et la mobilisation de son fonds de roulement, ainsi que les 67 M€ de crédits de paiement attendus du ministère de la relance pour honorer les engagements pris par l’Anah au nom de l’État dans le cadre du plan de relance, qui a doté en 2009 l’agence d’un fonds exceptionnel de lutte contre l’habitat indigne et les dépenses d’énergie d’un montant de 200 M€ et d’une dotation de 20 M€ pour les actions en faveur de l’humanisation des centres d’hébergement). Ces moyens exceptionnels ont permis d’amplifier l’action de l’agence dans les domaines des travaux d’économie d’énergie pour les propriétaires à revenus modestes, du traitement des copropriétés en difficulté et d’accélérer certaines OPAH. Un éventuel reliquat 2009 de capacités de financement en faveur des mesures économies d’énergie pourrait être engagé en 2010. Ces recettes doivent permettre de couvrir en 2010 un budget d’intervention de 556,40 M€ et 21,00 M€ de fonctionnement. Il comportera les reports de 2009 au titre des délégations de compétence. Une réserve nationale de performance de l’ordre de 7% des crédits d’intervention sera instituée ; elle sera débloquée au fur et à mesure des besoins et de la situation de trésorerie.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p124-t725 pages=124-125 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p124-t725 pages=124-125 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3576,7 +3465,7 @@ La dotation prévue est inférieure au niveau de la dotation 2009 (6 M€) ayant
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p125-t333 pages=125 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3591,7 +3480,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p125-t510 pages=125 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3603,10 +3492,8 @@ Tableau de financement abrégé (en milliers d’euros)
 | Apport au fonds de roulement |  |  | Prélèvement sur le fonds de roulement | 83 170 | 8 001 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p125-t668 pages=125 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -3643,7 +3530,7 @@ La caisse de garantie du logement locatif social (CGLLS) a été créée par la 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p127-t231 pages=127 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3657,10 +3544,8 @@ Compte de résultat (en milliers d’euros)
 | Total : équilibre du CR | 169 425 | 154 600 | Total : équilibre du CR | 169 425 | 154 600 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p127-t414 pages=127 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -3746,10 +3631,8 @@ POLITIQUE DE LA VILLE
 <!-- p. 129 -->
 <!-- entete-page: PLF 2010 Développement et amélioration de l’offre de logement ANALYSE DES COÛTS Programme n° 135 129 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p129-t184 pages=129 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3880,10 +3763,8 @@ Dans un souci de cohérence et de lisibilité accrues, les programmes relatifs �
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p137-t254 pages=137 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3894,10 +3775,8 @@ Dans un souci de cohérence et de lisibilité accrues, les programmes relatifs �
 | Total |  | 50 100 000 | 200 000 | 671 022 864 | 721 322 864 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p137-t434 pages=137 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3913,10 +3792,8 @@ Dans un souci de cohérence et de lisibilité accrues, les programmes relatifs �
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p138-t255 pages=138 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3927,10 +3804,8 @@ Dans un souci de cohérence et de lisibilité accrues, les programmes relatifs �
 | Total |  | 59 647 770 | 192 230 | 709 732 570 | 769 572 570 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p138-t434 pages=138 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3944,10 +3819,8 @@ Dans un souci de cohérence et de lisibilité accrues, les programmes relatifs �
 <!-- p. 139 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 147 Politique de la ville 139 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p139-t237 pages=139 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -3974,10 +3847,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p140-t342 pages=140-141 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p140-t342 pages=140-141 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -4023,10 +3895,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- p. 141 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 147 Politique de la ville 141 -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (8)
-
-<!-- tableau id=p141-t294 pages=141-142 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (8)
+<!-- tableau id=p141-t294 pages=141-142 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (8)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -4080,10 +3951,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p143-t236 pages=143 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4308,7 +4177,7 @@ L’enjeu est de revitaliser les zones urbaines sensibles en y restaurant une vi
 #### INDICATEUR 1.1 : Écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p152-t415 pages=152 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4340,7 +4209,7 @@ Les établissements ont été localisés en fonction de leur adresse. Certains �
 #### INDICATEUR 1.2 : Écart entre l’évolution du nombre d’emplois salariés existants dans les ZFU et celui constaté dans les unités urbaines correspondantes
 
 <!-- tableau id=p153-t160 pages=153 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4361,7 +4230,7 @@ Instauré dans le cadre du plan de cohésion sociale et de la loi de programmati
 #### INDICATEUR 2.1 : Évolution des chances de "réussite scolaire" des élèves des ZUS
 
 <!-- tableau id=p154-t148 pages=154 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4402,7 +4271,7 @@ L’objectif de l’indicateur est de réduire significativement les écarts exi
 #### INDICATEUR 2.2 : Efficience de l’allocation de moyens consacrés à la réussite éducative et aux internats d’excellence.
 
 <!-- tableau id=p154-t672 pages=154 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4425,7 +4294,7 @@ Parmi les quartiers prioritaires de la politique de la ville, l’ANCSÉ et l’
 #### INDICATEUR 3.1 : Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales).
 
 <!-- tableau id=p155-t477 pages=155 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4449,7 +4318,7 @@ Les quartiers de catégorie 3 sont ceux dans lesquels les actions à mettre en �
 #### INDICATEUR 3.2 : Part des crédits mobilisés pour la rénovation urbaine selon le niveau de priorité des zones à rénover
 
 <!-- tableau id=p156-t160 pages=156 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4480,7 +4349,7 @@ Alors que le niveau de confort  des logements est, dans les zones urbaines sensi
 #### INDICATEUR 4.1 : Taux de couverture des démolitions par des reconstructions
 
 <!-- tableau id=p157-t148 pages=157 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4494,7 +4363,7 @@ Source : ANRU Source de données : secrétariat général du comité interminist
 #### INDICATEUR 4.2 : Respect de la programmation pour l’amélioration de l’habitat
 
 <!-- tableau id=p157-t348 pages=157 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4516,7 +4385,7 @@ Le conseil d’administration de l’agence nationale pour la rénovation urbain
 #### INDICATEUR 5.1 : Respect du calendrier d’engagement du PNRU
 
 <!-- tableau id=p157-t737 pages=157-158 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4538,7 +4407,7 @@ Sources des données : agence nationale pour la rénovation urbaine. Mode de cal
 #### INDICATEUR 5.2 : Evolution du coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine.
 
 <!-- tableau id=p158-t326 pages=158 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4569,10 +4438,8 @@ Source : origine ANRU et SG-CIV Explications sur la construction de l’indicate
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p159-t221 pages=159 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4588,7 +4455,7 @@ Source : origine ANRU et SG-CIV Explications sur la construction de l’indicate
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p159-t473 pages=159 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2009 | CP réalisés au 31/12/2009 | AE demandées pour 2010 | CP demandés pour 2010 | CP sur engage-ments à couvrir après 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4643,10 +4510,8 @@ Le tableau ci-dessous récapitule les crédits de paiement du PLF 2010 dédiés 
 <!-- p. 161 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 161 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p161-t173 pages=161 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -4662,7 +4527,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 40 794 221 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Sur le périmètre du programme 147 « politique de la ville » et de l’ex-programme 202 « rénovation urbaine », le montant des engagements antérieurs à 2008 présentant un reste à payer est estimé à 1,7 Md€ au 1er janvier 2009. Ce montant comprend les dettes de l’ex fonds d’intervention pour la ville (FIV), les dettes des projets de ville (GPV), ainsi que les autorisations d’engagement versées à l’ANRU au cours des années antérieures et non couvertes par des crédits de paiement. La loi de finances pour 2009 a ouvert 25 M€ pour couvrir les engagements FIV et GPV, et d’autre part, des reports d’un montant de 18,8 M€ ont été effectués à ce titre de l’exercice 2008 à l’exercice 2009. Sur le périmètre de l’ex programme 202 « rénovation urbaine », les restes à payer relatifs aux grands projets de ville-opérations de renouvellement urbain (GPV-ORU) devraient être retirés au 31 décembre 2009, soit par paiement, soit par annulation lorsque les opérations financées n’ont pas été menées à leur terme. Par ailleurs, le solde des engagements sur années antérieures au titre de l’ANRU, estimé au 31 décembre 2008 à environ 1,6 Md€ devrait faire en 2009 l’objet d’une annulation pour régularisation suite à la rénovation du « 1% logement » prévue dans la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion. En ce qui concerne l’ex-FIV investissement, les 51 M€ de restes à payer résiduels au 1er janvier 2009 devraient être résorbés par retrait des engagements sur des opérations qui n’ont pas abouti et par les ouvertures de crédits prévues de 2009 à 2011. Par conséquent, l’ouverture de 5 M€ de CP en 2010 et 2011 permettra d’apurer les restes à payer antérieurs à 2009. Enfin, le lancement de la rénovation des collèges dégradés par l’ANRU conduira à la création de restes à payer nouveaux à hauteur de 18 M€ au 31 décembre 2010. Le paiement de ces engagements devrait intervenir au cours des deux années suivantes.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Sur le périmètre du programme 147 « politique de la ville » et de l’ex-programme 202 « rénovation urbaine », le montant des engagements antérieurs à 2008 présentant un reste à payer est estimé à 1,7 Md€ au 1er janvier 2009. Ce montant comprend les dettes de l’ex fonds d’intervention pour la ville (FIV), les dettes des projets de ville (GPV), ainsi que les autorisations d’engagement versées à l’ANRU au cours des années antérieures et non couvertes par des crédits de paiement. La loi de finances pour 2009 a ouvert 25 M€ pour couvrir les engagements FIV et GPV, et d’autre part, des reports d’un montant de 18,8 M€ ont été effectués à ce titre de l’exercice 2008 à l’exercice 2009. Sur le périmètre de l’ex programme 202 « rénovation urbaine », les restes à payer relatifs aux grands projets de ville-opérations de renouvellement urbain (GPV-ORU) devraient être retirés au 31 décembre 2009, soit par paiement, soit par annulation lorsque les opérations financées n’ont pas été menées à leur terme. Par ailleurs, le solde des engagements sur années antérieures au titre de l’ANRU, estimé au 31 décembre 2008 à environ 1,6 Md€ devrait faire en 2009 l’objet d’une annulation pour régularisation suite à la rénovation du « 1% logement » prévue dans la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion. En ce qui concerne l’ex-FIV investissement, les 51 M€ de restes à payer résiduels au 1er janvier 2009 devraient être résorbés par retrait des engagements sur des opérations qui n’ont pas abouti et par les ouvertures de crédits prévues de 2009 à 2011. Par conséquent, l’ouverture de 5 M€ de CP en 2010 et 2011 permettra d’apurer les restes à payer antérieurs à 2009. Enfin, le lancement de la rénovation des collèges dégradés par l’ANRU conduira à la création de restes à payer nouveaux à hauteur de 18 M€ au 31 décembre 2010. Le paiement de ces engagements devrait intervenir au cours des deux années suivantes.
 <!-- /tableau -->
 
 <!-- p. 163 -->
@@ -4670,10 +4535,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Prévention et développement social
-
 <!-- tableau id=p163-t207 pages=163 -->
-ACTION n° 01 : Prévention et développement social
+- **Titre** : ACTION n° 01 : Prévention et développement social
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4683,20 +4546,16 @@ ACTION n° 01 : Prévention et développement social
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p163-t343 pages=163 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 0 |  |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p163-t434 pages=163 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4761,10 +4620,8 @@ Des crédits de paiement sont prévus pour assurer les restes à payer sur les o
 <!-- p. 165 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 165 -->
 
-#### ACTION n° 02 : Revitalisation économique et emploi
-
 <!-- tableau id=p165-t151 pages=165 -->
-ACTION n° 02 : Revitalisation économique et emploi
+- **Titre** : ACTION n° 02 : Revitalisation économique et emploi
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4774,10 +4631,8 @@ ACTION n° 02 : Revitalisation économique et emploi
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p165-t290 pages=165 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4788,10 +4643,8 @@ L’établissement public d’insertion de la défense (EPIDE) a été créé pa
 
 Cette somme concourt à un budget annuel de 85 M€ et permettra au titre de l’année 2010 d’optimiser le fonctionnement de l’EPIDE ; 2265 volontaires devraient être accueillis en fin d’année 2010 et 2430 en fin d’année 2011, avec pour objectif de diminuer de 12,5% sur trois ans le coût unitaire par volontaire. Une présentation de cet opérateur peut être consultée dans le projet annuel de performance du programme 102 de la « mission travail emploi », auquel il est rattaché à titre principal.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p165-t526 pages=165 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4847,10 +4700,8 @@ Ces crédits sont gérés de façon conjointe par le SG-CIV (0,4 M€) et l’AC
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p167-t197 pages=167 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4881,10 +4732,8 @@ SG-CIV ou le rapport de l’ONZUS et à l’organisation de manifestations telle
 <!-- p. 168 -->
 <!-- entete-page: 168 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p168-t154 pages=168 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4894,10 +4743,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Le montant des crédits demandés au titre de petites dépenses d’investissement nécessaires au fonctionnement du SG-CIV, telles que l’exploitation des applications « métiers » et de gestion, du réseau de télécommunications, l’acquisition de matériels informatiques et de logiciels ou le renouvellement du parc automobile est estimé à 0,2 M€ en autorisations d’engagement et en crédits de paiement.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p168-t314 pages=168 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4926,10 +4773,8 @@ L’ACSÉ dispose de crédits d’intervention pour financer des actions visant 
 <!-- p. 169 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 147 Politique de la ville 169 -->
 
-#### ACTION n° 04 : Rénovation urbaine et amélioration du cadre de vie
-
 <!-- tableau id=p169-t151 pages=169 -->
-ACTION n° 04 : Rénovation urbaine et amélioration du cadre de vie
+- **Titre** : ACTION n° 04 : Rénovation urbaine et amélioration du cadre de vie
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4939,10 +4784,8 @@ ACTION n° 04 : Rénovation urbaine et amélioration du cadre de vie
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p169-t290 pages=169 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4953,10 +4796,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 5 M€ en AE et CP sont destinés à couvrir une partie des dépenses de fonctionnement de l’agence nationale pour la rénovation urbaine (ANRU).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p169-t438 pages=169 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4980,10 +4821,8 @@ Cette dotation correspond à la mesure « démolition-reconstruction de 30 coll�
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p170-t221 pages=170 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4998,7 +4837,7 @@ En 2010, le programme « Politique de la ville » finance trois subventions pour
 Avertissement
 
 <!-- tableau id=p170-t477 pages=170 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -5014,10 +4853,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p170-t687 pages=170-171 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5164,10 +5001,9 @@ Dans le cadre de la dynamique « espoir banlieue », elle comprend : a. L’amé
 <!-- p. 178 -->
 <!-- entete-page: 178 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2010 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p178-t170 pages=178 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p178-t170 pages=178 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5190,7 +5026,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p178-t488 pages=178 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -5205,7 +5041,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p178-t665 pages=178 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -5222,18 +5058,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p179-t182 pages=179 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p179-t182 pages=179 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 18 127 | 9 145 | 440 620 | 1 190 | 469 082 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p179-t268 pages=179 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -5265,10 +5100,9 @@ Le cadre de ce programme est celui fixé par la loi du 1er août 2003 précitée
 <!-- p. 181 -->
 <!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 147 Politique de la ville 181 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p181-t144 pages=181 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p181-t144 pages=181 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5284,7 +5118,7 @@ L’ANRU mutualise les contributions financières de l’ Etat, de l’union d�
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p181-t478 pages=181 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -5299,7 +5133,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p181-t656 pages=181 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -5316,8 +5150,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p182-t182 pages=182 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p182-t182 pages=182 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5326,10 +5161,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 
 Une part significative des paiements effectués par l’agence correspond à des avances, dont le taux peut être porté à 30% depuis 2009. Les dépenses d’intervention inscrites dans les comptes de l’ANRU correspondent au paiement des acomptes et des soldes. C’est ainsi que pour le plan de relance, on estime que 150M€ seront payés sous forme d’avances et 50M€ sous forme d’acomptes et de soldes.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p182-t317 pages=182 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -5342,7 +5175,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p182-t533 pages=182 -->
-Crédits de paiement de la génération CPER 2000-2006 :
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006 :
 
 | CP demandés CP sur engagements pour 2010 à couvrir après 2010 Génération CPER 2007-2013 : CPER 2007-2013 AE engagées CP réalisés (rappel du montant au 31/12/2009 au 31/12/2009 initial) | AE demandées pour 2010 | CP demandés pour 2010 | CP sur engagements à couvrir après 2010 |
 | --- | --- | --- | --- |
@@ -5432,10 +5265,8 @@ Rénovation urbaine et amélioration du cadre de vie
 <!-- p. 184 -->
 <!-- entete-page: 184 Politique de la ville Programme n° 147 ANALYSE DES COÛTS PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p184-t184 pages=184 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

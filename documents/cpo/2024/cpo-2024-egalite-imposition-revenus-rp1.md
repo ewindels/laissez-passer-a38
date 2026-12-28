@@ -38,7 +38,6 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 2 - -->
 
 # SYNTHÈSE
 
@@ -64,7 +63,6 @@ Du fait des différences de situation et de leurs ajustements, le cumul des impo
 
 <!-- p. 3 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 3 - -->
 
 Or, la Constitution donne au législateur une importante latitude pour établir des différences de traitement entre catégories de revenus – le droit fiscal présentant un caractère « inégalitaire par essence » (O. Fouquet). Au-delà du contrôle constitutionnel de ces différences de traitement, et compte tenu de leurs enjeux économiques, leur recensement et l’évaluation régulière de leur opportunité sont donc indispensables.
 
@@ -84,7 +82,6 @@ Enfin, la création du PFU en 2018 introduit des distorsions en faveur des reven
 
 <!-- p. 4 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 4 - -->
 
 # SYNTHÈSE DES PROPOSITIONS
 
@@ -92,7 +89,6 @@ Proposition n° 1 : Enrichir progressivement le rapport Voies et moyens des prin
 
 <!-- p. 5 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 5 - -->
 
 # SOMMAIRE
 
@@ -123,7 +119,6 @@ Proposition n° 1 : Enrichir progressivement le rapport Voies et moyens des prin
 
 <!-- p. 6 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 6 - -->
 
 <!-- sommaire -->
   - 3.2. D’un point de vue économique, d’autres prélèvements obligatoires à caractère social peuvent entrer dans le champ des impositions des revenus — p. 29
@@ -146,7 +141,6 @@ Proposition n° 1 : Enrichir progressivement le rapport Voies et moyens des prin
 
 <!-- p. 7 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 7 - -->
 
 ### SECONDE PARTIE : ANALYSE DES DIFFÉRENCES DE TRAITEMENT ENTRE CATÉGORIES
 
@@ -173,7 +167,6 @@ Proposition n° 1 : Enrichir progressivement le rapport Voies et moyens des prin
 
 <!-- p. 8 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 8 - -->
 
 <!-- sommaire -->
   - 7.4. D’autres différences de traitement relatives aux revenus de remplacement gagneraient à faire l’objet d’évaluations intégrant des critères socio-économiques . — p. 94
@@ -191,7 +184,6 @@ Proposition n° 1 : Enrichir progressivement le rapport Voies et moyens des prin
 
 <!-- p. 9 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 9 - -->
 
 <!-- sommaire -->
 - ANNEXE I : SYNTHÈSE DES RÈGLES DE DÉTERMINATION DES REVENUS CÉDULAIRES — p. 112
@@ -228,7 +220,6 @@ Proposition n° 1 : Enrichir progressivement le rapport Voies et moyens des prin
 
 <!-- p. 10 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 10 - -->
 
 # INTRODUCTION
 
@@ -246,7 +237,6 @@ La seconde partie consiste en une analyse des différences de traitement existan
 
 <!-- p. 11 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 11 - -->
 
 Les différentes propositions du rapport visent à corriger les incohérences relevées en matière d’imposition des revenus au regard de l’objectif d’égalité des citoyens devant celle-ci. Si la suppression de certains dispositifs peut avoir pour effet d’augmenter ou de diminuer le rendement des impositions concernées, cet effet est incident et ne constitue pas un des objectifs du présent rapport.
 
@@ -262,7 +252,6 @@ Les rapporteurs ont eu la possibilité de bénéficier de données chiffrées no
 
 <!-- p. 12 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 12 - -->
 
 # PREMIÈRE PARTIE : ÉTAT DES LIEUX DE L’IMPOSITION DES REVENUS
 
@@ -275,15 +264,15 @@ Les impositions frappant les revenus qui sont recensées dans le code général 
 Toutefois, ces impositions trouvent à s’appliquer différemment à différentes catégories de revenus. Les grandes catégories juridiques utilisées par ces deux codes, ou cédules, comportent des recoupements partiels. Suivant une approche plus économique, l’ensemble de ces revenus2 peuvent être catégorisés en revenus du travail, revenus de remplacement, revenus du capital et revenus mixtes3 (cf. tableau 1).
 
 <!-- tableau id=p012-t401 pages=12 -->
-Tableau 1 : Différentes catégories de revenus imposables
+- **Titre** : Tableau 1 : Différentes catégories de revenus imposables
 
 | Catégorie d’impositions | Revenus du Revenus de remplacement travail | Revenus du capital | Revenus mixtes |
 | --- | --- | --- | --- |
 | Au regard du CGI | - Traitements et salaires<br>- Rentes viagères<br>- Pensions<br>- Indemnités journalières de sécurité sociale (IJSS)<br>- Allocations chômage<br>- Rémunération des dirigeants et de certains associés d’entreprises4 | - Revenus fonciers<br>- Revenus des capitaux mobiliers<br>- Plus-values de cession à titre onéreux | - Bénéfices industriels et commerciaux (BIC)<br>- Bénéfices des professions non commerciales (BNC)<br>- Bénéfices agricoles (BA) |
 | › Au regard du CSS | - Revenus d’activité hors revenus tirés<br>- Revenus de des remplacement entreprises individuelles | - Revenus du patrimoine<br>- Revenus de placement | Revenus d’activité tirés des entreprises individuelles |
-<!-- /tableau -->
 
-Source : Rapporteurs.
+- **Source** : Rapporteurs.
+<!-- /tableau -->
 
 [^2]: 2 À l’exception de certains types de revenus spécifiques, par exemple ceux réalisés à l’occasion des jeux d’argent, que la mission ne considère pas comme relevant de l’une des catégories économiques pré-identifiées. Ces revenus obéissent à des logiques économiques et juridiques très particulières et ne font pas partie du champ d’investigation de la mission.
 
@@ -293,7 +282,6 @@ Source : Rapporteurs.
 
 <!-- p. 13 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 13 - -->
 
 ## 1.2. Les personnes physiques sont redevables des impositions sur le revenu
 
@@ -317,7 +305,6 @@ En comptabilité nationale, la CSG représentait 141,6 Md€ de recettes fiscale
 
 <!-- p. 14 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 14 - -->
 
 # 2. L’impôt sur le revenu et la contribution exceptionnelle sur les hauts revenus sont régis par le principe d’un barème frappant indistinctement l’ensemble des revenus nets
 
@@ -347,7 +334,6 @@ Ces principes relatifs à la fixation de l’assiette de l’impôt sur le reven
 
 <!-- p. 15 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 15 - -->
 
 - « le bénéfice ou revenu imposable est constitué par l’excédent du produit brut […] sur les dépenses effectuées en vue de l’acquisition et de la conservation du revenu » (art. 13).
 
@@ -373,7 +359,6 @@ Ces décisions conduisent à adapter les principes énoncés aux articles 12 e
 
 <!-- p. 16 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 16 - -->
 
 Les règles de détermination de l’assiette des revenus imposables au sein de chaque catégorie de revenus peuvent, dans le respect du principe prévu par les articles 12 et 13, tenir compte d’autres considérations telles que la complexité administrative et les possibilités de contrôle, les stratégies d’arbitrage possibles des contribuables entre les différentes catégories de revenus ou l’existence d’autres prélèvements obligatoires sur les mêmes revenus (cf. encadré 1). Au-delà, le calcul de l’assiette peut être affecté par des considérations autres que la simple adaptation du principe au cas d’espèce, par exemple la possibilité dérogatoire de déduire certaines dépenses qui ne sont pourtant pas jugées nécessaires à l’acquisition des revenus, en vue de donner une incitation à leur réalisation13.
 
@@ -391,7 +376,6 @@ Source : Rapporteurs.
 
 <!-- p. 17 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 17 - -->
 
 ### 2.2.2. Le législateur classe les revenus en huit cédules aux règles propres, et établit parfois des différences de traitement entre revenus d’une même cédule
 
@@ -437,7 +421,6 @@ a. sommation des revenus nets par cédule pour obtenir le revenu brut global ;
 
 <!-- p. 18 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 18 - -->
 
 b. imputation des déficits éventuels selon les règles propres à chaque cédule ;
 
@@ -452,7 +435,7 @@ b. application au revenu imposable par part du barème progressif (cf. tableau 2
 c. multiplication de l’impôt dû par part par le nombre de parts fiscales du foyer, le résultat représentant en principe l’impôt dû par le foyer.
 
 <!-- tableau id=p018-t504 pages=18 -->
-Tableau 2 : Barème de calcul de l’impôt sur le revenu avant décote applicable aux revenus 2023
+- **Titre** : Tableau 2 : Barème de calcul de l’impôt sur le revenu avant décote applicable aux revenus 2023
 
 | Seuil d’entrée dans la tranche | Taux marginal applicable | Formule de calcul de l’impôt par part (𝑰𝒑𝒑) en euros à partir du revenu par part (𝑹𝒑𝒑) en euros |
 | --- | --- | --- |
@@ -461,9 +444,9 @@ Tableau 2 : Barème de calcul de l’impôt sur le revenu avant décote applicab
 | 28 797 € | 30 % | 𝐼𝑝𝑝= 0,30 × (𝑅𝑝𝑝– 28 797) + 1 925 = 0,30 × 𝑅𝑝𝑝 – 6 714 |
 | 82 341 € | 41 % | 𝐼𝑝𝑝= 0,41 × (𝑅𝑝𝑝– 82 341) + 17 988 = 0,41 × 𝑅𝑝𝑝 – 15 772 |
 | 177 106 € | 45 % | 𝐼𝑝𝑝= 0,45 × (𝑅𝑝𝑝– 177 106) + 56 842 = 0,45 × 𝑅𝑝𝑝 – 22 856 |
-<!-- /tableau -->
 
-Source : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2024 ; rapporteurs. Note de lecture : Pour un foyer dont le revenu par part est compris entre 82 341 € et 177 106 €, le taux marginal d’imposition est de 41 %. Dans la mesure où l’impôt dû au franchissement du seuil de 82 341 € en application du barème des tranches inférieures est de 17 988 €, l’impôt par part dû pour un foyer dont le revenu par part est compris dans cette tranche s’exprime de façon affine : 𝐼𝑝𝑝= 0,41 × (𝑅𝑝𝑝– 82 341) + 17 988 = 0,41 × 𝑅𝑝𝑝– 15 771.
+- **Source** : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2024 ; rapporteurs. Note de lecture : Pour un foyer dont le revenu par part est compris entre 82 341 € et 177 106 €, le taux marginal d’imposition est de 41 %. Dans la mesure où l’impôt dû au franchissement du seuil de 82 341 € en application du barème des tranches inférieures est de 17 988 €, l’impôt par part dû pour un foyer dont le revenu par part est compris dans cette tranche s’exprime de façon affine : 𝐼𝑝𝑝= 0,41 × (𝑅𝑝𝑝– 82 341) + 17 988 = 0,41 × 𝑅𝑝𝑝– 15 771.
+<!-- /tableau -->
 
 [^15]: 15 Cette situation concerne notamment les pensions versées, qui seront imposées la même année en tant que pensions dans les mains du créancier, ou les placements d’épargne dont seuls les fruits seront imposés.
 
@@ -471,14 +454,13 @@ Source : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 202
 
 <!-- p. 19 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 19 - -->
 
 En pratique, l’étape 4 peut être résumée en appliquant les formules du tableau 3, avant application du plafonnement du quotient familial et de la décote (cf. 2.4.1).
 
 Tableau 3 : Formule simplifiée de calcul de l’impôt dû sur les revenus 2023 (𝑰) en fonction du revenu net global (𝑹𝒑𝒑) et du nombre de part (N) avant décote et plafonnement du quotient
 
 <!-- tableau id=p019-t166 pages=19 -->
-familial
+- **Titre** : familial
 
 | Valeur du revenu par part (𝑹 = 𝑹 / 𝑵) 𝒑𝒑 𝑛𝑔 | Impôt sur le revenu brut (𝑰) |
 | --- | --- |
@@ -487,9 +469,9 @@ familial
 | › 28 797 < 𝑅 ⩽ 82 341 𝑝𝑝 | 𝐼 = 0,30 × 𝑅 – 6 714 × 𝑁 𝑝𝑝 |
 | › 82 341 < 𝑅 ⩽ 177 106 𝑝𝑝 | 𝐼 = 0,41 × 𝑅 – 15 772 × 𝑁 𝑝𝑝 |
 | › 𝑅 > 177 106 𝑝𝑝 | 𝐼 = 0,45 × 𝑅 – 22 856 × 𝑁 𝑝𝑝 |
-<!-- /tableau -->
 
-Source : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2024 ; rapporteurs.
+- **Source** : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2024 ; rapporteurs.
+<!-- /tableau -->
 
 ## 2.4. En pratique, le calcul de l’impôt sur le revenu est compliqué par de nombreuses dérogations
 
@@ -509,12 +491,11 @@ Les principaux mécanismes pouvant être cités sont les suivants :
 
 <!-- p. 20 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 20 - -->
 
 - la mise en œuvre après l’étape 4c d’une décote et le non-recouvrement de l’impôt dû en dessous du seuil de 61 € apprécié après décote. Ces deux mécanismes conjugués ont pour effet de réduire ou d’annuler l’impôt dû après application du barème en dessous d’un certain montant, afin de retarder l’entrée dans l’impôt des foyers à faibles revenus. L’effet de la décote dépend du statut du foyer fiscal, selon que celui-ci est composé ou non d’un couple soumis à imposition commune (cf. tableau 4).
 
 <!-- tableau id=p020-t220 pages=20 -->
-Tableau 4 : Modalités d’application de la décote et du seuil de non-recouvrement applicables aux revenus 2023, à partir de l’impôt dû avant décote (𝑰𝒂𝒅), pour obtenir l’impôt total (𝑰𝒕𝒐𝒕) en euros
+- **Titre** : Tableau 4 : Modalités d’application de la décote et du seuil de non-recouvrement applicables aux revenus 2023, à partir de l’impôt dû avant décote (𝑰𝒂𝒅), pour obtenir l’impôt total (𝑰𝒕𝒐𝒕) en euros
 
 | Foyers ne comportant pas de couple soumis à imposition commune | + | Foyers comportant un couple soumis à imposition commune | Foyers comportant un couple soumis à imposition commune |
 | --- | --- | --- | --- |
@@ -522,9 +503,9 @@ Tableau 4 : Modalités d’application de la décote et du seuil de non-recouvre
 | › 𝐼𝑎𝑑< 644 | 𝐼𝑡𝑜𝑡= 0 | 𝐼𝑎𝑑< 1 037 | 𝐼𝑡𝑜𝑡= 0 |
 | ›› 645 ⩽𝐼𝑎𝑑< 1 841 | 𝐼𝑡𝑜𝑡= 1,4525 𝐼𝑎𝑑− 873 | 1 039 ⩽𝐼𝑎𝑑< 3 191 | 𝐼𝑡𝑜𝑡= 1,4525 𝐼𝑎𝑑−1 444 |
 | ››› 𝐼𝑎𝑑⩾1 929 | 𝐼𝑡𝑜𝑡= 𝐼𝑎𝑑 | 𝐼𝑎𝑑⩾3 191 | 𝐼𝑡𝑜𝑡= 𝐼𝑎𝑑 |
-<!-- /tableau -->
 
-Source : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2023 ; rapporteurs.
+- **Source** : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2023 ; rapporteurs.
+<!-- /tableau -->
 
 En outre, l’impôt sur le revenu est complété par un prélèvement additionnel appelé « contribution exceptionnelle18 sur les hauts revenus (CEHR) ». Cet impôt est proche, dans ses effets, de la création de deux tranches supplémentaires au barème de l’impôt sur le revenu (tranche à 48 % sur les revenus compris entre 250 000 € et 500 000 € et 49 % au-delà).
 
@@ -548,12 +529,11 @@ Néanmoins, à la différence de l’impôt sur le revenu :
 
 <!-- p. 21 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 21 - -->
 
 Tableau 5 : Présentation simplifiée du barème résultant de l’application de l’impôt sur le revenu,
 
 <!-- tableau id=p021-t115 pages=21 -->
-incluant la décote, et de la CEHR, applicable en 2024 pour les revenus 2023
+- **Titre** : incluant la décote, et de la CEHR, applicable en 2024 pour les revenus 2023
 
 | Individu célibataire sans enfants › Seuil d’entrée | Individu célibataire sans enfants › Taux marginal | Couple soumis à imposition commune sans enfants › Seuil d’entrée (revenus du foyer) | Couple soumis à imposition commune sans enfants › Seuil d’entrée (par part fiscale) | Couple soumis à imposition commune sans enfants › Taux marginal |
 | --- | --- | --- | --- | --- |
@@ -565,9 +545,9 @@ incluant la décote, et de la CEHR, applicable en 2024 pour les revenus 2023
 | › 177 106 € | 45 % | 354 212 € | 177 106 € | 45 % |
 | › 250 000 € | 48 % | 500 000 € | 250 000 € | 48 % |
 | 500 000 € | 49 % | 1 000 000 € | 500 000 € | 49 % |
-<!-- /tableau -->
 
-Source : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2024 ; art. 223 sexies du CGI ; rapporteurs.
+- **Source** : Art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2024 ; art. 223 sexies du CGI ; rapporteurs.
+<!-- /tableau -->
 
 ### 2.4.2. L’impôt sur le revenu est en outre grevé de diverses dépenses fiscales
 
@@ -597,7 +577,6 @@ Les prélèvements sociaux forment un ensemble d’impositions sur les revenus b
 
 <!-- p. 22 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 22 - -->
 
 - 6,6 % sur les produits et mises de jeux ;
 - 9,2 % sur l’ensemble des autres revenus assujettis (activité, capital) ;
@@ -619,7 +598,7 @@ Introduite en 1991, elle a pour principal objectif d’assurer le financement de
 La CSG est organisée selon quatre familles de revenus : les revenus d’activité (article L. 136-1-1 du code de la Sécurité sociale – CSS) et de remplacement (L. 136-1-2), les revenus du patrimoine (L. 136-6), les produits de placement (L. 136-7) et les gains et mises de jeux (L. 136-7-1).  Aujourd’hui, la CSG est principalement affectée (cf. tableau 6) à la branche maladie (CNAM), à la branche famille (CNAF), au fonds de solidarité-vieillesse (FSV) et à la caisse nationale de solidarité pour l’autonomie (CNSA) mais est aussi en partie affectée, hors Sécurité sociale, à l’Unédic et à la caisse d’amortissement de la dette sociale (CADES). Elle est recouvrée par les Urssaf sur les revenus d’activité et par l’administration fiscale sur les revenus du patrimoine.
 
 <!-- tableau id=p022-t566 pages=22 -->
-Tableau 6 : Fractions de CSG affectées à la protection sociale (en %, en 2023)
+- **Titre** : Tableau 6 : Fractions de CSG affectées à la protection sociale (en %, en 2023)
 
 | Catégorie de revenus | Maladie | Famille | FSV | CNSA | UNEDIC | CADES | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -628,9 +607,9 @@ Tableau 6 : Fractions de CSG affectées à la protection sociale (en %, en 202
 | Chômage | 2,72 | - | - | 1,93 | - | 0,60 | 6,20 |
 | Capital | - | - | 6,67 | 1,93 | - | 0,60 | 9,20 |
 | Jeux | 5,3 | 0,68 | - | - | - | 0,22 | 6,20 |
-<!-- /tableau -->
 
-Source : Projet de loi d’approbation des comptes de la Sécurité sociale pour 2022. Note : FSV : fonds de solidarité vieillesse ; CNSA : caisse nationale de solidarité pour l’autonomie ; UNEDIC : union nationale interprofessionnelle pour l’emploi dans l’industrie et le commerce ; CADES : caisse d’amortissement de la dette sociale.
+- **Source** : Projet de loi d’approbation des comptes de la Sécurité sociale pour 2022. Note : FSV : fonds de solidarité vieillesse ; CNSA : caisse nationale de solidarité pour l’autonomie ; UNEDIC : union nationale interprofessionnelle pour l’emploi dans l’industrie et le commerce ; CADES : caisse d’amortissement de la dette sociale.
+<!-- /tableau -->
 
 [^20]: 20 Décision n° 96-384 DC du 19 décembre 1996 sur la LFSS 1997 et n° 2000-437 DC du 19 décembre 2000 sur la LFSS 2001.
 
@@ -638,7 +617,6 @@ Source : Projet de loi d’approbation des comptes de la Sécurité sociale pour
 
 <!-- p. 23 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 23 - -->
 
 La contribution sociale sur les revenus d’activité et de remplacement est prélevée à la source par les URSSAF. Les autres impositions constituant la CSG sont recouvertes sur rôle, distinctement de l’IR, par le réseau de la direction générale des finances publiques (DGFiP).
 
@@ -676,7 +654,6 @@ Les règles de prise en compte des charges nécessaires à l’acquisition des r
 
 <!-- p. 24 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 24 - -->
 
 Ainsi :
 
@@ -710,7 +687,6 @@ Les revenus de remplacement sont soumis à la CSG, bien que des exonérations su
 
 <!-- p. 25 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 25 - -->
 
 Bien que les prélèvements sociaux ne soient en principe pas personnalisés, des mécanismes d’exonération existent pour les revenus de remplacement. Ainsi, les pensions de retraite et d’invalidité29 ainsi que les allocations de chômage peuvent être exonérées de CSG (ainsi que de CRDS et, le cas échéant, de CASA) en fonction du nombre de parts fiscales du foyer au sens de l’impôt sur le revenu et du revenu fiscal de référence. Il en va de même pour l’application de taux réduits et intermédiaires sur les pensions30 et les allocations chômage (cf. 3.1.1.3). Aussi, lorsque les personnes bénéficiaires d’une pension de retraite ou d’invalidité sont titulaires d’un avantage non contributif de retraite ou d’invalidité, elles ne sont pas redevables de la CSG sur leurs pensions. D’autres revenus peuvent faire l’objet d’exonérations, comme les rentes viagères et les indemnités en capital en cas d’AT/MP. Depuis la LFSS 2021, les indemnités d’activité partielle et les indemnités journalières de sécurité sociale ne font plus l’objet de mesures d’exonération.
 
@@ -746,7 +722,6 @@ Enfin, certains produits de jeux (gains des machines à sous) sont également so
 
 <!-- p. 26 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 26 - -->
 
 ### 3.1.1.3. Les taux de CSG varient en fonction des catégories de revenus et de la situation des foyers fiscaux
 
@@ -765,7 +740,7 @@ Comme vu supra, en fonction de leur revenu et de leur nombre de parts, les foyer
 Tableau 7 : Seuils et taux d’assujettissement aux prélèvements sociaux sur les pensions de retraite
 
 <!-- tableau id=p026-t392 pages=26 -->
-et d’invalidité en 2023
+- **Titre** : et d’invalidité en 2023
 
 | Catégorie de foyer | Seuil d’entrée34 | Taux personnalisé › CSG | Taux personnalisé › CRDS | Taux personnalisé › CASA | Taux personnalisé › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -773,9 +748,9 @@ et d’invalidité en 2023
 | › Taux réduit | 12 230 € pour la première demi-part ; 3 101 € par demi-part supplémentaire | 3,8 % | 0,5 % | 0,0 % | 4,3 % |
 | ›› Taux médian | 15 988 € pour la première demi-part ; 4 054 € par demi-part supplémentaire35 | 6,6 % | 0,5 % | 0,3 % | 7,4 % |
 | ›› Taux normal | 24 812 € pour la première demi-part, 6 290 € par demi-part supplémentaire | 8,3 % | 0,5 % | 0,3 % | 9,1 % |
-<!-- /tableau -->
 
-Source : Art. L. 136-8 du code de la sécurité sociale.
+- **Source** : Art. L. 136-8 du code de la sécurité sociale.
+<!-- /tableau -->
 
 En ce qui concerne les revenus d’activité et de remplacement, l’articulation de la CSG avec l’impôt sur le revenu présente des spécificités. En effet, l’assiette de la CSG est constituée du revenu brut (minoré de l’abattement de 1,75 % présenté supra), à l’instar de celle des cotisations sociales. L’impôt sur le revenu est calculé sur la base du revenu net des cotisations sociales. Or, la CSG (comme la CRDS) n’a pas le caractère d’une cotisation sociale, et n’est donc pas en principe déductible de l’assiette de l’IR. Par exception, une fraction de l’assiette de la CSG est déductible, selon les règles présentées dans le tableau 8.
 
@@ -787,12 +762,11 @@ En ce qui concerne les revenus d’activité et de remplacement, l’articulatio
 
 <!-- p. 27 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 27 - -->
 
 Tableau 8 : Fractions de CSG sur les revenus d’activité et de remplacement déductibles par
 
 <!-- tableau id=p027-t115 pages=27 -->
-catégorie de revenus
+- **Titre** : catégorie de revenus
 
 | Catégorie de revenus | Taux de CSG › Total | Taux de CSG › Dont non déductible | Taux de CSG › Dont déductible |
 | --- | --- | --- | --- |
@@ -802,9 +776,9 @@ catégorie de revenus
 | › Revenus de remplacement hors pensions | 6,2 % |  | 3,8 % |
 | › Pensions et chômage, taux réduit | 3,8 % | 0,0 % | 3,8 % |
 | › Pensions et chômage, taux zéro | 0,0 % |  | 0,0 % |
-<!-- /tableau -->
 
-Source : Art. 154 quinquies du code général des impôts ; rapporteurs.
+- **Source** : Art. 154 quinquies du code général des impôts ; rapporteurs.
+<!-- /tableau -->
 
 ### 3.1.2. La contribution à la réduction de la dette sociale (CRDS) est un impôt à la logique universelle renforcée
 
@@ -838,7 +812,6 @@ En revanche, l’assiette de la CRDS inclut des revenus de remplacement exclus d
 
 <!-- p. 28 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 28 - -->
 
 - les prestations familiales comme les AF, la PAJE, l’allocation de rentrée scolaire et aussi les prestations extralégales ;
 
@@ -874,7 +847,6 @@ La contribution additionnelle de solidarité et d’autonomie (CASA) est prélev
 
 <!-- p. 29 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 29 - -->
 
 Elle bénéficie des mêmes règles d’exonération que la CSG et la CRDS sur les pensions de retraites de foyers fiscaux répondant aux conditions de revenus.
 
@@ -900,7 +872,6 @@ Certaines cotisations sociales revêtent un caractère principalement contributi
 
 <!-- p. 30 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 30 - -->
 
 ### En revanche, certains versements peuvent être considérées comme principalement non contributifs et échapper à la logique de cotisation. Il s’agit en particulier :
 
@@ -915,7 +886,7 @@ La direction générale du Trésor a évalué le taux de contributivité des pri
 Tableau 9 : Part des prestations contributives parmi l’ensemble des prestations versées par les
 
 <!-- tableau id=p030-t496 pages=30 -->
-différents régimes de protection sociale en France en 2014
+- **Titre** : différents régimes de protection sociale en France en 2014
 
 | Risque | Taux de contributivité en 2014 |
 | --- | --- |
@@ -923,9 +894,9 @@ différents régimes de protection sociale en France en 2014
 | › Famille | 13 % |
 | › Chômage | 87 % |
 | › Vieillesse | 96 % |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor, « Pour une clarification de la contributivité de la protection sociale », La lettre Trésor-Éco, n° 200, juin 2017.
+- **Source** : Direction générale du Trésor, « Pour une clarification de la contributivité de la protection sociale », La lettre Trésor-Éco, n° 200, juin 2017.
+<!-- /tableau -->
 
 Enfin, si, en droit, une partie des cotisations sociales liées au travail salarié est due par l’employeur alors qu’une autre pèse sur le salarié, cette distinction est sans objet d’un point de vue économique, au moins à moyen terme44.
 
@@ -941,7 +912,6 @@ Enfin, si, en droit, une partie des cotisations sociales liées au travail salar
 
 <!-- p. 31 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 31 - -->
 
 L’assiette des cotisations sociales admet certaines exonérations. Les cotisations sont assises sur les revenus d’activité tels qu’ils sont pris en compte pour la détermination de l’assiette de la CSG, sauf dispositions expresses contraires (L.242-1 du CSS). Ainsi, entrent dans l’assiette des cotisations :
 
@@ -979,10 +949,9 @@ Plusieurs dérogations à ces principes ont été introduites, notamment dans le
 
 <!-- p. 32 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 32 - -->
 
 <!-- tableau id=p032-t103 pages=32 -->
-Tableau 10 : Taux des principales cotisations sociales des salariés du privé (au-dessus de 3,5 SMIC)
+- **Titre** : Tableau 10 : Taux des principales cotisations sociales des salariés du privé (au-dessus de 3,5 SMIC)
 
 | Cotisation | Totalité du revenu › Employeur | Totalité du revenu › Salarié | Sous plafond46 › Employeur | Sous plafond46 › Salarié |
 | --- | --- | --- | --- | --- |
@@ -993,9 +962,9 @@ Tableau 10 : Taux des principales cotisations sociales des salariés du privé (
 | ›› Chômage | - | - | 4,05 %48 | - |
 | ››› AGS | - | - | 0,15 % | - |
 | ›› Retraite complémentaire (AGIRC-ARRCO)49 | - | - | 14,77 % | 9,88 % |
-<!-- /tableau -->
 
-Source : PLACSS 2022.
+- **Source** : PLACSS 2022.
+<!-- /tableau -->
 
 Pour les travailleurs indépendants, le régime de cotisations a été adapté. Il repose sur la même base que l’impôt sur le revenu (bénéfice net imposable) ou, le cas échéant, sur une adaptation du régime IS. Le principe est une montée en puissance progressive des cotisations en fonction des années d’activité. Un professionnel libéral est soumis à deux cotisations non-contributives :
 
@@ -1027,7 +996,6 @@ Par ailleurs, un régime dit « micro-social » a été mis en place pour certai
 
 <!-- p. 33 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 33 - -->
 
 ### 3.2.2. D’autres prélèvements sur les revenus existent, notamment sur les revenus du travail
 
@@ -1063,7 +1031,6 @@ En complément, des contributions ad hoc ont été créées :
 
 <!-- p. 34 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 34 - -->
 
 ## 3.3. Synthèse des prélèvements de la sphère sociale
 
@@ -1085,7 +1052,6 @@ Les graphiques 3 et 4 présentent la même information, en distinguant cette
 
 <!-- p. 35 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 35 - -->
 
 Graphique 1 : Taux cumulé de prélèvement de la sphère sociale sur les salaires bruts à la charge du salarié et de l’employeur
 
@@ -1225,7 +1191,6 @@ Source : Rapporteurs. Note de lecture : Pour un salaire brut de 100 000 �
 
 <!-- p. 36 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 36 - -->
 
 Graphique 2 : Taux cumulé de prélèvement de la sphère sociale sur les salaires bruts à la charge du salarié et de l’employeur
 
@@ -1347,7 +1312,6 @@ Source : Rapporteurs. Note de lecture : Pour un salaire brut de 40 000 €
 
 <!-- p. 37 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 37 - -->
 
 Graphique 3 : Taux cumulé de prélèvements contributifs et non contributifs de la sphère sociale
 
@@ -1485,7 +1449,6 @@ Source : Rapporteurs. Note de lecture : Pour un salaire brut de 100 000 �
 
 <!-- p. 38 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 38 - -->
 
 Graphique 4 : Taux cumulé de prélèvement contributifs et non contributifs de la sphère sociale (focus sur les rémunérations brutes inférieures
 
@@ -1605,7 +1568,6 @@ Source : Rapporteurs. Note de lecture : pour un salaire brut de 40 000 €
 
 <!-- p. 39 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 39 - -->
 
 # 4. L’étude des impositions cumulées, sous un angle économique, fait apparaître des disparités importantes selon la nature des revenus
 
@@ -1636,7 +1598,6 @@ Il en résulte, pour un individu percevant 20 fois le salaire moyen en France, u
 
 <!-- p. 40 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 40 - -->
 
 - un raffinement du périmètre d’imposition au numérateur et des revenus considérés au dénominateur ;
 
@@ -1651,7 +1612,7 @@ Il en résulte, pour un individu percevant 20 fois le salaire moyen en France, u
 Les rapporteurs maintiennent l’hypothèse de foyers constitués d’un individu célibataire, et limitent leur étude à des cas-types dont l’intégralité des revenus est de même nature (dividendes, salaires, etc.). Les cas-types étudiés correspondent à des individus percevant un revenu, net de tous impôts, égal à celui de travailleurs salariés gagnant le SMIC, 0,75 salaire moyen, 1 salaire moyen, 2,5 salaires moyens, 5 salaires moyens ou 20 salaires moyens. Les niveaux de revenus bruts et les salaires correspondants aux cas-types retenus sont recensés au tableau 11 ci-dessous.
 
 <!-- tableau id=p040-t437 pages=40 -->
-Tableau 11 : Position des différents niveaux de revenus utilisés pour les comparaisons suivantes
+- **Titre** : Tableau 11 : Position des différents niveaux de revenus utilisés pour les comparaisons suivantes
 
 | Nombre de salaires moyens | Nombre de SMIC | Revenu brut pour un travailleur | Position sur l’échelle des salaires | Revenus « supernets » après IR-CEHR |
 | --- | --- | --- | --- | --- |
@@ -1661,9 +1622,9 @@ Tableau 11 : Position des différents niveaux de revenus utilisés pour les comp
 | ›› 2,5 SM | 5,46 SMIC | 109 980 € | 97e centile | 69 231 € |
 | ›› 5 SM | 10,92 SMIC | 219 960 € | 100e centile | 121 738 € |
 | ›› 20 SM | 43,67 SMIC | 879 840 € | 100e centile | 415 195 € |
-<!-- /tableau -->
 
-Source : Rapporteurs. Position sur l’échelle des salaires : observatoire des inégalités.
+- **Source** : Rapporteurs. Position sur l’échelle des salaires : observatoire des inégalités.
+<!-- /tableau -->
 
 Pour garantir une cohérence entre les différents types de revenus, les cas-types sont alignés sur le revenu « supernet après IR et CEHR ». Ainsi, par exemple, les taux de prélèvements pour un individu dont le revenu est constitué à 100 % de dividendes, de revenus fonciers, ou de revenus du travail indépendant, les taux d’imposition sont calculés pour un niveau de revenu assurant à chaque fois un salaire « supernet » après tous impôts de 31 506 €55. Ces différents niveaux de revenus correspondent par exemple à un salaire brut de 43 992 € pour un travailleur salarié, à un résultat avant impôts et cotisations sociales de 41 590 € pour un travailleur indépendant réglementé, à des revenus fonciers de 45 770 €, ou à des dividendes imposés au barème de 38 915 €.
 
@@ -1671,7 +1632,6 @@ Pour garantir une cohérence entre les différents types de revenus, les cas-typ
 
 <!-- p. 41 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 41 - -->
 
 ### 4.2.2. Il est ensuite calculé un taux d’imposition économique, indépendant des conventions juridiques
 
@@ -1707,7 +1667,6 @@ En ce qui concerne les revenus du travail, pour le calcul des taux d’impositio
 
 <!-- p. 42 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 42 - -->
 
 - les divers autres prélèvements sur le salaire brut : contribution au fonds national d’action logement, contribution au dialogue social, versement mobilité, taxe d’apprentissage, participation à la formation professionnelle, participation à l’effort de construction58.
 
@@ -1741,7 +1700,6 @@ D’une part, à l’instar de l’OCDE, pour le calcul du taux d’imposition �
 
 <!-- p. 43 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 43 - -->
 
 En revanche, la prise en compte de l’impôt sur les sociétés est plus complexe, s’agissant des plus-values de cession de droits sociaux. En effet, une partie de la valeur du droit réside dans les capitaux propres de l’entreprise : ceux-ci sont réduits par l’impôt sur les sociétés, qui frappe également les résultats non distribués. En revanche, la valorisation des titres dépend également de mécanismes spéculatifs, qui sont quant à eux indépendants de l’impôt sur les sociétés acquitté. La mission présente donc séparément les plus-values selon deux scénarios stylisés :
 
@@ -1773,7 +1731,6 @@ Pour le calcul du taux d’imposition économique sur les plus-values, trois sc�
 
 <!-- p. 44 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 44 - -->
 
 Pour le calcul du taux d’imposition économique sur les coupons d’obligations, deux scénarios sont étudiés :
 
@@ -1801,7 +1758,6 @@ S’agissant des dividendes, les effets cumulés de l’impôt sur les société
 
 <!-- p. 45 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 45 - -->
 
 Graphique 5 : Comparaison entre les taux d’imposition moyens des dividendes, des revenus fonciers et des revenus du travail salarié
 
@@ -1841,7 +1797,6 @@ Source : Rapporteurs. L’hypothèse est faite que la personne percevant des div
 
 <!-- p. 46 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 46 - -->
 
 ## 4.4. Parmi les revenus du travail, il est possible d’optimiser fortement le taux d’imposition en dessous du salaire moyen par le versement de rémunérations défiscalisées
 
@@ -1889,7 +1844,6 @@ Toutefois, le principal écart entre professions libérales et salariés ne rés
 
 <!-- p. 47 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 47 - -->
 
 Graphique 7 : Répartition du revenu superbrut entre revenu disponible, cotisations contributives
 
@@ -1952,7 +1906,6 @@ Les rapporteurs ont simulé le cas d’un salarié dont la rémunération serait
 
 <!-- p. 48 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 48 - -->
 
 En faisant l’hypothèse que l’employeur est une entreprise de plus de 250 salariés, de telles optimisations permettent de faire baisser le taux d’imposition économique jusqu’à 12 points (cf. parties « salarié optimisé » du graphique 6 et du graphique 7 supra). L’avantage tiré de ces optimisations est nul au SMIC ; il croît rapidement jusqu’à une rémunération « brute » incluant l’ensemble des avantages (salaire brut + PPV + intéressement) à hauteur de 27 600 € où il atteint 12,49 %. À ce montant la substitution d’une prime de partage de la valeur à une partie du salaire permet d’augmenter la rémunération, tout en évitant tout paiement de cotisations et d’impôts supplémentaires, sous l’effet cumulé de la réduction générale de cotisations et de la défiscalisation de la prime. L’avantage se réduit progressivement avec le revenu, jusqu’ 46 000 € de rémunération brute y inclus les avantages.
 
@@ -1984,7 +1937,6 @@ Pour les coupons et les plus-values, les cas-types correspondent à ceux décrit
 
 <!-- p. 49 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 49 - -->
 
 - pour les plus-values de cessions immobilières, le cas d’une opération d’achat-vente d’un bien immobilier dans le centre de Paris acheté début 2001 ou début 2014 et revendu en fin 2023 ;
 
@@ -2010,7 +1962,6 @@ La comparaison fait apparaître des taux d’imposition très fortement hétéro
 
 <!-- p. 50 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 50 - -->
 
 Graphique 8 : Taux d’imposition applicables à différentes catégories de revenus du capital
 
@@ -2102,7 +2053,6 @@ Enfin, le graphique 9 illustre les effets du PFU sur l’imposition des dividend
 
 <!-- p. 51 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 51 - -->
 
 Graphique 9 : Effet de l’option pour le barème ou pour le PFU sur l’imposition des dividendes
 
@@ -2163,7 +2113,6 @@ In fine, la forte hétérogénéité des taux d’imposition économique sur les
 
 <!-- p. 52 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 52 - -->
 
 # 5. La jurisprudence du Conseil constitutionnel donne au législateur une importante latitude pour établir des différences de traitement entre catégories de revenus65
 
@@ -2191,7 +2140,6 @@ La jurisprudence du Conseil constitutionnel retient que le législateur ne peut,
 
 <!-- p. 53 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 53 - -->
 
 - l’assiette : le Conseil constitutionnel s’assure que les revenus ou les biens taxés sont réellement disponibles69 et peut censurer des dispositions relatives au calcul de l’assiette qui n’apprécieraient pas suffisamment la capacité contributive, par exemple un impôt sur les plus-values qui ne tiendrait pas compte de l’érosion monétaire parce qu’il serait assis sur une base brute70. Il se reconnaît par ailleurs un pouvoir de contrôle sur la pertinence du choix de l’assiette taxable. Toutefois des censures sur ce fondement sont exceptionnelles71. En matière d’imposition sur les revenus, tous types de revenus peuvent être inclus dans l’assiette, y compris par exemple des indemnités de réparation d’un préjudice72 ou des revenus exceptionnels, que le législateur peut alors décider d’étaler sur une durée qui n’a pas à être corrélée au temps nécessaire à leur acquisition73. Enfin, le Conseil constitutionnel refuse de donner valeur constitutionnelle à l’article 13 du CGI, et retient donc que « concernant l’appréciation des facultés contributives, le Conseil constitutionnel n’exige pas que l’imposition porte toujours sur un revenu net74 ».
 
@@ -2219,7 +2167,6 @@ Les deux principes d’égalité devant la loi et devant les charges publiques, 
 
 <!-- p. 54 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 54 - -->
 
 ## 5.2. Le législateur peut tenir compte de différences objectives de situation ou de considérations d’intérêt général, tant que celles-ci sont cohérentes avec l’objectif poursuivi
 
@@ -2239,7 +2186,6 @@ Dans le premier cas, le Conseil constitutionnel contrôle l’existence d’une 
 
 <!-- p. 55 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 55 - -->
 
 Quel que soit le motif de dérogation, le Conseil constitutionnel procède à un contrôle de cohérence de la différence instituée par rapport à l’objet de la loi. Ce contrôle se distingue lui-même en deux branches :
 
@@ -2259,7 +2205,6 @@ Malgré l’affirmation par le Conseil constitutionnel de ces critères, le cont
 
 <!-- p. 56 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 56 - -->
 
 En premier lieu, le contrôle réalisé par le Conseil constitutionnel est le plus souvent tributaire des objectifs que se fixe le législateur. Ainsi, confronté à une différence de traitement, même s’il ne relève pas de différence objective de situation, le Conseil constitutionnel ne prononce pas la censure s’il constate que la dérogation au principe d’égalité poursuit un objectif d’intérêt général, que le législateur apprécie. De même, lorsqu’il contrôle la cohérence et la rationalité d’un choix de critère, le Conseil constitutionnel se prononce à l’aune des buts que le législateur s’est fixés. Il a ainsi pu successivement censurer, puis valider, une même disposition législative instituant une taxation spécifique sur certains produits, constatant que les objectifs poursuivis par le législateur avaient entre temps changé83. La décision par le législateur de reconnaître la différence qui existe entre certaines situations et de les traiter différemment est en outre par elle-même indépendante d’une évaluation de ce qui constitue l’intérêt général.
 
@@ -2283,7 +2228,6 @@ Le Conseil constitutionnel peut toutefois vérifier qu’une différence de situ
 
 <!-- p. 57 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 57 - -->
 
 Le seul contrôle de l’ampleur de la différence de traitement est indirect et consiste à vérifier l’absence d’inégalité manifeste devant les charges publiques, qui résulterait soit d’une situation dans laquelle l’impôt est confiscatoire, soit au contraire d’un taux tellement faible que la cotisation d’impôt serait sans rapport avec les capacités contributives. Il vérifie en particulier que les dispositions ne remettent pas en cause le caractère progressif de l’imposition globale des revenus : il ne s’agit donc nécessairement pas d’un contrôle très approfondi.
 
@@ -2311,7 +2255,6 @@ Ces différentes étapes sont nettement illustrées par la décision du Conseil 
 
 <!-- p. 58 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 58 - -->
 
 \30. En premier lieu, la différence de traitement instituée par les dispositions contestées entre, d’une part, les revenus du capital désormais soumis au nouveau prélèvement proportionnel et, d’autre part, les autres catégories de revenus demeurant soumis au barème progressif de l’impôt sur le revenu, repose sur une différence de situation entre ces catégories de revenus.
 
@@ -2325,7 +2268,6 @@ Enfin, son contrôle du respect des exigences de présentation des projets de lo
 
 <!-- p. 59 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 59 - -->
 
 # SECONDE PARTIE : ANALYSE DES DIFFÉRENCES DE TRAITEMENT ENTRE CATÉGORIES DE REVENUS ET PROPOSITIONS DES RAPPORTEURS
 
@@ -2349,7 +2291,6 @@ Par la suite, en fonction de la nature de l’objectif poursuivi par le législa
 
 <!-- p. 60 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 60 - -->
 
 En substance, les différences de traitement entre catégories de revenus peuvent avoir pour effet :
 
@@ -2367,12 +2308,11 @@ Enfin, un dernier motif tient à l’héritage du passé (motif 5) : certaines
 
 <!-- p. 61 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 61 - -->
 
 Tableau 12 : Grille d’analyse des différences de traitement et des mesures fiscales propres à certaines catégories de revenus proposée par les
 
 <!-- tableau id=p061-t107 pages=61-63 -->
-rapporteurs
+- **Titre** : rapporteurs
 
 | N° | Objet | Commentaire | Exemples | Questions évaluatives spécifiques |
 | --- | --- | --- | --- | --- |
@@ -2391,7 +2331,6 @@ rapporteurs
 
 <!-- p. 63 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 63 - -->
 
 Source : Rapporteurs.
 
@@ -2399,7 +2338,6 @@ Source : Rapporteurs.
 
 <!-- p. 64 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 64 - -->
 
 Comme toute typologie, les catégories proposées par les rapporteurs ne sont pas hermétiques. Le rattachement d’une mesure à une catégorie plutôt qu’à une autre peut être sujet à caution ; une même mesure peut par ailleurs poursuivre plusieurs objectifs simultanément.
 
@@ -2429,7 +2367,6 @@ Dans le champ social, le 4° l’article L. O. 111-4-1 du code de la sécuri
 
 <!-- p. 65 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 65 - -->
 
 Ces réductions et exonérations sont généralement qualifiées de « niches sociales ». Elles sont recensées annuellement dans l’annexe 4 au projet de loi de financement de la sécurité sociale et, depuis 2023, dans l’annexe 2 du projet de loi d’approbation des comptes de la sécurité sociale (PLACSS)92.
 
@@ -2453,7 +2390,6 @@ Source : Projet de loi de finances pour 2024, rapport Voies et moyens, tome 
 
 <!-- p. 66 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 66 - -->
 
 Dans le champ social, le 4° l’article L. O. 111-4-1 du code de la sécurité sociale (CSS) impose que soit joint au projet de loi de financement de la sécurité sociale d’une année une annexe « présentant l’ensemble des mesures de réduction ou d’exonération de cotisations ou de contributions de sécurité sociale affectées aux régimes obligatoires de base ou aux organismes concourant à leur financement et de réduction de l’assiette ou d’abattement sur l’assiette de ces cotisations et contributions, ainsi que celles envisagées pour l’année à venir, et évaluant l’impact financier de l’ensemble de ces mesures, en précisant les modalités et le montant de la compensation financière à laquelle elles donnent lieu ». Ces réductions et exonérations sont généralement qualifiées de « niches sociales ». Elles sont recensées annuellement dans l’annexe 4 au projet de loi de financement de la sécurité sociale et, depuis 2023, dans l’annexe 2 du projet de loi d’approbation des comptes de la sécurité sociale (PLACSS)93.
 
@@ -2475,7 +2411,6 @@ Par ailleurs, depuis l’entrée en vigueur de la loi organique n° 2022-354 du�
 
 <!-- p. 67 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 67 - -->
 
 À travers une définition plutôt large des niches sociales, la direction de la sécurité sociale recense environ 100 mesures de réduction et d’exonération qui recoupent beaucoup de différences de traitement au sens du présent rapport.
 
@@ -2505,7 +2440,6 @@ Enfin, les plus-values immobilières font l’objet d’un régime spécifique a
 
 <!-- p. 68 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 68 - -->
 
 Les enjeux du recensement et de l’évaluation des dépenses fiscales sont en effet plus limités, l’identification des dépenses fiscales n’affectant pas les obligations juridiques de l’État. Cette définition a seulement des effets sur l’information budgétaire donnée au législateur (documentation de l’effort financier consacré aux différentes missions budgétaires et du volume global des dépenses fiscales). En effet, si, depuis 2012, les différentes lois de programmation des finances publiques (LPFP) obligent en principe à limiter dans le temps la durée des nouvelles dépenses fiscales créées et prévoient un plafond de volume global pour les LPFP, le Conseil constitutionnel ne contrôle pas la conformité des lois de finances adoptées chaque année à ces dispositions96, ce qui les prive en pratique d’effet contraignant et permet à l’administration de retenir une conception restreinte de la notion de dépense fiscale.
 
@@ -2521,10 +2455,9 @@ Le tableau 13 recense les dépenses fiscales d’un coût en 2022 supérieur à�
 
 <!-- p. 69 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 69 - -->
 
 <!-- tableau id=p069-t095 pages=69-70 -->
-Tableau 13 : Principales dépenses fiscales recensées dans les Voies et moyens et relevant du périmètre du présent rapport
+- **Titre** : Tableau 13 : Principales dépenses fiscales recensées dans les Voies et moyens et relevant du périmètre du présent rapport
 
 | N° | Objet | Coût 2022 (M€) | Catégorie de motif |
 | --- | --- | --- | --- |
@@ -2551,13 +2484,11 @@ Tableau 13 : Principales dépenses fiscales recensées dans les Voies et moyens 
 
 <!-- p. 70 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 70 - -->
 
 Source : Projet de loi de finances pour 2024, rapport Voies et moyens, tome II ; filtrage par les rapporteurs.
 
 <!-- p. 71 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 71 - -->
 
 Le rapport particulier n° 5, consacré aux dépenses fiscales, émet des propositions transversales sur la qualité et la profondeur de l’information à apporter sur les différentes dépenses fiscales dans le rapport Voies et moyens, ainsi que sur les évaluations à réaliser.
 
@@ -2591,7 +2522,6 @@ Les rapporteurs ont dans un premier temps appliqué la grille d’analyse propos
 
 <!-- p. 72 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 72 - -->
 
 ## 7.1. Ont été ainsi sélectionnées certaines différences de traitement dont une partie seulement relève des dépenses fiscales ou niches sociales
 
@@ -2615,7 +2545,6 @@ En réalisant cette analyse, les rapporteurs n’ont pas étudié les effets du 
 
 <!-- p. 73 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 73 - -->
 
 - des revenus tirés des investissements dans le secteur de l’immobilier, qui font l’objet de 32 dépenses fiscales en 2024. Sur ces 32 dépenses fiscales, 24 voient leur coût mesuré ; celui-ci s’élève de façon cumulée à 3,9 Md€ en 2022 ;
 
@@ -2647,7 +2576,6 @@ En principe, la possibilité d’amortir les biens utilisés dans le cadre d’u
 
 <!-- p. 74 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 74 - -->
 
 En revanche, si la location meublée est exercée à titre non professionnel, alors :
 
@@ -2677,7 +2605,6 @@ Les rapporteurs relèvent qu’une alternative permettant de supprimer l’anoma
 
 <!-- p. 75 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 75 - -->
 
 Compte tenu de la porosité existant entre location meublée professionnelle et location meublée non professionnelle — la catégorie dépendant de seuils de revenus susceptibles d’être franchis chaque année —, la suppression de la possibilité d’amortir les biens immobiliers loués en meublé devrait également concerner la location meublée professionnelle. La nouvelle règle pourrait être assortie de dispositions transitoires maintenant le régime applicable aux locations dont l’amortissement a déjà commencé. Les professionnels qui souhaiteraient maintenir l’amortissement des biens qu’ils donnent à bail meublé et réintégrer ces amortissements pour le calcul des plus-values pourraient conserver cette possibilité en optant pour le régime de l’impôt sur les sociétés.
 
@@ -2703,7 +2630,6 @@ Pour le calcul de l’assiette de l’impôt sur le revenu, le 3° de l’arti
 
 <!-- p. 76 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 76 - -->
 
 ### S’agissant des bénéfices des travailleurs indépendants, la situation dépend du point de savoir si ceux-ci relèvent ou non du régime des micro-entrepreneurs. Ainsi :
 
@@ -2733,10 +2659,9 @@ En matière de plus-values immobilières, trois catégories de charges doivent �
 
 <!-- p. 77 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 77 - -->
 
 <!-- tableau id=p077-t098 pages=77 -->
-Tableau 14 : Synthèse des principales déductions forfaitaires existant sur les différentes catégories de revenus au titre de l’IR et de la CSG
+- **Titre** : Tableau 14 : Synthèse des principales déductions forfaitaires existant sur les différentes catégories de revenus au titre de l’IR et de la CSG
 
 | Imposition › CSG et CRDS › IR › IR, CSG et | Catégorie de revenus › Salaires et indemnités chômage, hors revenus des travailleurs indépendants › Traitements et salaires › Bénéfices industriels et | Siège › L. 136-2 CSS › 82 CGI | Dernière modification du dispositif › 2012 › 1950 | Taux de déduction forfaitaire › 1,75 %111 › 10 %112 › 30 à 71 % | Assiette de la déduction forfaitaire › Revenu brut de cotisations socia cotisations sociales › Revenu net de cotisations sociales et de CSG déductible | Cas d’application › Systématique et obligatoire › Application par défaut à l’ensemble des traitements et salaires. Possibilité, pour chaque personne, d’opter pour la déduction des frais réels sur l’ensemble de ses traitements et salaires. › Si option assujettissement au régime |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2746,9 +2671,9 @@ Tableau 14 : Synthèse des principales déductions forfaitaires existant sur les
 | IR, CSG et CRDS | Revenus fonciers | 32 CGI | 2005 | 30 % | Revenu brut | Si assujettissement au régime micro-foncier (seuil de 15 000 € de revenus) |
 | IR, CSG et CRDS | Plus-values immobilières (frais d’acquisition)114 | 150 VB CGI | 2003 | 7,5 % | Prix d’acquisition | Option possible avec la justification au réel des frais d’acquisition |
 | IR, CSG et CRDS | Rentes viagères constituées à titre onéreux | 158 CGI | 1979 | 30 à 70 % (selon l’âge d’entrée en jouissance) | Annuités de la rente viagère | Systématique et obligatoire |
-<!-- /tableau -->
 
-Source : Rapporteurs.
+- **Source** : Rapporteurs.
+<!-- /tableau -->
 
 [^111]: 111 Dans la limite de quatre fois le plafond annuel de la Sécurité sociale.
 
@@ -2760,7 +2685,6 @@ Source : Rapporteurs.
 
 <!-- p. 78 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 78 - -->
 
 Le prix de l’acquisition est systématiquement évalué au réel, sur justificatif de la cession du bien immobilier. En ce qui concerne les majorations, les frais d’acquisition et de cession sont traités séparément. Les frais d’acquisition peuvent être, sur option du contribuable, évalués au réel, ou bien forfaitairement pour un montant correspondant à 7,5 % du prix d’acquisition du bien principal. Les frais de cession sont nécessairement évalués au réel.
 
@@ -2784,7 +2708,6 @@ Ces déductions forfaitaires n’ont pas nécessairement vocation à être repr�
 
 <!-- p. 79 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 79 - -->
 
 ### Néanmoins, des taux de déduction forfaitaire manifestement disproportionnés sont susceptibles d’entraîner des risques de trois natures :
 
@@ -2812,7 +2735,6 @@ Les autres règles de déduction étudiées par les rapporteurs ont toutes été
 
 <!-- p. 80 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 80 - -->
 
 Seul le taux de déduction forfaitaire valable pour une partie des activités relevant du régime micro-BIC a fait l’objet d’évolutions sous l’effet de l’article 45 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 : celle-ci réduit le taux de déduction forfaitaire applicable aux locations meublées touristiques classées de 71 % à 30 %, avec une majoration de 21 % lorsque les logements ne sont pas situés en zone tendue.
 
@@ -2838,7 +2760,6 @@ Contrairement à l’IR, le niveau de l’abattement forfaitaire en matière soc
 
 <!-- p. 81 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 81 - -->
 
 Encadré 3 : Effets individuels de l’estimation des frais professionnels sur le taux d’imposition des
 
@@ -2873,7 +2794,6 @@ Source : Rapporteurs.
 
 <!-- p. 82 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 82 - -->
 
 Or, la correcte détermination du niveau d’abattements représentatifs de frais professionnels représente un enjeu majeur pour les finances publiques. En agrégé, les traitements et salaires représentent une assiette de l’ordre de 1 000 Md€ par an122. Aussi, le bon positionnement du taux d’abattement forfaitaire représentatif de charges entre 1,75 % et 10 % représente donc un enjeu d’assiette de l’ordre de 80 Md€, soit un enjeu financier pour les finances publiques de l’ordre de 10 à 15 Md€. La correcte estimation de ces frais professionnels constitue également un enjeu significatif au niveau individuel, de l’ordre de 1 à 2 % du salaire disponible.
 
@@ -2895,7 +2815,6 @@ Quoi qu’il en soit, une nouvelle évaluation des taux et une harmonisation ent
 
 <!-- p. 83 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 83 - -->
 
 ### 7.2.3. Pour les régimes « micro » dont les charges sont appréciées de façon forfaitaire, les différents taux applicables favorisent des arbitrages entre activités
 
@@ -2921,7 +2840,6 @@ In concreto toutefois, les différences entre règles de déduction applicables 
 
 <!-- p. 84 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 84 - -->
 
 Encadré 4 : Exemple de possibilité de déduction existant sous le régime des BNC mais fermée en
 
@@ -2939,7 +2857,6 @@ Source : Rapporteurs, d’après le bulletin officiel des impôts BOI-RSA-BASE-3
 
 <!-- p. 85 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 85 - -->
 
 En revanche, pour des activités unipersonnelles, l’application des taux forfaitaires induit des distorsions marquées lorsqu’un arbitrage est possible entre contrat de travail et création d’une activité d’autoentrepreneur. Cet arbitrage est tout particulièrement marqué dans le contexte du développement du « néo-salariat » des travailleurs des plateformes. Il peut plus généralement concerner toute activité intellectuelle pour le compte d’une entreprise unique, pour laquelle un arbitrage est possible entre recrutement comme salarié et création d’une micro-entreprise sous-traitante, telles que les activités de conseil ou le travail de journalisme en freelance.
 
@@ -2965,7 +2882,6 @@ Les pensions et retraites font l’objet d’un abattement de 10 %, prévu par
 
 <!-- p. 86 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 86 - -->
 
 L’avantage fiscal est plafonné, pour les revenus 2023, à 4 123 €, c’est-à-dire qu’il ne concerne que les 41 230 premiers euros de revenus perçus sous forme de pensions et retraites. Ce plafond s’applique au montant total des pensions et retraites perçues par l’ensemble des membres du foyer fiscal. Par ailleurs, l’avantage fiscal ne peut être inférieur à 422 €, sans pouvoir excéder le montant brut des pensions et retraites.
 
@@ -2991,7 +2907,6 @@ En premier lieu « l’accroissement de la pression fiscale consécutive au d�
 
 <!-- p. 87 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 87 - -->
 
 En second lieu, au-delà de cette motivation, les députés ont entendu revoir l’ensemble du « statut social et fiscal des personnes âgées133 ». En particulier, dans un contexte où l’indexation des pensions était inférieure à la forte inflation et où la situation économique des personnes âgées était en moyenne moins favorable que celle de l’ensemble de la population, les députés ont retenu l’amendement consistant à créer une différence de traitement permanente, favorable aux personnes retraitées134. Ce souhait a conduit à retenir la création d’un abattement de 10 % sur l’ensemble des pensions plafonné à 5 000 F par personne bénéficiant d’une telle pension. Coexistait par ailleurs un dispositif d’abattement de plein droit pour les personnes de plus de soixante-cinq ans et les invalides, d’un montant maximal de 3 400 F, dégressif selon le revenu. L’ensemble de ces dispositifs permettait donc d’adoucir la perte de revenus résultant du départ en retraite.
 
@@ -3015,7 +2930,6 @@ En second lieu, aucun des interlocuteurs rencontrés n’a pu démontrer que le 
 
 <!-- p. 88 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 88 - -->
 
 En troisième lieu, même à supposer qu’un écart existe entre taux effectif de charges pour les salariés, et taux de déduction forfaitaire de 10 %, cet avantage resterait principalement justifié par le but d’inciter les salariés à renoncer à l’option pour les frais réels, alors qu’un tel objectif n’existe pas pour les pensionnés.
 
@@ -3036,7 +2950,7 @@ Enfin, les rapporteurs ne souscrivent pas à la vision selon laquelle cet avanta
 Impôt cédulaire et proportionnel, la CSG est régie par différents taux « normaux » en fonction des catégories de revenus (cf. tableau 15). Ainsi, le taux apparent des revenus d’activité et des revenus du capital est plus élevé que celui des pensions, des allocations chômage ou encore des produits des jeux.
 
 <!-- tableau id=p088-t669 pages=88 -->
-Tableau 15 : Taux normaux de CSG
+- **Titre** : Tableau 15 : Taux normaux de CSG
 
 | Catégorie de revenus | Taux normal de CSG |
 | --- | --- |
@@ -3045,13 +2959,12 @@ Tableau 15 : Taux normaux de CSG
 | › Revenus de remplacement hors pensions | 6,2 % |
 | › Revenus du capital | 9,2 % |
 | › Produits des jeux | 6,2 % |
-<!-- /tableau -->
 
-Source : Art. 154 quinquies du code général des impôts ; rapporteurs.
+- **Source** : Art. 154 quinquies du code général des impôts ; rapporteurs.
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 89 - -->
 
 Les taux en vigueur sont le fruit de réformes successives de la CSG, en lien avec l’évolution parallèle des cotisations sociales (cf. tableau 16). À la création de la CSG en 1991, le taux était unique et fixé à 1,1 %. La CSG a par la suite crû de façon uniforme jusqu’en 1997. À partir de la LFSS 1998, dans une logique d’universalisation du financement de l’assurance-maladie, la CSG sur les revenus d’activité a augmenté pour l’ensemble des revenus, alors qu’en contrepartie les cotisations sociales de maladie sur les seuls salaires baissaient de 4,75 points. À cette occasion, une différenciation a été introduite entre :
 
@@ -3068,7 +2981,7 @@ Parallèlement, à compter de 1996, le taux de la contribution sur les revenus d
 Tableau 16 : Évolution des taux normaux de CSG sur les principales catégories de revenus (hors
 
 <!-- tableau id=p089-t582 pages=89 -->
-produits de jeux) entre 1991 et 2019
+- **Titre** : produits de jeux) entre 1991 et 2019
 
 | Date | Revenus d’activité | Revenus du patrimoine et de placement | Pensions de retraite | Autres revenus de remplacement |
 | --- | --- | --- | --- | --- |
@@ -3079,15 +2992,14 @@ produits de jeux) entre 1991 et 2019
 | 2005 | 7,5 % | 8,2 % | 6,6 % | 6,2 % |
 | 2018 | 9,2 % | 9,9 % | 8,3 % | 6,2 % |
 | 2019 | 9,2 % | 9,2 % | 8,3 % | 6,2 % |
-<!-- /tableau -->
 
-Source : Rapporteurs, d’après la loi de finances pour 1991 et les versions consolidées successives des articles L. 136-1 à L. 136-9 du code de la sécurité sociale.
+- **Source** : Rapporteurs, d’après la loi de finances pour 1991 et les versions consolidées successives des articles L. 136-1 à L. 136-9 du code de la sécurité sociale.
+<!-- /tableau -->
 
 [^136]: 136 Les cotisations salariales ont connu une baisse de 3,15 points en 2018.
 
 <!-- p. 90 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 90 - -->
 
 Aujourd’hui, des différences de taux perdurent et constituent des niches sociales, sans qu’une justification particulière soit avancée. En effet, le taux de 8,3 % (« taux normal » depuis la loi du 24 décembre 2018) sur les pensions de retraite et d’invalidité constitue en droit une exception par rapport au taux de 9,2 % portant sur les revenus d’activité et de remplacement137. Il en va de même pour le taux de 6,2 % sur les allocations chômage, les indemnités journalières de sécurité sociale (IJSS), les indemnités d’activité partielle et d’activité partielle de longue durée. Le fait qu’une partie de la CSG ait été créée en substitution à des cotisations sociales auxquelles n’étaient pas assujettis les revenus de remplacement ne suffit pas à expliquer ce taux dérogatoire, dans la mesure où les revenus du capital, placés dans la même situation, ne bénéficient pas d’une dérogation similaire.
 
@@ -3113,7 +3025,6 @@ Par ailleurs, l’existence de telles différences de taux révèle plusieurs fr
 
 <!-- p. 91 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 91 - -->
 
 ### 7.3.3. Les personnes retraitées sont placées dans une situation socio-économique plus favorable que les autres catégories socio-professionnelles et sont moins sujettes à la pauvreté
 
@@ -3126,16 +3037,16 @@ Les ménages retraités se caractérisent par le fait d’être plus fréquemmen
 Plus généralement, les charges des ménages retraités sont en moyenne inférieures à celles des actifs. Dans ces circonstances, selon le Cercle de l’épargne, les retraités ont une propension à épargner particulièrement élevée, avec un taux d’épargne moyen de 25,2 % en 2017 pour les plus de 70 ans, contre 8 à 18 % pour les autres tranches d’âge considérées (cf. tableau 17).
 
 <!-- tableau id=p091-t416 pages=91 -->
-Tableau 17 : Taux d’épargne en 2017 en fonction de l’âge
+- **Titre** : Tableau 17 : Taux d’épargne en 2017 en fonction de l’âge
 
 | Âge | Taux d’épargne | Âge | Taux d’épargne |
 | --- | --- | --- | --- |
 | Moins de 30 ans | 8,4 % | 50 à 59 ans | 17,8 % |
 | › 30 à 39 ans | 8,9 % | 60 à 69 ans | 17,9 % |
 | › 40 à 49 ans | 11,4 % | 70 ans et plus | 25,2 % |
-<!-- /tableau -->
 
-Source : Sarah Le Gouez, « Les retraités et l’épargne en période d’inflation. Les dossiers du cercle de l’épargne », mensuel n° 114 du cercle de l’épargne, octobre 2023 (données 2017).
+- **Source** : Sarah Le Gouez, « Les retraités et l’épargne en période d’inflation. Les dossiers du cercle de l’épargne », mensuel n° 114 du cercle de l’épargne, octobre 2023 (données 2017).
+<!-- /tableau -->
 
 Le constat d’un niveau de vie plus élevé des retraités que de l’ensemble de la population est vrai à tous les niveaux de revenus, exception faite des revenus les plus élevés. La population des retraités est donc moins sujette aux inégalités que la population d’ensemble. Ainsi, les déciles n° 1 à 8 du revenu des ménages retraités sont plus élevés que les déciles correspondants de l’ensemble de la population. En particulier, le premier décile des revenus de l’ensemble des ménages s’établit à 970 €/mois ; il est de 1 120 €/mois pour les ménages de plus de 65 ans141. Seul le décile n° 9 est légèrement inférieur ; les très hauts revenus sont sous-représentés parmi les retraités.
 
@@ -3149,12 +3060,11 @@ Réciproquement, les retraités sont sous-représentés au sein du quintile de l
 
 <!-- p. 92 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 92 - -->
 
 Tableau 18 : Comparaison entre la distribution des revenus de l’ensemble des ménages et des
 
 <!-- tableau id=p092-t115 pages=92 -->
-ménages retraités
+- **Titre** : ménages retraités
 
 |  | Revenu mensuel | Proportion | Proportion |
 | --- | --- | --- | --- |
@@ -3165,23 +3075,23 @@ ménages retraités
 | ›› [D4 ; D6[ | [1 640 € ; 2 040 €[ | 20 % | 22 % |
 | ›› [D6 ; D8[ | [2 040 € ; 2 650 €] | 20 % | 22 % |
 | › > D8 | > 2 650 € | 20 % | 21 % |
-<!-- /tableau -->
 
-Source : DREES, Les retraites et les retraités, édition 2022, fiche 9 (données 2019).
+- **Source** : DREES, Les retraites et les retraités, édition 2022, fiche 9 (données 2019).
+<!-- /tableau -->
 
 Tableau 19 : Comparaison du taux de pauvreté et de l’intensité de la pauvreté des ménages
 
 <!-- tableau id=p092-t259 pages=92 -->
-retraités et de l’ensemble des ménages
+- **Titre** : retraités et de l’ensemble des ménages
 
 | Catégorie de ménage | Taux de pauvreté | Intensité de la pauvreté |
 | --- | --- | --- |
 | Ensemble de la population | 14,6 % | 19,7 % |
 | › Ménages comptant un retraité | 8,7 % | 11,6 % |
 | › Ménages constitués de deux retraités | 3,9 % | 9,7 % |
-<!-- /tableau -->
 
-Source : DREES, Les retraites et les retraités, édition 2022, fiche 9 (données 2019). Note : Le taux de pauvreté est la proportion des personnes vivant dans un foyer dont le niveau de vie est inférieur à 60 % du revenu médian. L’intensité de la pauvreté désigne l’écart entre le niveau de vie moyen des personnes pauvres et ce seuil.
+- **Source** : DREES, Les retraites et les retraités, édition 2022, fiche 9 (données 2019). Note : Le taux de pauvreté est la proportion des personnes vivant dans un foyer dont le niveau de vie est inférieur à 60 % du revenu médian. L’intensité de la pauvreté désigne l’écart entre le niveau de vie moyen des personnes pauvres et ce seuil.
+<!-- /tableau -->
 
 En particulier, la pauvreté monétaire est un phénomène qui affecte moins les retraités que l’ensemble de la population, avec un taux de 8,7 %, contre 14,6 % dans la population générale ; l’intensité de leur pauvreté est en outre moins élevée (cf. tableau 19).
 
@@ -3193,7 +3103,6 @@ Subsidiairement, ces dispositifs apparaissent insuffisamment ciblés, puisqu’i
 
 <!-- p. 93 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 93 - -->
 
 Aussi, les rapporteurs recommandent de mettre à plat le système de taux normaux de CSG au profit d’une plus grande équité et d’un financement sécurisé de la sécurité sociale.
 
@@ -3218,7 +3127,7 @@ L’article 157 bis du code général des impôts prévoit un abattement sp�
 Tableau 20 : Abattement d’assiette bénéficiant aux contribuables âgés de plus de 65 ans ou
 
 <!-- tableau id=p093-t632 pages=93 -->
-invalides pour l’imposition des revenus de 2023
+- **Titre** : invalides pour l’imposition des revenus de 2023
 
 | Revenu net global du foyer | Nombre d’adultes âgés de plus de 65 ans ou invalides | Nombre d’adultes âgés de plus de 65 ans ou invalides |
 | --- | --- | --- |
@@ -3226,15 +3135,14 @@ invalides pour l’imposition des revenus de 2023
 | Inférieur à 16 410 € | 2 620 € | 5 240 € |
 | Entre 16 410 € et 26 400 € | 1 310 € | 2 620 € |
 | Supérieur à 26 400 € | 0 € | 0 € |
-<!-- /tableau -->
 
-Source : Art. 157 bis du CGI.
+- **Source** : Art. 157 bis du CGI.
+<!-- /tableau -->
 
 [^142]: 142 Si l’ensemble des taux « pensions » (normal, médian et réduit) sont réhaussés de 0,9 point, le gain budgétaire peut atteindre 3,1 Md€ selon la DSS.
 
 <!-- p. 94 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 94 - -->
 
 Aussi, conjointement à la suppression de l’abattement de 10 % prévu par l’article 158 du CGI, le dispositif prévu par l’article 157 bis pourrait être étendu à des foyers fiscaux disposant de revenus plus élevés, l’abattement d’assiette pourrait être augmenté pour les ménages qui en bénéficient, ou le bénéfice de l’abattement pourrait être étendu aux retraités n’ayant pas atteint l’âge de 65 ans. L’effet cumulé de ces deux mesures serait de réserver le bénéfice de l’abattement aux seuls retraités dont le revenu est situé sous un certain seuil.
 
@@ -3268,7 +3176,6 @@ Dans ce dernier cas, les exemptions portent sur les montants perçus lors :
 
 <!-- p. 95 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 95 - -->
 
 D’une manière générale, les exemptions en matière de rupture du contrat de travail sont justifiées par un objectif unique de soutenir « la part constituant une réparation du préjudice et non un élément de rémunération » (PLACSS 2022). En effet, certaines indemnités constituent un élément de rémunération (indemnité compensatrice de préavis, indemnité compensatrice de congés payés, etc.) et doivent donc être soumises aux cotisations et contributions de sécurité sociale. D’autres visent à réparer le préjudice causé au salarié par la rupture du contrat de travail. La justification avancée se rattache au motif 1 de la grille d’analyse du présent rapport (cf. 6.1) : il peut s’agir d’une volonté du législateur d’adapter la norme à des situations différentes, la réparation du préjudice causé étant considérée comme la compensation d’une charge et non comme un revenu.
 
@@ -3290,7 +3197,6 @@ Les rapporteurs recommandent de réexaminer la pertinence d’un traitement diff
 
 <!-- p. 96 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 96 - -->
 
 ### 7.4.2. D’autres abattements, exonérations et taux réduits visant certains revenus de remplacement pourraient être réévalués à l’aune des caractéristiques des contribuables auxquels ils bénéficient
 
@@ -3322,7 +3228,6 @@ Cependant, bien que les prélèvements sociaux soient caractérisés par un prin
 
 <!-- p. 97 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 97 - -->
 
 La principale justification à cet écart tiendrait à ce que la CRDS répondrait à un mécanisme d’universalité plus fort que la CSG. Or, l’écart d’assiette peut difficilement se justifier alors même que les deux impositions partagent en réalité de nombreuses caractéristiques. La CSG et la CRDS participent à l’objectif d’élargissement des recettes de la sécurité sociale et d’universalisation des prestations financées. Cette logique est d’autant plus forte aujourd’hui que les circuits d’affectation des recettes sociales sont éclatés : la CSG finance une partie de la CADES, dont le financement devait à l’origine être exclusivement assuré par la CRDS (cf. 3.1.2).
 
@@ -3346,7 +3251,6 @@ Le commentaire aux Cahiers de cette même décision relevait que « d’une pa
 
 <!-- p. 98 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 98 - -->
 
 Ainsi, la jurisprudence du Conseil constitutionnel vise à éviter que le calcul de l’assiette de l’impôt conduise à taxer des plus-values résultant uniquement de l’érosion monétaire. Le caractère confiscatoire est apprécié en référence à l’enrichissement, et non simplement au revenu procuré par l’activité. Le Conseil constitutionnel laisse toutefois des marges de manœuvre au législateur quant à la façon dont doit être prise en compte cette érosion149 :
 
@@ -3380,7 +3284,6 @@ Plusieurs régimes d’impositions des plus-values reposent sur l’application 
 
 <!-- p. 99 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 99 - -->
 
 Ces différents régimes conduisent à une extinction de l’assiette sur une période de quinze à trente ans, selon les règles présentées dans le tableau 21. Le taux de taxation est ensuite proportionnel : PFU pour les plus-values professionnelles de long terme, taux spécifique de 36,2 % pour les plus-values personnelles, auquel s’ajoute une taxe spéciale établie par l’article 1609 nonies G du CGI.
 
@@ -3389,16 +3292,16 @@ Pour les titres acquis avant 2018, les plus-values sur droits sociaux et valeurs
 Tableau 21 : Principales règles d’abattement pour durée de détention et de taux en matière d’IR et
 
 <!-- tableau id=p099-t268 pages=99 -->
-de prélèvements sociaux
+- **Titre** : de prélèvements sociaux
 
 | Régime | Règles d’abattement de Règles d’abattement en la plus-value brute en matière de matière d’IR prélèvements sociaux | Taux applicable |
 | --- | --- | --- |
 | Plus-values immobilières personnelles | Absence d’abattement pendant les six premières années. Abattement Absence d’abattement supplémentaire pendant les six de 1,65 % par an de la 6e premières années. à la 21e année. Abattement Abattement supplémentaire de 6 % supplémentaire de de la plus-value brute de 1,60 % la 22e année. la 6e à la 21e année. Abattement Extinction à partir de la supplémentaire de 9 % 22e année. par an de la 23e à la 29e année. Extinction à partir de la 3e année. | 19 % d’IR 17,2 % de prélèvements sociaux Taxe complémentaire progressive de 0 à 6 % |
 | › Plus-values mobilières personnelles | Absence d’abattement la 1re année. Abattement supplémentaire de 5 % de la 2e à la 21e année. Extinction à partir de la 22e année. | 19 % d’IR 17,2 % de prélèvements sociaux |
 | ›› Plus-values immobilières professionnelles de long terme | Absence d’abattement de la 1re à la 5e année. Abattement supplémentaire de 10 % de la 6e à la 14e année. Extinction à partir de la 15e année. | PFU (12,8 % d’IR, 17,2 % de prélèvements sociaux) |
-<!-- /tableau -->
 
-Source : Rapporteurs, d’après les articles 150 VC et 151 septies B du CGI et L. 136-6 et L. 136-7 du CSS.
+- **Source** : Rapporteurs, d’après les articles 150 VC et 151 septies B du CGI et L. 136-6 et L. 136-7 du CSS.
+<!-- /tableau -->
 
 En revanche, d’autres régimes d’imposition des plus-values ne prévoient aucun abattement pour durée de détention, notamment153 :
 
@@ -3412,14 +3315,13 @@ En revanche, d’autres régimes d’imposition des plus-values ne prévoient au
 
 <!-- p. 100 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 100 - -->
 
 Or, les barèmes d’abattement pour durée de détention ne sont ni simples à utiliser, ni établis selon une méthodologie transparente. Les différences de règles sociales et fiscales s’avèrent particulièrement complexes pour le contribuable. En outre, le barème applicable aux plus-values immobilières a connu une instabilité (cf. tableau 22), découlant des objectifs contradictoires assignés par le législateur : lutte contre les comportements spéculatifs, objectif de proposer aux contribuables un horizon d’exonération totale d’imposition sur la plus-value de cession, et dans la fixation de cet horizon, arbitrage entre incitation à accélérer la rotation du patrimoine immobilier et recherche de rendement. L’évaluation de ces dispositifs est compliquée par le fait que ces modifications d’assiette sont intervenues en même temps que les adaptations des règles de taux.
 
 Au cours de l’examen parlementaire de la loi n° 2011-1117 du 19 septembre 2011 de finances rectificative pour 2011, le Gouvernement avait dans un premier temps proposé de supprimer le barème d’abattements pour durée de détention pour imposer une plus-value nette, calculée comme l’écart entre le prix d’acquisition actualisé de l’indice des prix à la consommation hors-tabac, et le prix de cession154. Cette réforme était alors motivée principalement par un objectif de rendement. Toutefois, le Gouvernement avait finalement déposé un amendement proposant en lieu et place une modification du barème155, introduisant les dispositions définitivement adoptées : celui-ci était motivé par le souhait de permettre l’extinction des plus-values de cession.
 
 <!-- tableau id=p100-t467 pages=100 -->
-Tableau 22 : Évolutions du régime de calcul de l’assiette des plus-values immobilières
+- **Titre** : Tableau 22 : Évolutions du régime de calcul de l’assiette des plus-values immobilières
 
 | Date | Régime | Délai d’extinction de la plus-value |
 | --- | --- | --- |
@@ -3427,9 +3329,9 @@ Tableau 22 : Évolutions du régime de calcul de l’assiette des plus-values 
 | › 2004-2011 | La plus-value brute subit un abattement de 10 % par an à partir de la cinquième année. | 15 ans |
 | ›› 2011-2014 | La plus-value brute subit un abattement de 2 % par an entre la cinquième et la seizième année, 4 % par an entre la dix-septième et la vingt-troisième, et 8 % par an entre la vingt-quatrième et la trentième | 30 ans |
 | ›› Depuis 2014 | La plus-value brute subit un abattement de 6 % par an entre la cinquième et la vingt-et-unième année, puis de 4 % par an au titre de la vingt-deuxième année | 22 ans |
-<!-- /tableau -->
 
-Source : Article 150 VC du CGI dans ses rédactions successives depuis 2004 ; rapport n° 787 (2010-2011) de la commission des finances du Sénat déposé le 8 septembre 2011 au cours de l’examen en première lecture du projet de loi de finances rectificative pour 2011.
+- **Source** : Article 150 VC du CGI dans ses rédactions successives depuis 2004 ; rapport n° 787 (2010-2011) de la commission des finances du Sénat déposé le 8 septembre 2011 au cours de l’examen en première lecture du projet de loi de finances rectificative pour 2011.
+<!-- /tableau -->
 
 [^154]: 154 Article 1er A du projet de loi de finances.
 
@@ -3437,7 +3339,6 @@ Source : Article 150 VC du CGI dans ses rédactions successives depuis 200
 
 <!-- p. 101 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 101 - -->
 
 Les régimes d’imposition permettent l’extinction complète du revenu sous réserve d’une durée de détention suffisante du bien et, au contraire, n’évitent pas l’imposition de plus-values résultant de la seule inflation monétaire pour des opérations à plus court terme. Ainsi, au cours de sa durée de vie, une même opération peut donner lieu à des plus-values à des taux excédant 100 %, une fois l’érosion monétaire retraitée, décroissant jusqu’à l’extinction complète (cf. 4.5 pour l’étude de deux cas menant à des impositions effectives de respectivement 100 % et 15 %). Ces abattements constituent une incitation à la rétention des capitaux jusqu’à ce que le barème d’abattements cesse d’être plus favorable que l’érosion monétaire, sans que cette incitation soit mesurée.
 
@@ -3461,7 +3362,6 @@ Par ailleurs l’existence de barèmes d’abattements distincts pour l’IR et 
 
 <!-- p. 102 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 102 - -->
 
 Quoi qu’il en soit, les rapporteurs relèvent l’utilité qu’aurait la collecte des données relatives à la durée de détention des biens cédés au moment de la déclaration des revenus, au lieu de la seule information de la plus-value brute et du montant à retenir pour l’assiette de l’impôt sur le revenu.
 
@@ -3491,7 +3391,6 @@ De ce fait, des situations d’enrichissement pourtant équivalentes d’un poin
 
 <!-- p. 103 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 103 - -->
 
 Ce phénomène est notamment visible dans le cas où le patrimoine est composé d’actions d’une société opaque. En effet, les bénéfices réalisés par la société sont soit distribués, soit conservés, auquel cas ils sont reflétés dans la valeur des actions, pour un montant équivalent. En l’absence de purge des plus-values, l’enrichissement de l’actionnaire résultant des bénéfices générés par l’entreprise se traduirait nécessairement par un revenu imposé : soit au moment de leur distribution (impôt sur les dividendes), soit au moment de la cession des titres (impôt sur la plus-value). La purge des plus-values à la donation rompt cette équivalence : le choix du mode de rémunération de l’actionnaire n’a pas seulement de conséquence sur la date de l’imposition, mais bien sur son existence même.
 
@@ -3513,7 +3412,6 @@ Le cumul de ces mécanismes apparaît donc, d’un point de vue économique, con
 
 <!-- p. 104 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 104 - -->
 
 Encadré 5 : Deux exemples illustrant les différences de traitement de situations économiquement
 
@@ -3533,7 +3431,6 @@ Source : Rapporteurs.
 
 <!-- p. 105 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 105 - -->
 
 Encadré 6 : Les mécanismes de sursis et de report d’imposition des plus-values
 
@@ -3553,7 +3450,6 @@ Par ailleurs, les dispositifs de sursis et de report d’imposition apparaissent
 
 <!-- p. 106 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 106 - -->
 
 Le Conseil constitutionnel a ainsi censuré une disposition de la troisième loi de finances rectificative pour 2012 visant à réintégrer une partie des plus-values réalisées avant transmission dans l’assiette de l’impôt sur le revenu159. Le dispositif contesté, justifié par une finalité de lutte contre la fraude, consistait, dans le cas où des titres transmis étaient cédés dans les 18 mois suivants, à calculer l’assiette de la plus-value en retenant le prix d’acquisition payé par le cédant plutôt que la valeur des titres au moment de leur transmission. Le Conseil constitutionnel a néanmoins considéré que « que les dispositions contestées font peser sur les donataires de valeurs mobilières une imposition supplémentaire qui est sans lien avec leur situation mais est liée à l'enrichissement du donateur antérieur au transfert de propriété des valeurs mobilières ».
 
@@ -3581,7 +3477,6 @@ Si le principe constitutionnel d’égalité devant les charges publiques fait o
 
 <!-- p. 107 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 107 - -->
 
 Par ailleurs, le principe selon lequel nul ne peut être imposé que de son propre fait n’interdit pas d’imposer le donataire pour des plus-values constatées du vivant du donateur, pour autant que l’impôt soit certain. Le Conseil constitutionnel a ainsi déclaré conformes à la constitution les dispositions de l’article 150-0 B ter du CGI prévoyant l’imposition entre les mains du donataire de la plus-value de cession placée en report d’imposition. En effet, ainsi que le relève le Conseil constitutionnel, « lorsqu’il accepte la donation, le donataire a une connaissance exacte du montant et des modalités de l'imposition des plus-values placées en report qui grève les titres qu'il reçoit161 ».
 
@@ -3611,7 +3506,6 @@ Le passage au PFU ne concerne que certaines catégories de revenus :
 
 <!-- p. 108 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 108 - -->
 
 En revanche, les régimes fiscaux de l’épargne salariale, des produits d’épargne solidaire, et des stock-options n’ont pas été modifiés par la réforme. Par ailleurs, les revenus issus des produits d’assurance-vie n’ont été que partiellement intégrés au PFU : le prélèvement forfaitaire est abaissé de 12,8 % à 7,5 % pour les produits des contrats d’une durée égale ou supérieure à huit ans (pour les primes inférieures à 150 000 €). Cette dernière dérogation n’est pas non plus considérée comme une dépense fiscale.
 
@@ -3639,7 +3533,6 @@ Dans le cadre de la grille d’analyse proposée par le présent rapport (cf. 6.
 
 <!-- p. 109 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 109 - -->
 
 ## 8.2. D’un point de vue socioéconomique, la réforme du PFU ne s’est pour l’heure pas traduite par des effets notables sur l’économie réelle
 
@@ -3667,7 +3560,6 @@ L’élément comportemental le plus notable est celui de l’inversion, depuis 
 
 <!-- p. 110 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 110 - -->
 
 Sur le volet budgétaire, le coût de la réforme a été compensé à court-terme par une forte hausse des dividendes versés. L’effet causal le plus visible de la réforme du PFU est la hausse des dividendes versés à partir de 2018, qui induit un surcroît de recettes fiscales. En effet, le niveau de dividendes distribués atteint près de 24 Md€ entre 2018 et 2020 (contre 14 Md€ en 2017), 34 Md€ en 2021 et 36 Md€ en 2022, ce qui le rapproche du niveau de 2012 (pré-barème). En revanche, il n’y a pas d’effet causal démontré sur les évolutions des autres catégories de revenus comme des plus-values mobilières.
 
@@ -3693,7 +3585,6 @@ Du fait du caractère systémique de la réforme de 2018 et des limites des éva
 
 <!-- p. 111 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 111 - -->
 
 Au titre des ajustements envisageables, les rapporteurs recommandent d’explorer la possibilité de réviser les dérogations dont bénéficient les revenus d’assurance-vie pour les contrats de plus de 8 ans.   En effet, le patrimoine financier des ménages français est déjà constitué à 70 % d’actifs non-risqués (dépôts, assurances-vie en euros)171. En outre, la dynamique tend à se renforcer : le comité d’évaluation de France Stratégie a notamment relevé, dans le cadre de ses enquêtes qualitatives, un fléchage des gains de la réforme du PFU vers les produits d’assurance-vie172. Ces produits présentent d’ailleurs moins de flexibilité dans le choix des actifs sous-jacents que dans d’autres modèles d’assurance-vie, comme celui du Luxembourg (accessible dans le cadre de la libre prestation de service) qui propose de s’adapter au profil de risque de chaque souscripteur.
 
@@ -3711,7 +3602,6 @@ Proposition n° 11 : À moyen terme, préserver la stabilité de la norme fiscal
 
 <!-- p. 112 -->
 <!-- entete-page: 112 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 112 - -->
 
 # ANNEXE I : SYNTHÈSE DES RÈGLES DE DÉTERMINATION DES REVENUS CÉDULAIRES
 
@@ -3751,7 +3641,6 @@ Les charges déductibles pour le régime réel sont principalement :
 
 <!-- p. 113 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 113 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 113 - -->
 
 - les dépenses d’amélioration afférentes aux locaux d’habitation, à l’exclusion des travaux de construction, aménagement ou agrandissement ;
 
@@ -3791,7 +3680,6 @@ Les BIC peuvent être imposés au réel, au réel simplifié ou selon un régime
 
 <!-- p. 114 -->
 <!-- entete-page: 114 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 114 - -->
 
 ## 2.2. Détermination de l’assiette des bénéfices industriels et commerciaux dans le cas d’une imposition au régime réel ou réel simplifié
 
@@ -3823,7 +3711,6 @@ Les règles d’imputation des déficits dépendent du caractère professionnel 
 
 <!-- p. 115 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 115 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 115 - -->
 
 - sur le revenu net global du foyer, sans limitation de montant, pour une activité industrielle et commerciale exercée à titre professionnel ;
 
@@ -3861,7 +3748,6 @@ Pour ces micro-entreprises, l’assiette des BIC est égale à une fraction de l
 
 <!-- p. 116 -->
 <!-- entete-page: 116 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 116 - -->
 
 # 3. Rémunérations des dirigeants
 
@@ -3891,7 +3777,6 @@ La cédule peut être décomposée en deux sous-cédules : les traitements et sa
 
 <!-- p. 117 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 117 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 117 - -->
 
 ## 5.1. Traitements, salaires, indemnités et émoluments
 
@@ -3925,7 +3810,6 @@ Enfin, sont déductibles, pour former le revenu de la cédule, les autres charge
 
 <!-- p. 118 -->
 <!-- entete-page: 118 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 118 - -->
 
 - certains frais de réception, de relation avec la clientèle de vendeurs, représentants, et placiers ;
 - les frais liés à l’achat de prothèses pour les personnes en contact avec la clientèle ;
@@ -3958,7 +3842,6 @@ Les bénéfices non commerciaux incluent, par nature :
 
 <!-- p. 119 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 119 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 119 - -->
 
 La délimitation entre l’activité commerciale (dont les bénéfices sont des BIC) et l’activité non commerciale (dont les bénéfices sont des BNC) peut parfois être complexe. Pour déterminer la nature de l’activité, l’administration évalue, sous le contrôle du juge, le poids respectif dans l’activité de l’art ou de la science pratiqués d’une part, des capitaux engagés, des moyens matériels utilisés, de la main d’œuvre employée, et de la spéculation sur ces différents éléments que suppose l’activité d’autre part.
 
@@ -3984,7 +3867,6 @@ Enfin, sauf en cas d’option pour une comptabilité d’engagement, aucune prov
 
 <!-- p. 120 -->
 <!-- entete-page: 120 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 120 - -->
 
 Les éventuels déficits non commerciaux sont reportables dans les mêmes conditions que les déficits industriels et commerciaux (report possible sur le revenu net global sans limite pour les déficits des activités professionnelles, report limité aux bénéfices non commerciaux des activités non professionnelles pendant une durée maximale de six ans dans le cas contraire).
 
@@ -4022,7 +3904,6 @@ La loi prévoit toutefois diverses exonérations (bénéfices réalisés dans le
 
 <!-- p. 121 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 121 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 121 - -->
 
 ## 7.2. Option pour une imposition au barème
 
@@ -4051,7 +3932,6 @@ Pour les produits des primes d’assurance-vie versées à partir du 27 sept
 
 <!-- p. 122 -->
 <!-- entete-page: 122 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 122 - -->
 
 # 8. Plus-values personnelles de cession à titre onéreux de biens ou de droits de toute nature
 
@@ -4077,7 +3957,6 @@ Les plus-values sur biens meubles incorporels. Par exception, les plus-values de
 
 <!-- p. 123 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 123 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 123 - -->
 
 Les plus-values sont soumises au PFU ou, sur option du contribuable, au barème progressif de l’IR. L’option pour le barème est globale et concerne également les revenus des capitaux mobiliers. Comme en matière de capitaux mobiliers, l’option pour le barème ouvre droit à déduction d’une partie de la CSG ; à défaut, la CSG n’est pas déductible.
 
@@ -4115,7 +3994,6 @@ Néanmoins, des régimes spécifiques sont prévus pour les métaux et objets pr
 
 <!-- p. 124 -->
 <!-- entete-page: 124 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 124 - -->
 
 Compte tenu de ces exceptions, le régime général d’imposition des plus-values sur biens meubles trouve rarement à s’appliquer. Les cas d’application les plus fréquents concernent les ventes de navires de plaisance, d’alcools précieux et de chevaux de course.
 
@@ -4131,7 +4009,6 @@ Enfin, un régime spécifique d’imposition est prévu pour certains objets et 
 
 <!-- p. 125 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 125 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 125 - -->
 
 # ANNEXE II : DÉTAIL DES CALCULS RÉALISÉS SUR L’IMPOSITION CUMULÉE DES DIFFÉRENTS TYPES DE REVENUS
 
@@ -4158,7 +4035,7 @@ Détail des sigles de l’annexe :
 Les hypothèses justifiant les étapes de la détermination du taux d’imposition économique figurent en section 4.2 du rapport.
 
 <!-- tableau id=p125-t421 pages=125 -->
-Tableau II.1 : Dividendes au PFU
+- **Titre** : Tableau II.1 : Dividendes au PFU
 
 | Grandeur | + | Jusqu’à 5 SM | 20 SM |
 | --- | --- | --- | --- |
@@ -4169,12 +4046,12 @@ Tableau II.1 : Dividendes au PFU
 | ›› Bénéfice brut | (E=A+D) | 133,33 € | 133,33 € |
 | ››› Impôt total | (F=B+C+D) | 63,33 € | 65,71 € |
 | ›› Taux d’imposition économique | (F/E) | 47,50 % | 49,28 % |
+
+- **Source** : Rapporteurs.
 <!-- /tableau -->
 
-Source : Rapporteurs.
-
 <!-- tableau id=p125-t607 pages=125 -->
-Tableau II.2 : Obligations au PFU
+- **Titre** : Tableau II.2 : Obligations au PFU
 
 | Grandeur | + | Obligation à 10 ans émise en 2010, taux de 3,5 % › Jusqu’à 5 SM | Obligation à 10 ans émise en 2010, taux de 3,5 % › 20 SM | Obligation à 10 ans émise en 2014, taux de 2,25 % › Jusqu’à 5 SM | Obligation à 10 ans émise en 2014, taux de 2,25 % › 20 SM |
 | --- | --- | --- | --- | --- | --- |
@@ -4186,18 +4063,17 @@ Tableau II.2 : Obligations au PFU
 | ›› Érosion monétaire sur dix ans |  | 9,54 € | 9,54 € | 15,22 € | 15,22 € |
 | ››› Enrichissement réel sur l’année | (B) | 2,55 € | 2,55 € | 0,73 € | 0,73 € |
 | ›› Taux d’imposition économique | (A/B) | 41,23 % | 44,50 % | 92,72 % | 100,06 % |
-<!-- /tableau -->
 
-Source : Rapporteurs.
+- **Source** : Rapporteurs.
+<!-- /tableau -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 126 - -->
 
 Tableau II.3 : Plus-values au PFU, cas d’un portefeuille d’actions représentatives de l’indice CAC40
 
 <!-- tableau id=p126-t115 pages=126 -->
-entre 2014 et 2024
+- **Titre** : entre 2014 et 2024
 
 |  |  | Sans prise en compte de l’IS Jusqu’à 5 20 SM SM | Sans prise en compte de l’IS Jusqu’à 5 20 SM SM | Avec prise en compte de l’IS | Avec prise en compte de l’IS |
 | --- | --- | --- | --- | --- | --- |
@@ -4214,14 +4090,14 @@ entre 2014 et 2024
 | ››› Plus-value corrigée de l’érosion monétaire | (I=B-H) | 66,03 € | 66,03 € | 66,03 € | 66,03 € |
 | ››› Base économique de l’imposition | (J=F+I) | 66,03 € | 66,03 € | 94,02 € | 94,02 € |
 | ›› Taux d’imposition économique | (G/J) | 38,16 % | 41,18 % | 56,57 % | 58,69 % |
-<!-- /tableau -->
 
-Source : Rapporteurs.
+- **Source** : Rapporteurs.
+<!-- /tableau -->
 
 Tableau II.4 : Plus-values au PFU, cas d’opérations immobilières sur appartements évoluant
 
 <!-- tableau id=p126-t518 pages=126 -->
-comme le cours moyen de l’immobilier dans le centre de Paris
+- **Titre** : comme le cours moyen de l’immobilier dans le centre de Paris
 
 | Grandeur | + | Opération sur 2014-2024 › Jusqu’à 5 SM | Opération sur 2014-2024 › 20 SM | Opération sur 2001-2024 › Jusqu’à 5 SM | Opération sur 2001-2024 › 20 SM |
 | --- | --- | --- | --- | --- | --- |
@@ -4239,16 +4115,15 @@ comme le cours moyen de l’immobilier dans le centre de Paris
 | ›› Plus-value corrigée de l’érosion monétaire | (H=B-G) | 7,84 € | 7,84 € | 224,94 € |  |
 | ››› |  |  |  |  | 224,94 € |
 | ›› Taux d’imposition économique | (F/H) | 100,31 % | 106,25 % | 14,83 % | 14,83 % |
-<!-- /tableau -->
 
-Source : Rapporteurs.
+- **Source** : Rapporteurs.
+<!-- /tableau -->
 
 <!-- p. 127 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 127 - -->
 
 <!-- tableau id=p127-t095 pages=127 -->
-Tableau II.5 : Revenus fonciers au barème
+- **Titre** : Tableau II.5 : Revenus fonciers au barème
 
 | Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4260,12 +4135,12 @@ Tableau II.5 : Revenus fonciers au barème
 | ››› Impôt total | (B) | 3 715,81 € | 8 753,92 € | 14 263,44 € | 52 284,90 € | 122 826,99 € | 610 569,19 € |
 | › Supernet après impôts |  | 15 949,19 € | 24 816,08 € | 31 506,56 € | 69 230,10 € | 121 738,01 € | 415 195,81 € |
 | ›› Taux d’imposition économique | (B/A) | 18,90 % | 26,08 % | 31,16 % | 43,03 % | 50,22 % | 59,52 % |
+
+- **Source** : Rapporteurs.
 <!-- /tableau -->
 
-Source : Rapporteurs.
-
 <!-- tableau id=p127-t262 pages=127 -->
-Tableau II.6 : Dividendes au barème
+- **Titre** : Tableau II.6 : Dividendes au barème
 
 | Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4279,12 +4154,12 @@ Tableau II.6 : Dividendes au barème
 | ››› Impôt total | (G=B+D+E) | 9 732,72 € | 15 144,84 € | 20 377,94 € | 56 090,79 € | 111 504,70 € | 483 299,67 € |
 | ›› Supernet après impôts | (A-B-D) | 15 947,28 € | 24 815,16 € | 31 508,73 € | 69 229,21 € | 121 735,30 € | 415 193,67 € |
 | ›› Taux d’imposition économique | (G/F) | 37,90 % | 37,90 % | 39,27 % | 44,76 % | 47,81 % | 53,79 % |
+
+- **Source** : Rapporteurs.
 <!-- /tableau -->
 
-Source : Rapporteurs.
-
 <!-- tableau id=p127-t441 pages=127-128 -->
-Tableau II.7 : Travail salarié classique
+- **Titre** : Tableau II.7 : Travail salarié classique
 
 | Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4319,16 +4194,14 @@ Tableau II.7 : Travail salarié classique
 
 <!-- p. 128 -->
 <!-- entete-page: 128 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 128 - -->
 
 Source : Rapporteurs.
 
 <!-- p. 129 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S 129 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 129 - -->
 
 <!-- tableau id=p129-t089 pages=129-130 -->
-Tableau II.8 : Travail salarié avec optimisations
+- **Titre** : Tableau II.8 : Travail salarié avec optimisations
 
 | Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4370,12 +4243,11 @@ Tableau II.8 : Travail salarié avec optimisations
 
 <!-- p. 130 -->
 <!-- entete-page: 130 L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 130 - -->
 
 Source : Rapporteurs.
 
 <!-- tableau id=p130-t248 pages=130 -->
-Tableau II.9 : Travail indépendant, régime CIPAV
+- **Titre** : Tableau II.9 : Travail indépendant, régime CIPAV
 
 | Grandeur | + | SMIC | 0,75 SM | 1 SM | 2,5 SM | 5 SM | 20 SM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4398,12 +4270,11 @@ Tableau II.9 : Travail indépendant, régime CIPAV
 | ›› Impôt total au sens économique | (P=J+L+N) | 2 391,63 € | 7 192,19 € | 12 691,93 € | 50 327,53 € | 113 550,38 € | 539 112,31 € |
 | ››› Taux d’imposition économique | (P/K) | 13,04 % | 22,47 % | 28,72 % | 42,09 % | 48,26 % | 56,49 % |
 | ›› Ratio bénéfice disponible / bénéfice superbrut | (O/K) | 72,84 % | 65,34 % | 60,16 % | 48,10 % | 45,22 % | 42,01 % |
-<!-- /tableau -->
 
-Source : Rapporteurs.
+- **Source** : Rapporteurs.
+<!-- /tableau -->
 
 <!-- p. 131 -->
 <!-- entete-page: L ES DI FF ÉR ENC ES DE TRA I TEM EN T EN TR E CA TÉGORI ES DE R EV ENU S -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 131 - -->
 
 # ANNEXE III : LETTRE DE MISSION

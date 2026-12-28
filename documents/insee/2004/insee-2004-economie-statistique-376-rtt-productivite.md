@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 55 -->
 
 # EMPLOI
 
@@ -40,7 +39,6 @@ L’examen simultané de ces effets sur la productivité globale des facteurs av
 Les auteurs remercient Didier Blanchet, Pierre Cahuc, Nicolas Deniau, Jean-Marc Germain, Stéphane Jugnot, Frédéric Lerais, Françoise Maurel, Vladimir Passeron, Muriel Roger, les participants aux Journées de Microéconomie Appliquée 2003, au séminaire d’économie de l’université d’Évry de novembre 2004, au séminaire Fourgeaud de novembre 2003, au séminaire Recherche de février 2003 et aux séminaires D3E et MSE de l’Insee. Ils remercient également deux rappor-teurs anonymes de la revue pour leurs remarques, mais restent seuls responsables des erreurs ou omissions qui peuvent subsister.
 
 <!-- p. 2 -->
-<!-- pied-page: 56 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 # À
 
@@ -61,7 +59,6 @@ En second lieu, les entreprises diffèrent non seu-lement par leurs tendances g�
 Le second scénario est dit classique : les entre-prises choisissent le niveau de production qui maximise leur profit. Leur activité ne dépend plus que de leurs propres capacités de production et de leurs coûts. L’évolution du coût unitaire de production s’avère alors déterminante : si la pro-ductivité par tête (3) baisse plus que le coût du travail par tête, le coût unitaire de production augmente, ce qui conduit l’entreprise à diminuer son niveau d’emploi. En revanche, si le coût du travail baisse plus que la productivité par tête, notamment du fait des abaissements de charges et de la modération salariale, le coût unitaire de production diminue, ce qui conduit l’entreprise à augmenter son activité et in fine à embaucher. Dans ce scénario, les entreprises créent donc d’autant plus d’emplois que les pertes de produc-tivité par tête sont faibles. Tel pourra être le cas si les entreprises limitent les pertes de producti-vité en jouant sur une forte réorganisation ou une forte intensification du travail (4). On cherchera par la même occasion à déterminer duquel de ces de productivité, mais aussi dans leurs capacités d’adaptation à la RTT : on parlera de biais d’hétérogénéité des effets du traitement. Si une telle hétérogénéité existe, on s’attend à ce que les entreprises qui ont anticipé le passage à 35 heures soient précisément celles pour qui la mesure était a priori la plus profitable ou la moins pénali-sante. Un tel biais pose problème lorsqu’on pré-tend extrapoler les effets mesurés à l’ensemble des entreprises. Ce qui est observé sur les entre-prises passées à 35 heures ne donne alors aucune information sur les effets qu’aurait eus ou pour-rait avoir la RTT sur les entreprises restées à 39 heures.
 
 <!-- p. 3 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 57 -->
 
 Dans la première partie, on reconduit les métho-des d’estimation préexistantes, c’est-à-dire des comparaisons entre entreprises en se bornant à contrôler leur hétérogénéité directement obser-vable. En dehors d’une confirmation éventuelle des effets apparents sur l’emploi des études antérieures, cette section étendra ce type d’approche à d’autres variables que l’emploi et les salaires, telles que la productivité. Cet élar-gissement est rendu possible par l’utilisation d’une base de données plus riche.
 
@@ -80,7 +77,6 @@ Pour toutes ces raisons, cet article se veut essentiellement méthodologique. Il
 ans un premier temps, on a comparé les évolutions des principales variables éco-nomiques des entreprises, selon qu’elles sont ou non passées à 35 heures, en ne tenant compte que des facteurs d’hétérogénéité observable. D
 
 <!-- p. 4 -->
-<!-- pied-page: 58 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 Un préalable est de rappeler les principaux dis-positifs de réduction du temps de travail inter-venus entre 1997 et 2000.
 
@@ -109,7 +105,6 @@ Les entreprises Aubry II précurseurs sont pas-sées à 35 heures avant janvier 
 Les entreprises Aubry II enfin, ont bénéficié, à compter de l’année 2000, d’aides structurelles annuelles et n’étaient pas non plus soumises aux obligations légales de créations d’emploi et de réduction effective du temps de travail. En 2000, 12,9 % des entreprises de plus de 20 salariés étaient passées à 35 heures dans ce cadre.
 
 <!-- p. 5 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 59 -->
 
 Encadré 1
 
@@ -162,7 +157,6 @@ Pour les établissements de plus de 20 salariés, la seconde loi met en place de
 Ces aides, dites structurelles, s’appliquent aux entre-prises ne bénéficiant pas d’autres aides à la réduction du temps de travail, si l’entreprise a signé un accord majoritaire (1) fixant la durée du travail à 35 heures sur la semaine ou à 1 600 heures sur l’année (2) et compor-
 
 <!-- p. 6 -->
-<!-- pied-page: 60 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 Encadré 2
 
@@ -185,7 +179,7 @@ Le champ retenu donne-t-il des résultats compatibles avec ceux de l’économie
 La sélection de l’échantillon est susceptible d‘affecter ses caractéristiques. Or, l’objectif est d’évaluer une poli-tique publique dont les effets sont attendus au niveau macroéconomique. Les caractéristiques de cet échan-tillon ne doivent donc pas trop différer de la réalité macroéconomique de la période (cf. tableau ci-dessous).
 
 <!-- tableau id=p006-t566 pages=6 -->
-Les problèmes de définition de champ et parfois de concepts ou de temporalité rendent difficile la compa-raison des données de la comptabilité nationale, des BRN et d’autres sources.
+- **Titre** : Les problèmes de définition de champ et parfois de concepts ou de temporalité rendent difficile la compa-raison des données de la comptabilité nationale, des BRN et d’autres sources.
 
 | Taux de croissance entre 1997 et 2000 | Taux de croissance entre 1997 et 2000 | Taux de croissance entre 1997 et 2000 | Taux de croissance entre 1997 et 2000 |
 | --- | --- | --- | --- |
@@ -193,12 +187,11 @@ Les problèmes de définition de champ et parfois de concepts ou de temporalité
 | › Restriction Hors A, Q, R, L, M Plus de 20 salariés en 1997 | oui oui | oui oui oui oui | oui |
 | ›› Pérenne | oui | oui oui oui |  |
 | ›› Taux de croissance de l’emploi Taux de croissance de la valeur ajoutée | 12,1 12,8 13,0 13,3 13,6 7,9 18,8 9,4 17,6 20,3 20,6 15,4 |  | 6,2 10,4 13,5 16,1 |
+
+- **Lecture** : les grandeurs économiques sont exprimées en valeur. La restriction pour les secteurs en comptabilité nationale est la res-triction aux sociétés non financières. Les secteurs A, Q, R, L, M correspondent respectivement à l’agriculture (A), l’éducation, la santé et l’action sociale (Q), l’administration (R), les activités financières (L) et les activités immobilières (M). Dans le champ de l’étude, représenté en grisé, pour lequel sont ôtés ces secteurs et ne sont conservées que les entreprises ayant plus de 20 salariés en 1997 et pérennes sur la période 1997-2000, le taux de croissance de l’emploi entre 1997 et 2000 est de 12,13 %. Celui de la valeur ajoutée est de 18,76 %. Sur les mêmes secteurs marchands et sur la même période, la comptabilité nationale montre que l’évolution de l’emploi a été de 10,37 % et celle de la valeur ajoutée de 16,15 %. Source : DADS 1997, BRN 1997 et 2000, Comptabilité nationale, Insee.
 <!-- /tableau -->
 
-Lecture : les grandeurs économiques sont exprimées en valeur. La restriction pour les secteurs en comptabilité nationale est la res-triction aux sociétés non financières. Les secteurs A, Q, R, L, M correspondent respectivement à l’agriculture (A), l’éducation, la santé et l’action sociale (Q), l’administration (R), les activités financières (L) et les activités immobilières (M). Dans le champ de l’étude, représenté en grisé, pour lequel sont ôtés ces secteurs et ne sont conservées que les entreprises ayant plus de 20 salariés en 1997 et pérennes sur la période 1997-2000, le taux de croissance de l’emploi entre 1997 et 2000 est de 12,13 %. Celui de la valeur ajoutée est de 18,76 %. Sur les mêmes secteurs marchands et sur la même période, la comptabilité nationale montre que l’évolution de l’emploi a été de 10,37 % et celle de la valeur ajoutée de 16,15 %. Source : DADS 1997, BRN 1997 et 2000, Comptabilité nationale, Insee.
-
 <!-- p. 7 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 61 -->
 
 fortement accentuées après 1997. Elles existent cependant antérieurement, c’est-à-dire avant le passage à 35 heures. Très proches jusqu’à 1996 de l’évolution des entreprises à 39 heures, les entreprises Aubry II et Aubry II précurseurs s’en distinguent, elles aussi, avant leur passage à 35 heures en 2000 (cf. graphique I).
 
@@ -219,7 +212,6 @@ L’évolution de la valeur ajoutée reflète, outre l’évolution des prix, ce
 Les évolutions de l’emploi et de la valeur ajou-tée ne correspondent pas tout à fait aux évolu-tions macroéconomiques de la période corres-pondante, car les entreprises devant survivre à terme (c’est-à-dire présentes au moins en 1997 et en 2000) sont surreprésentées. Avant 1997, les évolutions observées ne font que refléter le
 
 <!-- p. 8 -->
-<!-- pied-page: 62 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 Ainsi les entreprises passées à 35 heures semblent-elles avoir eu des évolutions d’emplois, de capital et de valeur ajoutée différentes de celles des entrepri-ses restées à 39 heures, et cela, avant même qu’elles ne réduisent leur temps de travail (cf. tableau 1 et graphique I). Pour contrôler ces différences, on explique les évolutions d’emploi et de productivité, entre 1997 et 2000, par le type d’accord de réduc-tion du temps de travail signé avant 2000 et par un certain nombre de caractéristiques des entreprises (leur secteur, leur taille, la structure de leur main-d’œuvre en 1997). Une telle méthode s’apparente à celles utilisées par les études antérieures.
 
@@ -324,7 +316,6 @@ Lecture : entre 1993 et 2000, l’emploi dans les entreprises Aubry I aidées a,
 Aubry I aidées Aubry II précurseurs Aubry II 39 heures
 
 <!-- p. 9 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 63 -->
 
 Le taux de croissance de la valeur ajoutée est également plus important pour les entreprises passées à 35 heures que pour les entreprises res-tées à 39 heures, aux caractéristiques compa-rables : les entreprises Aubry I aidées ont vu
 
@@ -333,7 +324,7 @@ leur valeur ajoutée croître de 5 % de plus que les entreprises restées à 39 
 Tableau 1 Moyennes des taux de croissance des variables d’intérêt entre 1997 et 2000 selon le type d’entreprise
 
 <!-- tableau id=p009-t209 pages=9 -->
-En %
+- **Titre** : En %
 
 | Type d’entreprise | 39 heures | Aubry II | Aubry II précurseurs | Aubry I aidées |
 | --- | --- | --- | --- | --- |
@@ -357,7 +348,7 @@ Lecture : moyenne des taux de croissance pondérée par l’effectif de l’entr
 Tableau 2 Évolutions relatives des entreprises passées à 35 heures par rapport aux entreprises restées à 39 heures (entre 1997 et 2000) (après contrôle des variables observables)
 
 <!-- tableau id=p009-t518 pages=9 -->
-En %
+- **Titre** : En %
 
 | Type d’accord | Aubry I aidées | Aubry I aidées | Aubry II précurseurs | Aubry II |
 | --- | --- | --- | --- | --- |
@@ -373,12 +364,11 @@ En %
 | Coût (salarial) unitaire apparent de production (cL/VA) | - 1,08 | (0,24) | - 1,77 (0,48) | - 0,84 (0,26) |
 | Différence entre le coût salarial et la PGF | - 2,29 | (0,25) | - 2,47 (0,50) | - 1,31 (0,27) |
 | 1. Se reporter à l’encadré 3. |  |  |  |  |
+
+- **Lecture** : estimation à l’aide des moindres carrés ordinaires. On régresse les taux de croissance (en log) de chacune des variables sur des indicatrices d’accords de réduction du temps de travail (Aubry I aidées, Aubry II précurseurs ou Aubry II, la référence étant 39 heures) et des variables de contrôle (taille, secteur, composition de la main-d’œuvre en 1997 en terme de qualifications, d’âge, part de la masse salariale dans la valeur ajoutée en 1997). Ces coefficients sont présentés dans le tableau, avec leur écart-type entre parenthèses. Le groupe de référence est constitué des entreprises encore à 39 heures fin 2000. Les grandeurs économiques sont en valeur nominale. Les indicatrices sectorielles introduites parmi les variables explicatives prennent en compte les évolutions différenciées des prix dans chacun de ces secteurs. Les effets obtenus peuvent donc s’interpréter comme des effets volume. Les régressions ne sont pas pondérées par l’effectif de l’entreprise, cette variable étant parmi les variables explicatives. Champ : 43 208 entreprises de plus de 20 salariés (sauf secteurs de l’agriculture, de l’éducation de la santé et de l’action sociale, de l’administration ainsi que les activités financières et immobilières). Cf. encadré 2 pour les précisions sur le champ de l’étude. Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
 <!-- /tableau -->
 
-Lecture : estimation à l’aide des moindres carrés ordinaires. On régresse les taux de croissance (en log) de chacune des variables sur des indicatrices d’accords de réduction du temps de travail (Aubry I aidées, Aubry II précurseurs ou Aubry II, la référence étant 39 heures) et des variables de contrôle (taille, secteur, composition de la main-d’œuvre en 1997 en terme de qualifications, d’âge, part de la masse salariale dans la valeur ajoutée en 1997). Ces coefficients sont présentés dans le tableau, avec leur écart-type entre parenthèses. Le groupe de référence est constitué des entreprises encore à 39 heures fin 2000. Les grandeurs économiques sont en valeur nominale. Les indicatrices sectorielles introduites parmi les variables explicatives prennent en compte les évolutions différenciées des prix dans chacun de ces secteurs. Les effets obtenus peuvent donc s’interpréter comme des effets volume. Les régressions ne sont pas pondérées par l’effectif de l’entreprise, cette variable étant parmi les variables explicatives. Champ : 43 208 entreprises de plus de 20 salariés (sauf secteurs de l’agriculture, de l’éducation de la santé et de l’action sociale, de l’administration ainsi que les activités financières et immobilières). Cf. encadré 2 pour les précisions sur le champ de l’étude. Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
-
 <!-- p. 10 -->
-<!-- pied-page: 64 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 travail a augmenté moins vite dans les entrepri-ses à 35 heures que dans celles restées à 39 heures (l’écart entre les taux de croissance de ce ratio est de 5 %). Ce résultat était prévisible : les salariés à 35 heures travaillent moins long-temps et devraient donc moins produire.
 
@@ -417,7 +407,6 @@ Dans cette spécification, g mesure l’élasticité de la production par rappor
 Mais cette hypothèse peut être remise en question car on peut penser, d’une part, que la durée du travail affecte l’efficacité des heures travaillées et, d’autre part, qu’en modifiant la durée d’utilisation des équipe-ments, elle change la productivité du capital.
 
 <!-- p. 11 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 65 -->
 
 Même si cette mesure est une mesure de PGF, elle a la dimension d’une évolution de la pro-ductivité par tête car le facteur travail est pris en compte en effectifs de l’entreprise et non en volume horaire. Il s’agit de l’évolution de la valeur   ajoutée que l’on aurait observée si l’entreprise n’avait modifié que les heures de travail de ses salariés, en conservant leur nom-
 
@@ -456,7 +445,6 @@ où le terme de gauche peut se comprendre comme le taux de croissance de la prod
 \1.  Les variables croisées avec l’élasticité permettent de rendre partiellement compte des évolutions différentes des producti-vités spécifiques du capital et de l’emploi.
 
 <!-- p. 12 -->
-<!-- pied-page: 66 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 faible, la productivité globale des facteurs, telle qu’elle est définie ici, devrait diminuer. En revanche, l’évolution de la productivité horaire (12) (non disponible dans la mesure où l’on ne peut pas mesurer la véritable baisse de la durée du travail) ne devrait pas être négative. Par heure, les salariés doivent produire toujours autant et même plus s’il y a un changement d’organisation, des gains de flexibilité ou une intensité accrue du travail. Par conséquent, cette baisse de PGF peut être inférieure à la réduction du temps de travail s’il y a des gains de produc-tivité horaires.
 
@@ -495,7 +483,6 @@ Aubry I aidées Aubry II précurseurs Aubry II 39 heures
 Lecture : entre 1993 et 2000, la productivité globale des facteurs des entreprises Aubry I aidées a, en moyenne, augmenté de 3,2 % (en valeur), tandis qu’elle augmentait de 7,1 % dans les entreprises restées à 39 heures fin 2000. Champ : entreprises de plus de 20 salariés (sauf secteurs de l’agriculture, de l’éducation de la santé et de l’action sociale, de l’adminis-tration ainsi que les activités financières et immobilières). Source : BRN 1993-2000, fichiers de l’Urssaf, Insee.
 
 <!-- p. 13 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 67 -->
 
 Enfin, le coût du travail par tête a augmenté plus lentement dans les entreprises passées à 35 heures que dans celles restées à 39 heures. Cette baisse relative du coût de travail par tête s’explique par la modération salariale négociée au moment du passage à 35 heures et les aides et allègements de cotisations sociales qui ont accompagné la réduction du temps de travail. Dans toutes les entreprises ayant réduit leur temps de travail, le coût salarial a augmenté moins rapidement que la production (mesurée
 
@@ -546,7 +533,6 @@ La réduction du temps de travail a un impact sur la pro-ductivité globale des 
 Dans ce cadre, les pertes de productivité induites par la réduction du temps de travail sont favorables aux créations d’emplois. Plus elles sont fortes et plus on a besoin de salariés en nombre pour produire autant.
 
 <!-- p. 14 -->
-<!-- pied-page: 68 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 (cf. encadré 3). En revanche, les deux autres biais peuvent être mis en évidence à l’aide de variables instrumentales.   (14)  (15)  (16)  (17) (18)
 
@@ -593,7 +579,6 @@ On considère tout d’abord le cas de la producti-vité globale des facteurs (P
 Lecture : la flèche 1 représente le taux de croissance de l’emploi observé entre 1997 et 2000 pour les entreprises passées à 35 heures. La flèche 2 représente ce qu’aurait été le taux de croissance de l’emploi entre 1997 et 2000 pour les entreprises passées à 35 heures si elles n’étaient pas passées à 35 heures. La flèche 3 représente ce qu’aurait été le taux de croissance de l’emploi entre 1997 et 2000 des entreprises restées à 39 heures si elles étaient passées à 35 heures. La flèche 4 représente le taux de croissance de l’emploi observé entre 1997 et 2000 pour les entreprises restées à 39 heures.
 
 <!-- p. 15 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 69 -->
 
 expliquer une différence entre cet effet naïf et l’effet réel de la RTT. Le véritable effet de la réduction du temps de travail pour les entreprises passées à 35 heures est la différence entre leur situation effectivement observée (cf. schéma 1, droite 1) et la situation qui aurait été la leur si aucune n’avait réduit son temps de travail (cf. schéma 1, droite 2). Cet effet est dénommé « effet du traitement sur les traités » (ETT), par analogie avec les situations d’expérimentation médicale (cf. schéma I, différentiel ETT).
 
@@ -616,7 +601,6 @@ La méthode utilisée ici est celle d’Heckman. Elle procède en deux temps. Un
 \19.  Les méthodes de régression linéaire simple (MCO) aussi bien que les méthodes fondées sur les estimateurs par appariement en premières ou en secondes différences sont fondées sur le contrôle des seules différences observables. 20.  ETNT est l’effet du traitement sur les non-traités : l’évolution des non-traités s’ils étaient soumis au traitement. Il ne faut pas confondre cette grandeur avec l’effet de la politique publique sur les non-traités résultant des effets de bouclage.
 
 <!-- p. 16 -->
-<!-- pied-page: 70 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 de l’équation de sélection. De la sorte, les élé-ments liés à l’endogénéité, source des biais, sont éliminés de l’effet de réduction du temps de tra-vail .
 
@@ -637,10 +621,9 @@ Une variable instrumentale appropriée doit d’abord expliquer directement et f
 \21.  Cela revient à supposer que ces entreprises Aubry II précur-seurs et Aubry II, si elles n’avaient pas pu passer à 35 heures dans une de ces deux modalités de réduction du temps de tra-vail, auraient choisi de signer un accord Aubry I ou de rester à 39 heures dans les mêmes proportions que l’on observe d’entre-prises Aubry I aidées et d’entreprises à 39 heures. Cette hypo-thèse est très restrictive. Elle affecte la valeur des coefficients, mais non les conclusions auxquelles ils conduisent. 22.  Les aides Aubry I auraient pu constituer une variable instru-mentale particulièrement appropriée. Cependant, la très faible variabilité de ces aides forfaitaires individuelles interdit leur utili-sation dans ce cadre. 23.  Les aides offertes à l’entreprise sont estimées en fonction de sa structure salariale en 1997 (cf. annexe 2).
 
 <!-- p. 17 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 71 -->
 
 <!-- tableau id=p017-t120 pages=17 -->
-Tableau 3 Coefficients du modèle probit expliquant le choix de rester à 39 heures (plutôt que d’avoir signé un accord Auby I aidé)
+- **Titre** : Tableau 3 Coefficients du modèle probit expliquant le choix de rester à 39 heures (plutôt que d’avoir signé un accord Auby I aidé)
 
 |  |  | Paramètre | Écart-type | Significativité | Effet marginal |
 | --- | --- | --- | --- | --- | --- |
@@ -655,12 +638,11 @@ Tableau 3 Coefficients du modèle probit expliquant le choix de rester à 39 heu
 | › | Part d'entreprises du secteur (N114) ayant signé un accord Robien | - 4,25 | 0,46 | < 0,0001 | - 0,06 |
 | Pourcentage de concordance |  | 65,5 % |  |  |  |
 | › Nombre d’observations |  | 33 202 |  |  |  |
+
+- **Lecture** : L’effet pour une entreprise d’être dans le secteur agro-alimentaire diminue la propension à rester à 39 heures (- 0,48). Son écart-type est égal à 0,05. Cet effet est significatif : l’hypothèse d’égalité de ce coefficient à 0 est rejetée avec une probabilité inférieure à 0,001 de se tromper. La propension à rester à 39 heures se décompose en une composante expliquée par les variables présentées dans le tableau et une composante résiduelle, supposée suivre une loi normale centrée réduite (modèle probit). L’estimation est effectuée par maximum de vraisemblance. 65,5 % des observations sont correctement prédites par le modèle (pourcentage de concordance). À caractéristiques autres identiques, appartenir à un secteur d’industrie agro-alimentaire diminue de 26,8 % la probabilité de rester à 39 heures, par rapport à une entreprise de services aux particuliers. L’effet marginal reflète l’effet sur la probabilité de posséder telle ou telle caractéristique. Il est calculé différemment selon que la variable est continue ou discrète. Si la variable est discrète : il s’agit d’un rapport de probabilité fondé sur la moyenne de l’ensemble des variables explicatives. Le numérateur correspond à la probabilité prédite par le modèle d’un individu ayant la caractéristique étudiée et une moyenne de toutes les autres, le dénominateur est la probabilité prédite d’un individu ne possédant pas la caractéristique mais possédant une moyenne de toutes les autres. Si la variable est continue : il s’agit de l’inverse du ratio de Mills (estimé pour un individu ayant une moyenne toutes les caractéristiques) multiplié par le coefficient estimé dans la régression et l’écart-type de la variable continue étudiée. Cet effet s’interprète comme une élasticité de l’effet d’une hausse de la variable continue (ramenée à sa dispersion). Il n’est pas possible de comparer les effets marginaux d’une variable continue et d’une variable discrète. Les effets marginaux sur variables discrètes sont présentés en pourcentage, ceux sur variables continues en format standard. Champ : entreprises de plus de 20 salariés ayant signé un accord Aubry I ou encore à 39 heures fin 2000 du secteur privé (hors secteurs immobilier et financier). Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
 <!-- /tableau -->
 
-Lecture : L’effet pour une entreprise d’être dans le secteur agro-alimentaire diminue la propension à rester à 39 heures (- 0,48). Son écart-type est égal à 0,05. Cet effet est significatif : l’hypothèse d’égalité de ce coefficient à 0 est rejetée avec une probabilité inférieure à 0,001 de se tromper. La propension à rester à 39 heures se décompose en une composante expliquée par les variables présentées dans le tableau et une composante résiduelle, supposée suivre une loi normale centrée réduite (modèle probit). L’estimation est effectuée par maximum de vraisemblance. 65,5 % des observations sont correctement prédites par le modèle (pourcentage de concordance). À caractéristiques autres identiques, appartenir à un secteur d’industrie agro-alimentaire diminue de 26,8 % la probabilité de rester à 39 heures, par rapport à une entreprise de services aux particuliers. L’effet marginal reflète l’effet sur la probabilité de posséder telle ou telle caractéristique. Il est calculé différemment selon que la variable est continue ou discrète. Si la variable est discrète : il s’agit d’un rapport de probabilité fondé sur la moyenne de l’ensemble des variables explicatives. Le numérateur correspond à la probabilité prédite par le modèle d’un individu ayant la caractéristique étudiée et une moyenne de toutes les autres, le dénominateur est la probabilité prédite d’un individu ne possédant pas la caractéristique mais possédant une moyenne de toutes les autres. Si la variable est continue : il s’agit de l’inverse du ratio de Mills (estimé pour un individu ayant une moyenne toutes les caractéristiques) multiplié par le coefficient estimé dans la régression et l’écart-type de la variable continue étudiée. Cet effet s’interprète comme une élasticité de l’effet d’une hausse de la variable continue (ramenée à sa dispersion). Il n’est pas possible de comparer les effets marginaux d’une variable continue et d’une variable discrète. Les effets marginaux sur variables discrètes sont présentés en pourcentage, ceux sur variables continues en format standard. Champ : entreprises de plus de 20 salariés ayant signé un accord Aubry I ou encore à 39 heures fin 2000 du secteur privé (hors secteurs immobilier et financier). Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
-
 <!-- p. 18 -->
-<!-- pied-page: 72 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 refléter sa structure par qualification, un salaire élevé étant le signe d’une qualification élevée. L’introduction d’une autre variable, indiquant directement la structure par qualification de l’entreprise, comme variable de contrôle dans l’équation de PGF répond à cette objection. Même en contrôlant la structure par qualification de la main-d’œuvre de l’entreprise, le montant des aides reste corrélé aux évolutions de PGF. Cette corrélation est la traduction statistique des biais d’endogénéité évoqués plus haut.
 
@@ -683,7 +665,6 @@ Tout d’abord, l’incertitude quant aux modes d’application des lois Aubry (
 On a également introduit le taux d’endettement de l’entreprise. L’hypothèse sous-jacente est qu’il atteste d’une plus forte valorisation du futur par l’entreprise : une telle valorisation conduit l’entreprise à s’engager dans des inves- dans la valeur ajoutée médiane dans la cellule constituée par le secteur (NES114) croisée avec la taille correspondant à l’entreprise. Cette variable, et son interaction avec la structure par âge, sexe et qualification, sont des déterminants de l’évolution de la PGF (cf. encadré 3). Cela justifie leur introduction parmi les déterminants du fait de rester à 39 heures.
 
 <!-- p. 19 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 73 -->
 
 entreprises pour lesquelles cet effet est le moins pénalisant passent à 35 heures (hétérogénéité de l’effet du traitement).
 
@@ -696,7 +677,7 @@ La méthode d’Heckman en deux étapes sert à tes-ter l’existence de l’une
 En revanche, les conclusions concernant le deuxième type d’endogénéité (hétérogénéité de l’effet du traitement) sont moins évidentes : les entreprises encore à 39 heures fin 2000 n’auraient peut-être pas connu les mêmes gains de PGF que les entreprises Aubry I si elles étaient passées à 35 heures dans ce cadre.
 
 <!-- tableau id=p019-t430 pages=19 -->
-Tableau 4 Méthode avec sélection sur inobservables
+- **Titre** : Tableau 4 Méthode avec sélection sur inobservables
 
 |  | Moindres carrés ordinaires (1) | Maximum de vraisemblance (1) |
 | --- | --- | --- |
@@ -724,7 +705,6 @@ Lecture : on introduit comme contrôles des équations de PGF la taille de l’e
 D’après ces nouveaux estimateurs, la réduction du temps de travail se serait traduite en moyenne, pour les entreprises Aubry I aidées, par des pertes de PGF par tête de 5 à 7 % (cf. tableau 4, effet du traitement sur les traités). Mais ces estimations sont très imprécises et s’avèrent non significati-vement différentes des estimations par la méthode des appariements ou par MCO. Puisqu’on rejette l’hypothèse de sélectivité sur inobservables (p0 n’étant pas significativement différent de 0), l’ordre de grandeur fourni par ces estimations initiales peut être conservé : il corres-pondrait à des pertes de PGF de 3 à 4 % (cf. tableau 1). Les entreprises Aubry I aidées ont ainsi connu de faibles pertes de PGF par rapport à la baisse de 10 % de leur durée du travail. Selon les mêmes estimateurs, l’application du dispositif de réduction du temps de travail Aubry I aux entreprises encore à 39 heures fin 2000 aurait été en revanche plus préjudiciable à la PGF (cf. tableau 4, effet du traitement sur les non trai-tés). En moyenne, elles auraient en effet perdu entre 14 et 40 % de PGF.
 
 <!-- p. 20 -->
-<!-- pied-page: 74 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 entreprises restées à 39 heures, elles ont pu avoir eu un effet indirect sur cet emploi par leur impact sur le Smic : dans les entreprises restées à 39 heures, le Smic horaire a augmenté plus rapidement qu’en l’absence de réduction du temps de travail.   (28)  (29)
 
@@ -751,7 +731,6 @@ La première étape consiste à estimer les équa-tions donnant les évolutions 
 D’autre part, comme on l’a déjà annoncé, il devient impossible de négliger a priori l’effet de bouclage : même si les aides Aubry n’ont, par définition, pas pu affecter l’emploi des prises restées à 39 heures. Elle n’est que peu affectée par les problèmes de bouclage : il s’agit surtout de s’assurer que l’ensemble des varia-bles expliquant les évolutions d’emploi figurent bien parmi les variables explicatives. La seconde étape utilise ces équations pour recons-truire les évolutions d’emploi qu’auraient con-nues les entreprises passées à 35 heures si elles étaient restées à 39 heures. Elle est plus problé-matique lorsque les variables expliquant les évolutions d’emploi sont affectées par la RTT. Dans ce cas, pour évaluer correctement les effets de cette politique, il faut faire des hypo-thèses non usuelles sur la manière dont les variables expliquant les évolutions d’emploi du groupe de référence (ou groupe de contrôle) ont été affectées par les lois Aubry.
 
 <!-- p. 21 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 75 -->
 
 lutions d’emploi décidées par l’entreprise. Ainsi, entre 1997 et 2000, l’évolution du coût salarial induite par les hausses du Smic et les modifica-tions des cotisations patronales est, en moyenne, de 1,6 %. Si le Smic était resté constant (en valeur nominale) et que les cotisations patronales avaient connu les évolutions observées, la hausse du coût salarial n’aurait été que de 1 %.   (30)
 
@@ -782,7 +761,6 @@ Entreprises à 39 heures : 4. Situation observée, 4b. Situation si les lois Aub
 1997 2000 par la RTT n’a eu d’effets négatifs que sur l’emploi des entreprises restées à 39 heures puisque cette hausse n’a pas concerné les entre-prises restées à 35 heures.
 
 <!-- p. 22 -->
-<!-- pied-page: 76 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 ## Partage du travail ou demande de travail « classique » : quel scénario explique les créations d’emplois ? (33)
 
@@ -802,9 +780,9 @@ Pour corriger les estimations de cet effet, il serait nécessaire de reconstitue
 |  | Méthode d’Heckman | Maximum de vraisemblance |
 | --- | --- | --- |
 | ρ 0 Coefficient de l’augmentation du coût salarial induite par l’évolution du Smic dans l’équation d’emploi Effet du traitement sur les traités | 0,006 0,132 - 1,509 0,252 0,097 0,019 | - 0,004 0,138 - 1,510 0,229 0,101 0,064 |
-<!-- /tableau -->
 
-Lecture : la sélection des entreprises dans le dispositif Aubry I aidées est binomiale et modélisée par un probit binomial. Les contrôles dans l’équation d’emploi sont la taille de l’entre-prise, du secteur, de la composition de la main-d’œuvre de l’entreprise en 1997 en termes de qualification, de sexe, d’âge, de la part de la masse salariale dans la valeur ajoutée en 1997 et l’évolution du coût du travail due à l’accroissement particulier du Smic pour les entreprises restées à 39 heures. Les variables ins-trumentales sont les aides Aubry II contrefactuelles, le taux d’endettement de l’entreprise, le nombre d’entreprises signatai-res d’un accord Robien dans le secteur. La construction de la variable décrivant l’évolution du coût sala-rial à partir de l’évolution du Smic et de la distribution des salaires dans l’entreprise est présentée dans l’annexe 2. Les résultats de l’ensemble de la régression sont présentés en annexe 4. Les écarts-types sont indiqués en italique. Champ : 33 202 entreprises Aubry I aidées et restées à 39 heures de plus de 20 salariés du secteur privé (hors secteurs immobilier et financier). Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
+- **Lecture** : la sélection des entreprises dans le dispositif Aubry I aidées est binomiale et modélisée par un probit binomial. Les contrôles dans l’équation d’emploi sont la taille de l’entre-prise, du secteur, de la composition de la main-d’œuvre de l’entreprise en 1997 en termes de qualification, de sexe, d’âge, de la part de la masse salariale dans la valeur ajoutée en 1997 et l’évolution du coût du travail due à l’accroissement particulier du Smic pour les entreprises restées à 39 heures. Les variables ins-trumentales sont les aides Aubry II contrefactuelles, le taux d’endettement de l’entreprise, le nombre d’entreprises signatai-res d’un accord Robien dans le secteur. La construction de la variable décrivant l’évolution du coût sala-rial à partir de l’évolution du Smic et de la distribution des salaires dans l’entreprise est présentée dans l’annexe 2. Les résultats de l’ensemble de la régression sont présentés en annexe 4. Les écarts-types sont indiqués en italique. Champ : 33 202 entreprises Aubry I aidées et restées à 39 heures de plus de 20 salariés du secteur privé (hors secteurs immobilier et financier). Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
+<!-- /tableau -->
 
 ## Le scénario de partage du travail est à écarter pour les entreprises Aubry I aidées
 
@@ -813,7 +791,6 @@ Deux principaux cadres théoriques peuvent expliquer les effets d’une réducti
 \33.  Cette estimation est obtenue à l’aide du calcul suivant : (1,6 % - 1 %)*(- 1,51) = 0,9 %. 1,6 % correspond à la hausse du coût du travail induite par les revalorisations du Smic et les haus-ses de cotisations patronales, 1 % correspond à la hausse du coût du travail induite par les seules hausses de cotisations patronales. - 1,51 est l’élasticité de l’emploi à la hausse du coût salarial.
 
 <!-- p. 23 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 77 -->
 
 travail, et le scénario dit « classique » (Cahuc, d’Autume, 1997) (cf. encadré 4 et introduc-tion). Dans le premier, les entreprises sont con-traintes par leur demande et décident de leur demande de travail en fonction de l’objectif de production qu’elles veulent atteindre. Dans ce scénario, une réduction du temps de travail accroît l’emploi, puisque l’entreprise a besoin de plus de salariés pour produire autant. Des gains de productivité horaire limitent cet effet positif sur l’emploi dans la mesure où l’entre-prise a alors besoin de moins d’heures pour atteindre le même objectif de production.
 
@@ -840,7 +817,6 @@ Avec ces hypothèses, et compte tenu des effets de la réduction du temps de tra
 \34.  Ces hypothèses concernent la fonction de production (une fonction Cobb-Douglas avec un facteur capital qui ne s’ajuste pas à court terme) et l’élasticité de la production au facteur tra-vail. 35.  Si on considérait la valeur de β fixée pour l’ensemble de l’économie, les résultats seraient sensibles à cette valeur. En revanche, les résultats ne diffèrent pas qualitativement (en ce qui concerne l’acceptation et le rejet pour les différents tests) lorsqu’on modifie l’estimation de cette valeur, à condition de con-server suffisamment d’hétérogénéité entre les entreprises. 36.  Cf. estimation ci-dessus.
 
 <!-- p. 24 -->
-<!-- pied-page: 78 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 cadre de demande de travail classique. Dans ce cadre, les entreprises ne sont pas contraintes par la demande et décident du niveau de leur demande de travail en maximisant leur profit. La réduction du temps de travail ne crée de l’emploi que si les pertes de productivité glo-bale des facteurs par tête sont compensées par une baisse au moins aussi importante du coût du travail par tête (cf. encadré 4).
 
@@ -863,7 +839,6 @@ Dans ce cadre de demande de travail classique, la perte de PGF aurait dû entra�
 Cette interprétation est confirmée par l’étude de De Coninck (2004), qui compare des entreprises res et la conjoncture générale de la période. Les entreprises Aubry I, grâce à l’évolution favora-ble de leur coût relatif, auraient été beaucoup plus aptes à tirer parti de la conjoncture porteuse de la fin des années 1990 : elles en auraient pro-fité pour accroître leurs parts de marché au détri-ment des autres entreprises. Mais il ne s’agit que d’une hypothèse.
 
 <!-- p. 25 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 79 -->
 
 d’emploi des entreprises Aubry I et des entre-prises restées à 39 heures, même restreinte à la seule période 1997-2000. Il est a fortiori diffi-cile d’effectuer une analyse complète des effets à moyen et long terme de la RTT. Les dévelop-pements méthodologiques proposés peuvent contribuer à cette expertise : ils poussent cepen-dant les méthodes d’évaluation sur données micro-économiques en leurs limites extrêmes. Aussi ne faut-il pas en attendre davantage qu’un éclairage partiel.
 
@@ -908,7 +883,6 @@ De Coninck R. (2004), « A Regression Discontinuity Analysis of the 35-hour Work
 Wise L. (1980), « The Productivity of Hours in UK Manufacturing and Production Industry », Eco-nomic Journal, vol. 90, n˚ 357, pp. 74-81.
 
 <!-- p. 26 -->
-<!-- pied-page: 80 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 ANNEXE 1
 
@@ -959,14 +933,13 @@ Les accords Robien et Aubry donnaient lieu, pour obte-nir les aides incitatives 
 \1.  Le dossier peut être retiré auprès de la division Environnement juridique de la statistique de l’Insee, qui assure le secrétariat du comité du Secret.
 
 <!-- p. 27 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 81 -->
 
 Les seules informations exploitées exclusivement à l’Insee et pour lesquelles l’accès est restreint sont les DADS (Déclarations Annuelles de Données Sociales). Celles-ci sont utilisées pour l’estimation des aides con-trefactuelles Aubry II et pour le calcul des variations de coût relatives à la hausse du Smic.
 
 Les graphiques ci-contre illustrent le passage progressif de la plupart des entreprises à 35 heures entre juin 1998 et décembre 2001. Le champ de l’étude est décrit précisément en note du tableau ci-dessous.
 
 <!-- tableau id=p027-t215 pages=27 -->
-Répartition des entreprises de plus de 20 salariés et dans champ de l’étude en fonction de l’accord de réduction du temps de travail fin 2000
+- **Titre** : Répartition des entreprises de plus de 20 salariés et dans champ de l’étude en fonction de l’accord de réduction du temps de travail fin 2000
 
 | Type d’accord | + | Entreprises de plus de 20 salariés | Entreprises de plus de 20 salariés | Champ de l’étude | Champ de l’étude |
 | --- | --- | --- | --- | --- | --- |
@@ -980,12 +953,11 @@ Répartition des entreprises de plus de 20 salariés et dans champ de l’étude
 | ›››› Inéligibles | Entreprises inéligibles aux aides | 2 022 2,56 | 328 443 3,64 |  |  |
 | ›››› Aubry I aidées volet défensif | Passées entre juillet 1998 et décembre 1999 Réduction effective du temps de travail de 10 % Obligation de préserver des emplois Aides incitatives | 767 0,97 | 119 851 1,33 |  |  |
 | ››››› Non RTT | Pas encore passées aux 35 heures fin 2000 | 41 330 52,24 | 3 068 783 34,05 | 26 846 48,46 | 1 540 630 26,63 |
+
+- **Lecture** : fin 2000, 1 689 entreprises avaient réduit leur temps de travail dans le cadre de la loi Robien. Ces entreprises correspondent à 2,14 % des entreprises de plus de 20 salariés. Ces entreprises employaient en 1997 600 000 salariés, correspondant à 6,7 % des employés du champ des entreprises de plus de 20 salariés. Parmi les entreprises sélectionnées pour l’étude, 11 594 ont signé un accord Aubry I offensif, elles correspondent à 20,9 % de l’ensemble des entreprises du champ. En nombre de salariés, elles en employaient 1,6 millions en 1997, soit 28 % du champ considéré. Champ : entreprises de plus de 20 salariés, dans le secteur marchand (hors secteurs financier et immobilier), actives en 1997 et 2000 (dont la production, la valeur ajoutée, les effectifs et le capital productif sont positifs les deux années). Ne sont également incluses dans ce champ que les entreprises dont les principales variables d’intérêt (évolution du log de la valeur ajoutée, des immobilisations produc-tives, des effectifs, du coût, de la PGF) ont un écart absolu à leur valeur médiane inférieur à cinq fois l’écart interquartile (contrôle de valeurs extrêmes). Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
 <!-- /tableau -->
 
-Lecture : fin 2000, 1 689 entreprises avaient réduit leur temps de travail dans le cadre de la loi Robien. Ces entreprises correspondent à 2,14 % des entreprises de plus de 20 salariés. Ces entreprises employaient en 1997 600 000 salariés, correspondant à 6,7 % des employés du champ des entreprises de plus de 20 salariés. Parmi les entreprises sélectionnées pour l’étude, 11 594 ont signé un accord Aubry I offensif, elles correspondent à 20,9 % de l’ensemble des entreprises du champ. En nombre de salariés, elles en employaient 1,6 millions en 1997, soit 28 % du champ considéré. Champ : entreprises de plus de 20 salariés, dans le secteur marchand (hors secteurs financier et immobilier), actives en 1997 et 2000 (dont la production, la valeur ajoutée, les effectifs et le capital productif sont positifs les deux années). Ne sont également incluses dans ce champ que les entreprises dont les principales variables d’intérêt (évolution du log de la valeur ajoutée, des immobilisations produc-tives, des effectifs, du coût, de la PGF) ont un écart absolu à leur valeur médiane inférieur à cinq fois l’écart interquartile (contrôle de valeurs extrêmes). Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
-
 <!-- p. 28 -->
-<!-- pied-page: 82 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 Mise en place de la réduction du temps de travail dans les entreprises du champ retenu Part des entreprises ayant signé un accord de réduction du temps de travail
 
@@ -1116,7 +1088,6 @@ Aubry I Aubry II précurseurs Aubry II
 Lecture : en décembre 2001, sur les 48 572 entreprises identifiées comme ayant signé un accord de réduction du temps de travail ou toujours à 39 heures à cette date, seules 45 % étaient passées à 35 heures, 22 % dans le cadre Aubry I aidé, 5 % dans le cadre Aubry II précurseur et 18 % dans le cadre Aubry II. Pondérées par leur effectif en 1997, ces poids sont très différents. En décembre 2001, les entreprises du champ de l’étude toujours à 39 heures ne représentent plus que 30 % des salariés de ces entreprises, contre 31 % pour les entreprises Aubry I aidées, 16 % pour les entreprises Aubry II précurseurs et 23 % pour les entreprises Aubry II. Champ :  entreprises de plus de 20 salariés, dans le secteur marchand (hors secteurs financier et immobilier), actives en 1997 et 2000 (dont la production, la valeur ajoutée, les effectifs et le capital productif sont positifs les deux années). Ne sont également incluses dans ce champ que les entreprises dont les principales variables d’intérêt (évolution du log de la valeur ajoutée, des immobilisations produc-tives, des effectifs, du coût, de la PGF) ont un écart absolu à leur valeur médiane inférieur à cinq fois l’écart interquartile (contrôle de valeurs extrêmes). Source :  BRN 1997, 2000 et fichiers de l’Urssaf.
 
 <!-- p. 29 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 83 -->
 
 ANNEXE 2
 
@@ -1155,7 +1126,6 @@ L’algorithme de reconstruction du coût salarial à partir du Smic observé (p
 x.
 
 <!-- p. 30 -->
-<!-- pied-page: 84 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 ANNEXE 3
 
@@ -1198,7 +1168,6 @@ Elles permettent d’estimer les effets du traitement quand des caractéristique
 \1.  Dans l’évaluation des politiques économiques, on utilise les termes traités et traitement par analogie avec le domaine médical où l’on cherche à évaluer l’efficacité d’un médicament ou d’un traitement.
 
 <!-- p. 31 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 85 -->
 
 L’introduction de l’inverse du ratio de Mills,
 
@@ -1245,7 +1214,6 @@ X0 X1 ≠
 Si ρ0σ0 n’est pas nul, alors les entreprises passées à 35 heures n’auraient pas connu, à cause de caractéristi-ques inobservées, les mêmes évolutions de PGF ou d’emploi que les entreprises restées à 39 heures s’il n’y avait pas eu de politique de réduction du temps de travail : il y a hétérogénéité des caractéristiques inobser-vables des entreprises et la prise en compte de la sélec-tion sur inobservables est nécessaire pour mesurer cor-rectement l’effet du traitement sur les traités.
 
 <!-- p. 32 -->
-<!-- pied-page: 86 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 tée en charge des dispositifs Aubry. Ce Smic horaire n’était appliqué qu’aux entreprises restées à 39 heures et a pu affecter leurs évolutions d’emploi.
 
@@ -1276,7 +1244,6 @@ Les effets de bouclage dus aux lois Aubry sont probable-ment multiples. Le seul 
 On ne connaît pas cette évolution mais une évolution nulle donne un minorant des effets de la réduction du temps de travail sur l’emploi des entreprises passées à 35 heures.
 
 <!-- p. 33 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 87 -->
 
 ANNEXE 4
 
@@ -1285,7 +1252,7 @@ RÉSULTATS DES RÉGRESSIONS SUR LA PGF ET L’EMPLOI
 Tableau A Équation de PGF (méthode d’Heckman et méthode du  maximum de vraisemblance)
 
 <!-- tableau id=p033-t173 pages=33 -->
-A1 - Entreprises restées à 39 heures
+- **Titre** : A1 - Entreprises restées à 39 heures
 
 |  |  | Méthode d’Heckman en deux étapes | Maximum de vraisemblance |
 | --- | --- | --- | --- |
@@ -1301,10 +1268,9 @@ A1 - Entreprises restées à 39 heures
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- pied-page: 88 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 <!-- tableau id=p034-t105 pages=34 -->
-A2 - Entreprises Aubry I aidées
+- **Titre** : A2 - Entreprises Aubry I aidées
 
 |  |  | Méthode d’Heckman en deux étapes | Maximum de vraisemblance |
 | --- | --- | --- | --- |
@@ -1317,17 +1283,16 @@ A2 - Entreprises Aubry I aidées
 | ››› Part des salaires dans la valeur ajoutée |  | 0,035 (0,206) | - 0,027 (0,118) |
 | ››› Structure par âge et qualification interagie avec la part des salaires dans la valeur ajoutée | Part des salariés âgés de 24 ans et moins Part des salariés âgés de 25 à 34 ans Part des salariés âgés de 35 à 49 ans Part des salariés âgés de plus de 50 ans Part des salariés non qualifiés Part des salariés qualifiés Part des salariés très qualifiés Part des hommes Part des femmes | - 0,227 (0,241) 0,458 (0,208) 0,425 (0,263) 0,093 (0,096) 0,019 (0,122) Réf. 0,021 (0,099) Réf. | - 0,251 (0,164) 0,525 (0,144) 0,505 (0,186) 0,102 (0,060) 0,028 (0,067) Réf. 0,017 (0,003) Réf. |
 | ›› ρ 1 σ 1 |  | 0,268 (0,151) 0,238 (0,042) | 0,566 (0,027) 0,277 (0,054) |
+
+- **Lecture** : résultats obtenus à l’aide des méthodes présentées dans l’annexe 3. Les écarts-types sont entre parenthèses. Pour la méthode d’Heckman, le coefficient de l’inverse du ratio de Mills est directement estimé par les MCO. ρ et σ sont alors estimés à partir de ce coefficient et des résidus de l’équation. Pour l’estimation par le maximum de vraisemblance, ces coefficients sont directement estimés. Champ : 22 991 entreprises restées à 39 heures fin 2000 et 10 211 entreprises Aubry I aidées. Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
 <!-- /tableau -->
 
-Lecture : résultats obtenus à l’aide des méthodes présentées dans l’annexe 3. Les écarts-types sont entre parenthèses. Pour la méthode d’Heckman, le coefficient de l’inverse du ratio de Mills est directement estimé par les MCO.  ρ et  σ sont alors estimés à partir de ce coefficient et des résidus de l’équation. Pour l’estimation par le maximum de vraisemblance, ces coefficients sont directement estimés. Champ : 22 991 entreprises restées à 39 heures fin 2000 et 10 211 entreprises Aubry I aidées. Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
-
 <!-- p. 35 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 89 -->
 
 Tableau B Équation d’emploi (méthode d’Heckman et méthode du maximum de vraisemblance)
 
 <!-- tableau id=p035-t132 pages=35 -->
-Entreprises restées à 39 heures
+- **Titre** : Entreprises restées à 39 heures
 
 |  |  | Méthode d’Heckman en deux étapes | Maximum de vraisemblance |
 | --- | --- | --- | --- |
@@ -1342,6 +1307,6 @@ Entreprises restées à 39 heures
 | ›››› | Part des femmes | Réf. | Réf. |
 | ››› Effet de la variation du coût salarial induit par la hausse du Smic (à effectif inchangé) |  | - 1,509 (0,252) | - 1,516 (0,230) |
 | ›› ρ 0 σ 0 |  | 0,006 (0,132) 0,280 (0,167) | - 0,004 (0,138) 0,280 (0,010) |
-<!-- /tableau -->
 
-Lecture : résultats obtenus à l’aide des méthodes présentées dans l’annexe C. Les écart-types sont entre parenthèses. Pour la méthode d’Heckman, le coefficient de l’inverse du ratio de Mills est directement estimé par les MCO. ρ et σ sont alors estimés à partir de ce coef-ficient et des résidus de l’équation. Pour l’estimation par le maximum de vraisemblance, ces coefficients sont directement estimés. Champ : 22 991 entreprises restées à 39 heures fin 2000 et 10 211 entreprises Aubry I aidées. Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
+- **Lecture** : résultats obtenus à l’aide des méthodes présentées dans l’annexe C. Les écart-types sont entre parenthèses. Pour la méthode d’Heckman, le coefficient de l’inverse du ratio de Mills est directement estimé par les MCO. ρ et σ sont alors estimés à partir de ce coef-ficient et des résidus de l’équation. Pour l’estimation par le maximum de vraisemblance, ces coefficients sont directement estimés. Champ : 22 991 entreprises restées à 39 heures fin 2000 et 10 211 entreprises Aubry I aidées. Source : DADS 1997, BRN 1997 et 2000, fichiers de l’Urssaf, Insee.
+<!-- /tableau -->

@@ -141,29 +141,27 @@ Enfin, il a également pour mission de fournir aux juridictions et aux services 
 
 ### ÉVOLUTION DES CRÉDITS POUR 2014
 
-### RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
-
-<!-- tableau id=p008-t557 pages=8 unite="(en millions d’euros)" -->
-RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+<!-- tableau id=p008-t557 pages=8 -->
+- **Titre** : RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2013 (*) | LPFP 2014 (*) | LPFP 2015 (*) |
 | --- | --- | --- | --- |
 | Plafond des crédits de paiement | 6 195 | 6 301 | 6 320 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
-### PLAFONDS DE LA MISSION
-
-<!-- tableau id=p008-t670 pages=8 unite="(en millions d’euros)" -->
-PLAFONDS DE LA MISSION
+<!-- tableau id=p008-t670 pages=8 -->
+- **Titre** : PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | PLF 2014 au format LPFP (1) (*) | PLF 2014 (*) | PLF 2014 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement |  | 6 061 | 7 598 |
 | Plafond des crédits de paiement | 6 203 | 6 288 | 7 824 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
 (1) Ce montant correspond aux autorisations de crédits pour 2014 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques.
@@ -196,10 +194,8 @@ La prise en charge des mineurs délinquants a une dimension éducative essentiel
 
 ### OBJECTIF : Rendre des décisions de qualité dans des délais raisonnables en matière civile
 
-### Indicateur 166-1.1 : Délai moyen de traitement des procédures, par type de juridiction
-
 <!-- tableau id=p009-t699 pages=9-10 -->
-Indicateur 166-1.1 : Délai moyen de traitement des procédures, par type de juridiction
+- **Titre** : Indicateur 166-1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 166) | Unité | Prévision 2014 |
 | --- | --- | --- |
@@ -217,10 +213,8 @@ Indicateur 166-1.1 : Délai moyen de traitement des procédures, par type de jur
 
 ### OBJECTIF : Amplifier et diversifier la réponse pénale et améliorer l’exécution des décisions pénales
 
-### Indicateur 166-3.1 : Taux de réponse pénale (TGI)
-
 <!-- tableau id=p010-t242 pages=10 -->
-Indicateur 166-3.1 : Taux de réponse pénale (TGI)
+- **Titre** : Indicateur 166-3.1 : Taux de réponse pénale (TGI)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 166) | Unité | Prévision 2014 |
 | --- | --- | --- |
@@ -230,10 +224,8 @@ Indicateur 166-3.1 : Taux de réponse pénale (TGI)
 
 ### OBJECTIF : Prévenir la récidive et accompagner les PPSMJ
 
-### Indicateur 107-3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
-
 <!-- tableau id=p010-t383 pages=10 -->
-Indicateur 107-3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
+- **Titre** : Indicateur 107-3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 107) | Unité | Prévision 2014 |
 | --- | --- | --- |
@@ -244,10 +236,8 @@ Indicateur 107-3.1 : Pourcentage de personnes placées sous écrou et condamnée
 
 ### OBJECTIF : Consolider l’amélioration de la qualité de la prise en charge des mineurs délinquants
 
-### Indicateur 182-1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
-
 <!-- tableau id=p010-t574 pages=10 -->
-Indicateur 182-1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
+- **Titre** : Indicateur 182-1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 182) | Unité | Prévision 2014 |
 | --- | --- | --- |
@@ -520,7 +510,7 @@ L’évolution de la durée moyenne des affaires terminées doit s’interpréte
 ### INDICATEUR 1.2 : Pourcentage des juridictions dépassant d’un mois et plus le délai moyen de traitement (cible) des procédures
 
 <!-- tableau id=p021-t449 pages=21 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -547,7 +537,7 @@ Pour les cours d’appel, la prévision 2012 a été atteinte et l’objectif 20
 ### INDICATEUR 1.3 : Ancienneté moyenne du stock par type de juridiction
 
 <!-- tableau id=p022-t297 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,7 +563,7 @@ Cet indicateur mesure l’ancienneté du stock au 31 décembre de l’année n, 
 ### INDICATEUR 1.4 : Taux de cassation des affaires civiles
 
 <!-- tableau id=p023-t351 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -591,7 +581,7 @@ Le nombre de pourvois porté devant la Cour de cassation a augmenté de 5% en 20
 ### INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p023-t604 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -625,7 +615,7 @@ Les tribunaux d’instance : Il n’est pas encore possible de renseigner l’in
 ### INDICATEUR 1.6 : Nombre d’affaires traitées par fonctionnaire (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p025-t394 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,7 +645,7 @@ La réalisation de cet objectif est évaluée grâce à l’évolution de l’in
 ### INDICATEUR 2.1 : Délai moyen de traitement des procédures pénales
 
 <!-- tableau id=p026-t347 pages=26 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -682,7 +672,7 @@ Autres juridictions : crimes : Alors que le délai de traitement des crimes affi
 ### INDICATEUR 2.2 : Taux de rejet par le Casier judiciaire national
 
 <!-- tableau id=p027-t534 pages=27 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,7 +693,7 @@ Le taux de rejet est en décroissance lente mais constante. L’amélioration co
 ### INDICATEUR 2.3 : Taux de cassation des affaires pénales
 
 <!-- tableau id=p028-t148 pages=28 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -721,7 +711,7 @@ En 2012, le taux se maintient à un niveau proche de celui observé en 2011, ave
 ### INDICATEUR 2.4 : Nombre d’affaires poursuivables traitées par magistrat du parquet (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p028-t535 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -752,7 +742,7 @@ Les importantes modifications de données conduisent à proposer une nouvelle tr
 ### INDICATEUR 2.5 : Nombre d’affaires pénales traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p029-t516 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -818,7 +808,7 @@ La question de la révision de l’indicateur, voire de son maintien, est en rev
 ### INDICATEUR 3.2 : Taux d’alternatives aux poursuites (TGI)
 
 <!-- tableau id=p032-t148 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -848,7 +838,7 @@ Toutefois, l’instabilité actuelle des données pénales incite à rester prud
 ### INDICATEUR 3.3 : Taux de mise à exécution
 
 <!-- tableau id=p032-t682 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -880,7 +870,7 @@ L’efficacité de la justice nécessite notamment de refonder la lutte contre l
 ### INDICATEUR 3.4 : Délai moyen de mise à exécution
 
 <!-- tableau id=p033-t584 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,7 +905,7 @@ Enfin, la fiabilisation du circuit de la dépense et la sensibilisation des acte
 ### INDICATEUR 4.1 : Dépense moyenne de frais de justice par affaire faisant l’objet d’une réponse pénale
 
 <!-- tableau id=p034-t414 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -942,7 +932,7 @@ La Chancellerie a réalisé un plan d’équipement des cours d’appel et des t
 ### INDICATEUR 5.1 : Nombre d’utilisations de la visioconférence
 
 <!-- tableau id=p035-t649 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -970,10 +960,8 @@ Au vu des réalisations pour les années 2009 et 2010, les cibles 2013, fixées 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t254 pages=37 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -987,10 +975,8 @@ Au vu des réalisations pour les années 2009 et 2010, les cibles 2013, fixées 
 | Total |  | 2 161 795 319 | 817 710 879 | 204 800 000 | 4 030 215 | 3 188 336 413 | 4 745 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t479 pages=37 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1009,10 +995,8 @@ Au vu des réalisations pour les années 2009 et 2010, les cibles 2013, fixées 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1026,10 +1010,8 @@ Au vu des réalisations pour les années 2009 et 2010, les cibles 2013, fixées 
 | Total |  | 2 139 726 392 | 739 691 655 | 64 817 714 | 61 169 188 | 3 005 404 949 | 2 230 000 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t480 pages=38 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1046,10 +1028,8 @@ Au vu des réalisations pour les années 2009 et 2010, les cibles 2013, fixées 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 166 Justice judiciaire 39 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p039-t237 pages=39 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -1074,10 +1054,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p040-t221 pages=40 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1113,7 +1091,7 @@ Selon l’analyse de la direction de la législation fiscale de la DGFIP, l’en
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 41 -->
 
 <!-- tableau id=p041-t186 pages=41 -->
-Ce calcul donne lieu à une mesure de périmètre au profit des frais de justice. Les crédits « autres titres » se décomposent par brique de budgétisation de la manière suivante :
+- **Titre** : Ce calcul donne lieu à une mesure de périmètre au profit des frais de justice. Les crédits « autres titres » se décomposent par brique de budgétisation de la manière suivante :
 
 | Brique de budgétisation | AE (En M€) | CP (En M€) |
 | --- | --- | --- |
@@ -1168,10 +1146,8 @@ Précisions méthodologiques
 
 Les dépenses relatives aux indemnités versées aux assesseurs et conseillers prud’homaux (24,6 M€), les indemnités versées au titre des réserves judiciaire et pénitentiaire (3,3 M€), les indemnités de jurys (0,6 M€), les rémunérations des réservistes de la police nationale (3,6 M€), le remboursement des officiers de protection des juges anti-terroristes (1,3 M€) sont exclues du tableau ci-dessus car elles ne décomptent pas d’ETPT du plafond d’autorisation des emplois.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p042-t689 pages=42 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -1184,10 +1160,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 43 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 43 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p043-t149 pages=43 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p043-t149 pages=43 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,10 +1189,8 @@ Programme 310 « conduite et pilotage de la politique de la justice » : mise en
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p044-t162 pages=44 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -1232,10 +1205,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 La catégorie « autres » inclut les personnels du Casier judiciaire national (232 ETPT). La hausse constatée sur la ligne « Opérateurs » correspond à un accroissement sensible du nombre d’auditeurs de justice en scolarité à l’ENM.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p044-t381 pages=44 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1268,10 +1239,8 @@ Le rattachement des ETPT aux différentes actions du programme est réalisé lor
 <!-- p. 45 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 45 -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p045-t162 pages=45 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -1292,10 +1261,8 @@ Les précisions suivantes doivent être apportées s’agissant du périmètre p
 
 Par ailleurs, il convient de préciser que seuls les effectifs décomptés au titre du plafond autorisé d’emplois ont été retenus. Cependant, ont été exclus de ce décompte, en application des règles transversales de présentation, les personnels faisant l’objet d’une gestion partagée avec une autre administration : agents détachés entrants ou sortants, agents mis à disposition entrants ou sortants. Il est précisé que les agents non titulaires décomptant du plafond autorisé d’emplois (juges de proximité, assistants de justice, agents contractuels dits vacataires) sont intégrés dans l’assiette des effectifs gérés. La prévision d’effectifs gérés au titre de 2014 s’élève à 31 787. Une quasi-stabilité du ratio, soit 1,95 %, est envisagée pour 2014 (contre 1,90 % en 2013). Toutefois il convient de constater des variations des effectifs gérants. L’augmentation globale de 10 ETPT de ces effectifs s’explique notamment par l’identification pour la première fois des effectifs hors magistrat de la sous-direction des ressources humaines des magistrats en charge de la gestion administrative. Par ailleurs, une ventilation fine des gérants entre les fonctions de gestion administrative et de pilotage et politique des compétences pour les effectifs de l’administration centrale a été entreprise, sur la base d’un décompte exhaustif des agents en poste dans chaque sous-direction. Cette méthode sera pérennisée pour le prochain recensement qui sera mené au titre de cet indicateur. C’est ainsi que des effectifs initialement décomptés au titre de la gestion administrative ont été inscrits cette année au titre du pilotage et de la politique des compétences. Ainsi pour 2014 les ETP de gérants au titre de la gestion administrative sont affichés à 307 (au lieu de 313 lors du précédent PAP), et les ETP de gérants au titre du pilotage et de la politique des compétences sont affichés à 74 (au lieu de 63 pour le PAP 2013). Au-delà de cette appréciation quantitative, la direction des services judiciaires continue à renforcer le développement qualitatif de la gestion des ressources humaines, à savoir la gestion prévisionnelle des emplois et des compétences, l’accompagnement des carrières, et enfin la meilleure articulation entre le déroulement des carrières, la formation et l’évaluation.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p046-t497 pages=46 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -1329,7 +1296,7 @@ Les dépenses 2014 inscrites sur la ligne « Rebasage de dépenses au profil aty
 ### COÛTS MOYENS (CHARGES, HORS CAS PENSIONS)
 
 <!-- tableau id=p047-t328 pages=47 -->
-Les coûts moyens prévisionnels 2014 par catégorie d’emploi, charges sociales incluses et hors CAS pensions, sont les suivants :
+- **Titre** : Les coûts moyens prévisionnels 2014 par catégorie d’emploi, charges sociales incluses et hors CAS pensions, sont les suivants :
 
 | Catégorie d’emploi | Coûts moyens du stock |
 | --- | --- |
@@ -1342,10 +1309,8 @@ Les coûts moyens prévisionnels 2014 par catégorie d’emploi, charges sociale
 
 Il est précisé que le calcul des coûts moyens prend en compte tous les mouvements d’entrée (provisoire et définitive) et de sortie (provisoire et définitive) du programme.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p047-t484 pages=47 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -1362,10 +1327,8 @@ COÛTS ENTRÉE-SORTIE
 
 Le projet de loi de finances pour 2014 a été construit sur la base d’une valeur du point fonction publique de 55,5635 €. Le financement de la garantie individuelle du pouvoir d’achat est prévu à hauteur de 4,3 M€. Le coût des mesures « bas salaires » est évalué à 1,4 M€ pour 2014.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p047-t732 pages=47 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût 2014 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1387,10 +1350,8 @@ Le GVT négatif (ou effet de noria) représente une économie de masse salariale
 
 Le solde du GVT est en conséquence de 7,19 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p048-t306 pages=48 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -1404,10 +1365,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions s’élève à 661,71 M€ au titre des personnels civils (taux de 74,28 %, dont 0,32 % pour les allocations temporaires d’invalidité) et à 0,34 M€ au titre des personnels militaires (taux de 126,07 %).
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p048-t497 pages=48 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -1433,10 +1392,9 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 
 ### PARTENARIATS PUBLIC-PRIVÉ
 
-### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
-
-<!-- tableau id=p049-t205 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
+<!-- tableau id=p049-t205 pages=49 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1450,10 +1408,9 @@ CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
 La construction du futur palais de justice de Paris répond, d’une part, à l’éclatement actuel des services du tribunal de grande instance de Paris, dispersé sur six sites, et, d’autre part, à la saturation du palais de justice de l’île de la Cité. Le bâtiment du futur palais de justice de Paris accueillera le tribunal de grande instance de Paris, le tribunal de police, les tribunaux d’instance parisiens, les services de l’officier du ministère public. A la signature du contrat de partenariat public-privé intervenue le 15 février 2012 et destiné au financement de ce projet immobilier, la somme de 986 146 590 € a été engagée. Les premiers versements de crédits de paiement interviendront en 2017, lors de la prise de possession du bâtiment.
 
-### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
-
-<!-- tableau id=p049-t461 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
+<!-- tableau id=p049-t461 pages=49 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1468,10 +1425,8 @@ Le projet de construction du futur palais de justice de Caen consiste à reloger
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p050-t180 pages=50 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Services déconcentrés |
 | --- | --- | --- | --- | --- |
@@ -1488,7 +1443,7 @@ INDICATEURS IMMOBILIERS
 | + | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE 15,14 CP 27,32 |
 | + | 12 | Coût des travaux structurants | € | AE 181 593 839 CP 123 915 791 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. On rappellera que les indicateurs immobiliers des bâtiments abritant l’administration centrale des services judiciaires relèvent du programme 310. Par ailleurs, les précisions suivantes doivent être apportées s’agissant du périmètre pris en considération :
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. On rappellera que les indicateurs immobiliers des bâtiments abritant l’administration centrale des services judiciaires relèvent du programme 310. Par ailleurs, les précisions suivantes doivent être apportées s’agissant du périmètre pris en considération :
 <!-- /tableau -->
 
 - 1) : La surface SHON comprend, entre autres, les salles des pas perdus, les salles d’audience, les bureaux, les attentes gardées, les dépôts, les attentes intermédiaires, les services techniques, les salles d’archives.
@@ -1517,20 +1472,16 @@ Commentaires : En préambule, il convient de souligner que la direction des serv
 <!-- p. 52 -->
 <!-- entete-page: 52 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p052-t170 pages=52 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 | 2 111 625 904 |  | 1 036 801 177 | 944 909 144 | 2 152 570 238 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p052-t311 pages=52 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -1543,10 +1494,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 959 487 741 | 535 921 004 | 345 005 690 | 1 343 441 897 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p052-t533 pages=52 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -1616,10 +1565,8 @@ A l’occasion du projet annuel de performances 2013, l’infléchissement de ce
 
 Il convient toutefois de relativiser cet infléchissement. En effet, le schéma indiqué dans le projet annuel de performances 2013 a été réalisé sans retraitement des frais d’affranchissement qui sont désormais compris dans la dotation de fonctionnement courant et non plus dans celle des frais de justice. Or, cette dotation présente pour caractéristique d’être couverte pour l’essentiel lors de l’exercice d’engagement et de peser en conséquence sur le taux de couverture des engagements de n. Retraitée de ce phénomène de périmètre, la clef du projet annuel de performances 2013 aurait été de 41 % des mémoires de l’année n payés dans l‘année au lieu de 48 %. Ce phénomène, couplé à la part croissante des CP consacrés aux engagements des années antérieures, traduit non pas un ralentissement du rythme des paiements mais un effort croissant des juridictions pour fluidifier ce dernier, effort qui cette année encore porte essentiellement sur l’apurement des mémoires en stock. Il reflète également les tensions budgétaires constatées sur le programme.
 
-### Répartition de la consommation des frais de justice par millésime de prescription
-
 <!-- tableau id=p054-t572 pages=54 -->
-Répartition de la consommation des frais de justice par millésime de prescription
+- **Titre** : Répartition de la consommation des frais de justice par millésime de prescription
 
 | En M€ | Prescriptions 2008 et antérieures | Prescriptions 2009 | Prescriptions 2010 | Prescriptions 2011 | Prescriptions 2012 | Prescriptions 2013 | Total des CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1662,7 +1609,7 @@ Concernant le fonctionnement courant : Le montant estimé des restes à payer 20
 -10,7 M€ au titre de la prise à bail de locaux en cours de construction afin d’héberger le tribunal de grande instance de Mamoudzou, pour une prise d’effet courant 2015 (durée ferme de 15 ans).
 
 <!-- tableau id=p055-t619 pages=55 -->
-L’échéancier suivant présente le rythme prévisionnel d’apurement de ces restes à payer :
+- **Titre** : L’échéancier suivant présente le rythme prévisionnel d’apurement de ces restes à payer :
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1689,7 +1636,7 @@ Concernant les opérations immobilières : Le montant des restes à payer 2013 e
 <!-- /tableau -->
 
 <!-- tableau id=p056-t413 pages=56 -->
-L’échéancier d’apurement des engagements des partenariats publics-privés est le suivant :
+- **Titre** : L’échéancier d’apurement des engagements des partenariats publics-privés est le suivant :
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 et suiv |
 | --- | --- | --- | --- | --- | --- |
@@ -1706,7 +1653,7 @@ Il convient de souligner qu’une partie des AE, estimée à 165,6 M€, ne fera
 ### ACTION n° 01 Traitement et jugement des contentieux civils
 
 <!-- tableau id=p057-t213 pages=57 -->
-29,8 %
+- **Titre** : 29,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1727,7 +1674,7 @@ L’action couvre les moyens humains et budgétaires permettant aux services jud
 En 2014, les frais de justice exposés en matière commerciale, sociale et civile sont évalués à 64,9 M€ en AE et en CP, soit 14,2 % de la dotation globale des frais de justice. Cette programmation progresse en valeur absolue par rapport à la dépense exécutée 2012 (59,7 M€) et en valeur relative par rapport à la prévision d’exécution 2013 (13,4 % de la dotation globale des frais de justice au projet annuel de performances). Le Gouvernement a décidé que les frais médicaux et les frais d’interprète s’inscrivant dans le cadre de la procédure de retenue administrative des étrangers mise en place par la loi n° 2012-1560 du 31 décembre 2012 seront pris en charge par le budget des frais de justice. Jusqu’à la réforme ces dépenses, intervenant dans le cadre de la garde à vue, étaient imputées sur l’action n°2, Il s’agit donc d’un transfert entre actions. Cette évolution traduit aussi les effets d’un arbitrage prévoyant la prise en charge, sur frais de justice, des prélèvements et analyses biologiques effectués sur des cadavres non identifiés. ACTION n° 02 Conduite de la politique pénale et jugement des affaires pénales
 
 <!-- tableau id=p057-t729 pages=57 -->
-31,5 %
+- **Titre** : 31,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1762,7 +1709,7 @@ En 2014, les frais de justice affectés à l’action « Conduite de la politiqu
 -de mise en œuvre des mesures portant sur la rationalisation des frais de fourrière, des analyses et honoraires médicaux. La poursuite de ces axes de progrès doit se traduire par des économies dans la gestion des scellés, le domaine de la traduction et de l’interprétariat (économie attendue de 5 M€) mais également par une meilleure maîtrise des frais d’analyses et d’expertises médicales, de recherches ADN ou des interceptions téléphoniques. ACTION n° 03 Cassation
 
 <!-- tableau id=p059-t312 pages=59 -->
-1,8 %
+- **Titre** : 1,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1783,7 +1730,7 @@ L’action couvre l’ensemble des moyens humains permettant à la Cour de cassa
 L’estimation des crédits imputés sur l’action n°03 « Cassation » est en forte baisse par rapport à la prévision 2013 et à l’exécution 2012. La somme de 10 000€ est destinée à financer les seules dépenses en frais de justice au sens strict, telles que des honoraires d’experts, de médecins ou d’interprètes. ACTION n° 05 Enregistrement des décisions judiciaires
 
 <!-- tableau id=p059-t677 pages=59 -->
-0,4 %
+- **Titre** : 0,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1799,7 +1746,7 @@ L’action couvre l’ensemble des moyens humains permettant le fonctionnement d
 Rattaché au directeur des affaires criminelles et des grâces, il a notamment en charge l’administration et la gestion des condamnations pénales et la délivrance des bulletins du casier judiciaire aux juridictions (n° 1), aux administrations (n° 2) et aux particuliers qui en font la demande (n° 3). Ses moyens sont constitués de crédits de rémunération. En ce qui concerne ses dépenses de fonctionnement courant, elles sont inscrites sur l’action support du programme (action 6 « soutien »). ACTION n° 06 Soutien
 
 <!-- tableau id=p060-t245 pages=60 -->
-32 %
+- **Titre** : 32 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1915,7 +1862,7 @@ En ce qui concerne les dépenses de frais de justice sur la réforme de la méde
 ### ACTION n° 07 Formation
 
 <!-- tableau id=p063-t364 pages=63 -->
-3,5 %
+- **Titre** : 3,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1962,7 +1909,7 @@ Enfin, les crédits consacrés strictement à la formation régionalisée sont �
 ### ACTION n° 08 Support à l’accès au droit et à la justice
 
 <!-- tableau id=p064-t516 pages=64 -->
-0,9 %
+- **Titre** : 0,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1979,10 +1926,8 @@ L’action porte sur la mise en œuvre de la politique de l’accès au droit et
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p065-t203 pages=65 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1994,10 +1939,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p065-t415 pages=65 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2010,10 +1953,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2012reprend la présentation du RAP 2012. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p065-t597 pages=65 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETP |
 | --- | --- |
@@ -2041,10 +1982,9 @@ L'École nationale de la magistrature (ENM) est un établissement public adminis
 
 La lettre de mission du directeur de l’établissement lui fixe comme objectif d’actualiser et d’évaluer de manière permanente les enseignements dispensés, en formation initiale ou continue, et de développer le rayonnement international de l’école. S’agissant de la gouvernance de l’établissement et de l’amélioration de son pilotage stratégique, un certain nombre de mesures, mises en place depuis 2011 ou 2012, seront poursuivies, concernant notamment l’amélioration et la sécurisation des processus comptables et budgétaires. Par ailleurs, l’élaboration depuis 2009 d’indicateurs de performance et leur présentation annuelle au Conseil d’administration témoignent de la volonté d’évaluer en permanence la qualité du fonctionnement de l’établissement et d’optimiser sa gestion. Dans le même temps, l’ENM poursuit ses efforts concernant l’infrastructure immobilière, notamment par l’isolation des bâtiments, l’amélioration de la sécurité, la réfection des bureaux et des amphithéâtres, conformément au schéma pluri annuel de stratégie immobilière (SPSI) qui s’achève en 2013. A Bordeaux, seront réalisés d’importants travaux sur la chaufferie, parachevant ainsi la recherche d’économies d’énergie et une amélioration des conditions de travail du personnel. De plus, compte tenu de la taille insuffisante de ses locaux à Paris, du fait de la croissance considérable ces dernières années du nombre de personnes formées, l’ENM recherchera toutes les solutions pour augmenter la taille des locaux dédiés à l’activité pédagogique. Enfin, l’année 2013 a vu la mise en place d’un nouvel outil d’inscription en ligne pour les formations continues ainsi que pour les formations professionnelles spécialisées.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p067-t404 pages=67 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p067-t404 pages=67 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2071,7 +2011,7 @@ Dans ce contexte, la politique de prélèvement sur le fonds de roulement arriva
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p068-t168 pages=68 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -2088,7 +2028,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p068-t358 pages=68 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -2107,8 +2047,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p069-t182 pages=69 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p069-t182 pages=69 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2132,10 +2073,8 @@ Action n° 5 : Assurer la formation initiale et continue des juges non professio
 
 Action n° 6 : Action soutien L’action couvre l’ensemble des moyens humains et budgétaires qui ne peuvent pas être ventilés sur les autres actions. Ainsi, cette action comprend les divers personnels, magistrats et fonctionnaires qui concourent simultanément, par leur fonction d’administration et de gestion, à l’ensemble des actions. Cette action recouvre les dépenses d’activité (fournitures, télécommunication), de structure (fluides, nettoyage, maintenance) et d’équipement des actions 1 à 5 en raison de l’impossibilité de les ventiler. Elle concerne également les dépenses d’entretien immobilier, d’agencements et installations ainsi que toutes les charges liées à l’informatique et l’acquisition de petits équipements.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p070-t510 pages=70 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2214,10 +2153,9 @@ P309 Entretien des bâtiments de l’Etat
 <!-- p. 72 -->
 <!-- entete-page: 72 Justice judiciaire Programme n° 166 ANALYSE DES COÛTS PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p072-t180 pages=72 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p072-t180 pages=72 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2230,10 +2168,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 08 - Support à l’accès au droit et à la justice | 30 051 |  | -30 051 | 0 | -100 % |
 | Total | 3 121 283 | 0 | \+87 539 | 3 208 823 | \+2,8 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p072-t381 pages=72 unite="(en milliers d’euros)" -->
+<!-- tableau id=p072-t381 pages=72 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -87 539 |
@@ -2246,10 +2186,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
-
 <!-- tableau id=p072-t574 pages=72 -->
-INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 
 |  |  |
 | --- | --- |
@@ -2258,10 +2196,8 @@ INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p072-t658 pages=72 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -2476,7 +2412,7 @@ La qualité et l’efficacité des dispositifs de sécurité dans les établisse
 ### INDICATEUR 1.1 : Nombre d’évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l’établissement)
 
 <!-- tableau id=p081-t355 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2500,7 +2436,7 @@ L’indicateur permet de mesurer la qualité de la garde et surtout l’efficaci
 ### INDICATEUR 1.2 : Taux d’incidents pour 10 000 détenus
 
 <!-- tableau id=p082-t148 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2518,7 +2454,7 @@ L’indicateur est l’un des éléments permettant d’apprécier le climat de 
 ### INDICATEUR 1.3 : Taux de formation à la prévention suicide (formation « TERRA »)
 
 <!-- tableau id=p082-t455 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2543,7 +2479,7 @@ L’administration pénitentiaire s’efforce d’améliorer les conditions de d
 ### INDICATEUR 2.1 : Taux d’occupation des places en maison d’arrêt
 
 <!-- tableau id=p083-t388 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2561,7 +2497,7 @@ Les maisons d’arrêt (MA) et quartiers maison d’arrêt connaissent un taux �
 ### INDICATEUR 2.2 : Nombre de détenus par cellule
 
 <!-- tableau id=p083-t691 pages=83-84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2586,7 +2522,7 @@ L’encellulement individuel qui rapporte, chaque année, le nombre de détenus 
 ### INDICATEUR 2.3 : Taux de places spécialisées créées depuis 2008
 
 <!-- tableau id=p084-t495 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2607,7 +2543,7 @@ Les places spécialisées correspondent aux places de semi-liberté, de peine am
 ### INDICATEUR 2.4 : Taux d’établissements pénitentiaires labellisés dans le processus de "prise en charge et accompagnement des personnes détenues"
 
 <!-- tableau id=p085-t160 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2625,7 +2561,7 @@ Le taux d’établissements pénitentiaires labellisés dans le processus de « 
 ### INDICATEUR 2.5 : Taux d’occupation des structures dédiées au maintien des liens familiaux
 
 <!-- tableau id=p085-t541 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2649,7 +2585,7 @@ Les parloirs familiaux sont des dispositifs d’une superficie de 12 à 15 m², 
 ### INDICATEUR 2.6 : Taux d’occupation des unités hospitalières
 
 <!-- tableau id=p086-t258 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2702,7 +2638,7 @@ Afin de prévenir la récidive en favorisant la réinsertion et de réduire  la 
 ### INDICATEUR 3.2 : Pourcentage de propositions d’aménagements de peine avec avis favorable du SPIP
 
 <!-- tableau id=p088-t335 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2727,7 +2663,7 @@ La mission de réinsertion sociale confiée à l’administration pénitentiaire
 ### INDICATEUR 4.1 : Pourcentage de détenus bénéficiant d’une formation générale ou professionnelle
 
 <!-- tableau id=p089-t352 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2765,7 +2701,7 @@ La prévision affichée pour le pourcentage de personnes détenues scolarisées 
 ### INDICATEUR 4.2 : Pourcentage de détenus à l’intérieur des établissements bénéficiant d’une activité rémunérée (travail et formation professionnelle)
 
 <!-- tableau id=p090-t456 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2792,7 +2728,7 @@ Une décision de justice ne prend tout son sens que si elle est exécutée dans 
 ### INDICATEUR 5.1 : Pourcentage de personnes condamnées à un sursis avec mise à l’épreuve ayant respecté l’obligation d’indemniser les victimes
 
 <!-- tableau id=p091-t573 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2817,10 +2753,8 @@ A partir de l’outil « application des peines, de probation et d’insertion �
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p093-t254 pages=93 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2830,10 +2764,8 @@ A partir de l’outil « application des peines, de probation et d’insertion �
 | Total |  | 2 016 815 793 | 564 796 254 | 168 900 000 | 99 290 000 | 2 849 802 047 | 400 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p093-t421 pages=93 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2848,10 +2780,8 @@ A partir de l’outil « application des peines, de probation et d’insertion �
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p094-t255 pages=94 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2861,10 +2791,8 @@ A partir de l’outil « application des peines, de probation et d’insertion �
 | Total |  | 1 967 276 243 | 504 672 640 | 306 396 052 | 106 014 048 | 2 884 358 983 | 800 000 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p094-t421 pages=94 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2877,10 +2805,8 @@ A partir de l’outil « application des peines, de probation et d’insertion �
 <!-- p. 95 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 107 Administration pénitentiaire 95 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p095-t237 pages=95 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -2906,10 +2832,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p096-t221 pages=96 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2919,10 +2843,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 2 016 815 793 | 832 986 254 | 2 849 802 047 | 2 016 815 793 | 1 220 116 966 | 3 236 932 759 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p096-t408 pages=96 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2940,10 +2862,8 @@ Précisions méthodologiques
 
 Le montant des dépenses de personnel, réparti entre les catégories d’emplois, exclut les indemnités de jurys de concours et d’enseignement (0,6 M€) et les prestations sociales à l’exception des remboursements forfaitaires de transports (8,3 M€).
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p096-t671 pages=96 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -2956,10 +2876,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 97 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 97 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p097-t149 pages=97 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p097-t149 pages=97 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3003,10 +2922,8 @@ Le schéma d’emplois 2014 prévoit 1 917 entrées destinées au remplacement d
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p098-t188 pages=98 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -3021,10 +2938,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les « services régionaux » regroupent les sièges des directions interrégionales, les établissements pénitentiaires et les services pénitentiaires d’insertion et de probation.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p098-t381 pages=98 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3034,10 +2949,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 35 812 |
 <!-- /tableau -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p098-t510 pages=98 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -3050,7 +2963,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- /tableau -->
 
 <!-- tableau id=p098-t670 pages=98 -->
-Effectifs gérés : 35 864 ETP Effectifs gérants : 723 ETP
+- **Titre** : Effectifs gérés : 35 864 ETP Effectifs gérants : 723 ETP
 
 |  |  |
 | --- | --- |
@@ -3066,17 +2979,15 @@ Effectifs gérés : 35 864 ETP Effectifs gérants : 723 ETP
 La baisse des effectifs gérants par rapport à ceux présentés dans le PAP 2013 (809 ETP) s’explique notamment d’une part par le transfert d’effectifs gérants vers le programme 310 au titre de la mise en œuvre des plateformes interrégionales de gestion du ministère de la justice et d’autre part par le retrait des formateurs, précédemment comptabilisés, dans la catégorie des effectifs gérants organisant la formation. NB : Le calcul des effectifs gérés est établi à partir des données du RAP 2012 (35 338 ETP) auxquels s’ajoutent les prévisions de créations d’emplois pour les années 2013 et 2014.
 
 <!-- tableau id=p099-t227 pages=99 -->
-Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
+- **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 | intégralement gérés | partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | intégralement gérés (CLD, disponibilité, etc.) | partiellement gérés (agents en détachement sortant et en MAD entrante) |
 | --- | --- | --- | --- |
 | 99,82% | 0,18% | 0,30% | 0% |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p099-t339 pages=99 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -3114,7 +3025,7 @@ Le montant de 2,9 M€ inscrit sur la ligne «Rebasage de dépenses au profil at
 #### COUTS MOYENS 2014 DU STOCK PAR CATEGORIE D’EMPLOIS
 
 <!-- tableau id=p100-t355 pages=100 -->
-Les coûts moyens prévisionnels 2014 par catégorie d’emplois, charges sociales incluses et hors CAS Pensions, sont les suivants :
+- **Titre** : Les coûts moyens prévisionnels 2014 par catégorie d’emplois, charges sociales incluses et hors CAS Pensions, sont les suivants :
 
 | Catégorie d’emplois | Coûts moyens du stock (1) |
 | --- | --- |
@@ -3128,10 +3039,8 @@ Les coûts moyens prévisionnels 2014 par catégorie d’emplois, charges social
 
 (1) y compris charges sociales hors CAS Pensions. N.B. : Le coût moyen du stock des personnels de surveillance (corps d’encadrement et d’application) tient compte des dépenses relatives au paiement des heures supplémentaires frictionnelles.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p100-t538 pages=100 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -3152,10 +3061,8 @@ Le financement de la garantie individuelle du pouvoir d’achat (GIPA) est prév
 <!-- p. 101 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 101 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p101-t135 pages=101 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût 2014 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3181,10 +3088,8 @@ Le GVT positif (ou effet de carrière) est estimé à 1,5 % en 2014, ce qui repr
 <!-- p. 102 -->
 <!-- entete-page: 102 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p102-t150 pages=102 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -3198,10 +3103,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 706,2 M€ au titre des pensions civils (taux de 74,28 %) et des allocations temporaires d’invalidité (taux de 0,32 %) et de 0,4 M€ au titre des personnels militaires (taux de 126,07 %), soit un total de 706,6 M€. Ce total inclut la contribution employeur au compte d’affectation spéciale des pensions au titre des transferts pour un montant de -0,5 M€. Le montant de la contribution employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnes titulaires et non titulaires (taux de 5,4 %) est de 39,6 M€. Le montant de la cotisation au Fonds national d’aide au logement est de 3,9 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p102-t404 pages=102 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -3299,7 +3202,7 @@ Les premiers loyers des établissements des lots A et B seront payés en 2015 lo
 2014 2015 et années postérieures
 
 <!-- tableau id=p105-t162 pages=105 -->
-TOTAL (AE hors dédit=CP)
+- **Titre** : TOTAL (AE hors dédit=CP)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3319,10 +3222,8 @@ TOTAL (AE hors dédit=CP)
 
 Les montants affichés sont arrondis au million d’euros. Le montant des loyers est susceptible d'évoluer en fonction du taux d'occupation et de la prise en compte des indices de révision. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p105-t457 pages=105 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Services déconcentrés 2011 | Services déconcentrés › 2012 | Services déconcentrés › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3339,7 +3240,7 @@ INDICATEURS IMMOBILIERS
 | + | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE nd CP 13,48 | AE nd CP 24,1 | AE 21,09 CP 17,67 |
 | + | 12 | Coût des travaux structurants | € | AE nd CP nd | AE nd CP nd | AE 174 851 790 CP 114 608 972 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
 <!-- /tableau -->
 
 <!-- p. 106 -->
@@ -3352,10 +3253,8 @@ Explications suivant les repères du tableau ci-dessus : 2) Surface utile brute 
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2013
-
 <!-- tableau id=p107-t196 pages=107 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2013
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2013
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3402,10 +3301,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 1 220 516 966 824 376 429 901 449 635 2 180 933 498
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p107-t529 pages=107 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -3426,7 +3323,7 @@ La DAP évalue le montant prévisionnel des AE qui restent à couvrir par des CP
 <!-- entete-page: 108 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p108-t164 pages=108 -->
-Les restes à payer pour la gestion déléguée se répartissent entre les différents marchés de la manière suivante pour un total de 837,4 M€ :
+- **Titre** : Les restes à payer pour la gestion déléguée se répartissent entre les différents marchés de la manière suivante pour un total de 837,4 M€ :
 
 | Marché de GD | Reste à payer au 31 décembre 2013 (estimation) |
 | --- | --- |
@@ -3460,7 +3357,7 @@ Enfin, 16,2 M€ ont été engagés en 2012 afin de notifier le marché relatif 
 ### ACTION n° 01 Garde et contrôle des personnes placées sous main de justice
 
 <!-- tableau id=p109-t213 pages=109 -->
-61,9 %
+- **Titre** : 61,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3551,7 +3448,7 @@ Une dotation de 83,29 M€ en AE et de 67,01 M€ en CP est prévue afin de fina
 Investissements immobiliers en maîtrise d’ouvrage privée : les loyers des établissements PPP et AOT-LOA (AE : 0 M€, CP : 31 M€) Les crédits de paiement correspondant à la part des loyers relative aux coûts d’investissement et aux intérêts intercalaires s’élèvent, pour les 10 établissements pénitentiaires concernés en 2014, à 31 M€. Les crédits de titre 5 se répartissent entre les différents établissements de la manière suivante : Montants de crédits de titre 5 inscrits en PLF 2014 par établissement : Roanne : 3 408 883 € Lyon-Corbas : 2 820 797€ Nancy : 2 713 980€ Béziers : 3 225 623 € Poitiers : 3 027 011€ Le Havre : 2 677 987€ Le Mans : 2 325 190€ Lille-Annœullin : 3 258 859€ Sud francilien : 4 028 123€ Nantes : 3 513 547€ ▬DEPENSES D’INTERVENTION Subventions d’équipement et d’investissement pour la santé (0,4 M€ EN AE ET 0,5 EN CP) Les crédits sollicités pour la gestion 2014 permettront de financer les subventions de 40 chambres sécurisées dans des établissements hospitaliers (0,4 M€ en AE et 0,5 M€ en CP), dans le cadre de la circulaire interministérielle DAP/DGOS du 13 mars 2006. ACTION n° 02 Accueil et accompagnement des personnes placées sous main de justice
 
 <!-- tableau id=p114-t516 pages=114 -->
-28,8 %
+- **Titre** : 28,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3621,7 +3518,7 @@ Concernant les établissements de Guadeloupe (CP Baie-Mahault et MA Basse-Terre)
 Une consultation est actuellement en cours en vue de l’attribution des marchés MGD08-A et MGD08-B. Le marché MGD08-A est relatif aux services aux bâtiments pour les établissements de Vendin-le-Vieil et d’Orléans-Saran. Le MGD08-B concerne les services à la personne des établissements de Vendin-le-Vieil, d’Orléans-Saran ainsi que de Beauvais. La passation des derniers lots de ces marchés nécessite 37 M€ d’AE en 2014. Pour l’année 2014, les CP nécessaires s’élèvent à 8,7 M€ et ne concernent que les établissements d’Orléans-Saran et de Vendin-le-Vieil. Les crédits d’ouverture et d’accompagnement s’élèvent à 0,8 M€ pour l’exercice 2014 en AE et en CP, dont 0,4 M€ de crédits d’ouverture.
 
 <!-- tableau id=p118-t290 pages=118 -->
-Tableau de synthèse – Gestion déléguée – Exercice 2014
+- **Titre** : Tableau de synthèse – Gestion déléguée – Exercice 2014
 
 | (en million d’euros) | Coût du marché › AE | Coût du marché › CP | Crédits d’ouverture et d’accompagnement › AE | Crédits d’ouverture et d’accompagnement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3659,7 +3556,7 @@ Il s’agit du paiement des cotisations sociales. En effet, l’État doit s’a
 Cette dépense constitue une opération de transfert à la sécurité sociale (catégorie 64). Elle est effectuée au niveau central. La méthode de calcul est la suivante : La population pénale de référence pour le calcul des cotisations est la population pénale moyenne mensuelle observée entre le 1er juillet n-2 et le 30 juin n-1. Le plafond annuel est fixé par la sécurité sociale au 1er janvier n-1. Le taux applicable au plafond pour la détermination de l’assiette est de 26,08 % (arrêté du 19 décembre 1994 pris pour l’application de l’article D381-23 du code de la sécurité sociale). Le taux applicable pour le calcul de la cotisation est de 14,60 % (code de la sécurité sociale, article D381-23). PREVENTION DE LA RECIDIVE ET REINSERTION DES PERSONNES PLACEES SOUS MAIN DE JUSTICE (7,4 M€ EN AE=CP) a) Lutte contre l’indigence (2,8 M€ en AE=CP) Ce poste de dépense finance les dispositions de l’article 31 de la loi pénitentiaire (20€ par mois pour les personnes indigentes). L’indigence constitue une situation, temporaire ou durable, liée à l’insuffisance de ressources sur la part disponible du compte nominatif des personnes détenues. Au-delà de la priorité accordée pour les indigents concernant l’accès aux activités rémunérées, la loi pénitentiaire du 24 novembre 2009, complétée par l’article D.347-1 du code de procédure pénale, consacre le principe d’une aide matérielle et financière. Pour permettre la réalisation effective de cette nouvelle mesure législative, l’administration pénitentiaire a créé en 2011 une dotation budgétaire spécifique. Cette dotation est ajustée au regard de sa consommation sur les exercices précédents à 2,8 M€ en 2014. b) Subventions aux associations – Politiques d’insertion en faveur des personnes placées sous main de justice (4,6 M€ en AE=CP) Ce poste de dépense finance les activités culturelles et sportives des personnes détenues, dans les établissements en gestion publique et en gestion déléguée. Le développement et la diversification du réseau partenarial de l’administration pénitentiaire, tant au niveau national que local, demeure un outil privilégié des services d’insertion et de probation. Le partenariat avec les représentants de l’État et les collectivités locales doit être particulièrement soutenu tout comme le travail avec les partenaires privés, qu’ils soient de type associatif ou non. Le montant global des subventions versées aux associations en 2014 devrait s’élever à 4,6 M€. Ces subventions permettent de nouer des partenariats avec de nombreuses associations, favorisant par exemple le maintien des liens familiaux, le développement des activités sportives et les actions à but culturel. ACTION n° 04 Soutien et formation
 
 <!-- tableau id=p120-t633 pages=120 -->
-9,3 %
+- **Titre** : 9,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3714,10 +3611,8 @@ L’établissement, qui est un opérateur de l’État, reçoit une subvention p
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p122-t221 pages=122 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3729,10 +3624,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p122-t423 pages=122 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3743,10 +3636,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2012reprend la présentation du RAP 2012. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p122-t604 pages=122 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETP |
 | --- | --- |
@@ -3772,10 +3663,9 @@ PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 <!-- p. 124 -->
 <!-- entete-page: 124 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLF 2014 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p124-t144 pages=124 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p124-t144 pages=124 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3787,7 +3677,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p124-t297 pages=124 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -3804,7 +3694,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p124-t487 pages=124 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -3820,8 +3710,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p124-t704 pages=124 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p124-t704 pages=124 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3831,10 +3722,8 @@ Avertissement : Les dépenses 2013 présentées par destination n’incluent pas
 <!-- p. 125 -->
 <!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 107 Administration pénitentiaire 125 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p125-t137 pages=125 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3881,10 +3770,9 @@ P309 Entretien des bâtiments de l’Etat
 
 P310 Conduite et pilotage de la politique de la justice
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p126-t551 pages=126 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p126-t551 pages=126 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3893,10 +3781,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 04 - Soutien et formation | 256 723 | -256 723 |  | 0 | -100 % |
 | Total | 3 237 333 | 0 | \+125 534 | 3 362 867 | \+3,9 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p126-t702 pages=126 unite="(en milliers d’euros)" -->
+<!-- tableau id=p126-t702 pages=126 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -125 534 |
@@ -3911,10 +3801,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p127-t209 pages=127 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -3923,10 +3811,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p127-t290 pages=127 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -4023,7 +3909,7 @@ Cet objectif répond à l’obligation pour la direction de la protection judici
 ### INDICATEUR 1.1 : Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p133-t173 pages=133 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4054,7 +3940,7 @@ L’indicateur 1.1 mesure dans le champ de l’exécution des mesures éducative
 ### INDICATEUR 1.2 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion sociale et professionnelle ou de formation
 
 <!-- tableau id=p134-t160 pages=134 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4105,7 +3991,7 @@ Il est nécessaire d’attendre plus d’un an pour calculer cet indicateur. En 
 ### INDICATEUR 1.4 : Taux de réalisation d’audits des établissements et services
 
 <!-- tableau id=p135-t172 pages=135 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4132,7 +4018,7 @@ La mission d'investigation éducative aide le magistrat dans sa prise de décisi
 ### INDICATEUR 2.1 : Délais de prise en charge des mesures judiciaires d’investigation éducatives (MJIE) (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p136-t160 pages=136 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4157,7 +4043,7 @@ Comme toute administration publique, la protection judiciaire de la jeunesse a l
 ### INDICATEUR 3.1 : Taux de prescription et d’occupation des établissements
 
 <!-- tableau id=p137-t148 pages=137 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4180,7 +4066,7 @@ Cet indicateur d’efficience décrit l’utilisation des équipements des servi
 ### INDICATEUR 3.2 : Taux d’activité des éducateurs en milieu ouvert
 
 <!-- tableau id=p137-t692 pages=137 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4203,7 +4089,7 @@ Le niveau de cet indicateur correspond au point d’équilibre à rechercher en 
 ### INDICATEUR 3.3 : Coût complet des mesures judiciaires par journée ou par acte
 
 <!-- tableau id=p138-t261 pages=138 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4234,7 +4120,7 @@ La mission de protection judiciaire de l'enfance en danger consiste en la mise e
 ### INDICATEUR 4.1 : Part des audits des établissements et services réalisés conjointement avec les Conseils généraux
 
 <!-- tableau id=p139-t562 pages=139 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4259,10 +4145,8 @@ L’objectif est de réaliser un audit de tous les établissements et services d
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p141-t254 pages=141 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4272,10 +4156,8 @@ L’objectif est de réaliser un audit de tous les établissements et services d
 | Total |  | 455 632 505 | 310 017 391 | 13 200 000 | 2 420 593 | 781 270 489 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p141-t405 pages=141 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4290,10 +4172,8 @@ L’objectif est de réaliser un audit de tous les établissements et services d
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p142-t255 pages=142 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4306,10 +4186,8 @@ L’objectif est de réaliser un audit de tous les établissements et services d
 | Total |  | 442 230 612 | 341 343 273 | 13 211 325 | 3 115 000 | 799 900 210 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p142-t450 pages=142 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4325,10 +4203,8 @@ L’objectif est de réaliser un audit de tous les établissements et services d
 <!-- p. 143 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 182 Protection judiciaire de la jeunesse 143 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p143-t237 pages=143 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -4351,10 +4227,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p144-t221 pages=144 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4364,10 +4238,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 455 632 505 | 325 637 984 | 781 270 489 | 455 632 505 | 329 637 984 | 785 270 489 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p144-t384 pages=144 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4384,10 +4256,8 @@ Précisions méthodologiques
 
 Les personnels d’encadrement regroupent notamment les directeurs de service et les chefs de service éducatif (CSE). Les variations prévues sur cette catégorie de personnels, ainsi que sur celle des métiers de l’insertion et de l’éducatif, traduisent la politique active de promotion des éducateurs dans le corps des CSE, ces deux corps concourant ensemble à la prise en charge éducative. Les crédits s’entendent hors prestations sociales (soit 4,5 M€) et après transfert de crédits vers le programme 310 « conduite et pilotage de la politique de la justice ».
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p144-t697 pages=144 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -4400,10 +4270,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 145 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 145 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p145-t149 pages=145 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p145-t149 pages=145 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4437,10 +4306,8 @@ Toutes catégories confondues, 836 entrées sont prévues, dont 359 au titre des
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p146-t162 pages=146 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -4455,10 +4322,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les effectifs des services régionaux comprennent, outre ceux des services éducatifs, les effectifs des neuf directions interrégionales ainsi que les effectifs de l’école nationale de protection judiciaire de la jeunesse.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p146-t368 pages=146 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -4468,10 +4333,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 8 507 |
 <!-- /tableau -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p146-t489 pages=146 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -4515,10 +4378,8 @@ Cette répartition a été réalisée en tenant compte des stagiaires et des per
 
 Les crédits du programme 182 sont impactés par la mesure de transfert vers les plateformes interrégionales pour un montant de 915 035 € hors CAS pensions, auquel s'ajoute un montant de 325 708 € au titre du CAS pensions. La rubrique "Autres variation de personnels" intègre notamment la variation des prestations sociales. La ligne « Rebasage des dépenses au profil atypique – hors GIPA » intègre le montant des rachats « jours CET » (0,4 M€). Le Gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents, les mesures bas salaires et la GIPA seraient alors devenues sans objet, et les montants correspondant seront redéployés pour contribuer au financement du coût de la mesure.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p147-t455 pages=147 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -4538,10 +4399,8 @@ Les financements de la garantie individuelle du pouvoir d’achat (0,3 M€) et 
 <!-- p. 148 -->
 <!-- entete-page: 148 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p148-t135 pages=148 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût 2014 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4563,10 +4422,8 @@ Cette liste sera susceptible d’évoluer en gestion, en fonction des priorités
 
 Le GVT positif est estimé à 1,3 %, ce qui représente une augmentation de la masse salariale de 2,69 M€ hors CAS pensions. Le montant lié au GVT négatif est estimé à – 0,76 M€. Le GVT solde représente une progression de la masse salariale de 1,93 M€ hors CAS pensions.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p148-t565 pages=148 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -4581,10 +4438,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 <!-- p. 149 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 149 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p149-t150 pages=149 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -4601,10 +4456,8 @@ PRESTATIONS SOCIALES
 
 L’action sociale de la mission justice est entièrement financée par le programme 310 « conduite et pilotage de la politique de la justice ». COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p149-t428 pages=149 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Services déconcentrés 2011 | Services déconcentrés › 2012 | Services déconcentrés › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4621,7 +4474,7 @@ INDICATEURS IMMOBILIERS
 | + | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE 5,70 CP 12,50 | AE 13,74 CP 9,59 | AE 12,51 CP 12,04 |
 | + | 12 | Coût des travaux structurants | € | AE nd CP nd | AE 6 744 330 CP 4 932 997 | AE 5 497 411 CP 12 600 000 |
 
-* Les données 2011 intègrent les dépenses financées sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Les données 2012 et 2014 reposent sur le seul P182.
+- **Note** : * Les données 2011 intègrent les dépenses financées sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Les données 2012 et 2014 reposent sur le seul P182.
 <!-- /tableau -->
 
 \1.   Surface hors œuvre nette des services déconcentrés de la PJJ, incluant également l’Ecole nationale et les pôles territoriaux de formation. Cette surface 2014 intègre les biens remis à France Domaine et non encore vendus (pour 26 644 m²). 2.  Surface utile brute totale (parc domanial et locatif) : données issues de l’inventaire 2013 du patrimoine PJJ. Il s'agit du parc immobilier total, comprenant également les biens immobiliers remis à France Domaine (21 436 m2  SUB). 3.   Surface utile nette. Elle intègre 12 665 m² remis à France Domaine. 4.  Comprend les propriétés domaniales de la PJJ (213 981 m² SUB) et les biens que la PJJ a mis à disposition (2 933 m² SUB). Les biens remis à France Domaine s’y élèvent à 20 560 m² de SUB. 6.   Effectifs en ETPT, hors administration centrale, des établissements et services, directions territoriales  et interrégionales, dispositifs de formation et élèves. 7.  Le ratio SUN / ETPT n’a pas été renseigné car il n’est pas parlant dans le contexte de la PJJ, une partie importante du parc immobilier correspondant à des foyers d’hébergement.
@@ -4636,10 +4489,8 @@ INDICATEURS IMMOBILIERS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2013
-
 <!-- tableau id=p151-t196 pages=151 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2013
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2013
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4692,10 +4543,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 329 637 984 45 072 998 4 846 189 2 671 463
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p151-t533 pages=151 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -4719,7 +4568,7 @@ L’évaluation des engagements non couverts par des paiements au 31 décembre 2
 ### ACTION n° 01 Mise en oeuvre des décisions judiciaires
 
 <!-- tableau id=p153-t213 pages=153 -->
-83,6 %
+- **Titre** : 83,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -4736,10 +4585,8 @@ Cette action regroupe les crédits nécessaires à la mise en œuvre des mesures
 <!-- p. 154 -->
 <!-- entete-page: 154 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p154-t149 pages=154 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4754,7 +4601,7 @@ Cette action regroupe les crédits nécessaires à la mise en œuvre des mesures
 <!-- /tableau -->
 
 <!-- tableau id=p154-t342 pages=154 -->
-Cette décomposition des crédits hors titre 2 de l’action n° 01 par titre est détaillée dans le tableau suivant :
+- **Titre** : Cette décomposition des crédits hors titre 2 de l’action n° 01 par titre est détaillée dans le tableau suivant :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -4802,7 +4649,7 @@ Les crédits liés aux subventions versées aux associations par les DIR, les DT
 <!-- /tableau -->
 
 <!-- tableau id=p155-t480 pages=155 -->
-Afin de donner une vision plus globale des crédits du secteur public et pour compléter l’information, les crédits de masse salariale (titre 2) sont présentés ci-dessous par dispositif :
+- **Titre** : Afin de donner une vision plus globale des crédits du secteur public et pour compléter l’information, les crédits de masse salariale (titre 2) sont présentés ci-dessous par dispositif :
 
 |  | AE= CP titre 2 |
 | --- | --- |
@@ -4847,7 +4694,7 @@ Ces crédits correspondent aux dépenses directes des établissements et service
 ### LES CREDITS DU SECTEUR PUBLIC IMMOBILIER : 10 428 000 € EN AE ET 17 428 000 € EN CP
 
 <!-- tableau id=p156-t612 pages=156 -->
-Ces crédits sont destinés à financer les opérations immobilières et la maintenance de l’immobilier de la PJJ rattachés à l’action n° 01. Ils se décomposent de la manière suivante :
+- **Titre** : Ces crédits sont destinés à financer les opérations immobilières et la maintenance de l’immobilier de la PJJ rattachés à l’action n° 01. Ils se décomposent de la manière suivante :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -4878,7 +4725,7 @@ Ces crédits correspondent aux prestations réalisées par les établissements e
 Prévision 2013 (PLF)
 
 <!-- tableau id=p157-t378 pages=157 -->
-Unité Volume Prix coût
+- **Titre** : Unité Volume Prix coût
 
 |  |  |  |  | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -4900,7 +4747,7 @@ Unité Volume Prix coût
 Prévision de charges rattachées à l'exercice 2014
 
 <!-- tableau id=p157-t633 pages=157 -->
-Unité Volume Prix * Coût
+- **Titre** : Unité Volume Prix * Coût
 
 |  |  |  |  | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -4929,7 +4776,7 @@ Pour 2014, les crédits SAH de l’action n° 01 s’élèvent à 234 300 000 �
 - 66,3 M€ destinés aux 84 services d’investigation éducative (SIE) qui mettent en œuvre des mesures judiciaires d'investigation éducative (MJIE) et 7,3M € pour les 43 services de réparation pénale (SRP). La catégorie « autres hébergements » comprend majoritairement le financement des placements dans les établissements habilités conjointement par les conseils généraux. Il s’agit donc de places mobilisables en fonction des ordonnances des magistrats. ACTION n° 03 Soutien
 
 <!-- tableau id=p158-t459 pages=158 -->
-12,7 %
+- **Titre** : 12,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -4942,10 +4789,8 @@ Cette action regroupe les crédits nécessaires à la fonction support de pilota
 <!-- p. 159 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 159 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p159-t160 pages=159 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4957,7 +4802,7 @@ Cette action regroupe les crédits nécessaires à la fonction support de pilota
 <!-- /tableau -->
 
 <!-- tableau id=p159-t313 pages=159 -->
-La décomposition des crédits hors titre 2 de l’action n° 03 par titre est détaillée dans le tableau suivant:
+- **Titre** : La décomposition des crédits hors titre 2 de l’action n° 03 par titre est détaillée dans le tableau suivant:
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -4994,7 +4839,7 @@ Les crédits doivent permettre de financer :
 - de la maintenance de l’immobilier (titre 3) à hauteur de 952 000 € - des opérations d’investissement immobilier (titre 5) à hauteur de 500 000 € Les crédits de titre 3 couvrent les dépenses de maintenance courante de l’infrastructure occupée par les directions interrégionales et territoriales. Les crédits de titre 5 couvrent notamment des opérations de réhabilitation et de rénovation sur ces mêmes directions. ACTION n° 04 Formation
 
 <!-- tableau id=p160-t291 pages=160 -->
-3,7 %
+- **Titre** : 3,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -5057,10 +4902,9 @@ P309 Entretien des bâtiments de l’Etat
 <!-- p. 163 -->
 <!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 182 Protection judiciaire de la jeunesse 163 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p163-t180 pages=163 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p163-t180 pages=163 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5069,10 +4913,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 04 - Formation (libellé modifié) | 29 022 | -29 022 |  | 0 | -100 % |
 | Total | 785 270 | 0 | \+29 189 | 814 459 | \+3,7 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p163-t323 pages=163 unite="(en milliers d’euros)" -->
+<!-- tableau id=p163-t323 pages=163 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -29 189 |
@@ -5085,10 +4931,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p163-t503 pages=163 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -5097,10 +4941,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p163-t584 pages=163 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -5152,10 +4994,8 @@ La politique publique en matière d’accès au droit et à la justice doit perm
 <!-- p. 168 -->
 <!-- entete-page: 168 Accès au droit et à la justice Programme n° 101 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p168-t151 pages=168 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -5183,7 +5023,7 @@ Les bureaux d’aide juridictionnelle (BAJ) sont chargés de traiter les demande
 ### INDICATEUR 1.1 : Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d’aide juridictionnelle est supérieur à deux mois
 
 <!-- tableau id=p169-t565 pages=169 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5212,7 +5052,7 @@ Pour s’assurer de l’atteinte de l’objectif, l’indicateur retenu mesure l
 ### INDICATEUR 2.1 : Coût de traitement d’une décision d’aide juridictionnelle
 
 <!-- tableau id=p170-t351 pages=170 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5247,7 +5087,7 @@ Pour s’assurer de l’atteinte de l’objectif, l’indicateur mesure le taux 
 ### INDICATEUR 3.1 : Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle
 
 <!-- tableau id=p171-t235 pages=171 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5282,7 +5122,7 @@ Les 137 maisons de justice et du droit (MJD) existant en juin 2013 assurent une 
 ### INDICATEUR 4.1 : Enquête de satisfaction
 
 <!-- tableau id=p172-t249 pages=172 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5312,7 +5152,7 @@ La mise en œuvre de la politique en faveur des victimes repose en majeure parti
 ### INDICATEUR 5.1 : Indice de satisfaction des victimes d’infraction(s) sur l’aide apportée
 
 <!-- tableau id=p173-t148 pages=173 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5340,10 +5180,8 @@ La prévision pour 2014 et la cible pour 2015 se situent au niveau attendu pour 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p174-t254 pages=174 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -5354,10 +5192,8 @@ La prévision pour 2014 et la cible pour 2015 se situent au niveau attendu pour 
 | Total |  | 1 112 000 | 368 383 000 | 369 495 000 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p174-t426 pages=174 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -5373,10 +5209,8 @@ La prévision pour 2014 et la cible pour 2015 se situent au niveau attendu pour 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p175-t255 pages=175 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5387,10 +5221,8 @@ La prévision pour 2014 et la cible pour 2015 se situent au niveau attendu pour 
 | Total |  | 332 000 | 339 340 604 | 339 672 604 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p175-t426 pages=175 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5404,10 +5236,8 @@ La prévision pour 2014 et la cible pour 2015 se situent au niveau attendu pour 
 <!-- p. 176 -->
 <!-- entete-page: 176 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p176-t237 pages=176 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -5429,10 +5259,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2014 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2014. L'impact des dispositions fiscales de ce dernier sur les recettes 2014 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p177-t342 pages=177 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p177-t342 pages=177 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -5452,10 +5281,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p178-t221 pages=178 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5471,10 +5298,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2013
-
 <!-- tableau id=p179-t196 pages=179 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2013
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2013
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
@@ -5525,10 +5350,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 369 495 000 132 733
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p179-t529 pages=179 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -5545,7 +5368,7 @@ Les AE non couvertes par des CP dans l'année concernent les subventions d'inves
 ### ACTION n° 01 Aide juridictionnelle
 
 <!-- tableau id=p180-t213 pages=180 -->
-94 %
+- **Titre** : 94 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -5584,7 +5407,7 @@ La personne à laquelle sera versée l’aide n’est pas toujours connue au mom
 <!-- entete-page: 182 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p182-t135 pages=182 -->
-Nombre de bénéficiaires de l’aide juridictionnelle :
+- **Titre** : Nombre de bénéficiaires de l’aide juridictionnelle :
 
 | Nombre d’admissions /Année | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 prévision | 2014 prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5661,7 +5484,7 @@ En 2014, il est prévu de financer 60 conventions, ce nombre évoluant d’une a
 ### ACTION n° 02 Développement de l’accès au droit et du réseau judiciaire de proximité
 
 <!-- tableau id=p184-t217 pages=184 -->
-1,4 %
+- **Titre** : 1,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -5678,10 +5501,8 @@ L’action tend à mettre en œuvre une politique d’accès au droit tournée v
 <!-- p. 185 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 185 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p185-t149 pages=185 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5752,7 +5573,7 @@ Il est prévu de soutenir dix associations spécialisées réalisant des actions
 ### ACTION n° 03 Aide aux victimes
 
 <!-- tableau id=p187-t159 pages=187 -->
-3,7 %
+- **Titre** : 3,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -5779,10 +5600,8 @@ La politique d’aide aux victimes s’appuie sur :
 <!-- p. 188 -->
 <!-- entete-page: 188 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p188-t149 pages=188 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5835,7 +5654,7 @@ Cette dotation sert :
 Elle permet d’apporter un soutien financier immédiat à l’association d’aide aux victimes localement compétente ou aux fédérations ou associations nationales qui doivent faire face à des charges imprévues en cas soit d’accident collectif soit de procès exceptionnel. ACTION n° 04 Médiation familiale et espaces de rencontre
 
 <!-- tableau id=p189-t683 pages=189 -->
-0,9 %
+- **Titre** : 0,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -5861,10 +5680,8 @@ L’existence des espaces de rencontre a été reconnue par la loi n° 2007-293 
 <!-- p. 191 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 191 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p191-t149 pages=191 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5916,10 +5733,9 @@ P166 Justice judiciaire
 
 04- Médiation familiale et espaces de rencontre
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p192-t537 pages=192 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p192-t537 pages=192 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5929,10 +5745,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 04 - Médiation familiale et espaces de rencontre | 3 245 |  | \+111 | 3 356 | \+3,4 % |
 | Total | 369 495 |  | \+37 978 | 407 473 | \+10,3 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p192-t692 pages=192 unite="(en milliers d’euros)" -->
+<!-- tableau id=p192-t692 pages=192 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -37 978 |
@@ -5946,10 +5764,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p193-t178 pages=193 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -5958,10 +5774,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | NON |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p193-t262 pages=193 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -6097,7 +5911,7 @@ L’objectif de performance s’applique pour les textes émanant de la Chancell
 ### INDICATEUR 1.1 : Taux d’application des lois
 
 <!-- tableau id=p198-t282 pages=198 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6125,7 +5939,7 @@ Ces projets sont réalisés en maîtrise d’ouvrage publique (loi MOP ou concep
 ### INDICATEUR 2.1 : Performance de la production immobilière
 
 <!-- tableau id=p199-t211 pages=199 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6157,7 +5971,7 @@ Dans une optique de plus grande efficacité de la gestion des moyens des service
 ### INDICATEUR 3.1 : Dépense de soutien logistique par agent d’administration centrale
 
 <!-- tableau id=p200-t240 pages=200 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6210,7 +6024,7 @@ La modernisation du ministère de la justice est accompagnée par la mise en œu
 ### INDICATEUR 4.1 : Performance des projets informatiques
 
 <!-- tableau id=p201-t449 pages=201 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6266,7 +6080,7 @@ Une légère augmentation du ratio peut être attendue pour les 3 années à ven
 ### INDICATEUR 4.3 : Durée moyenne d’indisponibilité des applications
 
 <!-- tableau id=p203-t148 pages=203 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6342,10 +6156,8 @@ Par ailleurs, il convient de rappeler que le ministère de la justice comprend d
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p206-t254 pages=206 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6358,10 +6170,8 @@ Par ailleurs, il convient de rappeler que le ministère de la justice comprend d
 | Total |  | 133 403 444 | 230 143 927 | 40 224 150 | 1 040 000 | 404 811 521 | 3 500 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p206-t442 pages=206 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6379,10 +6189,8 @@ Par ailleurs, il convient de rappeler que le ministère de la justice comprend d
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p207-t255 pages=207 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6395,10 +6203,8 @@ Par ailleurs, il convient de rappeler que le ministère de la justice comprend d
 | Total |  | 124 170 526 | 132 423 798 | 39 249 333 | 979 800 | 296 823 457 | 2 300 000 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p207-t443 pages=207 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6414,10 +6220,8 @@ Par ailleurs, il convient de rappeler que le ministère de la justice comprend d
 <!-- p. 208 -->
 <!-- entete-page: 208 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p208-t237 pages=208 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -6442,10 +6246,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p209-t221 pages=209 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6458,10 +6260,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 133 403 444 | 271 408 077 | 404 811 521 | 133 403 444 | 178 295 267 | 311 698 711 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p209-t430 pages=209 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6478,10 +6278,8 @@ Précisions méthodologiques
 
 La répartition des crédits par catégorie a été ajustée sur la base de la dépense constatée en 2012. Les crédits répartis par catégorie d’emplois n’incluent pas la dotation de l’action sociale d’un montant de 1 250 000 €, au titre de la prise en charge des enfants handicapés et des séjours d’enfants.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p209-t694 pages=209 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -6494,10 +6292,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 210 -->
 <!-- entete-page: 210 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p210-t137 pages=210 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p210-t137 pages=210 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6520,7 +6317,7 @@ Les prévisions de sorties sont établies à hauteur de 410 ETP, dont 30 ETP au 
 Les prévisions d’entrées sont de 410 ETP, dont 90 ETP au titre des primo-recrutements.
 
 <!-- tableau id=p210-t425 pages=210 -->
-Par ailleurs, dans le cadre de la création de la plate-forme interrégionale de services d’Ile-de-France, il est prévu le transfert au profit du programme 310 de 75 ETPT répartis de la façon suivante :
+- **Titre** : Par ailleurs, dans le cadre de la création de la plate-forme interrégionale de services d’Ile-de-France, il est prévu le transfert au profit du programme 310 de 75 ETPT répartis de la façon suivante :
 
 | Programmes | Total des transferts entrants |
 | --- | --- |
@@ -6558,10 +6355,8 @@ La répartition des 1 970 ETPT du PAE s’établit comme suit :
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p211-t162 pages=211 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -6576,10 +6371,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les effectifs des unités opérationnelle délocalisées (les départements des ressources humaines et de l’action sociale, les départements de l’immobilier, les départements de l’informatique et des télécommunications, les départements de l’exécution budgétaire et comptable) sont gérés par l’administration centrale et donc comptabilisées dans ce service. Les 4 ETPT mentionnés au titre des « opérateurs » correspondent aux personnels permanents du GIP « Mission de recherche droit et justice » mis à disposition par le ministère de la justice (4 agents). Sur ce point, des précisions complémentaires figurent dans le lot « opérateurs » du PAP.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p211-t417 pages=211 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -6592,10 +6385,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 1 970 |
 <!-- /tableau -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p211-t576 pages=211 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -6613,7 +6404,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- entete-page: 212 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p212-t126 pages=212 -->
-Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
+- **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 | intégralement gérés | partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | intégralement gérés (CLD, disponibilité, etc.) | partiellement gérés (agents en détachement sortant et en MAD entrante) |
 | --- | --- | --- | --- |
@@ -6622,10 +6413,8 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 L’estimation a été faite en fonction du nombre prévisionnel d’agents gérés en 2013 et à partir des types de mouvements connus des années antérieures.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p212-t249 pages=212 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -6654,10 +6443,8 @@ Le montant inscrit à la ligne « Impact des mesures de transferts et de périm�
 <!-- p. 213 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 213 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p213-t135 pages=213 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -6686,10 +6473,8 @@ Le GVT négatif est estimé à 1,05 % ce qui représente une baisse de la masse 
 
 Le GVT solde représente une augmentation de la masse salariale de 0,088 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p213-t582 pages=213 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -6710,10 +6495,8 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement est
 <!-- p. 214 -->
 <!-- entete-page: 214 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p214-t150 pages=214 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -6728,10 +6511,8 @@ PRESTATIONS SOCIALES
 
 La ligne « Autres » contient principalement la dotation de l’action sociale d’un montant de 1 250 000 €, au titre de la prise en charge des enfants handicapés et des séjours d’enfants.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p214-t336 pages=214 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -6746,10 +6527,8 @@ ACTION SOCIALE – HORS TITRE 2
 
 Pour 2014, les crédits de l’action sociale en faveur des personnels du ministère de la justice, s’élèvent, en titre 3, à 22 400 000 €, soit un montant stable par rapport à 2013, et à 1 250 000 € en titre 2, soit une augmentation de 70 000 € pour faire face à l’augmentation lente mais régulière du nombre des demandes. La répartition des crédits retracée ci-dessus est susceptible d’être modifiée au vu du projet de budget qui sera arrêté après l’intervention du conseil national de l’action sociale. L’action sociale interministérielle et l’action sociale ministérielle sont retracées à l’action 10 du programme. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p214-t640 pages=214 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale |
 | --- | --- | --- | --- | --- |
@@ -6774,26 +6553,22 @@ INDICATEURS IMMOBILIERS
 |  |  | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE 58.12 CP 58.12 |
 |  |  | 12 | Coût des travaux structurants | € | AE CP |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Les surfaces hors œuvre nettes (SHON) des bâtiments loués ne sont pas indiquées dans les baux qui ne concernent que les surfaces locatives (= SUB). Les surfaces indiquées correspondent à celles inscrites au schéma pluriannuel de stratégie immobilière (SPSI) pour les biens des sites de l’administration centrale sur Paris et en Île-de-France dont le ministère dispose en propriété et en location. Elles comprennent, outre les bureaux, des surfaces communes (auditorium, salles de réunion, salles de réception, bibliothèques, salles techniques,…) nécessaires au travail d’administration centrale. De ce fait le ratio m2/ETPT, dédié à l’occupation des bureaux par les agents, se rapproche en réalité de la norme de 12m²/agent. Les effectifs exprimés en ETPT sont ceux exerçant leur activité en administration centrale et non les effectifs stricto sensu du programme 310. Le coût de l’entretien lourd est pris en charge sur le programme 309.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Les surfaces hors œuvre nettes (SHON) des bâtiments loués ne sont pas indiquées dans les baux qui ne concernent que les surfaces locatives (= SUB). Les surfaces indiquées correspondent à celles inscrites au schéma pluriannuel de stratégie immobilière (SPSI) pour les biens des sites de l’administration centrale sur Paris et en Île-de-France dont le ministère dispose en propriété et en location. Elles comprennent, outre les bureaux, des surfaces communes (auditorium, salles de réunion, salles de réception, bibliothèques, salles techniques,…) nécessaires au travail d’administration centrale. De ce fait le ratio m2/ETPT, dédié à l’occupation des bureaux par les agents, se rapproche en réalité de la norme de 12m²/agent. Les effectifs exprimés en ETPT sont ceux exerçant leur activité en administration centrale et non les effectifs stricto sensu du programme 310. Le coût de l’entretien lourd est pris en charge sur le programme 309.
 <!-- /tableau -->
 
 <!-- p. 216 -->
 <!-- entete-page: 216 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p216-t170 pages=216 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 | 343 605 780 |  | 186 756 572 | 179 320 689 | 351 041 663 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p216-t311 pages=216 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -6806,10 +6581,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 181 795 267 | 70 000 000 | 45 000 000 | 329 154 473 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p216-t533 pages=216 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -6826,7 +6599,7 @@ Les 343,6 M€ d'engagements non couverts par des crédits de paiement au 31 dé
 ### ACTION n° 01 État major
 
 <!-- tableau id=p217-t213 pages=217 -->
-2,4 %
+- **Titre** : 2,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -6859,7 +6632,7 @@ Ces crédits correspondent aux dépenses de fonctionnement de l’état-major (f
 Ces crédits correspondent aux subventions allouées aux associations par la Garde des sceaux. ACTION n° 02 Activité normative
 
 <!-- tableau id=p217-t727 pages=217 -->
-5,6 %
+- **Titre** : 5,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -6883,7 +6656,7 @@ Au ministère de la justice, ministère du droit, la conception et l’élaborat
 Le montant des crédits inscrits à cette action correspond aux rémunérations des personnels œuvrant à l’activité normative. L’action « Activité normative » a pour finalité de regrouper les fonctions législatives et normatives en matière civile, pénale et de droit public, qu’elles soient exercées au plan national ou au plan international. Trois services concourent à la mise en œuvre de cette action : la direction des affaires civiles et du sceau (DACS), la direction des affaires criminelles et des grâces (DACG) et le service des affaires européennes et internationales (SAEI). Les effectifs sont composés à 59 % par des magistrats et personnels d’encadrement. Le nombre d’ETPT sur l’action 02 prévu pour 2014 est de 308 ETPT. Il est à noter que 13 emplois correspondant aux pôles d’évaluation, d’études et de recherche de la DACS et de la DACG sont affectés à l’action n° 03, conformément aux préconisations du Comité interministériel d’audit des programmes (CIAP) en 2010. ACTION n° 03 Évaluation, contrôle, études et recherche
 
 <!-- tableau id=p218-t550 pages=218 -->
-3,6 %
+- **Titre** : 3,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -6943,7 +6716,7 @@ Un montant de 80 000 € est réservé au financement de projets européens dans
 Il est provisionné une somme de 85 000 € au titre de la contribution du ministère de la justice et à l’Institut des hautes études sur la justice (IHEJ). ACTION n° 04 Gestion de l’administration centrale
 
 <!-- tableau id=p220-t195 pages=220 -->
-49,7 %
+- **Titre** : 49,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -6980,7 +6753,7 @@ Les personnels de l’action 04 se répartissent entre :
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 221 -->
 
 <!-- tableau id=p221-t155 pages=221 -->
-Ces crédits permettent d’assurer l’activité des services de l’administration centrale, ils sont répartis entre les activités suivantes :
+- **Titre** : Ces crédits permettent d’assurer l’activité des services de l’administration centrale, ils sont répartis entre les activités suivantes :
 
 |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7098,7 +6871,7 @@ Les dépenses d’intervention à hauteur de 250 000 € correspondent aux conve
 ### ACTION n° 09 Action informatique ministérielle
 
 <!-- tableau id=p224-t159 pages=224 -->
-29,9 %
+- **Titre** : 29,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -7119,10 +6892,8 @@ Les personnels de l’action n° 09 « action informatique ministérielle » exe
 <!-- p. 225 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 225 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p225-t149 pages=225 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7240,7 +7011,7 @@ Avec le déploiement d'H@rmonie, désormais achevé pour l'ensemble des agents, 
 Les projets de qualité de service techniques ont pour vocation d'améliorer la fiabilité et la sécurité des infrastructures informatiques du ministère, notamment dans les centres informatiques utilisés par le ministère, et pour les adductions réseau, dans la perspective d'un fonctionnement 24 heures sur 24 et 7 jours sur 7. En effet, ces opérations de fiabilisation sont rendues nécessaires par le déploiement de projets informatiques centralisés nécessitant un fonctionnement continu, en horaires ouvrés et non-ouvrés, tant pour l'Hexagone que l'outre-mer, tels que la plate-forme des interceptions judiciaires (PNIJ), la chaîne pénale nationale (CASSIOPEE), et le système d'information pénitentiaire (GENESIS). ACTION n° 10 Action sociale ministérielle
 
 <!-- tableau id=p231-t295 pages=231 -->
-8,8 %
+- **Titre** : 8,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -7316,10 +7087,8 @@ Les actions en faveur des personnels du ministère de la justice se rapportent �
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p235-t203 pages=235 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7331,10 +7100,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Le programme 310 comprend trois opérateurs, l’Agence publique pour l’immobilier de la justice (APIJ), établissement public administratif, l’Établissement public du Palais de justice de Paris (EPPJP) et la Mission de recherche « Droit et justice » (MRDJ), groupement d’intérêt public. Le montant total des subventions pour charges de service public inclut une dotation au CNRS provisonnée à hauteur de 100 000 € en 2014 sur l’action 03 du programme. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p235-t491 pages=235 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7352,10 +7119,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- p. 236 -->
 <!-- entete-page: 236 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2014 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p236-t154 pages=236 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETP |
 | --- | --- |
@@ -7387,10 +7152,9 @@ L’Agence publique pour l’immobilier de la justice est un établissement publ
 <!-- p. 238 -->
 <!-- entete-page: 238 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2014 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p238-t144 pages=238 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p238-t144 pages=238 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7404,7 +7168,7 @@ En 2012, l’Agence a bénéficié de produits exceptionnels à hauteur de 2,566
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p238-t342 pages=238 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -7421,7 +7185,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p238-t532 pages=238 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -7440,8 +7204,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p239-t182 pages=239 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p239-t182 pages=239 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7450,10 +7215,8 @@ Avertissement : Les dépenses 2013 présentées par destination n’incluent pas
 
 Depuis février 2010, en application du décret 2010-43 du 12 janvier 2010 relatif à l'EPPJP, l'APIJ fournit à ce dernier les personnels et les moyens nécessaires à son fonctionnement. Les dépenses de personnel de l’APIJ regroupent celles de l’EPPJP et celles de la gestion propre de l’établissement. Il en est de même des dépenses de fonctionnement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p239-t317 pages=239 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7472,10 +7235,9 @@ L’Établissement public du palais de justice de Paris (EPPJP) est un établiss
 
 Suite à la signature du contrat de partenariat, le partenaire privé Arélia a déposé le dossier de permis de construire en avril 2012. Une enquête publique s’est déroulée à l’automne 2012 et a abouti à un avis favorable de la commission d’enquête. Le conseil d’administration de l’EPPJP s’est prononcé sur l’intérêt général du projet en janvier 2013, conformément aux dispositions du code de l’environnement, puis le préfet de région Ile de France a délivré le permis de construire le 31 janvier 2013. Parallèlement, se sont déroulées les phases d’étude avec les remises successives de l’avant-projet détaillé en novembre 2012 puis des études de projet en avril 2013. Des échanges réguliers ont lieu avec les utilisateurs dans le cadre de groupes de travail, et du comité opérationnel présidé par les chefs de juridictions. Ces échanges ont notamment permis la prise en main du projet par les juridictions, et l’établissement dans le cadre des phases de « macro zoning » puis de « micro zoning » d’un véritable cadre de référence sur ce que sera le projet de futur Palais de Justice de Paris. Le chantier a débuté dès le mois de juin 2013, avec les premiers travaux d’injection sur site. Le chantier devrait se déployer de manière plus visible et significative à compter de début 2014 pour les travaux de gros œuvre.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p240-t342 pages=240 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p240-t342 pages=240 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7489,7 +7251,7 @@ La subvention pour charges de service public 2013 initialement prévue, soit 1,1
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p240-t528 pages=240 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -7509,7 +7271,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2014 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 241 -->
 
 <!-- tableau id=p241-t131 pages=241 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -7525,8 +7287,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p241-t359 pages=241 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p241-t359 pages=241 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7535,10 +7298,8 @@ Avertissement : Les dépenses 2013 présentées par destination n’incluent pas
 
 En vertu de la convention de gestion conclue avec l'APIJ, l'EPPJP n'a plus de personnels en gestion directe et rembourse à l'APIJ le coût des agents recrutés et gérés pour son compte par cet établissement. A titre indicatif, le montant prévisionnel pour 2013 des dépenses de personnel remboursé par l’EPPJP à l’APIJ s’élève à 1,002 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p241-t481 pages=241 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7563,10 +7324,9 @@ La programmation scientifique 2014 sera arrêtée fin novembre 2013 par le Conse
 
 - les frais de justice.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p242-t247 pages=242 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p242-t247 pages=242 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7578,7 +7338,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p242-t408 pages=242 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -7595,7 +7355,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p242-t598 pages=242 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois › Insuffisance d'autofinancement › Investissements | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources › Capacité d'autofinancement › Ressources de l'État › Autres subv. d'investissement et dotations | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -7611,18 +7371,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p243-t182 pages=243 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p243-t182 pages=243 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Budget prévisionnel 2013 | 37 | 1 167 |  |  | 1 204 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p243-t279 pages=243 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7682,10 +7441,9 @@ P101 Accès au droit et à la justice
 
 10- Action sociale ministérielle
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p244-t571 pages=244 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p244-t571 pages=244 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7697,13 +7455,15 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 10 - Action sociale ministérielle | 38 972 |  | -38 972 | 0 | -100 % |
 | Total | 315 199 | 0 | -277 965 | 37 234 | -88,2 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
 <!-- p. 245 -->
 <!-- entete-page: PLF 2014 Conduite et pilotage de la politique de la justice ANALYSE DES COÛTS Programme n° 310 245 -->
 
-<!-- tableau id=p245-t123 pages=245 unite="(en milliers d’euros)" -->
+<!-- tableau id=p245-t123 pages=245 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | \+277 965 |
@@ -7717,10 +7477,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
-
 <!-- tableau id=p245-t314 pages=245 -->
-INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
 
 |  |  |
 | --- | --- |
@@ -7729,10 +7487,8 @@ INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
 | Programmes partenaires d’autres ministères | NON |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p245-t399 pages=245 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -7820,7 +7576,7 @@ L’objectif de « contribuer à la continuité du fonctionnement de l’institu
 ### INDICATEUR 1.1 : Délai utile d’examen des propositions de nomination du garde des Sceaux
 
 <!-- tableau id=p250-t318 pages=250 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7843,7 +7599,7 @@ L’objectif d’ « assurer la transparence de l’exercice de l’autorité ju
 ### INDICATEUR 2.1 : Délai d’examen de la recevabilité des plaintes des justiciables
 
 <!-- tableau id=p250-t733 pages=250 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7868,7 +7624,7 @@ L’objectif  d’«optimiser la gestion du Conseil supérieur de la magistratur
 ### INDICATEUR 3.1 : Dépense de fonctionnement par membre
 
 <!-- tableau id=p251-t485 pages=251 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7898,10 +7654,8 @@ La cible 2015 est évaluée à la hausse compte tenu de l’échelonnement des m
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p252-t254 pages=252 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -7909,10 +7663,8 @@ La cible 2015 est évaluée à la hausse compte tenu de l’échelonnement des m
 | Total |  | 2 791 851 | 1 003 784 | 3 795 635 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p252-t380 pages=252 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -7925,10 +7677,8 @@ La cible 2015 est évaluée à la hausse compte tenu de l’échelonnement des m
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p253-t255 pages=253 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -7936,10 +7686,8 @@ La cible 2015 est évaluée à la hausse compte tenu de l’échelonnement des m
 | Total |  | 2 731 228 | 5 724 918 | 8 456 146 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p253-t380 pages=253 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -7950,10 +7698,8 @@ La cible 2015 est évaluée à la hausse compte tenu de l’échelonnement des m
 <!-- p. 254 -->
 <!-- entete-page: 254 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p254-t237 pages=254 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -7971,10 +7717,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p255-t221 pages=255 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7982,10 +7726,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 2 791 851 | 1 003 784 | 3 795 635 | 2 791 851 | 1 392 925 | 4 184 776 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p255-t359 pages=255 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8002,10 +7744,8 @@ Précisions méthodologiques
 
 Le titre 2 du budget du Conseil supérieur de la magistrature comprend d’une part, la rémunération des 22 membres du Conseil résultant du décret du 30 décembre 2011 et d’autre part, celle des effectifs du secrétariat général. Les dépenses relatives aux vacations des membres du CSM (1,34 M€) et aux prestations sociales (0,01 M€) sont exclues du tableau car elles n’entraînent pas de décompte d’ETPT au sein du plafond d’emplois.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p255-t636 pages=255 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -8018,10 +7758,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 256 -->
 <!-- entete-page: 256 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p256-t137 pages=256 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p256-t137 pages=256 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8035,10 +7774,8 @@ La mise en œuvre de la réforme du Conseil supérieur de la magistrature résul
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p256-t418 pages=256 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -8051,10 +7788,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 22 | 22 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p256-t586 pages=256 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -8085,10 +7820,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 257 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 335 Conseil supérieur de la magistrature 257 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p257-t310 pages=257 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -8099,10 +7832,8 @@ COÛTS ENTRÉE-SORTIE
 
 (*) y compris charges sociales hors CAS Pensions.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p257-t437 pages=257 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -8114,10 +7845,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 | Cotisation employeur FSPOEIE |  |  |
 <!-- /tableau -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p257-t578 pages=257 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -8137,20 +7866,16 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 <!-- p. 258 -->
 <!-- entete-page: 258 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p258-t170 pages=258 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 | 177 459 |  | 6 456 671 | 2 682 001 | 3 580 071 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p258-t311 pages=258 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -8161,10 +7886,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 1 392 925 | 923 859 | 965 000 | 1 302 071 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p258-t533 pages=258 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -8176,10 +7899,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Conseil supérieur de la magistrature
-
 <!-- tableau id=p259-t213 pages=259 -->
-ACTION n° 01 Conseil supérieur de la magistrature
+- **Titre** : ACTION n° 01 Conseil supérieur de la magistrature
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |

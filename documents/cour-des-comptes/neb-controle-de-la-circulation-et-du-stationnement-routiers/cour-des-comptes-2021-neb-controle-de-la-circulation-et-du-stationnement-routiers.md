@@ -384,10 +384,8 @@ Pendant l’année 2020, les périodes de confinement avaient entrainé une fort
 
 Le tableau n°1 retrace les éléments qui concourent aux hypothèses de prévision de recettes forfaitaires radars en 2020 et 2021.
 
-###### Tableau n° 1 : Hypothèses de recettes des amendes forfaitaires radars en 2020 et 2021
-
 <!-- tableau id=p022-t371 pages=22 -->
-Tableau n° 1 :  Hypothèses de recettes des amendes forfaitaires radars en 2020 et 2021
+- **Titre** : Tableau n° 1 :  Hypothèses de recettes des amendes forfaitaires radars en 2020 et 2021
 
 |  | 2020 | 2021 |
 | --- | --- | --- |
@@ -400,9 +398,9 @@ Tableau n° 1 :  Hypothèses de recettes des amendes forfaitaires radars en 2020
 | Taux de paiement ACO immatriculations étrangères | 65% | 65% |
 | Recettes en M€ | 729 | 809 |
 | Evolution 2021/2020 | \+ 11% |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DSR
+- **Source** : Cour des comptes d’après données DSR
+<!-- /tableau -->
 
 Ces prévisions n’ont en principe que peu d’effet sur le CAS, puisque, selon la loi, c’est l’ATITF qui sert de variable d’ajustement. Toutefois, en 2019, 2020 et 2021, une loi de finances rectificative est intervenue pour déroger à cette clé de répartition. Les 71 M€ normalement versés au programme 754 sur le produit des amendes radars ont ainsi été minorés de 60 M€ en 2019, 71 M€ en 2020 et 35 M€ en 2021, au profit de l’AFITF.
 
@@ -415,18 +413,16 @@ Les recettes des amendes forfaitaires hors radars et amendes forfaitaires major�
 
 Pour 2021, ces recettes font l’objet d’une prévision en hausse de 3,9% à 1151 M€ par rapport à la LFI 2020.
 
-###### Tableau n° 2 : Recettes votées en LFI autres que les amendes forfaitaires radars en 2020 et 2021
-
 <!-- tableau id=p023-t372 pages=23 -->
-Tableau n° 2 : Recettes votées en LFI autres que les amendes forfaitaires radars en 2020 et 2021
+- **Titre** : Tableau n° 2 : Recettes votées en LFI autres que les amendes forfaitaires radars en 2020 et 2021
 
 |  | 2020 | 2021 |
 | --- | --- | --- |
 | Total en M€ | 1108 | 1151 |
 | Evolution 2021/2020 | \+ 3,88% |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces prévisions ne sont pas le reflet de l’exécution au cours de l’année, puisque sur le P754, ce sont les recettes de l’année n-1 et des répartitions antérieures qui sont consommées (à l’exception des 64 M€ délégués aux départements).
 
@@ -540,10 +536,8 @@ Source : Cour des comptes
 <!-- p. 29 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 29 -->
 
-###### Tableau n° 3 : Evolution des dépenses du CAS par programme 2019- 2021 (CP en M€)
-
 <!-- tableau id=p029-t208 pages=29 -->
-Tableau n° 3 : Evolution des dépenses du CAS par programme 2019- 2021 (CP en M€)
+- **Titre** : Tableau n° 3 : Evolution des dépenses du CAS par programme 2019- 2021 (CP en M€)
 
 | CAS | 2019 | 2020 | Evolution 2019-2020 | 2021 | Evolution 2020-2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -552,18 +546,16 @@ Tableau n° 3 : Evolution des dépenses du CAS par programme 2019- 2021 (CP en M
 | P754 | 571,4 | 655,8 | 14,8% | 413,7 | -36,9% |
 | P755 | 495,3 | 342,7 | -30,8% | 459,0 | 33,9% |
 | Total | 1387,1 | 1326,3 | -4,4% | 1232,9 | -7,0% |
-<!-- /tableau -->
 
-Source : Cour des comptes – Direction du budget
+- **Source** : Cour des comptes – Direction du budget
+<!-- /tableau -->
 
 ## IV - Perspectives associées à la trajectoire budgétaire
 
 #### A - Soldes budgétaires et cumulés
 
-###### Tableau n° 4 : Soldes budgétaires et comptables 2017-2021
-
 <!-- tableau id=p029-t478 pages=29 -->
-Tableau n° 4 : Soldes budgétaires et comptables 2017-2021
+- **Titre** : Tableau n° 4 : Soldes budgétaires et comptables 2017-2021
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -571,9 +563,9 @@ Tableau n° 4 : Soldes budgétaires et comptables 2017-2021
 | Total dépenses du CAS | 1362 | 1466 | 1387 | 1326 | 1233 |
 | Solde budgétaire | 166 | -4 | -40 | -182 | 131 |
 | Solde comptable | 1043 | 1039 | 999 | 817 | 948 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 Le solde budgétaire est redevenu positif en 2021, après trois années en territoire négatif. Si les recettes sont plus importantes en 2021 que lors des deux années précédentes, c’est surtout la chute continue des dépenses qui est à l’origine du solde positif de 131 M€.
 
@@ -643,10 +635,8 @@ Les dépenses du programme 751 – Structures et dispositifs de sécurité routi
 <!-- p. 33 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 33 -->
 
-###### Tableau n° 5 : LFI / Consommation (2021)
-
 <!-- tableau id=p033-t196 pages=33 -->
-Tableau n° 5 : LFI / Consommation (2021)
+- **Titre** : Tableau n° 5 : LFI / Consommation (2021)
 
 |  | LFI › AE | LFI › CP | Consommation › AE | Consommation › CP |
 | --- | --- | --- | --- | --- |
@@ -655,16 +645,14 @@ Tableau n° 5 : LFI / Consommation (2021)
 | Action 3 | 17,95 | 17,95 | 17,43 | 16,49 |
 | Action 4 | 38,5 | 38,5 | 54,85 | 50,10 |
 | Total | 335,4 | 335,4 | 347,36 | 334,01 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’action 1 « dispositif de contrôle », dont l’objet est de maintenir et de moderniser le parc d’équipements de contrôle, porte 58% des crédits totaux du programme, dont 86% des crédits d’investissement. Toutefois, sa construction en AE = CP conduit à observer chaque année des décalages dans la consommation des AE et CP, en raison des délais qui séparent les commandes des livraisons des équipements.
 
-###### Tableau n° 6 : Evolution des dépenses du programme 751 (2019-2021)
-
 <!-- tableau id=p033-t435 pages=33 -->
-Tableau n° 6 : Evolution des dépenses du programme 751 (2019-2021)
+- **Titre** : Tableau n° 6 : Evolution des dépenses du programme 751 (2019-2021)
 
 |  | 2019 › AE | 2019 › CP | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -673,9 +661,9 @@ Tableau n° 6 : Evolution des dépenses du programme 751 (2019-2021)
 | Action 3 | 21,5 | 12,5 | 11,2 | 19 | 17,4 | 16,5 |
 | Action 4 | 34,3 | 31,1 | 41,6 | 40,6 | 54,9 | 50,1 |
 | Total | 326,9 | 294,2 | 315,7 | 301,5 | 347,4 | 334,0 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 #### A - Des dépenses en hausse liées au déploiement de nouveaux radars et à l’augmentation des coûts de maintenance
 
@@ -686,10 +674,8 @@ Ces dépenses augmentent régulièrement depuis plusieurs années. Ces augmentat
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Nombre de radars par type et évolution 2020-2021
-
 <!-- tableau id=p034-t269 pages=34 -->
-Tableau n° 7 : Nombre de radars par type et évolution 2020-2021
+- **Titre** : Tableau n° 7 : Nombre de radars par type et évolution 2020-2021
 
 | Types de radars | Nombre de radars par type › 2020 | Nombre de radars par type › 2021 | Evolution par type |
 | --- | --- | --- | --- |
@@ -704,9 +690,9 @@ Tableau n° 7 : Nombre de radars par type et évolution 2020-2021
 | Radars chantiers | 249 | 308 | 59 |
 | Total | 4224 | 4422 | 198 |
 | Radars pédagogiques | 879 | 895 | 16 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 En 2021, le déploiement des nouveaux équipements permet de disposer de 4422 appareils, au lieu de 4224 en 2020, soit une hausse de 198 appareils. L’objectif de 4700 appareils indiqué au PAP 2021 n’est donc pas atteint ; il figure au PAP 2022 comme un seuil maximal, l’objectif étant ramené à 4500 appareils au 31 décembre 2022.
 
@@ -717,10 +703,8 @@ Les actes de vandalisme continuent à se situer à un niveau élevé, mais l’e
 <!-- p. 35 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 35 -->
 
-###### Tableau n° 8 : Coûts moyens de maintenance par type de radars en € (2020-2021)
-
 <!-- tableau id=p035-t208 pages=35 -->
-Tableau n° 8 : Coûts moyens de maintenance par type de radars en € (2020-2021)
+- **Titre** : Tableau n° 8 : Coûts moyens de maintenance par type de radars en € (2020-2021)
 
 | Types de radars | Coût de maintenance › 2020 | Coût de maintenance › 2021 |
 | --- | --- | --- |
@@ -734,9 +718,9 @@ Tableau n° 8 : Coûts moyens de maintenance par type de radars en € (2020-202
 | › Radars "vitesse moyenne" | 13 157,89 € | 13 651,92 € |
 | ›› Radars pédagogiques | 455,06 € | 496,32 € |
 | › Radars chantiers | 26 506,02 € | 26 767,62 € |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Les coûts de maintenance pour l’année 2021 sont en augmentation en raison de la hausse du nombre de radars, mais également en raison de l’augmentation des coûts unitaires moyens de maintenance.
 
@@ -808,10 +792,8 @@ Plusieurs répartitions de crédits sont mises en œuvre au cours d’un même e
 <!-- p. 39 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS » 39 -->
 
-###### Tableau n° 9 : Dépenses 2021 du programme 754
-
 <!-- tableau id=p039-t196 pages=39 -->
-Tableau n° 9 : Dépenses 2021 du programme 754
+- **Titre** : Tableau n° 9 : Dépenses 2021 du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -822,16 +804,14 @@ Tableau n° 9 : Dépenses 2021 du programme 754
 | ›› Dépenses au titre des crédits reversés en 2021 | 21 230,00 € | 21 230,00 € |
 | ›› Dépenses au titre de la répartition pour 2021 (consommation des amendes radars 2021) | 63 753 604,00 € | 63 708 771,00 € |
 | TOTAL | 412 102 778,26 € | 413 830 926,77 € |
-<!-- /tableau -->
 
-Source : Direction générale des collectivités locales (DGCL)
+- **Source** : Direction générale des collectivités locales (DGCL)
+<!-- /tableau -->
 
 Au 31 décembre 2021, les crédits non consommés et dus aux collectivités locales du programme 754 s’élevaient à 349,5 M€ AE et à 349,6 M€ CP, correspondant aux éléments suivants.
 
-###### Tableau n° 10 : Crédits non consommés et dus aux collectivités territoriales du programme 754
-
 <!-- tableau id=p039-t440 pages=39 -->
-Tableau n° 10 : Crédits non consommés et dus aux collectivités territoriales du programme 754
+- **Titre** : Tableau n° 10 : Crédits non consommés et dus aux collectivités territoriales du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -845,9 +825,9 @@ Tableau n° 10 : Crédits non consommés et dus aux collectivités territoriales
 | ›› Crédits reversés en 2021 non utilisés en 2021 | 28 090,68 € | 28 090,68 € |
 | › Crédits au titre de la répartition 2021 (LFI 2021 - LFR 2021 - consommation des amendes radars 2021) | 345 851 602,00 € | 345 896 435,00 € |
 | TOTAL | 349 509 145 € | 349 646 835 € |
-<!-- /tableau -->
 
-Source : Direction générale des collectivités locales (DGCL)
+- **Source** : Direction générale des collectivités locales (DGCL)
+<!-- /tableau -->
 
 Le montant des reports est en forte hausse par rapport à l’année 2020. Les reliquats de crédits non consommés des années 2015-2019 sont dus à l’absence de projets des collectivités d’Outre-mer. En Guyane, le préfet a utilisé son pouvoir de substitution, permettant la consommation des crédits des années 2016 à 2020. Les reliquats encore constatés concernent le département de Mayotte, dont la collectivité ne présente aucun projet à la préfecture. La DGCL a indiqué vouloir œuvrer en 2022 avec le préfet de Mayotte pour qu’il mette en œuvre son pouvoir de substitution.
 
@@ -891,10 +871,8 @@ Les subventions versées à l’agence représentent 8 % de l’ensemble des dé
 
 ###### Tableau n° 11 : Evolution des dépenses de l’ANTAI (2017-2021)
 
-###### (CP, M€)
-
 <!-- tableau id=p041-t565 pages=41 -->
-(CP, M€)
+- **Titre** : (CP, M€)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -957,10 +935,8 @@ La masse salariale (dépenses de personnel et dépenses de fonctionnement pour l
 
 #### D - Un fonds de roulement en baisse sensible mais qui reste à un niveau élevé
 
-###### Tableau n° 12 : Evolution du fonds de roulement 2017-2021 (en M€)
-
 <!-- tableau id=p044-t238 pages=44 -->
-Tableau n° 12 : Evolution du fonds de roulement 2017-2021 (en M€)
+- **Titre** : Tableau n° 12 : Evolution du fonds de roulement 2017-2021 (en M€)
 
 | Exercices (au 31/12) | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 | Exécution 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1111,14 +1087,12 @@ Evaluation de la politique publique de sécurité routière - juin 2021
 
 50 COUR DES COMPTES
 
-### Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p050-t213 pages=50 -->
-Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | DB-DSR-DGCL Supprimer le CAS et présenter, dans une annexe budgétaire unique, l’ensemble des dépenses de sécurité routière et les recettes issues des amendes de sécurité routière | La direction du budget est favorable à la suppression du CAS La délégation à la sécurité routière souhaite le maintien du CAS et la fusion des programmes 751 et 753. La DGCL n’est pas opposée à discuter de la suppression du CAS mais souhaite préserver le rôle des collectivités locales dans la politique de sécurité routière. | Recommandation reconduite en 2021 | Non mise en oeuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

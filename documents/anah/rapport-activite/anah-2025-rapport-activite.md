@@ -215,7 +215,6 @@ Découvrez la websérie
 
 <!-- p. 12 -->
 <!-- entete-page: 03 Nous façonnons un service public universel avec le pacte territorial France Rénov’ 10 -->
-<!-- pied-page: Copropriété à Brest -->
 
 Nous transformons la vie dans les copropriétés
 
@@ -1198,7 +1197,6 @@ Thierry Repentin, président de l’Anah d’administration
 
 <!-- p. 60 -->
 <!-- entete-page: Composition du Conseil 58 -->
-<!-- pied-page: * MEMBRES TITULAIRES ET SUPPLÉANTS À JOUR AU 26 JUIN 2026. -->
 
 Sa composition est fixée par l’article R. 321-4 du Code de la construction et de l’habitation et ses membres sont nommés par arrêté des ministres de tutelle. Présidé par Thierry Repentin, maire de Chambéry, le Conseil d’administration* comprend trois vice-présidents.
 
@@ -1362,7 +1360,6 @@ TITULAIRE Vice-président de la Communauté urbaine d’Arras, Deuxième adjoint
 
 <!-- p. 63 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2025 61 -->
-<!-- pied-page: Silver Economie -->
 
 COLLÈGE DES PERSONNALITÉS QUALIFIÉES
 
@@ -1550,7 +1547,7 @@ Sur les 5 967 logements locatifs subventionnés par l’Anah en 2025 (hors MaP
 | dont loyer intermédiaire | 2025 | 1 795 | 40,1 | 22 359 |
 | + | 2024 | 1 833 | 37,8 | 20 643 |
 
-* Hors MaPrimeRénov’ Parcours Accompagné
+- **Note** : * Hors MaPrimeRénov’ Parcours Accompagné
 <!-- /tableau -->
 
 Les syndicats de copropriétaires
@@ -1560,7 +1557,7 @@ Les dispositifs de l’Anah en faveur des copropriétés ont poursuivi leur augm
 la rénovation énergétique qui permet d’accompagner les syndicats de copropriété quelle que soit leur situation (copropriété en difficulté, fragile et saine). Le nombre de logements aidés pour des travaux de rénovation énergétique est passé de 37 971 à 58 101 logements.
 
 <!-- tableau id=p069-t423 pages=69 -->
-Aides aux travaux en copropriété par typologie de copropriétés aidées
+- **Titre** : Aides aux travaux en copropriété par typologie de copropriétés aidées
 
 |  |  | Copropriétés en difficulté * | Copropriétés fragiles ** | Copropriétés de droit commun ** | Copropriétés de droit commun pour l’accessibilité |
 | --- | --- | --- | --- | --- | --- |
@@ -1571,9 +1568,8 @@ Aides aux travaux en copropriété par typologie de copropriétés aidées
 | Aide moyenne par logement | 2025 | 9 405 | 11 921 | 8 299 | 228 |
 | + | 2024 | 10 626 | 12 047 | 7 311 | 244 |
 
-* Concernent des travaux uniquement liés à la rénovation énergétique
-
-** Concernent des travaux liés au redressement de la copropriété qui peuvent inclure des travaux de rénovation énergétique et d’accessibilité.
+- **Note** : * Concernent des travaux uniquement liés à la rénovation énergétique
+- **Note** : ** Concernent des travaux liés au redressement de la copropriété qui peuvent inclure des travaux de rénovation énergétique et d’accessibilité.
 <!-- /tableau -->
 
 <!-- p. 70 -->
@@ -1704,7 +1700,7 @@ MaPrimeRénov’ de 33 % du volume d’aides versées pour descendre à +600 M
 <!-- entete-page: 03 Les priorités d’action pour l’amélioration du parc privé 72 -->
 
 <!-- tableau id=p074-t104 pages=74 -->
-Les rénovations globales
+- **Titre** : Les rénovations globales
 
 | Profil des propriétaires |  | Nombre de logements aidés | Montant des aides en M€ | Aide moyenne par logement en € |
 | --- | --- | --- | --- | --- |
@@ -1721,7 +1717,7 @@ Les rénovations globales
 <!-- /tableau -->
 
 <!-- tableau id=p074-t332 pages=74 -->
-Nombre de logements aidés par MaPrimeRénov’ par région
+- **Titre** : Nombre de logements aidés par MaPrimeRénov’ par région
 
 | Régions |  | Nombre de logements aidés | Régions |  | Nombre de logements aidés |
 | --- | --- | --- | --- | --- | --- |
@@ -1800,7 +1796,7 @@ La dynamique observée en 2024 se poursuit en 2025, à savoir une diminution de 
 Ce sont maintenant 33 % des logements qui sont aidés en milieu essentiellement urbain, soit plus qu’en bassin de vie intermédiaire. Les territoires ruraux concentrent 33 % de la population mais consomment 42 % des aides, notamment en raison d’une forte mobilisation du dispositif MaPrimeRénov’ sur l’habitat individuel, largement sur-représenté en milieu rural.
 
 <!-- tableau id=p078-t268 pages=78 -->
-La répartition des aides en milieux rural et urbain
+- **Titre** : La répartition des aides en milieux rural et urbain
 
 | Type de bassin de vie * |  | Nombre de logements aidés | Répartition en % | Montant des aides en M€ | Montant moyen des aides par logement en € |
 | --- | --- | --- | --- | --- | --- |
@@ -1811,14 +1807,14 @@ La répartition des aides en milieux rural et urbain
 | + | 2025 | 123 787 | 32,62 | 1 394,4 | 11 265 |
 | Essentiellement urbain | 2024 | 105 783 | 26,91 | 1 041,9 | 9 850 |
 
-* Grille de densité INSEE à 7 niveaux actualisée en 2022
+- **Note** : * Grille de densité INSEE à 7 niveaux actualisée en 2022
 <!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2025 77 -->
 
 <!-- tableau id=p079-t104 pages=79 -->
-Les résultats régionaux
+- **Titre** : Les résultats régionaux
 
 | Régions |  | TOTAL des aides en M€ (ingénierie comprise) | Montant des aides aux travaux de l’Anah * en M€ | Nombre de logements aidés | dont logements propriétaires › occupants | dont logements propriétaires › bailleurs |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1854,7 +1850,7 @@ Les résultats régionaux
 | TOTAL |  |  |  |  |  |  |
 |  | 2024 | 2 617,6 | 2 466,5 | 142 871 | 83 148 | 4 435 |
 
-* Hors aides MaPrimeRénov’
+- **Note** : * Hors aides MaPrimeRénov’
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -1863,7 +1859,7 @@ Les résultats régionaux
 Bilan de l’activité en secteurs programmé et diffus
 
 <!-- tableau id=p080-t206 pages=80 -->
-Les aides versées dans le cadre des aides à la pierre par région entre secteurs programmé et diffus en 2025
+- **Titre** : Les aides versées dans le cadre des aides à la pierre par région entre secteurs programmé et diffus en 2025
 
 | Régions | Montant des aides en € › Secteur diffus | Secteur programmé |
 | --- | --- | --- |
@@ -1888,7 +1884,7 @@ Les aides versées dans le cadre des aides à la pierre par région entre secteu
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2025 79 -->
 
 <!-- tableau id=p081-t223 pages=81 -->
-Nombre de propriétaires occupants éligibles et nombre de programmes par région en 2025
+- **Titre** : Nombre de propriétaires occupants éligibles et nombre de programmes par région en 2025
 
 | Régions | Nombre de PO éligibles * (Filocom 2022) | Nombre de programmes ** |
 | --- | --- | --- |
@@ -1908,9 +1904,8 @@ Nombre de propriétaires occupants éligibles et nombre de programmes par régio
 | PROVENCE-ALPES-CÔTE D’AZUR | 363 098 | 76 |
 | TOTAL | 5 338 079 | 1 297 |
 
-* MTE d’après DGFiP, Filocom 2022. Ménages propriétaires occupants sous plafonds de ressources Anah.
-
-** Programmes vivants en 2025 enregistrés au 22/01/2026 – hors aides MaPrimeRénov’
+- **Note** : * MTE d’après DGFiP, Filocom 2022. Ménages propriétaires occupants sous plafonds de ressources Anah.
+- **Note** : ** Programmes vivants en 2025 enregistrés au 22/01/2026 – hors aides MaPrimeRénov’
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -1938,7 +1933,7 @@ Nombre de logements aidés prenant la suite des OPAH de droit commun et des PIG 
 <!-- /tableau -->
 
 <!-- tableau id=p082-t409 pages=82 -->
-Les aides accordées par public en secteurs programmé et diffus
+- **Titre** : Les aides accordées par public en secteurs programmé et diffus
 
 | Profil des bénéficiaires |  | Secteur diffus en M€ | Secteur programmé en M€ | TOTAL en M€** | Part des aides accordées en secteur diffus | Part des aides accordées en secteur programmé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1958,7 +1953,7 @@ Les aides accordées par public en secteurs programmé et diffus
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2025 81 -->
 
 <!-- tableau id=p083-t104 pages=83 -->
-Nombre et montant des aides par type de programme
+- **Titre** : Nombre et montant des aides par type de programme
 
 | Programmes |  | Nombre de › programmes *** | Nombre de › programmes *** | Nombre de › logements aidés | Montant des aides en M€ |
 | --- | --- | --- | --- | --- | --- |
@@ -2030,7 +2025,7 @@ La rénovation de l’habitat privé a continué d’atteindre des niveaux élev
 <!-- entete-page: 06 Budget 2025 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 84 -->
 
 <!-- tableau id=p086-t109 pages=86 -->
-Autorisations d’engagement consommées
+- **Titre** : Autorisations d’engagement consommées
 
 |  | Compte financier 2025 › AE | Compte financier 2024 › AE | Évolution 2024-2023 |
 | --- | --- | --- | --- |
@@ -2097,7 +2092,7 @@ La consommation des crédits de paiement de l’enveloppe d’intervention a aug
 A contrario, les aides MaPrimeRénov’ par geste, dont la consommation de crédits de paiement s’élève à 753 M€, contre 827 M€ en 2024, marquent une diminution de 9 %. Cette baisse s’explique principalement par une réduction importante du volume des engagements sur ce type de parcours par gestes mais aussi par un impact sur les rythmes de décaissement consécutif aux contrôles avancés instaurés dans le cadre de la lutte contre la fraude.
 
 <!-- tableau id=p089-t282 pages=89 -->
-Tableau des crédits de paiement de l’enveloppe intervention
+- **Titre** : Tableau des crédits de paiement de l’enveloppe intervention
 
 | Destination |  | Compte financier 2025 › CP | Compte financier 2024 › CP | Évolution 2024-2023 |
 | --- | --- | --- | --- | --- |
@@ -2146,7 +2141,7 @@ Enfin, les contributions des fournisseurs d’énergie dans le cadre du programm
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2025 89 -->
 
 <!-- tableau id=p091-t086 pages=91 -->
-Tableau des recettes encaissées par l’Anah
+- **Titre** : Tableau des recettes encaissées par l’Anah
 
 | Recettes | Compte financier 2025 Compte financier 2024 1 206 156 336€ -107 % | Évolution |
 | --- | --- | --- |

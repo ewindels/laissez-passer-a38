@@ -671,10 +671,8 @@ Source : Cour des comptes
 
 87,9 % des autorisations d’engagement et 83 % des crédits de paiement consommés au titre de la mission en 2022 sont des crédits de titre 6 correspondant à des dépenses d’intervention.
 
-###### Tableau n° 1 : répartition par titre des crédits de paiement consommés en 2022
-
 <!-- tableau id=p026-t504 pages=26 -->
-Tableau n° 1 : répartition par titre des crédits de paiement consommés en 2022
+- **Titre** : Tableau n° 1 : répartition par titre des crédits de paiement consommés en 2022
 
 | CP, M€ | Programme 362 | Programme 363 | Programme 364 | Mission |
 | --- | --- | --- | --- | --- |
@@ -684,9 +682,9 @@ Tableau n° 1 : répartition par titre des crédits de paiement consommés en 20
 | Titre 6 | 3 962,27 | 1 143,16 | 4 531,76 | 9 637,19 |
 | Titre 7 | 553,76 | 251,39 | 0,00 | 805,15 |
 | Total | 5 012,47 | 1 944,27 | 4 636,88 | 11 593,62 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette répartition, cohérente avec l’objet de la mission, n’est toutefois pas uniforme au sein des programmes. Alors que 96,6 % des AE et de 97,7 % des CP exécutés du programme 364 sont des dépenses de titre 6, de même que 95 % des AE et 79 % des CP consommés du programme 362, cette catégorie de dépenses ne représente que 44,2 % des AE et 58,8 % des CP consommés du programme 363.
 
@@ -771,7 +769,7 @@ Le PNRR français est en cours de modification, dans le double objectif d’y in
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 <!-- tableau id=p031-t069 pages=31 -->
-31
+- **Titre** : 31
 
 |  |
 | --- |
@@ -895,10 +893,8 @@ Du fait de la spécificité de la mission, qui a fixé dès sa création une env
 
 Les ouvertures en CP s’élèvent à 5,70 Md€, complétées par le report de l’intégralité des CP non consommés en 2021, soit 2,86 Md€.
 
-###### Tableau n° 2 : crédits disponibles en 2022 par action (en M€)
-
 <!-- tableau id=p036-t560 pages=36-37 -->
-Tableau n° 2 : crédits disponibles en 2022 par action (en M€)
+- **Titre** : Tableau n° 2 : crédits disponibles en 2022 par action (en M€)
 
 | En M€ › Action | LFI 2022 › AE | LFI 2022 › CP | Reports 2021 vers 2022 › AE | Reports 2021 vers 2022 › CP | Crédits disponibles début 2022 › AE | Crédits disponibles début 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -968,10 +964,8 @@ L’enveloppe initiale de 300 M€ allouée au fonds friche en 2021 a été rév
 
 Le taux de consommation des crédits disponibles en 2022, hors transferts, s’élève à plus de 95 % en AE et 62 % en CP (voir tableau ci-dessous).
 
-###### Tableau n° 3 : crédits disponibles et consommés en 2022
-
 <!-- tableau id=p038-t484 pages=38 -->
-Tableau n° 3 : crédits disponibles et consommés en 2022
+- **Titre** : Tableau n° 3 : crédits disponibles et consommés en 2022
 
 | En M€ | Programme 362 › AE | Programme 362 › CP |
 | --- | --- | --- |
@@ -983,9 +977,9 @@ Tableau n° 3 : crédits disponibles et consommés en 2022
 | Crédits consommés | 3 473,10 | 5 012,47 |
 | Taux de consommation | 95,3 % | 62,4 % |
 | Crédits restants | 171,77 | 3 019,01 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après Chorus
+- **Source** : Cour des Comptes, d’après Chorus
+<!-- /tableau -->
 
 La quasi-totalité des AE du programme ayant été ouvertes dès 2021, il convient d'apprécier l'exécution 2022 en AE en complément de l'exécution 2021, en tenant compte des mouvements effectués en gestion au sein du programme, ainsi que des transferts effectués au profit de programmes de droit commun. Le Graphique n° 9 : permet d’apprécier les engagements réalisés sur chacune des neuf actions du programme.
 
@@ -1052,10 +1046,8 @@ L’action 5 « Transition agricole » regroupe 20 mesures, toutes sous la respo
 <!-- p. 41 -->
 <!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 41 -->
 
-###### Tableau n° 4 : enveloppes initiale et consolidée des mesures de l’action 05 – Transition agricole (M€)
-
 <!-- tableau id=p041-t171 pages=41-42 -->
-Tableau n° 4 : enveloppes initiale et consolidée des mesures de l’action 05 – Transition agricole (M€)
+- **Titre** : Tableau n° 4 : enveloppes initiale et consolidée des mesures de l’action 05 – Transition agricole (M€)
 
 | Intitulés des Briques et mesures | LFI 2021 | Enveloppe consolidée | Évolution | Exécution AE 2021-2022 |
 | --- | --- | --- | --- | --- |
@@ -1149,10 +1141,8 @@ Au regard du nombre de mesures mises en œuvre par les opérateurs, de la divers
 
 En 2022, le programme 362 a versé 16,9 M€ en AE et 553,8 M€ en CP de dotation en fonds propres et 0,60 M€ en AE et 0,81 M€ en CP de subventions pour charge de service public (SCSP) à des opérateurs. Le RAP 2021 affichait la liste des bénéficiaires sur le précédent exercice, soit 63 opérateurs bénéficiaires de dotations en fonds propres, majoritairement au titre de la rénovation énergétique des bâtiments, et quatre opérateurs bénéficiaires de SCSP. Les sommes présentées dans le RAP 2021 s’agissant de l’exécution par titre et des versements aux opérateurs ne sont cependant pas cohérentes, tout particulièrement s’agissant des SCSP.
 
-###### Tableau n° 5 : SCSP et dotation en fonds propres versées aux opérateurs (en €)
-
 <!-- tableau id=p044-t415 pages=44 -->
-Tableau n° 5 : SCSP et dotation en fonds propres versées aux opérateurs (en €)
+- **Titre** : Tableau n° 5 : SCSP et dotation en fonds propres versées aux opérateurs (en €)
 
 |  | 2021 – RAP partie exécution* › AE | 2021 – RAP partie exécution* › CP | 2021 – RAP partie opérateurs** › AE | 2021 – RAP partie opérateurs** › CP | 2022 – exécution Chorus*** › AE | 2022 – exécution Chorus*** › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1160,9 +1150,9 @@ Tableau n° 5 : SCSP et dotation en fonds propres versées aux opérateurs (en �
 | Dot. |  |  | 1 |  |  |  |
 | Fond | 1 402 114 561 | 358 741 219 |  | 344 659 940 | 16 893 093 | 553 758 292 |
 | propre |  |  | 345 850 322 |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes (*) RAP P362-2021, extrait du tableau « Présentation par titre et catégorie des crédits consommés », chiffrages cohérents avec l’exécution Chorus 2021 (**) RAP P362 2021, extrait du tableau « Récapitulation des crédits alloués par le programme aux opérateurs » (***) Exécution Chorus 2022 – comptes 32 et 72
+- **Source** : Cour des comptes (*) RAP P362-2021, extrait du tableau « Présentation par titre et catégorie des crédits consommés », chiffrages cohérents avec l’exécution Chorus 2021 (**) RAP P362 2021, extrait du tableau « Récapitulation des crédits alloués par le programme aux opérateurs » (***) Exécution Chorus 2022 – comptes 32 et 72
+<!-- /tableau -->
 
 #### D - Une importante sous-consommation des CP, des prévisions de décaissement parfois tardives
 
@@ -1305,10 +1295,8 @@ En particulier, la mesure relative à la rénovation thermique des bâtiments de
 <!-- p. 49 -->
 <!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 49 -->
 
-###### Tableau n° 6 : crédits de fonctionnement par action du programme (M€)
-
 <!-- tableau id=p049-t171 pages=49 -->
-Tableau n° 6 : crédits de fonctionnement par action du programme (M€)
+- **Titre** : Tableau n° 6 : crédits de fonctionnement par action du programme (M€)
 
 | En M€ | LFI 2021 › AE | Exécuté 2021 › AE | Exécuté 2021 › CP | Exécuté 2022 › AE | Exécuté 2022 › CP | % enveloppe |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1556,10 +1544,8 @@ Le taux de consommation des crédits de paiement du programme est de 52 %, contr
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-###### Tableau n° 7 : liste des 10 dispositifs financés par le P. 363 présentant la plus forte sous- consommation de CP fin 2022
-
 <!-- tableau id=p058-t123 pages=58 -->
-Tableau n° 7 : liste des 10 dispositifs financés par le P. 363 présentant la plus forte sous- consommation de CP fin 2022
+- **Titre** : Tableau n° 7 : liste des 10 dispositifs financés par le P. 363 présentant la plus forte sous- consommation de CP fin 2022
 
 | Nom du dispositif et action budgétaire afférente | CP non exécutés au 31/12/22 (M€) | CP non exécutés au 31/12/22 (M€) |
 | --- | --- | --- |
@@ -1574,9 +1560,9 @@ Tableau n° 7 : liste des 10 dispositifs financés par le P. 363 présentant la 
 | Mise à niveau numérique de l'État - Continuité pédagogique – action 4 | 57 |  |
 | Mise à niveau numérique de l'État - Soutien à l'innovation et à la transformation numériques de l'État et des territoires (DINUM) – action 4 | 53 |  |
 | Spatial – action 2 |  | 50 |
-<!-- /tableau -->
 
-Source : Direction du budget, traitement Cour des comptes
+- **Source** : Direction du budget, traitement Cour des comptes
+<!-- /tableau -->
 
 Comme l’an dernier, la sous-exécution tient à trois facteurs :
 
@@ -1648,10 +1634,8 @@ Le programme 364 – Cohésion demeure structuré, en 2022, autour de huit actio
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### Tableau n° 8 : répartition des crédits prévisionnels par BOP, au stade du DRICE 2022 (en M€)
-
 <!-- tableau id=p062-t124 pages=62 -->
-Tableau n° 8 : répartition des crédits prévisionnels par BOP, au stade du DRICE 2022 (en M€)
+- **Titre** : Tableau n° 8 : répartition des crédits prévisionnels par BOP, au stade du DRICE 2022 (en M€)
 
 |  | Crédits disponibles et mouvements | En % des crédits délégués inscrits au DRICE 2022 |
 | --- | --- | --- |
@@ -1666,9 +1650,9 @@ Tableau n° 8 : répartition des crédits prévisionnels par BOP, au stade du DR
 | BOP Hébergement | 18 | 0,4 % |
 | BOP Prévention des risques | 15 | 0,3 % |
 | Total des crédits du programme | 4 841 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le DRICE 2022
+- **Source** : Cour des comptes d’après le DRICE 2022
+<!-- /tableau -->
 
 Une action n’a donné lieu à aucun versement de crédits en 2022 : l’action 6 « Coopération sanitaire », dont les crédits avaient été intégralement exécutés en 2021.
 
@@ -1718,10 +1702,8 @@ L’arrêté ministériel du 13 janvier 2022 a procédé au report de l’intég
 
 Au total, les crédits disponibles en début de gestion 2022 s’élevaient à 2,93 M€ en AE et 6,54 Md€ en CP. Le BOP géré par le ministère du travail, du plein emploi et de l’insertion représente 68 % des AE (1,99 Md€) et 73,6 % des CP (3,35 Md€).
 
-###### Tableau n° 9 : crédits disponibles sur le programme 364 pour la gestion 2022 (en M€)
-
 <!-- tableau id=p064-t380 pages=64 -->
-Tableau n° 9 : crédits disponibles sur le programme 364 pour la gestion 2022 (en M€)
+- **Titre** : Tableau n° 9 : crédits disponibles sur le programme 364 pour la gestion 2022 (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1730,9 +1712,9 @@ Tableau n° 9 : crédits disponibles sur le programme 364 pour la gestion 2022 (
 | Reports 2021 | 2 101,34 | 1 994,05 |
 | Total des crédits LFI + reports | 2 926,35 | 6 540,41 |
 | Part des reports | 71,81 % | 30,49 % |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 ###### 3 - Un avis favorable du CBCM auprès des ministères économiques et financiers
 
@@ -1764,10 +1746,8 @@ En 2021, le montant net des transferts opérés sur le programme 364 s’établi
 
 Le programme a en effet bénéficié d’un transfert de 808,43 M€ en AE en provenance du programme 103 afin d’accroître les ressources destinées à financer la prolongation des primes exceptionnelles à l’alternance tout au long du premier semestre 2022. En sens inverse, 407,53 M€ d’AE et 693,47 M€ de CP ont été transférés du programme 364 vers des programmes pérennes. Ces transferts sortants ont bénéficié, pour 47,3 % des AE et 76,5 % des CP, aux programmes 102 et 103 de la mission Travail et emploi. Une part importante des AE transférées l’a été au profit des programmes 112 (107,6 M€ d’AE) et 162 (30,4 M€) qui portent des programmes de soutien au développement territorial (abondement des contrats de projets État-région, plan de transformation et d’investissement pour la Corse, programmes de l’Agence nationale pour la cohésion des territoires, etc.).
 
-###### Tableau n° 10 : répartition par programme de destination des transferts opérés à partir du programme 364 (CP, en M€)
-
 <!-- tableau id=p066-t282 pages=66 -->
-Tableau n° 10 : répartition par programme de destination des transferts opérés à partir du programme 364 (CP, en M€)
+- **Titre** : Tableau n° 10 : répartition par programme de destination des transferts opérés à partir du programme 364 (CP, en M€)
 
 | Programme | En M€ |
 | --- | --- |
@@ -1781,9 +1761,9 @@ Tableau n° 10 : répartition par programme de destination des transferts opér�
 | P. 139 Enseignement privé du 1er et du 2nd degré | 2,9 |
 | P. 141 Enseignement public du seconde degré | 20 |
 | P. 177 Hébergement, parcours vers le logement et insertion des personnes vulnérables | 8,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 3 - Une annulation de crédits modeste en LFR
 
@@ -1806,10 +1786,8 @@ En 2021, les aides exceptionnelles à l’emploi ont mobilisé 7,64 Md€ en AE 
 
 - la décision de cesser le financement par le programme des aides exceptionnelles aux contrats d’alternance, à partir du 1er juillet 2022. À compter de cette date, le financement de ces aides est imputé sur les crédits du programme 103 de la mission Travail et emploi68.
 
-###### Tableau n° 11 : dépenses d’aides exceptionnelles à l’emploi exécutées en 2022 sur le programme 364 (en M€)
-
 <!-- tableau id=p067-t359 pages=67 -->
-Tableau n° 11 : dépenses d’aides exceptionnelles à l’emploi exécutées en 2022 sur le programme 364 (en M€)
+- **Titre** : Tableau n° 11 : dépenses d’aides exceptionnelles à l’emploi exécutées en 2022 sur le programme 364 (en M€)
 
 |  | Crédits disponibles en gestion › AE | Crédits disponibles en gestion › CP | Crédits exécutés › AE | Crédits exécutés › CP |
 | --- | --- | --- | --- | --- |
@@ -1820,9 +1798,9 @@ Tableau n° 11 : dépenses d’aides exceptionnelles à l’emploi exécutées e
 | Aide aux contrats de professionnalisation | 453,99 | 531,28 | 453,99 | 475,38 |
 | dont P. 103 | 352,84 | 100,37 | 352,84 | 100,37 |
 | dont P. 364 | 101,15 | 430,91 | 101,15 | 375 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données DGEFP
+- **Source** : Cour des comptes d’après les données DGEFP
+<!-- /tableau -->
 
 À ces crédits exécutés, il convient d’ajouter la trésorerie mobilisée par l’ASP, courant 2022, pour assurer le paiement des aides aux employeurs. Le différentiel de trésorerie entre fin 2021 et fin 2022 s’établit ainsi à - 396,5 M€ pour l’aide exceptionnelle aux contrats d’apprentissage, et - 121,6 M€ pour l’aide à l’embauche des jeunes. La trésorerie augmente, a contrario, s’agissant de l’aide exceptionnelle aux contrats de professionnalisation (+ 88,6 M€).
 
@@ -1881,10 +1859,8 @@ Source : DGEFP
 
 À fin 2022, 301,44 M€ d’AE et 1,21 Md€ de CP n’ont pas été consommés.
 
-###### Tableau n° 12 : niveau de consommation des crédits du programme 364 (en M€)
-
 <!-- tableau id=p070-t402 pages=70 -->
-Tableau n° 12 : niveau de consommation des crédits du programme 364 (en M€)
+- **Titre** : Tableau n° 12 : niveau de consommation des crédits du programme 364 (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1892,9 +1868,9 @@ Tableau n° 12 : niveau de consommation des crédits du programme 364 (en M€)
 | Crédits consommés | 2 950,30 | 4 636,88 |
 | Solde des crédits non consommés | 301,44 | 1 210,06 |
 | Taux d’exécution | 90,7 % | 79,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus
+- **Source** : Cour des comptes d’après les données Chorus
+<!-- /tableau -->
 
 Ces montants agrègent les données de mesures diverses et sont calculés après que des redéploiements massifs de crédits ont été réalisés, principalement au sein du BOP géré par le ministère du travail.
 
@@ -1909,10 +1885,8 @@ Par le biais des mises à disposition, la direction du budget a en effet ajusté
 
 L’analyse par action du niveau de consommation des crédits de paiement fait apparaître les données suivantes.
 
-###### Tableau n° 13 : niveaux de consommation des crédits, par actions (CP, en €)
-
 <!-- tableau id=p071-t158 pages=71 -->
-Tableau n° 13 : niveaux de consommation des crédits, par actions (CP, en €)
+- **Titre** : Tableau n° 13 : niveaux de consommation des crédits, par actions (CP, en €)
 
 | Actions | 2021 | 2022 | Écart 2022/2021 |
 | --- | --- | --- | --- |
@@ -1925,9 +1899,9 @@ Tableau n° 13 : niveaux de consommation des crédits, par actions (CP, en €)
 | 07- Cohésion territoriale | 197 180 000 | 365 926 935 | 168 746 935 |
 | 08- Soutien aux personnes précaires | 72 000 | 37 070 601 | - 30 301 399 |
 | Programme 364 | 12 096 000 000 | 4 636 876 800 | -7 459 123 200 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données Chorus
+- **Source** : Cour des comptes, d’après les données Chorus
+<!-- /tableau -->
 
 Action 1 « Sauvegarde de l’emploi »
 
@@ -1979,10 +1953,8 @@ L’action 8 « Soutien aux personnes précaires » a représenté 37,0 M€ de 
 
 Les restes à payer au 31 décembre 2022 s’établissent à un niveau élevé : 2,16 Md€. Ils résultent pour plus des deux tiers des restes à payer constatés sur les dispositifs portés par le BOP géré par le ministère du travail et, plus précisément encore, par les restes à payer générés par les aides exceptionnelles à l’alternance.
 
-###### Tableau n° 14 : niveau des restes à payer au 31 décembre 2022, détaillé par budget opérationnel de programme (en M€)
-
 <!-- tableau id=p073-t277 pages=73 -->
-Tableau n° 14 : niveau des restes à payer au 31 décembre 2022, détaillé par budget opérationnel de programme (en M€)
+- **Titre** : Tableau n° 14 : niveau des restes à payer au 31 décembre 2022, détaillé par budget opérationnel de programme (en M€)
 
 | En M€ › Programme Cohésion (total) | Restes à payer › 2 163, 96 | En % des RAP du programme |
 | --- | --- | --- |
@@ -1996,9 +1968,9 @@ Tableau n° 14 : niveau des restes à payer au 31 décembre 2022, détaillé par
 | BOP Solidarités | 21,02 | 1,0 % |
 | BOP Cohésion territoriale | 163,02 | 7,5 % |
 | BOP DFAS | 21,82 | 1,0 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les restes à payer du BOP géré par le ministère du travail devraient donner lieu à versement de CP principalement en 2023. Pour certaines mesures en revanche, l’échéancier prévisionnel de CP sera plus étalé dans le temps. Tel sera le cas notamment des mesures portées par les BOP MEFR (les besoins prévisionnels de crédits de paiement du Plan Très haut débit s’étalent jusqu’en 2025), DGTiM (au titre notamment du soutien aux infrastructures et ouvrages routiers) et DGCL (au titre notamment du Plan Avenir Montagne et du soutien aux projets de développement local).
 
@@ -2052,10 +2024,8 @@ Les gestions 2021 et 2022 ont conduit à une modification de cet équilibre, en 
 
 À fin 2022, 47,3 Md€ ont été ouverts en AE sur la mission, dont 4,2 Md€, ouverts en première loi de finances rectificatives pour 2021, correspondent à l’avance effectuée par la mission en cours de gestion pour financer l’activité partielle d’urgence. La mission Plan de relance représente donc, fin 2022, 43,1 Md€ de l’enveloppe totale des 100 Md€ du plan de relance, soit 43,1 % du total des dépenses prévues et 67,3 % de ses crédits budgétaires.
 
-###### Tableau n° 15 : répartition des crédits de l’enveloppe de 100 Md€ du Plan de relance
-
 <!-- tableau id=p077-t516 pages=77 -->
-Tableau n° 15 : répartition des crédits de l’enveloppe de 100 Md€ du Plan de relance
+- **Titre** : Tableau n° 15 : répartition des crédits de l’enveloppe de 100 Md€ du Plan de relance
 
 | Md€ | Enveloppes initiales | Enveloppes à fin 2022 |
 | --- | --- | --- |
@@ -2068,9 +2038,9 @@ Tableau n° 15 : répartition des crédits de l’enveloppe de 100 Md€ du Plan
 | Autres missions | 2 | 1,8 |
 | Garanties | 2 | 1 |
 | Total | 100 | 100 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
@@ -2230,10 +2200,8 @@ La Cour formule la recommandation suivante :
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
-###### Annexe n° 1. principaux opérateurs concourant à la mise en œuvre des mesures du programme 362
-
 <!-- tableau id=p084-t148 pages=84 -->
-Annexe n° 1. principaux opérateurs concourant à la mise en œuvre des mesures du programme 362
+- **Titre** : Annexe n° 1. principaux opérateurs concourant à la mise en œuvre des mesures du programme 362
 
 | En M€ | Enveloppe actualisée à fin 2022 |  | Part des crédits transférés aux opérateurs (est.) | Détails des montants transférés aux principaux opérateurs (est.) | Détails des montants transférés aux principaux opérateurs (est.) |
 | --- | --- | --- | --- | --- | --- |
@@ -2262,9 +2230,9 @@ Annexe n° 1. principaux opérateurs concourant à la mise en œuvre des mesures
 | › |  |  |  | 75 | ADEME |
 | › 09 - Dotation régionale d'investissement | 630,0 | so |  | so | Dispositif 100% territorialisé |
 | Total | 18 960,1 (+ 509 ouverts et consommés en 2020) |  | 61 % | ≈ 11 500 |  |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après les données transmises par les responsables de BOP – seuls les transferts aux opérateurs agissant pour tout ou partie comme intermédiaires sont mentionnés dans le tableau. Ne sont en particulier pas mentionnés les transferts de l’action 2 au profit des Parcs nationaux, et du CELRL et les transferts de l’action 5 au profit de l’ONF et de l’IGN pour leurs besoins propres. (*) les données incluent les crédits versés par anticipation dès 2020
+- **Source** : Cour des Comptes, d’après les données transmises par les responsables de BOP – seuls les transferts aux opérateurs agissant pour tout ou partie comme intermédiaires sont mentionnés dans le tableau. Ne sont en particulier pas mentionnés les transferts de l’action 2 au profit des Parcs nationaux, et du CELRL et les transferts de l’action 5 au profit de l’ONF et de l’IGN pour leurs besoins propres. (*) les données incluent les crédits versés par anticipation dès 2020
+<!-- /tableau -->
 
 <!-- p. 85 -->
 
@@ -2272,10 +2240,8 @@ ANNEXES
 
 85
 
-###### Annexe n° 2. détail de l’exécution 2022 des crédits du programme 362 en AE et CP par action
-
 <!-- tableau id=p085-t138 pages=85 -->
-Annexe n° 2. détail de l’exécution 2022 des crédits du programme 362 en AE et CP par action
+- **Titre** : Annexe n° 2. détail de l’exécution 2022 des crédits du programme 362 en AE et CP par action
 
 | En M€ › Action | Enveloppe totale 2021-2022 › LFI 2021 | Enveloppe totale 2021-2022 › Révisée | AE 2022 › AE dispo | AE 2022 › AE exec | AE 2022 › % | CP 2022 › CP dispo | CP 2022 › CP exec | CP 2022 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2394,10 +2360,8 @@ ANNEXES
 
 89
 
-###### Annexe n° 4. engagements financés par le programme 363 – Compétitivité à atteindre en 2022 pour soutenir la demande de remboursement 2022 du PNRR
-
 <!-- tableau id=p089-t138 pages=89 -->
-Annexe n° 4. engagements financés par le programme 363 – Compétitivité à atteindre en 2022 pour soutenir la demande de remboursement 2022 du PNRR
+- **Titre** : Annexe n° 4. engagements financés par le programme 363 – Compétitivité à atteindre en 2022 pour soutenir la demande de remboursement 2022 du PNRR
 
 | Dispositif financé par le P363 (montant des dépenses) | Engagement PNRR associé | Description de l'engagement PNRR à atteindre en 2022 |
 | --- | --- | --- |
@@ -2412,17 +2376,15 @@ Annexe n° 4. engagements financés par le programme 363 – Compétitivité à 
 | ››› Culture (1 600 M€) | Investissement dans la filière presse | Achèvement de 6 actions |
 | ››› Culture (1 600 M€) | Investissement dans la filière presse | Achèvement de 3 actions |
 | ›› Culture (1 600 M€) | Investissement dans le plan filière cinéma | Achèvement de 8 actions à investir |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après la circulaire n° 6300/SG du 30 août 2021 relative à la mise en œuvre et au suivi des mesures du plan national de relance et de résilience
+- **Source** : Cour des comptes, d’après la circulaire n° 6300/SG du 30 août 2021 relative à la mise en œuvre et au suivi des mesures du plan national de relance et de résilience
+<!-- /tableau -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
 
-###### Annexe n° 5. niveau de consommation des crédits par budget opérationnel du programme 364
-
 <!-- tableau id=p090-t128 pages=90 -->
-Annexe n° 5. niveau de consommation des crédits par budget opérationnel du programme 364
+- **Titre** : Annexe n° 5. niveau de consommation des crédits par budget opérationnel du programme 364
 
 | BOP | Ressources AE | Ressources CP | Conso AE | Conso CP | Solde AE | Solde CP | Taux Exécution AE | Taux Exécution CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2436,9 +2398,9 @@ Annexe n° 5. niveau de consommation des crédits par budget opérationnel du pr
 | 0364-MENJ | 114 | 170 | 107 | 106 | 8 | 64 | 93% | 62% |
 | 0364-MESR | 242 | 242 | 179 | 179 | 63 | 63 | 74% | 74% |
 | 0364-MTEI | 2 659 | 4 695 | 2 458 | 3 834 | 201 | 861 | 92% | 82% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 91 -->
 
@@ -2446,10 +2408,8 @@ ANNEXES
 
 91
 
-###### Annexe n° 6. Taux de consommation des briques de la mission Plan de relance sur la période 2021-2022 (en M€)
-
 <!-- tableau id=p091-t119 pages=91 -->
-Annexe n° 6. Taux de consommation des briques de la mission Plan de relance sur la période 2021-2022 (en M€)
+- **Titre** : Annexe n° 6. Taux de consommation des briques de la mission Plan de relance sur la période 2021-2022 (en M€)
 
 | Num. programm e | Montants en M€ › Num. programm e | Montants en M€ › Programme | Montants en M€ › Programme | Montants en M€ › Brique | Ressources AE 2021-2022 |  |  | AE consommées › 2021-2022 (dont | Taux consommation AE 2021-2022 | Ressource s CP 2021-2022 |  | CP consommées › 2021-2022 (dont | Taux consommation CP 2021-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2517,7 +2477,7 @@ Annexe n° 6. Taux de consommation des briques de la mission Plan de relance sur
 <!-- p. 93 -->
 
 <!-- tableau id=p093-t060 pages=93-95 -->
-ANNEXES
+- **Titre** : ANNEXES
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2638,7 +2598,7 @@ ANNEXES
 <!-- p. 97 -->
 
 <!-- tableau id=p097-t060 pages=97 -->
-ANNEXES
+- **Titre** : ANNEXES
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

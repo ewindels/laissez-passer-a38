@@ -59,15 +59,15 @@ Les progressions observées pour les chômeurs et les inactifs interviennent dan
 <!-- entete-page: 1. Taux d'accès à la formation des personnes de 18 à 69 ans selon leurs caractéristiques en 2022 2. Taux d’accès à la formation non formelle à but professionnel en 2016 et 2022 -->
 
 <!-- tableau id=p002-t073 pages=2 -->
-en %
+- **Titre** : en %
 
 | Caractéristiques | Formation formelle ou non formelle | Formation non formelle › À but professionnel | Formation non formelle › À but personnel | Formation non formelle › Ensemble |
 | --- | --- | --- | --- | --- |
 | Sexe Femmes 47 35 24 47 Hommes 46 38 16 46 Âge 18-24 ans 57 42 25 55 25-34 ans 57 46 23 56 35-44 ans 57 48 21 56 45-54 ans 51 43 18 51 55-64 ans 35 24 17 35 65-69 ans 20 4 18 20 Statut d’activité déclaré au moment de l'enquête Emploi 57 49 21 57 Chômage 43 28 21 42 Inactivité 21 5 17 21 Niveau de diplôme Inférieur au baccalauréat 27 19 9 27 Baccalauréat ou équivalent 50 37 21 50 Bac+2 60 48 23 59 Supérieur à bac+2 72 58 35 71 Résidence en quartier prioritaire de la politique de la ville (QPV) Oui 31 24 11 31 Non 48 37 21 48 Lieu de résidence France métropolitaine 48 37 20 47 Départements d’outre-mer (DOM) 29 22 11 29 |  |  |  |  |
 | Ensemble | 47 | 36 | 20 | 47 |
-<!-- /tableau -->
 
-Lecture : En 2022, 47 % des femmes âgées de 18 à 69 ans sorties de formation initiale ont suivi au moins une formation, formelle ou non formelle, au cours des douze derniers mois. Champ : France, personnes âgées de 18 à 69 ans, sorties de formation initiale. Source : Insee-Dares, enquête sur la Formation tout au long de la vie 2022-2023.
+- **Lecture** : En 2022, 47 % des femmes âgées de 18 à 69 ans sorties de formation initiale ont suivi au moins une formation, formelle ou non formelle, au cours des douze derniers mois. Champ : France, personnes âgées de 18 à 69 ans, sorties de formation initiale. Source : Insee-Dares, enquête sur la Formation tout au long de la vie 2022-2023.
+<!-- /tableau -->
 
 missions locales et France Travail (ex Pôle emploi), et de formations ; la réforme en 2019 du compte personnel de formation (CPF), qui permet de financer des formations sans intermédiaire.
 

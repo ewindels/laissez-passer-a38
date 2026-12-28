@@ -249,7 +249,7 @@ Le programme 301 a été supprimé dans la LFI 2013 et fusionné avec le program
 Tableau n° 1 : Les masses budgétaires des programmes HT2 et T2:
 
 <!-- tableau id=p011-t210 pages=11 -->
-(M€)
+- **Titre** : (M€)
 
 | Programmes | LFI AE | LFI CP | Part de la mission (AE) |
 | --- | --- | --- | --- |
@@ -257,9 +257,9 @@ Tableau n° 1 : Les masses budgétaires des programmes HT2 et T2:
 | 110 | 649,46 | 1 191,90 | 23% |
 | 301 | 25,00 | 25,00 | 0,09% |
 | Total | 2 757,97 | 3 323,26 |  |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 Seul, le programme 209 a bénéficié d’un fonds de concours d’un montant de 93 105 €. Par ailleurs, le ministère pilote également le programme 781 - Projets de lutte contre la déforestation dans le cadre du financement précoce, qui est resté inactivé en 2012 comme en 2011. Il est clos au 31 décembre 2012.
 
@@ -295,10 +295,8 @@ La Cour relève la disparition en 2013 du programme 301. Elle s’était interro
 
 ##### 1 - Analyse synthétique de l’exécution (T2+HT2)
 
-#### Tableau n° 2 : Exécution par programme, en AE et CP
-
 <!-- tableau id=p013-t328 pages=13 -->
-Tableau n° 2 :  Exécution par programme, en AE et CP
+- **Titre** : Tableau n° 2 :  Exécution par programme, en AE et CP
 
 | Programme › N° | Programme › Intitulé | Autorisations d’engagement (M€) › LFI 2012 | Autorisations d’engagement (M€) › Crédits disponibles | Autorisations d’engagement (M€) › Dépenses nettes |
 | --- | --- | --- | --- | --- |
@@ -370,10 +368,8 @@ concerné7 :
 
 ##### 2 - Exécution par titre et par action
 
-#### Tableau n° 3 : Exécution par titre
-
 <!-- tableau id=p016-t236 pages=16 -->
-Tableau n° 3 :  Exécution par titre
+- **Titre** : Tableau n° 3 :  Exécution par titre
 
 |  | Programme 209 › AE | Programme 209 › CP | Programme 110 › AE | Programme 110 › CP | Programme 301 › AE | Programme 301 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -382,14 +378,12 @@ Tableau n° 3 :  Exécution par titre
 | Titre 6 | 1 595 321 236 | 1 611 556 274 | 457 819 015 | 548663 608 | 19 772 266 | 17 757 512 |
 | Titre 7 |  |  | 216 925 387 | 603 550 783 |  |  |
 | Total | 1 843 460 299 | 1 867 548 030 | 679 034 162 | 1 156 654 633 | 19 186 726 | 17 780 030 |
+
+- **Source** : Chorus, retraité Cour.
 <!-- /tableau -->
 
-Source : Chorus, retraité Cour.
-
-#### Tableau n° 4 : Exécution par actions et sous actions (HT2) :
-
 <!-- tableau id=p016-t460 pages=16 -->
-Tableau n° 4 : Exécution par actions et sous actions (HT2) :
+- **Titre** : Tableau n° 4 : Exécution par actions et sous actions (HT2) :
 
 | P 209 (euros) |  | AE | CP |
 | --- | --- | --- | --- |
@@ -424,9 +418,9 @@ NB : chiffres retraités d’erreurs d’imputation déjà repérées (notamment
 | ss-action 3.2 | 0 | 0 |
 | ss-action 3.3 | 124 425 387 | 37 138 730 |
 | Total programme 110 | 679 034 162 | 1 156 654 633 |
-<!-- /tableau -->
 
-Source : DGT.
+- **Source** : DGT.
+<!-- /tableau -->
 
 Comme en 2011, la sous-action 3.2 « Fonds multilatéraux de soutien aux pays très endettés » ne comprend aucun crédit en AE comme en CP ; aucune explication ne figure dans le PAP 2012 ou 2013 sur le contenu de cette sous-action. Selon la direction générale du Trésor, cette sous-action correspond aux actions du Fonds multilatéral pour les pays pauvres très endettés (« Debt Relief Trust Fund » ou DRTF), et est rattachée à l’Association internationale pour le développement (AID) de la Banque mondiale. Son principal objectif est de soutenir les efforts d’allégements de dette fournis par les créanciers multilatéraux ou régionaux éligibles dans le cadre de l’initiative PPTE. La direction envisage l’apparition de crédits sur cette sous-action au cours de l’année 2013, via l’annulation de dettes récentes (pour 2 M€ à la Palestine).
 
@@ -441,16 +435,14 @@ Comme en 2011, la sous-action 3.2 « Fonds multilatéraux de soutien aux pays tr
 | Autres actions bilatérales 0301-03-01 | 2 672 863 | 2 802 292 |
 | Autres actions bilatérales 0301-03-02 | 16 513 446 | 13 427 321 |
 | Total | 19 186 726 | 17 780 030 |
-<!-- /tableau -->
 
-Source : SGII.
+- **Source** : SGII.
+<!-- /tableau -->
 
 ##### 3 - Evolution par rapport à 2011
 
-###### Tableau n° 5 : Evolution de la consommation entre 2011 et 2012
-
 <!-- tableau id=p018-t443 pages=18 -->
-Tableau n° 5 :  Evolution de la consommation entre 2011 et 2012
+- **Titre** : Tableau n° 5 :  Evolution de la consommation entre 2011 et 2012
 
 | M€ | LFI 2011 › AE | LFI 2011 › CP | Consommation 2011 › AE | Consommation 2011 › CP | LFI 2012 › AE | LFI 2012 › CP | Consommation 2012 › AE | Consommation 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -640,19 +632,17 @@ Le programme 301 n’est pas concerné par la fongibilité.
 
 Seul le programme 209 est concerné par les dépenses de titre 2 et la consommation en ETP. Les ETP et la masse salariale sont regroupés dans l’action spécifique n°08. Ils constituent 10,7 % de la dotation initiale du programme. La Cour rappelle également que le programme 209 prend en charge (ETP et masse salariale) les personnels dédiés à la diplomatie d’influence (coopération culturelle) dans les pays où l’ensemble de cette activité était financée par le programme 209, avant le changement de périmètre intervenu en 2011 avec le programme 185.
 
-#### Tableau n° 6 : Exécution 2012
-
 <!-- tableau id=p026-t505 pages=26 -->
-Tableau n° 6 :  Exécution 2012
+- **Titre** : Tableau n° 6 :  Exécution 2012
 
 | 2012 | P. 209 |
 | --- | --- |
 | LFI | 222 400 283 |
 | Exécution | 213 230 125 |
 | Ecart | - 9 170 158 |
-<!-- /tableau -->
 
-Source : MAE.
+- **Source** : MAE.
+<!-- /tableau -->
 
 Le programme 209 représente moins d’un tiers des rémunérations du MAE et 16 % des ETPT du ministère.
 
@@ -664,7 +654,7 @@ Depuis l’introduction de la LOLF, le MAE connaît un déséquilibre récurent 
 Pour corriger cette distorsion entre la répartition des crédits prévus en LFI et la réalité de l’exécution, le ministère signale que le PLF 2013, intègre un rebasage des crédits par programme reposant sur l’exécution 2011 et la prévision 2012. « Ainsi, la ventilation des crédits de titre 2 entre la LFI 2012 et le PLF 2013 (CAS compris) a fait l’objet de la répartition suivante : -12,3 M€ sur le programme 209, +32,5 M€ et +12 M€ respectivement pour les programmes 105 et 151. Ces chiffres tiennent compte des facteurs d’évolution de la masse salariale spécifiques à 2013, notamment le schéma d’emplois. » La Cour prend acte de cet engagement dont elle vérifiera l’effectivité.
 
 <!-- tableau id=p027-t361 pages=27 -->
-Tableau n° 7 : Evolution de l’exécution du titre 2011/2012
+- **Titre** : Tableau n° 7 : Evolution de l’exécution du titre 2011/2012
 
 |  |  |
 | --- | --- |
@@ -675,10 +665,8 @@ Tableau n° 7 : Evolution de l’exécution du titre 2011/2012
 
 Source MAE (en €).
 
-##### 2 - Une réduction du plafond d’emplois
-
 <!-- tableau id=p027-t459 pages=27 -->
-2 -  Une réduction du plafond d’emplois
+- **Titre** : 2 -  Une réduction du plafond d’emplois
 
 |  | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -697,10 +685,8 @@ En exécution, le plafond d’emplois connaît une baisse de 6 %. Le ministère 
 
 ### B - LES DEPENSES DE FONCTIONNEMENT
 
-#### Tableau n° 8 : Exécution des dépenses de fonctionnement
-
 <!-- tableau id=p028-t238 pages=28 -->
-Tableau n° 8 :  Exécution des dépenses de fonctionnement
+- **Titre** : Tableau n° 8 :  Exécution des dépenses de fonctionnement
 
 | T3 M€ | LFI 2012 AE | LFI 2012 CP | Exécution 2012 AE | Exécution 2012 CP |
 | --- | --- | --- | --- | --- |
@@ -708,9 +694,9 @@ Tableau n° 8 :  Exécution des dépenses de fonctionnement
 | 301 |  |  | -0,58 | 0,22 |
 | 110 | 9,77 | 9,77 | 4,29 | 4,44 |
 | Total | 56,52 | 60,92 | 11,80 | 20,61 |
-<!-- /tableau -->
 
-Source : CHORUS.
+- **Source** : CHORUS.
+<!-- /tableau -->
 
 Pour le programme 209 : les erreurs d’imputation sur CHORUS ne rendent pas compte de la réalité des dépenses de fonctionnement : selon le ministère, les dépenses de fonctionnement s’élèvent à 34,90 M€ en AE et 42,76 M€ en CP (Cf. tableau en annexe). La rémunération de l’AFD représente 27 M€ soit 76 % de la dotation.
 
@@ -776,7 +762,7 @@ Elles ne sont donc ni des dépenses de guichet, ni des dépenses discrétionnair
 Un cadrage pluriannuel des dépenses du programme est pourtant possible si l’on en définit à l’avance les priorités, et notamment les conventions et accords internationaux auxquels la France souhaite continuer de participer au cours des années à venir. La définition de ces priorités sur le moyen terme manque aujourd’hui.
 
 <!-- tableau id=p031-t324 pages=31 -->
-L’administration a tenté de distinguer, pour l’exercice 2012, les dépenses discrétionnaires des dotations réglementées :
+- **Titre** : L’administration a tenté de distinguer, pour l’exercice 2012, les dépenses discrétionnaires des dotations réglementées :
 
 | Catégorie | Liste des dépenses | Montant 2012 |
 | --- | --- | --- |
@@ -802,7 +788,7 @@ A ce jour, quinze accords ont été signés, dont huit ont été ratifiés : (ce
 ##### 2 - Evolution de l’exécution des dépenses d’intervention 2011 et 2012
 
 <!-- tableau id=p032-t295 pages=32 -->
-a) Evolution des contributions bilatérales et multilatérales (CP)
+- **Titre** : a) Evolution des contributions bilatérales et multilatérales (CP)
 
 | Exécution (M€) | 2011 | 2011 | Total | 2012 | 2012 | Total | Ecart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -817,10 +803,8 @@ La Cour constate que la réduction des contributions, entre 2011 et 2012, touche
 
 b) Dépenses du programme 209
 
-#### Tableau n° 9 : Evolution des dépenses d’intervention du programme 209 entre 2010 et 2012
-
 <!-- tableau id=p032-t526 pages=32 -->
-Tableau n° 9 :  Evolution des dépenses d’intervention du programme 209 entre 2010 et 2012
+- **Titre** : Tableau n° 9 :  Evolution des dépenses d’intervention du programme 209 entre 2010 et 2012
 
 | Catégorie (en CP / en M€) | 2010 * | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -869,7 +853,7 @@ La trajectoire des dépenses d’intervention entre 2011 et 2012 s’explique gl
 - Les dépenses règlementées correspondent à la contribution FED, qui a diminué de 110 M€ entre 2012 et 2012 (données d’exécution). En LFI 2011 et 2012, la programmation de la contribution au FED indiquait 804 M€ et 789,6 M€.
 
 <!-- tableau id=p034-t487 pages=34 -->
-c) Dépenses du programme 110
+- **Titre** : c) Dépenses du programme 110
 
 | En M€ | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -1036,7 +1020,7 @@ Le montant des AE reportées en 2013 s'élève à 54 711 601 €.
 b)  Des reports importants pour le programme 110
 
 <!-- tableau id=p041-t479 pages=41 -->
-Le montant des restes à payer se situe à un niveau élevé, mais relativement plus faible qu’au cours des années précédentes. Entre 2006 et 2012, ce montant au 31 décembre était ainsi, en M€ :
+- **Titre** : Le montant des restes à payer se situe à un niveau élevé, mais relativement plus faible qu’au cours des années précédentes. Entre 2006 et 2012, ce montant au 31 décembre était ainsi, en M€ :
 
 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1085,10 +1069,8 @@ La soutenabilité budgétaire du programme 110 vis-à-vis du triennal 2011-2013 
 
 Le programme 301 s’inscrit dans la trajectoire triennale.
 
-##### Respect du budget triennal 2011-2013 (en Md€)
-
 <!-- tableau id=p043-t233 pages=43 -->
-Respect du budget triennal 2011-2013 (en Md€)
+- **Titre** : Respect du budget triennal 2011-2013 (en Md€)
 
 |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
@@ -1097,9 +1079,9 @@ Respect du budget triennal 2011-2013 (en Md€)
 | Ecart | -3,30 | -7,48 | -2,20 | -10,08 |
 | Exécution | 19,30 | 19,18 | 27,68 | 17,78 |
 | Ecart | -7,40 | -1,34 | -0,12 | -0,14 |
-<!-- /tableau -->
 
-Source : SGII (M€).
+- **Source** : SGII (M€).
+<!-- /tableau -->
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 

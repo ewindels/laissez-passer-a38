@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 1 -->
 
 # BOISSONS RAFRAICHISSANTES
 
@@ -39,7 +38,6 @@ errata: []
 # ÉDITION 2024
 
 <!-- p. 2 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 2 -->
 
 # Liste des intervenants
 
@@ -68,7 +66,6 @@ Anaëlle RABES – Anses
 Ce rapport a été validé par le Comité de Pilotage Oqali le 07/03/2024.
 
 <!-- p. 3 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 3 -->
 
 # SOMMAIRE
 
@@ -105,7 +102,6 @@ Ce rapport a été validé par le Comité de Pilotage Oqali le 07/03/2024.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 4 -->
 
 <!-- sommaire -->
   - 5.3.8. Eaux aromatisées sucrées — p. 63
@@ -141,7 +137,6 @@ Ce rapport a été validé par le Comité de Pilotage Oqali le 07/03/2024.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 5 -->
 
 <!-- sommaire -->
     - 5.7.2. Sur les 2 suivis les plus éloignés (T0-T2, 2010 à 2019) — p. 115
@@ -163,7 +158,6 @@ Ce rapport a été validé par le Comité de Pilotage Oqali le 07/03/2024.
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 6 -->
 
 # Liste des figures
 
@@ -187,7 +181,6 @@ Ce rapport a été validé par le Comité de Pilotage Oqali le 07/03/2024.
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 7 -->
 
 <!-- sommaire -->
 - Figure 17 : Evolution, référence par référence, de la teneur en sucres des produits appariés entre 2013 et 2019, de la famille Eaux aromatisées sucrées étudiée. — p. 64
@@ -211,7 +204,6 @@ Ce rapport a été validé par le Comité de Pilotage Oqali le 07/03/2024.
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 8 -->
 
 <!-- sommaire -->
 - Figure 35 : Variabilité des teneurs en matières grasses (g/100ml) par année et segment de marché au sein de la famille Boissons végétales sans sucres ajoutés étudiée. — p. 90
@@ -234,7 +226,6 @@ Ce rapport a été validé par le Comité de Pilotage Oqali le 07/03/2024.
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 9 -->
 
 Figure 54 : Répartition des boissons sucrées (avec ou sans édulcorant), en nombre de références, selon les regroupements de quantité en sucres totaux (g/100ml) en 2010 (T0), 2013 (T1) et 2019 (T2). ................................................................................................................................................................................... 131
 
@@ -261,7 +252,6 @@ Figure 64 : Etude des produits appariés sucrés (avec/sans édulcorant) dont la
 Figure 65 : Etude des produits appariés sucrés (avec/sans édulcorant) dont la teneur en sucres diminue entre 2013 (T1) et 2019 (T2) selon s’ils compensent ou non cette diminution par un ajout d’édulcorant. ...................................................................................................................................................... 141
 
 <!-- p. 10 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 10 -->
 
 # Liste des tableaux
 
@@ -280,7 +270,6 @@ Figure 65 : Etude des produits appariés sucrés (avec/sans édulcorant) dont la
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 11 -->
 
 Tableau 12 : Fréquence des nutriments concernés par les allégations nutritionnelles pour le secteur des Boissons rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage 2010 décroissant). ........................................................................................................................................................ 42
 
@@ -311,7 +300,6 @@ Tableau 24 : Récapitulatif des différences de teneurs moyennes en sucres entre
 Tableau 25 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons aux fruits sucrées et édulcorées. .................................................................................................................................................. 69
 
 <!-- p. 12 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 12 -->
 
 Tableau 26 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons aux fruits sucrées. .............................................................................................................................................................................. 71
 
@@ -340,7 +328,6 @@ Tableau 37 : Récapitulatif des taux d’évolution des teneurs moyennes par fam
 Tableau 38 : Récapitulatif des différences de teneurs moyennes en acides gras saturés entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons lactées aromatisées. ...................................................................................................................................................... 96
 
 <!-- p. 13 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 13 -->
 
 Tableau 39 : Récapitulatif des différences de teneurs moyennes en acides gras saturés entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons végétales sans sucres ajoutés. .................................................................................................................................. 97
 
@@ -365,7 +352,6 @@ Tableau 48 : Récapitulatif des taux d’évolution des teneurs moyennes par fam
 Tableau 49 : Evolution des moyennes pondérées entre 2013 et 2019 et contributions des reformulations, renouvellement de l’offre et substitutions réalisées par les consommateurs selon la méthode 1. ................................................................................................................................................................. 121
 
 <!-- p. 14 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 14 -->
 
 # Liste des annexes
 
@@ -385,7 +371,6 @@ Tableau 49 : Evolution des moyennes pondérées entre 2013 et 2019 et contributi
 <!-- /sommaire -->
 
 <!-- p. 15 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 15 -->
 
 # INTRODUCTION
 
@@ -418,7 +403,6 @@ A noter que les indicateurs relatifs à l’étiquetage nutritionnel simplifié 
 [^1]: 1 Etude du secteur des Boissons rafraichissantes sans alcool-Oqali-Données 2010-Edition 2012 et Etude du secteur des Boissons rafraichissantes sans alcool-Oqali-Comparaison 2010/2013-Edition 2015 disponibles sur le site de l’Oqali https://www.oqali.fr/Publications-Oqali/Etudes-sectorielles. 2 Le Nutri-Couleurs est un étiquetage nutritionnel simplifié originaire du Royaume-Uni (« Traffic Lights ») et fondé sur une échelle de 3 couleurs fournissant la contribution en pourcentage et en valeur absolue d’une portion d’aliment aux apports nutritionnels de référence en énergie, matières grasses, acides gras saturés, sucres et sel.
 
 <!-- p. 16 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 https://entreprendre.service-public.fr/vosdroits/F32101 16 -->
 
 # 1. PRESENTATION DU SECTEUR
 
@@ -441,7 +425,6 @@ En 2019, 44% des données provenaient de moyens propres Oqali, 38% de visites en
 [^3]: 3 42% (n=371) de produits recueillis en 2009, 53% (n=477) en 2010 et 5% (n=45) pour les années antérieures. 4 Hors laits infantiles ou de croissance, yaourts à boire et boissons à base de soja (avec un minimum de 2,9 % de protéines issues de la graine de soja). Plus de détail sur le site du gouvernement français :
 
 <!-- p. 17 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 17 -->
 
 # 1.2. Nomenclature
 
@@ -468,14 +451,13 @@ Enfin, la distinction entre le secteur des Jus et nectars et celui des Boissons 
 [^5]: 5 D’après les données de 2019 : - les familles suivantes présentent peu de produits sucrés et édulcorés : Boissons végétales sucrées (n=0 ; 0%), Bières sans alcool sucrées (n=1 ; 1%), Boisson apéritives sans alcool sucrées (n=0 ; 0%) et Autres boissons sucrées (n=0 ; 0%) ;
 
 <!-- p. 18 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 18 -->
 
 colorants, etc.) sont inclus dans l’étude Oqali des Boissons rafraichissantes sans alcool. Ces produits contenant des teneurs élevées en fruits et/ou légumes sont, le plus souvent, inclus dans les familles Boissons aux fruits à teneur en fruits ≥ 50% ou Boissons aux légumes.
 
 Ainsi, les produits étudiés ont été répartis en 31 familles (Tableau 1).
 
 <!-- tableau id=p018-t160 pages=18-20 -->
-Tableau 1 : Définition des familles étudiées.
+- **Titre** : Tableau 1 : Définition des familles étudiées.
 
 | Famille de produits | + | Définition |
 | --- | --- | --- |
@@ -513,10 +495,8 @@ Tableau 1 : Définition des familles étudiées.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 20 -->
 
 <!-- p. 21 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 21 -->
 
 # 2. REPRESENTATIVITE DES ECHANTILLONS OQALI
 
@@ -561,7 +541,6 @@ A noter que cette couverture6 est sous-estimée du fait que certains produits re
 [^6]: 6 Ratio des volumes des produits identifiés par l’Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel. 7 Kantar - Panel Worldpanel : données d’achats des ménages représentatives de la population française.
 
 <!-- p. 22 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 22 -->
 
 # 2.2. Représentativité des segments de marché
 
@@ -570,7 +549,7 @@ Le Tableau 2 compare, pour les années 2010, 2013 et 2019, la répartition des p
 Tableau 2 : Comparaison de la répartition des Boissons rafraichissantes sans alcool par segment de marché, en volume, pour les produits considérés par l’Oqali associés à un volume de vente et au sein du secteur entier
 
 <!-- tableau id=p022-t194 pages=22 -->
-d’après les données Kantar - Panel Worldpanel, pour 2010, 2013 et 2019.
+- **Titre** : d’après les données Kantar - Panel Worldpanel, pour 2010, 2013 et 2019.
 
 | Répartition en volume de vente selon les segments de marché | Secteur entier selon Kantar Worlpanel1 | 2010 (T0) Produits récoltés par l'Oqali ayant été associés à un volume de vente selon Kantar - Panel Worldpanel1 (n=663 ; 76% du marché en volume) | Delta (point) | Secteur entier selon Kantar Worlpanel1 | 2013 (T1) Produits récoltés par l'Oqali ayant été associés à un volume de vente selon Kantar - Panel Worldpanel1 (n=1196 ; 83% du marché en volume) | Delta (point) | Secteur entier selon Kantar Worlpanel1 | 2019 (T2) Produits récoltés par l'Oqali ayant été associés à un volume de vente selon Kantar - Panel Worldpanel1 (n=2059 ; 82% du marché en volume) | Delta (point) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,7 +568,6 @@ En 2010, la part des produits de marques nationales a été légèrement suresti
 [^8]: 8 Kantar - Panel Worldpanel : données d’achats des ménages représentatives de la population française.
 
 <!-- p. 23 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 23 -->
 
 # 3. EVOLUTION DE L’OFFRE9
 
@@ -608,14 +586,13 @@ Le Tableau 3 compare la répartition par famille des références étudiées ent
 [^9]: 9 A noter que pour les indicateurs pondérés par les volumes de vente, les parts de marché des produits Oqali par famille, segment et sous-groupe sont rapportées à un total de 100%. Les parts de marché des produits non couverts par l’Oqali sont ainsi supposées avoir la même évolution que celles de l’échantillon recueilli sur la période. 10 Kantar - Panel Worldpanel : données d’achats des ménages représentatives de la population française. 11 Il s’agit des 9 familles suivantes : Colas sans sucres ajoutés, Boissons au thé sans sucres ajoutés, Tonics et bitters sans sucres ajoutés, Eaux aromatisées sans sucres ajoutés, Boissons aux fruits à teneur en fruits ≥ 50%, Boissons aux fruits sans sucres ajoutés, Boissons aux légumes, Boissons végétales sans sucres ajoutés ainsi que Boissons énergisantes sans sucres ajoutés. 12 Il s’agit des 7 familles suivantes : Colas sucrés et édulcorés, Boissons au thé sucrées et édulcorées, Tonics et bitters sucrés et édulcorés, Eaux aromatisées sucrées et édulcorées, Boissons aux fruits sucrées et édulcorées, Boissons énergisantes sucrées et édulcorées ainsi que Boissons pour le sport édulcorées. 13 Il s’agit des 8 familles suivantes : Colas sucrés, Boissons au thé sucrées, Tonics et bitters sucrés, Eaux aromatisées sucrées, Boissons aux fruits sucrées, Boissons végétales sucrées, Boissons énergisantes sucrées ainsi que Boissons pour le sport sucrées. 14 Il s’agit des 7 familles suivantes : Boissons lactées aromatisées, Bières sans sucres ajoutés et sans alcool, Bières sucrées sans alcool, Boissons apéritives sans sucres ajoutés, Boissons apéritives sucrées, Autres boissons sans sucres ajoutés ainsi qu'Autres boissons sucrées.
 
 <!-- p. 24 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 24 -->
 
 Tableau 3 : Evolution de l’offre alimentaire par famille de produits en nombre de références pour le secteur
 
 des Boissons rafraichissantes sans alcool entre les 2 derniers suivis (2013 et 2019) et sur le long terme
 
 <!-- tableau id=p024-t108 pages=24 -->
-(2010 et 2019).
+- **Titre** : (2010 et 2019).
 
 | Famille de produits | Répartition des références recueillies en pourcentage › 2010 T0 | Répartition des références recueillies en pourcentage › 2013 T1 | Répartition des références recueillies en pourcentage › 2019 T2 | Répartition des références recueillies en pourcentage › Delta T1-T2 (6 ans) | Répartition des références recueillies en pourcentage › Delta T0-T2 (9 ans) | Nombre de références recueillies › 2010 T0 | Nombre de références recueillies › 2013 T1 | Nombre de références recueillies › 2019 T2 | Nombre de références recueillies › Delta T1-T2 (6 ans) | Nombre de références recueillies › Delta T0-T2 (9 ans) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -657,7 +634,7 @@ des Boissons rafraichissantes sans alcool entre les 2 derniers suivis (2013 et 2
 Tableau 4 : Evolution de l’offre alimentaire par groupe de boissons rafraichissantes sans alcool en nombre de
 
 <!-- tableau id=p024-t547 pages=24 -->
-références entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019).
+- **Titre** : références entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019).
 
 | Groupe de produits | Répartition des références recueillies › 2010 T0 | Répartition des références recueillies › en 2013 T1 | Répartition des références recueillies › pourcentage Delta 2019 T1-T2 T2 (6 ans) | Répartition des références recueillies › Delta T0-T2 (9 ans) | Nombre de › 2010 T0 | Nombre de › 2013 T1 | références recueillies › 2019 T2 | références recueillies › Delta T1-T2 (6 ans) | références recueillies › Delta T0-T2 (9 ans) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -671,7 +648,6 @@ références entre les 2 derniers suivis (2013 et 2019) et sur le long terme (20
 Le groupe Boissons sans sucres ajoutes rassemble les familles Colas sans sucres ajoutes, Boissons au the sans sucres ajoutes, Tonics et bitters sans sucres ajoutes, Eaux aromatisees sans sucres ajoutes, Boissons aux fruits a teneur en fruits > ou = 50%, Boissons aux fruits sans sucres ajoutes, Boissons aux legumes, Boissons vegetales sans sucres ajoutes, Boissons energisantes sans sucres ajoutes. Le groupe Boissons sucrees et edulcorees rassemble les familles Colas sucres et edulcores, Boissons au the sucrees et edulcorees, Tonics et bitters sucres et edulcores, Eaux aromatisees sucrees et edulcorees, Boissons aux fruits sucrees et edulcorees, Boissons energisantes sucrees et edulcorees, Boissons pour le sport edulcorees. Le groupe Boissons sucrees rassemble les familles Colas sucres, Boissons au the sucrees, Tonics et bitters sucres, Eaux aromatisees sucrees, Boissons aux fruits sucrees, Boissons vegetales sucrees, Boissons energisantes sucrees, Boissons pour le sport sucrees. Les familles Boissons lactees aromatisees, Bieres sans sucres ajoutes et sans alcool, Bieres sucrees sans alcool, Boissons aperitives sans sucres ajoutes, Boissons aperitives sucrees,  Autres boissons sans sucres ajoutes ainsi qu'Autres boissons sucrees n'ont pas été collectées de façon exhaustive sur au moins une année et ne sont pas donc pas prises en compte dans ce tableau.
 
 <!-- p. 25 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 25 -->
 
 Décomposition de l'offre des boissons sans sucres ajoutés
 
@@ -736,7 +712,6 @@ Par ailleurs, sur le long terme (entre 2010 et 2019, T0-T2), la part des boisson
 Le Tableau 5 compare la répartition des volumes de vente des produits récoltés par l’Oqali ayant été associés à un volume de vente Kantar - Panel Worldpanel, par famille, entre les 2 derniers suivis (2013 et 2019) et entre les 2 suivis les plus éloignés (2010 et 2019). Le Tableau 6 compare la répartition des volumes de vente des produits récoltés par l’Oqali ayant été associés à un volume de vente Kantar - Panel Worldpanel, par groupe de boissons rafraichissantes sans alcool, entre les 2 derniers suivis (2013 et 2019) et entre les 2 suivis les plus éloignés (2010 et 2019). La Figure 3 compare la répartition des volumes de vente des produits sans sucres ajoutés, récoltés par l’Oqali et ayant été associés à un volume de vente Kantar - Panel Worldpanel en 2010 (T0), 2013 (T1) et 2019 (T2), selon s’ils sont édulcorés ou non.
 
 <!-- p. 26 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 26 -->
 
 Tableau 5 : Evolution de la répartition des volumes de vente des produits récoltés par l’Oqali ayant été
 
@@ -781,7 +756,7 @@ associés à un volume de vente Kantar - Panel Worldpanel, par famille, pour le 
 Tableau 6 : Evolution de la répartition des volumes de vente des produits récoltés par l’Oqali ayant été associés à un volume de vente Kantar - Panel Worldpanel, par groupe de boissons rafraichissantes sans
 
 <!-- tableau id=p026-t569 pages=26 -->
-alcool, entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019).
+- **Titre** : alcool, entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019).
 
 | Groupe de produits | Répartition des volumes de vente1 des › produits › 2010 T0 | Répartition des volumes de vente1 des › produits › 2013 T1 | Répartition des volumes de vente1 des › récoltés › 2019 T2 | Répartition des volumes de vente1 des › par l'Oqali › Delta T1-T2 (6 ans) | Répartition des volumes de vente1 des › par l'Oqali › Delta T0-T2 (9 ans) | Effectif de produits › 2010 T0 | Effectif de produits › volume de vente › 2013 T1 | Effectif de produits › volume de vente › 2019 T2 | associés volume de vente › Delta T1-T2 (6 ans) | à un › Delta T0-T2 (9 ans) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,7 +769,6 @@ alcool, entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et
 1ratio des volumes des produits identifiés par l'Oqali par famille de produits versus le volume total des produits identifiés par l'Oqali selon Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) Case en vert : variation supérieure ou égale à 5 points entre les pourcentages des 2 années Le groupe Boissons sans sucres ajoutes rassemble les familles Colas sans sucres ajoutes, Boissons au the sans sucres ajoutes, Tonics et bitters sans sucres ajoutes, Eaux aromatisees sans sucres ajoutes, Boissons aux fruits a teneur en fruits > ou = 50%, Boissons aux fruits sans sucres ajoutes, Boissons aux legumes, Boissons vegetales sans sucres ajoutes, Boissons energisantes sans sucres ajoutes. Le groupe Boissons sucrees et edulcorees rassemble les familles Colas sucres et edulcores, Boissons au the sucrees et edulcorees, Tonics et bitters sucres et edulcores, Eaux aromatisees sucrees et edulcorees, Boissons aux fruits sucrees et edulcorees, Boissons energisantes sucrees et edulcorees, Boissons pour le sport edulcorees. Le groupe Boissons sucrees rassemble les familles Colas sucres, Boissons au the sucrees, Tonics et bitters sucres, Eaux aromatisees sucrees, Boissons aux fruits sucrees, Boissons vegetales sucrees, Boissons energisantes sucrees, Boissons pour le sport sucrees. Les familles Boissons lactees aromatisees, Bieres sans sucres ajoutes et sans alcool, Bieres sucrees sans alcool, Boissons aperitives sans sucres ajoutes, Boissons aperitives sucrees, Autres boissons sans sucres ajoutes ainsi qu'Autres boissons sucrees n'ont pas été collectées de façon exhaustive sur au moins une année et ne sont pas donc pas prises en compte dans ce tableau.
 
 <!-- p. 27 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 27 -->
 
 Décomposition de l'offre des boissons sans sucres ajoutés
 
@@ -838,7 +812,6 @@ En 2019, comme en 2015 et en 2010, les familles les plus représentées, en cons
 Par ailleurs, sur le plus long terme (entre 2010 et 2019, T0-T2), les volumes de vente associés aux boissons sucrées ainsi qu’aux boissons sans sucres ajoutés diminuent (respectivement -5 points et -4 points) tandis que ceux des boissons sucrées et édulcorées augmentent (+9 points ; Tableau 6). Ces évolutions sont également observées entre 2013 et 2019 (T1-T2). Au sein des boissons sans sucres ajoutés, les volumes de vente des produits sans édulcorant augmentent (passant de 5% des volumes de vente des boissons sans sucres ajoutés en 2010 à 21% en 2019) au détriment de ceux des produits avec édulcorant (Figure 3). Les volumes de vente des boissons sucrées, quoique à la baisse, restent prédominants sur les 3 années suivies (Tableau 6).
 
 <!-- p. 28 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 28 -->
 
 # 3.2. Evolution de l’offre par segment de marché
 
@@ -899,7 +872,6 @@ La répartition des produits selon les segments de marché a évolué.
 Entre les 2 derniers suivis 2013 et 2019 (T1-T2), la part des marques de distributeurs diminue (-8 points), tout comme celle des produits issus du hard discount (-7 points) ainsi que dans une moindre mesure, celle des marques de distributeurs entrée de gamme (-3 points) au profit des marques nationales (+16 points) qui deviennent majoritaires en 2019 (avec 54% des références recueillies par l’Oqali en 2019 ; Figure 4). Ces évolutions sont également observées entre les 2 suivis les plus éloignées 2010-2019 (T0-T2).
 
 <!-- p. 29 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 29 -->
 
 ## 3.2.2. En pondérant par les parts de marché
 
@@ -910,7 +882,7 @@ Tableau 7 : Evolution de la répartition des volumes de vente des produits réco
 associés à un volume de vente Kantar - Panel Worldpanel, par segment de marché, pour le secteur des Boissons rafraichissantes sans alcool entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et
 
 <!-- tableau id=p029-t204 pages=29 -->
-2019).
+- **Titre** : 2019).
 
 | Segment de marché | 2010 T0 | 2013 T1 | Répartition des volumes de vente1 des produits récoltés par l'Oqali 2019 T2 | Delta T1-T2 (6 ans) | Delta T0-T2 (9 ans) | 2010 T0 | 2013 T1 | Effectif de produits associés à un volume de vente 2019 T2 | Delta T1-T2 (6 ans) | Delta T0-T2 (9 ans) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -925,21 +897,19 @@ associés à un volume de vente Kantar - Panel Worldpanel, par segment de march�
 La répartition des volumes de vente des produits récoltés par l’Oqali associés à une ligne du panel Kantar-Panel Worldpanel montre, entre les 2 derniers suivis 2013 et 2019 (T1-T2), une augmentation de la part des marques de distributeurs (+5 points) au détriment des autres segments de marché, en particulier des marques nationales (-4 points) et, dans une moindre mesure des produits issus du hard discount (-1 point) et des marques de distributeurs entrée de gamme (-1 point). Entre les 2 suivis les plus éloignées 2010-2019 (T0-T2), la part des marques distributeurs a également augmenté (+6 points) tandis que celle des autres segments de marché a diminué (-2 points pour les produits issus du hard discount ainsi que les marques de distributeurs entrée de gamme et -1 point pour les marques nationales).
 
 <!-- p. 30 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 30 -->
 
 # 3.3. Evolution de l’offre par segment de marché et par famille en nombre de références
 
 Le Tableau 8 compare l’évolution de la répartition de l’offre de produits, en nombre de références, par famille et segment de marché entre les 2 derniers suivis (2013 et 2019) et entre les 2 suivis les plus éloignés (2010 et 2019).
 
 <!-- p. 31 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 31 -->
 
 Tableau 8 : Evolution de la répartition du nombre de références par segment de marché et famille de produits pour le secteur des Boissons rafraichissantes sans alcool
 
 entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019) : proportion par famille des références recueillies en 2019 pour chaque segment et
 
 <!-- tableau id=p031-t108 pages=31 -->
-évolutions en points.
+- **Titre** : évolutions en points.
 
 | Segment de marché Famille de produits | Marques nationales › 2019 (n=1276) T2 | Marques nationales › Delta T1-T2 (6 ans) | Marques nationales › Delta T0-T2 (9 ans) | Marques de distributeurs › 2019 (n=845) T2 | Marques de distributeurs › Delta T1-T2 (6 ans) | Marques de distributeurs › Delta T0-T2 (9 ans) | Marques de distributeurs entrée de gamme › 2019 (n=34) T2 | Marques de distributeurs entrée de gamme › Delta T1-T2 (6 ans) | Marques de distributeurs entrée de gamme › Delta T0-T2 (9 ans) | Hard discount › 2019 (n=166) T2 | Hard discount › Delta T1-T2 (6 ans) | Hard discount › Delta T0-T2 (9 ans) | Distributeurs spécialisés biologiques › 2019 (n=22) T2 | Distributeurs spécialisés biologiques › Delta T1-T2 (6 ans) | Distributeurs spécialisés biologiques › Delta T0-T2 (9 ans) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -979,7 +949,6 @@ entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019) :
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 32 -->
 
 L’analyse par segment de marché et par famille montre que l’offre de produits a légèrement évolué entre 2010, 2013 et 2019 (Tableau 8).
 
@@ -992,7 +961,6 @@ L’offre 2019 des marques de distributeurs entrée de gamme se concentre sur 9 
 La répartition des produits au sein du hard discount montre une augmentation pour la famille Boissons aux fruits sucrées aussi bien sur les 2 derniers suivis 2013 et 2019 (T1-T2 ; +9 points) que sur les 2 suivis les plus éloignés 2010 et 2019 (T0-T2 ; +15 points). Par ailleurs, des diminutions sont observées entre 2013 et 2019 (T1-T2) pour la famille Boissons aux fruits sucrées et édulcorées (-5 points ; faible effectif en 2019 : n=2) et, entre 2010 et 2019 (T0-T2) pour les familles Eaux aromatisées sucrées (-5 points) et Boissons aux fruits sans sucres ajoutés (-5 points). En 2019, la famille la plus représentée est la famille Boissons aux fruits sucrées (36%) au sein de ce segment de marché.
 
 <!-- p. 33 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 33 -->
 
 Concernant les distributeurs spécialisés biologiques, les produits n’ayant pas été ou très partiellement prélevés en 2010 et 2013, les évolutions sont difficiles à analyser et peuvent ne pas refléter ce qui s’est réellement passé. Il peut cependant être souligné que ce segment de marché présente une offre se concentrant, en 2019, sur 5 familles de produits et particulièrement les familles Boissons végétales sans sucres ajoutés (55% des références) et Boissons végétales sucrées (32% des références).
 
@@ -1015,7 +983,6 @@ La Figure 5 présente le renouvellement de l’offre du secteur des Boissons raf
 [^15]: 15 Les évolutions de l’offre entre 2010 (T0) et 2013 (T1) ne sont pas représentées sur cette figure. Ces évolutions sont détaillées dans le premier suivi d’évolution du secteur (Etude du secteur des Boissons rafraichissantes sans alcool-Oqali-Comparaison 2010/2013-Edition 2015 disponible sur le site de l’Oqali https://www.oqali.fr/Publications-Oqali/Etudes-sectorielles).
 
 <!-- p. 34 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 34 -->
 
 Etude du renouvellement de l'offre du secteur des Boissons rafraichissantes sans alcool
 
@@ -1060,7 +1027,6 @@ L’Annexe 3 détaille le renouvellement de l’offre par segment de marché ent
 Le Tableau 9 compare la répartition des volumes de vente des produits récoltés par l’Oqali ayant été associés à un volume de vente Kantar - Panel Worldpanel, par sous-groupe, entre les 2 derniers suivis (2013 et 2019) et entre les 2 suivis les plus éloignés (2010 et 2019).
 
 <!-- p. 35 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 35 -->
 
 Tableau 9 : Evolution de la répartition des volumes de vente des produits récoltés par l’Oqali ayant été associés à un volume de vente Kantar - Panel Worldpanel, par sous-groupe, pour le secteur des Boissons rafraichissantes sans alcool entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019).
 
@@ -1078,7 +1044,6 @@ Tableau 9 : Evolution de la répartition des volumes de vente des produits réco
 A l’échelle du secteur total et en termes de volumes de vente associés aux produits récoltés par l’Oqali, les références modifiées sont celles possédant les volumes de vente les plus élevés entre les 2 derniers suivis 2013 et 2019 (T1-T2, 71% des volumes de vente des produits récoltés par l’Oqali en 2019 ayant été associés à un volume de vente Kantar – Panel Worldpanel). Elles sont suivies par les produits ajoutés, qui représentent 29% des volumes de vente. A noter que les produits identiques représentent 0,2% des volumes de vente de 2019. Les produits retirés correspondent quant à eux à 22% du volume de vente des produits récoltés par l’Oqali en 2013 ayant été associés à un volume de vente Kantar - Panel Worldpanel.
 
 <!-- p. 36 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 36 -->
 
 # 3.5. Les modifications d’étiquetage
 
@@ -1137,7 +1102,6 @@ A noter, parmi les 720 produits modifiés entre 2013 et 2019, 8% (n=58) présent
 [^16]: 16 Suivis dans la partie 4 et dont les définitions sont disponibles en Annexe 1. 17 Dont les évolutions sont présentées dans la partie 5. 18 La définition du groupe INCO est disponible dans le lexique en Annexe 1.
 
 <!-- p. 37 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 37 -->
 
 # 4. EVOLUTION DES PARAMETRES D’ETIQUETAGE19
 
@@ -1201,12 +1165,11 @@ Boissons rafraichissantes sans alcool entre 2010, 2013 et 2019.
 [^19]: 19 Des tests statistiques (chi-2) ont été effectués pour mettre en évidence des évolutions significatives de la proportion de produits présentant ou non tel paramètre entre les années. Les traitements statistiques réalisés sur ces paramètres sont décrits dans le rapport méthodologique 2010 (Rapport méthodologique 2009, disponible sur le site de l’Oqali https://www.oqali.fr/Publications-Oqali/Etudes-sectorielles). Par convention, le terme « significatif » a été employé afin de signifier que l’évolution observée est statistiquement significative (p-value inférieure à 0,05). Ce test tient compte à la fois de la proportion et des effectifs : plus les effectifs sont élevés, plus les écarts de proportion mis en évidence sont faibles. Lorsque cette différence est significative, elle est signifiée par une flèche entre les 2 années sur les figures et par des étoiles dans les tableaux. 20 La fréquence de présence d’un étiquetage nutritionnel simplifié n’est pas étudiée dans ce rapport car trop peu de produits en présentent un en 2019 (n=181 soit 8% des références collectées).
 
 <!-- p. 38 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 38 -->
 
 Tableau 10 : Evolution des fréquences de présence des paramètres d’étiquetage suivis pour le secteur des Boissons rafraichissantes sans alcool entre les 2 derniers
 
 <!-- tableau id=p038-t096 pages=38 -->
-suivis (2013 et 2019) et sur le long terme (2010 et 2019), pour l’ensemble du secteur, par famille de produits et par segment de marché.
+- **Titre** : suivis (2013 et 2019) et sur le long terme (2010 et 2019), pour l’ensemble du secteur, par famille de produits et par segment de marché.
 
 |  | Allégation nutritionnelle › 2010 T0 | Allégation nutritionnelle › 2013 T1 | Allégation nutritionnelle › 2019 T2 | Allégation nutritionnelle › Delta T1-T2 (6 ans) | Allégation nutritionnelle › Delta T0-T2 (9 ans) | Allégation de santé › 2010 T0 | Allégation de santé › 2013 T1 | Allégation de santé › 2019 T2 | Allégation de santé › Delta T1-T2 (6 ans) | Allégation de santé › Delta T0-T2 (9 ans) | Repère nutritionnel › 2010 T0 | Repère nutritionnel › 2013 T1 | Repère nutritionnel › 2019 T2 | Repère nutritionnel › Delta T1-T2 (6 ans) | Repère nutritionnel › Delta T0-T2 (9 ans) | Portion indiquée › 2010 T0 | Portion indiquée › 2013 T1 | Portion indiquée › 2019 T2 | Portion indiquée › Delta T1-T2 (6 ans) | Portion indiquée › Delta T0-T2 (9 ans) | Valeurs nutritionnelles à la portion › 2010 T0 | Valeurs nutritionnelles à la portion › 2013 T1 | Valeurs nutritionnelles à la portion › 2019 T2 | Valeurs nutritionnelles à la portion › Delta T1-T2 (6 ans) | Valeurs nutritionnelles à la portion › Delta T0-T2 (9 ans) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1254,7 +1217,6 @@ suivis (2013 et 2019) et sur le long terme (2010 et 2019), pour l’ensemble du 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 39 -->
 
 Entre les 2 derniers suivis 2013 et 2019 (T1-T2), des diminutions significatives sont observées concernant la présence de portions indiquées (2013 : 78% ; 2019 : 57%), de repères nutritionnels (2013 : 60% ; 2019 : 42%) et de valeurs nutritionnelles à la portion (2013 : 58% ; 2019 : 52%) (Figure 7 et Tableau 10). Ces diminutions significatives observées à l’échelle du secteur entre 2013 et 2019 (T1-T2) sont notamment portées au niveau des segments de marché par les marques de distributeurs (-19 points pour la présence de portion indiquées, -15 points pour les repères nutritionnels et -8 points pour les valeurs nutritionnelles à la portion ; Tableau 10). Par ailleurs, les marques nationales ainsi que les produits issus du hard discount présentent également des diminutions significatives pour la présence de portion indiquée (respectivement -17 points et -10 points) et de repère nutritionnel (respectivement -18 points et -26 points ; Tableau 10). A l’inverse, les marques de distributeurs entrée de gamme présentent une augmentation significative de la proportion de produits comportant une portion indiquée (+22 points ; Tableau 10). De même, une augmentation significative de la proportion de produits présentant des valeurs nutritionnelles à la portion est observée pour les marques nationales (+8 points) et les marques de distributeurs entrée de gamme (+33 points) (Tableau 10). Ces augmentations ne sont toutefois pas suffisamment importantes pour contrebalancer, à l’échelle du secteur, les diminutions significatives observées pour les autres segments. Au niveau des familles, les diminutions significatives observées à l’échelle du secteur sont portées par :
 
@@ -1265,7 +1227,6 @@ Entre les 2 derniers suivis 2013 et 2019 (T1-T2), des diminutions significatives
 La taille de portion indiquée de 200ml reste majoritaire pour les 3 suivis mais elle diminue significativement (-10 points) entre 2013 et 2019 (T1-T2) au profit de plusieurs autres tailles de portion indiquée et en particulier la portion indiquée de 250ml (+5 points). Les autres tailles de portions indiquées dont les fréquences de présence augmentent de façon significative sont les regroupements [60ml ; 150ml] (en particulier la portion indiquée de 150ml : +2 points), [230ml ; 240ml] et [275ml ; 320ml] (en particulier la portion indiquée de 275ml : +1 point et des effectifs nuls en 2010 et 2013) (Figure 8 et Annexe 4).
 
 <!-- p. 40 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 40 -->
 
 Répartition des tailles de portions indiquées en 2010 (T0), 2013 (T1) et 2019 (T2)
 
@@ -1321,7 +1282,6 @@ Par ailleurs, en se plaçant au niveau des produits appariés21 mentionnant une 
 [^21]: 21 Produits présents à la fois l’année A et l’année B sous une forme identique ou modifiée.
 
 <!-- p. 41 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 41 -->
 
 Tableau 11 : Evolutions de tailles de portions indiquées des produits appariés, par famille de produits, au sein des Boissons rafraichissantes sans alcool entre les 2 derniers suivis (2013 et 2019) et sur le long terme
 
@@ -1374,12 +1334,11 @@ Les fréquences de présence des allégations nutritionnelles et des allégation
 -Pour les allégations nutritionnelles, il s’agit des Boissons aux légumes (+32 points), Boissons au thé sucrées (+20 points) et Eaux aromatisées sucrées (+5 points) (Tableau 10). En 2019, les allégations nutritionnelles portent principalement sur les sucres (32% des produits comportant une allégation nutritionnelle, avec un message du type « réduit en sucre » par exemple), les vitamines et minéraux (33%, avec des messages du type « source de vitamines » ou « enrichie en vitamines »), les sucres ajoutés (23%, avec un message du type « sans sucres ajoutés ») ainsi que la valeur énergétique (16%, avec message du type « faible en calories ») (Tableau 12 et Tableau 13) ; - Pour les allégations de santé, il s’agit des Boissons aux légumes (+39 points) et Boissons aux fruits à teneur en fruits ≥ 50% (+18 points ; Tableau 10). En 2019, les allégations de santé portent notamment sur l’effet des vitamines/minéraux sur la fatigue (16% des produits comportant une allégation de santé) ainsi que l’effet de certaines boissons sur le stress oxydatif (12%) (Tableau 14).
 
 <!-- p. 42 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 42 -->
 
 Tableau 12 : Fréquence des nutriments concernés par les allégations nutritionnelles pour le secteur des
 
 <!-- tableau id=p042-t221 pages=42 -->
-Boissons rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage 2010 décroissant).
+- **Titre** : Boissons rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage 2010 décroissant).
 
 | Nutriments concernés | Nombre de produits › 2010 T0 | Nombre de produits › 2013 T1 | Nombre de produits › 2019 T2 | Pourcentage par rapport au nombre de produits présentant au moins une allégation nutritionnelle › 2010 (n=320) | Pourcentage par rapport au nombre de produits présentant au moins une allégation nutritionnelle › 2013 (n=529) | Pourcentage par rapport au nombre de produits présentant au moins une allégation nutritionnelle › 2019 (n=977) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1405,12 +1364,11 @@ Boissons rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 43 -->
 
 Tableau 13 : Fréquence des différents types d’allégations nutritionnelles pour le secteur des Boissons
 
 <!-- tableau id=p043-t096 pages=43 -->
-rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage 2010 décroissant).
+- **Titre** : rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage 2010 décroissant).
 
 | Type d'allégation nutritionnelle | 2010 T0 | Nombre de produits 2013 T1 | 2019 T2 | 2010 (n=320) | Pourcentage par rapport au nombre de produits présentant au moins une allégation nutritionnelle 2013 (n=529) | 2019 (n=977) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1459,12 +1417,11 @@ rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage 2010 dé
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 44 -->
 
 Tableau 14 : Fréquence des différents types d’allégations de santé pour le secteur des Boissons
 
 <!-- tableau id=p044-t096 pages=44 -->
-rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage 2010 décroissant).
+- **Titre** : rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage 2010 décroissant).
 
 | Type d'allégation de santé | 2010 T0 | Nombre de produits 2013 T1 | 2019 T2 | 2010 (n=36) | Pourcentage par rapport au nombre de produits présentant au moins une allégation de santé 2013 (n=56) | 2019 (n=156) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1511,7 +1468,6 @@ rafraichissantes sans alcool en 2010, 2013 et 2019 (tri par pourcentage 2010 dé
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 45 -->
 
 # 5. EVOLUTION DES VALEURS NUTRITIONNELLES ETIQUETEES
 
@@ -1532,7 +1488,6 @@ Les statistiques descriptives détaillées par famille de produits, ainsi que le
 [^22]: 22 Pour rappel les données étiquetées, dont sont issues ces données, concernent les sucres totaux, c’est-à-dire l’ensemble des mono et disaccharides (lactose et galactose compris).
 
 <!-- p. 46 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 46 -->
 
 Concernant les données pondérées par les parts de marché, tous les produits présentant une donnée de composition pour un nutriment donné n’ont pas nécessairement pu être associés à une part de marché. Ainsi les effectifs présentés pour les données pondérées peuvent être plus faibles que ceux de l’étude des données non pondérées par les parts de marché. L’objectif étant de caractériser au mieux les évolutions des teneurs moyennes observées entre les 2 derniers suivis et les 2 suivis les plus éloignés, les résultats sont détaillés :
 
@@ -1551,7 +1506,6 @@ l’année B (produits retirés du marché entre l’année A et l’année B ou
 [^23]: 23 Ratio des volumes des produits identifiés par l’Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d’achats des ménages représentatives de la population française). 24 Ratio des volumes des produits identifiés par l’Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d’achats des ménages représentatives de la population française).
 
 <!-- p. 47 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 47 -->
 
 o Ajoutés : correspondant aux produits captés par l’Oqali l’année B mais pas
 
@@ -1570,7 +1524,6 @@ Afin d’interpréter les évolutions les plus importantes observées, une analy
 Enfin, les résultats obtenus sur le long terme (entre 2010 et 2019) sont à mettre au regard de l’augmentation modérée de la couverture du marché entre 2010 (76% du marché en volume) et 2019 (82%).
 
 <!-- p. 48 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 48 -->
 
 # 5.2. Fréquence d’étiquetage par nutriment suivi
 
@@ -1583,14 +1536,13 @@ Entre 2010 et 2019 et pour l’étiquetage des sucres, des acides gras saturés 
 [^25]: 25 Règlement (UE) n°1169/2011 du Parlement Européen et du Conseil du 25 octobre 2016 concernant l’information des consommateurs sur les denrées alimentaires, modifiant les règlements (CE) n°1924/2006 et (CE) n°1925/2006 du Parlement européen et du Conseil et abrogeant la directive 87/250/CEE de la Commission, la directive 90/496/CEE du Conseil, la directive 1999/10/CE de la Commission, la directive 2000/13/CE du Parlement européen et du Conseil, les directives 2002/67/CE et 2008/5/CE de la Commission et le règlement (CE) n°608/2004 de la Commission. Journal officiel de l'Union Européenne L304 du 22 novembre 2016.
 
 <!-- p. 49 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 49 -->
 
 Pour les marques nationales et pour certaines familles, la fréquence d’étiquetage en nutriments n’est pas égale à 100% en 2019, malgré le règlement « INCO ». Cela est dû à la présence de quelques produits à la marge (n=46 en 2019) qui présentent un étiquetage nutritionnel sous un format non-INCO (n=42) ou aucun étiquetage nutritionnel (n=4 : pour lesquels les valeurs nutritionnelles sont absentes de l’emballage).
 
 Tableau 15 : Fréquences d’étiquetage des sucres, matières grasses, acides gras saturés et sel en 2010, 2013
 
 <!-- tableau id=p049-t220 pages=49 -->
-et 2019 pour le secteur des Boissons rafraichissantes sans alcool étudié.
+- **Titre** : et 2019 pour le secteur des Boissons rafraichissantes sans alcool étudié.
 
 | Fréquences d'étiquetage des valeurs nutritionnelles pour le secteur Boissons rafraichissantes sans alcool | Sucres › 2010 T0 | Sucres › 2013 T1 | Sucres › 2019 T2 | Sucres › Delta T0-T2 (9 ans) | Matières grasses › 2010 T0 | Matières grasses › 2013 T1 | Matières grasses › 2019 T2 | Matières grasses › Delta T0-T2 (9 ans) | Acides gras saturés › 2010 T0 | Acides gras saturés › 2013 T1 | Acides gras saturés › 2019 T2 | Acides gras saturés › Delta T0-T2 (9 ans) | Sel › 2010 T0 | Sel › 2013 T1 | Sel › 2019 T2 | Sel › Delta T0-T2 (9 ans) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1638,7 +1590,6 @@ et 2019 pour le secteur des Boissons rafraichissantes sans alcool étudié.
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 50 -->
 
 # 5.3. Evolution des teneurs en sucres26
 
@@ -1647,7 +1598,6 @@ Pour l’étude des teneurs en sucres, les évolutions observées sur les famill
 [^26]: 26 Pour rappel les données étiquetées, dont sont issues ces données, concernent les sucres totaux, c’est-à-dire l’ensemble des mono et disaccharides (lactose et galactose compris). 27 10 familles : Colas sans sucres ajoutés, Boissons au thé sans sucres ajoutés, Tonics et bitters sans sucres ajoutés, Eaux aromatisées sans sucres ajoutés, Boissons aux fruits sans sucres ajoutés, Boissons végétales sans sucres ajoutés, Boissons énergisantes sans sucres ajoutés, Bières sans sucres ajoutés et sans alcool, Boissons apéritives sans sucres ajoutés, Autres boissons sans sucres ajoutés. 28 4 familles : Boissons lactées aromatisées, Bières sucrées sans alcool, Boissons apéritives sucrées ainsi que la famille Autres boissons sucrées.
 
 <!-- p. 51 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 51 -->
 
 ## 5.3.1. Colas sucrés et édulcorés
 
@@ -1656,7 +1606,7 @@ Le Tableau 16 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 16 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p051-t208 pages=51 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Colas sucrés et édulcorés.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Colas sucrés et édulcorés.
 
 | Ensemble de l'offre Ensemble de l'offre avec pondération par les parts de marché1 REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 REFORMULATIONS TOUS PRODUITS TOUS PRODUITS PONDERES T1-T2 RENOUVELLEMENT DE L'OFFRE T0-T2 Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Colas sucres et edulcores |  |  | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -1,0 -14% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -1,0 -14% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -1,6 -21% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -1,6 -21% | Données 2010 (T0) N Moy ET 6 7,6 3,2 4 9,5 0,0 | Données 2010 (T0) N Moy ET 6 7,6 3,2 4 9,5 0,0 | Données 2010 (T0) N Moy ET 6 7,6 3,2 4 9,5 0,0 | Données 2013 (T1) N Moy ET 23 7,0 1,3 23 7,6 0,4 7 7,4 0,6 23 7,0 1,3 | Données 2013 (T1) N Moy ET 23 7,0 1,3 23 7,6 0,4 7 7,4 0,6 23 7,0 1,3 | Données 2013 (T1) N Moy ET 23 7,0 1,3 23 7,6 0,4 7 7,4 0,6 23 7,0 1,3 | Données 2019 (T2) N Moy ET 19 6,0 2,0 18 5,2 0,4 7 7,4 0,7 8 6,1 1,8 | Données 2019 (T2) N Moy ET 19 6,0 2,0 18 5,2 0,4 7 7,4 0,7 8 6,1 1,8 | Données 2019 (T2) N Moy ET 19 6,0 2,0 18 5,2 0,4 7 7,4 0,7 8 6,1 1,8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1680,7 +1630,6 @@ Au niveau des segments de marché (Tableau 16), une diminution significative de 
 Enfin, au niveau de l’ensemble de l’offre de la famille en pondérant par les parts de marché, la teneur moyenne en sucres diminue significativement entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -2,3g/100ml soit -31%) et entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019 ; - 4,3g/100ml soit -45% ; Tableau 16).
 
 <!-- p. 52 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 52 -->
 
 ## 5.3.2. Colas sucrés
 
@@ -1689,7 +1638,7 @@ Le Tableau 17 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 17 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p052-t208 pages=52 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Colas sucrés.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Colas sucrés.
 
 | Ensemble de l'offre Ensemble de l'offre avec pondération par les parts de marché1 REFORMULATIONS Produits appariés T1-T2 REFORMULATIONS Références Retirées T0-T2 vs Ajoutées T0-T2 10 9,8 0,5 31 9,8 1,3 MN 11 10,7 0,2 13 10,7 0,3 27 10,5 1,1 MDD -0,8** -8% -0,6** -6% 18 10,0 0,6 17 10,2 0,5 25 9,4 0,8 MDDeg 2 9,4 0,1 2 9,4 0,1 HD +0,1 +1% -0,02 -0,2% 3 10,3 0,7 7 10,2 0,4 6 10,3 0,5 DSbio SEGMENTS DE MARCHE (tous produits) 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Case en violet : diminution significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Case en orange : augmentation significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Tests statistiques effectués : test de permutations Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées TOUS PRODUITS TOUS PRODUITS PONDERES T1-T2 RENOUVELLEMENT DE L'OFFRE T0-T2 RENOUVELLEMENT DE L'OFFRE Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Colas sucres |  | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,3 -3% -0,1 -1% -0,2 -2% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,3 -3% -0,1 -1% -0,2 -2% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,2 -2% -0,1 -1% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,2 -2% -0,1 -1% | Données 2010 (T0) N Moy ET 34 10,2 0,6 30 10,6 0,2 | Données 2010 (T0) N Moy ET 34 10,2 0,6 30 10,6 0,2 | Données 2010 (T0) N Moy ET 34 10,2 0,6 30 10,6 0,2 | Données 2013 (T1) N Moy ET 39 10,3 0,5 35 10,6 0,1 24 10,3 0,5 | Données 2013 (T1) N Moy ET 39 10,3 0,5 35 10,6 0,1 24 10,3 0,5 | Données 2013 (T1) N Moy ET 39 10,3 0,5 35 10,6 0,1 24 10,3 0,5 | Données 2019 (T2) N Moy ET 58 10,0 1,1 54 10,5 0,3 24 10,1 0,9 | Données 2019 (T2) N Moy ET 58 10,0 1,1 54 10,5 0,3 24 10,1 0,9 | Données 2019 (T2) N Moy ET 58 10,0 1,1 54 10,5 0,3 24 10,1 0,9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1701,7 +1650,6 @@ et 2019) et sur le long terme (2010 et 2019) au sein de la famille Colas sucrés
 Au niveau des segments de marché (Tableau 17 ; Figure 10) et pour les données non pondérées, une diminution significative de la teneur moyenne en sucres est observée pour les marques de distributeurs, entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -0,8g/100ml soit -8%) et entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019 ; -0,6g/100ml soit -6%).
 
 <!-- p. 53 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 53 -->
 
 -0,6g
 
@@ -1748,7 +1696,6 @@ au sein de la famille Colas sucrés étudiée.
 marché au sein de la famille Colas sucrés étudiée
 
 <!-- p. 54 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 54 -->
 
 ## 5.3.3. Boissons au thé sucrées et édulcorées
 
@@ -1757,7 +1704,7 @@ Le Tableau 18 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 18 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p054-t210 pages=54 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons au thé sucrées et édulcorées.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons au thé sucrées et édulcorées.
 
 | Ensemble de l'offre Ensemble de l'offre avec pondération par les parts de marché1 REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 REFORMULATIONS TOUS PRODUITS TOUS PRODUITS PONDERES T1-T2 RENOUVELLEMENT DE L'OFFRE T0-T2 Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons au the sucrees et edulcorees |  |  | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % +0,3 +8% +0,3 +6% +0,2 +6% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % +0,3 +8% +0,3 +6% +0,2 +6% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,9 +27% +2,4 +121% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,9 +27% +2,4 +121% | Données 2010 (T0) N Moy ET 3 3,3 2,5 3 2,0 0,3 | Données 2010 (T0) N Moy ET 3 3,3 2,5 3 2,0 0,3 | Données 2010 (T0) N Moy ET 3 3,3 2,5 3 2,0 0,3 | Données 2013 (T1) N Moy ET 14 3,9 1,0 10 4,2 0,1 14 3,9 1,0 | Données 2013 (T1) N Moy ET 14 3,9 1,0 10 4,2 0,1 14 3,9 1,0 | Données 2013 (T1) N Moy ET 14 3,9 1,0 10 4,2 0,1 14 3,9 1,0 | Données 2019 (T2) N Moy ET 46 4,2 0,9 41 4,4 0,1 34 4,1 1,0 | Données 2019 (T2) N Moy ET 46 4,2 0,9 41 4,4 0,1 34 4,1 1,0 | Données 2019 (T2) N Moy ET 46 4,2 0,9 41 4,4 0,1 34 4,1 1,0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1772,7 +1719,6 @@ et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons au t
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 55 -->
 
 ## 5.3.4. Boissons au thé sucrées
 
@@ -1781,7 +1727,7 @@ Le Tableau 19 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 19 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p055-t178 pages=55 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons au thé sucrées.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons au thé sucrées.
 
 |  |
 | --- |
@@ -1805,7 +1751,6 @@ Au niveau de l’ensemble de l’offre de la famille (Tableau 19 ; Figure 12), u
 [^29]: 29 Innovations, extensions de gamme et produits non captés par l’Oqali en 2013. 30 Produits retirés du marché entre 2013 et 2019 ou non captés par l’Oqali en 2019.
 
 <!-- p. 56 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 56 -->
 
 Evolution de la teneur en Sucres dans la famille Boissons au the sucrees
 
@@ -1854,7 +1799,6 @@ Au niveau des segments de marché (Tableau 19 ; Figure 13), cette diminution sig
 Enfin, au niveau de l’ensemble de l’offre de la famille en pondérant par les parts de marché (Tableau 19), une diminution significative de la teneur moyenne en sucres est observée entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -0,9g/100ml soit -13%) ainsi qu’entre les 2 suivis les plus éloignés (T0-T2 : 2013 à 2019 ; -0,9g/100ml soit -13%). A noter que cette famille représente 5% des volumes de vente de 2019 (Tableau 5), ce qui signifie que ces évolutions ne sont probablement pas sans impact pour le consommateur.
 
 <!-- p. 57 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 57 -->
 
 -1,0g
 
@@ -1937,7 +1881,6 @@ Figure 12 : Variabilité des teneurs en sucres (g/100ml) par année et sous-
 groupe au sein de la famille Boissons au thé sucrées étudiée.
 
 <!-- p. 58 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 58 -->
 
 ## 5.3.5. Tonics et bitters sucrés et édulcorés
 
@@ -1946,7 +1889,7 @@ Le Tableau 20 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 20 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p058-t207 pages=58 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Tonics et bitters sucrés et édulcorés.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Tonics et bitters sucrés et édulcorés.
 
 | Ensemble de l'offre Ensemble de l'offre avec pondération par les parts de marché1 REFORMULATIONS Produits appariés T1-T2 REFORMULATIONS Références Retirées T0-T2 vs Ajoutées T0-T2 +1,8 +51% 3 3,5 2,5 2 5,4 0,9 MN -0,8 -12% +2,2 +62% 2 3,6 4,2 1 6,5 4 5,8 0,8 MDD -0,1 -2% +0,3 +6% 5 5,0 0,0 6 5,4 0,6 4 5,3 0,6 MDDeg HD 2 5,7 0,0 DSbio SEGMENTS DE MARCHE (tous produits) 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Case en violet : diminution significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Case en orange : augmentation significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Tests statistiques effectués : test de permutations Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées TOUS PRODUITS TOUS PRODUITS PONDERES T1-T2 RENOUVELLEMENT DE L'OFFRE T0-T2 RENOUVELLEMENT DE L'OFFRE Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Tonics et bitters sucres et edulcores |  | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,1 -1% -0,2 -3% +0,0 +0% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,1 -1% -0,2 -3% +0,0 +0% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,9 +20% -0,1 -2% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,9 +20% -0,1 -2% | Données 2010 (T0) N Moy ET 7 4,6 1,8 7 5,8 0,2 | Données 2010 (T0) N Moy ET 7 4,6 1,8 7 5,8 0,2 | Données 2010 (T0) N Moy ET 7 4,6 1,8 7 5,8 0,2 | Données 2013 (T1) N Moy ET 9 5,6 0,6 9 5,9 0,1 4 5,7 0,8 | Données 2013 (T1) N Moy ET 9 5,6 0,6 9 5,9 0,1 4 5,7 0,8 | Données 2013 (T1) N Moy ET 9 5,6 0,6 9 5,9 0,1 4 5,7 0,8 | Données 2019 (T2) N Moy ET 8 5,5 0,7 7 5,7 0,1 4 5,7 0,8 | Données 2019 (T2) N Moy ET 8 5,5 0,7 7 5,7 0,1 4 5,7 0,8 | Données 2019 (T2) N Moy ET 8 5,5 0,7 7 5,7 0,1 4 5,7 0,8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1955,7 +1898,6 @@ et 2019) et sur le long terme (2010 et 2019) au sein de la famille Tonics et bit
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 59 -->
 
 ## 5.3.6. Tonics et bitters sucrés
 
@@ -1964,7 +1906,7 @@ Le Tableau 21 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 21 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p059-t210 pages=59 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Tonics et bitters sucrés.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Tonics et bitters sucrés.
 
 | Ensemble de l'offre Ensemble de l'offre avec pondération par les parts de marché1 REFORMULATIONS Produits appariés T1-T2 REFORMULATIONS Références Retirées T0-T2 vs Ajoutées T0-T2 -0,1 -1% 2 8,5 0,8 23 8,4 0,7 MN +0,1 +1% -0,2 -2% 1 8,7 1 8,4 11 8,5 0,5 MDD -0,02 -0,3% -0,3 -4% 7 8,4 0,5 13 8,1 0,6 15 8,1 0,9 MDDeg HD -0,7 -8% -0,7 -8% 2 8,5 0,7 4 8,5 0,7 4 7,8 0,2 DSbio SEGMENTS DE MARCHE (tous produits) 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Case en violet : diminution significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Case en orange : augmentation significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Tests statistiques effectués : test de permutations Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées TOUS PRODUITS TOUS PRODUITS PONDERES T1-T2 RENOUVELLEMENT DE L'OFFRE T0-T2 RENOUVELLEMENT DE L'OFFRE Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Tonics et bitters sucres |  | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,01 -0,1% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,01 -0,1% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,3 -3% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,3 -3% | Données 2010 (T0) N Moy ET 10 8,5 0,5 9 8,7 0,1 | Données 2010 (T0) N Moy ET 10 8,5 0,5 9 8,7 0,1 | Données 2010 (T0) N Moy ET 10 8,5 0,5 9 8,7 0,1 | Données 2013 (T1) N Moy ET 18 8,2 0,6 15 8,5 0,1 14 8,1 0,6 | Données 2013 (T1) N Moy ET 18 8,2 0,6 15 8,5 0,1 14 8,1 0,6 | Données 2013 (T1) N Moy ET 18 8,2 0,6 15 8,5 0,1 14 8,1 0,6 | Données 2019 (T2) N Moy ET 30 8,2 0,7 28 7,8 0,1 14 7,9 0,5 | Données 2019 (T2) N Moy ET 30 8,2 0,7 28 7,8 0,1 14 7,9 0,5 | Données 2019 (T2) N Moy ET 30 8,2 0,7 28 7,8 0,1 14 7,9 0,5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1977,7 +1919,6 @@ et 2019) et sur le long terme (2010 et 2019) au sein de la famille Tonics et bit
 Au niveau de l’ensemble de l’offre de la famille en pondérant par les parts de marché, la teneur moyenne en sucres diminue significativement entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -0,6g/100ml soit -7%) et entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019 ; -0,8g/100ml soit -9% ; Tableau 21).
 
 <!-- p. 60 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 60 -->
 
 ## 5.3.7. Eaux aromatisées sucrées et édulcorées
 
@@ -2009,7 +1950,6 @@ Tableau 22 : Récapitulatif des différences de teneurs moyennes en sucres entre
 Au niveau de l’ensemble de l’offre, aucune évolution significative n’est mise en évidence (Tableau 22 ; Figure 15). Cependant, une diminution significative de la teneur moyenne en sucres est mise en évidence pour les produits appariés (-1,6g/100ml soit -24%), indiquant que des reformulations à la baisse ont eu lieu entre 2013 et 2019 (Tableau 22 ; Figure 15). L’étude des teneurs référence par référence entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; Figure 14) montre que ces reformulations sont réparties sur l’ensemble des produits (4 sur les 5 appariés). L’ensemble des informations disponibles sur l’emballage, dont la liste des ingrédients, ainsi que l’échange d’informations avec les professionnels du groupe de travail n’ont pas permis d’expliquer les évolutions.
 
 <!-- p. 61 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 61 -->
 
 Evolution de la teneur en Sucres dans la famille Eaux aromatisees sucrees et edulcorees
 
@@ -2058,7 +1998,6 @@ Au niveau des segments de marché (Tableau 22 ; Figure 16), une augmentation sig
 Enfin, au niveau de l’ensemble de l’offre en pondérant par les parts de marché, une diminution significative de la teneur moyenne en sucres est observée entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -1,3g/100ml soit -21%) ainsi qu’entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019 ; -1,8g/100ml soit -26% ; Tableau 22).
 
 <!-- p. 62 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 62 -->
 
 -1,6g
 
@@ -2099,7 +2038,6 @@ Enfin, au niveau de l’ensemble de l’offre en pondérant par les parts de mar
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 63 -->
 
 ## 5.3.8. Eaux aromatisées sucrées
 
@@ -2108,7 +2046,7 @@ Le Tableau 23 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 23 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p063-t180 pages=63 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Eaux aromatisées sucrées.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Eaux aromatisées sucrées.
 
 | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Eaux aromatisees sucrees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 T1-T2 RENOUVELLEMENT DE L'OFFRE Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 | + | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % +0,4 +6% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % +0,4 +6% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,8 +11% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,8 +11% | Données 2010 (T0) N Moy ET 79 7,2 3,1 62 7,7 0,6 |  |  | Données 2013 (T1) N Moy ET 102 7,6 3,0 82 8,3 0,4 57 8,1 2,8 102 7,6 3,0 | Données 2013 (T1) N Moy ET 102 7,6 3,0 82 8,3 0,4 57 8,1 2,8 102 7,6 3,0 | Données 2013 (T1) N Moy ET 102 7,6 3,0 82 8,3 0,4 57 8,1 2,8 102 7,6 3,0 | Données 2019 (T2) N Moy ET 171 8,0 2,8 153 6,3 0,5 57 7,9 2,9 91 8,0 2,7 | Données 2019 (T2) N Moy ET 171 8,0 2,8 153 6,3 0,5 57 7,9 2,9 91 8,0 2,7 | Données 2019 (T2) N Moy ET 171 8,0 2,8 153 6,3 0,5 57 7,9 2,9 91 8,0 2,7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2141,7 +2079,6 @@ Cependant, des évolutions significatives en sens inverse sont mises en évidenc
 [^31]: 31 Produits retirés du marché entre 2013 et 2019 ou non captés par l’Oqali en 2019.
 
 <!-- p. 64 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 64 -->
 
 Evolution de la teneur en Sucres dans la famille Eaux aromatisees sucrees
 
@@ -2190,7 +2127,6 @@ Au niveau des segments de marché (Tableau 23 ; Figure 19), les marques national
 Enfin, au niveau de l’ensemble de l’offre de la famille en pondérant par les parts de marché, la teneur moyenne en sucres diminue significativement entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -2,0g/100ml soit -24%) et entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019 ; -1,4g/100ml soit -18% ; Tableau 23).
 
 <!-- p. 65 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 65 -->
 
 -1,5g
 
@@ -2241,7 +2177,6 @@ Enfin, au niveau de l’ensemble de l’offre de la famille en pondérant par le
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 66 -->
 
 ## 5.3.9. Boissons aux fruits à teneur en fruits ≥ 50%
 
@@ -2252,7 +2187,7 @@ Tableau 24 : Récapitulatif des différences de teneurs moyennes en sucres entre
 et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons aux fruits à teneur en
 
 <!-- tableau id=p066-t192 pages=66 -->
-fruits ≥ 50%.
+- **Titre** : fruits ≥ 50%.
 
 | Ensemble de l'offre Ensemble de l'offre avec pondération par les parts de marché1 REFORMULATIONS Produits appariés T1-T2 TOUS PRODUITS TOUS PRODUITS PONDERES T1-T2 Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons aux fruits a teneur en fruits > ou = 50% |  |  | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,5 -5% +0,2 +3% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,5 -5% +0,2 +3% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,7 -7% -0,04 -0,4% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,7 -7% -0,04 -0,4% | Données 2010 (T0) N Moy ET 26 10,4 2,7 16 8,7 0,3 | Données 2010 (T0) N Moy ET 26 10,4 2,7 16 8,7 0,3 | Données 2010 (T0) N Moy ET 26 10,4 2,7 16 8,7 0,3 | Données 2013 (T1) N Moy ET 78 10,2 2,3 37 8,5 0,2 18 10,9 1,9 | Données 2013 (T1) N Moy ET 78 10,2 2,3 37 8,5 0,2 18 10,9 1,9 | Données 2013 (T1) N Moy ET 78 10,2 2,3 37 8,5 0,2 18 10,9 1,9 | Données 2019 (T2) N Moy ET 82 9,7 2,0 75 8,7 0,2 18 10,2 1,4 | Données 2019 (T2) N Moy ET 82 9,7 2,0 75 8,7 0,2 18 10,2 1,4 | Données 2019 (T2) N Moy ET 82 9,7 2,0 75 8,7 0,2 18 10,2 1,4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2273,7 +2208,6 @@ fruits ≥ 50%.
 Au niveau de l’ensemble de l’offre de la famille, pondérée ou non par les parts de marché, aucune évolution significative n’est observée (Tableau 24 ; Figure 21). Cependant, une diminution significative de la teneur moyenne en sucres est mise en évidence pour les produits appariés (-0,7g/100ml soit -6%), indiquant que des reformulations à la baisse ont eu lieu entre 2013 et 2019 (Tableau 23 ; Figure 21). L’étude des teneurs référence par référence entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; Figure 20) montre que ces reformulations sont réparties sur l’ensemble des produits, et plus particulièrement, les plus fortes diminutions sont principalement observées sur les teneurs en sucres parmi les plus élevées de 2013. Des reformulations à la hausse sont également visibles pour 2 produits. Les reformulations observées pour les couples n°5 et n°9, produits sans sucres ajoutés, peuvent s’expliquer par des quantités qui augmentent pour certains fruits moins sucrés et qui diminuent pour d’autres plus sucrés (exemple : la pomme augmente au détriment de la mangue). Pour les autres reformulations, l’ensemble des informations disponibles sur l’emballage, dont la liste des ingrédients, ainsi que l’échange d’informations avec les professionnels du groupe de travail n’ont pas permis d’expliquer les évolutions.
 
 <!-- p. 67 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 67 -->
 
 Evolution de la teneur en Sucres dans la famille Boissons aux fruits a teneur en fruits > ou = 50%
 
@@ -2320,7 +2254,6 @@ Figure 20 : Evolution, référence par référence, de la teneur en sucres des p
 Enfin, au niveau des segments de marché et entre les 2 derniers suivis (T1-T2 : 2013 à 2019) , une diminution significative de la teneur moyenne en sucres est observée pour les marques nationales (-1,2g/100ml soit -11% ; Tableau 24 ; Figure 22).
 
 <!-- p. 68 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 68 -->
 
 -0,7g
 
@@ -2367,7 +2300,6 @@ marché au sein de la famille Boissons aux fruits à teneur en fruits ≥ 50%
 étudiée.
 
 <!-- p. 69 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 69 -->
 
 ## 5.3.10. Boissons aux fruits sucrées et édulcorées
 
@@ -2396,7 +2328,6 @@ Au niveau des segments de marché (Tableau 25 ; Figure 24), une augmentation sig
 Enfin, au niveau de l’ensemble de l’offre de la famille en pondérant par les parts de marché, la teneur moyenne en sucres augmente significativement entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; +1,4g/100ml soit +29% ; Tableau 25).
 
 <!-- p. 70 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 70 -->
 
 +0,9g
 
@@ -2435,7 +2366,6 @@ Figure 23 : Variabilité des teneurs en sucres (g/100ml) par année et sous-grou
 Figure 24 : Variabilité des teneurs en sucres (g/100ml) par année et segment de marché au sein de la famille Boissons aux fruits sucrées et édulcorées étudiée.
 
 <!-- p. 71 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 71 -->
 
 ## 5.3.11. Boissons aux fruits sucrées
 
@@ -2444,7 +2374,7 @@ Le Tableau 26 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 26 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p071-t180 pages=71 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons aux fruits sucrées.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons aux fruits sucrées.
 
 | Ensemble de l'offre Ensemble de l'offre avec pondération par les parts de marché1 REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 REFORMULATIONS Produits appariés T0-T2 Offre T0 vs références Ajoutées T0-T2 Références Retirées T0-T2 vs Offre T2 Références Retirées T0-T2 vs Ajoutées T0-T2 MN DSbio 1 8,1 TOUS PRODUITS TOUS PRODUITS PONDERES T1-T2 RENOUVELLEMENT DE L'OFFRE T0-T2 RENOUVELLEMENT DE L'OFFRE Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons aux fruits sucrees SEGMENTS DE MARCHE (tous produits) 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Case en violet : diminution significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Case en orange : augmentation significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Tests statistiques effectués : test de permutations Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées |  | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % › -0,8*** -0,9*** | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % › -9% -10% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % › -0,9*** -1,1*** | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % › -10% -12% | Données 2010 (T0) N Moy ET 183 9,3 2,0 126 9,3 0,4 82 9,7 1,2 183 9,3 2,0 92 9,1 2,2 92 9,1 2,2 68 8,7 2,5 | Données 2010 (T0) N Moy ET 183 9,3 2,0 126 9,3 0,4 82 9,7 1,2 183 9,3 2,0 92 9,1 2,2 92 9,1 2,2 68 8,7 2,5 | Données 2010 (T0) N Moy ET 183 9,3 2,0 126 9,3 0,4 82 9,7 1,2 183 9,3 2,0 92 9,1 2,2 92 9,1 2,2 68 8,7 2,5 | Données 2013 (T1) N Moy ET 366 9,2 1,8 329 9,1 0,3 193 9,5 1,5 366 9,2 1,8 159 8,8 1,8 159 8,8 1,8 142 8,8 2,1 | Données 2013 (T1) N Moy ET 366 9,2 1,8 329 9,1 0,3 193 9,5 1,5 366 9,2 1,8 159 8,8 1,8 159 8,8 1,8 142 8,8 2,1 | Données 2013 (T1) N Moy ET 366 9,2 1,8 329 9,1 0,3 193 9,5 1,5 366 9,2 1,8 159 8,8 1,8 159 8,8 1,8 142 8,8 2,1 | Données 2019 (T2) N Moy ET 588 8,4 2,4 540 8,2 0,3 193 8,9 1,9 368 8,0 2,6 588 8,4 2,4 368 8,0 2,6 82 8,6 1,4 487 8,3 2,5 588 8,4 2,4 487 8,3 2,5 270 8,3 2,8 | Données 2019 (T2) N Moy ET 588 8,4 2,4 540 8,2 0,3 193 8,9 1,9 368 8,0 2,6 588 8,4 2,4 368 8,0 2,6 82 8,6 1,4 487 8,3 2,5 588 8,4 2,4 487 8,3 2,5 270 8,3 2,8 | Données 2019 (T2) N Moy ET 588 8,4 2,4 540 8,2 0,3 193 8,9 1,9 368 8,0 2,6 588 8,4 2,4 368 8,0 2,6 82 8,6 1,4 487 8,3 2,5 588 8,4 2,4 487 8,3 2,5 270 8,3 2,8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2468,7 +2398,6 @@ Au niveau de l’ensemble de l’offre de la famille (Tableau 26 ; Figure 26), u
 -par des reformulations à la baisse (Tableau 26 ; Figure 26). Une diminution significative de la teneur moyenne en sucres est mise en évidence pour les produits appariés entre 2013 et 2019 (-0,6g/100ml soit -7%). L’étude des teneurs référence par référence entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; Figure 25) montre que ces reformulations sont réparties sur l’ensemble des produits. Quelques augmentations, peu nombreuses, sont également mises en évidence. Une diminution de la quantité de sucre mise en œuvre est observée pour le couple n°5 (le sucre passe de la 3ème place à la 4ème place dans la liste des ingrédients). Pour 4 couples (n°97, n°136, n°150 et n°153), la 32 Innovations, extensions de gamme et produits non captés par l’Oqali en 2013. 33 Produits retirés du marché entre 2013 et 2019 ou non captés par l’Oqali en 2019.
 
 <!-- p. 72 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 72 -->
 
 quantité de jus d’orange diminue, passant de 13% à 10%. Pour ces produits, les quantités de sucres utilisées ne sont pas indiquées. Pour les autres reformulations, l’ensemble des informations disponibles sur l’emballage, dont la liste des ingrédients, ainsi que l’échange d’informations avec les professionnels du groupe de travail n’ont pas permis d’expliquer les évolutions.
 
@@ -2515,7 +2444,6 @@ Au niveau des segments de marché (Tableau 26 ; Figure 27), la diminution signif
 Enfin, au niveau de l’ensemble de l’offre de la famille en pondérant par les parts de marché (Tableau 26), une diminution significative de la teneur moyenne en sucres est observée entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -0,9g/100ml soit -10%) ainsi qu’entre les 2 suivis les plus éloignés (T0-T2 : 2013 à 2019 ; -1,1g/100ml soit -12%). A noter que cette famille représente 19% des volumes de vente de 2019 (Tableau 5), ce qui signifie que ces évolutions ne sont probablement pas sans impact pour le consommateur.
 
 <!-- p. 73 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 73 -->
 
 -0,9g
 
@@ -2584,7 +2512,6 @@ Figure 26 : Variabilité des teneurs en sucres (g/100ml) par année et sous-
 groupe au sein de la famille Boissons aux fruits sucrées étudiée.
 
 <!-- p. 74 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 74 -->
 
 ## 5.3.12. Boissons aux légumes
 
@@ -2593,7 +2520,7 @@ Le Tableau 27 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 27 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p074-t180 pages=74 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons aux légumes.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons aux légumes.
 
 | Ensemble de l'offre Ensemble de l'offre avec pondération par les parts de marché1 REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 REFORMULATIONS Produits appariés T0-T2 Offre T0 vs références Ajoutées T0-T2 Références Retirées T0-T2 vs Offre T2 Références Retirées T0-T2 vs Ajoutées T0-T2 MN DSbio SEGMENTS DE MARCHE (tous produits) 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Case en violet : diminution significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Case en orange : augmentation significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Tests statistiques effectués : test de permutations Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées TOUS PRODUITS TOUS PRODUITS PONDERES T1-T2 RENOUVELLEMENT DE L'OFFRE T0-T2 RENOUVELLEMENT DE L'OFFRE Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons aux legumes |  | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % | Données 2010 (T0) N Moy ET 13 11,9 4,8 6 11,8 0,2 1 3,0 13 11,9 4,8 12 12,6 4,1 12 12,6 4,1 1 14,0 | Données 2010 (T0) N Moy ET 13 11,9 4,8 6 11,8 0,2 1 3,0 13 11,9 4,8 12 12,6 4,1 12 12,6 4,1 1 14,0 | Données 2010 (T0) N Moy ET 13 11,9 4,8 6 11,8 0,2 1 3,0 13 11,9 4,8 12 12,6 4,1 12 12,6 4,1 1 14,0 | Données 2013 (T1) N Moy ET 17 6,6 3,2 3 10,0 0,0 6 7,9 3,2 17 6,6 3,2 11 5,9 3,0 11 5,9 3,0 8 6,9 3,4 | Données 2013 (T1) N Moy ET 17 6,6 3,2 3 10,0 0,0 6 7,9 3,2 17 6,6 3,2 11 5,9 3,0 11 5,9 3,0 8 6,9 3,4 | Données 2013 (T1) N Moy ET 17 6,6 3,2 3 10,0 0,0 6 7,9 3,2 17 6,6 3,2 11 5,9 3,0 11 5,9 3,0 8 6,9 3,4 | Données 2019 (T2) N Moy ET 38 9,0 2,3 35 9,8 0,2 6 8,0 3,2 32 9,1 2,1 38 9,0 2,3 32 9,1 2,1 1 2,9 37 9,1 2,1 38 9,0 2,3 37 9,1 2,1 24 8,7 2,4 | Données 2019 (T2) N Moy ET 38 9,0 2,3 35 9,8 0,2 6 8,0 3,2 32 9,1 2,1 38 9,0 2,3 32 9,1 2,1 1 2,9 37 9,1 2,1 38 9,0 2,3 37 9,1 2,1 24 8,7 2,4 | Données 2019 (T2) N Moy ET 38 9,0 2,3 35 9,8 0,2 6 8,0 3,2 32 9,1 2,1 38 9,0 2,3 32 9,1 2,1 1 2,9 37 9,1 2,1 38 9,0 2,3 37 9,1 2,1 24 8,7 2,4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2617,7 +2544,6 @@ Enfin, aucune évolution significative des teneurs moyennes en sucres n’est ob
 [^34]: 34 Innovations, extensions de gamme et produits non captés par l’Oqali en 2013. 35 Produits retirés du marché entre 2013 et 2019 ou non captés par l’Oqali en 2019.
 
 <!-- p. 75 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 75 -->
 
 ** -2,9g
 
@@ -2676,7 +2602,6 @@ Figure 28 : Variabilité des teneurs en sucres (g/100ml) par année et sous-
 groupe au sein de la famille Boissons aux légumes étudiée.
 
 <!-- p. 76 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 76 -->
 
 ## 5.3.13. Boissons végétales sucrées
 
@@ -2685,7 +2610,7 @@ Le Tableau 28 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 28 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p076-t210 pages=76 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons végétales sucrées.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons végétales sucrées.
 
 | Ensemble de l'offre Ensemble de l'offre avec pondération par les parts de marché1 REFORMULATIONS Produits appariés T1-T2 REFORMULATIONS Références Retirées T0-T2 vs Ajoutées T0-T2 -1,2 -20% 5 6,2 2,0 145 5,0 2,5 MN -0,04 -1% -1,3 -21% 7 6,1 1,7 20 4,8 2,3 81 4,8 2,1 MDD -0,7 -11% -1,6 -22% 3 7,1 2,6 14 6,2 2,8 58 5,5 3,0 MDDeg HD -0,2 -6% 2 4,0 0,8 4 3,7 0,8 DSbio 7 4,1 2,0 SEGMENTS DE MARCHE (tous produits) 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Case en violet : diminution significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement inférieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Case en orange : augmentation significative entre les teneurs moyennes des 2 années ; pour les sous-groupes : teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles de l'ensemble des références de l'année A/teneurs moyennes de l'ensemble des références de l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B/teneurs moyennes des références ajoutées entre l'année A et l'année B significativement supérieures à celles des références retirées entre l'année A et l'année B (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) Tests statistiques effectués : test de permutations Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées TOUS PRODUITS TOUS PRODUITS PONDERES T1-T2 RENOUVELLEMENT DE L'OFFRE T0-T2 RENOUVELLEMENT DE L'OFFRE Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons vegetales sucrees |  | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,3 -6% -0,6 -13% +0,01 +0,1% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,3 -6% -0,6 -13% +0,01 +0,1% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -1,4 -22% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -1,4 -22% | Données 2010 (T0) N Moy ET 10 6,4 1,9 9 5,8 0,2 | Données 2010 (T0) N Moy ET 10 6,4 1,9 9 5,8 0,2 | Données 2010 (T0) N Moy ET 10 6,4 1,9 9 5,8 0,2 | Données 2013 (T1) N Moy ET 36 5,3 2,5 33 4,9 0,3 32 5,4 2,5 | Données 2013 (T1) N Moy ET 36 5,3 2,5 33 4,9 0,3 32 5,4 2,5 | Données 2013 (T1) N Moy ET 36 5,3 2,5 33 4,9 0,3 32 5,4 2,5 | Données 2019 (T2) N Moy ET 150 5,0 2,5 133 4,3 0,2 32 5,4 2,4 | Données 2019 (T2) N Moy ET 150 5,0 2,5 133 4,3 0,2 32 5,4 2,4 | Données 2019 (T2) N Moy ET 150 5,0 2,5 133 4,3 0,2 32 5,4 2,4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2697,7 +2622,6 @@ et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons vég
 Au niveau de l’ensemble de l’offre de la famille en pondérant par les parts de marché, une diminution significative de la teneur moyenne en sucres est observée entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019 ; -1,5g/100ml soit -27% ; Tableau 28).
 
 <!-- p. 77 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 77 -->
 
 ## 5.3.14. Boissons énergisantes sucrées et édulcorées
 
@@ -2708,7 +2632,7 @@ Tableau 29 : Récapitulatif des différences de teneurs moyennes en sucres entre
 et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons énergisantes sucrées et
 
 <!-- tableau id=p077-t222 pages=77 -->
-édulcorées.
+- **Titre** : édulcorées.
 
 | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons energisantes sucrees et edulcorees TOUS PRODUITS Ensemble de l'offre | + | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,2 -3% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,2 -3% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,5 +10% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,5 +10% | Données 2010 (T0) N Moy ET 4 5,7 5,6 | Données 2010 (T0) N Moy ET 4 5,7 5,6 | Données 2010 (T0) N Moy ET 4 5,7 5,6 | Données 2013 (T1) N Moy ET 11 6,4 3,5 | Données 2013 (T1) N Moy ET 11 6,4 3,5 | Données 2013 (T1) N Moy ET 11 6,4 3,5 | Données 2019 (T2) N Moy ET 31 6,2 2,3 | Données 2019 (T2) N Moy ET 31 6,2 2,3 | Données 2019 (T2) N Moy ET 31 6,2 2,3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2719,7 +2643,6 @@ et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons éne
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 78 -->
 
 ## 5.3.15. Boissons énergisantes sucrées
 
@@ -2728,7 +2651,7 @@ Le Tableau 30 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 30 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p078-t178 pages=78 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons énergisantes sucrées.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons énergisantes sucrées.
 
 |  |
 | --- |
@@ -2750,7 +2673,6 @@ Au niveau de l’ensemble de l’offre de la famille (Tableau 30 ; Figure 31), u
 -par des reformulations à la baisse (Tableau 30 ; Figure 31). Une diminution significative de la teneur moyenne en sucres est mise en évidence pour les produits appariés entre 2013 et 2019 (-0,9g/100ml soit -8%). L’étude des teneurs référence par référence entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; Figure 30) montre que ces reformulations portent principalement sur les produits dont les teneurs en sucres étaient parmi les plus élevées de 2013. Certaines reformulations portent sur le remplacement du dextrose par du sirop de sucre inverti (couples n°1 et n°2) ou du dextrose et sirop de sucre caramélisé par du sirop de glucose-fructose (couple n°3) tout en conservant l’ingrédient sucre dans les listes d’ingrédients. Toutefois, les listes 36 Innovations, extensions de gamme et produits non captés par l’Oqali en 2013.
 
 <!-- p. 79 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 79 -->
 
 d’ingrédients ne mentionnent pas les quantités associées. Pour les autres reformulations, l’ensemble des informations disponibles sur l’emballage, dont la liste des ingrédients, ainsi que l’échange d’informations avec les professionnels du groupe de travail n’ont pas permis d’expliquer les évolutions.
 
@@ -2795,7 +2717,6 @@ Figure 30 : Evolution, référence par référence, de la teneur en sucres des p
 Enfin, aucune évolution significative des teneurs moyennes en sucres n’est observée au niveau des segments de marché ou pour l’ensemble de l’offre de la famille en pondérant par les parts de marché, que ce soit entre les 2 derniers suivis (T1-T2 : 2013 à 2019) ou entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019) (Tableau 30 ; Figure 32).
 
 <!-- p. 80 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 80 -->
 
 -0,9g
 
@@ -2848,7 +2769,6 @@ Figure 31 : Variabilité des teneurs en sucres (g/100ml) par année et sous-
 groupe au sein de la famille Boissons énergisantes sucrées étudiée.
 
 <!-- p. 81 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 81 -->
 
 ## 5.3.16. Boissons pour le sport édulcorées
 
@@ -2857,7 +2777,7 @@ Le Tableau 31 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 31 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p081-t210 pages=81 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour le sport édulcorées.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour le sport édulcorées.
 
 |  |  | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons pour le sport edulcorees | g/100ml | Différences entre les moyennes T1-T2 (6 ans) % | g/100ml | T0-T2 (9 ans) % | N | Données 2010 (T0) Moy | ET | N | Données 2013 (T1) Moy | ET | N | Données 2019 (T2) Moy | ET |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2874,7 +2794,6 @@ et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 82 -->
 
 ## 5.3.17. Boissons pour le sport sucrées
 
@@ -2883,7 +2802,7 @@ Le Tableau 32 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 32 : Récapitulatif des différences de teneurs moyennes en sucres entre les 2 derniers suivis (2013
 
 <!-- tableau id=p082-t208 pages=82 -->
-et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour le sport sucrées.
+- **Titre** : et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour le sport sucrées.
 
 |  |  | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons pour le sport sucrees | g/100ml | Différences entre les moyennes T1-T2 (6 ans) % | g/100ml | T0-T2 (9 ans) % | N | Données 2010 (T0) Moy | ET | N | Données 2013 (T1) Moy | ET | N | Données 2019 (T2) Moy | ET |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2900,7 +2819,6 @@ et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 83 -->
 
 ## 5.3.18. Synthèse de l’évolution des teneurs en sucres
 
@@ -2927,7 +2845,6 @@ En considérant uniquement les produits appariés entre 2013 (T1) et 2019 (T2), 
 [^37]: 37 10 familles pour lesquelles les éventuelles évolutions significatives résultent le plus souvent d’une modification d’étiquetage de ce nutriment dans le tableau des valeurs nutritionnelles sans que la teneur en soit réellement modifiée (utilisation de traces et/ou de valeurs inférieures, par exemple) : Colas sans sucres ajoutés, Boissons au thé sans sucres ajoutés, Tonics et bitters sans sucres ajoutés, Eaux aromatisées sans sucres ajoutés, Boissons aux fruits sans sucres ajoutés, Boissons végétales sans sucres ajoutés, Boissons énergisantes sans sucres ajoutés, Bières sans sucres ajoutés et sans alcool, Boissons apéritives sans sucres ajoutés, Autres boissons sans sucres ajoutés. 38 4 familles pour lesquelles les éventuelles évolutions significatives observées relèvent plutôt d’un biais de collecte et ne représentent pas ce qu’il s’est réellement passé entre les périodes considérées : Boissons lactées aromatisées, Bières sucrées sans alcool, Boissons apéritives sucrées ainsi que la famille Autres boissons sucrées.
 
 <!-- p. 84 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 84 -->
 
 ### En pondérant par les parts de marché et en comparant l’ensemble de l’offre 2013 à l’ensemble de l’offre 2019 (T1-T2), 7 familles sur les 17 d’intérêt présentent une évolution significative de leur teneur moyenne en sucres :
 
@@ -2948,12 +2865,11 @@ Le Tableau 33 reprend les évolutions des teneurs moyennes en sucres (en g/100ml
 39 Pour rappel, les produits des distributeurs spécialisés biologiques n’ont pas ou très peu été récoltés en 2010 et 2013. Ainsi les évolutions liées à ce segment de marché sont plutôt liées à un biais de collecte et ne sont donc pas commentées.
 
 <!-- p. 85 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 85 -->
 
 Tableau 33 : Récapitulatif des taux d’évolution des teneurs moyennes par famille en sucres entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019), avec et sans pondération par les parts de
 
 <!-- tableau id=p085-t108 pages=85-86 -->
-marché.
+- **Titre** : marché.
 
 | Evolutions des teneurs moyennes en Sucres (g/100ml) par famille | + | Différences moyennes T1-T2 (6 ans) › g/100ml | Différences moyennes T1-T2 (6 ans) › % | Différences moyennes T0-T2 (9 ans) › g/100ml | Différences moyennes T0-T2 (9 ans) › % | Données 2010 (T0) › N | Données 2010 (T0) › Moy | Données 2010 (T0) › ET | Données 2013 (T1) › N | Données 2013 (T1) › Moy | Données 2013 (T1) › ET | Données 2019 (T2) › N | Données 2019 (T2) › Moy | Données 2019 (T2) › ET |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3054,10 +2970,8 @@ marché.
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 86 -->
 
 <!-- p. 87 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 87 -->
 
 # 5.4. Evolution des teneurs en matières grasses
 
@@ -3093,7 +3007,6 @@ Tableau 34 : Récapitulatif des différences de teneurs moyennes en matières gr
 [^40]: 40 Colas sans sucres ajoutés, Colas sucrés et édulcorés, Colas sucrés, Boissons au thé sans sucres ajoutés, Boissons au thé sucrées et édulcorées, Boissons au thé sucrées, Tonics et bitters sans sucres ajoutés, Tonics et bitters sucrés et édulcorés, Tonics et bitters sucrés, Eaux aromatisées sans sucres ajoutés, Eaux aromatisées sucrées et édulcorées, Eaux aromatisées sucrées, Boissons aux fruits à teneur en fruits ≥ 50%, Boissons aux fruits sans sucres ajoutés, Boissons aux fruits sucrées et édulcorées, Boissons aux fruits sucrées, Boissons aux légumes, Boissons énergisantes sans sucres ajoutés, Boissons énergisantes sucrées et édulcorées, Boissons énergisantes sucrées, Boissons pour le sport édulcorées, Boissons pour le sport sucrées, Bières sans sucres ajoutés et sans alcool, Bières sucrées sans alcool, Boissons apéritives sans sucres ajoutés, Boissons apéritives sucrées, Autres boissons sans sucres ajoutés, Autres boissons sucrées.
 
 <!-- p. 88 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 88 -->
 
 ## 5.4.2. Boissons végétales sans sucres ajoutés
 
@@ -3102,7 +3015,7 @@ Le Tableau 35 récapitule l’ensemble des évolutions des teneurs moyennes en m
 Tableau 35 : Récapitulatif des différences de teneurs moyennes en matières grasses entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons végétales sans
 
 <!-- tableau id=p088-t190 pages=88 -->
-sucres ajoutés.
+- **Titre** : sucres ajoutés.
 
 | Evolutions des teneurs moyennes en Matieres grasses (g/100ml) de la famille Boissons vegetales sans sucres ajoutes TOUS PRODUITS Ensemble de l'offre TOUS PRODUITS PONDERES Ensemble de l p'o af rfr tse da ev e mc p ro cn hd éé 1ration par les a REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 T1-T2 REN DO EU V L'E OL FL FE RM EENT Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 | Evolutions des teneurs moyennes en Matieres grasses (g/100ml) de la famille Boissons vegetales sans sucres ajoutes TOUS PRODUITS Ensemble de l'offre TOUS PRODUITS PONDERES Ensemble de l p'o af rfr tse da ev e mc p ro cn hd éé 1ration par les a REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 T1-T2 REN DO EU V L'E OL FL FE RM EENT Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 | Evolutions des teneurs moyennes en Matieres grasses (g/100ml) de la famille Boissons vegetales sans sucres ajoutes TOUS PRODUITS Ensemble de l'offre TOUS PRODUITS PONDERES Ensemble de l p'o af rfr tse da ev e mc p ro cn hd éé 1ration par les a REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 T1-T2 REN DO EU V L'E OL FL FE RM EENT Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,2 -10% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,2 -10% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,3 -14% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,3 -14% | Données 2010 (T0) N Moy ET 9 1,9 0,6 7 2,4 0,1 | Données 2010 (T0) N Moy ET 9 1,9 0,6 7 2,4 0,1 | Données 2010 (T0) N Moy ET 9 1,9 0,6 7 2,4 0,1 | Données 2013 (T1) N Moy ET 23 1,8 0,6 23 2,0 0,1 19 1,7 0,6 23 1,8 0,6 3 1,9 0,4 | Données 2013 (T1) N Moy ET 23 1,8 0,6 23 2,0 0,1 19 1,7 0,6 23 1,8 0,6 3 1,9 0,4 | Données 2013 (T1) N Moy ET 23 1,8 0,6 23 2,0 0,1 19 1,7 0,6 23 1,8 0,6 3 1,9 0,4 | Données 2019 (T2) N Moy ET 167 1,6 0,7 155 1,6 0,1 19 1,6 0,6 148 1,6 0,7 167 1,6 0,7 | Données 2019 (T2) N Moy ET 167 1,6 0,7 155 1,6 0,1 19 1,6 0,6 148 1,6 0,7 167 1,6 0,7 | Données 2019 (T2) N Moy ET 167 1,6 0,7 155 1,6 0,1 19 1,6 0,6 148 1,6 0,7 167 1,6 0,7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3120,7 +3033,6 @@ sucres ajoutés.
 Au niveau de l’ensemble de l’offre et des segments de marché, aucune évolution significative n’est mise en évidence (Tableau 35 ; Figure 34 ; Figure 35). Cependant, une diminution significative de la teneur moyenne en matières grasses est observée pour les produits appariés (-0,1g/100ml soit -6%), indiquant que des reformulations à la baisse ont eu lieu entre 2013 et 2019 (Tableau 35 ; Figure 34). L’étude des teneurs référence par référence entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; Figure 33) montre que ces reformulations sont réparties sur l’ensemble des produits. Une seule augmentation est observée. L’ensemble des informations disponibles sur l’emballage, dont la liste des ingrédients, ainsi que l’échange d’informations avec les professionnels du groupe de travail n’ont pas permis d’expliquer les évolutions.
 
 <!-- p. 89 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 89 -->
 
 Evolution de la teneur en Matières grasses dans la famille Boissons vegetales sans sucres ajoutes
 
@@ -3165,7 +3077,6 @@ Figure 33 : Evolution, référence par référence, de la teneur en matières gr
 Enfin, au niveau de l’ensemble de l’offre en pondérant par les parts de marché, une diminution significative de la teneur moyenne en matières grasses est observée entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -0,5g/100ml soit -23%) ainsi qu’entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019 ; -0,8g/100ml soit -35% ; Tableau 35).
 
 <!-- p. 90 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 90 -->
 
 -0,1g
 
@@ -3204,7 +3115,6 @@ Enfin, au niveau de l’ensemble de l’offre en pondérant par les parts de mar
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 91 -->
 
 ## 5.4.3. Boissons végétales sucrées
 
@@ -3226,7 +3136,6 @@ Tableau 36 : Récapitulatif des différences de teneurs moyennes en matières gr
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 92 -->
 
 ## 5.4.4. Synthèse de l’évolution des teneurs en matières grasses
 
@@ -3245,12 +3154,11 @@ Le Tableau 37 reprend les évolutions des teneurs moyennes en matières grasses 
 [^41]: 41 Colas sans sucres ajoutés, Colas sucrés et édulcorés, Colas sucrés, Boissons au thé sans sucres ajoutés, Boissons au thé sucrées et édulcorées, Boissons au thé sucrées, Tonics et bitters sans sucres ajoutés, Tonics et bitters sucrés et édulcorés, Tonics et bitters sucrés, Eaux aromatisées sans sucres ajoutés, Eaux aromatisées sucrées et édulcorées, Eaux aromatisées sucrées, Boissons aux fruits à teneur en fruits ≥ 50%, Boissons aux fruits sans sucres ajoutés, Boissons aux fruits sucrées et édulcorées, Boissons aux fruits sucrées, Boissons aux légumes, Boissons énergisantes sans sucres ajoutés, Boissons énergisantes sucrées et édulcorées, Boissons énergisantes sucrées, Boissons pour le sport édulcorées, Boissons pour le sport sucrées, Bières sans sucres ajoutés et sans alcool, Bières sucrées sans alcool, Boissons apéritives sans sucres ajoutés, Boissons apéritives sucrées, Autres boissons sans sucres ajoutés, Autres boissons sucrées.
 
 <!-- p. 93 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 93 -->
 
 Tableau 37 : Récapitulatif des taux d’évolution des teneurs moyennes par famille en matières grasses entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019), avec et sans pondération par les
 
 <!-- tableau id=p093-t108 pages=93-94 -->
-parts de marché.
+- **Titre** : parts de marché.
 
 | Evolutions des teneurs moyennes en Matieres grasses (g/100ml) par famille | + | Différences moyennes T1-T2 (6 ans) › g/100ml | Différences moyennes T1-T2 (6 ans) › % | Différences moyennes T0-T2 (9 ans) › g/100ml | Différences moyennes T0-T2 (9 ans) › % | Données 2010 (T0) › N | Données 2010 (T0) › Moy | Données 2010 (T0) › ET | Données 2013 (T1) › N | Données 2013 (T1) › Moy | Données 2013 (T1) › ET | Données 2019 (T2) › N | Données 2019 (T2) › Moy | Données 2019 (T2) › ET |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3351,10 +3259,8 @@ parts de marché.
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 94 -->
 
 <!-- p. 95 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 95 -->
 
 # 5.5. Evolution des teneurs en acides gras saturés
 
@@ -3363,7 +3269,6 @@ Pour l’étude des teneurs en acides gras saturés, seules les 3 familles à ba
 [^42]: 42 Colas sans sucres ajoutés, Colas sucrés et édulcorés, Colas sucrés, Boissons au thé sans sucres ajoutés, Boissons au thé sucrées et édulcorées, Boissons au thé sucrées, Tonics et bitters sans sucres ajoutés, Tonics et bitters sucrés et édulcorés, Tonics et bitters sucrés, Eaux aromatisées sans sucres ajoutés, Eaux aromatisées sucrées et édulcorées, Eaux aromatisées sucrées, Boissons aux fruits à teneur en fruits ≥ 50%, Boissons aux fruits sans sucres ajoutés, Boissons aux fruits sucrées et édulcorées, Boissons aux fruits sucrées, Boissons aux légumes, Boissons énergisantes sans sucres ajoutés, Boissons énergisantes sucrées et édulcorées, Boissons énergisantes sucrées, Boissons pour le sport édulcorées, Boissons pour le sport sucrées, Bières sans sucres ajoutés et sans alcool, Bières sucrées sans alcool, Boissons apéritives sans sucres ajoutés, Boissons apéritives sucrées, Autres boissons sans sucres ajoutés, Autres boissons sucrées.
 
 <!-- p. 96 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 96 -->
 
 ## 5.5.1. Boissons lactées aromatisées
 
@@ -3387,7 +3292,6 @@ Aucune évolution significative des teneurs moyennes en acides gras saturés n�
 Aucune évolution significative des teneurs en acides gras saturés n’est observée au niveau des segments de marché pour les données non pondérées entre les 2 derniers suivis (T1-T2 : 2013 à 2019). A noter qu’une diminution significative de la teneur moyenne en acides gras saturés pour les marques de distributeurs est mise en évidence entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019) (-0,4g/100ml soit -39% ; Tableau 38).
 
 <!-- p. 97 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 97 -->
 
 ## 5.5.2. Boissons végétales sans sucres ajoutés
 
@@ -3398,7 +3302,7 @@ Tableau 39 : Récapitulatif des différences de teneurs moyennes en acides gras 
 suivis (2013 et 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons végétales sans
 
 <!-- tableau id=p097-t220 pages=97 -->
-sucres ajoutés.
+- **Titre** : sucres ajoutés.
 
 |  |
 | --- |
@@ -3414,7 +3318,6 @@ sucres ajoutés.
 Au niveau de l’ensemble de l’offre de la famille en pondérant par les parts de marché, une diminution significative de la teneur moyenne en acides gras saturés est observée entre les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019 ; -0,1g/100ml soit -31% ; Tableau 39).
 
 <!-- p. 98 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 98 -->
 
 ## 5.5.3. Boissons végétales sucrées
 
@@ -3430,7 +3333,6 @@ Tableau 40 : Récapitulatif des différences de teneurs moyennes en acides gras 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 99 -->
 
 ## 5.5.4. Synthèse de l’évolution des teneurs en acides gras saturés
 
@@ -3443,12 +3345,11 @@ Le Tableau 41 reprend les évolutions des teneurs moyennes en acides gras satur�
 [^43]: 43 Colas sans sucres ajoutés, Colas sucrés et édulcorés, Colas sucrés, Boissons au thé sans sucres ajoutés, Boissons au thé sucrées et édulcorées, Boissons au thé sucrées, Tonics et bitters sans sucres ajoutés, Tonics et bitters sucrés et édulcorés, Tonics et bitters sucrés, Eaux aromatisées sans sucres ajoutés, Eaux aromatisées sucrées et édulcorées, Eaux aromatisées sucrées, Boissons aux fruits à teneur en fruits ≥ 50%, Boissons aux fruits sans sucres ajoutés, Boissons aux fruits sucrées et édulcorées, Boissons aux fruits sucrées, Boissons aux légumes, Boissons énergisantes sans sucres ajoutés, Boissons énergisantes sucrées et édulcorées, Boissons énergisantes sucrées, Boissons pour le sport édulcorées, Boissons pour le sport sucrées, Bières sans sucres ajoutés et sans alcool, Bières sucrées sans alcool, Boissons apéritives sans sucres ajoutés, Boissons apéritives sucrées, Autres boissons sans sucres ajoutés, Autres boissons sucrées.
 
 <!-- p. 100 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 100 -->
 
 Tableau 41 : Récapitulatif des taux d’évolution des teneurs moyennes par famille en acides gras saturés entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019), avec et sans pondération par
 
 <!-- tableau id=p100-t108 pages=100-101 -->
-les parts de marché.
+- **Titre** : les parts de marché.
 
 | Evolutions des teneurs moyennes en Acides gras satures (g/100ml) par famille | + | Différences moyennes T1-T2 (6 ans) › g/100ml | Différences moyennes T1-T2 (6 ans) › % | Différences moyennes T0-T2 (9 ans) › g/100ml | Différences moyennes T0-T2 (9 ans) › % | Données 2010 (T0) › N | Données 2010 (T0) › Moy | Données 2010 (T0) › ET | Données 2013 (T1) › N | Données 2013 (T1) › Moy | Données 2013 (T1) › ET | Données 2019 (T2) › N | Données 2019 (T2) › Moy | Données 2019 (T2) › ET |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3549,10 +3450,8 @@ les parts de marché.
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 101 -->
 
 <!-- p. 102 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 102 -->
 
 # 5.6. Evolution des teneurs en sel
 
@@ -3565,7 +3464,7 @@ Le Tableau 42 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 42 : Récapitulatif des différences de teneurs moyennes en sel entre les 2 derniers suivis (2013 et
 
 <!-- tableau id=p102-t325 pages=102 -->
-2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons aux légumes.
+- **Titre** : 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons aux légumes.
 
 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons aux legumes | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons aux legumes | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons aux legumes | Différences entre les moyennes › T1-T2 (6 ans) › g/100ml | Différences entre les moyennes › T1-T2 (6 ans) › % | Différences entre les moyennes › T0-T2 (9 ans) › g/100ml | Différences entre les moyennes › T0-T2 (9 ans) › % | Données 2010 (T0) › N | Données 2010 (T0) › Moy | Données 2010 (T0) › ET | Données 2013 (T1) › N | Données 2013 (T1) › Moy | Données 2013 (T1) › ET | Données 2019 (T2) › N | Données 2019 (T2) › Moy | Données 2019 (T2) › ET |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3587,7 +3486,6 @@ Tableau 42 : Récapitulatif des différences de teneurs moyennes en sel entre le
 [^44]: 44 Colas sans sucres ajoutés, Colas sucrés et édulcorés, Colas sucrés, Boissons au thé sans sucres ajoutés, Boissons au thé sucrées et édulcorées, Boissons au thé sucrées, Tonics et bitters sans sucres ajoutés, Tonics et bitters sucrés et édulcorés, Tonics et bitters sucrés, Eaux aromatisées sans sucres ajoutés, Eaux aromatisées sucrées et édulcorées, Eaux aromatisées sucrées, Boissons aux fruits à teneur en fruits ≥ 50%, Boissons aux fruits sans sucres ajoutés, Boissons aux fruits sucrées et édulcorées, Boissons aux fruits sucrées, Boissons lactées aromatisées, Boissons énergisantes sans sucres ajoutés, Boissons énergisantes sucrées et édulcorées, Boissons énergisantes sucrées, Bières sans sucres ajoutés et sans alcool, Bières sucrées sans alcool, Boissons apéritives sans sucres ajoutés, Boissons apéritives sucrées, Autres boissons sans sucres ajoutés, Autres boissons sucrées.
 
 <!-- p. 103 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 103 -->
 
 Au niveau de l’ensemble de l’offre de la famille (Tableau 42 ; Figure 36), une diminution significative de la teneur moyenne en sel est observée entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -0,34g/100ml soit -84%).
 
@@ -3600,7 +3498,6 @@ Enfin, au niveau de l’ensemble de l’offre de la famille en pondérant par le
 [^45]: 45 Innovations, extensions de gamme et produits non captés par l’Oqali en 2013. 46 Produits retirés du marché entre 2013 et 2019 ou non captés par l’Oqali en 2019.
 
 <!-- p. 104 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 104 -->
 
 -0,34g
 
@@ -3653,7 +3550,6 @@ Figure 36 : Variabilité des teneurs en sel (g/100ml) par année et sous-groupe 
 sein de la famille Boissons aux légumes étudiée.
 
 <!-- p. 105 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 105 -->
 
 ## 5.6.2. Boissons végétales sans sucres ajoutés
 
@@ -3662,7 +3558,7 @@ Le Tableau 43 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 43 : Récapitulatif des différences de teneurs moyennes en sel entre les 2 derniers suivis (2013 et
 
 <!-- tableau id=p105-t220 pages=105 -->
-2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons végétales sans sucres ajoutés.
+- **Titre** : 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons végétales sans sucres ajoutés.
 
 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons vegetales sans sucres ajoutes TOUS PRODUITS Ensemble de l'offre | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons vegetales sans sucres ajoutes TOUS PRODUITS Ensemble de l'offre | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons vegetales sans sucres ajoutes TOUS PRODUITS Ensemble de l'offre | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % +0,01 +7% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % +0,01 +7% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,004 -4% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,004 -4% | Données 2010 (T0) N Moy ET 9 0,09 0,03 | Données 2010 (T0) N Moy ET 9 0,09 0,03 | Données 2010 (T0) N Moy ET 9 0,09 0,03 | Données 2013 (T1) N Moy ET 23 0,08 0,03 | Données 2013 (T1) N Moy ET 23 0,08 0,03 | Données 2013 (T1) N Moy ET 23 0,08 0,03 | Données 2019 (T2) N Moy ET 167 0,08 0,04 | Données 2019 (T2) N Moy ET 167 0,08 0,04 | Données 2019 (T2) N Moy ET 167 0,08 0,04 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3676,7 +3572,6 @@ Tableau 43 : Récapitulatif des différences de teneurs moyennes en sel entre le
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 106 -->
 
 ## 5.6.3. Boissons végétales sucrées
 
@@ -3685,7 +3580,7 @@ Le Tableau 44 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 44 : Récapitulatif des différences de teneurs moyennes en sel entre les 2 derniers suivis (2013 et
 
 <!-- tableau id=p106-t178 pages=106 -->
-2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons végétales sucrées.
+- **Titre** : 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons végétales sucrées.
 
 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons vegetales sucrees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 T1-T2 RENOUVELLEMENT DE L'OFFRE Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons vegetales sucrees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 T1-T2 RENOUVELLEMENT DE L'OFFRE Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons vegetales sucrees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 T1-T2 RENOUVELLEMENT DE L'OFFRE Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % › -0,04*** -0,04*** -0,05*** -0,04** -0,08* -0,08* | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % › -33% -31% -38% -31% -49% -47% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,03 -26% -0,02 -20% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,03 -26% -0,02 -20% | Données 2010 (T0) N Moy ET 10 0,12 0,04 9 0,11 0,004 | Données 2010 (T0) N Moy ET 10 0,12 0,04 9 0,11 0,004 | Données 2010 (T0) N Moy ET 10 0,12 0,04 9 0,11 0,004 | Données 2013 (T1) N Moy ET 36 0,13 0,06 33 0,13 0,01 32 0,12 0,06 36 0,13 0,06 4 0,17 0,10 4 0,17 0,10 | Données 2013 (T1) N Moy ET 36 0,13 0,06 33 0,13 0,01 32 0,12 0,06 36 0,13 0,06 4 0,17 0,10 4 0,17 0,10 | Données 2013 (T1) N Moy ET 36 0,13 0,06 33 0,13 0,01 32 0,12 0,06 36 0,13 0,06 4 0,17 0,10 4 0,17 0,10 | Données 2019 (T2) N Moy ET 150 0,09 0,05 133 0,09 0,01 32 0,08 0,04 116 0,09 0,05 150 0,09 0,05 116 0,09 0,05 | Données 2019 (T2) N Moy ET 150 0,09 0,05 133 0,09 0,01 32 0,08 0,04 116 0,09 0,05 150 0,09 0,05 116 0,09 0,05 | Données 2019 (T2) N Moy ET 150 0,09 0,05 133 0,09 0,01 32 0,08 0,04 116 0,09 0,05 150 0,09 0,05 116 0,09 0,05 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3709,7 +3604,6 @@ Au niveau de l’ensemble de l’offre de la famille (Tableau 44 ; Figure 39), u
 [^47]: 47 Innovations, extensions de gamme et produits non captés par l’Oqali en 2013. 48 Produits retirés du marché entre 2013 et 2019 ou non captés par l’Oqali en 2019.
 
 <!-- p. 107 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 107 -->
 
 Evolution de la teneur en Sel dans la famille Boissons vegetales sucrees
 
@@ -3750,7 +3644,6 @@ Au niveau des segments de marché (Tableau 44 ; Figure 40), la diminution signif
 Enfin, au niveau de l’ensemble de l’offre de la famille en pondérant par les parts de marché (Tableau 44), une diminution significative de la teneur moyenne en sel est observée entre les 2 derniers suivis (T1-T2 : 2013 à 2019 ; -0,04g/100g soit -31%).
 
 <!-- p. 108 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 108 -->
 
 *** -0,04g
 
@@ -3815,7 +3708,6 @@ Figure 39 : Variabilité des teneurs en sel (g/100ml) par année et sous-groupe 
 sein de la famille Boissons végétales sucrées étudiée.
 
 <!-- p. 109 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 109 -->
 
 ## 5.6.4. Boissons pour le sport édulcorées
 
@@ -3824,7 +3716,7 @@ Le Tableau 45 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 45 : Récapitulatif des différences de teneurs moyennes en sel entre les 2 derniers suivis (2013 et
 
 <!-- tableau id=p109-t210 pages=109 -->
-2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour le sport édulcorées.
+- **Titre** : 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour le sport édulcorées.
 
 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons pour le sport edulcorees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons pour le sport edulcorees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons pour le sport edulcorees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,04 -28% -0,003 -2% | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % -0,04 -28% -0,003 -2% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,01 -6% +0,001 +1% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % -0,01 -6% +0,001 +1% | Données 2010 (T0) N Moy ET 6 0,10 0,04 5 0,13 0,002 | Données 2010 (T0) N Moy ET 6 0,10 0,04 5 0,13 0,002 | Données 2010 (T0) N Moy ET 6 0,10 0,04 5 0,13 0,002 | Données 2013 (T1) N Moy ET 8 0,14 0,08 7 0,13 0,001 | Données 2013 (T1) N Moy ET 8 0,14 0,08 7 0,13 0,001 | Données 2013 (T1) N Moy ET 8 0,14 0,08 7 0,13 0,001 | Données 2019 (T2) N Moy ET 14 0,10 0,05 7 0,13 0,002 | Données 2019 (T2) N Moy ET 14 0,10 0,05 7 0,13 0,002 | Données 2019 (T2) N Moy ET 14 0,10 0,05 7 0,13 0,002 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3839,7 +3731,6 @@ Tableau 45 : Récapitulatif des différences de teneurs moyennes en sel entre le
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 110 -->
 
 ## 5.6.5. Boissons pour le sport sucrées
 
@@ -3848,7 +3739,7 @@ Le Tableau 46 récapitule l’ensemble des évolutions des teneurs moyennes en s
 Tableau 46 : Récapitulatif des différences de teneurs moyennes en sel entre les 2 derniers suivis (2013 et
 
 <!-- tableau id=p110-t208 pages=110 -->
-2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour le sport sucrées.
+- **Titre** : 2019) et sur le long terme (2010 et 2019) au sein de la famille Boissons pour le sport sucrées.
 
 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons pour le sport sucrees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 › T1-T2 | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons pour le sport sucrees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 › REFORMULATIONS RENOUVELLEMENT DE L'OFFRE | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons pour le sport sucrees TOUS PRODUITS Ensemble de l'offre Ensemble de l'offre avec pondération par les TOUS PRODUITS PONDERES parts de marché1 › Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 › Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % +0,03 +39% +0,02 +18% › \+0,04 +0,01 › \+0,04 +0,03 | Différences entre les moyennes › T1-T2 (6 ans) g/100ml % +0,03 +39% +0,02 +18% › \+33% +19% › \+71% +46% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,03 +46% +0,09 +229% | Différences entre les moyennes › T0-T2 (9 ans) g/100ml % +0,03 +46% +0,09 +229% | Données 2010 (T0) N Moy ET 8 0,07 0,08 1 0,04 | Données 2010 (T0) N Moy ET 8 0,07 0,08 1 0,04 | Données 2010 (T0) N Moy ET 8 0,07 0,08 1 0,04 | Données 2013 (T1) N Moy ET 11 0,07 0,07 7 0,11 0,002 › 3 11 › 8 8 | Données 2013 (T1) N Moy ET 11 0,07 0,07 7 0,11 0,002 › 0,11 0,07 › 0,06 0,06 | Données 2013 (T1) N Moy ET 11 0,07 0,07 7 0,11 0,002 › 0,07 0,07 | Données 2019 (T2) N Moy ET 12 0,10 0,07 9 0,13 0,002 › 3 9 › 12 9 | Données 2019 (T2) N Moy ET 12 0,10 0,07 9 0,13 0,002 › 0,15 0,09 › 0,10 0,09 | Données 2019 (T2) N Moy ET 12 0,10 0,07 9 0,13 0,002 › 0,06 0,07 › 0,07 0,07 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3862,7 +3753,6 @@ Tableau 46 : Récapitulatif des différences de teneurs moyennes en sel entre le
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 111 -->
 
 ## 5.6.6. Synthèse de l’évolution des teneurs en sel
 
@@ -3883,7 +3773,6 @@ Le Tableau 47 reprend les évolutions des teneurs moyennes en sel (en g/100g et 
 [^49]: 49 Colas sans sucres ajoutés, Colas sucrés et édulcorés, Colas sucrés, Boissons au thé sans sucres ajoutés, Boissons au thé sucrées et édulcorées, Boissons au thé sucrées, Tonics et bitters sans sucres ajoutés, Tonics et bitters sucrés et édulcorés, Tonics et bitters sucrés, Eaux aromatisées sans sucres ajoutés, Eaux aromatisées sucrées et édulcorées, Eaux aromatisées sucrées, Boissons aux fruits à teneur en fruits ≥ 50%, Boissons aux fruits sans sucres ajoutés, Boissons aux fruits sucrées et édulcorées, Boissons aux fruits sucrées, Boissons lactées aromatisées, Boissons énergisantes sans sucres ajoutés, Boissons énergisantes sucrées et édulcorées, Boissons énergisantes sucrées, Bières sans sucres ajoutés et sans alcool, Bières sucrées sans alcool, Boissons apéritives sans sucres ajoutés, Boissons apéritives sucrées, Autres boissons sans sucres ajoutés, Autres boissons sucrées.
 
 <!-- p. 112 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 112 -->
 
 Tableau 47 : Récapitulatif des taux d’évolution des teneurs moyennes par famille en sel entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019), avec et sans pondération par les parts de marché.
 
@@ -3987,10 +3876,8 @@ Tableau 47 : Récapitulatif des taux d’évolution des teneurs moyennes par fam
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 113 -->
 
 <!-- p. 114 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 114 -->
 
 # 5.7. Synthèse de l’évolution des valeurs nutritionnelles étiquetées
 
@@ -4015,7 +3902,6 @@ s’expliquer par un renouvellement de l’offre (les produits à base de légum
 -Pour le sel : 2 familles sur les 5 d’intérêt présentent une diminution significative de leur teneur moyenne (Boissons aux légumes : -0,34g/100ml soit -84% ; Boissons végétales sucrées : -0,04g/100ml soit -33%), pouvant s’expliquer, par un renouvellement de l’offre (retrait des produits parmi les plus salés et mise sur le marché des produits moins salés) pour la famille Boissons aux légumes et par un renouvellement de l’offre et des reformulations à la baisse pour Boissons végétales sucrées.
 
 <!-- p. 115 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 115 -->
 
 En pondérant par les parts de marché, des évolutions significatives un peu plus nombreuses sont mises en évidence pour les 4 nutriments suivis et entre les 2 derniers suivis (T1-T2 : 2013 à 2019) :
 
@@ -4044,7 +3930,6 @@ Sur les 2 suivis les plus éloignés (T0-T2 : 2010 à 2019), en considérant uni
 -Pour les matières grasses et les acides gras saturés : aucune famille sur les 3 d’intérêt ne présente d’évolution significative de sa teneur moyenne ;
 
 <!-- p. 116 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 116 -->
 
 -Pour le sel : aucune famille sur les 5 d’intérêt ne présente d’évolution significative de sa teneur moyenne.
 
@@ -4053,12 +3938,11 @@ En pondérant par les parts de marché et pour les 2 suivis les plus éloignés 
 -Pour les sucres : 7 familles sur les 17 d’intérêt présentent une diminution significative de leur teneur moyenne (Colas sucrés et édulcorés : -4,3g/100ml soit -45% ; Boissons au thé sucrées : -0,9g/100ml soit -13% ; Tonics et bitters sucrés : -0,8g/100ml soit -9% ; Eaux aromatisées sucrées et édulcorées : -1,8g/100ml soit -26% ; Eaux aromatisées sucrées : -1,4g/100ml soit -18% ; Boissons aux fruits sucrées : -1,1g/100ml soit -12% ; Boissons végétales sucrées : -1,5g/100ml soit -27%). A noter que ces familles représentent 35% des volumes de vente de 2019, en particulier les familles Boissons aux fruits sucrées (19% des volumes de vente) ainsi que Boissons au thé sucrées (5% des volumes de vente). Cela signifie que même si les évolutions sont peu nombreuses sur les sucres, elles ne sont probablement pas, pour autant, sans impact sur le consommateur ; - Pour les matières grasses : 1 famille sur les 3 d’intérêt présente une diminution significative de sa teneur moyenne (Boissons végétales sans sucres ajoutés : -0,8g/100ml soit -35%) ; - Pour les acides gras saturés : 1 famille sur les 3 d’intérêt présente une diminution significative de sa teneur moyenne (Boissons végétales sans sucres ajoutés : -0,1g/100ml soit -31%) ; - Pour le sel : aucune famille sur les 5 d’intérêt ne présente d’évolution significative de sa teneur moyenne.
 
 <!-- p. 117 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 117 -->
 
 Tableau 48 : Récapitulatif des taux d’évolution des teneurs moyennes par famille entre les 2 derniers suivis (2013 et 2019) et sur le long terme (2010 et 2019), avec et
 
 <!-- tableau id=p117-t096 pages=117-118 -->
-sans pondération par les parts de marché.
+- **Titre** : sans pondération par les parts de marché.
 
 | Evolutions des teneurs moyennes par famille entre 2010 (T0), 2013 (T1) et 2019 (T2) Ensemble des références | + | Sucres (g/100ml) › 2019 (T2) Moyenne | Sucres (g/100ml) › T1-T2 (6 ans) | Sucres (g/100ml) › T0-T2 (9 ans) | Matières grasses (g/100ml) › 2019 (T2) Moyenne | Matières grasses (g/100ml) › T1-T2 (6 ans) | Matières grasses (g/100ml) › T0-T2 (9 ans) | Acides gras saturés (g/100ml) › 2019 (T2) Moyenne | Acides gras saturés (g/100ml) › T1-T2 (6 ans) | Acides gras saturés (g/100ml) › T0-T2 (9 ans) | Sel (g/100ml) › 2019 (T2) Moyenne | Sel (g/100ml) › T1-T2 (6 ans) | Sel (g/100ml) › T0-T2 (9 ans) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4131,10 +4015,8 @@ sans pondération par les parts de marché.
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 118 -->
 
 <!-- p. 119 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 119 -->
 
 # 6. CONTRIBUTIONS DE L’OFFRE ET DE LA DEMANDE A L’EVOLUTION DE LA QUALITE NUTRITIONNELLE
 
@@ -4155,7 +4037,6 @@ Pour quantifier chacun de ces effets, les produits sont affectés à 3 sous-grou
 [^50]: 50 Kantar – Panel Worldpanel : données d’achats des ménages représentatives de la population française. 51 Contributions de l’offre et de la demande à l’évolution de la qualité nutritionnelle de l’alimentation – Oqali –Edition 2019 – Autres études - OQALI
 
 <!-- p. 120 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 120 -->
 
 -les produits appariés (groupe C) : ces produits sont présents dans la base de données de l’Oqali à la fois en 2013 et 2019. Ils peuvent présenter ou non des évolutions d’emballage ou de composition nutritionnelle entre 2013 et 2019 ; - les produits nouveaux ou non captés en 2013 (groupe N) : ces produits ont été collectés en 2019 mais n’ont pas pu être reliés à un produit collecté en 2013. Il s’agit d’innovations, d’extensions de gamme, ou bien de produits déjà existants mais qui n’avaient pas été captés par l’Oqali en 2013. Pour simplifier la lecture, « produits nouveaux » désignera ce groupe de produits. L’échantillon pris en compte dans cette partie est appelé dans la suite du rapport « échantillon étudié »52.
 
@@ -4170,7 +4051,6 @@ Figure 42 : Illustration de la méthode 1 de transformation des données.
 [^52]: 52 Il est composé des produits du groupe N et X ayant une part de marché ainsi que des produits du groupe C possédant au moins une part de marché par couple de produits appariés. Au sein d’un couple de produits appariés si l’un des deux produits n’est pas associé à une part de marché, celle-ci est considérée comme nulle. 53 Kantar – Panel Worldpanel : données d’achats des ménages représentatives de la population française.
 
 <!-- p. 121 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 121 -->
 
 Figure 43 : Illustration de la méthode 2 de transformation des données.
 
@@ -4183,7 +4063,7 @@ D’après la méthode 1 utilisée, les produits retirés représentent 22% des 
 Tableau 49 : Evolution des moyennes pondérées entre 2013 et 2019 et contributions des reformulations,
 
 <!-- tableau id=p121-t561 pages=121 -->
-renouvellement de l’offre et substitutions réalisées par les consommateurs selon la méthode 1.
+- **Titre** : renouvellement de l’offre et substitutions réalisées par les consommateurs selon la méthode 1.
 
 | Boissons rafraichissantes sans alcool | Moyenne pondérée (g/100ml) › 2013 | Moyenne pondérée (g/100ml) › 2019 | Evolution des moyennes pondérées | Décomposition de l'évolution des moyennes pondérées › Reformulations | Décomposition de l'évolution des moyennes pondérées › Renouvellement de l'offre | Décomposition de l'évolution des moyennes pondérées › Substitutions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4198,7 +4078,6 @@ A noter que, dans cette partie les évolutions sont étudiées, pour les sucres,
 [^54]: 54 Seul nutriment pour lequel l’étude des valeurs nutritionnelle est pertinent à l’échelle du secteur entier.
 
 <!-- p. 122 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 122 -->
 
 Pour les sucres, la diminution des teneurs moyennes pondérées est le résultat de substitutions réalisées par les consommateurs (-8%) et de reformulations (-5%) allant dans le sens d’une diminution des teneurs. Au contraire, le renouvellement de l’offre (+6%) va dans le sens d’une augmentation des teneurs.
 
@@ -4211,7 +4090,6 @@ Le détail des effectifs et teneurs moyennes par sous-groupe, à l’échelle de
 [^55]: 55 Seul nutriment pour lequel l’étude des valeurs nutritionnelle est pertinent à l’échelle du secteur entier.
 
 <!-- p. 123 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 123 -->
 
 # 7. TRAITEMENTS SUPPLEMENTAIRES : ETUDE DE L’EVOLUTION DE L’OFFRE ET DE LA DISTRIBUTION DES TENEURS EN SUCRES SUITE A LA MISE EN PLACE DE LA TAXATION ET DE L’ACCORD COLLECTIF
 
@@ -4228,7 +4106,6 @@ Même si la taxe considère les quantités de sucres ajoutés et non de sucres t
 [^56]: 56 Hors laits infantiles ou de croissance, yaourts à boire et boissons à base de soja (avec un minimum de 2,9 % de protéines issues de la graine de soja). Plus de détail sur le site du gouvernement français : https://entreprendre.service-public.fr/vosdroits/F32101
 
 <!-- p. 124 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 124 -->
 
 Ainsi, les traitements sont réalisés sur les boissons appartenant au secteur Oqali des Boissons rafraichissantes sans alcool pour lesquelles une valeur nutritionnelle chiffrée pour les sucres totaux est disponible. A noter que les 7 familles qui ne sont pas récoltées de façon exhaustive en 2010 et 2013 ne sont pas prises en compte dans la suite des traitements : Boissons lactées aromatisées, Bières sans sucres ajoutés et sans alcool, Bières sucrées sans alcool, Boissons apéritives sans sucres ajoutés, Boissons apéritives sucrées, Autres boissons sans sucres ajoutés, Autres boissons sucrées.
 
@@ -4287,7 +4164,6 @@ Figure 44 : Répartition des boissons taxées et non taxées, en nombre de réf�
 et 2019 (T2).
 
 <!-- p. 125 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 125 -->
 
 Répartition des volumes de vente¹ des boissons taxées et non taxées
 
@@ -4327,7 +4203,6 @@ Cette évolution est probablement en partie liée à la taxe (les boissons sans 
 [^57]: 57 Pour rappel, les 7 familles qui ne sont pas récoltées de façon exhaustive en 2010 et 2013 ne sont pas prises en compte. Il s’agit des familles Boissons lactées aromatisées, Bières sans sucres ajoutés et sans alcool, Bières sucrées sans alcool, Boissons apéritives sans sucres ajoutés, Boissons apéritives sucrées, Autres boissons sans sucres ajoutés, Autres boissons sucrées.
 
 <!-- p. 126 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 126 -->
 
 ## 7.1.2. Boissons concernées par la taxe : boissons sucrées (avec ou sans édulcorant) et boissons édulcorées sans sucres ajoutés
 
@@ -4430,7 +4305,6 @@ Figure 47 : Répartition des volumes de vente des boissons sucrées (avec ou san
 édulcorées sans sucres ajoutés, 2010 (T0), 2013 (T1) et 2019 (T2).
 
 <!-- p. 127 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 127 -->
 
 Au sein des boissons taxées, une diminution importante de la proportion de produits édulcorés sans sucres ajoutés est observée, en nombre de références, entre 2010 et 2013 (-8 points) ainsi qu’entre 2013 et 2019 (-9 points). A l’inverse, les boissons sucrées (avec ou sans édulcorant) sont en augmentation sur ces mêmes périodes (Figure 46).
 
@@ -4447,7 +4321,6 @@ Ces résultats (partie 7.1.2) et les précédents (partie 7.1.1) impliquent que 
 La Figure 48 compare la répartition des boissons taxées (boissons sucrées avec ou sans édulcorant ainsi que boissons édulcorées sans sucres ajoutés), en nombre de références, selon 3 regroupements de teneurs en sucres totaux (g/100ml) sur les 3 années suivies : 2010, 2013 et 2019. La Figure 49 compare la répartition du nombre de références cumulé de boissons taxées (boissons sucrées avec ou sans édulcorant ainsi que boissons édulcorées sans sucres ajoutés), selon leurs teneurs en sucres totaux (g/100ml) sur les 3 années suivies : 2010, 2013 et 2019. La segmentation des teneurs utilisée correspond aux paliers de la taxe évolutive de 2018.
 
 <!-- p. 128 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 128 -->
 
 Répartition des boissons taxées, en nombre de références, selon la quantité de sucres totaux (g/100ml) en 2010 (T0), 2013 (T1) et en 2019 (T2)
 
@@ -4543,7 +4416,6 @@ totaux (g/100ml) en 2010 (T0), 2013 (T1) et 2019 (T2).
 Au sein des boissons rafraichissantes sans alcool concernées par la taxe et en nombre de références, des évolutions allant dans le sens d’une augmentation de la proportion de produits avec des teneurs en sucres moins élevées sont observées, notamment entre 2013 et 2019 (+5 points pour les produits avec des teneurs en sucres <6g/100ml et -4 points pour les boissons avec des teneurs en sucres >10g/100ml ; Figure 48 et Figure 49). A noter que sur les teneurs les plus faibles en sucres (<6g/100ml), les évolutions vont dans le sens inverse entre 2010 et 2013. Cela s’explique par le fait que la part de boissons uniquement édulcorées (sans sucres ajoutés) diminue de façon importante entre 2010 et 2013 (-8 points) et à nouveau entre 2013 et 2019 (-9 points ; Figure 46). Ainsi, l’offre de produits concernés par la taxe évolue au cours du temps. La considération des produits édulcorés sans sucres ajoutés, puisque taxés, sur cette courbe ne permet donc pas de conclure sur l’effet de la taxe sur les évolutions de teneurs en sucres ajoutés/sucres totaux.
 
 <!-- p. 129 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 129 -->
 
 #### En pondérant par les parts de marché
 
@@ -4594,7 +4466,6 @@ Figure 50 : Répartition des volumes de vente des boissons taxées (boissons suc
 (g/100ml) en 2010 (T0), 2013 (T1) et 2019 (T2).
 
 <!-- p. 130 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 130 -->
 
 Répartition cumulée des volumes de vente1 des boissons taxées selon la quantité de sucres totaux (g/100ml) en 2010 (T0), 2013 (T1) et en 2019 (T2)
 
@@ -4647,7 +4518,6 @@ En revanche et pour la période 2010-2013 uniquement, les évolutions observées
 Afin de s’affranchir de l’évolution à la baisse de la part des boissons édulcorées non sucrées qui impacte les évolutions pour la période 2010-2013, un focus est réalisé sur la teneur en sucres des boissons sucrées, avec ou sans édulcorant.
 
 <!-- p. 131 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 131 -->
 
 #### En nombre de références
 
@@ -4701,7 +4571,6 @@ Figure 52 : Répartition des boissons sucrées (avec ou sans édulcorant), en no
 regroupements de quantité en sucres totaux (g/100ml) en 2010 (T0), 2013 (T1) et 2019 (T2).
 
 <!-- p. 132 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 132 -->
 
 Répartition cumulée des boissons sucrées (avec/sans édulcorant), en nombre de références,
 
@@ -4758,7 +4627,6 @@ Au sein des boissons rafraichissantes sans alcool sucrées (avec ou sans édulco
 La Figure 54 compare la répartition des volumes de vente des boissons sucrées (avec ou sans édulcorant), selon 3 regroupements de teneurs en sucres totaux (g/100ml) sur les 3 années suivies : 2010, 2013 et 2019. La Figure 55 compare la répartition cumulée des volumes de vente des boissons sucrées (avec ou sans édulcorant), selon leurs teneurs en sucres totaux (g/100ml) sur les 3 années suivies : 2010, 2013 et 2019. La segmentation des teneurs utilisée correspond aux paliers de la taxe évolutive de 2018.
 
 <!-- p. 133 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 133 -->
 
 Répartition des volumes de vente1 des boissons sucrées (avec/sans édulcorant) selon la quantité de sucres totaux (g/100ml) en 2010 (T0), 2013 (T1) et en 2019 (T2)
 
@@ -4858,7 +4726,6 @@ les paliers de la taxe en sucres totaux (g/100ml) en 2010 (T0), 2013 (T1) et 201
 Au sein des boissons rafraichissantes sans alcool sucrées (avec ou sans édulcorant), et comme en nombre de références, la distribution des teneurs en sucres évolue de façon très importante entre 2013 et 2019 (période de la mise en œuvre de la taxe évolutive) et dans une moindre mesure entre 2010 et 2013 (période de mise en œuvre de la taxe fixe) : les évolutions observées vont dans le sens d’une augmentation des volumes de vente des produits avec les teneurs en sucres moins élevées. Ainsi, entre 2010 et 2013, les volumes de vente des boissons avec des teneurs élevées en sucres >10g/100ml diminuent (-11 points) tandis que ceux des boissons avec des teneurs en sucres intermédiaires (comprises entre 6 (exclu) et 10g/100ml) augmentent de +10 points (Figure 54). Entre 2013 et 2019, les évolutions sont plus importantes : les volumes de vente des boissons avec des teneurs en sucres faibles (<6g/100ml) augmentent (+22 points) tandis que ceux avec les teneurs en sucres les plus élevées (>10g/100ml) diminuent (-16 points ; Figure 54).
 
 <!-- p. 135 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 135 -->
 
 # 7.3. Etude des évolutions de teneurs en sucres pour les produits appariés
 
@@ -4905,7 +4772,6 @@ Figure 56 : Répartition des boissons taxées (boissons sucrées avec ou sans é
 teneur en sucres tels que définis par la taxe évolutive de 2018, entre 2010 et 2013.
 
 <!-- p. 136 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 136 -->
 
 Répartition des boissons taxées selon si elles ont changé de palier pour la taxe sucres
 
@@ -4986,7 +4852,6 @@ Au sein des boissons appariées taxées, la majorité des produits ne présente 
 Toutefois, la proportion de produits appariés taxés changeant de palier de teneur en sucres augmente et passe de 25% (n=106) entre 2010 et 2013 à 37% (n=225) entre 2013 et 2019. Pour les produits changeant de palier, les reformulations ont permis d’atteindre des paliers avec des teneurs en sucres plus faibles dans la majorité des cas (88% des produits changeant de palier soit n=93 entre 2010 et 2013 ; 76% soit n=172 entre 2013 et 2019 ; Figure 56 et Figure 57) et plus particulièrement avec une baisse de 1 palier (40% des produits changeant de palier entre 2010 et 2013 ; 38% entre 2013 et 2019) ou de 2 paliers (25% entre 2010 et 2013 ; 20% entre 2013 et 2019 ; Figure 58).
 
 <!-- p. 137 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 137 -->
 
 Quelques produits voient leurs reformulations entrainer un changement vers un ou des paliers de teneur en sucres supérieurs (12% des produits changeant de palier soit n=13 entre 2010 et 2013 ; 24% soit n=53 entre 2013 et 2019 ; Figure 56 et Figure 57) avec plutôt un changement vers le palier immédiatement supérieur (9% des produits changeant de palier entre 2010 et 2013 ; 16% entre 2013 et 2019).
 
@@ -4997,7 +4862,6 @@ Afin de s’affranchir de l’évolution particulière parmi l’offre des produ
 La Figure 59 et la Figure 60 comparent la répartition des boissons sucrées (avec ou sans édulcorant), en nombre de références, selon si la boisson change (à la hausse ou à la baisse) ou non de palier de teneur en sucres tels que définis par la taxe évolutive de 2018, respectivement entre 2010 et 2013 et entre 2013 et 2019. La Figure 61 illustre les changements de palier qui ont eu lieu entre 2010 et 2013 ainsi qu’entre 2013 et 2019, pour les boissons étudiées.
 
 <!-- p. 138 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 138 -->
 
 Répartition des boissons sucrées (avec/sans édulcorant) selon si elles ont changé de palier
 
@@ -5072,7 +4936,6 @@ Figure 60 : Répartition des boissons sucrées (avec ou sans édulcorant) selon 
 entre 2013 et 2019.
 
 <!-- p. 139 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 139 -->
 
 Changement de palier de la taxe sucres pour les boissons sucrées (avec/sans édulcorant) entre 2010 (T0) et 2013 (T1)
 
@@ -5121,7 +4984,6 @@ Quelques produits voient leurs reformulations entrainer un changement vers un ou
 La Figure 62 et la Figure 63 comparent la répartition des boissons appariées sucrées (avec ou sans édulcorant), dont la teneur en sucres diminue respectivement entre 2010 et 2013 et entre 2013 et 2019 selon si cette diminution s’accompagne ou non d’un ajout d’édulcorant (pour les produits n’en présentant pas initialement). Cela veut dire qu’un produit édulcoré est classé dans la catégorie « pas de changement présence/absence édulcorant » lorsqu’il reste édulcoré même si le nombre d’édulcorants mis en œuvre change (à la hausse ou à la baisse).
 
 <!-- p. 140 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 140 -->
 
 Parmi les produits appariés dont la teneur en sucres diminue entre 2010 (T0) et 2013 (T1),
 
@@ -5156,7 +5018,6 @@ Boissons rafraichissantes sans alcool - Oqali - Comparaison 2010/2013/2019
 Figure 62 : Etude des produits appariés sucrés (avec/sans édulcorant) dont la teneur en sucres diminue entre 2010 (T0) et 2013 (T1) selon s’ils compensent ou non cette diminution par un ajout d’édulcorant.
 
 <!-- p. 141 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 141 -->
 
 Parmi les produits appariés dont la teneur en sucres diminue entre 2013 (T1) et 2019 (T2),
 
@@ -5189,7 +5050,6 @@ entre 2013 (T1) et 2019 (T2) selon s’ils compensent ou non cette diminution pa
 Toutefois pour quelques produits, la diminution de la teneur en sucres s’accompagne d’un ajout d’édulcorant (21% des produits soit n=31 entre 2010 et 2013 ; 14% soit n=35 entre 2013 et 2019 ; Figure 62 et Figure 63). Pour un seul produit, la diminution de la teneur en sucres s’est accompagnée du retrait du ou des édulcorants utilisés entre 2010 et 2013 (Figure 62).
 
 <!-- p. 142 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 142 -->
 
 # 7.4. Synthèse de l’évolution de l’offre et de la distribution des teneurs en sucres suite à la mise en place de la taxation et de l’accord collectif
 
@@ -5200,7 +5060,6 @@ En considérant les boissons sucrées (avec ou sans édulcorant), la distributio
 Ainsi de façon transversale, une évolution des distributions des teneurs en sucres totaux commence à se dessiner entre 2010 et 2013, période au cours de laquelle la taxe sur l’ajout de sucres dans les boissons sans alcool a été mise en place (2012). Cette évolution se renforce dans le sens souhaité par les pouvoirs publics, entre 2013 et 2019, période incluant la modification de la taxe qui passe de fixe à évolutive selon la concentration en sucres ajoutés. Toutefois, en plus de la mise en place de cette taxation, un accord collectif portant également sur les teneurs en sucres du secteur a été signé entre 2010 et 2015 pouvant expliquer une partie des évolutions observées. Ces résultats doivent également être mis au regard du pas de temps plus élevé pour la période 2013/2019 (6 ans) par rapport à celui de la période 2010/2013 (3 ans) : plus le pas de temps est élevé et plus les reformulations observées sont nombreuses. Enfin, l’approche descriptive utilisée dans ce rapport reste à être complétée par des modèles d’analyse de causalité.
 
 <!-- p. 143 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 143 -->
 
 # Annexe 1 : Lexique
 
@@ -5221,7 +5080,6 @@ Toute allégation qui affirme, suggère ou implique qu'une denrée alimentaire p
 [^58]: 58 Règlement (CE) n°1924/2006 du Parlement européen et du Conseil (20/12/2006) concernant les allégations nutritionnelles et de santé portant sur les denrées alimentaires. 59 Règlement (UE) n° 432/2012 de la Commission du 16 mai 2012 établissant une liste des allégations de santé autorisées portant sur les denrées alimentaires, autres que celles faisant référence à la réduction du risque de maladie ainsi qu’au développement et à la santé infantiles.
 
 <!-- p. 144 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 144 -->
 
 ### Etiquetage nutritionnel ou déclaration nutritionnelle
 
@@ -5236,7 +5094,6 @@ A partir de décembre 2014, conformément au règlement (UE) n° 1169/201161 con
 [^62]: 62 Directive du conseil du 24 septembre 1990 relative à l’étiquetage nutritionnel des denrées alimentaires (90/496/CEE).
 
 <!-- p. 145 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 145 -->
 
 -groupe 0+ : présence de la valeur énergétique ou des valeurs nutritionnelles pour une partie des nutriments du groupe 1 et/ou pour des micronutriments, selon les spécificités règlementaires de certains secteurs ; - groupe 1+ : présence de l’étiquetage du groupe 1 ainsi que l’étiquetage relatif aux qualités nutritionnelles d’un ou de plusieurs des éléments suivants : le sel, les glucides complexes, les polyols, les acides gras mono-insaturés, les acides gras polyinsaturés, le cholestérol, sels minéraux ou vitamines ; - groupe 2+ : présence de l’étiquetage du groupe 2 comprenant également l’étiquetage relatif aux qualités nutritionnelles d’un ou de plusieurs des éléments suivants : le sel, les glucides complexes, les polyols, les acides gras mono-insaturés, les acides gras polyinsaturés, le cholestérol, sels minéraux ou vitamines.
 
@@ -5265,7 +5122,6 @@ Pour l’Oqali, un produit correspond à une référence commercialisée et enre
 [^63]: 63 Les recommandations de consommation visent à orienter le consommateur dans ses choix de consommation et à le guider pour intégrer le produit dans son alimentation. Elles regroupent tous les messages indiquant quand, comment, avec quoi, en quelle quantité et/ou à quelle fréquence consommer le produit.
 
 <!-- p. 146 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 146 -->
 
 ### Repères nutritionnels
 
@@ -5286,7 +5142,6 @@ Pour les traitements réalisés dans les études de l’Oqali, chaque secteur pe
 [^64]: 64 Anciennement AJR (Apports Journaliers Recommandés) ou RNJ (Repères Nutritionnels Journaliers), pouvant également être mentionnés sous le terme AQR (Apports Quotidiens de Référence).
 
 <!-- p. 147 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 147 -->
 
 Afin d’identifier si les références disponibles l’année B sont semblables à celles recueillies l’année A, les produits sont classés selon les sous-groupes suivants :
 
@@ -5301,7 +5156,6 @@ Sur la base d’une comparaison des emballages recueillis, les évolutions impac
 -d’ingrédients : tout changement de la liste des ingrédients (ajout ou suppression d’ingrédient, modification d’un libellé, de l’ordre, d’une quantité) ; - de valeurs nutritionnelles : toute modification des valeurs nutritionnelles d’au moins un constituant présent dans les 2 produits considérés pour les deux années de suivi. Par exemple si le produit étiquette les nutriments du groupe 1 (énergie, protéines, glucides, lipides) à l’état des lieux et ceux du groupe INCO (énergie, protéines, glucides, sucres, matières grasses, acides gras saturés, sel) au suivi alors seuls les nutriments en commun sont comparés (énergie, protéines, glucides, matières grasses) ; - de groupe nutritionnel : tout changement du groupe nutritionnel ; - d’allégation nutritionnelle : apparition, disparition ou modification d’au moins un intitulé correspondant à une allégation nutritionnelle ; - d’allégation de santé : apparition, disparition ou modification d’au moins un intitulé correspondant à une allégation de santé ; - de repères nutritionnels : apparition, disparition des repères nutritionnels ou modification du type de repère ; - de portion indiquée : apparition, disparition ou modification d’une portion indiquée (y compris de l’unité de mesure) ;
 
 <!-- p. 148 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 148 -->
 
 -de valeurs nutritionnelles par portion : apparition, disparition ou modification des valeurs nutritionnelles par portion (y compris de l’unité de mesure) ; - du poids d’une unité : apparition, disparition ou modification du poids d’une unité (y compris de l’unité de mesure) ; - de l’étiquetage nutritionnel simplifié : apparition, disparition ou modification (type et/ou valeur et/ou note associée) de l’étiquetage nutritionnel simplifié.
 
@@ -5314,12 +5168,9 @@ Les valeurs nutritionnelles par portion correspondent aux valeurs nutritionnelle
 Les valeurs nutritionnelles non quantifiées correspondent aux valeurs indiquées dans le tableau nutritionnel comme étant « < » à une valeur donnée. Elles sont intégrées aux études après division par 2 de la valeur seuil donnée.
 
 <!-- p. 149 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 149 -->
-
-# Annexe 2 : Effectifs de produits par segment de marché et famille de produits pour le secteur des Boissons rafraichissantes sans alcool en 2010, 2013 et 2019
 
 <!-- tableau id=p149-t120 pages=149 -->
-Annexe 2 : Effectifs de produits par segment de marché et famille de produits pour le secteur des Boissons rafraichissantes sans alcool en 2010, 2013 et 2019
+- **Titre** : Annexe 2 : Effectifs de produits par segment de marché et famille de produits pour le secteur des Boissons rafraichissantes sans alcool en 2010, 2013 et 2019
 
 | Effectifs de produits au sein des Boissons rafraichissantes sans alcool en 2010, 2013 et 2019 | Marques nationales › 2010 T0 | Marques nationales › 2013 T1 | Marques nationales › 2019 T2 | Marques de distributeurs › 2010 T0 | Marques de distributeurs › 2013 T1 | Marques de distributeurs › 2019 T2 | Marques de distributeurs entrée de gamme › 2010 T0 | Marques de distributeurs entrée de gamme › 2013 T1 | Marques de distributeurs entrée de gamme › 2019 T2 | Hard discount › 2010 T0 | Hard discount › 2013 T1 | Hard discount › 2019 T2 | Distributeurs spécialisés biologiques › 2010 T0 | Distributeurs spécialisés biologiques › 2013 T1 | Distributeurs spécialisés biologiques › 2019 T2 | Tous segments de marché confondus › 2010 T0 | Tous segments de marché confondus › 2013 T1 | Tous segments de marché confondus › 2019 T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5358,7 +5209,6 @@ Annexe 2 : Effectifs de produits par segment de marché et famille de produits p
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 150 -->
 
 Annexe 3 : Etude du renouvellement de l’offre par segment de marché : comparaison des offres 2013-2019, 2010-2019 et classement en produits identiques, modifiés, ajoutés et retirés.
 
@@ -5429,12 +5279,9 @@ Effectif
 Boissons rafraichissantes sans alcool - Oqali - Comparaison 2010/2013/2019
 
 <!-- p. 151 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 151 -->
-
-# Annexe 4 : Comparaison des tailles de portion indiquée en 2010, 2013 et 2019 pour le secteur des Boissons rafraichissantes sans alcool.
 
 <!-- tableau id=p151-t119 pages=151 -->
-Annexe 4 : Comparaison des tailles de portion indiquée en 2010, 2013 et 2019 pour le secteur des Boissons rafraichissantes sans alcool.
+- **Titre** : Annexe 4 : Comparaison des tailles de portion indiquée en 2010, 2013 et 2019 pour le secteur des Boissons rafraichissantes sans alcool.
 
 | Taille de portion indiquée (en ml) | Pourcentage de produits indiquant la taille de portion indiquée considérée (par rapport à l'éffectif total de produits avec une portion indiquée chiffrée) › 2010 T0 | Pourcentage de produits indiquant la taille de portion indiquée considérée (par rapport à l'éffectif total de produits avec une portion indiquée chiffrée) › 2013 T1 | Pourcentage de produits indiquant la taille de portion indiquée considérée (par rapport à l'éffectif total de produits avec une portion indiquée chiffrée) › Delta 2019 T0-T1 T2 (3 ans) | Pourcentage de produits indiquant la taille de portion indiquée considérée (par rapport à l'éffectif total de produits avec une portion indiquée chiffrée) › Delta 2019 T0-T1 T2 (3 ans) | Pourcentage de produits indiquant la taille de portion indiquée considérée (par rapport à l'éffectif total de produits avec une portion indiquée chiffrée) › Delta T1-T2 (6 ans) | Pourcentage de produits indiquant la taille de portion indiquée considérée (par rapport à l'éffectif total de produits avec une portion indiquée chiffrée) › Delta T0-T2 (9 ans) | Effectif de produits indiquant la taille de portion indiquée considérée › 2010 T0 | Effectif de produits indiquant la taille de portion indiquée considérée › 2013 T1 | Effectif de produits indiquant la taille de portion indiquée considérée › 2019 T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5470,14 +5317,13 @@ Annexe 4 : Comparaison des tailles de portion indiquée en 2010, 2013 et 2019 po
 Case en violet : diminution significative de la présence du paramètre entre les 2 années (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) d'après le test du chi-2 réalisé Case en orange : augmentation significative de la présence du paramètre entre les 2 années (* si p<0,05 ; ** si p<0,01 ; *** si p<0,001) d'après le test du chi-2 réalisé Chiffres grisés : effectif d'au moins une des 3 années inférieur ou égal à 2
 
 <!-- p. 152 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 152 -->
 
 # Annexe 5 : Variabilité nutritionnelle par famille de produits en 2010, 2013 et 2019 : statistiques descriptives pour 100ml
 
 Les tableaux suivants présentent, par famille de produits et par nutriment, pour 2010, 2013 et 2019, les principales statistiques descriptives ainsi que les teneurs moyennes pondérées ou non par les parts de marché, pour 100ml. Le nombre de produits inclus dans le calcul de la moyenne pondérée est plus faible que pour la moyenne non pondérée car seuls les produits pour lesquels une part de marché a pu être affectée (par référence = code barre) ont été considérés.
 
 <!-- tableau id=p152-t249 pages=152 -->
-Les coefficients de variation permettent de mettre en avant les nutriments présentant la plus forte dispersion au sein d’une famille de produits.
+- **Titre** : Les coefficients de variation permettent de mettre en avant les nutriments présentant la plus forte dispersion au sein d’une famille de produits.
 
 | Colas sans sucres ajoutes Effectif1 | Valeur énergétique (kcal/100ml) › 2010 T0 71 | Valeur énergétique (kcal/100ml) › 2013 T1 85 | Valeur énergétique (kcal/100ml) › 2019 T2 65 | Matières grasses (g/100ml) › 2010 T0 71 | Matières grasses (g/100ml) › 2013 T1 85 | Matières grasses (g/100ml) › 2019 T2 65 | Acides gras saturés (g/100ml) › 2010 T0 66 | Acides gras saturés (g/100ml) › 2013 T1 81 | Acides gras saturés (g/100ml) › 2019 T2 65 | Glucides (g/100ml) › 2010 T0 71 | Glucides (g/100ml) › 2013 T1 85 | Glucides (g/100ml) › 2019 T2 65 | Sucres (g/100ml) › 2010 T0 66 | Sucres (g/100ml) › 2013 T1 81 | Sucres (g/100ml) › 2019 T2 65 | Protéines (g/100ml) › 2010 T0 71 | Protéines (g/100ml) › 2013 T1 85 | Protéines (g/100ml) › 2019 T2 65 | Sel (g/100ml) › 2010 T0 65 | Sel (g/100ml) › 2013 T1 81 | Sel (g/100ml) › 2019 T2 65 | Fibres alimentaires (g/100ml) › 2010 T0 66 | Fibres alimentaires (g/100ml) › 2013 T1 80 | Fibres alimentaires (g/100ml) › 2019 T2 17 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5541,7 +5387,6 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 153 -->
 
 <!-- tableau id=p153-t072 pages=153 -->
 | Boissons au the sucrees et edulcorees | Valeur énergétique (kcal/100ml) › 2010 T0 | Valeur énergétique (kcal/100ml) › 2013 T1 | Valeur énergétique (kcal/100ml) › 2019 T2 | Matières grasses (g/100ml) › 2010 T0 | Matières grasses (g/100ml) › 2013 T1 | Matières grasses (g/100ml) › 2019 T2 | Acides gras saturés (g/100ml) › 2010 T0 | Acides gras saturés (g/100ml) › 2013 T1 | Acides gras saturés (g/100ml) › 2019 T2 | Glucides (g/100ml) › 2010 T0 | Glucides (g/100ml) › 2013 T1 | Glucides (g/100ml) › 2019 T2 | Sucres (g/100ml) › 2010 T0 | Sucres (g/100ml) › 2013 T1 | Sucres (g/100ml) › 2019 T2 | Protéines (g/100ml) › 2010 T0 | Protéines (g/100ml) › 2013 T1 | Protéines (g/100ml) › 2019 T2 | Sel (g/100ml) › 2010 T0 | Sel (g/100ml) › 2013 T1 | Sel (g/100ml) › 2019 T2 | Fibres alimentaires (g/100ml) › 2010 T0 | Fibres alimentaires (g/100ml) › 2013 T1 | Fibres alimentaires (g/100ml) › 2019 T2 |
@@ -5623,7 +5468,6 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 154 -->
 
 <!-- tableau id=p154-t072 pages=154 -->
 | Eaux aromatisees sans sucres ajoutes Effectif1 Minimum Maximum | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 72 88 94 0 0 0 20 2 2 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 72 88 94 0 0 0 20 2 2 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 72 88 94 0 0 0 20 2 2 | Matières grasses (g/100ml) › 2010 T0 72 | Matières grasses (g/100ml) › 2013 T1 88 | Matières grasses (g/100ml) › 2019 T2 94 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 64 82 94 0,0 0,0 0,0 0,1 0,1 0,3 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 64 82 94 0,0 0,0 0,0 0,1 0,1 0,3 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 64 82 94 0,0 0,0 0,0 0,1 0,1 0,3 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 72 88 94 0,0 0,0 0,0 1,0 0,5 0,5 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 72 88 94 0,0 0,0 0,0 1,0 0,5 0,5 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 72 88 94 0,0 0,0 0,0 1,0 0,5 0,5 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 64 82 94 0,0 0,0 0,0 1,0 0,3 0,5 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 64 82 94 0,0 0,0 0,0 1,0 0,3 0,5 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 64 82 94 0,0 0,0 0,0 1,0 0,3 0,5 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 72 88 94 0,0 0,0 0,0 0,1 0,1 0,3 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 72 88 94 0,0 0,0 0,0 0,1 0,1 0,3 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 72 88 94 0,0 0,0 0,0 0,1 0,1 0,3 | Sel (g/100ml) › 2010 T0 63 | Sel (g/100ml) › 2013 T1 82 | Sel (g/100ml) › 2019 T2 94 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 63 75 24 0,0 0,0 0,0 3,9 0,3 0,3 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 63 75 24 0,0 0,0 0,0 3,9 0,3 0,3 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 63 75 24 0,0 0,0 0,0 3,9 0,3 0,3 |
@@ -5654,7 +5498,7 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 <!-- /tableau -->
 
 <!-- tableau id=p154-t297 pages=154 -->
-1 Nombre de produits ayant servi aux calculs des statistiques descriptives non pondérées par les parts de marché 2 Nombre de produits ayant servi aux calculs des moyennes pondérées par les parts de marché
+- **Titre** : 1 Nombre de produits ayant servi aux calculs des statistiques descriptives non pondérées par les parts de marché 2 Nombre de produits ayant servi aux calculs des moyennes pondérées par les parts de marché
 
 | Eaux aromatisees sucrees | Valeur énergétique (kcal/100ml) › 2010 T0 | Valeur énergétique (kcal/100ml) › 2013 T1 | Valeur énergétique (kcal/100ml) › 2019 T2 | Matières grasses (g/100ml) › 2010 T0 | Matières grasses (g/100ml) › 2013 T1 | Matières grasses (g/100ml) › 2019 T2 | Acides gras saturés (g/100ml) › 2010 T0 | Acides gras saturés (g/100ml) › 2013 T1 | Acides gras saturés (g/100ml) › 2019 T2 | Glucides (g/100ml) › 2010 T0 | Glucides (g/100ml) › 2013 T1 | Glucides (g/100ml) › 2019 T2 | Sucres (g/100ml) › 2010 T0 | Sucres (g/100ml) › 2013 T1 | Sucres (g/100ml) › 2019 T2 | Protéines (g/100ml) › 2010 T0 | Protéines (g/100ml) › 2013 T1 | Protéines (g/100ml) › 2019 T2 | Sel (g/100ml) › 2010 T0 | Sel (g/100ml) › 2013 T1 | Sel (g/100ml) › 2019 T2 | Fibres alimentaires (g/100ml) › 2010 T0 | Fibres alimentaires (g/100ml) › 2013 T1 | Fibres alimentaires (g/100ml) › 2019 T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5706,7 +5550,6 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 155 -->
 
 <!-- tableau id=p155-t072 pages=155 -->
 | Boissons aux fruits sucrees et edulcorees | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 | Matières grasses (g/100ml) 2010 2013 2019 T0 T1 T2 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 | Sel (g/100ml) 2010 2013 2019 T0 T1 T2 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 |
@@ -5715,7 +5558,7 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 <!-- /tableau -->
 
 <!-- tableau id=p155-t170 pages=155 -->
-1 Nombre de produits ayant servi aux calculs des statistiques descriptives non pondérées par les parts de marché 2 Nombre de produits ayant servi aux calculs des moyennes pondérées par les parts de marché
+- **Titre** : 1 Nombre de produits ayant servi aux calculs des statistiques descriptives non pondérées par les parts de marché 2 Nombre de produits ayant servi aux calculs des moyennes pondérées par les parts de marché
 
 | Boissons aux fruits sucrees | Valeur énergétique (kcal/100ml) › 2010 T0 | Valeur énergétique (kcal/100ml) › 2013 T1 | Valeur énergétique (kcal/100ml) › 2019 T2 | Matières grasses (g/100ml) › 2010 T0 | Matières grasses (g/100ml) › 2013 T1 | Matières grasses (g/100ml) › 2019 T2 | Acides gras saturés (g/100ml) › 2010 T0 | Acides gras saturés (g/100ml) › 2013 T1 | Acides gras saturés (g/100ml) › 2019 T2 | Glucides (g/100ml) › 2010 T0 | Glucides (g/100ml) › 2013 T1 | Glucides (g/100ml) › 2019 T2 | Sucres (g/100ml) › 2010 T0 | Sucres (g/100ml) › 2013 T1 | Sucres (g/100ml) › 2019 T2 | Protéines (g/100ml) › 2010 T0 | Protéines (g/100ml) › 2013 T1 | Protéines (g/100ml) › 2019 T2 | Sel (g/100ml) › 2010 T0 | Sel (g/100ml) › 2013 T1 | Sel (g/100ml) › 2019 T2 | Fibres alimentaires (g/100ml) › 2010 T0 | Fibres alimentaires (g/100ml) › 2013 T1 | Fibres alimentaires (g/100ml) › 2019 T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5784,7 +5627,6 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 156 -->
 
 <!-- tableau id=p156-t072 pages=156 -->
 | Boissons vegetales sucrees Effectif1 Minimum Maximum | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 44 30 21 83 76 98 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 44 30 21 83 76 98 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 44 30 21 83 76 98 | Matières grasses (g/100ml) › 2010 T0 10 | Matières grasses (g/100ml) › 2013 T1 36 | Matières grasses (g/100ml) › 2019 T2 150 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 0,3 0,3 0,0 0,8 2,0 5,0 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 0,3 0,3 0,0 0,8 2,0 5,0 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 0,3 0,3 0,0 0,8 2,0 5,0 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 3,8 2,3 2,3 11,4 16,0 15,0 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 3,8 2,3 2,3 11,4 16,0 15,0 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 3,8 2,3 2,3 11,4 16,0 15,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 3,7 1,8 0,5 9,2 11,5 12,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 3,7 1,8 0,5 9,2 11,5 12,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 3,7 1,8 0,5 9,2 11,5 12,0 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 3,0 0,0001 0,0 3,9 3,8 4,0 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 3,0 0,0001 0,0 3,9 3,8 4,0 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 10 36 150 3,0 0,0001 0,0 3,9 3,8 4,0 | Sel (g/100ml) › 2010 T0 10 | Sel (g/100ml) › 2013 T1 36 | Sel (g/100ml) › 2019 T2 150 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 10 35 110 0,1 0,0 0,0 1,1 1,5 1,9 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 10 35 110 0,1 0,0 0,0 1,1 1,5 1,9 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 10 35 110 0,1 0,0 0,0 1,1 1,5 1,9 |
@@ -5868,7 +5710,6 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 157 -->
 
 <!-- tableau id=p157-t072 pages=157 -->
 | Boissons pour le sport sucrees Effectif1 Minimum Maximum | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 9 11 12 12 12 5 36 117 35 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 9 11 12 12 12 5 36 117 35 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 9 11 12 12 12 5 36 117 35 | Matières grasses (g/100ml) › 2010 T0 9 | Matières grasses (g/100ml) › 2013 T1 11 | Matières grasses (g/100ml) › 2019 T2 12 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 8 11 12 0,0 0,0 0,0 0,0 0,3 0,0001 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 8 11 12 0,0 0,0 0,0 0,0 0,3 0,0001 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 8 11 12 0,0 0,0 0,0 0,0 0,3 0,0001 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 9 11 12 3,0 3,0 1,3 8,6 28,9 8,4 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 9 11 12 3,0 3,0 1,3 8,6 28,9 8,4 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 9 11 12 3,0 3,0 1,3 8,6 28,9 8,4 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 8 11 12 3,0 3,0 1,2 6,2 25,5 8,4 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 8 11 12 3,0 3,0 1,2 6,2 25,5 8,4 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 8 11 12 3,0 3,0 1,2 6,2 25,5 8,4 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 9 11 12 0,0 0,0 0,0 0,1 0,3 0,0001 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 9 11 12 0,0 0,0 0,0 0,1 0,3 0,0001 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 9 11 12 0,0 0,0 0,0 0,1 0,3 0,0001 | Sel (g/100ml) › 2010 T0 8 | Sel (g/100ml) › 2013 T1 11 | Sel (g/100ml) › 2019 T2 12 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 8 11 2 0,0 0,0 0,0 0,0 0,3 0,0 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 8 11 2 0,0 0,0 0,0 0,0 0,3 0,0 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 8 11 2 0,0 0,0 0,0 0,0 0,3 0,0 |
@@ -5952,7 +5793,6 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 [^1]: 1 Nombre de produits ayant servi aux calculs des statistiques descriptives non pondérées par les parts de marché 2 Nombre de produits ayant servi aux calculs des moyennes pondérées par les parts de marché
 
 <!-- p. 158 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 158 -->
 
 <!-- tableau id=p158-t072 pages=158 -->
 | Autres boissons sans sucres ajoutes Effectif1 Minimum Maximum | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 3 8 17 2 23 8 | Valeur énergétique (kcal/100ml) 2010 2013 2019 T0 T1 T2 3 8 17 2 23 8 | Matières grasses (g/100ml) › 2010 T0 | Matières grasses (g/100ml) › 2013 T1 3 | Matières grasses (g/100ml) › 2019 T2 8 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 2 8 0,0 0,0 0,0 0,1 | Acides gras saturés (g/100ml) 2010 2013 2019 T0 T1 T2 2 8 0,0 0,0 0,0 0,1 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 3,9 0,2 5,7 2,0 | Glucides (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 3,9 0,2 5,7 2,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 2 7 3,6 0,2 3,6 2,0 | Sucres (g/100ml) 2010 2013 2019 T0 T1 T2 2 7 3,6 0,2 3,6 2,0 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 0,0 0,0 0,1 0,3 | Protéines (g/100ml) 2010 2013 2019 T0 T1 T2 3 8 0,0 0,0 0,1 0,3 | Sel (g/100ml) › 2010 T0 | Sel (g/100ml) › 2013 T1 2 | Sel (g/100ml) › 2019 T2 8 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 2 1 0,0 0,0 0,0 0,0 | Fibres alimentaires (g/100ml) 2010 2013 2019 T0 T1 T2 2 1 0,0 0,0 0,0 0,0 |
@@ -5986,7 +5826,6 @@ Les coefficients de variation permettent de mettre en avant les nutriments prés
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 159 -->
 
 # Annexe 6 : Evolutions des teneurs en sucres pour les familles qui ne sont pas d’intérêt pour ce nutriment
 
@@ -6028,7 +5867,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 160 -->
 
 <!-- tableau id=p160-t072 pages=160 -->
 | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Tonics et bitters sans sucres ajoutes | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Tonics et bitters sans sucres ajoutes | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Tonics et bitters sans sucres ajoutes | Différences entre les moyennes › T1-T2 (6 ans) › g/100ml | Différences entre les moyennes › T1-T2 (6 ans) › % | Différences entre les moyennes › T0-T2 (9 ans) › g/100ml | Différences entre les moyennes › T0-T2 (9 ans) › % | Données 2010 (T0) › N | Données 2010 (T0) › Moy | Données 2010 (T0) › ET | Données 2013 (T1) › N | Données 2013 (T1) › Moy | Données 2013 (T1) › ET | Données 2019 (T2) › N | Données 2019 (T2) › Moy | Données 2019 (T2) › ET |
@@ -6094,7 +5932,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 161 -->
 
 <!-- tableau id=p161-t072 pages=161 -->
 | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons lactees aromatisees | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons lactees aromatisees | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons lactees aromatisees | Différences entre les moyennes › T1-T2 (6 ans) › g/100ml | Différences entre les moyennes › T1-T2 (6 ans) › % | Différences entre les moyennes › T0-T2 (9 ans) › g/100ml | Différences entre les moyennes › T0-T2 (9 ans) › % | Données 2010 (T0) › N | Données 2010 (T0) › Moy | Données 2010 (T0) › ET | Données 2013 (T1) › N | Données 2013 (T1) › Moy | Données 2013 (T1) › ET | Données 2019 (T2) › N | Données 2019 (T2) › Moy | Données 2019 (T2) › ET |
@@ -6160,7 +5997,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 162 -->
 
 <!-- tableau id=p162-t072 pages=162 -->
 | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Bieres sans sucres ajoutes et sans alcool | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Bieres sans sucres ajoutes et sans alcool | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Bieres sans sucres ajoutes et sans alcool | Différences entre les moyennes › T1-T2 (6 ans) › g/100ml | Différences entre les moyennes › T1-T2 (6 ans) › % | Différences entre les moyennes › T0-T2 (9 ans) › g/100ml | Différences entre les moyennes › T0-T2 (9 ans) › % | Données 2010 (T0) › N | Données 2010 (T0) › Moy | Données 2010 (T0) › ET | Données 2013 (T1) › N | Données 2013 (T1) › Moy | Données 2013 (T1) › ET | Données 2019 (T2) › N | Données 2019 (T2) › Moy | Données 2019 (T2) › ET |
@@ -6226,7 +6062,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 163 -->
 
 <!-- tableau id=p163-t072 pages=163 -->
 | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons aperitives sucrees | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons aperitives sucrees | Evolutions des teneurs moyennes en Sucres (g/100ml) de la famille Boissons aperitives sucrees | Différences entre les moyennes › T1-T2 (6 ans) › g/100ml | Différences entre les moyennes › T1-T2 (6 ans) › % | Différences entre les moyennes › T0-T2 (9 ans) › g/100ml | Différences entre les moyennes › T0-T2 (9 ans) › % | Données 2010 (T0) › N | Données 2010 (T0) › Moy | Données 2010 (T0) › ET | Données 2013 (T1) › N | Données 2013 (T1) › Moy | Données 2013 (T1) › ET | Données 2019 (T2) › N | Données 2019 (T2) › Moy | Données 2019 (T2) › ET |
@@ -6292,7 +6127,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 164 -->
 
 # Annexe 7 : Evolutions des teneurs en matières grasses pour les familles qui ne sont pas d’intérêt pour ce nutriment
 
@@ -6332,7 +6166,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées ou delta non présenté car la famille n'est pas pertinente pour l'étude des matières grasses
 
 <!-- p. 165 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 165 -->
 
 Différences entre les moyennes
 
@@ -6357,7 +6190,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,01 +0,01 34 0,01 0,02 36 0,004 0,02 54 0,02 0,04
 
 <!-- tableau id=p165-t136 pages=165 -->
-REFORMULATIONS Produits appariés T1-T2 +0,03 24 0,02 0,04 24 0,1 0,1
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,03 24 0,02 0,04 24 0,1 0,1
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6394,7 +6227,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 -0,1 +0,03 14 0,003 0,003 27 0,1 0,02 21 0,03 0,02
 
 <!-- tableau id=p165-t348 pages=165 -->
-REFORMULATIONS Produits appariés T1-T2 -0,02 12 0,05 0,1 12 0,02 0,1
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 -0,02 12 0,05 0,1 12 0,02 0,1
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6430,7 +6263,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 166 -->
 
 Différences entre les moyennes
 
@@ -6455,7 +6287,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,1 +0,1 62 0,02 0,01 98 0,03 0,01 175 0,1 0,02
 
 <!-- tableau id=p166-t136 pages=166 -->
-REFORMULATIONS Produits appariés T1-T2 +0,03 50 0,04 0,1 50 0,1 0,1
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,03 50 0,04 0,1 50 0,1 0,1
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6505,7 +6337,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 167 -->
 
 <!-- tableau id=p167-t072 pages=167 -->
 |  |
@@ -6534,7 +6365,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 168 -->
 
 Différences entre les moyennes
 
@@ -6559,7 +6389,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,1 +0,1 85 0,01 0,01 95 0,01 0,005 153 0,1 0,02
 
 <!-- tableau id=p168-t136 pages=168 -->
-REFORMULATIONS Produits appariés T1-T2 +0,1 59 0,04 0,1 59 0,1 0,1
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,1 59 0,04 0,1 59 0,1 0,1
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6596,7 +6426,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,0003 +0,01 17 0,1 0,01 38 0,1 0,01 75 0,1 0,03
 
 <!-- tableau id=p168-t348 pages=168 -->
-REFORMULATIONS Produits appariés T1-T2 +0,1 20 0,1 0,2 20 0,1 0,2
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,1 20 0,1 0,2 20 0,1 0,2
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6632,7 +6462,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 169 -->
 
 <!-- tableau id=p169-t072 pages=169-170 -->
 |  |
@@ -6682,10 +6511,8 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 170 -->
 
 <!-- p. 171 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 171 -->
 
 Différences entre les moyennes
 
@@ -6710,7 +6537,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,0001 +0,0001 5 0,0 0,0 7 0,0 0,0 7 0,0001 0,000002
 
 <!-- tableau id=p171-t136 pages=171 -->
-REFORMULATIONS Produits appariés T1-T2 +0,0001 3 0,0 0,0 3 0,0001 0,0
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,0001 3 0,0 0,0 3 0,0001 0,0
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6747,7 +6574,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 -0,03 -0,04 2 0,04 0,001 7 0,03 0,001 9 0,00002 0,000001
 
 <!-- tableau id=p171-t348 pages=171 -->
-REFORMULATIONS Produits appariés T1-T2 -0,02 3 0,02 0,03 3 0,00003 0,0001
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 -0,02 3 0,02 0,03 3 0,00003 0,0001
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6783,7 +6610,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 172 -->
 
 <!-- tableau id=p172-t072 pages=172 -->
 |  |
@@ -6812,7 +6638,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 173 -->
 
 Différences entre les moyennes
 
@@ -6823,7 +6648,7 @@ Données 2010 (T0) Données 2013 (T1) Données 2019 (T2) T1-T2 (6 ans)
 de la famille Autres boissons sans sucres ajoutes
 
 <!-- tableau id=p173-t094 pages=173 -->
-T0-T2 (9 ans)
+- **Titre** : T0-T2 (9 ans)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6841,7 +6666,7 @@ TOUS PRODUITS PONDERES
 parts de marché1
 
 <!-- tableau id=p173-t136 pages=173 -->
-REFORMULATIONS Produits appariés T1-T2
+- **Titre** : REFORMULATIONS Produits appariés T1-T2
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6870,7 +6695,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 174 -->
 
 # Annexe 8 : Evolutions des teneurs en acides gras saturés pour les familles qui ne sont pas d’intérêt pour ce nutriment
 
@@ -6898,7 +6722,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 175 -->
 
 <!-- tableau id=p175-t075 pages=175 -->
 | Evolutions des teneurs moyennes en Acides gras satures (g/100ml) de la famille Colas sucres et edulcores › TOUS PRODUITS Ensemble de l'offre TOUS PRODUITS PONDERES Ensemble de l p'o af rfr tse da ev e mc p ro cn hd éé 1ration par les a REFORMULATIONS Produits appariés T1-T2 Offre T1 vs références Ajoutées T1-T2 T1-T2 REN DO EU V L'E OL FL FE RM EENT Références Retirées T1-T2 vs Offre T2 Références Retirées T1-T2 vs Ajoutées T1-T2 REFORMULATIONS Produits appariés T0-T2 Offre T0 vs références Ajoutées T0-T2 T0-T2 REN DO EU V L'E OL FL FE RM EENT Références Retirées T0-T2 vs Offre T2 Références Retirées T0-T2 vs Ajoutées T0-T2 | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml › \+0,02 +0,03 +0,01 +0,02 +0,02 +0,02 | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml › \+0,02 +0,03 +0,02 +0,02 +0,02 | % | N › 6 4 6 3 3 | Données 2010 Moy | Données 2010 Moy › 0,0001 0,0001 0,0001 0,00003 0,00003 | (T0) ET 0,0001 0,0 0,0001 0,0001 0,0001 | Données 2013 N Moy › 23 23 7 23 8 8 | Données 2013 N Moy › 0,00001 0,00002 0,0 0,00001 0,00001 0,00001 | (T1) ET 0,00003 0,00001 0,0 0,00003 0,00004 0,00004 | Données 2019 (T2) N Moy ET 19 0,02 0,02 18 0,03 0,01 7 0,01 0,02 8 0,02 0,03 19 0,02 0,02 8 0,02 0,03 12 0,02 0,03 19 0,02 0,02 12 0,02 0,03 |
@@ -6942,7 +6765,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 176 -->
 
 Différences entre les moyennes
 
@@ -6953,7 +6775,7 @@ Données 2010 (T0) Données 2013 (T1) Données 2019 (T2) T1-T2 (6 ans)
 de la famille Boissons au the sucrees et edulcorees
 
 <!-- tableau id=p176-t094 pages=176 -->
-T0-T2 (9 ans)
+- **Titre** : T0-T2 (9 ans)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6971,7 +6793,7 @@ TOUS PRODUITS PONDERES
 parts de marché1
 
 <!-- tableau id=p176-t135 pages=176 -->
-REFORMULATIONS Produits appariés T1-T2
+- **Titre** : REFORMULATIONS Produits appariés T1-T2
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7008,7 +6830,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,01 +0,02 52 0,002 0,002 94 0,02 0,01 175 0,02 0,005
 
 <!-- tableau id=p176-t347 pages=176 -->
-REFORMULATIONS Produits appariés T1-T2 +0,01 48 0,01 0,02 48 0,01 0,02
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,01 48 0,01 0,02 48 0,01 0,02
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7044,7 +6866,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 177 -->
 
 Différences entre les moyennes
 
@@ -7069,7 +6890,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,00003 +0,00001 7 0,00002 0,00001 9 0,0 0,0 7 0,00003 0,00001
 
 <!-- tableau id=p177-t135 pages=177 -->
-REFORMULATIONS Produits appariés T1-T2 +0,0001 4 0,0 0,0 4 0,0001 0,0001
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,0001 4 0,0 0,0 4 0,0001 0,0001
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7106,7 +6927,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,1 +0,1 9 0,01 0,005 15 0,01 0,004 26 0,1 0,01
 
 <!-- tableau id=p177-t347 pages=177 -->
-REFORMULATIONS Produits appariés T1-T2 +0,02 14 0,01 0,03 14 0,04 0,1
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,02 14 0,01 0,03 14 0,04 0,1
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7142,7 +6963,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 178 -->
 
 Différences entre les moyennes
 
@@ -7167,7 +6987,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,001 +0,001 10 0,0 0,0 31 0,0000005 0,000002 29 0,001 0,002
 
 <!-- tableau id=p178-t135 pages=178 -->
-REFORMULATIONS Produits appariés T1-T2 +0,00004 8 0,0 0,0 8 0,00004 0,0001
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,00004 8 0,0 0,0 8 0,00004 0,0001
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7204,7 +7024,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,01 +0,01 62 0,01 0,005 82 0,004 0,003 150 0,02 0,01
 
 <!-- tableau id=p178-t347 pages=178 -->
-REFORMULATIONS Produits appariés T1-T2 +0,002 57 0,02 0,1 57 0,03 0,04
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,002 57 0,02 0,1 57 0,03 0,04
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7240,7 +7060,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 179 -->
 
 Différences entre les moyennes
 
@@ -7265,7 +7084,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 -0,1 +0,01 36 0,004 0,004 71 0,1 0,02 65 0,01 0,003
 
 <!-- tableau id=p179-t135 pages=179 -->
-REFORMULATIONS Produits appariés T1-T2 +0,002 26 0,01 0,03 26 0,01 0,02
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,002 26 0,01 0,03 26 0,01 0,02
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7302,7 +7121,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 -0,004 +0,004 5 0,0 0,0 32 0,01 0,01 55 0,004 0,003
 
 <!-- tableau id=p179-t347 pages=179 -->
-REFORMULATIONS Produits appariés T1-T2 +0,002 10 0,03 0,1 10 0,03 0,03
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,002 10 0,03 0,1 10 0,03 0,03
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7338,7 +7157,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 180 -->
 
 Différences entre les moyennes
 
@@ -7363,7 +7181,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,001 -0,03 6 0,03 0,004 3 0,0005 0,001 35 0,001 0,001
 
 <!-- tableau id=p180-t135 pages=180 -->
-REFORMULATIONS Produits appariés T1-T2 +0,0 6 0,03 0,04 6 0,03 0,03
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,0 6 0,03 0,04 6 0,03 0,03
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7400,7 +7218,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,01 +0,01 3 0,0 0,0 6 0,0 0,0 17 0,01 0,002
 
 <!-- tableau id=p180-t347 pages=180 -->
-REFORMULATIONS Produits appariés T1-T2 +0,0 3 0,0 0,0 3 0,0 0,0
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,0 3 0,0 0,0 3 0,0 0,0
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7436,7 +7254,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 181 -->
 
 Différences entre les moyennes
 
@@ -7461,7 +7278,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,02 +0,02 15 0,01 0,003 40 0,01 0,002 30 0,03 0,01
 
 <!-- tableau id=p181-t135 pages=181 -->
-REFORMULATIONS Produits appariés T1-T2 +0,003 15 0,04 0,1 15 0,05 0,1
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,003 15 0,04 0,1 15 0,05 0,1
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7498,7 +7315,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,0001 +0,0001 5 0,0 0,0 7 0,0 0,0 7 0,0001 0,000002
 
 <!-- tableau id=p181-t347 pages=181 -->
-REFORMULATIONS Produits appariés T1-T2 +0,0001 3 0,0 0,0 3 0,0001 0,0
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,0001 3 0,0 0,0 3 0,0001 0,0
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7534,7 +7351,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 182 -->
 
 Différences entre les moyennes
 
@@ -7545,7 +7361,7 @@ Données 2010 (T0) Données 2013 (T1) Données 2019 (T2) T1-T2 (6 ans)
 de la famille Bieres sans sucres ajoutes et sans alcool
 
 <!-- tableau id=p182-t094 pages=182 -->
-T0-T2 (9 ans)
+- **Titre** : T0-T2 (9 ans)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7563,7 +7379,7 @@ TOUS PRODUITS PONDERES
 parts de marché1
 
 <!-- tableau id=p182-t135 pages=182 -->
-REFORMULATIONS Produits appariés T1-T2
+- **Titre** : REFORMULATIONS Produits appariés T1-T2
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7600,7 +7416,7 @@ TOUS PRODUITS PONDERES
 parts de marché1 +0,004 3 0,0 0,0 56 0,004 0,002
 
 <!-- tableau id=p182-t347 pages=182 -->
-REFORMULATIONS Produits appariés T1-T2 +0,0 2 0,0 0,0 2 0,0 0,0
+- **Titre** : REFORMULATIONS Produits appariés T1-T2 +0,0 2 0,0 0,0 2 0,0 0,0
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7636,7 +7452,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 183 -->
 
 Différences entre les moyennes
 
@@ -7647,7 +7462,7 @@ Données 2010 (T0) Données 2013 (T1) Données 2019 (T2) T1-T2 (6 ans)
 de la famille Boissons aperitives sucrees
 
 <!-- tableau id=p183-t094 pages=183 -->
-T0-T2 (9 ans)
+- **Titre** : T0-T2 (9 ans)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7665,7 +7480,7 @@ TOUS PRODUITS PONDERES
 parts de marché1
 
 <!-- tableau id=p183-t135 pages=183 -->
-REFORMULATIONS Produits appariés T1-T2
+- **Titre** : REFORMULATIONS Produits appariés T1-T2
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7706,7 +7521,7 @@ TOUS PRODUITS PONDERES
 parts de marché1
 
 <!-- tableau id=p183-t347 pages=183 -->
-REFORMULATIONS Produits appariés T1-T2
+- **Titre** : REFORMULATIONS Produits appariés T1-T2
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7742,7 +7557,6 @@ T0-T2
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 184 -->
 
 # Annexe 9 : Evolutions des teneurs en sel pour les familles qui ne sont pas d’intérêt pour ce nutriment
 
@@ -7763,7 +7577,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 185 -->
 
 <!-- tableau id=p185-t076 pages=185 -->
 |  | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Colas sucres et edulcores | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Colas sucres et edulcores | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | % | Données 2010 N Moy | Données 2010 N Moy | (T0) ET | Données 2013 N Moy | Données 2013 N Moy | (T1) ET | Données 2019 N Moy | Données 2019 N Moy | (T2) ET |
@@ -7820,7 +7633,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 186 -->
 
 <!-- tableau id=p186-t076 pages=186 -->
 |  | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons au the sucrees et edulcorees | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons au the sucrees et edulcorees | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | % | Données 2010 N Moy | Données 2010 N Moy | (T0) ET | Données 2013 N Moy | Données 2013 N Moy | (T1) ET | Données 2019 N Moy | Données 2019 N Moy | (T2) ET |
@@ -7877,7 +7689,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 187 -->
 
 <!-- tableau id=p187-t076 pages=187 -->
 |  | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Tonics et bitters sucres et edulcores | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Tonics et bitters sucres et edulcores | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | % | Données 2010 N Moy | Données 2010 N Moy | (T0) ET | Données 2013 N Moy | Données 2013 N Moy | (T1) ET | Données 2019 N Moy | Données 2019 N Moy | (T2) ET |
@@ -7934,7 +7745,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 188 -->
 
 <!-- tableau id=p188-t076 pages=188 -->
 |  | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Eaux aromatisees sucrees et edulcorees | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Eaux aromatisees sucrees et edulcorees | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | % | Données 2010 N Moy | Données 2010 N Moy | (T0) ET | Données 2013 N Moy | Données 2013 N Moy | (T1) ET | Données 2019 N Moy | Données 2019 N Moy | (T2) ET |
@@ -7991,7 +7801,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 189 -->
 
 <!-- tableau id=p189-t076 pages=189 -->
 |  | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons aux fruits sans sucres ajoutes | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | % | Données 2010 N Moy | Données 2010 N Moy | (T0) ET | Données 2013 N Moy | Données 2013 N Moy | (T1) ET | Données 2019 N Moy | Données 2019 N Moy | (T2) ET |
@@ -8052,7 +7861,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 190 -->
 
 <!-- tableau id=p190-t076 pages=190 -->
 |  | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons lactees aromatisees | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons lactees aromatisees | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | % | Données 2010 N Moy | Données 2010 N Moy | (T0) ET | Données 2013 N Moy | Données 2013 N Moy | (T1) ET | Données 2019 N Moy | Données 2019 N Moy | (T2) ET |
@@ -8109,7 +7917,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 191 -->
 
 <!-- tableau id=p191-t076 pages=191 -->
 |  | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons energisantes sucrees | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons energisantes sucrees | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | % | Données 2010 N Moy | Données 2010 N Moy | (T0) ET | Données 2013 N Moy | Données 2013 N Moy | (T1) ET | Données 2019 N Moy | Données 2019 N Moy | (T2) ET |
@@ -8164,7 +7971,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées ou delta non présenté car la famille n'est pas pertinente pour l'étude du sel
 
 <!-- p. 192 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 192 -->
 
 <!-- tableau id=p192-t076 pages=192 -->
 |  | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Boissons aperitives sans sucres ajoutes | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml | % | Données 2010 N Moy | Données 2010 N Moy | (T0) ET | Données 2013 N Moy | Données 2013 N Moy | (T1) ET | Données 2019 N Moy | Données 2019 N Moy | (T2) ET |
@@ -8221,7 +8027,6 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées ou delta non présenté car la famille n'est pas pertinente pour l'étude du sel
 
 <!-- p. 193 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 193 -->
 
 <!-- tableau id=p193-t076 pages=193 -->
 |  | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Autres boissons sucrees | Evolutions des teneurs moyennes en Sel (g/100ml) de la famille Autres boissons sucrees | Différences entre les moyennes T1-T2 T0-T2 (6 ans) (9 ans) g/100ml % g/100ml % | Données 2010 N Moy | (T0) ET | Données 2013 N Moy | Données 2013 N Moy | (T1) ET | Données 2019 N Moy | Données 2019 N Moy | (T2) ET |
@@ -8243,12 +8048,9 @@ Les tableaux suivants présentent les effectifs, moyennes et écarts-types des t
 1ratio des volumes des produits identifiés par l'Oqali versus le volume total du marché retracé par Kantar - Panel Worldpanel (données d'achats des ménages représentatives de la population française) N=Effectif ; Moy=Moyenne ; ET=Ecart-type ; MN=marques nationales ; MDD=marques de distributeurs ; MDDeg=marques de distributeurs entrée de gamme ; HD=hard discount ; DSbio=distributeurs spécialisés biologiques Chiffres grisés : effectif d'au moins une des 3 années égal à 1 ou 2 Case vide : aucun produit collecté dans l'échantillon Oqali l'année considérée / delta non calculé car aucun produit collecté dans l'échantillon Oqali sur au moins 1 des 2 années considérées ou delta non présenté car la famille n'est pas pertinente pour l'étude du sel
 
 <!-- p. 194 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 194 -->
-
-# Annexe 10 : Evolution des moyennes pondérées entre 2013 et 2019 et contributions des reformulations, renouvellement de l’offre et substitutions réalisées par les consommateurs selon la méthode 2
 
 <!-- tableau id=p194-t164 pages=194 -->
-Annexe 10 : Evolution des moyennes pondérées entre 2013 et 2019 et contributions des reformulations, renouvellement de l’offre et substitutions réalisées par les consommateurs selon la méthode 2
+- **Titre** : Annexe 10 : Evolution des moyennes pondérées entre 2013 et 2019 et contributions des reformulations, renouvellement de l’offre et substitutions réalisées par les consommateurs selon la méthode 2
 
 | Boissons rafraichissantes sans alcool | Moyenne pondérée (g/100ml) › 2013 | Moyenne pondérée (g/100ml) › 2019 | Evolution des moyennes pondérées | Décomposition de l'évolution des moyennes pondérées › Reformulations | Décomposition de l'évolution des moyennes pondérées › Renouvellement de l'offre | Décomposition de l'évolution des moyennes pondérées › Substitutions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8258,7 +8060,6 @@ Annexe 10 : Evolution des moyennes pondérées entre 2013 et 2019 et contributio
 Cases en bleu foncé : augmentation de la teneur en nutriment Cases en bleu clair : diminution de la teneur en nutriment
 
 <!-- p. 195 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 195 -->
 
 # Annexe 11 : Parts de marché par famille et par sous-groupe, pour les familles du secteur des Boissons rafraichissantes sans alcool d’après la méthode Griffith
 
@@ -8306,7 +8107,6 @@ Parts de marché par famille et par sous-groupe T1-T2 (méthode 1)
 PDM : Part de marché "_" : aucun produit dans l'échantillon étudié Groupe X : produits retirés Groupe C : produits appariés Groupe N : produits nouveaux
 
 <!-- p. 196 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 196 -->
 
 Parts de marché par famille et par sous-groupeT1-T2 (méthode 2)
 
@@ -8350,14 +8150,13 @@ Parts de marché par famille et par sous-groupeT1-T2 (méthode 2)
 PDM : Part de marché "_" : aucun produit dans l'échantillon étudié * La part de marché de la référence représentant le marché non couvert par l'Oqali n'est pas indiquée dans ce tableau : le total des parts de marché n'est donc pas égal à 100% Groupe X : produits retirés Groupe C : produits appariés Groupe N : produits nouveaux
 
 <!-- p. 197 -->
-<!-- pied-page: Etude du secteur des Boissons rafraichissantes sans alcool–Oqali–Comparaison 2010/2013/2019-Edition 2024 197 -->
 
 # Annexe 12 : Teneurs moyennes non pondérées en sucres par famille et par sous-groupe d’après la méthode Griffith
 
 Les données ci-dessous ont été ajustées selon une méthodologie spécifique (cf. la partie méthode dans « Contributions de l’offre et de la demande à l’évolution de la qualité nutritionnelle »). Celles-ci ont fait l’objet d’une sélection et une inférence des valeurs manquantes a été effectuée. Elles peuvent donc différer des données utilisées dans la partie « Evolution des valeurs nutritionnelles étiquetées ».
 
 <!-- tableau id=p197-t216 pages=197 -->
-Teneurs moyennes non pondérées T1-T2 en sucres par famille et par sous-groupe
+- **Titre** : Teneurs moyennes non pondérées T1-T2 en sucres par famille et par sous-groupe
 
 | Familles | Eff.X | Eff.C | Eff.N | Sucres › Groupe X › Moy.2013 | Sucres › Groupe C › Moy.2013 | Sucres › Groupe C › Moy.2019 | Sucres › Groupe N › Moy.2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
